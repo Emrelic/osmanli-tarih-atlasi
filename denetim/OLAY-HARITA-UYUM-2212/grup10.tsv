@@ -1,0 +1,118 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR_EK16[18]	m-014717	1814-01-14	danimarka	antlasma	degisim	15968	0	1	ad:Bergen, Trondheim, Oslo, Stava	UYUMLU	danimarka: gövde değişti
+OLAYLAR_EK16[32]	m-013318	1721-09-10	isvec	antlasma	degisim	-70972	0	0	ad:Riga, Tallinn (Reval), Tartu (	UYUMLU	isvec: gövde değişti
+KRONOLOJI_SINIR_GUNEY_G8[31]	m-009673	1450-01-01	norse-gronland	son	degisim	-52615	0		yok	UYUMLU	norse-gronland: bitti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AVRUPA_BATI[10]	m-011522	1570-12-13	danimarka	antlasma	degisim	0			ad:Östersund (Jämtland)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (danimarka,isvec)
+KRONOLOJI_SINIR_AVRUPA_BATI[13]	m-012469	1645-08-23	isvec	toprak-kazanc	artis	9641	0	0	ad:Halmstad	UYUMLU	isvec: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[17]	m-013648	1751-10-02	danimarka	antlasma	degisim	-19447	0	40	ad:Norveç	UYUMLU	danimarka: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[27]	m-014622	1810-07-09	fransa-cumhuriyet	toprak-kazanc	artis	40205	0	114	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[32]	m-014801	1816-06-26	hollanda	antlasma	degisim	0			ad:Hollanda	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda,almanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[33]	m-014853	1820-03-28	fransa-cumhuriyet	antlasma	degisim	3953	0	121	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[34]	m-014941	1824-07-02	hollanda	antlasma	degisim	10483	0	107	ad:Hannover	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[35]	m-015093	1830-10-04	belcika	kurulus	degisim	33235	0	0	ad:Brüksel	UYUMLU	belcika: başladı
+KRONOLOJI_SINIR_AVRUPA_BATI[42]	m-015818	1864-10-30	danimarka	toprak-kayip	azalis	11869	0	54	ad:Danimarka	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[47]	m-016596	1900-02-12	danimarka	antlasma	degisim	4061	17	76	ad:Kopenhag	UYUMLU (±17 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[48]	m-016691	1905-10-26	norvec	bolunme	degisim	0			ad:Karlstad	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (norvec,isvec)
+KRONOLOJI_SINIR_AVRUPA_BATI[49]	m-017249	1917-12-06	finlandiya	kurulus	degisim	6864	0	59	ad:Norveç	UYUMLU	isvec: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[56]	m-017565	1920-07-05	danimarka	toprak-kazanc	artis	-579	0	19	ad:Danimarka	UYUMSUZ	danimarka: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[58]	m-017615	1920-12-31	finlandiya	toprak-kazanc	artis	-8817	0	144	ad:Helsinki	UYUMSUZ	finlandiya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[93]	m-011734	1583-11-06	hollanda	toprak-kazanc	artis	661	0	0	ad:Terneuzen	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[94]	m-011810	1591-01-01	hollanda	toprak-kazanc	artis	745	0	0	ad:Hulst	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[95]	m-011891	1596-08-18	ispanya	toprak-kazanc	artis	2235	0	0	ad:Hulst	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[96]	m-012470	1645-11-05	hollanda	toprak-kazanc	artis	837	0	0	ad:Hulst	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[97]	m-013610	1747-05-16	fransa	isgal	degisim	0			ad:Terneuzen	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,hollanda)
+KRONOLOJI_SINIR_AVRUPA_BATI[98]	m-013624	1749-01-28	hollanda	diplomasi	degisim	-4479	-27	497	ad:Terneuzen	UYUMSUZ	fransa: değişim olay yerinden 497 km uzakta
+KRONOLOJI_SINIR_AVRUPA_BATI[99]	m-014243	1794-10-23	fransa-cumhuriyet	isgal	degisim	0			ad:Terneuzen	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa-cumhuriyet,hollanda)
+KRONOLOJI_SINIR_AVRUPA_BATI[100]	m-014720	1814-02-02	hollanda	toprak-kazanc	artis	27600	0	0	ad:Terneuzen	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[102]	m-013094	1702-10-06	hollanda	isgal	degisim	0			ad:Roermond	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda,ispanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[103]	m-015275	1839-04-19	hollanda	antlasma	degisim	1471	0	0	ad:Roermond	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[105]	m-011897	1597-01-01	hollanda	toprak-kazanc	artis	8410	0	0	ad:Enschede	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_ASYA[49]	m-015703	1860-08-13	hollanda-dogu-hint	antlasma	degisim	23470	10	1	ad:Dili	UYUMLU (±10 gün)	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[65]	m-016438	1891-06-20	hollanda-dogu-hint	antlasma	degisim	10344	0	74	ad:Tawau kıyısı (bölge)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[66]	m-016439	1891-06-20	hollanda-dogu-hint	antlasma	degisim	-11130	0	14	ad:Kuching (Sarawak)	UYUMLU	sarawak-brooke: gövde değişti
+KRONOLOJI_SINIR_ASYA[83]	m-016737	1908-08-29	hollanda-dogu-hint	antlasma	degisim	-5768	0	1	ad:Dili	UYUMLU	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[87]	m-016945	1914-06-25	hollanda-dogu-hint	antlasma	degisim	-726	0	90	ad:Kupang	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[91]	m-017089	1915-09-28	hollanda-dogu-hint	antlasma	degisim	21060	-2	270	ad:Tawau kıyısı (bölge)	UYUMLU (±2 gün)	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ASYA[92]	m-017154	1916-08-17	hollanda-dogu-hint	antlasma	degisim	0			ad:Kupang	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda-dogu-hint,portekiz)
+KRONOLOJI_SINIR_NOKTA3[6]	m-012579	1656-05-12	hollanda-seylani	savas	degisim	10179	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	hollanda-seylani: başladı
+KRONOLOJI_SINIR_NOKTA3[10]	m-014279	1796-02-15	ingiliz-seylan	savas	degisim	10179	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	ingiliz-seylan: başladı
+KRONOLOJI_SINIR_NOKTA2[9]	m-007377	1262-01-01	izlanda-norvec-danimarka	vassal	degisim	72199	0	0	ad:Þingvellir (Thingvellir, Althi	UYUMLU	izlanda-norvec-danimarka: başladı
+KRONOLOJI_SINIR_NOKTA2[10]	m-007447	1266-07-02	iskocya	antlasma	degisim	6865	0	0	ad:Peel (Man)	UYUMLU	iskocya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[18]	m-009496	1433-04-12	burgonya	antlasma	degisim	6860	0	0	ad:Haarlem	UYUMLU	burgonya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[20]	m-010123	1482-03-27	habsburg-hollandasi	siyaset	degisim	43234	0	0	ad:Haarlem	UYUMLU	habsburg-hollandasi: başladı
+KRONOLOJI_SINIR_NOKTA2[22]	m-010290	1498-01-01	saksonya	siyaset	degisim	5367	0	0	ad:Stavoren (Starum)	UYUMLU	saksonya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[23]	m-010570	1515-01-01	habsburg-hollandasi	toprak-kayip	azalis	5330	0	0	ad:Stavoren (Starum)	UYUMSUZ	habsburg-hollandasi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_NOKTA2[28]	m-011707	1581-07-26	hollanda	bolunme	degisim	18598	0	0	ad:Haarlem	UYUMLU	hollanda: başladı
+KRONOLOJI_SINIR_NOKTA2[32]	m-012425	1642-08-26	hollanda-formosa	toprak-kayip	azalis	-3138	0	0	ad:San Salvador Kalesi, Heping Ad	UYUMLU	ispanyol-formosa: bitti
+KRONOLOJI_SINIR_NOKTA2[33]	m-012645	1662-02-01	tungning	antlasma	degisim	13351	0	0	ad:Zeelandia Kalesi (Anping, Tain	UYUMLU	tungning: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[37]	m-013207	1713-04-11	fransa	antlasma	degisim	-17403	0	0	ad:Orange (Arausio)	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[46]	m-014253	1795-01-19	batav-cumhuriyeti	kurulus	degisim	39871	0	0	ad:Haarlem	UYUMLU	batav-cumhuriyeti: başladı
+KRONOLOJI_SINIR_NOKTA2[51]	m-014709	1813-11-15	hollanda	isyan	degisim	8535	0	0	ad:Haarlem	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[52]	m-014710	1813-11-30	hollanda	toprak-kazanc	artis	43644	0	0	ad:Lahey (Den Haag)	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[68]	m-017201	1917-03-31	abd	toprak-kazanc	artis	-514	0	0	ad:Taphus / Charlotte Amalie (St.	UYUMLU	danimarka-bati-hint: bitti
+KRONOLOJI_SINIR_NOKTA2[72]	m-017414	1918-12-01	izlanda	kurulus	degisim	72199	0	0	ad:Þingvellir (Thingvellir, Althi	UYUMLU	izlanda: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[49]	m-018498	1945-09-05	endonezya-cumhuriyeti	siyaset	degisim	6201	0	0	ad:Yogyakarta	UYUMLU	endonezya-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[86]	m-018558	1948-04-01	feroe-adalari	kurulus	degisim	1202	0	0	ad:Tórshavn	UYUMLU	feroe-adalari: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[106]	m-018588	1949-12-27	endonezya-cumhuriyeti	antlasma	degisim	1135323	0	0	ad:Batavia (Cakarta)	UYUMLU	endonezya-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[122]	m-018612	1954-12-15	hollanda-antilleri	kurulus	degisim	1041	0	0	ad:Willemstad	UYUMLU	hollanda-antilleri: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[242]	m-018755	1975-11-25	surinam	kurulus	degisim	49677	0	0	ad:Paramaribo	UYUMLU	surinam: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[198]	m-004764	1071-02-22	hainaut-kontlugu	toprak-degisimi	degisim	4948	0	0	ad:Mons	UYUMLU	hainaut-kontlugu: başladı
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[22]	m-014734	1814-05-17	norvec-1814	kurulus	degisim	0			ad:Oslo	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (norvec-1814,isvec)
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[23]	m-014755	1814-11-04	isvec	toprak-kazanc	artis	-289516	0	0	ad:Oslo	UYUMLU	norvec-1814: bitti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[2]	m-012323	1634-01-01	hollanda	toprak-kazanc	artis	440	0	1	ad:Willemstad	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[3]	m-012348	1636-01-01	hollanda	toprak-kazanc	artis	-13174	0	0	ad:Kralendijk (Bonaire)	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_KARAYIP_ADALAR[4]	m-012497	1648-03-23	hollanda	antlasma	degisim	82	0	0	ad:Philipsburg (Sint Maarten)	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[0]	m-012209	1622-01-01	hollanda-dogu-hint	isgal	degisim	55	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[1]	m-012226	1624-08-26	ming-hanedani	toprak-kayip	azalis	3984	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[4]	m-012349	1636-01-01	hollanda-formosa	toprak-kazanc	artis	3706	0	0	ad:Kaohsiung (Takao / Dagou)	UYUMLU	hollanda-formosa: gövde değişti
+KRONOLOJI_SINIR_BENELUX[10]	m-003082	0862-01-01	flandre	toprak-kazanc	artis	7981	0	0	ad:Tournai	UYUMLU	flandre: başladı
+KRONOLOJI_SINIR_BENELUX[13]	m-004103	1000-01-01	liege-piskoposlugu	toprak-degisimi	degisim	9679	0	0	ad:Tongeren	UYUMLU	liege-piskoposlugu: başladı
+KRONOLOJI_SINIR_BENELUX[14]	m-004313	1024-01-01	utrecht-piskoposlugu	toprak-degisimi	degisim	2378	0	0	ad:Utrecht	UYUMLU	utrecht-piskoposlugu: başladı
+KRONOLOJI_SINIR_BENELUX[15]	m-006182	1190-01-01	brabant-dukaligi	toprak-degisimi	degisim	5773	0	0	ad:Brüksel, Anvers (Antwerpen), L	UYUMLU	brabant-dukaligi: başladı
+KRONOLOJI_SINIR_BENELUX[16]	m-007747	1288-06-05	brabant-dukaligi	toprak-kazanc	artis	1106	0	0	ad:Eupen	UYUMLU	brabant-dukaligi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[17]	m-008291	1339-03-19	gelre-dukaligi	toprak-degisimi	degisim	4986	0	0	ad:Nijmegen, Arnhem	UYUMLU	gelre-dukaligi: başladı
+KRONOLOJI_SINIR_BENELUX[19]	m-008630	1366-09-21	liege-piskoposlugu	toprak-degisimi	degisim	1390	0	0	ad:Hasselt	UYUMLU	liege-piskoposlugu: gövde değişti
+KRONOLOJI_SINIR_BENELUX[20]	m-008658	1369-06-19	burgonya	toprak-kayip	azalis	1402	0	0	ad:Lille	UYUMSUZ	burgonya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[21]	m-008826	1384-01-30	burgonya	toprak-kayip	azalis	-8046	0	0	ad:Brüj (Brugge)	UYUMLU	flandre: bitti
+KRONOLOJI_SINIR_BENELUX[22]	m-009474	1430-08-04	burgonya	toprak-kayip	azalis	-11403	0	0	ad:Brüksel, Anvers (Antwerpen), L	UYUMLU	brabant-dukaligi: bitti
+KRONOLOJI_SINIR_BENELUX[23]	m-009497	1433-04-12	burgonya	toprak-kayip	azalis	-6849	0	0	ad:Amsterdam, Rotterdam, Leiden, 	UYUMLU	hollanda-kontlugu: bitti
+KRONOLOJI_SINIR_BENELUX[25]	m-010124	1482-03-27	habsburg-hollandasi	toprak-degisimi	degisim	43234	0	0	ad:Amsterdam, Rotterdam, Leiden, 	UYUMLU	habsburg-hollandasi: başladı
+KRONOLOJI_SINIR_BENELUX[26]	m-010291	1498-01-01	saksonya	toprak-kayip	azalis	-5323	0	0	ad:Leeuwarden	UYUMLU	frizya-ozgurlugu: bitti
+KRONOLOJI_SINIR_BENELUX[27]	m-010551	1514-01-01	gelre-dukaligi	toprak-degisimi	degisim	8429	0	0	ad:Groningen	UYUMLU	gelre-dukaligi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[28]	m-010572	1515-01-01	habsburg-hollandasi	toprak-kayip	azalis	5330	0	0	ad:Leeuwarden	UYUMSUZ	habsburg-hollandasi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[29]	m-010857	1528-10-20	ispanya	toprak-kazanc	artis	1672	0	0	ad:Utrecht	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[30]	m-010987	1536-12-10	habsburg-hollandasi	toprak-kazanc	artis	8521	0	0	ad:Groningen	UYUMLU	habsburg-hollandasi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[31]	m-011107	1543-09-07	ispanya	toprak-kazanc	artis	1968	0	0	ad:Nijmegen, Arnhem	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[32]	m-011708	1581-07-26	hollanda	toprak-degisimi	degisim	18598	0	0	ad:Leiden, Delft, Arnhem, Lahey (	UYUMLU	hollanda: başladı
+KRONOLOJI_SINIR_BENELUX[33]	m-011801	1590-03-04	hollanda	toprak-kazanc	artis	1857	0	0	ad:Breda	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[34]	m-011861	1594-07-22	hollanda	toprak-kazanc	artis	8589	0	0	ad:Groningen	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[35]	m-012232	1625-06-05	ispanya	toprak-kayip	azalis	2911	0	0	ad:Breda	UYUMSUZ	ispanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[36]	m-012264	1629-09-14	hollanda	toprak-kayip	azalis	2569	0	0	ad:'s-Hertogenbosch	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[37]	m-012369	1637-10-10	hollanda	toprak-kazanc	artis	2057	0	0	ad:Breda	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[39]	m-012754	1673-07-01	fransa	toprak-kayip	azalis	676	0	0	ad:Maastricht	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[40]	m-012780	1678-08-10	hollanda	toprak-kazanc	artis	1178	0	0	ad:Maastricht	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[48]	m-013223	1714-03-07	avusturya-hollandasi	antlasma	degisim	33718	0	0	ad:Brüksel, Anvers (Antwerpen), G	UYUMLU	avusturya-hollandasi: başladı
+KRONOLOJI_SINIR_BENELUX[49]	m-014254	1795-01-19	batav-cumhuriyeti	toprak-degisimi	degisim	39871	0	0	ad:Amsterdam, Rotterdam, Leiden, 	UYUMLU	batav-cumhuriyeti: başladı
+KRONOLOJI_SINIR_BENELUX[50]	m-014267	1795-10-01	fransa-cumhuriyet	toprak-kayip	azalis	-8881	0	0	ad:Hasselt, Sint-Truiden, Huy, Di	UYUMLU	liege-piskoposlugu: bitti
+KRONOLOJI_SINIR_BENELUX[51]	m-014268	1795-10-01	fransa-cumhuriyet	toprak-kayip	azalis	-33718	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMLU	avusturya-hollandasi: bitti
+KRONOLOJI_SINIR_BENELUX[52]	m-014623	1810-07-09	fransa-cumhuriyet	toprak-kayip	azalis	-39871	0	0	ad:Leiden, Delft, Arnhem	UYUMLU	batav-cumhuriyeti: bitti
+KRONOLOJI_SINIR_BENELUX[53]	m-014711	1813-11-30	hollanda	toprak-kazanc	artis	43644	0	0	ad:Leiden, Delft, Arnhem	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[54]	m-014721	1814-02-02	hollanda	toprak-kayip	azalis	27600	0	0	ad:Brüksel, Gent, Brüj (Brugge), 	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[55]	m-014733	1814-05-04	hollanda	toprak-kayip	azalis	3091	0	0	ad:Anvers (Antwerpen)	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[56]	m-014741	1814-05-30	hollanda	toprak-kayip	azalis	5444	0	0	ad:'s-Hertogenbosch, Breda	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[58]	m-014782	1815-06-09	hollanda	toprak-kazanc	artis	4822	0	12	ad:Hasselt, Sint-Truiden, Huy, Di	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[59]	m-014783	1815-06-09	luksemburg-hollanda-birligi	toprak-kazanc	artis	8028	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMLU	luksemburg-hollanda-birligi: başladı
+KRONOLOJI_SINIR_BENELUX[60]	m-015094	1830-10-04	belcika	toprak-kayip	azalis	33235	0	0	ad:Hasselt, Sint-Truiden, Huy, Di	UYUMLU	belcika: başladı
+KRONOLOJI_SINIR_BENELUX[61]	m-015276	1839-04-19	luksemburg-hollanda-birligi	toprak-kayip	azalis	1480	0	0	ad:Wiltz, Clervaux, Arlon, Bastog	UYUMSUZ	luksemburg-hollanda-birligi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[63]	m-016420	1890-11-23	luksemburg	toprak-degisimi	degisim	2601	0	0	ad:Lüksemburg, Wiltz, Clervaux	UYUMLU	luksemburg: başladı
+KRONOLOJI_SINIR_BENELUX[96]	m-039421	1464-01-01	almanya	toprak-degisimi	degisim	0			ad:Emden, Borkum, Norderney	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,frizya-ozgurlugu)
+KRONOLOJI_SINIR_BENELUX[98]	m-039423	1807-07-09	batav-cumhuriyeti	toprak-degisimi	degisim	-140287	0	319	ad:Emden, Borkum, Norderney	UYUMSUZ	prusya: değişim olay yerinden 319 km uzakta
+KRONOLOJI_SINIR_BENELUX[99]	m-039424	1810-07-09	fransa-cumhuriyet	toprak-degisimi	degisim	40205	0	0	ad:Emden, Borkum, Norderney	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_ISKANDINAVYA[1]	m-008588	1361-07-27	danimarka	toprak-kazanc	artis	3086	0		yok	UYUMLU	danimarka: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ISKANDINAVYA[2]	m-009819	1460-03-05	schleswig-holstein	birlesme	degisim	11799	0	0	ad:Kiel	UYUMLU	schleswig-holstein: başladı
+KRONOLOJI_SINIR_ISKANDINAVYA[3]	m-013583	1743-08-18	rusya	toprak-kayip	azalis	6690	0	0	ad:Lappeenranta	UYUMSUZ	rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ISKANDINAVYA[5]	m-012603	1658-12-08	danimarka	toprak-kazanc	artis	-538	0	0	ad:Rønne (Bornholm)	UYUMLU	isvec: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[13]	m-015390	1845-02-22	ingiliz-hindistani	antlasma	degisim	63	0	0	ad:Serampore, Tranquebar (Tharang	UYUMLU	ingiliz-hindistani: gövde değişti
+OLAYLAR_2S1019[12]	m-010773	1523-06-06	isvec		degisim	679098	0	0	ad:Borås, Härnösand, Iisalmi, Joe	UYUMLU	isvec: başladı
+KRONOLOJI_SEHIR_KUZEY_AVRUPA_1116[0]	m-010986	1536-10-01	norvec-kralligi	birlesme	degisim	0			ad:Trondheim	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (norvec-kralligi,danimarka)
+KRONOLOJI_SEHIR_KUZEY_AVRUPA_1116[1]	m-012459	1645-01-01	isvec	toprak-kazanc	artis	0			yok	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (isvec,danimarka)

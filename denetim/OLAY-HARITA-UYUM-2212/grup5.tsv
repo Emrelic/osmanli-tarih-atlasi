@@ -1,0 +1,112 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR_EK16[23]	m-014213	1793-01-23	lehistan	antlasma	degisim	-320590	0	0	ad:Minsk	UYUMLU	lehistan: gövde değişti
+OLAYLAR_EK16[37]	m-012172	1618-12-11	rusya	antlasma	degisim	-32079	0	0	ad:Çernigov	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[0]	m-008408	1348-01-01	polonya-erken	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,bohemya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[1]	m-009035	1398-10-12	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[2]	m-009156	1404-05-23	polonya-erken	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,litvanya-buyuk-dukalik,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[3]	m-009203	1408-01-01	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,moskova)
+KRONOLOJI_SINIR_AVRUPA_ORTA[4]	m-009524	1435-12-31	polonya-erken	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,litvanya-buyuk-dukalik,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[5]	m-010061	1479-01-01	macaristan	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (macaristan,bohemya,polonya-erken)
+KRONOLOJI_SINIR_AVRUPA_ORTA[7]	m-010249	1494-01-01	moskova	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[8]	m-010398	1503-04-02	moskova	antlasma	degisim	109979	0	0	yer_kon	UYUMLU	moskova: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[9]	m-010471	1508-10-08	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,moskova)
+KRONOLOJI_SINIR_AVRUPA_ORTA[11]	m-010548	1514-01-01	moskova	toprak-kazanc	artis	0			ad:Smolensk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[13]	m-010755	1522-09-14	moskova	antlasma	degisim	0			ad:Smolensk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[14]	m-010992	1537-01-01	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,moskova)
+KRONOLOJI_SINIR_AVRUPA_ORTA[15]	m-011403	1563-01-01	rusya	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[17]	m-011660	1579-01-01	lehistan	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[19]	m-012872	1686-05-16	lehistan	antlasma	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[21]	m-013873	1773-09-30	lehistan	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya,prusya,habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[26]	m-014600	1809-10-14	habsburg	antlasma	degisim	64996	0	245	ad:Viyana	UYUMLU	varsova-dukaligi: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[29]	m-014818	1817-11-11	prusya	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (prusya,kongre-polonyasi)
+KRONOLOJI_SINIR_AVRUPA_ORTA[32]	m-015411	1846-11-11	habsburg	toprak-kazanc	artis	-13364	0	0	ad:Krakov	UYUMLU	krakow-serbest-sehri: bitti
+KRONOLOJI_SINIR_AVRUPA_ORTA[47]	m-017493	1919-08-27	romanya-kralligi	toprak-kayip	azalis	-264	0	43	yer_kon	UYUMLU	romanya-kralligi: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[48]	m-017520	1920-01-10	polonya	antlasma	degisim	-37680	0	84	yer_kon	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[49]	m-017521	1920-01-10	itilaf-emaneti	antlasma	degisim	27331	0	0	ad:Gdansk	UYUMLU	itilaf-emaneti: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[51]	m-017523	1920-01-10	itilaf-emaneti	antlasma	degisim	27331	0	0	ad:Klaipėda (Memel)	UYUMLU	itilaf-emaneti: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[57]	m-017575	1920-07-28	cekoslovakya	diplomasi	degisim	-10261	0	0	yer_kon	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[60]	m-017586	1920-08-31	polonya	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[63]	m-017604	1920-11-15	danzig-serbest-sehri	kurulus	degisim	18357	0	0	ad:Gdansk	UYUMLU	danzig-serbest-sehri: başladı
+KRONOLOJI_SINIR_AVRUPA_ORTA[66]	m-017639	1921-04-30	polonya	antlasma	degisim	0			ad:Minsk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya,sovyet-rusya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[67]	m-017640	1921-05-14	letonya	antlasma	degisim	-5580	0	11	yer_kon	UYUMLU	letonya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[74]	m-017694	1922-06-03	polonya	antlasma	degisim	3210	0	0	yer_kon	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[77]	m-017735	1923-02-16	litvanya	toprak-kazanc	artis	7960	0	0	ad:Klaipėda (Memel)	UYUMLU	litvanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[78]	m-017737	1923-03-15	polonya	diplomasi	degisim	19532	0	5	yer_kon	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[79]	m-017738	1923-03-15	polonya	diplomasi	degisim	19532	0	72	ad:Vilnius	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[83]	m-012836	1683-10-27	macaristan-habsburg	toprak-kazanc	artis	1759	0	0	ad:Estergon	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[106]	m-018022	1938-10-08	almanya	isgal	degisim	4551	0	0	ad:Opava (Troppau)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[0]	m-016964	1914-08-03	almanya	isgal	degisim	8526	0	0	ad:Częstochowa	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[1]	m-016972	1914-08-12	habsburg	isgal	degisim	-8416	-9	37	ad:Kielce	UYUMLU (±9 gün)	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[2]	m-016973	1914-08-13	rusya	isgal	degisim	-8416	-10	37	ad:Kielce	UYUMLU (±10 gün)	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[3]	m-016976	1914-08-19	habsburg	isgal	degisim	-8416	-16	37	ad:Kielce	UYUMLU (±16 gün)	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[4]	m-016993	1914-09-11	rusya	isgal	degisim	-82390	6	54	ad:Kielce	UYUMLU (±6 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[5]	m-016997	1914-09-30	almanya	isgal	degisim	-1030	1	141	ad:Kielce	UYUMLU (±1 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[6]	m-017011	1914-11-02	rusya	isgal	degisim	-2064	-1	141	ad:Kielce	UYUMLU (±1 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[7]	m-017024	1914-12-06	almanya	isgal	degisim	17458	0	0	ad:Łódź	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[8]	m-017060	1915-05-13	almanya	isgal	degisim	12220	0	0	ad:Kielce	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[9]	m-017069	1915-07-01	almanya	isgal	degisim	12373	0	0	ad:Zamość	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[10]	m-017070	1915-07-01	habsburg	isgal	degisim	-21212	0	0	ad:Radom (Polonya)	UYUMLU	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[11]	m-017076	1915-08-01	habsburg	isgal	degisim	-18187	0	0	ad:Chełm (Kholm)	UYUMLU	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[12]	m-017078	1915-08-05	almanya	isgal	degisim	18930	0	0	ad:Varşova	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[16]	m-018068	1939-09-17	sovyet-rusya	isgal	degisim	124604	0	35	ad:Lvov	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[17]	m-018079	1939-10-12	polonya-genel-hukumeti	isgal	degisim	92330	-6	0	ad:Lublin	UYUMLU (±6 gün)	polonya-genel-hukumeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[20]	m-018124	1940-08-03	sovyet-rusya	isgal	degisim	57504	0	0	ad:Vilnius	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[39]	m-018407	1945-01-17	polonya-halk	isgal	degisim	-92330	0	0	ad:Varşova	UYUMLU	polonya-genel-hukumeti: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[40]	m-018437	1945-03-30	polonya-halk	isgal	degisim	-18456	0	0	ad:Gdansk	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[47]	m-018475	1945-07-05	polonya-halk	toprak-kazanc	artis	-89614	28	0	ad:Stettin (Szczecin)	UYUMLU (±28 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[281]	m-018804	1989-12-31	polonya-iii-cumhuriyet	siyaset	degisim				ad:Varşova	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HALEF_1923_2000[282]	m-018805	1990-03-11	litvanya-cumhuriyeti-yeniden	kurulus	degisim	63612	0	0	ad:Vilnius	UYUMLU	litvanya-cumhuriyeti-yeniden: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[164]	m-005541	1138-01-01	polonya-erken	toprak-kayip	azalis	-63631	0	0	ad:Liegnitz (Legnica)	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[244]	m-007165	1251-01-01	litvanya-buyuk-dukalik	toprak-kazanc	artis	28674	0	0	ad:Šiauliai	UYUMLU	litvanya-buyuk-dukalik: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[275]	m-006724	1224-01-01	livonya-tarikati	toprak-kazanc	artis	50526	0	0	ad:Tartu (Dorpat)	UYUMLU	livonya-tarikati: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[344]	m-008435	1349-01-01	polonya-erken	toprak-kazanc	artis	43382	0	0	ad:Haliç	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[345]	m-011507	1569-07-01	lehistan	toprak-kazanc	artis	821872	0	0	ad:Haliç	UYUMLU	lehistan: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[346]	m-013851	1772-01-01	habsburg	toprak-kazanc	artis	0			ad:Haliç	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,lehistan)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[348]	m-017476	1919-07-01	polonya	toprak-kazanc	artis	20083	0	0	ad:Haliç	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[349]	m-018075	1939-10-06	polonya	toprak-kayip	azalis	-173369	0	112	ad:Haliç	UYUMLU	polonya: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[446]	m-005542	1138-01-01	buyuk-polonya-dukaligi	toprak-kazanc	artis	36390	0	0	ad:Poznan	UYUMLU	buyuk-polonya-dukaligi: başladı
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[21]	m-005831	1163-01-01	silezya-piast	toprak-kazanc	artis	8877	0	28	ad:Breslau (Wrocław)	UYUMLU	silezya-piast: gövde değişti
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[21]	m-017477	1919-07-01	polonya	toprak-kayip	azalis	-20063	0	0	ad:Haliç	UYUMLU	bati-ukrayna-halk-cumhuriyeti: bitti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[0]	m-008602	1363-01-01	litvanya-buyuk-dukalik	isgal	degisim	28441	0	0	ad:Kamaniçe	UYUMLU	litvanya-buyuk-dukalik: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[1]	m-009461	1430-01-01	polonya-erken	isgal	degisim	22816	0	0	ad:Kamaniçe	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[11]	m-017559	1920-06-12	sovyet-rusya	isgal	degisim	73439	0	0	ad:Kiev	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[14]	m-018072	1939-09-22	sovyet-rusya	isgal	degisim	26885	0	0	ad:Lvov	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[15]	m-018186	1941-06-30	polonya-genel-hukumeti	isgal	degisim	27379	0	0	ad:Lvov	UYUMLU	polonya-genel-hukumeti: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[16]	m-018343	1944-07-27	sovyet-rusya	isgal	degisim	79352	0	0	ad:Lvov	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[17]	m-017449	1919-04-19	polonya	isgal	degisim	22714	0	0	ad:Vilnius	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[18]	m-017568	1920-07-12	litvanya	antlasma	degisim	22689	0	0	ad:Vilnius	UYUMLU	litvanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[19]	m-017593	1920-10-12	orta-litvanya	kurulus	degisim	22688	0	0	ad:Vilnius	UYUMLU	orta-litvanya: başladı
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[20]	m-017691	1922-03-24	polonya	isgal	degisim	22716	0	0	ad:Vilnius	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[21]	m-018070	1939-09-19	sovyet-rusya	isgal	degisim	23312	0	0	ad:Vilnius	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[22]	m-018082	1939-10-28	litvanya	isgal	degisim	22689	0	0	ad:Vilnius	UYUMLU	litvanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[23]	m-018062	1939-09-01	sovyet-rusya	isgal	degisim	22512	0	0	ad:Białystok	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[34]	m-017457	1919-05-01	polonya	isgal	degisim	9078	0	0	ad:Lutsk (Łuck)	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[42]	m-010808	1526-03-10	polonya-erken	birlesme	degisim	18932	0	0	ad:Varşova	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[43]	m-008589	1362-01-01	kiev-knezligi-litvanya	isgal	degisim	9680	0	0	ad:Kiev	UYUMLU	kiev-knezligi-litvanya: başladı
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[44]	m-009956	1471-01-01	litvanya-buyuk-dukalik	son	degisim	9686	0	0	ad:Kiev	UYUMLU	litvanya-buyuk-dukalik: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[45]	m-006294	1199-01-01	galicya-volhinya	kurulus	degisim	120683	0	0	ad:Volodymyr-Volynskyi (Włodzimie	UYUMLU	galicya-volhinya: başladı
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[46]	m-013055	1699-01-26	lehistan	antlasma	degisim	44690	0	115	ad:Kamaniçe	UYUMLU	lehistan: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[47]	m-012522	1649-08-18	kazak-hetmanligi	antlasma	degisim	163036	0	0	ad:Baturin	UYUMLU	kazak-hetmanligi: başladı
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[48]	m-012697	1667-02-09	lehistan	antlasma	degisim	51041	0	0	ad:Bila Tserkva (Belaya Tserkov)	UYUMLU	lehistan: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[50]	m-013858	1772-08-05	habsburg	antlasma	degisim	-157609	0	0	ad:Lvov	UYUMLU	lehistan: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[51]	m-014219	1793-03-07	prusya	isgal	degisim	8406	0	0	ad:Częstochowa	UYUMLU	prusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[52]	m-014216	1793-01-23	rusya	antlasma	degisim	231895	0	0	ad:Rivne (Równe)	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[53]	m-014271	1795-10-24	rusya	son	degisim	120315	0	0	ad:Kaunas, Krakov, Varşova, Vilni	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[65]	m-008241	1335-08-24	bohemya	antlasma	degisim	34239	0	0	ad:Breslau (Wrocław)	UYUMLU	bohemya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[66]	m-008024	1314-01-01	polonya-erken	birlesme	degisim	35524	0	0	ad:Poznan	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[71]	m-018076	1939-10-06	almanya	isgal	degisim	81046	0	0	ad:Poznan	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[72]	m-018412	1945-02-01	polonya-halk	isgal	degisim	-19295	0	0	ad:Torun (Toruń)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[73]	m-018426	1945-02-23	polonya-halk	isgal	degisim	-35527	0	0	ad:Poznan	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[74]	m-018408	1945-01-19	polonya-halk	isgal	degisim	-17457	0	0	ad:Łódź	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[75]	m-007962	1308-01-01	teuton-devleti	isgal	degisim	18384	0	0	ad:Gdansk	UYUMLU	teuton-devleti: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[76]	m-009889	1466-10-19	polonya-erken	antlasma	degisim	49937	0	0	ad:Torun (Toruń)	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[77]	m-008297	1340-01-01	litvanya-buyuk-dukalik	son	degisim	88564	0	0	ad:Lvov	UYUMLU	litvanya-buyuk-dukalik: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[78]	m-008436	1349-01-01	polonya-erken	isgal	degisim	43382	0	0	ad:Lvov	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[79]	m-017077	1915-08-01	habsburg	isgal	degisim	-18187	0	0	ad:Lublin	UYUMLU	kongre-polonyasi: gövde değişti
+OLAYLAR_2S_0918[0]	m-011508	1569-07-01	polonya-erken	antlasma	degisim	-356844	0	0	ad:Bar (Podolya)	UYUMLU	polonya-erken: bitti
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[126]	m-006944	1237-01-01	livonya-tarikati	birlesme	degisim	0			ad:Riga	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (livonya-tarikati,teuton-devleti)
+OLAYLAR_LAB19_2S_P5[4]	m-017272	1918-02-16	litvanya	kurulus	degisim	58012	0	0	ad:Vilnius, Kaunas, Šiauliai	UYUMLU	litvanya: başladı
+KRONOLOJI_SINIR_ALMANYA_1919_1949[1]	m-039248	1939-09-01	almanya	toprak-kazanc	artis	18411	0	0	ad:Gdansk	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LUBLIN_1569[0]	m-033179	1569-03-05	polonya-erken	toprak-kazanc	artis	0			yok	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_LUBLIN_1569[1]	m-033180	1569-05-26	polonya-erken	toprak-kazanc	artis	29655	0	0	ad:Lutsk (Łuck)	UYUMLU	polonya-erken: gövde değişti
+KRONOLOJI_SINIR_LUBLIN_1569[2]	m-033182	1569-06-06	polonya-erken	toprak-kazanc	artis	70855	0	0	ad:Kiev	UYUMLU	polonya-erken: gövde değişti

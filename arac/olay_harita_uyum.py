@@ -45,6 +45,11 @@ from shapely.ops import unary_union          # noqa: E402
 GRUPLAR = {
     "rusya": r"^(rusya|moskova|sovyet-rusya|rusya-gecici-hukumet|novgorod.*|kiev.*|vladimir.*|tver.*|ryazan.*)$",
     "fransa": r"^(fransa.*|frank.*|fransiz.*|burgonya.*|bretanya.*|akitanya.*|normandiya.*|napoleon.*)$",
+    # 22.12.2026 EMRELİC: devletler.js kimlik/ad/künye taramasından kuruldu (belirsizlerde kapsandı)
+    "grup5": r"^(polonya.*|litvanya.*|lehistan|varsova-dukaligi|kongre-polonyasi|krakow-serbest-sehri|orta-litvanya|mazovya-dukaligi|buyuk-polonya-dukaligi|silezya-piast|gdansk-kral-sehri|kraliyet-prusyasi|kiev-knezligi-litvanya|galicya-volhinya|teuton-devleti|livonya-tarikati|prusya-dukaligi|pomeranya-dukaligi)$",
+    "grup7": r"^(venedik.*|napoli.*|papalik|milano-dukaligi|floransa|toskana.*|savoya|sardinya-piyemonte|italya.*|italyan-.*|siena|ferrara|modena.*|parma.*|piombino|sicilya-.*|vatikan|amalfi-cumhuriyeti|salerno-prensligi|benevento-papalik|sardinya-aragon|lombardiya-venedik|verona-.*|montferrat-markizligi|san-marino|euboea-negroponte|kefe-gazaria|galata-pera|girit-venedik|kibris-venedik|avignon-venaissin|gaeta-dukaligi|taranto-prensligi|rimini-malatesta|urbino-dukaligi|saluzzo-markizligi|lucca-.*|aversa-kontlugu|lombard-birligi|roma-komunu|bologna-komunu)$",
+    "grup9": r"^(ispanya.*|ispanyol.*|yeni-ispanya.*|portekiz.*|kastilya|aragon|navarra|granada|granada-ziriler|yeni-granada-valiligi|mayorka|murabitlar|muvahhidler|endulus-.*|leon-kralligi|barselona-kontlugu|fas-ispanyol-himayesi|toledo-zunnunler|zaragoza-hudiler|murcia-ibn-merdenis|sicilya-aragon|sardinya-aragon|sevilla-abbadiler|cid-valensiya|vizigot|valensiya-.*|makao-portekiz|gine-bissau)$",
+    "grup10": r"^(hollanda.*|isvec.*|danimarka.*|norvec.*|izlanda.*|norse-gronland|gronland-dan|feroe-adalari|batav-cumhuriyeti|habsburg-hollandasi|avusturya-hollandasi|flandre|brabant-dukaligi|liege-piskoposlugu|orange-prensligi|utrecht-piskoposlugu|frizya-ozgurlugu|friz-krallik|gelre-dukaligi|schleswig-holstein.*|danelaw|cape-hollanda|yeni-hollanda|yeni-isvec|luksemburg-hollanda-birligi)$",
 }
 
 

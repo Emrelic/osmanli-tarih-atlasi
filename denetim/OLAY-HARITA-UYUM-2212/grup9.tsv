@@ -1,0 +1,204 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR_EK16[31]	m-013222	1714-03-07	habsburg	antlasma	degisim	-59167	0	0	ad:Milano, Brüksel, Anvers (Antwe	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_GUNEY_G8[52]	m-010959	1535-04-17	yeni-ispanya	kurulus	degisim	462282	0		yok	UYUMLU	yeni-ispanya: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_GUNEY_G8[55]	m-011034	1539-01-01	yeni-ispanya	toprak-kazanc	artis	0			yok	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yeni-ispanya)
+KRONOLOJI_SINIR_GUNEY_G8[61]	m-011088	1542-11-20	ispanyol-peru	kurulus	degisim	678349	0		yok	UYUMLU	ispanyol-peru: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_GUNEY_G8[62]	m-011097	1543-02-21	habesistan	savas	degisim	0			ad:Bahır Dar	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habesistan,adal,portekiz)
+KRONOLOJI_SINIR_GUNEY_G8[65]	m-011162	1549-01-01	portekiz-brezilyasi	kurulus	degisim	85145	0		yok	UYUMLU	portekiz-brezilyasi: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AVRUPA_BATI[1]	m-007839	1297-09-12	portekiz	antlasma	degisim	0			ad:Lizbon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (portekiz,kastilya)
+KRONOLOJI_SINIR_AVRUPA_BATI[4]	m-010287	1497-09-17	ispanya	toprak-kazanc	artis	0			yok	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya,merini)
+KRONOLOJI_SINIR_AVRUPA_BATI[11]	m-011920	1598-05-02	fransa	antlasma	degisim	0			ad:İspanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,ispanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[15]	m-012706	1668-05-02	fransa	antlasma	degisim	3555	0	0	ad:Lille	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[16]	m-012785	1678-09-17	fransa	toprak-kazanc	artis	15226	0	0	ad:Besançon	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[25]	m-014410	1801-06-06	ispanya	toprak-kazanc	artis	1462	0	8	ad:Badajoz	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[36]	m-015622	1856-12-02	fransa-cumhuriyet	antlasma	degisim	0			ad:Bayonne	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa-cumhuriyet,ispanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[37]	m-015693	1860-04-26	ispanya	antlasma	degisim	0			yok	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya,fas)
+KRONOLOJI_SINIR_AVRUPA_BATI[39]	m-015766	1862-06-21	ispanya	antlasma	degisim	0			ad:Melîle (Melilla)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya,fas)
+KRONOLOJI_SINIR_AVRUPA_BATI[41]	m-015814	1864-09-29	ispanya	antlasma	degisim	0			ad:İspanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya,portekiz)
+KRONOLOJI_SINIR_AVRUPA_BATI[43]	m-015915	1868-07-11	fransa-cumhuriyet	antlasma	degisim	-1064	0	18	ad:Bayonne	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[46]	m-016473	1894-03-05	ispanya	antlasma	degisim	-133	0		yok	UYUMLU	ispanya: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AVRUPA_BATI[93]	m-011734	1583-11-06	hollanda	toprak-kazanc	artis	661	0	0	ad:Terneuzen	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[94]	m-011810	1591-01-01	hollanda	toprak-kazanc	artis	745	0	0	ad:Hulst	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[95]	m-011891	1596-08-18	ispanya	toprak-kazanc	artis	2235	0	0	ad:Hulst	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[96]	m-012470	1645-11-05	hollanda	toprak-kazanc	artis	837	0	0	ad:Hulst	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[101]	m-011108	1543-09-12	ispanya	antlasma	degisim	3990	0	0	ad:Roermond	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[102]	m-013094	1702-10-06	hollanda	isgal	degisim	0			ad:Roermond	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda,ispanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[104]	m-010846	1528-01-01	ispanya	toprak-kazanc	artis	8989	0	0	ad:Enschede	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[105]	m-011897	1597-01-01	hollanda	toprak-kazanc	artis	8410	0	0	ad:Enschede	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[124]	m-011272	1555-01-01	ispanya	toprak-kazanc	artis	4714	0	0	ad:Orbetello	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[125]	m-013127	1707-01-01	habsburg	toprak-kazanc	artis	15252	0	0	ad:Orbetello	UYUMSUZ	ispanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AFRIKA[4]	m-017750	1923-09-12	ingiliz-guney-rodezya	idari	degisim	18779	19	5028	ad:Britanya	UYUMSUZ	ingiliz-guney-rodezya: değişim olay yerinden 5028 km uzakta
+KRONOLOJI_SINIR_ASYA[19]	m-010391	1503-01-01	kocin	antlasma	degisim	2791	0		yok	UYUMLU	portekiz: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ASYA[20]	m-010716	1521-01-01	ace-sultanligi	kurulus	degisim	78457	0	0	ad:Banda Açe	UYUMLU	ace-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA[21]	m-010717	1521-01-01	samudra-pasai	yikilis	degisim	-18173	0	0	ad:Samudra Pasai	UYUMLU	samudra-pasai: bitti
+KRONOLOJI_SINIR_ASYA[35]	m-011535	1571-06-24	filipin-racaliklari	fetih	degisim	-162813	0	0	ad:Manila	UYUMLU	filipin-racaliklari: gövde değişti
+KRONOLOJI_SINIR_ASYA[49]	m-015703	1860-08-13	hollanda-dogu-hint	antlasma	degisim	23470	10	1	ad:Dili	UYUMLU (±10 gün)	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[83]	m-016737	1908-08-29	hollanda-dogu-hint	antlasma	degisim	-5768	0	1	ad:Dili	UYUMLU	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[87]	m-016945	1914-06-25	hollanda-dogu-hint	antlasma	degisim	-726	0	90	ad:Kupang	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[92]	m-017154	1916-08-17	hollanda-dogu-hint	antlasma	degisim	0			ad:Kupang	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda-dogu-hint,portekiz)
+KRONOLOJI_SINIR_AMERIKA[21]	m-014429	1802-07-15	ispanyol-peru	toprak-kazanc	artis	342039	0	0	ad:Borja (Maynas)	UYUMLU	ispanyol-peru: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[22]	m-014452	1803-07-07	ispanyol-peru	toprak-kazanc	artis	56561	0	0	ad:Guayaquil (Santiago de Guayaqu	UYUMLU	ispanyol-peru: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[4]	m-011843	1593-03-17	portekiz-seylani	son	degisim	10273	0	0	ad:Sitavaka (Avissawella)	UYUMLU	portekiz-seylani: başladı
+KRONOLOJI_SINIR_NOKTA3[5]	m-011901	1597-05-27	portekiz-seylani	antlasma	degisim	-94	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	portekiz-seylani: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[6]	m-012579	1656-05-12	hollanda-seylani	savas	degisim	10179	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	hollanda-seylani: başladı
+KRONOLOJI_SINIR_NOKTA3[7]	m-013003	1695-01-01	ispanya	isgal	degisim	315	0	0	ad:House of Taga (Tinian, Mariana	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[14]	m-016577	1899-02-12	almanya	antlasma	degisim	0			ad:House of Taga (Tinian, Mariana	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,ispanya)
+KRONOLOJI_SINIR_NOKTA2[8]	m-006840	1230-09-24	kastilya	birlesme	degisim	107944	0	0	ad:Zamora	UYUMLU	kastilya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[19]	m-010065	1479-01-19	ispanya	birlesme	degisim	473329	0	0	ad:Vic (Ausona / Osona)	UYUMLU	ispanya: başladı
+KRONOLOJI_SINIR_NOKTA2[28]	m-011707	1581-07-26	hollanda	bolunme	degisim	18598	0	0	ad:Haarlem	UYUMLU	hollanda: başladı
+KRONOLOJI_SINIR_NOKTA2[32]	m-012425	1642-08-26	hollanda-formosa	toprak-kayip	azalis	-3138	0	0	ad:San Salvador Kalesi, Heping Ad	UYUMLU	ispanyol-formosa: bitti
+KRONOLOJI_SINIR_NOKTA2[35]	m-012993	1694-02-06	portekiz-brezilyasi	toprak-kazanc	artis	44724	0	0	ad:Serra da Barriga (Cerca do Mac	UYUMLU	portekiz-brezilyasi: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[53]	m-014917	1822-09-07	brezilya-imparatorlugu	kurulus	degisim	2766073	0	0	ad:Serra da Barriga (Cerca do Mac	UYUMLU	brezilya-imparatorlugu: başladı
+KRONOLOJI_SINIR_NOKTA2[90]	m-016556	1898-06-12	filipin-malolos-cumhuriyeti	kurulus	degisim	0			ad:Malolos	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (filipin-malolos-cumhuriyeti,ispanyol-filipinler)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[43]	m-007149	1250-04-05	merini	toprak-kazanc	artis	14479	0	0	ad:Fas (Fez)	UYUMLU	merini: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[126]	m-018624	1956-04-05	fas-ispanyol-himayesi	son	degisim	-6754	0	0	ad:Nador	UYUMLU	fas-ispanyol-himayesi: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[134]	m-018636	1958-04-01	fas-krallik	antlasma	degisim	-36355	9	0	ad:Cabo Juby (Tarfaya)	UYUMLU (±9 gün)	ispanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[168]	m-018674	1961-12-19	hindistan-cumhuriyeti	isgal	degisim	21221	0	0	ad:Goa	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[229]	m-018741	1974-09-10	gine-bissau	kurulus	degisim	32834	0	0	ad:Bissav (Bissau)	UYUMLU	gine-bissau: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[241]	m-018754	1975-11-11	angola	kurulus	degisim	1187670	0	0	ad:Luanda	UYUMLU	angola: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[244]	m-018757	1975-12-07	endonezya-dogu-timor	isgal	degisim	19616	0	0	ad:Dili	UYUMLU	endonezya-dogu-timor: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[245]	m-018758	1976-02-26	tiris-el-garbiyye	siyaset	degisim	267	0	0	ad:La Agüera (La Güera)	UYUMLU	tiris-el-garbiyye: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[246]	m-018759	1976-04-14	tiris-el-garbiyye	antlasma	degisim	34008	0	0	ad:La Agüera (La Güera)	UYUMLU	tiris-el-garbiyye: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[338]	m-018875	1999-12-20	cin-halk-cumhuriyeti	antlasma	degisim	2147	0	0	ad:Makao (Macau)	UYUMLU	cin-halk-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[0]	m-004660	1062-01-14	murabitlar	toprak-kazanc	artis	47029	0	0	ad:Merakeş	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[2]	m-005619	1145-06-23	muvahhidler	toprak-kazanc	artis	5906	0	0	ad:Tilimsân	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[3]	m-005630	1146-06-12	muvahhidler	toprak-kazanc	artis	0			ad:Fas (Fez)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (muvahhidler,murabitlar)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[4]	m-005644	1147-03-23	muvahhidler	toprak-kazanc	artis	132741	0	0	ad:Merakeş	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[5]	m-005714	1152-04-08	muvahhidler	toprak-kazanc	artis	34962	0	0	ad:Konstantin	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[12]	m-006842	1230-11-09	hafsi	toprak-kazanc	artis	35951	0	0	ad:Konstantin	UYUMLU	hafsi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[17]	m-005620	1145-06-24	muvahhidler	toprak-kazanc	artis	26940	0	0	ad:Vecde (Oujda)	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[18]	m-006891	1235-01-01	zeyyani	toprak-kazanc	artis	52159	0	0	ad:Oran, Vecde (Oujda)	UYUMLU	zeyyani: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[89]	m-005841	1164-01-01	aragon	toprak-kazanc	artis	30382	0	0	ad:Barselona, Lleida	UYUMLU	aragon: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[95]	m-005793	1159-01-23	muvahhidler	toprak-kazanc	artis	91909	0	92	ad:Sfaks, Trablus	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[96]	m-006801	1229-01-01	hafsi	toprak-kazanc	artis	71080	0	8	ad:Cerbe (Djerba)	UYUMLU	hafsi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[97]	m-005645	1147-03-23	murabitlar	toprak-kayip	azalis	-190948	0	0	ad:Cezayir	UYUMLU	murabitlar: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[99]	m-004870	1080-06-22	murabitlar	toprak-kazanc	artis	19467	0	0	ad:Oran	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[105]	m-006193	1190-02-08	muvahhidler	toprak-kayip	azalis	0			ad:Sfaks	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (muvahhidler)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[106]	m-006460	1206-01-01	muvahhidler	toprak-kazanc	artis	0			ad:Sfaks	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (muvahhidler)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[107]	m-006779	1228-01-01	muvahhidler	toprak-kayip	azalis	-159077	0	17	ad:Sfaks	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[108]	m-005803	1160-01-12	muvahhidler	toprak-kazanc	artis	39793	-11	0	ad:Cerbe (Djerba)	UYUMLU (±11 gün)	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[191]	m-006841	1230-09-24	kastilya	toprak-kazanc	artis	107944	0	0	ad:Badajoz, León	UYUMLU	kastilya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[192]	m-005635	1147-01-01	muvahhidler	toprak-kazanc	artis	30238	0	0	ad:Badajoz	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[193]	m-006781	1228-01-01	leon-kralligi	toprak-kazanc	artis	30199	0	0	ad:Badajoz	UYUMLU	leon-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[194]	m-005917	1172-01-01	muvahhidler	toprak-kazanc	artis	29544	0	0	ad:Jaén	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[195]	m-006805	1229-01-01	muvahhidler	toprak-kayip	azalis	-50655	0	176	ad:Cebelitarık (Gibraltar)	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[318]	m-007679	1282-08-30	sicilya-aragon	toprak-kazanc	artis	25793	0	0	ad:Mazara del Vallo, Taormina	UYUMLU	sicilya-aragon: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[319]	m-014804	1816-12-01	sicilya-aragon	toprak-kayip	azalis	-25907	0	0	ad:Mazara del Vallo	UYUMLU	sicilya-aragon: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[391]	m-004913	1085-01-01	kastilya	toprak-kazanc	artis	8198	0	0	ad:Simancas	UYUMLU	kastilya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[392]	m-010066	1479-01-19	ispanya	toprak-kazanc	artis	473329	0	0	ad:Simancas	UYUMLU	ispanya: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[398]	m-014805	1816-12-01	napoli	toprak-kazanc	artis	25879	0	0	ad:Taormina	UYUMLU	napoli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[404]	m-005137	1101-01-01	aragon	toprak-kazanc	artis	7798	0	0	ad:Barbastro	UYUMLU	aragon: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[405]	m-010067	1479-01-19	ispanya	toprak-kazanc	artis	473329	0	0	ad:Barbastro	UYUMLU	ispanya: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[418]	m-005455	1130-01-01	muvahhidler	toprak-kazanc	artis	4175	0	0	ad:Mamûra (Mehdiye)	UYUMLU	muvahhidler: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[419]	m-007472	1269-01-01	muvahhidler	toprak-kayip	azalis	-46939	0	152	ad:Mamûra (Mehdiye)	UYUMLU	muvahhidler: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[422]	m-004429	1037-01-01	kastilya	toprak-kazanc	artis	9391	0	0	ad:Santiago de Compostela	UYUMLU	kastilya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[423]	m-004666	1063-01-01	galicia-kralligi	toprak-kazanc	artis	9334	0	0	ad:Santiago de Compostela	UYUMLU	galicia-kralligi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[424]	m-004753	1071-01-01	kastilya	toprak-kazanc	artis	9391	0	0	ad:Santiago de Compostela	UYUMLU	kastilya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[429]	m-004985	1090-03-06	murabitlar	toprak-kazanc	artis	1798	0	0	ad:Málaga	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[430]	m-005646	1147-03-23	muvahhidler	toprak-kazanc	artis	132741	0	0	ad:Málaga	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[431]	m-006549	1212-01-01	muvahhidler	toprak-kayip	azalis	-1711	0	0	ad:Málaga	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[432]	m-006960	1238-05-12	granada	toprak-kazanc	artis	14053	0	0	ad:Málaga	UYUMLU	granada: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[152]	m-006464	1206-01-01	muvahhidler	toprak-kazanc	artis	-4632	0	0	ad:Mehdiye	UYUMLU	ganiyeler: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[184]	m-005799	1160-01-01	muvahhidler	toprak-kazanc	artis	39793	0	0	ad:Gabes	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[199]	m-011334	1558-01-01	portekiz	toprak-kazanc	artis	-21	0	0	ad:Malé	UYUMLU	maldivler-sultanligi: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[200]	m-011571	1573-05-03	maldivler-sultanligi	toprak-kazanc	artis	21	0	0	ad:Malé	UYUMLU	maldivler-sultanligi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[265]	m-003757	0955-01-01	endulus-emevi	toprak-kazanc	artis	20856	0	0	ad:Tilimsan	UYUMLU	endulus-emevi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[266]	m-003771	0958-03-25	fatimi	toprak-kazanc	artis	20826	0	0	ad:Tilimsan	UYUMLU	fatimi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[273]	m-004815	1076-01-01	murabitlar	toprak-kazanc	artis	107011	0	0	ad:Kumbî Sâlih (Gāne)	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[274]	m-004958	1087-04-08	murabitlar	toprak-kayip	azalis	-107726	0	0	ad:Kumbî Sâlih (Gāne)	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[277]	m-005794	1159-01-23	muvahhidler	toprak-kazanc	artis	91909	0	0	ad:Kafsa	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[278]	m-005804	1160-01-12	muvahhidler	toprak-kazanc	artis	-4632	0	0	ad:Mehdiye	UYUMLU	norman-ifrikiye: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[279]	m-006168	1188-03-02	ganiyeler	toprak-kazanc	artis	4632	0	0	ad:Mehdiye	UYUMLU	ganiyeler: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[281]	m-006782	1228-01-01	hafsi	toprak-kazanc	artis	88542	0	0	ad:Gabes	UYUMLU	hafsi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[383]	m-010929	1534-01-01	portekiz	toprak-kazanc	artis	-8536	0	0	ad:Thane	UYUMLU	gucerat-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[384]	m-013499	1737-04-01	maratha	toprak-kazanc	artis	9483	0	0	ad:Thane	UYUMLU	maratha: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[408]	m-005790	1159-01-01	muvahhidler	toprak-kazanc	artis	565	0	0	ad:Kartaca (Carthage)	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[409]	m-006825	1229-12-01	hafsi	toprak-kazanc	artis	689	0	0	ad:Kartaca (Carthage)	UYUMLU	hafsi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[416]	m-010791	1525-01-01	yeni-ispanya-ilk-donem	toprak-kazanc	artis	0			ad:Tilantongo	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yeni-ispanya-ilk-donem)
+KRONOLOJI_SINIR_DOGU_500_1281[417]	m-010960	1535-04-17	yeni-ispanya	toprak-kazanc	artis	462282	0	0	ad:Tilantongo	UYUMLU	yeni-ispanya: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[418]	m-014896	1821-09-27	meksika	toprak-kazanc	artis	2191913	0	0	ad:Tilantongo	UYUMLU	meksika: başladı
+KRONOLOJI_SINIR_ZINCIR_AVRUPA_H[27]	m-004451	1039-01-01	zaragoza-hudiler	kurulus	degisim	21237	0	0	ad:Zaragoza	UYUMLU	zaragoza-hudiler: başladı
+KRONOLOJI_SINIR_ZINCIR_AVRUPA_H[33]	m-005242	1110-01-01	zaragoza-hudiler	son	degisim	-21237	0	0	ad:Zaragoza	UYUMLU	zaragoza-hudiler: bitti
+KRONOLOJI_SINIR_AKDENIZ3[3]	m-004300	1023-01-01	sevilla-abbadiler	siyaset	degisim	4612	0	0	ad:Sevilla	UYUMLU	sevilla-abbadiler: başladı
+KRONOLOJI_SINIR_AKDENIZ3[4]	m-004995	1091-01-01	murabitlar	siyaset	degisim	39257	0	79	ad:Sevilla	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[5]	m-005657	1148-01-01	muvahhidler	siyaset	degisim	15294	0	0	ad:Sevilla	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[6]	m-004996	1091-01-01	murabitlar	siyaset	degisim	39257	0	0	ad:Kurtuba (Córdoba)	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[7]	m-005658	1148-01-01	muvahhidler	siyaset	degisim	15294	0	0	ad:Kurtuba (Córdoba)	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[8]	m-006783	1228-01-01	muvahhidler	siyaset	degisim	-159077	0	0	ad:Kurtuba (Córdoba)	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[9]	m-004212	1013-01-01	granada-ziriler	siyaset	degisim	11045	0	0	ad:Granada	UYUMLU	granada-ziriler: başladı
+KRONOLOJI_SINIR_AKDENIZ3[10]	m-004992	1090-09-08	murabitlar	siyaset	degisim	10905	0	0	ad:Granada	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[11]	m-004294	1022-01-01	endulus-tavaif	siyaset	degisim	20875	0	0	ad:Murcia	UYUMLU	endulus-tavaif: başladı
+KRONOLOJI_SINIR_AKDENIZ3[12]	m-004997	1091-01-01	murabitlar	siyaset	degisim	39257	0	0	ad:Murcia	UYUMLU	murabitlar: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[13]	m-005636	1147-01-01	murcia-ibn-merdenis	siyaset	degisim	31896	0	0	ad:Murcia	UYUMLU	murcia-ibn-merdenis: başladı
+KRONOLOJI_SINIR_AKDENIZ3[14]	m-005919	1172-01-01	muvahhidler	siyaset	degisim	29544	0	0	ad:Murcia	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[15]	m-006784	1228-01-01	muvahhidler	siyaset	degisim	-159077	0	0	ad:Murcia	UYUMLU	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_AKDENIZ3[16]	m-005029	1094-01-01	endulus-tavaif	siyaset	degisim	0			ad:Valensiya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (endulus-tavaif)
+KRONOLOJI_SINIR_AKDENIZ3[17]	m-005637	1147-01-01	murcia-ibn-merdenis	siyaset	degisim	31896	0	0	ad:Valensiya	UYUMLU	murcia-ibn-merdenis: başladı
+KRONOLOJI_SINIR_AKDENIZ3[18]	m-005701	1151-01-01	murcia-ibn-merdenis	siyaset	degisim	-11021	0	0	ad:Valensiya	UYUMLU	murcia-ibn-merdenis: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[2]	m-012323	1634-01-01	hollanda	toprak-kazanc	artis	440	0	1	ad:Willemstad	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[5]	m-012728	1670-07-18	ingiltere	antlasma	degisim	345	0	0	ad:George Town (Cayman)	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[7]	m-013750	1763-02-10	ingiltere	antlasma	degisim	-141305	0	0	ad:Roseau	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[11]	m-014975	1826-01-14	sili-cumhuriyeti	toprak-kazanc	artis	14091	0	0	ad:Castro (Chiloé)	UYUMLU	sili-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[12]	m-013632	1750-01-01	ispanya	toprak-kazanc	artis	14547	0	0	ad:San Juan Bautista (Juan Fernán	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[29]	m-010857	1528-10-20	ispanya	toprak-kazanc	artis	1672	0	0	ad:Utrecht	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[31]	m-011107	1543-09-07	ispanya	toprak-kazanc	artis	1968	0	0	ad:Nijmegen, Arnhem	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[33]	m-011801	1590-03-04	hollanda	toprak-kazanc	artis	1857	0	0	ad:Breda	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[34]	m-011861	1594-07-22	hollanda	toprak-kazanc	artis	8589	0	0	ad:Groningen	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[35]	m-012232	1625-06-05	ispanya	toprak-kayip	azalis	2911	0	0	ad:Breda	UYUMSUZ	ispanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[36]	m-012264	1629-09-14	hollanda	toprak-kayip	azalis	2569	0	0	ad:'s-Hertogenbosch	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[37]	m-012369	1637-10-10	hollanda	toprak-kazanc	artis	2057	0	0	ad:Breda	UYUMLU	hollanda: gövde değişti
+KRONOLOJI_SINIR_BENELUX[38]	m-012707	1668-05-02	fransa	toprak-kayip	azalis	3555	0	0	ad:Tournai	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[41]	m-012786	1678-09-17	fransa	toprak-kayip	azalis	15226	0	0	ad:Ypres	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[42]	m-012851	1684-06-07	fransa	toprak-kayip	azalis	7844	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[43]	m-012967	1691-04-10	fransa	toprak-kayip	azalis	4410	0	0	ad:Mons	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[44]	m-012986	1692-06-30	fransa	toprak-kayip	azalis	1587	0	0	ad:Namur	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[45]	m-013013	1695-09-05	ispanya	toprak-kazanc	artis	2295	0	0	ad:Namur	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[46]	m-013035	1697-09-20	ispanya	toprak-kazanc	artis	9525	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[47]	m-013161	1709-09-03	ispanya	toprak-kazanc	artis	3354	0	0	ad:Tournai	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[48]	m-013223	1714-03-07	avusturya-hollandasi	antlasma	degisim	33718	0	0	ad:Brüksel, Anvers (Antwerpen), G	UYUMLU	avusturya-hollandasi: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[19]	m-001562	0480-01-01	vizigot	isgal	degisim	894	0	0	ad:Marsilya	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[20]	m-001620	0510-01-01	dogu-got	isgal	degisim	898	0	0	ad:Marsilya	UYUMLU	dogu-got: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[139]	m-001444	0418-01-01	vizigot	isgal	degisim	61707	0	0	ad:Bordo, Poitiers, Périgueux	UYUMLU	vizigot: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[141]	m-001615	0507-01-01	frank	isgal	degisim	424880	0	51	ad:Bordo, Poitiers, Périgueux	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[168]	m-001616	0507-01-01	vizigot	isgal	degisim	424880	0	0	ad:Écija (İsticce)	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[169]	m-002443	0711-01-01	emevi	isgal	degisim	344992	0	0	ad:Écija (İsticce)	UYUMLU	emevi: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[171]	m-002671	0756-05-15	endulus-emevi	siyaset	degisim	299910	0	0	ad:Écija (İsticce)	UYUMLU	endulus-emevi: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[172]	m-004384	1031-01-01	__BOSLUK__	siyaset	degisim	-193196	0	0	ad:Écija (İsticce)	UYUMLU	endulus-emevi: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[176]	m-001617	0507-01-01	vizigot	isgal	degisim	424880	0	0	ad:Lagos (Algarve)	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[177]	m-002444	0711-01-01	emevi	isgal	degisim	344992	0	0	ad:Lagos (Algarve)	UYUMLU	emevi: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[179]	m-002672	0756-05-15	endulus-emevi	siyaset	degisim	299910	0	0	ad:Lagos (Algarve)	UYUMLU	endulus-emevi: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[180]	m-004385	1031-01-01	__BOSLUK__	siyaset	degisim	-193196	0	0	ad:Lagos (Algarve)	UYUMLU	endulus-emevi: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[184]	m-001618	0507-01-01	vizigot	isgal	degisim	424880	0	0	ad:Vigo, Porto, León, Santander, 	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[185]	m-002445	0711-01-01	__BOSLUK__	isgal	degisim	-474499	0	0	ad:Vigo, Porto, León, Santander, 	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[186]	m-002446	0711-01-01	emevi	isgal	degisim	344992	0	0	ad:Uclés, Consuegra, Lleida, Tort	UYUMLU	emevi: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[189]	m-002673	0756-05-15	endulus-emevi	siyaset	degisim	299910	0	0	ad:Uclés, Consuegra, Lleida, Tort	UYUMLU	endulus-emevi: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[190]	m-004386	1031-01-01	__BOSLUK__	siyaset	degisim	-193196	0	0	ad:Uclés, Consuegra, Saguntum (Sa	UYUMLU	endulus-emevi: bitti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[0]	m-001517	0462-01-01	vizigot	isgal	degisim	3621	0	0	ad:Narbonne	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[1]	m-002497	0719-01-01	emevi	isgal	degisim	3407	0	0	ad:Narbonne	UYUMLU	emevi: gövde değişti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[6]	m-002003	0624-01-01	vizigot	toprak-kazanc	artis	22269	0	0	ad:Cartagena	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[7]	m-002448	0711-01-01	__BOSLUK__	isgal	degisim	-474499	0	0	ad:Cartagena	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[8]	m-011360	1559-02-02	portekiz-hindistani-goa	fetih	degisim	191	0	0	ad:Daman	UYUMLU	portekiz-hindistani-goa: gövde değişti
+OLAYLAR_2S_0919[85]	m-016324	1885-02-14	portekiz-angola	antlasma	degisim	12587	0	0	ad:Soyo	UYUMLU	portekiz-angola: gövde değişti
+OLAYLAR_ORTACAG_IBERYA_MAGRIB[45]	m-004619	1058-02-28	sevilla-abbadiler	toprak-kazanc	artis	1350	0	0	ad:Cezîretülhadrâ (Algeciras)	UYUMLU	sevilla-abbadiler: gövde değişti
+OLAYLAR_ORTACAG_IBERYA_MAGRIB[48]	m-004693	1065-11-10	toledo-zunnunler	toprak-kazanc	artis	11071	0	0	ad:Valensiya	UYUMLU	toledo-zunnunler: gövde değişti
+OLAYLAR_ORTACAG_IBERYA_MAGRIB[51]	m-004923	1085-05-08	kastilya	toprak-kayip	azalis	-15729	0	0	ad:Toledo	UYUMLU	toledo-zunnunler: bitti
+OLAYLAR_ORTACAG_IBERYA_MAGRIB[55]	m-005037	1094-06-15	cid-valensiya	fetih	degisim	11070	0	0	ad:Valensiya	UYUMLU	cid-valensiya: başladı
+OLAYLAR_ORTACAG_IBERYA_MAGRIB[57]	m-005162	1102-05-05	murabitlar	fetih	degisim	11135	0	0	ad:Valensiya	UYUMLU	murabitlar: gövde değişti
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[150]	m-006797	1228-06-29	hafsi	toprak-kazanc	artis	8867	0	0	ad:Tunus	UYUMLU	hafsi: gövde değişti
+OLAYLAR_2S1019[34]	m-008356	1344-03-26	kastilya		degisim	1314	0	0	ad:Cezîretülhadrâ (Algeciras)	UYUMLU	kastilya: gövde değişti
+OLAYLAR_LAB19_2S_P2[2]	m-007695	1283-06-08	sicilya-aragon	savas	degisim	258	0	0	ad:Malta	UYUMLU	sicilya-aragon: gövde değişti
+OLAYLAR_LAB19_2S_P6[21]	m-012532	1650-01-01	umman	toprak-kayip	azalis	10178	0	0	ad:Maskat	UYUMSUZ	umman: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_LAB19_2S_P6[22]	m-012436	1643-01-01	umman	toprak-kayip	azalis	10725	0	0	ad:Suhâr (Sohar)	UYUMSUZ	umman: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_LAB19_BOS_1119_F[1]	m-012803	1680-08-21	yeni-ispanya	savas	degisim	-79938	-11	0	ad:Santa Fe	UYUMLU (±11 gün)	yeni-ispanya: gövde değişti
+OLAYLAR_FRANSA_KONTROL_1027[50]	m-012617	1659-11-07	fransa	toprak-kazanc	artis	5262	0	0	ad:Perpignan	UYUMLU	fransa: gövde değişti
+OLAYLAR_FRANSA_KONTROL_1027[51]	m-012618	1659-11-07	fransa	toprak-kazanc	artis	5262	0	0	ad:Arras	UYUMLU	fransa: gövde değişti
+OLAYLAR_FRANSA_KONTROL_1027[52]	m-014262	1795-07-22	ispanya	toprak-kazanc	artis	-40588	0	0	ad:Santo Domingo	UYUMSUZ	ispanya: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_NAPOLYON_ITALYA_1028[56]	m-007693	1283-01-01	sicilya-aragon	isgal	degisim	3515	0	0	ad:Reggio Calabria	UYUMLU	sicilya-aragon: gövde değişti
+OLAYLAR_NAPOLYON_ITALYA_1028[57]	m-007904	1302-08-31	napoli	toprak-kayip	azalis	3521	0	0	ad:Reggio Calabria	UYUMSUZ	napoli: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_IBERYA_1115C[0]	m-016027	1873-02-11	ispanya-cumhuriyet-1	kurulus	degisim	0			ad:Madrid	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya)
+KRONOLOJI_SINIR_IBERYA_1115C[1]	m-016061	1874-12-29	ispanya	son	degisim	0			ad:Madrid	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya)
+KRONOLOJI_SINIR_IBERYA_1115C[2]	m-017861	1931-04-14	ispanya-cumhuriyet-2	kurulus	degisim	0			ad:Madrid	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ispanya)
+KRONOLOJI_SINIR_IBERYA_1115C[3]	m-018048	1939-04-01	ispanya	son	degisim	236377	0	0	ad:Madrid, Barselona, Mayorka (Pa	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_IBERYA_1115C[4]	m-016780	1910-10-05	portekiz-cumhuriyet	kurulus	degisim	0			ad:Lizbon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (portekiz)
+KRONOLOJI_SINIR_IBERYA_1115C[5]	m-017808	1926-05-28	portekiz	son	degisim	0			ad:Lizbon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (portekiz)
+OLAYLAR_GEZGINLER[73]	m-010396	1503-01-06	ispanya	kesif	degisim	16315	-5		yok	UYUMLU (±5 gün)	ispanya: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)

@@ -1,0 +1,133 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+KRONOLOJI_SINIR_AVRUPA_BATI[8]	m-010980	1536-01-22	isvicre	toprak-kazanc	artis	3273	-21	29	ad:Bern	UYUMLU (±21 gün)	isvicre: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[9]	m-011425	1564-10-30	isvicre	antlasma	degisim	0			ad:Chambéry	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (isvicre,savoya)
+KRONOLOJI_SINIR_AVRUPA_BATI[12]	m-011973	1601-01-17	fransa	toprak-kazanc	artis	-11163	-16	149	ad:Lyon	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[18]	m-013656	1752-08-02	isvicre	antlasma	degisim	0			ad:Milano	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (isvicre,milano-dukaligi)
+KRONOLOJI_SINIR_AVRUPA_BATI[19]	m-013718	1760-03-24	sardinya-piyemonte	antlasma	degisim	0			ad:Torino	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sardinya-piyemonte,fransa)
+KRONOLOJI_SINIR_AVRUPA_BATI[21]	m-014205	1792-11-27	fransa-cumhuriyet	toprak-kazanc	artis	-4224	0	19	ad:Cenevre	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[23]	m-014322	1797-10-10	isvicre	toprak-kayip	azalis	0			ad:Chiavenna	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (isvicre,milano-dukaligi)
+KRONOLOJI_SINIR_AVRUPA_BATI[26]	m-014431	1802-09-11	fransa-cumhuriyet	toprak-kazanc	artis	10023	28	211	ad:Paris	UYUMLU (±28 gün)	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[31]	m-014799	1816-03-16	isvicre	antlasma	degisim	-419	0	3	ad:Cenevre	UYUMLU	isvicre: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[38]	m-015731	1861-03-07	sardinya-piyemonte	antlasma	degisim	1308	0	28	ad:Torino	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[50]	m-017368	1918-11-03	italya	ateskes	degisim	25453	0	222	ad:Viyana	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[54]	m-017512	1920-01-01	italya	toprak-kazanc	artis	-1785	0	311	ad:İtalya	UYUMSUZ	italya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[55]	m-017513	1920-01-01	italya	antlasma	degisim	-1785	0	311	ad:İtalya	UYUMSUZ	italya: değişim olay yerinden 311 km uzakta
+KRONOLOJI_SINIR_AVRUPA_BATI[57]	m-017602	1920-11-12	italya	antlasma	degisim	3276	0	116	ad:İtalya	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[60]	m-008001	1311-07-13	visconti	kurulus	degisim	4700	0	0	ad:Milano	UYUMLU	visconti: başladı
+KRONOLOJI_SINIR_AVRUPA_BATI[65]	m-008373	1346-01-01	visconti	toprak-kazanc	artis	5252	0	0	ad:Parma	UYUMLU	visconti: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[72]	m-008995	1395-05-11	milano-dukaligi	kurulus	degisim	44600	0	0	ad:Milano	UYUMLU	milano-dukaligi: başladı
+KRONOLOJI_SINIR_AVRUPA_BATI[73]	m-009150	1404-01-01	venedik	toprak-kazanc	artis	5084	0	0	ad:Belluno	UYUMLU	venedik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[74]	m-009155	1404-04-08	della-scala	toprak-kazanc	artis	-2897	0	0	ad:Verona	UYUMLU	milano-dukaligi: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[76]	m-009180	1405-11-17	venedik	toprak-kazanc	artis	6935	0	0	ad:Padova	UYUMLU	venedik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[78]	m-010528	1512-06-24	graubunden	toprak-kazanc	artis	10465	0	0	ad:Sondrio	UYUMLU	graubunden: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[79]	m-011122	1545-08-16	parma	kurulus	degisim	10597	0	0	ad:Piacenza	UYUMLU	parma: başladı
+KRONOLOJI_SINIR_AVRUPA_BATI[81]	m-014167	1791-09-14	fransa	toprak-kazanc	artis	6372	0	0	ad:Carpentras	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[84]	m-008152	1328-01-01	lucca-cumhuriyeti	toprak-kayip	azalis	-2443	0	0	ad:Lucca	UYUMLU	lucca-cumhuriyeti: bitti
+KRONOLOJI_SINIR_AVRUPA_BATI[85]	m-008328	1342-01-01	piza	toprak-kazanc	artis	2446	0	0	ad:Lucca	UYUMLU	piza: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[86]	m-008651	1369-01-01	lucca-cumhuriyeti	kurulus	degisim	2443	0	0	ad:Lucca	UYUMLU	lucca-cumhuriyeti: başladı
+KRONOLOJI_SINIR_AVRUPA_BATI[87]	m-014359	1799-01-01	fransa-cumhuriyet	toprak-kayip	azalis	-2443	0	0	ad:Lucca	UYUMLU	lucca-cumhuriyeti: bitti
+KRONOLOJI_SINIR_AVRUPA_BATI[88]	m-015421	1847-10-04	toskana	toprak-kazanc	artis	2457	0	0	ad:Lucca	UYUMLU	toskana: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[89]	m-015664	1859-06-04	sardinya-piyemonte	toprak-kazanc	artis	21591	0	0	ad:Milano	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[90]	m-015687	1860-03-22	sardinya-piyemonte	birlesme	degisim	18263	0	0	ad:Floransa	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[91]	m-015857	1866-10-03	italya	antlasma	degisim	19819	0	1	ad:Belluno	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[109]	m-008185	1331-01-01	venedik	toprak-kazanc	artis	2154	0	0	ad:Pula (Pola)	UYUMLU	venedik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[110]	m-017372	1918-11-05	italya	isgal	degisim	25453	-2	34	ad:Pula (Pola)	UYUMLU (±2 gün)	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[111]	m-018537	1947-09-15	yugoslavya-federal	toprak-kazanc	artis				ad:Pula (Pola)	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_AVRUPA_BATI[119]	m-010346	1500-04-14	isvicre	toprak-kazanc	artis	773	0	0	ad:Bellinzona	UYUMLU	isvicre: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[120]	m-010390	1503-01-01	isvicre	toprak-kazanc	artis	4663	0	0	ad:Locarno	UYUMLU	isvicre: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[121]	m-010519	1512-01-01	isvicre	toprak-kazanc	artis	762	0	0	ad:Lugano	UYUMLU	isvicre: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[123]	m-014457	1804-01-01	fransa-cumhuriyet	toprak-kazanc	artis	-1926	0	0	ad:Piombino	UYUMLU	piombino: bitti
+KRONOLOJI_SINIR_AVRUPA_BATI[124]	m-011272	1555-01-01	ispanya	toprak-kazanc	artis	4714	0	0	ad:Orbetello	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[126]	m-013477	1736-01-01	napoli	toprak-kazanc	artis	4466	0	0	ad:Orbetello	UYUMLU	napoli: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[127]	m-014396	1801-01-01	fransa-cumhuriyet	antlasma	degisim	4524	0	0	ad:Orbetello	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[129]	m-013615	1748-01-01	parma	antlasma	degisim	2064	0	0	ad:Guastalla	UYUMLU	parma: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[130]	m-015432	1848-01-08	ferrara	toprak-kazanc	artis	-2064	0	0	ad:Guastalla	UYUMLU	parma: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[132]	m-010509	1511-01-01	habsburg	toprak-kazanc	artis	-3094	0	0	ad:Gradisca d'Isonzo	UYUMLU	venedik: gövde değişti
+KRONOLOJI_SINIR_ORTADOGU[6]	m-016851	1912-10-18	italya	antlasma	degisim	776846	0	168	ad:Torino	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[18]	m-017771	1924-01-27	italya	antlasma	degisim	1705	0	0	ad:Fiume (Rijeka)	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[19]	m-017835	1929-02-11	vatikan	kurulus	degisim	0			ad:Vatikan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (italya)
+KRONOLOJI_SINIR_NOKTA3[27]	m-018517	1946-06-18	italya-cumhuriyeti	siyaset	degisim	-741	0	103	ad:Fiume (Rijeka)	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[28]	m-017499	1919-09-12	carnaro-naiplik	isgal	degisim	1630	0	0	ad:Fiume (Rijeka)	UYUMLU	carnaro-naiplik: başladı
+KRONOLOJI_SINIR_NOKTA3[29]	m-010264	1494-11-09	piza-ikinci-cumhuriyet	kurulus	degisim	3398	0	0	ad:Pisa	UYUMLU	piza-ikinci-cumhuriyet: başladı
+KRONOLOJI_SINIR_NOKTA3[30]	m-010486	1509-06-08	floransa	siyaset	degisim	3398	0	0	ad:Pisa	UYUMLU	floransa: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[0]	m-004560	1051-07-05	papalik	toprak-kazanc	artis	4405	0	0	ad:Benevento	UYUMLU	papalik: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[1]	m-004831	1076-12-13	apulya-dukaligi	toprak-kayip	azalis	-920	0	0	ad:Salerno	UYUMLU	salerno-prensligi: bitti
+KRONOLOJI_SINIR_NOKTA2[2]	m-005424	1128-01-01	sicilya-kralligi	antlasma	degisim	-23742	0	1	ad:Salerno	UYUMLU	apulya-dukaligi: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[56]	m-015706	1860-09-03	italya	toprak-kayip	azalis	9871	11	198	ad:Benevento	UYUMLU (±11 gün)	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[57]	m-015713	1860-10-21	sardinya-piyemonte	toprak-kazanc	artis	13965	0	0	ad:Salerno	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[76]	m-018454	1945-04-28	italya	son	degisim	62339	0	0	ad:Salo	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[3]	m-017964	1936-06-01	italyan-dogu-afrikasi	isgal	degisim	1313646	0	0	ad:Addis	UYUMLU	italyan-dogu-afrikasi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[4]	m-017965	1936-06-01	italyan-dogu-afrikasi	birlesme	degisim	1313646	0	0	ad:Asmara	UYUMLU	italyan-dogu-afrikasi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[13]	m-018050	1939-04-07	arnavutluk-italyan-koruma	isgal	degisim	-27167	0	0	ad:Draç	UYUMLU	arnavutluk-bagimsiz: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[24]	m-018151	1941-02-25	somali-ingiliz-askeri-idaresi	isgal	degisim	-225623	0	0	ad:Mogadişu	UYUMLU	italyan-dogu-afrikasi: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[25]	m-018152	1941-02-25	somali-ingiliz-askeri-idaresi	isgal	degisim	503629	0	0	ad:Kısmâyû	UYUMLU	somali-ingiliz-askeri-idaresi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[26]	m-018160	1941-04-01	eritre-ingiliz-askeri-idaresi	isgal	degisim	108621	0	0	ad:Asmara	UYUMLU	eritre-ingiliz-askeri-idaresi: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[30]	m-018217	1941-11-27	habesistan	son	degisim	812489	3	0	ad:Gondar	UYUMLU (±3 gün)	habesistan: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[32]	m-018269	1943-01-23	libya-ingiliz-askeri-idaresi	isgal	degisim	715821	0	0	ad:Trablus	UYUMLU	libya-ingiliz-askeri-idaresi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[33]	m-018289	1943-09-08	arnavutluk-alman-himayesi	isgal	degisim	-62333	15	164	ad:Draç	UYUMLU (±15 gün)	italya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[61]	m-018518	1946-06-18	italya-cumhuriyeti	siyaset	degisim	-741	0	184	ad:Roma	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[72]	m-018538	1947-09-15	yugoslavya-federal	antlasma	degisim	-6027	0	1	ad:Zadar (Zara)	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[73]	m-018539	1947-09-15	yunanistan	toprak-kayip	azalis	-2515	0	0	ad:Rodos	UYUMLU	oniki-ada-italyan: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[78]	m-007518	1272-01-01	sicilya-kralligi	toprak-kazanc	artis	6351	0	0	ad:Draç	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[79]	m-005737	1155-01-01	papalik	toprak-kazanc	artis	7071	0	0	ad:Roma	UYUMLU	papalik: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[80]	m-005530	1137-01-01	sicilya-kralligi	toprak-kazanc	artis	1852	0	0	ad:Napoli	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[81]	m-004983	1090-03-06	sicilya-kralligi	toprak-kazanc	artis	333	0	0	ad:Malta	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[82]	m-005287	1115-01-01	floransa	toprak-kazanc	artis	4041	0	0	ad:Floransa	UYUMLU	floransa: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[87]	m-007627	1280-01-01	savoya	toprak-kazanc	artis	6370	0	0	ad:Torino	UYUMLU	savoya: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[88]	m-004912	1085-01-01	sicilya-kralligi	toprak-kazanc	artis	1258	0	0	ad:Sirakuza	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[93]	m-005632	1146-06-18	sicilya-kralligi	toprak-kazanc	artis	42169	0	0	ad:Trablus	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[94]	m-005782	1158-01-01	sicilya-kralligi	toprak-kayip	azalis	-42169	0	0	ad:Trablus	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[103]	m-005667	1148-05-22	sicilya-kralligi	toprak-kazanc	artis	0			ad:Sfaks	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sicilya-kralligi)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[104]	m-005758	1156-02-25	sicilya-kralligi	toprak-kayip	azalis	0			ad:Sfaks	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sicilya-kralligi)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[108]	m-005803	1160-01-12	muvahhidler	toprak-kazanc	artis	39793	-11	0	ad:Cerbe (Djerba)	UYUMLU (±11 gün)	muvahhidler: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[185]	m-007587	1277-01-01	della-scala	toprak-kazanc	artis	2466	0	0	ad:Verona	UYUMLU	della-scala: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[188]	m-007572	1276-01-01	papalik	toprak-kazanc	artis	3892	0	0	ad:Ravenna	UYUMLU	papalik: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[190]	m-004772	1072-01-01	sicilya-kralligi	toprak-kazanc	artis	4035	0	0	ad:Messina, Katanya (Catania)	UYUMLU	sicilya-kralligi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[257]	m-005493	1133-01-01	macaristan	toprak-kazanc	artis	1259	0	0	ad:Split (Spalato)	UYUMLU	macaristan: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[316]	m-004784	1073-01-01	sicilya-kralligi	toprak-kazanc	artis	451	0	0	ad:Mazara del Vallo	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[317]	m-007676	1282-03-30	sicilya-kralligi	toprak-kayip	azalis	-111745	0	0	ad:Mazara del Vallo, Taormina	UYUMLU	sicilya-kralligi: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[318]	m-007679	1282-08-30	sicilya-aragon	toprak-kazanc	artis	25793	0	0	ad:Mazara del Vallo, Taormina	UYUMLU	sicilya-aragon: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[319]	m-014804	1816-12-01	sicilya-aragon	toprak-kayip	azalis	-25907	0	0	ad:Mazara del Vallo	UYUMLU	sicilya-aragon: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[320]	m-018519	1946-06-18	italya-cumhuriyeti	toprak-kazanc	artis				ad:Mazara del Vallo	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_ONCE1281_GERIYE[364]	m-011148	1548-02-23	fransa	toprak-kazanc	artis	11159	0	0	ad:Saluzzo	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[365]	m-011965	1601-01-01	savoya	toprak-kazanc	artis	11148	0	0	ad:Saluzzo	UYUMLU	savoya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[366]	m-013305	1720-08-02	savoya	toprak-kayip	azalis	-39724	0	0	ad:Saluzzo	UYUMLU	savoya: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[367]	m-015734	1861-03-17	italya	toprak-kazanc	artis	170880	0	0	ad:Saluzzo, Taormina	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[368]	m-018520	1946-06-18	italya-cumhuriyeti	toprak-kazanc	artis	-741	0	125	ad:Legnano, Saluzzo, Taormina	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[397]	m-004849	1079-01-01	sicilya-kralligi	toprak-kazanc	artis	1729	0	0	ad:Taormina	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[398]	m-014805	1816-12-01	napoli	toprak-kazanc	artis	25879	0	0	ad:Taormina	UYUMLU	napoli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[399]	m-015692	1860-04-09	napoli	toprak-kayip	azalis	-2678	0	0	ad:Taormina	UYUMLU	napoli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[401]	m-008997	1395-05-11	milano-dukaligi	toprak-kazanc	artis	44600	0	0	ad:Legnano	UYUMLU	milano-dukaligi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[402]	m-015679	1859-11-10	sardinya-piyemonte	toprak-kazanc	artis	2517	0	0	ad:Legnano	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[403]	m-015735	1861-03-17	italya	toprak-kazanc	artis	170880	0	0	ad:Legnano	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[435]	m-005289	1115-01-01	parma-komunu	toprak-kazanc	artis	2619	0	0	ad:Parma	UYUMLU	parma-komunu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[437]	m-005506	1135-01-01	modena-komunu	toprak-kazanc	artis	3151	0	0	ad:Modena	UYUMLU	modena-komunu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[442]	m-005425	1128-01-01	sicilya-kralligi	toprak-kazanc	artis	23816	0	0	ad:Otranto	UYUMLU	sicilya-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[448]	m-006932	1236-11-01	ezzelino-signoria	toprak-kazanc	artis	2466	0	0	ad:Verona	UYUMLU	ezzelino-signoria: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[449]	m-007312	1259-10-01	verona-komunu	toprak-kazanc	artis	2466	0	0	ad:Verona	UYUMLU	verona-komunu: başladı
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[24]	m-006281	1198-01-01	papalik	toprak-kayip	azalis	-6139	0	0	ad:Spoleto	UYUMLU	spoleto-dukaligi: bitti
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[2]	m-008941	1392-01-01	venedik	toprak-kayip	azalis	-3012	0	0	ad:Draç	UYUMLU	topia: bitti
+KRONOLOJI_SINIR_ZINCIR_AVRUPA_H[29]	m-004654	1062-01-01	aversa-kontlugu	son	degisim	-1772	0	1	ad:Aversa	UYUMLU	aversa-kontlugu: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[211]	m-007644	1281-01-01	papalik	siyaset	degisim	12970	0	0	ad:Rimini	UYUMLU	papalik: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[253]	m-007645	1281-01-01	bologna-komunu	siyaset	degisim	2976	0	0	ad:Bolonya	UYUMLU	bologna-komunu: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[274]	m-007647	1281-01-01	sicilya-kralligi	siyaset	degisim	63335	0	0	ad:Trapani	UYUMLU	sicilya-kralligi: gövde değişti
+OLAYLAR_2S0920[20]	m-018173	1941-05-03	italya	ilhak	degisim	-8016	0	0	ad:Ljubljana	UYUMLU	yugoslavya: gövde değişti
+OLAYLAR_2S0920[21]	m-018174	1941-05-05	habesistan	kurtulus	degisim	138199	0	0	ad:Sokota	UYUMLU	habesistan: gövde değişti
+OLAYLAR_OK109[4]	m-017371	1918-11-03	italya	antlasma	degisim	25453	0	41	ad:Padova (Villa Giusti), Trento,	UYUMLU	italya: gövde değişti
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[12]	m-003707	0947-01-01	sicilya-emirligi	kurulus	degisim	2663	0	0	ad:Palermo	UYUMLU	sicilya-emirligi: başladı
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[77]	m-005472	1130-12-25	sicilya-kralligi	hukumdar	degisim	0			ad:Palermo	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sicilya-kralligi)
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[43]	m-003801	0962-01-01	sicilya-emirligi	toprak-kazanc	artis	-1675	0	2344	ad:Taormina	UYUMSUZ	bizans: değişim olay yerinden 2344 km uzakta
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[82]	m-004790	1073-01-01	amalfi-cumhuriyeti	toprak-kayip	azalis	0			ad:Amalfi	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (amalfi-cumhuriyeti)
+OLAYLAR_2S1114D5[0]	m-017748	1923-07-24	italya		degisim	3817	0	19	ad:Batnoz (Patmos)	UYUMLU	yunanistan: gövde değişti
+OLAYLAR_LAB19_2S_P2[2]	m-007695	1283-06-08	sicilya-aragon	savas	degisim	258	0	0	ad:Malta	UYUMLU	sicilya-aragon: gövde değişti
+OLAYLAR_NAPOLYON_ITALYA_1028[6]	m-014320	1797-07-09	italya-napolyon	kurulus	degisim	27687	0	0	ad:Milano	UYUMLU	italya-napolyon: başladı
+OLAYLAR_NAPOLYON_ITALYA_1028[39]	m-014590	1809-05-17	fransa-cumhuriyet	toprak-kayip	azalis	19394	0	0	ad:Roma	UYUMSUZ	fransa-cumhuriyet: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_NAPOLYON_ITALYA_1028[41]	m-014729	1814-04-16	italya-napolyon	son	degisim	-62393	0	0	ad:Milano	UYUMLU	italya-napolyon: bitti
+OLAYLAR_NAPOLYON_ITALYA_1028[56]	m-007693	1283-01-01	sicilya-aragon	isgal	degisim	3515	0	0	ad:Reggio Calabria	UYUMLU	sicilya-aragon: gövde değişti
+OLAYLAR_NAPOLYON_ITALYA_1028[57]	m-007904	1302-08-31	napoli	toprak-kayip	azalis	3521	0	0	ad:Reggio Calabria	UYUMSUZ	napoli: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_NAPOLYON_ITALYA_1028[58]	m-009043	1399-01-01	milano-dukaligi	toprak-kayip	azalis	3397	0	0	ad:Pisa	UYUMSUZ	milano-dukaligi: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_NAPOLYON_ITALYA_1028[59]	m-009118	1402-09-03	milano-dukaligi	kurulus	degisim	-3397	0	0	ad:Pisa	UYUMLU	milano-dukaligi: gövde değişti
+KRONOLOJI_SINIR_ITALYA_1115B[0]	m-009601	1443-04-25	urbino-dukaligi	kurulus	degisim	3432	0	0	ad:Urbino	UYUMLU	urbino-dukaligi: başladı
+KRONOLOJI_SINIR_ITALYA_1115B[1]	m-012294	1631-04-28	papalik	toprak-kazanc	artis	-3432	0	0	ad:Urbino	UYUMLU	urbino-dukaligi: bitti
+KRONOLOJI_SINIR_ITALYA_1115B[4]	m-007809	1295-01-01	rimini-malatesta	siyaset	degisim	0			ad:Rimini	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (papalik)
+KRONOLOJI_SINIR_ITALYA_1115B[5]	m-010341	1500-01-01	papalik	toprak-kayip	azalis	0			ad:Rimini	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (papalik)
