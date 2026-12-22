@@ -1636,6 +1636,7 @@ Ceviri.ekle("ru","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Чтобы выйти из полноэкранного режима, в любой момент", "5c499dc6"],
 "Tamamı":["Все", "20a2b978"],
 "Tanınmayan":["Не распознан", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Непризнанное фактическое государство (точки: суверен де-юре)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Мы узнаём о вашем повторном визите по случайному номеру, записанному в вашем браузере; если вы вошли в систему, записи привязываются к вашей учётной записи.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Включает полноэкранный режим браузера (выход — Esc).", "306ee39f"],
 "Tarih Atlası":["Исторический атлас", "2c03ecbd"],

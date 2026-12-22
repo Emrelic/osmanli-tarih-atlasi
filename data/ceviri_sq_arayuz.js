@@ -1573,6 +1573,7 @@ Ceviri.ekle("sq","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Për të dalë nga ekrani i plotë, në çdo çast", "5c499dc6"],
 "Tamamı":["Të gjitha", "20a2b978"],
 "Tanınmayan":["I panjohur", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Shtet de facto i panjohur (pikat: sovrani de jure)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["E dallojmë kthimin tuaj me anë të një numri të rastësishëm të shkruar në shfletuesin tuaj; nëse jeni identifikuar, regjistrimet lidhen me llogarinë tuaj.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["E kalon shfletuesin në ekran të plotë (dilet me Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Data zhvendoset në kufirin e kësaj kronologjie; harta mbetet te qyteti që shkruat.", "63ea229e"],

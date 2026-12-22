@@ -1605,6 +1605,7 @@ Ceviri.ekle("ja","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["全画面を終了するには、いつでも", "5c499dc6"],
 "Tamamı":["すべて", "20a2b978"],
 "Tanınmayan":["未認識", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["未承認の事実上の国家（点：法律上の主権国）", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["ブラウザに保存されるランダムな番号によって再訪を識別します。ログインしている場合、記録はお客様のアカウントに関連付けられます。", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["ブラウザを全画面にする（Escで終了）。", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["日付はこの年表の境界に移動し、地図は入力した都市に留まります。", "63ea229e"],

@@ -1603,6 +1603,7 @@ Ceviri.ekle("el","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Για έξοδο από την πλήρη οθόνη, όποτε θέλετε", "5c499dc6"],
 "Tamamı":["Όλα", "20a2b978"],
 "Tanınmayan":["Άγνωστο", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Μη αναγνωρισμένο ντε φάκτο κράτος (κουκκίδες: ντε γιούρε κυρίαρχος)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Αναγνωρίζουμε ότι επιστρέψατε μέσω ενός τυχαίου αριθμού που αποθηκεύεται στο πρόγραμμα περιήγησής σας· αν έχετε συνδεθεί, οι εγγραφές συνδέονται με τον λογαριασμό σας.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Θέτει το πρόγραμμα περιήγησης σε πλήρη οθόνη (έξοδος με Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Η ημερομηνία μεταφέρεται στο όριο αυτής της χρονολογίας· ο χάρτης παραμένει στην πόλη που πληκτρολογήσατε.", "63ea229e"],

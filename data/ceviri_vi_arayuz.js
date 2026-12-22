@@ -1573,6 +1573,7 @@ Ceviri.ekle("vi","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Để thoát toàn màn hình, bất cứ lúc nào", "5c499dc6"],
 "Tamamı":["Tất cả", "20a2b978"],
 "Tanınmayan":["Không được công nhận", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Nhà nước trên thực tế không được công nhận (chấm: nước có chủ quyền theo pháp lý)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Chúng tôi nhận biết quý khách quay lại nhờ một số ngẫu nhiên được ghi vào trình duyệt; nếu quý khách đã đăng nhập, các bản ghi được liên kết với tài khoản của quý khách.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Chuyển trình duyệt sang toàn màn hình (thoát bằng Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Ngày được chuyển đến ranh giới của niên biểu này; bản đồ giữ nguyên ở thành phố bạn đã nhập.", "63ea229e"],

@@ -1603,6 +1603,7 @@ Ceviri.ekle("it","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Per uscire dallo schermo intero in qualsiasi momento", "5c499dc6"],
 "Tamamı":["Tutto", "20a2b978"],
 "Tanınmayan":["Non riconosciuto", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Stato de facto non riconosciuto (punti: sovrano de iure)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Riconosciamo il suo ritorno tramite un numero casuale scritto nel suo browser; se ha effettuato l'accesso, le registrazioni vengono collegate al suo account.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Mette il browser a schermo intero (si esce con Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["La data viene spostata al limite di questa cronologia; la mappa resta sulla città indicata.", "63ea229e"],

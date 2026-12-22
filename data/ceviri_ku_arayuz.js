@@ -1573,6 +1573,7 @@ Ceviri.ekle("ku","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Ji bo derketina ji tevahiya ekranê kengê bixwazî", "5c499dc6"],
 "Tamamı":["Tevahî", "20a2b978"],
 "Tanınmayan":["Nenaskirî", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Dewleta de facto ya nenaskirî (xal: xwediyê hiqûqî)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Em bi hejmareke rasthatî ya ku di geroka we de tê nivîsandin dizanin ku hûn dîsa hatine; heke hûn têketî bin, tomar bi hesabê we ve tên girêdan.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Gerokê dike tevahiya ekranê (bi Esc tê derketin).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Dîrok digihîje sînorê vê kronolojiyê; nexşe li bajarê we nivîsî dimîne.", "63ea229e"],

@@ -1570,6 +1570,7 @@ Ceviri.ekle("ko","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["전체 화면을 끝내려면 언제든지", "5c499dc6"],
 "Tamamı":["전체", "20a2b978"],
 "Tanınmayan":["인식되지 않음", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["미승인 사실상 국가 (점: 법적 주권국)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["브라우저에 기록되는 임의의 번호로 다시 방문하셨음을 인식하며, 로그인하신 경우 기록은 회원님의 계정에 연결됩니다.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["브라우저를 전체 화면으로 전환합니다 (Esc로 종료).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["날짜가 이 연표의 경계로 이동하며, 지도는 입력하신 도시에 머뭅니다.", "63ea229e"],

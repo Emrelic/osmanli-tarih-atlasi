@@ -1570,6 +1570,7 @@ Ceviri.ekle("uk","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Щоб вийти з повноекранного режиму, будь-якої миті", "5c499dc6"],
 "Tamamı":["Усе", "20a2b978"],
 "Tanınmayan":["Невизнане", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Невизнана фактична держава (крапки: суверен де-юре)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Ми впізнаємо ваш повторний візит за випадковим номером, записаним у вашому браузері; якщо ви увійшли в обліковий запис, записи прив'язуються до нього.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Робить браузер повноекранним (вихід — Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Дата переноситься до межі цієї хронології; карта лишається на введеному вами місті.", "63ea229e"],

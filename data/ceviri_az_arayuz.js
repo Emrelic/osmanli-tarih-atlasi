@@ -1603,6 +1603,7 @@ Ceviri.ekle("az","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Tam ekrandan çıxmaq üçün istədiyiniz an", "5c499dc6"],
 "Tamamı":["Hamısı", "20a2b978"],
 "Tanınmayan":["Tanınmayan", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Tanınmamış de-fakto dövlət (nöqtələr: hüquqi sahibi)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Brauzerinizə yazılan təsadüfi nömrə ilə yenidən gəldiyinizi tanıyırıq; daxil olmusunuzsa, qeydlər hesabınıza bağlanır.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Brauzeri tam ekran edir (Esc ilə çıxılır).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Tarix bu xronologiyanın sərhədinə köçürülür; xəritə yazdığınız şəhərdə qalır.", "63ea229e"],
