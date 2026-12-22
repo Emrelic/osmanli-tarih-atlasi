@@ -107,8 +107,8 @@ window.EKOKUMA_D1_OSM_B3 = [
   metin:"Akman'a göre bazı vekiller işgal altındaki İstanbul'da kalacak bir halifenin İngilizlerin etkisinde kalacağını ve esir halifeye biatın caiz olamayacağını savundu; halifenin Ankara'ya getirilmesini isteyen takrirler verildi. Karşı görüş, halifeyi İstanbul'dan çıkarmanın ileride barış görüşmelerinde meclisin İstanbul'a önem vermediği izlenimini vereceğiydi. Mustafa Kemal, hilafet makamını kurtarmanın Türkiye'nin görevi olduğunu, makamı bugünkü şartlarda başka yere nakletmenin doğru olmayacağını söyledi; halifenin nerede kalacağı ve yetkisinin sınırlarının sonra tartışılmasını istedi. Mustafa Kemal ayrıca meclisin Türk milleti adına karar verdiğini ve kararının bütün İslam âlemini bağlamayacağını belirtti.",
   kesinlik:"kesin",
   kaynak:"OKUNAN: Zekeriya Akman, İTOBİAD 8/4 (2019), s. 2431-2435 (https://dergipark.org.tr/en/pub/itobiad/article/599202; TBMM 1985 zabıtlarına dayanır, zabıt OKUNMADI).",
-  ic_not:"tur: tartisma. Tartışmanın varlığı kesindir (zabıt anlatımı); karttaki yorumlar vekillere ve Mustafa Kemal'e atfedilmiştir. Akman'ın kendi değerlendirmesi: meclis kendini 'hilafet makamının üstünde gördü' ve 'tek yetkili makam' saydı — bu karta yorum olarak alınmadı. Yetkilerin ayrıntılı dökümü okunan iki makalede YOK (konu 'sonra tartışılsın' denip bırakıldı); 'yetkiler' için bulunamadı. Çift teyit YOK.",
-  yayin_adayi:false },
+  ic_not:"tur: tartisma. Tartışmanın varlığı kesindir (zabıt anlatımı); karttaki yorumlar vekillere ve Mustafa Kemal'e atfedilmiştir. Akman'ın kendi değerlendirmesi: meclis kendini 'hilafet makamının üstünde gördü' ve 'tek yetkili makam' saydı — bu karta yorum olarak alınmadı. Yetkilerin ayrıntılı dökümü okunan iki makalede YOK (konu 'sonra tartışılsın' denip bırakıldı); 'yetkiler' için bulunamadı. Çift teyit YOK. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Z. Akman, İTOBİAD 8/4 (2019), s. 2431-2435",
+  yayin_adayi:true },
 
 { id:"sebep-sonuc-halife-secimi-1922-oylama-148-oy", tur:"sebep-sonuc",
   baslik:"Halife seçimi: iki oturum, 148 oy ve sayıları tutmayan oy dökümü",
