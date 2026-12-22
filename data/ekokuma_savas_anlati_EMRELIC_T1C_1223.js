@@ -93,5 +93,38 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1C_1223 = [
   yayin_adayi:true,
   kaynak:"Aksu Kılıç, History Studies 14/4 (2022), s. 937-942 — açıldı ve okundu",
   ic_not:"SAVAŞ ANLATISI 23.12. Hammer, Kopčan, Höltzel ve Şakul rakamları Aksu Kılıç üzerinden; asılları okunmadı. Evliya'nın ayrı bir pasajdaki 6000 Nemse askeri tasviri karta alınmadı." }
+,
 
+// ---- 113. Parkan bozgunu (1683) — seyir kartı zaten var: savas-hikayesi-parkan-1683 ----
+{ id:"sa-parkan-rakam", tur:"savas-hikayesi",
+  baslik:"Parkan'da kesin olan tarihler, kesin olmayan sayılar",
+  olay:["1683-10-09|Parkan bozgunu ve Estergon'un kaybı"],
+  kisa:"Okunan akademik çalışma 7-9 Ekim'i verir; asker ve kayıp sayısı vermez.",
+  metin:"Gökhan Dilbaş, Viyana yakınındaki Alman Dağı yenilgisinden yaklaşık bir ay sonra Osmanlıların Habsburg-Leh ordusuna Ciğerdelen'de (Párkány) 7-9 Ekim 1683'te yenildiğini ve ardından Estergon'un kaybedildiğini yazar; bunu Macaristan'daki Osmanlı egemenliğine büyük darbe sayar. Makalede iki tarafın mevcudu, ölü ve esir sayısı yoktur (kaynakta yok). Estergon için verdiği gün 28 Ekim'dir; atlas ise 27 Ekim'i kullanır. Kuvvet ve kayıp için dolaşan rakamlar kesin sayılmamalıdır: sık anılan on binlik Osmanlı ölüsü rakamı, bu atlasta yalnız bir müze portalına dayanarak geçer.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Gökhan Dilbaş, «Macaristan'ı Habsburg Hâkimiyetinden Kurtarmak İçin Gerçekleştirilen Son Muharebe: Zenta Muharebesi», SOBBİAD 26/56 (2025), s. 84-113; s. 86 (dergipark.org.tr/en/download/article-file/4528726) — açıldı, ilgili bölüm okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Estergon 27/28 Ekim farkı için savas-hikayesi-parkan-1683 ic_not'undaki hakem kararı: 27 Ekim kalır." },
+
+// ---- 116. Salankamen (1691) — seyir kartı zaten var: savas-salankamen-1691 ----
+{ id:"sa-salankamen-rakam", tur:"savas-hikayesi",
+  baslik:"Salankamen'in sayıları: eski Alman anlatısındaki döküm",
+  olay:["1691-08-19|Salankamen bozgunu — Fâzıl Mustafa Paşa şehit"],
+  kisa:"20.000 ölü ve 154 top rakamı 1933 tarihli bir Alman yazısından gelir.",
+  metin:"Hans Rott'un 1933 tarihli yazısından yapılan bir derlemeye göre savaş alanında 20.000'e yakın Müslüman ölüsü kaldı; 154 top ve donanımıyla 10.000 çadır ele geçti. Aynı derlemeye eklenen Theodor Fontane'nin anlatımı Osmanlı ordusunu 100.000, imparatorluk ordusunu ancak 50.000 kişi gösterir, ganimette 145 top sayar ve Hıristiyan kaybını 1.000'i Brandenburglu olmak üzere 7.300 olarak verir. Fontane tarihçi değil yazardır; bu sayılar Osmanlı kayıtlarıyla karşılaştırılmadı. Okunan Türkçe akademik çalışmalar (Cenez Ülker, Dilbaş) ne mevcut ne de kayıp sayısı verir; Dilbaş savaşın «yüzyılın en kanlı muharebesi» diye anıldığını aktarır.",
+  kesinlik:"tartismali",
+  yayin_adayi:false,
+  kaynak:"«Die Schlacht von Salankamen»: Hans Rott, Mein Heimatland 20 (1933), s. 280-284 derlemesi + Fontane alıntısı (zum.de) · Dilbaş, SOBBİAD 26/56 (2025), s. 87 çevresi · D. S. Cenez Ülker, ABAD 7/13 (2024), s. 2-32 — açıldı",
+  ic_not:"SAVAŞ ANLATISI 23.12. yayin_adayi:false: rakamlar hakemsiz, popüler bir yeniden yayından (Rott'un aslı okunmadı; Fontane edebî metin). Abramović'in Belgrad doktora tezi (2015, phaidrabg o:10454) okunmadı (dosya boyut sınırını aştı)." },
+
+// ---- 119. Ulaş (1696) — seyir kartı zaten var: savas-lugos-ulas-1695-1696 ----
+{ id:"sa-ulas-rakam", tur:"savas-hikayesi",
+  baslik:"Ulaş'ta rakam yok: akşama kadar süren bir çarpışma",
+  olay:["1696-08-27|Ulaş (Olaşin) zaferi"],
+  kisa:"Okunan akademik makalede mevcut ve kayıp sayısı yoktur.",
+  metin:"Dilek Seniha Cenez Ülker'in kroniklere dayanan anlatımında iki ordunun sayısı da kayıplar da verilmez (kaynakta yok). Bilinenler şunlardır: II. Mustafa 27 Muharrem 1108'de, yani 26 Ağustos 1696'da, Bega (Begay) Nehri kıyısında Çanad köyü yakınında saldırıya geçti. Sol kol zor duruma düştü; Koca Cafer Paşa'nın kolları harekete geçirmesiyle akşama kadar süren çarpışmada Avusturyalılar ağır kayıp vererek geri çekildi. 28 Ağustos'ta Cafer Paşa'nın başında bulunduğu birlik kaçanları üç saat kadar izledi, sazlık araziye giren düşmana yaklaşamadı. II. Mustafa 30 Ağustos'ta Tımışvar'a geldi.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"D. S. Cenez Ülker, «Serhadlere Adanmış Bir Ömür: Koca Cafer Paşa'nın Askerî Faaliyetleri (1685-1697)», ABAD 7/13 (2024), s. 2-32; s. 17 (dergipark.org.tr/tr/download/article-file/3765218) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. GÜN ÇELİŞKİSİ: Ülker (27 Muharrem = 26 Ağustos) ve Dilbaş (26 Ağustos); kronoloji 27 Ağustos (TDV mustafa-ii, 28 Muharrem; bu turda okunmadı). Kronoloji değiştirilmedi; hakemli karar kuralına göre gözden geçirilebilir." }
 ];
