@@ -1,0 +1,63 @@
+tarih	ad	taraf	sonuc	kaynak_dizi
+1424-08-17	Verneuil Muharebesi	İngiliz-Burgonya (Bedford)	yenilgi	SAVASLAR_FRANSA_B
+1429-06-18	Patay Muharebesi	Jeanne d'Arc ordusu	zafer	SAVASLAR_FRANSA_B
+1430-03-29	Selanik'in fethi (II. Murad, 1430)	Venedik	zafer	SAVASLAR_BIZANS_R4
+1440-04-28	Belgrad kuşatması	Macaristan	yenilgi	SAVASLAR
+1443-12-12	İzladi	Macar-Haçlı ordusu	yenilgi	SAVASLAR
+1444-11-10	Varna	Haçlı ordusu	zafer	SAVASLAR
+1446-12-10	Hexamilion (Germe Hisarı) savunmasının kırılması	Mora Despotluğu	zafer	SAVASLAR_ROMA_R5_MORA
+1448-10-17	II. Kosova	Macar-Haçlı ordusu	zafer	SAVASLAR
+1453-04-06	İstanbul kuşatması	Bizans	zafer	SAVASLAR
+1456-01-01	Şeyh Cüneyd'in Trabzon kuşatması	Trabzon Rum — Şeyh Cüneyd	belirsiz	SAVASLAR_ROMA_R5_TRABZON
+1456-07-04	Belgrad kuşatması	Macaristan	yenilgi	SAVASLAR
+1458-01-01	Muhli kuşatması	Mora Despotluğu	zafer	SAVASLAR_ROMA_R5_MORA
+1459-01-01	Londari (Leondari) muharebesi	Thomas Palaiologos	zafer	SAVASLAR_ROMA_R5_MORA
+1461-08-15	Trabzon kuşatması ve fethi	Trabzon Rum	zafer	SAVASLAR_ROMA_R5_TRABZON
+1473-08-11	Otlukbeli	Akkoyunlu	zafer	SAVASLAR
+1475-01-10	Racova (Vaslui) bozgunu	Boğdan (Stefan cel Mare)	yenilgi	SAVASLAR
+1476-07-26	Akdere (Valea Albă) zaferi	Boğdan (Stefan cel Mare)	zafer	SAVASLAR
+1480-05-23	Rodos kuşatması	St. Jean	yenilgi	SAVASLAR
+1480-08-11	Otranto çıkarması	Napoli	belirsiz	SAVASLAR
+1481-06-22	Yenişehir Muharebesi (1481)	Cem Sultan	zafer	SAVASLAR
+1499-08-12	Sapienza (Zonchio)	Venedik	zafer	SAVASLAR
+1509-02-03	Diu (Portekiz)	Portekiz	yenilgi	SAVASLAR
+1511-03-01	Şahkulu (Teke)	iç isyan	zafer	SAVASLAR
+1511-07-02	Şahkulu (Sivas)	iç isyan	zafer	SAVASLAR
+1513-04-01	Yenişehir Muharebesi (1513)	Şehzade Ahmed	zafer	SAVASLAR
+1514-08-23	Çaldıran	Safevî	zafer	SAVASLAR
+1515-06-13	Turnadağ	Dulkadiroğulları	zafer	SAVASLAR
+1516-05-01	Koçhisar (Kızıltepe) Savaşı	Safevî	zafer	SAVASLAR
+1516-08-02	Aden kuşatması	Yemen	yenilgi	SAVASLAR
+1516-08-24	Mercidâbık	Memlük	zafer	SAVASLAR
+1516-12-21	Gazze (Han Yûnus) Muharebesi	Memlük (Canbirdi Gazâlî)	zafer	SAVASLAR
+1517-01-22	Ridâniye	Memlük	zafer	SAVASLAR
+1517-01-27	Tomanbay'ın Kahire baskını	Memlük (Tomanbay)	zafer	SAVASLAR
+1517-04-18	Cidde savunması	Portekiz	zafer	SAVASLAR
+1519-03-01	Bozoklu Şeyh Celâl	iç isyan	zafer	SAVASLAR
+1521-06-25	Belgrad kuşatması	Macaristan	zafer	SAVASLAR
+1521-07-07	Böğürdelen (Şabac) kuşatması	Macaristan	zafer	SAVASLAR_OK104
+1522-04-27	Bicocca Muharebesi	Fransız-İsviçreli ordu (Lautrec)	yenilgi	SAVASLAR_FRANSA_B
+1522-06-26	Rodos kuşatması	St. Jean	zafer	SAVASLAR
+1524-01-01	Hain Ahmed Paşa	iç isyan	zafer	SAVASLAR
+1526-01-01	Kalender Şah	iç isyan	zafer	SAVASLAR
+1526-08-29	Mohaç	Macaristan	zafer	SAVASLAR
+1529-09-27	I. Viyana kuşatması	Habsburg	yenilgi	SAVASLAR
+1532-08-05	Güns (Kőszeg) kuşatması	Avusturya	belirsiz	SAVASLAR
+1537-08-25	Korfu kuşatması	Venedik	yenilgi	SAVASLAR
+1538-09-04	Diu kuşatması	Portekiz	belirsiz	SAVASLAR
+1538-09-28	Preveze (deniz)	Haçlı donanması	zafer	SAVASLAR
+1538-09-28	Preveze	Haçlı donanması	zafer	SAVASLAR
+1543-08-20	Nice Kuşatması (1543)	Fransız-Osmanlı donanması (Barbaros)	belirsiz	SAVASLAR_FRANSA_B
+1544-04-14	Cerisoles Muharebesi	d'Enghien	zafer	SAVASLAR_FRANSA_B
+1552-08-10	Hürmüz seferi	Portekiz	belirsiz	SAVASLAR
+1552-09-04	Eğri kuşatması (1552)	Avusturya	yenilgi	SAVASLAR
+1554-08-25	Umman denizi çarpışması	Portekiz	yenilgi	SAVASLAR
+1559-05-30	Konya Şehzâdeler Muharebesi	Şehzade Bayezid – Şehzade Selim	belirsiz	SAVASLAR
+1560-05-14	Cerbe	İspanya	zafer	SAVASLAR
+1562-12-19	Dreux Muharebesi	I. Din Savaşı	belirsiz	SAVASLAR_FRANSA_B
+1565-05-18	Malta kuşatması	Saint Jean	yenilgi	SAVASLAR
+1570-07-25	Lefkoşa kuşatması	Venedik	zafer	SAVASLAR
+1571-10-07	İnebahtı (deniz)	Kutsal İttifak	yenilgi	SAVASLAR
+1571-10-07	İnebahtı (Lepanto)	Haçlı donanması	yenilgi	SAVASLAR
+1578-08-04	Vâdisseyl (Kasrülkebir)	Portekiz — Üç Krallar Savaşı	zafer	SAVASLAR
+1578-08-09	Çıldır	Safevî	zafer	SAVASLAR

@@ -1,0 +1,62 @@
+tarih	ad	taraf	sonuc	kaynak_dizi
+1799-05-20	Akkâ Savunması	Fransa (Napolyon)	zafer	SAVASLAR
+1800-06-14	Marengo Muharebesi	Bonaparte	zafer	SAVASLAR_FRANSA_B
+1801-04-01	Vehhâbîlerin Kerbelâ baskını	Suûdî (Vehhâbî)	yenilgi	SAVASLAR
+1804-02-14	Birinci Sırp isyanı	Sırplar	belirsiz	SAVASLAR
+1806-10-14	Jena-Auerstedt Muharebeleri	Fransa (Napolyon) – Prusya	belirsiz	SAVASLAR_ALMAN
+1807-04-21	Reşid (Rosetta)	İngiltere	zafer	SAVASLAR
+1807-06-14	Friedland Muharebesi	Napoléon	zafer	SAVASLAR_FRANSA_B
+1809-07-05	Wagram Muharebesi	Napoléon	zafer	SAVASLAR_FRANSA_B
+1811-10-14	Slobozia	Rusya	yenilgi	SAVASLAR
+1812-01-01	Safra-Cedîde bozgunu	Suûdî (Vehhâbî)	yenilgi	SAVASLAR
+1813-10-16	Leipzig (Milletler) Muharebesi	Müttefikler (Rusya, Avusturya, Prusya, İsveç) – Napolyon ve Ren Konfederasyonu askerleri	belirsiz	SAVASLAR_ALMAN
+1813-10-24	Birinci Rus-İran Savaşı (1804-1813)	Kaçar (Feth Ali Şah, Abbas Mirza)	yenilgi	SAVASLAR_IRAN_C
+1815-01-20	Bisel	Suûdî emirliği	zafer	SAVASLAR
+1818-09-09	Dir'iye kuşatması	Suûdî emirliği	zafer	SAVASLAR
+1821-04-02	Mora isyanı	Rumlar	yenilgi	SAVASLAR
+1823-07-28	Osmanlı-İran Savaşı (1821-1823)	Kaçar (Feth Ali Şah, Abbas Mirza)	belirsiz	SAVASLAR_IRAN_C
+1825-06-22	Tripoliçe'nin geri alınışı	Yunan isyancıları	zafer	SAVASLAR
+1826-04-22	Missolonghi kuşatması	Yunan isyancıları	zafer	SAVASLAR
+1827-10-20	Navarin (deniz)	İng-Fra-Rus filosu	yenilgi	SAVASLAR
+1828-02-10	İkinci Rus-İran Savaşı (1826-1828)	Kaçar (Feth Ali Şah, Abbas Mirza)	yenilgi	SAVASLAR_IRAN_C
+1832-05-27	Akkâ kuşatması	Mısır (İbrâhim Paşa)	yenilgi	SAVASLAR
+1832-07-08	Humus	Mısır (İbrâhim Paşa)	yenilgi	SAVASLAR
+1832-07-29	Belen (Beylan) Geçidi	Mısır (İbrâhim Paşa)	yenilgi	SAVASLAR
+1832-12-21	Konya Meydan Muharebesi	Mısır (İbrâhim Paşa)	yenilgi	SAVASLAR
+1839-06-24	Nizip	Mısır (İbrâhim Paşa)	yenilgi	SAVASLAR
+1840-11-03	Akkâ bombardımanı	Mısır (İbrâhim Paşa)	zafer	SAVASLAR
+1853-10-04	Kırım Savaşı	Rusya	zafer	SAVASLAR
+1853-11-11	Oltenitsa	Rusya	zafer	SAVASLAR
+1853-11-30	Sinop baskını	Rusya	yenilgi	SAVASLAR
+1857-03-04	İngiliz-İran (Herat/Buşehr) Savaşı (1856-1857)	Kaçar (Nâsırüddin Şah)	yenilgi	SAVASLAR_IRAN_C
+1860-05-30	Cebel-i Lübnan iç savaşı	Dürzî – Mârûnî	belirsiz	SAVASLAR
+1866-07-03	Königgrätz (Sadowa) Muharebesi	Prusya – Avusturya ve Saksonya	belirsiz	SAVASLAR_ALMAN
+1870-09-01	Sedan Muharebesi	Prusya ve Alman devletleri – Fransa	belirsiz	SAVASLAR_ALMAN
+1875-06-19	Hersek isyanı	Sırplar	yenilgi	SAVASLAR
+1877-04-24	93 Harbi (Plevne)	Rusya	yenilgi	SAVASLAR
+1896-08-26	Osmanlı Bankası baskını	Taşnak	belirsiz	SAVASLAR
+1897-05-17	Dömeke	Yunanistan	zafer	SAVASLAR
+1909-07-12	Meşrutiyetçilerin Tahran'ı alışı (12 Temmuz 1909)	Meşrutiyetçi kuvvetler	zafer	SAVASLAR_IRAN_C
+1911-09-05	Veramin Muharebesi (1911)	Muhammed Ali Şah'ın güçleri	yenilgi	SAVASLAR_IRAN_C
+1911-09-29	Trablusgarp Savaşı	İtalya	yenilgi	SAVASLAR
+1912-10-08	I. Balkan Savaşı	Balkan ittifakı	yenilgi	SAVASLAR
+1913-01-23	Bâb-ı Âli Baskını	İttihat ve Terakkî	belirsiz	SAVASLAR
+1913-07-21	II. Balkan Savaşı (Edirne)	Bulgaristan	zafer	SAVASLAR
+1914-08-26	Tannenberg Muharebesi	Almanya (8. Ordu) – Rusya (Narev/2. Ordu)	belirsiz	SAVASLAR_ALMAN
+1914-10-29	Karadeniz Baskını	Rusya	zafer	SAVASLAR
+1915-03-18	Çanakkale	İngiltere-Fransa	zafer	SAVASLAR
+1916-02-21	Verdun Muharebesi	Almanya – Fransa	belirsiz	SAVASLAR_ALMAN
+1916-04-29	Kûtülamâre	İngiltere	zafer	SAVASLAR
+1916-05-31	Skagerrak (Jutland) Deniz Muharebesi	Almanya (Hochseeflotte) – Britanya (Home Fleet)	belirsiz	SAVASLAR_ALMAN
+1916-07-01	Somme Muharebesi	Britanya ve Fransa – Almanya	belirsiz	SAVASLAR_ALMAN
+1917-03-11	Bağdat'ın düşüşü	İngiltere	yenilgi	SAVASLAR
+1917-11-07	Üçüncü Gazze Muharebesi	İngiltere	yenilgi	SAVASLAR
+1917-12-09	Kudüs'ün düşüşü	İngiltere	yenilgi	SAVASLAR
+1921-01-10	Birinci İnönü	Yunanistan	zafer	SAVASLAR
+1921-04-01	İkinci İnönü	Yunanistan	zafer	SAVASLAR
+1921-09-13	Sakarya	Yunanistan	zafer	SAVASLAR
+1922-08-30	Büyük Taarruz (Dumlupınar)	Yunanistan	zafer	SAVASLAR
+1942-08-01	Stalingrad Muharebesi	Almanya (6. Ordu) – Sovyetler Birliği	belirsiz	SAVASLAR_ALMAN
+1944-06-06	Normandiya Çıkarması (Overlord)	Müttefikler (ABD, Britanya, Kanada vd.) – Almanya	belirsiz	SAVASLAR_ALMAN
+1945-04-16	Berlin Muharebesi	Sovyetler Birliği (Kızıl Ordu) – Almanya	belirsiz	SAVASLAR_ALMAN
+1988-07-18	İran-Irak Savaşı (1980-1988)	İran İslâm Cumhuriyeti ↔ Irak	belirsiz	SAVASLAR_IRAN_C
