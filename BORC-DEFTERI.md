@@ -2088,3 +2088,6 @@ Kayıt: iade listesi `denetim/IADE-CAKISAN-2212.md`; her dal güncel main üstü
 - **D-KULTUR-1214-1 (kultur oturumu, 14.12):** data/ekokuma_kultur_1214.js (EKOKUMA_KULTUR_1214, 7 kart) yükleyici script satırı + js/app.js _EKOKUMA_DOSYA_ADLARI girişi KASA'ya borç.
 - **D-KULTUR-1214-2 (kultur oturumu, 14.12):** Mimari 2 konu kart yazılamadı (okunan kaynak yetersiz): Uluğ Bey Medresesi 1417 (mimar atfı, program kaynağı 403), Gökmescid 1465 (TDV/Iranica 403, Seçgin PDF taranmış; mimar ve deprem yılı çözülemedi). TDV ve Seçgin 2015 okunabilen makinede yeniden denenmeli.
 - **D-KULTUR-1214-3 (kultur oturumu, 14.12):** Spor havuzu boş (kronolojide yalnız 1896 maddesi); antik Olimpiyat/futbol/FIFA kronoloji maddeleri yazılmadan spor kartı açılamaz. Plan: denetim/EK-OKUMA-KULTUR-PLAN-1214.md.
+
+- **D-ULASIM-1214-1 (MAC, 14.12):** data/ekokuma_ulasim_1214.js (ad alanı EKOKUMA_ULASIM_1214, 6 kart, ek alan ulasim) yükleyici script satırı + js/app.js _EKOKUMA_DOSYA_ADLARI girişi KASA'ya borç.
+- **D-ULASIM-1214-2 (MAC, 14.12):** OKUNMADI (elle): TDV Berîd ve Hicaz Demiryolu (403), Xiong/Needham (Tongji), Silverstein/Sauvaget (berîd), Karabell/Huber (Süveyş ölü sayısı), Ochsenwald/Özyüksel (Hicaz), Marks (Transsib), McCullough/Greene (Panama). Çelişkiler: m-007391 1263 dayanaksız (kaynak 1260-61); m-017166 başlık/gün (5 Ekim köprü); m-016609 '5 gün' rakamı dayanaksız.
