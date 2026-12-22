@@ -1,0 +1,151 @@
+// ============================================================================
+// EK OKUMA — SAVAŞ ANLATISI (EMRELİC payı, pay-EMRELIC-mod2.tsv, 23 Aralık 2026)
+// AD ALANI: yalnız window.EKOKUMA_SAVAS_ANLATI_EMRELIC_1223. index.html / js/app.js'e
+//   DOKUNULMADI; yükleme kaydı koordinatörde.
+// KAYNAK DURUMU: olgular bu turda açılıp okunan akademik makalelerden (Belleten, DergiPark,
+//   OTAM, Osmanlı Araştırmaları). TDV bu turda OKUNAMADI (HTTP 403), dolanılmadı.
+//   Rakam kaynakta yoksa "kaynakta yok" yazıldı.
+// ŞEMA: mevcut savas-hikayesi şeması, yeni alan yok.
+// ============================================================================
+window.EKOKUMA_SAVAS_ANLATI_EMRELIC_1223 = [
+
+// ---- 1. Bilecik ve Yarhisar (1299) ----
+{ id:"sa-bilecik-yarhisar-seyir", tur:"savas-hikayesi",
+  baslik:"Bilecik ve Yarhisar: düğün tuzağı rivayeti ve ani baskın",
+  olay:["1299-01-01|Bilecik ve Yarhisar'ın gece baskınıyla fethi"],
+  kisa:"Osmanlı kroniklerine göre tekfurlar Osman Bey'i bir düğünde ortadan kaldırmayı tasarladı; o ise planı öğrenip Bilecik'i ele geçirdi.",
+  metin:"Osman Bey'in güçlenmesi Bilecik tekfurunu ve ona bağlı tekfurları kuşkulandırmıştı. Osmanlı rivayetine göre Osman'ı, Bilecik tekfuru ile Yarhisar tekfurunun kızının düğününde savaşmadan yakalayıp yok etmek istediler. Refik Arıkan'ın aktardığı kronik anlatısında Osman planı öğrenir, düğünün şehir dışında yapılmasını ister ve her yıl kaleye bıraktıkları emanetleri gönderme bahanesiyle askerlerini kaleye sokar. Bilecik böylece kolayca alınır; Kaldirek Deresi yakınında Bilecik tekfuru ve yanındakiler öldürülür. Ardından Yarhisar, İnegöl ve Köprühisar ele geçirilir. Halil İnalcık, Osman'ın Yarhisar'ı Hasan Alp'e verdiğini de aktarır. Ayrıntıların tümü sonradan yazılan Osmanlı kroniklerine dayanır.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Refik Arıkan, «Bilecik'in Fethinin Osmanlı Kuruluş Tarihi Açısından Önemi», Vakanüvis 8, Recep Yaşa'ya Armağan özel sayısı, s. 2183-2186 (dergipark.org.tr/en/download/article-file/3368619) · Halil İnalcık, «Osmanlı Beyliği'nin Kurucusu Osman Beg», Belleten 71/261 (2007), s. 492 ve 507 (belleten.gov.tr/tam-metin-pdf/2716) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Kronoloji başlığı 'gece baskını' diyor; okunan iki makalede baskının gece olduğu açıkça geçmiyor, karta yazılmadı. Arıkan anlatıyı Âşıkpaşazâde ve Matrakçı Nasuh'a dayandırır (kendisi okunmadı). TDV bilecik okunamadı (403)." },
+
+{ id:"sa-bilecik-yarhisar-rakam", tur:"savas-hikayesi",
+  baslik:"Bilecik baskınında rakam yok: eldeki yalnız yıl ve adlar",
+  olay:["1299-01-01|Bilecik ve Yarhisar'ın gece baskınıyla fethi"],
+  kisa:"Asker ve kayıp sayısı okunan kaynaklarda yoktur; yıl 1299'dur.",
+  metin:"Okunan iki akademik çalışmada ne Osman Bey'in kuvveti ne tekfurların askeri ne de kayıp sayısı verilir (kaynakta yok). Bilinenler şunlardır: olay Osmanlı menkıbelerine göre 1299'dadır, gün kaydı yoktur; Bilecik tekfuru yanındakilerle birlikte öldürülmüştür; aynı harekâtta Yarhisar, İnegöl ve Köprühisar da alınmıştır. Halil İnalcık'a göre Bizanslı tarihçi Pachymeres de Osman'ın Bilecik'i (Belokomis) aldığını anar; o, Bapheus (1302) sonrasını anlatırken daha önceki bu olaya döner.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Arıkan, Vakanüvis 8 (özel sayı), s. 2183-2186 · İnalcık, Belleten 71/261 (2007), s. 519 çevresi — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Pachymeres bilgisi İnalcık üzerinden; İnalcık metnindeki yazım 'Baokömis (Bilecik)' biçiminde taranmış (OCR)." },
+
+// ---- 2. Dimbos (1303) — seyir kartı zaten var: savas-dimbos-1303 ----
+{ id:"sa-dimbos-rakam", tur:"savas-hikayesi",
+  baslik:"Dimbos'ta sayılar: ordu mevcudu yok, 23 yıllık Bursa ablukası var",
+  olay:["1303-01-01|Dimbos zaferi ve ardından Kite ile Ulubat'ın alınması"],
+  kisa:"Kaynakta asker sayısı yoktur; hicrî 702'nin baharı 1303'e rastlar.",
+  metin:"Halil İnalcık'ın anlatımında iki tarafın asker sayısı verilmez (kaynakta yok). Karşıda Adranos, Bidnos, Kestel ve Kite tekfurlarının ittifakı vardı. Âşıkpaşazâde savaşı hicrî 702 yılına koyar; bu yıl 26 Ağustos 1302'de başladığından İnalcık harekâtı 1303 baharına yerleştirir. Kayıp sayısı da yoktur, yalnız «gayetde kırgın oldu» denir; ölenler arasında Osman'ın kardeşi Gündüz Alp'in oğlu Aydoğdu ile Kestel tekfuru anılır. Savaştan sonra Kite tekfuru teslim alınıp idam edildi. İnalcık'a göre Bursa bundan sonra 23 yıl abluka altında kalacaktı; Osman iki havale kulesi yaptırdı.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Halil İnalcık, «Osmanlı Beyliği'nin Kurucusu Osman Beg», Belleten 71/261 (2007), s. 515 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir kartı 'savas-dimbos-1303' (ekokuma_savas3.js) mevcut; yalnız rakam kartı yazıldı. Kronoloji 1303-01-01 yıl hassasiyeti." },
+
+// ---- 4. Frenkyazısı (1386/1387) — seyir kartı zaten var: savas-frenkyazisi-1386 ----
+{ id:"sa-frenkyazisi-rakam", tur:"savas-hikayesi",
+  baslik:"Frenkyazısı'nda rakamlar: kroniğin 70.000'i ve tarihçinin 20.000 sınırı",
+  olay:["1386-06-01|Frenkyazısı Savaşı ve Konya kuşatması — ilk Karaman seferi"],
+  kisa:"Kronikteki 70.000 abartılı bulunur; Emecen ordu mevcudunun 20.000'i geçemeyeceği kanısındadır.",
+  metin:"Neşrî'nin kullandığı eski metinde asker sayısı olarak yalnız 70.000 geçer; bu rakam Osmanlı ordusuna aittir ve Karamanoğlu kendi gücünü daha büyük sayar. Feridun Emecen, ordu mevcutlarının 20.000'i geçmesine hiç ihtimal vermez; iki tarafın birbirine yakın güçte olduğunu düşünür. Rumeli'den ancak 2000 kadar vasal asker gelebilmişti; İdris-i Bitlisî'nin anlatımında bunlar 2000 Sırp yardımcısıdır. Kayıp sayısı verilmez (kaynakta yok). Kroniğe göre Murad savaştan sonra Konya surları önünde on iki gün bekledi. Osmanlı ordusu merkez ile iki kol halinde, önde yaya birlikleriyle dizilmiş; Karaman ordusu atlıydı.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Feridun M. Emecen, «Osmanlı Tarihinin İlk Büyük Savaş Anlatımı: … Frenkyazısı Muharebesi (1386/1387)», Osmanlı Araştırmaları 49 (2017), s. 72-76 (dergipark.org.tr/en/download/article-file/759959) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir kartı 'savas-frenkyazisi-1386' mevcut; yalnız rakam. TARİH: Emecen savaşı 1386 sonu - 1387 başına koyar (Murad'ın seferberlik emri evâhir-i Ramazan 788 = Ekim 1386); kronoloji 1386-06-01 diyor — gün/ay düzeltmesi gerekebilir, değiştirilmedi." },
+
+// ---- 5. İstanbul ablukası — seyir kartı zaten var: savas-istanbul-ablukasi-1391-1402 ----
+{ id:"sa-istanbul-ablukasi-rakam", tur:"savas-hikayesi",
+  baslik:"Bayezid'in İstanbul kuşatmasında rakamlar: on bin flori haraç",
+  olay:["1394-01-01|Yıldırım Bayezid İstanbul'u yeniden sıkı bir kuşatma altına aldı"],
+  kisa:"Asker sayısı yoktur; Eroğlu ilk kuşatmaya altı ay, sonraki anlaşmaya yıllık on bin flori haraç verir.",
+  metin:"Haldun Eroğlu'nun derlemesinde Osmanlı ve Bizans kuvvetlerinin sayısı verilmez (kaynakta yok). Eroğlu'na göre ilk büyük kuşatma altı ay sürdü ve Macar kralının Sofya'ya saldırması üzerine kaldırıldı. Kuşatmada karadan mancınıklar kullanıldı; Osmanlı kaynaklarına göre top henüz kullanılmıyordu. Gelibolu'dan gelen donanma Galata tarafını tutarak boğaza girdi. İkinci kuşatma, İstanbul'da bir Türk mahallesi kurulması, kadı atanması ve hutbe okunması koşullarıyla kaldırıldı; yıllık haraç on bin flori olacaktı. Güzelcehisar (Anadolu Hisarı) da bu sırada yapıldı.",
+  kesinlik:"tartismali",
+  yayin_adayi:false,
+  kaynak:"Haldun Eroğlu, «Osmanlıların 1453 Öncesi İstanbul Kuşatmaları», s. 95-97 (dergipark.org.tr/tr/download/article-file/782490) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir kartı mevcut; yalnız rakam. yayin_adayi false: dergi adı okunan PDF'te yok ve Eroğlu ilk kuşatmayı 1395'e, ikincisini 1396'ya koyuyor (kronoloji ve mevcut kart 1394). Haraç rakamı Bizans anonim kaynağına dayanıyor gibi; ikinci kaynakla teyit edilmedi." },
+
+// ---- 8. Kosmidion (1410) — seyir kartı zaten var: savas-yanbolu-kosmidion-1410 ----
+{ id:"sa-kosmidion-rakam", tur:"savas-hikayesi",
+  baslik:"Kosmidion'da rakam yok: kısa bir Bizans kroniği ne söylüyor?",
+  olay:["1410-06-15|Kosmidion Savaşı"],
+  kisa:"Asker ve kayıp sayısı okunan kaynakta yoktur; kronik yalnız Mûsâ'nın ağır yenilgisini kaydeder.",
+  metin:"Nilgün Elam'ın aktardığı anonim kısa Bizans kroniğine göre Mûsâ, Tatar ülkesinden gelip beş ay İmparator Manuel'e bağlı kaldı; ardından ondan koptu. Süleyman Çelebi imparatorun emriyle Üsküdar'dan karşıya geçti, şehrin kapıları yakınında savaşıldı ve Mûsâ kesin biçimde yenilip kaçtı. Bu kayıtta asker sayısı, kayıp ve silah dökümü yoktur (kaynakta yok). Elam, aynı kroniğin kimi tarih kayıtlarına bir editörün çekince koyduğunu da not eder.",
+  kesinlik:"tartismali",
+  yayin_adayi:false,
+  kaynak:"Nilgün Elam, «Musa Çelebi'nin Rumeli'ye Geçişinde Hıristiyan Aktörlerin Rolü (1403-1410)», SDÜ Sosyal Bilimler Enstitüsü Dergisi 13 (2011/1), s. 25 ve dipnot 88 (dergipark.org.tr/en/download/article-file/215481) — ilgili bölüm okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir kartı mevcut; yalnız rakam. yayin_adayi false: tek dayanak bir dipnottaki kronik alıntısı, rakam yok. Gün (15 Haziran 1410) bu makalede yok, kronolojiden. Kroniğin dönüş yeri Yunanca metinde 'Ουγκρίαν' diye geçiyor; karta yazılmadı." },
+
+// ---- 9. Çamurlu (1413) ----
+{ id:"sa-camurlu-seyir", tur:"savas-hikayesi",
+  baslik:"Çamurlu: Mûsâ'ya karşı geniş ittifak ve Fetret'in sonu",
+  olay:["1413-07-05|Çamurlu Savaşı — birliğin yeniden kurulması"],
+  kisa:"Mehmed Çelebi, Bizans, Sırp ve Dulkadırlı desteği ile Rumeli uç beylerini yanına alıp 5 Temmuz 1413'te Mûsâ'yı yendi.",
+  metin:"Süleyman'ın 17 Şubat 1411'de saf dışı kalmasından sonra taht kavgası Mehmed Çelebi ile Mûsâ Çelebi arasında yaklaşık iki yıl daha sürdü. Ferhan Kırlıdökme Mollaoğlu'na göre son aşamada Mehmed'in yanında İmparator II. Manuel, Dulkadıroğlu, Sırp Despotu Stefan Lazareviç, George Brankoviç ve Mûsâ'nın merkeziyetçi siyasetinden hoşnut olmayan Rumeli uç beyleri vardı. Savaş 5 Temmuz 1413'te Mehmed'in zaferiyle sonuçlandı; Anadolu ve Rumeli toprakları yeniden tek sultanın elinde birleşti. Mehmed tahta çıktıktan kısa süre sonra Sırp, Eflak, Bulgar ve Yunan elçilerini kabul edip barışçı siyaset sözü verdi. Meydandaki dizilişin ayrıntısı okunan kaynaklarda yoktur.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Ferhan Kırlıdökme Mollaoğlu, «'Düzmece' Olarak Anılan Mustafa Çelebi ve Bizans (1415-1416/17)», AÜ DTCF Dergisi 49/2 (2009), s. 175-176 (dergipark.org.tr/en/download/article-file/2153301) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 17 Şubat 1411 ve 5 Temmuz 1413 Mollaoğlu'nda da geçiyor (Imber 1990 ve Kastritsis 2007'ye dayanarak). Savaşın cereyanını anlatan akademik kaynak okunmadı; TDV camurlu-savasi okunamadı (403)." },
+
+{ id:"sa-camurlu-rakam", tur:"savas-hikayesi",
+  baslik:"Çamurlu'da sayılar: ordu mevcudu kaynakta yok",
+  olay:["1413-07-05|Çamurlu Savaşı — birliğin yeniden kurulması"],
+  kisa:"Okunan kaynaklar iki ordunun sayısını vermez; bilinen müttefikler ve gündür.",
+  metin:"Okunan akademik kaynaklarda Mehmed'in ve Mûsâ'nın asker sayısı, kayıplar ve silahlar verilmez (kaynakta yok). Kesin olarak aktarılabilen: tarih 5 Temmuz 1413; taht mücadelesinin Mûsâ ile son aşaması yaklaşık iki yıl sürdü; Mehmed'in safında Bizans, Dulkadıroğlu, Sırp Despotu Stefan Lazareviç, George Brankoviç ve Rumeli uç beyleri yer aldı. Sonuç Mehmed'in tek hükümdar kalmasıdır.",
+  kesinlik:"kesin",
+  yayin_adayi:false,
+  kaynak:"Mollaoğlu, AÜ DTCF Dergisi 49/2 (2009), s. 175-176 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. yayin_adayi false: rakam kartı ama kaynak savaşı yalnız geçerken anıyor; rakam veren akademik çalışma (ör. Kastritsis 2007) okunmadı." },
+
+// ---- 10. Şeyh Bedreddin (1416) ----
+{ id:"sa-bedreddin-seyir", tur:"savas-hikayesi",
+  baslik:"Bedreddin isyanı: Karaburun, Manisa ve Deliorman",
+  olay:["1416-05-01|Şeyh Bedreddin isyanı"],
+  kisa:"Börklüce ve Torlak Kemal hareketlerini Bayezid Paşa bastırdı; Bedreddin Deliorman'dan yakalanıp Serez'de idam edildi.",
+  metin:"Mehmed Çelebi Bedreddin'i İznik'te ikamete mecbur etmişti. Aydın'da, Karaburun'da Börklüce Mustafa binlerce kişiyle ayaklandı; Vezir Bayezid Paşa bastırdı ve Börklüce çarmıha gerilerek öldürüldü. Manisa'da Torlak Kemal de yakalanıp asıldı. Bedreddin ise İsfendiyar ülkesine, oradan Eflak'a ve Deliorman'a geçti; çevresinde büyük kitleler toplandı. Osmanlı kaynaklarına göre yanındakilerin çoğu Börklüce ve Torlak'ın akıbetini duyunca dağıldı, kısa bir çatışmadan sonra yakalandı ve Serez'de asıldı. Malına dokunulmadı. Üç hareketin birbirine bağlı olup olmadığı tartışılır: Fatih Sarıkaya, Börklüce ile Bedreddin ayaklanmalarının bağımsız olduğunu savunur.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Selahattin Döğüş, «Şeyh Bedreddîn ve Rumeli Gazileri», s. 78-79 (dergipark.org.tr/tr/download/article-file/114106) · Fatih Sarıkaya, «Şeyh Bedreddin İsyanı ile Karıştırılan Bir Ayaklanma: Börklüce Mustafa İsyanı», Adıyaman Üni. SBE Dergisi 9/26 (2017), s. 804-812 (dergipark.org.tr/download/article-file/338308) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. TARİH: Döğüş idamı 1416 gösterir; mevcut 'edebiyat-idam-edilen-sair-alim' kartı TDV'ye dayanarak 823 (1420) der — çelişki, karta idam yılı yazılmadı. Kronoloji 1416-05-01 (gün 'gelenek' değil, yalnız yıl). Sarıkaya üç hareketin ayrı zamanlarda olduğunu savunur." },
+
+{ id:"sa-bedreddin-rakam", tur:"savas-hikayesi",
+  baslik:"Bedreddin isyanında rakamlar: iki bin kişilik Torlak çevresi",
+  olay:["1416-05-01|Şeyh Bedreddin isyanı"],
+  kisa:"Eldeki sayılar azdır ve kroniklere dayanır: Torlak'ın çevresinde yaklaşık iki bin, Bedreddin'in üzerine gönderilen iki yüz asker.",
+  metin:"Fatih Sarıkaya'ya göre Manisa'da Torlak Kemal etrafında yaklaşık iki bin kişi toplamıştı; Selahattin Döğüş aynı büyüklüğü «iki bine yakın» diye verir. Döğüş, Börklüce Mustafa için yalnız «binlerce kişi» der. Osmanlı kaynaklarına dayandırdığı anlatımda Mehmed Çelebi, Bedreddin'in üzerine Vezir Bayezid Paşa'yı iki yüz askerle gönderir; Paşa'nın karşısında az sayıda kişi kalmıştı. İsyancıların toplam kaybı ve Karaburun'daki çarpışmaların sayıları okunan bu iki çalışmada yoktur (kaynakta yok).",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Döğüş, «Şeyh Bedreddîn ve Rumeli Gazileri», s. 78-79 · Sarıkaya, Adıyaman Üni. SBE Dergisi 9/26 (2017), s. 810 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Sayılar ikincil aktarım (Sarıkaya Torlak için Oruç, Anonim, Lütfi Paşa vb. gösterir); birbirinden bağımsız teyit sayılmaz. Dukas'taki Börklüce ordusu sayıları okunmadı." },
+
+// ---- 11. Gelibolu (1416) — seyir kartları zaten var: savas-gelibolu-1416, venedik-savas-gelibolu-1416 ----
+{ id:"sa-gelibolu-deniz-rakam", tur:"savas-hikayesi",
+  baslik:"Gelibolu 1416'da rakamlar: 15 Venedik gemisi mi, 17 mi?",
+  olay:["1416-05-29|Gelibolu deniz yenilgisi (Venedik)"],
+  kisa:"Dukas'a göre Venedikliler 27 Osmanlı gemisi ele geçirdi; esirler arasında 1100 kişilik bir grup anılır.",
+  metin:"Venedik filosu için iki sayı vardır: Sait Emre Çiftçi'nin metninde Pietro Loredan 15 gemiyle harekete geçer; Dukas ise Adriyatik'ten çıkan 10 gemiye sonradan 7 gemi katıldığını yazar. Dukas'a göre Venedikliler toplam 27 Osmanlı gemisi ele geçirip Bozcaada'ya döndü. Ele geçirilen esirler arasında, Osmanlı tarafına geçmiş Giorgio Calergi ile Katalan, Sicilyalı, Provanslı ve Cenevizliler dâhil 1100 kişi sayılır; bir kısmı Bozcaada'da kazığa oturtuldu. Loredan'ın raporuna göre sabah başlayan savaş iki saat sürdü; Loredan yaralanma tehlikesi geçirdi. Osmanlı komutanı Çalı Bey öldü. Osmanlı gemi ve asker mevcudu kaynakta yok.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Sait Emre Çiftçi, «Mehmed Çelebi Saltanatında Gelibolu Savaşı (29 Mayıs 1416)», OTAM 55 (2024), s. 36-38 (dergipark.org.tr/en/download/article-file/3900591) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir için iki mevcut kart (savas-gelibolu-1416, venedik-savas-gelibolu-1416) yeterli; yalnız rakam. Eski karttaki '12 gemi / 4000 ölü' OTAM'da yok. Romanin, Sanudo, Dukas Çiftçi üzerinden aktarılıyor, kendileri okunmadı." },
+
+// ---- 12. Selanik (1430) ----
+{ id:"sa-selanik-1430-seyir", tur:"savas-hikayesi",
+  baslik:"Selanik 1430: üç teslim çağrısı ve dördüncü gün hücumu",
+  olay:["1430-03-29|Selanik'in kesin fethi"],
+  kisa:"Açlık ve bölünmüşlük içindeki şehir, II. Murad'ın teslim çağrılarından sonra 29 Mart 1430'da hücumla alındı.",
+  metin:"1423'te Osmanlı baskısı altındaki Selanik Venedik'e bırakılmıştı; yedi yıllık savaşta abluka halkı aç bıraktı, birçok kişi Türk tarafına geçti. II. Murad Şubat 1430'da Edirne'den Serez'e geldi; 26 Mart'ta Anadolu Beylerbeyi Hamza ve Rumeli Beylerbeyi Sinan ile şehrin önündeydi. Anagnostis'e göre teslim için üç kez çağrı yaptı. 28 Mart'ta Venedikliler limandaki üç kadırgayı korumak için surlardaki okçuları çekince halkın çoğu onların kaçtığını sanıp gece yarısı surları terk etti. Kuşatmanın dördüncü günü şehir sarıldı ve 29 Mart'ta alındı. Sultan yağmayı durdurdu, bazı ileri gelenlerin fidyesini kendi ödedi ve kaçanların dönmesini istedi.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Melek Delilbaşı, «Selanik'in Venedik İdaresine Geçmesi ve Osmanlı-Venedik Savaşı (1423-1430)», Belleten, s. 586-588 (belleten.gov.tr/tam-metin-pdf/1431/tur) · Delilbaşı, «Selanik ve Yanya'da Osmanlı Egemenliğinin Kurulması», s. 103-104 (dergipark.org.tr/en/download/article-file/1913072) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. İki makale de aynı yazarın; bağımsız teyit sayılmaz. 29 Mart günü mevcut 'r5-epir-selanik-sonrasi' ve kronoloji ile uyumlu. İkinci makalenin başlığı taranmış sayfa üstbilgisinden alındı." },
+
+{ id:"sa-selanik-1430-rakam", tur:"savas-hikayesi",
+  baslik:"Selanik'te rakamlar: Anagnostis'e göre yaklaşık 7000 esir",
+  olay:["1430-03-29|Selanik'in kesin fethi"],
+  kisa:"Görgü tanığı Anagnostis yaklaşık 7000 esirden söz eder; 1430 hücumundaki Osmanlı ordusunun sayısı kaynakta yok.",
+  metin:"Şehrin alınışını gören Ioannes Anagnostis'e göre, kendisi de aralarında olmak üzere yaklaşık 7000 Selanikli esir alındı. Kale kuşatmanın dördüncü gününde sarıldı ve 29 Mart 1430'da alındı. 1430 hücumu için iki ordunun mevcudu ve ölü sayısı yoktur (kaynakta yok). Öncesine ait sayılar Venedik kayıtlarındandır: 1423'te şehri 5.000 Türk kuşatıyordu, içeride 20-25 bin kişi kaldığı söyleniyordu; 14 Mayıs 1426 tarihli kayda göre 30.000 kişilik bir kuşatma püskürtüldü, Türkler 2000'den fazla ölü verdi. Savaş 4 Eylül'de Edirne'de imzalanan barışla kapandı; Venedik Selanik ve çevresinde Osmanlı hâkimiyetini tanıdı.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Delilbaşı, «Selanik ve Yanya'da Osmanlı Egemenliğinin Kurulması», s. 103 · Delilbaşı, «Selanik'in Venedik İdaresine Geçmesi…», Belleten, s. 575, 584, 588 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 7000 rakamı tek görgü tanığına (Anagnostis, Delilbaşı aktarımı) dayanır. 1423 ve 1426 sayıları Delilbaşı'nın Morosini kodeksinden aktarımıdır (Venedik tarafı; kodeks okunmadı)." }
+
+];
