@@ -160,6 +160,94 @@ D2 = D2 + D3
 for _i, _a, _b, _ta, _tb in D2:
     _f = max(FD[_ta], FD[_tb])
     CIFTLER.append((_i, [_a, _b], [_ta, _tb], _f, "%s-%s siniri (antlasma metni OKUNMADI; f = iki kunyenin ortak baslangici)" % (_a, _b), _f))
+# --- DALGA 1 (Emre 15 Aralik 2026, harita-2000 geri sarma): 1990-2000 yeni devletler (SSCB/Yugoslavya/Cekoslovakya/Almanya).
+# f = iki kunyenin ortak baslangici (devletler.js). 'Yugoslavia' = NE Serbia+Montenegro+Kosovo birlesimi.
+FD3 = {"rusya-federasyonu": "1991-12-26", "ukrayna": "1991-08-24", "belarus": "1991-08-25", "moldova": "1991-08-27",
+       "estonya-cumhuriyeti-yeniden": "1991-08-20", "letonya-cumhuriyeti-yeniden": "1991-08-21", "litvanya-cumhuriyeti-yeniden": "1990-03-11",
+       "makedonya": "1991-09-08", "hirvatistan": "1991-06-25", "bosna-hersek": "1992-03-03", "slovenya": "1991-06-25",
+       "cekya": "1993-01-01", "slovakya": "1993-01-01", "almanya-birlesik": "1990-10-03",
+       "yugoslavya-federal-cumhuriyeti": "1992-04-27", "polonya-iii-cumhuriyet": "1989-12-31", "romanya-cumhuriyeti": "1989-12-22",
+       "macaristan-cumhuriyeti": "1989-10-23", "bulgaristan-cumhuriyeti": "1990-11-15", "yunanistan-cumhuriyeti": "1973-06-01",
+       "arnavutluk-cumhuriyeti": "1991-04-29", "avusturya-ikinci-cumhuriyet": "1945-04-27", "italya-cumhuriyeti": "1946-06-18",
+       "isvicre": "1291-08-01", "fransa-cumhuriyet": "1792-09-22", "luksemburg": "1890-11-23", "belcika": "1830-10-04",
+       "hollanda": "1581-07-26", "danimarka": "0950-01-01", "finlandiya": "1917-12-06", "norvec": "1905-06-07",
+       "gurcistan-cumhuriyeti": "1991-04-09", "azerbaycan-cumhuriyeti": "1991-10-18", "cin-halk-cumhuriyeti": "1949-10-01"}
+FD.update(FD3)
+# (id, NE A, NE B, atlas A, atlas B)
+D3 = [
+ ("ee-lv", "Estonia", "Latvia", "estonya-cumhuriyeti-yeniden", "letonya-cumhuriyeti-yeniden"),
+ ("ee-ru", "Estonia", "Russia", "estonya-cumhuriyeti-yeniden", "rusya-federasyonu"),
+ ("lv-lt", "Latvia", "Lithuania", "letonya-cumhuriyeti-yeniden", "litvanya-cumhuriyeti-yeniden"),
+ ("lv-ru", "Latvia", "Russia", "letonya-cumhuriyeti-yeniden", "rusya-federasyonu"),
+ ("lv-by", "Latvia", "Belarus", "letonya-cumhuriyeti-yeniden", "belarus"),
+ ("lt-by", "Lithuania", "Belarus", "litvanya-cumhuriyeti-yeniden", "belarus"),
+ ("lt-pl", "Lithuania", "Poland", "litvanya-cumhuriyeti-yeniden", "polonya-iii-cumhuriyet"),
+ ("lt-ru", "Lithuania", "Russia", "litvanya-cumhuriyeti-yeniden", "rusya-federasyonu"),
+ ("by-ru", "Belarus", "Russia", "belarus", "rusya-federasyonu"),
+ ("by-ua", "Belarus", "Ukraine", "belarus", "ukrayna"),
+ ("by-pl", "Belarus", "Poland", "belarus", "polonya-iii-cumhuriyet"),
+ ("ua-ru", "Ukraine", "Russia", "ukrayna", "rusya-federasyonu"),
+ ("ua-md", "Ukraine", "Moldova", "ukrayna", "moldova"),
+ ("ua-pl", "Ukraine", "Poland", "ukrayna", "polonya-iii-cumhuriyet"),
+ ("ua-sk", "Ukraine", "Slovakia", "ukrayna", "slovakya"),
+ ("ua-hu", "Ukraine", "Hungary", "ukrayna", "macaristan-cumhuriyeti"),
+ ("ua-ro", "Ukraine", "Romania", "ukrayna", "romanya-cumhuriyeti"),
+ ("md-ro", "Moldova", "Romania", "moldova", "romanya-cumhuriyeti"),
+ ("mk-gr", "North Macedonia", "Greece", "makedonya", "yunanistan-cumhuriyeti"),
+ ("mk-al", "North Macedonia", "Albania", "makedonya", "arnavutluk-cumhuriyeti"),
+ ("mk-bg", "North Macedonia", "Bulgaria", "makedonya", "bulgaristan-cumhuriyeti"),
+ ("mk-yu", "North Macedonia", "Yugoslavia", "makedonya", "yugoslavya-federal-cumhuriyeti"),
+ ("hr-ba", "Croatia", "Bosnia and Herzegovina", "hirvatistan", "bosna-hersek"),
+ ("hr-hu", "Croatia", "Hungary", "hirvatistan", "macaristan-cumhuriyeti"),
+ ("hr-yu", "Croatia", "Yugoslavia", "hirvatistan", "yugoslavya-federal-cumhuriyeti"),
+ ("ba-yu", "Bosnia and Herzegovina", "Yugoslavia", "bosna-hersek", "yugoslavya-federal-cumhuriyeti"),
+ ("si-at", "Slovenia", "Austria", "slovenya", "avusturya-ikinci-cumhuriyet"),
+ ("si-it", "Slovenia", "Italy", "slovenya", "italya-cumhuriyeti"),
+ ("si-hu", "Slovenia", "Hungary", "slovenya", "macaristan-cumhuriyeti"),
+ ("cz-sk", "Czechia", "Slovakia", "cekya", "slovakya"),
+ ("cz-de", "Czechia", "Germany", "cekya", "almanya-birlesik"),
+ ("cz-pl", "Czechia", "Poland", "cekya", "polonya-iii-cumhuriyet"),
+ ("cz-at", "Czechia", "Austria", "cekya", "avusturya-ikinci-cumhuriyet"),
+ ("sk-pl", "Slovakia", "Poland", "slovakya", "polonya-iii-cumhuriyet"),
+ ("sk-hu", "Slovakia", "Hungary", "slovakya", "macaristan-cumhuriyeti"),
+ ("sk-at", "Slovakia", "Austria", "slovakya", "avusturya-ikinci-cumhuriyet"),
+ ("de-pl", "Germany", "Poland", "almanya-birlesik", "polonya-iii-cumhuriyet"),
+ ("de-at", "Germany", "Austria", "almanya-birlesik", "avusturya-ikinci-cumhuriyet"),
+ ("de-ch", "Germany", "Switzerland", "almanya-birlesik", "isvicre"),
+ ("de-fr", "Germany", "France", "almanya-birlesik", "fransa-cumhuriyet"),
+ ("de-lu", "Germany", "Luxembourg", "almanya-birlesik", "luksemburg"),
+ ("de-be", "Germany", "Belgium", "almanya-birlesik", "belcika"),
+ ("de-nl", "Germany", "Netherlands", "almanya-birlesik", "hollanda"),
+ ("de-dk", "Germany", "Denmark", "almanya-birlesik", "danimarka"),
+ ("ru-fi", "Russia", "Finland", "rusya-federasyonu", "finlandiya"),
+ ("ru-no", "Russia", "Norway", "rusya-federasyonu", "norvec"),
+ ("ru-pl", "Russia", "Poland", "rusya-federasyonu", "polonya-iii-cumhuriyet"),
+ ("ru-ge", "Russia", "Georgia", "rusya-federasyonu", "gurcistan-cumhuriyeti"),
+ ("ru-az", "Russia", "Azerbaijan", "rusya-federasyonu", "azerbaycan-cumhuriyeti"),
+ ("ru-cn", "Russia", "China", "rusya-federasyonu", "cin-halk-cumhuriyeti"),
+ ("yu-hu", "Yugoslavia", "Hungary", "yugoslavya-federal-cumhuriyeti", "macaristan-cumhuriyeti"),
+ ("yu-ro", "Yugoslavia", "Romania", "yugoslavya-federal-cumhuriyeti", "romanya-cumhuriyeti"),
+ ("yu-bg", "Yugoslavia", "Bulgaria", "yugoslavya-federal-cumhuriyeti", "bulgaristan-cumhuriyeti"),
+ ("yu-al", "Yugoslavia", "Albania", "yugoslavya-federal-cumhuriyeti", "arnavutluk-cumhuriyeti"),
+ ("hu-at", "Hungary", "Austria", "macaristan-cumhuriyeti", "avusturya-ikinci-cumhuriyet"),
+ ("hu-ro", "Hungary", "Romania", "macaristan-cumhuriyeti", "romanya-cumhuriyeti"),
+]
+# SSCB donemi (Ağustos-Aralik 1991): bagimsizligini ilan eden cumhuriyetin Rusya SFSC ile siniri = sovyet-rusya ile sinir.
+SSCB_KUNYE = "sovyet-rusya"
+SSCB_T = "1991-12-26"
+SSCB_ID = {"ee-ru", "lv-ru", "lt-ru", "by-ru", "ua-ru", "ru-ge", "ru-az"}
+for _i, _a, _b, _ta, _tb in D3:
+    _f = max(FD[_ta], FD[_tb])
+    CIFTLER.append((_i, [_a, _b], [_ta, _tb], _f, "%s-%s siniri (antlasma metni OKUNMADI; f = iki kunyenin ortak baslangici)" % (_a, _b), _f))
+    D2.append((_i, _a, _b, _ta, _tb))
+for _i, _a, _b, _ta, _tb in list(D3):
+    if _i in SSCB_ID:
+        _x = _tb if _ta == "rusya-federasyonu" else _ta
+        _fx = FD[_x]
+        if _fx < SSCB_T:
+            _tt = [_ta, _tb]
+            _tt[_tt.index("rusya-federasyonu")] = SSCB_KUNYE
+            CIFTLER.append((_i + "-sscb", [_a, _b], _tt, _fx, "%s-SSCB(Rusya SFSC) siniri (metin OKUNMADI; 1991 bagimsizlik gunu -> SSCB sonu)" % _a, _fx))
 CS_EK = {"Myanmar": "Myanmar (Burma)", "Malaysia": "Malaysia", "Gambia": "Gambia", "Senegal": "Senegal", "United Arab Emirates": "United Arab Emirates",
          "Oman": "Oman", "Egypt": "Egypt", "Lebanon": "Lebanon", "Armenia": "Armenia", "Georgia": "Georgia", "Azerbaijan": "Azerbaijan",
          "Turkey": "Turkey (Ottoman Empire)", "Papua New Guinea": "Papua New Guinea", "Indonesia": "Indonesia", "Suriname": "Surinam",
@@ -167,7 +255,13 @@ CS_EK = {"Myanmar": "Myanmar (Burma)", "Malaysia": "Malaysia", "Gambia": "Gambia
          "Tajikistan": "Tajikistan", "eSwatini": "Swaziland (Eswatini)", "South Africa": "South Africa", "Mozambique": "Mozambique",
          "Russia": "Russia (Soviet Union)", "Burundi": "Burundi", "Rwanda": "Rwanda", "United Republic of Tanzania": "Tanzania (Tanganyika)",
          "Bhutan": "Bhutan", "Lesotho": "Lesotho", "Qatar": "Qatar", "Belize": "Belize", "Mexico": "Mexico", "Slovenia": "Slovenia",
-         "Croatia": "Croatia", "Brunei": "Brunei"}
+         "Croatia": "Croatia", "Brunei": "Brunei",
+         "Estonia": "Estonia", "Latvia": "Latvia", "Lithuania": "Lithuania", "Belarus": "Belarus (Byelorussia)", "Ukraine": "Ukraine",
+         "Moldova": "Moldova", "Poland": "Poland", "Hungary": "Hungary", "Romania": "Rumania", "North Macedonia": "Macedonia (FYROM/North Macedonia)",
+         "Greece": "Greece", "Albania": "Albania", "Bulgaria": "Bulgaria", "Yugoslavia": "Yugoslavia", "Bosnia and Herzegovina": "Bosnia-Herzegovina",
+         "Austria": "Austria", "Czechia": "Czech Republic", "Slovakia": "Slovakia", "Germany": "German Federal Republic",
+         "Switzerland": "Switzerland", "France": "France", "Luxembourg": "Luxembourg", "Belgium": "Belgium", "Netherlands": "Netherlands",
+         "Denmark": "Denmark", "Finland": "Finland", "Norway": "Norway"}
 
 ne = json.load(open("veri-kaynak/ne_10m_admin_0_countries.geojson", encoding="utf-8"))
 NE = {}
@@ -176,6 +270,7 @@ for f in ne["features"]:
     NE[ad] = make_valid(shape(f["geometry"]))
 NE["Yugoslavia"] = unary_union([NE["Republic of Serbia"], NE["Montenegro"], NE["Kosovo"]])
 
+NE["Yugoslavia"] = make_valid(unary_union([NE["Republic of Serbia"], NE["Montenegro"], NE["Kosovo"]]))
 cs = json.load(open(cs_yol))
 gun = "2000-06-15"
 C = {}
@@ -320,7 +415,7 @@ for idson, (na, nb), taraflar, f0, antlasma, tarih in CIFTLER:
         if kid in KOR:
             continue
         kayitlar.append({
-            "id": kid, "taraflar": taraflar, "f": f0, "t": "2000-12-31", "kategori": "D", "sinif": "E",
+            "id": kid, "taraflar": taraflar, "f": f0, "t": (SSCB_T if idson.endswith("-sscb") else "2000-12-31"), "kategori": "D", "sinif": "E",
             "sinif_not": "E: hat kesin, ancak tanima kaniti tablosu (denetim/TANINMA-1923-0916.json) 2000'i kapsamaz; F icin kanit gerekir",
             "sol_taraf": taraflar[0], "hat": [list(q) for q in pts], "uzunluk_km": round(km(p), 1),
             "geometri_kaynagi": "Natural Earth 10m admin-0 ortak siniri (kamu mali; BUGUNKU cizgi) - 2000-06-15 CShapes 2.0 ortak siniriyla OLCULDU (hat p95 %.1f km, CShapes kapsama %%%d)" % (p95, round(kapsama * 100)),
