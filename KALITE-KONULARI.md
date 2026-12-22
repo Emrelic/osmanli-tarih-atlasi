@@ -25,3 +25,23 @@ gece-gündüz işi (model gerekir mi).
 Harita `data/*.js` poligonlarından çizilir; poligonlar JS ile okunur. Üst üste binme, boşluk, küçük parça,
 uç uca gelmeme **geometri hesabıyla** ölçülür (EMRELIC tarama: 42 tarih, 98 örtüşen çift).
 Ekran görüntüsü yalnız şüpheli noktayı gözle teyit için.
+
+## Harita gezisi: devlet grupları (Emre, 22.12.2026)
+Her grup için o devletlerin kronoloji maddeleri tek tek okunur; her madde için haritada o günün
+değişimi beklenen yerde görünüyor mu ölçülür (olay günü −1 / olay günü), anomaliler notlanır.
+Araç: `arac/olay_harita_uyum.py` (modelsiz; model yalnız UYUMSUZ satırlara bakar).
+1. Osmanlı, Büyük Selçuklu, Anadolu Selçuklu, beylikler
+2. Bizans/Roma, Batı Roma, Latin, Trabzon, İznik, Epir, Kefe, Atina ve Roma ile ilgili hepsi
+3. İran: Pers (Ahameniş), Sasani, Pehlevi ve arası hepsi
+4. Rusya: knezlikten SSCB'ye hepsi
+5. Lehistan, Litvanya, Polonya ve ilgili hepsi
+6. Avusturya, Kutsal Roma Germen İmparatorluğu, Macaristan
+7. Venedik, Ceneviz, Napoli, Papalık, Piyemonte, İtalya
+8. Fransa: Karolenjlerden başlayarak krallık, imparatorluk, cumhuriyet
+9. İspanya, Portekiz, Aragon, Kastilya ve ispanyol devletleri
+10. Hollanda, İsveç, Danimarka
+11. İngiltere, Amerika Birleşik Devletleri
+12. Hindistan ve Hindistan'daki hepsi
+13. Japonya, Kore
+14. Çin
+15. Endonezya, Malezya ve o bölgedeki hepsi
