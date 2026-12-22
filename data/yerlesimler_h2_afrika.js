@@ -888,7 +888,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 // Darb el-Erbaîn kervan yolunun natron kuyusu; Vaday-Mısır yolunun düğümü.
 { ad:"Bîr Natrûn", tur:"bolge", lat:18.200, lon:26.000, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — hiçbir devletin fiilî idaresi yoktu; kervan kuyusu",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01",t:"2000-12-31",d:"sudan-cumhuriyeti",kaynak:"POSTIT #292-295 (22 Aralık 2026) · komşu-nokta/sahipsizlik: 10 Aralık 1999 itibarıyla modern devlet sınırı (devletler.js künye; NE 10m ADM0=SDN içinde); bu bölge önceden kasıtlı boşluktu, modern egemenlik dilimi eklendi"}], d:[], v:[] },
 
 { ad:"Merga vahası", tur:"bolge", lat:19.350, lon:26.300, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — fiilî idare yok",
@@ -900,11 +900,11 @@ window.YERLESIMLER_H2_AFRIKA = [
 
 { ad:"Vâdî Hovâr", tur:"bolge", lat:17.400, lon:24.800, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"kurumuş vadi — fiilî idare yok",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01",t:"2000-12-31",d:"sudan-cumhuriyeti",kaynak:"POSTIT #292-295 (22 Aralık 2026) · komşu-nokta/sahipsizlik: 10 Aralık 1999 itibarıyla modern devlet sınırı (devletler.js künye; NE 10m ADM0=SDN içinde); bu bölge önceden kasıtlı boşluktu, modern egemenlik dilimi eklendi"}], d:[], v:[] },
 
 { ad:"Cebel Ûveynât", tur:"bolge", lat:21.870, lon:25.020, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Mısır-Libya-Sudan üçgeni; fiilî idare yok",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01",t:"2000-12-31",d:"sudan-cumhuriyeti",kaynak:"POSTIT #292-295 (22 Aralık 2026) · komşu-nokta/sahipsizlik: 10 Aralık 1999 itibarıyla modern devlet sınırı (devletler.js künye; NE 10m ADM0=SDN içinde); bu bölge önceden kasıtlı boşluktu, modern egemenlik dilimi eklendi"}], d:[], v:[] },
 
 // ⚠️ 20,500/24,500 → 20,000/25,200: ilk koordinat LİBYA'ya düşüyordu.
 // 🔴 EMEKLİ — 18 Ağustos 2026, Emre'nin onayıyla (dolgu noktası ölçümü).
