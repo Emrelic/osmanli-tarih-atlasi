@@ -146,6 +146,70 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_1223 = [
   kesinlik:"tartismali",
   yayin_adayi:true,
   kaynak:"Delilbaşı, «Selanik ve Yanya'da Osmanlı Egemenliğinin Kurulması», s. 103 · Delilbaşı, «Selanik'in Venedik İdaresine Geçmesi…», Belleten, s. 575, 584, 588 — açıldı ve okundu",
-  ic_not:"SAVAŞ ANLATISI 23.12. 7000 rakamı tek görgü tanığına (Anagnostis, Delilbaşı aktarımı) dayanır. 1423 ve 1426 sayıları Delilbaşı'nın Morosini kodeksinden aktarımıdır (Venedik tarafı; kodeks okunmadı)." }
+  ic_not:"SAVAŞ ANLATISI 23.12. 7000 rakamı tek görgü tanığına (Anagnostis, Delilbaşı aktarımı) dayanır. 1423 ve 1426 sayıları Delilbaşı'nın Morosini kodeksinden aktarımıdır (Venedik tarafı; kodeks okunmadı)." },
+
+// ---- 38. Varna (1444) ----
+{ id:"sa-varna-seyir", tur:"savas-hikayesi",
+  baslik:"Varna 1444: kanatta çözülme, merkezde kralın son hücumu",
+  olay:["1444-11-10|Varna Zaferi"],
+  kisa:"Sağ kanadı dağılan Haçlılar merkezde üstünlüğü yakaladı; III. Władysław'ın yeniçerilere atılması savaşı bitirdi.",
+  metin:"Haçlı ordusu göl ile tepeler arasında, arkası Varna ve denize dönük bir yay biçiminde dizildi. İki ordu yaklaşık üç saat bekledi; bu sırada çıkan fırtına Haçlı sancaklarını parçaladı. Osmanlı akıncı ve azapları tepelerin dibindeki sağ kanada yüklendi; iki saldırı püskürtülünce saflar açıldı, Karaca Bey'in Anadolu sipahileri bu kanadı dağıttı. Władysław ile Hunyadi merkezden karşı saldırıya geçip Anadolu birliklerini bozdu; Karaca Bey öldü. Hunyadi Rumeli süvarisiyle uğraşırken kral yaklaşık 500 zırhlı atlıyla yeniçerilere saldırdı, safı yardı ama arkası gelmedi; kuşatılıp öldürüldü. Haber yayılınca Haçlılar kaçtı; Hunyadi küçük bir grupla kuzeye çekildi. Türk kaynaklarına göre zaferden önce II. Murad geri çekilmeyi düşünmüştü.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Karol Olejnik, «Bitwa pod Warną», Balcanica Posnaniensia 8 (1997), s. 9-14 (pressto.amu.edu.pl/index.php/bp/article/view/54681) — açıldı ve okundu (Lehçe)",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir Olejnik'in anlatımıdır; o da büyük ölçüde Długosz ve anonim Türk kroniğine dayanır (bunlar okunmadı)." },
+
+{ id:"sa-varna-rakam", tur:"savas-hikayesi",
+  baslik:"Varna'da sayılar: 20 bine karşı 40-55 bin",
+  olay:["1444-11-10|Varna Zaferi"],
+  kisa:"Modern tahminler Haçlıları 20 binin biraz altında, Osmanlı ordusunu onun iki katından fazla gösterir.",
+  metin:"Karol Olejnik'e göre krala yaklaşık 16.000 asker eşlik etti, Bulgaristan'da yaklaşık 4.000 Eflaklı katıldı; savaş günü mevcut, yoldaki kayıplar yüzünden 20.000'in biraz altındaydı. Osmanlılar en çok 50-55 bin kişiydi; kaynaklardaki 100 bin ve üstü abartılıdır. Franz Babinger ise II. Murad'ın Anadolu'dan getirdiği kuvveti yaklaşık 40.000 verir ve Batı'da bunun 100.000'e şişirildiğini yazar. Kayıp: savaşa katılan Andreas de Palatio kral ordusunun dörtte birini yitirdiğini kaydetti; Olejnik bunu yaklaşık 5.000 ölü ve esir, Osmanlı kaybını ise yaklaşık 10.000 olarak tahmin eder. Kral III. Władysław savaş alanında kaldı, Kardinal Cesarini de öldü.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Olejnik, Balcanica Posnaniensia 8 (1997), s. 8-9 ve 14 · Franz Babinger, «Murad'dan Murad'a: Varna Savaşı'nın (1444) Öncesi ve Sonrası», çev. H. O. Ercan, Harp Tarihi Dergisi 7 (2023), s. 202-203 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Kayıp sayıları Olejnik'in kendi tahminidir. Babinger'in 40.000'i yalnız boğazı geçen kuvvet; Trakya'dan katılanlar buna eklenir. TDV okunamadı." },
+
+// ---- 41. İstanbul kuşatması (1453) — anlatı kartı zaten var: kitapcik-istanbul-fethi-1453 ----
+{ id:"sa-istanbul-1453-rakam", tur:"savas-hikayesi",
+  baslik:"1453'te sayılar: surların iki yanında kaç kişi vardı?",
+  olay:["1453-04-06|İstanbul kuşatması başladı","1453-05-29|İstanbul'un Fethi"],
+  kisa:"Emecen'e göre Edirne'den yaklaşık 100 bin insan yürüdü, ama muharip güç bunun altındaydı.",
+  metin:"Feridun Emecen'e göre II. Mehmed Edirne'den yaklaşık 100.000 kişiyle yola çıktı; hepsi savaşçı değildi. Kapıkulu ve yeniçeriler 10.000'i bulmuyor, yeniçeriler yaklaşık 5.000, azaplar 15.000, eyalet atlıları 20.000 dolayındaydı; yaklaşık 1.500 lağımcı vardı. Batı kaynaklarındaki 300.000 gibi sayıların tarihî değeri yoktur. Gelibolu'dan gelen donanma Barbaro'ya göre 145 parçaydı. Karşıda eli silah tutan yaklaşık 30.000 savunucu hesaplanır; bunların 8-9 bini profesyoneldi. Kuşatmadan önce Giustiniani 400'ü Cenevizli 700 adamla geldi. 20 Nisan deniz çarpışmasında Osmanlı kaybı için söylenen 10-12 bin yanlıştır; Emecen en çok 200 civarını ileri sürer.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Feridun M. Emecen, «Konstantinopolis'in Son Kuşatması ve Düşüşü», Büyük İstanbul Tarihi, s. 307-309 ve 321 (istanbultarihi.ist) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Seyir için 'kitapcik-istanbul-fethi-1453' var, yeniden üretilmedi. Barbaro (145 parça) Emecen üzerinden. Toplam fetih kaybı bu kartta verilmedi: okunan bölümlerde aranıp alınmadı." },
+
+// ---- 44. Londari (1459) ----
+{ id:"sa-londari-seyir", tur:"savas-hikayesi",
+  baslik:"Londari 1459: iki kardeşin kavgasında Türk yardımı",
+  olay:["1459-01-01|Kardeş kavgası: Thomas Londari'de Dimitrios'un çağırdığı Türklere yenildi"],
+  kisa:"Despot Thomas kardeşine ve Osmanlı'ya karşı ayaklandı; Londari'ye gelen Türk birlikleri onu bozup şehre kapattı.",
+  metin:"Mora'yı paylaşan iki Palaiologos kardeşten Thomas, 1459 başında hem Dimitrios'a saldırdı hem de sultana karşı ayaklandı. Kalavrita'yı aldı; Dimitrios Arkadya, Sparta çevresi ve Mani'de birçok kaleyi yitirdi. Thomas, önemli Londari kasabasını kardeşinden önce ele geçirdi, Dimitrios da Mistra'ya çekildi. Bunun üzerine Patras yönünden Londari'ye gelen Türk birlikleri Thomas'ın kuvvetlerini kolayca dağıttı ve onu kasabada kuşattı; içeride hastalık ve açlık baş gösterdi. Ancak Türk komutanı, elindeki çok sayıda esir ayak bağı olunca kuşatmayı kaldırdı, Dimitrios'un yanında bir yardımcısını bırakıp takviye istemeye gitti. Thomas yeniden harekete geçti; kardeşlerin Kastritsa'da ettiği barış yemini de uzun sürmedi.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"William Miller, The Latins in the Levant: A History of Frankish Greece (1204-1566), Londra 1908, s. 445-446 (archive.org/details/cu31924028238297) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Eski bir monografi (1908); ikinci bağımsız akademik kaynakla karşılaştırılmadı. Gün/ay kaynakta yok; kronoloji 1459-01-01 yıl hassasiyeti." },
+
+{ id:"sa-londari-rakam", tur:"savas-hikayesi",
+  baslik:"Londari'de rakam yok: asker de kayıp da bilinmiyor",
+  olay:["1459-01-01|Kardeş kavgası: Thomas Londari'de Dimitrios'un çağırdığı Türklere yenildi"],
+  kisa:"Okunan kaynakta iki tarafın mevcudu ve kaybı verilmez.",
+  metin:"William Miller'in anlatımında Londari'de ne Thomas'ın ne Türk birliklerinin sayısı, ne de ölü ve esir sayısı vardır (kaynakta yok). Yalnız Türk komutanının çok sayıda esir aldığı ve bunların hareketini güçleştirdiği belirtilir. Kavganın sonraki safhasında Milano Düşesi Bianca Visconti ile Papa II. Pius'un gönderdiği 300 İtalyan piyadesi anılır; bunlar Londari çarpışmasına ait değildir. Çarpışma küçük ölçekli görünse de sonucu büyüktü: kardeş kavgası sürdü ve II. Mehmed 1460'ta Mora'ya bizzat yürüyerek despotluğa son verdi.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Miller, The Latins in the Levant (1908), s. 445-446 ve devamı — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 1460 ilhakı kronoloji maddeleriyle uyumlu ('Mora'nın fethi' 1460-05-29). 'Küçük ölçekli' ifadesi karta ait yorum." },
+
+// ---- 50. Otranto (1480) — seyir kartı zaten var: savas-otranto-1480-1481 ----
+{ id:"sa-otranto-1480-rakam", tur:"savas-hikayesi",
+  baslik:"Otranto'da sayılar: 8 bin piyade ve bir buçuk yıllık erzak",
+  olay:["1480-08-11|Otranto çıkarması"],
+  kisa:"Gedik Ahmed Paşa geride 8 bin kişilik bir garnizon bıraktı; çıkarma ordusunun toplamı okunan kaynakta yok.",
+  metin:"Haldun Eroğlu'nun aktarımına göre Otranto 11 Ağustos 1480'de alındı. II. Mehmed'in ölümü (1481) ve taht değişikliği üzerine İstanbul'a çağrılan Gedik Ahmed Paşa, şehirde 8.000 piyadeden oluşan bir garnizon ve bir buçuk yıl yeteceği düşünülen erzak bıraktı; kışı geçirip dönmeyi umuyordu ama dönemedi. Napoli Kralı Ferdinand 1481'de şehri kuşattı; İbn Kemal'e göre kuşatma altı ay sürdü ve kaleye yardım gelmedi. Çıkarmaya katılan asker ve gemi sayısı ile iki tarafın kayıpları okunan makalede verilmez (kaynakta yok).",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Haldun Eroğlu, «Mehmet II's Campaign to Italy (1480-1481)», Mediterranean Journal of Humanities I/2 (2011), s. 127-134 (dergipark.org.tr/en/download/article-file/3740345) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 8.000 sayısı Uzunçarşılı'dan aktarmadır. İbn Kemal'in 'altı ay'ı kronolojideki 1480-08/1481-09 aralığındaki kuşatma süresine dairdir; gün değiştirilmedi." }
 
 ];
