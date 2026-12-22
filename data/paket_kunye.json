@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "c6cce1d218dedaf3",
-     "bayt": 6964002
+     "sha": "de2e1c039e31c7d8",
+     "bayt": 6964769
     }
    ],
-   "bayt": 6156929
+   "bayt": 6157353
   },
   {
    "paket": "data/paket_06.js",
@@ -692,8 +692,8 @@
     },
     {
      "yol": "data/kisiler.js",
-     "sha": "35049bacba8c4c10",
-     "bayt": 385601
+     "sha": "c0f3d52954b63bab",
+     "bayt": 385877
     },
     {
      "yol": "data/savaslar.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2048297
+   "bayt": 2048318
   },
   {
    "paket": "data/paket_13.js",
