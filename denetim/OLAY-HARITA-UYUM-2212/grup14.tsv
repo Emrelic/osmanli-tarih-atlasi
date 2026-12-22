@@ -1,0 +1,355 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+KRONOLOJI_SINIR_ASYA[8]	m-008505	1354-01-01	tibet	kurulus	degisim	110951	0	0	ad:Lhasa	UYUMLU	tibet: başladı
+KRONOLOJI_SINIR_ASYA[41]	m-012938	1689-09-06	qing-hanedani	antlasma	degisim	-101260	0	200	ad:Nerçinsk	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_ASYA[42]	m-013400	1727-10-12	qing-hanedani	antlasma	degisim	2687	15	53	ad:Selenginsk	UYUMLU (±15 gün)	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[44]	m-014796	1816-03-04	ingiliz-hindistani	antlasma	degisim	-93	0	1162	ad:Leh (Ladakh)	UYUMSUZ	ingiliz-hindistani: değişim olay yerinden 1162 km uzakta
+KRONOLOJI_SINIR_ASYA[48]	m-015644	1858-05-28	qing-hanedani	antlasma	degisim	-95324	0	1	ad:Aigun	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[50]	m-015715	1860-10-24	ingiltere	antlasma	degisim	-123042	21	67	ad:Hong Kong	UYUMLU (±21 gün)	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[52]	m-015719	1860-11-14	qing-hanedani	antlasma	degisim	-123042	0	0	ad:Habarovka	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[54]	m-015817	1864-10-07	qing-hanedani	antlasma	degisim	-39670	0	56	ad:Çöçek (Tarbagatay)	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[58]	m-016232	1881-08-19	qing-hanedani	antlasma	degisim	0			ad:Gulca (Yining)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,rusya)
+KRONOLOJI_SINIR_ASYA[59]	m-016298	1884-05-22	qing-hanedani	antlasma	degisim	-28917	0	71	ad:Kaşgar	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[61]	m-016361	1887-06-26	qing-hanedani	antlasma	degisim	0			ad:Lạng Sơn	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,fransiz-cinhindi)
+KRONOLOJI_SINIR_ASYA[64]	m-016418	1890-08-27	ingiliz-hindistani	antlasma	degisim	0			ad:Katmandu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,tibet-ganden-phodrang)
+KRONOLOJI_SINIR_ASYA[69]	m-016467	1893-12-20	qing-hanedani	antlasma	degisim	0			ad:Çöçek (Tarbagatay)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,rusya)
+KRONOLOJI_SINIR_ASYA[70]	m-016480	1894-08-23	ingiliz-hindistani	antlasma	degisim	0			ad:Bhamo	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,qing-hanedani)
+KRONOLOJI_SINIR_ASYA[73]	m-016491	1895-03-11	afganistan	antlasma	degisim	-17559	0	0	ad:Horog (Khorog)	UYUMLU	afganistan: gövde değişti
+KRONOLOJI_SINIR_ASYA[76]	m-016521	1896-08-07	qing-hanedani	antlasma	degisim	0			ad:Muang Sing	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,fransiz-cinhindi)
+KRONOLOJI_SINIR_ASYA[77]	m-016543	1897-06-05	ingiliz-hindistani	antlasma	degisim	-1140	0	33	ad:Bhamo	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[79]	m-016579	1899-03-19	ingiltere	antlasma	degisim	30325	21	1733	ad:Hong Kong	UYUMSUZ	ingiltere: değişim olay yerinden 1733 km uzakta
+KRONOLOJI_SINIR_ASYA[85]	m-016767	1909-09-04	joseon	antlasma	degisim	12431	0	10	ad:Hamhung	UYUMLU	joseon: gövde değişti
+KRONOLOJI_SINIR_ASYA[89]	m-017065	1915-06-07	mogolistan	antlasma	degisim	0			ad:Selenginsk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (mogolistan,cin-cumhuriyeti)
+KRONOLOJI_SINIR_ASYA[90]	m-017067	1915-06-12	cin-cumhuriyeti	antlasma	degisim	0			ad:Gulca (Yining)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (cin-cumhuriyeti,rusya)
+KRONOLOJI_SINIR_NOKTA2[31]	m-012416	1642-01-01	tibet-ganden-phodrang	siyaset	degisim	110041	0	0	ad:Sakya Manastırı (Sakya)	UYUMLU	tibet-ganden-phodrang: başladı
+KRONOLOJI_SINIR_NOKTA2[32]	m-012425	1642-08-26	hollanda-formosa	toprak-kayip	azalis	-3138	0	0	ad:San Salvador Kalesi, Heping Ad	UYUMLU	ispanyol-formosa: bitti
+KRONOLOJI_SINIR_NOKTA2[33]	m-012645	1662-02-01	tungning	antlasma	degisim	13351	0	0	ad:Zeelandia Kalesi (Anping, Tain	UYUMLU	tungning: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[34]	m-012833	1683-10-03	qing-hanedani	toprak-kazanc	artis	6121	0	0	ad:Zeelandia Kalesi (Anping, Tain	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[62]	m-016494	1895-04-17	japon-tayvani	antlasma	degisim	14947	0	0	ad:Zeelandia Kalesi (Anping, Tain	UYUMLU	japon-tayvani: başladı
+KRONOLOJI_SINIR_NOKTA2[74]	m-017934	1934-10-10	cin-cumhuriyeti	toprak-kayip	azalis	-40450	0	0	ad:Ruijin (Jiangxi)	UYUMLU	cin-sovyet-cumhuriyeti: bitti
+KRONOLOJI_SINIR_NOKTA2[77]	m-018489	1945-08-17	cin-cumhuriyeti	son	degisim	57207	0	0	ad:Hsinking (Changchun)	UYUMLU	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[78]	m-018490	1945-08-18	sovyet-rusya	isgal	degisim	57207	-1	85	ad:Harbin	UYUMLU (±1 gün)	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[79]	m-018493	1945-08-19	sovyet-rusya	isgal	degisim	57207	-2	85	ad:Mukden (Şenyang)	UYUMLU (±2 gün)	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[80]	m-018494	1945-08-20	sovyet-rusya	isgal	degisim	57207	-3	384	ad:Aigun	UYUMSUZ	cin-cumhuriyeti: değişim olay yerinden 384 km uzakta
+KRONOLOJI_SINIR_NOKTA2[81]	m-018506	1946-03-12	sovyet-rusya	isgal	degisim	0			ad:Mukden (Şenyang)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[82]	m-018511	1946-04-14	sovyet-rusya	isgal	degisim	0			ad:Cilin (Jilin)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[83]	m-018513	1946-04-25	sovyet-rusya	isgal	degisim	0			ad:Harbin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[84]	m-018514	1946-05-03	sovyet-rusya	isgal	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[87]	m-018640	1959-03-28	cin-halk-cumhuriyeti	toprak-kayip	azalis	0			ad:Sakya Manastırı (Sakya)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (cin-halk-cumhuriyeti,tibet-ganden-phodrang)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[14]	m-005413	1127-01-09	jin-hanedani	toprak-kazanc	artis	28294	0	0	ad:Kaifeng	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[15]	m-005453	1130-01-01	karahitay	toprak-kazanc	artis	312513	0	0	ad:Kaşgar	UYUMLU	karahitay: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[16]	m-005577	1141-09-09	karahitay	toprak-kazanc	artis	81486	0	0	ad:Buhara	UYUMLU	karahitay: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[22]	m-006485	1207-07-28	harizmsah	toprak-kazanc	artis	0			ad:Buhara	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (harizmsah,karahitay)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[24]	m-006533	1211-01-01	karahitay	toprak-kazanc	artis	-180526	0	0	ad:Kaşgar	UYUMLU	karahitay: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[27]	m-006626	1218-01-01	mogol-imparatorlugu	toprak-kazanc	artis	151015	0	0	ad:Kaşgar	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[35]	m-006882	1234-01-01	mogol-imparatorlugu	toprak-kazanc	artis	27214	0	0	ad:Kaifeng	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[39]	m-007315	1260-01-01	yuan-hanedani	toprak-kazanc	artis	-707610	0	0	ad:Kaifeng	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[40]	m-007580	1276-02-04	yuan-hanedani	toprak-kazanc	artis	30304	0	0	ad:Hangzhou	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[52]	m-018502	1945-10-25	cin-cumhuriyeti	toprak-kazanc	artis	37678	0	0	ad:Taipei	UYUMLU	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[103]	m-018582	1949-10-01	cin-halk-cumhuriyeti	kurulus	degisim	4319693	0	0	ad:Pekin (Hanbalık)	UYUMLU	cin-halk-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[111]	m-018596	1951-05-23	cin-halk-cumhuriyeti	antlasma	degisim	109872	0	0	ad:Lhasa	UYUMLU	cin-halk-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[333]	m-018870	1997-07-01	cin-halk-cumhuriyeti	antlasma	degisim	16084	0	0	ad:Hong Kong	UYUMLU	cin-halk-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[338]	m-018875	1999-12-20	cin-halk-cumhuriyeti	antlasma	degisim	2147	0	0	ad:Makao (Macau)	UYUMLU	cin-halk-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[200]	m-005378	1123-01-04	jin-hanedani	toprak-kazanc	artis	-60182	0	0	ad:Pekin (Hanbalık)	UYUMLU	liao-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[201]	m-005380	1123-05-07	song	toprak-kazanc	artis	58412	0	0	ad:Pekin (Hanbalık)	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[202]	m-005398	1126-01-04	jin-hanedani	toprak-kazanc	artis	-58412	0	0	ad:Pekin (Hanbalık)	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[203]	m-006593	1215-05-31	mogol-imparatorlugu	toprak-kazanc	artis	60786	0	0	ad:Pekin (Hanbalık)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[204]	m-007317	1260-01-01	yuan-hanedani	toprak-kazanc	artis	440079	0	78	ad:Datong, Hamhung, Karakurum, Li	UYUMLU	yuan-hanedani: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[205]	m-005366	1122-05-10	jin-hanedani	toprak-kazanc	artis	45898	0	0	ad:Datong	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[206]	m-006640	1218-08-23	mogol-imparatorlugu	toprak-kazanc	artis	45779	0	80	ad:Datong, Taiyuan	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[207]	m-005401	1126-09-21	jin-hanedani	toprak-kazanc	artis	45722	0	0	ad:Taiyuan	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[208]	m-005452	1129-11-14	jin-hanedani	toprak-kazanc	artis	10926	0	0	ad:Xi'an (Chang'an)	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[209]	m-005561	1139-04-16	song	toprak-kazanc	artis	40855	0	0	ad:Luoyang, Xi'an (Chang'an)	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[210]	m-005568	1140-06-06	jin-hanedani	toprak-kazanc	artis	10934	0	0	ad:Xi'an (Chang'an)	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[211]	m-006858	1231-09-28	mogol-imparatorlugu	toprak-kazanc	artis	10813	0	0	ad:Xi'an (Chang'an)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[212]	m-005403	1126-11-16	jin-hanedani	toprak-kazanc	artis	29450	0	0	ad:Luoyang	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[213]	m-005567	1140-06-02	jin-hanedani	toprak-kazanc	artis	29238	0	0	ad:Luoyang	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[214]	m-006880	1233-07-17	mogol-imparatorlugu	toprak-kazanc	artis	29558	0	0	ad:Luoyang	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[215]	m-007566	1275-03-27	yuan-hanedani	toprak-kazanc	artis	9950	0	0	ad:Nanking (Nanjing)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[216]	m-007573	1276-01-01	yuan-hanedani	toprak-kazanc	artis	74068	0	0	ad:Chenzhou (Hunan)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[217]	m-007565	1275-01-15	yuan-hanedani	toprak-kazanc	artis	24980	0	0	ad:Wuchang (Wuhan)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[218]	m-007533	1273-03-14	yuan-hanedani	toprak-kazanc	artis	0			ad:Xiangyang	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yuan-hanedani,song)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[219]	m-007613	1278-02-23	yuan-hanedani	toprak-kazanc	artis	55582	0	0	ad:Çongqing (Chongqing)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[220]	m-007586	1276-12-29	yuan-hanedani	toprak-kazanc	artis	25988	0	0	ad:Fuzhou	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[221]	m-005189	1104-05-08	song	toprak-kazanc	artis	25038	0	0	ad:Xining	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[222]	m-005480	1131-02-11	song	toprak-kayip	azalis	-25752	0	0	ad:Xining	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[225]	m-007479	1269-11-26	yuan-hanedani	toprak-kazanc	artis	31061	0	0	ad:Pyongyang	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[229]	m-007537	1273-07-13	yuan-hanedani	toprak-kazanc	artis	1999	0	0	ad:Ceccu (Jeju)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[236]	m-005454	1130-01-01	karahitay	toprak-kazanc	artis	312513	0	0	ad:Hotan	UYUMLU	karahitay: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[237]	m-006535	1211-01-01	karahitay	toprak-kayip	azalis	-180526	0	0	ad:Hotan	UYUMLU	karahitay: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[241]	m-007183	1253-01-01	dali-kralligi	toprak-kayip	azalis	-56461	0	0	ad:Lin'an (Jianshui)	UYUMLU	dali-kralligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[420]	m-007588	1277-01-01	yuan-hanedani	toprak-kazanc	artis	64981	0	0	ad:Ganzhou	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[5]	m-000644	-0385-01-01	qi-devleti	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[7]	m-000648	-0374-01-01	han-devleti-zhou	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[11]	m-000761	-0277-01-01	qin-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[12]	m-000785	-0254-01-01	qin-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[13]	m-000797	-0229-01-01	qin-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[14]	m-000800	-0227-01-01	qin-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[15]	m-000803	-0224-01-01	qin-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[16]	m-000810	-0220-01-01	qin-hanedani	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[17]	m-000830	-0205-01-01	bati-chu-xiang-yu	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[18]	m-000831	-0205-01-01	hengshan-krallik	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[19]	m-000832	-0205-01-01	linjiang-krallik	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[20]	m-000833	-0205-01-01	xi-wei-krallik	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[21]	m-000834	-0205-01-01	yan-krallik-chuhan	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[22]	m-000835	-0205-01-01	yin-krallik	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[23]	m-000836	-0205-01-01	yong-krallik	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[24]	m-000838	-0204-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[25]	m-000839	-0204-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[26]	m-000840	-0204-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[27]	m-000844	-0201-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[28]	m-000845	-0201-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[29]	m-000846	-0201-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[30]	m-000847	-0201-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[31]	m-000857	-0195-01-01	nanyue	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[32]	m-000860	-0191-01-01	dongou	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[34]	m-000906	-0137-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[36]	m-000922	-0110-01-01	bati-han	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[40]	m-001060	0009-01-10	xin-hanedani	toprak-kazanc	artis	10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	xin-hanedani: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[41]	m-001070	0023-10-06	gengshi	toprak-kayip	azalis	-10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	xin-hanedani: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[44]	m-001168	0189-01-01	gongsun-liaodong	toprak-kayip	azalis	77193	0	0	ad:Liaoyang	UYUMLU	gongsun-liaodong: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[46]	m-001208	0238-09-19	cao-wei	toprak-kazanc	artis	-77193	0	0	ad:Liaoyang	UYUMLU	gongsun-liaodong: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[49]	m-001305	0335-09-01	hou-zhao	kurulus	degisim	16883	0	0	ad:Ye	UYUMLU	hou-zhao: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[51]	m-001313	0350-01-01	ran-wei	toprak-kayip	azalis	17043	0	0	ad:Ye	UYUMLU	ran-wei: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[60]	m-001454	0427-07-12	kuzey-wei	toprak-kayip	azalis	-88905	0	0	ad:Xiazhou (Tongwancheng)	UYUMLU	hu-xia: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[65]	m-001947	0617-03-31	sui-wei-li-mi	isyan	degisim	12165	0	0	ad:Wagang (Hua ilçesi)	UYUMLU	sui-wei-li-mi: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[66]	m-001948	0617-05-13	sui-qin-xue-ju	isyan	degisim	45307	0	0	ad:Lanzhou	UYUMLU	sui-qin-xue-ju: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[68]	m-001969	0618-11-30	sui-qin-xue-ju	toprak-kayip	azalis	-45307	0	0	ad:Lanzhou	UYUMLU	sui-qin-xue-ju: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[72]	m-002141	0640-08-30	tang	toprak-kayip	azalis	-45835	0	0	ad:Gaochang	UYUMLU	gaochang: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[73]	m-002183	0646-01-01	tang	toprak-kayip	azalis	-59161	0	0	ad:Ulan Batur (Tola/Tuul vadisi)	UYUMLU	xueyantuo-kaganligi: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[87]	m-003465	0920-01-01	liao-hanedani	toprak-kayip	azalis	-61385	0	0	ad:Karakurum	UYUMLU	liao-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[88]	m-003529	0926-02-28	liao-hanedani	toprak-kayip	azalis	-73263	0	0	ad:Dongjingcheng (Sanggyeong / Sh	UYUMLU	balhae: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[89]	m-003531	0926-04-04	dongdan	toprak-kazanc	artis	73263	0	0	ad:Dongjingcheng (Sanggyeong / Sh	UYUMLU	dongdan: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[97]	m-004363	1029-09-13	heungyo-guk	isyan	degisim	69462	0	0	ad:Liaoyang	UYUMLU	heungyo-guk: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[98]	m-004382	1030-09-25	liao-hanedani	toprak-kayip	azalis	-69462	0	0	ad:Liaoyang	UYUMLU	heungyo-guk: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[99]	m-004394	1032-01-01	tsongkha	kurulus	degisim	25188	0	0	ad:Xining	UYUMLU	tsongkha: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[101]	m-005190	1104-05-08	song	toprak-kayip	azalis	-25188	0	0	ad:Xining	UYUMLU	tsongkha: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[102]	m-005470	1130-10-12	da-qi-liu-yu	toprak-kazanc	artis	26141	0	0	ad:Daming	UYUMLU	da-qi-liu-yu: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[103]	m-005489	1132-04-22	da-qi-liu-yu	toprak-kazanc	artis	27778	0	0	ad:Kaifeng	UYUMLU	da-qi-liu-yu: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[106]	m-005543	1138-01-01	jin-hanedani	toprak-kayip	azalis	-53919	0	0	ad:Daming	UYUMLU	da-qi-liu-yu: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[108]	m-006536	1211-01-01	kuclug-karahitay	toprak-kazanc	artis	4104	0	0	ad:Balasagun (Ak-Beşim)	UYUMLU	kuclug-karahitay: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[112]	m-009199	1407-06-16	ming-annam-idaresi	toprak-kazanc	artis	3642	0	0	ad:Hanoi (Thăng Long)	UYUMLU	ming-annam-idaresi: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[113]	m-009437	1427-11-12	ming-annam-idaresi	toprak-kayip	azalis	-3642	0	0	ad:Hanoi (Thăng Long)	UYUMLU	ming-annam-idaresi: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[116]	m-012455	1644-12-04	daxi-zhang	toprak-kazanc	artis	37215	0	0	ad:Çengdu (Chengdu)	UYUMLU	daxi-zhang: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[117]	m-012482	1647-01-02	qing-hanedani	toprak-kayip	azalis	-37215	0	0	ad:Çengdu (Chengdu)	UYUMLU	daxi-zhang: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[118]	m-015354	1842-08-29	hong-kong-ingiliz	toprak-kazanc	artis	11258	0	0	ad:Hong Kong	UYUMLU	hong-kong-ingiliz: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[120]	m-016497	1895-05-23	formosa-cumhuriyeti	isyan	degisim	21076	0	0	ad:Taipei	UYUMLU	formosa-cumhuriyeti: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[121]	m-016498	1895-06-07	meiji-japonya	toprak-kayip	azalis	-21574	-15	0	ad:Taipei	UYUMLU (±15 gün)	meiji-japonya: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[122]	m-016501	1895-10-21	meiji-japonya	toprak-kayip	azalis	-17251	0	0	ad:Tainan	UYUMLU	formosa-cumhuriyeti: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[131]	m-017905	1933-11-12	dogu-turkistan-islam-cumhuriyeti	isyan	degisim	38995	0	0	ad:Kaşgar	UYUMLU	dogu-turkistan-islam-cumhuriyeti: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[132]	m-017919	1934-03-21	cin-cumhuriyeti	toprak-kayip	azalis	-38995	0	0	ad:Kaşgar	UYUMLU	dogu-turkistan-islam-cumhuriyeti: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[133]	m-018397	1944-11-12	dogu-turkistan-cumhuriyeti-gulca	isyan	degisim	23468	0	0	ad:Gulca (Yining)	UYUMLU	dogu-turkistan-cumhuriyeti-gulca: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[136]	m-018587	1949-10-20	cin-halk-cumhuriyeti	toprak-kayip	azalis	-23468	0	0	ad:Gulca (Yining)	UYUMLU	dogu-turkistan-cumhuriyeti-gulca: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[137]	m-018589	1950-01-01	cin-halk-cumhuriyeti	toprak-kayip	azalis	-15440	0	0	ad:Chiang Hung (Jinghong)	UYUMLU	sipsong-panna: bitti
+KRONOLOJI_SINIR_ASYA3_1024[1]	m-000420	-0770-01-01	bati-zhou	savas	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[2]	m-000421	-0770-01-01	qin-devleti	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[3]	m-000632	-0402-01-01	han-devleti-zhou	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[4]	m-000633	-0402-01-01	wei-devleti-zhou	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[5]	m-000634	-0402-01-01	zhao-devleti	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[12]	m-000783	-0255-01-01	dogu-zhou	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[14]	m-000805	-0222-01-01	chu-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[15]	m-000807	-0221-01-01	zhao-devleti	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA3_1024[16]	m-000811	-0220-01-01	qin-hanedani	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_DOGU_500_1281[0]	m-001833	0577-02-23	kuzey-zhou	toprak-kazanc	artis	29309	0	0	ad:Luoyang	UYUMLU	kuzey-zhou: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[1]	m-001975	0619-05-25	sui-zheng-wang-shichong	toprak-kazanc	artis	29317	0	0	ad:Luoyang	UYUMLU	sui-zheng-wang-shichong: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[2]	m-001990	0621-06-04	tang	toprak-kazanc	artis	29478	0	0	ad:Luoyang	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[3]	m-002364	0690-10-16	wu-zhou	toprak-kazanc	artis	149258	0	0	ad:Luoyang	UYUMLU	wu-zhou: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[4]	m-002413	0705-03-03	tang	toprak-kazanc	artis	149928	0	0	ad:Luoyang	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[5]	m-001684	0535-01-01	bati-wei	toprak-kazanc	artis	10702	19	0	ad:Xi'an (Chang'an)	UYUMLU (±19 gün)	bati-wei: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[6]	m-001768	0557-02-15	kuzey-zhou	toprak-kazanc	artis	10696	0	0	ad:Xi'an (Chang'an)	UYUMLU	kuzey-zhou: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[7]	m-001962	0618-06-18	tang	toprak-kazanc	artis	25440	0	12	ad:Xi'an (Chang'an)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[8]	m-001769	0557-11-16	chen	toprak-kazanc	artis	90553	0	0	ad:Nanking (Nanjing)	UYUMLU	chen: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[9]	m-001868	0589-02-12	sui	toprak-kazanc	artis	174186	-10	0	ad:Nanking (Nanjing)	UYUMLU (±10 gün)	sui: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[10]	m-001757	0555-01-07	hou-liang-xi-liang	toprak-kazanc	artis	23424	0	0	ad:Jingzhou	UYUMLU	hou-liang-xi-liang: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[11]	m-001865	0587-10-26	sui	toprak-kazanc	artis	-23424	0	0	ad:Jingzhou	UYUMLU	hou-liang-xi-liang: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[12]	m-001955	0618-01-01	sui-liang-xiao-xian	toprak-kazanc	artis	23424	0	0	ad:Jingzhou	UYUMLU	sui-liang-xiao-xian: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[13]	m-001992	0621-11-10	tang	toprak-kazanc	artis	-23424	0	0	ad:Jingzhou	UYUMLU	sui-liang-xiao-xian: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[14]	m-002045	0629-01-01	tibet-imparatorlugu	toprak-kazanc	artis	21911	0	0	ad:Yarlung (Nêdong/Tsetang)	UYUMLU	tibet-imparatorlugu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[15]	m-001988	0621-05-28	tang	toprak-kazanc	artis	68051	0	0	ad:Leshou (Xianxian)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[16]	m-002669	0756-01-18	an-lushan-yan	toprak-kazanc	artis	29222	0	0	ad:Luoyang	UYUMLU	an-lushan-yan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[18]	m-002709	0759-09-26	an-lushan-yan	toprak-kazanc	artis	29222	0	0	ad:Luoyang	UYUMLU	an-lushan-yan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[19]	m-002725	0762-11-20	an-lushan-yan	toprak-kayip	azalis	-29222	0	0	ad:Luoyang	UYUMLU	an-lushan-yan: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[20]	m-003056	0851-01-01	guiyi-jun-dunhuang	toprak-kazanc	artis	62997	0	0	ad:Dunhuang	UYUMLU	guiyi-jun-dunhuang: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[22]	m-003276	0896-01-01	tang-jin-shatuo-prensligi	toprak-kazanc	artis	51380	0	0	ad:Taiyuan	UYUMLU	tang-jin-shatuo-prensligi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[23]	m-003317	0902-01-01	da-changhe	toprak-kazanc	artis	22976	0	0	ad:Dali	UYUMLU	da-changhe: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[24]	m-003318	0902-01-01	yang-wu	toprak-kazanc	artis	88351	0	0	ad:Yangzhou	UYUMLU	yang-wu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[27]	m-003412	0911-09-08	yan-liu-shouguang	toprak-kazanc	artis	60815	0	0	ad:Pekin (Hanbalık)	UYUMLU	yan-liu-shouguang: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[29]	m-003448	0917-01-01	guney-han-10krallik	toprak-kazanc	artis	65034	0	0	ad:Kanton (Guangzhou)	UYUMLU	guney-han-10krallik: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[32]	m-003493	0923-05-13	sonraki-tang-5hanedan	toprak-kazanc	artis	142498	0	0	ad:Pekin (Hanbalık)	UYUMLU	sonraki-tang-5hanedan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[33]	m-003497	0923-11-19	sonraki-tang-5hanedan	toprak-kazanc	artis	57655	0	296	ad:Jingzhou	UYUMLU	sonraki-tang-5hanedan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[34]	m-003500	0924-01-01	nan-ping-jingnan	toprak-kazanc	artis	23424	0	0	ad:Jingzhou	UYUMLU	nan-ping-jingnan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[35]	m-003520	0925-12-08	sonraki-tang-5hanedan	toprak-kazanc	artis	42651	0	0	ad:Çengdu (Chengdu)	UYUMLU	sonraki-tang-5hanedan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[36]	m-003626	0936-11-28	liao-hanedani	toprak-kazanc	artis	60182	0	0	ad:Pekin (Hanbalık)	UYUMLU	liao-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[37]	m-003634	0937-01-11	sonraki-tang-5hanedan	toprak-kayip	azalis	-103794	0	0	ad:Zhengding	UYUMLU	sonraki-tang-5hanedan: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[40]	m-003810	0963-01-01	nan-ping-jingnan	toprak-kayip	azalis	-23424	0	0	ad:Jingzhou	UYUMLU	nan-ping-jingnan: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[41]	m-003891	0971-02-28	guney-han-10krallik	toprak-kayip	azalis	-65034	0	0	ad:Kanton (Guangzhou)	UYUMLU	guney-han-10krallik: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[42]	m-003970	0982-01-01	xiazhou-dangxiang	toprak-kayip	azalis	-88941	0	0	ad:Xiazhou (Tongwancheng)	UYUMLU	xiazhou-dangxiang: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[46]	m-004436	1038-01-01	bati-xia	toprak-kazanc	artis	62997	0	349	ad:Zhangye (Ganzhou)	UYUMSUZ	bati-xia: değişim olay yerinden 349 km uzakta
+KRONOLOJI_SINIR_DOGU_500_1281[47]	m-005301	1116-06-12	liao-hanedani	toprak-kayip	azalis	69462	0	0	ad:Liaoyang	UYUMLU	jin-hanedani: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[51]	m-003601	0934-03-16	sonraki-shu	toprak-kazanc	artis	42371	0	0	ad:Çengdu (Chengdu)	UYUMLU	sonraki-shu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[52]	m-003630	0937-01-01	dali-kralligi	toprak-kazanc	artis	22940	0	0	ad:Dali	UYUMLU	dali-kralligi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[54]	m-003709	0947-01-10	liao-hanedani	toprak-kazanc	artis	57771	0	0	ad:Kaifeng	UYUMLU	liao-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[55]	m-003712	0947-03-10	sonraki-han-5hanedan	toprak-kazanc	artis	56759	0	0	ad:Taiyuan	UYUMLU	sonraki-han-5hanedan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[56]	m-003715	0947-06-23	sonraki-han-5hanedan	toprak-kazanc	artis	29475	0	0	ad:Luoyang	UYUMLU	sonraki-han-5hanedan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[57]	m-003716	0947-07-01	sonraki-han-5hanedan	toprak-kazanc	artis	28192	0	0	ad:Kaifeng	UYUMLU	sonraki-han-5hanedan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[58]	m-003742	0951-02-13	sonraki-zhou-5hanedan	toprak-kazanc	artis	103794	0	0	ad:Kaifeng	UYUMLU	sonraki-zhou-5hanedan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[59]	m-003745	0951-02-24	kuzey-han-10krallik	toprak-kazanc	artis	45687	0	0	ad:Taiyuan	UYUMLU	kuzey-han-10krallik: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[60]	m-003784	0960-02-04	song	toprak-kazanc	artis	216836	0	0	ad:Kaifeng	UYUMLU	song: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[61]	m-003837	0965-02-17	song	toprak-kazanc	artis	42584	0	0	ad:Çengdu (Chengdu)	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[62]	m-003919	0976-01-01	song	toprak-kazanc	artis	27202	0	0	ad:Nanking (Nanjing)	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[63]	m-003941	0978-06-09	song	toprak-kazanc	artis	71698	0	0	ad:Hangzhou	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[64]	m-003953	0979-06-03	song	toprak-kazanc	artis	45925	0	0	ad:Taiyuan	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[65]	m-006766	1227-01-01	cagatay	toprak-kazanc	artis	423054	0	0	ad:Karaşar (Yanqi)	UYUMLU	cagatay: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[66]	m-007207	1254-01-02	mogol-imparatorlugu	toprak-kazanc	artis	22138	0	0	ad:Dali	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[76]	m-003455	0918-07-25	taebong	toprak-kayip	azalis	-39349	0	0	ad:Kongcu (Gongju)	UYUMLU	taebong: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[78]	m-002252	0660-08-29	tang	toprak-kazanc	artis	30980	0	0	ad:Kongcu (Gongju)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[79]	m-002309	0676-02-24	tang	toprak-kayip	azalis	-59807	0	0	ad:Kaesong	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[83]	m-002282	0668-10-22	tang	toprak-kazanc	artis	42547	0	0	ad:Pyongyang	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[89]	m-002296	0671-01-01	silla	toprak-kazanc	artis	3655	0	0	ad:Sabi (Buyeo)	UYUMLU	silla: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[92]	m-007540	1273-07-21	yuan-hanedani	toprak-kazanc	artis	1999	-8	0	ad:Ceccu (Jeju)	UYUMLU (±8 gün)	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[96]	m-001719	0544-01-01	van-xuan	toprak-kazanc	artis	41394	0	0	ad:Hanoi (Thăng Long)	UYUMLU	van-xuan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[97]	m-001724	0546-01-01	liang-guney	toprak-kayip	azalis	-41394	0	0	ad:Hanoi (Thăng Long)	UYUMLU	van-xuan: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[99]	m-001731	0550-01-01	triyu-viet-vuong	toprak-kazanc	artis	41394	0	0	ad:Hanoi (Thăng Long)	UYUMLU	triyu-viet-vuong: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[102]	m-001889	0602-01-01	sui	toprak-kayip	azalis	-41394	0	0	ad:Hanoi (Thăng Long)	UYUMLU	van-xuan: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[125]	m-003356	0906-01-01	khuc-tu-tri	toprak-kayip	azalis	41394	0	0	ad:Hanoi (Thăng Long)	UYUMLU	khuc-tu-tri: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[157]	m-006513	1210-01-01	harizmsah	toprak-kazanc	artis	79221	0	0	ad:Hokand	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[195]	m-006751	1226-01-01	mogol-imparatorlugu	toprak-kazanc	artis	0			ad:Zhangye (Ganzhou)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (mogol-imparatorlugu,bati-xia)
+KRONOLOJI_SINIR_DOGU_500_1281[198]	m-007322	1260-01-01	cagatay	toprak-kazanc	artis	233374	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	cagatay: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[204]	m-002193	0646-10-29	tang	toprak-kazanc	artis	7570	0	0	ad:Karakurum	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[206]	m-002247	0659-01-01	tang	toprak-kazanc	artis	-34227	0	0	ad:Semerkant	UYUMLU	bati-gokturk: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[208]	m-002326	0682-01-01	dogu-gokturk-2	toprak-kazanc	artis	8077	0	0	ad:Karakurum	UYUMLU	dogu-gokturk-2: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[211]	m-002452	0711-10-19	emevi	toprak-kazanc	artis	0			ad:Semerkant	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (emevi,tang)
+KRONOLOJI_SINIR_DOGU_500_1281[214]	m-002554	0738-01-01	nanzhao	toprak-kazanc	artis	22916	0	0	ad:Dali	UYUMLU	nanzhao: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[217]	m-002742	0766-01-01	karluk	toprak-kazanc	artis	-876	0	0	ad:Suyab/Ak-Beşim · Balasagun (Ak	UYUMLU	turges: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[219]	m-002999	0840-01-01	khotan	toprak-kazanc	artis	69221	0	0	ad:Hotan	UYUMLU	khotan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[231]	m-005456	1130-01-01	karahitay	toprak-kazanc	artis	312513	0	0	ad:Karaşar (Yanqi)	UYUMLU	karahitay: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[232]	m-002206	0649-01-19	tang	toprak-kazanc	artis	183552	0	0	ad:Kuça (Kuqa)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[233]	m-002293	0670-04-25	tibet-imparatorlugu	toprak-kazanc	artis	182705	0	0	ad:Kuça (Kuqa)	UYUMLU	tibet-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[234]	m-002373	0692-12-08	tang	toprak-kazanc	artis	182999	0	0	ad:Kuça (Kuqa)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[235]	m-002629	0751-01-01	tang	toprak-kayip	azalis	51020	0	168	ad:Andican	UYUMLU	abbasi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[240]	m-005570	1141-01-01	karahitay	toprak-kazanc	artis	95677	0	0	ad:Taşkent	UYUMLU	karahitay: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[247]	m-002239	0658-01-01	tang	toprak-kazanc	artis	-33974	0	0	ad:Andican	UYUMLU	bati-gokturk: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[249]	m-002172	0644-11-05	tang	toprak-kazanc	artis	59510	0	0	ad:Karaşar (Yanqi)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[285]	m-006859	1231-10-10	mogol-imparatorlugu	toprak-kazanc	artis	10813	-12	0	ad:Xi'an (Chang'an)	UYUMLU (±12 gün)	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[286]	m-005404	1126-11-29	jin-hanedani	toprak-kazanc	artis	29450	-13	0	ad:Luoyang	UYUMLU (±13 gün)	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[287]	m-007567	1275-05-03	yuan-hanedani	toprak-kazanc	artis	0			ad:Jingzhou	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yuan-hanedani,song)
+KRONOLOJI_SINIR_DOGU_500_1281[288]	m-006887	1234-02-09	mogol-imparatorlugu	toprak-kazanc	artis	0			ad:Taiyuan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (mogol-imparatorlugu,jin-hanedani)
+KRONOLOJI_SINIR_DOGU_500_1281[289]	m-005402	1126-09-26	jin-hanedani	toprak-kazanc	artis	35977	0	0	ad:Zhengding	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[290]	m-006748	1225-05-09	mogol-imparatorlugu	toprak-kazanc	artis	35807	0	0	ad:Zhengding	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[291]	m-006931	1236-10-31	mogol-imparatorlugu	toprak-kazanc	artis	37735	0	0	ad:Çengdu (Chengdu)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[292]	m-003777	0958-04-09	sonraki-zhou-5hanedan	toprak-kazanc	artis	61389	0	0	ad:Yangzhou	UYUMLU	sonraki-zhou-5hanedan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[293]	m-007582	1276-08-23	yuan-hanedani	toprak-kazanc	artis	61176	0	0	ad:Yangzhou	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[295]	m-007618	1278-12-29	yuan-hanedani	toprak-kazanc	artis	70436	0	0	ad:Kanton (Guangzhou)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[296]	m-003748	0952-01-01	sonraki-zhou-5hanedan	toprak-kazanc	artis	0			ad:Changsha	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sonraki-zhou-5hanedan,guney-tang)
+KRONOLOJI_SINIR_DOGU_500_1281[297]	m-007579	1276-01-18	yuan-hanedani	toprak-kazanc	artis	77535	0	0	ad:Changsha	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[298]	m-006595	1215-10-24	dongxia	toprak-kazanc	artis	69462	0	0	ad:Liaoyang	UYUMLU	dongxia: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[299]	m-006612	1216-11-11	mogol-imparatorlugu	toprak-kazanc	artis	-69462	0	0	ad:Liaoyang	UYUMLU	dongxia: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[300]	m-005479	1131-01-31	jin-hanedani	toprak-kazanc	artis	-25752	11	0	ad:Xining	UYUMLU (±11 gün)	song: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[301]	m-006673	1220-10-20	bati-xia	toprak-kazanc	artis	0			ad:Xining	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bati-xia,jin-hanedani)
+KRONOLOJI_SINIR_DOGU_500_1281[307]	m-005779	1157-04-26	horasan-oguz-hakimiyeti	toprak-kazanc	artis	-233769	0	0	ad:Merv (Mari)	UYUMLU	buyuk-selcuklu: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[317]	m-005579	1141-09-09	karahitay	toprak-kazanc	artis	-82196	0	96	ad:Cizzah	UYUMLU	bati-karahanli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[318]	m-006537	1211-01-01	kuclug-karahitay	toprak-kazanc	artis	-180526	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	karahitay: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[324]	m-002800	0791-01-01	tang	toprak-kayip	azalis	-203561	0	0	ad:Karaşar (Yanqi)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[326]	m-007485	1270-01-01	yuan-hanedani	toprak-kazanc	artis	0			ad:Hotan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yuan-hanedani,cagatay)
+KRONOLOJI_SINIR_DOGU_500_1281[329]	m-005391	1125-01-01	liao-hanedani	toprak-kayip	azalis	-8077	0	0	ad:Karakurum	UYUMLU	liao-hanedani: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[330]	m-003402	0911-01-01	koco-uygur	toprak-kazanc	artis	132252	0	0	ad:Karaşar (Yanqi)	UYUMLU	koco-uygur: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[331]	m-006496	1209-01-01	mogol-imparatorlugu	toprak-kazanc	artis	150494	0	0	ad:Karaşar (Yanqi)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[340]	m-004049	0994-05-06	song	toprak-kazanc	artis	89886	0	0	ad:Xiazhou (Tongwancheng)	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[341]	m-005423	1127-10-31	jin-hanedani	toprak-kazanc	artis	51513	0	0	ad:Leshou (Xianxian)	UYUMLU	jin-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[342]	m-006564	1213-12-30	mogol-imparatorlugu	toprak-kazanc	artis	48057	0	0	ad:Leshou (Xianxian)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[343]	m-007345	1260-05-05	yuan-hanedani	toprak-kazanc	artis	47898	0	0	ad:Leshou (Xianxian)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[344]	m-008646	1368-09-14	ming-hanedani	toprak-kazanc	artis	482225	0	0	ad:Leshou (Xianxian)	UYUMLU	ming-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[345]	m-012452	1644-04-25	ming-hanedani	toprak-kayip	azalis	-1722219	0	0	ad:Leshou (Xianxian)	UYUMLU	ming-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[346]	m-012454	1644-06-06	qing-hanedani	toprak-kazanc	artis	315132	0	0	ad:Leshou (Xianxian)	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[347]	m-016825	1912-02-12	cin-cumhuriyeti	toprak-kazanc	artis	4084175	0	0	ad:Leshou (Xianxian)	UYUMLU	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[348]	m-018583	1949-10-01	cin-halk-cumhuriyeti	toprak-kazanc	artis	4319693	0	0	ad:Leshou (Xianxian)	UYUMLU	cin-halk-cumhuriyeti: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[349]	m-003010	0842-01-01	tibet-imparatorlugu	toprak-kayip	azalis	-21911	0	0	ad:Yarlung (Nêdong/Tsetang)	UYUMLU	tibet-imparatorlugu: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[350]	m-007412	1264-01-01	sakya	toprak-kazanc	artis	47845	0	0	ad:Yarlung (Nêdong/Tsetang)	UYUMLU	sakya: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[351]	m-008506	1354-01-01	tibet	toprak-kazanc	artis	110951	0	0	ad:Yarlung (Nêdong/Tsetang)	UYUMLU	tibet: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[352]	m-012417	1642-01-01	tibet-ganden-phodrang	toprak-kazanc	artis	110041	0	0	ad:Yarlung (Nêdong/Tsetang)	UYUMLU	tibet-ganden-phodrang: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[353]	m-018597	1951-05-23	cin-halk-cumhuriyeti	toprak-kazanc	artis	109872	0	0	ad:Yarlung (Nêdong/Tsetang)	UYUMLU	cin-halk-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[429]	m-004395	1032-01-01	tsongkha	toprak-kazanc	artis	25188	0	0	ad:Xining	UYUMLU	tsongkha: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[430]	m-001609	0502-04-30	liang-guney	toprak-kazanc	artis	215679	0	0	ad:Hanoi (Thăng Long)	UYUMLU	liang-guney: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[0]	m-001074	0025-08-05	dogu-han	kurulus	degisim	83769	0	0	ad:Changsha	UYUMLU	dogu-han: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[1]	m-001075	0025-11-05	dogu-han	toprak-kazanc	artis	29166	0	0	ad:Luoyang	UYUMLU	dogu-han: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[3]	m-001172	0196-01-01	dogu-han	siyaset	degisim	25582	0	0	ad:Fuzhou	UYUMLU	dogu-han: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[5]	m-001182	0215-01-01	sun-wu	toprak-kazanc	artis	83574	0	0	ad:Changsha	UYUMLU	sun-wu: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[6]	m-001190	0220-11-25	sun-wu	toprak-kazanc	artis	25651	0	0	ad:Fuzhou	UYUMLU	sun-wu: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[7]	m-001191	0220-12-10	cao-wei	toprak-kazanc	artis	112633	0	0	ad:Luoyang	UYUMLU	cao-wei: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[8]	m-001192	0220-12-10	cao-wei	toprak-kazanc	artis	112633	0	0	ad:Pingyang (Linfen)	UYUMLU	cao-wei: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[9]	m-001193	0220-12-10	cao-wei	toprak-kazanc	artis	112633	0	0	ad:Xi'an (Chang'an)	UYUMLU	cao-wei: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[10]	m-001194	0220-12-10	cao-wei	toprak-kazanc	artis	112633	0	0	ad:Ye	UYUMLU	cao-wei: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[11]	m-001230	0266-02-08	bati-jin	toprak-kazanc	artis	155180	0	0	ad:Luoyang	UYUMLU	bati-jin: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[12]	m-001231	0266-02-08	bati-jin	toprak-kazanc	artis	155180	0	0	ad:Pingyang (Linfen)	UYUMLU	bati-jin: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[13]	m-001232	0266-02-08	bati-jin	toprak-kazanc	artis	155180	0	0	ad:Xi'an (Chang'an)	UYUMLU	bati-jin: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[14]	m-001233	0266-02-08	bati-jin	toprak-kazanc	artis	155180	0	0	ad:Ye	UYUMLU	bati-jin: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[15]	m-001234	0266-02-08	bati-jin	toprak-kazanc	artis	155180	0	0	ad:Çengdu (Chengdu)	UYUMLU	bati-jin: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[16]	m-001248	0280-05-01	bati-jin	toprak-kazanc	artis	174126	0	0	ad:Changsha	UYUMLU	bati-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[17]	m-001249	0280-05-01	bati-jin	toprak-kazanc	artis	174126	0	0	ad:Fuzhou	UYUMLU	bati-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[18]	m-001250	0280-05-01	bati-jin	toprak-kazanc	artis	174126	0	0	ad:Nanking (Nanjing)	UYUMLU	bati-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[19]	m-001277	0308-08-04	han-zhao	toprak-kayip	azalis	53673	0	0	ad:Pingyang (Linfen)	UYUMLU	han-zhao: başladı
+KRONOLOJI_SINIR_CIN_SANGUO[20]	m-001280	0311-07-13	han-zhao	toprak-kayip	azalis	-29112	0	0	ad:Luoyang	UYUMSUZ	bati-jin: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_CIN_SANGUO[21]	m-001282	0313-01-01	bati-jin	toprak-kayip	azalis	-17104	0	0	ad:Ye	UYUMLU	bati-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[22]	m-001287	0316-12-11	dogu-jin	siyaset	degisim	-10584	0	593	ad:Changsha	UYUMSUZ	bati-jin: değişim olay yerinden 593 km uzakta
+KRONOLOJI_SINIR_CIN_SANGUO[23]	m-001288	0316-12-11	dogu-jin	siyaset	degisim	-10584	0	26	ad:Fuzhou	UYUMLU	bati-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[24]	m-001289	0316-12-11	dogu-jin	siyaset	degisim	-10584	0	95	ad:Nanking (Nanjing)	UYUMLU	bati-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[25]	m-001290	0316-12-11	han-zhao	toprak-kayip	azalis	11023	0	0	ad:Xi'an (Chang'an)	UYUMSUZ	han-zhao: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_CIN_SANGUO[26]	m-001292	0318-01-01	han-zhao	toprak-kayip	azalis	-54105	0	0	ad:Pingyang (Linfen)	UYUMLU	han-zhao: gövde değişti
+KRONOLOJI_SINIR_CIN_SANGUO[27]	m-001301	0329-04-14	sonraki-zhao	toprak-kayip	azalis	-10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	han-zhao: bitti
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[12]	m-015809	1864-06-04	kuca-hocalari	toprak-kayip	azalis	65778	0	0	ad:Kuça (Kuqa)	UYUMLU	kuca-hocalari: başladı
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[13]	m-015861	1867-01-01	yakub-beg	toprak-kayip	azalis	-65778	0	0	ad:Kuça (Kuqa)	UYUMLU	kuca-hocalari: bitti
+KRONOLOJI_SINIR_CIN_MS317[0]	m-001291	0317-04-06	dogu-jin	siyaset	degisim	174014	0	0	ad:Nanking (Nanjing)	UYUMLU	dogu-jin: başladı
+KRONOLOJI_SINIR_CIN_MS317[1]	m-001316	0351-02-17	onceki-qin	fetih	degisim	10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	onceki-qin: başladı
+KRONOLOJI_SINIR_CIN_MS317[3]	m-001346	0386-05-15	sonraki-qin	fetih	degisim	10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	sonraki-qin: başladı
+KRONOLOJI_SINIR_CIN_MS317[4]	m-001443	0417-08-28	dogu-jin	fetih	degisim	10584	0	0	ad:Xi'an (Chang'an)	UYUMLU	dogu-jin: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[5]	m-001446	0418-12-14	hu-xia	fetih	degisim	10674	0	0	ad:Xi'an (Chang'an)	UYUMLU	hu-xia: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[6]	m-001448	0420-07-10	liu-song	siyaset	degisim	174014	0	0	ad:Nanking (Nanjing)	UYUMLU	liu-song: başladı
+KRONOLOJI_SINIR_CIN_MS317[7]	m-001453	0427-01-14	kuzey-wei	fetih	degisim	10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	kuzey-wei: başladı
+KRONOLOJI_SINIR_CIN_MS317[8]	m-001561	0479-05-29	guney-qi	siyaset	degisim	174014	0	0	ad:Nanking (Nanjing)	UYUMLU	guney-qi: başladı
+KRONOLOJI_SINIR_CIN_MS317[9]	m-001610	0502-04-30	liang-guney	siyaset	degisim	215679	0	0	ad:Nanking (Nanjing)	UYUMLU	liang-guney: başladı
+KRONOLOJI_SINIR_CIN_MS317[10]	m-001694	0535-01-20	bati-wei	siyaset	degisim	10702	0	0	ad:Xi'an (Chang'an)	UYUMLU	bati-wei: başladı
+KRONOLOJI_SINIR_CIN_MS317[11]	m-001770	0557-11-16	chen	siyaset	degisim	90553	0	0	ad:Nanking (Nanjing)	UYUMLU	chen: başladı
+KRONOLOJI_SINIR_CIN_MS317[12]	m-001781	0561-02-24	chen	siyaset	degisim	82564	0	0	ad:Changsha	UYUMLU	chen: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[13]	m-001847	0581-03-04	sui	siyaset	degisim	40005	0	0	ad:Xi'an (Chang'an)	UYUMLU	sui: başladı
+KRONOLOJI_SINIR_CIN_MS317[14]	m-001867	0589-02-02	sui	siyaset	degisim	174186	0	0	ad:Nanking (Nanjing)	UYUMLU	sui: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[15]	m-001938	0617-01-01	xiao-xian-liang	fetih	degisim	83256	0	0	ad:Changsha	UYUMLU	xiao-xian-liang: başladı
+KRONOLOJI_SINIR_CIN_MS317[16]	m-001952	0617-12-12	tang	siyaset	degisim	10702	0	0	ad:Xi'an (Chang'an)	UYUMLU	tang: başladı
+KRONOLOJI_SINIR_CIN_MS317[17]	m-001956	0618-01-01	sui	siyaset	degisim	-106748	0	0	ad:Nanking (Nanjing)	UYUMLU	sui: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[18]	m-001963	0618-06-18	tang	siyaset	degisim	25440	0	0	ad:Fuzhou	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[19]	m-001977	0620-01-01	tang	siyaset	degisim	65239	0	0	ad:Nanking (Nanjing)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[20]	m-001993	0621-11-10	tang	fetih	degisim	83510	0	0	ad:Changsha	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[21]	m-002365	0690-10-16	wu-zhou	siyaset	degisim	149258	0	0	ad:Changsha, Fuzhou, Chang'an (Xi	UYUMLU	wu-zhou: başladı
+KRONOLOJI_SINIR_CIN_MS317[22]	m-002414	0705-03-03	tang	siyaset	degisim	149928	0	0	ad:Changsha, Fuzhou, Chang'an (Xi	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[23]	m-002676	0756-07-14	an-lushan-yan	fetih	degisim	10640	0	0	ad:Xi'an (Chang'an)	UYUMLU	an-lushan-yan: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[24]	m-002690	0757-11-14	tang	fetih	degisim	10603	0	0	ad:Xi'an (Chang'an)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[25]	m-003190	0881-01-08	tai-qi-huang-chao	fetih	degisim	10693	0	0	ad:Xi'an (Chang'an)	UYUMLU	tai-qi-huang-chao: başladı
+KRONOLOJI_SINIR_CIN_MS317[26]	m-003197	0883-05-20	tang	fetih	degisim	10591	0	0	ad:Xi'an (Chang'an)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[27]	m-003236	0892-01-01	min-krallik	fetih	degisim	25533	0	0	ad:Fuzhou	UYUMLU	min-krallik: başladı
+KRONOLOJI_SINIR_CIN_MS317[28]	m-003263	0894-01-01	chu-ma	fetih	degisim	83291	0	0	ad:Changsha	UYUMLU	chu-ma: başladı
+KRONOLOJI_SINIR_CIN_MS317[29]	m-003320	0902-01-01	yang-wu	fetih	degisim	88351	0	0	ad:Nanking (Nanjing)	UYUMLU	yang-wu: başladı
+KRONOLOJI_SINIR_CIN_MS317[30]	m-003368	0907-06-01	sonraki-liang-5hanedan	siyaset	degisim	195295	0	0	ad:Xi'an (Chang'an)	UYUMLU	sonraki-liang-5hanedan: başladı
+KRONOLOJI_SINIR_CIN_MS317[31]	m-003499	0923-12-31	sonraki-tang-5hanedan	siyaset	degisim	10707	0	0	ad:Xi'an (Chang'an)	UYUMLU	sonraki-tang-5hanedan: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[32]	m-003635	0937-01-11	sonraki-jin-5hanedan	siyaset	degisim	104341	0	0	ad:Xi'an (Chang'an)	UYUMLU	sonraki-jin-5hanedan: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[35]	m-003713	0947-03-10	sonraki-han-5hanedan	siyaset	degisim	56759	0	0	ad:Xi'an (Chang'an)	UYUMLU	sonraki-han-5hanedan: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[36]	m-003743	0951-02-13	sonraki-zhou-5hanedan	siyaset	degisim	103794	0	0	ad:Xi'an (Chang'an)	UYUMLU	sonraki-zhou-5hanedan: başladı
+KRONOLOJI_SINIR_CIN_MS317[39]	m-003820	0963-03-10	song	fetih	degisim	83826	0	0	ad:Changsha	UYUMLU	song: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[40]	m-008642	1368-04-16	ming-hanedani	fetih	degisim	837081	-15	0	ad:Kaifeng (Bianliang)	UYUMLU (±15 gün)	ming-hanedani: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[41]	m-008643	1368-04-25	ming-hanedani	fetih	degisim	837081	-24	0	ad:Luoyang, Henan	UYUMLU (±24 gün)	ming-hanedani: gövde değişti
+KRONOLOJI_SINIR_CIN_MS317[42]	m-008644	1368-05-13	ming-hanedani	fetih	degisim	0			ad:Tongguan (Shaanxi kapısı)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ming-hanedani,yuan-hanedani)
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[0]	m-012209	1622-01-01	hollanda-dogu-hint	isgal	degisim	55	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[1]	m-012226	1624-08-26	ming-hanedani	toprak-kayip	azalis	3984	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[2]	m-012795	1680-01-01	qing-hanedani	toprak-kayip	azalis	122219	0	0	ad:Kinmen (Jincheng / Quemoy)	UYUMSUZ	qing-hanedani: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[3]	m-014659	1812-01-01	qing-hanedani	toprak-kazanc	artis	3444	0	0	ad:Yilan (Kavalan / Gamalan)	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[4]	m-012349	1636-01-01	hollanda-formosa	toprak-kazanc	artis	3706	0	0	ad:Kaohsiung (Takao / Dagou)	UYUMLU	hollanda-formosa: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[6]	m-013342	1723-01-01	qing-hanedani	toprak-kazanc	artis	11628	0	0	ad:Taichung (Dadun)	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[9]	m-016063	1875-01-01	qing-hanedani	toprak-kazanc	artis	8447	0	0	ad:Hualien	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[12]	m-018036	1939-02-10	meiji-japonya	isgal	degisim	35283	0	0	ad:Qiongzhou (Haikou)	UYUMLU	meiji-japonya: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[13]	m-018496	1945-09-02	sovyet-rusya	toprak-kayip	azalis	38244	0	0	ad:Kunashiri (Furukamappu / Yuzhn	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[16]	m-018592	1950-05-01	cin-halk-cumhuriyeti	toprak-kayip	azalis	35743	0	0	ad:Qiongzhou (Haikou)	UYUMSUZ	cin-halk-cumhuriyeti: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_ARKEOLOJI_ZINCIR[93]	m-000355	-1196-01-01	shang		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_MOGOLISTAN1115[0]	m-012968	1691-05-29	kuzey-yuan		degisim	-623519	1	1	ad:Urga (Ulan Batur)	UYUMLU (±1 gün)	kuzey-yuan: bitti
+OLAYLAR_MOGOLISTAN1115[1]	m-012913	1688-01-01	cungar		degisim	0			ad:Karakurum	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (cungar,kuzey-yuan)
+KRONOLOJI_SINIR_CIN_1115B[0]	m-016559	1898-07-01	weihaiwei-ingiliz	antlasma	degisim	-221	0	0	ad:Weihaiwei	UYUMLU	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_CIN_1115B[1]	m-017851	1930-10-01	cin-cumhuriyeti	antlasma	degisim	828	0	0	ad:Weihaiwei	UYUMLU	cin-cumhuriyeti: gövde değişti
+OLAYLAR_MOGOLISTAN1115B[0]	m-012970	1691-05-30	kuzey-yuan		degisim	-623519	0	1	ad:Urga (Ulan Batur)	UYUMLU	kuzey-yuan: bitti
+OLAYLAR_MOGOLISTAN1115B[1]	m-012343	1635-07-11	kuzey-yuan		degisim	0			ad:Hohhot (Kuku-hoto)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kuzey-yuan,qing-hanedani)
+OLAYLAR_LAB19_BOS_1119_D[1]	m-012861	1685-06-01	rusya	savas	degisim	0			ad:Albazin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,qing-hanedani)
