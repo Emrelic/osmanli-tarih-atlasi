@@ -24,7 +24,7 @@ OLAYLAR_P0055[1] m-009261	1412-01-01	1412	TDV ŞEHİRKÖY	teyit-yil	TDV	TDV pasa
 OLAYLAR_P0056[1] m-013810	1769-01-01			teyit-edilemedi	TDV	Konu belirsiz (b boş); TDV'de aranmadı; engel yok.
 OLAYLAR_P0056[2] m-014070	1788-01-01			teyit-edilemedi	TDV	Mogilev 1788, kapsam belirsiz; TDV'de aranmadı; engel yok.
 OLAYLAR_P0056[11] m-015221	1836-01-01	1836	TDV SİLİSTRE	teyit-yil	TDV	TDV pasajı: 'Ruslar 1836'ya kadar Silistre'yi elle[rinde tuttular]'. Yıl doğrulandı, gün yok.
-OLAYLAR_P0057[29] m-017618	1921-01-01	1921	TDV BURDUR	teyit-yil	TDV	TDV pasajı: 'kısa süreli İtalyan işgali (1919-1921)'. Olgu b boş olduğundan yalnız yıl çerçevesi; gün yok, olgu eşleşmesi kısmi.
+OLAYLAR_P0057[29] m-017618	1921-01-01			teyit-edilemedi		Düşürüldü: madde olgusu (b) boş; yalnız 1919-1921 İtalyan işgali çerçevesi var. | TDV pasajı: 'kısa süreli İtalyan işgali (1919-1921)'. Olgu b boş olduğundan yalnız yıl çerçevesi; gün yok, olgu eşleşmesi kısmi.
 OLAYLAR_ORTACAG_IRAN_TURAN[145] m-006249	1194-01-01			teyit-edilemedi	TDV	Harezmşah/Irak 1194, TDV'de aranmadı (süre/kapsam); engel yok.
 OLAYLAR_LAB19_BOS_1119[7] m-011194	1551-01-01	1551	TDV BİNGAZİ	teyit-yil	TDV	TDV pasajı: '1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra...'. Yalnız yıl.
 OLAYLAR_LAB19_BOS_1119[8] m-011641	1578-01-01	1578	TDV BİNGAZİ	teyit-yil	TDV	TDV pasajı: 'Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578)'. Yalnız yıl.
@@ -36,7 +36,7 @@ OLAYLAR_OK104[3] m-009600	1443-01-01	1443	TDV KRUYA	teyit-yil	TDV	TDV pasajı: '
 OLAYLAR_P0917TARAF[3] m-016449	1892-01-01			teyit-edilemedi	TDV	Aranıp yok: TDV Trablusgarp maddesinde 1892 Tunus-Trablusgarp sınırı yok (yalnız 1551 sonrası Tunus şehirlerinin eyalete katılması); engel yok.
 OLAYLAR_P0917KOSU13[29] m-015254	1838-01-01	1838	TDV ÇERKEZLER	teyit-yil	TDV	TDV pasajı: '1838'de Soçi ve Tuapse limanlarını ele geçiren Ruslar...'. Yalnız yıl.
 OLAYLAR_P0068[3] m-013744	1763-01-01			teyit-edilemedi		Aranıp yok (engel yok): TDV ÇERKEZLER'de Mozdok ve 1763 kale yapımı geçmiyor (yalnız 'Kafkas-Rus savaşları 1763-1864').
-OLAYLAR_P0068[4] m-010003	1475-01-01	1475	TDV ÇERKEZLER	teyit-yil	TDV	TDV pasajı: 'koloniler 1475'te Gedik Ahmed Paşa ... Osmanlı idaresine alındı. Taman ile Soçi arası ... Çerkezler Osmanlı hâkimiyetini tanıdı.' Tanıma yılı açık değil; 1475 kolonilerin alınışı.
-OLAYLAR_0073_IRAN_YANYA[0] m-014869	1821-01-01			teyit-edilemedi		Düşürüldü: madde olgusu (b) boş, savaş ilanı varsayımı; TDV Feth Ali Şah 1821 cümlesi var. TDV pasajı: "Feth Ali Şah 1821'de Osmanlılar'a ... savaş ilân etti" (Erzurum Antlaşması 28 Temmuz 1823); gün yok; olgunun savaş ilanı olduğu varsayıldı (b boş).
+OLAYLAR_P0068[4] m-010003	1475-01-01			teyit-edilemedi		Düşürüldü: TDV yıl cümlesi kolonilerin alınışını anlatıyor, Çerkez hâkimiyetinin tanınışını değil. | TDV pasajı: 'koloniler 1475'te Gedik Ahmed Paşa ... Osmanlı idaresine alındı. Taman ile Soçi arası ... Çerkezler Osmanlı hâkimiyetini tanıdı.' Tanıma yılı açık değil; 1475 kolonilerin alınışı.
+OLAYLAR_0073_IRAN_YANYA[0] m-014869	1821-01-01			teyit-edilemedi		Düşürüldü: madde olgusu (b) boş, savaş ilanı varsayımı; TDV Feth Ali Şah 1821 cümlesi var. | TDV pasajı: "Feth Ali Şah 1821'de Osmanlılar'a ... savaş ilân etti" (Erzurum Antlaşması 28 Temmuz 1823); gün yok; olgunun savaş ilanı olduğu varsayıldı (b boş).
 OLAYLAR_GEZGINLER[108] m-012411	1641-01-01			teyit-edilemedi		Aranıp yok (engel yok): TDV BAHÇESARAY'da 1641 olgusu geçmiyor.
 OLAYLAR_GEZGINLER[114] m-012458	1645-01-01	1645	TDV GİRİT	teyit-yil	TDV	TDV pasajı: 'Osmanlı ordusu ... elli dört gün süren kuşatmadan sonra Hanya Kalesi'ni aldı (1055/1645).' Yalnız yıl; gün yok.
