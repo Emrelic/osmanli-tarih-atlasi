@@ -1,9 +1,7 @@
-# GENEL — 21 Aralık 21:10 (MACAIR 21 ARALIK, devir tam)
-- Devralındı: MACAIR 19 ARALIK-B'den (cevabı bekleniyor; altında post-it grupları ve KASA vekili süren iş).
-- Makine oturumları açıldı: KASA, HAVVA, UMIT, EMRELIC, LAB (LAB EczAsist'e ayrık, emekli olması istendi).
-- Mac itilmemiş 10 dal origin/yedek-mac-2112/<ad> altına yedeklendi (main'e değil).
-- UMIT 4ae50d116 -> yedek-umit-2112/umit-bati-afrika-1221. HAVVA/EMRELIC yedekleme istendi.
-- Arşivlendi (Mac): harita-c, harita-a, postit-290-298, tepe-cubugu, sahipsiz-1220.
-- Emre'den beklenen: GENEL'deki 6 dalın origin'e itilmesi onayı (KASA kapısı için).
-- Aracı eksik: makine oturumlarında archive/RC aracı yok; eski offline oturumlar arşivlenemedi.
-- Mac tam koşu hazırlığı oturumu (00:00 kalkış) korunuyor.
+# GENEL — 23 Aralık ~02:30 (MACAIR 23 ARALIK, devir tam)
+- Devralındı: MACAIR 22 ARALIK'tan. Emre kararı: 22 ARALIK EMEKLİ OLMAZ; koşu kosu-1222 (PID 78097) ve iniş zinciri (KOSU-YAYIN.md) onda; 23 ARALIK makineler, bağlama, temizlik, plan.
+- Makine oturumları (23 ARALIK): KASA [1394e1] bağlandı, HAVVA [2131e6] bağlandı, UMIT [e8ceca] bağlandı, EMRELIC henüz rapor vermedi, LAB açılmadı (EczAsist'e ayrık).
+- Görevler: KASA = 166 uzak dalı sınıflandır (silme yok), koşu inişinden sonra dalları kapıdan geçir (sıra: CLAUDE.md+postit skill, ek okuma 4 dal, postit dalları). UMIT = dalga 3 künye araştırması (CPU/RAM ≤%25). HAVVA = padisah-kart + savas-pilot bitirir.
+- main 1ec8ef30e. Koşu sürerken kapıya dal alınmaz. Haftalık token %54 (Çar tavan %100; Per 00:00 TR sıfırlanır).
+- Emre'den beklenen: GitHub token (UMIT not.py 401), umit-bati-afrika-1221 483 commit'siz dosya, TSV/stackdump silme, eski worktree silme, itme onayları.
+- Araç eksiği: makine oturumlarında archive/başlık/RC aracı yok; eski makine oturumları Emre elle ya da Mac'ten arşivlenir.
