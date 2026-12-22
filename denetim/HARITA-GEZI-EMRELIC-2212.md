@@ -68,6 +68,18 @@ Tarih = o yılın 1 Ocak'ı. Konum = vuruşun en son görüldüğü köşe (boyl
 
 (Oran bilinmeyen satırlarda yalnız vuruş yazıldı.)
 
+## Modern sınırlar (1900 sonrası) — 2. aşama, KOŞU ÖNCESİ
+Tarihler: 1914, 1923 (yukarıda), 1950, 2000. 1930–1990 ve 2010–2020 henüz taranmadı. `__BOSLUK` = 0.
+| # | Tarih | Konum | Çift | Vuruş | Sınıf | Not |
+|---|---|---|---|---|---|---|
+| M1 | 1950 | −117.09, 32.4 | meksika ↔ abd | 240 | üst üste binme | Meksika–ABD sınırı |
+| M2 | 1950 | 22.56, 11.83 | fransiz-ekvator-afrikasi ↔ ingiliz-sudani | 237 | üst üste binme | Çad/Darfur hattı |
+| M3 | 1950, 2000 | −74.58, −50.1 | arjantin ↔ sili (iki yönlü) | 203/202 | üst üste binme | Patagonya buzulları/Ateş Toprağı; 1914'ten beri aynı |
+| M4 | 1950, 2000 | −69.62, −11.04 | brezilya ↔ bolivya | 202/201 | üst üste binme | Acre hattı |
+| M5 | 2000 | −55.37, −23.98 | paraguay ↔ brezilya | 121 | üst üste binme | Paraná/Itaipu |
+| M6 | 2000 | 113.73, −26 | avustralya ↔ pilbara-murchison-aborijin | 115 | üst üste binme | Halk bölgesi ülkenin içinde; bilerek olabilir |
+Not: Aynı Şili/Arjantin ve Brezilya/Bolivya çiftleri 1914'ten 2000'e değişmeden sürüyor → büyük olasılıkla tek bir kalıcı kayıt hatası, kronolojik bir hata değil.
+
 ## Arayüz / etiket
 | # | Tarih | Gözlem | Sınıf |
 |---|---|---|---|
