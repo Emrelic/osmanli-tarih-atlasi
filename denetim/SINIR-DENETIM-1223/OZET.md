@@ -78,3 +78,41 @@ UYUMSUZ listeleri: ilgili `renk-hat-<tarih>.tsv` (`hukum=UYUMSUZ`, `ayrim` sütu
 bütün hat dosyalarıyla yeniden ölçüldü (125 → 529 hat); eski 125'lik sonuç `OZET.md` 3. dilimde kalır.
 'gövde yok' = hatın taraflarından birinin renk gövdesi o kesitte yok (küçük/mikro devlet, kimlik farkı); ölçülemedi sayılır, uyumlu değil.
 **Yorum:** UYUMSUZ'ların çoğu seyrek noktalı bölge (petek emilmesi); 'inceleme' satırları yerleşim noktası ya da hat/künye kontrolü ister. Koşu sonrası yeniden ölçülmeli.
+
+## 5. DİLİM — kırılma günü yığılmaları (renk↔hat) ve 418 çiftin kuralla sınıflanması (ESKİ harita; düzeltme YOK)
+
+### (a) Renk↔hat, en yoğun 6 kırılma günü (`renk_hat2.py`, ≤5 km, havuz ESKİ üretim)
+Gün seçimi: görevde anılan 1918-11-11 (104 uç), 1919-06-28 (76), 1945-05-08 (4) ve 1960-08-15 (20), `kirilma-gunleri.tsv`'de
+en yoğunlar arasında değil. Bu yüzden uç sayısı en yüksek 6 gün ölçüldü: 1917-11-07 (1078), 1917-03-15 (1074), 1923-10-29 (655),
+1991-12-26 (629), 1920-04-23 (578), 1945-09-02 (282). Anılan dört gün **ölçülmedi**.
+
+| kesit | hat | UYUMLU | KISMI | UYUMSUZ | (UYUMSUZ: seyrek / inceleme) | gövde yok |
+|---|---|---|---|---|---|---|
+| 1917-03-15 | 336 | 182 | 65 | 77 | 32 / 45 | 12 |
+| 1917-11-07 | 337 | 182 | 66 | 77 | 32 / 45 | 12 |
+| 1920-04-23 | 328 | 192 | 63 | 66 | 33 / 33 | 7 |
+| 1923-10-29 | 536 | 361 | 47 | 126 | 80 / 46 | 2 |
+| 1945-09-02 | 604 | 397 | 46 | 140 | 108 / 32 | 21 |
+| 1991-12-26 | 512 | 356 | 68 | 84 | 74 / 10 | 4 |
+
+Altı kesitte 'inceleme' ayrımlı UYUMSUZ tekil hat: 90; bunların 36'sı en az 3 kesitte yineliyor. 'gövde yok' ölçülemedi sayılır.
+
+### (b) 418 çift — `cift_sinif.py` → `cift-sinif-1850-1999.tsv`
+Kurallar betiğin başında (devletler.js `tur`/`f`/`t`/`tabi:`, yerleşim `isg:`, CShapes `SINIRDA<2km`). Her satır ilk tutan kuralı alır,
+çiftin sınıfı satır çoğunluğudur (`sinif_payi`; 30 çift karışık). Model sezgisiyle tek tek etiket verilmedi.
+
+| sınıf | çift | satır (çiftin sınıfına göre) |
+|---|---|---|
+| INCELEME | 255 | 8877 |
+| fiili-taninmamis | 57 | 4927 |
+| ozerk-vasal | 53 | 3853 |
+| savas-sureci | 32 | 556 |
+| isg-ortusu | 14 | 649 |
+| sinir-payi | 7 | 213 |
+
+Sınırlar:
+- Satır toplamı 19 075'tir: `YABANCI+SINIRDA<2km` satırları da sayıldı (yoksa sınır-payı hiç görünmez). `cift-ozet`'in 18 001'i bunları saymaz.
+- `sinir-payi` yalnız 2 km eşiğidir; 2-5 km'lik CShapes genelleştirme payı ölçülmedi.
+- INCELEME "hata" demek değildir: kural alanı yok demektir. Örnekler: Kıbrıs `ingiltere`↔Osmanlı, Norveç-İsveç, Saksonya, Haydarabad, Darfur,
+  Hicaz (`tabi:`/uygun `tur` yok). Künyeye `tabi:`/`isg:` eklenip eklenmeyeceği kaynak işidir; yapılmadı.
+- `f=1281` kuralı atlas başlangıç yer tutucusuna dayanır (yerli halk/topluluk varsayımı); `gecici-isgal` türü yalnız ömrü ≤40 yılsa işgal sayıldı.

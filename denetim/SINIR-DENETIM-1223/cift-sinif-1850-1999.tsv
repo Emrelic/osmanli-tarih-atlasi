@@ -1,0 +1,419 @@
+yerlesim_sayisi	satir	atlas_sahip	cshapes_kunye	cshapes_ulke	ilk_yil	son_yil	yil_sayisi	sinif	sinif_payi	kural	satir_dagilimi
+69	336	ingiltere	osmanli	Turkey (Ottoman Empire)	1886	1919	34	INCELEME	0.97		INCELEME:336; sinir-payi:9
+22	22	fransa-cumhuriyet	osmanli	Turkey (Ottoman Empire)	1919	1919	1	INCELEME	1.00		INCELEME:22
+20	620	finlandiya-buyuk-dukaligi	rusya	Russia (Soviet Union)	1886	1916	31	ozerk-vasal	1.00	tur=ozerk-dukalik-rus-taci	ozerk-vasal:620
+20	1960	bati-col-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:1960
+20	20	finlandiya-buyuk-dukaligi	rusya-gecici-hukumet	Russia (Soviet Union)	1917	1917	1	ozerk-vasal	1.00	tur=ozerk-dukalik-rus-taci	ozerk-vasal:20
+20	40	romanya-kralligi	bulgaristan-kralligi	Bulgaria	1918	1919	2	INCELEME	0.91		INCELEME:40; sinir-payi:4
+19	57	sirbistan-nedic	yugoslavya	Yugoslavia	1942	1944	3	savas-sureci	0.86	tur=kukla-yonetim	savas-sureci:57; sinir-payi:9
+18	18	gurcistan-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1991	1991	1	INCELEME	1.00		INCELEME:18
+17	323	norvec-isvec-birligi	isvec	Sweden	1886	1904	19	INCELEME	1.00		INCELEME:323
+17	33	almanya	sovyet-rusya	Russia (Soviet Union)	1918	1944	6	INCELEME	1.00		INCELEME:33
+17	17	salo-cumhuriyeti	italya	Italy/Sardinia	1944	1944	1	savas-sureci	1.00	tur=kukla-devlet	savas-sureci:17
+16	28	ispanya-milliyetci	ispanya	Spain	1937	1938	2	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:28
+16	48	ostland	sovyet-rusya	Russia (Soviet Union)	1942	1944	3	isg-ortusu	1.00	tur=isgal-idaresi	isg-ortusu:48
+15	256	darfur	ingiliz-sudani	Sudan	1899	1916	18	INCELEME	1.00		INCELEME:256
+15	122	mogolistan	cin-cumhuriyeti	China	1912	1920	9	INCELEME	1.00		INCELEME:125
+15	15	itilaf-emaneti	yugoslavya	Yugoslavia	1920	1920	1	savas-sureci	1.00	tur=emanet	savas-sureci:15
+15	15	unmik-kosova	yugoslavya-federal-cumhuriyeti	Yugoslavia	1999	1999	1	fiili-taninmamis	1.00	tur=uluslararasi-idare	fiili-taninmamis:15
+14	31	hicaz-kralligi	osmanli	Turkey (Ottoman Empire)	1916	1919	4	INCELEME	1.00		INCELEME:31
+14	40	ermenistan-demokratik-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1918	1920	3	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:40
+13	48	romanya-kralligi	sovyet-rusya	Russia (Soviet Union)	1918	1944	6	INCELEME	0.55		INCELEME:48; sinir-payi:40
+13	180	mancukuo	cin-cumhuriyeti	China	1932	1945	14	savas-sureci	0.87	f/t savas penceresinde	savas-sureci:180; sinir-payi:28
+13	52	meiji-japonya	ingiliz-burma	Myanmar (Burma)	1942	1945	4	INCELEME	1.00		INCELEME:52
+13	130	eritre-federasyon	habesistan	Ethiopia	1953	1962	10	ozerk-vasal	1.00	tur=federasyon	ozerk-vasal:130
+13	117	somaliland-cumhuriyeti	somali-cumhuriyeti	Somalia	1991	1999	9	fiili-taninmamis	0.93	tur=fiili-devlet	fiili-taninmamis:117; sinir-payi:9
+13	26	eritre	etiyopya-gecis-hukumeti	Ethiopia	1991	1992	2	INCELEME	1.00		INCELEME:26
+11	99	kuzey-bolgesi-sa	avustralya	Australia	1902	1910	9	ozerk-vasal	1.00	tur=eyalet	ozerk-vasal:99
+11	21	azerbaycan-demokratik-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1918	1919	2	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:21
+11	33	gurcistan-demokratik-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1918	1920	3	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:33
+11	11	ukrayna-devleti-1918	sovyet-rusya	Russia (Soviet Union)	1918	1918	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:11
+10	100	osmanli	yunanistan	Greece	1914	1923	10	isg-ortusu	0.70	yerlesim isg:	isg-ortusu:70; INCELEME:30
+10	20	habesistan	italyan-dogu-afrikasi	Ethiopia	1936	1941	6	INCELEME	0.95		INCELEME:20; sinir-payi:1
+10	20	litvanya-cumhuriyeti-yeniden	sovyet-rusya	Russia (Soviet Union)	1990	1991	2	INCELEME	1.00		INCELEME:20
+9	126	dene	kanada	Canada	1886	1899	14	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:126
+9	42	almanya	rusya	Russia (Soviet Union)	1886	1916	31	INCELEME	1.00		INCELEME:42
+9	558	haydarabad-nizam	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:558
+9	9	suriye-arap-kralligi	osmanli	Turkey (Ottoman Empire)	1919	1919	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:9
+9	9	haydarabad-nizam	hindistan-cumhuriyeti	India	1948	1948	1	INCELEME	1.00		INCELEME:9
+8	264	saksonya	almanya	Germany (Prussia)	1886	1918	33	INCELEME	0.89		INCELEME:264; sinir-payi:33
+8	237	kongre-polonyasi	rusya	Russia (Soviet Union)	1886	1915	30	INCELEME	1.00		INCELEME:237
+8	208	qing-halha-aymaklari	qing-hanedani	China	1886	1911	26	INCELEME	1.00		INCELEME:208
+8	496	racput	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:496
+8	8	almanya	rusya-gecici-hukumet	Russia (Soviet Union)	1917	1917	1	INCELEME	1.00		INCELEME:8
+8	8	ermenistan-demokratik-cumhuriyeti	osmanli	Turkey (Ottoman Empire)	1919	1919	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:8
+8	8	ermenistan-demokratik-cumhuriyeti	tbmm-turkiye	Turkey (Ottoman Empire)	1920	1920	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:8
+8	8	letonya	sovyet-rusya	Russia (Soviet Union)	1940	1940	1	INCELEME	1.00		INCELEME:8
+8	32	hirvatistan-bagimsiz	yugoslavya	Yugoslavia	1941	1944	4	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:32
+8	80	ingiliz-guney-rodezya	ingiltere	Federation of Rhodesia and Nyasaland	1954	1963	10	INCELEME	1.00		INCELEME:80
+8	184	endonezya-dogu-timor	endonezya-cumhuriyeti	Indonesia	1977	1999	23	isg-ortusu	1.00	tur=isgal	isg-ortusu:184
+7	7	gurcistan-demokratik-cumhuriyeti	tbmm-turkiye	Turkey (Ottoman Empire)	1920	1920	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:7
+7	7	almanya-muttefik-isgali	polonya-halk	Poland	1945	1945	1	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:7
+7	14	ryukyu-abd-idaresi	meiji-japonya	Japan	1945	1946	2	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:14
+7	175	ryukyu-abd-idaresi	japonya-devleti	Japan	1947	1971	25	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:175
+6	116	ingiliz-burma	ingiliz-hindistani	India	1886	1936	51	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:116
+6	70	meiji-japonya	cin-cumhuriyeti	China	1912	1945	34	INCELEME	1.00		INCELEME:70
+6	11	estonya	sovyet-rusya	Russia (Soviet Union)	1918	1940	2	INCELEME	1.00		INCELEME:11
+6	6	tibet-ganden-phodrang	cin-halk-cumhuriyeti	Tibet	1950	1950	1	INCELEME	1.00		INCELEME:6
+6	30	birlesik-arap-cumhuriyeti	israil-devleti	Israel	1967	1971	5	INCELEME	1.00		INCELEME:30
+6	42	misir-arap-cumhuriyeti	israil-devleti	Israel	1972	1978	7	INCELEME	1.00		INCELEME:42
+6	48	daglik-karabag	azerbaycan-cumhuriyeti	Azerbaijan	1992	1999	8	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:48
+5	190	san-devletleri	ingiliz-hindistani	India	1886	1923	38	ozerk-vasal	0.95	tabi:ingiltere	ozerk-vasal:180; INCELEME:10
+5	85	ace-sultanligi	hollanda-dogu-hint	Indonesia	1886	1902	17	INCELEME	1.00		INCELEME:85
+5	15	moritanya-emirlikleri	fransa-cumhuriyet	French West Africa	1901	1903	3	INCELEME	1.00		INCELEME:19
+5	490	orta-avustralya-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:490
+5	5	tibet-ganden-phodrang	cin-cumhuriyeti	China	1912	1912	1	INCELEME	1.00		INCELEME:5
+5	5	avusturya	rusya	Russia (Soviet Union)	1916	1916	1	INCELEME	1.00		INCELEME:5
+5	5	avusturya	rusya-gecici-hukumet	Russia (Soviet Union)	1917	1917	1	INCELEME	1.00		INCELEME:5
+5	5	osmanli	sovyet-rusya	Russia (Soviet Union)	1918	1918	1	INCELEME	1.00		INCELEME:5
+5	5	avusturya	sovyet-rusya	Russia (Soviet Union)	1918	1918	1	INCELEME	1.00		INCELEME:5
+5	25	harezm-halk-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1920	1924	5	ozerk-vasal	1.00	tur=sovyet-cumhuriyeti	ozerk-vasal:25
+5	122	italya	yugoslavya	Yugoslavia	1921	1945	25	INCELEME	1.00		INCELEME:122
+5	5	cekoslovakya	macaristan-naiplik	Hungary	1945	1945	1	INCELEME	0.83		INCELEME:5; sinir-payi:1
+5	5	cekoslovakya	macaristan-halk	Hungary	1946	1946	1	INCELEME	0.83		INCELEME:5; sinir-payi:1
+5	5	italya	yugoslavya-federal	Yugoslavia	1946	1946	1	INCELEME	1.00		INCELEME:5
+5	5	italya-cumhuriyeti	yugoslavya-federal	Yugoslavia	1947	1947	1	INCELEME	1.00		INCELEME:5
+5	13	biafra	nijerya	Nigeria	1967	1969	3	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:13
+5	40	guney-osetya	gurcistan-cumhuriyeti	Georgia	1992	1999	8	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:40
+4	132	baden	almanya	Germany (Prussia)	1886	1918	33	INCELEME	1.00		INCELEME:132
+4	69	bali-kralliklari	hollanda-dogu-hint	Indonesia	1886	1907	22	INCELEME	1.00		INCELEME:69
+4	12	zende	fransa-cumhuriyet	Congo	1903	1905	3	INCELEME	1.00		INCELEME:16
+4	4	zende	fransa-cumhuriyet	Central African Republic	1911	1911	1	INCELEME	1.00		INCELEME:16
+4	4	suud-ucuncu	osmanli	Turkey (Ottoman Empire)	1914	1919	2	INCELEME	1.00		INCELEME:4
+4	16	belcika	alman-dogu-afrikasi	Tanzania (Tanganyika)	1916	1919	4	INCELEME	1.00		INCELEME:16
+4	4	gurcistan-demokratik-cumhuriyeti	osmanli	Turkey (Ottoman Empire)	1919	1919	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:4
+4	4	fransa-cumhuriyet	almanya	Germany (Prussia)	1919	1919	1	INCELEME	1.00		INCELEME:4
+4	4	belcika	ingiltere	Tanzania (Tanganyika)	1920	1920	1	INCELEME	1.00		INCELEME:4
+4	5	fransa-cumhuriyet	tbmm-turkiye	Turkey (Ottoman Empire)	1920	1921	2	INCELEME	1.00		INCELEME:5
+4	156	umman-zengibar	ingiltere	Kenya	1925	1963	39	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:156
+4	16	almanya	vichy-fransasi	France	1941	1944	4	INCELEME	1.00		INCELEME:16
+4	8	alman-ukrayna	sovyet-rusya	Russia (Soviet Union)	1942	1943	2	isg-ortusu	1.00	tur=isgal-idaresi	isg-ortusu:8
+4	4	ingiliz-togoland	ingiltere	Ghana	1956	1956	1	ozerk-vasal	1.00	tur=vesayet	ozerk-vasal:4
+4	4	transdinyester	sovyet-rusya	Russia (Soviet Union)	1991	1991	1	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:4
+4	32	transdinyester	moldova	Moldova	1992	1999	8	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:32
+4	16	sirp-krajina-cumhuriyeti	hirvatistan	Croatia	1992	1995	4	fiili-taninmamis	0.80	tur=taninmamis-devlet	fiili-taninmamis:16; sinir-payi:4
+4	32	ickerya	rusya-federasyonu	Russia (Soviet Union)	1992	1999	8	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:32
+3	117	almanya	belcika	Belgium	1886	1944	39	INCELEME	1.00		INCELEME:117
+3	12	mato-grosso-rondonia-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:12
+3	186	cammu-kesmir	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:186
+3	69	malay-sultanliklari	siyam-chakri	Thailand	1886	1908	23	INCELEME	1.00		INCELEME:69
+3	15	ovimbundu	portekiz-angola	Angola	1886	1890	5	INCELEME	1.00		INCELEME:15
+3	186	fransiz-hindistani	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:186
+3	186	meysur-racaligi	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:186
+3	186	portekiz-hindistani-goa	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:186
+3	45	cape-york-aborijin	queensland	Queensland	1886	1900	15	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:45
+3	102	mato-grosso-rondonia-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:102
+3	3	formosa-cumhuriyeti	japon-tayvani	Taiwan	1895	1895	1	INCELEME	1.00		INCELEME:3
+3	9	vasulu	fransa-cumhuriyet	Guinea	1896	1898	3	INCELEME	1.00		INCELEME:11
+3	9	tuareg-air	fransa-cumhuriyet	French West Africa	1901	1903	3	INCELEME	1.00		INCELEME:12
+3	9	ingiltere	portekiz-angola	Angola	1902	1904	3	INCELEME	1.00		INCELEME:9
+3	294	pilbara-murchison-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:294
+3	294	cape-york-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:294
+3	9	darul-kuti	fransa-cumhuriyet	Congo	1903	1905	3	INCELEME	1.00		INCELEME:9
+3	3	nama-orlam	alman-guneybati-afrikasi	Namibia	1904	1904	1	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:3
+3	3	tuareg-air	fransa-cumhuriyet	Niger	1905	1905	1	INCELEME	1.00		INCELEME:12
+3	10	osmanli	bulgaristan-kralligi	Bulgaria	1909	1915	6	INCELEME	0.62		INCELEME:10; sinir-payi:6
+3	87	ingiliz-kuzey-rodezya	ingiltere	Zambia	1912	1964	43	INCELEME	1.00		INCELEME:126
+3	12	fransa-cumhuriyet	alman-kamerun	Kamerun	1912	1915	4	INCELEME	1.00		INCELEME:12
+3	3	tubu-tibesti	fransa-cumhuriyet	Chad	1913	1913	1	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:3
+3	102	fransiz-komorlari	fransa-cumhuriyet	Madagascar (Malagasy)	1913	1946	34	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:102
+3	99	swat-devleti	ingiliz-hindistani	India	1915	1947	33	INCELEME	1.00		INCELEME:99
+3	6	ingiltere	sovyet-rusya	Russia (Soviet Union)	1919	1920	2	INCELEME	1.00		INCELEME:6
+3	9	suriye-lubnan-mandasi	tbmm-turkiye	Turkey (Ottoman Empire)	1921	1923	3	INCELEME	1.00		INCELEME:9
+3	3	mogolistan	cin-cumhuriyeti	Mongolia	1921	1921	1	INCELEME	1.00		INCELEME:125
+3	72	oniki-ada-italyan	yunanistan	Greece	1924	1947	24	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:72
+3	45	suriye-lubnan-mandasi	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	1924	1938	15	INCELEME	1.00		INCELEME:45
+3	3	hatay-devleti	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	1939	1939	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:3
+3	3	litvanya	sovyet-rusya	Russia (Soviet Union)	1940	1940	1	INCELEME	1.00		INCELEME:3
+3	10	finlandiya	sovyet-rusya	Russia (Soviet Union)	1940	1944	5	INCELEME	1.00		INCELEME:10
+3	66	swat-devleti	pakistan	Pakistan	1948	1969	22	INCELEME	1.00		INCELEME:66
+3	21	fransiz-hindistani	hindistan-cumhuriyeti	India	1948	1954	7	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:21
+3	42	portekiz-hindistani-goa	hindistan-cumhuriyeti	India	1948	1961	14	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:42
+3	6	pasundan-devleti	hollanda-dogu-hint	Indonesia	1948	1949	2	ozerk-vasal	1.00	tur=federasyon	ozerk-vasal:6
+3	9	pathet-lao-hukumeti	fransiz-cinhindi	Laos	1951	1953	3	INCELEME	1.00		INCELEME:9
+3	66	pathet-lao-hukumeti	laos-kralligi	Laos	1954	1975	22	INCELEME	1.00		INCELEME:66
+3	30	rodezya-nyasaland-federasyonu	ingiltere	Federation of Rhodesia and Nyasaland	1954	1963	10	ozerk-vasal	1.00	tur=federasyon	ozerk-vasal:30
+3	15	herzeg-bosna	bosna-hersek	Bosnia-Herzegovina	1992	1996	5	fiili-taninmamis	0.75	tur=taninmamis-devlet	fiili-taninmamis:15; sinir-payi:5
+3	12	bosna-sirp-cumhuriyeti	bosna-hersek	Bosnia-Herzegovina	1992	1995	4	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:12
+2	8	oyana-trio-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:8
+2	46	osmanli	bulgaristan-prensligi	Bulgaria	1886	1908	23	ozerk-vasal	1.00	kunye tabi:atlas	ozerk-vasal:46
+2	124	sikkim-krallik	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	0.94	tabi:ingiltere	ozerk-vasal:116; INCELEME:8
+2	16	laos-kralliklari	siyam-chakri	Thailand	1886	1893	8	INCELEME	1.00		INCELEME:16
+2	6	bolivya-cumhuriyeti	sili-cumhuriyeti	Chile	1886	1888	3	INCELEME	1.00		INCELEME:6
+2	34	kongo-kralligi	portekiz-angola	Angola	1886	1913	17	INCELEME	1.00		INCELEME:34
+2	6	alman-kamerun	adamava	Kamerun	1886	1888	3	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:6
+2	66	wurttemberg	almanya	Germany (Prussia)	1886	1918	33	INCELEME	1.00		INCELEME:66
+2	50	tibet-ganden-phodrang	qing-hanedani	China	1886	1911	26	INCELEME	1.00		INCELEME:50
+2	10	mehdi	ingiltere	Egypt	1886	1890	5	INCELEME	1.00		INCELEME:10
+2	124	fransa-cumhuriyet	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:124
+2	124	gvalyar	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:124
+2	8	xingu-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:8
+2	8	ge-kayapo-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:8
+2	124	travankur	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:124
+2	124	cunagadh	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:124
+2	40	bugis-kralliklari	hollanda-dogu-hint	Indonesia	1886	1905	20	INCELEME	1.00		INCELEME:40
+2	44	kutai	hollanda-dogu-hint	Indonesia	1886	1907	22	INCELEME	1.00		INCELEME:44
+2	8	umman-zengibar	kongo-serbest-devleti	Congo, Democratic Republic of (Zaire)	1889	1892	4	INCELEME	0.50		INCELEME:4; ozerk-vasal:4
+2	68	oyana-trio-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:68
+2	54	purus-madeira-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:54
+2	68	xingu-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:68
+2	68	ge-kayapo-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:68
+2	16	yao	alman-dogu-afrikasi	Tanzania (Tanganyika)	1891	1898	8	INCELEME	1.00		INCELEME:16
+2	14	ngoni	alman-dogu-afrikasi	Tanzania (Tanganyika)	1891	1897	7	INCELEME	1.00		INCELEME:14
+2	6	antandroy	fransa-cumhuriyet	Madagascar (Malagasy)	1897	1899	3	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:6
+2	2	vasulu	fransa-cumhuriyet	Cote D'Ivoire	1898	1898	1	INCELEME	1.00		INCELEME:11
+2	8	transvaal	ingiltere	Transvaal	1898	1901	4	INCELEME	1.00		INCELEME:8
+2	20	ingiliz-sudani	kongo-serbest-devleti	Congo, Democratic Republic of (Zaire)	1899	1908	10	INCELEME	0.67		INCELEME:20; sinir-payi:10
+2	6	habesistan	ingiliz-sudani	Sudan	1899	1901	3	INCELEME	1.00		INCELEME:6
+2	4	tuareg-accer	fransa-cumhuriyet	French West Africa	1901	1902	2	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:20
+2	4	agadez-sultanligi	fransa-cumhuriyet	French West Africa	1901	1903	3	INCELEME	1.00		INCELEME:5
+2	2	tuareg-ahaggar	fransa-cumhuriyet	French West Africa	1901	1901	1	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:2
+2	196	guney-avustralya-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:196
+2	196	yolngu-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:196
+2	18	nri	ingiltere	Southern Nigeria	1902	1910	9	INCELEME	1.00		INCELEME:18
+2	2	fransa-cumhuriyet	ingiltere	Northern Nigeria	1903	1903	1	INCELEME	1.00		INCELEME:2
+2	16	tuareg-accer	fransa-cumhuriyet	Algeria	1903	1910	8	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:20
+2	10	fransa-cumhuriyet	moritanya-emirlikleri	Mauritania	1904	1908	5	INCELEME	1.00		INCELEME:10
+2	152	panama-kanali-bolgesi	panama-cumhuriyeti	Panama	1904	1979	76	ozerk-vasal	1.00	tur=bagimlilik	ozerk-vasal:152
+2	4	ingiliz-sudani	belcika-kongo	Congo, Democratic Republic of (Zaire)	1909	1910	2	INCELEME	0.67		INCELEME:4; sinir-payi:2
+2	2	cohor-sultanligi	malay-sultanliklari	Unfederated Malay States	1909	1909	1	INCELEME	1.00		INCELEME:2
+2	28	cohor-sultanligi	ingiliz-malaya	Unfederated Malay States	1910	1923	14	INCELEME	1.00		INCELEME:28
+2	6	ingiliz-nijerya	ingiltere	Southern Nigeria	1911	1913	3	INCELEME	1.00		INCELEME:100
+2	81	ispanya	fas-ispanyol-himayesi	Spanish Morocco	1913	1955	42	ozerk-vasal	1.00	kunye tabi:atlas	ozerk-vasal:81
+2	86	umman-ic-imamlik	umman	Oman	1913	1955	43	INCELEME	1.00		INCELEME:86
+2	94	ingiliz-nijerya	ingiltere	Nigeria	1914	1960	47	INCELEME	1.00		INCELEME:100
+2	2	ukrayna-halk-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1918	1918	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:2
+2	5	macaristan-naiplik	yugoslavya	Yugoslavia	1919	1944	5	INCELEME	1.00		INCELEME:5
+2	2	romanya-kralligi	macaristan-naiplik	Hungary	1919	1919	1	INCELEME	1.00		INCELEME:2
+2	2	transkaspi-hukumeti	sovyet-rusya	Russia (Soviet Union)	1919	1919	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:2
+2	4	polonya	sovyet-rusya	Russia (Soviet Union)	1919	1920	2	INCELEME	1.00		INCELEME:4
+2	4	ingiltere	tbmm-turkiye	Turkey (Ottoman Empire)	1920	1921	2	INCELEME	0.80		INCELEME:4; sinir-payi:1
+2	6	itilaf-emaneti	polonya	Poland	1920	1922	3	savas-sureci	0.50	tur=emanet	savas-sureci:3; isg-ortusu:3
+2	5	uzak-dogu-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1920	1922	3	savas-sureci	1.00	tur=tampon-cumhuriyet	savas-sureci:5
+2	30	zakafkasya-sfsc	sovyet-rusya	Russia (Soviet Union)	1922	1936	15	ozerk-vasal	1.00	tur=federasyon	ozerk-vasal:30
+2	36	federe-olmayan-malay-devletleri	ingiliz-malaya	Unfederated Malay States	1924	1941	18	ozerk-vasal	1.00	tur=koruma	ozerk-vasal:36
+2	8	fransa-cumhuriyet	vichy-fransasi	France	1941	1944	4	INCELEME	1.00		INCELEME:8
+2	2	macaristan-naiplik	sovyet-rusya	Russia (Soviet Union)	1945	1945	1	INCELEME	1.00		INCELEME:2
+2	7	endonezya-cumhuriyeti	hollanda-dogu-hint	Indonesia	1946	1949	4	INCELEME	1.00		INCELEME:7
+2	4	yunanistan-gecici-demokratik-hukumet	yunanistan	Greece	1948	1949	2	fiili-taninmamis	1.00	tur=fiili-hukumet	fiili-taninmamis:4
+2	54	sikkim-krallik	hindistan-cumhuriyeti	India	1948	1974	27	INCELEME	1.00		INCELEME:54
+2	9	fransa-cumhuriyet	hindistan-cumhuriyeti	India	1948	1954	7	INCELEME	1.00		INCELEME:9
+2	4	travankur	hindistan-cumhuriyeti	India	1948	1949	2	INCELEME	1.00		INCELEME:4
+2	2	berlin-bati	almanya-muttefik-isgali	German Democratic Republic	1949	1949	1	ozerk-vasal	1.00	tur=bagimlilik	ozerk-vasal:2
+2	82	berlin-bati	almanya-demokratik-cumhuriyeti	German Democratic Republic	1950	1990	41	ozerk-vasal	1.00	tur=bagimlilik	ozerk-vasal:82
+2	20	ingiliz-kuzey-rodezya	ingiltere	Federation of Rhodesia and Nyasaland	1954	1963	10	INCELEME	1.00		INCELEME:126
+2	4	katanga	kongo-kinsasa	Congo, Democratic Republic of (Zaire)	1961	1962	2	fiili-taninmamis	1.00	tur=taninmamis-devlet	fiili-taninmamis:4
+2	28	akrotiri-dekelya	kibris-cumhuriyeti	Cyprus	1961	1974	14	INCELEME	1.00		INCELEME:28
+2	48	sahra-arap-demokratik-cumhuriyeti	fas-krallik	Morocco	1976	1999	24	fiili-taninmamis	1.00	tur=fiili-devlet	fiili-taninmamis:48
+2	8	tiris-el-garbiyye	moritanya	Mauritania	1976	1979	4	savas-sureci	1.00	tur=ilhak	savas-sureci:8
+2	6	orta-afrika-imparatorlugu	orta-afrika-cumhuriyeti	Central African Republic	1977	1979	3	INCELEME	1.00		INCELEME:6
+1	33	macaristan-habsburg	sirbistan-kralligi	Serbia	1886	1918	33	INCELEME	1.00		INCELEME:33
+1	114	abd	meksika	Mexico	1886	1999	114	INCELEME	1.00		INCELEME:114
+1	27	osmanli	sirbistan-kralligi	Serbia	1886	1912	27	INCELEME	1.00		INCELEME:27
+1	15	guney-avustralya	viktorya-kolonisi	Victoria	1886	1900	15	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:15
+1	48	kanada	newfoundland-dominyonu	Newfoundland	1886	1933	48	INCELEME	1.00		INCELEME:48
+1	8	laos-kralliklari	fransiz-cinhindi	Vietnam (Annam/Cochin China/Tonkin)	1886	1893	8	INCELEME	1.00		INCELEME:8
+1	9	afganistan	buhara	Bokhara	1886	1894	9	sinir-payi	0.67	SINIRDA<2km	sinir-payi:18; INCELEME:9
+1	30	hollanda-dogu-hint	portekiz-timor	East Timor	1886	1915	30	INCELEME	1.00		INCELEME:30
+1	4	waiwai-halki	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:4
+1	38	macushi-wapishana-halklari	ingiliz-guyanasi	Guyana	1886	1923	38	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:38
+1	33	avusturya	karadag	Montenegro	1886	1918	33	INCELEME	1.00		INCELEME:33
+1	23	bosna-isgal	osmanli	Herzegovina	1886	1908	23	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:23
+1	44	sili-cumhuriyeti	peru-cumhuriyeti	Peru	1886	1929	44	INCELEME	1.00		INCELEME:44
+1	21	siyam-chakri	fransiz-cinhindi	Cambodia (Kampuchea)	1886	1906	21	INCELEME	1.00		INCELEME:21
+1	26	sipsong-panna	qing-hanedani	China	1886	1911	26	INCELEME	1.00		INCELEME:26
+1	21	fransiz-cinhindi	siyam-chakri	Thailand	1886	1906	21	INCELEME	1.00		INCELEME:21
+1	56	peru-cumhuriyeti	ekvador-cumhuriyeti	Ecuador	1886	1941	56	sinir-payi	0.51	SINIRDA<2km	sinir-payi:58; INCELEME:56
+1	4	yanomami-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:4
+1	33	bavyera	almanya	Germany (Prussia)	1886	1918	33	INCELEME	1.00		INCELEME:33
+1	9	afganistan	rusya	Russia (Soviet Union)	1886	1894	9	INCELEME	1.00		INCELEME:9
+1	8	luang-prabang-krallik	siyam-chakri	Thailand	1886	1893	8	INCELEME	1.00		INCELEME:8
+1	4	macushi-wapishana-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:4
+1	5	lakota	abd	United States of America	1886	1890	5	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:5
+1	62	koch-bihar	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	4	brezilya-imparatorlugu	kolombiya-cumhuriyeti	Colombia	1886	1889	4	INCELEME	1.00		INCELEME:4
+1	18	purus-madeira-halklari	bolivya-cumhuriyeti	Bolivia	1886	1903	18	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:18
+1	19	ispanya	fas	Morocco	1886	1904	19	INCELEME	1.00		INCELEME:19
+1	62	bahavelpur	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:62
+1	62	manipur	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	62	chamba	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	62	tripura-manikya	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	4	purus-madeira-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:4
+1	62	bharatpur-cat	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	62	bundela-orcha	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	51	lubeck-sehri	almanya	Germany (Prussia)	1886	1936	51	INCELEME	1.00		INCELEME:51
+1	62	bhopal	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	48	bremen-sehri	almanya	Germany (Prussia)	1886	1933	48	INCELEME	1.00		INCELEME:48
+1	62	indor	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:62
+1	15	tazmanya-aborijinleri	van-diemens-land	Tasmania	1886	1900	15	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:15
+1	38	hollanda-guyanasi	oyana-trio-halklari	Surinam	1886	1923	38	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:38
+1	4	mundurucu-halklari	brezilya-imparatorlugu	Brazil	1886	1889	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:4
+1	3	rapa-nui	sili-cumhuriyeti	Chile	1886	1888	3	INCELEME	1.00		INCELEME:3
+1	31	meiji-japonya	rusya	Russia (Soviet Union)	1886	1916	31	INCELEME	1.00		INCELEME:31
+1	3	bamum	adamava	Kamerun	1886	1888	3	INCELEME	1.00		INCELEME:3
+1	3	kanem-bornu	adamava	Kamerun	1886	1888	3	INCELEME	1.00		INCELEME:3
+1	2	portekiz	qing-hanedani	China	1886	1887	2	INCELEME	1.00		INCELEME:2
+1	62	kolhapur	ingiliz-hindistani	India	1886	1947	62	INCELEME	1.00		INCELEME:62
+1	62	baroda	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:62
+1	62	kalat-hanligi	ingiliz-hindistani	India	1886	1947	62	ozerk-vasal	1.00	tabi:ingiltere	ozerk-vasal:62
+1	13	sulu-sultanligi	ispanyol-filipinler	Philippines	1886	1898	13	INCELEME	1.00		INCELEME:13
+1	2	magindanao-sultanligi	ispanyol-filipinler	Philippines	1886	1887	2	INCELEME	1.00		INCELEME:2
+1	30	portekiz	hollanda-dogu-hint	Indonesia	1886	1915	30	INCELEME	1.00		INCELEME:30
+1	38	yogyakarta	hollanda-dogu-hint	Indonesia	1886	1923	38	INCELEME	1.00		INCELEME:38
+1	57	surakarta	hollanda-dogu-hint	Indonesia	1886	1946	57	INCELEME	1.00		INCELEME:57
+1	3	colof	fransa-cumhuriyet	Senegal	1887	1889	3	INCELEME	1.00		INCELEME:3
+1	1	brunei-sultanligi	sarawak-brooke	Sarawak	1888	1888	1	INCELEME	0.50		INCELEME:1; sinir-payi:1
+1	24	makao-portekiz	qing-hanedani	China	1888	1911	24	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:24
+1	2	manica	matabele	Zimbabwe (Rhodesia)	1889	1890	2	INCELEME	1.00		INCELEME:2
+1	11	kuba	kongo-serbest-devleti	Congo, Democratic Republic of (Zaire)	1889	1899	11	INCELEME	1.00		INCELEME:11
+1	3	yeke	kongo-serbest-devleti	Congo, Democratic Republic of (Zaire)	1889	1891	3	INCELEME	1.00		INCELEME:3
+1	6	mangbetu	kongo-serbest-devleti	Congo, Democratic Republic of (Zaire)	1889	1894	6	INCELEME	1.00		INCELEME:6
+1	4	gambiya-mandinka	ingiltere	Gambia	1890	1893	4	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:4
+1	34	waiwai-halki	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:34
+1	34	yanomami-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:34
+1	34	macushi-wapishana-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:34
+1	17	brezilya-cumhuriyeti	kolombiya-cumhuriyeti	Colombia	1890	1906	17	INCELEME	1.00		INCELEME:17
+1	34	mundurucu-halklari	brezilya-cumhuriyeti	Brazil	1890	1923	34	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:34
+1	25	ruanda	alman-dogu-afrikasi	Tanzania (Tanganyika)	1891	1915	25	INCELEME	1.00		INCELEME:25
+1	25	burundi	alman-dogu-afrikasi	Tanzania (Tanganyika)	1891	1915	25	INCELEME	1.00		INCELEME:25
+1	8	hehe	alman-dogu-afrikasi	Tanzania (Tanganyika)	1891	1898	8	INCELEME	1.00		INCELEME:8
+1	8	yao	portekiz-mozambik	Mozambique	1891	1898	8	INCELEME	1.00		INCELEME:8
+1	10	buhara	rusya	Russia (Soviet Union)	1895	1904	10	INCELEME	1.00		INCELEME:10
+1	2	dan-guro	fransa-cumhuriyet	Guinea	1896	1897	2	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:2
+1	1	kaffa	habesistan	Ethiopia	1897	1897	1	INCELEME	1.00		INCELEME:1
+1	36	cimma-sultanligi	habesistan	Ethiopia	1897	1932	36	INCELEME	1.00		INCELEME:36
+1	8	rusya	qing-hanedani	China	1898	1905	8	INCELEME	1.00		INCELEME:8
+1	14	almanya	qing-hanedani	China	1898	1911	14	INCELEME	1.00		INCELEME:14
+1	13	weihaiwei-ingiliz	qing-hanedani	China	1899	1911	13	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:13
+1	2	asanti	ingiltere	Ghana	1899	1900	2	INCELEME	1.00		INCELEME:2
+1	58	ingiliz-altin-kiyisi	ingiltere	Ghana	1899	1956	58	INCELEME	1.00		INCELEME:58
+1	48	ingiltere	kuzey-borneo	Sabah (North Borneo)	1899	1946	48	INCELEME	1.00		INCELEME:48
+1	3	sulu-sultanligi	abd	Philippines	1899	1901	3	INCELEME	1.00		INCELEME:3
+1	12	ingiliz-kuzey-rodezya	ingiltere	Northeastern Rhodesia	1900	1911	12	INCELEME	1.00		INCELEME:126
+1	3	kanem-tubu	fransa-cumhuriyet	French West Africa	1901	1903	3	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:11
+1	1	kanem-bornu	fransa-cumhuriyet	French West Africa	1901	1901	1	INCELEME	1.00		INCELEME:1
+1	2	fas	fransa-cumhuriyet	French West Africa	1901	1902	2	INCELEME	1.00		INCELEME:3
+1	1	nkore	ingiltere	Uganda	1901	1901	1	INCELEME	1.00		INCELEME:1
+1	62	ingiliz-uganda-himayesi	ingiltere	Uganda	1901	1962	62	ozerk-vasal	1.00	tur=himaye	ozerk-vasal:62
+1	15	ovambo	portekiz-angola	Angola	1902	1916	15	INCELEME	1.00		INCELEME:15
+1	8	kasance	portekiz-angola	Angola	1902	1909	8	INCELEME	1.00		INCELEME:8
+1	98	tazmanya-aborijinleri	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:98
+1	98	kimberley-aborijin	avustralya	Australia	1902	1999	98	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:98
+1	14	bamum	alman-kamerun	Kamerun	1902	1915	14	INCELEME	1.00		INCELEME:14
+1	13	sulu-sultanligi	amerikan-filipinleri	Philippines	1902	1914	13	INCELEME	1.00		INCELEME:13
+1	66	ingiltere	ingiliz-svaziland	Swaziland (Eswatini)	1903	1968	66	INCELEME	1.00		INCELEME:66
+1	1	fas	fransa-cumhuriyet	Algeria	1903	1903	1	INCELEME	1.00		INCELEME:3
+1	1	sokoto	ingiltere	Northern Nigeria	1903	1903	1	INCELEME	1.00		INCELEME:1
+1	12	ovambo	alman-guneybati-afrikasi	Namibia	1904	1915	12	INCELEME	1.00		INCELEME:12
+1	6	ingiltere	alman-guneybati-afrikasi	Namibia	1904	1909	6	sinir-payi	0.67	SINIRDA<2km	sinir-payi:12; INCELEME:6
+1	7	ingiliz-kuzey-rodezya	ingiltere	Northwestern Rhodesia	1905	1911	7	INCELEME	1.00		INCELEME:126
+1	12	rusya	buhara	Bokhara	1905	1916	12	sinir-payi	0.67	SINIRDA<2km	sinir-payi:24; INCELEME:12
+1	4	moritanya-emirlikleri	fransa-cumhuriyet	Mali	1905	1908	4	INCELEME	1.00		INCELEME:19
+1	8	kanem-tubu	fransa-cumhuriyet	Niger	1905	1912	8	fiili-taninmamis	1.00	tur=devlet, f=1281	fiili-taninmamis:11
+1	1	agadez-sultanligi	fransa-cumhuriyet	Niger	1905	1905	1	INCELEME	1.00		INCELEME:5
+1	1	yemen-zeydi	osmanli	Turkey (Ottoman Empire)	1905	1905	1	INCELEME	1.00		INCELEME:1
+1	6	meiji-japonya	qing-hanedani	China	1906	1911	6	INCELEME	1.00		INCELEME:6
+1	53	fransiz-bati-afrika	fransa-cumhuriyet	Niger	1906	1958	53	INCELEME	1.00		INCELEME:53
+1	4	bulgaristan-kralligi	osmanli	Turkey (Ottoman Empire)	1909	1912	4	INCELEME	1.00		INCELEME:4
+1	48	fransiz-ekvator-afrikasi	fransa-cumhuriyet	Congo	1910	1957	48	INCELEME	1.00		INCELEME:86
+1	6	guney-afrika-birligi	alman-guneybati-afrikasi	Namibia	1910	1915	6	INCELEME	1.00		INCELEME:6
+1	38	sipsong-panna	cin-cumhuriyeti	China	1912	1949	38	INCELEME	1.00		INCELEME:38
+1	1	qing-hanedani	cin-cumhuriyeti	China	1912	1912	1	INCELEME	1.00		INCELEME:1
+1	19	weihaiwei-ingiliz	cin-cumhuriyeti	China	1912	1930	19	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:19
+1	3	almanya	cin-cumhuriyeti	China	1912	1914	3	INCELEME	1.00		INCELEME:3
+1	38	makao-portekiz	cin-cumhuriyeti	China	1912	1949	38	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:38
+1	42	fas-fransiz-himayesi	fas-ispanyol-himayesi	Spanish Morocco	1913	1955	42	ozerk-vasal	1.00	tabi:fransa-cumhuriyet	ozerk-vasal:42
+1	6	cin-cumhuriyeti	tibet-ganden-phodrang	Tibet	1913	1918	6	INCELEME	1.00		INCELEME:6
+1	1	yunanistan	osmanli	Turkey (Ottoman Empire)	1913	1913	1	INCELEME	1.00		INCELEME:1
+1	5	bulgaristan-kralligi	sirbistan-kralligi	Serbia	1914	1918	5	INCELEME	1.00		INCELEME:5
+1	7	italya	misir-sultanligi	Egypt	1915	1921	7	INCELEME	1.00		INCELEME:7
+1	7	ingiltere	misir-sultanligi	Egypt	1915	1921	7	ozerk-vasal	1.00	kunye tabi:atlas	ozerk-vasal:7
+1	1	ingiltere	alman-kamerun	Kamerun	1915	1915	1	INCELEME	1.00		INCELEME:1
+1	4	ingiltere	fransa-cumhuriyet	Kamerun	1916	1919	4	INCELEME	1.00		INCELEME:4
+1	1	ovambo	ingiltere	Namibia	1916	1916	1	INCELEME	1.00		INCELEME:1
+1	1	rusya	osmanli	Turkey (Ottoman Empire)	1916	1916	1	INCELEME	1.00		INCELEME:1
+1	5	guney-afrika-birligi	ingiltere	Namibia	1916	1920	5	INCELEME	1.00		INCELEME:5
+1	3	hicaz	osmanli	Turkey (Ottoman Empire)	1916	1918	3	INCELEME	1.00		INCELEME:3
+1	1	rusya-gecici-hukumet	buhara	Bokhara	1917	1917	1	sinir-payi	0.67	SINIRDA<2km	sinir-payi:2; savas-sureci:1
+1	1	rusya-gecici-hukumet	osmanli	Turkey (Ottoman Empire)	1917	1917	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:1
+1	1	rusya	rusya-gecici-hukumet	Russia (Soviet Union)	1917	1917	1	INCELEME	1.00		INCELEME:1
+1	1	meiji-japonya	rusya-gecici-hukumet	Russia (Soviet Union)	1917	1917	1	INCELEME	1.00		INCELEME:1
+1	1	sovyet-rusya	litvanya	Lithuania	1918	1918	1	INCELEME	1.00		INCELEME:1
+1	3	sovyet-rusya	buhara	Bokhara	1918	1920	3	sinir-payi	0.67	SINIRDA<2km	sinir-payi:6; INCELEME:3
+1	3	sovyet-rusya	finlandiya	Finland	1918	1920	3	INCELEME	1.00		INCELEME:3
+1	2	almanya	litvanya	Lithuania	1918	1939	2	INCELEME	1.00		INCELEME:2
+1	7	turkistan-ossc	sovyet-rusya	Russia (Soviet Union)	1918	1924	7	ozerk-vasal	1.00	tur=sovyet-cumhuriyeti	ozerk-vasal:7
+1	28	meiji-japonya	sovyet-rusya	Russia (Soviet Union)	1918	1945	28	INCELEME	1.00		INCELEME:28
+1	1	yugoslavya	macaristan-naiplik	Hungary	1919	1919	1	INCELEME	1.00		INCELEME:1
+1	2	sovyet-rusya	letonya	Latvia	1919	1920	2	INCELEME	1.00		INCELEME:2
+1	1	bulgaristan-kralligi	yugoslavya	Yugoslavia	1919	1919	1	INCELEME	1.00		INCELEME:1
+1	1	sovyet-rusya	estonya	Estonia	1919	1919	1	INCELEME	1.00		INCELEME:1
+1	44	ingiltere	yemen-zeydi	Yemen (Arab Republic of Yemen)	1919	1962	44	INCELEME	1.00		INCELEME:44
+1	1	polonya	almanya	Germany (Prussia)	1919	1919	1	INCELEME	1.00		INCELEME:1
+1	1	idrisi-asir	osmanli	Turkey (Ottoman Empire)	1919	1919	1	INCELEME	1.00		INCELEME:1
+1	15	saar-havzasi-mandasi	almanya	Germany (Prussia)	1920	1934	15	INCELEME	1.00		INCELEME:15
+1	1	itilaf-emaneti	cekoslovakya	Czechoslovakia	1920	1920	1	savas-sureci	1.00	tur=emanet	savas-sureci:1
+1	2	almanya	polonya	Poland	1920	1921	2	INCELEME	1.00		INCELEME:2
+1	1	osmanli	ingiltere	Palestine	1920	1920	1	INCELEME	1.00		INCELEME:1
+1	1	carnaro-naiplik	yugoslavya	Yugoslavia	1920	1920	1	savas-sureci	1.00	tur=kisa-omurlu-devlet	savas-sureci:1
+1	1	hicaz-kralligi	ingiltere	Jordan	1920	1920	1	INCELEME	1.00		INCELEME:1
+1	38	fransiz-ekvator-afrikasi	fransa-cumhuriyet	Chad	1920	1957	38	INCELEME	1.00		INCELEME:86
+1	1	tbmm-turkiye	suriye-lubnan-mandasi	Syria	1921	1921	1	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:1
+1	4	buhara-halk-cumhuriyeti	sovyet-rusya	Russia (Soviet Union)	1921	1924	4	ozerk-vasal	1.00	tur=sovyet-cumhuriyeti	ozerk-vasal:4
+1	1	orta-litvanya	polonya	Poland	1921	1921	1	savas-sureci	1.00	tur=kisa-omurlu-devlet	savas-sureci:1
+1	2	itilaf-emaneti	litvanya	Lithuania	1921	1922	2	savas-sureci	1.00	tur=emanet	savas-sureci:2
+1	3	fiume-serbest-devleti	yugoslavya	Yugoslavia	1921	1923	3	INCELEME	1.00		INCELEME:3
+1	4	hicaz-kralligi	urdun-emirligi	Jordan	1921	1924	4	INCELEME	1.00		INCELEME:4
+1	40	guney-afrika-birligi	guneybati-afrika-mandasi	Namibia	1921	1960	40	INCELEME	1.00		INCELEME:40
+1	4	italya	misir-kralligi	Egypt	1922	1925	4	INCELEME	1.00		INCELEME:4
+1	2	ingiltere	misir-kralligi	Egypt	1922	1923	2	INCELEME	1.00		INCELEME:2
+1	23	tannu-tuva	sovyet-rusya	Russia (Soviet Union)	1922	1944	23	INCELEME	1.00		INCELEME:23
+1	15	bolivya-cumhuriyeti	paraguay-cumhuriyeti	Paraguay	1924	1938	15	INCELEME	0.67		INCELEME:10; isg-ortusu:5
+1	18	vatikan	italya	Italy/Sardinia	1929	1946	18	INCELEME	1.00		INCELEME:18
+1	3	cin-sovyet-cumhuriyeti	cin-cumhuriyeti	China	1932	1934	3	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:3
+1	15	kanada	newfoundland-komisyon-hukumeti	Newfoundland	1934	1948	15	INCELEME	1.00		INCELEME:15
+1	8	italyan-libya	italya	Libya	1935	1942	8	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:8
+1	1	danzig-serbest-sehri	almanya	Germany (Prussia)	1939	1939	1	INCELEME	1.00		INCELEME:1
+1	6	bohemya-moravya-protektorasi	almanya	Germany (Prussia)	1939	1944	6	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:6
+1	3	ljubljana-ili	yugoslavya	Yugoslavia	1941	1943	3	savas-sureci	1.00	tur=ilhak-bolgesi	savas-sureci:3
+1	4	filipin-commonwealth	meiji-japonya	Philippines	1942	1945	4	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:4
+1	4	surakarta	meiji-japonya	Indonesia	1942	1945	4	INCELEME	1.00		INCELEME:4
+1	9	libya-fransiz-fizan	libya-ingiliz-askeri-idaresi	Libya	1943	1951	9	isg-ortusu	1.00	tur=askeri-idare	isg-ortusu:9
+1	1	ozak	yugoslavya	Yugoslavia	1944	1944	1	isg-ortusu	1.00	tur=isgal-idaresi	isg-ortusu:1
+1	1	almanya-muttefik-isgali	sovyet-rusya	Russia (Soviet Union)	1945	1945	1	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:1
+1	5	dogu-turkistan-cumhuriyeti-gulca	cin-cumhuriyeti	China	1945	1949	5	savas-sureci	1.00	f/t savas penceresinde	savas-sureci:5
+1	17	kuzey-borneo-tac-kolonisi	ingiltere	Sabah (North Borneo)	1947	1963	17	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:17
+1	53	vatikan	italya-cumhuriyeti	Italy/Sardinia	1947	1999	53	INCELEME	1.00		INCELEME:53
+1	2	tripura-manikya	hindistan-cumhuriyeti	India	1948	1949	2	INCELEME	1.00		INCELEME:2
+1	1	saar-protektorati	almanya-muttefik-isgali	German Federal Republic	1948	1948	1	ozerk-vasal	1.00	tur=himaye	ozerk-vasal:1
+1	1	koch-bihar	hindistan-cumhuriyeti	India	1948	1948	1	INCELEME	1.00		INCELEME:1
+1	2	manipur	hindistan-cumhuriyeti	India	1948	1949	2	INCELEME	1.00		INCELEME:2
+1	8	bahavelpur	pakistan	Pakistan	1948	1955	8	INCELEME	1.00		INCELEME:8
+1	1	baroda	hindistan-cumhuriyeti	India	1948	1948	1	INCELEME	1.00		INCELEME:1
+1	1	bhopal	hindistan-cumhuriyeti	India	1948	1948	1	INCELEME	1.00		INCELEME:1
+1	1	kolhapur	hindistan-cumhuriyeti	India	1948	1948	1	INCELEME	1.00		INCELEME:1
+1	8	saar-protektorati	almanya-federal-cumhuriyeti-bati	German Federal Republic	1949	1956	8	ozerk-vasal	1.00	tur=himaye	ozerk-vasal:8
+1	1	almanya-muttefik-isgali	almanya-federal-cumhuriyeti-bati	German Federal Republic	1949	1949	1	isg-ortusu	1.00	tur=gecici-isgal	isg-ortusu:1
+1	8	bhopal-eyaleti-1949	hindistan-cumhuriyeti	India	1949	1956	8	ozerk-vasal	1.00	tur=eyalet	ozerk-vasal:8
+1	41	almanya-demokratik-cumhuriyeti	almanya-federal-cumhuriyeti-bati	German Federal Republic	1950	1990	41	INCELEME	1.00		INCELEME:41
+1	50	makao-portekiz	cin-halk-cumhuriyeti	China	1950	1999	50	ozerk-vasal	1.00	tur=somurge	ozerk-vasal:50
+1	50	cin-cumhuriyeti	cin-halk-cumhuriyeti	China	1950	1999	50	INCELEME	1.00		INCELEME:50
+1	44	ispanya	fas-krallik	Morocco	1956	1999	44	INCELEME	1.00		INCELEME:44
+1	4	bati-hint-federasyonu	ingiltere	Trinidad and Tobago	1958	1961	4	INCELEME	1.00		INCELEME:4
+1	1	nijerya	ingiliz-kamerun	British Cameroons	1961	1961	1	INCELEME	1.00		INCELEME:1
+1	29	guney-afrika-cumhuriyeti	guneybati-afrika-mandasi	Namibia	1961	1989	29	INCELEME	1.00		INCELEME:29
+1	5	ingiltere	yemen-arap-cumhuriyeti	Yemen (Arab Republic of Yemen)	1963	1967	5	INCELEME	1.00		INCELEME:5
+1	2	singapur	malezya	Malaysia	1964	1965	2	INCELEME	1.00		INCELEME:2
+1	22	guney-yemen	yemen-arap-cumhuriyeti	Yemen (Arab Republic of Yemen)	1968	1989	22	INCELEME	1.00		INCELEME:22
+1	11	guney-sudan-ozerk-bolge	sudan-cumhuriyeti	Sudan	1972	1982	11	ozerk-vasal	1.00	tur=ozerk-bolge	ozerk-vasal:11
+1	1	angola-gecis-hukumeti	portekiz-angola	Angola	1975	1975	1	savas-sureci	1.00	tur=gecici-hukumet	savas-sureci:1
+1	4	fas-krallik	moritanya	Mauritania	1976	1979	4	INCELEME	1.00		INCELEME:4
+1	17	transkei	guney-afrika-cumhuriyeti	South Africa	1977	1993	17	ozerk-vasal	1.00	tur=bagimli-bantustan	ozerk-vasal:17
+1	16	bophuthatswana	guney-afrika-cumhuriyeti	South Africa	1978	1993	16	ozerk-vasal	1.00	tur=bagimli-bantustan	ozerk-vasal:16
+1	14	venda-bantustan	guney-afrika-cumhuriyeti	South Africa	1980	1993	14	ozerk-vasal	1.00	tur=bagimli-bantustan	ozerk-vasal:14
+1	12	ciskei	guney-afrika-cumhuriyeti	South Africa	1982	1993	12	ozerk-vasal	1.00	tur=bagimli-bantustan	ozerk-vasal:12
+1	11	filistin-devleti	israil-devleti	Israel	1989	1999	11	INCELEME	1.00		INCELEME:11
+1	4	guney-afrika-cumhuriyeti	namibya	Namibia	1990	1993	4	INCELEME	1.00		INCELEME:4
+1	8	bosna-hersek	hirvatistan	Croatia	1992	1999	8	INCELEME	1.00		INCELEME:8
+1	2	dogu-slavonya-untaes	hirvatistan	Croatia	1996	1997	2	sinir-payi	0.67	SINIRDA<2km	sinir-payi:4; fiili-taninmamis:2
+1	2	anjuan-devleti	komorlar	Comoros	1998	1999	2	fiili-taninmamis	1.00	tur=fiili-devlet	fiili-taninmamis:2
