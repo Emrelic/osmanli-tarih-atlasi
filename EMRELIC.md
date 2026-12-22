@@ -6,8 +6,11 @@
 - Commit'siz dosyalı eski worktree'ler (çoğu 1113 dönemi) ve C:\atlas ana ağacı (2205 dosya, 5372 commit geride): dokunulmadı; değer taşıyıp taşımadığı incelenmedi.
 - Süren atlas süreci 0 · stash 1.
 ## Yapılacak
-- Genel koordinatörün görevi bekleniyor.
+- Görev soruldu: B2 c5..c18 devam mı (MACAIR 23 kararı).
+- Eski oturum [513d72]: B2 c3 + savaş pilotu; bitiş koşulu: ikisi commit+push, b2 parti dosyaları dala, "bitti" satırı.
+- Sınır denetimi 2000→1850 KASA'da (origin/sinir-denetim-1223), EMRELIC'te başlatılmadı.
+- Ana ağaç sınıflandırması (9497 girdi) + stash: origin'de olmayan içerik 0; silme yapılmadı.
 ## Emre'den beklenen
 - Bu makine için yeni bir şey yok (20.12'deki luwu/künye/worktree silme maddelerinin güncel durumu ölçülmedi).
 ## Ölçülemeyen
-- Kota (get_usage yok); oturum adı, üst oturum, Remote Control, eski oturum listesi ve arşiv (oturum araçları bu CLI oturumunda yok). [513d72] oturumunun rolü: cevap bekleniyor.
+- Kota (get_usage yok); oturum adı, üst oturum, Remote Control, eski oturum listesi ve arşiv (oturum araçları bu CLI oturumunda yok).
