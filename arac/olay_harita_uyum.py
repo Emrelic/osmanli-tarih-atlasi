@@ -152,7 +152,14 @@ def main():
 
     def sinirlar(did, gun):
         """gun ±pencere içindeki dönem sınır tarihleri (f/t), gunun en yakınından başlayarak."""
-        lo, hi = gun - datetime.timedelta(days=a.pencere), gun + datetime.timedelta(days=a.pencere)
+        try:
+            lo = gun - datetime.timedelta(days=a.pencere)
+        except OverflowError:
+            lo = datetime.date.min
+        try:
+            hi = gun + datetime.timedelta(days=a.pencere)
+        except OverflowError:
+            hi = datetime.date.max
         ks = set()
         for p in donemler.get(did, []):
             for key in ("f", "t"):
@@ -163,7 +170,7 @@ def main():
 
     def degisim(did, sinir):
         """sinir günündeki geçiş: (alan_farki, fark_geom, durum) ya da None."""
-        b0, b1 = govde(did, sinir - datetime.timedelta(days=1)), govde(did, sinir)
+        b0, b1 = govde(did, (sinir - datetime.timedelta(days=1)) if sinir > datetime.date.min else sinir), govde(did, sinir)
         if b0 is None and b1 is None:
             return None
         if b0 is None or b1 is None:

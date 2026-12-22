@@ -1,0 +1,172 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR_EK7[117]	m-008863	1387-01-01	timurlu	savas	degisim	269538	0		yok	UYUMLU	timurlu: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+OLAYLAR_EK13[16]	m-013658	1753-01-01	zend		degisim	588	0	0	ad:Manama (Bahreyn)	UYUMLU	zend: gövde değişti
+OLAYLAR_EK17[29]	m-010150	1485-01-01	timurlu		degisim	-32881	0	0	ad:Taşkent	UYUMLU	timurlu: gövde değişti
+OLAYLAR_EK17[30]	m-010408	1504-01-01	timurlu		degisim	-41952	0	28	ad:Fergana (Endican, Oş, Hokand, 	UYUMLU	timurlu: gövde değişti
+OLAYLAR_EK17[31]	m-011029	1538-10-01	sirvansah		degisim	-43076	0	0	ad:Şamahı, Bakü, Şâbüran, Kabala,	UYUMLU	sirvansah: bitti
+KRONOLOJI_SINIR_KOMSU[3]	m-017657	1921-08-23	irak-kralligi	kurulus	degisim	326318	0	0	ad:Bağdat	UYUMLU	irak-kralligi: başladı
+KRONOLOJI_SINIR_KOMSU[14]	m-014707	1813-10-24	kacar	toprak-kayip	azalis	15864	0	105	ad:Kafkasya	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_KOMSU[15]	m-015028	1828-02-22	kacar	toprak-kayip	azalis	29903	0	0	ad:Nahçıvan	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_KOMSU[19]	m-013355	1723-09-23	safevi	toprak-kayip	azalis	-11362	0	111	ad:Derbend	UYUMLU	safevi: gövde değişti
+KRONOLOJI_SINIR_KOMSU[20]	m-013433	1732-01-01	safevi	toprak-kazanc	artis	19215	7	244	ad:Reşt	UYUMLU (±7 gün)	safevi: gövde değişti
+KRONOLOJI_SINIR_KOMSU[21]	m-013458	1735-01-01	safevi	toprak-kazanc	artis	0			ad:Gence	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (safevi,rusya)
+KRONOLOJI_SINIR_KOMSU[33]	m-013719	1760-08-12	zend	toprak-kazanc	artis	2023	0	0	ad:Urmiye	UYUMLU	zend: gövde değişti
+KRONOLOJI_SINIR_KOMSU[34]	m-013746	1763-02-01	zend	toprak-kazanc	artis	104938	0	0	ad:Tebriz	UYUMLU	zend: gövde değişti
+KRONOLOJI_SINIR_KOMSU[36]	m-013965	1779-03-01	zend	olum	degisim	-51109	0	0	ad:Tebriz	UYUMLU	zend: gövde değişti
+KRONOLOJI_SINIR_KOMSU[38]	m-014119	1790-01-01	kacar	toprak-kazanc	artis	11814	0	0	ad:Tebriz	UYUMLU	kacar: başladı
+KRONOLOJI_SINIR_KOMSU[39]	m-014145	1791-01-01	kacar	toprak-kazanc	artis	39008	0	0	ad:Erdebil	UYUMLU	kacar: gövde değişti
+KRONOLOJI_SINIR_KOMSU[40]	m-014247	1795-01-01	kacar	savas	degisim	0			ad:Revan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kacar,gurcistan,revan-hanligi)
+KRONOLOJI_SINIR_KOMSU[45]	m-014300	1797-01-01	kacar	siyaset	degisim	0			ad:Nahçıvan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kacar,nahcivan-hanligi)
+KRONOLOJI_SINIR_KOMSU[46]	m-014307	1797-02-16	rusya	tahliye	azalis	0			ad:Derbend	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kacar)
+KRONOLOJI_SINIR_KOMSU[53]	m-014673	1812-08-21	kacar	isgal	degisim	0			ad:Lenkeran	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kacar,rusya,talis-hanligi)
+KRONOLOJI_SINIR_KOMSU[55]	m-014858	1820-08-31	rusya	toprak-kazanc	artis	11537	0	0	ad:Şamahı	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_KOMSU[58]	m-015011	1827-07-08	rusya	isgal	degisim	0			ad:Nahçıvan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kacar,nahcivan-hanligi)
+KRONOLOJI_SINIR_KOMSU[59]	m-015012	1827-10-01	rusya	isgal	degisim	0			ad:Tebriz	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kacar)
+KRONOLOJI_SINIR_KOMSU[60]	m-015013	1827-10-13	rusya	savas	degisim	0			ad:Revan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,revan-hanligi,kacar)
+KRONOLOJI_SINIR_KOMSU[61]	m-015026	1828-02-01	rusya	isgal	degisim	29903	21	28	ad:Erdebil	UYUMLU (±21 gün)	rusya: gövde değişti
+KRONOLOJI_SINIR_KOMSU[63]	m-013549	1740-01-01	afsar	toprak-kazanc	artis	153061	0	0	ad:Hîve	UYUMLU	afsar: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[0]	m-004165	1006-01-01	gazneli	toprak-kazanc	artis	57310	0	0	ad:Multan	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[2]	m-004259	1017-05-30	gazneli	toprak-kazanc	artis	67840	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[5]	m-004490	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	101083	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[12]	m-005061	1097-01-01	harizmsah	toprak-kazanc	artis	67195	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	harizmsah: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[18]	m-005978	1175-07-22	gurlu	toprak-kazanc	artis	0			ad:Multan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (gurlu,gazneli)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[22]	m-006485	1207-07-28	harizmsah	toprak-kazanc	artis	0			ad:Buhara	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (harizmsah,karahitay)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[25]	m-006548	1212-01-01	harizmsah	toprak-kazanc	artis	32332	0	0	ad:Semerkant	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[26]	m-006556	1213-01-01	harizmsah	toprak-kazanc	artis	49803	0	0	ad:Kirman	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[28]	m-006669	1220-02-10	mogol-imparatorlugu	toprak-kazanc	artis	81762	0	0	ad:Buhara	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[29]	m-006676	1221-01-01	mogol-imparatorlugu	toprak-kazanc	artis	452867	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[30]	m-006711	1222-02-15	kutlughanli	toprak-kazanc	artis	0			ad:Kirman	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kutlughanli,harizmsah)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[37]	m-007285	1258-02-10	ilhanli	toprak-kazanc	artis	44764	0	0	ad:Erbil	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[41]	m-007944	1306-01-01	ilhanli	toprak-kazanc	artis	30639	0	0	ad:Kirman	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[44]	m-008310	1340-06-27	muzafferi	toprak-kazanc	artis	27971	0	0	ad:Kirman	UYUMLU	muzafferi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[45]	m-008492	1353-01-01	gilan-kiya	toprak-kazanc	artis	-160804	0	0	ad:Lâhîcan	UYUMLU	ilhanli: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[46]	m-008493	1353-01-01	mazenderan-marasi	toprak-kazanc	artis	-160804	0	0	ad:Sârî	UYUMLU	ilhanli: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[47]	m-008494	1353-01-01	eretna	toprak-kazanc	artis	20621	0	0	ad:Erzurum	UYUMLU	eretna: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[0]	m-017795	1925-10-31	iran	son	degisim	1453096	0	0	ad:Tahran	UYUMLU	iran: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[26]	m-006527	1210-04-01	harizmsah	toprak-kazanc	artis	7814	0	0	ad:Sârî	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[27]	m-006844	1231-01-01	harizmsah	toprak-kayip	azalis	-160230	0	0	ad:Eski Van (Tuşpa)	UYUMLU	harizmsah: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[51]	m-004599	1056-03-21	buveyhi	toprak-kayip	azalis	-12245	0	0	ad:Şiraz	UYUMLU	buveyhi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[53]	m-004362	1029-09-13	gazneli	toprak-kazanc	artis	14693	0	0	ad:Zencan	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[54]	m-004455	1040-01-01	buyuk-selcuklu	toprak-kazanc	artis	14748	0	0	ad:Zencan	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[58]	m-006623	1217-04-10	harizmsah	toprak-kazanc	artis	15224	0	0	ad:Zencan	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[62]	m-006761	1226-01-02	harizmsah	toprak-kazanc	artis	15466	0	0	ad:Urmiye	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[67]	m-004652	1062-01-01	buveyhi	toprak-kayip	azalis	-9442	0	0	ad:Şüşter	UYUMLU	buveyhi: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[68]	m-004464	1040-09-11	buyuk-selcuklu	toprak-kazanc	artis	99549	0	0	ad:Zerenc (Sîstan)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[90]	m-007455	1267-01-01	ilhanli	toprak-kazanc	artis	6692	0	0	ad:Ahıska	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[158]	m-007316	1260-01-01	ilhanli	toprak-kazanc	artis	21842	0	67	ad:Behisni (Besni)	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[159]	m-007359	1261-01-01	kilikya-ermeni	toprak-kazanc	artis	-3293	0	87	ad:Behisni (Besni)	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[171]	m-007360	1261-01-01	ilhanli	toprak-kazanc	artis	-7130	0	0	ad:Cizre	UYUMLU	lului: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[231]	m-005932	1173-01-01	gurlu	toprak-kazanc	artis	56150	0	0	ad:Gazne	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[232]	m-006677	1221-01-01	mogol-imparatorlugu	toprak-kazanc	artis	452867	0	0	ad:Gazne	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[238]	m-004140	1001-11-27	gazneli	toprak-kazanc	artis	33968	0	0	ad:Peşâver	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[239]	m-006003	1178-01-01	gurlu	toprak-kazanc	artis	34073	0	0	ad:Peşâver	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[272]	m-006462	1206-01-01	harizmsah	toprak-kazanc	artis	5068	0	0	ad:Termez	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[273]	m-006653	1220-01-01	mogol-imparatorlugu	toprak-kazanc	artis	176853	0	0	ad:Termez	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[280]	m-006838	1230-04-01	harizmsah	toprak-kazanc	artis	3953	0	0	ad:Ahlat	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[281]	m-006845	1231-01-01	harizmsah	toprak-kayip	azalis	-160230	0	0	ad:Ahlat	UYUMLU	harizmsah: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[284]	m-007230	1256-01-01	ilhanli	toprak-kazanc	artis	369754	0	0	ad:Ahlat	UYUMLU	ilhanli: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[285]	m-008311	1340-06-27	ilhanli	toprak-kayip	azalis	-34021	0	0	ad:Ahlat	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[286]	m-009970	1472-01-01	akkoyunlu	toprak-kazanc	artis	5619	0	0	ad:Ahlat	UYUMLU	akkoyunlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[287]	m-010182	1489-01-01	akkoyunlu	toprak-kayip	azalis	-5617	0	0	ad:Ahlat	UYUMLU	akkoyunlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[288]	m-010369	1501-07-01	safevi	toprak-kazanc	artis	245709	0	0	ad:Ahlat, Alamut	UYUMLU	safevi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[290]	m-010951	1535-01-01	osmanli	toprak-kazanc	artis	-17112	0	0	ad:Ahlat	UYUMLU	safevi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[303]	m-007320	1260-01-01	ilhanli	toprak-kazanc	artis	21842	0	0	ad:Harran	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[304]	m-007361	1261-01-01	ilhanli	toprak-kayip	azalis	-3293	0	0	ad:Harran	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[308]	m-007248	1256-11-19	ilhanli	toprak-kazanc	artis	6688	0		yok	UYUMLU	ilhanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[309]	m-007574	1276-01-01	ilhanli	toprak-kayip	azalis	-6801	0		yok	UYUMLU	ilhanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[310]	m-013483	1736-03-08	safevi	toprak-kayip	azalis	-1799099	0		yok	UYUMLU	safevi: bitti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[311]	m-005672	1149-01-01	gurlu	toprak-kazanc	artis	75588	0	0	ad:Büst	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[340]	m-007411	1264-01-01	ilhanli	toprak-kazanc	artis	7825	0	0	ad:Meyyâfârikīn	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[341]	m-008495	1353-01-01	ilhanli	toprak-kayip	azalis	-160804	0	0	ad:Meyyâfârikīn	UYUMLU	ilhanli: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[342]	m-010454	1507-05-13	safevi	toprak-kazanc	artis	6551	0	0	ad:Meyyâfârikīn	UYUMLU	safevi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[343]	m-010571	1515-01-01	osmanli	toprak-kazanc	artis	-6643	0	0	ad:Meyyâfârikīn	UYUMLU	safevi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[406]	m-006679	1221-01-01	harizmsah	toprak-kazanc	artis	-35176	0		yok	UYUMLU	abbasi: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[407]	m-006725	1224-01-01	harizmsah	toprak-kayip	azalis	-35093	0		yok	UYUMLU	harizmsah: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[4]	m-000580	-0517-01-01	ahamenis	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[114]	m-010453	1507-05-01	argun	toprak-kayip	azalis	48290	0	0	ad:Eski Kandehar (Şehr-i Köhne)	UYUMLU	argun: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[124]	m-006655	1220-01-01	mogol-imparatorlugu	toprak-kazanc	artis	176853	0	0	ad:Andican	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[149]	m-004210	1013-01-01	gazneli	toprak-kazanc	artis	79840	0	0	ad:Siyâlkot	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[150]	m-006100	1185-01-01	gurlu	toprak-kazanc	artis	31986	0	0	ad:Siyâlkot	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[157]	m-006513	1210-01-01	harizmsah	toprak-kazanc	artis	79221	0	0	ad:Hokand	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[189]	m-006329	1201-01-01	gurlu	toprak-kazanc	artis	77179	0	0	ad:Merv (Mari)	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[194]	m-006131	1186-01-01	gurlu	toprak-kazanc	artis	48046	0	0	ad:Lahor	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[202]	m-001763	0557-01-01	eftalit	toprak-kayip	azalis	-124052	0	0	ad:Gazne	UYUMLU	eftalit: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[205]	m-002216	0651-01-01	sasani	toprak-kayip	azalis	-237015	0	0	ad:Belh	UYUMLU	sasani: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[221]	m-004092	0999-05-16	gazneli	toprak-kazanc	artis	234035	0	0	ad:Belh	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[222]	m-004462	1040-05-23	buyuk-selcuklu	toprak-kazanc	artis	81035	0	0	ad:Herat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[223]	m-004042	0992-08-18	samani	toprak-kazanc	artis	112674	0	0	ad:Buhara	UYUMLU	samani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[224]	m-004097	0999-10-14	karahanli	toprak-kazanc	artis	113229	0	0	ad:Semerkant	UYUMLU	karahanli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[225]	m-005763	1157-01-01	gazneli-lahor	toprak-kayip	azalis	-14408	0	53	ad:Gazne	UYUMSUZ	gazneli: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_DOGU_500_1281[226]	m-006581	1215-01-01	harizmsah	toprak-kazanc	artis	80005	0	0	ad:Bâmiyan	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[228]	m-004448	1038-05-09	buyuk-selcuklu	toprak-kazanc	artis	152768	0	0	ad:Serahs	UYUMLU	buyuk-selcuklu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[230]	m-004468	1041-01-01	gazneli	toprak-kazanc	artis	81015	0	0	ad:Herat	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[237]	m-002903	0819-06-28	samani	toprak-kazanc	artis	49954	0	0	ad:Taşkent	UYUMLU	samani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[238]	m-004018	0990-01-01	karahanli	toprak-kazanc	artis	50233	0	0	ad:Taşkent	UYUMLU	karahanli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[243]	m-002919	0821-05-06	tahiri-horasan	toprak-kazanc	artis	-377076	0	0	ad:Merv (Mari)	UYUMLU	abbasi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[244]	m-003142	0874-01-01	samani	toprak-kazanc	artis	81039	0	0	ad:Buhara	UYUMLU	samani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[245]	m-004094	0999-10-01	karahanli	toprak-kazanc	artis	45286	0	0	ad:Andican	UYUMLU	karahanli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[248]	m-002900	0819-01-01	samani	toprak-kazanc	artis	29215	0	0	ad:Andican	UYUMLU	samani: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[305]	m-003121	0870-01-01	saffari	toprak-kazanc	artis	0			ad:Belh	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (saffari,tahiri-horasan)
+KRONOLOJI_SINIR_DOGU_500_1281[306]	m-004491	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	101083	0	0	ad:Belh	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[308]	m-003140	0873-08-01	saffari	toprak-kazanc	artis	24850	0	158	ad:Merv (Mari)	UYUMLU	saffari: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[309]	m-003113	0869-01-01	saffari	toprak-kazanc	artis	-12795	0	3	ad:Kâbil	UYUMLU	hindu-sahiler: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[311]	m-003306	0900-04-19	samani	toprak-kazanc	artis	245596	0	0	ad:Merv (Mari)	UYUMLU	samani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[312]	m-003815	0963-01-12	gazneli	toprak-kazanc	artis	66624	0	0	ad:Bâmiyan	UYUMLU	gazneli: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[313]	m-005621	1145-06-24	gurlu	toprak-kazanc	artis	23447	0	0	ad:Bâmiyan	UYUMLU	gurlu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[314]	m-006698	1221-11-26	mogol-imparatorlugu	toprak-kazanc	artis	36771	0	0	ad:Bâmiyan	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[316]	m-003254	0893-03-23	samani	toprak-kazanc	artis	0			ad:Cizzah	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (samani,usrusana-afsin)
+KRONOLOJI_SINIR_DOGU_500_1281[318]	m-006537	1211-01-01	kuclug-karahitay	toprak-kazanc	artis	-180526	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	karahitay: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[319]	m-006671	1220-03-01	mogol-imparatorlugu	toprak-kazanc	artis	81762	-20	107	ad:Cizzah	UYUMLU (±20 gün)	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[320]	m-003107	0867-01-11	saffari	toprak-kazanc	artis	0			ad:Herat	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (saffari,tahiri-horasan)
+KRONOLOJI_SINIR_DOGU_500_1281[321]	m-003396	0909-09-20	samani	toprak-kazanc	artis	60236	0	0	ad:Herat	UYUMLU	samani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[322]	m-004681	1064-01-01	buyuk-selcuklu	toprak-kazanc	artis	90129	0	0	ad:Herat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[327]	m-003996	0986-05-13	gazneli	toprak-kazanc	artis	12907	0	3	ad:Kâbil	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[332]	m-006236	1193-01-07	harizmsah	toprak-kazanc	artis	76727	0	0	ad:Merv (Mari)	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[333]	m-006384	1204-01-01	harizmsah	toprak-kazanc	artis	76734	0	0	ad:Merv (Mari)	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[334]	m-006156	1187-03-13	harizmsah	toprak-kazanc	artis	34419	0	0	ad:Nîşâbur	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[335]	m-006326	1200-07-04	gurlu	toprak-kazanc	artis	34316	0	0	ad:Nîşâbur	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ANTIK3[12]	m-000718	-0311-01-01	selevkos	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[11]	m-001921	0613-01-01	sasani	isgal	degisim	15131	0	0	ad:Şam	UYUMLU	sasani: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[12]	m-002033	0628-01-01	bizans	isgal	degisim	16719	0	0	ad:Şam	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[15]	m-001926	0614-01-01	sasani	isgal	degisim	1646	0	6780	ad:Kudüs	UYUMSUZ	sasani: değişim olay yerinden 6780 km uzakta
+KRONOLOJI_SINIR_ANTIK_ROMA[16]	m-002046	0629-01-01	bizans	isgal	degisim	22886	0	9059	ad:Kudüs	UYUMSUZ	bizans: değişim olay yerinden 9059 km uzakta
+KRONOLOJI_SINIR_ANTIK_FRIG[1]	m-000554	-0545-01-01	ahamenis	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[3]	m-002153	0642-01-01	hulefa-yi-rasidin	toprak-kayip	azalis	44550	0	0	ad:Hemedan	UYUMSUZ	hulefa-yi-rasidin: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[5]	m-006244	1194-01-01	harizmsah	toprak-kazanc	artis	61816	0	0	ad:Hemedan	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[6]	m-006680	1221-01-01	mogol-imparatorlugu	toprak-kayip	azalis	452867	0	0	ad:Hemedan	UYUMSUZ	mogol-imparatorlugu: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[8]	m-001970	0619-01-01	sasani	toprak-kazanc	artis	22578	0	0	ad:İskenderiye	UYUMLU	sasani: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[9]	m-002047	0629-01-01	bizans	toprak-kayip	azalis	22886	0	0	ad:İskenderiye	UYUMSUZ	bizans: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[14]	m-003604	0935-01-01	buveyhi	toprak-kayip	azalis	69994	0	0	ad:Hemedan	UYUMLU	buveyhi: başladı
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[15]	m-004308	1023-03-26	kakuyi	toprak-kayip	azalis	0			ad:Hemedan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kakuyi,buveyhi)
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[17]	m-002114	0637-01-01	hulefa-yi-rasidin	toprak-kayip	azalis	-17136	0	0	ad:Ktesiphon	UYUMSUZ	sasani: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[18]	m-002169	0644-01-01	hulefa-yi-rasidin	toprak-kayip	azalis	156914	0	0	ad:Isfahan	UYUMSUZ	hulefa-yi-rasidin: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[19]	m-003605	0935-01-01	buveyhi	toprak-kazanc	artis	69994	0	0	ad:Isfahan	UYUMLU	buveyhi: başladı
+OLAYLAR_2S_0918[10]	m-009841	1462-01-01	akkoyunlu	toprak-kazanc	artis	7980	0	0	ad:Hasankeyf	UYUMLU	akkoyunlu: gövde değişti
+OLAYLAR_2S_0919[3]	m-008474	1351-01-01	karakoyunlu	kurulus	degisim	56001	0	0	ad:Erciş	UYUMLU	karakoyunlu: başladı
+OLAYLAR_2S_0919[14]	m-033099	1500-11-01	timurlu	fetih	degisim	19798	0	0	ad:Semerkant	UYUMLU	timurlu: gövde değişti
+OLAYLAR_2S_0919[15]	m-010362	1501-07-17	buhara	toprak-kazanc	artis	20488	0	0	ad:Semerkant	UYUMLU	buhara: gövde değişti
+OLAYLAR_2S_0919[43]	m-013634	1750-01-01	kacar-esterabad	siyaset	degisim	28049	0	0	ad:Sârî	UYUMLU	kacar-esterabad: gövde değişti
+OLAYLAR_2S_0919[45]	m-013644	1751-01-01	zend	siyaset	degisim	1146235	0	0	ad:Isfahan	UYUMLU	zend: başladı
+OLAYLAR_2S_0919[48]	m-013708	1759-02-13	zend	savas	degisim	39476	0	0	ad:Esterâbâd (Gürgân)	UYUMLU	zend: gövde değişti
+OLAYLAR_2S_0919[80]	m-008813	1383-01-01	timurlu	fetih	degisim	-33372	0	0	ad:Eski Kandehar (Şehr-i Köhne)	UYUMLU	timurlu: gövde değişti
+OLAYLAR_2S_0919[86]	m-011299	1556-01-01	safevi	fetih	degisim	48379	0	0	ad:Eski Kandehar (Şehr-i Köhne)	UYUMLU	safevi: gövde değişti
+OLAYLAR_2S0920[18]	m-010659	1517-04-15	tahiri		degisim	-6509	0	0	ad:Taiz	UYUMLU	tahiri: gövde değişti
+OLAYLAR_2S0920[28]	m-001198	0224-04-28	sasani	savas	degisim	87253	0	0	ad:Isfahan	UYUMLU	sasani: başladı
+OLAYLAR_ARKEOLOJI_ZINCIR[8]	m-000721	-0310-01-01	iskender-imparatorlugu		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ARKEOLOJI_ZINCIR[9]	m-000719	-0311-01-01	selevkos		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ARKEOLOJI_ZINCIR[11]	m-000694	-0329-01-01	iskender-imparatorlugu		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ARKEOLOJI_ZINCIR[12]	m-000691	-0330-10-22	iskender-imparatorlugu		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ORTACAG_IRAN_TURAN[2]	m-003080	0861-03-17	saffari	kurulus	degisim	83775	0	0	ad:Zerenc (Sîstan)	UYUMLU	saffari: başladı
+OLAYLAR_ORTACAG_IRAN_TURAN[7]	m-003225	0888-06-21	saffari	siyaset	degisim	0			ad:Kirman	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (saffari,abbasi)
+OLAYLAR_ORTACAG_IRAN_TURAN[12]	m-003492	0923-04-21	saffari	hukumdar	degisim	0			ad:Zerenc (Sîstan)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (saffari,samani)
+OLAYLAR_ORTACAG_IRAN_TURAN[13]	m-003589	0932-01-01	buveyhi	kurulus	degisim	0			ad:Isfahan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (buveyhi)
+OLAYLAR_ORTACAG_IRAN_TURAN[69]	m-004602	1056-03-21	buveyhi	toprak-kayip	azalis	-12245	0	0	ad:Şiraz	UYUMLU	buveyhi: gövde değişti
+OLAYLAR_ORTACAG_IRAN_TURAN[145]	m-006249	1194-01-01	harizmsah	toprak-kazanc	artis	61816	0	420	ad:Irak	UYUMSUZ	harizmsah: değişim olay yerinden 420 km uzakta
+OLAYLAR_ORTACAG_IRAN_TURAN[161]	m-006854	1231-01-01	harizmsah	son	degisim	-160230	0	147	ad:Diyarbakır	UYUMLU	harizmsah: bitti
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB[81]	m-006590	1215-01-01	harizmsah	toprak-kazanc	artis	80005	0	3	ad:Kâbil	UYUMLU	harizmsah: gövde değişti
+OLAYLAR_ANTIK_YAKIN_DOGU[19]	m-000696	-0329-01-01	iskender-imparatorlugu	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ANTIK_YAKIN_DOGU[23]	m-000692	-0330-10-22	iskender-imparatorlugu	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ANTIK_YAKIN_DOGU[24]	m-000693	-0330-12-15	iskender-imparatorlugu	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[31]	m-003259	0893-03-23	samani	toprak-kazanc	artis	0			ad:Taraz (Evliya-Ata)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (samani)
+OLAYLAR_LAB19_2S_P1[2]	m-000867	-0188-01-01	greko-baktria		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_LAB19_2S_P1[4]	m-000573	-0524-01-01	ahamenis		degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ

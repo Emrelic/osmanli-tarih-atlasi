@@ -1,0 +1,322 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR_EK16[1]	m-007960	1308-01-01	aydin	kurulus	degisim	7725	0	0	ad:Aydın, Ayasuluk (Selçuk), Tire	UYUMLU	aydin: başladı
+KRONOLOJI_SINIR_KOMSU[23]	m-007668	1282-01-01	sirbistan-nemanjic	fetih	degisim	6291	0	0	ad:Üsküp	UYUMLU	sirbistan-nemanjic: gövde değişti
+KRONOLOJI_SINIR_KOMSU[24]	m-008180	1330-01-01	sirbistan-nemanjic	fetih	degisim	6482	0	0	ad:İştip (Štip)	UYUMLU	sirbistan-nemanjic: gövde değişti
+KRONOLOJI_SINIR_KOMSU[25]	m-008222	1334-01-01	sirbistan-nemanjic	fetih	degisim	19167	0	0	ad:Ohri	UYUMLU	sirbistan-nemanjic: gövde değişti
+KRONOLOJI_SINIR_KOMSU[26]	m-008363	1345-01-01	sirbistan-nemanjic	fetih	degisim	31801	0	0	ad:Berat	UYUMLU	sirbistan-nemanjic: gövde değişti
+KRONOLOJI_SINIR_KOMSU[27]	m-007687	1283-01-01	sirbistan-nemanjic	fetih	degisim	0			ad:Debre (Dibra)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sirbistan-nemanjic,bizans)
+KRONOLOJI_SINIR_KOMSU[28]	m-008223	1334-01-01	sirbistan-nemanjic	fetih	degisim	19167	0	0	ad:Manastır	UYUMLU	sirbistan-nemanjic: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[11]	m-004749	1071-01-01	danismendli	toprak-kazanc	artis	-65530	0	48	ad:Merzifon	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[14]	m-004794	1074-01-01	buyuk-selcuklu	toprak-kazanc	artis	-13678	0	327	ad:Sivrihisar	UYUMSUZ	bizans: değişim olay yerinden 327 km uzakta
+KRONOLOJI_SINIR_ONCE1281_GERIYE[37]	m-006147	1187-01-01	bizans	toprak-kayip	azalis	-41929	0	0	ad:Sofya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[38]	m-004218	1014-01-01	bizans	toprak-kazanc	artis	14008	0	0	ad:Üsküp	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[39]	m-004857	1080-01-01	selcuklu	toprak-kazanc	artis	21063	0	0	ad:Kütahya	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[40]	m-005062	1097-01-01	bizans	toprak-kazanc	artis	10111	0	150	ad:Kütahya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[41]	m-006018	1180-01-01	selcuklu	toprak-kazanc	artis	-1640	0	281	ad:Kütahya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[43]	m-006416	1204-04-13	iznik-imparatorlugu	toprak-kazanc	artis	35156	0	0	ad:Alaşehir, Manisa	UYUMLU	iznik-imparatorlugu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[63]	m-004766	1071-08-26	bizans	toprak-kayip	azalis	-38343	0	0	ad:Osmancık	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[71]	m-004730	1068-03-13	bizans	toprak-kayip	azalis	0			ad:Divriği	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[74]	m-004911	1085-01-01	cubukogullari	toprak-kazanc	artis	20603	0	0	ad:Palu	UYUMLU	cubukogullari: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[76]	m-004665	1063-01-01	apulya-dukaligi	toprak-kazanc	artis	1656	0	0	ad:Taranto	UYUMLU	apulya-dukaligi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[113]	m-006417	1204-04-13	latin-imparatorlugu	toprak-kazanc	artis	16499	0	23	ad:İmroz, İstanköy	UYUMLU	latin-imparatorlugu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[114]	m-007371	1261-07-25	bizans	toprak-kazanc	artis	49288	0	23	ad:İmroz	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[115]	m-004962	1088-01-01	bizans	toprak-kayip	azalis	1225	0	0	ad:Sisam	UYUMLU	caka-beyligi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[117]	m-005020	1093-01-01	bizans	toprak-kazanc	artis	0			ad:Sisam	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[118]	m-006436	1205-01-01	latin-imparatorlugu	toprak-kazanc	artis	-10153	0	115	ad:Sisam	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[119]	m-006734	1225-01-01	latin-imparatorlugu	toprak-kayip	azalis	0			ad:Sisam	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (latin-imparatorlugu)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[120]	m-004771	1072-01-01	bizans	toprak-kayip	azalis	-14685	0	116	ad:Tire	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[121]	m-004750	1071-01-01	bizans	toprak-kayip	azalis	-65530	0	38	ad:Ayasuluk (Selçuk)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[122]	m-005063	1097-01-01	bizans	toprak-kazanc	artis	10111	0	94	ad:Ayasuluk (Selçuk)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[123]	m-004802	1075-01-01	buyuk-selcuklu	toprak-kazanc	artis	0			ad:Alaşehir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (buyuk-selcuklu,bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[124]	m-005084	1098-01-01	bizans	toprak-kazanc	artis	0			ad:Alaşehir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans,selcuklu)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[125]	m-007372	1261-07-25	bizans	toprak-kazanc	artis	49288	0	0	ad:Alaşehir	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[126]	m-006259	1196-01-01	selcuklu	toprak-kazanc	artis	0			ad:Bolu, Safranbolu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (selcuklu,bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[130]	m-004832	1077-01-01	buyuk-selcuklu	toprak-kazanc	artis	0			ad:Ereğli (Konya)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (buyuk-selcuklu,bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[132]	m-005965	1175-01-01	rupeniler	toprak-kazanc	artis	0			ad:Silifke	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rupeniler,bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[137]	m-005085	1098-01-01	bizans	toprak-kayip	azalis	0			ad:Rize	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[138]	m-006379	1204-01-01	trabzon-rum	toprak-kazanc	artis	20087	0	0	ad:Rize	UYUMLU	trabzon-rum: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[139]	m-006380	1204-01-01	bizans	toprak-kayip	azalis	-29945	0	119	ad:Bartın	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[151]	m-004694	1066-01-01	bizans	toprak-kayip	azalis	0			ad:Hısn-ı Mansûr (Adıyaman)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[152]	m-004900	1084-01-01	selcuklu	toprak-kazanc	artis	0			ad:Behisni (Besni)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (selcuklu,bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[160]	m-006097	1185-01-01	bulgar-carligi	toprak-kazanc	artis	37247	0	0	ad:Vidin	UYUMLU	bulgar-carligi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[166]	m-006418	1204-04-13	bizans	toprak-kayip	azalis	-56696	0	0	ad:Edirne	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[167]	m-006780	1228-01-01	iznik-imparatorlugu	toprak-kazanc	artis	10370	0	0	ad:İzmit	UYUMLU	iznik-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[168]	m-007270	1258-01-01	iznik-imparatorlugu	toprak-kazanc	artis	-345	0	0	ad:İstanköy	UYUMLU	latin-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[246]	m-004237	1016-01-01	bizans	toprak-kazanc	artis	9324	0	0	ad:Sudak (Suğdak)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[247]	m-004978	1090-01-01	kipcak	toprak-kazanc	artis	9347	0	0	ad:Sudak (Suğdak)	UYUMLU	kipcak: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[248]	m-006383	1204-01-01	trabzon-rum	toprak-kazanc	artis	20087	0	0	ad:Sudak (Suğdak)	UYUMLU	trabzon-rum: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[249]	m-006723	1224-01-01	selcuklu	toprak-kazanc	artis	9334	0	0	ad:Sudak (Suğdak)	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[253]	m-004767	1071-08-26	danismendli	toprak-kazanc	artis	16390	0	0	ad:Karahisâr-ı Şarkî (Şebinkarahi	UYUMLU	danismendli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[256]	m-004893	1082-06-01	bizans	toprak-kayip	azalis	0			ad:Tosya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[258]	m-005843	1164-01-01	bizans	toprak-kazanc	artis	1641	0	0	ad:Split (Spalato)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[259]	m-006019	1180-01-01	macaristan	toprak-kazanc	artis	1764	0	0	ad:Split (Spalato)	UYUMLU	macaristan: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[266]	m-004773	1072-01-01	saltuklu	toprak-kazanc	artis	14640	0	0	ad:Bayburt	UYUMLU	saltuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[369]	m-004858	1080-01-01	malatya-ermeni-beyligi	toprak-kazanc	artis	-25366	0		yok	UYUMLU	bizans: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[374]	m-005532	1137-01-01	bizans	toprak-kazanc	artis	4216	0		yok	UYUMLU	bizans: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[375]	m-005700	1151-01-01	rupeniler	toprak-kazanc	artis	4209	0		yok	UYUMLU	rupeniler: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[376]	m-005789	1159-01-01	bizans	toprak-kazanc	artis	4220	0		yok	UYUMLU	bizans: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[377]	m-005930	1172-08-23	rupeniler	toprak-kazanc	artis	4209	0		yok	UYUMLU	rupeniler: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[382]	m-004885	1081-12-01	bizans	toprak-kayip	azalis	-3044	0	0	ad:Şeyzer	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[408]	m-006099	1185-01-01	bulgar-carligi	toprak-kazanc	artis	37247	0	0	ad:Preslav	UYUMLU	bulgar-carligi: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[414]	m-009099	1402-07-28	bizans	toprak-kayip	azalis	3334	0	3	ad:Kadıköy	UYUMSUZ	bizans: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ONCE1281_GERIYE[415]	m-008482	1352-01-01	osmanli	toprak-kazanc	artis	0			ad:Kadıköy	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[416]	m-009100	1402-07-28	osmanli	toprak-kayip	azalis	3334	0	3	ad:Kadıköy	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[417]	m-009728	1453-05-29	osmanli	toprak-kazanc	artis	-1158	0	262	ad:Kadıköy	UYUMLU	bizans: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[441]	m-004714	1068-01-01	apulya-dukaligi	toprak-kazanc	artis	-1283	0	0	ad:Otranto	UYUMLU	bizans-katepanlik-italya: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[450]	m-039467	1071-08-26	mengucuklu	toprak-kazanc	artis	-38343	0	42	ad:Erzincan	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[0]	m-001534	0476-09-04	odoakar	fetih	degisim	192437	0	0	ad:Ravenna	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[2]	m-001712	0540-05-01	bizans	fetih	degisim	4699	0	0	ad:Ravenna	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[3]	m-001813	0571-01-01	spoleto-dukaligi	kurulus	degisim	6139	0	0	ad:Spoleto	UYUMLU	spoleto-dukaligi: başladı
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[4]	m-001816	0572-01-01	langobard	fetih	degisim	3099	0	0	ad:Pavia	UYUMLU	langobard: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[250]	m-001677	0534-01-01	bizans	toprak-kazanc	artis	191661	0	0	ad:Kafsa	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[252]	m-002163	0643-01-01	hulefa-yi-rasidin	toprak-kazanc	artis	42162	0	0	ad:Trablus	UYUMLU	hulefa-yi-rasidin: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[255]	m-002389	0698-01-01	emevi	toprak-kazanc	artis	47547	0	0	ad:Kartaca (Carthage)	UYUMLU	emevi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[256]	m-002392	0698-03-20	emevi	toprak-kazanc	artis	49119	0	0	ad:Kafsa	UYUMLU	emevi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[0]	m-001046	-0015-01-01	roma-imp	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_BENELUX[1]	m-001044	-0019-01-01	roma-imp	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_BENELUX[2]	m-001052	0001-01-01	roma-imp	kurulus	degisim	0			ad:Tournai	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (roma-imp)
+KRONOLOJI_SINIR_BENELUX[3]	m-001096	0047-01-01	roma-imp	kurulus	degisim	6249	0	0	ad:Utrecht	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_BENELUX[4]	m-001101	0050-01-01	roma-imp	kurulus	degisim	43	0	421	ad:Maastricht	UYUMSUZ	roma-imp: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[5]	m-001354	0395-01-17	bati-roma	toprak-degisimi	degisim	1990189	0	0	ad:Maastricht, Nijmegen, Utrecht,	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_BENELUX[6]	m-001535	0476-09-04	__BOSLUK__	toprak-kayip	azalis	-1272301	0	0	ad:Maastricht, Nijmegen, Utrecht,	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[0]	m-000937	-0085-03-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[1]	m-001355	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:İzmit	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[2]	m-001356	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Bergama	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[3]	m-001357	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Sinop	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[4]	m-001358	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Atina	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[5]	m-001359	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Şam	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[6]	m-001360	0395-01-17	bizans	bolunme	degisim	1083608	0	9004	ad:Kudüs	UYUMSUZ	bizans: değişim olay yerinden 9004 km uzakta
+KRONOLOJI_SINIR_ANTIK_ROMA[7]	m-001361	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Marsilya	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[8]	m-001362	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Sirakuza	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[9]	m-001363	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Messina	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[10]	m-000951	-0063-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[11]	m-001921	0613-01-01	sasani	isgal	degisim	15131	0	0	ad:Şam	UYUMLU	sasani: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[12]	m-002033	0628-01-01	bizans	isgal	degisim	16719	0	0	ad:Şam	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[13]	m-002106	0635-09-01	__BOSLUK__	isgal	degisim	-15227	0	0	ad:Şam	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[14]	m-000958	-0062-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[15]	m-001926	0614-01-01	sasani	isgal	degisim	1646	0	6780	ad:Kudüs	UYUMSUZ	sasani: değişim olay yerinden 6780 km uzakta
+KRONOLOJI_SINIR_ANTIK_ROMA[16]	m-002046	0629-01-01	bizans	isgal	degisim	22886	0	9059	ad:Kudüs	UYUMSUZ	bizans: değişim olay yerinden 9059 km uzakta
+KRONOLOJI_SINIR_ANTIK_ROMA[17]	m-002128	0638-01-23	__BOSLUK__	isgal	degisim	-1118	-22	9217	ad:Kudüs	UYUMSUZ	bizans: değişim olay yerinden 9217 km uzakta
+KRONOLOJI_SINIR_ANTIK_ROMA[18]	m-001536	0476-09-04	__BOSLUK__	toprak-kayip	azalis	-1272301	0	0	ad:Marsilya	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[23]	m-000781	-0261-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[24]	m-001475	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Sirakuza	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[25]	m-001476	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Messina	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[26]	m-000952	-0063-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[27]	m-000953	-0063-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[28]	m-000954	-0063-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[29]	m-000955	-0063-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[30]	m-000956	-0063-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[31]	m-000881	-0167-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[32]	m-000947	-0065-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[33]	m-001005	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[34]	m-001364	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Antakya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[35]	m-001365	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Halep	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[36]	m-001366	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Hama	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[37]	m-001367	0395-01-17	bizans	bolunme	degisim	1083608	0	16	ad:Humus	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[38]	m-001368	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Beyrut	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[39]	m-001369	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Sayda	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[40]	m-001370	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Selanik	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[41]	m-001371	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Hanya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[42]	m-002124	0638-01-01	__BOSLUK__	isgal	degisim	-1118	0	0	ad:Antakya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[43]	m-002117	0637-02-02	__BOSLUK__	isgal	degisim	-29498	0	0	ad:Halep	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[44]	m-002111	0636-02-14	__BOSLUK__	isgal	degisim	-3743	0	0	ad:Hama	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[45]	m-002118	0637-02-02	__BOSLUK__	isgal	degisim	-29498	0	128	ad:Humus	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[46]	m-002098	0635-01-01	__BOSLUK__	isgal	degisim	-550	0	0	ad:Beyrut	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[47]	m-002119	0637-02-02	__BOSLUK__	isgal	degisim	-29498	0	0	ad:Sayda	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[48]	m-000963	-0057-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[49]	m-001006	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[50]	m-001372	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Lefkoşa, Girne (Kyrenia), Tuzl	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[51]	m-002203	0649-01-01	__BOSLUK__	isgal	degisim	-9540	0	0	ad:Lefkoşa, Girne (Kyrenia), Tuzl	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[52]	m-000999	-0029-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[53]	m-001007	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[54]	m-001373	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Asyut, Asvan, Süveyş, Reşîd (R	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[55]	m-002161	0642-09-22	hulefa-yi-rasidin	isgal	degisim	180983	0	0	ad:Asyut, Asvan, Süveyş, Reşîd (R	UYUMLU	hulefa-yi-rasidin: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[56]	m-000948	-0065-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[57]	m-001008	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[58]	m-001374	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Kandiye (Girit), Girit (Resmo)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[59]	m-002946	0827-04-02	girit-emirligi	isgal	degisim	2961	0	0	ad:Girit (Resmo)	UYUMLU	girit-emirligi: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[60]	m-003791	0961-03-06	bizans	isgal	degisim	2963	0	0	ad:Girit (Resmo)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[61]	m-000894	-0147-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[62]	m-001009	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[63]	m-001375	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Serez, Kavala, Manastır, Ohri,	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[70]	m-000911	-0128-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[71]	m-001376	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Manisa, İzmir, Aydın, Alaşehir	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[72]	m-000942	-0073-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[73]	m-000959	-0062-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[74]	m-001377	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Bursa, İznik, Mudanya, Gemlik 	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[75]	m-001038	-0024-01-01	roma-imp	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[76]	m-001378	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Konya, Yalvaç, Uluborlu, Eğird	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[77]	m-004754	1071-01-01	__BOSLUK__	isgal	degisim	-65530	0	0	ad:Konya, Yalvaç, Uluborlu, Eğird	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[78]	m-001065	0017-01-01	roma-imp	isgal	degisim	23384	0	1	ad:Aksaray	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[79]	m-001379	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Aksaray	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[80]	m-001088	0043-01-01	roma-imp	isgal	degisim	115528	0	62	ad:Antalya, Kaş (Antiphellos), Fe	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[81]	m-001380	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Antalya, Kaş (Antiphellos), Fe	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[82]	m-001107	0063-01-01	roma-imp	isgal	degisim	8110	0	0	ad:Trabzon, Giresun, Rize	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[83]	m-001381	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Trabzon, Giresun, Rize	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[84]	m-000960	-0062-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[85]	m-001382	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Tarsus, Adana, Misis (Yakapına	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[86]	m-002120	0637-02-02	__BOSLUK__	isgal	degisim	-29498	0	0	ad:Tarsus, Adana, Misis (Yakapına	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[87]	m-003829	0965-01-01	bizans	isgal	degisim	15579	0	26	ad:Tarsus, Adana, Misis (Yakapına	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[88]	m-004886	1082-01-01	__BOSLUK__	isgal	degisim	-4751	0	0	ad:Tarsus	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[89]	m-004896	1083-01-01	__BOSLUK__	isgal	degisim	-2700	0	0	ad:Adana	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[90]	m-000927	-0099-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[91]	m-001383	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Kütahya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[92]	m-001039	-0024-01-01	roma-imp	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[93]	m-001384	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Çankırı	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[94]	m-004755	1071-01-01	__BOSLUK__	isgal	degisim	-65530	0	64	ad:Çankırı	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[95]	m-001093	0046-01-01	roma-imp	isgal	degisim	54734	0	0	ad:Edirne, Filibe, Eski Zağra (St	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[96]	m-001385	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Edirne, Filibe, Eski Zağra (St	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[97]	m-001002	-0028-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[98]	m-001010	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[99]	m-001386	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Niş, Vidin, Silistre, Varna, K	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[100]	m-001011	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[101]	m-001387	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:Balyabadra (Patras)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[102]	m-001012	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[103]	m-001388	0395-01-17	bati-roma	bolunme	degisim	-3328955	0	0	ad:Zadar (Zara)	UYUMLU	roma-imp: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[104]	m-001013	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[105]	m-001389	0395-01-17	bizans	bolunme	degisim	1083608	0	0	ad:İşkodra, Leş (Alessio), Doclea	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[106]	m-001057	0009-01-01	roma-imp	isgal	degisim	49464	0	96	ad:Peçuy, Estergon, Aquincum-Óbud	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[107]	m-001390	0395-01-17	__BOSLUK__	bolunme	degisim	-3328955	0	0	ad:Peçuy, Estergon, Aquincum-Óbud	UYUMLU	roma-imp: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[108]	m-001537	0476-09-04	__BOSLUK__	bolunme	degisim	-1272301	0	1	ad:Zadar (Zara)	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[109]	m-001726	0547-01-01	__BOSLUK__	isgal	degisim	-112597	0	0	ad:Niş, Vidin, Belgrad, Semendire	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[110]	m-002321	0681-01-01	__BOSLUK__	isgal	degisim	-88013	0	0	ad:Silistre, Tutrakan, Hırsova (H	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[111]	m-002959	0831-01-01	__BOSLUK__	isgal	degisim	-11447	0	0	ad:Filibe, Eski Zağra (Stara Zago	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[112]	m-002877	0813-01-01	__BOSLUK__	isgal	degisim	-6956	0	0	ad:Edirne, Dimetoka	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[113]	m-001014	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[114]	m-000979	-0045-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[115]	m-000897	-0145-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[116]	m-001391	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Benzert (Bizerte)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[117]	m-001477	0440-01-01	vandal	isgal	degisim	101338	0	0	ad:Benzert (Bizerte)	UYUMLU	vandal: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[118]	m-001678	0534-01-01	bizans	isgal	degisim	191661	0	0	ad:Benzert (Bizerte)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[119]	m-001875	0591-01-01	bizans-afrika-eksarhligi	siyaset	degisim	133966	0	0	ad:Benzert (Bizerte)	UYUMLU	bizans-afrika-eksarhligi: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[120]	m-002390	0698-01-01	__BOSLUK__	isgal	degisim	-84860	0	0	ad:Benzert (Bizerte)	UYUMLU	bizans-afrika-eksarhligi: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[121]	m-001015	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[122]	m-000980	-0045-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[123]	m-001392	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Annaba, Hanşele (Khenchela), K	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[124]	m-001456	0429-05-01	__BOSLUK__	isgal	degisim	-262785	0	1	ad:Annaba, Hanşele (Khenchela), K	UYUMLU	bati-roma: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[125]	m-001016	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[126]	m-000981	-0045-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[127]	m-001393	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Hums (Lebde)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[128]	m-001457	0429-05-01	__BOSLUK__	isgal	degisim	-262785	0	0	ad:Hums (Lebde)	UYUMLU	bati-roma: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[129]	m-001085	0040-01-01	roma-imp	siyaset	degisim	163813	0	0	ad:Altava (Ouled Mimoun)	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[130]	m-001394	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Altava (Ouled Mimoun)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[131]	m-001458	0429-05-01	__BOSLUK__	isgal	degisim	-262785	0	0	ad:Altava (Ouled Mimoun)	UYUMLU	bati-roma: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[132]	m-000916	-0121-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[133]	m-001017	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[134]	m-001395	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Narbonne, Nîmes, Arles, Avigno	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[135]	m-001538	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	49	ad:Narbonne, Nîmes, Arles, Avigno	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[136]	m-000971	-0049-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[137]	m-001018	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[138]	m-001396	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Bordo, Poitiers, Périgueux, Li	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[139]	m-001444	0418-01-01	vizigot	isgal	degisim	61707	0	0	ad:Bordo, Poitiers, Périgueux	UYUMLU	vizigot: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[140]	m-001539	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Limoges, Cahors, Clermont-Ferr	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[143]	m-000972	-0049-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[144]	m-001019	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[145]	m-001397	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Lyon, Paris, Melun, Orléans, T	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[146]	m-001540	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Paris, Melun, Orléans, Tours, 	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[149]	m-000973	-0049-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[150]	m-001020	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[151]	m-001398	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Noyon, Amiens, Arras, Boulogne	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[152]	m-001541	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Noyon, Amiens, Arras, Boulogne	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[155]	m-000974	-0049-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[156]	m-001021	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[157]	m-001399	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Mainz, Koblenz, Aachen, Tolbia	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[158]	m-001542	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Mainz, Koblenz, Aachen, Tolbia	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[159]	m-001047	-0014-01-01	roma-imp	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[160]	m-001400	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Augsburg, Chur (Coira), Bregen	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[161]	m-001543	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Augsburg, Chur (Coira), Bregen	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[162]	m-001048	-0014-01-01	roma-imp	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[163]	m-001401	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Salzburg, Villach, Klagenfurt,	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[164]	m-001544	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Salzburg, Villach, Klagenfurt,	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[165]	m-001022	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[166]	m-001402	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Écija (İsticce)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[167]	m-001545	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Écija (İsticce)	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[173]	m-001023	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[174]	m-001403	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Lagos (Algarve)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[175]	m-001546	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Lagos (Algarve)	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[181]	m-001024	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[182]	m-001404	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Vigo, Porto, León, Santander, 	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[183]	m-001547	0476-09-04	__BOSLUK__	siyaset	degisim	-1272301	0	0	ad:Vigo, Porto, León, Santander, 	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[191]	m-001089	0043-01-01	roma-imp	isgal	degisim	115528	0	0	ad:Londra, York, Lincoln, Exeter,	UYUMLU	roma-imp: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[192]	m-001405	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Londra, York, Lincoln, Exeter,	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[193]	m-001435	0410-01-01	__BOSLUK__	siyaset	degisim	-101481	0	0	ad:Londra, York, Lincoln, Exeter,	UYUMLU	bati-roma: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[194]	m-000673	-0337-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[195]	m-001025	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[196]	m-001406	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Ostia, Lavinium (Pratica di Ma	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[197]	m-001548	0476-09-04	__BOSLUK__	toprak-kayip	azalis	-1272301	0	0	ad:Ostia, Lavinium (Pratica di Ma	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[198]	m-000773	-0267-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[199]	m-000774	-0266-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[200]	m-001026	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[201]	m-001027	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[202]	m-001407	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Ancona, Sena Gallica (Senigall	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[203]	m-001408	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Sentinum (Sassoferrato)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[204]	m-001549	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Ancona, Sena Gallica (Senigall	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[205]	m-001550	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Sentinum (Sassoferrato)	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[212]	m-000753	-0280-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[213]	m-001028	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[214]	m-001029	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[215]	m-001409	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Tarquinia	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[216]	m-001410	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Veii, Capua	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[217]	m-001551	0476-09-04	__BOSLUK__	toprak-kayip	azalis	-1272301	0	0	ad:Veii	UYUMLU	bati-roma: bitti
+KRONOLOJI_SINIR_ANTIK_ROMA[218]	m-001552	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Tarquinia	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[219]	m-001553	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Capua	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[224]	m-000745	-0289-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[225]	m-000775	-0266-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[226]	m-001030	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[227]	m-001031	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[228]	m-001411	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Bovianum	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[229]	m-001412	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Otranto	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[230]	m-001554	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Bovianum	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[231]	m-001555	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Otranto	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[236]	m-004104	1000-01-01	bizans-katepanlik-italya	siyaset	degisim	1283	0	0	ad:Otranto	UYUMLU	bizans-katepanlik-italya: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[237]	m-000815	-0217-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[238]	m-000863	-0188-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[239]	m-000876	-0180-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[240]	m-000928	-0099-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[241]	m-000987	-0041-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[242]	m-001032	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[243]	m-001413	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Pavia, Mantova, Cremona, Como,	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[244]	m-001556	0476-09-04	odoakar	siyaset	degisim	192437	0	0	ad:Pavia, Mantova, Cremona, Como,	UYUMLU	odoakar: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[255]	m-000801	-0226-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[256]	m-000820	-0211-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[257]	m-000824	-0209-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[258]	m-001033	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[259]	m-001034	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[260]	m-001035	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[261]	m-001414	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Palermo, Trapani, Mazara del V	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[262]	m-001415	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Taormina, Katanya (Catania)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[263]	m-001416	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Akragas (Agrigento)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[264]	m-001478	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Palermo, Trapani	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[265]	m-001479	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Mazara del Vallo	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[266]	m-001480	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Taormina	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[267]	m-001481	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Katanya (Catania)	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[268]	m-001482	0440-01-01	__BOSLUK__	toprak-kayip	azalis	-120518	0	0	ad:Akragas (Agrigento)	UYUMSUZ	bati-roma: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_ROMA[271]	m-003328	0902-08-01	aglebi	isgal	degisim	1708	0	0	ad:Taormina	UYUMLU	aglebi: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[275]	m-000793	-0237-01-01	roma-cumhuriyeti	isgal	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[276]	m-001036	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ANTIK_ROMA[277]	m-001417	0395-01-17	bati-roma	bolunme	degisim	1990189	0	0	ad:Kalyari (Cagliari)	UYUMLU	bati-roma: başladı
+KRONOLOJI_SINIR_ANTIK_ROMA[278]	m-001509	0455-01-01	vandal	isgal	degisim	16011	0	0	ad:Kalyari (Cagliari)	UYUMLU	vandal: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[279]	m-001679	0534-01-01	bizans	isgal	degisim	191661	0	0	ad:Kalyari (Cagliari)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[1]	m-005005	1091-04-29	kipcak	toprak-kazanc	artis	238285	0	0	ad:Yedisan bozkırı	UYUMLU	kipcak: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[8]	m-001970	0619-01-01	sasani	toprak-kazanc	artis	22578	0	0	ad:İskenderiye	UYUMLU	sasani: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[9]	m-002047	0629-01-01	bizans	toprak-kayip	azalis	22886	0	0	ad:İskenderiye	UYUMSUZ	bizans: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[11]	m-002322	0681-01-01	birinci-bulgar	kurulus	degisim	11403	0	0	ad:Pliska	UYUMLU	birinci-bulgar: başladı
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[12]	m-004506	1045-01-01	bizans	toprak-kayip	azalis	-1749	0	0	ad:Ani	UYUMLU	ani-bagratli-kralligi: bitti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[0]	m-001517	0462-01-01	vizigot	isgal	degisim	3621	0	0	ad:Narbonne	UYUMLU	vizigot: gövde değişti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[5]	m-001751	0554-01-01	bizans	toprak-kazanc	artis	21011	0	0	ad:Cartagena	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_BURGUND_SEPTIMANIA[6]	m-002003	0624-01-01	vizigot	toprak-kazanc	artis	22269	0	0	ad:Cartagena	UYUMLU	vizigot: gövde değişti
+OLAYLAR_2S_0919[87]	m-008347	1343-01-01	sirbistan-nemanjic	fetih	degisim	0			ad:Berat, Arnavutluk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sirbistan-nemanjic,bizans)
+OLAYLAR_SESSIZBORC0919[1]	m-009468	1430-01-01	mora-despotlugu		degisim	2579	0	0	ad:Balyabadra (Patras)	UYUMLU	mora-despotlugu: gövde değişti
+OLAYLAR_T5_1000A[9]	m-004800	1074-01-01	bizans	toprak-kazanc	artis	-13678	0	67	ad:Eski Malatya (Battalgazi)	UYUMSUZ	bizans: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_T5_1000B[39]	m-008066	1318-01-01	bizans	toprak-kazanc	artis	4247	0	0	ad:Yanya	UYUMLU	bizans: gövde değişti
+OLAYLAR_BK_ZINCIR_1024[0]	m-008519	1355-01-01	gattilusio	toprak-kazanc	artis	2002	0	0	ad:Midilli, Enez	UYUMLU	gattilusio: başladı
+OLAYLAR_BK_ZINCIR_1024[5]	m-004483	1042-01-01	duklja	toprak-kazanc	artis	760	0	0	ad:Bar (Antivari)	UYUMLU	duklja: başladı
+OLAYLAR_BK_ZINCIR_1024[10]	m-008383	1346-06-15	sakiz-maona	toprak-kazanc	artis	1360	0	0	ad:Sakız	UYUMLU	sakiz-maona: başladı
+OLAYLAR_ORTACAG_ORTADOGU[30]	m-003128	0870-08-29	aglebi	fetih	degisim	263	0	0	ad:Malta	UYUMLU	aglebi: gövde değişti
+OLAYLAR_ORTACAG_IRAN_TURAN[172]	m-007437	1266-01-01	selcuklu	toprak-kazanc	artis	5950	0	0	ad:Sinop	UYUMLU	selcuklu: gövde değişti
+OLAYLAR_ORTACAG_BIZANS_BALKAN[81]	m-006743	1224-01-01	selanik-imparatorlugu	toprak-kayip	azalis	2308	0	0	ad:Selanik	UYUMLU	selanik-imparatorlugu: başladı
+OLAYLAR_ANTIK_AKDENIZ[2]	m-001037	-0026-01-16	roma-imp	siyaset	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ANTIK_AKDENIZ[43]	m-000886	-0166-01-01	likya-birligi	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[43]	m-003801	0962-01-01	sicilya-emirligi	toprak-kazanc	artis	-1675	0	2344	ad:Taormina	UYUMSUZ	bizans: değişim olay yerinden 2344 km uzakta
+OLAYLAR_DIN_ISA_1120[3]	m-001118	0070-08-01	roma-imp	din	degisim	0			ad:Kudüs	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (roma-imp)
+OLAYLAR_AVMAC_A_1029[1]	m-001464	0433-01-01	bati-roma	toprak-kayip	azalis	-8262	0	0	ad:Pannonia, Macaristan	UYUMLU	bati-roma: gövde değişti
