@@ -201,8 +201,8 @@
     },
     {
      "yol": "data/kronoloji_iran.js",
-     "sha": "a426c497cc90cfff",
-     "bayt": 87265
+     "sha": "3791e695ce5b2980",
+     "bayt": 87912
     },
     {
      "yol": "data/kronoloji_bizans.js",
@@ -394,8 +394,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_dogu_500_1281.js",
-     "sha": "c3a50367b3f66b25",
-     "bayt": 869301
+     "sha": "e674bcc699b68792",
+     "bayt": 869754
     },
     {
      "yol": "data/kronoloji_sinir_cin_sanguo.js",
@@ -546,8 +546,8 @@
     },
     {
      "yol": "data/kronoloji_ozbek.js",
-     "sha": "e0e767b5fe24f1fb",
-     "bayt": 68487
+     "sha": "1bd7412d39c4b5e4",
+     "bayt": 73435
     },
     {
      "yol": "data/kronoloji_timurlu.js",
@@ -672,8 +672,8 @@
     },
     {
      "yol": "data/kronoloji_orta_asya.js",
-     "sha": "3725e2b939da9c42",
-     "bayt": 201185
+     "sha": "467cfd6ba8618c72",
+     "bayt": 205270
     },
     {
      "yol": "data/kronoloji_rodos_sovalyeleri.js",
@@ -708,13 +708,13 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "63eff5e1c26e3681",
-     "bayt": 3434828
+     "sha": "366f970a0195faf0",
+     "bayt": 3436087
     },
     {
      "yol": "data/yerlesimler_afrika.js",
-     "sha": "e3113af0f2ab2d2f",
-     "bayt": 694319
+     "sha": "4fff29918bcf64ff",
+     "bayt": 695893
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1536426
+   "bayt": 1536768
   },
   {
    "paket": "data/paket_14.js",
@@ -1850,8 +1850,8 @@
     },
     {
      "yol": "data/kronoloji_cok_orta_asya2.js",
-     "sha": "95310e91d70c37d8",
-     "bayt": 27090
+     "sha": "e37f963a8b33081c",
+     "bayt": 29506
     },
     {
      "yol": "data/kronoloji_cok_portekiz.js",
@@ -2517,8 +2517,8 @@
     },
     {
      "yol": "data/kronoloji_cok_dogu_500_1281.js",
-     "sha": "6f102028542c1af8",
-     "bayt": 1159103
+     "sha": "a53224ea99ae729f",
+     "bayt": 1160646
     },
     {
      "yol": "data/kronoloji_cok_1923_1945.js",
