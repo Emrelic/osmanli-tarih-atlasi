@@ -227,6 +227,60 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1B_1223 = [
   kesinlik:"tartismali",
   yayin_adayi:true,
   kaynak:"Turan, Belleten (belleten.gov.tr/tam-metin-pdf/337/tur), PDF s. 2-5 — açıldı ve okundu",
-  ic_not:"SAVAŞ ANLATISI 23.12. 3 milyon duka rakamı makaledeki aktarımdır; ikinci kaynak aranmadı." }
+  ic_not:"SAVAŞ ANLATISI 23.12. 3 milyon duka rakamı makaledeki aktarımdır; ikinci kaynak aranmadı." },
+
+// ---- Safra (1812) — seyir kartı zaten var: savas-hicaz-vehhabi-1811-1815 ----
+{ id:"sa-safra-cedide-rakam", tur:"savas-hikayesi",
+  baslik:"Safra'da sayılar: 3.500 mü, 8.000 mi?",
+  olay:["1812-01-01|Safra-Cedîde boğazında ilk bozgun"],
+  kisa:"Sefer kuvveti için iki kaynak ayrışır; Lutsky'ye göre boğazdan yalnız 3 bin kişi döndü.",
+  metin:"Değirmenci'ye göre Tosun Paşa komutasında, çoğu Arnavut ve Türk, bir kısmı düzenli piyade olan 3.500 kişilik kuvvet Eylül 1811'de Hicaz'a hareket etti; 1812 başında Vehhâbîlerin ani ve yoğun saldırısıyla yenildi. Lutsky ise Mısır ordusunun yaklaşık 8 bin kişi olduğunu, Ocak 1812'de Yenbu'dan Medine'ye yürürken Safra yakınındaki dar boğazda baskına uğradığını, 5 binin öldüğünü ve yalnız 3 binin Yenbu'ya döndüğünü yazar. İki rakam arasındaki fark giderilememiştir. Vehhâbî kuvvetinin sayısı bu iki metinde verilmez (kaynakta yok).",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Kevser Değirmenci, «Vehhâbî İsyanının Bastırılmasında ve Sonrasında Mekke Muhafızı Hasan Paşa'nın Faaliyetleri», Sosyal Bilimler Dergisi 49 (2016), PDF s. 4 (dergipark.org.tr/en/download/article-file/264311) · Vladimir B. Lutsky, Modern History of the Arab Countries (1969), Bölüm VI (marxists.org/subject/arab-world/lutsky/ch06.htm) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Lutsky metni web aktarımından, sayfa numarası yok. Anlatı: savas-hicaz-vehhabi-1811-1815." },
+
+// ---- Mesolongi (1826) — seyir kartı zaten var: yun14-mesolongi-cikis-1826 ----
+{ id:"sa-mesolongi-rakam", tur:"savas-hikayesi",
+  baslik:"Mesolongi kuşatması sayılarla",
+  olay:["1826-04-22|Missolonghi'nin düşüşü"],
+  kisa:"Yaklaşık bir yıllık kuşatma; çıkışa katılan 7 bin kişiden 1-2 bini kurtuldu.",
+  metin:"İkinci kuşatma 15 Nisan 1825'te başladı, eski takvimle 10 Nisan 1826'ya kadar sürdü. İlk Osmanlı kuvveti 20 bindi: 8 bini profesyonel asker, geri kalanı düzensiz Arnavutlar ve siper işinde çalıştırılan yaklaşık 4 bin Rum. İbrahim Paşa 10 bin yeni Mısır askeriyle takviye edildi. Sonunda şehirde 9 bin kişi vardı (3.500 erkek, 1.000 işçi, 4.500 kadın ve çocuk); 7 bini çıkışa katılacak güçteydi. Kaçmaya çalışan bu 7 binden yalnız 1.000-2.000'i sağ kurtuldu. Kuşatanların kayıp toplamı okunan bölümde yoktur.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Bülent Akyay, «Yunan Şair Georgios Zalokostas ve 1826 Mesolongi Kuşatması Hakkındaki Şiiri», Balkan Araştırma Enstitüsü Dergisi 11/2 (2022), s. 311-380, özellikle s. 323-334 (dergipark.org.tr/en/download/article-file/2861475) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 10/22 Nisan 1826: Jülyen 10, Gregoryen 22; kronoloji 22 Nisan." },
+
+// ---- Nizip (1839) — seyir kartı zaten var: savas-p75b-nizip-1839 ----
+{ id:"sa-nizip-1839-rakam", tur:"savas-hikayesi",
+  baslik:"Nizip'in bilançosu meydanla bitmedi",
+  olay:["1839-06-24|Nizip Muharebesi — Osmanlı ordusu dağıldı"],
+  kisa:"Meydandaki kuvvet ve kayıp rakamları bu turda açılan kaynaklarda yok; ardından gelen kayıplar belli.",
+  metin:"Bu kartta açılıp okunan çalışmalarda Nizip'te savaşan orduların mevcudu ve kayıpları verilmez (kaynakta yok). Tarih 24 Haziran 1839'dur; Fırat'ı geçen Hâfız Mehmed Paşa ordusu İbrahim Paşa karşısında ağır yenilgi aldı. Bir hafta sonra II. Mahmud öldü. Ardından Kaptan-ı Derya Ahmed Fevzi Paşa donanmayı savaşmadan Mısır valisine teslim etti; aynı çalışmanın aktardığına göre donanma 25 gemi ve yaklaşık 25 bin denizciden oluşuyordu. Kuvvet tahminleri için seyir kartındaki rakamlar tek aktarıma dayanır.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Ahmet Dönmez, «Babıâli'de Hizip Çatışmaları: Ahmed Fevzi Paşa'nın Osmanlı Donanmasını Mısır Valisine Teslimi Olayı», SUTAD 40 (Güz 2016), s. 43-57 (dergipark.org.tr/tr/download/article-file/235587) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Mevcut kart (savas-p75b-nizip-1839) Karal→Kocaoğlu rakamlarını veriyor; Kocaoğlu makalesi bu turda okunmadı, rakamlar tekrarlanmadı. 25 bin denizci Koçu'ya dayanan dipnot aktarımı." },
+
+// ---- Oltenitsa (1853) ----
+{ id:"sa-oltenitsa-1853-seyir", tur:"savas-hikayesi",
+  baslik:"Olteniçe: karantina binasında dört saat",
+  olay:["1853-11-11|Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı"],
+  kisa:"Osmanlılar Tuna'yı geçip taş karantina binasını aldı; üç Rus hücumu püskürtüldü.",
+  metin:"Kalafat'ın saldırıya uğrayacağını öğrenen Ömer Lütfi Paşa, Rus karargâhını yanıltmak için Olteniçe'ye yöneldi. 2 Kasım'da topçu desteğiyle Kütahyalı Hüseyin Bey iki piyade taburu, üç top ve 100 atlı zaptiyeyle taş karantina binasını aldı; bina güçlendirilip yaklaşık 8.000 asker yerleştirildi. 4 Kasım sabahı General Pavlov komutasındaki Ruslar saldırdı. Muharebe dört saat sürdü; nehrin öte yakasından ve adadan gelen topçu ateşi altında Ruslar üç kez hücum edip çekildi. Ömer Lütfi Paşa hedefe ulaşıldığını düşünüp 12 Kasım'da birlikleri geri aldı. Rus komutan Gorçakov ise bunun bir aldatma hamlesi olduğuna inanmıyordu.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"İbrahim Köremezli, «Kırım Savaşı'nda Osmanlı Stratejisi: Rus Ordusuna Karşı Tuna'yı Savunmak», Vakanüvis 6/2 (2021), s. 758-785, muharebe s. 767-769 (dergipark.org.tr/en/download/article-file/1733343) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Gün çelişkisi: muharebe 4 Kasım 1853 (Jülyen 23 Ekim); kronoloji maddesi 11 Kasım (değiştirilmedi, kronoloji günü düzeltilmeli mi diye bakılmalı). Genel cephe kartı: savas-p75b-kirim-cepheleri." },
+
+{ id:"sa-oltenitsa-1853-rakam", tur:"savas-hikayesi",
+  baslik:"Olteniçe'de kayıp: rapor ile kayıt",
+  olay:["1853-11-11|Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı"],
+  kisa:"Ömer Paşa Rus kaybını bin ölü diye bildirdi; kayıt 236 ölü gösterir.",
+  metin:"Ömer Lütfi Paşa'ya göre Ruslar bin ölü ve 2 bin yaralı verdi, Osmanlı kaybı ise yalnız 106 kişiydi. Rus tarihçi Bogdanoviç'e dayanan sayım Rus kaybını 5'i subay 236 ölü ve 39'u subay 734 yaralı olarak verir; makale bunu gerçek rakam sayar. Kuvvetler için: karantina çevresine yaklaşık 8.000 Osmanlı askeri yerleştirildi; Gorçakov Rusçuk-Tutrakan arasındaki Osmanlı gücünü 40 bin sanıyordu. Rus saldırı kuvvetinin mevcudu okunan bölümde verilmez (kaynakta yok).",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Köremezli, Vakanüvis 6/2 (2021), s. 768 ve dipnot 24-27 (dergipark.org.tr/en/download/article-file/1733343) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Osmanlı 106 kaybı yalnız Ömer Paşa raporuna dayanır." }
 
 ];
