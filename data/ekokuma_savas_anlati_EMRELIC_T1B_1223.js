@@ -281,6 +281,50 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1B_1223 = [
   kesinlik:"kesin",
   yayin_adayi:true,
   kaynak:"Köremezli, Vakanüvis 6/2 (2021), s. 768 ve dipnot 24-27 (dergipark.org.tr/en/download/article-file/1733343) — açıldı ve okundu",
-  ic_not:"SAVAŞ ANLATISI 23.12. Osmanlı 106 kaybı yalnız Ömer Paşa raporuna dayanır." }
+  ic_not:"SAVAŞ ANLATISI 23.12. Osmanlı 106 kaybı yalnız Ömer Paşa raporuna dayanır." },
+
+// ---- Dömeke (1897) — seyir kartı zaten var: savas-domeke-1897 ----
+{ id:"sa-domeke-rakam", tur:"savas-hikayesi",
+  baslik:"Dömeke: muharebenin kendi sayısı yok",
+  olay:["1897-05-17|Dömeke Meydan Muharebesi"],
+  kisa:"Açılan kaynak Dömeke'nin mevcut ve kaybını vermiyor; aynı günlerin Epir rakamları var.",
+  metin:"Okunan çalışmada Dömeke Meydan Muharebesi'ne ait mevcut ve kayıp rakamı yoktur (kaynakta yok). Aynı savaşın öteki kanadı için ölçü vardır: Epir'de 14-15 Mayıs çarpışmalarında Yunan kaybı bin kişi kadardı, Osmanlılar 86 şehit ve 290 yaralı verdi. Yanya Kolordusu'nun 18 Nisan-17 Mayıs 1897 arasındaki toplam kaybı 281 şehit ve 596 yaralıydı. Bu sayılar Dömeke'ye değil Epir cephesine aittir.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Adem Ölmez, «1897 Osmanlı-Yunan Savaşı'nda Epir Cephesinin Savaşın Sonucuna Etkileri», Şarkiyat İlmi Araştırmalar Dergisi 1 (2009), s. 81 vd., özellikle s. 87 (dergipark.org.tr/en/download/article-file/115915) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Dömeke'ye özgü akademik rakam bulunamadı. Anlatı: savas-domeke-1897." },
+
+// ---- Bâbıâli Baskını (1913) — anlatı kartı zaten var: babiali-baskini-1913-enver-yakup-cemil ----
+{ id:"sa-babiali-1913-rakam", tur:"savas-hikayesi",
+  baslik:"Bâbıâli'de dokuz ölü, belirsiz katil",
+  olay:["1913-01-23|Bâb-ı Âli Baskını"],
+  kisa:"Nâzım Paşa dahil dokuz kişi öldü; onu kimin vurduğu konusunda anlatılar ayrışır.",
+  metin:"Baskında Harbiye Nâzırı Nâzım Paşa, yaveri Kıbrıslı Tevfik, sadaret yaveri Nâfiz Bey ve İttihatçı Mustafa Necip dahil toplam dokuz kişi hayatını kaybetti. Nâzım Paşa'yı kimin vurduğu o anda saptanamadı: Hasan Amca'nın aktardığı tanıklık Yakup Cemil'i, İngiliz büyükelçisinin duyumu Mustafa Necip'i gösterir. Enver Bey öldürme niyeti olmadığını yazmıştır. Planda Kara Kemal'in 40-50 kişiyle Sirkeci'de tertibat alması ve saat 15.00'te Bâbıâli önünde toplanılması vardı.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Hasan Ali Polat, «İttihat ve Terakkinin \"Sine Qua Non\"u: Bâbıâli Baskını», Fırat Üniversitesi Sosyal Bilimler Dergisi 35/3 (2025), s. 1446-1448 (dergipark.org.tr/tr/download/article-file/4896416) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Muharebe değil darbe; baskın anlatısı mevcut kartta, seyir kartı yazılmadı." },
+
+// ---- Çanakkale 18 Mart (1915) — anlatı: p77a-18-mart-nusret-seyid ----
+{ id:"sa-canakkale-18mart-rakam", tur:"savas-hikayesi",
+  baslik:"18 Mart'ın bilançosu",
+  olay:["1915-03-18|Çanakkale Zaferi"],
+  kisa:"Müttefikler üç zırhlı ve yaklaşık bin kişi yitirdi; Türk tarafında 58 şehit, 74 yaralı.",
+  metin:"Semiz'e göre 18 Mart günü saat 17.45'te deniz taarruzu bittiğinde Müttefik filosunun üç zırhlısı batmış, iki zırhlısı aylarca onarım isteyecek biçimde yaralanmıştı. Yalnız Bouvet'te 600 kişi boğuldu; öteki gemilerdeki ölü ve yaralılarla Müttefik kaybı bin kişiyi buldu. Türk tarafında 18'i Alman olmak üzere 58 şehit ve 74 yaralı vardı. 176 toptan yalnız 8'i isabet aldı, bunların 4'ü kullanılamaz hâle geldi. Boğaz tabyalarında en büyüğü 35,5 santimlik olan toplam 137 top bulunuyordu.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Yaşar Semiz, «18 Mart 1915 Çanakkale Deniz Savaşı: Sebepleri, Gelişimi ve Sonuçları», s. 233-242 (dergipark.org.tr/en/download/article-file/258192) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Rakamlar makalenin aktardığı ikincil kaynaklara dayanır. 137 ve 176 top farklı kapsamlardır (merkez tabyalar / bütün toplar)." },
+
+// ---- Üçüncü Gazze (1917) — anlatı: p77a-ucuncu-gazze-cephe-yarilmasi ----
+{ id:"sa-gazze3-rakam", tur:"savas-hikayesi",
+  baslik:"Birüssebi'de 4.400 tüfeğe karşı 17 bin",
+  olay:["1917-11-07|Üçüncü Gazze Muharebesi — Gazze ve Han Yûnus'un kaybı"],
+  kisa:"İngiliz üstünlüğü tüfekte iki katı aşıyordu; 31 Ekim-9 Aralık kayıpları yaklaşık 25 bin ve 18 bin.",
+  metin:"31 Ekim 1917'de Türklerin 25.000 tüfeğine karşı İngilizler en az 57.000 tüfek, 206 topa karşı 270 top kullandı. İlk darbe Birüssebi'ye indi: yaklaşık 17.000 tüfek ve 180 topa karşı Albay İsmet'in kuvveti 4.400 piyade tüfeği, 60 makineli tüfek ve 28 toptu. Gazze önünde İngilizlerin 11.000 tüfek ve 148 topu, Türklerin 8.000 tüfek ve 116 topu vardı. 31 Ekim-9 Aralık arasındaki muharebelerde Türk kaybı yaklaşık 25.000, İngiliz kaybı 18.000 idi; bu toplam Kudüs'ün düşüşüne kadar sürer, yalnız Gazze'nin değildir.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"İsmet Üzen, «Osmanlı Devleti'nin Kudüs'ü Terketmek Zorunda Kalış Süreci (1914-1917)», Çankırı Karatekin Üniv. Türkiyat Araştırmaları Dergisi 6/1 (2026), PDF s. 7-8 (dergipark.org.tr/en/download/article-file/5420181) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Makale Genelkurmay ve Erkilet rakamlarını aktarır." }
 
 ];
