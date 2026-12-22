@@ -1784,3 +1784,17 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 | No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
 |---|---|---|---|---|---|---|
 | B-EMRELIC-1223-B2 | 23.12 | EMRELİC 23 ARALIK | B2'de 223 maddenin 171'i aranmadı (c5..c18) | Verim ≈%25, kaynak çoğunlukla Vikipedi'de kalıyor. Parti, talimat ve betikler: dal kron-capraz-emrelic-2212, denetim/KRON-CAPRAZ-2212/b2-parti/ (e5ec2e020). | Sahip: EMRELİC koordinatörü. Bitiş: genel koordinatör yeniden açar ve 171 madde aranır, ya da "aranmayacak" diye kapatır. | açık |
+
+## EMRELİC 23.12.2026 — savaş anlatısı: kart yazılamadı, kronoloji maddesi yok (MACAIR 23)
+
+Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu oturumda kaynaklar yeniden okunmadı.
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| B-EMRELIC-1223-SAVAS-KRON1 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Khaironeia (Sulla - Mithridates VI) | Savaş kaydı günü -0085-01-01 (yalnız yıl). Kaynak: Plutarkhos, Sulla 16-19; Appianos, Mithr. 41-45; CAH IX. | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
+| B-EMRELIC-1223-SAVAS-KRON2 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Asculum (Pyrrhos) | Savaş kaydı günü -0278-01-01 (yalnız yıl). Kaynak: Plutarkhos, Pyrrhos 21; CAH VII.2. | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
+| B-EMRELIC-1223-SAVAS-KRON3 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Margus (Carinus - Diocletianus) | Savaş kaydı günü 0285-01-01 (yalnız yıl). Kaynak: Aurelius Victor, Caes. 39; CAH XII (2005). | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
+| B-EMRELIC-1223-SAVAS-KRON4 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Adrianopolis 324 (Konstantin - Licinius) | Savaş kaydı günü 0324-07-03. Kaynak: Zosimos II.22; Anonymus Valesianus 5.16-17; Consularia Constantinopolitana. | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
+| B-EMRELIC-1223-SAVAS-KRON5 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Frigidus (Theodosius - Eugenius) | Savaş kaydı günü 0394-09-06. Kaynak: Rufinus, HE XI.33; Socrates, HE V.25; Zosimos IV.58; CAH XIII. | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
+| B-EMRELIC-1223-SAVAS-KRON6 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Faesulae (Radagaisus) | Savaş kaydı günü 0406-01-01 (yalnız yıl). Kaynak: Orosius VII.37; Zosimos V.26; Olympiodoros fr. 9; CAH XIII. | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
+| B-EMRELIC-1223-SAVAS-KRON7 | 23.12 | EMRELİC 23 ARALIK | Kart yazılamadı: kronoloji maddesi yok — Poimanenon (İznik - Latin) | Savaş kaydı günü 1224-01-01 (yalnız yıl). Kaynak: Gardner s. 118-119; Pravoslavnaya Entsiklopediya; Treccani, Federiciana (2005). | Genel koordinatör: koşu inişinden sonra ayrı dalda madde eklenir, sonra kart yazılır. | açık |
