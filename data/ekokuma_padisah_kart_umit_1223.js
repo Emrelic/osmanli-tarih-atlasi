@@ -1,0 +1,258 @@
+// PADİŞAH KARTI 23.12 (Emre emri, UMIT) — üretilmiş kartlar; app.js/index.html'e koordinatör bağlar (yetim kuralı). yayin_adayi kararı kart başına ajan + UMIT denetimi.
+window.EKOKUMA_PADISAH_KART_UMIT_1223 = [
+ {
+  "id": "kimdir-osman1",
+  "tur": "kimdir",
+  "baslik": "Osman Gazi kimdir? Uç beyinden hânedanın kurucusuna (öl. 1324)",
+  "olay": [
+   "1324-01-01|Osman Gazi'nin vefatı ve Orhan Bey'in beyliğe geçişi"
+  ],
+  "kisa": "Ertuğrul'un oğlu Osman, Söğüt uçunda alpleri toplayan bir gazi beyidir; ölümü yalnız yıl olarak (1324) vakfiyelerden çıkarılır.",
+  "metin": "Osman Gazi, Söğüt uç bölgesindeki Ertuğrul Gazi'nin oğlu ve Osmanlı hânedanının kurucusudur (TDV: 1302-1324). Osmanlı rivayetine göre Karacahisar'ı almasıyla (TDV: 1288) bölgenin gazi beyi oldu; alpleri ve nökerleri etrafında topladı, aldığı yerleri yoldaşlarına yurtluk olarak dağıttı (İnegöl Turgut Alp'e). Ölüm tarihi vakfiyelerden çıkarılır: Asporça Hatun vakfiyesi (Ramazan 723 başı / Eylül 1323 başı) Osman'ı hayatta, Mekece vakfiyesi (1324) vefat etmiş gösterir; TDV bu yüzden 'Osman 724'te (1324) ölmüştür' der, gün vermez. Rivayete göre altmış dokuz yaşında, yirmi yedi yıllık hükümdarlıktan sonra öldü; vasiyeti gereği Bursa hisarında Tophane'deki manastırın kubbesi altına gömüldü. Yerine oğlu Orhan olaysız geçti; çünkü 1305'ten beri seferlerde ordunun başındaydı.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi (Halil İnalcık) islamansiklopedisi.org.tr/osman-i (OSMAN I, Halil İnalcık) — tam sayfa okundu: künye '1302-1324', Karacahisar 1288, Asporça (Eylül 1323) ve Mekece (1324) vakfiyeleri, 'Osman 724'te (1324) ölmüştür', Tophane gömülmesi, Orhan'ın 1305'ten beri komutanlığı.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde bu padişah için id:kimdir-/hatirlandi- kartı yok (Grep: 56 dosyada ad geçişi, ikisi de bulunamadı); data/padisahlar.js kaydı okundu, dokunulmadı. Atlas ölümü '1324' (yıl) TDV ile uyumlu. TDV orhan ayrıca Orhan'ın beyliğe geliş tarihini Rebîülevvel 724 (Mart 1324) verir; Osman'ın ölümü Eylül 1323 başı ile bu tarih arasındadır (ay/gün yok, yazılmadı). Doğum 1257 yalnız Osmanlı rivayetindeki yaştan çıkarımdır (TDV: 'bu kayda göre'), kesin değil. Gün BULUNAMADI. Okunmayan: olay maddesinin atlas günü '1324-01-01' yalnız yıl hassasiyetinde kayıt. Kaynak tipi: ansiklopedi (TDV) — tek kaynak; gün yok.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "hatirlandi-osman1",
+  "tur": "karsi-anlati",
+  "baslik": "Osman Gazi nasıl hatırlandı? Kronik rivayeti ile modern eleştiri",
+  "olay": [
+   "1324-01-01|Osman Gazi'nin vefatı ve Orhan Bey'in beyliğe geçişi"
+  ],
+  "kisa": "Âşıkpaşazâde'nin gaza kahramanı Osman'ı, modern tarihyazımında kaynakları ve 1299 tarihi sorgulanan bir uç alpi olarak okunur.",
+  "metin": "Âşıkpaşazâde (15. yüzyıl sonu), Osman'ı 'İslâm kapısının anahtarı' ve gazâ kılıcını kuşanan hükümdar olarak anlatır; Emine Sonnur Özcan'ın OTAM 38 (2015) makalesine göre bu kronikte 'Âl-i Osmân' 150, 'gazâ' 104 kez geçer ve hâkimiyet söylemi büyük oranda manzum satırlarda kurulur. Halil İnalcık ise TDV'de bu anlatıyı eleştirir: soy kütüğünü Oğuz Han'a bağlayan Kayı şeceresi 'hiçbir tarihî esasa dayanmaz'; Wittek hânedanın Kayı ile ilgisini reddeder; Kadı Burhâneddin ve Timur Osmanlıları 'kayıkçı' soyundan sayıp küçümsemiştir. Çağdaş Bizanslı Pachymeres onu en atılgan sınır akıncılarından biri olarak tanıtır. 1299'u kuruluş yılı sayan eski rivayet İnalcık'a göre tartışmalıdır: hutbe ve sikke sahibi olmak için 1335 sonrası beklenmelidir. Özcan'a göre ise kroniğin amacı hânedanı tanıtmaktır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: (1) TDV İslâm Ansiklopedisi (Halil İnalcık) islamansiklopedisi.org.tr/osman-i (İnalcık) — soy, Kayı tartışması, Wittek, Pachymeres, 1299 ve hutbe-sikke bölümleri okundu. (2) Emine Sonnur Özcan, 'Âşıkpaşazâde Târihi'nde Osmanlı Hâkimiyet Söylemi ve Terminolojisi', OTAM 38 (Güz 2015), s.141-156 — dergipark.org.tr/tr/pub/otam/article/1048923; PDF indirilip metni okundu (s.141-148: Âl-i Osmân 150 / gazâ 104 sayımı, Osman'ın 'İslâm kapısının anahtarı' beyitleri).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde bu padişah için id:kimdir-/hatirlandi- kartı yok (Grep: 56 dosyada ad geçişi, ikisi de bulunamadı); data/padisahlar.js kaydı okundu, dokunulmadı. Özcan makalesinin Osman bölümü s.148'e kadar okundu, Orhan bölümü ve sonuç okunmadı (PDF metninin kalanı bu kart için işlenmedi). 'Pachymeres' sözü yalnız TDV'den aktarıldı, Pachymeres okunmadı. Kafadar/Wittek eserleri okunmadı, yalnız TDV ve Özcan dipnotlarındaki atıflarla anıldı. Sayımlar Özcan'ın kendi muhteva analizinden aynen alındı. Kaynak tipi: ansiklopedi (TDV) + hakemli makale (OTAM); kısmen okundu.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-orhan",
+  "tur": "kimdir",
+  "baslik": "Orhan Gazi kimdir? Bursa'yı alan, Rumeli'ye geçişi hazırlayan bey (1324-1362)",
+  "olay": [
+   "1362-03-01|Orhan Gazi'nin vefatı — beylikten devlete geçen kırk yılın sonu"
+  ],
+  "kisa": "Orhan, babasının ölümünden sonra Mart 1324'te beyliğe geçti, 6 Nisan 1326'da Bursa'yı aldı ve Mart 1362'de Bursa'da vebadan öldü.",
+  "metin": "Orhan, Osman Gazi'nin oğludur; TDV beyliğe geliş tarihini Rebîülevvel 724 (Mart 1324) verir. Bursa, Âşıkpaşazâde'ye göre 2 Cemâziyelevvel 726 / 6 Nisan 1326'da teslim oldu; Orhan 727'de (1327) İlhanlı tipinde gümüş sikke bastırdı. Bizans iç savaşlarında Kantakuzenos'un müttefikiydi; oğlu Süleyman Paşa Trakya'ya yerleşti; 5-6 Safer 755 (1-2 Mart 1354) gecesi deprem Gelibolu'yu yerle bir etti, Süleyman ise Trakya'dan çekilmeyi reddetti. Orhan, Edirne'nin fethinden az sonra, yaşı ilerlemişken, Cemâziyelevvel 763'te (Mart 1362) Bursa'da vebadan öldü (TDV: Schreiner'e dayanarak); 1354'te karaciğerinden rahatsız olduğu kaydedilir. Türbesi babası Osman'ın yanındadır. Altı oğlundan yalnız Murad, İbrâhim ve Halil hayattaydı; Bursa'da Murad tahta çıktı.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi (Halil İnalcık) islamansiklopedisi.org.tr/orhan (ORHAN, Halil İnalcık) — okundu: beyliğe geliş Rebîülevvel 724, Bursa 2 Cemâziyelevvel 726 / 6 Nisan 1326, 727 sikkesi, 1-2 Mart 1354 depremi, ölüm 'Cemâziyelevvel 763 (Mart 1362) Bursa'da vebadan', türbe, oğulların durumu. TDV murad-i (I. MURAD) — Murad'ın Orhan'ın ölüm haberini aldığı bölüm okundu.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde bu padişah için id:kimdir-/hatirlandi- kartı yok (Grep: 56 dosyada ad geçişi, ikisi de bulunamadı); data/padisahlar.js kaydı okundu, dokunulmadı. Gün BULUNAMADI: TDV yalnız Cemâziyelevvel 763 (Mart 1362) der; atlas 1362-03-01 ay ilk gününe genişletilmiştir (hicrî ay ∩ 1362: ayın tam Miladî karşılığı hesaplanmadı). Atlas padisahlar.js olum_sebep 'bulunamadı' diyor; TDV orhan'da 'vebadan' kaydı VAR (Schreiner'e atıf) — atlas kaydı güncellenebilir (bu işte dokunulmadı). Doğum atlas '1281 dolayı' (TDV: 1299'da on sekiz yaş civarı varsayımı). Sebep-sonuç: Orhan'ın 1362 ölümü TDV murad-i'de 'Mart 1362' haberi olarak da geçer (tutarlı). Schreiner okunmadı. Kaynak tipi: ansiklopedi (TDV).",
+  "yayin_adayi": true
+ },
+ {
+  "id": "hatirlandi-orhan",
+  "tur": "karsi-anlati",
+  "baslik": "Orhan Gazi nasıl hatırlandı? Çağdaş yazıt, seyyah ve Bizans kaynakları",
+  "olay": [
+   "1362-03-01|Orhan Gazi'nin vefatı — beylikten devlete geçen kırk yılın sonu"
+  ],
+  "kisa": "Orhan, çağdaşlarca 'gazilerin sultanı' ve en güçlü Türkmen beyi diye anıldı; Osmanlı rivayeti ise onu sonraki kronikler üzerinden anlatır.",
+  "metin": "Çağdaş kaynaklar Orhan'ı güçlü bir hükümdar olarak gösterir. Şehâdet Camii'ne sonradan konan 738 (1337) tarihli kitâbede 'sultânü'l-guzât' unvanı geçer (TDV). Seyyah İbn Battûta, Bursa'da gördüğü Orhan'ı 'İhtiyârüddin Orhan Bey' diye anar ve Türkmen sultanlarının en büyüğü sayıp yüz kadar kalesi olduğunu yazar; ona para gönderdiğini de belirtir. Bizans tarafında Kantakuzenos'un hâtıratı ve Gregoras, 1337 yazı sonunda Orhan'ın İstanbul'a bir saldırısını anlatır; Gregoras'a göre bu olay İstanbul'da korku uyandırmıştır. Osmanlı tarafında ise Orhan dönemi, bugüne ulaşmayan Yahşi Fakih vekâyinâmesine dayanan Âşıkpaşazâde'den bilinir; İnalcık bu rivayetin yer adlarıyla doğrulanabildiğini yazar. İnalcık'a göre Osman'ın feodal yurt düzeni Orhan'da ulemâ vezirli merkezî yönetime döndü.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi (Halil İnalcık) islamansiklopedisi.org.tr/orhan ve osman-i (İnalcık) — kitâbe 738 (1337), İbn Battûta, Kantakuzenos/Gregoras 1337 saldırısı, Yahşi Fakih → Âşıkpaşazâde zinciri, feodal yurt düzeninden merkezîleşmeye geçiş bölümleri okundu.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde bu padişah için id:kimdir-/hatirlandi- kartı yok (Grep: 56 dosyada ad geçişi, ikisi de bulunamadı); data/padisahlar.js kaydı okundu, dokunulmadı. Hakemli makale/monografi BU PADİŞAH İÇİN AÇILMADI (bütçe; Özcan OTAM 38 yalnız Osman bölümü okundu). Bütün özgün kaynak sözleri (İbn Battûta, Kantakuzenos, Gregoras, kitâbe) TDV'nin aktarımıdır, asılları okunmadı. Kaynak tipi: ansiklopedi (TDV) — ikinci elden; hakemli kaynak okunmadı.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-murad1",
+  "tur": "kimdir",
+  "baslik": "I. Murad kimdir? Edirne'yi alan, Kosova'da öldürülen sultan (1362-1389)",
+  "olay": [
+   "1389-06-15|I. Kosova Savaşı — I. Murad'ın şehadeti"
+  ],
+  "kisa": "Orhan'ın oğlu Murad 1326'da doğdu, Edirne'yi 5 Mayıs 1361'de aldı ve Kosova'da savaş sonrası bir Sırp'ın hançeriyle öldü (15 veya 28 Haziran 1389).",
+  "metin": "Murad, 726'da (1326) doğdu; on iki yaşında lalası Şâhin'le Bursa'ya sancak beyi gönderildi. Şehzadeyken Edirne'yi 28 Cemâziyelâhir 762 / 5 Mayıs 1361'de aldı. Orhan'ın ölüm haberi Bursa kadısı Çandarlı Kara Halil'den Mart 1362'de geldi; Murad Rumeli'den Bursa'ya geçip tahta çıktı. Edirne'de saray yaptırıp 1369'da oraya geçti; Karaman ve Eretna tehdidi yüzünden 1365'e kadar Anadolu'da kaldı; Selânik 1387 Nisanında düştü; Niş alındıktan sonra Knez Lazar haraçgüzâr oldu. Kosova Savaşı Osmanlı galibiyetiyle bitti; Gazânâme'ye göre cesetler arasında dolaşırken Miloş Kobilović'in hançeriyle yaralanıp öldü. Ölüm günü TDV'de 'Batı kaynaklarına göre 19 Cemâziyelâhir 791 / 15 veya 28 Haziran 1389' diye çelişkilidir. Yerine oğlu Bayezid geçti; Bayezid kardeşi Yâkub'u idam ettirdi.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi (Halil İnalcık) islamansiklopedisi.org.tr/murad-i (I. MURAD, Halil İnalcık) — 726 doğum, Edirne 28 Cemâziyelâhir 762 / 5 Mayıs 1361, Orhan'ın ölüm haberi Cemâziyelevvel 763 / Mart 1362, Kosova ve Miloş Kobilović, '19 Cemâziyelâhir 791 / 15 veya 28 Haziran 1389' bölümleri okundu.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde bu padişah için id:kimdir-/hatirlandi- kartı yok (Grep: 56 dosyada ad geçişi, ikisi de bulunamadı); data/padisahlar.js kaydı okundu, dokunulmadı. ÇELİŞKİ: ölüm günü TDV içinde iki değer (15 Haziran / 28 Haziran 1389, 'Batı kaynaklarına göre'); atlas 1389-06-15 (ilk değer). Seçim yapılmadı; ikinci bağımsız akademik kaynak okunmadı (BULUNAMADI/AÇILMADI). 'Yerine Bayezid geçti' TDV'de 'Yıldırım Bayezid'in tahta çıktığı sırada idam ettiği oğlu Yâkub Bey' cümlesinden ve Venedik'in 'Bayezid mi, Yâkub mu bilinmiyor' kaydından alındı; halef tartışması kartta yazılmadı. Atlas tahta çıkış maddesi '1362-03' ay hassasiyetinde (gün yok). Kaynak tipi: ansiklopedi (TDV) — tek kaynak; ölüm gününde iç çelişki.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "hatirlandi-murad1",
+  "tur": "karsi-anlati",
+  "baslik": "I. Murad nasıl hatırlandı? Osmanlı şehid-gazisi, Bizans'ın sert ama başarılı sultanı",
+  "olay": [
+   "1389-06-15|I. Kosova Savaşı — I. Murad'ın şehadeti"
+  ],
+  "kisa": "Osmanlı kaynakları onu adil gazi-şehit, Bizans kaynakları az konuşan başarılı bir hükümdar olarak çizer; ölümü İstanbul'da sevinçle karşılandı.",
+  "metin": "Osmanlı kaynakları I. Murad'ı orta boylu, yuvarlak yüzlü, hayır sever, âdil ve ömrünü gazâya adamış biri olarak tasvir eder (TDV). TDV, Kosova'da Miloş Kobilović'in hançerlemesini 'Gazânâme'ye göre' aktarır; Osmanlı şehnâmelerinin ilki sayılan bu Gazânâme'yi yazarken Ahmedî Çandarlı Ali Paşa, Gazi Evrenos, Bayezid ve Sırp tanıklardan yararlanmıştır. Bizans kaynakları ise onu az konuşan, ava düşkün, hıristiyanlara merhametli ama hataya göz yummayan, düşmanlarına karşı hep başarılı bir sultan olarak anar; Murad'ın ölüm haberi İstanbul'da sevinçle karşılanmıştır. Venedik 1389 Temmuz sonunda kesin haber alamadığını yazıyordu. Modern tarihyazımında İnalcık, Osmanlı kroniklerinin Murad'ın Rumeli faaliyetini tahta çıkışından sonraya yerleştirmesinin 'modern tarihçileri hatalı varsayımlara' götürdüğünü, Savcı Bey isyanı için kronikteki 1385 tarihinin yanlış olup olayın 1373'te geçtiğini yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi (Halil İnalcık) islamansiklopedisi.org.tr/murad-i (İnalcık) — fiziksel tasvir/Osmanlı ve Bizans kaynaklarında karakter, İstanbul'daki sevinç, Venedik haberi, Gazânâme/Ahmedî, kronik tarih hataları (Savcı 1373 vs 1385) cümleleri okundu.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde bu padişah için id:kimdir-/hatirlandi- kartı yok (Grep: 56 dosyada ad geçişi, ikisi de bulunamadı); data/padisahlar.js kaydı okundu, dokunulmadı. Hakemli makale/monografi BU PADİŞAH İÇİN AÇILMADI (bütçe). Bizans/Venedik tanıklıkları TDV'nin aktarımıdır; asılları okunmadı, kaynak adları (Ahmedî dışında) TDV'de yazılmadığı için kimse adıyla gösterilemedi. Sırp/Kosova destan hafızası ve 'şehid' çerçevesinin modern milliyetçi okumaları bu kartta YOK (kaynak okunmadı). TDV'deki Gazânâme cümleleri (Kobilović; Ahmedî'nin yararlandığı tanıklar) ayrı yerlerdedir; kartta iki ayrı olgu olarak yazıldı. Ahmedî'nin kendi sözü okunmadı. Kaynak tipi: ansiklopedi (TDV) — ikinci elden; hakemli kaynak okunmadı.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-bayezid1",
+  "tur": "kimdir",
+  "baslik": "Yıldırım Bayezid kimdir? Kosova'da tahta çıkan, Ankara'da esir düşen padişah",
+  "olay": [
+   "1389-06-15|I. Kosova Savaşı — I. Murad'ın şehadeti"
+  ],
+  "kisa": "I. Murad'ın vasiyetiyle Kosova'da tahta çıkan Bayezid, Anadolu'yu ve Balkanları birleştirdi, 1402'de Ankara'da Timur'a yenilip esir öldü.",
+  "metin": "Yıldırım lakaplı Bayezid, I. Murad'ın büyük oğludur; 1354'te doğdu. 15 Haziran 1389'daki Kosova Savaşı'nda babası ağır yaralanınca onun yerine geçmesini vasiyet etti; I. Murad'ın ölümüyle Bayezid tahta çıkarıldı ve devlet erkânının tavsiyesiyle tek kardeşi Yâkub'u öldürttü. Anadolu'da Aydın, Saruhan, Menteşe, Hamîd ve Germiyan'ı, sonra Karaman'ı Osmanlı idaresine kattı; Tırnova'yı aldı (17 Haziran 1393), Niğbolu'da Haçlı ordusunu yendi (25 Eylül 1396), İstanbul'u kuşattı ve Anadoluhisarı'nı yaptırdı. Timur'a karşı Ankara yakınında Çubuk ovasında yenildi (28 Temmuz 1402), esir düştü ve Akşehir'de vefat etti (8 Mart 1403). Oğulları arasındaki Fetret Devri'ni 1413'te I. Mehmed bitirdi.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Halil İnalcık, \"Bayezid I\", TDV İslâm Ansiklopedisi, c. 5 (İstanbul 1992), s. 231-234, https://islamansiklopedisi.org.tr/bayezid-i — madde metni Chrome ile baştan sona okundu (doğum 755/1354, Kosova 15 Haziran 1389 ve vasiyetle tahta çıkış, Yâkub'un öldürülmesi, Tırnova 17 Haziran 1393, Niğbolu 25 Eylül 1396, Ankara 28 Temmuz 1402, ölüm 8 Mart 1403).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: data/ekokuma_*.js içinde 'kimdir-bayezid1' / 'hatirlandi-bayezid1' kimlikli kart aranıp bulunamadı (0 eşleşme); yalnız genel kimdir-padisah-lakaplari ve kimdir-padisah-sanat-zanaat kartları var, tartışma kartlarının içeriği tek tek okunmadı. padisahlar.js kaydına dokunulmadı: from 1389-06, to 1402-07, olum 1403-03-08 TDV ile uyumlu. TDV tahta çıkış gününü ayrıca vermez; 'I. Murad'ın ölümü ile tahta çıkarıldı' der, Kosova günü 15 Haziran 1389'dur — olay maddesi bu güne bağlandı. Atlasta 1403-03-09 'Yıldırım Bayezid'in esarette ölümü' maddesi var, TDV günü 8 Mart 1403 (1 gün fark; atlasa dokunulmadı, bkz. hatirlandi-bayezid1). Kaynak tipi: TDV İslâm Ansiklopedisi (akademik ansiklopedi, Halil İnalcık).",
+  "yayin_adayi": true
+ },
+ {
+  "id": "hatirlandi-bayezid1",
+  "tur": "karsi-anlati",
+  "baslik": "Yıldırım Bayezid nasıl hatırlandı? Anonim kroniklerin sert yargısı ile modern yeniden okuma",
+  "olay": [
+   "1403-03-09|Yıldırım Bayezid'in esarette ölümü"
+  ],
+  "kisa": "Anonim Osmanlı kronikleri Bayezid'i en çok suçlanan padişah yapar; Selcen Özyurt Ulutaş bu suçlamaları merkezîleşmeye tepki olarak okur.",
+  "metin": "Ankara yenilgisinden sonra yazılan anlatılar Bayezid'e sert davrandı. Selcen Özyurt Ulutaş'a göre anonim Osmanlı kronikleri onu içkiye düşkün, devleti vezir Ali Paşa'ya bırakmış biri olarak çizer; Enverî, Yâkub'un öldürülmesini alaycı bir dizeyle anar. Ulutaş bu tenkitleri Türkmen beylerinin devşirme ordusuna, vergiye ve hazine kurulmasına tepkisi olarak yorumlar: Timur'a şikâyet eden Anadolu beyleri ona zalim demiştir, Bizans kaynağı ise onun kuşatmasının İstanbul'u düşürmeye ramak kaldırdığını yazar. Halil İnalcık TDV'de onu cesur, faal, yetenekli ve âdil bir idareci sayar; ilk merkezî idareyi kurduğunu, kul sistemini düzenlediğini, ancak bu devletin Timur darbesiyle kısa ömürlü kaldığını belirtir.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: (1) Selcen Özyurt Ulutaş, \"Çevrenin Gözünden Bir Sultanın Portresi; Yıldırım Bayezid\", Asia Minor Studies 5/10 (Temmuz 2017), s. 101-114, DOI 10.17067/asm.292197, https://dergipark.org.tr/en/download/article-file/333644 — tam PDF metni okundu (anonim kronik alıntıları, Enverî beyti, Karamanoğlu'nun Timur'a şikâyeti, Bizans kaynağı, sonuç). (2) Halil İnalcık, \"Bayezid I\", TDV İslâm Ansiklopedisi, c. 5, s. 231-234 — değerlendirme paragrafı okundu.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: ekokuma_*.js'de bu padişah için karsi-anlati kartı bulunamadı; tartışma kartlarının içeriği tek tek okunmadı. Çelişki: atlas olay maddesi 1403-03-09, TDV ölüm günü 8 Mart 1403 (padisahlar.js olum 1403-03-08 TDV ile uyumlu); karttaki metne ölüm günü yazılmadı; atlasa dokunulmadı. Ulutaş'ın makalesi 'Mollaoğlu 2008' çevirisinden aktarılan anonim Bizans kaynağını ve anonim kronik edisyonlarını (Öztürk, Yavuz-Saraç vb.) ikinci elden kullanır; kart bu aktarımlara dayanır. Ulutaş'ın dergi künyesi DergiPark kaydına göre s. 101-114'tür (CEEOL 102-115 verir). yayin_adayi false: atlas günü ile TDV günü arasında 1 günlük çelişki açıkken olay bağlantısı yayına hazır sayılmadı. Kaynak tipi: hakemli makale (Asia Minor Studies) + TDV.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-mehmed1",
+  "tur": "kimdir",
+  "baslik": "I. Mehmed (Çelebi) kimdir? Fetret Devri'ni bitiren ve devleti yeniden birleştiren padişah",
+  "olay": [
+   "1413-07-05|Çelebi Mehmed birliği yeniden kurdu"
+  ],
+  "kisa": "Kardeşi Mûsâ'yı 5 Temmuz 1413'te yenen Çelebi Mehmed, Edirne'de tek hükümdar olarak tahta çıkıp Osmanlı ülkesini yeniden birleştirdi.",
+  "metin": "Çelebi Mehmed, I. Bayezid'in dördüncü oğludur; 788 (1386) veya 789 (1387)'de doğduğu rivayet edilir. Ankara Savaşı'ndan sonra kardeşleri Süleyman, Îsâ ve Mûsâ ile taht mücadelesine girdi; Tokat, Amasya ve Bursa'ya hâkim oldu. Mûsâ'yı 5 Rebîülâhir 816'da (5 Temmuz 1413) yenerek Osmanlı ülkesinin tek hükümdarı oldu ve Edirne'de tahta çıktı. Sonraki yıllarda Cüneyd'i yenip Batı Anadolu'yu aldı, Karamanoğlu'nu Konya önlerinde barışa zorladı, Şeyh Bedreddin'in ayaklanmasını bastırdı (1416). Venedik donanması Gelibolu'da Osmanlı donanmasını yaktı (29 Mayıs 1416). 23 Cemâziyelâhir 824'te (25 Haziran 1421) Edirne'de vefat etti; yerine büyük oğlu II. Murad geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Halil İnalcık, \"Mehmed I\", TDV İslâm Ansiklopedisi, c. 28 (Ankara 2003), s. 391-394, https://islamansiklopedisi.org.tr/mehmed-i — madde metni Chrome ile baştan sona okundu (doğum rivayeti, 5 Rebîülâhir 816 / 5 Temmuz 1413, Cüneyd, Karaman, Bedreddin, Gelibolu 29 Mayıs 1416, ölüm 23 Cemâziyelâhir 824 / 25 Haziran 1421).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: ekokuma_*.js'de 'kimdir-mehmed1' / 'hatirlandi-mehmed1' kimlikli kart bulunamadı (0 eşleşme); yalnız genel kimdir-padisah-lakaplari ve kimdir-padisah-sanat-zanaat var, tartışma kartlarının içeriği tek tek okunmadı. padisahlar.js'e dokunulmadı: from 1413-07, to 1421-06; TDV 5 Temmuz 1413 ve 25 Haziran 1421 ile uyumlu. TDV tahta çıkış için 'Edirne'de tek hükümdar olarak tahta çıkışı' der, 816 (1413) yılı verir; gün olarak yalnız Mûsâ'yı yendiği 5 Rebîülâhir 816 / 5 Temmuz 1413 verilir — olay bu güne bağlandı (hicrî gün TDV'de açık miladî karşılığıyla verildiğinden kesişim hesabı gerekmedi). Doğum için TDV iki rivayet verir (788 veya 789); kartta ikisi de yazıldı. TDV'de 'tahta çıkış'ın günü tam olarak ayrı verilmediğinden yayin_adayi true yalnız Mûsâ'yı yenme günü açısından geçerlidir. Kaynak tipi: TDV İslâm Ansiklopedisi (akademik ansiklopedi, Halil İnalcık).",
+  "yayin_adayi": true
+ },
+ {
+  "id": "hatirlandi-mehmed1",
+  "tur": "karsi-anlati",
+  "baslik": "Çelebi Mehmed nasıl hatırlandı? Galibin anlatısı ve modern kaynak eleştirisi",
+  "olay": [
+   "1413-07-05|Çamurlu Savaşı — birliğin yeniden kurulması"
+  ],
+  "kisa": "Neşrî'deki menâkıbnâme Fetret Devri'ni Mehmed'i haklı çıkaracak biçimde anlatır; Şahin Kılıç bunu kaynak eleştirisinden geçirir.",
+  "metin": "Çelebi Mehmed'in tahta yürüyüşünü anlatan en etkili metin, Neşrî'nin Cihannümâ'sındaki ve Halil İnalcık'ın menâkıbnâme dediği bölümdür. Şahin Kılıç (Uludağ Üniv. Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi, 2012) bu bölümün Fetret Devri'ni Mehmed'i meşrulaştıracak bir kurguyla anlattığını, kardeşi Îsâ'ya karşı savaşının da böyle haklı gösterildiğini yazar; anlatının bir kısmını D. Kastritsis de kuşkulu bulmuştur. İnalcık ise TDV'de Mehmed'i, iki parçaya bölünen devleti birleştiren, Bizans imparatoruna karşı yatıştırıcı ve uzlaşmacı davranarak başarıya ulaşan hükümdar olarak değerlendirir ve tahrir ile timar sisteminin bu dönemde geliştiğini yazar. Yani çağdaş anlatı galibin gözünden kurulmuş, modern tarihyazımı onu başka kaynaklarla sınamaktadır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: (1) Şahin Kılıç, \"Musa Çelebi 1403'te 'Sultan' Oldu mu? Bizans ve Osmanlı Kaynaklarına Göre Yeni Bir Değerlendirme\", Uludağ Üniversitesi Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi 13/23 (2012/2), s. 283 vd. (alıntı yeri yaklaşık s. 291-292), https://dergipark.org.tr/tr/download/article-file/214272 — PDF metni indirilip okundu (menâkıbnâmenin meşrulaştırma kurgusu, Kastritsis'in kuşkusu). (2) Halil İnalcık, \"Mehmed I\", TDV İslâm Ansiklopedisi, c. 28, s. 391-394 — son değerlendirme paragrafları okundu.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: ekokuma_*.js'de bu padişah için karsi-anlati kartı bulunamadı; tartışma kartlarının içeriği tek tek okunmadı. Kastritsis'in kuşkusu Kılıç'ın dipnotundan aktarılır (Kastritsis'in kendi eseri okunmadı). Alıntı sayfa numarası PDF metninden çıkarıldı (~291-292); tam sayfa doğrulanmadı. Olay: atlasta 1413-07-05 tarihli 'Çamurlu Savaşı — birliğin yeniden kurulması' maddesi var; TDV 5 Rebîülâhir 816 / 5 Temmuz 1413 ile uyumlu. Kılıç'ın makalesi asıl olarak Mûsâ Çelebi'nin 1403 'sultanlığı'nı tartışır; Mehmed'e dair tespitler yan bulgudur — bu yüzden kesinlik 'tartismali'. Kaynak tipi: hakemli makale (Uludağ Üniv. FEB Sosyal Bilimler Dergisi) + TDV.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kimdir-murad2",
+  "tur": "kimdir",
+  "baslik": "II. Murad kimdir? İki kez tahta çıkan, Varna ve Kosova'nın galibi padişah",
+  "olay": [
+   "1421-06-25|I. Mehmed'in vefatı ve II. Murad'ın cülûsu"
+  ],
+  "kisa": "25 Haziran 1421'de Bursa'da tahta çıkan II. Murad, 1444'te oğlu lehine çekildi, Varna'dan sonra 1446'da tahta döndü ve 1451'de öldü.",
+  "metin": "II. Murad, I. Mehmed'in oğludur; Zilhicce 806'da (Haziran 1404) Amasya'da doğdu. Babası Edirne'de ölünce Bursa'da biat edilerek 23 Cemâziyelâhir 824'te (25 Haziran 1421) tahta çıktı. Düzme Mustafa ve Küçük Mustafa'nın taht girişimlerini bastırdı (1422-1423), Selânik'i aldı (29 Mart 1430). Macarlarla Edirne'de yapılan anlaşmadan (12 Haziran 1444) sonra Ağustos 1444'te oğlu II. Mehmed lehine tahttan indi; Haçlı ordusu Tuna'yı aşınca ordunun başına geçerek Varna'da zafer kazandı (10 Kasım 1444). 5 Mayıs 1446'da Manisa'dan yola çıkıp tahta döndü; Kosova'da Hunyadi'yi yendi (17-20 Ekim 1448). 3 Şubat 1451'de vefat etti; yerine II. Mehmed geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Halil İnalcık, \"Murad II\", TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/murad-ii — madde metni Chrome ile okundu (doğum Zilhicce 806 / Haziran 1404, tahta çıkış 23 Cemâziyelâhir 824 / 25 Haziran 1421, Selânik 4 Receb 833 / 29 Mart [1430], Edirne anlaşması 24 Safer 848 / 12 Haziran 1444, tahttan iniş Cemâziyelevvel 848 / Ağustos 1444, Varna 28 Receb 848 / 10 Kasım 1444, dönüş 8 Safer 850 / 5 Mayıs 1446, Kosova 18-21 Şâban 852 / 17-20 Ekim 1448, ölüm 1 Muharrem 855 / 3 Şubat 1451). Madde cilt/sayfa künyesi sayfanın bibliyografya sonrası bölümü okunmadığından yazılmadı.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: ekokuma_*.js'de 'kimdir-murad2' / 'hatirlandi-murad2' kimlikli kart bulunamadı (0 eşleşme); genel kimdir-padisah-lakaplari ve kimdir-padisah-sanat-zanaat var, tartışma kartlarının içeriği tek tek okunmadı. padisahlar.js: murad2 from 1421-06, to 1444-08 (ilk saltanat), 1446-05 → 1451-02; olum 1451-02-03 — TDV ile uyumlu. TDV'de tahttan iniş yalnız ay verir (Cemâziyelevvel 848 / Ağustos 1444); gün yazılmadı. Selânik fethi için TDV '4 Receb'de (29 Mart)' der, yıl 833/1430 bağlamdan (Şubat 1430'da sefer) okunur. Atlasta 1451-02-03 tarihli ölüm maddesi bulunamadı (grep 0 sonuç); olay 1421-06-25 cülûs maddesine bağlandı. Ölüm yeri TDV'de açıkça yazılmadığı için kartta verilmedi (Edirne'deki düğünden sonra hastalanıp öldüğü anlatılır). Kaynak tipi: TDV İslâm Ansiklopedisi (akademik ansiklopedi, Halil İnalcık).",
+  "yayin_adayi": true
+ },
+ {
+  "id": "hatirlandi-murad2",
+  "tur": "karsi-anlati",
+  "baslik": "II. Murad nasıl hatırlandı? İbn Tağrîberdî'nin övgüsü, Âşıkpaşazâde'nin örnek padişahı",
+  "olay": [
+   "1446-05-05|Buçuktepe Vak'ası — ilk yeniçeri ayaklanması ve II. Murad'ın tahta dönüşü"
+  ],
+  "kisa": "Çağdaş kaynaklar II. Murad'ı âdil ve cömert ama eğlenceye düşkün gösterir; Âşıkpaşazâde onu örnek padişah olarak sunar.",
+  "metin": "Halil İnalcık TDV'de Arap tarihçi İbn Tağrîberdî'nin II. Murad'ı Rum hükümdarlarının en büyüğü, halka âdil, cömert ve iyi huylu, cihad haberiyle her şeyi bırakan biri olarak andığını; fakat eğlence ve çalgıya düşkün gösterdiğini aktarır. Eğlenceye ve işrete düşkünlük konusunda çağdaş Osmanlı takvimlerinden Rum ve Arap tarihlerine bütün kaynakların birleştiğini de yazar. Yunus İnce'ye (Nosyon, 2020) göre Âşıkpaşazâde, II. Murad'ı örnek bir padişah olarak sunar ve Fazlullah adlı vezirin zekât toplama önerisini reddedip onu azletmesini anlatarak Fatih'in merkezîleşme çabasını dolaylı biçimde eleştirir. İnalcık, Murad'ın fetihçi olmayıp barışı seçmesinde Çandarlılar'ın ihtiyatlı siyaseti kadar siyasî şartların da rol oynadığını belirtir.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: (1) Halil İnalcık, \"Murad II\", TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/murad-ii — son bölüm okundu (İbn Tağrîberdî, el-Menhelü'ṣ-ṣâfî, II, vr. 215a aktarımı; Ducas aktarımı; barışseverlik değerlendirmesi). (2) Yunus İnce, \"II. Bayezid devri Osmanlı tarih yazıcılığında 'devr-i sabık' anlayışı ve merkezileşme karşıtlığı\", Nosyon: Uluslararası Toplum ve Kültür Çalışmaları Dergisi, 2020, Gürsoy Akça Özel Sayısı, 5, s. 102-125, https://dergipark.org.tr/en/download/article-file/1313105 — PDF metni indirilip okundu (Âşıkpaşazâde'nin II. Murad ve Fazlullah anlatısı; Âşıkpaşazâde 2013, s. 165 ve 302-304'e dayanır).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan mevcut kartlar: ekokuma_*.js'de bu padişah için karsi-anlati kartı bulunamadı; tartışma kartlarının içeriği tek tek okunmadı. İnce'nin makalesi esas olarak II. Bayezid dönemi tarihçiliğini ele alır; II. Murad yorumu yan bulgudur ve İnce'nin kendi yorumudur (Âşıkpaşazâde'nin metnini kendisi okumadım). İnce makalesinde ilgili parçanın sayfa numarası PDF metninden kesin çıkarılamadı (yaklaşık s. 114-116). İbn Tağrîberdî ve Ducas yargıları TDV'nin aktarımıdır (asılları okunmadı). Olay maddesi atlasta 1446-05-05'te var (TDV: 8 Safer 850 / 5 Mayıs 1446'da Manisa'dan yola çıkış) — atlas maddesinin 'tahta dönüş' ifadesi TDV'nin 'Ağustos sonlarında Edirne'ye ulaşıp tahta geçti' anlatımıyla ay düzeyinde farklıdır; atlasa dokunulmadı. yayin_adayi false (sayfa numarası belirsiz, yorum ikinci elden, olay günü ile TDV tahta dönüş zamanı arasında fark). Kaynak tipi: TDV + hakemli makale (Nosyon).",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-mehmed2",
+  "tur": "kimdir",
+  "baslik": "II. Mehmed (Fâtih) kimdir? İki saltanat, İstanbul'un fethi, sefer yolunda ölüm",
+  "olay": [
+   "1451-02-18|II. Murad'ın vefatı ve II. Mehmed'in ikinci cülûsu",
+   "1481-05-03|Fatih'in ölümü — Cem Sultan olayı"
+  ],
+  "kisa": "II. Murad'ın oğlu Mehmed 12 yaşında ilk kez, 18 Şubat 1451'de 19 yaşında ikinci kez tahta çıktı; İstanbul'u 1453'te alıp 3 Mayıs 1481'de sefer yolunda öldü.",
+  "metin": "30 Mart 1432'de Edirne'de doğdu; II. Murad'ın dördüncü oğludur. Babası 1444'te tahttan çekilip onu 'kaymakam ederek' tahta oturttu (ilk saltanat Ağustos 1444-Ağustos 1446); sonra II. Murad döndü. Babasının ölümü üzerine 18 Şubat 1451'de (16 Muharrem 855) ikinci kez tahta çıktı. 6 Nisan-29 Mayıs 1453'te 54 gün süren kuşatmayla İstanbul'u aldı; TDV bu olayı Osmanlı Devleti'nin kesin kuruluşu sayar. Sonra Sırbistan (1459), Mora (1460), Trabzon (1461), Bosna (1463) ve Kefe'yi (6 Haziran 1475) Osmanlı ülkesine kattı; Otlukbeli'nde Uzun Hasan'ı yendi (11 Ağustos 1473), Venedik'le 25 Ocak 1479'da barış yaptı. 1480'de Rodos kuşatması başarısız oldu, Otranto alındı. Yeni bir sefer için Üsküdar'a geçtikten sonra Hünkârçayırı'nda 3 Mayıs 1481'de (4 Rebîülevvel 886) öldü; ölüm sebebi nikris hastalığına bağlanır. Yerine II. Bayezid geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi, 'Mehmed II' maddesi (Halil İnalcık), https://islamansiklopedisi.org.tr/mehmed-ii — doğum, 1444 kaymakamlık, 16 Muharrem 855 (18 Şubat 1451) cülûsu, 1453 muhasarası, Otlukbeli, Kefe, 1479 antlaşması, Rodos/Otranto ve Hünkârçayırı'ndaki ölüm bölümleri okundu (Chrome ile, tam sayfa metni).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan kartlar: ekokuma_nasil.js nasil-mehmed2 (tartisma; iç siyaset/Iorga), kimdir kartı yok. Atlas günleri TDV ile uyumlu: olaylar_ek5 t:1451-02-18 (TDV 16 Muharrem 855 = 18 Şubat 1451) ve olaylar.js t:1481-05-03 (TDV 4 Rebîülevvel 886 = 3 Mayıs 1481). Halef: TDV Bayezid-ii maddesi (Fâtih'in 3 Mayıs 1481'de ölümü, Bayezid'in 22 Mayıs 1481 divanı). Hicrî-mîlâdî karşılıklar TDV'nin kendi yazdığıdır, ayrıca çevrilmedi. İlk saltanatın bitişi TDV'de 'Ağustos 1446' diye geçer (olaylar 1446-05-05 ile ay farkı atlas tarafından beyanlı; atlasa dokunulmadı). Mora yılı 1460 (TDV 864/1460), Midilli Eylül 1462. Yalnız TDV okundu; ikinci kaynak yok. Kaynak tipi: ansiklopedi (TDV).",
+  "yayin_adayi": false
+ },
+ {
+  "id": "hatirlandi-mehmed2",
+  "tur": "karsi-anlati",
+  "baslik": "Fâtih'in fethi nasıl anlatıldı? Meşveret, Rum ahali ve 'Doğu Roma' tezi",
+  "olay": [
+   "1451-02-18|II. Murad'ın vefatı ve II. Mehmed'in ikinci cülûsu"
+  ],
+  "kisa": "İstanbul'un fethi kararı iki bağımsız çağdaş kaynakta (Tâcîzâde Câfer Çelebi, Kritovulos) ayrı ayrı anlatılır; ama fetihten sonraki imparatorluk yorumu Iorga'dan İnalcık'a değişir.",
+  "metin": "Fetih öncesi Edirne'deki büyük meşveret meclisini TDV'nin müellifi Halil İnalcık iki bağımsız kaynaktan aktarır: Osmanlı tarafında Tâcîzâde Câfer Çelebi (s. 6-8), Bizanslı tarihçi Kritovulos (s. 25-37). İkisine göre padişah gazâ geleneğini ve İstanbul'un devlet güvenliğini tehdit ettiğini öne sürmüş, savaş yanlıları coşmuş, surların sağlamlığını hatırlatan ihtiyatlı vezirler çoğunluğa uymuştur. Bizans tarafından Ducas, halkın 'Latin külâhı görmektense Türk sarığı görmek evlâdır' sözünü kaydeder; Rûhî'ye göre ise Rumları savaşa 'Frenk kâfirleri' zorlamıştır. Modern tarafta Iorga imparatorluğu 'canlanmış Doğu Roma' sayar; İnalcık bu görüşü yanlış bulur, Fâtih'i dünya imparatorluğu fikrini taşıyan, kurucu bir devlet adamı olarak anlatır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi, 'Mehmed II' (Halil İnalcık), https://islamansiklopedisi.org.tr/mehmed-ii — meşveret bölümü (Tâcîzâde, Kritovulos), Rum ahali ve Ducas/Rûhî/Iorga bölümleri okundu. İKİNCİ KAYNAK: OKUNMADI (hakemli makale açılıp okunamadı; yalnız DergiPark arama özeti görüldü).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan kartlar: nasil-mehmed2 (tartisma: vergi, akçe, ulema; Iorga bir cümle). Burada farklı açı: fetih kararının çağdaş anlatıcıları ve Rum ahali. Tek kaynak TDV; Tâcîzâde, Kritovulos, Ducas ve Rûhî doğrudan okunmadı, İnalcık'ın aktarımıdır. Hakemli ikinci makale okunamadığından yayin_adayi false. Kritovulos/Ducas sayfa numaraları TDV'nin verdiğidir. Kaynak tipi: ansiklopedi (TDV) - tarihyazımı.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-bayezid2",
+  "tur": "kimdir",
+  "baslik": "II. Bayezid (Velî) kimdir? Cem'le taht savaşı, barışçı politika, yeniçerilerin indirdiği padişah",
+  "olay": [
+   "1481-05-22|II. Bayezid'in İstanbul'da cülûsu",
+   "1512-06-10|II. Bayezid'in Dimetoka yolunda ölümü"
+  ],
+  "kisa": "Fâtih'in büyük oğlu Bayezid 22 Mayıs 1481'de tahta çıktı, kardeşi Cem'i yendi ve 24 Nisan 1512'de yeniçeri baskısıyla oğlu Selim'e bıraktığı tahttan sonra 10 Haziran 1512'de öldü.",
+  "metin": "1448'de Dimetoka'da doğdu; Fâtih'in Gülbahar Hatun'dan büyük oğludur, Amasya sancak beyiydi. Fâtih'in 3 Mayıs 1481'deki ölümünden sonra İstanbul'a yetişti; 22 Mayıs 1481'de toplanan Dîvân-ı Hümâyun, Korkut'un saltanatı babasına bıraktığını ilân etti. Tahtı isteyen kardeşi Cem'i Yenişehir Savaşı'nda (22 Haziran) yendi; Cem 29 Temmuz 1482'de Rodos şövalyelerine sığındı ve 25 Şubat 1495'te öldü. Bayezid savaştan mümkün olduğunca kaçındı, ama Kili ve Akkirman'ı aldı (1484), 1498'de Venedik'e savaş ilân edip dört yıl süren savaşta Modon ve Koron'u aldı, 1485-1491 Memlük savaşı ise sonuçsuz kaldı. Safevî yayılması ve 1511 Şahkulu isyanı Anadolu'yu sarstı. Oğulları Ahmed, Korkut ve Selim arasındaki taht mücadelesi sonunda yeniçeriler Selim'i destekledi; Bayezid 24 Nisan 1512'de tahtı bıraktı, Dimetoka yolunda 10 Haziran 1512'de Abalar köyünde öldü. Halefi I. Selim'dir.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi, 'Bayezid II' maddesi (Şerafettin Turan), https://islamansiklopedisi.org.tr/bayezid-ii — tam metin okundu: 22 Mayıs 1481 divanı, Cem olayı, Kili/Akkirman 1484, Memlük savaşı, Şahkulu, 24 Nisan 1512, 25 Rebîülevvel 918 (10 Haziran 1512).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan kartlar: nasil-bayezid2 (tartisma: Velî/hoşgörü), supheli-olum-bayezid-ii-1512 (zehir tartışması, tekrar edilmedi). kimdir kartı yoktu. Atlas günleri TDV ile uyumlu: olaylar_ek7 t:1481-05-22 ve t:1512-06-10, olaylar_ek5 t:1512-04-24. Not: TDV metninde Modon (9 Ağustos) ve Koron (15 Ağustos) günleri yılsız verilir; kartta yalnız '1498 ilanı, dört yıllık savaş' yazıldı. Yalnız TDV okundu. Kaynak tipi: ansiklopedi (TDV).",
+  "yayin_adayi": false
+ },
+ {
+  "id": "hatirlandi-bayezid2",
+  "tur": "karsi-anlati",
+  "baslik": "Bayezid'e atfedilen vasiyet ve beşik hikâyesi: kaynaklar neyi doğrular?",
+  "olay": [
+   "1481-05-22|II. Bayezid'in İstanbul'da cülûsu"
+  ],
+  "kisa": "İbn Kemal ve Hezârfen Fâtih'in Cem'e öfkesini ya da Bayezid'i veliaht göstermesini anlatır; Turan'ın TDV maddesi bunları gerçeği yansıtmayan rivayet sayar ve İshak Paşa'nın çağrısına dayanır.",
+  "metin": "İbn Kemal (Tevârîh-i Âl-i Osmân, s. 178) ve Hezârfen Hüseyin (Tenkîhü't-tevârîh, vr. 110b), Fâtih'in Cem'in doğumundan memnun kalmayıp beşiğini tekmelediğini ya da yerine Bayezid'in geçmesini vasiyet ettiğini yazar. Şerafettin Turan bu kayıtların 'gerçeği yansıtmaktan uzak' olduğunu belirtir. Turan'ın bibliyografyasında çağdaş tanıklık olarak Vezir İshak Paşa'nın Bayezid'i saltanata çağıran arîzası da yer alır (Belleten, 1961). Bayezid'in hizmetindeki Cenevizli Antonio Menavino tahtın 1512'de Selim'e devrini yakından anlatır; Venedik elçisi Andrea Gritti 1503'te Korkut'un, Selim'in ve Ahmed'in konumunu ayrı ayrı aktarır. Turan'ın hükmü şudur: Bayezid huzuru isteyen ama bu emeline ulaşamayan, hoşgörüden uzaklaşan ve yönetimi ehil olmayanlara bırakan bir padişahtı.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi, 'Bayezid II' (Şerafettin Turan), https://islamansiklopedisi.org.tr/bayezid-ii — Cem/tahta çıkış bölümü, İbn Kemal-Hezârfen düzeltmesi, Menavino, Gritti ve hüküm paragrafı okundu. İKİNCİ KAYNAK: OKUNMADI (Turan'ın Belleten XXV/97 [1961] ve TD XXIV [1970] makaleleri yalnız TDV bibliyografyasında görüldü, açılıp okunmadı).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan kartlar: nasil-bayezid2 (tartisma; Velî, vakıf iadesi, Gritti/Menavino bir cümle), supheli-olum-bayezid-ii-1512. Burada farklı açı: tahta çıkış rivayetlerinin eleştirisi. İshak Paşa arîzasının varlığı TDV bibliyografyasından (Belleten XXV/97) bilinir; TDV gövdesi İshak Paşa'nın Bayezid'e davetnâme gönderdiğini yazar. Tek kaynak TDV. Belleten/TD makaleleri okunmadığı için yayin_adayi false. Kaynak tipi: ansiklopedi (TDV) - tarihyazımı.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kimdir-selim1",
+  "tur": "kimdir",
+  "baslik": "I. Selim (Yavuz) kimdir? Trabzon sancağından tahta, Çaldıran ve Mercidâbık",
+  "olay": [
+   "1512-04-24|II. Bayezid'in tahttan çekilişi ve Yavuz Sultan Selim'in cülûsu",
+   "1520-09-21|Yavuz Sultan Selim'in Çorlu'da vefatı"
+  ],
+  "kisa": "Yaklaşık 24 yıl Trabzon sancak beyi olan Selim, yeniçerilerin desteğiyle 24 Nisan 1512'de tahta çıktı; Çaldıran (1514) ve Mercidâbık'ı kazanıp 21-22 Eylül 1520 gecesi Çorlu'da öldü.",
+  "metin": "1467-68 ya da (TDV'ye göre daha kuvvetli ihtimalle) 1470'te Amasya'da doğdu; annesi Dulkadıroğlu Alâüddevle'nin kızı Ayşe Hatun'dur. 1487'den 1510'a Trabzon sancak beyiydi; Şah İsmâil'e karşı sınırda savaştı. Babası II. Bayezid'in Ahmed'i tercih ettiğini görünce taht için isyan etti; 1511'de Uğraşdere'de yenilse de yeniçeriler onu destekledi. 7 Safer 918'de (24 Nisan 1512) tahta çıktı. Kardeşi Korkut'u öldürttü, Ahmed'i Yenişehir ovasında yendi (15 Nisan 1513). 23 Ağustos 1514'te Çaldıran'da Şah İsmâil'i top ve tüfekle bozguna uğrattı, Tebriz'e girdi (6 Eylül). Mısır seferinde Mercidâbık'ta Memlük ordusunu dağıttı (24 Ağustos). Sırtındaki ur yüzünden Çorlu'da ilerleyemedi; 8-9 Şevval 926 (21-22 Eylül 1520) gecesi sabaha karşı öldü; ölümü oğlu Süleyman İstanbul'a gelene kadar gizli tutuldu. Halefi Kanunî Süleyman'dır.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi, 'Selim I' maddesi (Feridun Emecen), https://islamansiklopedisi.org.tr/selim-i — ilk ~21.000 karakter (doğum, Trabzon, taht mücadelesi, 7 Safer 918 cülûs, Yenişehir 1513, Çaldıran, Tebriz) ve ölüm bölümü, Mercidâbık paragrafı okundu; maddenin Mısır seferi ortası ve sonrası (~21.000-45.000. karakter arası) okunmadı.",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan kartlar: nasil-selim1 (tartisma), 'kimdir' kartı yoktu. Atlas: olaylar_ek5 t:1512-04-24 TDV ile uyumlu; atlas vefat t:1520-09-21 TDV'nin '21-22 Eylül gecesi'nin ilk günüdür (uyumlu). Mercidâbık yılı bu okumada TDV'de ilgili cümleyle birlikte okunmadı (24 Ağustos; Haydar Çelebi'ye göre 10 Nisan 1516'da sefere çıkıldığı yazıyor), bu yüzden metne yıl yazılmadı; atlasın Mercidâbık maddesiyle ayrıca eşlenmeli. Halef Süleyman: TDV ölümün Süleyman'ın Manisa'dan gelişine kadar gizli tutulduğunu yazar; 'halef' bu bağlamdan alındı, sonraki tahta çıkış günü okunmadı. Yalnız TDV. Kaynak tipi: ansiklopedi (TDV).",
+  "yayin_adayi": false
+ },
+ {
+  "id": "hatirlandi-selim1",
+  "tur": "karsi-anlati",
+  "baslik": "Yavuz'un seferleri kimin kaleminden? Haydar Çelebi'nin günlüğü, Feridun Bey, Bitlisî ve İbn İyâs",
+  "olay": [
+   "1512-04-24|II. Bayezid'in tahttan çekilişi ve Yavuz Sultan Selim'in cülûsu"
+  ],
+  "kisa": "Selim'in saltanatı gündelik tutulan bir sefer günlüğü, divan münşeatı ve Memlük tarihçisi sayesinde bilinir; TDV bu kaynakların hangisinin neyi söylediğini ayırır.",
+  "metin": "Yavuz Sultan Selim'in İstanbul-Edirne yıllarını en ayrıntılı veren kaynak Haydar Çelebi'nin Rûznâme'sidir: Selim 11 Temmuz 1515'ten 10 Eylül 1515'e İstanbul'da, 17 Eylül 1515'ten 10 Nisan 1516'ya Edirne'de kaldı; günlük işleri buradan izlenir. İran seferinin yazışmaları Feridun Bey'in Münşeât'ındadır: İzmit'ten Şah İsmâil'e giden mektup, İsmâil'in cevabı. Mısır seferinde Memlük tarihçisi İbn İyâs (Bedâʾiʿu'z-zühûr, V, 127-128) Tomanbay'a Mısır'dan Şam'a kadar idarenin bırakılması teklifini yazar; İdrîs-i Bitlisî ise Selimşahnâme'de (s. 328) Tomanbay'dan itaat istendiğini yazar. Mercidâbık'ta (24 Ağustos) Selim'in askere hitabı Haydar Çelebi'ye (s. 479), esirlerin huzurunda boyun vurdurulması Feridun Bey'e (s. 451) dayanır; Kansu Gavri'nin Halep'te defni ve ruhuna dua okutulması aynı paragrafta yer alır: merhamet ve gözdağı aynı anlatıda durur.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: TDV İslâm Ansiklopedisi, 'Selim I' (Feridun Emecen), https://islamansiklopedisi.org.tr/selim-i — Haydar Çelebi Rûznâme paragrafı, Feridun Bey/İbn İyâs/Bitlisî atıfları ve Mercidâbık paragrafı okundu. İKİNCİ KAYNAK: OKUNMADI (DergiPark 'Selimnâme' aramasında Esra Yördem, Halim Yar, Ömer Anıl Düşmez gibi makalelerin yalnız özet kaydı görüldü; hiçbiri açılıp okunmadı).",
+  "ic_not": "PADİŞAH KARTI 23.12 (Emre emri, UMIT): Bakılan kartlar: nasil-selim1 (tartisma: kan dökücü mü adil mi, 40.000, hilâfet) — tekrar edilmedi. İbn İyâs-Bitlisî karşılaştırmasında Tomanbay'ın vezir ve kazaskerlerle tartışması TDV'nin özetidir; kaynakların kendisi okunmadı. yayin_adayi false. Kaynak tipi: ansiklopedi (TDV) - tarihyazımı.",
+  "yayin_adayi": false
+ }
+];
