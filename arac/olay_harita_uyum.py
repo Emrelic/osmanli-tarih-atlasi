@@ -144,6 +144,18 @@ def main():
     for x in gerekli:
         if x not in donemler and hmap.get(x) in donemler:
             donemler[x] = donemler[hmap[x]]
+    if "osmanli" in gerekli:
+        # EMRELIC bulgusu: Osmanlı sınırı devletler_harita.js'te değil, data/donemler.js petek sisteminde (`o` gövdesi)
+        yo = os.path.join(a.veri, "donemler.js")
+        if os.path.exists(yo):
+            ho = open(yo, encoding="utf-8").read()
+            h2 = (E.blok(ho, "PARCALAR"), E.blok(ho, "PARCA_HALKA"))
+            dn = E.blok(ho, "DONEMLER")
+            del ho
+            donemler["osmanli"] = sorted(({"f": d["f"], "t": d["t"], "g": d.get("o"), "_h": h2} for d in dn),
+                                         key=lambda p: p["f"])
+        else:
+            print("UYARI: %s yok; Osmanlı ölçülemez (önce: py arac/kodla.py coz-c data data/donemler.js donem)" % yo)
     onbellek = {}
 
     def govde(did, gun):
@@ -153,14 +165,22 @@ def main():
             if p["f"] <= g < p["t"]:
                 key = (did, k)
                 if key not in onbellek:
-                    polys = E.govde(p.get("g"), par, ph)
+                    h = p.get("_h") or (par, ph)        # Osmanlı: donemler.js'in kendi PARCALAR havuzu
+                    polys = E.govde(p.get("g"), h[0], h[1])
                     onbellek[key] = unary_union(polys) if polys else None
                 return k, onbellek[key]
         return None
 
     def sinirlar(did, gun):
         """gun ±pencere içindeki dönem sınır tarihleri (f/t), gunun en yakınından başlayarak."""
-        lo, hi = gun - datetime.timedelta(days=a.pencere), gun + datetime.timedelta(days=a.pencere)
+        try:                                    # EMRELIC yaması: yıl ~1'de date OverflowError
+            lo = gun - datetime.timedelta(days=a.pencere)
+        except OverflowError:
+            lo = datetime.date.min
+        try:
+            hi = gun + datetime.timedelta(days=a.pencere)
+        except OverflowError:
+            hi = datetime.date.max
         ks = set()
         for p in donemler.get(did, []):
             for key in ("f", "t"):
@@ -171,7 +191,8 @@ def main():
 
     def degisim(did, sinir):
         """sinir günündeki geçiş: (alan_farki, fark_geom, durum) ya da None."""
-        b0, b1 = govde(did, sinir - datetime.timedelta(days=1)), govde(did, sinir)
+        b0 = govde(did, (sinir - datetime.timedelta(days=1)) if sinir > datetime.date.min else sinir)
+        b1 = govde(did, sinir)
         if b0 is None and b1 is None:
             return None
         if b0 is None or b1 is None:
@@ -236,7 +257,8 @@ def main():
         bulgular = []
         for did in adaylar:
             ters = {"artis": "azalis", "azalis": "artis", "degisim": "degisim"}
-            bek = beklenen if did == dev else ters[beklenen]
+            # `devlet` __BOSLUK__ gibi yer tutucuysa (Sicilya 440): taraflar kayıp tarafı doğrudan gösterir, ters çevrilmez
+            bek = beklenen if (did == dev or str(dev).startswith("__")) else ters[beklenen]
             for sn in sinirlar(did, gun):          # öneri 3: pencerenin TÜM sınırları gezilir
                 d = degisim(did, sn)
                 if d is None:

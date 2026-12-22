@@ -1,0 +1,1114 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR[0]	m-007851	1299-01	osmanli	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+OLAYLAR[1]	m-008136	1326-04-06	osmanli		degisim	352	0	0	ad:Bursa	UYUMLU	osmanli: gövde değişti
+OLAYLAR[2]	m-008193	1331-03-02	osmanli		degisim	432	0	0	ad:İznik	UYUMLU	osmanli: gövde değişti
+OLAYLAR[3]	m-008256	1337-01-01	osmanli		degisim	1070	0	0	ad:İzmit	UYUMLU	osmanli: gövde değişti
+OLAYLAR[4]	m-008488	1352-03-01	osmanli		degisim	151	0	0	ad:Çimpe	UYUMLU	osmanli: gövde değişti
+OLAYLAR[6]	m-008587	1361-05-05	osmanli		degisim	4204	0	0	ad:Edirne, Havsa, Kumçiftliği, La	UYUMLU	osmanli: gövde değişti
+OLAYLAR[14]	m-009724	1453-05-29	osmanli		degisim	6090	0	0	ad:İstanbul	UYUMLU	osmanli: gövde değişti
+OLAYLAR[15]	m-009833	1461-08-15	osmanli		degisim	8823	0	0	ad:Trabzon	UYUMLU	osmanli: gövde değişti
+OLAYLAR[17]	m-009979	1473-01-01	osmanli		degisim	2871	0	0	ad:Silifke, İçel	UYUMLU	osmanli: gövde değişti
+OLAYLAR[18]	m-010005	1475-06-06	osmanli		degisim	30803	0	0	ad:Kefe, Kırım	UYUMLU	osmanli: gövde değişti
+OLAYLAR[22]	m-010641	1517-01-22	osmanli		degisim	59335	2	0	ad:Kahire	UYUMLU (±2 gün)	osmanli: gövde değişti
+OLAYLAR[24]	m-010738	1521-08-29	osmanli		degisim	3469	0	0	ad:Belgrad	UYUMLU	osmanli: gövde değişti
+OLAYLAR[25]	m-010758	1522-12-21	osmanli		degisim	1950	0	0	ad:Rodos	UYUMLU	osmanli: gövde değişti
+OLAYLAR[28]	m-010947	1534-11-28	osmanli		degisim	165178	0	0	ad:Bağdat	UYUMLU	osmanli: gövde değişti
+OLAYLAR[30]	m-011075	1541-08-29	osmanli		degisim	12281	0	0	ad:Aquincum-Óbuda-Pest	UYUMLU	osmanli: gövde değişti
+OLAYLAR[31]	m-011279	1555-05-29	osmanli	antlasma	degisim	7	0	746	ad:Amasya	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR[33]	m-011536	1571-08-01	osmanli		degisim	1751	0	0	ad:Magosa	UYUMLU	osmanli: gövde değişti
+OLAYLAR[38]	m-012719	1669-09-06	osmanli		degisim	3319	0	0	ad:Kandiye, Girit	UYUMLU	osmanli: gövde değişti
+OLAYLAR[39]	m-012977	1692-01-01	osmanli		degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR[40]	m-013233	1715-01-01	osmanli		degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR[41]	m-012744	1672-10-18	osmanli	antlasma	degisim	1	0	202	yer_kon	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR[43]	m-013049	1699-01-26	osmanli	antlasma	degisim	-42612	0	25	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR[46]	m-013536	1739-09-18	osmanli	antlasma	degisim	-12335	0	0	ad:Belgrad	UYUMLU	osmanli: gövde değişti
+OLAYLAR[48]	m-013887	1774-07-21	osmanli	antlasma	degisim	-13556	0	27	ad:Küçük Kaynarca, Dobruca	UYUMLU	osmanli: gövde değişti
+OLAYLAR[49]	m-014021	1783-04-19	osmanli		degisim	24937	0	201	ad:Kırım	UYUMLU	osmanli: gövde değişti
+OLAYLAR[52]	m-014342	1798-07-01	osmanli	savas	degisim	0			ad:Mısır	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR[64]	m-016221	1881-05-12	osmanli	isgal	degisim	-1381	0	362	ad:Tunus / İstanbul	UYUMSUZ	osmanli: değişim olay yerinden 362 km uzakta
+OLAYLAR[65]	m-016253	1882-09-13	osmanli	isgal	degisim	-40	-6	370	ad:Mısır	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR[68]	m-016907	1913-05-30	osmanli		degisim	-75327	0	1478	ad:Londra	UYUMSUZ	osmanli: değişim olay yerinden 1478 km uzakta
+OLAYLAR[76]	m-017710	1922-09-09	osmanli	savas	degisim	0			ad:İzmir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR[77]	m-017718	1922-11-01	osmanli	taht	degisim	0			ad:Ankara / İstanbul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR[78]	m-017740	1923-07-24	osmanli	antlasma	degisim	-6577	0	123	ad:Edirne	UYUMLU	osmanli: gövde değişti
+OLAYLAR[79]	m-017756	1923-10-29	osmanli	kurulus	degisim	-35	0	329	ad:Ankara	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK[0]	m-007867	1300-01-01	osmanli		degisim	118	0	0	ad:Köprühisar (Yenişehir)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[1]	m-007902	1302-08-01	osmanli	savas	degisim	439	0	4	ad:İznik, Marmaracık	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[2]	m-008015	1313-01-01	osmanli		degisim	165	0	0	ad:Harmankaya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[4]	m-008107	1324-01-01	osmanli		degisim	1783	0	0	ad:Akyazı, İmralı Adası	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[6]	m-008130	1326-01-01	osmanli		degisim	3301	0	0	ad:Kandıra, Kocaeli yarımadasının	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[7]	m-008150	1328-01-01	osmanli		degisim	1059	0	0	ad:Aydos Kalesi, Samandıra, Karta	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[9]	m-008131	1326-01-01	osmanli		degisim	3301	0	0	ad:Yalova	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[10]	m-008220	1334-01-01	osmanli		degisim	5898	0	0	ad:Gemlik (Kios)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[11]	m-008511	1354-08-01	osmanli		degisim	38451	0	0	ad:Ankara	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[12]	m-008570	1360-01-01	osmanli		degisim	5300	0	0	ad:Çorlu, Lüleburgaz, Babaeski, K	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[14]	m-008695	1372-06-01	osmanli		degisim	15661	0	0	ad:Filibe (Plovdiv), Eski Zağra (	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[15]	m-008882	1388-01-01	osmanli		degisim	19340	0	0	ad:Şumnu, Rusçuk, Tuna kıyısı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[16]	m-008816	1383-09-19	osmanli		degisim	6127	0	0	ad:Serez, Gevgili (Gevgelija), Kı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[17]	m-008843	1385-09-01	osmanli		degisim	6536	0	0	ad:Sofya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[18]	m-008845	1386-01-01	osmanli		degisim	8804	0	0	ad:Niş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[19]	m-008874	1387-04-09	osmanli		degisim	5539	0	0	ad:Selanik, Lanzaka (Lagkadas), P	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[21]	m-008773	1381-01-01	osmanli		degisim	12010	0	0	ad:Kütahya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[22]	m-008784	1381-06-01	osmanli		degisim	17508	0	42	ad:Isparta	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[23]	m-008905	1390-01-01	osmanli		degisim	56860	0	0	ad:Manisa (Saruhan), Aydın-Ayasul	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[24]	m-008985	1395-01-01	osmanli		degisim	6955	0	32	ad:Niğbolu	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[25]	m-008938	1392-01-01	osmanli		degisim	15574	0	0	ad:Antalya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[26]	m-008950	1392-11-01	osmanli		degisim	28760	0	0	ad:Kastamonu, Çankırı, Bartın, Sa	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[27]	m-008946	1392-01-06	osmanli		degisim	2836	0	0	ad:Üsküp	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[28]	m-008960	1393-06-17	osmanli		degisim	17974	0	0	ad:Tırnova, Plevne, Lofça, Gabrov	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[29]	m-008961	1393-06-17	osmanli		degisim	17974	0	0	ad:Lofça (Loveč)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[30]	m-008966	1393-09-01	osmanli		degisim	23649	0	0	ad:Silistre	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[31]	m-008968	1394-01-01	osmanli		degisim	18264	0	0	ad:Tırhala	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[32]	m-009016	1396-10-01	osmanli		degisim	7512	0	0	ad:Vidin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[33]	m-009025	1397-07-01	osmanli		degisim	54683	0	0	ad:Konya, Karaman	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[34]	m-009033	1398-07-01	osmanli		degisim	2685	0	0	ad:Samsun, Canik	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[35]	m-009049	1399-09-01	osmanli		degisim	22522	0	0	ad:Malatya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[36]	m-009055	1400-01-01	osmanli		degisim	-15347	0	0	ad:Malatya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[37]	m-009419	1425-06-01	osmanli		degisim	11901	0	0	ad:Aydın	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[38]	m-009471	1430-03-29	osmanli		degisim	2996	0	0	ad:Selanik	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[39]	m-009475	1430-10-09	osmanli		degisim	6315	0	0	ad:Yanya (Epir)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[40]	m-009772	1456-06-04	osmanli		degisim	6769	0	0	ad:Atina	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[41]	m-009808	1459-06-20	osmanli		degisim	22894	0	0	ad:Semendire	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[42]	m-009821	1460-05-29	osmanli		degisim	9595	0	0	ad:Mora (Tripoliçe)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[43]	m-009831	1461-06-01	osmanli		degisim	44659	0	0	ad:Sinop	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[44]	m-009854	1463-06-01	osmanli		degisim	9736	0	60	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[45]	m-009908	1468-01-01	osmanli		degisim	66625	0	0	ad:Konya, Karaman, Niğde, Ermenek	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[46]	m-009951	1471-01-01	osmanli		degisim	7212	0	0	ad:Alanya, Anamur, Silifke	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[47]	m-009947	1470-07-12	osmanli		degisim	3772	0	0	ad:Eğriboz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[48]	m-010070	1479-01-25	osmanli	antlasma	degisim	2106	0	32	ad:İstanbul	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[49]	m-010088	1480-08-11	osmanli	savas	degisim	1283	0	0	ad:Otranto, İtalya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[50]	m-010107	1481-09-10	osmanli		degisim	-1283	0	0	ad:Otranto, İtalya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[51]	m-010354	1500-08-09	osmanli		degisim	355	0	13	ad:Modon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[52]	m-010370	1501-08-17	osmanli		degisim	1672	0	0	ad:Draç, Arnavutluk kıyısı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[53]	m-010587	1515-09-15	osmanli		degisim	5318	0	41	ad:Diyarbakır, Mardin, Erzurum, B	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[54]	m-010812	1526-07-27	osmanli		degisim	4448	0	0	ad:Varadin (Petrovaradin)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[55]	m-010817	1526-09-01	osmanli		degisim	14607	0	83	ad:Aquincum-Óbuda-Pest	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[56]	m-010821	1526-11-10	osmanli		degisim	-76	0	85	ad:İstolni Belgrad (Székesfehérvá	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[58]	m-010873	1530-01-01	osmanli		degisim	1	0	243	ad:Estergon (Esztergom), Segedin 	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK[59]	m-010894	1532-01-01	osmanli		degisim	-5338	0	18	ad:Peçuy (Pécs)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[60]	m-011200	1551-08-15	osmanli		degisim	334150	0	0	ad:Trablus, Derne	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[61]	m-011221	1552-07-27	osmanli		degisim	5145	0	0	ad:Temeşvar	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[62]	m-011590	1574-08-25	osmanli		degisim	149616	0	9	ad:Tunus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[63]	m-011960	1600-10-20	osmanli		degisim	4113	0	0	ad:Kanije, Macaristan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[65]	m-012653	1663-09-24	osmanli		degisim	10033	0	0	ad:Uyvar (Slovakya), Nitra (Nyitr	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[66]	m-013238	1715-07-01	osmanli		degisim	14708	0	1013	ad:Mora	UYUMSUZ	osmanli: değişim olay yerinden 1013 km uzakta
+OLAYLAR_EK[67]	m-013269	1717-08-18	osmanli		degisim	-23276	0	0	ad:Belgrad	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[68]	m-014088	1788-12-17	osmanli		degisim	0			ad:Özi (Oçakov)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[69]	m-014665	1812-05-28	osmanli	antlasma	degisim	-28239	0	180	ad:Bükreş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[71]	m-015097	1830-10-17	osmanli		degisim	-23376	0	0	ad:Belgrad	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[72]	m-016155	1878-06-04	osmanli		degisim	-9104	0	0	ad:Lefkoşa	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[73]	m-016228	1881-07-02	osmanli		degisim	-18089	0	0	ad:Tırhala	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[74]	m-016334	1885-09-18	osmanli		degisim	486	0	21	ad:Filibe	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[76]	m-016569	1898-12-22	osmanli		degisim	-8484	0	0	ad:Girit (Resmo)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[77]	m-016739	1908-10-05	osmanli		degisim	-57450	0	53	ad:Sofya, Saraybosna	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[78]	m-016918	1913-07-21	osmanli		degisim	354	0	6	ad:Edirne	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[79]	m-017122	1916-04-29	osmanli	savas	degisim	17930	0	0	ad:Kût el-Amâre	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[80]	m-017191	1917-03-11	osmanli		degisim	-121252	0	0	ad:Bağdat, Kızılrubat	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[81]	m-017253	1917-12-09	osmanli		degisim	-1105	0	8724	ad:Kudüs	UYUMSUZ	osmanli: değişim olay yerinden 8724 km uzakta
+OLAYLAR_EK[82]	m-017341	1918-10-01	osmanli		degisim	-71609	0	0	ad:Şam	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[83]	m-017434	1919-01-10	osmanli		degisim	-0	0	2218	ad:Medine	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK[84]	m-017462	1919-05-15	osmanli	savas	degisim	-9928	-15	1258	ad:İzmir	UYUMSUZ	osmanli: değişim olay yerinden 1258 km uzakta
+OLAYLAR_EK[85]	m-017535	1920-03-16	osmanli	isgal	degisim	0			ad:İstanbul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[87]	m-008091	1321-04-01	osmanli		degisim	396	0	0	ad:Mudanya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[90]	m-008581	1361-01-01	osmanli		degisim	4446	0	0	ad:Dimetoka, Kuleli Burgaz (Pythi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[91]	m-008536	1357-01-01	osmanli		degisim	5892	0	0	ad:Malkara	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[92]	m-008629	1366-08-01	osmanli		degisim	-1082	0	0	ad:Gelibolu, Bolayır, Maydos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[93]	m-008727	1376-09-01	osmanli		degisim	1081	0	0	ad:Gelibolu, Bolayır, Maydos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[94]	m-008701	1373-05-01	osmanli		degisim	0			ad:İstanbul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[96]	m-008984	1394-10-10	osmanli	savas	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[98]	m-009141	1403-06-01	osmanli	antlasma	degisim	0			ad:Gelibolu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[102]	m-009399	1423-09-14	osmanli		degisim	0			ad:Selanik	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[103]	m-009448	1429-01-01	osmanli		degisim	39509	0	0	ad:Kütahya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[104]	m-009562	1439-08-27	osmanli		degisim	22210	0	0	ad:Semendire	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK[107]	m-009608	1444-06-12	osmanli	antlasma	degisim	0			ad:Edirne	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK[108]	m-009612	1444-08-15	osmanli		degisim	-33586	0	0	ad:Semendire	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[38]	m-009771	1456-06-01	osmanli	vassal	degisim	-154	0	68	ad:Boğdan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[39]	m-009807	1459-03-07	osmanli	vassal	degisim	-0	0		ad:Dubrovnik, Mliyet (Mljet)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK2[40]	m-009846	1462-06-01	osmanli		degisim	-250	0	32	ad:Bükreş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[55]	m-011650	1578-08-09	osmanli	savas	degisim	21681	0	25	ad:Ardahan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[56]	m-011729	1583-05-09	osmanli	savas	degisim	0			ad:Şamahı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK2[57]	m-011753	1585-09-25	osmanli		degisim	33335	0	0	ad:Tebriz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[58]	m-011802	1590-03-21	osmanli	antlasma	degisim	22294	0	770	ad:İstanbul	UYUMSUZ	osmanli: değişim olay yerinden 770 km uzakta
+OLAYLAR_EK2[60]	m-012120	1612-11-20	osmanli	antlasma	degisim	0			ad:İstanbul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK2[61]	m-015343	1842-01-01	osmanli		degisim	927	0	0	ad:Deyrülkamer (Dayr al-Kamer)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[62]	m-015494	1850-01-01	osmanli		degisim	4513	0	0	ad:Ba'lebek (Baalbek)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK2[63]	m-017072	1915-07-11	osmanli		degisim	1196	0	0	ad:Deyrülkamer (Dayr al-Kamer)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[2]	m-009135	1403-02-01	osmanli	antlasma	degisim	0			ad:Ahtapolu (Ahtopol)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK3[3]	m-009142	1403-06-15	osmanli	antlasma	degisim	0			ad:Gelibolu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK3[7]	m-009234	1410-05-06	osmanli	savas	degisim	0			ad:Bursa, Ankara	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK3[9]	m-009251	1411-02-17	osmanli	taht	degisim	0			ad:Edirne	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK3[14]	m-012834	1683-10-09	osmanli	savas	degisim	-2022	18	0	ad:Estergon	UYUMLU (±18 gün)	osmanli: gövde değişti
+OLAYLAR_EK3[18]	m-012863	1685-08-19	osmanli		degisim	-3982	0	0	ad:Uyvar	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[19]	m-012867	1685-10-15	osmanli		degisim	83	0	48	ad:Varad (Oradea)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[20]	m-012877	1686-09-02	osmanli		degisim	-11161	0	0	ad:Aquincum-Óbuda-Pest	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[21]	m-012896	1687-08-12	osmanli	savas	degisim	-10310	25	5	ad:Mohaç	UYUMLU (±25 gün)	osmanli: gövde değişti
+OLAYLAR_EK3[22]	m-012901	1687-09-26	osmanli		degisim	-10021	3	0	ad:Atina, Akropolis	UYUMLU (±3 gün)	osmanli: gövde değişti
+OLAYLAR_EK3[24]	m-012921	1688-09-06	osmanli		degisim	-2159	0	0	ad:Belgrad	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[25]	m-012942	1689-09-24	osmanli		degisim	-15152	0	0	ad:Niş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[26]	m-012935	1689-08-01	osmanli		degisim	-3275	0	0	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[27]	m-012944	1689-10-25	osmanli		degisim	-939	0	0	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[28]	m-012957	1690-09-27	osmanli		degisim	20939	0	0	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[29]	m-012958	1690-10-01	osmanli		degisim	930	0	0	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[30]	m-012959	1690-10-08	osmanli		degisim	2296	0	0	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[32]	m-012997	1694-09-21	osmanli		degisim	-1730	0	0	ad:Sakız	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[34]	m-013009	1695-02-22	osmanli		degisim	765	0	0	ad:Sakız	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK3[35]	m-013014	1695-09-22	osmanli	savas	degisim	568	-14	17	yer_kon	UYUMLU (±14 gün)	osmanli: gövde değişti
+OLAYLAR_EK3[36]	m-013021	1696-07-19	osmanli		degisim	-23379	18	0	ad:Azak	UYUMLU (±18 gün)	osmanli: gövde değişti
+OLAYLAR_EK4[8]	m-014652	1811-10-01	osmanli		degisim	15	0	121	ad:Yenbu, Hicaz	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK4[10]	m-014677	1812-12-03	osmanli		degisim	-200	0	90	ad:Medine	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[11]	m-014690	1813-01-23	osmanli		degisim	-25111	0	33	ad:Mekke	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[16]	m-014828	1818-09-09	osmanli		degisim	451	0	773	ad:Dir'iye (Necid)	UYUMSUZ	osmanli: değişim olay yerinden 773 km uzakta
+OLAYLAR_EK4[18]	m-014861	1820-11-01	osmanli		degisim	0			ad:Dongola	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK4[19]	m-014864	1820-12-04	osmanli		degisim	-392	0	1056	ad:Merevî	UYUMSUZ	osmanli: değişim olay yerinden 1056 km uzakta
+OLAYLAR_EK4[21]	m-014892	1821-08-19	osmanli		degisim	0	0	3505	ad:Kordofan (Ubeyyid)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK4[26]	m-014957	1825-06-22	osmanli		degisim	-123	0	41	ad:Tripoliçe, Mora	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[27]	m-014984	1826-04-22	osmanli	kusatma	degisim	2917	0	1	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[28]	m-015007	1827-06-05	osmanli		degisim	1803	0	0	ad:Atina	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[29]	m-015009	1827-07-06	osmanli		degisim	0			ad:Londra	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK4[30]	m-015041	1828-08-06	osmanli	antlasma	degisim	0			ad:İskenderiye	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK4[31]	m-015044	1828-10-05	osmanli		degisim	-264	0	1251	ad:Mora	UYUMSUZ	osmanli: değişim olay yerinden 1251 km uzakta
+OLAYLAR_EK4[32]	m-015099	1830-11-01	osmanli		degisim	-8302	0	0	ad:Girit (Resmo)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[33]	m-015125	1831-10-31	osmanli	savas	degisim	-6133	0	0	ad:Gazze	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[35]	m-015137	1832-05-27	osmanli		degisim	-2155	0	0	ad:Akkâ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[36]	m-015141	1832-06-16	osmanli		degisim	-10945	0	0	ad:Şam	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[37]	m-015145	1832-07-15	osmanli		degisim	-9345	0	0	ad:Halep	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[39]	m-015148	1832-07-29	osmanli	savas	degisim	-18242	0	0	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[40]	m-015151	1832-09-13	osmanli	savas	degisim	-9276	0	0	ad:Mersin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[41]	m-015158	1833-01-01	osmanli		degisim	-11465	0	0	ad:Maraş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[42]	m-015159	1833-01-01	osmanli		degisim	-11465	0	0	ad:Karahisâr-ı Sâhib (Afyon)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[43]	m-015152	1832-09-13	osmanli		degisim	-9276	0	0	ad:Ereğli (Konya)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[44]	m-015199	1834-08-01	osmanli		degisim	4244	0	0	ad:Maraş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[45]	m-015173	1833-06-15	osmanli		degisim	16267	0	0	ad:Mersin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[46]	m-015153	1832-11-21	osmanli	savas	degisim	-17503	0	0	ad:Konya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[50]	m-015170	1833-05-06	osmanli	antlasma	degisim	0			ad:Kütahya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK4[59]	m-015289	1839-07-14	osmanli		degisim	0			ad:İskenderiye	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK4[63]	m-015322	1840-10-10	osmanli		degisim	3391	0	0	ad:Beyrut, Trablusşam, Sayda	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[64]	m-015324	1840-11-03	osmanli	savas	degisim	191	0	0	ad:Akkâ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK4[65]	m-015326	1840-11-27	osmanli	antlasma	degisim	1893	0	518	ad:İskenderiye	UYUMSUZ	osmanli: değişim olay yerinden 518 km uzakta
+OLAYLAR_EK4[66]	m-015334	1841-02-25	osmanli		degisim	108123	0	0	ad:Halep	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[6]	m-007745	1288-01-01	osmanli		degisim	5736	0	0	ad:Karacahisar, Eskişehir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[7]	m-007853	1299-01-01	osmanli		degisim	1177	0	0	ad:Bilecik, Yarhisar	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[9]	m-007906	1303-01-01	osmanli	savas	degisim	1485	0	0	ad:Dimbos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[10]	m-007922	1304-01-01	osmanli		degisim	1390	0	0	ad:Leblebicihisar	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[11]	m-007932	1305-01-01	osmanli		degisim	2467	0	0	ad:Karaçepüş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[13]	m-008175	1329-06-01	osmanli	savas	degisim	1202	0	0	ad:Gebze	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[14]	m-008216	1333-08-01	osmanli	antlasma	degisim	0			ad:İzmit (Nikomedia)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[15]	m-008361	1345-01-01	osmanli		degisim	22637	0	0	ad:Balıkesir, Bergama, Biga, Çana	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[18]	m-009069	1400-08-01	osmanli		degisim	-4054	0	37	ad:Sivas	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[19]	m-009085	1401-02-01	osmanli		degisim	9438	0	0	ad:Erzincan, Kemah	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[21]	m-009113	1402-08-17	osmanli		degisim	-646002	-20	0	ad:Manisa	UYUMLU (±20 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[23]	m-009119	1402-09-15	osmanli		degisim	0			ad:Karaman, Germiyan, Aydın, Ment	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[24]	m-009121	1402-12-14	osmanli	savas	degisim	0			ad:İzmir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[25]	m-009123	1402-12-20	osmanli		degisim	0			ad:Bursa, Balıkesir (Karesi)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[27]	m-009153	1404-03-01	osmanli	savas	degisim	0			ad:Bursa, Karadeniz Ereğlisi, Aky	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[28]	m-009162	1405-01-01	osmanli	savas	degisim	0			ad:Yenişehir (Bursa)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[29]	m-009181	1406-01-01	osmanli		degisim	0			ad:Ankara	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[30]	m-009208	1408-06-01	osmanli		degisim	0			ad:Sivas	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[31]	m-009232	1410-02-13	osmanli	savas	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[33]	m-009302	1415-06-01	osmanli		degisim	11903	0	0	ad:İzmir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[34]	m-009306	1416-01-01	osmanli	isyan	degisim	3528	0	86	ad:Manisa	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[35]	m-008599	1363-01-01	osmanli		degisim	3518	0	0	ad:Gümülcine (Komotini)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[36]	m-008697	1373-01-01	osmanli		degisim	12461	0	0	ad:Tatarpazarcığı (Pazarcık), İht	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[37]	m-008704	1374-01-01	osmanli		degisim	12383	0	44	ad:Köstendil, Petriç, Nevrokop (G	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[38]	m-008831	1385-01-01	osmanli		degisim	15740	0	0	ad:Manastır (Bitola), Ohri, Maked	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[40]	m-008924	1391-01-01	osmanli		degisim	14810	0	0	ad:Isparta, Burdur, Uluborlu, Eği	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[41]	m-008967	1393-09-01	osmanli		degisim	23649	0	0	ad:Varna	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[44]	m-009331	1419-01-01	osmanli		degisim	35676	0	16	ad:Kayseri, Kırşehir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[45]	m-009392	1423-01-01	osmanli		degisim	15584	0	0	ad:Antalya, Teke ili	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[46]	m-009402	1424-01-01	osmanli		degisim	16889	0	0	ad:Aynaroz (Athos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[47]	m-009426	1427-01-01	osmanli		degisim	2907	0	0	ad:Niksar, Canik	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[48]	m-009657	1449-01-01	osmanli		degisim	5135	0	0	ad:Arta, Preveze, Epir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[49]	m-009796	1458-05-01	osmanli		degisim	6440	0	0	ad:Balyabadra (Patras)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[50]	m-009809	1459-06-20	osmanli		degisim	22894	0	0	ad:Amasra, Bartın	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[51]	m-010059	1479-01-01	osmanli		degisim	1097	0	0	ad:Taman, Kerç Boğazı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[52]	m-010620	1516-09-26	osmanli		degisim	2398	0	0	ad:Trablusşam (Trablus, Lübnan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[53]	m-010629	1516-12-28	osmanli		degisim	3001	0	0	ad:Amman	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[54]	m-010645	1517-01-24	osmanli		degisim	59335	0	0	ad:Süveyş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[62]	m-010612	1516-08-24	osmanli		degisim	142075	0	0	ad:Adana, Çukurova	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[66]	m-008508	1354-03-02	osmanli		degisim	930	0	0	ad:Gelibolu, Bolayır, Maydos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[73]	m-008959	1393-06-01	osmanli		degisim	27304	0	0	ad:Amasya, Ladik (Amasya), Merzif	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[75]	m-009300	1415-03-01	osmanli	antlasma	degisim	43542	0	37	ad:Konya, Beyşehir, Seydişehir, A	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[76]	m-009318	1417-01-01	osmanli		degisim	8878	0	0	ad:Avlonya (Vlorë), Arnavutluk	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[81]	m-009756	1455-01-01	osmanli		degisim	723	0	0	ad:Bozcaada, İmroz (Gökçeada), Ta	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[82]	m-009759	1455-06-01	osmanli		degisim	11977	0	0	ad:Priştine, Yenipazar (Novi Paza	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[83]	m-009765	1456-01-01	osmanli		degisim	12566	0	0	ad:Peç (Pejë)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[84]	m-009770	1456-01-24	osmanli		degisim	397	0	0	ad:Enez (Meriç ağzı), Semadirek	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[86]	m-009848	1462-09-17	osmanli		degisim	1628	0	0	ad:Midilli (Lesbos), Molova	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[88]	m-009879	1466-01-01	osmanli		degisim	5130	0	0	ad:Mostar	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[93]	m-010054	1478-06-15	osmanli		degisim	3290	0	9	ad:Akçahisar (Kruja)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[97]	m-010114	1482-01-01	osmanli		degisim	-96	0	0	ad:Herseknovi (Herceg Novi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[103]	m-010381	1502-03-01	osmanli		degisim	-158	0	557	ad:Saray (Selitrennoye)	UYUMSUZ	osmanli: değişim olay yerinden 557 km uzakta
+OLAYLAR_EK5[104]	m-010385	1502-12-14	osmanli	antlasma	degisim	-771	18	425	ad:İstanbul	UYUMSUZ	osmanli: değişim olay yerinden 425 km uzakta
+OLAYLAR_EK5[107]	m-010578	1515-05-19	osmanli		degisim	1622	0	0	ad:Kemah (Erzincan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[108]	m-010589	1515-09-19	osmanli		degisim	27137	0	0	ad:Diyarbakır	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[110]	m-010600	1516-03-26	osmanli		degisim	4979	0	0	ad:Harput (Elazığ)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[112]	m-010605	1516-06-20	osmanli		degisim	0			ad:Zebîd (Yemen)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[115]	m-010617	1516-08-28	osmanli		degisim	43759	0	0	ad:Halep	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[117]	m-010621	1516-09-27	osmanli		degisim	59757	0	0	ad:Şam	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[122]	m-010646	1517-01-24	osmanli		degisim	59335	0	0	ad:Kahire, Îmbâbe	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[127]	m-010656	1517-04-13	osmanli	savas	degisim	682242	0	10	ad:Kahire	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[129]	m-010662	1517-05-19	osmanli		degisim	19844	0	0	ad:İskenderiye, Reşîd, Dimyat, Te	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[130]	m-010664	1517-07-06	osmanli		degisim	154535	0	34	ad:Mekke	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[136]	m-010564	1514-09-06	osmanli		degisim	20158	0	0	ad:Tebriz, Refahiye	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[137]	m-010580	1515-06-13	osmanli	savas	degisim	-148	0	85	ad:Elbistan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[138]	m-010671	1518-01-01	osmanli	fetih	degisim	9737	0	0	ad:Erzurum	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[140]	m-010693	1519-09-01	osmanli		degisim	116808	0	0	ad:Cezayir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[143]	m-010869	1529-09-08	osmanli		degisim	-1	0	231	ad:Aquincum-Óbuda-Pest	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK5[147]	m-010943	1534-09-22	osmanli		degisim	2689	0	0	ad:Tunus, Annaba (Bône)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[148]	m-010966	1535-07-21	osmanli		degisim	-994	0	0	ad:Tunus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[150]	m-010998	1537-03-12	osmanli		degisim	435	0	0	ad:Klis, Dalmaçya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[152]	m-011023	1538-09-01	osmanli		degisim	22757	0	0	ad:Bender	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[153]	m-011106	1543-08-10	osmanli		degisim	6742	0	0	ad:Estergon (Esztergom) – Macaris	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[162]	m-011518	1570-09-09	osmanli		degisim	5450	0	0	ad:Lefkoşa, Kıbrıs, Güzelyurt (Mo	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[164]	m-011569	1573-03-07	osmanli	antlasma	degisim	0			ad:İstanbul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[168]	m-011835	1592-06-19	osmanli		degisim	692	0	0	ad:Bihaç (Bihać)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[171]	m-011863	1594-09-27	osmanli		degisim	5295	0	0	ad:Yanıkkale (Győr)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[173]	m-011879	1595-09-02	osmanli		degisim	-1820	0	0	ad:Estergon (Esztergom), Macarist	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[174]	m-011893	1596-10-12	osmanli		degisim	4595	0	0	ad:Eğri (Eger), Macaristan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[175]	m-011917	1598-03-29	osmanli		degisim	-5294	0	0	ad:Yanıkkale (Győr)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[179]	m-012032	1605-10-03	osmanli		degisim	1820	0	0	ad:Estergon (Esztergom), Macarist	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[188]	m-012220	1623-11-28	osmanli		degisim	-156910	0	0	ad:Bağdat, Şehrizor, Halepçe, Kas	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[191]	m-012345	1635-08-08	osmanli		degisim	9766	0	0	ad:Revan (Erivan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[192]	m-012355	1636-04-01	osmanli		degisim	-9967	0	0	ad:Revan (Erivan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[193]	m-012384	1638-12-24	osmanli		degisim	143973	0	0	ad:Bağdat, Halepçe, Kifri, Kızılr	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[195]	m-012421	1642-02-26	osmanli		degisim	23983	0	0	ad:Azak	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[196]	m-012466	1645-08-22	osmanli		degisim	836	0	0	ad:Hanya (Chania), Girit	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[197]	m-012498	1648-03-31	osmanli		degisim	-435	0	0	ad:Klis, Dalmaçya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[200]	m-012582	1656-07-13	osmanli	savas	degisim	-1071	0	20	ad:Çanakkale	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[201]	m-012591	1657-08-25	osmanli	savas	degisim	30	0	0	ad:Bozcaada	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK5[202]	m-012601	1658-08-27	osmanli		degisim	3428	0	0	ad:Yanova (Ineu)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[204]	m-012627	1660-08-27	osmanli		degisim	12514	0	0	ad:Varad (Oradea)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[208]	m-012741	1672-08-27	osmanli		degisim	20814	0	0	ad:Kamaniçe (Kamianets-Podilskyi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[209]	m-012761	1674-08-03	osmanli		degisim	17187	0	0	ad:Uman, Sağ Yaka Ukrayna	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[210]	m-012782	1678-08-21	osmanli		degisim	17219	0	0	ad:Çehrin (Çigirin)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[212]	m-012819	1682-09-16	osmanli		degisim	-113	0	51	ad:Aquincum-Óbuda-Pest	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[213]	m-012853	1684-08-06	osmanli		degisim	-1302	0	0	ad:Ayamavra (Lefkada)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[214]	m-012862	1685-08-11	osmanli		degisim	549	0	0	ad:Koron (Koroni), Mora	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[216]	m-012949	1690-04-23	osmanli		degisim	-4066	0	0	ad:Kanije (Nagykanizsa), Macarist	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[218]	m-013074	1700-07-14	osmanli	antlasma	degisim	2401	0	598	ad:İstanbul	UYUMSUZ	osmanli: değişim olay yerinden 598 km uzakta
+OLAYLAR_EK5[220]	m-013121	1705-07-12	osmanli		degisim	-153816	0	0	ad:Tunus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[221]	m-013142	1708-04-04	osmanli		degisim	1485	0	0	ad:Oran	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[222]	m-013198	1711-07-29	osmanli		degisim	-744760	0	0	ad:Trablus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[223]	m-013192	1711-07-21	osmanli	antlasma	degisim	15940	0	605	yer_kon	UYUMSUZ	osmanli: değişim olay yerinden 605 km uzakta
+OLAYLAR_EK5[230]	m-013258	1716-10-13	osmanli		degisim	-13798	0	0	ad:Temeşvar, Banat	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[231]	m-011222	1552-07-27	osmanli		degisim	5145	0	15	ad:Versec, Facset, Mehádia, Csákó	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[232]	m-013260	1716-11-16	osmanli		degisim	-5924	0	0	ad:Haram (Banatska Palanka)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[233]	m-013349	1723-06-15	osmanli	savas	degisim	11253	8	0	ad:Tiflis, Gürcistan	UYUMLU (±8 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[234]	m-013368	1724-06-24	osmanli	antlasma	degisim	32592	0	332	ad:İstanbul	UYUMSUZ	osmanli: değişim olay yerinden 332 km uzakta
+OLAYLAR_EK5[235]	m-013382	1725-07-28	osmanli		degisim	42838	0	0	ad:Tebriz, Azerbaycan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[236]	m-013399	1727-10-04	osmanli	antlasma	degisim	0			ad:Hemedan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[237]	m-013435	1732-01-08	osmanli	antlasma	degisim	-32239	2	153	ad:Bağdat / Kirmanşah	UYUMLU (±2 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[238]	m-013436	1732-07-01	osmanli		degisim	-1721	0	0	ad:Oran	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[240]	m-013492	1736-09-01	osmanli	antlasma	degisim	0			ad:İstanbul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[241]	m-013502	1737-07-11	osmanli		degisim	0			ad:Özi, Karadeniz kuzeyi	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[243]	m-013544	1739-12-12	osmanli		degisim	0			ad:Özi	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[252]	m-013817	1769-09-20	osmanli		degisim	0			ad:Hotin, Besarabya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[254]	m-013847	1771-07-01	osmanli	isgal	degisim	0			ad:Bahçesaray	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[257]	m-013908	1775-05-07	osmanli		degisim	3	0	642	ad:İstanbul	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK5[258]	m-013922	1776-04-16	osmanli	isgal	degisim	-19893	0	1	ad:Basra	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[263]	m-014142	1790-12-22	osmanli		degisim	0			ad:İsmail, Tuna deltası	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[264]	m-014159	1791-08-04	osmanli	antlasma	degisim	-6750	0	237	yer_kon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[265]	m-014179	1792-01-10	osmanli	antlasma	degisim	-33715	-1	109	ad:Yaş (Iaşi), Boğdan	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[273]	m-014442	1803-02-01	osmanli		degisim	64	0	113	ad:Tâif, Hicaz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[274]	m-014449	1803-04-30	osmanli		degisim	26	0	33	ad:Mekke, Hicaz	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK5[275]	m-014453	1803-08-06	osmanli		degisim	-26	0	33	ad:Mekke, Hicaz	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK5[277]	m-014484	1805-06-01	osmanli	isgal	degisim	80	0	38	ad:Medine, Hicaz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[282]	m-014700	1813-10-05	osmanli		degisim	1610	0	11	ad:Belgrad	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[285]	m-014939	1824-06-01	osmanli	isyan	degisim	-656	0	784	ad:Riyad, Necid	UYUMSUZ	osmanli: değişim olay yerinden 784 km uzakta
+OLAYLAR_EK5[286]	m-014996	1826-10-07	osmanli	antlasma	degisim	0			ad:Akkirman (Belgorod-Dnestrovski	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[293]	m-015215	1835-05-26	osmanli		degisim	734320	0	0	ad:Trablus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[295]	m-015272	1839-01-19	osmanli		degisim	0			ad:Aden, Güney Yemen	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[296]	m-015461	1849-01-01	osmanli		degisim	26211	0	0	ad:Hudeyde, Zebîd, Moha (Tihâme, 	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[305]	m-015657	1859-02-05	osmanli		degisim	0			ad:Bükreş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[311]	m-015757	1862-02-21	osmanli		degisim	0			ad:Bükreş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[314]	m-015873	1867-04-18	osmanli		degisim	-1616	0	30	ad:Belgrad, Semendire, Böğürdelen	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[320]	m-015982	1871-04-20	osmanli		degisim	88067	0	0	ad:Lahsâ (Ahsâ), Necid, Basra	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[321]	m-015994	1871-09-20	osmanli		degisim	-107	0	94	ad:Doha (Katar)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[323]	m-016011	1872-04-01	osmanli		degisim	52740	0	0	ad:Sana	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[330]	m-016135	1877-12-10	osmanli		degisim	-2576	0	0	ad:Plevne, Bulgaristan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[331]	m-016141	1878-01-04	osmanli	isgal	degisim	-3157	7	96	ad:Sofya	UYUMLU (±7 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[332]	m-016144	1878-01-31	osmanli	antlasma	degisim	-3157	-20	369	ad:Edirne	UYUMSUZ	osmanli: değişim olay yerinden 369 km uzakta
+OLAYLAR_EK5[334]	m-016147	1878-03-03	osmanli	antlasma	degisim	-11398	0	41	ad:Kars	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[335]	m-016170	1878-07-29	osmanli	isgal	degisim	-3637	0	45	ad:Saraybosna, Mostar, Yenipazar	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[346]	m-016676	1905-04-01	osmanli		degisim	-9938	0	0	ad:Sana	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[348]	m-016685	1905-09-01	osmanli	isyan	degisim	9938	0	0	ad:Sana	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[352]	m-016850	1912-10-18	osmanli		degisim	-779567	0	0	ad:Trablus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[355]	m-016929	1913-09-29	osmanli	antlasma	degisim	-6893	0	33	ad:İstanbul / Edirne, Kırklareli,	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[356]	m-016935	1913-11-14	osmanli	antlasma	degisim	-32405	0	170	ad:Atina / Selanik, Yanya, Girit,	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[365]	m-017283	1918-03-03	osmanli	antlasma	degisim	1453	-1	525	ad:Brest-Litovsk / Kars, Ardahan,	UYUMSUZ	osmanli: değişim olay yerinden 525 km uzakta
+OLAYLAR_EK5[367]	m-017388	1918-11-13	osmanli	isgal	degisim	-55274	-5	36	ad:İstanbul, Boğaziçi	UYUMLU (±5 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[372]	m-017607	1920-12-03	osmanli	antlasma	degisim	0			ad:Gümrü (Aleksandropol)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[375]	m-017663	1921-10-20	osmanli	antlasma	degisim	0			ad:Ankara / Adana, Antep, Maraş, 	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[376]	m-017714	1922-10-11	osmanli	antlasma	degisim	0			ad:Mudanya, Bursa / İstanbul, Doğ	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[378]	m-010936	1534-06-01	osmanli		degisim	16825	0	0	ad:Kars	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[379]	m-010940	1534-07-13	osmanli		degisim	7861	0	0	ad:Tebriz, Azerbaycan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[380]	m-011019	1538-08-03	osmanli		degisim	25268	0	0	ad:Aden, Moha, Kemeran, Ferasan, 	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[381]	m-011058	1540-11-01	osmanli		degisim	1541	0	15	ad:Mora (Tripoliçe)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[382]	m-011105	1543-07-21	osmanli		degisim	2638	0	0	ad:Peçuy (Pécs), Güney Macaristan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[384]	m-011126	1545-12-26	osmanli		degisim	22164	0	4	ad:Basra, Şattülarab	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[385]	m-013016	1696-01-01	osmanli		degisim	-12295	0	4	ad:Basra	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[386]	m-013079	1701-01-01	osmanli		degisim	12782	0	4	ad:Basra	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[387]	m-017014	1914-11-06	osmanli		degisim	-2435	0	0	ad:Fâv, Şattülarab	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[388]	m-017027	1914-12-09	osmanli		degisim	-1965	0	0	ad:Kürne, Şattülarap	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[389]	m-011141	1547-02-01	osmanli		degisim	7095	0	0	ad:Taiz, Yemen	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[390]	m-011130	1547-01-01	osmanli		degisim	5338	0	0	ad:Sana	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[391]	m-011152	1548-07-27	osmanli		degisim	7813	0	0	ad:Tebriz, Azerbaycan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[392]	m-011154	1548-08-24	osmanli		degisim	37207	0	0	ad:Van, Doğu Anadolu, Eski Van çe	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[393]	m-011170	1550-01-01	osmanli		degisim	78309	0	0	ad:Lahsa, Katîf, Basra Körfezi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[394]	m-011190	1551-01-01	osmanli		degisim	10978	0	0	ad:Ardahan, Çıldır, Şavşat, Posof	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[395]	m-011171	1550-01-01	osmanli		degisim	78309	0	0	ad:Şehrizor, Halepçe (Zalm Kalesi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[397]	m-011227	1552-09-04	osmanli		degisim	8299	0	0	ad:Solnok (Szolnok)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[398]	m-011270	1555-01-01	osmanli		degisim	0			ad:İbrim (Kasr İbrim), Yukarı Mıs	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[399]	m-011287	1555-09-27	osmanli		degisim	191	0	0	ad:Bicâye, Cezayir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[400]	m-011353	1559-01-01	osmanli		degisim	7491	0	0	ad:Zeyla, Aden Körfezi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[401]	m-010710	1521-01-01	osmanli		degisim	-4094	0	0	ad:Nikarya (İkarya)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[402]	m-011018	1538-08-01	osmanli		degisim	448	0	0	ad:İskiathos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[403]	m-010115	1482-01-01	osmanli		degisim	-96	0	0	ad:Zaklise (Zakynthos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[404]	m-010357	1500-12-24	osmanli		degisim	-850	0	0	ad:Kefalonya, İyon Denizi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[405]	m-011003	1537-10-01	osmanli		degisim	585	0	0	ad:Karpatos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[406]	m-013237	1715-06-05	osmanli		degisim	501	0	0	ad:İstendil (Tinos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[408]	m-010769	1523-01-05	osmanli		degisim	873	0	0	ad:Bodrum, İstanköy, Kelemez, İle	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[409]	m-010534	1513-01-01	osmanli		degisim	1090	0	0	ad:Sin (Sinj)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[410]	m-010744	1522-01-01	osmanli		degisim	36466	0	0	ad:Maraş, Elbistan, Göksun, Gürün	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[411]	m-010749	1522-05-29	osmanli		degisim	3534	0	0	ad:Knin, Dalmaçya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[412]	m-010845	1528-01-01	osmanli		degisim	7672	0	0	ad:Banaluka, Yayça — Bosna	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[413]	m-010972	1536-01-01	osmanli		degisim	10174	0	0	ad:Bosna Brod'u (Bosanski Brod)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[414]	m-011090	1543-01-01	osmanli		degisim	3015	0	0	ad:Segedin (Szeged)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[415]	m-011455	1566-04-14	osmanli		degisim	1236	0	0	ad:Sakız, İpsara	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[416]	m-011458	1566-04-15	osmanli		degisim	2160	0	0	ad:Nakşa, Paros, Değirmenlik, And	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[417]	m-011517	1570-07-02	osmanli		degisim	1841	0	0	ad:Limasol	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[418]	m-011520	1570-09-17	osmanli		degisim	459	0	0	ad:Girne (Kyrenia)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[419]	m-011659	1578-11-01	osmanli		degisim	39070	0	0	ad:Şamahı, Şirvan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[420]	m-011658	1578-10-05	osmanli		degisim	14813	0	49	ad:Ereş (Şirvan) · Derbend, Dağıs	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[421]	m-011733	1583-09-13	osmanli		degisim	18388	0	0	ad:Revan, Aras vadisi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[422]	m-011731	1583-08-01	osmanli		degisim	6024	0	0	ad:Bakü, Hazar denizi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[423]	m-011781	1588-09-01	osmanli		degisim	33279	0	0	ad:Gence, Karabağ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[424]	m-012474	1646-11-13	osmanli		degisim	1203	0	0	ad:Girit (Resmo)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[425]	m-012916	1688-04-08	osmanli		degisim	1550	0	0	ad:Atina	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[426]	m-013239	1715-07-20	osmanli		degisim	2625	0	0	ad:Anabolu (Nauplion)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[427]	m-013240	1715-08-01	osmanli		degisim	1551	0	0	ad:Modon (Methoni), Mora	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[428]	m-013241	1715-08-16	osmanli		degisim	75	0	0	ad:Koron (Koroni), Mora	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[429]	m-013244	1715-09-07	osmanli		degisim	1806	0	0	ad:Çuha Adası (Kythira)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[430]	m-013278	1718-07-21	osmanli	antlasma	degisim	-6081	0	109	ad:Semendire	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[431]	m-013353	1723-08-01	osmanli		degisim	0			ad:Şamahı, Tiflis	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[432]	m-013356	1723-10-01	osmanli		degisim	25596	0	0	ad:Kirmanşah, Batı İran	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[433]	m-013371	1724-08-31	osmanli		degisim	25883	0	0	ad:Hemedan, Batı İran	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[434]	m-013373	1724-10-03	osmanli		degisim	30093	0	0	ad:Revan (Erivan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[435]	m-013370	1724-08-11	osmanli		degisim	13150	0	0	ad:Nahçıvan, Ordubad, Aras vadisi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[436]	m-013383	1725-09-04	osmanli		degisim	28200	0	0	ad:Gence, Karabağ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[438]	m-014183	1792-02-12	osmanli		degisim	0			ad:Oran	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[439]	m-014354	1798-10-23	osmanli	savas	degisim	2139	0	0	ad:Preveze, Epir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[440]	m-015965	1871-01-01	osmanli		degisim	29767	0	0	ad:Ebha (Asir)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[441]	m-016932	1913-11-01	osmanli		degisim	513	0	0	ad:Bozcaada, İmroz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[442]	m-017300	1918-04-14	osmanli		degisim	3172	0	0	ad:Batum, Acara, Hulo, Makhalak'a	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[443]	m-017305	1918-04-25	osmanli		degisim	13047	0	0	ad:Kars, Sarıkamış, Digor, Arpaça	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[444]	m-017291	1918-03-28	osmanli		degisim	6861	0	0	ad:Artvin, Şavşat, Borçka	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[445]	m-017296	1918-04-03	osmanli		degisim	3186	0	0	ad:Ardahan, Posof, Hanak, Saylıca	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[446]	m-017313	1918-05-20	osmanli		degisim	2561	0	0	ad:Iğdır, Beri	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[447]	m-017419	1918-12-04	osmanli		degisim	-8556	0	0	ad:Iğdır, Beri	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[448]	m-017422	1918-12-17	osmanli		degisim	-6839	0	0	ad:Artvin, Şavşat, Borçka	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[449]	m-017450	1919-04-20	osmanli		degisim	-3177	0	0	ad:Ardahan, Posof, Hanak, Saylıca	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[450]	m-017456	1919-04-30	osmanli		degisim	-9928	0	11	ad:Kars, Sarıkamış, Digor, Arpaça	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[451]	m-017539	1920-04-01	osmanli		degisim	-744832	22	25	ad:Artvin, Şavşat, Borçka	UYUMLU (±22 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[452]	m-017566	1920-07-07	osmanli		degisim	-567	-6	879	ad:Batum, Hulo, Makhalak'auri, Mu	UYUMSUZ	osmanli: değişim olay yerinden 879 km uzakta
+OLAYLAR_EK5[453]	m-017424	1918-12-24	osmanli		degisim	-3164	0	0	ad:Batum, Hulo, Makhalak'auri, Mu	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[454]	m-013425	1731-01-01	osmanli		degisim	3701	0	0	ad:Urmiye (Rûmiye)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[460]	m-016159	1878-07-13	osmanli		degisim	-139360	0	0	ad:Kars, Ardahan, Batum	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[469]	m-012919	1688-06-22	osmanli		degisim	-3699	0	0	ad:Lippa (Lipova)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[470]	m-009992	1474-01-01	osmanli		degisim	6843	0	0	ad:Kayseri	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[471]	m-009026	1398-01-01	osmanli		degisim	5508	0	0	ad:Nevşehir (Muşkara)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[472]	m-010575	1515-02-25	osmanli		degisim	10446	0	0	ad:Muş, Bingöl (Çapakçur)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[477]	m-017151	1916-08-07	osmanli		degisim	-26034	-11	832	ad:Muş	UYUMSUZ	osmanli: değişim olay yerinden 832 km uzakta
+OLAYLAR_EK5[478]	m-017157	1916-08-25	osmanli		degisim	-1	23	480	ad:Muş	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK5[479]	m-017213	1917-05-01	osmanli		degisim	0			ad:Muş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK5[480]	m-016883	1912-11-25	osmanli		degisim	-269	-24	117	ad:Sakız	UYUMLU (±24 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[487]	m-010060	1479-01-01	osmanli		degisim	1097	0	260	ad:Sisam (Samos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[490]	m-016855	1912-10-21	osmanli		degisim	-3064	3	86	ad:Limni	UYUMLU (±3 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[491]	m-016868	1912-10-30	osmanli		degisim	-269	2	81	ad:Taşoz	UYUMLU (±2 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[492]	m-016871	1912-11-01	osmanli		degisim	-269	0	6	ad:Semadirek	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK5[493]	m-016881	1912-11-21	osmanli		degisim	-269	-20	62	ad:Midilli (Mytilene)	UYUMLU (±20 gün)	osmanli: gövde değişti
+OLAYLAR_EK5[497]	m-008871	1387-01-22	osmanli	toprak-kayip	azalis	2211	-21	874	ad:Muş	UYUMSUZ	osmanli: değişim olay yerinden 874 km uzakta
+OLAYLAR_EK6[0]	m-013418	1730-08-12	osmanli		degisim	-143755	0	0	ad:Hemedan, Kirmanşah, Kasr-ı Şîr	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[1]	m-008118	1325-01-01	osmanli		degisim	12435	0	0	ad:Bolu, Konurapa (Düzce), Mudurn	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[2]	m-008221	1334-01-01	osmanli		degisim	5898	0	0	ad:Mihaliç (Karacabey)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[3]	m-009435	1427-06-01	osmanli		degisim	9126	0	0	ad:Ordu (Bayramlı)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[4]	m-010308	1499-01-01	osmanli		degisim	1453	0	0	ad:Cetinje, Karadağ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[5]	m-010962	1535-06-01	osmanli		degisim	-7865	0	0	ad:Tebriz, Azerbaycan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[6]	m-010939	1534-06-23	osmanli		degisim	13809	0	0	ad:Doğubayazıt	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[7]	m-010969	1535-09-22	osmanli		degisim	-9134	0	0	ad:Van, Doğu Anadolu	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[8]	m-011131	1547-01-01	osmanli		degisim	5338	0	0	ad:Doğubayazıt	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[9]	m-011241	1553-08-01	osmanli		degisim	4681	0	0	ad:Doğubayazıt	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[10]	m-012019	1604-06-08	osmanli		degisim	-18320	0	0	ad:Revan (Erivan), Aras vadisi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[11]	m-012038	1606-01-01	osmanli		degisim	-27926	0	72	ad:Tiflis, Gence, Gürcistan-Karab	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[12]	m-012057	1607-01-01	osmanli		degisim	-59876	0	0	ad:Şamahı, Bakü, Derbend, Şirvan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[13]	m-012255	1629-01-01	osmanli		degisim	-7038	0	0	ad:Taiz, Yemen	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[14]	m-012334	1635-01-01	osmanli		degisim	-36033	0	0	ad:Sana, Zebîd, Aden	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[15]	m-012346	1635-10-22	osmanli		degisim	-6847	0	0	ad:Moha, Yemen	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[16]	m-012722	1670-01-01	osmanli		degisim	-87607	0	0	ad:Lahsa (el-Ahsâ), Doğu Arabista	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[17]	m-012855	1684-09-29	osmanli		degisim	-2429	0	0	ad:Preveze, Vonitsa, Ambrakya kör	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[18]	m-012865	1685-10-12	osmanli		degisim	-8583	0	0	ad:Solnok (Szolnok)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[19]	m-012875	1686-07-10	osmanli		degisim	-1722	0	0	ad:Modon (Methoni), Mora	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[20]	m-012884	1686-10-20	osmanli		degisim	-2651	0	0	ad:Peçuy (Pécs), Baranya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[21]	m-012885	1686-10-23	osmanli		degisim	-7712	0	0	ad:Segedin (Szeged)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[22]	m-012893	1687-08-01	osmanli		degisim	-16787	0	0	ad:Balyabadra (Patras)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[23]	m-012909	1687-12-17	osmanli		degisim	-4812	0	0	ad:Eğri (Eger), Kuzey Macaristan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[24]	m-012918	1688-05-19	osmanli		degisim	-5386	0	0	ad:İstolni Belgrad (Székesfehérvá	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[25]	m-012931	1689-02-03	osmanli		degisim	-4595	0	0	ad:Zigetvar (Szigetvár), Güney Ma	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[26]	m-012984	1692-06-05	osmanli		degisim	-12692	0	0	ad:Varad (Oradea)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[27]	m-012991	1693-05-27	osmanli		degisim	0			ad:Yanova (Ineu)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[28]	m-013024	1697-01-01	osmanli		degisim	-1330	0	0	ad:Cetinje, Karadağ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[29]	m-013467	1735-06-19	osmanli	savas	degisim	-11519	0	84	ad:Revan, Tiflis, Gence, Şamahı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[30]	m-013835	1770-09-27	osmanli		degisim	0			ad:Bender, Turla (Dinyester) boyu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[31]	m-014506	1806-01-01	osmanli		degisim	-18	0	33	ad:Mekke, Hicaz	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[32]	m-014520	1806-05-27	osmanli		degisim	15	0	14	ad:Dubrovnik (Raguza), Mliyet (Ml	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[33]	m-014258	1795-04-01	osmanli		degisim	-503	0	27	ad:Kuveyt, Basra körfezi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[34]	m-014625	1810-07-11	osmanli		degisim	-9528	0	0	ad:Sohum (Sohumkale), Abhazya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[35]	m-014838	1819-05-10	osmanli		degisim	548	0	0	ad:Parga, Epir	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[36]	m-014923	1822-12-12	osmanli		degisim	-279	0	0	ad:Anabolu (Nauplion)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[37]	m-014865	1821-01-01	osmanli		degisim	-692	0	0	ad:Argos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[38]	m-014884	1821-05-05	osmanli		degisim	474	0	0	ad:Argos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[40]	m-014913	1822-07-24	osmanli		degisim	698	0	0	ad:Argos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[41]	m-014915	1822-08-06	osmanli		degisim	-698	0	0	ad:Argos	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[42]	m-015054	1829-04-30	osmanli		degisim	-689	0	0	ad:İnebahtı (Navpaktos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[43]	m-015105	1831-01-01	osmanli		degisim	-3928	0	0	ad:Eğriboz (Halkis), Karistos, Or	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[44]	m-015087	1830-07-05	osmanli	savas	degisim	0	0		ad:Cezayir	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[45]	m-015112	1831-01-04	osmanli	isgal	degisim	-1565	0	0	ad:Oran	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[46]	m-015135	1832-03-01	osmanli	isgal	degisim	0	0		ad:Annaba (Bône), Doğu Cezayir	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[47]	m-015169	1833-04-12	osmanli		degisim	-1570	-12	0	ad:Atina, Attika	UYUMLU (±12 gün)	osmanli: gövde değişti
+OLAYLAR_EK6[48]	m-015182	1833-09-29	osmanli	isgal	degisim	0	0		ad:Bicâye (Béjaïa), Kabiliye	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[49]	m-015265	1838-10-13	osmanli	isgal	degisim	0	0	493	ad:Setif (Sétif), İç Cezayir	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[50]	m-015373	1844-03-04	osmanli	isgal	degisim	0	0		ad:Biskra, Zibân vahaları	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK6[51]	m-015580	1854-12-02	osmanli	isgal	degisim	58	0	254	ad:Tuggurt (Touggourt), Sahra	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[52]	m-016265	1883-01-19	osmanli		degisim	0			ad:Kordofan (Ubeyyid)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[54]	m-016322	1885-02-05	osmanli	isgal	degisim	-107308	0	7	ad:Masavva, Sevâkin, Dahlak adala	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[55]	m-016879	1912-11-11	osmanli		degisim	-269	-10	186	ad:Sisam (Samos), Doğu Ege	UYUMLU (±10 gün)	osmanli: gövde değişti
+OLAYLAR_EK6[56]	m-016832	1912-05-04	osmanli	isgal	degisim	0			ad:Rodos, Lindos	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[57]	m-016834	1912-05-12	osmanli	isgal	degisim	0			ad:Karpatos, Kelemez, İleryoz, Sö	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[58]	m-016835	1912-05-20	osmanli	isgal	degisim	0			ad:İstanköy (Kos)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[59]	m-016836	1912-07-17	osmanli		degisim	0			ad:Nikarya (İkarya)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[60]	m-016894	1913-03-06	osmanli		degisim	0			ad:Yanya, Parga, Epir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[61]	m-016899	1913-03-26	osmanli		degisim	-2411	28	521	ad:Edirne, Trakya	UYUMSUZ	osmanli: değişim olay yerinden 521 km uzakta
+OLAYLAR_EK6[62]	m-017148	1916-07-27	osmanli		degisim	-26034	0	0	ad:Yenbu, Hicaz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[63]	m-017239	1917-11-07	osmanli	savas	degisim	-1361	0	0	ad:Gazze, Han Yûnus, Filistin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[64]	m-017553	1920-05-27	osmanli	isgal	degisim	0			ad:Gümülcine, Batı Trakya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK6[66]	m-009801	1458-08-06	osmanli		degisim	2029	0	0	ad:Gördüs (Korint)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[67]	m-012894	1687-08-01	osmanli		degisim	-16787	0	0	ad:Gördüs (Korint)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[68]	m-013236	1715-06-01	osmanli		degisim	2030	0	0	ad:Gördüs (Korint)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK6[69]	m-014901	1822-01-01	osmanli		degisim	-2251	0	0	ad:Gördüs (Korint)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK7[89]	m-014607	1809-12-02	osmanli	kusatma	degisim	-3279	-5	1066	ad:İbrâil	UYUMSUZ	osmanli: değişim olay yerinden 1066 km uzakta
+OLAYLAR_EK7[90]	m-014630	1810-09-26	osmanli	kusatma	degisim	0			ad:Rusçuk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK7[96]	m-015036	1828-06-23	osmanli		degisim	-3280	3	1078	ad:İbrâil	UYUMSUZ	osmanli: değişim olay yerinden 1078 km uzakta
+OLAYLAR_EK7[98]	m-015060	1829-09-14	osmanli		degisim	-15500	0	0	ad:Ahıska	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK7[99]	m-015085	1830-06-14	osmanli	savas	degisim	0	21		yer_kon	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK7[100]	m-015089	1830-08-09	osmanli		degisim	0			ad:Cezayir, Napoli	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK7[127]	m-015184	1834-01-01	osmanli		degisim	0			ad:Bükreş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_7A4170[0]	m-015598	1856-01-01	osmanli		degisim	46589	0	0	ad:Cağbûb, Bingazi, Sirenayka	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[0]	m-009814	1460-01-01	osmanli	fetih	degisim	5411	0	0	ad:İzvornik (Zvornik)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[3]	m-011265	1554-08-22	osmanli		degisim	11489	0	0	ad:Şehrizor (Zalm Kalesi), Kürdis	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[4]	m-011617	1577-01-01	osmanli	vassal	degisim	339667	0	0	ad:Murzuk (Fizan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[5]	m-011754	1586-01-01	osmanli		degisim	17648	0	0	ad:Nahçıvan, Ordubad, Aras vadisi	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[7]	m-012367	1637-06-18	osmanli		degisim	-22870	0	0	ad:Azak (Azov), Don ağzı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[8]	m-012595	1657-11-15	osmanli		degisim	739	0	0	ad:Limni, Semadirek (kuzey Ege)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[9]	m-012922	1688-09-11	osmanli	kayip	azalis	-3767	0	0	ad:Knin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[10]	m-013967	1779-04-01	osmanli		degisim	18985	0	1	ad:Basra, Şattülarab	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK8[11]	m-015079	1830-02-03	osmanli	antlasma	degisim	-2803	0	1828	ad:Londra	UYUMSUZ	osmanli: değişim olay yerinden 1828 km uzakta
+OLAYLAR_EK8[13]	m-017579	1920-08-10	osmanli	antlasma	degisim	0			ad:Paris	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[6]	m-016056	1874-11-02	osmanli		degisim	8	0	1370	ad:El-Fâşir, Menevâşî, Darfur	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK9[7]	m-016277	1883-12-23	osmanli		degisim	-220	0	1376	ad:Darfur, Dara, El-Fâşir	UYUMSUZ	osmanli: değişim olay yerinden 1376 km uzakta
+OLAYLAR_EK9[8]	m-016290	1884-01-15	osmanli		degisim	252	0	1238	ad:El-Fâşir	UYUMSUZ	osmanli: değişim olay yerinden 1238 km uzakta
+OLAYLAR_EK9[9]	m-013567	1741-06-20	osmanli		degisim	49	0	2231	ad:Tabarka	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK9[11]	m-016299	1884-06-03	osmanli	antlasma	degisim	-0	0	127	ad:Adua, Habeşistan	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK9[12]	m-015296	1840-01-01	osmanli		degisim	-4947	0	87	ad:Kesela, Taka, Atbara-Gaş havza	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK9[13]	m-015241	1837-10-13	osmanli		degisim	0	0	2904	ad:Konstantin (Kostantîne), doğu 	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK9[15]	m-016251	1882-07-11	osmanli		degisim	0			ad:İskenderiye	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[17]	m-016806	1911-10-08	osmanli		degisim	0			ad:Tobruk, Berka (Cyrenaica)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[18]	m-016807	1911-10-09	osmanli		degisim	0			ad:Trablus (Tripoli)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[19]	m-016811	1911-10-16	osmanli		degisim	0			ad:Derne, Berka	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[20]	m-016813	1911-10-21	osmanli		degisim	0			ad:Bingazi	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[21]	m-016817	1911-11-05	osmanli		degisim	0			ad:Roma	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[23]	m-016527	1896-09-23	osmanli		degisim	0			ad:Dongola	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[25]	m-016279	1884-01-01	osmanli		degisim	-220	-9	274	ad:Zeyla	UYUMLU (±9 gün)	osmanli: gövde değişti
+OLAYLAR_EK9[26]	m-016268	1883-06-08	osmanli	antlasma	degisim	0			ad:Tunus	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK9[27]	m-014346	1798-07-21	osmanli	savas	degisim	0			ad:Îmbâbe, Giza, Kahire	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK10[0]	m-010073	1479-08-01	osmanli		degisim	1609	0	0	ad:Ayamavra (Lefkada)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[1]	m-010116	1482-01-01	osmanli	vassal	degisim	-96	0	7	ad:Cetinje, Lovçen eteği, Karadağ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[2]	m-010144	1484-07-15	osmanli		degisim	5855	0	0	ad:Kili (Chilia), Tuna deltası, B	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[3]	m-010146	1484-08-04	osmanli		degisim	3910	0	0	ad:Akkirman (Cetatea Albă), Dinye	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[4]	m-010319	1499-08-26	osmanli		degisim	3673	0	0	ad:İnebahtı (Lepanto / Naupaktos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[5]	m-011862	1594-08-28	osmanli		degisim	5295	30		yok	UYUMLU (±30 gün)	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+OLAYLAR_EK10[8]	m-011880	1595-10-01	osmanli	savas	degisim	-3426	21	266	ad:Yergöğü (Giurgiu)	UYUMLU (±21 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[9]	m-013212	1713-06-24	osmanli		degisim	4723	0	0	ad:Hotin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[11]	m-016132	1877-08-23	osmanli		degisim	0			ad:Lofça (Loveč)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK10[12]	m-009491	1433-01-01	osmanli		degisim	3691	0	0	ad:Kurşunlu (Kuršumlija)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[13]	m-016122	1877-05-21	osmanli		degisim	167	0	33	ad:Bükreş	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[14]	m-015130	1832-01-01	osmanli		degisim	-4880	0	0	ad:İzdin (Lamia)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[15]	m-016125	1877-06-27	osmanli		degisim	-1242	19	21	yer_kon	UYUMLU (±19 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[16]	m-016128	1877-07-19	osmanli		degisim	-1242	-3	54	yer_kon	UYUMLU (±3 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[17]	m-016134	1877-11-18	osmanli		degisim	-2576	22	192	ad:Kars	UYUMLU (±22 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[19]	m-016858	1912-10-23	osmanli	savas	degisim	-3064	1	227	ad:Çatalca	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[20]	m-016854	1912-10-20	osmanli		degisim	-3064	4	172	ad:Kırcaali, Rodoplar	UYUMLU (±4 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[21]	m-016859	1912-10-23	osmanli		degisim	-3064	1	28	ad:Yenipazar (Novi Pazar)	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[22]	m-016861	1912-10-24	osmanli	savas	degisim	-3064	0	189	ad:Kırklareli (Kırkkilise)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[23]	m-016864	1912-10-26	osmanli		degisim	-3064	-2	12	ad:Üsküp (Skopje)	UYUMLU (±2 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[24]	m-016865	1912-10-28	osmanli		degisim	-3064	-4	15	ad:Köprülü (Veles)	UYUMLU (±4 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[25]	m-016866	1912-10-29	osmanli		degisim	-3064	-5	22	ad:İştip (Štip)	UYUMLU (±5 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[26]	m-016867	1912-10-29	osmanli		degisim	-269	3	284	ad:Karaferye (Veria)	UYUMLU (±3 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[27]	m-016870	1912-10-31	osmanli		degisim	-269	1	298	ad:Vodina (Edessa)	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[28]	m-016874	1912-11-02	osmanli	savas	degisim	-269	-1	268	ad:Yenice-i Vardar (Giannitsa)	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[29]	m-016875	1912-11-03	osmanli		degisim	-3064	-10	46	ad:Prizren	UYUMLU (±10 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[30]	m-016876	1912-11-05	osmanli		degisim	-269	-4	258	ad:Ustrumca (Strumica)	UYUMLU (±4 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[31]	m-016877	1912-11-08	osmanli		degisim	-269	-7	222	ad:Selanik	UYUMLU (±7 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[32]	m-016882	1912-11-21	osmanli		degisim	-269	-20	62	ad:Gümülcine, Batı Trakya	UYUMLU (±20 gün)	osmanli: gövde değişti
+OLAYLAR_EK10[33]	m-016885	1912-11-28	osmanli		degisim	-21594	0	21	ad:Debre (Dibra)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[34]	m-010019	1476-02-01	osmanli		degisim	-2592	0	0	ad:Böğürdelen (Šabac)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[35]	m-010735	1521-07-07	osmanli		degisim	2626	0	0	ad:Böğürdelen (Šabac)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[36]	m-014077	1788-04-24	osmanli		degisim	0			ad:Böğürdelen (Šabac)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK10[37]	m-014515	1806-01-26	osmanli		degisim	-1610	0	0	ad:Böğürdelen (Šabac)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[38]	m-009778	1457-01-01	osmanli		degisim	3718	0	0	ad:Podgorica (Ribnica), Morača il	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[39]	m-009646	1448-01-01	osmanli		degisim	4801	0	0	ad:Saraybosna	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[40]	m-009866	1465-01-01	osmanli		degisim	8689	0	0	ad:Foça (Foča)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[41]	m-009924	1469-01-01	osmanli		degisim	4785	0	0	ad:Livno (İhlevne)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[42]	m-010517	1512-01-01	osmanli		degisim	3637	0	0	ad:Srebrenik, kuzeydoğu Bosna	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[43]	m-009097	1402-07-28	osmanli		degisim	-646002	0	0	ad:Silistre	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[44]	m-009307	1416-01-01	osmanli		degisim	3528	0	0	ad:Babadağı (Babadag)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[45]	m-009332	1419-01-01	osmanli		degisim	35676	0	0	ad:Silistre, Köstence, İshakçı, D	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK10[46]	m-009344	1420-01-01	osmanli		degisim	2294	0	0	ad:Yergöğü (Giurgiu)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK11[1]	m-009381	1422-01-01	osmanli		degisim	-11903	0	0	ad:İzmir, Ayasuluk, Tire, Birgi —	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK11[2]	m-009423	1426-01-01	osmanli		degisim	0			ad:Sisam	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK11[11]	m-011041	1539-02-24	osmanli		degisim	7724	0	0	ad:Zebîd	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK12[0]	m-011372	1560-03-12	osmanli	savas	degisim	0			ad:Cerbe (Djerba)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK12[1]	m-011376	1560-07-30	osmanli		degisim	-165	0	0	ad:Cerbe (Djerba)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK12[3]	m-010988	1537-01-01	osmanli	vassal	degisim	3	0	557	ad:Nakşa (Naxos), Paros, Değirmen	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_EK12[4]	m-016928	1913-08-31	osmanli		degisim	-6893	29	19	ad:Gümülcine, Batı Trakya	UYUMLU (±29 gün)	osmanli: gövde değişti
+OLAYLAR_EK13[0]	m-011497	1569-01-01	osmanli		degisim	929	0	0	ad:Tunus, Beja — İfrîkıye	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK13[1]	m-011577	1573-10-10	osmanli		degisim	-1189	0	0	ad:Tunus, Halkulvâdî	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK13[19]	m-010661	1517-05-01	osmanli		degisim	11687	0	0	ad:Mardin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK16[5]	m-007988	1310-08-15	osmanli		degisim	0			ad:Rodos, Sömbeki (Simi), Lindos,	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK17[18]	m-011206	1552-01-01	osmanli	vassal	degisim	310810	0	0	ad:Tilimsan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[19]	m-011312	1557-01-01	osmanli	kurulus	degisim	185165	0	0	ad:Sevâkin, Masavva, Dahlak, Ebû 	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[20]	m-008648	1369-01-01	osmanli		degisim	8746	0	0	ad:Kırklareli, Vize, Kofçaz, Dere	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[21]	m-010937	1534-06-01	osmanli		degisim	16825	0	0	ad:Kars	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[22]	m-012876	1686-08-30	osmanli	savas	degisim	-2453	0	0	ad:Anabolu (Nauplion)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[23]	m-013517	1738-08-01	osmanli	savas	degisim	23361	0	0	ad:Semendire	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[24]	m-013518	1738-08-01	osmanli		degisim	23361	0	0	ad:Yagodina (Jagodina)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK17[25]	m-014392	1800-04-02	osmanli	antlasma	degisim	0			ad:Korfu, Kefalonya, Zaklise (Zak	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK17[26]	m-014554	1807-07-07	osmanli	antlasma	degisim	0			ad:Korfu, Kefalonya, Zaklise (Zak	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK17[28]	m-012915	1688-01-17	osmanli		degisim	1074	0	71	ad:Munkács (Mukacheve)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK18[0]	m-009760	1455-06-20	osmanli	fetih	degisim	5143	0	0	ad:Prizren	UYUMLU	osmanli: gövde değişti
+OLAYLAR_EK21[0]	m-014641	1811-04-01	osmanli	savas	degisim	0			ad:Niğbolu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK21[1]	m-014643	1811-05-01	osmanli	savas	degisim	0			ad:Silistre	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_EK21[3]	m-010990	1537-01-01	osmanli	fetih	degisim	3	0	614	ad:Kars	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[0]	m-009050	1399-09-01	osmanli		degisim	22522	0	0	ad:Divriği, Besni (Behisni), Dare	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[1]	m-009077	1401-01-01	osmanli		degisim	-3121	0	0	ad:Divriği	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[2]	m-009070	1400-08-01	osmanli		degisim	-4054	0	0	ad:Behisni (Besni)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[8]	m-011199	1551-07-26	osmanli		degisim	127	-25	166	ad:Erdel (Kaloşvar)	UYUMLU (±25 gün)	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[9]	m-011306	1556-03-12	osmanli		degisim	-5447	-11	99	ad:Erdel (Kaloşvar)	UYUMLU (±11 gün)	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[10]	m-011187	1550-09-15	osmanli		degisim	26	0	26	ad:Solnok (Szolnok)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[11]	m-011435	1565-02-01	osmanli		degisim	-322	0	473	ad:Szatmár (Satu Mare)	UYUMSUZ	osmanli: değişim olay yerinden 473 km uzakta
+OLAYLAR_SENKRON_0930[12]	m-012030	1605-01-21	osmanli		degisim	1	0	1871	ad:Szatmár (Satu Mare)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[13]	m-012186	1619-11-01	osmanli		degisim	-189	0	112	ad:Szatmár (Satu Mare)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[14]	m-012656	1664-05-03	osmanli		degisim	-3442	0	0	ad:Nitra (Nyitra)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[15]	m-012657	1664-06-14	osmanli		degisim	-5055	0	0	ad:Léva (Levice)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[16]	m-012056	1606-12-29	osmanli		degisim	-1	0	1871	ad:Szatmár (Satu Mare)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[17]	m-012284	1630-03-30	osmanli		degisim	-1	0	470	ad:Szatmár (Satu Mare)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[18]	m-012450	1644-02-01	osmanli		degisim	5	0	1709	ad:Szatmár (Satu Mare)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[19]	m-008691	1372-01-01	osmanli	vassal	degisim	-27	0	3	ad:İstanbul, Selanik, Gelibolu, S	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SENKRON_0930[20]	m-012770	1676-09-19	osmanli		degisim	0			ad:Çehrin (Çigirin)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_SENKRON_0930[21]	m-011313	1557-01-01	osmanli		degisim	185165	0	72	ad:Varad (Oradea)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENKRON_0930[22]	m-007841	1298-01-01	memluk		degisim	4331	0	0	ad:Maraş	UYUMLU	memluk: gövde değişti
+KRONOLOJI_SINIR_TURKIYE[0]	m-016740	1908-10-05	bulgaristan-kralligi	bolunme	degisim	91950	0	0	ad:Sofya	UYUMLU	bulgaristan-kralligi: başladı
+KRONOLOJI_SINIR_TURKIYE[2]	m-016908	1913-05-30	osmanli	antlasma	degisim	-75327	0	148	ad:İstanbul	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[80]	m-011851	1594-01-01	macaristan-habsburg	toprak-kazanc	artis	2103	0	0	ad:Novigrad	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[81]	m-012647	1663-01-01	osmanli	toprak-kazanc	artis	2378	0	0	ad:Novigrad	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[82]	m-012864	1685-08-19	macaristan-habsburg	toprak-kazanc	artis	3384	0	0	ad:Novigrad	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[83]	m-012836	1683-10-27	macaristan-habsburg	toprak-kazanc	artis	1759	0	0	ad:Estergon	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_ORTADOGU[6]	m-016851	1912-10-18	italya	antlasma	degisim	776846	0	168	ad:Torino	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_ORTADOGU[7]	m-017030	1914-12-18	misir-sultanligi	siyaset	degisim	764672	0	24	ad:Refah	UYUMLU	misir-sultanligi: başladı
+KRONOLOJI_SINIR_ORTADOGU[8]	m-017236	1917-10-31	ingiltere	savas	degisim	2791	0	8	ad:Refah	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ORTADOGU[9]	m-017561	1920-07-01	filistin-mandasi	idari	degisim	10702	0	6	ad:Filistin	UYUMLU	filistin-mandasi: başladı
+KRONOLOJI_SINIR_AFRIKA[7]	m-017031	1914-12-18	misir-sultanligi	siyaset	degisim	764672	0	0	ad:Mısır	UYUMLU	misir-sultanligi: başladı
+KRONOLOJI_SINIR_AFRIKA[19]	m-010919	1533-07-22	osmanli	toprak-kazanc	artis	13124	0	0	ad:Sikikde	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[20]	m-011624	1577-03-20	osmanli	toprak-kazanc	artis	49118	0	0	ad:el-Katrûn	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[9]	m-013917	1775-08-23	osmanli	toprak-kazanc	artis	1734	0	0	ad:Tiberya (Tabariyye / Tiberias)	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[11]	m-015138	1832-05-27	misir-suriye-idaresi	isgal	degisim	549	0	0	ad:Tiberya (Tabariyye / Tiberias)	UYUMLU	misir-suriye-idaresi: başladı
+KRONOLOJI_SINIR_NOKTA3[12]	m-015327	1840-11-27	osmanli	toprak-kayip	azalis	-549	0	0	ad:Tiberya (Tabariyye / Tiberias)	UYUMLU	misir-suriye-idaresi: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[5]	m-004490	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	101083	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[6]	m-004585	1054-04-12	buyuk-selcuklu	toprak-kazanc	artis	0			ad:Tebriz	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (buyuk-selcuklu,revvadi)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[7]	m-004604	1057-01-01	buyuk-selcuklu	toprak-kazanc	artis	-17733	0	0	ad:Tikrit	UYUMLU	ukayli: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[8]	m-004621	1059-01-01	revvadi	toprak-kazanc	artis	10212	0	0	ad:Tebriz	UYUMLU	revvadi: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[9]	m-004651	1062-01-01	revvadi	toprak-kazanc	artis	-10212	0	0	ad:Tebriz	UYUMLU	revvadi: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[10]	m-004680	1064-01-01	buyuk-selcuklu	toprak-kazanc	artis	-13037	0	0	ad:Kars	UYUMLU	kars-vanand-kralligi: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[11]	m-004749	1071-01-01	danismendli	toprak-kazanc	artis	-65530	0	48	ad:Merzifon	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[12]	m-005061	1097-01-01	harizmsah	toprak-kazanc	artis	67195	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	harizmsah: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[13]	m-005323	1118-05-06	irak-selcuklu	toprak-kazanc	artis	217824	0	0	ad:Tebriz	UYUMLU	irak-selcuklu: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[17]	m-005602	1144-01-01	begteginli	toprak-kazanc	artis	15243	0	0	ad:Erbil	UYUMLU	begteginli: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[19]	m-006002	1178-01-01	selcuklu	toprak-kazanc	artis	7544	0	0	ad:Merzifon	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[20]	m-006146	1187-01-01	kirman-selcuklu	toprak-kazanc	artis	-49463	0	0	ad:Kirman	UYUMLU	kirman-selcuklu: bitti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[22]	m-006485	1207-07-28	harizmsah	toprak-kazanc	artis	0			ad:Buhara	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (harizmsah,karahitay)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[25]	m-006548	1212-01-01	harizmsah	toprak-kazanc	artis	32332	0	0	ad:Semerkant	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[26]	m-006556	1213-01-01	harizmsah	toprak-kazanc	artis	49803	0	0	ad:Kirman	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[28]	m-006669	1220-02-10	mogol-imparatorlugu	toprak-kazanc	artis	81762	0	0	ad:Buhara	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[29]	m-006676	1221-01-01	mogol-imparatorlugu	toprak-kazanc	artis	452867	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[30]	m-006711	1222-02-15	kutlughanli	toprak-kazanc	artis	0			ad:Kirman	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (kutlughanli,harizmsah)
+KRONOLOJI_SINIR_HALEF_1923_2000[1]	m-017799	1925-12-22	suud-ucuncu	toprak-kazanc	artis	202379	-3	0	ad:Cidde	UYUMLU (±3 gün)	suud-ucuncu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[7]	m-005960	1174-08-02	eyyubi	toprak-kazanc	artis	3638	0	0	ad:Hama	UYUMLU	eyyubi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[14]	m-004794	1074-01-01	buyuk-selcuklu	toprak-kazanc	artis	-13678	0	327	ad:Sivrihisar	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1074-01-01 günü bizans kırılması var (39.45,31.54); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[15]	m-005015	1092-11-19	selcuklu	toprak-kazanc	artis	-1213	0	153	ad:Sivrihisar	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[22]	m-004977	1090-01-01	buyuk-selcuklu	toprak-kazanc	artis	19643	0	0	ad:Esterâbâd (Gürgân)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[23]	m-005564	1140-01-01	bavendi	toprak-kazanc	artis	30356	0	0	ad:Esterâbâd (Gürgân)	UYUMLU	bavendi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[26]	m-006527	1210-04-01	harizmsah	toprak-kazanc	artis	7814	0	0	ad:Sârî	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[27]	m-006844	1231-01-01	harizmsah	toprak-kayip	azalis	-160230	0	0	ad:Eski Van (Tuşpa)	UYUMLU	harizmsah: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[35]	m-006860	1232-01-01	selcuklu	toprak-kazanc	artis	27378	0	0	ad:Eski Van (Tuşpa)	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[39]	m-004857	1080-01-01	selcuklu	toprak-kazanc	artis	21063	0	0	ad:Kütahya	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[40]	m-005062	1097-01-01	bizans	toprak-kazanc	artis	10111	0	150	ad:Kütahya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[41]	m-006018	1180-01-01	selcuklu	toprak-kazanc	artis	-1640	0	281	ad:Kütahya	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[42]	m-006049	1182-01-01	selcuklu	toprak-kayip	azalis	-16028	0	0	ad:Kütahya	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[49]	m-004508	1045-07-19	buyuk-selcuklu	toprak-kazanc	artis	15664	0	0	ad:Kirmanşah	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[50]	m-005324	1118-05-06	buyuk-selcuklu	toprak-kayip	azalis	-190175	0	0	ad:Kirmanşah, Siirt	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[52]	m-005666	1148-05-22	salgurlu	toprak-kazanc	artis	12288	0	0	ad:Şiraz	UYUMLU	salgurlu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[54]	m-004455	1040-01-01	buyuk-selcuklu	toprak-kazanc	artis	14748	0	0	ad:Zencan	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[55]	m-005325	1118-05-06	irak-selcuklu	toprak-kazanc	artis	217824	0	0	ad:Urmiye, Zencan	UYUMLU	irak-selcuklu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[56]	m-006243	1194-01-01	irak-selcuklu	toprak-kayip	azalis	-128626	0	0	ad:Kâşân, Sâve, Zencan	UYUMLU	irak-selcuklu: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[58]	m-006623	1217-04-10	harizmsah	toprak-kazanc	artis	15224	0	0	ad:Zencan	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[59]	m-004675	1063-01-04	buyuk-selcuklu	toprak-kazanc	artis	15610	0	0	ad:Urmiye	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[60]	m-005964	1175-01-01	ildenizli	toprak-kazanc	artis	15536	0	0	ad:Urmiye	UYUMLU	ildenizli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[62]	m-006761	1226-01-02	harizmsah	toprak-kazanc	artis	15466	0	0	ad:Urmiye	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[66]	m-005326	1118-05-06	irak-selcuklu	toprak-kazanc	artis	217824	0	0	ad:Kâşân, Sâve	UYUMLU	irak-selcuklu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[68]	m-004464	1040-09-11	buyuk-selcuklu	toprak-kazanc	artis	99549	0	0	ad:Zerenc (Sîstan)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[69]	m-005775	1157-02-13	buyuk-selcuklu	toprak-kayip	azalis	0			ad:Artvin, Tûs, Zerenc (Sîstan)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (buyuk-selcuklu)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[70]	m-004781	1072-09-17	buyuk-selcuklu	toprak-kazanc	artis	14067	0	0	ad:Tûs	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[72]	m-005311	1118-01-01	mengucuklu	toprak-kazanc	artis	16446	0	0	ad:Divriği	UYUMLU	mengucuklu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[73]	m-006778	1228-01-01	mengucuklu	toprak-kayip	azalis	-23248	0	22	ad:Divriği, Karahisâr-ı Şarkî (Şe	UYUMLU	mengucuklu: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[75]	m-006883	1234-01-01	selcuklu	toprak-kazanc	artis	0	0		ad:Palu	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1234-01-01 günü artuklu kırılması var (39.06,38.91); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[111]	m-006342	1201-10-01	salgurlu	toprak-kazanc	artis	25347	0	0	ad:Katîf	UYUMLU	salgurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[112]	m-006804	1229-01-01	salgurlu	toprak-kayip	azalis	-25347	0	0	ad:Katîf	UYUMLU	salgurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[123]	m-004802	1075-01-01	buyuk-selcuklu	toprak-kazanc	artis	0	0		ad:Alaşehir	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1075-01-01 günü bizans kırılması var (38.35,28.52); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[124]	m-005084	1098-01-01	bizans	toprak-kazanc	artis	0	0		ad:Alaşehir	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1098-01-01 günü selcuklu kırılması var (38.35,28.52); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[126]	m-006259	1196-01-01	selcuklu	toprak-kazanc	artis	0	0		ad:Bolu, Safranbolu	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1196-01-01 günü bizans kırılması var (41.25,32.69); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[127]	m-005855	1165-01-01	selcuklu	toprak-kazanc	artis	20001	0	0	ad:Karaman	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[128]	m-006510	1210-01-01	kilikya-ermeni	toprak-kazanc	artis	19974	0	4	ad:Ereğli (Konya)	UYUMLU	kilikya-ermeni: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[129]	m-006597	1216-01-01	selcuklu	toprak-kazanc	artis	19972	0	4	ad:Ereğli (Konya)	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[130]	m-004832	1077-01-01	buyuk-selcuklu	toprak-kazanc	artis	0	0		ad:Ereğli (Konya)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1077-01-01 günü bizans kırılması var (37.51,34.05); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[133]	m-006303	1199-01-06	kilikya-ermeni	toprak-kazanc	artis	13467	0	5	ad:Silifke	UYUMLU	kilikya-ermeni: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[134]	m-006511	1210-01-01	kilikya-ermeni	toprak-kayip	azalis	19974	0	0	ad:Silifke	UYUMLU (yön ters etiketli)	kilikya-ermeni: gövde +19974 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_ONCE1281_GERIYE[135]	m-005903	1170-09-14	selcuklu	toprak-kazanc	artis	16870	0	0	ad:Aksaray	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[136]	m-005077	1097-07-01	selcuklu	toprak-kazanc	artis	15980	-12	14	ad:Akşehir	UYUMLU (±12 gün)	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[143]	m-004984	1090-03-06	buyuk-selcuklu	toprak-kazanc	artis	0	0		ad:Humus	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1090-03-06 günü buyuk-selcuklu kırılması var (34.73,36.71); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[144]	m-005166	1103-01-01	buyuk-selcuklu	toprak-kayip	azalis	-3862	0	74	ad:Humus	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[145]	m-005531	1137-01-01	zengi-musul	toprak-kazanc	artis	0	0		ad:Humus	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1137-01-01 günü zengi-musul kırılması var (34.73,36.71); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[146]	m-005631	1146-06-13	zengi-musul	toprak-kayip	azalis	0	0		ad:Humus	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1146-06-13 günü zengi-musul kırılması var (34.73,36.71); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[147]	m-005732	1154-03-18	zengi-halep	toprak-kazanc	artis	0	0		ad:Humus	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1154-03-18 günü zengi-halep kırılması var (34.73,36.71); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[148]	m-005966	1175-01-01	eyyubi	toprak-kazanc	artis	0	0		ad:Humus	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1175-01-01 günü zengi-halep kırılması var (34.73,36.71); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[152]	m-004900	1084-01-01	selcuklu	toprak-kazanc	artis	0	0		ad:Behisni (Besni)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1084-01-01 günü bizans kırılması var (37.07,37.38); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[153]	m-005064	1097-01-01	selcuklu	toprak-kayip	azalis	0	0		ad:Behisni (Besni)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1097-01-01 günü selcuklu kırılması var (37.07,37.38); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[155]	m-005681	1150-01-01	selcuklu	toprak-kazanc	artis	-799	0	39	ad:Behisni (Besni)	UYUMLU	urfa-kontlugu: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[156]	m-005738	1155-01-01	zengi-halep	toprak-kazanc	artis	0	0		ad:Behisni (Besni)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1155-01-01 günü selcuklu kırılması var (37.07,37.38); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[157]	m-005931	1173-01-01	zengi-halep	toprak-kayip	azalis	0	0		ad:Behisni (Besni)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1173-01-01 günü zengi-halep kırılması var (37.07,37.38); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[159]	m-007359	1261-01-01	kilikya-ermeni	toprak-kazanc	artis	-3293	0	87	ad:Behisni (Besni)	UYUMLU	ilhanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[169]	m-006028	1180-05-28	zengi-cizre	toprak-kazanc	artis	7018	0	0	ad:Cizre	UYUMLU	zengi-cizre: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[170]	m-007164	1251-01-01	lului	toprak-kazanc	artis	7130	0	0	ad:Cizre	UYUMLU	lului: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[173]	m-004920	1085-04-29	buyuk-selcuklu	toprak-kazanc	artis	6657	0	0	ad:Siirt	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[174]	m-005025	1093-02-01	suriye-selcuklu	toprak-kazanc	artis	6723	0	0	ad:Siirt	UYUMLU	suriye-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[175]	m-005174	1104-01-01	buyuk-selcuklu	toprak-kazanc	artis	6684	0	0	ad:Siirt	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[176]	m-005600	1143-07-16	zengi-musul	toprak-kazanc	artis	6123	0	0	ad:Siirt	UYUMLU	zengi-musul: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[177]	m-006872	1233-01-01	zengi-musul	toprak-kayip	azalis	-12658	0	0	ad:Siirt	UYUMLU	zengi-musul: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[232]	m-006677	1221-01-01	mogol-imparatorlugu	toprak-kazanc	artis	452867	0	0	ad:Gazne	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[249]	m-006723	1224-01-01	selcuklu	toprak-kazanc	artis	9334	0	0	ad:Sudak (Suğdak)	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[250]	m-006967	1239-01-01	selcuklu	toprak-kayip	azalis	-9329	0	0	ad:Sudak (Suğdak)	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[252]	m-004751	1071-01-01	saltuklu	toprak-kazanc	artis	25283	0	0	ad:Pasinler (Hasankale)	UYUMLU	saltuklu: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[253]	m-004767	1071-08-26	danismendli	toprak-kazanc	artis	16390	0	0	ad:Karahisâr-ı Şarkî (Şebinkarahi	UYUMLU	danismendli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[254]	m-005893	1170-01-01	saltuklu	toprak-kazanc	artis	16343	0	0	ad:Karahisâr-ı Şarkî (Şebinkarahi	UYUMLU	saltuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[255]	m-006343	1201-10-01	mengucuklu	toprak-kazanc	artis	16326	0	0	ad:Karahisâr-ı Şarkî (Şebinkarahi	UYUMLU	mengucuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[265]	m-004713	1068-01-01	buyuk-selcuklu	toprak-kazanc	artis	7717	0	0	ad:Artvin	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[266]	m-004773	1072-01-01	saltuklu	toprak-kazanc	artis	14640	0	0	ad:Bayburt	UYUMLU	saltuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[270]	m-006934	1237-01-01	artuklu	toprak-kazanc	artis	2458	0	0	ad:Nusaybin	UYUMLU	artuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[271]	m-005578	1141-09-09	buyuk-selcuklu	toprak-kayip	azalis	-4166	0	0	ad:Termez	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[272]	m-006462	1206-01-01	harizmsah	toprak-kazanc	artis	5068	0	0	ad:Termez	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[273]	m-006653	1220-01-01	mogol-imparatorlugu	toprak-kazanc	artis	176853	0	0	ad:Termez	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[277]	m-004752	1071-01-01	buyuk-selcuklu	toprak-kazanc	artis	3750	0	0	ad:Ahlat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[278]	m-005109	1100-01-01	ahlatsahlar	toprak-kazanc	artis	3714	0	0	ad:Ahlat	UYUMLU	ahlatsahlar: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[279]	m-006486	1207-07-28	eyyubi	toprak-kazanc	artis	3804	0	0	ad:Ahlat	UYUMLU	eyyubi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[280]	m-006838	1230-04-01	harizmsah	toprak-kazanc	artis	3953	0	0	ad:Ahlat	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[281]	m-006845	1231-01-01	harizmsah	toprak-kayip	azalis	-160230	0	0	ad:Ahlat	UYUMLU	harizmsah: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[282]	m-006871	1232-10-18	selcuklu	toprak-kazanc	artis	3891	0	0	ad:Ahlat	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[283]	m-007049	1243-07-01	mogol-imparatorlugu	toprak-kazanc	artis	15173	0	0	ad:Ahlat	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[286]	m-009970	1472-01-01	akkoyunlu	toprak-kazanc	artis	5619	0	0	ad:Ahlat	UYUMLU	akkoyunlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[287]	m-010182	1489-01-01	akkoyunlu	toprak-kayip	azalis	-5617	0	0	ad:Ahlat	UYUMLU	akkoyunlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[290]	m-010951	1535-01-01	osmanli	toprak-kazanc	artis	15364	0	0	ad:Ahlat	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[291]	m-017759	1923-10-29	osmanli	toprak-kayip	azalis	806	0	117	ad:Ahlat, Harran, Kadıköy, Meyyâf	UYUMLU	turkiye-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[292]	m-004930	1086-01-01	buyuk-selcuklu	toprak-kazanc	artis	10359	0	0	ad:Harran	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[293]	m-005021	1093-01-01	suriye-selcuklu	toprak-kazanc	artis	17424	0	0	ad:Harran	UYUMLU	suriye-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[294]	m-005051	1096-01-01	suriye-selcuklu	toprak-kayip	azalis	-10263	0	0	ad:Harran	UYUMLU	suriye-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[295]	m-005199	1105-01-01	selcuklu	toprak-kazanc	artis	10301	0	0	ad:Harran	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[296]	m-005214	1107-01-01	selcuklu	toprak-kayip	azalis	-10301	0	0	ad:Harran	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[297]	m-005405	1127-01-01	zengi-musul	toprak-kazanc	artis	16233	0	0	ad:Harran	UYUMLU	zengi-musul: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[298]	m-005671	1149-01-01	zengi-halep	toprak-kazanc	artis	10301	0	0	ad:Harran	UYUMLU	zengi-halep: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[299]	m-005894	1170-01-01	zengi-halep	toprak-kayip	azalis	-10307	0	0	ad:Harran	UYUMLU	zengi-halep: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[301]	m-006893	1235-01-01	selcuklu	toprak-kazanc	artis	10315	0	0	ad:Harran	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[302]	m-006913	1236-01-01	selcuklu	toprak-kayip	azalis	-10315	0	0	ad:Harran	UYUMLU	selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[306]	m-010593	1516-01-01	osmanli	toprak-kazanc	artis	7279	0	201	ad:Harran	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[329]	m-010614	1516-08-24	osmanli	toprak-kazanc	artis	142075	0		yok	UYUMLU	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[330]	m-004929	1085-08-30	buyuk-selcuklu	toprak-kazanc	artis	7598	0	0	ad:Meyyâfârikīn	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[331]	m-005028	1093-04-12	suriye-selcuklu	toprak-kazanc	artis	7543	0	0	ad:Meyyâfârikīn	UYUMLU	suriye-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[332]	m-005238	1109-05-01	ahlatsahlar	toprak-kazanc	artis	7575	0	0	ad:Meyyâfârikīn	UYUMLU	ahlatsahlar: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[333]	m-005288	1115-01-01	buyuk-selcuklu	toprak-kazanc	artis	7822	0	0	ad:Meyyâfârikīn	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[334]	m-005356	1121-03-22	artuklu	toprak-kazanc	artis	7824	0	0	ad:Meyyâfârikīn	UYUMLU	artuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[335]	m-006090	1184-04-14	ahlatsahlar	toprak-kazanc	artis	7790	0	0	ad:Meyyâfârikīn	UYUMLU	ahlatsahlar: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[336]	m-006114	1185-04-04	eyyubi	toprak-kazanc	artis	7926	0	0	ad:Meyyâfârikīn	UYUMLU	eyyubi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[337]	m-006198	1191-01-01	artuklu	toprak-kazanc	artis	8060	0	0	ad:Meyyâfârikīn	UYUMLU	artuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[338]	m-006210	1192-01-01	eyyubi	toprak-kazanc	artis	7935	0	0	ad:Meyyâfârikīn	UYUMLU	eyyubi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[343]	m-010571	1515-01-01	osmanli	toprak-kazanc	artis	6890	0	0	ad:Meyyâfârikīn	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[358]	m-017179	1917-01-01	ingiltere	toprak-kazanc	artis	-161	0		yok	UYUMLU	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[362]	m-010594	1516-01-01	osmanli	toprak-kazanc	artis	7279	0		yok	UYUMLU	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[363]	m-017180	1917-01-01	osmanli	toprak-kayip	azalis	-161	0		yok	UYUMLU	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[370]	m-004895	1083-01-01	selcuklu	toprak-kazanc	artis	4263	0		yok	UYUMLU	selcuklu: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[371]	m-005083	1097-10-08	selcuklu	toprak-kayip	azalis	-4260	0		yok	UYUMLU	selcuklu: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[378]	m-017502	1919-11-01	osmanli	toprak-kayip	azalis	-1294	0		yok	UYUMLU	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[381]	m-017503	1919-11-01	osmanli	toprak-kayip	azalis	-1294	0		yok	UYUMLU	osmanli: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[383]	m-004937	1086-04-18	buyuk-selcuklu	toprak-kazanc	artis	3000	0	0	ad:Şeyzer	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[384]	m-005440	1128-01-06	zengi-musul	toprak-kazanc	artis	3063	0	0	ad:Şeyzer	UYUMLU	zengi-musul: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[385]	m-005781	1157-08-01	zengi-halep	toprak-kazanc	artis	2538	0	0	ad:Şeyzer	UYUMLU	zengi-halep: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[386]	m-006071	1183-06-12	eyyubi	toprak-kazanc	artis	2599	0	0	ad:Şeyzer	UYUMLU	eyyubi: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[406]	m-006679	1221-01-01	harizmsah	toprak-kazanc	artis	-35176	0		yok	UYUMLU	abbasi: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[407]	m-006725	1224-01-01	harizmsah	toprak-kayip	azalis	-35093	0		yok	UYUMLU	harizmsah: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[415]	m-008482	1352-01-01	osmanli	toprak-kazanc	artis	0			ad:Kadıköy	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli,bizans)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[416]	m-009100	1402-07-28	osmanli	toprak-kayip	azalis	-646002	0	0	ad:Kadıköy	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[417]	m-009728	1453-05-29	osmanli	toprak-kazanc	artis	6090	0	0	ad:Kadıköy	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[450]	m-039467	1071-08-26	mengucuklu	toprak-kazanc	artis	-38343	0	42	ad:Erzincan	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[124]	m-006655	1220-01-01	mogol-imparatorlugu	toprak-kazanc	artis	176853	0	0	ad:Andican	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[157]	m-006513	1210-01-01	harizmsah	toprak-kazanc	artis	79221	0	0	ad:Hokand	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[189]	m-006329	1201-01-01	gurlu	toprak-kazanc	artis	77179	0	0	ad:Merv (Mari)	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[222]	m-004462	1040-05-23	buyuk-selcuklu	toprak-kazanc	artis	81035	0	0	ad:Herat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[226]	m-006581	1215-01-01	harizmsah	toprak-kazanc	artis	80005	0	0	ad:Bâmiyan	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[228]	m-004448	1038-05-09	buyuk-selcuklu	toprak-kazanc	artis	152768	0	0	ad:Serahs	UYUMLU	buyuk-selcuklu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[230]	m-004468	1041-01-01	gazneli	toprak-kazanc	artis	81015	0	0	ad:Herat	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[306]	m-004491	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	101083	0	0	ad:Belh	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[307]	m-005779	1157-04-26	horasan-oguz-hakimiyeti	toprak-kazanc	artis	-233769	0	0	ad:Merv (Mari)	UYUMLU	buyuk-selcuklu: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[314]	m-006698	1221-11-26	mogol-imparatorlugu	toprak-kazanc	artis	36771	0	0	ad:Bâmiyan	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[318]	m-006537	1211-01-01	kuclug-karahitay	toprak-kazanc	artis	-180526	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	karahitay: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[319]	m-006671	1220-03-01	mogol-imparatorlugu	toprak-kazanc	artis	81762	-20	107	ad:Cizzah	UYUMLU (±20 gün)	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[322]	m-004681	1064-01-01	buyuk-selcuklu	toprak-kazanc	artis	90129	0	0	ad:Herat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[332]	m-006236	1193-01-07	harizmsah	toprak-kazanc	artis	76727	0	0	ad:Merv (Mari)	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[333]	m-006384	1204-01-01	harizmsah	toprak-kazanc	artis	76734	0	0	ad:Merv (Mari)	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[334]	m-006156	1187-03-13	harizmsah	toprak-kazanc	artis	34419	0	0	ad:Nîşâbur	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[335]	m-006326	1200-07-04	gurlu	toprak-kazanc	artis	34316	0	0	ad:Nîşâbur	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[26]	m-013890	1774-07-21	kirim	antlasma	degisim	228728	0	0	ad:Aluşta	UYUMLU	kirim: başladı
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[46]	m-013055	1699-01-26	lehistan	antlasma	degisim	44690	0	115	ad:Kamaniçe	UYUMLU	lehistan: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[63]	m-010013	1475-12-01	osmanli	isgal	degisim	1829	0	0	ad:Mankup	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[88]	m-004886	1082-01-01	__BOSLUK__	isgal	degisim	-4751	0	0	ad:Tarsus	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[5]	m-006244	1194-01-01	harizmsah	toprak-kazanc	artis	61816	0	0	ad:Hemedan	UYUMLU	harizmsah: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[6]	m-006680	1221-01-01	mogol-imparatorlugu	toprak-kayip	azalis	452867	0	0	ad:Hemedan	UYUMLU (yön ters etiketli)	mogol-imparatorlugu: gövde +452867 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[13]	m-007452	1266-08-24	memluk	toprak-kayip	azalis	2335	0	0	ad:Misis (Yakapınar)	UYUMLU (yön ters etiketli)	memluk: gövde +2335 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[16]	m-004492	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	101083	0	0	ad:Hemedan	UYUMLU	buyuk-selcuklu: gövde değişti
+OLAYLAR_2S_0918[2]	m-015342	1841-10-01	osmanli	toprak-kayip	azalis	0			ad:Lahsa	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_2S_0918[10]	m-009841	1462-01-01	akkoyunlu	toprak-kazanc	artis	7980	0	0	ad:Hasankeyf	UYUMLU	akkoyunlu: gövde değişti
+OLAYLAR_ORTADOGU_0919[0]	m-014398	1801-01-01	osmanli	toprak-kayip	azalis	3	0	564	ad:Türabe	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_ORTADOGU_0919[1]	m-014795	1816-01-01	osmanli	toprak-kayip	azalis	0	0		ad:Türabe	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_ORTADOGU_0919[2]	m-014839	1819-08-13	osmanli	toprak-kayip	azalis	0	0		ad:Dilem (Harc)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_2S_0919[3]	m-008474	1351-01-01	karakoyunlu	kurulus	degisim	56001	0	0	ad:Erciş	UYUMLU	karakoyunlu: başladı
+OLAYLAR_2S_0919[63]	m-016789	1911-01-01	osmanli	fetih	degisim	0			ad:Cânet (Djanet)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_2S_0919[70]	m-008739	1378-01-01	mutahharten	toprak-kazanc	artis	22277	0	0	ad:Erzincan	UYUMLU	mutahharten: başladı
+OLAYLAR_2S0920[0]	m-008876	1387-05-08	osmanli		degisim	3951	0	0	ad:Karaferye (Veria)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[1]	m-011223	1552-08-01	osmanli		degisim	16535	0	1	ad:Lugos (Lugoj)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[2]	m-016857	1912-10-22	osmanli		degisim	-3064	2	27	ad:Priştine, Kosova	UYUMLU (±2 gün)	osmanli: gövde değişti
+OLAYLAR_2S0920[3]	m-016880	1912-11-18	osmanli		degisim	-21594	10	29	ad:Manastır (Bitola)	UYUMLU (±10 gün)	osmanli: gövde değişti
+OLAYLAR_2S0920[4]	m-016886	1912-11-28	osmanli		degisim	-21594	0	0	ad:Avlonya, Akçahisar (Kruja), Ay	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[5]	m-016887	1912-11-29	osmanli		degisim	-21594	-1	23	ad:Ohri, Debre (Dibra)	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_2S0920[6]	m-016903	1913-04-23	osmanli		degisim	-2411	0	0	ad:İşkodra (Shkodër)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[7]	m-016905	1913-05-14	karadag		degisim	-2409	0	0	ad:İşkodra (Shkodër)	UYUMLU	karadag: gövde değişti
+OLAYLAR_2S0920[9]	m-016916	1913-07-08	osmanli		degisim	-87938	0	0	ad:Lahsa, Hüfûf, Katîf, Ukayr (Uc	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[10]	m-017022	1914-11-22	osmanli	isgal	degisim	-54541	0	1	ad:Basra, Fâv, Kürne, Ammâre, Nâs	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[13]	m-017354	1918-10-27	osmanli	isgal	degisim	-9636	0	0	ad:Halep	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S0920[25]	m-016638	1902-03-01	osmanli	fetih	degisim	0			ad:Zaria (Zazzau)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_2S0920[26]	m-016645	1903-02-01	osmanli	fetih	degisim	0			ad:Kano	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_2S0920[27]	m-018232	1942-01-01	osmanli	isgal	degisim	0			ad:Labuan (Victoria)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_MISIR1801[0]	m-014409	1801-05-14	osmanli	savas	degisim	0			ad:Dimyat	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_MISIR1801[1]	m-014411	1801-06-27	osmanli	savas	degisim	0			ad:Kahire, Süveyş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_MISIR1801[2]	m-014413	1801-08-31	osmanli	savas	degisim	0			ad:İskenderiye	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_SENUSI_0919[0]	m-011197	1551-07-01	osmanli		degisim	127	0	79	ad:Lugos (Lugoj)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENUSI_0919[1]	m-011261	1554-04-07	osmanli		degisim	0			ad:Lugos (Lugoj)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_SENUSI_0919[3]	m-012964	1691-01-01	osmanli		degisim	1668	0	81	ad:Lugos (Lugoj)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENUSI_0919[4]	m-013259	1716-10-18	osmanli		degisim	-1491	0	0	ad:Lugos (Lugoj)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENUSI_0919[5]	m-012912	1688-01-01	osmanli		degisim	-2742	0	0	ad:Orsova (Eski Orsova)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENUSI_0919[6]	m-012934	1689-07-15	osmanli		degisim	889	0	0	ad:Orsova (Eski Orsova)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENUSI_0919[7]	m-013516	1738-05-08	osmanli		degisim	938	0	0	ad:Orsova (Eski Orsova)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SENUSI_0919[8]	m-013265	1717-01-01	osmanli		degisim	-2739	0	0	ad:Orsova (Eski Orsova)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[0]	m-010763	1523-01-01	osmanli		degisim	2297	0	0	ad:Ostrovica (Stara Ostrovica, Ku	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[1]	m-010838	1527-05-01	osmanli		degisim	4226	0	0	ad:Udbina, Krbava ovası (Lika)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[2]	m-011827	1592-01-01	osmanli		degisim	1420	0	0	ad:Drežnik (Drežnik Grad)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[3]	m-012354	1636-01-01	osmanli		degisim	2347	0	0	ad:Cetin (Cetingrad)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[4]	m-012377	1638-01-01	osmanli		degisim	-1955	0	0	ad:Cetin (Cetingrad)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[5]	m-012725	1670-01-01	osmanli		degisim	-87607	0	0	ad:Cetin (Cetingrad)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[6]	m-012930	1689-01-01	osmanli		degisim	-3586	0	0	ad:Udbina, Gospić (Lika)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0069[7]	m-014069	1788-01-01	osmanli		degisim	0			ad:Drežnik (Drežnik Grad)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0069[8]	m-014123	1790-01-01	osmanli		degisim	0			ad:Cetin (Cetingrad)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_SERHAT[0]	m-009445	1428-01-01	osmanli	fetih	degisim	15571	0	0	ad:Alacahisar (Kruševac)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_SERHAT[1]	m-009599	1443-01-01	osmanli	kayip	azalis	0	0	357	ad:Şehirköy (Pirot)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_SERHAT[2]	m-009792	1458-01-01	osmanli	fetih	degisim	3419	0	0	ad:Alacahisar (Kruševac)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0043A[0]	m-009769	1456-01-01	osmanli	fetih	degisim	12566	0	0	ad:Şehirköy (Pirot)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0043KIRIM[0]	m-010805	1526-01-01	osmanli		degisim	-4929	0	331	ad:Kızıkermen (Gazi Kerman)	UYUMSUZ	osmanli: değişim olay yerinden 331 km uzakta
+OLAYLAR_P0043KIRIM[1]	m-014158	1791-07-26	osmanli		degisim	-6750	9	275	ad:Anapa, Kuban kıyısı	UYUMLU (±9 gün)	osmanli: gövde değişti
+OLAYLAR_P0043KIRIM[2]	m-015037	1828-06-24	osmanli		degisim	-3280	2	376	ad:Anapa, Kuban kıyısı	UYUMSUZ	osmanli: değişim olay yerinden 376 km uzakta
+OLAYLAR_P0043KIRIM[3]	m-013931	1776-12-03	osmanli		degisim	0			ad:Or Kapı (Ferahkirman)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0044[0]	m-011300	1556-01-01	osmanli	idari	degisim	23205	0	0	ad:Tobruk	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0044[1]	m-011309	1556-07-16	osmanli	fetih	degisim	849	0	0	ad:Kostayniçe (Kostajnica)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0044[3]	m-011585	1574-01-01	osmanli	fetih	degisim	4338	0	0	ad:Mâku	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0048[0]	m-011830	1592-01-01	osmanli	isyan	degisim	1420	0	327	ad:Luristan (Hürremâbâd)	UYUMSUZ	osmanli: değişim olay yerinden 327 km uzakta
+OLAYLAR_P0048[1]	m-011998	1603-01-01	osmanli		degisim	-17982	0	35	ad:Luristan (Hürremâbâd), Nihâven	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[1]	m-011653	1578-08-09	osmanli		degisim	21681	0	0	ad:Ahıska, Altunkale, Hırtıs, Ahı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[2]	m-011282	1555-05-29	osmanli	antlasma	degisim	7	0	1097	ad:Zugdidi (Megrelya/Odişi merkez	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0049[6]	m-017455	1919-04-29	osmanli		degisim	-9928	1	1014	ad:Antalya	UYUMSUZ	osmanli: değişim olay yerinden 1014 km uzakta
+OLAYLAR_P0049[7]	m-017534	1920-02-11	osmanli	savas	degisim	0			ad:Maraş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[8]	m-017542	1920-04-11	osmanli	savas	degisim	-744832	12	0	ad:Urfa	UYUMLU (±12 gün)	osmanli: gövde değişti
+OLAYLAR_P0049[10]	m-017598	1920-10-30	osmanli		degisim	0			ad:Kars, Sarıkamış, Digor, Arpaça	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[11]	m-017600	1920-11-07	osmanli	savas	degisim	0			ad:Gümrü (Aleksandropol)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[12]	m-017603	1920-11-12	osmanli		degisim	0			ad:Iğdır	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[13]	m-017621	1921-02-09	osmanli	savas	degisim	0			ad:Antep	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[14]	m-017624	1921-02-23	osmanli		degisim	0			ad:Ardahan, Artvin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[15]	m-017631	1921-03-16	osmanli	antlasma	degisim	0			ad:Kars	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[16]	m-017642	1921-06-01	osmanli		degisim	0			ad:Antalya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0049[17]	m-011032	1538-11-27	osmanli	vassal	degisim	3	0	1162	ad:Seyûn (Sayvan)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0049[18]	m-011999	1603-01-01	osmanli		degisim	-17982	0	0	ad:Tiflis, Gori, Zagem (Kaheti), 	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[19]	m-011765	1587-01-01	osmanli		degisim	2046	0	0	ad:Gori	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[20]	m-011673	1579-07-26	osmanli		degisim	3338	0	0	ad:Poti (Faş Kalesi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[21]	m-012399	1640-01-01	osmanli		degisim	-3007	0	0	ad:Poti (Faş Kalesi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[23]	m-014606	1809-11-27	osmanli		degisim	-3279	0	0	ad:Poti (Faş Kalesi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[24]	m-014679	1812-12-19	osmanli	antlasma	degisim	3280	0	0	ad:Poti (Faş Kalesi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[25]	m-015038	1828-06-26	osmanli		degisim	-3280	0	0	ad:Poti (Faş Kalesi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[26]	m-013446	1733-08-17	osmanli		degisim	-32375	0	0	ad:Şamahı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[27]	m-017074	1915-07-25	osmanli		degisim	-11151	0	0	ad:Nâsıriye	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0049[28]	m-013367	1724-05-06	osmanli		degisim	7353	0	0	ad:Hoy	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0050[1]	m-010835	1527-01-01	osmanli		degisim	4936	0	933	ad:Bihaç (Bihać)	UYUMSUZ	osmanli: değişim olay yerinden 933 km uzakta
+OLAYLAR_P0050[4]	m-017564	1920-07-01	osmanli		degisim	-567	0	9357	ad:Kudüs, Gazze, Yafa, Akkâ, Nabl	UYUMSUZ	osmanli: değişim olay yerinden 9357 km uzakta
+OLAYLAR_P0050[5]	m-017690	1922-03-15	osmanli		degisim	0			ad:Kahire, İskenderiye	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0051[0]	m-010083	1480-01-01	osmanli		degisim	0	0	588	ad:Hacıbey (Odessa)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0052[0]	m-016288	1884-01-01	osmanli		degisim	-220	-9	200	ad:Şırnak	UYUMLU (±9 gün)	osmanli: gövde değişti
+OLAYLAR_P0053[0]	m-012224	1624-01-01	osmanli		degisim	-26006	0	0	ad:Musul, Kerkük	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0053[1]	m-012229	1625-01-01	osmanli		degisim	26006	0	0	ad:Musul, Kerkük, Altınköprü	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0053[2]	m-012283	1630-03-16	osmanli		degisim	5956	0	0	ad:Şehrizor	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0055[0]	m-008689	1371-09-26	osmanli	vassal	degisim	3874	0	229	ad:Köstendil (Velbujd), Ustrumca,	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0055[1]	m-009261	1412-01-01	osmanli		degisim	0			ad:Şehirköy (Pirot)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0055[2]	m-011013	1538-01-01	osmanli		degisim	1309	0	238	ad:Herseknovi (Herceg Novi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0055[3]	m-011044	1539-08-10	osmanli		degisim	0			ad:Herseknovi (Herceg Novi)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0055[4]	m-008654	1369-01-01	osmanli		degisim	8746	0	0	ad:Elhova (Elhovo)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0055[6]	m-014371	1799-02-18	osmanli		degisim	0			ad:El-Arîş, Sina	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0055[7]	m-014386	1799-12-28	osmanli	savas	degisim	0			ad:El-Arîş, Sina	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[0]	m-013535	1739-08-28	osmanli	savas	degisim	-12335	21	387	yer_kon	UYUMSUZ	osmanli: değişim olay yerinden 387 km uzakta
+OLAYLAR_P0056[1]	m-013810	1769-01-01	osmanli	savas	degisim	0			ad:Hotin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[2]	m-014070	1788-01-01	osmanli	savas	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[3]	m-014531	1806-11-23	osmanli	savas	degisim	0			ad:Hotin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[4]	m-014535	1806-11-30	osmanli		degisim	0			ad:Akkirman, Dinyester ağzı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[5]	m-014537	1806-12-25	osmanli		degisim	0			ad:Bükreş, Eflak	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[6]	m-014620	1810-06-10	osmanli		degisim	0			ad:Silistre, Tuna'nın sağ yakası	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[7]	m-014631	1810-10-01	osmanli		degisim	0			ad:Niğbolu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[9]	m-015035	1828-05-07	osmanli	savas	degisim	0			ad:Yaş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[10]	m-015058	1829-06-30	osmanli		degisim	0			ad:Silistre, Tuna'nın sağ yakası	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0056[11]	m-015221	1836-01-01	osmanli		degisim	6848	0	1189	ad:Silistre	UYUMSUZ	osmanli: değişim olay yerinden 1189 km uzakta
+OLAYLAR_P0056[12]	m-015547	1853-07-03	osmanli	savas	degisim	0			ad:Yaş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[0]	m-017438	1919-01-23	osmanli		degisim	-3164	-30	252	ad:Eskişehir	UYUMLU (±30 gün)	osmanli: gövde değişti
+OLAYLAR_P0057[1]	m-017461	1919-05-11	osmanli		degisim	-9928	-11	1284	ad:Bodrum, Marmaris, Kuşadası, Fe	UYUMSUZ	osmanli: değişim olay yerinden 1284 km uzakta
+OLAYLAR_P0057[2]	m-017465	1919-05-26	osmanli		degisim	-9928	-26	1226	ad:Manisa, Aydın	UYUMSUZ	osmanli: değişim olay yerinden 1226 km uzakta
+OLAYLAR_P0057[3]	m-017473	1919-06-28	osmanli		degisim	0			ad:Burdur, Isparta	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[4]	m-017475	1919-06-30	osmanli	savas	degisim	0			ad:Aydın	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[5]	m-017483	1919-07-23	osmanli		degisim	0			ad:Muğla	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[6]	m-017536	1920-03-20	osmanli		degisim	0			ad:Eskişehir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[7]	m-017560	1920-06-22	osmanli	savas	degisim	-567	9	620	ad:Balıkesir	UYUMSUZ	osmanli: değişim olay yerinden 620 km uzakta
+OLAYLAR_P0057[8]	m-017567	1920-07-08	osmanli		degisim	-567	-7	666	ad:Bursa	UYUMSUZ	osmanli: değişim olay yerinden 666 km uzakta
+OLAYLAR_P0057[9]	m-017571	1920-07-20	osmanli		degisim	-567	-19	410	ad:Edirne	UYUMSUZ	osmanli: değişim olay yerinden 410 km uzakta
+OLAYLAR_P0057[11]	m-017584	1920-08-29	osmanli		degisim	0			ad:Uşak, Gediz	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[12]	m-017597	1920-10-25	osmanli		degisim	0			ad:İnegöl, Yenişehir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[13]	m-017634	1921-03-23	osmanli	savas	degisim	0			ad:Bilecik, Afyon, Adapazarı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[14]	m-017635	1921-03-28	osmanli		degisim	0			ad:Batum	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[15]	m-017638	1921-04-07	osmanli	savas	degisim	0			ad:Karahisâr-ı Sâhib (Afyon)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[16]	m-017645	1921-06-28	osmanli		degisim	0			ad:İzmit, Adapazarı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[17]	m-017646	1921-07-05	osmanli		degisim	0			ad:Muğla	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[18]	m-017647	1921-07-20	osmanli		degisim	0			ad:Eskişehir, Kütahya, Bilecik	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[20]	m-017704	1922-08-27	osmanli		degisim	0			ad:Karahisâr-ı Sâhib (Afyon)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[21]	m-017705	1922-08-30	osmanli	savas	degisim	0			ad:Kütahya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[22]	m-017706	1922-09-01	osmanli		degisim	0			ad:Uşak	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[23]	m-017707	1922-09-02	osmanli		degisim	0			ad:Eskişehir	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[24]	m-017708	1922-09-06	osmanli		degisim	0			ad:Bilecik	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[25]	m-017709	1922-09-07	osmanli		degisim	0			ad:Aydın	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[26]	m-017712	1922-09-11	osmanli		degisim	0			ad:Bursa	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[27]	m-017719	1922-11-10	osmanli		degisim	0			ad:Kırklareli	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[28]	m-017500	1919-10-15	osmanli	isgal	degisim	-1294	17	906	ad:Gümülcine, İskeçe, Dedeağaç (A	UYUMSUZ	osmanli: değişim olay yerinden 906 km uzakta
+OLAYLAR_P0057[29]	m-017618	1921-01-01	osmanli		degisim	0			ad:Burdur	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[30]	m-011323	1557-04-02	osmanli		degisim	5247	0	0	ad:Masavva, Arkîko, Dahlak (Dehle	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0057[32]	m-017693	1922-04-29	osmanli		degisim	0			ad:Marmaris, Kuşadası	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0057[35]	m-010932	1534-01-01	osmanli		degisim	16280	0	0	ad:Pasinler (Hasankale)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0057[36]	m-017287	1918-03-12	osmanli		degisim	1453	-10	65	ad:Pasinler (Hasankale)	UYUMLU (±10 gün)	osmanli: gövde değişti
+OLAYLAR_P0057[37]	m-017183	1917-01-09	osmanli		degisim	-3309	0	0	ad:Refah	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0058[3]	m-009409	1424-02-22	osmanli	antlasma	degisim	1245	0	3	ad:İstanbul	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0058[4]	m-010566	1514-10-23	osmanli		degisim	6812	0	0	ad:Bayburt, Kiğı, Erzincan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_OK107[0]	m-010590	1515-09-19	osmanli		degisim	27137	0	0	ad:Nusaybin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_OK107[1]	m-010565	1514-09-15	osmanli		degisim	-7864	0	0	ad:Tebriz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_OK106[0]	m-015418	1847-05-31	osmanli	antlasma	degisim	-4832	0	553	ad:Erzurum	UYUMSUZ	osmanli: değişim olay yerinden 553 km uzakta
+OLAYLAR_OK106[1]	m-013102	1703-05-17	osmanli		degisim	-0	0	6	ad:Yenikale, Kerç Boğazı	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_H7_ASAMA[10]	m-013582	1743-02-25	osmanli	savas	degisim	0			ad:Kerkük, Musul	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_H7_ASAMA[13]	m-013071	1700-01-01	osmanli		degisim	12684	0	0	ad:İnebahtı (Lepanto / Naupaktos)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_T5_1000A[17]	m-005165	1102-09-18	danismendli	toprak-kazanc	artis	-16796	0	0	ad:Eski Malatya (Battalgazi)	UYUMLU	malatya-ermeni-beyligi: bitti
+OLAYLAR_T5_1000A[35]	m-005697	1150-04-30	irak-selcuklu	toprak-kazanc	artis	4566	0	0	ad:Hille	UYUMLU	irak-selcuklu: gövde değişti
+OLAYLAR_T5_1000A[55]	m-006493	1208-07-16	selcuklu	toprak-kazanc	artis	11982	0	0	ad:Maraş	UYUMLU	selcuklu: gövde değişti
+OLAYLAR_T5_1000A[69]	m-007000	1240-07-23	selcuklu	toprak-kazanc	artis	8503	0	0	ad:Diyarbakır	UYUMLU	selcuklu: gövde değişti
+OLAYLAR_BK_ZINCIR_1024[3]	m-006219	1192-01-01	ahlatsahlar	toprak-kazanc	artis	7451	0	0	ad:Bitlis	UYUMLU	ahlatsahlar: gövde değişti
+OLAYLAR_ORTACAG_ORTADOGU[102]	m-005164	1102-05-22	buyuk-selcuklu	siyaset	degisim	4675	0	0	ad:Termez	UYUMLU	buyuk-selcuklu: gövde değişti
+OLAYLAR_ORTACAG_ORTADOGU[123]	m-005633	1146-09-14	zengi-halep	kurulus	degisim	0			ad:Halep	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (zengi-halep,zengi-musul)
+OLAYLAR_ORTACAG_IRAN_TURAN[111]	m-005343	1119-09-10	buyuk-selcuklu	savas	degisim	0			ad:Sâve	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (buyuk-selcuklu,irak-selcuklu)
+OLAYLAR_ORTACAG_IRAN_TURAN[145]	m-006249	1194-01-01	harizmsah	toprak-kazanc	artis	61816	0	420	ad:Irak	UYUMSUZ	harizmsah: değişim olay yerinden 420 km uzakta
+OLAYLAR_ORTACAG_IRAN_TURAN[161]	m-006854	1231-01-01	harizmsah	son	degisim	-160230	0	147	ad:Diyarbakır	UYUMLU	harizmsah: bitti
+OLAYLAR_ORTACAG_IRAN_TURAN[172]	m-007437	1266-01-01	selcuklu	toprak-kazanc	artis	5950	0	0	ad:Sinop	UYUMLU	selcuklu: gövde değişti
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA[42]	m-005601	1143-12-06	danismendli	bolunme	degisim	0	0		ad:Kayseri	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1144-01-01 günü danismendli kırılması var (38.21,37.19); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA[88]	m-006886	1234-01-01	selcuklu	toprak-kayip	azalis	0	0		ad:Harput (Elazığ)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1234-01-01 günü artuklu kırılması var (39.06,38.91); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB[81]	m-006590	1215-01-01	harizmsah	toprak-kazanc	artis	80005	0	3	ad:Kâbil	UYUMLU	harizmsah: gövde değişti
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[70]	m-004524	1047-06-28	buyuk-selcuklu	toprak-kayip	azalis	0			ad:Hemedan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (buyuk-selcuklu)
+OLAYLAR_KUNFUZE_1016[0]	m-014724	1814-03-01	osmanli		degisim	0	0		ad:Kunfüze (el-Kunfüze)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_KUNFUZE_1016[1]	m-014730	1814-05-01	osmanli		degisim	0	0		ad:Kunfüze (el-Kunfüze)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_KUNFUZE_1016[2]	m-014764	1815-03-01	osmanli	savas	degisim	-26	0	1141	ad:Kunfüze (el-Kunfüze)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_KUNFUZE_1016[3]	m-015310	1840-05-09	osmanli		degisim	-1	0	1074	ad:Tihâme	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_KUNFUZE_1016[4]	m-015977	1871-03-01	osmanli		degisim	22110	0	0	ad:Kunfüze (el-Kunfüze)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KUNFUZE_1016[5]	m-017144	1916-07-18	osmanli		degisim	-22204	0	0	ad:Kunfüze (el-Kunfüze)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[6]	m-008904	1389-07-01	osmanli		degisim	2640	0	0	ad:Balçık (Balchik)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[9]	m-009323	1417-02-18	osmanli		degisim	0			ad:Çankırı, Kastamonu, Sinop	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_2S1019[11]	m-010616	1516-08-24	osmanli		degisim	142075	0	0	ad:Musul, Sincar, Telafer, Zaho, 	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[18]	m-012882	1686-09-30	osmanli		degisim	-1105	0	0	ad:Sin (Sinj)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[19]	m-012899	1687-09-06	osmanli		degisim	-10310	0	0	ad:Varadin (Petrovaradin)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[20]	m-012903	1687-09-26	osmanli		degisim	-10021	3	0	ad:Ösek (Osijek)	UYUMLU (±3 gün)	osmanli: gövde değişti
+OLAYLAR_2S1019[21]	m-012904	1687-09-30	osmanli		degisim	-401	0	0	ad:Herseknovi (Herceg Novi)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[26]	m-017066	1915-06-10	osmanli		degisim	-154	0	0	ad:Kemeran (Kamaran)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[27]	m-017336	1918-09-21	osmanli		degisim	-716	0	0	ad:Nablus	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[28]	m-017374	1918-11-08	osmanli		degisim	-55274	0	0	ad:Musul, Akra, Duhok, Gōrabī, Re	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[29]	m-016174	1878-09-18	osmanli		degisim	0			ad:Bihaç (Bihać)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_2S1019[30]	m-009564	1439-08-27	osmanli		degisim	22210	0	0	ad:Hisarcık (Grocka)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[31]	m-009802	1458-08-06	osmanli		degisim	2029	0	0	ad:Sikyon	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[32]	m-009813	1459-06-20	osmanli		degisim	22894	0	0	ad:Hisarcık (Grocka)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_2S1019[33]	m-010010	1475-06-06	osmanli		degisim	30803	0	141	ad:Soçi (Sâşe)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_ALM1115B[2]	m-017988	1937-04-01	osmanli		degisim	0			ad:Lübeck, Hamburg	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_LAB19_2S_P2[5]	m-009116	1402-08-20	osmanli	savas	degisim	-646002	-23	0	ad:Gelibolu	UYUMLU (±23 gün)	osmanli: gövde değişti
+OLAYLAR_LAB19_2S_P6[15]	m-017137	1916-06-16	hicaz-kralligi	toprak-kayip	azalis	15671	-6	33	ad:Cidde	UYUMLU (±6 gün)	hicaz-kralligi: başladı
+OLAYLAR_LAB19_2S_P6[16]	m-017164	1916-09-17	hicaz-kralligi	toprak-kayip	azalis	22322	0	0	ad:Tâif	UYUMLU (yön ters etiketli)	hicaz-kralligi: gövde +22322 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+OLAYLAR_LAB19_2S_P6[23]	m-015055	1829-05-14	yunanistan	toprak-kayip	azalis	2939	0	0	ad:Missolonghi (Mesolongi), Anato	UYUMLU (yön ters etiketli)	yunanistan: gövde +2939 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+OLAYLAR_LAB19_2S_P6[24]	m-017352	1918-10-25	ingiltere	toprak-kayip	azalis	7802	0	0	ad:Kerkük	UYUMLU (yön ters etiketli)	ingiltere: gövde +7802 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+OLAYLAR_LAB19_2S_P6[25]	m-017366	1918-10-31	ingiltere	toprak-kayip	azalis	8945	0	0	ad:Altınköprü (Altun Köprü)	UYUMLU (yön ters etiketli)	ingiltere: gövde +8945 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+OLAYLAR_LAB19_BOS_1119[7]	m-011194	1551-01-01	osmanli	fetih	degisim	10978	0	1188	ad:Bingazi, Berka	UYUMSUZ	osmanli: değişim olay yerinden 1188 km uzakta
+OLAYLAR_LAB19_BOS_1119[8]	m-011641	1578-01-01	osmanli	fetih	degisim	0			ad:Bingazi	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_DEVLETSIZ_1217[0]	m-032580	1394-02-01	osmanli	siyaset	degisim	2900	0	0	ad:Salona (Ámfissa)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_DEVLETSIZ_1217[1]	m-032581	1414-06-20	osmanli	siyaset	degisim	1168	0	0	ad:Bodonitsa (Mendhenítsa)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_DEVLETSIZ_1217[2]	m-010095	1481-01-01	osmanli	toprak-kazanc	artis	0			ad:Sart	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_DEVLETSIZ_1217[3]	m-010555	1514-01-01	osmanli	son	degisim	0			yok	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_DEVLETSIZ_1217[4]	m-011255	1554-01-01	osmanli	son	degisim	0			ad:Tilimsan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_DEVLETSIZ_1217[9]	m-015497	1850-01-01	osmanli	toprak-kayip	azalis	4513	0	61	ad:Şeyzer	UYUMLU (yön ters etiketli)	osmanli: gövde +4513 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+OLAYLAR_LAB19_DUZELTME_1120[2]	m-017338	1918-09-23	osmanli	toprak-kayip	azalis	-21825	0	0	ad:Maan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[0]	m-012854	1684-08-24	osmanli		degisim	-2679	0	6	ad:Yazlofça (Yazlovets)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[1]	m-012856	1684-11-03	osmanli		degisim	0			ad:Peşte	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_KI117[2]	m-012871	1686-01-01	osmanli		degisim	0			ad:Meciboj (Mejibuji)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_KI117[3]	m-012883	1686-10-01	osmanli		degisim	-2083	0	0	ad:Mohaç	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[4]	m-012940	1689-09-11	osmanli		degisim	-596	0	0	ad:Yagodina (Jagodina)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[5]	m-012954	1690-09-01	osmanli		degisim	3325	0	12	ad:Orsova (Eski Orsova)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[6]	m-012874	1686-06-17	osmanli		degisim	-1722	23	536	ad:Peşte	UYUMSUZ	osmanli: değişim olay yerinden 536 km uzakta
+OLAYLAR_KI117[7]	m-012890	1687-07-01	osmanli		degisim	-3429	0	0	ad:İnebahtı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[8]	m-012956	1690-09-17	osmanli		degisim	-1945	0	0	ad:Avlonya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[9]	m-012953	1690-08-29	osmanli		degisim	7496	0	0	ad:Vidin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[10]	m-012966	1691-03-15	osmanli		degisim	3815	0	0	ad:Avlonya	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[11]	m-013012	1695-08-10	osmanli		degisim	-1670	0	0	ad:Kızıkermen (Gazi Kerman)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[12]	m-013004	1695-01-12	osmanli		degisim	-5521	0	0	ad:Gyula (Göle)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[13]	m-013061	1699-09-22	osmanli	antlasma	degisim	-17662	0	0	ad:Kamaniçe (Podolya)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_KI117[14]	m-039473	1684-06-30	osmanli		degisim	-130	-3	9	ad:Peşte	UYUMLU (±3 gün)	osmanli: gövde değişti
+OLAYLAR_KI117[15]	m-039468	1684-11-03	osmanli		degisim	0			ad:Vaç (Vác)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_KI117[16]	m-039469	1685-09-13	osmanli		degisim	-3982	-25	139	ad:Eperjes (Prešov)	UYUMLU (±25 gün)	osmanli: gövde değişti
+OLAYLAR_KI117[17]	m-039470	1685-09-29	osmanli		degisim	-8583	13	66	ad:Tokaj	UYUMLU (±13 gün)	osmanli: gövde değişti
+OLAYLAR_KI117[18]	m-039471	1685-10-25	osmanli		degisim	83	-10	49	ad:Kassa (Košice)	UYUMLU (±10 gün)	osmanli: gövde değişti
+OLAYLAR_KI117[19]	m-039472	1686-06-01	osmanli		degisim	0			ad:Vaç (Vác)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_OK104[0]	m-008957	1393-05-01	osmanli		degisim	0			ad:Leş (Alessio)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_OK104[3]	m-009600	1443-01-01	osmanli		degisim	0	0	566	ad:Akçahisar (Kruja)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0036[0]	m-009852	1463-01-01	osmanli	kurulus	degisim	-1016	0	48	ad:Kilitbahir, Çanakkale Boğazı	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0036[1]	m-016296	1884-05-01	osmanli		degisim	17	0	119	ad:Berber, Sudan (Nil kıyısı)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0036[3]	m-016920	1913-07-29	osmanli	antlasma	degisim	-87938	-21	94	ad:Doha (Katar)	UYUMLU (±21 gün)	osmanli: gövde değişti
+OLAYLAR_P0036[4]	m-011462	1566-09-01	osmanli		degisim	5307	1	0	ad:Gyula (Göle)	UYUMLU (±1 gün)	osmanli: gövde değişti
+OLAYLAR_P0036[5]	m-011460	1566-07-25	osmanli		degisim	3215	0	0	ad:Yanova (Ineu)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0036[6]	m-011881	1595-10-22	osmanli		degisim	-3426	0	0	ad:Yanova (Ineu)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_CUKUROVA_0907[0]	m-017442	1919-02-22	osmanli		degisim	0			ad:Maraş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_CUKUROVA_0907[1]	m-017672	1921-12-23	osmanli		degisim	0			ad:Kilis	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_CUKUROVA_0907[2]	m-017673	1921-12-25	osmanli		degisim	0			ad:Antep	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_CUKUROVA_0907[3]	m-017674	1921-12-27	osmanli		degisim	0			ad:Tarsus	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_CUKUROVA_0907[4]	m-017682	1922-01-03	osmanli		degisim	0			ad:Mersin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_CUKUROVA_0907[5]	m-017683	1922-01-05	osmanli		degisim	0			ad:Adana	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0037[0]	m-012943	1689-10-01	osmanli		degisim	-8527	0	0	ad:Vidin	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0063[8]	m-013490	1736-07-13	osmanli		degisim	0			ad:Azak, Don ağzı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0063[10]	m-013506	1737-07-27	osmanli		degisim	0			ad:Niş, Sırbistan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0063[11]	m-013509	1737-10-16	osmanli		degisim	0			ad:Niş	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0063[12]	m-013519	1738-08-17	osmanli		degisim	23361	-16	0	ad:Orsova (Eski Orsova)	UYUMLU (±16 gün)	osmanli: gövde değişti
+OLAYLAR_P0063[13]	m-013470	1735-07-09	osmanli		degisim	-27832	0	0	ad:Gence, Karabağ	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0063[14]	m-013472	1735-08-12	osmanli		degisim	-11251	0	0	ad:Tiflis, Kartli	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0063[15]	m-013486	1736-06-01	osmanli		degisim	0			ad:Or Kapı (Ferahkirman)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0063[16]	m-013487	1736-06-19	osmanli	savas	degisim	0			ad:Kılburun (Kinburn)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0063[18]	m-013505	1737-07-25	osmanli		degisim	0			ad:Karasubazar, Kırım	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917TARAF[3]	m-016449	1892-01-01	osmanli	antlasma	degisim	0			ad:Ğadâmis	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917TARAF[4]	m-016711	1906-10-01	osmanli	antlasma	degisim	0			ad:Refah	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[1]	m-013357	1723-11-10	osmanli		degisim	32241	0	0	ad:Senendec (Sine)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[2]	m-013364	1724-01-01	osmanli		degisim	6678	0	0	ad:Urmiye, Selmâs	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[3]	m-013384	1725-09-09	osmanli		degisim	33404	0	0	ad:Erdebil, Halhâl	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[4]	m-013475	1735-10-03	osmanli		degisim	-30102	0	0	ad:Revan (Erivan)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[5]	m-008869	1387-01-01	osmanli		degisim	2211	0	0	ad:Vodina (Edessa)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[6]	m-009298	1415-01-01	osmanli		degisim	8460	0	0	ad:Manisa, Saruhan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[7]	m-009433	1427-01-01	osmanli		degisim	2907	0	0	ad:Yergöğü (Giurgiu)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[8]	m-009680	1450-01-01	osmanli		degisim	1647	0	0	ad:Yergöğü (Giurgiu)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[9]	m-010624	1516-10-01	osmanli		degisim	1063	0	9329	ad:Kudüs, Nablus, Yafa, Sayda, Ak	UYUMSUZ	osmanli: değişim olay yerinden 9329 km uzakta
+OLAYLAR_P0917KOSU13[10]	m-010901	1532-01-01	osmanli		degisim	-5338	0	0	ad:Bitlis	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[11]	m-010933	1534-01-01	osmanli		degisim	16280	0	0	ad:Bitlis	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[12]	m-011656	1578-08-24	osmanli		degisim	8995	0	0	ad:Tiflis, Kartli	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[13]	m-011782	1588-09-01	osmanli		degisim	33279	0	32	ad:Ahar (Karadağ)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[14]	m-011788	1589-01-01	osmanli		degisim	6758	0	0	ad:Nihâvend, Luristan	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[15]	m-013338	1722-11-01	osmanli		degisim	0	0		ad:Şamahı	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0917KOSU13[16]	m-013431	1731-11-15	osmanli		degisim	15223	0	0	ad:Tebriz	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[17]	m-013836	1770-10-09	osmanli		degisim	0			ad:Akkirman, Besarabya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[18]	m-013833	1770-09-01	osmanli		degisim	0			ad:Kili, Tuna ağzı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[19]	m-014083	1788-09-01	osmanli		degisim	0			ad:Hotin, Boğdan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[20]	m-014115	1789-11-01	osmanli	isgal	degisim	0			ad:Bükreş, Eflak	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[21]	m-014116	1789-11-14	osmanli		degisim	0			ad:Bender, Besarabya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[22]	m-014141	1790-10-24	osmanli		degisim	0			ad:Kili, Tuna ağzı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[23]	m-014599	1809-09-26	osmanli		degisim	0			ad:İsmail, Tuna	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[24]	m-011432	1565-01-01	osmanli		degisim	2098	0	0	ad:Krupa (Bosanska Krupa)	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917KOSU13[26]	m-013545	1739-12-12	osmanli	antlasma	degisim	0			ad:Azak, Kabartay	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[27]	m-014082	1788-08-26	osmanli		degisim	0			ad:Bosna Dubiçası (Bosanska Dubic	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[28]	m-014085	1788-10-03	osmanli		degisim	0			ad:Bosna Novi'si (Bosanski Novi)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917KOSU13[29]	m-015254	1838-01-01	osmanli		degisim	32	0	1284	ad:Soçi (Sâşe)	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0917KOSU13[31]	m-015803	1864-02-01	osmanli		degisim	0			ad:Tuapse (Çerkez kıyısı)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917DUNYA[0]	m-017088	1915-09-26	osmanli	isgal	degisim	-17930	0	0	ad:Kûtülamâre (Kût el-Amâre), Ira	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[1]	m-017104	1916-02-16	osmanli	isgal	degisim	-1457	21	63	ad:Erzurum	UYUMLU (±21 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[2]	m-017112	1916-03-01	osmanli	isgal	degisim	-1457	7	208	ad:Bitlis	UYUMLU (±7 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[3]	m-017120	1916-04-18	osmanli	isgal	degisim	17930	11	796	ad:Trabzon	UYUMSUZ	osmanli: değişim olay yerinden 796 km uzakta
+OLAYLAR_P0917DUNYA[4]	m-017146	1916-07-24	osmanli	isgal	degisim	-26034	3	823	ad:Erzincan	UYUMSUZ	osmanli: değişim olay yerinden 823 km uzakta
+OLAYLAR_P0917DUNYA[5]	m-017153	1916-08-08	osmanli		degisim	-26034	-12	841	ad:Bitlis	UYUMSUZ	osmanli: değişim olay yerinden 841 km uzakta
+OLAYLAR_P0917DUNYA[7]	m-017165	1916-09-17	osmanli		degisim	-1	0	486	ad:Tâif, Hicaz	UYUMSUZ	osmanli: alan farkı eşiğin altında
+OLAYLAR_P0917DUNYA[8]	m-017277	1918-02-24	osmanli		degisim	1453	6	76	ad:Trabzon	UYUMLU (±6 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[9]	m-017279	1918-02-26	osmanli		degisim	1453	4	135	ad:Erzincan	UYUMLU (±4 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[10]	m-017288	1918-03-12	osmanli		degisim	1453	-10	63	ad:Erzurum	UYUMLU (±10 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[11]	m-017335	1918-09-15	osmanli	savas	degisim	-716	6	1375	ad:Bakü	UYUMSUZ	osmanli: değişim olay yerinden 1375 km uzakta
+OLAYLAR_P0917DUNYA[12]	m-017115	1916-03-08	osmanli	isgal	degisim	-1457	0	10	ad:Rize, Pazar, Çayeli, Of	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[13]	m-017143	1916-07-16	osmanli	isgal	degisim	-22204	2	558	ad:Bayburt	UYUMSUZ	osmanli: değişim olay yerinden 558 km uzakta
+OLAYLAR_P0917DUNYA[14]	m-017273	1918-02-19	osmanli		degisim	1453	11	58	ad:Bayburt	UYUMLU (±11 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[15]	m-017282	1918-03-02	osmanli		degisim	1453	0	10	ad:Rize, Çayeli, Hopa	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[16]	m-017049	1915-02-23	osmanli	isgal	degisim	0			ad:Hopa	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0917DUNYA[17]	m-017110	1916-02-24	osmanli	isgal	degisim	-1457	13	57	ad:Aşkale	UYUMLU (±13 gün)	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[19]	m-017189	1917-03-07	osmanli	isgal	degisim	-18171	0	0	ad:Necef	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[20]	m-017311	1918-05-07	osmanli	isgal	degisim	-6566	0	0	ad:Kerkük, Tuz Hurmatu	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[21]	m-017317	1918-05-27	osmanli		degisim	6566	0	0	ad:Kerkük	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[23]	m-017250	1917-12-06	osmanli	isgal	degisim	-7994	0	0	ad:Hânekîn, Kızılrubat	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[24]	m-017306	1918-04-28	osmanli	isgal	degisim	-4146	0	0	ad:Kifri	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0917DUNYA[25]	m-017325	1918-07-12	osmanli	isgal	degisim	-17145	0	0	ad:Tikrit	UYUMLU	osmanli: gövde değişti
+OLAYLAR_P0068[0]	m-014113	1789-10-13	osmanli		degisim	0			ad:Belgrad	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0068[3]	m-013744	1763-01-01	osmanli		degisim	0			ad:Mozdok (Terek boyu)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0068[4]	m-010003	1475-01-01	osmanli		degisim	0			ad:Tuapse	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0068B[10]	m-014131	1790-04-16	osmanli		degisim	0			ad:Orsova (Eski Orsova)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0068B[13]	m-014093	1789-01-01	osmanli		degisim	0			ad:Akkirman	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0065[0]	m-013831	1770-08-12	osmanli		degisim	0			ad:Yedisan bozkırı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0065[1]	m-013845	1771-06-26	osmanli		degisim	0			ad:Or Kapı (Ferahkirman)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_P0065[2]	m-013846	1771-06-29	osmanli		degisim	0			ad:Kerç	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_0073_IRAN_YANYA[0]	m-014869	1821-01-01	osmanli	savas	degisim	-692	0	712	ad:Kars, Bayazıt, Erzurum	UYUMSUZ	osmanli: değişim olay yerinden 712 km uzakta
+OLAYLAR_0073_IRAN_YANYA[1]	m-014870	1821-01-01	osmanli		degisim	-692	0	151	ad:Bağdat, Süleymaniye, Kerkük, K	UYUMLU	osmanli: gövde değişti
+OLAYLAR_0073_IRAN_YANYA[2]	m-014928	1823-07-28	osmanli	antlasma	degisim	0			ad:Erzurum	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_0073_IRAN_YANYA[4]	m-014907	1822-02-14	osmanli	isyan	degisim	0			ad:Yanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_GEZGINLER[108]	m-012411	1641-01-01	osmanli	kesif	degisim	0			ad:Bahçesaray	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_GEZGINLER[114]	m-012458	1645-01-01	osmanli	kesif	degisim	0			ad:Hanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (osmanli)
+OLAYLAR_GEZGINLER[116]	m-012651	1663-01-01	osmanli	kesif	degisim	2378	0	47	ad:Uyvar	UYUMLU	osmanli: gövde değişti
+KRONOLOJI_SEHIR_YAKIN_DOGU_BALKAN_1116[0]	m-016126	1877-07-16	osmanli	toprak-kayip	azalis	-1242	0	0	ad:Niğbolu	UYUMLU	osmanli: gövde değişti
