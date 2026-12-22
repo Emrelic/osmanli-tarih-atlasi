@@ -28,6 +28,7 @@ for (const rel of liste) {
         devletler: Array.isArray(m.devletler) ? m.devletler.map(String) : null,
         tur: s(m.tur), b: s(m.b), yer: s(m.yer), yer_id: s(m.yer_id),
         yer_kon: Array.isArray(m.yer_kon) ? m.yer_kon : null,
+        odak_yer: Array.isArray(m.odak_yer) ? m.odak_yer.map(String) : null,
       });
     });
   }

@@ -2,18 +2,23 @@
 """OLAY-HARİTA UYUM DENETİMİ — kronoloji toprak olayı ↔ dönem gövdesi değişimi (YALNIZ OKAR, modelsiz).
 
 Emre (22 Aralık 2026): bir madde okunduğunda haritada tam o değişim görünmeli (CLAUDE.md "Amaç").
-Her `toprak:true` kronoloji maddesi (data/olaylar*.js + data/kronoloji_sinir*.js) için olay gününün
-−1 ve 0 anındaki dönem gövdeleri karşılaştırılır:
-  · ilgili devletin alanı olayın yönünde değişti mi (toprak-kazanc ↑ · toprak-kayip ↓ · öteki türler: herhangi),
-  · değişim, olayın `yer_kon` koordinatına yakın mı (≤ eşik km),
-  · değişim yoksa / ters yöndeyse / başka yerdeyse UYUMSUZ.
-Girdi : data/devletler_harita.js (ÜRETİLMİŞ; worktree'de yoksa önce
-        `py arac/kodla.py coz-c data data/devletler_harita.js`) — bu araç yalnız okur.
-Çıktı : <cikti>/<grup>.tsv  (anahtar, kimlik, gun, devlet, tur, beklenen, alan_farki_km2, yakinlik_km, hukum, not)
-        hukum: UYUMLU | UYUMSUZ | ÖLÇÜLEMEDİ. Damga: KOŞU ÖNCESİ (veri son koşu çıktısıdır).
+Her `toprak:true` kronoloji maddesi (data/olaylar*.js + data/kronoloji_sinir*.js) için, ilgili devletin
+dönem gövdesi olay gününün ±PENCERE gün içinde değişiyor mu ölçülür (Değişmez 2 ile aynı ±30 gün):
+  · UYUMLU            tam olay gününde gövde değişti, yön olayın türüne uyuyor, değişim olay yerine yakın
+  · UYUMLU (±N gün)   aynı, ama değişim olay gününden N gün kayık (en yakın sınır seçilir)
+  · UYUMSUZ           pencerede hiç gövde değişimi yok · yön ters · alan farkı < --min-km2 ·
+                      değişim olay yerinden > --esik-km uzakta
+  · ÖLÇÜLEMEDİ        tarih okunamadı/MÖ ya da devlet kimliği harita dönemlerinde yok
+Yön: toprak-kazanc → devlet alanı ↑ (ya da taraflardan biri ↓) · toprak-kayip → devlet ↓ (ya da bir taraf ↑) ·
+  kuruluş/son → dönemin başlaması/bitmesi · öteki türler (isgal, antlasma, bolunme…) → herhangi bir değişim.
+Yakınlık: olay yeri `yer_kon` koordinatı; yoksa `odak_yer`/`yer` adı data/yerlesimler*.js + sehirler.js
+  tablosundan koordinata çevrilir (bulunamazsa yakınlık "ölçülmedi" yazılır, hüküm yakınlığa bakmadan verilir).
+Girdi : data/devletler_harita.js (ÜRETİLMİŞ; yoksa önce `py arac/kodla.py coz-c data data/devletler_harita.js`).
+Çıktı : <cikti>/<grup>.tsv — anahtar, kimlik, gun, devlet, tur, beklenen, alan_farki_km2, kayma_gun,
+        yakinlik_km, yer_kaynagi, hukum, not.  Damga: KOŞU ÖNCESİ (veri son koşu çıktısıdır).
 Kullanım:
-  py arac/olay_harita_uyum.py --grup rusya|fransa|... [--devlet-regex RX] [--cikti denetim/OLAY-HARITA-UYUM-2212]
-                              [--esik-km 300] [--min-km2 50] [--veri data]
+  py -I arac/olay_harita_uyum.py --grup rusya|fransa  |  --grup <ad> --devlet-regex RX
+         [--cikti denetim/OLAY-HARITA-UYUM-2212] [--esik-km 300] [--min-km2 50] [--pencere 30]
 Çıkış: 0 ölçüldü · 2 ölçülemedi (girdi yok).
 """
 import argparse
@@ -26,6 +31,8 @@ import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
+from collections import Counter
 
 KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, os.path.join(KOK, "arac"))
@@ -54,33 +61,47 @@ def iso(t):
         return None
 
 
-def yukle_maddeler():
-    kay = index_kaynaklari(KOK)
-    dosyalar = [x for x in kay if re.match(r"^data/(olaylar|kronoloji_sinir)[^/]*\.js$", x)]
-    if not dosyalar:
-        raise SystemExit(2)
+def fold(s):
+    s = (s or "").replace("İ", "i").replace("I", "ı").lower().replace("ı", "i")
+    s = unicodedata.normalize("NFKD", s)
+    return re.sub(r"\s+", " ", "".join(c for c in s if not unicodedata.combining(c))).strip()
+
+
+def node_json(betik, dosyalar):
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as f:
         f.write("\n".join(dosyalar))
         liste = f.name
     try:
-        r = subprocess.run(["node", os.path.join(KOK, "arac", "olay_harita_uyum_yukle.js"), liste],
-                           capture_output=True)
+        r = subprocess.run(["node", os.path.join(KOK, "arac", betik), liste], capture_output=True)
     finally:
         os.unlink(liste)
     if r.returncode != 0:
         sys.stderr.write(r.stderr.decode("utf-8", "replace")[:600])
         raise SystemExit(2)
-    j = json.loads(r.stdout.decode("utf-8"))
-    return dosyalar, j["maddeler"], j["hatalar"]
+    return json.loads(r.stdout.decode("utf-8"))
+
+
+def yukle_maddeler():
+    kay = index_kaynaklari(KOK)
+    dosyalar = [x for x in kay if re.match(r"^data/(olaylar|kronoloji_sinir)[^/]*\.js$", x)]
+    if not dosyalar:
+        raise SystemExit(2)
+    j = node_json("olay_harita_uyum_yukle.js", dosyalar)
+    return j["maddeler"], j["hatalar"]
+
+
+def yer_tablosu():
+    kay = index_kaynaklari(KOK)
+    dosyalar = [x for x in kay if re.match(r"^data/(yerlesimler[^/]*|sehirler)\.js$", x)]
+    ham = node_json("olay_harita_uyum_yer.js", dosyalar)
+    return {fold(ad): v for ad, v in ham.items()}
 
 
 def km_nokta_geom(lat, lon, g):
-    """Noktanın geometriye uzaklığı (km, yaklaşık)."""
-    if g.is_empty:
+    """Noktanın geometriye uzaklığı (km, yaklaşık; içindeyse 0)."""
+    if g is None or g.is_empty:
         return None
-    p = Point(lon, lat)
-    d = g.distance(p)           # derece
-    return d * 111.0 * max(0.2, math.cos(math.radians(lat)))
+    return g.distance(Point(lon, lat)) * 111.0 * max(0.2, math.cos(math.radians(lat)))
 
 
 def main():
@@ -90,6 +111,7 @@ def main():
     ap.add_argument("--cikti", default="denetim/OLAY-HARITA-UYUM-2212")
     ap.add_argument("--esik-km", type=float, default=300.0)
     ap.add_argument("--min-km2", type=float, default=50.0)
+    ap.add_argument("--pencere", type=int, default=30)
     ap.add_argument("--veri", default="data")
     a = ap.parse_args()
     rx = re.compile(a.devlet_regex or GRUPLAR.get(a.grup, "^$"))
@@ -97,16 +119,16 @@ def main():
     if not os.path.exists(yol):
         print("ÖLÇÜLEMEDİ: %s yok (önce coz-c)" % yol)
         raise SystemExit(2)
-    _, maddeler, hatalar = yukle_maddeler()
+    maddeler, hatalar = yukle_maddeler()
+    yerler = yer_tablosu()
     secili = []
     for m in maddeler:
-        ids = [x for x in ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or [])]
+        ids = ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or [])
         if any(rx.match(x) for x in ids):
             secili.append(m)
     gerekli = set()
     for m in secili:
-        for x in ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []):
-            gerekli.add(x)
+        gerekli.update(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
     ham = open(yol, encoding="utf-8").read()
     par, ph, dh = (E.blok(ham, "DEVLET_PARCALAR"), E.blok(ham, "DEVLET_PARCA_HALKA"), E.blok(ham, "DEVLET_HARITA"))
     del ham
@@ -117,7 +139,7 @@ def main():
     onbellek = {}
 
     def govde(did, gun):
-        """gun (date) anındaki dönem gövdesi: (dnm_dizin, geometri) ya da None."""
+        """gun anındaki dönem gövdesi: (dönem dizini, geometri) ya da None."""
         g = gun.isoformat()
         for k, p in enumerate(donemler.get(did, [])):
             if p["f"] <= g < p["t"]:
@@ -128,6 +150,42 @@ def main():
                 return k, onbellek[key]
         return None
 
+    def sinirlar(did, gun):
+        """gun ±pencere içindeki dönem sınır tarihleri (f/t), gunun en yakınından başlayarak."""
+        lo, hi = gun - datetime.timedelta(days=a.pencere), gun + datetime.timedelta(days=a.pencere)
+        ks = set()
+        for p in donemler.get(did, []):
+            for key in ("f", "t"):
+                d = iso(p[key])
+                if d and lo <= d <= hi:
+                    ks.add(d)
+        return sorted(ks, key=lambda d: (abs((d - gun).days), d))
+
+    def degisim(did, sinir):
+        """sinir günündeki geçiş: (alan_farki, fark_geom, durum) ya da None."""
+        b0, b1 = govde(did, sinir - datetime.timedelta(days=1)), govde(did, sinir)
+        if b0 is None and b1 is None:
+            return None
+        if b0 is None or b1 is None:
+            g = (b1 or b0)[1]
+            if g is None or g.is_empty:
+                return None
+            return (E.km2(g) * (1 if b1 is not None else -1), g, "başladı" if b1 is not None else "bitti")
+        g0, g1 = b0[1], b1[1]
+        if b0[0] == b1[0] or g0 is None or g1 is None or g0.is_empty or g1.is_empty:
+            return None
+        return (E.km2(g1) - E.km2(g0), g0.symmetric_difference(g1), "gövde değişti")
+
+    def konum(m):
+        if m.get("yer_kon"):
+            return m["yer_kon"][0], m["yer_kon"][1], "yer_kon"
+        for ad in (m.get("odak_yer") or []) + [m.get("yer"), m.get("yer_id")]:
+            if ad:
+                v = yerler.get(fold(ad)) or yerler.get(fold(re.split(r"[(,/]", ad)[0]))
+                if v:
+                    return v[0], v[1], "ad:" + ad[:30]
+        return None
+
     os.makedirs(a.cikti, exist_ok=True)
     out = os.path.join(a.cikti, a.grup + ".tsv")
     sat = []
@@ -135,64 +193,65 @@ def main():
         gun = iso(m["t"])
         dev = m["devlet"] or ((m.get("devletler") or m.get("taraflar") or [""])[0])
         tur = m["tur"] or ""
-        beklenen = "artis" if "kazanc" in tur else ("azalis" if "kayip" in tur else "degisim")
+        beklenen = "artis" if "kazanc" in tur else ("azalis" if "kayip" in tur or tur == "tahliye" else "degisim")
         ozet = {"anahtar": m["anahtar"], "kimlik": m["kimlik"] or "", "gun": m["t"], "devlet": dev,
-                "tur": tur, "beklenen": beklenen}
+                "tur": tur, "beklenen": beklenen, "kayma": "", "yak": "", "alan": "", "yerk": ""}
         if gun is None:
-            sat.append({**ozet, "alan": "", "yak": "", "hukum": "ÖLÇÜLEMEDİ", "not": "tarih okunamadı/MÖ"})
+            sat.append({**ozet, "hukum": "ÖLÇÜLEMEDİ", "not": "tarih okunamadı/MÖ"})
             continue
-        onceki = gun - datetime.timedelta(days=1)
+        kon = konum(m)
+        ozet["yerk"] = kon[2] if kon else "yok"
         adaylar = [dev] + [x for x in (m.get("taraflar") or m.get("devletler") or []) if x != dev]
-        en = None  # (hukum, alan, yak, not)
-        olculdu = False
+        adaylar = [x for x in adaylar if x in donemler]
+        if not adaylar:
+            sat.append({**ozet, "hukum": "ÖLÇÜLEMEDİ", "not": "devlet kimliği harita dönemlerinde yok"})
+            continue
+        # her aday için pencere içindeki en yakın değişim; karşı taraf için beklenen yön tersine döner
+        bulgular = []
         for did in adaylar:
-            b0, b1 = govde(did, onceki), govde(did, gun)
-            if b0 is None and b1 is None:
-                continue
-            if b0 is None or b1 is None:
-                # var olma değişimi (kuruluş/son): sınır olayı sayılır
-                g = (b1 or b0)[1]
-                if g is None or g.is_empty:
+            ters = {"artis": "azalis", "azalis": "artis", "degisim": "degisim"}
+            bek = beklenen if did == dev else ters[beklenen]
+            for sn in sinirlar(did, gun):
+                d = degisim(did, sn)
+                if d is None:
                     continue
-                olculdu = True
-                alan = E.km2(g) * (1 if b1 is not None else -1)
-                yak = km_nokta_geom(m["yer_kon"][0], m["yer_kon"][1], g) if m.get("yer_kon") else None
-                cand = ("UYUMLU", alan, yak, "%s: dönem %s" % (did, "başladı" if b1 is not None else "bitti"))
-            else:
-                g0, g1 = b0[1], b1[1]
-                if g0 is None or g1 is None or g0.is_empty or g1.is_empty:
-                    continue
-                olculdu = True
-                alan = E.km2(g1) - E.km2(g0)
-                if b0[0] == b1[0]:
-                    fark = None
+                alan, fark, durum = d
+                kayma = (sn - gun).days
+                yak = km_nokta_geom(kon[0], kon[1], fark) if kon else None
+                if durum in ("başladı", "bitti"):
+                    yon = True   # varoluş değişimi: tür (kuruluş/son/toprak) ne olursa dönem sınırı beklenen olaydır
                 else:
-                    fark = g0.symmetric_difference(g1)
-                yak = km_nokta_geom(m["yer_kon"][0], m["yer_kon"][1], fark) if (m.get("yer_kon") and fark is not None) else None
-                yonok = (beklenen == "degisim" and abs(alan) >= a.min_km2) or \
-                        (beklenen == "artis" and alan >= a.min_km2) or (beklenen == "azalis" and alan <= -a.min_km2)
-                if fark is None:
-                    cand = ("UYUMSUZ", 0.0, None, "%s: olay günü dönem sınırı yok (gövde değişmedi)" % did)
-                elif not yonok:
-                    cand = ("UYUMSUZ", alan, yak, "%s: alan değişimi beklenen yönde değil/<%d km²" % (did, a.min_km2))
-                elif yak is not None and yak > a.esik_km:
-                    cand = ("UYUMSUZ", alan, yak, "%s: değişim olay yerinden %.0f km uzakta" % (did, yak))
-                else:
-                    cand = ("UYUMLU", alan, yak, "%s: gövde değişti%s" % (did, "" if yak is not None else " (yer_kon yok, yakınlık ölçülmedi)"))
-            if en is None or (cand[0] == "UYUMLU" and en[0] != "UYUMLU"):
-                en = cand
-            if en[0] == "UYUMLU":
-                break
-        if en is None or not olculdu:
-            sat.append({**ozet, "alan": "", "yak": "", "hukum": "ÖLÇÜLEMEDİ", "not": "gövde yok (devlet kimliği harita dönemlerinde yok ya da tarih dışı)"})
+                    yon = (bek == "degisim" and abs(alan) >= a.min_km2) or (bek == "artis" and alan >= a.min_km2) or \
+                          (bek == "azalis" and alan <= -a.min_km2)
+                bulgular.append((did, kayma, alan, yak, yon, durum))
+                break  # bu aday için en yakın değişim yeter
+        if not bulgular:
+            sat.append({**ozet, "hukum": "UYUMSUZ", "alan": "0",
+                        "not": "±%d gün içinde hiçbir devletin gövdesi değişmedi (%s)" % (a.pencere, ",".join(adaylar)[:60])})
+            continue
+        iyi = [b for b in bulgular if b[4] and (b[3] is None or b[3] <= a.esik_km)]
+        if iyi:
+            b = min(iyi, key=lambda x: (abs(x[1]), x[3] if x[3] is not None else 1e9))
+            hukum = "UYUMLU" if b[1] == 0 else "UYUMLU (±%d gün)" % abs(b[1])
+            nt = "%s: %s%s" % (b[0], b[5], "" if b[3] is not None else " (yakınlık ölçülmedi: olay yeri koordinatı yok)")
         else:
-            sat.append({**ozet, "alan": "%.0f" % en[1], "yak": "" if en[2] is None else "%.0f" % en[2], "hukum": en[0], "not": en[3]})
+            b = min(bulgular, key=lambda x: abs(x[1]))
+            hukum = "UYUMSUZ"
+            nt = "%s: %s" % (b[0], ("yön olayın türüne ters/alan farkı <%d km²" % a.min_km2) if not b[4]
+                             else "değişim olay yerinden %.0f km uzakta" % b[3])
+        sat.append({**ozet, "alan": "%.0f" % b[2], "kayma": str(b[1]), "yak": "" if b[3] is None else "%.0f" % b[3],
+                    "hukum": hukum, "not": nt})
     w = csv.writer(open(out, "w", encoding="utf-8", newline=""), delimiter="\t")
-    w.writerow(["anahtar", "kimlik", "gun", "devlet", "tur", "beklenen", "alan_farki_km2", "yakinlik_km", "hukum", "not"])
+    w.writerow(["anahtar", "kimlik", "gun", "devlet", "tur", "beklenen", "alan_farki_km2", "kayma_gun",
+                "yakinlik_km", "yer_kaynagi", "hukum", "not"])
     for s in sat:
-        w.writerow([s["anahtar"], s["kimlik"], s["gun"], s["devlet"], s["tur"], s["beklenen"], s["alan"], s["yak"], s["hukum"], s["not"]])
-    from collections import Counter
-    print("KOŞU ÖNCESİ · grup %s · madde %d · %s" % (a.grup, len(sat), dict(Counter(s["hukum"] for s in sat))))
+        w.writerow([s["anahtar"], s["kimlik"], s["gun"], s["devlet"], s["tur"], s["beklenen"], s["alan"],
+                    s["kayma"], s["yak"], s["yerk"], s["hukum"], s["not"]])
+    say = Counter(re.sub(r" \(.*", "", s["hukum"]) for s in sat)
+    pay = sum(1 for s in sat if s["hukum"].startswith("UYUMLU (±"))
+    olc = sum(1 for s in sat if s["hukum"].startswith("UYUMLU") and s["yak"] != "")
+    print("KOŞU ÖNCESİ · grup %s · madde %d · %s · ±gün payıyla %d · yakınlığı ölçülen UYUMLU %d"
+          % (a.grup, len(sat), dict(say), pay, olc))
     if hatalar:
         print("yüklenemeyen dosya:", len(hatalar))
 
