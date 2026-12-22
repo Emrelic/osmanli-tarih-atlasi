@@ -1,0 +1,18 @@
+# Dilim B2 — kaynak araştırması talimatı (EMRELİC)
+
+Görev: Bir tarih atlasının kronoloji maddeleri (933-1568 arası, dünya geneli) için günü/yılı **ciddi akademik kaynakta** teyit et. Türkçe yaz. Yalnız çıktı dosyasına yaz; repo dosyalarına dokunma; veriye yazma yok.
+
+Girdi: parti dosyası (SEKME ayrımlı; sütunlar anahtar, dosya, t, b, mevcut_kaynak). `t` çoğunlukla YYYY-01-01 yer tutucudur (kaynak yalnız yıl veriyor). `b` olay metni, `mevcut_kaynak` eski ve güvensiz (Vikipedi/el kitabı…) kaynak kodu; ona dayanma. Konu devleti anahtarın başında (örn. `foix-kontlugu#3`).
+
+Kaynak merdiveni: (1) TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr; yalnız İslâm dünyası/Osmanlı/komşu konularında) (2) İSAM/TTK/DergiPark hakemli yazı (3) yazarlı akademik ansiklopedi: Treccani DBI, Historisches Lexikon der Schweiz, Dictionary of Canadian Biography, Oxford DNB, Encyclopaedia Iranica, Encyclopaedia of Islam, Britannica/Larousse YALNIZ yazarlı madde ise (4) birincil belge neşri: Song shi/Yuan shi/Ming shi gibi resmî tarihler (zh.wikisource.org), Goryeosa/Joseon Wangjo Sillok (sillok.history.go.kr), Nihon Shoki/Azuma Kagami gibi neşirler, Monumenta Germaniae, Regesta, tarih kroniklerinin edisyonları (5) akademik monografi/makale (Google Books, JSTOR/Cambridge açık sayfaları, archive.org, HathiTrust metni; gerçekten açılıp okunmuş) (6) ulusal akademik portallar (Hrvatska enciklopedija, Slovenski biografski leksikon, Polski Słownik Biograficzny, Biografisch Portaal, Nationaal Biografisch Woordenboek, Svenskt biografiskt lexikon…).
+VİKİPEDİ İZ İÇİNDİR (Emre, 23.12): Vikipedi'ye YALNIZ dipnottaki ana/akademik kaynağı (eser, yazar, belge neşri) bulmak için bakabilirsin; bulduğun ana kaynağı AÇ, ORADAN oku, kaynak olarak onu yaz. Vikipedi'nin kendisi kaynak/dayanak yazılmaz; ana kaynak okunamazsa teyit-edilemedi/okunmadi. Chrome (paywall/giriş kaynakları) bu makinede kullanılabilir.
+KABUL DEĞİL (dayanak olarak): Vikipedi (hiçbir dil), worldstatesmen, rulers.org, archontology, popüler tarih/seyahat siteleri, forum, blog, YouTube, YZ özeti, Findagrave, genealogy siteleri.
+Kural: **Olay VE yıl/gün kaynakta aynen okunmuş olmalı.** Komşu olay, çerçeve cümle ya da çıkarım yetmez. Okumadığını "okudum" yazma. Engel (403/429/Cloudflare/1015/doğrulama) çıkarsa AŞMA (UA taklidi, aktarım aracı, vekil, başka IP yok): o kaynağı "okunmadı (engel)" yaz ve başka kaynak dene. Hicrî/Çin/Japon takvimi: kaynak Batı günü vermiyorsa tabloyla çeviri yapma, yalnız kaynaklı yıl yaz; çeviriyi yapabiliyorsan tabloyu ve adımları notta belirt. Madde başına en çok 5 fetch/arama; sonuç yoksa bırak.
+Karar sınıfları:
+- `teyit` = olay ve tam gün (YYYY-MM-DD) ciddi kaynakta aynen
+- `teyit-yil` = olay ve yıl (ya da ay) doğrulandı, gün yok
+- `tarih-celiski` = ciddi kaynak açıkça farklı gün/yıl veriyor (atlas `t` ile kaynak çelişir; yer tutucu 01-01'e karşı yalnız yıl farkı varsa çelişkidir, aynı yıl ise teyit-yil)
+- `teyit-edilemedi` = **bulunamadı (arandı)**: kaynakların neyi/hangi sorguyla denendiğini notta yaz
+- `okunmadi` = denenemedi/okunamadı (engel, kaynak açılmadı, süre): nedeni notta yaz
+
+Çıktı dosyası (Write ile; başlık YOK; her madde bir satır; SEKME ayrımlı TAM 6 sütun, boş olsa da 6): anahtar (girdideki AYNEN), hukum (yukarıdaki sınıflardan biri), yeni_kaynak (kaynak adı/madde/URL + kısa özet; ≤350 karakter; yoksa boş), kaynak_kodu (TDV, ISAM, AKADEMIK, ANSIKLOPEDI, BIRINCIL; yoksa boş), kaynak_tarihi (YYYY-MM-DD, YYYY-MM ya da YYYY; yoksa boş), not (≤220 karakter; sekme yok; sorgular/engel nedeni). Satır sayısı = madde sayısı. Her 6 maddede çıktı dosyasını güncelle (kesinti olsa iş kaybolmasın). Cevapta tek satır: "res_cN: teyit X, teyit-yil Y, celiski Z, bulunamadi W, okunmadi V". Uydurma yok.
