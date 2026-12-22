@@ -1,0 +1,73 @@
+hat	taraf_a	taraf_b	sinif	hukum	kapsama_esik5km	p95_km	uzunluk_km	ayrim
+d1829-osm-rus-1	osmanli	rusya	E	govde yok				
+d1829-osm-rus-2	osmanli	rusya	E	govde yok				
+d1847-osm-kacar-erzurum	osmanli	kacar	C	govde yok				
+d1890-belcika-luksemburg-h	belcika	luksemburg-hollanda-birligi	E	UYUMLU	1.00	3.2	146	
+d2000-ni-hn	nikaragua-cumhuriyeti	honduras-cumhuriyeti	E	KISMI	0.78	45.5	793	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+d2000-ni-cr-1	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	0.93	5.9	302	
+d2000-ni-cr-2	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	1.00	0.9	7	
+g4-bna-us-dogu	ingiliz-kuzey-amerika	abd	E	KISMI	0.57	64.0	4538	seyrek-petek-emilmesi (medyan en yakin nokta 120 km)
+g4-bna-us-prairie	ingiliz-kuzey-amerika	abd	E	UYUMSUZ	0.45	152.5	2072	seyrek-petek-emilmesi (medyan en yakin nokta 203 km)
+g4-bna-us-bati-1	ingiliz-kuzey-amerika	abd	E	UYUMLU	1.00	1.7	6	
+g4-bna-us-bati-2	ingiliz-kuzey-amerika	abd	E	KISMI	0.64	61.5	963	seyrek-petek-emilmesi (medyan en yakin nokta 190 km)
+g4-bna-rus-141	ingiliz-kuzey-amerika	rusya	E	UYUMSUZ	0.00	278.6	1037	seyrek-petek-emilmesi (medyan en yakin nokta 173 km)
+d1923-us-mx-kaliforniya	abd	meksika	E	UYUMLU	1.00	0.0	246	
+d1923-us-mx-rio-grande-1	abd	meksika	C	UYUMLU	1.00	0.0	5	
+d1923-us-mx-rio-grande-2	abd	meksika	C	KISMI	0.78	58.9	1620	seyrek-petek-emilmesi (medyan en yakin nokta 199 km)
+a2-gy-sr-brit-1	ingiliz-guyanasi	hollanda-guyanasi	C	KISMI	0.60	95.1	355	seyrek-petek-emilmesi (medyan en yakin nokta 167 km)
+d1923-nl-de	hollanda	almanya	E	UYUMLU	0.95	3.1	614	
+d1923-be-nl-1	belcika	hollanda	E	UYUMLU	1.00	0.0	123	
+d1923-be-nl-2	belcika	hollanda	E	UYUMLU	0.97	0.1	364	
+d1923-be-fr	belcika	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	597	
+d1923-fr-ch-1	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	46	
+d1923-fr-ch-2	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	214	
+d1923-es-pt-olivenza	ispanya	portekiz	D	UYUMLU	1.00	0.0	69	
+dg2-rusya-se	rusya	isvec	E	KISMI	0.77	15.9	796	seyrek-petek-emilmesi (medyan en yakin nokta 101 km)
+dg3-ch-baden	baden	isvicre	E	KISMI	0.83	18.7	296	inceleme (medyan en yakin nokta 19 km)
+dg3-ch-baden-obersee	baden	isvicre	C	UYUMSUZ	0.24	17.4	37	inceleme (medyan en yakin nokta 19 km)
+dg3-hab-ch-1893-oncesi-kara-1	habsburg	isvicre	E	KISMI	0.76	6.0	35	inceleme (medyan en yakin nokta 13 km)
+dg3-hab-ch-1893-oncesi-kara-2	habsburg	isvicre	E	KISMI	0.75	17.1	128	inceleme (medyan en yakin nokta 29 km)
+dg3-hab-ch-1893-oncesi-bodensee	habsburg	isvicre	C	UYUMLU	1.00	2.4	3	
+dg4-fr-ch-alsas	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.0	76	
+dg4-sa-ch-cenevre	sardinya-piyemonte	isvicre	E	KISMI	0.81	6.8	55	inceleme (medyan en yakin nokta 8 km)
+dg4-sa-ch-valais	sardinya-piyemonte	isvicre	E	KISMI	0.86	5.5	67	inceleme (medyan en yakin nokta 34 km)
+dg4-sa-ch-leman	sardinya-piyemonte	isvicre	C	UYUMSUZ	0.14	8.9	73	inceleme (medyan en yakin nokta 12 km)
+dg4-sa-ch-piyemonte	sardinya-piyemonte	isvicre	E	UYUMLU	1.00	0.1	273	
+dg4-hab-ch-lombardiya	habsburg	isvicre	E	UYUMSUZ	0.29	33.5	401	inceleme (medyan en yakin nokta 22 km)
+d1812-ru-bg-prut	rusya	bogdan	E	govde yok				
+d1844-alm-ah	almanya	habsburg	E	UYUMSUZ	0.15	97.5	833	inceleme (medyan en yakin nokta 42 km)
+k18-isvicre-liechtenstein-1847-08-31	isvicre	liechtenstein	E	UYUMLU	1.00	0.7	38	
+de-rusya-qing-argun-1689	rusya	qing-hanedani	E	UYUMSUZ	0.34	91.3	886	seyrek-petek-emilmesi (medyan en yakin nokta 230 km)
+de-joseon-qing-yalu-1712	joseon	qing-hanedani	E	UYUMSUZ	0.32	62.7	718	seyrek-petek-emilmesi (medyan en yakin nokta 185 km)
+de-joseon-qing-tumen-1712	joseon	qing-hanedani	E	KISMI	0.77	23.7	454	seyrek-petek-emilmesi (medyan en yakin nokta 160 km)
+de-ingiliz-haydarabad-tungabhadra-1800	ingiliz-hindistani	haydarabad-nizam	E	KISMI	0.82	48.6	592	inceleme (medyan en yakin nokta 22 km)
+ea2-kiahta-qing	rusya	qing-hanedani	C	UYUMSUZ	0.30	141.1	2372	seyrek-petek-emilmesi (medyan en yakin nokta 230 km)
+ea2-np-ih-kali	nepal	ingiliz-hindistani	E	UYUMSUZ	0.00	210.6	157	seyrek-petek-emilmesi (medyan en yakin nokta 276 km)
+ea2-np-ih-meci	nepal	ingiliz-hindistani	E	UYUMSUZ	0.19	37.7	62	inceleme (medyan en yakin nokta 79 km)
+av-ru-no-1826	rusya	norvec-isvec-birligi	E	UYUMLU	1.00	0.1	306	
+av-fi-no-1826	rusya	norvec-isvec-birligi	E	UYUMSUZ	0.16	73.5	1289	seyrek-petek-emilmesi (medyan en yakin nokta 141 km)
+av-li-at-1719	habsburg	liechtenstein	D	UYUMLU	1.00	4.4	31	
+av-fr-baden-1815	fransa-cumhuriyet	baden	C	UYUMLU	0.97	3.2	202	
+av-fr-bavyera-1815	fransa-cumhuriyet	bavyera	C	KISMI	0.67	27.3	101	inceleme (medyan en yakin nokta 55 km)
+av-fr-prusya-1815	fransa-cumhuriyet	prusya	C	UYUMSUZ	0.21	45.1	159	inceleme (medyan en yakin nokta 26 km)
+av-pr-lt-1815	rusya	prusya	E	UYUMLU	1.00	0.0	112	
+av-parma-lom-po-1815	parma	lombardiya-venedik	E	govde yok				
+av-pap-lom-po-1815	papalik	lombardiya-venedik	E	govde yok				
+av-eflak-os-tuna-1829	eflak	osmanli	E	govde yok				
+av-eflak-dobruca-1829	eflak	osmanli	E	govde yok				
+av-dalmacya-1815	habsburg	osmanli	C	govde yok				
+av-dubrovnik-1815	habsburg	osmanli	C	govde yok				
+av-hirvat-bosna-1791	habsburg	osmanli	C	govde yok				
+av-sm-1815	papalik	san-marino	D	UYUMLU	1.00	0.0	34	
+it-nap-lazio-1849-2	napoli	papalik	D	UYUMLU	1.00	0.1	202	
+it-pontecorvo-1815-1	papalik	napoli	D	UYUMLU	1.00	0.0	63	
+it-tos-bologna-1815-1	toskana	papalik	D	UYUMLU	1.00	0.0	130	
+it-tos-romagna-1815-1	toskana	papalik	D	KISMI	0.75	10.8	172	inceleme (medyan en yakin nokta 42 km)
+it-tos-romagna-1815-2	toskana	papalik	D	UYUMSUZ	0.00	14.9	9	inceleme (medyan en yakin nokta 43 km)
+it-mod-pap-1815-1	modena	papalik	D	UYUMLU	1.00	0.1	203	
+it-tos-mod-ap-1847-1	toskana	modena	D	UYUMLU	1.00	0.0	27	
+it-mod-parma-48-1848-1	modena	parma	D	UYUMLU	1.00	0.0	100	
+it-sar-mil-1815-1	sardinya-piyemonte	avusturya	D	UYUMSUZ	0.43	31.3	127	inceleme (medyan en yakin nokta 25 km)
+k17-finlandiya-isvec-1-1809-09-17	finlandiya-buyuk-dukaligi	isvec	E	KISMI	0.78	15.9	796	seyrek-petek-emilmesi (medyan en yakin nokta 105 km)
+g4-rus-ir-DEGISTI-aras-talis	rusya	kacar	C	UYUMLU	1.00	0.0	728	
+d1845-cezayir-fas-lalla-magniye	fas	cezayir-fransiz	C	UYUMSUZ	0.20	36.8	162	inceleme (medyan en yakin nokta 27 km)

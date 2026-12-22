@@ -1,0 +1,289 @@
+hat	taraf_a	taraf_b	sinif	hukum	kapsama_esik5km	p95_km	uzunluk_km	ayrim
+d1847-osm-kacar-erzurum	osmanli	kacar	C	govde yok				
+d1890-fransa-cumhu-kongo-serbes-1	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	23	
+d1890-fransa-cumhu-kongo-serbes-2	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.1	85	
+d1890-fransa-cumhu-kongo-serbes-3	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	88	
+d1890-fransa-cumhu-kongo-serbes-4	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	18	
+d1890-fransa-cumhu-kongo-serbes-5	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	15	
+d1890-fransa-cumhu-kongo-serbes-6	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	20	
+d1890-fransa-cumhu-kongo-serbes-7	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	10	
+d1890-fransa-cumhu-kongo-serbes-8	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	17	
+d1890-fransa-cumhu-kongo-serbes-9	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	1.5	17	
+d1890-fransa-cumhu-kongo-serbes-10	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.38	8.0	18	seyrek-petek-emilmesi (medyan en yakin nokta 143 km)
+d1890-fransa-cumhu-kongo-serbes-11	fransa-cumhuriyet	kongo-serbest-devleti	E	KISMI	0.67	12.5	73	seyrek-petek-emilmesi (medyan en yakin nokta 139 km)
+d1890-fransa-cumhu-kongo-serbes-12	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	0.95	4.5	29	
+d1890-fransa-cumhu-kongo-serbes-13	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.00	19.8	10	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+d1890-fransa-cumhu-kongo-serbes-14	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.00	61.7	40	seyrek-petek-emilmesi (medyan en yakin nokta 190 km)
+d1890-fransa-cumhu-kongo-serbes-15	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.00	79.5	12	seyrek-petek-emilmesi (medyan en yakin nokta 195 km)
+d1890-fransa-cumhu-kongo-serbes-16	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.00	86.5	15	seyrek-petek-emilmesi (medyan en yakin nokta 214 km)
+d1890-fransa-cumhu-kongo-serbes-17	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.00	63.4	19	seyrek-petek-emilmesi (medyan en yakin nokta 185 km)
+d1890-fransa-cumhu-kongo-serbes-18	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.19	13.3	38	seyrek-petek-emilmesi (medyan en yakin nokta 157 km)
+d1890-fransa-cumhu-kongo-serbes-19	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMSUZ	0.00	13.1	13	seyrek-petek-emilmesi (medyan en yakin nokta 146 km)
+d1890-fransa-cumhu-kongo-serbes-20	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	4.9	26	
+d1890-fransa-cumhu-kongo-serbes-21	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.1	10	
+d1890-fransa-cumhu-kongo-serbes-22	fransa-cumhuriyet	kongo-serbest-devleti	E	UYUMLU	1.00	0.0	16	
+d1895-alman-kameru-fransa-cumhu-1	alman-kamerun	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	53	
+d1895-alman-kameru-fransa-cumhu-2	alman-kamerun	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	39	
+d1895-alman-kameru-fransa-cumhu-3	alman-kamerun	fransa-cumhuriyet	E	KISMI	0.76	12.4	96	seyrek-petek-emilmesi (medyan en yakin nokta 189 km)
+d1895-alman-kameru-fransa-cumhu-4	alman-kamerun	fransa-cumhuriyet	E	UYUMLU	0.95	4.8	10	
+d1895-alman-kameru-fransa-cumhu-2-1	alman-kamerun	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	53	
+d1895-alman-kameru-fransa-cumhu-2-2	alman-kamerun	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	22	
+d1895-alman-kameru-fransa-cumhu-2-3	alman-kamerun	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	21	
+d1895-fransa-cumhu-portekiz-ang	fransa-cumhuriyet	portekiz-angola	E	UYUMLU	1.00	0.0	181	
+d1895-kongo-serbes-portekiz-ang-1	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.1	16	
+d1895-kongo-serbes-portekiz-ang-2	kongo-serbest-devleti	portekiz-angola	E	KISMI	0.81	10.7	68	inceleme (medyan en yakin nokta 86 km)
+d1895-kongo-serbes-portekiz-ang-3	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.14	8.7	21	seyrek-petek-emilmesi (medyan en yakin nokta 145 km)
+d1895-kongo-serbes-portekiz-ang-4	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	23	
+d1895-kongo-serbes-portekiz-ang-5	kongo-serbest-devleti	portekiz-angola	E	KISMI	0.62	5.8	27	inceleme (medyan en yakin nokta 89 km)
+d1895-kongo-serbes-portekiz-ang-6	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	12	
+d1895-kongo-serbes-portekiz-ang-7	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	14	
+d1895-kongo-serbes-portekiz-ang-8	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.48	9.5	21	seyrek-petek-emilmesi (medyan en yakin nokta 105 km)
+d1895-kongo-serbes-portekiz-ang-9	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	2.5	137	
+d1895-kongo-serbes-portekiz-ang-10	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	30	
+d1895-kongo-serbes-portekiz-ang-11	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.4	21	
+d1895-kongo-serbes-portekiz-ang-12	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.1	413	
+d1895-kongo-serbes-portekiz-ang-13	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	130	
+d1895-kongo-serbes-portekiz-ang-14	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	14	
+d1895-kongo-serbes-portekiz-ang-15	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	11	
+d1895-kongo-serbes-portekiz-ang-16	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.1	15	
+d1895-kongo-serbes-portekiz-ang-17	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	23	
+d1895-kongo-serbes-portekiz-ang-18	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	67	
+d1895-kongo-serbes-portekiz-ang-19	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	25	
+d1895-kongo-serbes-portekiz-ang-20	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.0	33	
+d1895-kongo-serbes-portekiz-ang-21	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	3.9	40	
+d1895-kongo-serbes-portekiz-ang-22	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.00	24.5	135	seyrek-petek-emilmesi (medyan en yakin nokta 186 km)
+d1895-kongo-serbes-portekiz-ang-23	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.00	13.3	17	seyrek-petek-emilmesi (medyan en yakin nokta 179 km)
+d1895-kongo-serbes-portekiz-ang-24	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.24	11.3	83	seyrek-petek-emilmesi (medyan en yakin nokta 167 km)
+d1895-kongo-serbes-portekiz-ang-25	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.00	20.5	26	seyrek-petek-emilmesi (medyan en yakin nokta 175 km)
+d1895-kongo-serbes-portekiz-ang-26	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.00	132.6	232	seyrek-petek-emilmesi (medyan en yakin nokta 131 km)
+d1895-kongo-serbes-portekiz-ang-27	kongo-serbest-devleti	portekiz-angola	E	UYUMSUZ	0.33	12.7	46	inceleme (medyan en yakin nokta 38 km)
+d1895-kongo-serbes-portekiz-ang-28	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.1	24	
+d1895-kongo-serbes-portekiz-ang-29	kongo-serbest-devleti	portekiz-angola	E	UYUMLU	1.00	0.1	15	
+d1898-fransiz-bati-alman-togo-1	fransiz-bati-afrika	alman-togo	E	UYUMLU	1.00	3.6	20	
+d1898-fransiz-bati-alman-togo-2	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.24	8.6	11	inceleme (medyan en yakin nokta 58 km)
+d1898-fransiz-bati-alman-togo-3	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	56.9	101	inceleme (medyan en yakin nokta 78 km)
+d1898-fransiz-bati-alman-togo-4	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	80.6	30	inceleme (medyan en yakin nokta 52 km)
+d1898-fransiz-bati-alman-togo-5	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	96.4	45	inceleme (medyan en yakin nokta 34 km)
+d1898-fransiz-bati-alman-togo-6	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	96.8	29	inceleme (medyan en yakin nokta 22 km)
+d1898-fransiz-bati-alman-togo-7	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	85.3	19	inceleme (medyan en yakin nokta 43 km)
+d1898-fransiz-bati-alman-togo-8	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	90.5	45	inceleme (medyan en yakin nokta 62 km)
+d1898-fransiz-bati-alman-togo-9	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.00	33.2	13	seyrek-petek-emilmesi (medyan en yakin nokta 116 km)
+d1898-fransiz-bati-alman-togo-10	fransiz-bati-afrika	alman-togo	E	UYUMSUZ	0.33	18.0	40	seyrek-petek-emilmesi (medyan en yakin nokta 136 km)
+d1898-ingiliz-alti-alman-togo-1	ingiliz-altin-kiyisi	alman-togo	E	UYUMSUZ	0.00	53.3	20	inceleme (medyan en yakin nokta 83 km)
+d1898-ingiliz-alti-alman-togo-2	ingiliz-altin-kiyisi	alman-togo	E	UYUMLU	1.00	0.0	14	
+d1900-alman-dogu-a-portekiz-moz-2	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	24	
+d1900-alman-dogu-a-portekiz-moz-3	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	192	
+d1900-alman-dogu-a-portekiz-moz-4	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	12	
+d1900-alman-dogu-a-portekiz-moz-5	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	10	
+d1900-alman-dogu-a-portekiz-moz-6	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	56	
+d1900-alman-dogu-a-portekiz-moz-7	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	28	
+d1900-alman-dogu-a-portekiz-moz-8	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.4	30	
+d1900-alman-dogu-a-portekiz-moz-9	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	19	
+d1900-alman-dogu-a-portekiz-moz-10	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.1	47	
+d1900-alman-dogu-a-portekiz-moz-11	alman-dogu-afrikasi	portekiz-mozambik	E	UYUMLU	1.00	0.0	64	
+d1900-alman-dogu-a-ingiltere-1	alman-dogu-afrikasi	ingiltere	E	UYUMLU	1.00	0.1	20	
+d1900-alman-dogu-a-ingiltere-2	alman-dogu-afrikasi	ingiltere	E	UYUMLU	1.00	0.0	44	
+d1900-alman-dogu-a-ingiltere-3	alman-dogu-afrikasi	ingiltere	E	UYUMLU	1.00	0.1	33	
+d1905-alman-guneyb-ingiltere	alman-guneybati-afrikasi	ingiltere	E	KISMI	0.78	37.6	1409	seyrek-petek-emilmesi (medyan en yakin nokta 210 km)
+d1922-portekiz-moz-ingiliz-gune-1	portekiz-mozambik	ingiliz-guney-rodezya	E	KISMI	0.59	43.0	665	seyrek-petek-emilmesi (medyan en yakin nokta 132 km)
+d1922-portekiz-moz-ingiliz-gune-2	portekiz-mozambik	ingiliz-guney-rodezya	E	UYUMLU	1.00	0.1	740	
+d1950-oyana-trio-h-brezilya-cum	oyana-trio-halklari	brezilya-cumhuriyeti	E	KISMI	0.82	37.5	442	seyrek-petek-emilmesi (medyan en yakin nokta 145 km)
+d1950-ingiliz-gune-ingiltere	ingiliz-guney-rodezya	ingiltere	E	KISMI	0.64	53.5	864	seyrek-petek-emilmesi (medyan en yakin nokta 211 km)
+d1950-ingiliz-guya-oyana-trio-h-k1	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.3	48	
+d1950-ingiliz-guya-oyana-trio-h-k2	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.7	22	
+d1950-ingiliz-guya-oyana-trio-h-k3	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.1	24	
+d1950-ingiliz-guya-oyana-trio-h-k4	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	1.9	11	
+d1950-ingiliz-guya-oyana-trio-h-k5	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.0	12	
+d1950-ingiliz-guya-oyana-trio-h-k6	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	1.1	40	
+d1950-ingiliz-guya-oyana-trio-h-k7	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMSUZ	0.29	14.9	45	seyrek-petek-emilmesi (medyan en yakin nokta 173 km)
+d1950-ingiliz-guya-oyana-trio-h-k8	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMSUZ	0.10	15.7	39	seyrek-petek-emilmesi (medyan en yakin nokta 167 km)
+d1950-ingiliz-guya-oyana-trio-h-k9	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.6	38	
+d1950-ingiliz-guya-oyana-trio-h-k10	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	2.0	26	
+d1950-ingiliz-guya-oyana-trio-h-k11	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.0	73	
+d1950-ingiliz-guya-oyana-trio-h-k12	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.0	16	
+d1950-ingiliz-guya-oyana-trio-h-k13	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMSUZ	0.33	9.3	14	seyrek-petek-emilmesi (medyan en yakin nokta 106 km)
+d1950-ingiliz-guya-oyana-trio-h-k14	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.0	10	
+d1950-ingiliz-guya-oyana-trio-h-k15	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMLU	1.00	0.6	40	
+d1950-ingiliz-guya-oyana-trio-h-k16	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMSUZ	0.33	13.1	23	seyrek-petek-emilmesi (medyan en yakin nokta 118 km)
+d1950-ingiliz-guya-oyana-trio-h-k17	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMSUZ	0.00	35.4	28	seyrek-petek-emilmesi (medyan en yakin nokta 109 km)
+d1950-ingiliz-guya-oyana-trio-h-k18	ingiliz-guyanasi	oyana-trio-halklari	E	UYUMSUZ	0.00	49.3	20	seyrek-petek-emilmesi (medyan en yakin nokta 114 km)
+d1950-fransa-cumhu-tunus-beylig-k1	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.0	16	
+d1950-fransa-cumhu-tunus-beylig-k2	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.1	21	
+d1950-fransa-cumhu-tunus-beylig-k3	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.0	14	
+d1950-fransa-cumhu-tunus-beylig-k4	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.0	17	
+d1950-fransa-cumhu-tunus-beylig-k5	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.1	11	
+d1950-fransa-cumhu-tunus-beylig-k6	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.1	19	
+d1950-fransa-cumhu-tunus-beylig-k7	fransa-cumhuriyet	tunus-beyligi-fransiz	E	UYUMLU	1.00	0.0	93	
+d2000-ni-hn	nikaragua-cumhuriyeti	honduras-cumhuriyeti	E	KISMI	0.78	45.5	793	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+d2000-ni-cr-1	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	0.93	5.9	302	
+d2000-ni-cr-2	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	1.00	0.9	7	
+d1923-senegal-gambiya	ingiltere	fransiz-bati-afrika	E	UYUMSUZ	0.15	36.6	746	inceleme (medyan en yakin nokta 29 km)
+d1923-fransiz-gine-portekiz-gine	fransiz-bati-afrika	portekiz-gine	E	UYUMSUZ	0.16	38.4	355	inceleme (medyan en yakin nokta 55 km)
+d1923-fransiz-gine-sierra-leone	fransiz-bati-afrika	ingiliz-siyera-leon	E	UYUMSUZ	0.13	40.7	632	inceleme (medyan en yakin nokta 52 km)
+d1885-liberya-sierra-leone-mano	liberya	ingiltere	E	UYUMLU	0.91	5.4	248	
+d1892-liberya-fildisi-sahili-cavalla	fransa-cumhuriyet	liberya	E	UYUMLU	1.00	0.0	567	
+d1923-altinkiyisi-fildisi-sahili	fransiz-bati-afrika	ingiliz-altin-kiyisi	E	UYUMSUZ	0.23	42.2	603	inceleme (medyan en yakin nokta 36 km)
+d1923-sudan-libya	italya	ingiliz-sudani	C	UYUMSUZ	0.00	563.7	388	seyrek-petek-emilmesi (medyan en yakin nokta 510 km)
+d1885-nijerya-kamerun-genel	almanya	ingiliz-nijerya	E	UYUMSUZ	0.04	527.9	1594	inceleme (medyan en yakin nokta 78 km)
+d1918-kenya-almanya-dogu-afrika	ingiltere	almanya	E	UYUMSUZ	0.14	168.1	762	seyrek-petek-emilmesi (medyan en yakin nokta 104 km)
+d1890-becuanaland-almanya-swa	ingiliz-becuanaland	almanya	E	KISMI	0.77	40.7	1394	seyrek-petek-emilmesi (medyan en yakin nokta 210 km)
+d1886-angola-almanya-swa	portekiz-angola	almanya	E	UYUMSUZ	0.00	719.8	1385	seyrek-petek-emilmesi (medyan en yakin nokta 125 km)
+d1890-namrod-almanya-swa	almanya	ingiliz-kuzey-rodezya	E	UYUMSUZ	0.00	864.1	234	inceleme (medyan en yakin nokta 55 km)
+d1891-guneyrodezya-mozambik-bsac	portekiz-mozambik	ingiltere	E	KISMI	0.78	36.2	1220	seyrek-petek-emilmesi (medyan en yakin nokta 127 km)
+d1899-sudan-misir-kavalali	misir-kavalali	ingiliz-sudani	C	govde yok				
+d1923-habesistan-fransiz-somalisi	fransa-cumhuriyet	habesistan	E	KISMI	0.55	17.5	332	inceleme (medyan en yakin nokta 58 km)
+d1923-habesistan-ingiliz-somalisi	habesistan	ingiltere	E	KISMI	0.84	19.1	766	inceleme (medyan en yakin nokta 56 km)
+d1923-fransiz-ingiliz-somalisi	fransa-cumhuriyet	ingiltere	E	UYUMLU	1.00	0.0	65	
+d1923-ingiliz-italyan-somalisi	ingiltere	italya	E	UYUMSUZ	0.46	37.6	393	inceleme (medyan en yakin nokta 46 km)
+d1923-ca-us-dogu	kanada	abd	E	KISMI	0.58	63.7	4538	seyrek-petek-emilmesi (medyan en yakin nokta 120 km)
+d1923-ca-us-prairie	kanada	abd	E	UYUMLU	1.00	0.1	2072	
+d1923-ca-us-bati-1	kanada	abd	E	UYUMLU	1.00	1.7	6	
+d1923-ca-us-bati-2	kanada	abd	E	UYUMLU	0.94	6.7	963	
+d1923-ca-us-lake-of-the-woods	kanada	abd	C	KISMI	0.60	8.3	134	seyrek-petek-emilmesi (medyan en yakin nokta 179 km)
+d1923-ca-us-141	kanada	abd	E	KISMI	0.78	80.2	1037	seyrek-petek-emilmesi (medyan en yakin nokta 183 km)
+d1923-us-mx-kaliforniya	abd	meksika	E	UYUMLU	1.00	0.0	246	
+d1923-us-mx-gadsden	abd	meksika	E	KISMI	0.86	30.3	935	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+d1923-us-mx-rio-grande-1	abd	meksika	C	UYUMLU	1.00	0.0	5	
+d1923-us-mx-rio-grande-2	abd	meksika	C	KISMI	0.88	13.0	1620	seyrek-petek-emilmesi (medyan en yakin nokta 183 km)
+d1923-us-mx-colorado	abd	meksika	C	UYUMLU	1.00	0.0	45	
+d1923-mx-gt	meksika	guatemala	E	UYUMLU	0.93	7.0	919	
+d1923-mx-bh	meksika	ingiliz-hondurasi	C	govde yok				
+d1923-gt-bh	guatemala	ingiliz-hondurasi	C	govde yok				
+d1923-hn-ni-bati	honduras-cumhuriyeti	nikaragua-cumhuriyeti	E	UYUMLU	1.00	0.0	234	
+d1923-ni-cr-1	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	0.92	5.3	292	
+d1923-ni-cr-2	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	1.00	1.0	4	
+d1923-gy-ve	ingiliz-guyanasi	venezuela-cumhuriyeti	C	UYUMSUZ	0.16	104.8	624	seyrek-petek-emilmesi (medyan en yakin nokta 174 km)
+d1923-ve-br	venezuela-cumhuriyeti	brezilya-cumhuriyeti	C	UYUMSUZ	0.07	182.3	1603	seyrek-petek-emilmesi (medyan en yakin nokta 195 km)
+d1923-co-ve	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	C	KISMI	0.81	63.7	2119	seyrek-petek-emilmesi (medyan en yakin nokta 231 km)
+d1923-br-pe-tabatinga-apaporis	brezilya-cumhuriyeti	peru-cumhuriyeti	E	KISMI	0.59	75.9	318	seyrek-petek-emilmesi (medyan en yakin nokta 179 km)
+d1923-sr-gf-maroni-awa	hollanda-guyanasi	fransiz-guyanasi	C	UYUMSUZ	0.30	98.7	273	inceleme (medyan en yakin nokta 58 km)
+d1923-br-py-1	brezilya-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMSUZ	0.49	116.5	611	seyrek-petek-emilmesi (medyan en yakin nokta 240 km)
+d1923-br-py-2	brezilya-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMLU	1.00	0.6	206	
+d1923-ar-py-nehirler	arjantin-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMLU	0.92	21.1	1015	
+d1923-ar-br	arjantin-cumhuriyeti	brezilya-cumhuriyeti	E	KISMI	0.54	103.7	1031	seyrek-petek-emilmesi (medyan en yakin nokta 189 km)
+a2-1867-bo-br-cum-1	bolivya-cumhuriyeti	brezilya-cumhuriyeti	E	KISMI	0.77	63.7	952	seyrek-petek-emilmesi (medyan en yakin nokta 225 km)
+a2-1851-br-uy-cum-1	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.1	627	
+a2-1851-br-uy-cum-2	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	KISMI	0.62	9.2	82	inceleme (medyan en yakin nokta 97 km)
+a2-1881-ar-cl-and-1	arjantin-cumhuriyeti	sili-cumhuriyeti	E	UYUMSUZ	0.47	72.3	2064	seyrek-petek-emilmesi (medyan en yakin nokta 141 km)
+a2-1881-ar-cl-52g-1	arjantin-cumhuriyeti	sili-cumhuriyeti	E	UYUMLU	1.00	0.0	385	
+a2-1881-ar-cl-ates-1	arjantin-cumhuriyeti	sili-cumhuriyeti	E	UYUMLU	1.00	0.0	238	
+a2-gy-sr-brit-1	ingiliz-guyanasi	hollanda-guyanasi	C	KISMI	0.80	29.4	355	seyrek-petek-emilmesi (medyan en yakin nokta 172 km)
+d1923-ih-np-BILINMIYOR	ingiliz-hindistani	nepal	E	UYUMSUZ	0.45	138.5	1588	seyrek-petek-emilmesi (medyan en yakin nokta 127 km)
+d1923-ih-fc-mekong	ingiliz-hindistani	fransiz-cinhindi	E	UYUMLU	0.91	5.7	237	
+d1923-si-ih-1	siyam-chakri	ingiliz-hindistani	C	KISMI	0.84	26.0	1717	inceleme (medyan en yakin nokta 100 km)
+d1923-si-ih-2	siyam-chakri	ingiliz-hindistani	C	UYUMLU	1.00	0.0	4	
+d1923-hd-en-suayrimi-1	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	91.8	73	inceleme (medyan en yakin nokta 96 km)
+d1923-hd-en-suayrimi-2	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	56.2	30	seyrek-petek-emilmesi (medyan en yakin nokta 136 km)
+d1923-hd-en-suayrimi-3	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	64.8	4	seyrek-petek-emilmesi (medyan en yakin nokta 156 km)
+d1923-hd-en-suayrimi-4	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	60.4	6	seyrek-petek-emilmesi (medyan en yakin nokta 154 km)
+d1923-hd-en-suayrimi-5	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	66.5	2	seyrek-petek-emilmesi (medyan en yakin nokta 131 km)
+d1923-hd-en-suayrimi-6	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	83.1	53	inceleme (medyan en yakin nokta 59 km)
+d1923-hd-sw-suayrimi-1	hollanda-dogu-hint	sarawak-brooke	C	UYUMLU	1.00	0.1	109	
+d1923-hd-sw-suayrimi-2	hollanda-dogu-hint	sarawak-brooke	C	KISMI	0.54	59.2	1064	seyrek-petek-emilmesi (medyan en yakin nokta 178 km)
+g2-hd-en-sebatik-1891	hollanda-dogu-hint	ingiltere	E	UYUMSUZ	0.00	65.2	23	inceleme (medyan en yakin nokta 15 km)
+g2-hd-en-4-20-1891-1	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	58.2	1	seyrek-petek-emilmesi (medyan en yakin nokta 150 km)
+g2-hd-en-4-20-1891-2	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	63.5	1	seyrek-petek-emilmesi (medyan en yakin nokta 160 km)
+g2-hd-en-4-20-1891-3	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	64.6	4	seyrek-petek-emilmesi (medyan en yakin nokta 156 km)
+g2-hd-en-4-20-1891-4	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	68.7	12	seyrek-petek-emilmesi (medyan en yakin nokta 141 km)
+g2-hd-en-4-20-1891-5	hollanda-dogu-hint	ingiltere	C	UYUMSUZ	0.00	79.9	24	seyrek-petek-emilmesi (medyan en yakin nokta 114 km)
+g2-af-sscb-bati-rusya	afganistan	rusya	E	UYUMLU	1.00	0.1	825	
+g2-af-sscb-pamir-rusya	afganistan	rusya	E	KISMI	0.72	22.0	135	inceleme (medyan en yakin nokta 71 km)
+g3-ih-cn-guney1-1-qing	ingiliz-hindistani	qing-hanedani	E	KISMI	0.60	30.9	541	inceleme (medyan en yakin nokta 74 km)
+g3-ih-cn-guney1-2-qing	ingiliz-hindistani	qing-hanedani	E	UYUMLU	1.00	0.0	13	
+g3-ih-cn-guney3-qing	ingiliz-hindistani	qing-hanedani	E	UYUMSUZ	0.03	105.8	344	inceleme (medyan en yakin nokta 70 km)
+g3-sscb-cn-dogu-argun-amur-rusya-qing	rusya	qing-hanedani	C	KISMI	0.64	88.6	3030	seyrek-petek-emilmesi (medyan en yakin nokta 256 km)
+g3-sscb-cn-dogu-ussuri-rusya-qing	rusya	qing-hanedani	C	KISMI	0.51	127.1	421	seyrek-petek-emilmesi (medyan en yakin nokta 263 km)
+g3-sscb-cn-BILINMIYOR-batialtay-rusya-qing	rusya	qing-hanedani	C	UYUMSUZ	0.00	41.3	57	seyrek-petek-emilmesi (medyan en yakin nokta 153 km)
+d1923-nl-de	hollanda	almanya	E	UYUMLU	1.00	0.1	614	
+d1923-lu-de	luksemburg	almanya	C	UYUMLU	1.00	0.0	122	
+d1923-be-nl-1	belcika	hollanda	E	UYUMLU	1.00	0.0	123	
+d1923-be-nl-2	belcika	hollanda	E	UYUMLU	1.00	0.1	364	
+d1923-be-fr	belcika	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	597	
+d1923-be-lu	belcika	luksemburg	E	UYUMLU	1.00	2.9	135	
+d1923-fr-lu	fransa-cumhuriyet	luksemburg	E	UYUMLU	1.00	0.6	17	
+d1923-fr-ch-1	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	46	
+d1923-fr-ch-2	fransa-cumhuriyet	isvicre	E	KISMI	0.77	12.0	214	inceleme (medyan en yakin nokta 57 km)
+d1923-fr-ch-dappes	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	20	
+d1923-fr-ch-savoy-1	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.0	67	
+d1923-fr-ch-savoy-2	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	1.5	55	
+d1923-fr-ch-leman	fransa-cumhuriyet	isvicre	C	UYUMLU	0.90	5.1	73	
+d1923-ch-de	isvicre	almanya	E	UYUMLU	1.00	0.0	296	
+d1923-ch-de-obersee	isvicre	almanya	C	KISMI	0.67	6.5	37	inceleme (medyan en yakin nokta 19 km)
+d1923-fr-it-1	fransa-cumhuriyet	italya	E	UYUMLU	1.00	0.7	38	
+d1923-fr-it-2	fransa-cumhuriyet	italya	E	UYUMLU	1.00	0.0	68	
+d1923-fr-it-3	fransa-cumhuriyet	italya	E	UYUMLU	1.00	0.0	18	
+d1923-fr-it-4	fransa-cumhuriyet	italya	E	UYUMLU	1.00	0.1	7	
+d1923-fr-it-5	fransa-cumhuriyet	italya	E	UYUMLU	1.00	0.0	106	
+d1923-fr-it-6	fransa-cumhuriyet	italya	E	UYUMLU	1.00	0.0	6	
+d1923-it-ch	italya	isvicre	E	UYUMLU	1.00	0.0	675	
+d1923-fr-es-bati	fransa-cumhuriyet	ispanya	E	UYUMLU	0.94	0.2	492	
+d1923-fr-es-dogu	fransa-cumhuriyet	ispanya	E	UYUMLU	1.00	0.0	191	
+d1923-fr-es-llivia	fransa-cumhuriyet	ispanya	E	UYUMSUZ	0.43	7.0	17	inceleme (medyan en yakin nokta 7 km)
+d1923-es-pt-kuzey	ispanya	portekiz	E	UYUMLU	1.00	0.0	934	
+d1923-es-pt-olivenza	ispanya	portekiz	D	UYUMLU	1.00	0.0	69	
+d1923-es-ma-ceuta	ispanya	fas	E	UYUMLU	1.00	0.1	11	
+d1923-es-ma-melilla	ispanya	fas	E	UYUMLU	1.00	0.0	12	
+d1871-de-ch-alsas	almanya	isvicre	E	UYUMLU	1.00	0.0	76	
+d1890-de-lu-lorraine	almanya	luksemburg	E	UYUMLU	1.00	3.9	51	
+d1893-hab-ch-1	habsburg	isvicre	E	KISMI	0.76	6.0	35	inceleme (medyan en yakin nokta 13 km)
+d1893-hab-ch-2	habsburg	isvicre	E	UYUMSUZ	0.29	20.0	128	inceleme (medyan en yakin nokta 26 km)
+d1893-hab-ch-bodensee	habsburg	isvicre	C	UYUMLU	1.00	2.4	3	
+d1893-hab-ch-vinschgau	habsburg	isvicre	E	UYUMSUZ	0.33	12.4	49	inceleme (medyan en yakin nokta 24 km)
+d1866-it-hab-karn	italya	habsburg	E	UYUMSUZ	0.00	28.7	70	inceleme (medyan en yakin nokta 28 km)
+dg2-rusya-se	rusya	isvec	E	KISMI	0.77	15.9	796	seyrek-petek-emilmesi (medyan en yakin nokta 101 km)
+d1878-de-ah	almanya	habsburg	E	UYUMSUZ	0.21	70.4	833	inceleme (medyan en yakin nokta 40 km)
+d1878-ru-ro-prut-rus-rk	rusya	romanya-kralligi	E	UYUMLU	1.00	0.5	499	
+d1878-ru-ro-tuna-rus-rk	rusya	romanya-kralligi	E	UYUMLU	1.00	0.1	213	
+d1878-de-ah-bohemya-1	almanya	habsburg	C	UYUMSUZ	0.22	30.7	205	inceleme (medyan en yakin nokta 94 km)
+d1878-de-ah-bohemya-2	almanya	habsburg	C	UYUMSUZ	0.19	23.2	435	inceleme (medyan en yakin nokta 35 km)
+d1878-de-ah-bohemya-3	almanya	habsburg	C	UYUMSUZ	0.00	65.8	125	seyrek-petek-emilmesi (medyan en yakin nokta 108 km)
+h17-fransa-monako-1861-02-02	monako	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	11	
+k18-italya-san-marino-1861-03-17	italya	san-marino	E	UYUMLU	1.00	0.0	34	
+k18-isvicre-liechtenstein-1847-08-31	isvicre	liechtenstein	E	UYUMLU	1.00	0.8	38	
+k18-bulgaristan-romanya-1881-03-26	bulgaristan-prensligi	romanya-kralligi	E	KISMI	0.64	26.7	762	inceleme (medyan en yakin nokta 26 km)
+elle1217-atestopragi-1881	arjantin-cumhuriyeti	sili-cumhuriyeti	E	UYUMLU	1.00	0.0	245	
+elle1217-mekong-xayaburi	siyam-chakri	fransiz-cinhindi	C	UYUMLU	1.00	0.5	580	
+elle1217-mekong-champasak	siyam-chakri	fransiz-cinhindi	C	UYUMLU	1.00	0.0	195	
+elle1217-alman-yg-ingiliz-yg-1	almanya	ingiltere	C	UYUMSUZ	0.00	184.4	860	seyrek-petek-emilmesi (medyan en yakin nokta 210 km)
+de-joseon-qing-yalu-1712	joseon	qing-hanedani	E	UYUMSUZ	0.32	62.7	718	seyrek-petek-emilmesi (medyan en yakin nokta 185 km)
+de-joseon-qing-tumen-1712	joseon	qing-hanedani	E	KISMI	0.77	23.7	454	seyrek-petek-emilmesi (medyan en yakin nokta 160 km)
+de-ingiliz-haydarabad-tungabhadra-1800	ingiliz-hindistani	haydarabad-nizam	E	KISMI	0.82	48.6	592	inceleme (medyan en yakin nokta 22 km)
+ea2-af-ih-durand	afganistan	ingiliz-hindistani	E	UYUMSUZ	0.41	379.9	2513	seyrek-petek-emilmesi (medyan en yakin nokta 112 km)
+ea2-amu-penc-buhara	buhara	afganistan	C	UYUMLU	1.00	0.1	736	
+ea2-pamir-penc-rusya	rusya	afganistan	C	KISMI	0.52	41.6	755	inceleme (medyan en yakin nokta 23 km)
+ea2-kiahta-qing	rusya	qing-hanedani	C	UYUMSUZ	0.30	141.1	2372	seyrek-petek-emilmesi (medyan en yakin nokta 230 km)
+ea2-ru-cn-turkistan-qing	rusya	qing-hanedani	C	KISMI	0.61	45.2	2822	seyrek-petek-emilmesi (medyan en yakin nokta 152 km)
+ea2-ih-qing-sikkim-1890	ingiliz-hindistani	qing-hanedani	E	UYUMSUZ	0.15	75.8	186	inceleme (medyan en yakin nokta 62 km)
+ea2-qing-fc-tonkin	qing-hanedani	fransiz-cinhindi	E	KISMI	0.87	14.5	1094	seyrek-petek-emilmesi (medyan en yakin nokta 108 km)
+ea2-qing-fc-laos	qing-hanedani	fransiz-cinhindi	E	UYUMLU	0.99	0.0	374	
+av-ru-no-1826	rusya	norvec-isvec-birligi	E	UYUMLU	1.00	0.1	306	
+av-fi-no-1826	rusya	norvec-isvec-birligi	E	UYUMSUZ	0.16	73.5	1289	seyrek-petek-emilmesi (medyan en yakin nokta 141 km)
+av-li-at-1719	habsburg	liechtenstein	D	UYUMLU	0.90	5.5	31	
+av-srb-bih-drina-1882	sirbistan-kralligi	bosna-isgal	C	UYUMSUZ	0.12	38.6	276	inceleme (medyan en yakin nokta 19 km)
+av-srb-bg-timok-1882	sirbistan-kralligi	bulgaristan-prensligi	C	UYUMSUZ	0.20	57.8	136	inceleme (medyan en yakin nokta 31 km)
+gdasya-si-fc-mekong-1893-1	siyam-chakri	fransiz-cinhindi	C	UYUMLU	1.00	0.3	73	
+gdasya-si-fc-mekong-1893-2	siyam-chakri	fransiz-cinhindi	C	UYUMLU	0.94	7.8	854	
+gdasya-si-ih-maesai-1894	siyam-chakri	ingiliz-hindistani	C	UYUMLU	1.00	0.1	49	
+gdasya-si-ih-pakchan-1868	siyam-chakri	ingiliz-hindistani	C	UYUMLU	1.00	0.0	85	
+itd-fr-e-bernard0-1861-03-17	italya	fransa-cumhuriyet	D	UYUMLU	1.00	0.1	26	
+itd-fr-e-cenis0-1861-03-17	italya	fransa-cumhuriyet	D	UYUMLU	1.00	0.0	25	
+itd-fr-e-thabor0-1861-03-17	italya	fransa-cumhuriyet	D	UYUMLU	1.00	0.1	27	
+itd-fr-e-chaberton0-1861-03-17	italya	fransa-cumhuriyet	D	UYUMLU	1.00	0.0	17	
+itd-fr-e-tende0-1861-03-17	italya	fransa-cumhuriyet	D	UYUMLU	1.00	0.0	25	
+itd-fr-e-tende1-1861-03-17	italya	fransa-cumhuriyet	D	KISMI	0.86	7.7	92	inceleme (medyan en yakin nokta 18 km)
+itd-av1866-0-1866-10-03	italya	habsburg	D	UYUMSUZ	0.38	34.4	593	inceleme (medyan en yakin nokta 29 km)
+itd-av1866-1-1866-10-03	italya	habsburg	D	UYUMSUZ	0.47	14.6	210	inceleme (medyan en yakin nokta 23 km)
+itd-av1866-comelico-1866-10-03	habsburg	italya	D	UYUMSUZ	0.00	27.7	10	inceleme (medyan en yakin nokta 35 km)
+itd-av1866-pontebba-1866-10-03	habsburg	italya	D	UYUMSUZ	0.00	20.3	26	inceleme (medyan en yakin nokta 36 km)
+av-sm-1861	italya	san-marino	D	UYUMLU	1.00	0.0	34	
+k17-finlandiya-isvec-1-1809-09-17	finlandiya-buyuk-dukaligi	isvec	E	KISMI	0.78	15.9	796	seyrek-petek-emilmesi (medyan en yakin nokta 105 km)
+g3-bg-ro-dobruca-p3	bulgaristan-prensligi	romanya-kralligi	E	UYUMSUZ	0.16	28.2	171	inceleme (medyan en yakin nokta 24 km)
+g3-bg-ro-tuna-p3	bulgaristan-prensligi	romanya-kralligi	C	KISMI	0.79	19.3	592	inceleme (medyan en yakin nokta 37 km)
+g3-rus-ir-DEGISTI-aras-talis-1893	rusya	kacar	C	UYUMLU	1.00	0.0	728	
+g3-rus-ir-DEGISTI-hazar-serahs-1893	rusya	kacar	C	UYUMLU	1.00	0.1	1112	
+d1923-ir-af-kuzey	kacar	afganistan	E	UYUMLU	1.00	0.0	194	
+d1923-ir-hind-BILINMIYOR	kacar	ingiliz-hindistani	C	UYUMSUZ	0.06	96.2	863	seyrek-petek-emilmesi (medyan en yakin nokta 171 km)
+d1923-oky-yenigine-guney-britanya	hollanda-dogu-hint	ingiltere	E	UYUMSUZ	0.00	308.4	348	seyrek-petek-emilmesi (medyan en yakin nokta 295 km)
+d1923-oky-yenigine-orta-britanya	hollanda-dogu-hint	ingiltere	E	UYUMSUZ	0.00	266.2	147	seyrek-petek-emilmesi (medyan en yakin nokta 332 km)
+d1923-oky-yenigine-kuzey-alman	hollanda-dogu-hint	almanya	D	KISMI	0.59	85.4	267	seyrek-petek-emilmesi (medyan en yakin nokta 210 km)
+d1845-cezayir-fas-lalla-magniye	fas	cezayir-fransiz	C	UYUMSUZ	0.20	36.8	162	inceleme (medyan en yakin nokta 27 km)

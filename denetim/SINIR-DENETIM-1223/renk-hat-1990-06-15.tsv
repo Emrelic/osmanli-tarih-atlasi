@@ -1,0 +1,480 @@
+hat	taraf_a	taraf_b	sinif	hukum	kapsama_esik5km	p95_km	uzunluk_km	ayrim
+d1950-meksika-guatemala	meksika	guatemala	E	UYUMLU	0.92	5.3	926	
+d1950-guatemala-honduras-cum	guatemala	honduras-cumhuriyeti	E	UYUMLU	0.91	6.8	235	
+d1950-guatemala-el-salvador-	guatemala	el-salvador-cumhuriyeti	E	UYUMLU	1.00	0.1	167	
+d1950-honduras-cum-el-salvador-	honduras-cumhuriyeti	el-salvador-cumhuriyeti	E	UYUMLU	1.00	0.1	332	
+d1950-kosta-rika-c-panama-cumhu-1	kosta-rika-cumhuriyeti	panama-cumhuriyeti	E	UYUMLU	1.00	0.0	14	
+d1950-kosta-rika-c-panama-cumhu-2	kosta-rika-cumhuriyeti	panama-cumhuriyeti	E	UYUMLU	1.00	0.0	314	
+d1950-panama-cumhu-kolombiya-cu	panama-cumhuriyeti	kolombiya-cumhuriyeti	E	UYUMLU	1.00	0.0	281	
+d1950-venezuela-cu-brezilya-cum	venezuela-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.17	182.1	1609	seyrek-petek-emilmesi (medyan en yakin nokta 283 km)
+d1950-oyana-trio-h-brezilya-cum	oyana-trio-halklari	brezilya-cumhuriyeti	E	govde yok				
+d1950-peru-cumhuri-sili-cumhuri	peru-cumhuriyeti	sili-cumhuriyeti	E	UYUMLU	1.00	0.0	173	
+d1950-brezilya-cum-bolivya-cumh-1	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.0	157	
+d1950-brezilya-cum-bolivya-cumh-2	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.0	316	
+d1950-brezilya-cum-bolivya-cumh-3	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMSUZ	0.38	56.2	527	seyrek-petek-emilmesi (medyan en yakin nokta 140 km)
+d1950-brezilya-cum-bolivya-cumh-4	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.1	100	
+d1950-brezilya-cum-bolivya-cumh-5	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.1	101	
+d1950-brezilya-cum-bolivya-cumh-6	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	KISMI	0.80	62.0	1599	seyrek-petek-emilmesi (medyan en yakin nokta 224 km)
+d1950-brezilya-cum-bolivya-cumh-7	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.1	79	
+d1950-brezilya-cum-bolivya-cumh-8	brezilya-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	0.97	2.8	429	
+d1950-brezilya-cum-paraguay-cum-1	brezilya-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMLU	1.00	0.4	443	
+d1950-brezilya-cum-paraguay-cum-2	brezilya-cumhuriyeti	paraguay-cumhuriyeti	E	KISMI	0.69	77.8	921	seyrek-petek-emilmesi (medyan en yakin nokta 160 km)
+d1950-brezilya-cum-uruguay-cumh-1	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.0	730	
+d1950-brezilya-cum-uruguay-cumh-2	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.0	187	
+d1950-brezilya-cum-uruguay-cumh-3	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	3.1	53	
+d1950-brezilya-cum-uruguay-cumh-4	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	4.3	6	
+d1950-brezilya-cum-uruguay-cumh-5	brezilya-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	4.5	11	
+d1950-bolivya-cumh-sili-cumhuri	bolivya-cumhuriyeti	sili-cumhuriyeti	E	KISMI	0.81	19.3	853	seyrek-petek-emilmesi (medyan en yakin nokta 156 km)
+d1950-ingiltere-irlanda-cumh-1	ingiltere	irlanda-cumhuriyeti	E	UYUMLU	1.00	0.0	529	
+d1950-ingiltere-irlanda-cumh-2	ingiltere	irlanda-cumhuriyeti	E	UYUMLU	1.00	0.1	5	
+d1950-ingiltere-irlanda-cumh-3	ingiltere	irlanda-cumhuriyeti	E	UYUMLU	1.00	0.1	5	
+d1950-hollanda-belcika-1	hollanda	belcika	E	UYUMLU	1.00	0.0	130	
+d1950-hollanda-belcika-2	hollanda	belcika	E	UYUMLU	1.00	0.1	372	
+d1950-belcika-luksemburg	belcika	luksemburg	E	UYUMLU	1.00	0.5	139	
+d1950-luksemburg-fransa-cumhu	luksemburg	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	73	
+d1950-isvicre-avusturya-ik-1	isvicre	avusturya-ikinci-cumhuriyet	E	UYUMLU	1.00	3.2	49	
+d1950-isvicre-avusturya-ik-2	isvicre	avusturya-ikinci-cumhuriyet	E	UYUMLU	1.00	0.3	135	
+d1950-isvicre-italya-cumhu	isvicre	italya-cumhuriyeti	E	UYUMLU	1.00	0.1	731	
+d1950-ispanya-portekiz	ispanya	portekiz	E	UYUMLU	1.00	0.1	1469	
+d1950-avusturya-ik-italya-cumhu	avusturya-ikinci-cumhuriyet	italya-cumhuriyeti	E	UYUMLU	1.00	0.1	449	
+d1950-bulgaristan--turkiye-cumh	bulgaristan-halk	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.0	250	
+d1950-finlandiya-isvec	finlandiya	isvec	E	UYUMLU	1.00	0.0	805	
+d1950-haiti-dominik-cumh-k1	haiti	dominik-cumhuriyeti	E	UYUMLU	1.00	0.0	26	
+d1950-haiti-dominik-cumh-k2	haiti	dominik-cumhuriyeti	E	UYUMLU	1.00	0.0	64	
+d1950-haiti-dominik-cumh-k3	haiti	dominik-cumhuriyeti	E	UYUMLU	1.00	0.0	50	
+d1950-haiti-dominik-cumh-k4	haiti	dominik-cumhuriyeti	E	KISMI	0.86	6.1	24	inceleme (medyan en yakin nokta 77 km)
+d1950-kolombiya-cu-venezuela-cu-k1	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	11	
+d1950-kolombiya-cu-venezuela-cu-k2	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	127	
+d1950-kolombiya-cu-venezuela-cu-k3	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.1	36	
+d1950-kolombiya-cu-venezuela-cu-k4	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-kolombiya-cu-venezuela-cu-k5	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	41	
+d1950-kolombiya-cu-venezuela-cu-k6	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	23	
+d1950-kolombiya-cu-venezuela-cu-k7	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-kolombiya-cu-venezuela-cu-k8	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.1	18	
+d1950-kolombiya-cu-venezuela-cu-k9	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	10	
+d1950-kolombiya-cu-venezuela-cu-k10	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMSUZ	0.00	21.9	30	seyrek-petek-emilmesi (medyan en yakin nokta 139 km)
+d1950-kolombiya-cu-venezuela-cu-k11	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMSUZ	0.05	36.4	46	seyrek-petek-emilmesi (medyan en yakin nokta 156 km)
+d1950-kolombiya-cu-venezuela-cu-k12	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	14	
+d1950-kolombiya-cu-venezuela-cu-k13	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	29	
+d1950-kolombiya-cu-venezuela-cu-k14	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	21	
+d1950-kolombiya-cu-venezuela-cu-k15	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.1	20	
+d1950-kolombiya-cu-venezuela-cu-k16	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.1	17	
+d1950-kolombiya-cu-venezuela-cu-k17	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-kolombiya-cu-venezuela-cu-k18	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	39	
+d1950-kolombiya-cu-venezuela-cu-k19	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	44	
+d1950-kolombiya-cu-venezuela-cu-k20	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.1	20	
+d1950-kolombiya-cu-venezuela-cu-k21	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.1	10	
+d1950-kolombiya-cu-venezuela-cu-k22	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	84	
+d1950-kolombiya-cu-venezuela-cu-k23	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	10	
+d1950-kolombiya-cu-venezuela-cu-k24	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-kolombiya-cu-venezuela-cu-k25	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	19	
+d1950-kolombiya-cu-venezuela-cu-k26	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	E	UYUMLU	1.00	0.0	47	
+d1950-kolombiya-cu-ekvador-cumh-k1	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMSUZ	0.00	76.8	15	inceleme (medyan en yakin nokta 67 km)
+d1950-kolombiya-cu-ekvador-cumh-k2	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMSUZ	0.00	85.3	19	seyrek-petek-emilmesi (medyan en yakin nokta 106 km)
+d1950-kolombiya-cu-ekvador-cumh-k3	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMSUZ	0.00	73.9	13	seyrek-petek-emilmesi (medyan en yakin nokta 128 km)
+d1950-kolombiya-cu-ekvador-cumh-k4	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMSUZ	0.00	44.9	22	seyrek-petek-emilmesi (medyan en yakin nokta 131 km)
+d1950-kolombiya-cu-ekvador-cumh-k5	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-kolombiya-cu-ekvador-cumh-k6	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMLU	1.00	0.0	17	
+d1950-kolombiya-cu-ekvador-cumh-k7	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	E	UYUMLU	1.00	0.0	16	
+d1950-kolombiya-cu-peru-cumhuri-k1	kolombiya-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.1	13	
+d1950-kolombiya-cu-peru-cumhuri-k2	kolombiya-cumhuriyeti	peru-cumhuriyeti	E	UYUMSUZ	0.38	6.0	11	seyrek-petek-emilmesi (medyan en yakin nokta 190 km)
+d1950-kolombiya-cu-peru-cumhuri-k3	kolombiya-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.1	15	
+d1950-kolombiya-cu-brezilya-cum-k1	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.19	45.1	52	inceleme (medyan en yakin nokta 49 km)
+d1950-kolombiya-cu-brezilya-cum-k2	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	42	
+d1950-kolombiya-cu-brezilya-cum-k3	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.1	13	
+d1950-kolombiya-cu-brezilya-cum-k4	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-kolombiya-cu-brezilya-cum-k5	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	10	
+d1950-kolombiya-cu-brezilya-cum-k6	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	9	
+d1950-kolombiya-cu-brezilya-cum-k7	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.1	10	
+d1950-kolombiya-cu-brezilya-cum-k8	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	22.4	10	seyrek-petek-emilmesi (medyan en yakin nokta 200 km)
+d1950-ekvador-cumh-peru-cumhuri-k1	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.1	30	
+d1950-ekvador-cumh-peru-cumhuri-k2	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.1	41	
+d1950-ekvador-cumh-peru-cumhuri-k3	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMSUZ	0.14	13.4	49	seyrek-petek-emilmesi (medyan en yakin nokta 147 km)
+d1950-ekvador-cumh-peru-cumhuri-k4	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMSUZ	0.48	17.9	97	seyrek-petek-emilmesi (medyan en yakin nokta 114 km)
+d1950-ekvador-cumh-peru-cumhuri-k5	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.0	13	
+d1950-ekvador-cumh-peru-cumhuri-k6	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.0	9	
+d1950-ekvador-cumh-peru-cumhuri-k7	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-ekvador-cumh-peru-cumhuri-k8	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	4.0	12	
+d1950-ekvador-cumh-peru-cumhuri-k9	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.1	26	
+d1950-ekvador-cumh-peru-cumhuri-k10	ekvador-cumhuriyeti	peru-cumhuriyeti	E	UYUMLU	1.00	0.0	55	
+d1950-peru-cumhuri-brezilya-cum-k1	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.5	10	
+d1950-peru-cumhuri-brezilya-cum-k2	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	19.2	12	seyrek-petek-emilmesi (medyan en yakin nokta 133 km)
+d1950-peru-cumhuri-brezilya-cum-k3	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	40.2	17	seyrek-petek-emilmesi (medyan en yakin nokta 155 km)
+d1950-peru-cumhuri-brezilya-cum-k4	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	46.5	21	seyrek-petek-emilmesi (medyan en yakin nokta 155 km)
+d1950-peru-cumhuri-brezilya-cum-k5	peru-cumhuriyeti	brezilya-cumhuriyeti	E	KISMI	0.71	7.7	49	seyrek-petek-emilmesi (medyan en yakin nokta 190 km)
+d1950-peru-cumhuri-brezilya-cum-k6	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	34	
+d1950-peru-cumhuri-brezilya-cum-k7	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	14	
+d1950-peru-cumhuri-brezilya-cum-k8	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	20	
+d1950-peru-cumhuri-brezilya-cum-k9	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	21	
+d1950-peru-cumhuri-brezilya-cum-k10	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-peru-cumhuri-brezilya-cum-k11	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	14	
+d1950-peru-cumhuri-brezilya-cum-k12	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	21	
+d1950-peru-cumhuri-brezilya-cum-k13	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	11	
+d1950-peru-cumhuri-brezilya-cum-k14	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	30	
+d1950-peru-cumhuri-brezilya-cum-k15	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.29	22.3	95	seyrek-petek-emilmesi (medyan en yakin nokta 201 km)
+d1950-peru-cumhuri-brezilya-cum-k16	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	66.5	100	seyrek-petek-emilmesi (medyan en yakin nokta 230 km)
+d1950-peru-cumhuri-brezilya-cum-k17	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.43	20.0	34	seyrek-petek-emilmesi (medyan en yakin nokta 197 km)
+d1950-peru-cumhuri-brezilya-cum-k18	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.0	30	
+d1950-peru-cumhuri-brezilya-cum-k19	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.08	52.4	133	seyrek-petek-emilmesi (medyan en yakin nokta 238 km)
+d1950-peru-cumhuri-brezilya-cum-k20	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	50.9	58	seyrek-petek-emilmesi (medyan en yakin nokta 220 km)
+d1950-peru-cumhuri-brezilya-cum-k21	peru-cumhuriyeti	brezilya-cumhuriyeti	E	UYUMLU	1.00	0.3	40	
+d1950-peru-cumhuri-bolivya-cumh-k1	peru-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-peru-cumhuri-bolivya-cumh-k2	peru-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-peru-cumhuri-bolivya-cumh-k3	peru-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMSUZ	0.00	19.5	17	inceleme (medyan en yakin nokta 87 km)
+d1950-peru-cumhuri-bolivya-cumh-k4	peru-cumhuriyeti	bolivya-cumhuriyeti	E	UYUMSUZ	0.00	39.8	16	inceleme (medyan en yakin nokta 99 km)
+d1950-bolivya-cumh-paraguay-cum-k1	bolivya-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMLU	1.00	2.3	18	
+d1950-bolivya-cumh-paraguay-cum-k2	bolivya-cumhuriyeti	paraguay-cumhuriyeti	E	KISMI	0.62	12.8	45	seyrek-petek-emilmesi (medyan en yakin nokta 119 km)
+d1950-bolivya-cumh-paraguay-cum-k3	bolivya-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMLU	1.00	0.0	64	
+d1950-bolivya-cumh-paraguay-cum-k4	bolivya-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMSUZ	0.22	89.3	394	seyrek-petek-emilmesi (medyan en yakin nokta 212 km)
+d1950-bolivya-cumh-arjantin-cum-k1	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	97.5	91	seyrek-petek-emilmesi (medyan en yakin nokta 188 km)
+d1950-bolivya-cumh-arjantin-cum-k2	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	51.9	14	seyrek-petek-emilmesi (medyan en yakin nokta 131 km)
+d1950-bolivya-cumh-arjantin-cum-k3	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	47.5	18	seyrek-petek-emilmesi (medyan en yakin nokta 104 km)
+d1950-bolivya-cumh-arjantin-cum-k4	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	KISMI	0.57	8.6	11	inceleme (medyan en yakin nokta 72 km)
+d1950-bolivya-cumh-arjantin-cum-k5	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	32	
+d1950-bolivya-cumh-arjantin-cum-k6	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	73	
+d1950-bolivya-cumh-arjantin-cum-k7	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	11	
+d1950-bolivya-cumh-arjantin-cum-k8	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	41	
+d1950-bolivya-cumh-arjantin-cum-k9	bolivya-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	1.6	44	
+d1950-sili-cumhuri-arjantin-cum-k1	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	22.3	13	seyrek-petek-emilmesi (medyan en yakin nokta 124 km)
+d1950-sili-cumhuri-arjantin-cum-k2	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	51.5	37	seyrek-petek-emilmesi (medyan en yakin nokta 128 km)
+d1950-sili-cumhuri-arjantin-cum-k3	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	56.4	62	seyrek-petek-emilmesi (medyan en yakin nokta 126 km)
+d1950-sili-cumhuri-arjantin-cum-k4	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	53.9	45	seyrek-petek-emilmesi (medyan en yakin nokta 122 km)
+d1950-sili-cumhuri-arjantin-cum-k5	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	63.1	16	seyrek-petek-emilmesi (medyan en yakin nokta 108 km)
+d1950-sili-cumhuri-arjantin-cum-k6	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	32.3	13	inceleme (medyan en yakin nokta 51 km)
+d1950-sili-cumhuri-arjantin-cum-k7	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	30.5	20	inceleme (medyan en yakin nokta 30 km)
+d1950-sili-cumhuri-arjantin-cum-k8	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	28.5	42	inceleme (medyan en yakin nokta 36 km)
+d1950-sili-cumhuri-arjantin-cum-k9	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	218	
+d1950-sili-cumhuri-arjantin-cum-k10	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.2	18	
+d1950-sili-cumhuri-arjantin-cum-k11	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	29.5	11	seyrek-petek-emilmesi (medyan en yakin nokta 179 km)
+d1950-sili-cumhuri-arjantin-cum-k12	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	76.9	58	seyrek-petek-emilmesi (medyan en yakin nokta 216 km)
+d1950-sili-cumhuri-arjantin-cum-k13	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	95.2	63	seyrek-petek-emilmesi (medyan en yakin nokta 215 km)
+d1950-sili-cumhuri-arjantin-cum-k14	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	115.7	73	seyrek-petek-emilmesi (medyan en yakin nokta 226 km)
+d1950-sili-cumhuri-arjantin-cum-k15	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	96.7	22	seyrek-petek-emilmesi (medyan en yakin nokta 167 km)
+d1950-sili-cumhuri-arjantin-cum-k16	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	88.9	27	seyrek-petek-emilmesi (medyan en yakin nokta 182 km)
+d1950-sili-cumhuri-arjantin-cum-k17	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	59.6	60	seyrek-petek-emilmesi (medyan en yakin nokta 155 km)
+d1950-sili-cumhuri-arjantin-cum-k18	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	39.0	27	seyrek-petek-emilmesi (medyan en yakin nokta 136 km)
+d1950-sili-cumhuri-arjantin-cum-k19	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	51.5	16	seyrek-petek-emilmesi (medyan en yakin nokta 146 km)
+d1950-sili-cumhuri-arjantin-cum-k20	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	86.8	25	seyrek-petek-emilmesi (medyan en yakin nokta 180 km)
+d1950-sili-cumhuri-arjantin-cum-k21	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	54.0	49	seyrek-petek-emilmesi (medyan en yakin nokta 139 km)
+d1950-sili-cumhuri-arjantin-cum-k22	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	51.4	34	seyrek-petek-emilmesi (medyan en yakin nokta 147 km)
+d1950-sili-cumhuri-arjantin-cum-k23	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	42.2	11	seyrek-petek-emilmesi (medyan en yakin nokta 124 km)
+d1950-sili-cumhuri-arjantin-cum-k24	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	27.2	19	seyrek-petek-emilmesi (medyan en yakin nokta 106 km)
+d1950-sili-cumhuri-arjantin-cum-k25	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	18	
+d1950-sili-cumhuri-arjantin-cum-k26	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	11	
+d1950-sili-cumhuri-arjantin-cum-k27	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-sili-cumhuri-arjantin-cum-k28	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	17	
+d1950-sili-cumhuri-arjantin-cum-k29	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-sili-cumhuri-arjantin-cum-k30	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	13	
+d1950-sili-cumhuri-arjantin-cum-k31	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	26.6	19	seyrek-petek-emilmesi (medyan en yakin nokta 145 km)
+d1950-sili-cumhuri-arjantin-cum-k32	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.38	20.3	29	seyrek-petek-emilmesi (medyan en yakin nokta 119 km)
+d1950-sili-cumhuri-arjantin-cum-k33	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	59	
+d1950-sili-cumhuri-arjantin-cum-k34	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	30	
+d1950-sili-cumhuri-arjantin-cum-k35	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	41	
+d1950-sili-cumhuri-arjantin-cum-k36	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.5	23	
+d1950-sili-cumhuri-arjantin-cum-k37	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	32	
+d1950-sili-cumhuri-arjantin-cum-k38	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	11	
+d1950-sili-cumhuri-arjantin-cum-k39	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	12.5	14	seyrek-petek-emilmesi (medyan en yakin nokta 125 km)
+d1950-sili-cumhuri-arjantin-cum-k40	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.5	15	
+d1950-sili-cumhuri-arjantin-cum-k41	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	31	
+d1950-sili-cumhuri-arjantin-cum-k42	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-sili-cumhuri-arjantin-cum-k43	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	31	
+d1950-sili-cumhuri-arjantin-cum-k44	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	22	
+d1950-sili-cumhuri-arjantin-cum-k45	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	22	
+d1950-sili-cumhuri-arjantin-cum-k46	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	39	
+d1950-sili-cumhuri-arjantin-cum-k47	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	20	
+d1950-sili-cumhuri-arjantin-cum-k48	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	13	
+d1950-sili-cumhuri-arjantin-cum-k49	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	26	
+d1950-sili-cumhuri-arjantin-cum-k50	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.1	16	
+d1950-sili-cumhuri-arjantin-cum-k51	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	14	
+d1950-sili-cumhuri-arjantin-cum-k52	sili-cumhuriyeti	arjantin-cumhuriyeti	E	KISMI	0.71	12.3	37	seyrek-petek-emilmesi (medyan en yakin nokta 148 km)
+d1950-sili-cumhuri-arjantin-cum-k53	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	23.2	15	seyrek-petek-emilmesi (medyan en yakin nokta 120 km)
+d1950-sili-cumhuri-arjantin-cum-k54	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	29.0	14	seyrek-petek-emilmesi (medyan en yakin nokta 110 km)
+d1950-sili-cumhuri-arjantin-cum-k55	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	34	
+d1950-sili-cumhuri-arjantin-cum-k56	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	24	
+d1950-sili-cumhuri-arjantin-cum-k57	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	0.0	13	
+d1950-sili-cumhuri-arjantin-cum-k58	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.24	18.9	21	seyrek-petek-emilmesi (medyan en yakin nokta 118 km)
+d1950-sili-cumhuri-arjantin-cum-k59	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	75.1	50	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+d1950-sili-cumhuri-arjantin-cum-k60	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMSUZ	0.00	28.1	32	seyrek-petek-emilmesi (medyan en yakin nokta 120 km)
+d1950-sili-cumhuri-arjantin-cum-k61	sili-cumhuriyeti	arjantin-cumhuriyeti	E	UYUMLU	1.00	2.8	38	
+d1950-arjantin-cum-uruguay-cumh-k1	arjantin-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.0	11	
+d1950-arjantin-cum-uruguay-cumh-k2	arjantin-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.0	15	
+d1950-arjantin-cum-uruguay-cumh-k3	arjantin-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.0	12	
+d1950-arjantin-cum-uruguay-cumh-k4	arjantin-cumhuriyeti	uruguay-cumhuriyeti	E	UYUMLU	1.00	0.1	12	
+d1950-fransa-cumhu-italya-cumhu-k1	fransa-cumhuriyet	italya-cumhuriyeti	E	UYUMLU	1.00	0.1	23	
+d1950-kuzey-kore-guney-kore-k1	kuzey-kore	guney-kore	E	UYUMLU	1.00	0.1	41	
+d1950-kuzey-kore-guney-kore-k2	kuzey-kore	guney-kore	E	UYUMLU	1.00	0.0	98	
+d1950-myanmar-birm-siyam-chakri-k1	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	38	
+d1950-myanmar-birm-siyam-chakri-k2	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	13	
+d1950-myanmar-birm-siyam-chakri-k3	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	23	
+d1950-myanmar-birm-siyam-chakri-k4	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	30	
+d1950-myanmar-birm-siyam-chakri-k5	myanmar-birmanya	siyam-chakri	E	KISMI	0.57	9.4	32	seyrek-petek-emilmesi (medyan en yakin nokta 121 km)
+d1950-myanmar-birm-siyam-chakri-k6	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	27	
+d1950-myanmar-birm-siyam-chakri-k7	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	15	
+d1950-myanmar-birm-siyam-chakri-k8	myanmar-birmanya	siyam-chakri	E	UYUMSUZ	0.00	24.9	19	seyrek-petek-emilmesi (medyan en yakin nokta 134 km)
+d1950-myanmar-birm-siyam-chakri-k9	myanmar-birmanya	siyam-chakri	E	UYUMSUZ	0.10	25.5	28	seyrek-petek-emilmesi (medyan en yakin nokta 132 km)
+d1950-myanmar-birm-siyam-chakri-k10	myanmar-birmanya	siyam-chakri	E	KISMI	0.88	6.6	131	seyrek-petek-emilmesi (medyan en yakin nokta 148 km)
+d1950-myanmar-birm-siyam-chakri-k11	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	21	
+d1950-myanmar-birm-siyam-chakri-k12	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	14	
+d1950-myanmar-birm-siyam-chakri-k13	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	28	
+d1950-myanmar-birm-siyam-chakri-k14	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	10	
+d1950-myanmar-birm-siyam-chakri-k15	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	35	
+d1950-myanmar-birm-siyam-chakri-k16	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	64	
+d1950-myanmar-birm-siyam-chakri-k17	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	14	
+d1950-myanmar-birm-siyam-chakri-k18	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	38	
+d1950-myanmar-birm-siyam-chakri-k19	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	10	
+d1950-myanmar-birm-siyam-chakri-k20	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	40	
+d1950-myanmar-birm-siyam-chakri-k21	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	16	
+d1950-myanmar-birm-siyam-chakri-k22	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	41	
+d1950-myanmar-birm-siyam-chakri-k23	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	13	
+d1950-myanmar-birm-siyam-chakri-k24	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	24	
+d1950-myanmar-birm-siyam-chakri-k25	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	10	
+d1950-myanmar-birm-siyam-chakri-k26	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	31	
+d1950-myanmar-birm-siyam-chakri-k27	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	11	
+d1950-myanmar-birm-siyam-chakri-k28	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	10	
+d1950-myanmar-birm-siyam-chakri-k29	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	10	
+d1950-myanmar-birm-siyam-chakri-k30	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	18	
+d1950-myanmar-birm-siyam-chakri-k31	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	17	
+d1950-myanmar-birm-siyam-chakri-k32	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	12	
+d1950-myanmar-birm-siyam-chakri-k33	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	13	
+d1950-myanmar-birm-siyam-chakri-k34	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.0	42	
+d1950-myanmar-birm-siyam-chakri-k35	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	14	
+d1950-myanmar-birm-siyam-chakri-k36	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.1	14	
+d1950-myanmar-birm-siyam-chakri-k37	myanmar-birmanya	siyam-chakri	E	UYUMLU	1.00	0.8	28	
+d1960gb-abd-meksika	abd	meksika	E	UYUMLU	0.96	1.2	2928	
+d1965-abd-kanada-1	abd	kanada	E	KISMI	0.58	82.0	2713	seyrek-petek-emilmesi (medyan en yakin nokta 138 km)
+d1965-abd-kanada-2	abd	kanada	E	UYUMLU	1.00	0.1	9	
+d1965-abd-kanada-3	abd	kanada	E	UYUMLU	1.00	0.0	7	
+d1965-abd-kanada-4	abd	kanada	E	UYUMLU	1.00	0.0	6	
+d1965-abd-kanada-5	abd	kanada	E	UYUMLU	1.00	2.5	20	
+d1965-abd-kanada-6	abd	kanada	E	UYUMSUZ	0.00	27.1	5	inceleme (medyan en yakin nokta 78 km)
+d1965-abd-kanada-7	abd	kanada	E	KISMI	0.74	49.4	7750	seyrek-petek-emilmesi (medyan en yakin nokta 124 km)
+d1965-abd-kanada-8	abd	kanada	E	UYUMLU	1.00	0.1	5	
+d1965-abd-kanada-9	abd	kanada	E	UYUMLU	1.00	0.1	11	
+d1965-abd-kanada-10	abd	kanada	E	UYUMLU	1.00	0.1	5	
+d1965-abd-kanada-11	abd	kanada	E	UYUMLU	1.00	0.1	15	
+d1965-mali-moritanya	mali	moritanya	E	UYUMSUZ	0.37	305.7	2223	seyrek-petek-emilmesi (medyan en yakin nokta 334 km)
+d1965-fildisi-sahi-liberya	fildisi-sahili	liberya	E	UYUMLU	0.94	4.6	573	
+d1965-fildisi-sahi-gana-1	fildisi-sahili	gana	E	UYUMLU	1.00	0.4	9	
+d1965-fildisi-sahi-gana-2	fildisi-sahili	gana	E	UYUMLU	1.00	0.2	10	
+d1965-fildisi-sahi-gana-3	fildisi-sahili	gana	E	UYUMLU	1.00	0.1	4	
+d1965-fildisi-sahi-gana-4	fildisi-sahili	gana	E	UYUMLU	1.00	0.0	609	
+d1965-yukari-volta-gana-1	yukari-volta-burkina	gana	E	UYUMLU	0.90	6.7	551	
+d1965-yukari-volta-gana-2	yukari-volta-burkina	gana	E	KISMI	0.86	5.3	14	inceleme (medyan en yakin nokta 85 km)
+d1965-yukari-volta-togo	yukari-volta-burkina	togo	E	UYUMLU	0.96	1.9	137	
+d1965-kamerun-orta-afrika-	kamerun	orta-afrika-cumhuriyeti	E	UYUMLU	0.91	9.3	777	
+d1965-nijerya-cad	nijerya	cad	E	UYUMLU	1.00	1.1	93	
+d1965-orta-afrika--cad-1	orta-afrika-cumhuriyeti	cad	E	UYUMLU	1.00	0.0	168	
+d1965-orta-afrika--cad-2	orta-afrika-cumhuriyeti	cad	E	UYUMLU	1.00	0.0	819	
+d1965-orta-afrika--cad-3	orta-afrika-cumhuriyeti	cad	E	UYUMLU	1.00	0.0	85	
+d1965-uganda-tanzanya	uganda	tanzanya	E	UYUMSUZ	0.44	83.1	393	seyrek-petek-emilmesi (medyan en yakin nokta 131 km)
+d1965-kenya-tanzanya	kenya	tanzanya	E	KISMI	0.75	37.4	769	seyrek-petek-emilmesi (medyan en yakin nokta 153 km)
+d1965-tanzanya-zambiya	tanzanya	zambiya	E	UYUMLU	1.00	0.0	299	
+d1965-irak-cumhuri-urdun-hasimi	irak-cumhuriyeti	urdun-hasimi-krallik	E	UYUMLU	1.00	0.0	197	
+d1965gb-mali-senegal	mali	senegal	E	KISMI	0.84	11.8	491	seyrek-petek-emilmesi (medyan en yakin nokta 162 km)
+d1965gb-senegal-moritanya	senegal	moritanya	E	UYUMLU	1.00	0.0	877	
+d1970-guney-afrika-botsvana	guney-afrika-cumhuriyeti	botsvana	E	UYUMLU	0.92	8.5	1711	
+d1975-arnavutluk-h-yunanistan-c	arnavutluk-halk-cumhuriyeti	yunanistan-cumhuriyeti	E	UYUMLU	1.00	0.4	289	
+d1975-yunanistan-c-bulgaristan-	yunanistan-cumhuriyeti	bulgaristan-halk	E	UYUMLU	1.00	0.1	503	
+d1980-kongo-brazza-angola	kongo-brazzaville	angola	E	UYUMLU	1.00	0.0	181	
+d1980-mozambik-zambiya	mozambik	zambiya	E	UYUMLU	1.00	0.0	439	
+d1980-zambiya-zimbabve	zambiya	zimbabve	E	KISMI	0.86	26.4	745	inceleme (medyan en yakin nokta 65 km)
+d1980-zimbabve-guney-afrika	zimbabve	guney-afrika-cumhuriyeti	E	KISMI	0.59	37.0	240	inceleme (medyan en yakin nokta 73 km)
+d1980-zimbabve-botsvana	zimbabve	botsvana	E	KISMI	0.87	20.6	864	inceleme (medyan en yakin nokta 66 km)
+d1980-myanmar-birm-laos-demokra	myanmar-birmanya	laos-demokratik-halk-cumhuriyeti	E	UYUMLU	0.98	1.1	244	
+d1990-angola-namibya	angola	namibya	E	KISMI	0.71	61.6	1391	seyrek-petek-emilmesi (medyan en yakin nokta 225 km)
+d1990-zambiya-namibya	zambiya	namibya	E	UYUMLU	1.00	0.4	240	
+d1990-guney-afrika-namibya	guney-afrika-cumhuriyeti	namibya	E	KISMI	0.67	31.2	998	seyrek-petek-emilmesi (medyan en yakin nokta 196 km)
+d1990-namibya-botsvana	namibya	botsvana	E	KISMI	0.84	37.6	1409	seyrek-petek-emilmesi (medyan en yakin nokta 219 km)
+d2000-np-in	nepal	hindistan-cumhuriyeti	E	UYUMLU	0.97	0.1	1595	
+d2000-af-pk	afganistan	pakistan	E	KISMI	0.50	99.7	2519	seyrek-petek-emilmesi (medyan en yakin nokta 120 km)
+d2000-jo-sa	urdun-hasimi-krallik	suudi-arabistan	E	UYUMSUZ	0.30	92.0	820	seyrek-petek-emilmesi (medyan en yakin nokta 178 km)
+d2000-jo-sy	urdun-hasimi-krallik	suriye-arap-cumhuriyeti	E	UYUMLU	1.00	0.1	395	
+d2000-gm-sn	gambiya	senegal	E	KISMI	0.89	14.3	753	inceleme (medyan en yakin nokta 21 km)
+d2000-il-eg	israil-devleti	misir-arap-cumhuriyeti	E	UYUMLU	1.00	0.1	215	
+d2000-lb-sy	lubnan-cumhuriyeti	suriye-arap-cumhuriyeti	E	UYUMLU	1.00	0.1	342	
+d2000-pg-id	papua-yeni-gine	endonezya-cumhuriyeti	E	UYUMSUZ	0.36	154.8	758	seyrek-petek-emilmesi (medyan en yakin nokta 214 km)
+d2000-sr-gy-1	surinam	guyana	E	UYUMSUZ	0.33	263.1	667	seyrek-petek-emilmesi (medyan en yakin nokta 337 km)
+d2000-gy-br	guyana	brezilya-cumhuriyeti	E	UYUMSUZ	0.20	247.1	1086	seyrek-petek-emilmesi (medyan en yakin nokta 237 km)
+d2000-ni-hn	nikaragua-cumhuriyeti	honduras-cumhuriyeti	E	KISMI	0.78	45.5	793	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+d2000-kw-sa	kuveyt	suudi-arabistan	E	UYUMLU	1.00	0.0	254	
+d2000-af-ir	afganistan	iran	E	UYUMSUZ	0.44	165.8	936	seyrek-petek-emilmesi (medyan en yakin nokta 123 km)
+d2000-sz-za	svaziland	guney-afrika-cumhuriyeti	E	UYUMLU	1.00	0.0	459	
+d2000-sz-mz	svaziland	mozambik	E	UYUMLU	1.00	0.1	117	
+d2000-bi-rw	burundi-cumhuriyeti	ruanda-cumhuriyeti	E	UYUMLU	0.90	9.3	273	
+d2000-bi-tz	burundi-cumhuriyeti	tanzanya	E	KISMI	0.88	12.4	421	inceleme (medyan en yakin nokta 64 km)
+d2000-bt-in	bhutan	hindistan-cumhuriyeti	E	KISMI	0.74	89.1	660	seyrek-petek-emilmesi (medyan en yakin nokta 147 km)
+d2000-ls-za	lesoto	guney-afrika-cumhuriyeti	E	UYUMSUZ	0.15	35.0	844	inceleme (medyan en yakin nokta 94 km)
+d2000-qa-sa-1	katar	suudi-arabistan	E	UYUMLU	1.00	1.2	67	
+d2000-bz-mx-1	belize	meksika	E	UYUMLU	0.97	0.0	165	
+d2000-bz-mx-2	belize	meksika	E	UYUMLU	1.00	0.1	5	
+d2000-in-mm	hindistan-cumhuriyeti	myanmar-birmanya	E	KISMI	0.53	69.5	1328	seyrek-petek-emilmesi (medyan en yakin nokta 147 km)
+d2000-ir-tr	iran	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.1	495	
+d2000-ir-iq	iran	irak-cumhuriyeti	E	UYUMLU	1.00	0.1	1443	
+d2000-sy-tr	suriye-arap-cumhuriyeti	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.0	918	
+d2000-sy-iq	suriye-arap-cumhuriyeti	irak-cumhuriyeti	E	UYUMLU	1.00	0.1	666	
+d2000-iq-tr	irak-cumhuriyeti	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.0	347	
+d2000-gr-tr-1	yunanistan-cumhuriyeti	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.2	214	
+d2000-gr-tr-2	yunanistan-cumhuriyeti	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.1	9	
+d2000-ae-sa	birlesik-arap-emirlikleri	suudi-arabistan	E	KISMI	0.76	54.3	491	seyrek-petek-emilmesi (medyan en yakin nokta 161 km)
+d2000-om-sa	umman	suudi-arabistan	E	UYUMSUZ	0.27	116.0	685	seyrek-petek-emilmesi (medyan en yakin nokta 203 km)
+d2000-sr-br	surinam	brezilya-cumhuriyeti	E	UYUMSUZ	0.00	256.3	378	seyrek-petek-emilmesi (medyan en yakin nokta 386 km)
+d2000-ni-cr-1	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	0.93	5.9	302	
+d2000-ni-cr-2	nikaragua-cumhuriyeti	kosta-rika-cumhuriyeti	E	UYUMLU	1.00	0.9	7	
+d2000-ir-pk	iran	pakistan	E	UYUMSUZ	0.39	95.6	870	seyrek-petek-emilmesi (medyan en yakin nokta 208 km)
+d2000-hu-at	macaristan-cumhuriyeti	avusturya-ikinci-cumhuriyet	E	UYUMLU	1.00	0.1	352	
+d2000-hu-ro	macaristan-cumhuriyeti	romanya-cumhuriyeti	E	UYUMLU	1.00	0.0	448	
+d2000-lt-ru-sscb-1	litvanya-cumhuriyeti-yeniden	sovyet-rusya	E	UYUMLU	1.00	0.0	15	
+d2000-lt-ru-sscb-2	litvanya-cumhuriyeti-yeniden	sovyet-rusya	E	UYUMLU	0.98	2.6	277	
+d2000-s9-sscb-fi-1981	sovyet-rusya	finlandiya	E	UYUMLU	0.93	10.4	1924	
+d2000-s9-sscb-no-1981	sovyet-rusya	norvec	E	UYUMLU	1.00	0.1	314	
+d2000-s9-sscb-pl-1989	sovyet-rusya	polonya-iii-cumhuriyet	E	UYUMLU	0.96	0.1	1397	
+d2000-s9-sscb-csk-1981	sovyet-rusya	cekoslovakya	E	UYUMLU	1.00	0.2	105	
+d2000-s9-sscb-hu-1989	sovyet-rusya	macaristan-cumhuriyeti	E	UYUMLU	1.00	3.0	129	
+d2000-s9-sscb-ro-1989	sovyet-rusya	romanya-cumhuriyeti	E	UYUMLU	1.00	0.2	1190	
+d2000-s9-sscb-cn-1981-1	sovyet-rusya	cin-halk-cumhuriyeti	E	KISMI	0.65	43.7	3338	seyrek-petek-emilmesi (medyan en yakin nokta 152 km)
+d2000-s9-sscb-cn-1981-2	sovyet-rusya	cin-halk-cumhuriyeti	E	KISMI	0.58	119.3	4495	seyrek-petek-emilmesi (medyan en yakin nokta 241 km)
+d2000-s9-sscb-mn-1981	sovyet-rusya	mogolistan-halk-cumhuriyeti	E	UYUMSUZ	0.18	162.9	4006	seyrek-petek-emilmesi (medyan en yakin nokta 234 km)
+d2000-s9-sscb-af-1981	sovyet-rusya	afganistan	E	UYUMLU	0.99	0.1	2325	
+d2000-s9-sscb-ir-1981-1	sovyet-rusya	iran	E	UYUMLU	1.00	0.1	737	
+d2000-s9-sscb-ir-1981-2	sovyet-rusya	iran	E	UYUMLU	1.00	0.1	1119	
+d2000-s9-sscb-tr-1981	sovyet-rusya	turkiye-cumhuriyeti	E	UYUMLU	1.00	0.1	602	
+d2000-s9-csk-pl-1989	cekoslovakya	polonya-iii-cumhuriyet	E	UYUMLU	0.91	9.6	1330	
+d2000-s9-csk-hu-1989	cekoslovakya	macaristan-cumhuriyeti	E	UYUMLU	0.98	0.1	661	
+d2000-s9-csk-at-1981	cekoslovakya	avusturya-ikinci-cumhuriyet	E	UYUMLU	1.00	0.1	544	
+d2000-s9-yug-it-1981	yugoslavya-federal	italya-cumhuriyeti	E	UYUMLU	1.00	0.0	234	
+d2000-s9-yug-at-1981	yugoslavya-federal	avusturya-ikinci-cumhuriyet	E	UYUMLU	0.95	3.6	329	
+d2000-s9-yug-hu-1989	yugoslavya-federal	macaristan-cumhuriyeti	E	UYUMLU	1.00	0.1	592	
+d2000-s9-yug-ro-1989	yugoslavya-federal	romanya-cumhuriyeti	E	UYUMLU	1.00	0.5	567	
+d2000-s9-yug-bg-1981	yugoslavya-federal	bulgaristan-halk	E	UYUMLU	1.00	0.1	508	
+d2000-s9-yug-gr-1981	yugoslavya-federal	yunanistan-cumhuriyeti	E	UYUMLU	1.00	1.4	268	
+d2000-s9-yug-al-1981	yugoslavya-federal	arnavutluk-halk-cumhuriyeti	E	UYUMLU	0.99	3.0	470	
+d2000-s9-ddr-pl-1989-1	almanya-demokratik-cumhuriyeti	polonya-iii-cumhuriyet	E	UYUMLU	1.00	0.1	17	
+d2000-s9-ddr-pl-1989-2	almanya-demokratik-cumhuriyeti	polonya-iii-cumhuriyet	E	UYUMLU	0.98	1.8	462	
+d2000-s9-ddr-pl-1989-3	almanya-demokratik-cumhuriyeti	polonya-iii-cumhuriyet	E	UYUMLU	1.00	0.1	6	
+d2000-s9-ddr-csk-1981	almanya-demokratik-cumhuriyeti	cekoslovakya	E	UYUMLU	0.99	0.3	444	
+d2000-s9-frg-csk-1981	almanya-federal-cumhuriyeti-bati	cekoslovakya	E	UYUMLU	0.90	6.6	339	
+d2000-s9-frg-at-1981	almanya-federal-cumhuriyeti-bati	avusturya-ikinci-cumhuriyet	E	UYUMLU	0.99	0.1	839	
+d2000-s9-frg-ch-1981	almanya-federal-cumhuriyeti-bati	isvicre	E	UYUMLU	0.97	3.3	345	
+d2000-s9-frg-fr-1981	almanya-federal-cumhuriyeti-bati	fransa-cumhuriyet	E	UYUMLU	1.00	0.6	468	
+d2000-s9-frg-lu-1981	almanya-federal-cumhuriyeti-bati	luksemburg	E	UYUMLU	1.00	0.1	132	
+d2000-s9-frg-nl-1981	almanya-federal-cumhuriyeti-bati	hollanda	E	UYUMLU	1.00	0.1	621	
+d2000-s9-frg-dk-1981-1	almanya-federal-cumhuriyeti-bati	danimarka	E	UYUMLU	1.00	0.9	5	
+d2000-s9-frg-dk-1981-2	almanya-federal-cumhuriyeti-bati	danimarka	E	KISMI	0.71	7.9	98	inceleme (medyan en yakin nokta 18 km)
+d2000-s9-frg-dk-1981-3	almanya-federal-cumhuriyeti-bati	danimarka	E	UYUMLU	1.00	0.1	5	
+afm-mwi-moz-1975-malavi-1	malavi	mozambik	E	KISMI	0.77	27.7	1406	inceleme (medyan en yakin nokta 75 km)
+afm-mwi-moz-1975-malavi-2	malavi	mozambik	E	KISMI	0.52	5.5	40	seyrek-petek-emilmesi (medyan en yakin nokta 106 km)
+afm-mwi-moz-1975-malavi-3	malavi	mozambik	E	UYUMSUZ	0.00	19.4	34	seyrek-petek-emilmesi (medyan en yakin nokta 107 km)
+afm-cod-ago-1975-kongo-1	kongo-kinsasa	angola	E	KISMI	0.82	22.8	2108	seyrek-petek-emilmesi (medyan en yakin nokta 182 km)
+afm-cod-ago-1975-kongo-2	kongo-kinsasa	angola	E	KISMI	0.53	19.2	207	inceleme (medyan en yakin nokta 91 km)
+afm-ago-zmb-1975-angola	angola	zambiya	C	UYUMLU	0.94	5.6	1093	
+afm-cog-cod-1960-kongo	kongo-brazzaville	kongo-kinsasa	C	UYUMLU	0.97	2.5	1471	
+afm-cod-caf-1960-kongo	kongo-kinsasa	orta-afrika-cumhuriyeti	C	UYUMLU	0.99	1.3	1456	
+afm-cod-sud-1960-kongo	kongo-kinsasa	sudan-cumhuriyeti	C	UYUMLU	1.00	0.1	599	
+afm-cod-uga-1962-kongo	kongo-kinsasa	uganda	E	KISMI	0.80	15.7	729	inceleme (medyan en yakin nokta 55 km)
+afm-cod-rwa-1962-kongo	kongo-kinsasa	ruanda-cumhuriyeti	E	KISMI	0.59	23.6	203	inceleme (medyan en yakin nokta 55 km)
+afm-cod-bdi-1966-kongo	kongo-kinsasa	burundi-cumhuriyeti	E	UYUMSUZ	0.42	20.4	219	inceleme (medyan en yakin nokta 60 km)
+afm-mwi-tza-1964-malavi	malavi	tanzanya	C	UYUMLU	1.00	0.4	456	
+afm-mwi-zmb-1964-malavi	malavi	zambiya	C	UYUMLU	1.00	0.1	810	
+afm-moz-tza-1975-mozambik	mozambik	tanzanya	E	UYUMLU	1.00	0.1	734	
+afm-moz-zaf-1975-mozambik-1	mozambik	guney-afrika-cumhuriyeti	E	UYUMLU	0.97	3.1	421	
+afm-moz-zaf-1975-mozambik-2	mozambik	guney-afrika-cumhuriyeti	E	UYUMLU	1.00	0.0	87	
+afm-gha-tgo-1960-gana	gana	togo	E	UYUMLU	0.94	5.2	857	
+afm-ben-tgo-1960-dahomey	dahomey-benin	togo	E	UYUMLU	0.99	0.1	625	
+afm-ner-nga-1960-nijer	nijer	nijerya	E	UYUMLU	1.00	0.0	1473	
+afm-ben-nga-1960-dahomey	dahomey-benin	nijerya	E	UYUMLU	0.94	8.7	740	
+afm-ben-bfa-1960-dahomey	dahomey-benin	yukari-volta-burkina	C	KISMI	0.75	22.7	288	seyrek-petek-emilmesi (medyan en yakin nokta 146 km)
+afm-bfa-ner-1960-yukari	yukari-volta-burkina	nijer	C	UYUMLU	1.00	0.0	608	
+afm-mli-ner-1960-mali	mali	nijer	C	KISMI	0.61	118.7	857	seyrek-petek-emilmesi (medyan en yakin nokta 279 km)
+afm-civ-bfa-1960-fildisi	fildisi-sahili	yukari-volta-burkina	C	UYUMLU	0.94	9.5	514	
+afm-civ-mli-1960-fildisi	fildisi-sahili	mali	C	UYUMLU	1.00	0.1	501	
+afm-gin-sen-1960-gine	gine	senegal	C	KISMI	0.58	27.1	305	inceleme (medyan en yakin nokta 28 km)
+afm-gnb-sen-1973-gine	gine-bissau	senegal	E	KISMI	0.89	18.4	344	inceleme (medyan en yakin nokta 54 km)
+afm-gnb-gin-1973-gine	gine-bissau	gine	E	KISMI	0.55	35.8	355	inceleme (medyan en yakin nokta 54 km)
+afm-gin-sle-1961-gine	gine	siyera-leon	E	KISMI	0.86	16.8	632	inceleme (medyan en yakin nokta 17 km)
+afm-gin-lbr-1958-gine	gine	liberya	C	UYUMLU	0.99	0.1	467	
+afm-lby-tun-1969-libya	libya-cumhuriyet-cemahiriye	tunus	E	UYUMLU	1.00	0.0	481	
+afm-dza-lby-1969-cezayir	cezayir	libya-cumhuriyet-cemahiriye	C	UYUMLU	0.91	23.7	999	
+afm-dza-ner-1962-cezayir	cezayir	nijer	C	UYUMSUZ	0.45	112.0	1000	seyrek-petek-emilmesi (medyan en yakin nokta 257 km)
+afm-dza-mli-1962-cezayir	cezayir	mali	C	UYUMSUZ	0.00	323.7	1328	seyrek-petek-emilmesi (medyan en yakin nokta 391 km)
+afm-dza-mrt-1962-cezayir	cezayir	moritanya	C	UYUMSUZ	0.44	243.8	498	seyrek-petek-emilmesi (medyan en yakin nokta 341 km)
+afm-egy-lby-1971-libya	libya-cumhuriyet-cemahiriye	misir-arap-cumhuriyeti	E	UYUMSUZ	0.45	108.0	1109	seyrek-petek-emilmesi (medyan en yakin nokta 232 km)
+afm-lby-sud-1969-libya	libya-cumhuriyet-cemahiriye	sudan-cumhuriyeti	E	UYUMSUZ	0.00	205.2	388	seyrek-petek-emilmesi (medyan en yakin nokta 351 km)
+afm-lby-ner-1969-nijer	nijer	libya-cumhuriyet-cemahiriye	C	KISMI	0.85	12.6	370	seyrek-petek-emilmesi (medyan en yakin nokta 191 km)
+afm-lby-tcd-1969-libya	libya-cumhuriyet-cemahiriye	cad	C	UYUMSUZ	0.49	98.7	1112	seyrek-petek-emilmesi (medyan en yakin nokta 212 km)
+afm-ner-tcd-1960-nijer	nijer	cad	C	KISMI	0.63	91.3	1179	seyrek-petek-emilmesi (medyan en yakin nokta 271 km)
+afm-egy-sud-1971-misir-1	misir-arap-cumhuriyeti	sudan-cumhuriyeti	C	KISMI	0.77	25.5	311	seyrek-petek-emilmesi (medyan en yakin nokta 184 km)
+afm-egy-sud-1971-misir-2	misir-arap-cumhuriyeti	sudan-cumhuriyeti	C	UYUMSUZ	0.35	360.6	954	seyrek-petek-emilmesi (medyan en yakin nokta 312 km)
+afm-eth-som-1974-etiyopya	etiyopya-derg	somali-cumhuriyeti	D	UYUMLU	0.93	9.9	1626	
+afm-eth-ken-1974-etiyopya	etiyopya-derg	kenya	E	KISMI	0.84	39.5	789	seyrek-petek-emilmesi (medyan en yakin nokta 166 km)
+afm-dji-eth-1977-cibuti	cibuti	etiyopya-derg	E	UYUMLU	0.98	0.9	445	
+afm-dji-som-1977-cibuti	cibuti	somali-cumhuriyeti	E	UYUMLU	1.00	0.1	65	
+afm-ken-som-1963-kenya	kenya	somali-cumhuriyeti	E	UYUMLU	0.97	0.8	687	
+afm-ken-uga-1963-kenya	kenya	uganda	C	KISMI	0.86	16.0	748	seyrek-petek-emilmesi (medyan en yakin nokta 109 km)
+afm-uga-sud-1962-uganda	uganda	sudan-cumhuriyeti	C	UYUMLU	1.00	0.1	436	
+afm-uga-rwa-1962-uganda	uganda	ruanda-cumhuriyeti	E	UYUMLU	1.00	0.0	139	
+afm-rwa-tza-1964-ruanda	ruanda-cumhuriyeti	tanzanya	E	UYUMLU	1.00	0.9	217	
+afm-caf-sud-1960-orta	orta-afrika-cumhuriyeti	sudan-cumhuriyeti	E	UYUMLU	1.00	0.1	1101	
+afm-tcd-sud-1960-cad	cad	sudan-cumhuriyeti	E	KISMI	0.64	164.2	1306	seyrek-petek-emilmesi (medyan en yakin nokta 268 km)
+afm-cmr-nga-1961-kamerun	kamerun	nijerya	E	UYUMLU	0.93	10.3	1594	
+afm-cmr-tcd-1960-kamerun	kamerun	cad	C	UYUMLU	0.96	0.2	1032	
+afm-cmr-cog-1960-kamerun	kamerun	kongo-brazzaville	C	UYUMLU	1.00	0.1	472	
+afm-cmr-gab-1960-kamerun	kamerun	gabon	C	UYUMSUZ	0.39	31.0	251	seyrek-petek-emilmesi (medyan en yakin nokta 168 km)
+afm-cog-caf-1960-kongo	kongo-brazzaville	orta-afrika-cumhuriyeti	C	UYUMLU	1.00	0.1	427	
+d1923-us-mx-kaliforniya	abd	meksika	E	UYUMLU	1.00	1.0	246	
+d1923-us-mx-gadsden	abd	meksika	E	UYUMLU	0.96	1.0	935	
+d1923-ar-py-nehirler	arjantin-cumhuriyeti	paraguay-cumhuriyeti	E	UYUMLU	0.94	8.4	1015	
+d1923-ar-br	arjantin-cumhuriyeti	brezilya-cumhuriyeti	E	KISMI	0.78	33.6	1031	seyrek-petek-emilmesi (medyan en yakin nokta 105 km)
+d1923-af-sscb-bati	afganistan	sovyet-rusya	E	UYUMLU	1.00	0.1	825	
+d1923-af-sscb-pamir	afganistan	sovyet-rusya	E	KISMI	0.80	11.1	135	inceleme (medyan en yakin nokta 72 km)
+d1923-be-fr	belcika	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	597	
+d1923-fr-ch-1	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	46	
+d1923-fr-ch-2	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	214	
+d1923-fr-ch-dappes	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.1	20	
+d1923-fr-ch-savoy-1	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	1.1	67	
+d1923-fr-ch-savoy-2	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	1.5	55	
+d1923-fr-ch-alsas	fransa-cumhuriyet	isvicre	E	UYUMLU	1.00	0.0	76	
+d1923-no-se	norvec	isvec	E	KISMI	0.75	47.9	2407	seyrek-petek-emilmesi (medyan en yakin nokta 146 km)
+d1923-fr-es-bati	fransa-cumhuriyet	ispanya	E	UYUMLU	0.94	0.2	492	
+d1923-fr-es-dogu	fransa-cumhuriyet	ispanya	E	UYUMLU	1.00	0.0	191	
+h17-fransa-monako-1861-02-02	monako	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	11	
+k18-cezayir-fas-1972-06-01	fas-krallik	cezayir	E	UYUMLU	1.00	0.1	1695	
+k18-italya-san-marino-1946-06-18	italya-cumhuriyeti	san-marino	E	UYUMLU	1.00	0.0	34	
+k18-kongo-zambiya-1964-10-24	kongo-kinsasa	zambiya	E	KISMI	0.84	37.6	2056	seyrek-petek-emilmesi (medyan en yakin nokta 149 km)
+k18-bulgaristan-romanya-1989-12-22	bulgaristan-halk	romanya-cumhuriyeti	E	UYUMLU	1.00	0.1	762	
+k18-norvec-finlandiya-1917-12-06	norvec	finlandiya	E	UYUMLU	0.98	2.7	1289	
+k18-belcika-almanya-1949-05-23	belcika	almanya-federal-cumhuriyeti-bati	E	UYUMLU	1.00	0.1	148	
+k18-israil-urdun-arava-1949-04-03	israil-devleti	urdun-hasimi-krallik	E	KISMI	0.72	10.5	234	inceleme (medyan en yakin nokta 40 km)
+k18-israil-urdun-ordun-1949-04-03	israil-devleti	urdun-hasimi-krallik	E	UYUMLU	1.00	2.3	71	
+itd-fr-y-bernard0-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.1	26	
+itd-fr-y-cenis0-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	25	
+itd-fr-y-thabor0-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.1	27	
+itd-fr-y-chaberton0-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	17	
+itd-fr-y-tende0-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	25	
+itd-fr-y-tende1-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	98	
+itd-vat-1929-02-11	vatikan	italya	D	govde yok				
+av-sm-1861	italya	san-marino	D	UYUMLU	1.00	0.0	34	
+itd-fr-s0-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	1.4	38	
+itd-fr-s1-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.1	68	
+itd-fr-s2-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	18	
+itd-fr-s4-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.0	107	
+itd-fr-s5-1947-09-15	italya-cumhuriyeti	fransa-cumhuriyet	E	UYUMLU	1.00	0.5	6	
+k17-italya-vatikan-1-1946-06-18	italya-cumhuriyeti	vatikan	E	govde yok				
+k17-siyam-malaya-1-1957-08-31	siyam-chakri	malezya	E	UYUMLU	1.00	0.1	434	
+k17-siyam-kambocya-1-1953-11-09	kamboc-kralligi	siyam-chakri	E	UYUMLU	1.00	0.1	674	
+k17-tunus-trablus-1-1969-09-01	libya-cumhuriyet-cemahiriye	tunus	E	UYUMLU	1.00	0.0	481	
+k17-kamerun-nijerya-1-1961-10-01	kamerun	nijerya	E	UYUMLU	0.93	10.3	1594	
+k17-togo-altinsahili-1-1960-04-27	togo	gana	E	UYUMLU	0.94	5.2	857	
+d2000-li-at	liechtenstein	avusturya-ikinci-cumhuriyet	E	UYUMLU	1.00	0.5	43	
+d2000-li-ch	liechtenstein	isvicre	E	UYUMLU	1.00	0.5	48	
+u17-benin-nijer-1-1960-08-03	dahomey-benin	nijer	E	UYUMLU	1.00	0.0	235	
+u17-burkina-mali-1-1986-12-22	yukari-volta-burkina	mali	E	UYUMLU	1.00	0.1	1231	
+u17-kamerun-ekvatorginesi-1-1968-10-12	kamerun	ekvator-ginesi	E	UYUMLU	0.94	1.3	180	
+u17-gabon-ekvatorginesi-1-1968-10-12	gabon	ekvator-ginesi	E	KISMI	0.50	18.5	308	seyrek-petek-emilmesi (medyan en yakin nokta 176 km)
+u17-kongo-zambiya-1-1964-10-24	kongo-kinsasa	zambiya	E	KISMI	0.84	37.6	2056	seyrek-petek-emilmesi (medyan en yakin nokta 149 km)
+u17-cezayir-fas-1-1972-06-15	cezayir	fas	E	UYUMLU	1.00	0.1	1695	
+u17-cezayir-tunus-1-1962-07-05	cezayir	tunus	E	KISMI	0.83	48.0	972	seyrek-petek-emilmesi (medyan en yakin nokta 104 km)
+u17-idn-mys-1-1963-09-16	endonezya-cumhuriyeti	malezya	E	KISMI	0.65	57.4	1473	seyrek-petek-emilmesi (medyan en yakin nokta 176 km)
+u17-idn-mys-2-1963-09-16	endonezya-cumhuriyeti	malezya	E	UYUMLU	1.00	0.0	23	
+u17-chn-mmr-1-1961-01-04	cin-halk-cumhuriyeti	myanmar-birmanya	E	KISMI	0.61	159.1	1775	seyrek-petek-emilmesi (medyan en yakin nokta 170 km)
+u17-lao-tha-1-1975-12-02	laos-demokratik-halk-cumhuriyeti	siyam-chakri	E	UYUMLU	1.00	0.1	1654	
+u17-lao-vnm-1-1977-07-18	laos-demokratik-halk-cumhuriyeti	vietnam-sosyalist-cumhuriyeti	E	govde yok				

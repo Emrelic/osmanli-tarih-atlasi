@@ -57,3 +57,24 @@ sınaması (`ulke-2000-01-01.tsv`, `supheli-2000-01-01.tsv`). Yalnız tarama: ve
   Yorum: Çoğu seyrek noktalı bölge (Amazon, çöl, tayga); petek motoru "noktası olmayan bölgeyi en yakın peteğe emer" (CLAUDE.md),
   bu yüzden renk sınırı hattan sapıyor. Düzeltme yerleşim noktası ekleme/boşluk doldurma işi ve KOŞU sonrası görünür; **bu dilimde veri değişmedi.**
   Kapsam sınırı: yalnız 2000-06-15 ve yalnız 2000 pilotundaki hatlar (D/E/F hattı olan başka kesitler ölçülmedi).
+
+## 4. DİLİM — renk↔hat, 9 kesit (MACAIR 22 emri; ESKİ harita; düzeltme YOK)
+
+Tüm `data/d_sinirlar*.js` hatları (1947 tanım), kesitte etkin olanlar; ≤5 km kapsama. `renk_hat2.py` ile (havuz bir kez, 272 sn/8 kesit).
+Ayrım: UYUMSUZ/KISMI hatlarda sapan noktaların en yakın atlas yerleşimine medyan uzaklığı >100 km ⇒ **seyrek-petek-emilmesi**, değilse **inceleme**.
+
+| kesit | hat | UYUMLU | KISMI | UYUMSUZ | (UYUMSUZ: seyrek / inceleme) | gövde yok |
+|---|---|---|---|---|---|---|
+| 1850-06-15 | 72 | 29 | 16 | 16 | 7 / 9 | 11 |
+| 1900-06-15 | 288 | 153 | 44 | 87 | 50 / 37 | 4 |
+| 1914-07-01 | 337 | 180 | 65 | 78 | 33 / 45 | 14 |
+| 1923-12-31 | 536 | 361 | 47 | 126 | 80 / 46 | 2 |
+| 1950-06-15 | 672 | 464 | 47 | 140 | 109 / 31 | 21 |
+| 1970-06-15 | 493 | 352 | 59 | 77 | 66 / 11 | 5 |
+| 1990-06-15 | 479 | 334 | 59 | 82 | 72 / 10 | 4 |
+| 2000-06-15 | 529 | 368 | 72 | 85 | 75 / 10 | 4 |
+
+UYUMSUZ listeleri: ilgili `renk-hat-<tarih>.tsv` (`hukum=UYUMSUZ`, `ayrim` sütunu). Not: 2000-06-15 kesiti 2. koşuda yalnız 2000 pilotu değil
+bütün hat dosyalarıyla yeniden ölçüldü (125 → 529 hat); eski 125'lik sonuç `OZET.md` 3. dilimde kalır.
+'gövde yok' = hatın taraflarından birinin renk gövdesi o kesitte yok (küçük/mikro devlet, kimlik farkı); ölçülemedi sayılır, uyumlu değil.
+**Yorum:** UYUMSUZ'ların çoğu seyrek noktalı bölge (petek emilmesi); 'inceleme' satırları yerleşim noktası ya da hat/künye kontrolü ister. Koşu sonrası yeniden ölçülmeli.
