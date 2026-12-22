@@ -112,7 +112,7 @@ window.EKOKUMA_TARTISMA_1215F = [
 {
   id: "tartisma-patrona-halil-1730", tur: "tartisma-meselesi", yayin_adayi: false,
   baslik: "Patrona Halil isyanı: Lale Devri'nin cezası mı, iktidar kavgası mı?",
-  olay: ["1730-09-25|Patrona Halil İsyanı"],
+  olay: ["1730-09-28|Patrona Halil İsyanı"],
   kisa: "1730 isyanının nedeni israf eleştirisi, ekonomik sıkıntı, siyasî rekabet ve Batıya yakınlaşma karşıtlığı arasında tartışılır.",
   metin: "Gül (2022), isyanı kurumsal bir güce dayanmayan, taşra kaynaklı alt sınıf askerlerin girişimi olarak Osmanlı muhalefet geleneği içinde okur (28 Eylül 1730 Perşembe başlangıcı, III. Ahmed 1-2 Ekim gecesi tahttan ayrılır). Eravcı ve Kiremit (2010), nedenlerin çok yönlü olduğunu, 'ahlâkî bozukluk' tezinin sorgulanması gerektiğini, enflasyon, kıtlık, esnaf sıkıntısı ve İran seferinin etkili olduğunu yazar. Literatürde Aktepe (kaptan-ı derya Mustafa Paşa çevresindeki muhalefet), Karahasanoğlu (organize iktidar çekişmesi, İspirizâde Ahmed Efendi), Olson (Avrupa'ya yakınlaşmaya karşı askerî elit ve ulema), Mardin (esnafın sınıf bilinci) ve Ahmed Refik (Lale Devri israfı) çizgileri ayrışır; bunlar yalnız bu iki makalenin aktarımıyla anılır.",
   kesinlik: "tartismali",
