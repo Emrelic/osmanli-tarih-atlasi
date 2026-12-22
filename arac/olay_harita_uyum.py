@@ -94,6 +94,7 @@ def yer_tablosu():
     kay = index_kaynaklari(KOK)
     dosyalar = [x for x in kay if re.match(r"^data/(yerlesimler[^/]*|sehirler|devletler)\.js$", x)]
     ham = node_json("olay_harita_uyum_yer.js", dosyalar)
+    ham["yer_tam"] = dict(ham["yer"])          # aksanlı tam ad önceliği: Kudüs (Kudüs) ≠ Kudus (Java), fold ikisini birleştirir
     ham["yer"] = {fold(ad): v for ad, v in ham["yer"].items()}
     ham["devlet_adlari"] = {fold(x) for x in ham["devlet_adlari"]}
     return ham
@@ -125,6 +126,7 @@ def main():
     tablo = yer_tablosu()
     yerler, hmap, ulke_adlari = tablo["yer"], tablo["harita"], tablo["devlet_adlari"]
     kirilim = tablo["kirilim"]
+    yer_tam = tablo.get("yer_tam", {})
     secili = []
     for m in maddeler:
         ids = ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or [])
@@ -232,7 +234,8 @@ def main():
             return m["yer_kon"][0], m["yer_kon"][1], "yer_kon"
         for ad in (m.get("odak_yer") or []) + [m.get("yer"), m.get("yer_id")]:
             if ad and fold(ad) not in ulke_adlari:     # öneri 5: ülke/devlet adı olan odak_yer yakınlık için kullanılmaz
-                v = yerler.get(fold(ad)) or yerler.get(fold(re.split(r"[(,/]", ad)[0]))
+                ilk = re.split(r"[(,/]", ad)[0].strip()
+                v = (yer_tam.get(ad) or yer_tam.get(ilk) or yerler.get(fold(ad)) or yerler.get(fold(ilk)))
                 if v:
                     return v[0], v[1], "ad:" + ad[:30]
         return None
