@@ -55,8 +55,8 @@ window.EKOKUMA_D1_OSM_B3 = [
   metin:"Jenkins'e göre dönemin Avrupalı tarihçileri İbrahim Paşa'nın elçilerin altınıyla satın alınıp Viyana kuşatmasını kaldırdığını ileri sürmüştü. Jenkins, Habsburg-Osmanlı yazışmalarını toplayan Gévay derlemesinde İbrahim'in Avusturyalılarla gizli ilişkisini gösteren bir mektubun bulunmadığını, başka hiçbir derlemede ya da Avusturyalıların kendi yazılarında da anılmadığını söyler. Tersine, Ferdinand'ın 1535-36 tarihli mektupları İbrahim'in barışı koruma çabalarına teşekkür eder. Jenkins ayrıca İbrahim'in sultandan aldığı serveti Habsburg'un verebileceğiyle kıyaslar ve iddiayı 'çok yetersiz veriye' dayandığı için reddeder.",
   kesinlik:"iddia",
   kaynak:"OKUNAN: Jenkins, Ibrahim Pasha, Grand Vizir of Suleiman the Magnificent, Columbia Univ. Studies 46/2, 1911, s. ~86-87 (gifts/bribes bölümü) ve sonuç bölümü ('Was he a traitor or not?'). Baudier, Gévay, Brosch Jenkins'in dipnotlarından: OKUNMADI.",
-  ic_not:"tur: tartisma. Karttaki 'iddia' Avrupalı çağdaş tarihçilerin iddiasıdır; ret Jenkins'indir (1911, tek kaynak, kendi 'belge bulunamadı' argümanı). Osmanlı tarafından bir karşı tanıklık okunmadı. Kaynağı sayfa numarasıyla tam sınanamadı: PDF'te sayfa başlıkları 86 ve [192]/[207] baskı numaraları karışık — sayfa 'yaklaşık' verildi.",
-  yayin_adayi:false },
+  ic_not:"tur: tartisma. Karttaki 'iddia' Avrupalı çağdaş tarihçilerin iddiasıdır; ret Jenkins'indir (1911, tek kaynak, kendi 'belge bulunamadı' argümanı). Osmanlı tarafından bir karşı tanıklık okunmadı. Kaynağı sayfa numarasıyla tam sınanamadı: PDF'te sayfa başlıkları 86 ve [192]/[207] baskı numaraları karışık — sayfa 'yaklaşık' verildi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): H. D. Jenkins, Ibrahim Pasha, Columbia Univ. Studies 46/2 (1911)",
+  yayin_adayi:true },
 
 // ── BAĞDAT 1534 (3) ────────────────────────────────────────────────────────
 { id:"savas-hikayesi-irakeyn-1534-tebrizden-bagdada-kar-ve-top", tur:"savas-hikayesi",
