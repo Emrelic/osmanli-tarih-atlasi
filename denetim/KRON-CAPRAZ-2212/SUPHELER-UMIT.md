@@ -16,3 +16,18 @@ Veriye dokunulmadı; bunlar kronoloji maddesi başlık/gün şüpheleridir, düz
 | 10 | `westfalya-krallik#6` | 1813-10-26 | "Prusya birlikleri Vestfalya'yı işgal etti ve krallık dağıldı." Kaynağa göre 26 Ekim kralın (Jérôme) ayrılışı, Prusyalı Bülow 28 Ekim'de geldi, krallık resmen Kasım'da hâlâ var; atlas günü ayrılış günü, başlık işgal ve dağılma diyor (tarih-celiski). | Parti 3 ajanı. |
 
 Gün aritmetiği (Jülyen→Gregoryen farkı): 1582-10-15 sonrası kaynak gününe 1700'e kadar +10, 1700-03'ten sonra +11 gün; Britanya 1752'ye kadar Jülyen. Bu tabloda 1641 için +10, 1745 için +11 kullanıldı.
+
+## Parti 7-8 ek şüpheler (ajan raporlarından; okunmuş birincil kaynakla doğrulanmadı)
+
+- KRONOLOJI_FRANSA[57] (Fronde): atlas 1648-01-30; bu gün hiçbir kaynakta görülmedi, ikincil kaynaklar 15 Ocak, 13 Mayıs ve 27 Ağustos 1648 veriyor.
+- guge#8: maddedeki 1624 ile Tsaparang kilisesi izni (1625-26) uyuşmuyor olabilir.
+- pondicherry: 15 ve 16 Ocak 1761 çelişiyor (akademik kaynak okunamadı).
+- martinik: 1 ve 15 Eylül 1635 çelişiyor.
+- kebbi: 12 ve 13 Nisan 1805 çelişiyor.
+- candia kuşatması: 1647 ve 1648 çelişiyor.
+- man-adasi: Hansard 1830 tutarı 417.000 sterlin, atlas 416.000; 1826 teyitsiz.
+- beothuk: DCB'ye göre varış günü 1811-01-24 (atlas 01-01 yer tutucu).
+- misir (Akka/İskenderiye 1840): 3 Kasım bombardıman teyit; Hansard 4 Kasım'da teslim diyor; 'geceleyin terk' kaynaksız.
+- natal: 12 Mayıs Napier bildirisi günü; Volksraad kabulü 8 Ağustos (madde hangisini kastediyor?).
+- futa-callon: Harris 1820 / Brill 1821 Mart; Brill okunamadı.
+- Birleştirmede kaynak niteliği yüzünden teyit-edilemedi'ye çekilenler: pomeranya-dukaligi#6 (gün arama özetinden), anglo-korsika-krallik#3 (popüler site), natalia#3 (yarı akademik, tek kaynak).
