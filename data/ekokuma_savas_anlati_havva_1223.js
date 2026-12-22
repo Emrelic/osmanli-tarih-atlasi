@@ -270,4 +270,24 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
   ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): 120.000 / 80.000 çelişkisi madde içinde; ikisi de yazıldı, seçilmedi. Arama özetindeki başka rakamlar (Memlük 20.000, 50.000) okunmayan kaynaklardan olduğu için yazılmadı. Memlük rakamının dayanağı yok. yayin_adayi:false (rakamlar çelişkili).",
   yayin_adayi:false },
 
+{ id:"sa-sahkulu-1511-seyir", tur:"savas-hikayesi",
+  baslik:"Şahkulu 1511: Sadrazam Hadım Ali Paşa'nın Çubukova'da yenilip ölmesi",
+  olay:["1511-07-02|Şahkulu İsyanı — Teke yöresinden Sivas'a uzanan Kızılbaş ayaklanması"],
+  kisa:"Yılmaz'a göre Şahkulu kuvvetlerine 2 Temmuz 1511'de Sivas yakınında Çubukova'da saldıran sadrazam Ali Paşa tam bir hezimete uğrayıp öldü; sonuç tsv'deki 'zafer' ifadesiyle ters düşer.",
+  metin:"Yılmaz (2025): Şahkulu ayaklanması 1511 Mart'ında Teke sancağında patladı ve Kütahya'ya kadar genişledi. Şahkulu Beyşehir üzerinden Karaman'a, Sivas'a doğru uzaklaşınca sadrazam Hadım Ali Paşa acele hazırlıkla Antalya'nın kuzeyindeki Kızılkaya yöresinden takibe çıktı. Şahkulu kuvvetlerinin bir kısmını geride bırakıp Konya yönüne ilerlemiş, Haydar Paşa ile Kayseri sancakbeyi komutasındaki Karaman askerini yenip iki paşayı da öldürmüştü. Ali Paşa, geride kalan Şahkulu kuvvetlerini yakalamak için Şehzade Ahmed'i Batı Toroslar'da bırakıp şehzadenin oğlu Sultan Ali'yi yanına aldı; atlandırdığı yeniçerilerle hızla takibe geçti ve 2 Temmuz 1511'de Sivas yakınında Çubukova'da yetişip saldırdı. Geride kalan askerin beklenmesi önerilerini dinlemeyen Ali Paşa'nın saldırısı tam bir hezimete döndü; kendisi öldü ve askerinden büyük kayıp verildi.",
+  kesinlik:"kesin",
+  kaynak:"OKUNAN: Yılmaz, Fikret, 'Şehzade Selim'in Kefe ve Edirne Seferi (1510-1511): Sebeb-i Ziyaret Tevliyet-i Hilafet mi, Yoksa Evlat ve Baba Hasreti miydi?', Osmanlı Araştırmaları / Journal of Ottoman Studies LXV (2025) s.1-48, PDF s.35-36 (osmanliarastirmalari.isam.org.tr/dergi/article/download/1186/1254/3670); makale Emecen 'Şahkulu Baba Tekeli' DİA XXXVIII (2010) ve BOA belgelerine atıf yapar. OKUNMADI: DİA Şahkulu maddesi (403), Emecen 'İhtilalci Bir Mehdilik Hareketi mi?'.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): makalenin konusu Selim'in taht mücadelesidir, Şahkulu bir yan olay olarak anlatılır; Şahkulu'nun akıbeti (Çubukova'da ölümü) bu bölümde yok, okunmadı. Kronoloji maddesi 1511-07-02 'Şahkulu İsyanı' mevcut; tsv'de sonuç 'zafer' etiketli ama bu kaynak Osmanlı sadrazamının bozguna uğradığını söyler: ÇELİŞKİ-ADAYI (kronoloji sonuç alanı kontrol edilmeli). Kaynakta yok: Çubukova'daki asker sayıları, zayiat rakamı. Rakam kartı yazılmadı. yayin_adayi:true (tek ciddi kaynak: hakemli İSAM dergisi makalesi OKUNDU; günü ve olgusu aynen metinde).",
+  yayin_adayi:true },
+
+{ id:"sa-hexamilion-1446-seyir", tur:"savas-hikayesi",
+  baslik:"Hexamilion 1446: II. Murad'ın Seres'ten gelip Germe duvarını dört hafta sonra aşması",
+  olay:["1446-12-10|Hexamilion duvarı yıkıldı — Mora savunmasız kaldı"],
+  kisa:"Babinger'e göre II. Murad Seres'te topladığı orduyla 10 Kasım 1446'da Hexamilion önünde göründü ve dört hafta sonra Korint önündeki hisarı aştı.",
+  metin:"Babinger'in makalesinin Türkçe çevirisine (Ercan 2023) göre, 1446 sonbaharı bitmeden II. Murad Seres'te toplanan orduyla derhal Yunanistan'a yürüdü, 10 Kasım'da Hexamilion önünde göründü ve dört hafta sonra Korint önündeki bu hisarı aştı; aldığı savaş önlemleriyle güneydoğu Avrupa ülkelerine ve Venedik'e yeniden korku saldı (dipnot 155). Aynı bölümde Mehmed Çelebi'nin 1446 sonbaharında Manisa'ya varıp orada ordusunu kurduğu anlatılır; Murad 3 Şubat 1451'de Edirne'de öldü. Dört hafta sonrası olarak anılan gün yaklaşık 8 Aralık'a düşer ama makale kesin gün vermez. Ordu büyüklüğü, savunma kuvveti, topçu ve zayiat bu bölümde YOK.",
+  kesinlik:"tartismali",
+  kaynak:"OKUNAN: Babinger, Franz, 'Murad'dan Murad'a: Varna Savaşı'nın (1444) Öncesi ve Sonrası', çev. Hüseyin Onur Ercan, Harp Tarihi Dergisi 7 (Haziran 2023) s.179-221, PDF s.38 (dergipark.org.tr/en/download/article-file/3192535). OKUNMADI: Chronikon brève (3 Aralık 1446 iddiası arama özetinde), Phrantzes, Chalkokondyles.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kronoloji günü 1446-12-10; bu kaynak yalnız 10 Kasım varış + 'dört hafta sonra' verir (gün yok, 8 Aralık çıkarımı atlas hesabıdır, kaynak değildir); arama özetinde başka bir makalenin 3 Aralık 1446 (Chronikon brève) dediği geçti, OKUNMADI. ÇELİŞKİ-ADAYI: 3 / ~8 / 10 Aralık. Rakam kartı yazılmadı (kaynakta rakam yok). yayin_adayi:false.",
+  yayin_adayi:false },
+
 ];
