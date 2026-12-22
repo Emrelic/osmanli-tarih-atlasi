@@ -64,3 +64,24 @@
 
 ## Ham veri
 Her bulgu: tarih, sınıf, devlet(ler), km², nokta. Betikler `arac/`a konmadı (geçici, scratchpad). Aynı taramayı yeniden koşmak için `arac/esklav_tara.py` + yukarıdaki yöntem.
+
+---
+
+## İNCE TARİH DOĞRULAMASI (HAVVA 22.12, MACAIR emri) — damga: KOŞU ÖNCESİ
+
+Yöntem: `data/devletler_harita.js` dönem gövdeleri, **dönem dönem** (yıl yıl değil; gövdeler dönem başına tek parçadır, yıl içinde değişmez). Bölge kutusu içinde (a) hedef noktanın her dönemdeki sahibi (b) `arac/esklav_tara.py` ile kopuk parça uzaklığı ve hattın kara/deniz oranı. 9083 dönem gövdesi tarandı. Ölçüldü, **gözle görülmedi**.
+
+| Bölge | Ölçüm | Hüküm |
+|---|---|---|
+| **Aragon↔Kastilya 1250** (-0,65 38,74) | Nokta sahibi: 1244-1250 Aragon · **1250-01-01→1251-01-01 hem Aragon hem Kastilya** · 1251-1296 Kastilya · 1296'dan Aragon. Aragon dönemi 1244→1251, Kastilya dönemi 1250→1262. Çevrede tek tarihli yerleşim: Alicante (Kastilya 1250-1304 öncesi; Treccani «1250»), Valensiya Aragon 1238. | **Petek/dönem-bölme yan etkisi, veri hatası değil:** Alicante 1250'de Kastilya'ya geçti ama Aragon'un gövdesi (komşu devletin hücre değişimi onun dönemini bölmüyor) 1251'e kadar eski şekliyle kaldı → 1 yıl, ~2091 km² çakışma. Motor davranışı; yeni koşu bunu düzeltmeyebilir. Kod değişikliği yazılmadı (motor dondurma): BORÇ. |
+| **Ural boşluğu** (55,5 52,0) | Nokta 1580→1737 **sahipsiz**, 1737'den Rusya. Yakında Kazak Hanlığı ~101 bin, Nogay ~82 bin, Sibir Hanlığı ~100 bin, Rusya ~540 bin km². | **Gerçek eksik ama tarihsel olarak savunulabilir:** Orenburg/Orsk (1735-1743) öncesi bozkır göçebe alanı; Başkurt toprağı 1557'den Rusya'ya bağlı sayılır. Rusya yarısı kısmen eksik olabilir: kaynaklı karar gerek (kaynak araştırması yapılmadı). |
+| **Sibirya** (132,8 70,6) | Nokta Rusya 1638→1917. Kolyma/Indigirka bölgesi parçası (152D 68K, 1644-1917, 358-394 bin km²) ana gövdeden **764 km** uzak, hat oranı kara 0,00-0,56; Orta Sibirya (106D 56K, 1647-48) 22 km, kara 1,00; (134D 59K) 154 km, kara 0,04. | **Gerçek eksik (yerleşim/petek yokluğu), petek yan etkisiyle birlikte:** Yakutsk-Verhoyansk iç kesiminde Rusya hücresi yok, Kolyma parçası kopuk kalıyor. Hat kısmen deniz görünmesi eksklav izlenimi yaratır; tarihsel bağ (Yakutsk 1632, Kolyma 1644) kara üstündedir. Düzeltme: aradaki iç kesime kaynaklı kapsama noktası ya da koşu/motor kararı. |
+| **Galiçya** (24,8 48,8) | Avusturya parçası 1775→1918, 59 bin km², ana gövdeye **59 km**, hat tamamen kara (1,00). Nokta sahibi: 1772-1772,6 Lehistan · 1772,6-1918,9 Avusturya · 1918,9-1919,5 Batı Ukrayna HC · sonra Polonya. | **Gerçek kara boşluğu (59 km):** Galiçya ile Avusturya/Silezya arasında Teschen-Bielitz (Cieszyn Silezyası) kuşağı kopuk görünüyor; Macaristan ayrı devlet kimliği olduğundan ana Avusturya gövdesine Karpat üzerinden bağ yok. Siyasi bölünme (Macaristan-Habsburg ayrı) ile karışmış olabilir; gözle ve Teschen verisiyle teyit gerek. |
+| **Mecklenburg/Pomeranya** (11,3 53,8) | Nokta: 1281-1358,9 Almanya · 1358,9-1815 **Mecklenburg Dukalığı** · 1815'ten Almanya. Almanya kopuk parçası 1864-1871: 45 802 km², 104 km, kara 1,00; 1815-1864: 34 323 km², 104 km. | **Siyasi gerçeğe uygun kopukluk:** Mecklenburg ayrı devlet (hanedan toprağı) olarak Almanya'nın (Prusya) Pomeranya/Brandenburg parçaları arasına giriyor; 104 km kara boşluğu = Mecklenburg-Strelitz/Schwerin. Hata değil, etiket ve devlet kimliği düzeyi: Almanya↔Prusya kimliği ayrımı gözle bakılmalı. |
+
+## EMRELİC ve HAVVA ölçüt karşılaştırması (tek cümle)
+EMRELİC haritanın o an çizdiği çokgenlerin **köşelerini** başka devletin içinde sayar (köşe örnekleme, ≥15 vuruş, sınır oturması yanlış alarm üretir; 42 tarih), HAVVA ise dönem gövdelerinin **alan kesişimini** (>100 km², shapely) ölçer (25 tarih); bu yüzden EMRELİC'te onlarca çift çıkarken HAVVA'da yalnız 1050 ve 1250'de gerçek alan çakışması çıktı.
+
+## Sınırlar ve açık
+- Gözle teyit yok; koşu sonrası yeniden tarama istenecek (MACAIR haber verir, damga KOŞU SONRASI).
+- Çözümler önerilmedi, uygulanmadı; motor/tuz dosyalarına dokunulmadı, `main`e push yok.
