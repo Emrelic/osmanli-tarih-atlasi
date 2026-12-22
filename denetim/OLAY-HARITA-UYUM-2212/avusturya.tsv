@@ -1,0 +1,271 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+OLAYLAR_EK16[16]	m-014323	1797-10-17	habsburg	antlasma	degisim	-12772	0	310	ad:Split (Spalato)	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 310 km uzakta
+OLAYLAR_EK16[31]	m-013222	1714-03-07	habsburg	antlasma	degisim	-59167	0	0	ad:Milano, Brüksel, Anvers (Antwe	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[0]	m-008408	1348-01-01	polonya-erken	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,bohemya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[1]	m-009035	1398-10-12	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[2]	m-009156	1404-05-23	polonya-erken	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,litvanya-buyuk-dukalik,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[4]	m-009524	1435-12-31	polonya-erken	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya-erken,litvanya-buyuk-dukalik,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[5]	m-010061	1479-01-01	macaristan	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (macaristan,bohemya,polonya-erken)
+KRONOLOJI_SINIR_AVRUPA_ORTA[16]	m-011531	1571-03-10	erdel	antlasma	degisim	0			ad:Varad (Oradea)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (erdel,macaristan-habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[18]	m-012471	1645-12-16	erdel	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (erdel,macaristan-habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[20]	m-013576	1742-06-11	prusya	antlasma	degisim	39448	0	101	ad:Berlin	UYUMLU	prusya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[21]	m-013873	1773-09-30	lehistan	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya,prusya,habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[22]	m-013926	1776-07-04	habsburg	diplomasi	degisim	0			ad:Çernovitz (Çernivtsi)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,bogdan)
+KRONOLOJI_SINIR_AVRUPA_ORTA[23]	m-013969	1779-05-13	habsburg	antlasma	degisim	0			ad:Münih	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[24]	m-014305	1797-01-26	rusya	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,prusya,habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[25]	m-014502	1805-12-26	almanya	antlasma	degisim	13308	0	229	ad:Bratislava	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[26]	m-014600	1809-10-14	habsburg	antlasma	degisim	64996	0	245	ad:Viyana	UYUMLU	varsova-dukaligi: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[27]	m-014744	1814-06-03	habsburg	antlasma	degisim	-22840	0	0	ad:Innsbruck	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[28]	m-014800	1816-04-14	habsburg	antlasma	degisim	-16662	0	31	ad:Münih	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[30]	m-014863	1820-11-23	karadag	antlasma	degisim	0			ad:Cetinje	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (karadag,habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[31]	m-015372	1844-01-30	habsburg	antlasma	degisim	64	0	71	ad:Münih	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[32]	m-015411	1846-11-11	habsburg	toprak-kazanc	artis	-13364	0	0	ad:Krakov	UYUMLU	krakow-serbest-sehri: bitti
+KRONOLOJI_SINIR_AVRUPA_ORTA[33]	m-015436	1848-03-05	habsburg	antlasma	degisim	0			ad:Dresden	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[37]	m-016747	1908-10-07	habsburg	toprak-kazanc	artis	1822	-2	88	ad:Saraybosna	UYUMSUZ	sirbistan-kralligi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_ORTA[41]	m-017292	1918-03-29	sovyet-rusya	antlasma	degisim	-7929	-1	692	ad:Brest-Litovsk	UYUMSUZ	sovyet-rusya: değişim olay yerinden 692 km uzakta
+KRONOLOJI_SINIR_AVRUPA_ORTA[45]	m-017429	1919-01-01	cekoslovakya	toprak-kazanc	artis	342	0	7	yer_kon	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[46]	m-017484	1919-07-25	cekoslovakya	toprak-kazanc	artis	40811	0	15	ad:Bratislava	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[48]	m-017520	1920-01-10	polonya	antlasma	degisim	-37680	0	84	yer_kon	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[49]	m-017521	1920-01-10	itilaf-emaneti	antlasma	degisim	27331	0	0	ad:Gdansk	UYUMLU	itilaf-emaneti: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[50]	m-017522	1920-01-10	cekoslovakya	antlasma	degisim	-37680	0	107	yer_kon	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[51]	m-017523	1920-01-10	itilaf-emaneti	antlasma	degisim	27331	0	0	ad:Klaipėda (Memel)	UYUMLU	itilaf-emaneti: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[52]	m-017524	1920-01-10	saar-havzasi-mandasi	antlasma	degisim	7555	0	0	ad:Saarbrücken	UYUMLU	saar-havzasi-mandasi: başladı
+KRONOLOJI_SINIR_AVRUPA_ORTA[54]	m-017538	1920-03-31	romanya-kralligi	toprak-kayip	azalis	0			ad:Debrecen	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (romanya-kralligi,macaristan-naiplik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[55]	m-017569	1920-07-16	avusturya-cumhuriyet	antlasma	degisim	1848	0	2	yer_kon	UYUMLU	avusturya-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[56]	m-017570	1920-07-16	avusturya-cumhuriyet	antlasma	degisim	345	0	2	yer_kon	UYUMLU	yugoslavya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[57]	m-017575	1920-07-28	cekoslovakya	diplomasi	degisim	-10261	0	0	yer_kon	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[59]	m-017585	1920-08-30	cekoslovakya	toprak-kazanc	artis	33	0	16	ad:Ungvár (Uzhhorod)	UYUMSUZ	cekoslovakya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_ORTA[60]	m-017586	1920-08-31	polonya	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[61]	m-017592	1920-10-10	avusturya-cumhuriyet	toprak-kazanc	artis	627	0	6	yer_kon	UYUMLU	avusturya-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[63]	m-017604	1920-11-15	danzig-serbest-sehri	kurulus	degisim	18357	0	0	ad:Gdansk	UYUMLU	danzig-serbest-sehri: başladı
+KRONOLOJI_SINIR_AVRUPA_ORTA[64]	m-017608	1920-12-17	saar-havzasi-mandasi	diplomasi	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (saar-havzasi-mandasi,almanya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[68]	m-017650	1921-07-26	macaristan-naiplik	antlasma	degisim	2719	0	15	ad:Bratislava	UYUMLU	macaristan-naiplik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[69]	m-017651	1921-07-26	avusturya-cumhuriyet	antlasma	degisim	2719	0	7	yer_kon	UYUMLU	macaristan-naiplik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[70]	m-017652	1921-07-26	macaristan-naiplik	antlasma	degisim	2719	0	13	ad:Varad (Oradea)	UYUMLU	macaristan-naiplik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[71]	m-017653	1921-07-26	macaristan-naiplik	antlasma	degisim	2719	0	2	ad:Segedin (Szeged)	UYUMLU	macaristan-naiplik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[73]	m-017676	1922-01-01	macaristan-naiplik	toprak-kazanc	artis	-235	0	2	ad:Sopron	UYUMSUZ	macaristan-naiplik: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_ORTA[74]	m-017694	1922-06-03	polonya	antlasma	degisim	3210	0	0	yer_kon	UYUMLU	polonya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[75]	m-017731	1923-01-24	cekoslovakya	diplomasi	degisim	1995	0	0	yer_kon	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[76]	m-017734	1923-02-07	romanya-kralligi	diplomasi	degisim	-5939	0	1	yer_kon	UYUMLU	romanya-kralligi: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[77]	m-017735	1923-02-16	litvanya	toprak-kazanc	artis	7960	0	0	ad:Klaipėda (Memel)	UYUMLU	litvanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[80]	m-011851	1594-01-01	macaristan-habsburg	toprak-kazanc	artis	2103	0	0	ad:Novigrad	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[81]	m-012647	1663-01-01	osmanli	toprak-kazanc	artis	-2102	0	0	ad:Novigrad	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[82]	m-012864	1685-08-19	macaristan-habsburg	toprak-kazanc	artis	3384	0	0	ad:Novigrad	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[83]	m-012836	1683-10-27	macaristan-habsburg	toprak-kazanc	artis	1759	0	0	ad:Estergon	UYUMLU	macaristan-habsburg: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_ORTA[84]	m-013039	1697-10-30	habsburg	antlasma	degisim	-5553	0	0	ad:Freiburg	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[2]	m-009290	1415-01-01	isvicre	toprak-kazanc	artis	0			ad:Berlin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (isvicre,almanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[3]	m-010131	1482-12-23	fransa	antlasma	degisim	0			ad:Arras	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,almanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[20]	m-013778	1766-02-23	fransa	toprak-kazanc	artis	5912	0	267	ad:Paris	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[22]	m-014266	1795-10-01	fransa-cumhuriyet	toprak-kazanc	artis	47050	0	611	ad:Viyana	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 611 km uzakta
+KRONOLOJI_SINIR_AVRUPA_BATI[24]	m-014399	1801-02-09	fransa-cumhuriyet	antlasma	degisim	17528	0	290	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[30]	m-014791	1815-11-20	fransa-cumhuriyet	antlasma	degisim	-5049	0	162	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[32]	m-014801	1816-06-26	hollanda	antlasma	degisim	0			ad:Hollanda	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda,almanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[34]	m-014941	1824-07-02	hollanda	antlasma	degisim	10483	0	107	ad:Hannover	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[42]	m-015818	1864-10-30	danimarka	toprak-kayip	azalis	11869	0	54	ad:Danimarka	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[44]	m-016190	1879-06-24	isvicre	antlasma	degisim	-18	0	116	ad:Konstanz	UYUMSUZ	isvicre: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[45]	m-016461	1893-07-21	isvicre	antlasma	degisim	-338	0	668	ad:Macaristan	UYUMSUZ	isvicre: değişim olay yerinden 668 km uzakta
+KRONOLOJI_SINIR_AVRUPA_BATI[47]	m-016596	1900-02-12	danimarka	antlasma	degisim	4061	17	76	ad:Kopenhag	UYUMLU (±17 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[50]	m-017368	1918-11-03	italya	ateskes	degisim	25453	0	222	ad:Viyana	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[51]	m-017381	1918-11-11	fransa-cumhuriyet	ateskes	degisim	833	0	69	ad:Strazburg	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[52]	m-017525	1920-01-10	fransa-cumhuriyet	toprak-kazanc	artis	-37680	0	4	ad:Strazburg	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[53]	m-017526	1920-01-10	belcika	toprak-kazanc	artis	-37680	0	117	ad:Berlin	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[54]	m-017512	1920-01-01	italya	toprak-kazanc	artis	-1785	0	311	ad:İtalya	UYUMSUZ	italya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[56]	m-017565	1920-07-05	danimarka	toprak-kazanc	artis	-579	0	19	ad:Danimarka	UYUMSUZ	danimarka: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[67]	m-008452	1350-01-01	visconti	toprak-kazanc	artis	5501	0	0	ad:Bormio	UYUMLU	visconti: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[77]	m-010329	1500-01-01	habsburg	toprak-kazanc	artis	-1122	0	0	ad:Görz (Gorizia)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[80]	m-013703	1759-01-01	habsburg	toprak-kazanc	artis	-3780	0	0	ad:Villach	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[82]	m-014601	1809-10-14	fransa-cumhuriyet	antlasma	degisim	47155	0	0	ad:Görz (Gorizia)	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[83]	m-014779	1815-06-09	prusya	antlasma	degisim	109646	0	0	ad:Köln	UYUMLU	prusya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[89]	m-015664	1859-06-04	sardinya-piyemonte	toprak-kazanc	artis	21591	0	0	ad:Milano	UYUMLU	sardinya-piyemonte: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[91]	m-015857	1866-10-03	italya	antlasma	degisim	19819	0	1	ad:Belluno	UYUMLU	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[92]	m-015973	1871-01-18	almanya	kurulus	degisim	290830	0	0	ad:Köln	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[101]	m-011108	1543-09-12	ispanya	antlasma	degisim	3990	0	0	ad:Roermond	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[104]	m-010846	1528-01-01	ispanya	toprak-kazanc	artis	8989	0	0	ad:Enschede	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[106]	m-018022	1938-10-08	almanya	isgal	degisim	4551	0	0	ad:Opava (Troppau)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[107]	m-018038	1939-03-14	almanya	isgal	degisim	-29306	0	7	ad:Ostrava (Mährisch Ostrau)	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[108]	m-018455	1945-04-30	cekoslovakya	toprak-kazanc	artis	3916	0	0	ad:Ostrava (Mährisch Ostrau)	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[110]	m-017372	1918-11-05	italya	isgal	degisim	25453	-2	34	ad:Pula (Pola)	UYUMLU (±2 gün)	italya: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[112]	m-017390	1918-11-13	sirbistan-kralligi	isgal	degisim	-245	-1	195	ad:Subotica (Szabadka)	UYUMLU (±1 gün)	sirbistan-kralligi: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[113]	m-018168	1941-04-11	macaristan-naiplik	isgal	degisim	36	0	6	ad:Subotica (Szabadka)	UYUMSUZ	macaristan-naiplik: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[114]	m-018382	1944-10-10	macaristan-naiplik	toprak-kazanc	artis	-36	0	6	ad:Subotica (Szabadka)	UYUMSUZ	macaristan-naiplik: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[125]	m-013127	1707-01-01	habsburg	toprak-kazanc	artis	15252	0	0	ad:Orbetello	UYUMSUZ	ispanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[126]	m-013477	1736-01-01	napoli	toprak-kazanc	artis	4466	0	0	ad:Orbetello	UYUMLU	napoli: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[128]	m-013601	1746-01-01	habsburg	toprak-kazanc	artis	0			ad:Guastalla	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,mantua)
+KRONOLOJI_SINIR_AVRUPA_BATI[129]	m-013615	1748-01-01	parma	antlasma	degisim	2064	0	0	ad:Guastalla	UYUMLU	parma: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[132]	m-010509	1511-01-01	habsburg	toprak-kazanc	artis	-3094	0	0	ad:Gradisca d'Isonzo	UYUMLU	venedik: gövde değişti
+KRONOLOJI_SINIR_AVRUPA_BATI[134]	m-017102	1916-01-13	habsburg	isgal	degisim	0			ad:Cetinje	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,karadag)
+KRONOLOJI_SINIR_AFRIKA[8]	m-016897	1913-03-11	almanya	antlasma	degisim	0			ad:Yola	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,ingiliz-nijerya)
+KRONOLOJI_SINIR_AFRIKA[13]	m-016327	1885-04-01	almanya	antlasma	degisim	0			ad:Berlin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,ingiliz-nijerya)
+KRONOLOJI_SINIR_AFRIKA[16]	m-017114	1916-03-04	fransa-cumhuriyet	antlasma	degisim	183999	-15	0	ad:Garua (Garoua)	UYUMLU (±15 gün)	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_OKYANUSYA[0]	m-016282	1884-01-01	almanya	toprak-kazanc	artis	0			ad:Almanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya)
+KRONOLOJI_SINIR_POLONYA_1915[0]	m-016964	1914-08-03	almanya	isgal	degisim	8526	0	0	ad:Częstochowa	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[1]	m-016972	1914-08-12	habsburg	isgal	degisim	-8416	-9	37	ad:Kielce	UYUMLU (±9 gün)	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[2]	m-016973	1914-08-13	rusya	isgal	degisim	-8416	-10	37	ad:Kielce	UYUMLU (±10 gün)	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[3]	m-016976	1914-08-19	habsburg	isgal	degisim	-8416	-16	37	ad:Kielce	UYUMLU (±16 gün)	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[4]	m-016993	1914-09-11	rusya	isgal	degisim	-82390	6	54	ad:Kielce	UYUMLU (±6 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[5]	m-016997	1914-09-30	almanya	isgal	degisim	-1030	1	141	ad:Kielce	UYUMLU (±1 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[6]	m-017011	1914-11-02	rusya	isgal	degisim	-2064	-1	141	ad:Kielce	UYUMLU (±1 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[7]	m-017024	1914-12-06	almanya	isgal	degisim	17458	0	0	ad:Łódź	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[8]	m-017060	1915-05-13	almanya	isgal	degisim	12220	0	0	ad:Kielce	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[9]	m-017069	1915-07-01	almanya	isgal	degisim	12373	0	0	ad:Zamość	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[10]	m-017070	1915-07-01	habsburg	isgal	degisim	-21212	0	0	ad:Radom (Polonya)	UYUMLU	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[11]	m-017076	1915-08-01	habsburg	isgal	degisim	-18187	0	0	ad:Chełm (Kholm)	UYUMLU	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[12]	m-017078	1915-08-05	almanya	isgal	degisim	18930	0	0	ad:Varşova	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[13]	m-017081	1915-09-01	habsburg	idari	degisim	-12363	0	0	ad:Zamość	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_POLONYA_1915[14]	m-017090	1915-10-01	habsburg	idari	degisim	-12221	0	0	ad:Kielce	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[0]	m-007583	1276-11-21	almanya	antlasma	degisim	16596	0	0	ad:Wiener Neustadt	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[1]	m-007682	1282-12-27	habsburg	siyaset	degisim	-43242	0	0	ad:Wiener Neustadt	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[8]	m-013288	1719-01-23	liechtenstein	kurulus	degisim	364	0	0	ad:Vaduz	UYUMLU	liechtenstein: başladı
+KRONOLOJI_SINIR_NOKTA3[14]	m-016577	1899-02-12	almanya	antlasma	degisim	0			ad:House of Taga (Tinian, Mariana	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,ispanya)
+KRONOLOJI_SINIR_NOKTA3[15]	m-017003	1914-10-14	meiji-japonya	isgal	degisim	-153	0	0	ad:House of Taga (Tinian, Mariana	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[20]	m-010123	1482-03-27	habsburg-hollandasi	siyaset	degisim	43234	0	0	ad:Haarlem	UYUMLU	habsburg-hollandasi: başladı
+KRONOLOJI_SINIR_NOKTA2[21]	m-010272	1495-07-21	wurttemberg	siyaset	degisim	13780	0	0	ad:Hohenstaufen Kalesi (Göppingen	UYUMLU	wurttemberg: başladı
+KRONOLOJI_SINIR_NOKTA2[22]	m-010290	1498-01-01	saksonya	siyaset	degisim	5367	0	0	ad:Stavoren (Starum)	UYUMLU	saksonya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[23]	m-010570	1515-01-01	habsburg-hollandasi	toprak-kayip	azalis	5330	0	0	ad:Stavoren (Starum)	UYUMSUZ	habsburg-hollandasi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_NOKTA2[28]	m-011707	1581-07-26	hollanda	bolunme	degisim	18598	0	0	ad:Haarlem	UYUMLU	hollanda: başladı
+KRONOLOJI_SINIR_NOKTA2[70]	m-017405	1918-11-22	almanya	son	degisim	11005	0	0	ad:Heidelberg	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[71]	m-017412	1918-11-30	almanya	son	degisim	13389	0	0	ad:Hohenstaufen Kalesi (Göppingen	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[7]	m-018008	1938-03-13	almanya	birlesme	degisim	81394	0	0	ad:Viyana	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[9]	m-018018	1938-10-01	almanya	toprak-kazanc	artis	5524	0	0	ad:Broumov (Braunau)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[10]	m-018026	1938-11-02	macaristan-naiplik	toprak-kayip	azalis	39113	0	0	ad:Ungvár (Uzhhorod)	UYUMSUZ	macaristan-naiplik: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HALEF_1923_2000[11]	m-018039	1939-03-14	slovakya-cumhuriyeti	bolunme	degisim	29304	0	0	ad:Bratislava	UYUMLU	slovakya-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[12]	m-018041	1939-03-16	bohemya-moravya-protektorasi	isgal	degisim	66745	0	0	ad:Brno	UYUMLU	bohemya-moravya-protektorasi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[15]	m-018061	1939-09-01	almanya	toprak-kazanc	artis	18411	0	0	ad:Gdansk	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[17]	m-018079	1939-10-12	polonya-genel-hukumeti	isgal	degisim	92330	-6	0	ad:Lublin	UYUMLU (±6 gün)	polonya-genel-hukumeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[33]	m-018289	1943-09-08	arnavutluk-alman-himayesi	isgal	degisim	-62333	15	164	ad:Draç	UYUMLU (±15 gün)	italya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[38]	m-018401	1944-11-29	arnavutluk-halk-cumhuriyeti	kurulus	degisim	23341	0	0	ad:İşkodra	UYUMLU	arnavutluk-halk-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[39]	m-018407	1945-01-17	polonya-halk	isgal	degisim	-92330	0	0	ad:Varşova	UYUMLU	polonya-genel-hukumeti: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[40]	m-018437	1945-03-30	polonya-halk	isgal	degisim	-18456	0	0	ad:Gdansk	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[42]	m-018440	1945-04-04	cekoslovakya	isgal	degisim	53116	0	0	ad:Bratislava	UYUMLU	cekoslovakya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[43]	m-018452	1945-04-27	avusturya-ikinci-cumhuriyet	kurulus	degisim	85875	0	0	ad:Viyana	UYUMLU	avusturya-ikinci-cumhuriyet: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[44]	m-018467	1945-05-09	cekoslovakya	isgal	degisim	68357	0	0	ad:Brno	UYUMLU	cekoslovakya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[45]	m-018471	1945-06-05	almanya-muttefik-isgali	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[46]	m-018473	1945-06-29	sovyet-rusya	antlasma	degisim	17420	0	0	ad:Ungvár (Uzhhorod)	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[47]	m-018475	1945-07-05	polonya-halk	toprak-kazanc	artis	-89614	28	0	ad:Stettin (Szczecin)	UYUMLU (±28 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[48]	m-018478	1945-08-02	sovyet-rusya	antlasma	degisim	19769	0	0	ad:Königsberg	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[54]	m-018504	1946-02-01	macaristan-halk	kurulus	degisim	-5062	0	118	ad:Aquincum-Óbuda-Pest	UYUMLU	macaristan-naiplik: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[279]	m-018802	1989-10-23	macaristan-cumhuriyeti	siyaset	degisim				ad:Aquincum-Óbuda-Pest	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HALEF_1923_2000[323]	m-018854	1993-01-01	cekya	bolunme	degisim	82108	0	0	ad:Brno	UYUMLU	cekya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[324]	m-018855	1993-01-01	slovakya	bolunme	degisim	44772	0	0	ad:Bratislava	UYUMLU	slovakya: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[83]	m-005523	1136-01-01	almanya	toprak-kazanc	artis	4750	0	0	ad:Torino	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[84]	m-005788	1159-01-01	almanya	toprak-kayip	azalis	-7186	0	0	ad:Torino	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[161]	m-007250	1257-01-01	macaristan	toprak-kazanc	artis	24261	0	0	ad:Vidin	UYUMLU	macaristan: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[162]	m-007519	1272-01-01	macaristan	toprak-kayip	azalis	57645	0	0	ad:Vidin	UYUMSUZ	macaristan: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ONCE1281_GERIYE[163]	m-007584	1276-11-21	almanya	toprak-kazanc	artis	16596	0	0	ad:Graz	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[184]	m-005842	1164-01-01	almanya	toprak-kayip	azalis	-6896	0	0	ad:Padova, Verona	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[196]	m-004435	1038-01-01	almanya	toprak-kazanc	artis	0			ad:Besançon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[197]	m-004553	1051-01-01	almanya	toprak-kayip	azalis	-4948	0	0	ad:Mons	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[199]	m-004393	1032-01-01	almanya	toprak-kazanc	artis	18051	0	0	ad:Cenevre	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[257]	m-005493	1133-01-01	macaristan	toprak-kazanc	artis	1259	0	0	ad:Split (Spalato)	UYUMLU	macaristan: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[258]	m-005843	1164-01-01	bizans	toprak-kazanc	artis	1641	0	0	ad:Split (Spalato)	UYUMLU	bizans: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[259]	m-006019	1180-01-01	macaristan	toprak-kazanc	artis	1764	0	0	ad:Split (Spalato)	UYUMLU	macaristan: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[346]	m-013851	1772-01-01	habsburg	toprak-kazanc	artis	0			ad:Haliç	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg,lehistan)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[347]	m-017386	1918-11-12	habsburg	toprak-kayip	azalis	0			ad:Haliç	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (habsburg)
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[11]	m-003802	0962-02-02	almanya	son	degisim	-50090	0	0	ad:Pavia	UYUMLU	karolenj-italya: bitti
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[15]	m-004403	1032-09-06	arles-kralligi	son	degisim	-11485	0	0	ad:Arles	UYUMLU	arles-kralligi: bitti
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[26]	m-007176	1251-04-30	provence-kontlugu	toprak-kazanc	artis	2227	0	0	ad:Arles	UYUMLU	provence-kontlugu: gövde değişti
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[20]	m-017376	1918-11-09	bati-ukrayna-halk-cumhuriyeti	kurulus	degisim	20063	3	0	ad:Haliç	UYUMLU (±3 gün)	bati-ukrayna-halk-cumhuriyeti: başladı
+KRONOLOJI_SINIR_BENELUX[12]	m-003803	0962-02-02	almanya	toprak-degisimi	degisim	262135	0	0	ad:Maastricht, Nijmegen, Utrecht,	UYUMLU	almanya: başladı
+KRONOLOJI_SINIR_BENELUX[13]	m-004103	1000-01-01	liege-piskoposlugu	toprak-degisimi	degisim	9679	0	0	ad:Tongeren	UYUMLU	liege-piskoposlugu: başladı
+KRONOLOJI_SINIR_BENELUX[14]	m-004313	1024-01-01	utrecht-piskoposlugu	toprak-degisimi	degisim	2378	0	0	ad:Utrecht	UYUMLU	utrecht-piskoposlugu: başladı
+KRONOLOJI_SINIR_BENELUX[15]	m-006182	1190-01-01	brabant-dukaligi	toprak-degisimi	degisim	5773	0	0	ad:Brüksel, Anvers (Antwerpen), L	UYUMLU	brabant-dukaligi: başladı
+KRONOLOJI_SINIR_BENELUX[16]	m-007747	1288-06-05	brabant-dukaligi	toprak-kazanc	artis	1106	0	0	ad:Eupen	UYUMLU	brabant-dukaligi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[17]	m-008291	1339-03-19	gelre-dukaligi	toprak-degisimi	degisim	4986	0	0	ad:Nijmegen, Arnhem	UYUMLU	gelre-dukaligi: başladı
+KRONOLOJI_SINIR_BENELUX[19]	m-008630	1366-09-21	liege-piskoposlugu	toprak-degisimi	degisim	1390	0	0	ad:Hasselt	UYUMLU	liege-piskoposlugu: gövde değişti
+KRONOLOJI_SINIR_BENELUX[25]	m-010124	1482-03-27	habsburg-hollandasi	toprak-degisimi	degisim	43234	0	0	ad:Amsterdam, Rotterdam, Leiden, 	UYUMLU	habsburg-hollandasi: başladı
+KRONOLOJI_SINIR_BENELUX[26]	m-010291	1498-01-01	saksonya	toprak-kayip	azalis	-5323	0	0	ad:Leeuwarden	UYUMLU	frizya-ozgurlugu: bitti
+KRONOLOJI_SINIR_BENELUX[27]	m-010551	1514-01-01	gelre-dukaligi	toprak-degisimi	degisim	8429	0	0	ad:Groningen	UYUMLU	gelre-dukaligi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[28]	m-010572	1515-01-01	habsburg-hollandasi	toprak-kayip	azalis	5330	0	0	ad:Leeuwarden	UYUMSUZ	habsburg-hollandasi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[30]	m-010987	1536-12-10	habsburg-hollandasi	toprak-kazanc	artis	8521	0	0	ad:Groningen	UYUMLU	habsburg-hollandasi: gövde değişti
+KRONOLOJI_SINIR_BENELUX[31]	m-011107	1543-09-07	ispanya	toprak-kazanc	artis	1968	0	0	ad:Nijmegen, Arnhem	UYUMLU	ispanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[32]	m-011708	1581-07-26	hollanda	toprak-degisimi	degisim	18598	0	0	ad:Leiden, Delft, Arnhem, Lahey (	UYUMLU	hollanda: başladı
+KRONOLOJI_SINIR_BENELUX[48]	m-013223	1714-03-07	avusturya-hollandasi	antlasma	degisim	33718	0	0	ad:Brüksel, Anvers (Antwerpen), G	UYUMLU	avusturya-hollandasi: başladı
+KRONOLOJI_SINIR_BENELUX[51]	m-014268	1795-10-01	fransa-cumhuriyet	toprak-kayip	azalis	-33718	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMLU	avusturya-hollandasi: bitti
+KRONOLOJI_SINIR_BENELUX[62]	m-015974	1871-01-18	almanya	toprak-degisimi	degisim	290830	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[64]	m-016978	1914-08-20	almanya	toprak-kayip	azalis	-3934	9	385	ad:Brüksel	UYUMSUZ	almanya: değişim olay yerinden 385 km uzakta
+KRONOLOJI_SINIR_BENELUX[65]	m-017406	1918-11-22	belcika	toprak-kazanc	artis	11005	0	258	ad:Brüksel	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[66]	m-018093	1940-05-10	almanya	isgal	degisim	4085	8	13	ad:Maastricht, Lüksemburg	UYUMLU (±8 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[67]	m-018097	1940-05-14	almanya	isgal	degisim	4085	4	123	ad:Rotterdam	UYUMLU (±4 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[68]	m-018099	1940-05-15	almanya	isgal	degisim	4085	3	128	ad:Amsterdam, Utrecht, Leiden, De	UYUMLU (±3 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[69]	m-018101	1940-05-17	almanya	isgal	degisim	4085	1	161	ad:Middelburg, Brüksel	UYUMLU (±1 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[70]	m-018102	1940-05-18	almanya	isgal	degisim	4085	0	104	ad:Anvers (Antwerpen)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[71]	m-018103	1940-05-18	almanya	toprak-kayip	azalis	4085	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[72]	m-018104	1940-05-28	almanya	isgal	degisim	4085	-10	147	ad:Gent, Brüj (Brugge), Ypres, Na	UYUMLU (±10 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[73]	m-018354	1944-09-02	almanya	savas	degisim	-1107	9	131	ad:Mons, Tournai	UYUMLU (±9 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[74]	m-018355	1944-09-03	almanya	savas	degisim	-1107	8	102	ad:Brüksel	UYUMLU (±8 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[75]	m-018357	1944-09-04	almanya	savas	degisim	-1107	7	104	ad:Anvers (Antwerpen)	UYUMLU (±7 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[76]	m-018360	1944-09-06	almanya	savas	degisim	-1107	5	147	ad:Gent, Namur	UYUMLU (±5 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[77]	m-018361	1944-09-07	almanya	savas	degisim	-1107	4	204	ad:Ypres, Huy, Hasselt	UYUMLU (±4 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[78]	m-018362	1944-09-08	almanya	savas	degisim	-1107	3	16	ad:Liège, Sint-Truiden	UYUMLU (±3 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[79]	m-018365	1944-09-10	almanya	savas	degisim	-1107	1	54	ad:Lüksemburg, Arlon	UYUMLU (±1 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[80]	m-018367	1944-09-11	belcika	toprak-kazanc	artis	1284	0	0	ad:Eupen	UYUMLU	belcika: gövde değişti
+KRONOLOJI_SINIR_BENELUX[81]	m-018368	1944-09-12	almanya	savas	degisim	-926	0	183	ad:Brüj (Brugge)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[82]	m-018369	1944-09-12	belcika	toprak-kazanc	artis	1067	0	0	ad:Malmedy	UYUMLU	belcika: gövde değişti
+KRONOLOJI_SINIR_BENELUX[83]	m-018371	1944-09-14	almanya	savas	degisim	-926	-2	18	ad:Maastricht	UYUMLU (±2 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[84]	m-018377	1944-09-20	almanya	savas	degisim	-926	-8	78	ad:Nijmegen	UYUMLU (±8 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[85]	m-018396	1944-11-06	almanya	savas	degisim	-2423	14	314	ad:Middelburg	UYUMSUZ	almanya: değişim olay yerinden 314 km uzakta
+KRONOLOJI_SINIR_BENELUX[86]	m-018410	1945-01-23	belcika	toprak-kazanc	artis	2298	0	0	ad:St. Vith (Sankt Vith)	UYUMLU	belcika: gövde değişti
+KRONOLOJI_SINIR_BENELUX[87]	m-018439	1945-04-01	almanya	savas	degisim	-18456	-2	269	ad:Enschede	UYUMLU (±2 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_BENELUX[88]	m-018446	1945-04-14	almanya	savas	degisim	-4551	8	774	ad:Arnhem	UYUMSUZ	almanya: değişim olay yerinden 774 km uzakta
+KRONOLOJI_SINIR_BENELUX[89]	m-018448	1945-04-15	almanya	savas	degisim	-4551	7	778	ad:Leeuwarden	UYUMSUZ	almanya: değişim olay yerinden 778 km uzakta
+KRONOLOJI_SINIR_BENELUX[90]	m-018449	1945-04-16	almanya	savas	degisim	-4551	6	730	ad:Groningen	UYUMSUZ	almanya: değişim olay yerinden 730 km uzakta
+KRONOLOJI_SINIR_BENELUX[91]	m-018460	1945-05-05	almanya	savas	degisim	-5556	-2	913	ad:Rotterdam, Amsterdam, Utrecht,	UYUMSUZ	almanya: değişim olay yerinden 913 km uzakta
+KRONOLOJI_SINIR_BENELUX[92]	m-016971	1914-08-07	almanya	toprak-kayip	azalis	8526	-4	462	ad:Liège	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[93]	m-017000	1914-10-10	almanya	toprak-kayip	azalis	-153	4	382	ad:Anvers (Antwerpen)	UYUMSUZ	almanya: değişim olay yerinden 382 km uzakta
+KRONOLOJI_SINIR_BENELUX[94]	m-017001	1914-10-11	almanya	toprak-kayip	azalis	-153	3	429	ad:Gent	UYUMSUZ	almanya: değişim olay yerinden 429 km uzakta
+KRONOLOJI_SINIR_BENELUX[95]	m-017407	1918-11-23	belcika	toprak-kazanc	artis	11005	-1	178	ad:Liège, Anvers (Antwerpen), Gen	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[96]	m-039421	1464-01-01	almanya	toprak-degisimi	degisim	0			ad:Emden, Borkum, Norderney	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,frizya-ozgurlugu)
+KRONOLOJI_SINIR_BENELUX[97]	m-039422	1744-05-25	prusya	toprak-degisimi	degisim	0			ad:Emden, Borkum, Norderney	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (prusya,almanya)
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[24]	m-018178	1941-06-01	almanya	isgal	degisim	22417	0	0	ad:Białystok	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[25]	m-018331	1944-07-01	sovyet-rusya	isgal	degisim	22827	0	0	ad:Białystok	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[50]	m-013858	1772-08-05	habsburg	antlasma	degisim	-157609	0	0	ad:Lvov	UYUMLU	lehistan: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[53]	m-014271	1795-10-24	rusya	son	degisim	120315	0	0	ad:Kaunas, Krakov, Varşova, Vilni	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[58]	m-018214	1941-10-25	almanya	isgal	degisim	6160	0	1	ad:Harkov	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[59]	m-018272	1943-02-16	sovyet-rusya	isgal	degisim	6628	0	1	ad:Harkov	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[60]	m-018273	1943-03-15	almanya	isgal	degisim	6160	0	1	ad:Harkov	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[61]	m-018286	1943-08-23	sovyet-rusya	isgal	degisim	6078	0	1	ad:Harkov	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[65]	m-008241	1335-08-24	bohemya	antlasma	degisim	34239	0	0	ad:Breslau (Wrocław)	UYUMLU	bohemya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[71]	m-018076	1939-10-06	almanya	isgal	degisim	81046	0	0	ad:Poznan	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[72]	m-018412	1945-02-01	polonya-halk	isgal	degisim	-19295	0	0	ad:Torun (Toruń)	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[73]	m-018426	1945-02-23	polonya-halk	isgal	degisim	-35527	0	0	ad:Poznan	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[74]	m-018408	1945-01-19	polonya-halk	isgal	degisim	-17457	0	0	ad:Łódź	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[79]	m-017077	1915-08-01	habsburg	isgal	degisim	-18187	0	0	ad:Lublin	UYUMLU	kongre-polonyasi: gövde değişti
+KRONOLOJI_SINIR_ANTIK_ROMA[249]	m-004105	1000-01-01	almanya	siyaset	degisim	14652	0	0	ad:Como	UYUMLU	almanya: gövde değişti
+OLAYLAR_2S_0918[34]	m-007703	1284-01-01	macaristan	toprak-kazanc	artis	-819	0	0	ad:Belgrad	UYUMSUZ	macaristan: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_2S_0918[35]	m-008072	1319-01-01	sirbistan-nemanjic	toprak-kayip	azalis	-903	0	0	ad:Belgrad	UYUMLU	sirbistan-nemanjic: gövde değişti
+OLAYLAR_2S_0918[36]	m-008559	1358-05-27	dubrovnik	antlasma	degisim	0			ad:Dubrovnik	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (dubrovnik,macaristan)
+OLAYLAR_OK109[4]	m-017371	1918-11-03	italya	antlasma	degisim	25453	0	41	ad:Padova (Villa Giusti), Trento,	UYUMLU	italya: gövde değişti
+OLAYLAR_OK109[6]	m-017497	1919-09-10	avusturya-cumhuriyet	antlasma	degisim	0			ad:Saint-Germain-en-Laye, Viyana	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (avusturya-cumhuriyet)
+OLAYLAR_OK109[7]	m-017556	1920-06-04	macaristan-naiplik	antlasma	degisim	-182717	0	42	ad:Peşte	UYUMLU	macaristan-naiplik: gövde değişti
+OLAYLAR_OK109[23]	m-017492	1919-08-12	yugoslavya	isgal	degisim	-40832	-18	135	ad:Murska Sobota, Lendava (Alsóle	UYUMLU (±18 gün)	macaristan-naiplik: gövde değişti
+OLAYLAR_ORTACAG_BIZANS_BALKAN[44]	m-005002	1091-01-01	macaristan	siyaset	degisim	0			ad:Zagreb	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (macaristan,hirvatistan-kralligi)
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[47]	m-004597	1056-01-01	almanya	kurulus	degisim	-1622	0	0	ad:Cenova	UYUMLU	almanya: gövde değişti
+OLAYLAR_ALM1115B[3]	m-012472	1646-01-01	bremen-sehri		degisim	13797	0	0	ad:Bremen	UYUMLU	bremen-sehri: başladı
+OLAYLAR_ALM1115B[11]	m-006637	1218-01-01	bern-cumhuriyeti		degisim	6898	0	0	ad:Bern	UYUMLU	bern-cumhuriyeti: başladı
+OLAYLAR_ALM1115B[17]	m-005761	1156-09-17	almanya		degisim	9340	0	205	ad:Regensburg	UYUMLU	avusturya-dukaligi: başladı
+OLAYLAR_LAB19_2S_P2[4]	m-008524	1355-12-20	macaristan	toprak-kayip	azalis	0			ad:Belgrad	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (macaristan)
+OLAYLAR_LAB19_2S_P6[5]	m-018205	1941-08-29	sirbistan-nedic	siyaset	degisim	28755	0	0	ad:Belgrad, Belgrad Kalesi (Kalem	UYUMLU	sirbistan-nedic: başladı
+OLAYLAR_LAB19_2S_P6[7]	m-018390	1944-10-20	yugoslavya	toprak-kazanc	artis	832	0	0	ad:Belgrad, Belgrad Kalesi (Kalem	UYUMLU	yugoslavya: gövde değişti
+OLAYLAR_AVMAC_A_1029[4]	m-003272	0895-01-01	macar-prensligi	kurulus	degisim	26709	0	0	ad:Macaristan, Karpat havzası	UYUMLU	macar-prensligi: başladı
+OLAYLAR_AVMAC_A_1029[5]	m-003923	0976-01-01	avusturya-marki	hukumdar	degisim	8201	0	0	ad:Melk	UYUMLU	avusturya-marki: başladı
+OLAYLAR_AVMAC_A_1029[7]	m-005515	1135-01-01	avusturya-marki	hukumdar	degisim	1914	0	0	ad:Viyana	UYUMLU	avusturya-marki: gövde değişti
+OLAYLAR_AVMAC_A_1029[8]	m-005762	1156-09-17	avusturya-marki	kurulus	degisim	-9340	0	0	ad:Viyana, Melk, Klosterneuburg	UYUMLU	avusturya-marki: bitti
+OLAYLAR_AVMAC_A_1029[9]	m-006025	1180-01-01	almanya	kurulus	degisim	2644	0	0	ad:Graz, Stiria	UYUMLU	almanya: gövde değişti
+OLAYLAR_AVMAC_A_1029[10]	m-006223	1192-05-08	stiriya-dukaligi	hukumdar	degisim	-5106	0	0	ad:Graz, Stiria	UYUMLU	stiriya-dukaligi: bitti
+OLAYLAR_AVMAC_A_1029[12]	m-007211	1254-04-03	avusturya-dukaligi	antlasma	degisim	-5109	0	0	ad:Graz, Stiria	UYUMLU	avusturya-dukaligi: gövde değişti
+OLAYLAR_AVMAC_A_1029[13]	m-007347	1260-07-12	macaristan	savas	degisim	-5041	0	0	ad:Graz, Stiria, Marchfeld	UYUMLU	macaristan: gövde değişti
+OLAYLAR_AVMAC_A_1029[14]	m-007684	1282-12-27	almanya	kurulus	degisim	-43242	0	0	ad:Viyana, Graz, Linz, Freistadt,	UYUMLU	almanya: gövde değişti
+OLAYLAR_AVMAC_A_1029[15]	m-008608	1363-01-26	tirol-kontlugu	toprak-kazanc	artis	-13384	0	0	ad:Innsbruck, Landeck, Tirol, Lan	UYUMLU	tirol-kontlugu: bitti
+OLAYLAR_AVMAC_A_1029[16]	m-008755	1379-01-01	almanya	toprak-kazanc	artis	-1221	0	0	ad:Feldkirch, Vorarlberg	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_AVMAC_A_1029[17]	m-010345	1500-04-12	almanya	toprak-kazanc	artis	-4559	0	0	ad:Lienz, Doğu Tirol, Görz	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_AVMAC_A_1029[18]	m-010766	1523-01-01	almanya	toprak-kazanc	artis	-1374	0	0	ad:Bregenz, Vorarlberg	UYUMSUZ	almanya: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_AVMAC_B_1029[0]	m-010820	1526-10-23	habsburg	taht	degisim	-71837	0	0	ad:Prag, Brno, Broumov (Braunau),	UYUMLU	bohemya: gövde değişti
+OLAYLAR_AVMAC_B_1029[6]	m-014447	1803-02-25	habsburg		degisim	6691	0	0	ad:Brixen (Bressanone)	UYUMLU	almanya: gövde değişti
+OLAYLAR_AVMAC_B_1029[18]	m-015876	1867-05-29	macaristan-habsburg	antlasma	degisim	48479	22	253	ad:Peşte, Viyana	UYUMLU (±22 gün)	macaristan-habsburg: gövde değişti
+OLAYLAR_AVMAC_C_1029[10]	m-018314	1944-03-19	almanya	isgal	degisim	0			ad:Peşte	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,macaristan-naiplik)
+OLAYLAR_AVMAC_C_1029[12]	m-018445	1945-04-13	sovyet-rusya	isgal	degisim	-4551	9	129	ad:Viyana	UYUMLU (±9 gün)	almanya: gövde değişti
+OLAYLAR_NAPOLYON_ITALYA_1028[41]	m-014729	1814-04-16	italya-napolyon	son	degisim	-62393	0	0	ad:Milano	UYUMLU	italya-napolyon: bitti
+OLAYLAR_NAPOLYON_ITALYA_1028[60]	m-014701	1813-10-13	habsburg	isgal	degisim	-3884	0	0	ad:Trieste	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_ALMANYA_1919_1949[0]	m-039243	1935-03-01	almanya	toprak-kazanc	artis	3956	0	0	ad:Saarbrücken	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ALMANYA_1919_1949[1]	m-039248	1939-09-01	almanya	toprak-kazanc	artis	18411	0	0	ad:Gdansk	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_ALMANYA_1919_1949[2]	m-039284	1945-06-05	almanya	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya: gövde değişti

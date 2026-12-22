@@ -1,0 +1,62 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+KRONOLOJI_SINIR_ASYA[81]	m-016689	1905-09-05	meiji-japonya	antlasma	degisim	-43465	0	26	ad:Aleksandrovsk (Kuzey Sahalin)	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_ASYA[94]	m-017514	1920-01-01	meiji-japonya	isgal	degisim	73512	-16	105	ad:Aleksandrovsk (Kuzey Sahalin)	UYUMLU (±16 gün)	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[13]	m-016182	1879-03-27	meiji-japonya	toprak-kazanc	artis	1605	0	0	ad:Shimajiri-Ōzato Gusuku (Nanzan	UYUMLU	meiji-japonya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[15]	m-017003	1914-10-14	meiji-japonya	isgal	degisim	-153	0	0	ad:House of Taga (Tinian, Mariana	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[24]	m-018346	1944-08-01	abd	savas	degisim	918	0	0	ad:House of Taga (Tinian, Mariana	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[60]	m-015902	1868-01-03	meiji-japonya	siyaset	degisim	296660	0	0	ad:Kyoto	UYUMLU	meiji-japonya: başladı
+KRONOLOJI_SINIR_NOKTA2[62]	m-016494	1895-04-17	japon-tayvani	antlasma	degisim	14947	0	0	ad:Zeelandia Kalesi (Anping, Tain	UYUMLU	japon-tayvani: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[50]	m-018499	1945-09-09	abd-ordu-askeri-hukumeti-kore	isgal	degisim	93999	0	0	ad:Seul (Hanyang)	UYUMLU	abd-ordu-askeri-hukumeti-kore: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[51]	m-018500	1945-09-09	kuzey-kore-sovyet-idaresi	isgal	degisim	-93999	0	108	ad:Pyongyang	UYUMLU	japon-kore: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[52]	m-018502	1945-10-25	cin-cumhuriyeti	toprak-kazanc	artis	37678	0	0	ad:Taipei	UYUMLU	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[67]	m-018530	1947-07-18	pasifik-adalari-vesayet-toprak	toprak-kayip	azalis	524	0	0	ad:Garapan (Saipan)	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[91]	m-018566	1948-08-15	guney-kore	kurulus	degisim	93999	0	0	ad:Seul (Hanyang)	UYUMLU	guney-kore: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[92]	m-018568	1948-09-09	kuzey-kore	kurulus	degisim	129863	0	0	ad:Pyongyang	UYUMLU	kuzey-kore: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[225]	m-018737	1972-05-15	japonya-devleti	antlasma	degisim	-2013	0	0	ad:Naha	UYUMLU	ryukyu-abd-idaresi: bitti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[224]	m-006098	1185-01-01	kamakura	toprak-kazanc	artis	0			ad:Kamakura	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kamakura,heian-japonya)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[225]	m-007479	1269-11-26	yuan-hanedani	toprak-kazanc	artis	31061	0	0	ad:Pyongyang	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[226]	m-005235	1109-01-01	goryeo	toprak-kayip	azalis	-25707	0	0	ad:Hamhung	UYUMLU	goryeo: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[228]	m-005198	1105-01-01	goryeo	toprak-kazanc	artis	1929	0	0	ad:Ceccu (Jeju)	UYUMLU	goryeo: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[229]	m-007537	1273-07-13	yuan-hanedani	toprak-kazanc	artis	1999	0	0	ad:Ceccu (Jeju)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[76]	m-002295	0670-08-21	bodeok-goguryeo	kurulus	degisim	1166	0	0	ad:Iksan	UYUMLU	bodeok-goguryeo: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[77]	m-002336	0683-10-25	silla	toprak-kayip	azalis	-1166	0	0	ad:Iksan	UYUMLU	bodeok-goguryeo: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[104]	m-005516	1135-01-19	daewi-myocheong	isyan	degisim	30888	0	0	ad:Pyongyang	UYUMLU	daewi-myocheong: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[105]	m-005527	1136-03-23	goryeo	toprak-kayip	azalis	-30888	0	0	ad:Pyongyang	UYUMLU	daewi-myocheong: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[120]	m-016497	1895-05-23	formosa-cumhuriyeti	isyan	degisim	21076	0	0	ad:Taipei	UYUMLU	formosa-cumhuriyeti: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[121]	m-016498	1895-06-07	meiji-japonya	toprak-kayip	azalis	-21574	-15	0	ad:Taipei	UYUMLU (±15 gün)	meiji-japonya: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[122]	m-016501	1895-10-21	meiji-japonya	toprak-kayip	azalis	-17251	0	0	ad:Tainan	UYUMLU	formosa-cumhuriyeti: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[67]	m-002440	0710-04-13	nara-japonya	toprak-kazanc	artis	34595	0	0	ad:Hakata (Fukuoka)	UYUMLU	nara-japonya: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[68]	m-002807	0794-11-18	heian-japonya	toprak-kazanc	artis	36885	0	0	ad:Hakata (Fukuoka)	UYUMLU	heian-japonya: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[69]	m-006127	1185-12-22	kamakura	toprak-kazanc	artis	46711	0	0	ad:Hakata (Fukuoka)	UYUMLU	kamakura: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[70]	m-006035	1180-11-04	heian-japonya	toprak-kazanc	artis	0			ad:Kamakura	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (heian-japonya)
+KRONOLOJI_SINIR_DOGU_500_1281[71]	m-002184	0646-01-01	yamato	toprak-kazanc	artis	0			ad:Osaka	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yamato)
+KRONOLOJI_SINIR_DOGU_500_1281[72]	m-001698	0536-06-05	yamato	toprak-kazanc	artis	0			ad:Hakata (Fukuoka)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (yamato)
+KRONOLOJI_SINIR_DOGU_500_1281[73]	m-001736	0551-01-01	baekje	toprak-kazanc	artis	3475	0	0	ad:İnçon (Incheon)	UYUMLU	baekje: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[74]	m-001744	0553-01-01	silla	toprak-kazanc	artis	3636	0	0	ad:İnçon (Incheon)	UYUMLU	silla: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[75]	m-003309	0901-01-01	taebong	toprak-kazanc	artis	31614	0	0	ad:Çungcu (Chungju)	UYUMLU	taebong: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[76]	m-003455	0918-07-25	taebong	toprak-kayip	azalis	-39349	0	0	ad:Kongcu (Gongju)	UYUMLU	taebong: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[77]	m-003616	0936-01-08	goryeo	toprak-kazanc	artis	26208	0	0	ad:Kyongcu (Gyeongju)	UYUMLU	goryeo: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[78]	m-002252	0660-08-29	tang	toprak-kazanc	artis	30980	0	0	ad:Kongcu (Gongju)	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[79]	m-002309	0676-02-24	tang	toprak-kayip	azalis	-59807	0	0	ad:Kaesong	UYUMLU	tang: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[80]	m-003337	0904-01-01	taebong	toprak-kazanc	artis	7735	0	0	ad:Kongcu (Gongju)	UYUMLU	taebong: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[81]	m-003300	0900-01-01	hubaekje	toprak-kazanc	artis	13895	0	0	ad:Concu (Jeonju)	UYUMLU	hubaekje: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[84]	m-002375	0694-01-01	silla	toprak-kazanc	artis	8136	0	0	ad:Kaesong	UYUMLU	silla: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[85]	m-001670	0532-01-01	silla	toprak-kazanc	artis	-753	0	0	ad:Gimhae	UYUMSUZ	silla: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_DOGU_500_1281[86]	m-001782	0562-01-01	silla	toprak-kazanc	artis	-8790	0	0	ad:Goryeong (Daegaya)	UYUMLU	gaya-konfederasyonu: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[88]	m-001705	0538-01-01	baekje	toprak-kazanc	artis	-20	0	27	ad:Sabi (Buyeo)	UYUMSUZ	baekje: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_DOGU_500_1281[89]	m-002296	0671-01-01	silla	toprak-kazanc	artis	3655	0	0	ad:Sabi (Buyeo)	UYUMLU	silla: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[90]	m-007499	1270-11-17	sambyeolcho-rejimi	toprak-kazanc	artis	0			ad:Ceccu (Jeju)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sambyeolcho-rejimi,goryeo)
+KRONOLOJI_SINIR_DOGU_500_1281[91]	m-007534	1273-05-16	goryeo	toprak-kazanc	artis	0			ad:Ceccu (Jeju)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (goryeo,sambyeolcho-rejimi)
+KRONOLOJI_SINIR_DOGU_500_1281[92]	m-007540	1273-07-21	yuan-hanedani	toprak-kazanc	artis	1999	-8	0	ad:Ceccu (Jeju)	UYUMLU (±8 gün)	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[93]	m-007496	1270-09-05	sambyeolcho-rejimi	toprak-kazanc	artis	1250	0	0	ad:Jindo	UYUMLU	sambyeolcho-rejimi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[94]	m-007514	1271-06-23	goryeo	toprak-kazanc	artis	-1250	0	0	ad:Jindo	UYUMLU	sambyeolcho-rejimi: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[336]	m-008948	1392-08-05	joseon	toprak-kazanc	artis	191430	0	0	ad:Goryeong (Daegaya)	UYUMLU	joseon: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[337]	m-016777	1910-08-29	japon-kore	toprak-kazanc	artis	226292	0	0	ad:Goryeong (Daegaya)	UYUMLU	japon-kore: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[338]	m-018501	1945-09-09	abd-ordu-askeri-hukumeti-kore	toprak-kazanc	artis	93999	0	0	ad:Goryeong (Daegaya)	UYUMLU	abd-ordu-askeri-hukumeti-kore: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[339]	m-018567	1948-08-15	guney-kore	toprak-kazanc	artis	93999	0	0	ad:Goryeong (Daegaya)	UYUMLU	guney-kore: başladı
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[10]	m-016084	1876-01-01	meiji-japonya	toprak-kazanc	artis	123	0	1	ad:Chichijima (Ogasawara)	UYUMLU	meiji-japonya: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[11]	m-016427	1891-01-01	meiji-japonya	toprak-kazanc	artis	-4	0	1	ad:Iwo Jima (Volkan Adaları)	UYUMSUZ	meiji-japonya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[12]	m-018036	1939-02-10	meiji-japonya	isgal	degisim	35283	0	0	ad:Qiongzhou (Haikou)	UYUMLU	meiji-japonya: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[13]	m-018496	1945-09-02	sovyet-rusya	toprak-kayip	azalis	38244	0	0	ad:Kunashiri (Furukamappu / Yuzhn	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[14]	m-018491	1945-08-18	sovyet-rusya	isgal	degisim	38244	15	0	ad:Paramushir (Severo-Kurilsk)	UYUMLU (±15 gün)	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[17]	m-018720	1968-06-26	japonya-devleti	toprak-kazanc	artis	522	0	1	ad:Chichijima (Ogasawara)	UYUMSUZ	abd: yön olayın türüne ters/alan farkı <50 km²

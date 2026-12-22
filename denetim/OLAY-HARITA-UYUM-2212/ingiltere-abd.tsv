@@ -1,0 +1,187 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+KRONOLOJI_SINIR_AVRUPA_BATI[59]	m-017724	1922-12-06	irlanda-serbest-devlet	kurulus	degisim	68388	0	0	ad:Dublin	UYUMLU	irlanda-serbest-devlet: başladı
+KRONOLOJI_SINIR_ORTADOGU[8]	m-017236	1917-10-31	ingiltere	savas	degisim	2791	0	8	ad:Refah	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[0]	m-017609	1920-12-17	guneybati-afrika-mandasi	idari	degisim	647224	0	0	ad:Vindhuk (Windhoek)	UYUMLU	guneybati-afrika-mandasi: başladı
+KRONOLOJI_SINIR_AFRIKA[1]	m-017697	1922-07-20	fransiz-kamerun-mandasi	idari	degisim	-1154	0	631	ad:Yaunde	UYUMSUZ	ingiliz-nijerya: değişim olay yerinden 631 km uzakta
+KRONOLOJI_SINIR_AFRIKA[2]	m-017698	1922-07-20	ingiliz-tanganika-mandasi	idari	degisim				ad:Zanzibar (Zengibar)	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_AFRIKA[3]	m-017699	1922-07-20	ruanda-urundi-mandasi	idari	degisim				ad:Zanzibar (Zengibar)	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_AFRIKA[4]	m-017750	1923-09-12	ingiliz-guney-rodezya	idari	degisim	18779	19	5028	ad:Britanya	UYUMSUZ	ingiliz-guney-rodezya: değişim olay yerinden 5028 km uzakta
+KRONOLOJI_SINIR_AFRIKA[5]	m-017689	1922-03-15	misir-kralligi	siyaset	degisim	762183	0	0	ad:Mısır	UYUMLU	misir-kralligi: başladı
+KRONOLOJI_SINIR_AFRIKA[6]	m-016575	1899-01-19	ingiliz-sudani	antlasma	degisim	1752927	0	705	ad:Mısır	UYUMSUZ	ingiliz-sudani: değişim olay yerinden 705 km uzakta
+KRONOLOJI_SINIR_AFRIKA[7]	m-017031	1914-12-18	misir-sultanligi	siyaset	degisim	764672	0	0	ad:Mısır	UYUMLU	misir-sultanligi: başladı
+KRONOLOJI_SINIR_AFRIKA[8]	m-016897	1913-03-11	almanya	antlasma	degisim	0			ad:Yola	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,ingiliz-nijerya)
+KRONOLOJI_SINIR_AFRIKA[9]	m-017105	1916-02-18	fransa-cumhuriyet	askeri	degisim	183999	0	654	ad:Paris	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 654 km uzakta
+KRONOLOJI_SINIR_AFRIKA[10]	m-017478	1919-07-10	fransa-cumhuriyet	antlasma	degisim	4761	-12	342	ad:Paris	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 342 km uzakta
+KRONOLOJI_SINIR_AFRIKA[11]	m-017071	1915-07-09	guney-afrika-birligi	askeri	degisim	23237	0	190	ad:Oranj (Bur cumhuriyeti)	UYUMLU	guney-afrika-birligi: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[12]	m-017124	1916-05-01	belcika	askeri	degisim	2245	0		yok	UYUMLU	belcika: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AFRIKA[13]	m-016327	1885-04-01	almanya	antlasma	degisim	0			ad:Berlin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (almanya,ingiliz-nijerya)
+KRONOLOJI_SINIR_AFRIKA[14]	m-016339	1885-11-11	liberya	antlasma	degisim	7406	0	60	ad:Londra	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[16]	m-017114	1916-03-04	fransa-cumhuriyet	antlasma	degisim	183999	-15	0	ad:Garua (Garoua)	UYUMLU (±15 gün)	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[17]	m-016404	1889-08-10	ingiltere	antlasma	degisim	43343	0	0	ad:Falaba	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[18]	m-016460	1893-07-12	fransa-cumhuriyet	antlasma	degisim	26487	0	0	ad:Bondugu (Gyaaman)	UYUMLU	fransa-cumhuriyet: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[21]	m-016969	1914-08-07	ingiltere	isgal	degisim	0			ad:Lomé	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiltere,alman-togo)
+KRONOLOJI_SINIR_AFRIKA[22]	m-016983	1914-08-26	alman-togo	isgal	degisim	0			ad:Atakpamé	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (alman-togo,ingiltere,fransa-cumhuriyet)
+KRONOLOJI_SINIR_AFRIKA[23]	m-016584	1899-11-14	alman-togo	antlasma	degisim	35798	0	0	ad:Yendi (Dagbon)	UYUMLU	alman-togo: gövde değişti
+KRONOLOJI_SINIR_AFRIKA[26]	m-017471	1919-06-28	alman-dogu-afrikasi	antlasma	degisim	-800735	0	0	ad:Darüsselam (Dar es Salaam)	UYUMLU	alman-dogu-afrikasi: bitti
+KRONOLOJI_SINIR_AFRIKA[27]	m-017700	1922-07-20	ingiliz-togoland	idari	degisim	54669	0	0	ad:Lomé	UYUMLU	fransiz-togo: başladı
+KRONOLOJI_SINIR_ASYA[44]	m-014796	1816-03-04	ingiliz-hindistani	antlasma	degisim	-93	0	1162	ad:Leh (Ladakh)	UYUMSUZ	ingiliz-hindistani: değişim olay yerinden 1162 km uzakta
+KRONOLOJI_SINIR_ASYA[45]	m-014797	1816-03-04	ingiliz-hindistani	antlasma	degisim	92	0	105	ad:Katmandu	UYUMLU	nepal: gövde değişti
+KRONOLOJI_SINIR_ASYA[50]	m-015715	1860-10-24	ingiltere	antlasma	degisim	-123042	21	67	ad:Hong Kong	UYUMLU (±21 gün)	qing-hanedani: gövde değişti
+KRONOLOJI_SINIR_ASYA[51]	m-015717	1860-11-01	ingiliz-hindistani	antlasma	degisim	0			ad:Gorakhpûr	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,nepal)
+KRONOLOJI_SINIR_ASYA[55]	m-015911	1868-07-03	siyam-chakri	antlasma	degisim	2404	0	4	ad:Moulmein (Mawlamyine)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[57]	m-016069	1875-01-07	ingiliz-hindistani	antlasma	degisim	-19264	0	99	ad:Katmandu	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[64]	m-016418	1890-08-27	ingiliz-hindistani	antlasma	degisim	0			ad:Katmandu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,tibet-ganden-phodrang)
+KRONOLOJI_SINIR_ASYA[65]	m-016438	1891-06-20	hollanda-dogu-hint	antlasma	degisim	10344	0	74	ad:Tawau kıyısı (bölge)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[68]	m-016465	1893-11-12	afganistan	antlasma	degisim	-2206	0	3	ad:Kâbil	UYUMLU	afganistan: gövde değişti
+KRONOLOJI_SINIR_ASYA[70]	m-016480	1894-08-23	ingiliz-hindistani	antlasma	degisim	0			ad:Bhamo	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,qing-hanedani)
+KRONOLOJI_SINIR_ASYA[71]	m-016481	1894-10-17	siyam-chakri	antlasma	degisim	849	0	42	ad:Chiang Rai	UYUMLU	siyam-chakri: gövde değişti
+KRONOLOJI_SINIR_ASYA[75]	m-016509	1896-01-15	ingiliz-hindistani	antlasma	degisim	-209	0	71	ad:Kengtung	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[77]	m-016543	1897-06-05	ingiliz-hindistani	antlasma	degisim	-1140	0	33	ad:Bhamo	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[79]	m-016579	1899-03-19	ingiltere	antlasma	degisim	30325	21	1733	ad:Hong Kong	UYUMSUZ	ingiltere: değişim olay yerinden 1733 km uzakta
+KRONOLOJI_SINIR_ASYA[84]	m-016763	1909-07-09	siyam-chakri	antlasma	degisim	-32	0	72	ad:Kedah (Alor Setar)	UYUMSUZ	siyam-chakri: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ASYA[91]	m-017089	1915-09-28	hollanda-dogu-hint	antlasma	degisim	21060	-2	270	ad:Tawau kıyısı (bölge)	UYUMLU (±2 gün)	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ASYA[93]	m-017488	1919-08-08	afganistan	antlasma	degisim	0			ad:Peşâver	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (afganistan,ingiliz-hindistani)
+KRONOLOJI_SINIR_ASYA[95]	m-017684	1922-02-06	afganistan	antlasma	degisim	0			ad:Peşâver	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (afganistan,ingiliz-hindistani)
+KRONOLOJI_SINIR_ASYA[96]	m-016342	1885-11-28	ingiltere	isgal	degisim	-152121	0	7	ad:Mandalay	UYUMLU	konbaung: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[0]	m-014830	1818-10-20	abd	antlasma	degisim	469	0	76	ad:Philadelphia	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[1]	m-014954	1825-02-28	rusya	antlasma	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,ingiliz-kuzey-amerika)
+KRONOLOJI_SINIR_AMERIKA[2]	m-015352	1842-08-09	abd	antlasma	degisim	-20	0	369	ad:Philadelphia	UYUMSUZ	abd: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AMERIKA[3]	m-015407	1846-06-15	abd	antlasma	degisim	241385	0	76	ad:Philadelphia	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[4]	m-015448	1848-05-30	abd	antlasma	degisim	-18399	0	76	ad:Philadelphia	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[6]	m-015572	1854-06-30	abd	toprak-kazanc	artis	25993	0	76	ad:Philadelphia	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[8]	m-015885	1867-07-01	kanada	kurulus	degisim	864960	0		yok	UYUMLU	kanada: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AMERIKA[9]	m-015889	1867-10-18	abd	toprak-kazanc	artis	-336027	0	247	ad:Moskova	UYUMLU	rusya: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[10]	m-015950	1870-07-15	kanada	toprak-kazanc	artis	3730575	0		yok	UYUMLU	kanada: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AMERIKA[11]	m-015951	1870-07-15	kanada	toprak-kazanc	artis	3730575	0		yok	UYUMLU	kanada: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_AMERIKA[12]	m-015991	1871-07-20	kanada	toprak-kazanc	artis	519484	0	3452	ad:Britanya	UYUMSUZ	kanada: değişim olay yerinden 3452 km uzakta
+KRONOLOJI_SINIR_AMERIKA[23]	m-013929	1776-09-15	ingiltere	isgal	degisim	0			ad:New Amsterdam (New York)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiltere,abd)
+KRONOLOJI_SINIR_AMERIKA[24]	m-014032	1783-11-25	abd	toprak-kazanc	artis	0			ad:New Amsterdam (New York)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (abd,ingiltere)
+KRONOLOJI_SINIR_AMERIKA[25]	m-013937	1777-09-26	ingiltere	isgal	degisim	0			ad:Philadelphia	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiltere,abd)
+KRONOLOJI_SINIR_AMERIKA[26]	m-013949	1778-06-18	abd	toprak-kazanc	artis	36395	16	85	ad:Philadelphia	UYUMLU (±16 gün)	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[27]	m-013977	1780-05-12	ingiltere	isgal	degisim	0			ad:Charleston (Charles Town)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiltere,abd)
+KRONOLOJI_SINIR_AMERIKA[28]	m-014014	1782-12-14	abd	toprak-kazanc	artis	0			ad:Charleston (Charles Town)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (abd,ingiltere)
+KRONOLOJI_SINIR_AMERIKA[29]	m-013954	1778-12-29	ingiltere	isgal	degisim	-3278	3	109	ad:Savannah	UYUMLU (±3 gün)	ingiltere: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[30]	m-014010	1782-07-11	abd	toprak-kazanc	artis	0			ad:Savannah	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (abd,ingiltere)
+KRONOLOJI_SINIR_AMERIKA[31]	m-013985	1781-01-28	ingiltere	isgal	degisim	-3899	-27	581	ad:Wilmington (Kuzey Karolayna)	UYUMSUZ	ingiltere: değişim olay yerinden 581 km uzakta
+KRONOLOJI_SINIR_AMERIKA[32]	m-013994	1781-11-18	abd	toprak-kazanc	artis	0			ad:Wilmington (Kuzey Karolayna)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (abd,ingiltere)
+KRONOLOJI_SINIR_AMERIKA[33]	m-013950	1778-07-04	abd	isgal	degisim	36395	0	0	ad:Kaskaskia	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[34]	m-013953	1778-12-17	ingiltere	isgal	degisim	-3278	15	73	ad:Vincennes (Poste Vincennes)	UYUMLU (±15 gün)	ingiltere: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[35]	m-013963	1779-02-25	abd	isgal	degisim	66798	0	0	ad:Vincennes (Poste Vincennes)	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_AMERIKA[36]	m-014290	1796-07-11	abd	toprak-kazanc	artis	663	0	0	ad:Detroit (Fort Pontchartrain du	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_OKYANUSYA[1]	m-016283	1884-01-01	ingiltere	toprak-kazanc	artis	30350	0	60	ad:Londra	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[10]	m-014279	1796-02-15	ingiliz-seylan	savas	degisim	10179	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	ingiliz-seylan: başladı
+KRONOLOJI_SINIR_NOKTA3[24]	m-018346	1944-08-01	abd	savas	degisim	918	0	0	ad:House of Taga (Tinian, Mariana	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[12]	m-007697	1283-10-03	ingiltere	toprak-kayip	azalis	-3061	0	0	ad:Aberffraw	UYUMLU	gwynedd: bitti
+KRONOLOJI_SINIR_NOKTA2[17]	m-009053	1399-10-19	ingiltere	toprak-kazanc	artis	657	0	0	ad:Peel (Man)	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[26]	m-015632	1857-09-21	ingiliz-hindistani	toprak-kayip	azalis	-30048	0	614	ad:Delhi	UYUMSUZ	babur-imparatorlugu: değişim olay yerinden 614 km uzakta
+KRONOLOJI_SINIR_NOKTA2[36]	m-013136	1707-05-12	ingiltere	birlesme	degisim	-73158	0	1	ad:Iona (Hebridler)	UYUMLU	iskocya: bitti
+KRONOLOJI_SINIR_NOKTA2[40]	m-013691	1757-06-23	ingiliz-hindistani	savas	degisim	248270	0	0	ad:Nadia (Navadvipa/Nabadwip)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[42]	m-013772	1765-05-10	man-adasi	antlasma	degisim	619	0	0	ad:Castletown (Man)	UYUMLU	man-adasi: başladı
+KRONOLOJI_SINIR_NOKTA2[55]	m-015556	1853-12-11	ingiliz-hindistani	toprak-kazanc	artis	96094	0	0	ad:Chanda (Chandrapur)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[58]	m-015832	1865-05-04	abd	son	degisim	89284	0	0	ad:Richmond (Virjinya)	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[63]	m-016510	1896-01-20	ingiliz-altin-kiyisi	toprak-kayip	azalis	18998	0	0	ad:Bono-Manso (Techiman kuzeyi)	UYUMLU	ingiliz-altin-kiyisi: başladı
+KRONOLOJI_SINIR_NOKTA2[64]	m-016580	1899-03-31	abd	isgal	degisim	16910	0	0	ad:Malolos	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[66]	m-016782	1911-01-01	ingiliz-nijerya	toprak-kayip	azalis	22165	0	0	ad:Nri (Agukwu Nri)	UYUMLU	ingiliz-nijerya: başladı
+KRONOLOJI_SINIR_NOKTA2[68]	m-017201	1917-03-31	abd	toprak-kazanc	artis	-514	0	0	ad:Taphus / Charlotte Amalie (St.	UYUMLU	danimarka-bati-hint: bitti
+KRONOLOJI_SINIR_NOKTA2[75]	m-017948	1935-11-15	filipin-commonwealth	kurulus	degisim	-259224	0	0	ad:Malolos	UYUMLU	amerikan-filipinleri: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[45]	m-018471	1945-06-05	almanya-muttefik-isgali	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[48]	m-018478	1945-08-02	sovyet-rusya	antlasma	degisim	19769	0	0	ad:Königsberg	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[50]	m-018499	1945-09-09	abd-ordu-askeri-hukumeti-kore	isgal	degisim	93999	0	0	ad:Seul (Hanyang)	UYUMLU	abd-ordu-askeri-hukumeti-kore: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[56]	m-018508	1946-04-01	malaya-birligi	birlesme	degisim	140274	0	0	ad:Kuala Lumpur	UYUMLU	malaya-birligi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[57]	m-018509	1946-04-01	singapur-kolonisi	bolunme	degisim	2030	0	0	ad:Singapur	UYUMLU	singapur-kolonisi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[62]	m-018521	1946-07-01	sarawak-tac-kolonisi	toprak-kazanc	artis	-3830	14	683	ad:Kuching (Sarawak)	UYUMSUZ	sarawak-brooke: değişim olay yerinden 683 km uzakta
+KRONOLOJI_SINIR_HALEF_1923_2000[63]	m-018522	1946-07-04	filipinler-cumhuriyeti	kurulus	degisim	259224	0	0	ad:Manila	UYUMLU	filipinler-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[67]	m-018530	1947-07-18	pasifik-adalari-vesayet-toprak	toprak-kayip	azalis	524	0	0	ad:Garapan (Saipan)	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[68]	m-018531	1947-08-14	pakistan	bolunme	degisim	444971	1	0	ad:Lahor	UYUMLU (±1 gün)	pakistan: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[69]	m-018532	1947-08-15	hindistan-cumhuriyeti	kurulus	degisim	2083367	0	0	ad:Delhi	UYUMLU	hindistan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[81]	m-018549	1948-01-04	myanmar-birmanya	kurulus	degisim	554619	0	0	ad:Rangun (Yangon)	UYUMLU	myanmar-birmanya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[82]	m-018551	1948-02-01	ingiliz-malaya	birlesme	degisim	140274	-1	0	ad:Kuala Lumpur	UYUMLU (±1 gün)	ingiliz-malaya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[83]	m-018552	1948-02-04	sri-lanka	kurulus	degisim	65413	0	0	ad:Kolombo	UYUMLU	sri-lanka: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[124]	m-018619	1956-01-01	sudan-cumhuriyeti	kurulus	degisim	2057323	0	0	ad:Hartum	UYUMLU	sudan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[129]	m-018628	1957-03-06	gana	kurulus	degisim	231023	0	0	ad:Akra (Accra)	UYUMLU	gana: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[130]	m-018631	1957-08-31	malezya	kurulus	degisim	-5916	0	36	ad:Kuala Lumpur	UYUMLU	ingiliz-malaya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[142]	m-018646	1960-06-26	somaliland-1960	kurulus	degisim	188693	0	0	ad:Hargeysa	UYUMLU	somaliland-1960: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[155]	m-018659	1960-08-16	kibris-cumhuriyeti	kurulus	degisim	8222	0	0	ad:Lefkoşa	UYUMLU	kibris-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[160]	m-018664	1960-10-01	nijerya	kurulus	degisim	813643	0	0	ad:Lagos (Eko)	UYUMLU	nijerya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[162]	m-018667	1961-04-27	siyera-leon	kurulus	degisim	54441	0	0	ad:Freetown	UYUMLU	siyera-leon: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[165]	m-018671	1961-10-01	kamerun	birlesme	degisim	23564	0	28	ad:Banyo	UYUMLU	kamerun: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[166]	m-018672	1961-12-09	tanganika	kurulus	degisim	817567	0	0	ad:Bagamoyo	UYUMLU	tanganika: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[167]	m-018673	1961-12-09	tanganika	kurulus	degisim	817567	0	0	ad:Dodoma	UYUMLU	tanganika: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[174]	m-018680	1962-08-06	jamaika	kurulus	degisim	10601	0	0	ad:Kingston	UYUMLU	jamaika: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[175]	m-018681	1962-08-31	trinidad-tobago	kurulus	degisim	5254	0	0	ad:Port of Spain (Puerto de Españ	UYUMLU	trinidad-tobago: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[177]	m-018684	1962-10-09	uganda	kurulus	degisim	197169	0	0	ad:Mengo (Buganda)	UYUMLU	uganda: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[178]	m-018685	1962-10-09	uganda	kurulus	degisim	197169	0	0	ad:Cinca (Jinja)	UYUMLU	uganda: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[181]	m-018689	1963-09-16	malezya	birlesme	degisim	-60649	0	2	ad:Kudat	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[184]	m-018692	1963-12-12	kenya	kurulus	degisim	494990	0	0	ad:Nairobi	UYUMLU	kenya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[189]	m-018697	1964-07-06	malavi	kurulus	degisim	100638	0	0	ad:Blantyre	UYUMLU	malavi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[190]	m-018698	1964-09-21	malta	kurulus	degisim	257	0	0	ad:Malta	UYUMLU	malta: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[191]	m-018700	1964-10-24	zambiya	kurulus	degisim	757414	0	0	ad:Mvansabombve (Kazembe)	UYUMLU	zambiya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[192]	m-018701	1964-10-24	zambiya	kurulus	degisim	757414	0	0	ad:Livingstone	UYUMLU	zambiya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[193]	m-018702	1965-02-18	gambiya	kurulus	degisim	11420	0	0	ad:Bathurst (Banjul)	UYUMLU	gambiya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[194]	m-018703	1965-11-11	rodezya-udi	isgal	degisim	367311	0	0	ad:Umtali (Mutare)	UYUMLU	rodezya-udi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[195]	m-018704	1965-11-11	rodezya-udi	isgal	degisim	367311	0	0	ad:Salisbury (Harare)	UYUMLU	rodezya-udi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[196]	m-018705	1966-05-26	guyana	kurulus	degisim	77022	0	0	ad:Georgetown (Stabroek)	UYUMLU	guyana: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[197]	m-018706	1966-09-30	botsvana	kurulus	degisim	510091	0	0	ad:Serove (Serowe)	UYUMLU	botsvana: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[198]	m-018707	1966-10-04	lesoto	kurulus	degisim	-84236	0	0	ad:Maseru	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[206]	m-018714	1967-11-30	guney-yemen	kurulus	degisim	94897	0	0	ad:Aden	UYUMLU	guney-yemen: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[212]	m-018721	1968-09-06	svaziland	kurulus	degisim	18799	0	0	ad:Lobamba (Svazi)	UYUMLU	svaziland: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[218]	m-018729	1970-10-10	fiji	kurulus	degisim	14321	0	2	ad:Suva	UYUMLU	fiji: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[219]	m-018730	1971-08-15	bahreyn	kurulus	degisim	591	0	0	ad:Manama (Bahreyn)	UYUMLU	bahreyn: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[221]	m-018733	1971-12-02	birlesik-arap-emirlikleri	kurulus	degisim	15293	0	0	ad:Abu Dabi	UYUMLU	birlesik-arap-emirlikleri: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[223]	m-018735	1972-02-10	birlesik-arap-emirlikleri	birlesme	degisim	3641	0	0	ad:Ras el-Hayme (Cülfâr)	UYUMLU	birlesik-arap-emirlikleri: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[227]	m-018739	1973-07-10	bahamalar	kurulus	degisim	7876	0	0	ad:Mangrove Cay (Moxey Town, Andr	UYUMLU	bahamalar: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[251]	m-018764	1978-07-07	solomon-adalari	kurulus	degisim	-27871	0	0	ad:Tulagi	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[252]	m-018765	1978-10-01	tuvalu	kurulus	degisim	19	0	0	ad:Funafuti	UYUMLU	tuvalu: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[258]	m-018771	1979-07-12	kiribati	kurulus	degisim	151	0	0	ad:Tarawa (Bairiki)	UYUMLU	kiribati: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[264]	m-018777	1979-12-12	ingiliz-guney-rodezya	siyaset	degisim	45864	0	0	ad:Umtali (Mutare)	UYUMLU	ingiliz-guney-rodezya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[265]	m-018778	1979-12-12	ingiltere	siyaset	degisim	426089	0	0	ad:Salisbury (Harare)	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[266]	m-018780	1980-04-18	zimbabve	kurulus	degisim	330349	0	0	ad:Umtali (Mutare)	UYUMLU	zimbabve: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[267]	m-018781	1980-04-18	zimbabve	kurulus	degisim	330349	0	0	ad:Salisbury (Harare)	UYUMLU	zimbabve: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[268]	m-018784	1981-09-21	belize	kurulus	degisim	18734	0	0	ad:Belize Town	UYUMLU	belize: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[276]	m-018798	1986-11-03	abd	toprak-kazanc	artis	-1502	0	2	ad:House of Taga (Tinian, Mariana	UYUMSUZ	abd: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HALEF_1923_2000[333]	m-018870	1997-07-01	cin-halk-cumhuriyeti	antlasma	degisim	16084	0	0	ad:Hong Kong	UYUMLU	cin-halk-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[36]	m-006206	1191-05-01	ingiltere	toprak-kazanc	artis	9569	0	0	ad:Lefkoşa	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[44]	m-005905	1171-01-01	ingiltere	toprak-kazanc	artis	24847	0	0	ad:Dublin, Waterford	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[322]	m-009383	1422-01-01	ingiltere	toprak-kazanc	artis	5169	0	0	ad:Meaux	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[323]	m-009555	1439-01-01	fransa	toprak-kazanc	artis	5169	0	0	ad:Meaux	UYUMLU	fransa: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[358]	m-017179	1917-01-01	ingiltere	toprak-kazanc	artis	0	0		yok	UYUMSUZ	ingiltere: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ONCE1281_GERIYE[359]	m-017562	1920-07-01	filistin-mandasi	toprak-kazanc	artis	10702	0		yok	UYUMLU	filistin-mandasi: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[363]	m-017180	1917-01-01	osmanli	toprak-kayip	azalis	0	0		yok	UYUMSUZ	ingiltere: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ONCE1281_GERIYE[390]	m-004814	1076-01-01	ingiltere	toprak-kazanc	artis	0			ad:Canterbury	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiltere)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[394]	m-013692	1757-06-23	ingiliz-hindistani	toprak-kazanc	artis	248270	0		yok	UYUMLU	ingiliz-hindistani: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[395]	m-018535	1947-08-15	hindistan-cumhuriyeti	toprak-kazanc	artis	2083367	0		yok	UYUMLU	hindistan-cumhuriyeti: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[421]	m-005945	1174-01-01	ingiltere	toprak-kazanc	artis	6640	0	0	ad:Limerick	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[118]	m-015354	1842-08-29	hong-kong-ingiliz	toprak-kazanc	artis	11258	0	0	ad:Hong Kong	UYUMLU	hong-kong-ingiliz: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[119]	m-016234	1881-11-01	kuzey-borneo	kurulus	degisim	-65047	0	0	ad:Kudat	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[123]	m-016520	1896-07-01	fed-malay-devletleri	kurulus	degisim	68813	0	0	ad:Kuala Lumpur	UYUMLU	fed-malay-devletleri: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[135]	m-018524	1946-07-15	ingiltere	toprak-kazanc	artis	45550	0	0	ad:Kudat	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[363]	m-016344	1886-01-01	ingiliz-burma	toprak-kazanc	artis	2359	0	7	ad:Halin (Hanlin)	UYUMLU	ingiliz-burma: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[364]	m-018550	1948-01-04	myanmar-birmanya	toprak-kazanc	artis	554619	0	0	ad:Halin (Hanlin)	UYUMLU	myanmar-birmanya: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[373]	m-014361	1799-01-01	ingiliz-hindistani	toprak-kazanc	artis	27580	0	0	ad:Banavasi	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[374]	m-018536	1947-08-15	hindistan-cumhuriyeti	toprak-kazanc	artis	2083367	0	0	ad:Banavasi	UYUMLU	hindistan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[385]	m-013895	1774-12-28	ingiliz-hindistani	toprak-kazanc	artis	8431	0	0	ad:Thane	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[389]	m-014539	1807-01-01	ingiliz-hindistani	toprak-kazanc	artis	23772	0	0	ad:Wadhwan (Vardhamana)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[394]	m-014443	1803-02-18	ingiliz-hindistani	toprak-kazanc	artis	3707	0	0	ad:Dholka	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[396]	m-014978	1826-02-24	ingiliz-hindistani	toprak-kazanc	artis	218720	0	0	ad:Sadiya	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[398]	m-014765	1815-03-02	ingiliz-seylan	toprak-kazanc	artis	13852	0	0	ad:Dambadeniya	UYUMLU	ingiliz-seylan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[399]	m-018553	1948-02-04	sri-lanka	toprak-kazanc	artis	65413	0	0	ad:Dambadeniya	UYUMLU	sri-lanka: başladı
+KRONOLOJI_SINIR_KARAYIP_ADALAR[0]	m-012242	1627-01-01	fransa	toprak-kazanc	artis	0			ad:Basseterre	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,ingiltere)
+KRONOLOJI_SINIR_KARAYIP_ADALAR[1]	m-012302	1632-01-01	ingiltere	toprak-kazanc	artis	4987	0	0	ad:St. John's (Antigua)	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[5]	m-012728	1670-07-18	ingiltere	antlasma	degisim	345	0	0	ad:George Town (Cayman)	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[6]	m-013208	1713-04-11	ingiltere	toprak-kazanc	artis	24399	0	20	ad:Basseterre	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[7]	m-013750	1763-02-10	ingiltere	antlasma	degisim	-141305	0	0	ad:Roseau	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_KARAYIP_ADALAR[8]	m-014740	1814-05-30	ingiltere	toprak-kazanc	artis	1699	0	0	ad:Castries	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[13]	m-018496	1945-09-02	sovyet-rusya	toprak-kayip	azalis	38244	0	0	ad:Kunashiri (Furukamappu / Yuzhn	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[17]	m-018720	1968-06-26	japonya-devleti	toprak-kazanc	artis	522	0	1	ad:Chichijima (Ogasawara)	UYUMSUZ	abd: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HINT_1115B[13]	m-015390	1845-02-22	ingiliz-hindistani	antlasma	degisim	63	0	0	ad:Serampore, Tranquebar (Tharang	UYUMLU	ingiliz-hindistani: gövde değişti
+OLAYLAR_2S_0919[84]	m-016775	1910-05-31	guney-afrika-birligi	kurulus	degisim	1168722	0	0	ad:Kap (Cape Town)	UYUMLU	guney-afrika-birligi: başladı
+OLAYLAR_2S0920[22]	m-018617	1955-11-23	ingiltere	ilhak	degisim	976	0	0	ad:Home Island (Cocos Keeling)	UYUMLU	ingiltere: gövde değişti
+OLAYLAR_2S0920[23]	m-018638	1958-10-01	ingiltere	ilhak	degisim	580	0	0	ad:Flying Fish Cove (Christmas Ad	UYUMLU	avustralya: gövde değişti
+OLAYLAR_ORTACAG_BATI_AVRUPA[38]	m-006411	1204-01-01	fransa	toprak-kazanc	artis	33491	0	0	ad:Angers	UYUMLU	fransa: gövde değişti
+OLAYLAR_LAB19_2S_P5[3]	m-017130	1916-05-23	darfur	isgal	degisim	-326935	0	0	ad:El-Fâşir, Dârfûr	UYUMLU	darfur: gövde değişti
+OLAYLAR_LAB19_2S_P6[24]	m-017352	1918-10-25	ingiltere	toprak-kayip	azalis	7802	0	0	ad:Kerkük	UYUMSUZ	ingiltere: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_LAB19_2S_P6[25]	m-017366	1918-10-31	ingiltere	toprak-kayip	azalis	8945	0	0	ad:Altınköprü (Altun Köprü)	UYUMSUZ	ingiltere: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_FRANSA_KONTROL_1027[46]	m-009359	1420-05-21	fransa	toprak-kayip	azalis	-16312	0	0	ad:Troyes	UYUMLU	fransa: gövde değişti
+OLAYLAR_FRANSA_KONTROL_1027[47]	m-009360	1420-05-21	fransa	toprak-kayip	azalis	-16312	0	0	ad:Reims	UYUMLU	fransa: gövde değişti
+OLAYLAR_KAMERIKA[0]	m-016210	1880-09-01	ingiltere		degisim	395318	0	0	ad:Iglulik	UYUMLU	kanada: gövde değişti
+OLAYLAR_KAMERIKA[10]	m-014440	1803-01-01	ingiliz-kuzey-amerika	kurulus	degisim	28229	0	0	ad:Chisasibi (Fort George)	UYUMLU	ingiliz-kuzey-amerika: gövde değişti
