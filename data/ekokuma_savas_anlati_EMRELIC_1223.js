@@ -210,6 +210,81 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_1223 = [
   kesinlik:"tartismali",
   yayin_adayi:true,
   kaynak:"Haldun Eroğlu, «Mehmet II's Campaign to Italy (1480-1481)», Mediterranean Journal of Humanities I/2 (2011), s. 127-134 (dergipark.org.tr/en/download/article-file/3740345) — açıldı ve okundu",
-  ic_not:"SAVAŞ ANLATISI 23.12. 8.000 sayısı Uzunçarşılı'dan aktarmadır. İbn Kemal'in 'altı ay'ı kronolojideki 1480-08/1481-09 aralığındaki kuşatma süresine dairdir; gün değiştirilmedi." }
+  ic_not:"SAVAŞ ANLATISI 23.12. 8.000 sayısı Uzunçarşılı'dan aktarmadır. İbn Kemal'in 'altı ay'ı kronolojideki 1480-08/1481-09 aralığındaki kuşatma süresine dairdir; gün değiştirilmedi." },
+
+// ---- 53. Şahkulu (1511) ----
+{ id:"sa-sahkulu-seyir", tur:"savas-hikayesi",
+  baslik:"Şahkulu: Kütahya önünden Çubuk'a",
+  olay:["1511-07-02|Şahkulu İsyanı — Teke yöresinden Sivas'a uzanan Kızılbaş ayaklanması","1511-04-01|Şahkulu isyanının başlaması"],
+  kisa:"Sahte ricatla Anadolu Beylerbeyi'ni yenen isyancılar, Sivas yakınında Sadrazam Hadım Ali Paşa ile son kez çarpıştı.",
+  metin:"Âsîler Antalya'yı bastıktan sonra Kütahya'ya yürüdü. Anadolu Beylerbeyi Karagöz Paşa yollarını kesmek istedi; Şahkulu bozulmuş gibi çekilip eşyasını geride bıraktı, yağmaya dalan askere ansızın döndü. Paşa 22 Nisan 1511'de idam edildi. Sadrazam Hadım Ali Paşa ile Şehzade Ahmed'in ordusu yaklaşınca Şahkulu Karaman yönüne çekildi; sarp yerde sıkıştırıldıysa da yeniçerilerin gevşekliği yüzünden kurtuldu, Karaman beyi Haydar Paşa'yı da yendi. Sadrazam on dört günlük takiple Sivas yakınında Çubuk'ta yetişti. Ordugâhı hendek ve develerle çevrili isyancılara yorgun askerle saldırdı; yanındakilerin bir kısmı kaçtı, kendisi çember içinde öldü. Ağır yaralanan Şahkulu'ndan bir daha haber alınmadı; taraftarları İran'a yöneldi.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Arif Sarı, «Safevî Devleti'nde Tekeli Türkmenleri», Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 110 (2024), s. 184-186 (dergipark.org.tr/en/download/article-file/3912031) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Sarı; Celâlzâde, Gündüz, Emecen, Sümer'den derler (bunlar okunmadı). Kronolojideki 1511-07-02 günü bu makalede geçmiyor; gün teyit edilmedi, değiştirilmedi." },
+
+{ id:"sa-sahkulu-rakam", tur:"savas-hikayesi",
+  baslik:"Şahkulu isyanında sayılar: 4 bin, 2 bin, 15 bin",
+  olay:["1511-07-02|Şahkulu İsyanı — Teke yöresinden Sivas'a uzanan Kızılbaş ayaklanması"],
+  kisa:"Devlet kuvvetleri küçüktü; isyandan sonra İran'a geçenlerin sayısı için yaklaşık 15 bin denir.",
+  metin:"Kütahya önünde Karagöz Paşa'nın yanında yaklaşık 4.000 kişi vardı. Sivas yakınındaki son çarpışmada Sadrazam Hadım Ali Paşa'nın elinde, çoğu yorgun 2.000 asker bulunuyordu. O andaki isyancı mevcudu okunan makalelerde verilmez (kaynakta yok). Çarpışmadan sonra İran'a yönelen Tekeliler için Şah İsmail'e ulaşan ilk haberler yaklaşık 15.000 süvariden söz eder; Mihriban Artan da 15.000 rakamını aktarır. Yolda saldırdıkları ticaret kervanında ölenler için Arif Sarı 500, Artan yaklaşık 1.000 der. Şah, kervan baskını yüzünden ileri gelenlerini öldürttü, kalanları Kızılbaş emirleri arasında dağıttı.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Sarı, TKHBVAD 110 (2024), s. 184-186 · Mihriban Artan, «Osmanlı Arşiv Kaynakları Çerçevesinde Şahkulu Ayaklanması'nın Sebepleri», Alevilik-Bektaşilik Araştırmaları Dergisi 19 (2019) (isamveri.org/pdfdrg/D03540/2019_19/2019_19_ARTANM.pdf) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Kervan ölü sayısı çelişik (500 / 1.000), ikisi de yazıldı." },
+
+// ---- 56. Çaldıran (1514) — seyir kartı zaten var: savas-caldiran-1514 ----
+{ id:"sa-caldiran-rakam", tur:"savas-hikayesi",
+  baslik:"Çaldıran'da rakamlar: kaynaktan kaynağa uçurum",
+  olay:["1514-08-23|Çaldıran Zaferi"],
+  kisa:"Venedik ve Safevî anlatılarındaki sayılar birbirinden çok uzaktır; tek bir rakam kesin sayılamaz.",
+  metin:"Venedik yazarlarında Osmanlı ordusu için 200.000-300.000 tahminleri geçer; savaşta bulunan Menavino 300.000 der. Giovio ise Selim'in 80.000 süvarisinden söz eder. Şah İsmail'in ordusu için 20.000 ile 90.000 arasında sayılar verilir; Sanudo 73.000, Spandugino savaş alanındaki süvariyi 12.000 gösterir. Kayıplarda da uçurum vardır: bir Safevî anlatısı 2.000 Safevî ve 3.000 Osmanlı ölüsü, bir başkası top ateşiyle 20.000 Osmanlı ve 7.000 Kızılbaş ölüsü yazar. Bu sayılar taraflı ve sonradan derlenmiş metinlere dayanır. Safevî komutanlarından Ustaclu Muhammed Han savaşta öldü.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Masoumeh Ekhtiari Charoymaghi, «Venedik ve Safevî Kaynaklarına Göre Çaldıran Savaşı», Akademik Tarih ve Araştırmalar Dergisi 4 (2021), s. 16 ve 22-23 (dergipark.org.tr/en/download/article-file/1825051) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Bütün sayılar makalenin aktarımı; aktarılan eserler okunmadı. Makalede Safevî kayıp rakamlarının hangi kronikten geldiği açık değil, 'bir Safevî anlatısı' diye yazıldı. TDV okunamadı." },
+
+// ---- 59. Aden (1516) — seyir kartı zaten var: savas-aden-1516 ----
+{ id:"sa-aden-1516-rakam", tur:"savas-hikayesi",
+  baslik:"Aden 1516: 20 kadırgalık filo, alınamayan kale",
+  olay:["1516-08-02|Aden kuşatmasının başarısızlığı: Portekiz'e karşı ilk Kızıldeniz teşebbüsü"],
+  kisa:"Portekiz'e karşı Süveyş'te hazırlanan Memlük filosu Aden'i alamadı; kuşatmanın asker ve kayıp sayısı okunan makalede yok.",
+  metin:"Yasemin Barlak'a göre Memlük Sultanı Kansu Gavri 1514'te Portekiz'e karşı Süveyş'te bir filo hazırlattı; yirmi kadırga denize indirildi, Selman Reis de 2.000 kişilik Osmanlı kuvvetinin başında buradaydı. Donanma 1516 başında yola çıktı, Cidde üzerinden Kamaran Adası'na ulaştı ve adayı aldı; Zebid'e girildi. Ardından Aden'e gelindi ama şehir alınamadı ve filo Kamaran üzerinden Cidde'ye döndü. Aden önündeki asker sayısı ile kayıplar verilmez (kaynakta yok). Kıyaslama için: Portekizliler ertesi yıl, Şubat 1517'de 3.000 asker ve 37 gemiyle Kızıldeniz'e girdi.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Yasemin Barlak, «XVI. Yüzyılın İlk Yarısında Osmanlı Devleti'nin Bâbülmendeb Stratejisi», Pamukkale Üniversitesi İlahiyat Fakültesi Dergisi 8/1 (2021), s. 343-344 (dergipark.org.tr/en/download/article-file/1698472) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Mevcut 'savas-aden-1516' TDV'den 22 kadırga + 2 barça ve 2-10 Ağustos verir; Barlak 1514 hazırlığında 20 kadırga sayar. Farklı ana ait olabilir; kronoloji değiştirilmedi." },
+
+// ---- 62. Ridâniye (1517) — seyir kartı zaten var: savas-ridaniye-1517 ----
+{ id:"sa-ridaniye-rakam", tur:"savas-hikayesi",
+  baslik:"Ridâniye ve Kahire: 9-10 bin Memlük, binlerce ölü",
+  olay:["1517-01-22|Ridaniye — Mısır'ın fethi ve hilâfet"],
+  kisa:"Dönem tanıkları Memlük tarafını 9-10 bin gösterir; 4.000 ölü rakamı ardından gelen Kahire çarpışmasıyla birlikte anılır.",
+  metin:"Sultan Selim'in Şam'a gönderdiği zafer mektubunda Memlük ve Arap askerlerinin toplamı yaklaşık 10.000 diye geçer. Seferde bulunan Venedikli Giovanni Maria Angiolello, Tomanbay'a katılan Memlükleri yaklaşık 9.000 verir. Savaşın ardından Tomanbay Kahire'ye döndü ve sokaklarda üç gün süren bir çarpışma yaşandı. Haydar Çelebi Ruznâmesi bu üç günde Memlük ve Araplardan 4.000 kişinin öldüğünü yazar; Keşfî de 4.000 sayısını verir. İbn İyâs halktan 10.000 kişinin öldürüldüğünü söyler; bu sayı abartılı bulunmuştur. Osmanlı ordusunun mevcudu ve kaybı okunan bölümde yoktur.",
+  kesinlik:"tartismali",
+  yayin_adayi:false,
+  kaynak:"Kerim Mecitzade, Çağdaş Kaynaklarda Yavuz Sultan Selim'in Mısır'daki İcraatları, FSMVÜ yüksek lisans tezi (2024), s. 32-33 (acikerisim.fsm.edu.tr) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. yayin_adayi:false: tek kaynak yüksek lisans tezi. Tezde sayıların Ridâniye meydanı mı Kahire çarpışması mı olduğu yer yer iç içe. 'savas-ridaniye-1517' (TDV) Memlük kaybını 4000 dolayında verir." },
+
+// ---- 65. Bozoklu Şeyh Celâl (1519) ----
+{ id:"sa-bozoklu-celal-seyir", tur:"savas-hikayesi",
+  baslik:"Bozoklu Celâl: Turhal'dan İran yoluna",
+  olay:["1519-03-01|Celâlî isyanlarının başlangıcı: Bozoklu Şeyh Celâl ayaklanması"],
+  kisa:"Mehdîlik iddiasıyla ayaklanan Şeyh Celâl sancak beyini ve beylerbeyini yendi, İran'a kaçarken Şehsuvaroğlu Ali Bey'ce öldürüldü.",
+  metin:"Amasya'nın Turhal kasabasından Şeyh Celâl, Yavuz Sultan Selim'in Mısır seferi sırasında, Şah İsmail'e güvenerek veya onun düzenlemesiyle harekete geçti. Kendisini zamanın mehdîsi ilan ederek Kızılbaş Türkmenleri ve topraksız kalanları etrafına topladı. Bozok yöneticisi Üveys Bey'i öldürdü, ardından Sivas Beylerbeyi Şadi Paşa'yı Zile'de bozguna uğrattı. Padişah üzerine Rumeli Beylerbeyi Ferhad Paşa'yı gönderdi. Bunu öğrenen Celâl İran'a kaçmak için yola çıktı; yardıma memur edilen Dulkadirli Şehsuvaroğlu Ali Bey yolunu kesti ve onu öldürdü (1519). Bu isyanın adı, sebebi ne olursa olsun sonraki Anadolu ayaklanmalarının ortak adı oldu: Celâlî.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Mehmet Herkiloğlu, «16. Yüzyıl Başlarında Ramazanoğlu Pîrî Mehmet Paşa Döneminde Anadolu ve Çukurova Bölgesinde Meydana Gelen İsyanlar», Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 30. Yıl Özel Sayısı (2022), bölüm 2.3 (dergipark.org.tr/en/download/article-file/2578213) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Makale derleme niteliğinde (Cezar, Uzunçarşılı, Sümer aktarımı). Başlangıcı 1518 verir; kronoloji 1519-03-01. Gün değiştirilmedi." },
+
+{ id:"sa-bozoklu-celal-rakam", tur:"savas-hikayesi",
+  baslik:"Celâl isyanında sayı: yirmi bin taraftar",
+  olay:["1519-03-01|Celâlî isyanlarının başlangıcı: Bozoklu Şeyh Celâl ayaklanması"],
+  kisa:"Taraftar sayısı için 20.000 denir; devlet kuvvetlerinin ve ölülerin sayısı okunan makalede yoktur.",
+  metin:"Mehmet Herkiloğlu'nun aktardığına göre Şeyh Celâl etrafında 20.000 kişi topladı. Bu kalabalık yalnız savaşçılardan mı oluşuyordu, belirtilmez. Ferhad Paşa'nın ve Şehsuvaroğlu Ali Bey'in kuvvetleri, Zile bozgunundaki ve son çarpışmadaki ölü sayıları da verilmez (kaynakta yok). Bilinenler adlardır: Bozok yöneticisi Üveys Bey öldürüldü, Sivas Beylerbeyi Şadi Paşa Zile'de yenildi, Şeyh Celâl 1519'da İran yolunda Ali Bey'in saldırısında hayatını kaybetti.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Herkiloğlu, ÇÜİFD 30. Yıl Özel Sayısı (2022), bölüm 2.3 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 20.000 sayısı makalede Sümer'e dayanır (eser okunmadı)." }
 
 ];
