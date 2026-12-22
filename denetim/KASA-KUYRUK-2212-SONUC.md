@@ -1,0 +1,98 @@
+# KASA kuyruğu 22.12 — sonuç (KASA 21 ARALIK)
+
+Demet 1 main'e girdi (origin/main 406cb5c9): postit-213, hindistan-H1c-1209, hindistan-H1d-1209, hindistan-H1g-1209, hindistan-H1e-1209, gdasya-S1b-1209, hindistan-H1f2-1209, postit-213-b, claude/sad-hypatia-7b5a48
+
+## Motor dosyalı (koşu kararıyla; bu gece atlandı)
+- kasa-kapi-1215j-2
+- kasa-kapi-1215j-3
+- kasa-kapi-1215j-4
+- kasa-kapi-1215j-5
+- motor-kod-1218
+- umit-kunye-1215
+- havva-kosu1219-veri-1218
+- kosu-inis-1210-gecmis
+
+## Atlanan: main ile gerçek çatışma ya da çeviri eksiği (sahibi dalı güncel main üstünde yeniden kurmalı)
+- mac-sinir-dayanak-1215c — catisma: data/d_sinirlar_1950.js
+- mac-hat-erken-osmanli-1216 — catisma: data/d_sinirlar_erken_osmanli.js
+- mac-hat-erken-asya-1216 — catisma: data/d_sinirlar_erken_asya.js
+- claude/elated-bun-abaf0d — catisma: arac/girdi_listesi.py,index.html
+- lab-teyit-1215-1 — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/kronoloji_sinir_halef_1923_2000.js
+- mac-hat-erken-amerika-1216 — catisma: data/d_sinirlar_erken_amerika.js
+- mac-sinir-dayanak-1215b — catisma: CELISKI-DEFTERI.md,data/d_sinirlar_1950.js
+- postit-316 — catisma: arac/girdi_listesi.py,index.html
+- mac-hat-erken-bati-1216 — catisma: data/d_sinirlar_erken_bati.js
+- postit-209 — catisma: data/kronoloji_sinir_antik_roma.js
+- hindistan-yer-dogrula-1209 — catisma: data/kronoloji_hindistan.js
+- emrelic-teyit-t1-1216-1 — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/kronoloji_sinir_halef_1923_2000.js
+- postit-314 — catisma: arac/girdi_listesi.py,data/yerlesimler_postit_314.js,index.html
+- postit-211 — catisma: data/kronoloji_sinir_antik_roma.js,data/yerlesimler.js
+- claude/nostalgic-merkle-051321 — catisma: CELISKI-DEFTERI.md,arac/girdi_listesi.py,index.html
+- emrelic-teyit-t1-1216-r — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/kronoloji_sinir_halef_1923_2000.js
+- emrelic-teyit-t1-1216-2 — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/kronoloji_sinir_halef_1923_2000.js
+- umit-bati-afrika-1221 — catisma: arac/girdi_listesi.py,index.html
+- postit-348 — catisma: arac/girdi_listesi.py,index.html
+- claude/agitated-wiles-e5f207 — catisma: data/paket_09.js,data/paket_kunye.json,index.html
+- claude/postit-afrika-a-1221-b8e67a — catisma: arac/girdi_listesi.py
+- claude/harita-2000-1214-8b935a — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/harita-2000-dalga2-54e55e — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- yeni-dunya-duzelt-1216-2 — catisma: data/ceviri_el_olay_07.js,data/ceviri_en_olay_04.js,data/ceviri_hi_olay_08.js,data/ceviri_pl_olay_04.js,data/ceviri_sw_olay_04.js,data/kronoloji_cok_d
+- claude/harita-dalga1-1215-698bde — catisma: CELISKI-DEFTERI.md,arac/cshapes_eslesme.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,denetim/HARITA-CSHAPES-ESLEME-1215.tsv,index.html,j
+- lab-hakem-1215 — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/kronoloji_cok_ms1_1000_ortadogu.js,data/kronoloji_cok_once1281_iran.js,data/kronoloji_cok_once1281_ortadogu.
+- postit-323 — ceviri: 2 olay (Bozcaada/Imroz 1923) + 1 arayuz metni 28 dilde eksik
+- ek-okuma-onem-roma-1214 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/harita-dalga0-mac-1215-823e4e — catisma: CELISKI-DEFTERI.md,arac/cshapes_eslesme.py,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,denetim/HARITA-CSHAPES-ESL
+- claude/harita-dalga1-hat-mac-1215-a67c29 — catisma: CELISKI-DEFTERI.md,arac/cshapes_eslesme.py,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,denetim/HARITA-CSHAPES-ESL
+- lab-altigun-kaynak-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/devletler.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- harita-geriye-umit-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/devletler.js,denetim/EK-OKUMA-KAPSAM-1212.md,denetim/GUN-DENETIMI-1971-2000-T
+- yeni-dunya-1216-13 — catisma: CELISKI-DEFTERI.md,data/kronoloji_cok_dogu_500_1281.js,data/kronoloji_cok_ms1_1000_ortadogu.js,data/kronoloji_iran.js,data/kronoloji_sinir_asya_zincir
+- tuva-cukotka-1221 — catisma: CELISKI-DEFTERI.md,arac/girdi_listesi.py,data/paket_kunye.json,index.html
+- claude/ek-okuma-kultur-1214-9665f0 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_kultur_1214.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-ulasim-1214-24f1cb — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_ulasim_1214.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-harp-1214-6b267d — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-kirilma-1214-2149e6 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_kirilma_1214.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-bulus-1214-55abbd — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-ekonomi-1214-239074 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- yeni-dunya-umit-1216-5 — catisma: data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronoloji_cok_once1281_avrupa.js,data/kronoloji_cok_once1281_iran.js,d
+- claude/ek-okuma-ideoloji-1214-eeb3cf — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_sistem_1214_b.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-tartismali-1214-94f961 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- claude/ek-okuma-ilginc-1214-92f8f8 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_ilginc_1214_a.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- emrelic-harita-1215-D4D5-hat — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- lab-d8-dayanak-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- emrelic-harita-1215-D2D3 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- havva-gb-tur-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- kasa-kapi-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_onem_abbasi_1214.js,data/ekokuma_onem_bizans_1214.js,data/ekokuma_one
+- claude/ek-okuma-devrim-1214-14ec18 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_devrim_a_1214.js,data/ekokuma_devrim_b_1214.js,denetim/EK-OKUMA-KAPSA
+- claude/ek-okuma-hata-1214-76da2e — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,denetim/EK-OKUMA-KAPSAM-1212.md,index.html,js/app.js
+- harita-geri-d6-d7-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,data/d_si
+- umit-altigun-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/devletler.js,data/kronoloji_arabistan.js,data/kronoloji_cok_ms1_1000_asya.js,
+- yeni-dunya-umit-1216-6 — catisma: data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronoloji_cok_once1281_avrupa.js,data/kronoloji_cok_once1281_iran.js,d
+- lab-aday-ornek-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- umit-hakem-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/devletler.js,data/kronoloji_arabistan.js,data/kronoloji_cok_ms1_1000_asya.js,
+- umit-kart-1216-1 — catisma: data/ekokuma_tartisma_1216u1.js,data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronoloji_cok_once1281_avrupa.js,data/
+- emrelic-ek-okuma-aday-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- emrelic-tartisma-1215 — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_2000.js,denetim/E
+- umit-kart-1216-2 — catisma: data/ekokuma_tartisma_1216u1.js,data/ekokuma_tartisma_1216u2.js,data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronol
+- yeni-dunya-umit-1216-7 — catisma: data/ekokuma_tartisma_1216u1.js,data/ekokuma_tartisma_1216u2.js,data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronol
+- yeni-dunya-umit-1216-8 — catisma: data/ekokuma_tartisma_1216u1.js,data/ekokuma_tartisma_1216u2.js,data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronol
+- yeni-dunya-umit-1216-9 — catisma: data/ekokuma_tartisma_1216u1.js,data/ekokuma_tartisma_1216u2.js,data/kronoloji_cok_ms1_1000_asya.js,data/kronoloji_cok_once1281_anadolu.js,data/kronol
+- umit-kart-1216-3 — catisma: data/ekokuma_tartisma_1216u1.js,data/ekokuma_tartisma_1216u2.js,data/ekokuma_tartisma_1216u3.js,data/ekokuma_tartisma_1216u5.js,data/kronoloji_cok_ms1
+- kasa-kapi-1215c — catisma: CELISKI-DEFTERI.md,arac/cshapes_eslesme.py,arac/denetle_yayin.py,arac/harita_kesit_hat.py,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinir
+- havva-taninma-1218 — catisma: VERI-YAPISI.md,arac/denetle.py,data/ceviri_dizin.js,data/devletler.js,js/app.js
+- havva-hakem-1217 — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/ekokuma_d1_osm_b3_1212.js,data/ekokuma_savas_d2_1214.js,data/kronoloji_anadolu.js,data/kronoloji_cok_dogu_50
+- havva-hakem2-1217 — catisma: CELISKI-DEFTERI.md,data/devletler.js,data/ekokuma_d1_osm_b3_1212.js,data/ekokuma_savas_d2_1214.js,data/kronoloji_anadolu.js,data/kronoloji_cok_dogu_50
+- havva-p6-v2-1217 — catisma: CELISKI-DEFTERI.md,data/ceviri_dizin.js,data/ekokuma_ingiltere_imp.js,data/ekokuma_iran_f.js,data/ekokuma_savas_d1_1214.js,data/ekokuma_teknoloji.js,d
+- kasa-kapi-1215h — catisma: CELISKI-DEFTERI.md,arac/denetle_yayin.py,data/ceviri_dizin.js,data/d_sinirlar_1938.js,data/d_sinirlar_1950.js,data/d_sinirlar_avrupa_bati.js,data/d_si
+- umit-kart-1216-r3 — catisma: data/ekokuma_antlasma6.js,data/ekokuma_celali.js,data/ekokuma_d1_osm_a_1212.js,data/ekokuma_dev_venedik_05.js,data/ekokuma_fransa_b.js,data/ekokuma_ho
+- umit-teyit2-1216-1 — catisma: data/ekokuma_antlasma6.js,data/ekokuma_celali.js,data/ekokuma_dev_venedik_05.js,data/ekokuma_fransa_b.js,data/ekokuma_hollanda_1214.js,data/ekokuma_ir
+- umit-teyit2-1216-r2 — catisma: data/ekokuma_antlasma6.js,data/ekokuma_celali.js,data/ekokuma_d1_osm_a_1212.js,data/ekokuma_dev_venedik_05.js,data/ekokuma_fransa_b.js,data/ekokuma_ho
+- umit-kart2-1216-1 — catisma: data/ekokuma_antlasma6.js,data/ekokuma_celali.js,data/ekokuma_d1_osm_a_1212.js,data/ekokuma_dev_venedik_05.js,data/ekokuma_fransa_b.js,data/ekokuma_ho
+- emrelic-toprak-1217-2 — catisma: data/kronoloji_amerika_a.js,data/kronoloji_anadolu.js,data/kronoloji_arabistan.js,data/kronoloji_balkan.js,data/kronoloji_cok_antik_frigya.js,data/kro
+- emrelic-duzelt-1216-2-r4 — catisma: CELISKI-DEFTERI.md,data/ceviri_es_olay_02.js,data/ceviri_nl_olay_02.js,data/ekokuma_1806.js,data/ekokuma_edebiyat.js,data/ekokuma_fransa_c.js,data/eko
+- emrelic-duzelt-1216-2-r3 — catisma: CELISKI-DEFTERI.md,data/ceviri_es_olay_02.js,data/ceviri_nl_olay_02.js,data/ekokuma_1806.js,data/ekokuma_edebiyat.js,data/ekokuma_fransa_c.js,data/eko
+- emrelic-duzelt-1216-2-r — catisma: CELISKI-DEFTERI.md,data/ceviri_es_olay_02.js,data/ceviri_nl_olay_02.js,data/ekokuma_1806.js,data/ekokuma_amerika_ek.js,data/ekokuma_antlasma4.js,data/
+- emrelic-teyit-1216-4 — catisma: CELISKI-DEFTERI.md,data/ceviri_es_olay_02.js,data/ceviri_nl_olay_02.js,data/ekokuma_1806.js,data/ekokuma_amerika_ek.js,data/ekokuma_antlasma4.js,data/
+- havva-hakem3-1217 — catisma: CELISKI-DEFTERI.md,data/ceviri_ar_olay_04.js,data/ceviri_ar_olay_07.js,data/ceviri_ar_olay_08.js,data/ceviri_az_olay_03.js,data/ceviri_az_olay_05.js,d
+- kasa-kapi-1215-damgali — catisma: CELISKI-DEFTERI.md,arac/harita2000_pilot.py,data/d_sinirlar_2000.js,data/ekokuma_onem_abbasi_1214.js,data/ekokuma_onem_bizans_1214.js,data/ekokuma_one
+- claude/devletsiz-main-1217 — catisma: arac/devletsiz_olc.js,data/kronoloji_amerika_a.js,data/kronoloji_amerika_b.js,data/kronoloji_anadolu.js,data/kronoloji_arabistan.js,data/kronoloji_bal
+- claude/kosu-1216-de259e — catisma: arac/denetle.py,data/altlik.js,data/bolge_pencere.js,data/bolgeler.js,data/devirler.js,data/devlet_harita_ust.js,data/devlet_parca_on.js,data/devlet_p
