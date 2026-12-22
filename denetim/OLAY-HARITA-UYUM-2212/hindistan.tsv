@@ -1,0 +1,218 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+KRONOLOJI_SINIR_ASYA[2]	m-008053	1318-01-01	yadava	yikilis	degisim	-268582	0	0	ad:Devagiri (Devletâbâd)	UYUMLU	yadava: bitti
+KRONOLOJI_SINIR_ASYA[3]	m-008101	1323-01-01	kakatiya	yikilis	degisim	-226847	0		yok	UYUMLU	kakatiya: bitti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ASYA[4]	m-008247	1336-01-01	vijayanagara	kurulus	degisim	41405	0	0	ad:Vijayanagara (Hampi)	UYUMLU	vijayanagara: başladı
+KRONOLOJI_SINIR_ASYA[5]	m-008296	1340-01-01	bengal-sultanligi	kurulus	degisim	190457	0	0	ad:Gaur (Lakhnautî)	UYUMLU	bengal-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA[9]	m-008664	1370-01-01	farukiler	kurulus	degisim	29196	0	0	ad:Asîrgarh	UYUMLU	farukiler: başladı
+KRONOLOJI_SINIR_ASYA[10]	m-008972	1394-01-01	cavnpur-sultanligi	kurulus	degisim	168185	0	0	ad:Cavnpur (Jaunpur)	UYUMLU	cavnpur-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA[32]	m-011394	1562-01-01	malva-sultanligi	yikilis	degisim	0			ad:Mandu (Mândû)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (malva-sultanligi,babur-imparatorlugu)
+KRONOLOJI_SINIR_ASYA[34]	m-011482	1568-01-01	orissa	yikilis	degisim	-62885	0	0	ad:Kattak (Cuttack)	UYUMLU	orissa: bitti
+KRONOLOJI_SINIR_ASYA[44]	m-014796	1816-03-04	ingiliz-hindistani	antlasma	degisim	-456	0	1147	ad:Leh (Ladakh)	UYUMSUZ	ingiliz-hindistani: değişim olay yerinden 1147 km uzakta
+KRONOLOJI_SINIR_ASYA[45]	m-014797	1816-03-04	ingiliz-hindistani	antlasma	degisim	446	0	34	ad:Katmandu	UYUMLU	nepal: gövde değişti
+KRONOLOJI_SINIR_ASYA[49]	m-015703	1860-08-13	hollanda-dogu-hint	antlasma	degisim	23470	10	1	ad:Dili	UYUMLU (±10 gün)	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[51]	m-015717	1860-11-01	ingiliz-hindistani	antlasma	degisim	0			ad:Gorakhpûr	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,nepal)
+KRONOLOJI_SINIR_ASYA[55]	m-015911	1868-07-03	siyam-chakri	antlasma	degisim	-2364	0	521	ad:Moulmein (Mawlamyine)	UYUMSUZ	siyam-chakri: değişim olay yerinden 521 km uzakta
+KRONOLOJI_SINIR_ASYA[57]	m-016069	1875-01-07	ingiliz-hindistani	antlasma	degisim	18906	0	99	ad:Katmandu	UYUMLU	nepal: gövde değişti
+KRONOLOJI_SINIR_ASYA[64]	m-016418	1890-08-27	ingiliz-hindistani	antlasma	degisim	0			ad:Katmandu	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,tibet-ganden-phodrang)
+KRONOLOJI_SINIR_ASYA[65]	m-016438	1891-06-20	hollanda-dogu-hint	antlasma	degisim	9993	0	74	ad:Tawau kıyısı (bölge)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[66]	m-016439	1891-06-20	hollanda-dogu-hint	antlasma	degisim	-10549	0	14	ad:Kuching (Sarawak)	UYUMLU	sarawak-brooke: gövde değişti
+KRONOLOJI_SINIR_ASYA[68]	m-016465	1893-11-12	afganistan	antlasma	degisim	-2416	0	79	ad:Kâbil	UYUMLU	afganistan: gövde değişti
+KRONOLOJI_SINIR_ASYA[70]	m-016480	1894-08-23	ingiliz-hindistani	antlasma	degisim	0			ad:Bhamo	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (ingiliz-hindistani,qing-hanedani)
+KRONOLOJI_SINIR_ASYA[71]	m-016481	1894-10-17	siyam-chakri	antlasma	degisim	874	0	42	ad:Chiang Rai	UYUMLU	siyam-chakri: gövde değişti
+KRONOLOJI_SINIR_ASYA[75]	m-016509	1896-01-15	ingiliz-hindistani	antlasma	degisim	-216	0	71	ad:Kengtung	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[77]	m-016543	1897-06-05	ingiliz-hindistani	antlasma	degisim	-1133	0	33	ad:Bhamo	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_ASYA[83]	m-016737	1908-08-29	hollanda-dogu-hint	antlasma	degisim	-5781	0	1	ad:Dili	UYUMLU	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[87]	m-016945	1914-06-25	hollanda-dogu-hint	antlasma	degisim	-725	0	90	ad:Kupang	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[91]	m-017089	1915-09-28	hollanda-dogu-hint	antlasma	degisim	21288	-2	2113	ad:Tawau kıyısı (bölge)	UYUMSUZ	ingiltere: değişim olay yerinden 2113 km uzakta
+KRONOLOJI_SINIR_ASYA[92]	m-017154	1916-08-17	hollanda-dogu-hint	antlasma	degisim	0			ad:Kupang	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda-dogu-hint,portekiz)
+KRONOLOJI_SINIR_ASYA[93]	m-017488	1919-08-08	afganistan	antlasma	degisim	0			ad:Peşâver	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (afganistan,ingiliz-hindistani)
+KRONOLOJI_SINIR_ASYA[95]	m-017684	1922-02-06	afganistan	antlasma	degisim	0			ad:Peşâver	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (afganistan,ingiliz-hindistani)
+KRONOLOJI_SINIR_ASYA[97]	m-012763	1675-01-01	maratha	toprak-kazanc	artis	21830	0	0	ad:Kolhapûr	UYUMLU	maratha: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[4]	m-011843	1593-03-17	portekiz-seylani	son	degisim	10273	0	0	ad:Sitavaka (Avissawella)	UYUMLU	portekiz-seylani: başladı
+KRONOLOJI_SINIR_NOKTA3[5]	m-011901	1597-05-27	portekiz-seylani	antlasma	degisim	-94	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	portekiz-seylani: gövde değişti
+KRONOLOJI_SINIR_NOKTA3[6]	m-012579	1656-05-12	hollanda-seylani	savas	degisim	10179	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	hollanda-seylani: başladı
+KRONOLOJI_SINIR_NOKTA3[10]	m-014279	1796-02-15	ingiliz-seylan	savas	degisim	10179	0	11	ad:Kotte (Sri Jayawardenapura Kot	UYUMLU	ingiliz-seylan: başladı
+KRONOLOJI_SINIR_NOKTA2[6]	m-006435	1205-01-01	gurlu	toprak-kazanc	artis	-44030	0	151	ad:Nadia (Navadvipa/Nabadwip)	UYUMSUZ	gurlu: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_NOKTA2[7]	m-006472	1206-03-15	delhi-sultanligi	son	degisim	40544	0	0	ad:Nadia (Navadvipa/Nabadwip)	UYUMLU	delhi-sultanligi: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[16]	m-008274	1338-01-01	bengal-sultanligi	isyan	degisim	0			ad:Nadia (Navadvipa/Nabadwip)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (bengal-sultanligi,delhi-sultanligi)
+KRONOLOJI_SINIR_NOKTA2[26]	m-015632	1857-09-21	ingiliz-hindistani	toprak-kayip	azalis	-30048	0	614	ad:Delhi	UYUMSUZ	babur-imparatorlugu: değişim olay yerinden 614 km uzakta
+KRONOLOJI_SINIR_NOKTA2[27]	m-011612	1576-07-12	babur-imparatorlugu	toprak-kazanc	artis	127774	0	21	ad:Nadia (Navadvipa/Nabadwip)	UYUMLU	babur-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[38]	m-013263	1717-01-01	bengal-nevabligi	siyaset	degisim	243416	0	0	ad:Nadia (Navadvipa/Nabadwip)	UYUMLU	bengal-nevabligi: başladı
+KRONOLOJI_SINIR_NOKTA2[40]	m-013691	1757-06-23	ingiliz-hindistani	savas	degisim	248412	0	0	ad:Nadia (Navadvipa/Nabadwip)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[55]	m-015556	1853-12-11	ingiliz-hindistani	toprak-kazanc	artis	95923	0	0	ad:Chanda (Chandrapur)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[85]	m-018555	1948-03-12	hindistan-cumhuriyeti	birlesme	degisim	15877	6	129	ad:Orchha (Orcha)	UYUMLU (±6 gün)	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[86]	m-018557	1948-03-27	pakistan	toprak-kazanc	artis	42836	0	0	ad:Kalat (Kelat)	UYUMLU	pakistan: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[88]	m-018748	1975-05-16	hindistan-cumhuriyeti	birlesme	degisim	6994	0	0	ad:Gangtok	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[0]	m-004165	1006-01-01	gazneli	toprak-kazanc	artis	57041	0	0	ad:Multan	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[2]	m-004259	1017-05-30	gazneli	toprak-kazanc	artis	68232	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[5]	m-004490	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	123250	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[18]	m-005978	1175-07-22	gurlu	toprak-kazanc	artis	0			ad:Multan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (gurlu,gazneli)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[27]	m-006626	1218-01-01	mogol-imparatorlugu	toprak-kazanc	artis	150997	0	0	ad:Kaşgar	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[28]	m-006669	1220-02-10	mogol-imparatorlugu	toprak-kazanc	artis	86801	0	0	ad:Buhara	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[29]	m-006676	1221-01-01	mogol-imparatorlugu	toprak-kazanc	artis	427120	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[32]	m-006765	1227-01-01	cagatay	toprak-kazanc	artis	457202	0	0	ad:Balasagun (Ak-Beşim)	UYUMLU	cagatay: başladı
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[33]	m-006798	1228-11-30	delhi-sultanligi	toprak-kazanc	artis	0			ad:Multan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (delhi-sultanligi,kabace)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[35]	m-006882	1234-01-01	mogol-imparatorlugu	toprak-kazanc	artis	27611	0	0	ad:Kaifeng	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[36]	m-007026	1242-01-01	altinorda	toprak-kazanc	artis	731001	0	0	ad:Köhne Ürgenç (Gürgenç)	UYUMLU	altinorda: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[38]	m-007314	1260-01-01	cagatay	toprak-kazanc	artis	263852	0	0	ad:Buhara	UYUMLU	cagatay: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[39]	m-007315	1260-01-01	yuan-hanedani	toprak-kazanc	artis	-749973	0	0	ad:Kaifeng	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[49]	m-018498	1945-09-05	endonezya-cumhuriyeti	siyaset	degisim	6201	0	0	ad:Yogyakarta	UYUMLU	endonezya-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[68]	m-018531	1947-08-14	pakistan	bolunme	degisim	444988	1	0	ad:Lahor	UYUMLU (±1 gün)	pakistan: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[69]	m-018532	1947-08-15	hindistan-cumhuriyeti	kurulus	degisim	2153149	0	0	ad:Delhi	UYUMLU	hindistan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[70]	m-018533	1947-08-15	hindistan-cumhuriyeti	toprak-kazanc	artis	2153149	0	0	ad:Bangalor	UYUMLU	hindistan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[71]	m-018534	1947-08-15	hindistan-cumhuriyeti	toprak-kazanc	artis	2153149	0	0	ad:Codhpûr (Jodhpur)	UYUMLU	hindistan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[75]	m-018541	1947-10-26	hindistan-cumhuriyeti	toprak-kazanc	artis	67198	0	0	ad:Srinagar (Keşmir)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[77]	m-018543	1947-11-09	hindistan-cumhuriyeti	toprak-kazanc	artis	27929	0	0	ad:Cûnâgadh	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[81]	m-018549	1948-01-04	myanmar-birmanya	kurulus	degisim	554660	0	0	ad:Rangun (Yangon)	UYUMLU	myanmar-birmanya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[83]	m-018552	1948-02-04	sri-lanka	kurulus	degisim	65413	0	0	ad:Kolombo	UYUMLU	sri-lanka: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[85]	m-018556	1948-03-18	hindistan-cumhuriyeti	birlesme	degisim	15877	0	0	ad:Bharatpûr	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[89]	m-018563	1948-05-28	hindistan-cumhuriyeti	birlesme	degisim	62539	0	0	ad:Gvalyar (Gwalior)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[90]	m-018564	1948-05-28	hindistan-cumhuriyeti	birlesme	degisim	62539	0	0	ad:İndor (Indore)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[93]	m-018569	1948-09-17	hindistan-cumhuriyeti	toprak-kayip	azalis	-188150	0	0	ad:Haydarâbâd (Dekken)	UYUMLU	haydarabad-nizam: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[95]	m-018573	1949-03-01	hindistan-cumhuriyeti	birlesme	degisim	21921	0	0	ad:Kolhapûr	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[97]	m-018575	1949-05-01	hindistan-cumhuriyeti	birlesme	degisim	5647	0	0	ad:Baroda (Vadodara)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[101]	m-018579	1949-07-01	hindistan-cumhuriyeti	birlesme	degisim	9624	0	0	ad:Trivandrum (Thiruvananthapuram	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[105]	m-018585	1949-10-15	hindistan-cumhuriyeti	birlesme	degisim	73990	0	0	ad:İmphâl (Manipûr)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[106]	m-018588	1949-12-27	endonezya-cumhuriyeti	antlasma	degisim	1137080	0	0	ad:Batavia (Cakarta)	UYUMLU	endonezya-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[109]	m-018593	1950-05-02	hindistan-cumhuriyeti	toprak-kayip	azalis	0	0		ad:Çandernagor	UYUMSUZ	hindistan-cumhuriyeti: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HALEF_1923_2000[121]	m-018611	1954-11-01	hindistan-cumhuriyeti	toprak-kayip	azalis	-2732	0	0	ad:Pondişeri	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[123]	m-018616	1955-10-14	pakistan	birlesme	degisim	42815	0	0	ad:Bahâvelpûr	UYUMLU	pakistan: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[127]	m-018626	1956-11-01	hindistan-cumhuriyeti	birlesme	degisim	52502	0	0	ad:Bhopâl	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[168]	m-018674	1961-12-19	hindistan-cumhuriyeti	isgal	degisim	21156	0	0	ad:Goa	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[222]	m-018734	1971-12-16	banglades	bolunme	degisim	51392	0	0	ad:Dakka (Dhaka)	UYUMLU	banglades: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[20]	m-007027	1242-01-01	altinorda	toprak-kazanc	artis	731001	0	0	ad:Bulgar (Bolgar)	UYUMLU	altinorda: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[34]	m-006892	1235-01-01	mogol-imparatorlugu	toprak-kazanc	artis	43600	0	0	ad:Gence	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[53]	m-004362	1029-09-13	gazneli	toprak-kazanc	artis	14622	0	0	ad:Zencan	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[54]	m-004455	1040-01-01	buyuk-selcuklu	toprak-kazanc	artis	14762	0	0	ad:Zencan	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[68]	m-004464	1040-09-11	buyuk-selcuklu	toprak-kazanc	artis	96519	0	0	ad:Zerenc (Sîstan)	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[203]	m-006593	1215-05-31	mogol-imparatorlugu	toprak-kazanc	artis	60804	0	0	ad:Pekin (Hanbalık)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[204]	m-007317	1260-01-01	yuan-hanedani	toprak-kazanc	artis	441372	0	78	ad:Datong, Hamhung, Karakurum, Li	UYUMLU	yuan-hanedani: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[206]	m-006640	1218-08-23	mogol-imparatorlugu	toprak-kazanc	artis	45823	0	80	ad:Datong, Taiyuan	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[211]	m-006858	1231-09-28	mogol-imparatorlugu	toprak-kazanc	artis	10477	0	0	ad:Xi'an (Chang'an)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[214]	m-006880	1233-07-17	mogol-imparatorlugu	toprak-kazanc	artis	29506	0	0	ad:Luoyang	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[223]	m-006775	1227-03-19	mogol-imparatorlugu	toprak-kazanc	artis	25151	0	0	ad:Xining	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[227]	m-007307	1259-01-09	mogol-imparatorlugu	toprak-kazanc	artis	25861	0	0	ad:Hamhung	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[231]	m-005932	1173-01-01	gurlu	toprak-kazanc	artis	67791	0	0	ad:Gazne	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[232]	m-006677	1221-01-01	mogol-imparatorlugu	toprak-kazanc	artis	427120	0	0	ad:Gazne	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[233]	m-007318	1260-01-01	cagatay	toprak-kazanc	artis	263852	0	0	ad:Gazne	UYUMLU	cagatay: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[238]	m-004140	1001-11-27	gazneli	toprak-kazanc	artis	33563	0	0	ad:Peşâver	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[239]	m-006003	1178-01-01	gurlu	toprak-kazanc	artis	34069	0	0	ad:Peşâver	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[242]	m-007251	1257-01-01	mogol-imparatorlugu	toprak-kazanc	artis	18368	0	0	ad:Yongchang (Baoshan)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[243]	m-007229	1256-01-01	mogol-imparatorlugu	toprak-kazanc	artis	-263178	0	0	ad:Lin'an (Jianshui)	UYUMSUZ	mogol-imparatorlugu: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ONCE1281_GERIYE[273]	m-006653	1220-01-01	mogol-imparatorlugu	toprak-kazanc	artis	228655	0	0	ad:Termez	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[274]	m-007319	1260-01-01	mogol-imparatorlugu	toprak-kayip	azalis	-749973	0	0	ad:Termez	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[283]	m-007049	1243-07-01	mogol-imparatorlugu	toprak-kazanc	artis	15272	0	0	ad:Ahlat	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[284]	m-007230	1256-01-01	ilhanli	toprak-kazanc	artis	301148	0	0	ad:Ahlat	UYUMLU	ilhanli: başladı
+KRONOLOJI_SINIR_ONCE1281_GERIYE[311]	m-005672	1149-01-01	gurlu	toprak-kazanc	artis	75562	0	0	ad:Büst	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_ONCE1281_GERIYE[394]	m-013692	1757-06-23	ingiliz-hindistani	toprak-kazanc	artis	248412	0		yok	UYUMLU	ingiliz-hindistani: gövde değişti (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[395]	m-018535	1947-08-15	hindistan-cumhuriyeti	toprak-kazanc	artis	2153149	0		yok	UYUMLU	hindistan-cumhuriyeti: başladı (yakınlık ölçülmedi: olay yeri koordinatı yok)
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[10]	m-000703	-0323-01-01	maurya	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[33]	m-000871	-0186-01-01	sunga	toprak-kazanc	artis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[38]	m-000997	-0029-01-01	satavahana	toprak-kayip	azalis					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[39]	m-000998	-0029-01-01	satavahana	kurulus	degisim					ÖLÇÜLEMEDİ	tarih okunamadı/MÖ
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[45]	m-001200	0225-01-01	satavahana	toprak-kayip	azalis	-83384	0	0	ad:Pratishthana (Paithan)	UYUMLU	satavahana: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[47]	m-001215	0250-01-01	kusan	toprak-kayip	azalis	-32899	0	0	ad:Peşâver	UYUMLU	kusan: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[57]	m-001421	0398-01-01	gupta	toprak-kayip	azalis	-82214	0	0	ad:Uccayn (Ujjain)	UYUMLU	sakalar-bati-satraplar: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[83]	m-003061	0855-01-01	utpala-kesmir	toprak-kayip	azalis	-26809	0	0	ad:Srinagar (Keşmir)	UYUMLU	karkota: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[84]	m-003245	0893-01-01	cola	toprak-kazanc	artis	48519	0	0	ad:Kançipuram (Kanchipuram)	UYUMLU	cola: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[86]	m-003464	0920-01-01	cola	toprak-kayip	azalis	-52850	0	0	ad:Madurai	UYUMLU	pandya-1: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[109]	m-006627	1218-01-01	mogol-imparatorlugu	toprak-kayip	azalis	-4104	0	0	ad:Balasagun (Ak-Beşim)	UYUMLU	kuclug-karahitay: bitti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[110]	m-007934	1305-01-01	delhi-sultanligi	toprak-kayip	azalis	50864	0	19	ad:Dhâr	UYUMSUZ	delhi-sultanligi: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ASYA3_1024[23]	m-001427	0401-01-01	gupta	toprak-kazanc	artis	0			ad:Uccayn (Ujjain)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sakalar-bati-satraplar)
+KRONOLOJI_SINIR_DOGU_500_1281[25]	m-003319	0902-01-01	utpala-kesmir	toprak-kayip	azalis	-50829	0	0	ad:Siyâlkot	UYUMLU	utpala-kesmir: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[65]	m-006766	1227-01-01	cagatay	toprak-kazanc	artis	457202	0	0	ad:Karaşar (Yanqi)	UYUMLU	cagatay: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[66]	m-007207	1254-01-02	mogol-imparatorlugu	toprak-kazanc	artis	22102	0	0	ad:Dali	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[100]	m-001732	0550-01-01	maukhari	toprak-kazanc	artis	42939	0	0	ad:Kannauc	UYUMLU	maukhari: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[122]	m-006364	1204-01-01	gurlu	toprak-kazanc	artis	37229	0	0	ad:Gaur (Lakhnautî)	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[124]	m-006655	1220-01-01	mogol-imparatorlugu	toprak-kazanc	artis	228655	0	0	ad:Andican	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[147]	m-003194	0883-01-01	utpala-kesmir	toprak-kazanc	artis	50829	0	0	ad:Siyâlkot	UYUMLU	utpala-kesmir: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[149]	m-004210	1013-01-01	gazneli	toprak-kazanc	artis	79909	0	0	ad:Siyâlkot	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[150]	m-006100	1185-01-01	gurlu	toprak-kazanc	artis	31941	0	0	ad:Siyâlkot	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[151]	m-006463	1206-01-01	delhi-sultanligi	toprak-kazanc	artis	292694	0	0	ad:Kannauc	UYUMLU	delhi-sultanligi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[153]	m-006465	1206-01-01	mogol-imparatorlugu	toprak-kazanc	artis	8077	0	0	ad:Karakurum	UYUMLU	mogol-imparatorlugu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[156]	m-006512	1210-01-01	parihara-gwalior	toprak-kayip	azalis	32059	0	0	ad:Gvalyar (Gwalior)	UYUMLU	parihara-gwalior: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[159]	m-006846	1231-01-01	delhi-sultanligi	toprak-kazanc	artis	-32059	0	0	ad:Gvalyar (Gwalior)	UYUMLU	parihara-gwalior: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[160]	m-006914	1236-01-01	parihara-gwalior	toprak-kayip	azalis	32059	0	0	ad:Gvalyar (Gwalior)	UYUMLU	parihara-gwalior: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[161]	m-006915	1236-01-01	mogol-imparatorlugu	toprak-kazanc	artis	80783	0	0	ad:Bulgar (Bolgar)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[162]	m-007271	1258-01-01	delhi-sultanligi	toprak-kazanc	artis	-32059	0	0	ad:Gvalyar (Gwalior)	UYUMLU	parihara-gwalior: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[181]	m-004738	1070-01-01	polonnaruwa	toprak-kazanc	artis	19647	0	0	ad:Polonnaruwa	UYUMLU	polonnaruwa: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[188]	m-006328	1201-01-01	nepal	toprak-kazanc	artis	14366	0	0	ad:Katmandu	UYUMLU	nepal: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[192]	m-005683	1150-01-01	sena	toprak-kazanc	artis	28817	0	136	ad:Gaur (Lakhnautî)	UYUMLU	sena: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[194]	m-006131	1186-01-01	gurlu	toprak-kazanc	artis	47942	0	0	ad:Lahor	UYUMLU	gurlu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[195]	m-006751	1226-01-01	mogol-imparatorlugu	toprak-kazanc	artis	0			ad:Zhangye (Ganzhou)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (mogol-imparatorlugu,bati-xia)
+KRONOLOJI_SINIR_DOGU_500_1281[197]	m-007321	1260-01-01	deva-samatata	toprak-kazanc	artis	28688	0	0	ad:Dakka (Dhaka)	UYUMLU	deva-samatata: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[198]	m-007322	1260-01-01	cagatay	toprak-kazanc	artis	263852	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	cagatay: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[221]	m-004092	0999-05-16	gazneli	toprak-kazanc	artis	275355	0	0	ad:Belh	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[222]	m-004462	1040-05-23	buyuk-selcuklu	toprak-kazanc	artis	475633	0	0	ad:Herat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[225]	m-005763	1157-01-01	gazneli-lahor	toprak-kayip	azalis	-25680	0	53	ad:Gazne	UYUMSUZ	gazneli: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_DOGU_500_1281[228]	m-004448	1038-05-09	buyuk-selcuklu	toprak-kazanc	artis	153364	0	0	ad:Serahs	UYUMLU	buyuk-selcuklu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[230]	m-004468	1041-01-01	gazneli	toprak-kazanc	artis	93877	0	0	ad:Herat	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[285]	m-006859	1231-10-10	mogol-imparatorlugu	toprak-kazanc	artis	10477	-12	0	ad:Xi'an (Chang'an)	UYUMLU (±12 gün)	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[288]	m-006887	1234-02-09	mogol-imparatorlugu	toprak-kazanc	artis	0			ad:Taiyuan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (mogol-imparatorlugu,jin-hanedani)
+KRONOLOJI_SINIR_DOGU_500_1281[290]	m-006748	1225-05-09	mogol-imparatorlugu	toprak-kazanc	artis	37757	0	0	ad:Zhengding	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[291]	m-006931	1236-10-31	mogol-imparatorlugu	toprak-kazanc	artis	37724	0	0	ad:Çengdu (Chengdu)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[299]	m-006612	1216-11-11	mogol-imparatorlugu	toprak-kazanc	artis	-69462	0	0	ad:Liaoyang	UYUMLU	dongxia: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[303]	m-006968	1239-01-01	mogol-imparatorlugu	toprak-kazanc	artis	311139	0	0	ad:Astrahan	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[304]	m-007029	1242-01-01	altinorda	toprak-kazanc	artis	731001	0	0	ad:Astrahan	UYUMLU	altinorda: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[306]	m-004491	1043-01-01	buyuk-selcuklu	toprak-kazanc	artis	123250	0	0	ad:Belh	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[312]	m-003815	0963-01-12	gazneli	toprak-kazanc	artis	67033	0	0	ad:Bâmiyan	UYUMLU	gazneli: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[313]	m-005621	1145-06-24	gurlu	toprak-kazanc	artis	23876	0	0	ad:Bâmiyan	UYUMLU	gurlu: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[314]	m-006698	1221-11-26	mogol-imparatorlugu	toprak-kazanc	artis	49045	0	0	ad:Bâmiyan	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[319]	m-006671	1220-03-01	mogol-imparatorlugu	toprak-kazanc	artis	86801	-20	127	ad:Cizzah	UYUMLU (±20 gün)	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[322]	m-004681	1064-01-01	buyuk-selcuklu	toprak-kazanc	artis	78164	0	0	ad:Herat	UYUMLU	buyuk-selcuklu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[325]	m-006628	1218-01-01	mogol-imparatorlugu	toprak-kazanc	artis	150997	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[327]	m-003996	0986-05-13	gazneli	toprak-kazanc	artis	24604	0	0	ad:Kâbil	UYUMLU	gazneli: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[331]	m-006496	1209-01-01	mogol-imparatorlugu	toprak-kazanc	artis	150494	0	0	ad:Karaşar (Yanqi)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[342]	m-006564	1213-12-30	mogol-imparatorlugu	toprak-kazanc	artis	47957	0	0	ad:Leshou (Xianxian)	UYUMLU	mogol-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[343]	m-007345	1260-05-05	yuan-hanedani	toprak-kazanc	artis	48000	0	0	ad:Leshou (Xianxian)	UYUMLU	yuan-hanedani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[355]	m-008453	1350-01-01	delhi-sultanligi	toprak-kayip	azalis	-9347	0	0	ad:Thane	UYUMLU	delhi-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[360]	m-007832	1297-01-01	delhi-sultanligi	toprak-kazanc	artis	27564	0	0	ad:Wadhwan (Vardhamana)	UYUMLU	delhi-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[363]	m-016344	1886-01-01	ingiliz-burma	toprak-kazanc	artis	2359	0	7	ad:Halin (Hanlin)	UYUMLU	ingiliz-burma: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[364]	m-018550	1948-01-04	myanmar-birmanya	toprak-kazanc	artis	554660	0	0	ad:Halin (Hanlin)	UYUMLU	myanmar-birmanya: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[370]	m-008391	1347-01-01	vijayanagara	toprak-kazanc	artis	30912	0	0	ad:Banavasi	UYUMLU	vijayanagara: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[371]	m-011428	1565-01-01	nayak-devletleri	toprak-kazanc	artis	30946	0	0	ad:Banavasi	UYUMLU	nayak-devletleri: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[373]	m-014361	1799-01-01	ingiliz-hindistani	toprak-kazanc	artis	27750	0	0	ad:Banavasi	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[374]	m-018536	1947-08-15	hindistan-cumhuriyeti	toprak-kazanc	artis	2153149	0	0	ad:Banavasi	UYUMLU	hindistan-cumhuriyeti: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[375]	m-018559	1948-04-15	hindistan-cumhuriyeti	toprak-kazanc	artis	5046	0	0	ad:Chamba	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[376]	m-008054	1318-01-01	delhi-sultanligi	toprak-kazanc	artis	269951	0	0	ad:Kalyani (Basavakalyan)	UYUMLU	delhi-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[377]	m-008401	1347-08-03	behmeni	toprak-kazanc	artis	462667	0	0	ad:Kalyani (Basavakalyan)	UYUMLU	behmeni: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[380]	m-013374	1724-10-11	haydarabad-nizam	toprak-kazanc	artis	378247	0	0	ad:Kalyani (Basavakalyan)	UYUMLU	haydarabad-nizam: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[381]	m-018570	1948-09-17	hindistan-cumhuriyeti	toprak-kazanc	artis	194960	0	0	ad:Kalyani (Basavakalyan)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[382]	m-009452	1429-01-01	gucerat-sultanligi	toprak-kazanc	artis	8507	0	0	ad:Thane	UYUMLU	gucerat-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[383]	m-010929	1534-01-01	portekiz	toprak-kazanc	artis	-8536	0	0	ad:Thane	UYUMLU	gucerat-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[384]	m-013499	1737-04-01	maratha	toprak-kazanc	artis	9483	0	0	ad:Thane	UYUMLU	maratha: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[385]	m-013895	1774-12-28	ingiliz-hindistani	toprak-kazanc	artis	8545	0	0	ad:Thane	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[386]	m-009194	1407-01-01	gucerat-sultanligi	toprak-kazanc	artis	118172	0	0	ad:Wadhwan (Vardhamana)	UYUMLU	gucerat-sultanligi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[387]	m-011560	1572-11-20	babur-imparatorlugu	toprak-kazanc	artis	26642	0	0	ad:Wadhwan (Vardhamana)	UYUMLU	babur-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[388]	m-013129	1707-01-01	maratha	toprak-kazanc	artis	22822	0	0	ad:Wadhwan (Vardhamana)	UYUMLU	maratha: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[389]	m-014539	1807-01-01	ingiliz-hindistani	toprak-kazanc	artis	23780	0	0	ad:Wadhwan (Vardhamana)	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[390]	m-007854	1299-01-01	delhi-sultanligi	toprak-kazanc	artis	10003	0	0	ad:Dholka	UYUMLU	delhi-sultanligi: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[391]	m-013479	1736-01-01	maratha	toprak-kazanc	artis	3719	0	0	ad:Dholka	UYUMLU	maratha: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[392]	m-013563	1741-01-01	babur-imparatorlugu	toprak-kazanc	artis	3754	0	0	ad:Dholka	UYUMLU	babur-imparatorlugu: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[393]	m-013685	1757-01-01	maratha	toprak-kazanc	artis	3785	0	0	ad:Dholka	UYUMLU	maratha: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[394]	m-014443	1803-02-18	ingiliz-hindistani	toprak-kazanc	artis	3648	0	0	ad:Dholka	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[396]	m-014978	1826-02-24	ingiliz-hindistani	toprak-kazanc	artis	218961	0	0	ad:Sadiya	UYUMLU	ingiliz-hindistani: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[397]	m-010674	1518-01-01	seylan-sinhala	toprak-kayip	azalis	-14389	0	0	ad:Dambadeniya	UYUMLU	seylan-sinhala: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[398]	m-014765	1815-03-02	ingiliz-seylan	toprak-kazanc	artis	13852	0	0	ad:Dambadeniya	UYUMLU	ingiliz-seylan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[399]	m-018553	1948-02-04	sri-lanka	toprak-kazanc	artis	65413	0	0	ad:Dambadeniya	UYUMLU	sri-lanka: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[452]	m-006656	1220-01-01	seylan-sinhala	toprak-kazanc	artis	14505	0	0	ad:Dambadeniya	UYUMLU	seylan-sinhala: başladı
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[0]	m-012209	1622-01-01	hollanda-dogu-hint	isgal	degisim	55	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[1]	m-012226	1624-08-26	ming-hanedani	toprak-kayip	azalis	3984	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[2]	m-006969	1239-01-01	mogol-imparatorlugu	toprak-kayip	azalis	-283596	0	0	ad:Donets bozkırı	UYUMLU	kipcak: bitti
+KRONOLOJI_SINIR_ANTIK_BIZANS_KOMSU[6]	m-006680	1221-01-01	mogol-imparatorlugu	toprak-kayip	azalis	427120	0	0	ad:Hemedan	UYUMSUZ	mogol-imparatorlugu: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HINT_1115B[0]	m-007759	1290-06-13	delhi-halaci	kurulus	degisim				ad:Delhi	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HINT_1115B[1]	m-008088	1320-09-06	delhi-tugluk	kurulus	degisim				ad:Delhi	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HINT_1115B[2]	m-009284	1414-05-28	delhi-seyyid	kurulus	degisim				ad:Delhi	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HINT_1115B[3]	m-009686	1451-01-01	delhi-ludi	kurulus	degisim				ad:Delhi	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HINT_1115B[5]	m-018572	1949-01-01	hindistan-cumhuriyeti	son	degisim	32633	0	0	ad:Koç Bihar (Cooch Behar)	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[7]	m-018586	1949-10-15	hindistan-cumhuriyeti	son	degisim	73990	0	0	ad:Agartala	UYUMLU	hindistan-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[8]	m-011360	1559-02-02	portekiz-hindistani-goa	fetih	degisim	191	0	0	ad:Daman	UYUMLU	portekiz-hindistani-goa: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[9]	m-014809	1817-01-14	fransiz-hindistani	antlasma	degisim	113	0	0	ad:Karaikal (Karikal)	UYUMLU	fransiz-hindistani: başladı
+KRONOLOJI_SINIR_HINT_1115B[10]	m-014812	1817-02-22	fransiz-hindistani	antlasma	degisim	184	0	0	ad:Mahé	UYUMLU	fransiz-hindistani: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[11]	m-014813	1817-04-12	fransiz-hindistani	antlasma	degisim	314	0	0	ad:Yanam	UYUMLU	fransiz-hindistani: gövde değişti
+KRONOLOJI_SINIR_HINT_1115B[13]	m-015390	1845-02-22	ingiliz-hindistani	antlasma	degisim	-177	0	0	ad:Serampore, Tranquebar (Tharang	UYUMLU	danimarka-hindistani: gövde değişti
+OLAYLAR_ORTACAG_BOZKIR[13]	m-006994	1240-12-06	mogol-imparatorlugu	savas	degisim	-60263	0	0	ad:Kiev	UYUMLU	kiev-rusu: bitti
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[152]	m-006856	1236-01-01	mogol-imparatorlugu	toprak-kazanc	artis	80783	0	0	ad:Tiflis	UYUMLU	mogol-imparatorlugu: gövde değişti
+OLAYLAR_CINHINDI1115B[2]	m-009469	1430-01-01	arakan	siyaset	degisim	0			ad:Mrauk U (Arakan)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (arakan,bengal-sultanligi)
+OLAYLAR_CINHINDI1115B[4]	m-009806	1459-01-01	arakan	fetih	degisim	29592	0	1	ad:Çatgam (Chittagong)	UYUMLU	arakan: gövde değişti
+OLAYLAR_LAB19_2S_P2[1]	m-006979	1239-03-03	pereyaslavl-knezligi	son	degisim	-34136	0	0	ad:Pereyaslavl (Pereiaslav)	UYUMLU	pereyaslavl-knezligi: bitti
