@@ -13,7 +13,7 @@ Kaynaklar açılıp okundu: TDV (Mora, Anabolu, Navarin, Atina, Korfu, Koron, E�
 | 1690-01-11 | Morosini Lido'ya döndü | DBI | yazıldı |
 | 1693-05-26 | Morosini son sefere çıktı | DBI | yazıldı |
 | 1694-01-06 | Morosini Nauplia'da öldü | DBI | yazıldı |
-| 1715-11-11 | Ali Paşa Edirne'ye döndü | TDV Şehid Ali Paşa (özet; birebir alıntı doğrulanmadı) | yazıldı |
+| 1715-11-11 | Ali Paşa Edirne'ye döndü | TDV Şehid Ali Paşa — birebir alıntı koordinatör tarafından Mac'te okundu (9 Aralık 2026; V7b'de düşürülmüş, V7c'de yeniden yazıldı; hicrî yok) | yazıldı (V7c) |
 | 1718-06-05 | Pasarofça müzakereleri başladı | TDV Pasarofça | yazıldı |
 | 1718-06-16 | Venedik ilk görüşmesi | TDV Pasarofça | yazıldı |
 | 1684-03-05 Kutsal İttifak | mevcut(m-012845) | | mevcut |

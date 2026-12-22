@@ -71,9 +71,9 @@ window.KRONOLOJI_VENEDIK_MORA_1684_1718 = [
 
 { kimlik:"m-038883","toprak":true,  t:"1715-11-11", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Sadrazam Damad Ali Paşa Mora seferini bitirip Edirne'ye döndü", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Edirne",
   etiket:["askeri","konu-askeri"],
-  d:"Mora'yı, Anabolu'yu, Modon, Koron ve Navarin'i geri alan sadrazam Ali Paşa 11 Kasım 1715'te Edirne'ye döndü; Venedik'in Mora'daki otuz yıllık hâkimiyeti bitmişti.",
-  kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Şehid Ali Paşa» (islamansiklopedisi.org.tr/sehid-ali-pasa) — Ali Paşa'nın 11 Kasım 1715'te Edirne'ye dönüşü (madde metninin özeti; birebir alıntı doğrulanmadı) (bağlam: Gördüs, Anabolu, Argos, İnebahtı, Preveze, Modon-Koron-Navarin alındı)",
-  ic_not:"Tek akademik kaynak (TDV); Hicrî karşılık TDV'de yok. Gregoryen miladî gün olduğu gibi alındı. Mora seferinin hareket günü TDV'de verilmez, yazılmadı." },
+  d:"Mora'yı geri alan sadrazam Ali Paşa, kalelerin tahriri yapılıp muhafız ve defterdar tayin edildikten sonra 11 Kasım 1715'te Edirne'ye döndü; Mora fâtihi diye anıldı.",
+  kaynak:"AÇILDI/OKUNDU (koordinatör MACAIR 9 ARALIK, Mac tarayıcısı, 9 Aralık 2026): TDV İslâm Ansiklopedisi «Şehid Ali Paşa» (islamansiklopedisi.org.tr/sehid-ali-pasa) — «Tekrar tahriri yapılarak kalelere yeni muhafızlar ve bir defterdar tayin edilirken Mora fâtihi diye anılan Ali Paşa da Edirne’ye döndü (11 Kasım 1715).»",
+  ic_not:"Tek akademik kaynak (TDV). Hicrî karşılık o cümlede YOK (okunmadı). Gregoryen miladî gün TDV'den olduğu gibi alındı. Mora seferinin hareket günü TDV'de verilmez, yazılmadı. V7b'de özetten alındığı için düşürülmüş, birebir alıntı gelince V7c'de yeniden yazılmıştır." },
 
 { kimlik:"m-038884","toprak":false,  t:"1718-06-05", devlet:"osmanli", devletler:["osmanli","habsburg","venedik"], b:"Pasarofça barış görüşmeleri başladı", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis", yer_id:"Pasarofça",
   etiket:["siyaset","konu-diplomasi"],
