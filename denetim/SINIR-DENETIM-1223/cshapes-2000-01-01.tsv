@@ -1,0 +1,208 @@
+kesit	yerlesim	lon	lat	atlas_sahip	cshapes_ulke	gwcode	ulke_kunyesi	cogunluk	sinira_km	durum	dosya
+2000-01-01	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	United States of America	2	abd	226/228	0.05	YABANCI+SINIRDA<2km	yerlesimler_kamerika.js
+2000-01-01	Narva	28.19	59.377	estonya-cumhuriyeti-yeniden	Russia (Soviet Union)	365	rusya-federasyonu	319/322	0.22	YABANCI+SINIRDA<2km	yerlesimler_ek11.js
+2000-01-01	Uluköy (Akçadam)	26.5307	41.3049	turkiye-cumhuriyeti	Greece	350	yunanistan-cumhuriyeti	102/103	0.26	YABANCI+SINIRDA<2km	yerlesimler_sinir_kuzey.js
+2000-01-01	San José de los Nuevos Icaguates	-75.25	-0.6	peru-cumhuriyeti	Ecuador	130	ekvador-cumhuriyeti	7/8	0.33	YABANCI+SINIRDA<2km	yerlesimler_gamerika.js
+2000-01-01	Buhodle	46.32	8.24	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	0.41	YABANCI+SINIRDA<2km	yerlesimler_h2_afrika.js
+2000-01-01	Seşeke (Sesheke)	24.3	-17.48	zambiya	Namibia	565	namibya	18/19	0.41	YABANCI+SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	Bukavu	28.86	-2.51	kongo-kinsasa	Rwanda	517	ruanda-cumhuriyeti	2/3	0.43	YABANCI+SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	Moloundou	15.2	2.03	kamerun	Congo	484	kongo-brazzaville	10/11	0.73	YABANCI+SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	Tornio	24.1436	65.8482	finlandiya	Sweden	380	isvec	33/34	0.86	YABANCI+SINIRDA<2km	yerlesimler_ek8.js
+2000-01-01	Leticia	-69.9406	-4.2153	kolombiya-cumhuriyeti	Brazil	140	brezilya-cumhuriyeti	131/132	1.13	YABANCI+SINIRDA<2km	yerlesimler_sahne1108.js
+2000-01-01	Vianden	6.209	49.935	luksemburg	German Federal Republic	260	almanya-birlesik	78/79	1.24	YABANCI+SINIRDA<2km	yerlesimler_a78_avrupa.js
+2000-01-01	Konstanz	9.175	47.66	almanya-birlesik	Switzerland	225	isvicre	14/15	1.51	YABANCI+SINIRDA<2km	yerlesimler_avrupa.js
+2000-01-01	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	United States of America	2	abd	226/228	1.65	YABANCI+SINIRDA<2km	yerlesimler_kamerika.js
+2000-01-01	Agarak	46.1946	38.8651	iran	Armenia	371	ermenistan-cumhuriyeti	16/17	1.97	YABANCI+SINIRDA<2km	yerlesimler_postit_309_331.js
+2000-01-01	Laredo	-99.507	27.506	abd	Mexico	70	meksika	72/73	2.52	YABANCI	yerlesimler_kamerika.js
+2000-01-01	Borama	43.183	9.936	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	3.7	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Zemo Roka (Yukarı Ruk)	44.118	42.575	guney-osetya	Georgia	372	gurcistan-cumhuriyeti	20/25	4.4	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Bosna Brod'u (Bosanski Brod)	17.988	45.138	bosna-hersek	Croatia	344	hirvatistan	46/47	5.25	YABANCI	yerlesimler_ek29.js
+2000-01-01	Kaçanik	21.2597	42.2317	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	9.23	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Gjakova (Đakovica)	20.4308	42.3803	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	9.76	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Tiraspol	29.611	46.837	transdinyester	Moldova	359	moldova	7/11	10.22	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Prizren	20.741	42.214	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	15.73	YABANCI	yerlesimler_ek_bosluk.js
+2000-01-01	Kvaisa	43.647	42.522	guney-osetya	Georgia	372	gurcistan-cumhuriyeti	20/25	16.95	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Tifariti	-10.559	26.159	sahra-arap-demokratik-cumhuriyeti	Morocco	600	fas-krallik	45/48	17.71	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Slobozia (Transdinyester)	29.709	46.728	transdinyester	Moldova	359	moldova	7/11	18.27	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Rîbnița (Rıbnitsa)	29.007	47.766	transdinyester	Moldova	359	moldova	7/11	18.49	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Ferizaj (Uroševac)	21.1553	42.3706	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	19.05	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Dubăsari (Dubossari)	29.162	47.266	transdinyester	Moldova	359	moldova	7/11	19.51	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Java (Dzau)	43.923	42.39	guney-osetya	Georgia	372	gurcistan-cumhuriyeti	20/25	21.49	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Peç (Pejë)	20.289	42.659	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	21.94	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Hadrut	47.031	39.519	daglik-karabag	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	24.78	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Suhareka (Suva Reka)	20.825	42.359	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	28.3	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Nablus	35.254	32.221	filistin-devleti	Israel	666	israil-devleti	8/9	33.22	YABANCI	yerlesimler.js
+2000-01-01	Bir Lahlu (Bir Lehlou)	-9.577	26.349	sahra-arap-demokratik-cumhuriyeti	Morocco	600	fas-krallik	45/48	38.71	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Tskhinvali (Çinvali)	43.97	42.226	guney-osetya	Georgia	372	gurcistan-cumhuriyeti	20/25	40.18	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Znaur	43.736	42.225	guney-osetya	Georgia	372	gurcistan-cumhuriyeti	20/25	42.28	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Khojavend	47.1117	39.795	daglik-karabag	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	47.56	YABANCI	yerlesimler_postit_309_331.js
+2000-01-01	Hargeysa	44.065	9.56	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	49.57	YABANCI	yerlesimler_afrika.js
+2000-01-01	Lasanod	47.361	8.477	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	52.65	YABANCI	yerlesimler_afrika.js
+2000-01-01	Şuşa	46.7492	39.7558	daglik-karabag	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	63.43	YABANCI	yerlesimler.js
+2000-01-01	Şali (Shali)	45.907	43.154	ickerya	Russia (Soviet Union)	365	rusya-federasyonu	319/322	74.42	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Odveyne	45.062	9.41	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	79.15	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Grozni (Groznıy)	45.707	43.309	ickerya	Russia (Soviet Union)	365	rusya-federasyonu	319/322	85.92	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Burao	45.534	9.522	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	107.47	YABANCI	yerlesimler_afrika.js
+2000-01-01	Şeyh (Somaliland)	45.183	9.933	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	138.48	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Bulhar	44.458	10.401	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	148.32	YABANCI	yerlesimler_afrika.js
+2000-01-01	el-Hüseyme (Alhucemas)	-3.931	35.246	ispanya	Morocco	600	fas-krallik	45/48	160.69	YABANCI	yerlesimler_h2_kuzeyafrika.js
+2000-01-01	Berbera	45.014	10.44	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	186.0	YABANCI	yerlesimler.js
+2000-01-01	Ceel Afveyn	47.2	9.83	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	198.92	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Erigavo	47.368	10.616	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	287.53	YABANCI	yerlesimler_afrika.js
+2000-01-01	Mayd	47.1	11.0	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	318.4	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Mutsamudu (Anjuan)	44.4	-12.167	anjuan-devleti	Comoros	581	komorlar	2/3	420.28	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Leposavić	20.8008	43.1017	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1247.49	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Podujevo	21.1933	42.9106	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1267.32	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Mitroviça (Mitrovicë)	20.866	42.879	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1271.9	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Vushtrri (Vučitrn)	20.9675	42.8231	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1277.73	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Istog (Istok)	20.487	42.78	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1285.02	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Kosova Ovası (Kosovo Polje)	21.085	42.7175	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1289.04	YABANCI	yerlesimler_sahne1108.js
+2000-01-01	Priştine	21.162	42.663	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1294.87	YABANCI	yerlesimler.js
+2000-01-01	Lipjan (Lipljan)	21.1269	42.5222	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1310.58	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Gilan (Gjilan)	21.469	42.464	unmik-kosova	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1316.64	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Vatikan	12.453	41.902	vatikan	Italy/Sardinia	325	italya-cumhuriyeti	70/71	1605.69	YABANCI	yerlesimler_nokta3.js
+2000-01-01	Tazmanya (Aborijin Tazmanyalılar)	147.0	-42.0	tazmanya-aborijinleri	Australia	900	avustralya	89/126	2202.21	YABANCI	yerlesimler_ek30.js
+2000-01-01	Avustralya İç Kesimi (Kuzeybatı — Kimberley)	126.0	-16.5	kimberley-aborijin	Australia	900	avustralya	89/126	5690.9	YABANCI	yerlesimler_ek30.js
+2000-01-01	Hankendi (Stepanakert)	46.751	39.818	daglik-karabag	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	1000000000.0	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Askeran	46.835	39.938	daglik-karabag	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	1000000000.0	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Ağdere (Martakert)	46.823	40.21	daglik-karabag	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	1000000000.0	YABANCI	yerlesimler_halef_1946.js
+2000-01-01	Lâs Hore	48.198	11.158	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	1000000000.0	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Taleh	48.417	9.15	somaliland-cumhuriyeti	Somalia	520	somali-cumhuriyeti	29/43	1000000000.0	YABANCI	yerlesimler_h2_afrika.js
+2000-01-01	Kinmen (Jincheng / Quemoy)	118.32	24.43	cin-cumhuriyeti	China	710	cin-halk-cumhuriyeti	160/161	1000000000.0	YABANCI	yerlesimler_asya.js
+2000-01-01	Suai	125.362	-9.249	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Maucatar	125.235	-9.237	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Lifau (Oecussi)	124.3711	-9.2056	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Maliana	125.208	-8.99	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Viqueque	126.322	-8.809	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Dili	125.56	-8.556	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_asya.js
+2000-01-01	Baucau	126.453	-8.479	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Lautém (Moro)	126.929	-8.358	untaet	Indonesia	850	endonezya-cumhuriyeti	73/81	1000000000.0	YABANCI	yerlesimler_a78_asya.js
+2000-01-01	Avustralya İç Kesimi (Güney — Nullarbor/Güneybatı)	129.0	-31.5	guney-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_ek30.js
+2000-01-01	Büyük Victoria Çölü 3	124.5	-31.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Victoria Çölü 4	132.5	-30.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Eyre Yarımadası kuzeyi / Gawler	135.5	-30.5	guney-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Victoria Çölü 5	126.5	-29.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Victoria Çölü 7	127.5	-29.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Victoria Çölü	126.5	-28.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Victoria Çölü 2	131.5	-28.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Simpson Çölü 3	137.5	-27.5	orta-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Gibson Çölü 3	131.5	-26.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Victoria Çölü 6	133.5	-26.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Gibson Çölü 4	125.5	-26.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Gibson Çölü 2	128.5	-26.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Küçük Kum Çölü	123.5	-25.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Küçük Kum Çölü 2	117.5	-24.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü 5	120.5	-24.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü 6	127.5	-24.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Simpson Çölü	136.5	-24.5	orta-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Simpson Çölü 2	136.5	-23.5	orta-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Avustralya İç Kesimi (Orta — Arrernte bölgesi)	133.88	-23.7	orta-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_ek30.js
+2000-01-01	Gibson Çölü	130.5	-23.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü	126.5	-23.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü 2	123.5	-22.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü 3	127.5	-21.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü 7	122.5	-21.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Büyük Kum Çölü 4	124.5	-20.5	bati-col-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Murchison-Gascoyne iç kesimi	116.5	-29.5	pilbara-murchison-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Murchison-Gascoyne iç kesimi 2	115.5	-26.5	pilbara-murchison-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Pilbara iç kesimi	116.5	-24.5	pilbara-murchison-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Tanami Çölü	130.5	-20.5	orta-avustralya-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Cape York Yarımadası 2	141.5	-15.5	cape-york-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Avustralya İç Kesimi (Kuzeydoğu — Cape York)	143.5	-14.5	cape-york-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_ek30.js
+2000-01-01	Arnhem Land	135.5	-13.5	yolngu-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Cape York Yarımadası	142.5	-12.5	cape-york-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_okyanusya.js
+2000-01-01	Avustralya İç Kesimi (Kuzey — Arnhem Land)	133.5	-13.0	yolngu-aborijin	Australia	900	avustralya	89/126	1000000000.0	YABANCI	yerlesimler_ek30.js
+2000-01-01	Puigcerda	1.9282	42.4316	ispanya	Spain	230	ispanya	60/60	0.04	SINIRDA<2km	yerlesimler_postit_290_298.js
+2000-01-01	Karesuando	22.48	68.442	isvec	Sweden	380	isvec	33/34	0.16	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Mali Zvornik	19.107	44.374	yugoslavya-federal-cumhuriyeti	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	0.18	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Utsjoki	27.027	69.908	finlandiya	Finland	375	finlandiya	22/22	0.22	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Nusay	70.8041	38.4435	afganistan	Afghanistan	700	afganistan	35/35	0.24	SINIRDA<2km	yerlesimler_postit_309_331.js
+2000-01-01	İshakçı (Isaccea)	28.46	45.2736	romanya-cumhuriyeti	Rumania	360	romanya-cumhuriyeti	56/56	0.27	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	Venezuela	101	venezuela-cumhuriyeti	18/18	0.29	SINIRDA<2km	yerlesimler_a78_amerika.js
+2000-01-01	Lymanske	29.9723	46.6795	ukrayna	Ukraine	369	ukrayna	89/89	0.34	SINIRDA<2km	yerlesimler_postit_290_298.js
+2000-01-01	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	Colombia	100	kolombiya-cumhuriyeti	21/21	0.37	SINIRDA<2km	yerlesimler_a78_amerika.js
+2000-01-01	Çanad (Csanád / Cenad)	20.4608	46.1739	romanya-cumhuriyeti	Rumania	360	romanya-cumhuriyeti	56/56	0.37	SINIRDA<2km	yerlesimler_ek_macaristan.js
+2000-01-01	Moyale	39.05	3.533	etiyopya-federal	Ethiopia	530	etiyopya-federal	66/66	0.39	SINIRDA<2km	yerlesimler_h2_afrika.js
+2000-01-01	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	Syria	652	suriye-arap-cumhuriyeti	24/24	0.39	SINIRDA<2km	yerlesimler_ek25.js
+2000-01-01	El Paso del Norte	-106.49	31.76	abd	United States of America	2	abd	226/228	0.45	SINIRDA<2km	yerlesimler_kamerika.js
+2000-01-01	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	640	turkiye-cumhuriyeti	300/300	0.45	SINIRDA<2km	yerlesimler_ek25.js
+2000-01-01	İzvornik (Zvornik)	19.103	44.386	bosna-hersek	Bosnia-Herzegovina	346	bosna-hersek	32/32	0.47	SINIRDA<2km	yerlesimler.js
+2000-01-01	Taba	34.8957	29.492	misir-arap-cumhuriyeti	Egypt	651	misir-arap-cumhuriyeti	59/59	0.49	SINIRDA<2km	yerlesimler_ek28.js
+2000-01-01	Padborg	9.36	54.822	danimarka	Denmark	390	danimarka	14/14	0.51	SINIRDA<2km	yerlesimler_avrupa.js
+2000-01-01	Frankfurt (Oder)	14.55	52.347	almanya-birlesik	German Federal Republic	260	almanya-birlesik	78/79	0.53	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Sarp	41.545	41.517	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	640	turkiye-cumhuriyeti	300/300	0.53	SINIRDA<2km	yerlesimler_ek27.js
+2000-01-01	Refah	34.2436	31.2972	israil-devleti	Israel	666	israil-devleti	8/9	0.56	SINIRDA<2km	yerlesimler_ek28.js
+2000-01-01	Metemma	36.155	12.968	etiyopya-federal	Ethiopia	530	etiyopya-federal	66/66	0.57	SINIRDA<2km	yerlesimler_afrika.js
+2000-01-01	Barcs	17.4586	45.96	macaristan-cumhuriyeti	Hungary	310	macaristan-cumhuriyeti	27/27	0.62	SINIRDA<2km	yerlesimler_zincir64.js
+2000-01-01	Bosna Novi'si (Bosanski Novi)	16.377	45.048	bosna-hersek	Bosnia-Herzegovina	346	bosna-hersek	32/32	0.64	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Kostayniçe (Kostajnica)	16.539	45.232	hirvatistan	Croatia	344	hirvatistan	46/47	0.65	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Niğbolu	24.892	43.706	bulgaristan-cumhuriyeti	Bulgaria	355	bulgaristan-cumhuriyeti	76/76	0.67	SINIRDA<2km	yerlesimler.js
+2000-01-01	Estergon	18.74	47.795	macaristan-cumhuriyeti	Hungary	310	macaristan-cumhuriyeti	27/27	0.68	SINIRDA<2km	yerlesimler.js
+2000-01-01	Savannakhet	104.75	16.56	laos-demokratik-halk-cumhuriyeti	Laos	812	laos-demokratik-halk-cumhuriyeti	16/16	0.69	SINIRDA<2km	yerlesimler_gdasya.js
+2000-01-01	Komárom (Komárno)	18.125	47.7625	slovakya	Slovakia	317	slovakya	11/11	0.7	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Evzonoi	22.5428	41.1139	yunanistan-cumhuriyeti	Greece	350	yunanistan-cumhuriyeti	102/103	0.73	SINIRDA<2km	yerlesimler_postit_308.js
+2000-01-01	Fâv	48.4722	29.9764	irak-cumhuriyeti	Iraq	645	irak-cumhuriyeti	49/49	0.73	SINIRDA<2km	yerlesimler.js
+2000-01-01	Arvand Kenar	48.5178	29.9778	iran	Iran (Persia)	630	iran	123/123	0.76	SINIRDA<2km	yerlesimler_postit_309_331.js
+2000-01-01	Podor	-14.96	16.65	senegal	Senegal	433	senegal	17/17	0.85	SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	Neugersdorf	14.6088	50.9773	almanya-birlesik	German Federal Republic	260	almanya-birlesik	78/79	0.87	SINIRDA<2km	yerlesimler_postit_316_321.js
+2000-01-01	Hrádek nad Nisou (Grottau)	14.8446	50.8528	cekya	Czech Republic	316	cekya	15/15	0.89	SINIRDA<2km	yerlesimler_avrupa.js
+2000-01-01	Culfa	45.63	38.955	azerbaycan-cumhuriyeti	Azerbaijan	373	azerbaycan-cumhuriyeti	17/23	0.89	SINIRDA<2km	yerlesimler.js
+2000-01-01	Puerto Carreño	-67.4836	6.1903	kolombiya-cumhuriyeti	Colombia	100	kolombiya-cumhuriyeti	21/21	0.93	SINIRDA<2km	yerlesimler_a78_amerika.js
+2000-01-01	Kapan	46.415	39.2011	ermenistan-cumhuriyeti	Armenia	371	ermenistan-cumhuriyeti	16/17	0.93	SINIRDA<2km	yerlesimler_odak_yedek_1023.js
+2000-01-01	Yavaraté (Vaupés)	-69.2	0.61	brezilya-cumhuriyeti	Brazil	140	brezilya-cumhuriyeti	131/132	1.01	SINIRDA<2km	yerlesimler_gamerika.js
+2000-01-01	Kisoro	29.6983	-1.3539	uganda	Uganda	500	uganda	17/17	1.01	SINIRDA<2km	yerlesimler_harita_a_1220.js
+2000-01-01	Madawaska (Maliseet)	-68.3251	47.3737	kanada	Canada	20	kanada	164/164	1.08	SINIRDA<2km	yerlesimler_kamerika.js
+2000-01-01	Birganj	84.8666	27.0004	nepal	Nepal	790	nepal	14/14	1.08	SINIRDA<2km	yerlesimler_harita_a_1220.js
+2000-01-01	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	640	turkiye-cumhuriyeti	300/300	1.11	SINIRDA<2km	yerlesimler_sinir_dogu.js
+2000-01-01	Buraymî	55.7931	24.25	umman	Oman	698	umman	19/19	1.12	SINIRDA<2km	yerlesimler.js
+2000-01-01	Rusçuk	25.971	43.856	bulgaristan-cumhuriyeti	Bulgaria	355	bulgaristan-cumhuriyeti	76/76	1.13	SINIRDA<2km	yerlesimler.js
+2000-01-01	Görz (Gorizia)	13.62	45.941	italya-cumhuriyeti	Italy/Sardinia	325	italya-cumhuriyeti	70/71	1.14	SINIRDA<2km	yerlesimler_avrupa.js
+2000-01-01	Narva-Joesuu	28.0408	59.4589	estonya-cumhuriyeti-yeniden	Estonia	366	estonya-cumhuriyeti-yeniden	9/9	1.15	SINIRDA<2km	yerlesimler_postit_290_298.js
+2000-01-01	Kala-i Vamar (Rûşan)	71.55	37.95	tacikistan	Tajikistan	702	tacikistan	10/10	1.16	SINIRDA<2km	yerlesimler_a78_asya.js
+2000-01-01	Ban Houayxay	100.4128	20.2775	laos-demokratik-halk-cumhuriyeti	Laos	812	laos-demokratik-halk-cumhuriyeti	16/16	1.16	SINIRDA<2km	yerlesimler_harita_a_1220.js
+2000-01-01	Silistre	27.26	44.117	bulgaristan-cumhuriyeti	Bulgaria	355	bulgaristan-cumhuriyeti	76/76	1.17	SINIRDA<2km	yerlesimler.js
+2000-01-01	Dolo Odo	42.05	4.167	etiyopya-federal	Ethiopia	530	etiyopya-federal	66/66	1.17	SINIRDA<2km	yerlesimler_h2_afrika.js
+2000-01-01	Brčko	18.81	44.873	bosna-hersek	Bosnia-Herzegovina	346	bosna-hersek	32/32	1.19	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Limbang	115.01	4.75	malezya	Malaysia	820	malezya	24/24	1.2	SINIRDA<2km	yerlesimler_a78_asya.js
+2000-01-01	Bangi (Bangui)	18.56	4.37	orta-afrika-cumhuriyeti	Central African Republic	482	orta-afrika-cumhuriyeti	15/15	1.21	SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	Ayn el-Arab (Kobani)	38.353	36.891	suriye-arap-cumhuriyeti	Syria	652	suriye-arap-cumhuriyeti	24/24	1.21	SINIRDA<2km	yerlesimler_ek25.js
+2000-01-01	Douglas (Arizona)	-109.5453	31.3445	abd	United States of America	2	abd	226/228	1.25	SINIRDA<2km	yerlesimler_a78_amerika.js
+2000-01-01	Petseri (Peçori)	27.609	57.815	rusya-federasyonu	Russia (Soviet Union)	365	rusya-federasyonu	319/322	1.25	SINIRDA<2km	yerlesimler_a78_avrupa.js
+2000-01-01	Vidin	22.873	43.992	bulgaristan-cumhuriyeti	Bulgaria	355	bulgaristan-cumhuriyeti	76/76	1.29	SINIRDA<2km	yerlesimler.js
+2000-01-01	Matamoros (Refugio)	-97.504	25.879	meksika	Mexico	70	meksika	72/73	1.3	SINIRDA<2km	yerlesimler_kamerika.js
+2000-01-01	Enez	26.075	40.724	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	640	turkiye-cumhuriyeti	300/300	1.3	SINIRDA<2km	yerlesimler.js
+2000-01-01	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	United States of America	2	abd	226/228	1.35	SINIRDA<2km	yerlesimler_amerika.js
+2000-01-01	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	Venezuela	101	venezuela-cumhuriyeti	18/18	1.35	SINIRDA<2km	yerlesimler_a78_amerika.js
+2000-01-01	Ilok	19.372	45.223	hirvatistan	Croatia	344	hirvatistan	46/47	1.36	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Ziştovi (Svishtov)	25.35	43.619	bulgaristan-cumhuriyeti	Bulgaria	355	bulgaristan-cumhuriyeti	76/76	1.36	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Annemasse	6.234	46.193	fransa-cumhuriyet	France	220	fransa-cumhuriyet	83/83	1.4	SINIRDA<2km	yerlesimler_a78_avrupa.js
+2000-01-01	Sampa	-2.7	7.98	gana	Ghana	452	gana	17/17	1.4	SINIRDA<2km	yerlesimler_postit_357_360.js
+2000-01-01	Ibrahim al Khalil	42.5699	37.1396	irak-cumhuriyeti	Iraq	645	irak-cumhuriyeti	49/49	1.41	SINIRDA<2km	yerlesimler_postit_309_331.js
+2000-01-01	Turnu Severin	22.656	44.632	romanya-cumhuriyeti	Rumania	360	romanya-cumhuriyeti	56/56	1.44	SINIRDA<2km	yerlesimler.js
+2000-01-01	Golubac	21.6294	44.6556	yugoslavya-federal-cumhuriyeti	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1.45	SINIRDA<2km	yerlesimler_postit_312.js
+2000-01-01	Bakel	-12.46	14.9	senegal	Senegal	433	senegal	17/17	1.47	SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	İşkâşim (Pamir)	71.61	36.72	tacikistan	Tajikistan	702	tacikistan	10/10	1.48	SINIRDA<2km	yerlesimler_a78_asya.js
+2000-01-01	Muhammere	48.1664	30.4392	iran	Iran (Persia)	630	iran	123/123	1.49	SINIRDA<2km	yerlesimler.js
+2000-01-01	Akçakale	38.947	36.71	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	640	turkiye-cumhuriyeti	300/300	1.53	SINIRDA<2km	yerlesimler_ek25.js
+2000-01-01	Orašje	18.694	45.034	bosna-hersek	Bosnia-Herzegovina	346	bosna-hersek	32/32	1.55	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Tabatinga	-69.9381	-4.2528	brezilya-cumhuriyeti	Brazil	140	brezilya-cumhuriyeti	131/132	1.58	SINIRDA<2km	yerlesimler_amerika3.js
+2000-01-01	Bačka Palanka	19.393	45.25	yugoslavya-federal-cumhuriyeti	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1.59	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Bosna Dubiçası (Bosanska Dubica)	16.81	45.174	bosna-hersek	Bosnia-Herzegovina	346	bosna-hersek	32/32	1.61	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Corabia	24.503	43.775	romanya-cumhuriyeti	Rumania	360	romanya-cumhuriyeti	56/56	1.61	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Vukovar	19.002	45.351	hirvatistan	Croatia	344	hirvatistan	46/47	1.67	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Nuorgam	27.875	70.073	finlandiya	Finland	375	finlandiya	22/22	1.67	SINIRDA<2km	yerlesimler_halef_1946.js
+2000-01-01	Nimule	32.058	3.6	sudan-cumhuriyeti	Sudan	625	sudan-cumhuriyeti	100/100	1.68	SINIRDA<2km	yerlesimler_h2_afrika.js
+2000-01-01	Aigun	127.463	50.243	cin-halk-cumhuriyeti	China	710	cin-halk-cumhuriyeti	160/161	1.69	SINIRDA<2km	yerlesimler_asya.js
+2000-01-01	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	United States of America	2	abd	226/228	1.7	SINIRDA<2km	yerlesimler_kamerika.js
+2000-01-01	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	Turkey (Ottoman Empire)	640	turkiye-cumhuriyeti	300/300	1.7	SINIRDA<2km	yerlesimler_ek25.js
+2000-01-01	Jasenovaç (Jasenovac)	16.917	45.281	hirvatistan	Croatia	344	hirvatistan	46/47	1.71	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Kladovo	22.6128	44.6064	yugoslavya-federal-cumhuriyeti	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1.71	SINIRDA<2km	yerlesimler_postit_312.js
+2000-01-01	Linjiang	126.9128	41.8092	cin-halk-cumhuriyeti	China	710	cin-halk-cumhuriyeti	160/161	1.71	SINIRDA<2km	yerlesimler_postit_349.js
+2000-01-01	Calafat	22.934	43.99	romanya-cumhuriyeti	Rumania	360	romanya-cumhuriyeti	56/56	1.72	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	Lawra	-2.9	10.65	gana	Ghana	452	gana	17/17	1.79	SINIRDA<2km	yerlesimler_postit_357_360.js
+2000-01-01	Donji Milanovac	22.155	44.465	yugoslavya-federal-cumhuriyeti	Yugoslavia	345	yugoslavya-federal-cumhuriyeti	57/72	1.84	SINIRDA<2km	yerlesimler_postit_312.js
+2000-01-01	Tutrakan	26.612	44.048	bulgaristan-cumhuriyeti	Bulgaria	355	bulgaristan-cumhuriyeti	76/76	1.88	SINIRDA<2km	yerlesimler_ek29.js
+2000-01-01	İmpfondo	18.06	1.62	kongo-brazzaville	Congo	484	kongo-brazzaville	10/11	1.91	SINIRDA<2km	yerlesimler_afrika2.js
+2000-01-01	Abâdân	48.3042	30.3392	iran	Iran (Persia)	630	iran	123/123	1.91	SINIRDA<2km	yerlesimler.js
+2000-01-01	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	Brazil	140	brezilya-cumhuriyeti	131/132	1.92	SINIRDA<2km	yerlesimler_amerika3.js
+2000-01-01	Akobo	33.033	7.788	sudan-cumhuriyeti	Sudan	625	sudan-cumhuriyeti	100/100	1.94	SINIRDA<2km	yerlesimler_h2_afrika.js

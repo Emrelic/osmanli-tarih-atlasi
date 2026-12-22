@@ -1,0 +1,224 @@
+devlet	nokta	cogunluk_iso	pay_yuzde	dagilim
+__BOSLUK__	7	None	43	{None: 3, 'AFG': 3, 'IRN': 1}
+abd	246	USA	99	{'USA': 243, None: 2, 'VIR': 1}
+afganistan	35	AFG	100	{'AFG': 35}
+akrotiri-dekelya	3	None	100	{None: 3}
+almanya-birlesik	81	None	100	{None: 81}
+amerikan-samoasi	1	ASM	100	{'ASM': 1}
+andorra	1	AND	100	{'AND': 1}
+angola	28	None	100	{None: 28}
+anjuan-devleti	1	None	100	{None: 1}
+antigua-barbuda	2	ATG	100	{'ATG': 2}
+arjantin-cumhuriyeti	57	ARG	95	{'ARG': 54, None: 3}
+arnavutluk-cumhuriyeti	20	ALB	100	{'ALB': 20}
+aruba-ozerk	1	ABW	100	{'ABW': 1}
+avustralya	99	AUS	96	{'AUS': 95, None: 4}
+avusturya-ikinci-cumhuriyet	16	None	100	{None: 16}
+azerbaycan-cumhuriyeti	17	AZE	82	{'AZE': 14, None: 2, 'IRN': 1}
+bagimsiz-samoa	1	None	100	{None: 1}
+bahamalar	2	BHS	100	{'BHS': 2}
+bahreyn	1	None	100	{None: 1}
+banglades	3	BGD	100	{'BGD': 3}
+barbados	3	BRB	100	{'BRB': 3}
+bati-col-aborijin	20	AUS	100	{'AUS': 20}
+belarus	15	None	100	{None: 15}
+belcika	29	BEL	100	{'BEL': 29}
+belize	1	None	100	{None: 1}
+bhutan	2	BTN	100	{'BTN': 2}
+birlesik-arap-emirlikleri	9	ARE	89	{'ARE': 8, None: 1}
+bolivya-cumhuriyeti	24	BOL	100	{'BOL': 24}
+bosna-hersek	33	BIH	100	{'BIH': 33}
+botsvana	12	BWA	100	{'BWA': 12}
+brezilya-cumhuriyeti	131	BRA	100	{'BRA': 131}
+brunei-sultanligi	4	BRN	100	{'BRN': 4}
+bulgaristan-cumhuriyeti	78	BGR	97	{'BGR': 76, None: 2}
+burundi-cumhuriyeti	2	BDI	100	{'BDI': 2}
+cad	19	TCD	100	{'TCD': 19}
+cape-york-aborijin	3	AUS	100	{'AUS': 3}
+cekya	15	CZE	100	{'CZE': 15}
+cezayir	58	None	100	{None: 58}
+cibuti	5	DJI	100	{'DJI': 5}
+cin-cumhuriyeti	12	CHN	67	{'CHN': 8, None: 4}
+cin-halk-cumhuriyeti	163	CHN	95	{'CHN': 155, None: 8}
+daglik-karabag	6	AZE	100	{'AZE': 6}
+dahomey-benin	2	BEN	100	{'BEN': 2}
+danimarka	14	DNK	93	{'DNK': 13, None: 1}
+dominik-cumhuriyeti	3	DOM	100	{'DOM': 3}
+dominika	2	DMA	100	{'DMA': 2}
+ekvador-cumhuriyeti	8	ECU	88	{'ECU': 7, None: 1}
+ekvator-ginesi	2	None	100	{None: 2}
+el-salvador-cumhuriyeti	4	SLV	100	{'SLV': 4}
+endonezya-cumhuriyeti	83	None	100	{None: 83}
+eritre	15	None	100	{None: 15}
+ermenistan-cumhuriyeti	16	ARM	100	{'ARM': 16}
+estonya-cumhuriyeti-yeniden	10	None	100	{None: 10}
+etiyopya-federal	66	None	98	{None: 65, 'SDN': 1}
+fas-krallik	50	None	98	{None: 49, 'MRT': 1}
+feroe-adalari	3	FRO	100	{'FRO': 3}
+fiji	2	None	100	{None: 2}
+fildisi-sahili	13	CIV	100	{'CIV': 13}
+filipinler-cumhuriyeti	15	PHL	100	{'PHL': 15}
+filistin-devleti	1	PSE	100	{'PSE': 1}
+finlandiya	23	None	100	{None: 23}
+fransa-cumhuriyet	91	FRA	91	{'FRA': 83, None: 6, 'NCL': 1, 'PYF': 1}
+fransiz-guyanasi	1	None	100	{None: 1}
+gabon	7	None	100	{None: 7}
+gambiya	6	GMB	67	{'GMB': 4, None: 2}
+gana	17	GHA	100	{'GHA': 17}
+gine	15	None	100	{None: 15}
+gine-bissau	9	None	100	{None: 9}
+grenada	4	None	100	{None: 4}
+gronland-dan	3	None	100	{None: 3}
+guadeloupe	2	None	100	{None: 2}
+guatemala	5	None	100	{None: 5}
+guney-afrika-cumhuriyeti	40	ZAF	100	{'ZAF': 40}
+guney-avustralya-aborijin	2	AUS	100	{'AUS': 2}
+guney-kore	17	KOR	100	{'KOR': 17}
+guney-osetya	5	None	100	{None: 5}
+gurcistan-cumhuriyeti	21	None	100	{None: 21}
+guyana	3	GUY	100	{'GUY': 3}
+haiti	4	None	100	{None: 4}
+hindistan-cumhuriyeti	148	IND	99	{'IND': 147, None: 1}
+hirvatistan	51	None	100	{None: 51}
+hollanda	28	NLD	100	{'NLD': 28}
+hollanda-antilleri	4	None	75	{None: 3, 'CUW': 1}
+honduras-cumhuriyeti	5	None	100	{None: 5}
+ickerya	2	None	100	{None: 2}
+ingiltere	59	GBR	76	{'GBR': 45, None: 5, 'SHN': 3, 'GIB': 1}
+irak-cumhuriyeti	49	IRQ	100	{'IRQ': 49}
+iran	129	IRN	100	{'IRN': 129}
+irlanda-cumhuriyeti	19	IRL	100	{'IRL': 19}
+ispanya	66	ESP	98	{'ESP': 65, None: 1}
+israil-devleti	8	None	62	{None: 5, 'PSE': 3}
+isvec	36	None	100	{None: 36}
+isvicre	14	None	100	{None: 14}
+italya-cumhuriyeti	78	ITA	100	{'ITA': 78}
+izlanda	4	ISL	100	{'ISL': 4}
+jamaika	3	JAM	100	{'JAM': 3}
+japonya-devleti	44	JPN	98	{'JPN': 43, None: 1}
+kamboc-kralligi	15	None	100	{None: 15}
+kamerun	16	CMR	94	{'CMR': 15, 'COG': 1}
+kanada	183	None	100	{None: 183}
+kanal-adalari	2	JEY	50	{'JEY': 1, 'GGY': 1}
+katar	2	None	100	{None: 2}
+kazakistan	35	None	100	{None: 35}
+kenya	15	KEN	93	{'KEN': 14, None: 1}
+kibris-cumhuriyeti	4	None	100	{None: 4}
+kimberley-aborijin	2	AUS	100	{'AUS': 2}
+kirgizistan	5	None	100	{None: 5}
+kiribati	2	None	100	{None: 2}
+kktc	3	None	100	{None: 3}
+kolombiya-cumhuriyeti	22	COL	91	{'COL': 20, None: 2}
+komorlar	2	None	100	{None: 2}
+kongo-brazzaville	10	COG	100	{'COG': 10}
+kongo-kinsasa	46	None	100	{None: 46}
+kosta-rika-cumhuriyeti	4	None	100	{None: 4}
+kuba-cumhuriyeti	10	None	100	{None: 10}
+kuveyt	1	None	100	{None: 1}
+kuzey-kore	6	PRK	83	{'PRK': 5, 'CHN': 1}
+laos-demokratik-halk-cumhuriyeti	16	None	100	{None: 16}
+lesoto	2	None	100	{None: 2}
+letonya-cumhuriyeti-yeniden	11	LVA	100	{'LVA': 11}
+liberya	5	LBR	100	{'LBR': 5}
+libya-cumhuriyet-cemahiriye	59	LBY	100	{'LBY': 59}
+liechtenstein	1	None	100	{None: 1}
+litvanya-cumhuriyeti-yeniden	10	None	100	{None: 10}
+lubnan-cumhuriyeti	6	LBN	100	{'LBN': 6}
+luksemburg	9	LUX	100	{'LUX': 9}
+macaristan-cumhuriyeti	27	HUN	100	{'HUN': 27}
+madagaskar	21	None	100	{None: 21}
+makedonya	22	MKD	100	{'MKD': 22}
+malavi	7	None	100	{None: 7}
+maldivler-cumhuriyeti	3	None	67	{None: 2, 'MDV': 1}
+malezya	26	None	100	{None: 26}
+mali	15	MLI	100	{'MLI': 15}
+malta	3	MLT	100	{'MLT': 3}
+man-adasi	3	IMN	100	{'IMN': 3}
+marshall-adalari	1	None	100	{None: 1}
+martinik	2	None	100	{None: 2}
+meksika	74	MEX	100	{'MEX': 74}
+mikronezya-federe-devletleri	1	FSM	100	{'FSM': 1}
+misir-arap-cumhuriyeti	60	None	98	{None: 59, 'SDN': 1}
+mogolistan-halk-cumhuriyeti	15	None	100	{None: 15}
+moldova	7	MDA	100	{'MDA': 7}
+monako	1	None	100	{None: 1}
+moritanya	9	MRT	100	{'MRT': 9}
+morityus	3	None	100	{None: 3}
+mozambik	18	None	100	{None: 18}
+myanmar-birmanya	33	None	100	{None: 33}
+namibya	18	NAM	94	{'NAM': 17, None: 1}
+nauru-cumhuriyeti	1	None	100	{None: 1}
+nepal	14	NPL	100	{'NPL': 14}
+nijer	21	None	100	{None: 21}
+nijerya	29	NGA	100	{'NGA': 29}
+nikaragua-cumhuriyeti	3	NIC	100	{'NIC': 3}
+norvec	33	None	100	{None: 33}
+orta-afrika-cumhuriyeti	15	CAF	100	{'CAF': 15}
+orta-avustralya-aborijin	5	AUS	100	{'AUS': 5}
+ozbekistan	14	None	100	{None: 14}
+pakistan	19	None	100	{None: 19}
+palau	2	None	100	{None: 2}
+panama-cumhuriyeti	7	PAN	100	{'PAN': 7}
+papua-yeni-gine	12	None	100	{None: 12}
+paraguay-cumhuriyeti	8	PRY	100	{'PRY': 8}
+peru-cumhuriyeti	42	PER	98	{'PER': 41, 'ECU': 1}
+pilbara-murchison-aborijin	3	AUS	100	{'AUS': 3}
+polonya-iii-cumhuriyet	23	None	100	{None: 23}
+portekiz	13	None	100	{None: 13}
+puerto-riko	2	USA	100	{'USA': 2}
+romanya-cumhuriyeti	57	ROU	93	{'ROU': 53, None: 3, 'HUN': 1}
+ruanda-cumhuriyeti	2	RWA	100	{'RWA': 2}
+rusya-federasyonu	329	None	99	{None: 327, 'JPN': 2}
+sahra-arap-demokratik-cumhuriyeti	2	None	100	{None: 2}
+saint-kitts-nevis	2	KNA	100	{'KNA': 2}
+saint-lucia	2	LCA	100	{'LCA': 2}
+saint-vincent-grenadinler	2	None	100	{None: 2}
+san-marino	1	None	100	{None: 1}
+sao-tome-ve-principe	1	None	100	{None: 1}
+senegal	18	SEN	94	{'SEN': 17, None: 1}
+sili-cumhuriyeti	32	CHL	97	{'CHL': 31, None: 1}
+singapur	1	None	100	{None: 1}
+siyam-chakri	27	None	100	{None: 27}
+siyera-leon	7	SLE	100	{'SLE': 7}
+slovakya	11	None	100	{None: 11}
+slovenya	6	SVN	83	{'SVN': 5, None: 1}
+solomon-adalari	2	SLB	100	{'SLB': 2}
+somali-cumhuriyeti	31	SOM	94	{'SOM': 29, None: 2}
+somaliland-cumhuriyeti	16	SOM	81	{'SOM': 13, None: 3}
+sri-lanka	6	None	100	{None: 6}
+sudan-cumhuriyeti	100	SDN	72	{'SDN': 72, 'SSD': 27, None: 1}
+surinam	1	None	100	{None: 1}
+suriye-arap-cumhuriyeti	24	None	100	{None: 24}
+suudi-arabistan	39	None	100	{None: 39}
+svaziland	3	None	100	{None: 3}
+tacikistan	10	None	90	{None: 9, 'AFG': 1}
+tanzanya	31	TZA	87	{'TZA': 27, None: 4}
+tazmanya-aborijinleri	1	AUS	100	{'AUS': 1}
+togo	5	None	100	{None: 5}
+tonga-kralligi	2	None	100	{None: 2}
+transdinyester	4	MDA	100	{'MDA': 4}
+trinidad-tobago	4	None	100	{None: 4}
+tunus	37	None	100	{None: 37}
+turkiye-cumhuriyeti	315	None	100	{None: 314, 'IRN': 1}
+turkmenistan	16	TKM	100	{'TKM': 16}
+tuvalu	1	None	100	{None: 1}
+uganda	17	None	100	{None: 17}
+ukrayna	91	None	100	{None: 91}
+umman	20	None	100	{None: 20}
+unmik-kosova	15	None	100	{None: 15}
+untaet	8	None	100	{None: 8}
+urdun-hasimi-krallik	3	JOR	100	{'JOR': 3}
+uruguay-cumhuriyeti	6	None	100	{None: 6}
+vanuatu	2	None	100	{None: 2}
+vatikan	1	VAT	100	{'VAT': 1}
+venezuela-cumhuriyeti	18	VEN	89	{'VEN': 16, 'COL': 2}
+vietnam-dc	25	VNM	100	{'VNM': 25}
+yemen-cumhuriyeti	15	None	100	{None: 15}
+yeni-zelanda	24	NZL	96	{'NZL': 23, 'COK': 1}
+yesilburun	4	None	100	{None: 4}
+yolngu-aborijin	2	AUS	100	{'AUS': 2}
+yugoslavya-federal-cumhuriyeti	58	None	97	{None: 56, 'ROU': 2}
+yukari-volta-burkina	6	BFA	100	{'BFA': 6}
+yunanistan-cumhuriyeti	138	GRC	94	{'GRC': 130, None: 8}
+zambiya	18	ZMB	100	{'ZMB': 18}
+zimbabve	10	ZWE	100	{'ZWE': 10}

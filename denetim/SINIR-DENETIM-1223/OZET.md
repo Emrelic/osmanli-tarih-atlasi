@@ -1,0 +1,39 @@
+# SINIR DENETİMİ 2000 → 1850 (KASA, 23 Aralık 2026) — 1. DİLİM
+
+Ölçüm **ESKİ üretim / eski veri** (`main` 1ec8ef30e). Yöntem: `arac/harita_cshapes_ters.py` (CShapes 2.0, yalnız ölçüt;
+dosya `Documents\atlas-kaynaklar\cshapes\` altında, repoda YOK, lisans CC BY-NC-SA) + geoBoundaries ADM0 ile nokta-içinde
+sınaması (`ulke-2000-01-01.tsv`, `supheli-2000-01-01.tsv`). Yalnız tarama: veri dosyasına DOKUNULMADI.
+
+## 2000-01-01
+- 5365 sahipli yerleşim noktası, 223 devlet/sahip. CShapes kesiti: 207 satır, 99 YABANCI + 94 SINIRDA<2 km + 14 ikisi.
+- **Yerleşim sahibi yanlış (kaynakla teyitli açık hata) bulunmadı.** YABANCI satırlar üç sınıf:
+  1. **De facto / tanınmamış devlet ve yerli ülke poligonu** (CShapes bunları egemen ülkeye katar): Kosova-UNMIK, Somaliland,
+     UNTAET, Dağlık Karabağ, Güney Osetya, Transdinyester, İçkerya, Sahra Arap DC, Kinmen, Nablus, Anjuan;
+     ve **Aborijin "devlet" kayıtları** (Batı Çöl, Orta Avustralya, Cape York, Pilbara-Murchison, Yolngu, Kimberley,
+     Güney Avustralya, Tazmanya: 37 nokta → Avustralya içinde).
+  2. **Bağımlı topraklar kendi ISO'su ile** (Cebelitarık, Cayman, Montserrat, Falkland, Bermuda, Yeni Kaledonya, Polinezya…).
+  3. **Sınır kıyısı ölçüm payı:** Laredo (2,5 km), Bosna Brod'u (5,3 km), Culfa, Uiju, Moloundou, Çanad — CShapes çokgeni
+     ~5 km genelleştirilmiş, nokta doğru yerde.
+- Güney Sudan noktaları (Sudan sahipli, bugünkü ISO SSD) 2011 sonrası sınırın geriye yansımasıdır, hata değil.
+
+## 1850-1999, her yılın 15 Haziranı (150 kesit) — `cshapes-1850-1999.tsv`, `cift-ozet-1850-1999.tsv`
+27 364 satır · YABANCI 18 001 · 418 (atlas sahibi → CShapes künyesi) çifti. Büyük çoğunluğu **politika** farkıdır:
+- `isg:` işgal örtüsü sahipliği DEĞİŞTİRMEZ (VERİ-YAPISI, Emre 24 Eylül 2026): Ege adaları 1914-1923 `osmanli`, Kıbrıs 1886-1914
+  `ingiltere` vs CShapes de jure Osmanlı, Fransız/İngiliz işgal bölgeleri 1919 vb.
+- Özerk/vasal/federe birimler (Finlandiya Büyük Dukalığı, Norveç-İsveç birliği, Saksonya, Kongre Polonyası, Haydarabad, Raçput,
+  Halha aymakları) CShapes'te egemen ülkeye katılır; atlas bunları ayrı gösterir.
+- Savaş-süreci devletleri (Salo, Ostland, Sırbistan-Nedić, Mançukuo, İspanya-Milliyetçi, Ermenistan/Gürcistan/Azerbaycan DC).
+
+## KAYNAKLA SINANMASI GEREKEN ADAYLAR (düzeltme YAPILMADI; kaynak merdiveni gerek)
+1. **Güney Dobruca (Küçük Kaynarca vb., 20 nokta) 1918-1919:** atlas `romanya-kralligi`, CShapes Bulgaristan (Bükreş 7 Mayıs 1918
+   Merkezî Devletler/Bulgar işgal-devir dönemi; Neuilly 27 Kasım 1919). Atlas `isg:`/ayrı dilim ile Bulgar kontrolünü gösteriyor mu bakılmalı.
+2. **Aborijin "devlet"leri 2000'de** (37 nokta): CShapes ve BM'ye göre Avustralya; atlas ayrı devlet olarak boyuyor. Tasarım kararı
+   (Emre/MACAIR) gerek: 1788 sonrası ve 2000'de egemenlik gösterimi.
+3. **Eritre federasyonu 1953-1962 / Etiyopya** ve **Darfur 1899-1916 → İngiliz-Mısır Sudanı:** vasal/federe statü, CShapes'te üst devlet.
+4. **Hicaz Krallığı 1916-1919 ↔ Osmanlı** (Mekke/Taif/Cidde): isyan sonrası fiilî kontrol; Hicaz'ın tarihi de jure Osmanlı olabilir.
+
+## Yapılmayanlar (sıradaki dilimler)
+- **Renk–sınır uyumu** (`renk_olc.py`, D/E/F tip hatları, BOYALAR eksiği): HENÜZ BAŞLAMADI.
+- Kırılma günü bazlı geriye sarma: 1247 kırılma günü (`kirilma-gunleri.tsv`; 363'ü ≥12 uç). Yıllık kesit yeterli kabul edildi;
+  gün bazlı ölçüm 1918, 1944-45, 1960, 1991 yığılmaları için sonra.
+- 418 çiftin tek tek sınıflanması ve kaynakla düzeltmesi.
