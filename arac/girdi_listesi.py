@@ -785,4 +785,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_316_321.js",
     # POSTIT-357-360 (21 Aralik 2026): 1914 Bati Afrika — Gana/Fildisi, Sierra Leone/Gine, Gambiya/Senegal/Gine-Bissau sinir seridi + Dogu Cin kapsama noktalari (45)
     "yerlesimler_postit_357_360.js",
+    # POSTIT-349 (21 Aralik 2026): 1914 Dogu Fengtian/Jiandao yerlesim kapsami (Yanji, Hunchun, Linjiang)
+    "yerlesimler_postit_349.js",
 ]
