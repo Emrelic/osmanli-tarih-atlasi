@@ -185,6 +185,48 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1B_1223 = [
   kesinlik:"tartismali",
   yayin_adayi:true,
   kaynak:"Gencer, Uluslararası Sosyal Araştırmalar Dergisi 9/42 (2016), PDF s. 2 ve 9 — açıldı ve okundu",
-  ic_not:"SAVAŞ ANLATISI 23.12." }
+  ic_not:"SAVAŞ ANLATISI 23.12." },
+
+// ---- Mora isyanı (1821) ----
+{ id:"sa-mora-isyani-1821-seyir", tur:"savas-hikayesi",
+  baslik:"Mora: Kalavrita'dan yarımadaya",
+  olay:["1821-04-02|Mora'da ilk silahlı ayaklanma"],
+  kisa:"Ordu Yanya'da Tepedelenli ile uğraşırken 2 Nisan'da Kalavrita'da isyan başladı.",
+  metin:"Hurşid Paşa, Tepedelenli Ali Paşa üzerine gönderilirken Mora'daki birliklerini de götürdü ve yarımadada güvenlik açığı doğdu. 2 Nisan 1821'de (eski takvimle 21 Mart) Kalavrita'da isyan başladı; şehirde 200'den fazla Müslüman öldürüldü. Ardından Argos'taki Müslümanlar saldırıya uğradı. Haberler yayılınca Müslümanlar Tripoliçe'ye, Koron, Moton, Navarin ve Lala kalelerine sığındı. Patras'taki az sayıda asker direnemeyip bir kısım halkla şehri terk etti; şehir isyancıların eline geçti ve binlerce Türk öldürüldü. Tripoliçe Müslümanları ordudan acil yardım istedi; yardım yetmedi ve şehir 5 Ekim'de düştü.",
+  kesinlik:"kesin",
+  yayin_adayi:true,
+  kaynak:"Ali Fuat Örenç, «200. Yılında Mora'da Tripoliçe Katliamı (5 Ekim 1821)», TTK sempozyum bildirisi (ttk.gov.tr/wp-content/uploads/2024/05/1-Ali-Fuat-Turkce.pdf), PDF s. 7-10 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Makale Türk kayıplarını merkeze alan bir TTK sempozyum bildirisidir; Yunan tarafı kayıpları için bu kartta kaynak açılmadı. Tripoliçe ayrıntısı yun14-tripolice-sayilar-1821 kartında." },
+
+{ id:"sa-mora-isyani-1821-rakam", tur:"savas-hikayesi",
+  baslik:"Mora'nın ilk haftaları sayılarla",
+  olay:["1821-04-02|Mora'da ilk silahlı ayaklanma"],
+  kisa:"İsyan öncesi görüşmede Rum temsilciler 40 bin silahlanabilir milise karşı 12 bin Müslümandan söz etti.",
+  metin:"Salih Ağa'nın Rum ileri gelenlerini çağırdığı görüşmede bazı temsilciler Mora'da eli silah tutan 40 bine yakın milis bulunduğunu, Müslümanlardan ise 12 bininin silahlanabileceğini söyledi; güvenlik açığı için 5-6 bin Osmanlı askeri istenmesini önerdiler. Kalavrita'da ilk gün 200'den fazla Müslüman öldürüldü. Yanya'daki ordudan Anabolu'ya 3.500 kişilik bir birlik gönderildi. Tripoliçe'de 5 Ekim'den sonra öldürülenler için sayılar 10 bin ile 40 bin arasında değişir; Kolokotronis 32 bin yazar.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Örenç, TTK bildirisi, PDF s. 8-22 (ttk.gov.tr/wp-content/uploads/2024/05/1-Ali-Fuat-Turkce.pdf) — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Kolokotronis ve Stathakopoulos aktarımları makale üzerinden." },
+
+// ---- Hersek isyanı (1875) ----
+{ id:"sa-hersek-1875-seyir", tur:"savas-hikayesi",
+  baslik:"Hersek: Nevesin'e dönen mülteciler",
+  olay:["1875-06-19|Hersek İsyanı'nın başlaması: Şark Meselesi'nin yeniden alevlenmesi"],
+  kisa:"Karadağ'a sığınan köylüler affedilip döndü; dönüş yeni bir ayaklanmaya dönüştü.",
+  metin:"Nevesin kasabasından 160 kişi, zaptiyelerin zulmünden, ağnam vergisinin ve askerlik bedelinin ağırlığından yakınarak 1874-1875 kışında Karadağ'a sığındı. Prens Nikola Rus elçisi İgnatiyev'den aracılık istedi; Sadrazam Esad Paşa mültecileri affetti ve Bosna valisine şikâyetlerin incelenmesini emretti. Dönenler bunu zayıflık saydı ve halkı isyana çağırdı. Temmuz 1875'te Nevesin kaza müdürü kaçmaya zorlandı, engel olmaya çalışan zaptiyeler öldürüldü, yollar kesildi. Hareket büyüyerek 1876'da Sırbistan, Karadağ ve Bulgaristan'ı da içine alan bir krize dönüştü.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Tufan Turan, «İspanya Elçilik Raporlarında 1875 Hersek İsyanı», Belleten (belleten.gov.tr/tam-metin-pdf/337/tur), PDF s. 2-3 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. Başlangıç günü tartışmalı: kaynaklar genelde 24 Temmuz, Jorga 31 Temmuz, Danişmend 13 Nisan 1875 verir; Turan İspanyol raporuna dayanarak 13 Nisan'ı daha olası bulur. Kronoloji 19 Haziran (değiştirilmedi)." },
+
+{ id:"sa-hersek-1875-rakam", tur:"savas-hikayesi",
+  baslik:"160 mülteciden 2 bin gönüllüye",
+  olay:["1875-06-19|Hersek İsyanı'nın başlaması: Şark Meselesi'nin yeniden alevlenmesi"],
+  kisa:"Kıvılcım küçüktü; dış yardım hızla geldi.",
+  metin:"Karadağ'a 1874-1875 kışında sığınan Nevesinliler 160 kişiydi. Sırbistan'da Temmuz 1875'te kurulan «Ayaklanmaya Yardım Komitesi» Ağustos ayı içinde isyancılara 2 bin kişilik bir gönüllü gücü, yiyecek, mühimmat ve 3 milyon duka ulaştırdı. İsyanın başlangıcında çarpışan iki tarafın mevcudu ve kayıpları okunan bölümde verilmez (kaynakta yok). Başlangıç günü için bile üç ayrı tarih dolaşır: 13 Nisan, 24 Temmuz, 31 Temmuz 1875.",
+  kesinlik:"tartismali",
+  yayin_adayi:true,
+  kaynak:"Turan, Belleten (belleten.gov.tr/tam-metin-pdf/337/tur), PDF s. 2-5 — açıldı ve okundu",
+  ic_not:"SAVAŞ ANLATISI 23.12. 3 milyon duka rakamı makaledeki aktarımdır; ikinci kaynak aranmadı." }
 
 ];
