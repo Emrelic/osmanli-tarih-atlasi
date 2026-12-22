@@ -1,0 +1,42 @@
+anahtar	eski_gun	kaynakli_gun	kaynak	hukum	kaynak_kodu	not
+OLAYLAR[39] m-012977	1692-01-01	1692	TDV 'GİRİT' maddesi	teyit-yil	TDV	TDV pasajı: "Granbosa Kalesi ise 1692 yılında ele geçirilmişti." Gün yok. Not: TDV 'AHMED III' Granbosa'yı 1715 Mora seferi bağlamında da sayıyor (iç tutarsızlık); GİRİT 1692 diyor.
+OLAYLAR[40] m-013233	1715-01-01	1715	TDV 'GİRİT' maddesi; TDV 'AHMED III'	teyit-yil	TDV	TDV pasajı: "Spinalonga ile Suda kaleleri ... 1127 (1715) yılında Venedik'e karşı açılan Mora seferi sırasında fethedildi." Gün yok.
+OLAYLAR_EK[58] m-010873	1530-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırına (Cloudflare 1015) takıldı; Estergon/Segedin okunamadı, aşılmadı.
+OLAYLAR_EK5[28] m-009162	1405-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı; arama boş döndü.
+OLAYLAR_EK5[29] m-009181	1406-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+OLAYLAR_EK5[398] m-011270	1555-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+OLAYLAR_EK11[2] m-009423	1426-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+OLAYLAR_EK12[3] m-010988	1537-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+OLAYLAR_EK21[3] m-010990	1537-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+OLAYLAR_SENKRON_0930[19] m-008691	1372-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+KRONOLOJI_SINIR_ONCE1281_GERIYE[415] m-008482	1352-01-01		TDV	teyit-edilemedi		teyit-edilemedi: TDV hız sınırı (1015) nedeniyle okunamadı.
+OLAYLAR_ORTADOGU_0919[0] m-014398	1801-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 verdi (hiz siniri/engel), asilmadi. Diriye maddesinde Turabe/Tâif gecmiyor.
+OLAYLAR_ORTADOGU_0919[1] m-014795	1816-01-01			teyit-edilemedi		TDV'de okunamadi: site 429/403 verdi, asilmadi.
+OLAYLAR_2S_0919[63] m-016789	1911-01-01	1911	TDV 'TEVÂRİK' (ve FİZAN)	teyit-yil	TDV	TDV pasajı: 'Şeyh Amud 1911 yılında Fransızlar'ın burayı işgal etmesine kadar Osmanlı Devleti'nden maaş aldı' (Canet). Gün yok; 3 Mayıs TDV'de çıkmadı.
+OLAYLAR_P0069[7] m-014069	1788-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 engeli, asilmadi.
+OLAYLAR_P0069[8] m-014123	1790-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 engeli, asilmadi.
+OLAYLAR_SERHAT[1] m-009599	1443-01-01			teyit-edilemedi		TDV'de okunamadi: site 429/403 engeli, asilmadi.
+OLAYLAR_P0043KIRIM[0] m-010805	1526-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 engeli, asilmadi.
+OLAYLAR_P0048[0] m-011830	1592-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 engeli, asilmadi.
+OLAYLAR_P0050[1] m-010835	1527-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 engeli, asilmadi.
+OLAYLAR_P0051[0] m-010083	1480-01-01			teyit-edilemedi		TDV'de aranmadi: site 429/403 engeli, asilmadi.
+OLAYLAR_P0055[1] m-009261	1412-01-01			teyit-edilemedi	TDV	Madde başlığı boş; TDV MÛSÂ ÇELEBİ'de 1412 baharı (815) İnceğiz savaşı ve Stefan Lazareviç geçiyor ama Şehirköy olayı/günü okunmadı. Gün bulunamadı.
+OLAYLAR_P0056[1] m-013810	1769-01-01			teyit-edilemedi	TDV	Konu belirsiz (b boş), TDV'de aranmadı/okunamadı; sonra site kısa/boş yanıt vermeye başladı, aşılmadı.
+OLAYLAR_P0056[2] m-014070	1788-01-01			teyit-edilemedi	TDV	Mogilev 1788 olayı TDV'de aranmadı; site yanıtı sonradan kısa/boş döndü, aşılmadı.
+OLAYLAR_P0056[11] m-015221	1836-01-01			teyit-edilemedi	TDV	TDV SİLİSTRE gövdesinde 1836 geçen pasaj bulunamadı (ilk okumada 1773 kuşatması var); sonraki okuma boş sayfa döndü.
+OLAYLAR_P0057[29] m-017618	1921-01-01			teyit-edilemedi	TDV	TDV BURDUR okuması site kısa/boş yanıt verdiği için tamamlanamadı; gün okunmadı.
+OLAYLAR_ORTACAG_IRAN_TURAN[145] m-006249	1194-01-01			teyit-edilemedi	TDV	Harezmşah/Irak 1194: TDV aramasında aday çıkmadı; Osmanlı dışı, okunamadı.
+OLAYLAR_LAB19_BOS_1119[7] m-011194	1551-01-01			teyit-edilemedi	TDV	TDV BİNGAZİ'de 1551 tarihli pasaj bulunamadı (ilk okuma kısmi); sonra site boş yanıt verdi.
+OLAYLAR_LAB19_BOS_1119[8] m-011641	1578-01-01			teyit-edilemedi	TDV	TDV BİNGAZİ'de 1578 tarihli pasaj bulunamadı; gövde sonradan boş döndü.
+OLAYLAR_DEVLETSIZ_1217[2] m-010095	1481-01-01			teyit-edilemedi	TDV	Sart 1481: TDV'de aranmadı; site boş/kısa yanıt vermeye başladı, aşılmadı.
+OLAYLAR_DEVLETSIZ_1217[3] m-010555	1514-01-01			teyit-edilemedi	TDV	Karadağ sancağı 1514: TDV aramaları (karadağ, iskender bey, zeta) sonuçsuz; okunamadı.
+OLAYLAR_DEVLETSIZ_1217[4] m-011255	1554-01-01	1553	TDV 'TİLİMSÂN'	tarih-celiski	TDV	TDV pasajı: "960'ta (1553) Cezayir'den büyük bir ordu sevkedilince Tilimsân şehri Sâlih Reis kumandasındaki Osmanlı ordusu tarafından kesin biçimde ele geçirildi." Kayıt 1554; gün yok.
+OLAYLAR_KI117[2] m-012871	1686-01-01			teyit-edilemedi		TDV araması yapılmadı: Cloudflare doğrulaması çıktı (aşılmadı).
+OLAYLAR_OK104[3] m-009600	1443-01-01			teyit-edilemedi		TDV 'kruya' maddesi okunamadı: Cloudflare doğrulaması çıktı (aşılmadı). Arama adayı: /kruya, /iskender-bey.
+OLAYLAR_P0917TARAF[3] m-016449	1892-01-01			teyit-edilemedi		TDV'de okunmadı: Cloudflare doğrulaması çıktı (aşılmadı).
+OLAYLAR_P0917KOSU13[29] m-015254	1838-01-01			teyit-edilemedi		TDV 'soçi' araması sonuç vermedi; çerkezler maddesi Cloudflare nedeniyle okunamadı.
+OLAYLAR_P0068[3] m-013744	1763-01-01			teyit-edilemedi		TDV 'KABARTAYLAR' okundu: Mozdok yalnız bugünkü nüfus bağlamında geçiyor, 1763 kale yapımı geçmiyor.
+OLAYLAR_P0068[4] m-010003	1475-01-01			teyit-edilemedi		TDV 'çerkezler' Cloudflare nedeniyle okunamadı.
+OLAYLAR_0073_IRAN_YANYA[0] m-014869	1821-01-01			teyit-edilemedi		Cloudflare nedeniyle TDV 'iran' okunamadı.
+OLAYLAR_GEZGINLER[108] m-012411	1641-01-01			teyit-edilemedi		TDV 'bahçesaray' araması sonuç vermedi.
+OLAYLAR_GEZGINLER[114] m-012458	1645-01-01			teyit-edilemedi		TDV 'hanya' araması sonuç vermedi.
