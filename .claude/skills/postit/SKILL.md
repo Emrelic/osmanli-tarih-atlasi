@@ -3,9 +3,31 @@ name: postit
 description: Haritadaki post-it notlarından (GitHub Issues, etiket harita-notu) sahipsiz BİR notu bu oturuma alır; not arşive gidene kadar bu oturumun uhdesinde kalır. Önceki Claude yorumlarını okuyup devralır, araştırır, düzeltir, raporu ya da soruyu post-it'in altına yazar ve Emre'nin cevabını arka planda bekler (cevap gelince kendiliğinden devam eder). Emre "/postit", "/postit 12" ya da aynı oturumda "devam" yazınca çalışır. 1 not = 1 oturum; iş bitince oturum kendini emekli eder (arşivler).
 ---
 
-# /postit — bir post-it, bir oturum
+# /postit — bir post-it, bir oturum (ya da bir GRUP, bir oturum)
 
-Bu oturum **tek bir notun sahibidir** ve not arşive gidene kadar sahibi kalır. Cevap yazmak notu
+## İki çalışma biçimi (Emre, 22 Aralık 2026)
+Dağıtıcı her sahipsiz not için hangi biçimin uygun olduğuna **kendisi karar verir** (Emre'ye sormaz):
+- **TEKİL:** sahipsiz tek not, başka notla ortak kök nedeni/bölgesi/dosyası yok → yeni oturum,
+  `/postit <no>` (1 not = 1 oturum). Tekil biçimde oturum ikinci not almaz.
+- **GRUP:** aynı işle ilgili notlar (aynı bölge, aynı kök neden, aynı veri dosyası, aynı tarih
+  kümesi; en çok 8 not, `GRUP_UST`) tek oturumda toplanır: `/postit <ilk-no> --grup <ad>` ile
+  başlar, oturum aynı gruptaki öteki notları `py arac/not.py al <no> --grup <ad>` ile alır.
+  Grup adı küçük harf+tire (`balkan-1999`, `bosluk-1914`). Grup etiketi `grup:<ad>` ve `oturum:<id>`
+  birlikte tutulur. Grup oturumu bağlamı %50'yi geçince yeni not almaz (dağıtıcı yeni oturum açar).
+- **Dağıtıcının karar sırası (token tasarrufu):** ① not, daha önce bir oturuma/gruba verilmiş
+  işin devamıysa (aynı bölge, aynı kök neden, o oturumun önceki notlarının yorumunda geçiyorsa) ve o
+  oturumun bağlamı %50'nin altındaysa ve grubu 8'den azsa → **o oturuma/gruba ekle**
+  (`al <no> --grup <aynı-ad>`; yeni oturum açma) ② yoksa, bekleyen benzer sahipsiz notlar varsa
+  hepsini gruplayıp **bir yeni grup oturumu** aç ③ yoksa **tekil** yeni oturum aç. Benzerlik
+  ölçütü: aynı kıta/bölge + aynı sorun türü (boşluk, üst üste binme, sınır oturmaması,
+  "bu devlet var mı") ya da aynı devlet/dosya. Emin değilsen tekil aç.
+- Hangi biçimde olursa olsun: sahiplik arşive kadar oturumdadır; `bekle` grup biçiminde
+  `py arac/not.py bekle --grup` ile yapılır; her not için ayrı cevap, ayrı `son:` etiketi.
+- Eşzamanlı oturum sayısı: en çok 2 (Emre'nin 22.12 "kaynakları kullan" emriyle 1'den 2'ye çıkarıldı);
+  eczane makinesinde mesai saatinde 1 ve hafif iş.
+
+## Tekil biçimin kuralı
+Tekil oturum **tek bir notun sahibidir** ve not arşive gidene kadar sahibi kalır. Cevap yazmak notu
 bırakmaz. Koordinatör yoktur, koordinasyonu etiketler yapar: `oturum:<id>` notun sahibini,
 `son:claude|emre` sıranın kimde olduğunu gösterir.
 
@@ -31,7 +53,11 @@ Bu bir `/postit` oturumu DEĞİLDİR; notu kendisi çözmez, yalnız oturum aça
 1. `py arac/not.py sahipsiz-bekle --atla "<işlenen numaralar>"` — **Bash `run_in_background: true`**
    (3-5 dk aralıkla yalnız GitHub'a bakar; model çalışmaz). Çıkış 0 ve `SAHIPSIZ #N model=…` satırı
    → uygulama dağıtıcıyı uyandırır.
-2. **Eşzamanlılık: en çok 1 post-it oturumu.** `mcp__ccd_session_mgmt__list_sessions`
+2. **Eşzamanlılık: en çok 2 post-it oturumu (22.12.2026'dan beri; önceden 1).** Önce yukarıdaki
+   "Dağıtıcının karar sırası"nı uygula: not mevcut bir oturumun/grubun devamıysa yeni oturum
+   AÇMA, notu o oturuma gönder (`SendMessage` ile "`py arac/not.py al <no> --grup <ad>`") ya da
+   benzer sahipsizleri gruplayıp tek grup oturumu aç (`prompt`: `postit skill'ini args "<no> --grup <ad>"
+   ile çağır`). Aşağıdaki sayım, sınırı bu kuralla okur. `mcp__ccd_session_mgmt__list_sessions`
    `{"linked": true}` ile dağıtıcının başlattığı oturumlardan **çalışan (`isRunning`)** ya da
    notunu hâlâ işleyen (başlığı `#<no>` ile başlayan, arşivlenmemiş) var mı bak. Varsa yenisini
    açma ve o numarayı `--atla`ya EKLEME (sıra ona geri gelecek): 1. adımı
@@ -57,7 +83,12 @@ Kendi modelini bil (sistem isteminde yazar) ve `--model`e ver: `opus` ya da `son
 py arac/not.py al --model sonnet            # bu oturumun notu varsa onu, yoksa sıradaki sahipsiz not
 py arac/not.py al 12 --model sonnet         # Emre numara verdiyse
 py arac/not.py al 12 --zorla --model opus   # Emre "/postit 12 zorla" dediyse: başka oturumdan devral
+py arac/not.py al 12 --grup balkan-1999 --model sonnet   # GRUP biçimi: aynı gruptaki notları tek oturuma al (en çok 8)
+py arac/not.py bekle --grup                 # GRUP biçimi: bütün notlardan birine cevap gelene kadar bekle
 ```
+- Args `<no> --grup <ad>` ise GRUP biçimidir: ilk notu bu komutla al, ardından grup adıyla aynı
+  etiketi taşıyan öteki notları (dağıtıcı numaraları verir) `al <no> --grup <ad>` ile ekle; her
+  not için ayrı oturum adı yazma, oturum adı `Grup <ad> — #<no1> #<no2> …` olsun.
 - Bu oturumun zaten bir notu varsa `al` YENİ NOT ALMAZ, kendi notunu basar ("— devam"). Emre
   aynı oturumda "devam" ya da yeniden `/postit` yazdıysa yaptığın budur: notu oku, son yoruma bak.
 - `--zorla` YALNIZ Emre "zorla" yazdıysa ve yalnız numaralı notta kullanılır. Tek istisna:
