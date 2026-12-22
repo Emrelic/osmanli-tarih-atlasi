@@ -658,7 +658,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Semerkant",
   d:"Tevekkel Han Taşkent, Yesi (Türkistan) ve Semerkant'ı ele geçirerek Kazakistan'ın sınırlarını Mâverâünnehir'e kadar genişletti. Bir bozkır hanlığının Timurlu başşehrine girmesi, Orta Asya'daki güç dengesinin XVI. yüzyıl sonundaki en büyük kaymasıdır.",
-  kaynak:"kazakistan (TDV) — yıl YAKLAŞIK, kaynak Tevekkel dönemini verip gün vermiyor" },
+  kaynak:"kazakistan (TDV) — yıl YAKLAŞIK, kaynak Tevekkel dönemini verip gün vermiyor", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki/teyitsiz: UNESCO c.V'te Taşkent'i Tevekkel değil II. Abdullah'ın kuvvetlerinin aldığı, Tevekkel'in ise 1594'te Özbeklere karşı Rus yardımı aradığı ve ancak 1598'de Abdullah'ın ölümü sırasında Kazak akını yaptığı yazılıdır; Taşkent-Yesi-Semerkant'ın 1594'te Tevekkel tarafından alındığı ifadesi okunan hiçbir akademik kaynakta bulunamadı. Atlas «1594-01-01» yıl da ikinci kaynakla destekli değil. Barthold Four Studies I (Kazaklar bölümü, s. 157-160) arandı, Tevekkel geçmiyor. TDV 'kazakistan' ifadesi tek dayanak kaldı; hakemli karar için ek kaynak (Howorth, Burton, Levshin) okunmadı. [k2: History of Civilizations of Central Asia, V (UNESCO 2003): «Tevke (Tevekkel) 1582–98»; 1594'te Çar Fyodor'a elçi yolladı (Özbek II. Abdullah ve Küçüm'e karşı destek); «After numerous campaigns, [ʿAbdullāh Khān II's] troops conquered Tashkent»; Abdullah Han «died in 1598 while preparing to deal with a Kazakh invasion under Tevke Khan» — https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): Taşkent, Yesi ve Semerkant ele geçirme iddiası TDV dışında teyitsiz; ikinci kaynak bulunana kadar t:1594-01-01 değiştirilmemeli ama ic_not'a \"yalnız TDV; UNESCO c.V Taşkent'i II. Abdullah'a, Tevekkel'in Özbek seferini 1598'e bağlar\" notu yazılmalı. Haritada bu maddeye bağlı Taşkent/Yesi/Semerkant sahipliği kırılması varsa kaynak kuralı için ek araştırma gerekir." },
 
 { kimlik:"m-011913","toprak":false,  taraflar:["kazak-hanligi"], t:"1598-01-02", b:"Tevekkel Han Buhara önünde II. Abdullah'a yenildi", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","savas","toprak-kayip","konu-askeri"],
@@ -1013,7 +1013,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   etiket:["askeri","siyaset","hanedan","konu-askeri","konu-siyasi","konu-hanedan","konu-sanayi"],
   yer_id:"Kaşgar",
   d:"1416'da Timur'un torunu Uluğ Bey, Emîrek Ahmed'in idaresindeki Kâşgar'a da hâkim oldu ve aynı yıl Duğlatlar Tarım havzasından tamamen uzaklaştırıldı. Ancak Duğlatlar geri döndü ve Kâşgar'ı tekrar ele geçirerek 1499 veya 1514'e kadar hüküm sürdü.",
-  kaynak:"kasgar (TDV)" },
+  kaynak:"kasgar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV kasgar + Barthold; [yalnız yıl teyitli; gün teyitsiz] — Barthold olayı 1416'nın Mart-Nisan seferi sonrasına yerleştirir, yani 1416-01-01 gerçek olaydan öncedir; sınıra bağlı değilse t:1416-01-01 konvansiyonu (yıl bilinen madde) uygundur. Duğlatların Tarım'dan uzaklaştırılması kısmı Barthold'da ayrıca okunmadı. [k2: V. V. Barthold, Four Studies II: Ulugh-Beg (Brill 1958), §39 ve Ek B: «1416. Ulugh-beg on the Sir-Darya against the Uzbeks (March-April). He annexes Kashghar. Embassy from Moghulistan»; Ahmad'ın Herat'a bahar 1416'da dönüşü, Kâşgar'da vali bırakılması — https://archive.org/details/barthold-1963-four-studies-history-central-asia-v-2]" },
 
 { kimlik:"m-010556","toprak":true,  taraflar:["mogulistan","yarkent-hanligi"], t:"1514-01-02", b:"Sultan Said Han Yarkent (Sa'îdiyye) Hanlığı'nı kurdu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["kurulus","hanedan","siyaset","konu-siyasi","konu-hanedan"],
@@ -1317,7 +1317,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   etiket:["askeri","isgal","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Hîve",
   d:"Türkmen boyları, Hîve ile Buhara ile İran arasındaki boşlukta hareket serbestliği bulmuşlardı; 1873'te Rusların Hîve Hanlığı'nı egemenlikleri altına alması bu dengeyi bozdu. Bundan sonra Türkmenlerin karşısında bölgesel hanlıklar değil doğrudan bir imparatorluk ordusu vardı.",
-  kaynak:"turkmenler (TDV) — gün YAKLAŞIK; Hîve'nin düşüşü Rus/Özbek dosyalarının konusudur" },
+  kaynak:"turkmenler (TDV) — gün YAKLAŞIK; Hîve'nin düşüşü Rus/Özbek dosyalarının konusudur", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + UNESCO c.V; [yalnız yıl teyitli; gün teyitsiz] — 10 Haziran 1873 günü okunan kaynaklarda yok. Not: UNESCO «savaşmadan» der; Hîve'nin teslimi (Haziran 1873) literatürde yaygın ama bu iki kaynakta gün yok; MacGahan/Schuyler (Hîve Seferi) okunmadı. [k2: History of Civilizations of Central Asia, V (UNESCO 2003): «Finally in 1873 Russia subjugated Khiva without a blow being struck» — https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): Sınıra bağlı değilse t:1873-06-10 → 1873-01-01; bağlıysa «[yalnız yıl teyitli; gün teyitsiz]» notuyla kalır." },
 
 { taraflar: ["rusya", "turkmen"], kimlik:"m-016195","toprak":false, yer_id:"Göktepe (Gökdepe / Geok Tepe)",  t:"1879-09-01", b:"Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
@@ -1355,13 +1355,13 @@ window.KRONOLOJI_ORTA_ASYA = [
   etiket:["kultur","edebiyat","din","konu-kisiler","konu-din","konu-kultur"],
   yer_id:"Esterâbâd (Gürgân)",
   d:"Göklen uruğunun Gerkez kabilesinden Mahtumkulu, genellikle kabul edildiğine göre 1146'da (1733) Etrek ile Gürgen nehirleri arasındaki Hacıgovşan'da doğdu. Babası Dövletmemet Azadi de şairdi. Buhara'daki Kükeltaş ve Hîve'deki Şirgazi medreselerinde okudu, Şirgazi'de talebe halifesi oldu ve orada Türkmenler için bir bölüm açıldı. Kendisinden öncekiler gibi klasik Türk edebiyat diliyle değil canlı Türkmen şivesiyle yazarak Türkmen edebî dilinin doğuşunu sağladı.",
-  kaynak:"mahtumkulu (TDV, madde: mahtumkulu — içerik okundu, 2026-08-22); doğum yılı kaynağın kendi ifadesiyle 'genellikle kabul edildiğine göre'" },
+  kaynak:"mahtumkulu (TDV, madde: mahtumkulu — içerik okundu, 2026-08-22); doğum yılı kaynağın kendi ifadesiyle 'genellikle kabul edildiğine göre'", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + UNESCO c.V (1733-1783); [yalnız yıl teyitli; gün teyitsiz]. Not: Mahtumkulu'nun doğum yılı literatürde 1724-1733 arasında değişir (okunmadı); iki okunan kaynak 1733'te birleşiyor. Ölüm (m-014020, 1783) için de aynı iki kaynak 1783'ü verir. [k2: History of Civilizations of Central Asia, V (UNESCO 2003), Türkmen edebiyatı bölümü: «Makhtumkuli (Makhdum-Qulı Firaqı) (1733–83)» — https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
 { taraflar: ["turkmen"], kimlik:"m-014020","toprak":false,  t:"1783-01-02", b:"Mahtumkulu'nun ölümü — beş yüz şiir, tek bir halkın sesi", tur:"olum", onem:4, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","olum","konu-kisiler","konu-kultur"],
   yer_id:"Esterâbâd (Gürgân)",
   d:"Şairin 1197'den (1783) sonraki bir tarihte öldüğü sanılmaktadır; tesbit edilen şiirlerinin sayısı 500'ü bulur. Türkmen kabileleri arasında kanlı çarpışmaların yaşandığı, İran Şahlığı ve Hîve Hanlığı'nın Türkmenlerle mücadeleye giriştiği bir dönemde yerinden edilen, esir pazarlarında satılan halkına yanmış ve Türkmen birliğini sağlamayı en büyük ideal saymıştır. XVIII. yüzyıl Türkmen sosyal hayatının analizi onun şiirlerinden yapılabilmektedir.", ic_not_d:"⚠️ Ölüm tarihi kesin değildir, kaynak '1783'ten sonra' diyor.",
-  kaynak:"mahtumkulu (TDV) — TARİH YAKLAŞIK, kaynak kesin yıl vermiyor" },
+  kaynak:"mahtumkulu (TDV) — TARİH YAKLAŞIK, kaynak kesin yıl vermiyor", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + UNESCO c.V; [yalnız yıl teyitli; gün teyitsiz]; kayıt zaten «TARİH YAKLAŞIK» beyanlı, UNESCO 1783'ü kesin verdiği için beyan hafifletilebilir. [k2: History of Civilizations of Central Asia, V (UNESCO 2003): «(1733–83)» — https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
 { taraflar: ["turkmen"], kimlik:"m-015348","toprak":false,  t:"1842-01-01", b:"Mahtumkulu'nun şiirlerinin yayımlanması başladı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","bilim","konu-bilim","konu-kultur"],
