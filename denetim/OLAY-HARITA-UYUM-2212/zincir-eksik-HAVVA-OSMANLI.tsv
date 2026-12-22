@@ -1,0 +1,45 @@
+anahtar	kimlik	gun	devlet	sinif	gerekce	oneri
+OLAYLAR[41]	m-012744	1672-10-18	osmanli	C	Bucaş: Podolya/Kamaniçe Osmanlı kazanımı; Bucaş ve Kamaniçe yerleşimlerinde s:/kd: yok (stub), gövde değişmiyor	Kamaniçe ve Podolya yerleşimlerine kaynaklı Osmanlı dönemi (1672) yaz; odak_yer Kamaniçe
+OLAYLAR[76]	m-017710	1922-09-09	osmanli	C	İzmir yerleşimi stub (s:/isg: yok); 1919 Yunan işgali ve 1922-09-09 kurtuluş zincirde yok	İzmir: isg:[1919-05-15..1922-09-09 yunanistan] ekle (kaynak doğrula)
+OLAYLAR_EK[83]	m-017434	1919-01-10	osmanli	C	Medine yerleşimi stub (s: yok); teslim Hicaz'a geçişi zincirde yok	Medine/Hicaz için 1919-01-10 kaynaklı sahip kırılması (hicaz krallığı/haşimi) ekle
+OLAYLAR_EK[84]	m-017462	1919-05-15	osmanli	C	İzmir stub; 1919-05-15 Yunan işgali zincirde yok	İzmir isg yunanistan 1919-05-15
+OLAYLAR_EK2[58]	m-011802	1590-03-21	osmanli	C	odak_yer İstanbul; Tebriz s: 1501-07-01..1736-03-08 safevi kesintisiz, 1585-1603 Osmanlı dönemi s:de yok	Tebriz için 1585-1603 Osmanlı dönemi (isg/s) kaynakla ekle; odak_yer Tebriz
+OLAYLAR_EK2[60]	m-012120	1612-11-20	osmanli	C	Nasuh Paşa iadesi: Tebriz/Revan/Gence Safevi zinciri 1612'de kırılmıyor (Revan s: 1747 sonrası tek dönem); odak İstanbul	Tebriz-Revan-Şirvan 1612 geri verilişi için sahip kırılması (kaynak doğrulat); odak_yer Tebriz
+OLAYLAR_EK3[2]	m-009135	1403-02-01	osmanli	C	Ahtapolu/İğneada/Rezve stub (s: yok); Bizans'a bırakılan kıyı şeridi zincirde yok	Istıranca kıyısı yerleşimlerine 1403 Bizans dönemi ekle (kaynakla)
+OLAYLAR_EK4[8]	m-014652	1811-10-01	osmanli	C	Yenbu stub; Hicaz sahip zinciri (Vehhabi/Mısır) yok	Yenbu/Hicaz için 1811 Mısır-Kavalali dönemi ekle (kaynakla)
+OLAYLAR_EK4[21]	m-014892	1821-08-19	osmanli	C	Kordofan/Ubeyyid stub; 1821 Mısır fethi zincirde yok	Ubeyyid/Kordofan misir-kavalali 1821-08-19 ekle
+OLAYLAR_EK4[50]	m-015170	1833-05-06	osmanli	C	Kütahya uzlaşması Suriye/Adana'yı Kavalalı'ya verdi; Halep/Şam zincirinde 1832-1840 misir-kavalali yok	Suriye şehirlerine 1833 misir-kavalali dönemi ekle (kaynakla)
+OLAYLAR_EK4[65]	m-015326	1840-11-27	osmanli	C	1840 Suriye Mısır'dan alınıyor; Halep zincirinde 1832-1840 misir-kavalali kırılması yok	Suriye şehirleri 1832..1840 misir-kavalali, 1840-11 Osmanlı
+OLAYLAR_EK5[23]	m-009119	1402-09-15	osmanli	C	Karaman zinciri 1402-09-15 var; Germiyan/Menteşe/Aydın/Teke/Candar zincirleri stub ya da yok	öteki beyliklere 1402-09 Osmanlı->beylik kırılması ekle (kaynakla)
+OLAYLAR_EK5[24]	m-009121	1402-12-14	osmanli	C	İzmir stub; Timur 1402-12-14 zincirde yok	İzmir 1402-12-14 timurlu (kaynakla)
+OLAYLAR_EK5[25]	m-009123	1402-12-20	osmanli	C	Bursa/Balıkesir zincirinde 1402-12-20 yakınında kırılma yok; Îsâ Çelebi kaydı yok	Bursa/Karesi için isa-celebi dönemi (kaynakla) ya da yıl düzeyi
+OLAYLAR_EK5[257]	m-013908	1775-05-07	osmanli	C	Bukovina/Kuzey Boğdan yerleşimleri yok; Çernivtsi/Suçava için Avusturya devri zincirde yok	Bukovina şehirlerine 1775-05-07 macaristan-habsburg kırılması (kaynakla)
+OLAYLAR_EK5[274]	m-014449	1803-04-30	osmanli	C	Mekke stub (577 karakter, s: yok); Vehhabi dönemi yok	Mekke/Medine 1803-04-30..1803-08-06 suud-birinci (kaynakla)
+OLAYLAR_EK5[275]	m-014453	1803-08-06	osmanli	C	Mekke stub; Gālib dönüşü zincirde yok	aynı kayıt (Mekke 1803-08-06)
+OLAYLAR_EK5[431]	m-013353	1723-08-01	osmanli	C	Şamahı/Tiflis zincirinde 1723 Osmanlı girişi yok (sonrası boşluk)	Şamahı-Tiflis 1723-24 Osmanlı dönemi (kaynakla)
+OLAYLAR_EK5[438]	m-014183	1792-02-12	osmanli	C	Vehrân (Oran) yerleşim adı bulunamadı; 1792 devri zincirde yok	Oran yerleşimi bul/ekle: 1792-02-12 ispanya->cezayir-ocagi
+OLAYLAR_EK5[452]	m-017566	1920-07-07	osmanli	C	Batum stub (403 karakter, s: yok); 1920-07-07 Gürcü devri zincirde yok	Batum 1920-07-07 gürcistan; 1918-03 Osmanlı
+OLAYLAR_EK5[477]	m-017151	1916-08-07	osmanli	C	Muş stub (169 karakter, s: yok); 1916 Rus işgali ve geri alma zincirde yok	Muş isg:[rusya 1916-02..1916-08-07] ve sonrası (kaynakla)
+OLAYLAR_EK5[478]	m-017157	1916-08-25	osmanli	C	Muş stub; 1916-08-25 yeniden Rus eline geçiş zincirde yok	Muş isg rusya 1916-08-25..1917 (kaynakla)
+OLAYLAR_EK5[479]	m-017213	1917-05-01	osmanli	C	Muş stub; 1917-05-01 kesin kurtuluş zincirde yok	Muş isg bitişi 1917-05-01
+OLAYLAR_EK6[27]	m-012991	1693-05-27	osmanli	C	Yanova zincirinde 1693-05-27 yakında kırılma yok	Yanova 1693 Habsburg kırılması (kaynakla)
+OLAYLAR_EK6[46]	m-015135	1832-03-01	osmanli	C	Annaba stub (151 karakter); 1832-03-01 Fransız işgali zincirde yok	Annaba isg fransa 1832-03-01 (kaynakla)
+OLAYLAR_EK6[48]	m-015182	1833-09-29	osmanli	C	Bicâye stub; 1833-09-29 işgal zincirde yok	Bicâye isg fransa 1833-09-29 (kaynakla)
+OLAYLAR_EK6[52]	m-016265	1883-01-19	osmanli	C	Ubeyyid/Kordofan stub; 1883 Mehdî geçişi zincirde yok	Ubeyyid mehdi 1883-01-19
+OLAYLAR_EK6[61]	m-016899	1913-03-26	osmanli	C	Edirne zinciri 1413-1920 boş (Osmanlı kalan); 1913-03-26 Bulgar işgali yok (alan farkı 28 gün kayık başka yerde)	Edirne isg bulgaristan-kralligi 1913-03-26..1913-07-?? (kaynakla)
+OLAYLAR_EK9[13]	m-015241	1837-10-13	osmanli	C	Konstantin zinciri 1837-10-13 civarında kırılma yok (hafsi..1519); Konstantin Beyliği->Fransa kırılması zincirde yok	Konstantin 1837-10-13 fransa-cumhuriyet ekle; odak_yer
+OLAYLAR_EK9[17]	m-016806	1911-10-08	osmanli	C	Tobruk stub (75 karakter); 1911 İtalyan işgali zincirde yok	Tobruk 1911-10-04? italya (kaynakla)
+OLAYLAR_EK9[20]	m-016813	1911-10-21	osmanli	C	Bingazi stub (16 karakter); 1911-10-21 zincirde yok	Bingazi italya 1911-10-21
+OLAYLAR_EK10[11]	m-016132	1877-08-23	osmanli	C	Lofça stub (422 karakter); 1877-08-23 Rus işgali zincirde yok	Lofça isg rusya 1877-08-23..1878-?? (kaynakla)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[22]	m-006485	1207-07-28	harizmsah	C	Buhara kaydında 1100-1250 arası dönem bulunamadı; Karahıtay→Harezmşah 1207-07-28 kırılması zincirde yok	data/yerlesimler_ek14.js Buhara: karahitay..1207-07-28 / harizmsah ekle (kaynak ara)
+OLAYLAR_P0049[11]	m-017600	1920-11-07	osmanli	C	Gümrü zinciri ermenistan 1920-12-02'ye kadar, sonra sovyet-rusya; 1920-11-07 TBMM ilerleyişi/işgali zincirde yok (kayma 25 gün)	Gümrü isg: tbmm-turkiye 1920-11-07..1920-12-02/Gümrü Antl. (kaynakla gün)
+OLAYLAR_P0056[12]	m-015547	1853-07-03	osmanli	C	Yaş isg listesi: 1739, 1769, 1806, 1828, 1877; 1853-07-03 Rus işgali yok (Bükreş de ayrıca bakılmalı)	Yaş/Bükreş isg: rusya 1853-07-03..(çekilme günü kaynakla) ekle
+OLAYLAR_P0057[13]	m-017634	1921-03-23	osmanli	C	Adapazarı isg 1921-03-25 var (2 gün) ama Afyon kaydında hiç isg yok, Bilecik isg yalnız 1921-07-22'den; Mart 1921 geçici işgal yok	Afyon (ve Bilecik) isg: yunanistan Mart 1921 (kaynakla gün) ekle
+OLAYLAR_P0057[15]	m-017638	1921-04-07	osmanli	C	Karahisâr-ı Sâhib (Afyon) kaydında hiç isg/dönem kırılması yok; 1921-04-07 geri alış için Yunan işgali zincirde yok	Afyon isg: yunanistan (başlangıç/bitiş kaynakla) ekle
+OLAYLAR_P0057[16]	m-017645	1921-06-28	osmanli	C	İzmit kaydında 1921-06-28 yakınında kırılma/isg yok (Adapazarı isg 1921-06-21'de biter); İzmit kurtuluşu için işgal yok	İzmit isg: yunanistan..1921-06-28 (başlangıç kaynakla) ekle
+OLAYLAR_P0057[20]	m-017704	1922-08-27	osmanli	C	Afyon kaydında isg yok; 1922-08-27 kurtuluş için işgal bitişi zincirde yok	Afyon isg: yunanistan ..1922-08-27 (başlangıç kaynakla)
+OLAYLAR_H7_ASAMA[10]	m-013582	1743-02-25	osmanli	C	Kerkük/Musul kayıtlarında 1743 yakınında isg/kırılma yok; 'Kerkük düştü' kısa işgal ise zincirde yok (kaynak okunmadı)	Kerkük isg (Nâdir Şah, bitiş kaynakla) ekle ya da madde metnini düzelt
+OLAYLAR_ORTACAG_ORTADOGU[123]	m-005633	1146-09-14	zengi-halep	C	Halep kaydında 944-1260 arası dönem yok (zengi-halep 1146 kurulusu zincirde yok; bu aralık sahipsiz). Madde kesinlik yıl	data/yerlesimler.js Halep: 1146 zengi-halep dönemi ekle (kaynak: TDV nureddin-mahmud-b-zengi)
+OLAYLAR_KUNFUZE_1016[3]	m-015310	1840-05-09	osmanli	C	Tihâme kaydında 1840 yakınında dönem yok; Mısır çekilişi zincirde yok (alan -1)	Tihâme zincirine 1840-05-09 kırılma/isg ekle (kaynakla)
+OLAYLAR_2S1019[9]	m-009323	1417-02-18	osmanli	C	Çankırı zinciri 1413-07-05'ten Osmanlı; madde 1417-02-18 Çankırı'nın Osmanlı himayesindeki Kasım Bey'e verilmesi, zincirde kırılma yok	Çankırı candar/tâbi dönemi ekle ya da madde tür=himaye
+OLAYLAR_P0063[16]	m-013487	1736-06-19	osmanli	C	Kılburun zincirinde 1475-1774 arası dönem yok (Rus 1774'te); 1736 geçici Rus teslimi isg ile de yok	Kılburun isg: rusya 1736-06-19.. (bitiş kaynakla) ve 1475-1774 sahip ekle

@@ -1,0 +1,8 @@
+anahtar	kimlik	gun	devlet	sinif	gerekce	oneri
+OLAYLAR_EK4[18]	m-014861	1820-11-01	osmanli	B	Dongola zinciri funj..1821-01-04; madde 1820-11-01 (64 gün fark, ±30 aşıyor); 1821-1885 arası sahip boş	Dongola kırılmasını kaynakla doğrula: madde ya da zincir günü; 1821-1885 misir-kavalali ekle
+OLAYLAR_EK5[365]	m-017283	1918-03-03	osmanli	B	Kars zinciri 1918-04-25, Ardahan 1918-04-03; madde 1918-03-03 (hukukî model) 31-52 gün	Kars/Ardahan/Batum günü için hukukî/fiilî model (Emre kararı #12) ile madde ya da zinciri hizala
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[6]	m-004585	1054-04-12	buyuk-selcuklu	B	Tebriz zinciri buyuk-selcuklu 1054-01-01'de (yıl hassasiyeti) başlıyor; madde 1054-04-12: 101 gün fark	Tebriz f:1054-01-01 → gün (kaynakla) ya da madde kesinliği yıl (data/yerlesimler.js)
+KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN[30]	m-006711	1222-02-15	kutlughanli	B	Kirman zinciri harizmsah→kutlughanli 1222-01-01 (yıl); madde 1222-02-15: 45 gün	Kirman kırılmasını 1222-02-15'e çek ya da madde kesinliği yıl
+KRONOLOJI_SINIR_ONCE1281_GERIYE[69]	m-005775	1157-02-13	buyuk-selcuklu	B	Artvin/Tûs/Zerenc zincirleri 1157-01-01'de buyuk-selcuklu→__BOSLUK__ (yıl); madde 1157-02-13: 43 gün	3 yerleşimde kırılmayı madde gününe çek (ya da yıl hassasiyeti beyanı)
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK[70]	m-004524	1047-06-28	buyuk-selcuklu	B	Hemedan zinciri 1043-01-01'den beri buyuk-selcuklu; madde 1047-06-28 (kesinlik yıl) 'doğrudan denetime geçti': 4 yıl fark	Hemedan f:1043 ile madde birini kaynakla hizala
+OLAYLAR_CUKUROVA_0907[4]	m-017682	1922-01-03	osmanli	B	Mersin zinciri fransa→tbmm 1921-10-20; madde 1922-01-03: 75 gün (Adana/Tarsus isg bitişi Ocak 1922 civarı)	Mersin kırılmasını 1922-01-03'e çek (kaynakla) ve isg ile tutarlı yap (data/yerlesimler_ek27.js)

@@ -134,6 +134,8 @@ def main():
     for m in secili:
         gerekli.update(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
     gerekli |= {hmap[x] for x in list(gerekli) if x in hmap}      # öneri 2: habsburg → harita kimliği (avusturya)
+    if "osmanli" in gerekli:
+        gerekli.add("tbmm-turkiye")       # 1920 sonrası: Osmanlı toprağı zincirlerde tbmm-turkiye'ye geçer
     ham = open(yol, encoding="utf-8").read()
     par, ph, dh = (E.blok(ham, "DEVLET_PARCALAR"), E.blok(ham, "DEVLET_PARCA_HALKA"), E.blok(ham, "DEVLET_HARITA"))
     del ham
@@ -214,6 +216,8 @@ def main():
         dl = 150.0 / (111.0 * max(0.2, math.cos(math.radians(lat))))
         lo, hi = gun - datetime.timedelta(days=a.pencere), gun + datetime.timedelta(days=a.pencere)
         ad_set = set(adlar) | {hmap.get(x) for x in adlar if hmap.get(x)}
+        if "osmanli" in ad_set and gun >= datetime.date(1920, 1, 1):
+            ad_set.add("tbmm-turkiye")
         for la, lo_, br in kirilim:
             if abs(la - lat) > 1.4 or abs(lo_ - lon) > dl:
                 continue
@@ -249,6 +253,8 @@ def main():
         kon = konum(m)
         ozet["yerk"] = kon[2] if kon else "yok"
         adaylar = [dev] + [x for x in (m.get("taraflar") or m.get("devletler") or []) if x != dev]
+        if "osmanli" in adaylar and gun >= datetime.date(1920, 1, 1) and "tbmm-turkiye" not in adaylar:
+            adaylar.append("tbmm-turkiye")    # 1920-21 Kars/Iğdır/Ardahan/Batum gibi geçişler osmanli değil tbmm-turkiye gövdesinde
         adaylar = [x for x in adaylar if x in donemler]
         if not adaylar:
             sat.append({**ozet, "hukum": "ÖLÇÜLEMEDİ", "not": "devlet kimliği harita dönemlerinde yok"})
