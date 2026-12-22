@@ -10,53 +10,53 @@ KRONOLOJI_SINIR_KOMSU[14]	m-014707	1813-10-24	kacar	toprak-kayip	azalis	15864	0	
 KRONOLOJI_SINIR_KOMSU[15]	m-015028	1828-02-22	kacar	toprak-kayip	azalis	29903	0	0	ad:Nahçıvan	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_KOMSU[19]	m-013355	1723-09-23	safevi	toprak-kayip	azalis	-11362	0	111	ad:Derbend	UYUMLU	safevi: gövde değişti
 KRONOLOJI_SINIR_KOMSU[20]	m-013433	1732-01-01	safevi	toprak-kazanc	artis	19215	7	244	ad:Reşt	UYUMLU (±7 gün)	safevi: gövde değişti
-KRONOLOJI_SINIR_KOMSU[21]	m-013458	1735-01-01	safevi	toprak-kazanc	artis	0			ad:Gence	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (safevi,rusya)
-KRONOLOJI_SINIR_KOMSU[41]	m-014285	1796-05-21	rusya	isgal	degisim	0			ad:Derbend	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kuba-hanligi,derbent-hanligi)
-KRONOLOJI_SINIR_KOMSU[42]	m-014289	1796-06-26	rusya	isgal	degisim	0			ad:Bakü	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,baku-hanligi,kuba-hanligi)
-KRONOLOJI_SINIR_KOMSU[43]	m-014294	1796-10-18	rusya	isgal	degisim	0			ad:Şamahı	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,sirvan-hanligi)
-KRONOLOJI_SINIR_KOMSU[44]	m-014298	1796-12-24	rusya	isgal	degisim	0			ad:Gence	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,gence-hanligi)
-KRONOLOJI_SINIR_KOMSU[46]	m-014307	1797-02-16	rusya	tahliye	azalis	0			ad:Derbend	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kacar)
-KRONOLOJI_SINIR_KOMSU[47]	m-014441	1803-01-07	rusya	antlasma	degisim	0			ad:Lenkeran	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,talis-hanligi)
-KRONOLOJI_SINIR_KOMSU[48]	m-014483	1805-05-26	rusya	antlasma	degisim	0			ad:Berde (Karabağ)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,karabag-hanligi)
-KRONOLOJI_SINIR_KOMSU[49]	m-014485	1805-06-02	rusya	antlasma	degisim	0			ad:Şeki (Nuha)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,seki-hanligi)
+KRONOLOJI_SINIR_KOMSU[21]	m-013458	1735-01-01	safevi	toprak-kazanc	artis	0			ad:Gence	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (safevi,rusya)
+KRONOLOJI_SINIR_KOMSU[41]	m-014285	1796-05-21	rusya	isgal	degisim	0	0		ad:Derbend	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1796-05-21 günü rusya kırılması var (42.06,48.29); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[42]	m-014289	1796-06-26	rusya	isgal	degisim	0	0		ad:Bakü	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1796-06-26 günü rusya kırılması var (40.37,49.87); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[43]	m-014294	1796-10-18	rusya	isgal	degisim	0	0		ad:Şamahı	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1796-10-18 günü rusya kırılması var (40.63,48.64); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[44]	m-014298	1796-12-24	rusya	isgal	degisim	0	0		ad:Gence	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1796-12-24 günü rusya kırılması var (40.68,46.36); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[46]	m-014307	1797-02-16	rusya	tahliye	azalis	0	0		ad:Derbend	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1797-02-16 günü rusya kırılması var (42.06,48.29); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[47]	m-014441	1803-01-07	rusya	antlasma	degisim	0			ad:Lenkeran	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,talis-hanligi)
+KRONOLOJI_SINIR_KOMSU[48]	m-014483	1805-05-26	rusya	antlasma	degisim	0			ad:Berde (Karabağ)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,karabag-hanligi)
+KRONOLOJI_SINIR_KOMSU[49]	m-014485	1805-06-02	rusya	antlasma	degisim	0			ad:Şeki (Nuha)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,seki-hanligi)
 KRONOLOJI_SINIR_KOMSU[50]	m-014514	1806-01-06	rusya	antlasma	degisim	757	-5	260	ad:Şamahı	UYUMLU (±5 gün)	rusya: gövde değişti
 KRONOLOJI_SINIR_KOMSU[51]	m-014523	1806-07-01	rusya	isgal	degisim	10375	0	0	ad:Derbend	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_KOMSU[52]	m-014529	1806-10-15	rusya	isgal	degisim	26616	0	0	ad:Bakü	UYUMLU	rusya: gövde değişti
-KRONOLOJI_SINIR_KOMSU[53]	m-014673	1812-08-21	kacar	isgal	degisim	0			ad:Lenkeran	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kacar,rusya,talis-hanligi)
+KRONOLOJI_SINIR_KOMSU[53]	m-014673	1812-08-21	kacar	isgal	degisim	0	0		ad:Lenkeran	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1812-08-21 günü kacar kırılması var (38.75,48.85); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_KOMSU[54]	m-014831	1819-01-01	rusya	toprak-kazanc	artis	15921	0	0	ad:Şeki (Nuha)	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_KOMSU[55]	m-014858	1820-08-31	rusya	toprak-kazanc	artis	11537	0	0	ad:Şamahı	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_KOMSU[56]	m-014902	1822-01-01	rusya	toprak-kazanc	artis	7649	0	0	ad:Berde (Karabağ)	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_KOMSU[57]	m-014970	1826-01-01	rusya	toprak-kazanc	artis	3938	0	0	ad:Lenkeran	UYUMLU	rusya: gövde değişti
-KRONOLOJI_SINIR_KOMSU[58]	m-015011	1827-07-08	rusya	isgal	degisim	0			ad:Nahçıvan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kacar,nahcivan-hanligi)
-KRONOLOJI_SINIR_KOMSU[59]	m-015012	1827-10-01	rusya	isgal	degisim	0			ad:Tebriz	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,kacar)
-KRONOLOJI_SINIR_KOMSU[60]	m-015013	1827-10-13	rusya	savas	degisim	0			ad:Revan	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,revan-hanligi,kacar)
+KRONOLOJI_SINIR_KOMSU[58]	m-015011	1827-07-08	rusya	isgal	degisim	0	0		ad:Nahçıvan	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1827-07-08 günü rusya kırılması var (39.21,45.41); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[59]	m-015012	1827-10-01	rusya	isgal	degisim	0	0		ad:Tebriz	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1827-10-25 günü rusya kırılması var (38.08,46.29); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_KOMSU[60]	m-015013	1827-10-13	rusya	savas	degisim	0	0		ad:Revan	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1827-10-13 günü rusya kırılması var (40.18,44.52); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_KOMSU[61]	m-015026	1828-02-01	rusya	isgal	degisim	29903	21	28	ad:Erdebil	UYUMLU (±21 gün)	rusya: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_ORTA[3]	m-009203	1408-01-01	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,moskova)
-KRONOLOJI_SINIR_AVRUPA_ORTA[6]	m-010152	1485-01-01	moskova	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,tver)
-KRONOLOJI_SINIR_AVRUPA_ORTA[7]	m-010249	1494-01-01	moskova	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[3]	m-009203	1408-01-01	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (litvanya-buyuk-dukalik,moskova)
+KRONOLOJI_SINIR_AVRUPA_ORTA[6]	m-010152	1485-01-01	moskova	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (moskova,tver)
+KRONOLOJI_SINIR_AVRUPA_ORTA[7]	m-010249	1494-01-01	moskova	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (moskova,litvanya-buyuk-dukalik)
 KRONOLOJI_SINIR_AVRUPA_ORTA[8]	m-010398	1503-04-02	moskova	antlasma	degisim	109979	0	0	yer_kon	UYUMLU	moskova: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_ORTA[9]	m-010471	1508-10-08	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,moskova)
+KRONOLOJI_SINIR_AVRUPA_ORTA[9]	m-010471	1508-10-08	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (litvanya-buyuk-dukalik,moskova)
 KRONOLOJI_SINIR_AVRUPA_ORTA[10]	m-010496	1510-01-13	moskova	toprak-kazanc	artis	25784	0	0	ad:Pskov	UYUMLU	moskova: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_ORTA[11]	m-010548	1514-01-01	moskova	toprak-kazanc	artis	0			ad:Smolensk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[11]	m-010548	1514-01-01	moskova	toprak-kazanc	artis	0			ad:Smolensk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (moskova,litvanya-buyuk-dukalik)
 KRONOLOJI_SINIR_AVRUPA_ORTA[12]	m-010715	1521-01-01	moskova	toprak-kazanc	artis	45414	0	0	yer_kon	UYUMLU	moskova: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_ORTA[13]	m-010755	1522-09-14	moskova	antlasma	degisim	0			ad:Smolensk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (moskova,litvanya-buyuk-dukalik)
-KRONOLOJI_SINIR_AVRUPA_ORTA[14]	m-010992	1537-01-01	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (litvanya-buyuk-dukalik,moskova)
-KRONOLOJI_SINIR_AVRUPA_ORTA[15]	m-011403	1563-01-01	rusya	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,litvanya-buyuk-dukalik)
-KRONOLOJI_SINIR_AVRUPA_ORTA[17]	m-011660	1579-01-01	lehistan	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya)
-KRONOLOJI_SINIR_AVRUPA_ORTA[19]	m-012872	1686-05-16	lehistan	antlasma	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya)
-KRONOLOJI_SINIR_AVRUPA_ORTA[21]	m-013873	1773-09-30	lehistan	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (lehistan,rusya,prusya,habsburg)
-KRONOLOJI_SINIR_AVRUPA_ORTA[24]	m-014305	1797-01-26	rusya	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,prusya,habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[13]	m-010755	1522-09-14	moskova	antlasma	degisim	0			ad:Smolensk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (moskova,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[14]	m-010992	1537-01-01	litvanya-buyuk-dukalik	antlasma	degisim	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (litvanya-buyuk-dukalik,moskova)
+KRONOLOJI_SINIR_AVRUPA_ORTA[15]	m-011403	1563-01-01	rusya	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,litvanya-buyuk-dukalik)
+KRONOLOJI_SINIR_AVRUPA_ORTA[17]	m-011660	1579-01-01	lehistan	toprak-kazanc	artis	0			yer_kon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (lehistan,rusya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[19]	m-012872	1686-05-16	lehistan	antlasma	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (lehistan,rusya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[21]	m-013873	1773-09-30	lehistan	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (lehistan,rusya,prusya,habsburg)
+KRONOLOJI_SINIR_AVRUPA_ORTA[24]	m-014305	1797-01-26	rusya	antlasma	degisim	0			ad:Varşova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,prusya,habsburg)
 KRONOLOJI_SINIR_AVRUPA_ORTA[26]	m-014600	1809-10-14	habsburg	antlasma	degisim	64996	0	245	ad:Viyana	UYUMLU	varsova-dukaligi: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[32]	m-015411	1846-11-11	habsburg	toprak-kazanc	artis	-13364	0	0	ad:Krakov	UYUMLU	krakow-serbest-sehri: bitti
-KRONOLOJI_SINIR_AVRUPA_ORTA[34]	m-015624	1857-04-11	rusya	diplomasi	degisim	0			ad:Bender	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,bogdan)
+KRONOLOJI_SINIR_AVRUPA_ORTA[34]	m-015624	1857-04-11	rusya	diplomasi	degisim	0			ad:Bender	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,bogdan)
 KRONOLOJI_SINIR_AVRUPA_ORTA[36]	m-016172	1878-08-03	rusya	antlasma	degisim	-1448	0	2	ad:İsmail	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[40]	m-017262	1918-01-04	finlandiya	diplomasi	degisim	7190	0	116	ad:Helsinki	UYUMLU	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_ORTA[41]	m-017292	1918-03-29	sovyet-rusya	antlasma	degisim	-7929	-1	692	ad:Brest-Litovsk	UYUMSUZ	sovyet-rusya: değişim olay yerinden 692 km uzakta
+KRONOLOJI_SINIR_AVRUPA_ORTA[41]	m-017292	1918-03-29	sovyet-rusya	antlasma	degisim	-4549	16	275	ad:Brest-Litovsk	UYUMLU (±16 gün)	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[42]	m-017298	1918-04-08	romanya-kralligi	toprak-kazanc	artis	4900	0	51	ad:Bender	UYUMLU	romanya-kralligi: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[53]	m-017537	1920-03-30	estonya	antlasma	degisim	-37140	7	55	ad:Tartu (Dorpat)	UYUMLU (±7 gün)	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[58]	m-017583	1920-08-11	letonya	antlasma	degisim	12082	0	72	ad:Riga	UYUMLU	letonya: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[65]	m-017614	1920-12-31	finlandiya	antlasma	degisim	-8817	0	11	ad:Petsamo (Peçenga)	UYUMLU	finlandiya: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_ORTA[66]	m-017639	1921-04-30	polonya	antlasma	degisim	0			ad:Minsk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (polonya,sovyet-rusya)
+KRONOLOJI_SINIR_AVRUPA_ORTA[66]	m-017639	1921-04-30	polonya	antlasma	degisim	0			ad:Minsk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (polonya,sovyet-rusya)
 KRONOLOJI_SINIR_ASYA[41]	m-012938	1689-09-06	qing-hanedani	antlasma	degisim	-101260	0	200	ad:Nerçinsk	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_ASYA[42]	m-013400	1727-10-12	qing-hanedani	antlasma	degisim	2687	15	53	ad:Selenginsk	UYUMLU (±15 gün)	qing-hanedani: gövde değişti
 KRONOLOJI_SINIR_ASYA[48]	m-015644	1858-05-28	qing-hanedani	antlasma	degisim	-95324	0	1	ad:Aigun	UYUMLU	qing-hanedani: gövde değişti
@@ -64,16 +64,16 @@ KRONOLOJI_SINIR_ASYA[52]	m-015719	1860-11-14	qing-hanedani	antlasma	degisim	-123
 KRONOLOJI_SINIR_ASYA[53]	m-039405	1864-06-16	rusya	toprak-kazanc	artis	56900	0	0	ad:Taraz (Evliya-Ata)	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_ASYA[54]	m-015817	1864-10-07	qing-hanedani	antlasma	degisim	-39670	0	56	ad:Çöçek (Tarbagatay)	UYUMLU	qing-hanedani: gövde değişti
 KRONOLOJI_SINIR_ASYA[56]	m-016024	1873-01-31	afganistan	antlasma	degisim	5719	0	3	ad:Termez	UYUMLU	afganistan: gövde değişti
-KRONOLOJI_SINIR_ASYA[58]	m-016232	1881-08-19	qing-hanedani	antlasma	degisim	0			ad:Gulca (Yining)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,rusya)
+KRONOLOJI_SINIR_ASYA[58]	m-016232	1881-08-19	qing-hanedani	antlasma	degisim	0			ad:Gulca (Yining)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (qing-hanedani,rusya)
 KRONOLOJI_SINIR_ASYA[59]	m-016298	1884-05-22	qing-hanedani	antlasma	degisim	-28917	0	71	ad:Kaşgar	UYUMLU	qing-hanedani: gövde değişti
-KRONOLOJI_SINIR_ASYA[60]	m-016333	1885-09-10	afganistan	antlasma	degisim	0			ad:Herat	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (afganistan,rusya)
+KRONOLOJI_SINIR_ASYA[60]	m-016333	1885-09-10	afganistan	antlasma	degisim	0			ad:Herat	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (afganistan,rusya)
 KRONOLOJI_SINIR_ASYA[62]	m-016371	1888-01-26	afganistan	antlasma	degisim	-4084	0	74	ad:Herat	UYUMLU	afganistan: gövde değişti
-KRONOLOJI_SINIR_ASYA[69]	m-016467	1893-12-20	qing-hanedani	antlasma	degisim	0			ad:Çöçek (Tarbagatay)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,rusya)
+KRONOLOJI_SINIR_ASYA[69]	m-016467	1893-12-20	qing-hanedani	antlasma	degisim	0			ad:Çöçek (Tarbagatay)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (qing-hanedani,rusya)
 KRONOLOJI_SINIR_ASYA[72]	m-016490	1895-03-11	afganistan	antlasma	degisim	-17559	0	0	ad:Horog (Khorog)	UYUMLU	afganistan: gövde değişti
 KRONOLOJI_SINIR_ASYA[81]	m-016689	1905-09-05	meiji-japonya	antlasma	degisim	-43465	0	26	ad:Aleksandrovsk (Kuzey Sahalin)	UYUMLU	rusya: gövde değişti
-KRONOLOJI_SINIR_ASYA[90]	m-017067	1915-06-12	cin-cumhuriyeti	antlasma	degisim	0			ad:Gulca (Yining)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (cin-cumhuriyeti,rusya)
+KRONOLOJI_SINIR_ASYA[90]	m-017067	1915-06-12	cin-cumhuriyeti	antlasma	degisim	0			ad:Gulca (Yining)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (cin-cumhuriyeti,rusya)
 KRONOLOJI_SINIR_ASYA[94]	m-017514	1920-01-01	meiji-japonya	isgal	degisim	73512	-16	105	ad:Aleksandrovsk (Kuzey Sahalin)	UYUMLU (±16 gün)	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_AMERIKA[1]	m-014954	1825-02-28	rusya	antlasma	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,ingiliz-kuzey-amerika)
+KRONOLOJI_SINIR_AMERIKA[1]	m-014954	1825-02-28	rusya	antlasma	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,ingiliz-kuzey-amerika)
 KRONOLOJI_SINIR_AMERIKA[9]	m-015889	1867-10-18	abd	toprak-kazanc	artis	-336027	0	247	ad:Moskova	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_POLONYA_1915[0]	m-016964	1914-08-03	almanya	isgal	degisim	8526	0	0	ad:Częstochowa	UYUMLU	almanya: gövde değişti
 KRONOLOJI_SINIR_POLONYA_1915[1]	m-016972	1914-08-12	habsburg	isgal	degisim	-8416	-9	37	ad:Kielce	UYUMLU (±9 gün)	kongre-polonyasi: gövde değişti
@@ -91,22 +91,22 @@ KRONOLOJI_SINIR_POLONYA_1915[12]	m-017078	1915-08-05	almanya	isgal	degisim	18930
 KRONOLOJI_SINIR_NOKTA3[22]	m-018206	1941-08-31	finlandiya	isgal	degisim	4663	0	0	ad:Terijoki (Zelenogorsk)	UYUMLU	finlandiya: gövde değişti
 KRONOLOJI_SINIR_NOKTA3[23]	m-018326	1944-06-11	sovyet-rusya	isgal	degisim	6580	0	0	ad:Terijoki (Zelenogorsk)	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_NOKTA3[26]	m-018383	1944-10-11	sovyet-rusya	toprak-kazanc	artis	44123	0	0	ad:Kızıl (Hem-Beldir, Belotsarsk)	UYUMLU	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_NOKTA2[59]	m-015868	1867-01-04	rusya	son	degisim	0			ad:Zugdidi (Megrelya/Odişi merkez	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,megrelya-prensligi)
+KRONOLOJI_SINIR_NOKTA2[59]	m-015868	1867-01-04	rusya	son	degisim	0			ad:Zugdidi (Megrelya/Odişi merkez	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,megrelya-prensligi)
 KRONOLOJI_SINIR_NOKTA2[67]	m-017197	1917-03-15	rusya-gecici-hukumet	siyaset	degisim	12610389	0	0	ad:Zugdidi (Megrelya/Odişi merkez	UYUMLU	rusya-gecici-hukumet: başladı
-KRONOLOJI_SINIR_NOKTA2[69]	m-017248	1917-11-28	transkafkasya	kurulus	degisim	151659	-21	0	ad:Zugdidi (Megrelya/Odişi merkez	UYUMLU (±21 gün)	transkafkasya: başladı
+KRONOLOJI_SINIR_NOKTA2[69]	m-017248	1917-11-28	transkafkasya	kurulus	degisim	-44266	17	99	ad:Zugdidi (Megrelya/Odişi merkez	UYUMLU (±17 gün)	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[73]	m-017687	1922-03-12	zakafkasya-sfsc	birlesme	degisim	6706	0	0	ad:Zugdidi (Megrelya/Odişi merkez	UYUMLU	zakafkasya-sfsc: başladı
 KRONOLOJI_SINIR_NOKTA2[77]	m-018489	1945-08-17	cin-cumhuriyeti	son	degisim	57207	0	0	ad:Hsinking (Changchun)	UYUMLU	cin-cumhuriyeti: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[78]	m-018490	1945-08-18	sovyet-rusya	isgal	degisim	57207	-1	85	ad:Harbin	UYUMLU (±1 gün)	cin-cumhuriyeti: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[79]	m-018493	1945-08-19	sovyet-rusya	isgal	degisim	57207	-2	85	ad:Mukden (Şenyang)	UYUMLU (±2 gün)	cin-cumhuriyeti: gövde değişti
-KRONOLOJI_SINIR_NOKTA2[80]	m-018494	1945-08-20	sovyet-rusya	isgal	degisim	57207	-3	384	ad:Aigun	UYUMSUZ	cin-cumhuriyeti: değişim olay yerinden 384 km uzakta
-KRONOLOJI_SINIR_NOKTA2[81]	m-018506	1946-03-12	sovyet-rusya	isgal	degisim	0			ad:Mukden (Şenyang)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
-KRONOLOJI_SINIR_NOKTA2[82]	m-018511	1946-04-14	sovyet-rusya	isgal	degisim	0			ad:Cilin (Jilin)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
-KRONOLOJI_SINIR_NOKTA2[83]	m-018513	1946-04-25	sovyet-rusya	isgal	degisim	0			ad:Harbin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
-KRONOLOJI_SINIR_NOKTA2[84]	m-018514	1946-05-03	sovyet-rusya	isgal	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[80]	m-018494	1945-08-20	sovyet-rusya	isgal	degisim	44825	13	142	ad:Aigun	UYUMLU (±13 gün)	cin-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[81]	m-018506	1946-03-12	sovyet-rusya	isgal	degisim	0			ad:Mukden (Şenyang)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[82]	m-018511	1946-04-14	sovyet-rusya	isgal	degisim	0			ad:Cilin (Jilin)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[83]	m-018513	1946-04-25	sovyet-rusya	isgal	degisim	0			ad:Harbin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (sovyet-rusya,cin-cumhuriyeti)
+KRONOLOJI_SINIR_NOKTA2[84]	m-018514	1946-05-03	sovyet-rusya	isgal	degisim	0			ad:Moskova	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (sovyet-rusya,cin-cumhuriyeti)
 KRONOLOJI_SINIR_HALEF_1923_2000[5]	m-017978	1936-12-05	sovyet-rusya	bolunme	degisim	8679	0	44	ad:Sarp	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[16]	m-018068	1939-09-17	sovyet-rusya	isgal	degisim	124604	0	35	ad:Lvov	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[18]	m-018088	1940-03-12	sovyet-rusya	antlasma	degisim	-2199	0	0	ad:Viipuri (Vyborg)	UYUMLU	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[19]	m-018114	1940-06-28	sovyet-rusya	toprak-kayip	azalis	61477	0	2	ad:Akkirman	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HALEF_1923_2000[19]	m-018114	1940-06-28	sovyet-rusya	toprak-kayip	azalis	-60707	0	0	ad:Akkirman	UYUMLU (yön ters etiketli)	romanya-kralligi: gövde -60707 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_HALEF_1923_2000[20]	m-018124	1940-08-03	sovyet-rusya	isgal	degisim	57504	0	0	ad:Vilnius	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[21]	m-018125	1940-08-05	sovyet-rusya	isgal	degisim	86309	0	0	ad:Riga	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[22]	m-018126	1940-08-06	sovyet-rusya	isgal	degisim	43752	0	0	ad:Tallinn (Reval)	UYUMLU	sovyet-rusya: gövde değişti
@@ -116,17 +116,17 @@ KRONOLOJI_SINIR_HALEF_1923_2000[29]	m-018194	1941-07-22	romanya-kralligi	toprak-
 KRONOLOJI_SINIR_HALEF_1923_2000[35]	m-018316	1944-03-29	sovyet-rusya	toprak-kazanc	artis	6145	0	0	ad:Çernovitz (Çernivtsi)	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[36]	m-018351	1944-08-24	sovyet-rusya	toprak-kazanc	artis	5774	0	0	ad:Kişinev (Chișinău)	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[37]	m-018374	1944-09-19	sovyet-rusya	antlasma	degisim	18135	0	0	ad:Petsamo (Peçenga)	UYUMLU	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[39]	m-018407	1945-01-17	polonya-halk	isgal	degisim	-92330	0	0	ad:Varşova	UYUMLU	polonya-genel-hukumeti: bitti
-KRONOLOJI_SINIR_HALEF_1923_2000[40]	m-018437	1945-03-30	polonya-halk	isgal	degisim	-18456	0	0	ad:Gdansk	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[39]	m-018407	1945-01-17	polonya-halk	isgal	degisim	117957	0	0	ad:Varşova	UYUMLU	polonya-halk: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[40]	m-018437	1945-03-30	polonya-halk	isgal	degisim	18372	0	0	ad:Gdansk	UYUMLU	polonya-halk: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[42]	m-018440	1945-04-04	cekoslovakya	isgal	degisim	53116	0	0	ad:Bratislava	UYUMLU	cekoslovakya: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[43]	m-018452	1945-04-27	avusturya-ikinci-cumhuriyet	kurulus	degisim	85875	0	0	ad:Viyana	UYUMLU	avusturya-ikinci-cumhuriyet: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[44]	m-018467	1945-05-09	cekoslovakya	isgal	degisim	68357	0	0	ad:Brno	UYUMLU	cekoslovakya: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[45]	m-018471	1945-06-05	almanya-muttefik-isgali	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[45]	m-018471	1945-06-05	almanya-muttefik-isgali	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya-muttefik-isgali: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[46]	m-018473	1945-06-29	sovyet-rusya	antlasma	degisim	17420	0	0	ad:Ungvár (Uzhhorod)	UYUMLU	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[47]	m-018475	1945-07-05	polonya-halk	toprak-kazanc	artis	-89614	28	0	ad:Stettin (Szczecin)	UYUMLU (±28 gün)	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[47]	m-018475	1945-07-05	polonya-halk	toprak-kazanc	artis	71559	28	0	ad:Stettin (Szczecin)	UYUMLU (±28 gün)	polonya-halk: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[48]	m-018478	1945-08-02	sovyet-rusya	antlasma	degisim	19769	0	0	ad:Königsberg	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[51]	m-018500	1945-09-09	kuzey-kore-sovyet-idaresi	isgal	degisim	-93999	0	108	ad:Pyongyang	UYUMLU	japon-kore: bitti
-KRONOLOJI_SINIR_HALEF_1923_2000[118]	m-018608	1954-02-19	sovyet-rusya	siyaset	degisim	0			ad:Akmescid	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sovyet-rusya,ukrayna)
+KRONOLOJI_SINIR_HALEF_1923_2000[118]	m-018608	1954-02-19	sovyet-rusya	siyaset	degisim	0			ad:Akmescid	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (sovyet-rusya,ukrayna)
 KRONOLOJI_SINIR_HALEF_1923_2000[282]	m-018805	1990-03-11	litvanya-cumhuriyeti-yeniden	kurulus	degisim	63612	0	0	ad:Vilnius	UYUMLU	litvanya-cumhuriyeti-yeniden: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[290]	m-018815	1991-04-09	gurcistan-cumhuriyeti	kurulus	degisim	74325	0	0	ad:Batum	UYUMLU	gurcistan-cumhuriyeti: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[297]	m-018824	1991-08-20	estonya-cumhuriyeti-yeniden	kurulus	degisim	42460	0	0	ad:Tallinn (Reval)	UYUMLU	estonya-cumhuriyeti-yeniden: başladı
@@ -142,8 +142,8 @@ KRONOLOJI_SINIR_HALEF_1923_2000[309]	m-018838	1991-10-18	azerbaycan-cumhuriyeti	
 KRONOLOJI_SINIR_HALEF_1923_2000[310]	m-018839	1991-10-27	turkmenistan	kurulus	degisim	296447	0	0	ad:Aşkabad	UYUMLU	turkmenistan: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[313]	m-018844	1991-12-16	kazakistan	kurulus	degisim	1820376	0	0	ad:Almatı (Vernıy)	UYUMLU	kazakistan: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[315]	m-018846	1991-12-21	sovyet-rusya	siyaset	degisim	-1801217	-5	0	ad:Almatı (Vernıy)	UYUMLU (±5 gün)	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[316]	m-018847	1991-12-25	rusya-federasyonu	siyaset	degisim	-101159	1	230	ad:Moskova	UYUMLU (±1 gün)	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[317]	m-018848	1991-12-26	rusya-federasyonu	son	degisim	-101159	0	230	ad:Moskova	UYUMLU	sovyet-rusya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[316]	m-018847	1991-12-25	rusya-federasyonu	siyaset	degisim	-101159	1	230	ad:Moskova	UYUMLU (±1 gün)	rusya-federasyonu: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[317]	m-018848	1991-12-26	rusya-federasyonu	son	degisim	-101159	0	230	ad:Moskova	UYUMLU	rusya-federasyonu: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[46]	m-005522	1136-01-01	novgorod	toprak-kazanc	artis	94717	0	0	ad:Novgorod	UYUMLU	novgorod: başladı
 KRONOLOJI_SINIR_ONCE1281_GERIYE[245]	m-005443	1129-01-01	ryazan	toprak-kazanc	artis	76912	0	0	ad:Ryazan	UYUMLU	ryazan: başladı
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[14]	m-004312	1024-01-01	cernigov-knezligi	kurulus	degisim	152438	0	0	ad:Çernigov	UYUMLU	cernigov-knezligi: başladı
@@ -160,13 +160,13 @@ KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[11]	m-012806	1681-01-01	rusya	son	degisim	
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[19]	m-017767	1924-11-30	sovyet-rusya	son	degisim	157043	0	0	ad:Hîve	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[5]	m-013176	1711-01-01	rusya	toprak-kazanc	artis	1765	0	0	ad:Paramushir (Severo-Kurilsk)	UYUMLU	rusya: gövde değişti
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[7]	m-013564	1741-01-01	rusya	toprak-kazanc	artis	1848	0	1	ad:Nikolskoye (Bering Adası, Koma	UYUMLU	rusya: gövde değişti
-KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[13]	m-018496	1945-09-02	sovyet-rusya	toprak-kayip	azalis	38244	0	0	ad:Kunashiri (Furukamappu / Yuzhn	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[13]	m-018496	1945-09-02	sovyet-rusya	toprak-kayip	azalis	38244	0	0	ad:Kunashiri (Furukamappu / Yuzhn	UYUMLU (yön ters etiketli)	sovyet-rusya: gövde +38244 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[14]	m-018491	1945-08-18	sovyet-rusya	isgal	degisim	38244	15	0	ad:Paramushir (Severo-Kurilsk)	UYUMLU (±15 gün)	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[15]	m-018505	1946-02-02	sovyet-rusya	toprak-kazanc	artis	-5250	3	6263	ad:Kunashiri (Furukamappu / Yuzhn	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_ISKANDINAVYA[3]	m-013583	1743-08-18	rusya	toprak-kayip	azalis	6690	0	0	ad:Lappeenranta	UYUMSUZ	rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[15]	m-018505	1946-02-02	sovyet-rusya	toprak-kazanc	artis	-5250	3	6263	ad:Kunashiri (Furukamappu / Yuzhn	UYUMSUZ	sovyet-rusya: değişim olay yerinden 6263 km uzakta
+KRONOLOJI_SINIR_ISKANDINAVYA[3]	m-013583	1743-08-18	rusya	toprak-kayip	azalis	6690	0	0	ad:Lappeenranta	UYUMLU (yön ters etiketli)	rusya: gövde +6690 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_ISKANDINAVYA[4]	m-014656	1811-12-23	finlandiya-buyuk-dukaligi	birlesme	degisim	22760	0	0	ad:Viipuri (Vyborg)	UYUMLU	finlandiya-buyuk-dukaligi: gövde değişti
 KRONOLOJI_SINIR_ISKANDINAVYA[6]	m-018204	1941-08-29	finlandiya	toprak-kazanc	artis	9507	0	0	ad:Viipuri (Vyborg)	UYUMLU	finlandiya: gövde değişti
-KRONOLOJI_SINIR_ISKANDINAVYA[7]	m-018327	1944-06-20	sovyet-rusya	toprak-kayip	azalis	7346	0	0	ad:Viipuri (Vyborg)	UYUMSUZ	sovyet-rusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ISKANDINAVYA[7]	m-018327	1944-06-20	sovyet-rusya	toprak-kayip	azalis	7346	0	0	ad:Viipuri (Vyborg)	UYUMLU (yön ters etiketli)	sovyet-rusya: gövde +7346 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[2]	m-017245	1917-11-20	ukrayna-halk-cumhuriyeti	kurulus	degisim	93641	0	0	ad:Kiev	UYUMLU	ukrayna-halk-cumhuriyeti: başladı
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[3]	m-017266	1918-02-08	sovyet-rusya	isgal	degisim	73019	0	0	ad:Kiev	UYUMLU	sovyet-rusya: gövde değişti
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[4]	m-017281	1918-03-02	ukrayna-halk-cumhuriyeti	isgal	degisim	72495	0	0	ad:Kiev	UYUMLU	ukrayna-halk-cumhuriyeti: gövde değişti
@@ -219,28 +219,28 @@ KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[67]	m-018347	1944-08-01	sovyet-rusya	isgal
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[68]	m-018187	1941-07-01	romanya-kralligi	isgal	degisim	13436	0	3	ad:Çernovitz (Çernivtsi)	UYUMLU	romanya-kralligi: gövde değişti
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[69]	m-018210	1941-10-01	romanya-kralligi	isgal	degisim	6294	0	0	ad:Hacıbey (Odessa)	UYUMLU	romanya-kralligi: gövde değişti
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[70]	m-018317	1944-04-01	sovyet-rusya	isgal	degisim	10809	0	0	ad:Hacıbey (Odessa)	UYUMLU	sovyet-rusya: gövde değişti
-KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[72]	m-018412	1945-02-01	polonya-halk	isgal	degisim	-19295	0	0	ad:Torun (Toruń)	UYUMLU	almanya: gövde değişti
-KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[73]	m-018426	1945-02-23	polonya-halk	isgal	degisim	-35527	0	0	ad:Poznan	UYUMLU	almanya: gövde değişti
-KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[74]	m-018408	1945-01-19	polonya-halk	isgal	degisim	-17457	0	0	ad:Łódź	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[72]	m-018412	1945-02-01	polonya-halk	isgal	degisim	19291	0	0	ad:Torun (Toruń)	UYUMLU	polonya-halk: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[73]	m-018426	1945-02-23	polonya-halk	isgal	degisim	35518	0	0	ad:Poznan	UYUMLU	polonya-halk: gövde değişti
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[74]	m-018408	1945-01-19	polonya-halk	isgal	degisim	17457	0	0	ad:Łódź	UYUMLU	polonya-halk: gövde değişti
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[79]	m-017077	1915-08-01	habsburg	isgal	degisim	-18187	0	0	ad:Lublin	UYUMLU	kongre-polonyasi: gövde değişti
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[80]	m-018828	1991-08-24	ukrayna	kurulus	degisim	594223	0	0	ad:Akmescid	UYUMLU	ukrayna: başladı
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[81]	m-017240	1917-11-07	sovyet-rusya	isgal	degisim	12452469	0	0	ad:St. Petersburg	UYUMLU	sovyet-rusya: başladı
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028[82]	m-017258	1917-12-15	moldova-demokratik-cum	kurulus	degisim	46913	0	0	ad:Kişinev (Chișinău)	UYUMLU	moldova-demokratik-cum: başladı
 OLAYLAR_BK_ZINCIR_1024[1]	m-014464	1804-01-15	rusya	toprak-kazanc	artis	10364	0	0	ad:Gence	UYUMLU	rusya: gövde değişti
 OLAYLAR_BK_ZINCIR_1024[7]	m-014687	1813-01-01	rusya	savas	degisim	-2852	-13	193	ad:Lenkeran	UYUMLU (±13 gün)	rusya: gövde değişti
-OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[2]	m-003085	0862-01-01	kiev-rusu	kurulus	degisim	0			ad:Novgorod	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kiev-rusu)
-OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[39]	m-004428	1036-01-01	kiev-rusu	hukumdar	degisim	0			ad:Kiev	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kiev-rusu)
-OLAYLAR_ORTACAG_BOZKIR[10]	m-006692	1221-01-01	vladimir-suzdal	kurulus	degisim	0			ad:Nijniy Novgorod	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (vladimir-suzdal)
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[2]	m-003085	0862-01-01	kiev-rusu	kurulus	degisim	0			ad:Novgorod	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (kiev-rusu)
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA[39]	m-004428	1036-01-01	kiev-rusu	hukumdar	degisim	0			ad:Kiev	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (kiev-rusu)
+OLAYLAR_ORTACAG_BOZKIR[10]	m-006692	1221-01-01	vladimir-suzdal	kurulus	degisim	0			ad:Nijniy Novgorod	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (vladimir-suzdal)
 OLAYLAR_ORTACAG_BOZKIR[13]	m-006994	1240-12-06	mogol-imparatorlugu	savas	degisim	-60235	0	0	ad:Kiev	UYUMLU	kiev-rusu: bitti
 OLAYLAR_ORTAASYA1115B[0]	m-017326	1918-07-14	transkaspi-hukumeti		degisim	621	0	0	ad:Aşkabad	UYUMLU	transkaspi-hukumeti: başladı
 OLAYLAR_ORTAASYA1115B[1]	m-017480	1919-07-15	transkaspi-hukumeti		degisim	-621	0	0	ad:Aşkabad	UYUMLU	transkaspi-hukumeti: bitti
 OLAYLAR_LAB19_2S_P6[0]	m-017533	1920-02-02	estonya	antlasma	degisim	5999	0	91	ad:Tallinn (Reval)	UYUMLU	estonya: gövde değişti
 OLAYLAR_LAB19_2S_P6[7]	m-018390	1944-10-20	yugoslavya	toprak-kazanc	artis	832	0	0	ad:Belgrad, Belgrad Kalesi (Kalem	UYUMLU	yugoslavya: gövde değişti
-OLAYLAR_LAB19_BOS_1119_SIBIRYA[0]	m-013154	1709-06-29	rusya	kurulus	degisim	0			ad:Biysk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya)
-OLAYLAR_LAB19_BOS_1119_SIBIRYA[1]	m-013169	1710-01-01	cungar	savas	degisim	0			ad:Biysk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (cungar,rusya)
+OLAYLAR_LAB19_BOS_1119_SIBIRYA[0]	m-013154	1709-06-29	rusya	kurulus	degisim	0			ad:Biysk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya)
+OLAYLAR_LAB19_BOS_1119_SIBIRYA[1]	m-013169	1710-01-01	cungar	savas	degisim	0			ad:Biysk	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (cungar,rusya)
 OLAYLAR_LAB19_BOS_1119_SIBIRYA[2]	m-012279	1630-01-01	rusya	kurulus	degisim	218199	0	0	ad:Kirensk	UYUMLU	rusya: gövde değişti
 OLAYLAR_LAB19_BOS_1119_D[0]	m-012667	1665-01-01	rusya	kurulus	degisim	21746	0	78	ad:Albazin	UYUMLU	rusya: gövde değişti
-OLAYLAR_LAB19_BOS_1119_D[1]	m-012861	1685-06-01	rusya	savas	degisim	0			ad:Albazin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (rusya,qing-hanedani)
+OLAYLAR_LAB19_BOS_1119_D[1]	m-012861	1685-06-01	rusya	savas	degisim	0			ad:Albazin	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (rusya,qing-hanedani)
 OLAYLAR_LAB19_BOS_1119_E[0]	m-013274	1718-01-01	rusya	kurulus	degisim	45202	0	0	ad:Semipalatinsk	UYUMLU	rusya: gövde değişti
 OLAYLAR_LAB19_BOS_1119_E[1]	m-013301	1720-01-01	rusya	kurulus	degisim	110330	0	0	ad:Ust-Kamenogorsk	UYUMLU	rusya: gövde değişti
 OLAYLAR_AVMAC_C_1029[12]	m-018445	1945-04-13	sovyet-rusya	isgal	degisim	-4551	9	129	ad:Viyana	UYUMLU (±9 gün)	almanya: gövde değişti

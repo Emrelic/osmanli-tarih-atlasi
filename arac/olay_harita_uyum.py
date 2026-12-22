@@ -92,9 +92,11 @@ def yukle_maddeler():
 
 def yer_tablosu():
     kay = index_kaynaklari(KOK)
-    dosyalar = [x for x in kay if re.match(r"^data/(yerlesimler[^/]*|sehirler)\.js$", x)]
+    dosyalar = [x for x in kay if re.match(r"^data/(yerlesimler[^/]*|sehirler|devletler)\.js$", x)]
     ham = node_json("olay_harita_uyum_yer.js", dosyalar)
-    return {fold(ad): v for ad, v in ham.items()}
+    ham["yer"] = {fold(ad): v for ad, v in ham["yer"].items()}
+    ham["devlet_adlari"] = {fold(x) for x in ham["devlet_adlari"]}
+    return ham
 
 
 def km_nokta_geom(lat, lon, g):
@@ -120,7 +122,9 @@ def main():
         print("ÖLÇÜLEMEDİ: %s yok (önce coz-c)" % yol)
         raise SystemExit(2)
     maddeler, hatalar = yukle_maddeler()
-    yerler = yer_tablosu()
+    tablo = yer_tablosu()
+    yerler, hmap, ulke_adlari = tablo["yer"], tablo["harita"], tablo["devlet_adlari"]
+    kirilim = tablo["kirilim"]
     secili = []
     for m in maddeler:
         ids = ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or [])
@@ -129,6 +133,7 @@ def main():
     gerekli = set()
     for m in secili:
         gerekli.update(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
+    gerekli |= {hmap[x] for x in list(gerekli) if x in hmap}      # öneri 2: habsburg → harita kimliği (avusturya)
     ham = open(yol, encoding="utf-8").read()
     par, ph, dh = (E.blok(ham, "DEVLET_PARCALAR"), E.blok(ham, "DEVLET_PARCA_HALKA"), E.blok(ham, "DEVLET_HARITA"))
     del ham
@@ -136,6 +141,9 @@ def main():
     for s in dh:
         if s["id"] in gerekli:
             donemler[s["id"]] = sorted(s.get("dnm", []), key=lambda p: p["f"])
+    for x in gerekli:
+        if x not in donemler and hmap.get(x) in donemler:
+            donemler[x] = donemler[hmap[x]]
     onbellek = {}
 
     def govde(did, gun):
@@ -170,17 +178,35 @@ def main():
             g = (b1 or b0)[1]
             if g is None or g.is_empty:
                 return None
-            return (E.km2(g) * (1 if b1 is not None else -1), g, "başladı" if b1 is not None else "bitti")
+            return (E.km2(g) * (1 if b1 is not None else -1), g, "başladı" if b1 is not None else "bitti", 0.0)
         g0, g1 = b0[1], b1[1]
         if b0[0] == b1[0] or g0 is None or g1 is None or g0.is_empty or g1.is_empty:
             return None
-        return (E.km2(g1) - E.km2(g0), g0.symmetric_difference(g1), "gövde değişti")
+        return (E.km2(g1) - E.km2(g0), g0.symmetric_difference(g1), "gövde değişti", E.km2(g0))
+
+    def zincir_kirilmasi(kon, gun, adlar):
+        """öneri 4: olay yerinin ≤150 km çevresinde, ±pencere içinde `s:`/`isg:` sahip değişimi olan yerleşim var mı?
+        (gövde değişmediyse bile zincirde kırılma = D sınıfı: motor/petek yan etkisi, yeni koşuda yeniden ölç)."""
+        if not kon:
+            return None
+        lat, lon = kon[0], kon[1]
+        dl = 150.0 / (111.0 * max(0.2, math.cos(math.radians(lat))))
+        lo, hi = gun - datetime.timedelta(days=a.pencere), gun + datetime.timedelta(days=a.pencere)
+        ad_set = set(adlar) | {hmap.get(x) for x in adlar if hmap.get(x)}
+        for la, lo_, br in kirilim:
+            if abs(la - lat) > 1.4 or abs(lo_ - lon) > dl:
+                continue
+            for f, d in br:
+                dt = iso(f)
+                if dt and lo <= dt <= hi and (d in ad_set or hmap.get(d) in ad_set):
+                    return (la, lo_, f, d)
+        return None
 
     def konum(m):
         if m.get("yer_kon"):
             return m["yer_kon"][0], m["yer_kon"][1], "yer_kon"
         for ad in (m.get("odak_yer") or []) + [m.get("yer"), m.get("yer_id")]:
-            if ad:
+            if ad and fold(ad) not in ulke_adlari:     # öneri 5: ülke/devlet adı olan odak_yer yakınlık için kullanılmaz
                 v = yerler.get(fold(ad)) or yerler.get(fold(re.split(r"[(,/]", ad)[0]))
                 if v:
                     return v[0], v[1], "ad:" + ad[:30]
@@ -211,34 +237,45 @@ def main():
         for did in adaylar:
             ters = {"artis": "azalis", "azalis": "artis", "degisim": "degisim"}
             bek = beklenen if did == dev else ters[beklenen]
-            for sn in sinirlar(did, gun):
+            for sn in sinirlar(did, gun):          # öneri 3: pencerenin TÜM sınırları gezilir
                 d = degisim(did, sn)
                 if d is None:
                     continue
-                alan, fark, durum = d
+                alan, fark, durum, once_alan = d
                 kayma = (sn - gun).days
                 yak = km_nokta_geom(kon[0], kon[1], fark) if kon else None
+                esik = max(5.0, min(a.min_km2, 0.02 * once_alan)) if once_alan else a.min_km2   # öneri 6: enklav eşiği
+                buyuk = abs(alan) >= esik
                 if durum in ("başladı", "bitti"):
                     yon = True   # varoluş değişimi: tür (kuruluş/son/toprak) ne olursa dönem sınırı beklenen olaydır
                 else:
-                    yon = (bek == "degisim" and abs(alan) >= a.min_km2) or (bek == "artis" and alan >= a.min_km2) or \
-                          (bek == "azalis" and alan <= -a.min_km2)
-                bulgular.append((did, kayma, alan, yak, yon, durum))
-                break  # bu aday için en yakın değişim yeter
-        if not bulgular:
-            sat.append({**ozet, "hukum": "UYUMSUZ", "alan": "0",
-                        "not": "±%d gün içinde hiçbir devletin gövdesi değişmedi (%s)" % (a.pencere, ",".join(adaylar)[:60])})
-            continue
-        iyi = [b for b in bulgular if b[4] and (b[3] is None or b[3] <= a.esik_km)]
+                    yon = (bek == "degisim" and buyuk) or (bek == "artis" and alan >= esik) or (bek == "azalis" and alan <= -esik)
+                bulgular.append((did, kayma, alan, yak, yon, durum, buyuk))
+        yakin = lambda b: b[3] is None or b[3] <= a.esik_km
+        iyi = [b for b in bulgular if b[4] and yakin(b)]
+        yonters = [b for b in bulgular if not b[4] and b[6] and yakin(b)]     # öneri 1: büyük değişim var, yalnız yön etiketi ters
         if iyi:
             b = min(iyi, key=lambda x: (abs(x[1]), x[3] if x[3] is not None else 1e9))
             hukum = "UYUMLU" if b[1] == 0 else "UYUMLU (±%d gün)" % abs(b[1])
             nt = "%s: %s%s" % (b[0], b[5], "" if b[3] is not None else " (yakınlık ölçülmedi: olay yeri koordinatı yok)")
+        elif yonters:
+            b = min(yonters, key=lambda x: (abs(x[1]), x[3] if x[3] is not None else 1e9))
+            hukum = "UYUMLU (yön ters etiketli)"
+            nt = "%s: gövde %+.0f km² değişti ama tür=%s; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli" % (b[0], b[2], tur)
         else:
-            b = min(bulgular, key=lambda x: abs(x[1]))
-            hukum = "UYUMSUZ"
-            nt = "%s: %s" % (b[0], ("yön olayın türüne ters/alan farkı <%d km²" % a.min_km2) if not b[4]
-                             else "değişim olay yerinden %.0f km uzakta" % b[3])
+            zk = zincir_kirilmasi(kon, gun, adaylar)
+            if zk:
+                b = min(bulgular, key=lambda x: abs(x[1])) if bulgular else (adaylar[0], 0, 0.0, None, False, "", False)
+                hukum = "ZİNCİR-VAR (gövde değişmedi)"
+                nt = "yerleşim zincirinde %s günü %s kırılması var (%.2f,%.2f); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç" % (zk[2], zk[3], zk[0], zk[1])
+            elif not bulgular:
+                sat.append({**ozet, "hukum": "UYUMSUZ", "alan": "0",
+                            "not": "±%d gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (%s)" % (a.pencere, ",".join(adaylar)[:60])})
+                continue
+            else:
+                b = min(bulgular, key=lambda x: abs(x[1]))
+                hukum = "UYUMSUZ"
+                nt = "%s: %s" % (b[0], ("alan farkı eşiğin altında" if not b[6] else "değişim olay yerinden %.0f km uzakta" % b[3]))
         sat.append({**ozet, "alan": "%.0f" % b[2], "kayma": str(b[1]), "yak": "" if b[3] is None else "%.0f" % b[3],
                     "hukum": hukum, "not": nt})
     w = csv.writer(open(out, "w", encoding="utf-8", newline=""), delimiter="\t")

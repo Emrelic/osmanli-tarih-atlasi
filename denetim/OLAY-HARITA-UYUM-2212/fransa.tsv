@@ -1,15 +1,15 @@
 anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
-OLAYLAR_EK16[16]	m-014323	1797-10-17	habsburg	antlasma	degisim	-12772	0	310	ad:Split (Spalato)	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 310 km uzakta
+OLAYLAR_EK16[16]	m-014323	1797-10-17	habsburg	antlasma	degisim	-12772	0	310	ad:Split (Spalato)	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1797-10-17 günü avusturya kırılması var (44.76,14.77); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 OLAYLAR_EK16[31]	m-013222	1714-03-07	habsburg	antlasma	degisim	-59167	0	0	ad:Milano, Brüksel, Anvers (Antwe	UYUMLU	ispanya: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_ORTA[52]	m-017524	1920-01-10	saar-havzasi-mandasi	antlasma	degisim	7555	0	0	ad:Saarbrücken	UYUMLU	saar-havzasi-mandasi: başladı
 KRONOLOJI_SINIR_AVRUPA_ORTA[84]	m-013039	1697-10-30	habsburg	antlasma	degisim	-5553	0	0	ad:Freiburg	UYUMLU	fransa: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_BATI[3]	m-010131	1482-12-23	fransa	antlasma	degisim	0			ad:Arras	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,almanya)
-KRONOLOJI_SINIR_AVRUPA_BATI[7]	m-010896	1532-01-01	fransa	bolunme	degisim	0			ad:Bretanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,bretanya)
-KRONOLOJI_SINIR_AVRUPA_BATI[11]	m-011920	1598-05-02	fransa	antlasma	degisim	0			ad:İspanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,ispanya)
-KRONOLOJI_SINIR_AVRUPA_BATI[12]	m-011973	1601-01-17	fransa	toprak-kazanc	artis	-11163	-16	149	ad:Lyon	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_AVRUPA_BATI[3]	m-010131	1482-12-23	fransa	antlasma	degisim	0			ad:Arras	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (fransa,almanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[7]	m-010896	1532-01-01	fransa	bolunme	degisim	0			ad:Bretanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (fransa,bretanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[11]	m-011920	1598-05-02	fransa	antlasma	degisim	0			ad:İspanya	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (fransa,ispanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[12]	m-011973	1601-01-17	fransa	toprak-kazanc	artis	11148	-16	138	ad:Lyon	UYUMLU (yön ters etiketli)	savoya: gövde +11148 km² değişti ama tür=toprak-kazanc; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_AVRUPA_BATI[15]	m-012706	1668-05-02	fransa	antlasma	degisim	3555	0	0	ad:Lille	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[16]	m-012785	1678-09-17	fransa	toprak-kazanc	artis	15226	0	0	ad:Besançon	UYUMLU	fransa: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_BATI[19]	m-013718	1760-03-24	sardinya-piyemonte	antlasma	degisim	0			ad:Torino	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (sardinya-piyemonte,fransa)
+KRONOLOJI_SINIR_AVRUPA_BATI[19]	m-013718	1760-03-24	sardinya-piyemonte	antlasma	degisim	0			ad:Torino	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (sardinya-piyemonte,fransa)
 KRONOLOJI_SINIR_AVRUPA_BATI[20]	m-013778	1766-02-23	fransa	toprak-kazanc	artis	5912	0	267	ad:Paris	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[21]	m-014205	1792-11-27	fransa-cumhuriyet	toprak-kazanc	artis	-4224	0	19	ad:Cenevre	UYUMLU	sardinya-piyemonte: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[22]	m-014266	1795-10-01	fransa-cumhuriyet	toprak-kazanc	artis	47050	0	611	ad:Viyana	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 611 km uzakta
@@ -20,7 +20,7 @@ KRONOLOJI_SINIR_AVRUPA_BATI[28]	m-014633	1810-11-12	fransa-cumhuriyet	toprak-kaz
 KRONOLOJI_SINIR_AVRUPA_BATI[29]	m-014739	1814-05-30	fransa-cumhuriyet	antlasma	degisim	-12021	0	165	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[30]	m-014791	1815-11-20	fransa-cumhuriyet	antlasma	degisim	-5049	0	162	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[33]	m-014853	1820-03-28	fransa-cumhuriyet	antlasma	degisim	3953	0	121	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
-KRONOLOJI_SINIR_AVRUPA_BATI[36]	m-015622	1856-12-02	fransa-cumhuriyet	antlasma	degisim	0			ad:Bayonne	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa-cumhuriyet,ispanya)
+KRONOLOJI_SINIR_AVRUPA_BATI[36]	m-015622	1856-12-02	fransa-cumhuriyet	antlasma	degisim	0			ad:Bayonne	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (fransa-cumhuriyet,ispanya)
 KRONOLOJI_SINIR_AVRUPA_BATI[38]	m-015731	1861-03-07	sardinya-piyemonte	antlasma	degisim	1308	0	28	ad:Torino	UYUMLU	sardinya-piyemonte: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[40]	m-015772	1862-12-08	fransa-cumhuriyet	antlasma	degisim	503	0	163	ad:Paris	UYUMLU	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[43]	m-015915	1868-07-11	fransa-cumhuriyet	antlasma	degisim	-1064	0	18	ad:Bayonne	UYUMLU	fransa-cumhuriyet: gövde değişti
@@ -29,30 +29,30 @@ KRONOLOJI_SINIR_AVRUPA_BATI[52]	m-017525	1920-01-10	fransa-cumhuriyet	toprak-kaz
 KRONOLOJI_SINIR_AVRUPA_BATI[81]	m-014167	1791-09-14	fransa	toprak-kazanc	artis	6372	0	0	ad:Carpentras	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[82]	m-014601	1809-10-14	fransa-cumhuriyet	antlasma	degisim	47155	0	0	ad:Görz (Gorizia)	UYUMLU	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[87]	m-014359	1799-01-01	fransa-cumhuriyet	toprak-kayip	azalis	-2443	0	0	ad:Lucca	UYUMLU	lucca-cumhuriyeti: bitti
-KRONOLOJI_SINIR_AVRUPA_BATI[97]	m-013610	1747-05-16	fransa	isgal	degisim	0			ad:Terneuzen	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,hollanda)
-KRONOLOJI_SINIR_AVRUPA_BATI[98]	m-013624	1749-01-28	hollanda	diplomasi	degisim	-4479	-27	497	ad:Terneuzen	UYUMSUZ	fransa: değişim olay yerinden 497 km uzakta
-KRONOLOJI_SINIR_AVRUPA_BATI[99]	m-014243	1794-10-23	fransa-cumhuriyet	isgal	degisim	0			ad:Terneuzen	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa-cumhuriyet,hollanda)
+KRONOLOJI_SINIR_AVRUPA_BATI[97]	m-013610	1747-05-16	fransa	isgal	degisim	0	0		ad:Terneuzen	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1747-05-16 günü fransa kırılması var (51.34,3.83); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_AVRUPA_BATI[98]	m-013624	1749-01-28	hollanda	diplomasi	degisim	-4479	-27	497	ad:Terneuzen	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1749-01-28 günü fransa kırılması var (51.34,3.83); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_AVRUPA_BATI[99]	m-014243	1794-10-23	fransa-cumhuriyet	isgal	degisim	0	0		ad:Terneuzen	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1794-10-23 günü fransa-cumhuriyet kırılması var (51.34,3.83); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_AVRUPA_BATI[100]	m-014720	1814-02-02	hollanda	toprak-kazanc	artis	27600	0	0	ad:Terneuzen	UYUMLU	hollanda: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[123]	m-014457	1804-01-01	fransa-cumhuriyet	toprak-kazanc	artis	-1926	0	0	ad:Piombino	UYUMLU	piombino: bitti
 KRONOLOJI_SINIR_AVRUPA_BATI[127]	m-014396	1801-01-01	fransa-cumhuriyet	antlasma	degisim	4524	0	0	ad:Orbetello	UYUMLU	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_AVRUPA_BATI[136]	m-014430	1802-09-01	valais-cumhuriyeti	kurulus	degisim	6032	0	0	ad:Martigny (Martinach)	UYUMLU	valais-cumhuriyeti: başladı
-KRONOLOJI_SINIR_AVRUPA_BATI[137]	m-014713	1813-12-01	isvicre	toprak-kayip	azalis	-5977	0	0	ad:Martigny (Martinach)	UYUMSUZ	fransa-cumhuriyet: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_AFRIKA[1]	m-017697	1922-07-20	fransiz-kamerun-mandasi	idari	degisim	-1154	0	631	ad:Yaunde	UYUMSUZ	ingiliz-nijerya: değişim olay yerinden 631 km uzakta
+KRONOLOJI_SINIR_AVRUPA_BATI[137]	m-014713	1813-12-01	isvicre	toprak-kayip	azalis	-5977	0	0	ad:Martigny (Martinach)	UYUMLU (yön ters etiketli)	fransa-cumhuriyet: gövde -5977 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_AFRIKA[1]	m-017697	1922-07-20	fransiz-kamerun-mandasi	idari	degisim	-95344	0	176	ad:Yaunde	UYUMLU	fransiz-kamerun-mandasi: gövde değişti
 KRONOLOJI_SINIR_AFRIKA[9]	m-017105	1916-02-18	fransa-cumhuriyet	askeri	degisim	183999	0	654	ad:Paris	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 654 km uzakta
 KRONOLOJI_SINIR_AFRIKA[10]	m-017478	1919-07-10	fransa-cumhuriyet	antlasma	degisim	4761	-12	342	ad:Paris	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 342 km uzakta
 KRONOLOJI_SINIR_AFRIKA[15]	m-016443	1892-01-01	fransa-cumhuriyet	antlasma	degisim	20649	0	3138	ad:Paris	UYUMSUZ	fransa-cumhuriyet: değişim olay yerinden 3138 km uzakta
 KRONOLOJI_SINIR_AFRIKA[16]	m-017114	1916-03-04	fransa-cumhuriyet	antlasma	degisim	183999	-15	0	ad:Garua (Garoua)	UYUMLU (±15 gün)	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_AFRIKA[17]	m-016404	1889-08-10	ingiltere	antlasma	degisim	43343	0	0	ad:Falaba	UYUMLU	ingiltere: gövde değişti
 KRONOLOJI_SINIR_AFRIKA[18]	m-016460	1893-07-12	fransa-cumhuriyet	antlasma	degisim	26487	0	0	ad:Bondugu (Gyaaman)	UYUMLU	fransa-cumhuriyet: gövde değişti
-KRONOLOJI_SINIR_AFRIKA[22]	m-016983	1914-08-26	alman-togo	isgal	degisim	0			ad:Atakpamé	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (alman-togo,ingiltere,fransa-cumhuriyet)
+KRONOLOJI_SINIR_AFRIKA[22]	m-016983	1914-08-26	alman-togo	isgal	degisim	0	0		ad:Atakpamé	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1914-08-26 günü ingiltere kırılması var (6.60,0.47); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_AFRIKA[26]	m-017471	1919-06-28	alman-dogu-afrikasi	antlasma	degisim	-800735	0	0	ad:Darüsselam (Dar es Salaam)	UYUMLU	alman-dogu-afrikasi: bitti
 KRONOLOJI_SINIR_AFRIKA[27]	m-017700	1922-07-20	ingiliz-togoland	idari	degisim	54669	0	0	ad:Lomé	UYUMLU	fransiz-togo: başladı
-KRONOLOJI_SINIR_AFRIKA[28]	m-016798	1911-07-19	fransa-cumhuriyet	isgal	degisim	0			ad:Selâ	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa-cumhuriyet,fas)
-KRONOLOJI_SINIR_AFRIKA[29]	m-016830	1912-03-30	fas-fransiz-himayesi	antlasma	degisim	0			ad:Selâ	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fas,fransa-cumhuriyet)
-KRONOLOJI_SINIR_ASYA[61]	m-016361	1887-06-26	qing-hanedani	antlasma	degisim	0			ad:Lạng Sơn	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,fransiz-cinhindi)
+KRONOLOJI_SINIR_AFRIKA[28]	m-016798	1911-07-19	fransa-cumhuriyet	isgal	degisim	0	0		ad:Selâ	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1911-07-19 günü fransa-cumhuriyet kırılması var (34.05,-6.80); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_AFRIKA[29]	m-016830	1912-03-30	fas-fransiz-himayesi	antlasma	degisim	0	0		ad:Selâ	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1912-03-30 günü fas kırılması var (34.02,-6.84); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ASYA[61]	m-016361	1887-06-26	qing-hanedani	antlasma	degisim	0			ad:Lạng Sơn	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (qing-hanedani,fransiz-cinhindi)
 KRONOLOJI_SINIR_ASYA[67]	m-016464	1893-10-03	siyam-chakri	antlasma	degisim	-37453	0	0	ad:Luang Prabang	UYUMLU	siyam-chakri: gövde değişti
 KRONOLOJI_SINIR_ASYA[75]	m-016509	1896-01-15	ingiliz-hindistani	antlasma	degisim	-209	0	71	ad:Kengtung	UYUMLU	ingiliz-hindistani: gövde değişti
-KRONOLOJI_SINIR_ASYA[76]	m-016521	1896-08-07	qing-hanedani	antlasma	degisim	0			ad:Muang Sing	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (qing-hanedani,fransiz-cinhindi)
+KRONOLOJI_SINIR_ASYA[76]	m-016521	1896-08-07	qing-hanedani	antlasma	degisim	0			ad:Muang Sing	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (qing-hanedani,fransiz-cinhindi)
 KRONOLOJI_SINIR_ASYA[80]	m-016661	1904-02-13	siyam-chakri	antlasma	degisim	-33654	0	0	ad:Luang Prabang	UYUMLU	siyam-chakri: gövde değişti
 KRONOLOJI_SINIR_ASYA[82]	m-016716	1907-03-23	siyam-chakri	antlasma	degisim	-41432	0	0	ad:Battambang	UYUMLU	siyam-chakri: gövde değişti
 KRONOLOJI_SINIR_NOKTA3[21]	m-018117	1940-07-10	vichy-fransasi	siyaset	degisim	9718	0	0	ad:Vichy	UYUMLU	vichy-fransasi: başladı
@@ -60,19 +60,19 @@ KRONOLOJI_SINIR_NOKTA3[25]	m-018350	1944-08-20	fransa-cumhuriyet	son	degisim	138
 KRONOLOJI_SINIR_NOKTA2[5]	m-006361	1203-01-01	fransa	toprak-kazanc	artis	16024	0	0	ad:Saumur	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[18]	m-009496	1433-04-12	burgonya	antlasma	degisim	6860	0	0	ad:Haarlem	UYUMLU	burgonya: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[20]	m-010123	1482-03-27	habsburg-hollandasi	siyaset	degisim	43234	0	0	ad:Haarlem	UYUMLU	habsburg-hollandasi: başladı
-KRONOLOJI_SINIR_NOKTA2[30]	m-012063	1607-07-18	fransa	birlesme	degisim	0			ad:Foix	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,foix-kontlugu)
+KRONOLOJI_SINIR_NOKTA2[30]	m-012063	1607-07-18	fransa	birlesme	degisim	0			ad:Foix	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (fransa,foix-kontlugu)
 KRONOLOJI_SINIR_NOKTA2[37]	m-013207	1713-04-11	fransa	antlasma	degisim	-17403	0	0	ad:Orange (Arausio)	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[45]	m-014199	1792-09-21	fransa-cumhuriyet	kurulus	degisim	616522	1	0	ad:Saumur	UYUMLU (±1 gün)	fransa-cumhuriyet: başladı
 KRONOLOJI_SINIR_NOKTA2[46]	m-014253	1795-01-19	batav-cumhuriyeti	kurulus	degisim	39871	0	0	ad:Haarlem	UYUMLU	batav-cumhuriyeti: başladı
 KRONOLOJI_SINIR_NOKTA2[47]	m-014375	1799-04-21	helvetik-cumhuriyeti	birlesme	degisim	3418	0	0	ad:Chur (Coira)	UYUMLU	helvetik-cumhuriyeti: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[51]	m-014709	1813-11-15	hollanda	isyan	degisim	8535	0	0	ad:Haarlem	UYUMLU	hollanda: gövde değişti
 KRONOLOJI_SINIR_NOKTA2[52]	m-014710	1813-11-30	hollanda	toprak-kazanc	artis	43644	0	0	ad:Lahey (Den Haag)	UYUMLU	hollanda: gövde değişti
-KRONOLOJI_SINIR_HALEF_1923_2000[14]	m-018055	1939-06-23	turkiye-cumhuriyeti	antlasma	degisim	-9914	0	0	ad:Antakya	UYUMLU	hatay-devleti: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[14]	m-018055	1939-06-23	turkiye-cumhuriyeti	antlasma	degisim	9774	0	0	ad:Antakya	UYUMLU	turkiye-cumhuriyeti: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[34]	m-018299	1943-11-22	lubnan-cumhuriyeti	kurulus	degisim	8377	0	0	ad:Sayda	UYUMLU	lubnan-cumhuriyeti: başladı
-KRONOLOJI_SINIR_HALEF_1923_2000[45]	m-018471	1945-06-05	almanya-muttefik-isgali	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[45]	m-018471	1945-06-05	almanya-muttefik-isgali	isgal	degisim	14474	0	115	ad:Berlin	UYUMLU	almanya-muttefik-isgali: gövde değişti
 KRONOLOJI_SINIR_HALEF_1923_2000[58]	m-018512	1946-04-17	suriye-cumhuriyeti-1946	kurulus	degisim	165891	0	0	ad:Şam	UYUMLU	suriye-cumhuriyeti-1946: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[78]	m-018545	1947-12-15	saar-protektorati	siyaset	degisim	7555	0	0	ad:Saarbrücken	UYUMLU	saar-protektorati: başladı
-KRONOLOJI_SINIR_HALEF_1923_2000[109]	m-018593	1950-05-02	hindistan-cumhuriyeti	toprak-kayip	azalis	0	0		ad:Çandernagor	UYUMSUZ	hindistan-cumhuriyeti: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_HALEF_1923_2000[109]	m-018593	1950-05-02	hindistan-cumhuriyeti	toprak-kayip	azalis	0	0		ad:Çandernagor	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1950-05-02 günü fransa-cumhuriyet kırılması var (22.86,88.36); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_HALEF_1923_2000[116]	m-018606	1953-10-22	laos-kralligi	antlasma	degisim	181660	0	0	ad:Vientiane	UYUMLU	laos-kralligi: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[117]	m-018607	1953-11-09	kamboc-kralligi	kurulus	degisim	185336	0	0	ad:Phnom Penh	UYUMLU	kamboc-kralligi: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[119]	m-018609	1954-07-21	guney-vietnam	antlasma	degisim	167457	0	0	ad:Saygon (Gia Định)	UYUMLU	guney-vietnam: başladı
@@ -95,10 +95,10 @@ KRONOLOJI_SINIR_HALEF_1923_2000[157]	m-018661	1960-08-17	gabon	kurulus	degisim	2
 KRONOLOJI_SINIR_HALEF_1923_2000[161]	m-018665	1960-11-28	moritanya	kurulus	degisim	557680	0	0	ad:Atâr (Adrar)	UYUMLU	moritanya: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[173]	m-018679	1962-07-05	cezayir	kurulus	degisim	1260352	0	0	ad:Cezayir	UYUMLU	cezayir: başladı
 KRONOLOJI_SINIR_HALEF_1923_2000[249]	m-018762	1977-06-27	cibuti	kurulus	degisim	26934	0	0	ad:Cibûtî	UYUMLU	cibuti: başladı
-KRONOLOJI_SINIR_ONCE1281_GERIYE[13]	m-007132	1249-05-16	fransa	toprak-kayip	azalis	915	0	0	ad:Dimyat	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ONCE1281_GERIYE[13]	m-007132	1249-05-16	fransa	toprak-kayip	azalis	915	0	0	ad:Dimyat	UYUMLU (yön ters etiketli)	fransa: gövde +915 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_ONCE1281_GERIYE[178]	m-006381	1204-01-01	fransa	toprak-kazanc	artis	33491	0	0	ad:Caen	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[180]	m-006382	1204-01-01	fransa	toprak-kazanc	artis	33491	0	0	ad:Angers, Tours	UYUMLU	fransa: gövde değişti
-KRONOLOJI_SINIR_ONCE1281_GERIYE[181]	m-007482	1270-01-01	fransa	toprak-kazanc	artis	0			ad:Poitiers	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[181]	m-007482	1270-01-01	fransa	toprak-kazanc	artis	0	0		ad:Poitiers	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1270-01-01 günü fransa kırılması var (46.58,0.34); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_ONCE1281_GERIYE[182]	m-004392	1032-01-01	burgonya	toprak-kazanc	artis	7424	0	0	ad:Dijon	UYUMLU	burgonya: başladı
 KRONOLOJI_SINIR_ONCE1281_GERIYE[183]	m-006197	1191-01-01	fransa	toprak-kazanc	artis	2875	0	0	ad:Tournai	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[313]	m-006806	1229-01-01	fransa	toprak-kazanc	artis	3574	0	0	ad:Béziers	UYUMLU	fransa: gövde değişti
@@ -109,8 +109,8 @@ KRONOLOJI_SINIR_ONCE1281_GERIYE[322]	m-009383	1422-01-01	ingiltere	toprak-kazanc
 KRONOLOJI_SINIR_ONCE1281_GERIYE[323]	m-009555	1439-01-01	fransa	toprak-kazanc	artis	5169	0	0	ad:Meaux	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[324]	m-009512	1435-01-01	burgonya	toprak-kazanc	artis	10375	0	0	ad:Auxerre	UYUMLU	burgonya: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[325]	m-010030	1477-01-01	fransa	toprak-kazanc	artis	14542	0	0	ad:Auxerre	UYUMLU	fransa: gövde değişti
-KRONOLOJI_SINIR_ONCE1281_GERIYE[326]	m-008186	1331-01-01	fransa	toprak-kazanc	artis	0			ad:Laon	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa)
-KRONOLOJI_SINIR_ONCE1281_GERIYE[327]	m-005933	1173-01-01	fransa	toprak-kazanc	artis	0			ad:Senlis	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa)
+KRONOLOJI_SINIR_ONCE1281_GERIYE[326]	m-008186	1331-01-01	fransa	toprak-kazanc	artis	0	0		ad:Laon	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1331-01-01 günü fransa kırılması var (49.56,3.62); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
+KRONOLOJI_SINIR_ONCE1281_GERIYE[327]	m-005933	1173-01-01	fransa	toprak-kazanc	artis	0	0		ad:Senlis	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1173-01-01 günü fransa kırılması var (49.21,2.59); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 KRONOLOJI_SINIR_ONCE1281_GERIYE[351]	m-011211	1552-01-01	fransa	toprak-kazanc	artis	14100	0	0	ad:Verdun	UYUMLU	fransa: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[352]	m-014196	1792-09-02	prusya	toprak-kazanc	artis	7041	0	0	ad:Verdun	UYUMLU	prusya: gövde değişti
 KRONOLOJI_SINIR_ONCE1281_GERIYE[353]	m-014203	1792-10-01	fransa-cumhuriyet	toprak-kazanc	artis	7093	0	0	ad:Verdun	UYUMLU	fransa-cumhuriyet: gövde değişti
@@ -120,28 +120,28 @@ KRONOLOJI_SINIR_ONCE1281_GERIYE[426]	m-006362	1203-01-01	fransa	toprak-kazanc	ar
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[1]	m-001623	0511-11-27	frank	kurulus	degisim	3591	0	0	ad:Soissons	UYUMLU	neustria: başladı
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[6]	m-002642	0751-11-01	neustria	son	degisim	-3591	0	0	ad:Soissons	UYUMLU	neustria: bitti
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI[7]	m-002755	0774-06-01	frank	fetih	degisim	-3099	0	0	ad:Pavia	UYUMLU	langobard: bitti
-KRONOLOJI_SINIR_ORTA_MS0600[1]	m-002813	0796-01-01	frank	toprak-kayip	azalis	-34114	0	0	ad:Karpat havzası	UYUMSUZ	avar: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ORTA_MS0600[1]	m-002813	0796-01-01	frank	toprak-kayip	azalis	-34114	0	0	ad:Karpat havzası	UYUMLU (yön ters etiketli)	avar: gövde -34114 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024[9]	m-017574	1920-07-25	fransa-cumhuriyet	toprak-kayip	azalis	-44360	0	0	ad:Şam	UYUMLU	suriye-arap-kralligi: bitti
-KRONOLOJI_SINIR_KARAYIP_ADALAR[0]	m-012242	1627-01-01	fransa	toprak-kazanc	artis	0			ad:Basseterre	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (fransa,ingiltere)
+KRONOLOJI_SINIR_KARAYIP_ADALAR[0]	m-012242	1627-01-01	fransa	toprak-kazanc	artis	0			ad:Basseterre	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi, zincirde de kırılma yok (fransa,ingiltere)
 KRONOLOJI_SINIR_KARAYIP_ADALAR[4]	m-012497	1648-03-23	hollanda	antlasma	degisim	82	0	0	ad:Philipsburg (Sint Maarten)	UYUMLU	hollanda: gövde değişti
 KRONOLOJI_SINIR_KARAYIP_ADALAR[6]	m-013208	1713-04-11	ingiltere	toprak-kazanc	artis	24399	0	20	ad:Basseterre	UYUMLU	ingiltere: gövde değişti
 KRONOLOJI_SINIR_KARAYIP_ADALAR[7]	m-013750	1763-02-10	ingiltere	antlasma	degisim	-141305	0	0	ad:Roseau	UYUMLU	ingiltere: gövde değişti
 KRONOLOJI_SINIR_KARAYIP_ADALAR[8]	m-014740	1814-05-30	ingiltere	toprak-kazanc	artis	1699	0	0	ad:Castries	UYUMLU	ingiltere: gövde değişti
 KRONOLOJI_SINIR_BENELUX[7]	m-001566	0481-01-01	frank	toprak-kazanc	artis	80628	0	0	ad:Maastricht, Nijmegen, Utrecht,	UYUMLU	frank: başladı
 KRONOLOJI_SINIR_BENELUX[8]	m-003021	0843-08-10	orta-francia	toprak-degisimi	degisim	38039	0	0	ad:Maastricht, Nijmegen, Utrecht,	UYUMLU	orta-francia: başladı
-KRONOLOJI_SINIR_BENELUX[20]	m-008658	1369-06-19	burgonya	toprak-kayip	azalis	1402	0	0	ad:Lille	UYUMSUZ	burgonya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[20]	m-008658	1369-06-19	burgonya	toprak-kayip	azalis	1402	0	0	ad:Lille	UYUMLU (yön ters etiketli)	burgonya: gövde +1402 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_BENELUX[21]	m-008826	1384-01-30	burgonya	toprak-kayip	azalis	-8046	0	0	ad:Brüj (Brugge)	UYUMLU	flandre: bitti
 KRONOLOJI_SINIR_BENELUX[22]	m-009474	1430-08-04	burgonya	toprak-kayip	azalis	-11403	0	0	ad:Brüksel, Anvers (Antwerpen), L	UYUMLU	brabant-dukaligi: bitti
 KRONOLOJI_SINIR_BENELUX[23]	m-009497	1433-04-12	burgonya	toprak-kayip	azalis	-6849	0	0	ad:Amsterdam, Rotterdam, Leiden, 	UYUMLU	hollanda-kontlugu: bitti
 KRONOLOJI_SINIR_BENELUX[24]	m-009602	1443-11-22	burgonya	toprak-kayip	azalis	-10066	-1	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMLU (±1 gün)	luksemburg-dukaligi: bitti
 KRONOLOJI_SINIR_BENELUX[25]	m-010124	1482-03-27	habsburg-hollandasi	toprak-degisimi	degisim	43234	0	0	ad:Amsterdam, Rotterdam, Leiden, 	UYUMLU	habsburg-hollandasi: başladı
-KRONOLOJI_SINIR_BENELUX[38]	m-012707	1668-05-02	fransa	toprak-kayip	azalis	3555	0	0	ad:Tournai	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[39]	m-012754	1673-07-01	fransa	toprak-kayip	azalis	676	0	0	ad:Maastricht	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[38]	m-012707	1668-05-02	fransa	toprak-kayip	azalis	3555	0	0	ad:Tournai	UYUMLU (yön ters etiketli)	fransa: gövde +3555 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[39]	m-012754	1673-07-01	fransa	toprak-kayip	azalis	676	0	0	ad:Maastricht	UYUMLU (yön ters etiketli)	fransa: gövde +676 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_BENELUX[40]	m-012780	1678-08-10	hollanda	toprak-kazanc	artis	1178	0	0	ad:Maastricht	UYUMLU	hollanda: gövde değişti
-KRONOLOJI_SINIR_BENELUX[41]	m-012786	1678-09-17	fransa	toprak-kayip	azalis	15226	0	0	ad:Ypres	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[42]	m-012851	1684-06-07	fransa	toprak-kayip	azalis	7844	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[43]	m-012967	1691-04-10	fransa	toprak-kayip	azalis	4410	0	0	ad:Mons	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[44]	m-012986	1692-06-30	fransa	toprak-kayip	azalis	1587	0	0	ad:Namur	UYUMSUZ	fransa: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[41]	m-012786	1678-09-17	fransa	toprak-kayip	azalis	15226	0	0	ad:Ypres	UYUMLU (yön ters etiketli)	fransa: gövde +15226 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[42]	m-012851	1684-06-07	fransa	toprak-kayip	azalis	7844	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMLU (yön ters etiketli)	fransa: gövde +7844 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[43]	m-012967	1691-04-10	fransa	toprak-kayip	azalis	4410	0	0	ad:Mons	UYUMLU (yön ters etiketli)	fransa: gövde +4410 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[44]	m-012986	1692-06-30	fransa	toprak-kayip	azalis	1587	0	0	ad:Namur	UYUMLU (yön ters etiketli)	fransa: gövde +1587 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_BENELUX[45]	m-013013	1695-09-05	ispanya	toprak-kazanc	artis	2295	0	0	ad:Namur	UYUMLU	ispanya: gövde değişti
 KRONOLOJI_SINIR_BENELUX[46]	m-013035	1697-09-20	ispanya	toprak-kazanc	artis	9525	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMLU	ispanya: gövde değişti
 KRONOLOJI_SINIR_BENELUX[47]	m-013161	1709-09-03	ispanya	toprak-kazanc	artis	3354	0	0	ad:Tournai	UYUMLU	ispanya: gövde değişti
@@ -149,10 +149,10 @@ KRONOLOJI_SINIR_BENELUX[50]	m-014267	1795-10-01	fransa-cumhuriyet	toprak-kayip	a
 KRONOLOJI_SINIR_BENELUX[51]	m-014268	1795-10-01	fransa-cumhuriyet	toprak-kayip	azalis	-33718	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMLU	avusturya-hollandasi: bitti
 KRONOLOJI_SINIR_BENELUX[52]	m-014623	1810-07-09	fransa-cumhuriyet	toprak-kayip	azalis	-39871	0	0	ad:Leiden, Delft, Arnhem	UYUMLU	batav-cumhuriyeti: bitti
 KRONOLOJI_SINIR_BENELUX[53]	m-014711	1813-11-30	hollanda	toprak-kazanc	artis	43644	0	0	ad:Leiden, Delft, Arnhem	UYUMLU	hollanda: gövde değişti
-KRONOLOJI_SINIR_BENELUX[54]	m-014721	1814-02-02	hollanda	toprak-kayip	azalis	27600	0	0	ad:Brüksel, Gent, Brüj (Brugge), 	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[55]	m-014733	1814-05-04	hollanda	toprak-kayip	azalis	3091	0	0	ad:Anvers (Antwerpen)	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[56]	m-014741	1814-05-30	hollanda	toprak-kayip	azalis	5444	0	0	ad:'s-Hertogenbosch, Breda	UYUMSUZ	hollanda: yön olayın türüne ters/alan farkı <50 km²
-KRONOLOJI_SINIR_BENELUX[57]	m-014781	1815-06-09	prusya	toprak-kayip	azalis	109646	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMSUZ	prusya: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_BENELUX[54]	m-014721	1814-02-02	hollanda	toprak-kayip	azalis	27600	0	0	ad:Brüksel, Gent, Brüj (Brugge), 	UYUMLU (yön ters etiketli)	hollanda: gövde +27600 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[55]	m-014733	1814-05-04	hollanda	toprak-kayip	azalis	3091	0	0	ad:Anvers (Antwerpen)	UYUMLU (yön ters etiketli)	hollanda: gövde +3091 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[56]	m-014741	1814-05-30	hollanda	toprak-kayip	azalis	5444	0	0	ad:'s-Hertogenbosch, Breda	UYUMLU (yön ters etiketli)	hollanda: gövde +5444 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
+KRONOLOJI_SINIR_BENELUX[57]	m-014781	1815-06-09	prusya	toprak-kayip	azalis	109646	0	0	ad:Eupen, Malmedy, St. Vith (Sank	UYUMLU (yön ters etiketli)	prusya: gövde +109646 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 KRONOLOJI_SINIR_BENELUX[58]	m-014782	1815-06-09	hollanda	toprak-kazanc	artis	4822	0	12	ad:Hasselt, Sint-Truiden, Huy, Di	UYUMLU	hollanda: gövde değişti
 KRONOLOJI_SINIR_BENELUX[59]	m-014783	1815-06-09	luksemburg-hollanda-birligi	toprak-kazanc	artis	8028	0	0	ad:Lüksemburg, Arlon, Bastogne, N	UYUMLU	luksemburg-hollanda-birligi: başladı
 KRONOLOJI_SINIR_BENELUX[99]	m-039424	1810-07-09	fransa-cumhuriyet	toprak-degisimi	degisim	40205	0	0	ad:Emden, Borkum, Norderney	UYUMLU	fransa-cumhuriyet: gövde değişti
@@ -172,7 +172,7 @@ KRONOLOJI_SINIR_HINT_1115B[9]	m-014809	1817-01-14	fransiz-hindistani	antlasma	de
 KRONOLOJI_SINIR_HINT_1115B[10]	m-014812	1817-02-22	fransiz-hindistani	antlasma	degisim	184	0	0	ad:Mahé	UYUMLU	fransiz-hindistani: gövde değişti
 KRONOLOJI_SINIR_HINT_1115B[11]	m-014813	1817-04-12	fransiz-hindistani	antlasma	degisim	314	0	0	ad:Yanam	UYUMLU	fransiz-hindistani: gövde değişti
 OLAYLAR_ORTACAG_BATI_AVRUPA[38]	m-006411	1204-01-01	fransa	toprak-kazanc	artis	33491	0	0	ad:Angers	UYUMLU	fransa: gövde değişti
-OLAYLAR_2S1114D5[2]	m-018622	1956-03-02	fas-krallik		degisim	-1	4	2198	ad:Selâ, Rabat	UYUMSUZ	fransa-cumhuriyet: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_2S1114D5[2]	m-018622	1956-03-02	fas-krallik		degisim	-1	4	2198	ad:Selâ, Rabat	ZİNCİR-VAR (gövde değişmedi)	yerleşim zincirinde 1956-03-02 günü fas-fransiz-himayesi kırılması var (34.02,-6.84); gövde ölçütü sağlamıyor: yeni koşuda yeniden ölç
 OLAYLAR_ALM1115B[0]	m-014634	1810-12-01	fransa-cumhuriyet		degisim	4470	0	0	ad:Lübeck	UYUMLU	fransa-cumhuriyet: gövde değişti
 OLAYLAR_ALM1115B[1]	m-014688	1813-01-01	lubeck-sehri		degisim	4369	0	0	ad:Lübeck	UYUMLU	lubeck-sehri: başladı
 OLAYLAR_ALM1115B[4]	m-014611	1810-01-01	fransa-cumhuriyet		degisim	14063	0	0	ad:Bremen	UYUMLU	fransa-cumhuriyet: gövde değişti
@@ -188,8 +188,8 @@ OLAYLAR_FRANSA_KONTROL_1027[48]	m-009521	1435-09-21	fransa	toprak-kayip	azalis	-
 OLAYLAR_FRANSA_KONTROL_1027[49]	m-009522	1435-09-21	fransa	toprak-kayip	azalis	-13919	0	0	ad:Mâcon	UYUMLU	fransa: gövde değişti
 OLAYLAR_FRANSA_KONTROL_1027[50]	m-012617	1659-11-07	fransa	toprak-kazanc	artis	5262	0	0	ad:Perpignan	UYUMLU	fransa: gövde değişti
 OLAYLAR_FRANSA_KONTROL_1027[51]	m-012618	1659-11-07	fransa	toprak-kazanc	artis	5262	0	0	ad:Arras	UYUMLU	fransa: gövde değişti
-OLAYLAR_FRANSA_KONTROL_1027[52]	m-014262	1795-07-22	ispanya	toprak-kazanc	artis	-40588	0	0	ad:Santo Domingo	UYUMSUZ	ispanya: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_FRANSA_KONTROL_1027[52]	m-014262	1795-07-22	ispanya	toprak-kazanc	artis	-40588	0	0	ad:Santo Domingo	UYUMLU (yön ters etiketli)	ispanya: gövde -40588 km² değişti ama tür=toprak-kazanc; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 OLAYLAR_NAPOLYON_ITALYA_1028[6]	m-014320	1797-07-09	italya-napolyon	kurulus	degisim	27687	0	0	ad:Milano	UYUMLU	italya-napolyon: başladı
-OLAYLAR_NAPOLYON_ITALYA_1028[39]	m-014590	1809-05-17	fransa-cumhuriyet	toprak-kayip	azalis	19394	0	0	ad:Roma	UYUMSUZ	fransa-cumhuriyet: yön olayın türüne ters/alan farkı <50 km²
+OLAYLAR_NAPOLYON_ITALYA_1028[39]	m-014590	1809-05-17	fransa-cumhuriyet	toprak-kayip	azalis	19394	0	0	ad:Roma	UYUMLU (yön ters etiketli)	fransa-cumhuriyet: gövde +19394 km² değişti ama tür=toprak-kayip; `devlet`/`tur` taraf eşlemesi gözden geçirilmeli
 OLAYLAR_NAPOLYON_ITALYA_1028[60]	m-014701	1813-10-13	habsburg	isgal	degisim	-3884	0	0	ad:Trieste	UYUMLU	fransa-cumhuriyet: gövde değişti
 KRONOLOJI_SINIR_ALMANYA_1866[3]	m-039079	1866-10-08	prusya	toprak-kazanc	artis	14467	-7	125	ad:Frankfurt	UYUMLU (±7 gün)	prusya: gövde değişti
