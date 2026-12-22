@@ -783,4 +783,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_314.js",
     # POSTIT-316-321 (21 Aralik 2026): 1914 Luksemburg/Belcika/Almanya, Hollanda-Belcika, Lubeck, Bremen sinir bisektorleri (22)
     "yerlesimler_postit_316_321.js",
+    # POSTIT-357-360 (21 Aralik 2026): 1914 Bati Afrika — Gana/Fildisi, Sierra Leone/Gine, Gambiya/Senegal/Gine-Bissau sinir seridi + Dogu Cin kapsama noktalari (45)
+    "yerlesimler_postit_357_360.js",
 ]
