@@ -338,6 +338,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 | C-DEVIR-2212c | 22.12 | MACAIR 21 ARALIK (gece toplama sonucu) | **main 500fbefe tam denetle: çıkış 0, temiz (KASA, coz-c, ayrı worktree).** Mac'ten 48+ dal, KASA kapısından 14 dal + ucus-ayar-ceviri, Hindistan/Aborijin/harita-c, Alparslan girdi. **Uyarılar (ihlal değil, tavan üstü):** 2sk yalnız-taraf 7434 (tavan 5938); 7 enklav 3125 (tavan 731, sorgusuz). Sabah kaynağı ölçülecek (hangi dal getirdi). **İade (sahibi çözsün):** 77 çakışan dal + postit-323 (çeviri eksiği, önce ceviri-yenile) + 8 motor dosyalı dal (koşu kararı) — liste origin/yedek-kasa-2212/kuyruk-sonuc ve denetim/IADE-CAKISAN-2212.md; 26 YETIM-VERI dalı (script satırı yok); EMRELIC yabancı-commit'li 4 dal; 120+ commit'li 3 dal. | Emre / sahipler | ölçülmedi |
 
+| C-DEVIR-2212d | 22.12 | MACAIR 21 ARALIK (oturum temizliği, Emre 22.12 madde 13) | **Oturum temizliği, toplama işi bitince yapılacak (hatırlatıcı bugün 18:13).** Kapsam: eski koordinatör MACAIR 19 ARALIK-B (çocukları var, henüz emekli olmadı); uzak makinelerdeki eski oturumlar (UMIT 7f3d72 vb.; araç ulaşamıyor, Emre kenar çubuğundan arşivler); HAVVA/UMIT eski [5a50b7] [c9f05d] requires_action; postit-280-289 (arşivlenemedi: canlı iş görünüyor); telefon-yatay-kronoloji (durum ölçülmedi); cevap bekleyen post-it oturumları. Kural: işi bitenin dalı origin'de doğrulanınca arşiv; worktree yedeklenmeden silinmez. Ayrıca C-DEVIR-2112a ve h (UMIT dosyaları, kosu-inis-1206) fiilen kapandı: worktree yedeklenip silindi, UMIT dosyalarına bakıldı. | MACAIR 21 ARALIK | 22.12 akşam |
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
