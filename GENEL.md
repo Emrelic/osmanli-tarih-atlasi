@@ -5,3 +5,5 @@
 - main 1ec8ef30e. Koşu sürerken kapıya dal alınmaz. Haftalık token %54 (Çar tavan %100; Per 00:00 TR sıfırlanır).
 - Emre'den beklenen: GitHub token (UMIT not.py 401), umit-bati-afrika-1221 483 commit'siz dosya, TSV/stackdump silme, eski worktree silme, itme onayları.
 - Araç eksiği: makine oturumlarında archive/başlık/RC aracı yok; eski makine oturumları Emre elle ya da Mac'ten arşivlenir.
+
+- EMRE GENEL IS LISTESI (12 kalem: kronoloji denetimi, harita uyumu, yerlesim, sinir teyidi, ek okuma uretimi+teyidi, ceviri, site...): KALITE-KONULARI.md (cf2e07755, origin/yedek-mac-2212/kural-forum-teyit-1219). Oncelik: modern sinirlar, sonra veritabani. Her oturum bosta kalinca bu listeden is alir; tekrar sorulmaz.
