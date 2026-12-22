@@ -19,24 +19,25 @@ Düzeltme yapılmadı: aşağıdaki bulguların hiçbiri "kaynakla teyitli açı
 - 4 MÖ madde (Maurya -0323, Sunga -0186, Satavahana -0029 ×2): araç MÖ tarihi okumuyor.
 
 ## UYUMSUZ (24) — sınıflar
-1. **Yalnız-yıl (`-01-01`) toprak olayı, ±30 gün içinde gövde değişimi yok (10):** Malva yıkılış 1562, Bengal isyan
-   1338, Gurlu 1175, Delhi–Kabâce 1228, Moğol 1226 ve 1234-02-09 (Jin), Gupta 0401, Arakan 1430, Moğol 1256, 1221.
-   Beklenen durum: yalnız yıl teyitli madde sınıra bağlı değilse `YYYY-01-01`; gövde kayması başka tarihte olabilir.
-   Gün teyidi ayrı iştir (kaynak merdiveni); toplu düzeltme yapılmadı.
+1. **Beklenen gövde değişimi görünmeyen toprak olayı (10; 7'si yalnız-yıl `-01-01`, 3'ü gün tarihli):** Malva 1562,
+   Bengal isyanı 1338, Gurlu–Multan 1175-07-22, Gurlu–Nadia 1205 (m-006435), Delhi–Kabâce 1228-11-30, Moğol 1226,
+   Moğol–Taiyuan 1234-02-09, Moğol 1256, Gupta 0401, Arakan 1430. Gün/yıl teyidi: `HINDISTAN-TEYIT-1223.md`
+   (1234 maddesi ve başkaları için düzeltme adayı var); toplu düzeltme yapılmadı.
 2. **`tur` yönü ile `devlet` alanı çelişiyor görünüyor (5):** Delhi–Malva 1305 (`devlet: delhi-sultanligi` = kazanan,
    `tur: toprak-kayip`, alan **+50 864 km²**), Delhi 1857-09-21 (`devlet: ingiliz-hindistani` kazanan, `toprak-kayip`),
    Çandernagor 1950-05-02 (`devlet: hindistan-cumhuriyeti` kazanan, `toprak-kayip`, ~10 km² olduğundan alan farkı 0),
-   Gazneli-Lahor 1157, Moğol 1221. Veri dosyası kuralı ("`tur` olayın `devlet`e göre yönü mü, taraflardan kaybedene göre mi")
-   bu dosyalarda tutarlı değil → **düzeltme yapılmadı**, kural netleşmeden `tur` değiştirmek Değişmez 2'yi etkiler.
-3. **Antlaşma, toprak değişimi beklenmeyen (6):** Sugauli onayı 1816-03-04 (Kumaon/Tibet; −456 km², olay yerinden
-   1147 km uzakta: odak yeri Leh/Katmandu), Anglo-Tibet 1890-08-27, 1894-08-23, Çin-Nepal 1860-11-01, Afgan
-   1919-08-08 (Rawalpindi) ve 1922-02-06. Bunlar tanıma/sınır işaretleme antlaşmasıdır; `toprak:true` bayrağı sorgulanmalı.
+   Gazneli-Lahor 1157, Moğol–Hemedan 1221. Kural: `tur` yönü `devlet`e göredir (değişmedi). Atlas genelindeki aday
+   listesi ve 20'lik örneklem: `HINDISTAN-TUR-ORNEKLEM-1223.md`. Veri değiştirilmedi.
+3. **Antlaşma maddeleri (6):** Sugauli onayı 1816-03-04 (Kumaon/Tibet; −456 km², olay yerinden 1147 km uzakta: odak
+   yeri Leh/Katmandu), Anglo-Tibet 1890-08-27, 1894-08-23, **İngiliz-Nepal** 1860-11-01, Afgan 1919-08-08 (Rawalpindi)
+   ve 1922-02-06. Karar: 1860, 1894, 1922 `toprak:true` kalsın; 1816, 1890, 1919 "yanlış adayı"
+   (kaynak: `HINDISTAN-TUR-ORNEKLEM-1223.md` 3. bölüm).
 4. **Odak yeri uzak (3):** Siyam 1868-07-03 (521 km), Londra Anlaşması 1915-09-28 Borneo (2113 km: Hollanda–Britanya
    sınırı yerine başka bir kayma yakalıyor), 1916-08-17 Hollanda–Portekiz Timor. Sınır işaretleme maddesi
    gerçek gövde kaymasına bağlanamıyor → eşleme zayıf.
 
 ## Önerilen sonraki adım (düzeltme için kaynak gerek)
-- `tur` yön kuralını tek cümleyle belirle (sahibi Emre/MACAIR), sonra 5 maddeyi hizala.
-- Yalnız-yıl 10 maddenin gün teyidi için TDV/Majumdar/Chandra/Ali kaynaklarıyla küçük bir tur.
-- Sınır işaretleme antlaşmalarında `toprak:true` bayrağını gözden geçir.
+- `tur` adaylarını (`devlet` kazanan + `toprak-kayip`) listeden tek tek düzelt; `__BOSLUK__` `devlet`li olanları ayır.
+- Sınıf 1'in 10 maddesi için `HINDISTAN-TEYIT-1223.md` sonuçlarını uygula.
+- 1816, 1890, 1919 `toprak:true` bayrağını kaldırmadan önce Değişmez 2 etkisini ölç.
 - Bu tarama **eski haritada** yapıldı; koşu inince yeniden ölç.

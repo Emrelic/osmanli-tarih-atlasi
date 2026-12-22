@@ -1,0 +1,124 @@
+kimlik	gun	devlet	taraflar	yer_id	eski_sahip	yeni_sahip	dosya	ornek_no	sinif	gerekce
+m-000785	-0254-01-01	qin-devleti	dogu-zhou,qin-devleti	Luoyang	dogu-zhou	qin-devleti	data/kronoloji_sinir_asya_zincir_1024.js			
+m-001070	0023-10-06	gengshi	xin-hanedani,gengshi	Xi'an (Chang'an)	xin-hanedani	gengshi	data/kronoloji_sinir_asya_zincir_1024.js			
+m-001168	0189-01-01	gongsun-liaodong	dogu-han,gongsun-liaodong	Liaoyang		gongsun-liaodong	data/kronoloji_sinir_asya_zincir_1024.js			
+m-001277	0308-08-04	han-zhao	han-zhao,bati-jin	Pingyang (Linfen)	bati-jin	han-zhao	data/kronoloji_sinir_cin_sanguo.js	20	GERÇEK-TERS	metin: Han-Zhao Pingyang'ı vurdu, harita Jin'den Han-Zhao'ya; devlet için kayıp değil (fiilî yönetim 309, beyanlı)
+m-001290	0316-12-11	han-zhao	han-zhao,bati-jin	Xi'an (Chang'an)	bati-jin	han-zhao	data/kronoloji_sinir_cin_sanguo.js			
+m-001313	0350-01-01	ran-wei	hou-zhao,ran-wei	Ye	hou-zhao	ran-wei	data/kronoloji_sinir_asya_zincir_1024.js			
+m-001317	0352-09-08	onceki-yan	ran-wei,onceki-yan	Ye	ran-wei	onceki-yan	data/kronoloji_sinir_asya_zincir_1024.js			
+m-001475	0440-01-01	__BOSLUK__	bati-roma	Sirakuza	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001476	0440-01-01	__BOSLUK__	bati-roma	Messina	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001478	0440-01-01	__BOSLUK__	bati-roma,__BOSLUK__	Palermo	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001479	0440-01-01	__BOSLUK__	bati-roma,__BOSLUK__	Mazara del Vallo	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001480	0440-01-01	__BOSLUK__	bati-roma,__BOSLUK__	Taormina	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001481	0440-01-01	__BOSLUK__	bati-roma,__BOSLUK__	Katanya (Catania)	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001482	0440-01-01	__BOSLUK__	bati-roma,__BOSLUK__	Akragas (Agrigento)	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001535	0476-09-04	__BOSLUK__	bati-roma	Maastricht	bati-roma	__BOSLUK__	data/kronoloji_sinir_benelux.js			
+m-001536	0476-09-04	__BOSLUK__	bati-roma	Marsilya	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001548	0476-09-04	__BOSLUK__	bati-roma,__BOSLUK__	Ostia	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001551	0476-09-04	__BOSLUK__	bati-roma,__BOSLUK__	Veii	bati-roma	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001685	0535-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Ancona	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001686	0535-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Sentinum (Sassoferrato)	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001687	0535-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Tarquinia	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001688	0535-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Capua	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js	19	KURAL-DOĞRU	devlet=__BOSLUK__ yer tutucu, devlet değil; olay eski sahibin (metindeki taraf) kaybı, tur doğru
+m-001689	0535-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Bovianum	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001690	0535-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Otranto	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-001724	0546-01-01	liang-guney	liang-guney,van-xuan	Hanoi (Thăng Long)	van-xuan	liang-guney	data/kronoloji_sinir_dogu_500_1281.js			
+m-001745	0553-01-01	__BOSLUK__	dogu-got,__BOSLUK__	Pavia	dogu-got	__BOSLUK__	data/kronoloji_sinir_antik_roma.js	8	KURAL-DOĞRU	devlet=__BOSLUK__ yer tutucu, devlet değil; olay eski sahibin (metindeki taraf) kaybı, tur doğru
+m-001889	0602-01-01	sui	sui,van-xuan	Hanoi (Thăng Long)	van-xuan	sui	data/kronoloji_sinir_dogu_500_1281.js			
+m-002047	0629-01-01	bizans	sasani,bizans	İskenderiye	sasani	bizans	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-002153	0642-01-01	hulefa-yi-rasidin	sasani,hulefa-yi-rasidin	Hemedan	sasani	hulefa-yi-rasidin	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-002169	0644-01-01	hulefa-yi-rasidin	sasani,hulefa-yi-rasidin	Isfahan	sasani	hulefa-yi-rasidin	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-002447	0711-01-01	__BOSLUK__	bizans,__BOSLUK__	Kalyari (Cagliari)	bizans	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-003022	0843-08-10	__BOSLUK__	frank	Marsilya	frank	__BOSLUK__	data/kronoloji_sinir_antik_roma.js	14	KURAL-DOĞRU	devlet=__BOSLUK__ yer tutucu, devlet değil; olay eski sahibin (metindeki taraf) kaybı, tur doğru
+m-003356	0906-01-01	khuc-tu-tri	khuc-tu-tri,tang	Hanoi (Thăng Long)	tang	khuc-tu-tri	data/kronoloji_sinir_dogu_500_1281.js	16	GERÇEK-TERS	metin: Khúc özerkliği başladı; devlet=Khúc kazanıyor
+m-003388	0909-03-18	__BOSLUK__	aglebi,__BOSLUK__	Mazara del Vallo	aglebi	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-003389	0909-03-18	__BOSLUK__	aglebi,__BOSLUK__	Taormina	aglebi	__BOSLUK__	data/kronoloji_sinir_antik_roma.js			
+m-003465	0920-01-01	liao-hanedani	yenisey-kirgiz,liao-hanedani,kirgiz-yenisey	Karakurum	yenisey-kirgiz	liao-hanedani	data/kronoloji_sinir_asya_zincir_1024.js			
+m-003529	0926-02-28	liao-hanedani	balhae,liao-hanedani	Dongjingcheng (Sanggyeong / Shangjing Longquanfu)	balhae	liao-hanedani	data/kronoloji_sinir_asya_zincir_1024.js			
+m-003581	0931-01-01	ziyari	abbasi,ziyari	Hemedan	abbasi	ziyari	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-003604	0935-01-01	buveyhi	ziyari,buveyhi	Hemedan	ziyari	buveyhi	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-003840	0966-01-01	12-su-quan	12-su-quan,ngo-hanedani	Hanoi (Thăng Long)	__BOSLUK__	12-su-quan	data/kronoloji_sinir_dogu_500_1281.js			
+m-004274	1019-01-01	rashtrakuta-kannauj	rashtrakuta-kannauj,gurjara-pratihara	Kannauc	gurjara-pratihara	rashtrakuta-kannauj	data/kronoloji_sinir_dogu_500_1281.js	10	GERÇEK-TERS	metin: Raştrakûta Chandra Kannauj'a hâkim oldu; devlet kazanıyor
+m-004382	1030-09-25	liao-hanedani	heungyo-guk,liao-hanedani	Liaoyang	heungyo-guk	liao-hanedani	data/kronoloji_sinir_asya_zincir_1024.js			
+m-004506	1045-01-01	bizans	ani-bagratli-kralligi,bizans	Ani	ani-bagratli-kralligi	bizans	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-004831	1076-12-13	apulya-dukaligi	salerno-prensligi,apulya-dukaligi	Salerno	salerno-prensligi	apulya-dukaligi	data/kronoloji_sinir_nokta2.js			
+m-005190	1104-05-08	song	tsongkha,song	Xining	tsongkha	song	data/kronoloji_sinir_asya_zincir_1024.js			
+m-005239	1109-07-12	trablus-kontlugu	trablus-kontlugu,fatimi	Trablusşam	fatimi	trablus-kontlugu	data/kronoloji_sinir_once1281_geriye.js			
+m-005527	1136-03-23	goryeo	daewi-myocheong,goryeo	Pyongyang	daewi-myocheong	goryeo	data/kronoloji_sinir_asya_zincir_1024.js			
+m-005797	1160-01-01	saksonya-dukaligi	saksonya-dukaligi,obotrit-prensligi	Mecklenburg	obotrit-prensligi	saksonya-dukaligi	data/kronoloji_sinir_once1281_zincir_bati.js			
+m-006207	1191-07-11	kudus-kralligi	kudus-kralligi,eyyubi	Akkâ	eyyubi	kudus-kralligi	data/kronoloji_sinir_once1281_geriye.js			
+m-006308	1200-01-01	__BOSLUK__	chichen-itza	Chichén Itzá	chichen-itza	__BOSLUK__	data/kronoloji_sinir_dogu_500_1281.js			
+m-006512	1210-01-01	parihara-gwalior	parihara-gwalior,delhi-sultanligi	Gvalyar (Gwalior)	delhi-sultanligi	parihara-gwalior	data/kronoloji_sinir_dogu_500_1281.js			
+m-006627	1218-01-01	mogol-imparatorlugu	kuclug-karahitay,mogol-imparatorlugu	Balasagun (Ak-Beşim)	kuclug-karahitay	mogol-imparatorlugu	data/kronoloji_sinir_asya_zincir_1024.js			
+m-006651	1219-11-05	kudus-kralligi	kudus-kralligi,eyyubi	Dimyat	eyyubi	kudus-kralligi	data/kronoloji_sinir_once1281_geriye.js			
+m-006654	1220-01-01	campa	campa,angkor-kmer	Vijaya (Quy Nhơn)	angkor-kmer	campa	data/kronoloji_sinir_dogu_500_1281.js			
+m-006680	1221-01-01	mogol-imparatorlugu	harizmsah,mogol-imparatorlugu	Hemedan	harizmsah	mogol-imparatorlugu	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-006914	1236-01-01	parihara-gwalior	parihara-gwalior,delhi-sultanligi,ranthambore-cauhan	Gvalyar (Gwalior)	delhi-sultanligi	parihara-gwalior	data/kronoloji_sinir_dogu_500_1281.js			
+m-006969	1239-01-01	mogol-imparatorlugu	kipcak,mogol-imparatorlugu	Donets bozkırı	kipcak	mogol-imparatorlugu	data/kronoloji_sinir_antik_bizans_komsu.js	4	GERÇEK-TERS	metin: bozkır Moğol hâkimiyetine girdi; devlet kazanıyor
+m-007132	1249-05-16	fransa	fransa,eyyubi	Dimyat	eyyubi	fransa	data/kronoloji_sinir_once1281_geriye.js			
+m-007452	1266-08-24	memluk	kilikya-ermeni,memluk	Misis (Yakapınar)	kilikya-ermeni	memluk	data/kronoloji_sinir_antik_bizans_komsu.js			
+m-007484	1270-01-01	memluk	memluk,nizari-suriye	Mısyâf (Maşyāf)	nizari-suriye	memluk	data/kronoloji_sinir_once1281_zincir_bati.js	18	GERÇEK-TERS	metin: Mısyâf Memlûklere geçti; devlet kazanıyor
+m-007554	1275-01-01	singhasari	singhasari,srivijaya	Jambi	srivijaya	singhasari	data/kronoloji_sinir_dogu_500_1281.js			
+m-007697	1283-10-03	ingiltere	gwynedd,ingiltere	Aberffraw	gwynedd	ingiltere	data/kronoloji_sinir_nokta2.js	7	GERÇEK-TERS	metin: Gwynedd İngiltere'ye geçti; devlet kazanıyor
+m-008658	1369-06-19	burgonya	flandre,burgonya	Lille	fransa	burgonya	data/kronoloji_sinir_benelux.js			
+m-008826	1384-01-30	burgonya	flandre,burgonya	Brüj (Brugge)	flandre	burgonya	data/kronoloji_sinir_benelux.js			
+m-008941	1392-01-01	venedik	topia,venedik	Draç	topia	venedik	data/kronoloji_sinir_zincir_1281sonra_1024.js			
+m-009292	1415-01-01	adal	ifat-sultanligi,adal	Zeyla	ifat-sultanligi	adal	data/kronoloji_sinir_zincir_1281sonra_1024.js	5	GERÇEK-TERS	metin: Adel, Evfât'ın yerini aldı; devlet=Adel kazanıyor (TDV evfat 403, yeniden okunmadı; işgalcinin kim olduğu ayrı sorgu)
+m-009474	1430-08-04	burgonya	brabant-dukaligi,burgonya	Brüksel	brabant-dukaligi	burgonya	data/kronoloji_sinir_benelux.js			
+m-009497	1433-04-12	burgonya	hollanda-kontlugu,burgonya	Amsterdam	hollanda-kontlugu	burgonya	data/kronoloji_sinir_benelux.js			
+m-009602	1443-11-22	burgonya	luksemburg-dukaligi,burgonya	Lüksemburg	luksemburg-dukaligi	burgonya	data/kronoloji_sinir_benelux.js			
+m-010291	1498-01-01	saksonya	frizya-ozgurlugu,almanya,saksonya	Leeuwarden	frizya-ozgurlugu	saksonya	data/kronoloji_sinir_benelux.js			
+m-010341	1500-01-01	papalik	rimini-malatesta,papalik	Rimini	rimini-malatesta	papalik	data/kronoloji_sinir_italya_1115b.js			
+m-010453	1507-05-01	argun	timurlu,argun	Eski Kandehar (Şehr-i Köhne)	timurlu	argun	data/kronoloji_sinir_asya_zincir_1024.js			
+m-010570	1515-01-01	habsburg-hollandasi	saksonya,habsburg-hollandasi	Stavoren (Starum)	saksonya	habsburg-hollandasi	data/kronoloji_sinir_nokta2.js			
+m-010572	1515-01-01	habsburg-hollandasi	saksonya,habsburg-hollandasi	Leeuwarden	saksonya	habsburg-hollandasi	data/kronoloji_sinir_benelux.js	6	GERÇEK-TERS	metin: Frizya hakları Habsburg'a satıldı; devlet kazanıyor
+m-011345	1558-04-02	toungoo	lan-na,toungoo	Lamphun (Haripuñjaya)	lan-na	toungoo	data/kronoloji_sinir_nokta2.js			
+m-012226	1624-08-26	ming-hanedani	hollanda-dogu-hint,ming-hanedani	Penghu (Pescadores)	hollanda-dogu-hint	ming-hanedani	data/kronoloji_sinir_adalar_dogu_asya.js			
+m-012232	1625-06-05	ispanya	hollanda,ispanya	Breda	hollanda	ispanya	data/kronoloji_sinir_benelux.js	12	GERÇEK-TERS	metin: Spinola Breda'yı aldı; devlet=İspanya kazanıyor (kaynak Vikipedi: kaynak kuralı ihlali adayı)
+m-012264	1629-09-14	hollanda	ispanya,hollanda	's-Hertogenbosch	ispanya	hollanda	data/kronoloji_sinir_benelux.js			
+m-012425	1642-08-26	hollanda-formosa	ispanyol-formosa,hollanda-formosa	San Salvador Kalesi, Heping Adasi (Keelung)	ispanyol-formosa	hollanda-formosa	data/kronoloji_sinir_nokta2.js			
+m-012482	1647-01-02	qing-hanedani	daxi-zhang,qing-hanedani	Çengdu (Chengdu)	daxi-zhang	qing-hanedani	data/kronoloji_sinir_asya_zincir_1024.js			
+m-012707	1668-05-02	fransa	ispanya,fransa	Tournai	ispanya	fransa	data/kronoloji_sinir_benelux.js			
+m-012754	1673-07-01	fransa	hollanda,fransa	Maastricht	hollanda	fransa	data/kronoloji_sinir_benelux.js			
+m-012786	1678-09-17	fransa	ispanya,fransa	Ypres	ispanya	fransa	data/kronoloji_sinir_benelux.js			
+m-012795	1680-01-01	qing-hanedani	tungning,qing-hanedani	Kinmen (Jincheng / Quemoy)	tungning	qing-hanedani	data/kronoloji_sinir_adalar_dogu_asya.js	3	GERÇEK-TERS	metin: Kinmen ve Xiamen Qing'e geçti; devlet kazanıyor
+m-012851	1684-06-07	fransa	ispanya,fransa	Lüksemburg	ispanya	fransa	data/kronoloji_sinir_benelux.js			
+m-012967	1691-04-10	fransa	ispanya,fransa	Mons	ispanya	fransa	data/kronoloji_sinir_benelux.js			
+m-012986	1692-06-30	fransa	ispanya,fransa	Namur	ispanya	fransa	data/kronoloji_sinir_benelux.js			
+m-013341	1723-01-01	asanti	bono-manso,asanti	Bono-Manso (Techiman kuzeyi)	bono-manso	asanti	data/kronoloji_sinir_nokta2.js			
+m-013583	1743-08-18	rusya		Lappeenranta	isvec	rusya	data/kronoloji_sinir_iskandinavya.js			
+m-014267	1795-10-01	fransa-cumhuriyet	liege-piskoposlugu,fransa-cumhuriyet	Hasselt	liege-piskoposlugu	fransa-cumhuriyet	data/kronoloji_sinir_benelux.js			
+m-014268	1795-10-01	fransa-cumhuriyet	almanya,avusturya-hollandasi,fransa-cumhuriyet	Eupen	avusturya-hollandasi	fransa-cumhuriyet	data/kronoloji_sinir_benelux.js			
+m-014359	1799-01-01	fransa-cumhuriyet		Lucca	lucca-cumhuriyeti	fransa-cumhuriyet	data/kronoloji_sinir_avrupa_bati.js	17	GERÇEK-TERS	metin: Fransız işgali; devlet=Fransa kazanıyor
+m-014623	1810-07-09	fransa-cumhuriyet	batav-cumhuriyeti,fransa-cumhuriyet	Leiden	batav-cumhuriyeti	fransa-cumhuriyet	data/kronoloji_sinir_benelux.js	11	GERÇEK-TERS	metin: şehirler Fransız yönetimine girdi; devlet kazanıyor
+m-014721	1814-02-02	hollanda	fransa-cumhuriyet,hollanda	Brüksel	fransa-cumhuriyet	hollanda	data/kronoloji_sinir_benelux.js			
+m-014733	1814-05-04	hollanda	fransa-cumhuriyet,hollanda	Anvers (Antwerpen)	fransa-cumhuriyet	hollanda	data/kronoloji_sinir_benelux.js			
+m-014741	1814-05-30	hollanda	fransa-cumhuriyet,hollanda	's-Hertogenbosch	fransa-cumhuriyet	hollanda	data/kronoloji_sinir_benelux.js	2	GERÇEK-TERS	metin: Kuzey Brabant Fransa'dan çıkıp Hollanda'ya; devlet kazanıyor (gün yaklaşık, ayrı konu)
+m-014781	1815-06-09	prusya	fransa-cumhuriyet,prusya	Eupen	fransa-cumhuriyet	prusya	data/kronoloji_sinir_benelux.js			
+m-015094	1830-10-04	belcika	hollanda,belcika	Hasselt	hollanda	belcika	data/kronoloji_sinir_benelux.js			
+m-015276	1839-04-19	luksemburg-hollanda-birligi	belcika,luksemburg-hollanda-birligi	Wiltz	belcika	luksemburg-hollanda-birligi	data/kronoloji_sinir_benelux.js			
+m-015327	1840-11-27	osmanli	misir-suriye-idaresi,osmanli	Tiberya (Tabariyye / Tiberias)	misir-suriye-idaresi	osmanli	data/kronoloji_sinir_nokta3.js			
+m-015809	1864-06-04	kuca-hocalari	kuca-hocalari,qing-hanedani	Kuça (Kuqa)	qing-hanedani	kuca-hocalari	data/kronoloji_sinir_zincir_1281sonra_1024.js			
+m-015861	1867-01-01	yakub-beg	kuca-hocalari,yakub-beg	Kuça (Kuqa)	kuca-hocalari	yakub-beg	data/kronoloji_sinir_zincir_1281sonra_1024.js			
+m-016510	1896-01-20	ingiliz-altin-kiyisi	asanti,ingiliz-altin-kiyisi	Bono-Manso (Techiman kuzeyi)	asanti	ingiliz-altin-kiyisi	data/kronoloji_sinir_nokta2.js			
+m-016782	1911-01-01	ingiliz-nijerya	nri,ingiliz-nijerya	Nri (Agukwu Nri)	nri	ingiliz-nijerya	data/kronoloji_sinir_nokta2.js			
+m-017264	1918-01-31	sovyet-rusya	turkistan-muhtariyeti-hokand,sovyet-rusya	Hokand	turkistan-muhtariyeti-hokand	sovyet-rusya	data/kronoloji_sinir_asya_zincir_1024.js			
+m-017477	1919-07-01	polonya	bati-ukrayna-halk-cumhuriyeti,polonya	Haliç	bati-ukrayna-halk-cumhuriyeti	polonya	data/kronoloji_sinir_zincir_1281sonra_1024.js			
+m-017778	1924-09-16	sovyet-rusya	turkistan-ossc,sovyet-rusya	Taşkent	turkistan-ossc	sovyet-rusya	data/kronoloji_sinir_asya_zincir_1024.js			
+m-017919	1934-03-21	cin-cumhuriyeti	dogu-turkistan-islam-cumhuriyeti,cin-cumhuriyeti	Kaşgar	dogu-turkistan-islam-cumhuriyeti	cin-cumhuriyeti	data/kronoloji_sinir_asya_zincir_1024.js	9	GERÇEK-TERS	metin: Kaşgar Çin Cumhuriyeti yönetimine döndü; devlet kazanıyor
+m-017934	1934-10-10	cin-cumhuriyeti	cin-sovyet-cumhuriyeti,cin-cumhuriyeti	Ruijin (Jiangxi)	cin-sovyet-cumhuriyeti	cin-cumhuriyeti	data/kronoloji_sinir_nokta2.js	13	GERÇEK-TERS	metin: Ruijin KMT denetimine geçti; devlet kazanıyor
+m-018026	1938-11-02	macaristan-naiplik	cekoslovakya,macaristan-naiplik	Ungvár (Uzhhorod)	cekoslovakya	macaristan-naiplik	data/kronoloji_sinir_halef_1923_2000.js			
+m-018103	1940-05-18	almanya	belcika,almanya	Eupen	belcika	almanya	data/kronoloji_sinir_benelux.js			
+m-018114	1940-06-28	sovyet-rusya	romanya-kralligi,sovyet-rusya	Akkirman	romanya-kralligi	sovyet-rusya	data/kronoloji_sinir_halef_1923_2000.js			
+m-018327	1944-06-20	sovyet-rusya		Viipuri (Vyborg)	finlandiya	sovyet-rusya	data/kronoloji_sinir_iskandinavya.js			
+m-018496	1945-09-02	sovyet-rusya	meiji-japonya,sovyet-rusya,abd,cin-cumhuriyeti	Kunashiri (Furukamappu / Yuzhno-Kurilsk)	meiji-japonya	sovyet-rusya	data/kronoloji_sinir_adalar_dogu_asya.js			
+m-018530	1947-07-18	pasifik-adalari-vesayet-toprak	meiji-japonya,pasifik-adalari-vesayet-toprak,abd	Garapan (Saipan)	meiji-japonya	pasifik-adalari-vesayet-toprak	data/kronoloji_sinir_halef_1923_2000.js			
+m-018539	1947-09-15	yunanistan	oniki-ada-italyan,yunanistan,italya	Rodos	oniki-ada-italyan	yunanistan	data/kronoloji_sinir_halef_1923_2000.js			
+m-018569	1948-09-17	hindistan-cumhuriyeti	haydarabad-nizam,hindistan-cumhuriyeti	Haydarâbâd (Dekken)	haydarabad-nizam	hindistan-cumhuriyeti	data/kronoloji_sinir_halef_1923_2000.js			
+m-018587	1949-10-20	cin-halk-cumhuriyeti	dogu-turkistan-cumhuriyeti-gulca,cin-halk-cumhuriyeti	Gulca (Yining)	dogu-turkistan-cumhuriyeti-gulca	cin-halk-cumhuriyeti	data/kronoloji_sinir_asya_zincir_1024.js			
+m-018589	1950-01-01	cin-halk-cumhuriyeti	sipsong-panna,cin-halk-cumhuriyeti	Chiang Hung (Jinghong)	sipsong-panna	cin-halk-cumhuriyeti	data/kronoloji_sinir_asya_zincir_1024.js			
+m-018592	1950-05-01	cin-halk-cumhuriyeti	cin-cumhuriyeti,cin-halk-cumhuriyeti	Qiongzhou (Haikou)	cin-cumhuriyeti	cin-halk-cumhuriyeti	data/kronoloji_sinir_adalar_dogu_asya.js	15	GERÇEK-TERS	metin: Hainan'ı HKO ele geçirdi; devlet=ÇHC kazanıyor (kaynak akademik değil, ayrı konu)
+m-018593	1950-05-02	hindistan-cumhuriyeti	fransa-cumhuriyet,hindistan-cumhuriyeti	Çandernagor	fransa-cumhuriyet	hindistan-cumhuriyeti	data/kronoloji_sinir_halef_1923_2000.js			
+m-018611	1954-11-01	hindistan-cumhuriyeti	fransa-cumhuriyet,hindistan-cumhuriyeti	Pondişeri	fransa-cumhuriyet	hindistan-cumhuriyeti	data/kronoloji_sinir_halef_1923_2000.js	1	GERÇEK-TERS	metin ve etiket: Fransız yerleşimleri fiilen Hindistan'a geçti; devlet=Hindistan kazanıyor
+m-018772	1979-08-05	fas-krallik	tiris-el-garbiyye,fas-krallik	La Agüera (La Güera)	tiris-el-garbiyye	fas-krallik	data/kronoloji_sinir_halef_1923_2000.js			
