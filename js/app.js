@@ -14760,7 +14760,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_devrim_a_1214", "ekokuma_devrim_b_1214", "ekokuma_ilginc_1214_a",
   "ekokuma_kirilma_1214", "ekokuma_kultur_1214", "ekokuma_onem_iran_1214",
   "ekokuma_sistem_1214_b", "ekokuma_teknoloji", "ekokuma_ulasim_1214",
-  "ekokuma_onem_memluk_1214", "ekokuma_onem_mogol_ilhanli_1214", "ekokuma_onem_roma_1214", "ekokuma_harp_1214",
+  "ekokuma_onem_memluk_1214", "ekokuma_onem_mogol_ilhanli_1214", "ekokuma_onem_roma_1214", "ekokuma_harp_1214", "ekokuma_bulus_1214", "ekokuma_ekonomi_1214", "ekokuma_hata_a", "ekokuma_hata_b", "ekokuma_ilginc_1214_b", "ekokuma_sistem_1214_a", "ekokuma_tartismali_1214_a", "ekokuma_tartismali_1214_b",
   // UMIT tür pilotları (15 Aralık 2026): seyahat-ani 10 kart, kabile-halk 9 kart — hepsi gizli.
   "ekokuma_seyahat_1215", "ekokuma_kabile_1215", "ekokuma_kavram_lab_1215",
   "ekokuma_tartisma_1215", "ekokuma_kavram_lab_1215b",
