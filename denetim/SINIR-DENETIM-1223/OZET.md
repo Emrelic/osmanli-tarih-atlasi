@@ -33,7 +33,7 @@ sınaması (`ulke-2000-01-01.tsv`, `supheli-2000-01-01.tsv`). Yalnız tarama: ve
 4. **Hicaz Krallığı 1916-1919 ↔ Osmanlı** (Mekke/Taif/Cidde): isyan sonrası fiilî kontrol; Hicaz'ın tarihi de jure Osmanlı olabilir.
 
 ## Yapılmayanlar (sıradaki dilimler)
-- **Renk–sınır uyumu** (`renk_olc.py`, D/E/F tip hatları, BOYALAR eksiği): HENÜZ BAŞLAMADI.
+- **Renk–sınır uyumu:** BOYALAR eksiği ölçüldü (aşağıda, 2. dilim); renk bölgesi ↔ D/E/F hat geometrisi ÖLÇÜLMEDİ.
 - Kırılma günü bazlı geriye sarma: 1247 kırılma günü (`kirilma-gunleri.tsv`; 363'ü ≥12 uç). Yıllık kesit yeterli kabul edildi;
   gün bazlı ölçüm 1918, 1944-45, 1960, 1991 yığılmaları için sonra.
 - 418 çiftin tek tek sınıflanması ve kaynakla düzeltmesi.
@@ -43,9 +43,9 @@ sınaması (`ulke-2000-01-01.tsv`, `supheli-2000-01-01.tsv`). Yalnız tarama: ve
 - (b) Güney Dobruca 1918-19: yeniden araştırılmadı; B-HAVVA-1215-11 ② ile aynı, dal origin/postit-1453-emrelic-2212 (39caa1281, yalnız 1913 öncesi sahneden çıkarma) mainde değil.
 - (c) Eritre federasyonu 1953-62, Darfur 1899-1916, Hicaz 1916-19: atlas ayrı gösteriyor, CShapes üst devlete katıyor; kaynak OKUNMADI → düzeltme YOK, borç satırı ③.
 - (d) 418 çift: "politika farkı" tek grupta (isg / özerk-vasal / fiilî devlet / savaş-süreci devleti), tek tek sınıflanmadı.
-- **BOYALAR eksiği (renk_olc yaklaşımı):** yerleşim s:/: dönemlerindeki 1887 sahip kimliği, devletler.js harita: takma adı çözülerek
-  BOYALAR (2277 anahtar) ile karşılaştırıldı: **boyası olmayan sahip 0**. devletler.js künyesi olup BOYALAR'da olmayan tek kayıt:
-  bhazya-cumhuriyeti (sahip olarak kullanılmıyor → haritaya yansımaz; boya gerekirse eklenir). 17 sahip kimliği devletler.js	e yok, doğrudan BOYALAR anahtarı (beyanlı biçim).
-  Not: ilk taramada harita: takmasını çözmeden 63 "eksik" görünmüştü (Türkiye, Rusya Federasyonu vb.): yanlış alarmdı, takma ad çözülünce 0.
-- **ÖLÇÜLMEDİ — renk bölgesi ↔ D/E/F hat oturumu (geometri):** data/devletler_harita.js 504 MB; KASA'da Python yüklemesi pagefile/MemoryError
+- **BOYALAR eksiği (renk_olc yaklaşımı):** yerleşim `s:`/`v:` dönemlerindeki 1887 sahip kimliği, `devletler.js` `harita:` takma adı çözülerek
+  BOYALAR (2277 anahtar) ile karşılaştırıldı: **boyası olmayan sahip 0**. `devletler.js` künyesi olup BOYALAR'da olmayan tek kayıt:
+  `abhazya-cumhuriyeti` (sahip olarak kullanılmıyor → haritaya yansımaz; boya gerekirse eklenir). 17 sahip kimliği `devletler.js`te yok, doğrudan BOYALAR anahtarı (beyanlı biçim).
+  Not: ilk taramada `harita:` takmasını çözmeden 63 "eksik" görünmüştü (Türkiye, Rusya Federasyonu vb.): yanlış alarmdı, takma ad çözülünce 0.
+- **ÖLÇÜLMEDİ — renk bölgesi ↔ D/E/F hat oturumu (geometri):** `data/devletler_harita.js` 504 MB; KASA'da Python yüklemesi pagefile/MemoryError
   riskli (hafıza: kasa-bellek-coz-c). Bu ölçüm HAVVA/MAC'ta ya da parçalı okumayla yapılmalı; KASA'da ölçülmedi.
