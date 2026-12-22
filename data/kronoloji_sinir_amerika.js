@@ -50,7 +50,7 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"Rusya ile Britanya, 28 Şubat 1825 (Jülyen 16 Şubat) tarihli sözleşmeyle Kuzey Amerika'daki topraklarını ayırdı. Kıyı şeridinin kuzeyinde sınır, 141. batı meridyeni boyunca Kuzey Buz Denizi'ne uzandı. Bu meridyen, Alaska 1867'de ABD'ye geçtikten sonra da aynen sınır kaldı. Kıyı şeridinin (panhandle) yorumu ise 1903 hakem kararına kadar tartışmalı oldu.",
   kaynak:"UN RIAA XV 481–540 (Alaska Sınır Mahkemesi kararı; 1825 sözleşmesinin metni ve yorumu)" },
 
-{ kimlik:"m-015352","toprak":true,  odak_yer:["Philadelphia"], t:"1842-08-09", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-dogu",
+{ kimlik:"m-015352","toprak":true,  odak_yer:["Madawaska (Maliseet)"], t:"1842-08-09", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-dogu",
   b:"Webster–Ashburton Antlaşması — Maine'den Lake of the Woods'a sınır kesinleşti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","abd","ingiliz-kuzey-amerika"],
   d:"St. Croix kaynağından St. Lawrence'a kadar olan kesim (Maine sınırı) ve St. Mary's Nehri'nden Lake of the Woods'a uzanan bölümler, ancak 1842 Webster–Ashburton Antlaşması'yla kararlaştırıldı. Böylece Atlantik'ten Kayalık Dağlar'a kadar sınır hukuken tamamlandı. Antlaşma 9 Ağustos 1842'de imzalandı.",
@@ -110,7 +110,7 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"15 Temmuz 1870 devriyle Kuzey-Batı Toprakları Kanada'nın oldu. Böylece 1867'den beri ABD'ye ait Alaska'yı İngiliz topraklarından ayıran 141. meridyen de Kanada–ABD sınırı hâline geldi. Hattın yeri değişmedi.",
   kaynak:"The Canadian Encyclopedia, Confederation timeline · ABD Dışişleri Office of the Historian, Purchase of Alaska" },
 
-{ kimlik:"m-015991","toprak":true,  odak_yer:["Britanya"], t:"1871-07-20", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-bati",
+{ kimlik:"m-015991","toprak":true,  odak_yer:["Victoria (Fort Victoria)"], t:"1871-07-20", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-bati",
   b:"Britanya Kolumbiyası Kanada'ya katıldı — Pasifik kesimindeki 49. paralel Kanada'nın oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","kanada","abd","ingiliz-kuzey-amerika"],
   d:"Britanya Kolumbiyası 20 Temmuz 1871'de Kanada'nın altıncı eyaleti oldu. Böylece 1846 Oregon Antlaşması'nın Kayalık Dağlar'dan Pasifik'e çizdiği 49. paralel hattı Kanada–ABD sınırı hâline geldi. Hattın yeri değişmedi.",
