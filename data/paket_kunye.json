@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "8d2947a0489f6433",
-     "bayt": 6962732
+     "sha": "c6cce1d218dedaf3",
+     "bayt": 6964002
     }
    ],
-   "bayt": 6155659
+   "bayt": 6156929
   },
   {
    "paket": "data/paket_06.js",
@@ -339,8 +339,8 @@
     },
     {
      "yol": "data/kronoloji_hindistan.js",
-     "sha": "ed62febc441e8985",
-     "bayt": 119258
+     "sha": "645e15de6d16feb8",
+     "bayt": 131037
     },
     {
      "yol": "data/kronoloji_sinir_polonya_1915.js",
@@ -498,7 +498,7 @@
      "bayt": 21176
     }
    ],
-   "bayt": 3846753
+   "bayt": 3856930
   },
   {
    "paket": "data/paket_10.js",
@@ -708,8 +708,8 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "eaa753c735bf36ff",
-     "bayt": 3365727
+     "sha": "27c57c182bdcca30",
+     "bayt": 3432386
     },
     {
      "yol": "data/yerlesimler_afrika.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1526117
+   "bayt": 1535766
   },
   {
    "paket": "data/paket_14.js",
@@ -924,11 +924,11 @@
     },
     {
      "yol": "data/yerlesimler_ek29.js",
-     "sha": "03b4acdadd02813c",
-     "bayt": 431515
+     "sha": "076deb20df7f6429",
+     "bayt": 433363
     }
    ],
-   "bayt": 511517
+   "bayt": 511979
   },
   {
    "paket": "data/paket_15.js",
@@ -1394,8 +1394,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
-     "sha": "1000bdcbdc6be71b",
-     "bayt": 33465
+     "sha": "73399515be420f9b",
+     "bayt": 34393
     },
     {
      "yol": "data/yerlesimler_once1281_yt_afrika_levant.js",
@@ -1419,8 +1419,8 @@
     },
     {
      "yol": "data/yerlesimler_mo_zincir.js",
-     "sha": "28a639851e5a44cf",
-     "bayt": 59434
+     "sha": "13a9ce1ae3fd0d35",
+     "bayt": 59923
     },
     {
      "yol": "data/yerlesimler_mo_levant_anadolu.js",
@@ -1469,8 +1469,8 @@
     },
     {
      "yol": "data/yerlesimler_zincir64.js",
-     "sha": "4d71179ff2098a3d",
-     "bayt": 235995
+     "sha": "1317b0a9def382b5",
+     "bayt": 236611
     },
     {
      "yol": "data/yerlesimler_sahne1108.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 770867
+   "bayt": 771288
   },
   {
    "paket": "data/paket_25.js",
