@@ -1777,3 +1777,10 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 | No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
 |---|---|---|---|---|---|---|
 | C-UMIT-1219-kart683 | 19.12 | UMIT 19 ARALIK | 851 kartlık ikinci onay teyidinden 168'i yapıldı (27 çift, 77 kısmi, 7 uyuşmaz, 57 okunamadı); kalan 683 kart BU HAFTA tam teyide sokulmuyor (MACAIR 18 ARALIK-B kararı; çift oranı %16, ~13-14 bin token/kart) | Gün/sınır etkili öncelik listesi: denetim/KART-TEYIT-KALAN-GUN-SINIR-1219.tsv (27 sebep-sonuç kartı); tamamı: denetim/KART-TEYIT-KALAN-TUMU-1219.tsv. Kısmi/okunmadı çıkan kartlar tekrar denenmez (okunamayan: Chrome ile TDV/Cambridge/OUP gerekir). | Haftalık token payı (genel koordinatör ölçer) · hakem listesi Emre'ye | açık |
+
+
+## EMRELİC 23.12.2026 — kronoloji çapraz denetimi dilim B2 durduruldu (MACAIR 23 kararı)
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| B-EMRELIC-1223-B2 | 23.12 | EMRELİC 23 ARALIK | B2'de 223 maddenin 171'i aranmadı (c5..c18) | Verim ≈%25, kaynak çoğunlukla Vikipedi'de kalıyor. Parti, talimat ve betikler: dal kron-capraz-emrelic-2212, denetim/KRON-CAPRAZ-2212/b2-parti/ (e5ec2e020). | Sahip: EMRELİC koordinatörü. Bitiş: genel koordinatör yeniden açar ve 171 madde aranır, ya da "aranmayacak" diye kapatır. | açık |
