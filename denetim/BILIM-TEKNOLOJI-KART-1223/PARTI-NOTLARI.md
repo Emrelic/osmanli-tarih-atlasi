@@ -23,3 +23,9 @@ Yazılan: İstanbul Rasathanesi (tartışmalı, yayin_adayi false) · Celâlî t
 - m-011616/m-011684 (İstanbul Rasathanesi): Demir, Belleten 57/218 (1993): inşaat 1576, en geç 1577 (Tekeli); Miroğlu belgesi 1575 öncesini gösterir. "Hatt-ı hümâyunla" ifadesi kaynakta yok; yıkım 4 Zilhicce 987 (22 Ocak 1580) gecesi Kılıç Ali Paşa.
 - m-014282 (Jenner 1796-05-14) ve m-016331 (Pasteur 1885-07-06): kaynak yalnız yılı doğrulayan metinlerde okundu; Pasteur günü aynı, ama "ilk hasta" tartışmalı (Meister ilk değil).
 - m-015004 (Tıphâne 1827-03-14): gün Kantar 2026'da Kara 2023'e atıfla geçiyor (ikincil).
+
+## Parti 2: 15 kart yazıldı — ekokuma_bilim_04/05/06.js
+Galileo Sidereus Nuncius + 1633 mahkûmiyeti · Newton yasaları · Kepler-Tycho · Faraday jeneratör · Darwin "seçilim" adı · Mendel · Mendeleyev · Nobel dinamit · Marconi (tartışmalı) · Einstein GR · Kopernik/Meraga borcu · Montgolfier (tartışmalı) · Sputnik-Gagarin · Shoushi.
+yayin_adayi:false (kronoloji günü kaynakta aynen yok / kaynak kaba): Sidereus, Newton, Kepler, Faraday, Darwin, Mendel, Mendeleyev, Nobel, Einstein, Montgolfier, Sputnik-Gagarin (Treccani imzasız), Shoushi.
+Okunamadı: Jantar Mantar (academia.edu 403; hakemli kaynak yok) · Mysore roketleri (Springer bot sınaması, ResearchGate 403).
+Çelişki/eksik: Montgolfier günü Treccani 20 Kasım 1783 (Montgolfier maddesi) / 21 Kasım (DBI Zambeccari) — kronoloji 21 Kasım; ikinci bağımsız kaynak gerek. m-012891 Newton 15 Temmuz 1687 günü kaynakta yok. m-015929 Mendeleyev 6 Mart 1869 günü SEP'te yok (Jülyen/Gregoryen kontrolü). m-015838 Mendel: 1865 sunum, 1866 yayım. m-007641 Shoushi: kaynak 1280 kuruldu/1281 sonrası yayımlandı, gün yok. Montgolfier maddesi "Kardeşler'in insanlı uçuşu" diyor; uçuşu yapanlar Pilâtre de Rozier ve d'Arlandes.
