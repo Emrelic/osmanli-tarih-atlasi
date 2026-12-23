@@ -8,11 +8,11 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "olay": [
    "0973-01-01|Muiz-Lidînillâh Mısır'a gelip Kâhire'ye ulaştı: Fâtımî hilâfetinin merkezi Mısır oldu"
   ],
-  "kisa": "Fâtımîlerin dördüncü imam-halifesi; devrinde Mısır alındı ve halifeliğin merkezi Kahire'ye taşındı.",
-  "metin": "Ebû Temîm Ma‘add, 953'te yirmi bir yaşında Muiz-Lidînillâh unvanıyla Fâtımîlerin dördüncü imam-halifesi oldu. Devlet o sırada Kuzey Afrika'daydı. 969'da komutanı Cevher es-Sıkıllî Mısır'ı aldı ve yeni başkent Kahire kuruldu. Cevher'in Mısırlılara verdiği emannâme, Müslümanlara kendi mezheplerine, Hıristiyan ve Yahudilere kendi geleneklerine göre yaşama güvencesi veriyordu. Muiz 11 Haziran 973'te (7 Ramazan 362) atalarının tabutlarıyla birlikte Kahire'ye girdi; böylece emirlik merkezi olan Mısır halifelik merkezi oldu. 975'te öldü.",
+  "kisa": "Fâtımîlerin dördüncü halifesi; devrinde Mısır alındı ve halifeliğin merkezi Kahire oldu.",
+  "metin": "Muiz-Lidînillâh, 953'ten 975'e kadar Fâtımî halifesiydi. Devlet o sırada Kuzey Afrika'daydı. Sicilya doğumlu komutanı Cevher es-Sıkıllî 969'da Mısır'ı aldı. Cevher, Mısır heyetine verdiği emannâmede dinî hoşgörü güvencesi verdi ve halkın ibadetine karışılmayacağını bildirdi. Aynı yıl yeni yönetim merkezi Kahire'nin inşası başladı; şehir 971'de tamamlandı. Muiz 361 (972) yılında atalarının kalıntılarını da yanına alarak Tunus'tan büyük bir kafileyle yola çıktı. 7 Ramazan 362 (973) Salı günü Fustat'a vardı, orada durmadan Kahire'de kendisi için yapılan saraya geçti. Böylece Mısır, Fâtımîlerin yeni merkezi oldu.",
   "kesinlik": "kesin",
-  "kaynak": "The Institute of Ismaili Studies, Reading Guide: Shainool Jiwa (çev.), The Founder of Cairo: The Fatimid Imam-Caliph al-Mu‘izz and his Era, https://iis.ac.uk/wp-content/uploads/2024/12/the_founder_of_cairo.pdf",
-  "ic_not": "Okunan metin enstitünün okuma kılavuzudur; Jiwa'nın çeviri kitabının kendisi okunmadı. Kurum İsmâilî gelenekten; övücü dil kartta atıfla verildi.",
+  "kaynak": "Ercan Cengiz, “Cevher es-Sıkıllî’nin Mısır’ı Ele Geçirmesi ve Mısır’daki Faaliyetleri”, İhya Uluslararası İslam Araştırmaları Dergisi 8/2 (2022), 848-869, https://dergipark.org.tr/en/download/article-file/2381143 ; Furkan Erbaş, Fâtımî şairi Temîm b. Mu‘iz-Lidînillâh üzerine makale, Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 22/1 (2022), 182-198, https://dergipark.org.tr/tr/download/article-file/2305006",
+  "ic_not": "Okunan metin (PDF tam metni). Cengiz: halifelik 953-975 ve Cevher Sicilya doğumlu s.852; emannâme s.856-857; Kahire 969-971 s.850, 862; yola çıkış 361 (972), ata kalıntıları, 7 Ramazan 362 Salı s.866. Erbaş (ÇÜİFD): dördüncü halife s.196. Cengiz s.857 Fustat'a girişi 17 Şaban 358 (5 Ağustos 969) verir; hicrî günle mîlâdî karşılık uyuşmuyor görünüyor, bu yüzden kartta yalnız yıl yazıldı. Kaynak 7 Ramazan 362 için mîlâdî gün vermiyor; kartta çevrilmedi.",
   "yayin_adayi": true
  },
  {
@@ -22,11 +22,11 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "olay": [
    "0973-01-01|Muiz-Lidînillâh Mısır'a gelip Kâhire'ye ulaştı: Fâtımî hilâfetinin merkezi Mısır oldu"
   ],
-  "kisa": "İsmâilî gelenekte adaletli imam; Sünnî Memlük tarihçisi Makrîzî de ona ayrı yer ayırdı.",
-  "metin": "Muiz hakkındaki anlatının iki ana durağı on beşinci yüzyıldandır. Yemenli Tayyibî dâîsi İdrîs İmâdüddin, onu ilahî rehberlikli imam anlayışı içinde sunar; anlatısı, Muiz'in çağdaşı Kadı Nu‘mân'ın tanıklığına dayanır ve bu imam-halifeye dair bugüne kalan en geniş anlatıdır. Sünnî Şâfiî Memlük tarihçisi Makrîzî ise Fâtımîlere ayrılmış çok ciltli eserinde onlara, Mısır'ı imparatorluklarının kalbi yapıp Kahire'yi kuran halifeler olarak ilgi gösterir. İsmâilî Araştırmalar Enstitüsü'nün kılavuzu, Muiz devrini kapsayıcı yönetim ve dinî çeşitliliğe tanınan güvenceyle öne çıkarır.",
+  "kisa": "Şair ve edip bir halife olarak aktarılır; Kahire'nin adı ve onun adını taşıyan dinar da hatırasıyla ilişkilendirilir.",
+  "metin": "Kaynaklar Muiz'in şair ve edip bir kimse olduğunu aktarır; şiire ilgisi büyüktü. Saray şairi İbn Hâni, Mısır'ın alınışını Abbâsîlere meydan okuyan bir kasideyle kutladı. Kahire'nin adı sonradan “el-Kahire el-Muizziyye” biçimini aldı; adın neden ve ne zaman verildiği tam bilinmez, Muiz'in 973'te Mısır'a gelişiyle bağlantılı olması mümkün görünür. Cevher'in bastırdığı ve Muiz'in adını taşıyan dinar, Selâhaddin Eyyûbî'nin Mısır'a hâkim olmasına kadar tedavülde kaldı. Günümüz araştırmacılarından Furkan Erbaş, onun Bizans ile Endülüs Emevîlerini aynı anda karşısına alıp barışa zorlamasını büyük başarı sayar. Ercan Cengiz ise Muiz'in kıtlık çeken Mısır'a tahıl gemileri göndermesini siyasî bir hamle olarak değerlendirir.",
   "kesinlik": "tartismali",
-  "kaynak": "The Institute of Ismaili Studies, Reading Guide: Shainool Jiwa (çev.), The Founder of Cairo: The Fatimid Imam-Caliph al-Mu‘izz and his Era, https://iis.ac.uk/wp-content/uploads/2024/12/the_founder_of_cairo.pdf",
-  "ic_not": "Okunan metin enstitünün okuma kılavuzudur; Jiwa'nın çeviri kitabının kendisi okunmadı. Kurum İsmâilî gelenekten; övücü dil kartta atıfla verildi.",
+  "kaynak": "Furkan Erbaş, Fâtımî şairi Temîm b. Mu‘iz-Lidînillâh üzerine makale, Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 22/1 (2022), 182-198, https://dergipark.org.tr/tr/download/article-file/2305006 ; Ercan Cengiz, “Cevher es-Sıkıllî’nin Mısır’ı Ele Geçirmesi ve Mısır’daki Faaliyetleri”, İhya Uluslararası İslam Araştırmaları Dergisi 8/2 (2022), 848-869, https://dergipark.org.tr/en/download/article-file/2381143 ; Furkan Erbaş, “Halife Mu‘izz-Lidînillâh Döneminde (341-365/953-975) Fâtımî-Endülüs Emevî Mücadelesi”, Recep Tayyip Erdoğan Üniversitesi İlahiyat Fakültesi Dergisi (Haziran 2021), https://dergipark.org.tr/tr/download/article-file/1663825",
+  "ic_not": "Okunan metinler (PDF tam metni). Erbaş (ÇÜİFD): şair ve edip s.184, şiire ilgi s.192. Cengiz: dinar s.851 (genişletilmiş özet); İbn Hâni kasidesi s.858; tahıl gemileri s.859; Kahire adı s.862. Erbaş (RTEÜİFD): iki güce karşı başarı s.274. Kartta Sünnî tarihçilerin Muiz değerlendirmesi yok: okunan metinlerde doğrudan bir değerlendirme bulunmadı.",
   "yayin_adayi": true
  },
  {
@@ -68,7 +68,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "el-Melikü'l-Kâmil, Âdil'in oğlu ve Eyyûbîlerin Mısır sultanıydı. Dımaşk hâkimi kardeşi Muazzam 1227'de ölünce güney Suriye ve Filistin'de otoritesini kurma fırsatı doğdu; tam o sırada imparator II. Friedrich Haçlı ordusuyla geldi. Uzun görüşmelerden sonra 1229'da Yafa Antlaşması yapıldı: Harem-i Şerif Müslümanların elinde kalacak, Kudüs, Beytüllahim, Nâsıra ve Sayda çevresi Hıristiyanlara bırakılacak, şehir on yıl boyunca tahkim edilmeyecekti. Sultan umumi tepkiden çekinerek öteki Eyyûbî meliklerine de yemin ettirdi. İki hükümdar felsefe, geometri ve doğa bilgisi üzerine de yazıştı.",
   "kesinlik": "kesin",
   "kaynak": "Şehri Karakaş - Süleyman Özbek, 'VI. Haçlı Seferi Gölgesinde Kutsal Roma İmparatoru II. Friedrich ve Eyyûbî Sultanı Melik Kâmil Dostluğu', USAD 15 (Güz 2021), 63-86, https://dergipark.org.tr/tr/download/article-file/2231030",
-  "ic_not": "Makale antlaşma gününü 22 Rebîülevvel 626 / 18 Şubat 1229 verir; atlas maddesi 24 Şubat 1229 (TDV'ye dayanan kayıt, bu oturumda okunmadı) — ÇELİŞKİ-DEFTERİ adayı. Kartta gün yazılmadı.",
+  "ic_not": "Makale antlaşma gününü 22 Rebîülevvel 626 / 18 Şubat 1229 verir; atlas maddesi 24 Şubat 1229 (TDV'ye dayanan kayıt, bu oturumda okunmadı) — ÇELİŞKİ-DEFTERİ adayı. Kartta gün yazılmadı. Okunan sayfalar: USAD 15, s.65-73 ve 77.",
   "yayin_adayi": true
  },
  {
@@ -82,7 +82,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Kâmil, Kudüs'ü boşaltınca İslam dünyasında tepkiler yükseldi. Sultan kendini savunmak için Abbâsî halifesine ve doğuya elçi gönderdi; Haçlılara yalnız harap kilise ve manastırların bırakıldığını, Mescid-i Aksâ'nın Müslümanlarda kaldığını, Müslüman valilerin hâkimiyetinin sürdüğünü duyurdu. Fakat Müslümanları yatıştıramadı. Karşı tarafta da papa, aforozlu Friedrich'in yaptığı antlaşmayı tanımadı. Modern çalışmalarda ise olay, Kudüs'ün ilk kez barış yoluyla Hıristiyanlara bırakılması ve iki hükümdarın ilmî yazışması yönüyle Haçlı seferleri tarihinde bir istisna sayılır; antlaşma, ihlallere rağmen Kâmil'in ölümüne kadar sürdü.",
   "kesinlik": "tartismali",
   "kaynak": "Şehri Karakaş - Süleyman Özbek, 'VI. Haçlı Seferi Gölgesinde Kutsal Roma İmparatoru II. Friedrich ve Eyyûbî Sultanı Melik Kâmil Dostluğu', USAD 15 (Güz 2021), 63-86, https://dergipark.org.tr/tr/download/article-file/2231030",
-  "ic_not": "Makale antlaşma gününü 22 Rebîülevvel 626 / 18 Şubat 1229 verir; atlas maddesi 24 Şubat 1229 (TDV'ye dayanan kayıt, bu oturumda okunmadı) — ÇELİŞKİ-DEFTERİ adayı. Kartta gün yazılmadı.",
+  "ic_not": "Makale antlaşma gününü 22 Rebîülevvel 626 / 18 Şubat 1229 verir; atlas maddesi 24 Şubat 1229 (TDV'ye dayanan kayıt, bu oturumda okunmadı) — ÇELİŞKİ-DEFTERİ adayı. Kartta gün yazılmadı. Okunan sayfalar: USAD 15, s.72-78.",
   "yayin_adayi": true
  },
  {
@@ -180,7 +180,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Abdurrahman b. Muhammed, Endülüs Emevîlerinin sekizinci hükümdarı olarak 912'de genç yaşta tahta çıktı ve 961'e kadar kırk dokuz yıl saltanat sürdü. Başa geçtiğinde devlet siyasî ve askerî bir bunalım içindeydi; bunu sayısız mücadeleyle aştı. İç sınır bölgelerindeki ayrılıkçılarla ve Kuzey Afrika'da 909'da kurulan Fâtımî halifeliğiyle uğraştı. Hanedanın ilk halifesi olarak Kurtuba'da, Abbâsî ve Fâtımîlerin ardından üçüncü bir halifelik kurdu. Mâlikî mezhebi onun devrinde Endülüslü kimliğinin temel taşlarından biri oldu. 939'daki Simancas bozgunu halifelik itibarına ağır bir darbe vurdu.",
   "kesinlik": "kesin",
   "kaynak": "Orhun Küskü, 'Maribel Fierro'nun \"III. Abdurrahman: İlk Kurtuba Halifesi\" adlı eserinin değerlendirilmesi', Darulfunun İlahiyat 33/1 (2022), 333-337, doi:10.26650/di.2022.33.1.1115495",
-  "ic_not": "Kaynak bir kitap değerlendirmesidir; Fierro'nun kitabının kendisi okunmadı.",
+  "ic_not": "Kaynak bir kitap değerlendirmesidir; Fierro'nun kitabının kendisi okunmadı. Okunan sayfalar: s.333-337 (değerlendirmenin tamamı).",
   "yayin_adayi": true
  },
  {
@@ -194,7 +194,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "III. Abdurrahman, Endülüs tarihinin en meşhur simalarından ve hanedanın en kudretli hükümdarlarından sayılır; İberya'daki İslam yönetimini siyasî ve kültürel olarak biçimlendirmesiyle anılır. Kırk dokuz yıllık saltanatında yalnız on dört gün mutlu olduğunu yazdığı yolundaki rivayet, adına bağlı en bilinen ayrıntılardandır. Tarihçi Maribel Fierro onun biyografisinde dönem tarihçileri ve şairlerinin anlattıklarını aktarır; on birinci yüzyıl âlimi İbn Hazm gibi yazarların yönetimine ve kişiliğine dair dile getirdiği eksiklikleri de gösterir. Fierro, onu Fâtımî hilafetiyle sürekli karşılaştırır: bu tehdide hem kılıçla hem kalemle karşı koyması gerekiyordu.",
   "kesinlik": "tartismali",
   "kaynak": "Orhun Küskü, 'Maribel Fierro'nun \"III. Abdurrahman: İlk Kurtuba Halifesi\" adlı eserinin değerlendirilmesi', Darulfunun İlahiyat 33/1 (2022), 333-337, doi:10.26650/di.2022.33.1.1115495",
-  "ic_not": "Kaynak bir kitap değerlendirmesidir; Fierro'nun kitabının kendisi okunmadı.",
+  "ic_not": "Kaynak bir kitap değerlendirmesidir; Fierro'nun kitabının kendisi okunmadı. Okunan sayfalar: s.333-337 (değerlendirmenin tamamı).",
   "yayin_adayi": true
  },
  {
@@ -236,7 +236,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Halacî hanedanından Alâeddin, Kara'da gücünü pekiştirdikten sonra merkezdeki emirleri ve halkı yanına çekip Delhi üzerine yürüdü ve 1296'da Sultan Alâeddin Muhammed-Şâh adıyla tahta oturdu. Devlet kademelerine atamalar yapıp iktidarını sağlamlaştırdıktan sonra geniş bir fetih siyaseti izledi. Devagiri ve Telingana seferleriyle Dekken'e, ardından en güneydeki Ma'bar kıyılarına uzandı; Hindistan'da Çitor gibi güçlü kaleleri aldı. Onun devrinde Delhi Türk Sultanlığı, kuzeyde Gazne'den güneyde Ma'bar'a uzanan büyük bir imparatorluk oldu.",
   "kesinlik": "kesin",
   "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
-  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Belleten PDF tam metni (https://belleten.gov.tr/tam-metin-pdf/2478/tur) okundu: tahta çıkış, Devagiri, Çitor ve sonuç bölümleri.",
+  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Belleten PDF tam metni (https://belleten.gov.tr/tam-metin-pdf/2478/tur) okundu: tahta çıkış, Devagiri, Çitor ve sonuç bölümleri. Okunan sayfalar: Belleten s.749-755, 761-762, 772-778.",
   "yayin_adayi": true
  },
  {
@@ -250,7 +250,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Çağdaşı Emîr Hüsrev, Alâeddin'in daha Devagiri'de kaldığı günlerde Hindu tapınaklarını camiye çevirttiğini yazar. Modern tarihçi Halûk Kortel de fetih siyasetiyle devleti muazzam bir imparatorluğa dönüştürdüğünü ve İslam'ı Hindistan'ın en güney ucuna taşıyan ilk Türk hükümdarı olduğunu yazar. Aynı anlatıda karanlık yan da kayıtlıdır: sultan Çitor'u aldıktan sonra şehirdeki Hinduların öldürülmesini emretmiştir. Bu yüzden onu yalnız fetih başarısıyla anmak eksik kalır.",
   "kesinlik": "tartismali",
   "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
-  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Belleten PDF tam metni (https://belleten.gov.tr/tam-metin-pdf/2478/tur) okundu: tahta çıkış, Devagiri, Çitor ve sonuç bölümleri.",
+  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Belleten PDF tam metni (https://belleten.gov.tr/tam-metin-pdf/2478/tur) okundu: tahta çıkış, Devagiri, Çitor ve sonuç bölümleri. Okunan sayfalar: Belleten s.751, 761-762, 778.",
   "yayin_adayi": true
  },
  {
@@ -264,7 +264,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Aşoka, Maurya hükümdarı Bindusâra'nın ardından tahta geçti; büyükbabası Çandragupta idi. Prensken Uccain'de ve Takşaşilâ'da valilik yaptı. Tahta çıkışından sekiz yıl sonra Kalinga'yı fethetti. On Üçüncü Kaya Fermanı'nda savaşın yol açtığı acılardan duyduğu pişmanlığı dile getirir; bundan sonra savaştan kaçınmayı ve herkesle uzlaşmayı seçtiğini bildirir. Budizm'i benimsedi. Büyük ve küçük kaya fermanları ile sütun fermanları ülkenin dört bir yanına kazındı; kendi ideallerini ve işlerini kaydetmek için buyruk veren bilinen ilk Hint kralıdır. On İkinci Kaya Fermanı bütün inanç topluluklarına saygı çağrısı yapar.",
   "kesinlik": "kesin",
   "kaynak": "Yalçın Kayalı - Ilgaz Hakman, 'Eskiçağ Hindistan Tarihinin İki Buddhist Hamisi: Maurya İmparatoru Aşoka ve Kuşan Kralı Kanişka', Doğu Dilleri Dergisi VI/1 (2021), https://dergipark.org.tr/en/download/article-file/1842528",
-  "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı.",
+  "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı. Okunan sayfalar: DTCF Doğu Dilleri Dergisi VI/1, s.4-7.",
   "yayin_adayi": true
  },
  {
@@ -278,7 +278,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Bazı Budist kaynaklar Aşoka'yı, babasının ölümünden sonraki savaşta doksan dokuz kardeşini öldüren vahşi bir tiran olarak anlatır. Kayalı ve Hakman bu cinayet efsanesini kabul etmez: fermanlarda akrabalara kötü davranış kınanır ve kardeşlere sevgi öğütlenir. Yine de bir taht kavgası anlatısında gerçeklik payı bulunabileceğini eklerler. Fermanlardaki samimi pişmanlık, metinlerin bizzat imparatorun elinden çıktığını düşündürmüştür. Modern çağda H. G. Wells onu tarihin hükümdarları arasında neredeyse tek başına parlayan bir yıldız gibi anlatır; bunu imparatorluğunun büyüklüğü için değil, karakteri ve yönetim anlayışı için söyler.",
   "kesinlik": "tartismali",
   "kaynak": "Yalçın Kayalı - Ilgaz Hakman, 'Eskiçağ Hindistan Tarihinin İki Buddhist Hamisi: Maurya İmparatoru Aşoka ve Kuşan Kralı Kanişka', Doğu Dilleri Dergisi VI/1 (2021), https://dergipark.org.tr/en/download/article-file/1842528",
-  "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı.",
+  "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı. Okunan sayfalar: DTCF Doğu Dilleri Dergisi VI/1, s.4-6.",
   "yayin_adayi": true
  },
  {
@@ -320,8 +320,8 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Minamoto no Yoritomo (1147-1199), 1180'de isyan ordusu topladı. Daha başından, kazandığı yeni yetkileri imparatorluk düzeninin içine yerleştirmek niyetini belli etti. 1183'e gelindiğinde doğuda fiilî otoritesini kurmuştu; sarayın bunu tanımaktan başka yolu yoktu ve ona belirli bir bölgede polislik ile askerlik görevleri karşılığında geniş yetkiler verildi. Kendisine bağlı hizmetkâr savaşçılar (gokenin) düzenini kurdu, askerî valiler ve jitō'lar yerleştirdi; 1190'larda sarayla pazarlığı sürdürdü. 1199'da ansızın, çağdaş anlatılara göre attan düşme sonucu öldü.",
   "kesinlik": "kesin",
   "kaynak": "Christoffer R. Bovbjerg, 'The United State in Kamakura Law', doktora tezi, UC Berkeley, 2018, https://escholarship.org/uc/item/6z19998k (giriş ve 2. bölüm)",
-  "ic_not": "Tezin Yoritomo ile ilgili parçaları (aramayla) okundu. Kurumların adlandırılışında yazarın 'united state' yorumu kullanılır.",
-  "yayin_adayi": true
+  "ic_not": "Tezin Yoritomo ile ilgili parçaları (aramayla) okundu. Kurumların adlandırılışında yazarın 'united state' yorumu kullanılır. Bağımsız denetim metni açamadı (bot denetimi, dolanılmadı); tam metin okunana dek kart kapalı.",
+  "yayin_adayi": false
  },
  {
   "tur": "karsi-anlati",
@@ -334,8 +334,8 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Yoritomo Kamakura yönetiminin atası olarak anılır. Bovbjerg onun bakufusunu başlangıçta Yoritomo'nun otokratik aleti olarak niteler; ölümünden sonra yönetim, Hōjō naiplerinin başında olduğu savaşçı kurullarına dayanan bir yapıya dönüştü. Oğlu Yoriie'nin babasının diktatörce yönetimini sürdürmeye kalkışması direnişi doğurdu ve On Üçler Kurulu ortaya çıktı. Yoritomo'nun yükselişinin karanlık yüzü de vardır: aralarında kardeşi Yoshitsune'nin bulunduğu yakın akrabaları öldürüldü. Ölümünün sebebine dair attan düşme anlatısı genel kabul görür; bazı anlatılar doğaüstü ya da tıbbî açıklamalar ekler.",
   "kesinlik": "tartismali",
   "kaynak": "Christoffer R. Bovbjerg, 'The United State in Kamakura Law', doktora tezi, UC Berkeley, 2018, https://escholarship.org/uc/item/6z19998k (giriş ve 2. bölüm)",
-  "ic_not": "Tezin Yoritomo ile ilgili parçaları (aramayla) okundu. Kurumların adlandırılışında yazarın 'united state' yorumu kullanılır.",
-  "yayin_adayi": true
+  "ic_not": "Tezin Yoritomo ile ilgili parçaları (aramayla) okundu. Kurumların adlandırılışında yazarın 'united state' yorumu kullanılır. Aynı tez: metin bağımsız olarak açılıp okunamadı; tam metin okunana dek kart kapalı.",
+  "yayin_adayi": false
  },
  {
   "tur": "kimdir",
@@ -348,7 +348,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "1868'de Tokugawa düzenini deviren isyancılar, uzun süredir güçsüz bir makam olan imparatoru yeni hükümetlerinin başına yerleştirdi. O sırada henüz ergenlik yıllarının ortasında olan hükümdar Meiji imparatoru diye anıldı; bu olaya Meiji Restorasyonu dendi ve uzun saltanatı 1912'ye kadar sürdü. İmparator yeni anayasayı bahşetti: 1890'da yürürlüğe giren bu metinle Japonya anayasal monarşi oldu ve seçimle gelen bir Meclis (Diet) kuruldu. Anayasa hükümdarı 'kutsal ve dokunulmaz' başkomutan olarak tanımladı. İmparator resimlerde hep Batı tarzı askerî üniformayla görünür.",
   "kesinlik": "kesin",
   "kaynak": "John W. Dower, 'Throwing Off Asia', MIT Visualizing Cultures, 2. ve 3. makale: https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ve toa_essay03.html",
-  "ic_not": "2. ve 3. bölümün PDF metni (pdf/toa1_essay_02.pdf, _03.pdf) tam okundu; sayfa üstbilgisinde yazar John W. Dower olarak geçer.",
+  "ic_not": "2. ve 3. bölümün PDF metni (pdf/toa1_essay_02.pdf, _03.pdf) tam okundu; sayfa üstbilgisinde yazar John W. Dower olarak geçer. Okunan yerler (PDF sayfası): 2. bölüm s.1, 5, 6, 8; 3. bölüm s.4-7. Anayasa için kartta yalnız 1890 yılı (yürürlük) yazılıdır.",
   "yayin_adayi": true
  },
  {
@@ -362,7 +362,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Dönemin baskı resimlerinde hükümdar iki yüzle sunuldu: bir yandan en eski çağlara uzanan 'kutsal ve dokunulmaz' geleneği temsil ediyor, öte yandan imparatorluk ailesi ulusun ilerlemesinin simgesi, Batı tarzı monarşi görkeminin örneği olarak gösteriliyordu. Çoğunlukla askerî üniformayla, manevraları yöneten büyük başkomutan olarak çizildi; böylece güçlü bir modern milliyetçiliğin simge merkezine oturtuldu. 1882 asker fermanı, imparatora özveriyle bağlılığı savaşçının en yüce görevi saymıştı. Aynı dönemde Çin ve Kore'yi küçümseyen bir dil de yayıldı. İmgenin ne ölçüde kişinin kendisini yansıttığı ayrı bir sorudur.",
   "kesinlik": "tartismali",
   "kaynak": "John W. Dower, 'Throwing Off Asia', MIT Visualizing Cultures, 2. ve 3. makale: https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ve toa_essay03.html",
-  "ic_not": "2. ve 3. bölümün PDF metni (pdf/toa1_essay_02.pdf, _03.pdf) tam okundu; sayfa üstbilgisinde yazar John W. Dower olarak geçer.",
+  "ic_not": "2. ve 3. bölümün PDF metni (pdf/toa1_essay_02.pdf, _03.pdf) tam okundu; sayfa üstbilgisinde yazar John W. Dower olarak geçer. Okunan yerler (PDF sayfası): 2. bölüm s.5-8; 3. bölüm s.4-7.",
   "yayin_adayi": true
  },
  {
@@ -404,7 +404,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Yi Seong-gye, Hwaryeong'da (bugünkü Yeongheung) doğdu ve çetin savaşlarda, özellikle Hamheung ovasındaki zaferiyle ün kazandı. Ming'in Cheollyeong'da bir komutanlık kurma bildirimi üzerine Goryeo Liaodong seferine çıktı; sefere karşı olan Yi, Wihwa Adası'ndan ordusunu geri çevirdi, başkente yürüdü ve Kral U ile Choe Yeong'u devirdi. 1392 Temmuz'unda Kral Gongyang'ı uzaklaştırıp yeni hanedanın kurucusu olarak tahta çıktı; devletin adını Joseon yaptı ve başkenti Hanyang'a taşıdı. Oğulları arasında veraset kavgası çıkınca tahtı Yi Bang-gwa'ya bıraktı; 1408'de Changdeok Sarayı'nda öldü.",
   "kesinlik": "kesin",
   "kaynak": "Ha Hyeon-gang, '태조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0059033; '위화도회군', aynı ansiklopedi, E0041212",
-  "ic_not": "Yalnız araç alıntısıyla görüldü; asıl metin okunmadı, yayın için doğrulanmalı; 위화도회군 maddesinde yazar adı görünmüyor.",
+  "ic_not": "Yalnız araç alıntısıyla görüldü; asıl metin okunmadı, yayın için doğrulanmalı; 위화도회군 maddesinde yazar adı görünmüyor. Bağımsız denetim (23.12) sayfa metninde doğruladı; sayfa numarasız ansiklopedi maddeleri E0059033 ve E0041212 (madde metni).",
   "yayin_adayi": false
  },
  {
