@@ -5143,7 +5143,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"letonya", ic_not_t:"t 1940-08-06 → 1940-08-05 (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026): Nacionālā enciklopēdija (Letonya) 'Latvijas Republikas proklamēšana' (J. Šiliņš) — '1918. gada 18. novembrī' (f teyitli) · 'padomju okupācija Latvijā, 1940.–1941. gads' (D. Bleiere) — 'Latvijas “iestāšanās” PSRS sastāvā 05.08.1940' (t 1940-08-06 → 1940-08-05)", ad:"Letonya Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-avrupa",
-  f:"1918-11-18", t:"1940-08-05", ic_not_t:"ARALIĞIN ÜST UCU: USHMM-KD 'August 3–6' — Letonya'nın kendi günü (5 Ağustos) yalnız LOC arama özetinde", baskent:"Riga", harita:"letonya",
+  f:"1918-11-18", t:"1991-08-21", ic_not_omur:"t 1940-08-05 → 1991-08-21 (Emre kararı 23.12.2026): 1940 SSCB ilhakı tanınmadı (Welles bildirisi 23.07.1940, FRUS 1940 I d. 412); devlet hukuken sürer, fiilî idare yerleşimde isg:; yeniden bağımsızlık künyesinde devam eder", ic_not_t:"ARALIĞIN ÜST UCU: USHMM-KD 'August 3–6' — Letonya'nın kendi günü (5 Ağustos) yalnız LOC arama özetinde", baskent:"Riga", harita:"letonya",
   ozet:"Rusya İmparatorluğu'nun dağılmasıyla bağımsızlığını ilan eden Baltık devleti; Bağımsızlık Savaşı'nda hem Sovyet hem Alman kuvvetlerine karşı direndi. (Ağustos 1940'ta SSCB'ye ilhak edildi — USHMM.)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
@@ -5165,7 +5165,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"litvanya", ad:"Litvanya Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-avrupa",
-  f:"1918-02-16", t:"1940-08-03", ic_not_t:"t 1940-08-06 → 1940-08-03 (HAVVA havva-1113-avrupa-kuzey): SSCB Yüksek Sovyeti Litvanya'yı 3 Ağustos 1940'ta kabul etti (Latvia 5, Estonya 6 Ağustos). Dayanak: ABD Dışişleri FRUS 1940 v.I d421 (Moskova telgrafı, 4 Ağustos 1940: Yüksek Sovyet «dün» Litvanya SSC'yi SSCB'ye kabul etti) + Rusya Başkanlık Kütüphanesi prlib.ru 'Lithuania becomes a part of the Soviet Union' (3 Ağustos). Önceki 08-06 değeri USHMM aralığının (3–6 Ağustos) üst ucuydu.", baskent:"Kaunas (geçici) / Vilnius (iddia)", harita:"litvanya",
+  f:"1918-02-16", t:"1990-03-11", ic_not_omur:"t 1940-08-03 → 1990-03-11 (Emre kararı 23.12.2026): 1940 SSCB ilhakı tanınmadı (Welles bildirisi 23.07.1940, FRUS 1940 I d. 412); devlet hukuken sürer, fiilî idare yerleşimde isg:; yeniden bağımsızlık künyesinde devam eder", ic_not_t:"t 1940-08-06 → 1940-08-03 (HAVVA havva-1113-avrupa-kuzey): SSCB Yüksek Sovyeti Litvanya'yı 3 Ağustos 1940'ta kabul etti (Latvia 5, Estonya 6 Ağustos). Dayanak: ABD Dışişleri FRUS 1940 v.I d421 (Moskova telgrafı, 4 Ağustos 1940: Yüksek Sovyet «dün» Litvanya SSC'yi SSCB'ye kabul etti) + Rusya Başkanlık Kütüphanesi prlib.ru 'Lithuania becomes a part of the Soviet Union' (3 Ağustos). Önceki 08-06 değeri USHMM aralığının (3–6 Ağustos) üst ucuydu.", baskent:"Kaunas (geçici) / Vilnius (iddia)", harita:"litvanya",
   ozet:"Rusya İmparatorluğu'nun dağılmasıyla bağımsızlığını ilan eden Baltık devleti; Vilnius'u Polonya'ya kaptırınca geçici başkent Kaunas oldu. (Ağustos 1940'ta SSCB'ye ilhak edildi — USHMM.)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok (arama yalnız Lipkalar maddesine düşüyor), dayanak: standart akademik kaynak",
   kronoloji:[
@@ -5176,7 +5176,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"estonya", ad:"Estonya Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-avrupa",
-  f:"1918-02-24", t:"1940-08-06", ic_not_t:"LOC Estonia country study: 'In Moscow, the Supreme Soviet granted the request on August 6, 1940.' · USHMM-KD 3-6 Ağustos", baskent:"Tallinn", harita:"estonya",
+  f:"1918-02-24", t:"1991-08-20", ic_not_omur:"t 1940-08-06 → 1991-08-20 (Emre kararı 23.12.2026): 1940 SSCB ilhakı tanınmadı (Welles bildirisi 23.07.1940, FRUS 1940 I d. 412); devlet hukuken sürer, fiilî idare yerleşimde isg:; yeniden bağımsızlık künyesinde devam eder", ic_not_t:"LOC Estonia country study: 'In Moscow, the Supreme Soviet granted the request on August 6, 1940.' · USHMM-KD 3-6 Ağustos", baskent:"Tallinn", harita:"estonya",
   // 🔴 KÖPRÜ YAZILDI (VERİ KİMLİK 3, 3 Ağustos) — renk RENK'ten bekleniyor.
   // Eski ozet şöyle diyordu: "BOYALAR'da ayrı id'si yok (haritada
   // Letonya/Litvanya ile aynı bölgeye dahil), yine de tam bir devlet olarak
