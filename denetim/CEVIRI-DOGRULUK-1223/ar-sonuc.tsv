@@ -120,3 +120,16 @@ OLAYLAR_2S_0918:1358-02-18:0#b	olay_b	Dubrovnik دوبروفنيك iken komsu ka
 OLAYLAR_ANTIK_AKDENIZ:-0087-01-01:0#b	olay_b	"Vespers" عبارة فاسبرز أفسس تعريب غير مألوف؛ الأفضل ترجمة المعنى	1	ميثريداتس يحتل ولاية آسيا؛ ومذبحة أفسس (80.000 روماني)
 OLAYLAR_ANTIK_AKDENIZ:-0187-01-01:1#b	olay_b	إملاء ليكية يخالف ليكيا المستخدمة في بقية المجموعة (اتساق)	1	سلام أباميا: رودس تنال ليكيا وجنوب كاريا
 OLAYLAR_ANTIK_AKDENIZ:0271-01-01:0#b	olay_b	Dacia yazimi ayni grupta tutarsiz (داكيا vs داقيا)	1	داقيا
+OLAYLAR_ANTIK_YAKIN_DOGU:-0538-10-12:0#b	olay_b	"Yeni Babil" -> "بابل الحديثة" (olağan terim: بابل الجديدة / الإمبراطورية البابلية الحديثة); hafif terim uyumsuzluğu	1	انتهت بابل الجديدة
+OLAYLAR_ARKEOLOJI_GECIS:-2203-01-01:0#b	olay_b	Özel ad Lothagam North Arapça harfe çevrilmemiş, Latin bırakılmış (öteki yer adları çevriyazılı)	1	لوثاغام الشمالية (Lothagam North)
+OLAYLAR_ARKEOLOJI_ZINCIR:-0721-01-01:0#b	olay_b	Samiriye adının Latince kısmı (Samaria / Sebaste) çevrilmemiş/harf çevrimi yok; aynı ad -0608 kaydında Arapça verilmiş (tutarsız)	2	السامرة (سمريا / سبسطية): مملكة إسرائيل (السامرة) ← الإمبراطورية الآشورية الحديثة
+OLAYLAR_ARKEOLOJI_ZINCIR:-0211-01-01:0#b	olay_b	Syrakousai Latin harflerle bırakılmış, Arapça yazım yok; Sirakuza yazımı (سيراكيوز) -0733 kaydındaki (سيراكوزا) ile tutarsız	2	سيراكوزا، سيراكوزاي: سيراكوزا (سيراكوزاي) ← الجمهورية الرومانية
+OLAYLAR_ARKEOLOJI_ZINCIR:0025-01-01:0#b	olay_b	Chengdu Latin harflerle bırakılmış (başlıkta تشنغدو var), tutarsız	1	تشنغدو: فترة بلا مالك ← تشنغ جيا (成家، غونغسون شو)
+OLAYLAR_ARKEOLOJI_ZINCIR:0036-01-01:0#b	olay_b	Chengdu Latin harflerle bırakılmış, tutarsız	1	تشنغدو: تشنغ جيا (成家، غونغسون شو) ← فترة بلا مالك
+OLAYLAR_ARKEOLOJI_ZINCIR:0221-01-01:0#b	olay_b	Chengdu Latin harflerle bırakılmış, tutarsız	1	تشنغدو: فترة بلا مالك ← شو هان
+OLAYLAR_ARKEOLOJI_ZINCIR:-0132-01-01:0#b	olay_b	Bergama yazımı (بيرغامة) -0281 kaydındaki (برغامة) ile tutarsız	1	برغامة، برغامون: مملكة برغامة (الأتاليون) ← الجمهورية الرومانية
+OLAYLAR_ARKEOLOJI_ZINCIR:-0574-01-01:0#b	olay_b	Etrüsk için الإترورية kullanılmış; diğer kayıtlarda (-0395) الإتروسكية, tutarsız terim	1	فيي: بداية فترة دول المدن الإتروسكية (اتحاد المدن الاثنتي عشرة)
+OLAYLAR_ARKEOLOJI_ZINCIR:0025-01-01:1#b	olay_b	Xi'an yazımı (شيآن) diğer kayıtlardaki (شيان) ile tutarsız	1	شيان (تشانغان): بداية فترة نظام ذوي الحواجب الحمراء (جيانشي)
+OLAYLAR_ARKEOLOJI_ZINCIR:0265-01-01:0#b	olay_b	Cao Wei iki kayitta farkli yazilmis (kaynak 0263: تساو وي, bu kayit: كاو وي); terim tutarsizligi	1	تشنغدو: نهاية فترة تساو وي
+OLAYLAR_ARKEOLOJI_ZINCIR:0386-01-01:0#b	olay_b	Onceki Qin onceki kayitta 'تشين السابقة', burada 'تشين المبكرة'; Xi'an yazimi da tutarsiz (شيان/شيآن)	1	شيان (تشانغان): نهاية فترة تشين السابقة (前秦)
+OLAYLAR_ARKEOLOJI_ZINCIR:0439-01-01:0#b	olay_b	Ganzhou 0397 kaydinda غانتشو, burada غانزهو; transliterasyon tutarsiz	1	تشانغيه (غانتشو): نهاية فترة ليانغ الشمالية (北涼)
