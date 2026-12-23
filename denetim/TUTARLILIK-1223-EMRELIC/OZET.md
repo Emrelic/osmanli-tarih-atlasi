@@ -40,7 +40,33 @@ verildi; hangi tarihin doğru olduğu **ölçülmedi** ("GERCEK" = iki kayıt ay
   (81 eşleşme, ad + ölümü/doğumu/cülûsu yan yana).
 - Süzgeçler gerçek çelişkiyi de eleyebilir: savaşta 2 güne kadar fark ve kuşatma başı ↔ düşüş;
   künyede başka bir maddesi tarihi doğrulayan devlet; kart bağında 45 günden büyük fark.
-- Günü uyumlu ya da farkı 45 günden büyük olduğu için çelişki sayılmayan 245 kart bağı hiçbir maddeyi
-  bulamıyor; bunlar tarih çelişkisi değil, ayrı bir "kopuk bağ" işidir ve listelenmedi.
+- Hiçbir maddeyi bulamayan kart bağları aşağıda ayrıca listelendi (`baglanmayan.tsv`).
 - `YYYY-01-01` yalnız yıl sayıldı; MÖ yılları astronomik okundu. Gizlenen (kaynak damgalı) kayıtlar
   ayrılmadı. Antlaşma ve sefer kayıtları kendi aralarında karşılaştırılmadı.
+
+## Bağlanmayan kart bağları (`node .../baglanmayan.js` → `baglanmayan.tsv`)
+
+Kural `js/app.js`ten: gün birebir aynı, `|` sonrası ayırt edici maddenin başlığında geçmeli (`_ekNorm`, `_ekBagEslesir`);
+magazin/türsüz kartın `t` alanı da bağdır; madde evreni `olaylar` + künye kronolojileri (bindirme ve gizleme dahil).
+
+4.379 bağın **306'sı** hiçbir maddeye düşmüyor (210 kart; 133 kartın tuttuğu hiçbir bağı yok). Önceki ~245 sayısı
+sitenin kuralı uygulanmadan çıkmıştı.
+
+| Sınıf | Toplam | Sitede açık kartta |
+|---|---|---|
+| a: yazım / gün / başlık kayması (öneri `oneri` sütununda) | 224 | 157 |
+| b: madde yok (8'inde madde var ama sitede gösterilmiyor) | 66 | 26 |
+| c: bağ gereksiz (kart aynı maddeye başka bağla zaten bağlı) | 16 | 14 |
+
+- Gizli (`yayin_adayi:false`) kartlardaki bağlar: 109; bunların 7'si yükleyiciye bağlı olmayan dosyada.
+- Yükleyiciye bağlanmamış dosyalar: `ekokuma_kart_1216_2a`, `ekokuma_kart_1216_2b`, `ekokuma_tartisma_1216k`, `_1216m1`, `_1216m2`.
+- a önerileri otomatik aramadır; elle okuma 64 satırı değiştirdi (`baglanmayan_elle.json`, `elle` sütunu). Geri kalanlar
+  başlığa bakılarak gözden geçirildi, madde gövdesi okunmadı. `en_yakin_madde` aynı günde birden çok maddeyse ilki.
+
+## Gerçek çelişki çıkan 28 kayıt (`gercek28.tsv`)
+
+Kaynak alanı taşıyan taraf: ikisi 24 · yalnız 1. taraf (künye) 2 · yalnız madde 1 · hiçbiri 1. "Kaynaklı", kaynağın
+akademik ya da yeterli olduğu anlamına gelmez (dayanak sütunlarına bakın: iki satırda tek dayanak Vikipedi ya da kaynak kısa adı).
+Kartsız satırlarda 1. taraf savaş kaydı / künye / kişi kaydıdır. Serav'ın 10 Eylül satırı (no 26) savaş günü ile tasdik gününü
+karşılaştırıyor; ayrı olay olduğu için ilk "gerçek" hükmü yeniden bakılmalı. No 8, 21, 25 de ayrı işlem olabilir.
+
