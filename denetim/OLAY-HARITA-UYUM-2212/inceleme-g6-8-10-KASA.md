@@ -10,7 +10,7 @@ Veriye yazılmadı, ölçüm aracı koşturulmadı. Girdi: `avusturya.tsv` (dal 
 
 | grup | UYUMSUZ | önceden incelenmiş | bu turda (ortak dahil) | kalan |
 |---|---|---|---|---|
-| 6 | 68 | 3 | 30 | 35 |
+| 6 | 68 | 3 | 65 | 0 |
 | 8 | 44 | 11 | 33 | 0 |
 | 10 | 27 | 4 | 23 | 0 |
 
@@ -41,12 +41,12 @@ Veriye yazılmadı, ölçüm aracı koşturulmadı. Girdi: `avusturya.tsv` (dal 
 
 | sınıf | g6 (yeni) | g8 (yeni) | g10 | toplam |
 |---|---|---|---|---|
-| GERÇEK-GÜN | 2 | 3 | 2 | 7 |
+| GERÇEK-GÜN | 3 | 3 | 2 | 8 |
 | GERÇEK-ZİNCİR | 7 | 1 | 4 | 12 |
-| ARAÇ | 3 | 10 | 12 | 25 |
-| TASARIM | 7 | 10 | 4 | 21 |
-| BAYAT | 1 | 0 | 1 | 2 |
-| BELİRSİZ | 2 | 1 | 0 | 3 |
+| ARAÇ | 21 | 10 | 12 | 43 |
+| TASARIM | 20 | 10 | 4 | 34 |
+| BAYAT | 3 | 0 | 1 | 4 |
+| BELİRSİZ | 3 | 1 | 0 | 4 |
 
 ## Grup 6: Avusturya / Kutsal Roma / Macaristan
 
@@ -77,7 +77,49 @@ Veriye yazılmadı, ölçüm aracı koşturulmadı. Girdi: `avusturya.tsv` (dal 
 
 Başka grup tablosunda incelenen ortak satırlar: m-014323 (ARAÇ), m-010131 (TASARIM), m-014266 (ARAÇ), m-014801 (TASARIM), m-017565 (GERÇEK-GÜN), m-010570 (ARAÇ), m-010572 (ARAÇ), m-039421 (BAYAT).
 
-İncelenmeyen 35 satır (30 sınırı): m-011531, m-013873, m-014305, m-014863, m-015436, m-016747, m-017292, m-017608, m-017676, m-016190, m-016461, m-018168, m-018382, m-013601, m-017102, m-016897, m-016327, m-018026, m-017386, m-016978, m-018103, m-018396, m-018446, m-018448, m-018449, m-018460, m-016971, m-017000, m-017001, m-017407, m-039422, m-017497, m-008755, m-010345, m-010766.
+Kalan 35 satır aşağıda "grup 6: kalan 35" bölümünde.
+
+## grup 6 — kalan 35
+
+İkinci tur (KASA, 23 Aralık). "özetten" = WebFetch/arama özeti; "PDF" = metin yerelde pypdf ile okundu; "kayıttan" = yeniden okunmadı. ARAÇ satırlarında zincir kırılması madde günüyle birebirdir.
+
+| satır | karar | bulgu / öneri |
+|---|---|---|
+| m-013601 1746-01-01 habsburg | GERÇEK-GÜN | R. Tamalio, DBI «Gonzaga, Giuseppe Maria» (Treccani, özetten, iki kez): Avusturyalılar Guastalla'yı **3 Nisan 1746**'da işgal etti; dük **15 Ağustos 1746**'da öldü. Madde ve `Guastalla` zinciri 01-01 yer tutucu. Fiilî devir esas alınırsa 1746-04-03 (hanedan sönmesi 08-15 maddeye yazılır). Ayrıca `habsburg`/`avusturya` takma adı (araç). |
+| m-011531 1571-03-10 erdel | TASARIM | Speyer onayı unvan ve tanıma; Partium zaten Erdel tarafında (`Zilah` 1556'dan `erdel`, `Varad` 1557'den v: tâbilik). İmza günü bu turda aranmadı. |
+| m-013873 1773-09-30 lehistan | TASARIM | Meclis onayı; devir zincirde 1772-08-05 (`Lvov`, `Polotsk`). |
+| m-014305 1797-01-26 rusya | TASARIM | Kayıt kendisi "toprak değiştirmez" diyor; devir 1795. |
+| m-014863 1820-11-23 karadag | TASARIM | Sınır tahdidi; `Cetinje` değişmez (kayıttan). |
+| m-015436 1848-03-05 habsburg | TASARIM | Küçük parseller, nokta yok. **Metin hatası:** Schirgiswalde 1848'de değil **4 Temmuz 1845**'te Saksonya'ya devredildi; 5 Mart 1848 «Haupt-Gränz und Territorial-Recess» Niederleutersdorf ile Weigsdorf/Ullersdorf'u düzenler, devir 12 Mart 1849 (M. Donath, *Sächsische Heimatblätter* 2018/2, PDF). `d:`den Schirgiswalde ve "altı hafta" cümlesi gözden geçirilmeli. |
+| m-016747 1908-10-07 habsburg | TASARIM | `Saraybosna`/`Bihaç`: `isg:` avusturya -> `s:` avusturya, boya aynı. Zincir 10-05 (ferman tarihi), madde 10-07 (ilan): ÇELİŞKİ 4. |
+| m-017292 1918-03-29 sovyet-rusya | TASARIM | Onay teatisi; fiilî işgal ve bağımsızlıklar zincirde ayrı günlerde. |
+| m-017608 1920-12-17 saar | TASARIM | Sınır notaları; `Saarbrücken` 1920-01-10'dan `saar-havzasi-mandasi`. |
+| m-017676 1922-01-01 macaristan-naiplik | TASARIM | `Sopron` hiç Avusturya'ya verilmemiş (1918-1946 `macaristan-naiplik`): fiilî idare değişmediği için doğru (kayıt: MNL OL). |
+| m-016190 1879-06-24 isvicre | TASARIM | Sınır tahdidi; `Konstanz` almanya kalıyor. Başlıktaki "Untersee" hatası kayıtta beyanlı, `d:`de de var. |
+| m-016461 1893-07-21 isvicre | TASARIM | Ren hattı; nokta devri yok. `odak_yer:["Macaristan"]` yanlış (668 km sapmanın nedeni): düzeltme adayı. |
+| m-016897 1913-03-11 almanya | TASARIM | Sınır tarifi; `Yola` değişmiyor. |
+| m-016327 1885-04-01 almanya | TASARIM | Nüfuz alanı. 04-01 yer tutucu (kaynak "Nisan-Haziran" diyor, beyansız); dayanak NTU sayfası "genel tarihyazımı". |
+| m-018168 1941-04-11 macaristan-naiplik | ARAÇ | `Subotica` `s:` ve `isg:` 1941-04-11. Aynı dilimde hem `s:` hem `isg:` macaristan: çift kayıt, ayrıca bakılmalı. |
+| m-018382 1944-10-10 macaristan-naiplik | ARAÇ | `Subotica` 1944-10-10 birebir. `tur:toprak-kazanc` yanlış (Macaristan kaybediyor). |
+| m-017102 1916-01-13 habsburg | ARAÇ | `Cetinje` `isg:` 1916-01-13 birebir. |
+| m-018026 1938-11-02 macaristan-naiplik | ARAÇ | `Ungvár`, `Munkács`, `Kassa` 1938-11-02; `tur:toprak-kayip` ama `devlet` kazanan. |
+| m-016978 1914-08-20 almanya | ARAÇ | `Brüksel` `isg:` 1914-08-20 birebir. |
+| m-016971 1914-08-07 almanya | ARAÇ | `Liège` `isg:` birebir. Vikipedi (ihlal adayı). |
+| m-017000 1914-10-10 almanya | ARAÇ | `Anvers` `isg:` birebir. Vikipedi (ihlal adayı). |
+| m-017001 1914-10-11 almanya | ARAÇ | `Gent` `isg:` birebir. Vikipedi (ihlal adayı); 10-11/10-12 ÇELİŞKİ 6. |
+| m-018103 1940-05-18 almanya | ARAÇ | `Eupen`, `Malmedy`, `St. Vith` 1940-05-18; yön (`devlet` kazanan, `tur` kayıp). |
+| m-018396 1944-11-06 almanya | ARAÇ | `Middelburg` `isg:` bitişi birebir. Vikipedi (ihlal adayı). |
+| m-018446 1945-04-14 almanya | ARAÇ | `Arnhem` birebir. Vikipedi (ihlal adayı). |
+| m-018448 1945-04-15 almanya | ARAÇ | `Leeuwarden` birebir. Vikipedi (ihlal adayı). |
+| m-018449 1945-04-16 almanya | ARAÇ | `Groningen` birebir. Vikipedi (ihlal adayı); 16/18 Nisan ÇELİŞKİ 7. |
+| m-018460 1945-05-05 almanya | ARAÇ | `Rotterdam`, `Amsterdam`, `Utrecht`, `Leiden`, `Delft` birebir (teslim günü). Vikipedi (ihlal adayı). |
+| m-017497 1919-09-10 avusturya | ARAÇ | `Lvov`, `Zadar`, `Krk`, `Ungvár` 09-10 kırılması var; `taraflar`da yalnız avusturya-cumhuriyet. **Metin/zincir adayı:** `Ungvár`/`Munkács` Macaristan toprağıydı, Macaristan Saint-Germain'e taraf değil; `Kassa` Trianon gününü (1920-06-04) kullanıyor. Trianon md. 48 bu turda okunmadı. |
+| m-008755 1379-01-01 almanya | ARAÇ | `Feldkirch` 1379 birebir; `habsburg`/`avusturya`, yön (kayıt: NDB). |
+| m-010345 1500-04-12 almanya | ARAÇ | `Lienz` 1500-04-12 birebir; aynı kalıp (kayıt: NDB). |
+| m-010766 1523-01-01 almanya | ARAÇ | `Bregenz` 1523 birebir; aynı kalıp. HLS 403 (kayıtta özetten) + Vikipedi. |
+| m-017386 1918-11-12 habsburg | BAYAT | `Haliç` zinciri 11-12'de `bati-ukrayna-halk-cumhuriyeti`: madde metni "sahibi belirsiz" bayat; `taraflar` güncellenmeli. 11-12 günü atlasın Habsburg künye ucundan alınmış (atlas dayanak olamaz). |
+| m-039422 1744-05-25 prusya | BAYAT | `Emden`, `Borkum`, `Norderney` 1744-05-25 birebir; m-039421 ile aynı durum, koşu sonrası ölç. |
+| m-017407 1918-11-23 belcika | BELİRSİZ | `Anvers`, `Gent`, `Liège` `isg:` bitişi 11-23 birebir, ama gün doğrulanmamış (kayıt `ic_not`: Gent 10/11 Kasım). Vikipedi (ihlal adayı). 1914-1918-online bot engeli: denenmedi. |
 
 ## Grup 8: Fransa
 
@@ -144,7 +186,8 @@ Başka grup tablosunda incelenen ortak satırlar: m-013610 (ARAÇ), m-013624 (AR
 - Vikipedi: m-010570, m-012754, m-014721, m-014733, m-017406; m-017105 (gün).
 - Vikipedi kopyası: m-012063 (franco.wiki, areq.net).
 - Akademik olmayan site: m-016443 (globalsecurity.org), m-015276 (kişisel site), m-014741 (napoleon-empire.org).
-- Atlasın kendisi dayanak: m-010572.
+- Atlasın kendisi dayanak: m-010572, m-017386 (zincir günü).
+- grup 6 kalan 35: Vikipedi m-016971, m-017000, m-017001, m-017407, m-018396, m-018446, m-018448, m-018449, m-018460, m-010766; akademik niteliği belirsiz sayfa m-016327.
 - Kaynak cümlesi iddiayı taşımıyor: m-008658 (encyclopedia.com alıntısı yalnız evliliği verir).
 
 ## ÇELİŞKİ adayları (CELISKI-DEFTERI'ye)
@@ -152,9 +195,14 @@ Başka grup tablosunda incelenen ortak satırlar: m-013610 (ARAÇ), m-013624 (AR
 1. **Belgrad 1354-1355:** TDV «Belgrad» (kayıttan): 1354'te Duşan aldı, ölümünden sonra Macar. J. Kalić, *Balcanica* XLV (2014), s. 79 ve öncesi (PDF okundu): 1319'da Macaristan aldı; Duşan durumu kayda değer ölçüde değiştiremedi. Atlas zinciri (1319-1403 `macaristan`) Kalić ile uyumlu, m-008524 ile çelişik.
 2. **'s-Hertogenbosch'un alınışı:** Blok 27 Ocak 1814; arama özetinde 26 Ocak (sayfası okunmadı).
 3. **Mora'nın teslimi / Kamerun:** madde m-017105 02-18, `Yaunde`/`Duala` zincirleri 02-16.
+4. **Bosna-Hersek ilhakı:** ferman 5 Ekim 1908 (Digithèque MJP, *RGDIP* 1908 s. 32'den; *Wiener Zeitung* 7 Ekim; özetten), TDV 7 Ekim (kayıttan). Zincir 10-05, madde 10-07.
+5. **Schirgiswalde devri:** madde m-015436 1848 antlaşmasına bağlıyor; Donath 2018 4 Temmuz 1845.
+6. **Gent'e Alman girişi:** madde/zincir 11 Ekim 1914; kayıt `ic_not`: STAM ve VRT 12 Ekim (akademik değil, okunmadı).
+7. **Groningen:** madde 16 Nisan 1945; kayıt `ic_not`: yerel site 18 Nisan.
 
 ## Okunamayan / bulunamayan
 
 - lillonum.univ-lille.fr PDF'i: 403, yeniden denenmedi.
+- DBI «Gonzaga» dışında Guastalla için ikinci kaynak aranmadı. ÖBL / Reichsgesetzblatt 1908 metni bulunamadı. HLS «Montfort» (403, kayıttan): yeniden denenmedi.
 - TDV: denenmedi (bu makineden 403), alıntılar kayıttan.
 - Håndfestning 30 Ekim 1536, Olomouc 21 Temmuz 1479, Rennes 13 Ağustos 1532, Senlis 1493 günü: akademik teyit yok.
