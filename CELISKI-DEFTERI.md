@@ -1451,3 +1451,7 @@ Kart için önerilen `ic_not` metni (uygulanmadı):
 > HAKEM NOTU (EMRELİC, 23.12.2026): Muharebenin Osmanlı kaybı için rakamlar ayrışır: sefer günlüğü 50-60, Celâlzâde Mustafa yaklaşık 150, Antwerp'teki bir Latince İncil'e yazılmış Osmanlıca kayıp listesi yaklaşık 300 (Fodor – Mércz, Történelmi Szemle 2023/2, s. 205-208; yazarlar üçünü de düşük bulur). Aynı listenin 6580 sayısı muharebenin değil, 1526 seferinin Temmuz-Ekim arasındaki toplam ölüsüdür (kalemler 6186 eder; s. 206, 210). Sayılar karşılaştırılmaz; muharebe için sayı seçilmedi (ikinci bağımsız akademik kaynak okunamadı; TDV bu turda 403).
 
 Ek öneri: `kayip` alanına "yeni bulunan Osmanlı listesi muharebe için yaklaşık 300 yazar (bütün sefer için 6580)" eklenebilir; tek çalışmaya dayandığı için adıyla anılmalı.
+
+**İkinci kaynak araması (EMRELİC, 23.12.2026, ikinci tur): BULUNAMADI.** Bakılanlar: (a) research.sabanciuniv.edu/id/eprint/54446 cildi (224 sayfa; PDF metninde 6580 ve Osmanlı kaybı ifadesi için arama eşleşme vermedi, cilt baştan sona okunmadı); (b) N. Pap'ın substack yazısı (rakamları Fodor – Mércz'den alıyor, bağımsız değil, ayrıca blog: sayılmadı); (c) academia.edu kaydı aynı yazarların. Perjés, Tóth ve Belleten/DergiPark Mohaç makalesine erişilemedi (aramada çıkmadı).
+
+Sonuç: **sefer toplamı 6580 (25 Temmuz - 2 Ekim 1526) ↔ muharebe yaklaşık 300**; ikisi ayrı kapsam, hiçbiri muharebe kaybı olarak SEÇİLMEDİ. İkisi de tek çalışmaya (Fodor – Mércz 2023) dayanır. Yukarıdaki önerilen `ic_not` geçerlidir.
