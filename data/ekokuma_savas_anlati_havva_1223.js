@@ -1,10 +1,6 @@
 // ============================================================================
 // EK OKUMA — SAVAŞ ANLATISI PİLOTU (HAVVA, 23 Aralık 2026) — 5 savaş × (seyir + rakam) = 10 kart
-// AD ALANI: yalnız // SAVAŞ-TAM 23.12 (tsv savas-pay-HAVVA satır 81-88, listenin sonu): 8 savaş × 2 = 16 kart. OKUNAN: Bury 1923 (Later Roman Empire I, archive.org tam metin: Roma 410, Aquileia 452),
-//   Jordanes (Mierow 1915), Geyik GDAAD 38/2022 (Edirne 1205, DergiPark), Akropolites (Heisenberg Yunanca OCR), Nicol 1984 (Despotate of Epiros), Ostrogorsky 1969 (Klokotnitsa, 1261),
-//   Miller 1908 + Muntaner (Hakluyt, Goodenough) (Picotin), Açar İran Çalışmaları D. 8/1 2024 (Şîraz 1758). yayin_adayi:true yalnız Roma-seyir, Edirne x2, Klokotnitsa-seyir, 1261-seyir, Akheloos-seyir, Şîraz x2.
-//   OKUNMADI: Geanakoplos, Macrides/Akropolites çevirisi, Fine, Chronicle of Morea, Prosper/Orosius/Zosimos doğrudan, Villehardouin doğrudan. Picotin adı/günü okunan kaynakta yok (false). TDV kullanılmadı.
-window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223. index.html / js/app.js DOKUNULMADI;
+// AD ALANI: yalnız window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223. index.html / js/app.js DOKUNULMADI;
 //   yükleyici satırı (_EKOKUMA_DOSYA_ADLARI) ek okuma sekmesi oturumuna/KASA'ya borçtur.
 // Plan: denetim/EK-OKUMA-YENI-1223/PLAN.md. Hepsi yayin_adayi:false (pilot; açma kararı koordinatörde).
 // OKUNAN KAYNAKLAR (metni açılıp okundu; PDF'ler repoda YOK): DergiPark hakemli makaleler (USAD, Tarih İncelemeleri, Tarih Dergisi,
@@ -20,6 +16,10 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223. index.html / js/app.js DOKUNULMADI;
 //   OKUNMADI: Berlin 1945 kaynakları; Caesar BG VII ve Lactantius neşirleri (archive 401); Appianos Libyke (OCR bozuk); Eusebios, Valesianus, Libanios, Orosius, Jordanes; TDV İnönü/Büyük Taarruz/Verdun (bot doğrulaması: TDV'ye başvurulmadı).
 //   yayin_adayi:true: Tahran, İnönü-seyir, Büyük Taarruz-seyir, Thapsus, Vercellae, Herakleia, Alesia, Kartaca-seyir, Kynoskephalai, Trasimenus, Mylae, Masada, Dakya-seyir, Samarra-seyir. GÜN ÇELİŞKİSİ ADAYI: Milvius 27/28 Ekim (Lactantius 27 Ekim yıldönümü).
 // ============================================================================
+// SAVAŞ-TAM 23.12 (tsv savas-pay-HAVVA satır 81-88, listenin sonu): 8 savaş × 2 = 16 kart. OKUNAN: Bury 1923 (Later Roman Empire I, archive.org tam metin: Roma 410, Aquileia 452),
+//   Jordanes (Mierow 1915), Geyik GDAAD 38/2022 (Edirne 1205, DergiPark), Akropolites (Heisenberg Yunanca OCR), Nicol 1984 (Despotate of Epiros), Ostrogorsky 1969 (Klokotnitsa, 1261),
+//   Miller 1908 + Muntaner (Hakluyt, Goodenough) (Picotin), Açar İran Çalışmaları D. 8/1 2024 (Şîraz 1758). yayin_adayi:true yalnız Roma-seyir, Edirne x2, Klokotnitsa-seyir, 1261-seyir, Akheloos-seyir, Şîraz x2.
+//   OKUNMADI: Geanakoplos, Macrides/Akropolites çevirisi, Fine, Chronicle of Morea, Prosper/Orosius/Zosimos doğrudan, Villehardouin doğrudan. Picotin adı/günü okunan kaynakta yok (false). TDV kullanılmadı.
 window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-malazgirt-1071-seyir", tur:"savas-hikayesi",
