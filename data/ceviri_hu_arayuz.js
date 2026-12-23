@@ -1851,7 +1851,7 @@ Ceviri.ekle("hu","arayuz",{
 "tanıklık dosyaları yükleniyor":["tanúvallomás-fájlok betöltése", "860b0f67"],
 "tanıklık ÇİZİLMEDİ (ad yok ya da çift):":["a tanúvallomás NEM LETT BERAJZOLVA (nincs név, vagy kettős):", "ca40f8c3"],
 "tanıklık.":["tanúvallomás.", "16fa102e"],
-"tanınmıyor":["nem ismert", "a0c06d15"],
+"tanınmıyor":["nem elismert", "a0c06d15"],
 "taralı dolgu":["csíkozott kitöltés", "0933a961"],
 "tarih / şehir":["dátum / város", "ec36a822"],
 "tartışmalı":["vitatott", "5458c698"],
