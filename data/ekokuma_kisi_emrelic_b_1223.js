@@ -1,0 +1,172 @@
+// KİŞİ KARTLARI (EMRELIC-B, 23.12.2026): İran, Mezopotamya, eski Mısır hükümdarları — ilk parti.
+// Her hükümdar: "kimdir" + "nasıl hatırlandı". Yalnız açılıp okunan akademik kaynak; index.html'e henüz bağlı değil.
+window.EKOKUMA_KISI_EMRELIC_B_1223 = [
+ {
+  "tur": "kimdir",
+  "id": "kimdir-asurbanipal",
+  "baslik": "Asurbanipal kimdir?",
+  "olay": ["-0668-01-01|Asurbanipal tahta çıktı (MÖ 669-627); Ninova’da büyük kütüphaneyi kurdu"],
+  "kisa": "MÖ 669'da babası Esarhaddon'un yerine geçen Yeni Asur kralı; saltanatının sonu hâlâ tartışmalıdır.",
+  "metin": "Asurbanipal, babası Esarhaddon'un Mısır'ı istilaya giderken ölmesi üzerine MÖ 669 sonunda (Kislimu ayı) Asur tahtına çıktı. Saraya hazırlık evinde birkaç yıl iş başında yetişmişti. Kardeşi Şamaş-şum-ukin de babalarının düzenlemesi gereği Babil kralı olacaktı. Ordularını kendisinden öncekilerden daha uzaklara gönderdi; yazıtları, yıllık biçiminde pek çok zaferini anlatır, imar işlerini ve tanrılara sunularını da kaydeder. Kendisini okuma, yazma, matematik ve kehanet bilen bir kral olarak sunar. Ne kadar süre hüküm sürdüğü üzerinde uzlaşma yoktur: çağdaş kanıtlar onu en az MÖ 631 ortasında kral gösterir; o yıl öldüğü, tahtı bıraktığı ya da indirildiği varsayılır, 630 ve 627 de ileri sürülür.",
+  "kesinlik": "kesin",
+  "kaynak": "J. Novotny – J. Jeffers, 'Introduction', RINAP 5 (RINAP 5 Projesi, Oracc), 5/1 giriş sayfaları; https://oracc.museum.upenn.edu/rinap/rinap5p1/ ve .../rinap5/rinap51introduction/",
+  "ic_not": "Sayfalar özetlenerek okundu; basılı cildin tamamı okunmadı. Atlas maddesinin başlığı 669-627 verir; kaynak 631'i esas varsayar (627 Adda-guppi yazıtına dayanan seçenek) — ÇELİŞKİ-DEFTERİ adayı. Atlastaki ölüm maddesi 'MÖ 631' (-0630) kaynakla uyumlu. 'Büyük kütüphane' okunan bölümde geçmediği için metne alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-asurbanipal",
+  "baslik": "Asurbanipal nasıl hatırlandı?",
+  "olay": ["-0668-01-01|Asurbanipal tahta çıktı (MÖ 669-627); Ninova’da büyük kütüphaneyi kurdu"],
+  "kisa": "Kendi yazıtlarında bilgin ve muzaffer kral; sonraki geleneklerde Asnappar, Sarbanabal ve Sardanapalus adlarıyla yaşadı.",
+  "metin": "Asurbanipal'in kendi yazıtları onu hem savaş meydanında sayısız zafer kazanan hem de okuma yazma, matematik ve kehanet bilen bir hükümdar olarak gösterir; bunlar kralın kendi sözüdür. Asur siyasi bir güç olmaktan çıktıktan (yaklaşık MÖ 610) sonra da adı ve şöhreti unutulmadı: İbranî Kitabı'nda Asnappar, Demotik yazılı bir Aramca hikâyede Sarbanabal, Yunan ve Latin kaynaklarında Sardanapalus adıyla anılır. RINAP editörleri Asur'un parlaklığının daha Asurbanipal tahttayken solmaya başladığını da yazar. Yazıtları ve hayatı on dokuzuncu yüzyılın ortasından beri pek çok akademik yayının konusudur; saltanatının son yılları üzerinde ise uzlaşma sağlanamamıştır.",
+  "kesinlik": "tartismali",
+  "kaynak": "J. Novotny – J. Jeffers, 'Introduction', RINAP 5 (Oracc), https://oracc.museum.upenn.edu/rinap/rinap5/rinap51introduction/index.html",
+  "ic_not": "Sardanapalus geleneğinin içeriği (klasik yazarlardaki tasvir) okunmadı; yalnız adın aktarıldığı bilgisi kullanıldı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-akhenaton",
+  "baslik": "Akhenaton kimdir?",
+  "olay": ["-1347-01-01|IV. Amenhotep (Akhenaton) Mısır'ın başkentini Akhetaton'a (Amarna) taşıdı"],
+  "kisa": "IV. Amenhotep olarak tahta çıkan, güneş diski Aton'u öne çıkarıp yeni bir başkent kuran firavun.",
+  "metin": "Akhenaton, III. Amenhotep'in oğluydu ve IV. Amenhotep adıyla tahta çıktı. Ağabeyi Thutmose babasından önce ölünce veliaht olmuştu. İlk yıllarında Teb'deydi; Karnak'ta geniş yapılar yaptırdı ve güneş dinine ilgisi erken belirdi. Saltanatının 5. yılında saray için Orta Mısır'da, Tell el-Amarna'da Akhetaton ('Aton'un ufku') adlı yeni bir şehir kuracağını ilan etti; sınır stellerine göre bunu Aton istemişti, ancak kararın siyasî bir yanı da olabilir. Öteki tanrıların tapınak gelirleri vergilendirilip Aton kurumlarına aktarıldı. Saltanatının 17. yılında öldü ve Amarna'da gömüldü; ölüm sebebi bilinmiyor. Ardılları onun yönetimini reddetti.",
+  "kesinlik": "kesin",
+  "kaynak": "Jacquelyn Williamson, 'Amarna Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/77s6r0zr",
+  "ic_not": "Kaynak saltanatı MÖ 1349-1332 verir; atlasta '1374-01-01 IV. Amenofis tahta çıktı (MÖ 1375-1354)' maddesi (kronoloji_sinir_antik3_1024.js) bununla çelişir — ÇELİŞKİ-DEFTERİ adayı. Kart o maddeye bağlanmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-akhenaton",
+  "baslik": "Akhenaton nasıl hatırlandı?",
+  "olay": ["-1347-01-01|IV. Amenhotep (Akhenaton) Mısır'ın başkentini Akhetaton'a (Amarna) taşıdı"],
+  "kisa": "Ardıllarınca reddedildi; modern yazarlar onu 'tarihin ilk bireyi'nden 'dinî fanatik'e kadar farklı biçimlerde okudu.",
+  "metin": "Akhenaton'un hemen sonraki ardılları yönetimini reddetti; Karnak'taki yapılarının binlerce küçük taş bloğu sonraki anıtlarda dolgu ve temel olarak kullanıldı. Modern dönemde yorumlar keskin biçimde ayrıldı. K. R. Lepsius 1851'de onun tektanrıcı olduğunu savundu; bu, Aton dininin geleneksel Mısır çoktanrıcılığıyla ilişkisi üzerine bugün de süren tartışmanın başlangıcı oldu. James H. Breasted onu Assisili Aziz Francesco'nun öncüsü ve tarihin 'ilk bireyi' diye niteledi; Adolf Erman ise 1905'te dinî bir 'fanatik' saydı. Jacquelyn Williamson'a göre bu dönem hâlâ tartışmalıdır: kanıt çoktur ama birçok önemli ayrıntıda sonuca götürmez, kuramlar da dönemin yeniden keşfedilme tarihinden etkilenmiştir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Jacquelyn Williamson, 'Amarna Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/77s6r0zr",
+  "ic_not": "Lepsius, Breasted, Erman sözleri Williamson'ın aktarımıdır; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-dareios-1",
+  "baslik": "I. Dareios kimdir?",
+  "olay": ["-0521-09-29|Dareios ve altı soylu Gaumata'yı öldürdü; I. Dareios Pers tahtına çıktı"],
+  "kisa": "MÖ 522'de bir darbeyle tahta çıkan ve imparatorluğu yeniden düzenleyen Ahameniş kralı.",
+  "metin": "Kambyses MÖ 522'de Mısır'dan İran'a dönerken öldü. Yerine kısa süre kardeşi Bardiya (ya da onun kılığına giren Gaumata) geçti; Dareios aynı yıl bir darbeye önderlik edip onu öldürdü ve tahta oturdu. İmparatorluğu yeniden örgütledi ve saltanatının başında zamanının büyük bölümünü bölgesel ayaklanmaları bastırmaya verdi; bunlardan biri Mısır'daydı. Behistun yazıtı bu olayları onun ağzından anlatır. Libya ve Batı Çölü onun ve ardıllarının döneminde önemli ölçüde gelişti; Mısır tapınaklarına büyük kaynak ayırdı. Resmî Ahameniş anıtlarında Kuş (Nubya) da Dareios'tan başlayarak tabi ülkeler listesinde yer alır. Saltanatı MÖ 486'ya kadar sürdü ve ardından I. Kserkses geldi.",
+  "kesinlik": "kesin",
+  "kaynak": "David Klotz, 'Persian Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/04j8t49v",
+  "ic_not": "Kaynak Mısır odaklıdır; İmparatorluğun doğu ve batı seferleri, Persepolis ve ölüm koşulları bu karta alınmadı. Behistun metni ayrıca okunmadı. Gaumata'nın sahte mi gerçek Bardiya mı olduğu kaynakta seçenek olarak bırakılmıştır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-dareios-1",
+  "baslik": "I. Dareios nasıl hatırlandı?",
+  "olay": ["-0521-09-29|Dareios ve altı soylu Gaumata'yı öldürdü; I. Dareios Pers tahtına çıktı"],
+  "kisa": "Mısır'da selefi Kambyses'in kötü şöhretinin karşıtı olarak, dinî hoşgörüsüyle anıldı.",
+  "metin": "Dareios'un Mısır'daki hatırası selefi Kambyses'inkiyle karşıtlık içinde oluştu. Klasik yazarların çoğu Kambyses'i tapınak eşyalarını çalmakla ve yağmayla suçlar; antik dünyanın en kötü şöhretlerinden birini edinmiştir. Mısır rahipleri ise onun dönemini, daha cömert iki hükümdar, Amasis ile I. Dareios arasında tapınak bağışlarının üzücü biçimde kesildiği bir ara olarak hatırladı. David Klotz'a göre Dareios, Kambyses'ten farklı olarak Mısır tapınaklarına önemli kaynak ayırdı ve dinî hoşgörü konusunda olumlu bir ün kazandı. Bu resim Mısır'dan bakıştır: aynı kral tahtını bir darbe ve suikastla almış, saltanatının başında Mısır dahil birçok ayaklanmayı bastırmıştı.",
+  "kesinlik": "tartismali",
+  "kaynak": "David Klotz, 'Persian Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/04j8t49v",
+  "ic_not": "Yunan geleneğindeki Dareios imgesi (Herodotos) bu çalışmada okunmadı; kart yalnız Mısır hatırasını kapsar. Kambyses eleştirisinin kendisi de tartışmalıdır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-husrev-perviz",
+  "baslik": "II. Hüsrev (Pervîz) kimdir?",
+  "olay": ["0590-01-01|II. Hüsrev (Perviz) tahta çıktı", "0628-01-01|II. Hüsrev öldürüldü; Bizans ile barış yapıldı"],
+  "kisa": "Bizans yardımıyla tahtını geri alan, sonra Bizans'ı yıkılmanın eşiğine getiren Sâsânî şahı (590-628).",
+  "metin": "II. Hüsrev 590'da, babası IV. Hürmüz'e karşı iki ayaklanmanın (general Behrâm Çûbîn ve Hüsrev'in dayıları) ortasında tahta çıktı. Behrâm'a yenilip Bizans'a sığındı; İmparator Maurikios'un verdiği orduyla 591 dolaylarında tahtını geri aldı. Sonra dayılarını öldürttü. Maurikios 602'de Phokas tarafından devrilip öldürülünce Bizans'a savaş açtı; Amida, Edessa ve Theodosiopolis gibi şehirleri aldı ve Roma İmparatorluğu'nu neredeyse fethedecek noktaya geldi. İmparator Herakleios karşı saldırıya geçti; 628'de soylular oğlu Şîrûye'yi hapisten çıkarıp şah ilan etti ve Hüsrev öldürüldü. Şîrûye de birkaç ay sonra suikasta uğradı. Uzun savaş iki devleti de tüketti.",
+  "kesinlik": "kesin",
+  "kaynak": "Keenan Baca-Winters, From Rome to Iran: Identity and Xusrō II (doktora tezi, UC Irvine, 2015), giriş; https://escholarship.org/uc/item/1rp8c11b",
+  "ic_not": "Tezin özet ve giriş bölümü okundu, tamamı okunmadı. Tahtın geri alınış yılı okunan bölümde geçmediği için yazılmadı. Iranica maddesi okunmadı (403).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-husrev-perviz",
+  "baslik": "II. Hüsrev (Pervîz) nasıl hatırlandı?",
+  "olay": ["0628-01-01|II. Hüsrev öldürüldü; Bizans ile barış yapıldı"],
+  "kisa": "Bizans yazarları için Tanrı düşmanı; Arap kaynaklarında kusurlarıyla, Fars kaynaklarında erdemleriyle anılır.",
+  "metin": "II. Hüsrev'in hatırası yazanın yerine göre değişir. Savaşı yaşayan Bizans yazarları yalnız olumsuz yanlarını öne çıkardı, onu 'Tanrı düşmanı' saydı; Keenan Baca-Winters'a göre bu tasvirlerin temelinde korku vardı. Ermeni tarihçi Sebeos'a atfedilen eser onu kibirli ve dine küfreden bir hükümdar olarak çizer (Bizans için de olumlu söz etmez). İmparatorluğundaki Hristiyanlar, başpatriklerini seçmelerine izin vermediği için onu kötü gösterir; yazar aynı kaynaklarda Hristiyanları gözettiğine dair izler de bulur. İslâm döneminde Arap yazarlar kusurlarını, Fars yazarlar iyi niteliklerini vurguladı; iki taraf İran'ın fethinden sonra meşruiyet yarışındaydı. Baca-Winters onu büyük hayaller kurmaya cüret eden, güçlü iradeli bir adam olarak yorumlar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Keenan Baca-Winters, From Rome to Iran: Identity and Xusrō II (doktora tezi, UC Irvine, 2015), özet; https://escholarship.org/uc/item/1rp8c11b",
+  "ic_not": "Birincil metinler (Sebeos, Taberî, Firdevsî, Bizans kronikleri) doğrudan okunmadı; tez yazarının değerlendirmesidir. 'Patrik seçimi' ifadesi özetteki 'ruler' sözcüğünün kilise başı olarak yorumudur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sah-ismail",
+  "baslik": "Şah İsmail kimdir?",
+  "olay": ["1524-05-23|Şah İsmail öldü, I. Tahmasb tahta çıktı"],
+  "kisa": "Çocuk yaşta Safevî tarikatının başına geçen, On İki İmam Şiiliğine dayalı Safevî Devleti'ni kuran şah.",
+  "metin": "Şah İsmail Temmuz 1487'de Erdebil'de doğdu. Dedesi Cüneyd, babası Haydar ve ağabeyi Ali öldürülünce çok küçük yaşta Safeviyye tarikatının başına geçirildi; 13-14 yaşlarındayken On İki İmam Şiiliğine dayalı Safevî Devleti'ni kurdu. Kızılbaş oymakları, Tacik bürokratlar ve Arap ulema arasında denge gözetti. 1514 Çaldıran Savaşı'na kadar İran coğrafyasının neredeyse tamamını egemenliğine aldı. Çaldıran'dan sonra kendisi sefere çıkmadı; sorunlar için Kızılbaş reislerini gönderdi, vaktini av ve eğlenceyle geçirdi. 1524'te Tebriz yolunda hastalandı; aşırı içkinin iç organlarını tahrip etmesi sonucu 23 Mayıs 1524'te Sayın Gediği yakınındaki Mankutay'da 37 yaşında öldü ve Erdebil'deki Safiyüddin Türbesi'ne gömüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Şefaattin Deniz, 'Safevî Devleti'nin Kurucusu Şah İsmail'in Ölümü', Türkiyat Mecmuası 33/2 (2023), 753-779, https://doi.org/10.26650/iuturkiyat.1382066",
+  "ic_not": "Makalenin özeti ve sonuç bölümü okundu. Atlasın kişi kaydı ölüm yerini 'Tebriz' yazıyor; Deniz, Farsça ana kaynaklara dayanarak Mankutay (Sayın Gediği) der.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sah-ismail",
+  "baslik": "Şah İsmail nasıl hatırlandı?",
+  "olay": ["1524-05-23|Şah İsmail öldü, I. Tahmasb tahta çıktı"],
+  "kisa": "Müritlerince neredeyse ilahî sayıldı; Çaldıran yenilgisi bu haleyi ciddi biçimde sarstı.",
+  "metin": "Şah İsmail zamanında İran'a gelen İtalyanlar, Tanrı gibi saygı gören bir şahın büyüsünü fark etti; Avrupalılara göre Kızılbaş askerleri efendileri için ölmeye, zırhsız savaşa atılmaya hazırdı. Rudi Matthee'ye göre Safevî şahı hem tarikatın başı hem de kutsal kabul edilen bir bedene sahip hükümdardı. 1514'te Osmanlılara karşı Çaldıran yenilgisi İsmail'in ilahî halesini ciddi biçimde şüpheye düşürdü; beklenen Mehdî zuhuru gerçekleşmeyince mesihçi vurgu yerini giderek karmaşıklaşan bir devleti yönetme ihtiyacına bıraktı. Modern araştırmada Şefaattin Deniz onun kurduğu mezhep düzeninin bugüne kadar sürdüğünü, Çaldıran sonrasında ise derin bir bunalım içinde olduğunu yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Rudi Matthee, 'Shah ʿAbbās I: The Myth, the Monarch, and the Man', Iranian Studies 58 (2025), doi:10.1017/irn.2025.1; Ş. Deniz, Türkiyat Mecmuası 33/2 (2023), sonuç",
+  "ic_not": "Avrupalı gözlemler (Angiolello vb.) Matthee'nin aktarımıdır; Osmanlı kroniklerindeki yergi ayrı kartta (tartisma-safevi-1501-...) işlendiğinden tekrarlanmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sah-abbas-1",
+  "baslik": "Şah I. Abbas kimdir?",
+  "olay": ["1587-10-01|I. Şah Abbas tahta çıktı", "1629-01-19|Şah Abbas öldü"],
+  "kisa": "Yaklaşık kırk yıl hüküm süren, İsfahan'ı başkent yapan beşinci Safevî şahı.",
+  "metin": "I. Abbas, Safevî hanedanının beşinci şahıdır ve Ocak 1629'daki ölümüne kadar yaklaşık kırk yıl hüküm sürdü. Seleflerinin Osmanlılara kaptırdığı toprakların çoğunu geri aldı. İsfahan'ı başkent ilan edip yeni bir şehir merkeziyle donattı; şehri Hindistan ile Osmanlı arasında kara ve deniz ticaretinin düğümü yaptı. Bender Abbas limanını kurarak okyanus ticaretine kapı açtı. İsfahan'a yerleştirdiği Ermenilere (Yeni Culfa) ham ipek tekeli verdi; İngiliz ve Hollanda Doğu Hindistan şirketlerine ticaret merkezi hakkı tanıdı. Halktan kişiler ve yabancı elçilerle rahatça sohbet etmesiyle tanınır. Ama şiddeti de iktidarının parçasıydı: oğlu İmam Kulu Mirza'nın gözlerine mil çektirdi.",
+  "kesinlik": "kesin",
+  "kaynak": "Rudi Matthee, 'Shah ʿAbbās I: The Myth, the Monarch, and the Man', Iranian Studies 58 (2025), 214-234, doi:10.1017/irn.2025.1; R. Matthee, JRAS 2023, doi:10.1017/S1356186322000694 (giriş)",
+  "ic_not": "Matthee tahta çıkış yılını 1588 verir (IrS), aynı yazar JRAS 2023'te 'r. 1587-1629' yazar; atlas maddesi Ekim 1587. Gün kaynakta okunmadığından metne yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sah-abbas-1",
+  "baslik": "Şah I. Abbas nasıl hatırlandı?",
+  "olay": ["1629-01-19|Şah Abbas öldü"],
+  "kisa": "'Büyük' Abbas imgesi: Avrupalılara göre imparatorluk kurucusu, Fars vakayinamelerine göre gazi savaşçı.",
+  "metin": "Abbas, İran tarihinin en büyük hükümdarlarından sayılır. İngiliz Anthony Sherley onu 'bilge, yiğit, cömert, ölçülü, merhametli' diye övdü, ama 'genel sevgi ve korkunç dehşet' ile yönettiğini de ekledi. Rudi Matthee'ye göre Avrupalılar onu öncelikle bir imparatorluk kurucusu, halkına yakın bir Rönesans prensi olarak anlattı; Farsça kaynaklar ise at üstündeki savaşçıyı, kâfir ve sapkınlara karşı acımasız gaziyi yüceltti. İki taraf da şiddeti gizlemedi: Avrupalılar bunu iktidarın talihsiz yan ürünü saydı; İskender Bey Münşî ise korku salmayı iyi devlet yönetiminin gereği, şahın erdemlerinden biri diye sundu. Matthee, sevilen hükümdar imgesinin iyiliğinin hatırası şiddetininkinden ağır bastığı için sürdüğünü savunur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Rudi Matthee, 'Shah ʿAbbās I: The Myth, the Monarch, and the Man', Iranian Studies 58 (2025), 214-234, doi:10.1017/irn.2025.1",
+  "ic_not": "Sherley ve İskender Bey Münşî sözleri Matthee'nin aktarımıdır; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nadir-sah",
+  "baslik": "Nadir Şah kimdir?",
+  "olay": ["1736-03-08|Nadir Şah, kendini şah ilan etti — Afşar Devleti kuruldu", "1747-06-20|Nadir Şah suikastla öldürüldü"],
+  "kisa": "Safevî çöküşünün kargaşasında yükselip 1736'da şah olan, Delhi'ye kadar sefer yapan savaşçı hükümdar.",
+  "metin": "Nadir, Safevî devletinin 1722'de Afgan isyancılar eliyle çökmesinin ardından gelen kargaşada yükseldi. 1729'da İsfahan'ı Afganlardan aldı ve İran platosunu yabancı işgalcilerden temizledi. 1736'da Mugan ovasında toplanan ileri gelenlerin önünde taç giydi. 1739'da Karnal'da Babürlü hükümdarı Muhammed Şah'ı yendi ve Delhi'yi yağmaladı; Hindistan'dan getirdiği servet sayesinde ülkesinde bir yıllık vergi affı ilan edebildi, yine de halkını malî yıkıma sürükledi. Saltanatının sonlarına doğru zulmü arttı; oğlu Rıza Kulu'nun gözlerine mil çektirdi. 1747'de suikastla öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Rudi Matthee, 'The wrath of God or national hero? Nader Shah in European and Iranian historiography', Journal of the Royal Asiatic Society (2023), doi:10.1017/S1356186322000694",
+  "ic_not": "Gün ve ay okunan bölümlerde geçmiyor; madde günleri atlasındır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nadir-sah",
+  "baslik": "Nadir Şah nasıl hatırlandı?",
+  "olay": ["1747-06-20|Nadir Şah suikastla öldürüldü"],
+  "kisa": "Yarı millî kahraman, yarı acımasız savaş ağası: Avrupa'da kurtarıcı, sonra zalim; İran'da 'İran'ın Napoléon'u'.",
+  "metin": "Nadir daha tahta çıkmadan Avrupa basınında ülkesini kurtaracak yiğit olarak anıldı; 1739 Delhi yağmasından sonra bambaşka bir Nadir imgesi yayıldı. İngiliz tüccar Jonas Hanway onu hırs ve gaddarlıkla hareket eden bir gaspçı diye çizdi. Çevresindeki vakanüvisler ise soyunu ve askerî erdemini övdü, zulmünü görmezden geldi ya da kurbanları suçladı. Tarihçi Abbas İkbal'e göre Hindistan seferine kadar ülkesine iyi hizmet etti, sonra zulüm ve açgözlülük ağır bastı; Rıza Şah döneminde güçlü ve birleştirici asker olarak yüceltildi. Matthee'ye göre bugünün İranlıları onu ülkeyi yeniden canlandıran, işgali bitiren hükümdar diye beğenir; ama gaddarlığı ve yayılmacılığı onu sıkıntılı bir millî kahraman yapar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Rudi Matthee, 'The wrath of God or national hero? Nader Shah in European and Iranian historiography', JRAS (2023), doi:10.1017/S1356186322000694",
+  "ic_not": "Hanway, vakanüvisler ve Abbas İkbal hükümleri Matthee'nin aktarımıdır; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ }
+];
