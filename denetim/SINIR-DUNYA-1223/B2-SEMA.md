@@ -27,8 +27,11 @@ makinelerde. Bu dosya dört makinenin AYNI kolonla yazması içindir. Tek kural 
   Osmanlı, Müttefik/öteki idare `isg:`; `d:` Lozan imzası 24.07.1923, yürürlük 06.08.1924 `ic_not`ta
   (Emre kararı, MACAIR aktarımı 23.12; KASA ekranında teyit bekleniyor). Yama EMRELIC'te; Osmanlı
   çekirdeği olduğu için kapıdan önce harita ölçümü yapılır.
-- §151 (antlaşmasız fetih) yorumu: MACAIR'in metni; Emre teyidi bekleniyor. Teyitsiz satır "kural-bekliyor"
-  diye işaretlenir, veri yazılmaz.
+- **§151 (antlaşmasız fetih/ilhak) — KARAR** (Emre 23.12, kapsam MACAIR 23.12; VERI-YAPISI §151 "İKİ
+  KATMAN"): **07.01.1932 (Stimson) sonrası** sahiplik yalnız antlaşma, rıza ya da uluslararası genel kabulle
+  değişir; tanınmayan işgal/ilhak her yerde `isg:` (sahip değişmez). **1932 öncesi** tahrir/idare ölçütü
+  sürer. Bu nedenle "kural-bekliyor §151" satırları bu ölçütle kapanır: 1932 sonrası tanınmayan ilhakta
+  UYUMLU = d: değişmemiş + `isg:` var. Baltık 1940 "d: SSCB" kararı GERİ ÇEKİLDİ (1991'e dek SSCB `isg:`).
 
 ## Evren: ortak toplayıcı
 `py -I denetim/SINIR-DUNYA-1223/B2-toplayici.py` (güncel `origin/main`den açılmış worktree'de).
