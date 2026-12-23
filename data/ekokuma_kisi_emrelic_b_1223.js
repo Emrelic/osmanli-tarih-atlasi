@@ -929,5 +929,335 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kaynak": "Abdullah Namlı, 'Yezîd'in Halifeliğinin Meşrûiyeti Meselesi', Recep Tayyip Erdoğan Üniversitesi İlahiyat Fakültesi Dergisi 16 (2019), 521-547, doi:10.32950/rteuifd.603328",
   "ic_not": "Namlı'nın kendi yargısı metinde ona atfedilmiştir.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-adududdevle",
+  "baslik": "Adudüddevle kimdir?",
+  "olay": [
+   "0949-07-01|İmâdüddevle Ali öldü; Adudüddevle Fars hâkimi olarak amcasının yerine geçti",
+   "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
+   "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
+  ],
+  "kisa": "Fars'tan Irak'a uzanan hâkimiyet kuran, hastane ve kütüphaneleriyle anılan Büveyhî emîri.",
+  "metin": "Adudüddevle, Büveyhî hanedanının öne çıkan hükümdarıdır. 949'da amcası İmâdüddevle'nin ölümüyle Fars'ın başına geçti; 977'de Bağdat'ta Bahtiyâr'ı bertaraf ederek Irak'a da hâkim oldu. Kendi topraklarındaki Şîraz, Rey ve İsfahan gibi şehirlerin siyasî, toplumsal ve kültürel hayatını geliştirmeye çalıştı, kara ve su ticaret yollarına önem verdi. Bağdat'ta kendi adıyla anılan büyük hastaneyi, Şîraz'da bir kütüphane kurdurdu. 983'te Bağdat'ta öldü; Büveyhî birliği sonrasında çözülmeye başladı.",
+  "kesinlik": "kesin",
+  "kaynak": "Muhammed Uç (çev.), 'Büveyhîler Dönemi İlim ve Tıp Merkezlerinin Gelişiminde Vakıfların Rolü ve Âkıbetleri', AKİF 51/2 (2021), 212-228, doi:10.51121/akif.2021.9",
+  "ic_not": "Makale bir çeviridir (özgün yazar adı okunan bölümde seçilemedi). Özet, giriş, kütüphane/hastane ve sonuç bölümleri okundu. Fars, Irak ve ölüm günleri atlas maddelerindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-adududdevle",
+  "baslik": "Adudüddevle'nin vakıf ve ilim mirası",
+  "olay": [
+   "0949-07-01|İmâdüddevle Ali öldü; Adudüddevle Fars hâkimi olarak amcasının yerine geçti",
+   "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
+   "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
+  ],
+  "kisa": "Hastanesi ve kütüphanesi sonraki yüzyıllarda da örnek gösterildi.",
+  "metin": "Adudüddevle'nin adı, askerî fetihler kadar kurduğu kurumlarla da yaşadı. Büveyhî döneminde ilmî ve tıbbî vakıflar onun zamanında doruğa ulaştı. Bağdat'taki Adudî Hastanesi, kendi döneminde kurulan en büyük ve en önemli hastaneydi; iktidarı sona erdikten sonra Bağdat'ta birçok hastane yapıldıysa da makaleye göre hiçbiri donanım ve hizmet bakımından ona yetişemedi. Şîraz'daki kütüphanesi ayrı bölümlere ve fihriste sahipti; coğrafyacı Makdisî kitaplarını yazarken ondan yararlandı.",
+  "kesinlik": "kesin",
+  "kaynak": "Muhammed Uç (çev.), 'Büveyhîler Dönemi İlim ve Tıp Merkezlerinin Gelişiminde Vakıfların Rolü ve Âkıbetleri', AKİF 51/2 (2021), 212-228, doi:10.51121/akif.2021.9",
+  "ic_not": "Kurumlara dair bölümler okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nasir-lidinillah",
+  "baslik": "Halife Nâsır-Lidînillâh kimdir?",
+  "olay": [
+   "1180-03-30|Nâsır-Lidînillâh halife oldu; Abbâsî hilâfetinin ihya dönemi başladı"
+  ],
+  "kisa": "Yaklaşık kırk yedi yıl halifelik yapan ve hilâfeti yeniden siyasî güç kılmaya çalışan Abbâsî.",
+  "metin": "Nâsır-Lidînillâh (575-622/1180-1225), babası Müstazî'nin ölümü üzerine henüz 22 yaşında halife oldu ve yaklaşık kırk yedi yıl makamda kalarak Abbâsîlerin en uzun süre hüküm süren halifesi oldu. Tahta çıktığında Büyük Selçuklu Devleti tarih sahnesinden çekilmişti. Sultanların vesayetindeki halifeliği, sultanları kendi etkisine alan bir güce dönüştürmeye çalıştı. Sûfî çevreler ve fütüvvetle ilişkiyi bu stratejinin parçası yaptı; Irak'ta Şiîlerin konumunu güçlendirip Hanbelîlerin etkisini azalttı.",
+  "kesinlik": "kesin",
+  "kaynak": "Abdulkadir Turan, 'Abbâsî Halifesi Nâsır-Lidînillâh'ın İktidarında Sûfî Çevrelerin Yeri', İslami İlimler Dergisi 41 (Kasım 2025), 331-349, doi:10.34082/islamiilimler.1722116",
+  "ic_not": "Özet, giriş ve sonuç bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nasir-lidinillah",
+  "baslik": "Nâsır'ın siyaseti nasıl okundu?",
+  "olay": [
+   "1180-03-30|Nâsır-Lidînillâh halife oldu; Abbâsî hilâfetinin ihya dönemi başladı"
+  ],
+  "kisa": "Bir mezhep tercihi değil, iktidar stratejisi olarak yorumlanıyor.",
+  "metin": "Nâsır Irak'ta Şiîlerin yönetimdeki ve toplumdaki konumunu güçlendirdi. Abdulkadir Turan, buna rağmen Nâsır'ın ne Şiî olduğunu ne de halifeliği Şiîleştirmeyi amaçladığını savunur. Ona göre halife, muhalif ya da endişe veren unsurları devlet hizmetinde birleştirerek halifenin önderliğinde ortak hedeflere yöneltmek istedi. Şiîleri iktidar ortağı yaparak protestolarını dindirmeyi ve İran'da Hârizmşahlara karşı müttefik kazanmayı amaçlamış olmalıdır. Dışarıda Eyyûbîler ve Anadolu Selçukluları nezdinde halifeliğin saygınlığını sûfî-fakih çevreler aracılığıyla artırmaya çalıştı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Abdulkadir Turan, 'Abbâsî Halifesi Nâsır-Lidînillâh'ın İktidarında Sûfî Çevrelerin Yeri', İslami İlimler Dergisi 41 (Kasım 2025), 331-349, doi:10.34082/islamiilimler.1722116",
+  "ic_not": "Turan'ın yorumudur; İbnü'l-Esîr'in ayrı değerlendirmesi bu okumada alıntılanmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-olcaytu",
+  "baslik": "Olcaytu kimdir?",
+  "olay": [
+   "1304-07-19|Olcaytu İlhanlı tahtına oturdu",
+   "1309-01-01|Olcaytu Şiî mezhebini benimsedi",
+   "1316-12-13|Olcaytu öldü — Ebû Said Bahadır Han çocuk yaşta tahta çıktı"
+  ],
+  "kisa": "Budist büyüyüp Hristiyan vaftizi, Sünnîlik ve Şiîlik aşamalarından geçen İlhanlı hükümdarı.",
+  "metin": "Olcaytu (hükümdarlığı 1304-1316) Argun'un oğlu, Hülâgû'nun torunlarındandır. Hanifi Şahin'e göre yedi yaşına kadar Budist yaşadı; sonra Hristiyan annesi onu Nikolay adıyla vaftiz ettirdi. Annesinin ölümüne kadar Hristiyan kaldı, ardından Müslüman eşinin teşvikiyle 694/1295'te Hanefî mezhebini benimseyerek Müslüman oldu. 709/1309'da Şiîliğe geçti; hutbe ve ezanda buna göre değişiklikler emretti. Bu, Şiîliğin ilk kez devletin resmî mezhebi olmasıydı. 1316'da öldü; yerine çocuk yaştaki oğlu Ebû Said geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Hanifi Şahin, 'Sebep ve Sonuçları Bakımından Olcaytu Sultan'ın Şiîliği', Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 64 (2012), 115 vd.",
+  "ic_not": "Özet, giriş ve Şiîliğe geçiş bölümleri okundu. Ölüm ve ardıl bilgisi atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-olcaytu",
+  "baslik": "Olcaytu'nun Şiîliğe geçişi nasıl anlatıldı?",
+  "olay": [
+   "1304-07-19|Olcaytu İlhanlı tahtına oturdu",
+   "1309-01-01|Olcaytu Şiî mezhebini benimsedi",
+   "1316-12-13|Olcaytu öldü — Ebû Said Bahadır Han çocuk yaşta tahta çıktı"
+  ],
+  "kisa": "Kimi rivayette bir âlimin ikna gücü, kimi rivayette bir boşama fetvası.",
+  "metin": "Olcaytu'nun mezhep değiştirmesi için kaynaklar farklı hikâyeler aktarır. İbn Battûta'ya göre Allâme Hillî ona Şiîliği anlattı; miras yoluyla geçen hükümdarlık fikri Moğol töresine de yakındı. Bir başka anlatı, hükümdarın eşini boşaması üzerine Sünnî âlimlerin geri dönüşü hülleye bağladığını, Hillî'nin ise bu boşamayı geçersiz saydığını söyler. Modern yazar Hanifi Şahin tek nedenle açıklamaya karşıdır. Değişikliklere Bağdat, Şîraz ve İsfahan gibi Sünnî şehirlerde direnildi.",
+  "kesinlik": "tartismali",
+  "kaynak": "Hanifi Şahin, 'Sebep ve Sonuçları Bakımından Olcaytu Sultan'ın Şiîliği', Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 64 (2012), 115 vd.",
+  "ic_not": "Rivayetler makalenin aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nasiruddin-sah",
+  "baslik": "Nâsırüddin Şah kimdir?",
+  "olay": [
+   "1848-09-05|Nâsırüddin Şah tahta çıktı",
+   "1896-05-01|Nâsırüddin Şah suikastla öldürüldü"
+  ],
+  "kisa": "On altı yaşında tahta çıkıp yaklaşık elli yıl hüküm süren Kaçar şahı.",
+  "metin": "Nâsırüddin Şah, babası Muhammed Şah öldüğünde Tebriz'de 16 yaşında bir veliahttı ve 1848'de Kaçar tahtına çıktı. İlk sadrazamı Mirza Taki Han, yani Emir Kebir reformlara girişti; şah sonradan cellatlarını Kâşân'a göndererek onu hamamda öldürttü. Döneminde Babîlere karşı sert bir baskı yürütüldü. İngiltere ve Rusya karşısında edilgen kalarak bu devletlere siyasî ve ekonomik ayrıcalıklar verdi. 1896'da, iktidarının ellinci yılını kutlamaya hazırlanırken Mirza Rıza Kirmanî'nin açtığı ateşle öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Özcan Aslan, 'Acem Tahtında 50 Yıl: Nasıreddin Şah Kaçar'ın İktidar Sırları', Alınteri Sosyal Bilimler Dergisi 7/2 (2023), 155-167, doi:10.30913/alinterisosbil.1393208",
+  "ic_not": "Özet, giriş, Emir Kebir ve sonuç bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nasiruddin-sah",
+  "baslik": "Elli yıllık saltanatın sırrı: yetenek mi, talih mi?",
+  "olay": [
+   "1848-09-05|Nâsırüddin Şah tahta çıktı",
+   "1896-05-01|Nâsırüddin Şah suikastla öldürüldü"
+  ],
+  "kisa": "Bir değerlendirmeye göre şahın asıl dayanağı koşulların lehine dönmesiydi.",
+  "metin": "Nâsırüddin Şah'ın uzun saltanatı bir soru doğurmuştur: bunca iç ve dış bunalıma rağmen neden devrilmedi? Özcan Aslan, şahın iktidarda kalmak için gereken güç ve stratejik akla sahip olmadığını, buna karşın talihin ondan yana olduğunu savunur. Genç yaşta rakipsiz tahta çıkması, onu kollayan güçlü annesi, ilk yıllarda Emir Kebir gibi yetenekli bir sadrazam, örgütlü bir toplumsal muhalefetin bulunmayışı ve İngiltere ile Rusya'ya boyun eğen siyaseti bu talihin parçalarıdır. Aslan, onu çağdaşı II. Abdülhamid ile de karşılaştırır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Özcan Aslan, 'Acem Tahtında 50 Yıl: Nasıreddin Şah Kaçar'ın İktidar Sırları', Alınteri Sosyal Bilimler Dergisi 7/2 (2023), 155-167, doi:10.30913/alinterisosbil.1393208",
+  "ic_not": "Aslan'ın yorumudur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mehdi-abbasi",
+  "baslik": "Halife Mehdî kimdir?",
+  "olay": [
+   "0775-10-07|Mansûr hac yolunda öldü; Mehdî Bağdat'ta halife oldu",
+   "0785-08-04|Mehdî öldü; oğlu Hâdî halife oldu"
+  ],
+  "kisa": "Babasından dolu hazine devralan ve zındıklara karşı resmî bir mücadele başlatan Abbâsî.",
+  "metin": "Mehdî (158-169/775-785), halife Mansûr'un oğludur. Halife olmadan önce on yıl kadar Horasan valiliği yaptı; 158/775'te 32 yaşında, Bağdat'ta hiçbir muhalefetle karşılaşmadan tahta oturdu ve babasından güçlü bir iktidar ile dolu bir hazine devraldı. Dönemi en çok zındık denilen kesimlere karşı mücadelesiyle anılır: bunları izlemek için bir daire (Dîvânü'z-zenâdıka) kuruldu, yakalananlar öldürüldü, bir yandan da âlimlere reddiyeler yazdırıldı. 785'te öldü; yerine oğlu Hâdî geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Eyyüp Tanrıverdi, 'Abbâsîlerin Kültürel Politikası Açısından Mehdî'nin Zındıklık Mücadelesi', İstem 6/12 (2008), 105 vd.",
+  "ic_not": "Özet, giriş, zındıklıkla mücadele ve sonuç bölümleri okundu. Ardıl bilgisi atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mehdi-abbasi",
+  "baslik": "Zındık avcısı Mehdî imajı",
+  "olay": [
+   "0775-10-07|Mansûr hac yolunda öldü; Mehdî Bağdat'ta halife oldu",
+   "0785-08-04|Mehdî öldü; oğlu Hâdî halife oldu"
+  ],
+  "kisa": "Övenler kötüleri cezalandıran dedi; 'zındık' etiketi ise muhalifleri de içine aldı.",
+  "metin": "Mehdî'nin adı zındıklık karşıtlığıyla özdeşleşti. Sonradan bu suçlamayla ölüme mahkûm edilecek olan şair Beşşâr b. Bürd bile onu kötüleri cezalandıran bir hükümdar diye övmüştü. Geleneksel anlatı, mücadeleyi halifenin gördüğü bir rüyayla gerekçelendirir. Tanrıverdi ise bu rüyayı bir ikna yöntemi olarak okur ve zındık kavramının düalistlerin yanında dine ve toplum kurallarına kayıtsız kimseleri ve yönetime muhalifleri de kapsar hale geldiğini, dinî ve siyasî suçlamaların birbirine karıştığını savunur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Eyyüp Tanrıverdi, 'Abbâsîlerin Kültürel Politikası Açısından Mehdî'nin Zındıklık Mücadelesi', İstem 6/12 (2008), 105 vd.",
+  "ic_not": "Tanrıverdi'nin yorumudur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-alaeddin-muhammed",
+  "baslik": "Hârizmşah Alâeddin Muhammed kimdir?",
+  "olay": [
+   "1200-08-03|Alâeddin Muhammed Gürgenç'te hârizmşah ilân edildi",
+   "1220-12-01|Alâeddin Muhammed Âbeskûn adalarından birinde öldü; Celâleddin veliaht tayin edildi"
+  ],
+  "kisa": "Devletini zirveye taşıyan, sonra Moğol istilası karşısında çöküşe sürüklenen hârizmşah.",
+  "metin": "Alâeddin Muhammed (1200-1220), babası Tekiş'ten sonra Hârizmşah oldu. İlk yıllarında yeğeninin isyanını bastırdı, Gurlular ve Karahıtaylarla savaştı. Karahıtaylar ve Gurlular gibi güçlü rakipleri ortadan kaldırarak Horasan ve Mâverâünnehir'in hâkimi oldu; devlet gücünün doruğuna onun zamanında ulaştı. 1218'de Otrar faciası Moğollarla ilişkiyi kopma noktasına getirdi; ardından gelen istilada devlet çöktü. 1220'de Âbeskûn adalarından birinde öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Mustafa Köksal, 'Harezmşah-Moğol İlişkilerinin Bozulması ve Sonrasında Harezmşahların Moğol Saldırılarına Karşı Gösterdiği Önemli Bir Direniş: Hocend Savunması ve Timur Melik', Van Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 63 (2024)",
+  "ic_not": "Özet, giriş, Alâeddin dönemi ve sonuç bölümleri okundu. Ölüm yeri ve günü atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-alaeddin-muhammed",
+  "baslik": "Alâeddin Muhammed'in sorumluluğu",
+  "olay": [
+   "1200-08-03|Alâeddin Muhammed Gürgenç'te hârizmşah ilân edildi",
+   "1220-12-01|Alâeddin Muhammed Âbeskûn adalarından birinde öldü; Celâleddin veliaht tayin edildi"
+  ],
+  "kisa": "Kazandığı zaferlerden çok Moğollar karşısındaki tutumu konuşuldu.",
+  "metin": "Alâeddin Muhammed'in hatırası iki uca bölünür: devleti doruğa taşıyan fatih ve yıkılışa yol açan hükümdar. Mustafa Köksal'a göre Moğollarla ilişkiler onun olumsuz tavırları yüzünden bozuldu; Cengiz Han başlangıçta anlaşmayı bozmak istemedi, Otrar olayından sonra yanlış savaş stratejileri hem devletin yıkılmasına hem de ağır tahribata yol açtı. Kaynaklar onun şahsî macerasında bile ayrışır: Karahıtaylara yenildiği bir savaşta Cüveynî onun düşman askeri kılığında kurtulduğunu yazar; İbnü'l-Esîr ise esir düştüğünü ve bir adamının kölesi gibi davranarak kaçtığını anlatır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Mustafa Köksal, 'Harezmşah-Moğol İlişkilerinin Bozulması ve Sonrasında Harezmşahların Moğol Saldırılarına Karşı Gösterdiği Önemli Bir Direniş: Hocend Savunması ve Timur Melik', Van Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 63 (2024)",
+  "ic_not": "Köksal'ın yargısı ona atfedildi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sahruh",
+  "baslik": "Şâhruh kimdir?",
+  "olay": [
+   "1409-01-01|Şahruh Herat'ı başşehir yaptı — Timurlu \"altın çağı\"",
+   "1447-03-12|Şahruh'un ölümü — Timurlu toprakları parçalandı"
+  ],
+  "kisa": "Başkenti Semerkant'tan Herat'a taşıyan ve şehri ilim merkezine çeviren Timurlu hükümdarı.",
+  "metin": "Şâhruh, Emîr Timur'un oğludur; babasının sağlığında Herat'ın idaresinde görevlendirilmişti. Timur'un ölümünden sonra başa geçti, Herat'ı Semerkant'ın gölgesinden çıkararak devletin yeni başkenti yaptı. Uzun iktidarında şehir bilim ve sanat merkezine dönüştü: âlim, şair ve sanatkârları çağırıp destekledi, birçok eser bulunan kütüphaneler kurdu. 1447'de öldü; ölümünden sonra Timurlu toprakları parçalandı.",
+  "kesinlik": "kesin",
+  "kaynak": "Yusuf Ziya Söylemez, 'Horasan'ın İncisi Herât'ta Timurlular Döneminde İlmi Faaliyetler Üzerine Bir Değerlendirme', Genel Türk Tarihi Araştırmaları Dergisi, Prof. Dr. Eşref Buharalı Özel Sayısı (2024), 205-218, doi:10.53718/gttad.1476535",
+  "ic_not": "Özet, giriş, Şahruh dönemi ve sonuç bölümleri okundu. Ölüm sonrası parçalanma atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sahruh",
+  "baslik": "Sarayın gözünden Şâhruh",
+  "olay": [
+   "1409-01-01|Şahruh Herat'ı başşehir yaptı — Timurlu \"altın çağı\"",
+   "1447-03-12|Şahruh'un ölümü — Timurlu toprakları parçalandı"
+  ],
+  "kisa": "Onu 'asrın yenileyicisi' diye anan saray tarihçisi ve kitap isteyen hükümdar.",
+  "metin": "Şâhruh'un hatırası büyük ölçüde Herat'ın parlak ilim hayatıyla kuruldu. Ölümüne dek sarayında bulunan tarihçi Abdürrezzak Semerkandî onu asrın müceddidi, yani yenileyicisi olarak niteledi; bu, hükümdarın kendi çevresinden gelen bir övgüdür. Kitap ilgisi somut bir örnekle anılır: 1428'de Memlük Sultanı Barsbay'dan, İbn Hacer'in Buhârî şerhi ile Makrîzî'nin Sülûk'u da içinde beş nadir eser istedi; sultan bunları kopyalatıp gönderdi.",
+  "kesinlik": "kesin",
+  "kaynak": "Yusuf Ziya Söylemez, 'Horasan'ın İncisi Herât'ta Timurlular Döneminde İlmi Faaliyetler Üzerine Bir Değerlendirme', Genel Türk Tarihi Araştırmaları Dergisi, Prof. Dr. Eşref Buharalı Özel Sayısı (2024), 205-218, doi:10.53718/gttad.1476535",
+  "ic_not": "Abdürrezzak'ın nitelemesi makalenin aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sanherib",
+  "baslik": "Sanherib kimdir?",
+  "olay": [
+   "-0704-01-01|Sanherib tahta çıktı (MÖ 705-681); Ninova tekrar başkent yapıldı ve genişletildi"
+  ],
+  "kisa": "Babası savaşta ölünce tahta geçen, ordusunu en az on kez bizzat yöneten Asur kralı.",
+  "metin": "Sanherib (saltanatı MÖ 704-681), Yeni Asur kralı II. Sargon'un hayattaki en büyük oğlu ve atanmış veliahtıydı. Sargon 705'te savaşta öldürülüp cesedi bulunamayınca tahta çıktı. Babası ona daha önce askerî ve idarî görevler vermişti. Yirmi dört yıllık saltanatında orduyu en az on kez bizzat sefere çıkardı; Asur, Ninova ve Tarbisu başta olmak üzere birçok şehirde büyük imar işleri yaptırdı.",
+  "kesinlik": "kesin",
+  "kaynak": "A. Kirk Grayson – Jamie Novotny, 'Introduction', RINAP 3 (Sennacherib); https://oracc.museum.upenn.edu/rinap/rinap3/rinap31introduction/",
+  "ic_not": "Giriş sayfası özetlenerek okundu. 'Ninova tekrar başkent' atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sanherib",
+  "baslik": "Sanherib nasıl hatırlandı?",
+  "olay": [
+   "-0704-01-01|Sanherib tahta çıktı (MÖ 705-681); Ninova tekrar başkent yapıldı ve genişletildi"
+  ],
+  "kisa": "Kudüs kuşatması ve Babil'in yıkılışıyla anıldı.",
+  "metin": "Sanherib'in adı ölümünden çok sonra da unutulmadı. Grayson ve Novotny'ye göre özellikle Yahuda'nın başkenti Kudüs'ü kuşatmasıyla, İncil anlatıları sayesinde, ve Babil'i tapınaklarıyla birlikte yıkmasıyla hatırlandı. On dokuzuncu yüzyılın ortasında Asur harabelerinin Avrupalılarca araştırılması ona olan ilgiyi yeniden canlandırdı. Yani bugün bilinen Sanherib hem dinî geleneğin hem de kendi yazıtlarını ortaya çıkaran arkeolojinin figürüdür.",
+  "kesinlik": "kesin",
+  "kaynak": "A. Kirk Grayson – Jamie Novotny, 'Introduction', RINAP 3 (Sennacherib); https://oracc.museum.upenn.edu/rinap/rinap3/rinap31introduction/",
+  "ic_not": "Giriş sayfasının anı/miras bölümü.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-tiglat-pileser-3",
+  "baslik": "III. Tiglat-Pileser kimdir?",
+  "olay": [
+   "-0744-01-01|III. Tiglat-Pileser tahta çıktı; Asur eyalet sistemi kuruldu"
+  ],
+  "kisa": "Asur'u yeniden bölgenin egemen gücü yapan ve toplu sürgünleri sistemli kullanan kral.",
+  "metin": "III. Tiglat-Pileser on sekiz yıl hüküm sürdü ve 727 sonlarında öldü; yerine oğlu V. Şalmaneser geçti. Bu dönemde eski Yakın Doğu'nun siyasî haritası yeniden çizildi, Asur yeniden bölgenin egemen gücü oldu. Urartu ordusunu bozguna uğrattı, Kuzey Suriye'deki Arpad'ı alıp ülkesine kattı. Fethedilen ülkeler Asur eyaletlerine dönüştürüldü ve büyük ölçekli iki yönlü sürgünler yeni bir siyaset oldu. Saltanatının sonlarında Babil'i fethedip 'Babil kralı' unvanını aldı ve Akitu bayramına katıldı.",
+  "kesinlik": "kesin",
+  "kaynak": "Hayim Tadmor – Shigeo Yamada, 'Introduction', RINAP 1 (Tiglath-pileser III ve Shalmaneser V); https://oracc.museum.upenn.edu/rinap/rinap1/rinap1introduction/",
+  "ic_not": "Giriş sayfası özetlenerek okundu. Tahta geçiş biçimi okunan bölümde anlatılmadığından yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-tiglat-pileser-3",
+  "baslik": "Tarihçiler Tiglat-Pileser'i nasıl görüyor?",
+  "olay": [
+   "-0744-01-01|III. Tiglat-Pileser tahta çıktı; Asur eyalet sistemi kuruldu"
+  ],
+  "kisa": "Asur'un imparatorluk çağını başlatan dönüm noktası olarak.",
+  "metin": "Modern Asurbilimciler III. Tiglat-Pileser'in saltanatını yakın doğu tarihinde bir dönüm noktası sayar: Tadmor ve Yamada'ya göre onun ve oğlunun dönemleri Asur'un imparatorluk aşamasının başlangıcıdır ve önceki gerileme yıllarıyla keskin bir karşıtlık gösterir. Aynı dönemin bedeli de vardır: yeni sürgün siyaseti on binlerce, belki yüz binlerce insanın hayatını altüst etti ve Asur'un nüfus ve kültür yapısını değiştirdi.",
+  "kesinlik": "kesin",
+  "kaynak": "Hayim Tadmor – Shigeo Yamada, 'Introduction', RINAP 1 (Tiglath-pileser III ve Shalmaneser V); https://oracc.museum.upenn.edu/rinap/rinap1/rinap1introduction/",
+  "ic_not": "Giriş sayfasının değerlendirme bölümü.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-kserkses",
+  "baslik": "I. Kserkses kimdir?",
+  "olay": [
+   "-0485-01-01|Mısır Pers hâkimiyetine karşı isyan etti; I. Kserkses isyanı bastırıp Mısır'ı daha ağır yönetti",
+   "-0479-01-01|Kserkses Hellespontos'u aştı; Thermopylai ve Atina'nın alınışı"
+  ],
+  "kisa": "Dareios'tan devraldığı Yunan seferini yürüten ve Atina'yı yaktıran Ahameniş kralı.",
+  "metin": "I. Kserkses, I. Dareios'un ardından Pers tahtına geçen Ahameniş kralıdır. Saltanatının başında Pers egemenliğine başkaldıran Mısır'daki isyanı bastırdı ve ülkeyi daha sıkı yönetti. Dareios döneminden yarım kalan Yunanistan işini tamamlamaya girişti; Hellespontos'u aştı, Thermopylai'da geçidi aldı ve Atina'ya ulaştı. Deniz Serhad Sezer'e göre seferin temel amacı Atina'yı almaktı; bütün Yunanistan'ı hedeflediği tartışmalıdır. Atina yakıldı, Anadolu'nun batısındaki Yunanlar üzerinde Pers otoritesi pekişti.",
+  "kesinlik": "kesin",
+  "kaynak": "Deniz Serhad Sezer, 'Antik Kaynaklarda Persler ve Pers İmajı Üzerine Bir Değerlendirme', Akademik Tarih ve Düşünce Dergisi 11/5 (2024), 3676-3698",
+  "ic_not": "Özet, Kserkses seferi ve sonuç bölümleri okundu. Mısır ve Hellespontos ayrıntıları atlas maddelerindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-kserkses",
+  "baslik": "Kserkses: Yunan imgesi ve Pers bakışı",
+  "olay": [
+   "-0485-01-01|Mısır Pers hâkimiyetine karşı isyan etti; I. Kserkses isyanı bastırıp Mısır'ı daha ağır yönetti",
+   "-0479-01-01|Kserkses Hellespontos'u aştı; Thermopylai ve Atina'nın alınışı"
+  ],
+  "kisa": "Yunan anlatısındaki yozlaşmış kral ile Persler açısından başarılı hükümdar.",
+  "metin": "Kserkses bugün çoğunlukla Yunan yazarların gözünden tanınır. Sezer'e göre bu anlatılarda Pers kralları saray entrikalarıyla uğraşan, ahlâken yozlaşmış, cesaretsiz figürler olarak cesur Batılı krallarla karşılaştırılır; amaç Yunan başarılarını yüceltip Persleri ötekileştirmektir. Seferi özgürlük savaşı ya da Doğu-Batı arasında topyekûn savaş diye görmek de Yunan düşünce dünyasının ürünüdür. Pers gözünden ise Kserkses başarılıydı: Yunanlar ders almış, Atina yakılmıştı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Deniz Serhad Sezer, 'Antik Kaynaklarda Persler ve Pers İmajı Üzerine Bir Değerlendirme', Akademik Tarih ve Düşünce Dergisi 11/5 (2024), 3676-3698",
+  "ic_not": "Sezer'in yorumudur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sapur-2",
+  "baslik": "II. Şâpûr kimdir?",
+  "olay": [
+   "0309-01-01|II. Şâpûr henüz bebekken tahta çıkarıldı",
+   "0359-01-01|II. Şâpûr Amid'i (Diyarbekir) aldı",
+   "0379-01-01|II. Şâpûr öldü; Sâsânî devleti en güçlü döneminde"
+  ],
+  "kisa": "Doğmadan kral ilan edildiği anlatılan, en uzun süre tahtta kalan Sâsânî.",
+  "metin": "II. Şâpûr, anlatıya göre henüz annesinin karnındayken Zerdüşt din adamlarınca kral ilan edildi; 309'da babası II. Hürmüz'ün ölümünden sonra tahta geçti ve en uzun süre tahtta kalan Sâsânî hükümdarı oldu. Ağabeyi Hürmüz soylularca hapsedildi, sonradan kaçtı. Dördüncü yüzyılda Roma ile ilişkiler özellikle Ermenistan yüzünden gerildi; Şâpûr Roma'nın bölgedeki egemenliğini zayıflatmaya çalıştı ve 359'da Amid'i aldı. 379'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Ezgigül Doğan Öztürk, 'Constantinus'un Hıristiyanlık Siyasetinin Roma-Sasani İlişkilerine Etkisi', Fırat Üniversitesi Sosyal Bilimler Dergisi 35/3 (2025), 1261-1274, doi:10.18069/firatsbed.1635990",
+  "ic_not": "Özet, Şapur dönemi ve ilişkilerin bozulması bölümleri okundu. Amid'in alınışı atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sapur-2",
+  "baslik": "II. Şâpûr ve Hristiyanlar",
+  "olay": [
+   "0309-01-01|II. Şâpûr henüz bebekken tahta çıkarıldı",
+   "0359-01-01|II. Şâpûr Amid'i (Diyarbekir) aldı",
+   "0379-01-01|II. Şâpûr öldü; Sâsânî devleti en güçlü döneminde"
+  ],
+  "kisa": "Roma'ya yakın sayılan Hristiyanlara karşı baskı politikasıyla anıldı.",
+  "metin": "II. Şâpûr'un hatırasında Hristiyanlara baskı önemli bir yer tutar. Roma İmparatoru Constantinus kendini bütün Hristiyanların koruyucusu sayıp Şâpûr'a mektup yazmıştı. Doğan Öztürk'e göre Sâsânî yönetimi bundan sonra Hristiyanları Roma yanlısı gördü, casuslukla suçladı; Zerdüşt din adamlarının etkisiyle Şâpûr baskıya yöneldi ve 379'daki ölümüne kadar pek çok Hristiyan zulüm gördü. Yazar, daha önceki dönemde Sasani topraklarında Hristiyanların daha rahat olduğunu da belirtir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Ezgigül Doğan Öztürk, 'Constantinus'un Hıristiyanlık Siyasetinin Roma-Sasani İlişkilerine Etkisi', Fırat Üniversitesi Sosyal Bilimler Dergisi 35/3 (2025), 1261-1274, doi:10.18069/firatsbed.1635990",
+  "ic_not": "Doğan Öztürk'ün yorumudur; mektup yalnız Eusebius'ta aktarılır.",
+  "yayin_adayi": true
  }
 ];
