@@ -405,5 +405,145 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia on line (tarihsiz), \"Costantino XI Paleologo imperatore d'Oriente, detto Dragases\": https://www.treccani.it/enciclopedia/costantino-xi-paleologo-imperatore-d-oriente-detto-dragases/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani doğumu 1405 verir; mevcut kayıt notu Şubat 1404 der: çelişki, kayıt değiştirilmedi. Tahta çıkış Treccani 1448 (Ioannes'in ölümü), kronoloji taç 6 Ocak 1449. \"Nasıl hatırlandı\" kartı yazılmadı: okunan madde değerlendirme içermiyor.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-caesar",
+  "baslik": "Julius Caesar kimdir?",
+  "olay": [
+   "-0043-03-15|Caesar Mart'ın İdesi'nde (15 Mart) Senato'da öldürüldü"
+  ],
+  "kisa": "Julius Caesar, Galya'yı fetheden, iç savaşı kazanıp Roma'da tek güç olan ve Senato'da öldürülen komutan-devlet adamıdır.",
+  "metin": "Soyunu Iulus'a dayandıran patrisyen bir ailedendi; Marius'un yeğeniydi ve gençliğinde Sulla'nın hedefi oldu. MÖ 63'te pontifex maximus seçildi, Pompeius ve Crassus ile anlaşarak 59'da konsül oldu. Ardından Galya seferlerini yürüttü; Germenlerin ilerleyişini de durdurdu. Rubicon'u geçmesiyle iç savaş başladı: Pompeius'u yendi, MÖ 46'da Thapsus'ta, 45'te Munda'da son direnişleri kırdı. Devletin kişiliğiyle özdeşleştiği bir güç kurdu. Monarşi niyetine ya da kişisel kırgınlıklara dayanan bir suikast grubu onu MÖ 44'ün Mart İdesi'nde 23 hançer darbesiyle öldürdü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"CESARE, Gaio Giulio\", yazar Mario Attilio Levi ve diğerleri: https://www.treccani.it/enciclopedia/gaio-giulio-cesare_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Doğum yılı çelişkili: Treccani 13 Temmuz MÖ 102, mevcut kayıt MÖ 100 (geleneksel); kart doğum yılı vermez, kayıt değişmedi. Levi'nin hükmü 1931 İtalyan tarihyazımının yorumudur; güncel Caesar literatürü okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-caesar",
+  "baslik": "Julius Caesar nasıl hatırlandı?",
+  "olay": [
+   "-0043-03-15|Caesar Mart'ın İdesi'nde (15 Mart) Senato'da öldürüldü"
+  ],
+  "kisa": "Treccani'deki madde kurduğu çözümü Helenistik örnekli mutlak monarşi sayar; kendi anlatıları ise savunma amaçlıdır.",
+  "metin": "Treccani'nin 1931 tarihli maddesine göre Caesar'ın dayattığı çözüm Helenistik örnekli, mutlak ve tanrısal bir monarşiydi; madde bu anayasa işini \"tarihe aykırı\" bulur ve Brutus'un hançerinin yüzyıllık bir geleneğin hakkını savunduğunu söyler. Aynı yerde sonraki imparatorların \"Caesar\" adını taşıyıp yetkilerini ondan türettiği de vurgulanır. Kaynaklar için madde uyarır: Commentarii'leri hem otobiyografik hem savunma amaçlıdır; Cicero karşı partidendi; Sallustius ise Caesar'dan yana taraflıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"CESARE, Gaio Giulio\", yazar Mario Attilio Levi ve diğerleri: https://www.treccani.it/enciclopedia/gaio-giulio-cesare_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Doğum yılı çelişkili: Treccani 13 Temmuz MÖ 102, mevcut kayıt MÖ 100 (geleneksel); kart doğum yılı vermez, kayıt değişmedi. Levi'nin hükmü 1931 İtalyan tarihyazımının yorumudur; güncel Caesar literatürü okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-claudius",
+  "baslik": "Claudius kimdir?",
+  "olay": [
+   "0043-01-01|Claudius Britannia'yı işgal etti"
+  ],
+  "kisa": "Claudius, Caligula'dan sonra muhafızların desteğiyle tahta geçen, Britannia'yı işgal eden ve 54'te ölen imparatordur.",
+  "metin": "MÖ 10'da Lyon'da doğdu; Drusus ile Antonia'nın oğlu, Germanicus'un kardeşiydi. Bedensel kusuru ve çekingenliği yüzünden Augustus ve Tiberius döneminde önemli görevlerden uzak tutuldu, tarih çalışmalarına yöneldi. Caligula öldürülünce praetorianlar ona yöneldi. MS 43'te Britannia'yı işgal etti; yol yaptırdı, pek çok koloniye yurttaşlık verdi. Yönetimde Narcissus ve Pallas gibi azatlılar öne çıktı. Messalina'nın ardından yeğeni Agrippina ile evlendi ve oğlu Nero'yu evlat edindi. MS 54'te öldü ve tanrılaştırıldı; Agrippina'nın onu zehirlediği rivayeti vardır.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"CLAUDIO imperatore\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/claudio-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Momigliano 1931. Olay günü (0043-01-01) Britannia işgalinin kronoloji maddesidir; ölüm için ayrı madde yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-claudius",
+  "baslik": "Claudius nasıl hatırlandı?",
+  "olay": [
+   "0043-01-01|Claudius Britannia'yı işgal etti"
+  ],
+  "kisa": "Eski kaynaklar kusurlarını öne çıkarır; Momigliano onu çağının en düşünceli yöneticilerinden sayar.",
+  "metin": "Arnaldo Momigliano'ya göre kaynaklar Claudius'un bedensel ve zihinsel kusurlarında çok ısrar eder, yine de sarayın dışında, özellikle atlı sınıfı arasında sevildiğini kabul etmek zorunda kalır. Sürgünden onun çağırdığı Seneca en sert karşıtlarındandı; ölümünden sonra Apocolocyntosis adlı taşlamayı yazdı. Momigliano, imparatorluğun asıl sorunlarında yalnız kısmî ve yetersiz önlemler aldığını, ama kendi yönetici sınıfının en düşünceli isimlerinden kaldığını yazar. Agrippina'nın zehirlediği rivayetine ise kuşkuyla yaklaşılmasını ister.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"CLAUDIO imperatore\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/claudio-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Momigliano 1931. Olay günü (0043-01-01) Britannia işgalinin kronoloji maddesidir; ölüm için ayrı madde yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nero",
+  "baslik": "Nero kimdir?",
+  "olay": [
+   "0066-01-01|Tiridates Roma'da Nero'dan Ermenistan tacını aldı; iki imparatorluk onlarca yıl barış içinde yaşadı"
+  ],
+  "kisa": "Nero, Claudius'un evlatlığı olarak 54'te tahta çıkan, Julius-Claudius hanedanının son imparatorudur.",
+  "metin": "15 Aralık 37'de Antium'da doğdu; annesi Agrippina onu Claudius'a evlat edindirdi. 13 Ekim 54'te praetorianlar imparator ilan etti, Senato da tanıdı. İlk yıllarda Seneca ve Burrus yönetimde ağır bastı. Britannicus 55'te öldürüldü, Agrippina da 59'da oğlunun emriyle öldürüldü. Doğu'da Partlarla Ermenistan üzerine savaştı. Yunanistan'a gidip oyunlara katıldı. 68'de Vindex ayaklandı; praetorianlar Galba'yı selamlayınca 8 Haziran gecesi saraydan kaçtı ve takip edildiğini öğrenince azatlısı Epaphroditus'un yardımıyla canına kıydı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"NERONE imperatore\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/nerone-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Momigliano 1934. Yangında Nero'nun sorumsuzluğu Momigliano'nun hükmüdür; Tacitus metni bu tur açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nero",
+  "baslik": "Nero nasıl hatırlandı?",
+  "olay": [
+   "0066-01-01|Tiridates Roma'da Nero'dan Ermenistan tacını aldı; iki imparatorluk onlarca yıl barış içinde yaşadı"
+  ],
+  "kisa": "Hristiyan ve Yahudi geleneğinde şeytanî bir figüre dönüştü; Roma halkında görkemli bir hatıra da kaldı.",
+  "metin": "Momigliano'ya göre Batı'da Nero'dan nefret eden onu kötü bir imparator olarak andı; Doğu'da ise öldüğüne inanılmadı, dönüşü bekleyenler oldu. Yahudi ve Hristiyanlar ona şeytanî bir çehre verdi; Hristiyan geleneği onu zulmeden hükümdar ve Deccal ile ilişkilendirdi. Roma halkında ise ürkütücü bir büyüklük ve ihtişam hatırası sürdü. 19. ve 20. yüzyılda Quo Vadis? gibi eserler tiran imgesini yaydı. 64 yangınından Momigliano'ya göre Nero sorumlu değildi; Anzio'dan Roma'ya dönüp yardımı örgütledi.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"NERONE imperatore\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/nerone-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Momigliano 1934. Yangında Nero'nun sorumsuzluğu Momigliano'nun hükmüdür; Tacitus metni bu tur açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-vespasianus",
+  "baslik": "Vespasianus kimdir?",
+  "olay": [
+   "0069-07-01|Vespasianus İskenderiye ve Yahudiye'de ordular tarafından imparator ilan edildi"
+  ],
+  "kisa": "Vespasianus, 69 iç savaşından imparator olarak çıkan ve Flavius hanedanını kuran komutandır.",
+  "metin": "17 Kasım 9'da Sabina'da Reate yakınında mütevazı bir ailede doğdu. Claudius döneminde Britannia'da başarılar kazandı, Africa'da valilik yaptı. Nero onu Yahudi isyanını bastırmakla görevlendirdi. 1 Temmuz 69'da Mısır'da orduları ona bağlılık yemini etti; Senato 22 Aralık'ta tanıdı. Hazineyi düzene soktu, Tito ve Domitianus'u vâris yaptı, censorluk üstlendi. Sınırları tahkim etti, Barış Tapınağı'nı ve Flavius amfitiyatrosunu (Colosseum) yaptırmaya girişti. 24 Haziran 79'da Cutilia'da öldü; son ana kadar devlet işleriyle uğraştı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"VESPASIANO, Tito Flavio, imperatore romano\", yazar Gastone M. Bersanetti: https://www.treccani.it/enciclopedia/vespasiano-tito-flavio-imperatore-romano_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Bersanetti 1937; övgü ağırlıklı dil maddenin kendisinindir. Ölüm günü Treccani 24 Haziran; mevcut kayıt 23/24 belirsizliğiyle yalnız yıl taşır, değiştirilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-vespasianus",
+  "baslik": "Vespasianus nasıl hatırlandı?",
+  "olay": [
+   "0069-07-01|Vespasianus İskenderiye ve Yahudiye'de ordular tarafından imparator ilan edildi"
+  ],
+  "kisa": "Mali önlemleri yüzünden cimrilikle anıldı; modern madde ise onu barış ve düzeni geri getiren imparator sayar.",
+  "metin": "Bersanetti'ye göre Vespasianus'un mali önlemleri ona eleştiri, taşlama ve açgözlülük-cimrilik ünü getirdi; yazar ise sonuçların amaca ulaştığını, kendisi için tutumlu olan imparatorun devlet çıkarı söz konusu olunca cömert davrandığını savunur. Aynı madde onu Roma'nın barışı, düzeni ve güveni borçlu olduğu büyük imparator diye över; Helvidius Priscus gibi karşıtlarını ve Kinik filozofları geçmişe saplanmış sayar. Son anda \"bir imparator ayakta ölmeli\" diyerek doğrulmaya çalıştığı aktarılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"VESPASIANO, Tito Flavio, imperatore romano\", yazar Gastone M. Bersanetti: https://www.treccani.it/enciclopedia/vespasiano-tito-flavio-imperatore-romano_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Bersanetti 1937; övgü ağırlıklı dil maddenin kendisinindir. Ölüm günü Treccani 24 Haziran; mevcut kayıt 23/24 belirsizliğiyle yalnız yıl taşır, değiştirilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-antoninus-pius",
+  "baslik": "Antoninus Pius kimdir?",
+  "olay": [
+   "0161-01-01|IV. Vologases Antoninus Pius'un ölümünün ardından Ermenistan'a saldırdı; Roma-Part savaşı başladı"
+  ],
+  "kisa": "Antoninus Pius, Hadrianus'un evlat edindiği halefi olarak 138-161 arasında yöneten imparatordur.",
+  "metin": "19 Eylül 86'da Lanuvium yakınında doğdu; 120'de konsül oldu, sonra Hadrianus'un danışma kurulunda yer aldı. Elius Verus ölünce Hadrianus onu 138'de evlat edindi; aynı yıl 10 Temmuz'da tahta geçti. Senato'nun karşı çıkmasına rağmen Hadrianus'un tanrılaştırılmasını sağladı; bu evlatlık sadakati \"Pius\" adıyla anıldı. Fetihten kaçınıp barışı korudu; Britannia'da Forth-Clyde hattında yeni bir sur yaptırdı. Hadrianus'un isteğiyle Marcus Aurelius ve Lucius Verus'u evlat edinmişti. 7 Mart 161'de Lorium'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANTONINO Pio\", yazar Roberto Paribeni ve Léopold Albert Constans: https://www.treccani.it/enciclopedia/antonino-pio_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Paribeni/Constans 1929. Olay maddesi ölümünün ardından başlayan Part savaşıdır (0161-01-01); ölüm günü için ayrı madde yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-antoninus-pius",
+  "baslik": "Antoninus Pius nasıl hatırlandı?",
+  "olay": [
+   "0161-01-01|IV. Vologases Antoninus Pius'un ölümünün ardından Ermenistan'a saldırdı; Roma-Part savaşı başladı"
+  ],
+  "kisa": "Barış ve güven dönemiyle anıldı ve Numa'ya benzetildi; hakkındaki edebî kaynaklar çok azdır.",
+  "metin": "Paribeni'nin maddesine göre Antoninus, Traianus'un askerlik ve yönetim yeteneğine, Hadrianus'un yenilikçiliğine ulaşamadı; ama niyet ettiği ölçüde başardı ve dünyaya şiddetsiz, yirmi yıllık güven, barış ve refah sağladı. Dinî tutumu yüzünden sık sık Numa ile karşılaştırılır. Aynı madde hakkındaki edebî kaynakların birkaç sayfaya indiğini belirtir: Cassius Dio'nun ilgili kitabı kayıptır. Eusebios'un aktardığı, Hristiyanları koruyan mektubun ise büyük olasılıkla sahte ya da ağır biçimde değiştirilmiş olduğu yazılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANTONINO Pio\", yazar Roberto Paribeni ve Léopold Albert Constans: https://www.treccani.it/enciclopedia/antonino-pio_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Paribeni/Constans 1929. Olay maddesi ölümünün ardından başlayan Part savaşıdır (0161-01-01); ölüm günü için ayrı madde yok.",
+  "yayin_adayi": true
  }
 ];
