@@ -110,6 +110,7 @@ Ceviri.ekle("vi","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# tháng 12 năm # (qua đời; nguồn không ghi riêng ngày lên ngôi)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["Ngày # tháng 12 năm # (đèo Zlatitsa/Izladi; TDV ghi ngày # tháng 11) — chiến dịch từ tháng 10 năm # đến tháng 1 năm #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# tháng 12 năm # - # tháng 1 năm #", "8c78623a"],
+"# Aralık # dolayı":["khoảng ngày # tháng 12 năm #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# tháng 12 (Minya) · # tháng 12 (Asyut) · # tháng 12 năm # (Girga)", "8c59c682"],
 "# Ağustos #":["# tháng 8 năm #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# tháng 8 năm # (# tháng Dhu'l-Qa'da năm #)", "9fa41ea8"],

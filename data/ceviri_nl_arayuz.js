@@ -111,6 +111,7 @@ Ceviri.ekle("nl","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# december # (overlijden; dag van de troonsbestijging ontbreekt apart in de bron)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# december # (Zlatitsa-/Izladipas; TDV geeft # november) — veldtocht oktober #–januari #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# december # - # januari #", "8c78623a"],
+"# Aralık # dolayı":["omstreeks # december #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# december (Minya) · # december (Asyut) · # december # (Girga)", "8c59c682"],
 "# Ağustos #":["# augustus #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# augustus # (# Dhu al-Qa'da #)", "9fa41ea8"],

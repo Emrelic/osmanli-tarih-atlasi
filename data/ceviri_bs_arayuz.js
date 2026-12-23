@@ -110,6 +110,7 @@ Ceviri.ekle("bs","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["#. decembar #. (smrt; dan stupanja na prijestolje izvor ne navodi posebno)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# decembar #. (prijevoj Zlatica/Izladi; TDV navodi # novembar) — pohod oktobar #–januar #", "95d36ebf"],
 "# Aralık # - # Ocak #":["#. decembar #. - #. januar #.", "8c78623a"],
+"# Aralık # dolayı":["oko # decembra #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["#. decembar (Minja) · #. decembar (Asjut) · #. decembar #. (Girga)", "8c59c682"],
 "# Ağustos #":["#. august #.", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["#. august #. (#. zul-kade #.)", "9fa41ea8"],

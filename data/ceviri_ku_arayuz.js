@@ -110,6 +110,7 @@ Ceviri.ekle("ku","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# Kanûn # (wefat; roja cilûsê di çavkaniyê de cuda tune ye)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# Berfanbar # (Derbenda Zlatitsa/Izladi; TDV # Mijdarê dide) — sefer: Cotmeh #–Rêbendan #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# Kanûn # - # Çile #", "8c78623a"],
+"# Aralık # dolayı":["derdora # Kanûna Pêşîn #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# Kanûn (Minya) · # Kanûn (Asyût) · # Kanûn # (Girga)", "8c59c682"],
 "# Ağustos #":["# Tebax #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# Tebax # (# Zîlqede #)", "9fa41ea8"],

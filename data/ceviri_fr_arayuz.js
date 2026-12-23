@@ -112,6 +112,7 @@ Ceviri.ekle("fr","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# décembre # (décès ; le jour de l'avènement n'est pas donné séparément par la source)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# décembre # (col de Zlatitsa/Izladi ; TDV donne le # novembre) — campagne d'octobre # à janvier #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# décembre # - # janvier #", "8c78623a"],
+"# Aralık # dolayı":["vers le # décembre #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# décembre (Minya) · # décembre (Assiout) · # décembre # (Guirga)", "8c59c682"],
 "# Aralık MÖ #":["# décembre # av. J.-C.", "89c17c0f"],
 "# Ağustos":["# août", "b5d86d8e"],

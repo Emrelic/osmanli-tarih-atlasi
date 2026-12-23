@@ -111,6 +111,7 @@ Ceviri.ekle("ur","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# دسمبر # (وفات؛ تخت نشینی کا دن ماخذ میں الگ سے نہیں)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# دسمبر # (درۂ ازلادی؛ TDV # نومبر بتاتا ہے) — مہم اکتوبر #–جنوری #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# دسمبر # - # جنوری #", "8c78623a"],
+"# Aralık # dolayı":["تقریباً # دسمبر #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# دسمبر (Minye) · # دسمبر (Asyut) · # دسمبر # (Girga)", "8c59c682"],
 "# Ağustos #":["# اگست #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# اگست # (# ذوالقعدہ #)", "9fa41ea8"],

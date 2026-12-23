@@ -111,6 +111,7 @@ Ceviri.ekle("az","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# Dekabr # (vəfat; cülus günü mənbədə ayrıca yoxdur)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# dekabr # (İzladi keçidi; TDV # noyabr göstərir) — yürüş oktyabr #–yanvar #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# Dekabr # - # Yanvar #", "8c78623a"],
+"# Aralık # dolayı":["# dekabr # ətrafında", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# Dekabr (Minya) · # Dekabr (Asyut) · # Dekabr # (Girga)", "8c59c682"],
 "# Ağustos #":["# Avqust #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# Avqust # (# Zilqədə #)", "9fa41ea8"],

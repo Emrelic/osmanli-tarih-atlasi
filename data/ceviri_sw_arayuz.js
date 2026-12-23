@@ -111,6 +111,7 @@ Ceviri.ekle("sw","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# Desemba # (kifo; siku ya kupanda kiti cha enzi haipo kando katika chanzo)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# Desemba # (Njia ya Mlima Zlatitsa/Izladi; TDV inatoa # Novemba) — kampeni Oktoba #–Januari #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# Desemba # - # Januari #", "8c78623a"],
+"# Aralık # dolayı":["takriban # Desemba #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# Desemba (Minya) · # Desemba (Asyut) · # Desemba # (Girga)", "8c59c682"],
 "# Ağustos #":["# Agosti #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# Agosti # (# Dhulqaada #)", "9fa41ea8"],
