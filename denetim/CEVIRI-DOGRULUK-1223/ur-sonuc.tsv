@@ -1,0 +1,124 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme	tur_no
+Mart # (Cemâziyelevvel #) — beylerbeyiliğin başlangıcı; Tobruk'un alınış yılı kaynakta yok	arayuz	anlam	yuksek	alınış yılı (fetih yılı) yerine "جانے کا سال" (gidiş yılı) denmiş	Tobruk کی فتح کا سال ماخذ میں نہیں	1
+TDV'nin menzil maddesi ana kolları sayar,	arayuz	cevrilmemis	orta	'menzil' kelimesi Urduca çeviride Türkçe kalmış	TDV کا منزل مضمون بنیادی شاخیں گنواتا ہے،	1
+Yollar ve koridorlar: menzil yolları ve durakları.	arayuz	cevrilmemis	orta	"menzil" Türkçe kalmış.	راستے اور راہداریاں: منزل کے راستے اور ان کے پڑاؤ۔	1
+bu resmi nottan çıkar	arayuz	anlam	orta	"resmi" burada "resim" (görsel) belirtili nesnesi; çeviri "resmî/sarkari" demiş.	اس تصویر کو نوٹ سے نکالیں	1
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	cevrilmemis	orta	Eflak, Boğdan, Erdel Türkçe bırakılmış; "taraması" da "دھاریاں" olarak yanlış	🗺 بغاوتوں کا جائزہ (ولاچیا · مولداویا · ٹرانسلوانیا)	1
+KRONOLOJI_ALMAN_NAZI:1941-12-08:0#b	olay_b	anlam	orta	'imha merkezi' yerine 'ابادی مرکز' (yerlesim merkezi) yazilmis; anlam bozuk	خیلمنو کے قتل گاہ (مرکزِ ہلاکت) میں قتل کا عمل شروع ہوا	1
+OLAYLAR_2S_0919:1329-01-01:0#b	olay_b	ad	orta	Umur Bey (Aydınoğlu) adı Hz. Ömer adının Urduca karşılığı "عمر" ile verilmiş	امر بیگ نے ازمیر کا بندرگاہی قلعہ جنوائیوں سے لے لیا	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-1529-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Ahmose, Hyksos, Avaris, Sharuhen	Latin harfli adlari Urdu harfleriyle yazin: Ahmose, Hyksos, Avaris, Sharuhen	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-1549-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Ahmose, I Thebes	Latin harfli adlari Urdu harfleriyle yazin: Ahmose, I Thebes	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-1649-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Hyksos, Avaris, Thebes	Latin harfli adlari Urdu harfleriyle yazin: Hyksos, Avaris, Thebes	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-1866-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Senusret, III, Semna, Nubians	Latin harfli adlari Urdu harfleriyle yazin: Senusret, III, Semna, Nubians	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-1984-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Amenemhat, I, Itj-tawy	Latin harfli adlari Urdu harfleriyle yazin: Amenemhat, I, Itj-tawy	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2015-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Mentuhotep, II, Herakleopolis, Sematawy	Latin harfli adlari Urdu harfleriyle yazin: Mentuhotep, II, Herakleopolis, Sematawy	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2054-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Mentuhotep, II Thebes, Herakleopolis	Latin harfli adlari Urdu harfleriyle yazin: Mentuhotep, II Thebes, Herakleopolis	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2124-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Thebes, Intef	Latin harfli adlari Urdu harfleriyle yazin: Thebes, Intef	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2159-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Herakleopolis, Henen-nesut, Kheti	Latin harfli adlari Urdu harfleriyle yazin: Herakleopolis, Henen-nesut, Kheti	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2180-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Pepi, II	Latin harfli adlari Urdu harfleriyle yazin: Pepi, II	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2279-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Elephantine, Harkhuf, Yam, Nubia	Latin harfli adlari Urdu harfleriyle yazin: Elephantine, Harkhuf, Yam, Nubia	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2299-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Weni, Nubian	Latin harfli adlari Urdu harfleriyle yazin: Weni, Nubian	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2559-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Khufu, Cheops, Giza	Latin harfli adlari Urdu harfleriyle yazin: Khufu, Cheops, Giza	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-2685-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Djoser, Saqqara	Latin harfli adlari Urdu harfleriyle yazin: Djoser, Saqqara	1
+OLAYLAR_ANTIK_MISIR_NUBYA:-3099-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Narmer, Menes, Memphis	Latin harfli adlari Urdu harfleriyle yazin: Narmer, Menes, Memphis	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0069-07-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Vespasian	Latin harfli adlari Urdu harfleriyle yazin: Vespasian	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0115-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Cyrene, Trajan	Latin harfli adlari Urdu harfleriyle yazin: Cyrene, Trajan	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0172-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Bucoli, Delta, Avidius Cassius	Latin harfli adlari Urdu harfleriyle yazin: Bucoli, Delta, Avidius Cassius	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0175-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Avidius Cassius	Latin harfli adlari Urdu harfleriyle yazin: Avidius Cassius	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0270-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Palmyra, Zenobia, Probus	Latin harfli adlari Urdu harfleriyle yazin: Palmyra, Zenobia, Probus	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0297-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Domitius Domitianus, Diocletian, Thebes	Latin harfli adlari Urdu harfleriyle yazin: Domitius Domitianus, Diocletian, Thebes	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0298-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Diocletian, Elephantine, Philae, Nubia Nobatae	Latin harfli adlari Urdu harfleriyle yazin: Diocletian, Elephantine, Philae, Nubia Nobatae	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0349-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Aksum, Ezana, Kush, Meroe	Latin harfli adlari Urdu harfleriyle yazin: Aksum, Ezana, Kush, Meroe	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0391-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Theophilus, Serapeum	Latin harfli adlari Urdu harfleriyle yazin: Theophilus, Serapeum	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0395-01-17:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Theodosius, I, Arcadius	Latin harfli adlari Urdu harfleriyle yazin: Theodosius, I, Arcadius	1
+OLAYLAR_ANTIK_MISIR_NUBYA:0451-10-08:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Chalcedon, Dioscorus	Latin harfli adlari Urdu harfleriyle yazin: Chalcedon, Dioscorus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0019-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Augustus, Phraates, IV, Crassus	Latin harfli adlari Urdu harfleriyle yazin: Augustus, Phraates, IV, Crassus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0039-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Pacorus, Labienus	Latin harfli adlari Urdu harfleriyle yazin: Pacorus, Labienus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0052-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Carrhae, Surena, Crassus	Latin harfli adlari Urdu harfleriyle yazin: Carrhae, Surena, Crassus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0091-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Sulla, Parthian, Orobazus, Parthia	Latin harfli adlari Urdu harfleriyle yazin: Sulla, Parthian, Orobazus, Parthia	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0128-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Antiochus, VII Sidetes Parthia, Seleucid	Latin harfli adlari Urdu harfleriyle yazin: Antiochus, VII Sidetes Parthia, Seleucid	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0137-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Parthia, Demetrius, II Nicator, Seleucid	Latin harfli adlari Urdu harfleriyle yazin: Parthia, Demetrius, II Nicator, Seleucid	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0166-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Maccabean, Judea, Antiochus, IV	Latin harfli adlari Urdu harfleriyle yazin: Maccabean, Judea, Antiochus, IV	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0170-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Mithradates, I Parthian, Parthian	Latin harfli adlari Urdu harfleriyle yazin: Mithradates, I Parthian, Parthian	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0187-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Apamea, Seleucid, Taurus	Latin harfli adlari Urdu harfleriyle yazin: Apamea, Seleucid, Taurus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0204-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Antiochus, III, Parthian, Bactrian, Seleucid	Latin harfli adlari Urdu harfleriyle yazin: Antiochus, III, Parthian, Bactrian, Seleucid	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0249-01-01:1#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Bactria, Diodotus, Seleucid, Greco-Bactrian	Latin harfli adlari Urdu harfleriyle yazin: Bactria, Diodotus, Seleucid, Greco-Bactrian	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0273-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Seleucid	Latin harfli adlari Urdu harfleriyle yazin: Seleucid	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0299-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Seleucus, I, Antioch	Latin harfli adlari Urdu harfleriyle yazin: Seleucus, I, Antioch	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0304-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Seleucus, I, Seleucia	Latin harfli adlari Urdu harfleriyle yazin: Seleucus, I, Seleucia	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0309-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Alexander, IV, Roxane, Argead	Latin harfli adlari Urdu harfleriyle yazin: Alexander, IV, Roxane, Argead	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0329-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Persepolis	Latin harfli adlari Urdu harfleriyle yazin: Persepolis	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0329-01-01:1#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Persepolis	Latin harfli adlari Urdu harfleriyle yazin: Persepolis	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0329-07-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Darius, III, Bactria, Bessus, Achaemenid	Latin harfli adlari Urdu harfleriyle yazin: Darius, III, Bactria, Bessus, Achaemenid	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0330-10-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Gaugamela, Darius, III	Latin harfli adlari Urdu harfleriyle yazin: Gaugamela, Darius, III	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0330-10-22:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Mazaeus	Latin harfli adlari Urdu harfleriyle yazin: Mazaeus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0330-12-15:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Susa	Latin harfli adlari Urdu harfleriyle yazin: Susa	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0331-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Tyre	Latin harfli adlari Urdu harfleriyle yazin: Tyre	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0332-11-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Issus, Darius, III, Darius	Latin harfli adlari Urdu harfleriyle yazin: Issus, Darius, III, Darius	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0333-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Granicus	Latin harfli adlari Urdu harfleriyle yazin: Granicus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0335-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Darius, III, Arses	Latin harfli adlari Urdu harfleriyle yazin: Darius, III, Arses	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0344-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Artaxerxes, III, Sidon, Tennes	Latin harfli adlari Urdu harfleriyle yazin: Artaxerxes, III, Sidon, Tennes	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0386-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: King's Peace, Antalcidas	Latin harfli adlari Urdu harfleriyle yazin: King's Peace, Antalcidas	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0400-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Cunaxa, Cyrus, the Younger, Artaxerxes, II	Latin harfli adlari Urdu harfleriyle yazin: Cunaxa, Cyrus, the Younger, Artaxerxes, II	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0479-01-01:1#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Salamis	Latin harfli adlari Urdu harfleriyle yazin: Salamis	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0483-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Bel-shimanni, Shamash-eriba, Xerxes, I	Latin harfli adlari Urdu harfleriyle yazin: Bel-shimanni, Shamash-eriba, Xerxes, I	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0493-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Lade, Ionian, Miletus	Latin harfli adlari Urdu harfleriyle yazin: Lade, Ionian, Miletus	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0498-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Ionian, Aristagoras, Naxos, Ionia	Latin harfli adlari Urdu harfleriyle yazin: Ionian, Aristagoras, Naxos, Ionia	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0512-01-01:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Darius, Istros, Danube, Scythia, Thrace	Latin harfli adlari Urdu harfleriyle yazin: Darius, Istros, Danube, Scythia, Thrace	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0520-05-08:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Darius, Media, Fravartish, Phraortes	Latin harfli adlari Urdu harfleriyle yazin: Darius, Media, Fravartish, Phraortes	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0520-12-28:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Darius, Margiana, Frada	Latin harfli adlari Urdu harfleriyle yazin: Darius, Margiana, Frada	1
+OLAYLAR_ANTIK_YAKIN_DOGU:-0521-03-11:0#b	olay_b	cevrilmemis	orta	Ceviride Latin harfli ad(lar) Urduca yazilmamis: Gaumata, Bardiya, Cambyses	Latin harfli adlari Urdu harfleriyle yazin: Gaumata, Bardiya, Cambyses	1
+OLAYLAR_CINHINDI1115B:0979-01-01:0#b	olay_b	ad	orta	Đại Cồ Việt devlet adı bölünmüş (دائی کو ویت کے تخت), ad bozuk okunuyor	دِنھ خاندان ختم ہوا؛ لے ہوان دائی کو ویت (Đại Cồ Việt) کے تخت پر بیٹھا (ہال: دِنھ 968-79، لے 979-1009)	1
+OLAYLAR_DUNYA_BOLGE_1109:1648-05-16:0#b	olay_b	cevrilmemis	orta	Sarı Sular (Jovti Vodi) Türkçe yazımıyla Latin harfle bırakılmış; Hmelnitski de çevrilmemiş	خملنیتسکی کی بغاوت شروع ہوئی — زووتی وودی	1
+OLAYLAR_DUNYA_BOLGE_1109:1709-07-08:0#b	olay_b	cevrilmemis	orta	Hetmanlık karşılığı İngilizce Hetmanate Latin harfle bırakılmış	پولتاوا — مازیپا اور کارل دوازدہم کی شکست، ہیٹمانیت کی تقدیر پر مہر	1
+OLAYLAR_EK16:1800-09-05:0#b	olay_b	anlam	orta	Kuşatma (محاصرہ) yerine "قبضہ" (işgal) çevrilmiş	مالٹا کا انگلستان کے حوالے ہونا — دو سالہ فرانسیسی محاصرے کا اختتام	1
+OLAYLAR_GEZGINLER:1797-07-01:0#b	olay_b	cevrilmemis	orta	Büyük Karoo Türkçe kalmış	عظیم Karoo	1
+OLAYLAR_MISIR1801:1801-05-14:0#b	olay_b	cevrilmemis	orta	Lesbe kale adi Latin harfle birakilmis	دمیاط کا فرانسیسیوں سے واپس لیا جانا — لیسبے قلعے کا خالی کیا جانا	1
+OLAYLAR_MISIR1801:1801-06-27:0#b	olay_b	cevrilmemis	orta	Belliard adi Latin harfle birakilmis	قاہرہ کا فرانسیسیوں سے حوالے کیا جانا — بیلیار کی ہتھیار ڈالنے کی دستاویز	1
+OLAYLAR_MISIR1801:1801-08-31:0#b	olay_b	cevrilmemis	orta	Menou adi Latin harfle birakilmis	اسکندریہ کا فرانسیسیوں سے حوالے کیا جانا — مینو کی ہتھیار ڈالنے کی دستاویز	1
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1261-03-13:0#b	olay_b	ad	orta	Cenova (Genoa) yerine Cenevre (Geneva) anlamına gelen جنیوا yazılmış	معاہدۂ نیمفایون: جینوا نے بازنطین کو استنبول کی واپسی کے لیے بیڑے کا وعدہ دیا	1
+OLAYLAR_P0917KOSU13:1731-11-15:0#b	olay_b	ad	orta	Hekimoğlu (حکیم اوغلو) yerine Hekimzade yazılmış; farklı kişi adı	حکیم اوغلو علی پاشا کا تبریز واپس لینا	1
+KRONOLOJI_ALMAN_NAZI:1940-05-20:0#d	olay_d	anlam	orta	"imha merkezi" yerine "ابادی مرکز" (nufus merkezi) yazilmis; anlam ters/bozuk	اوشویٹس-بیرکناؤ قتل گاہ	1
+KRONOLOJI_ALMAN_NAZI:1941-12-08:0#d	olay_d	anlam	orta	"imha merkezi" yerine "ابادی مرکز" (nufus merkezi) yazilmis; anlam bozuk	خیلمنو کی قتل گاہ	1
+KRONOLOJI_ALMAN_NAZI:1942-07-22:0#d	olay_d	anlam	orta	"imha merkezi" yerine "ابادی مرکز" (nufus merkezi) yazilmis; anlam bozuk	ٹریبلنکا کی قتل گاہ	1
+OLAYLAR:1389-06-15:0#d	olay_d	ad	orta	"Knez" unvani "کنیز" (cariye) diye cevrilmis; dogrusu knyaz/prens	شہزادہ لازار (کنیاز لازار)	1
+OLAYLAR_0073_IRAN_YANYA:1820-03-01:0#d	olay_d	cevrilmemis	orta	Türkçe unvan "derbendler başbuğluğu" çevrilmeden bırakılmış	پاشا کو درّوں کی نگرانی کے سردار (درۂ بندی کی سرداری) کے منصب سے برطرف کیا گیا	1
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	cevrilmemis	orta	Devlet adi cevrilmemis, slug (macaristan-cumhuriyeti) kalmis	ریاست اور سرحد تبدیل نہیں ہوئی؛ جمہوریۂ ہنگری کی کڑی جاری رہتی ہے۔	1
+OLAYLAR_EK10:1877-04-24:0#d	olay_d	anlam	orta	"Edirne Mütarekesi" (ateşkes, 1878) "معاہدۂ ادرنہ کی صلح" diye çevrilmiş; 1829 Edirne Antlaşması'nı çağrıştırır.	اس لمحے سے ادرنہ کی جنگ بندی (1878) تک روسی پیش قدمی کی دھاری دار تہہ سے دکھاتا ہے	1
+OLAYLAR_EK13:1769-03-11:0#d	olay_d	tarih_sayi	orta	Kaynakta "iki yüz elli beş yıl" (255) var; çeviride "دو سو پچاس سال" (250) yazılmış.	دو سو پچپن سال کے ساتھ پرتگال کا مراکش میں سب سے طویل رکھا جانے والا مقام ٹھہرا	1
+OLAYLAR_EK14:1665-10-30:0#d	olay_d	ad	orta	Hatice Turhan Valide Sultan adi "haci hadice" diye cevrilmis; "haci" kaynakta yok	حاجی کے بغیر: خدیجہ ترخان والدہ سلطان	1
+OLAYLAR_EK17:1632-01-01:0#d	olay_d	anlam	orta	"makam geleneğine uygun beste" müzik makamı; çeviride "مقامی روایت" (yerel gelenek) denmiş.	"مقام کی روایت کے مطابق موسیقی ترتیب دینے جتنا علمِ موسیقی"	1
+OLAYLAR_EK2:1913-01-23:0#d	olay_d	anlam	orta	İttihatçılar (Unionists) için "اتحادیوں" Urduda Müttefikler (Allies) anlamına gelir; yanlış okunur.	اتحاد و ترقی پسندوں کے مسلح حملے سے گرا دی گئی	1
+OLAYLAR_EK5:1393-01-01:0#d	olay_d	anlam	yuksek	Kaynakta Timur Muzafferi hanedan uyelerini oldurtur; ceviri Timur ailesinin oldurulmesi diyor	اس کے بعد تیمور نے مظفری خاندان کے تمام افراد کو بھی قتل کروا دیا، جس سے مظفری غلبہ ختم ہوا	1
+OLAYLAR_EK5:1398-07-15:0#d	olay_d	cevrilmemis	orta	Son listede Kırşehir, Çorum Latin harfiyle Turkce kalmis	اسی تاریخ کو شامل ہونے والے دیگر مقامات: کرشہر، چوروم	1
+OLAYLAR_EK5:1516-05-01:0#d	olay_d	cevrilmemis	orta	Son listede Palu, Çemişgezek, Siverek cevrilmemis	اسی تاریخ کو شامل ہونے والے دیگر مقامات: پالو، چمشگزک، سیورک	1
+OLAYLAR_EK5:1516-08-24:0#d	olay_d	cevrilmemis	orta	Son listede Malatya, Tarsus, Musul, Antep cevrilmemis	اسی تاریخ کو شامل ہونے والے دیگر مقامات: ملاطیہ، طرسوس، موصل، عینتاب	1
+OLAYLAR_EK5:1516-08-28:0#d	olay_d	cevrilmemis	orta	Son listede Antakya, Rakka, Deyrizor cevrilmemis	اسی تاریخ کو شامل ہونے والے دیگر مقامات: انطاکیہ، رقہ، دیر الزور	1
+OLAYLAR_EK5:1516-09-27:0#d	olay_d	cevrilmemis	orta	Son cumlede Beyrut cevrilmemis	اسی تاریخ کو شامل ہونے والے دیگر مقامات: بیروت	1
+OLAYLAR_EK5:1517-05-19:0#d	olay_d	cevrilmemis	orta	Son cumlede Reşîd (Rosetta) cevrilmemis	اسی تاریخ کو شامل ہونے والے دیگر مقامات: رشید (روزیٹا)	1
+OLAYLAR_FRANSA_KONTROL_1027:1659-11-07:0#d	olay_d	ad	yuksek	Roussillon "روسیوں" (Ruslar) diye, Cerdagne "سردانیہ" (Sardinya) diye cevrilmis	روسیون، شمالی سردانیہ (Cerdagne) اور آرتوا	1
+OLAYLAR_FRANSA_KONTROL_1027:1659-11-07:1#d	olay_d	ad	yuksek	Roussillon "روسیوں" (Ruslar) diye, Cerdagne "سردانیہ" (Sardinya) diye cevrilmis	روسیون، شمالی سردانیہ (Cerdagne) اور آرتوا	1
+OLAYLAR_GEZGINLER:1641-01-01:1#d	olay_d	anlam	orta	Azak in alinmasinda bulundu ifadesi ceviride sadece Azak icin gitmek olarak verilmis; alinma anlami kayip.	بہار میں Azak کی فتح کے وقت موجود رہا	1
+OLAYLAR_GEZGINLER:1645-01-01:0#d	olay_d	anlam	orta	Hanya Kalesi nin alinisina taniklik ceviride sadece kale icin gitmek olarak verilmis; fetih anlami kayip.	Hanya قلعے کی فتح کا گواہ بنا	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1262-01-01:0#d	olay_d	ad	orta	Mora Despotlugu "امارتِ موریا" (Moria Prensligi) diye cevrilmis; Despotluk ayri bir yapidir	میسترا بعد میں موریا کی ڈیسپوٹیت کا مرکز بنے گا	1
+OLAYLAR_ORTACAG_CIN:0577-01-17:0#d	olay_d	ad	orta	Taiyuan sehri "تائیوان" (Tayvan) diye yazilmis	بنگ ژو (جن یانگ، آج کا تائی یوان)	1
+OLAYLAR_ORTACAG_CIN:0617-06-23:0#d	olay_d	ad	orta	Taiyuan "تائیوان" (Tayvan) diye yazilmis	تائی یوان کے محافظ تانگ کے ڈیوک لی یوان	1
+OLAYLAR_ORTACAG_CIN:0605-04-14:0#d	olay_d	ad	orta	Honan (Henan) "ہونان" (Hunan) diye okunur	ہینان کی کمانڈریوں	1
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1061-01-26:0#d	olay_d	ad	orta	Kaynaktaki Fas bolgesi ceviride Merakes (مراکش) olmus	فاس کے علاقے کا انتظام یوسف بن تاشفین کے سپرد کیا گیا (453، 1061)۔	1
+OLAYLAR_ORTACAG_ORTADOGU:0684-06-22:0#d	olay_d	anlam	orta	"Câbiye'de biat edilen" (kendisine biat edilen) ceviride "biat alan" (aktif) olmus; ozne/nesne kaymasi.	جابیہ میں جس کی بیعت کی گئی مروان اول خلیفہ بنا؛	1
+OLAYLAR_P0056:1828-05-07:0#d	olay_d	ad	orta	İbrail (Brăila) şehri "ابریل" (Nisan ayı) diye çevrilmiş; yer adı yanlış.	... ساتویں کور نے برائیلا (İbrail) کا محاصرہ کیا ...	1
+OLAYLAR_SENUSI_0919:1738-05-08:0#d	olay_d	anlam	orta	"Adakale ada kalesi" icin "جزیرہ نما" (yarimada) kullanilmis; ada kalesi olmali.	Adakale کے جزیرے کے قلعے میں ہٹ گیا	1
+OLAYLAR:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2

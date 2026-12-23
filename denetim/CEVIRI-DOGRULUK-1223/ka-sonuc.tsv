@@ -1,0 +1,65 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme	tur_no
+Kaynak arandı, bulunamadı.	arayuz	anlam	orta	"arandı" (arama yapıldı) yerine "bulundu" anlamı verilmiş; çeviri kendi içinde çelişkili.	წყაროს ძებნა ჩატარდა, ვერ მოიძებნა.	1
+Kaynak arandı, güvenilir kaynak bulunamadı.	arayuz	anlam	orta	"arandı" (arama yapıldı) yerine "bulundu" anlamı verilmiş.	წყაროს ძებნა ჩატარდა, სანდო წყარო ვერ მოიძებნა.	1
+OLAYLAR_2S_0919:1383-01-01:0#b	olay_b	ad	orta	Kertler (Kartlar/Kartidler hanedani) ქართები yazilmis; Gurcuce ქართები Gurculer demektir, yanlis kisiye baglanir	თემურმა ყანდაჰარი ქართიდებს წაართვა და შვილიშვილ ფირ მუჰამადს გადასცა	1
+OLAYLAR_ALM1115B:1567-03-31:0#b	olay_b	anlam	orta	Cömert (Großmütige) kaynağı "კეთილშობილი" (soylu) diye çevrilmiş; anlam kaymış.	ლანდგრაფი ფილიპე «გულუხვი» კასელში გარდაიცვალა — ჰესენი ოთხ ვაჟს შორის გაიყო	1
+OLAYLAR_ANTIK_AKDENIZ:-0280-01-01:0#b	olay_b	anlam	orta	"Seleukos'a geçti" yerine "სელევკს გადაუდგა" (Seleukos'tan ayrıldı/ona sırt çevirdi) denmiş; yön ters.	ფილეტერე კურუპედიონის შემდეგ სელევკის მხარეს გადავიდა; პერგამონმა ფაქტობრივად დამოუკიდებელი დინასტია დააარსა	1
+OLAYLAR_CINHINDI1115B:1593-02-01:0#b	olay_b	anlam	orta	kesinleşti ifadesi gardaucvali (kaçınılmaz) olmuş; anlam kaymış	სიამის დამოუკიდებლობა საბოლოოდ განმტკიცდა	1
+OLAYLAR_EK14:1554-01-01:0#b	olay_b	anlam	orta	isale hatti (su getirme kanali) yerine "komunikasyon hatti" denmis	ქირქჩეშმეს წყალმომარაგების მაგისტრალის მშენებლობის დაწყება	1
+OLAYLAR_FRANSA_KONTROL_1027:1317-01-09:0#b	olay_b	anlam	orta	Yegen (erkek kardesin oglu) icin disvuli (kiz kardesin oglu) yazilmis; Jean I, Louis X in oglu oldugundan dzmisculi olmali	...ძმისწულის, ჟან I-ის გარდაცვალებით თავი მეფედ გამოაცხადა	1
+OLAYLAR_ILIRYA0072:1779-01-01:0#b	olay_b	ekleme	orta	Kaynakta yok: "Şammar" kabilesi eklenmiş; kaynak yalnız Abde aşiretini söyler.	მმართველობა აბდეს ტომის იბნ ალის ოჯახში იყო	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0943-01-01:1#b	olay_b	anlam	orta	Veşmgîr Rey'i Rüknüddevle'ye kaptırır; çeviride özne/nesne ters: Rüknüddevle Rey'i kaybettiriliyor.	ვაშმგირი რეის ბუაიჰიდთა ამირა რუქნ ად-დაულასთან კარგავს (331/943).	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1039-01-01:0#b	olay_b	ad	orta	"Norman" sıfatı paralı askerlere değil Guaimario'ya bağlanmış (Guaimario Lombard prensidir).	სალერნოს პრინცი გუაიმარიო ნორმანი დაქირავებულების მხარდაჭერით ამალფის საჰერცოგოს ხელში იგდებს.	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1187-03-13:0#b	olay_b	anlam	yuksek	Tunus Benî Gāniye'den geri alınıyor; çeviri Gâniye'ye geri verildi diyor (ters anlam).	აბუ იუსუფ ალ-მანსურმა ტუნისი ბანუ ღანიასგან დაიბრუნა	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1207-01-01:0#b	olay_b	anlam	orta	"On lordluk" (on feodal pay) "ათკაციანი მმართველობა" (on kişilik yönetim) olmuş.	ვენეციელი თავადების ათი სენიორია	1
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#b	olay_b	anlam	orta	"top ipek" (kumas topu) yerine agirlik birimi "futa" (pood) kullanilmis	250 ათასი ტოტი აბრეშუმი	1
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1160-01-21:0#b	olay_b	anlam	yuksek	Normanlardan geri alindi; Gurcucede Normanlara geri verildi (dative) olmus, anlam ters.	ალმოჰადებმა მაჰდია ნორმანებისგან დაიბრუნეს	1
+OLAYLAR_ORTACAG_IRAN_TURAN:1266-01-01:0#b	olay_b	anlam	yuksek	Tr: Pervane Sinop'u Trabzon'dan geri aldı; çeviri Trabzon'a geri verdi (ters anlam)	მუინ ად-დინ სულეიმან ფერვანემ სინოპი ტრაპიზონისგან დაიბრუნა	1
+OLAYLAR_T5_1000A:1111-01-01:0#b	olay_b	anlam	yuksek	Geri aldı yerine Tancred a geri verdi anlamı (yön ters)	ილარსლანმა ელბისთანი ტანკრედისგან დაიბრუნა	1
+OLAYLAR_T5_1000A:1184-01-01:0#b	olay_b	anlam	yuksek	Haçlılardan geri aldı yerine Haçlılara geri verdi anlamı (yön ters)	რუბენ III-მ ადანა ჯვაროსნებისგან დაიბრუნა	1
+KRONOLOJI_ALMAN_1815_1871:1849-04-28:0#d	olay_d	anlam	orta	Gagern istifa etti; ceviri istifa talep etti (გადადგომა მოითხოვა) diyor	Reichsministerpräsident ჰაინრიხ ფონ გაგერნმა 10 მაისს გადადგა.	1
+KRONOLOJI_ALMAN_KUCUK_DEVLETLER:1886-06-13:0#d	olay_d	tarih_sayi	orta	Kaynakta yakalanma 12 Haziran, ölüm ertesi gün 13 Haziran; çeviri 12 Haziran tarihini yakalanmanın ertesi günü gibi veriyor.	მეფე ლუდვიგ II, 12 ივნისს დაპატიმრების მეორე დღეს, 1886 წლის 13 ივნისს ბერგ-ამ-შტარნბერგერ-ზეეში, გუდენთან ერთად, ტბაში გარდაიცვალა.	1
+OLAYLAR_ANTIK_AKDENIZ:-0094-01-01:0#d	olay_d	ad	orta	Kaynakta Roma-Pers-Pontus; çeviride Pers yerine Part (პართული) yazılmış.	კაპადოკია მომდევნო საუკუნეში რომაულ-სპარსულ-პონტურ დაპირისპირების ბუფერი გახდა.	1
+OLAYLAR_EK17:1789-04-07:0#d	olay_d	anlam	orta	yegeni III. Selim (kardesin oglu) yerine "დისწული" (kiz kardesin oglu) yazilmis; dogrusu ძმისწული	იმავე დღეს ძმისწული სელიმ III ტახტზე ავიდა.	1
+OLAYLAR_EK5:1801-04-01:0#d	olay_d	cevrilmemis	orta	"kölemen" (Memlük) Türkçe sözcük Gürcüce yazıya çevrilmeden aktarılmış ("ქოლემენ"); okur anlamaz.	ოსმალეთის სახელმწიფოს ერაყელმა მამლუქებმა მმართველებმა თავდასხმა ვერ აღკვეთეს	1
+OLAYLAR_EK5:1801-10-09:0#d	olay_d	cevrilmemis	orta	"kölemen beyleri" (Memlük beyleri) çevrilmeden "ქოლემენ ბეებსა" diye aktarılmış.	მაგრამ მამლუქ ბეებსა და ალბანურ ნაწილებს შორის ბატონობისთვის ბრძოლამ	1
+OLAYLAR_EK5:1824-06-01:0#d	olay_d	ad	orta	Kişi adı Türkî b. Abdullah, "თურქი" (Türk, etnik ad) diye çevrilmiş; özel ad Türkî olmalı.	ტურქი ბ. აბდულაჰმა (თურქი ბ. აბდულაჰმა ნაცვლად)	1
+OLAYLAR_EK5:1831-09-14:0#d	olay_d	cevrilmemis	orta	"Kölemen" (Memlük) çevrilmeden "ქოლემენ" diye aktarılmış (üç yerde: ქოლემენები, ქოლემენური).	მამლუქები ... მამლუქური მმართველობა	1
+OLAYLAR_EK7:1834-07-08:0#d	olay_d	tarih_sayi	orta	"bin dört yüzer kişilik" sayisi "ათას ოთხას-ოთხასკაციანი" diye bozuk/tekrarli yazilmis (1400 yerine belirsiz)	დაახლოებით 1400-კაციანი ბატალიონები	1
+OLAYLAR_GEZGINLER:1245-04-16:0#d	olay_d	ad	orta	Giovanni da Pian del Carpine adindaki "da" (-dan/-li) Gurcuce "და" (ve) olarak cevrilmis; iki kisi gibi okunuyor.	ფრანცისკელი ბერი ჯოვანი დელ პიან დე კარპინე (ჯოვანი პიანო დელ კარპინე)	1
+OLAYLAR_LAB19_BOS_1119_D:1665-01-01:0#d	olay_d	bozuk	orta	Daur beyi Albazi ifadesi bozuk: "დაურთა" (eklendi) fiili gibi okunuyor, Daur etnik adı ve cümle yapısı kayıp	...საზამთრო სადგომები დაურ ბეგ ალბაზის მიწებში, იაკსას დაბის ტერიტორიაზე იდგა.	1
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1220-01-01:0#d	olay_d	anlam	orta	Kaynakta cocuk yastaki oglu tahta cikti; ceviride "vaqis asuli" (oglunun kizi) yazilmis.	ტახტზე მცირეწლოვანი ვაჟის ასული → ტახტზე მცირეწლოვანი ვაჟი ავიდა	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1244-10-20:0#d	olay_d	anlam	yuksek	Kudüs Haçlılardan geri alındı; çeviri 'Haçlılara geri verildi' diyor (ters anlam).	ღაზას მახლობლად ბრძოლის შემდეგ იერუსალიმი ჯვაროსნებისგან დაიბრუნეს (16 ჯუმადა ალ-ულა 642).	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1247-01-01:1#d	olay_d	anlam	yuksek	Eyyûb Taberiye'yi Haçlılar'dan geri aldı; çeviri 'Haçlılara geri verdi' (ters anlam).	სულთანმა აიუბმა ტიბერია 1247 წელს ჯვაროსნებისგან დაიბრუნა.	1
+OLAYLAR_ORTACAG_BIZANS_BALKAN:0904-07-31:0#d	olay_d	anlam	orta	Geçmiş zaman 'aldı' yerine gelecek/geniş zaman 'აიღებს' kullanılmış; sonraki cümleler geçmiş.	რენეგატ ლეონ ტრიპოლელის მეთაურობით არაბულმა ფლოტმა სამდღიანი ალყის შემდეგ 904 წლის 31 ივლისს სალონიკი აიღო;	1
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	anlam	orta	Kaynakta Constance "amcası kızı" (ბიძაშვილი); çeviride "mamida" (halası) yazılmış.	მემკვიდრედ მისი ბიძაშვილი კონსტანცია (ჰოენშტაუფენელი ჰაინრიხ VI-ის მეუღლე) იყო გათვალისწინებული	1
+OLAYLAR_P0917KOSU13:1770-09-01:0#d	olay_d	ad	orta	Kartal (Kagul) muharebesi yer adi olarak Kartli anlamina gelen ქართალი seklinde verilmis.	კაგულის მარცხის შემდეგ	1
+OLAYLAR_P0917KOSU13:1770-09-01:0#d	olay_d	anlam	orta	"Gedik bataryalari" (gedik acan toplar) ozel ad gibi "Gedik" olarak cevrilmis.	ბრეშ-ბატარეების ცეცხლისა	1
+OLAYLAR_SESSIZBORC0919:1430-01-01:0#d	olay_d	anlam	orta	Patras Latinlerden geri alindi; ceviri "ლათინებს დაუბრუნა" (Latinlere geri verdi) diyor, ters anlam.	პატრა ლათინებისგან დაიბრუნა	1
+OLAYLAR_T5_1000A:1172-01-01:0#d	olay_d	anlam	orta	Adana, Misis, Tarsus Bizanslilardan geri alindi; ceviri "ბიზანტიელებს დაუბრუნა" (Bizanslilara geri verdi) diyor, ters anlam.	ადანა, მისისი და ტარსუსი ბიზანტიელებისგან დაიბრუნა	1
+# Temmuz # [ÇELİŞKİ-# BALKAN-HALEF: kaynaklar #/#/#/# Temmuz arasında ayrışır — TDV «Edirne» #, TDV «Bulgaristan» #; Çetin, TÜBA «Millî Mücadele Döneminde Edirne» #; TTK «Balkan Harbi» # (# Temmuz Kırklareli); Zamacı, Balkan Araştırma Enst. Dergisi #/# (#) s.#: # (# Kırklareli); Tamat, Atatürk Yolu 		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+# — YIL hassasiyeti · TDV malatya ay/gün vermiyor (uzun kayıt)		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK2:1793-06-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK2:1793-06-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK8:1921-09-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK8:1921-09-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK9:1741-06-12:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK9:1741-06-12:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK:1301-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK:1301-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_KI117:1695-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_KI117:1695-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
