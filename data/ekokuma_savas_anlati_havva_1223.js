@@ -1,6 +1,10 @@
 // ============================================================================
 // EK OKUMA — SAVAŞ ANLATISI PİLOTU (HAVVA, 23 Aralık 2026) — 5 savaş × (seyir + rakam) = 10 kart
-// AD ALANI: yalnız window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223. index.html / js/app.js DOKUNULMADI;
+// AD ALANI: yalnız // SAVAŞ-TAM 23.12 (tsv savas-pay-HAVVA satır 81-88, listenin sonu): 8 savaş × 2 = 16 kart. OKUNAN: Bury 1923 (Later Roman Empire I, archive.org tam metin: Roma 410, Aquileia 452),
+//   Jordanes (Mierow 1915), Geyik GDAAD 38/2022 (Edirne 1205, DergiPark), Akropolites (Heisenberg Yunanca OCR), Nicol 1984 (Despotate of Epiros), Ostrogorsky 1969 (Klokotnitsa, 1261),
+//   Miller 1908 + Muntaner (Hakluyt, Goodenough) (Picotin), Açar İran Çalışmaları D. 8/1 2024 (Şîraz 1758). yayin_adayi:true yalnız Roma-seyir, Edirne x2, Klokotnitsa-seyir, 1261-seyir, Akheloos-seyir, Şîraz x2.
+//   OKUNMADI: Geanakoplos, Macrides/Akropolites çevirisi, Fine, Chronicle of Morea, Prosper/Orosius/Zosimos doğrudan, Villehardouin doğrudan. Picotin adı/günü okunan kaynakta yok (false). TDV kullanılmadı.
+window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223. index.html / js/app.js DOKUNULMADI;
 //   yükleyici satırı (_EKOKUMA_DOSYA_ADLARI) ek okuma sekmesi oturumuna/KASA'ya borçtur.
 // Plan: denetim/EK-OKUMA-YENI-1223/PLAN.md. Hepsi yayin_adayi:false (pilot; açma kararı koordinatörde).
 // OKUNAN KAYNAKLAR (metni açılıp okundu; PDF'ler repoda YOK): DergiPark hakemli makaleler (USAD, Tarih İncelemeleri, Tarih Dergisi,
@@ -1158,5 +1162,85 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
   kaynak:"OKUNAN: Acropolites, ed. Heisenberg, §§ 25-26, s. 42-43; Nicol 1984 s. 4. Sayılar: kaynakta yok (yalnız Kuman birliği 'bini geçmez').",
   ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): tek sayı Akropolites'in Kuman birliği; diğer ordu sayıları kaynakta yok. Yunanca OCR. yayin_adayi:false (toplam mevcut yok; kart rakamsız).",
   yayin_adayi:false },
+
+{ id:"sa-istanbul-1261-seyir", tur:"savas-hikayesi",
+  baslik:"İstanbul'un geri alınışı (1261): Strategopulos şafakta korumasız şehre girdi",
+  olay:["1261-07-25|İznik birlikleri İstanbul'a girdi — Bizans İmparatorluğu yeniden kuruldu"],
+  kisa:"Ostrogorsky'ye göre Trakya'daki İznik komutanı Alexios Strategopulos, Venedik donanması ve Frank garnizonunun çoğu uzakta iken 25 Temmuz 1261 şafağında şehri neredeyse savunmasız aldı.",
+  metin:"Ostrogorsky'ye göre Latin İmparatorluğu'nun sonu ve İstanbul'un Bizans'a dönüşü 'şaşırtıcı bir kolaylıkla' gerçekleşti ve neredeyse tesadüf eseri görünür. İmparator Mihail VIII, Trakya'ya Bulgar sınırını gözlemek için küçük bir kuvvetle gönderdiği komutan Alexios Strategopulus'un şehir yakınında keşif yaparken kenti neredeyse korumasız bulmasını beklemiyordu. Ağustos 1260'ta bir yıllığına yapılan ateşkes sürüyordu ve Venedik donanması Frank garnizonunun büyük bölümüyle, Karadeniz'in güney kıyısındaki Daphnusium adası kalesini kuşatmak üzere ayrılmıştı. Strategopulus hemen saldırdı ve şehri 25 Temmuz 1261 şafağında 'hemen hiç direnişle karşılaşmadan' aldı. II. Baudouin ve adamları kaçtı; Latin egemenliği sona erdi. Mihail VIII 15 Ağustos'ta şehre törenle girdi. Miller, Strategopulos'un önceki yıl Epir'de Nikeforos'a esir düştüğünü, serbest bırakıldıktan sonra İstanbul'u aldığını ekler.",
+  kesinlik:"kesin",
+  kaynak:"OKUNAN: George Ostrogorsky, History of the Byzantine State (çev. J. Hussey, Oxford/Rutgers 1969, 2. baskı) 'Latin Rule and the Byzantine Restoration (1204-82)' bölümü, 1261 paragrafı (archive.org kupdf.net_george-ostrogorsky-history-of-the-byzantine-state tam metin; OCR bozuk, ilgili paragraf okunur); William Miller, The Latins in the Levant (1908) s. 114-115 Strategopoulos notu. Ünal Tanrıverdi, Ortaçağ Araştırmaları Dergisi 2/2 (2019) s. 214-226 'Haziran' diye yazar (hata; kullanılmadı).",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Ostrogorsky 1969 (akademik, günü 25 Temmuz 1261 verir, kronolojiyle aynı). Tanrıverdi (OAD 2/2, 2019) şehrin '25 Haziran'da' alındığını yazar: Ostrogorsky ve atlas 25 Temmuz; Tanrıverdi'nin Haziran'ı yazım hatası sayıldı, gün DEĞİŞTİRİLMEDİ. Jülyen takvimi (1582 öncesi, kaynak günü yazıldı). Geanakoplos ve Akropolites (Macrides) erişilemedi: okunmadı. yayin_adayi:true (tek akademik kaynak açılıp okundu).",
+  yayin_adayi:true },
+
+{ id:"sa-istanbul-1261-rakam", tur:"savas-hikayesi",
+  baslik:"İstanbul 1261: sayı yok; 57 yıllık Latin hâkimiyeti ve bir yıllık ateşkes",
+  olay:["1261-07-25|İznik birlikleri İstanbul'a girdi — Bizans İmparatorluğu yeniden kuruldu"],
+  kisa:"Ostrogorsky ordu ve kayıp sayısı vermez; yalnız Latin hâkimiyetinin 57 yıl sürdüğünü ve 1260 ateşkesinin bir yıllık olduğunu yazar.",
+  metin:"Ostrogorsky'nin 1261 paragrafında Strategopulus'un kuvveti, şehirde kalan Latin muhafızların sayısı, ölü ve esir sayısı yoktur (kaynakta yok); yalnız 'küçük bir kuvvet'ten söz eder. Sayısal ifadeler şunlardır: Ağustos 1260'ta 'bir yıllığına' yapılan ateşkes sürüyordu; Latin egemenliği 57 yıl sürdü (1204-1261); Mihail VIII şehre fetihten 21 gün sonra, 15 Ağustos'ta girdi (25 Temmuz'dan hesaplanır). Aynı yıl Mart'ta imzalanan Nymphaion Antlaşması ile Ceneviz'e sözü verilen donanma desteği bu fetihte kullanılmadı.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Ostrogorsky, History of the Byzantine State (1969), 1261 paragrafı; Tanrıverdi, OAD 2/2 (2019), s. 214-216 (Nymphaion ve 15 Ağustos). Sayılar: kaynakta yok.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): sayı yok; kart yalnız okunan sayısal ifadeleri verir. 'Nymphaion donanma desteği kullanılmadı' Tanrıverdi'den ('ittifakın bu konuda herhangi bir katkısı olmamıştır'). yayin_adayi:false (rakam kartı boş).",
+  yayin_adayi:false },
+
+{ id:"sa-picotin-1316-seyir", tur:"savas-hikayesi",
+  baslik:"Picotin Muharebesi (1316): Mayorkalı Ferdinand ile Mathilde taraftarları, okunan kaynakta adsız",
+  olay:["1316-02-22|Picotin'de Ferdinand, Mathilde'nin tarafındaki kuvvetleri yendi"],
+  kisa:"Miller'e göre Ferdinand'ın Katalan askerleri Elis yakınında Frank-Burgonya kuvvetini ağır yenilgiye uğrattı; Picotin adı ve 22 Şubat günü okunan kaynaklarda yok.",
+  metin:"Miller'e göre Mayorkalı Infante Ferdinand, Akova Leydisi Marguerite'in kızı Isabelle ile evlenip Akhaia üzerindeki hakları devraldı ve 1315 yazında Glarentza yakınına çıkarak kentteki küçük kuvveti bozdu, Elis ovasını ele geçirdi. Prenses Mathilde ve kocası Burgonyalı Louis Mora'ya gelince Mathilde önce Navarino limanına çıktı, Patras Başpiskoposu kentini tuttu, Naksos Dükü yardım gönderdi. Miller'e göre Ferdinand'ın Katalan askerleri 'antik Elis kentinin yakınında' Frankları ve Burgonyalı müttefiklerini ağır bir yenilgiye uğrattı ve Mathilde kocasını acele çağırtmak zorunda kaldı. Muhtemelen atlasın 'Picotin' dediği çatışma budur; ancak Miller yer adını ve günü vermez ve eşleştirme çıkarımdır. Louis 5 Temmuz 1316'da Manolada'da Ferdinand'ı yendi; bu ayrı bir muharebedir.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: William Miller, The Latins in the Levant: A History of Frankish Greece (1204-1566), London 1908, 'The Catalans and their Neighbours' bölümü s. 253-257 (archive.org latinsinlevanthi00mill); Ramon Muntaner, Chronicle, İng. çev. Lady Goodenough, Hakluyt Society 1921 cilt II, bölüm 267 (Glarentza çıkarması; Picotin anılmaz). OKUNMADI: Chronicle of Morea (Aragon ve Fransız sürümleri), Longnon, Topping, Setton.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): 'Picotin' adı ve 22 Şubat 1316 günü okunan akademik kaynaklarda GEÇMİYOR (Miller 1908 ve Muntaner tanık anlatısı gün vermez); atlas günü doğrulanamadı, değiştirilmedi. Miller 1908 eski bir monografidir ve eşleştirme çıkarımdır. Jülyen/Gregoryen: 1582 öncesi, kaynak günü yazıldı. yayin_adayi:false (savaşın adı ve günü okunan kaynakla doğrulanmadı).",
+  yayin_adayi:false },
+
+{ id:"sa-picotin-1316-rakam", tur:"savas-hikayesi",
+  baslik:"Picotin: sayı yok; Muntaner'e göre Glarentza'da 200 atlı karşısında 50 atlı",
+  olay:["1316-02-22|Picotin'de Ferdinand, Mathilde'nin tarafındaki kuvvetleri yendi"],
+  kisa:"Picotin için okunan kaynaklarda mevcut ve kayıp sayısı yok; Muntaner Glarentza çıkarmasında 200 atlıya karşı yaklaşık 50 atlı verir.",
+  metin:"Picotin çatışmasının mevcudu, ölü ve esir sayısı Miller 1908 ve Muntaner'de yoktur (kaynakta yok). Muntaner (tanık, Ferdinand'ın yoldaşı) 1315'teki Glarentza çıkarması için şunları yazar: şehirden 'tam iki yüz atlı' çıkmıştır, karaya çıkan 'yaklaşık elli atlı' ile almugavar'lar ve arbaletçiler onları yenip şehre kadar kovalamıştır; kentte 'merhamet, efendim' diye bağırışılınca Ferdinand katliamı durdurmuştur. Miller, Louis'nin Manolada'da (5 Temmuz 1316) Mora'daki Rum birlikleriyle rakibinden 'üç kat' fazla askeri olduğunu yazar. Bu iki rakam Picotin'e değil, Glarentza ve Manolada'ya aittir; kartta karışmaması için ayrı yazılmıştır.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Muntaner, Chronicle II, böl. 267 (s. 640-641); Miller 1908 s. 254-255. Picotin sayıları: kaynakta yok.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): Picotin için sayı yok; verilen rakamlar başka çatışmalara aittir ve öyle etiketlendi. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-akheloos-1358-seyir", tur:"savas-hikayesi",
+  baslik:"Akheloos Muharebesi (1358/59): Despot II. Nikeforos Arnavutlara karşı",
+  olay:["1358-01-01|II. Nikeforos'un Akheloos yakınında Arnavutlara karşı savaşta ölmesi"],
+  kisa:"Nicol'a göre Nikeforos, isyan eden Arnavutları ezmek için Akheloos yakınında saldırdı; 1359 baharında ordusu yok edildi, kendisi öldürüldü.",
+  metin:"Nicol'a göre Epir'in son kalıtsal Despotu Nikeforos 1356'da gemilerle Tesalya'ya çıktı, Tesalyalılar ve Akarnanyalılar onu coşkuyla karşıladı. Seferin ardından Stefan Duşan'ın dul eşinin kız kardeşi olan bir Sırp hanımla evlenmek için karısı Maria Kantakuzena'yı (Kantakuzenos'un kızı) boşamaya kalkınca Epir'deki Arnavutlar bunu bahane edip isyan etti ve Kantakuzenos ailesine bağlılık ilan etti; Maria'nın geri çağrılmaması hâlinde savaşa girişeceklerini söylediler. Nikeforos eşini geri çağırdı, fakat Arnavutlara otoritesini kanıtlamak için Maria gelmeden harekete geçti. Tesalya kıyısında akın yapan Türk korsanların yardımıyla Akheloos yakınında Arnavutlara saldırdı; Nicol'a göre 1359 baharında ordusu yok edildi, kendisi savaşta öldürüldü. Komnenos-Dukas-Angelos hanedanının bu son Despotu Epir'i üç yıl iki ay yönetmişti.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Donald M. Nicol, The Despotate of Epiros 1267-1479: A Contribution to the History of Greece in the Middle Ages (Cambridge, 1984; archive.org 'despipiros' tam metin), 'The Serbian occupation' bölümü, s. 133-136, dn. 43-47 ve Albanian Arta bölümü (s. 141-142). Nicol'un dayandığı Kantakouzenos IV.43, Gregoras, Ioannina Kroniği doğrudan okunmadı.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Nicol 1984 (akademik monografi). YIL ÇELİŞKİSİ: atlas kronolojisi ve tsv 1358; Nicol 'spring of 1359' verir (Ioannina Kroniği A.M. 6866 = 1357-8 tarihini 'almost certainly wrong' sayar; dn. 47'ye göre muharebe Şubat ... arasındadır, OCR'da dipnotun devamı kesik). Atlas yılı 1358 DEĞİŞTİRİLMEDİ; ikinci bağımsız kaynak okunmadı, çelişki açık. Gün: kaynakta yok. yayin_adayi:true (akademik monografi açılıp okundu; yıl beyanlı).",
+  yayin_adayi:true },
+
+{ id:"sa-akheloos-1358-rakam", tur:"savas-hikayesi",
+  baslik:"Akheloos: sayı yok; 'tüm ordu yok edildi', saltanat 3 yıl 2 ay",
+  olay:["1358-01-01|II. Nikeforos'un Akheloos yakınında Arnavutlara karşı savaşta ölmesi"],
+  kisa:"Nicol ordu büyüklüğü ve ölü sayısı vermez; yalnız ordunun tamamen yok edildiğini, Nikeforos'un üç yıl iki ay hükümdarlık yaptığını yazar.",
+  metin:"Nicol'un okunan sayfalarında Nikeforos'un ve Arnavut güçlerinin mevcudu, ölü ve esir sayısı yoktur (kaynakta yok). Verilen sayısal bilgiler şunlardır: 'tüm ordusu yok edildi' ifadesi, Nikeforos'un Ioannina Kroniği'ne göre Epir'i üç yıl iki ay, yani 1356'dan 1359'a kadar yönetmesi ve Ioannina Kroniği'nin ölümü A.M. 6866 (= 1357-8) tarihine koyması; Nicol bunu 'neredeyse kesin yanlış' bulur ve muharebeyi 1359 baharına yerleştirir. Savaşta Türk korsanların kaç kişi olduğu da kaynakta yok. Arnavutların 'Akheloos'a kadar güneyde yerleşik ve örgütlü' olduğu, Nicol'a göre 1359'daki yenilginin asıl anlamıdır; Gjin Boua Spata'nın Arnavut komutan olabileceği yalnız bir ihtimal olarak anılır.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Nicol, Despotate of Epiros (1984), s. 135-136 ve 141-142. Sayılar: kaynakta yok.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): sayı yok; yıl çelişkisi (1358 atlas / 1359 Nicol / A.M. 6866 = 1357-8 Ioannina Kroniği) seyir kartında. yayin_adayi:false (rakam kartı boş, tek kaynak).",
+  yayin_adayi:false },
+
+{ id:"sa-siraz-kusatmasi-1758-seyir", tur:"savas-hikayesi",
+  baslik:"Şîraz kuşatması (1758): Kaçar ordusu Kerim Han'ın kalesinde dağıldı",
+  olay:["1758-01-01|Muhammed Hasan Han Şîraz'ı kuşattı; Kerim Han onu yendi"],
+  kisa:"Cafer Açar'a göre Muhammed Hasan Han Kaçar bahar başında Şiraz'ı kuşattı; erzak sıkıntısı, kervan baskını ve ordugâhtaki isyan kuşatmayı bitirdi.",
+  metin:"Cafer Açar'a göre Muhammed Hasan Han Kaçar 15 Aralık 1757'de direnişle karşılaşmadan İsfahan'a girdi, üç ay kaldı ve bahar başında Azerbaycan, Mazenderan, Esterabad, Irak-ı Acem, Özbek ve Afgan askerlerinden oluşan altmış-yetmiş bin kişilik orduyla Şiraz'ı kuşattı. Kerim Han Fars halkını erzak ve hayvanlarıyla birlikte kaleye topladı; Kaçarlar Nedr Han Zend'in kuvvetini şehir dışında bozdu ve kaleyi abluka etti, ama kendileri erzak ve yem sıkıntısına düştü. Yük hayvanları üç menzil uzaktaki Erdekan'a gönderilince Kerim Han, Şeyh Ali Han'a kervana gece baskını yaptırdı. Öfkelenen Kaçar generalleri Muhammed Hasan Han'ın çadırına yürüdü, Afgan taburu Zendlere katıldı, Kaçar askeri kendi ordugâhını yağmaladı. Muhammed Hasan Han İsfahan'a, sonra Gürgan'a kaçtı.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Cafer Açar, 'Nadir Şah Afşar'ın Ölümünden Sonra İran'da İktidar Savaşları ve Kerim Han Zend'in İktidar Yürüyüşü (1747-1763)', İran Çalışmaları Dergisi 8/1 (2024), s. 23-52 (DOI 10.33201/iranian.1416099), 'Zend-Kaçar Mücadelesi' bölümü (s. 39-45) tam okundu; PDF dergipark.org.tr/en/download/article-file/3645251. OKUNMADI: Gaffârî-yi Kâşânî, Mûsevî, Golistâne, Perry (makalenin kullandığı birincil/ikincil eserler).",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Açar 2024 (hakemli, DergiPark). Atlas kronoloji günü 1758-01-01 yıl-hassasiyeti ('Mart 1758'); Açar kuşatmayı 'bahar başı' verir, kesin gün yok. GÜN/YIL ÇELİŞKİSİ: Açar, Kaçar ordusunun dağıldığı günü '3 Temmuz 1757' yazar, oysa aynı metinde Muhammed Hasan Han 15 Aralık 1757'de İsfahan'a girer ve kuşatma ondan sonra başlar; kendi içinde tutarsızdır (1758 beklenir), gün doğrulanamadı. Ölüm yılı: Açar 1759 (başka kaynaklarda 1758 görülür; okunmadı). Jülyen/Gregoryen farkı yok. yayin_adayi:true (tek hakemli makale, açılıp okundu; gün tutarsızlığı beyanlı).",
+  yayin_adayi:true },
+
+{ id:"sa-siraz-kusatmasi-1758-rakam", tur:"savas-hikayesi",
+  baslik:"Şîraz kuşatması: altmış-yetmiş bin kişilik Kaçar ordusu, 2.000 at ve 12.000 katır",
+  olay:["1758-01-01|Muhammed Hasan Han Şîraz'ı kuşattı; Kerim Han onu yendi"],
+  kisa:"Açar'a göre kuşatan ordu 60-70 bin kişiydi; Kaçarlar 2.000 at ve 12.000 katırlık kervanı Zend baskınında kaybetti.",
+  metin:"Cafer Açar'a göre Muhammed Hasan Han Şiraz'a 'altmış-yetmiş bin kişilik' bir orduyla yürüdü; Zend ordusunun mevcudu bu kuşatma için verilmemiştir (kaynakta yok). Feth Ali Han Afşar Areşlu ile İbrahim Han Beğayiri, Kazrun'daki Şeyh Ali Han'ı bertaraf etmek için 'beş bin kişilik' kuvvetle gönderildi. Yük hayvanlarının yemlendiği kervan 'iki bin at ve on iki bin katır'dan oluşuyordu; Şeyh Ali Han'ın 'yüzlerce' savaşçısı onu gece yakalayıp sürüleri Şiraz'a getirdi. Kaçar ve Zend ölü sayıları kaynakta yok. İsfahan'da 6-7 ay süren kıtlıkta 12-21 bin kişinin öldüğü kaydı Şiraz kuşatmasına değil, Kaçarların İsfahan işgaline aittir. Aynı makale 1753 Esterabad kuşatması için 'kırk bini bulan Zend kuvveti' der; bu başka bir savaştır.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Cafer Açar, İran Çalışmaları Dergisi 8/1 (2024), s. 39-45 (Gaffârî-yi Kâşânî, Mûsevî, Sârevî aktarımlarıyla; makalenin sayıları 'X'e göre' alındı). Kayıp sayıları: kaynakta yok.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): rakamlar yalnız Açar 2024'ten; ölü/yaralı sayıları kaynakta yok. Tek kaynak, birincil metinlerden aktarma. yayin_adayi:true (tek hakemli makale, rakamlar 'kaynağa göre' belirtilmiş).",
+  yayin_adayi:true },
 
 ];
