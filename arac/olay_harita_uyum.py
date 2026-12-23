@@ -8,9 +8,14 @@ dönem gövdesi olay gününün ±PENCERE gün içinde değişiyor mu ölçülü
   · UYUMLU (±N gün)   aynı, ama değişim olay gününden N gün kayık (en yakın sınır seçilir)
   · UYUMSUZ           pencerede hiç gövde değişimi yok · yön ters · alan farkı < --min-km2 ·
                       değişim olay yerinden > --esik-km uzakta
+  · UYUMLU-MERKEZE-DEVİR  UYUMSUZ çıkacaktı, ama olay 1281 öncesinde, olay yeri k≥4 nokta ve zinciri (s:) pencere
+                      içinde maddenin devletlerinden birini ilgilendirecek biçimde değişiyor: motor bu noktaya
+                      kendi peteğini vermez, merkeze devreder (uret_petek.py MOTOR_TARIH_BASI_MERKEZ).
+                      Haritada değişim GÖRÜNMEZ; tasarım sonucudur. Motorun merkez istisnaları burada okunmaz.
   · ÖLÇÜLEMEDİ        tarih okunamadı/MÖ ya da devlet kimliği harita dönemlerinde yok
 Yön: toprak-kazanc → devlet alanı ↑ (ya da taraflardan biri ↓) · toprak-kayip → devlet ↓ (ya da bir taraf ↑) ·
   kuruluş/son → dönemin başlaması/bitmesi · öteki türler (isgal, antlasma, bolunme…) → herhangi bir değişim.
+  devlet __BOSLUK__ ise (toprak boşluğa düştü) taraflar KAYBEDENDİR: yönleri ters çevrilmez, "azalış" beklenir.
 Yakınlık: olay yeri `yer_kon` koordinatı; yoksa `odak_yer`/`yer` adı data/yerlesimler*.js + sehirler.js
   tablosundan koordinata çevrilir (bulunamazsa yakınlık "ölçülmedi" yazılır, hüküm yakınlığa bakmadan verilir).
 Girdi : data/devletler_harita.js (ÜRETİLMİŞ; yoksa önce `py arac/kodla.py coz-c data data/devletler_harita.js`).
@@ -109,6 +114,67 @@ def yer_tablosu():
     return {fold(ad): v for ad, v in ham.items()}
 
 
+K4_BETIK = r"""
+const fs = require("fs"), vm = require("vm"), path = require("path");
+const window = {};
+const ctx = vm.createContext({ window, console: { log() {}, warn() {}, error() {} } });
+for (const rel of fs.readFileSync(0, "utf8").split("\n").filter(Boolean)) {
+  try { vm.runInContext(fs.readFileSync(path.join(process.argv[1], rel), "utf8"), ctx); } catch (e) { continue; }
+}
+const out = {};
+for (const v of Object.values(window)) {
+  if (!Array.isArray(v)) continue;
+  for (const m of v) {
+    if (m && typeof m.ad === "string" && typeof m.lat === "number" && Array.isArray(m.s) && !out[m.ad])
+      out[m.ad] = { k: m.k || 0, s: m.s.map(p => [p.f, p.t, p.d]) };
+  }
+}
+process.stdout.write(JSON.stringify(out));
+"""
+
+
+def zincir_tablosu():
+    """yer adı → {k, s:[[f,t,d]]} (yerlesimler*.js; SALT OKUR)."""
+    dosyalar = [x for x in index_kaynaklari(KOK) if re.match(r"^data/yerlesimler[^/]*\.js$", x)]
+    r = subprocess.run(["node", "-e", K4_BETIK, KOK], input="\n".join(dosyalar).encode("utf-8"), capture_output=True)
+    if r.returncode != 0:
+        sys.stderr.write(r.stderr.decode("utf-8", "replace")[:600])
+        raise SystemExit(2)
+    return {fold(ad): v for ad, v in json.loads(r.stdout.decode("utf-8")).items()}
+
+
+def merkeze_devir(m, gun, zincirler, pencere):
+    """1281 öncesi k≥4 olay yerinin zinciri pencerede değişiyorsa (ve merkez noktası değişmiyorsa) açıklama."""
+    if gun >= iso("1281-01-01"):
+        return None
+    ilgili = set(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
+    ilgili.discard("__BOSLUK__")
+    adlar = [m.get("yer_id")] + (m.get("odak_yer") or []) + (m.get("yer") or "").split(",")
+    devir = []
+    for ad in dict.fromkeys(x.strip() for x in adlar if x and x.strip()):
+        z = zincirler.get(fold(ad))
+        if not z:
+            continue
+
+        def sahip(g):
+            for f_, t_, d in z["s"]:
+                f_, t_ = iso(f_), iso(t_)
+                if f_ is not None and t_ is not None and f_ <= g < t_:
+                    return d
+            return None
+
+        for sn in (iso(x) for p in z["s"] for x in p[:2]):
+            if sn is None or abs((sn - gun).days) > pencere or sn <= datetime.date.min:
+                continue
+            once, sonra = sahip(sn - datetime.timedelta(days=1)), sahip(sn)
+            if once != sonra and ilgili & {once, sonra}:
+                if z["k"] < 4:
+                    return None   # merkez derecesinde nokta da değişiyor: değişim haritada görünmeliydi
+                devir.append("%s k:%d %s→%s" % (ad, z["k"], once, sonra))
+                break
+    return "; ".join(devir) or None
+
+
 def km_nokta_geom(lat, lon, g):
     """Noktanın geometriye uzaklığı (km, yaklaşık; içindeyse 0)."""
     if g is None or g.is_empty:
@@ -133,6 +199,7 @@ def main():
         raise SystemExit(2)
     maddeler, hatalar = yukle_maddeler()
     yerler = yer_tablosu()
+    zincirler = zincir_tablosu()
     secili = []
     for m in maddeler:
         ids = ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or [])
@@ -230,6 +297,8 @@ def main():
         for did in adaylar:
             ters = {"artis": "azalis", "azalis": "artis", "degisim": "degisim"}
             bek = beklenen if did == dev else ters[beklenen]
+            if dev == "__BOSLUK__" and beklenen != "degisim":
+                bek = "azalis"   # toprak boşluğa düştü: taraf kaybeder, yön ters çevrilmez
             for sn in sinirlar(did, gun):
                 d = degisim(did, sn)
                 if d is None:
@@ -244,7 +313,11 @@ def main():
                           (bek == "azalis" and alan <= -a.min_km2)
                 bulgular.append((did, kayma, alan, yak, yon, durum))
                 break  # bu aday için en yakın değişim yeter
+        devir = merkeze_devir(m, gun, zincirler, a.pencere)
         if not bulgular:
+            if devir:
+                sat.append({**ozet, "hukum": "UYUMLU-MERKEZE-DEVİR", "alan": "0", "not": devir})
+                continue
             sat.append({**ozet, "hukum": "UYUMSUZ", "alan": "0",
                         "not": "±%d gün içinde hiçbir devletin gövdesi değişmedi (%s)" % (a.pencere, ",".join(adaylar)[:60])})
             continue
@@ -258,6 +331,8 @@ def main():
             hukum = "UYUMSUZ"
             nt = "%s: %s" % (b[0], ("yön olayın türüne ters/alan farkı <%d km²" % a.min_km2) if not b[4]
                              else "değişim olay yerinden %.0f km uzakta" % b[3])
+            if devir and (b[3] is None or b[3] > a.esik_km):   # değişim olay yerinde görünmüyor
+                hukum, nt = "UYUMLU-MERKEZE-DEVİR", "%s (devirsiz hüküm: %s)" % (devir, nt)
         sat.append({**ozet, "alan": "%.0f" % b[2], "kayma": str(b[1]), "yak": "" if b[3] is None else "%.0f" % b[3],
                     "hukum": hukum, "not": nt})
     w = csv.writer(open(out, "w", encoding="utf-8", newline=""), delimiter="\t")
@@ -268,7 +343,7 @@ def main():
                     s["kayma"], s["yak"], s["yerk"], s["hukum"], s["not"]])
     say = Counter(re.sub(r" \(.*", "", s["hukum"]) for s in sat)
     pay = sum(1 for s in sat if s["hukum"].startswith("UYUMLU (±"))
-    olc = sum(1 for s in sat if s["hukum"].startswith("UYUMLU") and s["yak"] != "")
+    olc = sum(1 for s in sat if s["hukum"].startswith("UYUMLU") and "DEVİR" not in s["hukum"] and s["yak"] != "")
     print("KOŞU ÖNCESİ · grup %s · madde %d · %s · ±gün payıyla %d · yakınlığı ölçülen UYUMLU %d"
           % (a.grup, len(sat), dict(say), pay, olc))
     if hatalar:
