@@ -304,7 +304,7 @@ Ceviri.ekle("id","devlet",{
 "bremen-sehri":["Kota Hanse Bebas Bremen", "dc7d6eb5"],
 "brescia-komunu":["Komune Brescia", "13195b1f"],
 "bretanya":["Kadipaten Brittany", "130a090f"],
-"brezilya-cumhuriyeti":["Republik Amerika Serikat Brasil", "65b8d4f7"],
+"brezilya-cumhuriyeti":["Republik Serikat Brasil", "65b8d4f7"],
 "brezilya-imparatorlugu":["Kekaisaran Brasil", "a9319e06"],
 "britanya-imparatorlugu-carausius":["Negara Separatis Britania-Galia (Carausius dan Allectus)", "a59599c3"],
 "brixen-piskoposlugu":["Kepangeranan-Keuskupan Brixen (Bressanone)", "5e325242"],

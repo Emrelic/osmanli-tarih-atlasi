@@ -428,7 +428,7 @@ Ceviri.ekle("fr","devlet",{
 "cizre-emirligi":["l'émirat de Cizre (beys de Cizre)", "51beba4e"],
 "coba":["le royaume de Cobá", "3a891116"],
 "cobaniler":["les Chobanides", "8ab54e51"],
-"cobanogullari":["les Chobanides", "904b9c9e"],
+"cobanogullari":["les Çobanoğulları", "904b9c9e"],
 "cohor-sultanligi":["le sultanat de Johor", "a7b73f93"],
 "cola":["l'Empire chola", "6580a77a"],
 "colla-krallik":["le royaume colla (Qulla)", "1033a707"],

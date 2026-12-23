@@ -1143,7 +1143,7 @@ Ceviri.ekle("es","devlet",{
 "kongo-kinsasa":["Congo (Léopoldville) → Zaire (27-10-1971) → República Democrática del Congo (17-05-1997)", "66b6ff71"],
 "kongo-kralligi":["Reino del Congo", "1326bcf4"],
 "kongo-serbest-devleti":["Estado Libre del Congo", "d32b5b86"],
-"kongre-polonyasi":["Polonia del Congreso (Polonia rusa)", "65bdf64b"],
+"kongre-polonyasi":["Polonia del Congreso (Reino de Polonia)", "65bdf64b"],
 "konstantin-beyligi":["Beylicato de Constantina (Ahmed Bey)", "2da857d7"],
 "kore-gecici-hukumeti":["Gobierno Provisional de la República de Corea", "9dc35326"],
 "korint":["Corinto", "bccdda58"],

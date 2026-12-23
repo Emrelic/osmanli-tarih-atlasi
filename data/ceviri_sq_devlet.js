@@ -379,7 +379,7 @@ Ceviri.ekle("sq","devlet",{
 "cekya":["Republika Çeke", "e7d6e283"],
 "celayirli":["Xhelairidët", "ef57c924"],
 "celili-musul":["Xhelilidët (dinastia vendase e Pashallëkut të Mosulit)", "aa989a45"],
-"cemisgezek-beyligi":["Beglerbeu i Çemişgezekut (Melkişî)", "88e88ea5"],
+"cemisgezek-beyligi":["Bejlegu i Çemishgezekut (Melkishi)", "88e88ea5"],
 "cenevre-cumhuriyeti":["Republika e Gjenevës", "d430700f"],
 "cenova":["Republika e Gjenovës", "8ef425e3"],
 "cenub-i-garbi-kafkas":["Qeveria Kombëtare e Përkohshme e Kaukazit Jugperëndimor (Kars)", "de37bca5"],

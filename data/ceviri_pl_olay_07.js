@@ -1,6 +1,10 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1258-01-01:1":{"b": ["Irak wpadł w ręce Mongołów (regionalnie)", "7b990281"], "d": ["W 1258 wraz ze zdobyciem Bagdadu przez Hulagu państwo Abbasydów upadło, a Irak dostał się w ręce Mongołów.", "6f12d882"]},
+"OLAYLAR_T5_1000A:1258-01-01:2":{"b": ["Marasz oddany Ormianom", "6161f1a5"], "d": ["İmâdüddin z rodu Hüsâmeddina, nie znajdując poparcia, porzucił Marasz na rzecz Ormian cylicyjskich.", "9ea1e7ff"]},
+"OLAYLAR_T5_1000A:1258-01-01:3":{"b": ["Wasit przeszedł pod władzę Ilchanidów", "fbdf83fc"], "d": ["Wraz z zajęciem Iraku przez Ilchanidów Wasit znalazł się pod ich zarządem.", "5f4aee6b"]},
+"OLAYLAR_T5_1000A:1258-02-10:0":{"b": ["Mongołowie zajęli Bagdad; koniec kalifatu abbasydzkiego", "41c34bd4"], "d": ["Mongołowie pod dowództwem Hulagu uderzyli na Bagdad, kalif al-Mustasim poddał się; miasto przeszło pod władzę Ilchanidów.", "1c979d91"]},
 "OLAYLAR_T5_1000A:1262-01-01:0":{"b": ["Mongołowie zajęli Mosul, dynastia Lu'lu' dobiegła końca", "035d0121"], "d": ["Mosul al-Malika as-Salih Ismaila, który stał po stronie Bajbarsa, został zniszczony przez Mongołów, a on sam został zabity w obecności Hulagu.", "69cc41a9"]},
 "OLAYLAR_T5_1000B:1069-10-20:0":{"b": ["Chutba w Mekce została zmieniona z Fatymidów na kalifa abbasydzkiego i sułtana Alp Arslana", "df951887"], "d": ["Gdy z powodu głodu w Egipcie nie nadeszły zapasy, emir Mekki Abu Haszim Muhammad b. Dżafar kazał odczytać chutbę w imieniu kalifa abbasydzkiego al-Kaima bi-Amr Allah i sułtana seldżuckiego Alp Arslana; Mekka przeszła pod zwierzchnictwo Wielkich Seldżuków.", "c8a5b1f7"]},
 "OLAYLAR_T5_1000B:1075-01-01:0":{"b": ["Atsız b. Uwak zajął Damaszek", "8eea047f"], "d": ["Atsız opanował Syrię i kazał odczytać chutbę w imieniu kalifa abbasydzkiego i Malikszaha.", "1de51f0c"]},
