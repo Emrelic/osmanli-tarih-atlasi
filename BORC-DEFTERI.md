@@ -2328,3 +2328,9 @@ Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu otu
 | C-LOZAN-6 | 23.12 | EMRELİC | Lahsa günü: **Emre'den metin bekliyor** | Atlas 08.07.1913 (TDV alıntısı, d:); koordinatör 05.05.1913. Okunan Bostancı (DergiPark 3649787, s. 54) «5 Cemaziyelevvel 1331/13 Nisan 1913» diyor. 05.05'i destekleyen İngiliz konsolos raporu (QDL) HTTP 403, okunamadı (yalnız arama özetinde görüldü). Üç gün çelişiyor; veri değişmedi. | Emre'den metin | AÇIK |
 | C-LOZAN-7 | 23.12 | EMRELİC | Türabe ve Hurma s: kimliği "hicaz" | devletler.js'te "hicaz" künyesi yok (hicaz-kralligi var). Dokunulmadı. | veri sahibi | AÇIK |
 | C-LOZAN-8 | 23.12 | EMRELİC | Kemeran günü yalnız yıl | isg: 10.06.1915 atlasın eski günü; kaynak yalnız 1915 diyor (kesinlik f: yil). | gün veren kaynak | AÇIK |
+## BORÇ — İstanbul ortak işgali (EMRELİC, 23.12.2026, dal osmanli-istanbul-isgal-emrelic-1223)
+
+- **B-IST-1223-1:** `ispanyol-oran-2` künyesi (t 1792-09-12) kayıtlarla çelişiyor; künyeye dokunulmadı (CELISKI-DEFTERI Ç-EMRELIC-1223-IST1). Açık.
+- **B-IST-1223-2:** `isg:` yalnız kaynağın adıyla andığı 5 noktaya yazıldı. Rumeli Hisarı, Beykoz, Boğaziçi (Rumeli yakası), Çatalca, Gelibolu, Çanakkale ve çevresi için başlangıç günü/işgal tanığı okunmadı; semtlerin ayrı tahliye günleri de yazılmadı. Açık.
+- **B-IST-1223-3:** yeni 02.10.1923 maddesi ve künyenin üç maddesi çevrilmedi. Açık.
+- **B-IST-1223-4:** Ürdün işgali (isg: urdun-hasimi-krallik) GRİ çiziliyor; uret_devirler rengi yalnız BOYALAR.get(id) ile arıyor. Kalıcı çözüm: üreteç harita: takma adına düşsün (motor kodu; şimdi yapılmadı). Açık.
