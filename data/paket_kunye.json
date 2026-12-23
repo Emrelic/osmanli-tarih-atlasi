@@ -444,8 +444,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_adalar_dogu_asya.js",
-     "sha": "c840489e697f21ff",
-     "bayt": 25425
+     "sha": "66f1ed4df39050eb",
+     "bayt": 26786
     },
     {
      "yol": "data/kronoloji_sinir_benelux.js",
@@ -498,7 +498,7 @@
      "bayt": 21185
     }
    ],
-   "bayt": 3894568
+   "bayt": 3895657
   },
   {
    "paket": "data/paket_10.js",
