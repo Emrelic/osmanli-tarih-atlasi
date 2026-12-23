@@ -1,0 +1,6 @@
+ulke	gun	CS_ad	atlas_km2	cs_km2	alan_orani	IoU_ham	IoU_kiyi_arinmis	sinif	ort_km	p95_km	atlas_fazla_km2	atlas_eksik_km2	atlas_donem
+tbmm-turkiye	1938-07-23	Turkey (Ottoman Empire)	768293	776061	0.990	0.961	0.963	UYUMLU	14.0	95.3	11343	17980	tbmm-turkiye
+tbmm-turkiye+hatay-devleti	1939-07-23	Turkey (Ottoman Empire)	778168	776061	1.003	0.961	0.963	UYUMLU	14.8	95.6	16380	13157	tbmm-turkiye
+polonya	1938-07-23	Poland	365272	385334	0.948	0.783	0.783	UYUMSUZ	18.9	49.0	34693	54714	polonya
+polonya	1939-07-23	Poland	371170	385334	0.963	0.784	0.784	UYUMSUZ	18.5	48.5	37946	52065	polonya
+polonya	1945-07-23	Poland	280058	309176	0.906	0.838	0.838	UYUMSUZ	15.0	51.3	11567	40556	polonya
