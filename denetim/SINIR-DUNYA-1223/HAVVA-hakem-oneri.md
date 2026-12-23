@@ -128,3 +128,47 @@ Alıntı: «It includes Lake Ngami.»
 Alıntı: «not to exercise any political action on the right bank of the Oubangi, to the north of the 4th parallel» (Md. 29 Nisan 1887 protokolünden; 1894 anlaşması aynı hatta atıf yapar).
 
 **15. Côte d'Ivoire 1932-09-05 (b).** MJP bf1919 (okundu): «Décret portant suppression de la colonie de la Haute-Volta et répartition de son territoire entre les colonies du Niger, du Soudan français et de la Côte d'Ivoire (JORF, 10 septembre 1932, p. 9927)»; Md.4: «qui aura son effet pour compter du 1er janvier 1932». CShapes günü (kararname günü) uyuşuyor. Aynı sömürge grubu (AOF), sahip değişmiyor: **madde gerekmez**; atlasta `bolunme` maddesi zaten var. Fark: atlas «yürürlük 1 Oca 1933» yazıyor, MJP metni 1 Oca **1932** veriyor; `ic_not`ta beyan edilmeli (ikincil kaynak 1933 diyor; kararname metni esastır).
+
+## 3. RODEZYA VE NYASALAND FEDERASYONU (1953-1963)
+
+### Atlasın mevcut durumu (ölçüldü, `data/yerlesimler*.js`, bu dal, 23.12.2026)
+- Künye: `data/devletler.js`:15320 `rodezya-nyasaland-federasyonu`, f=1953-08-01, t=1963-12-31, başkent Salisbury; m-030194 (1953-08-01, "Güney Rodezya, Kuzey Rodezya ve Nyasaland federasyon olarak birleşti").
+- Yerleşimlerde federasyon dönemi YALNIZ 3 noktada var: **Lusaka** (`yerlesimler_halef_1946.js`:23, 1953-08-01..1963-12-31), **Bulavayo** (`yerlesimler_afrika2.js`:1932) ve **Büyük Zimbabve** (`yerlesimler_e9353f.js`:609).
+- **Salisbury (Harare)** (federasyonun başkenti!) `yerlesimler_afrika2.js`:1819: `1890-09-12 → 1965-11-11 ingiliz-guney-rodezya`, federasyon dönemi YOK. Bulavayo federasyonda, Salisbury değil: aynı ülke içinde tutarsız.
+- Tarama (betik, bbox 8°-22,5°G, 22°-36°D, 1956-01-01'de sahibi `ingiliz-guney-rodezya` / `ingiliz-kuzey-rodezya` / `ingiltere` olan noktalar): federasyonun üç ülkesinde 32 yerleşim federasyonsuz kalıyor.
+
+### Kaynakla teyit
+| Soru | Sonuç | Kaynak |
+|---|---|---|
+| Üç ülkeyi de kapsıyor mu? | **Evet** | UK Parlamentosu, Hansard, Lordlar 28 Temmuz 1953 (HL Deb vol 183 cc953-94, Earl of Munster; api.parliament.uk/historic-hansard/lords/1953/jul/28/federation-of-rhodesia-and-nyasaland, metin indirilip okundu): Anayasa Md.1'in okunması: «The Federation shall consist of Southern Rhodesia, Northern Rhodesia and Nyasaland ... and ... shall be known as the Federation of Rhodesia and Nyasaland.» |
+| Kuruluş günü | **1953-08-01 civarı (Order in Council); tam gün teyitsiz.** 3 Eylül 1953'ün "ilk tayin günü" (appointed day) olduğu ikincil kaynaklardan (crwflags) geliyor, okunabilir birincil/akademik kaynakla DOĞRULANMADI | Hansard, Avam Kamarası 27 Temmuz 1953 (HC Deb vol 518 cc899-965, api.parliament.uk/historic-hansard/commons/1953/jul/27/rhodesia-and-nyasaland-federation, okundu): «it is our intention to present the draft Order to Her Majesty at the first Privy Council after the Affirmative Resolution—that would probably be about 1st August. At the same time, Ministers would present ... a further Order in Council, naming an appointed date» ; «The interim administration we should hope to do by September» ; tam yürürlük ≈ 1 Ocak 1954 (fiilen 23 Ekim 1953 bildirisi: ikincil) |
+| Dağılış günü | **1963-12-31 (kanunen: "1 Ocak 1964'ten hemen önce")** | Hansard, Lordlar 17 Aralık 1963 (HL Deb vol 254 cc112-23, Duke of Devonshire; api.parliament.uk/historic-hansard/lords/1963/dec/17/federation-of-rhodesia-and-nyasaland, okundu): «The effect of Clause 1 is that the Federation of Rhodesia and Nyasaland will be dissolved with effect from immediately before January 1, 1964.» (ayrıca Victoria Falls Konferansı "target date of the 31st December, 1963") |
+| Üç ülke dağılıştan sonra | Zambiya 1964-10-24, Malavi 1964-07-06: atlasta zaten var (ayrı kaynakları UC103) | atlas |
+
+### Sonuç
+1. **Atlasın künye günleri doğru ve korunur:** f=1953-08-01 (Order in Council ≈ 1 Ağustos; CShapes 2.0 aynı gün), t=1963-12-31 (Hansard 17.12.1963). 3 Eylül 1953 "gün teyitsiz": açık kaynakla okunamadı; kronolojiye ayrı madde olarak EKLENMEZ (okunmadı borcu: Order'ın tam metni S.I. 1953/1199 okunamadı).
+2. **Üç ülkeyi kapsama kaynakla teyitli** (Hansard 28.7.1953); bu yüzden federasyon dönemi üç ülkenin bütün yerleşimlerinde aynı olmalı. Bugün 3/35 noktada var: tasarım değil, **VERİ eksiği**.
+3. Karşı görüş (not): Hansard 24 Haziran 1953'te «The Protectorate status of Northern Rhodesia and Nyasaland shall be preserved» (Avam, Clause 1 görüşmesi; ikincil özet, metin okunmadı) denir; yani Kuzey Rodezya/Nyasaland hukuken himaye olarak kalmıştır. Seçenek B (federasyonu üç noktadan da kaldırmak) bu yüzden mümkündür ama `devletler.js`teki federasyon künyesi ve m-030194 maddesiyle çelişir ("haritada o değişim görünmeli" ilkesi). **Önerilen: A (aşağıda).**
+
+### VERİ önerisi (A): federasyon dönemini eksik 32 noktaya ekle
+Her noktada mevcut sahip döneminin içinden 1953-08-01 → 1963-12-31 aralığı kesilir; önceki/sonraki parça eski sahibini korur. Kaynak alanına: «Hansard HL Deb 28.7.1953 vol 183 cc953-94 (Md.1: üç ülke); HL Deb 17.12.1963 vol 254 cc112-23 (dağılış)».
+
+Güney Rodezya (eski sahip `ingiliz-guney-rodezya`; 1953-08-01 → 1963-12-31 `rodezya-nyasaland-federasyonu`, sonra `ingiliz-guney-rodezya`):
+- Salisbury (Harare) `data/yerlesimler_afrika2.js`:1819 (dönem 1890-09-12 → 1965-11-11 üçe bölünür)
+- Binga :1814 · Hvange :1857 · Umtali (Mutare) :1880 · Gveru :1891 · Danangombe (Rozvi) :1902 · Khami :1926 · Gvanda :1955
+- (zaten federasyonda: Bulavayo :1932; Büyük Zimbabve `yerlesimler_e9353f.js`:609)
+
+Kuzey Rodezya (eski sahip `ingiliz-kuzey-rodezya` ya da `ingiltere`; ayrılış 1963-12-31 sonrası aynı eski sahip, 1964-10-24'te Zambiya):
+- Livingstone :1824 · Ndola :1605 · Mvansabombve (Kazembe) :1462 · Kasama (Bemba) :1489 · Mpika :1542 · Solwezi :1554 · Serence (Serenje) :1616 · Kasempa :1627 · Zambezi (Balovale) :1632 · Kabompo :1638 · Çipata (Fort Jameson) :1644 · Kaoma (Mankoya) :1684 · Kalabo :1701 · Mumbva :1707 · Lealui (Lozi) :1723 · Senanga :1762 · Seşeke (Sesheke) :1796
+- (zaten federasyonda: Lusaka `yerlesimler_halef_1946.js`:23)
+
+Nyasaland (eski sahip `ingiltere`; ayrılış sonrası `ingiltere`, 1964-07-06'da Malavi):
+- Zomba :1729 · Blantyre :1751 · Karonga :1469 · Mbande (Ngonde) :1475 · Nkhotakota (Cumbe) :1599 · Mankhamba (Maravi) :1666 · Mangoçi :1673
+
+(Satır numaraları hepsi `data/yerlesimler_afrika2.js`, aksi belirtilmedikçe; bu dalın durumu, 23.12.2026.)
+Not: kaynak alanındaki eski `kaynak:` metinleri bölünen parçalarda korunur; Değişmez 2 için federasyon künyesi (f/t) ve m-030194 (1953-08-01) ve dağılış maddesi (`kronoloji_sinir_halef_1923_2000.js`:193, `devletler.js`:15326, t 1963-12-31) zaten ±30 gün içindedir; kaynakları Vikipedi/ebsco olduğundan Hansard 17.12.1963 ile güçlendirilmeli. Yerleşimlerin federasyona geçişi tek tek yeni kırılma yaratacağı için B aşamasında `denetle` ve `renk_olc` yeniden çalıştırılmalı; veriye bu oturumda YAZILMADI.
+
+### Açık borç (bu bölüm)
+- 3 Eylül 1953 "tayin günü" için okunabilir birincil/akademik kaynak bulunamadı (okunmadı: S.I. 1953/1199 metni; Wood, *So Far and No Further!* 2005 çevrimiçi metni).
+- Hansard 24 Haziran 1953 Clause 1 (himaye statüsü) görüşmesi arama özetinden alındı, sayfa metni okunmadı.
+- Gerekçe, Salisbury'nin federasyon başkenti olması ve m-030194'ün üç ülkeyi birleştirdiğini söylemesidir; seçenek A/B tercihi KASA/Emre'ye bırakılabilir (varsayılan A).
