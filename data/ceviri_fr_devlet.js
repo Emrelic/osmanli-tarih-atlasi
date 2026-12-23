@@ -964,7 +964,7 @@ Ceviri.ekle("fr","devlet",{
 "italyan-karadag":["le gouvernorat italien du Monténégro", "6eb4dc56"],
 "italyan-libya":["la Libye italienne", "471cc99f"],
 "italyan-somali":["la Somalie italienne (colonie du Benadir)", "88d48b0e"],
-"itilaf-emaneti":["la tutelle des principales puissances alliées et associées (Saint-Germain, art. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Tutelle des Alliés (traité de Versailles, art. 99/100 ; traité de Saint-Germain, art. 91)", "c40553b7"],
 "ivrea-markizligi":["le marquisat d'Ivrée", "73ec8ecd"],
 "izlanda":["l'Islande", "7daf6f7b"],
 "izlanda-norvec-danimarka":["l'Islande (sous la couronne de Norvège / de Danemark)", "80d6df33"],

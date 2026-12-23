@@ -964,7 +964,7 @@ Ceviri.ekle("ko","devlet",{
 "italyan-karadag":["이탈리아의 몬테네그로 총독부", "6eb4dc56"],
 "italyan-libya":["이탈리아령 리비아", "471cc99f"],
 "italyan-somali":["이탈리아령 소말릴란드(베나디르 식민지)", "88d48b0e"],
-"itilaf-emaneti":["주요 연합국 및 협력국의 신탁 관리(생제르맹 조약 제91조)", "9b2a7a09"],
+"itilaf-emaneti":["연합국 신탁 관리 (베르사유 조약 제99/100조, 생제르맹 조약 제91조)", "c40553b7"],
 "ivrea-markizligi":["이브레아 변경백국", "73ec8ecd"],
 "izlanda":["아이슬란드", "7daf6f7b"],
 "izlanda-norvec-danimarka":["아이슬란드(노르웨이/덴마크 왕관령)", "80d6df33"],

@@ -964,7 +964,7 @@ Ceviri.ekle("vi","devlet",{
 "italyan-karadag":["Tỉnh thống đốc Montenegro thuộc Ý", "6eb4dc56"],
 "italyan-libya":["Libya thuộc Ý", "471cc99f"],
 "italyan-somali":["Somalia thuộc Ý (thuộc địa Benadir)", "88d48b0e"],
-"itilaf-emaneti":["Ủy thác của các Cường quốc Đồng minh và Liên kết chủ chốt (Saint-Germain, điều 91)", "9b2a7a09"],
+"itilaf-emaneti":["Quyền ủy trị của Đồng Minh (Hòa ước Versailles, điều 99/100, Hòa ước Saint-Germain, điều 91)", "c40553b7"],
 "ivrea-markizligi":["Bá quốc biên cương Ivrea", "73ec8ecd"],
 "izlanda":["Iceland", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Iceland (thuộc vương miện Na Uy/Đan Mạch)", "80d6df33"],

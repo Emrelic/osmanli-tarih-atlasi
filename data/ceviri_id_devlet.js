@@ -964,7 +964,7 @@ Ceviri.ekle("id","devlet",{
 "italyan-karadag":["Gubernuran Italia Montenegro", "6eb4dc56"],
 "italyan-libya":["Libya Italia", "471cc99f"],
 "italyan-somali":["Somalia Italia (Koloni Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Wilayah amanat Negara-negara Sekutu dan Rekanan Utama (Saint-Germain psl. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Perwalian Sekutu (Perjanjian Versailles ps. 99/100, Perjanjian Saint-Germain ps. 91)", "c40553b7"],
 "ivrea-markizligi":["Markgrafschaft Ivrea", "73ec8ecd"],
 "izlanda":["Islandia", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Islandia (di bawah mahkota Norwegia/Denmark)", "80d6df33"],

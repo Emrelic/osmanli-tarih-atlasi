@@ -964,7 +964,7 @@ Ceviri.ekle("az","devlet",{
 "italyan-karadag":["Monteneqro İtalyan Canişinliyi", "6eb4dc56"],
 "italyan-libya":["İtalyan Liviyası", "471cc99f"],
 "italyan-somali":["İtalyan Somalisi (Banaadir Koloniyası)", "88d48b0e"],
-"itilaf-emaneti":["Əsas Müttəfiq və Assosiasiya Dövlətlərinin əmanəti (Sent-Jermen md. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Müttəfiqlərin əmanəti (Versal md. 99/100, Sen-Jermen md. 91)", "c40553b7"],
 "ivrea-markizligi":["İvrea Markizliyi", "73ec8ecd"],
 "izlanda":["İslandiya", "7daf6f7b"],
 "izlanda-norvec-danimarka":["İslandiya (Norveç/Danimarka tacı altında)", "80d6df33"],

@@ -964,7 +964,7 @@ Ceviri.ekle("bs","devlet",{
 "italyan-karadag":["Italijansko guvernerstvo Crne Gore", "6eb4dc56"],
 "italyan-libya":["Italijanska Libija", "471cc99f"],
 "italyan-somali":["Italijanska Somalija (kolonija Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Povjerena zemlja Glavnih savezničkih i pridruženih sila (Saint-Germain čl. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Savezničko starateljstvo (Versajski ugovor, čl. 99/100, Senžermenski ugovor, čl. 91)", "c40553b7"],
 "ivrea-markizligi":["Markgrofovija Ivrea", "73ec8ecd"],
 "izlanda":["Island", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Island (pod norveškom/danskom krunom)", "80d6df33"],

@@ -1,6 +1,8 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1262-01-01:0":{"b": ["Mongołowie zajęli Mosul, dynastia Lu'lu' dobiegła końca", "035d0121"], "d": ["Mosul al-Malika as-Salih Ismaila, który stał po stronie Bajbarsa, został zniszczony przez Mongołów, a on sam został zabity w obecności Hulagu.", "69cc41a9"]},
+"OLAYLAR_T5_1000B:1069-10-20:0":{"b": ["Chutba w Mekce została zmieniona z Fatymidów na kalifa abbasydzkiego i sułtana Alp Arslana", "df951887"], "d": ["Gdy z powodu głodu w Egipcie nie nadeszły zapasy, emir Mekki Abu Haszim Muhammad b. Dżafar kazał odczytać chutbę w imieniu kalifa abbasydzkiego al-Kaima bi-Amr Allah i sułtana seldżuckiego Alp Arslana; Mekka przeszła pod zwierzchnictwo Wielkich Seldżuków.", "c8a5b1f7"]},
 "OLAYLAR_T5_1000B:1075-01-01:0":{"b": ["Atsız b. Uwak zajął Damaszek", "8eea047f"], "d": ["Atsız opanował Syrię i kazał odczytać chutbę w imieniu kalifa abbasydzkiego i Malikszaha.", "1de51f0c"]},
 "OLAYLAR_T5_1000B:1076-01-01:0":{"b": ["Emir Mekki Abu Haszim ponownie kazał odczytać chutbę w imieniu kalifa fatymidzkiego", "85b6c0c0"], "d": ["Mimo starań Malikszaha o umocnienie wpływów sunnickich emir Mekki ponownie zaczął odczytywać chutbę w imieniu Fatymidów; Mekka wróciła pod zwierzchnictwo Fatymidów.", "a7ec64c5"]},
 "OLAYLAR_T5_1000B:1079-01-01:0":{"b": ["Tutusz wkroczył do Damaszku, powstali Seldżucy syryjscy", "b48b38be"], "d": ["Tutusz wkroczył do miasta i założył państwo Seldżuków syryjskich.", "6404e098"]},
