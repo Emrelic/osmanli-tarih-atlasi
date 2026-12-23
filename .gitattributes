@@ -76,8 +76,3 @@ data/parca_manifest.js -text
 
 # git kancaları: sh betiği CRLF olursa kanca çalışmaz (shebang bozulur)
 arac/git-kancalar/pre-push text eol=lf
-
-# BORC-DEFTERI.md: herkes dosyanin SONUNA ekler; sondan-ekleme cakismasi iki tarafi da korur (Emre, 20 Aralik 2026)
-BORC-DEFTERI.md merge=union
-# CELISKI-DEFTERI.md: BORC ile ayni mantik, herkes sonuna ekler (MACAIR 21 ARALIK emri, 22 Aralik 2026)
-CELISKI-DEFTERI.md merge=union

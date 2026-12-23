@@ -1605,7 +1605,6 @@ Ceviri.ekle("fa","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["برای خروج از تمام‌صفحه هر زمان که بخواهید", "5c499dc6"],
 "Tamamı":["همه", "20a2b978"],
 "Tanınmayan":["ناشناخته", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["دولت دوفاکتوی به‌رسمیت‌شناخته‌نشده (نقطه‌ها: حاکم قانونی)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["با یک شمارهٔ تصادفی که در مرورگر شما نوشته می‌شود، بازگشت شما را تشخیص می‌دهیم؛ اگر وارد حساب شده باشید، ثبت‌ها به حساب شما پیوند می‌خورند.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["مرورگر را تمام‌صفحه می‌کند (با Esc خارج می‌شوید).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["تاریخ به مرز این گاه‌شمار منتقل می‌شود؛ نقشه در شهری که نوشتید می‌ماند.", "63ea229e"],

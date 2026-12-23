@@ -1573,7 +1573,6 @@ Ceviri.ekle("hy","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Լիաէկրանից դուրս գալու համար ցանկացած պահի", "5c499dc6"],
 "Tamamı":["Բոլորը", "20a2b978"],
 "Tanınmayan":["Անճանաչ", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Չճանաչված դե ֆակտո պետություն (կետեր՝ դե յուրե ինքնիշխան)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Ձեր զննիչում գրված պատահական համարով ճանաչում ենք, որ նորից եկել եք. եթե մուտք եք գործել, գրանցումները կապվում են ձեր հաշվի հետ։", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Դիտարկիչը դարձնում է լիաէկրան (դուրս գալ՝ Esc)։", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Ամսաթիվը տեղափոխվում է այս ժամանակագրության սահմանին. քարտեզը մնում է ձեր նշած քաղաքում։", "63ea229e"],

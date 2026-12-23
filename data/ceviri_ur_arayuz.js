@@ -1603,7 +1603,6 @@ Ceviri.ekle("ur","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["پوری اسکرین سے نکلنے کے لیے جب چاہیں", "5c499dc6"],
 "Tamamı":["سب", "20a2b978"],
 "Tanınmayan":["نامعلوم", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["غیر تسلیم شدہ ڈی فیکٹو ریاست (نقطے: قانونی مقتدر ریاست)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["آپ کے براؤزر میں لکھے گئے ایک بے ترتیب نمبر سے ہم پہچانتے ہیں کہ آپ دوبارہ آئے ہیں؛ اگر آپ نے لاگ ان کیا ہو تو ریکارڈ آپ کے اکاؤنٹ سے جوڑ دیے جاتے ہیں۔", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["براؤزر کو پوری اسکرین کرتا ہے (Esc سے نکلا جاتا ہے)۔", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["تاریخ اس تاریخی ترتیب کی حد پر منتقل ہو جاتی ہے؛ نقشہ آپ کے لکھے ہوئے شہر پر رہتا ہے۔", "63ea229e"],

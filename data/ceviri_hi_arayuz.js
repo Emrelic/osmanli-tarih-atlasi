@@ -1605,7 +1605,6 @@ Ceviri.ekle("hi","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["पूर्ण स्क्रीन से बाहर निकलने के लिए जब चाहें", "5c499dc6"],
 "Tamamı":["सभी", "20a2b978"],
 "Tanınmayan":["अपरिचित", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["अमान्य वास्तविक (डी फ़ैक्टो) राज्य (बिंदु: विधिक संप्रभु)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["आपके ब्राउज़र में लिखे गए एक यादृच्छिक नंबर से हम पहचानते हैं कि आप दोबारा आए हैं; यदि आपने लॉग इन किया है, तो रिकॉर्ड आपके खाते से जुड़ जाते हैं।", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["ब्राउज़र को पूर्ण स्क्रीन में ले जाता है (Esc से बाहर निकला जाता है)।", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["तिथि इस कालक्रम की सीमा पर चली जाती है; मानचित्र आपके लिखे शहर पर रहता है।", "63ea229e"],

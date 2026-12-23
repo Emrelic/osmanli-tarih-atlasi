@@ -1700,7 +1700,6 @@ Ceviri.ekle("fr","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Pour quitter le plein écran, à tout moment", "5c499dc6"],
 "Tamamı":["Tout", "20a2b978"],
 "Tanınmayan":["Non reconnu", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["État de facto non reconnu (points : souverain de jure)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Nous reconnaissons votre retour grâce à un numéro aléatoire inscrit dans votre navigateur ; si vous êtes connecté, les enregistrements sont liés à votre compte.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Met le navigateur en plein écran (quitter avec Esc).", "306ee39f"],
 "Tarih Atlası":["Atlas historique", "2c03ecbd"],

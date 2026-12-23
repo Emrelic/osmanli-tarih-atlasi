@@ -17,7 +17,7 @@
 //
 // ── MÜKERRER TARAMASI (DALGA-0057 kuralı; 49 ekokuma_*.js + merak*.js tarandı)
 // Bağ günlerine göre tarama: hedeflediğim on günün (1806-11-23, 1806-12-22,
-// 1807-05-25, 1807-05-29, 1622-05-20, 1730-09-28, 1730-10-02, 1808-07-28,
+// 1807-05-25, 1807-05-29, 1622-05-20, 1730-09-25, 1730-10-02, 1808-07-28,
 // 1859-09-14, 1909-04-13) hiçbirinde ÇAKIŞAN kart yok — TEK istisna
 // `ekokuma_padisah.js` `olum-osman-ii-1622`. Anahtar kelime taraması ayrıca
 // iki YAKIN kart buldu. Üçü de TEKRARLANMADI, sınır aşağıda yazılı:

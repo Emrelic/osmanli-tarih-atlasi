@@ -1,5 +1,0 @@
-# G1 devam turu (19 Aralık 2026, ikinci parça) — G1-27-KART.md'ye ek
-
-- **#10 tugrul-alparslan-1063-1064: ÇİFT TEYİT.** TDV (Tuğrul Bey; Alparslan) + Iranica "Alp Arslān": Tuğrul 8 Ramazan 455 / 4 Eylül 1063'te öldü = atlas günü. İkisi de ölüm gününde Süleyman'ın ilân edildiğini yazar; atlasın "yerine Alp Arslan geçti" cümlesi (kronoloji_cok_once1281_iran m-004677, olaylar_ortacag_iran_turan m-004678, devletler.js m-022034) bununla çelişir. Alp Arslan'ın tahta çıkış günü iki kaynakta da yok (bulunamadı). Kartın ic_not/kaynak alanı güncellendi (data/ekokuma_islam_k_1214.js). Üç kaydın metin düzeltmesi çeviri tavanını etkilediği ve devletler.js yasak olduğu için YAPILMADI; karar bekler. denetle çıkış 0.
-- **#5 antlasma4-hemedan-1727:** TDV "Ahmed III": "Eşref Han ile imzalanan 4 Ekim 1727 tarihli Hemedan Mukāsemenâmesi" = kart 1727-10-04. İkinci kaynak: Iranica adresi tahminle bulunamadı (404) → ikinci kaynak bulunamadı; TDV günü kalır. Veri değişmedi.
-- Yöntem notu: sayfa içi fetch + anahtar sözcük çıkarımı çalışıyor; ama madde adresini tahmin etmek her kartta 2-3 deneme tutuyor. Kalan 21 kart DENENMEDİ.

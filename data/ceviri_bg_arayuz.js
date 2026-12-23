@@ -1596,7 +1596,6 @@ Ceviri.ekle("bg","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["За да излезете от цял екран, във всеки момент", "5c499dc6"],
 "Tamamı":["Всички", "20a2b978"],
 "Tanınmayan":["Непознат", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Непризната де факто държава (точки: суверен де юре)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Разпознаваме, че сте се върнали, по случаен номер, записан във вашия браузър; ако сте влезли в профила си, записите се свързват с него.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Превключва браузъра на цял екран (изход с Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Датата се премества до границата на тази хронология; картата остава при въведения от вас град.", "63ea229e"],

@@ -1573,7 +1573,6 @@ Ceviri.ekle("ka","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["სრული ეკრანიდან გამოსასვლელად ნებისმიერ დროს", "5c499dc6"],
 "Tamamı":["ყველა", "20a2b978"],
 "Tanınmayan":["უცნობი", "cc67a1cf"],
-"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["არაღიარებული დე ფაქტო სახელმწიფო (წერტილები: დე იურე სუვერენი)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["თქვენს ბრაუზერში ჩაწერილი შემთხვევითი ნომრით ვცნობთ, რომ ხელახლა შემოხვედით; თუ ანგარიშში ხართ შესული, ჩანაწერები თქვენს ანგარიშს უკავშირდება.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["ბრაუზერს სრულ ეკრანზე გადაიყვანს (გამოსვლა Esc-ით).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["თარიღი ამ ქრონოლოგიის საზღვარზე გადაინაცვლებს; რუკა თქვენ მიერ ჩაწერილ ქალაქზე რჩება.", "63ea229e"],

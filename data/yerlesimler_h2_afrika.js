@@ -890,11 +890,11 @@ window.YERLESIMLER_H2_AFRIKA = [
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — hiçbir devletin fiilî idaresi yoktu; kervan kuyusu",
   s:[], d:[], v:[] },
 
-{ ad:"Merga vahası", tur:"bolge", bit:"1899-01-19", lat:19.350, lon:26.300, g:0, k:0,
+{ ad:"Merga vahası", tur:"bolge", lat:19.350, lon:26.300, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — fiilî idare yok",
   s:[], d:[], v:[] },
 
-{ ad:"Lakiye Arbaîn", tur:"bolge", bit:"1899-01-19", lat:20.050, lon:28.050, g:0, k:0,
+{ ad:"Lakiye Arbaîn", tur:"bolge", lat:20.050, lon:28.050, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Darb el-Erbaîn kuyusu — fiilî idare yok",
   s:[], d:[], v:[] },
 
@@ -902,7 +902,7 @@ window.YERLESIMLER_H2_AFRIKA = [
   kasitli_bosluk:true,bos:"devletsiz", neden:"kurumuş vadi — fiilî idare yok",
   s:[], d:[], v:[] },
 
-{ ad:"Cebel Ûveynât", tur:"bolge", bit:"1934-07-20", ic_not:"bit: Libya-Sudan hattı 1934-07-20 Roma nota teatisi (Mısır-İngiltere-İtalya): Cebel Uweynat'tan 25°D boyunca güneyde 20°K'ye; Sarra Üçgeni İtalya'ya — ICJ, Libya/Chad, 1994, §32; tarih Török 2011 ile teyit; UK Cmd.4694 metni okunmadı. Üçlü nokta 25°D/22°K (IBS-61 s.3). Öncesi: Milner-Scialoja 1919 sözde, hat yok (IBS-61 s.2).", lat:21.870, lon:25.020, g:0, k:0,
+{ ad:"Cebel Ûveynât", tur:"bolge", lat:21.870, lon:25.020, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Mısır-Libya-Sudan üçgeni; fiilî idare yok",
   s:[], d:[], v:[] },
 
@@ -918,7 +918,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 //   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — fiilî idare yok",
 //   s:[], d:[], v:[] },
 
-{ ad:"Zolat el-Hammâd", tur:"bolge", bit:"1899-01-19", lat:20.600, lon:27.100, g:0, k:0,
+{ ad:"Zolat el-Hammâd", tur:"bolge", lat:20.600, lon:27.100, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Bayûda-Libya çölü geçişi — fiilî idare yok",
   s:[], d:[], v:[] },
 
@@ -1157,11 +1157,11 @@ window.YERLESIMLER_H2_AFRIKA = [
   s:[], d:[], v:[] },
 
 // Nil'in iki kavsi arasındaki iç çöl; Merevî-Hartum kervan kestirmesi.
-{ ad:"Bayûda çölü", tur:"bolge", bit:"1899-01-19", lat:17.900, lon:32.000, g:0, k:0,
+{ ad:"Bayûda çölü", tur:"bolge", lat:17.900, lon:32.000, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Nil kavisleri arası iç çöl — fiilî idare yok",
   s:[], d:[], v:[] },
 
-{ ad:"Atbay çölü", tur:"bolge", bit:"1899-01-19", lat:19.800, lon:34.800, g:0, k:0,
+{ ad:"Atbay çölü", tur:"bolge", lat:19.800, lon:34.800, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Nil ile Kızıldeniz arası Beca çölü — fiilî idare yok",
   s:[], d:[], v:[] },
 
