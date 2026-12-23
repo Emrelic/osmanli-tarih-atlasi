@@ -1,0 +1,63 @@
+tarih	ad	taraf	sonuc	kaynak_dizi
+-0030-09-02	Actium deniz savaşı (Octavianus - Antonius ve Kleopatra)	Ptolemai (Kleopatra) ve Antonius	zafer	SAVASLAR_ROMA_R1B
+-0041-01-01	Philippi muharebeleri (Octavianus ve Antonius - Brutus ve Cassius)	Caesar suikastçileri	zafer	SAVASLAR_ROMA_R1B
+-0045-04-06	Thapsus muharebesi (Caesar - Scipio ve Iuba)	Pompeiusçular ve Numidya (Iuba I)	zafer	SAVASLAR_ROMA_R1B
+-0047-01-01	Dyrrhachion muharebesi (Caesar - Pompeius)	Pompeius	yenilgi	SAVASLAR_ROMA_R1B
+-0047-08-09	Pharsalos muharebesi (Caesar - Pompeius)	Pompeius	zafer	SAVASLAR_ROMA_R1B
+-0051-01-01	Alesia kuşatması (Caesar - Vercingetorix)	Galya kabileleri (Vercingetorix)	zafer	SAVASLAR_ROMA_R1B
+-0052-01-01	Carrhae (Harran) muharebesi - Crassus	Part (Surena)	yenilgi	SAVASLAR_ROMA_R1B
+-0085-01-01	Khaironeia muharebesi (Sulla - Mithridates VI)	Pontus (Mithridates VI)	zafer	SAVASLAR_ROMA_R1B
+-0100-01-01	Vercellae muharebesi (Marius - Kimbrler)	Kimbrler	zafer	SAVASLAR_ROMA_R1B
+-0101-01-01	Aquae Sextiae muharebesi (Marius - Teutonlar)	Teutonlar ve Ambronlar	zafer	SAVASLAR_ROMA_R1B
+-0132-01-01	Numantia kuşatması ve düşüşü	Keltiberler (Numantia)	zafer	SAVASLAR_ROMA_R1B
+-0145-01-01	Kartaca'nın yıkılışı (Üçüncü Pön Savaşı)	Kartaca	zafer	SAVASLAR_ROMA_R1B
+-0167-06-22	Pydna muharebesi (Üçüncü Makedonya Savaşı)	Makedonya (Perseus)	zafer	SAVASLAR_ROMA_R1B
+-0189-01-01	Magnesia muharebesi (III. Antiokhos)	Selevkos (III. Antiokhos)	zafer	SAVASLAR_ROMA_R1B
+-0196-01-01	Kynoskephalai muharebesi (İkinci Makedonya Savaşı)	Makedonya (V. Philippos)	zafer	SAVASLAR_ROMA_R1B
+-0201-01-01	Zama muharebesi (Scipio-Hannibal)	Kartaca	zafer	SAVASLAR_ROMA_R1B
+-0215-08-02	Cannae muharebesi (Hannibal)	Kartaca (Hannibal)	yenilgi	SAVASLAR_ROMA_R1B
+-0216-01-01	Trasimenus Gölü muharebesi (Hannibal)	Kartaca (Hannibal)	yenilgi	SAVASLAR_ROMA_R1B
+-0217-01-01	Trebia muharebesi (Hannibal)	Kartaca (Hannibal)	yenilgi	SAVASLAR_ROMA_R1B
+-0240-03-10	Aegates (Egadi) Adaları deniz savaşı	Kartaca	zafer	SAVASLAR_ROMA_R1B
+-0259-01-01	Mylae deniz savaşı (Duilius, Birinci Pön Savaşı)	Kartaca	zafer	SAVASLAR_ROMA_R1B
+-0274-01-01	Beneventum muharebesi (Pyrrhos'un İtalya'dan ayrılışı)	Epir (Pyrrhos)	zafer	SAVASLAR_ROMA_R1B
+-0278-01-01	Asculum muharebesi (Pyrrhos)	Epir (Pyrrhos)	yenilgi	SAVASLAR_ROMA_R1B
+-0279-01-01	Herakleia muharebesi (Pyrrhos)	Epir (Pyrrhos)	yenilgi	SAVASLAR_ROMA_R1B
+0009-01-01	Teutoburg Ormanı (Varus felaketi)	Cherusk ve Germen kabileleri (Arminius)	yenilgi	SAVASLAR_ROMA_R1B
+0070-01-01	Kudüs kuşatması (Titus) - Birinci Yahudi İsyanı	Yahudi isyancılar	zafer	SAVASLAR_ROMA_R1B
+0073-01-01	Masada kuşatması	Yahudi isyancılar (Zelotlar)	zafer	SAVASLAR_ROMA_R1B
+0083-01-01	Mons Graupius muharebesi (Agricola)	Kaledonya kabileleri	zafer	SAVASLAR_ROMA_R1B
+0101-01-01	Birinci Dakya Savaşı (Trajanus - Decebalus)	Dakya (Decebalus)	zafer	SAVASLAR_ROMA_R1B
+0105-01-01	İkinci Dakya Savaşı ve Sarmizegetusa'nın düşüşü	Dakya (Decebalus)	zafer	SAVASLAR_ROMA_R1B
+0132-01-01	Bar Kohba isyanı (Hadrianus)	Yahudi isyancılar (Bar Kohba)	zafer	SAVASLAR_ROMA_R1B
+0260-01-01	Edessa muharebesi (Valerianus'un Şapur I'e esiri)	Sâsânî (I. Şapur)	yenilgi	SAVASLAR_ROMA_R1B
+0272-01-01	Palmira'nın düşüşü (Aurelianus - Zenobia)	Palmira (Zenobia)	zafer	SAVASLAR_ROMA_R1B
+0274-01-01	Châlons muharebesi (Aurelianus - Tetricus, Galya İmparatorluğu)	Galya İmparatorluğu (Tetricus I)	zafer	SAVASLAR_ROMA_R1B
+0285-01-01	Margus (Carinus - Diocletianus)	Diocletianus - Carinus		SAVASLAR_ROMA_R2B
+0312-10-28	Milvius Köprüsü (Maxentius - I. Konstantin)	I. Konstantin - Maxentius		SAVASLAR_ROMA_R2B
+0316-10-08	Cibalae (I. Konstantin - Licinius)	I. Konstantin - Licinius		SAVASLAR_ROMA_R2B
+0324-07-03	Adrianopolis 324 (I. Konstantin - Licinius)	I. Konstantin - Licinius		SAVASLAR_ROMA_R2B
+0324-09-18	Chrysopolis (Üsküdar) (I. Konstantin - Licinius)	I. Konstantin - Licinius		SAVASLAR_ROMA_R2B
+0351-09-28	Mursa (II. Constantius - Magnentius)	II. Constantius - Magnentius		SAVASLAR_ROMA_R2B
+0357-01-01	Argentoratum (Strasbourg) (Iulianus - Alamanlar)	Caesar Iulianus - Alaman ittifakı (Chnodomarius)		SAVASLAR_ROMA_R2B
+0363-06-26	Samarra (Iulianus'un Sâsânî seferi, Julian'ın ölümü)	Iulianus - Şapur II (Sâsânî)		SAVASLAR_ROMA_R2B
+0378-08-09	Adrianopolis (Valens - Gotlar)	Valens - Tervingi/Greuthungi Gotları (Fritigern)		SAVASLAR_ROMA_R2B
+0394-09-06	Frigidus (Theodosius - Eugenius / Arbogast)	I. Theodosius - Eugenius ve Arbogast		SAVASLAR_ROMA_R2B
+0402-04-06	Pollentia (Stilicho - Alarik)	Stilicho (Batı Roma) - Alarik'in Gotları		SAVASLAR_ROMA_R2B
+0403-01-01	Verona (Stilicho - Alarik)	Stilicho (Batı Roma) - Alarik'in Gotları		SAVASLAR_ROMA_R2B
+0406-01-01	Faesulae (Radagaisus'un yenilgisi)	Stilicho (Batı Roma) - Radagaisus (Got/Vandal-Alan topluluğu)		SAVASLAR_ROMA_R2B
+0410-08-24	Roma'nın Alarik tarafından alınışı (410)	Alarik'in Gotları - Roma şehri (Honorius)		SAVASLAR_ROMA_R2B
+0439-10-19	Kartaca'nın Vandallar'ca alınışı (439)	Geiserik'in Vandalları - Batı Roma Afrika'sı		SAVASLAR_ROMA_R2B
+0451-01-01	Katalaunum Ovaları (Aetius - Attila)	Aetius, Theodoric I (Vizigot) ve Romalılar - Attila'nın Hunları		SAVASLAR_ROMA_R2B
+0452-01-01	Aquileia kuşatması (Attila)	Attila'nın Hunları - Aquileia		SAVASLAR_ROMA_R2B
+0455-06-02	Vandalların Roma'yı yağması (455)	Geiserik'in Vandalları - Roma şehri (Petronius Maximus sonrası)		SAVASLAR_ROMA_R2B
+0468-01-01	Cap Bon (Vandal-Doğu Roma donanma harekâtı)	Doğu ve Batı Roma ortak donanması (Basiliskos) - Vandallar		SAVASLAR_ROMA_R2B
+0476-08-28	Piacenza (Orestes'in yenilgisi ve ölümü, Odoakar)	Odoakar'ın askerleri - Orestes (Batı Roma)		SAVASLAR_ROMA_R2B
+0530-01-01	Daras (Dara) Muharebesi	Sâsânî (Perozes)	zafer	SAVASLAR_BIZANS_R3
+0533-01-01	Tricamarum (Tricamaron) Muharebesi	Vandal Krallığı (Gelimer)	zafer	SAVASLAR_BIZANS_R3
+0533-09-13	Ad Decimum Muharebesi	Vandal Krallığı (Gelimer)	zafer	SAVASLAR_BIZANS_R3
+0552-01-01	Taginae (Busta Gallorum) Muharebesi	Doğu Got Krallığı (Totila)	zafer	SAVASLAR_BIZANS_R3
+0627-12-12	Ninova Muharebesi	Sâsânî (Hüsrev II, komutan Razates)	zafer	SAVASLAR_BIZANS_R3
+0636-08-20	Yermük Savaşı	Müslüman Araplar (Hâlid b. Velîd)	yenilgi	SAVASLAR_BIZANS_R3
+0674-01-01	Emevî donanmasının İstanbul kuşatması (674-678)	Emevî Hilâfeti (Muâviye)	zafer	SAVASLAR_BIZANS_R3
+0717-08-15	Mesleme'nin İstanbul kuşatması (717-718)	Emevî Hilâfeti (Mesleme, Süleyman)	zafer	SAVASLAR_BIZANS_R3

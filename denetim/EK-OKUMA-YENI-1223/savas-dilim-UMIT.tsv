@@ -1,0 +1,63 @@
+tarih	ad	taraf	sonuc	kaynak_dizi
+1583-05-09	Meşaleler Savaşı	Safevî	zafer	SAVASLAR
+1587-10-20	Coutras Muharebesi	Navarra'lı Henri (Huguenot)	zafer	SAVASLAR_FRANSA_B
+1589-09-21	Arques Muharebesi	IV. Henri	zafer	SAVASLAR_FRANSA_B
+1590-03-14	Ivry Muharebesi	IV. Henri	zafer	SAVASLAR_FRANSA_B
+1594-11-01	Eflak ayaklanması — Mihail'in Bükreş'te isyanı (1594)	Eflak Voyvodalığı (Mihail)	belirsiz	SAVASLAR
+1594-11-01	Boğdan ayaklanması — Aron Voyvoda'nın Yaş'ta isyanı (1594)	Boğdan Voyvodalığı (Aron)	belirsiz	SAVASLAR
+1595-08-23	Kalûgerân (Călugăreni) muharebesi	Eflak Voyvodalığı (Mihail)	belirsiz	SAVASLAR
+1596-10-26	Haçova	Habsburg	zafer	SAVASLAR
+1599-01-01	Karayazıcı Abdülhalim	Celâlî	zafer	SAVASLAR
+1600-09-23	Kayseri ovası (Karayazıcı)	Celâlî	yenilgi	SAVASLAR
+1600-10-22	Kanije kuşatması	Habsburg	zafer	SAVASLAR
+1601-08-12	Sepetli (Elbistan) — Karayazıcı'nın bozgunu	Celâlî	zafer	SAVASLAR
+1601-09-10	Kanije savunması	Habsburg	zafer	SAVASLAR
+1603-01-01	Deli Hasan	Celâlî	zafer	SAVASLAR
+1607-10-24	Canbolatoğlu Ali Paşa	Celâlî	zafer	SAVASLAR
+1608-08-09	Kalenderoğlu	Celâlî	zafer	SAVASLAR
+1620-09-17	Cecora (Ţuţora)	Lehistan	zafer	SAVASLAR
+1621-09-02	Hotin kuşatması	Lehistan	belirsiz	SAVASLAR
+1628-09-22	Abaza Mehmed Paşa	Celâlî	zafer	SAVASLAR
+1628-10-28	La Rochelle Kuşatması (1627-28)	XIII. Louis (Richelieu)	zafer	SAVASLAR_FRANSA_B
+1638-11-15	Bağdat kuşatması	Safevî	zafer	SAVASLAR
+1648-05-01	Kandiye kuşatması	Venedik	zafer	SAVASLAR
+1656-06-26	Çanakkale bozgunu	Venedik	yenilgi	SAVASLAR
+1657-07-19	Çanakkale zaferi	Venedik	zafer	SAVASLAR
+1658-06-14	Dunes (Kumullar) Muharebesi	Turenne + İngiliz birliği	zafer	SAVASLAR_FRANSA_B
+1659-02-16	Abaza Hasan Paşa	Celâlî	zafer	SAVASLAR
+1663-09-24	Uyvar kuşatması	Habsburg	zafer	SAVASLAR
+1664-08-01	Sen Gotar (St. Gotthard)	Habsburg	yenilgi	SAVASLAR
+1683-07-14	II. Viyana kuşatması	Habsburg-Lehistan	yenilgi	SAVASLAR
+1683-10-09	Parkan bozgunu	Kutsal İttifak	yenilgi	SAVASLAR
+1687-08-12	İkinci Mohaç (Harşan) bozgunu	Kutsal İttifak	yenilgi	SAVASLAR
+1688-10-20	Eğriboz savunması	Venedik	zafer	SAVASLAR
+1690-07-01	Fleurus Muharebesi (1690)	Fransız ordusu	zafer	SAVASLAR_FRANSA_B
+1691-08-19	Salankamen bozgunu	Kutsal İttifak	yenilgi	SAVASLAR
+1692-01-01	Granbosa Kalesi'nin fethi	Venedik	zafer	SAVASLAR
+1695-09-22	Lugoş zaferi	Kutsal İttifak	zafer	SAVASLAR
+1696-08-27	Ulaş (Olaşin) zaferi	Kutsal İttifak	zafer	SAVASLAR
+1697-09-11	Zenta	Habsburg	yenilgi	SAVASLAR
+1711-07-21	Prut	Rusya	zafer	SAVASLAR
+1712-07-24	Denain Muharebesi	Villars	zafer	SAVASLAR_FRANSA_B
+1716-08-05	Varadin (Petrovaradin)	Habsburg	yenilgi	SAVASLAR
+1716-08-20	Korfu kuşatması	Venedik	yenilgi	SAVASLAR
+1717-08-18	Belgrad (1717)	Habsburg	yenilgi	SAVASLAR
+1723-06-15	Tiflis'in alınışı	Safevî / Gürcü	zafer	SAVASLAR
+1733-01-01	Nâdir'in Bağdat kuşatması (1733)	Safevî (Nâdir Han)	yenilgi	SAVASLAR_IRAN_C
+1735-06-19	Baghavard (Arpaçay) bozgunu	Nâdir Han	yenilgi	SAVASLAR
+1737-08-04	Banaluka zaferi	Avusturya	zafer	SAVASLAR
+1739-07-22	Hisarcık (Grocka) zaferi	Avusturya	zafer	SAVASLAR
+1743-06-27	Dettingen Muharebesi	Fransız ordusu	yenilgi	SAVASLAR_FRANSA_B
+1743-10-23	Musul savunması	Afşar (Nadir Şah)	zafer	SAVASLAR
+1744-07-29	Nâdir Şah'ın Kars kuşatması (1744)	Afşar (Nâdir Şah)	belirsiz	SAVASLAR_IRAN_C
+1745-08-21	Kağaverd Muharebesi (Kars yöresi, 1745)	Afşar (Nâdir Şah)	belirsiz	SAVASLAR_IRAN_C
+1757-12-05	Leuthen Muharebesi	Prusya – Habsburg Avusturya	belirsiz	SAVASLAR_ALMAN
+1758-01-01	Şîraz kuşatması (Mart 1758): Kerim Han - Muhammed Hasan Han	Zend (Kerim Han)	zafer	SAVASLAR_IRAN_C
+1770-07-06	Çeşme (deniz)	Rusya	yenilgi	SAVASLAR
+1770-08-01	Kartal (Kagul) Ovası	Rusya	yenilgi	SAVASLAR
+1774-06-25	Kozluca	Rusya	yenilgi	SAVASLAR
+1776-01-01	Basra'nın Zend'e geçişi (1776)	Zend (Sâdık Han)	zafer	SAVASLAR_IRAN_C
+1788-12-17	Özi savunması	Rusya	yenilgi	SAVASLAR
+1790-12-22	İsmail kuşatması	Rusya	yenilgi	SAVASLAR
+1795-03-01	Pazvandoğlu Osman	iç isyan	belirsiz	SAVASLAR
+1798-10-23	Preveze (Nikopolis) Muharebesi	Fransa	zafer	SAVASLAR
