@@ -21,3 +21,10 @@ Emre emri (23.12 gece): MACAIR 23 sabaha kadar TEK YETKİLİ; emirleri Emre'den 
 - LAB 3 itme, motor paketi, Aborijin 2000, GitHub token (UMIT not.py 401), umit-bati-afrika-1221 483 commit'siz dosya, worktree silme: Emre kararı.
 - Eski makine oturumları (21 ARALIK ve öncesi) arşivlenemedi (makine oturumlarında arşiv aracı yok).
 - GENEL.md'ye genel iş listesi satırı eklendi (KALITE-KONULARI.md).
+
+## EK 03:25 (bağlam %74; auto-compact %92'de özetler, temiz oturum şart değil)
+- Dolgu: 126/244 (03:24); 16 dk'da yalnız 4 dilim ⇒ bitiş ~10-11:00 (MACAIR 22 tahmini doğru).
+- Hazır yama dalları (iniş sonrası, denetle 0 şart): hindistan-tur-yama-1223 (7890bf7ae, 7c3381a83; 83 madde okunmadı), antlasma-yama-1223 (3f52eb50c; Aitchison cilt uyumsuzluğu açık), breda-kaynak-1223 (44e304337), mukerrer-duzelt-kasa-1223 (738c43fda), yemen-zebid-yama-emrelic-1223 (2904692a4), amenofis-yama-emrelic-1223, olay-harita-bizans-kasa-1223 (d2eeb7fc4), arac-bosluk-yon-kasa-1223 (KASA hazırlıyor), kudus-zincir-havva-2312 (1c0eed0cb), Osmanlı gezisi yama listesi f1c76f88d.
+- Ek okuma dalları: savaş EMRELIC 5 dal, HAVVA 3 dosya (savas-tam-havva-2312, -b, -c), UMIT umit2 + abd125 + padisah-kart-umit-1223; kişi kartları kisi-kart-emrelic-a/b-1223, kisi-kart-umit-1223; teyit: ekokuma-teyit-gizli-emrelic-1223, ekokuma-teyit-sebep-havva-1223 (+p1..p5), ekokuma-teyit-{emrelic,umit,havva}-2212 (KASA betiği arac/yayin_tutarlilik.js, dal kasa-kapi-yayin-1223; EMRELIC 2, HAVVA 2 tutarsız kart düzeltiliyor; UMIT düzeltti 592336cf0).
+- Mükerrer id temizliği: cin_mogol_1213 ↔ cin_okuma2_1214. Yükleyiciye kişi dosyaları (EMRELIC, UMIT) ve padişah dosyası da girer.
+- Sabah özeti ek: 83 madde tur yaması, EMRELIC bayrak-ic_not hatası (6 kart, düzeltildi), Kudüs zinciri, history.state.gov kabul kararı (Kuba/Monroe).
