@@ -1669,6 +1669,15 @@ window.DEVLETLER = [
     { kimlik:"m-027505", odak_yer:["Muaskar"], t:"1847-12-23", tur:"son", b:"Fransızlara teslim oldu; sonradan Şam'a sürgün edildi" }
   ]
 },
+{ id:"itilaf-isgal-kuvvetleri", ad:"İtilaf Devletleri ortak işgali (İngiltere/Fransa/İtalya)", tur:"gecici-isgal", bolge:"balkanlar",
+  f:"1918-11-13", t:"1923-10-02", baskent:"İstanbul",
+  ozet:"İstanbul'un İngiliz, Fransız ve İtalyan kuvvetlerince ortak işgali: 13 Kasım 1918'de donanmanın gelişiyle fiilen başladı, 16 Mart 1920'de resmî nitelik kazandı, 2 Ekim 1923'te tahliye tamamlandı. Egemenlik devri değildir.",
+  kaynak:"Bülent Bakar, «Esaretten Kurtuluş: İtilâf Devletlerinin İstanbul’u Tahliyesi», Muğla Üniversitesi Sosyal Bilimler Enstitüsü Dergisi (İLKE) 23 (Güz 2009), https://dergipark.org.tr/tr/download/article-file/217265 (PDF s. 1-2, 34)",
+  ic_not:"ISTANBUL-1223 (23 Aralık 2026): yalnız isg: örtüsünde kullanılır. Kaynak: ilk giren kuvvetlerde 2.616 İngiliz, 540 Fransız, 470 İtalyan askeri (Temel 1998'den aktarma); sonradan Yunan askerleri de katılmıştır (künye adına alınmadı). İlk yabancı askerler 8 Kasım 1918'de iki Fransız subayıdır; atlas günü donanmanın gelişidir.", kronoloji:[
+    { odak_yer:["İstanbul"], t:"1918-11-13", tur:"kurulus", b:"İtilaf donanması İstanbul'a demirledi ve fiilî işgal başladı", kaynak:"Bülent Bakar, «Esaretten Kurtuluş: İtilâf Devletlerinin İstanbul’u Tahliyesi», Muğla Üniversitesi Sosyal Bilimler Enstitüsü Dergisi (İLKE) 23 (Güz 2009), https://dergipark.org.tr/tr/download/article-file/217265" },
+    { odak_yer:["İstanbul"], t:"1920-03-16", tur:"isgal", b:"İstanbul'un işgali resmî nitelik kazandı", kaynak:"Bülent Bakar, «Esaretten Kurtuluş: İtilâf Devletlerinin İstanbul’u Tahliyesi», Muğla Üniversitesi Sosyal Bilimler Enstitüsü Dergisi (İLKE) 23 (Güz 2009), https://dergipark.org.tr/tr/download/article-file/217265" },
+    { odak_yer:["İstanbul"], t:"1923-10-02", tur:"son", b:"İtilaf kuvvetleri İstanbul'dan ayrıldı", kaynak:"Bülent Bakar, «Esaretten Kurtuluş: İtilâf Devletlerinin İstanbul’u Tahliyesi», Muğla Üniversitesi Sosyal Bilimler Enstitüsü Dergisi (İLKE) 23 (Güz 2009), https://dergipark.org.tr/tr/download/article-file/217265" }
+  ] },
 { id:"sarki-rumeli", ad:"Şarkî Rumeli Vilayeti (Özerk)", tur:"gecici-isgal", bolge:"balkanlar",
   f:"1878-07-13", t:"1885-09-18", baskent:"Filibe (Plovdiv)",
   ozet:"Berlin Kongresi'nin Bulgaristan'ı ikiye böldüğü düzenlemede Osmanlı'ya bağlı kalan, Hıristiyan genel valilikle yönetilen özerk vilayet; Filibe darbesiyle fiilen Bulgaristan'a katıldı (bkz. [[bulgaristan-prensligi]]).",
