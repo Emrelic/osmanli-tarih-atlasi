@@ -547,7 +547,7 @@ window.CEVIRI_DIZIN = {
   "fa": [
    [
     "ceviri_fa_arayuz.js",
-    "1e059ee0"
+    "8f2e71d9"
    ],
    [
     "ceviri_fa_devlet.js",
@@ -555,7 +555,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_fa_olay_01.js",
-    "c54bc468"
+    "813a39ec"
    ],
    [
     "ceviri_fa_olay_02.js",
@@ -575,11 +575,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_fa_olay_06.js",
-    "1930e502"
+    "a320f6d3"
    ],
    [
     "ceviri_fa_olay_07.js",
-    "5455ed8f"
+    "8a67a5af"
    ],
    [
     "ceviri_fa_olay_08.js",
