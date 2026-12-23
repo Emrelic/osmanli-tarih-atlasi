@@ -2217,7 +2217,7 @@ Ceviri.ekle("bg","arayuz",{
 "☑ Görünenlerin hepsini ekle":["☑ Добави всички показани", "516a0fdf"],
 "☑ Tümünü seç":["☑ Избери всички", "4ba779d6"],
 "☪ Osmanlı":["☪ Османска", "5e815800"],
-"☪ Osmanlı ▾":["☪ Османи ▾", "b445836a"],
+"☪ Osmanlı ▾":["☪ Османска ▾", "b445836a"],
 "☰ Butonlar":["☰ Бутони", "da6c2c4e"],
 "☰ Bütün devletleri göster":["☰ Покажи всички държави", "f1db068b"],
 "⚑ Savaş sonrası · fiilî durum":["⚑ След войната · фактическо положение", "e88e2c83"],

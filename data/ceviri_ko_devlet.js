@@ -310,7 +310,7 @@ Ceviri.ekle("ko","devlet",{
 "brixen-piskoposlugu":["브릭센(브레사노네) 주교후국", "5e325242"],
 "brunei-sultanligi":["브루나이 술탄국", "2d0aa7b0"],
 "bruttii-birligi":["브루티움인 동맹", "d9c8e5b4"],
-"budjak-ordasi":["부자크 타타르 칸국", "14671f6b"],
+"budjak-ordasi":["부자크 타타르 오르다", "14671f6b"],
 "buganda":["부간다 왕국", "814072e0"],
 "bugis-kralliklari":["부기스 왕국들(보네, 와조, 소펭 — 텔룸포초에)", "061f4f59"],
 "buhara":["부하라 칸국 / 토후국", "ea94ce0d"],

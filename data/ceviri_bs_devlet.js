@@ -1579,7 +1579,7 @@ Ceviri.ekle("bs","devlet",{
 "orta-afrika-cumhuriyeti":["Srednjoafrička Republika", "00461307"],
 "orta-afrika-imparatorlugu":["Srednjoafričko Carstvo (Bokassa)", "43a19767"],
 "orta-amerika-federasyonu":["Savezna Republika Srednje Amerike", "b21597ca"],
-"orta-anadolu-neolitik":["Aceramičke i keramičke neolitske zajednice srednje Anadolije (Konjska ravnica, Kapadokija)", "f0932250"],
+"orta-anadolu-neolitik":["Aceramičke i keramičke neolitske zajednice Centralne Anadolije (ravnica Konye, Kapadokija)", "f0932250"],
 "orta-asur":["Srednjoasirsko carstvo", "cb98218d"],
 "orta-avustralya-aborijin":["Aboridžinske zajednice srednje Australije (Arrernte · Wangkangurru · Warlpiri)", "db43b0f7"],
 "orta-francia":["Srednja Francija (Francia Media, Lotar I)", "072a6d63"],

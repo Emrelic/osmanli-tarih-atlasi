@@ -582,7 +582,7 @@ Ceviri.ekle("es","arayuz",{
 "(km / saniye — uzun yol uzun sürer)":["(km / segundo — un trayecto largo lleva más tiempo)", "b3980f45"],
 "(kovalara girmedi; katman kutuları onları AÇIP KAPATAMAZ)":["(no entró en los grupos; las casillas de capa NO PUEDEN activarlos ni desactivarlos)", "faf7797f"],
 "(kuş uçuşu km'den türetildi — ölçülmüş değil)":["(derivado de los km en línea recta — no medido)", "faaabef2"],
-"(kırpmanın TAMAMI — hâl başına düşen = bu ÷ #; #'de # ms)":["(el parpadeo COMPLETO — por caso = esto ÷ #; en # son # ms)", "596f8af6"],
+"(kırpmanın TAMAMI — hâl başına düşen = bu ÷ #; #'de # ms)":["(el recorte COMPLETO — por caso = esto ÷ #; en #: # ms)", "596f8af6"],
 "(masaüstü ya da telefon düzeni; otomatik = cihaza göre)":["(diseño de escritorio o de teléfono; automático = según el dispositivo)", "587553eb"],
 "(nokta yeri olmayan olayda çevre boşluğu — piksel)":["(margen circundante en un evento sin ubicación puntual — píxeles)", "724e4c31"],
 "(odak devlet büyüyünce görüş de büyüsün mü)":["(¿debe ampliarse la vista cuando crece el Estado en foco?)", "e4f3d65f"],
