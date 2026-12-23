@@ -109,7 +109,8 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue (ve Ellen Sebring), \"The Boxer Uprising\", MIT Visualizing Cultures, 1. bölüm: https://visualizingcultures.mit.edu/boxer_uprising/bx_essay01.html",
-  ic_not:"Bölümün tamamı okundu. İşgal ordularının katliam/yağma cümlesi aynı bölümün girişine dayanır. Kaynak Cixi'ye bir yerde imparatorun 'büyükannesi' diyor (hatalı: teyzesi); kartta akrabalık yazılmadı." },
+  ic_not:"Bölümün tamamı okundu. İşgal ordularının katliam/yağma cümlesi aynı bölümün girişine dayanır. Kaynak Cixi'ye bir yerde imparatorun 'büyükannesi' diyor (hatalı: teyzesi); kartta akrabalık yazılmadı. || 23.12 HAVVA teyit: TEYİTSİZ: tek dayanak MIT Visualizing Cultures Boxer Uprising 1. bölüm sayfası; sayfa 23.12de yeniden açıldı: yazar adı yok, dipnot/kaynakça yok (müze-eğitim sitesi, yazarlı ve dipnotlu değil); açık erişimli akademik ikinci kaynak (örn. Esherick, Origins of the Boxer Uprising 1987) okunamadı. Perdue künyesi kartta var ama sayfada doğrulanmadı",
+  yayin_adayi:false },
 
 { id:"cin-sari-tehlike-resmi", tur:"dis-yankilar",
   baslik:"\"Sarı Tehlike\": Kayzer'in resmi ve onu tersine çeviren karikatürcüler",
