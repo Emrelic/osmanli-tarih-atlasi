@@ -1,0 +1,70 @@
+sira	ulke	olay	atlas_gunu	cshapes_gunu	fiili_gun	ilan_resmi_gun	atlas_gunu_hangisi	yeni_sinif	kaynak	aciklama
+3	Kazakhstan	Kazakistan bağımsızlığı	1991-12-16	1991-12-26	okunmadı	1991-12-16 (Anayasa Yasası)	ilan	TEYİTSİZ	K1	metin üçüncü taraf hukuk veritabanından okundu
+4	Azerbaijan	Azerbaycan bağımsızlığı	1991-10-18	1991-12-26	okunmadı	1991-08-30 bildiri; 1991-10-18 Anayasa Aktı	ilan (yasa)	TEYİTSİZ	A1	
+5	Armenia	Ermenistan bağımsızlığı	1991-09-23	1991-12-26	okunmadı	1991-09-21 referandum; 1991-09-23 parlamento ilanı	ilan	TEYİTSİZ	AR1	
+6	Russia (Soviet Union)	SSCB sonu (Alma-Ata)	kırılma yok (haleflerin ilan günleri; RF noktaları 1991-12-26)	1991-12-21	okunmadı	1991-12-25 Gorbaçov istifası (Alma-Ata 12-21 günü okunmadı)	ilan (halefler)	TEYİTSİZ	SB1	
+9	Tajikistan	Tacikistan bağımsızlığı	1991-09-09	1991-09-06	okunmadı	1991-09-09 (bildiri ve kararname)	ilan	TEYİTSİZ	TJ1	
+10	Georgia	Gürcistan bağımsızlığı	1991-04-09	1991-09-06	okunmadı	1991-04-09 (Bağımsızlığı Yeniden Kurma Aktı)	ilan	TEYİTSİZ	GE1	
+11	Russia (Soviet Union)	Gürcistan bağımsızlığı	1991-04-09	1991-09-06	okunmadı	1991-04-09 (Bağımsızlığı Yeniden Kurma Aktı)	ilan	TEYİTSİZ	GE1	
+12	Uzbekistan	Özbekistan bağımsızlığı	1991-08-31	1991-09-01	okunmadı	1991-08-31 (336-XII sayılı yasa)	ilan	TEYİTSİZ	UZ1	
+13	Kyrgyz Republic	Kırgızistan bağımsızlığı	1991-08-31	1991-09-01	okunmadı	1991-08-31 (bildiri)	ilan	TEYİTSİZ	KG1	
+14	Russia (Soviet Union)	Kırgızistan bağımsızlığı	1991-08-31	1991-09-01	okunmadı	1991-08-31 (bildiri)	ilan	TEYİTSİZ	KG1	
+19	Indonesia	Doğu Timor işgali	1975-12-07 (8 noktanın hepsi)	1976-07-17	Dili 1975-12-07; Baucau 12-10; Maliana 10-16; Suai 1976-02-05; Lospalos 1976-02-02	1976-07-17 ilhak (kaynağı okunmadı)	Dili fiilî; öteki noktalar yanlış	VERİ	D1*	Baucau, Maliana, Suai ayrı güne; Lautém (Moro) ve Viqueque ölçülmeli
+20	Vietnam, Democratic Republic of	Güney Vietnam sonu	1975-04-30	1975-05-01	1975-04-30 (Saygon)	okunmadı	fiilî	TASARIM	V1*	
+21	Vietnam, Republic of	Güney Vietnam sonu	1975-04-30	1975-04-30	1975-04-30 (Saygon)	okunmadı	fiilî	TASARIM	V1*	
+25	Indonesia	Batı Yeni Gine devri	1963-05-01	1969-09-17	1963-05-01 (UNTEA→Endonezya)	1969 Act of Free Choice	fiilî	TASARIM	B1*,B2*	
+26	West Irian (Dutch New Guinea)	Batı Yeni Gine devri	1963-05-01	1969-09-16	1963-05-01 (UNTEA→Endonezya)	1969 Act of Free Choice	fiilî	TASARIM	B1*,B2*	
+32	West Bank	Batı Şeria işgali 1967	1967-06-05 (Nablus)	1967-06-09	Nablus 06-05 değil: anlatıda 06-06/07; el-Halil 06-07	1967-06-09 (CShapes; okunmadı)	savaşın ilk günü (yanlış)	VERİ	WB1	Nablus için kesin gün (06-06 mı 06-07 mi) ayrıca doğrulanmalı
+43	Kuwait	Kuveyt bağımsızlığı	kırılma yok (kuveyt boyası 1914-11-22 öncesinden sürer)	1961-06-19	1899-1961 İngiliz himayesinde ayrı birim	1961-06-19 nota teatisi	boya (kırılma gerekmez)	TASARIM	KW1	
+44	Vietnam, Republic of	Vietnam Cenevre 1954	1954-07-21	1954-05-01	belirlenemedi (Hanoi 10-10, Haiphong 1955-05-01 atlasta ayrı; kaynağı okunmadı)	1954 ortası Cenevre (gün bu kaynakta yok)	antlaşma günü	TEYİTSİZ	VN1	CShapes 05-01 için dayanak görülmedi
+45	Vietnam, Democratic Republic of	Vietnam Cenevre 1954	1954-07-21	1954-05-01	belirlenemedi (Hanoi 10-10, Haiphong 1955-05-01 atlasta ayrı; kaynağı okunmadı)	1954 ortası Cenevre (gün bu kaynakta yok)	antlaşma günü	TEYİTSİZ	VN1	CShapes 05-01 için dayanak görülmedi
+46	Vietnam (Annam/Cochin China/Tonkin)	Vietnam Cenevre 1954	1954-07-21	1954-04-30	belirlenemedi (Hanoi 10-10, Haiphong 1955-05-01 atlasta ayrı; kaynağı okunmadı)	1954 ortası Cenevre (gün bu kaynakta yok)	antlaşma günü	TEYİTSİZ	VN1	CShapes 05-01 için dayanak görülmedi
+54	India	Keşmir katılımı 1947	1947-10-26 (Srinagar, Cammu, Leh)	1949-01-05	Srinagar: Hint hava köprüsü 1947-10-27. Cammu ve Leh: belirlenemedi	Katılım belgesi 10-26 (resmî Hint anlatısı; Whitehead imzayı 10-27 der); kabul 10-27	belge günü	VERİ	KS1,H1	Srinagar 10-27 adayı; Leh için 1948 fiilî varlığı ayrıca kaynaklanmalı. CShapes 1949-01-05 ateşkes (okunmadı)
+56	Jammu and Kashmir	Keşmir katılımı 1947	1947-10-26 (Srinagar, Cammu, Leh)	1949-01-04	Srinagar: Hint hava köprüsü 1947-10-27. Cammu ve Leh: belirlenemedi	Katılım belgesi 10-26 (resmî Hint anlatısı; Whitehead imzayı 10-27 der); kabul 10-27	belge günü	VERİ	KS1,H1	Srinagar 10-27 adayı; Leh için 1948 fiilî varlığı ayrıca kaynaklanmalı. CShapes 1949-01-05 ateşkes (okunmadı)
+62	Jammu and Kashmir	Cammu-Keşmir 1947-08-15	kırılma yok (cammu-kesmir boyası 1846-03-16 başlar)	1947-08-15	prenslik 1947-10 sonuna kadar ayrı yönetim	1947-08-15 İngiliz üst egemenliği düştü	boya (kırılma gerekmez)	TASARIM	IN1,KS1	
+63	Pakistan	Hindistan/Pakistan 1947, prenslikler	1947-08-15 (prenslikler ayrı boyalı)	1947-08-15	prenslikler 08-15 günü kendiliğinden dominyonlara geçmedi	1947-08-15 (Indian Independence Act md. 1 ve 7)	fiilî	TASARIM	IN1	Kalat, Swat, Bahavelpur katılım günleri ayrıca ölçülmedi
+64	India	Hindistan/Pakistan 1947, prenslikler	1947-08-15 (prenslikler ayrı boyalı)	1947-08-15	prenslikler 08-15 günü kendiliğinden dominyonlara geçmedi	1947-08-15 (Indian Independence Act md. 1 ve 7)	fiilî	TASARIM	IN1	Kalat, Swat, Bahavelpur katılım günleri ayrıca ölçülmedi
+70	Korea, Republic of	Kore güneyi 1945	1945-09-09	1945-08-15	1945-09-09 başkentin ABD işgali	1945-08-15 teslim açıklaması (ayrıca doğrulanmadı)	fiilî (Seul)	TASARIM	KR1	öteki güney şehirleri sonra işgal edildi
+71	Korea, People's Republic of	Kore kuzeyi 1945	1945-08-26	1945-08-15	Pyongyang 08-26; Hamhung 08-24	1945-08-15	fiilî (Pyongyang)	TASARIM	KR2*,KR3*	tek gün bütün kuzey için yaklaşık
+72	China	Tayvan devri 1945	1945-10-25	1945-08-15	belirlenemedi (yalnız arama özeti görüldü)	1945-10-25 teslim töreni (okunmadı)	tören günü (okunmadı)	TEYİTSİZ	-	
+75	Korea	Kore (Japon yönetimi sonu)	1945-09-09 güney / 08-26 kuzey	1945-08-14	09-09 ve 08-26	1945-08-15	fiilî	TASARIM	KR1,KR2*	
+76	Taiwan	Tayvan devri 1945	1945-10-25	1945-08-14	belirlenemedi (yalnız arama özeti görüldü)	1945-10-25 teslim töreni (okunmadı)	tören günü (okunmadı)	TEYİTSİZ	-	
+77	East Aden Protectorate	Aden 1937	kırılma yok (Aden 1839-01-19 ingiltere)	1937-04-01	okunmadı	1937-04-01 (okunmadı)	boya	TEYİTSİZ	-	
+80	Aden	Aden 1937	kırılma yok (Aden 1839-01-19 ingiltere)	1937-04-01	okunmadı	1937-04-01 (okunmadı)	boya	TEYİTSİZ	-	
+81	Saudi Arabia	Suudi Arabistan ad değişikliği	1932-09-18	1932-09-23	fiilî toprak değişimi yok	1932-09-18 kararname	kararname (resmî) günü	TEYİTSİZ	SA1	ad değişikliği; CShapes 09-23 okunmadı
+83	Jordan	Ürdün manda 1923	kırılma yok (urdun-emirligi 1921-02-01)	1923-09-29	Abdullah 1921 başında Amman merkezli yönetimde	1923-09-29 (okunmadı)	boya (kırılma gerekmez)	TASARIM	JO1	atlasın 1921-02-01 günü bu kaynakla doğrulanmadı (kaynak Amman için Mart 1920 yazar, hatalı görünüyor)
+84	Mongolia	Moğolistan 1921	1921-07-11	1921-03-13	Urga Temmuz başında alındı (kesin gün okunmadı)	1921-07-11 yeni hükümet	hükümet (ilan) günü	TEYİTSİZ	MN1	CShapes 03-13 geçici hükümet
+85	China	Moğolistan 1921	1921-07-11	1921-03-13	Urga Temmuz başında alındı (kesin gün okunmadı)	1921-07-11 yeni hükümet	hükümet (ilan) günü	TEYİTSİZ	MN1	CShapes 03-13 geçici hükümet
+86	Syria	Fransız-İngiliz sınır sözleşmesi 1920-12	kırılma yok (87 için irak-kralligi 1921-08-23)	1920-12-24	okunmadı	1920-12-23/24 (okunmadı)	boya	TEYİTSİZ	-	
+87	Iraq	Fransız-İngiliz sınır sözleşmesi 1920-12	kırılma yok (87 için irak-kralligi 1921-08-23)	1920-12-24	okunmadı	1920-12-23/24 (okunmadı)	boya	TEYİTSİZ	-	
+89	Palestine	Filistin / San Remo	kırılma yok 04-26 (Kudüs ingiltere 1917-12-09; manda 1920-07-01)	1920-04-26	Kudüs 1917-12-09; Ekim 1918 sonrası bütün Filistin İngiliz askerî yönetiminde	1920-04-26 San Remo	fiilî	TASARIM	PS1	07-01 sivil yönetim günü doğrulanmadı
+90	Jordan	Ürdün / San Remo	kırılma yok 04-26 (Amman 1918-09-25 ingiltere)	1920-04-26	belirlenemedi (1918-1920 Amman'ın Faysal yönetimindeki durumu)	1920-04 San Remo	boya	TEYİTSİZ	SY1	
+91	Lebanon	Lübnan / San Remo	kırılma yok 04-26 (Beyrut fransa 1918-10-07)	1920-04-26	Ekim 1918'den beri kıyıda Fransız birlikleri	1920-04 San Remo	fiilî	TASARIM	SY1	1920-07-24 manda boyası günü ayrıca ölçülmedi
+92	Syria	Suriye / Fransız işgali	1920-07-25 (Şam, Halep, Hama, Humus)	1920-04-26	1920-07-25 Fransızlar Şam'ı aldı	1920-04 San Remo	fiilî	TASARIM	SY1	önceki turun açık satırı kapandı; öteki şehirlerin giriş günleri ayrı ölçülmedi
+93	Iraq	Irak / San Remo	kırılma yok 04-26 (irak-kralligi 1921-08-23)	1920-04-26	Bağdat Mart 1917, Musul Kasım 1918 başı İngiliz	1920-04-25 San Remo	fiilî	TASARIM	IQ1	atlas Musul 1918-11-08; Kerkük d/s geçişleri ayrı ölçülmedi
+94	Turkey (Ottoman Empire)	Osmanlı / San Remo	kırılma yok 04-26	1920-04-26	1917-1918 işgalleri	1920-04 San Remo	fiilî	TASARIM	PS1,SY1,IQ1	
+95	Russia (Soviet Union)	Hive 1920	1920-04-26	1920-02-02	okunmadı	1920-04-26 HHC ilanı (atlas kaydı TDV'ye dayanır; okunmadı)	ilan	TEYİTSİZ	-	
+98	Turkey (Ottoman Empire)	Elviye-i Selâse 1918	Ardahan 04-03, Batum 04-14, Kars 04-25	1918-03-03	04-03, 04-14, 04-25	1918-03-03 Brest-Litovsk	fiilî	TASARIM	E1*	
+99	Russia (Soviet Union)	Elviye-i Selâse 1918	Ardahan 04-03, Batum 04-14, Kars 04-25	1918-03-03	04-03, 04-14, 04-25	1918-03-03 Brest-Litovsk	fiilî	TASARIM	E1*	
+100	Qatar	Katar 1916 himayesi	kırılma yok (katar 1913-07-29)	1916-11-03	okunmadı	1916-11-03 (okunmadı)	boya	TEYİTSİZ	QA1	okunan sayfa yalnız 1971 öncesi himayeyi söyler
+101	Cyprus	Kıbrıs 1914 ilhakı	kırılma yok (ingiltere 1878-06-04)	1914-11-05	1878 sözleşmesiyle İngiliz işgal ve idaresi	1914 ilhak; 1925 taç kolonisi	fiilî	TASARIM	CY1,CY2	
+102	Turkey (Ottoman Empire)	Arabistan 1914-11-03	kırılma yok 1914 (Lahsa/Katîf suud 1913-07-08)	1914-11-03	1913 Osmanlılar Hufuf'tan çıkarıldı (gün kaynakta yok)	1914-11 savaş ilanı (okunmadı)	fiilî	TASARIM	SA2	1913-07-08 günü bu kaynakla doğrulanmadı, yalnız yıl
+107	Greece	Ege adaları 1913	egemenlik Osmanlı 1923'e dek; isg: yunanistan Limni 1912-10-21, Midilli 11-21, Sakız 11-25	1913-08-10	Limni 1912-10-21; Midilli 12-20; Sakız 1913-01-03 (işgalin tamamlanması)	1913-05-30 Londra, 1913-08-10 Bükreş (antlaşma metni okunmadı)	fiilî (isg katmanı)	TASARIM	GR1	Midilli/Sakız isg günü çıkarma günü olabilir; tamamlanma günüyle farkı ic_not adayı
+108	Turkey (Ottoman Empire)	Ege adaları 1913	egemenlik Osmanlı 1923'e dek; isg: yunanistan Limni 1912-10-21, Midilli 11-21, Sakız 11-25	1913-05-30	Limni 1912-10-21; Midilli 12-20; Sakız 1913-01-03 (işgalin tamamlanması)	1913-05-30 Londra, 1913-08-10 Bükreş (antlaşma metni okunmadı)	fiilî (isg katmanı)	TASARIM	GR1	Midilli/Sakız isg günü çıkarma günü olabilir; tamamlanma günüyle farkı ic_not adayı
+111	Turkey (Ottoman Empire)	Arnavutluk 1912-1913	1912-11-28	1913-01-01	okunmadı (arama: Sırp işgali 11-29 sonrası; kaynak okunmadı)	1912-11-28 ilan (okunmadı)	ilan	TEYİTSİZ	-	
+113	Unfederated Malay States	Kuzey Malay devri 1909	1909-07-10 (Kedah, Kelantan, Terengganu)	1909-03-10	belirlenemedi	1909-03-10 imza; devir onaydan sonra en çok 30 gün; Kedah makalesi 07-09 der	onay sonrası (resmî)	TEYİTSİZ	MY1,MY2	CShapes imza gününü kullanıyor; atlas günü antlaşma penceresinin içinde
+114	Federated Malay States	Kuzey Malay devri 1909	1909-07-10 (Kedah, Kelantan, Terengganu)	1909-03-10	belirlenemedi	1909-03-10 imza; devir onaydan sonra en çok 30 gün; Kedah makalesi 07-09 der	onay sonrası (resmî)	TEYİTSİZ	MY1,MY2	CShapes imza gününü kullanıyor; atlas günü antlaşma penceresinin içinde
+115	Thailand	Kuzey Malay devri 1909	1909-07-10 (Kedah, Kelantan, Terengganu)	1909-03-10	belirlenemedi	1909-03-10 imza; devir onaydan sonra en çok 30 gün; Kedah makalesi 07-09 der	onay sonrası (resmî)	TEYİTSİZ	MY1,MY2	CShapes imza gününü kullanıyor; atlas günü antlaşma penceresinin içinde
+120	Cambodia (Kampuchea)	Fransız-Siyam 1904	kırılma yok (Champasak fransiz-cinhindi 1893-10-03)	1904-02-18	okunmadı	1904-02-13 imza; 1904-12-09 onay teatisi: Xaignabouri ve Champasak sağ yakasının bir kısmı Fransa'ya	atlasta yok	VERİ	TH1,LA1	Champasak şehri (sağ yaka) 1893'te Fransız görünüyor; devir kapsamında olup olmadığı ve fiilî gün ayrıca ölçülmeli
+121	Thailand	Fransız-Siyam 1904	kırılma yok (Champasak fransiz-cinhindi 1893-10-03)	1904-02-18	okunmadı	1904-02-13 imza; 1904-12-09 onay teatisi: Xaignabouri ve Champasak sağ yakasının bir kısmı Fransa'ya	atlasta yok	VERİ	TH1,LA1	Champasak şehri (sağ yaka) 1893'te Fransız görünüyor; devir kapsamında olup olmadığı ve fiilî gün ayrıca ölçülmeli
+127	India	Durand hattı 1893	kırılma yok	1893-11-12	okunmadı	1893-11-12 (okunmadı)	boya	TEYİTSİZ	-	
+128	Afghanistan	Durand hattı 1893	kırılma yok	1893-11-12	okunmadı	1893-11-12 (okunmadı)	boya	TEYİTSİZ	-	
+129	Vietnam (Annam/Cochin China/Tonkin)	Yukarı Laos 1893	1893-10-03	1893-10-03	belirlenemedi	1893-10-03 antlaşma (MJP 1904 metni ve LoC bu günü anar)	antlaşma günü	TEYİTSİZ	TH1,LA1	fiilî Fransız işgali günü okunmadı
+130	Laos	Yukarı Laos 1893	1893-10-03	1893-10-03	belirlenemedi	1893-10-03 antlaşma (MJP 1904 metni ve LoC bu günü anar)	antlaşma günü	TEYİTSİZ	TH1,LA1	fiilî Fransız işgali günü okunmadı
+131	Thailand	Yukarı Laos 1893	1893-10-03	1893-10-03	belirlenemedi	1893-10-03 antlaşma (MJP 1904 metni ve LoC bu günü anar)	antlaşma günü	TEYİTSİZ	TH1,LA1	fiilî Fransız işgali günü okunmadı
+132	United Arab Emirates	Mütareke Kıyıları 1892	kırılma yok (Abu Dabi ingiltere 1820-01-08)	1892-03-08	okunmadı	1892-03 (okunmadı)	boya	TEYİTSİZ	AE1	okunan sayfa yalnız 1971 öncesi himayeyi söyler
+133	Brunei	Borneo himayeleri 1888	kırılma yok	1888-09-17	okunmadı (kaynağa bağlanılamadı)	1888 (okunmadı)	boya	TEYİTSİZ	-	
+134	Sarawak	Borneo himayeleri 1888	kırılma yok	1888-06-14	okunmadı (kaynağa bağlanılamadı)	1888 (okunmadı)	boya	TEYİTSİZ	-	
+135	Sabah (North Borneo)	Borneo himayeleri 1888	kırılma yok	1888-05-12	okunmadı (kaynağa bağlanılamadı)	1888 (okunmadı)	boya	TEYİTSİZ	-	
+136	Pahang	Pahang 1888	1888-01-01	1888-01-01	okunmadı	1888 (okunmadı)	yıl düzeyi	TEYİTSİZ	-	
+137	Maldives	Maldiv himayesi 1887	kırılma yok (maldivler-sultanligi)	1887-12-16	okunmadı	1887-12-16 (okunmadı)	boya	TEYİTSİZ	MV1	okunan sayfa yalnız 1965 bağımsızlığını söyler
