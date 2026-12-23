@@ -1,0 +1,16 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1118-04-24:0#b	olay_b	ad	orta	"Emir Erzen Togan Arslan" kişi adı gibi okunuyor (Erzen yer adıdır): "Togan Arslan, emir của Erzen, tấn công Dvin..."
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1247-01-01:0#b	olay_b	terim	orta	"Tử quốc" vikontluk karşılığı değil ("ölüm ülkesi" gibi okunur): "Các lãnh địa tử tước Carcassonne và Béziers bị hoàng gia tịch thu"
+OLAYLAR_ORTACAG_BOZKIR:1242-01-01:0#b	olay_b	anlam	orta	"quê hương" yanlış (İdil Batu'nun anayurdu değil): "...và đóng đại bản doanh (yurt) của mình bên sông Volga; Saray, trung tâm của Kim Trướng hãn quốc, được lập nên"
+OLAYLAR_ORTACAG_CIN:1129-03-05:0#b	olay_b	dil	orta	"đóng lại" anlamsız (kapanmak): "Gaozong đến Hangzhou và dừng lại ở đó (1129)"
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1113-01-01:0#b	olay_b	anlam	yuksek	Brahman tacı kendisi giymiş ve Angkor Vat'ı o yapacakmış gibi: "Suryavarman II (người sau này xây Angkor Wat) hợp nhất hai vương quốc và lên ngôi; Bà-la-môn Divakara làm lễ đội vương miện cho ông"
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1220-01-01:0#b,OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1287-01-01:0#b	olay_b	cevrilmemis	orta	Tay bağlamında Türkçe "beylik/bey" kalmış: "beylik Thái Sukhothai" -> "tiểu quốc Thái Sukhothai"; "do các bey Thái cai quản" -> "do các thủ lĩnh người Thái cai quản"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1010-08-15:0#b	olay_b	cevrilmemis	orta	İngilizce "freedman" kalmış: "Valencia rơi vào tay Mubarak và Muzaffar, những nô lệ được giải phóng của dòng Amirid"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1031-01-01:0#b,OLAYLAR_ORTACAG_IBERYA_MAGRIB:1070-01-01:0#b	olay_b	ad	orta	Cehverîler "Jawhari" değil: "Banu Jahwar (Jahwarid)"
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1001-01-01:0#b	olay_b	anlam	orta	Buradaki "Fas" ülke/bölge, Fez şehri değil: "...được giao quyền cai quản Maroc (Maghreb al-Aqsa), trừ Sijilmasa"
+OLAYLAR_ORTACAG_IRAN_TURAN:1104-12-21:0#b	olay_b	anlam	yuksek	II. Melikşah Berkyaruk'un oğlu; çeviri Muhammed Tapar'ın kendi oğlu gibi okunuyor: "Berkyaruk mất; Muhammed Tapar gạt bỏ Melikşah II, con trai của Berkyaruk, và thống nhất lại Nhà nước Seljuk"
+OLAYLAR_ORTACAG_IRAN_TURAN:1128-01-01:1#b	olay_b	dil	orta	"bằng diploma" yanlış (menşur): "...phong con trai là Atsız làm Khwarazmshah bằng sắc phong"
+OLAYLAR_ORTACAG_IRAN_TURAN:1172-01-01:0#b	olay_b	anlam	orta	Sultan Şah Tekiş'in küçük kardeşi: "anh trai" -> "em trai Sultan Şah"
+OLAYLAR_ORTACAG_ORTADOGU:1204-01-01:0#b	olay_b	anlam	orta	Keyhusrev'in kardeşi (II. Süleyman Şah) ağabeyidir: "không trụ nổi trước em trai" -> "không trụ nổi trước anh trai"
+OLAYLAR_ORTACAG_ORTADOGU:1100-07-05:0#b,OLAYLAR_ORTACAG_ORTADOGU:1149-01-01:1#b,OLAYLAR_ORTACAG_ORTADOGU:1161-01-01:0#b	olay_b	terim	orta	Antakya prinkepsi dük değil: "Công tước Antioch" -> "Thân vương Antioch"; "nữ công tước" -> "nữ thân vương"
+# denetlenen=1440 hatali=18 dogrulanamadi=0

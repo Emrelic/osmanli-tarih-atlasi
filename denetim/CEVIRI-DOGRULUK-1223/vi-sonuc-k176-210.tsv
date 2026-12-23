@@ -1,0 +1,9 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_EK5:1711-07-21:0#b	olay_b	ad	orta	"Taygan" Türkçe ad olarak kalmış; "Hiệp ước Pruth — lấy lại Azov và Taganrog"
+OLAYLAR_EK5:1795-09-01:0#b	olay_b	dil	orta	"Khai trường Kỹ thuật" bozuk (okul adı yutulmuş); "Khai trương Trường Công binh Lục quân Hoàng gia (Mühendishâne-i Berrî-i Hümâyun)"
+OLAYLAR_EK5:1920-01-28:0#b	olay_b	terim	orta	Misak-ı Millî antlaşma değildir, "Hiệp ước Dân tộc" yanlış; "Nghị viện Ottoman cuối cùng thông qua Khế ước Quốc gia (Misak-ı Milli)"
+OLAYLAR_LAB19_2S_P6:1037-01-01:0#b	olay_b	anlam	orta	Buradaki "Fas" Fez şehridir, "Maroc" değil; "Hamama đuổi Tamim khỏi Fès: Tiểu vương quốc Maghrawa trở lại Fès"
+OLAYLAR_NAPOLYON_ITALYA_1028:1797-02-02:0#b	olay_b	anlam	orta	"đầu hàng Mantova" = Mantova'ya teslim oldu; "Wurmser giao nộp Mantova"
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1196-11-24:0#b	olay_b	anlam	orta	II. Süleyman Şah I. Keyhusrev'in ağabeyidir; "em trai" yerine "anh trai"
+OLAYLAR_LAB19_2S_P2:1200-05-13:0#b,OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1243-01-01:3#b	olay_b	cevrilmemis	orta	İngilizce kalıntı: "Sharifate Mecca" -> "Lãnh địa Sharif Mecca"; "Tokat Emirate" -> "Tiểu vương quốc Tokat" (ve "Ilkhanate" -> "Hãn quốc Y Nhi")
+# denetlenen=1400 hatali=8 dogrulanamadi=0

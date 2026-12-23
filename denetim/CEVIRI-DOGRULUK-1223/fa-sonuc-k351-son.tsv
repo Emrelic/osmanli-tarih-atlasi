@@ -1,0 +1,8 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1203-01-01:1#d	olay_d	ad	orta	Türkçe ekli hanedan adı «غانیه‌اوغلی‌ها» yanlış; «بنی‌غانیه» olmalı.
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1142-02-01:0#d	olay_d	anlam	orta	Kız kardeşin adı düşmüş, nâibin adı ona bağlanmış; «خواهرش یه‌لو شه یا نایب‌السلطنه پوسووان» olmalı.
+OLAYLAR_ORTACAG_IRAN_TURAN:1266-01-01:0#d	olay_d	ad	orta	«بیگ‌نشین پروانه‌اوغلوها» Türkçe ekli ad; «بیگ‌نشین پروانه‌ییان (آل پروانه)» olmalı.
+OLAYLAR_P0049:1303-09-01:0#d	olay_d	ad	orta	«گرمیان‌اوغولاری» Türkçe ek çevrilmeden kalmış; «گرمیانیان» olmalı.
+OLAYLAR_SEHIR_ILK:1299-09-28:0#d	olay_d	ad	orta	«حمیدی‌اوغولاری» Türkçe ek çevrilmeden kalmış; «حمیدیان (آل حمید)» olmalı.
+OLAYLAR_P0917DUNYA:1917-03-07:0#d	olay_d	terim	orta	«مرکز قضایی» "yargı merkezi" diye okunur; kaza merkezi için «مرکز قضا (شهرستان)» olmalı.
+# denetlenen=1578 hatali=6 dogrulanamadi=0
