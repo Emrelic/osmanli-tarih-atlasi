@@ -4332,7 +4332,6 @@ BOYALAR = {
     "tannu-tuva": ("Tannu Tuva Halk Cumhuriyeti", "#6024d2"),
     "topia": ("Topia (Thopia) Beyliği", "#60d224"),
     "urdun-emirligi": ("Şarkî Ürdün Emirliği (Abdullah bin Hüseyin)", "#d2249c"),
-    "urdun-hasimi-krallik": ("Ürdün Haşimî Krallığı", "#fc90d8"),
     "kuveyt": ("Kuveyt (Sabah Şeyhliği)", "#d25424"),
     "zeta": ("Zeta Prensliği (Balšić / Crnojević)", "#de00f0"),
     "tbmm-turkiye": ("Türkiye Büyük Millet Meclisi Hükûmeti", "#7e24d2"),

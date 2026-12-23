@@ -2314,3 +2314,4 @@ Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu otu
 - **B-IST-1223-1:** `ispanyol-oran-2` künyesi (t 1792-09-12) kayıtlarla çelişiyor; künyeye dokunulmadı (CELISKI-DEFTERI Ç-EMRELIC-1223-IST1). Açık.
 - **B-IST-1223-2:** `isg:` yalnız kaynağın adıyla andığı 5 noktaya yazıldı. Rumeli Hisarı, Beykoz, Boğaziçi (Rumeli yakası), Çatalca, Gelibolu, Çanakkale ve çevresi için başlangıç günü/işgal tanığı okunmadı; semtlerin ayrı tahliye günleri de yazılmadı. Açık.
 - **B-IST-1223-3:** yeni 02.10.1923 maddesi ve künyenin üç maddesi çevrilmedi. Açık.
+- **B-IST-1223-4:** Ürdün işgali (isg: urdun-hasimi-krallik) GRİ çiziliyor; uret_devirler rengi yalnız BOYALAR.get(id) ile arıyor. Kalıcı çözüm: üreteç harita: takma adına düşsün (motor kodu; şimdi yapılmadı). Açık.
