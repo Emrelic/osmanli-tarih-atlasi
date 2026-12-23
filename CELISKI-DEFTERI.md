@@ -27,6 +27,11 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
+| Ç-HAVVA-2312-1 | 23.12 | HAVVA 23 ARALIK (mukerrer-madde-havva-1223, çift no 64) | Fuzhou 947 → Wuyue: önceki sahip | iki atlas maddesi (kaynakları dalda OZET.md) | önceki sahip Weiwu ↔ Güney Tang | ARAŞTIRILMADI | |
+| Ç-HAVVA-2312-2 | 23.12 | HAVVA 23 ARALIK (çift no 74) | Dilmaçoğulları / Bitlis iktâsı günü | iki atlas maddesi | 118 gün ara | ARAŞTIRILMADI | |
+| Ç-HAVVA-2312-3 | 23.12 | HAVVA 23 ARALIK (çift no 79) | Malatya 1124 | iki atlas maddesi | 13 Haziran ↔ 10 Aralık | ARAŞTIRILMADI | |
+| Ç-HAVVA-2312-4 | 23.12 | HAVVA 23 ARALIK (çift no 100) | Tver 1485 | iki atlas maddesi | 254 gün ara | ARAŞTIRILMADI | |
+| Ç-HAVVA-2312-5 | 23.12 | HAVVA 23 ARALIK (çift no 96) | Kadıköy 1402 | iki atlas maddesi | iki farklı sahip aynı gün "sona erdi" | ARAŞTIRILMADI | |
 | Ç-HAVVA-1218-1 | 18.12 | HAVVA devletsiz gece | Türgiş kağanlığının başlangıcı | TDV toharistan; TDV Balasagun/Karluklar (künye) | 690 Sarı Türgiş devleti ↔ 716 isyanı sonrası bağımsız kağanlık (717) | hakem yapılmadı (ikinci kaynak okunmadı) | gece kararı: künye f 690 |
 | Ç-HAVVA-1218-2 | 18.12 | HAVVA devletsiz gece | Rodos synoikismos yılı | Diodoros 13.75.1; TDV rodos | MÖ 408/7 ↔ 407 | hakem yapılmadı (ikinci kaynak okunmadı) | gece kararı: künye f MÖ 408 |
 | Ç-HAVVA-1218-3 | 18.12 | HAVVA devletsiz gece | Cobá Stela 6 gün karşılığı | Gronemeyer 2004; atlas künyesi | 7 Mayıs 613 (Jülyen) ↔ 12 Mayıs 613 | hakem yapılmadı (ikinci kaynak okunmadı) | gece kararı: künye f 7 Mayıs (1582 öncesi konvansiyonu) |
