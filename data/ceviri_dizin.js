@@ -505,7 +505,7 @@ window.CEVIRI_DIZIN = {
   "ja": [
    [
     "ceviri_ja_arayuz.js",
-    "97bc6d5d"
+    "4855dc8a"
    ],
    [
     "ceviri_ja_devlet.js",
@@ -513,35 +513,35 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ja_olay_01.js",
-    "406654ad"
+    "b3b4413e"
    ],
    [
     "ceviri_ja_olay_02.js",
-    "53cb6446"
+    "2e31dc83"
    ],
    [
     "ceviri_ja_olay_03.js",
-    "5587bfdd"
+    "2dbc941f"
    ],
    [
     "ceviri_ja_olay_04.js",
-    "07f9b31f"
+    "179bffd7"
    ],
    [
     "ceviri_ja_olay_05.js",
-    "a88dd755"
+    "d46a6d2e"
    ],
    [
     "ceviri_ja_olay_06.js",
-    "0463cd52"
+    "18ad2895"
    ],
    [
     "ceviri_ja_olay_07.js",
-    "624437c0"
+    "92d746b2"
    ],
    [
     "ceviri_ja_olay_08.js",
-    "6ee18349"
+    "16debbf9"
    ]
   ],
   "fa": [
