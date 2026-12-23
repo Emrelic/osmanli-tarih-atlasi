@@ -1439,3 +1439,15 @@ Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; hepsi kartın
 Çift teyitli (kart değişikliği gerektirmez, beyanlı): antlasma4-bukovina-1775 (Ungureanu 2025) · ingiltere-armada-1588 (Adams 1988) · antlasma4-memluk-1491 (yalnız yıl düzeyinde; Tunus elçisi Molla Arap, '15 yıl' hükmü ve 1491-05-01 günü teyitsiz).
 
 BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fatimi · danimarka ×2 (kopenhag-1658 ve bir başkası; bu turda yeni kaynak aranmadı) · topkapi · bocskai · sian · antlasma4-venedik-1503 · zuo · japonya · hb2-friedrich-silezya-notlari-1740 (aranmadı) · ziyadi · hindistan-1858 · üstünlük-1534 · çin-ahmed-1282 (parliament.uk 403) · manastir dışı. Nedenler: TDV 403, ham PDF'in metin katmanı çıkmadı, Setton zaman aşımı, bağımsız kaynak bulunamadı.
+
+## EMRELİC 23.12.2026 — Mohaç 1526 Osmanlı zayiatı (kart `kunye-mohac-1526`)
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-EMRELIC-1223-mohac-zayiat | 23.12 | EMRELİC olay-harita-osmanli | Mohaç 1526'da Osmanlı kaybı | (1) Fodor P. – Mércz A., Történelmi Szemle 65/2 (2023) s. 193-235, özellikle 205-211, tti.abtk.hu PDF'i açıldı, okundu (liste metni ve Macarca çevirisi; 50-60 ve 150'yi s. 208 dn. 56'da neşirlerden aktarır) · (2) TDV mohac-muharebesi (F. Emecen): OKUNAMADI (HTTP 403), sayılmadı | `kunye-mohac-1526`: 50-60 (sefer günlüğü) / 150 (Celâlzâde) ↔ yeni liste: 6580. Liste muharebe için yaklaşık 300 yazar. | Sayılar aynı şeyi saymıyor. 6580 bütün SEFERİN ÖLÜLERİDİR (25 Temmuz - 2 Ekim 1526): Petervaradin 3000 · Ujlak ve Drava 1004 · Mohaç yaklaşık 300 · Budin'e yürüyüş 1000 · Karasica vadisi (yeniçeri ağası, 7 yayabaşı, 200 yeniçeri, 500 kişi) · köprü yıkılınca boğulan yaklaşık 100 · gemi kazası 20 · 50 akıncı/orducu. Kalemler 6186 eder, listenin kendi toplamı 6580. Yaralı, hasta ve esir sayılmaz. Muharebe için 50-60 ↔ 150 ↔ 300 ayrışıyor; yazarlar üçünü de gerçek dışı düşük buluyor. İkinci bağımsız akademik kaynak okunamadı. | 6580 ↔ 50-60/150 ÇELİŞKİ DEĞİL (sefer toplamı ↔ tek muharebe). Muharebe kaybı: KARAR VERİLEMEDİ, sayı seçilmez. Kartta 50-60/150 kalır; öneri aşağıda. Veriye yazılmadı. |
+
+Kart için önerilen `ic_not` metni (uygulanmadı):
+
+> HAKEM NOTU (EMRELİC, 23.12.2026): Muharebenin Osmanlı kaybı için rakamlar ayrışır: sefer günlüğü 50-60, Celâlzâde Mustafa yaklaşık 150, Antwerp'teki bir Latince İncil'e yazılmış Osmanlıca kayıp listesi yaklaşık 300 (Fodor – Mércz, Történelmi Szemle 2023/2, s. 205-208; yazarlar üçünü de düşük bulur). Aynı listenin 6580 sayısı muharebenin değil, 1526 seferinin Temmuz-Ekim arasındaki toplam ölüsüdür (kalemler 6186 eder; s. 206, 210). Sayılar karşılaştırılmaz; muharebe için sayı seçilmedi (ikinci bağımsız akademik kaynak okunamadı; TDV bu turda 403).
+
+Ek öneri: `kayip` alanına "yeni bulunan Osmanlı listesi muharebe için yaklaşık 300 yazar (bütün sefer için 6580)" eklenebilir; tek çalışmaya dayandığı için adıyla anılmalı.
