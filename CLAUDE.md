@@ -332,17 +332,6 @@ dersler/                 kuralların vakaları (DIZIN.md) · denetim/ teslimler 
   aktaran) metin sayılmaz; "çift teyit" iki **bağımsız** kaynakla verilir. Teyit çıkmazsa uydurma,
   "muhtemelen" ya da ortalama yazma. Forum konularını teyitsiz kartlara, çeviriye, künyeye
   sokmak Değişmez ihlali ağırlığında sayılır; oturum fark ederse maddeyi geri alır ve borca yazar.
-- 🔴 **EK OKUMA KARTI: TEK CİDDİ KAYNAK YETER** (Emre, 22 Aralık 2026 — KURAL): ek okuma kartı
-  (`yayin_adayi`) ikinci kaynak aranmadan, **tek ciddi akademik kaynakla** yayın adayı olur (`true`).
-  Ciddi = hakemli dergi makalesi (DergiPark/TR Dizin hakemli), TDV/İSAM, yazarlı ve atıflı ansiklopedi
-  maddesi (Iranica, Treccani, HLS), akademik monografi, tez, birincil belge neşri. Koşullar: ① kaynağın
-  metni **okunmuş** (özet/arama sonucu değil) ② kartın günü ve olgusu o kaynakta **aynen** var; kaynakta
-  olmayan cümle, gün ya da sayı karttan çıkarılır ya da yıl düzeyine indirilir ③ başka kaynakla çelişki yok
-  (çelişki varsa "Hakemli karar" işler) ④ `ic_not`a "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): <kaynak>"
-  yazılır. Vikipedi, forum, blog, YZ özeti, popüler tarih sitesi, Britannica 1911 gibi eski genel
-  ansiklopedi yine kaynak olamaz. "Çift teyit" yine geçerli ve daha güçlü bir kanıttır; ama kartı açmak
-  için **şart değildir** (bu kural yalnız ek okuma kartları içindir; kronoloji günü, künye ve
-  `__BOSLUK__` kararları kendi kurallarında kalır, "Hakemli karar" çelişkide iki bağımsız kaynak ister).
 - **Kaynak sırası — TDV'de durma** (Emre, 18 Ekim 2026). TDV yer-kişi ansiklopedisidir, çoğu
   zaman yalnız yıl verir. TDV maddeyi kapsamıyorsa, **yalnız yıl veriyorsa** ya da tarihin neyi
   tarihlediği belirsizse sıradaki basamağa geçmek **zorunludur**; bulunan her kaynak `kaynak:`a

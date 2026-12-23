@@ -14774,7 +14774,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_tartisma_1216u1", "ekokuma_tartisma_1216u2", "ekokuma_tartisma_1216u3", "ekokuma_tartisma_1216u4", "ekokuma_tartisma_1216u5",
   "ekokuma_tartisma_1216u6", "ekokuma_tartisma_1216u7", "ekokuma_tartisma_1216u8", "ekokuma_tartisma_1216u9", "ekokuma_tartisma_1216u10",
   // Main'e ulaşmamış dallardan 18.12'de devralınan kartlar (MAC 16.12 ve HAVVA 15.12).
-  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215"
+  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215", "ekokuma_kisi_emrelic_a_1223", "ekokuma_kisi_emrelic_b_1223", "ekokuma_kisi_emrelic_c_1223", "ekokuma_kisi_pilot_havva_1223", "ekokuma_padisah_kart_havva_1223", "ekokuma_padisah_kart_umit_1223", "ekokuma_rivayet_emrelic_1223", "ekokuma_savas_anlati_EMRELIC_1223", "ekokuma_savas_anlati_EMRELIC_T1B_1223", "ekokuma_savas_anlati_EMRELIC_T1C_1223", "ekokuma_savas_anlati_EMRELIC_T2_1223", "ekokuma_savas_anlati_EMRELIC_T3_1223", "ekokuma_savas_anlati_havva_1223", "ekokuma_savas_anlati_havva_b_1223", "ekokuma_savas_anlati_havva_c_1223", "ekokuma_savas_anlati_umit2_1223", "ekokuma_savas_anlati_umit_1223", "ekokuma_savas_emrelic_1223"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
