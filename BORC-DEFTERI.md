@@ -2241,3 +2241,10 @@ Kartlar gizli (`yayin_adayi:false`); şüpheler teyit ajanının okuması, kayna
 | B-EMRELIC-1223-KISI9 | Şah Sultan Hüseyin | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
 | B-EMRELIC-1223-KISI10 | II. Kambyses | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
 | B-EMRELIC-1223-KISI11 | Şulgi | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
+
+
+## EMRELİC 23.12.2026 — kronoloji çapraz denetimi dilim B2 durduruldu (MACAIR 23 kararı)
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| B-EMRELIC-1223-B2 | 23.12 | EMRELİC 23 ARALIK | B2'de 223 maddenin 171'i aranmadı (c5..c18) | Verim ≈%25, kaynak çoğunlukla Vikipedi'de kalıyor. Parti, talimat ve betikler: dal kron-capraz-emrelic-2212, denetim/KRON-CAPRAZ-2212/b2-parti/ (e5ec2e020). | Sahip: EMRELİC koordinatörü. Bitiş: genel koordinatör yeniden açar ve 171 madde aranır, ya da "aranmayacak" diye kapatır. | açık |
