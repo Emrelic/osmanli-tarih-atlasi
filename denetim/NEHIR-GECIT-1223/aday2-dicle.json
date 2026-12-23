@@ -1,0 +1,56 @@
+[
+ {
+  "id": "dicle-diyarbakir-ongozlu-1",
+  "ad": "Diyarbakır On Gözlü (Dicle/Silvan) Köprüsü",
+  "nehir": "Dicle",
+  "nehir_ne": "Tigris",
+  "ll": [
+   40.235769,
+   37.886908
+  ],
+  "tur": "kopru",
+  "f": "1065-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Diyarbakır'ın güneyinde Dicle üzerindeki on gözlü köprünün Mervânîler zamanında 1065-1067 yıllarında yapıldığı söylenir; kitabeye göre Mervânî emirin emriyle yaptırılmıştır. Daha eski bir köprünün yerindedir (Emevî Halifesi Hişam 742-743'te yıkık köprüyü onarmaya başlamış; 974'te Bizans kuşatması dönüşünde köprü yıktırılmıştır).",
+  "kaynak": "Hale Demir, 'Dicle (On Gözlü) Köprüsü'nün Somut ve Somut Olmayan Miras Olarak Korunması', Millî Folklor 33/132 (Kış 2021), s. 236-238 (dergipark.org.tr/tr/download/article-file/1394016; dayanak İlter 1978; Beysanoğlu 1996; Çulpan 2002)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Demir 2021 (tam metin okundu). ZAYIF NOKTA: '1065-1067 yıllarında yapıldığı söylenmektedir (İlter 1978b:32)' - kaynak kendi hükmünü vermiyor, atıfla aktarıyor; kitabeden yıl okunmuyor. Yıl 1065 (aralığın başı), hassas yıl; yayın adayı yapmadan önce İlter/Beysanoğlu ya da ikinci kaynakla sına. Koordinat: Diyarbakır merkezine (37.88N 40.24E) en yakın NE 'Tigris' köşesi (0,85 km); köprü şehrin ~3 km güneyinde (Mardin Kapı dışı) -> elle doğrula.",
+  "onem": 2
+ },
+ {
+  "id": "dicle-bagdat-yuzer-1",
+  "ad": "Bağdat Dicle yüzer köprüsü (Kanunî Irak seferi)",
+  "nehir": "Dicle",
+  "nehir_ne": "Tigris",
+  "ll": [
+   44.383556,
+   33.32213
+  ],
+  "tur": "kopru",
+  "f": "1534-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Matrakçı Nasuh'a göre Kanunî'nin Irak seferi sırasında Bağdat'ta Dicle ve Fırat üzerinde köprüler kurduruldu; Matrakçı Bağdat'ı resmederken köprülerden birini betimler. Bunlar askerî değil sivil kullanıma yönelik yüzer köprülerdi; sonraki yüzyıllarda Bağdat'ta iki yakayı hep bir Osmanlı yüzer köprüsü bağladı.",
+  "kaynak": "Gülsün Tanyeli - Uğur Tanyeli, 'Osmanlı Yüzer Köprüleri', ODTÜ Mimarlık Fakültesi Dergisi 10/1-2 (1990), s. 5-17 (open.metu.edu.tr/bitstream/handle/11511/51115/5-17.pdf; dayanak Matrakçı 1976, 47b-48a, 67b-68a; Evliya Çelebi 1314b, 423-424)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Tanyeli 1990 (tam metin okundu). DİKKAT: metin 'Kanuni'nin 1434-35 Irak Seferi' yazıyor; Kanunî 1520-66 hüküm sürdü, Irakeyn seferi 1534-35 -> kaynakta BASKI HATASI; yıl 1534 yazıldı ama bu düzeltme kaynakta AYNEN değil: kullanmadan önce Matrakçı neşri/ikinci kaynakla sına. Köprü adı verilmiyor; Dicle+Fırat köprüleri birlikte anılır, Bağdat köprüsü Matrakçı minyatürüne atfedilir. Koordinat: Bağdat merkezine (33.33N 44.38E) en yakın NE 'Tigris' köşesi (0,9 km).",
+  "onem": 1
+ },
+ {
+  "id": "dicle-ktesifon-1",
+  "ad": "Ktesifon/Medâin'de Dicle'nin atlarla geçilişi (Sa'd b. Ebî Vakkâs)",
+  "nehir": "Dicle",
+  "nehir_ne": "Tigris",
+  "ll": [
+   44.570811,
+   33.083564
+  ],
+  "tur": "ordu",
+  "f": "0637-03-07",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Sâsânî başkenti el-Medâin'in (Ktesifon) batı yakasındaki Behurasîr'e ulaşan Sa'd b. Ebî Vakkâs, Farslıların bütün tekneleri doğu yakasında toplaması üzerine yerlilerin gösterdiği sığlıktan askerleriyle Dicle'yi geçmeye karar verdi; olay Safer 16 (637) ayındadır ve Müslümanlar şehre girdi.",
+  "kaynak": "et-Taberî, Târîh (İng. çev. G. H. A. Juynboll), The History of al-Tabari c. XIII 'The Conquest of Iraq, Southwestern Persia, and Egypt', SUNY Press 1989, 'The Events of the Year 16', s. 13-21 (archive.org/download/tabarivolume13/Tabari_Volume_13.pdf)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Birincil kaynak neşri (Taberî, Juynboll çevirisi ve dipnotları; ilgili bölüm okundu: tekne yok, yerli kılavuz sığlığı gösterir, atlar yüzerken adamlar karşıya geçer, 'Muslims entered the city in Safar of the year 16'). Hicrî 16 ∩ 637: Safer 16 H ≈ 637-03-07 (tablo hesabı, ±1-2 gün) -> f Safer'in ilk günü, hassasiyet YIL (şemada 'ay' yok). Yalnız Taberî rivayeti; çağdaş akademik monografi okunmadı. Koordinat: Medâin/Behurasîr konumuna (33.09N 44.58E, hafızadan) en yakın NE 'Tigris' köşesi (1,1 km); Taberî konum vermedi.",
+  "onem": 1
+ }
+]

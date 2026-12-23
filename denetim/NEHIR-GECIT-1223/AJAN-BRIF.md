@@ -19,6 +19,13 @@ KAYNAK KURALI (sert):
   bilinen konumuna en yakın köşe. Konum için ciddi coğrafya kaynağı (GeoNames/NE yerleşim) kullan; tahmin etme;
   `ic_not`a koordinat yöntemini yaz.
 
+2. TUR İPUÇLARI: ① TDV/Iranica 403 verir, atla; AÇIK ERİŞİM ara: DergiPark makaleleri (hakemli), archive.org tam metin
+monografiler, Brill/Cambridge/OpenEdition/Persée açık bölümleri, arkeoloji raporları, açık erişim tezler. ② PDF'i kendi
+çıktı klasörüne indir (`curl -L -o`), metni `/private/tmp/claude-501/s/456452577253/scratchpad/tools/pdf2txt <pdf> > <txt>`
+ile çıkar ya da Read aracıyla `pages` parametresiyle (20 sayfa/istek) oku. ③ Birinci turda bulunan ve `aday-<nehir>.json`
+dosyasında olan noktaları TEKRARLAMA; yalnız YENİ noktalar yaz ve çıktıyı `aday2-<nehir>.json` / `aday2-<nehir>-borc.json` adıyla
+ver (hedef: nehir başına toplam ≤6'ya tamamla). ④ Zayıf kaynak (dönem içi kitap, çeviri, kurumsal ansiklopedi) KABUL DEĞİL.
+
 ÇIKTI: `denetim/NEHIR-GECIT-1223/aday-<nehir>.json` — JSON dizisi; kayıt şeması:
 {"id":"tuna-niksar-1","ad":"..","nehir":"Tuna","nehir_ne":"Danube","ll":[boylam,enlem],
  "tur":"kopru|sigliktir|feribot|ordu|ticaret","f":"YYYY-MM-DD ya da YYYY-01-01","t":null,"hassas":"gun|yil|yuzyil",

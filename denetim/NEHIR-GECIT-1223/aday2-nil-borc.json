@@ -1,0 +1,24 @@
+{
+ "kaynak_okunamadi": [
+  {
+   "aday": "Embabe/Piramitler 1798",
+   "neden": "okundu ama KABUL DEĞİL: DergiPark Örnek 2026 Kent Akademisi 19(3) makalesi Embabe/Nil kıyısını ve günü vermiyor (21 Temmuz'u Gazze'ye bağlıyor); başka akademik tam metin bulunamadı"
+  },
+  {
+   "aday": "Omdurman 1898 / Hartum 1885 / Fashoda 1898",
+   "neden": "hakemli açık tam metin bulunamadı (yalnız Churchill/Burleigh dönem kitapları, EBSCO, popüler siteler: kabul değil)"
+  },
+  {
+   "aday": "Asvan/Philae",
+   "neden": "denenmedi: geçiş olarak akademik kaynak aranmadı; Asvan yalnız Hafsaas'ta 1172 saldırısı bağlamında geçer"
+  },
+  {
+   "aday": "Dongola 1276 ikinci kaynak (Obłuski/PCMA, Nasreldein SARS 2024)",
+   "neden": "PCMA siteleri captcha verdi (aşılmadı); SARS PDF okunmadı"
+  },
+  {
+   "aday": "Hartum/Abu Hamed/Damietta-Rosetta",
+   "neden": "denenmedi (bütçe)"
+  }
+ ]
+}
