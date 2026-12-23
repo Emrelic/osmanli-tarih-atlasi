@@ -919,19 +919,19 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ur_olay_06.js",
-    "4cfb20e7"
+    "4b76513a"
    ],
    [
     "ceviri_ur_olay_07.js",
-    "34635056"
+    "b40a872c"
    ],
    [
     "ceviri_ur_olay_08.js",
-    "7204bfc5"
+    "e4de8f53"
    ],
    [
     "ceviri_ur_olay_09.js",
-    "a539dd3c"
+    "7246d0c3"
    ]
   ],
   "sw": [
