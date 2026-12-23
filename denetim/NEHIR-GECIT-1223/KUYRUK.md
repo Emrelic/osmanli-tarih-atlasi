@@ -54,6 +54,29 @@ Yaklaşık uzunluğa göre: 1 Nil · 2 Amazon · 3 Yangtze · 4 Mississippi-Miss
 16 Tuna · 17 Fırat · 18 Dicle · 19 Ren · sonra orta ve küçük (Dinyeper, Don, Elbe, Loire, Seine, Tiber, Meriç, Vardar, Kızılırmak, Sakarya…).
 Pilot beş nehir (Nil, Tuna, Fırat, Dicle, Ren) bu sırada; koordinatör kuralı: önce 2 nehir + usage ölçümü (Nil, Tuna), sonra kalan 3.
 
+## DEVİR NOTU (24.12.2026, pilot sonu) — yeni oturum buradan başlar
+- **Durum:** `data/nehir_gecit_pilot.js` 14 kaynaklı nokta (Nil 5, Fırat 3, Dicle 2, Tuna 2, Ren 2); render `js/nehir_gecit.js`,
+  yükleyici index.html'de, yalnız `?nehirgecit=1`. Ham ajan çıktıları `aday-*.json`, `aday2-*.json`, borçlar `*-borc.json`.
+  Birleştirme betiği mantığı: 1. tur zayıf kaynaklılar (Lobau, Kaub, Remagen-USHMM) ve 2. tur dışlananlar (Diyarbakır 1065,
+  Bağdat 1534, Kömürhan, Sava-Belgrad 1521) veriye girmedi. Kalan aday ≈230 (aşağıdaki listeler; ~13'ü pilotta denendi).
+- **Emre kararı (koordinatör aktardı 24.12):** çevirisi okunan hakemli akademik makale kaynak sayılır: `kaynak:`a ORİJİNAL künye +
+  "çeviri üzerinden okundu: <çeviri künyesi/dil>"; çeviri yayımlanmış tam metin olmalı (arama/makine özeti sayılmaz).
+  Tam veriye genişleme Emre kararıdır; koordinatör sunacak. Üçüncü tur yapılmadı (token pahalı, verim kaynak erişimine bağlı).
+- **Çelişki adayları (CELISKI-DEFTERI'ne işlenmeli):** ① Niğbolu savaşı günü: Daş (Tarih İncelemeleri XXVII/1, 2012) 28 Eylül 1396 ↔
+  TDV (Emecen) 25 Eylül 1396 (TDV yalnız arama özetinden görüldü, metin 403). ② Eski Dongola Memlûk zaferi 1276 (Hafsaas, Dotawo 6)
+  ↔ 1286 (yalnız arama özeti, okunmadı). ③ İskender'in Fırat geçişi: Aylward metni MÖ 333 ↔ Arrian notuna göre 331.
+  ④ Hasankeyf köprüsü 1116 (Tokat-Güngör "çoğu kaynakta") ↔ 1147-1167 önerisi (okunmadı).
+- **Kaynak yolları (işe yarayanlar):** DergiPark hakemli makaleler (Tarih İncelemeleri, Millî Folklor, TÜBA-KED, Batman Üniv. Yaşam Bil.),
+  Dotawo (açık erişim, escholarship), Archaeology and Science, Kölner und Bonner Archaeologica, Hazine-i Evrak, DAI Raqqa II,
+  CMH (history.army.mil), Aylward/Zeugma kazı PDF'i (PHI), Taberî Juynboll çevirisi, Butler (archive.org). PDF: Read aracı `pages`
+  ile ya da scratchpad'deki `tools/pdf2txt` (Swift/PDFKit; yoksa PDFKit ile yeniden yaz) — `pdftotext/mutool` Mac'te yok.
+- **Çalışmayanlar:** TDV, Iranica, Cairn, academia.edu, semanticscholar, Cambridge (403/zaman aşımı, aşılmadı); PCMA siteleri
+  captcha; LacusCurtius sertifika süresi dolmuş; Perseus bazı sayfalar açılmadı; Embabe/Omdurman/Fashoda için hakemli açık metin yok.
+- **Sonraki tur önerisi:** (a) TDV erişimli makinede (HAVVA/EMRELIC?) Osmanlı geçitleri (Niğbolu, Rusçuk, Silistre, Estergon/Esek,
+  Cizre, Musul, Hasankeyf, Edirne köprüleri); (b) bulutta değil bilgisayarda (kaynak siteler kapalı); (c) önce 3-4 nehir, her
+  nehirde 3 nokta; (d) koordinat için GeoNames/Pleiades (antik) kaynak doğrulaması ekle: ajan koordinatları hafızadan verdi.
+- **Tasarım açığı:** katmana henüz yok: ana nehir vurgusu (`g-nehir-ana`), zaman süzgeci (f/t), kronoloji bağlantısı, arayüz anahtarı.
+
 ## Önem eşiği (öneri)
 Önem 1: dünya tarihi (Zeugma, Viyana Lobau, İskender'in Jhelum/Hydaspes, Hannibal Rhône, Milvian, Remagen, Kahire köprüleri vb.);
 Önem 2: bölgesel; Önem 3: yerel ticaret/kervan köprüleri.
