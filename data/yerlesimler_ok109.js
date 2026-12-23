@@ -86,7 +86,7 @@ window.YERLESIMLER_OK109 = [
     tur: "sehir",
     lat: 37.0921, lon: 43.4877,
     g: 0, k: 4, m: "Musul",
-    d: [{ f: "1516-08-24", t: "1918-11-08", y: "antlasma" }],
+    d: [{ f: "1516-08-24", t: "1923-07-24", y: "antlasma", ic_not:"LOZAN-1223: de jure Osmanlı Lozan'a (24.07.1923) kadar (Emre kararı); önceki d: ucu 1516-08-24..1918-11-08; fiilî işgal ve idare isg: katmanında"}],
     s: [
       // 🔴 SINIR GÜNÜ DÜZELTİLDİ (2 Eylül, ikinci tur) — kardeş kazalardan
       //   kopyaladığım 1335-12-01 TDV'ye göre YANLIŞTI:
@@ -104,13 +104,13 @@ window.YERLESIMLER_OK109 = [
       { f: "1411-01-01", t: "1469-01-01", d: "karakoyunlu" },
       { f: "1469-01-01", t: "1508-01-01", d: "akkoyunlu" },
       { f: "1508-01-01", t: "1516-08-24", d: "safevi" },
-      { f: "1918-11-08", t: "1921-08-23", d: "ingiltere" },
+      
       // 🔴 Faysal'ın Irak kralı ilân edilmesi, 23 Ağustos 1921 — künye
       //   `irak-kralligi` `f:` ile AYNI GÜN. Bu dönem mükerrer anahtar
       //   yüzünden sekiz gün boyunca motora hiç girmedi (bkz. yukarıdaki
       //   not). Bölgenin 31 kardeş kaydı aynı günü taşıyor (`D084`).
-      { f: "1921-08-23", t: "1958-07-14", d: "irak-kralligi" },{f:"1958-07-14",t:"2000-12-31",d:"irak-cumhuriyeti",kaynak:"Library of Congress Iraq Country Study"}
-    ],
+      { f: "1923-07-24", t: "1958-07-14", d: "irak-kralligi", kaynak:"LOZAN-1223: başlangıç 24.07.1923 = Lozan Antlaşması imzası (F8, de jure devir antlaşma gününde; kronoloji «Lozan Antlaşması», TDV lozan-antlasmasi)", ic_not:"Lozan yürürlük: 06.08.1924; d: ucu ve bu dönemin başı imza günüdür"},{f:"1958-07-14",t:"2000-12-31",d:"irak-cumhuriyeti",kaynak:"Library of Congress Iraq Country Study"}
+    ], isg:[{ f: "1918-11-08", t: "1921-08-23", d: "ingiltere", kaynak:"LOZAN-1223: gün maddeden «İngilizlerin Musul'a girişi — Musul vilâyetinin mütarekeye aykırı işgali» (1918-11-08) — TDV `musul--irak` — AYNEN: \"İngilizler … 8 (veya 10) Kasım 1918’de Musul’a girdi. 15 Kasım’da buradaki Türk kuvvetleri geri çekilmek zorunda kaldı\" · hassasiyet: GÜN · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · LOZAN-1223: s:'den isg:'ye taşındı (de jure Osmanlı Lozan'a kadar)"},{ f: "1921-08-23", t: "1923-07-24", d: "irak-kralligi", kaynak:"LOZAN-1223: gün maddeden «Irak Krallığı kuruldu — 1913/14 Osmanlı-İran sınırı Irak'a geçti» (1921-08-23) — TDV irak--ulke ve faysal-i (23 Ağustos 1921) · IBS No. 164 Iran–Iraq (1914 işaretlemesi; 1934–35 itirazı; 1937 ve 1975 değişiklikleri) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Irak' (islamansiklopedisi.org.tr/irak--ulke), 6. bölüm (M. F. Sluglett - P. Sluglett) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · LOZAN-1223: s:'den isg:'ye taşındı (de jure Osmanlı Lozan'a kadar)"}],
     v: [],
     kaynak: "TDV `musul--irak` (HTTP 200, gövde okundu): \"1892-1910 yılları arasında Musul vilâyeti Musul, Kerkük ve Süleymaniye sancaklarından oluşmaktaydı. Musul sancağının kazaları Akra, Zibar, Dıhok, Zaho, Sincar ve İmâdiye'dir.\" — kaza merkezi olduğu ve 1923'te var olduğu buradan. Devir günü aynı maddeden: \"İngilizler … 8 (veya 10) Kasım 1918'de Musul'a girdi.\" KOORDİNAT: GeoNames allCountries (CC BY 4.0, 31 Ağu 2026), kayıt 99611, 37.09214/43.48769, PPLA2 — tahmin DEĞİL, rehberden. ⚠️ Müstakil TDV maddesi YOK: `imadiye` · `amadiye` · `imadiyye` · `amediye` sluglarının dördü de 302 (ÖLÜ); kapsayıcı madde kullanıldı (`CLAUDE.md §4`: dar slug tutmazsa kapsayıcı maddeyi dene). 🔴 SON DÖNEMİN GÜNÜ AYRI DAYANAK: Faysal'ın Irak kralı ilân edilmesi, 23 Ağustos 1921; künye `irak-kralligi` `f:` ile aynı gün, ve künyenin kendi `kaynak` alanı TDV `irak--ulke` gövdesinin ÇEKİLEMEDİĞİNİ beyan ediyor ⇒ dayanak akademik. Bu cümle mükerrer bir `kaynak:` alanında duruyordu ve JS onu düşürüyordu (10 Eylül 2026'da buraya taşındı).",
     neden: "Musul sancağının altı kazasından biri ve atlasta yoktu; kardeş dördü (Akra · Duhok · Zaho · Sincar) zaten kayıtlıydı. Toprağı bugüne kadar Duhok ve Akra peteklerine emiliyordu — ikisi de `ingiltere` olduğu için RENK HATASI üretmiyordu, yani bu kayıt bir boyama kusurunu değil bir VERİ EKSİĞİNİ kapatıyor. ⚠️ Sınır sapması ölçütünü KÖTÜLEŞTİRİYOR (Çölemerik↔Duhok kesiminde ortanca 8,7 → 9,9 km); koordinatörün 2 Eylül hükmüyle bilerek yazıldı: vekil ölçüt, veriyi yönetmez."
