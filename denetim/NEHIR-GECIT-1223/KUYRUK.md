@@ -48,6 +48,12 @@ Her satır ADAY'dır: kaynakla teyit edilmeden `data/`ya yazılmaz. Önem sıras
 ## Okyanusya
 - **Murray**, **Darling** (Barwon): Wentworth, Echuca.
 
+## İŞLEME SIRASI (Emre, 23.12.2026): en büyük nehirden küçüğe
+Yaklaşık uzunluğa göre: 1 Nil · 2 Amazon · 3 Yangtze · 4 Mississippi-Missouri · 5 Yenisey/Ob-İrtiş/Amur/Lena · 6 Kongo · 7 Mekong ·
+8 Sarı Nehir · 9 Mackenzie · 10 Nijer · 11 Volga · 12 Zambezi · 13 Paraná · 14 Ganj/Brahmaputra · 15 İndus ·
+16 Tuna · 17 Fırat · 18 Dicle · 19 Ren · sonra orta ve küçük (Dinyeper, Don, Elbe, Loire, Seine, Tiber, Meriç, Vardar, Kızılırmak, Sakarya…).
+Pilot beş nehir (Nil, Tuna, Fırat, Dicle, Ren) bu sırada; koordinatör kuralı: önce 2 nehir + usage ölçümü (Nil, Tuna), sonra kalan 3.
+
 ## Önem eşiği (öneri)
 Önem 1: dünya tarihi (Zeugma, Viyana Lobau, İskender'in Jhelum/Hydaspes, Hannibal Rhône, Milvian, Remagen, Kahire köprüleri vb.);
 Önem 2: bölgesel; Önem 3: yerel ticaret/kervan köprüleri.
