@@ -280,5 +280,145 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "kaynak": "Yalçın Kayalı - Ilgaz Hakman, 'Eskiçağ Hindistan Tarihinin İki Buddhist Hamisi: Maurya İmparatoru Aşoka ve Kuşan Kralı Kanişka', Doğu Dilleri Dergisi VI/1 (2021), https://dergipark.org.tr/en/download/article-file/1842528",
   "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-tang-taizong",
+  "baslik": "Tang İmparatoru Taizong kimdir?",
+  "olay": [
+   "0626-09-03|Taizong tahta çıktı (Li Shimin, Tang'ın ikinci imparatoru)"
+  ],
+  "kisa": "Xuanwu Kapısı kanlı darbesiyle tahtı alan Tang'ın ikinci imparatoru.",
+  "metin": "Li Shimin, 626'da Xuanwu Kapısı olayında iki kardeşini öldürttü, ardından babası Gaozu'yu tahttan çekilmeye zorlayıp imparator oldu; tarihe Taizong adıyla geçti. Saltanatının ilk yıllarında Doğu Türk Kağanlığı'nın çöküşü Tang'a büyük bir fırsat verdi; Batı Türkleri ve sonra Sır-Yanda kağanlığı da dağıldı. Sarayında yabancı halklara karşı siyaset ve sınır savaşları açıkça tartışıldı; danışmanı Wei Zheng gibi isimler yayılmaya karşı uyardı. Goguryeo üzerine 645'te giriştiği sefer ise başarısız kaldı.",
+  "kesinlik": "kesin",
+  "kaynak": "Shao-yun Yang, 'Reinventing the Barbarian: Rhetorical and Philosophical Uses of the Yi-Di in Mid-Imperial China, 600-1300', doktora tezi, UC Berkeley, 2014, https://escholarship.org/uc/item/2z57382p (1. kısım)",
+  "ic_not": "Tezin yalnız Taizong ile ilgili parçaları (aramayla) okundu; tamamı okunmadı. Ölüm yılı 649 atlas maddesindedir, kartta kullanılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-tang-taizong",
+  "baslik": "Tang İmparatoru Taizong nasıl hatırlandı?",
+  "olay": [
+   "0626-09-03|Taizong tahta çıktı (Li Shimin, Tang'ın ikinci imparatoru)"
+  ],
+  "kisa": "Yabancılara eşit davranan büyük fatih imgesi; modern bir çalışma bunu fazla basit bulur.",
+  "metin": "Modern Çin tarih yazımı Taizong'a çoğu zaman 'barbarların' insanlığını tanıyıp onlara Çinlilerle eşit davranma konusunda olağanüstü bir yetenek atfeder. Shao-yun Yang bu okumanın fazla basit olduğunu savunur. Ona göre fatih ününün büyük bölümü şansa bağlanabilir: Türk ve Sır-Yanda kağanlıkları tam gerektiği anda kendiliğinden çöktü. Yang yine de Taizong'da söylev ve kendini tanıtma dehası olduğunu, bundan azami siyasî kazanç sağladığını kabul eder. 'Göksel Kağan' unvanının ona ait oluşu için kanıtların azlığı da tartışılır. Yang ayrıca tahta giden yolda kardeşlerini öldürmüş olmasını hatırlatır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Shao-yun Yang, 'Reinventing the Barbarian: Rhetorical and Philosophical Uses of the Yi-Di in Mid-Imperial China, 600-1300', doktora tezi, UC Berkeley, 2014, https://escholarship.org/uc/item/2z57382p (1. kısım)",
+  "ic_not": "Tezin yalnız Taizong ile ilgili parçaları (aramayla) okundu; tamamı okunmadı. Ölüm yılı 649 atlas maddesindedir, kartta kullanılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-minamoto-yoritomo",
+  "baslik": "Minamoto no Yoritomo kimdir?",
+  "olay": [
+   "1199-02-09|Minamoto no Yoritomo öldü"
+  ],
+  "kisa": "Kamakura bakufusunun kurucusu ve ilk şogunu; isyancı bir ordudan kalıcı bir yönetim kurdu.",
+  "metin": "Minamoto no Yoritomo (1147-1199), 1180'de isyan ordusu topladı. Daha başından, kazandığı yeni yetkileri imparatorluk düzeninin içine yerleştirmek niyetini belli etti. 1183'e gelindiğinde doğuda fiilî otoritesini kurmuştu; sarayın bunu tanımaktan başka yolu yoktu ve ona belirli bir bölgede polislik ile askerlik görevleri karşılığında geniş yetkiler verildi. Kendisine bağlı hizmetkâr savaşçılar (gokenin) düzenini kurdu, askerî valiler ve jitō'lar yerleştirdi; 1190'larda sarayla pazarlığı sürdürdü. 1199'da ansızın, çağdaş anlatılara göre attan düşme sonucu öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Christoffer R. Bovbjerg, 'The United State in Kamakura Law', doktora tezi, UC Berkeley, 2018, https://escholarship.org/uc/item/6z19998k (giriş ve 2. bölüm)",
+  "ic_not": "Tezin Yoritomo ile ilgili parçaları (aramayla) okundu. Kurumların adlandırılışında yazarın 'united state' yorumu kullanılır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-minamoto-yoritomo",
+  "baslik": "Minamoto no Yoritomo nasıl hatırlandı?",
+  "olay": [
+   "1199-02-09|Minamoto no Yoritomo öldü"
+  ],
+  "kisa": "İmparatorluk içinde yeni bir güç kuran kurucu; aynı zamanda otokrat bir şogun ve kardeş katili.",
+  "metin": "Yoritomo Kamakura yönetiminin atası olarak anılır. Bovbjerg onun bakufusunu başlangıçta Yoritomo'nun otokratik aleti olarak niteler; ölümünden sonra yönetim, Hōjō naiplerinin başında olduğu savaşçı kurullarına dayanan bir yapıya dönüştü. Oğlu Yoriie'nin babasının diktatörce yönetimini sürdürmeye kalkışması direnişi doğurdu ve On Üçler Kurulu ortaya çıktı. Yoritomo'nun yükselişinin karanlık yüzü de vardır: aralarında kardeşi Yoshitsune'nin bulunduğu yakın akrabaları öldürüldü. Ölümünün sebebine dair attan düşme anlatısı genel kabul görür; bazı anlatılar doğaüstü ya da tıbbî açıklamalar ekler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Christoffer R. Bovbjerg, 'The United State in Kamakura Law', doktora tezi, UC Berkeley, 2018, https://escholarship.org/uc/item/6z19998k (giriş ve 2. bölüm)",
+  "ic_not": "Tezin Yoritomo ile ilgili parçaları (aramayla) okundu. Kurumların adlandırılışında yazarın 'united state' yorumu kullanılır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-meiji",
+  "baslik": "Meiji İmparatoru kimdir?",
+  "olay": [
+   "1889-02-11|Meiji Anayasası kabul edildi"
+  ],
+  "kisa": "1868 Restorasyonu'yla yeni yönetimin başına konan, 1912'ye dek süren dönemine adını veren imparator.",
+  "metin": "1868'de Tokugawa düzenini deviren isyancılar, uzun süredir güçsüz bir makam olan imparatoru yeni hükümetlerinin başına yerleştirdi. O sırada henüz ergenlik yıllarının ortasında olan hükümdar Meiji imparatoru diye anıldı; bu olaya Meiji Restorasyonu dendi ve uzun saltanatı 1912'ye kadar sürdü. 1889'da imparator yeni anayasayı bahşetti: Japonya anayasal monarşi oldu ve seçimle gelen bir Meclis (Diet) kuruldu. Anayasa 1890'da yürürlüğe girdi ve hükümdarı 'kutsal ve dokunulmaz' başkomutan olarak tanımladı. İmparator resimlerde hep Batı tarzı askerî üniformayla görünür.",
+  "kesinlik": "kesin",
+  "kaynak": "John W. Dower, 'Throwing Off Asia', MIT Visualizing Cultures, 2. ve 3. makale: https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ve toa_essay03.html",
+  "ic_not": "Sayfalar WebFetch ile alıntı istenerek okundu; yazar adı okunan sayfalarda görünmedi, var olan hukumdar_japonya kaydındaki atıf izlendi (teyit bekler).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-meiji",
+  "baslik": "Meiji İmparatoru nasıl hatırlandı?",
+  "olay": [
+   "1889-02-11|Meiji Anayasası kabul edildi"
+  ],
+  "kisa": "Hem kadim kutsal geleneğin hem modern, Batılı monarşinin yüzü olarak sunulan bir simge.",
+  "metin": "Dönemin baskı resimlerinde hükümdar iki yüzle sunuldu: bir yandan en eski çağlara uzanan 'kutsal ve dokunulmaz' geleneği temsil ediyor, öte yandan imparatorluk ailesi ulusun ilerlemesinin simgesi, Batı tarzı monarşi görkeminin örneği olarak gösteriliyordu. Çoğunlukla askerî üniformayla, manevraları yöneten büyük başkomutan olarak çizildi; böylece güçlü bir modern milliyetçiliğin simge merkezine oturtuldu. 1882 asker fermanı, imparatora özveriyle bağlılığı savaşçının en yüce görevi saymıştı. Aynı dönemde Çin ve Kore'yi küçümseyen bir dil de yayıldı. İmgenin ne ölçüde kişinin kendisini yansıttığı ayrı bir sorudur.",
+  "kesinlik": "tartismali",
+  "kaynak": "John W. Dower, 'Throwing Off Asia', MIT Visualizing Cultures, 2. ve 3. makale: https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ve toa_essay03.html",
+  "ic_not": "Sayfalar WebFetch ile alıntı istenerek okundu; yazar adı okunan sayfalarda görünmedi, var olan hukumdar_japonya kaydındaki atıf izlendi (teyit bekler).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-wang-geon",
+  "baslik": "Goryeo Kralı Taejo (Wang Geon) kimdir?",
+  "olay": [
+   "0918-07-25|Wang Geon (Taejo) Cheorwon'da Pojeongjeon Salonu'nda tahta çıktı, ülkenin adını Goryeo koydu"
+  ],
+  "kisa": "918'de Goryeo'yu kurup 936'da Geç Üç Krallık'ı birleştiren hükümdar.",
+  "metin": "Wang Geon 877'de Kaesong'un denizci ileri gelenlerinden Wang Yung'un oğlu olarak doğdu. Gungye'nin hizmetinde komutanlık yaptı; 903'te donanmasıyla batı kıyısından Geç Baekje'ye saldırdı. 918'de Gungye'yi devirip tahta çıktı ve devletine Goryeo adını verdi. Güçlü yerel ailelerin kızlarıyla siyasî evlilikler yaptı, Silla'ya karşı dostluk siyaseti izledi, Gungye'den kalma ağır vergileri hafifletti. 936'da Geç Baekje ordusunu yenerek Geç Üç Krallık'ı birleştirdi. 943'te öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Kim Gap-dong, '태조', 한국민족문화대백과사전 (Academy of Korean Studies), https://encykorea.aks.ac.kr/Article/E0059032",
+  "ic_not": "Madde WebFetch ile Korece alıntı istenerek okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-wang-geon",
+  "baslik": "Goryeo Kralı Taejo (Wang Geon) nasıl hatırlandı?",
+  "olay": [
+   "0918-07-25|Wang Geon (Taejo) Cheorwon'da Pojeongjeon Salonu'nda tahta çıktı, ülkenin adını Goryeo koydu"
+  ],
+  "kisa": "Hatırasında On Vasiyet öne çıkar; bu metnin gerçekliği ve sekizinci maddesi tartışılmıştır.",
+  "metin": "Taejo'nun mirası, torunlarına yol göstersin diye bıraktığı On Vasiyet'le anılır; metin onun siyaset anlayışını ve dönemini yansıtan önemli bir belge sayılır. Fakat tartışmalıdır: İmanishi Ryū gibi Japon bilginler sonradan uydurulduğunu ileri sürdü. Özellikle sekizinci madde, Charyeong'un güneyi ile Gong ırmağı ötesinin insanlarına güvenilmemesini öğütler; İmanishi, Taejo'nun hizmetinde Geç Baekje kökenli pek çok görevli bulunmasına dayanarak bu maddeyi uydurma saydı. Yaygın görüş bölge ifadesini olduğu gibi kabul eder, bazı Koreli araştırmacılar ise kısmen değiştirilmiş olabileceğini düşünür.",
+  "kesinlik": "tartismali",
+  "kaynak": "Jeong Hak-su, '훈요십조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0065813; Kim Gap-dong, '태조', aynı ansiklopedi, E0059032",
+  "ic_not": "Madde WebFetch ile Korece alıntı istenerek okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-yi-seong-gye",
+  "baslik": "Joseon Kralı Taejo (Yi Seong-gye) kimdir?",
+  "olay": [
+   "1388-01-01|Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği"
+  ],
+  "kisa": "Wihwa Adası'ndan dönüp iktidarı alan, 1392'de Joseon hanedanını kuran komutan.",
+  "metin": "Yi Seong-gye, Hwaryeong'da (bugünkü Yeongheung) doğdu ve çetin savaşlarda, özellikle Hamheung ovasındaki zaferiyle ün kazandı. Ming'in Cheollyeong'da bir komutanlık kurma bildirimi üzerine Goryeo Liaodong seferine çıktı; sefere karşı olan Yi, Wihwa Adası'ndan ordusunu geri çevirdi, başkente yürüdü ve Kral U ile Choe Yeong'u devirdi. 1392 Temmuz'unda Kral Gongyang'ı uzaklaştırıp yeni hanedanın kurucusu olarak tahta çıktı; devletin adını Joseon yaptı ve başkenti Hanyang'a taşıdı. Oğulları arasında veraset kavgası çıkınca tahtı Yi Bang-gwa'ya bıraktı; 1408'de Changdeok Sarayı'nda öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Ha Hyeon-gang, '태조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0059033; '위화도회군', aynı ansiklopedi, E0041212",
+  "ic_not": "Maddeler WebFetch ile Korece alıntı istenerek okundu; 위화도회군 maddesinde yazar adı görünmüyor.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-yi-seong-gye",
+  "baslik": "Joseon Kralı Taejo (Yi Seong-gye) nasıl hatırlandı?",
+  "olay": [
+   "1388-01-01|Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği"
+  ],
+  "kisa": "Yeni hanedanın temellerini atan kurucu; aynı zamanda hükümdarını deviren bir komutan.",
+  "metin": "Kore akademik ansiklopedisinin Taejo maddesi onu yeni hanedanın temelini ve ana siyasetlerini hazırlayan kurucu olarak değerlendirir. Aynı ansiklopedinin Wihwa Adası maddesi ise dönüşü hanedan değişiminin başlangıcı sayar: seferden tek başına dönen komutan başkente saldırmış, Kral U ile Choe Yeong'u devirmiştir. Yani bu olay bir yandan yeni bir düzenin doğuşu, öte yandan meşru Goryeo yönetimine karşı silahlı bir müdahaledir. Saltanatı da oğulları arasındaki şiddetli veraset mücadelesiyle gölgelenmiş, kendisi tahtı bırakıp emekli kral olmuştur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Ha Hyeon-gang, '태조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0059033; '위화도회군', aynı ansiklopedi, E0041212",
+  "ic_not": "Maddeler WebFetch ile Korece alıntı istenerek okundu; 위화도회군 maddesinde yazar adı görünmüyor.",
+  "yayin_adayi": true
  }
 ];
