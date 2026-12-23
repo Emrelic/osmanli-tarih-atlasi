@@ -545,5 +545,117 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANTONINO Pio\", yazar Roberto Paribeni ve Léopold Albert Constans: https://www.treccani.it/enciclopedia/antonino-pio_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Paribeni/Constans 1929. Olay maddesi ölümünün ardından başlayan Part savaşıdır (0161-01-01); ölüm günü için ayrı madde yok.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-septimius-severus",
+  "baslik": "Septimius Severus kimdir?",
+  "olay": [
+   "0198-01-01|Septimius Severus Ktesifon'u aldı"
+  ],
+  "kisa": "Septimius Severus, 193 iç savaşından ordunun desteğiyle çıkan ve Severus hanedanını kuran Afrikalı imparatordur.",
+  "metin": "Leptis Magna'da atlı sınıfından bir ailede doğdu; Marcus Aurelius döneminde senatörlük kariyerine girdi. Commodus ve Pertinax öldürüldükten sonra 193'te Pannonia lejyonları onu Carnuntum'da imparator ilan etti. Roma'ya yürüdü; Didius Julianus öldürüldü. Praetorian birliğini dağıtıp yeniden kurdu. 194'te Pescennius Niger'i İssos yakınında yendi, sonra Albinus'u Lyon yakınında bozguna uğrattı. 197'den itibaren Partlara karşı yürüdü, Seleucia, Babil ve Ktesiphon'u aldı. Papinianus, Ulpianus, Paulus gibi hukukçuları yönetime kattı. Şubat 211'de Eburacum'da hastalıktan öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1936), \"SETTIMIO SEVERO\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/settimio-severo_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Doğum yılı çelişkili: Treccani 146, mevcut kayıt 145; kart yıl vermez, kayıt değişmedi. Momigliano 1936.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-septimius-severus",
+  "baslik": "Septimius Severus nasıl hatırlandı?",
+  "olay": [
+   "0198-01-01|Septimius Severus Ktesifon'u aldı"
+  ],
+  "kisa": "Momigliano ona eyaletlilerin eşitliğini ilerleten ama despotik monarşiyi de pekiştiren hükümdar gözüyle bakar.",
+  "metin": "Arnaldo Momigliano'ya göre Severus imparatorlukta eyaletlilerin eşitlenmesine güçlü bir ivme verdi; bu süreci Caracalla hukuken son noktasına götürdü. Ama aynı ruhu despotik monarşiye bağladı: eğitimli sınıflara karşı orduya dayanmak zorunda kalan bu rejim orduyu zayıflattı, halkı vergiyle ezdi ve Roma'nın çöküşünü hazırladı. Momigliano iç kavgalarda kararlı ve becerikli bulduğu imparatorun gerçek bir komutanlık yeteneği göstermediğini de yazar. Kaynaklarda otobiyografisi kayıptır; Cassius Dio'nun ilgili kitapları ise parçalar hâlindedir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1936), \"SETTIMIO SEVERO\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/settimio-severo_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Doğum yılı çelişkili: Treccani 146, mevcut kayıt 145; kart yıl vermez, kayıt değişmedi. Momigliano 1936.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-aurelianus",
+  "baslik": "Aurelianus kimdir?",
+  "olay": [
+   "0272-01-01|Aurelianus Palmira İmparatorluğu'nu yendi: Zenobia'nın Doğu toprakları Roma'ya döndü"
+  ],
+  "kisa": "Aurelianus, 270-275 arasında Palmira ve Galya kopuşlarını sona erdirip Roma'yı yeniden birleştiren imparatordur.",
+  "metin": "214 ya da 215'te Dacia'da (bazılarına göre Sirmium'da) mütevazı bir ailede doğdu. Orduda yükseldi; II. Claudius ölünce 270'te Sirmium lejyonları onu imparator ilan etti. Vandalları, Iuthungi ve Alamanları püskürttü; Gotları Tuna ötesine sürdü ama Dacia'yı bıraktı. Zenobia ile oğlu Vaballathus Roma egemenliğini tanımayınca Palmira'yı işgal etti; Galya'da Tetricus'u yendi ve 274'te zafer alayı düzenledi. İdareyi, özellikle maliyeyi düzeltti ve Roma'yı yeni surlarla çevirdi. Perinthos ile Byzantion arasında, Pers seferine hazırlanırken subaylarınca öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line (tarihsiz), \"Aureliano\": https://www.treccani.it/enciclopedia/aureliano/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Kısa ansiklopedi maddesi (imzasız). \"Nasıl hatırlandı\" kartı yazılmadı: okunan madde tarihyazımı değerlendirmesi içermiyor.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-anastasios-i",
+  "baslik": "I. Anastasios kimdir?",
+  "olay": [
+   "0518-07-09|I. Anastasios seksen yaşında öldü"
+  ],
+  "kisa": "I. Anastasios, saray görevlisiyken 491'de tahta çıkan ve hazineyi dolu bırakarak ölen Doğu Roma imparatorudur.",
+  "metin": "Dyrrachion'da sıradan bir ailede doğdu ve sarayda silentiarius idi. Zenon ölünce dul imparatoriçe Ariadne ona hem elini hem tacı verdi; 14 Nisan 491'de taç giydi. İsauria isyanını beş yıllık savaşla bastırdı. Slav ve Bulgar akınlarına karşı Selymbria'dan uzanan surları yaptırdı. Persler 502'de saldırdı; 506'da eski sınırlar üzerinden barış yapıldı, ardından Dara kalesini kurdu. 498'de Theodorik ile anlaştı. Khrysargyron vergisini ve makam satışını kaldırdı. 9 Temmuz 518'de halef göstermeden öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANASTASIO I, Imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/anastasio-i-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1929; doğum 431 der (kronoloji maddesi \"seksen yaşında\" der, yaş kart metnine alınmadı). Saltanat tahta çıkış günü 11 Nisan kayıtta, taç 14 Nisan.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-anastasios-i",
+  "baslik": "I. Anastasios nasıl hatırlandı?",
+  "olay": [
+   "0518-07-09|I. Anastasios seksen yaşında öldü"
+  ],
+  "kisa": "Mali başarısıyla övülür; din siyaseti ise en zayıf yanı sayılır.",
+  "metin": "Angelo Pernice'ye göre savaşlar hazineyi zorlasa da Anastasios vergi hafifletti ve yerine, imparatorluğun mali tarihinde ender görülen biçimde, 320.000 libre altınlık bir hazine bıraktı. Aynı yazar din siyasetini hükümdarlığının en zayıf yanı sayar: Khalkedon kararlarına saygı sözü vermişken zamanla monofizitlere eğilimini gizlemedi, Ortodokslara karşı zulme varan çatışmalar çıktı, halkın hoşnutsuzluğu büyüdü ve komutan Vitalianos bundan yararlanarak 514'te ayaklandı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANASTASIO I, Imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/anastasio-i-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1929; doğum 431 der (kronoloji maddesi \"seksen yaşında\" der, yaş kart metnine alınmadı). Saltanat tahta çıkış günü 11 Nisan kayıtta, taç 14 Nisan.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-maurikios",
+  "baslik": "Maurikios kimdir?",
+  "olay": [
+   "0582-01-01|Maurikios imparator oldu"
+  ],
+  "kisa": "Maurikios, generallikten tahta geçen, İran ile barış yapan ve 602 ordu isyanında öldürülen Doğu Roma imparatorudur.",
+  "metin": "Kapadokyalı bir aileden gelir; noterlik ve muhafız komutanlığından sonra 578'de Doğu orduları komutanı oldu ve Perslere karşı başarı kazandı. Tiberios onu halef seçti; 13 Ağustos 582'de taç giydi, ertesi gün Tiberios'un ölümüyle iktidarı aldı. Sıkı tasarrufla savaşları sürdürdü, İtalya ve Afrika'da askerî yetkiyi eksarhlarda topladı. Kaçan II. Hüsrev'i tahtına kavuşturup 591'de barış yaptı, ardından Avar ve Slavlara yöneldi. Tuna ötesinde kışlama emri ve maaş indirimi 602'de isyan çıkardı; ordu Phokas'ı yükseltti. Maurikios oğullarının öldürülüşünü gördükten sonra idam edildi.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MAURIZIO imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/maurizio-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1934. \"Nasıl hatırlandı\" kartı yazılmadı: okunan madde anılış ya da tarihyazımı tartışması içermiyor.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-konstantinos-v",
+  "baslik": "V. Konstantinos kimdir?",
+  "olay": [
+   "0741-06-18|III. Leon öldü; V. Konstantinos tahta çıktı"
+  ],
+  "kisa": "V. Konstantinos, III. Leon'un oğlu, ikona karşıtlığını sertleştiren ve Bulgarlara karşı seferler yapan imparatordur.",
+  "metin": "718 Aralık'ında doğdu ve 720'de babasının ortağı olarak taç giydi. Tahta geçer geçmez ikonaseverlerin desteklediği Artavasdos isyanıyla karşılaştı ve 742'de bastırdı. 753'te Hieria'da topladığı 338 piskoposluk konsil ikona tapınmasını mahkûm etti; manastırlar kapatıldı, mallarına el kondu. Araplardan Germanicia, Melitene ve Theodosiopolis'i aldı. 755-775 arasında Bulgarlara en az dokuz sefer yaptı. Ravenna eksarhlığı ve Roma dukalığı elden çıktı. 747 vebasından sonra başkenti ve Trakya ile Yunanistan'da pek çok yeri yeniden iskân etti; su kemerini onardı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"COSTANTINO V, Copronimo, imperatore d'oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/costantino-v-copronimo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. ÇELİŞKİ: Pernice ölüm günü 23 Eylül 775, mevcut kayıt ve kronoloji 14 Eylül 775; kart gün vermez, kayıt değişmedi. Niyet savunusu Pernice'nin yorumudur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-konstantinos-v",
+  "baslik": "V. Konstantinos nasıl hatırlandı?",
+  "olay": [
+   "0741-06-18|III. Leon öldü; V. Konstantinos tahta çıktı"
+  ],
+  "kisa": "İkona yanlıları ona aşağılayıcı lakaplar taktı; Pernice niyetinin putperestliği gidermek olduğunu savunur.",
+  "metin": "Pernice'ye göre ikonaları savunan yazarlar ve dindar çevreler Konstantinos'tan öç almak için ona \"seyis\" ve \"Kopronymos\" (gübre adlı) gibi aşağılayıcı adlar taktı; tarihe ikincisiyle geçti. Aynı yazar, imparatorun yalnız puta tapınmaya dönüşmüş gelenekleri temizlemek ve din adamlarının sivil iktidara karışmasına karşı devletin üstünlüğünü yeniden kurmak istediğini savunur; bu, modern bir yorumdur. Pernice savaş masraflarına karşın hazineyi çok iyi durumda bıraktığını, uzak İtalya eyaletlerini ise neredeyse savunmadığını da yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"COSTANTINO V, Copronimo, imperatore d'oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/costantino-v-copronimo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. ÇELİŞKİ: Pernice ölüm günü 23 Eylül 775, mevcut kayıt ve kronoloji 14 Eylül 775; kart gün vermez, kayıt değişmedi. Niyet savunusu Pernice'nin yorumudur.",
+  "yayin_adayi": true
  }
 ];
