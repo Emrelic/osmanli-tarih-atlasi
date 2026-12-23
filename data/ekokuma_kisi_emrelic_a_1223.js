@@ -279,5 +279,131 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1932), \"ERACLIO imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/eraclio-imperatore-d-oriente_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani Haç'ın Kudüs'e dönüşünü \"muhtemelen 629 Eylül\" verir.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-leon-iii-isauros",
+  "baslik": "III. Leon kimdir?",
+  "olay": [
+   "0741-06-18|III. Leon öldü; V. Konstantinos tahta çıktı"
+  ],
+  "kisa": "III. Leon, 717-718 Arap kuşatmasını kıran, ikonakırıcılığı başlatan ve Ecloga'yı çıkaran Isauria hanedanının kurucusudur.",
+  "metin": "Leon'un memleketi kaynaklarda tartışmalıdır: Theophanes onu Isaurialı der, başka kaynaklar Suriyeli sayar. Orduda yükseldi, 713'te Anadolu thema'sının başındaydı. 717 başında askerleri onu Amorion'da imparator ilan etti; III. Theodosios'u devirip İstanbul'da taç giydi. Aynı yıl Araplar başkenti kuşattı; surlar ve Rum ateşi savunmayı sağladı, Bulgarlarla ittifak kuruldu ve Araplar Ağustos 718'de çekildi. 726'da kutsal tasvirlere karşı ilk kararnameyi ve Ecloga adlı yasa derlemesini çıkardı; thema düzenini yaygınlaştırdı. 741'de öldü, yerine oğlu Konstantinos geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"LEONE III imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/leone-iii-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani doğum \"yaklaşık 695\", mevcut kayıt 685 (Neil, DIR): çelişki, kayıt değiştirilmedi. Taç günü Treccani 15 Mart, kayıt 25 Mart 717 (Neil): çelişki, metne gün yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-leon-iii-isauros",
+  "baslik": "III. Leon nasıl hatırlandı?",
+  "olay": [
+   "0741-06-18|III. Leon öldü; V. Konstantinos tahta çıktı"
+  ],
+  "kisa": "Treccani yazarı 718 zaferini Poitiers kadar, belki daha belirleyici sayar; ikonoklazm ise papalığın reddettiği bir müdahale olarak anılır.",
+  "metin": "Angelo Pernice'ye göre Leon'un 718 zaferi Hristiyan ve Müslüman dünya arasındaki savaşta Charles Martel'in on dört yıl sonraki Poitiers zaferi kadar, belki daha çok, belirleyiciydi ve Müslümanların saldırı hızını kesin olarak kırdı. İkonoklazm için yazar, imparatorun kilise disiplini ve ibadet konularına karışmasının Bizans'ta bir gelenek (caesaropapizm) olduğunu, papalığın bunu her zaman reddettiğini belirtir; ona göre Leon bunu yalnız dinî bir reform değil, devlet reformunun bir parçası olarak tasarladı. Kaynaklar onun memleketi konusunda bile ayrışır; \"Isaurialı\" adı bu gelenekten yerleşti.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"LEONE III imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/leone-iii-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani doğum \"yaklaşık 695\", mevcut kayıt 685 (Neil, DIR): çelişki, kayıt değiştirilmedi. Taç günü Treccani 15 Mart, kayıt 25 Mart 717 (Neil): çelişki, metne gün yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-basileios-ii",
+  "baslik": "II. Basileios kimdir?",
+  "olay": [
+   "1025-12-15|II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi"
+  ],
+  "kisa": "II. Basileios, aristokrasiyi bastırıp Bulgar devletini yıkan ve imparatorluğu en geniş sınırlarına ulaştıran Makedonya hanedanı imparatorudur.",
+  "metin": "II. Romanos'un oğlu Basileios 963'te çocuk yaşta tahta geçti; annesi Theophano naip oldu ve önce Nikephoros Phokas, sonra Ioannes Tzimiskes ortak imparator olarak yanında yer aldı. Yönetimi 976'da eline aldı ve imparatorluk yetkisine boyun eğmeyen feodal soylulara karşı gücünü pekiştirdi. 986'da Bulgarlara saldırıp yenildi; savaşı yeniden açtı ve 1014'te bir kırımla bitirdi. Araplar Halep çevresinden geri itildi, Ermenistan'ın bir bölümü ve Gürcistan boyun eğdirildi. İtalya'da Apulia isyanını bastırdı. 1025'te öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia (2010), \"Basilio II\": https://www.treccani.it/enciclopedia/basilio-ii_(Dizionario-di-Storia)/ ; Treccani, Storia della civiltà europea (ed. U. Eco) (2014), \"L'impero bizantino e la dinastia macedone\": https://www.treccani.it/enciclopedia/l-impero-bizantino-e-la-dinastia-macedone_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani Dizionario doğumu yaklaşık 958 verir; kayıttaki Holmes yaklaşık 956; yazılmadı. Gün yalnız kayıtta (CMH IV).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-basileios-ii",
+  "baslik": "II. Basileios nasıl hatırlandı?",
+  "olay": [
+   "1025-12-15|II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi"
+  ],
+  "kisa": "Eski tarihyazımı onu Herakleios'tan sonraki en büyük Bizans hükümdarı sayardı; bugün değerlendirme daha ölçülüdür.",
+  "metin": "Umberto Eco yönetimindeki Avrupa uygarlığı tarihinde, Bulgaroktonos (\"Bulgar kıran\") lakaplı Basileios'un eski tarihyazımında Herakleios'tan sonra en büyük Bizans hükümdarı sayıldığı, bugün ise daha ölçülü değerlendirildiği belirtilir. Gerekçe şudur: Balkanlar ve Kafkasya'daki büyük fetihler imparatorluğu göçebe halklardan ayıran önemli tampon devletleri ortadan kaldırdı; Anadolu aristokrasisine yönelik baskı da toplumsal düzende ilk dengesizliği yarattı. Öte yandan yazıya göre ulaştığı güç sayesinde sınırlar yaklaşık kırk yıl büyük ölçüde sağlam kaldı, hatta bir miktar daha genişledi. Lakabı ise 1014'teki kırıma dayanır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Dizionario di Storia (2010), \"Basilio II\": https://www.treccani.it/enciclopedia/basilio-ii_(Dizionario-di-Storia)/ ; Treccani, Storia della civiltà europea (ed. U. Eco) (2014), \"L'impero bizantino e la dinastia macedone\": https://www.treccani.it/enciclopedia/l-impero-bizantino-e-la-dinastia-macedone_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani Dizionario doğumu yaklaşık 958 verir; kayıttaki Holmes yaklaşık 956; yazılmadı. Gün yalnız kayıtta (CMH IV).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-aleksios1-komnenos",
+  "baslik": "I. Aleksios Komnenos kimdir?",
+  "olay": [
+   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+  ],
+  "kisa": "Aleksios Komnenos, 1081'de Botaneiates'i devirip Komnenos hanedanını kuran ve Haçlılarla aynı dönemde imparatorluğu toparlayan hükümdardır.",
+  "metin": "Aleksios 1057'de İstanbul'da doğdu; İsaakios Komnenos'un yeğeniydi. Irene Doukaina ile evlenip 1081'de III. Nikephoros Botaneiates'i tahttan indirdi ve İstanbul'u ele geçirdi. Venediklilerin ve IV. Heinrich'in desteğiyle Arnavutluk'a çıkan Robert Guiscard ile savaştı (1081-1085), ardından Türkler, Peçenekler, Kıpçaklar ve Sırplarla uğraştı. Haçlıları ağırladı; onlardan bağlılık yemini ve geri alacakları toprakları iade sözü istedi, 1096 İznik kuşatmasında yer aldı. Antakya'nın Bohemond'un eline geçmesi Latin-Yunan çatışmasını büyüttü. 1118'de öldü; yerine oğlu Ioannes geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia (2010), \"Alessio I Comneno\": https://www.treccani.it/enciclopedia/alessio-i-comneno_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1930), \"BIZANTINA, CIVILTÀ\": https://www.treccani.it/enciclopedia/civilta-bizantina_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Konstantinos Doukas'ın öldürülmesi yalnız bu ansiklopedi maddesine dayanır; başka kaynakla karşılaştırılmadı. Aleksiad uyarısı bu çalışmanın değerlendirmesidir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-aleksios1-komnenos",
+  "baslik": "I. Aleksios Komnenos nasıl hatırlandı?",
+  "olay": [
+   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+  ],
+  "kisa": "Treccani onu olağan dışı değerde bir adam sayar; Haçlılarla kurulan ilişkinin ilerideki yıkımın tohumu olduğunu da belirtir.",
+  "metin": "Treccani'nin Bizans uygarlığı maddesi, Aleksios ile iktidara olağan dışı değer ve yetenekte bir adamın geldiğini yazar. Dizionario di Storia onu hanedanın gerçek kurucusu sayar ve mutlakiyetçi yönetimiyle ekonomik-askerî yeniden örgütlenmesinin imparatorluğu güçlendirdiğini söyler. Aynı madde iki karanlık noktayı da kaydeder: Aleksios, yanında imparator ilan ettirdiği Konstantinos Doukas'ı sonradan öldürttü ve Haçlılarla ortaya çıkan Latin-Yunan karşıtlığı ileride imparatorluğun yıkımının nedeni olacaktı. Kızı Anna Komnene'nin Aleksiad'ı dönemin başlıca kaynaklarındandır, ama aile yakınlığı göz önünde okunmalıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Dizionario di Storia (2010), \"Alessio I Comneno\": https://www.treccani.it/enciclopedia/alessio-i-comneno_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1930), \"BIZANTINA, CIVILTÀ\": https://www.treccani.it/enciclopedia/civilta-bizantina_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Konstantinos Doukas'ın öldürülmesi yalnız bu ansiklopedi maddesine dayanır; başka kaynakla karşılaştırılmadı. Aleksiad uyarısı bu çalışmanın değerlendirmesidir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mikhail8-palaiologos",
+  "baslik": "VIII. Mikhail Palaiologos kimdir?",
+  "olay": [
+   "1282-12-11|VIII. Mihail Palaiologos öldü, II. Andronikos tahta çıktı"
+  ],
+  "kisa": "VIII. Mikhail, İznik'te tahtı ele geçirip 1261'de İstanbul'u geri alan ve Anjou tehdidine karşı kilise birliğini kullanan hükümdardır.",
+  "metin": "Mikhail 1225'te İznik'te doğdu. II. Theodoros ölünce çocuk IV. Ioannes'in naipliğine karşı komplo kurup yönetimi aldı ve ortak imparator oldu. 1261'de Ceneviz ile Nymphaion antlaşmasını yaptı; komutanı Alexios Strategopoulos İstanbul'u ansızın ele geçirdi, Mikhail 15 Ağustos'ta şehre girdi. Ioannes'i kör ettirdi. Pelagonia yenilgisinden sonra Mora prensini kaleler bırakmaya zorladı. Charles d'Anjou'ya karşı 1274 Lyon Konsili'nde kilise birliğini kabul etti; 1281'de Berat'ta Anjou ordusu bozuldu. 11 Aralık 1282'de öldü; oğlu II. Andronikos geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MICHELE VIII Paleologo, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/michele-viii-paleologo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Ortak taç giyme günü kaynaklarda çelişkili (Cognasso 24 Aralık 1259; kayıt ic_not'una bak); metne gün yazılmadı. Vespri rolü Cognasso'nun görüşüdür, ikinci kaynakla sınanmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mikhail8-palaiologos",
+  "baslik": "VIII. Mikhail Palaiologos nasıl hatırlandı?",
+  "olay": [
+   "1282-12-11|VIII. Mihail Palaiologos öldü, II. Andronikos tahta çıktı"
+  ],
+  "kisa": "Cognasso tahta çıkışını gasp diye adlandırır ve İstanbul'un geri alınışını bunu meşrulaştırma çabasıyla ilişkilendirir.",
+  "metin": "Francesco Cognasso, Treccani'deki maddesinde Mikhail'in iktidarı ele geçirişini doğrudan gasp diye niteler ve bunu Rumların gözünde meşrulaştırmak için bütün gücünü İstanbul'u geri almaya verdiğini yazar. Aynı maddeye göre papalıkla kurulan birlik Bizans din adamlarının sert protestolarına yol açtı; imparator, iyi niyetini papalara göstermek için bu protestoları şiddetle bastırdı. Cognasso, Sicilya'daki Vespri ayaklanmasının hazırlanmasında Mikhail'in Pere d'Aragó ile birlikte çok çalıştığını da öne sürer; bu, onun diplomasi ustası olarak anıldığı noktadır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MICHELE VIII Paleologo, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/michele-viii-paleologo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Ortak taç giyme günü kaynaklarda çelişkili (Cognasso 24 Aralık 1259; kayıt ic_not'una bak); metne gün yazılmadı. Vespri rolü Cognasso'nun görüşüdür, ikinci kaynakla sınanmadı.",
+  "yayin_adayi": false
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-konstantinos11",
+  "baslik": "XI. Konstantinos kimdir?",
+  "olay": [
+   "1453-05-29|İstanbul'un fethi — Bizans İmparatorluğu sona erdi"
+  ],
+  "kisa": "XI. Konstantinos, Mistra despotluğundan tahta çıkan ve 1453'te İstanbul savunmasında ölen son Bizans imparatorudur.",
+  "metin": "II. Manuel'in oğlu Konstantinos İstanbul'da doğdu. Kardeşi VIII. Ioannes İtalya'dayken 1437 Kasım'ından 1440 Şubat'ına kadar imparatorluğa naiplik etti. Mistra despotluğunu kardeşi Theodoros'tan aldı ve 1445-1446'da Teselya ile Beotia'da Türklerle savaştı. VIII. Ioannes 1448'de ölünce tahta geçti. Aralık 1452'de Batı'dan yardım alabilmek için Rum kilisesinin Roma ile birleşmesini ilan ettirdi; bu bir halk ayaklanmasına yol açtı, fakat şehri savunma zorunluluğu ayaklanmanın önüne geçti. II. Mehmed'in kuşattığı İstanbul 29 Mayıs 1453'te düştü; Konstantinos savaşırken öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line (tarihsiz), \"Costantino XI Paleologo imperatore d'Oriente, detto Dragases\": https://www.treccani.it/enciclopedia/costantino-xi-paleologo-imperatore-d-oriente-detto-dragases/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Treccani doğumu 1405 verir; mevcut kayıt notu Şubat 1404 der: çelişki, kayıt değiştirilmedi. Tahta çıkış Treccani 1448 (Ioannes'in ölümü), kronoloji taç 6 Ocak 1449. \"Nasıl hatırlandı\" kartı yazılmadı: okunan madde değerlendirme içermiyor.",
+  "yayin_adayi": true
  }
 ];
