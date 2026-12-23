@@ -140,5 +140,145 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "kaynak": "Amina A. Elbendary, 'The Sultan, The Tyrant, and The Hero: Changing Medieval Perceptions of al-Ẓāhir Baybars', Mamlūk Studies Review 5 (2001), 141-157, doi:10.6082/M1Q81B69 (CC-BY)",
   "ic_not": "Makale tahta çıkış ve ölüm gününü vermiyor; kartta yazılmadı.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-alaeddin-keykubad-1",
+  "baslik": "I. Alâeddin Keykubad kimdir?",
+  "olay": [
+   "1220-01-01|I. Keykâvus'un ölümü, I. Alâeddin Keykubad'ın tahta çıkışı"
+  ],
+  "kisa": "Yılları sürgünde ve taht kavgasında geçen, 1220'den 1237'ye Türkiye Selçuklu tahtında oturan sultan.",
+  "metin": "Alâeddin Keykubad, I. Gıyâseddin Keyhüsrev'in oğluydu. Babası 1196'da tahtını kardeşi Rükneddin Süleymanşah'a kaptırınca ailesiyle sürgüne çıktı; 1196 sonundan 1205 başına kadar süren bu yılların büyük bölümü İstanbul ve çevresinde geçti. Keyhüsrev'in ikinci saltanatında 1205-1211 arasında Tokat'ı babasının adına yönetti. Sonraki taht mücadelesinde deneyimini ve ittifaklarını kullandı ve 1220'de sultan oldu; 1237'ye kadar hüküm sürdü. Mimaride, ticarette ve orduda yaptığı yeniliklerle anılan saltanatı, devletin en parlak dönemi sayılır.",
+  "kesinlik": "kesin",
+  "kaynak": "Galip Bingöl, 'Selçuklu Tahtına Giden Yol: Alâeddin Keykubad'ın Gençlik Dönemi ve Siyasi Serüveni', BENGİ Dünya Yörük-Türkmen Araştırmaları Dergisi 2025/2, https://dergipark.org.tr/tr/download/article-file/4645330",
+  "ic_not": "Makale gençlik ve tahta çıkış dönemini inceler; saltanat içi icraat ve ölüm okunmadı, yazılmadı. İbn Bîbî'ye dayanan övgüler makale üzerinden aktarıldı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-alaeddin-keykubad-1",
+  "baslik": "I. Alâeddin Keykubad nasıl hatırlandı?",
+  "olay": [
+   "1220-01-01|I. Keykâvus'un ölümü, I. Alâeddin Keykubad'ın tahta çıkışı"
+  ],
+  "kisa": "Vakanüvis İbn Bîbî'nin anlatısında çok yönlü, bilgili ve hünerli bir hükümdardır.",
+  "metin": "Keykubad'ın hatırasını biçimlendiren başlıca anlatılardan biri İbn Bîbî'ninkidir. Buna göre sultan büyük hükümdarların, özellikle Gazneli Mahmud'un işleri üzerinde düşünür, yönetim ve ahlak üzerine eserler okur, şiir ve musikiden hoşlanırdı. Tavla ve satrançta ustaydı, cirit ve okçulukta akranlarını geçerdi; mimarlık, kuyumculuk, bıçakçılık, bakırcılık, resim ve dericilikten de anlardı. Modern araştırmada da büyük bir devlet adamı ve güçlü bir sultan olarak anılır; gençlikteki sürgün ve taht kavgası yılları bu siyasî olgunluğun okulu sayılır. Bu tablo saray çevresinden gelen övgü dilini de taşır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Galip Bingöl, 'Selçuklu Tahtına Giden Yol: Alâeddin Keykubad'ın Gençlik Dönemi ve Siyasi Serüveni', BENGİ Dünya Yörük-Türkmen Araştırmaları Dergisi 2025/2, https://dergipark.org.tr/tr/download/article-file/4645330",
+  "ic_not": "Makale gençlik ve tahta çıkış dönemini inceler; saltanat içi icraat ve ölüm okunmadı, yazılmadı. İbn Bîbî'ye dayanan övgüler makale üzerinden aktarıldı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-abdurrahman-3",
+  "baslik": "III. Abdurrahman kimdir?",
+  "olay": [
+   "0929-01-01|III. Abdurrahman halifelik ve emîrülmüminîn unvanını aldı; Kurtuba Hilâfeti doğdu"
+  ],
+  "kisa": "912'de tahta çıkan, krizleri bastırıp Kurtuba'da halifelik ilan eden Endülüs Emevî hükümdarı.",
+  "metin": "Abdurrahman b. Muhammed, Endülüs Emevîlerinin sekizinci hükümdarı olarak 912'de genç yaşta tahta çıktı ve 961'e kadar kırk dokuz yıl saltanat sürdü. Başa geçtiğinde devlet siyasî ve askerî bir bunalım içindeydi; bunu sayısız mücadeleyle aştı. İç sınır bölgelerindeki ayrılıkçılarla ve Kuzey Afrika'da 909'da kurulan Fâtımî halifeliğiyle uğraştı. Hanedanın ilk halifesi olarak Kurtuba'da, Abbâsî ve Fâtımîlerin ardından üçüncü bir halifelik kurdu. Mâlikî mezhebi onun devrinde Endülüslü kimliğinin temel taşlarından biri oldu. 939'daki Simancas bozgunu halifelik itibarına ağır bir darbe vurdu.",
+  "kesinlik": "kesin",
+  "kaynak": "Orhun Küskü, 'Maribel Fierro'nun \"III. Abdurrahman: İlk Kurtuba Halifesi\" adlı eserinin değerlendirilmesi', Darulfunun İlahiyat 33/1 (2022), 333-337, doi:10.26650/di.2022.33.1.1115495",
+  "ic_not": "Kaynak bir kitap değerlendirmesidir; Fierro'nun kitabının kendisi okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-abdurrahman-3",
+  "baslik": "III. Abdurrahman nasıl hatırlandı?",
+  "olay": [
+   "0929-01-01|III. Abdurrahman halifelik ve emîrülmüminîn unvanını aldı; Kurtuba Hilâfeti doğdu"
+  ],
+  "kisa": "Endülüs tarihinin en ünlü simalarından; güçlü hükümdar imgesinin yanında eleştiriler de vardır.",
+  "metin": "III. Abdurrahman, Endülüs tarihinin en meşhur simalarından ve hanedanın en kudretli hükümdarlarından sayılır; İberya'daki İslam yönetimini siyasî ve kültürel olarak biçimlendirmesiyle anılır. Kırk dokuz yıllık saltanatında yalnız on dört gün mutlu olduğunu yazdığı yolundaki rivayet, adına bağlı en bilinen ayrıntılardandır. Tarihçi Maribel Fierro onun biyografisinde dönem tarihçileri ve şairlerinin anlattıklarını aktarır; on birinci yüzyıl âlimi İbn Hazm gibi yazarların yönetimine ve kişiliğine dair dile getirdiği eksiklikleri de gösterir. Fierro, onu Fâtımî hilafetiyle sürekli karşılaştırır: bu tehdide hem kılıçla hem kalemle karşı koyması gerekiyordu.",
+  "kesinlik": "tartismali",
+  "kaynak": "Orhun Küskü, 'Maribel Fierro'nun \"III. Abdurrahman: İlk Kurtuba Halifesi\" adlı eserinin değerlendirilmesi', Darulfunun İlahiyat 33/1 (2022), 333-337, doi:10.26650/di.2022.33.1.1115495",
+  "ic_not": "Kaynak bir kitap değerlendirmesidir; Fierro'nun kitabının kendisi okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-yusuf-b-tasfin",
+  "baslik": "Yûsuf b. Tâşfîn kimdir?",
+  "olay": [
+   "1086-06-30|Yûsuf b. Tâşfîn Murâbıt ordusuyla Endülüs'e geçti"
+  ],
+  "kisa": "Mağrib'i birleştiren, Zellâka'da Kastilya'yı yenip tâife emirliklerini kendine bağlayan Murâbıt emîri.",
+  "metin": "Yûsuf b. Tâşfîn, Abdullah b. Yâsîn'in başlattığı Murâbıt hareketinin ikinci büyük mimarıdır. Ebû Bekir b. Ömer döneminde Mağrib'in yönetimi ona geçti ve 'Emîrü'l-Müslimîn' unvanıyla hükmetti. Endülüs'teki tâife emirlikleri birbirleriyle çatışıp Hıristiyan krallıklara haraç verirken çağrı üzerine boğazı geçti; 1086'da Zellâka'da Kastilya Kralı VI. Alfonso'yu yendi. Sonraki seferlerinde Kurtuba, İşbîliye, Belensiye ve Batalyevs'i aldı; Sarakusta Hûdîleri dışındaki Müslüman emirlikler Murâbıt hâkimiyetine girdi. Batı İslam dünyasının toprakları ilk kez aynı elde toplandı. 1106'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Cuma Eren, 'Mağrib ve Endülüs'te Berberî Hâkimiyetinin Mimarları: Abdullah b. Yâsîn ve Yûsuf b. Tâşfîn', DEÜ Edebiyat Fakültesi Dergisi 9/2 (2022), 191-208, https://dergipark.org.tr/en/download/article-file/2294578",
+  "ic_not": "Makale Yûsuf'un tahta geçişini 1061 ve 'Emîrü'l-Müslimîn' unvanıyla verir; atlas 1073 devrini de gösterir. 100 yaş bilgisi makalede TDV'ye dayanır ve kartta kullanılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-yusuf-b-tasfin",
+  "baslik": "Yûsuf b. Tâşfîn nasıl hatırlandı?",
+  "olay": [
+   "1086-06-30|Yûsuf b. Tâşfîn Murâbıt ordusuyla Endülüs'e geçti"
+  ],
+  "kisa": "Cihad için gelen kurtarıcı mı, tâife emirliklerine son veren fatih mi?",
+  "metin": "Zellâka'dan sonra Yûsuf'un ganimetleri Endülüs'e bırakıp Merakeş'e dönmesi ve Endülüs'ü korumak için asker bırakması, yalnız cihad için geldiğinin göstergesi sayılmıştır. Fakat o gittikten sonra Alfonso yeniden saldırınca emirler onu tekrar çağırdı; sonunda Yûsuf emirliklerin topraklarını kendi devletine kattı. Müslümanlarla savaşacağı için önce büyük âlimlerden fetva aldı; aralarında Gazzâlî'nin de bulunduğu rivayet edilir. Modern çalışmada onun dönemi Murâbıtların yükseliş çağı olarak değerlendirilir ve unvanını hak ettiği söylenir. Fethin, tâife hükümdarları bakımından devletlerinin sonu olduğu da unutulmamalıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Cuma Eren, 'Mağrib ve Endülüs'te Berberî Hâkimiyetinin Mimarları: Abdullah b. Yâsîn ve Yûsuf b. Tâşfîn', DEÜ Edebiyat Fakültesi Dergisi 9/2 (2022), 191-208, https://dergipark.org.tr/en/download/article-file/2294578",
+  "ic_not": "Makale Yûsuf'un tahta geçişini 1061 ve 'Emîrü'l-Müslimîn' unvanıyla verir; atlas 1073 devrini de gösterir. 100 yaş bilgisi makalede TDV'ye dayanır ve kartta kullanılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-alaeddin-halaci",
+  "baslik": "Alâeddin Halacî kimdir?",
+  "olay": [
+   "1296-01-01|Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti"
+  ],
+  "kisa": "1296'da Delhi tahtını ele geçirip sultanlığı Güney Hindistan'a kadar genişleten Halacî sultanı.",
+  "metin": "Alâeddin, Halacî hanedanının kurucusu Celâlüddin Fîrûz'un yeğeniydi. Kara'da gücünü pekiştirdikten sonra merkezdeki emirleri ve halkı yanına çekip Delhi üzerine yürüdü ve 1296'da Sultan Alâeddin Muhammed-Şâh adıyla tahta oturdu. Devlet kademelerine atamalar yapıp iktidarını sağlamlaştırdıktan sonra geniş bir fetih siyaseti izledi. Devagiri ve Telingana seferleriyle Dekken'e, ardından en güneydeki Ma'bar kıyılarına uzandı; Hindistan'da Çitor gibi güçlü kaleleri aldı. Onun devrinde Delhi Türk Sultanlığı, kuzeyde Gazne'den güneyde Ma'bar'a uzanan büyük bir imparatorluk oldu.",
+  "kesinlik": "kesin",
+  "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
+  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Sayfa WebFetch ile alıntı istenerek okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-alaeddin-halaci",
+  "baslik": "Alâeddin Halacî nasıl hatırlandı?",
+  "olay": [
+   "1296-01-01|Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti"
+  ],
+  "kisa": "Büyük fatih ve İslam'ı güneye taşıyan hükümdar övgüsü; yanında Çitor'daki katliam emri.",
+  "metin": "Saray şairi ve yazarı Emîr Hüsrev, Alâeddin'in askerî zaferlerini öne çıkarmış ve onu İslam'ın Hindistan'daki yayıcılarından biri olarak tanıtmıştır. Modern tarihçi Halûk Kortel de fetih siyasetiyle devleti muazzam bir imparatorluğa dönüştürdüğünü ve İslam'ı Hindistan'ın en güney ucuna taşıyan ilk Türk hükümdarı olduğunu yazar. Aynı anlatıda karanlık yan da kayıtlıdır: sultan Çitor'u aldıktan sonra şehirdeki Hinduların öldürülmesini emretmiştir. Bu yüzden onu yalnız fetih başarısıyla anmak eksik kalır.",
+  "kesinlik": "tartismali",
+  "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
+  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Sayfa WebFetch ile alıntı istenerek okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-asoka",
+  "baslik": "Aşoka kimdir?",
+  "olay": [
+   "-0272-01-01|Ashoka Maurya tahtına çıktı (saltanatı yaklaşık MÖ 273-236)"
+  ],
+  "kisa": "Kalinga savaşının acısından pişmanlık duyduğunu taşa yazdıran Maurya imparatoru.",
+  "metin": "Aşoka, Maurya hükümdarı Bindusâra'nın ardından tahta geçti; büyükbabası Çandragupta idi. Prensken Uccain'de ve Takşaşilâ'da valilik yaptı. Tahta çıkışından sekiz yıl sonra Kalinga'yı fethetti. On Üçüncü Kaya Fermanı'nda savaşın yol açtığı acılardan duyduğu pişmanlığı dile getirir; bundan sonra savaştan kaçınmayı ve herkesle uzlaşmayı seçtiğini bildirir. Budizm'i benimsedi. Büyük ve küçük kaya fermanları ile sütun fermanları ülkenin dört bir yanına kazındı; kendi ideallerini ve işlerini kaydetmek için buyruk veren bilinen ilk Hint kralıdır. On İkinci Kaya Fermanı bütün inanç topluluklarına saygı çağrısı yapar.",
+  "kesinlik": "kesin",
+  "kaynak": "Yalçın Kayalı - Ilgaz Hakman, 'Eskiçağ Hindistan Tarihinin İki Buddhist Hamisi: Maurya İmparatoru Aşoka ve Kuşan Kralı Kanişka', Doğu Dilleri Dergisi VI/1 (2021), https://dergipark.org.tr/en/download/article-file/1842528",
+  "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-asoka",
+  "baslik": "Aşoka nasıl hatırlandı?",
+  "olay": [
+   "-0272-01-01|Ashoka Maurya tahtına çıktı (saltanatı yaklaşık MÖ 273-236)"
+  ],
+  "kisa": "Budist efsanede önce zalim sonra dindar; fermanlarda pişman ve hoşgörülü bir hükümdar.",
+  "metin": "Bazı Budist kaynaklar Aşoka'yı, babasının ölümünden sonraki savaşta doksan dokuz kardeşini öldüren vahşi bir tiran olarak anlatır. Kayalı ve Hakman bu cinayet efsanesini kabul etmez: fermanlarda akrabalara kötü davranış kınanır ve kardeşlere sevgi öğütlenir. Yine de bir taht kavgası anlatısında gerçeklik payı bulunabileceğini eklerler. Fermanlardaki samimi pişmanlık, metinlerin bizzat imparatorun elinden çıktığını düşündürmüştür. Modern çağda H. G. Wells onu tarihin hükümdarları arasında neredeyse tek başına parlayan bir yıldız gibi anlatır; bunu imparatorluğunun büyüklüğü için değil, karakteri ve yönetim anlayışı için söyler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Yalçın Kayalı - Ilgaz Hakman, 'Eskiçağ Hindistan Tarihinin İki Buddhist Hamisi: Maurya İmparatoru Aşoka ve Kuşan Kralı Kanişka', Doğu Dilleri Dergisi VI/1 (2021), https://dergipark.org.tr/en/download/article-file/1842528",
+  "ic_not": "Tahta çıkış yılı konvansiyonu yazarlar arasında değişir; kartta yıl yazılmadı.",
+  "yayin_adayi": true
  }
 ];
