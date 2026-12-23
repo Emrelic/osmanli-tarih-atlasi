@@ -1,0 +1,26 @@
+no	ad	bolge	devir_tabaka	lat	lon	km	koordinat	ad_h	devir_h	guven	hukum	koordinat_dayanak	ad_dayanak	devir_dayanak
+1	Korenica	Balkanlar	E 1701+	44.753	15.708	1.0	D	D	D	orta	doğru	GeoNames 3189076 Korenica		1991 sonrası; bugün yerleşim (GeoNames)
+2	Suntar	Orta/Kuzey Asya + Doğu Asya kuzeyi	E 1701+	62.15	117.63	1.8	D	D	T		teyit edilemedi	GeoNames 2015913 Suntar		1764 kuruluş yalnız Vikipedi
+3	Mayapán	Amerika-Kuzey/Orta	B MS 1-1280	20.6244	-89.4611	0.6	D	D	D	yüksek	doğru	GeoNames 3822506 Mayapan		Milbrath & Peraza, Ancient Mesoamerica 14 (2003): 1050/1100 - 15. yy ortası
+4	Hiraizumi (Ōshū Fujiwara başkenti)	Orta/Kuzey Asya + Doğu Asya kuzeyi	B MS 1-1280	38.987	141.114	0.5	D	D	D	yüksek	doğru	GeoNames 2110812 Tateishi		UNESCO whc.unesco.org/document/152239: 11-12. yy merkez
+5	Vanimo	Okyanusya	E 1701+	-2.6817	141.3028	0.2	D	D	T		teyit edilemedi	GeoNames 2084442 Vanimo		kaynak taranmadı ya da akademik kaynak bulunamadı | ŞÜPHE YOK; 1884 için kaynak bulunamadı
+6	Bovianum	Balkanlar	A MÖ/taban-öncesi	41.4867	14.4739	0.3	D	D	D	orta	doğru	GeoNames 3181939 Bojano		italia.it/en/molise/campobasso/bojano; Amato vd.: Samnit-Roma-Orta Çağ sürekliliği
+7	Huari (Wari) arkeolojik alanı	Amerika-Güney	B MS 1-1280	-13.0613	-74.198	9.9	T	D	H	orta	devir hatalı	GeoNames adayı sit değil (Accopampa 9.9 km)		atlas 600-1281 gösterir; Wari yerleşmeleri ~900'de terk (Latin American Antiquity, Qaracha havzası taraması, cambridge.org)
+8	Safwan	Ortadoğu-Kafkas-İran	E 1701+	30.11645	47.71635	0.0	D	D	T		teyit edilemedi	GeoNames 91772 Şafwān		kaynak taranmadı ya da akademik kaynak bulunamadı
+9	Trubchevsk	Avrupa (Balkan dışı)	E 1701+	52.58031	33.76574	0.0	D	D	D	orta	doğru	GeoNames 481350 Trubchevsk		1991 sonrası; bugün yerleşim (GeoNames)
+10	Ḩīmū	Anadolu	B MS 1-1280	37.04723	41.16003	0.0	D	D	T		teyit edilemedi	GeoNames 169574 Ḩīmū		kaynak taranmadı ya da akademik kaynak bulunamadı
+11	Pavlodar (Koryakov)	Orta/Kuzey Asya + Doğu Asya kuzeyi	D 1282-1700	52.285	76.967	1.0	D	D	H	yüksek	devir hatalı	GeoNames 1520240 Pavlodar		atlas 1635'ten gösterir; Koryakov karakolu 1720: bigenc.ru/c/pavlodar-982620; kazpravda.kz/n/ot-forposta-do-oblastnogo-tsentra
+12	Nan Madol	Okyanusya	B MS 1-1280	6.8335	158.3142	2.3	D	T	D	yüksek	teyit edilemedi	GeoNames 2081837 Nan Madol - Saudeleur Dynasty HQ 1200+ (ad yazımı farklı)		McCoy vd., Quaternary Research 2016: ~1180 anıtsal yapı
+13	Noyon	Avrupa (Balkan dışı)	A MÖ/taban-öncesi	49.581111	2.998889	0.3	D	D	T		teyit edilemedi	GeoNames 2989877 Noyon		kaynak taranmadı ya da akademik kaynak bulunamadı
+14	Kisurra (Tell Abu Hatab)	Ortadoğu-Kafkas-İran	A MÖ/taban-öncesi	31.83817	45.48081	0.0	D	D	D	orta	doğru	Pleiades 797093165: 31.838, 45.481 (GeoNames Kaysūrā 20.2 km, ayrışıyor)		pleiades.stoa.org/places/797093165 (arama özeti): ED II kuruluş; Eski Babil'de gerileme
+15	Çölemerik (Hakkâri)	Anadolu	D 1282-1700	37.5744	43.7408	0.0	D	D	T		teyit edilemedi	GeoNames 318137 Hakkâri		kaynak taranmadı ya da akademik kaynak bulunamadı
+16	Pânipat	Güney, GD ve Doğu Asya	C 1281 tabanı	29.39	76.977	0.9	D	D	D	orta	doğru	GeoNames 1260476 Panipat		Haryana Panipat District Gazetteer: erken yerleşim
+17	Patani	Güney, GD ve Doğu Asya	B MS 1-1280	6.869	101.25	0.1	D	D	H	orta	devir hatalı	GeoNames 1607978 Pattani		atlas 500'den gösterir; Patani liman şehri ~1350-1450 sonrası (J. of SE Asian Studies, Archaeological investigations of Pattani history; Langkasuka/Yarang ayrı yer)
+18	Paracas	Amerika-Güney	A MÖ/taban-öncesi	-13.8585	-76.3293	6.8	D	D	D	orta	doğru	GeoNames 3933058 Paracas		Paracas kültürü ~MÖ 800-100 (Bayes tarihleme, Radiocarbon 2023)
+19	Erzurum	Anadolu	B MS 1-1280	39.905	41.266	1.0	D	D	D	yüksek	doğru	GeoNames 315368 Erzurum		Theodosiopolis 415-422 (dergipark.org.tr/tr/download/article-file/33030 çevresi)
+20	İsmâiliye	Afrika	E 1701+	30.588	32.271	1.8	D	D	T		teyit edilemedi	GeoNames 361055 Ismailia		kaynak taranmadı ya da akademik kaynak bulunamadı
+21	Asuka	Güney, GD ve Doğu Asya	A MÖ/taban-öncesi	34.4808	135.8204	0.0	D	D	T		teyit edilemedi	GeoNames 1864967 Asuka		kaynak taranmadı ya da akademik kaynak bulunamadı
+22	Nâin	Ortadoğu-Kafkas-İran	B MS 1-1280	32.8597	53.085	0.2	D	D	T		teyit edilemedi	GeoNames 122869 Nā’īn		kaynak taranmadı ya da akademik kaynak bulunamadı
+23	Istog (Istok)	Balkanlar	E 1701+	42.78	20.487	0.1	D	D	D	orta	doğru	GeoNames 789996 Istok		1992 sonrası; bugün yerleşim (GeoNames)
+24	Ishigaki	Güney, GD ve Doğu Asya	E 1701+	24.341	124.156	0.4	D	D	D	orta	doğru	GeoNames 1861416 Ishigaki		1945 sonrası; bugün yerleşim (GeoNames)
+25	Kargopol	Avrupa (Balkan dışı)	C 1281 tabanı	61.507	38.945	0.4	D	D	D	orta	doğru	GeoNames 552465 Kargopol’		12. yy Novgorod iskânı; 1380 ilk yazılı anılış
