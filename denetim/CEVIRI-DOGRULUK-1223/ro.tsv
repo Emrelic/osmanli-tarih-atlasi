@@ -1,14 +1,49 @@
-# dil=ro kayit=3819 (arayuz 900, devlet 2319, olay_b 300, olay_d 300) bayat_atlanan=0 yetim=0 bayrakli_kayit=133 oran=3.48% yuksek=27 orta=30 dusuk=95 sure=0.3s | cevrilmemis=103 sayi_kaybi=23 yil_kaybi=18 yabanci_betik=8
+# dil=ro kayit=15425 (arayuz 2276, devlet 2319, olay_b 5415, olay_d 5415) bayat_atlanan=0 yetim=0 bayrakli_kayit=225 oran=1.46% yuksek=62 orta=46 dusuk=137 sure=2.2s | cevrilmemis=153 sayi_kaybi=54 yil_kaybi=19 yabanci_betik=11 yil_degisimi=3 turkce_kalinti=3 yil_eklenmis=2
 kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
 #, # Ajaw # Pax (December #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Pax (December #, #)	#, # Ajaw # Pax (December #, #)
 #, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
 #ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+OLAYLAR_GEZGINLER:1564-11-21:0#b	olay_b	cevrilmemis	yuksek	Legazpi: Barra de Navidad – Guam – Cebu (1564-65)	Legazpi: Barra de Navidad – Guam – Cebu (1564-65)
+OLAYLAR_GEZGINLER:1571-05-01:0#b	olay_b	cevrilmemis	yuksek	Legazpi: Cebu – Panay – Mindoro – Manila (1569-71)	Legazpi: Cebu – Panay – Mindoro – Manila (1569-71)
+OLAYLAR_GEZGINLER:1586-01-01:0#b	olay_b	cevrilmemis	yuksek	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)
+OLAYLAR_GEZGINLER:1774-10-28:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Tashilhunpo (Bogle, 1774)	Phari – Gyantse – Tashilhunpo (Bogle, 1774)
+OLAYLAR_GEZGINLER:1795-12-03:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo
+OLAYLAR_GEZGINLER:1805-05-04:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)
+OLAYLAR_GEZGINLER:1811-11-05:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Lhasa (Manning, 1811)	Phari – Gyantse – Lhasa (Manning, 1811)
+OLAYLAR_GEZGINLER:1813-05-11:0#b	olay_b	cevrilmemis	yuksek	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)
+OLAYLAR_GEZGINLER:1818-05-28:0#b	olay_b	cevrilmemis	yuksek	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)
+OLAYLAR_GEZGINLER:1823-12-14:0#b	olay_b	cevrilmemis	yuksek	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano
+OLAYLAR_GEZGINLER:1824-02-23:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1824: Kano – Sokoto (Sackatoo)	Clapperton 1824: Kano – Sokoto (Sackatoo)
+OLAYLAR_GEZGINLER:1826-03-18:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)
+OLAYLAR_GEZGINLER:1826-05-02:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Wawa – Zaria – Kano	Clapperton 1826: Wawa – Zaria – Kano
+OLAYLAR_GEZGINLER:1827-04-30:0#b	olay_b	cevrilmemis	yuksek	Segenhoe (Scone) – Darling Downs (Cunningham 1827)	Segenhoe (Scone) – Darling Downs (Cunningham 1827)
+OLAYLAR_GEZGINLER:1841-02-25:0#b	olay_b	cevrilmemis	yuksek	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban
+OLAYLAR_GEZGINLER:1844-08-10:0#b	olay_b	cevrilmemis	yuksek	Adelaide – Moorundie – Menindee – Depot Glen – Cooper Creek (Sturt 1844-46)	Adelaide – Moorundie – Menindee – Depot Glen – Cooper Creek (Sturt 1844-46)
+OLAYLAR_GEZGINLER:1844-10-01:0#b	olay_b	cevrilmemis	yuksek	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)
+OLAYLAR_GEZGINLER:1846-01-01:0#b	olay_b	cevrilmemis	yuksek	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)
+OLAYLAR_GEZGINLER:1850-08-20:0#b	olay_b	cevrilmemis	yuksek	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)
+OLAYLAR_GEZGINLER:1851-03-09:0#b	olay_b	cevrilmemis	yuksek	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa
+OLAYLAR_GEZGINLER:1853-05-08:0#b	olay_b	cevrilmemis	yuksek	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)
+OLAYLAR_GEZGINLER:1853-06-24:0#b	olay_b	cevrilmemis	yuksek	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu
+OLAYLAR_GEZGINLER:1853-11-11:0#b	olay_b	cevrilmemis	yuksek	Linyanti – Sesheke – Naliele – Dilolo – Cassange – Golungo Alto – Luanda (Livingstone, 185	Linyanti – Sesheke – Naliele – Dilolo – Cassange – Golungo Alto – Luanda (Livingstone, 185
+OLAYLAR_GEZGINLER:1857-06-27:0#b	olay_b	cevrilmemis	yuksek	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)
+OLAYLAR_GEZGINLER:1860-10-20:0#b	olay_b	cevrilmemis	yuksek	Bangkok – Ayutthaya – Pak Phriao – Kaeng Khoi – Korat (Mouhot)	Bangkok – Ayutthaya – Pak Phriao – Kaeng Khoi – Korat (Mouhot)
+OLAYLAR_GEZGINLER:1861-10-26:0#b	olay_b	cevrilmemis	yuksek	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Cree	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Cree
+OLAYLAR_GEZGINLER:1871-05-15:0#b	olay_b	cevrilmemis	yuksek	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)
+OLAYLAR_GEZGINLER:1872-02-14:0#b	olay_b	cevrilmemis	yuksek	Pretoria – Wakkerstroom (Marthinus Wesselstroom) – Utrecht – Greytown – Pietermaritzburg (	Pretoria – Wakkerstroom (Marthinus Wesselstroom) – Utrecht – Greytown – Pietermaritzburg (
+OLAYLAR_GEZGINLER:1873-02-02:0#b	olay_b	cevrilmemis	yuksek	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)
+OLAYLAR_GEZGINLER:1874-08-26:0#b	olay_b	cevrilmemis	yuksek	Nyangwe – Kasongo (Urua) – Dilolo – Bihé – Benguela (Cameron, 1874-75)	Nyangwe – Kasongo (Urua) – Dilolo – Bihé – Benguela (Cameron, 1874-75)
+OLAYLAR_GEZGINLER:1881-11-07:0#b	olay_b	cevrilmemis	yuksek	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)
+OLAYLAR_GEZGINLER:1882-05-14:0#b	olay_b	cevrilmemis	yuksek	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
 chengjia-gongsun-shu	devlet	cevrilmemis	yuksek	Chengjia (成家, Gongsun Shu)	Chengjia (成家, Gongsun Shu)
 da-chu-zhang-bangchang	devlet	cevrilmemis	yuksek	Da Chu (Zhang Bangchang, 大楚)	Da Chu (Zhang Bangchang, 大楚)
 lamuri	devlet	cevrilmemis	yuksek	Lamuri (Ilamuridesam / Lan-wu-li)	Lamuri (Ilamuridesam / Lan-wu-li)
 thaton-mon	devlet	cevrilmemis	yuksek	Thaton (Ramannadesa / Mon)	Thaton (Ramannadesa / Mon)
 tibet	devlet	cevrilmemis	yuksek	Tibet (Phagmodrupa · Rinpungpa · Tsangpa)	Tibet (Phagmodrupa · Rinpungpa · Tsangpa)
 triyu-viet-vuong	devlet	cevrilmemis	yuksek	Triệu Việt Vương (Triệu Quang Phục)	Triệu Việt Vương (Triệu Quang Phục)
+OLAYLAR_EK5:1352-01-01:0#d	olay_d	yil_kaybi	yuksek	Venedik-Ceneviz savaşı sırasında Cenevizliler'le anlaşan Orhan Gazi, Şubat 1352'deki Boğaz	eksik: 1000 | Orhan Gazi, înțelegându-se cu genovezii în timpul războiului venețiano-genov
 bulgaristan-halk	devlet	yil_kaybi	yuksek	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	eksik: 1947 | Bulgaria (Republică 1946 → Republica Populară 04.12.1947)
 eritre	devlet	yil_kaybi	yuksek	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	eksik: 1991 | Statul Eritreea (de facto 24.05.1991; proclamare oficială 24 mai 1993)
 gilbert-ellice-kolonisi	devlet	yil_kaybi	yuksek	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	eksik: 1916 | Insulele Gilbert și Ellice (protectorat → colonie 12.01.1916)
@@ -27,6 +62,11 @@ martinik	devlet	yil_kaybi	yuksek	Martinik (Fransız koloni → DOM 1946-03-19)	e
 puerto-riko	devlet	yil_kaybi	yuksek	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	eksik: 1952 | Puerto Rico (administrație americană → Commonwealth 25.07.1952)
 yugoslavya-federal	devlet	yil_kaybi	yuksek	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 1945,1963 | Iugoslavia (RFPI 29.11.1945 → RSFI 07.04.1963)
 yunanistan-cumhuriyeti	devlet	yil_kaybi	yuksek	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 1973,1974 | Grecia (republica juntei 01.06.1973 → a Treia Republică 08.12.1974)
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-1129-01-01:0#d	olay_d	sayi_kaybi	orta	Huánuco havzasında Waira-jirca çanak çömlek geleneği, Jancao'da beş evre (I-V) olarak mode	eksik: 12,18 | Tradiția ceramică Waira-jirca din bazinul Huánuco este modelată la Jancao î
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-1769-01-01:0#d	olay_d	sayi_kaybi	orta	Huánuco havzasında Waira-jirca çanak çömlek geleneği, Jancao'da beş evre (I-V) olarak mode	eksik: 12,18 | Tradiția ceramică Waira-jirca din bazinul Huánuco este modelată la Jancao î
+OLAYLAR_EK14:1650-01-01:0#d	olay_d	sayi_kaybi	orta	İltizam usulü (vergi tahsilinin bir bedel karşılığında özel şahıslara ihalesi) 15. yüzyılı	eksik: 15,16 | Procedeul iltizam (adjudecarea încasării impozitelor către persoane private
+OLAYLAR_EK14:1794-06-01:0#d	olay_d	sayi_kaybi	orta	TDV'nin Esnaf maddesine göre, kuruluşundan itibaren ahî teşkilatıyla iç içe geçen Osmanlı 	eksik: 18,19 | Potrivit articolului Esnaf din TDV, în rânduiala breslelor otomane, împleti
+OLAYLAR_ORTACAG_CIN:0751-01-01:0#d	olay_d	sayi_kaybi	orta	Sichuan askerî valisi Xianyu Zhongtong'un yaklaşık 80 bin kişilik ordusu Lunan'da ve Xi'er	eksik: 60,80 | Armata de aproximativ 80.000 de oameni a guvernatorului militar din Sichuan
 bulgaristan-halk	devlet	sayi_kaybi	orta	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	eksik: 04,12 | Bulgaria (Republică 1946 → Republica Populară 04.12.1947)
 fiji	devlet	sayi_kaybi	orta	Fiji (Dominyon; Cumhuriyet 1987-10-07)	eksik: 07,10 | Fiji (dominion; republică din 7 octombrie 1987)
 gana	devlet	sayi_kaybi	orta	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 01,07 | Ghana (dominion; republică din 1 iulie 1960)
@@ -49,17 +89,32 @@ rodezya-udi	devlet	sayi_kaybi	orta	Rodezya (UDI devleti; 1970-03-02'den Cumhuriy
 yugoslavya-federal	devlet	sayi_kaybi	orta	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 04,07,11,29 | Iugoslavia (RFPI 29.11.1945 → RSFI 07.04.1963)
 yukari-volta-burkina	devlet	sayi_kaybi	orta	Yukarı Volta (1984-08-04'ten Burkina Faso)	eksik: 04,08 | Volta Superioară (din 4 august 1984 Burkina Faso)
 yunanistan-cumhuriyeti	devlet	sayi_kaybi	orta	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 01,06,08,12 | Grecia (republica juntei 01.06.1973 → a Treia Republică 08.12.1974)
+OLAYLAR_EK16:1309-01-01:0#b	olay_b	turkce_kalinti	orta	Candaroğulları Beyliği'nin Kastamonu-Çankırı-Bartın-Safranbolu'ya yayılması	Extinderea Beilicului Candaroğulları la Kastamonu-Çankırı-Bartın-Safranbolu
+OLAYLAR_EK17:1369-01-01:0#b	olay_b	turkce_kalinti	orta	Istıranca kaleleri: Pınarhisar, Kırkkilise (Kırklareli) ve Vize'nin fethi	Cetățile Istranca: cucerirea Pınarhisarului, Kırkkilisei (Kırklareli) și Vizei
+OLAYLAR_P0049:1578-08-09:0#b	olay_b	turkce_kalinti	orta	Ahıska atabegliğinin Osmanlı idaresine girmesi — Altunkale, Hırtıs ve Ahılkelek	Intrarea atabegatului Ahıska sub administrație otomană — Altunkale, Hırtıs și Ahılkelek
 # Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # ianuarie # (iulian; 居攝三年/初始元年 luna # 戊辰)
 # Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # iulie # (rezumat TDV; ESBE «Брянская флотилия» # iulie calendar vechi = # iul
 Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | Septembrie # (TDV; ESBE «Хотин» spune #)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | La trei zile după căderea Tongguanului (甲午), Xuanzong a dat edictul „plec personal
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Moartea zanpu-ului tibetan a avut loc în anul 2 al erei Huichang (842); în luna a 
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | În ziua 戊寅 a lunii a 10-a, Yue Fei și Zhang Xian au fost aruncați în Închisoarea D
 da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Regatul Da Changhe (大長和)
 da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Da Tianxing (大天興)
 da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Da Yining (大義寧)
 hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Regimul Wuping din Hunan (武平軍; Wang Kui – Zhou Xingfeng)
 weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Regimul Armatei Weiwu (威武軍; Li Rengda, Fuzhou)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | Hattușili I (c. 1650-1620) a trecut Munții Taurus și a condus o campanie în 
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-3184-01-01:0#d	olay_d	yil_degisimi	orta	2012'de yeniden kazilan San Marcos magarasindaki 3 oriklenin en eskileri 5,300-4,970 cal B	fazla: 4970,5300 | Cele mai vechi dintre cele 3 știuleți din peștera San Marcos, excavată 
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1239-01-01:0#d	olay_d	yil_degisimi	orta	1239-40 Tatar istilası Novgorod'a kadar gelmedi; ancak şehir Altın Orda hâkimiyetini tanıy	fazla: 1240 | Invazia tătară din 1239–1240 nu a ajuns până la Novgorod; totuși orașul a fo
+OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU:-6749-01-01:1#d	olay_d	yil_eklenmis	orta	Guney Levant'ta Son PPNB (PPNC) ~8,700-8,350 cal BP; ardindan Ceramikli Neolitik 8,350-7,4	fazla: 7450,8350,8700 | PPNB târziu (PPNC) în Levantul de Sud ~8700–8350 cal BP; urmează N
+OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU:-8649-01-01:1#d	olay_d	yil_eklenmis	orta	Guney Levant PPNB: Erken 10,600-10,000; Orta 10,000-9,500; Gec 9,500-8,700 cal BP.	fazla: 8700,9500 | PPNB din Levantul de Sud: timpuriu 10.600–10.000; mijlociu 10.000–9500;
 #devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
 #devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
 A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+Söğüt	arayuz	cevrilmemis	dusuk	Söğüt	Söğüt
 abenaki	devlet	cevrilmemis	dusuk	Abenaki (Wabanaki)	Abenaki (Wabanaki)
 akragas	devlet	cevrilmemis	dusuk	Akragas (Agrigentum)	Akragas (Agrigentum)
 alman-ukrayna	devlet	cevrilmemis	dusuk	Reichskommissariat Ukraine	Reichskommissariat Ukraine
@@ -111,7 +166,13 @@ natchez	devlet	cevrilmemis	dusuk	Natchez (Grand Village)	Natchez (Grand Village)
 nez-perce	devlet	cevrilmemis	dusuk	Nez Perce (Nimíipuu)	Nez Perce (Nimíipuu)
 nuu-cah-nulth	devlet	cevrilmemis	dusuk	Nuu-chah-nulth (Mowachaht)	Nuu-chah-nulth (Mowachaht)
 nuxalk	devlet	cevrilmemis	dusuk	Nuxalk (Bella Coola)	Nuxalk (Bella Coola)
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+ocaklık	arayuz	cevrilmemis	dusuk	ocaklık	ocaklık
 occaneechi	devlet	cevrilmemis	dusuk	Occaneechi	Occaneechi
+olay ek-madde	arayuz	cevrilmemis	dusuk	olay ek-madde	olay ek-madde
+olay k-	arayuz	cevrilmemis	dusuk	olay k-	olay k-
+olay odak-madde	arayuz	cevrilmemis	dusuk	olay odak-madde	olay odak-madde
+olay var">	arayuz	cevrilmemis	dusuk	olay var">	olay var">
 ostland	devlet	cevrilmemis	dusuk	Reichskommissariat Ostland	Reichskommissariat Ostland
 pakistan	devlet	cevrilmemis	dusuk	Pakistan	Pakistan
 pan-pan	devlet	cevrilmemis	dusuk	Pan Pan	Pan Pan
@@ -151,4 +212,36 @@ yupik	devlet	cevrilmemis	dusuk	Yupik	Yupik
 zankle-messana	devlet	cevrilmemis	dusuk	Zankle (Messana)	Zankle (Messana)
 zhao-wang-rong	devlet	cevrilmemis	dusuk	Zhao (Wang Rong, 趙)	Zhao (Wang Rong, 趙)
 zuni	devlet	cevrilmemis	dusuk	Zuni (A:shiwi)	Zuni (A:shiwi)
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+ℹ️ Atlas	arayuz	cevrilmemis	dusuk	ℹ️ Atlas	ℹ️ Atlas
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+🎭 Magazin	arayuz	cevrilmemis	dusuk	🎭 Magazin	🎭 Magazin
+💬 Forum	arayuz	cevrilmemis	dusuk	💬 Forum	💬 Forum
+🧠 Opus	arayuz	cevrilmemis	dusuk	🧠 Opus	🧠 Opus
+OLAYLAR_AMERIKA0920:1774-01-01:0#d	olay_d	sayi_kaybi	dusuk	José de Escandón'un 1740'lardan itibaren yürüttüğü Nuevo Santander iskân programı, Rio Gra	eksik: 19 | Programul de colonizare Nuevo Santander, condus de José de Escandón începând d
+OLAYLAR_ANTIK_AKDENIZ:-1449-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Minos IB sonunda (MÖ 15. yüzyıl ortası) Girit'teki saray merkezleri ve villalar yıkıma	eksik: 15 | La sfârșitul perioadei Minoic Târziu IB (mijlocul secolului al XV-lea î.Hr.), 
+OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU:-1509-01-01:0#d	olay_d	sayi_kaybi	dusuk	KD Tayland'da Neolitik çeltikçi yerleşim/mezarlığı; Higham kısa kronolojisine göre MÖ 16. 	eksik: 16 | Așezare și cimitir neolitic de cultivatori de orez din nord-estul Thailandei; 
+OLAYLAR_ARKEOLOJI_D3_MISIR_AFRIKA:-1531-01-01:0#d	olay_d	sayi_kaybi	dusuk	Ahmose'nin Avaris'i alması Hiksos 15. Hanedan'ın sonunu işaretler; Tell el-Dab'a'da bu 'şe	eksik: 15 | Luarea Avarisului de către Ahmose marchează sfârșitul Dinastiei a XV-a hyksose
+OLAYLAR_EK14:1425-01-01:0#d	olay_d	sayi_kaybi	dusuk	Uzun yıllar Bursa kadılığı yapan âlim Molla Fenârî'nin 1425'te Bursa müftülüğüne tayini, T	eksik: 16 | Numirea în 1425 la muftiatul din Bursa a învățatului Molla Fenârî, care fusese
+OLAYLAR_EK14:1548-06-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılda Avrupalıların ticarî ağırlık merkezi Şam'dan Halep'e kaydı. Bu değişimin somu	eksik: 16 | În secolul al XVI-lea centrul de greutate comercial al europenilor s-a mutat d
+OLAYLAR_EK16:1667-02-09:0#d	olay_d	sayi_kaybi	dusuk	1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes	eksik: 135 | Armistițiul de la Andrusovo, care a pus capăt războiului polono-rus din 1654-
 OLAYLAR_EK2:1611-03-25:0#d	olay_d	sayi_kaybi	dusuk	Elli yılı aşkın gezilerini on ciltlik Seyahatnâme'de toplayan Evliya Çelebi, 17. yüzyıl Os	eksik: 17 | Evliya Çelebi, care și-a adunat călătoriile de peste cincizeci de ani în Seyah
+OLAYLAR_EK5:1474-01-01:0#d	olay_d	sayi_kaybi	dusuk	Gedik Ahmed Paşa'nın 1474'te Karamanoğulları'nı sona erdirmesiyle Kayseri Osmanlı idaresin	eksik: 15 | Odată cu încheierea de către Gedik Ahmed Pașa, în 1474, a stăpânirii Karamaniz
+OLAYLAR_EK6:1795-04-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin Kuveyt maddesine göre iskeleyi Necid'den gelen Utûb kabilesi 18. yüzyıl başında ku	eksik: 18 | Potrivit articolului despre Kuweit din TDV, debarcaderul fusese întemeiat la î
+OLAYLAR_EK7:1552-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV İslâm Ansiklopedisi'nin Tâun maddesine göre, İslâm dünyasını etkileyen 16. yüzyıl salg	eksik: 16 | Potrivit articolului Tâun din Enciclopedia Islamului a TDV, una dintre epidemi
+OLAYLAR_EK7:1739-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin "Tâun" maddesine göre, İslam coğrafyasında 1739-1743 yılları arasında etkili olan 	eksik: 18 | Potrivit articolului „Tâun” din TDV, epidemia de ciumă care a avut efect în ge
+OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | Scribul andaluz Ibn Jubayr a plecat din Granada cu intenția de a face pelerina
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | În 1803 guberniya Irkutsk a fost împărțită în uezdurile Irkutsk, Nijneudinsk, 
+OLAYLAR_ORTACAG_BATI_AVRUPA:1201-01-01:0#d	olay_d	sayi_kaybi	dusuk	Alman imparatoru IV. Otto, 1201 Neuss kapitülasyonuyla Radicofani'den Ceperano geçidine ka	eksik: 16 | Împăratul german Otto al IV-lea a recunoscut prin capitularea de la Neuss din 
+OLAYLAR_ORTACAG_CIN:0617-12-12:0#d	olay_d	sayi_kaybi	dusuk	Li Yuan'ın ordusu Changle Sarayı'nda 200 bin kişiye ulaştıktan sonra şehre karşı koyan Sui	eksik: 200 | După ce armata lui Li Yuan a ajuns la 200.000 de oameni în Palatul Changle, a
+OLAYLAR_ORTACAG_CIN:0755-12-16:0#d	olay_d	sayi_kaybi	dusuk	Fanyang (Youzhou) askerî valisi An Lushan, yaklaşık 150 bin kişilik Tong-luo, Xi, Khitan v	eksik: 150 | An Lushan, guvernator militar al Fanyangului (Youzhou), cu o armată de aproxi
+OLAYLAR_ORTACAG_CIN:0757-11-14:0#d	olay_d	sayi_kaybi	dusuk	Ordu başkomutanı Guangping Prensi (Li Chu) komutasındaki yaklaşık 200 bin kişilik Tang-Uyg	eksik: 200 | Armata mixtă Tang-uigură-arabă de aproximativ 200.000 de oameni, condusă de c
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#b	olay_b	sayi_kaybi	dusuk	Song-Jin barış şartları belirlendi: sınır Huai Nehri, yıllık 250 bin tael gümüş ve 250 bin	eksik: 250 | S-au stabilit condițiile păcii Song–Jin: hotarul pe râul Huai, anual 250.000 
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#d	olay_d	sayi_kaybi	dusuk	Jin elçisi Xiao Yi ve arkadaşlarının Song sarayında kabul edilmesiyle barış yemini şartlar	eksik: 250 | Odată cu primirea la curtea Song a solului Jin Xiao Yi și a însoțitorilor săi
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1220-01-01:0#d	olay_d	sayi_kaybi	dusuk	Coedès, Sukhothai'nin bağımsızlığına ve Indraditya'nın krallığına dair kesin tarih bulunma	eksik: 13 | Coedès arată că nu există o dată precisă pentru independența Sukhothaiului și 
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1097-01-01:0#d	olay_d	sayi_kaybi	dusuk	11. yüzyıl ortasındaki pataria hareketi ve kilise reformu mücadelesinin ardından Milano Ko	eksik: 11 | După mișcarea pataria de la mijlocul secolului al XI-lea și după lupta pentru 
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1239-01-01:0#d	olay_d	sayi_kaybi	dusuk	1239-40 Tatar istilası Novgorod'a kadar gelmedi; ancak şehir Altın Orda hâkimiyetini tanıy	eksik: 40 | Invazia tătară din 1239–1240 nu a ajuns până la Novgorod; totuși orașul a fost
+OLAYLAR_P0043KIRIM:1526-01-01:0#d	olay_d	sayi_kaybi	dusuk	Kırım Hanlığı'nın 15. yüzyıl ortasından beri elinde tuttuğu Kızıkermen kalesi ve Dinyeper'	eksik: 15 | Cetatea Kızıkermen și malul drept al Niprului, aflate în mâinile Hanatului Cri
+OLAYLAR_P0051:1480-01-01:0#d	olay_d	sayi_kaybi	dusuk	Karadeniz'in kuzeybatı kıyısındaki Kaçibey limanı, 15. yüzyılın başında Litvanya büyük dük	eksik: 15 | Portul Kaçibey, de pe coasta nord-vestică a Mării Negre, fusese fortificat la 
+OLAYLAR_P0051:1570-01-01:0#d	olay_d	sayi_kaybi	dusuk	Don üzerinde kazakların varlığına dair bilgiler 16. yüzyılın ortasından başlar. Rus askerî	eksik: 16 | Informațiile despre existența cazacilor pe Don încep de la mijlocul secolului 
+OLAYLAR_P0051:1585-01-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılın sonunda bugünkü Sloboda Ukrayna'sı ve Don'un yukarı havzası, Tatarların Mosko	eksik: 16 | La sfârșitul secolului al XVI-lea, actuala Ucraina Slobodă și bazinul superior
