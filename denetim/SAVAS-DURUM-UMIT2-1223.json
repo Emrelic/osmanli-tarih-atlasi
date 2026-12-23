@@ -1,0 +1,163 @@
+[
+ {
+  "savas": "İstanbul kuşatması (1422)",
+  "durum": "rakam-karti-yazilmadi",
+  "neden": "Gürbüz (OTAM 56, 2024) ordu büyüklüğü, top ve zayiat rakamı vermiyor. Başka okunmuş kaynak yok; tahmin yazılmadı.",
+  "_parti": "03"
+ },
+ {
+  "savas": "Muhli kuşatması (1458)",
+  "durum": "kaynak-yok",
+  "neden": "Okunmuş akademik kaynak yok. Aranan makalelerde (Belleten 1862, DergiPark 1035715, 2769037, 3854136, Gürbüz) 'Muhli/Mouchli' geçmiyor; arama özetleri yalnız 1458 Mora seferini genel verdi (Vikipedi yansıması, kaynak sayılmaz). TDV erişilmedi, Setton (Wisconsin) bağlantısı zaman aşımına uğradı. Atlas günü 1458-01-01 yer tutucudur.",
+  "kaynak_gunu": "belirsiz (yalnız yıl; okunmadı)",
+  "_parti": "03"
+ },
+ {
+  "savas": "Sapienza (Zonchio)",
+  "durum": "rakam-karti-yazilmadi",
+  "neden": "Okunan tek kaynakta (Çolak, Küre Ansiklopedi) gemi, top, asker ve zayiat sayısı yok; yalnız 'olağandışı büyüklükte iki top taşıyan bir Osmanlı kadırgası' anılır. Tahmin/başka siteden rakam yazılmadı.",
+  "_parti": "04"
+ },
+ {
+  "savas": "Yenişehir Muharebesi (1513)",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1513-04-01 okunan kaynaklarla uyuşmuyor. H. Şafakcı, Avrasya Uluslararası Araştırma Dergisi 12(38), 2024, s. 491-511 (Uluçay 2007: 97'ye atıfla): Yenişehir Savaşı 15 Nisan 1513. Arama özetlerinde 14 Nisan (yerel dergi), 24 Nisan ve 26 Nisan da görüldü, bunlar OKUNMADI. F. Söylemez, Yavuz Sultan Selim'in Taht Mücadelesi (Sosyal Bilimler Enstitüsü Dergisi 33, 2012, s. 63-86) okundu ama 1513 savaşının seyrini içermiyor (1512 cülusunda bitiyor). Ordu/zayiat rakamı akademik kaynakta okunmadı. Atlas günü değiştirilmedi. TDV 403 verdi, okunmadı.",
+  "kaynak_gunu": "15 Nisan 1513 (Şafakcı 2024, Uluçay'a atıfla); 14/24/26 Nisan aday günler okunmadı",
+  "_parti": "04"
+ },
+ {
+  "savas": "Koçhisar (Kızıltepe) Savaşı",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1516-05-01; H. Tan, Kadim Akademi SBD 5(1), 2021, s. 18-33 (Hoca Sâdeddin, Tâcü't-Tevârih IV, s. 261-270'e atıfla) savaşı 3 Mayıs 1516 verir (Dede Kargın, Kızıltepe; Bıyıklı Mehmed Paşa - Ustaclu Karahan). Arama özetinde 4 Mayıs 1516 de görüldü (popüler gazete, kabul edilmez). Atlas günü değiştirilmedi. Tan'a göre Bıyıklı Mehmed Paşa ve İdris-i Bitlisî'nin raporunda 20 bin kişilik ordu Diyarbekir'e gönderildi (İdris-i Bidlîsî, s. 272); Karahan ve önemli komutanları öldü; zayiat sayısı yok.",
+  "kaynak_gunu": "3 Mayıs 1516 (Tan 2021, s. 18 dn. 3)",
+  "_parti": "04"
+ },
+ {
+  "savas": "Böğürdelen (Şabac) kuşatması",
+  "durum": "rakam-karti-yazilmadi",
+  "neden": "Deniz (2025) ve Dávid (KÜRE/DİA) ordu büyüklüğü, top/tüfek ve zayiat rakamı vermiyor; kaynakta yok, tahmin yazılmadı.",
+  "_parti": "05"
+ },
+ {
+  "savas": "Kalender Şah",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1526-01-01 yıl yer tutucusudur ve kaynaklarla uyuşmuyor. Can Görtan (Sabancı Üniv. tezi, 2024, s.201-206) 1526 sonbaharında patlayan Baba Zünnun (Zünnunoğlu) isyanını (Ağustos-Ekim 1526) ayrı isyan sayar; Kalender Şah/Çelebi isyanını 1527 başı Hacıbektaş tekkesinde başlatır: Karaçayır'da Behram Paşa yenilir, 8 Haziran 1527'de (8 Ramazan 933) Cincife'de Karaman beylerbeyi Mahmud Paşa dahil çok komutan düşer, Kalender 22 Haziran 1527'de Sarız yakınında öldürülür. KÜRE/DİA (M. İlgürel) isyanı 1526'da, Mohaç seferi sırasında başlatır ve ölümü 22 Ramazan 933/22 Haziran 1527 (Başsaz yaylası, Elbistan) verir; yani 1526/1527 başlangıç yılı kaynaklar arasında çelişkilidir. Savaş kartı için atlas günü ('Kalender Şah' savaşı 1526-01-01) tutmadığından kart yazılmadı; atlas günü değiştirilmedi. Rakamlar: Mahmud Paşa'nın casusu Veys'e göre 700 atlı + 300 piyade (Görtan bunu yanlış tahmin sayar); KÜRE/DİA'ya göre 30.000 kişi, İbrahim Paşa 3000 yeniçeri + 2000 sipahi ile (rakamlar çelişkili; kart yazılmadı). TDV maddesi doğrudan açılmadı (HTTP 403, okunmadı).",
+  "kaynak_gunu": "Cincife 8 Haziran 1527; Kalender'in ölümü 22 Haziran 1527 (Görtan; KÜRE/İlgürel ile uyumlu); isyanın başlangıcı: Görtan 1527 başı, KÜRE/İlgürel 1526 (Mohaç seferi)",
+  "_parti": "05"
+ },
+ {
+  "savas": "Güns (Kőszeg) kuşatması",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1532-08-05 kaynakla uyuşmuyor. M. Akif Erdoğru, \"Kanuni Sultan Süleyman'ın 1532 Tarihli Alman Seferi Ruznâmesi\", Tarih İncelemeleri Dergisi XXIX/1 (2014), s.167-187 (DergiPark 58897; okundu): ruznâmeye göre 5 Ağustos'ta ordu Raba suyu yakınında 'oturak' idi; 9 Ağustos'ta Güns'ün muhasara edilmesi emredildi (ruznâme, s.179), 10 Ağustos'ta Paşa kale altına konup fethe başladı (s.180), 28 Ağustos'ta kale beyi Mikola Mişka aman isteyip kaleyi İbrahim Paşa'ya teslim etti (s.180); makalenin özet kısmı 19 günlük kuşatma ve 28 Ağustos teslim diyor (s.171). Kaynak 1582 öncesi olduğundan gün kaynak günüdür (çevrilmedi). Ordu büyüklüğü (Gökbilgin'e atıfla 12.000 yeniçeri, 30.000 Anadolu, 16.000 Rumeli, 20.000 süvari, ek akıncı vb.) makalede ikinci el verilir; Güns zayiatı/savunan sayısı makalede yok. Atlas gününün (5 Ağustos) hangi kaynağa dayandığı bulunamadı; Vikipedi'nin 5-30 Ağustos aralığı kaynak sayılmadı. Kart yazılmadı; atlas günü değiştirilmedi. Not: atlas sonucu 'belirsiz'; ruznâme/Erdoğru kalenin teslim olduğunu yazar, Habsburg kaynakları okunmadı.",
+  "kaynak_gunu": "Muhasara emri 9 Ağustos 1532, kale altına geliş 10 Ağustos, teslim 28 Ağustos 1532 (Erdoğru 2014, ruznâme)",
+  "_parti": "05"
+ },
+ {
+  "savas": "Hürmüz seferi",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1552-08-10 ve ±3 gün içinde Hürmüz seferine ait kronoloji maddesi yok; atlasta bu sefere ait iki madde yıl yer tutucusu 1552-01-01'dedir ('Pîrî Reis'in Hürmüz kuşatması — Portekiz kaleyi savundu' vb.). Kaynak günü atlas gününden farklıdır: Cengiz Orhunlu, \"Hint Kaptanlığı ve Pirî Reis\", Belleten C. XXXIV, s.235-254 (belleten.gov.tr tam-metin-pdf/3280; okundu, OCR bozuk): Pîrî Reis Süveyş'ten 23 Nisan 1552'de 24 kadırga + 4 barça = 30 gemiyle hareket etti; Maskat kalesi 6 gün bombardıman edilip yedinci gün teslim oldu (6 Kasım 1552 tarihli belgeye göre; Portekiz kaynağı bir ay der); Hürmüz'e varışı Zilkade 959 (Ekim 1552) başlarına denk gelir; 28 gemi ve 850 askerle kuşatma başladı; Portekiz filosunun geldiği haberiyle kuşatma kaldırılıp Basra'ya çekildi. Ağustos 1552'de Hürmüz kuşatması yoktur, 10 Ağustos tarihi doğrulanamadı. Atlas günü değiştirilmedi. Sonuç ('belirsiz'): kaynak kuşatmanın başarısızlığını yazar. İkinci okunan makale: Ertuğrul Önalp, \"Pîrî Reis'in Hürmüz Seferi ve İdamı...\", Tarih Araştırmaları Dergisi (DergiPark 603644, article-file 782104) indirildi, ayrıntılı gün ayrıştırması yapılmadı. TDV 'Pîrî Reis' maddesi doğrudan açılmadı (HTTP 403, okunmadı).",
+  "kaynak_gunu": "Hürmüz'e varış ve kuşatma: Zilkade 959 / Ekim 1552 başı-sonrası (Orhunlu, Belleten XXXIV); Maskat 6+1 gün, belge 6 Kasım 1552; hareket 23 Nisan 1552",
+  "_parti": "05"
+ },
+ {
+  "savas": "Lefkoşa kuşatması",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1570-07-25 (savaslar.js'te 'kuşatma başı' diye geçer) ile aynı günde madde yok; ±3 günde de Lefkoşa maddesi bulunmadı (kronolojide Lefkoşa maddesi 1570-09-09 'Lefkoşa'nın düşüşü', kronoloji_venedik.js). Okunan Muhittin Elaçık, 'Lefkoşe Kalesinin Fethini İlk Elden Anlatan Mühim Bir Mektup', Türkiyat Araştırmaları Dergisi 21, s. 23-24 (DergiPark 257859): karaya çıkış 4 Temmuz 1570, Lefkoşa kuşatması 27 Temmuz'da başladı, kırk üçüncü günde 9 Eylül 1570 Cumartesi fethedildi, yaklaşık yirmi bin esir; fetihname metni sekiz bin kadar düşmanın kılıçtan geçirildiğini yazar. Atlas 25 Temmuz kaynakla (27 Temmuz) uyuşmuyor; savaş anlatısı yalnız 09-09 maddesiyle bağlanabilir ama tsv günü o değil. Atlas günü değiştirilmedi.",
+  "kaynak_gunu": "kuşatma başı 27 Temmuz 1570; fetih 9 Eylül 1570 (Elaçık, Türkiyat Araştırmaları Dergisi 21, s. 23-24). Başka kaynaklarda 22 Temmuz da anılır (arama özeti, okunmadı).",
+  "_parti": "06"
+ },
+ {
+  "savas": "Boğdan ayaklanması — Aron Voyvoda'nın Yaş'ta isyanı (1594)",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1594-11-01; aynı günde madde 'Bükreş ayaklanması ve Tuna kalelerine saldırı' Eflak'ı anlatır, Aron'un Yaş'taki isyanını değil. Okunan Yusuf Heper, Karadeniz İncelemeleri Dergisi 2021 (30), s. 433 (DergiPark 1740246): Eflak ve Boğdan'da eş zamanlı isyanlar 13 Kasım 1594'te başladı; Yusuf Heper, GTTAD 5(10), Temmuz 2023, s. 634-635 (DergiPark 3148493): Mihail 13 Kasım 1594'te komşu voyvodalarla eş zamanlı isyan başlattı, Aron Macaristan'dan getirdiği askerleri Bender, İsmail, Kili ve Akkirman kalelerine gönderdi. Kaynak günü 13 Kasım ≠ atlas 1 Kasım; Aron'un Yaş'taki ayaklanmasının günü okunan kaynaklarda ayrı verilmiyor, ordu/zayiat rakamı yok. Atlas günü değiştirilmedi.",
+  "kaynak_gunu": "13 Kasım 1594 (Heper 2021 s. 433; Heper 2023 s. 634-635)",
+  "_parti": "06"
+ },
+ {
+  "savas": "Çıldır",
+  "durum": "rakam-karti-yazilmadi",
+  "neden": "Okunan Öztürk (JIEES 4(1), 2022, s. 188-189) Çıldır için ordu büyüklüğü, silah ve zayiat rakamı vermiyor. Başka akademik kaynakta rakam okunmadı; Vikipedi türevlerindeki sayılar kabul edilmedi. Tahmin yazılmadı.",
+  "_parti": "06"
+ },
+ {
+  "savas": "Sepetli (Elbistan) — Karayazıcı'nın bozgunu",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlasta 1601-08-12 gününde ve ±3 gün içinde savaşı anlatan kronoloji maddesi yok (yalnız 1602-02-15 'Karayazıcı Abdülhalim öldü' maddesinin gövdesinde 12 Ağustos 1601 Sepetli bozgunu geçiyor; savaşın kendi maddesi değil). Kart yazılmadı. Okunan: Mustafa Akdağ, 'Celâlî Fetreti' (DergiPark makale dosyası 2152676), s. ~105-106: Serdar Sokullu-zâde Hasan Paşa ile Karayazıcı Elbistan'da karşılaştı, Celâlîler yenildi, 'bir rivayete göre yirmi bin sekban telefat verdi' (Nuhbetü't-tevârih, s. 207'ye atıf); Karayazıcı Canik dağlarına kaçtı. Akdağ gün ve 'Sepetli' adını vermiyor. Gün (12 Safer 1010 / 12 Ağustos 1601) ve '30.000 kişilik ordunun üçte biri telef' yalnız TDV 'Karayazıcı Abdülhalim' maddesinin arama özetinde görüldü; TDV maddesi okunamadı (HTTP 403, aşılmadı). Vikipedi'deki 'Temmuz 1601' sayılmadı.",
+  "kaynak_gunu": "12 Ağustos 1601 (TDV özeti, okunmadı); Akdağ yalnız 1601 verir",
+  "_parti": "07"
+ },
+ {
+  "savas": "Canbolatoğlu Ali Paşa",
+  "durum": "kart-yazildi-bkz-sa-oruc-ovasi",
+  "neden": "Oruç Ovası savaşı: iki kart aşağıda.",
+  "_parti": "07"
+ },
+ {
+  "savas": "Hotin kuşatması",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlasta 1621-09-02 gününde ve ±3 gün içinde Hotin kuşatmasını anlatan madde yok; Hotin maddesi 1621-10-09'dadır ('Hotin Seferi ve Hotin Antlaşması', savaşın sonucu). Kart yazılmadı. Okunmuş ciddi akademik kaynak da bulunamadı: Baki Tezcan, 'Khotin 1621, or how the Poles changed the course of Ottoman history', Acta Orientalia 62(2), 2009, s. 185-198 yalnız özet düzeyinde görüldü (tam metin depoda 2029'a kadar kısıtlı; okunmadı, aşılmadı); TDV 'Hotin' (HTTP 403) okunamadı; DergiPark'ta Hotin 1621'i işleyen makale bulunamadı. Gün (2 Eylül) ve rakamlar yalnız Vikipedi türevi sayfalarda görüldü, kaynak sayılmadı. Yoldaşlar tezi (Sabancı, 2013) yalnız IV. Mehmed bağlamında II. Osman'ın Hotin'e bizzat gittiğini anar, rakam vermez.",
+  "kaynak_gunu": "belirsiz (2 Eylül 1621 yalnız Vikipedi türevi sayfalarda görüldü; akademik kaynakta okunmadı)",
+  "_parti": "07"
+ },
+ {
+  "savas": "Kandiye kuşatması",
+  "durum": "kaynak-yok",
+  "neden": "Kronoloji maddesi var (1648-05-01 'Kandiye kuşatmasının başlaması') ama günü doğrulayan okunmuş akademik kaynak yok, kart yazılmadı. Okunan: Ankara Üniv. SBE doktora tezi (2004, TTK'daki 'Girid Fethi Tarihi' yazması üzerine) Girit Savaşı çerçevesini verir, Kandiye kuşatmasının gününü ya da kuvvet rakamlarını vermez; Veysel Güger makaleleri (DergiPark 768801, 829425) 1667-69 kuşatmasını ve yazma eserleri anlatır, 1648 başlangıç günü yok. Arama özetlerinde çelişki görüldü, okunmadı: TDV 'Deli Hüseyin Paşa' Hüseyin Paşa'nın Kandiye üzerine Resmo'dan Nisan 1647'de hareket ettiğini yazıyor (HTTP 403, madde okunamadı); Harp Tarihi Dergisi çevirisi (DergiPark htde 1671318) '1648'den itibaren kuşatma' diyor ama sayfada tarih/rakam yok; Genelkurmay 'Girit Seferi 1645-1669' (msb.gov.tr) erişimde engel sayfası döndü, aşılmadı. Tavsiye: Genelkurmay yayını ya da Kunt/Eickhoff/Kopasi aktarımları ayrı turda okunmalı; 1648-05-01 günü bu turda DOĞRULANAMADI.",
+  "kaynak_gunu": "yıl düzeyinde 1647 (TDV özeti) / 1648 (Harp Tarihi Dergisi özeti); gün okunmadı",
+  "_parti": "07"
+ },
+ {
+  "savas": "Abaza Hasan Paşa",
+  "durum": "kaynak-yok",
+  "neden": "Kronoloji maddesi var (1659-02-16 'Abaza Hasan Paşa isyanının bastırılması') ama bastırılma ve ölüm gününü veren okunmuş akademik kaynak yok, kart yazılmadı. Okunan: Özgün Deniz Yoldaşlar, 'The Realization of Mehmed IV's Ghazi Title at the Campaign of Kamaniçe', Sabancı Üniv. YL tezi, 2013, s. 41-48 — isyanın başlangıcı anlatılır: Konya'da 'yaklaşık otuz bin' kişinin toplandığı (Naîmâ, Ravzatü'l-Hüseyn 1785'e dayanarak), Köprülü'nün Yanova kuşatması sonrası Edirne divanı (15 Ekim 1658, Naîmâ 1805), Abaza'nın 'Rumeli onların, Anadolu bizim' sözü; ama isyanın sonu, Halep'te öldürülmesi ve günü tezde yok. Leiden (Bekar 2019) ve Viyana tezleri erişimde engel/boş dosya verdi, aşılmadı; TDV 'Abaza Hasan' (İlgürel) HTTP 403. Şubat 1659 ve 16 Şubat yalnız Vikipedi/arama özetlerinde görüldü, kaynak sayılmadı. Savaş tek muharebe değil isyan-bastırma süreci; ayrı Murtaza Paşa-Ilgın çatışması da okunmadı.",
+  "kaynak_gunu": "belirsiz (Şubat 1659 Leiden tez özetinde görüldü, okunamadı; gün okunmadı)",
+  "_parti": "07"
+ },
+ {
+  "savas": "Lugoş zaferi",
+  "durum": "kaynak-yok",
+  "neden": "Okunan DergiPark metinlerinde (Cenez İlker, ABAD 2024, 7(13), s.2-32; Beşenk, Türk Kültürü İncelemeleri 47, 2022, 765-812; Şen, Karadeniz Araştırmaları) 1695 seferi, Lipova'nın 8 Eylül 1695'te alınışı ve Lugoş'a ilerleyiş geçer, ancak Lugoş muharebesinin günü, komutanları, ordu ve zayiat rakamı yoktur. Arama özetlerinde 21/25 Eylül ve 21 Ekim gibi çelişen günler görüldü; bu metinler açılıp okunmadı. Atlas günü 1695-09-22 doğrulanamadı; Turan Gökçe'nin Acta Viennensia Ottomanica 1999 makalesi ve Silahdar Nusretnâme'si okunmadı (erişilemedi). TDV 403.",
+  "_parti": "08"
+ },
+ {
+  "savas": "Prut",
+  "durum": "rakam-karti-yazilmadi",
+  "neden": "Okunan iki makalede (Karadeniz İncelemeleri 2025; GTTAD 2026) Osmanlı ve Rus ordusunun toplam mevcudu, top sayısı ve zayiat rakamı yok; GTTAD'daki mektup yalnız ayrı birlik sayıları (örn. 5 bin kadar Rus birliği Kantemir'e geldi, 12 bin ayrıldı) anar ve bunlar ordu rakamı değildir. Arama sonuçlarındaki rakamlar (Vikipedi vb.) kabul edilmedi. Kurat 1951 okunmadı.",
+  "_parti": "08"
+ },
+ {
+  "savas": "Baghavard (Arpaçay) bozgunu",
+  "durum": "olay-baglanamadi",
+  "neden": "Okunan DergiPark makalelerinde (Fidantarık, Akademik Dil ve Edebiyat Dergisi 4(2), 2020, s.358-359; Özbirlik-Öntürk, BAUNSOBED 26(49), 2023) Arpaçay/Baghavard yenilgisi, Köprülüzade Abdullah Paşa'nın şehit düşmesi, bütün topların Nâdir'e geçmesi ve Osmanlı'nın Güney Kafkasya'dan çekilmesi anılır, ancak savaş günü ve ordu/zayiat rakamı yoktur. Arama özetlerinde 10, 14, 18 Haziran 1735 günleri görüldü (açılıp okunmadı); atlas günü 19 Haziran 1735 kaynakla doğrulanamadı, bu çelişki 'kaynak_gunu' olarak beyan edilir. Atlas günü değiştirilmedi.",
+  "kaynak_gunu": "belirsiz: okunan metinlerde gün yok; okunmayan arama özetlerinde 10/14/18 Haziran 1735",
+  "_parti": "08"
+ },
+ {
+  "savas": "Basra'nın Zend'e geçişi (1776)",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlasta 1776-01-01 gününde yalnız 'Şâhin Giray, Rus desteğiyle rakibi Devlet Giray'ı mağlup etti' maddesi var (Kırım); Basra'nın Zend'e geçişini anlatan kronoloji maddesi yok. Gün yıl yer tutucusu. Bu nedenle kart yazılmadı; kaynak araştırması yapılmadı (bütçe), atlas günü değiştirilmedi.",
+  "kaynak_gunu": "okunmadı (araştırılmadı)",
+  "_parti": "09"
+ },
+ {
+  "savas": "Vehhâbîlerin Kerbelâ baskını",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1801-04-01 okunan kaynaklarla uyuşmuyor: Erkoğlu (C.Ü. İlahiyat Fakültesi Dergisi XIV/1, 2010, s. 277-320, DergiPark 221381, s. 303) '1801 yılında... 20 Nisan 1801'; Arıkan (Eskiyeni 49, 2023, s. 563-590, DergiPark 2866482) '18 Zilhicce 1216 / 21 Nisan 1802'; Dalkıran, 'Tarih-i Cevdet'te İslam Mezhepleri' (DergiPark 32572; dergi adı okunamadı) '1217/1802 yılı başlarında... (20 Nisan 1802)'; Arıkan 2017 (Türkiye Araştırmaları Literatür Dergisi 15/29, DergiPark 940754) '1802'de Kerbela'ya baskın'. Yani yıl 1801 mi 1802 mi çelişkili; atlasın 1801-04-01'i ise ay yer tutucusu, gün kaynakta 20 veya 21 Nisan. Atlas günü değiştirilmedi. Zayiat/ordu verileri de çelişir (Erkoğlu: 10 binin üzerinde Vehhâbî, 3000'den fazla ölü; dipnot: Kurun 5000+, Zencânî 3500-10.000), kart yazılmadı çünkü olay günü uyuşmuyor.",
+  "kaynak_gunu": "20 Nisan 1801 (Erkoğlu 2010, s. 303) ya da 20/21 Nisan 1802 (18 Zilhicce 1216; Arıkan 2023; Dalkıran). Hicrî yıl 1216 Zilhicce'si Nisan 1802'e düşer; Erkoğlu'nun 1801'i hicrî ile uyuşmuyor görünür (çevrim yapılmadı).",
+  "_parti": "09"
+ },
+ {
+  "savas": "Slobozia (rakam kartı)",
+  "durum": "kaynak-yok",
+  "neden": "Okunan tek akademik kaynakta (Fehmi İsmail, Belleten 46/181, 1982, s. 75-76) ordu büyüklüğü, zayiat, esir ve top/tüfek rakamı yok. ISAM/OTAM makalesi HTTP 403 ile okunamadı; arama sonuçlarında görülen sayılar (24.000, 36.000, 18.000, 9.000, 7.500) yalnız Vikipedi/yansıma sitelerindeydi, kaynak sayılmaz, yazılmadı.",
+  "kaynak_gunu": "Ekim 1811: 13 Ekim gecesi baskın, 14 Ekim gecesi vezirin geçişi (Belleten 46/181, s. 76)",
+  "_parti": "09"
+ },
+ {
+  "savas": "Tripoliçe'nin geri alınışı",
+  "durum": "olay-baglanamadi",
+  "neden": "Atlas günü 1825-06-22 hiçbir okunmuş akademik kaynakta teyit edilemedi; kart yazılmadı, atlas günü değiştirilmedi. Okunan: W. Alison Phillips, The War of Greek Independence 1821-1833 (archive.org warofgreekindepe00phil, X. bölüm s. ~170-180) — İbrahim Paşa Kolokotronis'in Makryplagi geçidini yandan dolaşıp 'ciddi bir direnişle karşılaşmadan' Tripoliçe'yi aldığını yazar; gün ve rakam VERMEZ. Finlay vol. 2 (archive.org historygreekrev02finlgoog) ilgili dönemi kapsamıyor (İbrahim-Tripoliçe geçişi bulunamadı). Arama özetlerinde TDV 'İbrâhim Paşa, Kavalalı' maddesine atfen 23 Haziran verildi, ancak madde 403 verdi, açılıp okunamadı (aşılmadı); bir Yunan blog 29 Haziran yazıyor (kabul edilmez kaynak). Dergipark'taki Michalopoulos (OHSC 8/14, 2018, s. 1-12) makalesinin metni indirilebilir bağlantıyla bulunamadı, okunmadı. Dolayısıyla kaynak_gunu: bilinmiyor (aday 23 Haziran 1825, TDV'ye atfen, okunmadı).",
+  "kaynak_gunu": "bilinmiyor (aday: 23 Haziran 1825 — TDV İbrâhim Paşa, Kavalalı maddesine atfen, okunmadı)",
+  "_parti": "10"
+ }
+]
