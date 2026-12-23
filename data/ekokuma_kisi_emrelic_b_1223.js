@@ -702,7 +702,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Hammurabi (orta kronolojiye göre MÖ 1792-1750), Amorî kökenli Birinci Babil Hanedanı'nın altıncı hükümdarıdır. Başlangıçta Sippar, Kiş ve Borsippa gibi yakın kentleri elinde tutuyordu; zamanla güneydeki İsin ve Uruk'u da denetimine alarak Babil'i büyük bir devlete dönüştürdü ve merkezî bir yönetim kurdu. Ekim alanlarını genişletmek için sulama işlerine yatırım yaptı. Mektupları yargı işlerini yakından izlediğini, taşradaki davaları denetlediğini gösterir. En ünlü eseri, taş stel üzerine Akadca yazdırdığı kanunlardır; bunlar tarımdan ticarete, aileden cezaya kadar geniş bir alanı düzenler ve toplumsal konuma göre farklı yaptırımlar öngörür.",
   "kesinlik": "kesin",
   "kaynak": "Erdal Özgüner, 'Hammurabi Kanunları Işığında Eski Babil Devletinde Tarımsal Faaliyetler', Van İnsani ve Sosyal Bilimler Dergisi 7 (2024), 154-167, doi:10.62068/visbid.1466043; Büşra Şimşek – Muammer Ulutürk, 'Eski Babil'de Krallığın Dinî Meşruiyeti: Hammurabi Döneminde Din ve Siyasal Otorite', Dicle İlahiyat Dergisi 29/1 (2026), 113-128, doi:10.58852/dicd.1868873",
-  "ic_not": "Özgüner'in özet ve giriş bölümü ile Şimşek-Ulutürk'ün kral meşruiyeti ve yargı bölümleri okundu. Özgüner özette MÖ 1728-1686, girişte 1792-1750 verir; atlas konvansiyonu (orta kronoloji) esas alındı.",
+  "ic_not": "Özgüner'in özet ve giriş bölümü ile Şimşek-Ulutürk'ün kral meşruiyeti ve yargı bölümleri okundu. Özgüner özette MÖ 1728-1686, girişte 1792-1750 verir; atlas konvansiyonu (orta kronoloji) esas alındı. Denetim 23.12: Sayfa: Özgüner PDF s. 1-5, 10; Şimşek-Ulutürk PDF s. 7-8.",
   "yayin_adayi": true
  },
  {
@@ -717,7 +717,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Hammurabi kendi metinlerinde ideal hükümdar olarak görünür: efendisi Marduk'un dileğine erişmiş, ülkeye adalet getirmiş, halkının refahını sağlamış kral. Kanunlarında hukukun üstünlüğünü gözeten, toplumsal dengeyi kuran ve zayıfı güçlüye karşı koruyan bir figür olarak betimlenir. Şimşek ve Ulutürk, bu dilin yalnız kralı övmekle kalmayıp onu ilahi iradenin koruyucusu sayan bir otorite kurduğunu; kanunun da sırf hukuk metni değil, dinî ve kozmik düzeni içeren bir meşruiyet söylemi olduğunu vurgular. Sonraki kuşaklarda ve bugün ise en çok bu kanunlarla, Babil'in en ünlü kralı olarak anılır.",
   "kesinlik": "tartismali",
   "kaynak": "Büşra Şimşek – Muammer Ulutürk, 'Eski Babil'de Krallığın Dinî Meşruiyeti: Hammurabi Döneminde Din ve Siyasal Otorite', Dicle İlahiyat Dergisi 29/1 (2026), 113-128, doi:10.58852/dicd.1868873; Erdal Özgüner, 'Hammurabi Kanunları Işığında Eski Babil Devletinde Tarımsal Faaliyetler', Van İnsani ve Sosyal Bilimler Dergisi 7 (2024), 154-167, doi:10.62068/visbid.1466043",
-  "ic_not": "Hammurabi'nin metinleri makalenin Kuhrt aktarımıyladır; birincil metin okunmadı.",
+  "ic_not": "Hammurabi'nin metinleri makalenin Kuhrt aktarımıyladır; birincil metin okunmadı. Denetim 23.12: Sayfa: Özgüner PDF s. 11; Şimşek-Ulutürk PDF s. 6, 8-9.",
   "yayin_adayi": true
  },
  {
@@ -732,7 +732,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Ramses, Yeni Krallık'ın en tanınmış firavunlarındandır. Asya seferleriyle Hititlerin tampon bölge olarak denetlediği Amurru'yu egemenliğine aldı; Suriye'deki stratejik ve zengin Kadeş kenti üzerindeki rekabet Hitit kralı II. Muvatalli ile büyük bir savaşa yol açtı. Hititlerin casusları Mısır ordusunu yanılttı ve Amon tümeni ağır kayıp verdi. Savaştan yaklaşık on beş yıl sonra Ramses, Hitit kralı III. Hattuşili'nin gümüş tablet üzerine hazırlatıp gönderdiği barış ve yardımlaşma antlaşmasını kabul etti, mühürledi, Mısırcaya çevirtti ve Karnak ile Ramesseum'da sergiletti.",
   "kesinlik": "kesin",
   "kaynak": "Sevim Aydoğan, 'Uygarlık Tarihinde Hitit Uygarlığının ve Kadeş Antlaşmasının Yeri', Aydın Adnan Menderes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 8/2 (2021), 129-151",
-  "ic_not": "Kadeş ve antlaşma bölümleri okundu. Saltanat yılları okunan bölümlerde geçmediği için yazılmadı.",
+  "ic_not": "Kadeş ve antlaşma bölümleri okundu. Saltanat yılları okunan bölümlerde geçmediği için yazılmadı. Denetim 23.12: Sayfa: PDF s. 5, 17-18.",
   "yayin_adayi": true
  },
  {
@@ -747,7 +747,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Kadeş Savaşı bugün yalnız Mısır kaynaklarından anlatıldığı gibi biliniyor. Taraflı olacağı açık olan bu kaynaklar Mısır'ı galip gösterir, II. Ramses'in kahramanlıklarını ve tanrının ona yardımını anlatır. Modern araştırmacılar ise savaşın sonrasına bakar: savaş öncesinde Mısır'a geçen Amurru'nun bir bölümü yeniden Hititlere döndü, Kadeş de Hitit egemenliğinde kaldı. Sevim Aydoğan'ın aktardığı bu değerlendirmeye göre kaybeden Hititler olsaydı Kadeş'i ellerinde tutmaları pek mümkün olmazdı; bu yüzden sonucun Hititlerin lehine olduğu düşünülür. Antlaşmanın adı bile tartışılır: savaştan yıllar sonra, başka yerde yapıldığı için bazıları ona 'Ebedî Barış Antlaşması' demeyi yeğler.",
   "kesinlik": "tartismali",
   "kaynak": "Sevim Aydoğan, 'Uygarlık Tarihinde Hitit Uygarlığının ve Kadeş Antlaşmasının Yeri', Aydın Adnan Menderes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 8/2 (2021), 129-151",
-  "ic_not": "Aydoğan, Kaya ve Peker'in görüşlerini aktarır.",
+  "ic_not": "Aydoğan, Kaya ve Peker'in görüşlerini aktarır. Denetim 23.12: Sayfa: PDF s. 1, 17-18.",
   "yayin_adayi": true
  },
  {
