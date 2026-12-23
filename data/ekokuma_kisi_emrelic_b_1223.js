@@ -13,7 +13,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Asurbanipal, babası Esarhaddon'un Mısır'ı istilaya giderken ölmesi üzerine MÖ 669 sonunda (Kislimu ayı) Asur tahtına çıktı. Saraya hazırlık evinde birkaç yıl iş başında yetişmişti. Kardeşi Şamaş-şum-ukin de babalarının düzenlemesi gereği Babil kralı olacaktı. Ordularını kendisinden öncekilerden daha uzaklara gönderdi; yazıtları, yıllık biçiminde pek çok zaferini anlatır, imar işlerini ve tanrılara sunularını da kaydeder. Kendisini okuma, yazma, matematik ve kehanet bilen bir kral olarak sunar. Ne kadar süre hüküm sürdüğü üzerinde uzlaşma yoktur: çağdaş kanıtlar onu en az MÖ 631 ortasında kral gösterir; o yıl öldüğü, tahtı bıraktığı ya da indirildiği varsayılır, 630 ve 627 de ileri sürülür.",
   "kesinlik": "kesin",
   "kaynak": "J. Novotny – J. Jeffers, 'Introduction', RINAP 5 (RINAP 5 Projesi, Oracc), 5/1 giriş sayfaları; https://oracc.museum.upenn.edu/rinap/rinap5p1/ ve .../rinap5/rinap51introduction/",
-  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Basılı cildin tamamı okunmadı. Atlas maddesinin başlığı 669-627 verir; kaynak 631'i esas varsayar (627 Adda-guppi yazıtına dayanan seçenek) — ÇELİŞKİ-DEFTERİ adayı. Atlastaki ölüm maddesi 'MÖ 631' (-0630) kaynakla uyumlu. 'Büyük kütüphane' okunan bölümde geçmediği için metne alınmadı.",
+  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Basılı cildin tamamı okunmadı. Atlas maddesinin başlığı 669-627 verir; kaynak 631'i esas varsayar (627 Adda-guppi yazıtına dayanan seçenek) — ÇELİŞKİ-DEFTERİ adayı. Atlastaki ölüm maddesi 'MÖ 631' (-0630) kaynakla uyumlu. 'Büyük kütüphane' okunan bölümde geçmediği için metne alınmadı. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 5/1 Introduction (tahta çıkış, saltanat süresi, dipnot 5) ve RINAP 5 genel giriş.",
   "yayin_adayi": true
  },
  {
@@ -25,7 +25,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Asurbanipal'in kendi yazıtları onu hem savaş meydanında sayısız zafer kazanan hem de okuma yazma, matematik ve kehanet bilen bir hükümdar olarak gösterir; bunlar kralın kendi sözüdür. Asur siyasi bir güç olmaktan çıktıktan (yaklaşık MÖ 610) sonra da adı ve şöhreti unutulmadı: İbranî Kitabı'nda Asnappar, Demotik yazılı bir Aramca hikâyede Sarbanabal, Yunan ve Latin kaynaklarında Sardanapalus adıyla anılır. RINAP editörleri Asur'un parlaklığının daha Asurbanipal tahttayken solmaya başladığını da yazar. Yazıtları ve hayatı on dokuzuncu yüzyılın ortasından beri pek çok akademik yayının konusudur; saltanatının son yılları üzerinde ise uzlaşma sağlanamamıştır.",
   "kesinlik": "tartismali",
   "kaynak": "J. Novotny – J. Jeffers, 'Introduction', RINAP 5 (Oracc), https://oracc.museum.upenn.edu/rinap/rinap5/rinap51introduction/index.html",
-  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Sardanapalus geleneğinin içeriği (klasik yazarlardaki tasvir) okunmadı; yalnız adın aktarıldığı bilgisi kullanıldı.",
+  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Sardanapalus geleneğinin içeriği (klasik yazarlardaki tasvir) okunmadı; yalnız adın aktarıldığı bilgisi kullanıldı. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 5/1 Introduction ve RINAP 5 genel giriş.",
   "yayin_adayi": true
  },
  {
@@ -37,7 +37,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Akhenaton, III. Amenhotep'in oğluydu ve IV. Amenhotep adıyla tahta çıktı. Ağabeyi Thutmose babasından önce ölünce veliaht olmuştu. İlk yıllarında Teb'deydi; Karnak'ta geniş yapılar yaptırdı ve güneş dinine ilgisi erken belirdi. Saltanatının 5. yılında saray için Orta Mısır'da, Tell el-Amarna'da Akhetaton ('Aton'un ufku') adlı yeni bir şehir kuracağını ilan etti; sınır stellerine göre bunu Aton istemişti, ancak kararın siyasî bir yanı da olabilir. Öteki tanrıların tapınak gelirleri vergilendirilip Aton kurumlarına aktarıldı. Saltanatının 17. yılında öldü ve Amarna'da gömüldü; ölüm sebebi bilinmiyor. Ardılları onun yönetimini reddetti.",
   "kesinlik": "kesin",
   "kaynak": "Jacquelyn Williamson, 'Amarna Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/77s6r0zr",
-  "ic_not": "Kaynak saltanatı MÖ 1349-1332 verir; atlasta '1374-01-01 IV. Amenofis tahta çıktı (MÖ 1375-1354)' maddesi (kronoloji_sinir_antik3_1024.js) bununla çelişir — ÇELİŞKİ-DEFTERİ adayı. Kart o maddeye bağlanmadı.",
+  "ic_not": "Kaynak saltanatı MÖ 1349-1332 verir; atlasta '1374-01-01 IV. Amenofis tahta çıktı (MÖ 1375-1354)' maddesi (kronoloji_sinir_antik3_1024.js) bununla çelişir — ÇELİŞKİ-DEFTERİ adayı. Kart o maddeye bağlanmadı. Denetim 23.12: Sayfa: PDF s. 3, 6-10.",
   "yayin_adayi": true
  },
  {
@@ -49,7 +49,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Akhenaton'un hemen sonraki ardılları yönetimini reddetti; Karnak'taki yapılarının binlerce küçük taş bloğu sonraki anıtlarda dolgu ve temel olarak kullanıldı. Modern dönemde yorumlar keskin biçimde ayrıldı. K. R. Lepsius 1851'de onun tektanrıcı olduğunu savundu; bu, Aton dininin geleneksel Mısır çoktanrıcılığıyla ilişkisi üzerine bugün de süren tartışmanın başlangıcı oldu. James H. Breasted onu Assisili Aziz Francesco'nun öncüsü ve tarihin 'ilk bireyi' diye niteledi; Adolf Erman ise 1905'te dinî bir 'fanatik' saydı. Jacquelyn Williamson'a göre bu dönem hâlâ tartışmalıdır: kanıt çoktur ama birçok önemli ayrıntıda sonuca götürmez, kuramlar da dönemin yeniden keşfedilme tarihinden etkilenmiştir.",
   "kesinlik": "tartismali",
   "kaynak": "Jacquelyn Williamson, 'Amarna Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/77s6r0zr",
-  "ic_not": "Lepsius, Breasted, Erman sözleri Williamson'ın aktarımıdır; özgün metinler okunmadı.",
+  "ic_not": "Lepsius, Breasted, Erman sözleri Williamson'ın aktarımıdır; özgün metinler okunmadı. Denetim 23.12: Sayfa: PDF s. 3-6, 12.",
   "yayin_adayi": true
  },
  {
@@ -61,7 +61,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Kambyses MÖ 522'de Mısır'dan İran'a dönerken öldü. Yerine kısa süre kardeşi Bardiya (ya da onun kılığına giren Gaumata) geçti; Dareios aynı yıl bir darbeye önderlik edip onu öldürdü ve tahta oturdu. İmparatorluğu yeniden örgütledi ve saltanatının başında zamanının büyük bölümünü bölgesel ayaklanmaları bastırmaya verdi; bunlardan biri Mısır'daydı. Behistun yazıtı bu olayları onun ağzından anlatır. Libya ve Batı Çölü onun ve ardıllarının döneminde önemli ölçüde gelişti; Mısır tapınaklarına büyük kaynak ayırdı. Resmî Ahameniş anıtlarında Kuş (Nubya) da Dareios'tan başlayarak tabi ülkeler listesinde yer alır. Saltanatı MÖ 486'ya kadar sürdü ve ardından I. Kserkses geldi.",
   "kesinlik": "kesin",
   "kaynak": "David Klotz, 'Persian Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/04j8t49v",
-  "ic_not": "Kaynak Mısır odaklıdır; İmparatorluğun doğu ve batı seferleri, Persepolis ve ölüm koşulları bu karta alınmadı. Behistun metni ayrıca okunmadı. Gaumata'nın sahte mi gerçek Bardiya mı olduğu kaynakta seçenek olarak bırakılmıştır.",
+  "ic_not": "Kaynak Mısır odaklıdır; İmparatorluğun doğu ve batı seferleri, Persepolis ve ölüm koşulları bu karta alınmadı. Behistun metni ayrıca okunmadı. Gaumata'nın sahte mi gerçek Bardiya mı olduğu kaynakta seçenek olarak bırakılmıştır. Denetim 23.12: Sayfa: PDF s. 4-7.",
   "yayin_adayi": true
  },
  {
@@ -73,7 +73,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Dareios'un Mısır'daki hatırası selefi Kambyses'inkiyle karşıtlık içinde oluştu. Klasik yazarların çoğu Kambyses'i tapınak eşyalarını çalmakla ve yağmayla suçlar; antik dünyanın en kötü şöhretlerinden birini edinmiştir. Mısır rahipleri ise onun dönemini, daha cömert iki hükümdar, Amasis ile I. Dareios arasında tapınak bağışlarının üzücü biçimde kesildiği bir ara olarak hatırladı. David Klotz'a göre Dareios, Kambyses'ten farklı olarak Mısır tapınaklarına önemli kaynak ayırdı ve dinî hoşgörü konusunda olumlu bir ün kazandı. Bu resim Mısır'dan bakıştır: aynı kral tahtını bir darbe ve suikastla almış, saltanatının başında Mısır dahil birçok ayaklanmayı bastırmıştı.",
   "kesinlik": "tartismali",
   "kaynak": "David Klotz, 'Persian Period', UCLA Encyclopedia of Egyptology, 2015, https://escholarship.org/uc/item/04j8t49v",
-  "ic_not": "Yunan geleneğindeki Dareios imgesi (Herodotos) bu çalışmada okunmadı; kart yalnız Mısır hatırasını kapsar. Kambyses eleştirisinin kendisi de tartışmalıdır.",
+  "ic_not": "Yunan geleneğindeki Dareios imgesi (Herodotos) bu çalışmada okunmadı; kart yalnız Mısır hatırasını kapsar. Kambyses eleştirisinin kendisi de tartışmalıdır. Denetim 23.12: Sayfa: PDF s. 6-7.",
   "yayin_adayi": true
  },
  {
@@ -85,7 +85,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Hüsrev 590'da, babası IV. Hürmüz'e karşı iki ayaklanmanın (general Behrâm Çûbîn ve Hüsrev'in dayıları) ortasında tahta çıktı. Behrâm'a yenilip Bizans'a sığındı; İmparator Maurikios'un verdiği orduyla tahtını geri aldı. Sonra dayılarını öldürttü. Maurikios 602'de Phokas tarafından devrilip öldürülünce Bizans'a savaş açtı; Amida, Edessa ve Theodosiopolis gibi şehirleri aldı ve Roma İmparatorluğu'nu neredeyse fethedecek noktaya geldi. İmparator Herakleios karşı saldırıya geçti; 628'de soylular oğlu Şîrûye'yi hapisten çıkarıp şah ilan etti ve Hüsrev öldürüldü. Şîrûye de birkaç ay sonra suikasta uğradı. Uzun savaş iki devleti de tüketti.",
   "kesinlik": "kesin",
   "kaynak": "Keenan Baca-Winters, From Rome to Iran: Identity and Xusrō II (doktora tezi, UC Irvine, 2015), giriş; https://escholarship.org/uc/item/1rp8c11b",
-  "ic_not": "Tezin özet ve giriş bölümü okundu, tamamı okunmadı. Tahtın geri alınış yılı okunan bölümde geçmediği için yazılmadı. Iranica maddesi okunmadı (403).",
+  "ic_not": "Tezin özet ve giriş bölümü okundu, tamamı okunmadı. Tahtın geri alınış yılı okunan bölümde geçmediği için yazılmadı. Iranica maddesi okunmadı (403). Denetim 23.12: Sayfa: PDF s. 11-19.",
   "yayin_adayi": true
  },
  {
@@ -157,7 +157,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nadir, Safevî devletinin 1722'de Afgan isyancılar eliyle çökmesinin ardından gelen kargaşada yükseldi. 1729'da İsfahan'ı Afganlardan aldı ve İran platosunu yabancı işgalcilerden temizledi. 1736'da Mugan ovasında toplanan ileri gelenlerin önünde taç giydi. 1739'da Karnal'da Babürlü hükümdarı Muhammed Şah'ı yendi ve Delhi'yi yağmaladı; Hindistan'dan getirdiği servet sayesinde ülkesinde bir yıllık vergi affı ilan edebildi, yine de halkını malî yıkıma sürükledi. Saltanatının sonlarına doğru zulmü arttı; oğlu Rıza Kulu'nun gözlerine mil çektirdi. 1747'de suikastla öldürüldü.",
   "kesinlik": "kesin",
   "kaynak": "Rudi Matthee, 'The wrath of God or national hero? Nader Shah in European and Iranian historiography', Journal of the Royal Asiatic Society (2023), doi:10.1017/S1356186322000694",
-  "ic_not": "Gün ve ay okunan bölümlerde geçmiyor; madde günleri atlasındır.",
+  "ic_not": "Gün ve ay okunan bölümlerde geçmiyor; madde günleri atlasındır. Denetim 23.12: Sayfa: PDF s. 1-8.",
   "yayin_adayi": true
  },
  {
@@ -169,7 +169,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nadir daha tahta çıkmadan Avrupa basınında ülkesini kurtaracak yiğit olarak anıldı; 1739 Delhi yağmasından sonra bambaşka bir Nadir imgesi yayıldı. İngiliz tüccar Jonas Hanway onu hırs ve gaddarlıkla hareket eden bir gaspçı diye çizdi. Çevresindeki vakanüvisler ise soyunu ve askerî erdemini övdü, zulmünü görmezden geldi ya da kurbanları suçladı. Tarihçi Abbas İkbal'e göre Hindistan seferine kadar ülkesine iyi hizmet etti, sonra zulüm ve açgözlülük ağır bastı; Rıza Şah döneminde güçlü ve birleştirici asker olarak yüceltildi. Matthee'ye göre bugünün İranlıları onu ülkeyi yeniden canlandıran, işgali bitiren hükümdar diye beğenir; ama gaddarlığı ve yayılmacılığı onu sıkıntılı bir millî kahraman yapar.",
   "kesinlik": "tartismali",
   "kaynak": "Rudi Matthee, 'The wrath of God or national hero? Nader Shah in European and Iranian historiography', JRAS (2023), doi:10.1017/S1356186322000694",
-  "ic_not": "Hanway, vakanüvisler ve Abbas İkbal hükümleri Matthee'nin aktarımıdır; özgün metinler okunmadı.",
+  "ic_not": "Hanway, vakanüvisler ve Abbas İkbal hükümleri Matthee'nin aktarımıdır; özgün metinler okunmadı. Denetim 23.12: Sayfa: PDF s. 1, 4-7, 15.",
   "yayin_adayi": true
  },
  {
@@ -183,7 +183,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Nebukadnezar, Yeni Babil hanedanını kuran Nabopolassar'ın oğlu ve doğrudan ardılıdır. MÖ 605'te tahta çıktığında deneyimli bir komutandı; babasının adına seferler yönetmiş, Karkamış'taki Mısır garnizonuna yürümüştü. Babil Kroniği'ne göre babası ölünce Suriye seferine kısa bir ara verip tahtı aldı, sonra sefere döndü. 597'de Kudüs'ü aldı, kral Yehoyakin'i sürgün edip yerine Sedekiya'yı koydu; Sedekiya başkaldırınca 587'de şehir yıkıldı, tapınak ve saraylar yakıldı. Babil'de tapınakları ve zigguratı onardı, sarayı büyüttü; Kiş ile Kar-Nergal ve Sippar ile Opis arasında savunma duvarları yaptırdı. Berlin'deki İştar Kapısı onun Babil'inden gelir. MÖ 562'ye kadar hüküm sürdü; yerine oğlu Amel-Marduk geçti.",
   "kesinlik": "kesin",
   "kaynak": "Alexa Bartelmus, 'Nebuchadnezzar II (604-562 BC)', RIBo, Babylon 7 (The RIBo Project, 2024), https://oracc.museum.upenn.edu/ribo/babylon7/Rulers/NebuchadnezzarII/index.html",
-  "ic_not": "Sayfa özetlenerek okundu. Ölüm günü ve sebebi sayfada yok. Kaynak saltanatı 604-562 verir, tahta çıkışı 605 der; atlas maddesiyle uyumlu.",
+  "ic_not": "Sayfa özetlenerek okundu. Ölüm günü ve sebebi sayfada yok. Kaynak saltanatı 604-562 verir, tahta çıkışı 605 der; atlas maddesiyle uyumlu. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: Nebuchadnezzar II sayfası.",
   "yayin_adayi": true
  },
  {
@@ -197,7 +197,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "RIBo'da Alexa Bartelmus'a göre II. Nebukadnezar hakkındaki hükümler karışıktır: kimi ona hayran oldu ve sevdi, kimi ondan korktu ve nefret etti. Kudüs'ü yıkan kral olmasına rağmen Kitab-ı Mukaddes onu bütünüyle olumsuz çizmez; Daniel kitabının 4. bölümü deliliğini ve iyileşmesini anlatır ve hikâye mutlu sonla biter. İslâm dönemi yazarları daha eleştireldir: İbn Rüste ona 'kâfir' der; Bîrûnî, Kudüslülerin şehirlerini yıkan herkese 'Nebukadnezar' dediklerini aktarır. Modern çağdaki ününü başarılarının edebiyat ve sanatta işlenmesi besledi. Saddam Hüseyin onun sarayını yeniden inşa ettirip yanına kendi sarayını yaptırdı.",
   "kesinlik": "tartismali",
   "kaynak": "Alexa Bartelmus, 'Nebuchadnezzar II (604-562 BC)', RIBo, Babylon 7 (The RIBo Project, 2024), https://oracc.museum.upenn.edu/ribo/babylon7/Rulers/NebuchadnezzarII/index.html",
-  "ic_not": "Kitab-ı Mukaddes, İbn Rüste ve Bîrûnî atıfları Bartelmus'un aktarımıdır; özgün metinler okunmadı.",
+  "ic_not": "Kitab-ı Mukaddes, İbn Rüste ve Bîrûnî atıfları Bartelmus'un aktarımıdır; özgün metinler okunmadı. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: Nebuchadnezzar II sayfası, giriş ve kabul tarihi bölümü.",
   "yayin_adayi": true
  },
  {
@@ -212,7 +212,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "I. Hüsrev 531'de babası Kavad'ın yerine geçti; Mazdekîler kardeşi Kâvus'u desteklemiş, Zerdüştî rahipler ise ondan yana olmuştu. Devleti uzun süredir sarsan Mazdekî hareketine son verdi. Kapsamlı vergi reformları yaptı; tek komutana bağlı orduyu dört ayrı spahbedin yönettiği bir düzene çevirdi. 532'de Doğu Roma ile 'Ebedî Barış' imzaladı, ama savaş yeniden başladı: 540'ta Antakya'yı alıp yağmaladı ve halkını başkent Ktesifon çevresinde kurulan yeni bir şehre sürdü. Sonraki yıllarda Ermeniye, Mezopotamya ve Anadolu'da savaşlar sürdü, Dara alındı. Yemen de onun döneminde Sâsânî topraklarına katıldı. Siyaset ve felsefeyle ilgilendi, bilginleri korudu. 579'da saltanatı sona erdi.",
   "kesinlik": "kesin",
   "kaynak": "Muhammet Yücel, 'I. Hüsrev'in Hükümdarlığı ve Bir Kurgu Olarak “Anušag-Ruwān Adaleti”nin İcadı', Cedrus VIII (2020), 593-612, doi:10.13113/CEDRUS.202030",
-  "ic_not": "Makalenin giriş, reform, savaş ve sonuç bölümleri okundu. Yücel saltanatı 531-579 verir; gün yok.",
+  "ic_not": "Makalenin giriş, reform, savaş ve sonuç bölümleri okundu. Yücel saltanatı 531-579 verir; gün yok. Denetim 23.12: Sayfa: PDF s. 3-5, 9-17.",
   "yayin_adayi": true
  },
  {
@@ -241,7 +241,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Gazan, Argun'un oğludur; babası Abaka adına doğuyu yönetirken Mazenderan'da doğdu, sonra Emîr Nevrûz'la birlikte doğu eyaletlerine vali oldu. Argun'un 1291'de ölümünden sonra doğuda merkezle yarışan bir saray kurdu; Baydu yakalanıp öldürülünce 1295'te iktidarı aldı. İslâm'ı kabul etti. İlk yılı karışıklık ve hizip kavgasıyla geçti; rakip gördüğü şehzadeler ve emîrler ortadan kaldırıldı. Güçlü Nevrûz 1297'de gözden düşünce Gazan bağımsız bir hükümdar olarak öne çıktı. 1298'de yönetimin başına Sa'düddin Sâvecî ile Reşîdüddin'i getirdi; bu dönem Moğol İran'ının en hareketli yönetim dönemi oldu. Suriye'ye yaptığı seferler kalıcı sonuç vermedi. 1304'te öldü, yerine Olcaytu geçti.",
   "kesinlik": "kesin",
   "kaynak": "Stefan T. Kamola, Rashīd al-Dīn and the Making of History in Mongol Iran (doktora tezi, University of Washington, 2013), https://digital.lib.washington.edu/researchworks/bitstreams/733d1449-4a2c-4f20-aff0-6868a996da35/download",
-  "ic_not": "Tezin ilgili bölümleri okundu, tamamı okunmadı. 'Suriye seferleri kalıcı sonuç vermedi' ifadesi tezdeki 1300-1301 kışı başarısız istila kaydına dayanır. Ölüm günü ve sebebi okunan bölümde yok.",
+  "ic_not": "Tezin ilgili bölümleri okundu, tamamı okunmadı. 'Suriye seferleri kalıcı sonuç vermedi' ifadesi tezdeki 1300-1301 kışı başarısız istila kaydına dayanır. Ölüm günü ve sebebi okunan bölümde yok. Denetim 23.12: Sayfa: PDF s. 96-108, 148 (tez).",
   "yayin_adayi": true
  },
  {
@@ -269,7 +269,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Ağa Muhammed Han 26 Ekim 1741'de, Esterâbâd Kaçarlarının beylerinden Muhammed Hasan Han'ın en büyük oğlu olarak doğdu. Babası Kerim Han Zend ile iktidar mücadelesinde 1759'da öldürülünce Şîraz'a rehin götürüldü. Mart 1779'da Kerim Han ölünce kaçıp Tahran bölgesine geldi; önce kardeşleriyle, sonra Zend hanedanı üyeleriyle savaştı ve 1794'te Zend iktidarına son verdi. 1790'da Güney Azerbaycan'ı Aras'a kadar denetimine aldı. Safevîler zamanındaki sınırlara ulaşmak isteyerek Güney Kafkasya'ya yürüdü; 1795'te Gürcü kralı II. İrakli'yi yenip Tiflis'e girdi. İkinci Kafkasya seferinde Şuşa'yı aldıktan üç gün sonra, 17 Haziran 1797'de, idama mahkûm ettiği üç hizmetçisinin suikastıyla ordugâhında öldürüldü.",
   "kesinlik": "kesin",
   "kaynak": "Abdurrahman Ateş, 'Ağa Muhammed Han'ın Kafkasya Seferleri ve Osmanlı-İran İlişkileri (1795-1797)', Karadeniz İncelemeleri Dergisi 16 (2014), 39-, https://dergipark.org.tr/tr/download/article-file/106441",
-  "ic_not": "Makalenin giriş, sefer ve sonuç bölümleri okundu.",
+  "ic_not": "Makalenin giriş, sefer ve sonuç bölümleri okundu. Denetim 23.12: Sayfa: PDF s. 2-5, 15-16.",
   "yayin_adayi": true
  },
  {
@@ -297,7 +297,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Uzun Hasan kendi döneminde büyük unvanlarla sunuldu: kitabelerde 'adil imam', 'İslâm'ın padişahı', 'Allah'ın yeryüzündeki gölgesi' diye anıldı; İran'a hâkim olunca Kisrâların halefi olarak da gösterildi. Bunlar iktidarın kendi dilidir. Emin Kırkıl onu iri yapılı, uzun boylu, neşeli yaradılışlı, en belirgin yanı askerliği olan bir hükümdar olarak anlatır; sarayında bilgin ve sanatçıları topladığını, ulema meclislerine katıldığını yazar. Kırkıl'a göre zaferlere alışmış bu hükümdar Otlukbeli yenilgisinden sonra âdeta kabuğuna çekildi. Yine de Ortadoğu'da Türkmen hâkimiyetinin zirvesini temsil eder; Sünnî ve Şiî çevreleri uzlaştırma çabası ise ömrüyle sınırlı kaldı.",
   "kesinlik": "tartismali",
   "kaynak": "Emin Kırkıl, 'Çağının Meşrûiyet Kavramları Işığında Akkoyunlu Hükümdarı Uzun Hasan', Akademik Tarih ve Düşünce Dergisi 1/1 (2013), 37-, https://dergipark.org.tr/tr/download/article-file/445202",
-  "ic_not": "Kitabe metinleri Kırkıl'ın aktarımıdır. Venedik elçilerinin ve Osmanlı kroniklerinin tasviri okunmadı.",
+  "ic_not": "Kitabe metinleri Kırkıl'ın aktarımıdır. Venedik elçilerinin ve Osmanlı kroniklerinin tasviri okunmadı. Denetim 23.12: Sayfa: PDF s. 2, 5-6.",
   "yayin_adayi": true
  },
  {
@@ -325,7 +325,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Kerim Han, şah soyundan gelmediği için kendisine hiç şah demedi, 'Vekîlü'r-reâyâ' unvanını kullandı. Modern araştırmacı Cafer Açar onu, Safevî ve Afşar sonrasının karışıklığında merkezî yönetimi yeniden kuran ve ülkenin toplumsal-iktisadî durumunu düzelten, İran tarihinin en önemli aktörlerinden biri sayar. Zend dönemi kronikleri de ondan yana konuşur: rakibinin oğlu Ağa Muhammed'i büyük bir sevgiyle karşılayıp 'oğlum' dediğini yazarlar; Osmanlılarla savaşın sorumluluğunu Bağdat valisi Ömer Paşa'ya yüklerler. Açar bu savaşta Kerim Han'ın yayılmacı siyasetinin de payı olduğunu, bunun göz ardı edilmemesi gerektiğini belirtir.",
   "kesinlik": "tartismali",
   "kaynak": "Cafer Açar, 'Nadir Şah Afşar'ın Ölümünden Sonra İran'da İktidar Savaşları ve Kerim Han Zend'in İktidar Yürüyüşü (1747-1763)', https://dergipark.org.tr/en/download/article-file/3645251 (sonuç); C. Açar, 'İran Kaynaklarına Göre Kerim Han Zend-Osmanlı Mücadelesi (1774-1779)', Mukaddime 15/1 (2024), 165-188 (özet)",
-  "ic_not": "Kronik aktarımları (Gaffarî, Sârevî) Açar üzerindendir; özgün metinler okunmadı.",
+  "ic_not": "Kronik aktarımları (Gaffarî, Sârevî) Açar üzerindendir; özgün metinler okunmadı. Denetim 23.12: Sayfa: kerim3 PDF s. 24-26; Mukaddime makalesi PDF s. 1.",
   "yayin_adayi": true
  },
  {
@@ -355,7 +355,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Tahmasb hayatındaki dinî dönüm noktasını 'samimi bir tövbe' diye adlandırdı; sonraki yıllarında Şiîliği yaymaya daha güçlü biçimde yöneldi. Bu siyasetin öteki yüzünü Sünnî yazar Şerîfî'nin sert polemiği Nevâkıd yansıtır: halk arasında yüksek sesle lanet okutmak için görevlendirilen, şahın casusu saydığı Teberrâîleri Sünnî topluluğa karşı kullanılan bir araç olarak anlatır. Rosemary Stanfield-Johnson bu eseri dikkatle okunması gereken, taraflı ama yararlı bir tanıklık sayar; yine de ona göre anlatı, Kazvin'deki Sünnî topluluğun Tahmasb'ın siyaset yaparken hesaba kattığı kesimlerden biri olduğunu düşündürür.",
   "kesinlik": "tartismali",
   "kaynak": "Rosemary Stanfield-Johnson, 'Safevi İran'ında Sünnilerin Mücadelesi: Şah I. Tahmasb Döneminde Sünni Karşıtı Faaliyetler', çev. F. Mazlumi, GTTAD (2024), 549-556, doi:10.53718/gttad.1565595",
-  "ic_not": "Şerîfî'nin metni Stanfield-Johnson'ın aktarımıdır (makale çeviridir); özgün yazma okunmadı.",
+  "ic_not": "Şerîfî'nin metni Stanfield-Johnson'ın aktarımıdır (makale çeviridir); özgün yazma okunmadı. Denetim 23.12: Sayfa: PDF s. 2-6.",
   "yayin_adayi": true
  },
  {
@@ -369,7 +369,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Akad Devleti'nin kurucusu Sargon, kaynaklarda 'meşru, gerçek kral' anlamındaki Şarru-kīn adıyla anılır; asıl adı bilinmiyor. Sonraki yazılı anlatılara göre Kiş kralı Ur-Zababa'nın sarayında hizmet etti, vezirliğe yükseldi ve bir saray ayaklanmasıyla tahtı ele geçirdi. Kiş yakınlarında Agade şehrini kurup başkent yaptı. Uzun seferler için düzenli bir ordu oluşturdu; hâkimiyetini batıda Akdeniz'e, güneyde Basra Körfezi'ne kadar genişletti. Saltanatının sonlarında isyanlarla uğraştığı anlaşılıyor. Kendi döneminden kalan yazıt çok azdır; günümüze ulaşanların büyük bölümü yüzyıllar sonra Eski Babil kâtiplerinin yaptığı kopyalardır. Bu yüzden hayatının ayrıntıları temkinle okunmalıdır.",
   "kesinlik": "tartismali",
   "kaynak": "Osman Emir, 'Kral Mitolojilerinde Evrensel Kahraman Tipolojisine Bir Örnek: Akad Kralı Sargon', Trabzon İlahiyat Dergisi 7/2 (2020), 119-140, doi:10.33718/tid.814255",
-  "ic_not": "Makalenin giriş, kaynaklar, efsane ve sonuç bölümleri okundu. Makaledeki saltanat yılları (MÖ 2234-2279?) tutarsız olduğu için yazılmadı.",
+  "ic_not": "Makalenin giriş, kaynaklar, efsane ve sonuç bölümleri okundu. Makaledeki saltanat yılları (MÖ 2234-2279?) tutarsız olduğu için yazılmadı. Denetim 23.12: Sayfa: PDF s. 6-7.",
   "yayin_adayi": true
  },
  {
@@ -395,10 +395,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0272-01-01|I. Şâpûr öldü"
   ],
   "kisa": "Sâsânî devletinin ikinci hükümdarı; Roma imparatoru Valerianus'u esir alan şah.",
-  "metin": "I. Şâpûr, Sâsânî devletinin kurucusu I. Erdeşîr'in oğlu ve halefidir; 240'larda başlayan saltanatı 272'ye kadar sürdü. Babasının Roma ile giriştiği mücadeleyi sürdürdü. 244'te Misik'te imparator III. Gordianus'un ordusunu yendi; ardından imparator Philippus ile Roma aleyhine bir barış yaptı. 252'de Ermenistan'ı kendi denetimine aldı, Barbalissos'ta büyük bir Roma ordusunu bozdu ve Suriye'nin birçok şehrini ele geçirdi. En büyük başarısı, 260 dolayında Edessa yakınında imparator Valerianus'u komutanlarıyla birlikte esir almasıydı. Ardından Kilikya ve Kapadokya'ya ilerledi; sonunda Palmyra hükümdarı Odaenathus'a yenilerek geri çekildi. Fars'ta kendi adını taşıyan Bişapur şehrini kurdu.",
+  "metin": "I. Şâpûr, Sâsânî devletinin kurucusu I. Erdeşîr'in oğlu ve halefidir; 240'larda başlayan saltanatı 272'ye kadar sürdü. Babasının Roma ile giriştiği mücadeleyi sürdürdü. 244'te Misik'te imparator III. Gordianus'un ordusunu yendi; ardından imparator Philippus ile Roma aleyhine bir barış yaptı. 252'de Ermenistan'ı kendi denetimine aldı, Barbalissos'ta büyük bir Roma ordusunu bozdu ve Suriye'nin birçok şehrini ele geçirdi. En büyük başarısı, 260 dolayında Edessa yakınında imparator Valerianus'u komutanlarıyla birlikte esir almasıydı. Ardından Kilikya ve Kapadokya'ya ilerledi; sonunda Palmyra hükümdarı Odaenathus'a yenilerek geri çekildi.",
   "kesinlik": "kesin",
   "kaynak": "Emine Bilgiç, 'M.S. III. Yüzyıl Roma-Sasani İhtilaflarına İlişkin Bir Değerlendirme: Pers Kralı I. Şapur'un Roma İmparatoru Valerianus'u Esir Alması', Mediterranean Journal of Humanities II/2 (2012), 25-34",
-  "ic_not": "Makale tümüyle okundu (bazı sayfalar atlanarak). Atlas maddesi 242'de tek başına hükümdarlık der; makale 240/241 verir, metinde '240'lar' yazıldı. Makaledeki 'Firuzabad'daki Nakş-i Rüstem' ifadesi hatalı olduğu için alınmadı.",
+  "ic_not": "Makale tümüyle okundu (bazı sayfalar atlanarak). Atlas maddesi 242'de tek başına hükümdarlık der; makale 240/241 verir, metinde '240'lar' yazıldı. Makaledeki 'Firuzabad'daki Nakş-i Rüstem' ifadesi hatalı olduğu için alınmadı. Denetim 23.12: Bişapur'un kuruluşu makalede bulunmadı, cümle çıkarıldı. Sayfa: PDF s. 1-7.",
   "yayin_adayi": true
  },
  {
@@ -413,7 +413,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Şâpûr zaferlerini kendisi kayda geçirdi: Nakş-i Rüstem'deki Kâbe-i Zerdüşt anıtına üç dilli bir yazıt yazdırdı; Fars'taki kaya kabartmalarında Roma imparatorlarını yenilmiş gösterdi. Batılı kaynakların çoğu ise esir alma olayını ya geçiştirir ya da hileye bağlar: Valerianus'un görüşmeye çağrılıp yakalandığı ya da kendi askerlerinden korkup teslim olduğu anlatılır. Doğulu kaynaklar imparatorun komutanlarıyla birlikte esir alındığını kaydeder. Bazı Hristiyan yazarlar esareti, Valerianus'un Hristiyanlara yaptığı kovuşturmanın ilahi cezası saydı. Lactantius imparatorun ölümünden sonra derisinin yüzülüp Pers tapınağına asıldığını yazar; Emine Bilgiç'in belirttiği gibi, imparatorun nasıl öldüğü hakkında kesin bilgi yoktur.",
   "kesinlik": "tartismali",
   "kaynak": "Emine Bilgiç, 'M.S. III. Yüzyıl Roma-Sasani İhtilaflarına İlişkin Bir Değerlendirme: Pers Kralı I. Şapur'un Roma İmparatoru Valerianus'u Esir Alması', Mediterranean Journal of Humanities II/2 (2012), 25-34",
-  "ic_not": "Antik yazarlar makalenin aktarımıyla; birincil metinler okunmadı. Makalenin sonuç bölümü deri yüzme anlatısını olgu gibi tekrar ediyor; gövdedeki 'kesin bilgi yoktur' ifadesi esas alındı.",
+  "ic_not": "Antik yazarlar makalenin aktarımıyla; birincil metinler okunmadı. Makalenin sonuç bölümü deri yüzme anlatısını olgu gibi tekrar ediyor; gövdedeki 'kesin bilgi yoktur' ifadesi esas alındı. Denetim 23.12: Sayfa: PDF s. 1, 4-6.",
   "yayin_adayi": true
  },
  {
@@ -428,7 +428,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "III. Thutmose, II. Thutmose'un İsis adlı eşinden doğan oğluydu ve babası ölünce küçük yaşta tahta çıktı. Üvey annesi Hatşepsut önce naip olarak yönetimi devraldı, sonra kendisi taç giyip yirmi yıl kadar Mısır'ı yönetti. Yaklaşık MÖ 1458'den sonra III. Thutmose tek başına hükümdar oldu. Kısa süre içinde büyük askerî seferlere girişti: Suriye-Filistin şehirlerini birbiri ardınca boyun eğdirdi, Fırat kıyılarına kadar ilerleyip Mitanni'yi yendi. Ticaret seferleri de düzenledi. Bu dönemde Mısır, Yakın Doğu'nun en güçlü ve saygın devletlerinden biri durumuna geldi.",
   "kesinlik": "kesin",
   "kaynak": "Cemal Yılmaz, 'Hatşepsut: Naibelikten Firavunluğa Yürüyen Bir Kraliçe', OANNES 2/2 (2020), 277-300",
-  "ic_not": "Kaynak Hatşepsut üzerine; III. Thutmose'a ilişkin bölümler okundu. Kronoloji konvansiyonları kaynaklarda farklıdır (Shaw 1479-1425); metinde yalnız kaynağın 'yaklaşık 1458' geçişi verildi. Megiddo adı okunan bölümlerde geçmediği için metne alınmadı.",
+  "ic_not": "Kaynak Hatşepsut üzerine; III. Thutmose'a ilişkin bölümler okundu. Kronoloji konvansiyonları kaynaklarda farklıdır (Shaw 1479-1425); metinde yalnız kaynağın 'yaklaşık 1458' geçişi verildi. Megiddo adı okunan bölümlerde geçmediği için metne alınmadı. Denetim 23.12: Sayfa: PDF s. 3, 9, 12, 21-22.",
   "yayin_adayi": true
  },
  {
@@ -443,7 +443,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "III. Thutmose'un hatırasında iki yüz iç içedir: Mısır'ı imparatorluk hâline getiren fatih ve üvey annesi Hatşepsut'un izlerini sildiren hükümdar. Tek başına kaldıktan sonra kraliçenin adı ve tasvirleri, özellikle firavunluğunu gösteren kayıtlar, sistemli biçimde yok edildi; sonraki kral listelerinde adı yer almadı. Tarihçiler bunu çoğunlukla Hatşepsut'un onu geri plana itmesine bağlar. Cemal Yılmaz da tahribatı bir kinin dışa vurumu ve krallık imajını yeniden erkek hükümdarda toplama çabası olarak yorumlar. Bazı tarihçiler uzak seferlerini bile gölgede bırakılmış bir adamın serbest kalışıyla açıklamıştır; Yılmaz bunu kesin yargı sayılamayacak kadar cesur, yine de bir ölçüde haklı bulur.",
   "kesinlik": "tartismali",
   "kaynak": "Cemal Yılmaz, 'Hatşepsut: Naibelikten Firavunluğa Yürüyen Bir Kraliçe', OANNES 2/2 (2020), 277-300",
-  "ic_not": "Sonuç ve Hatşepsut sonrası bölümleri okundu. 'Fatih' değerlendirmesi makalenin imparatorluk ifadesine dayanır.",
+  "ic_not": "Sonuç ve Hatşepsut sonrası bölümleri okundu. 'Fatih' değerlendirmesi makalenin imparatorluk ifadesine dayanır. Denetim 23.12: Sayfa: PDF s. 21-22.",
   "yayin_adayi": true
  },
  {
@@ -458,7 +458,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Kyros (saltanatı yaklaşık MÖ 559-530), Anşan kralıyken Med kralı Astyages'e karşı savaşı kazanarak Pers İmparatorluğu'nun temelini attı. Babil kaynaklarından Nabonidus Kroniği'ne göre Astyages büyük bir orduyla Kyros'un üzerine yürüdü, fakat askerleri ayaklanıp onu esir alarak Kyros'a teslim etti. Kyros Med başkenti Ekbatana'ya girdi, altın, gümüş ve öteki serveti Anşan'a götürdü; ardından eski Elam başkenti Susa'yı da aldı. Eray Karaketir bu sonuçta Med ileri gelenlerinin desteğini, Pers halkının bağlılığını ve Kyros'un askerî yeteneğini etkili sayar. Medler imparatorlukta Perslerden sonra önde gelen halk olarak kaldı.",
   "kesinlik": "kesin",
   "kaynak": "Eray Karaketir, 'Çivi Yazılı Belgeler ve Antik Kaynaklar Işığında Pers İmparatorluğu'nun Kuruluşu', Bartın Üniversitesi Edebiyat Fakültesi Dergisi 1/2 (2016), 133-156",
-  "ic_not": "Makalenin giriş, Nabonidus Kroniği ve sonuç bölümleri okundu. Babil ve Lidya fetihleri okunan bölümde işlenmediği için metne alınmadı.",
+  "ic_not": "Makalenin giriş, Nabonidus Kroniği ve sonuç bölümleri okundu. Babil ve Lidya fetihleri okunan bölümde işlenmediği için metne alınmadı. Denetim 23.12: Sayfa: PDF s. 1, 3, 17-18.",
   "yayin_adayi": true
  },
  {
@@ -473,7 +473,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Yunan yazarları Kyros'u birbirinden farklı resmetti. Ksenophon, 'Kyros'un Eğitimi'nde onu gücünü tanrılardan alan, insanları gönüllü olarak yönetebilen örnek bir hükümdar, neredeyse bir tanrı-kral olarak sunar. Esra Yalazı'ya göre bu Kyros, tarihsel gerçeklikten bağımsız kurulmuş bir örnek figürdür; Ksenophon onu yönetim üzerine düşüncelerini anlatmak için yeniden inşa etmiştir. Herodotos'un Kyros'u ise doğuştan kral özellikleri taşır, fakat kendini tanrıya yakın görmeye başlayan bir ölümlüdür; zamanla Med kültürünü benimseyip tiranlaşır. Yalazı, Ksenophon'un kurguladığı imgenin Büyük İskender ve Roma hükümdarları için bir meşruiyet örneği olarak yaşamayı sürdürdüğünü ileri sürer.",
   "kesinlik": "tartismali",
   "kaynak": "Esra Yalazı, 'Ksenophon'un Kyros'un Eğitimi Eserinde Tanrı-Kral Paradigması', Archivum Anatolicum 14/1 (2020), 131-159",
-  "ic_not": "Özet, giriş, Herodotos karşılaştırması ve sonuç okundu.",
+  "ic_not": "Özet, giriş, Herodotos karşılaştırması ve sonuç okundu. Denetim 23.12: Sayfa: PDF s. 1, 3-4, 10-11.",
   "yayin_adayi": true
  },
  {
@@ -488,7 +488,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Muâviye b. Ebî Süfyân, İslam öncesi Mekke'nin önderlerinden Ebû Süfyân'ın oğludur. İlk iç savaşta Hz. Ali'ye karşı çıktı ve 657'de Sıffîn'de onunla savaştı. Ali'nin öldürülmesinden sonra Hz. Hasan, ordusundaki sorunları bildiği için hilâfeti ona devretti; Muâviye'nin halife olduğu 661 yılı 'cemaat yılı' diye adlandırıldı. Hayattayken oğlu Yezîd'i veliaht tayin etmesi, hilâfetinin en çok tartışılan adımlarından biri oldu. 680'de öldü. Kaynaklar onu aynı zamanda hilm (yumuşak huyluluk), cömertlik ve siyasi deha ile de anar. Adı, İslam düşünce tarihinde üzerinde en çok tartışılan isimlerdendir.",
   "kesinlik": "kesin",
   "kaynak": "Muhyettin İğde, 'Bir Şahıs İki Portre: Mutezile ve Hanbelilere Göre Muâviye b. Ebî Süfyân', Gaziantep University Journal of Social Sciences 22/2 (2023), 393-413",
-  "ic_not": "Makalenin giriş, Hanbeli/Mutezile ve sonuç bölümlerinden parçalar okundu; biyografi ayrıntıları sınırlı.",
+  "ic_not": "Makalenin giriş, Hanbeli/Mutezile ve sonuç bölümlerinden parçalar okundu; biyografi ayrıntıları sınırlı. Denetim 23.12: Sayfa: PDF s. 1, 4, 7, 10-11.",
   "yayin_adayi": true
  },
  {
@@ -503,7 +503,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Muâviye için aynı kaynaklardan birbirine neredeyse tamamen zıt portreler çıkarıldı. Ehl-i Hadis ve Hanbelî yazarlar onu Peygamber'in akrabası, vahiy kâtibi, hilim sahibi ve cömert bir yönetici olarak yüceltti; hatta onu cennetle müjdeleyen rivayetler aktardı. Mutezile yazarları, Haricîler ve Şiîler ise sert biçimde eleştirdi: Câhiz taraftarlarının saydığı erdemleri sorguladı, kimileri onu hilâfeti zorbalıkla ele geçirmiş saydı ve 'cemaat yılı' adlandırmasını reddetti. Muhyettin İğde, iki tarafın portresinin de kendi sosyal ve siyasi şartlarından etkilendiğini; Muâviye örneğinin ideolojik tarih yazımını gösterdiğini savunur.",
   "kesinlik": "tartismali",
   "kaynak": "Muhyettin İğde, 'Bir Şahıs İki Portre: Mutezile ve Hanbelilere Göre Muâviye b. Ebî Süfyân', Gaziantep University Journal of Social Sciences 22/2 (2023), 393-413",
-  "ic_not": "Rivayetler ve mezhep görüşleri İğde'nin aktarımıyladır; birincil kaynaklar okunmadı.",
+  "ic_not": "Rivayetler ve mezhep görüşleri İğde'nin aktarımıyladır; birincil kaynaklar okunmadı. Denetim 23.12: Sayfa: PDF s. 1, 6-11, 17.",
   "yayin_adayi": true
  },
  {
@@ -535,7 +535,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Tarihçi Fatih Erkoçoğlu, Abdülmelik'i Emevîlerin en büyük idarecilerinden biri sayar ve yaptığı reformlarla devletin bir imparatorluğa dönüşmesinde büyük rol oynadığını belirtir. Bu değerlendirmenin merkezinde para vardır: yeni sikkeler yalnız iktisadi bir araç değildi, halifenin iç ve dış düşmanlarına karşı dinî ve siyasi propaganda aracıydı. İlk yeni dinarlarda halifenin elinde kılıçla ayakta tasviri bulunurken, sonunda resim tamamen kaldırılıp tevhid ve risalet cümleleri basıldı. Erkoçoğlu bu adımı Bizans'ın para tekeline meydan okuma ve parasal birliği kurma olarak yorumlar.",
   "kesinlik": "kesin",
   "kaynak": "Fatih Erkoçoğlu, 'Abdülmelik b. Mervân'ın Para Reformu', İSTEM 8 (2006), 171-186",
-  "ic_not": "Yorum tek modern tarihçiye aittir; kartta adıyla verildi.",
+  "ic_not": "Yorum tek modern tarihçiye aittir; kartta adıyla verildi. Denetim 23.12: Sayfa: PDF s. 1, 12-13.",
   "yayin_adayi": true
  },
  {
@@ -625,7 +625,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Emevîlerin hilâfeti saltanata çevirdiği anlatısı içinde Ömer b. Abdülazîz ayrık bir yere konur: kısa yönetimine karşın 'Râşid halifelerin beşincisi' diye anılır. Hakkında menkıbeler de oluştu: bir rivayette yanında görülen yaşlı adamın Hızır olduğunu söyler; bir başkasında ölümüne yerin ve göğün kırk yıl ağlayacağının Tevrat'ta yazılı olduğu ileri sürülür. Ölümü için de, mallarını yitirmekten korkan Ümeyye ailesinin onu zehirlediği anlatılır. Mücahit Yüksel onu baskı yerine dinleme ve diyalog yolunu seçen, Emevî tarihinde bütün tebaasının biatini alan tek idareci olarak değerlendirir.",
   "kesinlik": "tartismali",
   "kaynak": "Mücahit Yüksel, 'Siyasî Despotizmden Uzak Müsamahakâr Bir Emevî İdarecisi Profili: Ömer b. Abdülazîz', Van İlahiyat Dergisi 8/12 (2020), 27-48",
-  "ic_not": "Menkıbe ve zehirlenme anlatıları makalenin klasik kaynaklardan aktarımıdır; olgu sayılmaz.",
+  "ic_not": "Menkıbe ve zehirlenme anlatıları makalenin klasik kaynaklardan aktarımıdır; olgu sayılmaz. Denetim 23.12: Sayfa: dergi sayısı PDF s. 36-46 (makale 27-48. sayfalar).",
   "yayin_adayi": true
  },
  {
