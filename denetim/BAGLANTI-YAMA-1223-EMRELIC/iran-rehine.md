@@ -16,8 +16,8 @@ dolanılmadı). Hangisinin TDV'yi doğru aktardığı **ölçülmedi**.
 
 | # | Kaynak | Ne diyor | Nasıl okundu |
 |---|---|---|---|
-| 1 | U.S. Department of State, Office of the Historian, "A Guide to the United States' History of Recognition ... : Iran", https://history.state.gov/countries/iran | "The United States severed diplomatic relations with Iran on April 7, 1980." | Resmî tarih dairesi sayfası. Araç modelinin verdiği alıntı; ham metin ayrıca görülmedi. |
-| 2 | *FRUS 1977-1980*, c. XI/1, belge 246 (editör notu), s. 666-667, https://history.state.gov/historicaldocuments/frus1977-80v11p1/d246 | Carter 7 Nisan'da ABD'nin ilişkileri kestiğini açıkladı; İranlı diplomatların hemen ayrılması istendi. | Araç **özeti**; tek başına sayılmaz. |
+| 1 | U.S. Department of State, Office of the Historian, "A Guide to the United States' History of Recognition ... : Iran", https://history.state.gov/countries/iran | "The United States severed diplomatic relations with Iran on April 7, 1980." | Resmî tarih dairesi sayfası. **Sayfa metni okundu** (koordinatör oturumu, 23.12). |
+| 2 | *FRUS 1977-1980*, c. XI/1, belge 246 (editör notu), s. 666-667, https://history.state.gov/historicaldocuments/frus1977-80v11p1/d246 | Carter 7 Nisan'da ABD'nin ilişkileri kestiğini açıkladı; İranlı diplomatların hemen ayrılması istendi. | **Belge metni okundu** (koordinatör oturumu, 23.12). |
 | 3 | Macide Başlamışlı, "Amerikan Arşiv Belgelerinde İran Rehine Krizi ve ABD'nin Kriz Sürecindeki Politikası", *KSÜ Sosyal Bilimler Dergisi* 22(3), 2025, s. 1499-1529; ilgili yer PDF s. 23 (dergi s. 1521, hesapla), https://dergipark.org.tr/tr/download/article-file/4542557 | "7 Nisan'da Başkan Carter İran ile tüm diplomatik ilişkileri kesme kararı aldı" ve "ABD'nin İran ile diplomatik ilişkilerini kestiğini açıkladı" (saat 15.10, Beyaz Saray). | **Asıl metin okundu** (PDF metni çıkarıldı). Dayanağı ABD arşiv yayını. TR Dizin durumu ölçülmedi. |
 | 4 | Humeynî'nin 19 Ferverdin 1359 (8 Nisan 1980) mesajı, *Taadol* gazetesi aktarımı, haber 119501 | "Carter ömründe mazlumun hayrına bir iş yaptıysa o da İran'la bu ilişki kesmedir" (özgün: «همین قطع رابطه با ایران است»). Kesen taraf İran tarafının ağzından da Carter. | Gazete sayfası, araç modelinin verdiği alıntı. Akademik değil; *Sahîfe-i İmâm* neşri okunmadı. |
 
@@ -38,6 +38,8 @@ Okunamayan / sayılmayan:
 - `m-039371`'deki yön **yanlış**. Kartın yönü **doğru**.
 - Kayıt: ikinci dayanak köken bakımından tam bağımsız değil (yukarıda). Yön konusunda karşı
   tanıklık bulunmadığından hüküm değişmiyor.
+
+MACAIR 23 (genel koordinatör, 23.12): history.state.gov belgesi ikinci dayanak olarak kabul edildi.
 
 ## Öneri (uygulanmadı)
 
