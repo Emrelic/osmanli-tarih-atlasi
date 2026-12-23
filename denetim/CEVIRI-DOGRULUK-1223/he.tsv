@@ -1,0 +1,87 @@
+# dil=he kayit=15425 (arayuz 2276, devlet 2319, olay_b 5415, olay_d 5415) bayat_atlanan=0 yetim=0 bayrakli_kayit=74 oran=0.48% yuksek=31 orta=28 dusuk=26 sure=3.5s | yil_kaybi=25 sayi_kaybi=24 cevrilmemis=17 yabanci_betik=11 cok_kisa=3 betik_uyumsuz=2 yil_degisimi=2 tekrar_kelime=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+📖 Kaynak: TDV İslâm Ansiklopedisi	arayuz	betik_uyumsuz	yuksek	📖 Kaynak: TDV İslâm Ansiklopedisi	📖 מקור: TDV İslâm Ansiklopedisi
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
+OLAYLAR_EK10:1420-01-01:0#d	olay_d	tekrar_kelime	yuksek	Fetret devri kapandıktan sonra Çelebi Mehmed'in Tuna hattını düzene sokma hamlesi 1420'de 	ג ורג ו x5 | לאחר סיום תקופת הפטרה נשא פרי ב-1420 מהלך צ'לבי מהמד להסדיר את קו הדנובה. מבצ
+OLAYLAR_2S_0918:1903-01-01:0#d	olay_d	yil_kaybi	yuksek	Fransız Kongo'sunun kuzey seferleri, 1900'lerin başında Bambari, Batangafo, Bossangoa ve B	eksik: 1900 | מסעות הצפון של קונגו הצרפתית שלטו בראשית המאה ה-20 למעשה באזור הפנים של אובנ
+OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU:-0999-01-01:0#d	olay_d	yil_kaybi	yuksek	Bayard'ın 1960'larda kazdığı KD Tayland Tunç Çağı mezarlığı; Higham vd. 2015 yeniden tarih	eksik: 1960 | בית קברות מתקופת הברונזה בצפון-מזרח תאילנד שנחפר בידי בייארד בשנות ה-60; בתי
+OLAYLAR_CINHINDI1115B:1707-01-01:0#d	olay_d	yil_kaybi	yuksek	1700'de Sai-Ong-Hué Vietnam desteğiyle Vientiane'yi alıp kral oldu; Souligna-Vongsa'nın to	eksik: 6000 | ב-1700 כבש סאי-אונג-הואה בסיוע וייטנאמי את וינטיאן והפך למלך; נכדי סוליניה-ו
+OLAYLAR_DUNYA_AVRUPA_MO:-0505-01-01:0#d	olay_d	yil_kaybi	yuksek	Atina'nın Peloponnes–Khalkis–Boiotia ittifakına karşı zaferi; Khalkis toprağına 4000 kleru	eksik: 4000 | ניצחון אתונה על ברית פלופונסוס-חלקיס-בואוטיה; בשטח חלקיס יושבו 4,000 קלרוכים
+OLAYLAR_EK14:1547-01-01:0#d	olay_d	yil_kaybi	yuksek	Üsküdar İskele Meydanı'ndaki külliyenin inşaatı 1540'ların ilk yıllarında başlayıp 1547'de	eksik: 1540 | בניית המתחם בכיכר האיסקלה באוסקודר החלה בראשית שנות הארבעים של המאה ה-16 והו
+OLAYLAR_EK5:1352-01-01:0#d	olay_d	yil_kaybi	yuksek	Venedik-Ceneviz savaşı sırasında Cenevizliler'le anlaşan Orhan Gazi, Şubat 1352'deki Boğaz	eksik: 1000 | אורחאן גאזי, שהגיע להסכם עם הגנואזים בעת מלחמת ונציה-גנואה, שלח לאחר קרב המצ
+OLAYLAR_EK5:1454-07-14:0#d	olay_d	yil_kaybi	yuksek	Haziran 1454'te Fâtih Sultan Mehmed ile anlaşan Kırım Hanı Hacı Giray, 7000 atlısıyla Kefe	eksik: 7000 | ביוני 1454 צר חאג'י גיראי, חאן קרים, שהגיע להסכם עם מהמד הכובש, על קפה מהיבש
+OLAYLAR_EK6:1427-06-01:0#d	olay_d	yil_kaybi	yuksek	Bayram Bey'in Ordu çevresinde kurduğu, oğlu Hacı Emîr'in 1350'lerde genişlettiği Türkmen b	eksik: 1350 | הבייליק התורכמני שהקים בייראם ביי סביב אורדו ושבנו חאג'י אמיר הרחיב אותו בשנ
+OLAYLAR_EK7:1387-01-01:0#d	olay_d	yil_kaybi	yuksek	TDV İslâm Ansiklopedisi'nin Timur maddesine göre 1380'lerin başından itibaren Serbedârîler	eksik: 1380 | לפי סעיף ״תימור״ באנציקלופדיית TDV לאסלאם חיסל תימור מראשית שנות ה-80 של המא
+OLAYLAR_EK7:1600-06-01:0#b	olay_b	yil_kaybi	yuksek	1570'lerde başlayan tâun salgını İstanbul'u etkilemeyi sürdürüyordu	eksik: 1570 | מגפת הדבר שהחלה בשנות ה-70 של המאה ה-16 המשיכה להשפיע על איסטנבול
+OLAYLAR_EK7:1600-06-01:0#d	olay_d	yil_kaybi	yuksek	TDV İslâm Ansiklopedisi'ndeki tâun maddesine göre 1570'lerde başlayan salgın XVII. yüzyılı	eksik: 1570 | לפי סעיף הדבר באנציקלופדיית TDV לאסלאם המשיכה המגפה שהחלה בשנות ה-70 של המאה
+OLAYLAR_EK:1383-09-19:0#d	olay_d	yil_kaybi	yuksek	Doğu Makedonya'nın anahtarı Serez alındı; Selanik kuşatma çemberine girdi. Sofya-Serez ara	eksik: 1370 | סרס, מפתח מקדוניה המזרחית, נכבשה; סלוניקי נכנסה למעגל המצור. קו קיוסטנדיל-פט
+OLAYLAR_EK:1468-01-01:0#d	olay_d	yil_kaybi	yuksek	Karamanoğulları'nın merkez toprakları kesin olarak katıldı; iç çekişmeler 1470'lere dek sü	eksik: 1470 | אדמות המרכז של בית קרמאנוגלו צורפו סופית; המאבקים הפנימיים נמשכו עד שנות ה-7
+OLAYLAR_LAB19_2S_P4:1833-07-28:0#d	olay_d	yil_kaybi	yuksek	Vehrân'daki Fransız garnizonundan yardım isteyen Hadarî kesimle Kuloğlu (Kergalî) kesim ar	eksik: 3000 | המחלוקת בין הפלג העירוני (חדרי), שביקש עזרה מחיל המצב הצרפתי בוהראן, לבין פל
+OLAYLAR_MOGOLISTAN1115B:1635-07-11:0#d	olay_d	yil_kaybi	yuksek	Ligdan Han'ın 1634'te ölmesinden sonra Dorgon, Yolo, Hooge ve Sahaliyan on bin atlıyla Lig	eksik: 1500 | לאחר מות לגדן ח'אן ב-1634 נשלחו דורגון, יולו, הוגה וסהליאן בעשרת אלפים פרשים
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1048-06-16:0#d	olay_d	yil_kaybi	yuksek	Çağrı Bey'in oğlu Kavurd Bey, 5-6000 atlıyla Kirman'ın kuzeyine girip merkez Berdesîr'i ku	eksik: 6000 | כאשר בנו של צ'אגרי בק, קאוורד בק, נכנס בראש 5,000-6,000 פרשים לצפון כרמן והט
+dahomey-benin	devlet	yil_kaybi	yuksek	Dahomey Cumhuriyeti (1975-11-30'dan Benin)	eksik: 1975 | הרפובליקה של דהומיי (מ-30.11.1975 בנין)
+eritre	devlet	yil_kaybi	yuksek	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	eksik: 1991 | מדינת אריתריאה (בפועל 24.05.1991; הכרזה רשמית 24 במאי 1993)
+gana	devlet	yil_kaybi	yuksek	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 1960 | גאנה (דומיניון; רפובליקה ב-01.07.1960)
+gine-bissau	devlet	yil_kaybi	yuksek	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	eksik: 1973,1974 | גינאה-ביסאו (הכרזת PAIGC 24.09.1973; הכרה פורטוגזית 10.09.1974)
+kongo-brazzaville	devlet	yil_kaybi	yuksek	Kongo Cumhuriyeti (1969-12-31'den Halk Cumhuriyeti)	eksik: 1969 | הרפובליקה של הקונגו (מ-31.12.1969 רפובליקה עממית)
+kongo-kinsasa	devlet	yil_kaybi	yuksek	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	eksik: 1971,1997 | קונגו (לאופולדוויל) ← זאיר (27.10.1971) ← הרפובליקה הדמוקרטית של קונגו 
+nijerya	devlet	yil_kaybi	yuksek	Nijerya Federasyonu (Cumhuriyet 1963-10-01)	eksik: 1963 | הפדרציה של ניגריה (רפובליקה 01.10.1963)
+rodezya-udi	devlet	yil_kaybi	yuksek	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	eksik: 1970 | רודזיה (מדינת ההכרזה היחידנית; רפובליקה מ-02.03.1970)
+yukari-volta-burkina	devlet	yil_kaybi	yuksek	Yukarı Volta (1984-08-04'ten Burkina Faso)	eksik: 1984 | וולטה העילית (מ-04.08.1984 בורקינה פאסו)
+Kontrol ediliyor…	arayuz	cok_kisa	orta	Kontrol ediliyor…	בודק…
+Makineli tüfek	arayuz	cok_kisa	orta	Makineli tüfek	מקלע
+Salgın hastalık	arayuz	cok_kisa	orta	Salgın hastalık	מגפה
+OLAYLAR_ANTIK_MISIR_NUBYA:-0924-01-01:0#d	olay_d	sayi_kaybi	orta	Şoşenk'in Kenan seferi, Kral Rehoboam'ın 5. yılında Kudüs'ten haraç aldığını bildiren Tevr	eksik: 14,25 | מסע שישק לכנען תואם את הסיפור המקראי שלפיו קיבל מירושלים מס בשנה החמישית של
+OLAYLAR_DIN_MUSA_1120:-0596-01-01:0#d	olay_d	sayi_kaybi	orta	Babil Kroniği (ABC 5), Nebukadnezar'ın 7. yılında Akkad kralının Hatti ülkesine yürüyüp 'Y	eksik: 24,52 | כרוניקת בבל (ABC 5) כותבת שבשנה השביעית לנבוכדנצר צעד מלך אכד לארץ חתי, הטי
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	sayi_kaybi	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	eksik: 10,12 | ביום 戊寅 של החודש העשירי הושלכו יואה פיי וג'אנג שיאן לכלא דאלי ונחקרו; ביום 
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0935-12-10:0#d	olay_d	sayi_kaybi	orta	Silla kralı Kim Bu (Gyeongsun), 935'in 10. ayında Goryeo'ya başvurduktan sonra 11. ayda ba	eksik: 10,11 | מלך סילה קים בו (גיונגסון), לאחר שפנה ב-935 בחודש העשירי אל גוריאו, עזב בחו
+dahomey-benin	devlet	sayi_kaybi	orta	Dahomey Cumhuriyeti (1975-11-30'dan Benin)	eksik: 11,30 | הרפובליקה של דהומיי (מ-30.11.1975 בנין)
+gana	devlet	sayi_kaybi	orta	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 01,07 | גאנה (דומיניון; רפובליקה ב-01.07.1960)
+gine-bissau	devlet	sayi_kaybi	orta	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	eksik: 09,10,24 | גינאה-ביסאו (הכרזת PAIGC 24.09.1973; הכרה פורטוגזית 10.09.1974)
+kongo-brazzaville	devlet	sayi_kaybi	orta	Kongo Cumhuriyeti (1969-12-31'den Halk Cumhuriyeti)	eksik: 12,31 | הרפובליקה של הקונגו (מ-31.12.1969 רפובליקה עממית)
+kongo-kinsasa	devlet	sayi_kaybi	orta	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	eksik: 05,10,17,27 | קונגו (לאופולדוויל) ← זאיר (27.10.1971) ← הרפובליקה הדמוקרטית של קונג
+nijerya	devlet	sayi_kaybi	orta	Nijerya Federasyonu (Cumhuriyet 1963-10-01)	eksik: 01,10 | הפדרציה של ניגריה (רפובליקה 01.10.1963)
+rodezya-udi	devlet	sayi_kaybi	orta	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	eksik: 02,03 | רודזיה (מדינת ההכרזה היחידנית; רפובליקה מ-02.03.1970)
+yukari-volta-burkina	devlet	sayi_kaybi	orta	Yukarı Volta (1984-08-04'ten Burkina Faso)	eksik: 04,08 | וולטה העילית (מ-04.08.1984 בורקינה פאסו)
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # בינואר # (יוליאני; 居攝三年/初始元年 החודש ה-# 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # ביולי # (עיקר TDV; ESBE «Брянская флотилия» # ביולי לפי הלוח הישן = # ביולי —
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | ספטמבר # (TDV; ESBE «Хотин» אומר #)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | שלושה ימים לאחר נפילת טונגגואן (甲午) פרסם שואנזונג צו 'אני יוצא בעצמי למסע'; למחרת 
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | מות הזנפו של טיבט אירע בשנה השנייה של הויצ'אנג (842); בחודש השנים-עשר דיווחו שגריר
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | ביום 戊寅 של החודש העשירי הושלכו יואה פיי וג'אנג שיאן לכלא דאלי ונחקרו; ביום 癸巳 של ה
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | ממלכת דה צ'אנגהה (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | דה טיאנשינג (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | דה יינינג (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | משטר וופינג בהונאן (武平軍; וואנג קוי – ג'ואו שינגפנג)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | משטר צבא ווי-וו (威武軍; לי רנגדה, פוג'ואו)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | חתושילי הראשון (כ-1650-1620) חצה את הטאורוס ויצא למסע בצפון סוריה; אלאלח נחר
+OLAYLAR_P0068:1763-01-01:0#d	olay_d	yil_degisimi	orta	Belgrad Antlaşması'nın (1739) tarafsız bıraktığı Kabartay'da Osmanlı ve Rus taraftarı pren	fazla: 1774 | בקברטיי, שהסכם בלגרד (1739) הותירהּ ניטרלית, החלה התמודדות בין נסיכים תומכי 
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+olay ek-madde	arayuz	cevrilmemis	dusuk	olay ek-madde	olay ek-madde
+olay k-	arayuz	cevrilmemis	dusuk	olay k-	olay k-
+olay odak-madde	arayuz	cevrilmemis	dusuk	olay odak-madde	olay odak-madde
+olay var">	arayuz	cevrilmemis	dusuk	olay var">	olay var">
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+🧠 Opus	arayuz	cevrilmemis	dusuk	🧠 Opus	🧠 Opus
+OLAYLAR_ANTIK_MISIR_NUBYA:-0670-01-01:0#d	olay_d	sayi_kaybi	dusuk	Asur kralı Asarhaddon 10. yılında Mısır'a yürüdü; Asur ordusu Mısır'da büyük bir kıyım yap	eksik: 10 | מלך אשור אסרחדון צעד בשנתו העשירית למצרים; צבא אשור ערך טבח גדול במצרים, ומלך 
+OLAYLAR_ANTIK_YAKIN_DOGU:-0585-01-01:0#d	olay_d	sayi_kaybi	dusuk	Josephus'a (Apion'a Karşı 1.156) göre Nabukadnezar Kral Ithobaal zamanında Sur'u on üç yıl	eksik: 1156 | לפי יוסף בן מתתיהו (נגד אפיון א', 156) הקיף נבוכדנצר את צור בימי המלך איתובע
+OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0620-04-19:0#d	olay_d	sayi_kaybi	dusuk	Hz. Muhammed'in eşi ve ilk destekçisi Hatice, nübüvvetin 10. yılında vefat etti; yaklaşık 	eksik: 10 | ח'דיג'ה, אשת הנביא מוחמד ותומכתו הראשונה, נפטרה בשנה העשירית לנבואה; כאשר איבד
+OLAYLAR_DUNYA_AVRUPA_MO:-0545-01-01:1#d	olay_d	sayi_kaybi	dusuk	300'er seçilmiş savaşçı çarpıştı; Sparta Thyreatis'i elde etti.	eksik: 300 | שלוש מאות לוחמים נבחרים מכל צד נלחמו; ספרטה השיגה את תירטיס.
+OLAYLAR_EK5:1559-05-30:0#d	olay_d	sayi_kaybi	dusuk	Taht mücadelesine giren Şehzade Bayezid yaklaşık 30.000 kişilik kuvvetiyle Konya önlerine 	eksik: 30000 | הנסיך בייזיד, שנכנס למאבק הכס, הגיע בכוח של כשלושים אלף איש מול קוניה והובס
+OLAYLAR_EK:1453-04-22:0#d	olay_d	sayi_kaybi	dusuk	Zincirle kapatılan Haliç'e giremeyen donanmadan yaklaşık 70 gemi, yağlı kızaklarla Galata 	eksik: 70 | כשבעים ספינות מהצי שלא יכול היה להיכנס לקרן הזהב הסגורה בשרשרת נגררו על מסלולי
+OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | הסופר האנדלוסי אבן ג'ובייר יצא מגרנדה בכוונת חג', והפליג מטריפה ומסאוטה באוניי
+OLAYLAR_GEZGINLER:1672-01-01:0#d	olay_d	sayi_kaybi	dusuk	Mekke ve Medine'de haccı tamamladı, ardından Mısır, Sudan ve Habeşistan'a yöneldi. Seyahat	eksik: 10 | השלים את החג' במכה ובמדינה ולאחר מכן פנה למצרים, לסודאן ולחבש. הכרך העשירי של 
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0640-09-19:0#d	olay_d	sayi_kaybi	dusuk	Jiaohe yolu başkomutanı Hou Junji Gaochang'ı (Turfan) ele geçirdi ve Tang burada Xizhou ey	eksik: 12 | מפקד דרך ג'יאוהה הואו ג'ונג'י כבש את גאוצ'אנג (טורפן), וטאנג הקימה בה את פרובי
+OLAYLAR_ORTACAG_CIN:0821-01-01:0#d	olay_d	sayi_kaybi	dusuk	Tibet 9. ayda barış isteyince Tang sarayı antlaşmanın atalar tapınağında ilan edilmesini g	eksik: 10 | כשטיבט ביקשה שלום בחודש התשיעי, מצאה חצר טאנג שאין צורך להכריז על ההסכם במקדש 
+OLAYLAR_ORTACAG_CIN:0947-02-24:0#d	olay_d	sayi_kaybi	dusuk	Zhang Yanze'nin öncü kuvvetiyle Kaifeng'e girilmesinden sonra Khitan hükümdarı 2. ayın ilk	eksik: 10 | לאחר כניסת הכוח החלוץ של ג'אנג יאנזה לקאיפנג, ערך שליט הקיטאן ביום הראשון של ה
+OLAYLAR_P0068:1763-01-01:0#d	olay_d	sayi_kaybi	dusuk	Belgrad Antlaşması'nın (1739) tarafsız bıraktığı Kabartay'da Osmanlı ve Rus taraftarı pren	eksik: 74 | בקברטיי, שהסכם בלגרד (1739) הותירהּ ניטרלית, החלה התמודדות בין נסיכים תומכי הע
