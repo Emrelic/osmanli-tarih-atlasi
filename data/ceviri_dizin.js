@@ -131,6 +131,11 @@ window.CEVIRI_DIZIN = {
    "kod": "sr",
    "ad": "Српски",
    "gizli": true
+  },
+  {
+   "kod": "uz",
+   "ad": "Oʻzbekcha",
+   "gizli": true
   }
  ],
  "dosyalar": {
@@ -1466,6 +1471,40 @@ window.CEVIRI_DIZIN = {
    [
     "ceviri_sr_olay_09.js",
     "10531c56"
+   ]
+  ],
+  "uz": [
+   [
+    "ceviri_uz_arayuz.js",
+    "fff87ecd"
+   ],
+   [
+    "ceviri_uz_devlet.js",
+    "d6f14a0c"
+   ],
+   [
+    "ceviri_uz_olay_01.js",
+    "8f1909fb"
+   ],
+   [
+    "ceviri_uz_olay_02.js",
+    "c36e81a3"
+   ],
+   [
+    "ceviri_uz_olay_03.js",
+    "74d04613"
+   ],
+   [
+    "ceviri_uz_olay_04.js",
+    "1fd0af9f"
+   ],
+   [
+    "ceviri_uz_olay_05.js",
+    "536a88af"
+   ],
+   [
+    "ceviri_uz_olay_06.js",
+    "912794b9"
    ]
   ]
  }
