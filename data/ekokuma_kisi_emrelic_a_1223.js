@@ -1805,5 +1805,131 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana, \"COSTANTINO VII, Porfirogenito\": https://www.treccani.it/enciclopedia/costantino-vii-porfirogenito-imperatore-d-oriente_(Enciclopedia-Italiana)/",
   "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde tahta geçişi 912 verir; kronoloji 913 (Aleksandros'un ölümü): iki farklı olay, metinde yıl yazılmadı.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-romanos-i-lekapenos",
+  "baslik": "I. Romanos Lekapenos kimdir?",
+  "olay": [
+   "0920-01-01|I. Romanos Lekapenos ortak imparator oldu"
+  ],
+  "kisa": "I. Romanos Lekapenos, genç VII. Konstantinos'un kayınpederi olarak iktidarı ele alan ve 944'te oğullarınca devrilen imparatordur.",
+  "metin": "Ermeni kökenli, alçakgönüllü bir aileden gelen Romanos VI. Leon döneminde orduda yükseldi. Çocuk imparatorun naiplik kavgasında öne geçti; kızı Helena'yı VII. Konstantinos ile evlendirdi, imparatoriçe Zoe'yi uzaklaştırdı ve 17 Aralık 919'da ortak imparator oldu. Eşini ve oğullarını taçlandırdı, oğlu Theophylaktos'u patrik yaptırdı. Bulgar çarı Simeon'u 924'te ateşkese razı etti, sonra Petro ile barış kurdu. General Ioannes Kurkuas ile Araplara karşı saldırıya geçti; Melitene geri alındı. Aralık 944'te oğulları onu tahttan indirdi; dört yıl sonra sürgün yerinde öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ROMANO I Lecapeno\": https://www.treccani.it/enciclopedia/romano-i-lecapeno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Ortak taç: madde 17 Aralık 919, kronoloji maddesi 0920-01-01: çelişki, kronoloji değiştirilmedi. Mevcut data/ kişi kaydı yok; kayıt açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-romanos-i-lekapenos",
+  "baslik": "I. Romanos Lekapenos nasıl hatırlandı?",
+  "olay": [
+   "0920-01-01|I. Romanos Lekapenos ortak imparator oldu"
+  ],
+  "kisa": "İktidarı hile ve zorla ele geçiren, meşru imparatoru gölgede bırakan biri sayılır; yine de yönetimi devlete yararlı bulunur.",
+  "metin": "Treccani maddesi Romanos'un naiplik kavgasında kimi zaman hileyle, kimi zaman zorla tacı ele geçirdiğini, meşru hükümdarın önüne geçtiğini ve hanedanın yerini almaya çalıştığını yazar. Aynı madde bununla birlikte yönetiminin kuşkusuz devlete yararlı olduğunu vurgular: Simeon'un İstanbul'a dek ilerlediği Balkanlar'da tehlikeyi diplomasiyle savuşturdu; Asya'da ise imparatorluk onun ve Ioannes Kurkuas'ın yönetiminde üç yüzyıllık savunmadan sonra başarıyla saldırıya geçti ve dönem sonunda sınır, başlangıçtakinden çok farklıydı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ROMANO I Lecapeno\": https://www.treccani.it/enciclopedia/romano-i-lecapeno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Ortak taç: madde 17 Aralık 919, kronoloji maddesi 0920-01-01: çelişki, kronoloji değiştirilmedi. Mevcut data/ kişi kaydı yok; kayıt açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-romanos-iv-diogenes",
+  "baslik": "IV. Romanos Diogenes kimdir?",
+  "olay": [
+   "1071-08-26|Malazgirt Savaşı: Alparslan Bizans ordusunu yendi, IV. Romanos esir düştü"
+  ],
+  "kisa": "IV. Romanos Diogenes, Selçuklulara karşı art arda sefer yapan ve Malazgirt'te esir düşen Bizans imparatorudur.",
+  "metin": "Komutan Romanos Diogenes 1067'de bir komplodan yargılanıp ölüme mahkûm edildi; dul imparatoriçe Eudokia onu bağışlayıp general yaptı ve evlendi, böylece imparator ilan edildi. Disiplinsiz ve karışık bir orduyla, başta Doukas ailesi olmak üzere içerideki düşmanlara rağmen 1068'den itibaren Selçuklulara karşı sefere çıktı ve Melitene'yi kurtardı. 1071'de Manzikert'i geri aldı; Alparslan ile yapılan savaşta Andronikos Doukas'ın geri çekilmesiyle ordu bozuldu ve yaralı imparator esir düştü. Serbest bırakıldığında tahtı elinden alınmıştı; teslim oldu, gözlerine mil çekildi ve bundan öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ROMANO IV Diogene\": https://www.treccani.it/enciclopedia/romano-iv-diogene-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Doukas'ın ihaneti Bizans anlatısına dayanan yaygın yorumdur; bu tur birincil kaynak açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-romanos-iv-diogenes",
+  "baslik": "IV. Romanos Diogenes nasıl hatırlandı?",
+  "olay": [
+   "1071-08-26|Malazgirt Savaşı: Alparslan Bizans ordusunu yendi, IV. Romanos esir düştü"
+  ],
+  "kisa": "Değerli bir asker ve Malazgirt'te kahramanca dövüşen, içerideki rakiplerince ihanete uğrayan hükümdar olarak anlatılır.",
+  "metin": "Treccani maddesi IV. Romanos'u büyük cesaret sahibi ve usta bir stratejist, her şeyden önce savaşçı bir hükümdar olarak niteler; kısa saltanatında neredeyse hep seferdeydi. Maddeye göre Selçukluların imparatorluk için en büyük tehlike olduğunu iyi sezmişti. Malazgirt'te ise Andronikos Doukas'ın hainlik niyetiyle imparatorun yenildiği haberini yayıp birliklerine geri çekilme emri vermesi paniğe yol açtı; kahraman gibi savaşan Romanos yaralı olarak esir düştü. Alparslan ona büyük saygı gösterip imparatorluk için oldukça elverişli bir antlaşma yaptı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ROMANO IV Diogene\": https://www.treccani.it/enciclopedia/romano-iv-diogene-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Doukas'ın ihaneti Bizans anlatısına dayanan yaygın yorumdur; bu tur birincil kaynak açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-isaakios2-angelos",
+  "baslik": "II. Isaakios Angelos kimdir?",
+  "olay": [
+   "1185-09-12|II. Isaakios Angelos tahta çıktı"
+  ],
+  "kisa": "II. Isaakios, 1185 halk ayaklanmasıyla tahta çıkan, kardeşince devrilip 1203'te Haçlılarla kısa süre geri dönen imparatordur.",
+  "metin": "Isaakios 1155 dolaylarında doğdu ve Komnenos sarayında büyüdü. I. Andronikos tutuklatmak isteyince Ayasofya'ya sığındı, hoşnutsuzlar onu imparator ilan etti (1185). Selanik'i almış olan Normanlar komutanı Aleksios Branas tarafından yenildi. 1188 dolaylarında Bulgarlar ve Ulahlar ayrı bir devlet kurmak üzere ayaklandı; bunu bastıramadı. Üçüncü Haçlı Seferi'nde Friedrich Barbarossa'ya verdiği söze rağmen ona karşı çıktı ve geri çekilmek zorunda kaldı. 1195'te kardeşi III. Aleksios onu devirip kör ettirdi. 1203'te Haçlılarla geri döndü, 1204 başında yeniden devrildi.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ISACCO II Angelo\": https://www.treccani.it/enciclopedia/isacco-ii-angelo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde imzası okunmadı. Niketas Khoniates anlatısı bu tur açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-isaakios2-angelos",
+  "baslik": "II. Isaakios Angelos nasıl hatırlandı?",
+  "olay": [
+   "1185-09-12|II. Isaakios Angelos tahta çıktı"
+  ],
+  "kisa": "İyi yürekliliği ilk başta sevilmesini sağladı; tarihçi Cognasso'nun yazdığı maddede ise yeteneksizliğiyle anılır.",
+  "metin": "Treccani'deki maddeye göre Isaakios'un iyi yürekliliği ona genel bir sevgi kazandırdı, ancak siyasî yeteneğinin azlığı devletin çözülmesini hızlandırdı: serbest kalan aristokrasi yeniden devlete egemen oldu. Normanlara karşı kazanılan zaferden yararlanamadı, İtalyan deniz cumhuriyetleriyle ilişkileri düzeltse de bundan gereken kazancı sağlayamadı. Maddeye göre beceriksizliği Barbarossa'nın Haçlı seferi sırasında bütünüyle ortaya çıktı ve seferden sonra İstanbul'da ve orduda ayaklanmalara yol açtı; deposunu da kendi akrabaları gerçekleştirdi.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ISACCO II Angelo\": https://www.treccani.it/enciclopedia/isacco-ii-angelo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde imzası okunmadı. Niketas Khoniates anlatısı bu tur açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-theodoros1-laskaris",
+  "baslik": "I. Theodoros Laskaris kimdir?",
+  "olay": [
+   "1214-01-01|Theodoros Laskaris Trabzon Rum İmparatorluğu'nun batı topraklarının çoğunu ilhak etti"
+  ],
+  "kisa": "I. Theodoros Laskaris, İstanbul 1204'te Latinlere düşünce İznik İmparatorluğu'nu kuran hükümdardır.",
+  "metin": "III. Aleksios'un damadı olan Theodoros, Bulgarlara karşı ve İstanbul'un Haçlılarca kuşatılmasında komutan olarak sivrildi. 1204'te şehir düşünce Anadolu'ya geçip İznik'i Latinlere karşı Rum direnişinin merkezi yapmayı amaçladı; Epir ve Trabzon devletleri de aynı rolü istiyordu. 1205'te Latinlerin Bulgarlara yenilmesinden yararlandı, İznik'te seçtirdiği patriğe taç giydirtti. Selçuklu sultanı I. Keyhusrev'i Menderes kıyısında yendi; Latinlere yenilip toprak bıraktı, I. Keykâvus'a esir düşüp fidyeyle kurtuldu. 1222'de ölürken tahtı damadı Ioannes Vatatzes'e bıraktı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"TEODORO I Lascaris\": https://www.treccani.it/enciclopedia/teodoro-i-lascaris-imperatore-di-nicea_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Taç ve ölüm tarihleri kaynaklarda farklıdır (mevcut kayıt notu). Olay bağı 1214 maddesidir; madde bu ilhakı ayrıntılamaz, metne alınmadı. Değerlendirme kartı yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ioannes6-kantakuzenos",
+  "baslik": "VI. Ioannes Kantakuzenos kimdir?",
+  "olay": [
+   "1347-02-02|Kantakuzenos başkente girdi — iç savaş bitti"
+  ],
+  "kisa": "VI. Ioannes Kantakuzenos, iç savaşla tahtı paylaşan, 1354'te çekilen ve dönemin tarihini yazan Bizans imparatorudur.",
+  "metin": "Kantakuzenos 1292 dolaylarında doğdu; III. Andronikos'un iktidarı almasına yardım edip başkomutan (büyük domestikos) oldu. Andronikos ölünce naip Anna onu hainlikle suçlayıp görevden alınca 1341'de Dimetoka'da imparator ilan edildi. Altı yıllık iç savaşta Sırp kralı Duşan'dan ve Orhan Bey'den yardım aldı; Şubat 1347'de İstanbul'a girdi ve kızını V. Ioannes ile evlendirdi. İç savaş yeniden patladı. 1354'te oğlu Matthaios'u tahta ortak etti; V. Ioannes şehre girince çekilmek zorunda kalıp keşiş oldu. 1383'te Mora'da öldü ve geride 1320-1356 yıllarını anlatan bir tarih bıraktı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"GIOVANNI VI Cantacuzeno\": https://www.treccani.it/enciclopedia/giovanni-vi-cantacuzeno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Gelibolu yorumu 1933 dolayı ansiklopedinin yargısıdır. Çekilme yılı için mevcut kayıttaki hakemlik notuna bak (1354/1355).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ioannes6-kantakuzenos",
+  "baslik": "VI. Ioannes Kantakuzenos nasıl hatırlandı?",
+  "olay": [
+   "1347-02-02|Kantakuzenos başkente girdi — iç savaş bitti"
+  ],
+  "kisa": "Yetenekli ve iyi niyetli sayılsa da hırsı ve Türklerle ittifakı yüzünden imparatorluk için bir felaket diye yargılanır.",
+  "metin": "Treccani maddesine göre Kantakuzenos'ta ne iyi niyet, ne diplomatik incelik, ne de yönetim yeteneği eksikti; ama koşulların yazgısı, düşmanlarının inadı ve kendi hırsı onu imparatorluk için gerçek bir felakete çevirdi. Madde, Türklerin 1354'te Gelibolu'ya yerleşip Avrupa'ya ayak basmasını başlıca onun ittifakına ve ödünlerine bağlar. Kantakuzenos kendi tarihini \"öfkesiz ve taraf tutmadan\" yazdığını söyler; ansiklopedi ise eserin kendisini savunma eğilimi taşıdığını belirtir. Bu nedenle dönemi anlatan tanıklığı dikkatle okunmalıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"GIOVANNI VI Cantacuzeno\": https://www.treccani.it/enciclopedia/giovanni-vi-cantacuzeno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Gelibolu yorumu 1933 dolayı ansiklopedinin yargısıdır. Çekilme yılı için mevcut kayıttaki hakemlik notuna bak (1354/1355).",
+  "yayin_adayi": true
  }
 ];
