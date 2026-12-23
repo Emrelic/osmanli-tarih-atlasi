@@ -18,7 +18,11 @@ Yön: toprak-kazanc → devlet alanı ↑ (ya da taraflardan biri ↓) · toprak
   devlet __BOSLUK__ ise (toprak boşluğa düştü) taraflar KAYBEDENDİR: yönleri ters çevrilmez, "azalış" beklenir.
 Yakınlık: olay yeri `yer_kon` koordinatı; yoksa `odak_yer`/`yer` adı data/yerlesimler*.js + sehirler.js
   tablosundan koordinata çevrilir (bulunamazsa yakınlık "ölçülmedi" yazılır, hüküm yakınlığa bakmadan verilir).
-Girdi : data/devletler_harita.js (ÜRETİLMİŞ; yoksa önce `py arac/kodla.py coz-c data data/devletler_harita.js`).
+Osmanlı gövdesi devletler_harita.js'te değil, data/donemler.js petek sistemindedir (`o` gövdesi, kendi parça havuzu):
+  ardışık aynı gövdeli dönemler birleştirilir, penceredeki BÜTÜN Osmanlı sınırları gezilir (öteki devletlerde en
+  yakın sınır). 1920'den itibaren Osmanlı maddesine tbmm-turkiye gövdesi de aynı taraf olarak aday eklenir.
+Girdi : data/devletler_harita.js (ÜRETİLMİŞ; yoksa önce `py arac/kodla.py coz-c data data/devletler_harita.js`)
+        + data/donemler.js (yoksa `py arac/kodla.py coz-c data data/donemler.js donem`; yoksa Osmanlı ÖLÇÜLEMEZ).
 Çıktı : <cikti>/<grup>.tsv — anahtar, kimlik, gun, devlet, tur, beklenen, alan_farki_km2, kayma_gun,
         yakinlik_km, yer_kaynagi, hukum, not.  Damga: KOŞU ÖNCESİ (veri son koşu çıktısıdır).
 Kullanım:
@@ -208,6 +212,8 @@ def main():
     gerekli = set()
     for m in secili:
         gerekli.update(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
+    if "osmanli" in gerekli:
+        gerekli.add("tbmm-turkiye")       # 1920 sonrası: Osmanlı toprağı zincirlerde tbmm-turkiye'ye geçer
     ham = open(yol, encoding="utf-8").read()
     par, ph, dh = (E.blok(ham, "DEVLET_PARCALAR"), E.blok(ham, "DEVLET_PARCA_HALKA"), E.blok(ham, "DEVLET_HARITA"))
     del ham
@@ -215,6 +221,23 @@ def main():
     for s in dh:
         if s["id"] in gerekli:
             donemler[s["id"]] = sorted(s.get("dnm", []), key=lambda p: p["f"])
+    if "osmanli" in gerekli:
+        yo = os.path.join(a.veri, "donemler.js")
+        if os.path.exists(yo):
+            ho = open(yo, encoding="utf-8").read()
+            h2 = (E.blok(ho, "PARCALAR"), E.blok(ho, "PARCA_HALKA"))
+            dn = E.blok(ho, "DONEMLER")
+            del ho
+            osm = []
+            for d in sorted(dn, key=lambda p: p["f"]):
+                # DONEMLER sınırı herhangi bir gövde değişince açılır: Osmanlı gövdesi aynıysa dönemi birleştir
+                if osm and osm[-1]["g"] == d.get("o") and osm[-1]["t"] == d["f"]:
+                    osm[-1]["t"] = d["t"]
+                else:
+                    osm.append({"f": d["f"], "t": d["t"], "g": d.get("o"), "_h": h2})
+            donemler["osmanli"] = osm
+        else:
+            print("UYARI: %s yok; Osmanlı ölçülemez (önce: py arac/kodla.py coz-c data data/donemler.js donem)" % yo)
     onbellek = {}
 
     def govde(did, gun):
@@ -224,7 +247,8 @@ def main():
             if f_ is not None and t_ is not None and f_ <= gun < t_:
                 key = (did, k)
                 if key not in onbellek:
-                    polys = E.govde(p.get("g"), par, ph)
+                    h = p.get("_h") or (par, ph)        # Osmanlı: donemler.js'in kendi PARCALAR havuzu
+                    polys = E.govde(p.get("g"), h[0], h[1])
                     onbellek[key] = unary_union(polys) if polys else None
                 return k, onbellek[key]
         return None
@@ -288,6 +312,10 @@ def main():
         kon = konum(m)
         ozet["yerk"] = kon[2] if kon else "yok"
         adaylar = [dev] + [x for x in (m.get("taraflar") or m.get("devletler") or []) if x != dev]
+        ardil = None
+        if "osmanli" in adaylar and iso("1920-01-01") <= gun and "tbmm-turkiye" not in adaylar:
+            ardil = "tbmm-turkiye"            # 1920-21 Kars/Ardahan/Batum gibi geçişler tbmm-turkiye gövdesinde
+            adaylar.append(ardil)
         adaylar = [x for x in adaylar if x in donemler]
         if not adaylar:
             sat.append({**ozet, "hukum": "ÖLÇÜLEMEDİ", "not": "devlet kimliği harita dönemlerinde yok"})
@@ -296,7 +324,9 @@ def main():
         bulgular = []
         for did in adaylar:
             ters = {"artis": "azalis", "azalis": "artis", "degisim": "degisim"}
-            bek = beklenen if did == dev else ters[beklenen]
+            # `devlet` yer tutucuysa (__BOSLUK__) taraflar ters çevrilmez; ardıl gövde Osmanlı ile aynı taraftır
+            ayni = did == dev or str(dev).startswith("__") or (did == ardil and dev == "osmanli")
+            bek = beklenen if ayni else ters[beklenen]
             if dev == "__BOSLUK__" and beklenen != "degisim":
                 bek = "azalis"   # toprak boşluğa düştü: taraf kaybeder, yön ters çevrilmez
             for sn in sinirlar(did, gun):
@@ -312,7 +342,8 @@ def main():
                     yon = (bek == "degisim" and abs(alan) >= a.min_km2) or (bek == "artis" and alan >= a.min_km2) or \
                           (bek == "azalis" and alan <= -a.min_km2)
                 bulgular.append((did, kayma, alan, yak, yon, durum))
-                break  # bu aday için en yakın değişim yeter
+                if did != "osmanli":
+                    break  # bu aday için en yakın değişim yeter (Osmanlı: penceredeki bütün sınırlar)
         devir = merkeze_devir(m, gun, zincirler, a.pencere)
         if not bulgular:
             if devir:
