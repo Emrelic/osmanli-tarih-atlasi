@@ -1,0 +1,30 @@
+dil	paket	n	parti	id	tur	siddet	hata_turu	aciklama	guven
+ku	ku_02	166	13	#) Kendi takma adınız (nick)	arayuz	dusuk	terim	"tr: takma ad (nick); ceviride ""paşnav"" (soyadi) kullanilmis, takma ad anlami yok"	dusuk
+ku	ku_02	316	20	Ad Soyad girmediyseniz kendi takma adınızı yazın...	arayuz	dusuk	terim	"tr: takma ad; ceviride ""paşnavê xwe yê taybet"" (soyadi) - nav û paşnav ile karisiyor"	dusuk
+ku	ku_02	474	24	Bu takma ad alınmış; başka bir tane deneyin.	arayuz	dusuk	terim	"tr: takma ad alinmis; ceviride ""paşnav"" (soyadi) kullanilmis"	dusuk
+ku	ku_03	394	34	MS # (# Haziran, Jülyen)	arayuz	orta	terim	"tr: Jülyen (Jülyen takvimi); ceviride ""Julî"" (Temmuz ayi) yazilmis, takvim adi yerine ay adi"	orta
+ku	ku_03	448	36	MÖ # (# Abu = # Ağustos; tahta çıkış # Ulûlu = # Eylül, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	449	36	MÖ # (# Addaru = # Mart, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	450	36	MÖ # (# Adukanaiša = # Mayıs, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	451	36	MÖ # (# Arahsamnu = # Ekim, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	452	36	MÖ # (# Aralık Dicle; # Aralık Babil, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	454	36	MÖ # (# Aralık, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	458	36	MÖ # (# Eylül, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	459	36	MÖ # (# Tašritu = # Ekim, Jülyen)	arayuz	orta	terim	"tr: Jülyen takvimi; ceviride ""Julî"" (Temmuz ayi) yazilmis"	orta
+ku	ku_03	258	31	Himaye: iç renk yerel devletin, kalın dış hat koruyan devletin rengi	arayuz	dusuk	terim	"tr: Himaye (koruma/protektora); ceviride ""Parêzgeh"" (il/vilayet anlami) kullanilmis"	dusuk
+ku	ku_03	148	28	F hukukî ve tanınmış (düz, en kalın) · E hukukî (düz) · D fiilî, hukuken geçersiz (sık kesik, soluk)	arayuz	dusuk	terim	"tr: soluk (soluk/silik cizgi); ceviride ""zer"" (sari renk) yazilmis"	dusuk
+ku	ku_04	364	46	Yaklaşan — # gün içinde değişecek yer (soluk, kesikli)	arayuz	orta	terim	"tr'de ""soluk"" (soluk/silik renk); ceviride ""zer"" (sari renk) denmis, anlam kaymis"	dusuk
+ku	ku_05	112	51	madde görünür	arayuz	orta	olumsuzluk	tr: 'madde görünür' (madde görünür/görünür durumda); ceviri 'bend xuya ne' = görünmez; olumsuz oldu	orta
+ku	ku_05	246	55	Önem eşikleri	arayuz	dusuk	terim	'eşikleri' (esikler) icin 'Bendavên' (baraj/bent) kullanilmis; esik/sinir degil	dusuk
+ku	ku_05	287	56	İlk işaretlediğiniz devlet odaktır ve hükümdar kartı onunkidir; sonra...	arayuz	dusuk	terim	'Önem eşikleriyle' -> 'Bi bendavên girîngiyê' (baraj); esik karsiligi yanlis	dusuk
+ku	ku_22a	36	253	KRONOLOJI_ALMAN_1517_1648:1525-03-01:0#d	olay_d	dusuk	terim	tr: lay vaiz (lay preacher) Sebastian Lotzer; ceviride 'wencere laik' yani 'wenceyê laîk' (ressam/resim yapan) kullanilmis, vaiz anlami yok.	dusuk
+ku	ku_22a	218	258	KRONOLOJI_ALMAN_WEIMAR:1932-07-20:0#d	olay_d	orta	terim	tr: 'Altona Kanli Pazari' (Pazar); ceviride 'Ine Xwini' = Cuma gunu (Kurmancide Pazar Yeksem). Gun adi yanlis.	dusuk
+ku	ku_22a	238	258	OLAYLAR:1453-05-29:0#d	olay_d	orta	sayi_yil	tr: 'Elli dort gun' kusatma; ceviride 'penc u car rojan' (5 ve 4 / dokuz gun gibi), 54 degil.	dusuk
+ku	ku_devlet_01	238	90	kosova-golge-cumhuriyeti	devlet	orta	terim	"tr: ""gölge devlet"" (shadow state); ceviri: ""dewleta sîber"" (siber/cyber devlet), yanlis terim karsiligi"	dusuk
+ku	ku_devlet_03	134	112	trablus-kontlugu	devlet	orta	terim	tr: Trablus Haçlı Kontluğu; ceviride Xaçperest (haç tapan) yaniltici/yanlis karsilik, Haçlı (Xaçparêz/Xaçlî) degil	dusuk
+ku	ku_devlet_03	204	114	urfa-kontlugu	devlet	orta	terim	tr: Urfa (Edessa) Haçlı Kontluğu; ceviride Xaçperest (haç tapan) yaniltici/yanlis karsilik, Haçlı degil	dusuk
+ku	ku_olay_d_02	14	265	OLAYLAR_2S_0919:1899-01-01:0#d	olay_d	orta	terim	tr: issiz bataklik alan; ceviri: 'qada zozani' (zozan = yayla/dag otlagi), bataklik karsiligi degil	dusuk
+ku	ku_olay_d_05	234	288	OLAYLAR_AVMAC_B_1029:1540-07-22:0#d	olay_d	orta	terim	tr: oğlunun doğum haberini kısa süre önce almış; ceviride 'hevalbûna wî nû bihîstibû' (hevalbûn=arkadaşlık/birliktelik), doğum anlamı yok	dusuk
+ku	ku_olay_d_08	187	305	OLAYLAR_EK4:1801-03-08:0#d	olay_d	dusuk	cevrilmemis	tr 'bir bölük zabiti'; ceviride 'efserê bölükê' Turkce 'bölük' sozcugu cevrilmemis kalmis	dusuk
+ku	ku_olay_d_10	121	315	OLAYLAR_EK5:1775-05-07:0#d	olay_d	orta	terim	tr'de 'caydiriciligini yitirdi' (deterrence); ceviride 'hêza bêhnvedanê' (dinlenme gucu) yanlis terim karsiligi	dusuk
+ku	ku_olay_d_12	14	325	OLAYLAR_EK8:1893-02-18:0#d	olay_d	dusuk	terim	tr: 'torununun torunu' (torunun torunu); ceviride 'kurê nevîyê wî' (torunun oglu) - akrabalik derecesi kaymis olabilir	dusuk
