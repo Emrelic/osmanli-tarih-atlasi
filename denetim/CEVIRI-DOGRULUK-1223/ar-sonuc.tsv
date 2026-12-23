@@ -133,3 +133,14 @@ OLAYLAR_ARKEOLOJI_ZINCIR:0025-01-01:1#b	olay_b	Xi'an yazımı (شيآن) diğer 
 OLAYLAR_ARKEOLOJI_ZINCIR:0265-01-01:0#b	olay_b	Cao Wei iki kayitta farkli yazilmis (kaynak 0263: تساو وي, bu kayit: كاو وي); terim tutarsizligi	1	تشنغدو: نهاية فترة تساو وي
 OLAYLAR_ARKEOLOJI_ZINCIR:0386-01-01:0#b	olay_b	Onceki Qin onceki kayitta 'تشين السابقة', burada 'تشين المبكرة'; Xi'an yazimi da tutarsiz (شيان/شيآن)	1	شيان (تشانغان): نهاية فترة تشين السابقة (前秦)
 OLAYLAR_ARKEOLOJI_ZINCIR:0439-01-01:0#b	olay_b	Ganzhou 0397 kaydinda غانتشو, burada غانزهو; transliterasyon tutarsiz	1	تشانغيه (غانتشو): نهاية فترة ليانغ الشمالية (北涼)
+OLAYLAR_EK13:1573-10-10:0#b	olay_b	"Inebahti" (Lepanto) yanlis cevrilmis: "للبنت" (kiza/bint) anlamsiz	3	المقابل البري الوحيد لمعركة ليبانتو (إينه بختي)
+OLAYLAR_EK3:1689-10-25:0#b	olay_b	"Avusturya garnizonuna alındı" (Avusturya garnizonu yerleştirildi/kaleler Avusturya garnizonu aldı) ibaresi "تُجعلان حاميتين نمساويتين" (iki Avusturya garnizonu yapıldı) diye anlam kayması; kale ile garnizon karışmış	3	أورسوفا وفتح الإسلام تتسلّمهما حامية نمساوية
+OLAYLAR_EK5:1815-04-23:0#b	olay_b	"basknezligi" ibaresi bozuk/anlamsiz cevrilmis (للكنَزات); Milos Obrenovic Sirp basknezi (Knez)	3	ثورة الصرب الثانية وتولي ميلوش أوبرينوفيتش إمارة الصرب (الكنيز الأكبر)
+OLAYLAR_EK6:1810-07-11:0#b	olay_b	"Ruslara" (kaybın alıcısı) çevrilmemiş; "Doğu Karadeniz" ifadesi var ama kime kaybedildiği eksik	3	فقدان سوخوم لمصلحة الروس — انفتاح ساحل البحر الأسود الشرقي
+OLAYLAR_KI117:1686-10-01:0#b	olay_b	"الرقابة" (denetim/gozetim) yanlis; "denetim" anlaminda degil hakimiyet/kontrol	3	انتقال موهاج إلى سيطرة الهابسبورغ
+OLAYLAR_KURULUS_GERI_1021:0692-10-01:0#b	olay_b	"المدينة" Arapcada Medine ile karisir; kaynakta "sehir" (Mekke)	3	الحجاج يستولي على مكة: تعود المدينة/البلدة إلى الحكم الأموي -> "وتعود مكة إلى الحكم الأموي"
+OLAYLAR_KRONOEKSIK0921:1883-11-03:0#b	olay_b	"Mektebi" -> "مكتب" (buro) yanlis, okul olmali; "Mulkiyye" (sivil) -> "الملكية" (krali) yanlis	3	تأسيس مدرسة الهندسة المدنية (الهندسة الملكية)
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1097-01-01:0#b	olay_b	Elbistan "البستان" (bahçe) diye çevrilmiş; doğru ad الأبلستين	3	الصليبيون يستولون على الأبلستين ويسلّمون إدارتها إلى فارس
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1105-01-01:0#b	olay_b	Elbistan "البستان" yanlış ad	3	قلج أرسلان الأول يفتح الأبلستين من جديد ويقطعها للوزير ضياء الدين محمد
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1202-01-01:0#b	olay_b	Elbistan "البستان" yanlış ad	3	سليمان شاه الثاني يجعل الأبلستين ولاية مرتبطة بالمركز مباشرة
+OLAYLAR_ORTACAG_BOZKIR:1078-01-01:0#b	olay_b	"Peçenek" bu partide البجناك (895 kaydı) iken burada البشناق yazılmış; البشناق Boşnaklar demektir, terim hatası	3	القفجاق يحاصرون أدرنة مع البجناك الثائرين
