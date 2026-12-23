@@ -153,7 +153,7 @@ window.OLAYLAR_OK109 = [
     gun: "4 Haziran 1920",
     yer: "Trianon (Versailles), Budapeşte",
     kisiler: "Miklós Horthy",
-    d: "1 Mart 1920'de Horthy'nin kral nâibliğine getirilmesinden üç ay sonra imzalanan Trianon Antlaşması gereğince Macaristan ağır toprak ve insan kaybına uğradı: Hırvatistan hariç 283.000 km²'lik arazisinin üçte ikisi ve üç milyondan fazla Macar dahil nüfusunun yüzde altmışı sınır dışında kaldı, ordusu 35.000 kişiye indirildi. Haritada Macaristan Naipliği bu küçülmüş sınırlarla görünür; Erdel ve Yukarı Macaristan da tam bu gün Romanya ve Çekoslovakya rengine geçer. Bu antlaşmayla Bratislava, Kassa, Nitra ve Komárom (Yukarı Macaristan) Çekoslovakya'ya; Varad, Szatmár, Lugos, Gyulafehérvár ve Brașov (Erdel ve Banat'ın doğusu) Romanya'ya; Subotica, Becskerek, Baç, Murska Sobota ve Čakovec (Bačka, Banat'ın batısı, Prekmurje, Međimurje) Sırp-Hırvat-Sloven Krallığı'na hukuken geçti.", ic_not_d:"eski ifade: Atlasta Macaristan Naipliği'nin yirmi yerleşimi bu küçülmüş devleti gösterir;",
+    d: "1 Mart 1920'de Horthy'nin kral nâibliğine getirilmesinden üç ay sonra imzalanan Trianon Antlaşması gereğince Macaristan ağır toprak ve insan kaybına uğradı: Hırvatistan hariç 283.000 km²'lik arazisinin üçte ikisi ve üç milyondan fazla Macar dahil nüfusunun yüzde altmışı sınır dışında kaldı, ordusu 35.000 kişiye indirildi. Haritada bu toprakların büyük kısmı 1918-1919'daki fiilî devirlerle antlaşmadan önce komşu devletlerin rengine geçmiştir; antlaşma o durumu hukuka geçirdi. Bu antlaşmayla Bratislava, Kassa, Nitra ve Komárom (Yukarı Macaristan) Çekoslovakya'ya; Varad, Szatmár, Lugos, Gyulafehérvár ve Brașov (Erdel ve Banat'ın doğusu) Romanya'ya; Subotica, Becskerek, Baç, Murska Sobota ve Čakovec (Bačka, Banat'ın batısı, Prekmurje, Međimurje) Sırp-Hırvat-Sloven Krallığı'na hukuken geçti.", ic_not_d:"eski ifade: Atlasta Macaristan Naipliği'nin yirmi yerleşimi bu küçülmüş devleti gösterir;",
     kaynak: "macaristan · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Treaty of Peace between the Allied and Associated Powers and Hungary (Trianon), 4 June 1920, Art. 41-42 (SHS), 45 (Roumania), 48-49 (Czecho-Slovak State) — metin: https://www.fransamaltingvongeusau.com/documents/dl1/h1/1.1.16.pdf ; TDV 'Macaristan' md. (https://islamansiklopedisi.org.tr/macaristan) ; Hırvatistan çelişkisi için Hrvatski sabor, 'Hrvatski građanski sabor 1848.–1918.' (https://www.sabor.hr/sites/default/files/uploads/inline-files/PDF3.pdf) ; N. Stančić, HAZU Dan neovisnosti 2011 konuşması (https://historiografija.hr/wp-content/uploads/2026/01/2011-HAZU-Dan-neovisnosti_Stancic.pdf)"
   },
 
@@ -163,7 +163,7 @@ window.OLAYLAR_OK109 = [
     gun: "4 Haziran 1920",
     yer: "Temeşvar (Timișoara)",
     d: "Trianon Antlaşması, Macar-Romen sınırını md. 27/3 ile çizdi ve md. 45 ile Macaristan bu sınırın ötesindeki eski monarşi topraklarındaki bütün hak ve unvanlarından Romanya lehine vazgeçti; böylece Erdel, Banat, Crișana ve Maramureș'in Romanya ile birleşmesi uluslararası hukukta tanındı. Banat bölgesi Romanya ile Sırbistan arasında bölüşüldü; Tımışvar şehri Romanya Krallığı'na katıldı. Temeşvar'da Romen idaresi 3 Ağustos 1919'dan beri fiilen işliyordu; antlaşma bu durumu hukuka geçirdi.",
-    ic_not_d: "Gün 1920-06-04 (imza), yürürlük 1921-07-26 DEĞİL: F8 kararı (Emre, 5 Ekim 2026) de jure devri antlaşma gününe koyar ve atlasın Banat noktaları bu güne bağlıdır; 1921-07-26 ±30 gün penceresinin dışında kalır. Lugoj ve Yanova bu maddede ADIYLA YOK: kaynaklardan hiçbiri onları Trianon/Romanya ile adıyla bağlamıyor (MNIR bölge düzeyinde Banat/Crișana diyor; TDV yanova yalnız bugünkü konumu veriyor; D208). Orsova atlasta 1918-01-01 yıl-temsilî, ayrı kalem (BANAT-TRIANON-1006b, koordinatör hükmü).",
+    ic_not_d: "Gün 1920-06-04 (imza), yürürlük 1921-07-26 DEĞİL: F8 kararı (Emre, 5 Ekim 2026) de jure devri antlaşma gününe koyar ve atlasın Banat noktaları 23 Aralık 2026'ya dek bu güne bağlıydı (MACAIR fiilî gün kuralıyla 1918-1919 fiilî devir günlerine taşındı; bu madde de jure devir olarak kalır); 1921-07-26 ±30 gün penceresinin dışında kalır. Lugoj ve Yanova bu maddede ADIYLA YOK: kaynaklardan hiçbiri onları Trianon/Romanya ile adıyla bağlamıyor (MNIR bölge düzeyinde Banat/Crișana diyor; TDV yanova yalnız bugünkü konumu veriyor; D208). Orsova atlasta 1918-01-01 yıl-temsilî, ayrı kalem (BANAT-TRIANON-1006b, koordinatör hükmü).",
     kaynak: "MNIR — Muzeul Virtual al Unirii (mvu.ro), 'Tratatul dintre Puterile Aliate și Asociate și Ungaria, Trianon, 4 iunie 1920' — 'Tratatul de Pace cu Ungaria , semnat la Trianon la 4 iunie 1920, este actul internațional care a recunoscut Unirea Transilvaniei, Banatului, Crișanei și Maramureșului cu Regatul Român și a fixat și granița comună româno-ungară' · md. 45 (aynı sayfa, Romence resmî çeviri): „Ungaria renunță, în ceea ce o privește, în favoarea României, la toate drepturile și titlurile asupra teritoriilor fostei monarhii austro-ungare situate dincolo de fruntariile Ungariei, astfel cum sunt fixate la articolul 27, Partea II (Fruntariile Ungariei) și recunoscute prin prezentul Tractat sau prin orice alte Tractate încheiate în scop de a regula afacerile actuale, ca făcând parte din România” · md. 27: 'aliniatul 3 -frontiera cu România' · TDV timisvar: 'Barış antlaşmalarına göre Banat bölgesi Romanya ve Sırbistan arasında bölüşüldü.' · 'Tımışvar şehri Romanya Krallığı’na katıldı.' · TDV birinci-dunya-savasi: '4 Haziran 1920’de Macaristan ile Trianon … antlaşmaları imzalandı' · BANAT-TRIANON-1006b"
   },
 
@@ -386,6 +386,78 @@ window.OLAYLAR_OK109 = [
     yer: "Peçuy (Pécs)",
     d: "Sırp birlikleri 18 Ağustos 1921'de bölgeyi boşaltmaya başladı; 20-21 Ağustos'ta şehir ve vilayet idaresi Macar hükümetinin temsilcilerine devredildi, 22 Ağustos'ta Macar Millî Ordusu birlikleri şehre girdi.",
     kaynak: "Magyar Nemzeti Levéltár Baranya Vármegyei Levéltára, 'Száz éve, 1921. augusztus 22-én ért véget Pécs és Baranya megye szerb megszállása' (mnl.gov.hu) — 'A szerb csapatok augusztus 18-án megkezdték a területek kiürítését, augusztus 20-21-én megtörtént a városi és a megyei közigazgatás átadása a magyar kormány képviselőinek, 22-én pedig bevonultak a magyar Nemzeti Hadsereg egységei.'"
+  },
+
+  { taraflar: ["sirbistan-kralligi"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-11-17", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Sırp ordusu Becskerek'e girdi — Orta Banat Sırp askerî idaresine geçti", yer_id:"Becskerek (Zrenjanin)",
+    gun: "17 Kasım 1918",
+    yer: "Becskerek (Zrenjanin), Banat",
+    d: "Son Alman birlikleri Becskerek'ten ayrıldıktan sonra Dragomir Ristić komutasındaki Sırp birlikleri 17 Kasım 1918'de şehre girdi. Haritada Orta Banat'ın yerleşimleri bu günden itibaren Sırbistan'ın rengine geçer; bu bir bölge günüdür, köy ve kasabalarda birkaç gün fark olabilir.",
+    kaynak: "M. Milin - D. Njegovan, 'Consiliile naționale și eliberarea Voivodinei', Analele Banatului XXII (2014), s.405 vd. (mnab.ro) · V. Neumann (haz.), Das Temeswarer Banat (De Gruyter 2023), Banat'ın 1918'de Sırp birliklerince denetime alınışı bölümü"
+  },
+
+  { taraflar: ["romanya-kralligi"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-07", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Romen ordusu Brassó'ya (Braşov) girdi", yer_id:"Brassó (Braşov)",
+    gun: "7 Aralık 1918",
+    yer: "Brassó (Braşov), Erdel",
+    d: "Kasım ayında Karpat geçitlerinden Erdel'e giren Romen ordusu 7 Aralık 1918'de Brassó'ya ulaştı. Aynı hafta Székelyföld'ün kasabaları da Romen askerî denetimine girmişti.",
+    kaynak: "L. Balogh Béni, 'Erdély 1918 őszén', 2025, s.22-23 (real.mtak.hu/231117)"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-10", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak birlikleri Váh ve Nitra vadilerini denetimine aldı", yer_id:"Trencsén (Trenčín)",
+    gun: "10 Aralık 1918 dolayı",
+    yer: "Trenčín, Žilina, Nitra (Slovakya)",
+    d: "Çekoslovak gönüllü birlikleri ikinci ilerleyişlerinde 10 Aralık 1918'e kadar Váh vadisini Žilina'ya dek ve Nitra vadisini denetim altına aldı; Vavro Šrobár'ın Slovakya hükûmeti 11 Aralık'tan itibaren Žilina'da çalışmaya başladı. Haritadaki gün bölge günüdür; kimi kasabalara ilk giriş Kasım ayındadır.",
+    kaynak: "M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf), s.37-38 · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163), s.128"
+  },
+
+  { taraflar: ["romanya-kralligi"], "toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-24", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Romen ordusu Kolozsvár'a (Cluj) girdi — Erdel Romen denetiminde", yer_id:"Erdel (Kaloşvar)",
+    gun: "24 Aralık 1918",
+    yer: "Kolozsvár (Cluj), Erdel",
+    d: "Demarkasyon hattını aşan Romen ordusu Aralık ortasında Maros boyunu tuttu ve 24 Aralık 1918'de Erdel'in merkezi Kolozsvár'a girdi. Haritada Erdel yerleşimleri bu günde Romanya rengine geçer; güneydeki kasabalarda denetim daha erkendir.",
+    kaynak: "L. Balogh Béni, 'Erdély 1918 őszén', 2025, s.22-23 (real.mtak.hu/231117) · A. Irimieș, 'Romanian Cluj heroes of the Great War (1914-1919)', Journal of Romanian Literary Studies 42/2025"
+  },
+
+  { taraflar: ["yugoslavya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-24", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "SHS birlikleri Međimurje'yi aldı", yer_id:"Čakovec (Csáktornya)",
+    gun: "24 Aralık 1918",
+    yer: "Čakovec, Međimurje",
+    d: "13 Kasım'daki başarısız girişimin ardından hazırlanan askerî harekâtla 24 Aralık 1918'de Međimurje fiilen Sırp-Hırvat-Sloven Krallığı'na katıldı.",
+    kaynak: "I. Vuk, 'Pripojenje Međimurja Kraljevstvu Srba, Hrvata i Slovenaca ...', Časopis za suvremenu povijest 2019/2, s.507-533 (hrcak.srce.hr/file/328266)"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1919-01-02", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak birlikleri Bratislava'yı aldı", yer_id:"Bratislava",
+    gun: "2 Ocak 1919",
+    yer: "Bratislava (Pozsony)",
+    d: "İtalya'daki Çekoslovak lejyonunun 33. Alayı 1 Ocak akşamı ana garı tuttu, 2 Ocak 1919 gecesi şehre girip askerî ve sivil kurumları devraldı. Macar makamları direnmeden işbirliği yaptı.",
+    kaynak: "M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf), s.42 · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163) (1 Ocak der)"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1919-01-09", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak ordusu güney Slovakya'da demarkasyon hattına ulaştı", yer_id:"Komárom (Komárno)",
+    gun: "9 Ocak 1919",
+    yer: "Komárno, Nové Zámky, Levice, Lučenec",
+    d: "Lejyon tümeni 8 Ocak'ta Nové Zámky'ye girdi; 9 Ocak 1919 akşamı Komárno, Štúrovo, Šahy ve Lučenec hattının tutulduğu bildirildi (Komárno'daki resmî karşılama 10 Ocak'tadır).",
+    kaynak: "M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf), s.42-43 · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163), s.113-114"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1919-01-12", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak birlikleri Ungvár'ı (Uzhhorod) aldı", yer_id:"Ungvár (Uzhhorod)",
+    gun: "12 Ocak 1919",
+    yer: "Uzhhorod, Karpat Rutenyası",
+    d: "Çekoslovak ordusu 12 Ocak 1919'da Uh ırmağının batı yakasını ve eski Ung vilayetinin merkezi Ungvár'ı işgal etti. Bölgenin Çekoslovakya'ya hukuken bağlanması 10 Eylül 1919 Saint-Germain Antlaşması'yladır.",
+    kaynak: "Cs. Fedinec, 'Перехід м. Ужгород під владу Чехословаччини ...', Науковий вісник Чернівецького університету 2008, s.114-119 (real.mtak.hu/121091) · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163) · M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf)"
   },
 
 ];
