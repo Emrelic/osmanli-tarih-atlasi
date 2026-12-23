@@ -657,5 +657,131 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1931), \"COSTANTINO V, Copronimo, imperatore d'oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/costantino-v-copronimo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. ÇELİŞKİ: Pernice ölüm günü 23 Eylül 775, mevcut kayıt ve kronoloji 14 Eylül 775; kart gün vermez, kayıt değişmedi. Niyet savunusu Pernice'nin yorumudur.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-eirene",
+  "baslik": "Eirene kimdir?",
+  "olay": [
+   "0797-08-15|Irene oğlu VI. Konstantinos'un gözlerini çıkartıp tek başına hükümdar oldu"
+  ],
+  "kisa": "Eirene, ikona kültünü yeniden kuran ve oğlunu devirip Bizans'ı kendi adına yöneten ilk ve tek kadın hükümdardır.",
+  "metin": "Atinalıydı; 768'de IV. Leon'un eşi seçildi ve ikonalara bağlı kaldı. Leon 780'de ölünce küçük oğlu VI. Konstantinos için naip oldu, Araplarla savaşı bitirdi ve papalıkla ilişki kurdu. 786'da topladığı konsil muhafızların isyanıyla dağıldı; 787'de İznik ve İstanbul'da yeniden toplanıp ikonaları geri getirdi. 790'da uzaklaştırıldı, 791'de ortak olarak döndü. 797'de kurduğu komployla oğlunu tahttan indirip kör ettirdi ve beş yıl tek başına hüküm sürdü. 31 Ekim 802'de Nikephoros onu devirdi; 803 Ağustos'unda Lesbos'ta sürgünde öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"IRENE imperatrice d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/irene-imperatrice-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1933; evlilik yılı 768 maddeden. 787 konsili ve 790-791 ayrıntıları aynı maddeden.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-eirene",
+  "baslik": "Eirene nasıl hatırlandı?",
+  "olay": [
+   "0797-08-15|Irene oğlu VI. Konstantinos'un gözlerini çıkartıp tek başına hükümdar oldu"
+  ],
+  "kisa": "Pernice ikonalar için hanedanı ve analık duygularını feda ettiğini yazar; Batı ise tahtı boş saydı.",
+  "metin": "Angelo Pernice, Eirene'yi Bizans'ta egemenlik yetkisini kendi adına kullanan tek kadın diye anar; ona göre Eirene ikona kültünü geri getirmek uğruna yalnız İsaurialı hanedanının çıkarlarını değil, annelik duygularını da feda etti. Madde, İstanbul'da bu olağandışı durumu yasallaştırmak için kendisine eril \"basileus\" unvanı verildiğini, Batı'da ise tahtın boş sayıldığını, bunun da papalığın ve Karl'ın imparatorluk planlarını kolaylaştırdığını anlatır. Konsil kararları orduda ve Anadolu'da halkın bir bölümünde sert tepki gördü.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"IRENE imperatrice d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/irene-imperatrice-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1933; evlilik yılı 768 maddeden. 787 konsili ve 790-791 ayrıntıları aynı maddeden.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-basileios-i",
+  "baslik": "I. Basileios kimdir?",
+  "olay": [
+   "0867-09-23|III. Mikhail öldürüldü; I. Basileios imparator oldu"
+  ],
+  "kisa": "I. Basileios, köylü kökenden saraya yükselip III. Mikhail'i öldürterek Makedon hanedanını kuran imparatordur.",
+  "metin": "Edirne yakınında, Ermeni göçmeni yoksul bir köylü ailesinde 812 dolayında doğdu; çocukken Bulgarlara esir düştü. İstanbul'da seyislikten saraya girdi ve III. Mikhail'in gözdesi oldu. 866'da Bardas'ın öldürülmesiyle yükseldi, 26 Mayıs'ta ortak imparator oldu. 23-24 Eylül 867 gecesi Mikhail'i öldürtüp tahtı aldı. İdarede disiplin kurdu, Prokheiron ve Epanagoge ile hukuku gözden geçirdi. Pavlikianları yendi, Bari'yi aldı; Siraküza 878'de elden çıktı. 29 Ağustos 886'da av kazasında öldü; yerine oğlu Leon geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1930), \"BASILIO I, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/basilio-i-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1930; doğum yılı \"812 dolayında\". Kayıt notu Slav asıllı (Finlay), Treccani Ermenistan göçmeni köylü: çelişki, kayıt değiştirilmedi; kart Treccani'yi izler.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-basileios-i",
+  "baslik": "I. Basileios nasıl hatırlandı?",
+  "olay": [
+   "0867-09-23|III. Mikhail öldürüldü; I. Basileios imparator oldu"
+  ],
+  "kisa": "Resmî biyografları ona parlak bir soy uydurdu; yönetimdeki tutumluluğu ise çağdaşlarınca kabul edildi.",
+  "metin": "Angelo Pernice, resmî biyografi yazarlarının Basileios için görkemli bir soy ağacı uydurduğunu, oysa onun yoksul köylülerden geldiğini belirtir. Aynı yazara göre eğitim görmemiş bu \"Makedonyalı köylü\" olağanüstü bir devlet adamı olduğunu gösterdi; savurganlığı ve görevli denetimini sıkı tutan tutumluluğunu bütün çağdaşları kabul eder, saltanatında yeni vergi konmaması da bunu doğrular. Pernice'ye göre ölümünde devlet iç siyaset ve askerî başarılar sayesinde sağlam durumdaydı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1930), \"BASILIO I, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/basilio-i-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1930; doğum yılı \"812 dolayında\". Kayıt notu Slav asıllı (Finlay), Treccani Ermenistan göçmeni köylü: çelişki, kayıt değiştirilmedi; kart Treccani'yi izler.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nikephoros-ii-phokas",
+  "baslik": "II. Nikephoros Phokas kimdir?",
+  "olay": [
+   "0963-08-16|Nikephoros Phokas imparator oldu"
+  ],
+  "kisa": "II. Nikephoros Phokas, Girit ve Kilikya fatihi olan komutan-imparatordur; 969'da bir suikastta öldürüldü.",
+  "metin": "Kapadokyalı soylu Phokas ailesinden, 912 dolayında doğdu. 961'de Girit'i fethetti, ardından Halep'e kadar ilerledi. II. Romanos ölünce ordu onu 3 Temmuz 963'te imparator ilan etti; 16 Ağustos'ta İstanbul'a girip küçük Basileios ve Konstantinos'un ortağı ve vasisi oldu, dul imparatoriçe Theophano ile evlendi. Kilikya'yı ve Kıbrıs'ı aldı; Antakya 969'da düştü. Savaş için vergileri ağırlaştırdı, ordunun koşullarını iyileştirdi. 10-11 Aralık 969 gecesi Theophano'nun da katıldığı komployla, Ioannes Tzimiskes önderliğindeki suikastçılarca öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"NICEFORO II Foca, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/niceforo-ii-foca-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1934; Liutprand'ın Relatio metni bu tur açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nikephoros-ii-phokas",
+  "baslik": "II. Nikephoros Phokas nasıl hatırlandı?",
+  "olay": [
+   "0963-08-16|Nikephoros Phokas imparator oldu"
+  ],
+  "kisa": "Zaferlerine karşın halk ondan nefret etti; Cremona'lı Liutprand onu kara renklerle anlattı.",
+  "metin": "Angelo Pernice'ye göre Nikephoros'un altı yılı kesintisiz zaferlerle doludur; ama vergi baskısı, din adamlarıyla çatışma ve paranın değerinin düşürülmesiyle ağırlaşan ekonomik bunalım onu halkın gözünde nefret edilen biri yaptı, bir gösteride ona taş atıldı. Batılı tanık Cremona'lı Liutprand, İstanbul elçiliğinde kötü karşılandıktan sonra imparatoru ve sarayı raporunda kara renklerle ve küçümseyerek tasvir etti. Pernice bu anlatıyı elçinin öç alması olarak okur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"NICEFORO II Foca, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/niceforo-ii-foca-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1934; Liutprand'ın Relatio metni bu tur açılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ioannes-i-tzimiskes",
+  "baslik": "I. Ioannes Tzimiskes kimdir?",
+  "olay": [
+   "0969-12-10|Nikephoros Phokas öldürüldü; Ioannes Tzimiskes imparator oldu"
+  ],
+  "kisa": "I. Ioannes Tzimiskes, Nikephoros Phokas'ın öldürülmesiyle tahta geçen ve Balkanlarla Doğu'da zaferler kazanan imparatordur.",
+  "metin": "Kurkuas ailesinden, 924 dolayında İerapolis'te (Ermenistan) doğdu. Nikephoros Phokas'ı tahta çıkaran ayaklanmayı destekledi; sonra İmparatoriçe Theophano'nun sevgilisi olup onu öldüren komploya katıldı (969). Askerlerin bir bölümü onu o gece imparator ilan etti; konumunu yasallaştırmak için VII. Konstantinos'un kızı Theodora ile evlendi ve genç Basileios ile Konstantinos'un vasisi olarak hüküm sürdü. Svyatoslav'ı Arcadiopolis ve Durostorum'da yenip 971'de Doğu Bulgaristan'ı aldı. 974-975'te Şam ve Beyrut'a ulaştı. 976'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line (tarihsiz), \"Giovanni I Zimisce imperatore d'Oriente\": https://www.treccani.it/enciclopedia/giovanni-i-zimisce-imperatore-d-oriente/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Kısa imzasız ansiklopedi maddesi; zehirlenme rivayeti bu maddede yok. \"Nasıl hatırlandı\" kartı yazılmadı: değerlendirme içermiyor.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-manuel1-komnenos",
+  "baslik": "I. Manuel Komnenos kimdir?",
+  "olay": [
+   "1143-04-08|II. Ioannes Komnenos Kilikya'da öldü; Manuel imparator oldu"
+  ],
+  "kisa": "I. Manuel, Bizans'ı Akdeniz'de güçlü bir devlet hâline getirmeye çalışan, 1180'de ölen Komnenos imparatorudur.",
+  "metin": "II. Ioannes ile Macar prensesi Piriska'nın oğlu, 1123 dolayında doğdu. 1143'te ağabeyi Isaakios'un hakkı çiğnenerek imparator tanındı. Konya Selçuklularına karşı seferler yaptı; 1158'de Kilikya'yı alıp Antakya prensini vassallığa zorladı. 1147 Norman saldırısını Venedik desteğiyle püskürttü; 1155'te Apulia'ya çıktı, başaramadı. Macaristan'da Béla'yı desteklediği taraf 1173'te kazandı. Venediklileri tutuklatması ilişkiyi bozdu. 1173 sonrası Konya seferi Miryokefalon'da ağır bozgunla bitti. 24 Eylül 1180'de öldü, yerine II. Aleksios geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MANUELE I Comneno, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/manuele-i-comneno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1934. Treccani'de \"Mitilene\" olarak geçen Türk devleti Malatya (Danişmendliler) olmalı; karta alınmadı. Kayıt tahta geçişi 8 Nisan 1143.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-manuel1-komnenos",
+  "baslik": "I. Manuel Komnenos nasıl hatırlandı?",
+  "olay": [
+   "1143-04-08|II. Ioannes Komnenos Kilikya'da öldü; Manuel imparator oldu"
+  ],
+  "kisa": "Cognasso onu zeki ve etkin bulur, ama imparatorluğun varlığını tehdit eden sorunları çözemediğini yazar.",
+  "metin": "Francesco Cognasso'ya göre Manuel zeki ve etkin bir hükümdardı; babasının siyasetini sürdürerek imparatorluğu Akdeniz'de zorlu bir güç yaptı. Ama Bizans'ın varlığını ilgilendiren ağır sorunları çözemedi. Aynı madde, Latin Suriye devletleriyle yakınlaşmanın onları kurtarmadığını, imparatorluğa yalnız boş bir saygınlık getirdiğini söyler. Miryokefalon felaketinden sonra, Cognasso'nun değerlendirmesiyle, Türkler Anadolu'nun fiilî efendisi olarak kaldı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MANUELE I Comneno, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/manuele-i-comneno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1934. Treccani'de \"Mitilene\" olarak geçen Türk devleti Malatya (Danişmendliler) olmalı; karta alınmadı. Kayıt tahta geçişi 8 Nisan 1143.",
+  "yayin_adayi": true
  }
 ];
