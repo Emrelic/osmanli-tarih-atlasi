@@ -1,0 +1,72 @@
+sıra	devlet id	hükümdar	durum	kaynak / sebep
+1	akad	Sargon	2 kart; kişi kaydı yok	O. Emir 2020
+2	babil-eski	Hammurabi	2 kart; kişi kaydı yok	Özgüner 2024; Şimşek-Ulutürk 2026
+3	yeni-asur	Asurbanipal	2 kart; kişi kaydı yok	Novotny-Jeffers, RINAP 5 giriş
+4	yeni-babil	II. Nabukadnezar	2 kart; kişi kaydı yok	Bartelmus, RIBo
+5	misir-yeni-krallik	III. Thutmose	2 kart; kişi kaydı yok	C. Yılmaz 2020
+6	misir-yeni-krallik	Akhenaton	2 kart; kişi kaydı yok	Williamson, UEE 2015
+7	misir-yeni-krallik	II. Ramses	2 kart; kişi kaydı yok	Aydoğan 2021
+8	ahamenis	II. Kyros	2 kart; kişi kaydı yok	Karaketir 2016; Yalazı 2020
+9	ahamenis	I. Dareios	2 kart; kişi kaydı yok	Klotz, UEE 2015
+10	sasani	I. Şâpûr	2 kart; kişi kaydı yok	Bilgiç 2012
+11	sasani	I. Hüsrev	2 kart; kişi kaydı yok	Yücel, Cedrus 2020
+12	sasani	II. Hüsrev	2 kart; kişi kaydı yok	Baca-Winters, UC Irvine tezi 2015
+13	safevi	Şah İsmail	2 kart + kayıt derinleşti	Deniz 2023; Matthee 2025
+14	safevi	I. Abbas	2 kart + kayıt derinleşti	Matthee 2025; dogum/olum kaydın TDV notundan
+15	afsar	Nadir Şah	2 kart + kayıt derinleşti	Matthee 2023; olum kaydın TDV notundan
+16	ilhanli	Gazan	2 kart; kişi kaydı yok	Kamola, UW tezi 2013
+17	kacar	Ağa Muhammed Han	2 kart + kayıt derinleşti	Ateş 2014
+18	akkoyunlu	Uzun Hasan	hatıra kartı (kimdir zaten vardı)	Kırkıl 2013
+19	gazneli	Mahmud	hatıra kartı (kimdir zaten vardı)	Durdu 2024
+20	zend	Kerim Han	hatıra kartı (kimdir zaten vardı)	Açar 2024
+21	safevi	I. Tahmasb	2 kart	Stanfield-Johnson 2024; Baharlu 2022; Dağlar 2018
+22	emevi	Muâviye	2 kart; kişi kaydı yok	İğde 2023
+23	emevi	Abdülmelik	2 kart; kişi kaydı yok	Erkoçoğlu 2006
+24	emevi	Ömer b. Abdülazîz	2 kart; kişi kaydı yok	Yüksel 2020
+25	abbasi	Mansûr	2 kart; kişi kaydı yok	Dündar 2021
+26	abbasi	Hârûnürreşîd	2 kart; kişi kaydı yok	Seçen 2024; Kök
+27	abbasi	Me'mûn	2 kart; kişi kaydı yok	Erdem 2013
+28	abbasi	Mu'tasım	2 kart; kişi kaydı yok	Kök
+29	abbasi	Mütevekkil	2 kart; kişi kaydı yok	Şahin-Akoğlu 2023
+30	yeni-babil	Nabonid	2 kart; kişi kaydı yok	Horunlu 2026
+31	emevi	I. Velîd	2 kart	Şimşir-Demir 2023
+32	emevi	Hişâm	2 kart	Atçeken 2004
+33	abbasi	Seffâh	2 kart	Akkuş 2013
+34	emevi	I. Yezîd	2 kart	Namlı 2019
+35	buveyhi	Adudüddevle	2 kart	Uç (çev.) 2021
+36	abbasi	Nâsır-Lidînillâh	2 kart	Turan 2025
+37	ilhanli	Olcaytu	2 kart	Şahin 2012
+38	kacar	Nâsırüddin Şah	2 kart	Aslan 2023
+39	abbasi	Mehdî	2 kart	Tanrıverdi 2008
+40	harizmsah	Alâeddin Muhammed	2 kart	Köksal 2024
+41	timurlu	Şâhruh	2 kart	Söylemez 2024
+42	yeni-asur	Sanherib	2 kart	Grayson-Novotny, RINAP 3
+43	yeni-asur	III. Tiglat-Pileser	2 kart	Tadmor-Yamada, RINAP 1
+44	ahamenis	I. Kserkses	2 kart	Sezer 2024
+45	sasani	II. Şâpûr	2 kart	Doğan Öztürk 2025
+46	yeni-asur	II. Sargon	2 kart	Frame, RINAP 2; Leichty, RINAP 4
+47	yeni-asur	Esarhaddon	2 kart	Leichty, RINAP 4
+48	yeni-asur	II. Asurnasirpal	2 kart	Zamazalová, Nimrud/Oracc
+49	yeni-babil	Nabopolassar	2 kart	Still, RIBo 2024
+50	akad	Naram-Sin	2 kart	Soysal 2020
+51	sasani	I. Erdeşîr	2 kart	Toğay 2024
+52	sasani	III. Yezdicerd	2 kart	Usluer 2023
+53	emevi	Süleyman b. Abdülmelik	2 kart	Yüksel 2016
+54	hamdani	Seyfüddevle	2 kart	Tokuş; Ayyıldız 2020
+55	buveyhi	Muizzüddevle	2 kart	Hacıyev 2017
+56	karakoyunlu	Cihan Şah	2 kart	Paydaş-Korkmaz 2021
+57	ilhanli	Ebû Saîd	2 kart	Özen 2022
+58	kacar	Feth Ali Şah	2 kart	Azap 2022
+59	kacar	Muzafferüddin Şah	2 kart	Alkaç 2024; Bolat 2016
+60	kacar	Muhammed Ali Şah	2 kart	Bolat 2016
+61	samani	İsmâil b. Ahmed	2 kart	Kurt, AÜİFD 2004
+62	timurlu	Uluğ Bey	2 kart	Sonnur Özcan, HÜTAD 2021
+63	sasani	I. Kubâd (Kavad)	2 kart	Hala'tberi-Zarei Mehrvarz (çev. Akyar), UÜİFD 2021
+64	emevi	II. Mervân	2 kart	Kazdal, DAAD 2026
+65	abbasi	Emîn	2 kart	Güneş, Çeşm-i Cihan 2015
+66	sasani	V. Behram (Gûr)	2 kart	Toğay, HÜTAD 2023
+67	abbasi	Mu'tazıd	2 kart	Ayaz (S. Yılmaz kitabı tanıtımı), ÇÜİFD 2006
+68	saffari	Ya'kûb b. Leys	2 kart	Bosworth (çev. H. Doğan), e-makâlât 2013
+69	ilhanli	Hülâgû	2 kart	Venegoni, Türkiyat Araştırmaları
+70	pehlevi	Rıza Şah	2 kart	Türkislamoğlu, Atatürk Yolu 2022
+71	mervani	Nasrüddevle	2 kart	Demircan, İSTEM 2011
