@@ -185,7 +185,7 @@ tartisma-ravenna-eksarhligi-ilk-eksark-smaragdus-585	data/ekokuma_mac1_devlet_12
 tartisma-turges-sulu-suikast-737-738-gibb	data/ekokuma_mac1_devlet_1215.js	kaldı	çelişki: 737/738, atlas günü doğrulanmadı
 tartisma-samani-nasir-ismail-devri-888-892	data/ekokuma_mac2_devlet_a_1215.js	açıldı	tek ciddi kaynak okunmuş: V. V. Barthold, Turkestan Down to the Mongol Invasion (1928), s. 223-224; S. Lane-Poole, The Mohammadan Dynasties (1894)
 tartisma-vandal-kartaca-19-ekim-439-mi-23-ekim-mi	data/ekokuma_mac2_devlet_a_1215.js	kaldı	çelişki: 19/23 Ekim 439
-tartisma-danismendli-gumustegin-oldu-1104-mu-1105-mi	data/ekokuma_mac2_devlet_a_1215.js	açıldı	tek ciddi kaynak okunmuş: S. Lane-Poole, The Mohammadan Dynasties (1894), no. 60A; M. Kesik, Avrasya İncelemeleri Dergisi III/2 (2014), s. 157-181
+tartisma-danismendli-gumustegin-oldu-1104-mu-1105-mi	data/ekokuma_mac2_devlet_a_1215.js	kaldı	metinde “iki yıl farkı” yazıyor, 1104 ile 1105 arası bir yıl
 tartisma-mervani-kurulus-983-mu-990-mi	data/ekokuma_mac2_devlet_a_1215.js	açıldı	tek ciddi kaynak okunmuş: S. Lane-Poole, The Mohammadan Dynasties (1894), no. 47; A. Yaz, S. Ünalan, e-Şarkiyat 11/3 (2019), s. 1200-1212
 tartisma-bahtiyar-nadiya-bengal-1202-1203	data/ekokuma_mac2_devlet_b_1215.js	kaldı	çelişki: 1202/1204, hakem değeri kartın ana kaynağından ayrı
 tartisma-harsha-tahta-606-mi-612-mi-kannauj	data/ekokuma_mac2_devlet_c_1215.js	kaldı	çelişki: 612 olayının niteliği doğrulanmadı
@@ -221,7 +221,7 @@ onem-biz-a-681-bulgaristan-kurulus-tarihi	data/ekokuma_onem_bizans_1214.js	kald�
 onem-biz-b-venedik-baharat-tartisma	data/ekokuma_onem_bizans_1214.js	açıldı	tek ciddi kaynak okunmuş: J. Teles e Cunha, RiMe 9/II (2021), s. 77-103
 onem-biz-b-bragadin-deri	data/ekokuma_onem_bizans_1214.js	kaldı	okuma eksik ya da kartta yazmıyor: yalnız özet ve ilk sayfa
 onem-biz-b-bonifacio-basi	data/ekokuma_onem_bizans_1214.js	açıldı	tek ciddi kaynak okunmuş: Villehardouin, çev. F. T. Marzials; N. Choniates, çev. H. J. Magoulias (1984)
-onem-mogol-ogedey-olumu-avrupa	data/ekokuma_onem_mogol_ilhanli_1214.js	açıldı	tek ciddi kaynak okunmuş: U. Büntgen, N. Di Cosmo, Scientific Reports 6 (2016), 25606
+onem-mogol-ogedey-olumu-avrupa	data/ekokuma_onem_mogol_ilhanli_1214.js	kaldı	metindeki Haw iddiaları yalnız özetten okunmuş
 onem-roma-a-0030-carmiha-tarihi	data/ekokuma_onem_roma_1214.js	kaldı	zayıf kaynak: ic_not "tek kısım zayıf" diyor
 onem-roma-a-0132-aelia-bar-kohba-sebep-mi	data/ekokuma_onem_roma_1214.js	açıldı	tek ciddi kaynak okunmuş: P. Schäfer, A Tribute to Geza Vermes (JSOT Suppl. 100, 1990), s. 281-296
 onem-roma-a-0293-tetrarsi-plan-mi	data/ekokuma_onem_roma_1214.js	kaldı	çelişki: Galerius'un atanma günü
