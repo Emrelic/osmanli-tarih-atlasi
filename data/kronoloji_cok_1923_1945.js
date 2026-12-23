@@ -1503,6 +1503,12 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies, 'Portugal — The New State' http://countrystudies.us/portugal/43.htm : “on July 5, 1932, after the collective resignation of the government of General Júlio Domingos de Oliveira, which had come to power two years earlier, he was appointed prime minister.”",
   ic_not_d:"1933 anayasasının günü LoC'de yok (yalnız yıl) — ayrı madde yazılmadı." },
 
+{ kimlik:"m-200155", taraflar: ["kolombiya-cumhuriyeti", "peru-cumhuriyeti"], "toprak":true, t:"1930-08-17", b:"Leticia üçgeni Peru tarafından Kolombiya'ya fiilen teslim edildi (Salomón–Lozano uygulaması)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis",
+  etiket:["toprak","kolombiya","peru","1930","leticia"],
+  yer_id:"Leticia",
+  d:"17 Ağustos 1930'da Peru, Salomón–Lozano Antlaşması'nın (imza 24 Mart 1922; Peru onayı 20 Aralık 1927; teati 1928) hükmü uyarınca Leticia'yı ve Amazon üçgenini Kolombiya'ya teslim etti; Peru adına Albay Temístocles Molina, Kolombiya adına Albay Luis Acevedo. Harita kırılma günü fiilî teslim günüdür; imza ve onay günleri ayrı olaylardır.",
+  kaynak:"Marty Ames Zegarra - Ana María Angeles Lazo, Revista Gobierno y Gestión Pública (USMP, Lima) 5 (2018), s.31 ve dn.61: «el 17 de agosto de 1930, se lleva a cabo la entrega de Leticia a Colombia, consumándose de esa manera la ejecución del Tratado Salomón-Lozano»; UNAL (Universidad Nacional de Colombia, sede Amazonia), 'Cap. II, 3.1 Los primeros intentos por construir una ciudad: 1930-1950', s.33-34: entrega por el Coronel Luis Acevedo y el Coronel Temístocles Molina, «el día 17 de agosto de 1930».",
+  ic_not:"İKİ BAĞIMSIZ İKİNCİL KAYNAK (Peru + Kolombiya; ikisi de akademik; UNAL bölümünün başlık/yazar künyesi PDF'te yok). Birincil acta metni okunmadı. 2 Ağustos 1930 Iquitos acta final ayrı madde (López Gómez, Estudios Americanos LVIII-2, 2001, s.589). Leticia yerleşimi s: dönemi 1922-03-24 → 1930-08-17 arası PERU yapıldı (atlas önce Kolombiya'ya 1922-03-24'ten veriyordu; kaynak: antlaşma imzalandı ama devir yapılmadı). Yerleşimin kur günü 1922-03-24 (kaynaksız) aynen kaldı; Leticia 1867'de San Antonio adıyla kurulmuştur (kaynak okunmadı), kur düzeltmesi borç. (UMIT, 23.12.2026)" },
 { kimlik:"m-017880","toprak":true,  t:"1932-09-01",
   b:"Leticia bunalımı: Perulu silahlı grup Kolombiya'nın Leticia kasabasını ele geçirdi",
   tur:"toprak-kayip",
