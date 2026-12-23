@@ -1576,7 +1576,7 @@ def main():
                     continue
                 _govde = re.sub(r"//[^\n]*", "", _dz.group(1))
                 _DINAMIK_ADLAR |= {"data/%s.js" % a
-                                   for a in re.findall(r'"([a-z0-9_]+)"', _govde)}
+                                   for a in re.findall(r'"([A-Za-z0-9_]+)"', _govde)}  # buyuk harfli ad da yuklenir (EMRELIC_T1B vb.)
     except Exception:
         _DINAMIK_ADLAR = set()
     # 🆕 29 Eylül 2026 (TEMBEL YÜKLEME): ÜÇÜNCÜ yol — bir JS dosyası çalışma
