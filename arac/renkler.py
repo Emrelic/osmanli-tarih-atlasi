@@ -4989,6 +4989,7 @@ BOYALAR = {
     "makao-portekiz": ("Makao (Portekiz İdaresi)", "#128490"),
     "malaya-birligi": ("Malaya Birliği (Malayan Union)", "#0cfc06"),
     "misir-gazze-idaresi": ("Gazze Şeridi (Mısır idaresi)", "#54c6b4"),
+    "filistin-statusu-belirsiz": ("Filistin (nihai statüsü belirsiz)", "#d224c0"),
     "muntefik-basra": ("Müntefik (Âl-i Sa'dûn) Basra hâkimiyeti", "#d8ae2a"),
     "nauru-vesayeti": ("Nauru (BM Vesayeti: Avustralya-Yeni Zelanda-İngiltere)", "#604230"),
     "oeta-bati-fransiz": ("Düşman İşgal Toprakları İdaresi — Batı/Kuzey (OETA West/North, Fransız askerî idaresi, Lübnan-Suriye sahili)", "#ae6660"),
