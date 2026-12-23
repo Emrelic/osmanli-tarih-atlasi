@@ -343,3 +343,22 @@ tartisma-iskender-bey-1443-kruja-donusu-ve-isyan-anlami	data/ekokuma_tartisma_12
 tartisma-kirim-1475-tabiyet-mi-ittifak-mi	data/ekokuma_tartisma_1216u5.js	kaldı	metin hatası şüphesi: KISA "başlangıç yılı iki makalede farklı" diyor, ikisi de 1475
 tartisma-bogdan-1476-akdere-razboieni-sonuc	data/ekokuma_tartisma_1216u5.js	kaldı	metin hatası şüphesi: "A. Ntea" adı OCR okunuşu
 tartisma-kazan-1552-dusus-gunu-ve-osmanli-mesafesi	data/ekokuma_tartisma_1216u5.js	kaldı	çelişki: atlas/TDV 15 Ekim, 2 Ekim
+tartisma-babur-1526-osmanli-topcu-gayriresmi-iliski	data/ekokuma_tartisma_1216u6.js	açıldı	tek ciddi kaynak okunmuş: V. Meral, ATAD 9 (2023), s. 144-160
+tartisma-baysungur-1632-istanbul-gercek-mi-sahtekar-mi	data/ekokuma_tartisma_1216u6.js	açıldı	tek ciddi kaynak okunmuş: V. Meral, ATAD 9 (2023), s. 144-160
+tartisma-sah-cihan-1637-mir-zarif-elcilik-amaci	data/ekokuma_tartisma_1216u6.js	kaldı	metin hatası şüphesi: bozuk cümle ("elçisini ... bulunamadığını")
+tartisma-ekber-sah-osmanli-halifeligi-tutumu-1573-1578	data/ekokuma_tartisma_1216u6.js	açıldı	tek ciddi kaynak okunmuş: H. H. Şahin, Akademik Tarih ve Düşünce Dergisi 2/6 (2015)
+tartisma-hadim-suleyman-1538-gucerat-islal-niyeti-mi	data/ekokuma_tartisma_1216u6.js	açıldı	tek ciddi kaynak okunmuş: E. Önalp, Hadım Süleyman Paşa’nın 1538 Yılındaki Hindistan Seferi, s. 196-235
+tartisma-cezayir-1519-osmanli-baglanma-tarihi-ve-niteligi	data/ekokuma_tartisma_1216u7.js	kaldı	çelişki: makale içi yıl tutarsızlığı
+tartisma-mir-ali-bey-1585-1589-dogu-afrika-seferleri-ve-akibet	data/ekokuma_tartisma_1216u7.js	kaldı	çelişki: ilk sefer 1584/1585
+tartisma-tunus-1574-halkulvad-ve-nova-arx-dusus-gunleri	data/ekokuma_tartisma_1216u7.js	kaldı	çelişki: Halkulvad 23/24 Ağustos
+tartisma-misir-sudan-1820-sefer-sebepleri-altin-kole-asker	data/ekokuma_tartisma_1216u7.js	kaldı	çelişki: Sinnar tarihi makale içinde net değil
+tartisma-merv-1510-gun-ve-neden	data/ekokuma_tartisma_1216u8.js	kaldı	metin hatası şüphesi: "1 Ramazan 916 Cuma" takvimle uyuşmuyor; yayın öncesi teyit şart
+tartisma-samil-gunib-1859-teslim-sart	data/ekokuma_tartisma_1216u8.js	kaldı	yazar şartı: yayın öncesi gün/takvim teyidi
+tartisma-pugacev-1773-halk-ayaklanmasi-mi-milli-mucadele-mi	data/ekokuma_tartisma_1216u8.js	kaldı	yazar şartı: yayın öncesi O.S. teyidi
+tartisma-misir-1831-suriye-seferi-sebebi-tepki-mi-plan-mi	data/ekokuma_tartisma_1216u9.js	kaldı	metinde iç etiket: "yalnız aracı özetiyle okundu"
+tartisma-diriyye-1818-dusus-gunu-ve-yikim-zamani	data/ekokuma_tartisma_1216u9.js	kaldı	metinde iç etiket: atlas karşılaştırması metinde; 9/26 Eylül
+tartisma-yemen-1872-sana-giris-gunu-ve-sebebi	data/ekokuma_tartisma_1216u9.js	kaldı	metinde iç etiket: atlas karşılaştırması metinde; 1/25 Nisan
+ulasim-tongji-buyuk-kanal	data/ekokuma_ulasim_1214.js	kaldı	LAB gizli: ikinci okuyucu gizledi
+ulasim-memluk-berid	data/ekokuma_ulasim_1214.js	kaldı	metinde iç etiket: "Atlasın 1263 yılı"; tek kaynak, 1260-61 çelişkisi
+ulasim-panama-kanali-acilis	data/ekokuma_ulasim_1214.js	kaldı	zayıf kaynak: gün kurum sayfasından, rakamlar hakemsiz
+tartisma-serrata-1297-kapanma-mi-1323-1282	data/ekokuma_venedik_macar_1214.js	kaldı	çelişki: atlas maddesi belgeyle uyuşmuyor
