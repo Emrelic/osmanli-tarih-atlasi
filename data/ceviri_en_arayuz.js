@@ -112,6 +112,7 @@ Ceviri.ekle("en","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# December # (death; the accession day is not separately in the source)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# December # (Zlatitsa/Izladi Pass; TDV gives # November) — campaign October #–January #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# December # - # January #", "8c78623a"],
+"# Aralık # dolayı":["around # December #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# December (Minya) · # December (Asyut) · # December # (Girga)", "8c59c682"],
 "# Aralık MÖ #":["# December # BC", "89c17c0f"],
 "# Ağustos":["# August", "b5d86d8e"],

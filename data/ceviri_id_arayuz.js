@@ -111,6 +111,7 @@ Ceviri.ekle("id","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# Desember # (wafat; hari naik takhta tidak ada tersendiri dalam sumber)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# Desember # (Celah Zlatitsa/Izladi; TDV menyebut # November) — kampanye Oktober #–Januari #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# Desember # - # Januari #", "8c78623a"],
+"# Aralık # dolayı":["sekitar # Desember #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# Desember (Minya) · # Desember (Asyut) · # Desember # (Girga)", "8c59c682"],
 "# Ağustos #":["# Agustus #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# Agustus # (# Zulkaidah #)", "9fa41ea8"],

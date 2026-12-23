@@ -111,6 +111,7 @@ Ceviri.ekle("hi","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# दिसंबर # (मृत्यु; राज्यारोहण का दिन स्रोत में अलग से नहीं)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# दिसंबर # (इज़लादी दर्रा; TDV # नवंबर देता है) — अभियान अक्तूबर #–जनवरी #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# दिसंबर # - # जनवरी #", "8c78623a"],
+"# Aralık # dolayı":["लगभग # दिसंबर #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# दिसंबर (मिन्या) · # दिसंबर (असियुत) · # दिसंबर # (गिरगा)", "8c59c682"],
 "# Ağustos #":["# अगस्त #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# अगस्त # (# ज़िलक़ादा #)", "9fa41ea8"],

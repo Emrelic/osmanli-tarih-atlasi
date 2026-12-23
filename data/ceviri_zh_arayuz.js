@@ -111,6 +111,7 @@ Ceviri.ekle("zh","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["12月#日，#年（逝世；即位日期史料另无载）", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["12月#日，#年（伊兹拉迪山口；TDV作11月#日）——战役：#年10月至#年1月", "95d36ebf"],
 "# Aralık # - # Ocak #":["12月#日，#年—1月#日，#年", "8c78623a"],
+"# Aralık # dolayı":["约12月#日（#年）", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["12月#日（明亚）· 12月#日（阿西尤特）· 12月#日，#年（吉尔加）", "8c59c682"],
 "# Ağustos #":["#2年8月#1日", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["8月#日，#年（伊历都尔喀尔德月#日，#年）", "9fa41ea8"],

@@ -110,6 +110,7 @@ Ceviri.ekle("ko","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["12월 #일, #년 (사망; 즉위일은 사료에 따로 없음)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["12월 #일, #년(이즐라디 고개, TDV는 11월 #일로 기록) — 원정: #년 10월~#년 1월", "95d36ebf"],
 "# Aralık # - # Ocak #":["12월 #일, #년 - 1월 #일, #년", "8c78623a"],
+"# Aralık # dolayı":["12월 #일(#년)경", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["12월 #일 (미니아) · 12월 #일 (아시우트) · 12월 #일, #년 (기르가)", "8c59c682"],
 "# Ağustos #":["8월 #일, #년", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["8월 #일, #년 (둘카다 #일, #년)", "9fa41ea8"],

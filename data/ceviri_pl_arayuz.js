@@ -111,6 +111,7 @@ Ceviri.ekle("pl","arayuz",{
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# grudnia # (śmierć; dnia wstąpienia na tron brak osobno w źródle)", "825cf380"],
 "# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# grudnia # (przełęcz Zlatica/Izladi; TDV podaje # listopada) — wyprawa: październik #–styczeń #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# grudnia # - # stycznia #", "8c78623a"],
+"# Aralık # dolayı":["około # grudnia #", "7fc24bbf"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# grudnia (Minia) · # grudnia (Asjut) · # grudnia # (Girga)", "8c59c682"],
 "# Ağustos #":["# sierpnia #", "4865b46b"],
 "# Ağustos # (# Zilkade #)":["# sierpnia # (# Zu al-kada #)", "9fa41ea8"],
