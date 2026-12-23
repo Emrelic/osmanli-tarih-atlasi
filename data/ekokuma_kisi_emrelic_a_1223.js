@@ -1161,5 +1161,411 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MANUELE II Paleologo, imperatore d'oriente\", yazar Nicola Turchi: https://www.treccani.it/enciclopedia/manuele-ii-paleologo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Turchi 1934. Metinde 1391-1396 arasındaki cümle sayfada bozuk; Ankara ve sonrası kullanıldı. \"Nasıl hatırlandı\" kartı yazılmadı: değerlendirme \"bilgili adam\" cümlesiyle sınırlı.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-philippos2-makedon",
+  "baslik": "II. Philippos kimdir?",
+  "olay": [
+   "-0335-01-01|II. Philippos Aigai'de öldürüldü; İskender tahta çıktı"
+  ],
+  "kisa": "II. Philippos, Makedonya'yı çevre bir krallıktan Yunan dünyasının başat gücüne dönüştüren ve İskender'in babası olan kraldır.",
+  "metin": "Philippos yaklaşık MÖ 382'de III. Amyntas'ın oğlu olarak doğdu; gençliğinde Thebai'de rehin kaldı ve Boiotia ordu düzenini tanıdı. 359'da kardeşi III. Perdikkas savaşta ölünce yeğeninin vasisi oldu, sonra kendini kral ilan ettirdi. Sınırlarını İllir, Trak ve Paionialılara karşı güvene aldı; Amphipolis, Potidaia ve Olynthos gibi kentleri ele geçirdi. 338'de Khaironeia'da Atina ile Thebai'yi yendi, 336'da Yunan devletlerini Korinthos'ta toplayıp Pers seferi için birlik kurdu. Aynı yıl Aigai'de, kızının düğününde bir suikastta öldürüldü; yerine oğlu İskender geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia, \"Filippo II re di Macedonia\": https://www.treccani.it/enciclopedia/filippo-ii-re-di-macedonia_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1932), \"FILIPPO II di Macedonia\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/filippo-ii-di-macedonia_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm nedeni için Momigliano \"çok belirsiz saikler\" der. Doğum yılı yaklaşıktır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-philippos2-makedon",
+  "baslik": "II. Philippos nasıl hatırlandı?",
+  "olay": [
+   "-0335-01-01|II. Philippos Aigai'de öldürüldü; İskender tahta çıktı"
+  ],
+  "kisa": "Antik yazar Diodoros onu diplomasiyle en büyük krallığı kazanan hükümdar diye över; Yunanların özgürlüğünü kıran kral olarak da anılır.",
+  "metin": "Diodoros, Philippos'un tahta zayıf bir dayanakla çıkıp Yunan dünyasının en büyük egemenliğini kazandığını, bunu silahtan çok diplomasideki ustalığı ve içtenliğiyle başardığını yazar; ona göre kendisi de bununla savaş yiğitliğinden çok gurur duyardı. Treccani'nin tarih sözlüğü onu en yetenekli Makedonya kralı sayar ve birçok bakımdan oğlu İskender'den üstün görülebileceğini söyler, ama Yunanların ancak zorla boyun eğdiğini de ekler. Momigliano'ya göre çok sayıda evliliği ve aşırılıkları onu Yunanların çoğunun gözünde barbar gibi gösteriyordu; Yunanlarla uzlaşma çabası da sonuçsuz kaldı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Diodoros 16.95, çev. C. H. Oldfather (Loeb), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=16:chapter=95 ; Treccani, Dizionario di Storia, \"Filippo II re di Macedonia\": https://www.treccani.it/enciclopedia/filippo-ii-re-di-macedonia_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1932), \"FILIPPO II di Macedonia\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/filippo-ii-di-macedonia_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm nedeni için Momigliano \"çok belirsiz saikler\" der. Doğum yılı yaklaşıktır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-iskender-buyuk",
+  "baslik": "Büyük İskender kimdir?",
+  "olay": [
+   "-0335-01-01|II. Philippos Aigai'de öldürüldü; İskender tahta çıktı"
+  ],
+  "kisa": "İskender, MÖ 336'da Makedonya tahtına çıkıp on üç yılda Mısır'dan İndus'a uzanan bir imparatorluk kuran kraldır.",
+  "metin": "İskender MÖ 356'da Pella'da II. Philippos ile Olympias'ın oğlu olarak doğdu; 343'ten itibaren Aristoteles'ten ders aldı. Babası öldürülünce 336'da tahta çıktı, iç rakiplerini ortadan kaldırdı ve ayaklanan Thebai'yi yıktı. 334'te Hellespontos'u geçti; Granikos, Issos ve Gaugamela savaşlarında Pers ordularını yendi, Mısır'ı aldı ve İskenderiye'yi kurdu. Persepolis'teki saray yıkıldı. Hint seferinde Poros'u yendi, ama yorgun ordu daha ileri gitmeyi reddetti. 324'te Susa'ya döndü, Dareios'un kızıyla evlendi. Arabistan seferine hazırlanırken Babil'de hastalandı ve 323 Haziran'ında 33 yaşında öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Alessandro III re di Macedonia\": https://www.treccani.it/enciclopedia/alessandro-iii-re-di-macedonia/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Arrianos pasajı Yunanca metinden okunup Türkçeye aktarıldı (çeviri EMRELİC-A). Olay bağı tahta çıkış maddesi; kronolojide İskender'in ölüm maddesi bulunamadı. Atlas Gaugamela'yı astronomik yılla (-0330) yazar.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-iskender-buyuk",
+  "baslik": "Büyük İskender nasıl hatırlandı?",
+  "olay": [
+   "-0335-01-01|II. Philippos Aigai'de öldürüldü; İskender tahta çıktı"
+  ],
+  "kisa": "Arrianos kusurlarını eleştirdiğini söyler ama ona hayranlığından utanmaz; onu kötüleyenden bütün hayatını tartmasını ister.",
+  "metin": "MS 2. yüzyıl yazarı Arrianos, Anabasis'in sonunda şöyle der: İskender'i kötüleyen yalnız kınanacak işlerini öne sürmesin; bütün yaptıklarını bir araya koyup kendisinin kim olduğunu, İskender'in ise hangi talihe ve iki kıtanın tartışmasız krallığına ulaştığını düşünsün. Arrianos'a göre çağında İskender'in adının ulaşmadığı hiçbir halk, kent ve insan yoktu ve hiçbir insana benzemeyen bu adam tanrısal payı olmadan doğmuş olamazdı. Bununla birlikte kendisinin de onun bazı işlerini anlatısında eleştirdiğini, bunu doğruluk ve insanlığın yararı için yaptığını, ama İskender'e hayran olmaktan utanmadığını yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Arrianos, Anabasis 7.30 (A. G. Roos neşri, 1907, Yunanca metin), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0530:book=7:chapter=30",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Arrianos pasajı Yunanca metinden okunup Türkçeye aktarıldı (çeviri EMRELİC-A). Olay bağı tahta çıkış maddesi; kronolojide İskender'in ölüm maddesi bulunamadı. Atlas Gaugamela'yı astronomik yılla (-0330) yazar.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ptolemaios1",
+  "baslik": "I. Ptolemaios Soter kimdir?",
+  "olay": [
+   "-0304-01-01|Ptolemaios kendini kral ilan etti; Ptolemaios hanedanı resmen kuruldu"
+  ],
+  "kisa": "I. Ptolemaios, İskender'in komutanlarından olup Mısır'ı alan ve Ptolemaios hanedanını kuran kraldır.",
+  "metin": "Lagos'un oğlu Ptolemaios yaklaşık MÖ 366'da doğdu, İskender'in gençlik arkadaşıydı ve Hint seferinde sivrildi. İskender ölünce Mısır satraplığını aldı, Kyrenaika'yı ekledi; birliği korumak isteyen Perdikkas'ın girişimi boşa çıktı (321). Antigonos ve oğlu Demetrios ile defalarca savaştı; 312'de Gazze'de Demetrios'u yendi, 306'da Kıbrıs Salamis'inde ağır yenildi. 305'te kral unvanını aldı, İpsos sonrasında Koile-Suriye'yi ele geçirdi, Kıbrıs'ı geri aldı. 285'te tahtı Berenike'den olan oğluna bıraktı ve kısa süre sonra öldü. İskender seferinin tarihini de yazdı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia, \"Tolomeo I Sotere\": https://www.treccani.it/enciclopedia/tolomeo-i-sotere_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1937), \"TOLOMEO I Sotere, re d'Egitto\", yazar Evaristo Breccia - Arnaldo Momigliano: https://www.treccani.it/enciclopedia/tolomeo-i-sotere-re-d-egitto_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı kaynaklarda yaklaşık 283.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ptolemaios1",
+  "baslik": "I. Ptolemaios Soter nasıl hatırlandı?",
+  "olay": [
+   "-0304-01-01|Ptolemaios kendini kral ilan etti; Ptolemaios hanedanı resmen kuruldu"
+  ],
+  "kisa": "Yiğit komutan ve bilge devlet adamı olarak anılır; Arrianos onun İskender tarihini en güvenilir kaynaklar arasında sayar.",
+  "metin": "Antik yazar Iustinus, Ptolemaios'un askerî başarılarıyla büyük ün kazanarak öldüğünü ve tahtı en küçük oğluna bırakırken gerekçesini halka açıkladığını anlatır. Treccani tarih sözlüğü onu yiğit bir savaşçı ve bilge bir siyasetçi sayar; Mısır'ın Roma çağına dek süren askerî, siyasî ve idarî düzenini ona borçlu olduğunu yazar. İtalyan Ansiklopedisi'ne göre Arrianos onun İskender tarihini büyük saygıyla kullanır. Aynı madde bu anlatının taraflarını da gösterir: İskender'in öngörüsünü ve yumuşaklığını öne çıkarma eğilimi taşır, olaylara bir Yunan gibi değil bir Makedon gibi bakar ve öteki yardımcıları geri planda bırakır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Iustinus, Epitome 16.2, çev. J. S. Watson (1853): https://www.attalus.org/translate/justin2.html ; Treccani, Dizionario di Storia, \"Tolomeo I Sotere\": https://www.treccani.it/enciclopedia/tolomeo-i-sotere_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1937), \"TOLOMEO I Sotere, re d'Egitto\", yazar Evaristo Breccia - Arnaldo Momigliano: https://www.treccani.it/enciclopedia/tolomeo-i-sotere-re-d-egitto_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı kaynaklarda yaklaşık 283.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-seleukos1",
+  "baslik": "I. Seleukos Nikator kimdir?",
+  "olay": [
+   "-0280-01-01|Selevkos I Ptolemaios Keraunos tarafından öldürüldü; I. Antiokhos tahta çıktı"
+  ],
+  "kisa": "I. Seleukos, Babil'den başlayarak İskender imparatorluğunun Asya topraklarının büyük bölümünü birleştiren Seleukos hanedanının kurucusudur.",
+  "metin": "Seleukos yaklaşık MÖ 355'te Makedonya'da doğdu, İskender'le Asya'ya gitti. İskender'in ölümünde süvari komutanı oldu; 321'de Perdikkas'a karşı suikasta katıldı ve Babil satraplığını aldı. Antigonos'tan kaçıp üç yıl Ptolemaios'un yanında savaştı; 312'de küçük bir orduyla Babil'i geri aldı, Seleukos çağı bu yılla başlar. 306'da kral unvanı aldı. 301'de İpsos'ta Lisimakhos ile birlikte Antigonos'u yendi, Antakya'yı merkez yaptı. Demetrios'u esir aldı; 281'de Kurupedion'da Lisimakhos'u yendi. Makedonya'ya geçerken Lysimakheia'da Ptolemaios Keraunos tarafından öldürüldü; oğlu Antiokhos yerine geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia, \"Seleuco I Nicatore\": https://www.treccani.it/enciclopedia/seleuco-i-nicatore_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1936), \"SELEUCO I Nicatore\", yazar Evaristo Breccia: https://www.treccani.it/enciclopedia/seleuco-i-nicatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Arrianos pasajı Yunanca metinden okunup aktarıldı. Ölüm: DS 280, EI 281 sonu; metinde yalnız 281 Kurupedion yılı verildi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-seleukos1",
+  "baslik": "I. Seleukos Nikator nasıl hatırlandı?",
+  "olay": [
+   "-0280-01-01|Selevkos I Ptolemaios Keraunos tarafından öldürüldü; I. Antiokhos tahta çıktı"
+  ],
+  "kisa": "Arrianos onu İskender'in ardıllarının en büyüğü ve en kral yaradılışlısı sayar; modern anlatı yerli halkla iyi ilişkisini vurgular.",
+  "metin": "Arrianos, İskender'den sonra iktidarı devralanlar arasında Seleukos'un en büyük kral olduğunu, düşünce yapısının en krala yaraşır olduğunu ve İskender'den sonra en geniş topraklara hükmettiğini tartışmasız bulur. Aynı bölümde, rüzgârın suya düşürdüğü kraliyet bağını bir denizcinin getirdiği, bazılarının bunu Seleukos'a yorduğu ve bunun ona büyük krallık haberi sayıldığı anlatılır. Treccani tarih sözlüğü de diadokhoslar arasında yönetimindeki yerli halkın sempatisini en iyi kazananın o olduğunu, idare reformu yaptığını ve ilk halefleriyle birlikte sadakatle ödüllendirildiğini yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Arrianos, Anabasis 7.22 (A. G. Roos neşri, 1907, Yunanca metin), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0530:book=7:chapter=22 ; Treccani, Dizionario di Storia, \"Seleuco I Nicatore\": https://www.treccani.it/enciclopedia/seleuco-i-nicatore_(Dizionario-di-Storia)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Arrianos pasajı Yunanca metinden okunup aktarıldı. Ölüm: DS 280, EI 281 sonu; metinde yalnız 281 Kurupedion yılı verildi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-demetrios-poliorketes",
+  "baslik": "Demetrios Poliorketes kimdir?",
+  "olay": [
+   "-0282-01-01|Demetrios Poliorketes Orontes kıyısındaki bir kalede öldü (MÖ 283)"
+  ],
+  "kisa": "Demetrios, kuşatma makineleriyle ün kazanan, bir süre Makedonya kralı olan ve Seleukos'un esiri olarak ölen Antigonos oğludur.",
+  "metin": "Antigonos Monophthalmos'un oğlu Demetrios yaklaşık MÖ 336'da doğdu. 307'de Atina'yı aldı ve demokrasiyi geri getirdi; 306'da Kıbrıs'ta Ptolemaios'u yendi, bunun üzerine baba oğul kral unvanı aldı. 305-304'teki uzun Rodos kuşatması sonuç vermedi. 301'de İpsos'ta Antigonos öldü, krallık dağıldı. Demetrios sonra Atina'yı yeniden aldı ve 294'te Makedonya kralı ilan edildi. Trakya ve Epir'e yönelik girişimleri boşa gitti. Babasının Asya'daki egemenliğini yeniden kurmak için çıktığı sefer felaketle bitti; Seleukos'a teslim oldu ve birkaç yıl sonra esaretteyken öldü. Oğlu Antigonos Gonatas Yunanistan'da tutundu.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia, \"Demetrio I detto il Poliorcete\": https://www.treccani.it/enciclopedia/demetrio-i-detto-il-poliorcete_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1931), \"DEMETRIO I di Macedonia, detto Poliorcete\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/demetrio-i-di-macedonia-detto-poliorcete_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Esaret süresi kaynaklarda farklı (DS 5, EI 3 yıl); metinde sayı verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-demetrios-poliorketes",
+  "baslik": "Demetrios Poliorketes nasıl hatırlandı?",
+  "olay": [
+   "-0282-01-01|Demetrios Poliorketes Orontes kıyısındaki bir kalede öldü (MÖ 283)"
+  ],
+  "kisa": "Momigliano cesaretini ve kuşatma ustalığını över, ama babasıyla izlediği birlik siyasetini temelden kusurlu bulur.",
+  "metin": "Arnaldo Momigliano'ya göre Demetrios, İskender imparatorluğunun birliğini kendi yararlarına korumak için babasıyla birlikte olağanüstü bir kişisel cesaret ve özel bir stratejik beceriyle çalıştı; o güne dek görülmemiş makinelerle yürüttüğü kuşatmalardaki ince tekniği ona \"kuşatıcı\" lakabını kazandırdı. Ama girişim baştan temel bir kusur taşıyordu: baba oğul kendi devletleri içinde bile birliği kuramadı. Momigliano, sonunda oğluna bıraktığı Yunanistan'daki dayanağın değerini vurgular ve babasının atılgan işini çökerten planların askerî bakımdan görkemli, siyasî bakımdan temelsiz olduğunu yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"DEMETRIO I di Macedonia, detto Poliorcete\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/demetrio-i-di-macedonia-detto-poliorcete_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Esaret süresi kaynaklarda farklı (DS 5, EI 3 yıl); metinde sayı verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-lysimakhos",
+  "baslik": "Lysimakhos kimdir?",
+  "olay": [
+   "-0284-01-01|Lysimakhos Pyrrhos'u Makedonya'dan çıkardı ve Makedonya'nın tek kralı oldu"
+  ],
+  "kisa": "Lysimakhos, İskender'in ardından Trakya'yı alıp Tuna'dan Toros'a uzanan bir krallık kuran komutandır.",
+  "metin": "Lysimakhos MÖ 360-355 dolaylarında doğdu ve İskender'in Asya seferinde yiğitliğiyle tanındı. 323'te Trakya ona verildi. İmparatorluğun birliğini isteyen Perdikkas ve Eumenes'e, sonra Antigonos'a karşı savaştı. 309-308'de Lysimakheia'yı kurdu, ardından kral unvanı aldı. 301'deki İpsos zaferiyle Küçük Asya'nın batı ve kuzeyinde genişledi; Demetrios'la uzun savaştan sonra Makedonya ve Tesalya'yı da aldı. Son yıllarında üçüncü eşi Arsinoe'nin etkisiyle oğlu Agathokles öldürüldü. Seleukos Küçük Asya'ya ilerledi ve 281'de Kurupedion'da Lysimakhos öldü; topraklarının tümü galibe geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Lisimaco re di Tracia\": https://www.treccani.it/enciclopedia/lisimaco-re-di-tracia/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Agathokles'in ölüm biçimi antik anlatıdır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-lysimakhos",
+  "baslik": "Lysimakhos nasıl hatırlandı?",
+  "olay": [
+   "-0284-01-01|Lysimakhos Pyrrhos'u Makedonya'dan çıkardı ve Makedonya'nın tek kralı oldu"
+  ],
+  "kisa": "Modern ansiklopedi onu iyi örgütçü ve siyasetçi sayar; antik yazar Iustinus ise oğlunu öldürtmesini insanlık dışı bulur.",
+  "metin": "Treccani maddesine göre Lysimakhos topraklarının yönetiminde mükemmel bir düzenleyici, aynı zamanda yetkin bir siyasetçi ve strateji ustasıydı. Antik yazar Iustinus ise onun sonunu başka bir yerden anlatır: tahta halef gösterdiği ve birçok savaşı onun eliyle başarıyla yürüttüğü oğlu Agathokles'e, yalnız bir baba için değil bir insan için de doğaya aykırı bir kin besleyip onu üvey annesi Arsinoe aracılığıyla zehirletti. Iustinus'a göre bu, felaketlerinin başlangıcı oldu; yas tutan büyükler öldürüldü, kaçabilenler ve ordu komutanları Seleukos'a geçip onu savaşa kışkırttı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia on line, \"Lisimaco re di Tracia\": https://www.treccani.it/enciclopedia/lisimaco-re-di-tracia/ ; Iustinus, Epitome 17.1, çev. J. S. Watson (1853): https://www.attalus.org/translate/justin2.html",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Agathokles'in ölüm biçimi antik anlatıdır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-pyrrhos",
+  "baslik": "Pyrrhos kimdir?",
+  "olay": [
+   "-0271-01-01|Pyrrhos Argos'ta öldü"
+  ],
+  "kisa": "Pyrrhos, İtalya ve Sicilya'da Roma ile Kartaca'ya karşı savaşan ve Argos'ta ölen Epir kralıdır.",
+  "metin": "Pyrrhos MÖ 319 dolaylarında Epir kralı Aiakides'in oğlu olarak doğdu; bebekken İllirya'ya kaçırıldı. Çocukken tahta oturtuldu (307), sonra kovuldu ve 297'de Mısır yardımıyla döndü. Demetrios'a karşı savaşıp Makedonya'nın bir kısmını aldı, ancak Lysimakhos karşısında kayba uğradı. Taranto'nun çağrısıyla İtalya'ya geçti; Herakleia ve Ascoli'de Romalıları yendi ama barışa zorlayamadı. Sicilya'da Kartacalıları geriletti, Rumların hoşnutsuzluğu üzerine döndü. 275'teki Benevento savaşından sonra Yunanistan'a geçti, Antigonos Gonatas ve Sparta ile savaştı ve Argos'a girme girişiminde öldü (272).",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Pirro re d'Epiro\": https://www.treccani.it/enciclopedia/pirro-re-d-epiro/ ; Treccani, Enciclopedia Italiana (1935), \"PIRRO\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/pirro_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Doğum yılı 319 ya da 318. Ölüm yılı 272 (kronoloji maddesi astronomik -0271).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-pyrrhos",
+  "baslik": "Pyrrhos nasıl hatırlandı?",
+  "olay": [
+   "-0271-01-01|Pyrrhos Argos'ta öldü"
+  ],
+  "kisa": "Antik gelenek onu eşsiz bir komutan sayar; De Sanctis ise aşırı atılganlığını ve olanaklı olanı görememesini eleştirir.",
+  "metin": "Iustinus, yazarların çoğunun ne kendi çağında ne öncesinde hiçbir kralın Pyrrhos ile kıyaslanamayacağını, ondan daha dürüst ve adil birine seyrek rastlandığını söylediğini aktarır; aynı yazar onun egemenlik kazanmayı korumaktan çok daha iyi bildiğini de yazar. Modern tarihçi Gaetano De Sanctis ise onu yiğit asker ve deneyimli subay sayar, ama Epaminondas ya da Hannibal gibi yaratıcı dehadan yoksun bulur; aşırı gözüpekliği başarısızlıklarını, sonunda ölümünü açıklar. Siyasette geniş görüşlüydü, ancak olanaklı olanın somut duygusu eksikti; hırsı için suikasta başvurmaktan da çekinmedi.",
+  "kesinlik": "tartismali",
+  "kaynak": "Iustinus, Epitome 25.4-5, çev. J. S. Watson (1853): https://www.attalus.org/translate/justin4.html ; Treccani, Enciclopedia Italiana (1935), \"PIRRO\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/pirro_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Doğum yılı 319 ya da 318. Ölüm yılı 272 (kronoloji maddesi astronomik -0271).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-antigonos-gonatas",
+  "baslik": "Antigonos Gonatas kimdir?",
+  "olay": [
+   "-0275-01-01|Antigonos Gonatas Makedonya kralı oldu: Antigonid hanedanı kalıcılaştı"
+  ],
+  "kisa": "Antigonos Gonatas, Galatları yendikten sonra Makedonya'ya yerleşip Antigonid hanedanını kalıcılaştıran kraldır.",
+  "metin": "Demetrios Poliorketes ile Phila'nın oğlu Antigonos yaklaşık MÖ 320'de doğdu. Babası esir düşünce kendini onun yerine rehin sunmak istedi, Seleukos kabul etmedi. 283'te babası ölünce kral unvanını aldı; ama Makedonya'ya ancak Lysimakheia yakınında Galatları yendikten sonra, 277'de tam egemen oldu. Pyrrhos'a karşı savaşıp onu yendi. Khremonides Savaşı Atina'nın yenilgisiyle bitti; Mısır'a karşı deniz başarıları Ege'de üstünlük sağladı. Aitol ve Akha birlikleri direndiği için Yunanistan egemenliğini kuramadı; Aratos Korinthos'u elinden aldı. Sarayı edebiyatçıların, tarihçilerin ve şairlerin buluşma yeri oldu. 239'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia, \"Antigono II Gonata\": https://www.treccani.it/enciclopedia/antigono-ii-gonata_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1929), \"ANTIGONO Gonata\", yazar Giuseppe Corradi: https://www.treccani.it/enciclopedia/antigono-gonata_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. \"Nasıl hatırlandı\" kartı yazılmadı: okunan maddelerde değerlendirme yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-antiokhos3",
+  "baslik": "III. Antiokhos kimdir?",
+  "olay": [
+   "-0186-07-03|III. Antiokhos Susa'da bir tapınağı soyarken öldürüldü"
+  ],
+  "kisa": "III. Antiokhos, doğu eyaletlerini yeniden bağlayıp krallığı genişleten, sonra Roma'ya yenilen Seleukos kralıdır.",
+  "metin": "III. Antiokhos MÖ 242 dolaylarında doğdu ve 223'te kardeşinin yerine tahta çıktı. Ayaklanan satraplarla uğraştı; Koile-Suriye için Mısır'a karşı savaşta 217'de Raphia'da yenildi. 212-205 arasındaki doğu seferinde Part ve Baktriya'yı yeniden kendine bağladı, ardından Koile-Suriye'yi aldı. Kendini Roma'ya karşı Yunan özgürlüğünün savunucusu sayarak 192'de Yunanistan'a geçti; 191'de Thermopylai'de, sonra Magnesia'da yenildi. 188'deki Apameia barışıyla Toroslar'ın kuzeyindeki Asya'yı bıraktı ve ağır tazminat yükümlendi. Doğu'ya yeni bir seferde Elymais'te Bel tapınağının hazinesine el koymak isterken öldürüldü; yerine oğlu Seleukos geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Antioco III il Grande di Siria\": https://www.treccani.it/enciclopedia/antioco-iii-il-grande-di-siria/ ; Treccani, Enciclopedia Italiana (1929), \"ANTIOCO III di Siria, detto il Grande\", yazar Giuseppe Corradi: https://www.treccani.it/enciclopedia/antioco-iii-di-siria-detto-il-grande_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı 187-186.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-antiokhos3",
+  "baslik": "III. Antiokhos nasıl hatırlandı?",
+  "olay": [
+   "-0186-07-03|III. Antiokhos Susa'da bir tapınağı soyarken öldürüldü"
+  ],
+  "kisa": "Polybios doğu seferinin onu krallığa lâyık gösterdiğini yazar; modern anlatı başarılarını ve zayıflıklarını birlikte sayar.",
+  "metin": "Polybios, doğu seferiyle Antiokhos'un yukarı satraplıkları, kıyı kentlerini ve Toros'un bu yanındaki hükümdarları egemenliğine aldığını, gözüpekliği ve enerjisiyle uyruklarını etkileyip krallığını pekiştirdiğini ve bu seferin Avrupalıları da Asyalıları da onun krallık iktidarına lâyık olduğuna inandırdığını yazar. Giuseppe Corradi'nin İtalyan Ansiklopedisi maddesi ise onu kimi zaman zayıf ve kararsız bulur; ama güç anlarda ölçülü sağduyu, hayranlık uyandırıcı bir etkinlik ve enerji gösterdiğini, antik ve modern yazarların kınamalarına karşın böyle olduğunu savunur. Aynı yazara göre krallığı küçülmüş ve zor durumda bıraktı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Polybios, Histories 11.34, çev. E. S. Shuckburgh (1889), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0234:book=11:chapter=34 ; Treccani, Enciclopedia Italiana (1929), \"ANTIOCO III di Siria, detto il Grande\", yazar Giuseppe Corradi: https://www.treccani.it/enciclopedia/antioco-iii-di-siria-detto-il-grande_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı 187-186.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-antiokhos4",
+  "baslik": "IV. Antiokhos Epiphanes kimdir?",
+  "olay": [
+   "-0167-01-01|«Eleusis Günü»: Roma elçisi Popilius Laenas IV. Antiokhos'u Mısır'dan geri çekilmeye zorladı"
+  ],
+  "kisa": "IV. Antiokhos, Roma'da rehinlikten tahta yükselen, Mısır seferi Roma'ca durdurulan ve Yahudilerle din çatışmasına giren Seleukos kralıdır.",
+  "metin": "III. Antiokhos'un oğlu olan Antiokhos yaklaşık MÖ 215'te doğdu; Magnesia yenilgisinden sonra Roma'ya rehin gitti ve yaklaşık on dört yıl orada kaldı. 175'te Bergama krallarının ve Roma'nın desteğiyle tahtı aldı. Yönetimi düzenledi, orduyu yeniledi, Helenistik kentleri destekledi. Koile-Suriye için Mısır'la savaştı, Pelusion'da üstün geldi, ama Roma ilerlemesini yasakladı ve o da boyun eğdi. Kudüs tapınağını Zeus'a adaması ağır bir din çatışmasına yol açtı. Sonra doğuya yöneldi, az başarı elde etti ve Persis'teki Tabai'de öldü; oğlu için bir naiplik kurmuştu.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Antioco IV Epifane di Siria\": https://www.treccani.it/enciclopedia/antioco-iv-epifane-di-siria/ ; Treccani, Enciclopedia Italiana (1929), \"ANTIOCO IV di Siria, detto Epifane\", yazar Raimondo Bacchisio Motzo: https://www.treccani.it/enciclopedia/antioco-iv-di-siria-detto-epifane_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı 164 (DS) / 163 (EI); metinde yıl verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-antiokhos4",
+  "baslik": "IV. Antiokhos Epiphanes nasıl hatırlandı?",
+  "olay": [
+   "-0167-01-01|«Eleusis Günü»: Roma elçisi Popilius Laenas IV. Antiokhos'u Mısır'dan geri çekilmeye zorladı"
+  ],
+  "kisa": "Halkın arasında dolaşan tuhaf davranışlı kral diye \"Deli\" lakabıyla alaya alındı; Yahudi geleneği onu zulmün simgesi yaptı.",
+  "metin": "Polybios, adı \"Epiphanes\" olan kralı yaptıkları yüzünden \"Epimanes\" (deli) diye de anar: saraydan gizlice çıkıp kuyumcu dükkânlarında söyleşir, sıradan yabancılarla içer, Roma adaylarının kılığına girip oy isterdi; kimi onu iyi huylu bulur, kimi deli sayardı. Aynı yazar tanrılara kurban ve armağanlarda önceki bütün kralları aştığını da belirtir. Motzo'ya göre Yahudi yazarlar onu Tanrı'nın cezasına yazgılı zalimin örneği yaptı. Treccani'nin kısa maddesi ise Yahudi geleneğinin sertliğine karşın özellikle yönetim alanında niteliksiz olmadığını söyler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Polybios, Histories 26.1, çev. E. S. Shuckburgh (1889), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0234:book=26:chapter=1 ; Treccani, Enciclopedia Italiana (1929), \"ANTIOCO IV di Siria, detto Epifane\", yazar Raimondo Bacchisio Motzo: https://www.treccani.it/enciclopedia/antioco-iv-di-siria-detto-epifane_(Enciclopedia-Italiana)/ ; Treccani, Enciclopedia on line, \"Antioco IV Epifane di Siria\": https://www.treccani.it/enciclopedia/antioco-iv-epifane-di-siria/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı 164 (DS) / 163 (EI); metinde yıl verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-kleopatra7",
+  "baslik": "VII. Kleopatra kimdir?",
+  "olay": [
+   "-0050-01-01|VII. Kleopatra Mısır tahtına çıktı (MÖ 51-30)"
+  ],
+  "kisa": "VII. Kleopatra, Caesar ve Antonius ile ittifak kurup Roma'ya karşı doğu monarşisi tasarlayan son Ptolemaios hükümdarıdır.",
+  "metin": "Ptolemaios Auletes'in kızı Kleopatra, MÖ 51'de babasının vasiyetiyle 17-18 yaşında, kardeşiyle birlikte tahta çıktı. Saray çevresi onu uzaklaştırdı; Caesar İskenderiye'ye gelince onun yanında yer aldı ve İskenderiye Savaşı'ndan sonra tahta geri döndü. 47'de Caesarion'u doğurdu, Roma'ya gitti, Caesar öldürülünce Mısır'a döndü. Philippi'den sonra Antonius ile birleşti; üç çocukları oldu. Antonius onun çocuklarına doğu toprakları dağıttı; 32'de Roma, kraliçeye savaş açtı. 31'de Actium'da yenildiler, 30'da Octavianus Mısır'a girdi; Antonius kendini öldürdü, Kleopatra da zafer alayında yürümemek için nasıl olduğu tam bilinmeyen bir biçimde canına kıydı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Dizionario di Storia, \"Cleopatra\": https://www.treccani.it/enciclopedia/cleopatra_(Dizionario-di-Storia)/ ; Treccani, Enciclopedia Italiana (1931), \"CLEOPATRA VII, detta Filopatore\", yazar Evaristo Breccia: https://www.treccani.it/enciclopedia/cleopatra-vii-detta-filopatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Kardeş-eş numaralandırması kaynaklar arasında farklı olduğu için metinde verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-kleopatra7",
+  "baslik": "VII. Kleopatra nasıl hatırlandı?",
+  "olay": [
+   "-0050-01-01|VII. Kleopatra Mısır tahtına çıktı (MÖ 51-30)"
+  ],
+  "kisa": "Plutarkhos güzelliğinden çok sohbetinin çekiciliğini ve dil yeteneğini anlatır; Roma anlatısındaki yoz kadın imgesine modern tarihçi karşı çıkar.",
+  "metin": "Plutarkhos, anlatılanlara göre güzelliğinin kendi başına eşsiz ya da görenleri çarpacak türden olmadığını, ama sohbetinin karşı konulmaz bir çekiciliği bulunduğunu yazar. Sesinde tatlılık vardı; dilini çok telli bir çalgı gibi istediği dile çevirir, yabancılarla çoğunlukla çevirmensiz konuşurdu. Ondan önceki Mısır kralları yerli dili öğrenmeye bile uğraşmamıştı. İtalyan Ansiklopedisi'nde Evaristo Breccia, ahlakça nasıl yargılanırsa yargılansın onun yoz bir fahişe değil, yenmeyi ve egemen olmayı düşleyen, Roma'nın imparatorluk yazgısını umutsuzca engellemeye cesaret eden güçlü bir kişilik olduğunu söyler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Plutarkhos, Antonius 27, çev. B. Perrin (Loeb), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0007:chapter=27 ; Treccani, Enciclopedia Italiana (1931), \"CLEOPATRA VII, detta Filopatore\", yazar Evaristo Breccia: https://www.treccani.it/enciclopedia/cleopatra-vii-detta-filopatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Kardeş-eş numaralandırması kaynaklar arasında farklı olduğu için metinde verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-philippos5",
+  "baslik": "V. Philippos kimdir?",
+  "olay": [
+   "-0196-01-01|Kynoskephalai: Roma V. Philippos'u yendi; Makedonya Yunanistan'dan çekilmeye mecbur kaldı"
+  ],
+  "kisa": "V. Philippos, Hannibal ile ittifak yapan, Kynoskephalai'de Roma'ya yenilen ve sonra gücünü yeniden toplamaya çalışan Makedonya kralıdır.",
+  "metin": "II. Demetrios'un oğlu Philippos yaklaşık MÖ 237'de doğdu; babası ölünce vasisi Antigonos Doson yönetti, 221'de genç yaşta kral oldu. Aitollerle savaştı, 215'te Hannibal ile ittifak kurdu; Roma ona karşı bir koalisyon çıkardı. 201'de Rodos ve Attalos karşısında ağır bir deniz yenilgisi aldı. 197'de Kynoskephalai'de Romalılara yenildi ve ağır koşullar kabul etti. Sonraki yıllarda Roma ile iyi geçindi, haraçtan kurtuldu ve Tesalya gibi bölgeleri yeniden aldı. Roma ile iş birliği kuşkusuyla oğlu Demetrios'u ölüme mahkûm etti. 179'da yeni bir hesaplaşma hazırlığı içinde öldü; yerine Perseus geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Filippo V di Macedonia\": https://www.treccani.it/enciclopedia/filippo-v-di-macedonia/ ; Treccani, Enciclopedia Italiana (1932), \"FILIPPO V di Macedonia\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/filippo-v-di-macedonia_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. De Sanctis'in \"son Yunan\" yargısı 1932 tarihyazımına aittir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-philippos5",
+  "baslik": "V. Philippos nasıl hatırlandı?",
+  "olay": [
+   "-0196-01-01|Kynoskephalai: Roma V. Philippos'u yendi; Makedonya Yunanistan'dan çekilmeye mecbur kaldı"
+  ],
+  "kisa": "Polybios üstün yeteneklerinin doğuştan, kusurlarının yaşla büyüdüğünü yazar; De Sanctis ise onu bağımsızlık savaşının simgesi sayar.",
+  "metin": "Polybios, Philippos'tan önceki hiçbir kralın hükümdarlık için daha iyi niteliklere ve daha ağır kusurlara sahip olmadığını söyler; ona göre iyi nitelikler doğuştandı, kusurlar ise yaşlandıkça büyüdü. Aynı yazar, Argos'ta halktan biri gibi görünmek için tacını ve erguvanını çıkarıp kadınlara ve ailelerine zorbalık ettiğini anlatır. Modern tarihçi De Sanctis ise onda strateji dehası bulmaz, öfkesine hâkim olamayışını ve zalimliklerini kınar; yine de Roma tehlikesini başından gördüğünü, bütün gücünü Roma'ya karşı mücadeleye verdiğini ve \"Yunanların sonuncusu\" adını hak ettiğini savunur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Polybios, Histories 10.26, çev. E. S. Shuckburgh (1889), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0234:book=10:chapter=26 ; Treccani, Enciclopedia Italiana (1932), \"FILIPPO V di Macedonia\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/filippo-v-di-macedonia_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. De Sanctis'in \"son Yunan\" yargısı 1932 tarihyazımına aittir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-perseus-makedon",
+  "baslik": "Perseus kimdir?",
+  "olay": [
+   "-0167-06-22|Pydna: Aemilius Paullus Perseus'u yendi; Antigonid krallığı sona erdi"
+  ],
+  "kisa": "Perseus, Pydna'da Roma'ya yenilerek Antigonid krallığı kendisiyle sona eren son Makedonya kralıdır.",
+  "metin": "V. Philippos'un oğlu Perseus yaklaşık MÖ 213'te doğdu ve genç yaşta babasıyla savaşa katıldı. Romalılara yakınlığı yüzünden kardeşi Demetrios ile çatıştı ve babasını onu öldürtmeye yöneltti. 179'da tahta çıkınca Roma ile antlaşmayı yeniledi, ama siyasî ve askerî hazırlığı sürdürdü. Bergama kralı Eumenes, Roma Senatosu'nu savaşa kışkırttı (171). Perseus ilk iki yılda Kallinikos'ta olduğu gibi bazı başarılar kazandı, ancak bunlardan yararlanamadı. 168'de Pydna'da elverişsiz koşullarda savaşıp bozguna uğradı, teslim oldu ve 167'de Aemilius Paullus'un zafer alayında yürütüldü. Alba Fucens'te gözetim altında öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia on line, \"Perseo re di Macedonia\": https://www.treccani.it/enciclopedia/perseo-re-di-macedonia/ ; Treccani, Dizionario di Storia, \"Perseo\": https://www.treccani.it/enciclopedia/perseo_(Dizionario-di-Storia)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı 165 ya da 162; metinde verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-perseus-makedon",
+  "baslik": "Perseus nasıl hatırlandı?",
+  "olay": [
+   "-0167-06-22|Pydna: Aemilius Paullus Perseus'u yendi; Antigonid krallığı sona erdi"
+  ],
+  "kisa": "Polybios tahta çıkışındaki vakarlı ve ölçülü görünüşünü över; modern tarihçi De Sanctis yenilgiyi onun beceriksizliğine bağlar.",
+  "metin": "Polybios, Perseus'un krallığının başında sürgünleri ve borçluları geri çağırıp borçları sildiğini, böylece Yunanlar arasında büyük umutlar uyandırdığını anlatır. Ona göre görünüşü etkileyiciydi, devlet adamına gereken bedensel nitelikleri vardı, duruşu yaşına yaraşır bir ağırlık taşıyordu; babasının şarap ve kadın düşkünlüğünden kaçınmış, sofrada ölçülü kalmıştı. Buna karşılık Gaetano De Sanctis, V. Philippos'u anlatırken onun hazırladığı hesaplaşmanın en çok halefinin yetersizliği yüzünden başarısız olduğunu yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Polybios, Histories 25.3, çev. E. S. Shuckburgh (1889), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0234:book=25:chapter=3 ; Treccani, Enciclopedia Italiana (1932), \"FILIPPO V di Macedonia\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/filippo-v-di-macedonia_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Ölüm yılı 165 ya da 162; metinde verilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-dionysios1",
+  "baslik": "I. Dionysios kimdir?",
+  "olay": [
+   "-0404-01-01|I. Dionysios Sirakuza'da tiran oldu"
+  ],
+  "kisa": "I. Dionysios, Kartaca tehdidi altında Syrakusa'da tiranlığını kuran ve Sicilya ile Güney İtalya'ya yayılan hükümdardır.",
+  "metin": "Hermokrates'in oğlu Dionysios yaklaşık MÖ 432'de doğdu. Hermokrates adlı siyasetçinin yandaşı olarak yükseldi. Akragas'ın Kartacalılara düşmesinden sonra strategos seçildi, meslektaşlarını suçlayarak uzaklaştırdı ve bir muhafız birliği edindi. Aristokrat süvarilerin ayaklanmasını bastırdı; salgının da yardımıyla yapılan barışta Kartaca onun Syrakusa'daki egemenliğini tanıdı. Sonra Rhegion ve Kaulonia üzerine yürüdü, 386'da Rhegion'u yıktı; Adriyatik'te koloniler kurdu. Kartaca ile yeni savaş ağır bir barışla bitti. 367'de, sonuca ulaşamadığı son bir sefer sırasında öldü. Trajedi de yazdı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"DIONISIO I il Vecchio tiranno di Siracusa\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/dionisio-i-il-vecchio-tiranno-di-siracusa_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Kronoloji maddesi -0404 (MÖ 405) tiranlık başlangıcıdır. Doğum yılı yaklaşık.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-dionysios1",
+  "baslik": "I. Dionysios nasıl hatırlandı?",
+  "olay": [
+   "-0404-01-01|I. Dionysios Sirakuza'da tiran oldu"
+  ],
+  "kisa": "Atina etkisindeki gelenek ona kötü ün bıraktı; Momigliano ise onu Batı Yunan uygarlığının en yetenekli savunucusu sayar.",
+  "metin": "Arnaldo Momigliano'ya göre tiranlık iç çatışmaları zorla bastırdığı ve askerî sorunu her şeyin önüne koyduğu için Yunanların gözünde nefret edilen bir çareydi; Dionysios'un bütün işine eşlik eden inatçı kin bundan doğdu. Yüzyıllarca süren kötü ünü ise özellikle Atina'da ya da Atina etkisiyle işlenen gelenek yarattı. Momigliano bu adamın yine de Batı'da Yunan uygarlığının en yetenekli ve yorulmaz savunucusu olduğunu, şair, hele trajedi şairi olarak uygarlığın ince biçimlerine de yabancı olmadığını savunur. Sonuç: Sicilya'da Yunan uygarlığı kurtuldu, ama siyasî yapısı çabuk çökecekti.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"DIONISIO I il Vecchio tiranno di Siracusa\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/dionisio-i-il-vecchio-tiranno-di-siracusa_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Kronoloji maddesi -0404 (MÖ 405) tiranlık başlangıcıdır. Doğum yılı yaklaşık.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-hieron2",
+  "baslik": "II. Hieron kimdir?",
+  "olay": [
+   "-0262-01-01|II. Hieron Roma ile ittifak yaptı: Doğu Sicilya Roma'nın müttefiki oldu"
+  ],
+  "kisa": "II. Hieron, Mamertinleri yenerek Syrakusa kralı olan ve Roma ile ittifakıyla kentine yarım yüzyıllık barış sağlayan hükümdardır.",
+  "metin": "Hieron yaklaşık MÖ 306'da Syrakusa'da doğdu ve Pyrrhos'un Sicilya seferi sırasında subay olarak sivrildi. 275-274 dolaylarında askerler onu komutan seçti; kentte strategos tanındı. Mamertinleri Longanos ırmağı kıyısında yenince kral ilan edildi. Önce Kartaca ile birlikte Romalılara karşı Messana'yı kuşattı, Roma üstün gelince 263'te anlaşıp topraklarının yarısını korudu ve tazminat ödedi. Bu ittifaka ömrü boyunca bağlı kaldı. Surlarını Arkhimedes'in tasarladığı makinelerle güçlendirdi, vergi yasası sonradan Romalılarca benimsendi. 215'te öldü; oğlu Gelon daha önce öldüğü için tahtı genç torunu Hieronymos'a bıraktı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1932), \"GERONE II\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/gerone-ii_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Polybios kesiti 7.8 (Hieron'un karakteri).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-hieron2",
+  "baslik": "II. Hieron nasıl hatırlandı?",
+  "olay": [
+   "-0262-01-01|II. Hieron Roma ile ittifak yaptı: Doğu Sicilya Roma'nın müttefiki oldu"
+  ],
+  "kisa": "Polybios, kimseyi öldürmeden ya da sürmeden kral olan ve elli dört yıl barışı koruyan bir hükümdar diye över.",
+  "metin": "Polybios'a göre Hieron servet, ün ya da başka bir talih üstünlüğü olmadan, kendi yeteneğiyle Syrakusa ve müttefiklerinin kralı oldu; bunu yaparken tek bir yurttaşı öldürmedi, sürmedi, rahatsız etmedi ve iktidar onun karakterini değiştirmedi. Elli dört yıllık saltanatında ülkede barış sağladı, birkaç kez iktidarı bırakmak istedi ama yurttaşlar engelledi; doksan yaşını aklı yerinde aştı. De Sanctis de geleneğin onu haklı olarak yumuşak, cömert ve aydın bir hükümdar saydığını yazar, ancak Roma'ya verdiği desteğin Yunan Sicilya'nın boyun eğmesini kolaylaştırdığını ekler.",
+  "kesinlik": "kesin",
+  "kaynak": "Polybios, Histories 7.8, çev. E. S. Shuckburgh (1889), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0234:book=7:chapter=8 ; Treccani, Enciclopedia Italiana (1932), \"GERONE II\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/gerone-ii_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Polybios kesiti 7.8 (Hieron'un karakteri).",
+  "yayin_adayi": true
  }
 ];
