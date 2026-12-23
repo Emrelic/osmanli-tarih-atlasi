@@ -1,0 +1,101 @@
+kimlik	gun	devlet	yer_id	eski_tur	yeni_tur	dosya	satir
+m-000785	-0254-01-01	qin-devleti	Luoyang	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	18
+m-001070	0023-10-06	gengshi	Xi'an (Chang'an)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	47
+m-001168	0189-01-01	gongsun-liaodong	Liaoyang	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	50
+m-001277	0308-08-04	han-zhao	Pingyang (Linfen)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_cin_sanguo.js	520
+m-001290	0316-12-11	han-zhao	Xi'an (Chang'an)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_cin_sanguo.js	680
+m-001313	0350-01-01	ran-wei	Ye	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	57
+m-001317	0352-09-08	onceki-yan	Ye	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	58
+m-001724	0546-01-01	liang-guney	Hanoi (Thăng Long)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	2518
+m-001889	0602-01-01	sui	Hanoi (Thăng Long)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	2648
+m-002047	0629-01-01	bizans	İskenderiye	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	15
+m-002153	0642-01-01	hulefa-yi-rasidin	Hemedan	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	9
+m-002169	0644-01-01	hulefa-yi-rasidin	Isfahan	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	24
+m-003356	0906-01-01	khuc-tu-tri	Hanoi (Thăng Long)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	3242
+m-003465	0920-01-01	liao-hanedani	Karakurum	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	93
+m-003529	0926-02-28	liao-hanedani	Dongjingcheng (Sanggyeong / Shangjing Longquanfu)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	94
+m-003581	0931-01-01	ziyari	Hemedan	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	10
+m-003604	0935-01-01	buveyhi	Hemedan	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	20
+m-003840	0966-01-01	12-su-quan	Hanoi (Thăng Long)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	3371
+m-004274	1019-01-01	rashtrakuta-kannauj	Kannauc	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	3567
+m-004382	1030-09-25	liao-hanedani	Liaoyang	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	104
+m-004506	1045-01-01	bizans	Ani	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	18
+m-004831	1076-12-13	apulya-dukaligi	Salerno	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	8
+m-005190	1104-05-08	song	Xining	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	107
+m-005239	1109-07-12	trablus-kontlugu	Trablusşam	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_once1281_geriye.js	6
+m-005527	1136-03-23	goryeo	Pyongyang	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	111
+m-005797	1160-01-01	saksonya-dukaligi	Mecklenburg	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_once1281_zincir_bati.js	26
+m-006207	1191-07-11	kudus-kralligi	Akkâ	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_once1281_geriye.js	14
+m-006512	1210-01-01	parihara-gwalior	Gvalyar (Gwalior)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	4041
+m-006627	1218-01-01	mogol-imparatorlugu	Balasagun (Ak-Beşim)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	115
+m-006651	1219-11-05	kudus-kralligi	Dimyat	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_once1281_geriye.js	15
+m-006654	1220-01-01	campa	Vijaya (Quy Nhơn)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	3192
+m-006680	1221-01-01	mogol-imparatorlugu	Hemedan	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	12
+m-006914	1236-01-01	parihara-gwalior	Gvalyar (Gwalior)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	4146
+m-006969	1239-01-01	mogol-imparatorlugu	Donets bozkırı	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	8
+m-007132	1249-05-16	fransa	Dimyat	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_once1281_geriye.js	18
+m-007452	1266-08-24	memluk	Misis (Yakapınar)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_antik_bizans_komsu.js	19
+m-007484	1270-01-01	memluk	Mısyâf (Maşyāf)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_once1281_zincir_bati.js	33
+m-007554	1275-01-01	singhasari	Jambi	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_dogu_500_1281.js	4432
+m-007697	1283-10-03	ingiltere	Aberffraw	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	19
+m-008658	1369-06-19	burgonya	Lille	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	26
+m-008826	1384-01-30	burgonya	Brüj (Brugge)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	27
+m-008941	1392-01-01	venedik	Draç	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_zincir_1281sonra_1024.js	10
+m-009292	1415-01-01	adal	Zeyla	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_zincir_1281sonra_1024.js	25
+m-009474	1430-08-04	burgonya	Brüksel	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	28
+m-009497	1433-04-12	burgonya	Amsterdam	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	29
+m-009602	1443-11-22	burgonya	Lüksemburg	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	30
+m-010291	1498-01-01	saksonya	Leeuwarden	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	32
+m-010341	1500-01-01	papalik	Rimini	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_italya_1115b.js	12
+m-010453	1507-05-01	argun	Eski Kandehar (Şehr-i Köhne)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	120
+m-010570	1515-01-01	habsburg-hollandasi	Stavoren (Starum)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	30
+m-010572	1515-01-01	habsburg-hollandasi	Leeuwarden	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	34
+m-011345	1558-04-02	toungoo	Lamphun (Haripuñjaya)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	31
+m-012226	1624-08-26	ming-hanedani	Penghu (Pescadores)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_adalar_dogu_asya.js	10
+m-012232	1625-06-05	ispanya	Breda	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	41
+m-012264	1629-09-14	hollanda	's-Hertogenbosch	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	42
+m-012425	1642-08-26	hollanda-formosa	San Salvador Kalesi, Heping Adasi (Keelung)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	39
+m-012482	1647-01-02	qing-hanedani	Çengdu (Chengdu)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	123
+m-012707	1668-05-02	fransa	Tournai	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	44
+m-012754	1673-07-01	fransa	Maastricht	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	45
+m-012786	1678-09-17	fransa	Ypres	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	47
+m-012795	1680-01-01	qing-hanedani	Kinmen (Jincheng / Quemoy)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_adalar_dogu_asya.js	11
+m-012851	1684-06-07	fransa	Lüksemburg	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	48
+m-012967	1691-04-10	fransa	Mons	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	49
+m-012986	1692-06-30	fransa	Namur	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	50
+m-013341	1723-01-01	asanti	Bono-Manso (Techiman kuzeyi)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	46
+m-013583	1743-08-18	rusya	Lappeenranta	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_iskandinavya.js	32
+m-014267	1795-10-01	fransa-cumhuriyet	Hasselt	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	56
+m-014268	1795-10-01	fransa-cumhuriyet	Eupen	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	57
+m-014359	1799-01-01	fransa-cumhuriyet	Lucca	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_avrupa_bati.js	576
+m-014623	1810-07-09	fransa-cumhuriyet	Leiden	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	58
+m-014721	1814-02-02	hollanda	Brüksel	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	60
+m-014733	1814-05-04	hollanda	Anvers (Antwerpen)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	61
+m-014741	1814-05-30	hollanda	's-Hertogenbosch	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	62
+m-014781	1815-06-09	prusya	Eupen	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	63
+m-015094	1830-10-04	belcika	Hasselt	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	66
+m-015276	1839-04-19	luksemburg-hollanda-birligi	Wiltz	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	67
+m-015327	1840-11-27	osmanli	Tiberya (Tabariyye / Tiberias)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta3.js	18
+m-015809	1864-06-04	kuca-hocalari	Kuça (Kuqa)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_zincir_1281sonra_1024.js	20
+m-015861	1867-01-01	yakub-beg	Kuça (Kuqa)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_zincir_1281sonra_1024.js	21
+m-016510	1896-01-20	ingiliz-altin-kiyisi	Bono-Manso (Techiman kuzeyi)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	70
+m-016782	1911-01-01	ingiliz-nijerya	Nri (Agukwu Nri)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	73
+m-017264	1918-01-31	sovyet-rusya	Hokand	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	131
+m-017477	1919-07-01	polonya	Haliç	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_zincir_1281sonra_1024.js	29
+m-017778	1924-09-16	sovyet-rusya	Taşkent	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	136
+m-017919	1934-03-21	cin-cumhuriyeti	Kaşgar	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	138
+m-017934	1934-10-10	cin-cumhuriyeti	Ruijin (Jiangxi)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_nokta2.js	81
+m-018026	1938-11-02	macaristan-naiplik	Ungvár (Uzhhorod)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	17
+m-018103	1940-05-18	almanya	Eupen	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_benelux.js	77
+m-018114	1940-06-28	sovyet-rusya	Akkirman	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	26
+m-018327	1944-06-20	sovyet-rusya	Viipuri (Vyborg)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_iskandinavya.js	55
+m-018496	1945-09-02	sovyet-rusya	Kunashiri (Furukamappu / Yuzhno-Kurilsk)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_adalar_dogu_asya.js	22
+m-018530	1947-07-18	pasifik-adalari-vesayet-toprak	Garapan (Saipan)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	74
+m-018539	1947-09-15	yunanistan	Rodos	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	80
+m-018569	1948-09-17	hindistan-cumhuriyeti	Haydarâbâd (Dekken)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	100
+m-018587	1949-10-20	cin-halk-cumhuriyeti	Gulca (Yining)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	142
+m-018589	1950-01-01	cin-halk-cumhuriyeti	Chiang Hung (Jinghong)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_asya_zincir_1024.js	143
+m-018592	1950-05-01	cin-halk-cumhuriyeti	Qiongzhou (Haikou)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_adalar_dogu_asya.js	25
+m-018593	1950-05-02	hindistan-cumhuriyeti	Çandernagor	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	116
+m-018611	1954-11-01	hindistan-cumhuriyeti	Pondişeri	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	128
+m-018772	1979-08-05	fas-krallik	La Agüera (La Güera)	toprak-kayip	toprak-kazanc	data/kronoloji_sinir_halef_1923_2000.js	266

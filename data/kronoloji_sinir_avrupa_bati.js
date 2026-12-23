@@ -573,7 +573,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Treccani «Lucca»" },
 
 { kimlik:"m-014359","toprak":true,  t:"1799-01-01", kesinlik:"yil", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","lucca-cumhuriyeti"], sinir_id:"",
-  b:"Fransız işgali — Lucca Cumhuriyeti'nin sonu", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
+  b:"Fransız işgali — Lucca Cumhuriyeti'nin sonu", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
   etiket:["konu-siyasi","fransa-cumhuriyet","lucca-cumhuriyeti"],
   d:"Lucca'nın aristokratik cumhuriyeti 1799'daki Fransız işgaliyle sona erdi. Ardından gelen Lucca Demokratik Cumhuriyeti ve 1805'ten itibaren Napolyon'un kız kardeşi Elisa ile kocası Felice Baciocchi'nin Lucca ve Piombino Prensliği Fransız uydusu oldukları ve ayrı künyeleri bulunmadığı için haritada 1815'e kadar Fransa rengiyle gösterilir; 1799-1800 Avusturya işgali de ayrıca gösterilmez.",
   kaynak:"Treccani «Lucca»" },
