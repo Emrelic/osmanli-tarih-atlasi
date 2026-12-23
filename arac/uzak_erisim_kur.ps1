@@ -60,7 +60,7 @@ $arg = '-NoExit -ExecutionPolicy Bypass -File "{0}" -Ad {1} -Depo "{2}" -Kaynak 
     (Join-Path $yer 'koordinator_ac.ps1'), $Ad, $Depo, $kaynak
 $eylem = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg
 $kim = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive
-$ayar = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit ([TimeSpan]::Zero) `
+$ayar = New-ScheduledTaskSettingsSet -MultipleInstances Parallel -ExecutionTimeLimit ([TimeSpan]::Zero) `
     -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 Register-ScheduledTask -TaskName "Koordinator-$Proje" -Action $eylem -Principal $kim -Settings $ayar -Force | Out-Null
 
