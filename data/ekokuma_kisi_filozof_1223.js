@@ -12,7 +12,7 @@
 window.EKOKUMA_KISI_FILOZOF_1223 = [
 
 { id:"descartes-sahsiyet", tur:"kimdir",
-  olay:["1637-06-08|Descartes"],
+  olay:["1637-06-08|Descartes","1650-02-11|René Descartes"],
   baslik:"René Descartes kimdir — matematikçi, doğa filozofu ve metafizikçi",
   kisa:"1596'da Fransa'da doğan Descartes, cebirsel geometrinin tekniklerini kuran matematikçi ve modern felsefenin kurucu adlarından biridir.",
   metin:"Künye. SEP'e göre René Descartes (1596-1650) \"birinci sınıf bir matematikçi\", önemli bir bilim insanı ve özgün bir metafizikçidir; yaşamı boyunca önce matematikçi, sonra doğa filozofu, üçüncü olarak metafizikçi olarak çalışmıştır. Matematikte analitik (cebirsel) geometriyi mümkün kılan teknikleri geliştirmiş; doğa felsefesinde kırılmanın sinüs yasasını yayımlayan ilk kişi olmuştur.\n\nYaşam. 31 Mart 1596'da Touraine bölgesinde La Haye'de doğdu; 1606 ya da 1607'de yeni kurulan Cizvit La Flèche Koleji'ne girdi. Hollanda'ya yerleşti, Fransa'ya seyrek döndü; 1649'da İsveç'e gitti ve 11 Şubat 1650'de orada öldü.\n\nYayımlanan eserleri. Yöntem Üzerine Söylev (Fransızca, 1637; Dioptrik, Meteorlar ve Geometri denemeleriyle), Birinci Felsefe Üzerine Tefekkürler (Latince, 1641; ikinci basım 1642), Felsefenin İlkeleri (Latince, 1644) ve Ruhun Tutkuları (1649).",
@@ -21,7 +21,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Descartes'. Kronoloji bağı 1637-06-08 günüdür; SEP yalnız 1637 yılını verir, kartta gün yazılmadı (gün komşudan: kronoloji maddesi). Okunmayan: TDV (Cloudflare engeli, aşılmadı)." },
 
 { id:"descartes-ogreti-supheden-cogitoya", tur:"kavram",
-  olay:["1637-06-08|Descartes"],
+  olay:["1637-06-08|Descartes","1650-02-11|René Descartes"],
   zincir:["descartes-sahsiyet"],
   baslik:"Descartes'ın öğretisi — şüpheden \"düşünüyorum, öyleyse varım\"a",
   kisa:"Descartes, duyulardan çekilen bir şüphe yöntemiyle kesin bir başlangıç noktasına, cogito'ya ulaşmaya çalıştı; zihin ile maddeyi iki ayrı töz saydı.",
@@ -88,7 +88,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Confucius'. 1313 keju kaydı için bu kart yalnız Zhu Xi'nin Dört Kitap müfredatını SEP'in verdiği kadarıyla anar; 1313 ile müfredat arasındaki bağ SEP'te yazılı değildir, kronoloji maddesinin kendi kaynağında aranır (açık iş)." },
 
 { id:"thomas-aquinas-sahsiyet", tur:"kimdir",
-  olay:["1354-01-01|Demetrios Kydones Aquinas"],
+  olay:["1354-01-01|Demetrios Kydones Aquinas","1274-03-07|Thomas Aquinas"],
   baslik:"Thomas Aquinas kimdir — Dominiken din bilgini, Summa'nın yazarı",
   kisa:"1225 dolaylarında Aquino yakınında doğan Aquinas, 7 Mart 1274'te Fossanova'da öldü; iki temel eseri Summa contra gentiles ve Summa theologiae'dir.",
   metin:"SEP'e göre Thomas Aquinas, Roma ile Napoli arasında Aquino yakınında, \"1225 yılı dolaylarında\" doğdu; Roccasecca'daki bir şatoya sahip varlıklı bir ailenin en az dokuz çocuğunun en küçüğüydü. Napoli'de genç bir öğrenciyken yeni kurulan Dominiken Tarikatı'nın etkisine girdi.\n\nVaaz vermek, Kutsal Kitap üzerine ders vermek ve akademik tartışmalara girmek arasında en önemli iki eserini, Summa contra gentiles ve Summa theologiae'yi yazdı. 1268'de Paris'e ikinci kez teoloji ustası olarak çağrıldı; 1272'de Napoli'ye döndü. Son yıllarında Summa theologiae'yi bitirmeye ve Aristoteles'in başlıca eserleri üzerine şerhler yazmaya çalıştı. 7 Mart 1274'te Fossanova Sistersiyen manastırında öldü. SEP, yaşam çizgisinin \"oldukça iyi belgelendiğini\", ama kanonizasyon soruşturmasından (1319) gelen renkli hikâyelerin doğruluğunun bilinemeyeceğini belirtir.",
@@ -97,7 +97,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Aquinas'. Doğum 'yaklaşık 1225' yazıldı (SEP 'around the year 1225'). Kronoloji bağı 1354 Kydones çevirisi: SEP bu maddede Kydones'i anlatmaz; kart yalnız Aquinas'ı anlatır, çeviri olgusu kronoloji maddesinin kendi kaynağındadır." },
 
 { id:"thomas-aquinas-ogreti-bes-yol-ve-dogal-hukuk", tur:"kavram",
-  olay:["1354-01-01|Demetrios Kydones Aquinas"],
+  olay:["1354-01-01|Demetrios Kydones Aquinas","1274-03-07|Thomas Aquinas"],
   zincir:["thomas-aquinas-sahsiyet"],
   baslik:"Aquinas'ın öğretisi — Tanrı'nın varlığına beş yol, mutluluk ve doğal hukuk",
   kisa:"Aquinas, Tanrı'nın varlığı için \"beş yol\" ileri sürdü, ahlâkı mutluluk, doğal hukuk ve erdemler üzerine kurdu.",
@@ -107,7 +107,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Aquinas'. Kısa ve tarafsız tutuldu; beş yolun ayrıntıları ve eleştirileri alınmadı." },
 
 { id:"dante-sahsiyet", tur:"kimdir",
-  olay:["1302-03-10|Dante Alighieri'nin sürgün edilmesi"],
+  olay:["1302-03-10|Dante Alighieri'nin sürgün edilmesi","1321-09-14|Dante Alighieri Ravenna"],
   baslik:"Dante Alighieri kimdir — Floransalı şair ve sürgün",
   kisa:"1265'te Floransa'da doğan Dante, 10 Mart 1302 tarihli kararla ömür boyu sürgüne mahkûm edildi; 1321'de Ravenna'da öldü.",
   metin:"Treccani'ye göre Dante Alighieri, 1265 Mayıs-Haziran'ı arasında Floransa'da doğdu, 13-14 Eylül 1321 gecesi Ravenna'da öldü. 1295-1302 arasında çeşitli görevlerde bulundu; 15 Haziran-15 Ağustos 1300'de şehrin başlıca yönetim organı olan priorlar arasındaydı. Anjuvin ve papalık karşıtı bir siyaset izledi.\n\nSürgün. 1301'de Valois'lı Charles Floransa'ya yaklaşırken Dante, Papa VIII. Bonifacius'a elçi gönderilenler arasındaydı; papa onu yanında alıkoydu. Siyahların galibiyetinden sonra muhtemelen şehrine bir daha dönmedi. 17 Ocak 1302 tarihli ilk kararla para cezasına, sürgüne ve görevlerden dışlanmaya çarptırıldı; çıkmayınca 10 Mart tarihli ikinci kararla ömür boyu sürgüne mahkûm edildi, kente girerse ölümle tehdit edildi. Treccani bu sürgünü yalnız pratik biyografisi için değil, sonraki eserlerinin gelişimi için de belirleyici sayar.",
@@ -116,7 +116,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani (yazarlı ansiklopedi maddesi). 10 Mart 1302 kaynakta aynen (\"10 marzo\" ikinci karar; yıl aynı paragrafta 1302). Hicrî/Jülyen sorunu yok (Jülyen öncesi gün kaynak günü yazıldı, CLAUDE.md 1582 öncesi kuralı)." },
 
 { id:"dante-eserleri-ve-fikri", tur:"edebiyat",
-  olay:["1302-03-10|Dante Alighieri'nin sürgün edilmesi"],
+  olay:["1302-03-10|Dante Alighieri'nin sürgün edilmesi","1321-09-14|Dante Alighieri Ravenna"],
   zincir:["dante-sahsiyet"],
   baslik:"Dante'nin eserleri — Vita nuova'dan Divina Commedia ve Monarchia'ya",
   kisa:"Sürgün yıllarında Dante, Convivio ve De vulgari eloquentia'yı yazdı; Commedia fikri 1307 dolaylarına gider; Monarchia evrensel monarşi idealini anlatır.",
@@ -126,7 +126,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Divina Commedia'nın yazım tarihleri bu maddede 'v. Divina Commedia' diye ayrı maddeye havale edildiği için kartta kesin yıl verilmedi (yalnız 1307 'belki'); ayrı madde okunmadı." },
 
 { id:"shakespeare-sahsiyet", tur:"kimdir",
-  olay:["1599-01-01|Globe Tiyatrosu"],
+  olay:["1599-01-01|Globe Tiyatrosu","1616-05-03|William Shakespeare"],
   baslik:"William Shakespeare kimdir — Stratford'lu oyun yazarı ve Globe'un ortağı",
   kisa:"1564'te Stratford-upon-Avon'da doğan Shakespeare, 23 Nisan 1616'da orada öldü; 1599 yazında açılan Globe için ilk oyunlar yazıldı.",
   metin:"Treccani'ye göre William Shakespeare (Stratford-upon-Avon 1564 - ö. 1616), zengin bir deri tüccarı olan John'un ve Mary Arden'in sekiz çocuğundan üçüncüsüdür. 1599 yazında yeni büyük Globe Tiyatrosu açıldı; \"Totus mundus agit histrionem\" (bütün dünya oyun oynar) sözü sahnenin mottosuydu ve açılış repertuvarını Shakespeare yazdı: Henry V (tarihsel oyun dizisinin kapanışı) ve ilk Roma trajedisi Julius Caesar.\n\nSahneden çekildikten sonra Stratford'a dönüp oradan oyun yazmaya devam etti; 23 Nisan 1616'da orada öldü. Vasiyetinde Richard Burbage'e anma yüzüğü bıraktı; Burbage, Hamlet, Othello, Lear, Macbeth gibi rolleri canlandırmıştı. Oyunların toplu basımını (First Folio) 1623'te John Heminge ve Henry Condell hazırladı.",
@@ -135,7 +135,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. 1599'u Treccani 'yaz' (estate) diye verir; kronoloji bağı 1599-01-01 yıl-başı kaydıdır, kart gün iddia etmez. Doğum günü Treccani'de belirsiz bırakılmıştır (metin: 'il giorno esatto…'), yazılmadı." },
 
 { id:"shakespeare-hamlet-ve-eserleri", tur:"edebiyat",
-  olay:["1599-01-01|Globe Tiyatrosu"],
+  olay:["1599-01-01|Globe Tiyatrosu","1616-05-03|William Shakespeare"],
   zincir:["shakespeare-sahsiyet"],
   baslik:"Shakespeare'in eserleri — Globe'un repertuvarı ve Hamlet",
   kisa:"Treccani'ye göre Hamlet, intikam trajedisi geleneğini yenileyip çatışmayı dışsal olmaktan çıkarıp içsel bir diyalektiğe çevirdi.",
@@ -164,7 +164,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Eser adları Türkçeleştirilmiş, yıllar Treccani'nin verdiği yıllardır." },
 
 { id:"leonardo-da-vinci-sahsiyet", tur:"kimdir",
-  olay:["1495-04-02|Leonardo da Vinci"],
+  olay:["1495-04-02|Leonardo da Vinci","1519-05-02|Leonardo da Vinci, Cloux"],
   baslik:"Leonardo da Vinci kimdir — ressam, mimar, bilim insanı ve mühendis",
   kisa:"1452'de Vinci'de doğan Leonardo, Milano'da Sforza sarayında en verimli dönemini geçirdi; 1519'da Fransa'da öldü.",
   metin:"Treccani'ye göre Leonardo (Vinci 15 Nisan 1452 - Cloux şatosu, bugünkü Clos-Lucé, Amboise yakınında, 2 Mayıs 1519) \"hem güzel sanatları hem de düşünce ve bilim tarihini devrimleştiren Rönesans dehasını kişileştirmiştir\". Noter ser Piero'nun gayrimeşru oğludur; 1469'dan Floransa'da yaşadı, 1472'de Ressamlar Loncası'na kayıtlıydı, Verrocchio'nun öğrencisiydi.\n\n1482-83'ten Milano'da Ludovico il Moro'nun sarayında çalıştı; Moro'ya yazdığı mektupta savaş makineleri icat edebileceğini, mimarlık yapabileceğini, bronz dökebileceğini, heykel ve resim yapabileceğini bildirir. Milano dönemi, tamamlanmış eserler bakımından en verimli dönemidir. Moro'nun 16 Mart 1500'deki yenilgisi onu Milano'dan ayırdı; Venedik, Floransa, Cesare Borgia'nın hizmeti (1502-03) ve yeniden Milano (1505'ten) izledi. 29 Nisan 1519'da vasiyetini yazdı, üç gün sonra öldü.",
@@ -173,7 +173,7 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Kronoloji bağı 1495-04-02 (Son Akşam Yemeği'ne başlanması): Treccani bu günü/başlangıcı yazmaz, kartta yok. Leonardo'ya ilişkin yargılama iddiası (Treccani'de 1476 maddesi) kartın konusu dışında tutuldu." },
 
 { id:"leonardo-cenacolo-ve-gioconda", tur:"kultur-sanat",
-  olay:["1495-04-02|Leonardo da Vinci"],
+  olay:["1495-04-02|Leonardo da Vinci","1519-05-02|Leonardo da Vinci, Cloux"],
   zincir:["leonardo-da-vinci-sahsiyet"],
   baslik:"Leonardo'nun eserleri — Son Akşam Yemeği ve Mona Lisa",
   kisa:"Son Akşam Yemeği Milano dönemi eseridir ve tempera ile yapıldığı için bozulmuştur; Mona Lisa'nın kimliği 1525 belgesiyle belirlenmiştir.",
