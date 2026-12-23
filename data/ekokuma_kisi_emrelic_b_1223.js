@@ -792,7 +792,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Hârûnürreşîd 786'dan 809'a kadar hüküm süren Abbâsî halifesidir. Genç yaştan savaşçı olarak yetiştirildi ve birçok seferde komutanlık yaptı. Döneminde Bağdat zenginliği ve kültürel gelişmesiyle tanınan müreffeh bir şehir oldu; cami, okul, hastane, kervansaray, yol ve köprü yapımları refahın artışıyla birlikte anılır. Önemli meseleler için âlimlerin çağrıldığı meclisler toplandı; şiir ve musiki meclisleri de düzenlendi. İmam Ebû Yûsuf'u başkadı yaptı ve dinî konularda ona danıştı. Eşi Zübeyde siyasette ve kültür hayatında etkiliydi, Mekke hac yoluna su getirten hayır eserleriyle anıldı. Nadir Karakuş'a göre Hârûn daha şehzadeyken İmparatoriçe İrene'yi ödemeye bağladı; halifeyken itaate yanaşmayan Nikeforos üzerine Konya Ereğlisi'ne kadar yürüyüp vergiyi artırdı.",
   "kesinlik": "kesin",
   "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289; Nadir Karakuş, 'Abbasî Halîfesi ve Frenk Hükümdarı Büyük Karl İlişkisi', Hitit Üniversitesi İlahiyat Fakültesi Dergisi 16/32 (2017), 463-486; saltanat yılları: Bahattin Kök, 'Samerra'nın Kuruluşu', Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 19 (2003); https://dergipark.org.tr/tr/pub/atauniilah/article/36306",
-  "ic_not": "Seçen'in özet, giriş ve Zübeyde bölümleri okundu; o kaynak Zübeyde üzerinedir ve Hârûn'a ilişkin genel değerlendirmeleri Üçok'a dayanır. Bizans cümlesi doğrudan Hârûn üzerine olan Karakuş makalesinin özet ve girişindendir.",
+  "ic_not": "Seçen'in özet, giriş ve Zübeyde bölümleri okundu; o kaynak Zübeyde üzerinedir ve Hârûn'a ilişkin genel değerlendirmeleri Üçok'a dayanır. Bizans cümlesi doğrudan Hârûn üzerine olan Karakuş makalesinin özet ve girişindendir. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -822,7 +822,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "I. Velîd (Velid b. Abdülmelik, 705-715) Emevîlerin altıncı halifesidir; babası Abdülmelik'ten sonra tahta geçti. Onun zamanındaki fetihlerle devletin sınırları doğuda Çin'e, batıda İspanya'ya, kuzeyde İç Anadolu ve Kafkasya'ya uzandı; gelirler arttı. Bu zenginlik yoğun bir imar hareketini besledi: Şam'da Emeviyye Camii yapıldı, Remle ve Aynü'l-Cerr gibi yeni şehirler kuruldu, camiler büyütülüp onarıldı, özellikle Ürdün'de çok sayıda kasır inşa edildi. 715'te öldü; yerine kardeşi Süleyman geçti.",
   "kesinlik": "kesin",
   "kaynak": "Mehmet Şimşir – Kemal Demir, 'Velid b. Abdülmelik Dönemi İmar Faaliyetleri', SEFAD 49 (2023), 291-314, doi:10.21497/sefad.1313340",
-  "ic_not": "Özet, sonuç ve seçili bölümler okundu. 715'te yerine Süleyman'ın geçmesi atlas maddesindendir.",
+  "ic_not": "Özet, sonuç ve seçili bölümler okundu. 715'te yerine Süleyman'ın geçmesi atlas maddesindendir. Denetim 23.12: 715 ve kardeşi Süleyman bilgisi makalede de geçiyor. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -837,7 +837,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Velîd döneminin en görünür mirası Şam'daki Emeviyye Camii'dir; Şimşir ve Demir'e göre bu yapı bugün bile ihtişamını korur. Öteki eserleri üzerinde ise tablo daha az açıktır. Kaynaklar ve arkeolojik buluntular Suriye, Ürdün ve Filistin dışındaki inşaat için az bilgi verir. Çölde kurulan kasırların amacı farklı yorumlanmıştır: yazlık saray, salgın ya da güvenlik tehlikesinde sığınak, av konağı, şehirden uzak bir eğlence yeri. Yazarlar tek bir sebep olmadığı sonucuna varır. 88/706'da emrettiği hastanenin İslâm dünyasının ilk tam teşekküllü hastanesi sayılıp sayılmayacağı da tartışmalıdır.",
   "kesinlik": "tartismali",
   "kaynak": "Mehmet Şimşir – Kemal Demir, 'Velid b. Abdülmelik Dönemi İmar Faaliyetleri', SEFAD 49 (2023), 291-314, doi:10.21497/sefad.1313340",
-  "ic_not": "Sonuç ve hastane/kasır bölümleri okundu.",
+  "ic_not": "Sonuç ve hastane/kasır bölümleri okundu. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -849,10 +849,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0743-02-06|Hişâm b. Abdülmelik Rusâfe'de vefat etti"
   ],
   "kisa": "Yirmi yıla yakın hüküm sürüp isyanları bastıran onuncu Emevî halifesi.",
-  "metin": "Hişâm b. Abdülmelik (105-125/724-743) Emevîlerin onuncu halifesidir. Yirmi yıla yakın süren hilâfetinde dışarıda fetihlere önem verdi ve sınırları güçlendirdi; içeride çeşitli isyanlarla uğraştı. Kûfe'de ayaklanan Zeyd b. Ali öldürüldü, yıllarca süren Berberî isyanları kanlı biçimde bastırıldı, Horasan'daki Hâris b. Süreyc ayaklanmasına karşı da mücadele edildi. Aynı yıllar, Horasan'da gizlice yürüyen Abbâsî davetinin büyük bölümünü içine alır. İsmail Hakkı Atçeken'e göre bu isyanlar devletin otoritesini sarstı ve davetin gelişmesine katkıda bulundu. 743'te Rusâfe'de öldü.",
+  "metin": "Hişâm b. Abdülmelik (105-125/724-743) Emevîlerin onuncu halifesidir. Yirmi yıla yakın süren hilâfetinde dışarıda fetihlere önem verdi ve sınırları güçlendirdi; içeride çeşitli isyanlarla uğraştı. Kûfe'de ayaklanan Zeyd b. Ali öldürüldü, yıllarca süren Berberî isyanları kanlı biçimde bastırıldı, Horasan'daki Hâris b. Süreyc ayaklanmasına karşı da mücadele edildi. Aynı yıllar, Horasan'da gizlice yürüyen Abbâsî davetinin büyük bölümünü içine alır. İsmail Hakkı Atçeken'e göre bu isyanlar devletin otoritesini sarstı ve davetin gelişmesine katkıda bulundu. 743'te öldü.",
   "kesinlik": "kesin",
   "kaynak": "İsmail Hakkı Atçeken, 'Abbâsî Propagandası Sürecinde Hişâm b. Abdülmelik Dönemi', Selçuk Üniversitesi İlahiyat Fakültesi Dergisi 17 (2004); https://dergipark.org.tr/tr/download/article-file/184403",
-  "ic_not": "Makalenin giriş, kişilik ve sonuç bölümleri okundu. Dergi adı ve sayısı PDF üst bilgisi ile yazarın DergiPark yayın listesinden (2004) çıkarıldı. Ya'kûbî, Mes'ûdî, Makrîzî ve Kennedy makalenin aktarımıyladır. Rusâfe ve ölüm günü atlas maddesindendir.",
+  "ic_not": "Makalenin giriş, kişilik ve sonuç bölümleri okundu. Dergi adı ve sayısı PDF üst bilgisi ile yazarın DergiPark yayın listesinden (2004) çıkarıldı. Ya'kûbî, Mes'ûdî, Makrîzî ve Kennedy makalenin aktarımıyladır. Rusâfe ve ölüm günü atlas maddesindendir. Denetim 23.12: Kaynakta bulunmayan ölüm yeri karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -867,7 +867,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Tarih yazarları Hişâm'ın idarecilik yeteneğini över. Ya'kûbî onu Ümeyye oğullarının en akıllı ve tedbirli kişilerinden sayar; Mes'ûdî siyaset ve güzel idare kapılarının onun ölümüyle kapandığını söyler. Aktarıldığına göre kendisini yıkan hanedanın halifesi Mansûr bile onun idare yöntemini takdir eder, çoğu işte izlerdi. Modern tarihçi Hugh Kennedy, hilâfet yıllarını Emevî devrinin en rahat ve sakin dönemi olarak görür. Öte yandan Abbâsîler iktidara gelince mezarı açıldı ve cesedine kamçı vuruldu; bu, hanedanına karşı biriken öfkenin hatırasıdır.",
   "kesinlik": "tartismali",
   "kaynak": "İsmail Hakkı Atçeken, 'Abbâsî Propagandası Sürecinde Hişâm b. Abdülmelik Dönemi', Selçuk Üniversitesi İlahiyat Fakültesi Dergisi 17 (2004); https://dergipark.org.tr/tr/download/article-file/184403",
-  "ic_not": "Makalenin giriş, kişilik ve sonuç bölümleri okundu. Dergi adı ve sayısı PDF üst bilgisi ile yazarın DergiPark yayın listesinden (2004) çıkarıldı. Ya'kûbî, Mes'ûdî, Makrîzî ve Kennedy makalenin aktarımıyladır.",
+  "ic_not": "Makalenin giriş, kişilik ve sonuç bölümleri okundu. Dergi adı ve sayısı PDF üst bilgisi ile yazarın DergiPark yayın listesinden (2004) çıkarıldı. Ya'kûbî, Mes'ûdî, Makrîzî ve Kennedy makalenin aktarımıyladır. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -882,7 +882,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Ebü'l-Abbas Abdullah es-Seffâh, Emevî Devleti'nin yıkılmasıyla başa geçen ilk Abbâsî halifesidir. Kûfe'de biat aldı ve kısa bir süre (132-136/750-754) hüküm sürdü. Tahta çıkış hutbesinde kendisini Emevî hanedanının yıkıcısı anlamıyla es-Seffâh, yani kan döken diye andı. 754'te Enbâr'da öldü. Temel kaynakların çoğu ölüm sebebi olarak çiçek hastalığını gösterir; humma ve zatülcenp rivayetleri de vardır, Murat Akkuş zatülcenbi reddeder. Yerine kardeşi Ebû Ca'fer el-Mansûr geçti.",
   "kesinlik": "kesin",
   "kaynak": "Murat Akkuş, 'Abbâsî Halîfelerinin Ölüm Sebepleri', İstem 11/21 (2013), 195-227",
-  "ic_not": "Halife sırası ve Seffâh'ın ölümü bölümleri okundu. Atlas maddesinin biat tarihi (749) ile kaynağın 132/750 yıl aralığı hicrî 132 başlangıcından ayrışır; ÇELİŞKİ-DEFTERİ adayı değil, hicrî yıl sınırı.",
+  "ic_not": "Halife sırası ve Seffâh'ın ölümü bölümleri okundu. Atlas maddesinin biat tarihi (749) ile kaynağın 132/750 yıl aralığı hicrî 132 başlangıcından ayrışır; ÇELİŞKİ-DEFTERİ adayı değil, hicrî yıl sınırı. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -909,10 +909,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0683-11-10|I. Yezîd Huvvârîn'de öldü"
   ],
   "kisa": "Babası Muâviye'nin veliaht yaptığı, döneminde Kerbelâ ve Harre olayları yaşanan halife.",
-  "metin": "I. Yezîd (Yezîd b. Muâviye) babası tarafından sağlığında veliaht tayin edildi; bu, İslâm tarihinde ilk veliahtlık uygulaması olarak anılır ve hilâfetin saltanata dönüşmesinde dönüm noktası sayılır. 680'de Muâviye ölünce devletin başına geçti. Veliahtlığına karşı direniş başlamıştı. Kısa saltanatında Hz. Hüseyin Kerbelâ'da öldürüldü, Medine'de Harre olayında büyük bir kıyım yaşandı ve Mekke kuşatılıp Kâbe mancınıkla taşa tutuldu. 683'te Huvvârîn'de öldü.",
+  "metin": "I. Yezîd (Yezîd b. Muâviye) babası tarafından sağlığında veliaht tayin edildi; bu, İslâm tarihinde ilk veliahtlık uygulaması olarak anılır ve hilâfetin saltanata dönüşmesinde dönüm noktası sayılır. 680'de Muâviye ölünce devletin başına geçti. Veliahtlığına karşı direniş başlamıştı. Kısa saltanatında Hz. Hüseyin Kerbelâ'da öldürüldü, Medine'de Harre olayında büyük bir kıyım yaşandı ve Mekke kuşatılıp Kâbe mancınıkla taşa tutuldu.",
   "kesinlik": "kesin",
   "kaynak": "Abdullah Namlı, 'Yezîd'in Halifeliğinin Meşrûiyeti Meselesi', Recep Tayyip Erdoğan Üniversitesi İlahiyat Fakültesi Dergisi 16 (2019), 521-547, doi:10.32950/rteuifd.603328",
-  "ic_not": "Özet, halifeliği ve sonuç bölümleri okundu. Ölüm yeri ve günü atlas maddesindendir.",
+  "ic_not": "Özet, halifeliği ve sonuç bölümleri okundu. Ölüm yeri ve günü atlas maddesindendir. Denetim 23.12: Kaynakta bulunmayan ölüm yılı ve yeri cümlesi karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -927,7 +927,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Yezîd İslâm tarih yazımının en ağır eleştirilen halifelerindendir. Abdullah Namlı'ya göre Müslümanların büyük çoğunluğu onu adaletli saymaz; ancak ona lanet etmekte çekingen davranır. Şiî çevreler lanet etmeyi caiz görür, bazı Sünnî kelamcılar da bundan etkilenmiştir; kimi aşırı gruplar kesin delil olmadığı halde onu kâfir saymıştır. Bazı yazarlar ise Kerbelâ ve Harre'nin suçunu valilere ve komutanlara yükleyerek onu aklamaya çalışır. Namlı bunu reddeder: emri verip vermediği bilinmese de sorumluluk makamında o vardı ve valilerini görevden almadı.",
   "kesinlik": "tartismali",
   "kaynak": "Abdullah Namlı, 'Yezîd'in Halifeliğinin Meşrûiyeti Meselesi', Recep Tayyip Erdoğan Üniversitesi İlahiyat Fakültesi Dergisi 16 (2019), 521-547, doi:10.32950/rteuifd.603328",
-  "ic_not": "Namlı'nın kendi yargısı metinde ona atfedilmiştir.",
+  "ic_not": "Namlı'nın kendi yargısı metinde ona atfedilmiştir. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -959,7 +959,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Adudüddevle'nin adı, askerî fetihler kadar kurduğu kurumlarla da yaşadı. Büveyhî döneminde ilmî ve tıbbî vakıflar onun zamanında doruğa ulaştı. Bağdat'taki Adudî Hastanesi, kendi döneminde kurulan en büyük ve en önemli hastaneydi; iktidarı sona erdikten sonra Bağdat'ta birçok hastane yapıldıysa da makaleye göre hiçbiri donanım ve hizmet bakımından ona yetişemedi. Şîraz'daki kütüphanesi ayrı bölümlere ve fihriste sahipti; coğrafyacı Makdisî kitaplarını yazarken ondan yararlandı.",
   "kesinlik": "kesin",
   "kaynak": "Muhammed Uç (çev.), 'Büveyhîler Dönemi İlim ve Tıp Merkezlerinin Gelişiminde Vakıfların Rolü ve Âkıbetleri', AKİF 51/2 (2021), 212-228, doi:10.51121/akif.2021.9",
-  "ic_not": "Kurumlara dair bölümler okundu.",
+  "ic_not": "Kurumlara dair bölümler okundu. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -973,7 +973,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nâsır-Lidînillâh (575-622/1180-1225), babası Müstazî'nin ölümü üzerine henüz 22 yaşında halife oldu ve yaklaşık kırk yedi yıl makamda kalarak Abbâsîlerin en uzun süre hüküm süren halifesi oldu. Tahta çıktığında Büyük Selçuklu Devleti tarih sahnesinden çekilmişti. Sultanların vesayetindeki halifeliği, sultanları kendi etkisine alan bir güce dönüştürmeye çalıştı. Sûfî çevreler ve fütüvvetle ilişkiyi bu stratejinin parçası yaptı; Irak'ta Şiîlerin konumunu güçlendirip Hanbelîlerin etkisini azalttı.",
   "kesinlik": "kesin",
   "kaynak": "Abdulkadir Turan, 'Abbâsî Halifesi Nâsır-Lidînillâh'ın İktidarında Sûfî Çevrelerin Yeri', İslami İlimler Dergisi 41 (Kasım 2025), 331-349, doi:10.34082/islamiilimler.1722116",
-  "ic_not": "Özet, giriş ve sonuç bölümleri okundu.",
+  "ic_not": "Özet, giriş ve sonuç bölümleri okundu. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1000,10 +1000,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "1316-12-13|Olcaytu öldü — Ebû Said Bahadır Han çocuk yaşta tahta çıktı"
   ],
   "kisa": "Budist büyüyüp Hristiyan vaftizi, Sünnîlik ve Şiîlik aşamalarından geçen İlhanlı hükümdarı.",
-  "metin": "Olcaytu (hükümdarlığı 1304-1316) Argun'un oğlu, Hülâgû'nun torunlarındandır. Hanifi Şahin'e göre yedi yaşına kadar Budist yaşadı; sonra Hristiyan annesi onu Nikolay adıyla vaftiz ettirdi. Annesinin ölümüne kadar Hristiyan kaldı, ardından Müslüman eşinin teşvikiyle 694/1295'te Hanefî mezhebini benimseyerek Müslüman oldu. 709/1309'da Şiîliğe geçti; hutbe ve ezanda buna göre değişiklikler emretti. Bu, Şiîliğin ilk kez devletin resmî mezhebi olmasıydı. 1316'da öldü; yerine çocuk yaştaki oğlu Ebû Said geçti.",
+  "metin": "Olcaytu (hükümdarlığı 1304-1316) Argun'un oğlu, Hülâgû'nun torunlarındandır. Hanifi Şahin'e göre yedi yaşına kadar Budist yaşadı; sonra Hristiyan annesi onu Nikolay adıyla vaftiz ettirdi. Annesinin ölümüne kadar Hristiyan kaldı, ardından Müslüman eşinin teşvikiyle 694/1295'te Hanefî mezhebini benimseyerek Müslüman oldu. 709/1309'da Şiîliğe geçti; hutbe ve ezanda buna göre değişiklikler emretti. Bu, Şiîliğin ilk kez devletin resmî mezhebi olmasıydı. 1316'da öldü.",
   "kesinlik": "kesin",
   "kaynak": "Hanifi Şahin, 'Sebep ve Sonuçları Bakımından Olcaytu Sultan'ın Şiîliği', Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 64 (2012), 115 vd.",
-  "ic_not": "Özet, giriş ve Şiîliğe geçiş bölümleri okundu. Ölüm ve ardıl bilgisi atlas maddesindendir.",
+  "ic_not": "Özet, giriş ve Şiîliğe geçiş bölümleri okundu. Ölüm ve ardıl bilgisi atlas maddesindendir. Denetim 23.12: Kaynakta bulunmayan ardıl bilgisi karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1019,7 +1019,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Olcaytu'nun mezhep değiştirmesi için kaynaklar farklı hikâyeler aktarır. İbn Battûta'ya göre Allâme Hillî ona Şiîliği anlattı; miras yoluyla geçen hükümdarlık fikri Moğol töresine de yakındı. Bir başka anlatı, hükümdarın eşini boşaması üzerine Sünnî âlimlerin geri dönüşü hülleye bağladığını, Hillî'nin ise bu boşamayı geçersiz saydığını söyler. Modern yazar Hanifi Şahin tek nedenle açıklamaya karşıdır. Değişikliklere Bağdat, Şîraz ve İsfahan gibi Sünnî şehirlerde direnildi.",
   "kesinlik": "tartismali",
   "kaynak": "Hanifi Şahin, 'Sebep ve Sonuçları Bakımından Olcaytu Sultan'ın Şiîliği', Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 64 (2012), 115 vd.",
-  "ic_not": "Rivayetler makalenin aktarımıyladır.",
+  "ic_not": "Rivayetler makalenin aktarımıyladır. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1064,7 +1064,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Mehdî (158-169/775-785), halife Mansûr'un oğludur. Halife olmadan önce on yıl kadar Horasan valiliği yaptı; 158/775'te 32 yaşında, Bağdat'ta hiçbir muhalefetle karşılaşmadan tahta oturdu ve babasından güçlü bir iktidar ile dolu bir hazine devraldı. Dönemi en çok zındık denilen kesimlere karşı mücadelesiyle anılır: bunları izlemek için bir daire (Dîvânü'z-zenâdıka) kuruldu, yakalananlar öldürüldü, bir yandan da âlimlere reddiyeler yazdırıldı. 785'te öldü; yerine oğlu Hâdî geçti.",
   "kesinlik": "kesin",
   "kaynak": "Eyyüp Tanrıverdi, 'Abbâsîlerin Kültürel Politikası Açısından Mehdî'nin Zındıklık Mücadelesi', İstem 6/12 (2008), 105 vd.",
-  "ic_not": "Özet, giriş, zındıklıkla mücadele ve sonuç bölümleri okundu. Ardıl bilgisi atlas maddesindendir.",
+  "ic_not": "Özet, giriş, zındıklıkla mücadele ve sonuç bölümleri okundu. Ardıl bilgisi atlas maddesindendir. Denetim 23.12: Ardıl (Hâdî) makalenin anlatımıyla uyumlu. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1079,7 +1079,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Mehdî'nin adı zındıklık karşıtlığıyla özdeşleşti. Sonradan bu suçlamayla ölüme mahkûm edilecek olan şair Beşşâr b. Bürd bile onu kötüleri cezalandıran bir hükümdar diye övmüştü. Geleneksel anlatı, mücadeleyi halifenin gördüğü bir rüyayla gerekçelendirir. Tanrıverdi ise bu rüyayı bir ikna yöntemi olarak okur ve zındık kavramının düalistlerin yanında dine ve toplum kurallarına kayıtsız kimseleri ve yönetime muhalifleri de kapsar hale geldiğini, dinî ve siyasî suçlamaların birbirine karıştığını savunur.",
   "kesinlik": "tartismali",
   "kaynak": "Eyyüp Tanrıverdi, 'Abbâsîlerin Kültürel Politikası Açısından Mehdî'nin Zındıklık Mücadelesi', İstem 6/12 (2008), 105 vd.",
-  "ic_not": "Tanrıverdi'nin yorumudur.",
+  "ic_not": "Tanrıverdi'nin yorumudur. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1091,10 +1091,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "1220-12-01|Alâeddin Muhammed Âbeskûn adalarından birinde öldü; Celâleddin veliaht tayin edildi"
   ],
   "kisa": "Devletini zirveye taşıyan, sonra Moğol istilası karşısında çöküşe sürüklenen hârizmşah.",
-  "metin": "Alâeddin Muhammed (1200-1220), babası Tekiş'ten sonra Hârizmşah oldu. İlk yıllarında yeğeninin isyanını bastırdı, Gurlular ve Karahıtaylarla savaştı. Karahıtaylar ve Gurlular gibi güçlü rakipleri ortadan kaldırarak Horasan ve Mâverâünnehir'in hâkimi oldu; devlet gücünün doruğuna onun zamanında ulaştı. 1218'de Otrar faciası Moğollarla ilişkiyi kopma noktasına getirdi; ardından gelen istilada devlet çöktü. 1220'de Âbeskûn adalarından birinde öldü.",
+  "metin": "Alâeddin Muhammed (1200-1220), babası Tekiş'ten sonra Hârizmşah oldu. İlk yıllarında yeğeninin isyanını bastırdı, Gurlular ve Karahıtaylarla savaştı. Karahıtaylar ve Gurlular gibi güçlü rakipleri ortadan kaldırarak Horasan ve Mâverâünnehir'in hâkimi oldu; devlet gücünün doruğuna onun zamanında ulaştı. 1218'de Otrar faciası Moğollarla ilişkiyi kopma noktasına getirdi; ardından gelen istilada devlet çöktü.",
   "kesinlik": "kesin",
   "kaynak": "Mustafa Köksal, 'Harezmşah-Moğol İlişkilerinin Bozulması ve Sonrasında Harezmşahların Moğol Saldırılarına Karşı Gösterdiği Önemli Bir Direniş: Hocend Savunması ve Timur Melik', Van Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 63 (2024)",
-  "ic_not": "Özet, giriş, Alâeddin dönemi ve sonuç bölümleri okundu. Ölüm yeri ve günü atlas maddesindendir.",
+  "ic_not": "Özet, giriş, Alâeddin dönemi ve sonuç bölümleri okundu. Ölüm yeri ve günü atlas maddesindendir. Denetim 23.12: Kaynakta bulunmayan ölüm yeri cümlesi karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1109,7 +1109,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Alâeddin Muhammed'in hatırası iki uca bölünür: devleti doruğa taşıyan fatih ve yıkılışa yol açan hükümdar. Mustafa Köksal'a göre Moğollarla ilişkiler onun olumsuz tavırları yüzünden bozuldu; Cengiz Han başlangıçta anlaşmayı bozmak istemedi, Otrar olayından sonra yanlış savaş stratejileri hem devletin yıkılmasına hem de ağır tahribata yol açtı. Kaynaklar onun şahsî macerasında bile ayrışır: Karahıtaylara yenildiği bir savaşta Cüveynî onun düşman askeri kılığında kurtulduğunu yazar; İbnü'l-Esîr ise esir düştüğünü ve bir adamının kölesi gibi davranarak kaçtığını anlatır.",
   "kesinlik": "tartismali",
   "kaynak": "Mustafa Köksal, 'Harezmşah-Moğol İlişkilerinin Bozulması ve Sonrasında Harezmşahların Moğol Saldırılarına Karşı Gösterdiği Önemli Bir Direniş: Hocend Savunması ve Timur Melik', Van Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 63 (2024)",
-  "ic_not": "Köksal'ın yargısı ona atfedildi.",
+  "ic_not": "Köksal'ın yargısı ona atfedildi. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1121,10 +1121,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "1447-03-12|Şahruh'un ölümü — Timurlu toprakları parçalandı"
   ],
   "kisa": "Başkenti Semerkant'tan Herat'a taşıyan ve şehri ilim merkezine çeviren Timurlu hükümdarı.",
-  "metin": "Şâhruh, Emîr Timur'un oğludur; babasının sağlığında Herat'ın idaresinde görevlendirilmişti. Timur'un ölümünden sonra başa geçti, Herat'ı Semerkant'ın gölgesinden çıkararak devletin yeni başkenti yaptı. Uzun iktidarında şehir bilim ve sanat merkezine dönüştü: âlim, şair ve sanatkârları çağırıp destekledi, birçok eser bulunan kütüphaneler kurdu. 1447'de öldü; ölümünden sonra Timurlu toprakları parçalandı.",
+  "metin": "Şâhruh, Emîr Timur'un oğludur; babasının sağlığında Herat'ın idaresinde görevlendirilmişti. Timur'un ölümünden sonra başa geçti, Herat'ı Semerkant'ın gölgesinden çıkararak devletin yeni başkenti yaptı. Uzun iktidarında şehir bilim ve sanat merkezine dönüştü: âlim, şair ve sanatkârları çağırıp destekledi, birçok eser bulunan kütüphaneler kurdu.",
   "kesinlik": "kesin",
   "kaynak": "Yusuf Ziya Söylemez, 'Horasan'ın İncisi Herât'ta Timurlular Döneminde İlmi Faaliyetler Üzerine Bir Değerlendirme', Genel Türk Tarihi Araştırmaları Dergisi, Prof. Dr. Eşref Buharalı Özel Sayısı (2024), 205-218, doi:10.53718/gttad.1476535",
-  "ic_not": "Özet, giriş, Şahruh dönemi ve sonuç bölümleri okundu. Ölüm sonrası parçalanma atlas maddesindendir.",
+  "ic_not": "Özet, giriş, Şahruh dönemi ve sonuç bölümleri okundu. Ölüm sonrası parçalanma atlas maddesindendir. Denetim 23.12: Kaynakta bulunmayan ölüm yılı ve sonrası cümlesi karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1238,10 +1238,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0379-01-01|II. Şâpûr öldü; Sâsânî devleti en güçlü döneminde"
   ],
   "kisa": "Doğmadan kral ilan edildiği anlatılan, en uzun süre tahtta kalan Sâsânî.",
-  "metin": "II. Şâpûr, anlatıya göre henüz annesinin karnındayken Zerdüşt din adamlarınca kral ilan edildi; 309'da babası II. Hürmüz'ün ölümünden sonra tahta geçti ve en uzun süre tahtta kalan Sâsânî hükümdarı oldu. Ağabeyi Hürmüz soylularca hapsedildi, sonradan kaçtı. Dördüncü yüzyılda Roma ile ilişkiler özellikle Ermenistan yüzünden gerildi; Şâpûr Roma'nın bölgedeki egemenliğini zayıflatmaya çalıştı ve 359'da Amid'i aldı. 379'da öldü.",
+  "metin": "II. Şâpûr, anlatıya göre henüz annesinin karnındayken Zerdüşt din adamlarınca kral ilan edildi; 309'da babası II. Hürmüz'ün ölümünden sonra tahta geçti ve en uzun süre tahtta kalan Sâsânî hükümdarı oldu. Ağabeyi Hürmüz soylularca hapsedildi, sonradan kaçtı. Dördüncü yüzyılda Roma ile ilişkiler özellikle Ermenistan yüzünden gerildi; Şâpûr Roma'nın bölgedeki egemenliğini zayıflatmaya çalıştı. 379'da öldü.",
   "kesinlik": "kesin",
   "kaynak": "Ezgigül Doğan Öztürk, 'Constantinus'un Hıristiyanlık Siyasetinin Roma-Sasani İlişkilerine Etkisi', Fırat Üniversitesi Sosyal Bilimler Dergisi 35/3 (2025), 1261-1274, doi:10.18069/firatsbed.1635990",
-  "ic_not": "Özet, Şapur dönemi ve ilişkilerin bozulması bölümleri okundu. Amid'in alınışı atlas maddesindendir.",
+  "ic_not": "Özet, Şapur dönemi ve ilişkilerin bozulması bölümleri okundu. Amid'in alınışı atlas maddesindendir. Denetim 23.12: Kaynakta bulunmayan Amid bilgisi karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1257,7 +1257,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Şâpûr'un hatırasında Hristiyanlara baskı önemli bir yer tutar. Roma İmparatoru Constantinus kendini bütün Hristiyanların koruyucusu sayıp Şâpûr'a mektup yazmıştı. Doğan Öztürk'e göre Sâsânî yönetimi bundan sonra Hristiyanları Roma yanlısı gördü, casuslukla suçladı; Zerdüşt din adamlarının etkisiyle Şâpûr baskıya yöneldi ve 379'daki ölümüne kadar pek çok Hristiyan zulüm gördü. Yazar, daha önceki dönemde Sasani topraklarında Hristiyanların daha rahat olduğunu da belirtir.",
   "kesinlik": "tartismali",
   "kaynak": "Ezgigül Doğan Öztürk, 'Constantinus'un Hıristiyanlık Siyasetinin Roma-Sasani İlişkilerine Etkisi', Fırat Üniversitesi Sosyal Bilimler Dergisi 35/3 (2025), 1261-1274, doi:10.18069/firatsbed.1635990",
-  "ic_not": "Doğan Öztürk'ün yorumudur; mektup yalnız Eusebius'ta aktarılır.",
+  "ic_not": "Doğan Öztürk'ün yorumudur; mektup yalnız Eusebius'ta aktarılır. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
