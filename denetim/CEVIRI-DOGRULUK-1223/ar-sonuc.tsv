@@ -144,3 +144,10 @@ OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1097-01-01:0#b	olay_b	Elbistan "البستان" (b
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1105-01-01:0#b	olay_b	Elbistan "البستان" yanlış ad	3	قلج أرسلان الأول يفتح الأبلستين من جديد ويقطعها للوزير ضياء الدين محمد
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1202-01-01:0#b	olay_b	Elbistan "البستان" yanlış ad	3	سليمان شاه الثاني يجعل الأبلستين ولاية مرتبطة بالمركز مباشرة
 OLAYLAR_ORTACAG_BOZKIR:1078-01-01:0#b	olay_b	"Peçenek" bu partide البجناك (895 kaydı) iken burada البشناق yazılmış; البشناق Boşnaklar demektir, terim hatası	3	القفجاق يحاصرون أدرنة مع البجناك الثائرين
+OLAYLAR:1915-03-18:0#d	olay_d	Conkbayırı "تبة كوجه تشيمن" (Kocaçimentepe) diye çevrilmiş; Conkbayırı ayrı yer (Çunuk Bayır)	3	تبة جونك بايري (Conkbayırı) بدل تبة كوجه تشيمن
+OLAYLAR_2S_0919:1371-11-01:0#d	olay_d	"Serez despotu Uglyeşa" -> "دوق سيرس" (despot unvanı dük diye çevrilmiş; terim hatası)	3	دسبوت سيرس أوغليشا (بمقتل الملك ڤوكاشين ودسبوت سيرس أوغليشا)
+TOTAL 0 HATA 0
+OLAYLAR_ANTIK_YAKIN_DOGU:-1899-01-01:0#d	olay_d	"on binlerce" tablet cevrilirken "الآلاف" (binlerce) yazilmis; sayi kuculmus	3	"والعشرات من الآلاف من الألواح المسمارية"
+OLAYLAR_ANTIK_YAKIN_DOGU:-2152-01-01:0#d	olay_d	"zayif mirascilik" -> "ضعفا وراثيا" (kalitsal zayiflik) anlamsiz/anlam kaymasi	3	"موثق بوصفه إرثًا ضعيفًا لا تهديدًا خارجيًا قويًا"
+OLAYLAR_ARKEOLOJI_GECIS:-9319-01-01:0#d	olay_d	Epipaleolitik "العصر الحجري الأعلى المتأخر" (Üst Paleolitik karşılığı) diye çevrilmiş; Epipaleolitik değil	3	مجتمعات العصر الحجري القديم المتأخر (الإبيباليوليتي)
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	Cevirinin son cumlesinde Turkce "Macaristan Cumhuriyeti zinciri" yerine Latin harfli slug "macaristan-cumhuriyeti" birakilmis (cevrilmemis kisim)	3	وتستمر سلسلة جمهورية المجر.
