@@ -352,3 +352,17 @@ Yazım sırası (haftalık limit sıfırlanınca): öncelik 1 → 6'şar kartlı
 | 6 | Johann Sebastian Bach | 1685/1750 | 2 | 0981-01-01|Bạch Đằng — Lê Hoàn, Song istilasını püskürttü; 1850-01-01|Bach döneminin merkezîleştirici idaresinin kurulması; 1859-06-24|Solferino bozgununun Bach sisteminin çöküşünü hızlandırması | Treccani 'Bach' | 0 | yok |
 | 7 | Mozart | 1756/1791 | 2 | bağ yok | Treccani 'Mozart' | 0 | yok |
 | 8 | Hâfız Post | 1630/1694 | 3 | bağ yok | TDV 'Hâfız Post' | 0 | yok |
+
+---
+
+## DEVİR NOTU (23.12.2026, KİŞİ-KART-FİLOZOF oturumu)
+
+YAZILDI (60 kart + 26 kronoloji maddesi, tek ciddi kaynak, gövde okundu): dallar claude/kisi-kart-filozof-1223-a323a6 (18+5), -modern (18+9), -antik (20+10), -sanat (4+2). Dosyalar ekokuma_kisi_*_1223.js + kronoloji_kisi_*_1223.js. KASA: index.html script, madde kimliği, app.js yükleyici satırları.
+
+YAPILACAK (sıfırlanmadan sonra, yeni oturum; kural: kaynak YIL veriyorsa YYYY-01-01 madde + "[yalnız yıl teyitli; gün teyitsiz]"; yıl bilinmiyorsa yazma; yılı SEP/Treccani gövdesinden oku): Hume, Rousseau, Voltaire, Hegel, Marx (SEP); Fârâbî, Laozi (SEP: Fârâbî ölüm Aralık 950/Ocak 951; Laozi kesin tarih yok); Dostoevskij, Tolstoj, Michelangelo, Raffaello, Picasso, Giotto, Bernini, Rodin, Aiskhylos, Sofokles (Treccani). Sonra KUYRUK öncelik 1 kalanlar, öncelik 2/3.
+
+OKUNAMADI: Goethe, Molière (Treccani sayfası JS, metin boş); TDV (Cloudflare) ve Iranica (403) engelli: Mevlânâ, Evliyâ Çelebi, Nedîm, Fuzûlî, Kâtib Çelebi, Namık Kemal, Şinâsi, Bâkî, Yûnus Emre, Kaşgarlı, Hâfız, Sa'dî vb. Ayrı kaynak (DergiPark hakemli) aranmalı. Gentile Bellini kartı zaten data/ekokuma_dev_venedik_02.js'te var.
+
+ÇELİŞKİ ADAYI: Descartes ölümü 1650-02-11 (SEP stil vermez, İsveç Jülyen) ve Rembrandt 1669-10-04 (Treccani stil vermez): takvim stili teyitsiz.
+
+ÖLÇÜM: haftalık %91 (sıfırlanma 21:00 UTC). Not: Bash cwd alt klasöre kayarsa kancalar bozulur; her komutu worktree kökünden çalıştır.
