@@ -39,3 +39,6 @@ Bilgi satırları (önceki durumla karşılaştırma ölçülmedi): yıl-temsil�
 
 ## Sonraki adım
 `ISGALLER` üretimi (`uret_devirler.py`), `paketle`/damga ve harita koşusu yapılmadı.
+
+## Üreteç yeniden koşarsa ezilecek 6 kayıt (`data/yerlesimler_sinir_guney.js`)
+Ḩīmū · Babū · Jadlā' · Sincan · Gōrabī · Tirwānīsh. Yama üretecin girdisine taşınmadı: üreteç komşu kaydın `s:/d:/v:` zincirini kopyalar ama `isg:` kopyalamaz, ve dosyada elle eklenmiş POST-IT #230 dönemleri de var. Güvenli taşıma yok; üreteç sahibine bırakıldı.
