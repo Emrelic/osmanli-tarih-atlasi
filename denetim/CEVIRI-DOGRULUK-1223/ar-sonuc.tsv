@@ -1,0 +1,122 @@
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	"ay" (ay) çevrilmemiş, Latin harfle kalmış	2	# يناير # (يولياني؛ 居攝三年/初始元年 #. الشهر 戊辰)
+flyTo(eğik)	arayuz	"eğik" (eğik/eğimli) çevrilmemiş	2	flyTo(مائل)
+# Aralık # (Duşan'ın ölüm günü)	arayuz	Ay adı tutarsız: diğer kayıtlarda 'ديسمبر' kullanılırken burada 'كانون الأول'	2	# ديسمبر # (يوم وفاة دوشان)
+# Ağustos # (gün kesin değil)	arayuz	Ay adı tutarsız: 'آب' yerine diğer kayıtlardaki 'أغسطس'	2	# أغسطس # (اليوم غير مؤكد)
+# Ekim # (Jülyen takvimiyle # Ekim)	arayuz	Ay adı tutarsız: 'تشرين الأول' yerine 'أكتوبر'	2	# أكتوبر # (بالتقويم اليولياني # أكتوبر)
+# Ekim # (Madgearu #, Sırp salnameleri; TDV eflak yalnız yıl #). ÇELİŞKİ-# E#: eski # Mayıs # günü Hilandar el yazmasındaki Ioan Dragaš'a ait nota dayanıyordu	arayuz	Ay adları tutarsız: 'تشرين الأول' ve 'أيار' (diğerlerinde أكتوبر/مايو)	2	# أكتوبر # (...) ... اليوم القديم # مايو # ...
+# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #	arayuz	Kaynakta olmayan 'زلاتيتسا' eklenmiş (fazla ekleme)	2	# ديسمبر # (ممر إزلادي؛ وتذكر TDV # نوفمبر) — الحملة أكتوبر #–يناير #
+# Eylül # (# Rebîülevvel #)	arayuz	Ay adı tutarsız: 'أيلول/سبتمبر' (iki ad birlikte); öteki kayıtlar tek biçim kullanıyor	1	# سبتمبر # (# ربيع الأول #)
+# Mayıs # (Kangxi #, #. ay 丁亥)	arayuz	Ay adı 'أيار' (Levant) öteki kayıtlardaki 'مايو' ile tutarsız; Çince ay işareti çevrilmeden bırakılmış	1	# مايو # (كانغشي #، الشهر # 丁亥)
+# Mayıs # (Kangxi #, #. ay 戊子)	arayuz	Ay adı 'أيار' öteki kayıtlardaki 'مايو' ile tutarsız	1	# مايو # (كانغشي #، الشهر # 戊子)
+# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]	arayuz	Sözcük sırası bozuk: kardeş kayıtta "نحو سنة #" kullanılmış	2	نحو سنة # [تقدير؛ السنة فقط؛ اليوم غير مؤكد]
+# Şubat # (Gregoryen)	arayuz	Ay adı tutarsız: diğerlerinde فبراير, burada شباط	1	# فبراير # (غريغوري)
+# Şâban # / # Mayıs # (TDV)	arayuz	Ay adı tutarsız: diğerlerinde مايو, burada أيار	1	# شعبان # / # مايو # (TDV)
+#/# Mayıs #	arayuz	Ay adı tutarsız: öteki kayıtlarda Mayıs = مايو, burada أيار	1	#/# مايو #
+Arabat: # Haziran # (Jülyen # Haziran) · Kerç, Yenikale, Taman: Temmuz # (Jülyen; gün bilinmiyor)	arayuz	Arabat yer adı "العربات" (arabalar) diye anlamlandırılmış; Arabat kalesi/yer adı çevrilmemeli, transliterasyon olmalı	3	عرباط: # يونيو # (يولياني # يونيو) · كرتش، ينيكالة، تامان: يوليو # (يولياني؛ اليوم غير معروف)
+AYKIRI — aykırılık onayla geçmez (karar ④)	arayuz	"aykırı" için "شاذ" (anormal) seçilmiş; anlam "çelişen/uyumsuz"	2	مخالف — المخالفة لا تمر بالموافقة (القرار ④)
+Ad Soyad girmediyseniz kendi takma adınızı yazın: #-# karakter; harf, rakam, _ ve . kullanılır.	arayuz	"takma ad" için "لقب" (soyadı/unvan) kullanılmış; doğrusu "اسم مستعار"	2	إذا لم تدخلوا الاسم واللقب فاكتبوا اسمكم المستعار: #-# حرفًا؛ يُسمح بالحروف والأرقام و_ و.
+Aralık # (ay hassasiyeti)	arayuz	Ay adı tutarsız: öteki girdilerde "ديسمبر", burada Levant "كانون الأول"	1	ديسمبر # (دقة الشهر)
+Aralık # (günü bilinmiyor)	arayuz	Ay adı tutarsız: "كانون الأول" yerine diğerleriyle uyumlu "ديسمبر"	1	ديسمبر # (اليوم غير معروف)
+Ağustos # (ay hassasiyeti)	arayuz	Ay adı tutarsız: "آب" yerine diğerleriyle uyumlu "أغسطس"	1	أغسطس # (دقة الشهر)
+Ağustos # (günü bilinmiyor)	arayuz	Ay adı tutarsız: "آب" yerine "أغسطس"	1	أغسطس # (اليوم غير معروف)
+Altlık	arayuz	Terim tutarsız: "Altlık" bir yerde "الخريطة الأساسية", başka yerde "الخلفية"; aynı arayüz teriminin tek karşılığı olmalı	1	الخلفية (tüm girdilerde tek terim)
+Ağustos-Eylül # (# Ağustos'ta ordu Budin önüne vardı, # Eylül'de padişah şehre girdi)	arayuz	"بلغ الجيش أمام بودين" dilbilgisi/üslup bozuk (بلغ + أمام)	1	وصل الجيش إلى أسوار بودين في # أغسطس
+Açılan listeden tıklayın (ya da ok tuşları ve Enter ile seçin); harita oraya uçar, tarih değişmez. Listede yalnız o gün haritada olan yerler çıkar.	arayuz	"Açılan listeden tıklayın" = listeden seçin; "القائمة المنسدلة" üzerine tıklamak gibi çevrilmiş, anlam hafif kayık	1	انقر على أحد العناصر في القائمة المنسدلة (أو اخترْ بمفاتيح الأسهم وEnter)؛ ...
+Büyük şemsiyeler	arayuz	"şemsiye" (çatı kategori) anlamı kayıyor; "المناطق الكبرى" bölge anlamı veriyor	2	المظلات الكبرى
+Bu olayı kendi mini kronolojisiyle, olay bölgesine yakınlaşmış tam ekran bir pencerede adım adım izleyin.	arayuz	"كرونولوجيته" ötekilerde kullanılan "التسلسل الزمني" terimiyle tutarsız	1	بتسلسله الزمني المصغّر
+Bir şehrin bir belgede ilk kez anıldığını anlatan maddeler (etiket: sehir-kronolojisi). Kronoloji sütunundaki süzgeçle ortak ayar.	arayuz	"الكرونولوجيا" terim tutarsızlığı (öteki kayıtlarda "التسلسل الزمني")	1	مرشح عمود التسلسل الزمني
+Bu maddenin dayandığı kaynakları gösterir (tıklayınca açılır).	arayuz	"madde" için "المادة" kullanılmış; arayüzde "البند" kullanılıyor (terim tutarsızlığı)	1	يعرض المصادر التي يستند إليها هذا البند (يُفتح بالنقر).
+Ekim # (Lugos'un kendi teslim günü kaynakta yok; Temeşvar'ın kaybından SONRA — Eugène'in Temeşvar'a girdiği # Ekim alt sınır alındı)	arayuz	Ay adı tutarsız: Ekim 'تشرين الأول' çevrilmiş, dosyanın geri kalanında 'أكتوبر'; 'SONRA' vurgusu kaybolmuş	2	أكتوبر # (يوم تسليم لوغوج نفسه غير مذكور في المصدر؛ بعد فقدان تيميشوارا — اعتُبر # أكتوبر، يوم دخول أوجين تيميشوارا، حداً أدنى)
+Ekim # (ay hassasiyeti)	arayuz	Ay adı tutarsız (تشرين الأول yerine أكتوبر)	1	أكتوبر # (دقة الشهر)
+Ekim # (günü bilinmiyor)	arayuz	Ay adı tutarsız (تشرين الأول yerine أكتوبر)	1	أكتوبر # (اليوم غير معروف)
+Ekim # — ay hassasiyeti (TDV `abbas-i`: "Safevî tahtına oturttu (Ekim #)"; `safeviler` hükümdar listesi: Abbas I # (#))	arayuz	Ay adı tutarsız (تشرين الأول yerine أكتوبر)	1	Ekim ve tüm geçişlerde 'أكتوبر' kullanılsın
+Eylül # (günü bilinmiyor)	arayuz	Ay adı tutarsız (أيلول yerine سبتمبر)	1	سبتمبر # (اليوم غير معروف)
+Eylül # [yalnız ay teyitli; t #-#-# gün yer tutucusu — TDV «Estergon» yalnız Eylül # verir, ÇELİŞKİ-# Macaristan hattı]	arayuz	Ay adı tutarsız (أيلول yerine سبتمبر)	1	سبتمبر # [الشهر فقط مؤكد؛ ...]
+Haziran # (günü bilinmiyor)	arayuz	Ay adı tutarsız: bu kayıtta "حزيران", öteki bütün Haziran kayıtlarında "يونيو"	2	يونيو # (اليوم غير معروف)
+Harekât okları (Harekât okları kutusu)	arayuz	Terim tutarsız: "Harekât okları" öteki kayıtlarda "أسهم العمليات", burada "أسهم الحملات"	2	أسهم العمليات (مربع أسهم العمليات)
+Hanlıklar	arayuz	"الخانات" han/kervansaray anlamına da gelir; hanlık (khanate) için belirsiz terim	2	الخانيات
+Geçerli:	arayuz	"الصالح" kullanımda "geçerli/mevcut" için doğal değil (geçerlilik/sağlamlık çağrışımı)	1	الحالي:
+Kasım # (günü bilinmiyor)	arayuz	Ay adı tutarsız: diğer girdilerde نوفمبر kullanılırken burada تشرين الثاني	2	نوفمبر # (اليوم غير معروف)
+Hükümleri:	arayuz	"أحكامها" hüküm/karar anlamına gelir; kast edilen saltanat dönemleri	2	فترات حكمها:
+Kare = ek: istediğin kadar; kronolojisi odakla birlikte akar.	arayuz	"المحورية" odak (ODAK) için yanlış terim; diğer girdilerde "المحور" kullanılıyor	2	المربع = إضافية: بقدر ما تشاء؛ يسير تسلسلها الزمني مع المحور.
+Mayıs # (ay hassasiyeti)	arayuz	Ay adı tutarsız: bu kayıtta أيار (Levanten), diğer Mayıs kayıtlarında مايو	2	أيار → مايو # (دقة الشهر)
+Mayıs # (günü bilinmiyor)	arayuz	Ay adı tutarsız: أيار, öteki kayıtlarda مايو	2	مايو # (اليوم غير معروف)
+Mayıs # başı (günü bilinmiyor)	arayuz	Ay adı tutarsız: أيار, öteki kayıtlarda مايو	2	أوائل مايو # (اليوم غير معروف)
+MÖ # (# Aralık)	arayuz	Ay adı tutarsız: كانون الأول, öteki kayıtlarda ديسمبر	2	# ق.م (# ديسمبر)
+MÖ # (# Ekim; Livius)	arayuz	Ay adı tutarsız: تشرين الأول, öteki kayıtlarda أكتوبر	2	# ق.م (# أكتوبر؛ ليفيوس)
+MÖ # (# Adukanaiša = # Mayıs, Jülyen)	arayuz	Özel ad çevrilmemiş/harflendirilmemiş (Latin harfli kaldı)	1	# ق.م (# أدوكنايشا = # مايو، يولياني)
+MÖ # (# Tašritu = # Ekim, Jülyen)	arayuz	Ay adı Latin harfli kaldı; benzer kayıtlarda Arapçaya aktarılıyor (أراحسمنو)	1	# ق.م (# تشريتو = # أكتوبر، يولياني)
+MÖ # (ALT SINIR; donem-toplami MÖ #–#)	arayuz	'donem-toplami' çevrilmemiş	1	# ق.م (حدّ أدنى؛ مجموع الحقبة # ق.م–#)
+MÖ # (ALT SINIR; yerlesim-suresi MÖ #–#)	arayuz	'yerlesim-suresi' çevrilmemiş	1	# ق.م (حدّ أدنى؛ مدة الاستيطان # ق.م–#)
+MÖ # (Ocak sonu; Livius # Ocak — tek gün kaynağı)	arayuz	Ay adı sistemi tutarsız (كانون الثاني Levant adı; öteki satırlarda يناير) ve Livius yer yer ليفيوس yer yer Latin yazılmış	2	# ق.م (نهاية يناير؛ Livius # يناير — مصدر يوم واحد فقط)
+MÖ # (Temmuz; Livius c. # Temmuz — tek gün kaynağı)	arayuz	Ay adı tutarsız (تموز; öteki satırlarda يوليو) ve ليفيوس yazımı öteki satırlardaki Livius ile uyumsuz	2	# ق.م (يوليو؛ Livius نحو # يوليو — مصدر يوم واحد فقط)
+MÖ # civarı (Livius; Herodotos geleneği daha erken)	arayuz	Livius ليفيوس yazılmış, öteki satırlarda Latin harfle bırakılmış (tutarsızlık)	1	نحو # ق.م (Livius؛ رواية هيرودوت أقدم)
+MÖ # (yaklaşık; Seleukos yıl #)	arayuz	Seleukos adı للسلوقي (Selevkî sıfatı) biçiminde, kişi adı için لسلوقس olmalı	2	# ق.م (تقريبًا؛ السنة # لسلوقس)
+MÖ # (yıl)	arayuz	Fazladan nokta (ق.م.) diğer kayıtlarla tutarsız	1	# ق.م (السنة)
+Pasif	arayuz	Pasif (etkin olmayan) için ثابت (sabit/statik) kullanılmış; anlam kayması	3	غير نشط
+Ocak # (ay hassasiyeti)	arayuz	Ay adı tutarsız: öteki kayıtlarda يناير, burada كانون الثاني	2	يناير # (دقة الشهر)
+Ocak # (günü bilinmiyor)	arayuz	Ay adı tutarsız: كانون الثاني yerine يناير	2	يناير # (اليوم غير معروف)
+Rebîülâhir # / Ekim # (TDV; gün yok)	arayuz	Ay adı tutarsız: تشرين الأول yerine أكتوبر	2	ربيع الآخر # / أكتوبر # (TDV؛ لا يوجد يوم)
+MÖ #/# (Laodike/Üçüncü Suriye Savaşı)	arayuz	Laodike özel adı لاوديس yazılmış; yerleşik yazım لاوديقي	2	#/# ق.م (لاوديقي/الحرب السورية الثالثة)
+MÖ #-# (Dio MÖ #'ye bağlar)	arayuz	Özel ad Dio Arap harfine çevrilmemiş, Latin bırakılmış	1	#-# ق.م (يربطه ديو بسنة # ق.م)
+Temmuz # (ay hassasiyeti)	arayuz	Ay adı tutarsız: "تموز" kullanılmış, diğer bütün Temmuz kayıtlarında "يوليو"	2	يوليو # (دقة الشهر)
+Temmuz # (günü bilinmiyor)	arayuz	Ay adı tutarsız: "تموز" kullanılmış, diğer bütün Temmuz kayıtlarında "يوليو"	2	يوليو # (اليوم غير معروف)
+Sınır	arayuz	"الحد" tek başına belirsiz; "sınır" için standart karşılık "الحدود" (komşu kayıtlarda "حدود" kullanılıyor)	1	الحدود
+Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin.	arayuz	"Yerleşim" burada konumlandırma/yerleştirme anlamında; "المستوطنة" (yerleşme yeri) yanlış anlam, üstelik siyasi çağrışımlı	4	الموضع: هل يأتي موقع الحدث إلى وسط الشاشة أم يدخل من الحافة.
+Yerleşim	arayuz	"مستوطنة" siyasi çağrışımlı (işgal yerleşimi); coğrafi yerleşim yeri için uygunsuz terim; aynı kavram dosyada üç farklı terimle (مستوطنة/التجمعات السكنية/أماكن الاستيطان) çevrilmiş	3	موقع سكني
+Yerleşim ara —	arayuz	Aynı terim hatası ("مستوطنة")	3	ابحث عن موقع سكني —
+Yerleşim noktaları	arayuz	Aynı terim hatası ("نقاط المستوطنات")	3	نقاط المواقع السكنية
+Yerleşim yerleri: şehir ve kasaba noktaları ile adları.	arayuz	"أماكن الاستيطان" tutarsız ve siyasi çağrışımlı terim	3	المواقع السكنية: نقاط المدن والبلدات وأسماؤها.
+Uçuş ayarları — şimdiki kip: Pasif	arayuz	"Pasif" ayrı bir kayıtta "سلبي", burada "ثابت" çevrilmiş; terim tutarsız	2	إعدادات التحليق — الوضع الحالي: سلبي
+eğik	arayuz	"eğik" (italik/eğimli) için "منحنٍ" (kıvrık/eğri) yanlış terim	3	مائل
+düğüm # km YAKINLIKLA birleşti ·	arayuz	"من القرب" bozuk/anlamsız ifade, kaynakta "yakınlık nedeniyle birleşti" kastı	2	اندمجت العقدة بسبب قرب # كم ·
+düzenleme	arayuz	"تنظيم" belirsiz; bağlamda hukukî/idarî düzenleme için "إصلاح/تنظيم إداري" daha uygun olabilir	1	تنظيم إداري
+kayıt atlandı:	arayuz	"تُجوز" yanlış/anlamsız fiil; "kayıt atlandı" = kayıt atlandı/geçildi	3	تم تخطي السجل:
+sonucu tanınmıyor:	arayuz	"لم تُعرف نتيجته" = sonucu bilinmiyor; kaynak "tanınmıyor" (kabul edilmiyor/tanınmıyor)	2	نتيجته غير معترف بها:
+kimsenin değil (boşluk beyanı)	arayuz	"لا أحد" = hiç kimse; kaynak "kimsenin (mülkü) değil"	2	ليس لأحد (إقرار فراغ)
+Öncesi/sonrası kırpması	arayuz	"kırpması" (kırpma/kesit) "وميض" (parıltı/flaş) diye çevrilmiş; anlam kayması	2	مقطع قبل/بعد
+Öncesi/sonrası kırpması: olay yerine varınca haritanın olaydan önceki ve sonraki hâli sırayla gösterilir.	arayuz	Aynı terim hatası: "وميض" kırpma karşılığı değil	2	مقطع قبل/بعد: عند الوصول إلى موضع الحدث تُعرض حالة الخريطة قبل الحدث وبعده بالتتابع.
+İşaretliyse ek devletlerden yalnız dış ilişkilerle ilgili maddeler havuza girer.	arayuz	"havuz" (madde havuzu) için "المجموعة" bozuk sözdizimi: "تدخل المجموعة من الدول..." anlamı karıştırıyor; öteki satırlarla terim tutarsız ("مداخل" / "مواد")	3	إن كان محددًا، تدخل في المجموعة مواد العلاقات الخارجية فقط من الدول الإضافية.
+Şubat # (günü bilinmiyor)	arayuz	Ay adı "شباط" öteki bütün Şubat satırlarındaki "فبراير" ile tutarsız	2	فبراير # (اليوم غير معروف)
+Şâban # (Şubat #)	arayuz	"شباط" aynı arayüzdeki "فبراير" ile tutarsız	2	شعبان # (فبراير #)
+Şimdilik atla (otomatik ad kalsın)	arayuz	Emir kipi çoğul/tekil karışık: "تخطَّ" (tekil) + "أبقوا" (çoğul)	2	تخطَّ الآن (ليبقَ الاسم التلقائي)
+İşaretliyse bu devletten yalnız dış ilişkilerle ilgili maddeler gelir.	arayuz	"maddeler" için "مداخل" terim tutarsızlığı (başka yerde "مواد/بنود")	1	إذا حُدِّد، تأتي من هذه الدولة مواد العلاقات الخارجية فقط.
+— bu yılda ana kronolojide madde yok (en yakını	arayuz	"madde" için "بند" kullanılmış, öteki satırlarda "مادة"; terim tutarsız	1	— لا توجد مادة في الكرونولوجيا الرئيسية في هذه السنة (الأقرب:
+⏳ Bu madde atlasın zaman ufkunun (	arayuz	Kaynakta olmayan "خارج" (dışında) eklenmiş; kesik cümle, kardeş kayıtla tutarsız	2	⏳ هذا البند ضمن الأفق الزمني للأطلس (  (ya da kaynak gibi kesik bırak: ⏳ أفق الأطلس الزمني ()
+⚙ Nesne / Teknik	arayuz	"Nesne" (eşya/obje) için "أداة" (alet) seçilmiş; terim kayması	2	⚙ غرض / تقنية
+⚠️ Kronoloji henüz yüklenmedi.	arayuz	"Kronoloji" karşılığı arayüzün geri kalanındaki "التسلسل الزمني" yerine "الكرونولوجيا"; terim tutarsızlığı	1	⚠️ لم يُحمَّل التسلسل الزمني بعد.
+🔎 Kronoloji ara (ör. venedik)	arayuz	Örnek sözcük çevrilmemiş (venedik); komşu 'Devlet ara' kaydında البندقية verilmiş, tutarsız	1	🔎 ابحث في الكرونولوجيا (مثال: البندقية)
+atina-demokrasisi	devlet	"البوليس الديمقراطية المستقلة" cinsiyet uyumsuzlugu (sifatlar muennes, kelime muzekker); "polis" Arapcada emniyet anlamina gelir	2	أثينا (دولة المدينة الديمقراطية المستقلة)
+budjak-ordasi	devlet	"Orda" (ordu/horde) "قبيلة" (kabile) diye çevrilmiş; anlam hafif kayıyor	2	حشد التتار في بوجاق (بودجاك)
+dacu	devlet	"Hanedanlığı" (hanedan) "مملكة" (krallık) diye çevrilmiş; terim kayması	2	سلالة الداجو (داجو)
+byzantion-polis	devlet	Parantez içi "(بيزنطيون)" kaynakta yok; Byzantion adı Bizans İmparatorluğu ile karışıyor	2	دولة مدينة بيزنطيون (بيزنطة القديمة)
+chamba	devlet	Chamba (Himaçal) ile Champa aynı "مملكة تشامبا" diye çevrilmiş; ayırt edilemiyor	2	مملكة شامبا
+don-kazak	devlet	"Ordası" (ordu) "قبيلة" (kabile) diye çevrilmiş; anlam kayması	2	جيش قوزاق الدون
+filistin-pentapolis	devlet	"الفلسطية" yazimi bozuk/belirsiz (Filisti = Philistine)	2	دول المدن الفلستية
+gaochang	devlet	Qu soyadi "تشو" Zhou ile karisir	2	مملكة غاوتشانغ (تورفان) - أسرة تشيو
+kafkas-arnavutlugu-krallik	devlet	Parantezdeki (Albania) Arapçada (أران) olarak verilmiş; ad kayması hafif	1	مملكة ألبانيا القوقازية (Albania)
+kazak-hetmanligi	devlet	"Hetmanat" Latin harfle çevrilmemiş bırakılmış	2	الهتمانية القوزاقية
+kuba	devlet	Kuba Krallığı (Kongo) için "الكوبا" tanımlıkla yazılmış, Küba ile karışıyor/alışılmadık	1	مملكة كوبا (كوبا)
+kayor	devlet	Cayor için "كاير" alışılmadık okunuş	1	مملكة كايور (كاجور)
+kirgiz-erken	devlet	"Göktürk fetret devri" çevirisi bozuk/anlamsız ("فترة الكوك ترك")	2	القرغيز (مرحلة مستقلة، فترة الانقطاع الغوكتركي)
+kolombiya-cumhuriyeti	devlet	"Yeni Granada soyu" yanlış karşılık ("خلف غرناطة الجديدة" = Yeni Granada'nın halefi/arkası; "Yeni Granada'nın devamı" anlamı)	1	جمهورية كولومبيا (امتداد غرناطة الجديدة)
+lului	devlet	Ad "Lü'lü' Hânedanı" yerine kişi adı "Bedreddin Lü'lü'" (بدر الدين لؤلؤ) verilmiş; "Bedreddin" kaynakta yok	2	أسرة لؤلؤ (الموصل)
+nogay	devlet	"Ordası" (Orda) "قبيلة" (kabile) diye çevrilmiş; anlam kayması (Orda = horde)	2	أوردة النوغاي (حشد النوغاي)
+nebhani-umman	devlet	"Meliklikleri" "ملوك" (krallar) çevrilmiş; kurum değil kişi anlamı	2	النباهنة (إمارات/ملوك عُمان → ملكيات عُمان)
+pallars	devlet	Özel ad hatası: "Pallars" yanlışlıkla "باياريس" (Bayares) yazılmış; parantez içindeki بالارس ile tutarsız	3	كونتيات بالارس
+ranthambore-cauhan	devlet	"Çauhanları" için "تشاوهانيو" yanlış/özensiz çeviri harfi (Chauhan = تشوهان/الشاهمانا); çoğul eki yanlış aktarılmış	2	تشوهانات رانثامبور (راناستامبهابورا)
+sacilar	devlet	"الأبو الساجيون" dilbilgisi olarak bozuk (أبو + tanım takısı); Ebü's-Sâc soyu ifadesi	2	الساجيون (بنو أبي الساج)
+sirp-despotlugu	devlet	"Despotluk" "الإمارة" (emirlik/prenslik) diye çevrilmiş; despotluk (despot unvanlı yönetim) karşılığı "الديسبوتية" idi	2	الديسبوتية الصربية
+sobrarbe-ribagorza	devlet	Kontluklari icin kontlukler/countship karsiligi bozuk (كونتيتا) ve ريباغورثا yazimi tutarsiz	2	كونتيات سوبرارب-ريباغورسا
+suve-emirligi	devlet	Suve adi atlanmis, yalniz Shoa tekrarlanmis	2	إمارة شوة (شوا) المخزومية
+tunciler	devlet	"Hanedanlığı" karşılığı "مملكة" (krallık) kullanılmış; küçük anlam kayması	1	أسرة التنجر (التنجور)
+KRONOLOJI_ALMAN_1815_1871:1848-06-28:0#b	olay_b	"Reichsverweser" çevrilmeden bırakıldı ve "olarak" ilişkisi eksik (Latin harfli, cümle bozuk)	2	الجمعية الوطنية في فرانكفورت تنتخب الأرشيدوق يوهان وصيًّا على الإمبراطورية (Reichsverweser)
+KRONOLOJI_ALMAN_962_1337:1191-04-15:0#b	olay_b	Papa III. Coelestin yanlış çevrilmiş: "كلمنت الثالث (كويلستين الثالث)" Clement III ile karıştırıyor	4	على يد البابا كويلستين الثالث (Coelestin III)
+KRONOLOJI_ALMAN_962_1337:1213-07-12:0#b	olay_b	"kilise-siyaset talepleri" kaynakta papa yok; çeviri "مطالب البابا" ekliyor (fazla/yorum)	2	فريدريش الثاني يقرّ في إيغر بالمطالب الكنسية-السياسية بموافقة الأمراء
+TOTAL 120 HATA 0
+OLAYLAR_2S1019:1794-06-15:0#b	olay_b	Korsika Britanya tacina baglandi; البريطاني yerine الإنجليزي kullanilmis (1794 Buyuk Britanya Krallığı)	2	ربط كورسيكا بالتاج البريطاني — مملكة أنجلو-كورسيكا
+OLAYLAR_2S_0919:1371-11-01:0#b	olay_b	Selanik despotu dük (دوق) diye cevrilmis; despot unvani dük degil	2	ديسبوت سالونيك مانويل يضع منطقة سيرس ودراما تحت الإدارة البيزنطية
+OLAYLAR_2S_0918:1358-02-18:0#b	olay_b	Dubrovnik دوبروفنيك iken komsu kayit 1358-05-27de راغوزة; terim tutarsiz	1	معاهدة زادار — راغوزة (دوبروفنيك) تنتقل من البندقية إلى الحماية المجرية
+OLAYLAR_ANTIK_AKDENIZ:-0087-01-01:0#b	olay_b	"Vespers" عبارة فاسبرز أفسس تعريب غير مألوف؛ الأفضل ترجمة المعنى	1	ميثريداتس يحتل ولاية آسيا؛ ومذبحة أفسس (80.000 روماني)
+OLAYLAR_ANTIK_AKDENIZ:-0187-01-01:1#b	olay_b	إملاء ليكية يخالف ليكيا المستخدمة في بقية المجموعة (اتساق)	1	سلام أباميا: رودس تنال ليكيا وجنوب كاريا
+OLAYLAR_ANTIK_AKDENIZ:0271-01-01:0#b	olay_b	Dacia yazimi ayni grupta tutarsiz (داكيا vs داقيا)	1	داقيا
