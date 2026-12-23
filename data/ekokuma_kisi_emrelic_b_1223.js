@@ -1894,11 +1894,11 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0892-10-14|Mu'temid öldü; Mu'tazıd halife oldu (Bağdat'ta kısmî toparlanma)",
    "0902-04-05|Mu'tazıd öldü; oğlu Müktefî halife oldu"
   ],
-  "kisa": "Abbâsî merkezî otoritesini yeniden kurmaya çalışan halife (892-902).",
-  "metin": "Mu'tazıd-Billâh, Muvaffak'ın oğlu ve halife Mu'temid'in yeğenidir. Babasının başlattığı Zencî isyanını bastırma harekâtında rol aldı; 891'de babası ölünce onun yetkilerini devraldı, 892'de de halife oldu. Tolunoğulları ile anlaşma yapıp Musul ve Cezîre'yi yeniden Abbâsî topraklarına kattı; bölgede hâkimiyet kurmak için art arda seferler düzenledi. Humâreveyh'in kızıyla evlendi. Saffârîler ile Sâmânîler arasında denge siyaseti izledi ve Fars bölgesini savaşmadan ele geçirdi. Karmatîlerle de mücadele etti; onları ortadan kaldıramadı, fakat Basra'yı ele geçirmelerini engelledi.",
+  "kisa": "Muvaffak'ın oğlu Abbâsî halifesi (892-902).",
+  "metin": "Mu'tazıd, Muvaffak'ın oğludur; Muvaffak, Halife Mu'temid'in kardeşiydi. 885'te babası onu Suriye'ye, Tolunoğulları'na karşı gönderilen ordunun başına getirdi; başta kazanılan galibiyete rağmen Abbâsî ordusu yenilerek geri döndü. 892-902 arasında halifelik yaptı. 893'te yaptığı anlaşmayla Tolunoğulları emiri Humâreveyh'in Fırat ile Dicle arasında ele geçirdiği yerlerden savaşsız çekilmesini sağladı. 899'da Hârûn b. Humâreveyh ile yaptığı anlaşmayla Suriye'nin bir kesimini devlete kazandırdı. Saffârîler ile Sâmânîler arasındaki savaşı fırsat bilip Fars bölgesini de savaşmadan aldı. Bahreyn'deki Karmatîlerin Basra'yı ele geçirmesi de onun döneminde engellendi.",
   "kesinlik": "kesin",
-  "kaynak": "Fatih Yahya Ayaz, 'Dr. Saim Yılmaz, Mu'tazıd ve Müktefî Döneminde Abbâsîler' (kitap tanıtımı), Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 6/2 (2006), 245-258; https://dergipark.org.tr/tr/download/article-file/47053",
-  "ic_not": "Okunan sayfalar: s. 245-253, 257-258. Kaynak bir kitap tanıtımıdır; Saim Yılmaz'ın kitabı doğrudan okunmadı, görüşleri tanıtım yazısının aktarımıdır.",
+  "kaynak": "Saim Yılmaz, 'Halife Müktefî Döneminde (289-295/902-908) Mısır ve Suriye'nin Yeniden Abbâsî Hâkimiyeti Altına Alınması', Sakarya Üniversitesi İlahiyat Fakültesi Dergisi 12 (2005), 71-100; https://isamveri.org/pdfdrg/D01529/2005_12/2005_12_YILMAZS.pdf",
+  "ic_not": "Okunan sayfalar: makalenin tamamı tarandı; kart s. 71-76'ya (metin ve dipnotlar) dayanır: babası, 885 seferi ve 893 anlaşması s. 72-73 (25 Rebîülevvel 280/14 Haziran 893); 899 anlaşması s. 74 (Cemaziyelevvel 286); Fars, Basra s. 75. Kaynak taranmış PDF'nin OCR metninden okundu.",
   "yayin_adayi": true
  },
  {
@@ -1909,11 +1909,11 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0892-10-14|Mu'temid öldü; Mu'tazıd halife oldu (Bağdat'ta kısmî toparlanma)",
    "0902-04-05|Mu'tazıd öldü; oğlu Müktefî halife oldu"
   ],
-  "kisa": "Bazı araştırmacılar dönemini Abbâsîlerin toparlanma devri sayar.",
-  "metin": "Mu'tazıd'ın babası Muvaffak'la başlayan, onun ve oğlu Müktefî'nin sürdürdüğü mücadele süreci, bazı araştırmacılar tarafından Abbâsî Devleti'nin yeniden canlanma ve toparlanma dönemi kabul edilir. Saim Yılmaz'ın kitabını tanıtan Fatih Yahya Ayaz'ın aktardığına göre Yılmaz, halifenin askerî, siyasî ve iktisadî alanlardaki başarılarının temelinde siyasî maharetini ve iyi bir yönetici-komutan kadrosu kurmasını görür. Babasının savaş politikasını bırakıp diplomasi yolunu tercih ettiğini vurgular. Malî ıslahatlar, saraylar ve sulama kanalları da onun döneminin işleri arasında anılır.",
+  "kisa": "Tarihçi Saim Yılmaz'a göre oğluna devraldığından çok daha güçlü bir devlet bıraktı.",
+  "metin": "Saim Yılmaz'ın değerlendirmesine göre Mu'tazıd, oğlu Müktefî'ye siyasî, askerî ve hatta iktisadî açıdan devraldığından çok daha güçlü bir devlet bırakmıştı. Yılmaz onu tedbirli, önüne çıkan imkânlara göre siyaset belirleyen bir halife olarak anlatır. Doğuda Saffârîlerin yerini halifeliğe çok daha itaatkâr olan Sâmânîlerin almasında onun akıllı siyasetinin de etkisi olduğunu, böylece doğuda sükûn ve istikrarın büyük ölçüde geri döndüğünü yazar. Ona göre batıda elde edilen başarı bundan çok daha iyiydi.",
   "kesinlik": "tartismali",
-  "kaynak": "Fatih Yahya Ayaz, 'Dr. Saim Yılmaz, Mu'tazıd ve Müktefî Döneminde Abbâsîler' (kitap tanıtımı), Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 6/2 (2006), 245-258; https://dergipark.org.tr/tr/download/article-file/47053",
-  "ic_not": "Okunan sayfalar: s. 245-253, 257-258. Kaynak bir kitap tanıtımıdır; Saim Yılmaz'ın kitabı doğrudan okunmadı, görüşleri tanıtım yazısının aktarımıdır.",
+  "kaynak": "Saim Yılmaz, 'Halife Müktefî Döneminde (289-295/902-908) Mısır ve Suriye'nin Yeniden Abbâsî Hâkimiyeti Altına Alınması', Sakarya Üniversitesi İlahiyat Fakültesi Dergisi 12 (2005), 71-100; https://isamveri.org/pdfdrg/D01529/2005_12/2005_12_YILMAZS.pdf",
+  "ic_not": "Değerlendirme yazarın kendi yargısıdır: s. 74-75; 'tedbirli' nitelemesi s. 74. Kaynak taranmış PDF'nin OCR metninden okundu.",
   "yayin_adayi": true
  },
  {

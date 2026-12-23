@@ -2169,3 +2169,8 @@ Kayıt: iade listesi `denetim/IADE-CAKISAN-2212.md`; her dal güncel main üstü
 | B-EMRELIC-1223-KISI4 | II. Ramses | Okunmadı. Açılmamış aday: E. Hajiyev, Bilecik ŞEÜ yüksek lisans tezi (2022) | genel koordinatör | kapandı (23.12): Aydoğan 2021 okundu, 2 kart; Bilecik tezi bot korumasında, okunmadı |
 | B-EMRELIC-1223-KISI5 | II. Kyros | Okunmadı. research.vu.nl 403, core.ac.uk 403. Açılmamış aday: Karaketir ve Yalazı (dergipark) | genel koordinatör | kapandı (23.12): Karaketir 2016 + Yalazı 2020 okundu, 2 kart |
 | B-EMRELIC-1223-KISI6 | I. Şâpûr | Okunmadı. Iranica/TDV 403. Açılmamış aday: E. Bilgiç, Mediterranean Journal of Humanities II/2 (2012), dergipark article-file/3713818 | genel koordinatör | kapandı (23.12): E. Bilgiç 2012 okundu, 2 kart |
+| B-EMRELIC-1223-KISI7 | Mu'tazıd | 2 kart yalnız bir kitap tanıtımına dayanıyordu (Ayaz 2006); tanıtım kaynak sayılmaz. Akademik metin okunup yeniden yazılacak | genel koordinatör | kapandı (23.12): S. Yılmaz, Sakarya İlahiyat Dergisi 12 (2005) okundu, 2 kart yeniden yazıldı |
+| B-EMRELIC-1223-KISI8 | Hüseyin Baykara | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
+| B-EMRELIC-1223-KISI9 | Şah Sultan Hüseyin | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
+| B-EMRELIC-1223-KISI10 | II. Kambyses | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
+| B-EMRELIC-1223-KISI11 | Şulgi | Kart yazılamadı. Neden: okunan metinler iki kartı dayandırmaya yetmedi / derginin niteliği doğrulanamadı / 429 | genel koordinatör | AÇIK |
