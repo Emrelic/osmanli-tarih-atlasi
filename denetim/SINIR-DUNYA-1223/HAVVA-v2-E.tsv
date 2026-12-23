@@ -1,0 +1,70 @@
+gwcode	cs_ad	atlas_id_adaylari	desen
+402	Cape Verde	portekiz yesilburun	portekiz|yesilburun
+404	Guinea-Bissau	portekiz-gine gine-bissau	gine\ bissau|portekiz\ gine
+411	Equatorial Guinea	ispanya ekvator-ginesi	ekvator\ ginesi|ispanya
+420	Gambia	ingiltere gambiya	gambiya|kibris
+430	French West Africa	fransa-cumhuriyet	tunus
+432	Mali	fransa-cumhuriyet mali-federasyonu mali	mali|mali\ federasyonu|tunus
+433	Senegal	fransa-cumhuriyet senegal	senegal|tunus
+434	Benin	fransa-cumhuriyet dahomey-benin	dahomey\ benin|tunus
+435	Mauritania	moritanya-emirlikleri fransa-cumhuriyet moritanya	moritanya|moritanya\ emirlikleri|tunus
+436	Niger	fransa-cumhuriyet nijer	nijer|tunus
+437	Cote D'Ivoire	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	dan\ guro|fildisi\ sahili|tunus|vasulu
+438	Guinea	fransa-cumhuriyet gine	gine|tunus
+439	Burkina Faso (Upper Volta)	fransa-cumhuriyet yukari-volta-burkina	tunus|yukari\ volta\ burkina
+450	Liberia	liberya	liberya
+451	Sierra Leone	ingiltere vasulu siyera-leon	kibris|siyera\ leon|vasulu
+452	Ghana	ingiltere asanti ingiliz-togoland gana	asanti|gana|ingiliz\ togoland|kibris
+460	German Togoland	alman-togo ingiltere	alman\ togo|kibris
+461	Togo	fransiz-togo togo	fransiz\ togo|togo
+462	British Togoland	ingiliz-togoland	ingiliz\ togoland
+470	Kamerun	adamava alman-kamerun fransa-cumhuriyet	adamava|alman\ kamerun|tunus
+471	Cameroon	fransa-cumhuriyet fransiz-kamerun-mandasi kamerun	fransiz\ kamerun\ mandasi|kamerun|tunus
+472	British Cameroons	ingiltere ingiliz-kamerun	ingiliz\ kamerun|kibris
+475	Nigeria	ingiltere nijerya	kibris|nijerya
+481	Gabon	fransa-cumhuriyet gabon	gabon|tunus
+482	Central African Republic	fransa-cumhuriyet zende darul-kuti orta-afrika-cumhuriyeti	darul\ kuti|orta\ afrika\ cumhuriyeti|tunus|zende
+483	Chad	fransa-cumhuriyet vaday cad	cad|tunus|vaday
+484	Congo	fransa-cumhuriyet kongo-brazzaville	kongo\ brazzaville|tunus
+490	Congo, Democratic Republic of (Zaire)	kongo-serbest-devleti belcika-kongo kongo-kinsasa	belcika\ kongo|kongo\ kinsasa|kongo\ serbest\ devleti
+500	Uganda	bunyoro buganda nkore toro ingiltere uganda	buganda|bunyoro|kibris|nkore|toro|uganda
+501	Kenya	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	habesistan|kenya|kenya\ kuzey\ halklari|kibris|somali|umman\ zengibar
+510	Tanzania (Tanganyika)	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	alman\ dogu\ afrikasi|ingiliz\ tanganika\ mandasi|kibris|tanganika|tanzanya
+511	Zanzibar	umman-zengibar zengibar-halk-cumhuriyeti	umman\ zengibar|zengibar\ halk\ cumhuriyeti
+515	Rwanda-Urundi	belcika belcika-kongo ruanda-urundi-mandasi	belcika|belcika\ kongo|ruanda\ urundi\ mandasi
+516	Burundi	burundi-cumhuriyeti	burundi\ cumhuriyeti
+517	Rwanda	ruanda-cumhuriyeti kongo-kinsasa	kongo\ kinsasa|ruanda\ cumhuriyeti
+520	Somalia	somali-cumhuriyeti	somali\ cumhuriyeti
+521	British Somaliland (Somaliland Republic)	ingiltere	kibris
+522	Djibouti	fransa-cumhuriyet cibuti	cibuti|tunus
+530	Ethiopia	habesistan	habesistan
+531	Eritrea	italya eritre-ingiliz-askeri-idaresi	eritre\ ingiliz\ askeri\ idaresi|libya|trablus|bingazi
+540	Angola	portekiz-angola ovimbundu angola	angola|ovimbundu|portekiz\ angola
+541	Mozambique	portekiz-mozambik mozambik	mozambik|portekiz\ mozambik
+550	Federation of Rhodesia and Nyasaland	rodezya-nyasaland-federasyonu	rodezya\ nyasaland\ federasyonu
+551	Zambia	ingiltere zambiya	kibris|zambiya
+552	Zimbabwe (Rhodesia)	matabele manica ingiliz-guney-rodezya bemba ingiltere zimbabve	bemba|ingiliz\ guney\ rodezya|kibris|manica|matabele|zimbabve
+553	Malawi	ingiltere malavi	kibris|malavi
+560	South Africa	guney-afrika-cumhuriyeti	guney\ afrika\ cumhuriyeti
+561	Cape Colony	ingiltere	kibris
+562	Natal	ingiltere	kibris
+563	Transvaal	ingiltere transvaal	kibris|transvaal
+564	Orange Free State	oranj ingiltere	kibris|oranj
+565	Namibia	alman-guneybati-afrikasi nama-orlam herero ingiltere guneybati-afrika-mandasi	alman\ guneybati\ afrikasi|guneybati\ afrika\ mandasi|herero|kibris|nama\ orlam
+570	Lesotho	ingiltere lesoto	kibris|lesoto
+571	Botswana	ingiltere botsvana	botsvana|kibris
+572	Swaziland (Eswatini)	svazi ingiliz-svaziland ingiltere svaziland	ingiliz\ svaziland|kibris|svazi|svaziland
+580	Madagascar (Malagasy)	merina fransa-cumhuriyet madagaskar	madagaskar|merina|tunus
+581	Comoros	fransiz-komorlari komorlar anjuan-devleti	anjuan\ devleti|fransiz\ komorlari|komorlar
+585	Reunion	fransa-cumhuriyet	tunus
+590	Mauritius	ingiliz-mauritius morityus	ingiliz\ mauritius|morityus
+600	Morocco	fas fas-fransiz-himayesi fas-krallik	fas|fas\ fransiz\ himayesi|fas\ krallik
+602	Spanish Morocco	fas-ispanyol-himayesi ispanya	fas\ ispanyol\ himayesi|ispanya
+609	Spanish Sahara	ispanyol-sahra ispanya	ispanya|ispanyol\ sahra
+610	Spanish West Africa	ispanya ispanyol-sahra	ispanya|ispanyol\ sahra
+615	Algeria	fransa-cumhuriyet cezayir	cezayir|tunus
+616	Tunisia	tunus-beyligi-fransiz tunus	tunus|tunus\ beyligi\ fransiz
+620	Libya	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	libya\ cumhuriyet\ cemahiriye|libya\ ingiliz\ askeri\ idaresi|libya|trablus|bingazi
+625	Sudan	ingiliz-sudani sudan-cumhuriyeti	ingiliz\ sudani|sudan\ cumhuriyeti
+626	South Sudan		(?!x)x
+651	Egypt	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	kibris|misir\ arap\ cumhuriyeti|misir\ kralligi|misir\ sultanligi
