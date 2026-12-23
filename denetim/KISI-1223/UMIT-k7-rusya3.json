@@ -1,0 +1,214 @@
+[
+ {
+  "id": "kisi-vladimir-i-kiev",
+  "ad": "I. Vladimir (Aziz Vladimir, Kiev Grandükü)",
+  "devlet": "kiev-rusu",
+  "f": "0980-01-01",
+  "t": "1015-01-01",
+  "dogum": "",
+  "olum": "1015-01-01",
+  "olum_sebep": "Butler: kaynakta yok. Encyclopedia of World Biography: oğlu Yaroslav'ın isyanına karşı sefer sırasında öldü.",
+  "gorev": "Kiev Rusu'nun grandükü; Rusya'nın Hıristiyanlaştırılmasındaki rolüyle anılır",
+  "eser": "Komşu kabilelere seferlerle devleti genişletip pekiştirdi; 987 ya da 988'de vaftiz olup Rus'u resmen Hıristiyanlaştırdı; putları yıktırıp kilise ve okul kurdurdu (Butler; EWB).",
+  "not": "Svyatoslav'ın oğludur; babası 970'te onu Novgorod'a atadı. Kardeşi Yaropolk'la mücadele sonrası 980'de Kiev'de iktidara geldi. 987 ya da 988'de vaftiz olup Bizans imparatoru II. Basil'in kızkardeşi Anna ile evlendi.",
+  "kaynak": "OKUNAN: Francis Butler, 'Vladimir, St.', Encyclopedia of Russian History (Gale), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/vladimir-st (tam metin açılıp okundu, 22.12.2026); 'Vladimir I', Encyclopedia of World Biography (Gale; yazar adı sayfada yok), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/vladimir-i (tam metin okundu).",
+  "ic_not": "TARİH BEYANI (hepsi 1582 öncesi; kaynaktaki yıl yazıldı, gün yok). f: Butler 'Vladimir 980'de Novgorod'a döndü, aynı yıl Yaropolk'un öldürülmesiyle Kiev'de tek hâkim oldu'; EWB ise 978'de Varyag desteğiyle mücadeleyi sürdürdüğünü ve 'yaklaşık 980'de' Kiev grandükü olduğunu söyler: iki kaynak 978/980 açısından hafifçe ayrışır, 980 (iki kaynakta ortak yıl) yazıldı, gün yok -> 0980-01-01. Ölüm: yalnız yıl (1015), gün her iki kaynakta yok; Butler 'd. 1015'. Doğum: kaynakta yok (Butler 'belki hâlâ çocuk' der; yıl yazılmadı). Babanın ölümü: Butler 972, EWB '972 ya da 973'. Vaftiz: Butler 'tarih ve yer tartışmalıdır (987 ya da 988; Kherson ya da Kiev)'; EWB 'yaklaşık 988'. Butler Birincil Kronik'in 'sahte malzeme dolu' olduğunu belirtir. Kanonizasyon: EWB 'yaklaşık 13. yy ortası'. Çelişki beyan edildi, birleştirilmedi.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "id": "kisi-yaroslav-bilge",
+  "ad": "Bilge Yaroslav (Yaroslav Vladimiroviç)",
+  "devlet": "kiev-rusu",
+  "f": "1019-01-01",
+  "t": "1054-02-20",
+  "dogum": "",
+  "olum": "1054-02-20",
+  "olum_sebep": "",
+  "gorev": "Kiev Grandükü; Novgorod prensi (yaklaşık 1010'dan)",
+  "eser": "Kiev'i siyasî ve kilisesel başkent yaptı; Aya Sofya Katedrali; Hilarion'u ilk yerli metropolit atadı (~1051); Kilise Statüsü ve Russkaya Pravda'nın ilk sürümü; Yurev (Tartu) kuruluşu; 'Vasiyet' ile varis sırası (Dimnik).",
+  "not": "Vladimir'in oğludur, Rogneda'dan doğmuştur. 1016'da Svyatopolk'u yenip Kiev'i aldı, 1018'de kaybetti, 1019'da yeniden aldı. 1034 civarı Mstislav'ın ölümüyle Polotsk dışında tüm ülkenin tek hâkimi oldu; 20 Şubat 1054'te öldü.",
+  "kaynak": "OKUNAN: Martin Dimnik, 'Yaroslav Vladimirovich', Encyclopedia of Russian History (Gale), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yaroslav-vladimirovich (tam metin açılıp okundu, 22.12.2026).",
+  "ic_not": "TARİH BEYANI (1582 öncesi, kaynaktaki gün/yıl aynen). Ölüm: Dimnik 'February 20, 1054'; Jülyen/Gregoryen belirtmez, çevrilmedi. f: Dimnik Kiev'i 1016'da aldığını (kaybedip) 1018'de kaybettiğini ve 1019'da 'ikinci kez' ele geçirdiğini yazar; kalıcı Kiev hâkimiyeti 1019 alındı, gün yok. Mstislav 1026'da Kiev/Çernigov bölüşümü, ~1034 yalnız hâkimiyet: iki 'f' yorumu mümkündür (1019 ya da ~1034); karar bekler. Doğum: Dimnik 'c. 980'; çıkarım yazılmadı (dogum boş). Ölüm sebebi kaynakta yok. Tek kaynak okundu; çift teyit yok.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "id": "kisi-aleksandr-nevski",
+  "ad": "Aleksandr Nevski (Aleksandr Yaroslaviç)",
+  "devlet": "Vladimir Büyük Knezliği (atlas id doğrulanmadı)",
+  "f": "1252-01-01",
+  "t": "1263-11-14",
+  "dogum": "1220",
+  "olum": "1263-11-14",
+  "olum_sebep": "Altın Orda'ya dördüncü ziyaretinden (1262) dönerken hastalandı, keşiş oldu ve Gorodets'te öldü (Dimnik).",
+  "gorev": "Novgorod prensi; 1249'dan Kiev grandükü; 1252'den Vladimir grandükü",
+  "eser": "1240'ta Neva'da İsveçlileri bozdu ('Nevski'); 5 Nisan 1242'de buzul göl savaşında Cermen Şövalyeleri'ni yendi; Altın Orda'ya tabi vasal olarak Suzdal topraklarında denetimi merkezileştirdi (Dimnik).",
+  "not": "1220 dolaylarında doğdu. Babası Yaroslav 1246'da ölünce Batu'ya, oradan Karakurum'a gitti; 1249'da Kiev ve 'bütün Rus' grandükü olarak döndü. 1252'de kardeşi Andrei'nin Tatarlarca kovulmasıyla Vladimir'i aldı. 14 Kasım 1263'te Gorodets'te öldü.",
+  "kaynak": "OKUNAN: Martin Dimnik, 'Alexander Yaroslavich', Encyclopedia of Russian History (Gale), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alexander-yaroslavich (tam metin açılıp okundu, 22.12.2026).",
+  "ic_not": "TARİH BEYANI (1582 öncesi, kaynaktaki gün aynen). Ölüm: 'November 14, 1263', Jülyen/Gregoryen belirtilmez, çevrilmedi. Doğum: 'c. 1220' (yıl yaklaşık). f: gün yoktur; 1252 Vladimir grandüklüğü yılı (Dimnik 'Nevsky succeeded him' Andrei'nin kovulmasından sonra, 1252 Altın Orda ziyareti sonrası) -> 1252-01-01; 1249'da Kiev unvanı da aldı (başka olası 'f'), karar bekler. Neva zaferi 1240 ve Buz Savaşı 5 Nisan 1242 kaynakta; Neva günü Dimnik'te yok. Tek kaynak; çift teyit yok.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "id": "kisi-dmitri-donskoy",
+  "ad": "Dmitri Donskoy (Dmitri İvanoviç)",
+  "devlet": "moskova",
+  "f": "1359-01-01",
+  "t": "1389-01-01",
+  "dogum": "1350",
+  "olum": "1389-01-01",
+  "olum_sebep": "",
+  "gorev": "Moskova prensi; Vladimir grandükü",
+  "eser": "Kulikovo Meydanı'nda Mamay'ı yendi (8 Eylül 1380); 1375'te Tver'i vasal yaptı; Perm piskoposluğunu kurdurup kürk ticareti bölgelerinde Moskova denetimini sağladı; 1382'de Tohtamış Moskova'yı yağmaladı (Lenhoff).",
+  "not": "Babası II. İvan'ın ölümüyle 9 yaşında Moskova prensliğinin bir kısmını devraldı. Vladimir yarlığını 1362-1364 arası mücadelelerle ele geçirdi. Mayıs 1389'da öldü; Vladimir grandüklüğünü oğlu Vasili'ye miras bıraktı.",
+  "kaynak": "OKUNAN: Gail Lenhoff, 'Donskoy, Dmitry Ivanovich', Encyclopedia of Russian History (Gale), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/donskoy-dmitry-ivanovich (tam metin açılıp okundu, 22.12.2026).",
+  "ic_not": "TARİH BEYANI (1582 öncesi, kaynaktaki gün/yıl aynen). Kulikovo: 8 Eylül 1380 (kaynak). Ölüm: kaynak 'May 1389' (ay var, gün yok) -> 1389-01-01 yazıldı (ay bilgisi buradadır). f: Lenhoff 'babası II. İvan (1326-1359) öldükten sonra 9 yaşındaki Dmitri prensliğin bir kısmını devraldı'; 1359 yılı İvan'ın ölüm yılıdır, devralma günü yok -> 1359-01-01; Vladimir grandüklüğü yarlığı 1362 (Murid) / 1363 (Abdullah) / 1364 (Suzdal ile antlaşma) arası ayrışır: ayrı 'f' adayları. Doğum 1350 (kaynakta parantezde, gün yok). Ölüm sebebi kaynakta yok. Tek kaynak; çift teyit yok.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "id": "kisi-boris-godunov",
+  "ad": "Boris Godunov (Boris Fyodoroviç)",
+  "devlet": "rusya",
+  "f": "1598-09-11",
+  "t": "1605-04-23",
+  "dogum": "1552",
+  "olum": "1605-04-23",
+  "olum_sebep": "Doğal nedenler olasıdır; intihar söylentisi vardı (Dunning).",
+  "gorev": "Çar I. Fyodor'un naibi (1588'den); Rusya Çarı (1598-1605)",
+  "eser": "1589'da Metropolit Job'u Patrik yaptırdı; 1590'larda köylüleri toprağa bağladı; güney ve doğuya genişleme siyasetini sürdürdü; 1601-1603 kıtlığıyla karşılaştı (Dunning).",
+  "not": "Taşra süvarisinin oğludur. Amcasının desteğiyle IV. İvan'ın sarayında yükseldi; kız kardeşi İrina, çar I. Fyodor ile evliydi. 1588'de tek naip oldu. 1598'de Fyodor'un çocuksuz ölümüyle çar seçildi.",
+  "kaynak": "OKUNAN: Chester Dunning, 'Godunov, Boris Fyodorovich', Encyclopedia of Russian History (Gale), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/godunov-boris-fyodorovich (tam metin açılıp okundu, 22.12.2026).",
+  "ic_not": "TARİH BEYANI. Kaynak günleri: 'tac giyme 1 Eylül 1598', 'ölüm 13 Nisan 1605'. Kaynak takvim belirtmez; Rusya o tarihte Jülyen takvim kullandığı için bu günler Jülyen kabul edilip 1582 sonrası kuralıyla Gregoryene (+10 gün) çevrildi: 1598-09-11 ve 1605-04-23 — BU İKİ GÜN HESAPTIR, kaynakta doğrudan yazılı değildir (kaynak günlerinin Jülyen olduğu varsayımı da doğrulanmadı). f olarak seçim ('tac giyme' günü) karar bekler; Fyodor'un ölümü/seçim günü kaynakta yok. Doğum 1552 (yalnız yıl). Uglich'li Dmitri ile ilgili suçlama: Dunning 'önemli kanıt yok' der. Tek kaynak; çift teyit yok.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-vladimir-i-kiev",
+  "baslik": "I. Vladimir kimdir?",
+  "olay": [
+   "1015-01-01|I. Vladimir öldü; taht kavgası başladı"
+  ],
+  "kisa": "Vladimir, 980 dolaylarında Kiev'de iktidara gelip 987/988'de Hıristiyanlığı kabul eden ve Rus'u Hıristiyanlaştıran grandüktür.",
+  "metin": "Vladimir, Svyatoslav'ın oğludur; babası onu 970'te Novgorod'a atadı. 976'daki iktidar mücadelesi sırasında İskandinavya'ya kaçtı, 980'de dönüp Yaropolk'u ortadan kaldırarak Kiev'de tek hâkim oldu (Butler). Yaklaşık sekiz yıl pagan kaldı; sonra Bizans imparatoru II. Basil'in kızkardeşi Anna ile evlenmenin şartı olarak 987 ya da 988'de vaftiz oldu ve Rus'un resmen Hıristiyanlaşmasını başlattı. Putları yıktırdı, kilise ve okul yaptırdı. 1015'te öldü; ölümünden sonra oğulları arasında taht savaşı çıktı (EWB). Gün bilgisi kaynaklarda yoktur.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Francis Butler, 'Vladimir, St.', Encyclopedia of Russian History (Gale), encyclopedia.com/.../vladimir-st (tam metin); 'Vladimir I', Encyclopedia of World Biography (Gale), encyclopedia.com/.../vladimir-i (tam metin).",
+  "ic_not": "İki kaynak arasında hafif ayrışma: 978/980 dönüş yılı; 987/988 vaftiz; Birincil Kronik'in güvenilirliği tartışmalı (Butler). Ölüm günü kaynakta yok. EWB yazarsızdır.",
+  "yayin_adayi": false
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-vladimir-i-kiev",
+  "baslik": "I. Vladimir nasıl hatırlandı?",
+  "olay": [
+   "1015-01-01|I. Vladimir öldü; taht kavgası başladı"
+  ],
+  "kisa": "Moskova döneminde devletin kurucusu sayıldı; sonraki yüzyıllarda şiirlerde, resimlerde ve romanlarda romantikleştirildi.",
+  "metin": "Butler'a göre Vladimir, Moskova döneminde düzenli olarak Rus devletinin kurucusu diye gösterildi; bu uygulama son erkek soyundan hükümdarın 1598'de ölmesiyle sona erdi. 18. ve 19. yüzyıllarda saltanatı şiirlerde, resimlerde ve romanlarda romantikleştirildi; Rus destanlarındaki halk hükümdarı Vladimir'in prototipi olabilir. Butler, ona dair kaynakların az olduğunu, en kapsamlı kaynağın (Birincil Kronik) sahte malzemeyle dolu olduğunu da yazar. Hıristiyanlaşmanın sonuçları için: Bizans'tan din almak Rusya'yı birçok bakımdan Batı'dan ayırdı; ancak okuryazarlığı da geliştirdi.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Francis Butler, 'Vladimir, St.', Encyclopedia of Russian History (Gale), encyclopedia.com/.../vladimir-st (tam metin okundu).",
+  "ic_not": "Tek kaynak (Butler). EWB'deki 'Güneş Prens' ve 13. yy ortası kanonizasyon bilgisi bu karta alınmadı (yazarsız). Çağdaşların kendi yergisi/övgüsü kaynakta yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-yaroslav-bilge",
+  "baslik": "Bilge Yaroslav kimdir?",
+  "olay": [
+   "1054-02-20|Bilge Yaroslav öldü"
+  ],
+  "kisa": "Yaroslav, Kiev'i ailesi için güvence altına alan ve Kiev Rusu'nun 'Altın Çağ'ının baş aktörü sayılan grandüktür.",
+  "metin": "Vladimir ile Polotsk prensesi Rogneda'nın oğlu Yaroslav, yaklaşık 1010'da Novgorod'a atandı; 1014'te babasına haraç vermeyi reddetti. Vladimir ölünce Svyatopolk'la savaştı, 1016'da Lyubeç'te onu yenip Kiev'i aldı; 1018'de kaybedip 1019'da yeniden aldı. 1024'te Mstislav'a Listven'de yenildi, 1026'da Kiev ile Çernigov iki özerk alan oldu; Mstislav'ın ~1034'teki ölümüyle Polotsk dışında tek hâkim oldu. Aya Sofya Katedrali'ni yaptırdı, Hilarion'u metropolit atadı, Kilise Statüsü ve Russkaya Pravda'nın ilk sürümünü verdi. 20 Şubat 1054'te öldü ve Aya Sofya'ya gömüldü (Dimnik).",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Martin Dimnik, 'Yaroslav Vladimirovich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../yaroslav-vladimirovich (tam metin okundu).",
+  "ic_not": "Ölüm günü kaynakta aynen; takvim belirtilmez (1582 öncesi, çevrilmedi). 1019/1034 ayrımı kayit.ic_not'ta. Doğum 'c. 980' yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-aleksandr-nevski",
+  "baslik": "Aleksandr Nevski kimdir?",
+  "olay": [
+   "1263-11-14|Aleksandr Nevski öldü"
+  ],
+  "kisa": "Nevski, 1240'ta Neva'da İsveçlileri bozan, 1242'de Buz Savaşı'nı kazanan ve Altın Orda'ya tabi Vladimir grandükü olan prenstir.",
+  "metin": "Yaroslav'ın oğlu Aleksandr, yaklaşık 1220'de doğdu; 1228-1233 arasında ağabeyiyle Novgorod'u babası adına yönetti. 1240'ta Neva'da İsveçlileri bozup 'Nevski' lakabını aldı; 5 Nisan 1242'de Çud (Peipus) Gölü'nün buzunda Cermen Şövalyeleri'ni yendi. Babasının 1246'daki ölümünden sonra Batu'ya, oradan Karakurum'a gitti; 1249'da Kiev ve 'bütün Rus' grandükü olarak döndü. 1252'de Tatarlar kardeşi Andrei'yi Vladimir'den kovunca yerini aldı. 1262'de Altın Orda yolunda hastalandı, keşiş oldu ve 14 Kasım 1263'te Gorodets'te öldü (Dimnik).",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Martin Dimnik, 'Alexander Yaroslavich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../alexander-yaroslavich (tam metin okundu).",
+  "ic_not": "Doğum 'c. 1220' (yaklaşık). Ölüm günü aynen kaynakta, takvim belirtilmez (1582 öncesi, çevrilmedi). Neva günü kaynakta yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-aleksandr-nevski",
+  "baslik": "Aleksandr Nevski nasıl hatırlandı?",
+  "olay": [
+   "1263-11-14|Aleksandr Nevski öldü"
+  ],
+  "kisa": "Cesareti genelde takdir edildi; Tatarlarla işbirliği ise çağdaşlarınca ve tarihçilerce eleştirildi.",
+  "metin": "Dimnik'e göre Nevski'nin cesareti genel olarak takdir edildi, ancak Tatarlarla işbirliği hem çağdaşları hem tarihçileri tarafından eleştirildi. Han'a sadık bir vasal olarak han politikalarına karşı muhalefeti Tatar ordusunun yardımıyla bastırdı; yine de Tatar nüfus sayımına isyan eden kentlerin yanında araya girdi ve görünüşe göre başarılı oldu. Metropolit Kiril, 'Aleksandr Nevski'nin Yaşamı'nda prensi aklamış, kilise onu IV. İvan (Korkunç) döneminde azizler arasına almıştır. Kaynak, hatırlanmanın ayrıntılı tarihyazımını vermez.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Martin Dimnik, 'Alexander Yaroslavich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../alexander-yaroslavich (tam metin okundu).",
+  "ic_not": "Tek kaynak; eleştirenlerin adı kaynakta yok. Metropolit Kiril'in 'Yaşam'ı kaynağın aktarımıdır, doğrudan okunmadı. Modern tarihyazımı (Fennell, Vernadsky, Martin) okunmadı. Kanonizasyon yılı kaynakta yok ('IV. İvan döneminde').",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-dmitri-donskoy",
+  "baslik": "Dmitri Donskoy kimdir?",
+  "olay": [
+   "1389-01-01|Dmitri Donskoy öldü (Mayıs 1389)"
+  ],
+  "kisa": "Donskoy, 1380'de Kulikovo'da Mamay'ı yenen ve Moskova'yı Rus prenslikleri arasında üstün kılan Moskova prensi ve Vladimir grandükü olarak bilinir.",
+  "metin": "Dmitri İvanoviç (1350-1389), babası II. İvan'ın ölümünden sonra dokuz yaşında Moskova prensliğinin bir kısmını devraldı. Vladimir yarlığını 1362-1364 arasında Altın Orda'daki rakip hanlar ve Suzdal prensiyle mücadele ederek ele geçirdi; 1375'te Tver'i vasal yaptı. 8 Eylül 1380'de Kulikovo Meydanı'nda Mamay'ı bozdu; ancak Tohtamış Orda'yı birleştirip 1382'de Moskova'yı kuşattı ve yağmaladı. Dmitri çok daha yüksek haraç ödemeyi kabul etti. Mayıs 1389'da öldü; Vladimir grandüklüğünü oğlu Vasili'ye bıraktı (Lenhoff).",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Gail Lenhoff, 'Donskoy, Dmitry Ivanovich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../donskoy-dmitry-ivanovich (tam metin okundu).",
+  "ic_not": "Ölüm yalnız ay-yıl (Mayıs 1389); olay tarihi 1389-01-01 yer tutucudur. Kulikovo günü aynen kaynakta (1582 öncesi, çevrilmedi). Doğum yılı parantezde.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-dmitri-donskoy",
+  "baslik": "Dmitri Donskoy nasıl hatırlandı?",
+  "olay": [
+   "1389-01-01|Dmitri Donskoy öldü (Mayıs 1389)"
+  ],
+  "kisa": "Kahraman komutan olarak hatırlanır; modern tarihçiler ise Kulikovo'nun kazanımlarının hızla tersine döndüğünü belirterek mirasını daha ölçülü değerlendirir.",
+  "metin": "Lenhoff'a göre Dmitri, Mongol hâkimiyetine karar verici bir darbe vurmuş kahraman komutan olarak anılır; Moskova'yı kıdemli Rus prensliği yaptı ve merkezî Moskova çarlığının yolunu açtı. 15. yüzyılın sonlarından beri gayriresmî olarak saygı gördü, 1988'de Ortodoks Kilisesi tarafından kanonize edildi. Presnyakov ve Kuçkin'e dayanarak Lenhoff, Kulikovo kazanımlarının hızla tersine döndüğünü, 1382'de Rusya'nın Orda'ya bağlılığının fiilen yeniden kurulduğunu yazar. Büyük prens vakanüvisleri onu aziz olarak övmüş; 1563 'Derece Kitabı' onu ve eşi Yevdokiya'yı iffetli çileciler olarak göstermiştir. Dmitri'nin ölüm döşeğinde keşiş olmadığı da belirtilir.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Gail Lenhoff, 'Donskoy, Dmitry Ivanovich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../donskoy-dmitry-ivanovich (tam metin okundu).",
+  "ic_not": "Tek kaynak; Presnyakov (1970) ve Kuçkin'in kendi metinleri, Derece Kitabı doğrudan okunmadı, Lenhoff aktarımıdır. 'Modern tarihçiler' atfı Lenhoff'undur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-boris-godunov",
+  "baslik": "Boris Godunov kimdir?",
+  "olay": [
+   "1605-04-23|Boris Godunov öldü; hanedanı haftalar içinde devrildi"
+  ],
+  "kisa": "Godunov, IV. İvan'ın sarayında yükselip I. Fyodor'un naibi olan ve 1598'de çar seçilen, saltanatı Sıkıntılı Zamanlar'la başlayan hükümdardır.",
+  "metin": "Boris Godunov (1552-1605), taşra süvarisinin oğludur; amcası onu IV. İvan'ın sarayına getirdi. Çar I. Fyodor'un naibi olarak 1588'de tek naip oldu; 1589'da Metropolit Job'u Patrik yaptırdı. 1590'larda köylüleri toprağa bağladı. Fyodor 1598'de çocuksuz ölünce çar oldu; kaynağa göre 1 Eylül 1598'de taç giydi (Gregoryen karşılığı HESAPTIR: 11 Eylül). 1601-1603 kıtlığında tebaasının üçte birine kadarı öldü. 1604'te Sahte Dmitri istila etti. Kaynağa göre 13 Nisan 1605'te öldü (HESAPTIR: 23 Nisan Gregoryen), muhtemelen doğal nedenle (Dunning).",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Chester Dunning, 'Godunov, Boris Fyodorovich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../godunov-boris-fyodorovich (tam metin okundu).",
+  "ic_not": "Kaynak günleri 1 Eylül 1598 ve 13 Nisan 1605; takvim belirtilmez. Jülyen varsayılıp +10 gün çevrildi; çeviri HESAPTIR. Takvim varsayımı kaynakla doğrulanmadı.",
+  "yayin_adayi": false
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-boris-godunov",
+  "baslik": "Boris Godunov nasıl hatırlandı?",
+  "olay": [
+   "1605-04-23|Boris Godunov öldü; hanedanı haftalar içinde devrildi"
+  ],
+  "kisa": "Kimi anlatılarda Rusya'nın en büyük hükümdarlarından, kimi anlatılarda tahtı gasp eden bir cani olarak anıldı.",
+  "metin": "Dunning, Godunov'un 'ünlü ya da kötü şöhretli' bir hükümdar olduğunu, hakkında çok sayıda biyografi, oyun ve Mussorgsky'nin operasının yazıldığını belirtir. Bazı anlatılar onu Rusya'nın en büyük hükümdarlarından sayar: yakışıklı, belagatli, çalışkan bir yönetici ve diplomat, Kilise'nin koruyucusu. Düşmanları onu tahta göz dikmekle ve rakiplerini öldürmekle suçladı; Uglich'li Dmitri'nin 1591 ölümünden sorumlu tutuldu, ancak Dunning bu iddiayı destekleyen önemli bir kanıt olmadığını yazar. Pek çok çağdaşı kıtlığı 'Tanrı'nın çarın günahları yüzünden cezası' saydı. Köylüleri toprağa bağlaması birçok Rus'a onu nefret ettirdi.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Chester Dunning, 'Godunov, Boris Fyodorovich', Encyclopedia of Russian History (Gale), encyclopedia.com/.../godunov-boris-fyodorovich (tam metin okundu).",
+  "ic_not": "Tek kaynak; Platonov, Skrynnikov, Margeret doğrudan okunmadı. Olay tarihi Gregoryen HESAPTIR (kayit.ic_not).",
+  "yayin_adayi": true
+ },
+ {
+  "hukumdar": "Bilge Yaroslav",
+  "katman": "karsi-anlati",
+  "durum": "kaynak-yok",
+  "neden": "Okunan tek kaynakta (Dimnik, Encyclopedia of Russian History) yalnız \"so-called Golden Age\" nitelemesi var; çağdaş/sonraki tarihçi övgü-yergisi ve tarihyazımı farkı içermiyor. Tahmin yazılmadı."
+ }
+]
