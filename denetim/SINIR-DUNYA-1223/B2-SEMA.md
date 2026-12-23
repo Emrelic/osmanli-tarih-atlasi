@@ -12,6 +12,16 @@ makinelerde. Bu dosya dört makinenin AYNI kolonla yazması içindir. Tek kural 
   (Münih 29.09.1938 → aşamalı 1-10.10.1938; Rodezya-Nyasaland Federasyonu yürürlük 1953-08-01).
 - Fiilî askerî işgal/denetim **`isg:`** katmanıdır; sahiplik değildir.
 - İlan, tanınma, referandum, BM üyeliği, onay ayrı kronoloji maddeleridir; harita kırılması değildir.
+- **İç organın başka devlete katılma/birleşme ilanı** (Bukovina 28.11.1918, Slovakya 30.10.1918,
+  Hırvatistan 29.10.1918, Besarabya 27.03.1918 J. = 09.04.1918 G.) `d:` değildir: ayrı madde; `d:`
+  antlaşma imzası (Saint-Germain 10.09.1919, Trianon 04.06.1920, Paris Protokolü 28.10.1920); ara `isg:`
+  (MACAIR 23.12; "ilan günü" yalnız yeni devletin bağımsızlık ilanı içindir).
+- **Yürürlüğe girmeyen antlaşma** (Bükreş 1918, Sèvres 1920): `d:` değişmez; fiilî işgal `isg:`;
+  antlaşma maddesi `toprak:false`.
+- **Osmanlı toprakları 1918-1923** (Levant, Irak, Yemen, Arap yarımadası): Lozan'a kadar de jure
+  Osmanlı, Müttefik/öteki idare `isg:`; `d:` Lozan imzası 24.07.1923, yürürlük 06.08.1924 `ic_not`ta
+  (Emre kararı, MACAIR aktarımı 23.12; KASA ekranında teyit bekleniyor). Yama EMRELIC'te; Osmanlı
+  çekirdeği olduğu için kapıdan önce harita ölçümü yapılır.
 - §151 (antlaşmasız fetih) yorumu: MACAIR'in metni; Emre teyidi bekleniyor. Teyitsiz satır "kural-bekliyor"
   diye işaretlenir, veri yazılmaz.
 
