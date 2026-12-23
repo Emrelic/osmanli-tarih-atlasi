@@ -1885,5 +1885,125 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kaynak": "Ali Hüseyin Toğay, 'Behram Gur Döneminde Sasaniler ve Akhunlar Arasındaki Kuşmihan Muharebesi', Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 39 (2023), 75-93; https://dergipark.org.tr/tr/download/article-file/2873805",
   "ic_not": "Okunan sayfalar: s. 75-78, 85-87. Muharebe yılı makalede çelişkili verildiği için (421/424/427; sonuç bölümü 422-423) yazılmadı. s. 85'te muharebe sonucu için bir dizgi hatası vardır (cümle Sasanilerin yenildiğini söyler; bağlam ve sonuç bölümü Akhunların bozgununu anlatır).",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mutazid",
+  "baslik": "Mu'tazıd kimdir?",
+  "olay": [
+   "0892-10-14|Mu'temid öldü; Mu'tazıd halife oldu (Bağdat'ta kısmî toparlanma)",
+   "0902-04-05|Mu'tazıd öldü; oğlu Müktefî halife oldu"
+  ],
+  "kisa": "Abbâsî merkezî otoritesini yeniden kurmaya çalışan halife (892-902).",
+  "metin": "Mu'tazıd-Billâh, Muvaffak'ın oğlu ve halife Mu'temid'in yeğenidir. Babasının başlattığı Zencî isyanını bastırma harekâtında rol aldı; 891'de babası ölünce onun yetkilerini devraldı, 892'de de halife oldu. Tolunoğulları ile anlaşma yapıp Musul ve Cezîre'yi yeniden Abbâsî topraklarına kattı; bölgede hâkimiyet kurmak için art arda seferler düzenledi. Humâreveyh'in kızıyla evlendi. Saffârîler ile Sâmânîler arasında denge siyaseti izledi ve Fars bölgesini savaşmadan ele geçirdi. Karmatîlerle de mücadele etti; onları ortadan kaldıramadı, fakat Basra'yı ele geçirmelerini engelledi.",
+  "kesinlik": "kesin",
+  "kaynak": "Fatih Yahya Ayaz, 'Dr. Saim Yılmaz, Mu'tazıd ve Müktefî Döneminde Abbâsîler' (kitap tanıtımı), Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 6/2 (2006), 245-258; https://dergipark.org.tr/tr/download/article-file/47053",
+  "ic_not": "Okunan sayfalar: s. 245-253, 257-258. Kaynak bir kitap tanıtımıdır; Saim Yılmaz'ın kitabı doğrudan okunmadı, görüşleri tanıtım yazısının aktarımıdır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mutazid",
+  "baslik": "Mu'tazıd nasıl hatırlandı?",
+  "olay": [
+   "0892-10-14|Mu'temid öldü; Mu'tazıd halife oldu (Bağdat'ta kısmî toparlanma)",
+   "0902-04-05|Mu'tazıd öldü; oğlu Müktefî halife oldu"
+  ],
+  "kisa": "Bazı araştırmacılar dönemini Abbâsîlerin toparlanma devri sayar.",
+  "metin": "Mu'tazıd'ın babası Muvaffak'la başlayan, onun ve oğlu Müktefî'nin sürdürdüğü mücadele süreci, bazı araştırmacılar tarafından Abbâsî Devleti'nin yeniden canlanma ve toparlanma dönemi kabul edilir. Saim Yılmaz'ın kitabını tanıtan Fatih Yahya Ayaz'ın aktardığına göre Yılmaz, halifenin askerî, siyasî ve iktisadî alanlardaki başarılarının temelinde siyasî maharetini ve iyi bir yönetici-komutan kadrosu kurmasını görür. Babasının savaş politikasını bırakıp diplomasi yolunu tercih ettiğini vurgular. Malî ıslahatlar, saraylar ve sulama kanalları da onun döneminin işleri arasında anılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Fatih Yahya Ayaz, 'Dr. Saim Yılmaz, Mu'tazıd ve Müktefî Döneminde Abbâsîler' (kitap tanıtımı), Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 6/2 (2006), 245-258; https://dergipark.org.tr/tr/download/article-file/47053",
+  "ic_not": "Okunan sayfalar: s. 245-253, 257-258. Kaynak bir kitap tanıtımıdır; Saim Yılmaz'ın kitabı doğrudan okunmadı, görüşleri tanıtım yazısının aktarımıdır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-yakub-b-leys",
+  "baslik": "Ya'kûb b. Leys kimdir?",
+  "olay": [
+   "0861-03-17|Ya'kūb b. Leys es-Saffâr Sîstan'a hâkim oldu; Saffârî hânedanı kuruldu",
+   "0873-01-01|Ya‘kūb b. Leys Nîşâbur'u alarak Tâhirîler'in Horasan'daki hâkimiyetine son verdi"
+  ],
+  "kisa": "Sîstan'dan çıkıp Saffârî hanedanını kuran emîr (ö. 879).",
+  "metin": "Ya'kûb b. Leys es-Saffâr, Doğu İran'ın Sîstan bölgesinde hâkimiyet kuran Saffârî hanedanının kurucusudur. Gardîzî'ye göre bakır ticaretinden ayyarlığa geçti, bir süre yollarda soygunculuk yaptı, sonra serheng (bölük komutanı) oldu ve adım adım emirliğe yükseldi. Saffârîler zamanla sınırlarını Gazne, Gerdiz ve Kâbil-Bâmiyân bölgesine genişletti; Tâhirîlerle savaşıp 873'te onların oradaki varlığına son verdi. Ordunun çekirdeğini Sîstan ve Bust'un ayyarları oluşturuyordu; Hâricîlerin katılmasıyla bu güç arttı. Ya'kûb 879'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Clifford Edmund Bosworth (çev. Hüseyin Doğan), 'Saffâri İmparatorluğu'nun Yapısı ve Yönetimi', e-makâlât Mezhep Araştırmaları 6/1 (2013), 123-145; https://dergipark.org.tr/en/download/article-file/63745",
+  "ic_not": "Okunan sayfalar: s. 123-127 (çeviri, Bosworth 1994 kitabının bir bölümünden). Gardîzî ve Mes'ûdî aktarımları Bosworth üzerinden; doğrudan okunmadı. Atlas maddesindeki 861 tarihi metne yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-yakub-b-leys",
+  "baslik": "Ya'kûb b. Leys nasıl hatırlandı?",
+  "olay": [
+   "0861-03-17|Ya'kūb b. Leys es-Saffâr Sîstan'a hâkim oldu; Saffârî hânedanı kuruldu",
+   "0873-01-01|Ya‘kūb b. Leys Nîşâbur'u alarak Tâhirîler'in Horasan'daki hâkimiyetine son verdi"
+  ],
+  "kisa": "Sade yaşayışı ve ordusundaki sıkı disiplinle anılır.",
+  "metin": "C. E. Bosworth'a göre Ya'kûb ve kardeşi Amr, mütevazı ilk yıllarından başlayarak sade bir hayat sürmeyi ve maddî zenginlikten uzak durmayı âdet edinmişlerdi. Ya'kûb'un baskın kişiliği orduda katı disiplin sağladı; yağmaya yalnız bilerek izin verdiği durumlarda göz yumuldu. Taberistan'da Zeydî imam Hasan b. Zeyd'e karşı sefer sırasında ordunun yanındaki halifelik elçilerinden biri, askerlerin yenilen Hasan'ın ordugâhını yağmalamaktan alıkonmasını görüp bu disipline hayran kaldı. Mes'ûdî de askerlerin ani emre uymaya hazır oluşunu anlatır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Clifford Edmund Bosworth (çev. Hüseyin Doğan), 'Saffâri İmparatorluğu'nun Yapısı ve Yönetimi', e-makâlât Mezhep Araştırmaları 6/1 (2013), 123-145; https://dergipark.org.tr/en/download/article-file/63745",
+  "ic_not": "Okunan sayfalar: s. 123-127 (çeviri, Bosworth 1994 kitabının bir bölümünden). Gardîzî ve Mes'ûdî aktarımları Bosworth üzerinden; doğrudan okunmadı. Atlas maddesindeki 861 tarihi metne yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-hulagu",
+  "baslik": "Hülâgû kimdir?",
+  "olay": [
+   "1253-01-01|Büyük Han Mengü, kardeşi Hülâgû'yu batıya görevlendirdi",
+   "1253-04-24|Hülâgû Karakurum'dan İran ve Yakındoğu seferine hareket etti"
+  ],
+  "kisa": "Güneybatı Asya'yı fethe gönderilen ve Bağdat'ı alan Moğol hanı.",
+  "metin": "Büyük Han Möngke 1251'de seçildikten sonra imparatorluğun sınırlarını genişletmeye karar verdi ve kardeşi Hülâgû'yu Güneybatı Asya'nın fethiyle görevlendirdi; öteki kardeşi Kubilay'a Güney Çin verildi. Kurultayın emri, İsmailî kalelerinin yıkılmasını ve halifenin Moğol itaatine alınmasını istiyordu. Hülâgû İsmailîleri ortadan kaldırdıktan sonra Bağdat'a yöneldi; 10 Şubat 1258'de Abbâsî başkenti eline geçti, halife ölüme mahkûm edildi. Ardından Suriye'ye yürüdü; Möngke'nin ölüm haberi gelince Tebriz'e döndü.",
+  "kesinlik": "kesin",
+  "kaynak": "Laura Venegoni, 'The Political Background of the Mongolian Conquests and Hülagü's West Conquest (1256-1260)', Türkiyat Araştırmaları; https://dergipark.org.tr/tr/download/article-file/328352",
+  "ic_not": "Okunan sayfalar: s. 29-30, 34-42 (İngilizce). s. 35'te ordunun Hemedan'dan hareket yılı için dizgi hatası (1252) vardır; yazılmadı. Halifenin idam biçimi yazar tarafından tek kaynaktan aktarıldığı için yazılmadı. Derginin sayı ve yılı okunan metinde görünmediği için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-hulagu",
+  "baslik": "Hülâgû'nun batı seferi nasıl okunur?",
+  "olay": [
+   "1253-01-01|Büyük Han Mengü, kardeşi Hülâgû'yu batıya görevlendirdi",
+   "1253-04-24|Hülâgû Karakurum'dan İran ve Yakındoğu seferine hareket etti"
+  ],
+  "kisa": "Sefer, Moğol fetih siyasetinin parçası olarak değerlendirilir.",
+  "metin": "Laura Venegoni, Hülâgû'nun seferini Möngke'nin yeni Tolui hanedanının gücünü belirli bir siyasî fetih kalıbıyla pekiştirme iradesi içinde ele alır. Yazara göre İsmailîlerin ortadan kaldırılması İslâm topluluğuna yapılmış büyük bir iyilik sayılabilirdi; fakat halifenin sevinci uzun sürmedi, çünkü sıradaki hedef hilâfetin kendisiydi. 1260'ta Aynicâlût'ta Memlükler Hülâgû'nun komutanı Ketboğa'yı ağır bir yenilgiye uğrattı. Venegoni bu savaşı Moğol yayılmasının Yakındoğu'da ulaştığı en ileri nokta sayar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Laura Venegoni, 'The Political Background of the Mongolian Conquests and Hülagü's West Conquest (1256-1260)', Türkiyat Araştırmaları; https://dergipark.org.tr/tr/download/article-file/328352",
+  "ic_not": "Okunan sayfalar: s. 29-30, 34-42 (İngilizce). s. 35'te ordunun Hemedan'dan hareket yılı için dizgi hatası (1252) vardır; yazılmadı. Halifenin idam biçimi yazar tarafından tek kaynaktan aktarıldığı için yazılmadı. Derginin sayı ve yılı okunan metinde görünmediği için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-riza-sah",
+  "baslik": "Rıza Şah kimdir?",
+  "olay": [
+   "1921-02-21|Rıza Han'ın darbesi",
+   "1925-10-31|Meclis Kaçar hanedanını tahttan indirdi, geçici yönetimi Rıza Han'a verdi; Kaçar İran'ı yerini Rıza Han'ın İran'ına bıraktı (Tebriz, Hemedan, Isfahan, Tahran vd.)"
+  ],
+  "kisa": "Kazak Tugayı'ndan yükselip Pehlevî hanedanını kuran İran şahı.",
+  "metin": "Rıza Han, Kazak Tugayı subaylarındandı. 21 Şubat 1921'de komutasındaki tugaylar Tahran'a gelerek önde gelen siyasetçileri tutukladı. Sonra başbakan oldu; 1925'te Ahmed Şah'ı ülke dışına göndererek yerine geçti ve 1979'a dek sürecek Pehlevî hanedanını başlattı. Merkezî devleti ve orduyu güçlendirmeye çalıştı, aşiretlerin gücünü sert yöntemlerle kısıtladı, bütün siyasî partileri yasakladı. II. Dünya Savaşı'nda İran 1941'de Sovyetler ve İngiltere tarafından işgal edildi; Rıza Şah 16 Eylül 1941'de tahtı oğlu Muhammed Rıza'ya bıraktı.",
+  "kesinlik": "kesin",
+  "kaynak": "Elif Türkislamoğlu, 'Rıza Pehlevi Döneminde İran'da Modernleşme Hareketi ve Bu Harekette Türk Devriminin İzleri', Atatürk Yolu Dergisi 71 (2022), 320-336; https://dergipark.org.tr/tr/download/article-file/2461099",
+  "ic_not": "Okunan sayfalar: s. 321-323 (giriş), 333-335 (değerlendirme ve sonuç) ile 1921, 1925, 1941 ve aşiret/parti bilgisinin geçtiği bölümler. Abrahamian doğrudan okunmadı, yazar aktarımıdır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-riza-sah",
+  "baslik": "Rıza Şah nasıl hatırlandı?",
+  "olay": [
+   "1921-02-21|Rıza Han'ın darbesi",
+   "1925-10-31|Meclis Kaçar hanedanını tahttan indirdi, geçici yönetimi Rıza Han'a verdi; Kaçar İran'ı yerini Rıza Han'ın İran'ına bıraktı (Tebriz, Hemedan, Isfahan, Tahran vd.)"
+  ],
+  "kisa": "'İran'ın Atatürk'ü' ile 'Doğu despotu' arasında tartışılır.",
+  "metin": "Elif Türkislamoğlu'na göre Rıza Han üzerine incelemelerde \"İran'ın Atatürk'ü\" ifadesine rastlanır; buna karşılık 1930'larda Avrupa'da okumuş yeni aydın muhalefet onu modernleştirici bir liderden çok bir \"Doğu despotu\" sayıyordu. Tarihçi Abrahamian, Rıza Han'ın gerçek bir yurtsever mi yoksa İngiliz \"ajanı\" mı olduğu sorusunun tartışıldığını kaydeder. Onun döneminin en belirgin yanı devlet inşasıdır. Yazar, Atatürk'ün devrimlerini yakından izlemesine rağmen İran'daki adımların topluma aynı ölçüde yerleşemediği sonucuna varır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Elif Türkislamoğlu, 'Rıza Pehlevi Döneminde İran'da Modernleşme Hareketi ve Bu Harekette Türk Devriminin İzleri', Atatürk Yolu Dergisi 71 (2022), 320-336; https://dergipark.org.tr/tr/download/article-file/2461099",
+  "ic_not": "Okunan sayfalar: s. 321-323 (giriş), 333-335 (değerlendirme ve sonuç) ile 1921, 1925, 1941 ve aşiret/parti bilgisinin geçtiği bölümler. Abrahamian doğrudan okunmadı, yazar aktarımıdır.",
+  "yayin_adayi": true
  }
 ];
