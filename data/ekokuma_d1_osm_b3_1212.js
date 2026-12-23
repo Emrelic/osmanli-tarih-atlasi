@@ -86,8 +86,8 @@ window.EKOKUMA_D1_OSM_B3 = [
   metin:"Kılıç'a göre padişah Bağdat'a girmeden önce, orduyu şehre sokmadan, askerin tümüyle İmâm-ı Âzam Ebû Hanîfe'nin mezarını ziyaret edip dua etti; kabri buldurup çini ile süslü bir türbe ve cami yapılmasını emretti. Sonra İmam Mûsâ Kâzım ve Abdülkadir Geylânî türbelerini ziyaret edip kubbe ve onarımlarını yaptırdı; sonraki aylarda Kûfe, Kerbelâ ve Necef'teki Ehl-i Beyt makamlarını da ziyaret edip onarttı. Kılıç bu adımların hem Sünnî hem Şiî halkı memnun ettiğini, şehrin yağma ve talanını önlediğini yazar; bu değerlendirme yazarın yorumudur.",
   kesinlik:"kesin",
   kaynak:"OKUNAN: Remzi Kılıç, 'Bağdat'ın Osmanlı Hakimiyetine Girmesi ve Kanûnî'nin Bağdat'taki Faaliyetleri', İslam Medeniyetinde Bağdat Uluslararası Sempozyumu (7-9 Kasım 2008), s. ~590-594 (https://isamveri.org/pdfdrg/D195119/2008/2008_KILICR.pdf). Dipnottaki Âlî Künhü'l-ahbâr, Karaçelebizâde, Solakzâde OKUNMADI.",
-  ic_not:"tur: sebep-sonuc. Tek ikincil kaynak; olguların (ziyaret, türbe emri) yanında 'iki mezhebi memnun bırakma' yazarın yorumudur ve metinde öyle belirtildi. Kerbelâ/Necef ziyaretinin tarihi (Aralık 1534 mi, 1535 baharı mı) kaynakta ayrılmamış. Çift teyit YOK.",
-  yayin_adayi:false },
+  ic_not:"tur: sebep-sonuc. Tek ikincil kaynak; olguların (ziyaret, türbe emri) yanında 'iki mezhebi memnun bırakma' yazarın yorumudur ve metinde öyle belirtildi. Kerbelâ/Necef ziyaretinin tarihi (Aralık 1534 mi, 1535 baharı mı) kaynakta ayrılmamış. Çift teyit YOK. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Remzi Kılıç, Bağdat Uluslararası Sempozyumu 2008, s. 590-594 — 23.12 HAVVA teyit",
+  yayin_adayi:true },
 
 // ── HALİFE SEÇİMİ 1922 (3) ─────────────────────────────────────────────────
 { id:"sebep-sonuc-halife-secimi-1922-bos-makam-senet-ve-fetva", tur:"sebep-sonuc",
