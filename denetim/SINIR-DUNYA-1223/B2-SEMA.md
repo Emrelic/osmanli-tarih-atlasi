@@ -5,11 +5,14 @@ makinelerde. Bu dosya dört makinenin AYNI kolonla yazması içindir. Tek kural 
 
 ## Kural: F8 (Emre 5.10.2026; 23.12.2026 KASA ekranında teyit: "F8 korunsun, imza günü doğru")
 - Harita sahiplik kırılması (`s:` içindeki `d:`) = **de jure devir = antlaşma imza günü.**
+- **Tek taraflı bağımsızlık ilanı** (antlaşmasız; SSCB ardılları, Tayvan, Moğolistan vb.): harita günü
+  **ilan günü**; tanınma, BM üyeliği, SSCB'nin dağılması (26.12.1991) ayrı maddeler (Emre kararı 13:50,
+  MACAIR aktarımı; KASA ekranında teyit bekleniyor). Satır `not`una "kural: ilan günü" yazılır.
 - Antlaşma ya da yürürlük yasası devir günlerini **kendisi** belirliyorsa o gün de jure sayılır
   (Münih 29.09.1938 → aşamalı 1-10.10.1938; Rodezya-Nyasaland Federasyonu yürürlük 1953-08-01).
 - Fiilî askerî işgal/denetim **`isg:`** katmanıdır; sahiplik değildir.
 - İlan, tanınma, referandum, BM üyeliği, onay ayrı kronoloji maddeleridir; harita kırılması değildir.
-- §151 ve SSCB/ilan yorumu: MACAIR'in metni; Emre teyidi bekleniyor. Teyitsiz satır "kural-bekliyor"
+- §151 (antlaşmasız fetih) yorumu: MACAIR'in metni; Emre teyidi bekleniyor. Teyitsiz satır "kural-bekliyor"
   diye işaretlenir, veri yazılmaz.
 
 ## Evren: ortak toplayıcı
@@ -41,8 +44,8 @@ olay_id	bolge	cshapes_gunu	atlas_d_gunu	f8_gunu	f8_kaynak	sinif	alt_sinif	otomat
 | `atlas_d_gunu` | atlastaki `d:` kırılma günü (ölçülen ağaç: `origin/main@<kısa sha>`) |
 | `f8_gunu` | F8'e göre de jure gün; kaynak yoksa `TEYITSIZ` |
 | `f8_kaynak` | yazar, eser, yıl, sayfa/URL (akademik; Vikipedi/forum/blog yazılmaz) |
-| `sinif` | `UYUMLU` · `KISMI` · `UYUMSUZ` |
-| `alt_sinif` | `VERI` · `ARAC` · `TASARIM` · `BAYAT` (yalnız KISMI/UYUMSUZ'da) |
+| `sinif` | `UYUMLU` · `KISMI` · `UYUMSUZ` · `NA-STATU` (statü değişimi: haritada kırılma beklenmez, sayıma girmez) |
+| `alt_sinif` | `VERI` · `VERI(kunye)` (künye eksiği) · `ARAC` · `TASARIM` · `BAYAT` (yalnız KISMI/UYUMSUZ'da) |
 | `otomatik_oneri` | betiğin önerdiği sınıf (karar değil, karşılaştırma için) |
 | `guven` | `cift` (iki bağımsız akademik) · `tek` · `teyitsiz` |
 | `yama_durumu` | `yok` · `dal:<ad>@<sha>` · `main@<sha>` · `kural-bekliyor` |
@@ -62,6 +65,10 @@ Her makinenin satırlarının %10'u (en az 5) başka makinece bağımsız ölç�
 `random.Random(1223).sample`, olay_id sırasıyla. Çapraz ölçen yalnız `f8_gunu`, `f8_kaynak`, `sinif`
 kolonlarını kendisi doldurur, sonra karşılaştırır. Fark çıkan satır her iki makinenin raporuna
 "ÇAPRAZ FARK" diye yazılır, hakem kuralı ("Hakemli karar") işler.
+
+**Eşleme** (KASA, MACAIR isteği): KASA satırlarını EMRELIC · EMRELIC satırlarını KASA · HAVVA satırlarını
+UMIT (hafif; mesai kuralı) · UMIT satırlarını MAC (7 satır, MAC yürütüyor). Çapraz ölçen kendi dalında
+`B2-CAPRAZ-<olcen>-<kaynak makine>.tsv` yazar (aynı kolonlar, `capraz_olcen` dolu).
 
 ## Bayat harita (hata ⑥)
 Yamalar `main`e girince koşu yapılır, sonra B2 yeniden ölçülür. O zamana dek, yaması dalda olan satır
