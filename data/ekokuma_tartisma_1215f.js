@@ -140,14 +140,14 @@ window.EKOKUMA_TARTISMA_1215F = [
   ic_not: "duygu: üzüntü, tiksinti, tartışmalı. Atlas'ta ilgili madde yok (yıl 1709/1716, gün yok). Atasoy savunmacıdır ('İslam düşmanlarının iftiraları'); sicil örneklemi küçüktür (tek serisi). Cariyelik ve cinsel boyut okunmadı, karta alınmadı."
 },
 {
-  id: "tartisma-nizam-i-cedid-basarisizlik", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-nizam-i-cedid-basarisizlik", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "Nizâm-ı Cedîd neden yarım kaldı: 'irtica' mı, iktidar kavgası mı?",
   olay: ["1789-04-07|III. Selim ve Nizâm-ı Cedîd"],
   kisa: "III. Selim'in reformunun çöküşü 'ilerici-gerici' çatışması olarak anlatılır; okunan iki makale bu anlatıyı sorgular.",
   metin: "Klasik anlatıda Nizâm-ı Cedîd, Kabakçı Mustafa isyanına yenilen aydınlık bir tecdittir ve Selim'in yumuşak huyluluğu başarısızlık nedenidir; Şakul (2005) bunu Ahmed Cevdet'in Mahmud-Selim zıtlığından doğan bir kalıp sayarak eleştirir. Şakul'a göre program yalnız askerî değil, sosyo-ekonomik bir yeniden yapılanmadır; Yeniçeriler, Bektaşîler ve zimmî tüccarlar hedefe konmuş, saray bürokratları ile taşra rant paylaşımı dışında kalanlar ise siyasî bir komployla karşı çıkmıştır. Yılmaz (2024) ilerici-gerici ikiliğini yanıltıcı bulur; dönemi Selim'in mutlakiyetini kalemiye ve kısmen ayanla kurma girişimi, çöküşü de siyasî gerilim ve kamplaşma olarak okur. İki makale de modernleşme paradigmasının eleştirisini yapar. Kabakçı isyanı ve hal günleri bu kartta verilmiyor.",
   kesinlik: "tartismali",
   kaynak: "Okundu: K. Şakul, Nizâm-ı Cedîd Düşüncesinde Batılılaşma ve İslâmî Modernleşme, Dîvân İlmî Araştırmalar 19, 2005/2, s.117-150 (dergipark.org.tr/tr/download/article-file/254484; tam metin); S. Yılmaz, Sultan'ın Mutlakiyeti ve Müttefikleri: Nizâm-ı Cedîd Dönemi Üzerine Bir İnceleme, Mavi Atlas 12/2, 2024, s.330-347 (dergipark.org.tr/tr/download/article-file/3899223; tam metin). Okunamadı: Beydilli, Burhan Satır tezi (yalnız aramada).",
-  ic_not: "duygu: üzüntü, tartışmalı. Atlas m-014096 (1789-04-07) 'III. Selim ve Nizâm-ı Cedîd' dönem bağıdır; Kabakçı/hal günü (m-014551 1807-05-29) bu kartta doğrulanmadı. Yılmaz'ın Şakul'a atıf yapıp yapmadığı kontrol edilmedi (bağımsızlık sınırlı). İki makale de revizyonisttir. || #247: okur metninden taşınan araştırma notları (önceki hâli): [metin] Kabakçı isyanı ve hal günleri okunmadı, karta yazılmadı."
+  ic_not: "duygu: üzüntü, tartışmalı. Atlas m-014096 (1789-04-07) 'III. Selim ve Nizâm-ı Cedîd' dönem bağıdır; Kabakçı/hal günü (m-014551 1807-05-29) bu kartta doğrulanmadı. Yılmaz'ın Şakul'a atıf yapıp yapmadığı kontrol edilmedi (bağımsızlık sınırlı). İki makale de revizyonisttir. || #247: okur metninden taşınan araştırma notları (önceki hâli): [metin] Kabakçı isyanı ve hal günleri okunmadı, karta yazılmadı. TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): K. Şakul, Dîvân İlmî Araştırmalar 19 (2005/2), s. 117-150"
 },
 {
   id: "tartisma-sened-i-ittifak-1808", tur: "tartisma-meselesi", yayin_adayi: false,
@@ -181,14 +181,14 @@ window.EKOKUMA_TARTISMA_1215F = [
   ic_not: "duygu: tiksinti, öfke, tartışmalı. Atlas'ta ilgili madde yok (olay:[], yıl aralığı). 'Çanakkale sonrası' çerçevesi kaynaklarda yok. Kişi adı verilmedi. İki makale de millî iktisat/basın ekseninde; karşıt okuma (savaş ekonomisi zorunluluğu) okunmadı. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv). [16.12 teyit-2] çift teyit: M. K. Vural, Çağdaş Türkiye Tarihi Araştırmaları Dergisi XVI/32 (2016) s. 109-131, dergipark.org.tr/en/download/article-file/472469 + N. Tüzün, Tarih ve Gelecek Dergisi 5/2 (2019) s. 375-392, dergipark.org.tr/download/article-file/790278 (ihtikâr ve karaborsayla zenginleşen 'harp zenginleri' ve onlara yönelen kamuoyu eleştirisi). Millî burjuvazi yorumu Vural'da, gazete ayrımı Tüzün'de."
 },
 {
-  id: "tartisma-kizil-sultan-ulu-hakan", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-kizil-sultan-ulu-hakan", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "II. Abdülhamid: 'Kızıl Sultan' mı, 'Ulu Hakan' mı?",
   olay: [],
   kisa: "II. Abdülhamid imajı iktidarların değişmesiyle değişti; akademik tarihyazımı iki kutbu aşan bir sentez arıyor.",
   metin: "Özbek (2004), 'Kızıl Sultan mı, Ulu Hakan mı?' kutuplaşmasının İslamcı ve laik çevreler arasındaki ideolojik bölünmeyi yansıttığını ve son 20-25 yılda akademik tarihçilikte büyük ölçüde aşıldığını yazar; yerine 'otokratik ve İslamî yönü ağır basan bir rejim altında Tanzimat çizgisinde modernleşmeci padişah' sentezi geçmiştir, ama modernleşme paradigmasının kendisi de ideolojiktir. Alaca (2018) lise tarih ders kitaplarının Cumhuriyet'ten bugüne iktidar değişimiyle imajı değiştirdiğini, Atatürk dönemi ve sonrasında sert, 1975 Milliyetçi Cephe hükûmetlerinden sonra yumuşak bir çizgiye geçildiğini, 'Kızıl Sultan' adının Avrupa ve Ermeni kaynaklı olduğunun aktarıldığını gösterir. Kartta Abdülhamid dönemi olaylarının hükmü yoktur.",
   kesinlik: "tartismali",
   kaynak: "Okundu: N. Özbek, Modernite, Tarih ve İdeoloji: II. Abdülhamid Dönemi Tarihçiliği Üzerine Bir Değerlendirme, Türkiye Araştırmaları Literatür Dergisi 2/3, 2004, s.71-90 (dergipark.org.tr/en/download/article-file/651725; tam metin; dergi künyesi arama sonuçlarından alındı, PDF'ten kesin okunmadı); E. Alaca, Türkiye'de Siyasi İktidarların Değişimine Bağlı Olarak Ortaöğretim Tarih Ders Kitaplarında Osmanlı Padişahı İmajı: II. Abdülhamit Örneği, OPUS 8/14, 2018 (dergipark.org.tr/tr/download/article-file/454930; tam metin). 2026 tarihli bir makale 429 nedeniyle okunamadı.",
-  ic_not: "duygu: öfke, tartışmalı. Atlas'ta ilgili madde yok (kavramsal kart, gün yok). İki yazar bağımsız (tarihçi/eğitim bilimci). Siyasî güncel tartışmaya girilmedi."
+  ic_not: "duygu: öfke, tartışmalı. Atlas'ta ilgili madde yok (kavramsal kart, gün yok). İki yazar bağımsız (tarihçi/eğitim bilimci). Siyasî güncel tartışmaya girilmedi. TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): N. Özbek, Türkiye Araştırmaları Literatür Dergisi 2/3 (2004), s. 71-90"
 },
 {
   id: "tartisma-goeben-breslau-1914", tur: "tartisma-meselesi",
