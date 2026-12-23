@@ -911,11 +911,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ur_olay_04.js",
-    "69d526d4"
+    "ec60ed06"
    ],
    [
     "ceviri_ur_olay_05.js",
-    "d47cbebb"
+    "8706a4bb"
    ],
    [
     "ceviri_ur_olay_06.js",
