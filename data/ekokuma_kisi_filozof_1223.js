@@ -142,6 +142,44 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   metin:"Treccani'ye göre Shakespeare'in ilk dönem oyunları, Romeo and Juliet ve rüya türü komediler başta olmak üzere, biçimsel nitelikleri hassas bir seyirciye göre tasarlanmış, tiyatrolar yeniden açılınca daha katılımcı bir kitleye göre yeniden işlenmiş görünür. Globe'un açılış oyunları Henry V ve Julius Caesar'dır (1599 yazı).\n\nHamlet, Prince of Denmark için Treccani, geleneksel intikam trajedisini yenilediğini ve tiyatronun işlevi anlayışını değiştirdiğini yazar: sahne artık dışsal bir çatışmanın değil, içsel bir diyalektiğin temsilidir. Babasının katlini intikam almaya çalışan prensin öyküsü bu yeniliğin merkezindedir. Treccani, Sonnets üzerinden Shakespeare'in kişisel yaşamı konusunda kurulan çıkarımları da temkinle anar.",
   kesinlik:"kesin",
   kaynak:"Treccani, Enciclopedia Italiana, 'Shakespeare, William' — gövde okundu: Globe, Hamlet paragrafı, Sonnets ve Chamberlain's Men paragrafı.",
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Oyunların yazım yılları bu kartta verilmedi (maddenin ilgili cümlelerinde tam yıl okunmadı); Hamlet'in yılı gerekirse ayrı kaynakla eklenir." }
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Oyunların yazım yılları bu kartta verilmedi (maddenin ilgili cümlelerinde tam yıl okunmadı); Hamlet'in yılı gerekirse ayrı kaynakla eklenir." },
+
+{ id:"puskin-sahsiyet", tur:"kimdir",
+  olay:["1837-02-10|Puşkin düelloda öldü"],
+  baslik:"Aleksandr Puşkin kimdir — Rus edebiyatının şairi, düelloda ölen soylu",
+  kisa:"1799'da Moskova'da doğan Puşkin, çarlık sansürü altında yaşadı; 1837 başında düelloda yaralanıp iki gün sonra öldü.",
+  metin:"Treccani'ye göre Rus şair Puşkin (Moskova 1799 - Petersburg 1837), eski bir soylu ailenin çocuğudur; anne tarafından Habeşli prens A. Gannibal'ın torunudur. 1811-17'de Çarskoye Selo lisesinde öğrenciyken teknik olgunluğuyla dikkat çekti; dışişleri bakanlığında göreve başlayıp Petersburg'da devrimci gizli cemiyetlere yakın çevrelerde bulundu. Bazı hicivlerindeki çar karşıtı içerik yüzünden 1820'de Petersburg'dan sürüldü; Kafkasya yolculuğu \"Bayron tarzı\" uzun şiirlerine ilham verdi. 1824'te ateizmini açıkladığı bir mektubun ele geçirilmesiyle görevini yitirdi ve annesinin Mihaylovskoye malikânesine sürüldü.\n\n1825 Dekabrist ayaklanmasından sonra yeni çar I. Nikolay onu sürgünden çağırdı ve yakın denetim altına aldı. 1831'de Natalya Gonçarova ile evlendi. 1836'da Sovremennik dergisini çıkarma izni aldı. 1837 başında, anonim mektuplarla karısının sevgilisi olduğu ima edilen Fransız subay G. D'Anthès ile düello yaptı; ağır yaralandı ve iki gün sonra öldü.",
+  kesinlik:"kesin",
+  kaynak:"Treccani, Enciclopedia Italiana, 'Puškin, Aleksandr Sergeevič' — tam gövde okundu (23.12.2026).",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Treccani ölüm gününü yazmaz (yalnız 'iki gün sonra'), bu yüzden kartta gün yok; kronoloji bağı 1837-02-10 (Jülyen/Gregoryen: kaynak günü yok, bağ kronolojinin sorumluluğunda)." },
+
+{ id:"puskin-eserleri", tur:"edebiyat",
+  olay:["1837-02-10|Puşkin düelloda öldü"],
+  zincir:["puskin-sahsiyet"],
+  baslik:"Puşkin'in eserleri — Yevgeni Onegin, Boris Godunov, Tunç Atlı",
+  kisa:"Puşkin'in başlıca eserleri Yevgeni Onegin (tam basımı 1833), Boris Godunov (1831), Tunç Atlı (1833) ve Kaptanın Kızı'dır (1836).",
+  metin:"Treccani'nin sıraladığı eserler: Ruslan ve Lyudmila (1820); \"Bayron tarzı\" Kafkasya Tutsağı (1822), Bahçesaray Çeşmesi (1824), Çingeneler (1827); Mihaylovskoye döneminde yazılan Boris Godunov (1831'de yayımlandı) ve 1823'te başlanan manzum roman Yevgeni Onegin (bölümler 1825'ten itibaren, tam basım 1833). 1830'da Boldino'da Onegin'i bitirdi, \"küçük trajediler\"i (Mozart ve Salieri, Veba Sırasında Ziyafet, Taş Konuk) ve Belkin'in Hikâyeleri'ni yazdı.\n\nSonraki yıllarda Poltava (1828), Tunç Atlı (1833), Pugaçov Tarihi (1834) ve onun fonunda Kaptanın Kızı (1836), ayrıca Maça Kızı (1833) ve manzum masallar gelir. Treccani'ye göre Puşkin, çağdaşı Avrupa romantizminden yalnızca dışsal bazı yönlerden etkilenmiş, özünde Aydınlanmacı ve XVIII. yüzyıl terbiyesine bağlı kalmış, Voltaire'e büyük hayranlık duymuştur.",
+  kesinlik:"kesin",
+  kaynak:"Treccani, Enciclopedia Italiana, 'Puškin, Aleksandr Sergeevič' — gövde okundu: eser listesi ve yılları, çağdaş romantizm değerlendirmesi.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Eser adları Türkçeleştirilmiş, yıllar Treccani'nin verdiği yıllardır." },
+
+{ id:"leonardo-da-vinci-sahsiyet", tur:"kimdir",
+  olay:["1495-04-02|Leonardo da Vinci"],
+  baslik:"Leonardo da Vinci kimdir — ressam, mimar, bilim insanı ve mühendis",
+  kisa:"1452'de Vinci'de doğan Leonardo, Milano'da Sforza sarayında en verimli dönemini geçirdi; 1519'da Fransa'da öldü.",
+  metin:"Treccani'ye göre Leonardo (Vinci 15 Nisan 1452 - Cloux şatosu, bugünkü Clos-Lucé, Amboise yakınında, 2 Mayıs 1519) \"hem güzel sanatları hem de düşünce ve bilim tarihini devrimleştiren Rönesans dehasını kişileştirmiştir\". Noter ser Piero'nun gayrimeşru oğludur; 1469'dan Floransa'da yaşadı, 1472'de Ressamlar Loncası'na kayıtlıydı, Verrocchio'nun öğrencisiydi.\n\n1482-83'ten Milano'da Ludovico il Moro'nun sarayında çalıştı; Moro'ya yazdığı mektupta savaş makineleri icat edebileceğini, mimarlık yapabileceğini, bronz dökebileceğini, heykel ve resim yapabileceğini bildirir. Milano dönemi, tamamlanmış eserler bakımından en verimli dönemidir. Moro'nun 16 Mart 1500'deki yenilgisi onu Milano'dan ayırdı; Venedik, Floransa, Cesare Borgia'nın hizmeti (1502-03) ve yeniden Milano (1505'ten) izledi. 29 Nisan 1519'da vasiyetini yazdı, üç gün sonra öldü.",
+  kesinlik:"kesin",
+  kaynak:"Treccani, Enciclopedia Italiana, 'Leonardo da Vinci' — tam gövde okundu: künye, Vita bölümü.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Kronoloji bağı 1495-04-02 (Son Akşam Yemeği'ne başlanması): Treccani bu günü/başlangıcı yazmaz, kartta yok. Leonardo'ya ilişkin yargılama iddiası (Treccani'de 1476 maddesi) kartın konusu dışında tutuldu." },
+
+{ id:"leonardo-cenacolo-ve-gioconda", tur:"kultur-sanat",
+  olay:["1495-04-02|Leonardo da Vinci"],
+  zincir:["leonardo-da-vinci-sahsiyet"],
+  baslik:"Leonardo'nun eserleri — Son Akşam Yemeği ve Mona Lisa",
+  kisa:"Son Akşam Yemeği Milano dönemi eseridir ve tempera ile yapıldığı için bozulmuştur; Mona Lisa'nın kimliği 1525 belgesiyle belirlenmiştir.",
+  metin:"Treccani'ye göre Son Akşam Yemeği (Cenacolo), Santa Maria delle Grazie manastırının yemekhanesinde Leonardo'nun Milano döneminin ikinci büyük resim eseridir. Duvar resmi \"buon fresco\" yerine tempera ile yapıldığı için, sonraki birçok güçlendirme müdahalesiyle değişmiş hâlde günümüze ulaşmıştır; 1979'dan başlayıp 12 yıl süren bir restorasyon boyaları temizlemeye ve ortam koşullarını sabitlemeye çalışmıştır.\n\nGioconda adıyla bilinen portre için Treccani, 1525 tarihli bir belgenin bunun Monna Lisa del Giocondo'nun portresi olduğunu, Vasari'nin yazdığı gibi, kanıtladığını belirtir. Ünlü belli belirsiz gülümseme, Treccani'nin yorumuyla, belirginleşmeden önce yakalanmış bir ruhsal hareketi gösterir ve belli belirsiz manzarayla uyumludur. Leonardo'nun elyazmaları ise düzenli bir öğreti değil, sistemsiz notlardır; Institut de France'taki defterler (A-M) 1487-1515 arası farklı konuları içerir.",
+  kesinlik:"kesin",
+  kaynak:"Treccani, Enciclopedia Italiana, 'Leonardo da Vinci' — gövde okundu: Cenacolo, Gioconda, Codici bölümleri.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Treccani. Son Akşam Yemeği'nin başlangıç günü/yılı bu maddede okunmadı; kartta yok (kronoloji maddesi 1495-04-02 kendi kaynağına bakılmalı)." }
 
 ];
