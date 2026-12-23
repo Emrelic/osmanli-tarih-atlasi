@@ -1,7 +1,7 @@
 # KİŞİ KARTI KUYRUĞU — filozof · yazar · şair · tiyatrocu · heykeltraş · ressam (23 Aralık 2026)
 
 Yalnız kuyruk (modelsiz betik: `uret_kuyruk.py` + `adaylar.txt`); kart yazılmadı, kaynak OKUNMADI.
-Ölçüm (Mac, bu worktree = origin/main): **309 aday** · öncelik 1/2/3 = 84/101/124 · güçlü bağı olmayan (başlık/kişi alanında geçmiyor) = 249.
+Ölçüm (Mac, bu worktree = origin/main): **309 aday** · öncelik 1/2/3 = 84/101/124 · güçlü bağı olmayan (başlık/kişi alanında geçmiyor) = 250.
 Aday seçimi elle (dünya çapında önem + atlas kapsamı: Osmanlı ve komşuları dahil, 1281 öncesi ve sonrası); yaşam yılları HAFIZADAN aday bilgisidir, kart öncesi kaynaktan doğrulanır, doğrulanmadan karta yazılmaz.
 Bağ: origin/main `data/olaylar*|kronoloji*|kaynakli*` maddelerinden `b:` veya `kisiler:` alanında ad geçenler (gün|madde; en çok 3). `ZAYIF` = yalnız madde gövdesinde geçiyor (ilişki doğrulanmalı). `bağ yok` = kronolojide karşılığı yok: kart `olay:[]` açılmaz/yazılmaz ya da yeni kronoloji maddesi önerilir (karar Emre/UI).
 Mevcut kart = `data/ekokuma*.js` id+başlığında ad eşleşen kart sayısı (kaba; yanlış pozitif olabilir; >0 ise önce o kartlara bakılır, mükerrer yazılmaz). `kisiler.js` = atlas kişi dizininde `ad:` eşleşmesi.
@@ -25,7 +25,7 @@ Yazım sırası (haftalık limit sıfırlanınca): öncelik 1 → 6'şar kartlı
 | 10 | Hobbes | 1588/1679 | 1 | bağ yok | SEP 'Hobbes' | 0 | yok |
 | 11 | Hume | 1711/1776 | 1 | bağ yok | SEP 'Hume' | 0 | yok |
 | 12 | J. S. Mill | 1806/1873 | 1 | bağ yok | SEP 'Mill' | 0 | yok |
-| 13 | Kant | 1724/1804 | 1 | 1923-09-01|Büyük Kantō Depremi Tokyo ve Yokohama'yı yerle bir etti | SEP 'Kant' | 0 | yok |
+| 13 | Kant | 1724/1804 | 1 | bağ yok | SEP 'Kant' | 0 | yok |
 | 14 | Konfüçyüs | -551/-479 | 1 | 1313-01-01|Konfüçyüsçü sınav sistemi (keju) yeniden ilan edildi | SEP 'Confucius' | 0 | yok |
 | 15 | Kâtib Çelebi (düşünür) | 1609/1657 | 1 | ZAYIF (gövdede geçer): 1648-01-01|Kâtib Çelebi'nin Cihannümâ'yı ilk kez yazmaya başlaması; 1654-12-01|Kâtib Çelebi'nin Cihannümâ'yı yeni baştan yazmaya girişmesi | TDV 'Kâtib Çelebi' | 0 | yok |
 | 16 | Laozi (Daodejing) | -6/-4. yy | 1 | bağ yok | SEP 'Laozi' | 0 | yok |
