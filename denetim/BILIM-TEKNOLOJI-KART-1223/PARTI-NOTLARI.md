@@ -29,3 +29,15 @@ Galileo Sidereus Nuncius + 1633 mahkûmiyeti · Newton yasaları · Kepler-Tycho
 yayin_adayi:false (kronoloji günü kaynakta aynen yok / kaynak kaba): Sidereus, Newton, Kepler, Faraday, Darwin, Mendel, Mendeleyev, Nobel, Einstein, Montgolfier, Sputnik-Gagarin (Treccani imzasız), Shoushi.
 Okunamadı: Jantar Mantar (academia.edu 403; hakemli kaynak yok) · Mysore roketleri (Springer bot sınaması, ResearchGate 403).
 Çelişki/eksik: Montgolfier günü Treccani 20 Kasım 1783 (Montgolfier maddesi) / 21 Kasım (DBI Zambeccari) — kronoloji 21 Kasım; ikinci bağımsız kaynak gerek. m-012891 Newton 15 Temmuz 1687 günü kaynakta yok. m-015929 Mendeleyev 6 Mart 1869 günü SEP'te yok (Jülyen/Gregoryen kontrolü). m-015838 Mendel: 1865 sunum, 1866 yayım. m-007641 Shoushi: kaynak 1280 kuruldu/1281 sonrası yayımlandı, gün yok. Montgolfier maddesi "Kardeşler'in insanlı uçuşu" diyor; uçuşu yapanlar Pilâtre de Rozier ve d'Arlandes.
+
+## Parti 3: 3 kart — ekokuma_bilim_07.js
+Atlantik kablosu 1858 arızası (tartışmalı; Hunt, Imperial Science, CUP 2021) · Süveyş Kanalı izin diplomasisi 19 Mart 1866 (Uygur, TSAD 22/3, 2018) · Greenwich/Flamsteed (yayin_adayi:false).
+ÇELİŞKİ: m-012766 Greenwich 1675-07-02; Thoren (DSB) kuruluş ve Flamsteed atanmasını 4 Mart 1675 veriyor. İkinci bağımsız kaynak okunmadı, hakemli karar yok.
+Okunamadı/bulunamadı: Çernobil (IAEA INSAG-7 HTTP 402) · Hargreaves/Watt · Stockton–Darlington/Rainhill · Hiroşima/fisyon (okunabilir akademik tam metin bulunamadı) · Kuş (ÇTTAD 46, 2023) Süveyş PDF'i indi ama okunmadı.
+
+## BAĞSIZ ADAYLAR (B1, B3, B5, B7): kart ve yeni madde YAZILMADI — kaynak okunamadı
+- B1 Hârizmî: SEP girdisi yok, TDV 403, Treccani boş.
+- B3 İbn Sînâ el-Kānûn: SEP/Treccani/PMC10349155 okundu ama telif tarihi vermiyor; "~1025" yalnız Vikipedi türevinde → kullanılamaz.
+- B5 İbnü'l-Heysem Menâzır: SEP'e ulaşılamadı, TDV 403.
+- B7 Barut: yalnız Vikipedi/popüler site; Needham ve Ágoston metnine erişilemedi.
+Yeniden deneme: TDV'ye 403'süz makineden/elle indirilmiş metinle; DergiPark hakemli makale.
