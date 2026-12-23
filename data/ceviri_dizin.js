@@ -1381,8 +1381,12 @@ window.CEVIRI_DIZIN = {
     "54828f9f"
    ],
    [
-    "ceviri_uz_olay.js",
-    "9c094384"
+    "ceviri_uz_olay_01.js",
+    "2bedbff0"
+   ],
+   [
+    "ceviri_uz_olay_02.js",
+    "44a5a5ec"
    ]
   ]
  }
