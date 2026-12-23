@@ -469,4 +469,13 @@ window.OLAYLAR_OK109 = [
     kaynak: "J. Gibney, 'The castle has fallen: the transfer of power', RTÉ/UCC Century Ireland 2021 (rte.ie/history/2021/1208/1265508): 16.01.1922 Geçici Hükûmet iktidarı aldı · UCC The Irish Revolution, 'The British military withdrawal from southern Ireland, 1922' (ucc.ie/en/theirishrevolution): 16 Ocak yetki devri; çekilme 20 Ocak'ta başladı, Aralık 1922'ye sürdü"
   },
 
+  { taraflar: ["estonya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+    t: "1918-11-19", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
+    kapsam:"dis", b: "Alman makamları Estonya'da yetkiyi Geçici Hükûmet'e devretti", yer_id:"Tallinn (Reval)",
+    gun: "19 Kasım 1918",
+    yer: "Tallinn, Riga",
+    d: "Almanya'nın mütarekesinden sonra Geçici Hükûmet ülkede idareyi eline aldı; Alman temsilcisi 19 Kasım 1918'de Riga'da imzalanan anlaşmayla yetkiyi resmen devretti. Şubat 1918'den beri süren Alman işgali sona erdi.",
+    kaynak: "K. Tooming, Estonya Ulusal Arşivi, 2018 (blog.ra.ee) · K. Brüggemann - H. Rifk, Zapiski Historyczne 89/2 (2024), s.94: 11 Kasım mütarekesinden sonra ülkeyi Geçici Hükûmet devraldı"
+  },
+
 ];
