@@ -64,7 +64,8 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Melilla'nın alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["konu-siyasi","ispanya","merini","fas"],
   d:"Terk edilmiş ve yıkılmış Melilla, Medina Sidonia Dükü adına Pedro de Estopiñán tarafından çatışmasız alındı. Resmî gün 17 Eylül'dür, ancak bir akademik çalışma bu günün 18. yüzyıl yazarlarından gelen bir yaklaşım olduğunu, çağdaş kronikçinin yalnız 'eylül' dediğini belirtir. TDV'de Melilla'nın müstakil maddesi yoktur.",
-  kaynak:"İspanya Kara Kuvvetleri Müzesi (resmî) · E. Gozalbes Cravioto, 'La conquista cristiana de Melilla', Estudios de Frontera VI" },
+  ic_not:"[yalnız ay teyitli; gün teyitsiz] 17 Eylül 1497 gelenekseldir: Gozalbes Cravioto s. 325 «la fecha oficial más concreta del día 17 es una aproximación»; Bernáldez yalnız 'septiembre' der. Gün değiştirilmedi (KAYNAK-1223, hakem).",
+  kaynak:"İspanya Kara Kuvvetleri Müzesi (resmî) · E. Gozalbes Cravioto, «La conquista cristiana de Melilla: un episodio de frontera», VI Estudios de Frontera (Jaén 2006), s. 325-340, https://medievalistas.es/wp-content/uploads/attachments/00315.pdf" },
 
 { kimlik:"m-010321","toprak":false,  odak_yer:["Basel"], t:"1499-09-22", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
   b:"Basel Barışı — Svabya Savaşı'nın sonu", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
@@ -78,11 +79,12 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Marignano yenilgisinden sonra İsviçre Konfederasyonu ile Fransa Fribourg'da ebedî barış imzaladı. İsviçreliler Milano üzerindeki himaye iddiasından vazgeçti; Alpler ötesindeki vogtlukları satın almak için yapılan Fransız teklifini reddedip bu toprakları ellerinde tuttu. Sonraki Ticino böylece kesin olarak İsviçre'de kaldı; Mendrisio 1521'den itibaren.",
   kaynak:"Historisches Lexikon der Schweiz 'Ewiger Frieden'" },
 
-{ kimlik:"m-010896","toprak":true,  odak_yer:["Bretanya"], t:"1532-01-01", devlet:"fransa", devletler:["fransa","bretanya"], sinir_id:"",
+{ kimlik:"m-010896","toprak":true,  odak_yer:["Bretanya"], t:"1532-08-01", kesinlik:"ay", gun:"Ağustos 1532 (gün yazılmadı)", devlet:"fransa", devletler:["fransa","bretanya"], sinir_id:"",
   b:"Bretanya'nın Fransa tacına bağlanması (Birleşme Fermanı)", tur:"bolunme", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["konu-siyasi","fransa","bretanya"],
-  d:"Nantes'ta çıkarılan Birleşme Fermanı Bretanya dükalığını Fransa tacına ebediyen bağladı; Bretanya'nın vergi rızası ve adalet düzeni gibi hakları korundu. Kaynak ayı veriyor (Ağustos 1532), günü vermiyor; tarih yıl düzeyindedir.",
-  kaynak:"Loire-Atlantique Departman Arşivleri 'Édit d'union 1532' (asıl belge: Archives nationales AE/II/587)" },
+  d:"Nantes'ta çıkarılan Birleşme Fermanı Bretanya dükalığını Fransa tacına ebediyen bağladı; Bretanya'nın vergi rızası ve adalet düzeni gibi hakları korundu. Kaynak ayı veriyor (Ağustos 1532), günü vermiyor; tarih ay düzeyindedir.",
+  ic_not:"KAYNAK-1223: eski 1532-01-01 (yıl yer tutucusu) → 1532-08 (ay). Ferman metni yalnız «août 1532» verir; 1 sayısı ay yer tutucusudur.",
+  kaynak:"Loire-Atlantique Departman Arşivleri 'Édit d'union 1532' (asıl belge: Archives nationales AE/II/587) · Édit d'Union metni: «Lettres patentes d'août 1532»" },
 
 { kimlik:"m-010980","toprak":true,  odak_yer:["Bern"], t:"1536-01-22", devlet:"isvicre", devletler:["isvicre","savoya"], sinir_id:"dg5-sa-ch-1",
   b:"Bern'in Savoy'a ait Vaud'yu fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
@@ -384,11 +386,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Saint-Germain Antlaşması'yla Güney Tirol'ün İtalya'ya geçmesi, İtalya–İsviçre sınırını Cima Garibaldi'den Piz Lad'a kadar 53,5 km uzattı. Hat eski Avusturya–İsviçre sınırıydı ve değişmeden devralındı. İki ülke bu kesimi 1920-1927 arasında yeniden işaretledi ve çalışmayı 1927-1928 nota teatisiyle kabul etti. Tarih yalnız yıl düzeyindedir: antlaşmanın yürürlük günü okunabilir bir kaynakta bulunamadı.",
   kaynak:"IBS No. 12 Italy–Switzerland" },
 
-{ kimlik:"m-017565","toprak":true,  odak_yer:["Danimarka","Almanya"], t:"1920-07-05", devlet:"danimarka", devletler:["danimarka","almanya"], sinir_id:"d1923-dk-de",
+{ kimlik:"m-017565","toprak":true,  odak_yer:["Danimarka","Almanya"], t:"1920-06-15", kesinlik:"gun", ic_not:"KAYNAK-1223: eski gün 1920-07-05 (Paris antlaşmasının imzası); egemenlik 15 Haziran 1920'de geçti, antlaşma o güne geriye yürürlüdür.", devlet:"danimarka", devletler:["danimarka","almanya"], sinir_id:"d1923-dk-de",
   b:"Kuzey Schleswig Danimarka'ya geçti — yeni Danimarka–Almanya sınırı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","plebisit","konu-siyasi","danimarka","almanya"],
-  d:"Versay Antlaşması'nın 109-114. maddeleri Schleswig'de halk oylaması öngördü. Birinci bölge 10 Şubat 1920'de Danimarka'yı seçti. Başlıca Müttefik Devletler ile Danimarka arasında 5 Temmuz 1920'de Paris'te imzalanan antlaşmayla Kuzey Schleswig Danimarka'ya geçti ve 1864 Viyana Antlaşması'nın Kongeå hattı yerini yeni sınıra bıraktı. Versay'ın 111. maddesiyle kurulan komisyon hattı Temmuz 1920 – Mayıs 1921 arasında 1:5.000 ölçekli 18 paftada işaretledi. Hat o günden beri değişmedi. Bu devirle Haderslev, Aabenraa, Sønderborg ve Tønder (Kuzey Schleswig, 1. bölge) Danimarka'ya geçti.",
-  kaynak:"IBS No. 81 Denmark–Germany (Viyana 1864, halk oylaması, Paris 5 Temmuz 1920, komisyon haritaları) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): International Boundary Study No. 81, Denmark–Germany (ABD Dışişleri, 1968), s. 8-9 (library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs081.pdf)" },
+  d:"Versay Antlaşması'nın 109-114. maddeleri Schleswig'de halk oylaması öngördü. Birinci bölge 10 Şubat 1920'de Danimarka'yı seçti. Başlıca Müttefik Devletler ile Danimarka arasında 5 Temmuz 1920'de Paris'te imzalanan antlaşma 15 Haziran'a geriye yürürlüydü; Danimarka Kuzey Schleswig'in egemenliğini 15 Haziran 1920'de devraldı ve 1864 Viyana Antlaşması'nın Kongeå hattı yerini yeni sınıra bıraktı. Versay'ın 111. maddesiyle kurulan komisyon hattı Temmuz 1920 – Mayıs 1921 arasında 1:5.000 ölçekli 18 paftada işaretledi. Hat o günden beri değişmedi. Bu devirle Haderslev, Aabenraa, Sønderborg ve Tønder (Kuzey Schleswig, 1. bölge) Danimarka'ya geçti.",
+  kaynak:"lex.dk «Genforeningen 1920» (J. Fink, L. Rerup, S. Pajung), https://lex.dk/Genforeningen_1920 — «overtog Danmark 15. juni 1920 suveræniteten over Nordslesvig» · IBS No. 81 Denmark–Germany (Viyana 1864, halk oylaması, Paris 5 Temmuz 1920, komisyon haritaları) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): International Boundary Study No. 81, Denmark–Germany (ABD Dışişleri, 1968), s. 8-9 (library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs081.pdf)" },
 
 { kimlik:"m-017602","toprak":true,  odak_yer:["İtalya","Fiume"], t:"1920-11-12", devlet:"italya", devletler:["italya","yugoslavya"], sinir_id:"d1923-it-shs",
   b:"Rapallo Antlaşması — İtalya ile SHS Krallığı arasında Julian Alpleri sınırı ve Fiume Serbest Devleti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
@@ -825,11 +827,12 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   ic_not_ham_d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya'nın atlasta ayrı künyesi olmadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.", d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya haritada ayrı devlet olarak yer almadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.",
   kaynak:"Treccani «Stato dei Presidi» · Treccani «Orbetello»" },
 
-{ kimlik:"m-013601","toprak":true,  t:"1746-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","mantua"], sinir_id:"",
+{ kimlik:"m-013601","toprak":true,  t:"1746-09-04", kesinlik:"gun", devlet:"habsburg", devletler:["habsburg","mantua"], sinir_id:"",
   b:"Gonzaga'ların sönmesiyle Guastalla Dükalığı Avusturya'ya geçti", tur:"toprak-kazanc", onem:1, dunya:1, kapsam:"dis", yer_id:"Guastalla",
   etiket:["konu-siyasi","avusturya"],
-  d:"1406'da Torelli'lere verilen, 1539'dan beri Gonzaga'ların bir kolunun elindeki Guastalla, 1746'da hanedanın sönmesiyle dükalığıyla birlikte Avusturyalılara geçti. 1748 Aachen Antlaşması onu Parma ve Piacenza Dükalığı'na kattı. Kaynak yılları veriyor.",
-  kaynak:"Treccani «Guastalla»" },
+  d:"1406'da Torelli'lere verilen, 1539'dan beri Gonzaga'ların bir kolunun elindeki Guastalla, 1746'da hanedanın sönmesiyle dükalığıyla birlikte Avusturyalılara geçti: şehir 3 Nisan 1746'dan beri Avusturya askerî işgalindeydi, dük Giuseppe Maria ağustosta öldü ve 4 Eylül 1746'da Maria Theresa adına teslim alındı. 1748 Aachen Antlaşması onu Parma ve Piacenza Dükalığı'na kattı.",
+  ic_not:"KAYNAK-1223 (hakem): eski gün 1746-01-01 (yıl yer tutucusu). 1746-04-03 askerî işgal, 1746-09-04 devir (madde devri anlatır). Ölüm günü: DBI 15 Ağustos, Affò ve EI 16 Ağustos; İmparatorluk Konseyi teslim alışı haksız bulmuştur (Affò s. 93). BAĞIMSIZLIK BEYANI: EI maddesi büyük olasılıkla Affò geleneğine dayanır (gösterilemedi); 4 Eylül için Affò'dan bütünüyle bağımsız ikinci tanık bulunamadı.",
+  kaynak:"I. Affò, Istoria della città e ducato di Guastalla, c. IV (1787), s. 92-93, https://archive.org/details/istoriadellacitt04affi · Enciclopedia Italiana (1933) «Guastalla» (Cottafavi, Boselli, Longhena), https://www.treccani.it/enciclopedia/guastalla_(Enciclopedia-Italiana)/ · R. Tamalio, DBI 57 (2001) «Gonzaga, Giuseppe Maria» (3 Nisan işgali)" },
 
 { kimlik:"m-013615","toprak":true,  t:"1748-01-01", kesinlik:"yil", devlet:"parma", devletler:["parma","habsburg"], sinir_id:"",
   b:"Aachen Antlaşması — Guastalla Parma ve Piacenza Dükalığı'na katıldı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Guastalla",
