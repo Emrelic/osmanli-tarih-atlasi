@@ -1,0 +1,43 @@
+Mayıs # başı (günü bilinmiyor)	arayuz	büyük harf tutarsızlığı (öteki 'early May #' küçük harfli)	1	early May # (day unknown)
+Milattan sonra (#)	arayuz	'Common Era' ile 'MS #'→'AD #' çevirileri arasında takvim terimi tutarsız	1	Anno Domini (#) / AD (#) (ya da MS için CE ile tutarlı)
+MÖ # (en erken olası tarih)	arayuz	BCE/BC tutarsız; diğer kayıtlar BC kullanıyor	1	# BC (earliest possible date)
+MÖ # Aralık #	arayuz	tarih sırası bozuk: ay-gün-yıl biçimi İngilizce'de kalıyor (# December # BC)	2	December #, # BC
+MÖ # Ağustos #	arayuz	tarih sırası bozuk (# August # BC)	2	August #, # BC
+MÖ # Ekim #	arayuz	tarih sırası bozuk (# October # BC)	2	October #, # BC
+MÖ # Eylül #	arayuz	tarih sırası bozuk (# September # BC)	2	September #, # BC
+MÖ # Haziran #	arayuz	tarih sırası bozuk (# June # BC)	2	June #, # BC
+MÖ # Kasım #	arayuz	tarih sırası bozuk (# November # BC)	2	November #, # BC
+MÖ # Mart #	arayuz	tarih sırası bozuk (# March # BC)	2	March #, # BC
+MÖ # Mayıs #	arayuz	tarih sırası bozuk (# May # BC)	2	May #, # BC
+Saat mesafesi bulunamadı.	arayuz	"Hour distance" kelimesi kelimesine; "saat mesafesi" yürüyüş/yolculuk süresi anlamında, İngilizcede doğal değil	2	Travel-time distance not found.
+Yazım örnekleri: # · #-#-# · # · # Mayıs # · Mayıs #	arayuz	"Yazım örnekleri" icin Writing examples; Input examples daha dogru	1	Input examples: # · #-#-# · # · # May # · May #
+Temmuz-Ağustos # (gün kaynakta yok; Temeşvar'ın teslimi (en erken olası tarih))	arayuz	Ozel ad yazimi tutarsiz: Temesvar vs Temeşvar (id 25)	1	July-August # (no day in the source; surrender of Temeşvar (earliest possible date))
+Zoom (yakınlık)	arayuz	"closeness" yanlış terim (zoom=yakınlaştırma düzeyi)	1	Zoom (proximity)
+bağlı)	arayuz	"bound" teknik/hukuki çağrışımlı; "bağlı" burada bağlantılı	1	linked)
+düzenleme	arayuz	"regulation" yanlış anlam; arayüzde "düzenleme" edit/editing	2	editing
+eğik	arayuz	"eğik" (eğik/oblique, tilted) "arc" diye çevrilmiş; anlam kayması (flyTo(eğik) bağlamında da "arc")	2	slanted / oblique (flyTo(slanted))
+flyTo(eğik)	arayuz	Aynı: eğik -> arc	2	flyTo(slanted)
+resimler yükleniyor…	arayuz	"uploading" (yükleme/gönderme) yanlış; kaynak "yükleniyor" = indirme/yükleniyor (loading)	3	loading images…
+Öncesi/sonrası kırpması	arayuz	"kırpma" karşılığı "blink" belirsiz/kayma; kırpma = clip/crop, "blink" yalnız göz kırpma çağrışımı yapar	2	Before/after clip
+Öncesi/sonrası kırpması: olay yerine varınca haritanın olaydan önceki ve sonraki hâli sırayla gösterilir.	arayuz	"kırpması" -> "blink" anlam kayması (kırpma/kesit)	2	Before/after cut: ...
+İleri	arayuz	"Forward" ile "İleri ▶" -> "Next ▶" tutarsız; düğme adı Next olmalı	1	Next
+⚙ Nesne / Teknik	arayuz	"Teknik" sıfat/kategori; "Technology" teknoloji anlamına kayar, diğer kategorilerle (Hukuk/Kurum) tutarlı terim "Object / Technical" olmalı	1	⚙ Object / Technical
+⚠️ Odaktaki kronolojide madde yok.	arayuz	Arayüzün başka yerlerinde "entry/entries" kullanılırken burada "items" terim tutarsızlığı	1	⚠️ There are no entries in the focused chronology.
+🎭 Magazin	arayuz	"Magazin" (eğlence/ünlü haberleri) "Society" diye çevrilmiş; anlam kayması	3	🎭 Entertainment
+🗣️ Nasıl bilirdiniz	arayuz	Anlam kayması: "Nasıl bilirdiniz" (siz nasıl bilirdiniz) "How Was He Regarded?" diye çevrilmiş; özne ve soru yapısı değişmiş	3	🗣️ How Did You Know Them?
+bagdat-memlukleri	devlet	"Eyüplü" çevrilmemiş Türkçe terim kalmış (Eyüplü–Kölemen)	2	Mamluks of Baghdad (Ayyubid-line–Kölemen Dynasty) ya da Mamluks of Baghdad (Eyuplu–Kolemen Dynasty)
+arvanid-sancagi	devlet	"Arnavut-ili" çevrilmeden bırakılmış Osmanlıca ad; açıklayıcı karşılık yok	1	Sanjak of Arvanid (Arnavut-ili / Albania)
+atina-demokrasisi	devlet	Kaynakta "bagimsiz" yazım hatası (ğ/ı eksik) çeviriye karşılığıyla taşınmamış, kaynak düzeltilmeli; çeviri kendi içinde doğru	1	Kaynak: "bağımsız demokratik polis"; çeviri değişmez
+bogdan	devlet	"Voyvodalığı" karşılığı "Principality" (voyvodalık/voivodeship değil, prenslik); kaynak ek olarak "Moldavia" parantezini veriyor, çeviride düştü	1	Principality of Moldavia (Boğdan Voivodeship)
+bate	devlet	Özel ad "Baté" aksan işaretini kaybetmiş	1	Baté Mandinka State (Kankan)
+cemisgezek-beyligi	devlet	Ceviride "Beylik" cevrilmemis Turkce terim ("Beylik" Ingilizcede kalmis; Melkisi yazimi "Melkishi" olmali)	1	Çemişgezek Beylik (Melkishi) -> Principality of Çemişgezek (Melkishi)
+eflak	devlet	"Voyvodalığı" kaynakta var, çeviride "Principality" (Voyvodalık/Voivodeship değil); parantez içi Wallachia düşmüş (kabul edilebilir tarihsel terim)	1	Principality of Wallachia (Voivodeship)
+dogu-got	devlet	"Doğu Got" ifadesi çeviride yok, yalnız Ostrogot karşılığı verilmiş (anlam doğru, ufak eksik)	1	Eastern Goth (Ostrogothic) Kingdom
+gane	devlet	"Devleti" (State) -> "Empire" olarak cevrilmis; kaynakta imparatorluk yok	1	Gāne (Ghana) State
+gutium	devlet	Turkcedeki Gutium adi cevirde yok (yalniz Gutian Rule)	1	Gutium (Gutian) Rule
+harfusogullari	devlet	Harfusoglulari hanedan adi "Harfush" ile verilmis, hanedan niteligi kayip	1	Harfush Dynasty (Emirate of Baalbek)
+idrisi-asir	devlet	"Idrisid" Fas/Kuzey Afrika Idrisilerini (Idrisids) çağrıştırır; Asir İdrisîleri (Muhammed b. Ali el-İdrisî) ayrı bir hanedandır	2	Idrisi Emirate of Asir
+mozia	devlet	Ad sirasi tersine cevrilmis (kaynak Mozia (Motya), ceviri Motya (Mozia))	1	Mozia (Motya)
+mutahharten	devlet	"Beylik" cevrilmemis, Ingilizce metinde Turkce terim kalmis	2	Erzincan-Kemah Principality (Mutahharten)
+nayak-devletleri	devlet	"Beylikleri" Kingdoms olarak cevrilmis; terim kaymasi (principalities/lordships)	1	Nayaka Principalities (Madurai, Thanjavur, Gingee, Keladi)
+norse-gronland	devlet	Kaynaktaki Vestribygd-Eystribygd adlari cevirde dusmus	1	Norse Greenland (Vestribygd-Eystribygd: Western and Eastern Settlements)
