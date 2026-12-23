@@ -19,3 +19,5 @@ Oturum: EMRELİC (Claude Sonnet 5.5). Yeni oturum bu notla devralır. Emirler MA
 
 ## Kurallar hatırlatma
 `main`e push yok; Haiku yok; bash'te heredoc yok (Write → `py <yol>`); kanca nedeniyle Bash'te alt klasöre cd etme, PowerShell `Set-Location <worktree kökü>`; TDV'ye yalnız yavaş tek ajanla (paralel 4 ajan hız sınırı yedi); engelleri aşma.
+
+B2 bitti
