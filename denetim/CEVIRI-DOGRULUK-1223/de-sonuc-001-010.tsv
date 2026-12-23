@@ -1,0 +1,30 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+# (#) yazı, Semendire'nin düşüşünden sonra — gün kaynakta yok; t ALT SINIR	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (#) — hicrî kesişimin ilk günü	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (#) — yıl hassasiyeti; ay ve gün kaynakta yok	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (hicrî # başı; gün temsilî)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (hicrî #; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır, uydurma değil)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (kaynaklar YIL hassasiyetinde; "potkraj #" = # sonu)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (temsilî)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (yalnız dönüm noktaları)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (yalnız yıl teyitli; gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# (yaz; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Ağustos # (saldırı günü; JewishGen'e göre Kızıl Ordu üç gün içinde çekildi ⇒ #-# Ağustos arası, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Ekim # (Gregoryen; Jülyen # Ekim)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Ekim # (isyan #-# Ekim)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Ekim # (pakt # Ekim)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Ekim # — meydan savaşı ve şehre giriş (Cengiz #); Halep Kalesi daha sonra düştü, günü verilmiyor · eski t #-#-# ay başı yer tutucuydu	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Eylül # (Gregoryen takvim, TDV isvec; Jülyen takvimle # Ağustos)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Eylül # [gün teyitsiz — ÇELİŞKİ-#: TDV «Uyvar» kuşatmanın # Ağustos'ta başladığını ve çarpışmaların # Eylül'e kadar sürdüğünü yazar, ayrı teslim günü vermez; Vikipedi # Eylül der (dayanak değil); Yüce-Sevim #, Pálffy, Ágoston OKUNMADI]	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Eylül # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+# H / # (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Haziran # [gün teyitsiz — aramada doğrulanamadı]	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Haziran # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #	arayuz	dil	dusuk	#. Dezember # (Zlatitsa-/Izladi-Pass; TDV nennt den #. November) — Feldzug Oktober #–Januar #
+# Aralık # dolayı	arayuz	dil	dusuk	um den #. Dezember #
+OLAYLAR_SENUSI_0919:1738-05-08:0#d	olay_d	terim	dusuk	"der Wachtkommandant von Vidin" yerine "der Festungskommandant (Muhafız) von Vidin"
+# denetlenen=400 hatali=3 dogrulanamadi=25

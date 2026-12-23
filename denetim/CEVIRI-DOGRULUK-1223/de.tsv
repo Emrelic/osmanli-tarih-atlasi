@@ -1,4 +1,4 @@
-# dil=de kayit=15668 (arayuz 2461, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=260 bayrakli_kayit=194 oran=1.24% yuksek=38 orta=31 dusuk=132 sure=2.0s | cevrilmemis=154 sayi_kaybi=19 yabanci_betik=11 yil_kaybi=4 yil_degisimi=4 yil_eklenmis=4 turkce_kalinti=3 cok_kisa=1 model_artigi=1
+# dil=de kayit=15668 (arayuz 2461, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=260 bayrakli_kayit=194 oran=1.24% yuksek=38 orta=31 dusuk=132 sure=9.2s | cevrilmemis=154 sayi_kaybi=19 yabanci_betik=11 yil_kaybi=4 yil_degisimi=4 yil_eklenmis=4 turkce_kalinti=3 cok_kisa=1 model_artigi=1
 kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
 #ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
 OLAYLAR_GEZGINLER:1586-01-01:0#b	olay_b	cevrilmemis	yuksek	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)

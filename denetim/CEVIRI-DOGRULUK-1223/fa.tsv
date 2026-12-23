@@ -1,4 +1,4 @@
-# dil=fa kayit=15592 (arayuz 2385, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=184 bayrakli_kayit=49 oran=0.31% yuksek=7 orta=12 dusuk=31 sure=3.5s | sayi_kaybi=19 cevrilmemis=14 yabanci_betik=11 betik_uyumsuz=5 yil_degisimi=1
+# dil=fa kayit=15592 (arayuz 2385, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=184 bayrakli_kayit=49 oran=0.31% yuksek=7 orta=12 dusuk=31 sure=18.5s | sayi_kaybi=19 cevrilmemis=14 yabanci_betik=11 betik_uyumsuz=5 yil_degisimi=1
 kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
 A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
 OLAYLAR_SEHIR_ILK:1652-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Çortomlık Seçi kuruldu	Chortomlyk Sich بنیان نهاده شد
