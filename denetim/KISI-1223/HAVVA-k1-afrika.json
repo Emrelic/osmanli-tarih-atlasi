@@ -16,7 +16,10 @@
   "tur": "kimdir",
   "id": "kimdir-mansa-musa",
   "baslik": "Mansa Musa kimdir?",
-  "olay": ["1307-01-01|Mansa Musa I (Kanku Musa) Mali tahtına çıktı (1307-c.1332)", "1325-01-01|Mansa Musa Mekke'ye hacca gitti (1325); Kahire'de dağıttığı altın fiyatını düşürdü"],
+  "olay": [
+   "1307-01-01|Mansa Musa I (Kanku Musa) Mali tahtına çıktı (1307-c.1332)",
+   "1325-01-01|Mansa Musa Mekke'ye hacca gitti (1325); Kahire'de dağıttığı altın fiyatını düşürdü"
+  ],
   "kisa": "Mansa Musa, yaklaşık 1307'den 1332'ye (kaynağa göre 1337'ye) Mali'yi yöneten, 1325 haccıyla ünlenen mansadır.",
   "metin": "Niane'ye göre Kanku Misa (Mansa Musa), Sundiata'nın yeğeniydi; yaklaşık 1307'de tahta çıktı. Mali onun döneminde zirveye ulaştı. Komutanı Saran Mandian Nijer vadisinde Gao'nun ötesine ve Sahel'e otoriteyi yaydı. 1325'te büyük bir kafileyle hacca gitti; kaynaktaki 60 000 taşıyıcı ve 500 altın asalı hizmetkâr rakamları muhtemelen abartılıdır. Kahire'de bol altın dağıttı; altın piyasası uzun süre baskı altında kaldı. Dönüşte mimar Ishak el-Tuedjin'i getirdi: Gao Ulu Camii, Timbuktu'da Djinguereber ve saray ile Niani'deki kubbeli kabul salonu onun eseridir. Kur'an okulları açtı; Walata, Cenne ve Timbuktu bu dönemde gelişmeye başladı. Yerine oğlu I. Maghan geçti.",
   "kesinlik": "kesin",
@@ -28,7 +31,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-mansa-musa",
   "baslik": "Mansa Musa nasıl hatırlandı?",
-  "olay": ["1325-01-01|Mansa Musa Mekke'ye hacca gitti (1325); Kahire'de dağıttığı altın fiyatını düşürdü"],
+  "olay": [
+   "1325-01-01|Mansa Musa Mekke'ye hacca gitti (1325); Kahire'de dağıttığı altın fiyatını düşürdü"
+  ],
   "kisa": "Arap kaynaklarında görkemli bir hacı hükümdar, Mandingo sözlü geleneğinde ise hazineyi savuran sadakatsiz mansa olarak anılır.",
   "metin": "Niane'ye göre Mansa Musa, Mekke yolculuğu ve Kahire ziyareti sayesinde Mali'nin en bilinen mansasıdır; Mısır, Mağrib, Portekiz ve İtalyan şehirleri Mali'ye ilgi duymaya başladı ve 1375'ten beri haritalar Sudan'ı altın külçesi tutan onun portresiyle gösterdi. El-Makrizi'den aktarılan tasvirde o 'esmer, hoş yüzlü, düzgün yapılı, Maliki mezhebinde yetişmiş genç bir adam'dır. Niane ayrıca Cenne ve Timbuktu camilerini Sudan mimari üslubunun öncüsü sayar ve onu Arapça siyah edebiyatının temelini atan hami olarak anar. Buna karşılık Mandingo sözlü gelenekleri onu pek anmaz, kimi anlatıcılar hiç anmaz; araştırmaya göre 'atalardan kalan Mandingo geleneğine sadakatsiz' sayılır ve haccı nedeniyle hazineyi israf etmekle suçlanır. Bambara'nın Komo cemiyetini onun otoritesini reddederek kurduğu da aynı yerde aktarılır.",
   "kesinlik": "tartismali",
@@ -46,32 +51,36 @@
   "eser": "Sunni Ali'nin oğlu Sunni Ebu Bekr'i 1493'te yenerek askiya oldu; 1496-98 haccında Kahire'deki Abbasi halifesinden Songhay için halifelik aldı; imparatorluğu batıda Kanta ülkesinden tuz denizine, doğuda Bendugu kıyısından Taghaza'ya yaydı; Agades Tuareg sultanlığını haraca bağladı; sivil ve askerî idareyi ayırdı, âlimlere danıştı.",
   "not": "Sunni Ali'nin komutanlarındandı; Ture ya da Silla (Soninke) kökenli olduğu söylenir. Hunwick'e göre Songhay yönetici seçkinlerindendi ama babasoyu bakımından 'yabancı'ydı. Yaşlılığında gözleri görmez oldu; oğlu Musa onu 10 Zilhicce 935/15 Ağustos 1529'da tahttan indirdi.",
   "kaynak": "OKUNAN: John O. Hunwick, Timbuktu and the Songhay Empire: Al-Sa'di's Ta'rikh al-Sudan down to 1613 and Other Contemporary Documents (Brill 2003), Translator's Introduction s.xxxix-xli, lxiv-lxv; 13. bölüm 'The Reign of Askiya al-hajj Muhammad' s.102-117 (dipnotlar dahil); Appendix 'askiya list' (archive.org john-o.-hunwick-timbuktu-and-the-songhay-empire-al-sa-dis-ta-rikh-al-sudan-down-, djvu tam metin).",
-  "ic_not": "GÜN ÇELİŞKİSİ (iki kaynak günü beyan edildi; üçüncü kaynak okunmadığından hakem kararı yok): Hunwick'in çevirdiği Tarih es-Sudan, Danagha muharebesini 2 Cumade I 898/18 Şubat 1493, belirleyici Anku'u muharebesini ve askiyalığın başlangıcını 14 Cumade II 898/2 Nisan 1493 verir (ek liste de aynı; Hunwick dipnot 6: 2 Nisan 1493 aslında Salı); Tarih el-Fettaş (TF) Anku'u'yu 24 Cumade II/12 Nisan, tahta çıkışı ise 2 Rebiülahir/21 Ocak 1493 olarak verir (Hunwick dipnot 2 ve 6). f=1493-04-02 (Hunwick'in tablo çevirisi) seçildi; kronoloji maddesi 1493-01-01 (yıl). Saltanat sonu: Hunwick'in ek listesi 10 Zilhicce 935/15 Ağustos 1529 (tahttan indirilme günü). Ölüm: 'Hicri 944 başı/Haziran 1537'den sonra, aynı yıl' (944 = Haziran 1537-1538), gün okunan metinde yok, olum ve olum_sebep boş. Doğum okunan bölümde yok: Hunwick 'öldüğünde 87,5 hicri yaşındaydı' diyor (dipnot 37), dogum yazılmadı. Çift teyit yok.",
+  "ic_not": "GÜN ÇELİŞKİSİ (iki kaynak günü beyan edildi; üçüncü kaynak okunmadığından hakem kararı yok): Hunwick'in çevirdiği Tarih es-Sudan, Danagha muharebesini 2 Cumade I 898/18 Şubat 1493, belirleyici Anku'u muharebesini ve askiyalığın başlangıcını 14 Cumade II 898/2 Nisan 1493 verir (ek liste de aynı; Hunwick dipnot 6: 2 Nisan 1493 aslında Salı); Tarih el-Fettaş (TF) Anku'u'yu 24 Cumade II/12 Nisan, tahta çıkışı ise 2 Rebiülahir/21 Ocak 1493 olarak verir (Hunwick dipnot 2 ve 6). f=1493-04-02 (Hunwick'in tablo çevirisi) seçildi; kronoloji maddesi 1493-01-01 (yıl). Saltanat sonu: Hunwick'in ek listesi 10 Zilhicce 935/15 Ağustos 1529 (tahttan indirilme günü). Ölüm: 'Hicri 944 başı/Haziran 1537'den sonra, aynı yıl' (944 = Haziran 1537-1538), gün okunan metinde yok, olum ve olum_sebep boş. Doğum okunan bölümde yok: Hunwick 'öldüğünde 87,5 hicri yaşındaydı' diyor (dipnot 37), dogum yazılmadı. Çift teyit yok. || 23.12 HAVVA: Hunwick (Brill 2003) metni archive.org'daki izinsiz (libgen kaynaklı) bir kopyadan okunmuştu; izinsiz kopya kullanılmaz (CLAUDE.md), okunan içerik dayanak sayılmaz. Kartlar gizlendi; açık kaynak UNESCO General History of Africa IV, S. M. Cissoko, 'The Songhay from the 12th to the 16th century', s.193-194 (hanedan 1492-1592, hac 1496-7, 1512 fetihleri, 1528 tahttan iniş) ile yeniden yazılacak. Not: UNESCO tahttan inişi 1528, Hunwick 15 Ağustos 1529 verir.",
   "tur": "yabanci-hukumdar"
  },
  {
   "tur": "kimdir",
   "id": "kimdir-askiya-muhammed",
   "baslik": "Askiya Muhammed kimdir?",
-  "olay": ["1493-01-01|Askiya Muhammed tahta çıkıp Timbuktu'yu ilim merkezi yaptı"],
+  "olay": [
+   "1493-01-01|Askiya Muhammed tahta çıkıp Timbuktu'yu ilim merkezi yaptı"
+  ],
   "kisa": "Askiya Muhammed, 1493'te Sunni hanedanını devirip Songhay'ı hac yapmış bir emir el-müminin olarak yöneten, tahtından oğlu tarafından indirilen hükümdardır.",
   "metin": "Muhammed b. Ebi Bekr, Sunni Ali'nin komutanlarındandı. Hunwick'in çevirisine göre Sunni Ali'nin ölümünden sonra Sunni Ebu Bekr'i Danagha'da (2 Cumade I 898/18 Şubat 1493) ve Anku'u'da (14 Cumade II 898/2 Nisan 1493) yendi ve askiya oldu. 1496'da hacca çıktı; Hunwick'e göre Kahire'deki Abbasi halifesinden Songhay ülkesi için halifelik aldı. İmparatorluk onun döneminde Taghaza'ya, doğuda Agades'e kadar genişledi; Kebbi 1517'de bağımsızlığını ilan etti. Yaşlılığında kör oldu; oğlu Musa onu 10 Zilhicce 935/15 Ağustos 1529'da bayram namazından hemen önce tahttan indirdi, babası sarayda kaldı. Saltanatı Tarih es-Sudan'a göre 36 yıl 6 aydır. Ölümü 944 yılına (1537-38) konur.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Hunwick, Timbuktu and the Songhay Empire (Brill 2003), 13. bölüm s.102-117; Giriş s.xxxix-xli; ek askiya listesi (archive.org john-o.-hunwick-timbuktu-and-the-songhay-empire-al-sa-dis-ta-rikh-al-sudan-down-).",
-  "ic_not": "Başlangıç günü Hunwick'in aktardığı kaynaklarda farklı (Tarih es-Sudan 2 Nisan 1493; TF 21 Ocak 1493 ve 12 Nisan 1493); Hunwick'in çevirisi esas alındı. Yaş: es-Sa'di yuvarlıyor, Hunwick 87,5 hicri yıl hesaplıyor. Ölüm günü bulunamadı. Tek akademik kaynak (çevirmenin çevirisi + eleştirel notları); çift teyit yok.",
-  "yayin_adayi": true
+  "ic_not": "Başlangıç günü Hunwick'in aktardığı kaynaklarda farklı (Tarih es-Sudan 2 Nisan 1493; TF 21 Ocak 1493 ve 12 Nisan 1493); Hunwick'in çevirisi esas alındı. Yaş: es-Sa'di yuvarlıyor, Hunwick 87,5 hicri yıl hesaplıyor. Ölüm günü bulunamadı. Tek akademik kaynak (çevirmenin çevirisi + eleştirel notları); çift teyit yok. || 23.12 HAVVA: Hunwick (Brill 2003) metni archive.org'daki izinsiz (libgen kaynaklı) bir kopyadan okunmuştu; izinsiz kopya kullanılmaz (CLAUDE.md), okunan içerik dayanak sayılmaz. Kartlar gizlendi; açık kaynak UNESCO General History of Africa IV, S. M. Cissoko, 'The Songhay from the 12th to the 16th century', s.193-194 (hanedan 1492-1592, hac 1496-7, 1512 fetihleri, 1528 tahttan iniş) ile yeniden yazılacak. Not: UNESCO tahttan inişi 1528, Hunwick 15 Ağustos 1529 verir.",
+  "yayin_adayi": false
  },
  {
   "tur": "karsi-anlati",
   "id": "hatirlandi-askiya-muhammed",
   "baslik": "Askiya Muhammed nasıl hatırlandı?",
-  "olay": ["1493-01-01|Askiya Muhammed tahta çıkıp Timbuktu'yu ilim merkezi yaptı"],
+  "olay": [
+   "1493-01-01|Askiya Muhammed tahta çıkıp Timbuktu'yu ilim merkezi yaptı"
+  ],
   "kisa": "Es-Sa'di onu 'en mübarek ve doğru yola erdirilmiş' hükümdar olarak över; Hunwick ise onun kaynağını âlim sınıfının bakışıyla yazdığını hatırlatır.",
   "metin": "Tarih es-Sudan (es-Sa'di), onu 'en mübarek ve hidayete erdirilmiş Muhammed b. Ebi Bekr' diye anar ve Müslümanların sıkıntısını onunla gideren, âlimlerle dost, atamalarda onlara danışan bir yönetici olarak sunar; Sunni Ali dönemindeki herkesin asker olduğu düzenle karşılaştırır. Hunwick'e göre es-Sa'di olaylara âlimler sınıfının gözüyle bakar: Sunni Ali'yi yerer, Askiya Muhammed'in 'çok yüceltici bir portresini' çizer. Hunwick, Askiya'nın Songhay seçkinlerinden ama babasoyu bakımından 'yabancı' olduğunu, Mali'nin eski bir eyaletinden destek gördüğünü ve 'hacı kral' kimliğinin yarı putperest yönetimin lekesini silen bir Müslüman savaşçı imajına hizmet etmiş olabileceğini yazar. Es-Sa'di'nin aktardığı bir sözde kardeşi el-Hadi, sonraki askiyanın kardeşlerini öldürmesi üzerine 'el-Hac hiçbir kardeşini öldürmedi' der.",
   "kesinlik": "tartismali",
   "kaynak": "OKUNAN: Hunwick, Timbuktu and the Songhay Empire (Brill 2003), 13. bölüm s.102-103; 19. bölüm s.168; Giriş s.xl ve s.lxiv-lxv ('Songhay: an interpretive essay'; archive.org john-o.-hunwick-timbuktu-and-the-songhay-empire-al-sa-dis-ta-rikh-al-sudan-down-).",
-  "ic_not": "Tarih es-Sudan ve Tarih el-Fettaş özgün metinleri Hunwick çevirisi üzerinden okundu; Tarih el-Fettaş'ın değerlendirmesi ayrıca okunmadı. 'Yabancı' yorumu Hunwick'in yorumudur (çevirmenin tezi), tek bir akademik kaynak.",
-  "yayin_adayi": true
+  "ic_not": "Tarih es-Sudan ve Tarih el-Fettaş özgün metinleri Hunwick çevirisi üzerinden okundu; Tarih el-Fettaş'ın değerlendirmesi ayrıca okunmadı. 'Yabancı' yorumu Hunwick'in yorumudur (çevirmenin tezi), tek bir akademik kaynak. || 23.12 HAVVA: Hunwick (Brill 2003) metni archive.org'daki izinsiz (libgen kaynaklı) bir kopyadan okunmuştu; izinsiz kopya kullanılmaz (CLAUDE.md), okunan içerik dayanak sayılmaz. Kartlar gizlendi; açık kaynak UNESCO General History of Africa IV, S. M. Cissoko, 'The Songhay from the 12th to the 16th century', s.193-194 (hanedan 1492-1592, hac 1496-7, 1512 fetihleri, 1528 tahttan iniş) ile yeniden yazılacak. Not: UNESCO tahttan inişi 1528, Hunwick 15 Ağustos 1529 verir.",
+  "yayin_adayi": false
  },
  {
   "id": "kisi-zara-yakob",
@@ -90,7 +99,9 @@
   "tur": "kimdir",
   "id": "kimdir-zara-yakob",
   "baslik": "Zar'a Ya'iqob kimdir?",
-  "olay": ["1434-01-01|Zar'a Ya'kūb dönemi — krallığın en geniş sınırları"],
+  "olay": [
+   "1434-01-01|Zar'a Ya'kūb dönemi — krallığın en geniş sınırları"
+  ],
   "kisa": "Zar'a Ya'iqob, 1434-1468 arasında Habeş kilisesini yeniden düzenleyen ve Sebt tartışmasını Dabra Mitmaq Konseyi'nde (1450) sonuçlandıran kraldır.",
   "metin": "Tamrat'a göre Zar'a Ya'iqob, Kral Dawit'in tek hayatta kalan oğluydu ve tahta çıkış arifesinde Gishan Dağı'ndaki kraliyet hapsinden getirildi. 1434'te Şava'da Dago'da taç giydi; iki yıl sonra, 1436'da, Aksum'da yeniden taç giydi. 1438'de Mısırlı piskoposlar Mika'el ve Gabri'el'i getirtti ve rahip yetiştirme sıkıntısı çeken Amhara ile Şava'ya gönderdi. 1450'de Şava'daki Dabra Mitmaq kilisesinde konseye başkanlık etti: Sebt'in kutlanması resmen onaylandı, Ewostatewos ekolü Mısırlı piskoposlardan kutsal emirleri almayı kabul etti. Putperest kâhinleri ve büyüye başvuran Hıristiyanları ortadan kaldırmaya çalıştı, manastırlara toprak ve görev dağıttı. Yerine oğlu Ba'ida-Maryam (1468-78) geçti.",
   "kesinlik": "kesin",
@@ -102,7 +113,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-zara-yakob",
   "baslik": "Zar'a Ya'iqob nasıl hatırlandı?",
-  "olay": ["1434-01-01|Zar'a Ya'kūb dönemi — krallığın en geniş sınırları"],
+  "olay": [
+   "1434-01-01|Zar'a Ya'kūb dönemi — krallığın en geniş sınırları"
+  ],
   "kisa": "Tamrat'a göre Habeş kilisesi için 'bir lütuf', 'dini milliyetçiliğin' simgesi; aynı kaynağa göre karşıt görüşlü Stephanitler ise onun döneminde zulüm gördü.",
   "metin": "Tamrat, Zar'a Ya'iqob'un 1434'te iktidara gelişini Habeş kilisesi için 'bir lütuf' (godsend) olarak niteler; ona göre kral kiliseyi köklü biçimde yeniden düzenlemeyi görev bildi ve Sebt ihtilafını çözerek merkezî saraya güç kazandırdı. Tamrat onun kariyerini 'olağanüstü' bir 'dini milliyetçilik' çizgisi diye anar; Dabra Mitmaq'taki tavrı 'kararlı biçimde milliyetçi'ydi, Mika'el ve Gabri'el'in ölümünden sonra son on yılda yeni Mısırlı piskopos istemekte isteksiz görünüyordu. Aynı eserde manastırları programına bağlayışı 'ekonomik ayrıcalık ve hukuki zorlamanın tuhaf bir karışımı' diye anılır; Stephanit topluluğu Meryem'e ve Haça saygıyı reddettikleri için onun tarafından kovuşturuldu. Tamrat ayrıca kralın putperest din adamlarını 'basit büyücüler' saydığını, kendi yazılarında kullandığını belirtir.",
   "kesinlik": "tartismali",
@@ -165,7 +178,9 @@
   "tur": "kimdir",
   "id": "kimdir-idris-alooma",
   "baslik": "İdris Alooma kimdir?",
-  "olay": ["1564-01-01|İdris Alawoma Bornu maisi oldu (1564-96); ordu, Kânim seferleri ve Kanuri bölgesinin birleştirilmesi"],
+  "olay": [
+   "1564-01-01|İdris Alawoma Bornu maisi oldu (1564-96); ordu, Kânim seferleri ve Kanuri bölgesinin birleştirilmesi"
+  ],
   "kisa": "İdris Alooma, 1564-1596 arasında Bornu'yu zirvesine çıkaran, Bulala'yı yenip Osmanlı ile elçilik ilişkisi kuran mai'dir.",
   "metin": "UNESCO'ya göre çoğu araştırmacı Bornu'nun zirvesini Idris b. Ali Alawoma'nın (1564-96) hükümdarlığına koyar. Ordusunu yeniden düzenledi, süvarisini güçlendirdi, Türk tüfekçilerden oluşan bir birlikten yararlandı. Direnen toplulukları seferlerle boyun eğdirdi; bazılarını Bornu'dan çıkarıp yerlerine Kanem'den getirilen halkları yerleştirdi. Bulala'ya karşı Kanem'e seferler düzenledi, 1580'lere gelindiğinde Kanem Bornu ile Bulala arasında paylaşıldı. Yaklaşık 1571'de hacca gitti; dönüşte yargıyı idareden ayırmaya çalıştı (başarısız), bir temyiz mahkemesi kurdu ve kamış camilerin yerine kerpiç camiler yaptırdı. Yaklaşık 1574'te İstanbul'a elçi gönderdi; Sultan III. Murad'ın cevabı 5 Mayıs 1577 tarihlidir. Bağırmi seferinde bir Gamergu tarafından öldürüldüğü söylenir.",
   "kesinlik": "kesin",
@@ -177,7 +192,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-idris-alooma",
   "baslik": "İdris Alooma nasıl hatırlandı?",
-  "olay": ["1564-01-01|İdris Alawoma Bornu maisi oldu (1564-96); ordu, Kânim seferleri ve Kanuri bölgesinin birleştirilmesi"],
+  "olay": [
+   "1564-01-01|İdris Alawoma Bornu maisi oldu (1564-96); ordu, Kânim seferleri ve Kanuri bölgesinin birleştirilmesi"
+  ],
   "kisa": "İmamı Ibn Furtuwa'nın methiyesinde ve UNESCO'da yenilikçi ve yetenekli diplomat olarak anılır; aynı kaynaklar fetihlerin sertliğini ve geç dönem başarısızlıklarını da kaydeder.",
   "metin": "UNESCO Africa V, Alawoma'nın ilk on iki yılının imamı Ahmed b. Furtuwa tarafından bir methiye ile anlatıldığını belirtir. Metne göre ülkesinde askerî ve idari yenilikçi ile İslamlaştırıcı, dış politikada ise dönemin büyük Müslüman liderleriyle kıyaslanabilir yetenekli bir diplomat olarak görülürdü. Aynı bölüm, boyun eğmeyen toplulukların 'durmadan saldırıya uğradığını', bazılarının 'yola gelmez' sayılarak metropol eyaletinden çıkarıldığını ve Kanem'deki Bulala ile Kananiya'ya yönelik seferlerin 'acımasızca' yürütüldüğünü kaydeder. Yargıyı idareden ayırma girişiminin başarılı olmadığı anlaşılır; ömrünün son on beş yılı hakkında az şey bilinir ve Mandara'ya karşı seferlerinin çoğu başarısız kalmıştır. Ölümünün imparatorluğu çökertmediği, tersine sonraki dört hükümdar döneminde fetihlerin pekiştiği de aynı bölümde yazar.",
   "kesinlik": "tartismali",
