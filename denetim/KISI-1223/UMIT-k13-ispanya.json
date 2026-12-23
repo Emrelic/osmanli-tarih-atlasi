@@ -19,19 +19,23 @@
   "tur": "kimdir",
   "id": "kimdir-isabel-i",
   "baslik": "I. Isabel kimdir?",
-  "olay": ["1504-11-26|Kastilya Kraliçesi I. Isabel Medina del Campo'da öldü"],
+  "olay": [
+   "1504-11-26|Kastilya Kraliçesi I. Isabel Medina del Campo'da öldü"
+  ],
   "kisa": "I. Isabel, Aragonlu Fernando ile evliliği ve Granada'nın fethiyle İspanya'nın birliğinin kurucularından sayılan Kastilya kraliçesidir.",
-  "metin": "Isabel, Kastilya Kralı II. Juan'ın kızı olarak 22 Nisan 1451'de doğdu. Üvey kardeşi IV. Enrique'nin yerine varis ilan edildi; 1469'da Aragon prensi Fernando ile onun isteği dışında evlendi. Enrique 11 Aralık 1474'te ölünce Segovia'da kraliçe ilan edildi ve iç savaşı kazandı. Fernando ile birlikte hükümdarlığı ortak yürüttü; 1492'de Granada'ya girdiler, aynı yıl Yahudiler sürüldü, Kolomb sefere gönderildi. Papalık onları 'Katolik Krallar' diye adlandırdı. Oğlu Juan'ın ölümü üzerine mirasçı kızı Juana oldu. 26 Kasım 1504'te Medina del Campo'da öldü; Granada'ya gömüldü.",
+  "metin": "Isabel, Kastilya Kralı II. Juan'ın kızı olarak 22 Nisan 1451'de doğdu. Üvey kardeşi IV. Enrique'nin yerine varis ilan edildi; 1469'da Aragon prensi Fernando ile Enrique'nin isteğine karşı evlendi. Enrique 11 Aralık 1474'te ölünce Segovia'da kraliçe ilan edildi ve iç savaşı kazandı. Fernando ile birlikte hükümdarlığı ortak yürüttü; 1492'de Granada'ya girdiler, aynı yıl Yahudiler sürüldü, Kolomb sefere gönderildi. Papalık onları 'Katolik Krallar' diye adlandırdı. Oğlu Juan'ın ölümü üzerine mirasçı kızı Juana oldu. 26 Kasım 1504'te Medina del Campo'da öldü; Granada'ya gömüldü.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Stephen Webre, 'Isabella I (1451-1504)', Women in World History, Gale (encyclopedia.com); Peggy K. Liss, 'Isabella of Castile (1451-1504)', Europe, 1450 to 1789 (Gale/encyclopedia.com). Tam metin okundu.",
-  "ic_not": "Doğum, ölüm ve Enrique'nin ölüm günü Webre'den (tek kaynak); Liss yalnız yıllar verir. Engizisyon tarihi iki kaynakta farklıdır (1478/1480), metne alınmadı. Evlilik günü (19 Ekim 1469) Webre'de.",
+  "ic_not": "Doğum, ölüm ve Enrique'nin ölüm günü Webre'den (tek kaynak); Liss yalnız yıllar verir. Engizisyon tarihi iki kaynakta farklıdır (1478/1480), metne alınmadı. Evlilik günü (19 Ekim 1469) Webre'de. || 23.12.2026 neden-denetimi (MACAIR emri): Kaynak p1.html: 'Against Henry's wishes, Isabel in 1469 ... married Ferdinand'; 'onun' belirsiz, Isabel'in isteğine aykırı okunabilir (p10: Isabella Ferdinand'ı kendi seçimi olarak seçti).",
   "yayin_adayi": true
  },
  {
   "tur": "karsi-anlati",
   "id": "hatirlandi-isabel-i",
   "baslik": "I. Isabel nasıl hatırlandı?",
-  "olay": ["1504-11-26|Kastilya Kraliçesi I. Isabel Medina del Campo'da öldü"],
+  "olay": [
+   "1504-11-26|Kastilya Kraliçesi I. Isabel Medina del Campo'da öldü"
+  ],
   "kisa": "Isabel hem 'ortak hükümdar' ve modern İspanya'nın kurucusu hem de dinî bakımdan militan, modernliğe kapalı bir toplumun mimarı olarak değerlendirilir.",
   "metin": "Stephen Webre, Isabel'i Fernando ile 'olağanüstü bir ortaklık' kurmuş, evliliği başarılı ve karşılıklı saygıya dayalı bir kraliçe olarak anlatır; tarihçilerin onların saltanatında neyin Isabel'e, neyin Fernando'ya ait olduğunu ayırmasının zor olduğunu, yine de Castile'nin geleceği için kendi vizyonunu uyguladığını yazar. Peggy Liss ise onun dindarlığını dizlerinin üstünde dua eden kadın imgesinden çok, Reconquista'nın 'militan Hıristiyanlığı' olarak okur; 1492'deki fetih, Yahudilerin sürülmesi ve Kolomb seferini aynı misyon dilinde anlatıldığını belirtir. Liss'in hükmü, İspanya'nın büyük bir monarşi olarak modernliğe girdiği, ama dinî inançlarıyla çelişen modernlik yönlerine kapalı bir toplum olarak girdiğidir.",
   "kesinlik": "tartismali",
@@ -58,12 +62,14 @@
   "tur": "kimdir",
   "id": "kimdir-fernando-ii",
   "baslik": "II. Fernando kimdir?",
-  "olay": ["1516-01-23|Aragon Kralı II. Fernando öldü"],
+  "olay": [
+   "1516-01-23|Aragon Kralı II. Fernando öldü"
+  ],
   "kisa": "II. Fernando, Aragon kralı olarak Isabel'le birlikte Granada'yı fetheden ve Kastilya-Aragon birliğini kuran Katolik Kral'dır.",
-  "metin": "Fernando, II. Juan ve Juana Enríquez'in oğlu olarak 10 Mart 1452'de doğdu. Aragon (1479-1516), Sicilya (1468-1516) ve Napoli (1504-1516) kralıydı; 1469'daki evliliği sayesinde Isabel'le birlikte Kastilya'yı da yönetti. Kolomb'un projesini onaylayan komisyona katıldı; Granada 1492'de alındı. Isabel 1504'te ölünce Kastilya idaresi ona geçti; 1512'de Burgos Kanunları hazırlandı. Oğlu ve damadı olmadığından, kızı Juana'yı yönetime uygun görmeyerek krallıkları torunu Gent'li Carlos'a bıraktı. 23 Ocak 1516'da öldü.",
+  "metin": "Fernando, II. Juan ve Juana Enríquez'in oğlu olarak 10 Mart 1452'de doğdu. Aragon (1479-1516), Sicilya (1468-1516) ve Napoli (1504-1516) kralıydı; 1469'daki evliliği sayesinde Isabel'le birlikte Kastilya'yı da yönetti. Isabel'le birlikte Kolomb'un projesini inceleyecek komisyonu atadı; Granada 1492'de alındı. Isabel 1504'te ölünce Kastilya idaresi ona geçti; 1512'de Burgos Kanunları hazırlandı. Oğlu ve damadı olmadığından, kızı Juana'yı yönetime uygun görmeyerek krallıkları torunu Gent'li Carlos'a bıraktı. 23 Ocak 1516'da öldü.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Glen Carman, 'Ferdinand II of Aragon (1452-1516)', Encyclopedia of Latin American History and Culture, Gale (encyclopedia.com). Tam metin okundu.",
-  "ic_not": "Yalnız Latin Amerika bağlamlı imzalı madde okundu; Avrupa siyaseti (İtalya savaşları, Navarra) kapsam dışı kaldı. Aragon'a çıkış günü yok (yalnız 1479). Carman'daki '1574' baskı hatası kullanılmadı.",
+  "ic_not": "Yalnız Latin Amerika bağlamlı imzalı madde okundu; Avrupa siyaseti (İtalya savaşları, Navarra) kapsam dışı kaldı. Aragon'a çıkış günü yok (yalnız 1479). Carman'daki '1574' baskı hatası kullanılmadı. || 23.12.2026 neden-denetimi (MACAIR emri): Carman (p2.html): 'Ferdinand and Isabella ... appointed a commission to consider the merits of his plan'; komisyona 'katıldı/onayladı' denmez.",
   "yayin_adayi": true
  },
  {
@@ -92,7 +98,9 @@
   "tur": "kimdir",
   "id": "kimdir-felipe-ii",
   "baslik": "II. Felipe kimdir?",
-  "olay": ["1598-09-13|İspanya Kralı II. Felipe öldü"],
+  "olay": [
+   "1598-09-13|İspanya Kralı II. Felipe öldü"
+  ],
   "kisa": "II. Felipe, 1556-1598 arasında hüküm süren, Portekiz'i alan, Lepanto'yu kazanan ve Hollanda isyanıyla boğuşan Habsburg kralıdır.",
   "metin": "Felipe 21 Mayıs 1527'de doğdu; 1556'da İspanya kralı oldu, ayrıca 1554'ten Napoli ve Sicilya, 1580'den Portekiz kralıydı. Dört evlilik yaptı (Maria, Mary Tudor, Elizabeth de Valois, Anna). 1566 isyanından sonra Hollanda siyaseti uzlaşmadan sert bastırmaya kadar değişti; 1568'de Granada'da Moriskolar ayaklandı. 1571'de Lepanto'da Osmanlı donanması yenildi, 1580'de Portekiz alındı, 1588'de Armada gönderildi. Masrafları yüzünden 1557, 1560, 1575 ve 1596'da iflas etti. 13 Eylül 1598'de öldü.",
   "kesinlik": "kesin",
@@ -126,7 +134,9 @@
   "tur": "kimdir",
   "id": "kimdir-felipe-iv",
   "baslik": "IV. Felipe kimdir?",
-  "olay": ["1665-09-17|İspanya Kralı IV. Felipe öldü"],
+  "olay": [
+   "1665-09-17|İspanya Kralı IV. Felipe öldü"
+  ],
   "kisa": "IV. Felipe, 1621-1665 arasında hüküm süren, Olivares'in gölgesinde savaşlarla tükenen ve Velázquez'in hamisi olan Habsburg kralıdır.",
   "metin": "Felipe 8 Nisan 1605'te doğdu; 1621'de babası III. Felipe'nin yerine İspanya, Napoli ve Sicilya kralı oldu. 1643'e dek favorisi Olivares'in siyasetinin gölgesinde kaldı. Hollanda savaşı yeniden başladı, İspanya Otuz Yıl Savaşları'na girdi; 1640'ta Katalonya ve Portekiz isyan etti, 1648'de Hollanda'nın bağımsızlığı tanındı, 1659 Pireneler Antlaşması Fransa ile savaşı bitirdi. İlk eşi 1644'te, tek oğlu 1646'da öldü; ikinci evliliğinden Carlos doğdu. 17 Eylül 1665'te öldü.",
   "kesinlik": "kesin",
@@ -138,7 +148,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-felipe-iv",
   "baslik": "IV. Felipe nasıl hatırlandı?",
-  "olay": ["1665-09-17|İspanya Kralı IV. Felipe öldü"],
+  "olay": [
+   "1665-09-17|İspanya Kralı IV. Felipe öldü"
+  ],
   "kisa": "Felipe uzun süre 'taht bırakmış' bir kral sayıldı; yeniden değerlendirmeler ise bu 'küçük Habsburglar' damgasını aşındırdı.",
   "metin": "Ruth MacKay'e göre Felipe, babası III. Felipe ve oğlu II. Carlos'la birlikte 'küçük Habsburglar' diye anılır; ancak çalışmalar bu aşağılayıcı adı hak etmediklerini göstermiştir, bu yeniden değerlendirme krallarının yetenekleri kadar saltanatlarının olaylarına dayanır. MacKay, Felipe'nin 'esasen tahttan feragat etmiş' bir hükümdar sayıldığını, ancak yazışmalarının kuklaymış gibi olmadığını gösterdiğini yazar. Saltanatı 'İspanya'nın gerilemesi' ile özdeşleştirilmiştir; MacKay bunun anlatıldığından daha çok nüanslı, ama yine de yadsınamaz olduğunu belirtir. Aynı saltanat Altın Çağ'a (Velázquez) denk gelir.",
   "kesinlik": "tartismali",
@@ -166,7 +178,9 @@
   "tur": "kimdir",
   "id": "kimdir-carlos-iii",
   "baslik": "III. Carlos kimdir?",
-  "olay": ["1788-12-14|İspanya Kralı III. Carlos öldü"],
+  "olay": [
+   "1788-12-14|İspanya Kralı III. Carlos öldü"
+  ],
   "kisa": "III. Carlos, 1759-1788 arasında hüküm süren, idari ve ekonomik reformlarıyla anılan Bourbon kralıdır.",
   "metin": "Carlos 20 Ocak 1716'da doğdu; 1759'da İspanya kralı olmadan önce Napoli ve Sicilya'yı yirmi beş yıl yönetmişti. Burkholder onu 'aydın despot' diye anar: devletin refahını mutlak monarşi çerçevesinde reformla, imparatorluk savunmasıyla ve sömürgelere sıkı denetimle güçlendirmek istedi. Yedi Yıl Savaşları'nda tarafsız kalmayı denedi ama Fransa ittifakıyla yenilen tarafa sürüklendi; 1767'de Cizvitler sürüldü; 1779'da Amerikan savaşına katılıp Florida ve Minorca'yı aldı. 1766'daki ayaklanmalar Squillace'nin azline yol açtı; sonra Aranda ve Floridablanca yönetimi belirleyiciydi. 14 Aralık 1788'de öldü.",
   "kesinlik": "kesin",
@@ -178,7 +192,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-carlos-iii",
   "baslik": "III. Carlos nasıl hatırlandı?",
-  "olay": ["1788-12-14|İspanya Kralı III. Carlos öldü"],
+  "olay": [
+   "1788-12-14|İspanya Kralı III. Carlos öldü"
+  ],
   "kisa": "Carlos hem 'İspanya tarihinin en büyük saltanatlarından biri' hem de yapısal değişime sınırları olan bir mutlak monark olarak değerlendirilir.",
   "metin": "Encyclopedia of World Biography maddesi onu 'aydın despot' diye anar ve saltanatını ekonomik ilerleme ile siyasi istikrarla işaretlenmiş, 'genellikle İspanya tarihinin en büyüklerinden' sayılan bir dönem olarak yazar; reformlarının İspanya'ya ve sömürgelere büyük fayda sağladığını belirtir. Burkholder ise aynı 'aydın despot' nitelemesini kullanır, ama vergi reformu, señorío'ların kraliyete katılması ve kilise mallarının müsaderesi konuşulduğu halde ayrıcalıklı grupların direnci, sınırlı kaynaklar ve savaş masrafları yüzünden 'yapısal değişim için çok az fırsat' bulunduğunu yazar; sömürgelerdeki artan vergiler ve visitalar 1780'lerin başında isyanlara yol açtı.",
   "kesinlik": "tartismali",
