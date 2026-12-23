@@ -1,4 +1,4 @@
-# dil=he kayit=15425 (arayuz 2276, devlet 2319, olay_b 5415, olay_d 5415) bayat_atlanan=0 yetim=0 bayrakli_kayit=75 oran=0.49% yuksek=32 orta=28 dusuk=26 sure=3.7s | yil_kaybi=26 sayi_kaybi=24 cevrilmemis=17 yabanci_betik=11 cok_kisa=3 betik_uyumsuz=2 yil_degisimi=2 tekrar_kelime=1
+# dil=he kayit=15425 (arayuz 2276, devlet 2319, olay_b 5415, olay_d 5415) bayat_atlanan=0 yetim=0 bayrakli_kayit=74 oran=0.48% yuksek=31 orta=28 dusuk=26 sure=3.5s | yil_kaybi=25 sayi_kaybi=24 cevrilmemis=17 yabanci_betik=11 cok_kisa=3 betik_uyumsuz=2 yil_degisimi=2 tekrar_kelime=1
 kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
 A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
 📖 Kaynak: TDV İslâm Ansiklopedisi	arayuz	betik_uyumsuz	yuksek	📖 Kaynak: TDV İslâm Ansiklopedisi	📖 מקור: TDV İslâm Ansiklopedisi
@@ -19,10 +19,9 @@ OLAYLAR_EK7:1600-06-01:0#b	olay_b	yil_kaybi	yuksek	1570'lerde başlayan tâun sa
 OLAYLAR_EK7:1600-06-01:0#d	olay_d	yil_kaybi	yuksek	TDV İslâm Ansiklopedisi'ndeki tâun maddesine göre 1570'lerde başlayan salgın XVII. yüzyılı	eksik: 1570 | לפי סעיף הדבר באנציקלופדיית TDV לאסלאם המשיכה המגפה שהחלה בשנות ה-70 של המאה
 OLAYLAR_EK:1383-09-19:0#d	olay_d	yil_kaybi	yuksek	Doğu Makedonya'nın anahtarı Serez alındı; Selanik kuşatma çemberine girdi. Sofya-Serez ara	eksik: 1370 | סרס, מפתח מקדוניה המזרחית, נכבשה; סלוניקי נכנסה למעגל המצור. קו קיוסטנדיל-פט
 OLAYLAR_EK:1468-01-01:0#d	olay_d	yil_kaybi	yuksek	Karamanoğulları'nın merkez toprakları kesin olarak katıldı; iç çekişmeler 1470'lere dek sü	eksik: 1470 | אדמות המרכז של בית קרמאנוגלו צורפו סופית; המאבקים הפנימיים נמשכו עד שנות ה-7
-OLAYLAR_LAB19_2S_P4:1833-07-28:0#d	olay_d	yil_kaybi	yuksek	Vehrân'daki Fransız garnizonundan yardım isteyen Hadarî kesimle Kuloğlu (Kergalî) kesim ar	eksik: 3000 | המחלוקת בין הפלג העירוני לפלג הקולורלי (קרגלי), שביקש עזרה מחיל המצב הצרפתי 
+OLAYLAR_LAB19_2S_P4:1833-07-28:0#d	olay_d	yil_kaybi	yuksek	Vehrân'daki Fransız garnizonundan yardım isteyen Hadarî kesimle Kuloğlu (Kergalî) kesim ar	eksik: 3000 | המחלוקת בין הפלג העירוני (חדרי), שביקש עזרה מחיל המצב הצרפתי בוהראן, לבין פל
 OLAYLAR_MOGOLISTAN1115B:1635-07-11:0#d	olay_d	yil_kaybi	yuksek	Ligdan Han'ın 1634'te ölmesinden sonra Dorgon, Yolo, Hooge ve Sahaliyan on bin atlıyla Lig	eksik: 1500 | לאחר מות לגדן ח'אן ב-1634 נשלחו דורגון, יולו, הוגה וסהליאן בעשרת אלפים פרשים
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1048-06-16:0#d	olay_d	yil_kaybi	yuksek	Çağrı Bey'in oğlu Kavurd Bey, 5-6000 atlıyla Kirman'ın kuzeyine girip merkez Berdesîr'i ku	eksik: 6000 | כאשר בנו של צ'אגרי בק, קאוורד בק, נכנס בראש 5,000-6,000 פרשים לצפון כרמן והט
-OLAYLAR_P0056:1806-11-23:0#b	olay_b	yil_kaybi	yuksek	Rus ordusunun savaş ilan edilmeden Dinyester'i geçip Memleketeyn'i işgale başlaması (1806-	eksik: 1806,1812 | הצבא הרוסי חצה את הדנייסטר בלי הכרזת מלחמה והחל בכיבוש ממלכתיין
 dahomey-benin	devlet	yil_kaybi	yuksek	Dahomey Cumhuriyeti (1975-11-30'dan Benin)	eksik: 1975 | הרפובליקה של דהומיי (מ-30.11.1975 בנין)
 eritre	devlet	yil_kaybi	yuksek	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	eksik: 1991 | מדינת אריתריאה (בפועל 24.05.1991; הכרזה רשמית 24 במאי 1993)
 gana	devlet	yil_kaybi	yuksek	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 1960 | גאנה (דומיניון; רפובליקה ב-01.07.1960)
@@ -51,7 +50,7 @@ yukari-volta-burkina	devlet	sayi_kaybi	orta	Yukarı Volta (1984-08-04'ten Burkin
 # Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # ביולי # (עיקר TDV; ESBE «Брянская флотилия» # ביולי לפי הלוח הישן = # ביולי —
 Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | ספטמבר # (TDV; ESBE «Хотин» אומר #)
 OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | שלושה ימים לאחר נפילת טונגגואן (甲午) פרסם שואנזונג צו 'אני יוצא בעצמי למסע'; למחרת 
-OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | מות הזנפו של טיבט אירע בשנה השנייה של הויצ'אנג (842); בחודש השתים עשרה דיווחו שגרי
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | מות הזנפו של טיבט אירע בשנה השנייה של הויצ'אנג (842); בחודש השנים-עשר דיווחו שגריר
 OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | ביום 戊寅 של החודש העשירי הושלכו יואה פיי וג'אנג שיאן לכלא דאלי ונחקרו; ביום 癸巳 של ה
 da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | ממלכת דה צ'אנגהה (大長和)
 da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | דה טיאנשינג (大天興)
@@ -79,7 +78,7 @@ OLAYLAR_ANTIK_YAKIN_DOGU:-0585-01-01:0#d	olay_d	sayi_kaybi	dusuk	Josephus'a (Api
 OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0620-04-19:0#d	olay_d	sayi_kaybi	dusuk	Hz. Muhammed'in eşi ve ilk destekçisi Hatice, nübüvvetin 10. yılında vefat etti; yaklaşık 	eksik: 10 | ח'דיג'ה, אשת הנביא מוחמד ותומכתו הראשונה, נפטרה בשנה העשירית לנבואה; כאשר איבד
 OLAYLAR_DUNYA_AVRUPA_MO:-0545-01-01:1#d	olay_d	sayi_kaybi	dusuk	300'er seçilmiş savaşçı çarpıştı; Sparta Thyreatis'i elde etti.	eksik: 300 | שלוש מאות לוחמים נבחרים מכל צד נלחמו; ספרטה השיגה את תירטיס.
 OLAYLAR_EK5:1559-05-30:0#d	olay_d	sayi_kaybi	dusuk	Taht mücadelesine giren Şehzade Bayezid yaklaşık 30.000 kişilik kuvvetiyle Konya önlerine 	eksik: 30000 | הנסיך בייזיד, שנכנס למאבק הכס, הגיע בכוח של כשלושים אלף איש מול קוניה והובס
-OLAYLAR_EK:1453-04-22:0#d	olay_d	sayi_kaybi	dusuk	Zincirle kapatılan Haliç'e giremeyen donanmadan yaklaşık 70 gemi, yağlı kızaklarla Galata 	eksik: 70 | כשבעים ספינות מהצי שלא יכל להיכנס לקרן הזהב הסגורה בשרשרת נגררו על מסלולים משו
+OLAYLAR_EK:1453-04-22:0#d	olay_d	sayi_kaybi	dusuk	Zincirle kapatılan Haliç'e giremeyen donanmadan yaklaşık 70 gemi, yağlı kızaklarla Galata 	eksik: 70 | כשבעים ספינות מהצי שלא יכול היה להיכנס לקרן הזהב הסגורה בשרשרת נגררו על מסלולי
 OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | הסופר האנדלוסי אבן ג'ובייר יצא מגרנדה בכוונת חג', והפליג מטריפה ומסאוטה באוניי
 OLAYLAR_GEZGINLER:1672-01-01:0#d	olay_d	sayi_kaybi	dusuk	Mekke ve Medine'de haccı tamamladı, ardından Mısır, Sudan ve Habeşistan'a yöneldi. Seyahat	eksik: 10 | השלים את החג' במכה ובמדינה ולאחר מכן פנה למצרים, לסודאן ולחבש. הכרך העשירי של 
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0640-09-19:0#d	olay_d	sayi_kaybi	dusuk	Jiaohe yolu başkomutanı Hou Junji Gaochang'ı (Turfan) ele geçirdi ve Tang burada Xizhou ey	eksik: 12 | מפקד דרך ג'יאוהה הואו ג'ונג'י כבש את גאוצ'אנג (טורפן), וטאנג הקימה בה את פרובי
