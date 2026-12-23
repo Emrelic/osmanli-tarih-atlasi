@@ -783,5 +783,145 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MANUELE I Comneno, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/manuele-i-comneno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1934. Treccani'de \"Mitilene\" olarak geçen Türk devleti Malatya (Danişmendliler) olmalı; karta alınmadı. Kayıt tahta geçişi 8 Nisan 1143.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mithridates-vi",
+  "baslik": "VI. Mithridates kimdir?",
+  "olay": [
+   "-0119-01-01|VI. Mithridates Eupator Pontus tahtına çıktı"
+  ],
+  "kisa": "VI. Mithridates, Pontus krallığını Karadeniz çevresine yayan ve Anadolu'da Roma'ya uzun süre direnen hükümdardır.",
+  "metin": "MÖ 120'de babası öldürülünce on iki yaşında, annesi ve kardeşiyle paylaştığı tahta çıktı; MÖ 112-111'de ikisini de saf dışı bırakıp tek hükümdar oldu. Generali Diophantos Kırım'da İskitleri yendi; Bosporos, Kolkhis ve Küçük Armenia'yı ele geçirdi. Anadolu'ya yayılması Roma ile çatışmaya yol açtı. Asya'daki fetihlerinin ardından oradaki İtalyanları, söylendiğine göre 80.000 kişiyi, öldürttü. Sulla onu Yunanistan'da yendi; MÖ 85'te Dardanos'ta barış yapıldı. Savaş yeniden başladı; Pompeius karşısında Anadolu'yu kaybedip Bosporos'a çekildi. Oğlu Pharnakes ayaklanınca MÖ 63'te kendini öldürdü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MITRIDATE VI Eupatore, re del Ponto\", yazar Mario Attilio Levi: https://www.treccani.it/enciclopedia/mitridate-vi-eupatore-re-del-ponto_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Levi 1934; madde ağırlıkla seçme bölümleriyle okundu. 80.000 sayısı kaynakta \"si dice\" kaydıyla. Güncel monografiler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mithridates-vi",
+  "baslik": "VI. Mithridates nasıl hatırlandı?",
+  "olay": [
+   "-0119-01-01|VI. Mithridates Eupator Pontus tahtına çıktı"
+  ],
+  "kisa": "Levi onu Helenizmin ve Doğu'nun Roma'ya karşı bağımsızlık çabasının temsilcisi sayar.",
+  "metin": "Mario Attilio Levi, Mithridates'i olağanüstü enerjili, kültürlü ve çok dil bilen bir adam olarak anlatır. Ona göre iki güç onu yönetiyordu: Büyük İskender örneğine hayranlık ve Roma'ya kin. Bu yüzden Helenizmin ayakta kalma ve Doğu'nun Roma egemenliğine karşı bağımsızlık yolundaki büyük çabasının başı ve simgesi olabildi. Aynı madde İtalyanlara yaptırdığı kanlı katliamı da anlatır. Ana eski kaynaklar Plutarkhos'un Sulla, Lucullus ve Pompeius yaşamöyküleri, Appianos ve Cicero'dur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MITRIDATE VI Eupatore, re del Ponto\", yazar Mario Attilio Levi: https://www.treccani.it/enciclopedia/mitridate-vi-eupatore-re-del-ponto_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Levi 1934; madde ağırlıkla seçme bölümleriyle okundu. 80.000 sayısı kaynakta \"si dice\" kaydıyla. Güncel monografiler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-caligula",
+  "baslik": "Caligula kimdir?",
+  "olay": [
+   "0040-01-01|Kral Ptolemaios Caligula'ca öldürüldü; Mauretania'nın bağımsızlığı sona erdi"
+  ],
+  "kisa": "Caligula, Tiberius'tan sonra MS 37-41 arasında hüküm süren ve suikastla öldürülen Roma imparatorudur.",
+  "metin": "Germanicus'un oğlu Gaius, 31 Ağustos 12'de Antium'da doğdu; çocukken Ren'deki askerler ona, küçük asker çizmesi caliga'dan Caligula adını taktı. Tiberius onu Tiberius Gemellus ile birlikte mirasçı bıraktı; Senato 37'de Gaius'u seçti. Başlangıçta af çıkardı, halka bağışlar yaptı; ardından Senato ile çatıştı, Gemellus'u ortadan kaldırttı, yeni vergiler koydu ve ihanet davalarını yeniden açtı. Yaşarken tanrı olarak tapınılmak istemesi Yahudiye'de ve İskenderiye'de ağır kargaşa doğurdu. Ren seferi ve Britanya tasarısı sonuç vermedi. 24 Ocak 41'de tribün Chaerea'nın da yer aldığı bir komploda öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1930), \"CALIGOLA\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/caligola_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Momigliano 1930. Suetonius ve Dio metinleri bu tur açılmadı. Ptolemaios olayı bu maddede geçmez; karta iddia olarak alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-caligula",
+  "baslik": "Caligula nasıl hatırlandı?",
+  "olay": [
+   "0040-01-01|Kral Ptolemaios Caligula'ca öldürüldü; Mauretania'nın bağımsızlığı sona erdi"
+  ],
+  "kisa": "Momigliano, senatoryal eski tarih yazımının ona kin beslediğini ve delilik açıklamasını kuşkulu bulduğunu yazar.",
+  "metin": "Arnaldo Momigliano'ya göre senatör sınıfından beslenen eski tarih yazımı Caligula'dan nefret eder; onun hızlı değişimini ancak 37 Ekim'indeki bir hastalığın onu çıldırttığını varsayarak açıklayabilmiştir. Momigliano ise hiç deli olmuş görünmediğini, siyasetinde bir tutarlılık bulunduğunu savunur: İmparatorluğu mutlak monarşiye çevirmeye çalışmış, ama bunun gerektirdiği dönüşümü kavrayamamıştır. Onu bir deliden çok, direnişle karşılaştıkça sertleşen deneyimsiz biri olarak değerlendirir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1930), \"CALIGOLA\", yazar Arnaldo Momigliano: https://www.treccani.it/enciclopedia/caligola_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Momigliano 1930. Suetonius ve Dio metinleri bu tur açılmadı. Ptolemaios olayı bu maddede geçmez; karta iddia olarak alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-caracalla",
+  "baslik": "Caracalla kimdir?",
+  "olay": [
+   "0217-04-08|Caracalla Harran yakınında suikastla öldürüldü; yerine Macrinus geçti"
+  ],
+  "kisa": "Caracalla, kardeşi Geta'yı öldürterek tek imparator olan ve yurttaşlığı imparatorluk halkına yayan Severus hanedanı hükümdarıdır.",
+  "metin": "Septimius Severus ile Julia Domna'nın oğlu olarak Lugdunum'da (Lyon) doğdu. 196'da Caesar, 198'de Augustus ilan edildi. Babası Şubat 211'de ölünce kardeşi Geta ile birlikte imparator oldu; 212'de onu annesinin kolları arasında öldürttü ve yandaşlarını yok etti. 212 tarihli Constitutio Antoniniana ile yurttaşlığı, o güne dek dışında kalan özgür imparatorluk halkına verdi. Roma'da büyük hamamlar yaptırdı. 213'te Alamanları yendi, 214'te Doğu'ya geçti; İskenderiye'de katliam yaptırdı, Osroene'yi ilhak etti. 8 Nisan 217'de Carrhae'ye giderken, Macrinus'un kışkırtmasıyla muhafızları tarafından öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1930), \"CARACALLA\", yazar Gaetano Mario Columba ve Valentino Capocci: https://www.treccani.it/enciclopedia/caracalla_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. ÇELİŞKİ: Treccani doğumu 4 Nisan 186 verir, kişi kaydı 188; karta doğum yılı yazılmadı, kayıt değiştirilmedi. Madde seçme bölümleriyle okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-caracalla",
+  "baslik": "Caracalla nasıl hatırlandı?",
+  "olay": [
+   "0217-04-08|Caracalla Harran yakınında suikastla öldürüldü; yerine Macrinus geçti"
+  ],
+  "kisa": "İtalyan ansiklopedisi senatörlerin ona duyduğu kini aktarır ve zamanla sertleşip kana susadığını yazar.",
+  "metin": "Treccani maddesine göre en ağır darbeyi yiyen senatörler Caracalla'dan nefret ediyor, ona çirkin ve yırtıcı bir gladyatörün adıyla Tarautas diyorlardı; silah tehdidi altında susmak zorundaydılar. Madde, çocukken iyi ve sevecen görünen Caracalla'nın sonradan sertleşip hırçınlaştığını, asık ve kana susamış biri olduğunu yazar. Askerlik yorgunluklarına dayanıklıydı; Büyük İskender'e sınırsız bir hayranlık duyar, duruşunu taklit etmeye çalışırdı. Buna karşılık 212 tarihli yurttaşlık fermanı, eyaletlilere doğru atılmış büyük bir adım sayılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1930), \"CARACALLA\", yazar Gaetano Mario Columba ve Valentino Capocci: https://www.treccani.it/enciclopedia/caracalla_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. ÇELİŞKİ: Treccani doğumu 4 Nisan 186 verir, kişi kaydı 188; karta doğum yılı yazılmadı, kayıt değiştirilmedi. Madde seçme bölümleriyle okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-iulianus",
+  "baslik": "Iulianus kimdir?",
+  "olay": [
+   "0363-06-26|Iulianus Samarra yakınlarında öldü; Sasani savaşı sona yaklaştı"
+  ],
+  "kisa": "Iulianus, Hristiyanlaşan Roma'da eski tanrıların kültünü yeniden canlandırmaya çalışan ve İran seferinde ölen imparatordur.",
+  "metin": "331 ortalarında Konstantinopolis'te doğdu. Konstantinos'un ölümünden sonraki hanedan kırımından ağabeyi Gallus'la sağ kurtuldu; yıllarca Kappadokia'da gözetim altında tutuldu. II. Constantius 6 Kasım 355'te onu Caesar yaptı; Galya'da Alamanları Strasbourg yakınında yendi. 360'ta askerler onu Paris'te Augustus ilan etti; Constantius 361'de ölünce tek imparator oldu. Maliyeyi ve posta düzenini ele aldı, din adamlarının ayrıcalıklarını kaldırdı, Hristiyanların klasik metinleri okutmasını engelleyen bir ferman çıkardı ve pagan ruhban örgütü kurmaya girişti. İran seferinde 26 Haziran 363'te bir mızrakla yaralanıp öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"GIULIANO l'Apostata, imperatore\", yazar Alberto Pincherle: https://www.treccani.it/enciclopedia/imperatore-giuliano-l-apostata_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pincherle 1933; uzun madde seçme bölümleriyle okundu. Strasbourg yılı kaynakta okunan bölümde açık değil, karta yıl yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-iulianus",
+  "baslik": "Iulianus nasıl hatırlandı?",
+  "olay": [
+   "0363-06-26|Iulianus Samarra yakınlarında öldü; Sasani savaşı sona yaklaştı"
+  ],
+  "kisa": "Pincherle onu hoşgörülü saymaz, gerçeklik duygusu zayıf bulur ve İran seferini Napoléon'un Rusya seferine benzetir.",
+  "metin": "Alberto Pincherle'ye göre Iulianus'un okul fermanı, onun hoşgörülü ya da tarafsız bir devlet istemediğini, kendi ilahiyatını öğretilmesini isteyen bir inancı olduğunu gösterir; kurmak istediği pagan ruhban düzeni de Hristiyan örneğini taklit ediyordu. Aynı yazar, gerçeklik duygusunun ne kadar zayıf olduğunu en çok son seferinin gösterdiğini yazar; bu sefer Napoléon'un Rusya seferine benzetilmiştir. İmparatorluğu yenilemeyi düşleyen hükümdar, sonradan Hadrianopolis'te ortaya çıkacak biçimde onun gücünü zayıflatmıştır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"GIULIANO l'Apostata, imperatore\", yazar Alberto Pincherle: https://www.treccani.it/enciclopedia/imperatore-giuliano-l-apostata_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pincherle 1933; uzun madde seçme bölümleriyle okundu. Strasbourg yılı kaynakta okunan bölümde açık değil, karta yıl yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-valens",
+  "baslik": "Valens kimdir?",
+  "olay": [
+   "0378-08-09|Adrianopolis Savaşı: Vizigotlar Roma ordusunu yendi, İmparator Valens öldü"
+  ],
+  "kisa": "Valens, kardeşi I. Valentinianus'un Doğu'yu verdiği ve 378'de Hadrianopolis bozgununda ölen Roma imparatorudur.",
+  "metin": "Flavius Valens 328 dolayında Pannonia'da doğdu. Kardeşi Valentinianus imparator olunca 28 Mart 364'te onu Augustus yaptı ve Doğu'yu verdi. 365'te Procopius ayaklandı; 366'da bastırıldı. Vergileri hafifletti, sınır yapıları onardı. 369'da Vizigot önderi Athanaric ile barış yaptı; ardından Armenia üzerinde Perslerle çatıştı ve sonunda ülkenin yarısını bırakmak zorunda kaldı. 376'da Hunların bastırdığı Gotlara Tuna'yı geçme izni verdi; görevlilerin kötü muamelesi savaşa yol açtı. 378'de Gratianus'u beklemeden saldırdı ve 9 Ağustos'ta yenilip öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"VALENTE imperatore\", yazar Alberto Gitti: https://www.treccani.it/enciclopedia/valente-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Gitti 1937.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-valens",
+  "baslik": "Valens nasıl hatırlandı?",
+  "olay": [
+   "0378-08-09|Adrianopolis Savaşı: Vizigotlar Roma ordusunu yendi, İmparator Valens öldü"
+  ],
+  "kisa": "Gitti onu iyi niyetli ama kültürsüz ve kardeşinden çok daha zayıf bir siyasetçi ve general sayar.",
+  "metin": "Alberto Gitti'ye göre Valens de kardeşi gibi kültürsüz ama iyi niyetliydi; karakteri zıtlıklarla doluydu, erdemlerinin yanında büyük kusurlar vardı. Siyasetçi ve general olarak kardeşinden çok aşağıydı. Buna karşılık halkın iyiliğine içten bağlıydı, sade ve tutumlu yaşardı ve dinde oldukça hoşgörülüydü; yine de kendi Arian anlayışı yolunda kilise birliğini başta sert yöntemlerle kurmaya çalıştı. Gitti, Hadrianopolis felaketini Cannae ile karşılaştırmanın haklı olduğunu söyler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"VALENTE imperatore\", yazar Alberto Gitti: https://www.treccani.it/enciclopedia/valente-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Gitti 1937.",
+  "yayin_adayi": true
  }
 ];
