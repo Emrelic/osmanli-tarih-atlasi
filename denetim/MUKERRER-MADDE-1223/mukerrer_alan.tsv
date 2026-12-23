@@ -1,0 +1,49 @@
+no	kimlik_a	kimlik_b	ayni_d	ayni_kaynak	ayni_yer_id	ayni_odak_yer	ayni_t	ayni_taraf	uzunluk_a	uzunluk_b	not
+2	m-000345	m-000346	0	0	0	0	1	0	1346	3116	Merneptah zaferi = Merneptah Steli
+3	m-000409	m-000408	0	0	0	0	1	0	1462	553	Kartaca kuruluşu
+5	m-000536	m-000534	0	0	0	0	1	0	1735	530	Kudüs 586 yıkımı
+7	m-000572	m-000573	0	0	0	0	1	0	689	1012	Kambises Mısır fethi
+15	m-000692	m-000691	0	0	0	0	1	1	1674	1431	İskender Babil'e girdi
+19	m-000724	m-000723	0	1	1	0	1	1	1032	1429	IV. Aleksandros'un ölümü
+22	m-000753	m-000752	0	0	1	0	1	0	827	752	Tarquinia federe
+25	m-000824	m-000823	0	0	1	0	1	0	765	671	Akragas
+29	m-000886	m-000889	0	0	0	0	1	0	1409	967	Likya-Karya Rodos'tan alındı
+43	m-001815	m-001813	0	0	1	1	1	0	1080	851	Spoleto Dukalığı
+49	m-002711	m-002716	0	0	1	1	0	1	452	860	Kayrevan zaptı
+55	m-002951	m-002952	0	0	0	0	0	1	1066	562	Mazara
+57	m-002961	m-002965	0	0	1	1	0	1	755	450	Palermo teslimi
+59	m-003217	m-003216	0	0	1	0	1	0	1078	897	Ivrea Markası
+62	m-003487	m-003486	0	0	0	1	1	0	714	1091	İbn Fadlân İdil Bulgar
+64	m-003705	m-003704	0	0	1	1	1	0	1067	1237	Fuzhou→Wuyue 947 (ÇELİŞKİ: önceki sahip Weiwu mu Güney Tang mı)
+67	m-004275	m-004273	0	0	0	0	1	0	1220	924	Airlangga taç giyme
+69	m-004394	m-004395	0	0	1	1	1	1	579	829	Qingtang/Xining
+73	m-004869	m-004871	0	0	1	0	0	0	420	1129	Halep 1080 (gün farkı 105: şehir/iç kale)
+74	m-004917	m-004921	0	0	1	1	0	0	742	920	Dilmaçoğulları (gün farkı 118: ÇELİŞKİ adayı)
+75	m-005040	m-005039	0	0	1	0	1	0	1037	937	Asti Komünü
+76	m-005087	m-005086	0	0	1	0	1	0	1073	734	Cremona Komünü
+77	m-005190	m-005189	0	0	1	1	1	0	759	1093	Xining 1104
+79	m-005387	m-005389	0	0	1	1	0	1	1285	2156	Malatya 1124 (gün farkı 180: ÇELİŞKİ)
+80	m-005390	m-005389	0	0	1	1	1	1	1225	2156	Malatya 1124 teslimi
+85	m-039410	m-006146	0	0	0	1	1	1	539	1025	Kirman Selçuklu sonu
+91	m-006927	m-006856	0	0	1	1	1	0	787	1658	Moğol Gürcistan 1236
+95	m-007718	m-007719	0	0	0	0	1	0	534	1095	Evfât kuruluşu
+97	m-009271	m-009272	0	0	1	1	1	1	1356	2769	Çamurlu / birlik
+98	m-009289	m-009292	0	0	1	0	1	0	1303	935	Evfât sonu
+101	m-010691	m-010692	0	0	1	1	1	1	1647	1246	Cortés 1519 iki anlatı (gezgin görünümü)
+105	m-010766	m-010767	0	0	1	1	1	0	873	975	Bregenz 1523
+107	m-011246	m-011247	0	0	0	1	1	1	606	741	Seydi Ali Reis yola çıkış
+108	m-011563	m-011564	0	0	1	1	1	1	1235	1518	Muromachi sonu 1573
+114	m-012651	m-012652	0	0	0	0	0	1	778	1375	Evliya / Uyvar seferi 1663 (görünüm)
+116	m-013312	m-013311	0	0	0	1	1	1	725	956	Yirmisekiz Çelebi
+117	m-013586	m-013590	0	0	1	1	1	0	889	1358	Dir'iye 1744
+122	m-014096	m-014097	0	0	1	1	1	1	887	748	III. Selim cülûsu (şemsiye madde ile)
+132	m-016116	m-016117	0	1	1	1	1	1	966	1623	93 Harbi başlangıcı
+133	m-016253	m-016254	0	0	0	1	1	0	829	990	Tel el-Kebîr = Mısır işgali günü
+154	m-017502	m-017503	0	0	1	1	1	1	921	974	Misis 1919
+156	m-017543	m-017544	0	0	1	1	1	1	827	2269	TBMM açılışı
+160	m-017615	m-017614	0	0	0	0	1	0	1041	925	Tartu Barışı Petsamo
+169	m-039248	m-018061	0	0	1	1	1	0	1275	815	Danzig ilhakı
+170	m-018187	m-018188	0	0	1	1	0	1	1254	1102	Çernovitz 1941 (4 gün)
+171	m-039284	m-018471	0	0	1	1	1	0	1241	1331	Berlin Bildirisi 1945
+174	m-018524	m-018523	0	0	0	0	1	0	1229	796	Kuzey Borneo Taç Kolonisi
+175	m-018868	m-018869	0	0	1	1	0	0	1725	1769	Herzeg-Bosna sonu (17 gün)
