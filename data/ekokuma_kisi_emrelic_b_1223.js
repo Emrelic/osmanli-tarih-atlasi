@@ -1,5 +1,6 @@
 // KİŞİ KARTLARI (EMRELIC-B, 23.12.2026): İran, Mezopotamya, eski Mısır hükümdarları — ilk parti.
 // Her hükümdar: "kimdir" + "nasıl hatırlandı". Yalnız açılıp okunan akademik kaynak; index.html'e henüz bağlı değil.
+// İkinci parti: II. Nebukadnezar, I. Hüsrev, Gazan, Ağa Muhammed, Uzun Hasan, Gazneli Mahmud, Kerim Han, I. Tahmasb.
 window.EKOKUMA_KISI_EMRELIC_B_1223 = [
  {
   "tur": "kimdir",
@@ -167,6 +168,192 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kesinlik": "tartismali",
   "kaynak": "Rudi Matthee, 'The wrath of God or national hero? Nader Shah in European and Iranian historiography', JRAS (2023), doi:10.1017/S1356186322000694",
   "ic_not": "Hanway, vakanüvisler ve Abbas İkbal hükümleri Matthee'nin aktarımıdır; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nebukadnezar-2",
+  "baslik": "II. Nebukadnezar kimdir?",
+  "olay": [
+   "-0604-09-07|II. Nebukadnezzar tahta çıktı (MÖ 605-562)"
+  ],
+  "kisa": "Babası Nabopolassar'ın yerine geçip Babil'i eski görkemine kavuşturan Yeni Babil kralı.",
+  "metin": "II. Nebukadnezar, Yeni Babil hanedanını kuran Nabopolassar'ın oğlu ve doğrudan ardılıdır. MÖ 605'te tahta çıktığında deneyimli bir komutandı; babasının adına seferler yönetmiş, Karkamış'taki Mısır garnizonuna yürümüştü. Babil Kroniği'ne göre babası ölünce Suriye seferine kısa bir ara verip tahtı aldı, sonra sefere döndü. 597'de Kudüs'ü aldı, kral Yehoyakin'i sürgün edip yerine Sedekiya'yı koydu; Sedekiya başkaldırınca 587'de şehir yıkıldı, tapınak ve saraylar yakıldı. Babil'de tapınakları ve zigguratı onardı, sarayı büyüttü; Kiş ile Kar-Nergal ve Sippar ile Opis arasında savunma duvarları yaptırdı. Berlin'deki İştar Kapısı onun Babil'inden gelir. MÖ 562'ye kadar hüküm sürdü; yerine oğlu Amel-Marduk geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Alexa Bartelmus, 'Nebuchadnezzar II (604-562 BC)', RIBo, Babylon 7 (The RIBo Project, 2024), https://oracc.museum.upenn.edu/ribo/babylon7/Rulers/NebuchadnezzarII/index.html",
+  "ic_not": "Sayfa özetlenerek okundu. Ölüm günü ve sebebi sayfada yok. Kaynak saltanatı 604-562 verir, tahta çıkışı 605 der; atlas maddesiyle uyumlu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nebukadnezar-2",
+  "baslik": "II. Nebukadnezar nasıl hatırlandı?",
+  "olay": [
+   "-0604-09-07|II. Nebukadnezzar tahta çıktı (MÖ 605-562)"
+  ],
+  "kisa": "Sevilen ve hayranlık duyulan mı, korkulan ve nefret edilen mi: cevap anlatana göre değişir.",
+  "metin": "RIBo'da Alexa Bartelmus'a göre II. Nebukadnezar hakkındaki hükümler karışıktır: kimi ona hayran oldu ve sevdi, kimi ondan korktu ve nefret etti. Kudüs'ü yıkan kral olmasına rağmen Kitab-ı Mukaddes onu bütünüyle olumsuz çizmez; Daniel kitabının 4. bölümü deliliğini ve iyileşmesini anlatır ve hikâye mutlu sonla biter. İslâm dönemi yazarları daha eleştireldir: İbn Rüste ona 'kâfir' der; Bîrûnî, Kudüslülerin şehirlerini yıkan herkese 'Nebukadnezar' dediklerini aktarır. Modern çağdaki ününü başarılarının edebiyat ve sanatta işlenmesi besledi. Saddam Hüseyin onun sarayını yeniden inşa ettirip yanına kendi sarayını yaptırdı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Alexa Bartelmus, 'Nebuchadnezzar II (604-562 BC)', RIBo, Babylon 7 (The RIBo Project, 2024), https://oracc.museum.upenn.edu/ribo/babylon7/Rulers/NebuchadnezzarII/index.html",
+  "ic_not": "Kitab-ı Mukaddes, İbn Rüste ve Bîrûnî atıfları Bartelmus'un aktarımıdır; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-husrev-1",
+  "baslik": "I. Hüsrev (Enûşirvân) kimdir?",
+  "olay": [
+   "0531-01-01|I. Hüsrev (Enûşirvân) babası Kubâd'ın yerine tahta çıktı",
+   "0579-01-01|I. Hüsrev Enûşirvân öldü; IV. Hürmüz tahta çıktı"
+  ],
+  "kisa": "Vergi ve ordu düzenini yenileyen, Doğu Roma ile uzun savaşlar yapan Sâsânî şahı (531-579).",
+  "metin": "I. Hüsrev 531'de babası Kavad'ın yerine geçti; Mazdekîler kardeşi Kâvus'u desteklemiş, Zerdüştî rahipler ise ondan yana olmuştu. Devleti uzun süredir sarsan Mazdekî hareketine son verdi. Kapsamlı vergi reformları yaptı; tek komutana bağlı orduyu dört ayrı spahbedin yönettiği bir düzene çevirdi. 532'de Doğu Roma ile 'Ebedî Barış' imzaladı, ama savaş yeniden başladı: 540'ta Antakya'yı alıp yağmaladı ve halkını başkent Ktesifon çevresinde kurulan yeni bir şehre sürdü. Sonraki yıllarda Ermeniye, Mezopotamya ve Anadolu'da savaşlar sürdü, Dara alındı. Yemen de onun döneminde Sâsânî topraklarına katıldı. Siyaset ve felsefeyle ilgilendi, bilginleri korudu. 579'da saltanatı sona erdi.",
+  "kesinlik": "kesin",
+  "kaynak": "Muhammet Yücel, 'I. Hüsrev'in Hükümdarlığı ve Bir Kurgu Olarak “Anušag-Ruwān Adaleti”nin İcadı', Cedrus VIII (2020), 593-612, doi:10.13113/CEDRUS.202030",
+  "ic_not": "Makalenin giriş, reform, savaş ve sonuç bölümleri okundu. Yücel saltanatı 531-579 verir; gün yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-husrev-1",
+  "baslik": "I. Hüsrev nasıl hatırlandı?",
+  "olay": [
+   "0531-01-01|I. Hüsrev (Enûşirvân) babası Kubâd'ın yerine tahta çıktı",
+   "0579-01-01|I. Hüsrev Enûşirvân öldü; IV. Hürmüz tahta çıktı"
+  ],
+  "kisa": "İran ve İslâm geleneğinde 'Nûşirevân-ı Âdil'; savaştığı topraklardaki Hristiyan kaynaklarda 'yeni Nebukadnezar'.",
+  "metin": "Zerdüştî ve İslâmî kaynaklarda I. Hüsrev adil, bilge, 'ölümsüz ruhlu' hükümdarın örneğidir; Sâsânîlerden sonraki Müslüman yöneticiler için de model oldu. Roma, Ermeni ve Süryani kaynakları ise onun askerî yeteneğini ve bilgisini takdir edebilse de adaletini kabul etmez: ele geçirilen şehirlerde yıkım, yağma ve sürgün anlatırlar; bir Hristiyan metni onu 'yeni Nebukadnezar' diye anar. Muhammet Yücel'e göre 'Anûşirvân adaleti' Zerdüştî ve İslâmî tarih yazımının siyasî kaygılarla bilinçli olarak ürettiği bir kurgudur; hakkındaki pek çok hikâyede gerçek kişilik ile kurmaca kişiliği ayırmak güçtür. Yücel yine de onun bilge ve iyi bir düzen kurucusu olduğunu, yalnızca altın düşkünü ya da kana doymaz biri diye de çizilemeyeceğini yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Muhammet Yücel, 'I. Hüsrev'in Hükümdarlığı ve Bir Kurgu Olarak “Anušag-Ruwān Adaleti”nin İcadı', Cedrus VIII (2020), 593-612, doi:10.13113/CEDRUS.202030",
+  "ic_not": "Birincil kaynak atıfları Yücel'in aktarımıdır; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-gazan-han",
+  "baslik": "Gazan Han kimdir?",
+  "olay": [
+   "1295-06-19|Gazan Han İslâm'ı kabul etti"
+  ],
+  "kisa": "1295-1304 arasında hüküm süren, Müslüman olan ve yönetimi Reşîdüddin ile yeniden kuran İlhanlı hükümdarı.",
+  "metin": "Gazan, Argun'un oğludur; babası Abaka adına doğuyu yönetirken Mazenderan'da doğdu, sonra Emîr Nevrûz'la birlikte doğu eyaletlerine vali oldu. Argun'un 1291'de ölümünden sonra doğuda merkezle yarışan bir saray kurdu; Baydu yakalanıp öldürülünce 1295'te iktidarı aldı. İslâm'ı kabul etti. İlk yılı karışıklık ve hizip kavgasıyla geçti; rakip gördüğü şehzadeler ve emîrler ortadan kaldırıldı. Güçlü Nevrûz 1297'de gözden düşünce Gazan bağımsız bir hükümdar olarak öne çıktı. 1298'de yönetimin başına Sa'düddin Sâvecî ile Reşîdüddin'i getirdi; bu dönem Moğol İran'ının en hareketli yönetim dönemi oldu. Suriye'ye yaptığı seferler kalıcı sonuç vermedi. 1304'te öldü, yerine Olcaytu geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Stefan T. Kamola, Rashīd al-Dīn and the Making of History in Mongol Iran (doktora tezi, University of Washington, 2013), https://digital.lib.washington.edu/researchworks/bitstreams/733d1449-4a2c-4f20-aff0-6868a996da35/download",
+  "ic_not": "Tezin ilgili bölümleri okundu, tamamı okunmadı. 'Suriye seferleri kalıcı sonuç vermedi' ifadesi tezdeki 1300-1301 kışı başarısız istila kaydına dayanır. Ölüm günü ve sebebi okunan bölümde yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-gazan-han",
+  "baslik": "Gazan Han nasıl hatırlandı?",
+  "olay": [
+   "1295-06-19|Gazan Han İslâm'ı kabul etti"
+  ],
+  "kisa": "Veziri Reşîdüddin'in tarihinde ideal ve kutlu hükümdar; modern araştırma bu portrenin nasıl kurulduğunu inceler.",
+  "metin": "Gazan'ın hatırasını en çok veziri Reşîdüddin'in Târîh-i Mübârek-i Gâzânî'si biçimlendirdi. Eser hükümdarını iffetli, güzel konuşan, sebatlı, dürüst, cömert ve dindar gösterir; ıslahat programını da dönemin Kübrevî tasavvuf ve siyaset ahlâkındaki ideal hükümdar ölçüsüne oturtur. Ölümünde İran şehirlerinde minarelerin çul örtülerle sarıldığını, yaşlı genç herkesin yas tuttuğunu anlatır. Stefan Kamola'ya göre Reşîdüddin, hamilerinin Cengiz soyuna dayanan Moğol geleneğini de içeren bir 'kutlu hükümdarlık' modelini temsil ettiği bir İlhanlı tarihi anlatısını kalıcılaştırmıştır. Yani bu parlak portre, hükümdarın hizmetindeki bir tarihçinin eseridir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Stefan T. Kamola, Rashīd al-Dīn and the Making of History in Mongol Iran (doktora tezi, University of Washington, 2013), https://digital.lib.washington.edu/researchworks/bitstreams/733d1449-4a2c-4f20-aff0-6868a996da35/download",
+  "ic_not": "Reşîdüddin alıntıları Kamola'nın aktarımıdır; özgün metin okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-aga-muhammed-han",
+  "baslik": "Ağa Muhammed Han kimdir?",
+  "olay": [
+   "1797-06-17|Ağa Muhammed Han suikastla öldürüldü"
+  ],
+  "kisa": "Zend hanedanına son verip İran'da siyasî birliği yeniden kuran Kaçar Devleti'nin kurucusu.",
+  "metin": "Ağa Muhammed Han 26 Ekim 1741'de, Esterâbâd Kaçarlarının beylerinden Muhammed Hasan Han'ın en büyük oğlu olarak doğdu. Babası Kerim Han Zend ile iktidar mücadelesinde 1759'da öldürülünce Şîraz'a rehin götürüldü. Mart 1779'da Kerim Han ölünce kaçıp Tahran bölgesine geldi; önce kardeşleriyle, sonra Zend hanedanı üyeleriyle savaştı ve 1794'te Zend iktidarına son verdi. 1790'da Güney Azerbaycan'ı Aras'a kadar denetimine aldı. Safevîler zamanındaki sınırlara ulaşmak isteyerek Güney Kafkasya'ya yürüdü; 1795'te Gürcü kralı II. İrakli'yi yenip Tiflis'e girdi. İkinci Kafkasya seferinde Şuşa'yı aldıktan üç gün sonra, 17 Haziran 1797'de, idama mahkûm ettiği üç hizmetçisinin suikastıyla ordugâhında öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Abdurrahman Ateş, 'Ağa Muhammed Han'ın Kafkasya Seferleri ve Osmanlı-İran İlişkileri (1795-1797)', Karadeniz İncelemeleri Dergisi 16 (2014), 39-, https://dergipark.org.tr/tr/download/article-file/106441",
+  "ic_not": "Makalenin giriş, sefer ve sonuç bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-aga-muhammed-han",
+  "baslik": "Ağa Muhammed Han nasıl hatırlandı?",
+  "olay": [
+   "1797-06-17|Ağa Muhammed Han suikastla öldürüldü"
+  ],
+  "kisa": "Bir yanda birliği kuran hükümdar, öte yanda Tiflis'in yağmacısı.",
+  "metin": "Abdurrahman Ateş'in değerlendirmesinde Ağa Muhammed Han, 1779'dan itibaren iktidar kavgalarına sahne olan İran'da siyasî birliği yeniden kuran hükümdardır; Kafkasya siyasetinin amacı da Safevî sınırlarına dönmek ve Rus ilerleyişini durdurmaktı. Aynı çalışma öteki yüzü de kaydeder: 1795'te Tiflis'e direniş görmeden giren Kaçar kuvvetleri şehri ağır biçimde yağmaladı, çok sayıda insan öldü, binlerce kadın, erkek ve çocuk esir alındı. Ateş'e göre Kafkasya seferleri Aras'ın kuzeyinde kalıcı bir Kaçar egemenliği de sağlayamadı; sonraki dönemde bölgede Rus nüfuzu arttı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Abdurrahman Ateş, 'Ağa Muhammed Han'ın Kafkasya Seferleri ve Osmanlı-İran İlişkileri (1795-1797)', Karadeniz İncelemeleri Dergisi 16 (2014), 39-, https://dergipark.org.tr/tr/download/article-file/106441",
+  "ic_not": "Gürcü ve İran tarih yazımındaki hatırası bu çalışmada okunmadı; kart tek modern araştırmanın değerlendirmesidir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-uzun-hasan",
+  "baslik": "Uzun Hasan nasıl hatırlandı?",
+  "olay": [
+   "1478-01-06|Uzun Hasan öldü, Akkoyunlu parçalanmaya başladı"
+  ],
+  "kisa": "Kitabelerinde 'adil imam'; modern araştırmada Türkmen hâkimiyetinin zirvesi.",
+  "metin": "Uzun Hasan kendi döneminde büyük unvanlarla sunuldu: kitabelerde 'adil imam', 'İslâm'ın padişahı', 'Allah'ın yeryüzündeki gölgesi' diye anıldı; İran'a hâkim olunca Kisrâların halefi olarak da gösterildi. Bunlar iktidarın kendi dilidir. Emin Kırkıl onu iri yapılı, uzun boylu, neşeli yaradılışlı, en belirgin yanı askerliği olan bir hükümdar olarak anlatır; sarayında bilgin ve sanatçıları topladığını, ulema meclislerine katıldığını yazar. Kırkıl'a göre zaferlere alışmış bu hükümdar Otlukbeli yenilgisinden sonra âdeta kabuğuna çekildi. Yine de Ortadoğu'da Türkmen hâkimiyetinin zirvesini temsil eder; Sünnî ve Şiî çevreleri uzlaştırma çabası ise ömrüyle sınırlı kaldı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Emin Kırkıl, 'Çağının Meşrûiyet Kavramları Işığında Akkoyunlu Hükümdarı Uzun Hasan', Akademik Tarih ve Düşünce Dergisi 1/1 (2013), 37-, https://dergipark.org.tr/tr/download/article-file/445202",
+  "ic_not": "Kitabe metinleri Kırkıl'ın aktarımıdır. Venedik elçilerinin ve Osmanlı kroniklerinin tasviri okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-gazneli-mahmud",
+  "baslik": "Gazneli Mahmud nasıl hatırlandı?",
+  "olay": [
+   "0998-01-01|Mahmud, kardeşi İsmâil'i yenip Gazneli tahtına çıktı"
+  ],
+  "kisa": "Şairlerin dünya hükümdarı, savaş kitaplarının örnek komutanı.",
+  "metin": "Gazneli Mahmud'un adı övgü edebiyatında cihan hükümdarı olarak yaşadı. Avfî'nin aktardığı bir şiir Kayser'i onun sakisi, Hint hükümdarı Çaypal'i muhafızı, Çin imparatorunu perdecisi sayar; Acem'de adalet gösterdiğini söyler. Askerlik üzerine yazan Fahr-i Müdebbir, ordu sevkinde, akıllılıkta, yiğitlikte ve işi vaktinde yapmada Sultan Mahmud gibi olunmasını öğütler. Kaynaklar onu İslâm dünyasında sultan unvanını kullanan ilk hükümdar olarak da anar. Arslan Durdu gibi modern araştırmacılar idarecilik ve teşkilatçılığını, ardında sağlam temelli bir devlet bırakmasını vurgular. Bu anlatılar övgü ağırlıklıdır; seferlerinin Hindistan'da bıraktığı hatıra ayrı bir tartışmadır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Arslan Durdu, 'Gazneli Mahmud'un Askerî Kişiliği', SDÜ İnsan ve Toplum Bilimleri Dergisi 62 (2024), 401-416, doi:10.35237/suitder.1544372",
+  "ic_not": "Avfî, Fahr-i Müdebbir ve unvan kayıtları Durdu'nun aktarımıdır. Yergi ve Hint tarih yazımı bu makalede okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-kerim-han",
+  "baslik": "Kerim Han Zend nasıl hatırlandı?",
+  "olay": [
+   "1779-03-01|Kerim Han öldü — Zend hânedanında taht kavgaları başladı"
+  ],
+  "kisa": "Şah unvanını almayan, kaostan düzen çıkaran 'halkın vekili'.",
+  "metin": "Kerim Han, şah soyundan gelmediği için kendisine hiç şah demedi, 'Vekîlü'r-reâyâ' unvanını kullandı. Modern araştırmacı Cafer Açar onu, Safevî ve Afşar sonrasının karışıklığında merkezî yönetimi yeniden kuran ve ülkenin toplumsal-iktisadî durumunu düzelten, İran tarihinin en önemli aktörlerinden biri sayar. Zend dönemi kronikleri de ondan yana konuşur: rakibinin oğlu Ağa Muhammed'i büyük bir sevgiyle karşılayıp 'oğlum' dediğini yazarlar; Osmanlılarla savaşın sorumluluğunu Bağdat valisi Ömer Paşa'ya yüklerler. Açar bu savaşta Kerim Han'ın yayılmacı siyasetinin de payı olduğunu, bunun göz ardı edilmemesi gerektiğini belirtir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Cafer Açar, 'Nadir Şah Afşar'ın Ölümünden Sonra İran'da İktidar Savaşları ve Kerim Han Zend'in İktidar Yürüyüşü (1747-1763)', https://dergipark.org.tr/en/download/article-file/3645251 (sonuç); C. Açar, 'İran Kaynaklarına Göre Kerim Han Zend-Osmanlı Mücadelesi (1774-1779)', Mukaddime 15/1 (2024), 165-188 (özet)",
+  "ic_not": "Kronik aktarımları (Gaffarî, Sârevî) Açar üzerindendir; özgün metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-tahmasb-1",
+  "baslik": "Şah I. Tahmasb kimdir?",
+  "olay": [
+   "1524-05-23|Şah İsmail öldü, I. Tahmasb tahta çıktı",
+   "1576-05-14|I. Tahmasb öldü — veraset krizi başladı"
+  ],
+  "kisa": "Elli iki yıl hüküm süren ikinci Safevî şahı; Kazvin'i başkent yaptı.",
+  "metin": "I. Tahmasb, babası Şah İsmail'in 1524'teki ölümü üzerine Safevî tahtına çıktı ve 1576'daki ölümüne kadar elli iki yıl hüküm sürdü. İlk yıllarında güç Kızılbaş emîrlerindeydi; Tahmasb onların arasındaki çatışmaları kullanarak otoritesini artırmaya çalıştı ve bir süre Kızılbaş hâkimiyetine son verdi. Başkenti Kazvin'e taşıdı. 1555'te Osmanlılarla Amasya Antlaşması'nı imzaladı. Saltanatının son yirmi yılında başkentte ve ülkede Şiîleştirme siyasetini yoğunlaştırdı; On İki İmam Şiîliğinin yerleşmesine büyük katkı yaptı. Ölümünden sonra Kızılbaş kabileleri şehzadeler üzerinden yeniden iktidar kavgasına girdi ve tahta II. İsmail çıktı.",
+  "kesinlik": "kesin",
+  "kaynak": "Rosemary Stanfield-Johnson, 'Safevi İran'ında Sünnilerin Mücadelesi: Şah I. Tahmasb Döneminde Sünni Karşıtı Faaliyetler', çev. F. Mazlumi, GTTAD (2024), 549-556, doi:10.53718/gttad.1565595; İ. Baharlu, GAUN JSS 21/3 (2022), 1720-1732; M. Dağlar, Türk Tarihi Araştırmaları Dergisi 3/1 (2018)",
+  "ic_not": "Üç makalenin ilgili bölümleri okundu, tamamı değil. Doğum günü okunan bölümlerde geçmediği için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-tahmasb-1",
+  "baslik": "Şah I. Tahmasb nasıl hatırlandı?",
+  "olay": [
+   "1524-05-23|Şah İsmail öldü, I. Tahmasb tahta çıktı",
+   "1576-05-14|I. Tahmasb öldü — veraset krizi başladı"
+  ],
+  "kisa": "Kendi gözünde tövbekâr bir Şiî hükümdar; Sünnî muhalifinin gözünde baskı düzeni kuran şah.",
+  "metin": "Tahmasb hayatındaki dinî dönüm noktasını 'samimi bir tövbe' diye adlandırdı; sonraki yıllarında Şiîliği yaymaya daha güçlü biçimde yöneldi. Bu siyasetin öteki yüzünü Sünnî yazar Şerîfî'nin sert polemiği Nevâkıd yansıtır: halk arasında yüksek sesle lanet okutmak için görevlendirilen, şahın casusu saydığı Teberrâîleri Sünnî topluluğa karşı kullanılan bir araç olarak anlatır. Rosemary Stanfield-Johnson bu eseri dikkatle okunması gereken, taraflı ama yararlı bir tanıklık sayar; yine de ona göre anlatı, Kazvin'deki Sünnî topluluğun Tahmasb'ın siyaset yaparken hesaba kattığı kesimlerden biri olduğunu düşündürür.",
+  "kesinlik": "tartismali",
+  "kaynak": "Rosemary Stanfield-Johnson, 'Safevi İran'ında Sünnilerin Mücadelesi: Şah I. Tahmasb Döneminde Sünni Karşıtı Faaliyetler', çev. F. Mazlumi, GTTAD (2024), 549-556, doi:10.53718/gttad.1565595",
+  "ic_not": "Şerîfî'nin metni Stanfield-Johnson'ın aktarımıdır (makale çeviridir); özgün yazma okunmadı.",
   "yayin_adayi": true
  }
 ];
