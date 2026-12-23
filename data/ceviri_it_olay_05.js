@@ -1,6 +1,7 @@
 /* ÇEVİRİ it · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("it","olay",{
+"OLAYLAR_GEZGINLER:1885-06-11:0":{"b": ["Perm' – Ekaterinburg – Tjumen' (Kennan, ingresso in Siberia dagli Urali)", "51073c4e"], "d": ["Itinerario: Perm' → Ekaterinburg → Tjumen'. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "b54cc767"]},
 "OLAYLAR_GEZGINLER:1885-06-30:0":{"b": ["Tjumen' – Išim – Omsk – Pavlodar – Semipalatinsk (Kennan, via postale)", "38cf5734"], "d": ["Itinerario: Tjumen' → Išim → Omsk → Pavlodar → Semipalatinsk. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "6e173245"]},
 "OLAYLAR_GEZGINLER:1885-08-28:0":{"b": ["Tomsk – Ačinsk – Krasnojarsk (Kennan, Grande Via Siberiana)", "11af8d7b"], "d": ["Itinerario: Tomsk → Ačinsk → Krasnojarsk. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "2dbebae4"]},
 "OLAYLAR_GEZGINLER:1885-09-24:0":{"b": ["Irkutsk – Listvjanka (Bajkal) – Selenginsk – Verchneudinsk – Čita (Kennan)", "c0a18681"], "d": ["Itinerario: Irkutsk → Listvjanka → Selenginsk → Verchneudinsk → Čita. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "498cf501"]},

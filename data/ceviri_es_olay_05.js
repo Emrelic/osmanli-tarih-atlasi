@@ -1,6 +1,7 @@
 /* ÇEVİRİ es · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("es","olay",{
+"OLAYLAR_GEZGINLER:1564-11-21:0":{"b": ["Legazpi: Barra de Navidad – Guam – Cebú (1564-65)", "ecc26ee7"], "d": ["Itinerario: Barra de Navidad → Guam → Cebú. Todo el viaje se muestra en el mapa como una línea de viaje.", "1ad349b5"]},
 "OLAYLAR_GEZGINLER:1571-05-01:0":{"b": ["Legazpi: Cebú – Panay – Mindoro – Manila (1569-71)", "2753abd5"], "d": ["Itinerario: Cebú → Panay (Iloílo) → Manila. Todo el viaje se muestra en el mapa como una línea de viaje.", "61912291"]},
 "OLAYLAR_GEZGINLER:1577-11-15:0":{"b": ["Drake parte de Plymouth con cinco naves", "20a67965"], "d": ["Con la aprobación secreta de la reina Isabel I, Francis Drake salió de Plymouth con una flota al mando del Pelican (más tarde Golden Hind); el objetivo era asaltar las colonias españolas en el Pacífico.", "960f2fb7"]},
 "OLAYLAR_GEZGINLER:1578-08-20:0":{"b": ["Drake entra en el estrecho de Magallanes", "413ab3f8"], "d": ["La flota, tras el proceso a Doughty en San Julián, llegó a la entrada del estrecho el 20 de agosto de 1578; el 6 de septiembre salió al Pacífico y en la tormenta se dispersaron las demás naves de la flota.", "25d2e3df"]},

@@ -1,6 +1,7 @@
 /* ÇEVİRİ ku · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ku","olay",{
+"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1016-06-10:0":{"b": ["Wanûdîn serxwebûna xwe îlan kir û belavî Melviye û Sufrûyê bû; Sicilmase bû mîrektiya Maxrawe ya herî bihêz (407, 1016).", "b3c9698a"], "d": ["Wanûdîn serxwebûna xwe îlan kir û belavî Melviye û Sufrûyê bû; Sicilmase bû mîrektiya Maxrawe ya herî bihêz (407, 1016).", "b3c9698a"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1017-01-01:0":{"b": ["Xulam Nefîs mîrê dawîn ê Ziyadî Îbrahîm b. Ebdullah kuşt û text bi dest xist", "8d79ff8c"], "d": ["Xulam Nefîs mîrê dawîn ê Ziyadî Îbrahîm b. Ebdullah kuşt û text bi dest xist", "8d79ff8c"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1022-02-06:0":{"b": ["Necah li Zebîdê derket ser text, dewleta Necahî hat avakirin", "14ada622"], "d": ["Necah li Zebîdê derket ser text, dewleta Necahî hat avakirin", "14ada622"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1029-01-01:0":{"b": ["Menûçîhr dimire (420/1029); xanedan bi dayîna 500.000 dînarî li ser pêyan hatibû girtin.", "ee082550"], "d": ["Menûçîhr dimire (420/1029); xanedan bi dayîna 500.000 dînarî li ser pêyan hatibû girtin.", "ee082550"]},

@@ -1,6 +1,7 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_ORTACAG_IRAN_TURAN:0972-01-01:0":{"b": ["Po siedmioletnich wyprawach Mansura ibn Nuha Saffarydzki Chalaf zgodził się na odczytywanie chutby w imieniu Samanidów", "e775fa23"], "d": ["Gdy Chalaf as-Saffar nie przesyłał podatków, emir Samanidów Mansur I prowadził przeciw Saffarydom siedmioletnie wyprawy; w końcu Chalaf zgodził się na odczytywanie chutby w imieniu Samanidów (361/972).", "a9d9ee8a"]},
 "OLAYLAR_ORTACAG_IRAN_TURAN:0977-01-01:0":{"b": ["Böri Tegin został usunięty; Sebük Tegin został władcą Ghazny, a państwo Ghaznawidów przekształciło się w dynastię dziedziczoną z ojca na syna", "4fc1c3e9"], "d": ["Böri Tegina, usuniętego przez tureckich dowódców z powodu niekompetencji, zastąpił Sebük Tegin, któremu ufał Alp Tegin (366/977); uchodzi za prawdziwego założyciela niezależnego państwa Ghaznawidów.", "bb8fc332"]},
 "OLAYLAR_ORTACAG_IRAN_TURAN:0983-01-01:0":{"b": ["Zmarł Adud ad-Dawla; między jego synami rozpoczęła się walka o tron", "3b77eaad"], "d": ["Po śmierci Adud ad-Dawli w 983 roku wybuchła walka o tron między jego trzema synami: Szaraf ad-Dawlą, Samsam ad-Dawlą i Baha ad-Dawlą; zwyciężył Szaraf ad-Dawla.", "e5512777"]},
 "OLAYLAR_ORTACAG_IRAN_TURAN:0989-01-01:0":{"b": ["Zmarł Szaraf ad-Dawla; Baha ad-Dawla zasiadł na tronie Bujidów w Bagdadzie", "dba19ac4"], "d": ["Po śmierci Szaraf ad-Dawli w 989 roku Baha ad-Dawla w młodym wieku zasiadł na tronie w Bagdadzie; Fachr ad-Dawla, sprowadzony przez wezyra Sahiba ibn Abbada, ustanowił swoje panowanie w Isfahanie, Hamadanie i Reju i wystąpił jako rywal.", "e09e6905"]},
@@ -962,7 +963,5 @@ Ceviri.ekle("pl","olay",{
 "OLAYLAR_T5_1000A:1257-03-27:0":{"b": ["Hulagu wyruszył z Hamadanu na Bagdad", "5f0c77b5"], "d": ["Hulagu wyruszył z Hamadanu, gdzie znajdował się jego tabor, na wyprawę przeciw Bagdadowi (świadectwo władzy Ilchanidów).", "303cbae8"]},
 "OLAYLAR_T5_1000A:1258-01-01:0":{"b": ["Bogatimur zajął Kufę i Basrę", "dec82b4e"], "d": ["Wojska mongolskie pod dowództwem Bogatimura zajęły Kufę, Wasit i Basrę.", "10fd1496"]},
 "OLAYLAR_T5_1000A:1258-01-01:1":{"b": ["Irak wpadł w ręce Mongołów (regionalnie)", "7b990281"], "d": ["W 1258 wraz ze zdobyciem Bagdadu przez Hulagu państwo Abbasydów upadło, a Irak dostał się w ręce Mongołów.", "6f12d882"]},
-"OLAYLAR_T5_1000A:1258-01-01:2":{"b": ["Marasz oddany Ormianom", "6161f1a5"], "d": ["İmâdüddin z rodu Hüsâmeddina, nie znajdując poparcia, porzucił Marasz na rzecz Ormian cylicyjskich.", "9ea1e7ff"]},
-"OLAYLAR_T5_1000A:1258-01-01:3":{"b": ["Wasit przeszedł pod władzę Ilchanidów", "fbdf83fc"], "d": ["Wraz z zajęciem Iraku przez Ilchanidów Wasit znalazł się pod ich zarządem.", "5f4aee6b"]},
-"OLAYLAR_T5_1000A:1258-02-10:0":{"b": ["Mongołowie zajęli Bagdad; koniec kalifatu abbasydzkiego", "41c34bd4"], "d": ["Mongołowie pod dowództwem Hulagu uderzyli na Bagdad, kalif al-Mustasim poddał się; miasto przeszło pod władzę Ilchanidów.", "1c979d91"]}
+"OLAYLAR_T5_1000A:1258-01-01:2":{"b": ["Marasz oddany Ormianom", "6161f1a5"], "d": ["İmâdüddin z rodu Hüsâmeddina, nie znajdując poparcia, porzucił Marasz na rzecz Ormian cylicyjskich.", "9ea1e7ff"]}
 });
