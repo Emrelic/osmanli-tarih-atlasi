@@ -1374,15 +1374,19 @@ window.CEVIRI_DIZIN = {
   "ro": [
    [
     "ceviri_ro_arayuz.js",
-    "18886172"
+    "d82ee65c"
    ],
    [
     "ceviri_ro_devlet.js",
     "9996ee28"
    ],
    [
-    "ceviri_ro_olay.js",
-    "93bc59b2"
+    "ceviri_ro_olay_01.js",
+    "4f9f19b4"
+   ],
+   [
+    "ceviri_ro_olay_02.js",
+    "6a7844ab"
    ]
   ]
  }
