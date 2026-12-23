@@ -439,4 +439,11 @@ Aday 2 · öncelik 1/2/3 = 1/1/0
 Kronolojide adı geçmeyen (ölçüm: 0 eşleşme; kart yalnız Emre isterse): Maria Komnene; Theodora Komnene — Despina Hatun, Uzun Hasan'ın eşi; Turhan Hatice Sultan
 
 ## KAYNAK OKUNAMADI / BORÇ
-Bu dosya kaynak okumaz; "kaynak okunamadı" listesi kart yazımı sırasında buraya eklenir. Henüz boş.
+Yazılan 25 kart (23.12.2026, 3 alt ajan, hepsi Treccani): hanedan 6 (Medici, Plantagenet, Hohenzollern, Savoia, Tokugawa, Habsburg) · komutan 9 (Andrea Doria, Garibaldi, Savoyalı Eugen, Don Juan de Austria, Selahaddin, Hülâgû, Cengiz Han, Ludendorff, Pizarro) · ikinci kişi 10 (Cavour, Richelieu, Mazarin, Metternich, Olivares, Oxenstierna, Walpole, Lloyd George, Bismarck, Disraeli). Dosyalar: data/ekokuma_kisi_{hanedan,komutan,ikinci}_1223.js.
+
+KAYNAK OKUNAMADI (TDV islamansiklopedisi.org.tr ve Iranica bu makineden HTTP 403; engel aşılmadı; denenmedi ≠ bulunamadı):
+- Komutan: Barbaros, Turgut Reis, Baybars, Kara Mustafa, Lala Mustafa, Gazi Osman, Tarık b. Ziyad, Alp Arslan.
+- Hanedan: İlhanlılar, Abbasiler, Timurlular, Akkoyunlular, Karakoyunlular, Anadolu Selçukluları, Muvahhidler, Zengiler; Palaiologos (Treccani sayfası boş). Çin/Doğu Asya hanedanları (Qing, Ming, Yuan, Song, Tang) için kaynak denenmedi. Tudor, Romanov: Treccani maddesi kısa, yazılmadı.
+- İkinci kişi: Osmanlı sadrazamları (Sokullu, Midhat, Fâzıl Ahmed, Damad Ali) TDV 403; Nizamülmülk Iranica 403.
+ÇELİŞKİ ADAYLARI (CELISKI-DEFTERI'ne koordinatör işler): Cavour başbakanlığı Treccani 2 Kasım (yıl bağlamdan 1852) ↔ kronoloji m-015534 1852-11-04; Don Juan Tunus Treccani 1574 ↔ m-011577 1573-10-10; Tokugawa sonu atlas 1867-01-01 ↔ Treccani 1868.
+ZAYIF: Lloyd George (kaynak 1934 baskısı, ölüm yılı yok), Disraeli (maddede yazar adı yok), Treccani kurum maddeleri kısa; WebFetch özetinden okundu — örnekleme ile doğrulama önerilir.
