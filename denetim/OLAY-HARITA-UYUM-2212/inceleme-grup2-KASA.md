@@ -5,9 +5,11 @@ Ek olarak: (a) madde kaydı ile `s:` zinciri okundu, (b) UYUMSUZ satırların no
 (`devletler_harita.js`, scratchpad'e çözüldü) salt okuma ile yoklandı, (c) birkaç akademik kaynak tarandı.
 B dolgu katmanı ve koşu 1218'in ortam değişkenleri okunmadı.
 
-## Ana bulgu: "yer tutucu gün" açıklaması 13 satırda yanlış
+## Ana bulgu: "yer tutucu gün" açıklaması YANLIŞ; asıl sebep k:4 noktanın merkeze devri
 
-Bu satırlarda zincir kırılması madde günüyle AYNI gündedir; alarmın sebebi gün değildir. 1281 öncesinde motor
+`inceleme-EMRELIC.md`nin 13 satır için verdiği "gün yer tutucu (YYYY-01-01), ±30 gün ölçütü anlamsız" açıklaması
+yanlıştır. 12 satırda zincir kırılması madde gününün penceresindedir; alarmın sebebi gün değil, k:4 devridir
+(13.'sü Adıyaman, aşağıda ayrı). 1281 öncesinde motor
 k≥4 noktaya kendi peteğini vermiyor, peteği en yakın merkeze devrediyor (`arac/uret_petek.py` 1305-1312,
 `MOTOR_TARIH_BASI_MERKEZ`, varsayılan `mo`). 13 noktanın hepsi k:4; harita o günlerde noktada ya merkezin
 sahibini gösteriyor (Rize → Trabzon: bizans 1098-03-10'a dek; Ereğli ve Silifke → selcuklu; Alaşehir → bizans
@@ -15,23 +17,31 @@ sahibini gösteriyor (Rize → Trabzon: bizans 1098-03-10'a dek; Ereğli ve Sili
 Sonuç: madde okunduğunda haritada değişim görünmüyor. Bu bir tasarım sonucudur; veri düzeltmesiyle kapanmaz.
 Sebep bağlantısı koddan ve k değerlerinden çıkarımdır; koşuda devir günlüğü okunmadı.
 
+**Araçla sınama (23.12, dal `arac-bosluk-yon-kasa-1223`, KOŞU ÖNCESİ):** 12 satır artık `UYUMLU-MERKEZE-DEVİR`.
+[151] Adıyaman bu gruba GİRMEZ: güncel `s:` zincirinde 1066 kırılması bizans → bizans (post-it #230 sonrası Bizans
+1084'e dek), madde ise "1066'da Bizans hâkimiyeti sona erdi" diyor. Bu madde-zincir çelişkisidir (UYUMSUZ kalır).
+Aynı koşuda Sicilya 440'ın 7 satırı UYUMLU oldu; eskiden MÖ diye ölçülemeyen Otranto (ROMA[225], MÖ 266) da
+`MERKEZE-DEVİR` çıktı. Grup 2 yeni sayım: UYUMLU 292 · UYUMSUZ 16 · MERKEZE-DEVİR 13 · ÖLÇÜLEMEDİ 0.
+`grup2` aracın `GRUPLAR` tablosunda yok (`--grup grup2` 0 madde seçer); önceki tsv'nin 321 anahtarıyla koşuldu.
+
 ## UYUMSUZ 34 satır
 
-Sayım: GERÇEK-GÜN 1 · GERÇEK-ZİNCİR 3 · ARAÇ 12 · TASARIM 17 · BAYAT 0 · BELİRSİZ 1.
+Sayım: GERÇEK-GÜN 1 · GERÇEK-ZİNCİR 4 · ARAÇ 12 · TASARIM 16 · BAYAT 0 · BELİRSİZ 1.
+(Tablo araç düzeltmesinden ÖNCEKİ hükümleri sınıflandırır.)
 (`[n]` = `KRONOLOJI_SINIR_ONCE1281_GERIYE[n]`, `ROMA[n]` = `KRONOLOJI_SINIR_ANTIK_ROMA[n]`.)
 
 | Madde | Sınıf | Gerekçe / öneri |
 |---|---|---|
-| KOMSU[27] Debre 1283-01-01 | GERÇEK-GÜN | Maddenin `gun` alanı ve `d` metni 1284 diyor, zincir ve harita 1284-01-01, yalnız `t` 1283. Öneri `1284-01-01` (Popović & Zervan 2022, maddedeki alıntı). TDV 1283: ÇELİŞKİ adayı. |
+| KOMSU[27] Debre 1283-01-01 | GERÇEK-GÜN (yalnız yıl) | Maddenin `gun` alanı ve `d` metni 1284 diyor, zincir ve harita 1284-01-01, yalnız `t` 1283. Kaynaklı GÜN bulunamadı. Yıl: TDV 1283 ↔ Popović & Zervan 2022 1284 (maddedeki alıntı; bu turda bağlantı 404, yeniden okunmadı). V. Zervan, *Byzantinoslovaca* VII (2020) s.142: Danilo II'nin Milutin yaşam öyküsü Debar'ı fetihler arasında sayar, okunan sayfalarda yıl vermez. Öneri (yalnız yıl içi tutarlılık): `1284-01-01`; yıl çelişkisi açık. |
 | OLAYLAR_ORTACAG_BEKLEYEN_ACIK[43] Taormina 962 | GERÇEK-ZİNCİR | Zincirde 909-1079 arası `__BOSLUK__`; Bizans dönemi ve 962 Kelbî fethi yok. |
 | [414] Kadıköy 1402-07-28 | GERÇEK-ZİNCİR | Zincirde Bizans 1329-06-01'de bitiyor; 1402-07-28'de biten Osmanlı `d:` dönemi. Madde "Bizans sona erdi" diyor: madde yanlış (kaldırma adayı). |
 | [415] Kadıköy 1352 | GERÇEK-ZİNCİR | Zincirde Osmanlı 1329-06-01'den (POST-IT #198); 1352 maddesi onunla çelişiyor, dayanağı "muhtemelen". |
 | ROMA[6] Kudüs 395-01-17 | ARAÇ | Zincir ve harita aynı gün. `Kudüs` adı Java `Kudus` kaydına çözülüyor (A-adaylari). |
 | ROMA[15] Kudüs 614 | ARAÇ | Zincir ve harita 614-01-01. Gün adayı: Mayıs 614 (Stoyanov s.7); başlangıç günü kaynaklarda ayrışıyor. |
 | ROMA[16] Kudüs 629 | ARAÇ | Zincir ve harita 629-01-01. Yıl çelişkili: aşağıda ÇELİŞKİ 2. |
-| ROMA[17] Kudüs 638 | ARAÇ | Zincir 638-01-01, pencere içinde. Ayrıca `t:0638-01-23` kaynaksız gün (`kesinlik:yil`, "gün yok"): kural ihlali adayı, `0638-01-01` olmalı. |
-| ROMA[24], [25], [264]-[268] Sicilya 440 (7) | ARAÇ | Koddan doğrulandı: `devlet:__BOSLUK__` olunca `taraflar` yönü ters çevriliyor, bati-roma'nın kaybı "artış" bekleniyor. Harita 440-01-01'de bati-roma → boş. İçerik sorunu: ÇELİŞKİ 1. |
-| ANTIK_BIZANS_KOMSU[9] İskenderiye 629 | ARAÇ | `devlet:bizans` kazanan ama `tur:toprak-kayip` (tür yanlış, `toprak-kazanc` olmalı). Harita 629-01-01'de dönüyor. Kendi kaynağı Haziran 629 (Iranica): `t` ve zincir `0629-06-01` adayı. |
+| ROMA[17] Kudüs 638 | ARAÇ | Zincir ve harita 638-01-01, madde `t:0638-01-23`. HAVVA (`origin/kudus-zincir-havva-2312`, `denetim/KUDUS-ZINCIR-HAVVA-2312.md`) zincir önerisinde f = **0638-01-23** = 1 Muharrem 17: "K2: Kudüs 17 H (638) teslim" (F. Buhl, "al-Ḳuds", *EI* 1. bs. II, 1927). Bu olayın günü DEĞİL, hicrî yıl ∩ 638 kesişiminin ilk günüdür (CLAUDE.md "Hicrî yıl"). Önceki "kaynaksız gün, `0638-01-01` olmalı" önerim yanlıştı: madde günü kalır (`ic_not`ta hicrî aralık beyanı gerekir), zincir ona çekilmeli. Açık çelişki: Le Strange 1890 teslimi 636 sayar. |
+| ROMA[24], [25], [264]-[268] Sicilya 440 (7) | ARAÇ | Koddan doğrulandı: `devlet:__BOSLUK__` olunca `taraflar` yönü ters çevriliyor, bati-roma'nın kaybı "artış" bekleniyor. Harita 440-01-01'de bati-roma → boş. İçerik sorunu: ÇELİŞKİ 1. **Araç düzeltildi, 7 satır UYUMLU.** |
+| ANTIK_BIZANS_KOMSU[9] İskenderiye 629 | ARAÇ | `devlet:bizans` kazanan ama `tur:toprak-kayip` (tür yanlış, `toprak-kazanc` olmalı). Harita 629-01-01'de dönüyor. GÜN bulunamadı; yalnız AY: Haziran 629 (maddedeki Iranica alıntısı; anonim Süryanî kronik, 724). Ay kaynaklı olduğundan `t` ve zincir `0629-06-01` adayı (ay hassasiyeti, beyanlı). Iranica bu turda 403 (dolanılmadı); Oxford ORA'daki Booth metni 403; ODB, PLRE, PmbZ okunmadı. |
 | [14] Sivrihisar 1074 | TASARIM | k:4 devri (ana bulgu). Yalnız yıl; gün bırakıldı. |
 | [71] Divriği 1068-03-13 | TASARIM | k:4 (Malatya). Gün fetih değil son tanıklık günü (madde beyanı). |
 | [117] Sisam 1093 | TASARIM | k:4 (İzmir); harita 1092-1093'te noktada boş. |
@@ -42,7 +52,7 @@ Sayım: GERÇEK-GÜN 1 · GERÇEK-ZİNCİR 3 · ARAÇ 12 · TASARIM 17 · BAYAT 
 | [130] Ereğli 1077 | TASARIM | k:4 (Konya); harita 1075'ten selcuklu. |
 | [132] Silifke 1175 | TASARIM | k:4 (Konya). |
 | [137] Rize 1098 | TASARIM | k:4 (Trabzon). |
-| [151] Adıyaman 1066 | TASARIM | k:4 (Malatya). |
+| [151] Adıyaman 1066 | GERÇEK-ZİNCİR | k:4 (Malatya), ama güncel zincirde 1066'da sahip değişmiyor (bizans → bizans; Selçuklu 1084'ten, post-it #230). Madde 1066'da Bizans'ın sona erdiğini söylüyor (TDV adiyaman: Gümüştegin 1066). Madde ya da zincir düzeltilmeli. |
 | [152] Besni 1084 | TASARIM | k:4 (Malatya). |
 | [256] Tosya 1082-06-01 | TASARIM | k:4 (Kastamonu). |
 | BENELUX[2] Tournai 1 | TASARIM | Yerleşim doğuşu `toprak:true`; dönem ufkun ilk gününde başlıyor, değişim olamaz. |
@@ -73,9 +83,12 @@ Sayım: GERÇEK-GÜN 1 · GERÇEK-ZİNCİR 3 · ARAÇ 12 · TASARIM 17 · BAYAT 
 - Sebep: 85/85 "tarih okunamadı/MÖ"; hepsi `-YYYY-AA-GG` biçiminde MÖ tarih.
 - Devlet: roma-cumhuriyeti 45 · roma-imp 39 · likya-birligi 1. Üçü de harita dönemlerinde VAR; "kimlik yok" 0.
 - Tür: isgal 49 · siyaset 33 · kurulus 2 · toprak-kayip 1. Gün: 01-01 51 · 01-16 33 · 03-01 1.
-- `grup2.tsv` aracın negatif yıl desteğinden (86f926a53) önce üretilmiş; grup 2 yeniden koşturulunca ölçülebilir.
+- Yeniden ölçüldü (23.12): 85 satırın 82'si UYUMLU · 1'i MERKEZE-DEVİR (Otranto) · 2'si UYUMSUZ.
 
 ## Okunamayan / denenmeyen
+
+- İkinci tur (23.12): iranicaonline.org/?p=9907 403 · ora.ox.ac.uk (Booth) 403 · dspace.spbu.ru Popović & Zervan PDF 404.
+- Debre ve İskenderiye için TIB 11/16, ODB, PLRE III, PmbZ, Fine, DergiPark okunmadı.
 
 - maajournal.com 1028 (Sicilya): 403, başka yolla denenmedi.
 - TDV: bu turda çekilmedi; TDV alıntıları maddelerdeki `kaynak:` metnindendir.
