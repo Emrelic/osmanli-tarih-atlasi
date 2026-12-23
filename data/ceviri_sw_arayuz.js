@@ -918,7 +918,7 @@ Ceviri.ekle("sw","arayuz",{
 "Ekim # — ay hassasiyeti (TDV `abbas-i`: \"Safevî tahtına oturttu (Ekim #)\"; `safeviler` hükümdar listesi: Abbas I # (#))":["Oktoba # — usahihi wa mwezi (TDV `abbas-i`: \"Alimketisha kwenye kiti cha Safavid (Oktoba #)\"; orodha ya watawala `safeviler`: Abbas I # (#))", "ca2ca036"],
 "Ekim-Kasım #":["Oktoba-Novemba #", "04c7b43e"],
 "Ekran dört parçadır:":["Skrini ina sehemu nne:", "7b388406"],
-"Ekranı tam ekran yapar.":["Hufanya skrini ijaze.", "52d1e327"],
+"Ekranı tam ekran yapar.":["Huonyesha skrini nzima.", "52d1e327"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Alama ya kutoa haiandikwi pamoja na KK/BK (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Kanda zilizobadilisha mikono katika rangi ya wamiliki WA BAADAYE", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Kanda zilizobadilisha mikono katika rangi ya wamiliki WA AWALI", "a1cad029"],
