@@ -1,0 +1,235 @@
+gwcode	cs_ad	cs_f	cs_t	aday_idler	ornek_gun	yerlesim_cogunluk	pay	aday_payi	n
+402	Cape Verde	1975-07-05	2019-12-31	portekiz yesilburun	1975-08-05	yesilburun	1.00	1.00	4
+404	Guinea-Bissau	1886-05-12	1942-06-30	portekiz-gine gine-bissau	1886-06-12	portekiz-gine	1.00	1.00	8
+404	Guinea-Bissau	1942-07-01	1974-09-09	portekiz-gine gine-bissau	1942-08-01	portekiz-gine	1.00	1.00	8
+404	Guinea-Bissau	1974-09-10	2019-12-31	portekiz-gine gine-bissau	1974-10-11	gine-bissau	1.00	1.00	8
+411	Equatorial Guinea	1900-06-27	1968-10-11	ispanya ekvator-ginesi	1900-07-28	ispanya	1.00	1.00	1
+411	Equatorial Guinea	1968-10-12	2019-12-31	ispanya ekvator-ginesi	1968-11-12	ekvator-ginesi	1.00	1.00	1
+420	Gambia	1889-08-10	1965-02-17	ingiltere gambiya	1889-09-10	ingiltere	1.00	1.00	4
+420	Gambia	1965-02-18	2019-12-31	ingiltere gambiya	1965-03-21	gambiya	1.00	1.00	4
+430	French West Africa	1895-06-16	1898-06-13	fransa-cumhuriyet	1895-07-17	fransa-cumhuriyet	0.25	0.25	52
+430	French West Africa	1898-06-14	1902-12-24	fransa-cumhuriyet	1898-07-15	fransa-cumhuriyet	0.46	0.46	50
+430	French West Africa	1902-12-25	1904-04-07	fransa-cumhuriyet	1903-01-25	fransa-cumhuriyet	0.75	0.75	40
+432	Mali	1905-01-01	1913-04-22	fransa-cumhuriyet mali-federasyonu mali	1905-02-01	fransa-cumhuriyet	0.95	0.95	22
+432	Mali	1913-04-23	1919-02-28	fransa-cumhuriyet mali-federasyonu mali	1913-05-24	fransa-cumhuriyet	1.00	1.00	22
+432	Mali	1919-03-01	1932-09-04	fransa-cumhuriyet mali-federasyonu mali	1919-04-01	fransa-cumhuriyet	1.00	1.00	16
+432	Mali	1932-09-05	1944-07-04	fransa-cumhuriyet mali-federasyonu mali	1932-10-06	fransa-cumhuriyet	1.00	1.00	17
+432	Mali	1944-07-05	1947-01-03	fransa-cumhuriyet mali-federasyonu mali	1944-08-05	fransa-cumhuriyet	1.00	1.00	16
+432	Mali	1947-01-04	1959-04-03	fransa-cumhuriyet mali-federasyonu mali	1947-02-04	fransa-cumhuriyet	1.00	1.00	15
+432	Mali	1959-04-04	1960-06-19	fransa-cumhuriyet mali-federasyonu mali	1959-05-05	fransa-cumhuriyet	1.00	1.00	32
+432	Mali	1960-06-20	1960-09-21	fransa-cumhuriyet mali-federasyonu mali	1960-07-21	mali-federasyonu	1.00	1.00	15
+432	Mali	1960-09-22	2019-12-31	fransa-cumhuriyet mali-federasyonu mali	1960-10-23	mali	1.00	1.00	15
+433	Senegal	1886-01-01	1959-04-03	fransa-cumhuriyet senegal	1959-03-03	fransa-cumhuriyet	1.00	1.00	17
+433	Senegal	1960-06-21	2019-12-31	fransa-cumhuriyet senegal	1960-07-22	mali-federasyonu	0.65	0.35	17
+434	Benin	1895-01-01	1897-07-22	fransa-cumhuriyet dahomey-benin	1895-02-01	fransa-cumhuriyet	1.00	1.00	1
+434	Benin	1897-07-23	1898-06-13	fransa-cumhuriyet dahomey-benin	1897-08-23	fransa-cumhuriyet	1.00	1.00	1
+434	Benin	1898-06-14	1960-07-31	fransa-cumhuriyet dahomey-benin	1898-07-15	fransa-cumhuriyet	1.00	1.00	2
+434	Benin	1960-08-01	2019-12-31	fransa-cumhuriyet dahomey-benin	1960-09-01	dahomey-benin	1.00	1.00	2
+435	Mauritania	1904-04-08	1904-10-02	moritanya-emirlikleri fransa-cumhuriyet moritanya	1904-05-09	moritanya-emirlikleri	0.67	1.00	6
+435	Mauritania	1904-10-03	1912-11-26	moritanya-emirlikleri fransa-cumhuriyet moritanya	1904-11-03	moritanya-emirlikleri	0.67	1.00	6
+435	Mauritania	1912-11-27	1913-04-22	moritanya-emirlikleri fransa-cumhuriyet moritanya	1912-12-28	fransa-cumhuriyet	1.00	1.00	8
+435	Mauritania	1913-04-23	1920-01-11	moritanya-emirlikleri fransa-cumhuriyet moritanya	1913-05-24	fransa-cumhuriyet	1.00	1.00	8
+435	Mauritania	1920-01-12	1944-07-04	moritanya-emirlikleri fransa-cumhuriyet moritanya	1920-02-12	fransa-cumhuriyet	1.00	1.00	8
+435	Mauritania	1944-07-05	1960-11-27	moritanya-emirlikleri fransa-cumhuriyet moritanya	1944-08-05	fransa-cumhuriyet	1.00	1.00	9
+435	Mauritania	1960-11-28	1975-11-13	moritanya-emirlikleri fransa-cumhuriyet moritanya	1960-12-29	moritanya	1.00	1.00	9
+435	Mauritania	1975-11-14	1979-08-04	moritanya-emirlikleri fransa-cumhuriyet moritanya	1975-12-15	moritanya	0.82	0.82	11
+435	Mauritania	1979-08-05	2019-12-31	moritanya-emirlikleri fransa-cumhuriyet moritanya	1979-09-05	moritanya	1.00	1.00	9
+436	Niger	1905-01-01	1926-12-27	fransa-cumhuriyet nijer	1905-02-01	fransa-cumhuriyet	0.67	0.67	15
+436	Niger	1926-12-28	1932-09-04	fransa-cumhuriyet nijer	1927-01-28	fransa-cumhuriyet	0.93	0.93	15
+436	Niger	1932-09-05	1947-01-03	fransa-cumhuriyet nijer	1932-10-06	fransa-cumhuriyet	0.94	0.94	17
+436	Niger	1947-01-04	1960-08-02	fransa-cumhuriyet nijer	1947-02-04	fransa-cumhuriyet	0.93	0.93	15
+436	Niger	1960-08-03	2019-12-31	fransa-cumhuriyet nijer	1960-09-03	nijer	1.00	1.00	21
+437	Cote D'Ivoire	1889-01-10	1893-03-09	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1889-02-10	dan-guro	0.44	0.67	9
+437	Cote D'Ivoire	1893-03-10	1900-11-14	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1893-04-10	dan-guro	0.44	0.67	9
+437	Cote D'Ivoire	1900-11-15	1902-03-19	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1900-12-16	fransa-cumhuriyet	1.00	1.00	12
+437	Cote D'Ivoire	1902-03-20	1932-09-04	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1902-04-20	fransa-cumhuriyet	1.00	1.00	12
+437	Cote D'Ivoire	1932-09-05	1933-08-09	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1932-10-06	fransa-cumhuriyet	1.00	1.00	15
+437	Cote D'Ivoire	1933-08-10	1947-01-03	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1933-09-10	fransa-cumhuriyet	1.00	1.00	15
+437	Cote D'Ivoire	1947-01-04	1960-08-06	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1947-02-04	fransa-cumhuriyet	1.00	1.00	12
+437	Cote D'Ivoire	1960-08-07	1983-03-20	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1960-09-07	fildisi-sahili	1.00	1.00	12
+437	Cote D'Ivoire	1983-03-21	2019-12-31	dan-guro vasulu fransa-cumhuriyet fildisi-sahili	1983-04-21	fildisi-sahili	1.00	1.00	12
+438	Guinea	1894-01-01	1958-10-01	fransa-cumhuriyet gine	1894-02-01	fransa-cumhuriyet	0.57	0.57	14
+438	Guinea	1958-10-02	2019-12-31	fransa-cumhuriyet gine	1958-11-02	gine	1.00	1.00	14
+439	Burkina Faso (Upper Volta)	1919-03-01	1932-09-04	fransa-cumhuriyet yukari-volta-burkina	1919-04-01	fransa-cumhuriyet	1.00	1.00	6
+439	Burkina Faso (Upper Volta)	1947-01-04	1960-08-04	fransa-cumhuriyet yukari-volta-burkina	1947-02-04	fransa-cumhuriyet	1.00	1.00	6
+439	Burkina Faso (Upper Volta)	1960-08-05	2019-12-31	fransa-cumhuriyet yukari-volta-burkina	1960-09-05	yukari-volta-burkina	1.00	1.00	6
+450	Liberia	1892-12-08	2019-12-31	liberya	1893-01-08	liberya	1.00	1.00	5
+451	Sierra Leone	1889-08-10	1895-08-23	ingiltere vasulu siyera-leon	1889-09-10	ingiltere	1.00	1.00	7
+451	Sierra Leone	1895-08-24	1961-04-26	ingiltere vasulu siyera-leon	1895-09-24	ingiltere	1.00	1.00	7
+451	Sierra Leone	1961-04-27	2019-12-31	ingiltere vasulu siyera-leon	1961-05-28	siyera-leon	1.00	1.00	7
+452	Ghana	1888-12-01	1898-06-13	ingiltere asanti ingiliz-togoland gana	1889-01-01	ingiltere	0.50	0.83	6
+452	Ghana	1898-06-14	1956-03-05	ingiltere asanti ingiliz-togoland gana	1898-07-15	ingiltere	0.38	0.50	8
+452	Ghana	1956-03-06	1957-03-05	ingiltere asanti ingiliz-togoland gana	1956-04-06	ingiltere	0.71	0.94	17
+452	Ghana	1957-03-06	2019-12-31	ingiltere asanti ingiliz-togoland gana	1957-04-06	gana	1.00	1.00	17
+460	German Togoland	1887-01-01	1888-11-30	alman-togo ingiltere	1887-02-01	alman-togo	1.00	1.00	1
+460	German Togoland	1888-12-01	1896-12-31	alman-togo ingiltere	1889-01-01	alman-togo	1.00	1.00	7
+460	German Togoland	1897-01-01	1897-07-08	alman-togo ingiltere	1897-02-01	alman-togo	1.00	1.00	7
+460	German Togoland	1897-07-09	1897-07-22	alman-togo ingiltere	1897-07-22	alman-togo	0.89	0.89	9
+460	German Togoland	1897-07-23	1914-08-30	alman-togo ingiltere	1897-08-23	alman-togo	0.89	0.89	9
+460	German Togoland	1914-08-31	1919-06-27	alman-togo ingiltere	1914-10-01	alman-togo	1.00	1.00	9
+460	German Togoland	1919-06-28	1922-07-19	alman-togo ingiltere	1919-07-29	ingiltere	1.00	1.00	4
+461	Togo	1922-07-20	1960-04-26	fransiz-togo togo	1922-08-20	fransiz-togo	1.00	1.00	5
+461	Togo	1960-04-27	2019-12-31	fransiz-togo togo	1960-05-28	togo	1.00	1.00	5
+462	British Togoland	1922-07-20	1955-12-31	ingiliz-togoland	1922-08-20	ingiliz-togoland	1.00	1.00	4
+470	Kamerun	1894-03-15	1900-12-31	adamava alman-kamerun fransa-cumhuriyet	1894-04-15	adamava	0.55	0.82	11
+470	Kamerun	1901-01-01	1912-03-29	adamava alman-kamerun fransa-cumhuriyet	1901-02-01	adamava	0.55	0.82	11
+470	Kamerun	1912-03-30	1916-03-03	adamava alman-kamerun fransa-cumhuriyet	1912-04-30	alman-kamerun	0.76	0.94	17
+470	Kamerun	1916-03-04	1919-06-27	adamava alman-kamerun fransa-cumhuriyet	1916-04-04	fransa-cumhuriyet	0.94	0.94	17
+471	Cameroon	1919-06-28	1922-07-19	fransa-cumhuriyet fransiz-kamerun-mandasi kamerun	1919-07-29	fransa-cumhuriyet	1.00	1.00	12
+471	Cameroon	1922-07-20	1959-12-31	fransa-cumhuriyet fransiz-kamerun-mandasi kamerun	1922-08-20	fransiz-kamerun-mandasi	1.00	1.00	12
+471	Cameroon	1960-01-01	1961-09-30	fransa-cumhuriyet fransiz-kamerun-mandasi kamerun	1960-02-01	kamerun	1.00	1.00	12
+471	Cameroon	1961-10-01	2019-12-31	fransa-cumhuriyet fransiz-kamerun-mandasi kamerun	1961-11-01	kamerun	1.00	1.00	15
+472	British Cameroons	1919-06-28	1922-07-19	ingiltere ingiliz-kamerun	1919-07-29	ingiltere	1.00	1.00	1
+472	British Cameroons	1922-07-20	1961-09-30	ingiltere ingiliz-kamerun	1922-08-20	ingiliz-kamerun	1.00	1.00	4
+475	Nigeria	1914-01-01	1960-09-30	ingiltere nijerya	1914-02-01	ingiltere	0.91	0.91	22
+475	Nigeria	1960-10-01	1961-09-30	ingiltere nijerya	1960-11-01	nijerya	1.00	1.00	23
+475	Nigeria	1961-10-01	2019-12-31	ingiltere nijerya	1961-11-01	nijerya	1.00	1.00	25
+481	Gabon	1903-12-29	1906-02-10	fransa-cumhuriyet gabon	1904-01-29	fransa-cumhuriyet	1.00	1.00	6
+481	Gabon	1906-02-11	1912-03-29	fransa-cumhuriyet gabon	1906-03-14	fransa-cumhuriyet	1.00	1.00	6
+481	Gabon	1912-03-30	1919-06-27	fransa-cumhuriyet gabon	1912-04-30	fransa-cumhuriyet	1.00	1.00	6
+481	Gabon	1919-06-28	1960-08-16	fransa-cumhuriyet gabon	1919-07-29	fransa-cumhuriyet	1.00	1.00	6
+481	Gabon	1960-08-17	2019-12-31	fransa-cumhuriyet gabon	1960-09-17	gabon	1.00	1.00	6
+482	Central African Republic	1906-02-11	1912-03-29	fransa-cumhuriyet zende darul-kuti orta-afrika-cumhuriyeti	1906-03-14	fransa-cumhuriyet	0.50	1.00	14
+482	Central African Republic	1912-03-30	1919-06-27	fransa-cumhuriyet zende darul-kuti orta-afrika-cumhuriyeti	1912-04-30	fransa-cumhuriyet	1.00	1.00	13
+482	Central African Republic	1919-06-28	1960-08-12	fransa-cumhuriyet zende darul-kuti orta-afrika-cumhuriyeti	1919-07-29	fransa-cumhuriyet	1.00	1.00	14
+482	Central African Republic	1960-08-13	2019-12-31	fransa-cumhuriyet zende darul-kuti orta-afrika-cumhuriyeti	1960-09-13	orta-afrika-cumhuriyeti	1.00	1.00	14
+483	Chad	1900-09-05	1912-03-29	fransa-cumhuriyet vaday cad	1900-10-06	vaday	0.35	0.65	17
+483	Chad	1912-03-30	1919-06-27	fransa-cumhuriyet vaday cad	1912-04-30	fransa-cumhuriyet	0.53	0.53	17
+483	Chad	1919-06-28	1920-03-16	fransa-cumhuriyet vaday cad	1919-07-29	fransa-cumhuriyet	1.00	1.00	17
+483	Chad	1920-03-17	1960-08-10	fransa-cumhuriyet vaday cad	1920-04-17	fransa-cumhuriyet	0.94	0.94	18
+483	Chad	1960-08-11	2019-12-31	fransa-cumhuriyet vaday cad	1960-09-11	cad	1.00	1.00	19
+484	Congo	1898-06-14	1900-09-04	fransa-cumhuriyet kongo-brazzaville	1898-07-15	fransa-cumhuriyet	0.24	0.24	33
+484	Congo	1900-09-05	1906-02-10	fransa-cumhuriyet kongo-brazzaville	1900-10-06	fransa-cumhuriyet	0.46	0.46	24
+484	Congo	1906-02-11	1912-03-29	fransa-cumhuriyet kongo-brazzaville	1906-03-14	fransa-cumhuriyet	1.00	1.00	10
+484	Congo	1912-03-30	1919-06-27	fransa-cumhuriyet kongo-brazzaville	1912-04-30	fransa-cumhuriyet	0.88	0.88	8
+484	Congo	1919-06-28	1960-08-14	fransa-cumhuriyet kongo-brazzaville	1919-07-29	fransa-cumhuriyet	0.91	0.91	11
+484	Congo	1960-08-15	2019-12-31	fransa-cumhuriyet kongo-brazzaville	1960-09-15	kongo-brazzaville	0.91	0.91	11
+490	Congo, Democratic Republic of (Zaire)	1891-05-25	1891-06-10	kongo-serbest-devleti belcika-kongo kongo-kinsasa	1891-06-10	kongo-serbest-devleti	0.75	0.75	20
+490	Congo, Democratic Republic of (Zaire)	1891-06-11	1894-08-13	kongo-serbest-devleti belcika-kongo kongo-kinsasa	1891-07-12	kongo-serbest-devleti	0.79	0.79	24
+490	Congo, Democratic Republic of (Zaire)	1894-08-14	1908-10-17	kongo-serbest-devleti belcika-kongo kongo-kinsasa	1894-09-14	kongo-serbest-devleti	0.90	0.90	30
+490	Congo, Democratic Republic of (Zaire)	1908-10-18	1910-06-15	kongo-serbest-devleti belcika-kongo kongo-kinsasa	1908-11-18	belcika-kongo	0.93	0.93	46
+490	Congo, Democratic Republic of (Zaire)	1910-06-16	1960-06-29	kongo-serbest-devleti belcika-kongo kongo-kinsasa	1910-07-17	belcika-kongo	1.00	1.00	43
+490	Congo, Democratic Republic of (Zaire)	1960-06-30	2019-12-31	kongo-serbest-devleti belcika-kongo kongo-kinsasa	1960-07-31	kongo-kinsasa	0.96	0.96	45
+500	Uganda	1894-06-08	1902-05-14	bunyoro buganda nkore toro ingiltere uganda	1894-07-09	bunyoro	0.40	1.00	5
+500	Uganda	1902-05-15	1910-06-15	bunyoro buganda nkore toro ingiltere uganda	1902-06-15	ingiltere	0.83	0.83	6
+500	Uganda	1910-06-16	1914-04-20	bunyoro buganda nkore toro ingiltere uganda	1910-07-17	ingiltere	0.83	0.83	6
+500	Uganda	1914-04-21	1926-09-26	bunyoro buganda nkore toro ingiltere uganda	1914-05-22	ingiltere	0.90	0.90	10
+500	Uganda	1926-09-27	1962-10-08	bunyoro buganda nkore toro ingiltere uganda	1926-10-28	ingiltere	0.89	0.89	9
+500	Uganda	1962-10-09	2019-12-31	bunyoro buganda nkore toro ingiltere uganda	1962-11-09	uganda	1.00	1.00	17
+501	Kenya	1888-10-15	1891-03-23	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1888-11-15	umman-zengibar	0.38	0.88	8
+501	Kenya	1891-03-24	1894-06-07	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1891-04-24	somali	0.29	0.71	21
+501	Kenya	1894-06-08	1902-05-14	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1894-07-09	somali	0.38	0.94	16
+501	Kenya	1902-05-15	1906-12-31	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1902-06-15	ingiltere	0.35	1.00	23
+501	Kenya	1907-01-01	1907-12-05	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1907-02-01	ingiltere	0.38	0.88	24
+501	Kenya	1907-12-06	1914-04-20	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1908-01-06	ingiltere	0.56	0.83	18
+501	Kenya	1914-04-21	1920-07-22	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1914-05-22	ingiltere	0.56	0.83	18
+501	Kenya	1920-07-23	1924-06-30	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1920-08-23	ingiltere	0.56	0.83	18
+501	Kenya	1924-07-01	1926-09-26	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1924-08-01	ingiltere	0.71	1.00	14
+501	Kenya	1926-09-27	1963-12-11	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1926-10-28	ingiltere	0.73	1.00	15
+501	Kenya	1963-12-12	2019-12-31	umman-zengibar kenya-kuzey-halklari somali habesistan ingiltere kenya	1964-01-12	kenya	1.00	1.00	15
+510	Tanzania (Tanganyika)	1891-01-01	1916-10-08	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1891-02-01	alman-dogu-afrikasi	0.71	0.71	24
+510	Tanzania (Tanganyika)	1916-10-09	1919-06-27	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1916-11-09	alman-dogu-afrikasi	0.85	0.85	33
+510	Tanzania (Tanganyika)	1919-06-28	1920-06-27	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1919-07-29	ingiltere	0.85	0.85	33
+510	Tanzania (Tanganyika)	1920-06-28	1922-07-19	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1920-07-29	ingiltere	1.00	1.00	28
+510	Tanzania (Tanganyika)	1922-07-20	1961-12-08	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1922-08-20	ingiliz-tanganika-mandasi	1.00	1.00	28
+510	Tanzania (Tanganyika)	1961-12-09	1964-04-25	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1962-01-09	tanganika	1.00	1.00	28
+510	Tanzania (Tanganyika)	1964-04-26	2019-12-31	alman-dogu-afrikasi ingiltere ingiliz-tanganika-mandasi tanganika tanzanya	1964-05-27	tanzanya	1.00	1.00	29
+511	Zanzibar	1890-07-01	1895-06-30	umman-zengibar zengibar-halk-cumhuriyeti	1890-08-01	umman-zengibar	1.00	1.00	1
+511	Zanzibar	1895-07-01	1963-12-18	umman-zengibar zengibar-halk-cumhuriyeti	1895-08-01	umman-zengibar	1.00	1.00	1
+511	Zanzibar	1963-12-19	1964-04-25	umman-zengibar zengibar-halk-cumhuriyeti	1964-01-19	zengibar-halk-cumhuriyeti	1.00	1.00	1
+515	Rwanda-Urundi	1920-06-28	1922-07-19	belcika belcika-kongo ruanda-urundi-mandasi	1920-07-29	belcika	0.80	1.00	5
+515	Rwanda-Urundi	1922-07-20	1962-06-30	belcika belcika-kongo ruanda-urundi-mandasi	1922-08-20	ruanda-urundi-mandasi	0.80	1.00	5
+516	Burundi	1962-07-01	2019-12-31	burundi-cumhuriyeti	1962-08-01	burundi-krallik	1.00	0.00	2
+517	Rwanda	1962-07-01	2019-12-31	ruanda-cumhuriyeti kongo-kinsasa	1962-08-01	ruanda-cumhuriyeti	0.67	1.00	3
+520	Somalia	1960-07-01	2019-12-31	somali-cumhuriyeti	1960-08-01	somali-cumhuriyeti	1.00	1.00	43
+521	British Somaliland (Somaliland Republic)	1897-04-14	1960-06-30	ingiltere	1897-05-15	ingiltere	1.00	1.00	14
+522	Djibouti	1900-01-24	1977-06-26	fransa-cumhuriyet cibuti	1900-02-24	fransa-cumhuriyet	1.00	1.00	4
+522	Djibouti	1977-06-27	2019-12-31	fransa-cumhuriyet cibuti	1977-07-28	cibuti	1.00	1.00	4
+530	Ethiopia	1889-05-02	1897-05-13	habesistan	1889-06-02	habesistan	1.00	1.00	27
+530	Ethiopia	1897-05-14	1902-05-14	habesistan	1897-06-14	habesistan	0.94	0.94	54
+530	Ethiopia	1902-05-15	1907-12-05	habesistan	1902-06-15	habesistan	0.96	0.96	57
+530	Ethiopia	1907-12-06	1952-09-14	habesistan	1908-01-06	habesistan	0.97	0.97	65
+530	Ethiopia	1952-09-15	1993-05-23	habesistan	1952-10-16	habesistan	0.84	0.84	77
+530	Ethiopia	1993-05-24	2019-12-31	habesistan	1993-06-24	etiyopya-gecis-hukumeti	1.00	0.00	65
+531	Eritrea	1889-05-02	1900-01-23	italya eritre-ingiliz-askeri-idaresi	1889-06-02	italya	1.00	1.00	12
+531	Eritrea	1900-01-24	1941-05-18	italya eritre-ingiliz-askeri-idaresi	1900-02-24	italya	1.00	1.00	12
+531	Eritrea	1941-05-19	1952-09-14	italya eritre-ingiliz-askeri-idaresi	1941-06-19	eritre-ingiliz-askeri-idaresi	1.00	1.00	12
+531	Eritrea	1993-05-24	2019-12-31	italya eritre-ingiliz-askeri-idaresi	1993-06-24	eritre	1.00	0.00	12
+540	Angola	1890-08-20	1891-06-10	portekiz-angola ovimbundu angola	1890-09-20	portekiz-angola	0.46	0.85	26
+540	Angola	1891-06-11	1905-05-29	portekiz-angola ovimbundu angola	1891-07-12	portekiz-angola	0.39	0.77	31
+540	Angola	1905-05-30	1975-11-10	portekiz-angola ovimbundu angola	1905-06-30	portekiz-angola	0.86	0.86	28
+540	Angola	1975-11-11	2019-12-31	portekiz-angola ovimbundu angola	1975-12-12	angola	1.00	1.00	28
+541	Mozambique	1891-06-11	1975-06-24	portekiz-mozambik mozambik	1891-07-12	portekiz-mozambik	0.90	0.90	10
+541	Mozambique	1975-06-25	2019-12-31	portekiz-mozambik mozambik	1975-07-26	mozambik	1.00	1.00	17
+550	Federation of Rhodesia and Nyasaland	1953-08-01	1964-01-21	rodezya-nyasaland-federasyonu	1953-09-01	rodezya-nyasaland-federasyonu	1.00	1.00	34
+551	Zambia	1911-08-18	1953-07-31	ingiltere zambiya	1911-09-18	ingiltere	0.88	0.88	16
+551	Zambia	1964-01-22	2019-12-31	ingiltere zambiya	1964-02-22	ingiltere	0.82	0.82	17
+552	Zimbabwe (Rhodesia)	1889-01-01	1891-06-10	matabele manica ingiliz-guney-rodezya bemba ingiltere zimbabve	1889-02-01	matabele	0.80	1.00	5
+552	Zimbabwe (Rhodesia)	1891-06-11	1900-01-28	matabele manica ingiliz-guney-rodezya bemba ingiltere zimbabve	1891-07-12	bemba	0.28	0.83	18
+552	Zimbabwe (Rhodesia)	1900-01-29	1953-07-31	matabele manica ingiliz-guney-rodezya bemba ingiltere zimbabve	1900-03-01	ingiliz-guney-rodezya	1.00	1.00	9
+552	Zimbabwe (Rhodesia)	1964-01-22	1965-11-10	matabele manica ingiliz-guney-rodezya bemba ingiltere zimbabve	1964-02-22	ingiliz-guney-rodezya	1.00	1.00	10
+552	Zimbabwe (Rhodesia)	1965-11-11	2019-12-31	matabele manica ingiliz-guney-rodezya bemba ingiltere zimbabve	1965-12-12	rodezya-udi	1.00	0.00	10
+553	Malawi	1891-06-10	1953-07-31	ingiltere malavi	1891-07-11	ingiltere	0.57	0.57	7
+553	Malawi	1964-01-22	1964-07-05	ingiltere malavi	1964-02-22	ingiltere	1.00	1.00	7
+553	Malawi	1964-07-06	2019-12-31	ingiltere malavi	1964-08-06	malavi	1.00	1.00	7
+560	South Africa	1910-05-31	2019-12-31	guney-afrika-cumhuriyeti	1910-07-01	guney-afrika-birligi	1.00	0.00	36
+561	Cape Colony	1895-11-16	1910-05-29	ingiltere	1895-12-17	ingiltere	1.00	1.00	24
+562	Natal	1895-04-23	1910-05-29	ingiltere	1895-05-24	ingiltere	1.00	1.00	3
+563	Transvaal	1886-01-01	1910-05-29	ingiltere transvaal	1910-04-28	ingiltere	1.00	1.00	7
+564	Orange Free State	1886-01-01	1910-05-29	oranj ingiltere	1910-04-28	ingiltere	1.00	1.00	2
+565	Namibia	1886-12-30	1915-08-15	alman-guneybati-afrikasi nama-orlam herero ingiltere guneybati-afrika-mandasi	1887-01-30	alman-guneybati-afrikasi	0.25	0.75	12
+565	Namibia	1915-08-16	1920-12-16	alman-guneybati-afrikasi nama-orlam herero ingiltere guneybati-afrika-mandasi	1915-09-16	ingiltere	0.89	0.89	19
+565	Namibia	1920-12-17	1966-10-26	alman-guneybati-afrikasi nama-orlam herero ingiltere guneybati-afrika-mandasi	1921-01-17	guneybati-afrika-mandasi	0.89	0.95	19
+565	Namibia	1966-10-27	1990-03-20	alman-guneybati-afrikasi nama-orlam herero ingiltere guneybati-afrika-mandasi	1966-11-27	guneybati-afrika-mandasi	0.89	0.89	19
+565	Namibia	1990-03-21	2019-12-31	alman-guneybati-afrikasi nama-orlam herero ingiltere guneybati-afrika-mandasi	1990-04-21	namibya	0.89	0.00	19
+570	Lesotho	1966-10-04	2019-12-31	ingiltere lesoto	1966-11-04	lesoto	1.00	1.00	2
+571	Botswana	1890-07-01	1895-11-15	ingiltere botsvana	1890-08-01	ingiltere	1.00	1.00	11
+571	Botswana	1895-11-16	1966-09-29	ingiltere botsvana	1895-12-17	ingiltere	1.00	1.00	12
+571	Botswana	1966-09-30	2019-12-31	ingiltere botsvana	1966-10-31	botsvana	1.00	1.00	12
+572	Swaziland (Eswatini)	1895-02-21	1902-08-06	svazi ingiliz-svaziland ingiltere svaziland	1895-03-24	svazi	1.00	1.00	1
+572	Swaziland (Eswatini)	1902-08-07	1968-09-05	svazi ingiliz-svaziland ingiltere svaziland	1902-09-07	svazi	1.00	1.00	1
+572	Swaziland (Eswatini)	1968-09-06	2019-12-31	svazi ingiliz-svaziland ingiltere svaziland	1968-10-07	svaziland	1.00	1.00	3
+580	Madagascar (Malagasy)	1896-08-06	1912-07-24	merina fransa-cumhuriyet madagaskar	1896-09-06	merina	0.30	0.50	20
+580	Madagascar (Malagasy)	1912-07-25	1946-10-26	merina fransa-cumhuriyet madagaskar	1912-08-25	fransa-cumhuriyet	0.87	0.87	23
+580	Madagascar (Malagasy)	1946-10-27	1960-06-25	merina fransa-cumhuriyet madagaskar	1946-11-27	fransa-cumhuriyet	1.00	1.00	20
+580	Madagascar (Malagasy)	1960-06-26	2019-12-31	merina fransa-cumhuriyet madagaskar	1960-07-27	madagaskar	1.00	1.00	20
+581	Comoros	1946-10-27	1975-07-05	fransiz-komorlari komorlar anjuan-devleti	1946-11-27	fransiz-komorlari	1.00	1.00	3
+581	Comoros	1975-07-06	2019-12-31	fransiz-komorlari komorlar anjuan-devleti	1975-08-06	komorlar	1.00	1.00	3
+590	Mauritius	1968-03-12	2019-12-31	ingiliz-mauritius morityus	1968-04-12	morityus	1.00	1.00	3
+600	Morocco	1902-12-25	1904-01-01	fas fas-fransiz-himayesi fas-krallik	1903-01-25	fas	0.97	0.97	33
+600	Morocco	1904-01-02	1904-10-02	fas fas-fransiz-himayesi fas-krallik	1904-02-02	fas	0.97	0.97	33
+600	Morocco	1904-10-03	1912-11-26	fas fas-fransiz-himayesi fas-krallik	1904-11-03	fas	1.00	1.00	26
+600	Morocco	1912-11-27	1956-03-01	fas fas-fransiz-himayesi fas-krallik	1912-12-28	fas-fransiz-himayesi	1.00	1.00	26
+600	Morocco	1956-03-02	1956-04-06	fas fas-fransiz-himayesi fas-krallik	1956-04-02	fas-krallik	1.00	1.00	26
+600	Morocco	1956-04-07	1958-04-09	fas fas-fransiz-himayesi fas-krallik	1956-05-08	fas-krallik	0.97	0.97	40
+600	Morocco	1958-04-10	1975-11-13	fas fas-fransiz-himayesi fas-krallik	1958-05-11	fas-krallik	0.98	0.98	41
+600	Morocco	1975-11-14	1979-08-04	fas fas-fransiz-himayesi fas-krallik	1975-12-15	fas-krallik	0.98	0.98	41
+600	Morocco	1979-08-05	2019-12-31	fas fas-fransiz-himayesi fas-krallik	1979-09-05	fas-krallik	0.94	0.94	48
+602	Spanish Morocco	1912-11-27	1956-04-06	fas-ispanyol-himayesi ispanya	1912-12-28	fas-ispanyol-himayesi	0.75	0.88	8
+609	Spanish Sahara	1958-10-10	1975-11-13	ispanyol-sahra ispanya	1958-11-10	ispanya	0.50	1.00	2
+610	Spanish West Africa	1900-06-27	1912-11-26	ispanya ispanyol-sahra	1900-07-28	ispanya	1.00	1.00	1
+610	Spanish West Africa	1912-11-27	1958-10-09	ispanya ispanyol-sahra	1912-12-28	ispanya	1.00	1.00	1
+615	Algeria	1901-02-07	1902-12-24	fransa-cumhuriyet cezayir	1901-03-10	fransa-cumhuriyet	1.00	1.00	42
+615	Algeria	1902-12-25	1919-09-11	fransa-cumhuriyet cezayir	1903-01-25	fransa-cumhuriyet	0.94	0.94	52
+615	Algeria	1919-09-12	1962-07-04	fransa-cumhuriyet cezayir	1919-10-13	fransa-cumhuriyet	1.00	1.00	52
+615	Algeria	1962-07-05	2019-12-31	fransa-cumhuriyet cezayir	1962-08-05	cezayir	1.00	1.00	56
+616	Tunisia	1956-01-01	2019-12-31	tunus-beyligi-fransiz tunus	1956-02-01	tunus-beyligi-fransiz	1.00	1.00	31
+620	Libya	1912-10-18	1919-09-11	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1912-11-18	italya	1.00	1.00	38
+620	Libya	1919-09-12	1925-12-05	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1919-10-13	italya	1.00	1.00	38
+620	Libya	1925-12-06	1934-07-19	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1926-01-06	italya	1.00	1.00	39
+620	Libya	1934-07-20	1943-05-12	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1934-08-20	italya	0.97	0.97	40
+620	Libya	1943-05-13	1949-11-20	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1943-06-13	libya-ingiliz-askeri-idaresi	0.97	0.97	40
+620	Libya	1949-11-21	1951-12-23	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1949-12-22	libya-ingiliz-askeri-idaresi	0.97	0.97	40
+620	Libya	1951-12-24	2019-12-31	italya libya-ingiliz-askeri-idaresi libya-cumhuriyet-cemahiriye	1952-01-24	libya-krallik	1.00	0.00	57
+625	Sudan	1899-01-19	1902-05-14	ingiliz-sudani sudan-cumhuriyeti	1899-02-19	ingiliz-sudani	0.82	0.82	98
+625	Sudan	1902-05-15	1910-06-15	ingiliz-sudani sudan-cumhuriyeti	1902-06-15	ingiliz-sudani	0.83	0.83	96
+625	Sudan	1910-06-16	1914-04-20	ingiliz-sudani sudan-cumhuriyeti	1910-07-17	ingiliz-sudani	0.84	0.84	100
+625	Sudan	1914-04-21	1934-07-19	ingiliz-sudani sudan-cumhuriyeti	1914-05-22	ingiliz-sudani	0.84	0.84	100
+625	Sudan	1934-07-20	1955-12-31	ingiliz-sudani sudan-cumhuriyeti	1934-08-20	ingiliz-sudani	0.99	0.99	100
+625	Sudan	1956-01-01	2011-07-08	ingiliz-sudani sudan-cumhuriyeti	1956-02-01	sudan-cumhuriyeti	0.99	0.99	100
+651	Egypt	1899-01-19	1914-12-17	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	1899-02-19	osmanli	0.98	0.02	60
+651	Egypt	1914-12-18	1922-02-27	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	1915-01-18	misir-sultanligi	0.97	0.98	60
+651	Egypt	1922-02-28	1925-12-05	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	1922-03-31	misir-kralligi	0.97	0.98	60
+651	Egypt	1925-12-06	1967-06-09	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	1926-01-06	misir-kralligi	1.00	1.00	59
+651	Egypt	1967-06-10	1979-05-25	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	1967-07-11	birlesik-arap-cumhuriyeti	1.00	0.00	53
+651	Egypt	1979-05-26	2019-12-31	ingiltere misir-sultanligi misir-kralligi misir-arap-cumhuriyeti	1979-06-26	misir-arap-cumhuriyeti	1.00	1.00	59
