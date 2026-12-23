@@ -168,8 +168,8 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   kisa:"1456'da görülen Halley için anlatılan ünlü aforoz hikâyesini belgeler desteklemiyor.",
   metin:"Yaygın bir anlatıya göre Papa III. Callixtus, 1456'da gökte beliren kuyruklu yıldıza (sonradan Halley adını aldı) karşı bir bulla çıkarıp onu aforoz etti.\n\nCizvit astronom Johan Stein 1909'da arşivci Ranuzzi ile birlikte bullanın özgün belgelerini, vakayinâmeleri ve dönem tanıklıklarını inceledi ve hikâyenin asılsız olduğunu gösterdi. Ona göre söylenti, bullanın kuyruklu yıldızın görünmesinden ve buna bağlı yıldız falı kehanetlerinden kısa süre sonra yayımlanmasından doğmuş olabilir. Masal, Laplace'ın kaleminden sonra tutundu; 20. yüzyıl yayınlarında hâlâ \"Türklere ve kuyruklu yıldıza karşı\" dualardan söz edildi.",
   kesinlik:"iddia", olay:["1456-07-22|Belgrad kuşatmasının başarısızlığı"],
-  kaynak:"Costantino Sigismondi, \"Callisto III e la Cometa di Halley: la ricerca di Johan Stein SJ tra leggenda e storia\", arXiv:1402.7279",
-  yayin_adayi:true, ic_not:"23.12 okundu (5 s.). Stein'ın 1909 metni ayrıca okunmadı." },
+  kaynak:"Costantino Sigismondi, \"Callisto III e la Cometa di Halley: la ricerca di Johan Stein SJ tra leggenda e storia\", Gerbertus 5 (2014), s. 21-28 (arXiv:1402.7279)",
+  yayin_adayi:false, ic_not:"23.12 okundu (5 s.). Künye Gerbertus 5. cilt içindekiler sayfasından doğrulandı; derginin hakemli olduğuna dair beyan bulunamadı, yazar aynı zamanda derginin yayımcısı ve metin bir kitap tanıtımı. Stein'ın 1909 metni ayrıca okunmadı." },
 
 { id:"riv-iskenderiye-kutuphanesi-0642", tur:"tartisma",
   baslik:"İskenderiye Kütüphanesi'ni Halife Ömer mi yaktırdı?",
