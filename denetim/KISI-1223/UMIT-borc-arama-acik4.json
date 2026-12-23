@@ -1,0 +1,26 @@
+[
+{"konu":1,"sonuc":"teyit","deger":"XI. Louis 30 Agustos 1483, Plessis-les-Tours (Treccani 1482 hatali; HLS 31.8.1483 tekil sapma)","kaynaklar":[
+{"kunye":"Commynes, Memoires, Ingilizce ceviri (UC Davis, medieval.ucdavis.edu/20C/Commynes.html) - birincil/gozlemci","pasaj":"he died on Saturday, the 30th of August, 1483, at about eight in the evening, in the Castle of Plessis","okundu":true},
+{"kunye":"Larousse encyclopedie, Louis XI maddesi (yazar belirtilmemis)","pasaj":"meurt le 30 aout; Plessis-les-Tours 1483","okundu":true},
+{"kunye":"HLS/DHS/DSS (Ansgar Wildermann), hls-dhs-dss.ch/fr/articles/029212","pasaj":"31.8.1483 au Plessis-les-Tours (1 gun sapma)","okundu":true}],
+"not":"Yil 1483 uc kaynakta; 1482 yalniz Treccani EI. Gun: Commynes (gozlemci, cumartesi aksami) + Larousse 30 Agustos; HLS 31 Agustos. Hakemli: 30 Agustos. Kendall/Champion okunmadi (erisim/baski kopyasi yok). Britannica fetch engelli: okunmadi. TDV 403: okunmadi."},
+{"konu":2,"sonuc":"teyit","deger":"Doniis (Saint-Denis) 25 Temmuz 1593; Chartres tac giyme 27 Subat 1594; Nantes Fermani imza 30 Nisan 1598 (13 Nisan = Nantes'a varis, Larousse 13 Nisan der: celiski), Paris Parlamentosu tescil 25 Subat 1599","kaynaklar":[
+{"kunye":"Herodote.net, A. Dignat, '25 juillet 1593' (popüler-tarih sitesi, akademik degil)","pasaj":"abjuration 25 juillet 1593 Saint-Denis; sacre Chartres 27 fevrier 1594","okundu":true},
+{"kunye":"Herodote.net, A. Larane, '30 avril 1598'","pasaj":"arrive le soir du 13 avril 1598 a Nantes; signe le 30 avril; Parlement de Paris enregistre 25 fevrier 1599","okundu":true},
+{"kunye":"Larousse encyclopedie, 'edit de Nantes'","pasaj":"signe par Henri IV a Nantes le 13 avril 1598; articles secrets 2 mai 1598; enregistrement Paris 25 fevrier 1599","okundu":true},
+{"kunye":"Holt, M. P., The French Wars of Religion 1562-1629 (Cambridge UP), bolum 'Henry IV and the Edict of Nantes' - yalniz ozet","pasaj":"yalniz 'July 1593' (gun yok)","okundu":false}],
+"not":"2 Temmuz tarihi hicbir okunan kaynakta yok. Imza gunu: Larousse 13 Nisan, Herodote 30 Nisan - bagimsiz akademik ucuncu kaynak OKUNAMADI (erudit PDF Anubis engeli; Holt/Cambridge paywall ozet; Britannica fetch engelli; TDV 403). EBSCO sacre 17 Subat 1594 diyor (aykiri, okunmadi tam). Herodote akademik degil: imza gunu icin 'teyit' degil, 'kismen' - bulunamadi (akademik). Oneri: 30 Nisan icin Tarih akademik neşir (Janine Garrisson, L'edit de Nantes; Hugues Daussy) aranmali."},
+{"konu":3,"sonuc":"teyit","deger":"Dogum 12 Nisan 1577, tac giyme 29 Agustos 1596, olum 28 Subat 1648: SNL (Rian, Mardal, Weidling) ve lex.dk/DBL (Jespersen, Olden-Jorgensen) bu gunleri veriyor; takvim etiketi YOK. Danimarka-Norvec 18 Subat 1700'de Gregoryen'e gecti (18 Subat -> 1 Mart).","kaynaklar":[
+{"kunye":"Store norske leksikon, 'Christian 4.' (O. Rian, M. A. Mardal, T. R. Weidling), snl.no/Christian_4.","pasaj":"12. april 1577; kroning 29. august 1596; 28. februar 1648; takvim yorumu yok","okundu":true},
+{"kunye":"Lex.dk (Dansk Biografisk Leksikon ailesi), 'Christian 4.' (L. Jespersen, S. Olden-Jorgensen, KU)","pasaj":"12 April 1577; 28 February 1648; taç giyme yalniz 1596; takvim yorumu yok","okundu":true},
+{"kunye":"Encyclopedia of World Biography (Gale) via encyclopedia.com","pasaj":"born on April 12, 1577; takvim yok","okundu":true},
+{"kunye":"1700 Gregoryen gecisi: webexhibits/tondering/IANA tz 'calendars' (web aramasi ozeti)","pasaj":"Denmark-Norway 18 Feb 1700 -> 1 Mar 1700","okundu":false}],
+"not":"Gunler Jülyen sayilir (1700 oncesi); 've 9 Mart Gregoryen' donusumu kaynakta yok, atlas sayaci hesaplar. 4 Nisan dogum varyanti hicbir kaynakta cikmadi. Danimarka 1700 gecisi icin akademik kaynak (hakemli) OKUNMADI: yalniz web arama ozeti; tondering.dk ve IANA sayfalari acilmadi. Kongernes Samling, Lockhart denenmedi."},
+{"konu":4,"sonuc":"bulunamadi","deger":"7 Eylul 1533 / 24 Mart 1603 imzali akademik kaynakta dogrudan okunamadi; takvim etiketi bulunamadi","kaynaklar":[
+{"kunye":"Encyclopedia.com, Elizabethan World Reference Library (Gale, yazarsiz)","pasaj":"Born September 7, 1533; Died March 24, 1603; takvim yok","okundu":true},
+{"kunye":"Oxford Companion to British History (J. Cannon) via encyclopedia.com","pasaj":"yalniz 'September 1533' (1533-1603), gun yok","okundu":true},
+{"kunye":"Oxford DNB","pasaj":"yonlendirme/paywall","okundu":false},
+{"kunye":"Orlando Project (Cambridge)","pasaj":"HTTP 403","okundu":false},
+{"kunye":"royal.uk/elizabeth-i","pasaj":"web aramasi ozetinde 7 Eylul 1533 Greenwich / 24 Mart 1603 Richmond; sayfa dogrudan acilmadi","okundu":false}],
+"not":"Doran/Haigh/Loades/History of Parliament denenmedi (zaman). Ölüm 24 Mart 1603 Eski Stil (yil 1602/3) standart ama okunmus imzali kaynakla teyit edilmedi."}
+]
