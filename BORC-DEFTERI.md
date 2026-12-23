@@ -2308,3 +2308,9 @@ Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu otu
 | B-SD-HAVVA-1223-6 | 23.12 | HAVVA 23 ARALIK | **Batı Sahra hakemi: ikinci bağımsız akademik kaynak okunamadı** | Birincil BM S/11997 okundu (İspanya varlığının sonu 26.02.1976). Martínez Milán, «La descolonización del Sahara occidental», *Espacio, Tiempo y Forma* 1991 (core.ac.uk/download/475130479.pdf) ve Santano, «1975: el último año del Sahara Español», *Anuario de Estudios Atlánticos* 2016 (mdc.ulpgc.es) **403**; Internet Archive 23.12 öğlen **kapalı**. Harita günü 1976-04-14 kaldı (MACAIR kuralı). | ikinci kaynak okununca hakem | açık |
 | B-SD-HAVVA-1223-7 | 23.12 | HAVVA 23 ARALIK | **Kamerun fiilî bölüşüm günü 1916-02-16 kaynaksız** | Duala/Yaunde 1916-02-16 `fransa-cumhuriyet`; kaynak alanı 1922 FRUS devralması, 1916 gününü tarihlemiyor. İngiliz-Fransız geçici bölüşümünün (1916) günü **okunmadı**. | kaynak | açık |
 | B-SD-HAVVA-1223-8 | 23.12 | HAVVA 23 ARALIK | **IBS (Office of the Geographer) erişimi kesildi** | fall.fsulawrc.com DNS çözülmüyor, Wayback kapalı (23.12 öğlen). Anglo-Habeş 1902/1907, Vuçale 1889, Togo 1888/1897, Cerabub 1925 bu yüzden **denenmedi/okunmadı** (bulunamadı DEĞİL). | erişim dönünce HAVVA | açık |
+
+## BORÇ — İstanbul ortak işgali (EMRELİC, 23.12.2026, dal osmanli-istanbul-isgal-emrelic-1223)
+
+- **B-IST-1223-1:** `ispanyol-oran-2` künyesi (t 1792-09-12) kayıtlarla çelişiyor; künyeye dokunulmadı (CELISKI-DEFTERI Ç-EMRELIC-1223-IST1). Açık.
+- **B-IST-1223-2:** `isg:` yalnız kaynağın adıyla andığı 5 noktaya yazıldı. Rumeli Hisarı, Beykoz, Boğaziçi (Rumeli yakası), Çatalca, Gelibolu, Çanakkale ve çevresi için başlangıç günü/işgal tanığı okunmadı; semtlerin ayrı tahliye günleri de yazılmadı. Açık.
+- **B-IST-1223-3:** yeni 02.10.1923 maddesi ve künyenin üç maddesi çevrilmedi. Açık.
