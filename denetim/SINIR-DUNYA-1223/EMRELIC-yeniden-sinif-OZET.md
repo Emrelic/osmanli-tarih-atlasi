@@ -1,64 +1,105 @@
-# TASARIM sınıfındaki 69 satırın yeniden sınıflanması (EMRELİC, 23 Aralık 2026)
+# Sınıf tablosunun F8 kuralıyla yeniden hükümlenmesi (EMRELİC, 23 Aralık 2026)
 
-Tablo: `EMRELIC-yeniden-sinif.tsv`. Girdi: `origin/sinir-dunya-b-emrelic-1223:.../EMRELIC-B.tsv`.
-`data/` değiştirilmedi; denetle ve koşu çalıştırılmadı.
+Tablo: `EMRELIC-yeniden-sinif.tsv` (69 satır). `data/` değiştirilmedi; web'e gidilmedi, denetle ve koşu
+çalıştırılmadı. Bu turda yeni kaynak okunmadı.
 
-## Sayım (satır)
+## Kural (Emre, F8)
 
-| Yeni sınıf | Satır |
+Sahiplik katmanı (tabloda ve veride `s:` / `d:` / `v:`) **de jure devir gününü** (antlaşma / yürürlük)
+taşır. Fiilî askerî işgal sahiplik değildir; `isg:` katmanına yazılır. Önceki tur "fiilî gün `d:` olmalı"
+varsayımıyla hükmetmişti.
+
+| Hüküm | Ne zaman |
 |---|---|
-| TASARIM (atlas kaynakça fiilî, ya da fiilen kırılma gerekmiyor) | 23 |
-| VERİ | 6 |
-| TEYİTSİZ | 40 |
-| Toplam | 69 |
+| TASARIM | atlas günü de jure güne uyuyor, ya da toprak devri olmadığı için kırılma gerekmiyor |
+| VERİ | atlas fiilî işgal ya da belge / ilan gününü sahiplik diye yazmış |
+| KARAR GEREK | ilan (ya da tek taraflı işlem, antlaşmasız fetih, yalnız idare devri) de jure sayılır mı belirsiz |
+| TEYİTSİZ | de jure gün okunmuş kaynakta yok ve atlas gününün fiilî olduğu da gösterilemiyor |
 
-- 55 satır en az bir okunmuş kaynağa bağlandı, 14 satırın kaynağı okunmadı.
-- TEYİTSİZ 40 satırın çoğunda resmî/ilan günü okundu, **fiilî gün** okunamadı; bunlar eski sınıfı taşımaz.
-- `*` işaretli kaynaklar bu turda yeniden okunmadı; 10 olaylık sınamada (`EMRELIC-gun-sinama.md`) okunmuştu.
-- TASARIM satırlarının bir bölümünde atlasta o gün kırılma yoktur (boya). Orada "fiilî", kaynağın o gün
-  el değişimi göstermediği anlamındadır; atlasın boyasının bütün başlangıç günleri doğrulanmış değildir.
-- Okuma, betikle indirilen metnin ilgili pasajlarıdır; belgenin tamamı okunmadı.
+VERİ satırlarının çoğunda **doğru de jure gün bilinmiyor**: hüküm "atlasın günü yanlış katmanda"dır,
+yeni `s:` günü için `dejure_gunu` sütunundaki aday okunmadan veri yazılmaz.
 
-## VERİ adayları (uygulanmadı)
+## Sayım
 
-1. **Doğu Timor (19):** Baucau, Maliana, Suai, Lospalos yöresi Dili ile aynı gün değil.
-2. **Batı Şeria (32):** atlas Nablus'u 1967-06-05'te İsrail'e geçiriyor. Okunan metin 6 Haziran / 7 Haziran
-   anlatısı içinde verir; kesin gün için ikinci kaynak gerekir.
-3. **Keşmir (54, 56):** 1947-10-26 belge günüdür. Srinagar'da Hint askerî varlığı 27 Ekim hava köprüsüyle
-   başlar (Whitehead, Warwick tezi). Cammu ve Leh'in günü belirlenemedi.
-4. **1904 Fransız-Siyam (120, 121):** atlasta 1904 kırılması yok; Xaignabouri ile Champasak sağ yakasının bir
-   kısmı 1904 sözleşmesiyle devredildi (onay 1904-12-09). Champasak noktası atlasta 1893'ten Fransız.
+| Yeni hüküm | Satır | Sıra no |
+|---|---|---|
+| TASARIM | 12 | 25, 26, 43, 62, 63, 64, 83, 107, 108, 129, 130, 131 |
+| VERİ | 19 | 19, 20, 21, 32, 54, 56, 70, 71, 75, 89-94, 98, 99, 120, 121 |
+| KARAR GEREK | 16 | 3-6, 9-14, 72, 76, 84, 85, 101, 102 |
+| TEYİTSİZ | 22 | 44-46, 77, 80, 81, 86, 87, 95, 100, 111, 113-115, 127, 128, 132-137 |
 
-## Sınamada yanlış çıkan beş olay
+Önceki tur: 23 TASARIM, 6 VERİ, 40 TEYİTSİZ.
 
-- SSCB ardılları (3-14): atlas günü **ilan/yasa günü**. Fiilî gün hiçbir cumhuriyet için okunamadı.
-- Keşmir: VERİ (yukarıda). Doğu Timor: VERİ.
-- Suriye (92): önceki turda açıktı; LoC ülke etüdü 1920-07-25'te Fransızların Şam'ı aldığını yazar, **TASARIM**.
+## Emre'den istenen kararlar
 
-## Taslak maddeler: fiilî gün + ilan ayrı madde (uygulanmadı)
+1. **SSCB ardılları (3-6, 9-14):** `s:` günü ilan günü mü, 1991-12-26 mı? (26'sı görev metninden;
+   okunan kaynak SB1 25 Aralık istifasını anar.) Tek karar on satırı kapatır.
+2. **Tayvan (72, 76), Moğolistan (84, 85):** tek taraflı ilan / teslim töreni de jure sayılır mı?
+3. **Kıbrıs (101):** 1878 sözleşmesi idare devri, egemenlik sonra. Hangisi `s:`?
+4. **Antlaşmasız fetih (102, Lahsa 1913):** `VERI-YAPISI.md` TAHRİR ÖLÇÜTÜ "kendi idaresine katan `s:`
+   alır" der; F8 antlaşma ister. F8'in ortaçağ ve antlaşmasız fetihlere uygulanıp uygulanmadığı yazılmalı.
+   Aynı soru tanınmayan ilhaklarda (Doğu Timor 1976) de çıkar.
 
-İlan maddeleri zaten var: `m-018831` (Kırgızistan 1991-08-31), `m-018835` (Tacikistan 1991-09-09),
-`m-018838` (Azerbaycan 1991-10-18). Künyede ayrıca `m-031557`, `m-031607` (referandum, 12-29). SSCB sonu
-için `m-018846` (Alma-Ata, 12-21). Taranan: `data/kronoloji*.js`, `olaylar*.js`, `devletler.js`; ayrı bir
-"fiilî egemenlik" maddesi görülmedi.
+## `isg:` taslakları (uygulanmadı)
 
-Üç cumhuriyet için fiilî gün kaynaklanamadı. Taslak bu yüzden **ay düzeyindedir**; ayın kendisi de
-cumhuriyetteki yerel fiilî denetimi değil, Sovyet devletinin sona ermesini tarihler.
-Kaynak: US Office of the Historian, «The Collapse of the Soviet Union»
-(https://history.state.gov/milestones/1989-1992/collapse-soviet-union): Aralık başında BDT kuruldu;
-25 Aralık 1991'de Gorbaçov istifa etti ve Kremlin'deki Sovyet bayrağı indirildi.
+Satır satır biçim tabloda, `isg_taslagi` sütununda. Öne çıkanlar:
 
-| Taslak | t | Metin | ic_not |
-|---|---|---|---|
-| Tacikistan | 1991-12 (ay) | SSCB sona erdi; 9 Eylül'de ilan edilen Tacikistan bağımsızlığının üstünde Sovyet devleti kalmadı. | BEYANLI: ay düzeyi. Fiilî devrin günü bulunamadı; ilan ayrı maddede (m-018835). |
-| Azerbaycan | 1991-12 (ay) | SSCB sona erdi; 18 Ekim Anayasa Aktı'yla ilan edilen bağımsızlığın üstünde Sovyet devleti kalmadı. | BEYANLI: ay düzeyi. Fiilî devrin günü bulunamadı; ilan ayrı maddede (m-018838). |
-| Kırgızistan | 1991-12 (ay) | SSCB sona erdi; 31 Ağustos'ta ilan edilen Kırgızistan bağımsızlığının üstünde Sovyet devleti kalmadı. | BEYANLI: ay düzeyi. Fiilî devrin günü bulunamadı; ilan ayrı maddede (m-018831). |
+- **Doğu Timor (19):** `s: portekiz-timor` 1999-10-25'e dek; `isg: endonezya-cumhuriyeti` nokta nokta
+  (Dili 1975-12-07, Baucau 12-10, Maliana 10-16, Suai 1976-02-05, Lospalos yöresi 02-02).
+- **Batı Şeria (32):** `s: urdun-hasimi-krallik` sürer; `isg: israil-devleti` 1967-06-07 [gün teyitsiz].
+- **1917-1920 Levant ve Irak (89-94):** `d:` de jure güne dek; `isg: ingiltere` / `fransa-cumhuriyet`
+  işgal gününden. Manda boyasının başlangıç günleri (1920-07-01, 07-25, 1921) aynı ölçütle sınanmalı.
+- **Kore 1945 (70, 71, 75):** bugünkü iki askerî idare künyesi `s:`den `isg:`ye.
+- **Keşmir (54, 56):** bu işgal değil, gün düzeltmesi: 10-26 (belge) yerine 10-27 (kabul).
 
-Uygulanırsa: veri biçimi gün istediği için `1991-12-01` yazılıp "ay düzeyi" beyan edilmeli; `toprak`
-işareti konmamalı (haritada kırılma yok). Üç ayrı madde yerine `m-018846`ya beyan eklemek de yeterli olabilir.
+## Ayrı madde taslakları
 
-Ayrıca görülen: `m-018831` ve `m-018835`in `kaynak:` alanı LoC ülke etüdünü sayıyor; `m-018831`in `ic_not`u
-LoC'nin 30 Ağustos yazdığını kaydediyor.
+SSCB için önceki turda yazılan "fiilî devir" maddeleri (Tacikistan, Azerbaycan, Kırgızistan; ay düzeyi)
+F8'de sahiplik günü değildir ve `s:`e bağlanmaz. İlan maddeleri zaten var (`m-018831`, `m-018835`,
+`m-018838`); SSCB sonu için `m-018846` (Alma-Ata) var.
+
+- 1991-12-26 seçilirse: ilan maddeleri toprak işareti olmayan madde olur; 12-26'ya kırılmayı karşılayan
+  SSCB sonu maddesi gerekir (var olup olmadığı bu turda taranmadı).
+- İlan günü seçilirse: veri değişmez; ek madde gerekmez.
+
+## F8'e aykırı satırlar: öteki iki dal (değiştirilmedi)
+
+### `origin/sinir-dunya-c-emrelic-1223` · `EMRELIC-veri-taslak.md`
+
+| Bölüm | Satırdaki öneri | F8 karşılığı |
+|---|---|---|
+| §0 Gazze (33) | 1967-06-05 `s: israil` için "değişiklik önerilmiyor" | askerî işgal: `isg:` |
+| §2 Golan | taslak `isg:` (uygun); "Batı Şeria'da `s:israil` kullanılıyor, Emre kararı" | karar F8 ile verildi: Nablus da `isg:` |
+| §3 Hebron, Ramallah | `s:` 1948-05-14 Ürdün, 1967-06-07 İsrail, 1988-11-15 Filistin | 1967: `isg:`; 1948: işgal, `s:` günü ilhak (1950 adayı, okunmadı); 1988: ilan, KARAR |
+| §4 Birüssebi | `s:` 1948-05-14 Mısır, 1948-10-01 İsrail (Yoav Harekâtı) | iki uç da askerî: `isg:`; `s:` günü KARAR |
+| §6 Azad Keşmir | `s: pakistan` 1947-10-24 (geçici hükûmet) ve 11-26 (tahliye) | `isg: pakistan`; `s:` Keşmir zinciriyle (54) birlikte KARAR. Azad ilanı devir değildir |
+| §7 Bangladeş | `s: banglades` 1971-12-16 (teslim) | askerî teslim günü; ilan (03-26) / tanıma adayları, KARAR (Dakka'nın bugünkü zinciri de aynı) |
+| §9 Çamdo | `s:` 1950-10-01 (savaş) | `isg:`; `s:` 1951-05-23 antlaşmasında kalır |
+| §9 Güney Sahalin | okunursa `1945-09-02 → 1945-08-25` | öneri geri çekilmeli: 08-25 `isg:` günü olur; `s:` günü KARAR |
+
+Uygun görünenler: §1 Sina (`isg:`), §5 Singapur (1963-09-16 ve 1965-08-09 yasa / yürürlük), §8 Batı Yeni
+Gine (anlaşmaya dayalı devir).
+
+### `origin/sinir-dunya-b-emrelic-1223` · `EMRELIC-C-yama.md`
+
+| # | Satırdaki öneri | F8 karşılığı |
+|---|---|---|
+| 2 Golan | "Suriye zinciri + 1967-06 İsrail" (katman yazılmamış) | İsrail yalnız `isg:` |
+| 3 Batı Şeria güneyi | "1948-05-14 → Ürdün, 1967-06 → İsrail; Nablus kalıbı" | 1967 `isg:`; Nablus kalıbının kendisi aykırı |
+| 9 Gazze | "fiilî düşüş günü (06-06/07) teyit edilmeli" | o gün `isg:` günüdür, `s:` değişmez |
+| 10 Çamdo | 1950-10 → `cin-halk-cumhuriyeti` | `isg:` |
+| 11 Güney Sahalin | "Sovyet denetiminin kurulduğu gün (08-25)" | `isg:` |
+| 12 Azad Keşmir | "1947 sonrası Pakistan denetimi" | denetim = `isg:` |
+
+#1 Sina zaten `isg:` der; #7 Singapur yürürlük günüdür.
+
+## Sınırlar
+
+- "Atlas günü fiilî" hükmü, tablodaki kaynak notlarına ve atlasın `s:` dönemlerine (bu ağaçtan okundu)
+  dayanır. 90. satırda Amman'ın, 93'te Musul'un gününü ayrıca bir kaynak bu dalda okumadı; savaş içi
+  işgal günü olmalarına dayanıldı.
+- "Uymuyor" denen satırlarda de jure günlerin çoğu okunmadı; aday günler hatırlatmadır, kaynak değildir.
+- `*` işaretli kaynaklar ikinci turda yeniden okunmadı (`EMRELIC-gun-sinama.md`de okunmuştu).
 
 ## Kaynaklar (kısaltmalar)
 
@@ -86,10 +127,8 @@ LoC'nin 30 Ağustos yazdığını kaydediyor.
 | MY1, MY2 | FRUS 1909 belge 498; *Sejarah* (UM) makalesi, https://ejournal.um.edu.my/index.php/SEJARAH/article/download/60112/19453/187629 |
 | TH1 | 1904 Fransız-Siyam sözleşmesi, https://mjp.univ-perp.fr/constit/th1904.htm |
 
-## Okunamayanlar
+## İkinci turda okunamayanlar
 
 - Engel: `matsne.gov.ge` ("Access Denied"), `zakon.uchet.kz` (429), `archive.gov.ge` (403). Her birine tek istek.
 - Bağlanılamadı: `adilet.zan.kz`, `asj.upd.edu.ph`.
 - Bulunamayan sayfa (404): `avalon.law.yale.edu` (Kıbrıs), `ijaps.usm.my`, countrystudies.us (yemen/13, malaysia/7).
-- Önceki turda engelli ya da yasaklı sitelere (TDV dahil) istek yapılmadı.
-- Okunan sayfalarda bu turda yapay zekâya seslenen bir talimat görülmedi.

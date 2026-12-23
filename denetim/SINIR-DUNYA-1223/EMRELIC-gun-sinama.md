@@ -2,6 +2,11 @@
 
 EMRELİC, 23 Aralık 2026. `data/` değiştirilmedi, denetle ve koşu çalıştırılmadı.
 
+> **F8 notu (Emre):** sahiplik günü de jure devir günüdür; fiilî askerî işgal `isg:` katmanıdır. Bu rapor
+> "atlas günü fiilî gün mü" sorusunu ölçer; aşağıdaki "Atlas fiilî" bir **doğruluk hükmü değildir**.
+> Güncel hükümler `EMRELIC-yeniden-sinif.tsv` ve `-OZET.md`dedir (ör. Elviye-i Selâse, Güney Vietnam,
+> Kore kuzeyi, Doğu Timor: VERİ). Aşağıdaki ölçülen günler `isg:` günü adayıdır.
+
 ## Sonuç
 
 **Varsayım tutmadı.** 10 olaydan 4'ünde atlas fiilî günü gösteriyor, 5'inde gösterdiği gün
@@ -37,13 +42,12 @@ CShapes farkı topluca "TASARIM" sayılamaz; satır satır bakılmalı.
 
 ## Veri için aday işler (uygulanmadı)
 
-1. **Doğu Timor:** Baucau, Maliana, Suai ayrı güne alınmalı; Lautém (Moro) ve Viqueque ayrıca
-   ölçülmeli. Lospalos indirmesi Lautém yöresi içindir, Moro noktasının günü kaynakta açık
+1. **Doğu Timor:** `s:` Portekiz Timoru sürmeli, Endonezya `isg:` olmalı; Baucau, Maliana, Suai'nin
+   `isg:` başlangıçları ayrı gündür; Lautém (Moro) ve Viqueque ayrıca ölçülmeli. Lospalos indirmesi Lautém yöresi içindir, Moro noktasının günü kaynakta açık
    değil; Viqueque için kesin gün görülmedi.
-2. **Keşmir:** 10-26 mı 10-27 mi kararı için akademik kaynak okunmalı. Leh ve Cammu'nun fiilî
-   günü ayrıca bakılmadı.
-3. **Eski SSCB cumhuriyetleri:** atlas ilan gününü kullanıyor. Bu bir kural olarak
-   benimsenecekse sınıf adı "ilan günü (tasarım)" olmalı; "fiilî" denmemeli.
+2. **Keşmir:** F8'de `s:` günü katılımın kabulüdür (10-27, H1); asker varlığı gerekirse `isg:`.
+3. **Eski SSCB cumhuriyetleri:** atlas ilan gününü kullanıyor. İlanın de jure sayılıp
+   sayılmayacağı KARAR GEREK (ilan günü ya da 1991-12-26).
 
 ## Kaynaklar (okunanlar)
 
