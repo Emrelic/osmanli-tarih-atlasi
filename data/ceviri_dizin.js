@@ -895,7 +895,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ur_devlet.js",
-    "e558082d"
+    "14180ab9"
    ],
    [
     "ceviri_ur_olay_01.js",
