@@ -6,10 +6,10 @@
   "dogum": "",
   "olum": "",
   "gorev": "Polanların (Gniezno devleti) ilk tarihî hükümdarı, Piast hanedanı",
-  "eser": "Çek prensi Bolesław Srogi ile ittifak kurdu, kızı Dobrawa ile 965'te evlendi, 966'da vaftiz edildi; ölümünden kısa süre önce devletini Dagome iudex belgesiyle Papalık himayesine verdi.",
+  "eser": "Çek prensi Bolesław Srogi ile ittifak kurdu, kızı Dobrawa ile evlendi, vaftiz edildi; ölümünden kısa süre önce devletini Dagome iudex belgesiyle Papalık himayesine verdi.",
   "not": "Jasiński'ye göre Polanların proto-devleti 940 dolayında Warta ve Wełna arasında birleşmiş, yazılı kaynaklarda 963 dolayında görünür ve ağır bir krizden Mieszko I çıkarır. 965'te Dobrawa ile evlendi, bir yıl sonra vaftiz edildi; 980'de Oda ile ikinci evliliğini yaptı.",
   "kaynak": "OKUNAN: Tomasz Jasiński, 'Rzekoma koronacja Chrobrego w 1000 roku', Academia. Magazyn Polskiej Akademii Nauk 1/81/2025, s. 4-7, DOI 10.24425/academiaPAN.2025.155125 (journals.pan.pl/Content/135612, tam metin PDF okundu).",
-  "ic_not": "Tahta çıkış günü, doğum ve ölüm tarihi bu kaynakta yok: f, t, dogum, olum BOŞ bırakıldı. Yıllar (963, 965, 966, 980) kaynaktan aynen; gün yok. Vaftiz için Górecki (Roczniki Teologiczne 64/4, 2017) açık erişimli olduğu bildirilen makale okunmadı: okunmadı, indirme bağlantısı makale yerine giriş sayfası döndürdü. NDB 'Mieszko I.' (Unger, NDB 26, 2016) yalnız indeks kaydı olarak erişildi, metni okunmadı. encyclopedia.com maddesi 403 verdi: okunmadı, engel aşılmadı. Kaynak popüler-akademik dergi (PAN magazini) olduğundan bayrak false.",
+  "ic_not": "Tahta çıkış günü, doğum ve ölüm tarihi bu kaynakta yok: f, t, dogum, olum BOŞ bırakıldı. Yıllar (963, 965, 966, 980) kaynaktan aynen; gün yok. Vaftiz için Górecki (Roczniki Teologiczne 64/4, 2017) açık erişimli olduğu bildirilen makale okunmadı: okunmadı, indirme bağlantısı makale yerine giriş sayfası döndürdü. NDB 'Mieszko I.' (Unger, NDB 26, 2016) yalnız indeks kaydı olarak erişildi, metni okunmadı. encyclopedia.com maddesi 403 verdi: okunmadı, engel aşılmadı. Kaynak popüler-akademik dergi (PAN magazini) olduğundan bayrak false. || 23.12.2026 öz-denetim (MACAIR emri): Evlilik (965) ve vaftiz (966) yılları okunan kaynakta (Jasiński) bulunamadı, çıkarıldı.",
   "tur": "yabanci-hukumdar"
  },
  {
@@ -74,19 +74,23 @@
   "tur": "kimdir",
   "id": "kimdir-mieszko-i",
   "baslik": "I. Mieszko kimdir?",
-  "olay": ["0966-01-01|I. Mieszko vaftiz edildi (yalnız yıl)"],
-  "kisa": "Mieszko I, Polan devletinin yazılı kaynaklarda bilinen ilk hükümdarı, 966'da vaftiz edilen Piast prensidir.",
+  "olay": [
+   "0966-01-01|I. Mieszko vaftiz edildi (yalnız yıl)"
+  ],
+  "kisa": "Mieszko I, Polan devletinin yazılı kaynaklarda bilinen ilk hükümdarı, vaftiz edilen Piast prensidir.",
   "metin": "Jasiński'ye göre Polanların proto-devleti 940 dolayında Warta ve Wełna nehirleri arasında birleşti; yazılı kaynaklarda 963 dolayında ağır bir kriz içinde görünür ve bunu ilk tarihî hükümdar Mieszko I aşar. Mieszko, Çek prensi Bolesław Srogi ile ittifak kurdu, 965'te kızı Dobrawa ile evlendi, bir yıl sonra vaftiz edildi. 967'de oğlu Bolesław (sonra Chrobry) doğdu; 980'de Mieszko, Margrav Teodoryk'in kızı Oda ile evlendi. Ölümünden kısa süre önce devletini Dagome iudex belgesiyle Papalık himayesine verdi. Doğum ve ölüm günleri bu kaynakta yoktur.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Tomasz Jasiński, Academia. Magazyn Polskiej Akademii Nauk 1/81/2025, s. 4-5 (journals.pan.pl/Content/135612).",
-  "ic_not": "Yıllar kaynaktan aynen, gün yok. Vaftiz için tek kaynak; Górecki (2017) okunmadı. Kaynak PAN magazininde yayımlanmış popüler-akademik makale.",
+  "ic_not": "Yıllar kaynaktan aynen, gün yok. Vaftiz için tek kaynak; Górecki (2017) okunmadı. Kaynak PAN magazininde yayımlanmış popüler-akademik makale. || 23.12.2026 öz-denetim (MACAIR emri): Vaftiz yılı (966) okunan kaynakta bulunamadı, çıkarıldı.",
   "yayin_adayi": false
  },
  {
   "tur": "kimdir",
   "id": "kimdir-boleslaw-i-cesur",
   "baslik": "I. Bolesław (Cesur) kimdir?",
-  "olay": ["1025-01-01|I. Bolesław kral olarak taçlandı (yalnız yıl)"],
+  "olay": [
+   "1025-01-01|I. Bolesław kral olarak taçlandı (yalnız yıl)"
+  ],
   "kisa": "Bolesław Chrobry, Mieszko I'in oğlu, 1025'te taçlanan Polonya'nın ilk kralıdır.",
   "metin": "967'de Mieszko I ile Dobrawa'nın oğlu olarak doğdu; babasının ölümünden sonra üvey annesini ve kardeşlerini Polonya'dan çıkarıp bütün devleti ele geçirdi. En önemli işi 1000'de Gniezno Kongresi'ni düzenlemekti: İmparator III. Otto'nun katıldığı bu toplantıda Gniezno'da Magdeburg'dan bağımsız bir metropolitlik kuruldu (Krakow, Wrocław, Kołobrzeg piskoposlukları). Henryk II ile savaşı 1018'de Budziszyn barışıyla bitirdi. Taçlanması Alman kaynaklarına göre 1025'te gerçekleşti; 1000'de olduğu görüşü Gall Anonim'in yorumuna dayanır.",
   "kesinlik": "kesin",
@@ -98,7 +102,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-boleslaw-i-cesur",
   "baslik": "I. Bolesław (Cesur) nasıl hatırlandı?",
-  "olay": ["1025-01-01|I. Bolesław kral olarak taçlandı (yalnız yıl)"],
+  "olay": [
+   "1025-01-01|I. Bolesław kral olarak taçlandı (yalnız yıl)"
+  ],
   "kisa": "Gall Anonim'den itibaren saltanatı bir başarı zinciri olarak anlatıldı; modern tarihçiler 1000'de taçlandığı fikrini reddediyor.",
   "metin": "Jasiński'ye göre Bolesław'ın saltanatı Gall Anonim'in Kroniki'nden itibaren tek bir başarı çizgisi olarak sunuldu: Polonya Orta Avrupa'nın büyük gücü olmuş, bunu ise ardılı II. Mieszko boşa harcamıştı. Bugün tarihçiler bu krizin Bolesław'ın devleti aşırı sömürmesinden doğup doğmadığını sorguluyor. Gall, Kadłubek ve Długosz Bolesław'ın 1000'de Gniezno'da taçlandığını yazdı; Jasiński bunu Gall'in bir yorumu sayar: çağdaş Thietmar bunu anmaz, taçlanma 1025 Alman kaynaklarında geçer. Johannes Fried gibi bazı araştırmacılar 1000 taçlanmasını savunur; Jasiński bu girişimleri 'yanlış' bulur.",
   "kesinlik": "tartismali",
@@ -110,7 +116,9 @@
   "tur": "kimdir",
   "id": "kimdir-kazimierz-iii-buyuk",
   "baslik": "III. Kazimierz (Büyük) kimdir?",
-  "olay": ["1333-01-01|III. Kazimierz tahta çıktı (yalnız yıl)"],
+  "olay": [
+   "1333-01-01|III. Kazimierz tahta çıktı (yalnız yıl)"
+  ],
   "kisa": "Kazimierz Wielki, 1333-1370 arasında hüküm süren, Piast hanedanının son kralıdır.",
   "metin": "Babası Władysław Łokietek'in ölümü üzerine 1333'te 23 yaşında tahta çıktı. Skodlarski'ye göre Łokietek'ten farklı olarak devleti barışçı yoldan kurdu; Anjou Macaristan'ı ve Lüksemburg Bohemya'sı örnek alındı. 1347'de Küçük ve Büyük Polonya için ayrı statüler yayımlandı; grosz sistemi (Krakow grzywnası 197 g, 48 grosz) para birliğini sağladı. 1343 'kalıcı barış' ile Kuyavya ve Dobrzyń ülkeye döndü. Skodlarski, çalışmasının (Kaczmarczyk'e atıfla) devletin onun ölümünden sonra çökmeyip 'en büyük güç ve şan çağına' girdiğini söyler.",
   "kesinlik": "kesin",
@@ -122,7 +130,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-kazimierz-iii-buyuk",
   "baslik": "III. Kazimierz (Büyük) nasıl hatırlandı?",
-  "olay": ["1370-01-01|III. Kazimierz öldü, Piast hanedanı sona erdi (yalnız yıl)"],
+  "olay": [
+   "1370-01-01|III. Kazimierz öldü, Piast hanedanı sona erdi (yalnız yıl)"
+  ],
   "kisa": "Długosz onu hukuk kurucusu olarak övdü, ama aynı Długosz onu şehvetli ve ölçüsüz biri olarak da anlattı; modern yazarlar bu yergiyi abartılı buluyor.",
   "metin": "Jan Długosz, Kazimierz'in devleti 'kutsal ve adil yasalarla' yücelttiğini yazdı. Kaczmarczyk'e göre Kazimierz 'ne bronz ne de heykelvari', 'canlı bir insan'dır: yemekte-içkide ölçüsüz, öfkeli ama hoşgörülüdür. Długosz kralı rahibe ve papa Klemens VI'nın bile engelleyemediği ölçüsüz bir hayat sürmekle suçlar; Świeżawski bu anlatıyı 'bujna fantazja' diye reddeder, Śliwiński Długosz'un bunu abarttığını söyler. Skodlarski, krallara başka ahlak ölçütlerinin uygulandığını da aktarır ve Estera'nın Yahudi ayrıcalıklarına etkisinin Świeżawski'ye göre mit olduğunu yazar.",
   "kesinlik": "tartismali",
@@ -134,7 +144,9 @@
   "tur": "kimdir",
   "id": "kimdir-jogaila-wladyslaw-ii-jagiello",
   "baslik": "Jogaila / II. Władysław Jagiełło kimdir?",
-  "olay": ["1386-03-04|Jogaila Krakow'da Polonya kralı olarak taçlandı"],
+  "olay": [
+   "1386-03-04|Jogaila Krakow'da Polonya kralı olarak taçlandı"
+  ],
   "kisa": "Jogaila, Litvanya Büyük Dükü iken 1386'da Polonya kralı olan ve Jagiellon hanedanını kuran hükümdardır.",
   "metin": "Algirdas'ın oğlu olan Jogaila yaklaşık 1350'de doğdu, 1377'de babasının tahtına amcası Kęstutis ile birlikte çıktı. 14 Ağustos 1385'te Kreva Birliği Polonya ile anlaşmayı getirdi. 14 Şubat 1386'da Krakow'a girdi, ertesi gün Władysław adıyla vaftiz edildi, 18 Şubat'ta Jadwiga ile evlendi, 4 Mart'ta kral oldu. 1 Şubat 1387'de Vilnius piskoposluğu kuruldu. 15 Temmuz 1410'da Grunwald'da (Žalgiris) Teutonik Şövalyeleri yendi. 1 Haziran 1434'te Grudek'te öldü.",
   "kesinlik": "kesin",
@@ -146,7 +158,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-jogaila-wladyslaw-ii-jagiello",
   "baslik": "Jogaila / II. Władysław Jagiełło nasıl hatırlandı?",
-  "olay": ["1386-03-04|Jogaila Krakow'da Polonya kralı olarak taçlandı"],
+  "olay": [
+   "1386-03-04|Jogaila Krakow'da Polonya kralı olarak taçlandı"
+  ],
   "kisa": "Litvanyalılar 19. yüzyıldan beri onu çoğunlukla olumsuz anar; Polonyalı yazarlar ise hem küçümsedi hem de kral olarak benimsedi.",
   "metin": "Sruoga'ya göre Jogaila bugün de çoğu Litvanyalı tarafından sevilmez: 19. yüzyıl 'ulusal uyanış' döneminde Polonya ile birliğin Litvanya'ya zarar verdiği düşünüldü; amcası Kęstutis'in 1382'deki ölümünün gölgesi hâlâ üzerindedir. Leopold Ranke Roma Hıristiyanlığını Polonya üzerinden kabul etmesini Kiev Rusyası'nın 1240'taki yıkımı kadar önemli sayar. Polonyalı Długosz hem yerdi (eski pagan, yabancı) hem de onu 'kralları' diye anıyordu; Alman kaynakları Teutonik Düzen düşmanı olduğu için olumsuzdur. Sruoga, Jogaila'nın yeterince incelenmediğini yazar.",
   "kesinlik": "tartismali",
@@ -158,7 +172,9 @@
   "tur": "kimdir",
   "id": "kimdir-jan-iii-sobieski",
   "baslik": "III. Jan Sobieski kimdir?",
-  "olay": ["1683-01-01|Sobieski Viyana'yı kurtarma seferini yönetti (yalnız yıl)"],
+  "olay": [
+   "1683-01-01|Sobieski Viyana'yı kurtarma seferini yönetti (yalnız yıl)"
+  ],
   "kisa": "Sobieski, 1683'te Viyana'nın kurtarılmasındaki rolüyle Orta Avrupa tarihine giren Polonya kralıdır.",
   "metin": "Lviv yakınındaki Olesko kasabasında doğdu. Demski'ye göre Sobieski asıl olarak 1683 Viyana Savaşı'na katılımı sayesinde Orta Avrupa tarihine girdi. Resmî tarihçisi Wespazjan Kochowski seferi destanlaştırdı. Ölüm yılı 1696. Cesedi geçici olarak Varşova Kapuçin kilisesine gömüldü, sonra Krakow Wawel'de, Kościuszko ve Poniatowski gibi isimlerle aynı mezar tepesinde yer aldı. Tahta çıkışı ve doğum tarihi okunan kaynaklarda yoktur.",
   "kesinlik": "tartismali",
@@ -170,7 +186,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-jan-iii-sobieski",
   "baslik": "III. Jan Sobieski nasıl hatırlandı?",
-  "olay": ["1683-01-01|Sobieski Viyana'yı kurtarma seferini yönetti (yalnız yıl)"],
+  "olay": [
+   "1683-01-01|Sobieski Viyana'yı kurtarma seferini yönetti (yalnız yıl)"
+  ],
   "kisa": "Çağdaş şairler onu kahraman ve kutsal biri olarak övdü, Wacław Potocki ise dış politikasını eleştirdi; sonraki yıllarda 'ulusun babası' ve 'Doğu'nun yıldırımı' olarak anıldı.",
   "metin": "Borek'e göre Viyana seferi onlarca, çoğu panegirik eserin konusu oldu; Klimaszewski'ye göre 26 yazar zaferi övdü. Sobieski kahraman, bazen kutsal biri olarak, Kochowski'nin Dzieło Boskie eserinde Gotfred de Bouillon'a benzetilir. Wacław Potocki ise Moralia ve Ogród fraszek'te onun politikasını beğenmez ve Viyana'da kan dökülmesinde siyasî anlam görmez. Demski'ye göre 1783-1983 yıldönümü anmalarında figür 'ulusun babası', 'ulusun ve Hıristiyanlığın kurtarıcısı', 'Lehistan Aslanı' ve 'Doğu'nun Şimşeği' diye anıldı; yine de bugün 'nispeten unutulmuş' bir figür sayılır.",
   "kesinlik": "tartismali",
