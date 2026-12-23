@@ -1,0 +1,25 @@
+# Bilim-teknoloji kartları — parti notları (23 Aralık 2026)
+
+## Parti 1 (commit 05ca49fc9): 13 kart yazıldı — ekokuma_bilim_01/02/03.js
+
+Yazılan: İstanbul Rasathanesi (tartışmalı, yayin_adayi false) · Celâlî takvimi · Sinan'ın mimarbaşılığı 1538 · Gevher Nesibe/Sivas darüşşifası · Yıldırım Darüşşifası · Tıphâne-i Âmire · çiçek aşısı/Jenner · Yahudi matbaası 1493 · Pasteur kuduz aşısı · Humbaracı ocağı · Mühendishâne/Tott · Hicaz Demiryolu · Şirket-i Hayriyye.
+
+## KAYNAK OKUNAMADI / ATLANDI (borç)
+- Merâga Rasathanesi (m-007301): TDV+Iranica 403, DergiPark 429, Köprülü Belleten 1942 taranmış görüntü. Okunmadı.
+- El-Cezerî (m-006445): TDV 403, İSAM PDF metni çıkmadı. Okunmadı.
+- Zîc-i Uluğ Bey (m-009532): yalnız akademik olmayan web sayfası okundu; atlandı.
+- Süleymaniye (m-011329), Selimiye (m-011600): uygun kaynak okunamadı (mevcut mimari kartlar var).
+- Tokat Pervâne Darüşşifası (m-007560): TDV 403; kart Tokat'ı bağlamadı.
+- Lâgarî/Hezarfen (m-012300, m-012383): TDV doğrulama sayfası + DergiPark PDF okunamadı.
+- Telgraf İstanbul (m-015596): TDV yönlendirme; okunamadı.
+- Tersâne-i Âmire/Gelibolu (m-010568, m-008918): TDV 'Tersane' Osmanlı'yı kapsamıyor.
+- Not: TDV, çok istekten sonra bot doğrulamasına yönlendiriyor; aşılmadı.
+
+## ÇELİŞKİ ADAYLARI (düzeltme bu oturumun işi değil; MAC/çelişki defterine)
+- m-013863 (1773-01-01 "Mühendishâne kuruldu"): TDV 1773'ü yanıltıcı bulur, açılışı 29 Nisan 1775 verir (m-013907 ile uyumlu).
+- m-013442/m-013444 (1733 Humbaracı): TDV 'Humbaracı Ahmed Paşa' 1733'ü anmaz (çağrı 1731 sonrası); 601 kişi sayısı o maddede yok.
+- m-015512 (Şirket-i Hayriyye 1851-01-01): TDV kuruluş kararını 1850 sonuna (7 Aralık 1850) bağlar, ilk seferleri 1852; 1851 açıkça geçmez.
+- m-016609 (Hicaz Demiryolu "Şam'da başlaması"): TDV 1 Eylül 1900 resmî törenden sonra başladığını söyler, inşaat Şam–Der'â arasındadır; törenin Şam'da olduğu kaynakta yok.
+- m-011616/m-011684 (İstanbul Rasathanesi): Demir, Belleten 57/218 (1993): inşaat 1576, en geç 1577 (Tekeli); Miroğlu belgesi 1575 öncesini gösterir. "Hatt-ı hümâyunla" ifadesi kaynakta yok; yıkım 4 Zilhicce 987 (22 Ocak 1580) gecesi Kılıç Ali Paşa.
+- m-014282 (Jenner 1796-05-14) ve m-016331 (Pasteur 1885-07-06): kaynak yalnız yılı doğrulayan metinlerde okundu; Pasteur günü aynı, ama "ilk hasta" tartışmalı (Meister ilk değil).
+- m-015004 (Tıphâne 1827-03-14): gün Kantar 2026'da Kara 2023'e atıfla geçiyor (ikincil).
