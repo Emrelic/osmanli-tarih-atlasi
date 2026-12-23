@@ -1035,5 +1035,131 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1937), \"TEOFILO imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/teofilo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1937.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-leon-vi",
+  "baslik": "VI. Leon kimdir?",
+  "olay": [
+   "0886-08-29|I. Basileios öldü, VI. Leon tahta çıktı"
+  ],
+  "kisa": "VI. Leon, hukuk derlemesi Basilika ile anılan, \"Bilge\" lakaplı Makedon hanedanı imparatorudur.",
+  "metin": "866'da Eudokia Ingerina'dan doğdu; Basileios'un resmî oğluydu, ama kimi vakanüvisler babasının III. Mikhail olduğunu yazar. Ağabeyi ölünce veliaht oldu ve 886'da tahta çıktı. Patrik Photios'un öğrencisiydi; hukuku Basilika derlemesiyle yeniden düzenledi, saray görevlerini ve loncaları kurallara bağladı. Dördüncü evliliğine karşı çıkan patrik Nikolaos'u görevden aldırdı. Savaşta zayıf kaldı: Araplar Sicilya'yı aldı, 904'te Thessalonica yağmalandı; Bulgar çarı Simeon karşısında barış için toprak bırakıp haraç ödedi. Yerine, bu evlilikten doğan oğlu Konstantinos veliaht olarak hazırlanmıştı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"LEONE VI il Saggio, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/leone-vi-il-saggio-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1933. ÇELİŞKİ: Treccani ölümü 11 Mayıs 911 verir, kişi kaydı (CMH) 912; karta ölüm yılı yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-leon-vi",
+  "baslik": "VI. Leon nasıl hatırlandı?",
+  "olay": [
+   "0886-08-29|I. Basileios öldü, VI. Leon tahta çıktı"
+  ],
+  "kisa": "Pernice kültüre hizmetini över, yazılarını ise üstün bir zekânın ürünü saymaz; savunmayı gevşek bulur.",
+  "metin": "Angelo Pernice, Leon'un beden eğitimi ve silahtan çok oturarak çalışmayı sevdiğini, \"bilge\" ve \"filozof\" adlarıyla tarihe geçtiğini yazar. Vaaz, ayin duası ve şiirlerinin üstün bir zekâyı göstermediğini, ama Photios'un Bizans'ta yarattığı düşünce ortamını sürdürerek kültürü desteklediğini söyler. Basilika'yı Yunan-Roma ya da Bizans hukukunun en eksiksiz anıtı sayan değerlendirmeyi aktarır. İmparatorluğun savunmasını ise onun saltanatında gevşek diye niteler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"LEONE VI il Saggio, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/leone-vi-il-saggio-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1933. ÇELİŞKİ: Treccani ölümü 11 Mayıs 911 verir, kişi kaydı (CMH) 912; karta ölüm yılı yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ioannes2-komnenos",
+  "baslik": "II. Ioannes Komnenos kimdir?",
+  "olay": [
+   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+  ],
+  "kisa": "II. Ioannes, babası Aleksios'un yeniden fetih siyasetini Anadolu, Balkanlar ve Kilikya'da sürdüren Komnenos imparatorudur.",
+  "metin": "1088'de doğdu; 1092'den beri ortak imparatordu, 15 Ağustos 1118'de babasının yerine geçti ve büyük kız kardeşi Anna'nın taht iddiasını kırdı. Peçenek, Sırp ve Macar sorunlarıyla uğraştı; 1122'de başlayan Venedik savaşı Venediklilerin üstünlüğüyle bitti. Anadolu'da Kastamonu'yu geri aldı. 1136'da Kilikya'ya girip Adana, Tarsus ve Anazarbos'u aldı; 1137'de Antakya prensi Raimond'u üstünlüğünü tanımaya zorladı. Halep yönündeki sefer Şeyzer önünde sonuçsuz kaldı. Antakya'yı almayı tasarlarken 8 Nisan 1143'te ordugâhta öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"GIOVANNI II Comneno, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/giovanni-ii-comneno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1933. Madde \"Melitene Türk devleti\"nin dağıldığını ve Kastamonu seferini yıl yaklaşık verir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ioannes2-komnenos",
+  "baslik": "II. Ioannes Komnenos nasıl hatırlandı?",
+  "olay": [
+   "1118-08-15|I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı"
+  ],
+  "kisa": "Cognasso'ya göre Bizans geleneği onu erdemleri yüzünden \"Kaloioannes\" diye yüceltti.",
+  "metin": "Francesco Cognasso, Bizans geleneğinin Ioannes'i yücelttiğini ve ona \"Kaloioannes\", yani iyi Ioannes adını verdiğini yazar; bunun sebebi beden güzelliğinden çok erdemleri ve güzel ahlaki nitelikleridir. Aynı maddede Cognasso, imparatorun Anadolu'daki Müslümanların gücünün tükendiğine inandığını ve yanıldığını da belirtir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"GIOVANNI II Comneno, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/giovanni-ii-comneno-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1933. Madde \"Melitene Türk devleti\"nin dağıldığını ve Kastamonu seferini yıl yaklaşık verir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-andronikos1-komnenos",
+  "baslik": "I. Andronikos Komnenos kimdir?",
+  "olay": [
+   "1183-09-01|I. Andronikos Komnenos II. Aleksios'la ortak imparator oldu"
+  ],
+  "kisa": "I. Andronikos, çocuk imparator II. Aleksios'u öldürtüp tahtı alan ve 1185 ayaklanmasında linç edilen Komnenos hükümdarıdır.",
+  "metin": "1120 dolayında doğdu; I. Aleksios'un torunuydu. Kuzeni I. Manuel'e karşı komplolar yüzünden dokuz yıl hapis yattı, 1164'te kaçtı; yıllarca Rus, Haçlı ve Türk saraylarında dolaştı. Manuel ölünce naipliğin zayıflamasından yararlanıp başkente geldi; halk İtalyan tüccar mahallelerine saldırıp yağmaladı. Manuel'in ailesini tek tek ortadan kaldırdı, II. Aleksios'la taç giydikten sonra onu boğdurdu. Aristokrasi ve bürokrasiyle sert biçimde uğraştı. 1185'te Sicilya Normanları Thessalonica'yı aldı; 11 Eylül'de Angelos ailesinin önderliğinde ayaklanma çıktı. Andronikos yakalanıp işkenceyle öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANDRONICO I, Comneno, imperatore d'Oriente dal 1183 al 1185\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/andronico-i-comneno-imperatore-d-oriente-dal-1183-al-1185_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1929. Kayıt saltanatı 1182-1185 verir (iktidara geliş); madde 1183-1185.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-andronikos1-komnenos",
+  "baslik": "I. Andronikos Komnenos nasıl hatırlandı?",
+  "olay": [
+   "1183-09-01|I. Andronikos Komnenos II. Aleksios'la ortak imparator oldu"
+  ],
+  "kisa": "Cognasso reformlarını hazine ve yoksullar yararına olabilir bulur, düşüşünü son yeniden düzenleme girişiminin çöküşü sayar.",
+  "metin": "Francesco Cognasso, Andronikos'un eski saraylılardan öç alırken taşra aristokrasisinin ve bürokrasinin zorbalığıyla da savaşmaya çalıştığını, bunu görünüşe göre hazine ve yoksul sınıflar yararına yaptığını yazar. Reformların şiddetle uygulanması ise kentlerde ayaklanma doğurdu ve karşı çıkışa toprak sahibi aristokrasi önderlik etti. Cognasso'ya göre onunla birlikte Bizans devletini yeniden düzenlemeye dönük son girişim de başarısız oldu.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANDRONICO I, Comneno, imperatore d'Oriente dal 1183 al 1185\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/andronico-i-comneno-imperatore-d-oriente-dal-1183-al-1185_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1929. Kayıt saltanatı 1182-1185 verir (iktidara geliş); madde 1183-1185.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-andronikos2-palaiologos",
+  "baslik": "II. Andronikos Palaiologos kimdir?",
+  "olay": [
+   "1282-12-11|VIII. Mihail Palaiologos öldü, II. Andronikos tahta çıktı"
+  ],
+  "kisa": "II. Andronikos, VIII. Mikhail'in oğlu olup Osmanlı yükselişi döneminde hüküm süren ve torununca devrilen Bizans imparatorudur.",
+  "metin": "1258'de Nikaia'da doğdu, 1273'te ortak imparator ilan edildi ve 11 Aralık 1282'de babasının yerine geçti. Önce, babasının Roma'ya yakın siyasetinden beri bölünmüş Ortodoks kilisesini yatıştırmaya yöneldi; katı Ortodoksluk üstün geldi. Ceneviz ittifakına güvenip silahlanmayı azalttı. 1295'te oğlu IX. Mikhail'i ortak yaptı. Katalan Bölüğü'nü ücretle tuttu, ama anlaşmazlık Trakya ve Makedonya'da korkunç bir savaşa döndü. Son yıllarını torunu III. Andronikos'la çekişerek geçirdi; 1328'de torunu başkenti aldı ve onu manastıra kapattı. 13 Şubat 1332'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANDRONICO II Paleologo, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/andronico-ii-paleologo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1929.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-andronikos2-palaiologos",
+  "baslik": "II. Andronikos Palaiologos nasıl hatırlandı?",
+  "olay": [
+   "1282-12-11|VIII. Mihail Palaiologos öldü, II. Andronikos tahta çıktı"
+  ],
+  "kisa": "Cognasso, Osmanlı gücü büyürken Andronikos'un karşı koyacak yetenek ve güçten yoksun olduğunu yazar.",
+  "metin": "Francesco Cognasso'ya göre Anadolu'da Osmanlı gücü büyürken Andronikos'un, hızla ağırlaşan bu durumu karşılayacak ne yeteneği ne de kuvveti vardı. Aynı maddede Katalan Bölüğü'nün ücretle tutulmasının ardından çıkan savaşın devleti zayıflattığı ve Türklerin Ege ile Marmara kıyılarındaki ilerleyişine karşı koyamaz hâle getirdiği belirtilir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1929), \"ANDRONICO II Paleologo, imperatore d'Oriente\", yazar Francesco Cognasso: https://www.treccani.it/enciclopedia/andronico-ii-paleologo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Cognasso 1929.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-manuel2-palaiologos",
+  "baslik": "II. Manuel Palaiologos kimdir?",
+  "olay": [
+   "1425-07-21|II. Manuel Palaiologos öldü"
+  ],
+  "kisa": "II. Manuel, Osmanlı baskısı altında Avrupa'dan yardım arayan ve aynı zamanda yazar olan Bizans imparatorudur.",
+  "metin": "1391'de babası V. Ioannes'in yerine geçti ve hemen Osmanlı sultanıyla karşı karşıya kaldı. 1396 Haçlı seferinden sonra Fransa, Almanya ve İngiltere'yi dolaşıp yeni bir Haçlı seferi için destek aradı, sonuç alamadı. Bayezid'in Ankara'da Timur'a esir düşmesi Konstantinopolis'i rahatlattı; I. Mehmed'le barışı korudu ve bazı şehirleri geri aldı. Korinthos kıstağındaki Heksamilion surunu onarttı. 1421'den sonra Mustafa'yı II. Murad'a karşı destekledi; Murad 1422'de başkente saldırdı, Manuel barışı ağır bedelle satın aldı. 1425'te tahtı VIII. Ioannes'e bırakıp keşiş oldu ve aynı yıl öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1934), \"MANUELE II Paleologo, imperatore d'oriente\", yazar Nicola Turchi: https://www.treccani.it/enciclopedia/manuele-ii-paleologo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Turchi 1934. Metinde 1391-1396 arasındaki cümle sayfada bozuk; Ankara ve sonrası kullanıldı. \"Nasıl hatırlandı\" kartı yazılmadı: değerlendirme \"bilgili adam\" cümlesiyle sınırlı.",
+  "yayin_adayi": true
  }
 ];
