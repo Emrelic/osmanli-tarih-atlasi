@@ -25,7 +25,7 @@ Yazım sırası (haftalık limit sıfırlanınca): öncelik 1 → 6'şar kartlı
 | 10 | Hobbes | 1588/1679 | 1 | bağ yok | SEP 'Hobbes' | 0 | yok |
 | 11 | Hume | 1711/1776 | 1 | bağ yok | SEP 'Hume' | 0 | yok |
 | 12 | J. S. Mill | 1806/1873 | 1 | bağ yok | SEP 'Mill' | 0 | yok |
-| 13 | Kant | 1724/1804 | 1 | 1685-01-01|Dört gümrük limanı açıldı (Kanton · Xiamen · Ningbo · Şanghay); 1757-01-01|Kanton Sistemi — dış ticaret tek limana kısıtlandı; 1923-09-01|Büyük Kantō Depremi Tokyo ve Yokohama'yı yerle bir etti | SEP 'Kant' | 1 | yok |
+| 13 | Kant | 1724/1804 | 1 | 1923-09-01|Büyük Kantō Depremi Tokyo ve Yokohama'yı yerle bir etti | SEP 'Kant' | 0 | yok |
 | 14 | Konfüçyüs | -551/-479 | 1 | 1313-01-01|Konfüçyüsçü sınav sistemi (keju) yeniden ilan edildi | SEP 'Confucius' | 0 | yok |
 | 15 | Kâtib Çelebi (düşünür) | 1609/1657 | 1 | ZAYIF (gövdede geçer): 1648-01-01|Kâtib Çelebi'nin Cihannümâ'yı ilk kez yazmaya başlaması; 1654-12-01|Kâtib Çelebi'nin Cihannümâ'yı yeni baştan yazmaya girişmesi | TDV 'Kâtib Çelebi' | 0 | yok |
 | 16 | Laozi (Daodejing) | -6/-4. yy | 1 | bağ yok | SEP 'Laozi' | 0 | yok |
