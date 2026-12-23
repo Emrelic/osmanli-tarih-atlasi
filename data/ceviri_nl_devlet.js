@@ -1264,7 +1264,7 @@ Ceviri.ekle("nl","devlet",{
 "luba":["Luba-rijk", "3abb7c04"],
 "lubeck-sehri":["Vrije Rijksstad Lübeck", "d2c4b4eb"],
 "lubnan-cumhuriyeti":["Republiek Libanon (onafhankelijk)", "bddf450e"],
-"lubnan-emirligi":["Emiraat Libanon (Ma'noğulları · Şihaboğulları)", "386d1e35"],
+"lubnan-emirligi":["Emiraat Libanon (Ma'n-dynastie · Shihab-dynastie)", "386d1e35"],
 "lubnan-kaymakamliklari":["Dubbel kaymakamaat van Libanonberg (christelijke en Druzische kaymakamaten)", "e164c7b2"],
 "lucca-cumhuriyeti":["Republiek (Commune) Lucca", "0a6e2753"],
 "lucca-dukaligi":["Hertogdom Lucca", "f94b2555"],

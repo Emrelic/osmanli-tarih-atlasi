@@ -611,7 +611,7 @@ Ceviri.ekle("fr","arayuz",{
 "(öteki devletlerin kronolojilerinden dünya çapında önemli olaylar — Amerika'nın keşfi, Fransız İhtilali gibi; dünya önemi puanına göre":["(événements d'importance mondiale tirés des chronologies des autres États — comme la découverte de l'Amérique ou la Révolution française ; selon le score d'importance mondiale", "9fcf8da4"],
 ") YOK":[") ABSENT", "5c57a571"],
 ") ama kontrol.onay {kim, gun} yok":[") mais kontrol.onay {kim, gun} absent", "6b0dab8f"],
-") dışında — okunur, harita bu tarihe gidemez.":[") — lisible, mais la carte ne peut pas aller à cette date.", "427a0479"],
+") dışında — okunur, harita bu tarihe gidemez.":[") : hors plage — lisible, mais la carte ne peut pas aller à cette date.", "427a0479"],
 ") dışında — zaman çubuğu ve harita":[") en dehors — barre du temps et carte", "4c40d372"],
 ") fiilen kimin elindeydi — işgaller işgalcinin KOYU tonunda":[") entre les mains de qui il était de fait — les occupations dans la teinte FONCÉE de l'occupant", "f1dc2319"],
 ") — bir satıra tıkla, kronolojisi açılsın":[") — cliquez sur une ligne pour ouvrir sa chronologie", "a7ceb2e5"],
