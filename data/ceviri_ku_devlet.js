@@ -964,7 +964,7 @@ Ceviri.ekle("ku","devlet",{
 "italyan-karadag":["Walîtiya Îtalî ya Çiyayê Reş", "6eb4dc56"],
 "italyan-libya":["Lîbyaya Îtalî", "471cc99f"],
 "italyan-somali":["Somalîya Îtalî (Koloniya Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Emaneta Dewletên Hevalbend û Hevkar ên Sereke (Saint-Germain xal 91)", "9b2a7a09"],
+"itilaf-emaneti":["Emaneta Hevalbendan (Peymana Versailles xal 99/100, Peymana Saint-Germain xal 91)", "c40553b7"],
 "ivrea-markizligi":["Markîziya Ivreayê", "73ec8ecd"],
 "izlanda":["Îzlanda", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Îzlanda (di bin taca Norwêc/Danîmarkayê de)", "80d6df33"],

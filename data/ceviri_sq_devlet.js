@@ -964,7 +964,7 @@ Ceviri.ekle("sq","devlet",{
 "italyan-karadag":["Guvernatorati Italian i Malit të Zi", "6eb4dc56"],
 "italyan-libya":["Libia Italiane", "471cc99f"],
 "italyan-somali":["Somalia Italiane (Kolonia Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Amaneti i Fuqive Kryesore Aleate dhe të Asocuara (Saint-Germain neni 91)", "9b2a7a09"],
+"itilaf-emaneti":["Kujdestaria e Aleatëve (Traktati i Versajës, nenet 99/100, Traktati i Saint-Germain, neni 91)", "c40553b7"],
 "ivrea-markizligi":["Markizati i Ivresë", "73ec8ecd"],
 "izlanda":["Islanda", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Islanda (nën kurorën norvegjeze/daneze)", "80d6df33"],
