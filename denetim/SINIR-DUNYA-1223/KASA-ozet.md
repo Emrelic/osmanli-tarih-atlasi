@@ -86,3 +86,23 @@ Yalniz 305 Avusturya 1918-11-03. Malta ve Danzig poligonunda ornek yerlesim sina
 - Ic ozerklikler ve mikro devletler (Andorra, San Marino, Liechtenstein vb.) bu dosyada yok;
   Osmanli'ya bagli ozerk yapilar ayri izlenmiyor.
 - Veri 2019-12-31'e kadar uzaniyor; bu tarama 2000-12-31'de kesildi.
+
+## Ek (23 Aralik 2026, ikinci tur): GUN-FARK siniflari ve duzeltmeler
+Olcut: harita kirilma gunu = fiili egemenlik/denetim degisimi; ilan, referandum, tanima, yururluk ayri madde.
+`KASA-olaylar.tsv` yeni sutunlar: `gunfark_sinif`, `gunfark_not`. `KASA-cshapes.py` yeniden kosarsa bu sutunlar SILINIR.
+
+| Sinif (29 GUN-FARK) | Satir |
+|---|---|
+| ILAN-RESMI | 16 |
+| GERCEK-FARK | 0 |
+| SINIFLANAMADI | 13 |
+
+Ek olarak Ukrayna satiri (KIRILMA-YOK, kunye -124 g) ILAN-RESMI. Siniflama atlas maddelerinin `kaynak`
+alanindaki kayda dayanir; o kaynaklar bu turda yeniden okunmadi. Agir 5 oneri: `KASA-agir5-oneri.md`.
+
+### Duzeltmeler (yukaridaki liste icin)
+- `KASA-cshapes.py` yalniz `olaylar*` + `kronoloji_sinir*` tarar; diger `KRONOLOJI_*` ve `devletler.js`
+  kunye kronolojisi DISARIDA. "MADDE-YOK" bu yuzden yaniltici: Kibris (m-017013), Bukres 1918 (m-017310),
+  Izlanda 1944 (m-029740), Paris 1947 (m-029931) VAR. Kalan MADDE-YOK satirlari bu gozle yeniden taranmadi.
+- Madde 1: 8.019 km2'lik CShapes satiri Bratislava koprubasi degil, guney Slovakya'nin tamami (atlas fiili
+  04.04.1945'te cevirmis). Koprubasinin uc koyu CShapes esiginin (10.000 km2) altinda, ayri bir kucuk konu.
