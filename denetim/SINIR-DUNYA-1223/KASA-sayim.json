@@ -1,0 +1,37 @@
+{
+ "olay": 139,
+ "hukum": {
+  "UYUMLU": 82,
+  "GUN-FARK": 29,
+  "KIRILMA-YOK": 13,
+  "MADDE-YOK": 14,
+  "ESLEME-BELIRSIZ": 1
+ },
+ "tip": {
+  "baskent": 8,
+  "yokolus": 10,
+  "dogus": 36,
+  "sinir": 75,
+  "statu": 10
+ },
+ "sinir_ortak": 16,
+ "kunyesiz": {
+  "isa-celebi": 63,
+  "mehmed-celebi": 140,
+  "suleyman-celebi": 277,
+  "__BOSLUK__": 1430,
+  "sovalye": 1,
+  "musa-celebi": 208,
+  "sirbistan": 2,
+  "atinadukaligi": 4,
+  "arnavutluk": 1,
+  "ceneviz": 4,
+  "sardinya": 7,
+  "kaffa": 2,
+  "vollayta": 1,
+  "sidamo": 1,
+  "bulgaristan": 3,
+  "yemen": 2,
+  "hicaz": 2
+ }
+}

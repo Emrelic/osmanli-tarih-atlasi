@@ -1,0 +1,130 @@
+gwcode	cs_ad	cs_f	cs_t	aday_idler	ornek_gun	yerlesim_cogunluk	pay	aday_payi	n
+200	United Kingdom	1921-12-06	2019-12-31	ingiltere	1922-01-06	ingiltere	1.00	1.00	44
+205	Ireland	1921-12-06	2019-12-31	irlanda-serbest-devlet irlanda-cumhuriyeti irlanda-dail-cumhuriyeti	1922-01-06	ingiltere	1.00	0.00	18
+220	France	1919-06-28	2019-12-31	fransa-cumhuriyet vichy-fransasi	1919-07-29	fransa-cumhuriyet	0.99	0.99	82
+255	Germany (Prussia)	1919-06-28	1920-02-09	almanya	1919-07-29	almanya	0.97	0.97	88
+255	Germany (Prussia)	1920-02-10	1938-09-29	almanya	1920-03-12	almanya	0.95	0.95	84
+255	Germany (Prussia)	1938-09-30	1945-05-07	almanya	1938-10-31	almanya	0.97	0.97	91
+260	German Federal Republic	1945-05-08	1949-09-20	almanya-federal-cumhuriyeti-bati almanya-birlesik almanya-muttefik-isgali	1945-06-08	almanya-muttefik-isgali	0.98	0.98	51
+260	German Federal Republic	1949-09-21	1990-10-02	almanya-federal-cumhuriyeti-bati almanya-birlesik almanya-muttefik-isgali	1949-10-22	almanya-federal-cumhuriyeti-bati	0.94	0.94	51
+260	German Federal Republic	1990-10-03	2019-12-31	almanya-federal-cumhuriyeti-bati almanya-birlesik almanya-muttefik-isgali	1990-11-03	almanya-birlesik	0.99	0.99	79
+265	German Democratic Republic	1945-05-08	1949-10-04	almanya-demokratik-cumhuriyeti almanya-muttefik-isgali	1945-06-08	almanya-muttefik-isgali	1.00	1.00	25
+265	German Democratic Republic	1949-10-05	1990-10-02	almanya-demokratik-cumhuriyeti almanya-muttefik-isgali	1949-11-05	almanya-demokratik-cumhuriyeti	0.93	0.93	28
+290	Poland	1918-11-11	1919-06-27	polonya polonya-halk polonya-iii-cumhuriyet polonya-genel-hukumeti	1918-12-12	polonya	1.00	1.00	10
+290	Poland	1919-06-28	1919-09-09	polonya polonya-halk polonya-iii-cumhuriyet polonya-genel-hukumeti	1919-07-29	polonya	0.85	0.85	13
+290	Poland	1919-09-10	1920-10-06	polonya polonya-halk polonya-iii-cumhuriyet polonya-genel-hukumeti	1919-10-11	polonya	0.79	0.79	19
+290	Poland	1920-10-07	1921-03-17	polonya polonya-halk polonya-iii-cumhuriyet polonya-genel-hukumeti	1920-11-07	polonya	0.76	0.76	21
+290	Poland	1921-03-18	1945-05-07	polonya polonya-halk polonya-iii-cumhuriyet polonya-genel-hukumeti	1921-04-18	polonya	0.85	0.85	27
+290	Poland	1945-05-08	2019-12-31	polonya polonya-halk polonya-iii-cumhuriyet polonya-genel-hukumeti	1945-06-08	polonya-halk	0.70	0.70	23
+291	Danzig	1919-06-28	1938-08-31	danzig-serbest-sehri	1919-07-29	almanya	1.00	0.00	1
+300	Austria-Hungary	1908-10-07	1918-11-02	habsburg macaristan-habsburg avusturya	1908-11-07	avusturya	0.51	0.99	177
+305	Austria	1918-11-03	1919-09-09	avusturya-cumhuriyet avusturya-ikinci-cumhuriyet	1918-12-04	avusturya-cumhuriyet	0.32	0.32	47
+305	Austria	1919-09-10	2019-12-31	avusturya-cumhuriyet avusturya-ikinci-cumhuriyet	1919-10-11	avusturya-cumhuriyet	0.94	0.94	16
+310	Hungary	1918-11-03	1918-11-30	macaristan-halk-cumhuriyeti macar-sovyet-cumhuriyeti macaristan-naiplik macaristan-halk macaristan-cumhuriyeti	1918-11-30	macaristan-naiplik	0.69	0.69	100
+310	Hungary	1918-12-01	1919-09-09	macaristan-halk-cumhuriyeti macar-sovyet-cumhuriyeti macaristan-naiplik macaristan-halk macaristan-cumhuriyeti	1919-01-01	macaristan-naiplik	0.95	0.95	73
+310	Hungary	1919-09-10	1920-06-03	macaristan-halk-cumhuriyeti macar-sovyet-cumhuriyeti macaristan-naiplik macaristan-halk macaristan-cumhuriyeti	1919-10-11	macaristan-naiplik	0.97	0.97	71
+310	Hungary	1920-06-04	1938-11-01	macaristan-halk-cumhuriyeti macar-sovyet-cumhuriyeti macaristan-naiplik macaristan-halk macaristan-cumhuriyeti	1920-07-05	macaristan-naiplik	1.00	1.00	25
+310	Hungary	1938-11-02	1947-02-09	macaristan-halk-cumhuriyeti macar-sovyet-cumhuriyeti macaristan-naiplik macaristan-halk macaristan-cumhuriyeti	1938-12-03	macaristan-naiplik	1.00	1.00	31
+310	Hungary	1947-02-10	2019-12-31	macaristan-halk-cumhuriyeti macar-sovyet-cumhuriyeti macaristan-naiplik macaristan-halk macaristan-cumhuriyeti	1947-03-13	macaristan-halk	1.00	1.00	25
+315	Czechoslovakia	1918-11-11	1938-09-29	cekoslovakya bohemya-moravya-protektorasi	1918-12-12	cekoslovakya	0.50	0.50	28
+315	Czechoslovakia	1938-09-30	1938-11-01	cekoslovakya bohemya-moravya-protektorasi	1938-10-31	cekoslovakya	0.95	0.95	22
+315	Czechoslovakia	1938-11-02	1945-05-07	cekoslovakya bohemya-moravya-protektorasi	1938-12-03	cekoslovakya	0.81	0.81	16
+315	Czechoslovakia	1945-05-08	1947-02-09	cekoslovakya bohemya-moravya-protektorasi	1945-06-08	cekoslovakya	1.00	1.00	20
+315	Czechoslovakia	1947-02-10	1992-12-31	cekoslovakya bohemya-moravya-protektorasi	1947-03-13	cekoslovakya	1.00	1.00	26
+316	Czech Republic	1993-01-01	2019-12-31	cekya	1993-02-01	cekya	1.00	1.00	15
+317	Slovakia	1993-01-01	2019-12-31	slovakya	1993-02-01	slovakya	1.00	1.00	11
+325	Italy/Sardinia	1919-09-10	2019-12-31	italya italya-cumhuriyeti	1919-10-11	italya	1.00	1.00	68
+338	Malta	1964-09-21	2019-12-31	malta-ingiliz malta-kolonisi malta	1964-10-22	malta	1.00	1.00	2
+339	Albania	1913-01-01	1914-03-06	arnavutluk-bagimsiz arnavutluk-halk-cumhuriyeti arnavutluk-cumhuriyeti arnavutluk-italyan-koruma arnavutluk-osmanli	1913-02-01	arnavutluk-bagimsiz	0.88	0.88	17
+339	Albania	1914-03-07	1920-02-10	arnavutluk-bagimsiz arnavutluk-halk-cumhuriyeti arnavutluk-cumhuriyeti arnavutluk-italyan-koruma arnavutluk-osmanli	1914-04-07	arnavutluk-bagimsiz	1.00	1.00	17
+339	Albania	1920-02-11	2019-12-31	arnavutluk-bagimsiz arnavutluk-halk-cumhuriyeti arnavutluk-cumhuriyeti arnavutluk-italyan-koruma arnavutluk-osmanli	1920-03-13	arnavutluk-bagimsiz	1.00	1.00	17
+340	Serbia	1913-08-10	1915-10-01	sirbistan-kralligi	1913-09-10	sirbistan-kralligi	0.95	0.95	43
+340	Serbia	1915-10-02	1918-11-30	sirbistan-kralligi	1915-11-02	sirbistan-kralligi	0.95	0.95	43
+341	Montenegro	1913-08-10	1915-07-01	karadag	1913-09-10	karadag	0.71	0.71	7
+341	Montenegro	1915-07-02	1918-11-30	karadag	1915-08-02	karadag	0.71	0.71	7
+343	Macedonia (FYROM/North Macedonia)	1991-11-20	2019-12-31	makedonya	1991-12-21	makedonya	1.00	1.00	22
+344	Croatia	1992-04-27	2019-12-31	hirvatistan	1992-05-28	hirvatistan	0.86	0.86	44
+345	Yugoslavia	1918-12-01	1919-09-09	yugoslavya yugoslavya-federal yugoslavya-federal-cumhuriyeti shs-devleti	1919-01-01	yugoslavya	0.97	0.97	72
+345	Yugoslavia	1919-09-10	1920-06-03	yugoslavya yugoslavya-federal yugoslavya-federal-cumhuriyeti shs-devleti	1919-10-11	yugoslavya	0.86	0.86	91
+345	Yugoslavia	1920-06-04	1991-11-19	yugoslavya yugoslavya-federal yugoslavya-federal-cumhuriyeti shs-devleti	1920-07-05	yugoslavya	0.88	0.88	120
+345	Yugoslavia	1991-11-20	1992-04-26	yugoslavya yugoslavya-federal yugoslavya-federal-cumhuriyeti shs-devleti	1991-12-21	yugoslavya-federal	0.59	0.59	126
+345	Yugoslavia	1992-04-27	2006-06-02	yugoslavya yugoslavya-federal yugoslavya-federal-cumhuriyeti shs-devleti	1992-05-28	yugoslavya-federal-cumhuriyeti	1.00	1.00	71
+346	Bosnia-Herzegovina	1992-04-27	2019-12-31	bosna-hersek	1992-05-28	bosna-hersek	0.76	0.76	33
+349	Slovenia	1992-04-27	2019-12-31	slovenya	1992-05-28	slovenya	1.00	1.00	5
+350	Greece	1913-08-10	1919-11-26	yunanistan yunanistan-cumhuriyeti	1913-09-10	yunanistan	0.65	0.65	83
+350	Greece	1919-11-27	2019-12-31	yunanistan yunanistan-cumhuriyeti	1919-12-28	yunanistan	0.78	0.78	93
+352	Cyprus	1914-11-05	1960-08-15	kibris-ingiliz-kolonisi kibris-ingiliz kibris-cumhuriyeti ingiltere	1914-12-06	ingiltere	1.00	1.00	8
+352	Cyprus	1960-08-16	2019-12-31	kibris-ingiliz-kolonisi kibris-ingiliz kibris-cumhuriyeti ingiltere	1960-09-16	kibris-cumhuriyeti	0.75	0.75	8
+355	Bulgaria	1913-08-10	1918-05-06	bulgaristan-prensligi bulgaristan-kralligi bulgaristan-halk bulgaristan-cumhuriyeti	1913-09-10	bulgaristan-kralligi	0.89	0.89	62
+355	Bulgaria	1918-05-07	1919-11-26	bulgaristan-prensligi bulgaristan-kralligi bulgaristan-halk bulgaristan-cumhuriyeti	1918-06-07	bulgaristan-kralligi	0.73	0.73	84
+355	Bulgaria	1919-11-27	1940-09-06	bulgaristan-prensligi bulgaristan-kralligi bulgaristan-halk bulgaristan-cumhuriyeti	1919-12-28	bulgaristan-kralligi	1.00	1.00	51
+355	Bulgaria	1940-09-07	2019-12-31	bulgaristan-prensligi bulgaristan-kralligi bulgaristan-halk bulgaristan-cumhuriyeti	1940-10-08	bulgaristan-kralligi	1.00	1.00	73
+359	Moldova	1991-08-25	2019-12-31	moldova	1991-09-25	moldova	0.64	0.64	11
+360	Rumania	1913-08-10	1916-12-05	romanya-kralligi romanya-halk romanya-cumhuriyeti	1913-09-10	romanya-kralligi	1.00	1.00	56
+360	Rumania	1916-12-06	1918-05-06	romanya-kralligi romanya-halk romanya-cumhuriyeti	1917-01-06	romanya-kralligi	1.00	1.00	56
+360	Rumania	1918-05-07	1918-10-31	romanya-kralligi romanya-halk romanya-cumhuriyeti	1918-06-07	romanya-kralligi	1.00	1.00	34
+360	Rumania	1918-11-01	1919-09-09	romanya-kralligi romanya-halk romanya-cumhuriyeti	1918-12-02	romanya-kralligi	1.00	1.00	34
+360	Rumania	1919-09-10	1919-11-26	romanya-kralligi romanya-halk romanya-cumhuriyeti	1919-10-11	romanya-kralligi	1.00	1.00	36
+360	Rumania	1919-11-27	1920-06-03	romanya-kralligi romanya-halk romanya-cumhuriyeti	1919-12-28	romanya-kralligi	1.00	1.00	58
+360	Rumania	1920-06-04	1920-10-27	romanya-kralligi romanya-halk romanya-cumhuriyeti	1920-07-05	romanya-kralligi	0.99	0.99	79
+360	Rumania	1920-10-28	1940-06-27	romanya-kralligi romanya-halk romanya-cumhuriyeti	1920-11-28	romanya-kralligi	0.99	0.99	88
+360	Rumania	1940-06-28	1940-09-06	romanya-kralligi romanya-halk romanya-cumhuriyeti	1940-07-29	romanya-kralligi	1.00	1.00	78
+360	Rumania	1940-09-07	2019-12-31	romanya-kralligi romanya-halk romanya-cumhuriyeti	1940-10-08	romanya-kralligi	1.00	1.00	56
+365	Russia (Soviet Union)	1905-09-05	1914-04-16	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1905-10-06	rusya	0.94	0.94	560
+365	Russia (Soviet Union)	1914-04-17	1917-12-05	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1914-05-18	rusya	0.94	0.94	560
+365	Russia (Soviet Union)	1917-12-06	1918-02-15	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1918-01-06	sovyet-rusya	0.86	0.86	539
+365	Russia (Soviet Union)	1918-02-16	1918-03-02	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1918-03-02	sovyet-rusya	0.85	0.85	533
+365	Russia (Soviet Union)	1918-03-03	1918-03-10	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1918-03-10	sovyet-rusya	0.85	0.85	517
+365	Russia (Soviet Union)	1918-03-11	1918-11-10	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1918-04-11	sovyet-rusya	0.85	0.85	517
+365	Russia (Soviet Union)	1918-11-11	1920-02-01	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1918-12-12	sovyet-rusya	0.86	0.86	493
+365	Russia (Soviet Union)	1920-02-02	1920-09-01	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1920-03-04	sovyet-rusya	0.88	0.88	498
+365	Russia (Soviet Union)	1920-09-02	1920-10-27	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1920-10-03	sovyet-rusya	0.89	0.89	511
+365	Russia (Soviet Union)	1920-10-28	1921-03-17	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1920-11-28	sovyet-rusya	0.91	0.91	502
+365	Russia (Soviet Union)	1921-03-18	1940-03-11	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1921-04-18	sovyet-rusya	0.97	0.97	496
+365	Russia (Soviet Union)	1940-03-12	1940-06-01	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1940-04-12	sovyet-rusya	0.98	0.98	501
+365	Russia (Soviet Union)	1940-06-02	1940-06-27	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1940-06-27	sovyet-rusya	0.95	0.95	519
+365	Russia (Soviet Union)	1940-06-28	1945-05-07	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1940-07-29	sovyet-rusya	0.95	0.95	529
+365	Russia (Soviet Union)	1945-05-08	1945-08-14	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1945-06-08	sovyet-rusya	0.99	0.99	545
+365	Russia (Soviet Union)	1945-08-15	1991-08-24	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1945-09-15	sovyet-rusya	0.99	0.99	553
+365	Russia (Soviet Union)	1991-08-25	1991-08-31	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1991-08-31	sovyet-rusya	0.71	0.71	555
+365	Russia (Soviet Union)	1991-09-01	1991-09-05	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1991-09-05	sovyet-rusya	0.73	0.73	537
+365	Russia (Soviet Union)	1991-09-06	1991-10-26	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1991-10-07	sovyet-rusya	0.77	0.77	478
+365	Russia (Soviet Union)	1991-10-27	1991-11-30	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1991-11-27	sovyet-rusya	0.71	0.71	466
+365	Russia (Soviet Union)	1991-12-01	1991-12-20	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1991-12-20	sovyet-rusya	0.79	0.79	377
+365	Russia (Soviet Union)	1991-12-21	2014-03-17	rusya rusya-gecici-hukumet sovyet-rusya rusya-federasyonu	1992-01-21	rusya-federasyonu	0.98	0.98	319
+366	Estonia	1918-11-11	1940-06-01	estonya estonya-cumhuriyeti-yeniden	1918-12-12	estonya	0.83	0.83	6
+366	Estonia	1991-09-06	2019-12-31	estonya estonya-cumhuriyeti-yeniden	1991-10-07	estonya-cumhuriyeti-yeniden	1.00	1.00	9
+367	Latvia	1918-11-18	1940-06-01	letonya letonya-cumhuriyeti-yeniden	1918-12-19	letonya	0.88	0.88	8
+367	Latvia	1991-09-06	2019-12-31	letonya letonya-cumhuriyeti-yeniden	1991-10-07	letonya-cumhuriyeti-yeniden	1.00	1.00	11
+368	Lithuania	1918-02-16	1920-10-06	litvanya litvanya-cumhuriyeti-yeniden	1918-03-19	litvanya	0.67	0.67	6
+368	Lithuania	1920-10-07	1922-04-17	litvanya litvanya-cumhuriyeti-yeniden	1920-11-07	litvanya	0.75	0.75	4
+368	Lithuania	1922-04-18	1939-09-30	litvanya litvanya-cumhuriyeti-yeniden	1922-05-19	litvanya	0.75	0.75	4
+368	Lithuania	1939-10-01	1940-06-01	litvanya litvanya-cumhuriyeti-yeniden	1939-11-01	litvanya	0.75	0.75	4
+368	Lithuania	1991-09-06	2019-12-31	litvanya litvanya-cumhuriyeti-yeniden	1991-10-07	litvanya-cumhuriyeti-yeniden	1.00	1.00	10
+369	Ukraine	1991-12-26	2014-03-17	ukrayna	1992-01-26	ukrayna	1.00	1.00	89
+370	Belarus (Byelorussia)	1991-08-25	2019-12-31	belarus	1991-09-25	belarus	1.00	1.00	15
+371	Armenia	1991-12-26	2019-12-31	ermenistan-cumhuriyeti	1992-01-26	ermenistan-cumhuriyeti	0.94	0.94	17
+372	Georgia	1991-09-06	2019-12-31	gurcistan-cumhuriyeti	1991-10-07	gurcistan-cumhuriyeti	1.00	1.00	19
+373	Azerbaijan	1991-12-26	2019-12-31	azerbaycan-cumhuriyeti	1992-01-26	azerbaycan-cumhuriyeti	0.83	0.83	23
+375	Finland	1917-12-06	1940-03-11	finlandiya finlandiya-buyuk-dukaligi	1918-01-06	finlandiya	0.96	0.96	25
+375	Finland	1940-03-12	2019-12-31	finlandiya finlandiya-buyuk-dukaligi	1940-04-12	finlandiya	1.00	1.00	23
+380	Sweden	1905-08-26	2019-12-31	isvec norvec-isvec-birligi	1905-09-26	isvec	0.97	0.97	34
+385	Norway	1905-08-26	2019-12-31	norvec	1905-09-26	norvec	1.00	1.00	28
+390	Denmark	1920-02-10	2019-12-31	danimarka	1920-03-12	danimarka	0.67	0.67	12
+395	Iceland	1918-12-01	1942-04-21	izlanda izlanda-norvec-danimarka	1919-01-01	izlanda	1.00	1.00	3
+395	Iceland	1942-04-22	1944-06-16	izlanda izlanda-norvec-danimarka	1942-05-23	izlanda	1.00	1.00	3
+395	Iceland	1944-06-17	2019-12-31	izlanda izlanda-norvec-danimarka	1944-07-18	izlanda	1.00	1.00	3
+640	Turkey (Ottoman Empire)	1912-10-18	1912-12-31	osmanli tbmm-turkiye turkiye-cumhuriyeti	1912-11-18	osmanli	0.98	0.98	486
+640	Turkey (Ottoman Empire)	1913-01-01	1913-05-29	osmanli tbmm-turkiye turkiye-cumhuriyeti	1913-02-01	osmanli	0.97	0.97	469
+640	Turkey (Ottoman Empire)	1913-05-30	1914-11-02	osmanli tbmm-turkiye turkiye-cumhuriyeti	1913-06-30	osmanli	0.98	0.98	399
+640	Turkey (Ottoman Empire)	1914-11-03	1918-03-02	osmanli tbmm-turkiye turkiye-cumhuriyeti	1914-12-04	osmanli	0.99	0.99	387
+640	Turkey (Ottoman Empire)	1918-03-03	1918-10-29	osmanli tbmm-turkiye turkiye-cumhuriyeti	1918-04-03	osmanli	0.86	0.86	403
+640	Turkey (Ottoman Empire)	1918-10-30	1920-04-25	osmanli tbmm-turkiye turkiye-cumhuriyeti	1918-11-30	osmanli	0.73	0.73	394
+640	Turkey (Ottoman Empire)	1920-04-26	1923-10-13	osmanli tbmm-turkiye turkiye-cumhuriyeti	1920-05-27	tbmm-turkiye	0.92	0.92	293
+640	Turkey (Ottoman Empire)	1923-10-14	2019-12-31	osmanli tbmm-turkiye turkiye-cumhuriyeti	1923-11-14	turkiye-cumhuriyeti	0.99	0.99	293
+701	Turkmenistan	1991-10-27	2019-12-31	turkmenistan	1991-11-27	turkmenistan	1.00	1.00	16
+702	Tajikistan	1991-09-06	2019-12-31	tacikistan	1991-10-07	tacikistan	1.00	1.00	10
+703	Kyrgyz Republic	1991-09-01	2019-12-31	kirgizistan	1991-10-02	kirgizistan	1.00	1.00	5
+704	Uzbekistan	1991-09-01	2019-12-31	ozbekistan	1991-10-02	ozbekistan	0.82	0.82	17
+705	Kazakhstan	1991-12-26	1997-12-09	kazakistan	1992-01-26	kazakistan	1.00	1.00	35
+705	Kazakhstan	1997-12-10	2019-12-31	kazakistan	1998-01-10	kazakistan	1.00	1.00	35
