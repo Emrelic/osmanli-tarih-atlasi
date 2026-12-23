@@ -1,0 +1,35 @@
+# dil=hi kayit=15578 kusur=33 (yuksek 0, orta 33); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+KRONOLOJI_ALMAN_1871_1918:1913-06-30:0#b	olay_b	orta	Binlik ayırıcı nokta Hintçede ondalık okunur; sayı 661 küsur gibi anlaşılır	ordu 661.478'e	सेना 661.478 तक
+KRONOLOJI_ALMAN_1945_2000:1949-05-08:0#b	olay_b	orta	Oy sayısı ters okunuyor: 12 oy 53 oya karşı kazanmış gibi	53'e 12 oyla	53 के विरुद्ध 12 मतों से
+KRONOLOJI_ALMAN_1945_2000:1949-05-08:0#d	olay_d	orta	Oylama sayıları ters okunuyor: Hintçe "53'e karşı 12 oyla kabul" diyor, kabul oyu 12 görünüyor (kaynak ifadesi de muğlak; bilinen sonuç 53 kabul, 12 ret)	Temel Yasa'yı 53 oya karşı 12 oyla kabul etti	बुनियादी कानून 53 के विरुद्ध 12 मतों से पारित किया
+KRONOLOJI_ALMAN_NAZI:1941-09-29:0#b	olay_b	orta	Binlik ayırıcı nokta Hintçede ondalık okunur; 33 gibi anlaşılır	yaklaşık 33.000 kişi	लगभग 33.000 लोगों
+KRONOLOJI_ALMAN_WEIMAR:1930-03-12:0#d	olay_d	orta	Oylama sayıları ters okunuyor: onay oyu azınlık gibi görünüyor (kaynak ifadesindeki sıra da hatalı görünüyor)	270'e karşı 192 oyla onayladı	270 के विरुद्ध 192 मतों से मंज़ूरी दी
+OLAYLAR:1839-11-03:0#d	olay_d	orta	Özne karışmış: kaynakta fermanın reform çağına 'Tanzimat Devri' adını verdiği söyleniyor; çeviride 'Tanzimat Devri reform çağına kendi adını verdi' olmuş, cümle anlamsız	'Tanzimat Devri' (1839–1876) reform çağına adını vermiştir	'तंज़ीमात युग' (1839–1876) ने सुधार-युग को अपना नाम दिया
+OLAYLAR_2S_0918:1322-04-17:0#b	olay_b	orta	Ad bozuk yazılmış: Bribir yerine Bibrir	Bribirli knezlere	बिब्रिर के प्रिंसों
+OLAYLAR_7A4170:1856-01-01:0#d	olay_d	orta	Yön tersine okunuyor: müridlere zekât toplama yetkisi verilmiş; çeviri 'müridlerden zekât toplama yetkisi' diyor	müridlere zekât toplama yetkisi verildi	मुरीदों से ज़कात वसूलने का अधिकार दिया गया
+OLAYLAR_ARKEOLOJI_GECIS:-9319-01-01:0#b	olay_b	orta	Epipaleolitik, Hintçede Üst Paleolitik anlamına gelen 'उत्तर-पुरापाषाण' ile verilmiş (dönem karışması)	Epipaleolitik–Çanak Öncesi Neolitik	उत्तर-पुरापाषाण–मृद्भांड-पूर्व नवपाषाण
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	orta	Devlet adı çevrilmemiş; Latin harfli Türkçe kimlik metne girmiş	Macaristan Cumhuriyeti zinciri sürer	macaristan-cumhuriyeti की कड़ी चलती है
+OLAYLAR_BK_ZINCIR_1024:1085-01-01:0#b	olay_b	orta	Hanedan adı yanlış yazılmış: Dilmaç 'दिल्मास' olmuş (ç yerine s; 'दिल्माच' olmalı)	Dilmaçoğlu Mehmed Bey ... Dilmaçoğulları Beyliği	दिल्मासोग़लू मेहमद बे ... दिल्मासोग़ुल्लारी बेयलिक
+OLAYLAR_BK_ZINCIR_1024:1192-01-01:0#b	olay_b	orta	Hanedan adı yanlış yazılmış: Dilmaç 'दिल्मास' olmuş	Dilmaçoğulları'ndan	दिल्मासोग़ुल्लारी से
+OLAYLAR_EK3:1403-02-01:0#b	olay_b	orta	Yer adı bozuk: Misivri yanlış yazılmış (Misrivari)	Misivri'ye kadar	मिस्रिवरी तक
+OLAYLAR_EK4:1824-07-19:0#d	olay_d	orta	Anlam bozuk: imparatorluğun kendi vilayetine muhtaç kalması, kendi vilayeti için başkasına ihtiyaç duyması gibi çevrilmiş	imparatorluğun kendi vilayetine muhtaç hâle geldiğinin ilk açık itirafıydı	साम्राज्य के अपने ही प्रांत के लिए दूसरे की ज़रूरत पड़ने की पहली खुली स्वीकृति थी
+OLAYLAR_EK7:1869-04-08:0#b	olay_b	orta	Anlam yanlışı: 'irade' (padişah buyruğu) 'niyet' diye çevrilmiş	kuruluş iradesi çıktı	स्थापना का इरादा निकला
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	orta	Akrabalık derecesi farklı: kaynak "torununun torunu" (4. kuşak), çeviri "परपोते" (3. kuşak); tarihçe çeviri doğru olabilir, kaynak metin ayrıca kontrol edilmeli	torununun torunu II. George Tupou tahta geçti	परपोते जॉर्ज द्वितीय तुपौ गद्दी पर बैठे
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1225-01-13:0#d	olay_d	orta	"çarkçı" (çarklı yay/arbalet askeri) "çark aygıtı operatörü" diye çevrilmiş; asker türü anlaşılmıyor	1000 atlı ile 500 çarkçı	1000 घुड़सवार और 500 चक्र-यंत्र संचालक
+OLAYLAR_ORTACAG_CIN:0881-01-08:0#b	olay_b	orta	İmparator adı karışmış: Xizong yerine Xianzong (श्येनज़ोंग, başka imparator) yazılmış	Xizong Chang'an'dan kaçtı	श्येनज़ोंग छांगआन से भागा
+OLAYLAR_ORTACAG_CIN:0881-01-08:0#d	olay_d	orta	İmparator adı yanlış: Xizong (Hintçede शीज़ोंग) yerine Xianzong (श्येनज़ोंग, başka bir imparator) yazılmış	Xizong, hadım Tian Lingzi komutasındaki	श्येनज़ोंग हिजड़े तियान लिंगज़ी की कमान वाले
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1204-01-01:0#b	olay_b	orta	Sena hanedanı adı 'सेना' (ordu) diye yazılmış; 'ordunun başkentini aldı' okunuyor (doğrusu सेन)	Sena başşehrini alıp	सेना की राजधानी ले ली
+OLAYLAR_P0068B:1790-01-01:0#b	olay_b	orta	"Çıkarma" (askerî karaya çıkış) 'उतार' diye çevrilmiş; cümle "Kalafat'ın inişi ve geri püskürtülmesi" gibi anlaşılmaz okunuyor	Kalafat çıkarması ve püskürtülmesi	कलाफ़ात का उतार और उसका पीछे धकेला जाना
+arnavutluk-bagimsiz	devlet	orta	Krallık "imparatorluk" (साम्राज्य) olarak çevrilmiş	Arnavutluk Krallığı	अल्बानिया साम्राज्य
+bu resmi nottan çıkar	arayuz	orta	"bu resmi" (bu görseli) nesnesi düşmüş; "bu resmi nottan çıkar" yerine "bu nottan kaldır" deniyor	bu resmi nottan çıkar	इस नोट से हटाएँ
+budjak-ordasi	devlet	orta	Ordu/orda (horde) "çete/güruh" (गिरोह) olarak çevrilmiş	Tatar Ordası	तातार गिरोह
+casma-sechin	devlet	orta	Arkeolojik "Formatif" dönem "biçimsel/morfolojik" (आकारिक) olarak çevrilmiş	Geç Arkaik–Formatif	परवर्ती आर्कियक–आकारिक
+karadag	devlet	orta	Karadağ adı bozuk yazılmış (काराद्वा)	Karadağ (Montenegro)	मोंटेनेग्रो (काराद्वा)
+la-blanca-formatif	devlet	orta	Arkeolojik "Formatif" dönem "biçimsel/morfolojik" (आकारिक) olarak çevrilmiş	Orta Formatif	मध्य आकारिक
+lbk-szederkeny	devlet	orta	Arkeolojik "Formatif" dönem "biçimsel/morfolojik" (आकारिक) olarak çevrilmiş	Formatif/Erken LBK	आकारिक/आरंभिक एलबीके
+livonya-tarikati	devlet	orta	Askerî-dinî "tarikat" (Order) "buyruk/emir" (आदेश) olarak çevrilmiş	Livonya Tarikatı	लिवोनियन आदेश
+nogay	devlet	orta	Orda (horde) "çete/güruh" (गिरोह) olarak çevrilmiş	Nogay Ordası	नोग़ाई गिरोह (नोग़ाई ओर्दा)
+oaxaca-formatif	devlet	orta	Arkeolojik "Formatif" dönem "biçimsel/morfolojik" (आकारिक) olarak çevrilmiş	Formatif köyleri	आकारिक गाँव
+çıkar	arayuz	orta	Büyük olasılıkla "listeden çıkar/kaldır" (emir) "ortaya çıkar" diye çevrilmiş; bağlam parçasından kesinleştirilemiyor	çıkar	निकलता है
+— parti dosyasına H-maddesi eki olarak ekleyin	arayuz	orta	"parti" (iş partisi/yığın) "पार्टी" (siyasi parti/eğlence) diye çevrilmiş	parti dosyasına	पार्टी फ़ाइल में

@@ -9,6 +9,9 @@
 | bn | 15586 | 0 | 37 | 390/390 |
 | uk | 15536 | 18 | 66 | 389/389 |
 | hy | 15541 | 3 | 22 | 389/389 |
+| ru (Mac grubundan) | 15654 | 1 | 23 | 392/392 |
+| zh (Mac grubundan) | 15578 | 0 | 38 | 390/390 |
+| hi (Mac grubundan) | 15578 | 0 | 33 | 390/390 |
 
 - Sonuçlar `<dil>-sonuc.tsv` (yalnız ağır ve orta). Hafif kusurlar eksik sayımdır: 18:12'den sonra yazılmadı. Düzeltme uygulanmadı.
 - "Tam okundu" = partinin her kayıt kimliği bir ajanın okuma sonucunda geçiyor (ajan kayıtlarından ölçüldü). Yargının niteliği ayrıca ölçülmedi; kusur sayıları ajanlar arasında değişiyor, alt sınır sayılmalı.
