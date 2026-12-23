@@ -1,0 +1,39 @@
+# dil=bn kayit=15586 kusur=37 (yuksek 0, orta 37); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+Ekim # (tahliye Eylül-Ekim'de tamamlandı; gün kaynakta yok)	arayuz	orta	'tahliye' (boşaltma) 'kurtarma' olarak çevrilmiş	tahliye Eylül-Ekim'de tamamlandı	উদ্ধার সেপ্টেম্বর-অক্টোবরে সম্পন্ন
+KRONOLOJI_ALMAN_1871_1918:1916-08-01:0#b	olay_b	orta	"seferberlik" yerine "dayanışma/birlik" anlamlı sözcük kullanılmış	'topyekûn savaş' için seferberlik	'সর্বাত্মক যুদ্ধ'-এর জন্য সংহতি
+MÖ # civarı (Livius; Herodotos geleneği daha erken)	arayuz	orta	Livius (Livius.org kaynağı) Romalı tarihçi Livy'ye dönüştürülmüş; öteki kayıtlarda 'Livius' korunuyor	Livius	লিভি
+OLAYLAR_0073_IRAN_YANYA:1820-03-01:0#b	olay_b	orta	Özel adlar Türkçe yazımıyla Latin harfli bırakılmış	Tepedelenli Ali Paşa ... Yanya kuşatması	Tepedelenli Ali Paşa-র অপসারণ ও Yanya অবরোধের
+OLAYLAR_0073_IRAN_YANYA:1821-01-01:0#b	olay_b	orta	Yer adları Türkçe Latin yazımıyla bırakılmış; "kaybı" tümcesi de bozuk	Kars ve Bayazıt'ın kaybı, Erzurum'un kuşatılması	Kars ও Bayazıt-এর হারানো, Erzurum অবরোধ
+OLAYLAR_0073_IRAN_YANYA:1821-01-01:1#b	olay_b	orta	Yer adları Türkçe Latin yazımıyla bırakılmış	Süleymaniye ... Kerkük muhasarası	Süleymaniye ও বাগদাদে ইরানের দখল — Kerkük অবরোধ
+OLAYLAR_0073_IRAN_YANYA:1822-02-14:0#b	olay_b	orta	Özel adlar Türkçe yazımıyla Latin harfli bırakılmış	Tepedelenli Ali Paşa ... Yanya	Tepedelenli Ali Paşa-র হত্যা — Yanya অবরোধের
+OLAYLAR_0073_IRAN_YANYA:1823-07-28:0#b	olay_b	orta	Yer adı Türkçe Latin yazımıyla bırakılmış	Erzurum Antlaşması	Erzurum চুক্তি
+OLAYLAR_2S1019:1526-12-05:0#b	olay_b	orta	İngilizce "estate" sözcüğü çevrilmeden bırakılmış	Silezya zümreleri	Silesia-র estate-গুলো
+OLAYLAR_2S_0919:1378-01-01:0#b	olay_b	orta	Bütün özel adlar Türkçe yazımıyla Latin harfli bırakılmış	Pîr Hüseyin Bey ... Erzincan ve Bayburt Mutahharten'e	Pîr Hüseyin Bey-র মৃত্যুতে Erzincan ও Bayburt Mutahharten-এর
+OLAYLAR_2S_0919:1401-01-01:0#b	olay_b	orta	Özel adlar Türkçe yazımıyla Latin harfli	Diyarbekir Karayülük Osman Bey'e	Diyarbekir Karayülük Osman Bey-কে
+OLAYLAR_2S_0919:1750-01-01:1#b	olay_b	orta	Özel ve yer adları Türkçe yazımıyla Latin harfli	Muhammed Hasan Han ... Mâzenderan ve Gîlân	কাজার Muhammed Hasan Han ... Mâzenderan ও Gîlân
+OLAYLAR_ANTIK_AKDENIZ:-0337-01-01:0#b	olay_b	orta	İngilizce "hegemony" sözcüğü çevrilmeden bırakılmış	II. Philippos'un hegemonyasında	দ্বিতীয় Philippos-এর hegemony-তে
+OLAYLAR_ANTIK_AKDENIZ:-0361-01-01:0#b	olay_b	orta	İngilizce "hegemony" sözcüğü çevrilmeden bırakılmış	Boiotia hegemonyası sona erdi	Boiotia-র hegemony শেষ
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	orta	Devlet adı yerine iç kimlik (slug) yazılmış	Macaristan Cumhuriyeti zinciri sürer	macaristan-cumhuriyeti ধারা চলতে থাকে
+OLAYLAR_DUNYA_BOLGE_1109:1709-07-08:0#b	olay_b	orta	İngilizce "Hetmanate" sözcüğü çevrilmeden bırakılmış; Poltava da Latin harfli	Hetmanlığın	Hetmanate
+OLAYLAR_DUNYA_BOLGE_1109:1905-01-22:0#d	olay_d	orta	Sayı farkı: yüzlerce kişi -> yüzden fazla	yüzlerce kişi öldü	শতাধিক মানুষ নিহত হয়
+OLAYLAR_EK6:1325-01-01:0#d	olay_d	orta	Fatih (II. Mehmed) lakabi ozel ad yerine "galip/fetheden" olarak cevrilmis; kimin donemi oldugu kayboluyor	Fâtih devrinde kesin olarak geri alınacaktı	বিজেতার আমলে চূড়ান্তভাবে ফিরে পাওয়া হবে
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	orta	Akrabalik derecesi kaynaktan farkli (torununun torunu -> torununun cocugu); kaynak metin de tarihce kontrol edilmeli	torununun torunu II. George Tupou	প্রপৌত্র দ্বিতীয় জর্জ তুপৌ
+OLAYLAR_EK:1530-01-01:0#d	olay_d	orta	Özne karışmış: cümle Estergon'un kendisi başpiskoposun arşiv ve hazinesiyle kuzeye çekilmiş gibi okunuyor; kaynakta kuzeye geçen başpiskopos.	başpiskoposun arşiv ve hazinesiyle kuzeye geçmesinden sonra	এস্তেরগম, আর্চবিশপের নথিপত্র ও কোষাগারসহ উত্তরে সরে যাওয়ার পর
+OLAYLAR_EK:1908-10-05:0#b	olay_b	orta	İlhak (1908) 'işgal/ele geçirme' diye çevrilmiş; 1878 işgali ile karışır	Bosna'nın ilhakı	বসনিয়ার দখল
+OLAYLAR_H7_ASAMA:1610-03-26:0#b	olay_b	orta	'Karşılaşma olmadı' 'karşı karşıya gelseler de çatışma olmadı' diye değiştirilmiş; uydurma bilgi	Acıçay'da karşılaşma olmadı	Acıçay-এ মুখোমুখি হলেও সংঘর্ষ হয়নি
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1175-01-01:0#d	olay_d	orta	Cümle bozuk: medresede gömülü olan kişi yerine Niksar'ın gömülü olduğu okunuyor	Niksar'da Yağıbasan'ın medresesinin hazîresinde gömülü bulunduğu Dânişmendli merkezlerinden biri	Yağıbasan-এর মাদ্রাসার সমাধিক্ষেত্রে সমাহিত থাকা Niksar সহ Dânişmend কেন্দ্রগুলোর একটি
+OLAYLAR_ORTACAG_BATI_AVRUPA:1075-01-01:0#b	olay_b	orta	'Din dışı kişilerce rütbe verme' 'din dışı kişilere görev verme' diye çevrilmiş (veren/alan ters)	din dışı kişilerce rütbe verme	অধর্মীয় ব্যক্তিদের পদ প্রদান
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0764-01-01:0#d	olay_d	orta	Gönderen ve komutan karışmış: hakan As-Tarhan komutasında ordu göndermişti; çeviride As-Tarhan hakan oluyor, gönderen belirsiz	hakan As-Tarhan komutasında ordu gönderdi	খাগান আস-তারখানের নেতৃত্বে বাহিনী পাঠালেন
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1202-06-25:1#b	olay_b	orta	'Erzurum melikliği' 'Erzurum mülkiyeti' olmuş	Erzurum melikliğine bağlandı	এরজুরুম মালিকানার সঙ্গে যুক্ত হলো
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1207-01-01:0#b	olay_b	orta	'Venedikli soyluların on lordluğu' 'Venedikli on soylunun yönetimi' olmuş	Venedikli soyluların on lordluğu	ভেনিসীয় অভিজাতদের দশ জনের শাসন
+OLAYLAR_ORTACAG_CIN:0879-01-01:0#d	olay_d	orta	Reddedilen şey Huang Chao'nun valilik talebiyken çeviride "valinin talebi" okunuyor	Tianping ve Guangzhou askerî valiliği taleplerini reddeden Tang hükümeti	Tianping ও Guangzhou সামরিক গভর্নরের দাবি প্রত্যাখ্যানকারী তাং সরকার
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0810-01-01:0#d	olay_d	orta	Kişi adı yanlış: Mücâlid yerine Mücâhid	İmrân b. Mücâlid'in isyanını	ইমরান ইবনে মুজাহিদের বিদ্রোহ
+OLAYLAR_SEHIR_ILK:1593-01-01:0#d	olay_d	orta	Kazak halkı (Kazakistan Kazakları) "Kazakistan'ın Cossack'ları" diye çevrilmiş; iki ayrı topluluk karışmış, cümle anlamını yitiriyor (doğrusu: কাজাখদের)	Kazakistan Kazaklarıyla etnik akrabalığı yoktur	কাজাখস্তানের কসাকদের সঙ্গে নৃতাত্ত্বিক আত্মীয়তা নেই
+Tanınmayan	arayuz	orta	'tanınmayan (devlet)' 'işaretlenmemiş' diye çevrilmiş; öteki kayıtta 'অস্বীকৃত'	Tanınmayan	অচিহ্নিত
+Yerleşim	arayuz	orta	kamera ayarı etiketi (ekranda konumlandırma, index.html #ayar-yerlesim) 'iskân yeri' diye çevrilmiş	Yerleşim	বসতি
+Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin.	arayuz	orta	ayar adı 'Yerleşim' (konumlandırma) 'iskân yeri' diye çevrilmiş	Yerleşim:	বসতি:
+ispanyol-halkulvad	devlet	orta	"himayesi" (protektora) "আশ্রয়" (sığınma/barınak) diye çevrilmiş; diğer kayıtlarda "আশ্রিত রাজ্য/শাসন"	ve Tunus himayesi	তিউনিসের আশ্রয়
+taberistan-zeydi	devlet	orta	"Aleviler" (Ali soyu) Nusayri Alevileri anlamındaki "Alawite" ile çevrilmiş	Taberistan Zeydileri (Aleviler)	তাবারিস্তানের জাইদি (আলাউইত)
+⚠️ Siyasî katman kapalı — tarama şu an görünmüyor.	arayuz	orta	"tarama" (haritada taralı alan) optik tarama anlamında "স্ক্যান" çevrilmiş	tarama şu an görünmüyor	স্ক্যান এখন দেখা যাচ্ছে না
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	orta	"taraması" (taralı alan) "স্ক্যান" olmuş; anlam yanlış	İsyan taraması	বিদ্রোহ স্ক্যান

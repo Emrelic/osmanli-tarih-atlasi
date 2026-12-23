@@ -1,0 +1,16 @@
+# dil=nl kayit=15584 kusur=14 (yuksek 1, orta 13); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0960-03-03:0#b	olay_b	yuksek	Fas burada Fez şehri; ülke adı Marokko diye çevrilmiş (yer yanlış)	Fas ve Sicilmâse	Marokko en Sijilmasa
+" ayarlarını açar/kapatır.	arayuz	orta	Cümle bozuk: sonda nesnesiz 'van' kalmış, ad özne gibi okunuyor	" ayarlarını açar/kapatır.	" opent/sluit de instellingen van.
+Bırakılan →	arayuz	orta	Antlaşmada devredilen toprak etiketi; "Achtergelaten" terk edilen/geride bırakılan demek, "Afgestaan" olmalı	Bırakılan →	Achtergelaten →
+ODAK devlet — kronoloji, kart ve harita bu devlette.	arayuz	orta	"kart" (hükümdar/kronoloji kartı) düşmüş; yerine "kaart en kaartweergave" (harita iki kez) yazılmış	kronoloji, kart ve harita bu devlette	kroniek, kaart en kaartweergave staan op deze staat
+OLAYLAR_ANTIK_AKDENIZ:-0340-01-01:0#b	olay_b	orta	Odris hanedanı da boyun eğdirilen iken, Filip'in onlarla birlikte (müttefik olarak) Trakya'yı ezdiği gibi okunuyor	Trakya'yı Odris hanedanıyla birlikte boyunduruğa aldı	onderwerpt Thracië samen met de Odrysische dynastie
+OLAYLAR_EK17:1647-01-01:0#b	olay_b	orta	"Kürk vergisi" kürk "kelle vergisi" (kişi başı vergi) olmuş (bont+hoofdbelasting)	Sadrazam Ahmed Paşa'nın kürk vergisi	de bonthoofdbelasting van grootvizier Ahmed Pasja
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	orta	Akrabalık derecesi farklı: kaynak "torununun torunu" (iki kuşak daha uzak), çeviri "achterkleinzoon" (torun çocuğu); kaynağın kendisi de denetlenmeli	torununun torunu II. George Tupou tahta geçti	besteeg zijn achterkleinzoon George Tupou II de troon
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0960-03-03:0#d	olay_d	orta	Yer adı yanlış: burada Fas = Fez şehri (öteki kayıtlarda da böyle), çeviride ülke Marokko olmuş	Fâtımîler Fas ve Sicilmâse'yi ele geçirir.	De Fatimiden veroveren Marokko en Sijilmasa.
+arasını kapsıyor (yazdığınız tarih	arayuz	orta	Parça "Atlas 1281–1923" ardına ekleniyor: "1281–1923 omvat het interval" aralığı anlamsız kılıyor; "Atlas omvat de periode 1281–1923" anlamı kayboluyor, birleşik cümle bozuk	arasını kapsıyor (yazdığınız tarih	omvat het interval (de ingevoerde datum
+bölgesi	arayuz	orta	Addan SONRA gelen ek ("Anadolu bölgesi"); "gebied van" ad sonrasında "Anadolu gebied van" verir (ters sıra)	bölgesi	gebied van
+kayıt (Byzantion? Konstantiniyye? İstanbul yazın)	arayuz	orta	'İstanbul yazın' (İstanbul yazın) yönergesi kaymış; 'typ' Byzantion'a bağlanmış, hangi adın yazılacağı anlamı kayboldu	İstanbul yazın	typ Byzantion? Constantinopel? Istanbul
+lubnan-emirligi	devlet	orta	Hanedan adları çevrilmemiş Türkçe (-oğulları)	Ma'noğulları · Şihaboğulları	Ma'noğulları · Şihaboğulları
+⚠️ Siyasî katman kapalı — tarama şu an görünmüyor.	arayuz	orta	'tarama' (taralı dolgu/çizgi taraması) 'scan' diye yanlış çevrilmiş	tarama şu an görünmüyor	de scan is nu niet zichtbaar
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	orta	'tarama' (haritada isyan taralı dolgusu) 'scan' diye yanlış çevrilmiş	İsyan taraması	Opstandsscan

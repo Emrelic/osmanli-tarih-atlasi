@@ -1,0 +1,86 @@
+# dil=uk kayit=15536 kusur=84 (yuksek 18, orta 66); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+OLAYLAR_ANTIK_AKDENIZ:-0508-01-01:1#d	olay_d	yuksek	Anlam tersine: antlaşma Kartaca'ya batı Sicilya ve Libya'yı ayırıyor, çeviri Kartaca'yı onlardan ayırıyor	Latium kıyılarını Roma'ya, Kartaca'yı batı Sicilya ve Libya'ya ayıran	а Карфаген розмежовувався із західною Сицилією та Лівією
+OLAYLAR_ANTIK_YAKIN_DOGU:-0330-10-01:0#d	olay_d	yuksek	Saldırının yönü tersine: İskender'in yarma saldırısında Dareios ordusu dağılıyor; çeviri saldırının İskender'in sol kanadını yarıp içeri girdiğini söylüyor	İskender'in sol kanat savunmasıyla yarıp içeri girdiği saldırıda dağıldı	в атаці, що прорвала лівий фланг оборони Олександра й увірвалася всередину
+OLAYLAR_ANTIK_YAKIN_DOGU:-0711-01-01:0#d	olay_d	yuksek	"Yeni Hitit" "Нехетський" (Hitit olmayan) diye çevrilmiş; Новохетський olmalı	Yeni Hitit hâkimiyeti böylece sona erdi	Нехетське панування
+OLAYLAR_ANTIK_YAKIN_DOGU:-0876-01-01:0#b	olay_b	yuksek	"Yeni Hitit" devletleri "Hitit olmayan" olarak çevrilmiş (неохетських yerine нехетських), anlam tersine	Yeni Hitit/Arami devletlerinden	нехетських/арамейських держав
+OLAYLAR_ANTIK_YAKIN_DOGU:-0876-01-01:0#d	olay_d	yuksek	"Yeni Hitit" "нехетський" (Hitit olmayan) diye çevrilmiş	Yeni Hitit-Arami şehir devletleri	нехетсько-арамейських міст-держав
+OLAYLAR_ANTIK_YAKIN_DOGU:-1174-01-01:0#d	olay_d	yuksek	"Yeni Hitit" "нехетський" (Hitit olmayan) diye çevrilmiş	«Yeni Hitit» dünyasını oluşturdu	«нехетський» світ
+OLAYLAR_ANTIK_YAKIN_DOGU:-1179-01-01:0#d	olay_d	yuksek	"Yeni Hitit" "нехетський" (Hitit olmayan) diye çevrilmiş	Yeni Hitit şehir devletlerine bıraktı	нехетським містам-державам
+OLAYLAR_BK_ZINCIR_1024:1813-01-01:0#d	olay_d	yuksek	Erkivan (Talış'ta kasaba) "Ерівань" (Revan/Erivan) olmuş; yer adı karışmış	Ruslar Erkivan'ı, ardından 1 Ocak 1813'te Lenkeran'ı aldı	взяли Ерівань, а потім 1 січня 1813 року — Ленкорань
+OLAYLAR_EK:1830-10-17:0#d	olay_d	yuksek	Kale adları karışmış: Böğürdelen (Şabac'ın Türkçe adı) 'Соко' diye, Fethülislâm (Kladovo) 'Ушче' diye verilmiş	Şabac, Böğürdelen ve Fethülislâm	Шабац, Соко та Ушче (Фетхюлісслам)
+OLAYLAR_OK109:1919-09-10:0#d	olay_d	yuksek	Yazlofça (Yazlowiec) yerine Jablunkov yazılmış, yer adı yanlış	Lvov, Yazlofça, Karviná	Львів, Яблунків, Карвіна
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1257-01-01:0#d	olay_d	yuksek	Üvey oğul "üvey baba" olmuş; akrabalık tersine	Macar kralının üvey oğlu Rostislav	Вітчим угорського короля Ростислав
+OLAYLAR_ORTACAG_IRAN_TURAN:1104-12-21:0#d	olay_d	yuksek	Berkyaruk'un oğlu, Muhammed Tapar'ın kendi oğlu olmuş	Muhammed Tapar küçük yaştaki oğlu Melikşah'ı bertaraf ederek	Мухаммед Тапар, усунувши свого малолітнього сина Мелік-шаха
+OLAYLAR_ORTACAG_IRAN_TURAN:1128-01-01:1#b	olay_b	yuksek	Atsız Sencer'in oğlu yapılmış (kaynakta ölen Kutbüddin'in oğlu); menşur "мансуром" diye anlamsız	Sencer oğlu Atsız'ı menşurla Hârizmşah tayin etti	Санджар мансуром призначив хорезмшахом свого сина Ациз
+OLAYLAR_ORTACAG_IRAN_TURAN:1128-01-01:1#d	olay_d	yuksek	Atsız, Kutbüddin Muhammed'in oğlu; çeviride Sencer'in oğlu olmuş	Sencer bir menşurla oğlu Atsız'ı Hârizmşah tayin etti	Санджар мансуром призначив хорезмшахом свого сина Ациз
+OLAYLAR_ORTACAG_IRAN_TURAN:1186-01-01:0#b	olay_b	yuksek	Yanlış kişi: Kızılarslan (Кизил-Арслан) yerine Kılıçarslan yazılmış	Kızılarslan Osman atabeg oldu	атабеком став Киличарслан Осман
+OLAYLAR_ORTACAG_IRAN_TURAN:1186-01-01:0#d	olay_d	yuksek	Kişi adı karışmış: Kızılarslan "Kılıçarslan" olmuş	kardeşi Kızılarslan Osman	його брата Киличарслана Османа
+OLAYLAR_ORTACAG_IRAN_TURAN:1192-01-18:0#b	olay_b	yuksek	Yanlış kişi: Kızılarslan yerine Kılıçarslan yazılmış	Kızılarslan'ın ölümünden sonra	Після смерті Киличарслана
+OLAYLAR_ORTACAG_IRAN_TURAN:1192-01-18:0#d	olay_d	yuksek	Kişi adı karışmış: Kızılarslan "Kılıçarslan" olmuş	Kızılarslan öldürülünce	Після вбивства Киличарслана
+Ağustos # başı (# Temmuz'da başlayan yirmi beş günlük kuşatmanın sonunda)	arayuz	orta	"# Temmuz" bir gün (Temmuz'un #'i); çeviride "Temmuz # yılında/ayında" okunuyor	# Temmuz'da başlayan	що почалася в липні #
+Fetih sonrası ediniliş simgesi (~# yıl görünür)	arayuz	orta	Süre (yaklaşık # yıl boyunca görünür) yıl adı gibi çevrilmiş (~# р. = ~# yılı)	~# yıl görünür	видно ~# р.
+KRONOLOJI_ALMAN_1815_1871:1866-07-26:0#b	olay_b	orta	"Ön Barış" yanlış: "передвступне перемир'я" (bozuk sözcük + ateşkes); прелімінарний мир olmalı	Nikolsburg Ön Barışı	Нікольсбурзьке передвступне перемир'я
+KRONOLOJI_ALMAN_1815_1871:1870-11-15:0#d	olay_d	orta	Almanca terimler çevrilmeden ve eksiz bırakılmış; cümle anlaşılmaz (araç durumu "antlaşmalarla / mektupla" düşmüş)	Novemberverträge ile ... 'Kaiserbrief' ile	Баварія Novemberverträge домовилися ... Людвіг II «Kaiserbrief» запропонував
+KRONOLOJI_ALMAN_1945_2000:1970-12-07:0#b	olay_b	orta	Uydurma sözcük "коліношкуючий" — anlaşılmaz (став на коліна olmalı)	Brandt'ın Varşova Gettosu anıtı önünde diz çökmesi	коліношкуючий Брандт перед пам'ятником
+OLAYLAR_2S1019:1918-11-08:0#d	olay_d	orta	Türk kuvvetleri/birlikleri "Türki" (тюркські) diye çevrilmiş; турецькі olmalı	Musul Türk kuvvetlerinin elindeydi	Мосул перебував у руках тюркських сил
+OLAYLAR_ALM1115B:1264-01-01:0#d	olay_d	orta	Kassel şehri "Кассері" diye yanlış yazılmış (Кассель)	Heinrich Kassel'de kale yaptırdı	Генріх збудував у Кассері замок
+OLAYLAR_ALM1115B:1567-03-31:0#b	olay_b	orta	Şehir adı yanlış: Kassel "Кассері" olmuş (Касселі)	Kassel'de öldü	помер у Кассері
+OLAYLAR_ALM1115B:1567-03-31:0#d	olay_d	orta	Kassel şehri "Кассері" diye yanlış yazılmış (Кассель)	Kassel'de öldü	помер 31 березня 1567 року в Кассері
+OLAYLAR_ANTIK_AKDENIZ:-0325-01-01:0#d	olay_d	orta	Poros'un krallığı İskender'in vasalı olarak (Poros'a) bırakıldı; çeviri krallığı İskender'e bırakılmış gibi veriyor	Poros'un krallığı İskender'e vassal olarak bırakıldı	царство Пора було залишено Олександру як васальне
+OLAYLAR_ANTIK_MISIR_NUBYA:-1524-01-01:0#d	olay_d	orta	Kerma adı "Керема" diye yanlış (Керма)	Kerma'nın elinde olan Aşağı Nubya	в руках Кереми
+OLAYLAR_ANTIK_MISIR_NUBYA:-1866-01-01:0#d	olay_d	orta	Kerma adı "Керема" diye yanlış (Керма)	Kerma'nın kuzeye açılımını durdurdu	просування Кереми на північ
+OLAYLAR_ANTIK_MISIR_NUBYA:-2279-01-01:0#d	olay_d	orta	Kerma adı "Керема" diye yanlış (Керма)	Kerma öncesi/Eski Kerma topluluklarıyla	спільнотами до-Кереми/давньої Кереми
+OLAYLAR_ANTIK_YAKIN_DOGU:-0878-01-01:0#d	olay_d	orta	47 bin işçi inşaat gücü; çeviri başkentin 47 bin işçisi varmış gibi veriyor	47 bin işçiyle büyük bir başkente dönüştürdü	на велику столицю з 47 тисячами робітників
+OLAYLAR_ANTIK_YAKIN_DOGU:-1524-01-01:0#d	olay_d	orta	Rusça biçim karışmış (Староє)	Hitit Eski Krallığı bu fermanla sona erer	Староє Хетське царство
+OLAYLAR_BK_ZINCIR_1024:1941-04-10:0#d	olay_d	orta	Bijeljina adı bozuk yazılmış (Бієліна olmalı)	Dubrovnik, Bijeljina ve Orašje	Дубровник, Біївина й Орашьє
+OLAYLAR_DIN_ISA_1120:0030-04-07:0#d	olay_d	orta	"Milâdî" "Gregoryen takvimine göre" olmuş; kaynakta olmayan ve yanlış takvim bilgisi	milâdî 11 Nisan 27, 7 Nisan 30 ya da 3 Nisan 33	3 квітня 33 року за григоріанським літочисленням
+OLAYLAR_EK16:1452-10-23:0#d	olay_d	orta	Cümle yapısı bozulmuş: halk ayaklanması 1451'deki kayıp anına bağlanmış; oysa 1452'de Fransız garnizonuna karşı ayaklanıp İngilizlere kapıları açtı	1451'de Fransızlara kaybedilen Bordeaux, halkının Fransız garnizonuna karşı ayaklanıp kapıları açmasıyla	Бордо, втрачене на користь французів 1451 року, коли його мешканці повстали проти французького гарнізону й відчинили брами
+OLAYLAR_EK2:1913-01-23:0#d	olay_d	orta	"İttihatçılar" bozuk/anlaşılmaz sözcükle "йоніністів" olmuş (юніоністів / іттіхадистів olmalı)	İttihatçıların silahlı baskınıyla düşürüldü	повалили внаслідок збройного нальоту йоніністів
+OLAYLAR_EK3:1690-09-27:0#d	olay_d	orta	Kaynak yılı (1842) düşmüş; Güvercinlik çevrilmemiş	Röder (1842); Güvercinlik	Röder натомість пише; Güvercinlik
+OLAYLAR_EK4:1832-09-13:0#b	olay_b	orta	Yer adı yanlış: Silifke "Silivke" olmuş (Сіліфке olmalı)	Mersin, Silifke	Мерсін, Сілівке
+OLAYLAR_EK5:1475-01-10:0#b	olay_b	orta	Racova, başka bir yer olan Rahova gibi yazılmış (Раковою olmalı)	Racova (Vaslui) bozgunu	під Раховою (Васлуєм)
+OLAYLAR_EK5:1476-07-26:0#d	olay_d	orta	Savaş yeri adı karışmış: Racova (Vaslui/Boğdan) yerine Rahova (Bulgaristan) yazılmış	Bir yıl önceki Racova bozgununun	за торішній розгром під Раховою
+OLAYLAR_EK5:1718-07-21:0#d	olay_d	orta	Özne ters: kaynakta antlaşmanın açtığı 27 yıllık barış Lâle Devri'ne zemin kurar; çeviride Lâle Devri 27 yıllık barışı açmış oluyor	açtığı yirmi yedi yıllık barış Lâle Devri'nin (1718-1730) zeminini kurdu	договір створив підґрунтя доби тюльпанів (1718–1730), що відкрила двадцятисемирічний мир
+OLAYLAR_EK6:1697-01-01:0#d	olay_d	orta	Kaynakta olmayan parantez eklenmiş (uydurma bilgi: 'Osmanlıca metinde babadan oğula')	babadan oğula geçen bir makam hâline geldi	успадковувалася (в османському тексті — «від батька до сина»)
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	orta	Akrabalık farkı: kaynak 'torununun torunu', çeviri 'büyük torun' (tarihsel olarak çeviri doğru görünüyor; Türkçe kaynak kontrol edilmeli)	torununun torunu II. George Tupou	його правнук Георг Тупоу II
+OLAYLAR_FRANSA_KONTROL_1027:1861-02-02:0#d	olay_d	orta	Kaynakta olmayan Savoya eklenmiş	Nice ile birlikte Fransa'ya devrinin ardından	Ніцци разом з Савойєю до Франції
+OLAYLAR_GEZGINLER:1349-11-13:0#d	olay_d	orta	Merînî hanedan adı yanlış (marinist ressam anlamında)	Merînî Sultanı Ebû İnân	мариністським султаном Абу Інаном
+OLAYLAR_GEZGINLER:1496-03-10:0#d	olay_d	orta	"yaklaşık iki buçuk yıl" "iki buçuk yıldan fazla" olmuş	yaklaşık iki buçuk yıl uzak kaldıktan sonra	понад два з половиною роки
+OLAYLAR_GEZGINLER:1805-08-19:0#d	olay_d	orta	Yer adı bozuk (fazladan hece)	Koolikorro (Koulikoro)	Куліколоро (Koulikoro)
+OLAYLAR_GEZGINLER:1846-01-01:0#d	olay_d	orta	Orange kasabasının adı yanlış yazılmış	Boree (Orange yakını)	поблизу Оріджа
+OLAYLAR_KI117:1690-08-29:0#d	olay_d	orta	Vidin Avusturya'dan geri alındı; çeviri "Avusturya'da geri verdiler" (Vidin Avusturya'da gibi)	Vidin'i Avusturya'dan geri aldı	повернули Відін в Австрії
+OLAYLAR_LAB19_2S_P1:0855-09-29:0#d	olay_d	orta	"Rhône ülkeleri" "Rhône'a kadar olan topraklar" olmuş, ifade bozuk	Provence-Burgonya Rhône ülkeleri	землі Прованс-Бургундії по Рони
+OLAYLAR_MOGOLISTAN1115B:1691-05-30:0#d	olay_d	orta	"vang" (wang, prens) unvanı "vans" diye yanlış	vang, beyle ve taiji rütbeleri ... vang yapıldı	ранги ванса ... зроблено вансом
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1266-01-01:2#b	olay_b	orta	"Kilikya'ya inip" denizden karaya çıktı diye çevrilmiş	Baybars Kilikya'ya inip	Бейбарс висадився в Кілікії
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1266-01-01:2#d	olay_d	orta	"Kilikya'ya inerek" "Kilikya'ya deniz çıkarması yaptı" olmuş	Baybars 1266'da Kilikya'ya inerek	Бейбарс у 1266 році висадився в Кілікії
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0992-01-01:0#d	olay_d	orta	Yer adı Türkçe yazımıyla çevrilmeden kalmış	Koçkarbaşı'nda öldü	помер у Koçkarbaşı
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1084-03-24:0#d	olay_d	orta	"İtalya'ya inen" (karadan sefer) "İtalya'ya deniz çıkarması yapan" olmuş	1081'de İtalya'ya inen Henry'ye	Генріху, який 1081 року висадився в Італії
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1122-01-01:0#b	olay_b	orta	Yer adı yanlış: Eski Zağra = Стара Загора, sözcük sözcük "kadim Zagora" diye çevrilmiş	Eski Zağra yakınında	поблизу Стародавньої Загори
+OLAYLAR_ORTACAG_CIN:0641-01-01:0#d	olay_d	orta	Ordusuyla Baihai'ye gelen Songtsen; çeviride Li Daozong Songtsen'in ordusuyla gelmiş	Songtsen ordusuyla Baihai'ye gelip onu Nehir Kaynağı'nda karşıladı	Li Daozong, супроводжуючи наречену, прибув із військом Songtsen до Baihai
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:0#d	olay_d	orta	Anlaşılmaz ifade	'bulut gibi kılıç' belirmesi	з'явилося «хмароподібне мечів»
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:1#d	olay_d	orta	Anlaşılmaz ifade	'bulut gibi kılıç' belirmesi	з'явилося «хмароподібне мечів»
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:2#d	olay_d	orta	Anlaşılmaz ifade	'bulut gibi kılıç' belirmesi	з'явилося «хмароподібне мечів»
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0883-07-11:0#b	olay_b	orta	Kişi adı yanlış: Elyesa' (аль-Яса) İlyas'a çevrilmiş	amcası II. Elyesa' emirliğe geçti	еміром став його дядько Ільяс II
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0883-07-11:0#d	olay_d	orta	Kişi adı yanlış: Elyesa' (el-Yesa') İlyas olmuş	amcası II. Elyesa' emirliğe geçti	еміром став його дядько Ільяс II
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1254-02-01:0#d	olay_d	orta	Hint dönmesi (Müslüman olmuş Hindu) "vaftiz olmuş dönme" (вихрест) olmuş	Rakibi Hint dönmesi Reyhân'ın	суперника, індуса-вихреста Рейхана
+OLAYLAR_ORTACAG_IRAN_TURAN:1092-11-19:0#d	olay_d	orta	Türk emirleri (kişiler) "Türk emirlikleri" olmuş	Terken Hatun ve Türk emîrleriyle mücadele	з Теркен-хатун ... та з тюркськими еміратами
+OLAYLAR_ORTACAG_IRAN_TURAN:1210-06-25:0#b	olay_b	orta	Kaynakta olmayan "Kara-Kıtay" nitelemesi eklenmiş	Nayman Küçlüğ Han	Наймансько-кара-кітайський Кучлук-хан
+OLAYLAR_ORTACAG_IRAN_TURAN:1221-11-24:0#b	olay_b	orta	"Sığınmak zorunda kaldı" anlaşılmaz/yanlış: "eğilmek" anlamlı fiil	Hindistan'a sığınmak zorunda kaldı	був змушений прихилитися перед монголами до Індії
+OLAYLAR_ORTACAG_IRAN_TURAN:1266-01-01:0#d	olay_d	orta	"Kaybedilen toprakları geri almak için Abaka Han'dan izin alan" ifadesi "Abaka Han'a kaybedilen toprakları geri alma izni" olmuş	Abaka Han'dan kaybedilen toprakları ele geçirmek için izin alan	отримав дозвіл повернути території, втрачені від Абака-хана
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:0972-01-01:0#b	olay_b	orta	Kişi adı bozuk: Peçenek hanı Küre = Куря	Peçenek başbuğu Küre'ye	печенізького ватажка Кургі
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1139-07-25:0#b	olay_b	orta	Yer adı yanlış: Mignano = Міньяно (Мільяно başka yer)	Mignano'da	У Мільяно
+OLAYLAR_P0068:1427-01-01:0#d	olay_d	orta	Kişi ve boy adları Ukraynacaya aktarılmadan Latin harfleriyle bırakılmış (Yinal, Besleney, Çemguy)	Prens Yinal ... Besleney ve Çemguy prensleri	князь Yinal ... князі Кабарди, Besleney і Çemguy
+OLAYLAR_P0068:1475-01-01:0#d	olay_d	orta	Türkçe ad ve yer adları çevrilmeden Latin harfleriyle bırakılmış	"Aşağıra Çerkezleri" ... Soğucak, Gelincik	«Aşağıra Çerkezleri» ... Soğucak, Gelincik
+OLAYLAR_P0068:1763-01-01:0#d	olay_d	orta	Anlam yanlışı: karışıklık -> karışım	Bu karışıklıktan yararlanan Rusya	Скориставшись цією сумішшю
+OLAYLAR_P0068:1789-10-13:0#d	olay_d	orta	Loudon'un siper yaptırdığına dair cümle atlanmış	Loudon 1789-1791 arasında Semendire hisarına ve varoşuna hâkim siperler yaptırdı.	(çeviride yok)
+OLAYLAR_P0068B:1790-04-16:0#b	olay_b	orta	Yer adı çevrilmeden Türkçe bırakılmış ("Eski" = стара)	Eski Hırsova'nın düşüşü	Падіння Eski Hırsova
+OLAYLAR_P0068B:1790-04-16:0#d	olay_d	orta	Yer adı çevrilmeden Türkçe/Latin bırakılmış	Eski Hırsova	Eski Hırsova
+OLAYLAR_P0068B:1791-10-16:0#d	olay_d	orta	Manastır adı çevrilmeden Latin harfleriyle bırakılmış	Nikolaşet Manastırı'na	до монастиря Nikolaşet
+OLAYLAR_P0917KOSU13:1534-01-01:0#d	olay_d	orta	Aşiret adı Latin harfleriyle bırakılmış	Rojeki aşiretiyle	із плем'ям Rojeki
+OLAYLAR_T5_1000A:1233-01-01:1#d	olay_d	orta	Cümle bozuk: Lü'lü' sultan ilan edilen kişi olacakken ölen son atabeg gibi okunuyor, "ilan etti" fiili nesnesiz kalmış	Son Zengî atabeginin ölümüyle Bedreddin Lü'lü' halife tarafından sultan ilân edildi.	Зі смертю останнього зангідського атабега Бедреддіна Люлю халіф проголосив султаном.
+OLAYLAR_T5_1000B:1080-01-01:0#b	olay_b	orta	Halife adı bozuk: Muktedî = аль-Муктаді	Abbâsî halifesi Muktedî	аббасидському халіфу Муктадіту
+OLAYLAR_UMIT19_ASIRET_1119:1779-09-02:0#d	olay_d	orta	Gece bir gün geriye kaymış: "в ніч на 1 вересня" 31 Ağustos-1 Eylül gecesi demektir	1 Eylül 1779 gecesi ... vardı	в ніч на 1 вересня 1779 року дійшла
+alas-ozerkligi	devlet	orta	Devlet adı karışmış: "Аласька" Alaska sıfatı gibi okunur; Alaş için "Алашська" olmalı	Alaş Özerkliği	Аласька автономія
+mapuche-araukanya	devlet	orta	Araukanya bölge adı "Араукарія" (araukarya ağacı) olmuş; doğrusu "Арауканія"	Mapuche (Araukanya)	Мапуче (Араукарія)
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	orta	"tarama" harita taraması (çizgili dolgu) iken "inceleme/genel bakış" diye çevrilmiş (doğrusu: штрихування)	İsyan taraması	Огляд повстань
