@@ -66,6 +66,44 @@ window.EKOKUMA_KISI_FILOZOF_1223 = [
   metin:"SEP'in aktardığı biçimde Smith, Ahlâkî Duygular Kuramı'na sempatiyle başlar: sempati, bir başkasının koşullarında kendimizin ne hissedeceğini hayal etmemizden doğar. Bu, Hume'un, sempatinin çoğunlukla başkasının duygusunu paylaşmak olduğu anlayışından biraz farklıdır.\n\nSmith'e göre bir başkasının duygularına sempati duymak, o duyguları onaylamaktır; bilgili ve tarafsız bir seyircinin hissedeceği gibi sempati duymak ise onları ahlâken onaylamaktır. Böylece ahlâkî normlar, tarafsız seyircinin duygularını dile getirir. Cehalet ya da çıkar yüzünden kendi duygularımızı yanlış yargılayabileceğimiz için bu seyircinin bakışını ararız.\n\nUlusların Zenginliği (1776) bu ahlâk anlayışıyla birlikte, Smith'in siyasî görüşlerinin ikinci kaynağıdır.",
   kesinlik:"kesin",
   kaynak:"Stanford Encyclopedia of Philosophy, 'Adam Smith' (2025) — 'Summary of Smith's Moral Philosophy' bölümü okundu (sempati ve tarafsız seyirci).",
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP. 'Görünmez el' ve iş bölümü bu SEP maddesinde ayrıntılı işlenmediği için BU kartta yok; ayrı kaynaklı karta ertelendi (kuyruk: Adam Smith, ekonomi kartı)." }
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP. 'Görünmez el' ve iş bölümü bu SEP maddesinde ayrıntılı işlenmediği için BU kartta yok; ayrı kaynaklı karta ertelendi (kuyruk: Adam Smith, ekonomi kartı)." },
+
+{ id:"konfucyus-sahsiyet", tur:"kimdir",
+  olay:["1313-01-01|Konfüçyüsçü sınav sistemi"],
+  baslik:"Konfüçyüs kimdir — öğretmen, danışman, editör; Çin düşüncesinin simgesi",
+  kisa:"Geleneksel olarak MÖ 551-479 yıllarına tarihlenen Konfüçyüs, öğretisi Analects (Lunyu) üzerinden bilinen Çinli filozoftur.",
+  metin:"SEP'e göre Konfüçyüs (geleneksel olarak MÖ 551-479) Çin tarihinde farklı zamanlarda öğretmen, danışman, editör, filozof, reformcu ve peygamber olarak tasvir edilmiştir. Adı, Kong soyadının ve \"Üstad\" (fuzi) unvanının Latinleştirilmiş birleşimidir.\n\nDoğum yeri, bugünkü Shandong eyaletinde, Lu krallığının güneyindeki Zou bölgesidir. MÖ 551 doğum tarihi, Bahar ve Güz Yıllıkları'nın Gongyang Şerhi'nde verilir; bu dönemde Zhou siyasî düzeninin etkisi azalmakta, bölgesel beyliklerin bağımsızlığı artmaktaydı. SEP, onun yaşamı ve düşüncesine en çok Analects (Lunyu) mercekten bakıldığını, ayrıca Mencius gibi sonraki metinlerin de kaynak olduğunu belirtir.",
+  kesinlik:"tartismali",
+  kaynak:"Stanford Encyclopedia of Philosophy, 'Confucius' (2020, revizyon 2024) — gövde okundu: giriş, 2. 'Sources for Confucius's Life and Thought'.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Confucius'. Kesinlik 'tartışmalı': yaşam tarihleri 'geleneksel' (trad.) olarak verilir, doğum yılının kaynağı (Gongyang zhuan) kartta belirtildi. Kronoloji bağı 1313 keju kaydıdır; SEP keju/sınav sistemini bu maddede anlatmaz, bağ yalnız 'Konfüçyüsçü eğitim' izidir, kartta sınav sistemi hakkında cümle YOK." },
+
+{ id:"konfucyus-ogreti-ritueller-erdemler-aile", tur:"kavram",
+  olay:["1313-01-01|Konfüçyüsçü sınav sistemi"],
+  zincir:["konfucyus-sahsiyet"],
+  baslik:"Konfüçyüs'ün öğretisi — ritüel, erdem ve aileyle devlet",
+  kisa:"Öğreti üç iç içe alanda özetlenir: ritüelin psikolojisi, kişisel erdemlerin geliştirilmesi, aile ve devlet üzerine toplum görüşü.",
+  metin:"SEP, Konfüçyüs düşüncesini üç birbirine bağlı alanda inceler: (1) toplumsal biçimlerin bireyi nasıl düzenlediğini anlatan bir ritüel psikolojisi, (2) bir dizi kişisel erdemin geliştirilmesine dayanan etik, (3) aile ve devlet üzerine normatif görüşlere dayanan toplum ve siyaset kuramı.\n\nAnalects'te \"beyefendinin\" (junzi) başlıca beş davranışı iyilikseverlik (ren), doğruluk (yi), ritüel uygunluk (li), bilgelik (zhi) ve güvenilirliktir (xin). İyilikseverlik, başkalarıyla onların açısından iyi olanı gözeterek ilişki kurmayı gerektirir. SEP, bu davranış örüntülerinin Aristotelesçi karakter etiğiyle benzetilerek bugün \"erdem\" sözcüğüyle anıldığını da kaydeder.\n\nSonraki dönem: Zhu Xi'nin (1130-1200) Yeni-Konfüçyüsçü Analects yorumu, Analects'i \"Dört Kitap\" müfredatına bağlamış; bu müfredat Çin, Kore ve Japonya'da etkili olmuştur.",
+  kesinlik:"kesin",
+  kaynak:"Stanford Encyclopedia of Philosophy, 'Confucius' (2024) — gövde okundu: giriş, 3. Ritual Psychology, 4. Virtues, Zhu Xi'ye ilişkin paragraf.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Confucius'. 1313 keju kaydı için bu kart yalnız Zhu Xi'nin Dört Kitap müfredatını SEP'in verdiği kadarıyla anar; 1313 ile müfredat arasındaki bağ SEP'te yazılı değildir, kronoloji maddesinin kendi kaynağında aranır (açık iş)." },
+
+{ id:"thomas-aquinas-sahsiyet", tur:"kimdir",
+  olay:["1354-01-01|Demetrios Kydones Aquinas"],
+  baslik:"Thomas Aquinas kimdir — Dominiken din bilgini, Summa'nın yazarı",
+  kisa:"1225 dolaylarında Aquino yakınında doğan Aquinas, 7 Mart 1274'te Fossanova'da öldü; iki temel eseri Summa contra gentiles ve Summa theologiae'dir.",
+  metin:"SEP'e göre Thomas Aquinas, Roma ile Napoli arasında Aquino yakınında, \"1225 yılı dolaylarında\" doğdu; Roccasecca'daki bir şatoya sahip varlıklı bir ailenin en az dokuz çocuğunun en küçüğüydü. Napoli'de genç bir öğrenciyken yeni kurulan Dominiken Tarikatı'nın etkisine girdi.\n\nVaaz vermek, Kutsal Kitap üzerine ders vermek ve akademik tartışmalara girmek arasında en önemli iki eserini, Summa contra gentiles ve Summa theologiae'yi yazdı. 1268'de Paris'e ikinci kez teoloji ustası olarak çağrıldı; 1272'de Napoli'ye döndü. Son yıllarında Summa theologiae'yi bitirmeye ve Aristoteles'in başlıca eserleri üzerine şerhler yazmaya çalıştı. 7 Mart 1274'te Fossanova Sistersiyen manastırında öldü. SEP, yaşam çizgisinin \"oldukça iyi belgelendiğini\", ama kanonizasyon soruşturmasından (1319) gelen renkli hikâyelerin doğruluğunun bilinemeyeceğini belirtir.",
+  kesinlik:"kesin",
+  kaynak:"Stanford Encyclopedia of Philosophy, 'Thomas Aquinas' — gövde okundu: 1.1 Life, 1.2 Works.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Aquinas'. Doğum 'yaklaşık 1225' yazıldı (SEP 'around the year 1225'). Kronoloji bağı 1354 Kydones çevirisi: SEP bu maddede Kydones'i anlatmaz; kart yalnız Aquinas'ı anlatır, çeviri olgusu kronoloji maddesinin kendi kaynağındadır." },
+
+{ id:"thomas-aquinas-ogreti-bes-yol-ve-dogal-hukuk", tur:"kavram",
+  olay:["1354-01-01|Demetrios Kydones Aquinas"],
+  zincir:["thomas-aquinas-sahsiyet"],
+  baslik:"Aquinas'ın öğretisi — Tanrı'nın varlığına beş yol, mutluluk ve doğal hukuk",
+  kisa:"Aquinas, Tanrı'nın varlığı için \"beş yol\" ileri sürdü, ahlâkı mutluluk, doğal hukuk ve erdemler üzerine kurdu.",
+  metin:"SEP'e göre Aquinas, Tanrı'nın varlığını Summa theologiae'de tartışılan \"beş yol\" ile savunur. Aynı yerde Anselmus'un ontolojik argümanının bir kanıt olarak değeri olmadığını söyler; bunun yerine ilk üç yol, sonsuz bir neden dizisinin imkânsızlığına dayanan kozmolojik argümanlardır.\n\nAhlâk öğretisinin üç ayağı SEP'te şöyle verilir: insan hayatının amacı olarak mutluluk anlayışı, doğal hukuka dayanan ahlâk yasası çerçevesi ve erdemlerin insan mutluluğu için özünde gerekli olduğu görüşü. Aristoteles'in başlıca eserleri üzerine yazdığı şerhler de felsefî ilgisinin çerçevesini gösterir.",
+  kesinlik:"kesin",
+  kaynak:"Stanford Encyclopedia of Philosophy, 'Thomas Aquinas' — gövde okundu: 'five ways' paragrafı (ST 1a 2.3c), Ethics bölümünün girişi.",
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): SEP 'Aquinas'. Kısa ve tarafsız tutuldu; beş yolun ayrıntıları ve eleştirileri alınmadı." }
 
 ];
