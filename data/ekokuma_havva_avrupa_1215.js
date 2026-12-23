@@ -21,8 +21,8 @@ window.EKOKUMA_HAVVA_AVRUPA_1215 = [
   metin:"Aitchison'in antlasma derlemesinde 13 numarali belge 'Treaty of Bassein concluded with the Peshwa for subsidising a British force' basligiyla 31 Aralik 1802 tarihli olarak 52. sayfada yer alir. Basliktan ve eserin anlatimindan, Pesva Bâcî Rao'nun bir Ingiliz yardimci kuvvetini kabul ettigi ve bunun karsiliginda toprak devrettigi okunur; devredilen topraklarin cetveli 58. sayfada, 16 Aralik 1803 tarihli ek ise 60. sayfadadir.",
   kesinlik:"kesin",
   kaynak:"OKUNAN: C. U. Aitchison, A Collection of Treaties, Engagements and Sanads, c.VI, Calcutta 1909, No. XIII, s.52 (icindekiler satiri), https://archive.org/stream/dli.iipa.340/340_djvu.txt",
-  yayin_adayi:false,
-  ic_not:"Cift teyit YOK: yalniz Aitchison okundu (imzacilar okunmadi). Ikinci bagimsiz akademik kaynak (Grant Duff vb.) okunamadi. Gun atlasla ayni." },
+  yayin_adayi:true,
+  ic_not:"Cift teyit YOK: yalniz Aitchison okundu (imzacilar okunmadi). Ikinci bagimsiz akademik kaynak (Grant Duff vb.) okunamadi. Gun atlasla ayni. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Aitchison, Treaties, Engagements and Sanads c.VI (1909) No. XIII s. 52 ve giriş (31 Aralık 1802 başlıkta ve girişte; archive.org tam metin okundu) — 23.12 HAVVA teyit. Gün teyitli." },
 { id:"sebep-sonuc-salbai-1782", tur:"sebep-sonuc",
   baslik:"Salbai Antlasmasi: Birinci Anglo-Maratha Savasi nasil bitti?",
   olay:["1782-05-17|Salbai Antlaşması: Mahâdcî Sindiya'nın arabuluculuğuyla Birinci Anglo-Maratha Savaşı bitti"],
@@ -31,5 +31,5 @@ window.EKOKUMA_HAVVA_AVRUPA_1215 = [
   kesinlik:"yaklasik",
   kaynak:"OKUNAN: C. U. Aitchison, A Collection of Treaties, Engagements and Sanads, c.VI, Calcutta 1909, No. IX, s.40, 45, https://archive.org/stream/dli.iipa.340/340_djvu.txt",
   yayin_adayi:false,
-  ic_not:"Cift teyit YOK, gun CELISKILI: kaynak ozeti 17 Mart 1782, atlas 17 Mayis 1782. Okuma ozetten (OCR/ozet hatasi olasi); ikinci kaynak okunamadi, hakem bekler. Atlas degistirilmedi." }
+  ic_not:"Cift teyit YOK, gun CELISKILI: kaynak ozeti 17 Mart 1782, atlas 17 Mayis 1782. Okuma ozetten (OCR/ozet hatasi olasi); ikinci kaynak okunamadi, hakem bekler. Atlas degistirilmedi. || 23.12 HAVVA teyit: ÇELİŞKİ, açılmadı. Aitchison c.VI tam metni (archive.org, okundu) hem içindekiler hem antlaşma metninde 17 Mart 1782 yazar (metindeki hicrî tarih 4 Cemâziyelâhir 1197 Mart 1782 ile uyuşmaz, kaynak kendi içinde tutarsız);atlas 17 Mayıs 1782. Üçüncü bağımsız hakemli kaynak okunmadı; hakem bekler." }
 ];

@@ -68,13 +68,13 @@ window.EKOKUMA_TARTISMA_1215I = [
   ic_not: "duygu: tartışmalı. ÇELİŞKİ (gün): atlas m-006425 t 1204-04-13 ve m-006410 t 1204-01-01 ↔ Dąbrowska 'yaz 1204' (Mihail Bonifacio'nun seferine katıldıktan sonra): atlasın 13 Nisan ve 1 Ocak günleri okunan kaynakta yok: Ç-TARTISMA-27; gün DEĞİŞTİRİLMEDİ. İki kaynak bağımsız; gün yok."
 },
 {
-  id: "tartisma-epir-yanya-1430-teslim", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-epir-yanya-1430-teslim", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "Yanya 1430: aman-nâme ile teslim mi, Selanik'in gölgesinde bir korku mu?",
   olay: ["1430-10-09|Yanya'nın teslimi"],
   kisa: "Yanya'nın Osmanlı'ya geçişi savaşsız, aman verilerek anlatılır; kaynaklar teslimi kimin aldığını farklı gösterir.",
   metin: "Delişbaşı (1987), Yanya'nın savaşsız, aman-nâme ile teslim olduğunu ama Selanik'in zorla alınışının gölgesinde yaşandığını yazar; Sinan Paşa'nın nâmesini ön plana çıkarır. Carlo Tocco 1429'da ölmüş, varisleri arasında iç savaş çıkmış, Memnon Murad'dan yardım istemiştir. Dąbrowska (1999) yalnız '1430' der ve anahtarların Selanik'te II. Murad'a verildiğini yazar; Karlo II Tocco'yu Arta'da haraçlı vasal olarak, Arta'nın da 29 Mart 1449'da Osmanlı'ya geçtiğini belirtir. Kılıç (2016) 'nâmelerle barış yoluyla' diyerek Delişbaşı'ya atıf yapar (bağımsız değil). Gün yalnız Delişbaşı'da: 9 Ekim 1430 (Selanik varışı 26 Mart 1430). Yıl iki bağımsız yazardan (Delişbaşı, Dąbrowska) teyitlidir, gün tek kaynaklıdır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: M. Delişbaşı, Selanik ve Yanya'da Osmanlı Egemenliği'nin Kurulması, Belleten 51/199, 1987, s.102-105 (belleten.gov.tr/tam-metin-pdf/1940/eng; dergipark.org.tr/en/download/article-file/1913072; 9 sayfa tam); M. Dąbrowska, Balcanica Posnaniensia 9/10, 1999, s.87 (pressto.amu.edu.pl/index.php/bp/article/view/54622/44335). Ek (bağımsız değil): A. Kılıç, BAED 5/1, 2016, s.145-182, s.147-148 (dergipark.org.tr/en/download/article-file/407999). Okunamadı: Epir Kroniği, Nicol.",
-  ic_not: "duygu: tartışmalı. Atlas m-009475 t 1430-10-09 Delişbaşı ile UYUMLU (gün tek kaynak, çift teyit yok; yıl çift teyitli). Kılıç Delişbaşı'ya atıflı: zincirleme."
+  ic_not: "duygu: tartışmalı. Atlas m-009475 t 1430-10-09 Delişbaşı ile UYUMLU (gün tek kaynak, çift teyit yok; yıl çift teyitli). Kılıç Delişbaşı'ya atıflı: zincirleme. TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): M. Delişbaşı, Belleten 51/199 (1987)"
 }
 ];

@@ -263,7 +263,7 @@ window.EKOKUMA_P77B = [
   kesinlik:"kesin",
   olay:["1919-05-19|Samsun"],
   kaynak:"TDV: mustafa-kemal-ataturk (21 Nisan 1919 İngiliz raporu, atamanın aşamaları, 28 Şubat listesi ve Ryan, 30 Nisan kararnamesi ve yetkiler, 14-15 Mayıs kabulleri ve padişahın sözleri, para iddiası, Bandırma vapuru ve on yedi subay, 19 Mayıs sabahı Samsun, 20 ve 22 Mayıs raporları, 24 Mayıs Havza, Amasya Tamimi) · TDV: samsun (Pontus faaliyetleri, Nebyan dağı çeteleri, gelişin görünürdeki sebebi)",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 19 Mayıs 1919 Samsun'a çıkış, 16 Mayıs'tan itibaren üç günlük vapur yolculuğu, Dokuzuncu Ordu Müfettişliği görevi ve Pontus çeteleri gerekçesi): TDV mustafa-kemal-ataturk + samsun + Kemal Arı, Tarih ve Günce II/5 (2019) ss. 251-272. Gün düzeyi yalnız 19 Mayıs ve 16 Mayıs için teyit edildi; 21 Nisan raporu, 30 Nisan kararnamesi, 14-15 Mayıs kabulleri, Havza ve Amasya Tamimi teyit edilmedi." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 19 Mayıs 1919 Samsun'a çıkış, 16 Mayıs'tan itibaren üç günlük vapur yolculuğu, Dokuzuncu Ordu Müfettişliği görevi ve Pontus çeteleri gerekçesi): TDV mustafa-kemal-ataturk + samsun + Kemal Arı, Tarih ve Günce II/5 (2019) ss. 251-272. Gün düzeyi yalnız 19 Mayıs ve 16 Mayıs için teyit edildi; 21 Nisan raporu, 30 Nisan kararnamesi, 14-15 Mayıs kabulleri, Havza ve Amasya Tamimi teyit edilmedi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV mustafa-kemal-ataturk / samsun — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 // ── Alsas-Loren ─────────────────────────────────────────────────────────────
 { id:"p77b-alsas-loren-tarih-strateji-ekonomi", tur:"sebep-sonuc",
@@ -287,7 +287,7 @@ window.EKOKUMA_P77B = [
   kesinlik:"kesin",
   olay:["1919-06-28|Versay","1918-11-11|Alsas-Loren","1920-01-10|Alsas-Loren"],
   kaynak:"Encyclopaedia Britannica, Alsace-Lorraine (tanım, alan, Şarlman ve Kutsal Roma, Vestfalya 1648, 1871 ilhakı, demir cevheri ve sanayi kaybı, Reichsland ve 1902, 1905 sonrası Katolik tavrı, 1919 dönüşü ve asimilasyon sorunları, yüzde 75 Almanca, 1940 ve 1945, bugünkü durum) · Elizabeth Vlossak, Alsace-Lorraine; 1914-1918-online. International Encyclopedia of the First World War, Freie Universität Berlin (120.000 yerleşimci, 1911 anayasası, 1,9 milyon nüfus, 380.000 asker ve 17.500 gönüllü, savaş dönemi baskıları, propaganda, Kasım 1918) — TDV bu coğrafyayı kapsamaz",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Alsas-Loren'in Fransa'ya dönüşü ve 11 Kasım 1918 başlangıç günü, Versay md.51): Britannica Alsace-Lorraine + Vlossak (1914-1918-online) + Versay Antlaşması md.51 metni (FRUS 1919 Paris c.13). Versay'ın 28 Haziran 1919 imza günü, 380.000/17.500 askerî rakamlar, 1940-45 devri bu kaynakta teyit edilmedi; gün düzeyi 28 Haziran 1919 ve 10 Ocak 1920 teyit edilmedi." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Alsas-Loren'in Fransa'ya dönüşü ve 11 Kasım 1918 başlangıç günü, Versay md.51): Britannica Alsace-Lorraine + Vlossak (1914-1918-online) + Versay Antlaşması md.51 metni (FRUS 1919 Paris c.13). Versay'ın 28 Haziran 1919 imza günü, 380.000/17.500 askerî rakamlar, 1940-45 devri bu kaynakta teyit edilmedi; gün düzeyi 28 Haziran 1919 ve 10 Ocak 1920 teyit edilmedi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Encyclopaedia Britannica Alsace-Lorraine + Vlossak, 1914-1918-online (FU Berlin) — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 // ── İstanbul'un resmî işgali ────────────────────────────────────────────────
 { id:"p77b-istanbulun-resmi-isgali-1920-sebep-sonuc", tur:"sebep-sonuc",
@@ -314,7 +314,7 @@ window.EKOKUMA_P77B = [
   kesinlik:"kesin",
   olay:["1920-03-16|İstanbul"],
   kaynak:"TDV: milli-mucadele (13 Şubat notası, 17 Şubat Misâk-ı Millî, 21 Şubat, 1 ve 3 Mart, Sâlih Paşa hükümeti, 16 Mart işgali ve sürgünler, 19 Mart genelgesi, Damad Ferid'in beyannamesi ve fetva, 11 Nisan feshi, saltanatın kaldırılması kararındaki 16 Mart 1920 hükmü) · TDV: sevr-antlasmasi (notanın Londra Konferansı ile ilişkisi, Lloyd George ve Curzon'un gerekçesi, işgal bildirisinin metni) · TDV: meclis-i-mebusan (meclisin basılması, 18 Mart ara verme, 23 Nisan) · TDV: misak-i-milli",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, İstanbul'un 16 Mart 1920'de resmen işgali, 15 Mart kararı, mebusların tutuklanması): TDV sevr/milli-mucadele + Ünsal Yavuz, Belleten LVI/217 (1992) ss. 963-984. Gün düzeyi 16 Mart için teyit edildi; 13 Şubat notası, 8 Mart Salih Paşa hükümeti, Malta sürgünü ve 23 Nisan TBMM açılışı bu makalede teyit edilmedi." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, İstanbul'un 16 Mart 1920'de resmen işgali, 15 Mart kararı, mebusların tutuklanması): TDV sevr/milli-mucadele + Ünsal Yavuz, Belleten LVI/217 (1992) ss. 963-984. Gün düzeyi 16 Mart için teyit edildi; 13 Şubat notası, 8 Mart Salih Paşa hükümeti, Malta sürgünü ve 23 Nisan TBMM açılışı bu makalede teyit edilmedi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV milli-mucadele / sevr-antlasmasi / meclis-i-mebusan / misak-i-milli — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 // ── Son Meclis-i Mebusan ────────────────────────────────────────────────────
 { id:"p77b-son-meclis-i-mebusan-neden-dagitildi", tur:"sebep-sonuc",
@@ -338,7 +338,7 @@ window.EKOKUMA_P77B = [
   kesinlik:"kesin",
   olay:["1920-04-11|Mebusan"],
   kaynak:"TDV: meclis-i-mebusan (dördüncü seçimler, 12 Ocak 1920 açılış ve yetmiş iki mebus, Misâk-ı Millî, 16 Mart baskını ve Limni-Malta sürgünü, meclisin kendi iradesiyle ara vermesi, 11 Nisan feshi, 23 Nisan) · TDV: misak-i-milli (28 Ocak imza, 17 Şubat kabul, 18 Mart ara verme) · TDV: milli-mucadele (5 ve 8 Nisan, beyanname ve fesih) · TDV: abdulhamid-ii (13 Şubat 1878 tatili)",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 16 Mart 1920 İstanbul’un işgali, 18 Mart 1920 meclisin ara verme kararı, 11 Nisan 1920 irade-i seniyye ile fesih, 23 Nisan 1920 Ankara’da açılış): TDV meclis-i-mebusan + misak-i-milli + milli-mucadele + Erdem, Fırat Üniv. SBD 2021 (DOI 10.18069/firatsbed.885945); ayrıca Kendirci, DEÜ SBE Dergisi 26/4 (2024) s.1791-1817. Misâk-ı Millî’nin 28 Ocak ve 17 Şubat günleri ve 12 Ocak açılış bu turda okunmadı." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 16 Mart 1920 İstanbul’un işgali, 18 Mart 1920 meclisin ara verme kararı, 11 Nisan 1920 irade-i seniyye ile fesih, 23 Nisan 1920 Ankara’da açılış): TDV meclis-i-mebusan + misak-i-milli + milli-mucadele + Erdem, Fırat Üniv. SBD 2021 (DOI 10.18069/firatsbed.885945); ayrıca Kendirci, DEÜ SBE Dergisi 26/4 (2024) s.1791-1817. Misâk-ı Millî’nin 28 Ocak ve 17 Şubat günleri ve 12 Ocak açılış bu turda okunmadı. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV meclis-i-mebusan / misak-i-milli / milli-mucadele + Erdem, Fırat Üniv. SBD (2021) + Kendirci, DEÜ SBE Dergisi 26/4 (2024) — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 // ── Misâk-ı Millî ───────────────────────────────────────────────────────────
 { id:"p77b-misak-i-milli-nedir", tur:"tartisma",

@@ -25,14 +25,14 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
   ic_not: "Gün iki kaynakta aynı (26 Eylül 1815; Jülyen 14 Eylül, kartta yazılmadı). Osmanlı sultanının çağrılmaması konusunda encyclopedia.com maddeleri kendi içinde ayrışıyor (biri 'davet edilmedi', biri 'imzalamadı'); kartta yazılmadı. Sayfalar WebFetch ile okundu."
 },
 {
-  id: "mc1216-hawaii-sungu-anayasasi-1887", tur: "sebep-sonuc", yayin_adayi: false,
+  id: "mc1216-hawaii-sungu-anayasasi-1887", tur: "sebep-sonuc", yayin_adayi: true,
   baslik: "Süngü Anayasası: Kalākaua'nın eli nasıl zorlandı?",
   olay: ["1887-07-06|Süngü Anayasası — Kral Kalākaua'nın yetkileri budandı"],
   kisa: "Beyaz iş adamlarının gizli Hawaii Birliği, silahlı bir milisin desteğiyle 6 Temmuz 1887'de Kral Kalākaua'ya yeni bir anayasa imzalattı.",
   metin: "Amerikan Ulusal Tıp Kütüphanesi'nin yerli tarihi zaman çizelgesine göre toprak sahipleri, iş adamları ve misyoner torunlarından oluşan gizli Hawaii Birliği, Honolulu Rifles milisinin desteğiyle krala anayasayı tehdit altında imzalattı; \"Süngü Anayasası\" adı buradan gelir. Hawaii Üniversitesi'nin belge arşivi metnin 6 Temmuz'da imzalandığını, 7 Temmuz'da yayımlandığını yazar ve bunun monarşinin son anayasası olduğunu belirtir. Kralın yetkilerinin büyük kısmı Birliğin denetimindeki kabineye geçti. Gelir ve okuryazarlık şartları birçok yerli Hawaiilinin oy hakkını elinden aldı; Asyalılar oy kullanamaz hâle geldi; şartları taşıyan, vatandaş olmayan beyazlara ise oy hakkı tanındı. Aynı kaynak, iktidarı ele geçiren plantasyon çevrelerinin Karşılıklılık Antlaşması'nı yenilemek için Pearl Harbor'ı ABD'ye bıraktığını kaydeder.",
   kesinlik: "kesin",
   kaynak: "University of Hawaiʻi at Mānoa, Ka Punawaiola, \"July 6, 1887: Constitution of 1887\", manoa.hawaii.edu/punawaiola/?p=380 (J. K. Osorio, Dismembering Lāhui alıntısıyla) · U.S. National Library of Medicine, Native Voices timeline, nlm.nih.gov/nativevoices/timeline/372.html",
-  ic_not: "İmza günü iki kaynak ve atlas maddesinde 6 Temmuz; yürürlük/ilan 7 Temmuz (UH). Osorio kitabı okunmadı, yalnız UH sayfasındaki alıntı. Sayfalar WebFetch ile okundu."
+  ic_not: "İmza günü iki kaynak ve atlas maddesinde 6 Temmuz; yürürlük/ilan 7 Temmuz (UH). Osorio kitabı okunmadı, yalnız UH sayfasındaki alıntı. Sayfalar WebFetch ile okundu. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): UH Mānoa, Ka Punawaiola (Osorio, Dismembering Lāhui alıntısı) + NLM Native Voices (6 Temmuz 1887, WebFetch okundu) — 23.12 HAVVA teyit"
 },
 {
   id: "mc1216-fransiz-rus-ittifaki-1894", tur: "antlasma", yayin_adayi: false,
@@ -65,14 +65,14 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
   ic_not: "Gün iki kaynakta aynı. Protokol yalnız Avalon'dan (GHDI kesilmiş). GHDI ve Avalon aynı antlaşmanın iki neşridir; yorum GHDI girişinden. Süre 'onaydan itibaren üç yıl'; yenileme/sona erme tartışmalı olduğu için kartta yazılmadı. Sayfalar WebFetch ile okundu."
 },
 {
-  id: "mc1216-hawaii-kapu-1819", tur: "sebep-sonuc", yayin_adayi: false,
+  id: "mc1216-hawaii-kapu-1819", tur: "sebep-sonuc", yayin_adayi: true,
   baslik: "ʻAi Noa: Hawaii'de yemek yasağı bir sofrada yıkıldı",
   olay: ["1819-11-01|ʻAi Noa — Hawaii'de geleneksel kapu sisteminin sona erdirilmesi"],
   kisa: "1819'da, I. Kamehameha'nın ölümünden kısa süre sonra, genç kral Liholiho ve saraydaki güçlü kadınlar kapu yasaklarını kaldırdı.",
   metin: "Kapu, Avrupalılar gelmeden önce Hawaii'de gündelik hayatı düzenleyen geniş yasak sistemiydi. ABD Ulusal Park Servisi'ne göre Kamehameha'nın ölümünden hemen sonra oğlu Liholiho (II. Kamehameha) hem kapu düzenini hem buna bağlı tapınak törenlerini bir anda sona erdirdi. Amerikan Ulusal Tıp Kütüphanesi'nin zaman çizelgesi ise kararı öne çıkaran adı Kraliçe Kaʻahumanu olarak verir: Kamehameha'nın gözde eşi olan Kaʻahumanu yönetimi genç kralla paylaşıyordu. İki anlatım da sonucun aynı olduğunu söyler: birçok heiau (tapınak) yıkıldı ya da terk edildi. İlk New England Protestan misyonerleri ancak ertesi yıl, 1820'de, Liholiho'nun temkinli izniyle yerleşebildi; eski dinî düzen onlar gelmeden çözülmüştü.",
   kesinlik: "kesin",
   kaynak: "U.S. National Park Service, Puʻukoholā Heiau NHS, \"Liholiho (Kamehameha II)\", nps.gov/puhe/learn/historyculture/kamehameha2.htm · U.S. National Library of Medicine, Native Voices timeline, nlm.nih.gov/nativevoices/timeline/267.html",
-  ic_not: "NLM, Kaʻahumanu'nun 'Hıristiyan değerlerini yaymak için' kaldırdığını yazar; misyonerler 1820'de geldiğinden bu gerekçe kartta KULLANILMADI. Olay günü (ay) iki sayfada verilmiyor; atlas maddesinin 1819-11-01 günü burada teyit edilmedi (arama sonuçları Ekim/Kasım ayrışıyor). Sayfalar WebFetch ile okundu."
+  ic_not: "NLM, Kaʻahumanu'nun 'Hıristiyan değerlerini yaymak için' kaldırdığını yazar; misyonerler 1820'de geldiğinden bu gerekçe kartta KULLANILMADI. Olay günü (ay) iki sayfada verilmiyor; atlas maddesinin 1819-11-01 günü burada teyit edilmedi (arama sonuçları Ekim/Kasım ayrışıyor). Sayfalar WebFetch ile okundu. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): NPS Puʻukoholā Heiau NHS, Liholiho + NLM Native Voices (1819, WebFetch okundu) — 23.12 HAVVA teyit. Atlas günü kaynakta teyitsiz: gün teyitsiz (düzeltme adayı)."
 },
 {
   id: "mc1216-koniggratz-1866", tur: "savas-hikayesi", yayin_adayi: false,
