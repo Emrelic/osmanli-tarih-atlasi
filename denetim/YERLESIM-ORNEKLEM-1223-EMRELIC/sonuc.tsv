@@ -74,3 +74,28 @@ no	ad	bolge	devir_tabaka	lat	lon	km	koordinat	ad_h	devir_h	guven	hukum	koordinat
 73	Ayastefanos (Yeşilköy)	Anadolu	C 1281 tabanı	40.9621	28.822	0.3	D	D	T		teyit edilemedi	GeoNames 737563 Yeşilköy		kaynak taranmadı ya da akademik kaynak bulunamadı
 74	Man	Afrika	C 1281 tabanı	7.41	-7.55	0.5	D	D	T		teyit edilemedi	GeoNames 2284647 Man		kaynak taranmadı ya da akademik kaynak bulunamadı
 75	Hunchun	Orta/Kuzey Asya + Doğu Asya kuzeyi	E 1701+	42.86532	130.35594	0.2	D	D	D	orta	doğru	GeoNames 2036653 Hunchun		1912 sonrası; bugün yerleşim (GeoNames) | 1912 sonrası; bugün yerleşim
+76	Potonchán (Santa María de la Victoria)	Amerika-Kuzey/Orta	C 1281 tabanı	18.5439	-92.6461	1.0	D	D	H	orta	devir hatalı	GeoNames 3527545 Frontera		Santa María de la Victoria 1641-1677'de boşaldı (historicas.unam.mx; redalyc 281322916005); atlas 2000'e dek gösterir
+77	Qikiqtaruk (Herschel Adası)	Amerika-Kuzey/Orta	E 1701+	69.5792	-138.9091	1.1	D	D	T		teyit edilemedi	GeoNames 6295887 Herschel Island Automatic Weather Reporting System		kaynak taranmadı ya da akademik kaynak bulunamadı
+78	Kuala Simpang	Güney, GD ve Doğu Asya	D 1282-1700	4.31	98.0	7.4	D	D	T		teyit edilemedi	GeoNames 1214837 Kualasimpang		kaynak taranmadı ya da akademik kaynak bulunamadı
+79	Vize	Balkanlar	B MS 1-1280	41.5714	27.7658	0.6	D	D	T		teyit edilemedi	GeoNames 738154 Vize		kaynak taranmadı ya da akademik kaynak bulunamadı
+80	Bhopâl	Güney, GD ve Doğu Asya	E 1701+	23.259	77.413	1.1	D	D	T		teyit edilemedi	GeoNames 1275841 Bhopal		kaynak taranmadı ya da akademik kaynak bulunamadı
+81	León	Avrupa (Balkan dışı)	A MÖ/taban-öncesi	42.599	-5.567	0.3	D	D	T		teyit edilemedi	GeoNames 3118532 León		kaynak taranmadı ya da akademik kaynak bulunamadı
+82	Alatna / Allakaket	Okyanusya	C 1281 tabanı	66.564	-152.65	0.3	D	D	H	orta	devir hatalı	GeoNames 5879223 Allakaket		jukebox.uaf.edu/gatesportal7/community/allakaket-alatna: köy 1906 misyonuyla; atlas 1281'den
+83	Diu	Güney, GD ve Doğu Asya	C 1281 tabanı	20.714	70.985	0.3	D	D	D	orta	doğru	GeoNames 1272502 Diu		dded.gov.in Diu History
+84	İstanbul	Balkanlar	A MÖ/taban-öncesi	41.008	28.98	2.6	D	D	D	yüksek	doğru	GeoNames 745044 Istanbul		istanbultarihi.ist antik çağ: Byzantion ~MÖ 660
+85	Ribeira Grande (Cidade Velha, Santiago)	Afrika	B MS 1-1280	14.9167	-23.605	0.2	D	D	H	yüksek	devir hatalı	GeoNames 3374725 Cidade Velha		whc.unesco.org/en/list/1310: 1462 kuruluş, ıssız adada; atlas 1000'den
+86	Kançipuram (Kanchipuram)	Güney, GD ve Doğu Asya	A MÖ/taban-öncesi	12.836393	79.7053304	0.6	D	D	D	orta	doğru	GeoNames 1268159 Kanchipuram		kancheepuram.nic.in history
+87	Adapazarı	Anadolu	D 1282-1700	40.78	30.403	0.1	D	D	D	yüksek	doğru	GeoNames 752850 Adapazarı		TDV 'Adapazarı': 16. yy köy
+88	Testûr	Afrika	A MÖ/taban-öncesi	36.556	9.442	0.5	D	D	T		teyit edilemedi	GeoNames 2464704 Testour		kaynak taranmadı ya da akademik kaynak bulunamadı
+89	Örebro	Avrupa (Balkan dışı)	C 1281 tabanı	59.274	15.207	0.0	D	D	D	yüksek	doğru	GeoNames 2686657 Örebro		publicera.kb.se Medeltidsstaden Örebro: 13. yy
+90	Nukuleka	Okyanusya	A MÖ/taban-öncesi	-21.1505	-175.1269	0.2	D	D	T		teyit edilemedi	GeoNames 4032395 Nukuleka		kaynak taranmadı ya da akademik kaynak bulunamadı
+91	Bender Abbas (Gamrûn)	Ortadoğu-Kafkas-İran	D 1282-1700	27.2	56.274	1.6	D	D	T		teyit edilemedi	GeoNames 141681 Bandar Abbas		kaynak taranmadı ya da akademik kaynak bulunamadı
+92	Florânia (Flores)	Amerika-Güney	E 1701+	-6.1226	-36.8226	0.7	D	D	D	orta	doğru	GeoNames 3399560 Florânia		IBGE florania.pdf: 1754 iskân, Flores
+93	Túcume	Amerika-Güney	B MS 1-1280	-6.5167	-79.8167	4.6	D	D	H	orta	devir hatalı	GeoNames 3691161 Túcume		atlas 500'den; encyclopedia.com 'Tucume': ~1000'de başlar
+94	Lubango	Afrika	D 1282-1700	-14.92	13.49	0.4	D	D	H	orta	devir hatalı	GeoNames 3347762 Lubango		atlas 1700'den; elucidariomadeirense.pt/en/articles/2147: koloni 1885 (öncesi yerli köy olasılığı ölçülmedi)
+95	Dadiwan	Orta/Kuzey Asya + Doğu Asya kuzeyi	A MÖ/taban-öncesi	35.0124	105.9045	316.9	T	D	D	orta	teyit edilemedi	GeoNames'te Qin'an Dadiwan yok	Dadiwan siti literatürde	link.springer.com 10.1007/s10814-021-09167-z çevresi: 7900-4900 cal BP
+96	Aşıklı Höyük	Anadolu	A MÖ/taban-öncesi	38.3492	34.2301		T	D	T		teyit edilemedi	GeoNames'te kayıt yok	Aşıklı Höyük literatürde	kaynak taranmadı ya da akademik kaynak bulunamadı | 8200-7400 (ikincil liste); atlas -8399
+97	Yukarı Baksan (Balkar)	Ortadoğu-Kafkas-İran	C 1281 tabanı	43.3113	42.7536	0.2	D	D	T		teyit edilemedi	GeoNames 475200 Verkhniy Baksan	GeoNames Verkhniy Baksan	kaynak taranmadı ya da akademik kaynak bulunamadı
+98	Naranjo	Amerika-Kuzey/Orta	B MS 1-1280	17.133511	-89.262047	336.3	T	D	T		teyit edilemedi	GeoNames'te Maya siti yok	Naranjo (Peabody CMHI cilt 2)	ŞÜPHELİ: terk ~810-950 (Vikipedi/popüler site); atlas 1281'e dek
+99	Mehdiye	Afrika	A MÖ/taban-öncesi	35.505	11.062	0.0	D	D	T		teyit edilemedi	GeoNames 2473572 Mahdia		kaynak taranmadı ya da akademik kaynak bulunamadı
+100	Santa Maria da Boa Vista	Amerika-Güney	E 1701+	-8.7977	-39.8241	1.1	D	D	D	yüksek	doğru	GeoNames 3389462 Santa Maria da Boa Vista		IBGE santamariadaboavista.pdf: 1762
