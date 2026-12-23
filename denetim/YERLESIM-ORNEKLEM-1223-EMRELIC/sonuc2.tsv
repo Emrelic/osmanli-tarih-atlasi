@@ -32,3 +32,70 @@ no	ad	bolge	devir_tabaka	lat	lon	km	koordinat	ad_h	devir_h	guven	hukum	koordinat
 31	Viana (Maranhão)	Amerika-Güney	E 1701+	-3.2204	-44.9918	1.3	D	D	D	yüksek	doğru	GeoNames 3385122 Viana	Dornelles, Fronteras de la Historia 29 (redalyc 83377835017): Viana yerli köyü/vilası 1757
 32	Doha (Katar)	Ortadoğu-Kafkas-İran	E 1701+	25.285	51.531	0.1	D	D	T		teyit edilemedi	GeoNames 290030 Doha	taranan metinde Doha kuruluş tarihi yok
 33	Puerto Baquerizo Moreno (San Cristóbal, Galápagos)	Amerika-Güney	B MS 1-1280	-0.9019	-89.6119	0.2	D	D	H	yüksek	devir hatalı	GeoNames 3652758 Puerto Baquerizo Moreno	Galápagos Milli Parkı 'Historia Humana Isla San Cristóbal' (2019): adanın ilk sakinleri 1837; atlas noktayı 1000'den gösteriyor (kayıt 1832 öncesi sahibi boş diye beyan ediyor, kur alanı yok)
+34	Margat (Marqab)	Ortadoğu-Kafkas-İran	A MÖ/taban-öncesi	35.15	35.95	0.1	D	D	T		teyit edilemedi	GeoNames 166224 Qal‘at al Marqab	yalnız popüler site (atlasislamica); jordantimes 403
+35	Ibrahim al Khalil	Anadolu	E 1701+	37.13963	42.56995	0.0	D	D	T		teyit edilemedi	GeoNames 6998238 Ibrāhīm al Khalīl	akademik metin aranmadı
+36	Christchurch	Okyanusya	E 1701+	-43.5321	172.6362	0.3	D	D	D	yüksek	doğru	GeoNames 2192362 Christchurch	Christchurch City Libraries kronolojisi 1850
+37	Nikolayevsk (Amur ağzı)	Orta/Kuzey Asya + Doğu Asya kuzeyi	D 1282-1700	53.14	140.73	0.9	D	D	H	orta	devir hatalı	GeoNames 2122850 Nikolayevsk-on-Amure	Kovalçuk (tarih doktoru) fessl.ru Hisspr.pdf: Nikolayevsk karakolu 1(13).08.1850; atlas noktayı 1689'dan Qing altında gösteriyor. Metin önceki yerli köyden söz etmiyor; nokta '(Amur ağzı)' temsili olabilir
+38	Yebrîn (Jabrin)	Ortadoğu-Kafkas-İran	E 1701+	23.28	49.07	9.5	D	D	D	yüksek	doğru	GeoNames 100442 Yabrīn	AramcoWorld 1970/1984: 1930'larda Yabrin vahası (atlas 1932'den)
+39	Garapan (Saipan)	Okyanusya	C 1281 tabanı	15.191	145.7467	3.6	D	D	T		teyit edilemedi	GeoNames 13527050 Garapan	guampedia 404; nps.gov kuruluş tarihi vermiyor
+40	Praisos	Balkanlar	A MÖ/taban-öncesi	35.123297	26.09054	0.1	D	D	H	orta	devir hatalı	GeoNames 12534369 Praesus (ad yazımı farklı)	Annual of the British School at Athens (cambridge.org, Praisos): kent MÖ 145-140'ta yıkıldı; atlas 1281'e dek gösteriyor
+41	Chocontá	Amerika-Güney	C 1281 tabanı	5.14667	-73.6825	0.4	D	D	T		teyit edilemedi	GeoNames 3686422 Chocontá	cundinamarca.gov.co 403; ESAP sertifika hatası
+42	Srebrenik	Balkanlar	D 1282-1700	44.705	18.489	0.4	D	D	T		teyit edilemedi	GeoNames 3190158 Srebrenik	yalnız haber sitesi (vikend.ba): 1333 beratı
+43	Chignik (Alaska Yarımadası)	Okyanusya	C 1281 tabanı	56.3	-158.4	0.7	D	D	T		teyit edilemedi	GeoNames 5859193 Chignik	ADF&G TP230: bugünkü yerde Kaluiak köyü 18. yy sonunda yıkıldı; 1281 için tanık yok
+44	Xochicalco	Amerika-Kuzey/Orta	B MS 1-1280	18.8043	-99.2966	0.0	D	D	T		teyit edilemedi	GeoNames 11228599 Xochicalco	ŞÜPHELİ: INAH özetleri terk ~900-1100 diyor, atlas 1281'e dek; sayfalar açılamadı
+45	Palu	Anadolu	B MS 1-1280	38.694	39.937	1.5	D	D	D	yüksek	doğru	GeoNames 302912 Palu	OTAM 41 (dergipark 2195689) ve Anatolian Research 1407798: Palu Kalesi
+46	Dimbos	Anadolu	A MÖ/taban-öncesi	40.14	29.33	8.0	T	T	T		teyit edilemedi	GeoNames adayı başka ad (Erdoğan 8 km)	ŞÜPHELİ: atlas MÖ 26'dan 'kale' gösteriyor; tarihli kale tanığı yok
+47	Sivas	Anadolu	B MS 1-1280	39.75	37.015	0.2	D	D	D	yüksek	doğru	GeoNames 300619 Sivas	C.Ü. SBD 35/2 (dergipark 49834): Augustus devri Sebaste adı
+48	Pensacola	Amerika-Kuzey/Orta	D 1282-1700	30.4213	-87.2169	0.0	D	D	D	yüksek	doğru	GeoNames 4168228 Pensacola	J. Worth (UWF) SEAC 2008: 1698 presidio
+49	Bolayır	Anadolu	C 1281 tabanı	40.532	26.75	2.0	D	D	D	orta	doğru	GeoNames 750525 Bolayır	dergipark 392187: 1352 sonrası Süleyman Paşa Bolayır'ın fethine yöneldi
+50	San Salvador Kalesi, Heping Adasi (Keelung)	Güney, GD ve Doğu Asya	D 1282-1700	25.143	121.7623	2.5	D	D	D	yüksek	doğru	GeoNames 1678228 Keelung	Taiwan Panorama (resmî dergi): 1626 İspanyol kalesi
+51	Kangamba	Afrika	D 1282-1700	-13.7	19.87	0.7	D	T	T		teyit edilemedi	GeoNames 'Luchazes' (belediye merkezi) 0.7 km	akademik metin bulunamadı
+52	Luanda	Afrika	D 1282-1700	-8.84	13.23	0.6	D	D	D	yüksek	doğru	GeoNames 2240449 Luanda	scielo.pt cct n36a02: 1575
+53	Pliska	Balkanlar	B MS 1-1280	43.36667	27.11667	0.0	D	D	D	orta	doğru	GeoNames 728199 Pliska	archaeology.wiki / historyhit: 681-893 başkent (popüler arkeoloji)
+54	Ternate	Güney, GD ve Doğu Asya	B MS 1-1280	0.794	127.3673	1.9	D	D	T		teyit edilemedi	GeoNames 1624041 Ternate	kuruluş/varlık tanığı okunamadı (Smithsonian girişi yalnız karanfil ticareti)
+55	Liaoyang	Orta/Kuzey Asya + Doğu Asya kuzeyi	B MS 1-1280	41.267	123.174	0.6	D	D	D	orta	doğru	GeoNames 2036113 Liaoyang	China Daily resmî sayfası: Xiangping = eski Liaoyang (Han-Wei)
+56	Ashkasham	Orta/Kuzey Asya + Doğu Asya kuzeyi	E 1701+	36.68333	71.53333	0.0	D	D	T		teyit edilemedi	GeoNames 1148268 Ashkāsham	akademik metin bulunamadı
+57	Hohhot (İç Moğolistan)	Orta/Kuzey Asya + Doğu Asya kuzeyi	A MÖ/taban-öncesi	40.8151	111.6629	1.0	D	D	T		teyit edilemedi	GeoNames 2036892 Hohhot	ŞÜPHELİ: Guihua/Hohhot 1570'ler (ansiklopedi dışı siteler); berkshirepublishing 403; atlas 1281 öncesini gösteriyor
+58	Sincar	Ortadoğu-Kafkas-İran	B MS 1-1280	36.3222	41.8689	0.7	D	D	D	yüksek	doğru	GeoNames 448149 Sinjār	livius.org Singara: Roma lejyon üssü, Asur kaynakları
+59	Ilam	Güney, GD ve Doğu Asya	E 1701+	26.908	87.926	0.3	D	D	T		teyit edilemedi	GeoNames 1283333 Ilām	spotlightnepal robots; 1818 idare merkezi yalnız özet
+60	Punta Arenas	Amerika-Güney	E 1701+	-53.1566	-70.9248	1.2	D	D	D	yüksek	doğru	GeoNames 3874787 Punta Arenas	Memoria Chilena (Şili Milli Kütüphanesi): 1848
+61	Kenai (Nikolayevskiy Redut)	Okyanusya	E 1701+	60.554	-151.258	0.1	D	D	D	yüksek	doğru	GeoNames 5866063 Kenai	Alaska DNR/OHA Kenai: 1791
+62	Roșiori de Vede	Balkanlar	D 1282-1700	44.108	24.995	1.3	D	D	D	orta	doğru	GeoNames 668605 Roșiorii de Vede (ad yazımı farklı)	episcopiaalexandriei.ro (resmî piskoposluk): 1385 ilk anılış
+63	Nuestra Señora de Caraballeda	Amerika-Kuzey/Orta	D 1282-1700	10.61	-66.83	1.9	D	T	D	yüksek	teyit edilemedi	GeoNames 3481365 El Caribe	Fundación Empresas Polar kronolojisi: Losada'nın 1568 kuruluşu (1560 El Collado yerinde)
+64	Bayonne	Avrupa (Balkan dışı)	A MÖ/taban-öncesi	43.493	-1.475	0.2	D	D	T		teyit edilemedi	GeoNames 3034475 Bayonne	bayonne.fr ilk adreste HTTP 418; aynı sitedeki PDF yine de istendi, bu hükümde kullanılmadı
+65	Westport (Kansas City)	Amerika-Kuzey/Orta	E 1701+	39.1	-94.58	0.1	D	D	T		teyit edilemedi	GeoNames 4393217 Kansas City	kchistory ve nps zaman aşımı, westportkcmo robots; 1833 yalnız özet
+66	Mojácar	Afrika	C 1281 tabanı	37.139	-1.851	0.1	D	D	D	orta	doğru	GeoNames 2513786 Mojacar	mojacar.es: 13. yy ortasına dek Mojácar la Vieja, sonra bugünkü yer
+67	Çatalca	Balkanlar	C 1281 tabanı	41.1436	28.4611	0.3	D	D	D	orta	doğru	GeoNames 749644 Çatalca	dergipark 356066: Çatalca kalesi Orta Bizans / Paleologos
+68	Tehuantepec	Amerika-Kuzey/Orta	C 1281 tabanı	16.323	-95.241	0.8	D	D	T		teyit edilemedi	GeoNames 3516107 Estación Tehuantepec	revistas.inah robots
+69	Putre	Amerika-Güney	D 1282-1700	-18.1964	-69.5592	0.3	D	D	T		teyit edilemedi	GeoNames 3874552 Putre	scielo.cl 403
+70	Vikramapura (Bikrampur)	Güney, GD ve Doğu Asya	A MÖ/taban-öncesi	23.5477	90.5499	178.9	T	T	T		teyit edilemedi	GeoNames adayı başka Bikrampur (179 km)	banglapedia 404; akademik metin okunamadı
+71	Kamakura	Orta/Kuzey Asya + Doğu Asya kuzeyi	B MS 1-1280	35.319	139.55	0.9	D	D	D	yüksek	doğru	GeoNames 1860672 Kamakura	Kamakura Belediyesi kitapçığı: 8. yy'da anılış
+72	Ahmîm	Afrika	A MÖ/taban-öncesi	26.564	31.745	0.2	D	D	T		teyit edilemedi	GeoNames 361661 Akhmīm	akademik metin okunamadı
+73	Telida / Denali eteği (Atabask)	Okyanusya	C 1281 tabanı	63.4	-153.0	14.1	T	D	T		teyit edilemedi	temsili nokta (Telida / Denali eteği); Telida köyü 14 km	akademik metin aranmadı
+74	İşkodra	Balkanlar	A MÖ/taban-öncesi	42.069	19.513	0.1	D	D	T		teyit edilemedi	GeoNames 3184081 Shkodër	academia.edu robots
+75	Meroe	Afrika	A MÖ/taban-öncesi	16.9351	33.7507	4.3	D	D	D	yüksek	doğru	GeoNames 370131 Meroe	UCL Digital Egypt Meroe: MÖ 7. yy - MS 4. yy
+76	Vişâkapatnam	Güney, GD ve Doğu Asya	C 1281 tabanı	17.687	83.219	1.5	D	T	D	orta	teyit edilemedi	GeoNames 7302833 Gajuwaka	Visakhapatnam Liman İdaresi: 1068 yazıtı, 12. yy
+77	Brixen (Bressanone)	Avrupa (Balkan dışı)	B MS 1-1280	46.715	11.656	0.0	D	D	D	yüksek	doğru	GeoNames 3181550 Bressanone	brixen.org: 901 ilk anılış
+78	Mustafapaşa (Svilengrad)	Balkanlar	B MS 1-1280	41.766	26.207	0.8	D	D	T		teyit edilemedi	GeoNames 726546 Svilengrad	svilengrad.bg 404
+79	Chichén Itzá	Amerika-Kuzey/Orta	B MS 1-1280	20.6843	-88.5678	0.2	D	D	D	yüksek	doğru	GeoNames 3530977 Chichén-Itzá	INAH Chichén Itzá: 525-1200
+80	Teotihuacan	Amerika-Kuzey/Orta	A MÖ/taban-öncesi	19.6925	-98.8439	0.1	D	D	T		teyit edilemedi	GeoNames 3515936 Zona Arqueológica Teotihuacán	metmuseum 429; inah sayfası yanlış
+81	Zvŭnartsi	Balkanlar	C 1281 tabanı	43.90494	26.47636	0.0	D	D	T		teyit edilemedi	GeoNames 725218 Zvŭnartsi	akademik metin aranmadı
+82	Ulguniq (Wainwright) / Icy Cape	Okyanusya	C 1281 tabanı	70.638	-160.025	0.5	D	D	T		teyit edilemedi	GeoNames 5877543 Wainwright	ŞÜPHELİ: North Slope Borough: bugünkü köy 1904; atlas 1281'den
+83	Ömnögovi (Dalanzadgad)	Orta/Kuzey Asya + Doğu Asya kuzeyi	C 1281 tabanı	43.57	104.42	0.4	D	D	T		teyit edilemedi	GeoNames 2032007 Dalandzadgad	ŞÜPHELİ: kasaba 1931 (yalnız özet); atlas 1281'den
+84	Kuala Lumpur	Güney, GD ve Doğu Asya	E 1701+	3.139	101.687	0.3	D	D	D	yüksek	doğru	GeoNames 1735161 Kuala Lumpur	Arkib Negara (Malezya): 1857
+85	Hâmi (Kumul)	Orta/Kuzey Asya + Doğu Asya kuzeyi	C 1281 tabanı	42.828	93.515	1.0	D	D	D	orta	doğru	GeoNames 1529484 Hami	Univ. of Washington Silk Road, Hou Hanshu notları: Hami (Yiwu) MS 73
+86	San José (Kosta Rika)	Amerika-Kuzey/Orta	E 1701+	9.933	-84.08	0.5	D	D	T		teyit edilemedi	GeoNames 3621849 San José	patrimonio.go.cr robots, sinabi 403
+87	Bargiri (Muradiye)	Anadolu	C 1281 tabanı	38.9931	43.7669	1.5	D	D	D	orta	doğru	GeoNames 304138 Muradiye	MUTAD 2021 (dergipark 1812354): Bargiri, İlhanlı dönemi kaynakları
+88	Santa Cruz de La Palma	Afrika	B MS 1-1280	28.6835	-17.7642	0.0	D	D	H	orta	devir hatalı	GeoNames 2511180 Santa Cruz de la Palma	Poggio, RSEAPSCP (rseapscp.com PDF): kent 3 Mayıs 1493'te kuruldu, fetih sonrası ilk yerleşim; atlas noktayı 1000'den gösteriyor. Öncesinde Tedote kantonu; noktada köy tanığı yok
+89	Camooweal	Okyanusya	E 1701+	-19.92	138.12	0.2	D	D	D	yüksek	doğru	GeoNames 2075074 Camooweal	queenslandplaces.com.au: 1884 ilan
+90	Sero	Ortadoğu-Kafkas-İran	C 1281 tabanı	37.7275	44.6427	0.0	D	D	T		teyit edilemedi	GeoNames 116339 Serow	akademik metin aranmadı
+91	Yenişehir (Bursa)	Anadolu	D 1282-1700	40.267	29.633	1.7	D	D	D	yüksek	doğru	GeoNames 737611 Yenişehir	dergipark 636363 (Âşıkpaşazade aktarımı): Osman Gazi Yenişehir'i kurdu
+92	Pingyang (Linfen)	Orta/Kuzey Asya + Doğu Asya kuzeyi	A MÖ/taban-öncesi	36.088889	111.518889	0.0	D	D	T		teyit edilemedi	GeoNames 1803567 Linfen	akademik metin okunamadı
+93	Ceibal	Amerika-Kuzey/Orta	A MÖ/taban-öncesi	16.5117	-90.0611	3.2	D	D	D	yüksek	doğru	GeoNames 3597369 El Ceibal	PMC6716660 (hakemli): Ceibal MÖ 1000'den
+94	Belasica güney eteği (Kerkini)	Balkanlar	E 1701+	41.2	22.85	19.7	T	T	T		teyit edilemedi	kayıt yaklaşık iç nokta, yerleşim değil diye beyanlı	yöre noktası; yerleşim değil diye beyanlı
+95	Azemmûr	Afrika	B MS 1-1280	33.289	-8.342	0.1	D	D	T		teyit edilemedi	GeoNames 2556657 Azemmour	persee robots
+96	Liangzhu	Güney, GD ve Doğu Asya	A MÖ/taban-öncesi	30.3955	119.9908	5.7	D	D	T		teyit edilemedi	GeoNames 1803935 Liangzhu	science.org 403, PMC ve nature bot denetimi
+97	Volsk	Avrupa (Balkan dışı)	D 1282-1700	52.045	47.387	0.5	D	D	T		teyit edilemedi	GeoNames 472278 Vol’sk	yalnız ansiklopedi kopyası site (ucoz): 17. yy ortası
+98	Kalküta	Güney, GD ve Doğu Asya	D 1282-1700	22.572	88.364	1.0	D	D	D	yüksek	doğru	GeoNames 1275004 Kolkata	Banglapedia Calcutta: 1690
+99	Kotosh	Amerika-Güney	A MÖ/taban-öncesi	-9.9308	-76.2794		T	T	T		teyit edilemedi	GeoNames'te eşleşme yok	Tokyo bülteni evreleri veriyor, tarih vermiyor
+100	Mirbât	Ortadoğu-Kafkas-İran	C 1281 tabanı	16.993	54.7	1.1	D	D	T		teyit edilemedi	GeoNames 287218 Mirbāţ	yalnız basın (Oman Observer): 9. yy
