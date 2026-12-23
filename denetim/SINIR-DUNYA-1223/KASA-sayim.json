@@ -1,0 +1,57 @@
+{
+ "olay": 139,
+ "hukum": {
+  "UYUMLU": 82,
+  "GUN-FARK": 29,
+  "KIRILMA-YOK": 13,
+  "MADDE-YOK": 14,
+  "ESLEME-BELIRSIZ": 1
+ },
+ "tip": {
+  "baskent": 8,
+  "yokolus": 10,
+  "dogus": 36,
+  "sinir": 75,
+  "statu": 10
+ },
+ "hukum_v2": {
+  "UYUMLU": 89,
+  "KIRILMA-YOK": 40,
+  "GUN-FARK": 8,
+  "ESLEME-BELIRSIZ": 1,
+  "MADDE-YOK": 1
+ },
+ "gecis": {
+  "UYUMLU>UYUMLU": 82,
+  "GUN-FARK>UYUMLU": 6,
+  "GUN-FARK>KIRILMA-YOK": 17,
+  "KIRILMA-YOK>KIRILMA-YOK": 13,
+  "GUN-FARK>GUN-FARK": 5,
+  "MADDE-YOK>KIRILMA-YOK": 10,
+  "MADDE-YOK>GUN-FARK": 3,
+  "MADDE-YOK>UYUMLU": 1,
+  "ESLEME-BELIRSIZ>ESLEME-BELIRSIZ": 1,
+  "GUN-FARK>MADDE-YOK": 1
+ },
+ "madde_v2": 34480,
+ "sinir_ortak": 16,
+ "kunyesiz": {
+  "isa-celebi": 63,
+  "mehmed-celebi": 140,
+  "suleyman-celebi": 277,
+  "__BOSLUK__": 1430,
+  "sovalye": 1,
+  "musa-celebi": 208,
+  "sirbistan": 2,
+  "atinadukaligi": 4,
+  "arnavutluk": 1,
+  "ceneviz": 4,
+  "sardinya": 7,
+  "kaffa": 2,
+  "vollayta": 1,
+  "sidamo": 1,
+  "bulgaristan": 3,
+  "yemen": 2,
+  "hicaz": 2
+ }
+}
