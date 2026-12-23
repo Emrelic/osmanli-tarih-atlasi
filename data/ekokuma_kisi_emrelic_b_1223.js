@@ -1,6 +1,8 @@
 // KİŞİ KARTLARI (EMRELIC-B, 23.12.2026): İran, Mezopotamya, eski Mısır hükümdarları — ilk parti.
 // Her hükümdar: "kimdir" + "nasıl hatırlandı". Yalnız açılıp okunan akademik kaynak; index.html'e henüz bağlı değil.
 // İkinci parti: II. Nebukadnezar, I. Hüsrev, Gazan, Ağa Muhammed, Uzun Hasan, Gazneli Mahmud, Kerim Han, I. Tahmasb.
+// Üçüncü parti: Sargon, I. Şâpûr, III. Thutmose, II. Kyros, Muâviye, Abdülmelik, Mansûr, Me'mûn, Ömer b. Abdülazîz,
+// Mu'tasım, Mütevekkil, Hammurabi, II. Ramses, Nabonid, Hârûnürreşîd.
 window.EKOKUMA_KISI_EMRELIC_B_1223 = [
  {
   "tur": "kimdir",
@@ -594,6 +596,218 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kesinlik": "tartismali",
   "kaynak": "Gazi Erdem, 'İslam Kültür Tarihinin İlk İlimler Akademisi: Beytü'l-Hikme', Dini Araştırmalar 16/42 (2013), 57-77",
   "ic_not": "Ahmed Emin ve klasik tarihçilerin görüşleri Erdem'in aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-omer-b-abdulaziz",
+  "baslik": "Ömer b. Abdülazîz kimdir?",
+  "olay": [
+   "0717-09-22|Ömer b. Abdülazîz halife olarak biat aldı",
+   "0720-02-05|Ömer b. Abdülazîz vefat etti"
+  ],
+  "kisa": "Kısa hilâfetinde haksız alınan malları iade eden ve mevâlîden cizyeyi kaldıran Emevî halifesi.",
+  "metin": "Ömer b. Abdülazîz, sekizinci Emevî halifesidir. 705'te I. Velîd onu Medine valisi yaptı; burada adil yönetimiyle tanındı, Irak valisi Haccâc'ı sert biçimde eleştirdi ve onun şikâyeti üzerine görevden alındı. 717'de halife oldu ve yaklaşık iki yıl yönetti. Emevî ailesinin haksız yere aldığı malları sahiplerine iade etti, Fedek arazisini beytülmale döndürdü; yeni Müslüman olan mevâlîden cizyenin kaldırılmasını istedi. Cuma gününü şikâyet davalarına ayırdı, idam ve el kesme cezalarını kendi iznine bağladı. Gayrimüslimlerin haksız alınan kilise ve evlerini geri verdi. 39 yaşında Deyr-i Sem'ân'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Mücahit Yüksel, 'Siyasî Despotizmden Uzak Müsamahakâr Bir Emevî İdarecisi Profili: Ömer b. Abdülazîz', Van İlahiyat Dergisi 8/12 (2020), 27-48",
+  "ic_not": "Makale ölüm yılını 101/719 ve 101/720 olarak iki biçimde verir; metne yazılmadı. İcraat bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-omer-b-abdulaziz",
+  "baslik": "Ömer b. Abdülazîz nasıl hatırlandı?",
+  "olay": [
+   "0717-09-22|Ömer b. Abdülazîz halife olarak biat aldı",
+   "0720-02-05|Ömer b. Abdülazîz vefat etti"
+  ],
+  "kisa": "'Beşinci Râşid halife' unvanı, Hızır menkıbeleri ve zehirlenme rivayeti.",
+  "metin": "Emevîlerin hilâfeti saltanata çevirdiği anlatısı içinde Ömer b. Abdülazîz ayrık bir yere konur: kısa yönetimine karşın 'Râşid halifelerin beşincisi' diye anılır. Hakkında menkıbeler de oluştu: bir rivayette yanında görülen yaşlı adamın Hızır olduğunu söyler; bir başkasında ölümüne yerin ve göğün kırk yıl ağlayacağının Tevrat'ta yazılı olduğu ileri sürülür. Ölümü için de, mallarını yitirmekten korkan Ümeyye ailesinin onu zehirlediği anlatılır. Mücahit Yüksel onu baskı yerine dinleme ve diyalog yolunu seçen, Emevî tarihinde bütün tebaasının biatini alan tek idareci olarak değerlendirir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Mücahit Yüksel, 'Siyasî Despotizmden Uzak Müsamahakâr Bir Emevî İdarecisi Profili: Ömer b. Abdülazîz', Van İlahiyat Dergisi 8/12 (2020), 27-48",
+  "ic_not": "Menkıbe ve zehirlenme anlatıları makalenin klasik kaynaklardan aktarımıdır; olgu sayılmaz.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mutasim",
+  "baslik": "Halife Mu'tasım kimdir?",
+  "olay": [
+   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu",
+   "0836-01-01|Mu'tasım Sâmerrâ'yı kurdu ve hilâfet merkezini oraya taşıdı.",
+   "0842-01-05|Mu'tasım öldü; oğlu Vâsik halife oldu"
+  ],
+  "kisa": "Türk askerlerinden yeni bir ordu kurup başkenti Sâmerrâ'ya taşıyan Abbâsî halifesi.",
+  "metin": "Mu'tasım-Billâh, Hârûnürreşîd'in oğlu ve Me'mûn'un kardeşidir; 794 dolaylarında Bağdat'ta doğdu, annesi Mâride adında bir Türktü. Me'mûn'un Tarsus'ta ölmesi ve onu veliaht göstermiş olması üzerine 833'te halife oldu. Ordudaki Türk askerleri Mansûr zamanından beri vardı, fakat devletin güvenlik gücünde ağırlık kazanmaları onunla başladı. Türk birliklerine büyük yer verdi ve en çok onlara güvendi. Bağdat'ın kuzeyinde, Dicle'nin doğu kıyısında Sâmerrâ'yı kurup başkent yaptı. 842'de öldü; yerine oğlu Vâsik geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu' (dergipark.org.tr article-file/30727)",
+  "ic_not": "Doğum yılı kaynakta h.178 ya da 179. Ölüm yılı atlas maddesiyle uyumlu; Şahin-Akoğlu makalesi de 227/842 verir. Kaynağın yayın yeri ve yılı PDF'in okunan bölümünde yazılı değil.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mutasim",
+  "baslik": "Mu'tasım'ın Türk ordusu nasıl anlatıldı?",
+  "olay": [
+   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu",
+   "0836-01-01|Mu'tasım Sâmerrâ'yı kurdu ve hilâfet merkezini oraya taşıdı.",
+   "0842-01-05|Mu'tasım öldü; oğlu Vâsik halife oldu"
+  ],
+  "kisa": "Halk şikâyetleriyle açıklanan taşınma ve Câhiz'in Türk askerlerine hayranlığı.",
+  "metin": "Müslüman Arap tarihçileri Sâmerrâ'nın kuruluşunu çoğunlukla Türk askerlerinin Bağdat sokaklarında at koşturup yaşlılara, kadınlara ve çocuklara çarpmasından doğan halk şikâyetlerine bağlar. Tarihçi Bahattin Kök ise başkentin taşınmasının tek sebebi olmadığını, birden çok etkenin rol oynadığını savunur. Öte yandan çağdaşı yazar Câhiz, Me'mûn'un bir seferinde gördüğü sahneyi anlatır: öğle sıcağında öteki askerlerin çoğu yere serilmişken Türk atlıları sıralarını bozmadan at üstünde beklemektedir; Câhiz, Mu'tasım'ın onları bu yüzden çevresinde topladığından şüphesi olmadığını söyler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu' (dergipark.org.tr article-file/30727)",
+  "ic_not": "Câhiz ve Arap tarihçileri Kök'ün aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mutevekkil",
+  "baslik": "Halife Mütevekkil kimdir?",
+  "olay": [
+   "0847-08-10|Vâsik öldü; Mütevekkil halife oldu (Türk kumandanların halife belirlediği dönem)",
+   "0861-12-11|Mütevekkil Türk kumandanlarca öldürüldü; Müntasır halife oldu"
+  ],
+  "kisa": "Mihne'yi sona erdiren, Alioğullarına karşı sert davranan ve suikastle öldürülen Abbâsî halifesi.",
+  "metin": "Ca'fer el-Mütevekkil, Abbâsîlerin onuncu halifesidir. 821'de Sâmerrâ yöresinde doğdu; annesi Harezmli Türk cariye Şucâ Hatun'du. 847'de halife oldu. En bilinen adımı, Kur'an'ın yaratılmışlığı tartışmasını yasaklayıp Mihne denen soruşturma dönemini sona erdirmesi ve sünneti öne çıkaran uygulamalara girişmesidir. Seleflerinin aksine Alioğullarına karşı sert bir siyaset izledi; İmam Ali el-Hâdî'yi Sâmerrâ'da zorunlu ikamete getirtti. Veliahtlık sırasını oğlu Müntasır aleyhine değiştirmesi sarayı iki bloka böldü; Aralık 861'de Müntasır yanlısı Türk komutanların suikastiyle öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Zehra Şahin – Muharrem Akoğlu, 'Mütevekkil Dönemi Ehl-i Beyt Politikaları', Erciyes Akademi 37/4 (2023), 1566-1585, doi:10.48070/erciyesakademi.1309881",
+  "ic_not": "Özet, hayat, Mütevekkil dönemi ve Ehl-i Beyt bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mutevekkil",
+  "baslik": "Halife Mütevekkil nasıl hatırlandı?",
+  "olay": [
+   "0847-08-10|Vâsik öldü; Mütevekkil halife oldu (Türk kumandanların halife belirlediği dönem)",
+   "0861-12-11|Mütevekkil Türk kumandanlarca öldürüldü; Müntasır halife oldu"
+  ],
+  "kisa": "Şairlerin yas tuttuğu cömert halife; Hz. Hüseyin'in kabrini yıktıran hükümdar.",
+  "metin": "Mütevekkil'in hatırası ikiye ayrılır. İlmi ve âlimleri seven, saray şairlerine, âlimlere ve şarkıcılara cömert davranan bir halife olarak anılır; Zehebî ölümüne şairlerin yas tuttuğunu yazar, aynı harcamalar ise israf sayılmıştır. Öbür yanda en çok tepki çeken işi Hz. Hüseyin'in kabrini yıktırıp yerini tarla yaptırmasıdır; bunun ardından Bağdat'ta cami duvarlarına onu yeren yazılar yazıldı. Şahin ve Akoğlu, Mihne'yi bitirmekle kazandığı halk desteğinin bu yıkımla tersine döndüğünü, adımın Alioğullarının hilâfet iddiasını zayıflatmaya yönelik dinî ve siyasi bir amaç taşımış olması gerektiğini değerlendirir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Zehra Şahin – Muharrem Akoğlu, 'Mütevekkil Dönemi Ehl-i Beyt Politikaları', Erciyes Akademi 37/4 (2023), 1566-1585, doi:10.48070/erciyesakademi.1309881",
+  "ic_not": "Zehebî ve İsfahânî makalenin aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-hammurabi",
+  "baslik": "Hammurabi kimdir?",
+  "olay": [
+   "-1762-01-01|Hammurabi Larsa'yı alıp Rim-Sin I'i yendi; güney Mezopotamya Babil'e bağlandı",
+   "-1753-01-01|Hammurabi Kanunları steli dikildi"
+  ],
+  "kisa": "Babil'i Mezopotamya'nın büyük gücüne dönüştüren, kanunlarıyla tanınan kral.",
+  "metin": "Hammurabi (orta kronolojiye göre MÖ 1792-1750), Amorî kökenli Birinci Babil Hanedanı'nın altıncı hükümdarıdır. Başlangıçta Sippar, Kiş ve Borsippa gibi yakın kentleri elinde tutuyordu; zamanla güneydeki İsin ve Uruk'u da denetimine alarak Babil'i büyük bir devlete dönüştürdü ve merkezî bir yönetim kurdu. Ekim alanlarını genişletmek için sulama işlerine yatırım yaptı. Mektupları yargı işlerini yakından izlediğini, taşradaki davaları denetlediğini gösterir. En ünlü eseri, taş stel üzerine Akadca yazdırdığı kanunlardır; bunlar tarımdan ticarete, aileden cezaya kadar geniş bir alanı düzenler ve toplumsal konuma göre farklı yaptırımlar öngörür.",
+  "kesinlik": "kesin",
+  "kaynak": "Erdal Özgüner, 'Hammurabi Kanunları Işığında Eski Babil Devletinde Tarımsal Faaliyetler', Van İnsani ve Sosyal Bilimler Dergisi 7 (2024), 154-167, doi:10.62068/visbid.1466043; Büşra Şimşek – Muammer Ulutürk, 'Eski Babil'de Krallığın Dinî Meşruiyeti: Hammurabi Döneminde Din ve Siyasal Otorite', Dicle İlahiyat Dergisi 29/1 (2026), 113-128, doi:10.58852/dicd.1868873",
+  "ic_not": "Özgüner'in özet ve giriş bölümü ile Şimşek-Ulutürk'ün kral meşruiyeti ve yargı bölümleri okundu. Özgüner özette MÖ 1728-1686, girişte 1792-1750 verir; atlas konvansiyonu (orta kronoloji) esas alındı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-hammurabi",
+  "baslik": "Hammurabi kendini nasıl sundu, nasıl anıldı?",
+  "olay": [
+   "-1762-01-01|Hammurabi Larsa'yı alıp Rim-Sin I'i yendi; güney Mezopotamya Babil'e bağlandı",
+   "-1753-01-01|Hammurabi Kanunları steli dikildi"
+  ],
+  "kisa": "'Adil kral' imgesi: tanrının iradesiyle zayıfı güçlüden koruyan hükümdar.",
+  "metin": "Hammurabi kendi metinlerinde ideal hükümdar olarak görünür: efendisi Marduk'un dileğine erişmiş, ülkeye adalet getirmiş, halkının refahını sağlamış kral. Kanunlarında hukukun üstünlüğünü gözeten, toplumsal dengeyi kuran ve zayıfı güçlüye karşı koruyan bir figür olarak betimlenir. Şimşek ve Ulutürk, bu dilin yalnız kralı övmekle kalmayıp onu ilahi iradenin koruyucusu sayan bir otorite kurduğunu; kanunun da sırf hukuk metni değil, dinî ve kozmik düzeni içeren bir meşruiyet söylemi olduğunu vurgular. Sonraki kuşaklarda ve bugün ise en çok bu kanunlarla, Babil'in en ünlü kralı olarak anılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Büşra Şimşek – Muammer Ulutürk, 'Eski Babil'de Krallığın Dinî Meşruiyeti: Hammurabi Döneminde Din ve Siyasal Otorite', Dicle İlahiyat Dergisi 29/1 (2026), 113-128, doi:10.58852/dicd.1868873; Erdal Özgüner, 'Hammurabi Kanunları Işığında Eski Babil Devletinde Tarımsal Faaliyetler', Van İnsani ve Sosyal Bilimler Dergisi 7 (2024), 154-167, doi:10.62068/visbid.1466043",
+  "ic_not": "Hammurabi'nin metinleri makalenin Kuhrt aktarımıyladır; birincil metin okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ramses-2",
+  "baslik": "II. Ramses kimdir?",
+  "olay": [
+   "-1273-01-01|II. Ramses Kadeş'te II. Muvatalli'nin Hititlerini karşıladı; sonuç berabere kaldı",
+   "-1258-01-01|II. Ramses ile III. Hattuşili arasında «Ebedî Antlaşma»: Mısır-Hitit savaşı sona erdi"
+  ],
+  "kisa": "Kadeş'te Hititlerle savaşan, sonra tarihin bilinen en eski büyük devlet antlaşmalarından birini yapan firavun.",
+  "metin": "II. Ramses, Yeni Krallık'ın en tanınmış firavunlarındandır. Asya seferleriyle Hititlerin tampon bölge olarak denetlediği Amurru'yu egemenliğine aldı; Suriye'deki stratejik ve zengin Kadeş kenti üzerindeki rekabet Hitit kralı II. Muvatalli ile büyük bir savaşa yol açtı. Hititlerin casusları Mısır ordusunu yanılttı ve Amon tümeni ağır kayıp verdi. Savaştan yaklaşık on beş yıl sonra Ramses, Hitit kralı III. Hattuşili'nin gümüş tablet üzerine hazırlatıp gönderdiği barış ve yardımlaşma antlaşmasını kabul etti, mühürledi, Mısırcaya çevirtti ve Karnak ile Ramesseum'da sergiletti.",
+  "kesinlik": "kesin",
+  "kaynak": "Sevim Aydoğan, 'Uygarlık Tarihinde Hitit Uygarlığının ve Kadeş Antlaşmasının Yeri', Aydın Adnan Menderes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 8/2 (2021), 129-151",
+  "ic_not": "Kadeş ve antlaşma bölümleri okundu. Saltanat yılları okunan bölümlerde geçmediği için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ramses-2",
+  "baslik": "II. Ramses ve Kadeş nasıl anlatıldı?",
+  "olay": [
+   "-1273-01-01|II. Ramses Kadeş'te II. Muvatalli'nin Hititlerini karşıladı; sonuç berabere kaldı",
+   "-1258-01-01|II. Ramses ile III. Hattuşili arasında «Ebedî Antlaşma»: Mısır-Hitit savaşı sona erdi"
+  ],
+  "kisa": "Mısır metinlerinin kahraman firavunu; savaş sonrası gelişmeler ise Hititleri öne çıkarır.",
+  "metin": "Kadeş Savaşı bugün yalnız Mısır kaynaklarından anlatıldığı gibi biliniyor. Taraflı olacağı açık olan bu kaynaklar Mısır'ı galip gösterir, II. Ramses'in kahramanlıklarını ve tanrının ona yardımını anlatır. Modern araştırmacılar ise savaşın sonrasına bakar: savaş öncesinde Mısır'a geçen Amurru'nun bir bölümü yeniden Hititlere döndü, Kadeş de Hitit egemenliğinde kaldı. Sevim Aydoğan'ın aktardığı bu değerlendirmeye göre kaybeden Hititler olsaydı Kadeş'i ellerinde tutmaları pek mümkün olmazdı; bu yüzden sonucun Hititlerin lehine olduğu düşünülür. Antlaşmanın adı bile tartışılır: savaştan yıllar sonra, başka yerde yapıldığı için bazıları ona 'Ebedî Barış Antlaşması' demeyi yeğler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Sevim Aydoğan, 'Uygarlık Tarihinde Hitit Uygarlığının ve Kadeş Antlaşmasının Yeri', Aydın Adnan Menderes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 8/2 (2021), 129-151",
+  "ic_not": "Aydoğan, Kaya ve Peker'in görüşlerini aktarır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nabonidus",
+  "baslik": "Nabonid kimdir?",
+  "olay": [
+   "-0555-01-01|Nabonid darbeyle Babil tahtına çıktı",
+   "-0551-01-01|Nabonid Teymâ (Arabistan) vahasına yerleşti, Babil'e gelmedi; Akitu bayramı yapılamadı"
+  ],
+  "kisa": "Ay tanrısı Sin'i öne çıkaran, Teyma'ya çekilen son Yeni Babil kralı.",
+  "metin": "Nabonid (Nabonidus, MÖ 555-539), Yeni Babil İmparatorluğu'nun son bağımsız kralıdır. Kurucu hanedanla bağı açık değildir; annesi Adad-guppi Harranlıydı ve Asur çevresinden geliyordu. II. Nebukadnezar'dan sonraki kısa saltanatların ardından tahta geçti. Tahta çıkışından kısa süre sonra işleri oğluna bırakıp Arabistan'daki Teyma vadisine gitti; bunun bir tepki ya da iktisadî kaynak arayışı olduğu düşünülür. Babil'in baştanrısı Marduk yerine ay tanrısı Sin'i öne çıkarmaya yöneldi ve Harran'daki Sin tapınağı Ehulhul'u yeniden yaptırdı. Bu siyaset Marduk rahiplerinin düşmanlığını çekti.",
+  "kesinlik": "kesin",
+  "kaynak": "Tuğçe Horunlu, 'The Role of the Mother in Religious Teachings: The Case of Nabonidus, King of Babylon', OANNES 8/1 (2026), 222-233, doi:10.33469/oannes.1851917",
+  "ic_not": "Özet, genişletilmiş özet, giriş ve Adad-guppi steli bölümleri okundu. Atlas maddesi 'darbeyle' der; makale gasıp olmadığı görüşünü savunur.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nabonidus",
+  "baslik": "Nabonid nasıl hatırlandı?",
+  "olay": [
+   "-0555-01-01|Nabonid darbeyle Babil tahtına çıktı",
+   "-0551-01-01|Nabonid Teymâ (Arabistan) vahasına yerleşti, Babil'e gelmedi; Akitu bayramı yapılamadı"
+  ],
+  "kisa": "Kendi metinlerinde tanrının seçtiği kral; rakip rahiplerin edebiyatında kötülenen hükümdar.",
+  "metin": "Nabonid için iki ayrı ses vardır. Ölen annesi Adad-guppi adına diktirdiği Harran stelinde krallık, annesinin ay tanrısı Sin'e sadakat ve dualarının ödülü olarak anlatılır; kral annesinin adını kendi adının önüne koydurur. Öte yanda Marduk rahipleri, ona karşı Pers yanlısı bir propaganda edebiyatı geliştirdi; Pers dönemini anlatan Kyros Silindiri de güçlü biçimde propagandacıdır. Tahta nasıl geldiği de tartışılır: saltanatların kısalığı ve soyunun belirsizliği onu gasıp sayan yorumlara yol açmıştır. Tuğçe Horunlu ise kendi metinlerinden bir itirazla karşılaşmadığı, gasıp olmadığı sonucunu çıkarır ve dinî siyasetinde annesinin etkisini görür.",
+  "kesinlik": "tartismali",
+  "kaynak": "Tuğçe Horunlu, 'The Role of the Mother in Religious Teachings: The Case of Nabonidus, King of Babylon', OANNES 8/1 (2026), 222-233, doi:10.33469/oannes.1851917",
+  "ic_not": "Stel metni ve rahip edebiyatı makalenin aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-harun-resid",
+  "baslik": "Hârûnürreşîd kimdir?",
+  "olay": [
+   "0786-09-15|Hâdî öldü; Hârûnürreşîd halife oldu",
+   "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu"
+  ],
+  "kisa": "Döneminde Bağdat'ın zenginliğiyle ün kazandığı Abbâsî halifesi.",
+  "metin": "Hârûnürreşîd 786'dan 809'a kadar hüküm süren Abbâsî halifesidir. Genç yaştan savaşçı olarak yetiştirildi ve birçok seferde komutanlık yaptı. Döneminde Bağdat zenginliği ve kültürel gelişmesiyle tanınan müreffeh bir şehir oldu; cami, okul, hastane, kervansaray, yol ve köprü yapımları refahın artışıyla birlikte anılır. Önemli meseleler için âlimlerin çağrıldığı meclisler toplandı; şiir ve musiki meclisleri de düzenlendi. İmam Ebû Yûsuf'u başkadı yaptı ve dinî konularda ona danıştı. Eşi Zübeyde siyasette ve kültür hayatında etkiliydi, Mekke hac yoluna su getirten hayır eserleriyle anıldı.",
+  "kesinlik": "kesin",
+  "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289; saltanat yılları: Bahattin Kök, 'Samerra'nın Kuruluşu' (dergipark.org.tr article-file/30727)",
+  "ic_not": "Özet, giriş ve Zübeyde bölümleri okundu. Kaynak Zübeyde üzerinedir; Hârûn'a ilişkin genel değerlendirmeler Üçok'a dayanır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-harun-resid",
+  "baslik": "Hârûnürreşîd nasıl hatırlandı?",
+  "olay": [
+   "0786-09-15|Hâdî öldü; Hârûnürreşîd halife oldu",
+   "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu"
+  ],
+  "kisa": "İslâm tarihinin 'en parlak devri' ve Binbir Gece'nin halifesi.",
+  "metin": "Hârûn'un devri yaygın biçimde İslâm tarihinin en parlak dönemlerinden sayılır; ihtişamlı konumuna karşın dinine bağlılığını koruduğu anlatılır ve şöhreti geniş coğrafyalara yayılmıştır. Asıl kalıcı imgesini ise Binbir Gece Masalları kurdu: halife, eşi Zübeyde ve veziri Cafer el-Bermekî masalların kahramanları olarak görünür; saray entrikaları, meclisler ve gece anlatılarının merkezinde yer alır. Masallar Bermekîlerin yükselişini ve ani düşüşünü de işler; bu düşüşün sebebi belirsizliğini korur. Seçen, bu anlatıları dönemin insanlarının saray hayatını nasıl algıladığına dair bir pencere olarak okur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289",
+  "ic_not": "Binbir Gece bir edebiyat eseridir; tarihî olay kanıtı sayılmaz.",
   "yayin_adayi": true
  }
 ];

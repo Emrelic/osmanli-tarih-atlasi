@@ -2163,9 +2163,9 @@ Kayıt: iade listesi `denetim/IADE-CAKISAN-2212.md`; her dal güncel main üstü
 
 | No | Hükümdar | Durum / aday | Sahip | Bitiş |
 |---|---|---|---|---|
-| B-EMRELIC-1223-KISI1 | Sargon (Akad) | Okunmadı. Açılmamış aday: O. Emir, Trabzon İlahiyat Dergisi 7/2 (2020), dergipark article-file/1356792 | genel koordinatör | kaynak erişilince kart |
-| B-EMRELIC-1223-KISI2 | Hammurabi | Okunmadı. İkinci turda uygun aday bulunmadı | genel koordinatör | kaynak erişilince kart |
-| B-EMRELIC-1223-KISI3 | III. Thutmose | Okunmadı. Açılmamış aday: C. Yılmaz, OANNES (2020), Hatşepsut makalesi | genel koordinatör | kaynak erişilince kart |
-| B-EMRELIC-1223-KISI4 | II. Ramses | Okunmadı. Açılmamış aday: E. Hajiyev, Bilecik ŞEÜ yüksek lisans tezi (2022) | genel koordinatör | kaynak erişilince kart |
-| B-EMRELIC-1223-KISI5 | II. Kyros | Okunmadı. research.vu.nl 403, core.ac.uk 403. Açılmamış aday: Karaketir ve Yalazı (dergipark) | genel koordinatör | kaynak erişilince kart |
-| B-EMRELIC-1223-KISI6 | I. Şâpûr | Okunmadı. Iranica/TDV 403. Açılmamış aday: E. Bilgiç, Mediterranean Journal of Humanities II/2 (2012), dergipark article-file/3713818 | genel koordinatör | kaynak erişilince kart |
+| B-EMRELIC-1223-KISI1 | Sargon (Akad) | Okunmadı. Açılmamış aday: O. Emir, Trabzon İlahiyat Dergisi 7/2 (2020), dergipark article-file/1356792 | genel koordinatör | kapandı (23.12): O. Emir makalesi okundu, 2 kart |
+| B-EMRELIC-1223-KISI2 | Hammurabi | Okunmadı. İkinci turda uygun aday bulunmadı | genel koordinatör | kapandı (23.12): Özgüner 2024 + Şimşek-Ulutürk 2026 okundu, 2 kart |
+| B-EMRELIC-1223-KISI3 | III. Thutmose | Okunmadı. Açılmamış aday: C. Yılmaz, OANNES (2020), Hatşepsut makalesi | genel koordinatör | kapandı (23.12): Cemal Yılmaz (OANNES 2/2, 2020) okundu, 2 kart |
+| B-EMRELIC-1223-KISI4 | II. Ramses | Okunmadı. Açılmamış aday: E. Hajiyev, Bilecik ŞEÜ yüksek lisans tezi (2022) | genel koordinatör | kapandı (23.12): Aydoğan 2021 okundu, 2 kart; Bilecik tezi bot korumasında, okunmadı |
+| B-EMRELIC-1223-KISI5 | II. Kyros | Okunmadı. research.vu.nl 403, core.ac.uk 403. Açılmamış aday: Karaketir ve Yalazı (dergipark) | genel koordinatör | kapandı (23.12): Karaketir 2016 + Yalazı 2020 okundu, 2 kart |
+| B-EMRELIC-1223-KISI6 | I. Şâpûr | Okunmadı. Iranica/TDV 403. Açılmamış aday: E. Bilgiç, Mediterranean Journal of Humanities II/2 (2012), dergipark article-file/3713818 | genel koordinatör | kapandı (23.12): E. Bilgiç 2012 okundu, 2 kart |

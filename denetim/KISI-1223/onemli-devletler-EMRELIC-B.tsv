@@ -1,14 +1,14 @@
 sıra	devlet id	hükümdar	durum	kaynak / sebep
-1	akad	Sargon	kart yok	yeterli biyografi kaynağı okunmadı
-2	babil-eski	Hammurabi	kart yok	yeterli biyografi kaynağı okunmadı
+1	akad	Sargon	2 kart; kişi kaydı yok	O. Emir 2020
+2	babil-eski	Hammurabi	2 kart; kişi kaydı yok	Özgüner 2024; Şimşek-Ulutürk 2026
 3	yeni-asur	Asurbanipal	2 kart; kişi kaydı yok	Novotny-Jeffers, RINAP 5 giriş
 4	yeni-babil	II. Nabukadnezar	2 kart; kişi kaydı yok	Bartelmus, RIBo
-5	misir-yeni-krallik	III. Thutmose	kart yok	yeterli biyografi kaynağı okunmadı
+5	misir-yeni-krallik	III. Thutmose	2 kart; kişi kaydı yok	C. Yılmaz 2020
 6	misir-yeni-krallik	Akhenaton	2 kart; kişi kaydı yok	Williamson, UEE 2015
-7	misir-yeni-krallik	II. Ramses	kart yok	yeterli biyografi kaynağı okunmadı
-8	ahamenis	II. Kyros	kart yok	achemenet bağlantısı zaman aşımı; Iranica 403
+7	misir-yeni-krallik	II. Ramses	2 kart; kişi kaydı yok	Aydoğan 2021
+8	ahamenis	II. Kyros	2 kart; kişi kaydı yok	Karaketir 2016; Yalazı 2020
 9	ahamenis	I. Dareios	2 kart; kişi kaydı yok	Klotz, UEE 2015
-10	sasani	I. Şâpûr	kart yok	Iranica/TDV 403; Sasanika sayfası bozuk (kumar spamı)
+10	sasani	I. Şâpûr	2 kart; kişi kaydı yok	Bilgiç 2012
 11	sasani	I. Hüsrev	2 kart; kişi kaydı yok	Yücel, Cedrus 2020
 12	sasani	II. Hüsrev	2 kart; kişi kaydı yok	Baca-Winters, UC Irvine tezi 2015
 13	safevi	Şah İsmail	2 kart + kayıt derinleşti	Deniz 2023; Matthee 2025
@@ -20,3 +20,12 @@ sıra	devlet id	hükümdar	durum	kaynak / sebep
 19	gazneli	Mahmud	hatıra kartı (kimdir zaten vardı)	Durdu 2024
 20	zend	Kerim Han	hatıra kartı (kimdir zaten vardı)	Açar 2024
 21	safevi	I. Tahmasb	2 kart	Stanfield-Johnson 2024; Baharlu 2022; Dağlar 2018
+22	emevi	Muâviye	2 kart; kişi kaydı yok	İğde 2023
+23	emevi	Abdülmelik	2 kart; kişi kaydı yok	Erkoçoğlu 2006
+24	emevi	Ömer b. Abdülazîz	2 kart; kişi kaydı yok	Yüksel 2020
+25	abbasi	Mansûr	2 kart; kişi kaydı yok	Dündar 2021
+26	abbasi	Hârûnürreşîd	2 kart; kişi kaydı yok	Seçen 2024; Kök
+27	abbasi	Me'mûn	2 kart; kişi kaydı yok	Erdem 2013
+28	abbasi	Mu'tasım	2 kart; kişi kaydı yok	Kök
+29	abbasi	Mütevekkil	2 kart; kişi kaydı yok	Şahin-Akoğlu 2023
+30	yeni-babil	Nabonid	2 kart; kişi kaydı yok	Horunlu 2026
