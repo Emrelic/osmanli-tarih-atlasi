@@ -70,7 +70,11 @@ for (const m of govde.matchAll(/\s(?:title|placeholder|aria-label|data-ipucu)="(
 const t = /<title>([^<]*)<\/title>/.exec(html); if (t) ekle(t[1]);
 const jsler = fs.readdirSync(path.join(kok, "js")).filter(f => f.endsWith(".js") && f !== "ceviri.js" && f !== "marka.js" && f !== "uye_adi.js");  // marka.js: kendi 8 dilli sözlüğü var (KRONOATLAS P3/P4, 16 Kasım 2026) · uye_adi.js: üye adı sözcük havuzu (kendi TR/EN listesi) + yasak sözcük listesi; arayüz metni değil (15 Aralık 2026)
 for (const f of jsler) {
-  const satirlar = oku("js/" + f).replace(/\/\*[\s\S]*?\*\//g, "").split("\n");
+  // Blok yorum yalnız GERÇEK yorumda silinir: `// ... m/*.html`, `data/*.js` gibi satır yorumunun ya da
+  // dizgenin içindeki "/*" blok yorum sanılırsa sonraki "*/"a kadar (app.js'te 73 KB'a kadar) kod yutulur
+  // ve oradaki arayüz metinleri çıkmaz (ARAYÜZ yetim sanılır; ceviri_dogruluk boş tr, 23 Aralık 2026).
+  const satirlar = oku("js/" + f).replace(/("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'|`(?:[^`\\]|\\.)*`)|\/\/[^\n]*|\/\*[\s\S]*?\*\//g,
+    (m, dizge) => dizge || (m.startsWith("//") ? m : "")).split("\n");
   for (const sat of satirlar) {
     const s = sat.trim();
     if (!s || s.startsWith("//") || /console\.(log|warn|error|info|debug)|throw |new Error/.test(s)) continue;

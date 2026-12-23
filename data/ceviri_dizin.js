@@ -121,6 +121,11 @@ window.CEVIRI_DIZIN = {
   {
    "kod": "ku",
    "ad": "Kurdî (Kurmancî)"
+  },
+  {
+   "kod": "ro",
+   "ad": "Română",
+   "gizli": true
   }
  ],
  "dosyalar": {
@@ -1372,6 +1377,44 @@ window.CEVIRI_DIZIN = {
    [
     "ceviri_ku_olay_07.js",
     "d0eaa5a5"
+   ]
+  ],
+  "ro": [
+   [
+    "ceviri_ro_arayuz.js",
+    "d82ee65c"
+   ],
+   [
+    "ceviri_ro_devlet.js",
+    "9996ee28"
+   ],
+   [
+    "ceviri_ro_olay_01.js",
+    "19f6d834"
+   ],
+   [
+    "ceviri_ro_olay_02.js",
+    "9abeeabe"
+   ],
+   [
+    "ceviri_ro_olay_03.js",
+    "b07286b5"
+   ],
+   [
+    "ceviri_ro_olay_04.js",
+    "b1362878"
+   ],
+   [
+    "ceviri_ro_olay_05.js",
+    "03f1a483"
+   ],
+   [
+    "ceviri_ro_olay_06.js",
+    "544c25e3"
+   ],
+   [
+    "ceviri_ro_olay_07.js",
+    "56dadc7c"
    ]
   ]
  }
