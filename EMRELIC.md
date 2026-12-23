@@ -1,13 +1,19 @@
-# EMRELIC raporu — 23.12.2026 gece — "Çok bilgisayarlı koordinatör devri" [96b2c7]
-## Yapılan (dal + commit)
-- Savaş anlatısı payı (mod 3 = 2) BİTTİ: 152 kart (137 yayin_adayi true / 15 false), mükerrer kimlik yok. Dallar: savas-anlati-emrelic-1223 (3abe44c21, 43) · -t1b (1fff2001f, 30) · -t1c (d84770f32, 11) · -t2 (86e852648, 38) · -t3 (6f90c6951, 30 + borç 7 savaş). Yükleyici kaydı MACAIR'de: 5 ayrı dosya/değişken.
-- Çin grup 14 incelemesi: cin-gezi-inceleme-emrelic-1223 (c9c8c59fe). B2 borca yazıldı.
+# EMRELIC raporu — 23.12.2026 05:30 — EMRELIC koordinatörü
+
+## Yapılan (dal + commit; main'e hiçbir şey itilmedi)
+- Savaş anlatısı: 152 kart, savas-anlati-emrelic-1223 ve -t1b/-t1c/-t2/-t3.
+- Kişi kartları, denetimli: A kisi-kart-emrelic-a-1223 6dcd47a6e (%3,8 kusur) · B kisi-kart-emrelic-b-1223 6ab0fdecc (139 kart, %9) · C kisi-kart-emrelic-c-1223 063c0972e (%9, 4 gizli). Denetim hedefli okumadır, satır satır değil.
+- Rivayet kartları rivayet-kart-emrelic-1223 cf3b5e45b (60 kart, 59 açık).
+- Teyit: ekokuma-teyit-emrelic-2212 18ebae3f1 · -gizli-emrelic-1223 d2ffae01b · -tartisma-emrelic-1223 f04afd056 (izinsiz kaynak taraması dahil).
+- Kron çapraz B2 bitti ccaed0374 (223: teyit 38, yıl 86, çelişki 15, bulunamadı 69, okunmadı 15).
+- Savaş maddesi önerisi 7/7 doğrulandı, kronoloji-savas-emrelic-1223 55ccfd9db (koordinat kaynaksız).
+- Tutarlılık taraması tutarlilik-emrelic-1223 357bb26c1 (252 aday; bağsız bağ 306).
+- Bağ yaması baglanti-yama-emrelic-1223 2372b020c (kesin 205, uygulanmadı; Patrona m-013419 25→28.09.1730 önerisi).
 ## Yapılmakta / yarım
-- Mohaç çelişkisi + Osmanlı gezisi: olay-harita-osmanli-emrelic-1223 (alt ajan).
-- Gizli tartışma kartı teyidi, ilk 200: ekokuma-teyit-gizli-emrelic-1223 (alt ajan).
-## Yapılacak
-- Teyit turu devamı (tartışma, sonra sebep-sonuç).
+- İran rehine yön teyidi ve 100 yerleşim örneklemi (yerlesim-orneklem-emrelic-1223) başlatılıyor.
+- Yeni ek okuma dosyaları yükleyiciye (index.html/app.js) kayıtlı değil (MacAir'de).
+- yemen-zebid-yama ve amenofis-yama dalları iniş sonrası birleştirilecek (Amenofis teyidi sınırlı).
 ## Emre'den beklenen
 - Yok.
 ## Ölçülemeyen
-- Savaş kartlarında tam denetle koşturulmadı (söz dizimi + olay eşleşmesi ölçüldü); TDV 403, okunamadı.
+- denetle koşturulmadı. C:\atlas ana kopyası geride ve kirli; dokunulmadı.
