@@ -53,3 +53,39 @@ Toplamlar gruplar arası ortak maddeleri her grupta ayrı sayar.
 | grup14 | 311 | 39 | 0 | 4 |
 | grup15 | 54 | 12 | 1 | 0 |
 | toplam | 2314 | 443 | 916 | 33 |
+
+## g1 donemler destekli (23 Aralık 2026)
+
+**ESKİ harita (koşu 1220), koşu sonrası yeniden ölçülmeli.** Veri: `origin/main` 1ec8ef30e (geçici kopya, iş sonunda silindi). Tamamen betik. Satırlar: `yeniden-g1-1223.tsv` (grup 1'in tamamı + öteki gruplarda kategorisi değişenler; `eski_hukum` = eski tsv).
+
+Araç iki aşamada değişti: ① **birleşik** — 9cd287339 + `donemler.js` (Osmanlı gövdesi) + tbmm-turkiye (1920+); aynı gövdeli dönemler birleştirilir, Osmanlı için penceredeki bütün sınırlar gezilir. ② **yön/ad düzeltmesi** — `devlet`siz maddede `taraflar[0]` artık kaybeden sayılmaz (yön: olay yerinin zinciri → Osmanlı bakışı → bilinmez); Kudüs / Kudus (Java) çakışması zincirle ayrılır. `olay-harita-havva-2212`deki öteki öneriler (yön ters etiketli, ZİNCİR-VAR, enklav eşiği, habsburg takma adı) alınmadı.
+
+Sayılar: UYUMLU/UYUMSUZ/ÖLÇÜLEMEDİ/MERKEZE-DEVİR.
+
+| grup | eski tsv | önceki araç | birleşik | + yön/ad düzeltmesi |
+|---|---|---|---|---|
+| grup1 | 124/26/905/0 | 128/15/905/7 | 759/288/1/7 | 767/280/1/7 |
+| grup2 | 202/34/85/0 | 293/17/0/11 | 293/17/0/11 | 299/11/0/11 |
+| grup3 | 131/28/12/0 | 142/28/0/1 | 142/28/0/1 | 144/26/0/1 |
+| grup6 | 201/68/1/0 | 204/65/1/0 | 204/65/1/0 | 207/62/1/0 |
+| grup7 | 112/18/2/0 | 110/18/2/2 | 110/18/2/2 | 113/15/2/2 |
+| grup8 | 150/44/0/0 | 151/43/0/0 | 151/43/0/0 | 153/41/0/0 |
+| grup9 | 167/36/0/0 | 167/34/0/2 | 167/34/0/2 | 171/30/0/2 |
+| grup11 | 145/39/2/0 | 147/37/2/0 | 147/37/2/0 | 149/35/2/0 |
+| toplam (15 grup) | 2153/470/1016/0 | 2269/427/915/28 | 2900/700/11/28 | 2930/670/11/28 |
+
+- `donemler.js` desteği yalnız grup 1'in sayılarını değiştirdi; grup 4, 5, 10, 12-15 iki aşamada da aynı.
+- Toplam satırı bu koşunun eşlemesiyle sayıldı; yukarıdaki 15 grup tablosunun "eski" toplamından farklıdır (orada eski tsv'ler ayrı sayılmıştı).
+- Düzeltmenin etkisi (bütün gruplar): 31 satır UYUMSUZ → UYUMLU, 1 satır UYUMLU → UYUMSUZ.
+- Olumsuz tek satır: grup6 `OLAYLAR_AVMAC_B_1029[6]` (m-014447, Brixen 1803-02-25): zincir `almanya`yı kaybeden gösteriyor, `almanya` gövdesinin net alanı artıyor. Elle bakılmalı.
+
+| madde | birleşik (düzeltmesiz) → düzeltmeli |
+|---|---|
+| Cidde m-017137 | UYUMSUZ → UYUMLU |
+| Tâif m-017164 | UYUMSUZ → UYUMLU |
+| Missolonghi m-015055 | UYUMSUZ → UYUMLU |
+| Kerkük m-017352 | UYUMSUZ → UYUMLU |
+| Altınköprü m-017366 | UYUMSUZ → UYUMLU |
+| Kudüs m-001360, m-000958, m-001926, m-002046, m-017253 | UYUMSUZ (6780-9326 km, Java) → UYUMLU (0 km) |
+| Kudüs m-002128 (638) | UYUMSUZ (9110 km) → UYUMLU (±22 gün, 0 km) |
+| Kudüs m-001118 (70, din olayı) | UYUMSUZ → UYUMSUZ (gövde değişimi yok) |

@@ -16,6 +16,11 @@ dönem gövdesi olay gününün ±PENCERE gün içinde değişiyor mu ölçülü
 Yön: toprak-kazanc → devlet alanı ↑ (ya da taraflardan biri ↓) · toprak-kayip → devlet ↓ (ya da bir taraf ↑) ·
   kuruluş/son → dönemin başlaması/bitmesi · öteki türler (isgal, antlasma, bolunme…) → herhangi bir değişim.
   devlet __BOSLUK__ ise (toprak boşluğa düştü) taraflar KAYBEDENDİR: yönleri ters çevrilmez, "azalış" beklenir.
+  Maddede `devlet` YOKSA taraflar sırasından yön çıkarılmaz: olay yerinin zinciri (s:) pencerede A→B el
+  değiştiriyorsa A kaybeden, B kazanandır; zincir söylemiyorsa toprak-kayip/kazanc Osmanlı bakışıdır (taraflarda
+  osmanli varsa); o da yoksa yön bilinmez ("degisim").
+Yer adı: aksan katlanınca çakışan adlar (Kudüs / Java'daki Kudus) zincirinde pencerede maddenin devletlerinden
+  biri olan kayda bağlanır; o ayırmazsa birebir yazım, o da yoksa yer çözülmez.
 Yakınlık: olay yeri `yer_kon` koordinatı; yoksa `odak_yer`/`yer` adı data/yerlesimler*.js + sehirler.js
   tablosundan koordinata çevrilir (bulunamazsa yakınlık "ölçülmedi" yazılır, hüküm yakınlığa bakmadan verilir).
 Osmanlı gövdesi devletler_harita.js'te değil, data/donemler.js petek sistemindedir (`o` gövdesi, kendi parça havuzu):
@@ -114,8 +119,7 @@ def yukle_maddeler():
 def yer_tablosu():
     kay = index_kaynaklari(KOK)
     dosyalar = [x for x in kay if re.match(r"^data/(yerlesimler[^/]*|sehirler)\.js$", x)]
-    ham = node_json("olay_harita_uyum_yer.js", dosyalar)
-    return {fold(ad): v for ad, v in ham.items()}
+    return node_json("olay_harita_uyum_yer.js", dosyalar)       # birebir ad → [lat, lon]
 
 
 K4_BETIK = r"""
@@ -144,19 +148,95 @@ def zincir_tablosu():
     if r.returncode != 0:
         sys.stderr.write(r.stderr.decode("utf-8", "replace")[:600])
         raise SystemExit(2)
-    return {fold(ad): v for ad, v in json.loads(r.stdout.decode("utf-8")).items()}
+    return json.loads(r.stdout.decode("utf-8"))                # birebir ad → kayıt
 
 
-def merkeze_devir(m, gun, zincirler, pencere):
+def kat_tablosu(*tablolar):
+    """katlanmış ad → birebir adlar (Kudüs ve Kudus aynı kovaya düşer; ayrımı yer_coz yapar)."""
+    kat = {}
+    for t in tablolar:
+        for ad in t:
+            kova = kat.setdefault(fold(ad), [])
+            if ad not in kova:
+                kova.append(ad)
+    return kat
+
+
+def gun_ekle(gun, n):
+    try:
+        return gun + datetime.timedelta(days=n)
+    except OverflowError:
+        return datetime.date.max if n > 0 else datetime.date.min
+
+
+def ilgili_devletler(m):
+    x = set(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
+    x.discard("__BOSLUK__")
+    if "osmanli" in x:
+        x.add("tbmm-turkiye")
+    return x
+
+
+def yer_coz(ad, m, gun, kat, zincirler, pencere):
+    """maddedeki yer adı → yerleşimin birebir adı (ya da None)."""
+    kova = kat.get(fold(ad))
+    if not kova:
+        return None
+    if len(kova) == 1:
+        return kova[0]
+    ilgili = ilgili_devletler(m)
+    lo, hi = gun_ekle(gun, -pencere), gun_ekle(gun, pencere)
+    uyan = []
+    for x in kova:
+        for f_, t_, d in zincirler.get(x, {}).get("s", []):
+            f_, t_ = iso(f_), iso(t_)
+            if d in ilgili and f_ is not None and t_ is not None and f_ <= hi and t_ > lo:
+                uyan.append(x)
+                break
+    if len(uyan) == 1:
+        return uyan[0]
+    return ad if ad in kova else None
+
+
+def madde_yerleri(m):
+    adlar = [m.get("yer_id")] + (m.get("odak_yer") or []) + (m.get("yer") or "").split(",")
+    return list(dict.fromkeys(x.strip() for x in adlar if x and x.strip()))
+
+
+def zincir_yonu(m, gun, kat, zincirler, pencere):
+    """olay yerinin zincirinden (kaybeden, kazanan): maddenin devletlerini ilgilendiren en yakın el değişimi."""
+    ilgili = ilgili_devletler(m)
+    for ad in madde_yerleri(m):
+        tam = yer_coz(ad, m, gun, kat, zincirler, pencere)
+        z = zincirler.get(tam) if tam else None
+        if not z:
+            continue
+
+        def sahip(g):
+            for f_, t_, d in z["s"]:
+                f_, t_ = iso(f_), iso(t_)
+                if f_ is not None and t_ is not None and f_ <= g < t_:
+                    return d
+            return None
+
+        sinir = {iso(x) for p in z["s"] for x in p[:2]} - {None, datetime.date.min}
+        for sn in sorted((x for x in sinir if abs((x - gun).days) <= pencere), key=lambda x: (abs((x - gun).days), x)):
+            once, sonra = sahip(sn - datetime.timedelta(days=1)), sahip(sn)
+            if once != sonra and ilgili & {once, sonra}:
+                return once, sonra
+    return None
+
+
+def merkeze_devir(m, gun, zincirler, pencere, kat):
     """1281 öncesi k≥4 olay yerinin zinciri pencerede değişiyorsa (ve merkez noktası değişmiyorsa) açıklama."""
     if gun >= iso("1281-01-01"):
         return None
     ilgili = set(([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or []))
     ilgili.discard("__BOSLUK__")
-    adlar = [m.get("yer_id")] + (m.get("odak_yer") or []) + (m.get("yer") or "").split(",")
     devir = []
-    for ad in dict.fromkeys(x.strip() for x in adlar if x and x.strip()):
-        z = zincirler.get(fold(ad))
+    for ad in madde_yerleri(m):
+        tam = yer_coz(ad, m, gun, kat, zincirler, pencere)
+        z = zincirler.get(tam) if tam else None
         if not z:
             continue
 
@@ -204,6 +284,7 @@ def main():
     maddeler, hatalar = yukle_maddeler()
     yerler = yer_tablosu()
     zincirler = zincir_tablosu()
+    kat = kat_tablosu(yerler, zincirler)
     secili = []
     for m in maddeler:
         ids = ([m["devlet"]] if m["devlet"] else []) + (m.get("devletler") or []) + (m.get("taraflar") or [])
@@ -286,12 +367,14 @@ def main():
             return None
         return (E.km2(g1) - E.km2(g0), g0.symmetric_difference(g1), "gövde değişti")
 
-    def konum(m):
+    def konum(m, gun):
         if m.get("yer_kon"):
             return m["yer_kon"][0], m["yer_kon"][1], "yer_kon"
         for ad in (m.get("odak_yer") or []) + [m.get("yer"), m.get("yer_id")]:
             if ad:
-                v = yerler.get(fold(ad)) or yerler.get(fold(re.split(r"[(,/]", ad)[0]))
+                tam = (yer_coz(ad, m, gun, kat, zincirler, a.pencere)
+                       or yer_coz(re.split(r"[(,/]", ad)[0].strip(), m, gun, kat, zincirler, a.pencere))
+                v = yerler.get(tam) if tam else None
                 if v:
                     return v[0], v[1], "ad:" + ad[:30]
         return None
@@ -309,7 +392,7 @@ def main():
         if gun is None:
             sat.append({**ozet, "hukum": "ÖLÇÜLEMEDİ", "not": "tarih okunamadı/MÖ"})
             continue
-        kon = konum(m)
+        kon = konum(m, gun)
         ozet["yerk"] = kon[2] if kon else "yok"
         adaylar = [dev] + [x for x in (m.get("taraflar") or m.get("devletler") or []) if x != dev]
         ardil = None
@@ -321,6 +404,10 @@ def main():
             sat.append({**ozet, "hukum": "ÖLÇÜLEMEDİ", "not": "devlet kimliği harita dönemlerinde yok"})
             continue
         # her aday için pencere içindeki en yakın değişim; karşı taraf için beklenen yön tersine döner
+        # `devlet` yoksa taraflar[0] kaybeden/kazanan SAYILMAZ: yön zincirden, o da yoksa Osmanlı bakışından
+        sirasiz = not m["devlet"] and not str(dev).startswith("__")
+        zy = zincir_yonu(m, gun, kat, zincirler, a.pencere) if sirasiz else None
+        bakis = "osmanli" if sirasiz and "osmanli" in adaylar else None
         bulgular = []
         for did in adaylar:
             ters = {"artis": "azalis", "azalis": "artis", "degisim": "degisim"}
@@ -329,6 +416,15 @@ def main():
             bek = beklenen if ayni else ters[beklenen]
             if dev == "__BOSLUK__" and beklenen != "degisim":
                 bek = "azalis"   # toprak boşluğa düştü: taraf kaybeder, yön ters çevrilmez
+            if sirasiz:
+                taraf = "osmanli" if did == ardil else did
+                if zy:
+                    kayip, kazanc = ("osmanli" if x == "tbmm-turkiye" and ardil else x for x in zy)
+                    bek = "azalis" if taraf == kayip else ("artis" if taraf == kazanc else "degisim")
+                elif bakis:
+                    bek = beklenen if taraf == bakis else ters[beklenen]
+                else:
+                    bek = "degisim"
             for sn in sinirlar(did, gun):
                 d = degisim(did, sn)
                 if d is None:
@@ -344,7 +440,7 @@ def main():
                 bulgular.append((did, kayma, alan, yak, yon, durum))
                 if did != "osmanli":
                     break  # bu aday için en yakın değişim yeter (Osmanlı: penceredeki bütün sınırlar)
-        devir = merkeze_devir(m, gun, zincirler, a.pencere)
+        devir = merkeze_devir(m, gun, zincirler, a.pencere, kat)
         if not bulgular:
             if devir:
                 sat.append({**ozet, "hukum": "UYUMLU-MERKEZE-DEVİR", "alan": "0", "not": devir})
