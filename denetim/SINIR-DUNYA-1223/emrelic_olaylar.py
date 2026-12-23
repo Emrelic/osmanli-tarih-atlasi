@@ -191,7 +191,7 @@ function tara(v,f,sahip,der){
     if(/^\d{4}-\d\d(-\d\d)?/.test(e.t)&&e.t>='1885'&&e.t<'2002'){
       const id=e.kimlik||e.id||'',anah=(sahip||'')+'|'+f+'|'+id+'|'+e.t+'|'+e.b;
       if(!gorulen.has(anah)){gorulen.add(anah);
-        ev.push({id,dosya:f,sahip:sahip||null,t:e.t,devlet:e.devlet||null,taraflar:e.taraflar||null,tur:e.tur||'',etiket:e.etiket||null,toprak:e.toprak===true,b:e.b,d:e.d||'',yer:typeof e.yer==='string'?e.yer:''});}}
+        ev.push({id,dosya:f,sahip:sahip||null,t:e.t,devlet:e.devlet||null,taraflar:e.taraflar||null,devletler:e.devletler||null,tur:e.tur||'',etiket:e.etiket||null,toprak:e.toprak===true,b:e.b,d:e.d||'',yer:typeof e.yer==='string'?e.yer:''});}}
     return;}
   const s2=(Array.isArray(e.kronoloji)&&typeof e.id==='string')?e.id:sahip;
   for(const x of Object.values(e))tara(x,f,s2,der+1);
@@ -225,7 +225,7 @@ for e in atlas['ev']:
         e['g'] = dt.date.fromisoformat(t + '-01' if e['ay'] else t)
     except ValueError:
         continue
-    e['ids'] = set(liste(e['devlet'])) | set(liste(e['taraflar'])) | set(liste(e['sahip']))
+    e['ids'] = set(liste(e['devlet'])) | set(liste(e['taraflar'])) | set(liste(e['sahip'])) | set(liste(e['devletler']))
     # Degismez 2 evreni (arac/denetle.py olaylari_yukle): olaylar*.js + kronoloji_sinir*.js
     e['d2'] = e['dosya'].startswith(('olaylar', 'kronoloji_sinir'))
     ek = TARAF_EK.get(e['t'] + '|' + e['b'])
@@ -264,7 +264,16 @@ INCELEME = {
     (6812, '1962-04-03'): (None, 'm-030536 federasyonun ad degisikligi; Dogu Aden Himayesi federasyona girmedi (CShapes supheli)'),
     (681, '1962-04-03'): (None, 'm-030536 Aden kolonisinin henuz katilmadigi federasyonu anlatiyor'),
     (6812, '1937-04-01'): (None, 'm-029540 Aden kolonisinin ayrilisi; Dogu Himayesi degil'),
+    (750, '1949-01-05'): ('m-030047', 'mekanik secim Koc Bihar katilimi; degisim Kesmir ateskes hatti'),
+    (710, '1949-12-08'): ('m-030100', 'mekanik secim Sipsong Panna; degisim Tayvan ayrilmasi'),
+    (640, '1920-04-26'): ('m-017548', 'mekanik secim Urfa kurtulusu; degisim San Remo manda paylasimi'),
+    (640, '1913-01-01'): (None, 'm-016890 Harar temsilciliginin nakli; sinir degisimi degil'),
+    (815, '1954-04-30'): (None, 'm-039318 Dien Bien Phu; devletin bitisini/sinirini anlatmiyor'),
+    (713, '1945-08-14'): (None, 'm-018486 Mogolistan hakkindaki Cin-Sovyet antlasmasi; Tayvan degil'),
 }
+
+# basliktan karar verilemeyenler (ilgili ulke ayni, ama CShapes degisimini anlattigi basliktan okunmuyor)
+BELIRSIZ = {(710, '1945-08-15'), (365, '1945-08-15'), (7351, '1945-08-14'), (851, '1949-12-29')}
 
 satir = []
 for o in olaylar:
@@ -302,7 +311,8 @@ for o in olaylar:
     rel2 = [(x, i) for x, i in rel if x['d2']]
     inc = INCELEME.get((kod, o['gun']))
     if inc:
-        rel = [(x, i) for x, i in rel if x['id'] == inc[0]]
+        rel = [(x, ilgi(x) or 'elle') for x in pencere if x['id'] == inc[0]]
+        assert bool(rel) == bool(inc[0]), (kod, o['gun'], inc[0])
         rel2 = [(x, i) for x, i in rel if x['d2']]
     if rel:
         e, ilg = rel[0]
@@ -336,6 +346,8 @@ for o in olaylar:
         atlas_id_var='evet' if var else ('boyasız' if boyasiz else 'hayır'), atlas_idleri='|'.join(tam or boyasiz),
         hukum=hukum, pencere_disi_en_yakin=yakin,
         el_incelemesi=inc[1] if inc else '',
+        eslesme_gucu='' if not e else ('zayıf' if ilg in ('başlık', 'metin', 'elle') else 'devlet-id'),
+        baslik_elle='' if not e else ('belirsiz' if (kod, o['gun']) in BELIRSIZ else ('değiştirildi' if inc else 'doğrulandı')),
         madde_dosya=(e['dosya'] + (':' + e['sahip'] if e['sahip'] else '')) if e else '',
         d2_evreni=('evet' if e['d2'] else 'hayır') if e else '',
         d2_en_iyi='%s|%s|%+d g|%s|%s' % (rel2[0][0]['id'], rel2[0][0]['t'][:10], fark_gun(rel2[0][0]), rel2[0][0]['dosya'], rel2[0][1]) if rel2 else ''))
@@ -402,17 +414,22 @@ md += ['', '## Yöntem ve sınırlar', '',
        '- ID YOK = o tarihte (±1 yıl) devletler.js + BOYALAR\'da aday künye yok; aday listesi betikte elle (U) ve `cshapes_eslesme.OVR`. Sömürge künyesinin boyası metropol olabilir: "id var" haritada ayrı renk demek değildir.',
        '- Aynı sınır değişimi iki ülkenin satırında ayrı ayrı görünür (ör. Tibet ve Çin 1913-01-01); sayımlar ve 20 lik liste bu çiftleri birleştirmez.',
        '- Kapsam: Kuzey Afrika (Mısır hariç, "ortak"), Okyanusya (Papua, Yeni Gine dahil) ve Rusya/Avrupa içi olaylar alınmadı; bölge dışı ülkelerden yalnız değişen alanı kaba Asya kutusuna >= 200 km2 girenler "ortak" yazıldı (süzülen: %d).' % dis_atlanan,
-       '- Kronoloji evreni (genişletilmiş): `data/olaylar*.js` + `data/kronoloji*.js` + `data/devletler*.js` künye kronolojileri (%d madde, 1885-2001; künye maddesine sahip künye id\'si eklendi); ay hassasiyetli maddeler ayın 1\'i sayıldı.' % len(EV),
+       '- Kronoloji evreni (genişletilmiş): `data/olaylar*.js` + `data/kronoloji*.js` + `data/devletler*.js` künye kronolojileri (1885-2001 dilimi %d madde; bütün tarihlerde 34.480; künye maddesine sahip künye id\'si eklendi); ay hassasiyetli maddeler ayın 1\'i sayıldı.' % len(EV),
        '- `madde_dosya`, `d2_evreni`, `d2_en_iyi` sütunları: Değişmez 2 evreni yalnız `olaylar*.js` + `kronoloji_sinir*.js` (`arac/denetle.py` `olaylari_yukle`). Hüküm geniş evrene göredir.', '']
 # eski (dar evren, origin dalindaki ilk tarama) -> yeni
 md += ['## İkinci tur (23 Aralık 2026): evren genişletildi', '',
-       'İlk tarama `devletler.js` künye kronolojilerini okumamıştı. origin/sinir-dunya-kasa-1223 betiği daha dar evren kullanıyor (yalnız `olaylar*` + `kronoloji_sinir*`), bu yüzden alınmadı. Worktree origin/main gerisinde değil (0 commit).', '',
+       'İlk tarama `devletler.js` künye kronolojilerini okumamıştı. Evren origin/sinir-dunya-kasa-1223 (78b41eec2) ile küme olarak aynı: `paket_*` dışı bütün `data/*.js` içinde `kimlik: m-` taşıyan 34.480 madde (bütün tarihler); 1885-2001 dilimi 6.825, iki yönde fark 0. `m-017310`, `m-017013`, `m-029740`, `m-029931` içinde. Worktree origin/main gerisinde değil (0 commit).', '',
        '| hüküm | ilk tur | ikinci tur |', '|---|---|---|']
 _c = collections.Counter(s['hukum'] for s in satir)
 md += ['| %s | %d | %d |' % (h, ilk, _c[h]) for h, ilk in zip(H, (53, 32, 45, 7))]
-md += ['', 'Geçişler (ilk -> ikinci, elle inceleme dahil): MADDE YOK -> UYUMLU ve GÜN FARKLI satırlarının tamamı yalnız künye kronolojisindeki maddeye dayanır (`d2_evreni=hayır`): harita/Değişmez 2 açısından madde çekirdekte yok demektir.',
+md += ['', 'Geçişlerde MADDE YOK\'tan çıkan satırlar yalnız künye kronolojisindeki maddeye dayanır (`d2_evreni=hayır`): harita/Değişmez 2 açısından madde çekirdekte yok demektir.',
        'Yalnız Değişmez 2 evreninde ilgili maddesi olan satır: %d; ilgili maddesi yalnız bu evren dışında olan: %d.' % (sum(bool(s['d2_en_iyi']) for s in satir), sum(bool(s['madde_id']) and not s['d2_en_iyi'] for s in satir)),
-       'Elle inceleme ile düzeltilen mekanik eşleşme: %d (`el_incelemesi` sütunu). Öteki satırların başlıkları tek tek doğrulanmadı.' % len(INCELEME), '',
+       '', '### Eşleşme gücü ve başlıktan elle doğrulama', '',
+       'Maddesi olan %d satırın başlıkları okundu (madde metni ve kaynağı okunmadı). `eslesme_gucu=zayıf` = yalnız devlet/ülke adı başlık ya da metinde geçiyor (ya da elle seçildi).' % sum(bool(s['madde_id']) for s in satir), '',
+       '| eslesme_gucu | doğrulandı | değiştirildi | belirsiz |', '|---|---|---|---|']
+_g = collections.Counter((s['eslesme_gucu'], s['baslik_elle']) for s in satir if s['madde_id'])
+md += ['| %s | %d | %d | %d |' % (g, _g[g, 'doğrulandı'], _g[g, 'değiştirildi'], _g[g, 'belirsiz']) for g in ('devlet-id', 'zayıf')]
+md += ['', 'Elle müdahale edilen satır (madde değiştirilen ya da düşürülen): %d (`el_incelemesi` sütunu).' % len(INCELEME), '',
        '### 1937-04-01 (ingiliz-burma) ve 1921-07-11 (mogolistan) yerleşim kırılmaları', '',
        '- Geniş evrende VAR: `m-029541` (1937-04-01) ve `m-029284` (1921-07-11), ikisi de yalnız `data/devletler.js` künye kronolojisinde.',
        '- Değişmez 2 evreninde (`olaylar*.js` + `kronoloji_sinir*.js`) ilgili madde YOK: 1937-04-01 ±30 günde tek madde `m-017988` (Büyük Hamburg Yasası); 1921-07-11 ±30 günde 8 madde var, hiçbiri Moğolistan değil.',
