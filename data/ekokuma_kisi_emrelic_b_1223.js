@@ -1707,5 +1707,183 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kaynak": "Gökhan Bolat, 'Muhammed Ali Şah Döneminde İran'ın Siyasi Durumu (1907-1909)', Dicle Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 16 (2016), 327-350; https://dergipark.org.tr/tr/download/article-file/1716703",
   "ic_not": "Okunan bölüm: sonuç (PDF s. 21-22).",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ismail-samani",
+  "baslik": "İsmâil b. Ahmed (Sâmânî) kimdir?",
+  "olay": [
+   "0892-04-03|Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent",
+   "0893-03-23|Sâmânî emîri İsmâil b. Ahmed Talas'ı (Tarâz) zaptetti; Sâmânîler doğuda en geniş sınırlarına ulaştı"
+  ],
+  "kisa": "Sâmânîleri Mâverâünnehir ve Horasan'da tek güç hâline getiren emîr (892-907).",
+  "metin": "Sâmânîler, Nasr b. Ahmed döneminde (864-892) Mâverâünnehir'de görünürde Abbâsîlere bağlı, fiilen bağımsız bir devlet hâline gelmişti. Nasr'ın ölümü üzerine başa kardeşi İsmâil b. Ahmed geçti (279-295/892-907). 280/893'te henüz Müslüman olmamış Türklere karşı sefer düzenledi. Saffârî Amr b. Leys'i yenip esir aldı; bu zaferin tarihi kaynaklarda farklı verilir. 900 yılında komutanı Muhammed b. Hârûn eliyle Zeydîlerin lideri Muhammed b. Zeyd'i yenerek Taberistan'ı da topraklarına kattı. Şehir surlarının onarımı için alınan ağır vergileri ve ücretsiz çalışma zorunluluğunu kaldırdı.",
+  "kesinlik": "kesin",
+  "kaynak": "Hasan Kurt, 'Samanoğulları Hükümdarı İsmail b. Ahmed'in Hakimiyet Mücadelesi', Ankara Üniversitesi İlahiyat Fakültesi Dergisi 45/1 (2004), 1-13; https://dergipark.org.tr/en/download/article-file/583165",
+  "ic_not": "Okunan sayfalar: s. 1-3, 8-9, 11-12. Metin taranmış PDF'in metin katmanından okundu; Amr'ın esir edilişi için tek yıl yazılmadı (kaynaklar 895, 900, 901 verir).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ismail-samani",
+  "baslik": "İsmâil b. Ahmed nasıl hatırlandı?",
+  "olay": [
+   "0892-04-03|Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent",
+   "0893-03-23|Sâmânî emîri İsmâil b. Ahmed Talas'ı (Tarâz) zaptetti; Sâmânîler doğuda en geniş sınırlarına ulaştı"
+  ],
+  "kisa": "Kaynaklarda ideal yönetici olarak övülür.",
+  "metin": "Hasan Kurt'a göre ilgili kaynaklar İsmâil b. Ahmed'in yönetici niteliklerini büyük övgüyle anlatır ve onun ideal bir yönetici olduğuna dikkat çeker. Ondan yaklaşık iki asır sonra Selçuklu veziri Nizâmülmülk de övgüyle söz eder: İsmâil, sarayına ulaşamayan yoksullar bulunabileceği düşüncesiyle karlı ve soğuk havalarda bile atına binip yalnız başına Buhara'nın ana meydanına gider, öğleye kadar orada beklerdi. Kurt, başarısının arkasında birleştirici ve ilkeli oluşunu, halka karşı sorumlu devlet adamı bilincini ve cömertliğini görür.",
+  "kesinlik": "tartismali",
+  "kaynak": "Hasan Kurt, 'Samanoğulları Hükümdarı İsmail b. Ahmed'in Hakimiyet Mücadelesi', Ankara Üniversitesi İlahiyat Fakültesi Dergisi 45/1 (2004), 1-13; https://dergipark.org.tr/en/download/article-file/583165",
+  "ic_not": "Okunan sayfalar: s. 1-3, 8-9, 11-12. Metin taranmış PDF'in metin katmanından okundu; Amr'ın esir edilişi için tek yıl yazılmadı (kaynaklar 895, 900, 901 verir).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ulug-bey",
+  "baslik": "Uluğ Bey kimdir?",
+  "olay": [
+   "1447-01-01|Uluğ Bey tahta çıktı — bilgin-hükümdar Timurlu'nun başına geçti",
+   "1449-10-25|Uluğ Bey, öz oğlu tarafından öldürüldü"
+  ],
+  "kisa": "Semerkant'ı bilim şehrine çeviren, matematik ve astronomi bilgini Timurlu hükümdarı.",
+  "metin": "Uluğ Bey, Timur'un torunu ve Şâhruh'un oğludur; 1393'te Sultaniye'de doğdu, annesi Gevherşâd'dır. Babası Herat'tan devleti yönetirken 1409'da onu Mâverâünnehir'e vali atadı; bölgenin merkezi Semerkant'tı. Şâhruh 1447'de ölünce Timurlu Devleti'nin başına geçti. Siyaseti ilim ve sanat kadar sevmediği anlaşılan Uluğ Bey az sayıda askerî sefer düzenledi, hâkimiyetindeki toprakları savunma siyaseti güttü. İki yıllık hükümdarlığında çıkan iç karışıklıklar sonunda 1449'da kendi oğlu tarafından öldürüldü. Semerkant'ta medrese ve gözlemevi yaptırdı.",
+  "kesinlik": "kesin",
+  "kaynak": "Emine Sonnur Özcan, 'Astronom-Hükümdâr Uluğ Bey'in Bilim Kenti Semerkand', Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 35 (2021), 223-235; https://dergipark.org.tr/tr/download/article-file/1414338",
+  "ic_not": "Okunan sayfalar: s. 223-224, 226-227, 232-233 (sonuç dahil).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ulug-bey",
+  "baslik": "Uluğ Bey nasıl hatırlandı?",
+  "olay": [
+   "1447-01-01|Uluğ Bey tahta çıktı — bilgin-hükümdar Timurlu'nun başına geçti",
+   "1449-10-25|Uluğ Bey, öz oğlu tarafından öldürüldü"
+  ],
+  "kisa": "Bilgin-hükümdar; yıldız kataloğu yüzyıllarca ün taşıdı.",
+  "metin": "Emine Sonnur Özcan'a göre Uluğ Bey'i öteki hükümdarlardan ayıran nokta, bilginleri korumakla kalmayıp kendisinin de önemli bir matematik-astronomi bilgini olmasıdır. Uzun bir ortak çalışmanın ürünü olan yıldız kataloğu Zîc-i Uluğ Bey'de binin üzerinde yıldız ölçülmüş, eser sonraki yüzyıllarda Avrupa'da büyük ün kazanmış, Latince, Fransızca ve İngilizceye çevrilmiştir. Bilgin Kâşî mektubunda onun olağanüstü hafızasını, Kur'an'ı ezberlediğini ve birkaç dil bildiğini anlatır. Özcan ise bu katkıların Türkiye'de ve dünyada yeterince ilgi görmediği kanısındadır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Emine Sonnur Özcan, 'Astronom-Hükümdâr Uluğ Bey'in Bilim Kenti Semerkand', Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 35 (2021), 223-235; https://dergipark.org.tr/tr/download/article-file/1414338",
+  "ic_not": "Okunan sayfalar: s. 223-224, 226-227, 232-233 (sonuç dahil).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-kavad-1",
+  "baslik": "I. Kubâd (Kavad) kimdir?",
+  "olay": [
+   "0488-01-01|I. Kubâd tahta çıkarıldı",
+   "0498-01-01|Kubâd Eftalitlerin desteğiyle tahtını geri aldı"
+  ],
+  "kisa": "Tahttan indirilip Eftalit desteğiyle geri dönen Sâsânî şahı (488-531).",
+  "metin": "Kubâd 488'de on altı yaşında tahta çıktı; yardımcısı Sûhrâ idi. 496'da, yönetimin elinden çıktığını fark edince Sûhrâ'yı öldürttü ve önde gelen soylularla din adamları hakkında kovuşturma başlattı. Bu sırada Mazdek onun yardımına geldi. Soylular ve din adamları ayaklanıp Kubâd'ı tahttan indirdi ve Huzistan'daki Unutulmuş Kale'ye hapsetti. Kubâd kız kardeşi (veya karısı) ile Siyâvuş'un yardımıyla kaçarak Eftalitlere sığındı; onların yardımıyla muhaliflerini saf dışı bırakıp geri döndü. Dönüşte Câmâsp'ı ve soyluların çoğunu affetti, Siyâvuş'u başkomutan yaptı.",
+  "kesinlik": "kesin",
+  "kaynak": "Allahyar Hala'tberi - Abbas Zarei Mehrvarz (çev. Nevfel Akyar), 'Mazdek Hareketi Üzerine Bir Araştırma', Uludağ Üniversitesi İlahiyat Fakültesi Dergisi 30/1 (2021); https://dergipark.org.tr/tr/download/article-file/1308729",
+  "ic_not": "Çeviri makaledir. Okunan sayfalar: s. 304-307, 312-315. 'Taberî' cümlesi makalenin s. 307'deki aktarımıdır; Taberî doğrudan okunmadı. Taberî'deki övgü 'Mazdek onu isteklerine zorlayana kadar' kaydıyla verilir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-kavad-1",
+  "baslik": "Kubâd ve Mazdek: kim kime yön verdi?",
+  "olay": [
+   "0488-01-01|I. Kubâd tahta çıkarıldı",
+   "0498-01-01|Kubâd Eftalitlerin desteğiyle tahtını geri aldı"
+  ],
+  "kisa": "Bir araştırmaya göre Mazdek anlatısı sonraki dönemin süzgecinden geçmiştir.",
+  "metin": "Kubâd'ın adı Mazdek hareketiyle birlikte anılır. Hala'tberi ve Zarei Mehrvarz'a göre İslâm kaynaklarındaki rivayetlerin tamamı oğlu Hüsrev Enûşirvân döneminde kaleme alınmış metinlere dayanır ve Hüsrev'in bakışını Kubâd dönemine yansıtır. Yazarlar, Mazdek'e atfedilen eylemlerin bir kısmının veya tamamının Kubâd'dan kaynaklanmış olabileceğini düşünür. Onlara göre tahttan indirilmenin nedeni soylulara karşı çıkmasıydı; sonradan Hüsrev ve soylular Mazdek'i abartarak nedeni Mazdek'e verilen destek gibi gösterdi. Taberî ise Mazdek'in etkisinden önceki Kubâd'ı kan dökmekten kaçınan, seçkin bir hükümdar olarak anar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Allahyar Hala'tberi - Abbas Zarei Mehrvarz (çev. Nevfel Akyar), 'Mazdek Hareketi Üzerine Bir Araştırma', Uludağ Üniversitesi İlahiyat Fakültesi Dergisi 30/1 (2021); https://dergipark.org.tr/tr/download/article-file/1308729",
+  "ic_not": "Çeviri makaledir. Okunan sayfalar: s. 304-307, 312-315. 'Taberî' cümlesi makalenin s. 307'deki aktarımıdır; Taberî doğrudan okunmadı. Taberî'deki övgü 'Mazdek onu isteklerine zorlayana kadar' kaydıyla verilir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mervan-2",
+  "baslik": "II. Mervân kimdir?",
+  "olay": [
+   "0744-12-07|II. Mervân halife ilân edildi",
+   "0746-01-01|II. Mervân Suriye'yi itaat altına aldı; Humus, Ba'lebek, Dımaşk ve Kudüs surlarını yıktırdı"
+  ],
+  "kisa": "Orduyu yeniden düzenleyen son Emevî halifesi (744-750).",
+  "metin": "II. Mervân b. Muhammed (744-750) son Emevî halifesidir. 127/744'te hilâfet merkezini Şam'dan Harran'a taşıdı. Orduyu karâdîs sistemiyle daha küçük ve koordinasyonu kolay birlikler hâlinde düzenledi, maaşa dayalı askerî yapıyı öne çıkardı. Dahhâk b. Kays eş-Şeybânî önderliğindeki Hâricî isyancılar Kûfe'yi ele geçirmişti; Mervân onları 129/746'da ağır yenilgiye uğrattı. İç savaş ve kabile ayaklanmaları içinde birçok isyanı bastırdı. 132/750'de Büyük Zâb çevresinde Abdullah b. Ali komutasındaki Abbâsî kuvvetleriyle karşılaştı; Zâb yenilgisi Emevî hâkimiyetini sona erdirdi.",
+  "kesinlik": "kesin",
+  "kaynak": "Mehmet Kazdal, 'Mervân b. Muhammed Döneminde Askerî Reformlar ve Emevî Devletinin Çözülme Süreci', Dinbilimleri Akademik Araştırma Dergisi 26/2 (2026), 1253-1279, doi:10.33415/daad.1909958; https://dergipark.org.tr/tr/download/article-file/5816095",
+  "ic_not": "Okunan sayfalar: s. 1254-1255, 1273-1275, 1277-1278 ve Harran bölümü. Mervân'ın ölümü okunan bölümde işlenmediği için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mervan-2",
+  "baslik": "Emevîlerin çöküşü ve II. Mervân",
+  "olay": [
+   "0744-12-07|II. Mervân halife ilân edildi",
+   "0746-01-01|II. Mervân Suriye'yi itaat altına aldı; Humus, Ba'lebek, Dımaşk ve Kudüs surlarını yıktırdı"
+  ],
+  "kisa": "Bir değerlendirmeye göre reformları işe yaradı ama meşruiyet sorununu derinleştirdi.",
+  "metin": "Mehmet Kazdal'a göre klasik kaynaklar Emevîlerin yıkılışını çoğu zaman Zâb yenilgisiyle özdeşleşen ani bir felaket gibi anlatır. Kazdal ise II. Mervân'ın askerî düzenlemelerinin tümüyle işlevsiz kalmadığını, kısa vadede orduyu toparladığını savunur. Ona göre aynı adımlar, Suriye merkezli kabile aristokrasisine dayanan geleneksel bağlılık ağlarını zayıflatmış ve devletin toplumsal tabanını daraltmıştır. Bu yüzden Zâb, yalnız askerî bir bozgun değil, uzun süredir biriken yapısal sorunların görünür olduğu kırılma noktasıdır. Halife savaş meydanında başarı kazanmış, fakat siyasî uzlaşma üretememiştir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Mehmet Kazdal, 'Mervân b. Muhammed Döneminde Askerî Reformlar ve Emevî Devletinin Çözülme Süreci', Dinbilimleri Akademik Araştırma Dergisi 26/2 (2026), 1253-1279, doi:10.33415/daad.1909958; https://dergipark.org.tr/tr/download/article-file/5816095",
+  "ic_not": "Okunan sayfalar: s. 1254-1255, 1273-1275, 1277-1278 ve Harran bölümü. Mervân'ın ölümü okunan bölümde işlenmediği için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-emin",
+  "baslik": "Emîn kimdir?",
+  "olay": [
+   "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu",
+   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu"
+  ],
+  "kisa": "Kardeşi Me'mûn ile giriştiği iktidar mücadelesini kaybeden Abbâsî halifesi.",
+  "metin": "Muhammed el-Emîn, Hârûnürreşîd'in Zübeyde'den olan oğludur. Babası 175/791-792'de, henüz beş yaşındayken onu veliaht yaptı; sonradan Me'mûn ve Kâsım da veliahtlar arasına katıldı, Me'mûn'a Horasan'da özerk bir konum verildi. Hârûn'un Mekke'de resmîleştirdiği bu düzen, onun ölümünden sonra Emîn tarafından adım adım çiğnendi ve kardeşler arasında mücadele başladı. Me'mûn'un komutanı Tâhir b. Hüseyin'in zaferlerinin ardından Bağdat kuşatıldı. On beş ay süren kuşatmanın sonunda Emîn, Herseme b. A'yen'den emân istedi; ancak Tâhir onu yakalatıp 198/813'te öldürttü.",
+  "kesinlik": "kesin",
+  "kaynak": "Hasan Hüseyin Güneş, 'Abdullah Me'mun ve Muhammed Emin'in Hilafet Mücadelesi', Çeşm-i Cihan: Tarih Kültür ve Sanat Araştırmaları E-Dergisi 2/2 (2015), 8-28; https://dergipark.org.tr/tr/download/article-file/217538",
+  "ic_not": "Okunan sayfalar: s. 8-9, 22-26. 'Liyakatsiz' yazarın yargısıdır. Yazar Yüksek Lisans tezinden üretmiştir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-emin",
+  "baslik": "Emîn nasıl hatırlandı?",
+  "olay": [
+   "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu",
+   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu"
+  ],
+  "kisa": "Modern bir değerlendirmede liyakatsizliği öne çıkar.",
+  "metin": "Hasan Hüseyin Güneş'e göre Hârûnürreşîd, Emîn'in liyakatine inanmadığı hâlde hanedanın baskısından çekinerek onu birinci veliaht yaptı; Emîn'in annesi Abbâsî soyundandı. Güneş, Hârûn'un Me'mûn'a Horasan'ı bırakarak bilerek ya da bilmeyerek ona hilâfet yolunu açtığını düşünür. Yazara göre Me'mûn'un zaferinde İranlı unsurun Emîn'i destekleyen Arap unsura üstünlüğü ile Fazl b. Sehl ve Tâhir b. Hüseyin gibi adların başarısı rol oynadı. Emîn'i mücadeleye kışkırtan Fazl b. Rebî ise kuşatmadan önce onu yalnız bırakıp kaçtı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Hasan Hüseyin Güneş, 'Abdullah Me'mun ve Muhammed Emin'in Hilafet Mücadelesi', Çeşm-i Cihan: Tarih Kültür ve Sanat Araştırmaları E-Dergisi 2/2 (2015), 8-28; https://dergipark.org.tr/tr/download/article-file/217538",
+  "ic_not": "Okunan sayfalar: s. 8-9, 22-26. 'Liyakatsiz' yazarın yargısıdır. Yazar Yüksek Lisans tezinden üretmiştir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-behram-5",
+  "baslik": "V. Behram (Behram Gûr) kimdir?",
+  "olay": [
+   "0420-01-01|V. Behram (Behrâm-ı Gûr) Lahmîler'in yardımıyla tahta çıktı"
+  ],
+  "kisa": "Hîre'den gelip tahtı alan ve Akhunlarla savaşan Sâsânî şahı (420-438).",
+  "metin": "V. Behram, I. Yezdigirt'in (399-420) oğludur. Genç yaşta Sasanilere bağlı Hîre'nin emîrinin yanına gönderildi; ileride Arap emîrinin desteğiyle ülkeye dönüp tahta çıktı. Modern araştırmacıların çoğu saltanatını 420-438 arasına koyar. Zerdüştî yönetimin baskısından Bizans'a sığınan Hristiyanların geri verilmesini istemesi savaşa yol açtı; komutanı Narseh 421'de yenildi ve 422'de barış yapıldı. Doğuda Akhun saldırılarına karşı sefere çıktı; Merv yönüne gizlice ilerleyerek zafer kazandı ve ele geçirdiği Akhun topraklarına sınır yöneticileri atadı.",
+  "kesinlik": "kesin",
+  "kaynak": "Ali Hüseyin Toğay, 'Behram Gur Döneminde Sasaniler ve Akhunlar Arasındaki Kuşmihan Muharebesi', Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 39 (2023), 75-93; https://dergipark.org.tr/tr/download/article-file/2873805",
+  "ic_not": "Okunan sayfalar: s. 75-78, 85-87. Muharebe yılı makalede çelişkili verildiği için (421/424/427; sonuç bölümü 422-423) yazılmadı. s. 85'te muharebe sonucu için bir dizgi hatası vardır (cümle Sasanilerin yenildiğini söyler; bağlam ve sonuç bölümü Akhunların bozgununu anlatır).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-behram-5",
+  "baslik": "Behram Gûr nasıl hatırlandı?",
+  "olay": [
+   "0420-01-01|V. Behram (Behrâm-ı Gûr) Lahmîler'in yardımıyla tahta çıktı"
+  ],
+  "kisa": "Av ve eğlence düşkünü, efsaneleşmiş bir şah.",
+  "metin": "'Gûr' lakabı Behram'ın eğlence ve ava düşkünlüğüyle ilişkilendirilir. Ali Hüseyin Toğay'a göre Sâsânî şahları içinde siyasî serüveninden çok zevk ve sefa hayatıyla öne çıkar. Tahta çıkışı efsaneyle süslenmiştir: bir rivayette taç iki aslanın arasına konur ve onu yalnız Behram almaya cesaret eder. Arap ve Fars kaynakları Akhun zaferini de efsanevî biçimde anlatmıştır. Toğay, ordu büyüklüklerine dair bilgilerin tarihî gerçekle örtüşmediğini belirtir; Behram'ın mühim bir başarı kazandığını, ama Akhun tehlikesini kökten çözemediğini ve bunun haleflerine ağır bedel ödettiğini yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Ali Hüseyin Toğay, 'Behram Gur Döneminde Sasaniler ve Akhunlar Arasındaki Kuşmihan Muharebesi', Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 39 (2023), 75-93; https://dergipark.org.tr/tr/download/article-file/2873805",
+  "ic_not": "Okunan sayfalar: s. 75-78, 85-87. Muharebe yılı makalede çelişkili verildiği için (421/424/427; sonuç bölümü 422-423) yazılmadı. s. 85'te muharebe sonucu için bir dizgi hatası vardır (cümle Sasanilerin yenildiğini söyler; bağlam ve sonuç bölümü Akhunların bozgununu anlatır).",
+  "yayin_adayi": true
  }
 ];
