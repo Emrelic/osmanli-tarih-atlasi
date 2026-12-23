@@ -452,3 +452,9 @@ ZAYIF: Lloyd George (kaynak 1934 baskısı, ölüm yılı yok), Disraeli (madded
 Eklenen: Capet, Valois, Hohenstaufen, Stuart, Karolenj, Wittelsbach · Nelson, Hunyadi, Belisarios, Skanderbeg, Kutuzov, Moltke · Talleyrand, Pombal, Cisneros, T. Cromwell, Wolsey, Giolitti (bu 6 kart yayin_adayi:false: yazarsız/eski baskı).
 Okunamadı/yazılmadı: Jagelloni, Svevia (Treccani boş), Trastámara, Tudor, Romanov, Borbone (çok kısa), Wellington, Marlborough (yazarsız-zayıf), Kaunitz, W. Pitt (adres bulunamadı); Rurikoğulları, Çin hanedanları, Perikles, Pepin, Colbert denenmedi.
 Çelişki adayı: Hunyadi doğum ~1387 (Enc. Italiana) ↔ ~1407 (Treccani online); Skanderbeg ölüm 1467/1468; Cisneros 17 Mayıs 1509 kronoloji ↔ kaynak 16 Mayıs; Pombal deprem 1 Kasım ↔ madde 1755-11-02.
+
+3. DALGA (24.12.2026, Treccani): +18 kart, toplam 61 (hanedan 18, komutan 21, ikinci kişi 22).
+Eklenen: Braganza, Vasa, Oldenburg, Orange-Nassau, Normanlar (Hauteville), Anjou · Hannibal, Scipio Africanus, Jeanne d'Arc, Bolívar, Hindenburg, Wallenstein · Kaunitz, W. Pitt (Yaşlı), Castlereagh, Guizot, Colbert, Gladstone.
+yayin_adayi:false (yazarsız/kısa/zayıf): Braganza, Vasa, Anjou, Normanlar, Hindenburg, Wallenstein, Castlereagh, Guizot, Colbert, Gladstone.
+Okunamadı: Treccani boş/kısa: Ottoni, Rurik, Lüksemburg, Árpád, Hannover (yalnız şehir), Trastámara (yıl yok), Jül Sezar, Leonidas, Perikles (yalnız ölüm yılı); Thiers, Witte, Godunov adresi bulunamadı (denenmedi ≠ yok). Denenmedi: Welf, Salian, Ming/Qing/Tang, Pepin of Herstal.
+Çelişki adayları: Bolívar Carabobo 21 Haziran (kaynak) ↔ m-038992 1821-06-29 (Caracas'a giriş; farklı olay, bağlanmadı); Gladstone Home Rule 7 Temmuz (Treccani) ↔ m-016350 1886-04-08; Hindenburg Ağustos 1916 (gün yok).
