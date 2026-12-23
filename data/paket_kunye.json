@@ -692,8 +692,8 @@
     },
     {
      "yol": "data/kisiler.js",
-     "sha": "c0f3d52954b63bab",
-     "bayt": 385877
+     "sha": "e341c280aaf61569",
+     "bayt": 386883
     },
     {
      "yol": "data/savaslar.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2048318
+   "bayt": 2049105
   },
   {
    "paket": "data/paket_13.js",
