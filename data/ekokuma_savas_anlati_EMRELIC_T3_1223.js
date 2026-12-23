@@ -145,7 +145,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T3_1223 = [
   kesinlik:"tartismali",
   yayin_adayi:true,
   kaynak:"Vladimir Posavec, «Bitka kod Edese, 260. g. po Kristu», Latina et Graeca n.s. 43, s. 101-106 (hrcak.srce.hr/file/440400) — açıldı ve okundu",
-  ic_not:"SAVAŞ ANLATISI T3 23.12. data/ekokuma_savas_d2_1214.js 'sv-edessa-260' kartı yalnız arama özetine dayanır (yayin_adayi:false); bu iki kart okunmuş kaynakla onun yerine geçebilir, eskisine dokunulmadı. Latina et Graeca klasik filoloji dergisidir; hakemlik durumu ölçülmedi." },
+  ic_not:"SAVAŞ ANLATISI T3 23.12. data/ekokuma_savas_d2_1214.js 'sv-edessa-260' kartı yalnız arama özetine dayanır (o eski kart yayın adayı değil); bu iki kart okunmuş kaynakla onun yerine geçebilir, eskisine dokunulmadı. Latina et Graeca klasik filoloji dergisidir; hakemlik durumu ölçülmedi." },
 
 { id:"sa-edessa-260-rakam", tur:"savas-hikayesi",
   baslik:"70.000 Romalı: sayı yalnız Şâpûr'un yazıtından",
