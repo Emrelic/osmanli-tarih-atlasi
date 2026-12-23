@@ -24,3 +24,28 @@ no	ad	bolge	devir_tabaka	lat	lon	km	koordinat	ad_h	devir_h	guven	hukum	koordinat
 23	Istog (Istok)	Balkanlar	E 1701+	42.78	20.487	0.1	D	D	D	orta	doğru	GeoNames 789996 Istok		1992 sonrası; bugün yerleşim (GeoNames)
 24	Ishigaki	Güney, GD ve Doğu Asya	E 1701+	24.341	124.156	0.4	D	D	D	orta	doğru	GeoNames 1861416 Ishigaki		1945 sonrası; bugün yerleşim (GeoNames)
 25	Kargopol	Avrupa (Balkan dışı)	C 1281 tabanı	61.507	38.945	0.4	D	D	D	orta	doğru	GeoNames 552465 Kargopol’		12. yy Novgorod iskânı; 1380 ilk yazılı anılış
+26	Hunza (Tunja)	Amerika-Güney	C 1281 tabanı	5.5353	-73.3678	1.6	D	D	T		teyit edilemedi	GeoNames 3666608 Tunja		kaynak taranmadı ya da akademik kaynak bulunamadı
+27	Dzata (Venda)	Afrika	D 1282-1700	-22.96	30.15	10.1	T	D	D	orta	teyit edilemedi	GeoNames 'Dzana Ruins' 10.1 km; aynı sit olduğu doğrulanamadı		sahris.sahra.org.za/sites/925040001: Dzata II 1700-1760
+28	Eisenstadt (Kismarton)	Balkanlar	B MS 1-1280	47.8457	16.5233	0.0	D	D	T		teyit edilemedi	GeoNames 2780190 Eisenstadt		atlas 1000'den; ilk anılış 1118/1264 - yokluk kanıtı değil
+29	Seydişehir	Anadolu	A MÖ/taban-öncesi	37.421	31.849	0.4	D	D	H	orta	devir hatalı	GeoNames 301010 Seydişehir		atlas MÖ 24'ten gösterir; kurucu Seyyid Harun (ö. 1320): isamveri Değerli 2014; Belleten (Karadeniz)
+30	Waitangi (Bay of Islands)	Okyanusya	C 1281 tabanı	-35.268	174.079	0.3	D	D	T		teyit edilemedi	GeoNames 2179855 Waitangi		kaynak taranmadı ya da akademik kaynak bulunamadı
+31	Jinan	Orta/Kuzey Asya + Doğu Asya kuzeyi	C 1281 tabanı	36.651	117.12	4.6	D	D	T		teyit edilemedi	şehir noktası 11.1 km, Lixia (tarihî şehir ilçesi) <5 km; sınırda		kaynak taranmadı ya da akademik kaynak bulunamadı
+32	Lapaha (Muʻa)	Okyanusya	B MS 1-1280	-21.1792	-175.1167	0.2	D	D	T		teyit edilemedi	GeoNames 4032543 Lapaha		kaynak taranmadı ya da akademik kaynak bulunamadı
+33	Senendec (Sine)	Ortadoğu-Kafkas-İran	D 1282-1700	35.3111	46.9961	0.5	D	D	D	orta	doğru	GeoNames 117574 Sanandaj		international.uok.ac.ir/en/sanandaj-city: 1046/1636 merkez
+34	Coweta (Creek/Mvskoke Konfederasyonu — Aşağı Kasabalar merkezi)	Amerika-Kuzey/Orta	C 1281 tabanı	32.4699	-84.9877	86.2	T	D	T		teyit edilemedi	GeoNames'te tarihî sit yok; yalnız ilçe düzeyi (KD Russell County) uyumlu	kaynakta Coweta	atlas 1281'den; Coweta kasabasının tarihçesi için erken kaynak bulunamadı
+35	Maastricht	Avrupa (Balkan dışı)	B MS 1-1280	50.851	5.691	0.3	D	D	D	yüksek	doğru	GeoNames 2751283 Maastricht		Cambridge (Rise of cities in NW Europe): Roma sonrası süreklilik
+36	Osenovo	Balkanlar	C 1281 tabanı	43.31986	28.00917	0.0	D	D	T		teyit edilemedi	GeoNames 728550 Osenovo		kaynak taranmadı ya da akademik kaynak bulunamadı
+37	Pegu (Bago)	Güney, GD ve Doğu Asya	B MS 1-1280	17.335	96.479	0.3	D	D	T		teyit edilemedi	GeoNames 1300466 Bago		kaynak taranmadı ya da akademik kaynak bulunamadı
+38	Samarinda	Güney, GD ve Doğu Asya	D 1282-1700	-0.5	117.15	1.0	D	D	D	orta	doğru	GeoNames 1629001 Samarinda		jurnal.fkip.unmul.ac.id yupa 569: 1668'de köy
+39	La Venta	Amerika-Kuzey/Orta	A MÖ/taban-öncesi	18.1033	-94.0402	0.8	D	D	T		teyit edilemedi	GeoNames 3802196 La Venta		kaynak taranmadı ya da akademik kaynak bulunamadı
+40	Erbil	Ortadoğu-Kafkas-İran	B MS 1-1280	36.1911	44.0092	0.0	D	D	T		teyit edilemedi	GeoNames 95446 Erbil		kaynak taranmadı ya da akademik kaynak bulunamadı
+41	Fort Atkinson (Council Bluffs)	Amerika-Kuzey/Orta	E 1701+	41.45	-96.03	0.7	D	H	D	orta	ad hatalı	GeoNames 5068566 Fort Atkinson Historical Marker	kale Nebraska'daki 'Council Bluff'ta (bugünkü Fort Calhoun); 'Council Bluffs' Iowa'daki ayrı şehir (nps.gov/places/fort-atkinson)	kale 1819-1827 (nps.gov/places/fort-atkinson); yerleşim 1850'lerde yeniden: arada boşluk
+42	Mostar	Balkanlar	D 1282-1700	43.343	17.808	0.0	D	D	D	yüksek	doğru	GeoNames 3194828 Mostar		universalis.fr Mostar; lex.dk: ilk anılış 1452
+43	Suwałki	Avrupa (Balkan dışı)	D 1282-1700	54.1118	22.9309	0.0	D	D	T		teyit edilemedi	GeoNames 757718 Suwałki		kaynak taranmadı ya da akademik kaynak bulunamadı
+44	Chavín de Huántar	Amerika-Güney	A MÖ/taban-öncesi	-9.5928	-77.1785	1.5	D	D	T		teyit edilemedi	GeoNames 3698404 Chavín de Huantar		kaynak taranmadı ya da akademik kaynak bulunamadı
+45	Castellón	Avrupa (Balkan dışı)	B MS 1-1280	39.986	-0.037	1.1	D	D	D	yüksek	doğru	GeoNames 2519752 Castelló de la Plana		1251 Privilegio de Traslado (upv.es/cv/cashisto.html)
+46	Monclova (Santiago de la Monclova)	Amerika-Kuzey/Orta	D 1282-1700	26.9014	-101.4211	0.6	D	D	D	orta	doğru	GeoNames 3995523 Monclova		coahuila.gob.mx monclova.pdf: 1689
+47	Bocnûrd	Ortadoğu-Kafkas-İran	C 1281 tabanı	37.4744	57.3292	0.0	D	D	H	orta	devir hatalı	GeoNames 140380 Bojnūrd		atlas 1281'den; Iranica 'Bojnurd': Safevî öncesi kasaba olarak görünmüyor (Buzancird ardıllığı tartışmalı)
+48	Blackall	Okyanusya	E 1701+	-24.42	145.46	0.5	D	D	D	yüksek	doğru	GeoNames 2175650 Blackall		apps.des.qld.gov.au heritage register 600032: 1868
+49	Eçmiyadzin	Anadolu	C 1281 tabanı	40.162	44.293	0.4	D	D	T		teyit edilemedi	GeoNames 616062 Vagharshapat		kaynak taranmadı ya da akademik kaynak bulunamadı
+50	Spandau (Batı Berlin)	Avrupa (Balkan dışı)	E 1701+	52.535	13.2	1.8	D	D	D	orta	doğru	GeoNames 7290252 Spandau		1948 sonrası; bugün yerleşim (GeoNames)
