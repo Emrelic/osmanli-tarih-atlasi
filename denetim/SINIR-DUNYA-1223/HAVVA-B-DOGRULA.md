@@ -17,7 +17,7 @@ Kural: teyitsiz gün atlasa girmez; tek ciddi kaynak (okunmuş) yeter. Kaynak do
 F8 okuması (MACAIR 23.12 düzeltmesi): Batı Sahra'da atlas `d:` 1976-04-14 (Fas-Moritanya bölüşüm sözleşmesi) de jure bir gündür, F8 ile uyumlu; Madrid Bildirgesi 14.11.1975 egemenlik devretmez (geçici üçlü idare), 26.02.1976 İspanya idaresinin hukuken bittiği gündür → 26.02–14.04 arası hakemi açık kalır. Rodezya federasyonu (1953 yasası) hukukidir, etkilenmez.
 
 KASA/EMRELIC uyarısı (23.12): "atlas günü = fiilî gün" varsayımı 10 olayda tutmadı (4 fiilî, 5 yanlış sınıf/gün, 1 teyitsiz).
-Bu tablodaki hiçbir karar o varsayıma dayanmıyor; "HAKEM GEREKLİ" satırlarında atlasın günü de CShapes'in günü de
+Bu tablodaki kararlardan yalnız Kamerun–Togo satırı o varsayıma dayanıyordu (23.12 F8 düzeltmesiyle VERİ adayına çevrildi); "HAKEM GEREKLİ" satırlarında atlasın günü de CShapes'in günü de
 kaynakla ölçülecek, sınıf kuralı tek başına hüküm vermez. `HAVVA-v2-sinif.py`deki TASARIM sınıfı yalnız sömürge-içi /
 statü ölçütüne dayanır, gün varsayımına değil; GÜN-FARK satırlarının sınıfı (VERİ/TASARIM) gün kaynağı okunmadan kesin değildir.
 
