@@ -1,0 +1,68 @@
+anahtar	kimlik	gun	devlet	tur	beklenen	alan_farki_km2	kayma_gun	yakinlik_km	yer_kaynagi	hukum	not
+KRONOLOJI_SINIR_ASYA[1]	m-007780	1292-01-01	singhasari	yikilis	degisim	-99486	0	0	ad:Malang	UYUMLU	singhasari: bitti
+KRONOLOJI_SINIR_ASYA[11]	m-009003	1396-01-01	malaka-sultanligi	kurulus	degisim	0			ad:Malaka	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (malaka-sultanligi)
+KRONOLOJI_SINIR_ASYA[13]	m-009166	1405-01-01	brunei-sultanligi	kurulus	degisim	220500	0	0	ad:Brunei	UYUMLU	brunei-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA[16]	m-009674	1450-01-01	sulu-sultanligi	kurulus	degisim	1861	0	0	ad:Colo (Jolo)	UYUMLU	sulu-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA[20]	m-010716	1521-01-01	ace-sultanligi	kurulus	degisim	78457	0	0	ad:Banda Açe	UYUMLU	ace-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA[21]	m-010717	1521-01-01	samudra-pasai	yikilis	degisim	-18173	0	0	ad:Samudra Pasai	UYUMLU	samudra-pasai: bitti
+KRONOLOJI_SINIR_ASYA[22]	m-010746	1522-01-01	demak	fetih	degisim	0			ad:Banten	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (demak,sunda-pajajaran)
+KRONOLOJI_SINIR_ASYA[25]	m-010829	1527-01-01	banten-sultanligi	fetih	degisim	0			ad:Batavia (Cakarta)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (banten-sultanligi,sunda-pajajaran)
+KRONOLOJI_SINIR_ASYA[27]	m-010877	1530-01-01	cohor-sultanligi	kurulus	degisim	0			ad:Siak Sri Indrapura	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (cohor-sultanligi,malaka-sultanligi)
+KRONOLOJI_SINIR_ASYA[28]	m-011209	1552-01-01	banten-sultanligi	kurulus	degisim	0			ad:Banten	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (banten-sultanligi,demak)
+KRONOLOJI_SINIR_ASYA[35]	m-011535	1571-06-24	filipin-racaliklari	fetih	degisim	-162813	0	0	ad:Manila	UYUMLU	filipin-racaliklari: gövde değişti
+KRONOLOJI_SINIR_ASYA[38]	m-011635	1578-01-01	demak	yikilis	degisim	0			ad:Demak	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (demak)
+KRONOLOJI_SINIR_ASYA[39]	m-011747	1585-01-01	mataram-sultanligi	kurulus	degisim	0			ad:Yogyakarta	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (mataram-sultanligi)
+KRONOLOJI_SINIR_ASYA[49]	m-015703	1860-08-13	hollanda-dogu-hint	antlasma	degisim	23470	10	1	ad:Dili	UYUMLU (±10 gün)	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[65]	m-016438	1891-06-20	hollanda-dogu-hint	antlasma	degisim	10344	0	74	ad:Tawau kıyısı (bölge)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[66]	m-016439	1891-06-20	hollanda-dogu-hint	antlasma	degisim	-11130	0	14	ad:Kuching (Sarawak)	UYUMLU	sarawak-brooke: gövde değişti
+KRONOLOJI_SINIR_ASYA[83]	m-016737	1908-08-29	hollanda-dogu-hint	antlasma	degisim	-5768	0	1	ad:Dili	UYUMLU	portekiz: gövde değişti
+KRONOLOJI_SINIR_ASYA[84]	m-016763	1909-07-09	siyam-chakri	antlasma	degisim	-32	0	72	ad:Kedah (Alor Setar)	UYUMSUZ	siyam-chakri: yön olayın türüne ters/alan farkı <50 km²
+KRONOLOJI_SINIR_ASYA[87]	m-016945	1914-06-25	hollanda-dogu-hint	antlasma	degisim	-726	0	90	ad:Kupang	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ASYA[91]	m-017089	1915-09-28	hollanda-dogu-hint	antlasma	degisim	21060	-2	270	ad:Tawau kıyısı (bölge)	UYUMLU (±2 gün)	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ASYA[92]	m-017154	1916-08-17	hollanda-dogu-hint	antlasma	degisim	0			ad:Kupang	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (hollanda-dogu-hint,portekiz)
+KRONOLOJI_SINIR_OKYANUSYA[7]	m-018688	1963-05-01	endonezya-cumhuriyeti	devir	degisim	61947	0	0	ad:Jayapura (Hollandia)	UYUMLU	endonezya-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[64]	m-016580	1899-03-31	abd	isgal	degisim	16910	0	0	ad:Malolos	UYUMLU	abd: gövde değişti
+KRONOLOJI_SINIR_NOKTA2[75]	m-017948	1935-11-15	filipin-commonwealth	kurulus	degisim	-259224	0	0	ad:Malolos	UYUMLU	amerikan-filipinleri: bitti
+KRONOLOJI_SINIR_NOKTA2[90]	m-016556	1898-06-12	filipin-malolos-cumhuriyeti	kurulus	degisim	0			ad:Malolos	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (filipin-malolos-cumhuriyeti,ispanyol-filipinler)
+KRONOLOJI_SINIR_HALEF_1923_2000[49]	m-018498	1945-09-05	endonezya-cumhuriyeti	siyaset	degisim	6201	0	0	ad:Yogyakarta	UYUMLU	endonezya-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[55]	m-018507	1946-04-01	malaya-birligi	birlesme	degisim	140274	0	0	ad:Johor	UYUMLU	malaya-birligi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[56]	m-018508	1946-04-01	malaya-birligi	birlesme	degisim	140274	0	0	ad:Kuala Lumpur	UYUMLU	malaya-birligi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[57]	m-018509	1946-04-01	singapur-kolonisi	bolunme	degisim	2030	0	0	ad:Singapur	UYUMLU	singapur-kolonisi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[60]	m-018516	1946-06-16	endonezya-cumhuriyeti	siyaset	degisim	6320	0	0	ad:Surakarta (Solo)	UYUMLU	endonezya-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[62]	m-018521	1946-07-01	sarawak-tac-kolonisi	toprak-kazanc	artis	-3830	14	683	ad:Kuching (Sarawak)	UYUMSUZ	sarawak-brooke: değişim olay yerinden 683 km uzakta
+KRONOLOJI_SINIR_HALEF_1923_2000[63]	m-018522	1946-07-04	filipinler-cumhuriyeti	kurulus	degisim	259224	0	0	ad:Manila	UYUMLU	filipinler-cumhuriyeti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[64]	m-018523	1946-07-15	kuzey-borneo-tac-kolonisi	kurulus	degisim	23819	0	0	ad:Keningau	UYUMLU	kuzey-borneo-tac-kolonisi: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[82]	m-018551	1948-02-01	ingiliz-malaya	birlesme	degisim	140274	-1	0	ad:Kuala Lumpur	UYUMLU (±1 gün)	ingiliz-malaya: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[84]	m-018554	1948-02-26	pasundan-devleti	kurulus	degisim	24294	0	0	ad:Bandung	UYUMLU	pasundan-devleti: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[106]	m-018588	1949-12-27	endonezya-cumhuriyeti	antlasma	degisim	1135323	0	0	ad:Batavia (Cakarta)	UYUMLU	endonezya-cumhuriyeti: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[107]	m-018590	1950-03-11	pasundan-devleti	son	degisim	-24294	0	0	ad:Bandung	UYUMLU	pasundan-devleti: bitti
+KRONOLOJI_SINIR_HALEF_1923_2000[130]	m-018631	1957-08-31	malezya	kurulus	degisim	-5916	0	36	ad:Kuala Lumpur	UYUMLU	ingiliz-malaya: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[137]	m-018641	1959-06-03	singapur	kurulus	degisim	2030	0	0	ad:Singapur	UYUMLU	singapur: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[181]	m-018689	1963-09-16	malezya	birlesme	degisim	-60649	0	2	ad:Kudat	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_HALEF_1923_2000[182]	m-018690	1963-09-16	malezya	birlesme	degisim				ad:Kuching (Sarawak)	ÖLÇÜLEMEDİ	devlet kimliği harita dönemlerinde yok
+KRONOLOJI_SINIR_HALEF_1923_2000[244]	m-018757	1975-12-07	endonezya-dogu-timor	isgal	degisim	19616	0	0	ad:Dili	UYUMLU	endonezya-dogu-timor: başladı
+KRONOLOJI_SINIR_HALEF_1923_2000[337]	m-018874	1999-10-25	untaet	isgal	degisim	19616	0	0	ad:Dili	UYUMLU	untaet: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[111]	m-009167	1405-01-01	brunei-sultanligi	toprak-kazanc	artis	220500	0	0	ad:Brunei	UYUMLU	brunei-sultanligi: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[119]	m-016234	1881-11-01	kuzey-borneo	kurulus	degisim	-65047	0	0	ad:Kudat	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[123]	m-016520	1896-07-01	fed-malay-devletleri	kurulus	degisim	68813	0	0	ad:Kuala Lumpur	UYUMLU	fed-malay-devletleri: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[134]	m-018510	1946-04-01	malaya-birligi	toprak-kayip	azalis	140274	0	0	ad:Klang	UYUMLU	malaya-birligi: başladı
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024[135]	m-018524	1946-07-15	ingiltere	toprak-kazanc	artis	45550	0	0	ad:Kudat	UYUMLU	ingiltere: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[50]	m-003558	0929-01-01	medang	toprak-kazanc	artis	20564	0	0	ad:Surabaya	UYUMLU	medang: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[82]	m-003301	0900-01-01	tondo	toprak-kazanc	artis	35031	0	0	ad:Manila	UYUMLU	tondo: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[104]	m-002168	0644-01-01	melayu-jambi	toprak-kazanc	artis	73386	0	0	ad:Jambi	UYUMLU	melayu-jambi: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[117]	m-007642	1281-01-01	malay-sultanliklari	siyaset	degisim	328803	0	0	ad:Patani	UYUMLU	malay-sultanliklari: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[135]	m-006828	1230-01-01	tambralinga	toprak-kazanc	artis	31475	0	0	ad:Nakhon Si Thammarat	UYUMLU	tambralinga: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[136]	m-004238	1016-01-01	medang	toprak-kayip	azalis	-20564	0	0	ad:Surabaya	UYUMLU	medang: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[137]	m-004273	1019-01-01	kahuripan	toprak-kazanc	artis	12328	0	0	ad:Surabaya	UYUMLU	kahuripan: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[139]	m-004477	1042-01-01	kediri	toprak-kazanc	artis	42834	0	1	ad:Ternate	UYUMLU	kediri: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[140]	m-006701	1222-01-01	singhasari	toprak-kazanc	artis	42834	0	1	ad:Ternate	UYUMLU	singhasari: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[141]	m-004430	1037-01-01	kahuripan	toprak-kazanc	artis	8236	0	0	ad:Malang	UYUMLU	kahuripan: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[171]	m-007554	1275-01-01	singhasari	toprak-kayip	azalis	-73386	0	0	ad:Jambi	UYUMLU	srivijaya: bitti
+KRONOLOJI_SINIR_DOGU_500_1281[432]	m-002756	0775-01-01	srivijaya	toprak-kazanc	artis	31930	0	0	ad:Nakhon Si Thammarat	UYUMLU	srivijaya: gövde değişti
+KRONOLOJI_SINIR_DOGU_500_1281[433]	m-003429	0914-01-01	bali-warmadewa	toprak-kazanc	artis	5438	0	0	ad:Bali (Klungkung)	UYUMLU	bali-warmadewa: başladı
+KRONOLOJI_SINIR_DOGU_500_1281[436]	m-004138	1001-03-17	butuan	toprak-kazanc	artis	29705	0	0	ad:Butuan	UYUMLU	butuan: başladı
+KRONOLOJI_SINIR_AMERIKA_AFRIKA3[7]	m-004275	1019-01-01	kediri	taht	degisim	12328	0	48	ad:Daha (Kediri)	UYUMLU	kahuripan: başladı
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[0]	m-012209	1622-01-01	hollanda-dogu-hint	isgal	degisim	55	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA[1]	m-012226	1624-08-26	ming-hanedani	toprak-kayip	azalis	3984	0	0	ad:Penghu (Pescadores)	UYUMLU	hollanda-dogu-hint: gövde değişti
+KRONOLOJI_SINIR_MARITIM_1115B[2]	m-004729	1068-01-01	kedah-kadaram	sefer	degisim	0			ad:Kedah (Alor Setar)	UYUMSUZ	±30 gün içinde hiçbir devletin gövdesi değişmedi (kedah-kadaram)
+KRONOLOJI_SINIR_MARITIM_1115B[3]	m-007795	1293-04-26	majapahit	toprak-kazanc	artis	70063	0	0	ad:Trowulan (Majapahit)	UYUMLU	majapahit: başladı
