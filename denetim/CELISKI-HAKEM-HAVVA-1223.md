@@ -136,3 +136,10 @@ Veri önerisi (YAZILMADI):
 | 5 | Shaka | açık kaldı (gün, 1787, Zwide yılı) | akademik kaynakta gün/doğum yok |
 
 Veri önerileri: 6 (1,2,4,5,6 kronoloji/kisiler; 3 kart düzeltmesi yapıldı). Hiçbiri `data/` içine yazılmadı.
+
+
+## HAVVA koordinatör notu (23.12, 04:58)
+
+- **Agung 1646:** TDV burada okunmadı, yalnız atlas notundaki aktarım olarak sayıldı. Atlas kendi başına dayanak olamaz (CLAUDE.md "Atlas referans değildir"). Bu yüzden karar şu an **tek kaynak ailesine (de Graaf)** dayanıyor; iki bağımsız kaynaklı hakem değildir. Hüküm "1646, Şubat'ın ilk yarısı — de Graaf (VOC belgeleri); TDV okununca teyit" diye işlensin. TDV gerçekten 1646 diyorsa, "teyit çıkmazsa TDV günü kalır" kuralı da aynı yılı verir.
+- **Menelik taç 3 Kasım:** iki kaynak da İtalyan diplomatik hattından geliyor; bağımsız çift teyit yok. Atlastaki 4 Kasım ise akademik olmayan EB1911'e dayanıyor. Karar "orta güven" etiketiyle işlenir; Bahru Zewde ya da Marcus okununca kesinleşir.
+- **Menelik ölümü 12.12.1913:** Coppet ve Bairu Tafla birbirinden bağımsız; GHA VII ayı teyit ediyor. Atlastaki 1913-01-02 açıkça yanlış.
