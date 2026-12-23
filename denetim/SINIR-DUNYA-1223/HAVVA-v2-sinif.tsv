@@ -1,0 +1,156 @@
+cs_olay	hukum_v2	sinif	not	atlas_devlet_id	kirilma_var	madde_id_v2	madde_baslik_v2
+530-1993-05-24-sinir	DEVLET-YOK	ARAÇ	atlas id eşlemesi	- | taraf: 	HAYIR 0/12	-	
+531-1993-05-24-dogus	DEVLET-YOK	ARAÇ	atlas id eşlemesi	- | taraf: 	HAYIR 0/16	-	
+565-1990-03-21-statu	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	ingiltere,guneybati-afrika-mandasi	EVET 17/20	m-018807	Namibya Güney Afrika yönetiminden ayrılarak bağımsızlığını kazandı; Windhoek, Rundu, Lüder
+435-1979-08-05-sinir	KIRILMA-YOK	VERİ	madde var (m-018772), haritada kırılma yok	fransa-cumhuriyet,moritanya | taraf: fas,fas-krallik	HAYIR 0/1	m-018772	Moritanya Cezayir Anlaşması'yla Tiris el-Garbiyye'den çekildi; bölgeyi Fas aldı
+600-1979-08-05-sinir	KIRILMA-YOK	VERİ	madde var (m-018772), haritada kırılma yok	fas,fas-krallik | taraf: fransa-cumhuriyet,moritanya	HAYIR 0/1	m-018772	Moritanya Cezayir Anlaşması'yla Tiris el-Garbiyye'den çekildi; bölgeyi Fas aldı
+651-1979-05-26-sinir	MADDE-YOK	ARAÇ	Sina dönüşü İsrail kronolojisinde (v1 notu); Mısır tarafında eşleşmedi	ingiltere,misir-arap-cumhuriyeti	HAYIR 0/6	-	
+435-1975-11-14-sinir	KIRILMA-YOK	VERİ	madde var (m-031002), haritada kırılma yok	fransa-cumhuriyet,moritanya | taraf: ispanya,ispanyol-sahra	HAYIR 0/1	m-031002	Madrid Antlaşması: İspanya, Batı Sahra'yı Fas ve Moritanya arasında paylaştırmayı kabul et
+600-1975-11-14-sinir	KIRILMA-YOK	VERİ	madde var (m-031002), haritada kırılma yok	fas,fas-krallik | taraf: ispanya,ispanyol-sahra	HAYIR 0/4	m-031002	Madrid Antlaşması: İspanya, Batı Sahra'yı Fas ve Moritanya arasında paylaştırmayı kabul et
+609-1975-11-14-yokolus	KIRILMA-YOK	VERİ	madde var (m-031002), haritada kırılma yok	ispanyol-sahra,ispanya | taraf: fas,fas-krallik,fransa-cumhuriyet,moritanya	HAYIR 0/9	m-031002	Madrid Antlaşması: İspanya, Batı Sahra'yı Fas ve Moritanya arasında paylaştırmayı kabul et
+651-1967-06-10-sinir	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	ingiltere	HAYIR 0/6	-	
+565-1966-10-27-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	ingiltere,guneybati-afrika-mandasi	HAYIR 0/20	m-030719	BM Genel Kurulu 2145 sayılı kararla (114 evet, 2 hayır, 3 çekimser) Güney Afrika'nın manda
+552-1965-11-11-statu	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	ingiliz-guney-rodezya,ingiltere	EVET 10/13	m-018703	Guney Rodezya hukumeti tek tarafli bagimsizlik ilan etti (Umtali dahil, Rodezya-UDI)
+552-1964-01-22-dogus	GUN-FARK	VERİ	gün farkı -41	ingiliz-guney-rodezya,ingiltere | taraf: rodezya-nyasaland-federasyonu	EVET 10/13	m-018692	Kenya, Birleşik Krallık'tan bağımsız oldu; Nairobi, Kisumu, Nakuru, Garissa ve Marsabit ba
+516-1962-07-01-dogus	DEVLET-YOK	ARAÇ	atlas id eşlemesi	- | taraf: belcika,ruanda-urundi-mandasi	EVET 2/2	m-018677	Ruanda-Urundi vesayetinin bölünmesiyle Burundi Krallığı bağımsız oldu; Bujumbura ve Gitega
+475-1961-10-01-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere,nijerya | taraf: ingiliz-kamerun	HAYIR 0/1	m-018671	Güney Kamerun (İngiliz mandası) Kamerun Cumhuriyeti ile birleşip Kamerun Federal Cumhuriye
+432-1959-04-04-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet,mali-federasyonu | taraf: 	HAYIR 0/16	m-030411	Senegal ve Sudan Cumhuriyeti federasyonu yürürlüğe girdi; Senghor federal meclis başkanı, 
+433-1959-04-04-yokolus	KIRILMA-YOK	VERİ	madde var (m-030411), haritada kırılma yok	fransa-cumhuriyet | taraf: mali-federasyonu	HAYIR 0/19	m-030411	Senegal ve Sudan Cumhuriyeti federasyonu yürürlüğe girdi; Senghor federal meclis başkanı, 
+609-1958-10-10-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (ES)	ispanyol-sahra,ispanya	HAYIR 0/9	m-030365	Tarfaya (Cap Juby) bölgesi İspanya'dan Fas'a devredildi.
+610-1958-10-10-yokolus	GUN-FARK	TASARIM	sömürge içi idari sınır (ES)	ispanya,ispanyol-sahra	HAYIR 0/9	m-030365	Tarfaya (Cap Juby) bölgesi İspanya'dan Fas'a devredildi.
+452-1956-03-06-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere,ingiliz-togoland	HAYIR 0/4	-	
+462-1956-01-01-yokolus	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiliz-togoland	HAYIR 0/4	-	
+616-1956-01-01-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	tunus-beyligi-fransiz	HAYIR 0/39	m-018623	Tunus bağımsızlığına kavuştu (Hüseynî krallığı) — Kartaca
+620-1951-12-24-statu	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	libya-ingiliz-askeri-idaresi	EVET 58/62	m-018598	Libya Birleşik Krallığı bağımsızlığını ilan eder; İngiliz askerî idaresi sona erer, Trablu
+620-1949-11-21-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	libya-ingiliz-askeri-idaresi	HAYIR 0/62	m-030095	BM Genel Kurulu 289 (IV) sayılı kararla Trablusgarp, Sirenayka ve Fizan'dan oluşan birleşi
+432-1947-01-04-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/1	-	
+436-1947-01-04-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/2	-	
+437-1947-01-04-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/3	-	
+439-1947-01-04-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/7	m-039293	Sainteny-Hô Şi Min Ön Sözleşmesi
+580-1946-10-27-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/21	m-029910	IV. Cumhuriyet anayasası referandumla kabul edildi (27 Ekim 1946'da yürürlüğe girdi)
+581-1946-10-27-dogus	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransiz-komorlari	HAYIR 0/3	-	
+432-1944-07-05-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/3	m-018323	Normandiya çıkarması: Fransa'nın kurtuluşu başladı
+435-1944-07-05-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/3	m-018323	Normandiya çıkarması: Fransa'nın kurtuluşu başladı
+620-1943-05-13-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	italya,libya-ingiliz-askeri-idaresi	HAYIR 0/62	m-018280	Müttefikler Sicilya'ya çıktı
+531-1941-05-19-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	italya,eritre-ingiliz-askeri-idaresi	HAYIR 0/16	m-018177	Aosta Dükü Amba Alagi'de teslim oldu, örgütlü İtalyan direnişi bitti
+620-1934-07-20-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok (kırılma var: D2)	italya | taraf: ingiliz-sudani	EVET 1/1	-	
+625-1934-07-20-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok (kırılma var: D2)	ingiliz-sudani | taraf: italya	EVET 1/1	-	
+432-1932-09-05-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/1	-	
+436-1932-09-05-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/2	m-038009	Yukarı Volta sömürgesi kaldırıldı; toprağı Fildişi Sahili, Fransız Sudanı ve Nijer arasınd
+437-1932-09-05-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/3	m-038009	Yukarı Volta sömürgesi kaldırıldı; toprağı Fildişi Sahili, Fransız Sudanı ve Nijer arasınd
+439-1932-09-05-yokolus	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/7	-	
+500-1926-09-27-sinir	GUN-FARK	VERİ	gün farkı -634	buganda,ingiltere | taraf: habesistan,somali,umman-zengibar	HAYIR 0/1	m-029398	Kıbrıs Taç Kolonisi ilan edildi
+501-1926-09-27-sinir	GUN-FARK	VERİ	gün farkı -634	umman-zengibar,somali,habesistan,ingiltere | taraf: buganda	HAYIR 0/1	m-029398	Kıbrıs Taç Kolonisi ilan edildi
+620-1925-12-06-sinir	KIRILMA-YOK	VERİ	madde var (m-017801), haritada kırılma yok	italya | taraf: ingiltere,misir-kralligi	HAYIR 0/6	m-017801	Birinci Tiran Antlaşması: Arnavutluk İtalya'nın nüfuzuna girdi
+651-1925-12-06-sinir	KIRILMA-YOK	VERİ	madde var (m-017796), haritada kırılma yok	ingiltere,misir-kralligi | taraf: italya	HAYIR 0/6	m-017796	İrlanda sınır anlaşması: Kuzey İrlanda sınırı mevcut hâliyle sabitlendi
+501-1924-07-01-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	umman-zengibar,somali,habesistan,ingiltere	HAYIR 0/4	-	
+501-1920-07-23-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	umman-zengibar,somali,habesistan,ingiltere	HAYIR 0/23	m-029201	Kenya Annexation Order in Council yürürlüğe girdi: iç topraklar Kenya Kolonisi oldu
+510-1920-06-28-sinir	KIRILMA-YOK	VERİ	madde var (m-017562), haritada kırılma yok	ingiltere | taraf: belcika,belcika-kongo	HAYIR 0/5	m-017562	Remle: İngiltere / Büyük Britanya → İngiliz Filistin Mandası
+515-1920-06-28-dogus	GUN-FARK	VERİ	gün farkı -170	belcika,belcika-kongo | taraf: ingiltere	HAYIR 0/6	m-017526	Versay Antlaşması ile Eupen-Malmedy ve Tarafsız Moresnet Belçika'ya geçti
+483-1920-03-17-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/19	m-029175	Çad, Ubangi-Şari'den ayrılarak ayrı sömürge statüsü kazanır.
+615-1919-09-12-sinir	KIRILMA-YOK	VERİ	madde var (m-017496), haritada kırılma yok	fransa-cumhuriyet | taraf: italya	HAYIR 0/1	m-017496	Saint-Germain Antlaşması — Avusturya ile barış
+620-1919-09-12-sinir	KIRILMA-YOK	VERİ	madde var (m-017496), haritada kırılma yok	italya | taraf: fransa-cumhuriyet	HAYIR 0/1	m-017496	Saint-Germain Antlaşması — Avusturya ile barış
+470-1919-06-28-yokolus	KIRILMA-YOK	VERİ	madde var (m-017471), haritada kırılma yok	fransa-cumhuriyet | taraf: ingiltere	HAYIR 0/23	m-017471	Versay Antlaşması (md. 119): Almanya denizaşırı topraklarından — Doğu Afrika, Togo ve Kame
+471-1919-06-28-dogus	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/14	m-017471	Versay Antlaşması (md. 119): Almanya denizaşırı topraklarından — Doğu Afrika, Togo ve Kame
+472-1919-06-28-dogus	KIRILMA-YOK	VERİ	madde var (m-017471), haritada kırılma yok	ingiltere | taraf: fransa-cumhuriyet	HAYIR 0/4	m-017471	Versay Antlaşması (md. 119): Almanya denizaşırı topraklarından — Doğu Afrika, Togo ve Kame
+482-1919-06-28-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/2	m-017471	Versay Antlaşması (md. 119): Almanya denizaşırı topraklarından — Doğu Afrika, Togo ve Kame
+483-1919-06-28-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/1	m-017471	Versay Antlaşması (md. 119): Almanya denizaşırı topraklarından — Doğu Afrika, Togo ve Kame
+484-1919-06-28-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/3	m-017471	Versay Antlaşması (md. 119): Almanya denizaşırı topraklarından — Doğu Afrika, Togo ve Kame
+432-1919-03-01-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/6	-	
+439-1919-03-01-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/7	m-017444	Hryhoriv İtilaf kuvvetlerini Odessa'dan çıkardı
+510-1916-10-09-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	alman-dogu-afrikasi,ingiltere	HAYIR 0/35	m-028923	Belçika-İngiliz taarruzuyla Tabora düştü (8-19 Eylül); Belçika Ruanda-Urundi'nin büyük kıs
+565-1915-08-16-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	ingiltere	HAYIR 0/20	m-017079	Anafartalar taarruzu — İngiliz ve Anzak kuvvetleri yeni çıkarma yaptı
+460-1914-08-31-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	alman-togo,ingiltere	HAYIR 0/9	m-016985	Helgoland Körfezi Deniz Muharebesi
+500-1914-04-21-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	buganda,ingiltere	HAYIR 0/19	m-016969	Lomé ve çevresi İngiliz (Gold Coast Regiment) kuvvetlerine teslim oldu — Alman Togosu'nun 
+501-1914-04-21-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	umman-zengibar,somali,habesistan,ingiltere	HAYIR 0/23	m-016969	Lomé ve çevresi İngiliz (Gold Coast Regiment) kuvvetlerine teslim oldu — Alman Togosu'nun 
+625-1914-04-21-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	ingiliz-sudani	HAYIR 0/116	m-017031	İngiliz himayesi ilan edildi — Mısır Sultanlığı kuruldu
+475-1914-01-01-dogus	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere	HAYIR 0/29	m-028859	Kuzey ve Güney Nijerya birleştirildi
+432-1913-04-23-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/27	m-016851	Uşi Antlaşması — Libya'nın Tunus ve Cezayir sınırları Osmanlı'dan İtalya'ya geçti
+435-1913-04-23-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/12	m-016851	Uşi Antlaşması — Libya'nın Tunus ve Cezayir sınırları Osmanlı'dan İtalya'ya geçti
+435-1912-11-27-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	fransa-cumhuriyet | taraf: ispanya,ispanyol-sahra	HAYIR 0/5	-	
+610-1912-11-27-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	ispanya,ispanyol-sahra | taraf: fransa-cumhuriyet	HAYIR 0/4	-	
+580-1912-07-25-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/24	m-028821	Komorlar Fransa tarafından ilhak edilip Mayotte ve bağlıları adıyla koloni oldu (Madagaska
+470-1912-03-30-sinir	KIRILMA-YOK	VERİ	madde var (m-016830), haritada kırılma yok	alman-kamerun,fransa-cumhuriyet | taraf: 	HAYIR 0/6	m-016830	Fes Antlaşması imzalandı; Fas Fransız himayesine girdi (Selâ ve Rabat dahil)
+482-1912-03-30-sinir	KIRILMA-YOK	VERİ	madde var (m-016830), haritada kırılma yok	fransa-cumhuriyet | taraf: alman-kamerun	HAYIR 0/2	m-016830	Fes Antlaşması imzalandı; Fas Fransız himayesine girdi (Selâ ve Rabat dahil)
+483-1912-03-30-sinir	KIRILMA-YOK	VERİ	madde var (m-016830), haritada kırılma yok	fransa-cumhuriyet | taraf: alman-kamerun	HAYIR 0/1	m-016830	Fes Antlaşması imzalandı; Fas Fransız himayesine girdi (Selâ ve Rabat dahil)
+484-1912-03-30-sinir	KIRILMA-YOK	VERİ	madde var (m-016830), haritada kırılma yok	fransa-cumhuriyet | taraf: alman-kamerun	HAYIR 0/3	m-016830	Fes Antlaşması imzalandı; Fas Fransız himayesine girdi (Selâ ve Rabat dahil)
+551-1911-08-18-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (GB)	ingiltere	HAYIR 0/20	m-016775	Güney Afrika Birliği kuruldu
+490-1910-06-16-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	belcika-kongo | taraf: buganda,ingiliz-sudani,ingiltere	HAYIR 0/5	-	
+500-1910-06-16-sinir	KIRILMA-YOK	VERİ	madde var (m-016775), haritada kırılma yok	buganda,ingiltere | taraf: belcika-kongo	HAYIR 0/1	m-016775	Güney Afrika Birliği kuruldu
+625-1910-06-16-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	ingiliz-sudani | taraf: belcika-kongo	HAYIR 0/4	-	
+560-1910-05-31-dogus	DEVLET-YOK	ARAÇ	atlas id eşlemesi	-	EVET 37/42	m-016775	Güney Afrika Birliği kuruldu
+501-1907-12-06-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	umman-zengibar,somali,habesistan,ingiltere	HAYIR 0/7	-	
+530-1907-12-06-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	habesistan | taraf: ingiltere,somali,umman-zengibar	HAYIR 0/7	-	
+481-1906-02-11-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/7	m-039170	Armand Fallières cumhurbaşkanı oldu (Loubet'nin görevi sona erdi)
+482-1906-02-11-dogus	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet,zende,darul-kuti | taraf: 	HAYIR 0/15	m-039170	Armand Fallières cumhurbaşkanı oldu (Loubet'nin görevi sona erdi)
+484-1906-02-11-sinir	KIRILMA-YOK	VERİ	madde var (m-039170), haritada kırılma yok	fransa-cumhuriyet | taraf: darul-kuti,zende	HAYIR 0/15	m-039170	Armand Fallières cumhurbaşkanı oldu (Loubet'nin görevi sona erdi)
+540-1905-05-30-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (PT)	portekiz-angola	HAYIR 0/3	-	
+432-1905-01-01-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/27	m-016701	Fransızlar Agadez'i işgal etti — Aïr Tuareg sultanlığı bağımsızlığını yitirdi (Arlit, Fach
+436-1905-01-01-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/22	m-016701	Fransızlar Agadez'i işgal etti — Aïr Tuareg sultanlığı bağımsızlığını yitirdi (Arlit, Fach
+435-1904-10-03-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	moritanya-emirlikleri,fransa-cumhuriyet	HAYIR 0/1	-	
+600-1904-10-03-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (fas)	fas	HAYIR 0/15	m-016667	Fransa-İspanya antlaşması: Akdeniz kıyısı İspanya'nın nüfuzuna bırakıldı
+430-1904-04-08-yokolus	GUN-FARK	VERİ	gün farkı 633	fransa-cumhuriyet | taraf: moritanya-emirlikleri	HAYIR 0/64	m-016701	Fransızlar Agadez'i işgal etti — Aïr Tuareg sultanlığı bağımsızlığını yitirdi (Arlit, Fach
+435-1904-04-08-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	moritanya-emirlikleri,fransa-cumhuriyet	HAYIR 0/18	m-016701	Fransızlar Agadez'i işgal etti — Aïr Tuareg sultanlığı bağımsızlığını yitirdi (Arlit, Fach
+600-1904-01-02-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	fas	HAYIR 0/51	m-016667	Fransa-İspanya antlaşması: Akdeniz kıyısı İspanya'nın nüfuzuna bırakıldı
+481-1903-12-29-statu	MADDE-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/7	-	
+430-1902-12-25-sinir	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet | taraf: 	HAYIR 0/15	m-016628	Muhammed el-Hâdî Tunus beyi oldu
+600-1902-12-25-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	fas	HAYIR 0/51	m-016667	Fransa-İspanya antlaşması: Akdeniz kıyısı İspanya'nın nüfuzuna bırakıldı
+615-1902-12-25-sinir	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/15	m-016628	Muhammed el-Hâdî Tunus beyi oldu
+572-1902-08-07-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	svazi,ingiltere	HAYIR 0/3	m-016640	Vereeniging Barış Antlaşması: Transvaal ve Orange Hür Devleti bağımsızlıklarını yitirdi, İ
+500-1902-05-15-sinir	KIRILMA-YOK	VERİ	madde var (m-039165), haritada kırılma yok	buganda,ingiltere | taraf: habesistan,somali,umman-zengibar	HAYIR 0/4	m-039165	İngiltere-Habeşistan antlaşması: Sudan sınırı ve Nil sularına dokunmama
+501-1902-05-15-sinir	KIRILMA-YOK	VERİ	madde var (m-039165), haritada kırılma yok	umman-zengibar,somali,habesistan,ingiltere | taraf: buganda	HAYIR 0/4	m-039165	İngiltere-Habeşistan antlaşması: Sudan sınırı ve Nil sularına dokunmama
+530-1902-05-15-sinir	KIRILMA-YOK	VERİ	madde var (m-039165), haritada kırılma yok	habesistan | taraf: ingiliz-sudani	HAYIR 0/3	m-039165	İngiltere-Habeşistan antlaşması: Sudan sınırı ve Nil sularına dokunmama
+625-1902-05-15-sinir	KIRILMA-YOK	VERİ	madde var (m-039165), haritada kırılma yok	ingiliz-sudani | taraf: habesistan	HAYIR 0/3	m-039165	İngiltere-Habeşistan antlaşması: Sudan sınırı ve Nil sularına dokunmama
+437-1902-03-20-statu	MADDE-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/14	-	
+615-1901-02-07-statu	MADDE-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/47	-	
+483-1900-09-05-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet,vaday | taraf: 	HAYIR 0/19	m-028654	Fransızlar Çad gölüne 100 km mesafedeki Senûsî zâviyesini ele geçirip yıktı
+484-1900-09-05-sinir	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	fransa-cumhuriyet | taraf: vaday	HAYIR 0/19	m-016628	Muhammed el-Hâdî Tunus beyi oldu
+411-1900-06-27-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	ispanya	HAYIR 0/2	m-016585	İspanya Kuzey Mariana Adaları'nın idaresini Almanya'ya fiilen devretti (Saipan)
+610-1900-06-27-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	ispanya,ispanyol-sahra	HAYIR 0/4	m-028624	Fransız-İspanyol Sözleşmesi Río de Oro-Moritanya sınırını çizdi
+522-1900-01-24-statu	MADDE-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/5	-	
+531-1900-01-24-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	italya	HAYIR 0/16	m-028589	İngiliz-Fransız bildirisi Nil-Kongo su bölümünü iki nüfuz alanının sınırı yaptı; Borku ve 
+651-1899-01-19-sinir	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	ingiltere | taraf: ingiliz-sudani	EVET 7/14	m-016576	Kondominyum Antlaşması — Sudan'ın İngiliz-Mısır ortak idaresi
+430-1898-06-14-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/3	-	
+434-1898-06-14-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/1	-	
+452-1898-06-14-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere,asanti	HAYIR 0/4	m-016558	Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı
+484-1898-06-14-sinir	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	fransa-cumhuriyet	HAYIR 0/34	-	
+434-1897-07-23-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	fransa-cumhuriyet	HAYIR 0/1	m-016525	Fransa Vagadugu'yu alır: Mossi Krallığı Fransız hâkimiyetine girer
+460-1897-07-23-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	alman-togo,ingiltere	HAYIR 0/9	m-028510	Togo'nun Fransız Dahomeyi ile sınırı Almanya–Fransa anlaşmasıyla belirlendi (yıl; gün bulu
+460-1897-07-09-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	alman-togo,ingiltere	HAYIR 0/2	-	
+530-1897-05-14-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (habesistan)	habesistan	HAYIR 0/30	m-039154	Rennell Rodd'un Britanya heyeti Menelik'le dostluk antlaşması imzaladı
+521-1897-04-14-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	ingiltere	HAYIR 0/16	m-016558	Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı
+580-1896-08-06-statu	KIRILMA-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	merina,fransa-cumhuriyet	HAYIR 0/21	m-028504	Fransız parlamentosu ilhak yasasını oyladı; Madagaskar koloni ilan edildi.
+561-1895-11-16-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere | taraf: 	HAYIR 0/2	-	
+571-1895-11-16-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere	HAYIR 0/1	-	
+451-1895-08-24-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	ingiltere,vasulu	HAYIR 0/7	m-039151	Cleveland'ın Kongre mesajı: Venezuela sınır krizi Monroe Doktrini sorunu oldu
+511-1895-07-01-statu	MADDE-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	umman-zengibar	HAYIR 0/2	-	
+430-1895-06-16-dogus	ESLEME-BELIRSIZ	ARAÇ	atlas id eşlemesi	fransa-cumhuriyet	HAYIR 0/81	m-016525	Fransa Vagadugu'yu alır: Mossi Krallığı Fransız hâkimiyetine girer
+562-1895-04-23-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere	HAYIR 0/1	-	
+572-1895-02-21-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (GB)	svazi,ingiltere	HAYIR 0/3	m-016475	İngiltere ile himaye antlaşmasının imzalanması
+434-1895-01-01-dogus	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/1	m-039149	Félix Faure cumhurbaşkanı seçildi (Casimir-Perier istifa etmişti)
+490-1894-08-14-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (kongo-serbest-devleti)	kongo-serbest-devleti	HAYIR 0/6	-	
+500-1894-06-08-dogus	KIRILMA-YOK	VERİ	madde var (m-016475), haritada kırılma yok	bunyoro,buganda,nkore,toro,ingiltere | taraf: habesistan,kenya-kuzey-halklari,somali,umman-zengibar	HAYIR 0/22	m-016475	İngiltere ile himaye antlaşmasının imzalanması
+501-1894-06-08-sinir	KIRILMA-YOK	VERİ	madde var (m-016475), haritada kırılma yok	umman-zengibar,kenya-kuzey-halklari,somali,habesistan,ingiltere | taraf: buganda,bunyoro,nkore,toro	HAYIR 0/21	m-016475	İngiltere ile himaye antlaşmasının imzalanması
+470-1894-03-15-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	adamava,alman-kamerun,fransa-cumhuriyet	HAYIR 0/18	m-016471	Fransız-Rus İttifakı resmîleşti
+438-1894-01-01-dogus	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (FR)	fransa-cumhuriyet	HAYIR 0/15	m-016471	Fransız-Rus İttifakı resmîleşti
+437-1893-03-10-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	dan-guro,vasulu,fransa-cumhuriyet	HAYIR 0/14	m-016454	Fransa Fildişi Sahili sömürgesini kurdu — Dan, Guro ve Bete ülkeleri sömürge çerçevesine g
+450-1892-12-08-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	liberya	HAYIR 0/5	m-016443	Fransız-Liberya Sözleşmesi — Cavalla nehri Fildişi Sahili sınırı kabul edildi (sonradan uy
+490-1891-06-11-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (kongo-serbest-devleti)	kongo-serbest-devleti	HAYIR 0/4	-	
+540-1891-06-11-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (PT)	portekiz-angola,ovimbundu	HAYIR 0/5	-	
+541-1891-06-11-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (PT)	portekiz-mozambik	HAYIR 0/3	m-028377	İngiliz-Portekiz antlaşmasıyla Mozambik'in sınırları çizildi
+552-1891-06-11-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (GB)	matabele,ingiliz-guney-rodezya,bemba,ingiltere	HAYIR 0/15	m-016438	Londra Sözleşmesi — Borneo'da Hollanda–İngiliz sınırı 4°10' ve 4°20' paralellerine bağland
+490-1891-05-25-statu	MADDE-YOK	TASARIM	alan aynı (statü/ad) — D2 dışı	kongo-serbest-devleti	HAYIR 0/47	-	
+501-1891-03-24-sinir	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (GB)	umman-zengibar,kenya-kuzey-halklari,somali,habesistan,ingiltere	HAYIR 0/29	m-028374	İngiliz-İtalyan Protokolü imzalandı ve nüfuz alanı sınırı 6. kuzey paralelinde çizildi; Me
+510-1891-01-01-dogus	GUN-FARK	VERİ	gün farkı 170	alman-dogu-afrikasi,ingiltere	HAYIR 0/35	m-016438	Londra Sözleşmesi — Borneo'da Hollanda–İngiliz sınırı 4°10' ve 4°20' paralellerine bağland
+540-1890-08-20-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (PT)	portekiz-angola,ovimbundu	HAYIR 0/12	-	
+511-1890-07-01-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (umman-zengibar)	umman-zengibar	HAYIR 0/2	m-028353	Zengibar, İngiliz himaye antlaşmasını imzaladı
+571-1890-07-01-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere	HAYIR 0/3	-	
+530-1889-05-02-sinir	KIRILMA-YOK	VERİ	madde var (m-016397), haritada kırılma yok	habesistan | taraf: italya	HAYIR 0/3	m-016397	Wichale (Uccialli) Antlaşması — Menelik'in İtalya ile anlaşması
+531-1889-05-02-sinir	KIRILMA-YOK	VERİ	madde var (m-016397), haritada kırılma yok	italya | taraf: habesistan	HAYIR 0/12	m-016397	Wichale (Uccialli) Antlaşması — Menelik'in İtalya ile anlaşması
+437-1889-01-10-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (FR)	dan-guro,vasulu,fransa-cumhuriyet	HAYIR 0/14	m-028317	Fransızlarla son antlaşmayı imzaladı
+552-1889-01-01-dogus	GUN-FARK	TASARIM	sömürge içi idari sınır (GB)	matabele,manica,bemba,ingiltere	HAYIR 0/13	m-028305	Kral Lobengula, Rudd İmtiyazı'nı imzalayarak krallığındaki bütün maden ve madenî cevherler
+452-1888-12-01-sinir	MADDE-YOK	TASARIM	sömürge içi idari sınır (GB)	ingiltere,asanti	HAYIR 0/5	-	
+460-1888-12-01-sinir	MADDE-YOK	VERİ	kronoloji maddesi yok	alman-togo,ingiltere	HAYIR 0/6	-	
+501-1888-10-15-dogus	KIRILMA-YOK	TASARIM	sömürge içi idari sınır (GB)	umman-zengibar,kenya-kuzey-halklari,somali,habesistan,ingiltere	HAYIR 0/14	m-039140	İstanbul Süveyş Sözleşmesi — Kanal savaşta ve barışta açık
+565-1886-12-30-sinir	KIRILMA-YOK	VERİ	madde var (m-016352), haritada kırılma yok	alman-guneybati-afrikasi,nama-orlam,herero,ingiltere	HAYIR 0/3	m-016352	Maldivler İngiltere'nin himayesini resmen kabul etti
+404-1886-05-12-statu	GUN-FARK	TASARIM	alan aynı (statü/ad) — D2 dışı	portekiz-gine	HAYIR 0/9	m-028257	Fransa ile sınır antlaşması (yıl)
