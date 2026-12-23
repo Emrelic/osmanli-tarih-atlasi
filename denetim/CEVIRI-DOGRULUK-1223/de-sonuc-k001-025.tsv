@@ -1,0 +1,14 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+devlet seçilebilir (Osmanlı + kronolojisi olanlar), tek listede.	arayuz	dil	dusuk	Sayıdan sonra çoğul: "Staaten wählbar (das Osmanische Reich + alle mit Chronologie), in einer Liste."
+km yakınındaki taşma örtüldü).	arayuz	dil	dusuk	"km Umkreis: Überlauf überdeckt)."
+km'den kısa	arayuz	dil	orta	Sayıdan sonra geliyor, "# kürzer als km" bozuk oluyor: "km – zu kurz"
+eski takvim # Eylül → Gregoryen # Eylül #	arayuz	dil	dusuk	"alter Kalender #. September → gregorianisch #. September #" (sıra noktası eksik)
+’ten itibaren (açık uç)	arayuz	dil	orta	Tarihten sonra geliyor, "1878 an" bozuk: " und danach (offenes Ende)"
+’ten itibaren — bu hat # sınırından	arayuz	dil	orta	" und danach — diese Linie wurde von der #-Grenze"
+Örnek: # · # Mayıs # · # · #-#-# · # · # · -# · MÖ #	arayuz	anlam	orta	Ay adı "Mai" girişte tanınmıyor (js/app.js _TG_AY_NO yalnız Türkçe ay adı); örnekte "Mayıs" kalmalı ya da sayısal biçim verilmeli: "Beispiel: # · #.#.# · # · #-#-# · # · # · -# · # v. Chr."
+Örnek: # · # Mayıs # · # · #-#-# · Mayıs # · # · # (milat) · -# ya da MÖ # · -# — yazıp Enter'a basın	arayuz	anlam	orta	"Mai" girişte tanınmıyor (yalnız Türkçe ay adı): "Beispiel: # · #.#.# · # · #-#-# · # · # (Zeitenwende) · -# oder # v. Chr. · -# — eingeben und Enter drücken"
+Örnek: # · #-#-# · # · # Mayıs # · Mayıs # — yazıp Enter'a basın	arayuz	anlam	orta	"Mai" girişte tanınmıyor (yalnız Türkçe ay adı): "Beispiel: # · #-#-# · # · #.#.# — eingeben und die Eingabetaste drücken"
+aiz	devlet	ad	dusuk	"Emirat der Āl ʿĀʾiḍ (Abha / Asir)"
+badami-calukya	devlet	dil	dusuk	"(Frühe) Chalukya von Badami"
+cemisgezek-beyligi	devlet	ad	dusuk	"Beylik Çemişgezek (Melkişî)"
+# denetlenen=1000 hatali=12 dogrulanamadi=0
