@@ -12,6 +12,7 @@ import json
 import math
 import os
 import re
+import subprocess
 import sys
 from datetime import date, timedelta
 
@@ -129,6 +130,63 @@ E = {
 }
 
 
+# v2: kimlik "m-..." tasiyan HER nesne (butun data/*.js; paket_* uretilmis kopya, atlanir).
+# Kunyeye gomulu maddede sahip = kunye id'si.
+NODE_TOPLA = r"""
+const fs=require("fs"),path=require("path"),vm=require("vm");
+const dir=process.argv[1], out=[], hata=[];
+for(const f of fs.readdirSync(dir).sort()){
+  if(!f.endsWith(".js")||f.startsWith("paket_")) continue;
+  const m=fs.readFileSync(path.join(dir,f),"utf8");
+  if(!/kimlik["']?\s*:\s*["']m-/.test(m)) continue;
+  const W={console:{log(){},warn(){},error(){}}}; W.window=W; vm.createContext(W);
+  try{vm.runInContext(m,W,{filename:f});}catch(e){hata.push(f+": "+e.message);continue;}
+  const gor=new Set();
+  const gez=(v,ad,sahip)=>{
+    if(!v||typeof v!=="object"||gor.has(v)) return; gor.add(v);
+    if(typeof v.kimlik==="string"&&v.kimlik.startsWith("m-"))
+      out.push({dosya:"data/"+f,ad,sahip,o:v});
+    if(Array.isArray(v)) v.forEach(x=>gez(x,ad,sahip));
+    else for(const k of Object.keys(v))
+      gez(v[k],ad,(ad==="DEVLETLER"&&k==="kronoloji")?v.id:sahip);
+  };
+  for(const k of Object.keys(W)) if(k!=="window"&&k!=="console") gez(W[k],k,null);
+}
+process.stdout.write(JSON.stringify({out,hata}));
+"""
+
+
+def madde_topla():
+    r = subprocess.run(["node", "-e", NODE_TOPLA, os.path.join(KOK, "data")],
+                       capture_output=True, encoding="utf-8", check=True)
+    j = json.loads(r.stdout)
+    if j["hata"]:
+        sys.exit("madde dosyasi okunamadi: %s" % j["hata"])
+    l, gorulen, atlanan = [], set(), 0
+    for x in j["out"]:
+        o = x["o"]
+        if o["kimlik"] in gorulen:
+            continue
+        try:
+            g = D.gun_no(D.pad(str(o["t"])))
+        except (ValueError, KeyError, TypeError):
+            atlanan += 1
+            continue
+        gorulen.add(o["kimlik"])
+        taraf = set()
+        for v in (o.get("taraflar"), o.get("devletler"), o.get("devlet"), x["sahip"]):
+            taraf.update(v if isinstance(v, list) else [v] if v else [])
+        l.append(dict(g=g, t=o["t"], kimlik=o["kimlik"], yer=o.get("yer_id") or "",
+                      taraf={i for i in taraf if isinstance(i, str)},
+                      metin=D._2s_norm("%s %s" % (o.get("b") or "", o.get("yer") or "")) + " ",
+                      toprak=bool(o.get("toprak")) or str(o.get("tur") or "").startswith("toprak")
+                      or o.get("tur") == "antlasma",
+                      b=o.get("b") or "", dosya="%s:%s" % (x["dosya"], x["ad"])
+                      + (":%s" % x["sahip"] if x["sahip"] else "")))
+    print("madde_topla", len(l), "tarihi okunamayan", atlanan)
+    return l
+
+
 def gn(d):
     return D.gun_no(d.isoformat())
 
@@ -220,6 +278,8 @@ def main():
                           yer=o.get("yer_id") or "", taraf=set(o.get("taraflar") or []),
                           metin=D._2s_norm((o.get("b") or "") + " " + (o.get("yer") or "")) + " ",
                           toprak=bool(o.get("toprak")), b=o.get("b") or ""))
+
+    tum = madde_topla()
 
     def var(g, gun):
         return next((r for r in R.get(g, []) if r["f"] <= gun <= r["t"]), None)
@@ -417,6 +477,54 @@ def main():
         else:
             hukum = "UYUMLU"
 
+        # --- v2: butun madde kaynaklari; +-30 gun + ilgili devlet/yer adi ---
+        adlar_rx = [re.compile(r"\b%s" % re.escape(D._2s_norm(a.split(" (")[0])))
+                    for a in deg_ad if len(a.split(" (")[0]) >= 4]
+
+        def puan2(m):
+            yer = m["yer"] in deg_ad or any(x.search(m["metin"]) for x in adlar_rx)
+            s = bool(m["taraf"] & ids_s) or bool(rx_s and re.search(r"\b(?:%s)" % rx_s, m["metin"]))
+            p = bool(m["taraf"] & ids_p) or any(re.search(r"\b(?:%s)" % x, m["metin"]) for x in rx_p)
+            return s, p, yer
+
+        yakinlar = []
+        for m in tum:
+            if abs(m["g"] - G) <= 30:
+                s, p, yer = puan2(m)
+                # karsi taraf tek basina yalniz ayni gunun toprak/antlasma maddesinde yeter
+                if s or yer or (p and m["g"] == G and m["toprak"]):
+                    anahtar2 = (abs(m["g"] - G) > 3, -(s + p + yer), not m["toprak"],
+                                abs(m["g"] - G), m["kimlik"])
+                    yakinlar.append((anahtar2, m, s, p, yer))
+        en2, sinyal = None, ""
+        if yakinlar:
+            _, en2, s2, p2, y2 = min(yakinlar, key=lambda x: x[0])
+            sinyal = "+".join(n for n, v in (("devlet", s2), ("taraf", p2), ("yer", y2)) if v)
+        else:
+            uzak = []
+            for m in tum:
+                if abs(m["g"] - G) <= 730:
+                    s, p, yer = puan2(m)
+                    if s and (p or yer or (tip != "sinir" and m["toprak"])):
+                        uzak.append(m)
+            if uzak:
+                en2 = min(uzak, key=lambda m: (not m["toprak"], abs(m["g"] - G), m["kimlik"]))
+                sinyal = "uzak"
+
+        if tip == "baskent" or hukum in ("ESLEME-BELIRSIZ", "DEVLET-YOK"):
+            hukum2 = hukum
+        elif en2 is None:
+            hukum2 = "MADDE-YOK"
+        elif abs(en2["g"] - G) > 30 or not aktif:
+            hukum2 = "GUN-FARK"
+        elif kir.startswith("HAYIR"):
+            hukum2 = "KIRILMA-YOK"
+        else:
+            hukum2 = "UYUMLU"
+
+        # o gune +-3 gundeki butun ilgili maddeler (elle secim icin)
+        aynigun = sorted(x[1]["kimlik"] for x in yakinlar if not x[0][0])
+
         turk = 640 in ([g] + ortaklar)
         disi = [h for h in ortaklar if not bolgede(h)]
         satir.append(dict(
@@ -432,7 +540,25 @@ def main():
             cogunluk="%s %.2f (aday payi %.2f, n=%d)" % (cogunluk, pay, aday_pay, top),
             yerlesim_ornek=", ".join(sorted(deg_ad or yer_ad)[:6]),
             madde_baslik=(en["b"] if en else "")[:90],
-            inceleme_notu=aciklama))
+            inceleme_notu=aciklama,
+            gunfark_sinif="", gunfark_not="",
+            hukum_v2=hukum2, madde_id_v2=en2["kimlik"] if en2 else "-",
+            madde_gun_v2=en2["t"] if en2 else "-",
+            gun_fark_v2=str(en2["g"] - G) if en2 else "-",
+            madde_kaynak_dosya=en2["dosya"] if en2 else "-",
+            sinyal_v2=sinyal or "-",
+            madde_baslik_v2=(en2["b"] if en2 else "")[:90],
+            aday_ayni_gun_v2=" ".join(aynigun) or "-"))
+
+    # elle yazilan gunfark_* sutunlari yeniden kosuda korunur
+    eski_yol = os.path.join(BURA, "KASA-olaylar.tsv")
+    if os.path.exists(eski_yol):
+        with open(eski_yol, encoding="utf-8") as f:
+            bas = f.readline().rstrip("\n").split("\t")
+            eski = {x[0]: dict(zip(bas, x)) for x in (l.rstrip("\n").split("\t") for l in f)}
+        for s in satir:
+            for k in ("gunfark_sinif", "gunfark_not"):
+                s[k] = eski.get(s["cs_olay"], {}).get(k, "")
 
     kol = list(satir[0])
     with open(os.path.join(BURA, "KASA-olaylar.tsv"), "w", encoding="utf-8", newline="\n") as f:
@@ -444,9 +570,15 @@ def main():
         for k in sorted(esleme):
             f.write("\t".join(str(x) for x in esleme[k]) + "\n")
     kunyesiz = collections.Counter(s for l in donem for _, _, s in l if s and s not in K)
+    print("v2", collections.Counter(s["hukum_v2"] for s in satir), "madde_v2", len(tum))
+    print("gecis", sorted(collections.Counter("%s>%s" % (s["hukum"], s["hukum_v2"]) for s in satir).items()))
+    print("sinama kalan", sina(satir))
     print("kunyesiz s: kimlikleri", kunyesiz.most_common(10))
     json.dump(dict(olay=len(satir), hukum=collections.Counter(s["hukum"] for s in satir),
                    tip=collections.Counter(s["cs_olay"].rsplit("-", 1)[1] for s in satir),
+                   hukum_v2=collections.Counter(s["hukum_v2"] for s in satir),
+                   gecis=collections.Counter("%s>%s" % (s["hukum"], s["hukum_v2"]) for s in satir),
+                   madde_v2=len(tum),
                    sinir_ortak=sum(1 for s in satir if s["sinir_ortak"]),
                    kunyesiz=kunyesiz), open(os.path.join(BURA, "KASA-sayim.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
@@ -454,6 +586,22 @@ def main():
     for alanad in ("hukum",):
         print(collections.Counter(s[alanad] for s in satir))
     print(collections.Counter(s["cs_olay"].rsplit("-", 1)[1] for s in satir))
+
+
+# v2 sinamasi: onceki elle bulunan maddeler betikte de cikmali
+SINAMA = {"m-017310": "1918-05-07", "m-017013": "1914-11-05",
+          "m-029740": "1944-06-17", "m-029931": "1947-02-10"}
+
+
+def sina(satir):
+    kaldi = 0
+    for kimlik, gun in SINAMA.items():
+        l = [s for s in satir if s["gun"] == gun]
+        sec = [s["cs_olay"] for s in l if s["madde_id_v2"] == kimlik]
+        adayda = [s["cs_olay"] for s in l if kimlik in s["aday_ayni_gun_v2"].split()]
+        print("SINAMA", kimlik, "secildi:", sec, "aday:", adayda, "satir:", len(l))
+        kaldi += not sec
+    return kaldi
 
 
 if __name__ == "__main__":

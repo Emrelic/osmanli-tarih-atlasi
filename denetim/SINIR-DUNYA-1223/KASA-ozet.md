@@ -106,3 +106,28 @@ alanindaki kayda dayanir; o kaynaklar bu turda yeniden okunmadi. Agir 5 oneri: `
   Izlanda 1944 (m-029740), Paris 1947 (m-029931) VAR. Kalan MADDE-YOK satirlari bu gozle yeniden taranmadi.
 - Madde 1: 8.019 km2'lik CShapes satiri Bratislava koprubasi degil, guney Slovakya'nin tamami (atlas fiili
   04.04.1945'te cevirmis). Koprubasinin uc koyu CShapes esiginin (10.000 km2) altinda, ayri bir kucuk konu.
+
+## v2 tarama (23 Aralik 2026): butun madde kaynaklari
+
+`KASA-cshapes.py` artik kimligi "m-" ile baslayan her nesneyi tarar (butun `data/*.js`, `paket_*` haric; devletler.js
+kunye kronolojisi dahil): 34480 madde (eski tarama 8229). Eski sutunlar degismedi; yeni sutunlar: `hukum_v2`,
+`madde_id_v2`, `madde_gun_v2`, `gun_fark_v2`, `madde_kaynak_dosya`, `sinyal_v2`, `madde_baslik_v2`,
+`aday_ayni_gun_v2`. v2 olcutu: +-30 gun + satirin devleti ya da degisen yer adi (karsi taraf tek basina yalniz
+ayni gunun toprak/antlasma maddesinde). +-30 gunde yoksa 730 gun icinde guclu aday (`sinyal_v2` = uzak).
+
+| Hukum | eski | v2 |
+|---|---|---|
+| UYUMLU | 82 | 89 |
+| GUN-FARK | 29 | 8 |
+| MADDE-YOK | 14 | 1 |
+| KIRILMA-YOK | 13 | 40 |
+| ESLEME-BELIRSIZ | 1 | 1 |
+
+Gecisler: MADDE-YOK > KIRILMA-YOK 10, > GUN-FARK 3, > UYUMLU 1. GUN-FARK > KIRILMA-YOK 17, > UYUMLU 6,
+> MADDE-YOK 1, ayni 5. KIRILMA-YOK 13 ayni. Kalan tek v2 MADDE-YOK: 341-1913-08-10 (Karadag, Bukres).
+Sinama (m-017310, m-017013, m-029740, m-029931): dordu de secildi.
+
+Sinir: eslesme otomatiktir, basliklar tek tek dogrulanmadi. `sinyal_v2` yalniz "devlet" olan satirlar zayiftir
+(ornek: 344-1992-04-27 Herzeg-Bosna maddesi, 640-1913-01-01 Harar temsilciligi maddesi); hukum
+`madde_baslik_v2` ve `aday_ayni_gun_v2` ile sinanmali. v2'deki KIRILMA-YOK artisi, ilan/antlasma maddesi
+bulunup o gunlerde alanda kirilma olmamasindandir (fiili gun konvansiyonu); tek basina hata sayilmaz.
