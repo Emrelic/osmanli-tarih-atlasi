@@ -355,5 +355,245 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kaynak": "Rosemary Stanfield-Johnson, 'Safevi İran'ında Sünnilerin Mücadelesi: Şah I. Tahmasb Döneminde Sünni Karşıtı Faaliyetler', çev. F. Mazlumi, GTTAD (2024), 549-556, doi:10.53718/gttad.1565595",
   "ic_not": "Şerîfî'nin metni Stanfield-Johnson'ın aktarımıdır (makale çeviridir); özgün yazma okunmadı.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sargon-akad",
+  "baslik": "Akadlı Sargon kimdir?",
+  "olay": [
+   "-2299-01-01|Sargon, Uruk kralı Lugalzagesi'yi yenip Sümer'in şehir devletlerini Akad'a bağladı"
+  ],
+  "kisa": "Akad Devleti'nin kurucusu; Sümer şehir devletlerini tek yönetim altında toplayan hükümdar.",
+  "metin": "Akad Devleti'nin kurucusu Sargon, kaynaklarda 'meşru, gerçek kral' anlamındaki Şarru-kīn adıyla anılır; asıl adı bilinmiyor. Sonraki yazılı anlatılara göre Kiş kralı Ur-Zababa'nın sarayında hizmet etti, vezirliğe yükseldi ve bir saray ayaklanmasıyla tahtı ele geçirdi. Kiş yakınlarında Agade şehrini kurup başkent yaptı. Uzun seferler için düzenli bir ordu oluşturdu; hâkimiyetini batıda Akdeniz'e, güneyde Basra Körfezi'ne kadar genişletti. Saltanatının sonlarında isyanlarla uğraştığı anlaşılıyor. Kendi döneminden kalan yazıt çok azdır; günümüze ulaşanların büyük bölümü yüzyıllar sonra Eski Babil kâtiplerinin yaptığı kopyalardır. Bu yüzden hayatının ayrıntıları temkinle okunmalıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Osman Emir, 'Kral Mitolojilerinde Evrensel Kahraman Tipolojisine Bir Örnek: Akad Kralı Sargon', Trabzon İlahiyat Dergisi 7/2 (2020), 119-140, doi:10.33718/tid.814255",
+  "ic_not": "Makalenin giriş, kaynaklar, efsane ve sonuç bölümleri okundu. Makaledeki saltanat yılları (MÖ 2234-2279?) tutarsız olduğu için yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sargon-akad",
+  "baslik": "Sargon nasıl hatırlandı?",
+  "olay": [
+   "-2299-01-01|Sargon, Uruk kralı Lugalzagesi'yi yenip Sümer'in şehir devletlerini Akad'a bağladı"
+  ],
+  "kisa": "Sepetle ırmağa bırakılan kral efsanesi; en eski kopyası kendisinden çok sonraya ait.",
+  "metin": "Sonraki kuşaklar Sargon'u bir efsane kahramanı olarak hatırladı. 'Doğum efsanesi'nde kral kendi ağzından, rahibe annesinin onu gizlice doğurup zift sürülü bir sepetle ırmağa bıraktığını, bahçıvan Akki'nin büyüttüğünü ve tanrıça İştar'ın sevgisiyle kral olduğunu anlatır. Ancak metnin eldeki en eski kopyaları Yeni Asur dönemindendir; daha eski bir Sümerce metin ise efsanenin aksine Sargon'un babasının adını verir. Osman Emir anlatının büyük ölçüde kurgu olduğunu, büyük kısmının Asur kralı II. Sargon zamanında meşruiyet amacıyla derlenmiş olabileceğini söyler. Başka bir gelenek ise onu gözden düşmüş gösterir: Akad önünde Babil adlı yeni bir şehir kurduğu için tanrı Enlil'in gazabına uğramış, halkı ayaklanmış, kendisi uykusuzluğa yakalanmıştır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Osman Emir, 'Kral Mitolojilerinde Evrensel Kahraman Tipolojisine Bir Örnek: Akad Kralı Sargon', Trabzon İlahiyat Dergisi 7/2 (2020), 119-140, doi:10.33718/tid.814255",
+  "ic_not": "Efsane metni Westenholz neşrinden makalenin Türkçe aktarımıyla; gözden düşme metni Van de Mieroop aktarımıyla. Birincil metinler okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-sapur-1",
+  "baslik": "I. Şâpûr kimdir?",
+  "olay": [
+   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı",
+   "0272-01-01|I. Şâpûr öldü"
+  ],
+  "kisa": "Sâsânî devletinin ikinci hükümdarı; Roma imparatoru Valerianus'u esir alan şah.",
+  "metin": "I. Şâpûr, Sâsânî devletinin kurucusu I. Erdeşîr'in oğlu ve halefidir; 240'larda başlayan saltanatı 272'ye kadar sürdü. Babasının Roma ile giriştiği mücadeleyi sürdürdü. 244'te Misik'te imparator III. Gordianus'un ordusunu yendi; ardından imparator Philippus ile Roma aleyhine bir barış yaptı. 252'de Ermenistan'ı kendi denetimine aldı, Barbalissos'ta büyük bir Roma ordusunu bozdu ve Suriye'nin birçok şehrini ele geçirdi. En büyük başarısı, 260 dolayında Edessa yakınında imparator Valerianus'u komutanlarıyla birlikte esir almasıydı. Ardından Kilikya ve Kapadokya'ya ilerledi; sonunda Palmyra hükümdarı Odaenathus'a yenilerek geri çekildi. Fars'ta kendi adını taşıyan Bişapur şehrini kurdu.",
+  "kesinlik": "kesin",
+  "kaynak": "Emine Bilgiç, 'M.S. III. Yüzyıl Roma-Sasani İhtilaflarına İlişkin Bir Değerlendirme: Pers Kralı I. Şapur'un Roma İmparatoru Valerianus'u Esir Alması', Mediterranean Journal of Humanities II/2 (2012), 25-34",
+  "ic_not": "Makale tümüyle okundu (bazı sayfalar atlanarak). Atlas maddesi 242'de tek başına hükümdarlık der; makale 240/241 verir, metinde '240'lar' yazıldı. Makaledeki 'Firuzabad'daki Nakş-i Rüstem' ifadesi hatalı olduğu için alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-sapur-1",
+  "baslik": "I. Şâpûr nasıl hatırlandı?",
+  "olay": [
+   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı",
+   "0272-01-01|I. Şâpûr öldü"
+  ],
+  "kisa": "Kendi anıtlarında muzaffer kral; Romalı ve Hristiyan yazarlarda hile ve ilahi ceza anlatıları.",
+  "metin": "Şâpûr zaferlerini kendisi kayda geçirdi: Nakş-i Rüstem'deki Kâbe-i Zerdüşt anıtına üç dilli bir yazıt yazdırdı; Fars'taki kaya kabartmalarında Roma imparatorlarını yenilmiş gösterdi. Batılı kaynakların çoğu ise esir alma olayını ya geçiştirir ya da hileye bağlar: Valerianus'un görüşmeye çağrılıp yakalandığı ya da kendi askerlerinden korkup teslim olduğu anlatılır. Doğulu kaynaklar imparatorun komutanlarıyla birlikte esir alındığını kaydeder. Bazı Hristiyan yazarlar esareti, Valerianus'un Hristiyanlara yaptığı kovuşturmanın ilahi cezası saydı. Lactantius imparatorun ölümünden sonra derisinin yüzülüp Pers tapınağına asıldığını yazar; Emine Bilgiç'in belirttiği gibi, imparatorun nasıl öldüğü hakkında kesin bilgi yoktur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Emine Bilgiç, 'M.S. III. Yüzyıl Roma-Sasani İhtilaflarına İlişkin Bir Değerlendirme: Pers Kralı I. Şapur'un Roma İmparatoru Valerianus'u Esir Alması', Mediterranean Journal of Humanities II/2 (2012), 25-34",
+  "ic_not": "Antik yazarlar makalenin aktarımıyla; birincil metinler okunmadı. Makalenin sonuç bölümü deri yüzme anlatısını olgu gibi tekrar ediyor; gövdedeki 'kesin bilgi yoktur' ifadesi esas alındı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-thutmose-3",
+  "baslik": "III. Thutmose kimdir?",
+  "olay": [
+   "-1456-01-01|III. Thutmose Megiddo'da Kadeş önderliğindeki Kenan koalisyonunu yendi; Kenan-Suriye Mısır hâkimiyetine girdi",
+   "-1446-01-01|III. Thutmose Fırat'ı geçip Mitanni topraklarına girdi; Naharin'de sınır steli dikti"
+  ],
+  "kisa": "Çocukken tahta çıkan, üvey annesi Hatşepsut'un gölgesinden sonra seferleriyle tanınan firavun.",
+  "metin": "III. Thutmose, II. Thutmose'un İsis adlı eşinden doğan oğluydu ve babası ölünce küçük yaşta tahta çıktı. Üvey annesi Hatşepsut önce naip olarak yönetimi devraldı, sonra kendisi taç giyip yirmi yıl kadar Mısır'ı yönetti. Yaklaşık MÖ 1458'den sonra III. Thutmose tek başına hükümdar oldu. Kısa süre içinde büyük askerî seferlere girişti: Suriye-Filistin şehirlerini birbiri ardınca boyun eğdirdi, Fırat kıyılarına kadar ilerleyip Mitanni'yi yendi. Ticaret seferleri de düzenledi. Bu dönemde Mısır, Yakın Doğu'nun en güçlü ve saygın devletlerinden biri durumuna geldi.",
+  "kesinlik": "kesin",
+  "kaynak": "Cemal Yılmaz, 'Hatşepsut: Naibelikten Firavunluğa Yürüyen Bir Kraliçe', OANNES 2/2 (2020), 277-300",
+  "ic_not": "Kaynak Hatşepsut üzerine; III. Thutmose'a ilişkin bölümler okundu. Kronoloji konvansiyonları kaynaklarda farklıdır (Shaw 1479-1425); metinde yalnız kaynağın 'yaklaşık 1458' geçişi verildi. Megiddo adı okunan bölümlerde geçmediği için metne alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-thutmose-3",
+  "baslik": "III. Thutmose nasıl hatırlandı?",
+  "olay": [
+   "-1456-01-01|III. Thutmose Megiddo'da Kadeş önderliğindeki Kenan koalisyonunu yendi; Kenan-Suriye Mısır hâkimiyetine girdi",
+   "-1446-01-01|III. Thutmose Fırat'ı geçip Mitanni topraklarına girdi; Naharin'de sınır steli dikti"
+  ],
+  "kisa": "Fatih firavun mu, üvey annesinden öç alan oğul mu: Hatşepsut'un silinmesi tartışması.",
+  "metin": "III. Thutmose'un hatırasında iki yüz iç içedir: Mısır'ı imparatorluk hâline getiren fatih ve üvey annesi Hatşepsut'un izlerini sildiren hükümdar. Tek başına kaldıktan sonra kraliçenin adı ve tasvirleri, özellikle firavunluğunu gösteren kayıtlar, sistemli biçimde yok edildi; sonraki kral listelerinde adı yer almadı. Tarihçiler bunu çoğunlukla Hatşepsut'un onu geri plana itmesine bağlar. Cemal Yılmaz da tahribatı bir kinin dışa vurumu ve krallık imajını yeniden erkek hükümdarda toplama çabası olarak yorumlar. Bazı tarihçiler uzak seferlerini bile gölgede bırakılmış bir adamın serbest kalışıyla açıklamıştır; Yılmaz bunu kesin yargı sayılamayacak kadar cesur, yine de bir ölçüde haklı bulur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Cemal Yılmaz, 'Hatşepsut: Naibelikten Firavunluğa Yürüyen Bir Kraliçe', OANNES 2/2 (2020), 277-300",
+  "ic_not": "Sonuç ve Hatşepsut sonrası bölümleri okundu. 'Fatih' değerlendirmesi makalenin imparatorluk ifadesine dayanır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-kyros-2",
+  "baslik": "II. Kyros kimdir?",
+  "olay": [
+   "-0549-01-01|Kyros, Medya kralı Astyages'i yendi",
+   "-0529-01-01|Kyros öldü; oğlu Kambyses tahta çıktı"
+  ],
+  "kisa": "Med egemenliğine son verip Pers İmparatorluğu'nu kuran hükümdar.",
+  "metin": "II. Kyros (saltanatı yaklaşık MÖ 559-530), Anşan kralıyken Med kralı Astyages'e karşı savaşı kazanarak Pers İmparatorluğu'nun temelini attı. Babil kaynaklarından Nabonidus Kroniği'ne göre Astyages büyük bir orduyla Kyros'un üzerine yürüdü, fakat askerleri ayaklanıp onu esir alarak Kyros'a teslim etti. Kyros Med başkenti Ekbatana'ya girdi, altın, gümüş ve öteki serveti Anşan'a götürdü; ardından eski Elam başkenti Susa'yı da aldı. Eray Karaketir bu sonuçta Med ileri gelenlerinin desteğini, Pers halkının bağlılığını ve Kyros'un askerî yeteneğini etkili sayar. Medler imparatorlukta Perslerden sonra önde gelen halk olarak kaldı.",
+  "kesinlik": "kesin",
+  "kaynak": "Eray Karaketir, 'Çivi Yazılı Belgeler ve Antik Kaynaklar Işığında Pers İmparatorluğu'nun Kuruluşu', Bartın Üniversitesi Edebiyat Fakültesi Dergisi 1/2 (2016), 133-156",
+  "ic_not": "Makalenin giriş, Nabonidus Kroniği ve sonuç bölümleri okundu. Babil ve Lidya fetihleri okunan bölümde işlenmediği için metne alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-kyros-2",
+  "baslik": "II. Kyros nasıl hatırlandı?",
+  "olay": [
+   "-0549-01-01|Kyros, Medya kralı Astyages'i yendi",
+   "-0529-01-01|Kyros öldü; oğlu Kambyses tahta çıktı"
+  ],
+  "kisa": "Ksenophon'un tanrısal erdemli kralı ile Herodotos'un tiranlaşan fanisi.",
+  "metin": "Yunan yazarları Kyros'u birbirinden farklı resmetti. Ksenophon, 'Kyros'un Eğitimi'nde onu gücünü tanrılardan alan, insanları gönüllü olarak yönetebilen örnek bir hükümdar, neredeyse bir tanrı-kral olarak sunar. Esra Yalazı'ya göre bu Kyros, tarihsel gerçeklikten bağımsız kurulmuş bir örnek figürdür; Ksenophon onu yönetim üzerine düşüncelerini anlatmak için yeniden inşa etmiştir. Herodotos'un Kyros'u ise doğuştan kral özellikleri taşır, fakat kendini tanrıya yakın görmeye başlayan bir ölümlüdür; zamanla Med kültürünü benimseyip tiranlaşır. Yalazı, Ksenophon'un kurguladığı imgenin Büyük İskender ve Roma hükümdarları için bir meşruiyet örneği olarak yaşamayı sürdürdüğünü ileri sürer.",
+  "kesinlik": "tartismali",
+  "kaynak": "Esra Yalazı, 'Ksenophon'un Kyros'un Eğitimi Eserinde Tanrı-Kral Paradigması', Archivum Anatolicum 14/1 (2020), 131-159",
+  "ic_not": "Özet, giriş, Herodotos karşılaştırması ve sonuç okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-muaviye-1",
+  "baslik": "Muâviye kimdir?",
+  "olay": [
+   "0661-07-29|Hz. Hasan hilâfeti Muâviye'ye bıraktı; Râşid halifeler dönemi sona erdi",
+   "0680-04-07|Muâviye öldü; Yezîd Dımaşk'ta halife olarak biat aldı"
+  ],
+  "kisa": "Emevî hilâfetinin ilk halifesi; Hz. Ali ile savaşmış, oğlunu veliaht yapmıştı.",
+  "metin": "Muâviye b. Ebî Süfyân, İslam öncesi Mekke'nin önderlerinden Ebû Süfyân'ın oğludur. İlk iç savaşta Hz. Ali'ye karşı çıktı ve 657'de Sıffîn'de onunla savaştı. Ali'nin öldürülmesinden sonra Hz. Hasan, ordusundaki sorunları bildiği için hilâfeti ona devretti; Muâviye'nin halife olduğu 661 yılı 'cemaat yılı' diye adlandırıldı. Hayattayken oğlu Yezîd'i veliaht tayin etmesi, hilâfetinin en çok tartışılan adımlarından biri oldu. 680'de öldü. Kaynaklar onu aynı zamanda hilm (yumuşak huyluluk), cömertlik ve siyasi deha ile de anar. Adı, İslam düşünce tarihinde üzerinde en çok tartışılan isimlerdendir.",
+  "kesinlik": "kesin",
+  "kaynak": "Muhyettin İğde, 'Bir Şahıs İki Portre: Mutezile ve Hanbelilere Göre Muâviye b. Ebî Süfyân', Gaziantep University Journal of Social Sciences 22/2 (2023), 393-413",
+  "ic_not": "Makalenin giriş, Hanbeli/Mutezile ve sonuç bölümlerinden parçalar okundu; biyografi ayrıntıları sınırlı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-muaviye-1",
+  "baslik": "Muâviye nasıl hatırlandı?",
+  "olay": [
+   "0661-07-29|Hz. Hasan hilâfeti Muâviye'ye bıraktı; Râşid halifeler dönemi sona erdi",
+   "0680-04-07|Muâviye öldü; Yezîd Dımaşk'ta halife olarak biat aldı"
+  ],
+  "kisa": "Bir yanda cennetle müjdelenen vahiy kâtibi, öbür yanda gaspçı: iki ayrı portre.",
+  "metin": "Muâviye için aynı kaynaklardan birbirine neredeyse tamamen zıt portreler çıkarıldı. Ehl-i Hadis ve Hanbelî yazarlar onu Peygamber'in akrabası, vahiy kâtibi, hilim sahibi ve cömert bir yönetici olarak yüceltti; hatta onu cennetle müjdeleyen rivayetler aktardı. Mutezile yazarları, Haricîler ve Şiîler ise sert biçimde eleştirdi: Câhiz taraftarlarının saydığı erdemleri sorguladı, kimileri onu hilâfeti zorbalıkla ele geçirmiş saydı ve 'cemaat yılı' adlandırmasını reddetti. Muhyettin İğde, iki tarafın portresinin de kendi sosyal ve siyasi şartlarından etkilendiğini; Muâviye örneğinin ideolojik tarih yazımını gösterdiğini savunur.",
+  "kesinlik": "tartismali",
+  "kaynak": "Muhyettin İğde, 'Bir Şahıs İki Portre: Mutezile ve Hanbelilere Göre Muâviye b. Ebî Süfyân', Gaziantep University Journal of Social Sciences 22/2 (2023), 393-413",
+  "ic_not": "Rivayetler ve mezhep görüşleri İğde'nin aktarımıyladır; birincil kaynaklar okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-abdulmelik",
+  "baslik": "Abdülmelik b. Mervân kimdir?",
+  "olay": [
+   "0685-04-11|Mervân öldü; oğlu Abdülmelik Dımaşk'ta halife oldu",
+   "0695-04-21|Abdülmelik Dımaşk'ta ilk İslâm dinarını bastırdı",
+   "0705-10-08|Abdülmelik vefat etti; I. Velîd halife oldu"
+  ],
+  "kisa": "İç savaşı bitirip devleti merkezîleştiren ve ilk İslâm dinarını bastıran Emevî halifesi.",
+  "metin": "Abdülmelik b. Mervân, babası Mervân'ın ölümüyle 685'te Emevî halifesi oldu ve 705'e kadar yönetti. İktidara geldiğinde iç savaş sürüyordu; rakip halife Abdullah b. Zübeyr'in 692'de öldürülmesiyle Hicaz ve Irak'ı da kapsayan siyasi birlik yeniden kuruldu. Merkezî yönetimi güçlendiren reformlar yaptı: vergileri yeniden düzenledi, Kubbetü's-Sahra gibi anıtsal yapılar diktirdi. En bilinen icraatı para reformudur. Bizans örneğine göre basılan sikkeleri aşama aşama değiştirdi; sonunda resimsiz, yalnız yazı taşıyan dinar ve dirhemler bastırdı. Bu, İslam dünyasının para konusunda Bizans'a bağımlılığını sona erdirdi.",
+  "kesinlik": "kesin",
+  "kaynak": "Fatih Erkoçoğlu, 'Abdülmelik b. Mervân'ın Para Reformu', İSTEM 8 (2006), 171-186",
+  "ic_not": "Özet, giriş, neden ve sonuç bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-abdulmelik",
+  "baslik": "Abdülmelik nasıl değerlendirildi?",
+  "olay": [
+   "0685-04-11|Mervân öldü; oğlu Abdülmelik Dımaşk'ta halife oldu",
+   "0695-04-21|Abdülmelik Dımaşk'ta ilk İslâm dinarını bastırdı",
+   "0705-10-08|Abdülmelik vefat etti; I. Velîd halife oldu"
+  ],
+  "kisa": "Parasıyla propaganda yapan, devleti imparatorluğa dönüştüren halife.",
+  "metin": "Tarihçi Fatih Erkoçoğlu, Abdülmelik'i Emevîlerin en büyük idarecilerinden biri sayar ve yaptığı reformlarla devletin bir imparatorluğa dönüşmesinde büyük rol oynadığını belirtir. Bu değerlendirmenin merkezinde para vardır: yeni sikkeler yalnız iktisadi bir araç değildi, halifenin iç ve dış düşmanlarına karşı dinî ve siyasi propaganda aracıydı. İlk yeni dinarlarda halifenin elinde kılıçla ayakta tasviri bulunurken, sonunda resim tamamen kaldırılıp tevhid ve risalet cümleleri basıldı. Erkoçoğlu bu adımı Bizans'ın para tekeline meydan okuma ve parasal birliği kurma olarak yorumlar.",
+  "kesinlik": "kesin",
+  "kaynak": "Fatih Erkoçoğlu, 'Abdülmelik b. Mervân'ın Para Reformu', İSTEM 8 (2006), 171-186",
+  "ic_not": "Yorum tek modern tarihçiye aittir; kartta adıyla verildi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mansur-abbasi",
+  "baslik": "Halife Mansûr kimdir?",
+  "olay": [
+   "0754-06-09|Ebü'l-Abbas es-Seffâh öldü; kardeşi Mansûr halife oldu",
+   "0762-01-01|Halife Mansûr Bağdat'ın (Medînetüsselâm) inşasına başladı"
+  ],
+  "kisa": "Abbâsî devletinin kurumsal kurucusu sayılan ikinci halife; Bağdat'ı kurdu.",
+  "metin": "Ebû Ca'fer el-Mansûr, Abbâsîlerin ikinci halifesidir ve 754'ten 775'e kadar yönetti; kurumsal anlamda devletin gerçek kurucusu kabul edilir. Yeni bir başkent için Dicle ile Fırat hattında yer arattı, raporlar hazırlattı ve seçime bizzat katıldı. Dicle'nin batı kıyısında, iç içe iki daire biçiminde surları olduğu için 'yuvarlak şehir' denen Bağdat'ı 762-766 arasında kurdu; merkezde saray ve cami yer alıyordu. İnşaat, 762'de Medine'de Muhammed b. Abdullah'ın, ardından Basra'da kardeşi İbrâhim'in isyanıyla aylarca durdu; isyan bastırıldıktan sonra 763'te yeniden başladı.",
+  "kesinlik": "kesin",
+  "kaynak": "Abdulhamit Dündar, 'Bir Mezopotamya Şehri Olarak Bağdat: Dairevi Şehrin Kuruluşu ve Mimari Özellikleri', İslam Araştırmaları Dergisi 46 (2021), 1-58, doi:10.26570/isad.815760",
+  "ic_not": "Özet, giriş, kuruluş ve sonuç bölümlerinden parçalar okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mansur-abbasi",
+  "baslik": "Halife Mansûr nasıl hatırlandı?",
+  "olay": [
+   "0754-06-09|Ebü'l-Abbas es-Seffâh öldü; kardeşi Mansûr halife oldu",
+   "0762-01-01|Halife Mansûr Bağdat'ın (Medînetüsselâm) inşasına başladı"
+  ],
+  "kisa": "Şehrini kuracağı rahiplerin kehanetinde önceden bilinen hükümdar rivayetleri.",
+  "metin": "Bağdat'ın kuruluşu, sonraki anlatılarda Mansûr'u kaderi önceden yazılmış bir kurucu gibi gösteren rivayetlerle çevrildi. Taberî'nin aktardığı bir anlatıda bir Hristiyan rahip, kitaplarında 'Miklâs' denen birinin Dicle ile Fırat arasında bir şehir kuracağının, inşaatın isyanlarla kesileceğinin yazılı olduğunu söyler. Bir başkasında halifenin konakladığı manastırdaki rahip, şehri ancak 'Ebü'd-Devânîk' denen hükümdarın kurabileceğini belirtir; Mansûr gülerek o kişinin kendisi olduğunu söyler. Abdulhamit Dündar bu kehanet unsurlarının bir yana bırakılması gerektiğini, kuruluş rivayetlerinin de birbiriyle çeliştiğini ve karşılaştırılarak kullanılmazsa yanıltabileceğini vurgular.",
+  "kesinlik": "tartismali",
+  "kaynak": "Abdulhamit Dündar, 'Bir Mezopotamya Şehri Olarak Bağdat: Dairevi Şehrin Kuruluşu ve Mimari Özellikleri', İslam Araştırmaları Dergisi 46 (2021), 1-58, doi:10.26570/isad.815760",
+  "ic_not": "Taberî metinleri makalenin Türkçe aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-memun",
+  "baslik": "Halife Me'mûn kimdir?",
+  "olay": [
+   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu",
+   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu"
+  ],
+  "kisa": "Beytü'l-Hikme'yi ve çeviri hareketini zirveye taşıyan Abbâsî halifesi.",
+  "metin": "Me'mûn, 813'ten 833'e kadar hüküm süren Abbâsî halifesidir; kardeşi Emîn ile yaşanan iç savaşın ardından tek halife oldu. Dönemi İslam kültür tarihinin en parlak çağlarından sayılır. Babası Hârûnürreşîd zamanında saray yanında kütüphane olarak kurulan Beytü'l-Hikme asıl işlevini onun döneminde kazandı: Yunan, Süryanî, Fars ve Hint mirasından eserler toplandı, felsefe, mantık, matematik, astronomi ve tıp alanında sistemli çeviriler yapıldı; kurumda pek çok bilim adamı çalıştı. Halife huzurunda farklı dinlerden âlimlerle tartışmalar düzenlenirdi. Me'mûn akılcılığı öne çıkaran Mu'tezile'ye yakın durdu.",
+  "kesinlik": "kesin",
+  "kaynak": "Gazi Erdem, 'İslam Kültür Tarihinin İlk İlimler Akademisi: Beytü'l-Hikme', Dini Araştırmalar 16/42 (2013), 57-77",
+  "ic_not": "Özet, giriş, kuruluş, Me'mûn'un katkısı ve sonuç bölümlerinden parçalar okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-memun",
+  "baslik": "Halife Me'mûn nasıl hatırlandı?",
+  "olay": [
+   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu",
+   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu"
+  ],
+  "kisa": "Âlim ve filozof halife; çeviri hareketi için anlatılan Aristo rüyası.",
+  "metin": "Tarihçiler Me'mûn'u âlim, filozof, zeki, ilme değer veren, azimli ve hür fikirli bir halife olarak niteler. Çeviri hareketini açıklamak için kaynaklarda uzun bir hikâye de anlatılır: halife Aristo'yu rüyasında görmüş ve bunun üzerine eserlerini getirtmiştir. Modern tarihçi Ahmed Emin bu hikâyenin kendi içinde çelişkili ve uydurma olduğunu, Me'mûn'un Aristo'yu zaten iyi bildiğini söyler. Gazi Erdem de hareketi tek bir halifenin felsefe merakına bağlamanın doğru olmayacağını, Mu'tezile âlimleri, idareciler ve zenginlerden oluşan geniş bir çevrenin payı bulunduğunu vurgular.",
+  "kesinlik": "tartismali",
+  "kaynak": "Gazi Erdem, 'İslam Kültür Tarihinin İlk İlimler Akademisi: Beytü'l-Hikme', Dini Araştırmalar 16/42 (2013), 57-77",
+  "ic_not": "Ahmed Emin ve klasik tarihçilerin görüşleri Erdem'in aktarımıyladır.",
+  "yayin_adayi": true
  }
 ];
