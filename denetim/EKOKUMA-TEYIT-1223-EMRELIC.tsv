@@ -183,3 +183,33 @@ komsu-viyana-1529-kusatma-neden-kalkti	data/ekokuma_komsu_1215.js	kaldı	zayıf 
 tartisma-behmeni-son-sultan-kelimullah-1528-1537	data/ekokuma_mac1_devlet_1215.js	kaldı	çelişki: kaçış yılı 1527/1528
 tartisma-ravenna-eksarhligi-ilk-eksark-smaragdus-585	data/ekokuma_mac1_devlet_1215.js	kaldı	çelişki: 584/585, ilk eksark unvanı
 tartisma-turges-sulu-suikast-737-738-gibb	data/ekokuma_mac1_devlet_1215.js	kaldı	çelişki: 737/738, atlas günü doğrulanmadı
+tartisma-samani-nasir-ismail-devri-888-892	data/ekokuma_mac2_devlet_a_1215.js	açıldı	tek ciddi kaynak okunmuş: V. V. Barthold, Turkestan Down to the Mongol Invasion (1928), s. 223-224; S. Lane-Poole, The Mohammadan Dynasties (1894)
+tartisma-vandal-kartaca-19-ekim-439-mi-23-ekim-mi	data/ekokuma_mac2_devlet_a_1215.js	kaldı	çelişki: 19/23 Ekim 439
+tartisma-danismendli-gumustegin-oldu-1104-mu-1105-mi	data/ekokuma_mac2_devlet_a_1215.js	açıldı	tek ciddi kaynak okunmuş: S. Lane-Poole, The Mohammadan Dynasties (1894), no. 60A; M. Kesik, Avrasya İncelemeleri Dergisi III/2 (2014), s. 157-181
+tartisma-mervani-kurulus-983-mu-990-mi	data/ekokuma_mac2_devlet_a_1215.js	açıldı	tek ciddi kaynak okunmuş: S. Lane-Poole, The Mohammadan Dynasties (1894), no. 47; A. Yaz, S. Ünalan, e-Şarkiyat 11/3 (2019), s. 1200-1212
+tartisma-bahtiyar-nadiya-bengal-1202-1203	data/ekokuma_mac2_devlet_b_1215.js	kaldı	çelişki: 1202/1204, hakem değeri kartın ana kaynağından ayrı
+tartisma-harsha-tahta-606-mi-612-mi-kannauj	data/ekokuma_mac2_devlet_c_1215.js	kaldı	çelişki: 612 olayının niteliği doğrulanmadı
+tartisma-savoya-sardinya-unvani-1718-1720	data/ekokuma_mac2_devlet_c_1215.js	kaldı	kaynakta olmayan ya da doğrulanmamış iddia: atlas günleri doğrulanamadı
+tartisma-bosna-tvrtko-kotor-koyu-1382-1385-vs-1390	data/ekokuma_mac2_devlet_c_1215.js	açıldı	tek ciddi kaynak okunmuş: T. G. Jackson, Dalmatia, the Quarnero and Istria III (1887), bölüm XXII, s. 8-9
+tartisma-parma-fransiz-ilhaki-1802-vs-1805	data/ekokuma_mac2_devlet_c_1215.js	kaldı	çelişki: atlas maddesinin günü hatalı
+tartisma-atina-nerio-akropolis-2-mayis-1388-gregorovius-1387	data/ekokuma_mac2_devlet_d_1215.js	kaldı	çelişki: 1387/1388
+tartisma-atina-akropolis-teslimi-haziran-1458-gun-kaynakta-yok	data/ekokuma_mac2_devlet_d_1215.js	kaldı	çelişki: atlas günü kaynakta yok, 1458/1460
+tartisma-isvicre-ebedi-ittifak-1291-zschokke-hug-gun-yok	data/ekokuma_mac2_devlet_d_1215.js	kaldı	zayıf kaynak: popüler anlatılar
+tartisma-birlik-guvenlik-senedi-1789-kabul-tarihi	data/ekokuma_mac2_devlet_e_1215.js	kaldı	çelişki: kabul günü
+tartisma-smolensk-1513-1514-moskova-aldi	data/ekokuma_mac2_devlet_e_1215.js	kaldı	zayıf kaynak: popüler anlatı, 1513/1514
+tartisma-kannauj-606-grahavarman-devagupta-sasanka	data/ekokuma_mac2_devlet_e_1215.js	kaldı	çelişki: atlas anlatısı kaynaklarla uyuşmuyor
+tartisma-gahadavala-chandradeva-1090-kannauj-mu-benares-mi	data/ekokuma_mac2_devlet_f_1215.js	kaldı	çelişki: alınan yer Kannauj/Banaras
+tartisma-gahadavala-1193-jayachandra-chandawar-savasta-mi-kacarken-mi	data/ekokuma_mac2_devlet_f_1215.js	kaldı	çelişki: ölüm biçimi
+tartisma-salerno-1076-12-13-sehir-yagma-mi-teslim-mi-kale-1077	data/ekokuma_mac2_devlet_f_1215.js	kaldı	çelişki: yağma mı teslim mi
+tartisma-kartaca-zama-baris-sartlari-polybios-bosworth-smith	data/ekokuma_mac2_devlet_g_1215.js	kaldı	çelişki: şartlar ve yıl
+tartisma-kartaca-himera-selinus-409-hannibal	data/ekokuma_mac2_devlet_g_1215.js	kaldı	çelişki: 409/408 ve atlas adı
+tartisma-kartaca-yeni-kartaca-scipio-209-bahar	data/ekokuma_mac2_devlet_g_1215.js	kaldı	çelişki: atlas yılı 208, kaynak 209
+tartisma-epir-manfred-corfu-avlonya-ceyiz-1259	data/ekokuma_mac2_devlet_g_1215.js	kaldı	çelişki: atlas maddesinin yılı ve şehirleri
+tartisma-epir-nikeforos-ii-1356-geri-donus-1358-olum	data/ekokuma_mac2_devlet_g_1215.js	kaldı	çelişki: ölüm 1358/1359
+tartisma-frigya-kimmer-akini-midas-675	data/ekokuma_mac2_devlet_h_1215.js	kaldı	çelişki: Strabon ile Herodotos, yıl tahmin
+tartisma-frigya-mita-midas-ozdeslik-717	data/ekokuma_mac2_devlet_h_1215.js	kaldı	çelişki: atlas yılı 716/717
+tartisma-rodos-lykia-karia-delos-167-164	data/ekokuma_mac2_devlet_h_1215.js	açıldı	tek ciddi kaynak okunmuş: Polybios, Histories 30.5, 30.22, 31.7 (Shuckburgh çev., 1889)
+tartisma-korint-aratos-akrokorinth-243-242	data/ekokuma_mac2_devlet_h_1215.js	açıldı	tek ciddi kaynak okunmuş: W. Smith (ed.), Dictionary of Greek and Roman Geography I, «Corinthus»; W. W. Tarn, Cambridge Ancient History VII (1928), s. 733-735
+tartisma-nasiruddevle-hasan-musul-929-935-936	data/ekokuma_mac2_devlet_i_1215.js	kaldı	çelişki: 929/936
+tartisma-ebul-heyca-abdullah-musul-valiligi-904-905	data/ekokuma_mac2_devlet_i_1215.js	kaldı	çelişki: 904/905, atlas günü doğrulanmadı
+tartisma-salih-b-mirdas-halep-1023-1024-1025	data/ekokuma_mac2_devlet_i_1215.js	kaldı	çelişki: 1023/1025
