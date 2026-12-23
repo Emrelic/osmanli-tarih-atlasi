@@ -7803,7 +7803,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024941", odak_yer:["Malaka"], t:"1511-08-10", tur:"bolunme", b:"Malaka'nın Portekiz'e düşmesiyle yarımada sultanlıkları kendi yollarına ayrıldı" },
     { kimlik:"m-028038", odak_yer:["Perak"], t:"1874-01-20", tur:"antlasma", b:"Pangkor Antlaşması ile Perak'a İngiliz mukimi atandı, himâye başladı" },
-    { kimlik:"m-028771", odak_yer:["Kuala Lumpur"], t:"1909-07-10", tur:"son", b:"Anglo-Siyam Antlaşması kuzey sultanlıklarını da İngiliz himâyesine bıraktı" }
+    { kimlik:"m-028771", odak_yer:["Kuala Lumpur"], t:"1909-03-10", tur:"son", b:"Anglo-Siyam Antlaşması kuzey sultanlıklarını da İngiliz himâyesine bıraktı" }
   ,
     { kimlik:"m-028502", odak_yer:["Pahang","Perak"], t:"1896-07-01", tur:"birlesme", b:"Dört Malay devleti (Perak, Selangor, Negri Sembilan, Pahang) Federe Malay Devletleri olarak birleştirildi", kaynak:"TDV: malezya (okundu, birebir alıntı: 'Temmuz 1896')." }
   ]
