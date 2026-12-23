@@ -1153,7 +1153,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Sanherib (saltanatı MÖ 704-681), Yeni Asur kralı II. Sargon'un hayattaki en büyük oğlu ve atanmış veliahtıydı. Sargon 705'te savaşta öldürülüp cesedi bulunamayınca tahta çıktı. Babası ona daha önce askerî ve idarî görevler vermişti. Yirmi dört yıllık saltanatında orduyu en az on kez bizzat sefere çıkardı; Asur, Ninova ve Tarbisu başta olmak üzere birçok şehirde büyük imar işleri yaptırdı.",
   "kesinlik": "kesin",
   "kaynak": "A. Kirk Grayson – Jamie Novotny, 'Introduction', RINAP 3 (Sennacherib); https://oracc.museum.upenn.edu/rinap/rinap3/rinap31introduction/",
-  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Basılı cildin tamamı okunmadı. 'Ninova tekrar başkent' atlas maddesindendir.",
+  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Basılı cildin tamamı okunmadı. 'Ninova tekrar başkent' atlas maddesindendir. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 3/1 Introduction giriş paragrafları.",
   "yayin_adayi": true
  },
  {
@@ -1167,7 +1167,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Sanherib'in adı ölümünden çok sonra da unutulmadı. Grayson ve Novotny'ye göre özellikle Yahuda'nın başkenti Kudüs'ü kuşatmasıyla, İncil anlatıları sayesinde, ve Babil'i tapınaklarıyla birlikte yıkmasıyla hatırlandı. On dokuzuncu yüzyılın ortasında Asur harabelerinin Avrupalılarca araştırılması ona olan ilgiyi yeniden canlandırdı.",
   "kesinlik": "kesin",
   "kaynak": "A. Kirk Grayson – Jamie Novotny, 'Introduction', RINAP 3 (Sennacherib); https://oracc.museum.upenn.edu/rinap/rinap3/rinap31introduction/",
-  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Giriş sayfasının anı/miras bölümü.",
+  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Giriş sayfasının anı/miras bölümü. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 3/1 Introduction giriş paragrafları.",
   "yayin_adayi": true
  },
  {
@@ -1181,7 +1181,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "III. Tiglat-Pileser on sekiz yıl hüküm sürdü ve 727 sonlarında öldü; yerine oğlu V. Şalmaneser geçti. Bu dönemde eski Yakın Doğu'nun siyasî haritası yeniden çizildi, Asur yeniden bölgenin egemen gücü oldu. Urartu ordusunu bozguna uğrattı, Kuzey Suriye'deki Arpad'ı alıp ülkesine kattı. Fethedilen ülkeler Asur eyaletlerine dönüştürüldü ve büyük ölçekli iki yönlü sürgünler yeni bir siyaset oldu. Saltanatının sonlarında Babil'i fethedip 'Babil kralı' unvanını aldı ve Akitu bayramına katıldı.",
   "kesinlik": "kesin",
   "kaynak": "Hayim Tadmor – Shigeo Yamada, 'Introduction', RINAP 1 (Tiglath-pileser III ve Shalmaneser V); https://oracc.museum.upenn.edu/rinap/rinap1/rinap1introduction/",
-  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Basılı cildin tamamı okunmadı. Tahta geçiş biçimi okunan bölümde anlatılmadığından yazılmadı.",
+  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Basılı cildin tamamı okunmadı. Tahta geçiş biçimi okunan bölümde anlatılmadığından yazılmadı. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 1 Introduction.",
   "yayin_adayi": true
  },
  {
@@ -1195,7 +1195,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Modern Asurbilimciler III. Tiglat-Pileser'in saltanatını yakın doğu tarihinde bir dönüm noktası sayar: Tadmor ve Yamada'ya göre onun ve oğlunun dönemleri Asur'un imparatorluk aşamasının başlangıcıdır ve önceki gerileme yıllarıyla keskin bir karşıtlık gösterir. Aynı dönemin bedeli de vardır: yeni sürgün siyaseti on binlerce, belki yüz binlerce insanın hayatını altüst etti ve Asur'un nüfus ve kültür yapısını değiştirdi.",
   "kesinlik": "kesin",
   "kaynak": "Hayim Tadmor – Shigeo Yamada, 'Introduction', RINAP 1 (Tiglath-pileser III ve Shalmaneser V); https://oracc.museum.upenn.edu/rinap/rinap1/rinap1introduction/",
-  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Giriş sayfasının değerlendirme bölümü.",
+  "ic_not": "Doğrulama (23.12.2026): giriş sayfasının ham HTML metni tamamıyla okundu; iddialar metinde bulundu. Giriş sayfasının değerlendirme bölümü. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 1 Introduction.",
   "yayin_adayi": true
  },
  {
@@ -1207,10 +1207,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "-0479-01-01|Kserkses Hellespontos'u aştı; Thermopylai ve Atina'nın alınışı"
   ],
   "kisa": "Dareios'tan devraldığı Yunan seferini yürüten ve Atina'yı yaktıran Ahameniş kralı.",
-  "metin": "I. Kserkses, I. Dareios'un ardından Pers tahtına geçen Ahameniş kralıdır. Saltanatının başında Pers egemenliğine başkaldıran Mısır'daki isyanı bastırdı ve ülkeyi daha sıkı yönetti. Dareios döneminden yarım kalan Yunanistan işini tamamlamaya girişti; Hellespontos'u aştı, Thermopylai'da geçidi aldı ve Atina'ya ulaştı. Deniz Serhad Sezer'e göre seferin temel amacı Atina'yı almaktı; bütün Yunanistan'ı hedeflediği tartışmalıdır. Atina yakıldı, Anadolu'nun batısındaki Yunanlar üzerinde Pers otoritesi pekişti.",
+  "metin": "I. Kserkses, I. Dareios'un ardından Pers tahtına geçen Ahameniş kralıdır. Dareios döneminden yarım kalan Yunanistan işini tamamlamaya girişti. Deniz Serhad Sezer'e göre seferin temel amacı Atina'yı almaktı; bütün Yunanistan'ı hedeflediği tartışmalıdır. Atina yakıldı, Anadolu'nun batısındaki Yunanlar üzerinde Pers otoritesi pekişti.",
   "kesinlik": "kesin",
   "kaynak": "Deniz Serhad Sezer, 'Antik Kaynaklarda Persler ve Pers İmajı Üzerine Bir Değerlendirme', Akademik Tarih ve Düşünce Dergisi 11/5 (2024), 3676-3698",
-  "ic_not": "Özet, Kserkses seferi ve sonuç bölümleri okundu. Mısır ve Hellespontos ayrıntıları atlas maddelerindendir.",
+  "ic_not": "Özet, Kserkses seferi ve sonuç bölümleri okundu. Mısır ve Hellespontos ayrıntıları atlas maddelerindendir. Denetim 23.12: Kaynakta bulunmayan Mısır, Hellespontos ve Thermopylai ifadeleri karttan çıkarıldı. Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1225,7 +1225,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Kserkses bugün çoğunlukla Yunan yazarların gözünden tanınır. Sezer'e göre bu anlatılarda Pers kralları saray entrikalarıyla uğraşan, ahlâken yozlaşmış, cesaretsiz figürler olarak cesur Batılı krallarla karşılaştırılır; amaç Yunan başarılarını yüceltip Persleri ötekileştirmektir. Seferi özgürlük savaşı ya da Doğu-Batı arasında topyekûn savaş diye görmek de Yunan düşünce dünyasının ürünüdür. Pers gözünden ise Kserkses başarılıydı: Yunanlar ders almış, Atina yakılmıştı.",
   "kesinlik": "tartismali",
   "kaynak": "Deniz Serhad Sezer, 'Antik Kaynaklarda Persler ve Pers İmajı Üzerine Bir Değerlendirme', Akademik Tarih ve Düşünce Dergisi 11/5 (2024), 3676-3698",
-  "ic_not": "Sezer'in yorumudur.",
+  "ic_not": "Sezer'in yorumudur. Denetim 23.12: Sayfa eklenemedi.",
   "yayin_adayi": true
  },
  {
@@ -1272,7 +1272,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Bir Babil kroniğine göre V. Şalmaneser MÖ 722'de öldü ve II. Sargon aynı ay tahta çıktı. Frame onu III. Tiglat-Pileser'in oğlu, dolayısıyla Şalmaneser'in kardeşi sayar. Geçiş büyük olasılıkla barışçıl olmadı: Sargon kısa süre sonra altı binden fazla Asurluyu Hama'ya sürdü. Asur, tahta çıkışının hemen ardından Babil'deki denetimini yitirdi; Sargon rakibi Merodak-Baladan'ı ancak 710'da Babil'den çıkarabildi ve sonraki yıl onun Dur-Yakin kalesini aldı. Böylece 709-705 arasında Babil'de de hüküm sürdü. MÖ 705'te seferdeyken öldürüldü; yerine oğlu Sanherib geçti.",
   "kesinlik": "tartismali",
   "kaynak": "Grant Frame, 'Introduction', RINAP 2: Sargon II (2021), https://oracc.museum.upenn.edu/rinap/rinap2/rinap2introduction/; Erle Leichty, 'Introduction', RINAP 4: Esarhaddon, https://oracc.museum.upenn.edu/rinap/rinap4/rinap4introduction/",
-  "ic_not": "Tam metin okundu: Frame, RINAP 2 giriş sayfasının tamamı (Oracc sayfa metni, 'Introduction'). Leichty, RINAP 4 girişi: Sargon'un tahta geçişinde gaspçı olduğu yönünde yaygın varsayım; bir duvar plakasında TP III'ün oğlu olduğu iddiası.",
+  "ic_not": "Tam metin okundu: Frame, RINAP 2 giriş sayfasının tamamı (Oracc sayfa metni, 'Introduction'). Leichty, RINAP 4 girişi: Sargon'un tahta geçişinde gaspçı olduğu yönünde yaygın varsayım; bir duvar plakasında TP III'ün oğlu olduğu iddiası. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 2 Introduction ve RINAP 4 Introduction Sargon paragrafları.",
   "yayin_adayi": true
  },
  {
@@ -1287,7 +1287,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Sargon'un savaşta ölmesi ve cesedinin hiç bulunamaması ardıllarında derin bir huzursuzluk yarattı. Leichty'ye göre bu duygu, bugün 'Sargon'un Günahı' diye anılan bir metinde kendini gösterir; metin büyük olasılıkla torunu Esarhaddon döneminde yazılmıştır. Meşruiyeti de tartışma konusudur: adı 'kral meşrudur' anlamına gelir ve genellikle tahtı gasp ettiği varsayılır. Buna karşılık bir sırlı duvar plakasında III. Tiglat-Pileser'in oğlu olduğunu söyler; Leichty bunun gerçek bir soy bilgisi de, yönetimini meşru gösterme çabası da olabileceğini yazar.",
   "kesinlik": "tartismali",
   "kaynak": "Grant Frame, 'Introduction', RINAP 2: Sargon II (2021), https://oracc.museum.upenn.edu/rinap/rinap2/rinap2introduction/; Erle Leichty, 'Introduction', RINAP 4: Esarhaddon, https://oracc.museum.upenn.edu/rinap/rinap4/rinap4introduction/",
-  "ic_not": "Tam metin okundu: Leichty, 'Introduction', RINAP 4, giriş sayfasının tamamı (ilk iki paragraf Sargon hakkında).",
+  "ic_not": "Tam metin okundu: Leichty, 'Introduction', RINAP 4, giriş sayfasının tamamı (ilk iki paragraf Sargon hakkında). Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 2 Introduction ve RINAP 4 Introduction Sargon paragrafları.",
   "yayin_adayi": true
  },
  {
@@ -1301,7 +1301,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Esarhaddon, Sanherib'in Naqia'dan doğan en küçük oğluydu. En büyük üvey ağabeyi Babil'den kaçırılıp büyük olasılıkla idam edildikten sonra veliaht seçildi; bu seçim kardeşlerinin hoşuna gitmedi ve MÖ 681'de batıya sığındı. Aynı yıl Sanherib oğullarından biri ya da birkaçı tarafından öldürüldü. Esarhaddon sürgünden yürüyüp tahtı savaşarak aldı. MÖ 680-669 arasında hüküm sürdü: Babil'de geniş imar işlerine girişti, Sayda'daki bir isyanı bastırdı, 671'de Mısır'ı başarıyla istila etti ama elde tutamadı. 669'da ikinci Mısır seferine giderken öldü. Ölümünden önce Asurbanipal'i Asur, Şamaş-şum-ukin'i Babil kralı olarak belirlemişti.",
   "kesinlik": "kesin",
   "kaynak": "Erle Leichty, 'Introduction', RINAP 4: Esarhaddon (2019 çevrimiçi), https://oracc.museum.upenn.edu/rinap/rinap4/rinap4introduction/",
-  "ic_not": "Tam metin okundu: Leichty, RINAP 4 'Introduction' sayfasının tamamı. Atlas maddesinin Memphis ayrıntısı metne alınmadı (kaynakta şehir adı yok).",
+  "ic_not": "Tam metin okundu: Leichty, RINAP 4 'Introduction' sayfasının tamamı. Atlas maddesinin Memphis ayrıntısı metne alınmadı (kaynakta şehir adı yok). Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 4 Introduction.",
   "yayin_adayi": true
  },
  {
@@ -1315,7 +1315,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Leichty'ye göre Esarhaddon en iyi belgelenmiş Asur krallarındandır: kendi yazıtları, çok sayıda çivi yazılı belge, Eski Ahit (Ezra 4:2) ve birkaç klasik kaynak onun saltanatına tanıklık eder. Mektuplar, tanrılara sorular ve kehanet raporları yazıtlardaki resmî yüzün ardını da gösterir: sık sık hastalanan, kaygılı ve güvensiz, tanrılara hangi günahı işlediğini soran bir hükümdar. Babasının öldürülmesi ve tahta zorlu çıkışı onu kuşkucu yapmıştı; en az bir kez isyan sezince soyluları tasfiye etti.",
   "kesinlik": "kesin",
   "kaynak": "Erle Leichty, 'Introduction', RINAP 4: Esarhaddon (2019 çevrimiçi), https://oracc.museum.upenn.edu/rinap/rinap4/rinap4introduction/",
-  "ic_not": "Tam metin okundu: Leichty, RINAP 4 'Introduction' (kaynaklar paragrafı ve Esarhaddon'un kişiliği paragrafı).",
+  "ic_not": "Tam metin okundu: Leichty, RINAP 4 'Introduction' (kaynaklar paragrafı ve Esarhaddon'un kişiliği paragrafı). Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RINAP 4 Introduction.",
   "yayin_adayi": true
  },
  {
@@ -1329,7 +1329,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Asurnasirpal (MÖ 883-859) Asur'un yüzyıllar önce yitirdiği toprakları geri alan seferleriyle ülkesini Yakın Doğu'nun önde gelen güçlerinden biri yaptı. Yazıtları 24 yılda 14 sefer sayar. I. Tiglat-Pileser'den sonra Akdeniz'e ulaşan ilk Asur kralıydı; silahlarını törenle denizde yıkadı. İlhak edilen bölgeleri doğrudan krala bağlı valilerin yönetimine verdi, isyanları önlemek için halkları toplu olarak sürdü. En büyük eseri Kalhu'da kurduğu yeni başkenttir: saray, tapınaklar, bahçeler ve bir hayvan bahçesi. Yerine oğlu III. Şalmaneser geçti.",
   "kesinlik": "kesin",
   "kaynak": "Silvie Zamazalová, 'Assurnasirpal II, king of Assyria (r. 883-859 BC)', Nimrud: Materialities of Assyrian Knowledge Production (Oracc; son değişiklik 2019), https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/assurnasirpalii/",
-  "ic_not": "Tam metin okundu: Zamazalová'nın sayfasının tamamı. Atlas maddesi 884-858 ve 'Ninova yeniden imar edildi' der; kaynak 883-859 verir ve ana imarı Kalhu'da anlatır (Ninova'da yalnız tapınak işleri).",
+  "ic_not": "Tam metin okundu: Zamazalová'nın sayfasının tamamı. Atlas maddesi 884-858 ve 'Ninova yeniden imar edildi' der; kaynak 883-859 verir ve ana imarı Kalhu'da anlatır (Ninova'da yalnız tapınak işleri). Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: Nimrud projesi Assurnasirpal II sayfası.",
   "yayin_adayi": true
  },
  {
@@ -1343,7 +1343,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Asurnasirpal saltanatını kendisi anlattı: Kuzeybatı Sarayı'nda yüzlerce levhada neredeyse değişmeden yinelenen 'Standart Yazıt' ve tapınak duvarlarındaki yıllıklar onun başarılarını sayar. Sarayın oyma taş kabartmaları yeni bir üslup getirdi ve Yeni Asur döneminin geri kalanına örnek oldu. Kentin açılışını anlatan stele göre on gün boyunca 69.574 konuk ağırlanmıştı; bu kralın kendi sözüdür. Zamazalová'ya göre mezarı eski çağda soyulmuş olsa da mirası imparatorlukta ve Kalhu şehrinde yaşadı.",
   "kesinlik": "kesin",
   "kaynak": "Silvie Zamazalová, 'Assurnasirpal II, king of Assyria (r. 883-859 BC)', Nimrud: Materialities of Assyrian Knowledge Production (Oracc; son değişiklik 2019), https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/assurnasirpalii/",
-  "ic_not": "Tam metin okundu: Zamazalová sayfasının 'An artistic revolution' ve 'Beyond Kalhu' bölümleri.",
+  "ic_not": "Tam metin okundu: Zamazalová sayfasının 'An artistic revolution' ve 'Beyond Kalhu' bölümleri. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: Nimrud projesi Assurnasirpal II sayfası.",
   "yayin_adayi": true
  },
  {
@@ -1358,7 +1358,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nabopolassar'ın kökeni belirsizdir; Asur iç çekişmeye düştüğünde fırsatı değerlendirip 23 Kasım MÖ 626'da kendini Babil kralı ilan etti. İlk on yılını Asur kralı Sin-şarra-işkun'la savaşarak geçirdi. Medlerin desteğiyle Asur'un yüreğine ilerledi: 614'te Asur şehri Medlerce yağmalandı, Nabopolassar ile Med hükümdarı Kyaksares orada anlaşma yaptı; 612'de Ninova düştü. 609'da Asur siyasi bir varlık olmaktan çıktı. Babil'de Etemenanki zigguratını, tapınakları ve surları onartmaya girişti. 605'te öldüğünde oğlu II. Nabukadnezar'a yeni bir imparatorluk bıraktı.",
   "kesinlik": "kesin",
   "kaynak": "Bastian Still, 'Nabopolassar (625-605 BC)', RIBo, Babylon 7 (The RIBo Project, 2024), https://oracc.museum.upenn.edu/ribo/babylon7/Rulers/Nabopolassar/",
-  "ic_not": "Tam metin okundu: Still'in RIBo sayfasının giriş, 'Raise to Power' ve imar-veraset bölümleri. Atlastaki ölüm gününün ayrıntısı kaynakta aranmadı; metinde yalnız yıl verildi.",
+  "ic_not": "Tam metin okundu: Still'in RIBo sayfasının giriş, 'Raise to Power' ve imar-veraset bölümleri. Atlastaki ölüm gününün ayrıntısı kaynakta aranmadı; metinde yalnız yıl verildi. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RIBo Babylon 7 Nabopolassar sayfası.",
   "yayin_adayi": true
  },
  {
@@ -1373,7 +1373,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nabopolassar kendini 'hiç kimsenin oğlu' diye adlandırdı. Still'e göre kariyerine Asur kralının yüksek bir görevlisi olarak başlamış olabilir, ama yükselişi ne çağdaş ne de sonraki kaynaklarda ayrıntılı biçimde belgelenmiştir. Asur'la savaşı yalnız Babil Kroniklerine değil, birkaç klasik kaynağa ve Selevkos döneminden iki edebî mektuba da geçti; mektupların birinde Babil kralı Asur'a açıkça savaş ilan eder. Arkeoloji ise Ninova'da kalın bir kül tabakası ve iskeletlerle yıkımın izini ortaya koydu.",
   "kesinlik": "tartismali",
   "kaynak": "Bastian Still, 'Nabopolassar (625-605 BC)', RIBo, Babylon 7 (The RIBo Project, 2024), https://oracc.museum.upenn.edu/ribo/babylon7/Rulers/Nabopolassar/",
-  "ic_not": "Tam metin okundu: Still'in RIBo sayfası, giriş ve 'Raise to Power' bölümü.",
+  "ic_not": "Tam metin okundu: Still'in RIBo sayfası, giriş ve 'Raise to Power' bölümü. Denetim 23.12: Sayfa: çevrimiçi sayfa, sayfa numarası yok; bölüm: RIBo Babylon 7 Nabopolassar sayfası.",
   "yayin_adayi": true
  },
  {
@@ -1388,7 +1388,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Naram-Sin, Akad devletini kuran Sargon'un torunudur. Soysal'a göre Sargon'un kurduğu geniş toprakları korumak gibi zor bir görev, oğulları Rimuş ve Maniştuşu'dan çok torununa düşmüştür. Naram-Sin dedesinden aşağı kalmayan askerî başarılar kazandı ve büyük fetihler yaptı, ama ona karşı art arda isyanlar çıktı ve koalisyonlar kuruldu. Kendisine tanrılık atfeden ya da atfedilen ilk Mezopotamya hükümdarı olarak bilinir; zafer stelinde de tanrısal bir görünümle yer alır.",
   "kesinlik": "kesin",
   "kaynak": "Oğuz Soysal, 'Boğazköy Kaynakları Işığında Akkad Kralları ile İlgili Edebî-Tarihî Metinler Hakkında Görüşler', Colloquium Anatolicum 19 (2020), 101 vd.; https://dergipark.org.tr/tr/download/article-file/1786015",
-  "ic_not": "Okunan bölüm: makalenin 'Naramsin'in Dünyası' başlıklı kısmı (PDF s. 2 çevresi). Makalenin geri kalanında yalnız Kutha Efsanesi ile ilgili aramalar okundu; tarih (yıl) verilmedi.",
+  "ic_not": "Okunan bölüm: makalenin 'Naramsin'in Dünyası' başlıklı kısmı (PDF s. 2 çevresi). Makalenin geri kalanında yalnız Kutha Efsanesi ile ilgili aramalar okundu; tarih (yıl) verilmedi. Denetim 23.12: Sayfa: PDF s. 2.",
   "yayin_adayi": true
  },
  {
@@ -1403,7 +1403,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Sargon'un edebiyattaki hatırası genellikle mutlu ve başarılı bir krallıktır; Naram-Sin'i konu alan metinler ise büyük başarılarına rağmen daha karanlık bir tablo çizer. Bazı hikâyelerde insanüstü varlıklardan oluşan yabancı kavimler Akad ordularını ağır yenilgiye uğratır ve kral her başarısızlıktan sonra fallarla çaresizce tanrılara başvurur. Bunların en tanınanı Kutha Efsanesi'dir ve Hitit başkentinde de bilinmiştir. Soysal'a göre bu 'talihsiz hükümdar' imgesi, kralın tanrılara saygısızlığına ve insanüstü iddiasına sonraki kuşakların tepkisi olarak da yorumlanabilir.",
   "kesinlik": "tartismali",
   "kaynak": "Oğuz Soysal, 'Boğazköy Kaynakları Işığında Akkad Kralları ile İlgili Edebî-Tarihî Metinler Hakkında Görüşler', Colloquium Anatolicum 19 (2020), 101 vd.; https://dergipark.org.tr/tr/download/article-file/1786015",
-  "ic_not": "Okunan bölüm: 'Naramsin'in Dünyası' (PDF s. 2) ve Boğazköy metinleri girişi (s. 3-4). Yorum yazarın 'yorumlanabilir' ihtiyatıyla aktarıldı.",
+  "ic_not": "Okunan bölüm: 'Naramsin'in Dünyası' (PDF s. 2) ve Boğazköy metinleri girişi (s. 3-4). Yorum yazarın 'yorumlanabilir' ihtiyatıyla aktarıldı. Denetim 23.12: Sayfa: PDF s. 2-4.",
   "yayin_adayi": true
  },
  {
@@ -1418,7 +1418,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Erdeşîr, Fars'taki İstahr şehrinde dinî ve siyasî bakımdan güçlenen Sâsân ailesindendir; ailenin başında önce Sâsân, sonra Bâbek vardı ve ikisi de Part devletine bağlıydı. Devletleşme süreci Erdeşîr'in önderliğinde hız kazandı. Parta bağlı krallıkları birer birer etkisizleştirdikten sonra 224'te Hürmüzgân Muharebesi'nde Part şahı Ardavan'ı yendi; pek çok kaynak Sâsânî devletinin resmen bu zaferle kurulduğunu kaydeder. Toğay'a göre Part soyundan güçlü grupların direnişi sonrasında da sürdü; Ermenistan'ın onun döneminde Sâsânî denetimine girip girmediği ise tartışmalıdır.",
   "kesinlik": "kesin",
   "kaynak": "Ali Hüseyin Toğay, 'Sasani Devleti'nin Kuruluşu: Hürmüzgân Muharebesi Üzerine Bir Değerlendirme', Journal of Universal History Studies 7/2 (2024), 267-285, doi:10.38000/juhis.1441136",
-  "ic_not": "Okunan bölüm: öz ve geniş özet (PDF s. 2-3), giriş kısmı (s. 4, 6) ve sonuç bölümü (s. 15). Kaynak Ardavan'ı 'IV.' sayar (atlas maddesi V.); sıra sayısı yazılmadı.",
+  "ic_not": "Okunan bölüm: öz ve geniş özet (PDF s. 2-3), giriş kısmı (s. 4, 6) ve sonuç bölümü (s. 15). Kaynak Ardavan'ı 'IV.' sayar (atlas maddesi V.); sıra sayısı yazılmadı. Denetim 23.12: Sayfa: PDF s. 2-6, 15.",
   "yayin_adayi": true
  },
  {
@@ -1433,7 +1433,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Toğay'a göre Erdeşîr Sâsânî tarihinde parlak bir şah olarak görülür. Seleflerinin kazanımlarına dayanıp Part devletini ortadan kaldırmış, sonradan bu siyasî yapıyı Zerdüşt diniyle birleştirerek devleti içte ve dışta etkili kılmıştır. Kurduğu devlet dört yüz yıldan fazla yaşadı. Yazar öte yandan zaferin eksik yanını da vurgular: beş asırlık Part nüfuzu kolay kırılmadı ve Sâsânî-Part rekabeti devletin son dönemine kadar sürdü; Part soyundan Behram Çubin'in isyanını da bu rekabete bağlar.",
   "kesinlik": "tartismali",
   "kaynak": "Ali Hüseyin Toğay, 'Sasani Devleti'nin Kuruluşu: Hürmüzgân Muharebesi Üzerine Bir Değerlendirme', Journal of Universal History Studies 7/2 (2024), 267-285, doi:10.38000/juhis.1441136",
-  "ic_not": "Okunan bölüm: sonuç bölümü (PDF s. 15). Değerlendirme yazara aittir.",
+  "ic_not": "Okunan bölüm: sonuç bölümü (PDF s. 15). Değerlendirme yazara aittir. Denetim 23.12: Sayfa: PDF s. 15.",
   "yayin_adayi": true
  },
  {
@@ -1448,7 +1448,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Taht kavgalarında erkek veliahtların birçoğu öldürülünce ülkenin ileri gelenleri hanedandan genç III. Yezdicerd'i tahta oturttu; tahta çıkışında yaşı için 15, 20 ve 21 rivayetleri vardır. Zamanla yönetimi eline aldı, orduyu yeniden düzenledi. Ancak İslam fetihleri hızlandı: başkent Medâin alınınca kaçmak zorunda kaldı, Nihâvend yenilgisinden sonra ordusu dağıldı. Gittiği şehirlerde yerel yöneticilerden umduğu desteği bulamadı. Sonunda Horasan'da Merv'de ihanete uğrayıp öldürüldü; Sâsânî devleti böylece sona erdi. Ölüm yılı için kaynaklar 650-653 arasında farklı tarihler verir.",
   "kesinlik": "tartismali",
   "kaynak": "Mehmet Usluer, 'İslam Orduları Karşısında Tutunamayan Bir Hükümdar: Son Sasanî Kisrâsı III. Yezdicerd', Yakın Doğu Üniversitesi İlahiyat Fakültesi Dergisi 9/2 (2023), 289-307, doi:10.32955/neu.ilaf.2023.9.2.10",
-  "ic_not": "Okunan bölüm: öz (PDF s. 2-3), tahta çıkış (s. 8), ölüm anlatıları (s. 13-16) ve sonuç (s. 17).",
+  "ic_not": "Okunan bölüm: öz (PDF s. 2-3), tahta çıkış (s. 8), ölüm anlatıları (s. 13-16) ve sonuç (s. 17). Denetim 23.12: Sayfa: PDF s. 2-17.",
   "yayin_adayi": true
  },
  {
@@ -1463,7 +1463,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Usluer'e göre İslam tarihçileri Yezdicerd'i anlatırken çoğunlukla tarafsız kalmaya çalışmıştır: Müslümanlarla savaşmış olmasına rağmen onu şeytanlaştırılmış bir figür olarak öne çıkarmazlar; bazı pasajlarda ülkesini savunan ve direnen bir imparator olarak tasvir edilir. Sonunu anlatan rivayetler ise çeşitlidir: kimine göre yalnız ve kılık değiştirmiş hâlde bir değirmene sığınmıştır. Oğlu Fîrûz'un Türklerin himayesinde yaşadığı, kızlarının evlilikleri konusunda ise kaynakların ihtilaflı olduğu aktarılır.",
   "kesinlik": "tartismali",
   "kaynak": "Mehmet Usluer, 'İslam Orduları Karşısında Tutunamayan Bir Hükümdar: Son Sasanî Kisrâsı III. Yezdicerd', Yakın Doğu Üniversitesi İlahiyat Fakültesi Dergisi 9/2 (2023), 289-307, doi:10.32955/neu.ilaf.2023.9.2.10",
-  "ic_not": "Okunan bölüm: ölüm anlatıları (PDF s. 14-16) ve sonuç (s. 17).",
+  "ic_not": "Okunan bölüm: ölüm anlatıları (PDF s. 14-16) ve sonuç (s. 17). Denetim 23.12: Sayfa: PDF s. 14-17.",
   "yayin_adayi": true
  },
  {
@@ -1477,7 +1477,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Süleyman 60/679'da Medine'de doğdu; I. Velîd'in ana baba bir kardeşiydi. Velîd onu veliahtlıktan azledip kendi oğlunu geçirmek istemiş, ama bunu gerçekleştiremeden ölmüştü. Süleyman 96/715'te Remle'deyken halife oldu. Hakkında suçlama bulunan valileri görevden aldı, takvasıyla bilinen Ömer b. Abdülazîz'i danışman seçti. Döneminde fetihler azaldı; en dikkat çekici dış gelişme İstanbul kuşatmasıdır. 99/717'de Dâbık'ta hastalandı ve ardından öldü. Halifeliği iki yıl sekiz ay beş gün sürdü; vasiyetle Ömer b. Abdülazîz halife oldu.",
   "kesinlik": "kesin",
   "kaynak": "Mücahit Yüksel, 'Süleyman b. Abdülmelik Dönemine İlişkin Bazı Tespitler', Mütefekkir 3/6 (2016), 427-444, doi:10.30523/mutefekkir.284579",
-  "ic_not": "Okunan bölüm: giriş ve hayatı (PDF s. 1-4), ilk icraatları (s. 6) ve sonuç (s. 15-17).",
+  "ic_not": "Okunan bölüm: giriş ve hayatı (PDF s. 1-4), ilk icraatları (s. 6) ve sonuç (s. 15-17). Denetim 23.12: Sayfa: PDF s. 1-16.",
   "yayin_adayi": true
  },
  {
@@ -1491,7 +1491,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Yüksel'e göre Süleyman hakkında değerlendirmeler uçlara varır. Övenler dindarlığını, kişiliğini ve haksızlığı sevmemesini vurgular; eleştirenler Kuteybe b. Müslim, Musa b. Nusayr ve Abdülaziz b. Musa olayları üzerinden ağır eleştiri yöneltir. Obur olduğuna dair rivayetler de vardır; yazar bunların genellikle Şiî ve Abbâsî yanlısı tarihçilerde geçen asılsız bir iddia izlenimi verdiğini söyler. Yüksel'in kanaatince Süleyman geniş topraklardan çok iç barışa önem vermiş, dönemi Ömer b. Abdülazîz devrinin bir başlangıcı olmuştur.",
   "kesinlik": "tartismali",
   "kaynak": "Mücahit Yüksel, 'Süleyman b. Abdülmelik Dönemine İlişkin Bazı Tespitler', Mütefekkir 3/6 (2016), 427-444, doi:10.30523/mutefekkir.284579",
-  "ic_not": "Okunan bölüm: giriş (PDF s. 2), kişilik (s. 4) ve sonuç (s. 15-17). Son cümle yazarın yorumudur.",
+  "ic_not": "Okunan bölüm: giriş (PDF s. 2), kişilik (s. 4) ve sonuç (s. 15-17). Son cümle yazarın yorumudur. Denetim 23.12: Sayfa: PDF s. 2-17.",
   "yayin_adayi": true
  },
  {
@@ -1506,7 +1506,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Asıl adı Ali olan Seyfüddevle, Musul'da hüküm süren Nâsırüddevle Hasan'ın kardeşidir; iki kardeşe lakapları Abbâsî halifesi verdi. 333 (944) yılında Halep'e hâkim oldu ve Halep Hamdânîlerinin kuruluş yolunu açtı. Ardından yönünü kuzeydeki Bizans sınırına çevirdi. Gücünü toparlayan Bizans Kilikya ve Suriye'yi ele geçirmeye çalışırken Seyfüddevle bu ilerleyişe karşı sağlam bir set oluşturdu. 356'da (967), Halep'e kadar uzanan Bizans saldırılarının gölgesinde öldü. Tokuş'a göre oğullarının tecrübesizliği sonrasında Hamdânîleri zayıflattı.",
   "kesinlik": "kesin",
   "kaynak": "Ömer Tokuş, 'Musul ve Halep Hamdânîleri', https://dergipark.org.tr/tr/download/article-file/4214311 (doi:10.5281/zenodo.14177544); Esat Ayyıldız, 'el-Mutenebbî'nin Seyfüddevle'ye Methiyeleri (Seyfiyyât)', Bülent Ecevit Üniversitesi İlahiyat Fakültesi Dergisi 7/2 (2020), 497-518, doi:10.33460/beuifd.810283",
-  "ic_not": "Okunan bölüm: Tokuş, öz ve giriş (PDF s. 1) ile lakap verilmesi (s. 4).",
+  "ic_not": "Okunan bölüm: Tokuş, öz ve giriş (PDF s. 1) ile lakap verilmesi (s. 4). Denetim 23.12: Sayfa: Tokuş PDF s. 1, 4.",
   "yayin_adayi": true
  },
  {
@@ -1521,7 +1521,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Seyfüddevle'nin adı büyük ölçüde şair el-Mütenebbî'nin şiirleriyle yaşadı. Şair 337/948'de onun sarayına yerleşti ve yaklaşık dokuz yıl kaldı; Seyfiyyât diye anılan methiyeler Arap şiirinin en meşhurlarındandır. Bu şiirlerde emir cesur, cömert, İslam'ın savunucusu ve ideal bir Arap lideri olarak çizilir. Ayyıldız bu portrenin aynı zamanda bir propaganda olduğuna dikkat çeker: ilişki karşılıklı çıkara dayanıyordu, şair bol ihsan alıyordu ve ikili 346/957'de yollarını ayırdı.",
   "kesinlik": "kesin",
   "kaynak": "Ömer Tokuş, 'Musul ve Halep Hamdânîleri', https://dergipark.org.tr/tr/download/article-file/4214311 (doi:10.5281/zenodo.14177544); Esat Ayyıldız, 'el-Mutenebbî'nin Seyfüddevle'ye Methiyeleri (Seyfiyyât)', Bülent Ecevit Üniversitesi İlahiyat Fakültesi Dergisi 7/2 (2020), 497-518, doi:10.33460/beuifd.810283",
-  "ic_not": "Okunan bölüm: Ayyıldız, öz (PDF s. 1) ve sonuç bölümü (s. 19-21).",
+  "ic_not": "Okunan bölüm: Ayyıldız, öz (PDF s. 1) ve sonuç bölümü (s. 19-21). Denetim 23.12: Sayfa: Ayyıldız PDF s. 1, 7, 18-21.",
   "yayin_adayi": true
  },
  {
@@ -1536,7 +1536,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Muizzüddevle, Irak Büveyhîlerinin kurucusudur. 334 (945) yılında Büveyhîler Bağdat'a girince devlet yönetiminin neredeyse tamamı onun eline geçti; 356 (967) yılına kadar hâkim kaldı. Sarayı dışındaki işleri emire bırakan Abbâsî halifesi maaş alan sembolik bir konuma indi. Halifeye yargı, cami ve mescit gibi dinî kurumlar ile Abbâsî soyundan gelenlerin işlerine bakan nakiblik bırakılmıştı. Talibîlerin, yani Ali soyundan gelenlerin nakibliğini ise Muizzüddevle doğrudan kendisine bağladı.",
   "kesinlik": "kesin",
   "kaynak": "Hanoğlan Hacıyev, 'Irak Büveyhî Emîri Muizzüddevle Döneminde (334-356/945-967) Adlî Teşkilat', Sakarya Üniversitesi İlahiyat Fakültesi Dergisi 19/36 (2017), 33 vd., doi:10.17335/sakaifd.299389",
-  "ic_not": "Okunan bölüm: öz ve giriş (PDF s. 1-2) ile sonuç (s. 19-20).",
+  "ic_not": "Okunan bölüm: öz ve giriş (PDF s. 1-2) ile sonuç (s. 19-20). Denetim 23.12: Sayfa: PDF s. 1-2, 19-20.",
   "yayin_adayi": true
  },
  {
@@ -1551,7 +1551,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Hacıyev'in anlattığı tabloda Muizzüddevle, fiilî iktidarı elinde tuttuğu hâlde halifenin kalan son alanı olan yargıya da el uzatır. Baş kadılığı ve muhtesipliği belirli bir bedel karşılığında, iltizam usulüyle atamaya başladı; bu ilk kez yapılıyordu. Halife, saygın kişilerin ve kamuoyunun desteğiyle emiri bu uygulamadan vazgeçirdi. Yazara göre Muizzüddevle yargıyı doğrudan kendisine bağlayamadı, ama hâkimiyetinin sonuna kadar bu kurum üzerindeki etkisini sürdürdü.",
   "kesinlik": "tartismali",
   "kaynak": "Hanoğlan Hacıyev, 'Irak Büveyhî Emîri Muizzüddevle Döneminde (334-356/945-967) Adlî Teşkilat', Sakarya Üniversitesi İlahiyat Fakültesi Dergisi 19/36 (2017), 33 vd., doi:10.17335/sakaifd.299389",
-  "ic_not": "Okunan bölüm: sonuç (PDF s. 19-20) ve hisbe bölümünün sonu (s. 19).",
+  "ic_not": "Okunan bölüm: sonuç (PDF s. 19-20) ve hisbe bölümünün sonu (s. 19). Denetim 23.12: Sayfa: PDF s. 6, 19-20.",
   "yayin_adayi": true
  },
  {
@@ -1566,7 +1566,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Cihan Şah, Kara Yusuf'un hanedanındandır. 1436'da Timurlu hükümdarı Şahruh ona Azerbaycan ve Arran hükümdarlığını verdi; kardeşi İskender'in ölümünden sonra saltanat ona kaldı. Kazvînî'ye göre 1440-1441'de Gürcistan'a sefer yaptı; gücü doruktayken Irak, Kirman, Umman Denizi kıyıları, Azerbaycan ve Anadolu'da Şam sınırına kadar ülkeler onun mührü altındaydı. 1467'de Diyarbekir hâkimi Uzun Hasan'ın üzerine yürüdü; kış gelince dönerken baskına uğradı ve 10 Kasım 1467'de öldürüldü. Tebriz'de yaptırdığı Muzafferiye'ye gömüldü.",
   "kesinlik": "kesin",
   "kaynak": "Kazım Paydaş – Ahmet Korkmaz, 'Yahya b. Abdullatif Kazvînî'nin Lübbü't-Tevârîh Adlı Eserine Göre Karakoyunlu Devleti Tarihi', Tarih Araştırmaları Dergisi 40/70 (2021), 129-147; https://dergipark.org.tr/tr/download/article-file/1705070; A. Korkmaz, 'Kara-Koyunlu Ordusunda İnsan Unsuru ve Görevliler' (2021), https://dergipark.org.tr/tr/download/article-file/1425618",
-  "ic_not": "Okunan bölüm: Paydaş-Korkmaz çevirisinin Cihanşah kısmı (PDF s. 12-15). 1436 bilgisi yazarların dipnotundan (H. Alan'a atıf). Gün kaynakta 12 Rebîülâhir 872 (10 Kasım 1467) olarak aynen geçer.",
+  "ic_not": "Okunan bölüm: Paydaş-Korkmaz çevirisinin Cihanşah kısmı (PDF s. 12-15). 1436 bilgisi yazarların dipnotundan (H. Alan'a atıf). Gün kaynakta 12 Rebîülâhir 872 (10 Kasım 1467) olarak aynen geçer. Denetim 23.12: Sayfa: Paydaş-Korkmaz PDF s. 11-15.",
   "yayin_adayi": true
  },
  {
@@ -1581,7 +1581,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Cihan Şah için iki farklı ton görülür. Korkmaz, onu Kara Mehmed ve Kara Yusuf ile birlikte çok iyi bir asker olarak anılanlar arasında sayar. Safevî dönemi tarihçisi Yahya Kazvînî ise devletinin ulaştığı büyüklüğü anlatmakla birlikte onu kötü huylu, emirlerini küçük bahanelerle öldürten ve dinî hükümleri önemsemeyen biri olarak çizer. Bu hüküm, olaylardan sonraki bir kuşağın bakışıdır ve tek başına hükümdarın kişiliğini belirlemeye yetmez.",
   "kesinlik": "tartismali",
   "kaynak": "Kazım Paydaş – Ahmet Korkmaz, 'Yahya b. Abdullatif Kazvînî'nin Lübbü't-Tevârîh Adlı Eserine Göre Karakoyunlu Devleti Tarihi', Tarih Araştırmaları Dergisi 40/70 (2021), 129-147; https://dergipark.org.tr/tr/download/article-file/1705070; A. Korkmaz, 'Kara-Koyunlu Ordusunda İnsan Unsuru ve Görevliler' (2021), https://dergipark.org.tr/tr/download/article-file/1425618",
-  "ic_not": "Okunan bölüm: Kazvînî çevirisinde Cihanşah'ın ölümü ve karakteri (PDF s. 14-15); Korkmaz, giriş kısmı (s. 2). Son cümle kart yazarının ihtiyat notudur.",
+  "ic_not": "Okunan bölüm: Kazvînî çevirisinde Cihanşah'ın ölümü ve karakteri (PDF s. 14-15); Korkmaz, giriş kısmı (s. 2). Son cümle kart yazarının ihtiyat notudur. Denetim 23.12: Sayfa: Kazvînî çevirisi PDF s. 15; Korkmaz PDF s. 2.",
   "yayin_adayi": true
  },
  {
@@ -1596,7 +1596,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Olcaytu'nun oğlu Ebû Saîd İlhanlı tahtına 1317'de çıktı. Yaklaşık on yıl boyunca Emîr Çoban'ın gölgesinde ismen hükümdar oldu; 1327'de Çoban'ı bertaraf edip yönetimi ele aldı. Bundan sonra en büyük destekçileri vezir Gıyâseddin Muhammed ve eşi Bağdad Hatun'du. Çoban'ın dizginlediği Moğol askerî aristokrasisi yeniden harekete geçti, isyanlar çıktı ve saray hiziplere bölündü. 1335'te Altın Orda saldırısına karşı çıktığı seferde hastalanıp öldü. Vâris bırakmadığı için İlhanlı devleti fiilen sona erdi.",
   "kesinlik": "kesin",
   "kaynak": "Firdevs Özen, 'İlhanlı Devleti'nin Son Hükümdarı Ebû Saîd Bahâdır Han'ın Emîr Çoban'ın Ölümünden Sonraki Faaliyetleri ve Ölümü (728-736/1327-1335)', Dumlupınar Üniversitesi Sosyal Bilimler Dergisi 74 (2022), 268-281, doi:10.51290/dpusbe.1154125",
-  "ic_not": "Okunan bölüm: öz (PDF s. 1-2) ve sonuç (s. 9). Kaynak tahta çıkışı 1317 verir; atlas maddesi 1316 sonu.",
+  "ic_not": "Okunan bölüm: öz (PDF s. 1-2) ve sonuç (s. 9). Kaynak tahta çıkışı 1317 verir; atlas maddesi 1316 sonu. Denetim 23.12: Sayfa: PDF s. 1-2, 9.",
   "yayin_adayi": true
  },
  {
@@ -1611,7 +1611,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Özen'e göre Ebû Saîd babası Olcaytu gibi zayıf bir hükümdardı ve merkezî yönetim onun döneminde iyice zayıfladı. Buna karşılık Anadolu'da şairler Enverî ve Ahmedî'nin övgüsünü kazandı; Ahmedî İskendernâme'sinde İlhanlıların zulüm yüzünden değil, Ebû Saîd dönemindeki aşk maceraları yüzünden sona erdiğini ileri sürer. Saltanatında 1330 dolaylarında hazırlanan büyük resimli Şehnâme de onun devrinden kalan önemli bir mirastır.",
   "kesinlik": "tartismali",
   "kaynak": "Firdevs Özen, 'İlhanlı Devleti'nin Son Hükümdarı Ebû Saîd Bahâdır Han'ın Emîr Çoban'ın Ölümünden Sonraki Faaliyetleri ve Ölümü (728-736/1327-1335)', Dumlupınar Üniversitesi Sosyal Bilimler Dergisi 74 (2022), 268-281, doi:10.51290/dpusbe.1154125",
-  "ic_not": "Okunan bölüm: s. 9 (PDF) Ebû Saîd devrinin kültürü ve sonuç. Ahmedî'nin iddiası yazarın aktardığı ikincil bilgidir.",
+  "ic_not": "Okunan bölüm: s. 9 (PDF) Ebû Saîd devrinin kültürü ve sonuç. Ahmedî'nin iddiası yazarın aktardığı ikincil bilgidir. Denetim 23.12: Sayfa: PDF s. 8-9.",
   "yayin_adayi": true
  },
  {
@@ -1626,7 +1626,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Feth Ali Şah, Kaçar hanedanının kurucusu Ağa Muhammed'den sonra tahta geçti ve 1797-1834 arasında hüküm sürdü. Rusya karşısında sınırların tehlikeye girmesi üzerine modern ordulardan yararlanmak gerektiğine kanaat getirildi. Süreç 1807'de Fransız General Gardane başkanlığındaki heyetin Tahran'a gelişiyle başladı, sonra İngilizlerden destek alındı; reformun öncüsü veliaht Abbas Mirza'ydı. Osmanlı ile yapılan savaşta yeni eğitilmiş askerler Bağdat cephesinde başarı gösterdi; Rusya'ya karşı ise İran yenildi ve büyük toprak kaybetti.",
   "kesinlik": "kesin",
   "kaynak": "Eralp Yaşar Azap, 'İran'da Feth Ali Şah Dönemi (1797-1834) Askerî Reformları ve Sonuçları', Ankara Üniversitesi DTCF Dergisi 62/2 (2022), 1104-1129, doi:10.33171/dtcfjournal.2022.62.2.11",
-  "ic_not": "Okunan bölüm: öz (PDF s. 1-3) ve sonuç ile Bağdat cephesi (s. 19-21).",
+  "ic_not": "Okunan bölüm: öz (PDF s. 1-3) ve sonuç ile Bağdat cephesi (s. 19-21). Denetim 23.12: Sayfa: PDF s. 1-3, 19-21.",
   "yayin_adayi": true
  },
  {
@@ -1641,7 +1641,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Azap'a göre İran düzenli, modern tarzda bir orduya geçişi Feth Ali Şah döneminde başlattı; bu onun bıraktığı en önemli izdir. Ancak Fransa, İngiltere ve Rusya arasındaki rekabet süreci sekteye uğrattı; yabancı askerî heyetler etkili bir ıslahat yapacak kadar uzun kalamadı. Rusya ile yapılan bütün savaşlarda yenilgi alındı ve İran topraklarının büyük bir kısmını bırakmak zorunda kaldı. Yazar, Osmanlı-İran savaşı dışında reformdan beklenen faydanın görülemediği sonucuna varır.",
   "kesinlik": "tartismali",
   "kaynak": "Eralp Yaşar Azap, 'İran'da Feth Ali Şah Dönemi (1797-1834) Askerî Reformları ve Sonuçları', Ankara Üniversitesi DTCF Dergisi 62/2 (2022), 1104-1129, doi:10.33171/dtcfjournal.2022.62.2.11",
-  "ic_not": "Okunan bölüm: sonuç (PDF s. 21).",
+  "ic_not": "Okunan bölüm: sonuç (PDF s. 21). Denetim 23.12: Sayfa: PDF s. 1, 9, 21.",
   "yayin_adayi": true
  },
  {
@@ -1657,7 +1657,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Muzafferüddin Şah 1896'dan 1907'ye kadar İran'ı yönetti. İngiltere ve Rusya'dan alınan borçlar ve ülkedeki yabancı nüfuzu artarken meşrutiyet talebi güç kazandı. Sığınma eylemleri büyüdü; İngiliz elçiliğine sığınanların sayısı on üç bine ulaştı. Ulemanın ve halkın kararlılığı karşısında şah daha fazla dayanamadı ve Ağustos 1906'da meşrutiyet için adım attı. Kanun-i Esasi'yi ilan ettikten kısa süre sonra, 9 Ocak 1907'de 53 yaşında öldü; yerine Muhammed Ali Şah geçti.",
   "kesinlik": "kesin",
   "kaynak": "Ömer Alkaç, 'İran Meşrutiyet Hareketinin Dinî Liderleri: Behbehânî ve Tabâtabâî', Hitit Sosyal Bilimler Dergisi 17/2 (2024), 166-184, doi:10.17218/hititsbd.1421517; Gökhan Bolat, 'Muhammed Ali Şah Döneminde İran'ın Siyasi Durumu (1907-1909)', Dicle Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 16 (2016), 327-350",
-  "ic_not": "Okunan bölüm: Alkaç s. 2-3 ve 13 (PDF), Bolat s. 4 ve 6 (PDF). Ferman günü kaynaklar arasında ayrışır (Alkaç 8 Ağustos, Bolat 5 Ağustos 1906); metinde yalnız ay verildi.",
+  "ic_not": "Okunan bölüm: Alkaç s. 2-3 ve 13 (PDF), Bolat s. 4 ve 6 (PDF). Ferman günü kaynaklar arasında ayrışır (Alkaç 8 Ağustos, Bolat 5 Ağustos 1906); metinde yalnız ay verildi. Denetim 23.12: Sayfa: Alkaç PDF s. 2-3, 13; Bolat PDF s. 4-6.",
   "yayin_adayi": true
  },
  {
@@ -1673,7 +1673,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Tarih yazımında onun dönemi iki yönüyle öne çıkar. Bir yanda meşrutiyet fermanı ve Kanun-i Esasi vardır. Alkaç, inkılap düşüncesinin onun tahta çıkışıyla ve mizacının etkisiyle hız kazandığını, fermanı ise baskı altında ilan etmek zorunda kaldığını yazar. Öte yanda Bolat, yatırım yerine saray harcamalarına ve yurt dışı gezilerine giden ağır dış borçları ve artan İngiliz-Rus nüfuzunu vurgular; oğlu tahta çıktığında ülkenin siyasî ve iktisadî durumu çok kötüydü.",
   "kesinlik": "tartismali",
   "kaynak": "Ömer Alkaç, 'İran Meşrutiyet Hareketinin Dinî Liderleri: Behbehânî ve Tabâtabâî', Hitit Sosyal Bilimler Dergisi 17/2 (2024), 166-184, doi:10.17218/hititsbd.1421517; Gökhan Bolat, 'Muhammed Ali Şah Döneminde İran'ın Siyasi Durumu (1907-1909)', Dicle Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 16 (2016), 327-350",
-  "ic_not": "Okunan bölüm: Alkaç s. 3, 13 (PDF); Bolat sonuç bölümü (s. 21 PDF).",
+  "ic_not": "Okunan bölüm: Alkaç s. 3, 13 (PDF); Bolat sonuç bölümü (s. 21 PDF). Denetim 23.12: Sayfa: Alkaç PDF s. 3, 13; Bolat PDF s. 21.",
   "yayin_adayi": true
  },
  {
@@ -1689,7 +1689,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Muzafferüddin Şah'ın oğlu Muhammed Ali, veliahtken Azerbaycan valisiydi ve sert yönetimiyle sevilmiyordu. Ocak 1907'de tahta çıktı. Meclisle çatışması büyüyünce Albay Liakhov komutasındaki Kazak Tugayı 23 Haziran 1908'de Meclis'i bombaladı ve meşrutiyet askıya alındı. Tebriz direndi, başka şehirlerde de mücadele yayıldı. Temmuz 1909'da meşrutiyetçiler Tahran'ı ele geçirdi; şah Rus elçiliğine sığındı. Tahttan indirilmesine ve yerine on iki yaşındaki oğlu Ahmed Mirza'nın geçirilmesine karar verildi.",
   "kesinlik": "kesin",
   "kaynak": "Gökhan Bolat, 'Muhammed Ali Şah Döneminde İran'ın Siyasi Durumu (1907-1909)', Dicle Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 16 (2016), 327-350; https://dergipark.org.tr/tr/download/article-file/1716703",
-  "ic_not": "Okunan bölüm: tahta çıkış (PDF s. 6), Meclisin bombalanması (s. 10), Tebriz ve tahttan indirilme (s. 11-12), sonuç (s. 21).",
+  "ic_not": "Okunan bölüm: tahta çıkış (PDF s. 6), Meclisin bombalanması (s. 10), Tebriz ve tahttan indirilme (s. 11-12), sonuç (s. 21). Denetim 23.12: Sayfa: PDF s. 6-12, 21.",
   "yayin_adayi": true
  },
  {
@@ -1705,7 +1705,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Bolat'a göre Muhammed Ali, meşrutiyet sırasında verdiği olumlu mesajlarla bir süre umut uyandırmış, ama tahta geçince yeni rejimi ülke için fırsata çevirmek yerine onunla savaşmayı seçmiştir. Bu yol geniş çaplı bir iç savaşa yol açtı. Yazara göre mücadele ne şaha ne de İran'a yarar sağladı; şah ile Meclis arasındaki çekişme ülkeyi siyasî, iktisadî ve askerî bakımdan zayıflattı, Rusya ile İngiltere ise bundan nüfuzlarını artırmak için yararlandı.",
   "kesinlik": "tartismali",
   "kaynak": "Gökhan Bolat, 'Muhammed Ali Şah Döneminde İran'ın Siyasi Durumu (1907-1909)', Dicle Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 16 (2016), 327-350; https://dergipark.org.tr/tr/download/article-file/1716703",
-  "ic_not": "Okunan bölüm: sonuç (PDF s. 21-22).",
+  "ic_not": "Okunan bölüm: sonuç (PDF s. 21-22). Denetim 23.12: Sayfa: PDF s. 21-22.",
   "yayin_adayi": true
  }
 ];
