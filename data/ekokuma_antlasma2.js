@@ -186,7 +186,7 @@ window.EKOKUMA_ANTLASMA2 = [
   // ve yalnız ARAC-A2-BAG-0913.js --hepsi yakaladı ("o gün evrende madde YOK"). sebep.t zaten 16'ydı.
   olay: ["1783-04-19", "1787-08-16", "1792-01-10", "1792-06-01"],
   kaynak: "TDV: yas-antlasmasi",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: antlaşma günü ve Turla sınırı): TDV Yaş Antlaşması + Zülfiye Koçak, 1787-1792 Osmanlı Rus Savaşında Değişen Dengeler ve Yaş Antlaşması, Tarih İncelemeleri Dergisi 32/2, 2017, s. 459-490 (10 Ocak 1792 imza; Turla sınır). Maçin 9 Temmuz 1791 ve ordu boykotu bu kaynakta teyit edilmedi."
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: antlaşma günü ve Turla sınırı): TDV Yaş Antlaşması + Zülfiye Koçak, 1787-1792 Osmanlı Rus Savaşında Değişen Dengeler ve Yaş Antlaşması, Tarih İncelemeleri Dergisi 32/2, 2017, s. 459-490 (10 Ocak 1792 imza; Turla sınır). Maçin 9 Temmuz 1791 ve ordu boykotu bu kaynakta teyit edilmedi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV yas-antlasmasi + Koçak, Tarih İncelemeleri Dergisi 32/2 (2017) s.459-490 — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true
 },
 
 // ── 1812 BÜKREŞ ─────────────────────────────────────────────────────────────
@@ -513,6 +513,6 @@ window.EKOKUMA_ANTLASMA2 = [
   zincir:[],
   olay:["1877-04-24|Harbi","1878-03-03|Ayastefanos","1878-07-13|Berlin"],
   kaynak:"TDV: berlin-antlasmasi",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Berlin Antlaşması 13 Temmuz 1878, 64 madde, Bulgaristan prensliği ve Doğu Rumeli, Bosna işgali, Kars-Ardahan-Batum, Kotur, Girit 1868, Tuna, Ermeni ıslahatı): TDV Berlin Antlaşması + AJIL Official Documents 1908 s. 401-424 (birincil metin neşri). Gün düzeyi teyit edilmedi: Kıbrıs devri 4 Haziran, 1 Temmuz ek antlaşması, kongre 13 Haziran açılışı ve heyet üyeleri okunmadı; Boğazlar 1841 atfı metinde yok (md. LXIII 1856 Paris ve 1871 Londra'yı sürdürür)." }
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Berlin Antlaşması 13 Temmuz 1878, 64 madde, Bulgaristan prensliği ve Doğu Rumeli, Bosna işgali, Kars-Ardahan-Batum, Kotur, Girit 1868, Tuna, Ermeni ıslahatı): TDV Berlin Antlaşması + AJIL Official Documents 1908 s. 401-424 (birincil metin neşri). Gün düzeyi teyit edilmedi: Kıbrıs devri 4 Haziran, 1 Temmuz ek antlaşması, kongre 13 Haziran açılışı ve heyet üyeleri okunmadı; Boğazlar 1841 atfı metinde yok (md. LXIII 1856 Paris ve 1871 Londra'yı sürdürür). || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV berlin-antlasmasi + AJIL Official Documents 1908 s.401-424 (birincil metin neşri) — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true }
 
 ];
