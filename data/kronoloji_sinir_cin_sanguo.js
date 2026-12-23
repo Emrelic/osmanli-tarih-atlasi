@@ -517,7 +517,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "bati-jin"
   ],
   "b": "Liu Yuan Pingyang'ı yağmaladı, Jin valisi komutanlığı bırakıp kaçtı",
-  "tur": "toprak-kayip",
+  "tur": "toprak-kazanc",
   "onem": 3,
   "dunya": 2,
   "kapsam": "dis",
@@ -677,7 +677,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "bati-jin"
   ],
   "b": "Jin imparatoru Min Chang'an'da Liu Yao'ya teslim oldu: Chang'an Han-Zhao'ya geçti, Batı Jin sona erdi",
-  "tur": "toprak-kayip",
+  "tur": "toprak-kazanc",
   "onem": 4,
   "dunya": 3,
   "kapsam": "dis",
