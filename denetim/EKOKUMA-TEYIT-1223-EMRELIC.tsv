@@ -213,3 +213,33 @@ tartisma-korint-aratos-akrokorinth-243-242	data/ekokuma_mac2_devlet_h_1215.js	a�
 tartisma-nasiruddevle-hasan-musul-929-935-936	data/ekokuma_mac2_devlet_i_1215.js	kaldı	çelişki: 929/936
 tartisma-ebul-heyca-abdullah-musul-valiligi-904-905	data/ekokuma_mac2_devlet_i_1215.js	kaldı	çelişki: 904/905, atlas günü doğrulanmadı
 tartisma-salih-b-mirdas-halep-1023-1024-1025	data/ekokuma_mac2_devlet_i_1215.js	kaldı	çelişki: 1023/1025
+memluk-ek4-veba-748-749	data/ekokuma_memluk_ek4.js	kaldı	okuma eksik ya da kartta yazmıyor: araç özeti, teyitsiz
+memluk-ek5-aynicalut-mogol-neden-durdu	data/ekokuma_memluk_ek5.js	kaldı	okuma eksik ya da kartta yazmıyor: araç özeti, teyitsiz
+misir-a-fatimi-hilafet-910	data/ekokuma_misir_a.js	kaldı	çelişki: 6/15 Ocak 910
+onem-biz-a-330-hristiyan-sehir-mi	data/ekokuma_onem_bizans_1214.js	açıldı	tek ciddi kaynak okunmuş: A. Berger, Studia Ceranea 10 (2020), s. 11-29
+onem-biz-a-681-bulgaristan-kurulus-tarihi	data/ekokuma_onem_bizans_1214.js	kaldı	okuma eksik ya da kartta yazmıyor: yıl tartışması yalnız özetten
+onem-biz-b-venedik-baharat-tartisma	data/ekokuma_onem_bizans_1214.js	açıldı	tek ciddi kaynak okunmuş: J. Teles e Cunha, RiMe 9/II (2021), s. 77-103
+onem-biz-b-bragadin-deri	data/ekokuma_onem_bizans_1214.js	kaldı	okuma eksik ya da kartta yazmıyor: yalnız özet ve ilk sayfa
+onem-biz-b-bonifacio-basi	data/ekokuma_onem_bizans_1214.js	açıldı	tek ciddi kaynak okunmuş: Villehardouin, çev. F. T. Marzials; N. Choniates, çev. H. J. Magoulias (1984)
+onem-mogol-ogedey-olumu-avrupa	data/ekokuma_onem_mogol_ilhanli_1214.js	açıldı	tek ciddi kaynak okunmuş: U. Büntgen, N. Di Cosmo, Scientific Reports 6 (2016), 25606
+onem-roma-a-0030-carmiha-tarihi	data/ekokuma_onem_roma_1214.js	kaldı	zayıf kaynak: ic_not "tek kısım zayıf" diyor
+onem-roma-a-0132-aelia-bar-kohba-sebep-mi	data/ekokuma_onem_roma_1214.js	açıldı	tek ciddi kaynak okunmuş: P. Schäfer, A Tribute to Geza Vermes (JSOT Suppl. 100, 1990), s. 281-296
+onem-roma-a-0293-tetrarsi-plan-mi	data/ekokuma_onem_roma_1214.js	kaldı	çelişki: Galerius'un atanma günü
+onem-song-yue-fei-dovme	data/ekokuma_onem_song_ming_1214.js	kaldı	okuma eksik ya da kartta yazmıyor: tek kaynağın okunduğu yazmıyor
+onem-tang-wu-bebek-uc-anlati	data/ekokuma_onem_tang_1214.js	kaldı	zayıf kaynak: Wikisource metinleri, modern inceleme okunmadı
+onem-tang-an-lushan-36-milyon	data/ekokuma_onem_tang_1214.js	kaldı	çelişki: Deng'in yorumu kartla ayrışıyor
+temesvar-1552-dusus-gunu-26-27-temmuz	data/ekokuma_osmanli_g2_1220.js	kaldı	çelişki: atlas 27, kaynak 26 Temmuz
+karesi-1345-ilhak-tek-adimda-degil	data/ekokuma_osmanli_g2_1220.js	kaldı	çelişki: atlas maddesinin kapsamıyla
+tartisma-bagdat-1534-alinis-gunu-tdv-28-kasim	data/ekokuma_osmanli_hakem_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Irakeyn Seferi
+tartisma-selanik-1912-teslim-gunu-tdv-26-ekim	data/ekokuma_osmanli_hakem_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Selânik
+tartisma-aden-1839-ingiliz-yerlesmesi-1802-antlasmasi-tdv	data/ekokuma_osmanli_hakem_1214.js	kaldı	çelişki: 1802 antlaşması, atlas günü
+tartisma-ilk-osmanli-akcesi-1326-1327-tdv	data/ekokuma_osmanli_hakem_1214.js	kaldı	çelişki: ilk akçe iddiası
+tartisma-filibe-1363-eman-mi-kusatma-mi-765-1364	data/ekokuma_osmanli_tdv_1214.js	kaldı	çelişki: eman/kuşatma, yıl
+tartisma-anagni-1303-bonifacius-esir-ve-istifa-talebi	data/ekokuma_papalik_a_1214.js	kaldı	çelişki: istifa, TDV ile makale
+tartisma-avignon-papaligi-yillari-1305-1309-1377-1378	data/ekokuma_papalik_a_1214.js	kaldı	çelişki: başlangıç ve bitiş yılları
+roma-aspar-471-etnik-cephe-mi	data/ekokuma_roma_antik_b_1212.js	kaldı	çelişki: Patricius'un akıbeti
+roma-pharsalus-sag-sol-karisikligi	data/ekokuma_roma_antik_b_1212.js	açıldı	tek ciddi kaynak okunmuş: W. E. Gwatkin Jr., Transactions of the American Philological Association 87 (1956), s. 109-124
+roma-zama-hannibal-scipio-gorusmesi	data/ekokuma_roma_antik_b_1212.js	kaldı	zayıf kaynak: bildiri, ikinci okumayla derece ayrışıyor
+tartisma-trabzon-kurulus-1204	data/ekokuma_roma_bizans_1212.js	kaldı	çelişki: 1198/1204
+bizans-mora-fetih-tarihi-862-864	data/ekokuma_roma_bizans_b_1212.js	kaldı	çelişki: atlas günleri teyit edilemedi
+bizans-kariye-tarih-1317	data/ekokuma_roma_bizans_b_1212.js	kaldı	çelişki: atlas maddesi 1321 ile
