@@ -1,0 +1,52 @@
+# Kişi kartı bağımsız denetimi 23.12.2026; tohum 1223. Ölçüt: metin açılıp okunmuş + gün/olgu metinde aynen var + ic_not’ta sayfa/bölüm. Sayfasız kısa web maddesi tamamı okunduysa SAĞLAM sayıldı.
+# Örneklem: yalnız yayin_adayi=true. B partileri: 1 = fdca94128+5b521b0da (14 kart), 2 = 44a19ed30 (13), 3 = d1cd5be6a+d4a2daf66+208526bcd (38), 4 = 9d12a1132 (22); her birinden 5. C: notunda WebFetch/parça/alıntı/bölüm geçen 12 karttan 4 + kalanlardan 4. A: 137 karttan 8. Betik: random.Random(1223), sıra B1-B4, C, A.
+dosya	kart id	hüküm	sorunlu cümle	okunan kaynak/bölüm	öneri
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-sah-abbas-1	SAĞLAM-SAYFA-EKSİK		Matthee, Iranian Studies 58: Cambridge PDF, ilgili bölümler	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-sah-abbas-1	SAĞLAM-SAYFA-EKSİK		Matthee IrS PDF + JRAS 2023 giriş (makale Nâdir Şah üzerine; Abbas paragrafı girişte)	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-husrev-perviz	OKUNAMADI		escholarship 1rp8c11b: HTTP 202, boş gövde (bot denetimi), dolanılmadı	Kaynak alanı yalnız tezin ÖZETİNİ gösteriyor: metin açılsa da ölçütü karşılamaz; tez bölümü okunmalı
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-sah-ismail	SAĞLAM		Deniz, Türkiyat 33/2: PDF özet + gövde + Sonuç	
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-sah-ismail	SAĞLAM-SAYFA-EKSİK		Matthee IrS PDF + Deniz Sonuç	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-aga-muhammed-han	SAĞLAM-SAYFA-EKSİK		Ateş: DergiPark PDF, giriş, Tiflis bölümü, Sonuç	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-husrev-1	SAĞLAM-SAYFA-EKSİK		Yücel, Cedrus VIII: PDF, özet ve ilgili bölümler	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-gazan-han	SAĞLAM-SAYFA-EKSİK		Kamola tezi: UW deposu PDF, Gazan bölümü	ic_not’a okunan sayfa/bölüm aralığını yaz (tez çok uzun)
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-gazneli-mahmud	SAĞLAM-SAYFA-EKSİK		Durdu: DergiPark PDF, giriş ve ilgili bölümler	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-tahmasb-1	SAĞLAM-SAYFA-EKSİK		Stanfield-Johnson PDF; Baharlu PDF (özet, Kazvin); Dağlar PDF (giriş, I. evre)	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-omer-b-abdulaziz	SAĞLAM		Yüksel: Van İlahiyat 8/12 sayı PDF’i, s.27-48 makalesi	
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-harun-resid	SAĞLAM-SAYFA-EKSİK		Seçen PDF (İngilizce); Karakuş PDF Sonuç	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-abdulmelik	SAĞLAM		Erkoçoğlu, İSTEM 8 PDF: özet, giriş, para reformu	
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-sargon-akad	SAĞLAM-SAYFA-EKSİK		Emir: PDF, doğum efsanesi, gözden düşme, Sonuç	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-seffah	KUSURLU	"""Aynı yazar, kısa saltanatı yüzünden Abbâsî hanedanının asıl kurucusunun o değil ... Mansûr olduğunu belirtir"": makalede kurucunun Mansûr olduğu var, ""kısa saltanatı yüzünden"" nedenselliği yok"	Akkuş: DergiPark PDF, giriş ve Seffâh bölümü	"""kısa saltanatı yüzünden"" ibaresini çıkar"
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-nasiruddin-sah	KUSURLU	"""... veliahttı ve 1848’de Kaçar tahtına çıktı"": 1848 tahta çıkış yılı makalede geçmiyor (1848 yalnız Erzurum görüşmeleri ve kaynakça)"	Aslan: DergiPark PDF, özet, giriş, gövde, Sonuç	Yılı çıkar ya da akademik kaynağıyla ver
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-nasiruddin-sah	SAĞLAM-SAYFA-EKSİK		Aslan PDF, Sonuç	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-sahruh	SAĞLAM-SAYFA-EKSİK		Söylemez: DergiPark PDF, Şahruh bölümü	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	hatirlandi-nasir-lidinillah	SAĞLAM-SAYFA-EKSİK		Turan: DergiPark PDF (harf bozulmalı metin), özet ve strateji bölümü	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_b_1223.js	kimdir-adududdevle	KUSURLU	"""949’da amcası İmâdüddevle’nin ölümüyle Fars’ın başına geçti; 977’de Bağdat’ta Bahtiyâr’ı bertaraf ederek Irak’a da hâkim oldu"" ve ""983’te Bağdat’ta öldü; Büveyhî birliği sonrasında çözülmeye başladı"": bu olgular kaynakta yok (ic_not: atlas maddelerinden alınmış)"	Uç (çev.): DergiPark PDF, giriş, vakıf/kütüphane/hastane, sonuç	Cümleleri çıkar ya da akademik kaynağa bağla; atlas maddesi dayanak olamaz
+data/ekokuma_kisi_emrelic_c_1223.js	kimdir-yi-seong-gye	SAĞLAM-SAYFA-EKSİK		encykorea E0059033 + E0041212: sayfa metni	Kartı yazan araç alıntısıyla okumuş (ic_not); denetimde asıl metinle doğrulandı. ic_not’u bölüm aralığıyla yenile
+data/ekokuma_kisi_emrelic_c_1223.js	hatirlandi-alaeddin-halaci	SAĞLAM-SAYFA-EKSİK		Kortel, Belleten tam metin	Kartı yazan araç alıntısıyla okumuş (ic_not); denetimde asıl metinle doğrulandı. ic_not’u bölüm aralığıyla yenile
+data/ekokuma_kisi_emrelic_c_1223.js	kimdir-meiji	KUSURLU	"""1889’da imparator yeni anayasayı bahşetti"": atıf verilen iki sayfada anayasa için 1889 yok; metin ""adoption ... in 1890"" ve ""came into effect in 1890"" diyor"	Dower, toa_essay02 ve 03: sayfa metni (yazar adı görünmüyor)	1889’u kaynağıyla ekle ya da çıkar; yazar atfını doğrula
+data/ekokuma_kisi_emrelic_c_1223.js	kimdir-alaeddin-halaci	SAĞLAM-SAYFA-EKSİK		Kortel, Belleten tam metin	Kartı yazan araç alıntısıyla okumuş (ic_not); denetimde asıl metinle doğrulandı. ic_not’u bölüm aralığıyla yenile
+data/ekokuma_kisi_emrelic_c_1223.js	hatirlandi-abdurrahman-3	SAĞLAM-SAYFA-EKSİK		Küskü değerlendirmesi: İÜ Press PDF s.333-337 (tamamı)	ic_not’a s.333-337 yaz
+data/ekokuma_kisi_emrelic_c_1223.js	kimdir-melik-kamil	SAĞLAM-SAYFA-EKSİK		Karakaş-Özbek: DergiPark PDF, antlaşma ve dostluk bölümleri	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_c_1223.js	kimdir-asoka	SAĞLAM-SAYFA-EKSİK		Kayalı-Hakman: DergiPark PDF, Aşoka bölümleri	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_c_1223.js	kimdir-minamoto-yoritomo	OKUNAMADI		escholarship 6z19998k: HTTP 202, boş gövde (bot denetimi), dolanılmadı	Metin erişilebilir bir yoldan okunup sayfa aralığı yazılmalı; kart sahibinin okuması da aramayla (ic_not)
+data/ekokuma_kisi_emrelic_a_1223.js	kimdir-theodosius1	KUSURLU	"kisa: ""imparatorluğu son kez tek elde toplayan hükümdardır"": maddede ""son kez"" yargısı yok"	Treccani EI (Bersanetti 1937): sayfa metni	İbareyi çıkar; kaynak alanına yazarı yaz (imza sayfada var)
+data/ekokuma_kisi_emrelic_a_1223.js	hatirlandi-nikephoros-ii-phokas	SAĞLAM		Treccani EI (Pernice 1934): maddenin tamamı	
+data/ekokuma_kisi_emrelic_a_1223.js	kimdir-marcus-aurelius	SAĞLAM-SAYFA-EKSİK		Treccani EI: tarih bölümü (yazarlar Paribeni, Coppola, Calogero sayfada görünüyor)	ic_not’a okunan sayfa/bölüm aralığını yaz; yazar adlarını ekle
+data/ekokuma_kisi_emrelic_a_1223.js	kimdir-philippos2-makedon	SAĞLAM-SAYFA-EKSİK		Treccani Dizionario di Storia (tamamı) + EI Momigliano (ilgili bölümler)	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_a_1223.js	kimdir-ioannes-i-tzimiskes	SAĞLAM		Treccani on line: maddenin tamamı	
+data/ekokuma_kisi_emrelic_a_1223.js	hatirlandi-dionysios1	SAĞLAM-SAYFA-EKSİK		Treccani EI Momigliano: giriş değerlendirmesi ve son bölüm	ic_not’a okunan sayfa/bölüm aralığını yaz
+data/ekokuma_kisi_emrelic_a_1223.js	hatirlandi-ioannes6-kantakuzenos	SAĞLAM		Treccani EI (Pernice 1933): maddenin tamamı	
+data/ekokuma_kisi_emrelic_a_1223.js	hatirlandi-konstans-ii	SAĞLAM		Treccani EI (Pernice 1931): maddenin tamamı	
+
+## ÖZET
+dosya	SAĞLAM	SAĞLAM-SAYFA-EKSİK	KUSURLU	OKUNAMADI
+data/ekokuma_kisi_emrelic_b_1223.js	3	13	3	1
+data/ekokuma_kisi_emrelic_c_1223.js	0	6	1	1
+data/ekokuma_kisi_emrelic_a_1223.js	4	3	1	0
+
+## İZİNSİZ KOPYA TARAMASI (B 87, C 30, A 138 kartın tamamı; kaynak + ic_not alanları)
+sonuç	archive.org, libgen, sci-hub, z-lib, anna’s archive, academia.edu, researchgate, scribd, wayback ve benzeri eşleşme: 0 kart. Şüpheli kart yok; archive.org yüklemesi olmadığından kamu malı değerlendirmesi gerekmedi.
+URL alan adları A	treccani.it, perseus.tufts.edu, attalus.org
+URL alan adları B	oracc.museum.upenn.edu, dergipark.org.tr, escholarship.org, digital.lib.washington.edu, doi.org
+URL alan adları C	dergipark.org.tr, encykorea.aks.ac.kr, escholarship.org, belleten.gov.tr, iis.ac.uk, visualizingcultures.mit.edu
+sınır	B’de 61, C’de 4 kartın kaynağında URL yok (DOI ya da künye): hangi kopyadan okunduğu karttan anlaşılamaz. Örneklemde bunlar yayıncı, DergiPark ya da üniversite deposundan açıldı.
