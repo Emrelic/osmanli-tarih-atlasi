@@ -5594,6 +5594,16 @@ window.DEVLETLER = [
     { kimlik:"m-025065", odak_yer:["Delhi"], t:"1526-04-21", tur:"son", b:"Birinci Pânîpet Savaşı: Bâbür İbrâhîm-i Lûdî'yi yendi; Lûdî hanedanı ve Delhi Sultanlığı sona erdi", kaynak:"TDV «Delhi Sultanlığı»: 21 Nisan 1526" }
   ]
 },
+// SINIR-DUNYA-1223: Bâbür'ün Panipat öncesi Kâbil beyliği. harita:"babur-imparatorlugu" ⇒ ayrı boya gerekmez.
+// P4-KUME2-1113 kararı (imparatorluk künyesi 1526'da başlar) korunur; bu dilim ayrı künyedir.
+{ id:"babur-kabil", ad:"Bâbür'ün Kâbil Beyliği", tur:"devlet", bolge:"guney-asya", f:"1504-10-01", t:"1526-04-21", baskent:"Kâbil", harita:"babur-imparatorlugu",
+  ozet:"Timurlu şehzadesi Bâbür'ün Ekim 1504'te Kâbil ile Gazne'yi alarak kurduğu, 1526 Panipat zaferine dek süren beylik; Bâbürlü İmparatorluğu'nun öncülü.",
+  kaynak:"Babur-nama, İng. çev. A. S. Beveridge, Londra 1922, c. I, s. 199 (archive.org baburnamainengli01babuuoft): H. 910 Rebîülâhir'in son on günü (Ekim 1504) «I obtained and made subject to me Kabul and Ghazni and their dependent districts»",
+  kronoloji:[
+    { kimlik:"m-200181", t:"1504-10-01", tur:"kurulus", b:"Bâbür Kâbil ile Gazne'yi aldı", odak_yer:["Kâbil"], kaynak:"Babur-nama, İng. çev. A. S. Beveridge, Londra 1922, c. I, s. 199 (archive.org baburnamainengli01babuuoft): H. 910 Rebîülâhir'in son on günü (Ekim 1504) «I obtained and made subject to me Kabul and Ghazni and their dependent districts»" },
+    { kimlik:"m-200182", t:"1526-04-21", tur:"son", b:"Panipat zaferiyle Kâbil beyliği Bâbürlü İmparatorluğu'na dönüştü", odak_yer:["Kâbil"], kaynak:"TDV, «Hindistan» maddesi (islamansiklopedisi.org.tr/hindistan): «21 Nisan 1526’da Pânîpet zaferini kazanarak Hindistan’a yerleşti»" }
+  ]
+},
 { id:"babur-imparatorlugu", ad:"Bâbürlü (Timurlu-Hint) İmparatorluğu", tur:"imparatorluk", bolge:"guney-asya",
   f:"1526-04-21", t:"1857-09-21", baskent:"Delhi / Agra", harita:"babur-imparatorlugu",
   ozet:"Bâbür'ün Birinci Panipat zaferiyle kurduğu, Ekber, Cihangir, Şah Cihan ve Evrengzîb dönemlerinde Hindistan'ın büyük bölümüne hâkim olan İslâm imparatorluğu; 1857 Büyük Ayaklanması sonrası İngilizler tarafından resmen kaldırıldı. (kaynak: TDV, madde: babur — yalnız kurucusu için; imparatorluğun devamı standart akademik kaynağa göre)",
@@ -9591,6 +9601,17 @@ window.DEVLETLER = [
     { kimlik:"m-030174", odak_yer:["Atfîh"], t:"1952-07-26", tur:"hukumdar", b:"Hür Subaylar darbesiyle Kral Faruk tahttan indirildi (oğlu II. Fuad adına naiplik dönemi başladı)", kaynak:"standart akademik/ansiklopedik (1952 Mısır Devrimi) — TDV kapsam dışı bu tarih için, ayrıca doğrulanmalı" },
     { kimlik:"m-030189", odak_yer:["Atfîh"], t:"1953-06-18", tur:"son", b:"Mısır Cumhuriyeti ilan edildi, monarşi resmen kaldırıldı", kaynak:"standart akademik/ansiklopedik — künyenin t: alanıyla (1953-06-18) birebir uyumlu" }
   ] },
+// SINIR-DUNYA-1223: Uryanhay (Tuva) Rus himayesi. harita:"rusya" ⇒ ayrı boya gerekmez (renkler.py dokunulmadı).
+{ id:"uryanhay-himayesi", ad:"Uryanhay (Tuva) — Rus himayesi", tur:"devlet", bolge:"sibirya-bozkir", f:"1914-04-17", t:"1921-08-14", baskent:"Belotsarsk", harita:"rusya",
+  tabi:[{ f:"1914-04-17", t:"1917-03-15", ust:"rusya" }, { f:"1917-03-15", t:"1917-11-07", ust:"rusya-gecici-hukumet" }],
+  ozet:"Qing'den 1911-12'de kopan Tannu Uryanhay, 1914'te II. Nikolay'ın onayıyla Rus himayesine alındı; ilhak edilmedi, iç yönetim Tuva noyonlarında kaldı. 1918-1921'de Sovyet, Kolçak, Moğol ve Çin güçleri arasında çekişmeli oldu; 1921'de Tannu Tuva ilan edildi.",
+  kaynak:"D. Shurkhuu (Moğolistan Bilimler Akademisi), «Similarities and Differences between Mongolia and Tuva in the Evolution of Bilateral Ties», Senri Ethnological Studies 86 (2014), s. 127-144, özellikle s. 137 (https://minpaku.repo.nii.ac.jp/record/2416/files/SES86_12.pdf) · K. A. Biçeldey, Новые исследования Тувы 2014/3 (https://nit.tuva.asia/nit/article/download/126/257/245; yazar Tuva eğitim bakanı, yıldönümü bildirisi) · A. A. Samdan, «Усиление российского политического влияния и административная реформа в Туве», Oriental Studies 39/5 (2018), s. 2-13 (https://kigiran.elpub.ru/jour/article/download/1398/1653)",
+  ic_not:"Himaye gizli tutuldu, uluslararası antlaşmaya bağlanmadı (Samdan). 1917 sonrası himaye ilişkisinin sona erme günü kaynaklarda belirsiz (Biçeldey: hukuken 1924'e dek); tabi: yalnız 7 Kasım 1917'ye dek yazıldı.",
+  kronoloji:[
+    { kimlik:"m-200152", t:"1914-04-17", tur:"kurulus", b:"Tuva (Uryanhay) Rus himayesine alındı", odak_yer:["Kızıl (Hem-Beldir, Belotsarsk)"], kaynak:"K. A. Biçeldey, Новые исследования Тувы 2014/3 (https://nit.tuva.asia/nit/article/download/126/257/245; yazar Tuva eğitim bakanı, yıldönümü bildirisi) · D. Shurkhuu (Moğolistan Bilimler Akademisi), «Similarities and Differences between Mongolia and Tuva in the Evolution of Bilateral Ties», Senri Ethnological Studies 86 (2014), s. 127-144, özellikle s. 137 (https://minpaku.repo.nii.ac.jp/record/2416/files/SES86_12.pdf)" },
+    { kimlik:"m-200154", t:"1921-08-14", tur:"son", b:"Tannu Tuva Halk Cumhuriyeti ilan edildi; himaye dönemi sona erdi", odak_yer:["Kızıl (Hem-Beldir, Belotsarsk)"], kaynak:"nit.tuva.asia, Novye Issledovaniya Tuvy (m-017654'ün kaynağı)" }
+  ]
+},
 { id:"tannu-tuva", ad:"Tannu Tuva Halk Cumhuriyeti", bolge:"sibirya-bozkir", f:"1921-08-14", t:"1944-10-11",
   ozet:"Rus İç Savaşı'nda Kızıl Ordu desteğiyle 14 Ağustos 1921'de kurulan, resmen hiçbir devletçe (SSCB hariç, 1926) tanınmayan ama fiilen bağımsız uydu devlet; 1944'te (site ufkunun dışında) SSCB'ye katıldı.",
   kaynak:"lex.dk, Tuva — «En national, men sovjetisk inspireret kongres erklærede i 1921 Tuva for et formelt selvstændigt land / I 1944 blev det imidlertid annekteret»", ic_not:"DUNYA-1102 2. geçiş G: teyit tek kaynak. Önceki kaynak (bulunamadı — TDV kapsam dışı (Moğolistan/Sibirya bozkır tarihi TDV'nin kapsamadı) dayanak olamaz, değiştirildi. Yalnız yıl düzeyinde teyit (1921, 1944); gün (14 Ağustos / 11 Ekim) kaynakla teyit edilemedi.",
