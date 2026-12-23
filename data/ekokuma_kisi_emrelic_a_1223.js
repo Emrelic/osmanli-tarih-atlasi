@@ -923,5 +923,117 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana (1937), \"VALENTE imperatore\", yazar Alberto Gitti: https://www.treccani.it/enciclopedia/valente-imperatore_(Enciclopedia-Italiana)/",
   "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Gitti 1937.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-theodosios-ii",
+  "baslik": "II. Theodosios kimdir?",
+  "olay": [
+   "0450-07-28|II. Theodosios attan düşerek öldü"
+  ],
+  "kisa": "II. Theodosios, çocukken tahta çıkan ve adını taşıyan ilk büyük imparatorluk yasaları derlemesini yayımlayan Doğu Roma imparatorudur.",
+  "metin": "401 Nisan'ında doğdu, ertesi Ocak'ta taç giydi ve babası Arcadius'un ölümüyle 1 Mayıs 408'de tahta geçti. Naipliği önce praefectus Anthemius, onun ölümünden sonra ablası Pulcheria yürüttü; Pulcheria 414'te Augusta unvanını aldı ve kardeşi ergin olduktan sonra da yönetimde üstünlüğünü korudu. Theodosios siyasetten çok okumaya ve kitap süslemeye ilgi duydu. 425'te Konstantinopolis'te yüksek okul kuruldu; 438'de Konstantinos'tan beri çıkan imparatorluk yasalarını toplayan Codex Theodosianus yayımlandı. 421-422'de Perslerle kısa savaşı kazandı; 441'den sonra Hun baskısını görüşmeler ve toprak bırakarak göğüsledi. 450'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"TEODOSIO II imperatore di Oriente\", yazar Angelo Pernice ve Gaetano Scherillo: https://www.treccani.it/enciclopedia/teodosio-ii-imperatore-di-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice-Scherillo 1937. Madde Efes \"brigantaggio\" konsiline 444 yılı veriyor (bilinen 449); karta yıl yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-theodosios-ii",
+  "baslik": "II. Theodosios nasıl hatırlandı?",
+  "olay": [
+   "0450-07-28|II. Theodosios attan düşerek öldü"
+  ],
+  "kisa": "İtalyan ansiklopedisi onu siyasete az eğilimli \"hattat\" diye anar, ama yasa derlemesiyle okulu ona bağlar.",
+  "metin": "Treccani maddesine göre Theodosios'un kamu hayatına eğilimi azdı; edebiyatla ve katı ahlakla yetiştirilmişti, siyasetten çok çalışmalarıyla uğraşırdı. Şiir ve ayin kitaplarını kopyalayıp minyatürlerle süslemedeki ustalığı ona \"hattat\" lakabını kazandırdı. Ama aynı madde, yüksek okulun kuruluşunun ve Codex Theodosianus'un öncelikle ona borçlu olunduğunu hatırlatır. Efes'te \"Haydutlar Konsili\" diye anılan toplantıda gösterilen şiddeti ise hükümetinin ağır ve son eylemi sayar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"TEODOSIO II imperatore di Oriente\", yazar Angelo Pernice ve Gaetano Scherillo: https://www.treccani.it/enciclopedia/teodosio-ii-imperatore-di-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice-Scherillo 1937. Madde Efes \"brigantaggio\" konsiline 444 yılı veriyor (bilinen 449); karta yıl yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-zenon",
+  "baslik": "Zenon kimdir?",
+  "olay": [
+   "0491-04-09|Zenon öldü"
+  ],
+  "kisa": "Zenon, İsauria kökenli bir komutanken imparator olan, bir ara tahtını yitirip geri alan Doğu Roma hükümdarıdır.",
+  "metin": "430 dolayında İsauria'da doğdu; 468'de I. Leon'un kızı Ariadne ile evlendi ve muhafız komutanı oldu. Got komutanı Aspar'la üstünlük mücadelesini kazandı; Aspar 471'de öldürüldü. 474'te I. Leon ölünce küçük oğlu II. Leon için naip oldu, çocuk aynı yıl ölünce tek imparator kaldı. 476'da Basiliscus tahtı ele geçirdi; Zenon sonradan dönüp rakibini devirdi. Ardından Marcianus ve Illus destekli Leontius ayaklanmalarını bastırdı. Theodorik'le anlaşıp Ostrogotları Odoacer'ın üzerine yöneltti. 482'de dinî tartışmaları bitirmek için Henotikon'u çıkardı. 9 Nisan 491'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"ZENONE imperatore romano d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/zenone-imperatore-romano-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1937. Madde dönüşü 477 yazı olarak verir; kişi kaydı hakemli kararla Ağustos 476; karta dönüş yılı yazılmadı. \"Nasıl hatırlandı\" kartı yazılmadı: madde değerlendirme içermiyor.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-konstans-ii",
+  "baslik": "II. Konstans kimdir?",
+  "olay": [
+   "0668-07-15|II. Konstans Syrakusa'da (Sicilya) hamamda öldürüldü"
+  ],
+  "kisa": "II. Konstans, Arap ilerleyişiyle uğraşan, İtalya'ya sefere çıkan ve Sicilya'da öldürülen Herakleios hanedanı imparatorudur.",
+  "metin": "630'da doğdu; askerî bir ayaklanmayla Herakleonas devrilince 641'de tek imparator ilan edildi ve 648'e kadar Senato'nun vesayetinde kaldı. 648'de Hristiyan inancındaki tek-çift irade tartışmasını yasaklayan Typos'u yayımladı; karşı çıkan Papa Martinus'u sürgüne gönderdi. Thema düzenini genişletti. 654'ten sonra Likya açıklarında Araplara yenildi; 659'da Muaviye ile barış yaptı ve Makedonya'daki Slavlar üzerine yürüdü. 662'de İtalya'ya geçti, Benevento'yu kuşattı, sonunda Syrakusa'ya yerleşti. 15 Temmuz 668'de hamamda bir görevlinin ağır bir kapla başına vurmasıyla öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"COSTANTE II, Imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/costante-ii-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1931. Madde Typos ve 659 barışı dışında gün vermez.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-konstans-ii",
+  "baslik": "II. Konstans nasıl hatırlandı?",
+  "olay": [
+   "0668-07-15|II. Konstans Syrakusa'da (Sicilya) hamamda öldürüldü"
+  ],
+  "kisa": "Pernice, girişimlerinin yetersiz kaldığını ama boşa gitmediğini; halkın ise ondan nefret ettiğini yazar.",
+  "metin": "Angelo Pernice'ye göre Konstans dış düşmanlara karşı büyük işlere girişti, ama başarıyı sağlayacak araçlarla yürütemedi. Yine de çabası boşuna değildi: Arapların ilerleyişi sürekli engellendi, yayılma hızları kırıldı ve imparatorluğun can damarları kurtuldu. Aynı yazar, İtalya'da Papa Martinus'a yapılanlar yüzünden nefret edildiğini, başkentte merkezi Batı'ya taşımak istemekle suçlandığını, Sicilya, Calabria ve Sardunya'da ağır vergiler yüzünden sevilmediğini aktarır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1931), \"COSTANTE II, Imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/costante-ii-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1931. Madde Typos ve 659 barışı dışında gün vermez.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-iustinianos-ii",
+  "baslik": "II. Iustinianos kimdir?",
+  "olay": [
+   "0695-01-01|II. Iustinianos devrildi, burnu ve dili kesilip Kırım'a sürüldü"
+  ],
+  "kisa": "II. Iustinianos, tahttan indirilip burnu kesildikten sonra geri dönen Herakleios hanedanının son imparatorudur.",
+  "metin": "685'te babası IV. Konstantinos'un yerine on altı yaşında geçti. Halife Abdülmelik ile barışı bozup Ermenistan, Kafkasya ve Suriye'de savaştı; 689'da halife barış istemek zorunda kaldı. Bulgarları püskürttü, çok sayıda Slav'ı Anadolu'ya yerleştirdi. 690'da Sebastopolis yakınında yenildi. 695'te general Leontios'un ayaklanmasıyla devrildi, burnu kesilip Kherson'a sürüldü. Hazarlara, sonra Bulgar hanı Tervel'e sığındı; 705'te onun yardımıyla Konstantinopolis'e döndü ve korkunç bir öç aldı. 711'de Kherson'a gönderdiği donanma ona karşı ayaklandı; Iustinianos yakalanıp başı kesildi.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1933), \"GIUSTINIANO II, imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/giustiniano-ii-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1933. \"Dil kesilmesi\" bu maddede yok; karta alınmadı. \"Nasıl hatırlandı\" kartı yazılmadı: madde değerlendirme içermiyor (yalnız kısa nitelemeler).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-theophilos",
+  "baslik": "Theophilos kimdir?",
+  "olay": [
+   "0829-10-01|II. Mikhail öldü, Theophilos tahta çıktı"
+  ],
+  "kisa": "Theophilos, ikona kırıcılığının son imparatoru olan ve Abbâsîlerle savaşan Frigya (Amorion) hanedanı hükümdarıdır.",
+  "metin": "829'dan 842'ye kadar hüküm sürdü. İkona yanlılarını sert biçimde kovuşturdu; bu siyaset özellikle manastırların gücünü kırmayı amaçlıyordu. Yönetimi titizdi, devlet bütçesini kısa sürede güçlendirdi ve yapı işlerine ağırlık verdi. 831'de Kilikya'ya girip bir Müslüman ordusunu yendi, sonraki iki yılda yenilgiler aldı. 837'de Zapetra'yı yıktı, Melitene'yi yağmaladı; 838'de halife Mu'tasım Anadolu'ya girip hanedanın memleketi Amorion'u aldı. Venedik, Batı imparatoru ve Kurtuba'ya başvurdu; 841'de ateşkes yaptı. Ocak 842'de öldü, tahtı çocuk III. Mikhail'e kaldı.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"TEOFILO imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/teofilo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1937.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-theophilos",
+  "baslik": "Theophilos nasıl hatırlandı?",
+  "olay": [
+   "0829-10-01|II. Mikhail öldü, Theophilos tahta çıktı"
+  ],
+  "kisa": "Pernice'ye göre en sert karşıtları bile onun olağanüstü nitelikli bir hükümdar olduğunu kabul eder.",
+  "metin": "Angelo Pernice, Theophilos'un din siyaseti bir yana, en azılı karşıtlarının bile onun üstün nitelik ve yeteneklerini tanıdığını yazar. Onda katı adalet duygusu, uyrukların refahına gösterdiği özen ve devlet bütçesini kısa sürede parlak duruma getiren titiz yönetimi beğenilirdi. Yapı faaliyeti de saltanatını Bizans tarihinin en görkemli dönemlerinden biri yapar. Buna karşılık ikona yanlılarına karşı kovuşturmanın onun döneminde ağır olduğunu gizlemez.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana (1937), \"TEOFILO imperatore d'Oriente\", yazar Angelo Pernice: https://www.treccani.it/enciclopedia/teofilo-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "TEK KAYNAKLI (kişi kartı, EMRELİC-A 23.12). Sayfa metni 23.12.2026'da açılıp okundu; uzun maddelerde yalnız ilgili bölümler okundu. Pernice 1937.",
+  "yayin_adayi": true
  }
 ];
