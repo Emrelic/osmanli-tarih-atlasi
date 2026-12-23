@@ -1040,7 +1040,7 @@ Ceviri.ekle("uz","devlet",{
 "karakoyunlu":["Qora Qoʻyunlu davlati", "91bd7796"],
 "karaman":["Qoramonoʻgʻillari", "311befd7"],
 "karesi":["Qorasioʻgʻillari", "8ffe683f"],
-"karga":["Karga (Apsáalooke)", "4ab1d0d5"],
+"karga":["Qargʻa (Apsáalooke)", "4ab1d0d5"],
 "karintiya-dukaligi":["Karintiya gersogligi", "05ed946d"],
 "karkota":["Karkota sulolasi (Kashmir)", "f5e57119"],
 "karluk":["Qarluq davlati (Yabgʻu -> Qora-oʻrda)", "4352e3b8"],

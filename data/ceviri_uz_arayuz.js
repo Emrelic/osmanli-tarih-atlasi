@@ -1003,7 +1003,7 @@ Ceviri.ekle("uz","arayuz",{
 "K# — Hanedan üyeleri ve vâlide sultanlar":["K# — Sulola aʼzolari va valida sultonlar", "2f4eb961"],
 "K# — Komutanlar ve denizciler":["K# — Qoʻmondonlar va dengizchilar", "f653f459"],
 "K# — Padişahlar":["K# — Sultonlar", "f567d5a5"],
-"K# — Sadrazamlar":["K# — Sadrazamlar", "ebfd9227"],
+"K# — Sadrazamlar":["K# — Sadri aʼzamlar", "ebfd9227"],
 "K# — Taht mücadelesini kaybedenler":["K# — Taxt kurashida magʻlub boʻlganlar", "0001a241"],
 "KOŞU":["YUGURISH", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Interaktiv tarix atlasi", "a099f3bc"],
