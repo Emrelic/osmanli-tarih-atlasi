@@ -2174,3 +2174,9 @@ Kartlar gizli (`yayin_adayi:false`); şüpheler teyit ajanının okuması, kayna
 | B-EMRELIC-1223-KART7 | 23.12 | EMRELİC 23 ARALIK | Metin şüphesi: memluk-berid | metinde iç not. Gereken: ilgili cümleyi doğrulayan ya da çürüten akademik kaynak okuması. | Genel koordinatör: kart açılmadan önce düzeltilir. | açık |
 | B-EMRELIC-1223-KART8 | 23.12 | EMRELİC 23 ARALIK | Metin şüphesi: tartisma-danismendli-gumustegin-oldu-1104-mu-1105-mi | metinde “iki yıl farkı” yazıyor, 1104 ile 1105 arası bir yıl. Gereken: ilgili cümleyi doğrulayan ya da çürüten akademik kaynak okuması. | Genel koordinatör: kart açılmadan önce düzeltilir. | açık |
 | B-EMRELIC-1223-KART9 | 23.12 | EMRELİC 23 ARALIK | Metin şüphesi: onem-mogol-ogedey-olumu-avrupa | metindeki Haw iddiaları yalnız özetten okunmuş. Gereken: ilgili cümleyi doğrulayan ya da çürüten akademik kaynak okuması. | Genel koordinatör: kart açılmadan önce düzeltilir. | açık |
+
+## EMRELİC 23.12.2026 — alansız açık tartışma kartları teyidi
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| B-EMRELIC-1223-ACIK1 | 23.12 | EMRELİC 23 ARALIK | Teyitsiz, gizlendi: rusya-altin-orda-statu-tartismasi | Tek dayanak encyclopedia.com; "parça mı vasal mı" tartışması açılabilen akademik kaynakta doğrulanamadı (russian-history.ru zaman aşımı, cyberleninka 403). Gereken: Trepavlov 2021 ya da Halperin/Gorskii tam metni. | Kaynağa erişebilen oturum. | açık |
