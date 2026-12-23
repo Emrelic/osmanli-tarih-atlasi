@@ -173,6 +173,21 @@ erken dönemde de yapmış — 41 kez. Eksik olan pratik değil, **yazılı öl�
 | Ele geçiren orayı **kendi idaresine kattıysa** — kendi vergisini topluyor, kendi defterine giriyor, bir idarî birime bağlanıyorsa | **`s:` / `d:`** (sahiplik) — bu bir FETİHtir |
 | Ele geçiren orayı **kendi toprağı saymıyorsa**, eski sahibin iddiası sürüyorsa, devir geçici/askerî anlaşılıyorsa | **`isg:`** (işgal) |
 
+🔴 **İKİ KATMAN — 1932 sınırı** (Emre kararı 23 Aralık 2026, "Evet, hepsinde"; kapsam yorumu
+MACAIR 23.12, Emre'ye bildirilecek):
+- **7 Ocak 1932 (Stimson Doktrini; zemini Kellogg-Briand 1928) ve sonrası — TEK ÖLÇÜT:**
+  sahiplik (`s:`/`d:`) ancak **antlaşma, rıza ya da uluslararası genel kabul** ile değişir.
+  Tanınmayan fiilî işgal/ilhak, ilhak yasası çıkarılmış olsa bile, **her yerde `isg:`**dir;
+  sahip değişmez. Yukarıdaki tablonun "kendi idaresine kattıysa `s:`" satırı bu dönemde
+  yalnız uluslararası kabul varsa uygulanır. Örnekler: Baltık 1940-1991 (Welles Bildirisi
+  23.07.1940; Baltık devletleri hukuken sürer), Gazze/Batı Şeria 1967 sonrası, Golan, Doğu
+  Kudüs, Ürdün'ün 1950 Batı Şeria ilhakı, K. Kıbrıs 1974, Kırım 2014, Batı Sahra, Abhazya,
+  G. Osetya, Transdinyester, Karabağ. İlanla doğan devlette `d:` = bağımsızlık ilan günü
+  (Filistin Devleti 15.11.1988); tanınma ayrı madde.
+- **1932 öncesi:** tahrir/idare ölçütü (yukarıdaki tablo) SÜRER; "uluslararası genel kabul" =
+  çağdaşların fiilen kabulü (antlaşma, haraç, tanıma, rıza). Tarihsel kayıtlar bu kararla
+  değişmez.
+
 🔴 **Osmanlı için somut sınavı vardır: TAHRİR DEFTERİNE GİRDİ Mİ, bir sancağa
 bağlandı mı.** Girdiyse fetihtir. Bu ölçütün değeri belgeye dayanmasıdır:
 "tahrirde var mı" sorusunun cevabı kaynakta yazar, yorumda değil — ve bu
