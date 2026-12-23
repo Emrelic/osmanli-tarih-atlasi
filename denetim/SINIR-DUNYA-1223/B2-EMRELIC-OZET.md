@@ -78,3 +78,24 @@ dal `orta-asya-olcum-emrelic-1223`. B turunun bu satırlardaki `boyasiz` sütunu
 - Çapraz denetim (KASA satırlarının %10'u) bu görevde istenmedi, yapılmadı.
 - B'nin iki "yerleşim eksiği" satırı (Azad Keşmir, Batı Yeni Gine) 137'nin dışındadır; eksik sürüyor.
 - `denetle` / koşu / paketle çalıştırılmadı; `main`e push yok.
+
+## Lozan kuralı ile yeniden sınıflama (23.12, Emre kararı)
+
+Kural: Levant, Irak, Yemen, Arap yarımadası Lozan'a dek Osmanlı de jure; İngiliz/Fransız/Arap yönetimi `isg:`; `d:` = 24.07.1923
+(yürürlük 06.08.1924 `ic_not`); manda devletleri Lozan'dan; Hicaz, Necid, Asir, Yemen İmamlığı kendi ilan günleriyle.
+Yukarıdaki "Sayım" ve 5. madde bu bölümden önceki hâldir.
+
+| ölçü | eski | yeni |
+|---|---|---|
+| UYUMLU / NA-STATU / KISMI / UYUMSUZ | 57 / 26 / 12 / 42 | 57 / 26 / 12 / 42 |
+| F8 günü kaynaklı / TEYITSIZ / yok | 85 / 23 / 29 | 83 / 25 / 29 |
+| `kural-bekliyor` / `yok` | 16 / 121 | 13 / 124 |
+| güven `cift` / `tek` / `teyitsiz` | 1 / 103 / 33 | 1 / 101 / 35 |
+
+- Sınıf değişmedi: 42 UYUMSUZ'un 9'u kurala giriyor (89-94, 96, 97, 102), `data/` aynı olduğu için UYUMSUZ kalır; öteki 33'ü kuraldan etkilenmez.
+- 89-94: önceki turun F8 günü (24.07.1923) kuralla kesinleşti.
+- 96-97 (Yemen): F8 günü 24.07.1923 -> TEYITSIZ (İmamlık ilanı okunmadı; bulunamazsa Lozan).
+- 102 (Lahsa): 1913 Suud girişi `isg:` olur; devir günü Necid ilanı (TEYITSIZ).
+- Açık kapsam: 100 (Katar 1916) sınıfı değiştirilmedi; atlas Osmanlı tâbiliğini 1913'te bitiriyor.
+- Veri etkisi: `LOZAN-ETKI.md`.
+
