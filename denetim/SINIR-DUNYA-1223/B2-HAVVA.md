@@ -60,4 +60,18 @@ Toplayıcı (KASA b2-sema-kasa-1223@c0491ec42): **madde 34480 · çift kimlik 0 
 `B2-HAVVA-capraz-orneklem.tsv`: 25 satır (%10). `random.Random(1223).sample`, olay_id sırasıyla (eşitlikte cs kodu). UMIT ölçecek (19:00 sonrası).
 
 ## Emre'den metin bekleyenler / okunamayanlar
-`B2-EMRE-METIN-HAVVA.md`.
+`B2-EMRE-METIN-HAVVA.md`. Ek: Paris Barışı 1947 md.23 / Ek XI (UNTS bağlantısı 404; 289(IV) yalnız resim, OCR yok).
+
+## Yamalar (MACAIR kararları, 23.12.2026) — dal `sinir-dunya-b-havva-1223`
+| commit | kapsam |
+|---|---|
+| 0ad10de29 | Kamerun: 13 kayıt `d:` 1919-06-28, 1914/1916 işgali `isg:` |
+| d3990f4d7 | Güneybatı Afrika (16) + Ruanda-Urundi (2): `d:` 1919-06-28, işgal `isg:` |
+| 87c63a708 | Eritre (15): ilan kuralı, `d:` eritre 1993-04-27 (S/25793 okundu); 1991-93 `isg:`, de jure etiyopya-gecis-hukumeti |
+| son commit | GBA işgalcisi `ingiltere` → `guney-afrika-birligi` (HC Deb 13.7.1915 cc754-9; Official History, Pretoria 1924, s.34) |
+
+Ek bilgiler:
+- 2sk tavanı 7503 → 7483 indi.
+- Libya 1943 / Eritre 1941 → 1947: Paris metni okunamadı, veri yazılmadı (BORÇ).
+- Eritre federasyonu 1952-09-15 kaldı.
+- **ÇELİŞKİ:** Khorab teslimi için Hansard «on the 8th of July», resmî tarih «surrendering on the 9th July» diyor. Resmî askerî tarih olduğu için 9 Temmuz kaldı.
