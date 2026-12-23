@@ -1,7 +1,7 @@
 # Ağır 5 aday: kronoloji önerisi (KASA, 23 Aralık 2026)
 
 Yalnız öneri; `data/` değişmedi. Ölçüt: harita kırılma günü = fiilî egemenlik/denetim değişimi; imza, ilan,
-referandum, yürürlük, tanıma ayrı maddedir. `kimlik` yazılmaz (araç verir). TDV bu makineden okunamadı.
+referandum, yürürlük, tanıma ayrı maddedir. `kimlik` yazılmaz (araç verir). TDV bu turda denenmedi (görev notu: bu makineden 403).
 
 **Ön bulgu:** ilk turdaki "madde yok" hükmü 5 adayın 4'ünde yanlış (betik `KRONOLOJI_*` ve künye
 kronolojisini taramıyordu). Gerçekten maddesiz olan yalnız Tuva.
@@ -150,6 +150,6 @@ ic_not: "Oran kaynaklarda farklı (FRUS ön sayım 97,36/95,06; nordics 99,5/95,
 Harita: kırılma GEREKMEZ (rejim değişikliği).
 
 ## Okunamayanlar
-TDV (403) · Library of Congress Bevans PDF (403) · AustLII ATS 1948/2 (403) · RUDN dergisi (403) · Aberdeen
+TDV (denenmedi; görev notu: bu makineden 403) · Library of Congress Bevans PDF (403) · AustLII ATS 1948/2 (403) · RUDN dergisi (403) · Aberdeen
 deposu, Xypolia (403) · core.ac.uk, *Balcanica* Dobruca makalesi (403) · De Gruyter *Modi* (405) ·
 1914-1918-online (zaman aşımı) · Varnava (açık erişim bulunamadı). Hiçbiri dolanılmadı.
