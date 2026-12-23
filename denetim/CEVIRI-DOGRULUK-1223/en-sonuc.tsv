@@ -1,0 +1,19 @@
+kabul etmiş olursunuz.	arayuz	çeviri yalnızca "." kalmış, cümle çevrilmemiş	5	you accept.
+tuşuna basmanız yeter.	arayuz	çeviri eksik/parça: "key." (basmanız yeter kayıp)	4	just press the key.
+dulefi	devlet	çevirisi alternatif adları atlamış (id bu değil, kayıt: dulefi)	2	Dulafids (Dülefids / Delefids)
+OLAYLAR_EK10:1877-04-24:0#b	olay_b	Ceviriye kaynakta olmayan aciklama eklenmis: (Russo-Turkish War of 1877-1878)	1	"Russia's declaration of war: the beginning of the '93 War'"
+# (#) yazi, Semendire'nin dususunden sonra; t ALT SINIR	arayuz	Kaynak (tr) alani bos; ceviri dolu, kaynak kayit eksik	1	Kaynak metni tr alanina eklenmeli; ceviri kabul
+# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #	arayuz	çeviride kaynakta olmayan 'Zlatitsa' eklenmiş (İzladi Geçidi = Izladi Pass)	2	# December # (Izladi Pass; TDV gives # November) — campaign October #–January #
+# Eylül # (# Rebîülevvel #)	arayuz	terim tutarsızlığı: Rabi' al-awwal; diğer kayıtlarda Rabi' I / Rabi' II kullanılıyor	1	# September # (# Rabi' I #)
+# Ocak # (imzalar # Ocak-# Mart arası şeyhlik tamamlandı)	arayuz	Kaynakta olmayan "sheikhdom by sheikhdom" eklenmis (kaynak metin 'sheikhdom by sheikhdom' demiyor; muhtemelen kaynak yazim hatasi)	1	# January # (signatures completed between # January and # March, sheikhdom by sheikhdom) -- kaynak duzeltilirse korunur
+) dışında — okunur, harita bu tarihe gidemez.	arayuz	"dışında" çevrilmemiş (outside eksik; anlam kayıyor)	3	) outside — readable, the map cannot go to this date.
+'i puansız)	arayuz	kaynak parça ")" ile biter ve "(" yok; çeviri fazladan "(" ekleyip baştaki "i" ekini düşürmüş	2	... without score)
+Arabat: # Haziran # (Jülyen # Haziran) · Kerç, Yenikale, Taman: Temmuz # (Jülyen; gün bilinmiyor)	arayuz	Yenikale özel adı çeviride 'Yeni-Kale' yazılmış (biçim tutarsız)	1	Kerch, Yenikale, Taman
+Altlık harita, veri ve lisans atıfları. Maddelerin kaynakları Dizin içindeki Kaynaklar sekmesindedir.	arayuz	'licence' (İng.) ile öteki satırlardaki 'license' yazımı tutarsız	1	license
+Cevabını / kararını bekleyen notlar (son sözü Claude söyledi)	arayuz	'Cevabını/kararını' ikisi için 'its' tekil; notlar çoğul, anlam kayması	2	Notes awaiting an answer / decision (Claude had the last word)
+Ekim # (Lugos'un kendi teslim günü kaynakta yok; Temeşvar'ın kaybı günü alındı)	arayuz	Özel ad Lugos yerine Lugoj yazılmış; 93 numaralı kayıtta Lugos korunuyor, tutarsız	2	October # (Lugos's own day of surrender is not in the source; taken on the day of the loss of Temesvár)
+Güney Afrika	arayuz	"Güney Afrika" ülke adı (South Africa) iken bölge olarak "Southern Africa" çevrilmiş; bağlam belirsiz (komşu girdiler bölge adı)	2	Bağlam bölgeyse Southern Africa kalsın, ülkeyse South Africa
+Kayıp:	arayuz	"Lost:" savaş bağlamında kayıp=casualties/losses; "Lost" belirsiz	2	Losses:
+Kelimeleri boşlukla ayırın — HEPSİ geçen maddeler kalır (Mohaç macar). Tırnak tek ifade sayılır: "meydan muharebesi". Büyük/küçük harf ve Türkçe şapka farkı YOK.	arayuz	Örnek arama terimleri çevrilmiş (macar->hungarian, meydan muharebesi->battle in the field); Mohaç yazımı değişmiş; arama Türkçe verideki terimle eşleşmeli	2	Keep Turkish example terms: (Mohaç macar) ... "meydan muharebesi"
+Henüz rötuş kaydı yok (data/rotus.js)	arayuz	"retouch" aynı anahtar kelimenin öteki çevirisi "touch-up" ile tutarsız	1	No touch-up record yet (data/rotus.js)
+Katman kutuları	arayuz	"kutuları" (boxes) çevrilmemiş	1	Layer boxes
