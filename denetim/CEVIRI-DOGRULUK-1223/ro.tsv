@@ -1,0 +1,154 @@
+# dil=ro kayit=3819 (arayuz 900, devlet 2319, olay_b 300, olay_d 300) bayat_atlanan=0 yetim=0 bayrakli_kayit=133 oran=3.48% yuksek=27 orta=30 dusuk=95 sure=0.3s | cevrilmemis=103 sayi_kaybi=23 yil_kaybi=18 yabanci_betik=8
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+#, # Ajaw # Pax (December #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Pax (December #, #)	#, # Ajaw # Pax (December #, #)
+#, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+chengjia-gongsun-shu	devlet	cevrilmemis	yuksek	Chengjia (成家, Gongsun Shu)	Chengjia (成家, Gongsun Shu)
+da-chu-zhang-bangchang	devlet	cevrilmemis	yuksek	Da Chu (Zhang Bangchang, 大楚)	Da Chu (Zhang Bangchang, 大楚)
+lamuri	devlet	cevrilmemis	yuksek	Lamuri (Ilamuridesam / Lan-wu-li)	Lamuri (Ilamuridesam / Lan-wu-li)
+thaton-mon	devlet	cevrilmemis	yuksek	Thaton (Ramannadesa / Mon)	Thaton (Ramannadesa / Mon)
+tibet	devlet	cevrilmemis	yuksek	Tibet (Phagmodrupa · Rinpungpa · Tsangpa)	Tibet (Phagmodrupa · Rinpungpa · Tsangpa)
+triyu-viet-vuong	devlet	cevrilmemis	yuksek	Triệu Việt Vương (Triệu Quang Phục)	Triệu Việt Vương (Triệu Quang Phục)
+bulgaristan-halk	devlet	yil_kaybi	yuksek	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	eksik: 1947 | Bulgaria (Republică 1946 → Republica Populară 04.12.1947)
+eritre	devlet	yil_kaybi	yuksek	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	eksik: 1991 | Statul Eritreea (de facto 24.05.1991; proclamare oficială 24 mai 1993)
+gilbert-ellice-kolonisi	devlet	yil_kaybi	yuksek	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	eksik: 1916 | Insulele Gilbert și Ellice (protectorat → colonie 12.01.1916)
+gine-bissau	devlet	yil_kaybi	yuksek	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	eksik: 1973,1974 | Guineea-Bissau (proclamare PAIGC 24.09.1973; recunoaștere portugheză 10
+guadeloupe	devlet	yil_kaybi	yuksek	Guadeloupe (Fransız koloni → DOM 1946-03-19)	eksik: 1946 | Guadelupa (colonie franceză → DOM 19.03.1946)
+guyana	devlet	yil_kaybi	yuksek	Guyana (Kooperatif Cumhuriyeti 1970-02-23)	eksik: 1970 | Guyana (Republică Cooperatistă 23.02.1970)
+herzeg-bosna	devlet	yil_kaybi	yuksek	Herzeg-Bosna (Hırvat Topluluğu 1991 → Hırvat Cumhuriyeti 1993-08-28)	eksik: 1993 | Herțeg-Bosna (Comunitatea Croată 1991 → Republica Croată 28.08.1993)
+hindistan-cumhuriyeti	devlet	yil_kaybi	yuksek	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26)	eksik: 1950 | India (Dominion 1947; Republică 26.01.1950)
+irlanda-cumhuriyeti	devlet	yil_kaybi	yuksek	İrlanda (Éire 1937-12-29 → Cumhuriyet 1949-04-18)	eksik: 1937,1949 | Irlanda (Éire 29.12.1937 → Republică 18.04.1949)
+kongo-kinsasa	devlet	yil_kaybi	yuksek	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	eksik: 1971,1997 | Congo (Léopoldville) → Zair (27.10.1971) → Republica Democrată Congo (1
+macaristan-halk	devlet	yil_kaybi	yuksek	Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)	eksik: 1949 | Ungaria (a Doua Republică 1946 → Republica Populară 20.08.1949)
+makedonya	devlet	yil_kaybi	yuksek	Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya)	eksik: 2019 | Republica Macedonia (din 12.02.2019 Macedonia de Nord)
+malezya	devlet	yil_kaybi	yuksek	Malezya (Malaya Federasyonu 1957; Malezya 1963-09-16)	eksik: 1963 | Malaezia (Federația Malaya 1957; Malaezia 16.09.1963)
+malta	devlet	yil_kaybi	yuksek	Malta (bağımsızlık 1964; Cumhuriyet 1974-12-13)	eksik: 1974 | Malta (independență 1964; republică 13.12.1974)
+martinik	devlet	yil_kaybi	yuksek	Martinik (Fransız koloni → DOM 1946-03-19)	eksik: 1946 | Martinica (colonie franceză → DOM 19.03.1946)
+puerto-riko	devlet	yil_kaybi	yuksek	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	eksik: 1952 | Puerto Rico (administrație americană → Commonwealth 25.07.1952)
+yugoslavya-federal	devlet	yil_kaybi	yuksek	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 1945,1963 | Iugoslavia (RFPI 29.11.1945 → RSFI 07.04.1963)
+yunanistan-cumhuriyeti	devlet	yil_kaybi	yuksek	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 1973,1974 | Grecia (republica juntei 01.06.1973 → a Treia Republică 08.12.1974)
+bulgaristan-halk	devlet	sayi_kaybi	orta	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	eksik: 04,12 | Bulgaria (Republică 1946 → Republica Populară 04.12.1947)
+fiji	devlet	sayi_kaybi	orta	Fiji (Dominyon; Cumhuriyet 1987-10-07)	eksik: 07,10 | Fiji (dominion; republică din 7 octombrie 1987)
+gana	devlet	sayi_kaybi	orta	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 01,07 | Ghana (dominion; republică din 1 iulie 1960)
+gilbert-ellice-kolonisi	devlet	sayi_kaybi	orta	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	eksik: 01,12 | Insulele Gilbert și Ellice (protectorat → colonie 12.01.1916)
+gine-bissau	devlet	sayi_kaybi	orta	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	eksik: 09,10,24 | Guineea-Bissau (proclamare PAIGC 24.09.1973; recunoaștere portugheză 10.
+guadeloupe	devlet	sayi_kaybi	orta	Guadeloupe (Fransız koloni → DOM 1946-03-19)	eksik: 03,19 | Guadelupa (colonie franceză → DOM 19.03.1946)
+guyana	devlet	sayi_kaybi	orta	Guyana (Kooperatif Cumhuriyeti 1970-02-23)	eksik: 02,23 | Guyana (Republică Cooperatistă 23.02.1970)
+herzeg-bosna	devlet	sayi_kaybi	orta	Herzeg-Bosna (Hırvat Topluluğu 1991 → Hırvat Cumhuriyeti 1993-08-28)	eksik: 08,28 | Herțeg-Bosna (Comunitatea Croată 1991 → Republica Croată 28.08.1993)
+hindistan-cumhuriyeti	devlet	sayi_kaybi	orta	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26)	eksik: 01,26 | India (Dominion 1947; Republică 26.01.1950)
+irlanda-cumhuriyeti	devlet	sayi_kaybi	orta	İrlanda (Éire 1937-12-29 → Cumhuriyet 1949-04-18)	eksik: 04,12,18,29 | Irlanda (Éire 29.12.1937 → Republică 18.04.1949)
+kongo-kinsasa	devlet	sayi_kaybi	orta	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	eksik: 05,10,17,27 | Congo (Léopoldville) → Zair (27.10.1971) → Republica Democrată Congo 
+macaristan-halk	devlet	sayi_kaybi	orta	Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)	eksik: 08,20 | Ungaria (a Doua Republică 1946 → Republica Populară 20.08.1949)
+makedonya	devlet	sayi_kaybi	orta	Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya)	eksik: 02,12 | Republica Macedonia (din 12.02.2019 Macedonia de Nord)
+malezya	devlet	sayi_kaybi	orta	Malezya (Malaya Federasyonu 1957; Malezya 1963-09-16)	eksik: 09,16 | Malaezia (Federația Malaya 1957; Malaezia 16.09.1963)
+malta	devlet	sayi_kaybi	orta	Malta (bağımsızlık 1964; Cumhuriyet 1974-12-13)	eksik: 12,13 | Malta (independență 1964; republică 13.12.1974)
+martinik	devlet	sayi_kaybi	orta	Martinik (Fransız koloni → DOM 1946-03-19)	eksik: 03,19 | Martinica (colonie franceză → DOM 19.03.1946)
+nijerya	devlet	sayi_kaybi	orta	Nijerya Federasyonu (Cumhuriyet 1963-10-01)	eksik: 01,10 | Federația Nigeria (republică din 1 octombrie 1963)
+puerto-riko	devlet	sayi_kaybi	orta	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	eksik: 07,25 | Puerto Rico (administrație americană → Commonwealth 25.07.1952)
+rodezya-udi	devlet	sayi_kaybi	orta	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	eksik: 02,03 | Rhodesia (stat UDI; republică din 2 martie 1970)
+yugoslavya-federal	devlet	sayi_kaybi	orta	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 04,07,11,29 | Iugoslavia (RFPI 29.11.1945 → RSFI 07.04.1963)
+yukari-volta-burkina	devlet	sayi_kaybi	orta	Yukarı Volta (1984-08-04'ten Burkina Faso)	eksik: 04,08 | Volta Superioară (din 4 august 1984 Burkina Faso)
+yunanistan-cumhuriyeti	devlet	sayi_kaybi	orta	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 01,06,08,12 | Grecia (republica juntei 01.06.1973 → a Treia Republică 08.12.1974)
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # ianuarie # (iulian; 居攝三年/初始元年 luna # 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # iulie # (rezumat TDV; ESBE «Брянская флотилия» # iulie calendar vechi = # iul
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | Septembrie # (TDV; ESBE «Хотин» spune #)
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Regatul Da Changhe (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Da Tianxing (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Da Yining (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Regimul Wuping din Hunan (武平軍; Wang Kui – Zhou Xingfeng)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Regimul Armatei Weiwu (威武軍; Li Rengda, Fuzhou)
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+abenaki	devlet	cevrilmemis	dusuk	Abenaki (Wabanaki)	Abenaki (Wabanaki)
+akragas	devlet	cevrilmemis	dusuk	Akragas (Agrigentum)	Akragas (Agrigentum)
+alman-ukrayna	devlet	cevrilmemis	dusuk	Reichskommissariat Ukraine	Reichskommissariat Ukraine
+alutiiq	devlet	cevrilmemis	dusuk	Alutiiq (Sugpiaq)	Alutiiq (Sugpiaq)
+an-lushan-yan	devlet	cevrilmemis	dusuk	Yan (An Lushan, 大燕)	Yan (An Lushan, 大燕)
+arua	devlet	cevrilmemis	dusuk	Aruã (Marajó)	Aruã (Marajó)
+barbados	devlet	cevrilmemis	dusuk	Barbados	Barbados
+belize	devlet	cevrilmemis	dusuk	Belize	Belize
+beothuk	devlet	cevrilmemis	dusuk	Beothuk	Beothuk
+cacaxtla	devlet	cevrilmemis	dusuk	Cacaxtla-Xochitécatl (Olmeca-Xicalanca)	Cacaxtla-Xochitécatl (Olmeca-Xicalanca)
+cao-wei	devlet	cevrilmemis	dusuk	Cao Wei	Cao Wei
+charrua	devlet	cevrilmemis	dusuk	Charrúa (Minuan · Guenoa)	Charrúa (Minuan · Guenoa)
+cheng-han	devlet	cevrilmemis	dusuk	Cheng-Han (成漢)	Cheng-Han (成漢)
+da-qi-liu-yu	devlet	cevrilmemis	dusuk	Da Qi (Liu Yu, 大齊)	Da Qi (Liu Yu, 大齊)
+da-tianxing	devlet	cevrilmemis	dusuk	Da Tianxing (大天興)	Da Tianxing (大天興)
+da-yining	devlet	cevrilmemis	dusuk	Da Yining (大義寧)	Da Yining (大義寧)
+dashun	devlet	cevrilmemis	dusuk	Dashun (Li Zicheng)	Dashun (Li Zicheng)
+dilmun	devlet	cevrilmemis	dusuk	Dilmun	Dilmun
+etowah	devlet	cevrilmemis	dusuk	Etowah	Etowah
+grenada	devlet	cevrilmemis	dusuk	Grenada	Grenada
+halin	devlet	cevrilmemis	dusuk	Halin (Pyu)	Halin (Pyu)
+hidatsa	devlet	cevrilmemis	dusuk	Hidatsa	Hidatsa
+himera	devlet	cevrilmemis	dusuk	Himera	Himera
+hu-xia	devlet	cevrilmemis	dusuk	Hu Xia (胡夏)	Hu Xia (胡夏)
+janggala	devlet	cevrilmemis	dusuk	Janggala	Janggala
+kalingga-holing	devlet	cevrilmemis	dusuk	Kalingga (Holing)	Kalingga (Holing)
+kantoli	devlet	cevrilmemis	dusuk	Kantoli (Kan-t'o-li)	Kantoli (Kan-t'o-li)
+kedah-kadaram	devlet	cevrilmemis	dusuk	Kedah (Kataha / Kadaram)	Kedah (Kataha / Kadaram)
+klamath	devlet	cevrilmemis	dusuk	Klamath (Maklaks)	Klamath (Maklaks)
+kroton	devlet	cevrilmemis	dusuk	Kroton	Kroton
+kutai-martapura	devlet	cevrilmemis	dusuk	Kutai Martapura (Mulavarman)	Kutai Martapura (Mulavarman)
+kyme-cumae	devlet	cevrilmemis	dusuk	Kyme (Cumae)	Kyme (Cumae)
+lakota	devlet	cevrilmemis	dusuk	Lakota (Teton Sioux)	Lakota (Teton Sioux)
+langkasuka	devlet	cevrilmemis	dusuk	Langkasuka	Langkasuka
+lavo	devlet	cevrilmemis	dusuk	Lavo (Lopburi)	Lavo (Lopburi)
+leontinoi	devlet	cevrilmemis	dusuk	Leontinoi	Leontinoi
+liu-song	devlet	cevrilmemis	dusuk	Liu Song	Liu Song
+maliseet	devlet	cevrilmemis	dusuk	Maliseet (Wolastoqiyik)	Maliseet (Wolastoqiyik)
+mandan	devlet	cevrilmemis	dusuk	Mandan	Mandan
+megara-hyblaia	devlet	cevrilmemis	dusuk	Megara Hyblaia	Megara Hyblaia
+melayu-jambi	devlet	cevrilmemis	dusuk	Melayu (Mo-lo-yu, Jambi)	Melayu (Mo-lo-yu, Jambi)
+miami	devlet	cevrilmemis	dusuk	Miami (Myaamia)	Miami (Myaamia)
+mohave	devlet	cevrilmemis	dusuk	Mohave (Aha Macav)	Mohave (Aha Macav)
+morityus	devlet	cevrilmemis	dusuk	Mauritius	Mauritius
+moundville	devlet	cevrilmemis	dusuk	Moundville	Moundville
+mozia	devlet	cevrilmemis	dusuk	Mozia (Motya)	Mozia (Motya)
+mutapa	devlet	cevrilmemis	dusuk	Mwene Mutapa (Monomotapa)	Mwene Mutapa (Monomotapa)
+natchez	devlet	cevrilmemis	dusuk	Natchez (Grand Village)	Natchez (Grand Village)
+nez-perce	devlet	cevrilmemis	dusuk	Nez Perce (Nimíipuu)	Nez Perce (Nimíipuu)
+nuu-cah-nulth	devlet	cevrilmemis	dusuk	Nuu-chah-nulth (Mowachaht)	Nuu-chah-nulth (Mowachaht)
+nuxalk	devlet	cevrilmemis	dusuk	Nuxalk (Bella Coola)	Nuxalk (Bella Coola)
+occaneechi	devlet	cevrilmemis	dusuk	Occaneechi	Occaneechi
+ostland	devlet	cevrilmemis	dusuk	Reichskommissariat Ostland	Reichskommissariat Ostland
+pakistan	devlet	cevrilmemis	dusuk	Pakistan	Pakistan
+pan-pan	devlet	cevrilmemis	dusuk	Pan Pan	Pan Pan
+phayao	devlet	cevrilmemis	dusuk	Phayao	Phayao
+qi-li-maozhen	devlet	cevrilmemis	dusuk	Qi (Li Maozhen, 岐)	Qi (Li Maozhen, 岐)
+ran-wei	devlet	cevrilmemis	dusuk	Ran Wei (冉魏)	Ran Wei (冉魏)
+sauk	devlet	cevrilmemis	dusuk	Sauk (Asakiwaki)	Sauk (Asakiwaki)
+secwepemc	devlet	cevrilmemis	dusuk	Secwépemc (Shuswap)	Secwépemc (Shuswap)
+selinous	devlet	cevrilmemis	dusuk	Selinous	Selinous
+seminole	devlet	cevrilmemis	dusuk	Seminole	Seminole
+shu-han	devlet	cevrilmemis	dusuk	Shu Han	Shu Han
+siyera-leon	devlet	cevrilmemis	dusuk	Sierra Leone	Sierra Leone
+spiro	devlet	cevrilmemis	dusuk	Spiro	Spiro
+sri-ksetra	devlet	cevrilmemis	dusuk	Sri Ksetra (Thayekhittaya)	Sri Ksetra (Thayekhittaya)
+sui-liang-liang-shidu	devlet	cevrilmemis	dusuk	Liang (Liang Shidu, 梁)	Liang (Liang Shidu, 梁)
+sui-liang-xiao-xian	devlet	cevrilmemis	dusuk	Liang (Xiao Xian, 梁)	Liang (Xiao Xian, 梁)
+sui-qin-xue-ju	devlet	cevrilmemis	dusuk	Qin (Xue Ju, 秦)	Qin (Xue Ju, 秦)
+sui-wei-li-mi	devlet	cevrilmemis	dusuk	Wei (Li Mi, Wagang, 魏)	Wei (Li Mi, Wagang, 魏)
+sui-xia-dou-jiande	devlet	cevrilmemis	dusuk	Xia (Dou Jiande, 夏)	Xia (Dou Jiande, 夏)
+sui-zheng-wang-shichong	devlet	cevrilmemis	dusuk	Zheng (Wang Shichong, 鄭)	Zheng (Wang Shichong, 鄭)
+sun-wu	devlet	cevrilmemis	dusuk	Wu (Sun Wu)	Wu (Sun Wu)
+sutayogullari	devlet	cevrilmemis	dusuk	Sutayoğulları	Sutayoğulları
+sybaris	devlet	cevrilmemis	dusuk	Sybaris	Sybaris
+tambralinga	devlet	cevrilmemis	dusuk	Tambralinga	Tambralinga
+taras	devlet	cevrilmemis	dusuk	Taras (Tarentum)	Taras (Tarentum)
+tarumanagara	devlet	cevrilmemis	dusuk	Tarumanagara	Tarumanagara
+tlingit	devlet	cevrilmemis	dusuk	Tlingit	Tlingit
+tondo	devlet	cevrilmemis	dusuk	Tondo	Tondo
+tuvalu	devlet	cevrilmemis	dusuk	Tuvalu	Tuvalu
+ute	devlet	cevrilmemis	dusuk	Ute (Núuchiu)	Ute (Núuchiu)
+wiman-joseon	devlet	cevrilmemis	dusuk	Wiman Joseon	Wiman Joseon
+wu-zhou	devlet	cevrilmemis	dusuk	Wu Zhou (Wu Zetian)	Wu Zhou (Wu Zetian)
+xochicalco	devlet	cevrilmemis	dusuk	Xochicalco	Xochicalco
+yan-liu-shouguang	devlet	cevrilmemis	dusuk	Yan (Liu Shouguang, 燕)	Yan (Liu Shouguang, 燕)
+yavapai	devlet	cevrilmemis	dusuk	Yavapai	Yavapai
+yupik	devlet	cevrilmemis	dusuk	Yupik	Yupik
+zankle-messana	devlet	cevrilmemis	dusuk	Zankle (Messana)	Zankle (Messana)
+zhao-wang-rong	devlet	cevrilmemis	dusuk	Zhao (Wang Rong, 趙)	Zhao (Wang Rong, 趙)
+zuni	devlet	cevrilmemis	dusuk	Zuni (A:shiwi)	Zuni (A:shiwi)
+OLAYLAR_EK2:1611-03-25:0#d	olay_d	sayi_kaybi	dusuk	Elli yılı aşkın gezilerini on ciltlik Seyahatnâme'de toplayan Evliya Çelebi, 17. yüzyıl Os	eksik: 17 | Evliya Çelebi, care și-a adunat călătoriile de peste cincizeci de ani în Seyah
