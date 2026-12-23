@@ -4585,6 +4585,7 @@ BOYALAR = {
     "kibris-cumhuriyeti": ("Kıbrıs Cumhuriyeti", "#d89624"),
     "israil-devleti": ("İsrail Devleti", "#d8c024"),
     "guney-yemen": ("Guney Yemen (Halk Cumhuriyeti)", "#aed824"),
+    "guney-arabistan-federasyonu": ("Güney Arabistan Federasyonu", "#d8d82a"),
     "belarus": ("Belarus Cumhuriyeti", "#d87224"),
     "moldova": ("Moldova Cumhuriyeti", "#3c3c5a"),
     "kirgizistan": ("Kırgızistan", "#243ccc"),
