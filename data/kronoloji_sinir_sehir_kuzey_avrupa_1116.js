@@ -12,14 +12,14 @@
 //   bu dosyada yalnız KARŞILIĞI OLMAYAN iki madde var.
 window.KRONOLOJI_SEHIR_KUZEY_AVRUPA_1116 = [
 
-{ kimlik:"m-010986","toprak":true,  t:"1536-10-01", kesinlik:"ay", gun:"Ekim 1536 (gün kaynakta yok)",
+{ kimlik:"m-010986","toprak":true,  t:"1536-10-30", kesinlik:"gun", gun:"30 Ekim 1536",
   b:"III. Christian'ın håndfestning'i (Norgesparagrafı) — Norveç artık ayrı bir krallık olmayacak, Danimarka'nın parçası sayıldı",
   tur:"birlesme", onem:4, dunya:2, kapsam:"dis", yer_id:"Trondheim", odak_yer:["Trondheim"],
   devlet:"norvec-kralligi", devletler:["norvec-kralligi","danimarka"],
   etiket:["sinir","birlesme","konu-siyasi","norvec","danimarka"],
   d:"Danimarka-Norveç ortak tahtının sahibi III. Christian'ın seçim sözleşmesi (håndfestning) Norveç için şu hükmü içerdi: Norveç bundan böyle ayrı bir krallık olmayacak ve öyle anılmayacak. Norveç Rigsråd'ı kalktı, ülke Danimarka tacına bağlı bir kraliyet toprağı olarak yönetildi; Reform ve başpiskopos Olav Engelbrektsson'un sürülmesi (1537) aynı çerçevenin parçasıdır.",
-  ic_not_d:"Gün: snl.no kaynağında YOK (yalnız 1536). 'norvec-kralligi' künyesinin t'si 1537-01-01 (devletler.js) bu madde ile uyumludur. İkinci akademik kaynak (Norsk historisk leksikon / Imsen) bulunamadı: tek ulusal ansiklopedi dayanağı, borç.",
-  kaynak:"Store norske leksikon, «Christian 3.» https://snl.no/Christian_3. — «Norge skal heretter ikke være eller hete et kongerike for seg»." },
+  ic_not_d:"Gün (KASA 23.12.2026): 30 Ekim 1536 (Jülyen, kaynaktaki gün) — Ø. Rian, SNL «Olav Engelbrektsson»; SNL «Christian 3.» yalnız «oktober 1536» der (çelişmez). Sahiplik kırılması bu hukukî karara bağlandı (eski 1537-01-01 yıl yer tutucusuydu). BEYAN: Trøndelag'da fiilî devir daha geçtir — Olav Engelbrektsson Trondheim'ı 1537 Paskalyasında (1 Nisan) terk etti (aynı madde), Steinvikholm aynı yıl T. Ulfstand'a teslim oldu (SNL «Steinvikholm»; teslim günü okunan kaynakta yok). Haritada ayrı gösterilecekse ikinci madde + yalnız Trøndelag/kuzey kırılması gerekir.",
+  kaynak:"Øystein Rian, Store norske leksikon, «Olav Engelbrektsson» https://snl.no/Olav_Engelbrektsson — «vedtok Christian 3 og det danske rådet 30. oktober 1536 at Norge ikke lenger skulle være et eget kongerike» · Store norske leksikon, «Christian 3.» https://snl.no/Christian_3. — «Norge skal heretter ikke være eller hete et kongerike for seg»." },
 
 { kimlik:"m-012459","toprak":true,  t:"1645-08-23", kesinlik:"gun", gun:"23 Ağustos 1645 (Jülyen 13 Ağustos)",
   b:"İsveç Gotland'ı Danimarka'dan devraldı (1361'de Danimarka'ya geçen ada 284 yıl sonra İsveç'in oldu)",
