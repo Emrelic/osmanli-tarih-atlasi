@@ -121,7 +121,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Şah İsmail zamanında İran'a gelen İtalyanlar, Tanrı gibi saygı gören bir şahın büyüsünü fark etti; Avrupalılara göre Kızılbaş askerleri efendileri için ölmeye, zırhsız savaşa atılmaya hazırdı. Rudi Matthee'ye göre Safevî şahı hem tarikatın başı hem de kutsal kabul edilen bir bedene sahip hükümdardı. 1514'te Osmanlılara karşı Çaldıran yenilgisi İsmail'in ilahî halesini ciddi biçimde şüpheye düşürdü; beklenen Mehdî zuhuru gerçekleşmeyince mesihçi vurgu yerini giderek karmaşıklaşan bir devleti yönetme ihtiyacına bıraktı. Modern araştırmada Şefaattin Deniz onun kurduğu mezhep düzeninin bugüne kadar sürdüğünü, Çaldıran sonrasında ise derin bir bunalım içinde olduğunu yazar.",
   "kesinlik": "tartismali",
   "kaynak": "Rudi Matthee, 'Shah ʿAbbās I: The Myth, the Monarch, and the Man', Iranian Studies 58 (2025), doi:10.1017/irn.2025.1; Ş. Deniz, Türkiyat Mecmuası 33/2 (2023), sonuç",
-  "ic_not": "Avrupalı gözlemler (Angiolello vb.) Matthee'nin aktarımıdır; Osmanlı kroniklerindeki yergi ayrı kartta (tartisma-safevi-1501-...) işlendiğinden tekrarlanmadı.",
+  "ic_not": "Avrupalı gözlemler (Angiolello vb.) Matthee'nin aktarımıdır; Osmanlı kroniklerindeki yergi ayrı kartta (tartisma-safevi-1501-...) işlendiğinden tekrarlanmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: Matthee PDF s. 3; Deniz PDF s. 26.",
   "yayin_adayi": true
  },
  {
@@ -133,7 +133,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "I. Abbas, Safevî hanedanının beşinci şahıdır ve Ocak 1629'daki ölümüne kadar yaklaşık kırk yıl hüküm sürdü. Seleflerinin Osmanlılara kaptırdığı toprakların çoğunu geri aldı. İsfahan'ı başkent ilan edip yeni bir şehir merkeziyle donattı; şehri Hindistan ile Osmanlı arasında kara ve deniz ticaretinin düğümü yaptı. Bender Abbas limanını kurarak okyanus ticaretine kapı açtı. İsfahan'a yerleştirdiği Ermenilere (Yeni Culfa) ham ipek tekeli verdi; İngiliz ve Hollanda Doğu Hindistan şirketlerine ticaret merkezi hakkı tanıdı. Halktan kişiler ve yabancı elçilerle rahatça sohbet etmesiyle tanınır. Ama şiddeti de iktidarının parçasıydı: oğlu İmam Kulu Mirza'nın gözlerine mil çektirdi.",
   "kesinlik": "kesin",
   "kaynak": "Rudi Matthee, 'Shah ʿAbbās I: The Myth, the Monarch, and the Man', Iranian Studies 58 (2025), 214-234, doi:10.1017/irn.2025.1; R. Matthee, JRAS 2023, doi:10.1017/S1356186322000694 (giriş)",
-  "ic_not": "Matthee tahta çıkış yılını 1588 verir (IrS), aynı yazar JRAS 2023'te 'r. 1587-1629' yazar; atlas maddesi Ekim 1587. Gün kaynakta okunmadığından metne yazılmadı.",
+  "ic_not": "Matthee tahta çıkış yılını 1588 verir (IrS), aynı yazar JRAS 2023'te 'r. 1587-1629' yazar; atlas maddesi Ekim 1587. Gün kaynakta okunmadığından metne yazılmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: Matthee PDF s. 2, 5-8.",
   "yayin_adayi": true
  },
  {
@@ -145,7 +145,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Abbas, İran tarihinin en büyük hükümdarlarından sayılır. İngiliz Anthony Sherley onu 'bilge, yiğit, cömert, ölçülü, merhametli' diye övdü, ama 'genel sevgi ve korkunç dehşet' ile yönettiğini de ekledi. Rudi Matthee'ye göre Avrupalılar onu öncelikle bir imparatorluk kurucusu, halkına yakın bir Rönesans prensi olarak anlattı; Farsça kaynaklar ise at üstündeki savaşçıyı, kâfir ve sapkınlara karşı acımasız gaziyi yüceltti. İki taraf da şiddeti gizlemedi: Avrupalılar bunu iktidarın talihsiz yan ürünü saydı; İskender Bey Münşî ise korku salmayı iyi devlet yönetiminin gereği, şahın erdemlerinden biri diye sundu. Matthee, sevilen hükümdar imgesinin iyiliğinin hatırası şiddetininkinden ağır bastığı için sürdüğünü savunur.",
   "kesinlik": "tartismali",
   "kaynak": "Rudi Matthee, 'Shah ʿAbbās I: The Myth, the Monarch, and the Man', Iranian Studies 58 (2025), 214-234, doi:10.1017/irn.2025.1",
-  "ic_not": "Sherley ve İskender Bey Münşî sözleri Matthee'nin aktarımıdır; özgün metinler okunmadı.",
+  "ic_not": "Sherley ve İskender Bey Münşî sözleri Matthee'nin aktarımıdır; özgün metinler okunmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: Matthee PDF s. 1-4, 9-10.",
   "yayin_adayi": true
  },
  {
@@ -227,7 +227,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Zerdüştî ve İslâmî kaynaklarda I. Hüsrev adil, bilge, 'ölümsüz ruhlu' hükümdarın örneğidir; Sâsânîlerden sonraki Müslüman yöneticiler için de model oldu. Roma, Ermeni ve Süryani kaynakları ise onun askerî yeteneğini ve bilgisini takdir edebilse de adaletini kabul etmez: ele geçirilen şehirlerde yıkım, yağma ve sürgün anlatırlar; bir Hristiyan metni onu 'yeni Nebukadnezar' diye anar. Muhammet Yücel'e göre 'Anûşirvân adaleti' Zerdüştî ve İslâmî tarih yazımının siyasî kaygılarla bilinçli olarak ürettiği bir kurgudur; hakkındaki pek çok hikâyede gerçek kişilik ile kurmaca kişiliği ayırmak güçtür. Yücel yine de onun bilge ve iyi bir düzen kurucusu olduğunu, yalnızca altın düşkünü ya da kana doymaz biri diye de çizilemeyeceğini yazar.",
   "kesinlik": "tartismali",
   "kaynak": "Muhammet Yücel, 'I. Hüsrev'in Hükümdarlığı ve Bir Kurgu Olarak “Anušag-Ruwān Adaleti”nin İcadı', Cedrus VIII (2020), 593-612, doi:10.13113/CEDRUS.202030",
-  "ic_not": "Birincil kaynak atıfları Yücel'in aktarımıdır; özgün metinler okunmadı.",
+  "ic_not": "Birincil kaynak atıfları Yücel'in aktarımıdır; özgün metinler okunmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: PDF s. 1, 9, 14-17.",
   "yayin_adayi": true
  },
  {
@@ -255,7 +255,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Gazan'ın hatırasını en çok veziri Reşîdüddin'in Târîh-i Mübârek-i Gâzânî'si biçimlendirdi. Eser hükümdarını iffetli, güzel konuşan, sebatlı, dürüst, cömert ve dindar gösterir; ıslahat programını da dönemin Kübrevî tasavvuf ve siyaset ahlâkındaki ideal hükümdar ölçüsüne oturtur. Ölümünde İran şehirlerinde minarelerin çul örtülerle sarıldığını, yaşlı genç herkesin yas tuttuğunu anlatır. Stefan Kamola'ya göre Reşîdüddin, hamilerinin Cengiz soyuna dayanan Moğol geleneğini de içeren bir 'kutlu hükümdarlık' modelini temsil ettiği bir İlhanlı tarihi anlatısını kalıcılaştırmıştır. Yani bu parlak portre, hükümdarın hizmetindeki bir tarihçinin eseridir.",
   "kesinlik": "tartismali",
   "kaynak": "Stefan T. Kamola, Rashīd al-Dīn and the Making of History in Mongol Iran (doktora tezi, University of Washington, 2013), https://digital.lib.washington.edu/researchworks/bitstreams/733d1449-4a2c-4f20-aff0-6868a996da35/download",
-  "ic_not": "Reşîdüddin alıntıları Kamola'nın aktarımıdır; özgün metin okunmadı.",
+  "ic_not": "Reşîdüddin alıntıları Kamola'nın aktarımıdır; özgün metin okunmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: Kamola tezi PDF s. 140, 172-173, 306-307.",
   "yayin_adayi": true
  },
  {
@@ -283,7 +283,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Abdurrahman Ateş'in değerlendirmesinde Ağa Muhammed Han, 1779'dan itibaren iktidar kavgalarına sahne olan İran'da siyasî birliği yeniden kuran hükümdardır; Kafkasya siyasetinin amacı da Safevî sınırlarına dönmek ve Rus ilerleyişini durdurmaktı. Aynı çalışma öteki yüzü de kaydeder: 1795'te Tiflis'e direniş görmeden giren Kaçar kuvvetleri şehri ağır biçimde yağmaladı, çok sayıda insan öldü, binlerce kadın, erkek ve çocuk esir alındı. Ateş'e göre Kafkasya seferleri Aras'ın kuzeyinde kalıcı bir Kaçar egemenliği de sağlayamadı; sonraki dönemde bölgede Rus nüfuzu arttı.",
   "kesinlik": "tartismali",
   "kaynak": "Abdurrahman Ateş, 'Ağa Muhammed Han'ın Kafkasya Seferleri ve Osmanlı-İran İlişkileri (1795-1797)', Karadeniz İncelemeleri Dergisi 16 (2014), 39-, https://dergipark.org.tr/tr/download/article-file/106441",
-  "ic_not": "Gürcü ve İran tarih yazımındaki hatırası bu çalışmada okunmadı; kart tek modern araştırmanın değerlendirmesidir.",
+  "ic_not": "Gürcü ve İran tarih yazımındaki hatırası bu çalışmada okunmadı; kart tek modern araştırmanın değerlendirmesidir. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: PDF s. 2, 11, 16.",
   "yayin_adayi": true
  },
  {
@@ -311,7 +311,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Gazneli Mahmud'un adı övgü edebiyatında cihan hükümdarı olarak yaşadı. Avfî'nin aktardığı bir şiir Kayser'i onun sakisi, Hint hükümdarı Çaypal'i muhafızı, Çin imparatorunu perdecisi sayar; Acem'de adalet gösterdiğini söyler. Askerlik üzerine yazan Fahr-i Müdebbir, ordu sevkinde, akıllılıkta, yiğitlikte ve işi vaktinde yapmada Sultan Mahmud gibi olunmasını öğütler. Kaynaklar onu İslâm dünyasında sultan unvanını kullanan ilk hükümdar olarak da anar. Arslan Durdu gibi modern araştırmacılar idarecilik ve teşkilatçılığını, ardında sağlam temelli bir devlet bırakmasını vurgular. Bu anlatılar övgü ağırlıklıdır; seferlerinin Hindistan'da bıraktığı hatıra ayrı bir tartışmadır.",
   "kesinlik": "tartismali",
   "kaynak": "Arslan Durdu, 'Gazneli Mahmud'un Askerî Kişiliği', SDÜ İnsan ve Toplum Bilimleri Dergisi 62 (2024), 401-416, doi:10.35237/suitder.1544372",
-  "ic_not": "Avfî, Fahr-i Müdebbir ve unvan kayıtları Durdu'nun aktarımıdır. Yergi ve Hint tarih yazımı bu makalede okunmadı.",
+  "ic_not": "Avfî, Fahr-i Müdebbir ve unvan kayıtları Durdu'nun aktarımıdır. Yergi ve Hint tarih yazımı bu makalede okunmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: Durdu PDF s. 4, 8-9.",
   "yayin_adayi": true
  },
  {
@@ -340,7 +340,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "I. Tahmasb, babası Şah İsmail'in 1524'teki ölümü üzerine Safevî tahtına çıktı ve 1576'daki ölümüne kadar elli iki yıl hüküm sürdü. İlk yıllarında güç Kızılbaş emîrlerindeydi; Tahmasb onların arasındaki çatışmaları kullanarak otoritesini artırmaya çalıştı ve bir süre Kızılbaş hâkimiyetine son verdi. Başkenti Kazvin'e taşıdı. 1555'te Osmanlılarla Amasya Antlaşması'nı imzaladı. Saltanatının son yirmi yılında başkentte ve ülkede Şiîleştirme siyasetini yoğunlaştırdı; On İki İmam Şiîliğinin yerleşmesine büyük katkı yaptı. Ölümünden sonra Kızılbaş kabileleri şehzadeler üzerinden yeniden iktidar kavgasına girdi ve tahta II. İsmail çıktı.",
   "kesinlik": "kesin",
   "kaynak": "Rosemary Stanfield-Johnson, 'Safevi İran'ında Sünnilerin Mücadelesi: Şah I. Tahmasb Döneminde Sünni Karşıtı Faaliyetler', çev. F. Mazlumi, GTTAD (2024), 549-556, doi:10.53718/gttad.1565595; İ. Baharlu, GAUN JSS 21/3 (2022), 1720-1732; M. Dağlar, Türk Tarihi Araştırmaları Dergisi 3/1 (2018)",
-  "ic_not": "Üç makalenin ilgili bölümleri okundu, tamamı değil. Doğum günü okunan bölümlerde geçmediği için yazılmadı.",
+  "ic_not": "Üç makalenin ilgili bölümleri okundu, tamamı değil. Doğum günü okunan bölümlerde geçmediği için yazılmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: GTTAD makalesi PDF s. 2; TTAD makalesi PDF s. 1, 5, 8, 10; öteki makale PDF s. 1, 4-13.",
   "yayin_adayi": true
  },
  {
@@ -383,7 +383,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Sonraki kuşaklar Sargon'u bir efsane kahramanı olarak hatırladı. 'Doğum efsanesi'nde kral kendi ağzından, rahibe annesinin onu gizlice doğurup zift sürülü bir sepetle ırmağa bıraktığını, bahçıvan Akki'nin büyüttüğünü ve tanrıça İştar'ın sevgisiyle kral olduğunu anlatır. Ancak metnin eldeki en eski kopyaları Yeni Asur dönemindendir; daha eski bir Sümerce metin ise efsanenin aksine Sargon'un babasının adını verir. Osman Emir anlatının büyük ölçüde kurgu olduğunu, büyük kısmının Asur kralı II. Sargon zamanında meşruiyet amacıyla derlenmiş olabileceğini söyler. Başka bir gelenek ise onu gözden düşmüş gösterir: Akad önünde Babil adlı yeni bir şehir kurduğu için tanrı Enlil'in gazabına uğramış, halkı ayaklanmış, kendisi uykusuzluğa yakalanmıştır.",
   "kesinlik": "tartismali",
   "kaynak": "Osman Emir, 'Kral Mitolojilerinde Evrensel Kahraman Tipolojisine Bir Örnek: Akad Kralı Sargon', Trabzon İlahiyat Dergisi 7/2 (2020), 119-140, doi:10.33718/tid.814255",
-  "ic_not": "Efsane metni Westenholz neşrinden makalenin Türkçe aktarımıyla; gözden düşme metni Van de Mieroop aktarımıyla. Birincil metinler okunmadı.",
+  "ic_not": "Efsane metni Westenholz neşrinden makalenin Türkçe aktarımıyla; gözden düşme metni Van de Mieroop aktarımıyla. Birincil metinler okunmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: PDF s. 7-9, 16-18.",
   "yayin_adayi": true
  },
  {
@@ -550,7 +550,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Ebû Ca'fer el-Mansûr, Abbâsîlerin ikinci halifesidir ve 754'ten 775'e kadar yönetti; kurumsal anlamda devletin gerçek kurucusu kabul edilir. Yeni bir başkent için Dicle ile Fırat hattında yer arattı, raporlar hazırlattı ve seçime bizzat katıldı. Dicle'nin batı kıyısında, iç içe iki daire biçiminde surları olduğu için 'yuvarlak şehir' denen Bağdat'ı 762-766 arasında kurdu; merkezde saray ve cami yer alıyordu. İnşaat, 762'de Medine'de Muhammed b. Abdullah'ın, ardından Basra'da kardeşi İbrâhim'in isyanıyla aylarca durdu; isyan bastırıldıktan sonra 763'te yeniden başladı.",
   "kesinlik": "kesin",
   "kaynak": "Abdulhamit Dündar, 'Bir Mezopotamya Şehri Olarak Bağdat: Dairevi Şehrin Kuruluşu ve Mimari Özellikleri', İslam Araştırmaları Dergisi 46 (2021), 1-58, doi:10.26570/isad.815760",
-  "ic_not": "Özet, giriş, kuruluş ve sonuç bölümlerinden parçalar okundu.",
+  "ic_not": "Özet, giriş, kuruluş ve sonuç bölümlerinden parçalar okundu. Denetim 23.12: Sayfa: PDF s. 1-2, 13-23.",
   "yayin_adayi": true
  },
  {
@@ -565,7 +565,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Bağdat'ın kuruluşu, sonraki anlatılarda Mansûr'u kaderi önceden yazılmış bir kurucu gibi gösteren rivayetlerle çevrildi. Taberî'nin aktardığı bir anlatıda bir Hristiyan rahip, kitaplarında 'Miklâs' denen birinin Dicle ile Fırat arasında bir şehir kuracağının, inşaatın isyanlarla kesileceğinin yazılı olduğunu söyler. Bir başkasında halifenin konakladığı manastırdaki rahip, şehri ancak 'Ebü'd-Devânîk' denen hükümdarın kurabileceğini belirtir; Mansûr gülerek o kişinin kendisi olduğunu söyler. Abdulhamit Dündar bu kehanet unsurlarının bir yana bırakılması gerektiğini, kuruluş rivayetlerinin de birbiriyle çeliştiğini ve karşılaştırılarak kullanılmazsa yanıltabileceğini vurgular.",
   "kesinlik": "tartismali",
   "kaynak": "Abdulhamit Dündar, 'Bir Mezopotamya Şehri Olarak Bağdat: Dairevi Şehrin Kuruluşu ve Mimari Özellikleri', İslam Araştırmaları Dergisi 46 (2021), 1-58, doi:10.26570/isad.815760",
-  "ic_not": "Taberî metinleri makalenin Türkçe aktarımıyladır.",
+  "ic_not": "Taberî metinleri makalenin Türkçe aktarımıyladır. Denetim 23.12: Sayfa: PDF s. 13-14, 52.",
   "yayin_adayi": true
  },
  {
@@ -577,10 +577,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu"
   ],
   "kisa": "Beytü'l-Hikme'yi ve çeviri hareketini zirveye taşıyan Abbâsî halifesi.",
-  "metin": "Me'mûn, 813'ten 833'e kadar hüküm süren Abbâsî halifesidir; kardeşi Emîn ile yaşanan iç savaşın ardından tek halife oldu. Dönemi İslam kültür tarihinin en parlak çağlarından sayılır. Babası Hârûnürreşîd zamanında saray yanında kütüphane olarak kurulan Beytü'l-Hikme asıl işlevini onun döneminde kazandı: Yunan, Süryanî, Fars ve Hint mirasından eserler toplandı, felsefe, mantık, matematik, astronomi ve tıp alanında sistemli çeviriler yapıldı; kurumda pek çok bilim adamı çalıştı. Halife huzurunda farklı dinlerden âlimlerle tartışmalar düzenlenirdi. Me'mûn akılcılığı öne çıkaran Mu'tezile'ye yakın durdu.",
+  "metin": "Me'mûn, 813'ten 833'e kadar hüküm süren Abbâsî halifesidir. Dönemi İslam kültür tarihinin en parlak çağlarından sayılır. Babası Hârûnürreşîd zamanında saray yanında kütüphane olarak kurulan Beytü'l-Hikme asıl işlevini onun döneminde kazandı: Yunan, Süryanî, Fars ve Hint mirasından eserler toplandı, felsefe, mantık, matematik, astronomi ve tıp alanında sistemli çeviriler yapıldı; kurumda pek çok bilim adamı çalıştı. Halife huzurunda farklı dinlerden âlimlerle tartışmalar düzenlenirdi. Me'mûn akılcılığı öne çıkaran Mu'tezile'ye yakın durdu.",
   "kesinlik": "kesin",
   "kaynak": "Gazi Erdem, 'İslam Kültür Tarihinin İlk İlimler Akademisi: Beytü'l-Hikme', Dini Araştırmalar 16/42 (2013), 57-77",
-  "ic_not": "Özet, giriş, kuruluş, Me'mûn'un katkısı ve sonuç bölümlerinden parçalar okundu.",
+  "ic_not": "Özet, giriş, kuruluş, Me'mûn'un katkısı ve sonuç bölümlerinden parçalar okundu. Denetim 23.12: Kaynakta bulunmayan Emîn iç savaşı ifadesi karttan çıkarıldı. Sayfa: PDF s. 2-9.",
   "yayin_adayi": true
  },
  {
@@ -595,7 +595,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Tarihçiler Me'mûn'u âlim, filozof, zeki, ilme değer veren, azimli ve hür fikirli bir halife olarak niteler. Çeviri hareketini açıklamak için kaynaklarda uzun bir hikâye de anlatılır: halife Aristo'yu rüyasında görmüş ve bunun üzerine eserlerini getirtmiştir. Modern tarihçi Ahmed Emin bu hikâyenin kendi içinde çelişkili ve uydurma olduğunu, Me'mûn'un Aristo'yu zaten iyi bildiğini söyler. Gazi Erdem de hareketi tek bir halifenin felsefe merakına bağlamanın doğru olmayacağını, Mu'tezile âlimleri, idareciler ve zenginlerden oluşan geniş bir çevrenin payı bulunduğunu vurgular.",
   "kesinlik": "tartismali",
   "kaynak": "Gazi Erdem, 'İslam Kültür Tarihinin İlk İlimler Akademisi: Beytü'l-Hikme', Dini Araştırmalar 16/42 (2013), 57-77",
-  "ic_not": "Ahmed Emin ve klasik tarihçilerin görüşleri Erdem'in aktarımıyladır.",
+  "ic_not": "Ahmed Emin ve klasik tarihçilerin görüşleri Erdem'in aktarımıyladır. Denetim 23.12: Sayfa: PDF s. 9-11.",
   "yayin_adayi": true
  },
  {
@@ -641,7 +641,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Mu'tasım-Billâh, Hârûnürreşîd'in oğlu ve Me'mûn'un kardeşidir; 794 dolaylarında Bağdat'ta doğdu, annesi Mâride adında bir Türktü. Me'mûn'un Tarsus'ta ölmesi ve onu veliaht göstermiş olması üzerine 833'te halife oldu. Ordudaki Türk askerleri Mansûr zamanından beri vardı, fakat devletin güvenlik gücünde ağırlık kazanmaları onunla başladı. Türk birliklerine büyük yer verdi ve en çok onlara güvendi. Bağdat'ın kuzeyinde, Dicle'nin doğu kıyısında Sâmerrâ'yı kurup başkent yaptı. 842'de öldü; yerine oğlu Vâsik geçti.",
   "kesinlik": "kesin",
   "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu', Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 19 (2003); https://dergipark.org.tr/tr/pub/atauniilah/article/36306",
-  "ic_not": "Doğum yılı kaynakta h.178 ya da 179. Ölüm yılı atlas maddesiyle uyumlu; Şahin-Akoğlu makalesi de 227/842 verir. Künye DergiPark makale sayfasından doğrulandı (yıl 2003, sayı 19); dergi sayfası çift kör hakemli ve TR Dizin kaydını beyan ediyor (bugünkü beyan).",
+  "ic_not": "Doğum yılı kaynakta h.178 ya da 179. Ölüm yılı atlas maddesiyle uyumlu; Şahin-Akoğlu makalesi de 227/842 verir. Künye DergiPark makale sayfasından doğrulandı (yıl 2003, sayı 19); dergi sayfası çift kör hakemli ve TR Dizin kaydını beyan ediyor (bugünkü beyan). Denetim 23.12: Tam makale (42 sayfa) indirilip okundu; makale s. 42 ölüm için 5 Şubat 841 yazar (hicrî çeviri hatası görünümünde), 842 Şahin-Akoğlu 227/842 ile tutulur. Sayfa: PDF s. 2, 7-10, 42.",
   "yayin_adayi": true
  },
  {
@@ -657,7 +657,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Müslüman Arap tarihçileri Sâmerrâ'nın kuruluşunu çoğunlukla Türk askerlerinin Bağdat sokaklarında at koşturup yaşlılara, kadınlara ve çocuklara çarpmasından doğan halk şikâyetlerine bağlar. Tarihçi Bahattin Kök ise başkentin taşınmasının tek sebebi olmadığını, birden çok etkenin rol oynadığını savunur. Öte yandan çağdaşı yazar Câhiz, Me'mûn'un bir seferinde gördüğü sahneyi anlatır: öğle sıcağında öteki askerlerin çoğu yere serilmişken Türk atlıları sıralarını bozmadan at üstünde beklemektedir; Câhiz, Mu'tasım'ın onları bu yüzden çevresinde topladığından şüphesi olmadığını söyler.",
   "kesinlik": "tartismali",
   "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu', Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 19 (2003); https://dergipark.org.tr/tr/pub/atauniilah/article/36306",
-  "ic_not": "Câhiz ve Arap tarihçileri Kök'ün aktarımıyladır.",
+  "ic_not": "Câhiz ve Arap tarihçileri Kök'ün aktarımıyladır. Denetim 23.12: Sayfa: PDF s. 7, 9-10, 18-21.",
   "yayin_adayi": true
  },
  {
@@ -672,7 +672,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Ca'fer el-Mütevekkil, Abbâsîlerin onuncu halifesidir. 821'de Sâmerrâ yöresinde doğdu; annesi Harezmli Türk cariye Şucâ Hatun'du. 847'de halife oldu. En bilinen adımı, Kur'an'ın yaratılmışlığı tartışmasını yasaklayıp Mihne denen soruşturma dönemini sona erdirmesi ve sünneti öne çıkaran uygulamalara girişmesidir. Seleflerinin aksine Alioğullarına karşı sert bir siyaset izledi; İmam Ali el-Hâdî'yi Sâmerrâ'da zorunlu ikamete getirtti. Veliahtlık sırasını oğlu Müntasır aleyhine değiştirmesi sarayı iki bloka böldü; Aralık 861'de Müntasır yanlısı Türk komutanların suikastiyle öldürüldü.",
   "kesinlik": "kesin",
   "kaynak": "Zehra Şahin – Muharrem Akoğlu, 'Mütevekkil Dönemi Ehl-i Beyt Politikaları', Erciyes Akademi 37/4 (2023), 1566-1585, doi:10.48070/erciyesakademi.1309881",
-  "ic_not": "Özet, hayat, Mütevekkil dönemi ve Ehl-i Beyt bölümleri okundu.",
+  "ic_not": "Özet, hayat, Mütevekkil dönemi ve Ehl-i Beyt bölümleri okundu. Denetim 23.12: Sayfa: PDF s. 1-12.",
   "yayin_adayi": true
  },
  {
@@ -687,7 +687,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Mütevekkil'in hatırası ikiye ayrılır. İlmi ve âlimleri seven, saray şairlerine, âlimlere ve şarkıcılara cömert davranan bir halife olarak anılır; Zehebî ölümüne şairlerin yas tuttuğunu yazar, aynı harcamalar ise israf sayılmıştır. Öbür yanda en çok tepki çeken işi Hz. Hüseyin'in kabrini yıktırıp yerini tarla yaptırmasıdır; bunun ardından Bağdat'ta cami duvarlarına onu yeren yazılar yazıldı. Şahin ve Akoğlu, Mihne'yi bitirmekle kazandığı halk desteğinin bu yıkımla tersine döndüğünü, adımın Alioğullarının hilâfet iddiasını zayıflatmaya yönelik dinî ve siyasi bir amaç taşımış olması gerektiğini değerlendirir.",
   "kesinlik": "tartismali",
   "kaynak": "Zehra Şahin – Muharrem Akoğlu, 'Mütevekkil Dönemi Ehl-i Beyt Politikaları', Erciyes Akademi 37/4 (2023), 1566-1585, doi:10.48070/erciyesakademi.1309881",
-  "ic_not": "Zehebî ve İsfahânî makalenin aktarımıyladır.",
+  "ic_not": "Zehebî ve İsfahânî makalenin aktarımıyladır. Denetim 23.12: Sayfa: PDF s. 5, 14, 17.",
   "yayin_adayi": true
  },
  {
@@ -762,7 +762,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nabonid (Nabonidus, MÖ 555-539), Yeni Babil İmparatorluğu'nun son bağımsız kralıdır. Kurucu hanedanla bağı açık değildir; annesi Adad-guppi Harranlıydı ve Asur çevresinden geliyordu. II. Nebukadnezar'dan sonraki kısa saltanatların ardından tahta geçti. Tahta çıkışından kısa süre sonra işleri oğluna bırakıp Arabistan'daki Teyma vadisine gitti; bunun bir tepki ya da iktisadî kaynak arayışı olduğu düşünülür. Babil'in baştanrısı Marduk yerine ay tanrısı Sin'i öne çıkarmaya yöneldi ve Harran'daki Sin tapınağı Ehulhul'u yeniden yaptırdı. Bu siyaset Marduk rahiplerinin düşmanlığını çekti.",
   "kesinlik": "kesin",
   "kaynak": "Tuğçe Horunlu, 'The Role of the Mother in Religious Teachings: The Case of Nabonidus, King of Babylon', OANNES 8/1 (2026), 222-233, doi:10.33469/oannes.1851917",
-  "ic_not": "Özet, genişletilmiş özet, giriş ve Adad-guppi steli bölümleri okundu. Atlas maddesi 'darbeyle' der; makale gasıp olmadığı görüşünü savunur.",
+  "ic_not": "Özet, genişletilmiş özet, giriş ve Adad-guppi steli bölümleri okundu. Atlas maddesi 'darbeyle' der; makale gasıp olmadığı görüşünü savunur. Denetim 23.12: Sayfa: PDF s. 1-8.",
   "yayin_adayi": true
  },
  {
@@ -777,7 +777,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nabonid için iki ayrı ses vardır. Ölen annesi Adad-guppi adına diktirdiği Harran stelinde krallık, annesinin ay tanrısı Sin'e sadakat ve dualarının ödülü olarak anlatılır; kral annesinin adını kendi adının önüne koydurur. Öte yanda Marduk rahipleri, ona karşı Pers yanlısı bir propaganda edebiyatı geliştirdi; Pers dönemini anlatan Kyros Silindiri de güçlü biçimde propagandacıdır. Tahta nasıl geldiği de tartışılır: saltanatların kısalığı ve soyunun belirsizliği onu gasıp sayan yorumlara yol açmıştır. Tuğçe Horunlu ise kendi metinlerinden bir itirazla karşılaşmadığı, gasıp olmadığı sonucunu çıkarır ve dinî siyasetinde annesinin etkisini görür.",
   "kesinlik": "tartismali",
   "kaynak": "Tuğçe Horunlu, 'The Role of the Mother in Religious Teachings: The Case of Nabonidus, King of Babylon', OANNES 8/1 (2026), 222-233, doi:10.33469/oannes.1851917",
-  "ic_not": "Stel metni ve rahip edebiyatı makalenin aktarımıyladır.",
+  "ic_not": "Stel metni ve rahip edebiyatı makalenin aktarımıyladır. Denetim 23.12: Sayfa: PDF s. 2, 6-8.",
   "yayin_adayi": true
  },
  {
@@ -807,7 +807,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Hârûn'un devri yaygın biçimde İslâm tarihinin en parlak dönemlerinden sayılır; ihtişamlı konumuna karşın dinine bağlılığını koruduğu anlatılır ve şöhreti geniş coğrafyalara yayılmıştır. Asıl kalıcı imgesini ise Binbir Gece Masalları kurdu: halife, eşi Zübeyde ve veziri Cafer el-Bermekî masalların kahramanları olarak görünür; saray entrikaları, meclisler ve gece anlatılarının merkezinde yer alır. Masallar Bermekîlerin yükselişini ve ani düşüşünü de işler; bu düşüşün sebebi belirsizliğini korur. Seçen, bu anlatıları dönemin insanlarının saray hayatını nasıl algıladığına dair bir pencere olarak okur. Charlemagne'a gönderilen armağanların anlatıları ayrı bir efsane katmanıdır: Nadir Karakuş, elçilerin gidip gelmiş olabileceği ama böyle bir armağan alışverişinin yaşanmadığı, anlatının sonradan uydurulmuş olabileceği sonucuna varır.",
   "kesinlik": "tartismali",
   "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289; Nadir Karakuş, 'Abbasî Halîfesi ve Frenk Hükümdarı Büyük Karl İlişkisi', Hitit Üniversitesi İlahiyat Fakültesi Dergisi 16/32 (2017), 463-486",
-  "ic_not": "Binbir Gece bir edebiyat eseridir; tarihî olay kanıtı sayılmaz.",
+  "ic_not": "Binbir Gece bir edebiyat eseridir; tarihî olay kanıtı sayılmaz. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: Seçen PDF s. 1-8, 17-19; Karakuş PDF s. 1-3, 9-15.",
   "yayin_adayi": true
  },
  {
@@ -987,7 +987,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nâsır Irak'ta Şiîlerin yönetimdeki ve toplumdaki konumunu güçlendirdi. Abdulkadir Turan, buna rağmen Nâsır'ın ne Şiî olduğunu ne de halifeliği Şiîleştirmeyi amaçladığını savunur. Ona göre halife, muhalif ya da endişe veren unsurları devlet hizmetinde birleştirerek halifenin önderliğinde ortak hedeflere yöneltmek istedi. Şiîleri iktidar ortağı yaparak protestolarını dindirmeyi ve İran'da Hârizmşahlara karşı müttefik kazanmayı amaçlamış olmalıdır. Dışarıda Eyyûbîler ve Anadolu Selçukluları nezdinde halifeliğin saygınlığını sûfî-fakih çevreler aracılığıyla artırmaya çalıştı.",
   "kesinlik": "tartismali",
   "kaynak": "Abdulkadir Turan, 'Abbâsî Halifesi Nâsır-Lidînillâh'ın İktidarında Sûfî Çevrelerin Yeri', İslami İlimler Dergisi 41 (Kasım 2025), 331-349, doi:10.34082/islamiilimler.1722116",
-  "ic_not": "Turan'ın yorumudur; İbnü'l-Esîr'in ayrı değerlendirmesi bu okumada alıntılanmadı.",
+  "ic_not": "Turan'ın yorumudur; İbnü'l-Esîr'in ayrı değerlendirmesi bu okumada alıntılanmadı. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: PDF s. 15-16.",
   "yayin_adayi": true
  },
  {
@@ -1049,7 +1049,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Nâsırüddin Şah'ın uzun saltanatı bir soru doğurmuştur: bunca iç ve dış bunalıma rağmen neden devrilmedi? Özcan Aslan, şahın iktidarda kalmak için gereken güç ve stratejik akla sahip olmadığını, buna karşın talihin ondan yana olduğunu savunur. Genç yaşta rakipsiz tahta çıkması, onu kollayan güçlü annesi, ilk yıllarda Emir Kebir gibi yetenekli bir sadrazam, örgütlü bir toplumsal muhalefetin bulunmayışı ve İngiltere ile Rusya'ya boyun eğen siyaseti bu talihin parçalarıdır. Aslan, onu çağdaşı II. Abdülhamid ile de karşılaştırır.",
   "kesinlik": "tartismali",
   "kaynak": "Özcan Aslan, 'Acem Tahtında 50 Yıl: Nasıreddin Şah Kaçar'ın İktidar Sırları', Alınteri Sosyal Bilimler Dergisi 7/2 (2023), 155-167, doi:10.30913/alinterisosbil.1393208",
-  "ic_not": "Aslan'ın yorumudur.",
+  "ic_not": "Aslan'ın yorumudur. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: PDF s. 12.",
   "yayin_adayi": true
  },
  {
@@ -1139,7 +1139,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "Şâhruh'un hatırası büyük ölçüde Herat'ın parlak ilim hayatıyla kuruldu. Ölümüne dek sarayında bulunan tarihçi Abdürrezzak Semerkandî onu asrın müceddidi, yani yenileyicisi olarak niteledi; bu, hükümdarın kendi çevresinden gelen bir övgüdür. Kitap ilgisi somut bir örnekle anılır: 1428'de Memlük Sultanı Barsbay'dan, İbn Hacer'in Buhârî şerhi ile Makrîzî'nin Sülûk'u da içinde beş nadir eser istedi; sultan bunları kopyalatıp gönderdi.",
   "kesinlik": "kesin",
   "kaynak": "Yusuf Ziya Söylemez, 'Horasan'ın İncisi Herât'ta Timurlular Döneminde İlmi Faaliyetler Üzerine Bir Değerlendirme', Genel Türk Tarihi Araştırmaları Dergisi, Prof. Dr. Eşref Buharalı Özel Sayısı (2024), 205-218, doi:10.53718/gttad.1476535",
-  "ic_not": "Abdürrezzak'ın nitelemesi makalenin aktarımıyladır.",
+  "ic_not": "Abdürrezzak'ın nitelemesi makalenin aktarımıyladır. Denetim 23.12: Önceki denetimde sağlam bulunmuştu; yalnız sayfa aralığı eklendi. Sayfa: PDF s. 3-6, 10-11.",
   "yayin_adayi": true
  },
  {
