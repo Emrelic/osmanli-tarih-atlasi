@@ -71,3 +71,16 @@ Hiçbir adayın "bilimsel kaynakta ne diyor" kısmı henüz okunmadı; kartlar s
 ## Birinci parti önerisi (sıfırlanma sonrası, en çok 6 kart)
 B1 Lozan gizli maddeleri · B9 Seyit Onbaşı · B7 Hürrem büyü · A1 Demir kafes · B6 Tutankhamun laneti · A3 Halifelik devri. Gerekçe: Osmanlı-merkezli, ağırlık tahmini yüksek, akademik kaynak (TDV/İSAM/hakemli) erişilebilir; yine de önce ağırlık ölçülür, ölçüm düşük çıkanın yerine sıradaki alınır.
 
+## Emekli listesi (mükerrer eski kartlar — SİLİNMEZ, KASA/Emre karar verir)
+Yeni kartlar data/ekokuma_efsane_01.js içinde; aşağıdaki eski kartlar onlarla birleşti:
+- efsane-bayezid-demir-kafes-1402 ← ilginc-bayezid-demir-kafes, iran-bayezid-demir-kafes-1402
+- efsane-halifelik-1517-devri ← tartisma-mutevekkil-hilafet-devri-rivayeti, sistem-kahire-hilafeti-devir-toreni-rivayeti, tartisma-halifelik-devri-1517, tartisma-misir-halifeligin-devri-1517
+Not: eski kartlar yayin_adayi:false ise yayında zaten görünmez; emeklilik, mükerrerlik temizliğidir (yayın bayrağı değil).
+
+## Parti durumu
+- Parti 1 (01): 5 kart. Seyit Onbaşı yazılmadı (kaynak okunamadı, BORC-DEFTERI).
+- Parti 2a (02): 8 kart (Piri Reis, Kolomb 1178 [ZAYIF: bağımsız eleştirel hakemli kaynak aranmalı], Hasan Sabbâh, Şehzade Mustafa, Abdülaziz, Herzl sözü, İrlanda 1847, Vlad/Drakula). TDV 403 verdi, hiçbirinde okunmuş sayılmadı. Atlas günü ile kaynak günü farkları ic_not'ta (Mustafa 05/06 Ekim 1553; Abdülaziz 04/05 Haziran 1876; çelişki çözülmedi).
+- Parti 2b (03): 3 kart (Neron lir, Gordion düğümü, Marie Antoinette). Yazılmayan, kaynak okunamadı (borç): B5 Timur 1941 laneti, B16 Dicle mürekkep, B19 düz dünya, B20 piramit köleleri, B22 Napolyon boyu; ayrıca B9 Seyit Onbaşı.
+- Toplam yazılan: 16 kart. Ölçülen aday: 6+8+8 = 22 (B22 Napolyon'da akademik kaynak aranmadı, yaygınlık sayısı yok); eşik kesinleşmesi için 30'a 8 eksik.
+- Yaygınlık ölçümü (arama sonucu listesi, sayfalar tek tek açılmadı): yazılan 16 kartın 17-30 sayfa / 4-6 tür aralığında; en düşük Gordion (8 sayfa, 4 tür, "ikincil"). Taslak eşik (>=5 sayfa ve >=3 tür) bu havuzda ayırt edici değil: doğrudan arama her konuda eşiği geçiyor. Önerilen kesinleştirme: >=10 bağımsız sayfa ve >=4 tür birincil, 5-9 sayfa ikincil. Emre onaylayana kadar TASLAK.
+
