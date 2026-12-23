@@ -22221,3 +22221,17 @@ function katmanSeciciKur() {
   if (anaDugme) anaDugme.addEventListener("click", function () { uygula(); });
   uygula();                            // ilk sayım
 }
+
+// NEHIR-GECIT-1223 (PROTOTİP, varsayılan KAPALI): `?nehirgecit=1` ile geçiş noktası katmanı yüklenir.
+// Kapalıyken hiçbir ek istek yoktur. Tasarım: denetim/NEHIR-GECIT-1223/TASARIM.md
+(function () {
+  if (!/[?&]nehirgecit=1(&|$)/.test(location.search)) return;
+  ["data/nehir_gecit_pilot.js", "js/nehir_gecit.js"].reduce(function (onceki, dosya) {
+    return onceki.then(function () {
+      return new Promise(function (ok) {
+        var s = document.createElement("script"); s.src = dosya; s.onload = ok; s.onerror = ok;
+        document.head.appendChild(s);
+      });
+    });
+  }, Promise.resolve());
+})();
