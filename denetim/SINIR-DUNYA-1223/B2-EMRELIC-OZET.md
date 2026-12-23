@@ -99,3 +99,41 @@ Yukarıdaki "Sayım" ve 5. madde bu bölümden önceki hâldir.
 - Açık kapsam: 100 (Katar 1916) sınıfı değiştirilmedi; atlas Osmanlı tâbiliğini 1913'te bitiriyor.
 - Veri etkisi: `LOZAN-ETKI.md`.
 
+## 2. tur: kalan satırların kapatılması (23.12)
+
+Bu bölüm yukarıdaki sayımların, "Kapıya kalan kurallar" 1-4 ve 7'nin yerine geçer. `data/` değişmedi;
+`atlas_d_gunu` yine `76df8b957` ölçümüdür (`origin/main` ilerledi, yeniden ölçülmedi).
+
+| ölçü | önce | sonra |
+|---|---|---|
+| UYUMLU / NA-STATU / KISMI / UYUMSUZ | 57 / 26 / 12 / 42 | 57 / 26 / 12 / 42 |
+| F8 günü kaynaklı / TEYITSIZ / yok | 83 / 25 / 29 | 92 / 16 / 29 |
+| güven `cift` / `tek` / `teyitsiz` | 1 / 101 / 35 | 10 / 101 / 26 |
+| `kural-bekliyor` / dalda yama / `yok` | 13 / 0 / 124 | 7 / 11 / 119 |
+
+Yeni kurallarla kapananlar:
+- Doğu Timor `d:` 17.07.1976; Bangladeş 26.03.1971; Ürdün'ün Batı Şeria'yı katması 24.04.1950.
+- Güney Sahalin `d:` 02.02.1946; Kars-Ardahan-Batum `d:` 15.08.1918 (Brest md. IV devir yazmıyor, §151).
+- Tibet 13.02.1913; Buhara Halk Cum. 08.10.1920; Cağbûb 06.12.1925; Kuzey Kore 09.09.1948; Ermenistan 23.09.1991.
+- Aradaki fiilî denetim hepsinde `isg:`.
+
+Zayıf kaynaklar (Kazakistan, Kırgızistan, Türkmenistan): üçü de akademik kaynakla teyit edildi, günler
+değişmedi. Kırgızistan'da LoC Country Study 30.08 der; iki akademik kaynak 31.08 verir.
+
+Dalda yaması olanlar: 89-94 `lozan-parca1-emrelic-1223@a3aca4d9c`; 17, 18, 31, 34, 35
+`sinir-dunya-veri-emrelic-1223@68d76007f`. İkisi de `main`de değil.
+
+Aynı §151 kuralının 137 satır dışındaki sonucu: Golan (14.12.1981) ve Doğu Kudüs katma sayılırsa `d:`
+alır. Daha önceki kaynak notu Golan'da `d:` değişmez diyordu; bu turda satır ya da veri değiştirilmedi.
+
+### Kapanmayanlar
+1. **Yemen İmamlığı (96, 97) ve Necid/Lahsa (102):** ayrı ilan günü istisnası mı, hepsi Lozan mı? İlan metni okunmadı.
+2. **Gazze 1948-67, Batı Şeria 1948-50 (58, 57):** manda bitince `isg:` altındaki `s:` kimliği için kural yok.
+3. **İngiliz-Siyam 1909 (113-115):** md. 1 devreder, md. 2 devri onaydan sonraki 30 güne bırakır; 10.03 mü, uygulama günü mü?
+4. **Gün kaynağı eksik:** Tayvan 25.10.1945, Harezm 26.04.1920, Cenevre 1954, Burma 1937, Simla, Durand.
+5. **Güney Arabistan Federasyonu (40):** künye ve boya yok (`renkler.py` motor tuzu; koşu planıyla).
+
+### Bu turda engel veren siteler (ikinci istek yok)
+`marines.mil` 403 · `digitalcommons.law.utulsa.edu` 403 · `media.neliti.com` 403 · `inlibrary.uz` 403 ·
+`prlib.ru` ve `muse.jhu.edu` tarayıcı doğrulaması. Okunmadı (bağlantı): `adilet.zan.kz`, `english.president.gov.tw`.
+

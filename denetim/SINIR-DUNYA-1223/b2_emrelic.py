@@ -184,6 +184,68 @@ r("136", "YOK", "MY", "1888-01-01", "-", "", "NA-STATU", n="Pahang himayesi.", g
 r("137", "m-028287", "MV", "-", "-", "", "NA-STATU", n="Himaye.", guven="teyitsiz")
 
 
+# --- 2. tur (23.12): kalan satirlarin yeni kurallarla kapatilmasi ---
+DP = "https://dergipark.org.tr/tr/download/article-file/"
+YIL = "A. N. Yılmaz, Türk Dünyası Araştırmaları 129(255), 2021, s.260, " + DP + "2074731"
+K.update({
+ "KZ": YIL + " ; S. Yılmaz, Kazakistan-Türkiye İlişkilerinin Son Durumu, " + DP + "1802190 ; yasa metni https://cdb.kz/sistema/pravovaya-baza/o-gosudapstvennoy-nezavisimosti-respubliki-kazakhstan/",
+ "KG": "J. Engvall, Flirting with State Failure, Silk Road Paper (CACI/SRSP), 2011, s.17, http://silkroadstudies.org/resources/pdf/SilkRoadPapers/2011_07_SRP_Engvall_Kyrgyzstan.pdf ; Z. Akarslan, Avrasya İncelemeleri Dergisi 9/1, 2020, s.95-108, https://doi.org/10.26650/jes.2020.006 ; " + YIL,
+ "TM": "Curtis (ed.), Library of Congress Country Studies: Turkmenistan, https://countrystudies.us/turkmenistan/5.htm ; " + YIL + " ; O. Böke, Asya Araştırmaları Dergisi 5/1, 2021, " + DP + "1858723",
+ "AM": "Curtis (ed.), Library of Congress Country Studies: Armenia, https://countrystudies.us/armenia/42.htm",
+ "BHR": "M. Çetin, IJAR 10/19, 2025, " + DP + "4382819 (08.10.1920) ; N. Hatunoğlu, Türk Tarihi Araştırmaları Dergisi 1/1, 2016, " + DP + "263566 (işgal 02.09.1920; kurultay 6-8.10)",
+ "SAH": "Takai Susumu, Review of Island Studies (SPF), 2018, https://www.spf.org/islandstudies/research/a00020r.html ; V. Antonenko, Kyokai Kenkyu 16, s.1-21, https://doi.org/10.14943/jbr.16.1 (02.02.1946 kararnamesi)",
+ "ELV": "M. Sarı, TÜBA, Elviye-i Selâse, https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-71-9_ch04.pdf ; S. Ural, Atatürk Yolu 47, 2011, s.656, https://dergipark.org.tr/en/download/article-file/20509",
+ "WB": HSG + "FRUS 1950 V d455 (24.04.1950), https://history.state.gov/historicaldocuments/frus1950v05/d455",
+ "TIB13": "Kobayashi Ryōsuke, The Political Status of Tibet and the Simla Conference, Toyo Bunko (13.02.1913; Shakabpa 1976'ya atıf), https://toyo-bunko.repo.nii.ac.jp/record/7061/files/TBRL20_08.pdf",
+ "JAG": "US Dept. of State, Office of the Geographer, International Boundary Study 61 (06.12.1925), https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs061.pdf",
+ "KP": "Gwang-Oon Kim, The Making of the North Korean State, Cornell Einaudi Center Working Paper, 2005 (09.09.1948), https://ecommons.cornell.edu/server/api/core/bitstreams/20394d87-36da-49d6-b865-25c37cea984e/content",
+})
+
+LZD = "dal:lozan-parca1-emrelic-1223@a3aca4d9c"
+VD = "dal:sinir-dunya-veri-emrelic-1223@68d76007f"
+
+
+def u(siralar, f8=None, kaynak=None, guven=None, yama=None, n=None, ek=None):
+    for s in siralar.split(","):
+        o = list(R[s])
+        if f8 is not None:
+            o[3] = f8
+        if kaynak is not None:
+            o[4] = K[kaynak]
+        if guven is not None:
+            o[7] = guven
+        if yama is not None:
+            o[8] = yama
+        if n is not None:
+            o[9] = n
+        if ek is not None:
+            o[9] = o[9].strip() + " " + ek
+        R[s] = tuple(o)
+
+
+u("3", kaynak="KZ", guven="cift", n=ILAN + "Akademik kaynakla teyit edildi.")
+u("7,8", kaynak="TM", guven="cift", n=ILAN + "Akademik kaynakla teyit edildi. B ölçümünün KISMİ'si petek taşması (otomatik).")
+u("13,14", kaynak="KG", guven="cift", n=ILAN + "Hakemli karar: LoC Country Study (Kyrgyzstan) 30.08 der; iki bağımsız akademik kaynak 31.08 verir, 31.08 alındı.")
+u("5", f8="1991-09-23", kaynak="AM", guven="tek", n=ILAN + "23.09 LoC Country Study'den.")
+u("19", yama=Y, n="§151: Endonezya kendi idaresine kattı (UU 7/1976): d: 17.07.1976; 07.12.1975 - 17.07.1976 isg:; BM tanımadı (ic_not). Atlas işgal gününü s: yazmış.")
+u("22,23", yama=Y, n="Kural: tek taraflı ilan = ilan günü (26.03.1971). 16.12.1971 teslim ayrı madde.")
+u("34,35", yama=VD)
+u("17,18,31", yama=VD, ek="Sina isg: yaması dalda.")
+u("57", f8="1950-04-24", kaynak="WB", guven="tek", yama=Y, n="§151: Ürdün 24.04.1950'de kattı (d:); 1948-1950 isg:; İngiltere ve Pakistan dışı tanınmama ayrıntısı ölçülmedi (ic_not: geniş ölçüde tanınmadı). 1948-50 alttaki s: kimliği açık (madde 58 ile). Hebron/Eriha/Ramallah zinciri boş.")
+u("58", n="Mısır Gazze'yi katmadı: isg:. Açık: manda bitince alttaki s: kimliği için kural yok (boş kalırsa Değişmez 1).")
+u("71", f8="1948-09-09", kaynak="KP", guven="tek", n="1945 Sovyet idaresi isg:; kural: ilan günü (09.09.1948).")
+u("73,74", f8="1946-02-02", kaynak="SAH", guven="cift", yama=Y, n="§151: SSCB 02.02.1946 kararnamesiyle kendi idaresine kattı (d:); 25.08.1945 - 02.02.1946 isg:; Japonya'ya karşı antlaşma yok, SF md. 2(c) alıcı göstermiyor (ic_not).")
+u("82", f8="1925-12-06", kaynak="JAG", guven="tek", n="İmza günü d:. Cağbûb atlasta 1912'den italya (06.12.1925'e dek Mısır olmalı; isg: durumu ölçülmedi).")
+u("88", f8="1920-10-08", kaynak="BHR", guven="tek", yama=Y, n="RSFSR katmadı: 02.09.1920 işgal isg:, d: Buhara Halk Cum. ilanı 08.10.1920 (künye buhara-halk-cumhuriyeti var). Atlas Buhara noktasında 02.09'da doğrudan sovyet-rusya. Kaynaklarda 06.10 da geçer (Avşar 2023).")
+u("89,90,91,92,93,94", yama=LZD)
+u("95", yama=Y, n="Harezm ayrı cumhuriyet (künye harezm-halk-cumhuriyeti), Hive noktasında 26.04.1920'den; 02-02 Kızıl Ordu girişi isg:. 26.04 için okunan akademik metin yok (inlibrary.uz 403), gün TEYITSIZ.")
+u("96,97", yama=KB, n="Arap toprakları Lozan'a dek Osmanlı (işgal isg:). Açık: Yemen İmamlığının ayrı ilan günü istisnası (ilan metni okunmadı; bulunmazsa 24.07.1923).")
+u("102", yama=KB, n="Lahsa: 1913 Suud girişi isg:, Lozan'a dek Osmanlı. Açık: Necid'in ayrı ilan günü istisnası (ilan okunmadı; bulunmazsa 24.07.1923).")
+u("98,99", f8="1918-08-15", kaynak="ELV", guven="cift", yama=Y, n="Brest md. IV egemenlik devri yazmıyor: §151: Osmanlı 15.08.1918 hatt-ı hümayunla kattı (d:), askerî giriş günleri (04-03/14/25) isg:; Sovyet ve sonraki tanımama ic_not. Batum 04.06.1918 antlaşmaları onaylanmadı (bu turda ölçülmedi).")
+u("109,110", f8="1913-02-13", kaynak="TIB13", guven="tek", yama=Y, n="Kural: tek taraflı ilan = 13.02.1913 (Çin tanımadı, ic_not). Atlas Qing'in çekildiği gün. Madde yok.")
+u("113,114,115", yama=KB, n="Md. 1 'transfers' (imza), md. 2 devir onaydan sonra 30 gün içinde yapılır (FRUS metni okundu). Açık: imza günü mü (10.03), aşamalı devir istisnasıyla uygulama günü mü. Atlas 10.07.")
+
+
 def main():
     b = [x for x in csv.DictReader(open(sys.argv[1], encoding="utf-8"), delimiter="\t") if x["sira"].isdigit()]
     ids = {x["kimlik"] for x in csv.DictReader(open(sys.argv[2], encoding="utf-8"), delimiter="\t")}
