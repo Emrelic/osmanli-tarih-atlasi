@@ -14,8 +14,19 @@ Liste ve ölçüt: `origin/hindistan-gezi-1223:denetim/HINDISTAN-TUR-ORNEKLEM-12
 - **Denetle:** `py arac/denetle.py` çıkış 0 (coz-c sonrası, bu worktree'de).
 - `paketle` / `surum_damgala` / `push_kapisi` koşturulmadı.
 
+## Yama kuralı ve güven
+
+- **Betik kuralı:** yön `devlet` alanına göre okunur. `tur` `toprak-kayip` iken madde `devlet` açısından kazançsa
+  (`devlet`, `yer_id` yerleşiminin yeni sahibiyse) `tur` terstir ve çevrilir. `devlet: __BOSLUK__` hariçtir.
+- **Sayılar:** 123 aday · 23 `__BOSLUK__` hariç · 100 madde değişti (7890bf7ae) · 7 maddede etiket `tur` ile
+  uyumlandı (7c3381a83).
+- **Örneklem:** 20 madde (seed 1223): 17 gerçek ters, 3 kural doğru. Üçü de `__BOSLUK__`; `__BOSLUK__` dışı
+  örneklemde 17/17 gerçek ters. Bu, kalan maddelerde istisna olmadığını göstermez.
+- **Sınır:** 83 madde tek tek okunmadı. Eski sayım 121 ile 123 farkı açıklanamadı.
+- **Denetle:** çıkış 0 (7890bf7ae). 7c3381a83 (yalnız etiket) için koşturulmadı.
+
 ## Açık kalan
-`etiket` listesinde hâlâ `toprak-kayip` taşıyan 7 madde (görev yalnız `tur`u değiştirdiği için dokunulmadı;
-artık `tur` ile çelişiyor): m-008941, m-009292, m-013583, m-015809, m-015861, m-017477, m-018327.
+`etiket` listesinde `toprak-kayip` kalan 7 madde (m-008941, m-009292, m-013583, m-015809, m-015861, m-017477,
+m-018327) 7c3381a83 ile `toprak-kazanc` yapıldı.
 
 m-009292 (Adel/Evfât): örneklem notu "işgalcinin kim olduğu ayrı sorgu" diyor.
