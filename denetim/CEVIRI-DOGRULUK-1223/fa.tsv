@@ -1,0 +1,52 @@
+# dil=fa kayit=15592 (arayuz 2385, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=184 bayrakli_kayit=49 oran=0.31% yuksek=7 orta=12 dusuk=31 sure=3.5s | sayi_kaybi=19 cevrilmemis=14 yabanci_betik=11 betik_uyumsuz=5 yil_degisimi=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+OLAYLAR_SEHIR_ILK:1652-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Çortomlık Seçi kuruldu	Chortomlyk Sich بنیان نهاده شد
+OLAYLAR_SEHIR_ILK:1728-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Aleşki Seçi yağmalandı ve terk edildi	Oleshky Sich غارت و رها شد
+ojibwe	devlet	betik_uyumsuz	yuksek	Ojibwe (Anişinabe)	اوجیبوه (Anishinaabe)
+tsvana	devlet	betik_uyumsuz	yuksek	Tsvana Krallıkları (Ngvato · Kvena · Ngvaketse · Kgatla · Tavana)	پادشاهی‌های تسوانا (Ngwato · Kwena · Ngwaketse · Kgatla · Tawana)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # ژانویه # (ژولیانی؛ 居攝三年/初始元年 ماه # 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # ژوئیه # (چکیدهٔ TDV؛ ESBE «Брянская флотилия» # ژوئیه تقویم قدیم = # ژوئیه — 
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | سپتامبر # (TDV؛ ESBE «Хотин» # می‌گوید)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | سه روز پس از سقوط Tongguan (甲午) Xuanzong فرمان «شخصاً به لشکرکشی می‌روم» را صادر ک
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | مرگ زانپوی تبت در سال 2 Huichang (842) رخ داد؛ در ماه 12 سفیران تبت Lun Zan و همرا
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | در روز 戊寅 ماه 10 Yue Fei و Zhang Xian به زندان Dali انداخته و بازجویی شدند؛ در روز
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | پادشاهی دا چانگهه (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | دا تیانشینگ (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | دا یی‌نینگ (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | رژیم وو‌پینگ هونان (武平軍؛ وانگ کوئی – ژو شینگ‌فنگ)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | رژیم ارتش وِی‌وو (威武軍؛ لی رنگدا، فوژو)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | حتوشیلی یکم (حدود 1650-1620) از توروس گذشت و به سوریهٔ شمالی لشکر کشید؛ آلال
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+alman-ukrayna	devlet	cevrilmemis	dusuk	Reichskommissariat Ukraine	Reichskommissariat Ukraine
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+olay var">	arayuz	cevrilmemis	dusuk	olay var">	olay var">
+ostland	devlet	cevrilmemis	dusuk	Reichskommissariat Ostland	Reichskommissariat Ostland
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+KRONOLOJI_ALMAN_1871_1918:1918-10-04:0#b	olay_b	sayi_kaybi	dusuk	Max von Baden 14 Nokta temelinde ABD Başkanı'na ateşkes başvurusu yaptı	eksik: 14 | ماکس فون بادن بر پایه‌ی چهارده ماده درخواست آتش‌بس را به رئیس‌جمهور آمریکا فرس
+KRONOLOJI_ALMAN_1945_2000:1998-05-02:0#b	olay_b	sayi_kaybi	dusuk	Euro'ya geçecek 11 AB üyesi Brüksel'de belirlendi (Almanya dahil)	eksik: 11 | یازده عضو اتحادیه‌ی اروپا که به یورو می‌پیوندند در بروکسل تعیین شدند (از جمله 
+KRONOLOJI_ALMAN_962_1337:1062-01-01:0#d	olay_d	sayi_kaybi	dusuk	Köln Başpiskoposu Anno, 11 yaşındaki IV. Heinrich'i bir gemiyle Köln'e kaçırdı ve imparato	eksik: 11 | آنو، اسقف اعظم کلن، هاینریش چهارم یازده‌ساله را با کشتی به کلن ربود و به نایب‌
+OLAYLAR:1566-09-07:0#d	olay_d	sayi_kaybi	dusuk	72 yaşındaki Kanunî, on üçüncü seferinde kuşattığı Zigetvar Kalesi'nin düşmesinden birkaç 	eksik: 72 | قانونی هفتادودوساله در سیزدهمین لشکرکشی چند ساعت پیش از سقوط قلعهٔ زیگتوار که 
+OLAYLAR_ARKEOLOJI_D3_MISIR_AFRIKA:-1531-01-01:0#d	olay_d	sayi_kaybi	dusuk	Ahmose'nin Avaris'i alması Hiksos 15. Hanedan'ın sonunu işaretler; Tell el-Dab'a'da bu 'şe	eksik: 15 | گرفتن آواریس به دست احمس، پایان دودمان پانزدهم هیکسوس را نشان می‌دهد؛ در تل ال
+OLAYLAR_ARKEOLOJI_ZINCIR:-0524-01-01:0#b	olay_b	sayi_kaybi	dusuk	Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönem	eksik: 27 | ممفیس (من‌نفر / میت رهینه): آغاز دورهٔ مصر هخامنشی (سلسلهٔ بیست‌وهفتم، نخستین 
+OLAYLAR_ARKEOLOJI_ZINCIR:-0524-01-01:0#d	olay_d	sayi_kaybi	dusuk	Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönem	eksik: 27 | ممفیس (من‌نفر / میت رهینه): دورهٔ مصر هخامنشی (سلسلهٔ بیست‌وهفتم، نخستین سلطهٔ
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | میلر می‌نویسد که کنت‌نشین سالونا در لشکرکشی عثمانی ۱۳۹۳–۱۳۹۴، در فوریهٔ ۱۳۹۴ س
+OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0620-01-01:3#b	olay_b	sayi_kaybi	dusuk	Hac mevsiminde Yesrib'in Hazrec kabilesinden altı kişi İslâm'ı kabul etti (nübüvvetin 11. 	eksik: 11 | در موسم حج شش تن از قبیله خزرج یثرب اسلام آوردند (سال یازدهم بعثت)
+OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0620-04-19:0#d	olay_d	sayi_kaybi	dusuk	Hz. Muhammed'in eşi ve ilk destekçisi Hatice, nübüvvetin 10. yılında vefat etti; yaklaşık 	eksik: 10 | خدیجه، همسر و نخستین یاور حضرت محمد، در دهمین سال بعثت درگذشت؛ چون حدود یک ماه
+OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0622-01-01:0#b	olay_b	sayi_kaybi	dusuk	İkinci Akabe Biatı: ikisi kadın yetmiş beş Yesribli hac sonrası Akabe'de Hz. Muhammed'le b	eksik: 13 | بیعت دوم عقبه: هفتاد و پنج تن از اهل یثرب، از جمله دو زن، پس از حج در عقبه با 
+OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0622-09-13:0#d	olay_d	sayi_kaybi	dusuk	Müşrikler Hz. Muhammed'i öldürmeye karar verince Hz. Muhammed Ebû Bekir'le bir gece Mekke'	eksik: 100 | چون مشرکان تصمیم به کشتن حضرت محمد گرفتند، او شبانه با ابوبکر مکه را ترک کرد 
+OLAYLAR_EK14:1833-06-01:0#d	olay_d	sayi_kaybi	dusuk	Yeniçeri Ocağı'nın 1826'da kaldırılmasından sonra kurulan Asâkir-i Mansûre-i Muhammediyye 	eksik: 15 | برای تأمین نیاز به فس در ارتش عساکر منصورهٔ محمدیه که پس از انحلال ارتش ینی‌چر
+OLAYLAR_EK16:1611-06-13:0#b	olay_b	sayi_kaybi	dusuk	Smolensk'in Lehistan-Litvanya'ya düşüşü — 20 aylık kuşatmanın sonu	eksik: 20 | سقوط اسمولنسک به لهستان-لیتوانی — پایان محاصرهٔ بیست‌ماهه
+OLAYLAR_EK16:1915-08-18:0#d	olay_d	sayi_kaybi	dusuk	Alman 10. Ordusu Rusya'nın Neman üzerindeki en büyük kalesini aldı; Litvanya Bölgesi Ober 	eksik: 10 | ارتش دهم آلمان بزرگ‌ترین دژ روسیه را بر رود نمن گرفت؛ منطقهٔ لیتوانی به اداره 
+OLAYLAR_EK16:1944-08-25:0#d	olay_d	sayi_kaybi	dusuk	3. Baltık Cephesi Alman 18. Ordusu'nun savunmasını bozup Tartu'yu aldı; şehir birkaç hafta	eksik: 18 | جبههٔ سوم بالتیک دفاع ارتش هجدهم آلمان را شکست و تارتو را گرفت؛ شهر چند هفته د
+OLAYLAR_EK5:1538-08-03:0#d	olay_d	sayi_kaybi	dusuk	Hint seferi için Süveyş'ten kalkan donanma, Kızıldeniz'i güvene almadan okyanusa çıkılamay	eksik: 500 | ناوگانی که برای لشکرکشی هند از سوئز بیرون آمده بود، چون بی‌ایمن کردن دریای سر
+OLAYLAR_EK5:1916-08-07:0#d	olay_d	sayi_kaybi	dusuk	Muş'un ilk Rus işgalinden altı ay sonra Osmanlı 16. Kolordusu, Bitlis-Muş karşı taarruzund	eksik: 16 | شش ماه پس از نخستین اشغال موش از سوی روس‌ها، سپاه شانزدهم عثمانی در ضدحملهٔ بی
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | در ۱۸۰۳ گوبرنیای ایرکوتسک به اویزدهای ایرکوتسک، نیژنئودینسک، ورخنئودینسک، کیرن

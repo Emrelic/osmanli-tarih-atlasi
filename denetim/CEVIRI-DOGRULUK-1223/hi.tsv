@@ -1,0 +1,43 @@
+# dil=hi kayit=15592 (arayuz 2385, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=184 bayrakli_kayit=40 oran=0.26% yuksek=4 orta=16 dusuk=21 sure=4.0s | sayi_kaybi=14 yabanci_betik=11 cevrilmemis=11 cok_kisa=2 betik_uyumsuz=1 yil_degisimi=1 yil_kaybi=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+OLAYLAR_ORTACAG_IRAN_TURAN:1243-07-01:0#d	olay_d	yil_kaybi	yuksek	Sultan II. Keyhusrev genç kumandanların görüşüyle Sivas'ı arkada bırakıp Kösedağ yükseltis	eksik: 1000 | सुल्तान कैख़ुसरव द्वितीय युवा सेनापतियों की राय से सिवास को पीछे छोड़कर कोसे
+pavni	devlet	cok_kisa	orta	Pavni (Pawnee)	पॉनी
+savni	devlet	cok_kisa	orta	Şavni (Shawnee)	शॉनी
+OLAYLAR_EK19:1789-07-14:0#d	olay_d	sayi_kaybi	orta	Kral XVI. Louis'nin maliye bakanı Necker'i azletmesinin (11 Temmuz 1789) yarattığı öfke ve	eksik: 00,17 | राजा लुई सोलहवें द्वारा वित्त मंत्री नेकर को पदच्युत करने (11 जुलाई 1789) स
+OLAYLAR_OK109:1918-12-01:0#d	olay_d	sayi_kaybi	orta	Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleş	eksik: 12000000,250000 | ऑस्ट्रिया-हंगरी के बिखरने से साम्राज्य से अलग हुए स्लावों के सर्ब
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # जनवरी # (जूलियन; 居攝三年/初始元年 #वाँ माह 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # जुलाई # (TDV सार; ESBE «Брянская флотилия» # जुलाई पुराना कैलेंडर = # जुलाई —
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | सितंबर # (TDV; ESBE «Хотин» # कहता है)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | तोंगग्वान के गिरने के तीन दिन बाद (甲午) श्वानज़ोंग ने 'स्वयं अभियान पर निकल रहा हूँ
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | तिब्बती ज़ानपू की मृत्यु ह्वेईछांग के दूसरे वर्ष (842) में हुई; 12वें माह में तिब्
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | 10वें माह के 戊寅 दिन युए फ़ेई और झांग श्येन दाली कारागार में डाले जाकर पूछताछ में ल
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | दा छांगहे (大長和) राज्य
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | दा तियानशिंग (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | दा यिनिंग (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | हुनान वूपिंग शासन (武平軍; वांग कुई – झोउ शिंगफ़ेंग)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | वेइवू सेना शासन (威武軍; ली रेनदा, फुझोउ)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | हत्तुशिली प्रथम (लगभग 1650-1620) ने तोरोस पार कर उत्तरी सीरिया पर अभियान किय
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_2S_0919:1399-02-13:0#d	olay_d	sayi_kaybi	dusuk	Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'	eksik: 200000 | पीसा के सेन्योर गेरार्दो आप्पियानी ने नगर को 2,00,000 फ़्लोरिन में मिलान क
+OLAYLAR_AMERIKA0920:1774-01-01:0#d	olay_d	sayi_kaybi	dusuk	José de Escandón'un 1740'lardan itibaren yürüttüğü Nuevo Santander iskân programı, Rio Gra	eksik: 19 | खोसे दे एस्कांदोन द्वारा 1740 के दशक से चलाए गए नुएवो सांतांदेर बसावट-कार्यक्र
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | मिलर लिखते हैं कि सालोना काउंटी 1393–1394 के उस्मानी अभियान के दौरान फ़रवरी 13
+OLAYLAR_EK10:1877-05-21:0#d	olay_d	sayi_kaybi	dusuk	93 Harbi'nin ilânından iki hafta sonra Romanya Prensliği bağımsızlığını ilân etti ve savaş	eksik: 93 | तिरानवे युद्ध की घोषणा के दो सप्ताह बाद रोमानिया रियासत ने स्वतंत्रता की घोषणा
+OLAYLAR_EK16:1667-02-09:0#d	olay_d	sayi_kaybi	dusuk	1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes	eksik: 135 | 1654-1667 के पोलिश-रूसी युद्ध को समाप्त करने वाली आंद्रुसोवो युद्धविराम संधि 
+OLAYLAR_EK5:1878-07-13:0#d	olay_d	sayi_kaybi	dusuk	Berlin Antlaşması'yla Osmanlı Devleti Kars, Ardahan ve Batum'u savaş tazminatının bir kısm	eksik: 100000 | बर्लिन संधि से ऑटोमन राज्य ने कार्स, अर्दाहान और बातुम युद्ध-क्षतिपूर्ति क
+OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | अंदलुसी लेखक इब्न जुबैर हज के संकल्प से ग़र्नाता से निकला, तारिफ़ा और सेउता से
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1153-03-29:0#d	olay_d	sayi_kaybi	dusuk	Saltuk'un kızına talip olup reddedilen Ani Emîri Şeddâd, şehri Saltuk'a satıp hizmetine gi	eksik: 100000 | सल्तुक़ की पुत्री के लिए प्रस्ताव रखकर अस्वीकार किए गए अनी के अमीर शद्दाद 
+OLAYLAR_P0043KIRIM:1526-01-01:0#d	olay_d	sayi_kaybi	dusuk	Kırım Hanlığı'nın 15. yüzyıl ortasından beri elinde tuttuğu Kızıkermen kalesi ve Dinyeper'	eksik: 15 | क्रीमिया ख़ानत के पंद्रहवीं शताब्दी के मध्य से हाथ रहे क़िज़ीकेरमेन क़िले और न
+OLAYLAR_P0051:1480-01-01:0#d	olay_d	sayi_kaybi	dusuk	Karadeniz'in kuzeybatı kıyısındaki Kaçibey limanı, 15. yüzyılın başında Litvanya büyük dük	eksik: 15 | काला सागर के उत्तर-पश्चिमी तट का काचिबे बंदरगाह पंद्रहवीं शताब्दी के आरंभ में 
+OLAYLAR_P0051:1570-01-01:0#d	olay_d	sayi_kaybi	dusuk	Don üzerinde kazakların varlığına dair bilgiler 16. yüzyılın ortasından başlar. Rus askerî	eksik: 16 | दोन पर कज़ाकों के अस्तित्व की जानकारी सोलहवीं शताब्दी के मध्य से आरंभ होती है।
+OLAYLAR_P0051:1585-01-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılın sonunda bugünkü Sloboda Ukrayna'sı ve Don'un yukarı havzası, Tatarların Mosko	eksik: 16 | सोलहवीं शताब्दी के अंत में वर्तमान स्लोबोदा यूक्रेन और दोन का ऊपरी बेसिन तातार
