@@ -132,7 +132,7 @@ window.KRONOLOJI_HOLLANDA_B = [
   etiket:["diplomasi","somurge","yeni-gine"], yer_id:"Jayapura (Hollandia)",
   d:"BM Genel Merkezi'nde Endonezya ile Hollanda arasında Batı Yeni Gine (Batı İrian) konusunda anlaşma imzalandı: yönetim önce BM Geçici Yürütme Otoritesi'ne (UNTEA), sonra Endonezya'ya geçecek; halkın 1969 sonuna kadar kaderini belirlemesi öngörüldü. UNTEA 1 Ekim 1962'de fiilî yönetimi devraldı.",
   kaynak:"UN DPPA, 'United Nations Temporary Executive Authority (UNTEA) of West New Guinea (West Irian) 1962-1963' (dppa.un.org): «On 15 August 1962, the Agreement between the Republic of Indonesia and the Kingdom of the Netherlands concerning West New Guinea (West Irian) was signed at United Nations Headquarters ... UNTEA had full authority after 1 October 1962»",
-  ic_not:"Atlasta 1962-10-01 (UNTEA devri) ve 1963-05-01 maddeleri var; bu madde imza günüdür (UNTS 6311 ham metni okunmadı)." }
+  ic_not:"Atlasta 1962-10-01 (UNTEA devri) ve 1963-05-01 maddeleri var; bu madde imza günüdür. UNTS c.437 no.6311 okundu (https://treaties.un.org/doc/publication/unts/volume%20437/volume-437-i-6311-english.pdf): antlaşma imzada egemenlik devretmiyor (md. II: devir BM Yöneticisinin gelişiyle; md. XXVIII: yürürlük Genel Kurul kararının günü), devir aşamalı; d: günleri 1 Ekim 1962 ve 1 Mayıs 1963 (Saltford)." }
 ];
 // Okunamayan URL'ler: britannica.com (403); parlement.com/grondwet-van-1848 (404);
 // treaties.un.org UNTS 437-6311/6312 PDF (metin okunmadı); canonvannederland.nl 1814-03-29 (gün yalnız takvimde).
