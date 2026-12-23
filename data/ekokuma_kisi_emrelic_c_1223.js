@@ -1,4 +1,4 @@
-// KİŞİ KARTLARI (EMRELIC-C, 23.12.2026): İslam dünyası ve Asya hükümdarları, birinci parti (15).
+// KİŞİ KARTLARI (EMRELIC-C, 23.12.2026): İslam dünyası ve Asya hükümdarları, birinci parti (15) + ikinci parti (9).
 // Her hükümdar: "kimdir" + "nasıl hatırlandı". Yalnız açılıp okunan akademik kaynak; index.html'e henüz bağlı değil.
 window.EKOKUMA_KISI_EMRELIC_C_1223 = [
  {
@@ -236,7 +236,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Halacî hanedanından Alâeddin, Kara'da gücünü pekiştirdikten sonra merkezdeki emirleri ve halkı yanına çekip Delhi üzerine yürüdü ve 1296'da Sultan Alâeddin Muhammed-Şâh adıyla tahta oturdu. Devlet kademelerine atamalar yapıp iktidarını sağlamlaştırdıktan sonra geniş bir fetih siyaseti izledi. Devagiri ve Telingana seferleriyle Dekken'e, ardından en güneydeki Ma'bar kıyılarına uzandı; Hindistan'da Çitor gibi güçlü kaleleri aldı. Onun devrinde Delhi Türk Sultanlığı, kuzeyde Gazne'den güneyde Ma'bar'a uzanan büyük bir imparatorluk oldu.",
   "kesinlik": "kesin",
   "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
-  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Sayfa WebFetch ile alıntı istenerek okundu.",
+  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Belleten PDF tam metni (https://belleten.gov.tr/tam-metin-pdf/2478/tur) okundu: tahta çıkış, Devagiri, Çitor ve sonuç bölümleri.",
   "yayin_adayi": true
  },
  {
@@ -247,10 +247,10 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "1296-01-01|Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti"
   ],
   "kisa": "Büyük fatih ve İslam'ı güneye taşıyan hükümdar övgüsü; yanında Çitor'daki katliam emri.",
-  "metin": "Emîr Hüsrev, Alâeddin'in askerî zaferlerini öne çıkarmış ve onu İslam'ın Hindistan'daki yayıcılarından biri olarak tanıtmıştır. Modern tarihçi Halûk Kortel de fetih siyasetiyle devleti muazzam bir imparatorluğa dönüştürdüğünü ve İslam'ı Hindistan'ın en güney ucuna taşıyan ilk Türk hükümdarı olduğunu yazar. Aynı anlatıda karanlık yan da kayıtlıdır: sultan Çitor'u aldıktan sonra şehirdeki Hinduların öldürülmesini emretmiştir. Bu yüzden onu yalnız fetih başarısıyla anmak eksik kalır.",
+  "metin": "Çağdaşı Emîr Hüsrev, Alâeddin'in daha Devagiri'de kaldığı günlerde Hindu tapınaklarını camiye çevirttiğini yazar. Modern tarihçi Halûk Kortel de fetih siyasetiyle devleti muazzam bir imparatorluğa dönüştürdüğünü ve İslam'ı Hindistan'ın en güney ucuna taşıyan ilk Türk hükümdarı olduğunu yazar. Aynı anlatıda karanlık yan da kayıtlıdır: sultan Çitor'u aldıktan sonra şehirdeki Hinduların öldürülmesini emretmiştir. Bu yüzden onu yalnız fetih başarısıyla anmak eksik kalır.",
   "kesinlik": "tartismali",
   "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
-  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Sayfa WebFetch ile alıntı istenerek okundu.",
+  "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Belleten PDF tam metni (https://belleten.gov.tr/tam-metin-pdf/2478/tur) okundu: tahta çıkış, Devagiri, Çitor ve sonuç bölümleri.",
   "yayin_adayi": true
  },
  {
@@ -303,7 +303,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "0626-09-03|Taizong tahta çıktı (Li Shimin, Tang'ın ikinci imparatoru)"
   ],
   "kisa": "Yabancılara eşit davranan büyük fatih imgesi; modern bir çalışma bunu fazla basit bulur.",
-  "metin": "Modern Çin tarih yazımı Taizong'a çoğu zaman 'barbarların' insanlığını tanıyıp onlara Çinlilerle eşit davranma konusunda olağanüstü bir yetenek atfeder. Shao-yun Yang bu okumanın fazla basit olduğunu savunur. Ona göre fatih ününün büyük bölümü şansa bağlanabilir: Türk ve Sır-Yanda kağanlıkları tam gerektiği anda kendiliğinden çöktü. Yang yine de Taizong'da söylev ve kendini tanıtma dehası olduğunu, bundan azami siyasî kazanç sağladığını kabul eder. 'Göksel Kağan' unvanının ona ait oluşu için kanıtların azlığı da tartışılır. Yang ayrıca tahta giden yolda kardeşlerini öldürmüş olmasını hatırlatır.",
+  "metin": "Modern Çin tarih yazımı Taizong'a çoğu zaman 'barbarların' insanlığını tanıyıp onlara Çinlilerle eşit davranma konusunda olağanüstü bir yetenek atfeder. Shao-yun Yang bu okumanın fazla basit olduğunu savunur. Ona göre fatih ününün büyük bölümü şansa bağlanabilir: Türk ve Sır-Yanda kağanlıkları tam gerektiği anda kendiliğinden çöktü. Yang yine de Taizong'da söylev ve kendini tanıtma dehası olduğunu, bundan azami siyasî kazanç sağladığını kabul eder. 'Göksel Kağan' unvanının ne zaman verildiği konusunda kaynaklar az ayrıntılı ve birbiriyle çelişkilidir. Yang ayrıca tahta giden yolda kardeşlerini öldürmüş olmasını hatırlatır.",
   "kesinlik": "tartismali",
   "kaynak": "Shao-yun Yang, 'Reinventing the Barbarian: Rhetorical and Philosophical Uses of the Yi-Di in Mid-Imperial China, 600-1300', doktora tezi, UC Berkeley, 2014, https://escholarship.org/uc/item/2z57382p (1. kısım)",
   "ic_not": "Tezin yalnız Taizong ile ilgili parçaları (aramayla) okundu; tamamı okunmadı. Ölüm yılı 649 atlas maddesindedir, kartta kullanılmadı.",
@@ -345,10 +345,10 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "1889-02-11|Meiji Anayasası kabul edildi"
   ],
   "kisa": "1868 Restorasyonu'yla yeni yönetimin başına konan, 1912'ye dek süren dönemine adını veren imparator.",
-  "metin": "1868'de Tokugawa düzenini deviren isyancılar, uzun süredir güçsüz bir makam olan imparatoru yeni hükümetlerinin başına yerleştirdi. O sırada henüz ergenlik yıllarının ortasında olan hükümdar Meiji imparatoru diye anıldı; bu olaya Meiji Restorasyonu dendi ve uzun saltanatı 1912'ye kadar sürdü. 1889'da imparator yeni anayasayı bahşetti: Japonya anayasal monarşi oldu ve seçimle gelen bir Meclis (Diet) kuruldu. Anayasa 1890'da yürürlüğe girdi ve hükümdarı 'kutsal ve dokunulmaz' başkomutan olarak tanımladı. İmparator resimlerde hep Batı tarzı askerî üniformayla görünür.",
+  "metin": "1868'de Tokugawa düzenini deviren isyancılar, uzun süredir güçsüz bir makam olan imparatoru yeni hükümetlerinin başına yerleştirdi. O sırada henüz ergenlik yıllarının ortasında olan hükümdar Meiji imparatoru diye anıldı; bu olaya Meiji Restorasyonu dendi ve uzun saltanatı 1912'ye kadar sürdü. İmparator yeni anayasayı bahşetti: 1890'da yürürlüğe giren bu metinle Japonya anayasal monarşi oldu ve seçimle gelen bir Meclis (Diet) kuruldu. Anayasa hükümdarı 'kutsal ve dokunulmaz' başkomutan olarak tanımladı. İmparator resimlerde hep Batı tarzı askerî üniformayla görünür.",
   "kesinlik": "kesin",
   "kaynak": "John W. Dower, 'Throwing Off Asia', MIT Visualizing Cultures, 2. ve 3. makale: https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ve toa_essay03.html",
-  "ic_not": "Sayfalar WebFetch ile alıntı istenerek okundu; yazar adı okunan sayfalarda görünmedi, var olan hukumdar_japonya kaydındaki atıf izlendi (teyit bekler).",
+  "ic_not": "2. ve 3. bölümün PDF metni (pdf/toa1_essay_02.pdf, _03.pdf) tam okundu; sayfa üstbilgisinde yazar John W. Dower olarak geçer.",
   "yayin_adayi": true
  },
  {
@@ -362,7 +362,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Dönemin baskı resimlerinde hükümdar iki yüzle sunuldu: bir yandan en eski çağlara uzanan 'kutsal ve dokunulmaz' geleneği temsil ediyor, öte yandan imparatorluk ailesi ulusun ilerlemesinin simgesi, Batı tarzı monarşi görkeminin örneği olarak gösteriliyordu. Çoğunlukla askerî üniformayla, manevraları yöneten büyük başkomutan olarak çizildi; böylece güçlü bir modern milliyetçiliğin simge merkezine oturtuldu. 1882 asker fermanı, imparatora özveriyle bağlılığı savaşçının en yüce görevi saymıştı. Aynı dönemde Çin ve Kore'yi küçümseyen bir dil de yayıldı. İmgenin ne ölçüde kişinin kendisini yansıttığı ayrı bir sorudur.",
   "kesinlik": "tartismali",
   "kaynak": "John W. Dower, 'Throwing Off Asia', MIT Visualizing Cultures, 2. ve 3. makale: https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ve toa_essay03.html",
-  "ic_not": "Sayfalar WebFetch ile alıntı istenerek okundu; yazar adı okunan sayfalarda görünmedi, var olan hukumdar_japonya kaydındaki atıf izlendi (teyit bekler).",
+  "ic_not": "2. ve 3. bölümün PDF metni (pdf/toa1_essay_02.pdf, _03.pdf) tam okundu; sayfa üstbilgisinde yazar John W. Dower olarak geçer.",
   "yayin_adayi": true
  },
  {
@@ -376,8 +376,8 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Wang Geon 877'de Kaesong'un denizci ileri gelenlerinden Wang Yung'un oğlu olarak doğdu. Gungye'nin hizmetinde komutanlık yaptı; 903'te donanmasıyla batı kıyısından Geç Baekje'ye saldırdı. 918'de Gungye'yi devirip tahta çıktı ve devletine Goryeo adını verdi. Güçlü yerel ailelerin kızlarıyla siyasî evlilikler yaptı, Silla'ya karşı dostluk siyaseti izledi, Gungye'den kalma ağır vergileri hafifletti. 936'da Geç Baekje ordusunu yenerek Geç Üç Krallık'ı birleştirdi. 943'te öldü.",
   "kesinlik": "kesin",
   "kaynak": "Kim Gap-dong, '태조', 한국민족문화대백과사전 (Academy of Korean Studies), https://encykorea.aks.ac.kr/Article/E0059032",
-  "ic_not": "Madde WebFetch ile Korece alıntı istenerek okundu.",
-  "yayin_adayi": true
+  "ic_not": "Yalnız araç alıntısıyla görüldü; sayfanın asıl metni okunmadı, yayın için doğrulanmalı.",
+  "yayin_adayi": false
  },
  {
   "tur": "karsi-anlati",
@@ -390,8 +390,8 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Taejo'nun mirası, torunlarına yol göstersin diye bıraktığı On Vasiyet'le anılır; metin onun siyaset anlayışını ve dönemini yansıtan önemli bir belge sayılır. Fakat tartışmalıdır: İmanishi Ryū gibi Japon bilginler sonradan uydurulduğunu ileri sürdü. Özellikle sekizinci madde, Charyeong'un güneyi ile Gong ırmağı ötesinin insanlarına güvenilmemesini öğütler; İmanishi, Taejo'nun hizmetinde Geç Baekje kökenli pek çok görevli bulunmasına dayanarak bu maddeyi uydurma saydı. Yaygın görüş bölge ifadesini olduğu gibi kabul eder, bazı Koreli araştırmacılar ise kısmen değiştirilmiş olabileceğini düşünür.",
   "kesinlik": "tartismali",
   "kaynak": "Jeong Hak-su, '훈요십조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0065813; Kim Gap-dong, '태조', aynı ansiklopedi, E0059032",
-  "ic_not": "Madde WebFetch ile Korece alıntı istenerek okundu.",
-  "yayin_adayi": true
+  "ic_not": "Yalnız araç alıntısıyla görüldü; sayfanın asıl metni okunmadı, yayın için doğrulanmalı.",
+  "yayin_adayi": false
  },
  {
   "tur": "kimdir",
@@ -404,8 +404,8 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Yi Seong-gye, Hwaryeong'da (bugünkü Yeongheung) doğdu ve çetin savaşlarda, özellikle Hamheung ovasındaki zaferiyle ün kazandı. Ming'in Cheollyeong'da bir komutanlık kurma bildirimi üzerine Goryeo Liaodong seferine çıktı; sefere karşı olan Yi, Wihwa Adası'ndan ordusunu geri çevirdi, başkente yürüdü ve Kral U ile Choe Yeong'u devirdi. 1392 Temmuz'unda Kral Gongyang'ı uzaklaştırıp yeni hanedanın kurucusu olarak tahta çıktı; devletin adını Joseon yaptı ve başkenti Hanyang'a taşıdı. Oğulları arasında veraset kavgası çıkınca tahtı Yi Bang-gwa'ya bıraktı; 1408'de Changdeok Sarayı'nda öldü.",
   "kesinlik": "kesin",
   "kaynak": "Ha Hyeon-gang, '태조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0059033; '위화도회군', aynı ansiklopedi, E0041212",
-  "ic_not": "Maddeler WebFetch ile Korece alıntı istenerek okundu; 위화도회군 maddesinde yazar adı görünmüyor.",
-  "yayin_adayi": true
+  "ic_not": "Yalnız araç alıntısıyla görüldü; asıl metin okunmadı, yayın için doğrulanmalı; 위화도회군 maddesinde yazar adı görünmüyor.",
+  "yayin_adayi": false
  },
  {
   "tur": "karsi-anlati",
@@ -418,7 +418,259 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "metin": "Kore akademik ansiklopedisinin Taejo maddesi onu yeni hanedanın temelini ve ana siyasetlerini hazırlayan kurucu olarak değerlendirir. Aynı ansiklopedinin Wihwa Adası maddesi ise dönüşü hanedan değişiminin başlangıcı sayar: seferden tek başına dönen komutan başkente saldırmış, Kral U ile Choe Yeong'u devirmiştir. Yani bu olay bir yandan yeni bir düzenin doğuşu, öte yandan meşru Goryeo yönetimine karşı silahlı bir müdahaledir. Saltanatı da oğulları arasındaki şiddetli veraset mücadelesiyle gölgelenmiş, kendisi tahtı bırakıp emekli kral olmuştur.",
   "kesinlik": "tartismali",
   "kaynak": "Ha Hyeon-gang, '태조', 한국민족문화대백과사전, https://encykorea.aks.ac.kr/Article/E0059033; '위화도회군', aynı ansiklopedi, E0041212",
-  "ic_not": "Maddeler WebFetch ile Korece alıntı istenerek okundu; 위화도회군 maddesinde yazar adı görünmüyor.",
-  "yayin_adayi": true
+  "ic_not": "Yalnız araç alıntısıyla görüldü; asıl metin okunmadı, yayın için doğrulanmalı; 위화도회군 maddesinde yazar adı görünmüyor.",
+  "yayin_adayi": false
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-meliksah",
+   "baslik": "Sultan Melikşah kimdir?",
+   "olay": [
+     "1072-11-24|Alparslan öldürüldü; Melikşah tahta geçti"
+   ],
+   "kisa": "Yaklaşık yirmi yıl hüküm süren, Büyük Selçuklu gücünü zirveye taşıyan sultan.",
+   "metin": "Alparslan'ın ardından tahta geçen Melikşah 1072'den 1092'ye kadar yaklaşık yirmi yıl hüküm sürdü. Saltanat iddiasındaki amcası Kavurd'u tasfiye ettikten sonra Karahanlılar üzerine sefer yaptı. Vezir Nizâmülmülk ile uyum içinde yürüttüğü yönetimde devlet askerî, siyasî, iktisadî ve kültürel bakımdan hızla yükseldi; sınırlar Çin sınırından Akdeniz'e, Kafkaslardan Yemen ve Aden'e uzandı. Toprakların bu kadar genişlemesi merkezden uzak bölgeleri yönetme sorununu getirdi. Melikşah bunun için yalnız hanedan üyelerine değil, Savtegin ve Gevherâyin gibi komutanlara, hatta hanedandan ve ordudan olmayan Fahrüddevle'ye de iktâ ve sınırlı hâkimiyet alametleri verdi.",
+   "kesinlik": "kesin",
+   "kaynak": "Sefer Solmaz, 'Sultan Melikşah'ın Feodal Yönetim Anlayışı (Nedenleri-Uygulamaları-Sonuçları)', Belleten 89/315 (2025), 367-402, doi:10.37879/belleten.2025.367 (CC BY-NC), https://www.belleten.gov.tr/tam-metin-pdf/3791/tur",
+   "ic_not": "Belleten PDF metni okundu: öz, giriş (s. 369) ve sonuç bölümü. Makale feodal haklar konusuna odaklıdır; doğum, ölüm ve şahsî hayat yazılmadı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-meliksah",
+   "baslik": "Sultan Melikşah nasıl hatırlandı?",
+   "olay": [
+     "1072-11-24|Alparslan öldürüldü; Melikşah tahta geçti"
+   ],
+   "kisa": "Devletin zirvesi sayılır; feodal hakları genişletmesi ise ayrıca tartışılan bir tercihtir.",
+   "metin": "Melikşah dönemi, Büyük Selçuklu Devleti'nin gücünün zirvede olduğu devir olarak anılır. Tarihçi Sefer Solmaz, saltanatın bir de yönetim anlayışındaki köklü değişiklikle öne çıktığını yazar: sultan, kendinden öncekilerden farklı olarak hanedan dışındaki komutan ve yabancılara da feodal haklar tanıdı. Solmaz'a göre bu uygulama devletin kuruluş esaslarından oldukça uzaktı, ama dönemin şartlarına göre biçimlendi. Haklar herkese eşit dağıtılmadı; hanedan üyeleri klasik hakları alırken ötekilere sınırlı biçimde verildi. Atananlarda unvandan çok bölgenin siyasî koşullarını bilmek ölçü oldu. Kafkasya ve Doğu Anadolu'daki uygulama, orada kurulan Türk beylikleri yoluyla nüfus yapısını da etkiledi.",
+   "kesinlik": "tartismali",
+   "kaynak": "Sefer Solmaz, 'Sultan Melikşah'ın Feodal Yönetim Anlayışı (Nedenleri-Uygulamaları-Sonuçları)', Belleten 89/315 (2025), 367-402, doi:10.37879/belleten.2025.367 (CC BY-NC), https://www.belleten.gov.tr/tam-metin-pdf/3791/tur",
+   "ic_not": "Belleten PDF metni okundu: öz, giriş (s. 369) ve sonuç bölümü. Makale feodal haklar konusuna odaklıdır; doğum, ölüm ve şahsî hayat yazılmadı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-sencer",
+   "baslik": "Sultan Sencer kimdir?",
+   "olay": [
+     "1119-09-10|Sâve Savaşı: Sencer yeğeni Mahmud'u yendi"
+   ],
+   "kisa": "En uzun hüküm süren Büyük Selçuklu sultanı; son yıllarında Oğuzlara esir düştü.",
+   "metin": "Melikşah'ın oğlu Sencer 1086'da doğdu, Berkyaruk döneminde Horasan'a gönderildi ve kardeşi Muhammed Tapar'ın ölümünden sonra yeğeni Mahmud'u yenerek Büyük Selçuklu tahtına çıktı (1119-1157). Kardeş kavgalarıyla yıpranan devleti toparladı, gücünü ve itibarını artırdı. 1141 Katvan Savaşı'na kadar yenilgi görmedi. 1153'te Oğuzlarla yaptığı savaşı kaybedip esir düştü; yaklaşık üç yıl süren esaretten eşi Terken Hatun'un ölümünden sonra, 1156'da kurtulabildi. Bir yıl sonra 1157'de öldü ve Merv'de yaptırdığı türbeye gömüldü. Büyük Selçuklu Devleti de onunla birlikte sona erdi.",
+   "kesinlik": "kesin",
+   "kaynak": "Züriye Oruç, 'Sultan Sencer'in Esâreti', USAD 12 (Bahar 2020), 237-260, https://dergipark.org.tr/tr/download/article-file/1214149",
+   "ic_not": "Makale PDF metni okundu (giriş, esaret, kaçış, ölüm ve sonuç bölümleri). Doğum ve ölüm günü makalede çeşitli kaynaklarla verilir (s. 256 ve dipnot 110); kartta yalnız yıl kullanıldı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-sencer",
+   "baslik": "Sultan Sencer nasıl hatırlandı?",
+   "olay": [
+     "1119-09-10|Sâve Savaşı: Sencer yeğeni Mahmud'u yendi"
+   ],
+   "kisa": "Övgülerle anılan güçlü sultan; esareti ise Selçuklu tarihinde eşsiz bir çöküş anı.",
+   "metin": "Kaynaklar Sencer için Selçuklu hanedanının direği, ailenin büyüğü, âlimi ve akıllısı gibi övgüler kullanır; Câmiü't-Tevârîh onu mübarek bir padişah diye anar ve ölümünden bir yıldan fazla sonra da adına hutbe okunduğunu kaydeder. Öte yandan hatırasının en ağır sayfası esarettir. Oğuzlar başta saygılı davrandı, sonra tutumlarını değiştirdi: sultan gündüz tahta oturtuldu, gece kaçmasın diye demir kafeste tutuldu, zaman zaman aç bırakıldı. Tarihçi Züriye Oruç bunu Selçuklu tarihinde benzeri görülmemiş, önce sultana sonra devlete mal olan bir olay olarak değerlendirir. Halkın onun için Harezm'de iki gün yas tuttuğu da aktarılır.",
+   "kesinlik": "tartismali",
+   "kaynak": "Züriye Oruç, 'Sultan Sencer'in Esâreti', USAD 12 (Bahar 2020), 237-260, https://dergipark.org.tr/tr/download/article-file/1214149",
+   "ic_not": "Makale PDF metni okundu (giriş, esaret, kaçış, ölüm ve sonuç bölümleri). Doğum ve ölüm günü makalede çeşitli kaynaklarla verilir (s. 256 ve dipnot 110); kartta yalnız yıl kullanıldı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-kalavun",
+   "baslik": "Sultan Kalavun kimdir?",
+   "olay": [
+     "1279-11-26|Kalavun el-Melikü'l-Mansûr unvanıyla sultan oldu"
+   ],
+   "kisa": "Kölelikten sultanlığa yükselen ve bir asır hüküm süren hanedanın kurucusu.",
+   "metin": "Kıpçak Türkü olan Kalavun küçük yaşta Mısır'a getirildi ve bin dinara satın alındığı için Elfî lakabıyla anıldı. Baybars'ın oğlu Berke'ye karşı birleşen emirler arasında yer aldı; 1279'da el-Melikü'l-Mansûr unvanıyla sultan oldu. Şam'da sultanlığını ilan eden Sungur el-Aşkar'ı etkisizleştirdi, Humus yakınında İlhanlı ordusunu yendi. Haçlılarla süreli antlaşmalar yaptı; ardından Merkab kalesini aldı (1285) ve 1289'da Trablus'u zorla ele geçirdi. Akkâ üzerine hazırlanırken hastalanıp 1290'da öldü; şehri oğlu Halil aldı.",
+   "kesinlik": "kesin",
+   "kaynak": "Ali Aktan, 'Bahrî Memlûklerden Sultan Kalavun ve Hânedanı', Belleten 59 (1995), 605-620, https://belleten.gov.tr/tam-metin-pdf/2355/tur",
+   "ic_not": "Belleten PDF metni okundu (giriş, Kalavun bölümü, sonuç). OCR bozuklukları vardır; yalnız açık okunan bilgiler yazıldı. Trablus için makale 27 Nisan 1289 der, atlas maddesi 26 Nisan; kartta gün yazılmadı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-kalavun",
+   "baslik": "Sultan Kalavun nasıl hatırlandı?",
+   "olay": [
+     "1279-11-26|Kalavun el-Melikü'l-Mansûr unvanıyla sultan oldu"
+   ],
+   "kisa": "Kalıcılığı soyuyla ölçülür: Memlüklerde pek görülmeyen uzun bir hanedan kurdu.",
+   "metin": "Memlük sultanları soydan değil, askerî ve siyasî başarıyla yükselirdi; saltanat babadan oğula geçen bir hak sayılmazdı. Kalavun bu düzende bir istisnanın atası olarak anılır: Bahrî Memlükler devrindeki sultanların büyük kısmı onun soyundandır ve hanedanı tahtı yaklaşık bir asır elinde tuttu. Kendisi oğlu Halil'i huyunu beğenmediği için veliahtlığa layık görmemiş, hazırlanan taklidi imzalamamıştı; Halil yine de emirlerce sultan yapıldı ve kısa süre sonra öldürüldü. Aktan'ın anlattığı bu tablo, kurucunun yargısı ile emirlerin gücü arasındaki gerilimi de gösterir.",
+   "kesinlik": "tartismali",
+   "kaynak": "Ali Aktan, 'Bahrî Memlûklerden Sultan Kalavun ve Hânedanı', Belleten 59 (1995), 605-620, https://belleten.gov.tr/tam-metin-pdf/2355/tur",
+   "ic_not": "Belleten PDF metni okundu (giriş, Kalavun bölümü, sonuç). OCR bozuklukları vardır; yalnız açık okunan bilgiler yazıldı. Trablus için makale 27 Nisan 1289 der, atlas maddesi 26 Nisan; kartta gün yazılmadı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-hakem-2",
+   "baslik": "II. Hakem kimdir?",
+   "olay": [
+     "0961-10-15|III. Abdurrahman öldü; II. Hakem halife oldu"
+   ],
+   "kisa": "Kitap tutkusuyla 'Bilge Halife' diye anılan Kurtuba halifesi (961-976).",
+   "metin": "II. Hakem, III. Abdurrahman'ın oğlu olarak çocuk yaşta veliaht yapıldı, iyi bir öğrenim gördü ve 961'de babasının ardından halife oldu; yaklaşık on altı yıl hüküm sürdü. Fıkıh, neseb ve tarihte uzmanlaştı, kitaplarına kendi eliyle notlar düştü. Kahire, Dımaşk, Bağdat, Mekke, Medine ve Kayrevan'da kitap toplayan adamlar görevlendirdi. Medînetüzzehrâ saray kütüphanesinde 400.000'e yakın kitap bulunduğu rivayet edilir. Yoksul ve yetim çocuklar için ücretsiz okullar açtırdı; Kurtuba'da bunların sayısı yirmi yediye ulaştı, hocaların maaşları halifenin özel hazinesinden ödendi.",
+   "kesinlik": "kesin",
+   "kaynak": "Saim Yılmaz - Furkan Erbaş, 'Endülüs Emevî Halifesi II. Hakem'in İlmî Kişiliği ve İlim Hayatına Sağladığı Katkılar', Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 17/1 (2017), 157-185, https://dergipark.org.tr/en/download/article-file/321894",
+   "ic_not": "Makale PDF metni okundu (öz, giriş, kütüphane, okul ve sonuç bölümleri). Kitap ve cilt sayıları makalenin aktardığı orta çağ rivayetleridir.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-hakem-2",
+   "baslik": "II. Hakem nasıl hatırlandı?",
+   "olay": [
+     "0961-10-15|III. Abdurrahman öldü; II. Hakem halife oldu"
+   ],
+   "kisa": "Siyasetten çok ilimle anılır; kütüphanesinin sonu mirasının kırılganlığını gösterir.",
+   "metin": "Kaynaklar II. Hakem'in siyasî ve askerî başarılarından çok ilim ve kültüre katkısından söz eder; Kurtuba onun devrinde İslam dünyasının üç büyük ilim merkezinden biri sayıldı. Kaynaklarda 'kitap kurdu' ve kitapların sığmadığı bir kütüphanenin sahibi olarak geçer. Şair İbn Şuhays yetimler için açtığı okulları şiirle övdü; tarihçi İbn İzârî bunu onun en hayırlı işlerinden saydı. Hollandalı tarihçi Dozy de dönemi övgüyle değerlendirdi. Ancak sonraki yöneticiler özellikle felsefe kitaplarının yakılmasını emredince, bu canlılık kısa zamanda söndü. Makale yazarları mirasını hem parlaklığıyla hem de bu kesintiyle anlatır.",
+   "kesinlik": "tartismali",
+   "kaynak": "Saim Yılmaz - Furkan Erbaş, 'Endülüs Emevî Halifesi II. Hakem'in İlmî Kişiliği ve İlim Hayatına Sağladığı Katkılar', Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 17/1 (2017), 157-185, https://dergipark.org.tr/en/download/article-file/321894",
+   "ic_not": "Makale PDF metni okundu (öz, giriş, kütüphane, okul ve sonuç bölümleri). Kitap ve cilt sayıları makalenin aktardığı orta çağ rivayetleridir.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-abdulmumin",
+   "baslik": "Abdülmü'min el-Kûmî kimdir?",
+   "olay": [
+     "1158-11-04|Abdülmü'min Tunus'u zaptetti"
+   ],
+   "kisa": "İbn Tûmert'in hareketini büyük bir devlete dönüştüren ilk Muvahhid halifesi.",
+   "metin": "Tilimsân yakınındaki Tâcert köyünde doğan Abdülmü'min b. Ali, gençliğini ilimle geçirdi ve İbn Tûmert'in yetiştirdiği en yakın adamlarından oldu. 1130'da hocası ölünce hareket dağılmasın diye ölümü üç yıl gizledi. Ardından Murâbıtlarla mücadele etti; 1146'da Merrâkeş'e girip devletlerine son verdi ve Endülüs'e adım adım yerleşti. Kuzey Afrika'da Tunus'u, sonra Trablusgarp ve Mehdiye'yi aldı; Trablusgarp'tan Sûs'a uzanan bölge ilk kez tek otorite altında toplandı. Arazi ölçümü ve tahriri yaptırdı. 1163'te öldü; yerine geçen oğlu ehliyetsiz bulununca tahta Ebû Ya'kūb Yûsuf çıktı.",
+   "kesinlik": "kesin",
+   "kaynak": "İlyas Uçar, 'Bir Berberî Hanedânlık: Muvahhidler (1147-1229)', Kalemname 4/7 (2019), 49-64, https://dergipark.org.tr/en/download/article-file/754793",
+   "ic_not": "Makale PDF metni okundu. Genel bir hanedan makalesidir; yazar çoğunlukla ikincil literatüre ve DİA maddesine dayanır. Gün verilmedi.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-abdulmumin",
+   "baslik": "Abdülmü'min el-Kûmî nasıl hatırlandı?",
+   "olay": [
+     "1158-11-04|Abdülmü'min Tunus'u zaptetti"
+   ],
+   "kisa": "Bazı tarihçilere göre Muvahhid Devleti'nin asıl kurucusu İbn Tûmert değil, odur.",
+   "metin": "Muvahhid hareketi İbn Tûmert'le başlar, ama bazı kaynaklar devletin gerçek kurucusu olarak Abdülmü'min'i sayar; çünkü İbn Tûmert ne bir devlet ne de tam bir siyasî düzen kurabilmişti. Abdülmü'min büyük bir fatih ve idareci olarak anılır; Cebelitarık'ta yaptırdığı kasır adını yaşatan eserlerden sayılır. Devrinde İbn Rüşd ve İbn Tufeyl gibi düşünürlerin yetişmesi, Muvahhidlerin ilim alanında tanıdığı serbestlikle ilişkilendirilir. Öte yandan fetih yolu kanlıydı: Merrâkeş'te Murâbıt hükümdarı İshak b. Ali öldürüldü; Tâşfîn'in başı da ibret için bir ağaca asıldı. Hatırası bu yüzden hem kurucu düzeni hem de sert bir güç mücadelesini taşır.",
+   "kesinlik": "tartismali",
+   "kaynak": "İlyas Uçar, 'Bir Berberî Hanedânlık: Muvahhidler (1147-1229)', Kalemname 4/7 (2019), 49-64, https://dergipark.org.tr/en/download/article-file/754793",
+   "ic_not": "Makale PDF metni okundu. Genel bir hanedan makalesidir; yazar çoğunlukla ikincil literatüre ve DİA maddesine dayanır. Gün verilmedi.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-ekber",
+   "baslik": "Ekber Şah kimdir?",
+   "olay": [
+     "1556-01-27|Hümâyun kütüphane merdiveninden düşerek öldü, Ekber tahta çıktı"
+   ],
+   "kisa": "Babürlü imparatorluğunu en geniş sınırlarına taşıyan ve din siyasetiyle tartışılan hükümdar.",
+   "metin": "Ekber, babası Hümâyun'un ölümüyle 14 yaşında tahta çıktı ve 1605'e kadar hüküm sürdü. İlk yıllarda atabeyi Bayram Han'ın nüfuzu altındaydı. Onun döneminde 1526'da Babür'ün kurduğu devlet en geniş sınırlarına ulaşarak imparatorluğa dönüştü. Hindu hacılardan alınan vergiyi, 1564'te de cizyeyi kaldırdı; gerekçesi tebaa arasında fark gözetilmemesiydi. 1575'te Fetihpur Sikri'de çeşitli din âlimlerinin tartıştığı ibadethaneyi yaptırdı. İslam, Hinduizm, Budizm, Zerdüştlük ve Hıristiyanlıktan bazı ilkeleri birleştiren Din-i İlâhî de bu dönemde ortaya çıktı.",
+   "kesinlik": "kesin",
+   "kaynak": "M. Hanefi Palabıyık, 'Tarihte Dinsel Çoğulcu ve Kültürel Çoğulcu Bir Tecrübe Olarak Ekber Şah'ın (1556-1605) Reformları ve Yabancılaşma', TTK yayını içinde, doi:10.37879/9789751751003.2022.7, https://www.ttk.gov.tr/wp-content/uploads/2022/03/10.378799789751751003.2022.7.pdf",
+   "ic_not": "TTK sitesindeki bölüm PDF metni okundu (giriş, reformlar, sonuç). Yazarın değerlendirmesi eleştireldir; metninde bunu belirttik. Palabıyık, Bayur'un çalışmalarına büyük ölçüde dayandığını söyler.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-ekber",
+   "baslik": "Ekber Şah nasıl hatırlandı?",
+   "olay": [
+     "1556-01-27|Hümâyun kütüphane merdiveninden düşerek öldü, Ekber tahta çıktı"
+   ],
+   "kisa": "Kimine göre büyük ve merhametli devlet adamı, kimine göre dinî karışıklığın sorumlusu.",
+   "metin": "Ekber hakkındaki yargılar keskin biçimde ayrılır. Yusuf Hikmet Bayur gibi yazarlar onu ve icraatlarını büyük ölçüde olumlu, devlet adamlığının gereği sayarak anlatır. M. Hanefi Palabıyık ise onun büyük bir idareci ve merhametli bir devlet adamı olduğunu kabul eder, fakat dinî reformlarının Kur'an ve sünnete aykırı bulunduğunu, tepki gördüğünü ve toplumda kargaşa ile yabancılaşma doğurduğunu savunur. Aynı yazar Ekber'in Müslüman olduğunu ve dinini hiç terk etmediğini de vurgular. Reformların Müslüman-Hindu gerginliğini geçici olarak azaltması ve kültür alışverişini artırması olumlu sonuçlar arasında sayılır. İmam-ı Rabbânî çevresi bu fikirlere karşı mücadele etti.",
+   "kesinlik": "tartismali",
+   "kaynak": "M. Hanefi Palabıyık, 'Tarihte Dinsel Çoğulcu ve Kültürel Çoğulcu Bir Tecrübe Olarak Ekber Şah'ın (1556-1605) Reformları ve Yabancılaşma', TTK yayını içinde, doi:10.37879/9789751751003.2022.7, https://www.ttk.gov.tr/wp-content/uploads/2022/03/10.378799789751751003.2022.7.pdf",
+   "ic_not": "TTK sitesindeki bölüm PDF metni okundu (giriş, reformlar, sonuç). Yazarın değerlendirmesi eleştireldir; metninde bunu belirttik. Palabıyık, Bayur'un çalışmalarına büyük ölçüde dayandığını söyler.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-muhammed-b-tugluk",
+   "baslik": "Muhammed b. Tuğluk kimdir?",
+   "olay": [
+     "1327-01-01|Muhammed b. Tuğluk başkenti Devagiri'ye (Devletâbâd) taşıdı"
+   ],
+   "kisa": "Başkentini Delhi'den Devletâbâd'a taşıyan Delhi sultanı (1325-1351).",
+   "metin": "Gıyâseddin Tuğluk'un oğlu Fahreddin Cuna, babasının ölümü üzerine 1325'te Muhammed b. Tuğluk unvanıyla Delhi tahtına çıktı. Deogir şehrine Devletâbâd adını verdi ve 1327'de hanedanın merkezini oraya taşıdı; Delhi halkını da göçe tabi tuttu. Yeni başkentte ordu, vezirler, kâtipler, kadılar, âlimler ve tacirler için ayrı mahalleler yaptırdı. Makaleye göre gerekçeleri merkezî konum, Moğol saldırılarına açık Delhi'den uzaklaşmak ve güneyin zengin kaynaklarına yakın olmaktı. Sonradan şiddetli kuraklık yüzünden maiyetiyle Ganj kıyısındaki Sergadvârî'ye geçti. 1351'de öldü; yerine Firuz Şah geldi.",
+   "kesinlik": "kesin",
+   "kaynak": "Savaş Eğilmez - Metin Bilal, 'Tuğlukşahlar Hanedanlığı'nın Başkentleri', Turcology Research 73 (2022), 116-125, doi:10.54614/JTRI.2022.455 (CC BY-NC), https://dergipark.org.tr/en/download/article-file/2294386",
+   "ic_not": "Makale PDF metni okundu (giriş, Delhi, Devletâbâd bölümleri). Taşınma yılı kaynaklarda değişir (dipnot 49); makale 1327 verir.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-muhammed-b-tugluk",
+   "baslik": "Muhammed b. Tuğluk nasıl hatırlandı?",
+   "olay": [
+     "1327-01-01|Muhammed b. Tuğluk başkenti Devagiri'ye (Devletâbâd) taşıdı"
+   ],
+   "kisa": "Çağdaşı yazarlar Delhi'yi harabeye çevirmekle suçladı; modern çalışma stratejik gerekçeleri de tartar.",
+   "metin": "Sultanın en çok hatırlanan işi başkent nakli ve Delhi halkını göçe zorlamasıdır. Dönemin vakanüvisi Ziyâeddin Berenî, Târîh-i Fîrûzşâhî'de bu tutumu yanlış bulur; Delhi'nin 160-170 yılda bayındır hale geldiğini, Bağdat ve Mısır'la yarışabildiğini vurgular. Sultanın döneminde Delhi'de kadılık yapan İbn Battûta da şehrin harabeye döndüğünü yazar. Seyyaha göre göçün sebebi, halkın geceleyin saraya attığı hakaret dolu mektuplardı. Eğilmez ve Bilal ise kararın merkezî konum, güvenlik ve güneyin zenginliği gibi stratejik nedenlerini de sıralar. İki okuma aynı olayı farklı tartar.",
+   "kesinlik": "tartismali",
+   "kaynak": "Savaş Eğilmez - Metin Bilal, 'Tuğlukşahlar Hanedanlığı'nın Başkentleri', Turcology Research 73 (2022), 116-125, doi:10.54614/JTRI.2022.455 (CC BY-NC), https://dergipark.org.tr/en/download/article-file/2294386",
+   "ic_not": "Makale PDF metni okundu (giriş, Delhi, Devletâbâd bölümleri). Taşınma yılı kaynaklarda değişir (dipnot 49); makale 1327 verir.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-yongle",
+   "baslik": "Yongle İmparatoru (Zhu Di) kimdir?",
+   "olay": [
+     "1402-07-17|Zhu Di Yongle unvanıyla tahta çıktı"
+   ],
+   "kisa": "Ming'in üçüncü imparatoru; iç savaşla tahtı aldı, Pekin'i başkent yaptı.",
+   "metin": "1360'ta doğan Zhu Di, Ming kurucusu Zhu Yuanzhang'ın dördüncü oğluydu ve Pekin'in yönetimini üstlenmişti. 1399'da veliaht tayin edilmiş olan Zhu Yunwen'e karşı savaş başlattı; üç yıllık mücadelenin ardından üçüncü Ming imparatoru oldu. İktidarını sağlamlaştırmak için kanlı bir tasfiye yürüttü, sonra tarım, ordu ve ticarette reformlar yaptı. Başkenti Nanjing'den Pekin'e taşıdı. Konfüçyüsçülerin sert muhalefetine rağmen 1405-1421 arasında Amiral Zheng He komutasında altı kez deniz filosu gönderdi. Moğolistan'a altı sefer düzenlendi; beşinde ordunun başında kendisi vardı. 1424'te son seferinden dönerken öldü.",
+   "kesinlik": "kesin",
+   "kaynak": "Nureddin İzbasar, 'Tumu Muharebesi ve Oyratların Pekin Kuşatması', Vakanüvis 10/2 (2025), 1888-1963, https://dergipark.org.tr/en/download/article-file/4554362",
+   "ic_not": "Makale PDF metni okundu (özet ve Zhu Di bölümü, s. 1888-1895 ve dipnot 5-7, 28). Makale tahta oturuşu 1403 verir, atlas maddesi 1402-07-17; kartta yıl yazılmadı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-yongle",
+   "baslik": "Yongle İmparatoru (Zhu Di) nasıl hatırlandı?",
+   "olay": [
+     "1402-07-17|Zhu Di Yongle unvanıyla tahta çıktı"
+   ],
+   "kisa": "Ming'in en güçlü hükümdarı sayılır; soyu ve yayılmacılığının bedeli ise tartışmalıdır.",
+   "metin": "İzbasar, Zhu Di'yi Ming tarihinin en güçlü imparatoru ve Çin tarihinde derin iz bırakan bir hükümdar olarak anar. Hatırasında tartışma da eksik değildir. Dönemin resmî hanedan kayıtları annesinin Kraliçe Ma olduğunu yazar; bazı geç Ming eserleri ve Moğolca kronik rivayetleri ise annesinin Moğol olduğunu ileri sürer, hatta Toğan Timur'la bağ kurar. Yazar bu anlatıların çoğunun dedikodu ve rivayete dayandığını belirtir. Bir başka değerlendirme siyasî mirasıdır: genişleme politikaları devlet kaynaklarını büyük ölçüde tükettiği için ardılları askerî yayılmacılığı bıraktı; Vietnam ve Moğolistan'daki askerî varlık geri çekildi.",
+   "kesinlik": "tartismali",
+   "kaynak": "Nureddin İzbasar, 'Tumu Muharebesi ve Oyratların Pekin Kuşatması', Vakanüvis 10/2 (2025), 1888-1963, https://dergipark.org.tr/en/download/article-file/4554362",
+   "ic_not": "Makale PDF metni okundu (özet ve Zhu Di bölümü, s. 1888-1895 ve dipnot 5-7, 28). Makale tahta oturuşu 1403 verir, atlas maddesi 1402-07-17; kartta yıl yazılmadı.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "kimdir",
+   "id": "kimdir-raziyye",
+   "baslik": "Raziye Sultan kimdir?",
+   "olay": [
+     "1236-01-01|Rükneddin/Radiyye döneminde Gwalior kalesi terk edildi; Naravarman geri aldı"
+   ],
+   "kisa": "Delhi Sultanlığı'nın tek kadın hükümdarı (1236-1240).",
+   "metin": "Raziye, Delhi sultanı İltutmuş'un Türkan (Terken) Hatun'dan doğan kızıdır. Küçük yaştan devlet işleriyle ilgilendi; İltutmuş, oğullarını yönetmeye yetersiz bularak onu veliaht gösterdi. Bunu yadırgayan emirlere, Raziye'nin her yönden erkek kardeşlerinden üstün olduğunu söyledi. 1236'da babasının ölümünden sonra emirler ikiye ayrıldı; Raziye tahta geçip dört yıl hüküm sürdü. Yay kuşandı, ata bindi, yüzünü örtmedi. Habeş asıllı Cemâleddin Yâkût'u önemli bir göreve getirmesi Türk emirlerin kıskançlığını ve ayaklanmayı doğurdu. Tahttan indirildi; geri almak için giriştiği hamleler 1240'ta hayatına mal oldu.",
+   "kesinlik": "kesin",
+   "kaynak": "H. Hilal Şahin, 'Müslüman Türk Devletinin Tek Kadın Sultanı Belkîs-i Cihan Raziye Begüm', Akademik Tarih ve Düşünce Dergisi 5/16 (2018), 362-377, https://dergipark.org.tr/tr/download/article-file/545029",
+   "ic_not": "Makale PDF metni okundu (giriş, biyografi, Yakut, veliahtlık ve sonuç). Yazarın dili övücüdür; atıfla verildi. Bağlanan atlas maddesi yalnız devrin bir olayıdır.",
+   "yayin_adayi": true
+ },
+ {
+   "tur": "karsi-anlati",
+   "id": "hatirlandi-raziyye",
+   "baslik": "Raziye Sultan nasıl hatırlandı?",
+   "olay": [
+     "1236-01-01|Rükneddin/Radiyye döneminde Gwalior kalesi terk edildi; Naravarman geri aldı"
+   ],
+   "kisa": "Cesur ve yetenekli sultan olarak anılır; düşüşü Yâkût meselesine ve emirlerin gücüne bağlanır.",
+   "metin": "Raziye'nin hatırası iki konu etrafında döner: bir kadının hükümdarlığı ve onu deviren emirler. Kaynaklarda askerî ve siyasî yeteneği övülür; erkek gibi ata binmesi ve örtünmemesi ise emirlerin eleştirisine yol açmıştır. Tarihçi H. Hilal Şahin, onun devleti en iyi biçimde yönetmeye çalıştığını, Yâkût'a yakınlığının sadakat dışında bir şeyle açıklanamayacağını savunur; yine de emirlerin öne sürdüğü gerekçenin o devrin anlayışında tahttan indirmeye yeter sayıldığını ekler. Salim Cöhce'nin Cûzcânî'den aktardığı yorumda ise muhalefetin asıl sebebi Yâkût'a gösterilen iltifattır. Raziye, Güney Asya'nın ilk kadın hükümdarı olarak hatırlanır.",
+   "kesinlik": "tartismali",
+   "kaynak": "H. Hilal Şahin, 'Müslüman Türk Devletinin Tek Kadın Sultanı Belkîs-i Cihan Raziye Begüm', Akademik Tarih ve Düşünce Dergisi 5/16 (2018), 362-377, https://dergipark.org.tr/tr/download/article-file/545029",
+   "ic_not": "Makale PDF metni okundu (giriş, biyografi, Yakut, veliahtlık ve sonuç). Yazarın dili övücüdür; atıfla verildi. Bağlanan atlas maddesi yalnız devrin bir olayıdır.",
+   "yayin_adayi": true
  }
 ];
