@@ -1,0 +1,232 @@
+{
+ "not": "VERİYE YAZILMADI. Kunduz/Bagram kayıtları origin/kunduz-bagram-kasa-1223 dalı yerlesimler_once1281_yt_iran_orta_asya.js'ten; madde evreni origin/main data/kronoloji*.js + olaylar*.js + devletler.js içi maddeler (19445 madde) 1,2 kez taranmış. B-KASA-1223-11 borç satırı BORC-DEFTERI.md'de bulunamadı; kırılmalar kendi ölçüldü.",
+ "kunduz": [
+  {
+   "kirilma": "1370-04-09",
+   "donem_oncesi": "cagatay",
+   "donem_sonrasi": "timurlu",
+   "mevcut_madde": "VAR: m-008673 'Timur, Mâverâünnehir'de tek hâkim oldu' 1370-04-09 (kronoloji_iran.js:393); m-024066/m-024067 (devletler.js:2178/5410). Dolaylı (Kunduz'a özgü değil).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1505-01-01",
+   "donem_oncesi": "timurlu",
+   "donem_sonrasi": "buhara",
+   "mevcut_madde": "YOK (Kunduz'a özgü). ±30 gün içinde yalnız m-010419 'Şeybânî Harezm'i Timurlu valilerinden aldı' 1505-01-01 (kronoloji_cok_orta_asya2.js:64) var: Harezm, Kunduz değil.",
+   "oneri": {
+    "gun": "1504-06-14",
+    "baslik": "Hüsrev Şah Kunduz ve Hisar'ı Şeybânî Han karşısında savaşmadan terk etti; Kunduz Şeybânîlere (Buhara/Özbek) geçti",
+    "taraflar": [
+     "timurlu",
+     "buhara"
+    ],
+    "kaynak": "Babur-nama, İng. çev. A. S. Beveridge, The Babur-nama in English, Londra 1922, c. I (archive.org baburnamainengli01babuuoft, djvu metni indirilip okundu), 910 H. bölümü (Section II, Kabul), f. 122-123 civarı (Beveridge s. 192-193) ve 'Death of Khusrau Shah' bölümü",
+    "pasaj": "'Shaibaq Khan ... was getting to horse again against Hisar and Qunduz. On hearing this, Khusrau Shah, unable to stay in Qunduz, marched out ... and took the road for Kabul. No sooner had he left than his old servant ... Mulla Muhammad Turkistani made Qunduz fast for Shaibaq Khan.' / 'Shaibaq Khan went to Qunduz, gave Qunduz to his younger brother Mahmud Sultan ... he gave that place to Qambar Bi of Marv.'",
+    "kesinlik": "yil",
+    "ic_not_onerisi": "Kaynak gün vermez; yalnız H. 910 (14.06.1504-04.06.1505). Anlatı sırası: Hüsrev'in Kunduz'dan çıkışı Babür'ün Kâbil'e girişinden (Rebiülâhir 910 son on günü ~ Ekim 1504, kaynakta 'Oct. 1504') ve 'Rebiülevvel ortası' (~26 Ağu 1504) olaylarından ÖNCE. Kesişim ilk günü 1504-06-14 (yıl hassasiyeti). Atlasın t=1505-01-01 ucu (H.910 ∩ 1505) kaynakla ~4-7 ay geç görünür; Hüsrev'in Kunduz'da başı kesilmesi (aynı H.910, Ekim 1504 sonrası) Buhara hâkimiyetini doğrular. ÖNERİ: ya dönem ucu 1504-06-14'e çekilsin (ve madde bu güne), ya da 1505-01-01 korunacaksa madde 'Hüsrev Şah'ın Kunduz'da idamı, H.910' 1505-01-01 yıl hassasiyetiyle yazılsın. Karar sahibe (çelişki değil, kesişim seçimi). Okunmadı: Muhammed Sâlih, Şeybânînâme (birincil), TDV Hüsrev Şah/Kunduz."
+   }
+  },
+  {
+   "kirilma": "1511-01-01",
+   "donem_oncesi": "buhara",
+   "donem_sonrasi": "__BOSLUK__ (Bedahşan Timurlu mirzaları / Bâbür)",
+   "mevcut_madde": "DOLAYLI: m-010503 (1510-12-01) ve m-010505 (1510-12-02) Merv Savaşı, Şeybânî Han'ın yenilgisi (kronoloji_cok_senkron_0930.js:108; kronoloji_iran.js:128) — 30-31 gün, sınırda; Kunduz'u görünür kılmaz.",
+   "oneri": {
+    "gun": "1511-01-01",
+    "baslik": "Bâbür, Merv yenilgisinden sonra Kunduz'a geçti; Şeybânî Kunduz'u çöktü, Bedahşan-Kunduz Timurlu mirzası Mirza Han/Bâbür tarafına döndü",
+    "taraflar": [
+     "buhara",
+     "timurlu"
+    ],
+    "kaynak": "Babur-nama, İng. çev. A. S. Beveridge, The Babur-nama in English, Londra 1922, c. I (archive.org baburnamainengli01babuuoft, djvu metni indirilip okundu), 910 H. bölümü (Section II, Kabul), Section VII/916 H. bölümü; Beveridge ek notu (Haidar Dughlat'a dayanır): 'reached Qunduz in Shawwal (Jan. 1511 AD.)'; Babur kendi metninde: 'when Shah Isma‘il had killed Shaibaq Khan in Marv and I crossed over to Qunduz (916 AH.—1511 AD.)'",
+    "pasaj": "'Babur ... took the one winter-route through Ab-dara, kept the Ramzan Feast in Bamian, and reached Qunduz in Shawwal (Jan. 1511 AD.)'; 'After spending a short time in Qunduz, Babur moved for Hisar'.",
+    "kesinlik": "ay",
+    "ic_not_onerisi": "Şevval 916 = tablo hesabıyla ~1511-01-01..01-30 (Jülyen); kaynak 'Jan. 1511' der; kesişimin ilk günü 1511-01-01, ay hassasiyeti. Atlas ucuyla (1511-01-01) uyumlu. Not: bu madde 'Bâbür Kunduz'a girdi' olayıdır; Şeybânî'nin Kunduz'dan kopuşunun kendi günü kaynakta yok."
+   }
+  },
+  {
+   "kirilma": "1584-01-01",
+   "donem_oncesi": "boşluk",
+   "donem_sonrasi": "buhara",
+   "mevcut_madde": "VAR: m-011737 'II. Abdullah Han Bedahşan'ı Buhara Hanlığı'na kattı' 1584-01-01 (kronoloji_cok_orta_asya2.js:78).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1646-06-22",
+   "donem_oncesi": "buhara",
+   "donem_sonrasi": "babur-imparatorlugu",
+   "mevcut_madde": "YOK (±30 gün içinde madde yok; Belh/Bâbürlü 1646 maddesi de yok).",
+   "oneri": {
+    "gun": "1646-06-22",
+    "baslik": "Bâbürlü kuvvetleri (Esâlet Han) Kunduz kalesini aldı; Şehzâde Murâd Bahş Belh'e iki hafta sonra girdi (2 Temmuz)",
+    "taraflar": [
+     "babur-imparatorlugu",
+     "buhara"
+    ],
+    "kaynak": "J. Sarkar, History of Aurangzib, c. I, Kalküta 1912 (archive.org historyofaurangz01sarkuoft, djvu metni okundu; dipnot: Abdul Hamid, Padshahnama ii), c. I, bölüm V, s. 94 (OCR sayfa başlığı '94'; atlas kaydı 's. 96-97' yazıyor — sayfa teyit edilmeli)",
+    "pasaj": "'Marching by way of the Sarab and Deh-i-Tajikan, they reached Narin, whence a detachment under Asalat Khan pushed on and took possession of the fort of Qunduz on the north-eastern border of Balkh (22 June). The Prince met with no opposition and entered the city of Balkh on 2nd July, 1646.'",
+    "kesinlik": "gun",
+    "ic_not_onerisi": "Tek akademik kaynak okundu (Sarkar, Abdul Hamid Padshahnama'ya dayanır); çift teyit yok. Belh hükümdarı Nezr Muhammed Han (Astarhânî/Cânî; Buhara Hanlığı'na bağlı Belh hanı) tarafı 'buhara' diye yazıldı; Belh'in Buhara'ya bağlılığı ve kimliği ayrıca teyit edilmeli (okunmadı: TDV 'Belh', Abdul Hamid)."
+   }
+  },
+  {
+   "kirilma": "1647-10-01",
+   "donem_oncesi": "babur-imparatorlugu",
+   "donem_sonrasi": "buhara",
+   "mevcut_madde": "YOK (±30 gün içinde madde yok).",
+   "oneri": {
+    "gun": "1647-10-01",
+    "baslik": "Evrengzîb Belh'i Nezr Muhammed'in torunlarına teslim etti; Bâbürlü garnizonları (Kunduz dahil) geri çekildi",
+    "taraflar": [
+     "babur-imparatorlugu",
+     "buhara"
+    ],
+    "kaynak": "J. Sarkar, History of Aurangzib, c. I, Kalküta 1912 (archive.org historyofaurangz01sarkuoft, djvu metni okundu; dipnot: Abdul Hamid, Padshahnama ii), c. I, bölüm V, s. 110 ('Mughals evacuate Balkh', s. 109 başlığı)",
+    "pasaj": "'So at last, on 1st October, 1647, he formally delivered the city and fort of Balkh to Nazar Muhammad's grandsons. His distant garrisons fell back on him at the rumour of peace, without waiting for his order. On 3rd October the Mughal army marched from the plain outside Balkh and began its return to Kabul.'",
+    "kesinlik": "gun",
+    "ic_not_onerisi": "Kunduz boşaltma günü ayrıca verilmez; 'uzak garnizonlar' (s. 98'de Taliqan ve Qunduz garnizonları sayılır) Belh teslimine bağlı çekildi: gün Belh'inkidir (atlas kaydındaki BEYANLI YAKLAŞIKLIK ile aynı). Nezr Muhammed torunlarının iktidarı = 'buhara' etiketi aynı teyit notuna tabidir."
+   }
+  },
+  {
+   "kirilma": "1751-01-01",
+   "donem_oncesi": "buhara",
+   "donem_sonrasi": "afgan-durrani",
+   "mevcut_madde": "VAR (dolaylı): m-013643 'Ahmed Şah Dürrânî Belh'i ülkesine kattı' 1751-01-01 (olaylar_2s_0919.js:290). Kunduz'a özgü değil (Belh ıktâ zinciri).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1819-01-01",
+   "donem_oncesi": "afgan-durrani",
+   "donem_sonrasi": "__BOSLUK__ (Katagan mirliği)",
+   "mevcut_madde": "DOLAYLI: m-027084/m-027089 Dost Muhammed Kâbil'de hükümdarlığını ilan etti 1819-01-01 (devletler.js:8121/8113); m-014834 (Hint, ilgisiz). Kunduz/Katagan'a özgü madde YOK.",
+   "oneri": {
+    "gun": "1819-01-01",
+    "baslik": "Dürrânî hâkimiyetinin sona ermesi: Kunduz Katagan Özbek mirliğinin (Murâd Bey) elinde",
+    "taraflar": [
+     "afgan-durrani"
+    ],
+    "kaynak": "H. Yule, 'An Essay on the Geography and History of the Regions on the Upper Waters of the Oxus', J. Wood, A Journey to the Source of the River Oxus (Londra 1872) içinde (archive.org journeytosourceo00wood, djvu okundu), s. xl-xli",
+    "pasaj": "'Murad Beg died some years after Wood's journey, having made himself master of the whole country from Wakhan to Balkh inclusive ... In 1850 the Afghans recovered possession of Balkh, and in 1859 they conquered Kunduz from the Kataghans.' ('1829, Murad Beg, the Kataghan chief of Kunduz, again overran Badakhshan')",
+    "kesinlik": "yil",
+    "ic_not_onerisi": "ZAYIF ÖNERİ, yazılması önerilmez: Yule 1819'u vermez (1829: Murad Bey'in Bedahşan'ı ezmesi; Murad Bey'in Kunduz'da hâkimiyet kuruş yılı okunmadı). 1819 ucu Dürrânî künye bitişinden gelir; Kunduz'a özgü tanık bulunamadı. Atlas dönemi 1819-01-01 kaynakla desteklenmiyor, 1829 öncesi Kunduz sahibi için Wood (1838) ve Yule ötesi (McChesney, Wilde, TDV Kunduz) okunmalı."
+   }
+  },
+  {
+   "kirilma": "1859-01-01",
+   "donem_oncesi": "boşluk (Katagan)",
+   "donem_sonrasi": "afganistan",
+   "mevcut_madde": "YOK ±30 gün içinde. Yakın: m-015662 'Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı' tarihi 1859-05-01 (kronoloji_cok_orta_asya2.js:92) = kırılmadan 120 gün sonra; maddenin kendi notu ayı 'teyitsiz' der.",
+   "oneri": {
+    "gun": "1859-01-01",
+    "baslik": "Afganlar Kunduz'u Kataganlardan aldı (m-015662'nin tarihi düzeltmesi: 1859-05-01 -> 1859-01-01, yıl hassasiyeti)",
+    "taraflar": [
+     "afganistan"
+    ],
+    "kaynak": "H. Yule, 'An Essay on the Geography and History of the Regions on the Upper Waters of the Oxus', J. Wood, A Journey to the Source of the River Oxus (Londra 1872) içinde (archive.org journeytosourceo00wood, djvu okundu), s. xli",
+    "pasaj": "'In 1850 the Afghans recovered possession of Balkh, and in 1859 they conquered Kunduz from the Kataghans.'",
+    "kesinlik": "yil",
+    "ic_not_onerisi": "Yalnız yıl teyitli (Yule 1872). CLAUDE.md 'Teyit kampanyası' kuralı: yıl teyitli, gün/ay teyitsiz madde YYYY-01-01'e iner; böylece m-015662 (1859-05-01) taşınırsa kırılmanın ±30 gününe girer ve YENİ madde gerekmez. Ayrıca 'taraflar' içindeki 'kunduz-hanligi' devletler.js'te yok (B-DEVLETSIZ-1217-D1 borcu). Ay teyidi için okunmadı: Adamec (basılı), TDV 'Kunduz', Iranica 'Qondūz'."
+   }
+  }
+ ],
+ "bagram": [
+  {
+   "kirilma": "1370-04-09",
+   "donem_oncesi": "cagatay",
+   "donem_sonrasi": "timurlu",
+   "mevcut_madde": "VAR: m-008673/m-024066/m-024067 (Timur 1370-04-09).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1504-10-01",
+   "donem_oncesi": "timurlu",
+   "donem_sonrasi": "__BOSLUK__ (Bâbür'ün Kâbil beyliği)",
+   "mevcut_madde": "YOK (±30 gün içinde Kâbil/Bâbür maddesi yok).",
+   "oneri": {
+    "gun": "1504-10-01",
+    "baslik": "Bâbür Kâbil'e girdi (Kâbil Mukîm Argûn'dan Bâbür'e teslim edildi)",
+    "taraflar": [
+     "timurlu"
+    ],
+    "kaynak": "Babur-nama, İng. çev. A. S. Beveridge, The Babur-nama in English, Londra 1922, c. I (archive.org baburnamainengli01babuuoft, djvu metni indirilip okundu), 910 H. bölümü (Section II, Kabul), s. 199 öncesi; metin: 'It was in the last ten days of the Second Rabi' (Oct. 1504 AD.)'",
+    "pasaj": "'It was in the last ten days of the Second Rabi‘ (Oct. 1504 AD.)' (Kabil'e girişin tarihi; dipnot: Hai. MS 'First Rabi' yazar, 'Second better suits')",
+    "kesinlik": "on-gun (Rebiülâhir 21-29/30 H.910 = ~1504-10-01..10-09 Jülyen, tablo hesabı)",
+    "ic_not_onerisi": "Bagram'ın kendisi anılmaz; ABİ MERKEZ Kâbil. Gün aralığının ilk günü 1504-10-01 atlas ucuyla uyumlu. Yeni künye gerektirmez ('timurlu' -> Bâbür beyliği künyesiz). Yalnız bu madde bakıldı."
+   }
+  },
+  {
+   "kirilma": "1526-04-21",
+   "donem_oncesi": "boşluk",
+   "donem_sonrasi": "babur-imparatorlugu",
+   "mevcut_madde": "VAR: m-010809 (kronoloji_hindistan.js:177), m-025064/65/66.",
+   "oneri": null
+  },
+  {
+   "kirilma": "1738-01-01",
+   "donem_oncesi": "babur-imparatorlugu",
+   "donem_sonrasi": "afsar",
+   "mevcut_madde": "VAR: m-038893 'Nâdir Şah Kâbil'i işgal etti' 1738-01-01 (kronoloji_hindistan.js:783).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1747-06-20",
+   "donem_oncesi": "afsar",
+   "donem_sonrasi": "afgan-durrani",
+   "mevcut_madde": "VAR: m-013612 'Nâdir Şah suikastla öldürüldü' 1747-06-20 (kronoloji_iran.js:248).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1819-01-01",
+   "donem_oncesi": "afgan-durrani",
+   "donem_sonrasi": "afganistan",
+   "mevcut_madde": "VAR (dolaylı): m-027084/m-027089.",
+   "oneri": null
+  },
+  {
+   "kirilma": "1839-08-07",
+   "donem_oncesi": "afganistan",
+   "donem_sonrasi": "ingiltere",
+   "mevcut_madde": "VAR: m-027395 'İngilizler Kâbil'i aldı' 1839-08-07 (devletler.js:8122).",
+   "oneri": null
+  },
+  {
+   "kirilma": "1842-01-06",
+   "donem_oncesi": "ingiltere",
+   "donem_sonrasi": "afganistan",
+   "mevcut_madde": "YOK (±30 gün içinde madde yok). Araştırılmadı (görev kapsamı Kunduz; Kâbil çekilişi 6 Ocak 1842 için aday kaynak: Kaye, History of the War in Afghanistan / Adamec) — borç.",
+   "oneri": null
+  },
+  {
+   "kirilma": "1879-10-12",
+   "donem_oncesi": "afganistan",
+   "donem_sonrasi": "ingiltere",
+   "mevcut_madde": "YOK. Araştırılmadı (Roberts'ın Kâbil'e girişi 12 Ekim 1879; aday kaynak: Adamec, Hanna) — borç.",
+   "oneri": null
+  },
+  {
+   "kirilma": "1880-08-11",
+   "donem_oncesi": "ingiltere",
+   "donem_sonrasi": "afganistan",
+   "mevcut_madde": "YOK. Araştırılmadı (Abdurrahman Han emirliği/İngiliz çekilişi; aday: Adamec) — borç.",
+   "oneri": null
+  }
+ ],
+ "moctezuma": {
+  "olay": "II. Moctezuma'nın ölümü (Tenochtitlan)",
+  "kirilma": "YOK — ölümle d:/v: kırılması yok (Tenochtitlan düşüşü 1521-08-13; m-010737/m-025030..32). Ölçülmedi: yerlesimler_*.js Tenochtitlan s: kayıtları (bu görevde okunmadı).",
+  "mevcut_madde": "ÖLÜM MADDESİ YOK. Mevcut komşu: m-025003/4 Cortés Tenochtitlan'a girdi 1519-11-08 (devletler.js:6503/9200); m-025008 'Noche Triste' 1520-06-30 (devletler.js:9201); m-024876/m-024881 Moctezuma II tahta çıktı 1502. 'Moctezuma öldü' maddesi aranan kalıplarla (moct/monte[sz]uma/aztek/tenochtit/cortés) bulunamadı; kayıt çıkarımı: HAVVA borcunun doğru olduğu görülür.",
+  "oneri": {
+   "gun": "1520-06-30",
+   "baslik": "II. Moctezuma öldü (Tenochtitlan; İspanyol kaynaklarına göre taşlanma yarasından; Mexica kaynakları Hispanlıların öldürdüğünü söyler)",
+   "taraflar": [
+    "aztek-imparatorlugu",
+    "yeni-ispanya"
+   ],
+   "kaynak": "(1) Oxford/Gale 'Motecuhzoma II (c. 1466–c. 1520)', Encyclopedia of Latin American History and Culture (S. Kellogg, imzalı; encyclopedia.com kopyası okundu): 'd. ca. 30 June 1520'; 'The Spanish sources generally state that he was stoned by other Mexica and died from his wounds. There is disagreement among Indian sources, though some, such as Chimalpahin, state that the Spaniards killed him.' (2) A. R. Pagden/MacNutt: Letters of Cortés, MacNutt çev., New York 1908, c. I (archive.org lettersofcorts01cortuoft, okundu), s. 290 (Cortés, İkinci Mektup): 'one of his own subjects struck him on the head with a stone, with such force that within three days he died'; ve s. 351 MacNutt notu: 'Montezuma Xocoyotzin ... died on June 30, 1520'. (3) Bernal Díaz, Memoirs, Lockhart çev. (Gutenberg #32474) bölüm CXXVI-CXXVII: ok ve sapan taşıyla yaralandı, 'we soon heard that he had expired' — gün yok.",
+   "pasaj": "Cortés: 'one of his own subjects struck him on the head with a stone, with such force that within three days he died. I then had him taken out, dead as he was, by two of the Indian prisoners'. Encyclopedia of Latin American History and Culture: 'd. ca. 30 June 1520'.",
+   "kesinlik": "gun (yaklaşık; 'ca.')",
+   "celiski": "EVET, beyan gerekir: (a) 30 Haziran: Gale/Kellogg 'ca. 30 June', MacNutt notu (1908). (b) 29 Haziran: yaygın ikincil/özet kaynaklarda ve internette görülür (web aramasında en sık sonuç; ELDE akademik birincil dayanak YOK, Vikipedi sayılmaz) — ayrıca Hassig, Townsend, Restall, Matthew, Léon-Portilla okunamadı (basılı/izinli kopya yok) => 'okunmadı'. (c) Sorun: Cortés'e göre taşlanmadan ölüme 3 gün var, ölümden sonra çarpışma 'günlerce sürdü' ve Noche Triste (gece yarısı çekiliş, geleneksel 30 Haziran-1 Temmuz) ölümden SONRA; yani 30 Haziran ölüm günü Noche Triste ile aynı güne düşer, çelişkilidir. Yaklaşık gün + 'ca.' notu önerilir; kesinlik gün DEĞİL ancak 'gün (yaklaşık, kaynaklar 29-30 Haziran)'. Takvim: Jülyen (1582 öncesi, kaynak günü olduğu gibi).",
+   "hakem_durumu": "hakemli karar için ikinci bağımsız akademik kaynak (Hassig 1994 s. 150-ler civarı / Townsend, The Aztecs / Restall, Seven Myths) okunmalı; şimdilik 'ca. 30 Haziran' Gale + MacNutt iki kaynak ama MacNutt notu 1908 ve Prescott'a dayanmış olabilir (bağımsızlığı teyitsiz). Çelişki defterine yazılmalı (CELISKI-DEFTERI.md; ben yazmadım)."
+  }
+ }
+}
