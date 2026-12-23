@@ -478,4 +478,13 @@ window.OLAYLAR_OK109 = [
     kaynak: "K. Tooming, Estonya Ulusal Arşivi, 2018 (blog.ra.ee) · K. Brüggemann - H. Rifk, Zapiski Historyczne 89/2 (2024), s.94: 11 Kasım mütarekesinden sonra ülkeyi Geçici Hükûmet devraldı"
   },
 
+  { taraflar: ["litvanya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+    t: "1919-07-01", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
+    kapsam:"dis", b: "Kaunas'ta Alman askerî idaresi sona erdi", yer_id:"Kaunas",
+    gun: "Temmuz 1919",
+    yer: "Kaunas",
+    d: "Litvanya hükûmeti Ocak 1919'dan beri Kaunas'ta çalışıyordu; ama şehri Temmuz 1919'a kadar Alman askerî idaresi yönetti. Yönetim Litvanya kurumlarına bu ayda, adım adım geçti. Kaynak yalnız ay vermektedir.",
+    kaynak: "G. Jakštys, 'Lithuanian Military-Civilian Relations in Kaunas 1919', VAC XXVIII (2025), s.2 (du.lv): 'until the July of 1919, Kaunas was actually controlled and governed by German military administration'"
+  },
+
 ];
