@@ -16,6 +16,11 @@ makinelerde. Bu dosya dört makinenin AYNI kolonla yazması içindir. Tek kural 
   Hırvatistan 29.10.1918, Besarabya 27.03.1918 J. = 09.04.1918 G.) `d:` değildir: ayrı madde; `d:`
   antlaşma imzası (Saint-Germain 10.09.1919, Trianon 04.06.1920, Paris Protokolü 28.10.1920); ara `isg:`
   (MACAIR 23.12; "ilan günü" yalnız yeni devletin bağımsızlık ilanı içindir).
+- **Antlaşma metni devir günü vermiyorsa** `d:` imza günüdür (Versay md.100 Danzig, md.119 Kamerun: "renounces"
+  → 28.06.1919; yürürlük 10.01.1920 ayrı madde). **İstisna:** imzada egemenlik devri yazmayan, devri
+  aşamalı bir mekanizmaya bağlayan antlaşma (New York 15.08.1962, UNTS 6311: UNTEA → Endonezya): `d:`
+  aşamaların uygulandığı günler (01.10.1962, 01.05.1963; akademik kaynak Saltford), imza ayrı madde
+  (MACAIR 23.12).
 - **Yürürlüğe girmeyen antlaşma** (Bükreş 1918, Sèvres 1920): `d:` değişmez; fiilî işgal `isg:`;
   antlaşma maddesi `toprak:false`.
 - **Osmanlı toprakları 1918-1923** (Levant, Irak, Yemen, Arap yarımadası): Lozan'a kadar de jure
