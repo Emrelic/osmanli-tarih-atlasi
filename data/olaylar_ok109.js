@@ -460,4 +460,13 @@ window.OLAYLAR_OK109 = [
     kaynak: "Cs. Fedinec, 'Перехід м. Ужгород під владу Чехословаччини ...', Науковий вісник Чернівецького університету 2008, s.114-119 (real.mtak.hu/121091) · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163) · M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf)"
   },
 
+  { taraflar: ["irlanda-dail-cumhuriyeti", "ingiltere"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+    t: "1922-01-16", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
+    kapsam:"dis", b: "Dublin Şatosu Geçici Hükûmet'e devredildi — İrlanda'nın güneyinde yönetim el değiştirdi", yer_id:"Dublin",
+    gun: "16 Ocak 1922",
+    yer: "Dublin Şatosu",
+    d: "Michael Collins başkanlığındaki Geçici Hükûmet 16 Ocak 1922'de Dublin Şatosu'nda İngiliz Kral Naibi'nden yönetimi devraldı. İngiliz birlikleri aylar süren bir takvimle çekildi; İrlanda Serbest Devleti hukuken 6 Aralık 1922'de kuruldu.",
+    kaynak: "J. Gibney, 'The castle has fallen: the transfer of power', RTÉ/UCC Century Ireland 2021 (rte.ie/history/2021/1208/1265508): 16.01.1922 Geçici Hükûmet iktidarı aldı · UCC The Irish Revolution, 'The British military withdrawal from southern Ireland, 1922' (ucc.ie/en/theirishrevolution): 16 Ocak yetki devri; çekilme 20 Ocak'ta başladı, Aralık 1922'ye sürdü"
+  },
+
 ];
