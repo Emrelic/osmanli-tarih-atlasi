@@ -1,0 +1,201 @@
+[
+ {
+  "id": "kisi-naresuan",
+  "ad": "Naresuan (Naresuen; Naresuan Büyük, 'Kara Prens')",
+  "devlet": "ayutthaya",
+  "f": "1590-01-01",
+  "t": "1605-05-16",
+  "gorev": "Ayutthaya (Siyam) kralı",
+  "eser": "1584'te babası adına Birmanya'ya bağlılığı reddetmesi; Sittaung kıyısında Birman ordusunu yenmesi; 1590 ve Aralık 1592 Birman istilalarını püskürtmesi, Birmanya veliahdı Min Chit Swa ile fil üstünde teke tek dövüşmesi; 1593'te Tenasserim ve Tavoy'u geri alması; 1593-94'te Kamboçya'da Lovek'i alması; 1599'da Pegu önüne kadar sefer yapması.",
+  "olum_sebep": "Birmanya'ya yönelik son seferinde Möng Hang'da yanağında çıkan karbonkül (şiş) hastalığı",
+  "not": "Wood'a göre 1555'te doğan Naresuan, Maha Thammaracha'nın büyük oğluydu; 1564'te rehin olarak Birmanya'ya götürüldü, 1571'de dönüp Phitsanulok valisi ve Maha Uparat oldu. Babasının Temmuz 1590'daki ölümü üzerine 35 yaşında kral oldu ve kardeşi Ekathotsarot'u ortak hükümdar gibi Maha Uparat yaptı. 16 Mayıs 1605'te Möng Hang'da öldü; yerine Ekathotsarot geçti.",
+  "kaynak": "OKUNAN: W. A. R. Wood, A History of Siam (London: T. Fisher Unwin, 1926), Bölüm IX sonu ve Bölüm X 'Reign of King Naresuen the Great', s.131-157 (archive.org historyofsiam035038mbp, djvu tam metin).",
+  "ic_not": "TARİH BEYANI: Wood tahta çıkış gününü vermez; babanın ölümünü 'Temmuz 1590' yazar, Naresuan'ın 'otuz beş yaşında kral olduğunu' söyler. f=1590-01-01 yalnız yıl teyitli, gün teyitsizdir (kaynak Temmuz diyor ama gün yok; YYYY-01-01 kuralı). Ölüm günü 16 Mayıs 1605 Wood'dan aynen alındı (takvim türü Wood'da belirtilmez, Gregoryen kabul edilmedi, çevirisi yapılmadı); ikinci akademik kaynak okunmadı, çift teyit yok. Doğum yılı 1555 Wood'da; modern kaynaklarla çapraz denetim yapılmadı. Atlas kayıtlı mı: data/kisiler*.js içinde Naresuan yok (grep 23.12.2026). devlet id devletler.js'te mevcut (ayutthaya).",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-naresuan",
+  "baslik": "Naresuan kimdir?",
+  "olay": [
+   "1593-02-01|Siyam Kralı Naresuan Birmanya veliahtını yendi; Siyam bağımsızlığı kesinleşti",
+   "1594-07-01|Siyam ordusu Kamboçya'nın başkenti Lovek'i aldı; Kral Satha Luang Prabang'a kaçtı"
+  ],
+  "kisa": "Naresuan, 1590'dan 1605'e Ayutthaya'yı yöneten, Birman egemenliğini sona erdiren ve Siyam'ın en büyük savaşçısı sayılan krallardır.",
+  "metin": "Wood'a göre Naresuan 1555'te doğdu; 1564'te rehin olarak Birmanya'ya götürüldü, 1571'de dönüp Phitsanulok valisi oldu. Mayıs 1584'te babası adına Birmanya'ya bağlılığı reddetti ve Sittaung kıyısında Birman ordusunu yendi. Temmuz 1590'da babası ölünce 35 yaşında kral oldu; kardeşi Ekathotsarot'u ortak hükümdar gibi Maha Uparat yaptı. Aralık 1592'de 250 000 kişilik Birman istilasında Birmanya veliahdı Min Chit Swa ile fil üstünde teke tek dövüştü; veliaht düştü, istila dağıldı. 1593'te Tenasserim ve Tavoy'u geri aldı, 1593-94'te Lovek'i alarak Kamboçya'yı Siyam'a bağladı. 16 Mayıs 1605'te Birmanya'ya karşı son seferinde Möng Hang'da karbonkül hastalığından öldü; yerine kardeşi Ekathotsarot geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: W. A. R. Wood, A History of Siam (1926), Bölüm IX-X, s.131-157 (archive.org historyofsiam035038mbp).",
+  "ic_not": "Tek akademik kaynak okundu (Wood 1926); çift teyit yok. Kronolojide 1593-02-01 maddesi mevcut; Wood teke tek dövüşün gününü vermez (Aralık 1592 girişinden sonra olduğunu yazar), olay bağı kronoloji maddesinin adıyla kurulmuştur. Tahta çıkış (Temmuz 1590) ve ölüm (16.05.1605) için kronolojide aynı gün+ad maddesi bulunamadı, olay yalnız savaş maddelerine bağlandı. Burman kaynaklarının farklı anlatımı karsi-anlati kartındadır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-naresuan",
+  "baslik": "Naresuan nasıl hatırlandı?",
+  "olay": [
+   "1593-02-01|Siyam Kralı Naresuan Birmanya veliahtını yendi; Siyam bağımsızlığı kesinleşti"
+  ],
+  "kisa": "Wood onu Siyam'ın 'en ünlü kahramanı ve savaşçısı' sayar; yine de Chiang Mai'yi ilhak etmeyerek büyük fırsatı kaçırdığını da yazar, Birman tarihi ise düellonun anlatımına katılmaz.",
+  "metin": "Wood, Naresuan'ı Siyam tarihinde sahneye çıkmış 'en ünlü kahraman ve savaşçı' olarak tanıtır ve onu Siyam tahtına oturmuş 'en büyük savaşçı' sayar; hatırasını 'bütün Siyamlıların onurla anması gereken' kral olarak över. Vassalına verdiği sözü, kendi çıkarına ters düştüğü hâlde tuttuğu için 'onurlu karakter' der. Eleştirisi de vardır: Chiang Mai topraklarını ilhak edebilecekken etmemesini 'yanlış politika' sayar; böylece kuzey ve güney Tayların üç yüz yıl ayrı kaldığını yazar. 1592'de Çin'e Japonya'ya karşı ordu önermesinin gerekçesini 'hayal etmek zor' bulur. Wood'a göre Min Chit Swa düellosunun 'romantik' Siyam anlatısı 'iyi doğrulanmıştır' (Pegu tarihi ve van Vliet destekler); oysa Birman tarihi veliahtın ölümünü kazaya bağlar. Kral Satha'nın kanıyla ayak yıkama hikâyesini Bangkok sonrası uydurma sayar.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Wood, A History of Siam (1926), Bölüm X, s.139-157, özellikle düello dipnotu (Burman tarihi ve van Vliet), Kamboçya dipnotları (Luang Prasoet 1688, Morga) ve Chiang Mai değerlendirmesi (archive.org historyofsiam035038mbp).",
+  "ic_not": "Birman kaynakları, van Vliet, Morga ve Luang Prasoet Wood üzerinden aktarılır; özgün metinler okunmadı. Modern tarihyazımı (Wyatt, Baker-Phongpaichit vb.) bu kartta okunmadı; Wood 1926 tarihli ve dönemin kolonyal-konsolosluk bakışını taşır. Çift teyit yok.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-iskandar-muda",
+  "ad": "Iskandar Muda (Meukuta Alam; Sultan Iskandar Muda)",
+  "devlet": "ace-sultanligi",
+  "f": "1607-01-01",
+  "t": "1636-01-01",
+  "gorev": "Açe Sultanlığı sultanı",
+  "eser": "1629'da Malakka'ya 236-250 gemi ve yaklaşık 20 000 askerle büyük sefer; çok sayıda top ve yaklaşık 100 kadırgalık donanma; Kedah seferinden getirdiği yaklaşık 7 000 esirle saray muhafız birliği (Reid'e göre yeniçeri benzeri); Osmanlı'ya elçilik (dönüşte top ve asker getirildiği aktarılır); Meukuta Alam / Adat Kanun adıyla anılan ticaret, gümrük, idare ve tören nizamları; Baiturrahman Camii'ne askerî alayla bayram ve mevlit törenleri.",
+  "olum_sebep": "",
+  "not": "Snouck Hurgronje'ye göre Eseukanda (Iskandar) Muda ya da Meukuta Alam 1607-1636 arasında hüküm sürdü; ölüm yılı 1636'yı, Raniri'nin 1637'de Açe'ye geldiğinde Iskandar Thani'nin sultan olduğunu yazması doğrular. Hakim vd. (2025) onu Osmanlı ile ilişkileri 'yenileyen' sultan olarak anar; Hikayat Meukuta Alam'a göre büyük bir kaleyi on iki Türk usta yaptı. Halefi Iskandar Thani'dir.",
+  "kaynak": "OKUNAN: C. Snouck Hurgronje, The Achehnese, cilt I (Leyden: Brill, 1906; archive.org achehnese01hurg, djvu tam metin), sultanlar listesi ve adat/sarakata bölümü; L. Hakim, A. Rahman, T. A. Maulana, 'From Istanbul to Aceh: Strategic Transfers of Power, Technology, and Expertise in the 16th-17th Centuries', International Journal Ihya' 'Ulum al-Din 27/1 (2025), s.71-88 (CC BY-SA açık erişim, journal.walisongo.ac.id).",
+  "ic_not": "TARİH BEYANI: iki kaynak yalnız yıl verir; f=1607-01-01, t=1636-01-01 (yalnız yıl teyitli, gün teyitsiz). Snouck (1906) ve Hakim vd. (2025, Reid 1969'a atıfla) 1607-1636'da uyumlu; Snouck bağımsız teyit sağlar (çift teyit, yıl düzeyinde). Ölüm sebebi ve doğum okunan kaynaklarda yok, boş. Gemi sayısı çelişkisi: Hakim vd. 236 ve 250 gemi iki ayrı yerde verir (Danver 1992'ye atıfla); 236-250 aralığı yazıldı. OSMANLI BAĞI: Iskandar Muda'nın Istanbul'a elçilik gönderdiği ve Türk top/asker getirildiği Hakim vd.'nin ikinci elden anlatımıdır (Best 1613 gözlemi ve Hamka'ya atıfla); Osmanlı arşiv belgesi (BOA) okunmadı, TDV'ye yeni istek atılmadı. Aynı makale Osmanlı etkisinin 'kısmi ve pazarlıklı' olduğunu belirtir. Atlas kayıtlı mı: data/kisiler*.js'te yok (grep 23.12.2026). Kronolojide Iskandar Muda'ya ait madde bulunamadı.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-iskandar-muda",
+  "baslik": "Iskandar Muda kimdir?",
+  "olay": [],
+  "kisa": "Iskandar Muda, 1607'den 1636'ya Açe Sultanlığı'nı Malakka Boğazı'nın büyük gücü yapan, Osmanlı ile bağları tazelenen sultandır.",
+  "metin": "Snouck Hurgronje'nin yazdığına göre Iskandar Muda, kendi adı Meukuta Alam ile de anılan Açe sultanıdır ve 1607-1636 arasında hüküm sürdü. Hakim vd.'ne göre saltanatında Açe binlerce top üretti, yaklaşık 100 kadırgalık donanma kurdu ve 1629'da Malakka'ya 20 000 askerle büyük sefer çıkardı; Kedah seferinde getirilen esirlerden Reid'in yeniçerilere benzettiği saray muhafızı oluşturdu. Osmanlı ile ilişkiler onun döneminde yenilendi: İstanbul'a elçi gönderildi, dönüşte top ve bazı askerler getirildi; Thomas Best 1613'te Açe'de Türkler gördü. Hikayat Meukuta Alam'a göre Türk ustalar kale yaptı. Ticaret, idare ve törene dair nizamlar ona atfedilir. Ölümü 1636'dır; yerine Iskandar Thani geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Snouck Hurgronje, The Achehnese I (1906), sultanlar listesi ve adat bölümü (archive.org achehnese01hurg); Hakim, Rahman, Maulana, Ihya' 'Ulum al-Din 27/1 (2025), s.72-76, 81-83 (journal.walisongo.ac.id).",
+  "ic_not": "Yalnız yıl düzeyinde teyitli (1607-1636); gün yok. Kronolojide aynı gün+ad maddesi bulunamadı, olay boş. Osmanlı elçiliği ve top aktarımı Hakim vd.'nin ikincil anlatımıdır; BOA/Osmanlı belgesi okunmadı. Hikayat Meukuta Alam'ın (1619 sonrası yazıldığı varsayılır) kale anlatımı çağdaş saray kaynağıdır, özgün metin okunmadı. Çift teyit yalnız yıl için.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-iskandar-muda",
+  "baslik": "Iskandar Muda nasıl hatırlandı?",
+  "olay": [],
+  "kisa": "Açe geleneği onu 'altın çağ' ve nizamlar koyan sultan olarak anar; Snouck Hurgronje ise bu parlaklığı kalıcı kurumsuz bir görkem sayar.",
+  "metin": "Açe anlatılarında Meukuta Alam (Iskandar Muda) 'Adat Meukuta Alam' adlı nizamların sahibi ve refah dönemi sultanıdır; sarakata adı verilen belgeler ona atfedilir. Snouck Hurgronje bunu eleştirir: onun gibi hükümdarların ihtişamı 'toprak genişlemesi, limanlar üzerinde otorite ve gelirden' ibarettir, 'dinastiler yıkılsa da ayakta kalan sağlam kurumlar' kurulmamıştır; Adat Meukuta Alam'ı krallığın temel yasası saymak 'efsane alemine' aittir. Aynı eserde sultanın bir hastalık yüzünden köleyle ilişkiye girdiği ve Polem soyunun bundan türediği anlatısı da yer alır; Snouck bunu kısmen efsane, kısmen düşmanların uydurması sayar. Hakim vd. (2025) ise Osmanlı etkisini kısmi ve pazarlıklı bulur; Thomas Best ve Beaulieu'nun donanma ve saray gözlemlerini övgü olarak aktarır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Snouck Hurgronje, The Achehnese I (1906), adat/sarakata ve Polem soyu bölümleri (archive.org achehnese01hurg); Hakim vd., Ihya' 'Ulum al-Din 27/1 (2025), s.74-76, 81 (journal.walisongo.ac.id).",
+  "ic_not": "Snouck 1906 tarihli ve Hollanda sömürge idaresinin danışmanının bakışıdır; Hasjmy, Lombard (1967/1991) ve Reid (1969) bu kartta özgün olarak okunmadı, Hakim vd. üzerinden. Polem soyu anlatısı Snouck'ta 'efsane/düşman uydurması' diye geçer; tarihsel doğrulaması yok. Çift teyit yok.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-mansur-sah-malaka",
+  "ad": "Mansur Şah (Sultan Mansur Shah; Raja Abdullah)",
+  "devlet": "malaka-sultanligi",
+  "f": "",
+  "t": "",
+  "gorev": "Malakka Sultanlığı sultanı",
+  "eser": "Pahang'ın alınması (Maha Raja Dewa Sura'nın yakalanması, Sri Vija di Raja'nın Pahang'a yerleştirilmesi); Siyam ile uzun süre kesilen ilişkiyi Tun Talani elçiliğiyle barışa çevirmesi; Majapahit prensesi Radin Galah Chandra Kirana ile evliliği; Hang Tuah'ın hizmeti.",
+  "olum_sebep": "",
+  "not": "Sejarah Melayu'ya (Leyden çevirisi) göre Raja Abdullah, babası Sultan Muzaffar Şah'ın 42 yıllık saltanatından sonra 27 yaşında 'Mansur Şah' adıyla tahta çıktı. Siyam ile barışı, Pahang seferini ve Majapahit evliliğini anlatan kroniğin saray anlatısı onu 'adalet ve insanlıkta eşi olmayan' biri olarak sunar.",
+  "kaynak": "OKUNAN: Sejarah Melayu / Malay Annals, çev. J. Leyden (London: Longman, Hurst, Rees, Orme, 1821; Wellcome Library dijitalleştirmesi, archive.org b29336600, djvu metin), s.134-153, 171-173; W. P. Groeneveldt, Notes on the Malay Archipelago and Malacca Compiled from Chinese Sources (Batavia 1876; archive.org notes-on-the-malay-archipelago), Malakka bölümü, s.131-133.",
+  "ic_not": "TARİH BEYANI: okunan kaynaklarda Mansur Şah'ın tahta çıkış ve ölüm yılı yok; f ve t BOŞ bırakıldı (uydurma yok). Sejarah Melayu 'babası 42 yıl hüküm sürdü, ben 27 yaşındaydı' der ama mutlak yıl vermez. Groeneveldt'in aktardığı Ming kayıtlarında 1456'da 'Sulthan Wu-ta-fu-na-sha' ve onun oğlu 'Su-tan Wang-su-sha' 1459'da elçi gönderip tescil istedi; bunların Muzaffar Şah ve Mansur Şah'a karşılık geldiği çıkarımdır, kaynak bunu kesin yazmaz, atlas verisi için dayanak yapılmadı. Sejarah Melayu'nun yazılış tarihi metinde Hicrî 1021 (Rebiülevvel 12) verilir; Gregoryen karşılığı çevrilmedi. Atlas kayıtlı mı: data/kisiler*.js içinde yok (grep 23.12.2026; 'Mansur' eşleşmeleri başka kişilere ait). Kronolojide Mansur Şah maddesi bulunamadı. Hakem/ikinci akademik kaynak (Winstedt, Wake, Reid) okunmadı.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-mansur-sah-malaka",
+  "baslik": "Mansur Şah kimdir?",
+  "olay": [],
+  "kisa": "Mansur Şah, Malakka Sultanlığı'nın Sejarah Melayu'da adaletli ve yakışıklı bir sultan olarak anlatılan hükümdarıdır; tahta çıkış ve ölüm yılı okunan kaynaklarda yoktur.",
+  "metin": "Sejarah Melayu'nun Leyden çevirisine göre Raja Abdullah, babası Muzaffar Şah 42 yıl hüküm sürdükten sonra 27 yaşında Mansur Şah adıyla tahta çıktı. Kroniğe göre Pahang'ın hükümdarı Maha Raja Dewa Sura yakalanıp Malakka'ya getirildi; Sri Vija di Raja Pahang'a yerleştirildi. Siyam'la ilişkiler onun saltanatında kesikti; sultan Tun Talani'yi elçi yollayıp Siyam'ın dostluğunu kazandı ve 'düşmanım dosta döndü' dedi. Majapahit prensesi Radin Galah Chandra Kirana ile evlendi; Hang Tuah ona hizmet etti. Ming kayıtlarında Malakka 1456 ve 1459'da elçi yolladı. Ölümü ve halefi bu kaynaklarda okunmadı; tarihler boş bırakıldı.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Malay Annals, çev. Leyden (1821), s.134-153, 171-173 (archive.org b29336600); Groeneveldt, Notes on the Malay Archipelago and Malacca (1876), s.131-133 (archive.org notes-on-the-malay-archipelago).",
+  "ic_not": "Kronik anlatısı gelenekseldir; tarih ve rakamlar (42 yıl, 27 yaş) metin içi. Tahta çıkış ve ölüm yılı okunmadı, olay bağı kurulamadı (kronolojide madde yok). Majapahit evliliği ve Siyam elçiliği efsanevi ögeler taşır; yalnız kroniğin anlattığı olarak yazıldı. İkinci akademik kaynak (Winstedt, Wake) okunmadı; çift teyit yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-mansur-sah-malaka",
+  "baslik": "Mansur Şah nasıl hatırlandı?",
+  "olay": [],
+  "kisa": "Sejarah Melayu onu 'adaletle ve insanlıkla eşsiz' bir sultan olarak över, ama Hang Tuah'a haksız öfkesini de anlatır.",
+  "metin": "Kroniğin derleyicisi, Hicrî 1021 tarihli (Leyden'in girişindeki kayıt) derlemesinde Mansur Şah'ı 'günümüz rajaları arasında adalet ve insanlıkta eşi olmayan, son derece yakışıklı' diye anar; Siyam ülkesinin hükümdarının da ona 'Mansur' adının anlamını sorup 'Tanrı'nın tebaasına karşı zafer verdiği raja' cevabını aldığını yazar. Aynı kronik onun kusurunu da saklamaz: Hang Tuah'ı saray hizmetçisiyle ilişki iddiasıyla idama mahkûm eder; bendahara Sri Nara di Raja onu saklayıp öldü der, sultan 'sustu'. Kroniğin Majapahit evliliği anlatısı efsane havasındadır. Pahang seferi ve Siyam diplomasisi anlatısı da saray derleyicisinin gözüyle kurulmuştur.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Malay Annals, çev. Leyden (1821), giriş ve s.134-153, 171-173 (archive.org b29336600).",
+  "ic_not": "Tek birincil metin (Wellcome kopyasında OCR yer yer bozuk) okundu; modern tarihyazımı ve kritik değerlendirme (Winstedt, Brown) okunmadı. Kroniğin yazılış tarihi Hicrî 1021 olarak metinde verilir, Gregoryen karşılığı çevrilmedi. Derleyicinin adı okunan sayfada belirsiz olduğundan (Bandahara Tun Mahmud / Sri Narawangsa Tun Mambang anılır) yazılmadı. Akademik ikinci kaynak yok, yayin_adayi false.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kisi-jayavarman-vii",
+  "ad": "VII. Jayavarman (Jayavarman VII)",
+  "devlet": "angkor-kmer",
+  "f": "",
+  "t": "",
+  "gorev": "Kmer (Angkor) kralı",
+  "eser": "Preah Khan (Jayasri) tapınağını Cham prensine karşı kazandığı zaferin savaş alanına yaptırması; Lokeshvara ve öteki tanrıların kutsanması (1191-1193 arası, Saka 1113/1114); taşra tapınaklarına ve hastane/konaklama (dinlenme evi) yapılarına vakıf bağlaması; Hindu-Budist dengesini Budizm lehine çevirmesi ve Jayabuddhamahanatha kültünü kurması.",
+  "olum_sebep": "",
+  "not": "Maxwell'in çevirisiyle Preah Khan steline göre Jayavarman, Dharanindravarman II'nin ve Jayarajacudamani'nin oğludur; baba resmî görevinde Hindu, özel hayatında Budist görünür. Yazıt onu Cham prensini yendiği genç prens olarak anlatır. Saltanatın başlangıç ve bitiş tarihleri okunan kaynakta yoktur.",
+  "kaynak": "OKUNAN: Thomas S. Maxwell, 'The Stele Inscription of Preah Khan, Angkor: Text with Translation and Commentary', Udaya, Journal of Khmer Studies 8 (2007), ayetler 6-31 (soyağacı ve prasasti), 112-121 ve giriş yorumları (yosothor.org açık erişim PDF).",
+  "ic_not": "TARİH BEYANI: Maxwell stelin tarihini Saka 1113 ya da 1114 (= 1191 ya da 1192 AD; 78 eklenerek), kutsama ise 1191-1193 verir; saltanat başlangıç/bitiş yılı verilmez, f ve t BOŞ bırakıldı. Atlas kronolojisinde 1181 taç giyme maddesi var (m-006044, 1181-01-01) ama atlas referans olmadığından okunan kaynakla doğrulanmadı; bu kartta dayanak yapılmadı, olay bağı yalnız ad+gün eşleşmesi içindir. İkinci akademik kaynak (Coedès, Briggs 1951 ödünç kopya) okunmadı; Persée BEFEO erişilmedi. Atlas kayıtlı mı: data/kisiler*.js'te yok (grep 23.12.2026). Saka yılı için 'ek takvim' çevirisi Maxwell'in kendi tablosudur (Batı karşılığı verilmiştir).",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-jayavarman-vii",
+  "baslik": "VII. Jayavarman kimdir?",
+  "olay": [
+   "1181-01-01|VII. Jayavarman Cham istilasından dört yıl sonra taç giydi; Angkor'u surlarla ve hendekle çevirip yeniden kurdu (Angkor Thom)"
+  ],
+  "kisa": "VII. Jayavarman, Cham savaşlarının ardından Angkor tahtına çıkan, Budist yönelimli ve büyük yapı programıyla bilinen Kmer kralıdır.",
+  "metin": "Maxwell'in yorumladığı Preah Khan steline göre Jayavarman, Dharanindravarman II ile Jayarajacudamani'nin oğludur; baba görevinde Hindu, özel hayatında Budist davranmıştır. Yazıt, Jayavarman'ı Cham prensine karşı kazandığı zaferle anar ve Preah Khan tapınağını (Jayasri, 'zafer şanı') bu savaş alanına kurar. Tapınakta Lokeshvara kutsanması 1191-1193 arasına (Saka 1113-1114) tarihlenir. Kral, Hindu-Budist harmanını Budizm lehine çevirme politikasını yürütmüş, kendi adını Buda'yla birleştiren Jayabuddhamahanatha imgelerini yaratmıştır. Hastane yazıtları onu mecazen hekim olarak sunar; taşra tapınaklarına ve konaklama yapılarına vakıf bağlanmıştır. Saltanatın başlangıcı, bitişi ve ölümü okunan kaynakta verilmez.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Maxwell, Udaya 8 (2007), Preah Khan stelinin çevirisi ve yorumu (yosothor.org açık erişim PDF).",
+  "ic_not": "Tek akademik kaynak (Maxwell 2007, Bonn); tahta çıkış/ölüm günü yok, olay bağı kronolojideki ad+günle kurulmuştur (1181-01-01 maddesi atlas kaydıdır, doğrulanmadı). Saka-Gregoryen çevirisi Maxwell'in yönteminden (78 eklemek). Çift teyit yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-jayavarman-vii",
+  "baslik": "VII. Jayavarman nasıl hatırlandı?",
+  "olay": [],
+  "kisa": "Preah Khan yazıtı onu tanrı-hükümdar ve adaletli, Pandava gibi haklı savaşçı olarak sunar; Maxwell bunu resmî tarih yazımı olarak okur.",
+  "metin": "Preah Khan yazıtı Jayavarman'ı Brahma'nın 'üstün bir kral' yaratması ve Indra'ya benzetilmesiyle över; savaşı Mahabharata'daki Kurukshetra'nın yeniden canlandırılması olarak anlatır: Jayavarman haklı Yudhishthira'ya, Cham prensi hileyle taht iddia eden Duryodhana'ya benzetilir. Maxwell, yazıtın bir 'resmî tarih sürümü' kurduğunu, 'Preah Khan'ın kanlı bir savaş alanında kurulduğu' anlatısının da bu çerçevede yer aldığını yazar. Ayrıca baba Dharanindravarman'ın Hindu görevi ile Budist özel hayatı arasındaki ikilik, kralın dinî politikasına 'kişisel gerekçe' sağlamış olabilir diye yorumlanır. Maxwell bu metinlerin saray şiiri olduğunu, soyağacının dikkatle inşa edildiğini belirtir; kralın sonraki hatırlanışı (Zhou Daguan vb.) bu kartta okunmadı.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Maxwell, Udaya 8 (2007), ayet 18-31 yorumları, savaş ayetleri ve Preah Khan'ın zafer bölümü (yosothor.org açık erişim PDF).",
+  "ic_not": "Yalnız Maxwell'in yorumu okundu; modern tarihyazımı (Coedès, Briggs, Jacques) ve sonraki gelenek (Zhou Daguan) okunmadı. Yazıt kralın kendi sarayının metnidir, tarafsız değildir. Çift teyit yok.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-bayinnaung",
+  "ad": "Bayinnaung (Hsinbyushin Bayinnaung)",
+  "devlet": "toungoo",
+  "f": "1551-01-01",
+  "t": "1581-01-01",
+  "gorev": "Toungoo hanedanı kralı (Birmanya)",
+  "eser": "Pegu ve Aşağı Birmanya'yı geri alması; 1555'te Ava'yı alıp Yukarı Birmanya ve Shan devletlerini birleştirmesi; Chiang Mai'ye ve Lan Na'ya egemenliği; 1563-64 ve 1568-69 Ayutthaya kuşatmaları ve Siyam'ı vassal yapması; 1574'te Seylan'dan Buda dişi için elçilik;",
+  "olum_sebep": "",
+  "not": "Harvey'e göre Bayinnaung, Tabinshwehti'nin sütkardeşi ve eniştesiydi; 1551'de kral oldu. Gençliğinden ölümüne dek her büyük seferi bizzat yönetti; Arakan seferi için hazırlık yaparken 1581'de 66 yaşında öldü, geride 97 çocuk bıraktı. Yerine oğlu Nandabayin (1581-99) geçti.",
+  "kaynak": "OKUNAN: G. E. Harvey, History of Burma from the Earliest Times to 10 March 1824 (London: Longmans, 1925), 'Toungoo Dynasty' bölümü, s.162-179 (archive.org historyofburmafr00harv, Princeton kopyası djvu tam metin).",
+  "ic_not": "TARİH BEYANI: Harvey yalnız yıl verir (1551-81); f=1551-01-01, t=1581-01-01 yalnız yıl teyitli, gün teyitsiz. Ölüm yılı ve yaş (66) Harvey'den; doğum yılı hesapla ~1515, kaynak vermez, yazılmadı. Takvim: Harvey'in yılları Gregoryen kabul edilir, çevirisi yapılmadı. Ayutthaya kuşatma yılları (1563-64, 1568-69) Harvey ile Wood arasında 1568/1569 farkı gösteriyor (Wood Ayutthaya'nın 1568'de düştüğünü anar; Harvey 'on ay sürdü, 1568-9' yazar), çelişki değil aralık farkıdır. Atlas kayıtlı mı: data/kisiler*.js'te yok (grep 23.12.2026). Kronolojide 1558-04-02 Chiang Mai maddesi Harvey'de gün olarak okunmadı. İkinci akademik kaynak okunmadı, çift teyit yok.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-bayinnaung",
+  "baslik": "Bayinnaung kimdir?",
+  "olay": [
+   "1558-04-02|Bayinnaung Chiang Mai'yi aldı; Mekuti teslim oldu, Lan Na (Lamphun dahil) Toungoo'ya vasal oldu"
+  ],
+  "kisa": "Bayinnaung, 1551'den 1581'e Birmanya'yı birleştiren ve Siyam'a kadar uzanan imparatorluğu kuran Toungoo kralıdır.",
+  "metin": "Harvey'e göre Bayinnaung, Tabinshwehti'nin sütkardeşiydi; 1551'de kral oldu ve ilk yıllarında Orta Birmanya beyleri ona kapılarını kapattı, kardeşleri ayrıldı. 1555'te Ava'yı aldı, Shan devletlerini ve Yukarı Birmanya'yı birleştirdi; Chiang Mai ve Lan Na boyun eğdi. 1563-64'te Ayutthaya'yı kuşattı, 1568-69'daki on aylık kuşatmayla Siyam'ı vassal yaptı. 1574'te Seylan prensesi ve Buda dişi için elçilik gönderdi; dişin Pegu'ya getirilmesi Harvey'e göre hayatının 'günlerin günü'ydü. Arakan seferi hazırlığındayken 1581'de 66 yaşında öldü; 97 çocuk bıraktı. Yerine oğlu Nandabayin geçti. Harvey onun yaşamını Birmanya'da 'görülmüş en büyük enerji patlaması' diye niteler.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Harvey, History of Burma (1925), s.162-179 (archive.org historyofburmafr00harv).",
+  "ic_not": "Tek akademik kaynak (Harvey 1925); çift teyit yok. Yıllar Harvey'den, günler yok. Kronolojideki 1558-04-02 Chiang Mai maddesine olay bağı yalnız ad+gün eşleşmesiyle verildi; Harvey bu fethin gününü sunmaz. Tahta çıkış ve ölüm için kronolojide aynı gün+ad maddesi bulunamadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-bayinnaung",
+  "baslik": "Bayinnaung nasıl hatırlandı?",
+  "olay": [],
+  "kisa": "Harvey onu Burma'nın bilinen en büyük fatihi sayar, ama savaşların halka maliyetini ve bırakılan 'imkânsız mirası' da yazar.",
+  "metin": "Harvey, Bayinnaung'u Burma'da 'görülmüş en büyük enerji patlaması' sayar; kralın gençlikten ölümüne dek her büyük seferi bizzat yönettiğini, onun yaptığını başaramayan kralların yeteneğini ölçtüğünü yazar. Buda dişi alındığında kralın 'Cennet bana iyi davrandı' dediğini aktarır. Eleştirisi de sert: seferler halkın ödediği bedeldi; Haziran-Eylül'de asker çağırılmasını yasaklayan fermana karşın savaşlar yağmur mevsiminde sürdü, adamlar ekime gelmediği için Pegu 1567'de aç kaldı; 1564'te esir Shan ve Siyamlıların da katıldığı Talaing isyanı Pegu'yu yaktı. Harvey'e göre imparatorluk 'organik' değildi ve yönetim kurumları olmadığından oğlu Nandabayin 'imkânsız bir miras'la kaldı.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Harvey, History of Burma (1925), s.162-179, özellikle ölüm sonrası değerlendirme ve 'Nandabayin' girişi (archive.org historyofburmafr00harv).",
+  "ic_not": "Harvey'in 1925 tarihli sömürge dönemi değerlendirmesi; Burman vakayinameleri (Hmannan) ve modern tarihyazımı (Lieberman, Aung-Thwin) bu kartta okunmadı. Çift teyit yok. Harvey 'Ayutthaya kralının tutsak götürülürken hastalanıp öldüğünü, Bayinnaung'un tedavi edemeyen on hekimi idam ettirdiğini' de anlatır; kart metnine katılmadı.",
+  "yayin_adayi": true
+ }
+]
