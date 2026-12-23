@@ -74,8 +74,8 @@ window.YERLESIMLER_EK27 = [
   //   YOKKEN doğruydu. `kur:` inince aynı kusurun çaresi değişti.
   // Toprak 1671'den önce komşunun (Tarsus/Adana) peteğine düşer —
   // `§2` emilme kuralı, ve burada DOĞRU: Mersin YOKTU.
-  s:[{f:"1918-10-30",t:"1921-10-20",d:"fransa-cumhuriyet",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Ankara İtilâfnâmesi: Fransa ile barış ve güney cephesinin kapanması» (1921-10-20, yer kolu) kaynağı — TDV İslâm Ansiklopedisi: milli-mucadele · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1921-10-20",t:"1923-10-29",d:"tbmm-turkiye",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Ankara İtilâfnâmesi: Fransa ile barış ve güney cephesinin kapanması» (1921-10-20, yer kolu) kaynağı — TDV İslâm Ansiklopedisi: milli-mucadele · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
-  d:[{f:"1671-01-01",t:"1918-10-30"}],
+  s:[{f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye",kaynak:"OSMANLI-VERI-1223: Adana/Tarsus kayıtlarıyla aynı uç (TBMM açılışı)"},{f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
+  d:[{f:"1671-01-01",t:"1920-04-23"}], isg:[{f:"1918-12-17",t:"1922-01-03",d:"fransa-cumhuriyet",kaynak:"OSMANLI-VERI-1223: İ. Bozkurt, «İşgal Yıllarında Mersin (1918-1922)», Atatürk Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 22(1), 2018, s.407-435: 17 Aralık 1918'de Fransızlar Mersin'e çıktı (s.412); Ankara Antlaşması sonrası kurtuluş günü 3 Ocak, bölgede devir teslim 5 Ocak 1922'de bitti (s.431). Fransız dönemi işgaldir, egemenlik değildir (Adana/Tarsus kayıtlarıyla aynı model)"}],
   // 🟢 EMRE'NİN KENDİ KARARI, 2 Eylül 2026 (soru ⑧, paket 0019/H-0008):
   //    "(a) 1671 — Evliya Çelebi. Daha erken, tek kaynaklı."
   // Karar VERİLMİŞTİ ama veriye HİÇ İNMEMİŞTİ — sekiz gün boyunca
