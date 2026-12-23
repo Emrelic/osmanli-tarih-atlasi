@@ -2005,5 +2005,35 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kaynak": "Elif Türkislamoğlu, 'Rıza Pehlevi Döneminde İran'da Modernleşme Hareketi ve Bu Harekette Türk Devriminin İzleri', Atatürk Yolu Dergisi 71 (2022), 320-336; https://dergipark.org.tr/tr/download/article-file/2461099",
   "ic_not": "Okunan sayfalar: s. 321-323 (giriş), 333-335 (değerlendirme ve sonuç) ile 1921, 1925, 1941 ve aşiret/parti bilgisinin geçtiği bölümler. Abrahamian doğrudan okunmadı, yazar aktarımıdır.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nasruddevle",
+  "baslik": "Nasrüddevle (Mervânî) kimdir?",
+  "olay": [
+   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğe kattı",
+   "1061-01-01|Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti"
+  ],
+  "kisa": "Meyyâfârikîn merkezli Mervânî emirliğinin uzun süre hüküm süren emîri (1011-1061).",
+  "metin": "Nasrüddevle Ebû Nasr, Mervânî emîri Mümehhidüddevle'nin kardeşidir. Mümehhidüddevle 401/1011'de veziri Şerve tarafından öldürtülünce, Siirt'te sürgünde bulunan Nasrüddevle harekete geçti; aynı yılın temmuz ayında şehir kapıları ona açıldı ve Meyyâfârikîn'de yönetimi ele aldı. 1013'te Abbâsî halifesi el-Kâdir'in ve Büveyhî hükümdarının elçileri onu Diyarbekir hâkimi olarak tanıdıklarını bildirdi; unvanını halifeden aldı. Tuğrul Bey'in Diyarbekir seferinde 100.000 dinar göndererek barış sağladı. 1061'de 77 yaşında öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Adnan Demircan, 'Müslümanların Fethinden Mervanîlerin Yıkılışına Kadar Meyyâfârikîn', İSTEM 9/17 (2011), 9-22; https://dergipark.org.tr/en/download/article-file/260866",
+  "ic_not": "Okunan sayfalar: s. 17-21. İbnü'l-Ezrak aktarımları Demircan üzerinden; doğrudan okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nasruddevle",
+  "baslik": "Nasrüddevle nasıl hatırlandı?",
+  "olay": [
+   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğe kattı",
+   "1061-01-01|Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti"
+  ],
+  "kisa": "Hayırseverliği, imar işleri ve şehrin refahıyla anılır.",
+  "metin": "Adnan Demircan'a göre Meyyâfârikîn, Nasrüddevle döneminde büyük gelişme gösterdi; âlimlerin, şairlerin ve ediplerin uğrak yeri oldu, tüccarlar her yandan şehre geldi. Hayırsever bir yönetici sayılan emîr bazı vergileri kaldırdı, yoksullara gıda yardımını âdet hâline getirdi. Surları onarttı; hastane, köprü, cami, çarşı ve hamamlar yaptırdı, hastaneye köyler ve mülkler vakfetti. Çevredeki Şiî hanedanlara karşın uzun iktidarında Sünnîlerin sığınağı oldu.",
+  "kesinlik": "tartismali",
+  "kaynak": "Adnan Demircan, 'Müslümanların Fethinden Mervanîlerin Yıkılışına Kadar Meyyâfârikîn', İSTEM 9/17 (2011), 9-22; https://dergipark.org.tr/en/download/article-file/260866",
+  "ic_not": "Okunan sayfalar: s. 17-21. İbnü'l-Ezrak aktarımları Demircan üzerinden; doğrudan okunmadı.",
+  "yayin_adayi": true
  }
 ];
