@@ -1,0 +1,200 @@
+[
+ {
+  "id": "kisi-moktezuma-2",
+  "ad": "II. Moctezuma (Motecuhzoma Xocoyotzin; kaynakta Montezuma II)",
+  "devlet": "aztek-imparatorlugu",
+  "f": "1502-01-01",
+  "t": "1520-06-30",
+  "gorev": "Aztek (Mexica) tlatoanisi, Tenochtitlan hükümdarı",
+  "eser": "1502'de seçildi; ilk yıllarında sürekli savaştı, imparatorluk sınırlarını Körfez kıyılarına ve Nikaragua-Honduras yönüne kadar genişletti; mahkemeleri düzenledi, su yolu ve gazi sığınağı yaptırdı. 8 Kasım 1519'da Cortés'i Tenochtitlan'a aldı; İspanyolların elinde tutsak kaldı; 30 Haziran 1520'de öldü.",
+  "not": "Prescott'a göre son hükümdarın yeğeni ve ondan önceki bir hükümdarın torunuydu; kardeşleri yerine asker ve rahip olarak üstün nitelikleriyle seçildi; tahta çıktığında yirmi üç yaşından biraz küçüktü. Doğum günü okunan bölümde yok.",
+  "kaynak": "OKUNAN: William H. Prescott, History of the Conquest of Mexico (1843; 1850 baskısı, 1. cilt, archive.org conquestmexico01presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap II bölüm VI 'Account of Montezuma', s.259-262; W. H. Prescott, History of the Conquest of Mexico (2. cilt, 1848 baskısı, archive.org historyofconques02presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap III bölüm IX (8 Kasım 1519 girişi, s.69) ve Kitap V bölüm II 'Death of Montezuma', s.342-350.",
+  "ic_not": "TARİH BEYANI: seçim yılı 1502 yalnız yıl (f=YYYY-01-01, gün teyitsiz). Ölüm 30 Haziran 1520: Prescott Clavigero kronolojisini benimser ve 'bir gün önce ölmüş olması için sebepler var' notunu düşer (alt not 96); gün tek kaynakta, çift teyit yok. 1519-11-08 Prescott'ta 'eighth of November, 1519'. Atlasta mevcut kayıt: id moctezuma2 (data/kisiler.js, saltanat 1502-1520); bu kayıt Prescott'tan yazıldı, kayıt birleştirilirken mükerrer çözülmeli. Doğum, ölüm sebebi için okunan bölümde kesin veri yok. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-moktezuma-2",
+  "baslik": "II. Moctezuma kimdir?",
+  "olay": [
+   "1519-11-08|Hernán Cortés, Tenochtitlan'a girdi"
+  ],
+  "kisa": "II. Moctezuma, 1502'den 1520'ye Aztek imparatorluğunu yöneten, 1519'da Cortés'i başkentine kabul eden ve bir yıl sonra İspanyolların elinde ölen tlatoanidir.",
+  "metin": "Prescott'a göre II. Moctezuma 1502'de kardeşleri yerine askerlik ve rahiplik niteliklerinin birleşimi nedeniyle seçildi; tahta çıktığında yirmi üç yaşından biraz küçüktü. İlk yıllarında savaşlarla imparatorluğu Körfez kıyılarına, Nikaragua ve Honduras yönüne kadar genişletti; mahkemeleri düzenledi, başkente yeni su yolu açtı. Sonraları gösterişli bir saray hayatına ve katı törenselliğe yöneldi. Cortés 8 Kasım 1519'da Tenochtitlan'a girdi; Moctezuma onları kehanetlerin bildirdiği varlıklar olarak karşıladı, hazinesini ve gücünü bırakıp onların elinde tutsak kaldı. Prescott'a göre aldığı yaradan sonra tedaviyi ve yemeği reddetti, vaftizi kabul etmedi ve 30 Haziran 1520'de yakınlarının kollarında öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: William H. Prescott, History of the Conquest of Mexico (1843; 1850 baskısı, 1. cilt, archive.org conquestmexico01presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap II bölüm VI, s.259-262; W. H. Prescott, History of the Conquest of Mexico (2. cilt, 1848 baskısı, archive.org historyofconques02presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap III bölüm IX s.69; Kitap V bölüm II, s.342-350.",
+  "ic_not": "Ölüm günü Prescott'un 30 Haziran 1520'si, yazarın kendisi bir gün erken olma ihtimalini belirtir. Okunan kaynak yalnız Prescott; Cortés ve Bernal Díaz'ın doğrudan aktarımları ikincil olarak okundu, ham metinleri okunmadı. Kronolojide 1519-11-08 maddesi var; Moctezuma'nın ölümü için 1520-06 maddesi kronolojide bulunamadı. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-moktezuma-2",
+  "baslik": "II. Moctezuma nasıl hatırlandı?",
+  "olay": [
+   "1519-11-08|Hernán Cortés, Tenochtitlan'a girdi"
+  ],
+  "kisa": "Prescott onun hakkındaki anlatıların birbirine zıt iki portre çizdiğini yazar: İspanyolların ülkeye girerken duyduğu savaşçı hükümdar ile onlara teslim olmuş yumuşak biri.",
+  "metin": "Prescott, Moctezuma'nın portresini gerçek renkleriyle çizmenin zor olduğunu belirtir; çünkü ona dair anlatılar zıttır: İspanyollar ülkeye girerken onu cesur, savaşçı, ikiyüzlü ve halkı tarafından korkulan biri olarak dinlemişti; ama onunla karşılaşınca nazik, dostluğunda sabit biri buldular. Prescott bunu gençlikteki fetih dönemi ile sonraki rahip-entrikacı yıllarının farkıyla ve kehanetlere inancıyla açıklar; Korkaklığını boş batıl inancına bağlar; kaderini 'güçlü bir merhametle' görmeden anlatamayacağını yazar. Bernal Díaz'dan aktarır: ölümünün haberi askerlerce babalarını kaybetmiş gibi üzüntüyle karşılandı. Solís onun son saatlerini 'öfke ve beddua' diye geçiştirir; Prescott bunu ya bağnazlık ya da kendi kahramanını parlatma isteği sayar.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Mexico (2. cilt, 1848 baskısı, archive.org historyofconques02presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap V bölüm II 'Death of Montezuma', s.346-350 (Díaz, Solís, Camargo, Herrera aktarımları Prescott üzerinden).",
+  "ic_not": "Çağdaş anlatılar (Díaz, Cortés, Solís) Prescott'un aktardığı kadarıyla okundu; ham metinleri okunmadı. Moctezuma'nın 'hakaret ve yara' ile ölümünün ayrıntısı ve baptism iddiaları Prescott'ta da çelişkili (alt not 23-24). Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-nezahualcoyotl",
+  "ad": "Nezahualcoyotl (Acolhua/Tezcuco tlatoanisi; kaynakta Nezahualcoyotl)",
+  "devlet": "aztek-imparatorlugu",
+  "f": "",
+  "t": "1470-01-01",
+  "gorev": "Tezcuco (Acolhua) hükümdarı, Aztek Üçlü İttifakı ortağı, şair",
+  "eser": "Babası öldürüldükten sonra yıllarca kaçak yaşadı; Tepanec hükümdarı Maxtla'ya karşı kurulan koalisyonla Tezcuco tahtını geri aldı; Mexica ile Tezcuco ve Tlacopan arasında Üçlü İttifak kurulmasına katıldı; yasalar, mahkemeler ve Tezcuco'da bilim-şiir geleneği geliştirdi; ~1470'de öldü.",
+  "not": "Prescott'a göre Tepanec fethinde (yaklaşık 1418) babası gözlerinin önünde öldürüldü; kendisi o sırada 15 yaşındaydı. Ölüm tarihi tek kaynaklı: Prescott 'yaklaşık 1470' der, Ixtlilxochitl'in 1462 verdiğini ve onun kronolojisini çözemediğini belirtir. Kayıt devleti aztek-imparatorlugu olarak yazıldı; atlasta ayrıca Tezcuco devleti yok.",
+  "kaynak": "OKUNAN: William H. Prescott, History of the Conquest of Mexico (1843; 1850 baskısı, 1. cilt, archive.org conquestmexico01presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap I bölüm VI 'Tezcucans. Their Golden Age. Accomplished Princes', s.137-169 (Üçlü İttifak s.143).",
+  "ic_not": "TARİH BEYANI: tahta çıkış günü ve yılı okunan bölümde yok, f boş. t=1470-01-01 yalnız yıl ('about the year 1470', Prescott); aynı yazı Ixtlilxochitl'in 1462'sini aktarır (çelişki, hakem yok). Hükümdarlık süresi Prescott'a göre 43 yıl (72. yaşta). Atlasta mevcut kayıt bulunamadı (kisiler*.js grep). Devlet id: Tezcuco ayrı devlet değil, Üçlü İttifak maddesi aztek-imparatorlugu altında (kronoloji 1428-01-01). Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nezahualcoyotl",
+  "baslik": "Nezahualcoyotl kimdir?",
+  "olay": [
+   "1428-01-01|Tenochtitlan, Texcoco ve Tlacopan Üçlü İttifak'ı kurdu"
+  ],
+  "kisa": "Nezahualcoyotl, Tepanec işgalinde babası öldürüldükten sonra tahtını geri alan ve Tenochtitlan-Tlacopan ile Üçlü İttifak'ı kuran Tezcuco hükümdarı ve şairidir.",
+  "metin": "Prescott'a göre Tezcuco (Acolhua) hükümdarının oğlu olan Nezahualcoyotl, yaklaşık 1418'de Tepanecler şehri alıp babasını öldürdüğünde on beş yaşındaydı ve bir ağacın dalları arasında saklanarak kurtuldu. Yıllarca kaçak yaşadıktan sonra Tepanec hükümdarı Maxtla'nın baskısından bunalan komşu devletlerle koalisyon kurdu, Maxtla'yı yendi ve Tezcuco'ya hak sahibi olarak döndü. Ardından Mexica ile birleşip Azcapotzalco'yu yıktı; Tezcuco, Mexica ve Tlacopan arasında Üçlü İttifak oluştu. Genel af ilan etti, yasaları sertleştirdi, mahkemeleri ve bilim ile şiiri destekledi. Yaklaşık 1470'de, küçük oğlunu varis bırakarak öldü; Prescott ölüm yaşını 72, saltanatını 43 yıl verir.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: William H. Prescott, History of the Conquest of Mexico (1843; 1850 baskısı, 1. cilt, archive.org conquestmexico01presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap I bölüm VI, s.137-169.",
+  "ic_not": "Yıllar Prescott'ta yaklaşık; Ixtlilxochitl 1418'de 15 yaşında verip 1462'de 71 yaşında ölüm verir, Prescott bu tutarsızlığı not eder. Üçlü İttifak yılı (1428) atlasın kendi kronoloji maddesidir, Prescott'ta yıl verilmez. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-nezahualcoyotl",
+  "baslik": "Nezahualcoyotl nasıl hatırlandı?",
+  "olay": [
+   "1428-01-01|Tenochtitlan, Texcoco ve Tlacopan Üçlü İttifak'ı kurdu"
+  ],
+  "kisa": "Prescott onu 'Kızılderili tahtında oturanların en büyüğü, bir leke silinebilseydi belki en iyisi' diye över; asıl kaynağı Tezcuco tarihçisi Ixtlilxochitl'dir.",
+  "metin": "Prescott, Nezahualcoyotl'u 'Kızılderili tahtında oturanların en büyük hükümdarı, bir kara leke silinebilse belki en iyisi' diye niteler. Karakter çizimini, kendi soyundan gelen Tezcuco tarihçisi Ixtlilxochitl'in 'bilge, yürekli, cömert; öteki bütün Yeni Dünya hükümdar ve komutanlarını aşan' tasvirine dayandırır; Ixtlilxochitl'in de 'az kusurlu, başkalarının kusurunu sert cezalandıran biri' dediğini aktarır. Prescott onun şiirlerinden ve 'bilinmeyen Tanrı'ya inancından da söz eder; Ancak ittifakın şartları konusunda Mexica ve Tezcuco yazarlarının kendi devletlerini üstün gösterdiğini ve Ixtlilxochitl'in kronolojisini çözemediğini de not eder.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: William H. Prescott, History of the Conquest of Mexico (1843; 1850 baskısı, 1. cilt, archive.org conquestmexico01presuoft, Toronto Üniv. Kütüphanesi taraması), Kitap I bölüm VI, s.167-169 ve alt notlar (Ixtlilxochitl Hist. Chich. aktarımı Prescott üzerinden).",
+  "ic_not": "Yargı Prescott'a (1843) ve onun Tezcuco kaynaklarına dayanır; Mexica kaynaklarının görüşü okunmadı (Üçlü İttifak'ta kimin üstün olduğu konusunda Prescott da kaynakların anlaşamadığını yazar, s.143). Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-huayna-capac",
+  "ad": "Huayna Capac (Inka imparatoru; kaynakta Huayna Capac)",
+  "devlet": "inka-imparatorlugu",
+  "f": "",
+  "t": "1525-01-01",
+  "gorev": "Inka (Sapa Inka) imparatoru",
+  "eser": "Quito (Kitu) devletini Inka egemenliğine kattı; yollar ve haberleşme düzenini tamamladı, Quechua dilini yaydı; son yıllarını Quito'da geçirdi; ölüm döşeğinde imparatorluğu Huascar ile Atahualpa arasında böldü.",
+  "not": "Prescott'a göre babası Tupac Inca Yupanqui'nin ardılıydı; Quito'daki yeni başkenti süsledi. Ölüm yılı kaynaklarda çelişkilidir (1525, 1527, 1529).",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Peru (1847; Cornell Üniv. Kütüphanesi taraması, archive.org cu31924006199818), Kitap III bölüm II 'Reign of Huayna Capac', s.201-207.",
+  "ic_not": "TARİH BEYANI: tahta çıkış okunan bölümde yok, f boş. t=1525-01-01 yalnız yıl; Prescott 'close of 1525, muhtemelen' der ve Balboa ile Velasco'nun 1525'ini Robertson'ın 1529/1527'siyle karşılaştırır (alt not s.206); çelişki, hakem yok; Huayna Capac'ın ölümü Prescott'tan sonra yaygın olarak 1527-1528 verilir ama bu okunmadığı için yazılmadı. Atlasta mevcut kayıt bulunamadı. Doğum, ölüm sebebi boş. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-huayna-capac",
+  "baslik": "Huayna Capac kimdir?",
+  "olay": [],
+  "kisa": "Huayna Capac, Quito'yu Inka devletine katan, imparatorluğu en geniş sınırlarına ulaştıran ve ölürken onu iki oğlu arasında bölen son büyük Inka imparatorudur.",
+  "metin": "Prescott'a göre Huayna Capac, babası Tupac Inca Yupanqui'nin ardılıydı; askerî cesarette ile yönetim yeteneğinde babasına eş değerdi. Onun döneminde Quito devleti Inka egemenliği altına girdi; kalan yıllarını uzak kabileleri bastırmakla ve Peru yönetim düzenini yerleştirmekle geçirdi: Quito ile başkenti bağlayan yolları tamamladı, posta sistemini mükemmelleştirdi, Quechua'yı imparatorluk geneline yaydı, tarımı destekledi. Ölüm döşeğinde Quito krallığını sevgili oğlu Atahualpa'ya, geri kalanı yasal varis Huascar'a bıraktı; Prescott bunu 'ömrünün en akıl dışı işi' sayar. Ölümü yaklaşık 1525'in sonunda, cenazesinde binlerce cariyesi ve hizmetkârı kendini feda etti denir.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Peru (1847; Cornell Üniv. Kütüphanesi taraması, archive.org cu31924006199818), Kitap III bölüm II s.201-207.",
+  "ic_not": "Ölüm yılı 1525 Prescott'ta ihtiyatla verilir (1527 ve 1529 başka yazarlardan aktarılır); bu yüzden 'kesin' yalnız hayat çizgisi içindir, yıl çelişkilidir. Atlasta kronoloji maddesi yok (olay boş). Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-huayna-capac",
+  "baslik": "Huayna Capac nasıl hatırlandı?",
+  "olay": [],
+  "kisa": "Prescott onu hem 'yiğit ve cömert', hem de ölümünde imparatorluğu bölerek 'ömrünün en akıl dışı işini' yapan hükümdar olarak anar; beyazların gelişine dair kehanet anlatılarına ise kuşkuyla bakar.",
+  "metin": "Prescott'a göre Huayna Capac'ın ölümünün haberi ülkede acı ve şaşkınlıkla karşılandı; çünkü isyancıya ve direnen düşmana acımasızdı ama yiğit, cömert ve devletin her bölgesini eşit gören bir hükümdardı. Quito halkı ona kentini süslediği için, Cuzco halkı kendi topraklarına şan kazandırdığı için hayrandı. Aynı bölümde Prescott, imparatorluğun bölünmesini yöneticinin hatası sayar: 'ölürken ahenk öğütledi ama bu bölünmeyle kaçınılmaz çekişmenin tohumunu ekti.' Garcilaso'nun anlattığı kehanet ve belirtilerin (kuyruklu yıldız, deprem, kartal) ve onun 'beyaz sakallı yabancıların geleceğini' bildirdiği iddiasının ise tek bir yerli kaynağa dayandığını ve çağdaş tanıklıktan yoksun olduğunu yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Peru (1847; Cornell Üniv. Kütüphanesi taraması, archive.org cu31924006199818), Kitap III bölüm II s.201-207 (Garcilaso, Sarmiento, Oviedo aktarımları Prescott üzerinden).",
+  "ic_not": "Garcilaso ve Sarmiento Prescott'un aktardığı kadarıyla okundu, ham metinleri okunmadı. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-atahualpa",
+  "ad": "Atahualpa (Atahuallpa; kaynakta Atahuallpa)",
+  "devlet": "inka-imparatorlugu",
+  "f": "1525-01-01",
+  "t": "1533-08-29",
+  "gorev": "Quito hükümdarı, iç savaşın ardından Inka imparatoru",
+  "eser": "Babasının vasiyetiyle Quito krallığını aldı; kardeşi Huascar'la yaklaşık beş yıl barış içinde yaşadıktan sonra iç savaşa girdi ve onu yendi; 16 Kasım 1532'de Cajamarca'da Pizarro'ya tutsak düştü; fidye ödedi ama yargılanıp 29 Ağustos 1533'te boğularak idam edildi.",
+  "not": "Prescott'a göre Quito'da doğdu; annesi son Scyri (Quito hükümdarı)'nın kızıydı. Çok yakışıklı, kasları gelişmiş, havası emredici; babasının en sevgili oğlu. İdam gününde Valverde'nin etkisiyle vaftiz oldu (Juan adını aldı).",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Peru (1847; Cornell Üniv. Kütüphanesi taraması, archive.org cu31924006199818), Kitap III bölüm II s.205-212; Kitap III bölüm V (Cajamarca, 16 Kasım 1532) s.246-247; Kitap III bölüm VII (yargılama ve idam) s.293-296.",
+  "ic_not": "ÇELİŞKİ: idam günü Prescott'ta 29 Ağustos 1533 (aziz Vaftizci Yahya günü olduğu belirtilir); atlas kronolojisinde (m-010920) 1533-07-26 (Hemming, 1970). Kaynaklar arası çelişki; üçüncü kaynak okunmadı, hakem kararı yok; çelişki deftere gitmeli. f=1525-01-01 yalnız yıl: Prescott Quito'yu babanın ölümünden (yaklaşık 1525 sonu) beri onun saydığı için. 16 Kasım 1532 Prescott'ta 'Saturday, the 16th of November, 1532' (atlas m-010908 ile uyumlu). Atlasta mevcut kayıt: id atahualpa (data/kisiler.js, t:1533). Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-atahualpa",
+  "baslik": "Atahualpa kimdir?",
+  "olay": [
+   "1532-11-16|Atahualpa'nın Cajamarca'da esir alınması",
+   "1533-07-26|Atahualpa Cajamarca'da idam edildi"
+  ],
+  "kisa": "Atahualpa, babası Huayna Capac'ın ölümünden sonra Quito'yu yöneten, kardeşi Huascar'ı yenip Inka tahtını ele geçiren, 1532'de Cajamarca'da Pizarro'ya tutsak düşen ve 1533'te idam edilen Inka hükümdarıdır.",
+  "metin": "Prescott'a göre Atahualpa, Huayna Capac'ın sevgili oğluydu; babası ölürken Quito krallığını ona, geri kalanı yasal varis Huascar'a bıraktı. İki kardeş yaklaşık beş yıl çatışmadı; sonra Atahualpa'nın genişleme siyaseti ve Huascar'ın bağlılık talebi savaşa yol açtı. Prescott savaşın seyrini kaynakların uyuşmazlığı nedeniyle belirsiz sayar ve Garcilaso'nun anlattığı toplu kıyımları Inka kanından 600 kişinin onlarca yıl sonra sağ olması gibi gerekçelerle şüpheli bulur. 16 Kasım 1532'de Cajamarca'da Pizarro'nun pususuna düşüp tutsak edildi; fidye ödedi ama serbest bırakılmadı. Yargılanıp idam hükmü verildi; vaftiz kabul edince yakılmak yerine boğuldu. Prescott idam tarihini 29 Ağustos 1533 verir.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Peru (1847; Cornell Üniv. Kütüphanesi taraması, archive.org cu31924006199818), Kitap III bölüm II s.205-212; bölüm V s.246-247; bölüm VII s.293-296.",
+  "ic_not": "Prescott'a göre idam 29 Ağustos 1533; atlas kronolojisi 26 Temmuz 1533 (Hemming). Hakem kararı yok. Garcilaso'nun anlatımı Prescott'ta okundu, ham metin okunmadı. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-atahualpa",
+  "baslik": "Atahualpa nasıl hatırlandı?",
+  "olay": [
+   "1533-07-26|Atahualpa Cajamarca'da idam edildi"
+  ],
+  "kisa": "Pizarro'nun sekreteri Xerez onu 'dünyanın gördüğü en büyük kasap' diye anarken, Prescott bunu düşmanın kalemine yorar ve onu cesur ve yüce gönüllü bir savaşçı olarak çizer.",
+  "metin": "Prescott'a göre Atahualpa yakışıklı, güçlü ve emredici görünümlüydü; İspanyol karargâhındaki duruşu nazikti. Savaşlarında acımasız ve intikamcı olmakla suçlanır; Prescott bunun doğru olabileceğini ama düşmanın kaleminin gölgeleri abartmış olabileceğini yazar. Pizarro'nun sekreteri Xerez'in 'bu dünyanın gördüğü en büyük kasap' dediğini, Sancho'nun ise onun 'günahlarına pişman ve gerçek imanla ölerek' cennete alındığını umduğunu aktarır. Prescott, Vattel'in bu yargılamayı 'milletler hukukuna açık bir hakaret' saydığını aktarır; onun idamını 'adi bir suçlu ölümüyle son Inka'nın ölmesi' diye anlatır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: W. H. Prescott, History of the Conquest of Peru (1847; Cornell Üniv. Kütüphanesi taraması, archive.org cu31924006199818), Kitap III bölüm VII s.293-296 ve alt notlar (Xerez, Sancho, Pedro Pizarro aktarımları Prescott üzerinden).",
+  "ic_not": "Xerez ve Sancho yalnız Prescott'un alıntısıyla okundu. Prescott 1843/1847 tarihli klasik monografidir (eski kaynak); kaynak olarak tek, çift teyit yok; modern kronolojiyle karşılaştırılmadı. ",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-kinich-janaab-pakal",
+  "ad": "K'inich Janaab Pakal I (Pakal Büyük, Palenque)",
+  "devlet": "palenque-baak",
+  "f": "0615-07-27",
+  "t": "0683-08-29",
+  "gorev": "Palenque (Baakal) K'uhul Ajaw, 'Kutsal Kemik Efendisi'",
+  "eser": "Palenque'nin en büyük kralı: Sarayı tamamlattı, Yazıtlar Tapınağı'nı kendi mezar piramidi olarak başlattı; 633'te yaklaşık 29 yaşındayken ilk katun sonu kutlamalarını yaptı; 683'te öldü; oğlu K'inich Kan Bahlam II tapınağı bitirdi.",
+  "not": "Guenter'e göre 603'te doğdu (8 Ajaw 13 Pop); 12 yaşında 5 Lamat 1 Mol'de taç giydi; annesi Lady Sak K'uk' uzun süre naiplik yaptı (bazı yazıtlarda Muwaan Mat olarak da anıldığı düşünülür). 68 yıl hüküm sürüp 80'inde öldü; eşi Lady Tz'akbu Ajaw 672'de ölmüştü.",
+  "kaynak": "OKUNAN: Stanley Guenter, 'The Tomb of K'inich Janaab Pakal: The Temple of the Inscriptions at Palenque', Mesoweb Articles (2002'de sunuldu, 2005'te kabul; mesoweb.com/articles/guenter/TI.pdf), Giriş s.1; West Tablet çevirileri (doğum ve taç giyme) PDF s.41, ölüm 'Passage 12a-b' PDF s.54; East Tablet katun sonu s.24 (PDF sayfa numaraları).",
+  "ic_not": "TARİH BEYANI: Kaynak gün vermez; yalnız Uzun Sayım ve Takvim Turu verir (doğum 9.8.9.13.0 8 Ajaw 13 Pop; taç giyme 9.9.2.4.8 5 Lamat 1 Mol; ölüm 6 Etz'nab 11 Yax, 'August 683'). Gregoryen karşılıklar GMT 584283 korelasyonuyla bu betikle hesaplandı: doğum 0603-03-24, taç giyme 0615-07-27, ölüm 0683-08-29 (kaynağın 688-05-18 'Gregorian GMT' örneği aynı yöntemle yeniden üretildi; kaynak dipnotundaki '585283' yazım hatasıdır, 584283 olmalıdır; Jülyen karşılığı 3 gün farklıdır). Gün tek kaynak + hesap, çift teyit yok. Kaynaktaki ' 8 kin 3 uinal 12 tun' ifadesi 4388 gün verir ama LC çıkarmasıyla 4508 gün (12 tun 9 uinal 8 kin) bulunur; kaynak metni burada çelişir (metindeki '3' yazım/okuma hatası olabilir, hakem yok). Atlasta mevcut kayıt bulunamadı; kronolojide Pakal maddesi yok. Doğum/ölüm sebebi boş.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-kinich-janaab-pakal",
+  "baslik": "K'inich Janaab Pakal kimdir?",
+  "olay": [],
+  "kisa": "K'inich Janaab Pakal, 615'ten 683'e Palenque'yi yöneten, kendi ve ardıllarının yazıtlarında 'en büyük kral' sayılan ve mezarı Yazıtlar Tapınağı'nın altında bulunan Maya kralıdır.",
+  "metin": "Guenter'e göre 603'te doğan K'inich Janaab Pakal, 'Palenque'nin en büyük kralı'dır: bu hem modern araştırmacıların hem de Palenque Mayalarının kendilerinin sonucuydu. Dzibanche/Calakmul kralı U K'ay Kan'ın (Scroll Serpent) saldırısı ve soyun erkek çizgisinin kopmasından sonra, annesi Lady Sak K'uk' aracılığıyla 12 yaşında tahta çıktı; annesi yıllarca naiplik yaptı. 633'te ilk katun sonunu kutladı; sarayı ve Yazıtlar Tapınağı'nı yaptırdı. Eşi Lady Tz'akbu Ajaw 672'de öldü. Pakal 683 Ağustos'unda öldü; mezar piramidinin inşası yaklaşık yarıda kalmıştı. Oğlu K'inich Kan Bahlam II tapınağı bitirdi; Pakal ölümde Palenque'nin koruyucu tanrılarından biri olarak yeniden doğmuş gösterilir.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Stanley Guenter, 'The Tomb of K'inich Janaab Pakal: The Temple of the Inscriptions at Palenque', Mesoweb Articles (2002'de sunuldu, 2005'te kabul; mesoweb.com/articles/guenter/TI.pdf), PDF s.1 (giriş), s.4-5 (inşa kronolojisi, ölüm), s.18-19 (Palenque'ye saldırı, Muwaan Mat), s.24, s.41, s.54.",
+  "ic_not": "Gün Gregoryen: Guenter 'Gregorian, GMT' diyor (Jülyen değil), gün hesapla bulundu, ic_not üstünde kayıtta. Muwaan Mat=Lady Sak K'uk' kimliği tartışmalıdır (Guenter 'en iyi tahmin' der). Tek akademik kaynak (Guenter, Mesoweb), çift teyit yok; kaynak 2002'de sunulmuş, 2005'te kabul edilmiş.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-kinich-janaab-pakal",
+  "baslik": "K'inich Janaab Pakal nasıl hatırlandı?",
+  "olay": [],
+  "kisa": "Guenter, onu hem modern araştırmacıların hem Palenque Mayalarının 'en büyük kral' saydığını, ardıllarının onu sürekli andığını ve ikisinin adını aldığını yazar.",
+  "metin": "Guenter, Pakal'ı 'Palenque'nin en büyük kralı' sayar ve bunu hem modern araştırmacıların hem de Palenque Mayalarının kendilerinin vardığı sonuç olarak sunar: ardıllarının hepsi kendi yazıtlarında ona bolca atıfta bulundu, ikisi onun adını aldı. Yazıtlar Tapınağı'nın üç tabletinin odağı yalnızca Pakal'dır. West Tablet'teki '81 yıl' mesafe sayısı aslında doğumdan ölüme ölçülür, taç giymeden değil; Guenter bunu hata sayar ama Pakal'ın doğuştan hükümdar olduğunu imâ etmek için kasıtlı olabileceğini ekler. Oğlu K'inich Kan Bahlam II ise bazı kralları resmî listeden çıkarmıştır; Guenter bunu 'tarihin yeniden yazılması' diye anar ve tapınaktaki eski bölümlerin Pakal ve yazıcılarınca tasarlandığını bundan çıkarır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Stanley Guenter, 'The Tomb of K'inich Janaab Pakal: The Temple of the Inscriptions at Palenque', Mesoweb Articles (2002'de sunuldu, 2005'te kabul; mesoweb.com/articles/guenter/TI.pdf), PDF s.1 (giriş), s.3 ('historical revisionism', Kan Bahlam II), s.5, s.54 ('Passage 12b').",
+  "ic_not": "Yargı Guenter'in (SMU, Mesoweb) yorumudur; karşıt görüş ya da Maya olmayan kaynaklar bu partide okunmadı. 'Doğuştan hükümdar' yorumunu Guenter 'olabilir' diye sunar, kesin değildir.",
+  "yayin_adayi": true
+ }
+]
