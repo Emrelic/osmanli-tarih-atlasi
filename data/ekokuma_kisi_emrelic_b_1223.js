@@ -85,7 +85,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "metin": "II. Hüsrev 590'da, babası IV. Hürmüz'e karşı iki ayaklanmanın (general Behrâm Çûbîn ve Hüsrev'in dayıları) ortasında tahta çıktı. Behrâm'a yenilip Bizans'a sığındı; İmparator Maurikios'un verdiği orduyla tahtını geri aldı. Sonra dayılarını öldürttü. Maurikios 602'de Phokas tarafından devrilip öldürülünce Bizans'a savaş açtı; Amida, Edessa ve Theodosiopolis gibi şehirleri aldı ve Roma İmparatorluğu'nu neredeyse fethedecek noktaya geldi. İmparator Herakleios karşı saldırıya geçti; 628'de soylular oğlu Şîrûye'yi hapisten çıkarıp şah ilan etti ve Hüsrev öldürüldü. Şîrûye de birkaç ay sonra suikasta uğradı. Uzun savaş iki devleti de tüketti.",
   "kesinlik": "kesin",
   "kaynak": "Keenan Baca-Winters, From Rome to Iran: Identity and Xusrō II (doktora tezi, UC Irvine, 2015), giriş; https://escholarship.org/uc/item/1rp8c11b",
-  "ic_not": "Tezin özet ve giriş bölümü okundu, tamamı okunmadı. Tahtın geri alınış yılı okunan bölümde geçmediği için yazılmadı. Iranica maddesi okunmadı (403).",
+  "ic_not": "Okunan bölüm: özet ve giriş (PDF s. 9-19). Tahtın geri alınış yılı okunan bölümde geçmediği için yazılmadı. Tezin tamamı okunmadı. Iranica maddesi okunmadı (403).",
   "yayin_adayi": true
  },
  {
@@ -96,8 +96,8 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kisa": "Bizans yazarları için Tanrı düşmanı; Arap kaynaklarında kusurlarıyla, Fars kaynaklarında erdemleriyle anılır.",
   "metin": "II. Hüsrev'in hatırası yazanın yerine göre değişir. Savaşı yaşayan Bizans yazarları yalnız olumsuz yanlarını öne çıkardı, onu 'Tanrı düşmanı' saydı; Keenan Baca-Winters'a göre bu tasvirlerin temelinde korku vardı. Ermeni tarihçi Sebeos'a atfedilen eser onu kibirli ve dine küfreden bir hükümdar olarak çizer (Bizans için de olumlu söz etmez). İmparatorluğundaki Hristiyanlar, başpatriklerini seçmelerine izin vermediği için onu kötü gösterir; yazar aynı kaynaklarda Hristiyanları gözettiğine dair izler de bulur. İslâm döneminde Arap yazarlar kusurlarını, Fars yazarlar iyi niteliklerini vurguladı; iki taraf İran'ın fethinden sonra meşruiyet yarışındaydı. Baca-Winters onu büyük hayaller kurmaya cüret eden, güçlü iradeli bir adam olarak yorumlar.",
   "kesinlik": "tartismali",
-  "kaynak": "Keenan Baca-Winters, From Rome to Iran: Identity and Xusrō II (doktora tezi, UC Irvine, 2015), özet; https://escholarship.org/uc/item/1rp8c11b",
-  "ic_not": "Birincil metinler (Sebeos, Taberî, Firdevsî, Bizans kronikleri) doğrudan okunmadı; tez yazarının değerlendirmesidir. 'Patrik seçimi' ifadesi özetteki 'ruler' sözcüğünün kilise başı olarak yorumudur.",
+  "kaynak": "Keenan Baca-Winters, From Rome to Iran: Identity and Xusrō II (doktora tezi, UC Irvine, 2015), özet, giriş, 1. ve 3. bölümden parçalar; https://escholarship.org/uc/item/1rp8c11b",
+  "ic_not": "Okunan bölüm: özet (PDF s. 9-10), giriş (PDF s. 11-19), Bizans yazarlarının tasviri (PDF s. 45), patrik seçimi ve İranlı Hristiyanların tasviri (PDF s. 153-155). Birincil metinler (Sebeos, Taberî, Firdevsî, Bizans kronikleri) doğrudan okunmadı; tez yazarının değerlendirmesidir. Arap ve Fars yazarlarına dair cümle özete dayanır. Metin eScholarship PDF'inin tam kopyasından okundu; bağımsız denetimde adres bot denetimine takılmış, dolanılmamıştır.",
   "yayin_adayi": true
  },
  {
@@ -878,11 +878,11 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0749-11-28|Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu",
    "0754-06-09|Ebü'l-Abbas es-Seffâh öldü; kardeşi Mansûr halife oldu"
   ],
-  "kisa": "Kûfe'de biat alarak Abbâsî hilâfetini başlatan ilk halife.",
-  "metin": "Ebü'l-Abbas Abdullah es-Seffâh, Emevî Devleti'nin yıkılmasıyla başa geçen ilk Abbâsî halifesidir. Kûfe'de biat aldı ve kısa bir süre (132-136/750-754) hüküm sürdü. Tahta çıkış hutbesinde kendisini Emevî hanedanının yıkıcısı anlamıyla es-Seffâh, yani kan döken diye andı. 754'te Enbâr'da öldü. Temel kaynakların çoğu ölüm sebebi olarak çiçek hastalığını gösterir; humma ve zatülcenp rivayetleri de vardır, Murat Akkuş zatülcenbi reddeder. Yerine kardeşi Ebû Ca'fer el-Mansûr geçti.",
+  "kisa": "Kûfe Camii'ndeki tahta çıkış hutbesiyle anılan ilk Abbâsî halifesi.",
+  "metin": "Ebü'l-Abbas Abdullah es-Seffâh, Emevî Devleti'nin yıkılmasıyla başa geçen ilk Abbâsî halifesidir. Kısa bir süre (132-136/750-754) hüküm sürdü. Kûfe Camii'nde söylediği tahta çıkış hutbesinde, Emevî hanedanının yıkıcısı diye kendi kendine verdiği es-Seffâh, yani kan dökücü lakabıyla yaşadı. 754'te Enbâr'da öldü. Temel kaynakların çoğu ölüm sebebi olarak çiçek hastalığını gösterir; humma ve zatülcenp rivayetleri de vardır, Murat Akkuş zatülcenbi reddeder. Yerine kardeşi Ebû Ca'fer el-Mansûr geçti.",
   "kesinlik": "kesin",
   "kaynak": "Murat Akkuş, 'Abbâsî Halîfelerinin Ölüm Sebepleri', İstem 11/21 (2013), 195-227",
-  "ic_not": "Halife sırası ve Seffâh'ın ölümü bölümleri okundu. Atlas maddesinin biat tarihi (749) ile kaynağın 132/750 yıl aralığı hicrî 132 başlangıcından ayrışır; ÇELİŞKİ-DEFTERİ adayı değil, hicrî yıl sınırı.",
+  "ic_not": "Okunan sayfalar: s. 196 (giriş), s. 204-205 (Seffâh'ın ölümü). Atlas maddesindeki biat yılı metne yazılmadı; kaynak 132/750 verir. URL karttaki künyede yok; metin DergiPark PDF'inden okundu.",
   "yayin_adayi": true
  },
  {
@@ -893,11 +893,11 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0749-11-28|Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu",
    "0754-06-09|Ebü'l-Abbas es-Seffâh öldü; kardeşi Mansûr halife oldu"
   ],
-  "kisa": "Halifenin kendine verdiği lakap ve gölgede kalan kurucu rolü.",
-  "metin": "Ebü'l-Abbas, hatırada en çok kendi hutbesinde seçtiği lakapla yaşar: es-Seffâh, kan döken. Murat Akkuş bu lakabı halifenin Emevî hanedanının yıkıcısı olarak kendini sunmasıyla açıklar. Aynı yazar, kısa saltanatı yüzünden Abbâsî hanedanının asıl kurucusunun o değil, ardından tahta çıkan kardeşi Mansûr olduğunu belirtir. Böylece Seffâh, devleti ilan eden ama kalıcı düzeni kurması ardılına kalan halife olarak anılır. Ölümü üzerine rivayetler de tek değildir: çiçek ağır basar, humma ve zatülcenp de anılır.",
+  "kisa": "Halifenin kendine verdiği lakap ve hanedanın gerçek kurucusu sayılan kardeşi.",
+  "metin": "Ebü'l-Abbas, Kûfe Camii'nde söylediği tahta çıkış hutbesinde Emevî hanedanının yıkıcısı diye kendi kendine es-Seffâh, yani kan dökücü lakabını verdi; Murat Akkuş'a göre bu lakapla yaşadı. Aynı yazar, bu hanedanın gerçek kurucusunun 754'te Seffâh'ın ardından tahta çıkan kardeşi Ebû Ca'fer el-Mansûr olduğunu yazar; Mansûr, ağabeyinin zamanında da onun güçlü bir destekçisiydi. Seffâh'ın ölüm sebebi üzerine rivayetler de tek değildir: kaynakların çoğu çiçek hastalığını gösterir, humma ve zatülcenp de anılır.",
   "kesinlik": "tartismali",
   "kaynak": "Murat Akkuş, 'Abbâsî Halîfelerinin Ölüm Sebepleri', İstem 11/21 (2013), 195-227",
-  "ic_not": "Lakabın başka (cömert) yorumları bu kaynakta işlenmediği için metne alınmadı.",
+  "ic_not": "Okunan sayfalar: s. 196 (giriş), s. 204-205 (ölüm sebebi). Lakabın başka yorumları bu bölümlerde yok, metne alınmadı.",
   "yayin_adayi": true
  },
  {
@@ -939,11 +939,11 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
    "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
   ],
-  "kisa": "Fars'tan Irak'a uzanan hâkimiyet kuran, hastane ve kütüphaneleriyle anılan Büveyhî emîri.",
-  "metin": "Adudüddevle, Büveyhî hanedanının öne çıkan hükümdarıdır. 949'da amcası İmâdüddevle'nin ölümüyle Fars'ın başına geçti; 977'de Bağdat'ta Bahtiyâr'ı bertaraf ederek Irak'a da hâkim oldu. Kendi topraklarındaki Şîraz, Rey ve İsfahan gibi şehirlerin siyasî, toplumsal ve kültürel hayatını geliştirmeye çalıştı, kara ve su ticaret yollarına önem verdi. Bağdat'ta kendi adıyla anılan büyük hastaneyi, Şîraz'da bir kütüphane kurdurdu. 983'te Bağdat'ta öldü; Büveyhî birliği sonrasında çözülmeye başladı.",
+  "kisa": "Bağdat'taki hastanesi ve Şîraz'daki kütüphanesiyle anılan Büveyhî emîri.",
+  "metin": "Adudüddevle, İran'ın güneyi ve batısı ile Irak'ın bazı kesimlerinde siyasî hâkimiyet kuran Büveyhî hanedanının emîrlerindendir. Kendi topraklarındaki Şîraz, Rey ve İsfahan gibi şehirlerin siyasî, toplumsal ve kültürel hayatını iyileştirmeye çalıştı. Büveyhîler'in kara ve su ticaret yollarına verdiği önem birçok şehre refah getirdi. Adudüddevle, Bağdat'ta sonradan kendi adıyla anılan büyük hastaneyi, Şîraz'da da bir kütüphane kurdu. Hastane tamamlanınca farklı yerlerden yaklaşık yirmi dört doktoru oraya davet etti ve gerekli ilaçların teminini sağladı.",
   "kesinlik": "kesin",
   "kaynak": "Muhammed Uç (çev.), 'Büveyhîler Dönemi İlim ve Tıp Merkezlerinin Gelişiminde Vakıfların Rolü ve Âkıbetleri', AKİF 51/2 (2021), 212-228, doi:10.51121/akif.2021.9",
-  "ic_not": "Makale bir çeviridir (özgün yazar adı okunan bölümde seçilemedi). Özet, giriş, kütüphane/hastane ve sonuç bölümleri okundu. Fars, Irak ve ölüm günleri atlas maddelerindendir.",
+  "ic_not": "Okunan sayfalar: s. 213 (giriş), s. 218 (Şîraz kütüphanesi), s. 221-222 (hastaneler). Makale bir çeviridir (özgün yazar adı okunan bölümde seçilemedi). Atlas maddelerindeki Fars, Irak ve ölüm günleri kaynakta bulunmadığı için metinden çıkarıldı. Metin DergiPark PDF'inden okundu (DOI: 10.51121/akif.2021.9).",
   "yayin_adayi": true
  },
  {
@@ -955,11 +955,11 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
    "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
   ],
-  "kisa": "Hastanesi ve kütüphanesi sonraki yüzyıllarda da örnek gösterildi.",
-  "metin": "Adudüddevle'nin adı, askerî fetihler kadar kurduğu kurumlarla da yaşadı. Büveyhî döneminde ilmî ve tıbbî vakıflar onun zamanında doruğa ulaştı. Bağdat'taki Adudî Hastanesi, kendi döneminde kurulan en büyük ve en önemli hastaneydi; iktidarı sona erdikten sonra Bağdat'ta birçok hastane yapıldıysa da makaleye göre hiçbiri donanım ve hizmet bakımından ona yetişemedi. Şîraz'daki kütüphanesi ayrı bölümlere ve fihriste sahipti; coğrafyacı Makdisî kitaplarını yazarken ondan yararlandı.",
+  "kisa": "Hastanesi yüzyıl sonra bile sağlamlık örneği olarak anıldı.",
+  "metin": "Adudüddevle'nin adı kurduğu kurumlarla da yaşadı. Makaleye göre Büveyhî dönemindeki ilmî ve tıbbî vakıflar onun devrinde zirveye ulaştı. Bağdat'taki Adudî Hastanesi, onun zamanında kurulan en büyük ve en önemli hastaneydi; iktidarı sona erdikten sonra Bağdat'ta birçok hastane yapıldıysa da hiçbiri donanım ve sağlık hizmetinde ona yetişemedi. Yüzyıl sonra Nizâmülmülk, kurduğu medresenin Mansûr Camii ve Adudüddevle Hastanesi gibi sağlam olmasını istediğini söyledi. Şîraz'daki kütüphanede kitaplar konularına göre ayrılmıştı ve fihristi vardı; Makdisî kitaplarını yazarken oradan yararlandı.",
   "kesinlik": "kesin",
   "kaynak": "Muhammed Uç (çev.), 'Büveyhîler Dönemi İlim ve Tıp Merkezlerinin Gelişiminde Vakıfların Rolü ve Âkıbetleri', AKİF 51/2 (2021), 212-228, doi:10.51121/akif.2021.9",
-  "ic_not": "Kurumlara dair bölümler okundu.",
+  "ic_not": "Okunan sayfalar: s. 213, 218, 221-222. Metin DergiPark PDF'inden okundu.",
   "yayin_adayi": true
  },
  {
@@ -1031,10 +1031,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "1896-05-01|Nâsırüddin Şah suikastla öldürüldü"
   ],
   "kisa": "On altı yaşında tahta çıkıp yaklaşık elli yıl hüküm süren Kaçar şahı.",
-  "metin": "Nâsırüddin Şah, babası Muhammed Şah öldüğünde Tebriz'de 16 yaşında bir veliahttı ve 1848'de Kaçar tahtına çıktı. İlk sadrazamı Mirza Taki Han, yani Emir Kebir reformlara girişti; şah sonradan cellatlarını Kâşân'a göndererek onu hamamda öldürttü. Döneminde Babîlere karşı sert bir baskı yürütüldü. İngiltere ve Rusya karşısında edilgen kalarak bu devletlere siyasî ve ekonomik ayrıcalıklar verdi. 1896'da, iktidarının ellinci yılını kutlamaya hazırlanırken Mirza Rıza Kirmanî'nin açtığı ateşle öldürüldü.",
+  "metin": "Nâsırüddin Şah, babası Muhammed Şah öldüğünde 16 yaşındaydı ve Tebriz'de bulunuyordu; Mirza Taki Han'ın gayretleriyle İran şahı ilan edildi. Emir Kebir unvanıyla sadrazam olan Mirza Taki Han reformlara girişti; şah sonradan iki celladını Kâşân'a göndererek onu hamamda öldürttü. Döneminde Bâbîlere karşı sert bir baskı yürütüldü. Şah, İngiltere ve Rusya karşısında pasif bir siyaset izledi ve bu devletlere siyasî ve ekonomik imtiyazlar verdi. 1896'da, iktidarının ellinci yılını kutlamaya hazırlanırken Mirza Rıza Kirmanî'nin açtığı ateşle öldürüldü.",
   "kesinlik": "kesin",
   "kaynak": "Özcan Aslan, 'Acem Tahtında 50 Yıl: Nasıreddin Şah Kaçar'ın İktidar Sırları', Alınteri Sosyal Bilimler Dergisi 7/2 (2023), 155-167, doi:10.30913/alinterisosbil.1393208",
-  "ic_not": "Özet, giriş, Emir Kebir ve sonuç bölümleri okundu.",
+  "ic_not": "Okunan sayfalar: s. 156-161 (giriş, Emir Kebir, Bâbîler), s. 165-166 (imtiyazlar, sonuç). Tahta çıkış yılı makalede geçmediği için metne yazılmadı.",
   "yayin_adayi": true
  },
  {
@@ -1046,10 +1046,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "1896-05-01|Nâsırüddin Şah suikastla öldürüldü"
   ],
   "kisa": "Bir değerlendirmeye göre şahın asıl dayanağı koşulların lehine dönmesiydi.",
-  "metin": "Nâsırüddin Şah'ın uzun saltanatı bir soru doğurmuştur: bunca iç ve dış bunalıma rağmen neden devrilmedi? Özcan Aslan, şahın iktidarda kalmak için gereken güç ve stratejik akla sahip olmadığını, buna karşın talihin ondan yana olduğunu savunur. Genç yaşta rakipsiz tahta çıkması, onu kollayan güçlü annesi, ilk yıllarda Emir Kebir gibi yetenekli bir sadrazam, örgütlü bir toplumsal muhalefetin bulunmayışı ve İngiltere ile Rusya'ya boyun eğen siyaseti bu talihin parçalarıdır. Aslan, onu çağdaşı II. Abdülhamid ile de karşılaştırır.",
+  "metin": "Nâsırüddin Şah'ın uzun saltanatı bir soru doğurmuştur: bunca iç ve dış bunalıma rağmen neden devrilmedi? Özcan Aslan, şahın iktidarda kalmak için gereken güç ve stratejik akla sahip olmadığını, buna karşın talihin ondan yana olduğunu savunur. Genç yaşta rakipsiz tahta çıkması, onu kollayan güçlü annesi, ilk yıllarda Emir Kebir gibi yetenekli bir sadrazam, toplumsal ve bürokratik bir muhalefetle karşılaşmaması ve İngiltere ile Rusya karşısında izlediği pasif siyaset bu talihin parçalarıdır. Aslan, onu çağdaşı II. Abdülhamid ile de karşılaştırır.",
   "kesinlik": "tartismali",
   "kaynak": "Özcan Aslan, 'Acem Tahtında 50 Yıl: Nasıreddin Şah Kaçar'ın İktidar Sırları', Alınteri Sosyal Bilimler Dergisi 7/2 (2023), 155-167, doi:10.30913/alinterisosbil.1393208",
-  "ic_not": "Aslan'ın yorumudur.",
+  "ic_not": "Aslan'ın yorumudur. Okunan sayfalar: s. 165-166 (sonuç).",
   "yayin_adayi": true
  },
  {
