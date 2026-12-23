@@ -25,11 +25,11 @@ ARALIK = {
     "kiril": [(0x400, 0x52F)], "arap": [(0x600, 0x6FF), (0x750, 0x77F), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)],
     "yunan": [(0x370, 0x3FF), (0x1F00, 0x1FFF)], "gürcü": [(0x10A0, 0x10FF)], "ermeni": [(0x530, 0x58F)],
     "deva": [(0x900, 0x97F)], "bengal": [(0x980, 0x9FF)], "hangul": [(0xAC00, 0xD7AF), (0x1100, 0x11FF)],
-    "kana": [(0x3040, 0x30FF)], "han": [(0x4E00, 0x9FFF), (0x3400, 0x4DBF)],
+    "ibrani": [(0x590, 0x5FF), (0xFB1D, 0xFB4F)], "kana": [(0x3040, 0x30FF)], "han": [(0x4E00, 0x9FFF), (0x3400, 0x4DBF)],
 }
 BEKLENEN = {"ar": "arap", "fa": "arap", "ur": "arap", "ps": "arap", "ru": "kiril", "uk": "kiril", "bg": "kiril",
             "el": "yunan", "ka": "gürcü", "hy": "ermeni", "hi": "deva", "bn": "bengal", "ko": "hangul",
-            "ja": "han", "zh": "han"}
+            "ja": "han", "zh": "han", "he": "ibrani"}
 CJK = {"ja", "zh", "ko"}
 HARF = re.compile(r"[^\W\d_]", re.U)
 TR_HARF = re.compile(r"[şğıİŞĞ]")
