@@ -1,0 +1,38 @@
+# C payı denetim ve düzeltme, 23.12. 36 açık kart (bağımsız denetimde ele alınan 8 kart ve zaten kapalı 4 kart atlandı). Kaynak asıl metinle karşılaştırıldı.
+kart id	hüküm	sorun	işlem
+kimdir-muizz-fatimi	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-muizz-fatimi	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-hakim-biemrillah	DENETLENEMEDİ	IIS PDF HTTP 403	gizlendi (DNTC1)
+hatirlandi-hakim-biemrillah	DENETLENEMEDİ	IIS PDF HTTP 403	gizlendi (DNTC1)
+hatirlandi-melik-kamil	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-alparslan	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-alparslan	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-baybars	DÜZELTİLDİ	"bütün ortaçağ bilginleri" genellemesi makalede yok	cümle daraltıldı
+hatirlandi-baybars	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-alaeddin-keykubad-1	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-alaeddin-keykubad-1	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-abdurrahman-3	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-yusuf-b-tasfin	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-yusuf-b-tasfin	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-asoka	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-tang-taizong	DENETLENEMEDİ	escholarship HTTP 202	gizlendi (DNTC2)
+hatirlandi-tang-taizong	DENETLENEMEDİ	escholarship HTTP 202	gizlendi (DNTC2)
+hatirlandi-meiji	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-meliksah	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-meliksah	DÜZELTİLDİ	"kendinden öncekilerden farklı" makalenin sonucuyla çelişiyor (Alp Arslan istisnası)	cümle düzeltildi
+kimdir-sencer	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-sencer	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-kalavun	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-kalavun	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-hakem-2	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-hakem-2	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-abdulmumin	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-abdulmumin	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-ekber	DÜZELTİLDİ	"en geniş sınırlar" yargısı yanlış (kaynak cümlesi güvenilir değil)	ifade çıkarıldı
+hatirlandi-ekber	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-muhammed-b-tugluk	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-muhammed-b-tugluk	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-yongle	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-yongle	SAĞLAM		ic_not sayfa/denetim notu
+kimdir-raziyye	SAĞLAM		ic_not sayfa/denetim notu
+hatirlandi-raziyye	SAĞLAM		ic_not sayfa/denetim notu
