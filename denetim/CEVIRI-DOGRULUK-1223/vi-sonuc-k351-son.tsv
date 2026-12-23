@@ -1,0 +1,8 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1250-12-13:0#d	olay_d	anlam	yuksek	"vì sốt ruột" (sốt ruột/bồn chồn) yanlış; "barsak ateşi" için "vì sốt đường ruột" olmalı
+OLAYLAR_ORTACAG_ORTADOGU:1100-07-05:0#d,OLAYLAR_ORTACAG_ORTADOGU:1149-01-01:1#d,OLAYLAR_ORTACAG_ORTADOGU:1161-01-01:0#d	olay_d	terim	orta	Antakya Prinkepsi dük değil prens: "Công tước Antioch" -> "Thân vương Antioch"; 1161 kaydında "nữ công tước" -> "nữ thân vương"
+OLAYLAR_ORTACAG_YER_SONRASI:1135-01-01:0#d	olay_d	terim	orta	Capua Prensi hükümdardır, kral oğlu değil: "Hoàng tử Capua" -> "Thân vương Capua"
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1138-01-01:0#d	olay_d	terim	orta	Polonya'nın parçalanma devri fetret (interregnum) değil: "(interregnum)" silinip "thời kỳ phân liệt 1138-1320" yazılmalı
+OLAYLAR_P0057B:1520-01-01:0#d	olay_d	anlam	orta	Nedensellik kaymış: Türkçe tarih olmaması eserin yazılma sebebi, bölümlerin kaybolma sebebi değil. "Trong Kitâb-ı Cihannümâ, được ông biên soạn vì chưa có bộ sử nào bằng tiếng Thổ Nhĩ Kỳ, ngày nay chỉ còn lại phần lịch sử Turk tiền Hồi giáo và phần lịch sử Ottoman."
+OLAYLAR_P0917DUNYA:1916-11-06:0#d	olay_d	anlam	orta	"Osmanlı'ya yaklaşan" siyasi yakınlaşmadır, "đã tiến gần" fiziksel ilerleme gibi okunuyor: "người trong Chiến tranh Thế giới thứ nhất đã ngả về phía Nhà nước Ottoman"
+# denetlenen=1517 hatali=8 dogrulanamadi=0
