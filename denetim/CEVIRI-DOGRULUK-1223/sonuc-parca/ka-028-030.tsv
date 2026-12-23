@@ -1,0 +1,7 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+Kaynak arandı, bulunamadı.	arayuz	anlam	orta	"arandı" (arama yapıldı) yerine "bulundu" anlamı verilmiş; çeviri kendi içinde çelişkili.	წყაროს ძებნა ჩატარდა, ვერ მოიძებნა.
+Kaynak arandı, güvenilir kaynak bulunamadı.	arayuz	anlam	orta	"arandı" (arama yapıldı) yerine "bulundu" anlamı verilmiş.	წყაროს ძებნა ჩატარდა, სანდო წყარო ვერ მოიძებნა.
+Kamera yüksekliği	arayuz	DOGRULANAMADI	dusuk	tr bos
+Kamera yüksekliği: Otomatik, her maddeyi türüne ve büyüklüğüne göre uygun yükseklikten gösterir; Benim tercihim hepsini aşağıdaki görüş genişliğinde gösterir.	arayuz	DOGRULANAMADI	dusuk	tr bos
+Kasım # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr bos
+Komşu devletlerle ilgili olaylar. `bolge` puanı olmayan maddede `onem` kullanılır ve özet satırında beyan edilir	arayuz	DOGRULANAMADI	dusuk	tr bos

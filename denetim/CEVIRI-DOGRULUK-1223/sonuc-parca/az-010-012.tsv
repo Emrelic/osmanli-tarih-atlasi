@@ -1,0 +1,23 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+OLAYLAR_LAB19_2S_P1:0613-05-07:0#b	olay_b	cevrilmemis	orta	Ingilizce 'Stela/Initial Series/Ruler' terimleri cevrilmeden kalmis	Cobá Stela 6: İlkin Sıra 9.9.0.0.0 (Hökmdar A)
+OLAYLAR_LAB19_2S_P1:0780-11-26:0#b	olay_b	cevrilmemis	orta	Ingilizce 'Stela/Initial Series/Ruler' terimleri cevrilmeden kalmis	Cobá Stela 20: İlkin Sıra 9.17.10.0.0 (Hökmdar C; k'atun sonu)
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1014-10-06:0#b	olay_b	cevrilmemis	yuksek	Turkce metin aynen kalmis	Çar Samuil öldü -> Çar Samuil vəfat etdi
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1180-09-24:0#b	olay_b	cevrilmemis	yuksek	Turkce metin aynen kalmis	Manuel Komnenos vəfat etdi
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0#b	olay_b	cevrilmemis	yuksek	Turkce metin aynen kalmis	Pelayo vəfat etdi.
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1014-02-03:0#b	olay_b	cevrilmemis	yuksek	'öldü' Turkce kalmis	Kral Svend Tveskæg (Forkbeard) vəfat etdi
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0#d	olay_d	cevrilmemis	yuksek	Turkce metin aynen kalmis	Pelayo vəfat etdi.
+# (kesinleşme #)	arayuz	anlam	dusuk	'kesinleşme' (kesinlesme) 'qəti qərar' (kesin karar) olarak cevrilmis; anlam kaymasi olabilir	# (qətiləşmə #)
+# (#) yazı, Semendire'nin düşüşünden sonra — gün kaynakta yok; t ALT SINIR	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (#) — hicrî kesişimin ilk günü	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (#) — yıl hassasiyeti; ay ve gün kaynakta yok	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (hicrî # başı; gün temsilî)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (hicrî #; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır, uydurma değil)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (kaynaklar YIL hassasiyetinde; "potkraj #" = # sonu)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (temsilî)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (yalnız dönüm noktaları)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (yalnız yıl teyitli; gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# (yaz; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos

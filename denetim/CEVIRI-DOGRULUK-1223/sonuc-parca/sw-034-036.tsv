@@ -1,0 +1,5 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+Mayıs # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+Mayıs # [yalnız yıl-ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+Mayıs # başı [yalnız ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+MÖ # (ALT SINIR; donem-toplami MÖ #–#)	arayuz	DOGRULANAMADI	dusuk	tr bos	

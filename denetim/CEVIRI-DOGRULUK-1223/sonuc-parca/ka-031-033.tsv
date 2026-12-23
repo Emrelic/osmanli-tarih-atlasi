@@ -1,0 +1,11 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+Mayıs # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+Mayıs # [yalnız yıl-ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+Mayıs # başı [yalnız ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+MÖ # (ALT SINIR; donem-toplami MÖ #–#)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+MÖ # (ALT SINIR; yerlesim-suresi MÖ #–#)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+MÖ # (Livius: ~#; Herodotos geleneği)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+Mayıs # başı (günü bilinmiyor)	arayuz	tarih_sayi	dusuk	Yer tutucu # sirasi degismis: Mayis # basi -> mayis basi #	მაისი # დასაწყისი (დღე უცნობია)
+MÖ # (# Ekim; Livius)	arayuz	cevrilmemis	dusuk	Livius Latin harfleriyle birakilmis (Gurcuce ლივიუსი)	ძვ. წ. # (# ოქტომბერი; ლივიუსი)
+MÖ # (# veya # Mayıs; Livius # Mayıs)	arayuz	cevrilmemis	dusuk	Livius Latin harfleriyle birakilmis (Gurcuce ლივიუსი)	ძვ. წ. # (# ან # მაისი; ლივიუსი # მაისი)
+MÖ # (Livius: #/#)	arayuz	cevrilmemis	dusuk	Livius Latin harfleriyle birakilmis (Gurcuce ლივიუსი)	ძვ. წ. # (ლივიუსი: #/#)

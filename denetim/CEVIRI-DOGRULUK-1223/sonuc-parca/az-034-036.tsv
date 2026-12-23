@@ -1,0 +1,7 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+Haritadaki simgelerin ne anlama geldiğini gösterir (lejant).	arayuz	DOGRULANAMADI	dusuk	tr bos
+Haritayı üreten motor koşusu	arayuz	DOGRULANAMADI	dusuk	tr bos
+Haziran # (ay hassasiyeti; gün kaynakta yok)	arayuz	DOGRULANAMADI	dusuk	tr bos
+Haziran # [yalnız yıl-ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos
+Henüz rötuş kaydı yok (data/rotus.js)	arayuz	DOGRULANAMADI	dusuk	tr bos
+KATMANLAR — birden çok seçilebilir	arayuz	DOGRULANAMADI	dusuk	tr bos
