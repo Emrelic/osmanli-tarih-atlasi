@@ -14679,7 +14679,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_tartisma_1216u1", "ekokuma_tartisma_1216u2", "ekokuma_tartisma_1216u3", "ekokuma_tartisma_1216u4", "ekokuma_tartisma_1216u5",
   "ekokuma_tartisma_1216u6", "ekokuma_tartisma_1216u7", "ekokuma_tartisma_1216u8", "ekokuma_tartisma_1216u9", "ekokuma_tartisma_1216u10",
   // Main'e ulaşmamış dallardan 18.12'de devralınan kartlar (MAC 16.12 ve HAVVA 15.12).
-  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215"
+  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215",
+  // 24 Aralık 2026 — efsane/söylenti kartları (yayin_adayi:false; yayın KASA+Emre)
+  "ekokuma_efsane_01", "ekokuma_efsane_02", "ekokuma_efsane_03", "ekokuma_efsane_04"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
@@ -14839,6 +14841,7 @@ var EKOKUMA_TUR = {
   "aile-kunyesi": { etiket: "👪 Aile künyesi", kaynak: function () { return _ekHavuz(); } },
   "magazin":     { etiket: "🎭 Magazin",     kaynak: function () { return _ekHavuz(); } },
   "merak":       { etiket: "❓ Merak",        kaynak: function () { return _merakHavuz(); } },
+  "efsane-soylenti": { etiket: "🌫️ Efsane / Söylenti", kaynak: function () { return _ekHavuz(); } },
   // 🔴🔴 24 Ağustos 2026 — 0034/H-0010: *"TÜM ANLAŞMA içeren maddelerin
   // içine ANLAŞMA METNİ butonu"* (Emre).
   //
@@ -15308,6 +15311,17 @@ function ekKartHtml(k) {
     h += "<h4>" + ekEsc(k.baslik || k.kisa) + "</h4>";
     if (k.metin) h += _maddeliMetniHtmle(k.metin);
     if (k.not) h += '<p class="ek-alt">' + ekEsc(k.not) + "</p>";
+  } else if (k.tur === "efsane-soylenti") {
+    var _ALT = { "iddia": "İddia", "halk-inanisi": "Halk inanışı", "sehir-efsanesi": "Şehir efsanesi",
+      "destansi-hikaye": "Destansı hikâye", "soylenti": "Söylenti", "menkibe": "Menkıbe",
+      "rivayet": "Rivayet", "dogru-bilinen-yanlis": "Doğru bilinen yanlış", "populer": "Popüler anlatı" };
+    var _DUR = { "desteklenemiyor": "Akademik kaynakla desteklenemiyor",
+      "aksi-teyitli": "Akademik kaynaklar aksini gösteriyor",
+      "kismen": "Akademik kaynaklarda yalnız kısmen desteklenebiliyor" };
+    h += '<p class="ek-efsane-rozet">⚠️ Bilimsel değil — ' + ekEsc(_DUR[k.bilimsel_durum] || _DUR["desteklenemiyor"]) +
+         (_ALT[k.alt_tur] ? ' <span class="ek-efsane-alt">· ' + ekEsc(_ALT[k.alt_tur]) + "</span>" : "") + "</p>";
+    h += "<h4>" + ekEsc(k.baslik || k.kisa) + "</h4>";
+    if (k.metin) h += _maddeliMetniHtmle(k.metin);
   } else if (k.tur === "merak") {
     h += "<h4>" + ekEsc(k.soru) + "</h4>";
     if (k.kisa) h += "<p>" + ekEsc(k.kisa) + "</p>";
