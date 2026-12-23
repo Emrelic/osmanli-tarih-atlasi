@@ -447,3 +447,8 @@ KAYNAK OKUNAMADI (TDV islamansiklopedisi.org.tr ve Iranica bu makineden HTTP 403
 - İkinci kişi: Osmanlı sadrazamları (Sokullu, Midhat, Fâzıl Ahmed, Damad Ali) TDV 403; Nizamülmülk Iranica 403.
 ÇELİŞKİ ADAYLARI (CELISKI-DEFTERI'ne koordinatör işler): Cavour başbakanlığı Treccani 2 Kasım (yıl bağlamdan 1852) ↔ kronoloji m-015534 1852-11-04; Don Juan Tunus Treccani 1574 ↔ m-011577 1573-10-10; Tokugawa sonu atlas 1867-01-01 ↔ Treccani 1868.
 ZAYIF: Lloyd George (kaynak 1934 baskısı, ölüm yılı yok), Disraeli (maddede yazar adı yok), Treccani kurum maddeleri kısa; WebFetch özetinden okundu — örnekleme ile doğrulama önerilir.
+
+2. DALGA (24.12.2026, hepsi Treccani): +18 kart, toplam 43 (hanedan 12, komutan 15, ikinci kişi 16).
+Eklenen: Capet, Valois, Hohenstaufen, Stuart, Karolenj, Wittelsbach · Nelson, Hunyadi, Belisarios, Skanderbeg, Kutuzov, Moltke · Talleyrand, Pombal, Cisneros, T. Cromwell, Wolsey, Giolitti (bu 6 kart yayin_adayi:false: yazarsız/eski baskı).
+Okunamadı/yazılmadı: Jagelloni, Svevia (Treccani boş), Trastámara, Tudor, Romanov, Borbone (çok kısa), Wellington, Marlborough (yazarsız-zayıf), Kaunitz, W. Pitt (adres bulunamadı); Rurikoğulları, Çin hanedanları, Perikles, Pepin, Colbert denenmedi.
+Çelişki adayı: Hunyadi doğum ~1387 (Enc. Italiana) ↔ ~1407 (Treccani online); Skanderbeg ölüm 1467/1468; Cisneros 17 Mayıs 1509 kronoloji ↔ kaynak 16 Mayıs; Pombal deprem 1 Kasım ↔ madde 1755-11-02.
