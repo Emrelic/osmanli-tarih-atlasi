@@ -1,0 +1,6 @@
+/* ÇEVİRİ sw · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
+   Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
+Ceviri.ekle("sw","olay",{
+"OLAYLAR_UMIT19_ASIRET_1119:1879-08-02:0":{"b": ["Msafara wa Gerhard Rohlfs uliingia Taiserbo, ncha ya kaskazini ya kundi la visiwa vya oasisi la Kufra", "577b4205"], "d": ["Msafara wa Gerhard Rohlfs kwa niaba ya Jumuiya ya Kiafrika ya Ujerumani, ulioondoka Tripoli, ulienda kusini baada ya makubaliano na Suya mnamo Julai 1879 na kuingia saa 8 usiku katika oasisi ya Taiserbo, kisiwa cha kaskazini zaidi cha Kufra. Rohlfs anaeleza hilo kuwa kufika hatimaye kwenye «oasisi ya ajabu ya Kufra»; kisima cha Djrängedi kilifikiwa tu saa 5 asubuhi ya siku iliyofuata.", "ca155f46"]},
+"OLAYLAR_UMIT19_ASIRET_1119:1896-12-04:0":{"b": ["Msafara wa ngamia wa David Carnegie ulifika Halls Creek huko Kimberley; alikutana na mtu mweupe wa kwanza tangu tarehe 21 Julai", "55b94bf8"], "d": ["Msafara wa ngamia wa David Carnegie, ulioondoka Coolgardie tarehe 9 Julai 1896, ulifika Halls Creek tarehe 4 Desemba. Carnegie anaandika kwamba mtu wa kwanza waliyekutana naye alikuwa Sajenti Brophy wa polisi, na kwamba hawakuwa wameona uso mweupe tangu tarehe 21 Julai; safari hiyo, ikihesabu mizunguko, ilikuwa maili 1,413.", "82b25b9d"]}
+});
