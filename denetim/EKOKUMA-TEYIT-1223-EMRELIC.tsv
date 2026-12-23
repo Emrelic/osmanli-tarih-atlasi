@@ -303,3 +303,23 @@ tartisma-portekiz-piri-reis-hurmuz-1552	data/ekokuma_tartisma_1215h.js	kaldı	ç
 tartisma-roma-476-cokus-donusum	data/ekokuma_tartisma_1215i.js	kaldı	zayıf kaynak: ic_not ZAYIF, kitap tanıtımı
 tartisma-roma-konstantin-hristiyanligi-313	data/ekokuma_tartisma_1215i.js	kaldı	metin hatası şüphesi: ölüm döşeği vaftizi Zosimus’a atfedilmiş
 tartisma-iznik-1261-konstantinopolis-geri-alinisi	data/ekokuma_tartisma_1215i.js	kaldı	çelişki: 25 Haziran/25 Temmuz
+tartisma-iznik-1331-orhan-fethi	data/ekokuma_tartisma_1215i.js	kaldı	çelişki: 1331/1333 kapanmadı
+tartisma-epir-despotlugu-mesruiyeti-1204	data/ekokuma_tartisma_1215i.js	kaldı	çelişki: atlas günleri kaynakta yok
+tartisma-epir-yanya-1430-teslim	data/ekokuma_tartisma_1215i.js	açıldı	tek ciddi kaynak okunmuş: M. Delişbaşı, Belleten 51/199 (1987)
+tartisma-almanya-kayzer-1898-bagdat-amaci	data/ekokuma_tartisma_1216k.js	kaldı	çelişki: çıkış günü 12/13 Ekim; yazar adı "Kış" doğrulanmamış
+tartisma-almanya-1914-ittifak-karari-kimin	data/ekokuma_tartisma_1216k.js	kaldı	yazar şartı: Karpat tamamı okunmalı
+tartisma-almanya-oppenheim-cihat-1914	data/ekokuma_tartisma_1216k.js	açıldı	tek ciddi kaynak okunmuş: E. Rogan, Elie Kedourie Memorial Lecture, British Academy (2014)
+tartisma-almanya-vasvar-baris-yorumu-1664	data/ekokuma_tartisma_1216k.js	kaldı	çelişki: barış günü 9/10 Ağustos
+tartisma-isvec-bender-misafir-mi-esir-mi-1713	data/ekokuma_tartisma_1216k.js	kaldı	çelişki: 1/12 Şubat
+tartisma-isvec-poltava-sonrasi-prut-etkisi-1710	data/ekokuma_tartisma_1216k.js	kaldı	çelişki: savaş kararı günü
+tartisma-isvec-1739-savunma-ittifaki-etkisi	data/ekokuma_tartisma_1216k.js	kaldı	çelişki: ittifak günü (Ünver içi tutarsızlık); tez
+tartisma-hollanda-1612-kapitulasyon-anlami	data/ekokuma_tartisma_1216m1.js	açıldı	tek ciddi kaynak okunmuş: B. Arı, Dîvân İlmî Araştırmalar 15 (2003/2), s. 215-220
+tartisma-hollanda-haga-sefareti-sonuclari	data/ekokuma_tartisma_1216m1.js	kaldı	çelişki: tarih sırası özetten net çıkmıyor
+tartisma-danimarka-1756-antlasma-amaci	data/ekokuma_tartisma_1216m1.js	kaldı	yazar şartı: yayın öncesi doğrulanmalı
+tartisma-hollanda-1627-haga-esir-raporu-garp-ocaklari	data/ekokuma_tartisma_1216m2.js	kaldı	yazar şartı: LAB ikinci kaynak eklemeden açma
+tartisma-hollanda-lale-busbecq-1554-ilk-getiren-kim	data/ekokuma_tartisma_1216m2.js	açıldı	tek ciddi kaynak okunmuş: A. Stefanaki - T. Walter - T. van Andel, Scientific Reports 12:9786 (2022)
+tartisma-isvec-xii-karl-bender-misafir-mahpus	data/ekokuma_tartisma_1216u1.js	kaldı	çelişki: 1 Şubat 1713 takvimi (12 Şubat)
+tartisma-isvec-poltava-sonrasi-prut-savasi-payi	data/ekokuma_tartisma_1216u1.js	açıldı	tek ciddi kaynak okunmuş: D. S. Cenez Ülker, Karadeniz İncelemeleri Dergisi 38 (2025), s. 127-148
+tartisma-isvec-1739-ittifak-gercek-etkisi	data/ekokuma_tartisma_1216u1.js	kaldı	çelişki: ittifak günü; etki tek kaynak
+tartisma-isvec-1788-savasi-osmanli-esgudumu-ittifak-yili	data/ekokuma_tartisma_1216u1.js	kaldı	çelişki: ittifak yılı 1788/1789
+tartisma-kibris-1570-sefer-karari-sokollu	data/ekokuma_tartisma_1216u10.js	kaldı	yazar şartı: yayın öncesi hakem kontrolü
