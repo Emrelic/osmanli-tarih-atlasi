@@ -40,3 +40,14 @@ Güven: cift 7 · tek 22 · teyitsiz 26 · `-` 13.
 5. Çapraz denetim (%10 = 7 satır, `random.Random(1223).sample`): henüz seçilmedi/başka makineye verilmedi.
 6. Chaco 1935–38, Haiti 1915–34 `isg:` katmanı ölçülmedi.
 7. Ölçülemeyen: KASA'nın B2-toplayici.py çıktısıyla bire bir sayı karşılaştırması; yamalar main'e girince yeniden ölçüm (hata ⑥).
+
+## Toplayıcı karşılaştırması (MACAIR kararı ④, 23.12 ~14:00)
+KASA `B2-toplayici.py` (b2-sema-kasa-1223@c0491ec42) UMIT'te `origin/main@76df8b957` üzerinde koşturuldu:
+madde 34.480 · çift kimlik 0 · kimliksiz 7 (KASA'nın çıktısıyla aynı sayı; 7 kimliksiz UMIT bölgesi dışı, ölçülmedi).
+UMIT'in kendi toplayıcısı (`NODE_TOPLA`) ile kimlik kümesi birebir aynı (fark 0/0). B2-UMIT.tsv'deki 30 farklı
+`olay_id` toplayıcıda var (eksik 0); 25 satır `YOK` (13 NA satırı + 12 KISMI/UYUMSUZ satırda madde eksiği).
+
+## Karar notları (MACAIR 23)
+- 13 statü satırı "N/A-STATÜ": sayıma girmez; 11 künye eksiği VERİ(künye) sayılır; KASA şemaya NA ekler.
+- Çapraz denetim 7 satır Mac'te (b2-capraz-umit-mac-1223); UMIT'te iş yok.
+- 26 TEYİTSİZ satırın akademik ikinci kaynağı 19:00 sonrası: brif hazır (`brif_b2_kaynak.txt`, scratchpad), ajan henüz açılmadı.
