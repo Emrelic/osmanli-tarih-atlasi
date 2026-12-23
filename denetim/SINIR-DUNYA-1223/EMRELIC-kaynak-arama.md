@@ -44,14 +44,14 @@ Taslak `isg:` (başlangıç ucu taslaktaki gibi):
 | Kaynak | Ne diyor |
 |---|---|
 | Akevot Enstitüsü (arşiv belgeli araştırma), "Displacement in the Heights" — https://www.akevot.org.il/en/article/displacement-in-the-golan/ | 10.06.1967'de İsrail ordusu kuzey Golan'a ve Kuneytra'ya ulaştı; öğleden sonra çatışma bitti. Nüfus ~90.000, ~20.000'i Kuneytra şehrinde; kuzeydeki Dürzî köyleri dışında köylüler Suriye'ye aktarıldı. Hakemli dergi değil. |
-| FRUS 1964-68 XIX, belge 254 — https://history.state.gov/historicaldocuments/frus1964-68v19/d254 | 10.06.1967 11.31 (Moskova saati), Kosigin: Kuneytra yakınında çarpışma sürüyor. Şehrin düşüşünü **vermez**; 10'undan önce düşmediğini gösterir. |
+| FRUS 1964-68 XIX, belge 254 — https://history.state.gov/historicaldocuments/frus1964-68v19/d254 | 10.06.1967 11.31'de iletilen mesajda Kosigin: Kuneytra yakınında çarpışma sürüyor. Şehrin düşüşünü **vermez**; 10'undan önce düşmediğini gösterir. |
 | Treccani, "Golan" — https://www.treccani.it/enciclopedia/golan/ | Haziran 1967 işgal; 1974 UNDOF şeridi; Aralık 1981 ilhakı BM'ce yok sayıldı; Suriye geri istiyor. |
 | BMGK 497 (17.12.1981), Avalon — https://avalon.law.yale.edu/20th_century/un497.asp | İsrail'in hukuk ve idaresini Golan'a yayma kararı "null and void"; İsrail "işgalci güç"; Suriye'nin 14.12.1981 tarihli mektubuna atıf. |
 | FRUS 1969-76 XXVI, belge 88 (Ayırma Anlaşması, 31.05.1974) — https://history.state.gov/historicaldocuments/frus1969-76v26/d88 | İsrail A hattının batısına, Kuneytra'da **A-1'in batısına**; uygulama: 5 gün çalışma + 24 saat içinde başlar, **en geç 20 günde** biter. |
-| G. Kazzaz, *A Glimpse into the World of Muhajirs: Circassians in Ottoman Syria (1864-1910)*, Sabancı Ü. YL tezi 2021 — https://research.sabanciuniv.edu/id/eprint/42456/1/10337089.pdf | PDF s.35: Kuneytra kazası Havran sancağının en kuzeyi; 1868 Suriye salnamesinde dört kazadan biri. Porter 1868: Kuneytra'da yerleşik kimse yok. PDF s.42: ilk Çerkes iskânı 1870'lerin başı. Şam'a yakınlık ve Kuneytra-Şam ticareti anlatılır. |
+| G. Kazzaz, *A Glimpse into the World of Muhajirs: Circassians in Ottoman Syria (1864-1910)*, Sabancı Ü. YL tezi 2021 — https://research.sabanciuniv.edu/id/eprint/42456/1/10337089.pdf | PDF s.35: Kuneytra kazası Havran sancağının en kuzeyi; 1868 Suriye salnamesinde dört kazadan biri. İskân öncesi kazada 23 köy, ~600 hane; Porter (1868) toprağın boş olduğunu yazıyor. PDF s.42: ilk Çerkes iskânı 1870'lerin başı. Şam'a yakınlık ve Kuneytra-Şam ticareti anlatılır. |
 
 **Abi merkez Şam:** bağ = Suriye vilayetinin Havran sancağına bağlı kaza (Kazzaz; yüksek lisans tezi).
-**Varlık sorunu:** tez, 1870 öncesinde yerleşik nüfus olmadığını aktarıyor. Merdivenin ④. basamağı gereği
+**Varlık sorunu:** tez, 1870 öncesinde yerleşik nüfusun çok az olduğunu, Kuneytra'nın Çerkes iskânıyla merkeze dönüştüğünü aktarıyor. Merdivenin ④. basamağı gereği
 1281'den zincir yazmadan önce "o devirde var mıydı" ayrıca kaynaklanmalı; bulunamazsa nokta 1870'lerden başlamalı.
 
 ```js
