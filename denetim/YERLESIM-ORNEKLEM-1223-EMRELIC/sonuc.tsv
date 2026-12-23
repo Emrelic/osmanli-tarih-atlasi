@@ -49,3 +49,28 @@ no	ad	bolge	devir_tabaka	lat	lon	km	koordinat	ad_h	devir_h	guven	hukum	koordinat
 48	Blackall	Okyanusya	E 1701+	-24.42	145.46	0.5	D	D	D	yüksek	doğru	GeoNames 2175650 Blackall		apps.des.qld.gov.au heritage register 600032: 1868
 49	Eçmiyadzin	Anadolu	C 1281 tabanı	40.162	44.293	0.4	D	D	T		teyit edilemedi	GeoNames 616062 Vagharshapat		kaynak taranmadı ya da akademik kaynak bulunamadı
 50	Spandau (Batı Berlin)	Avrupa (Balkan dışı)	E 1701+	52.535	13.2	1.8	D	D	D	orta	doğru	GeoNames 7290252 Spandau		1948 sonrası; bugün yerleşim (GeoNames)
+51	Hagåtña (Agaña)	Okyanusya	D 1282-1700	13.4748	144.7516	0.3	D	D	T		teyit edilemedi	GeoNames 4044012 Hagåtña		kaynak taranmadı ya da akademik kaynak bulunamadı
+52	Qal'at Salih	Ortadoğu-Kafkas-İran	E 1701+	31.52802	47.29362	0.0	D	D	T		teyit edilemedi	GeoNames 92537 Qal‘at Şāliḩ		ŞÜPHELİ: kale 1866 (yalnız Vikipedi); atlas 1794
+53	Yalutorovsk	Orta/Kuzey Asya + Doğu Asya kuzeyi	D 1282-1700	56.66	66.31	1.0	D	D	T		teyit edilemedi	GeoNames 1486468 Yalutorovsk		1659 (ansiklopedi olmayan siteler); atlas 1639, fark 20 yıl
+54	Malatya	Anadolu	E 1701+	38.353	38.334	1.5	D	D	D	yüksek	doğru	GeoNames 304922 Malatya		TDV 'Malatya'; dergipark 952510: 1838 Aspuzu'ya taşınma
+55	Kişinev (Chișinău)	Balkanlar	D 1282-1700	47.0105	28.8638	0.4	D	D	T		teyit edilemedi	GeoNames 618426 Chisinau		kaynak taranmadı ya da akademik kaynak bulunamadı
+56	Paquimé (Casas Grandes)	Amerika-Kuzey/Orta	A MÖ/taban-öncesi	30.373	-107.951	0.5	D	D	T		teyit edilemedi	GeoNames 4015076 Casas Grandes		kaynak taranmadı ya da akademik kaynak bulunamadı | Paquimé ~1450'de sönümlendi; atlas noktası Casas Grandes'i de kapsıyor
+57	Zûâr	Afrika	C 1281 tabanı	20.45	16.52	1.2	D	D	T		teyit edilemedi	GeoNames 2424015 Zouar		kaynak taranmadı ya da akademik kaynak bulunamadı
+58	San Francisco Xavier (Chiquitos)	Amerika-Güney	D 1282-1700	-16.27	-62.5	0.7	D	D	D	orta	doğru	GeoNames 3905621 San Javier		San Javier misyonu 1691 (whc.unesco.org/list/529; repositorio.uca.edu.ar)
+59	Stozher	Balkanlar	C 1281 tabanı	43.43169	27.82384	0.0	D	D	T		teyit edilemedi	GeoNames 726754 Stozher		kaynak taranmadı ya da akademik kaynak bulunamadı
+60	San José de Oruña (St. Joseph)	Amerika-Kuzey/Orta	D 1282-1700	10.6516	-61.4128	0.7	D	D	D	yüksek	doğru	GeoNames 3573773 Saint Joseph		degruyterbrill.com/document/doi/10.1515/9783110690149-005: 1592
+61	Diyadin	Anadolu	E 1701+	39.5406	43.6717	0.0	D	D	T		teyit edilemedi	GeoNames 316542 Diyadin		kaynak taranmadı ya da akademik kaynak bulunamadı
+62	Eridu (Abu Shahrain)	Ortadoğu-Kafkas-İran	A MÖ/taban-öncesi	30.81999	45.99564	0.3	D	D	T		teyit edilemedi	GeoNames 96834 Tall Arīdū		ŞÜPHELİ: terk ~MÖ 600 (yalnız Vikipedi/World History Enc.); atlas MS 499'a dek
+63	Popayán	Amerika-Güney	D 1282-1700	2.4448	-76.6147	0.8	D	D	D	orta	doğru	GeoNames 3671916 Popayán		1537 (eltiempo; Banrepcultural aktarımı)
+64	Watsa	Afrika	E 1701+	3.04	29.53	0.7	D	D	T		teyit edilemedi	GeoNames 204283 Watsa		kaynak taranmadı ya da akademik kaynak bulunamadı
+65	Ust-Sısolsk (Sıktıvkar)	Avrupa (Balkan dışı)	D 1282-1700	61.668	50.836	1.1	D	D	D	orta	doğru	GeoNames 485239 Syktyvkar		1586 tahrir defteri anılışı (sysola-r11.gosweb.gosuslugi.ru tarih notu)
+66	Handan	Orta/Kuzey Asya + Doğu Asya kuzeyi	A MÖ/taban-öncesi	36.59347	114.47204	2.3	D	D	T		teyit edilemedi	GeoNames 1808963 Handan		kaynak taranmadı ya da akademik kaynak bulunamadı
+67	Roma (Queensland)	Okyanusya	E 1701+	-26.57	148.79	0.4	D	D	D	orta	doğru	GeoNames 2151187 Roma		apps.des.qld.gov.au: Roma 1862 ilan
+68	Banda Neira	Okyanusya	C 1281 tabanı	-4.5466	129.9012	2.3	D	D	T		teyit edilemedi	GeoNames 1650390 Banda Neira		kaynak taranmadı ya da akademik kaynak bulunamadı
+69	Papeete	Amerika-Güney	C 1281 tabanı	-17.5374	-149.566	0.4	D	D	T		teyit edilemedi	GeoNames 4033936 Papeete		ŞÜPHELİ: kasaba 1818 misyoner iskânı (lnc.nc); atlas 1281; öncesinde köy olmadığını söyleyen kaynak yok
+70	Kobdo (Hovd)	Orta/Kuzey Asya + Doğu Asya kuzeyi	C 1281 tabanı	48.006	91.641	0.1	D	D	T		teyit edilemedi	GeoNames 1516048 Khovd		ŞÜPHELİ: kuruluş 1685/1731/1762 (yalnız Vikipedi ve gezi siteleri); atlas 1281'den yuan
+71	Xining	Orta/Kuzey Asya + Doğu Asya kuzeyi	B MS 1-1280	36.617	101.778	2.1	D	D	T		teyit edilemedi	GeoNames 1788852 Xining		kaynak taranmadı ya da akademik kaynak bulunamadı
+72	Fas (Fez)	Afrika	B MS 1-1280	34.034	-5.0	0.1	D	D	D	yüksek	doğru	GeoNames 2548885 Fes		whc.unesco.org/en/list/170: 789-808
+73	Ayastefanos (Yeşilköy)	Anadolu	C 1281 tabanı	40.9621	28.822	0.3	D	D	T		teyit edilemedi	GeoNames 737563 Yeşilköy		kaynak taranmadı ya da akademik kaynak bulunamadı
+74	Man	Afrika	C 1281 tabanı	7.41	-7.55	0.5	D	D	T		teyit edilemedi	GeoNames 2284647 Man		kaynak taranmadı ya da akademik kaynak bulunamadı
+75	Hunchun	Orta/Kuzey Asya + Doğu Asya kuzeyi	E 1701+	42.86532	130.35594	0.2	D	D	D	orta	doğru	GeoNames 2036653 Hunchun		1912 sonrası; bugün yerleşim (GeoNames) | 1912 sonrası; bugün yerleşim
