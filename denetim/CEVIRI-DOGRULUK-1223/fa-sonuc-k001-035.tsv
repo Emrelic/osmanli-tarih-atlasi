@@ -1,0 +1,20 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_EK14:1833-06-01:0#d	olay_d	ad	yuksek	«فشانه» (افشانه) غلط است؛ Feshâne = کارخانهٔ فس: «فسخانه (فس‌خانه) بنیان صنعت نساجی عثمانی شد.»
+OLAYLAR:1566-09-07:0#d	olay_d	anlam	orta	«درازترین و پرشکوه‌ترین سلطان» یعنی قدبلندترین؛ «اما دولت سلطانی با طولانی‌ترین و پرشکوه‌ترین دوران سلطنت را از دست داده بود»
+OLAYLAR_SEHIR_ILK:1652-01-01:0#b	olay_b	cevrilmemis	orta	سیچ چورتوملیک (Chortomlyk) بنیان نهاده شد
+OLAYLAR_SEHIR_ILK:1728-01-01:0#b	olay_b	cevrilmemis	orta	سیچ اولشکی (Oleshky) غارت و رها شد
+# (yıl yaklaşık; TDV Şehsuvar'ın alış yılını vermez)	arayuz	anlam	orta	# (سال تقریبی؛ TDV سال تصرف آن به دست شهسوار را نمی‌دهد)
+# Ekim # (# Ekim tarihli belge muhtariyet iradesidir — TDV trablusgarp-savasi)	arayuz	terim	orta	# اکتبر # (سند مورخ # اکتبر فرمان (ارادهٔ سلطانی) خودمختاری است — TDV trablusgarp-savasi)
+# Ekim # — meydan savaşı ve şehre giriş (Cengiz #); Halep Kalesi daha sonra düştü, günü verilmiyor · eski t #-#-# ay başı yer tutucuydu	arayuz	anlam	orta	«جانشین بود» غلط است (yer tutucu = مقدار موقت)؛ «... t قدیمی #-#-# (آغاز ماه) فقط مقدار موقت/جای‌نگهدار بود»
+Eylül # [yalnız ay teyitli; t #-#-# gün yer tutucusu — TDV «Estergon» yalnız Eylül # verir, ÇELİŞKİ-# Macaristan hattı]	arayuz	anlam	orta	سپتامبر # [فقط ماه تأیید شده؛ t #-#-# جای‌نگهدار روز است — TDV «Estergon» فقط سپتامبر # می‌دهد، تعارض-# خط مجارستان]
+# — TDV 'Karlofça Antlaşması’ndan (#) bir yıl sonrasına kadar' der; ay ve gün kaynakta yok	arayuz	cevrilmemis	orta	# — TDV «تا یک سال پس از پیمان کارلوویتس (#)» می‌گوید؛ ماه و روز در منبع نیست
+#-# arası (TDV: Kandıra'dan sonra, Akça Koca'nın #'deki ölümünden önce) — tarih ÜST SINIR	arayuz	cevrilmemis	orta	میان #-# (TDV: پس از کاندیرا، پیش از مرگ آقچه قوجا در #) — تاریخ حد بالاست
+#-# kışı (TDV'nin tercihi; kroniklerde #, # ve Üsküp sonrası)	arayuz	cevrilmemis	orta	زمستان #-# (ترجیح TDV؛ در تواریخ #، # و پس از اسکوپیه)
+#'ya doğru (TDV yaklaşık yıl verir; gün/ay yok)	arayuz	dil	orta	حدود # (TDV سال تقریبی می‌دهد؛ روز/ماه نیست)
+# yılı takvimde yoktur; milada (# Ocak MS #) gidildi	arayuz	anlam	orta	سال # در تقویم وجود ندارد؛ به آغاز تاریخ میلادی (# ژانویه # میلادی) منتقل شد
+Milattan önce için eksi ya da MÖ yazın: -# · MÖ # · -#. # milada (MS #) götürür.	arayuz	anlam	orta	برای پیش از میلاد علامت منفی یا «MÖ» بنویسید: -# · MÖ # · -#. عدد # به آغاز تاریخ میلادی (# میلادی) می‌برد.
+Ekim # (# günlük kuşatma ve baskının ardından)	arayuz	anlam	orta	اکتبر # (پس از # روز محاصره و یورش)
+AÇIK	arayuz	terim	orta	روشن
+Açık — her değişimde yeniden çerçevele	arayuz	terim	orta	روشن — در هر تغییر دوباره قاب‌بندی کن
+Kapalı (önerilen)	arayuz	terim	orta	خاموش (پیشنهادی)
+# denetlenen=1400 hatali=18 dogrulanamadi=0

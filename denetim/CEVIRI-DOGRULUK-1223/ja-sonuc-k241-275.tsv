@@ -1,0 +1,10 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_P0057:1919-06-28:0#b	olay_b	ad	yuksek	Isparta, スパルタ (Sparta) diye çevrilmiş; イスパルタ olmalı
+OLAYLAR_P0068B:1788-05-10:0#b,OLAYLAR_P0068B:1789-12-03:0#b	olay_b	ad	orta	"Cezayirli" lakabı アルジェリア人 (Cezayir uyruklu) olmuş; ジェザイルリ・ガーズィー・ハサン・パシャ
+KRONOLOJI_ALMAN_KUCUK_DEVLETLER:1871-01-21:0#d	olay_d	terim	orta	"Kammer der Reichsräte" 国務院 olmuş; 帝国参事院(上院)
+OLAYLAR_ORTACAG_YER_SONRASI:1052-01-01:0#b,OLAYLAR_ORTACAG_YER_SONRASI:1088-01-01:0#b,OLAYLAR_ORTACAG_YER_SONRASI:1096-01-01:0#b	olay_b	cevrilmemis	orta	katakana ad aktarımı
+OLAYLAR:1362-03:0#d,OLAYLAR:1402-07-28:0#d,OLAYLAR:1461-08-15:0#d,OLAYLAR:1475-06-06:0#d,OLAYLAR:1517-01-22:0#d,OLAYLAR:1534-11-28:0#d,OLAYLAR:1538-09-28:0#d,OLAYLAR:1783-04-19:0#d,OLAYLAR:1821-03-06:0#d,OLAYLAR:1821-04-02:0#d,OLAYLAR:1878-07-13:0#d,OLAYLAR:1881-05-12:0#d,OLAYLAR:1913-05-30:0#d,OLAYLAR:1918-10-30:0#d,OLAYLAR_ANTIK_MISIR_NUBYA:-0022-01-01:0#d,OLAYLAR_ANTIK_MISIR_NUBYA:-0331-01-01:0#d	olay_d	cevrilmemis	orta	katakana ad aktarımı
+OLAYLAR:1839-11-03:0#d	olay_d	anlam	orta	Ferman döneme adını verdi anlamı bozulmuş; この勅令は改革の時代「タンジマート時代」(1839〜1876年)の名の由来となった
+OLAYLAR_2S_0918:1889-01-01:0#d	olay_d	ad	orta	tr "II. Yohannes" diyor, çeviri ヨハンネス4世; tarihçe doğrusu IV görünüyor, Türkçe kaynak kontrol edilmeli
+OLAYLAR_ANTIK_MISIR_NUBYA:-1456-01-01:0#d	olay_d	anlam	orta	Bağımlılık yönü ters okunuyor (Mısır Kenan'a bağlı gibi); カナンと南シリアのエジプトへの従属を恒久的なものとし
+# denetlenen=1400 hatali=26 dogrulanamadi=0
