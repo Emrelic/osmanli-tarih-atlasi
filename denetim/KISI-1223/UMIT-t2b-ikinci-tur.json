@@ -1,0 +1,226 @@
+[
+{
+"denetim": {
+"parti": "t2b (ikinci tur, UMIT, MACAIR 23 emri)",
+"tarih": "2026-12-23",
+"hukumdarlar": [
+{
+"hukumdar": "XIV. Louis",
+"eski_kaynak": "J. Lough, New Cambridge Modern History (1961) yalnız yayınevi özeti; Château de Versailles kurumsal ölüm sayfası; Kaiser, French History 33/1 (2019) görünen özet; Voltaire Vakfı sayfası. Hepsi paywall/özet, kartların hepsi yayin_adayi=false.",
+"yeni_kaynak": "Guy Rowlands, 'Louis XIV (France) (1638-1715; Ruled 1643-1715)', Europe, 1450 to 1789: Encyclopedia of the Early Modern World (imzalı, tam metin, encyclopedia.com/people/history/french-history-biographies/louis-xiv); Jean Chagnon, Les Mémoires de Louis XIV dans l'historiographie, UQAM yüksek lisans tezi, Kasım 2010 (archipel.uqam.ca/3747/1/M11561.pdf, s.29-37 ve 41-47 okundu).",
+"degisen_alanlar": "kisi: ölüm günü 1715-09-01 artık imzalı akademik kaynaktan (Rowlands); Versailles yeri, 10 Ağustos 1715 Marly/kangren ve 08.15 ayrıntıları ÇIKARILDI (yalnız kurumsal sayfadaydı); eser/gorev dolduruldu; dogum ve f BOŞ (kaynaklar çelişir/imzalı kaynakta gün yok). kimdir: yeniden yazıldı, yayin_adayi false->true. hatirlandi: Kaiser eleştirisi yerine Chagnon tezi (Voltaire, Saint-Simon, Michelet, Lavisse, Gaxotte, bugünkü tarihçiler), yayin_adayi false->true.",
+"yayin_adayi": {"kimdir": true, "hatirlandi": true},
+"okunamayan": "Lough NCMH bölüm metni (paywall), Treccani (içerik yüklenmedi), Kaiser tam metin (paywall); Chagnon Bertrand/Labatut/Chaline bölümleri okunmadı."
+},
+{
+"hukumdar": "I. Elizabeth",
+"eski_kaynak": "Collinson, ODNB açılış özeti (paywall, tam metin okunmadı); Treccani 'Elisabetta I' (yalnız yıl); McLaren, Reviews in History 329 (bu turda 403 verdi, okunamadı).",
+"yeni_kaynak": "J. A. Cannon, 'Elizabeth I', The Oxford Companion to British History (imzalı madde, tam metin okundu, encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/elizabeth-i); gün teyidi için imzasız Encyclopedia of World Biography (Gale) ve IHR 'History in Focus: Elizabeth I and James VI and I' (archives.history.ac.uk/history-in-focus/Elizabeth/index.html, kurumsal, yazar adı sayfada yok).",
+"degisen_alanlar": "kisi: f 1558-01-01 (yıl) -> 1558-11-17 (Cannon, imzalı); t/olum 1603-01-01 (yıl) -> 1603-03-24 (yalnız imzasız/kurumsal kaynak, ic_not'ta beyanlı); dogum 1533-09-07 aynen kaldı ama artık yalnız imzasız ansiklopediden (Cannon yalnız 'Eylül 1533' der); eser dolduruldu. kimdir: Cannon'a dayalı yeniden yazıldı, false->true. hatirlandi: McLaren/Reviews in History (okunamadı) yerine Cannon'un itibar/tarihyazımı bölümü, false->true.",
+"yayin_adayi": {"kimdir": true, "hatirlandi": true},
+"okunamayan": "ODNB (paywall), Reviews in History 329 (403), ölüm günü için imzalı akademik kaynak bulunamadı; taç giyme günü hiçbir okunan kaynakta yok."
+},
+{
+"hukumdar": "II. Katerina",
+"eski_kaynak": "K. Waliszewski, The Romance of an Empress (1894), kısmi okuma; 'nasıl hatırlandı' kartı kaynak-yok idi (Katerina sentezi eski eserdi).",
+"yeni_kaynak": "John T. Alexander, 'Catherine II', Encyclopedia of Russian History (imzalı); Douglas Smith, 'Catherine II', Encyclopedia of Modern Europe: Europe 1789-1914 (imzalı, çift tarihli); Gary Marker, 'Catherine II (Russia)', Europe, 1450 to 1789: Encyclopedia of the Early Modern World (imzalı). Hepsi tam metin, encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/catherine-ii, .../catherine-ii-0, .../catherine-ii-russia-1729-1796-ruled-1762-1796.",
+"degisen_alanlar": "kisi: dogum 1729-05-02 aynen (Smith: 2 Mayıs, O.S. 21 Nisan); f = 1762-07-09 EKLENDİ (Smith: 9 Temmuz/O.S. 28 Haziran); t/olum BOŞ BIRAKILDI: iki imzalı kaynak çelişir (Smith 17 Kasım/O.S. 6 Kasım, Alexander 16 Kasım); olum_sebep eklendi (felç). kimdir: olay 1762-01-01 (yıl) -> 1762-07-09; yeniden yazıldı, false->true. hatirlandi: kaynak-yok idi, artık üç imzalı kaynakla yazıldı, true.",
+"yayin_adayi": {"kimdir": true, "hatirlandi": true},
+"okunamayan": "Ölüm günü çelişkisi çözülemedi (üçüncü kaynak aranmadı); Alexander (1989) Catherine the Great: Life and Legend kitabı okunmadı."
+},
+{
+"hukumdar": "II. Aleksandr",
+"eski_kaynak": "A. A. Kornilov, Modern Russian History (Kaun çev., 1916), içindekiler ve bir bölüm; 'nasıl hatırlandı' kartı kaynak-yok idi.",
+"yeni_kaynak": "Stephen M. Norris, 'Alexander II', Encyclopedia of Russian History (imzalı, tam metin, encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alexander-ii-0); Peter Waldron, 'Alexander II', Encyclopedia of Modern Europe: Europe 1789-1914 (imzalı, çift tarihli, .../alexander-ii-3).",
+"degisen_alanlar": "kisi: t/olum 1881-03-13 aynen ama artık doğrudan kaynak (Waldron: 13 Mart/O.S. 1 Mart); dogum 1818-04-29 EKLENDİ (Waldron: 29 Nisan/O.S. 17 Nisan); f 1855-03-03 EKLENDİ (Norris O.S. 19 Şubat 1855 + 12 gün, HESAPLA); olum_sebep, eser dolduruldu. kimdir: yeniden yazıldı, false->true. hatirlandi: kaynak-yok idi, artık iki imzalı kaynakla yazıldı, true.",
+"yayin_adayi": {"kimdir": true, "hatirlandi": true},
+"okunamayan": "Mosse (1962) ve Rieber (1971) yalnız madde bibliyografyasında görüldü, okunmadı."
+}
+],
+"brandenburg_takvim": {
+"soru": "Brandenburg tarihleri (Georg Wilhelm 1640 / Friedrich Wilhelm ölümü 1688) Jülyen mi Gregoryen mi?",
+"sonuc": "KISMEN ÇÖZÜLDÜ. Takvim kuralı akademik kaynakla teyitli; tek tek günlerin takvim etiketi akademik kaynakta ÇÖZÜLEMEDİ.",
+"takvim_kurali": "Katharina Habermann (yay.), Die Kalenderbriefe des Georg Albrecht Hamberger im Kontext der Kalenderreform von 1700, Universitätsverlag Göttingen 2012 (OAPEN açık erişim, library.oapen.org/bitstream/handle/20.500.12657/32665/610185.pdf, tam PDF okundu): Protestan Almanya'da 17. yüzyıl boyunca Jülyen sürdü; Corpus Evangelicorum 23 Eylül 1699'da Regensburg'da 'Verbesserter Kalender'i kabul etti, 18 Şubat 1700'ü doğrudan 1 Mart 1700 izledi (s.42); Brandenburg, Saksonya ile birlikte büyük evangelik ülke olarak sayılır (s.100); Friedrich III.'ün Kalenderedikt'i 10 Mayıs 1700 (s.43). Yani Brandenburg'da 1 Mart 1700 öncesi çağdaş yazım Jülyen; 'Verbesserter' Kalender Paskalya hesabında Gregoryen'den ayrılır ama gün sayımı 1 Mart 1700'den itibaren Gregoryen ile aynıdır. 1582-1700 arası fark 10 gündür.",
+"gunler": "Friedrich Wilhelm ölümü: NDB (Oestreich 1961) 9 Mayıs 1688; ADB 7 (Erdmannsdörffer 1878, s.480-497, deutsche-biographie.de tam metin okundu) da 9 Mayıs 1688 (7 Mayıs'taki konsey oturumundan 'iki gün sonra'); ikisi de takvim etiketi vermez. SPSG museum-digital (kurumsal, akademik makale değil) aynı ölümü 29 Nisan 1688 yazar; 29 Nisan Jülyen + 10 gün = 9 Mayıs Gregoryen, yani 9 Mayıs'ın Gregoryen karşılık olduğu ve atlas günü 1688-05-09 ile uyumlu olduğu DESTEKLENİR (çıkarım; 'jul./greg.' etiketi okunan kaynakta yok). Georg Wilhelm ölümü/Friedrich Wilhelm devri 1 Aralık 1640 (NDB ve ADB 'Decbr. 1640'), doğum 16 Şubat 1620: Jülyen karşılığı (21 Kasım 1640, 6 Şubat 1620) hiçbir okunan kaynakta yazılı değil -> ÇÖZÜLEMEDİ.",
+"engel": "Roland Wielen, 'Das Kalender-Edikt des Brandenburgischen Kurfürsten Friedrich III. vom 10. Mai 1700', 2016 (heiDOK 22587): PDF indirmesi Anubis bot doğrulamasına takıldı, atlatılmadı; yalnız özet sayfası okundu (ab 1700 tüm evangelik Reich'ta 'Verbesserter Kalender'). Tam metin okunmadı.",
+"oneri": "Atlas kuralı gereği 1582 sonrası gün Gregoryen: 1688-05-09 uyumlu, değişiklik gerekmez; 1640-12-01 ve 1620-02-16 için 'takvim etiketi teyitsiz' notu kalsın, borca yaz."
+}
+}
+},
+{
+"id": "kisi-xiv-louis",
+"ad": "XIV. Louis (Louis XIV, Güneş Kral)",
+"devlet": "Fransa Krallığı",
+"f": "",
+"t": "1715-09-01",
+"dogum": "",
+"olum": "1715-09-01",
+"olum_sebep": "",
+"gorev": "Fransa kralı (1643-1715); Mazarin'in 9 Mart 1661'deki ölümünden sonra hükümeti bizzat yönetti",
+"eser": "Mazarin sonrası başvezirlik makamını kaldırıp işleri kendisi yürüttü; Colbert'le maliye ve donanmayı (1689'a dek Avrupa'nın en büyük savaş filosu), Le Tellier ve Louvois'yla orduyu (1693'te yaklaşık 330.000 kişi) güçlendirdi; Versailles'ı 1669'dan sonra Avrupa'nın en büyük saray kompleksine dönüştürdü; Eylül 1685 Fontainebleau Fermanı'yla Huguenot haklarını kaldırdı; Augsburg Birliği Savaşı (1688-97) ve İspanya Veraset Savaşı (1701-14) yönetti; Roussillon (1659), Franche-Comté (1674) ve Alsace (1648, 1678) Fransa'ya katıldı (Rowlands).",
+"not": "1638'de Louis XIII ile Anne d'Autriche'in ilk çocuğu olarak doğdu ve dört yaşında tahta çıktı. Mazarin 9 Mart 1661'de ölünce yeni bir birinci bakan beklenirken hükümeti bizzat yönetme kararı aldı. 1 Eylül 1715'te öldü; yerine beş yaşındaki torununun oğlu XV. Louis geçti.",
+"kaynak": "OKUNAN: Guy Rowlands, 'Louis XIV (France) (1638-1715; Ruled 1643-1715)', Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Gale), imzalı madde, bibliyografyasıyla tam metin; https://www.encyclopedia.com/people/history/french-history-biographies/louis-xiv (23.12.2026'da okundu; sayfa numarası yok).",
+"ic_not": "TARİH BEYANI: Gregoryen (Fransa 1582'de geçti), kaynak günü. t: Rowlands 'On his death, on 1 September 1715' (imzalı, akademik). Mazarin ölümü 9 Mart 1661 (Rowlands). DOĞUM BOŞ: Rowlands 'majority ... two days after his thirteenth birthday on 7 September 1651' der (doğum günü cümleden 5 Eylül çıkar ama aynen yazılı değil); imzasız Encyclopedia of World Biography 5 Eylül 1638, imzalı New Catholic Encyclopedia (L. L. Bernard) 16 Eylül 1638 yazar: çelişir, birini seçmedim. F BOŞ: Rowlands tahta çıkış gününü vermez; imzasız EWB '16 Mayıs 1643' yazar, imzasız ve doğrulanmadığı için kullanılmadı. Taç giyme 7 Haziran 1654 (Rowlands). Ölüm yeri ve sebebi Rowlands'ta yok: yazılmadı. Eski kartın Versailles/Marly/kangren/08.15 ayrıntıları yalnız kurumsal siteden geldiğinden çıkarıldı.",
+"tur": "yabanci-hukumdar"
+},
+{
+"tur": "kimdir",
+"id": "kimdir-xiv-louis",
+"baslik": "XIV. Louis kimdir?",
+"olay": [
+"1715-09-01|XIV. Louis öldü"
+],
+"kisa": "XIV. Louis, 1643'ten 1715'e kral kalan, Mazarin'in 1661'deki ölümünden sonra hükümeti bizzat yöneten ve 1 Eylül 1715'te ölen Fransa kralıdır.",
+"metin": "XIV. Louis, Louis XIII ile Anne d'Autriche'in ilk çocuğuydu; 1638'de doğdu, dört yaşında tahta çıktı ve Fronde (1648-1653) yıllarında yetişti. 7 Haziran 1654'te taç giydi. Mazarin 9 Mart 1661'de ölünce kimsenin beklemediği bir kararla yeni birinci bakan atamadı, hükümeti kendisi yürüttü. Colbert'le maliyeyi ve donanmayı, Le Tellier ile Louvois'yla orduyu (1693'te yaklaşık 330.000 kişi) güçlendirdi; Versailles 1669'dan sonra büyük saray kompleksine dönüştü. Eylül 1685'te Fontainebleau Fermanı Huguenotların haklarını kaldırdı. Augsburg Birliği Savaşı (1688-97) ve İspanya Veraset Savaşı (1701-14) saltanatının büyük savaşlarıdır. 1 Eylül 1715'te öldü.",
+"kesinlik": "kesin",
+"kaynak": "OKUNAN: Guy Rowlands, 'Louis XIV (France) (1638-1715; Ruled 1643-1715)', Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Gale), imzalı madde, tam metin; https://www.encyclopedia.com/people/history/french-history-biographies/louis-xiv",
+"ic_not": "Doğum günü ve tahta çıkış günü kaynaklarda çeliştiği/yazılı olmadığı için metne konmadı (bkz. kisi-xiv-louis). Tek imzalı kaynak; ölüm günü ikinci bağımsız akademik kaynakla teyit edilmedi.",
+"yayin_adayi": true
+},
+{
+"tur": "karsi-anlati",
+"id": "hatirlandi-xiv-louis",
+"baslik": "XIV. Louis nasıl hatırlandı?",
+"olay": [
+"1715-09-01|XIV. Louis öldü"
+],
+"kisa": "Voltaire çağını uygarlığın zirvesi saydı, Saint-Simon ve Michelet kralı sert eleştirdi, Lavisse karma bir yargı verdi; bugünkü tarihçiler 19. yüzyılın mahkûmiyetlerini genellikle bırakmıştır.",
+"metin": "Chagnon'un tarihyazımı taramasına göre Voltaire, Le Siècle de Louis XIV'te çağın sanat ve edebiyat parlaklığını öne çıkardı; 1735'te Caumont'a, kralın ‘büyük’ adı hak edip etmediğini bilmediğini ama çağının hak ettiğini yazdı. Saint-Simon kralın ‘firavunvari’ gururunu ve Versailles düzenini kınadı. Michelet onu ‘suçlu’ saydı, yönetimi metreslerin ve cizvitlerin yönetimi olarak tanımladı. Lavisse sert ama ‘ışıltılı kabuğa’ direnemeyen bir yargı verdi; cumhuriyetçi ders kitapları olumsuz imajı yaydı. Gaxotte (1946 sonrası) milliyetçi hayranlıkla yazdı. Chagnon'a göre bugünkü tarihçiler artık cumhuriyetçi mercekle bakmaz. Rowlands krallığı ‘feodalizmin canlandırılması’ saymanın yanıltıcı olduğunu yazar.",
+"kesinlik": "tartismali",
+"kaynak": "OKUNAN: Jean Chagnon, Les Mémoires de Louis XIV dans l'historiographie: l'absolutisme au fil de ses relectures, UQAM yüksek lisans tezi, Kasım 2010, s.29-37 (Saint-Simon sonu, Voltaire, Michelet, Lavisse), s.41-42 (Gaxotte), s.45-47 (bugünkü tarihçiler), https://archipel.uqam.ca/3747/1/M11561.pdf (açık depo, PDF tam metni okundu); Guy Rowlands, Encyclopedia of the Early Modern World (Gale) 'Conclusion' bölümü, https://www.encyclopedia.com/people/history/french-history-biographies/louis-xiv",
+"ic_not": "Voltaire, Saint-Simon, Michelet, Lavisse ve Gaxotte'un kendi metinleri okunmadı; hepsi Chagnon'un aktarımıdır (yüksek lisans tezi, tek yazar). Chagnon'un Bertrand, Labatut ve Chaline bölümleri okunmadı. Çağdaşların (1715 sonrası ilk yargılar) değerlendirmesi: Chagnon yalnız Assaf'a atıfla iki söylem (halk/eleştirel, resmî/övgücü) aktarır, ilk elden okunmadı.",
+"yayin_adayi": true
+},
+{
+"id": "kisi-i-elizabeth",
+"ad": "I. Elizabeth (Elizabeth I, İngiltere)",
+"devlet": "İngiltere Krallığı",
+"f": "1558-11-17",
+"t": "1603-03-24",
+"dogum": "1533-09-07",
+"olum": "1603-03-24",
+"olum_sebep": "",
+"gorev": "İngiltere kraliçesi (1558-1603)",
+"eser": "İlk Parlamentosunda kilise başlığını geri aldı; 1559 sonuna dek Katolik piskoposların hepsi değiştirildi; 1560'ta İskoçya'da Protestan lordları destekledi (Edinburgh Antlaşması), 1562'de Huguenotlara yardım seferi Le Havre'da başarısız oldu; 1570'te Pius V'in fermanıyla tahttan indirilmiş ilan edildi; Mary Stuart 1587'de idam edildi; Temmuz 1588'de İspanya Armadası'nı yendi; son yıllarda Tyrone isyanı ve Essex olayı çıktı; halef olarak İskoçya Kralı James VI'yı gösterdi (Cannon).",
+"not": "Henry VIII ile Anne Boleyn'in kızı olarak Eylül 1533'te Greenwich'te doğdu; annesi 1536'da idam edilince gayrimeşru ilan edildi. 17 Kasım 1558'de tahta çıktı, evlenmedi ve William Cecil'i ilk gün sekreter atadı. 1603'te öldü.",
+"kaynak": "OKUNAN: J. A. Cannon (John Cannon), 'Elizabeth I', The Oxford Companion to British History (Oxford UP), imzalı madde, tam metin; https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/elizabeth-i (23.12.2026'da okundu). Gün teyidi için (imzasız/kurumsal): Encyclopedia of World Biography (Gale, aynı encyclopedia.com sayfası) ve IHR, 'History in Focus: Elizabeth I and James VI and I', Foreword, https://archives.history.ac.uk/history-in-focus/Elizabeth/index.html (yazar adı sayfada yok).",
+"ic_not": "TARİH BEYANI: Jülyen (İngiltere 1752'ye dek), kaynak günü. f: Cannon '17 November 1558' (imzalı); imzasız EWB da 17 Kasım yazar. DOĞUM 7 Eylül 1533 yalnız imzasız EWB'den; Cannon yalnız 'Eylül 1533' der. ÖLÜM 24 Mart 1603 yalnız imzasız EWB ve kurumsal IHR sayfasından ('in the early hours of 24 March 1603, Elizabeth I died at Richmond'); imzalı akademik kaynakta ölüm günü okunmadı, bu yüzden dogum/t günleri 'imzalı teyit bekliyor'. Çift teyit yok. Ölüm sebebi yazılmadı. Taç giyme günü hiçbir okunan kaynakta yok. Eski kartın ODNB/Treccani özetine dayanan ifadeleri kaldırıldı.",
+"tur": "yabanci-hukumdar"
+},
+{
+"tur": "kimdir",
+"id": "kimdir-i-elizabeth",
+"baslik": "I. Elizabeth kimdir?",
+"olay": [
+"1558-11-17|I. Elizabeth tahta çıktı"
+],
+"kisa": "I. Elizabeth, 17 Kasım 1558'de tahta çıkıp 1603'e dek hüküm süren, evlenmeyen ve İngiltere'nin dinî düzenini kuran kraliçedir.",
+"metin": "Elizabeth, Henry VIII ile Anne Boleyn'in kızı olarak Eylül 1533'te Greenwich'te doğdu. Annesi 1536'da idam edilince gayrimeşru sayıldı; 1543 Veraset Yasası onu yeniden mirasçı yaptı. Mary döneminde Wyatt isyanı yüzünden 1554'te Tower'a kapatıldı, sonra Woodstock'ta gözetim altında tutuldu. 17 Kasım 1558'de tahta çıktı; ilk gün William Cecil'i sekreter atadı. Evlenmedi, halef göstermeyi geciktirdi; 1559 sonuna dek Katolik piskoposların hepsi değiştirildi. 1587'de Mary Stuart idam edildi, Temmuz 1588'de İspanya Armadası yenildi. Tyrone isyanı ve Essex'in girişimi son yıllarını karartı; ölürken İskoçya'daki ‘kuzeni’ James VI'yı halef gösterdi. 1603'te öldü.",
+"kesinlik": "kesin",
+"kaynak": "OKUNAN: J. A. Cannon, 'Elizabeth I', The Oxford Companion to British History (Oxford UP), imzalı madde, tam metin; https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/elizabeth-i",
+"ic_not": "Tek imzalı kaynak; ölüm ve doğum günleri bu kartta kullanılmadı (imzalı kaynakta yok). Jülyen takvim. İkinci bağımsız akademik kaynakla teyit yok.",
+"yayin_adayi": true
+},
+{
+"tur": "karsi-anlati",
+"id": "hatirlandi-i-elizabeth",
+"baslik": "I. Elizabeth nasıl hatırlandı?",
+"olay": [
+"1558-11-17|I. Elizabeth tahta çıktı"
+],
+"kisa": "Ölümünden sonra itibarı bir süre düştü, Stuart'lar başarısız oldukça ‘İyi Kraliçe Bess’ altın çağ sayıldı; 20. yüzyıl sonunda eleştirildi, Cannon eleştirilerde kısmi doğruluk, bütününde ise ‘memnun olmama kararlılığı’ görür.",
+"metin": "Cannon'a göre ölümünün hemen ardından itibarı bir süre düştü, sonra Stuart'lar sendeledikçe ‘İyi Kraliçe Bess’in günleri giderek daha altın göründü; 18. yüzyılda Lord Cobham onu Stowe'daki ünlü İngilizler tapınağına Alfred, Shakespeare ve Newton'la birlikte yerleştirdi. 20. yüzyıl sonunda tarihçiler eleştirdi: Armada zaferi ‘hiçbir şeyi çözmedi’, halkına duyduğunu söylediği sevgi ‘sığ ve samimiyetsizdi’, politikaları karışıktı, erteleme sanat hâline gelmişti, dinî düzeni kimseyi memnun etmedi. Cannon bu eleştirilerde ‘bir parça doğruluk’ bulur ama toplamının ‘memnun olmamaya kararlılık’ gösterdiğini yazar; dinî düzenin kökleştiğini, insan seçimindeki isabeti ve imaj bilincini över.",
+"kesinlik": "tartismali",
+"kaynak": "OKUNAN: J. A. Cannon, 'Elizabeth I', The Oxford Companion to British History (Oxford UP), imzalı madde, son bölüm (itibar ve tarihçilerin yargısı); https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/elizabeth-i",
+"ic_not": "Eleştirmenlerin adları Cannon'da verilmez; Neale, Haigh, Collinson ve Camden'in Annales'i okunmadı. McLaren, Reviews in History 329 bu turda 403 verdi: okunmadı (eski karttaki McLaren aktarımı kaldırıldı). Tek imzalı kaynak.",
+"yayin_adayi": true
+},
+{
+"id": "kisi-ii-katerina",
+"ad": "II. Katerina (Büyük Katerina)",
+"devlet": "rusya-imparatorlugu",
+"f": "1762-07-09",
+"t": "",
+"dogum": "1729-05-02",
+"olum": "",
+"olum_sebep": "Felç (Alexander: 'apoplexy'; Smith: 'stroke')",
+"gorev": "Rusya İmparatoriçesi (1762-1796)",
+"eser": "1764'te kilise mülklerini seküler hâle getirdi ve Ukrayna hetmanlığını kaldırdı; 1767'de Nakaz (Büyük Talimat) ve Yasama Komisyonu; Pugachev isyanı (1773-75) sonrası 1775 Eyalet Reformu; 1785 Soylular ve Şehirler Beratları; Küçük Kaynarca (1774), Kırım'ın ilhakı (1783), Yaş (1792); Polonya bölünmeleri (1772, 1793, 1795); Hermitage'ın kuruluşu (Alexander, Smith, Marker).",
+"not": "Anhalt-Zerbst prensesi olarak 2 Mayıs 1729'da Stettin'de doğdu; 1744'te Rusya'ya gelip Ortodoksluğa geçti, 1745'te Büyük Dük Petro'yla evlendi. Elizaveta'nın 5 Ocak 1762'deki ölümüyle Petro III tahta çıktı; Katerina 9 Temmuz (O.S. 28 Haziran) 1762'de Muhafız alaylarının desteğiyle imparatoriçe ilan edildi, Petro günler sonra öldürüldü. Kasım 1796'da öldü.",
+"kaynak": "OKUNAN (hepsi imzalı, tam metin, encyclopedia.com): John T. Alexander, 'Catherine II', Encyclopedia of Russian History, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/catherine-ii ; Douglas Smith, 'Catherine II', Encyclopedia of Modern Europe: Europe 1789-1914, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/catherine-ii-0 ; Gary Marker, 'Catherine II (Russia) (1729-1796; Ruled 1762-1796)', Europe, 1450 to 1789: Encyclopedia of the Early Modern World, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/catherine-ii-russia-1729-1796-ruled-1762-1796",
+"ic_not": "TARİH BEYANI (1582 sonrası; Rusya 1918'e dek Jülyen): atlas günü Gregoryen. Smith çift tarih verir: doğum '2 May (21 April, old style) 1729' (Stettin Prusya, Gregoryen), ilan '9 July (28 June, O.S.) 1762', Elizaveta ölümü '5 January 1762 (25 December 1761, O.S.)', ölüm '17 November (6 November, O.S.) 1796'. Alexander 'April 21, 1729' (O.S.), darbe 'July 9, 1762' (Gregoryen), Elizaveta 'January 5, 1762' (Gregoryen) yazar, yani takvimi tek maddede karışıktır; Marker darbeyi 'late June 1762' (O.S. 28 Haziran ile uyumlu) der. ÖLÜM GÜNÜ ÇELİŞKİSİ: Smith 17 Kasım (O.S. 6 Kasım), Alexander 16 Kasım 1796 ('sudden death on November 16'); Alexander'ın günü Smith'in iki gününe de uymaz; kural gereği biri seçilmedi, t ve olum BOŞ, üçüncü kaynak aranmadı. Taç giyme 3 Ekim 1762 (Alexander; takvim belirtmez) yazılmadı. Eski kartın Waliszewski (1894) dayanağı çıkarıldı; doğum günü yeni kaynaklarla uyuşuyor.",
+"tur": "yabanci-hukumdar"
+},
+{
+"tur": "kimdir",
+"id": "kimdir-ii-katerina",
+"baslik": "II. Katerina kimdir?",
+"olay": [
+"1762-07-09|II. Katerina imparatoriçe ilan edildi"
+],
+"kisa": "II. Katerina, Alman prensesi olarak Rusya'ya gelip 1762'de kocası III. Petro'yu deviren darbeyle imparatoriçe olan ve 1796'ya dek hüküm süren hükümdardır.",
+"metin": "Prenses Sophie Auguste Frederike, 2 Mayıs 1729'da (O.S. 21 Nisan) Prusya'nın Stettin kentinde doğdu; babası Anhalt-Zerbst Prensi Christian August'tu. 1744'te Rusya'ya geldi, Ortodoksluğa geçip Yekaterina Alekseyevna adını aldı, 1745'te Büyük Dük Petro'yla evlendi. Evlilik bir felaketti; 1754'te oğlu Pavel doğdu. Elizaveta 5 Ocak 1762'de ölünce tahta çıkan III. Petro'nun Prusya'yla barış yapması Muhafız subaylarını küstürdü. Katerina, Orlov kardeşler ve Muhafız alaylarının desteğiyle 9 Temmuz (O.S. 28 Haziran) 1762'de imparatoriçe ilan edildi; Petro günler sonra öldürüldü. Nakaz (1767), Eyalet Reformu (1775), Kırım'ın ilhakı (1783) ve Polonya bölünmeleri saltanatını belirledi; 1796'da felçten öldü.",
+"kesinlik": "kesin",
+"kaynak": "OKUNAN: Douglas Smith, 'Catherine II', Encyclopedia of Modern Europe: Europe 1789-1914 (imzalı); John T. Alexander, 'Catherine II', Encyclopedia of Russian History (imzalı); Gary Marker, Europe, 1450 to 1789: Encyclopedia of the Early Modern World (imzalı); hepsi tam metin, encyclopedia.com (bkz. kisi-ii-katerina).",
+"ic_not": "Ölüm günü iki imzalı kaynakta çeliştiği için (16 Kasım / 17 Kasım) metinde yalnız yıl var. Darbe günü Smith ve Alexander'da 9 Temmuz (Gregoryen), O.S. 28 Haziran (Smith); Marker 'Haziran sonu' der: çelişki yok.",
+"yayin_adayi": true
+},
+{
+"tur": "karsi-anlati",
+"id": "hatirlandi-ii-katerina",
+"baslik": "II. Katerina nasıl hatırlandı?",
+"olay": [
+"1762-07-09|II. Katerina imparatoriçe ilan edildi"
+],
+"kisa": "Katerina üç yüzyıldır efsanevi bir figürdür: övgü suçlamayı gölgede bıraktı, iktidara geliş biçimi ise kararsızca yargılanır; uzmanlar aydınlanma mı yoksa polis devleti mi tartışır.",
+"metin": "Alexander'a göre Katerina üç yüzyıl boyunca efsanevi bir statü kazandı; Petro III'ün ölümü onu ‘suç ortağı’ gösterdi, ama uzun saltanatı aşırı övgüyü suçlamanın önüne geçirdi. Horace Walpole ona ‘Kuzeyin Furisi’ ve ‘Semiramis’ dedi. Kendi anılarının ilk yayını 1859'da Londra'daki Rus radikallerinden geldi. Marker'e göre tarihçiler, Nakaz'daki yarı-liberal söylemin samimi mi yoksa ‘iyi düzenlenmiş polis devleti’ eğilimi mi olduğunu hâlâ tartışır; cinsel itibarı uzun süre magazin anekdotuna bırakılmış, yakın zamanda ciddi akademik ilgi görmüştür. Smith onu ‘Rusya tahtındaki tek entelektüel’ sayar, özel yaşamına dair ‘korkunç hikâyeleri’ yabancı düşmanlarının uydurması bilir; Polonya bölünmelerini, sansürü ve köylülerin durumunu saltanatın karanlık yanı sayar.",
+"kesinlik": "tartismali",
+"kaynak": "OKUNAN: John T. Alexander, 'Catherine II', Encyclopedia of Russian History (imzalı); Gary Marker, Europe, 1450 to 1789: Encyclopedia of the Early Modern World (imzalı, ‘Ideology and Enlightenment’ ve ‘A Note on Catherine's Sexuality’); Douglas Smith, Encyclopedia of Modern Europe: Europe 1789-1914 (imzalı, ‘Assessment’); tam metinler, bkz. kisi-ii-katerina",
+"ic_not": "Üç ansiklopedi maddesi; Walpole, Katerina'nın anıları ve Nakaz'ın kendi metinleri okunmadı, aktarımdır. Alexander (1989) Life and Legend kitabı, de Madariaga ve Dixon okunmadı. Smith'in ‘uydurma’ hükmü tek yazarın görüşü; Marker karşıt bir tartışma konusu olarak yalnız Nakaz'ı anar.",
+"yayin_adayi": true
+},
+{
+"id": "kisi-ii-aleksandr",
+"ad": "II. Aleksandr (Çar-Kurtarıcı)",
+"devlet": "rusya-imparatorlugu",
+"f": "1855-03-03",
+"t": "1881-03-13",
+"dogum": "1818-04-29",
+"olum": "1881-03-13",
+"olum_sebep": "Suikastte ikinci bombanın ayaklarının dibinde patlaması; Kış Sarayı'nda büyük kan kaybından öldü (Norris); Waldron: ağır yaralandı, birkaç saat sonra Kış Sarayı'nda öldü.",
+"gorev": "Rusya İmparatoru (1855-1881), ‘Çar-Kurtarıcı’",
+"eser": "19 Şubat 1861 (O.S.) serfliği kaldıran kurtuluş fermanı; 1864'te zemstvo ve yargı reformu (jüri, bağımsız mahkemeler), 1870'te seçimli kent meclisleri, 1874'te zorunlu askerlik reformu; 1863 Polonya ayaklanmasının bastırılması; Orta Asya fetihleri (Taşkent, Semerkant, Hive, Kokand); 1877-78 Rus-Türk Savaşı, San Stefano ve Berlin Kongresi (Norris, Waldron).",
+"not": "17 Nisan (Gregoryen 29 Nisan) 1818'de Moskova'da doğdu; Kırım Savaşı'nın ortasında babası I. Nikola'nın ölümüyle 19 Şubat 1855'te (O.S.) imparator oldu. 1861'de serfliği kaldırdı, 1864-74 arasındaki Büyük Reformları onayladı. 1 Mart 1881'de (O.S.; Gregoryen 13 Mart) Halkın İradesi'nin bombasıyla öldürüldü.",
+"kaynak": "OKUNAN (ikisi imzalı, tam metin, encyclopedia.com): Stephen M. Norris, 'Alexander II', Encyclopedia of Russian History, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alexander-ii-0 ; Peter Waldron, 'Alexander II', Encyclopedia of Modern Europe: Europe 1789-1914, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alexander-ii-3",
+"ic_not": "TARİH BEYANI (1582 sonrası; Rusya 1918'e dek Jülyen; atlas günü Gregoryen, 19. yüzyıl farkı 12 gün). Waldron çift tarih verir: doğum '29 April (17 April, old style) 1818', ölüm '13 March (1 March, O.S.) 1881'. Norris tek tarih ve O.S. kullanır (17 Nisan 1818, 19 Şubat 1855, 1 Mart 1881; Waldron'un O.S. günleriyle birebir uyumlu). t ve dogum Waldron'dan doğrudan Gregoryen. F = Norris'in 19 Şubat 1855 (O.S.) gününe +12 gün = 3 Mart 1855, HESAPLA türetilmiştir, kaynakta Gregoryen karşılığı yazılı değil; Waldron tahta çıkış günü vermez. Kurtuluş fermanı 19 Şubat 1861 (O.S., Norris; Gregoryen karşılığı yazılmadı). Taç giyme 26 Ağustos 1856 (Norris, takvim belirtmez) yazılmadı. Eski kart (Kornilov 1916) yerine geçti.",
+"tur": "yabanci-hukumdar"
+},
+{
+"tur": "kimdir",
+"id": "kimdir-ii-aleksandr",
+"baslik": "II. Aleksandr kimdir?",
+"olay": [
+"1881-03-13|II. Aleksandr suikastte öldü"
+],
+"kisa": "II. Aleksandr, 1855'te Kırım Savaşı'nın ortasında tahta çıkan, 1861'de serfliği kaldıran ve 13 Mart 1881'de (O.S. 1 Mart) bombalı suikastte öldürülen Rus imparatorudur.",
+"metin": "Aleksandr, I. Nikola'nın en büyük oğlu olarak 29 Nisan (O.S. 17 Nisan) 1818'de Moskova'da doğdu; şair Zhukovski'nin eğitimini aldı. Babasının Kırım Savaşı sırasındaki ölümüyle 19 Şubat 1855'te (O.S.) imparator oldu; 1856 Paris Antlaşması savaşı bitirdi. 1856'da Moskova soylularına serflik kaldırılmasının ‘aşağıdan’ değil ‘yukarıdan’ olması gerektiğini söyledi; 1861'de kurtuluş fermanı çıktı. 1864-74 arasında zemstvo, yargı, eğitim ve askerlik reformları yapıldı. 1863 Polonya ayaklanmasını sertçe bastırdı; 1877-78 Rus-Türk Savaşı'nı San Stefano'yla kazandı, Berlin Kongresi kazançları kıstı. 13 Mart (O.S. 1 Mart) 1881'de St. Petersburg'da Halkın İradesi'nin bombasıyla ölümcül yaralandı ve Kış Sarayı'nda öldü.",
+"kesinlik": "kesin",
+"kaynak": "OKUNAN: Stephen M. Norris, 'Alexander II', Encyclopedia of Russian History (imzalı); Peter Waldron, 'Alexander II', Encyclopedia of Modern Europe: Europe 1789-1914 (imzalı); tam metinler, bkz. kisi-ii-aleksandr",
+"ic_not": "Gün: Waldron doğrudan 13 Mart 1881 / O.S. 1 Mart verir, Norris 1 Mart (O.S.) yazar; çelişki yok, çift teyit (iki bağımsız yazar, ikisi de ansiklopedi). Tahta çıkış günü yalnız Norris'te (O.S.) metinde O.S. etiketiyle verildi. Doğum Waldron'dan.",
+"yayin_adayi": true
+},
+{
+"tur": "karsi-anlati",
+"id": "hatirlandi-ii-aleksandr",
+"baslik": "II. Aleksandr nasıl hatırlandı?",
+"olay": [
+"1881-03-13|II. Aleksandr suikastte öldü"
+],
+"kisa": "Aleksandr iki olayla anılır: serfliği kaldırması ve suikastle ölümü; Norris ve Waldron reformları ‘Büyük Reformlar’ olarak överken kralın otokrasiye bağlılığını ve devrimci muhalefeti kendi reformlarının doğurduğunu vurgular.",
+"metin": "Norris'e göre Aleksandr ‘en çok iki olayla’ hatırlanır: serfleri özgürleştirme kararı ve devrimcilerin elinde suikasta uğraması. Serfliğin kaldırılması ona ‘Çar-Kurtarıcı’ adını verdi; Herzen bile ‘Galileli, sen kazandın’ diye haykırdı. Tarihçilerin ‘Büyük Reformlar’ dediği düzenleme Waldron'a göre Petro'dan beri Rusya'nın gördüğü en kapsamlı dizidir; ama Aleksandr kendini ‘kararlı otokrat’ olarak sürdürdü ve Norris reformların radikal hareketi doğurduğunu yazar. Waldron, 1866 suikast girişiminden sonra isteğinin azaldığını, devrimci sayısının az ama etkisinin orantısız olduğunu belirtir. Norris, Zakharova'ya dayanarak 1 Mart'ın Rusya'nın ‘trajik’ 20. yüzyılına giden kanlı yolu başlattığını yazar; ‘Aleksandr'ın trajedisi Rusya'nın trajedisi oldu.’",
+"kesinlik": "tartismali",
+"kaynak": "OKUNAN: Stephen M. Norris, 'Alexander II', Encyclopedia of Russian History (imzalı), giriş ve son bölümler; Peter Waldron, 'Alexander II', Encyclopedia of Modern Europe: Europe 1789-1914 (imzalı); tam metinler, bkz. kisi-ii-aleksandr",
+"ic_not": "Zakharova'nın yargısı Norris'in aktarımıdır, kendi metni (Eklof/Bushnell/Zakharova 1994) okunmadı. Mosse (1962) ve Rieber (1971, 'revisionist view') yalnız madde bibliyografyasında görüldü, okunmadı. Madde yazarlarının görüşü, çağdaşlar (Herzen) alıntısı ikinci elden.",
+"yayin_adayi": true
+}
+]
