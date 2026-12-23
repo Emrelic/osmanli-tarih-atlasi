@@ -233,7 +233,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "1296-01-01|Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti"
   ],
   "kisa": "1296'da Delhi tahtını ele geçirip sultanlığı Güney Hindistan'a kadar genişleten Halacî sultanı.",
-  "metin": "Alâeddin, Halacî hanedanının kurucusu Celâlüddin Fîrûz'un yeğeniydi. Kara'da gücünü pekiştirdikten sonra merkezdeki emirleri ve halkı yanına çekip Delhi üzerine yürüdü ve 1296'da Sultan Alâeddin Muhammed-Şâh adıyla tahta oturdu. Devlet kademelerine atamalar yapıp iktidarını sağlamlaştırdıktan sonra geniş bir fetih siyaseti izledi. Devagiri ve Telingana seferleriyle Dekken'e, ardından en güneydeki Ma'bar kıyılarına uzandı; Hindistan'da Çitor gibi güçlü kaleleri aldı. Onun devrinde Delhi Türk Sultanlığı, kuzeyde Gazne'den güneyde Ma'bar'a uzanan büyük bir imparatorluk oldu.",
+  "metin": "Halacî hanedanından Alâeddin, Kara'da gücünü pekiştirdikten sonra merkezdeki emirleri ve halkı yanına çekip Delhi üzerine yürüdü ve 1296'da Sultan Alâeddin Muhammed-Şâh adıyla tahta oturdu. Devlet kademelerine atamalar yapıp iktidarını sağlamlaştırdıktan sonra geniş bir fetih siyaseti izledi. Devagiri ve Telingana seferleriyle Dekken'e, ardından en güneydeki Ma'bar kıyılarına uzandı; Hindistan'da Çitor gibi güçlü kaleleri aldı. Onun devrinde Delhi Türk Sultanlığı, kuzeyde Gazne'den güneyde Ma'bar'a uzanan büyük bir imparatorluk oldu.",
   "kesinlik": "kesin",
   "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
   "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Sayfa WebFetch ile alıntı istenerek okundu.",
@@ -247,7 +247,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "1296-01-01|Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti"
   ],
   "kisa": "Büyük fatih ve İslam'ı güneye taşıyan hükümdar övgüsü; yanında Çitor'daki katliam emri.",
-  "metin": "Saray şairi ve yazarı Emîr Hüsrev, Alâeddin'in askerî zaferlerini öne çıkarmış ve onu İslam'ın Hindistan'daki yayıcılarından biri olarak tanıtmıştır. Modern tarihçi Halûk Kortel de fetih siyasetiyle devleti muazzam bir imparatorluğa dönüştürdüğünü ve İslam'ı Hindistan'ın en güney ucuna taşıyan ilk Türk hükümdarı olduğunu yazar. Aynı anlatıda karanlık yan da kayıtlıdır: sultan Çitor'u aldıktan sonra şehirdeki Hinduların öldürülmesini emretmiştir. Bu yüzden onu yalnız fetih başarısıyla anmak eksik kalır.",
+  "metin": "Emîr Hüsrev, Alâeddin'in askerî zaferlerini öne çıkarmış ve onu İslam'ın Hindistan'daki yayıcılarından biri olarak tanıtmıştır. Modern tarihçi Halûk Kortel de fetih siyasetiyle devleti muazzam bir imparatorluğa dönüştürdüğünü ve İslam'ı Hindistan'ın en güney ucuna taşıyan ilk Türk hükümdarı olduğunu yazar. Aynı anlatıda karanlık yan da kayıtlıdır: sultan Çitor'u aldıktan sonra şehirdeki Hinduların öldürülmesini emretmiştir. Bu yüzden onu yalnız fetih başarısıyla anmak eksik kalır.",
   "kesinlik": "tartismali",
   "kaynak": "S. Halûk Kortel, 'Delhi Türk Sultanı Alâeddîn Muhammed-Şâh Halacî'nin Hindistan'daki Seferleri', Belleten 62/235 (1998), https://belleten.gov.tr/tam-metin/2478/tur",
   "ic_not": "Kortel tahta çıkışı 22 Zilhicce 695 / 21 Ekim 1296 verir; var olan kişi kaydı TDV'den 21 Aralık 1296 aktarır — ÇELİŞKİ-DEFTERİ adayı, kartta yalnız yıl yazıldı. Sayfa WebFetch ile alıntı istenerek okundu.",
