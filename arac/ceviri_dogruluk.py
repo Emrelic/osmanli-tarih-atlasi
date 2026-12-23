@@ -205,7 +205,12 @@ def kayitlar(dil):
 
 
 def trbul(kaynak, tur, id_, alan):
-    return kaynak["olay" if tur.startswith("olay") else tur].get(id_, {}).get(alan)
+    r = kaynak["olay" if tur.startswith("olay") else tur].get(id_, {}).get(alan)
+    if r is None and tur == "arayuz":
+        # arayüzde kimlik = Türkçe metnin kendisi: çıkarıcının artık aday saymadığı (tek sözcük: ay adı, şablonu
+        # değişmiş, kısa etiket) anahtarın Türkçesi yine kendisidir; boş bırakmak onu doğrulanamaz yapıyordu.
+        return id_
+    return r
 
 
 def tara_dil(dil, kaynak):
@@ -304,6 +309,14 @@ def parti(dil, kay, bayrak, kaynak):
     for f in os.listdir(CIKTI):
         if f.startswith(dil + "-parti-"):
             os.remove(os.path.join(CIKTI, f))
+    yetim = [k for k in sirali if not trbul(kaynak, k[1], k[4], k[5])]
+    yol = os.path.join(CIKTI, dil + "-yetim.json")
+    if os.path.exists(yol):
+        os.remove(yol)
+    if yetim:   # Türkçe kaynağı silinmiş kayıt (olay kimliği artık yok): doğrulanamaz, partiye girmez
+        with open(yol, "w", encoding="utf-8") as f:
+            json.dump([{"id": k[0], "tur": k[1], "ceviri": k[2]} for k in yetim], f, ensure_ascii=False, indent=0)
+    sirali = [k for k in sirali if trbul(kaynak, k[1], k[4], k[5])]
     adet = 0
     for i in range(0, len(sirali), PARTI):
         liste = [{"id": k[0], "tur": k[1], "tr": trbul(kaynak, k[1], k[4], k[5]) or "", "ceviri": k[2],
@@ -311,7 +324,8 @@ def parti(dil, kay, bayrak, kaynak):
         with open(os.path.join(CIKTI, "%s-parti-%03d.json" % (dil, i // PARTI + 1)), "w", encoding="utf-8") as f:
             json.dump(liste, f, ensure_ascii=False, indent=0)
         adet += 1
-    print("%s: %d kayıt (bayraklı %d) → %d parti" % (dil, len(sirali), len(nedeni), adet))
+    print("%s: %d kayıt (bayraklı %d) → %d parti; yetim %d; boş tr %d" % (
+        dil, len(sirali), len(nedeni), adet, len(yetim), sum(1 for k in sirali if not trbul(kaynak, k[1], k[4], k[5]))))
 
 
 def tablo(kaynak):
@@ -416,12 +430,14 @@ def gorunur():
 
 
 def main():
+    global CIKTI
     ap = argparse.ArgumentParser()
     ap.add_argument("komut", choices=("tara", "ornek", "tablo", "gorunur"))
     ap.add_argument("--dil")
     ap.add_argument("--hepsi", action="store_true")
     ap.add_argument("--n", type=int, default=150)
     ap.add_argument("--seed", default="1223")
+    ap.add_argument("--cikti", help="ornek --n 0 parti kökü (ör. ~/Documents/atlas-kaynaklar/ceviri-parti)")
     a = ap.parse_args()
     if a.komut == "gorunur":
         return gorunur()
@@ -440,6 +456,8 @@ def main():
         if a.komut == "tara":
             rows.append(tara(d, kaynak))
         else:
+            if a.cikti:   # repo dışı parti dizini: <kök>/<dil>/ (repoya girmez)
+                CIKTI = os.path.join(os.path.expanduser(a.cikti), d)
             ornek(d, a.n, a.seed, kaynak)
     if a.komut == "tara" and a.hepsi:
         with open(os.path.join(CIKTI, "ozet.tsv"), "w", encoding="utf-8") as f:
