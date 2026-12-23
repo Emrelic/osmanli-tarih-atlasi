@@ -81,7 +81,9 @@
   "tur": "kimdir",
   "id": "kimdir-karl-der-grosse",
   "baslik": "Charlemagne kimdir?",
-  "olay": ["0814-01-28|Charlemagne öldü, Aachen'de gömüldü"],
+  "olay": [
+   "0814-01-28|Charlemagne öldü, Aachen'de gömüldü"
+  ],
   "kisa": "Charlemagne, 768'den 814'e Frank kralı olan, Lombard krallığını alan ve Noel'de Roma'da Romalıların imparatoru ilan edilen hükümdardır.",
   "metin": "NDB'ye göre 2 Nisan 747'de (kaynakta 'kaum 742' notuyla) doğdu. 9 Ekim 768'de Noyon'da tahta çıkarıldı. 774'te Pavia'nın düşüşüyle Lombard krallığını aldı; 772'de Irminsul'u yıktı, Sakson savaşları 804'te iskân tedbirleriyle bitti. 787'de Bavyera dükü Tassilo III'ü boyun eğdirdi, Avar seferleriyle 795/96'da Avarların siyasi gücünü kırdı. Missi dominici, kapitülerler ve 789'da Admonitio generalis'le yönetimi düzenledi, Alcuin'li saray okulunu destekledi. Noel günü Papa Leo III onu taçlandırdı, halk 'Romalıların imparatoru' diye alkışladı. 28 Ocak 814'te Aachen'de öldü ve aynı gün gömüldü.",
   "kesinlik": "tartismali",
@@ -93,31 +95,37 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-karl-der-grosse",
   "baslik": "Charlemagne nasıl hatırlandı?",
-  "olay": ["0814-01-28|Charlemagne öldü, Aachen'de gömüldü"],
+  "olay": [
+   "0814-01-28|Charlemagne öldü, Aachen'de gömüldü"
+  ],
   "kisa": "Einhard'dan başlayarak ideal hükümdar imgesi kuruldu; eleştirel tarihyazımı başarısını dönemin ve sınırlarının ürünü olarak daha ölçülü görür.",
   "metin": "NDB makalesine göre Einhard'ın yaklaşık 830'daki biyografisi Karl'ın 'ideal' imgesini başlattı; makale bu biyografiyi özünde gerçeğe uygun bulur, ama sonraki anılış gerçekten uzaklaştı. Nithard, Karl'ın Frankları ve öteki Almanları iradesine eğebilme gücünü över. Otto III 1000'de mezarını açtı; makale mezarda oturur gömü anlatısını güvenilir saymaz. I. Friedrich 1165'te karşı papa Paschalis III ile Karl'ı aziz ilan ettirdi ve kült Almanya'da, sonra Fransa'da yayıldı. Eleştirel tarihyazımı ise başarılarını zamanına ve sınırlarına bağlı bir güç zirvesi olarak daha sade görür; yine de Batı'yı, özellikle Fransa ve Almanya'yı biçimlendirdiğini kabul eder.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Schieffer, 'Karl der Große', NDB 11 (1977), 'Nachleben' bölümü, https://www.deutsche-biographie.de/sfz70315.html",
-  "ic_not": "NDB'nin tek yazarlı değerlendirmesi; Einhard/Nithard metinlerinin kendisi okunmadı, NDB aktarımıdır. 'Eleştirel tarihyazımı' isimsiz özettir; adı geçen modern tarihçi yok.",
-  "yayin_adayi": true
+  "ic_not": "NDB'nin tek yazarlı değerlendirmesi; Einhard/Nithard metinlerinin kendisi okunmadı, NDB aktarımıdır. 'Eleştirel tarihyazımı' isimsiz özettir; adı geçen modern tarihçi yok. || 23.12.2026 (UMIT, MACAIR emri): NDB tam metin okunmadı (WebFetch özeti; sayfa sonları okunmadı); okunmuş-kaynak şartı karşılanmadığı için yayın adayı bayrağı kapatıldı, sayfa tam okunursa yeniden açılabilir.",
+  "yayin_adayi": false
  },
  {
   "tur": "kimdir",
   "id": "kimdir-karl-v",
   "baslik": "V. Karl kimdir?",
-  "olay": ["1558-09-21|V. Karl Yuste'de öldü"],
+  "olay": [
+   "1558-09-21|V. Karl Yuste'de öldü"
+  ],
   "kisa": "V. Karl, 1519 seçimiyle imparator olan, 1555-56'da tahttan feragat edip Yuste manastırı yanında yaşayan Habsburg hükümdarıdır.",
   "metin": "24 Şubat 1500'de Gent'te doğdu. 1519 imparator seçimi Habsburg'u Fransa ile süren bir çatışmaya soktu. 23 Ekim 1520'de Aachen'de taçlandı, 24 Şubat 1530'da Bologna'da papa tarafından imparator tacı giydi (NDB: papa eliyle yapılan son imparator taçlandırması). 1541'de Cezayir seferine çıktı. 25 Ekim 1555'te Brüksel'de Hollanda meclisi önünde feragat etti; 16 Ocak 1556'da İspanya krallıkları ve Sicilya'nın Felipe'ye devri tamamlandı; imparatorluk unvanı Şubat 1558'de seçmenlerce Ferdinand'a geçti. Son bir buçuk yılını San Jerónimo de Yuste manastırı yanındaki konutta geçirdi ve 21 Eylül 1558'de orada öldü.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Kohler, 'Karl V.', NDB 11 (1977), s.191-211, https://www.deutsche-biographie.de/sfz57292.html",
-  "ic_not": "Tarihler 1582 öncesi, kaynaktaki gibi. 1519 seçim günü okunmadı. Ölüm sebebi okunmadı. NDB metninin son ~83 bin karakteri okunmadı.",
-  "yayin_adayi": true
+  "ic_not": "Tarihler 1582 öncesi, kaynaktaki gibi. 1519 seçim günü okunmadı. Ölüm sebebi okunmadı. NDB metninin son ~83 bin karakteri okunmadı. || 23.12.2026 (UMIT, MACAIR emri): NDB tam metin okunmadı (WebFetch özeti; sayfa sonları okunmadı); okunmuş-kaynak şartı karşılanmadığı için yayın adayı bayrağı kapatıldı, sayfa tam okunursa yeniden açılabilir.",
+  "yayin_adayi": false
  },
  {
   "tur": "karsi-anlati",
   "id": "hatirlandi-karl-v",
   "baslik": "V. Karl nasıl hatırlandı?",
-  "olay": ["1558-09-21|V. Karl Yuste'de öldü"],
+  "olay": [
+   "1558-09-21|V. Karl Yuste'de öldü"
+  ],
   "kisa": "Tarihyazımı V. Karl'ın siyasetini hanedan çıkarı mı, imparatorluk fikri mi yönlendirdi diye tartışır; Brandi ve Rassow bu iki ucu temsil eder.",
   "metin": "NDB makalesi (Kohler) Karl'ın siyasetine dair iki yorumu karşılaştırır: Brandi onu esas olarak 'hanedana bağlı ve bu bakımdan statik bir anlayışın' temsilcisi görür; Rassow ise imparatorluk ve imparatorluk fikrini daha çok öne çıkarır. Makale, Brandi'nin 'büyük plan' kavramını politikanın anahtar parçası sayar, ancak 1543-47'deki imparatorluk siyasetinin tutarlılığının 'belki Brandi tarafından abartıldığını' ekler. Cardauns'tan alıntıyla 1544 ilerleyişini 'savaşı bitirmek için stratejik bir manevradan başka bir şey olmadığı' diye aktarır. Makale ayrıca Karl'ın 1519 seçiminin Fransa ile sürekli çatışmaya yol açtığını söyler.",
   "kesinlik": "tartismali",
@@ -129,7 +137,9 @@
   "tur": "kimdir",
   "id": "kimdir-xiv-louis",
   "baslik": "XIV. Louis kimdir?",
-  "olay": ["1715-09-01|XIV. Louis Versailles'da öldü"],
+  "olay": [
+   "1715-09-01|XIV. Louis Versailles'da öldü"
+  ],
   "kisa": "XIV. Louis, kişisel iktidarını Mazarin'in Mart 1661'deki ölümüyle başlatan ve 1 Eylül 1715'te Versailles'da ölen Fransa kralıdır.",
   "metin": "New Cambridge Modern History'nin Louis XIV bölümünün özeti, kralın kişisel iktidarının kardinal Mazarin'in Mart 1661'deki ölümüyle başladığını yazar; Fronde, monarşinin toparlanması, 1648 Vestfalya ve Pireneler Antlaşması da özet kapsamındadır. Versailles Sarayı'nın sayfasına göre 10 Ağustos 1715'te Marly dönüşünde bacağında ağrı başladı, hekimi Fagon siyatik dedi, sonra kangren belirdi. 25 Ağustos'ta yatağa girdi, bir daha odasından çıkmadı. 1 Eylül 1715'te saat 8.15'ten kısa süre sonra öldü. Kişisel kâğıtlarının çoğunu yaktırmıştı; karakterine dair bilgi daha çok devlet belgeleri ve çağdaş gözlemcilere dayanır.",
   "kesinlik": "tartismali",
@@ -141,7 +151,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-xiv-louis",
   "baslik": "XIV. Louis nasıl hatırlandı?",
-  "olay": ["1715-09-01|XIV. Louis Versailles'da öldü"],
+  "olay": [
+   "1715-09-01|XIV. Louis Versailles'da öldü"
+  ],
   "kisa": "Voltaire 1751'de saltanatı uygarlığın şanlı bir bölümü olarak anıtlaştırdı; Montesquieu ve Challe ise bu görkemin hükümdarı nasıl gizlediğine ve etkilediğine dikkat çeker.",
   "metin": "Thomas Kaiser'in French History'deki eleştirisine göre, Louis kişisel kâğıtlarının çoğunu yaktırdığı için 'Louis XIV arşivi' yoktur; kralın karakteri devlet belgeleri ve çağdaş gözlemcilerle bilinir. İncelenen kitaba göre Voltaire'in Le Siècle de Louis XIV'i saltanatı uygarlığın şanlı bir bölümü olarak 'anıtlaştırır'; kralın kendisi bu patronaj mitolojisinin ardında silik kalır. Montesquieu büyük sanat eserlerini Louis'nin tebaasını 'hipnotize' etme yolu sayar; Robert Challe'a göre ise kralı en çok aldatan, kendi kurdurduğu dalkavukluktur. Voltaire Vakfı sayfası eseri 'dönemin ilk büyük genel anlatımı' sayar.",
   "kesinlik": "tartismali",
@@ -153,7 +165,9 @@
   "tur": "kimdir",
   "id": "kimdir-i-elizabeth",
   "baslik": "I. Elizabeth kimdir?",
-  "olay": ["1603-01-01|I. Elizabeth öldü (yalnız yıl okundu)"],
+  "olay": [
+   "1603-01-01|I. Elizabeth öldü (yalnız yıl okundu)"
+  ],
   "kisa": "I. Elizabeth, 1533'te doğan ve 1558'de tahta çıkıp 1603'te ölen İngiltere kraliçesidir.",
   "metin": "ODNB'nin açılış özeti Elizabeth'in 7 Eylül 1533'te Greenwich Sarayı'nda öğleden sonra doğduğunu ve 10 Eylül'de vaftiz edildiğini yazar; makale başlıkları 'Accession, 1558' ve 'The verdict of posterity' bölümlerini gösterir, ama içerik paywall arkasındadır. Treccani, Henry VIII ile Anne Boleyn'in kızı olduğunu, 1558'de tahta çıktığını ve fanatizme karşı 'ihtiyatlı bir barışma siyaseti' izlediğini yazar. Ölüm günü, taç giyme günü ve ölüm sebebi okunan kaynaklarda görünmedi.",
   "kesinlik": "iddia",
@@ -165,7 +179,9 @@
   "tur": "karsi-anlati",
   "id": "hatirlandi-i-elizabeth",
   "baslik": "I. Elizabeth nasıl hatırlandı?",
-  "olay": ["1603-01-01|I. Elizabeth öldü (yalnız yıl okundu)"],
+  "olay": [
+   "1603-01-01|I. Elizabeth öldü (yalnız yıl okundu)"
+  ],
   "kisa": "Elizabeth'in imgesi daha ölümünden sonra siyasi bir mit olarak kuruldu; Stuart yüzyılında 'küçük İngiltere' ve Protestan kahraman olarak anıldı.",
   "metin": "Anne McLaren'in Reviews in History eleştirisine göre (Watson-Dobson, England's Elizabeth, 2002 ve Doran-Freeman, The Myth of Elizabeth, 2003), Elizabeth'in mitosu 1603 sonrasında idealize edilmiş 'küçük İngiltere' ve İskoç-İngiliz birliğiyle bağlanarak Stuart yüzyılının erken döneminde siyasi anlam kazandı. Foxe ve Spenser mitosu kraliçeyi, özellikle tamamlanmamış Reformasyon konusunda eleştirmek için kullandı; Walsham'a göre 'Protestan Deborah' imgesi 'esnek ve çift ağızlı' idi. Jakoben yazarlar onu ya politik bir prenses ya da Protestan kahraman olarak sundu. Mitin siyasi gücü zamanla azaldı, ama kültürde sürdü.",
   "kesinlik": "tartismali",
@@ -177,19 +193,23 @@
   "tur": "kimdir",
   "id": "kimdir-ii-friedrich",
   "baslik": "II. Friedrich kimdir?",
-  "olay": ["1786-08-17|II. Friedrich Sanssouci'de öldü"],
+  "olay": [
+   "1786-08-17|II. Friedrich Sanssouci'de öldü"
+  ],
   "kisa": "II. Friedrich, 31 Mayıs 1740'ta tahta çıkıp Silezya'yı alan ve Yedi Yıl Savaşları'ndan güçlü çıkan Prusya kralıdır.",
   "metin": "24 Ocak 1712'de Berlin'de doğdu. 1730'da İngiltere'ye kaçış girişimi başarısız oldu, arkadaşı von Katte idam edildi. 1736-40 Rheinsberg yıllarında devlet anlayışını oluşturdu. 31 Mayıs 1740'ta hükûmeti devraldı; aynı yıl Silezya'ya girdi. 1745 Dresden Barışı ile Silezya Prusya'da kaldı; 1756-63 Yedi Yıl Savaşları'ndan (Hubertusburg 1763) çıktı. 5 Ağustos 1772'de Polonya'nın birinci bölüşümü anlaşması yapıldı; 1785'te Fürstenbund kuruldu. Medeni hukuk reformları ve işkencenin kaldırılması dönemidir. 17 Ağustos 1786'da Sanssouci'de öldü.",
   "kesinlik": "kesin",
   "kaynak": "OKUNAN: Stolberg-Wernigerode, 'Friedrich II.', NDB 5 (1961), https://www.deutsche-biographie.de/sfz56983.html",
-  "ic_not": "Ölüm sebebi okunan kısımda yok. NDB metninin son ~25 bin karakteri okunmadı.",
-  "yayin_adayi": true
+  "ic_not": "Ölüm sebebi okunan kısımda yok. NDB metninin son ~25 bin karakteri okunmadı. || 23.12.2026 (UMIT, MACAIR emri): NDB tam metin okunmadı (WebFetch özeti; sayfa sonları okunmadı); okunmuş-kaynak şartı karşılanmadığı için yayın adayı bayrağı kapatıldı, sayfa tam okunursa yeniden açılabilir.",
+  "yayin_adayi": false
  },
  {
   "tur": "karsi-anlati",
   "id": "hatirlandi-ii-friedrich",
   "baslik": "II. Friedrich nasıl hatırlandı?",
-  "olay": ["1786-08-17|II. Friedrich Sanssouci'de öldü"],
+  "olay": [
+   "1786-08-17|II. Friedrich Sanssouci'de öldü"
+  ],
   "kisa": "Çağdaşları ve sonraki tarihçiler onu ya kahraman ya sert bir fatih olarak yorumladı; NDB makalesi hem ölçülü bir değerlendirme hem de kaynakça notları verir.",
   "metin": "NDB makalesi Friedrich'i 'orijinal bir düşünür' saymaz, düşüncelerini çoğunlukla Voltaire'den aldığını söyler; Machiavelli'ye yazdığı çürütmenin 'tamamen başarısız' olduğunu yazar. Silezya'nın fethi ve Polonya'nın bölünmesini G. P. Gooch'un 'modern çağın en sansasyonel suçları' diye nitelediğini aktarır, ama bu yargıyı abartılı bulur. Kaynakça notlarında Mirabeau'nun 1788 tarihli 'De la monarchie prussienne'i 'en önemli çağdaş eleştiri', Macaulay 'İngiliz liberalizmi için tipik', Carlyle 'kahraman kültü', Klopp 'çok eleştirel, Büyük Alman bakış açısı', Elze 'Alman-milliyetçi bakış', Koser 'standart eser' diye anılır. Goethe, Yedi Yıl Savaşı'nın Alman şiirine 'ilk ve yüksek gerçek yaşam içeriği'ni getirdiğini yazmıştı.",
   "kesinlik": "tartismali",
