@@ -1,6 +1,9 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000B:1079-01-01:0":{"b": ["Tutush entered Damascus, the Seljuks of Syria were founded", "b48b38be"], "d": ["Tutush entered the city and founded the Seljuk State of Syria.", "6404e098"]},
+"OLAYLAR_T5_1000B:1080-01-01:0":{"b": ["The emir of Mecca declared allegiance to the Abbasid caliph al-Muqtadī and Sultan Malik-Shah", "38a430a5"], "d": ["The emir of Mecca again became subject to the Abbasid caliph and the Seljuk sultan; this allegiance lasted until Malik-Shah's death (1092).", "41ad14e9"]},
+"OLAYLAR_T5_1000B:1092-01-01:0":{"b": ["On the death of Sultan Malik-Shah the khutba in Mecca returned to the Fatimids", "195a27cd"], "d": ["When the Seljuk Sultan Malik-Shah died, the emir of Mecca again began to have the khutbas read in the name of the Fatimid caliph; Mecca passed to Fatimid suzerainty.", "00e9a74b"]},
 "OLAYLAR_T5_1000B:1097-07-01:0":{"b": ["After the defeat at Dorylaeum, Eskişehir returned to Byzantium", "3f381ee4"], "d": ["Following Kılıcarslan I's withdrawal before the Crusaders, the city again came under Byzantine administration.", "f3155b07"]},
 "OLAYLAR_T5_1000B:1104-06-06:0":{"b": ["Toghtekin founded the Atabegate of Damascus", "f26729c0"], "d": ["After Duqaq's death, the atabeg Toghtekin founded the dynasty of the Burids.", "ac9e7419"]},
 "OLAYLAR_T5_1000B:1150-01-01:0":{"b": ["The Almohads took Meknes", "ee976b41"], "d": ["After long resistance the city came under Almohad rule and was plundered.", "4924b727"]},

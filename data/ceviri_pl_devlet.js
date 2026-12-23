@@ -964,7 +964,7 @@ Ceviri.ekle("pl","devlet",{
 "italyan-karadag":["Włoskie Gubernatorstwo Czarnogóry", "6eb4dc56"],
 "italyan-libya":["Libia Włoska", "471cc99f"],
 "italyan-somali":["Somalia Włoska (Kolonia Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Mandat Głównych Mocarstw Sprzymierzonych i Stowarzyszonych (Saint-Germain, art. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Powiernictwo aliantów (traktat wersalski art. 99/100, traktat z Saint-Germain art. 91)", "c40553b7"],
 "ivrea-markizligi":["Margrabstwo Ivrei", "73ec8ecd"],
 "izlanda":["Islandia", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Islandia (pod koroną norweską/duńską)", "80d6df33"],

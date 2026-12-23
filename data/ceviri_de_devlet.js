@@ -964,7 +964,7 @@ Ceviri.ekle("de","devlet",{
 "italyan-karadag":["Italienisches Gouvernement Montenegro", "6eb4dc56"],
 "italyan-libya":["Italienisch-Libyen", "471cc99f"],
 "italyan-somali":["Italienisch-Somaliland (Kolonie Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Treuhand der Hauptalliierten und Assoziierten Mächte (Saint-Germain, Art. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Alliierte Treuhandschaft (Versailler Vertrag Art. 99/100, Vertrag von Saint-Germain Art. 91)", "c40553b7"],
 "ivrea-markizligi":["Markgrafschaft Ivrea", "73ec8ecd"],
 "izlanda":["Island", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Island (unter norwegischer/dänischer Krone)", "80d6df33"],

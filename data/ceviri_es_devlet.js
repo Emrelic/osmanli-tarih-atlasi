@@ -964,7 +964,7 @@ Ceviri.ekle("es","devlet",{
 "italyan-karadag":["Gobernación italiana de Montenegro", "6eb4dc56"],
 "italyan-libya":["Libia italiana", "471cc99f"],
 "italyan-somali":["Somalia italiana (Colonia de Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Depósito de las Principales Potencias Aliadas y Asociadas (art. 91 de Saint-Germain)", "9b2a7a09"],
+"itilaf-emaneti":["Fideicomiso aliado (Tratado de Versalles, arts. 99/100; Tratado de Saint-Germain, art. 91)", "c40553b7"],
 "ivrea-markizligi":["Marquesado de Ivrea", "73ec8ecd"],
 "izlanda":["Islandia", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Islandia (bajo la corona noruega/danesa)", "80d6df33"],

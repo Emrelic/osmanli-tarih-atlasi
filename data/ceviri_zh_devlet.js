@@ -964,7 +964,7 @@ Ceviri.ekle("zh","devlet",{
 "italyan-karadag":["黑山意大利总督辖区", "6eb4dc56"],
 "italyan-libya":["意属利比亚", "471cc99f"],
 "italyan-somali":["意属索马里（贝纳迪尔殖民地）", "88d48b0e"],
-"itilaf-emaneti":["主要协约及参战国托管（圣日耳曼条约第91条）", "9b2a7a09"],
+"itilaf-emaneti":["协约国托管（《凡尔赛条约》第99/100条，《圣日耳曼条约》第91条）", "c40553b7"],
 "ivrea-markizligi":["伊夫雷亚边疆伯国", "73ec8ecd"],
 "izlanda":["冰岛", "7daf6f7b"],
 "izlanda-norvec-danimarka":["冰岛（挪威/丹麦王冠之下）", "80d6df33"],

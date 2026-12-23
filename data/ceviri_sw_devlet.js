@@ -964,7 +964,7 @@ Ceviri.ekle("sw","devlet",{
 "italyan-karadag":["Ugavana wa Kiitaliano wa Montenegro", "6eb4dc56"],
 "italyan-libya":["Libya ya Kiitaliano", "471cc99f"],
 "italyan-somali":["Somalia ya Kiitaliano (Koloni la Banaadir)", "88d48b0e"],
-"itilaf-emaneti":["Dhamana ya Madola Makuu ya Washirika na Yanayohusiana (Saint-Germain kif. 91)", "9b2a7a09"],
+"itilaf-emaneti":["Udhamini wa Washirika (Mkataba wa Versailles ib. 99/100, Mkataba wa Saint-Germain ib. 91)", "c40553b7"],
 "ivrea-markizligi":["Marquisate ya Ivrea", "73ec8ecd"],
 "izlanda":["Iceland", "7daf6f7b"],
 "izlanda-norvec-danimarka":["Iceland (chini ya taji ya Norway/Denmark)", "80d6df33"],

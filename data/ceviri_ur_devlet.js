@@ -964,7 +964,7 @@ Ceviri.ekle("ur","devlet",{
 "italyan-karadag":["مونٹی نیگرو کی اطالوی گورنری", "6eb4dc56"],
 "italyan-libya":["اطالوی لیبیا", "471cc99f"],
 "italyan-somali":["اطالوی صومالیہ (بنادر کالونی)", "88d48b0e"],
-"itilaf-emaneti":["بڑی اتحادی اور ہم نوا ریاستوں کی امانت (Saint-Germain شق 91)", "9b2a7a09"],
+"itilaf-emaneti":["اتحادیوں کی امانت (معاہدۂ ورسائی، دفعات 99/100، معاہدۂ سینٹ جرمین، دفعہ 91)", "c40553b7"],
 "ivrea-markizligi":["ایورییا کی مارکوئیسیٹ", "73ec8ecd"],
 "izlanda":["آئس لینڈ", "7daf6f7b"],
 "izlanda-norvec-danimarka":["آئس لینڈ (ناروے/ڈنمارک کے تاج تلے)", "80d6df33"],
