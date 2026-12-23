@@ -243,3 +243,23 @@ roma-zama-hannibal-scipio-gorusmesi	data/ekokuma_roma_antik_b_1212.js	kaldı	zay
 tartisma-trabzon-kurulus-1204	data/ekokuma_roma_bizans_1212.js	kaldı	çelişki: 1198/1204
 bizans-mora-fetih-tarihi-862-864	data/ekokuma_roma_bizans_b_1212.js	kaldı	çelişki: atlas günleri teyit edilemedi
 bizans-kariye-tarih-1317	data/ekokuma_roma_bizans_b_1212.js	kaldı	çelişki: atlas maddesi 1321 ile
+bizans-plethon-kanunlar-yakildi-1454	data/ekokuma_roma_bizans_b_1212.js	kaldı	çelişki: Plethon ölüm yılı (Monfasani okunmadı)
+tartisma-roma-kartaca-tuz-serpme-ridley	data/ekokuma_roma_c_1213.js	açıldı	tek ciddi kaynak okunmuş: R. T. Ridley, Classical Philology 81/2 (1986), s. 140-146
+tartisma-david-komnenos-dogu-ittifaki-1459-mektubu	data/ekokuma_roma_c_1213.js	açıldı	tek ciddi kaynak okunmuş: Y. Yücel, Belleten 49, Fatih’in Trabzon’u Fethi Öncesinde Osmanlı-Trabzon-Akkoyunlu İlişkileri
+tartisma-dorduncu-hacli-sapma-kuramlari-harris	data/ekokuma_roma_d_1214.js	kaldı	metin hatası şüphesi: 1198 çağrısı "Mısır’a yönelik ilan edildi" diyor
+tartisma-venedik-misir-gizli-antlasma-hopf-hanotaux	data/ekokuma_roma_d_1214.js	açıldı	tek ciddi kaynak okunmuş: J. Harris, The Debate on the Fourth Crusade (History Compass)
+tartisma-pelagonia-1259-akropolites-ve-mora-kroniki	data/ekokuma_roma_d_1214.js	açıldı	tek ciddi kaynak okunmuş: Á. Török, Byzanz und das Abendland VII (ELTE 2021), s. 375-380
+tartismali-clermont-urbanus-amac-1095	data/ekokuma_tartismali_1214_a.js	kaldı	metinde iç etiket: "bu kartta okunamadığı için eksiktir"
+tartismali-roma-476-cokus-donusum	data/ekokuma_tartismali_1214_a.js	kaldı	okuma eksik ya da kartta yazmıyor: incelemeler araç özetiyle
+tartismali-osmanli-kurulus-gaza-1302	data/ekokuma_tartismali_1214_a.js	kaldı	zayıf kaynak: derleme makaleler, biri yalnız özet
+tartismali-sarikamis-kayip-sorumluluk-1914	data/ekokuma_tartismali_1214_a.js	açıldı	tek ciddi kaynak okunmuş: R. Sadigov, SUTAD 46 (2019), s. 279-302
+tartismali-pereyaslav-konseyi-1654	data/ekokuma_tartismali_1214_b.js	kaldı	zayıf kaynak: Batı okulu lisans dergisinden
+tartismali-marco-polo-koprusu-1937	data/ekokuma_tartismali_1214_b.js	kaldı	okuma eksik ya da kartta yazmıyor: araç özeti; Crowley yalnız ilk sayfa
+tartismali-talas-savasi-751	data/ekokuma_tartismali_1214_b.js	kaldı	zayıf kaynak: sayılar Burhanadin (ikincil)
+tartismali-mogol-istilasi-rus-kiev-1240	data/ekokuma_tartismali_1214_b.js	kaldı	okuma eksik ya da kartta yazmıyor: Ivakin-Komar yalnız özet, Ryan araç özeti
+tartisma-kurulus-gaza-tezi-1299	data/ekokuma_tartisma_1215.js	açıldı	tek ciddi kaynak okunmuş: İ. Gedik - B. Uzun, Akademik Tarih ve Düşünce Dergisi (2026)
+tartisma-halifelik-devri-1517	data/ekokuma_tartisma_1215.js	açıldı	tek ciddi kaynak okunmuş: F. Sümer, Belleten 56/217 (1992), s. 675-701
+tartisma-sehzade-mustafa-1553	data/ekokuma_tartisma_1215.js	kaldı	çelişki: atlas t 5 Ekim, idam 6 Ekim
+tartisma-abdulaziz-olumu-1876	data/ekokuma_tartisma_1215.js	kaldı	çelişki: ölüm günü 4/5 Haziran
+tartisma-genc-osman-katli-1622	data/ekokuma_tartisma_1215.js	kaldı	okuma eksik ya da kartta yazmıyor: yalnız giriş/özet
+tartisma-kardes-katli-kanunname	data/ekokuma_tartisma_1215b.js	kaldı	metin hatası şüphesi: kardeş katli "I. Ahmed ile bırakıldı" (IV. Murad uygulamaları var)
