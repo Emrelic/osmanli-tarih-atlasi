@@ -471,3 +471,5 @@ Eklenen: hanedan 4 (Ottonen NDB14, Babenberger NDB1 1953, Piasten NDB20, Přemys
 Okunamadı: Wellington, Marlborough, Turenne, Condé (Treccani boş); Grant (yazarsız); ODNB/ANB paywall (gövde okunamadı); Zähringer (NDB 28 bulunamadı), Jagiellonen (NDB yok), Struensee (NDB yok). DENENMEDİ: Clemenceau, Thiers, Burghley, Walsingham, Cecil, Sully, Fleury, Choiseul, Pozzo di Borgo, Rurikiden, Tudor.
 ÇELİŞKİ ADAYLARI: Washington ölüm günü Treccani içi tutarsız (12 Aralık hastalık / 14 "settembre"); Hardenberg Yahudi emansipasyon fermanı m-014663 1812-03-11 ↔ NDB yalnız 1812; Caprivi Helgoland-Zanzibar NDB 1 Haziran 1890 ↔ ADB 1 Temmuz 1890; Wenceslas ölümü NDB 929/35 ↔ atlas 0935-09-28 (aralık içinde).
 DUR KARARI: komutan ajanı 3 kart (<4) verdi; ODNB/ANB bu makineden okunamıyor, TDV/Iranica 403. Sonraki: DBF (Clemenceau, Thiers), HLS, ÖBL; tür başına verim düşük.
+
+KARAR (MACAIR 24.12.2026): 5. dalganın 11 kartı yayin_adayi:false kalır (kaynak WebFetch özetinden okundu, tam metin okunmuş koşulu sağlanmıyor). Yayına almadan önce %20 örneklemle tam metin doğrulaması şart. Yeni dalga başlatılmadı; 2. oturum emekli.
