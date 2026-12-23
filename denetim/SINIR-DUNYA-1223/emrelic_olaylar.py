@@ -181,11 +181,25 @@ js = r"""
 const fs=require('fs'),vm=require('vm');
 function yukle(f){const w={};w.window=w;vm.createContext(w);try{vm.runInContext(fs.readFileSync(f,'utf8'),w)}catch(e){process.stderr.write('OKUNAMADI '+f+' '+e.message+'\n')}return w}
 const dv=yukle('data/devletler.js').DEVLETLER.map(d=>({id:d.id,harita:d.harita||'',f:d.f||'',t:d.t||''}));
-const ev=[];
-for(const f of fs.readdirSync('data').filter(x=>/^(olaylar|kronoloji).*\.js$/.test(x))){
-  for(const v of Object.values(yukle('data/'+f))){ if(!Array.isArray(v))continue;
-    for(const e of v){ if(e&&typeof e==='object'&&typeof e.t==='string'&&/^\d{4}-\d\d(-\d\d)?/.test(e.t)&&e.t>='1885'&&e.t<'2002')
-      ev.push({id:e.kimlik||e.id||'',dosya:f,t:e.t,devlet:e.devlet||null,taraflar:e.taraflar||null,tur:e.tur||'',etiket:e.etiket||null,toprak:e.toprak===true,b:e.b||'',d:e.d||'',yer:typeof e.yer==='string'?e.yer:''});}}}
+const ev=[],gorulen=new Set();
+// ozyinelemeli tarama: ic ice diziler + devletler*.js kunye kronolojileri (sahip kunye id'si maddeye eklenir)
+function tara(v,f,sahip,der){
+  if(!v||typeof v!=='object'||der>6)return;
+  if(Array.isArray(v)){for(const x of v)tara(x,f,sahip,der+1);return;}
+  const e=v;
+  if(typeof e.t==='string'&&typeof e.b==='string'){
+    if(/^\d{4}-\d\d(-\d\d)?/.test(e.t)&&e.t>='1885'&&e.t<'2002'){
+      const id=e.kimlik||e.id||'',anah=(sahip||'')+'|'+f+'|'+id+'|'+e.t+'|'+e.b;
+      if(!gorulen.has(anah)){gorulen.add(anah);
+        ev.push({id,dosya:f,sahip:sahip||null,t:e.t,devlet:e.devlet||null,taraflar:e.taraflar||null,tur:e.tur||'',etiket:e.etiket||null,toprak:e.toprak===true,b:e.b,d:e.d||'',yer:typeof e.yer==='string'?e.yer:''});}}
+    return;}
+  const s2=(Array.isArray(e.kronoloji)&&typeof e.id==='string')?e.id:sahip;
+  for(const x of Object.values(e))tara(x,f,s2,der+1);
+}
+for(const f of fs.readdirSync('data').filter(x=>/^(olaylar|kronoloji|devletler).*\.js$/.test(x))){
+  const w=yukle('data/'+f);
+  for(const [k,v] of Object.entries(w)){ if(k!=='window')tara(v,f,null,0); }
+}
 const ot=yukle('data/olay_taraf.js');
 process.stdout.write(JSON.stringify({dv,ev,ot:Object.fromEntries(Object.entries(ot).filter(([k])=>k!=='window'))}));
 """
@@ -211,7 +225,9 @@ for e in atlas['ev']:
         e['g'] = dt.date.fromisoformat(t + '-01' if e['ay'] else t)
     except ValueError:
         continue
-    e['ids'] = set(liste(e['devlet'])) | set(liste(e['taraflar']))
+    e['ids'] = set(liste(e['devlet'])) | set(liste(e['taraflar'])) | set(liste(e['sahip']))
+    # Degismez 2 evreni (arac/denetle.py olaylari_yukle): olaylar*.js + kronoloji_sinir*.js
+    e['d2'] = e['dosya'].startswith(('olaylar', 'kronoloji_sinir'))
     ek = TARAF_EK.get(e['t'] + '|' + e['b'])
     e['ids'] |= set(liste(ek))
     et = ' '.join(liste(e['etiket']))
@@ -238,6 +254,17 @@ def atlas_idleri(kod, gun):
 DIS_AD = {200: r'İngil|Britanya', 220: r'Frans', 325: r'İtalya|Onikiada', 350: r'Yunan', 355: r'Bulgar', 365: r'Rus|Sovyet|SSCB'}
 DIS_ID = {200: ['ingiltere'], 220: ['fransa-cumhuriyet'], 325: ['italya'], 350: ['yunanistan'], 355: ['bulgaristan-kralligi', 'bulgaristan-prensligi'],
           365: ['rusya', 'sovyet-rusya', 'rusya-gecici-hukumet', 'sscb']}
+
+# ELLE INCELEME (genisletilmis evrende yeni secilen maddeler): (gwcode, gun) -> (madde id ya da None, not)
+INCELEME = {
+    (371, '1991-12-26'): ('m-018846', 'mekanik secim Gurcistan ic savasi maddesiydi'),
+    (816, '1954-05-01'): (None, 'mekanik secim Dien Bien Phu teslimi; devletin kurulusunu/sinirini anlatmiyor'),
+    (710, '1950-10-02'): (None, 'mekanik secim Kore Savasi (Yalu gecisi); Tibet degil'),
+    (7351, '1945-08-14'): ('m-018491', 'mekanik secim genel teslim kabulu; Sahalin devri degil (m-018491 de Kuril harekati)'),
+    (6812, '1962-04-03'): (None, 'm-030536 federasyonun ad degisikligi; Dogu Aden Himayesi federasyona girmedi (CShapes supheli)'),
+    (681, '1962-04-03'): (None, 'm-030536 Aden kolonisinin henuz katilmadigi federasyonu anlatiyor'),
+    (6812, '1937-04-01'): (None, 'm-029540 Aden kolonisinin ayrilisi; Dogu Himayesi degil'),
+}
 
 satir = []
 for o in olaylar:
@@ -270,7 +297,13 @@ for o in olaylar:
     rel = [(e, i) for e, i in rel if i]
     guclu = {'devlet-id': 0, 'başlık': 1, 'metin': 2}
     # once toprak/sinir nitelikli ve guclu ilgili, sonra gune yakinlik
-    rel.sort(key=lambda x: (x[1] == 'metin', not x[0]['toprakli'], abs(fark_gun(x[0])), guclu[x[1]], x[0]['ay'], x[0]['id']))
+    rel.sort(key=lambda x: (x[1] == 'metin', not (fark_gun(x[0]) == 0 and not x[0]['ay']), not x[0]['toprakli'],
+                            abs(fark_gun(x[0])), guclu[x[1]], x[0]['ay'], not x[0]['d2'], x[0]['id']))
+    rel2 = [(x, i) for x, i in rel if x['d2']]
+    inc = INCELEME.get((kod, o['gun']))
+    if inc:
+        rel = [(x, i) for x, i in rel if x['id'] == inc[0]]
+        rel2 = [(x, i) for x, i in rel if x['d2']]
     if rel:
         e, ilg = rel[0]
         gf = fark_gun(e)
@@ -301,7 +334,11 @@ for o in olaylar:
         madde_baslik=e['b'].replace('\t', ' ').replace('\n', ' ') if e else '', ilgi_yolu=ilg,
         toprak_nitelikli=('evet' if e['toprakli'] else 'hayır') if e else '', gun_farki=gf,
         atlas_id_var='evet' if var else ('boyasız' if boyasiz else 'hayır'), atlas_idleri='|'.join(tam or boyasiz),
-        hukum=hukum, pencere_disi_en_yakin=yakin))
+        hukum=hukum, pencere_disi_en_yakin=yakin,
+        el_incelemesi=inc[1] if inc else '',
+        madde_dosya=(e['dosya'] + (':' + e['sahip'] if e['sahip'] else '')) if e else '',
+        d2_evreni=('evet' if e['d2'] else 'hayır') if e else '',
+        d2_en_iyi='%s|%s|%+d g|%s|%s' % (rel2[0][0]['id'], rel2[0][0]['t'][:10], fark_gun(rel2[0][0]), rel2[0][0]['dosya'], rel2[0][1]) if rel2 else ''))
 
 satir.sort(key=lambda s: (s['gun'], s['gwcode'], s['tur']), reverse=True)
 KOL = list(satir[0].keys())
@@ -365,6 +402,20 @@ md += ['', '## Yöntem ve sınırlar', '',
        '- ID YOK = o tarihte (±1 yıl) devletler.js + BOYALAR\'da aday künye yok; aday listesi betikte elle (U) ve `cshapes_eslesme.OVR`. Sömürge künyesinin boyası metropol olabilir: "id var" haritada ayrı renk demek değildir.',
        '- Aynı sınır değişimi iki ülkenin satırında ayrı ayrı görünür (ör. Tibet ve Çin 1913-01-01); sayımlar ve 20 lik liste bu çiftleri birleştirmez.',
        '- Kapsam: Kuzey Afrika (Mısır hariç, "ortak"), Okyanusya (Papua, Yeni Gine dahil) ve Rusya/Avrupa içi olaylar alınmadı; bölge dışı ülkelerden yalnız değişen alanı kaba Asya kutusuna >= 200 km2 girenler "ortak" yazıldı (süzülen: %d).' % dis_atlanan,
-       '- Kronoloji evreni: `data/olaylar*.js` + `data/kronoloji*.js` (%d madde, 1885-2001); ay hassasiyetli maddeler ayın 1\'i sayıldı.' % len(EV), '']
+       '- Kronoloji evreni (genişletilmiş): `data/olaylar*.js` + `data/kronoloji*.js` + `data/devletler*.js` künye kronolojileri (%d madde, 1885-2001; künye maddesine sahip künye id\'si eklendi); ay hassasiyetli maddeler ayın 1\'i sayıldı.' % len(EV),
+       '- `madde_dosya`, `d2_evreni`, `d2_en_iyi` sütunları: Değişmez 2 evreni yalnız `olaylar*.js` + `kronoloji_sinir*.js` (`arac/denetle.py` `olaylari_yukle`). Hüküm geniş evrene göredir.', '']
+# eski (dar evren, origin dalindaki ilk tarama) -> yeni
+md += ['## İkinci tur (23 Aralık 2026): evren genişletildi', '',
+       'İlk tarama `devletler.js` künye kronolojilerini okumamıştı. origin/sinir-dunya-kasa-1223 betiği daha dar evren kullanıyor (yalnız `olaylar*` + `kronoloji_sinir*`), bu yüzden alınmadı. Worktree origin/main gerisinde değil (0 commit).', '',
+       '| hüküm | ilk tur | ikinci tur |', '|---|---|---|']
+_c = collections.Counter(s['hukum'] for s in satir)
+md += ['| %s | %d | %d |' % (h, ilk, _c[h]) for h, ilk in zip(H, (53, 32, 45, 7))]
+md += ['', 'Geçişler (ilk -> ikinci, elle inceleme dahil): MADDE YOK -> UYUMLU ve GÜN FARKLI satırlarının tamamı yalnız künye kronolojisindeki maddeye dayanır (`d2_evreni=hayır`): harita/Değişmez 2 açısından madde çekirdekte yok demektir.',
+       'Yalnız Değişmez 2 evreninde ilgili maddesi olan satır: %d; ilgili maddesi yalnız bu evren dışında olan: %d.' % (sum(bool(s['d2_en_iyi']) for s in satir), sum(bool(s['madde_id']) and not s['d2_en_iyi'] for s in satir)),
+       'Elle inceleme ile düzeltilen mekanik eşleşme: %d (`el_incelemesi` sütunu). Öteki satırların başlıkları tek tek doğrulanmadı.' % len(INCELEME), '',
+       '### 1937-04-01 (ingiliz-burma) ve 1921-07-11 (mogolistan) yerleşim kırılmaları', '',
+       '- Geniş evrende VAR: `m-029541` (1937-04-01) ve `m-029284` (1921-07-11), ikisi de yalnız `data/devletler.js` künye kronolojisinde.',
+       '- Değişmez 2 evreninde (`olaylar*.js` + `kronoloji_sinir*.js`) ilgili madde YOK: 1937-04-01 ±30 günde tek madde `m-017988` (Büyük Hamburg Yasası); 1921-07-11 ±30 günde 8 madde var, hiçbiri Moğolistan değil.',
+       '- Bunlar `s:` kırılması: `denetle.py` bunları `d:`/`v:` ihlali olarak değil `2s` borcu olarak (yer/taraf şartıyla) sayar. denetle koşturulmadı.', '']
 open(os.path.join(BURA, 'EMRELIC-OZET.md'), 'w', encoding='utf8', newline='\n').write('\n'.join(md))
 print(len(satir), collections.Counter(s['hukum'] for s in satir), len(EV), dis_atlanan)

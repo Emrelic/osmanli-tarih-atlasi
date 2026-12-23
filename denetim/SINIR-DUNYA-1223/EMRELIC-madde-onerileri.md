@@ -17,6 +17,15 @@ Ama şunlar var:
   dönemleri `f:"1921-07-11"` (12 dönem)** başlıyor; bu iki gün için çekirdekte madde bulamadım
   (olası Değişmez 2 açığı, ölçülmeli). `Gilf el-Kebîr` kaydı `bit:"1925-12-06"` taşıyor.
 
+## İkinci tur notu (23 Aralık 2026, evren genişletildi)
+
+- Zaten var (yalnız `devletler.js` künye kronolojisi, Değişmez 2 evreni dışında): **4. Burma**
+  `m-029541` (1937-04-01) ve **3. Moğolistan** ek önerisi `m-029284` (1921-07-11). Bunlarda yeni
+  metin yazmak yerine künye maddesi çekirdeğe taşınmalı (mükerrer açılmamalı).
+- Hâlâ yok: Tibet 1913 (yakın: `m-016872`, `m-028813`), Tibet 1950-10-07, Moğolistan 1921-03-13,
+  Mısır 1925-12-06 (yakın: `m-017802` 1926-01-01 Cağbub'un İtalyan işgali, anlaşma değil),
+  Endonezya 1969-11-19.
+
 ## 1. Tibet, 1913
 
 - **Gün:** `1913-01-01` (yalnız yıl doğrulandı). Yaygın anılan 13 Şubat 1913 günü, okunabilen
