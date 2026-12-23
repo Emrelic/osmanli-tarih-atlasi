@@ -1,0 +1,222 @@
+[
+ {
+  "id": "kisi-teodorik",
+  "ad": "Teodorik (Teoderico, Ostrogot Kralı)",
+  "devlet": "Ostrogot Krallığı (atlas id'si doğrulanmadı)",
+  "f": "0493-01-01",
+  "t": "0526-08-30",
+  "dogum": "",
+  "olum": "0526-08-30",
+  "olum_sebep": "Kaynakta sebep belirtilmez; Ravenna'da öldü, 70 yaşını biraz aşmıştı",
+  "gorev": "Doğu Gotlarının başı (474'ten), İtalya'da rex (493'ten), Ravenna ve Pavia'da yerleşik",
+  "eser": "Odoacer'ı yenip İtalya'da Got krallığını kurdu; geç imparatorluk bürokrasisini korudu, askerî işleri Gotlara ayırdı; Cassiodorus'un yazdığı mektuplar; Ravenna'da türbesi; Frank karşıtı evlilik ittifakları ağı.",
+  "not": "Yaklaşık 451-455 arasında Pannonia'da doğdu; çocukken Konstantinopolis'te rehine tutuldu. 474'te babası Teodemir'in ölümüyle Gotların tek başı oldu. 488 sonbaharında İtalya'ya yürüdü, Mart 493'te Odoacer'ı öldürüp ordusunca rex ilan edildi; 30 Ağustos 526'da Ravenna'da öldü.",
+  "kaynak": "OKUNAN: Claudio Azzara, 'Teoderico', Dizionario Biografico degli Italiani, c. 95 (2019), tam madde, treccani.it/enciclopedia/teoderico_(Dizionario-Biografico)/ (tam metin indirilip okundu)",
+  "ic_not": "TARİH BEYANI: f = 493: kaynak yalnız 'marzo 493' (Odoacer teslimi) ve 'dieci giorni dopo la resa' der; gün yok, kural gereği 0493-01-01 (yıl düzeyi). Doğum: kaynak 'verosimilmente fra il 451 e il 455'; tek gün yazılmadı, dogum boş. Ölüm 30 Ağustos 526 kaynakta aynen (Jülyen öncesi dönem, çevrilmedi). Olay yıl-gün hassasiyeti: ölüm günü kesin. Tek kaynak okundu, ikinci bağımsız kaynak okunmadı.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-teodorik",
+  "baslik": "Teodorik kimdir?",
+  "olay": [
+   "0526-08-30|Teodorik Ravenna'da öldü, torunu Atalarik varis kaldı"
+  ],
+  "kisa": "Teodorik, 493'ten 526'ya İtalya'ya hükmeden Ostrogot kralıdır.",
+  "metin": "Doğu Got lideri Teodemir'in oğlu Teodorik, 451-455 arasında Pannonia'da doğdu ve çocukken Konstantinopolis'te rehine kaldı. 474'te babasının ölümüyle Gotların başına geçti. Zenon'un onayıyla 488'de İtalya'ya yürüdü, 489'da Adige ve 490'da Adda'da Odoacer'ı yendi, Mart 493'te onu öldürtüp rex ilan edildi. Roma idari yapısını korudu, askerî işleri Gotlara bıraktı, Pavia ve Ravenna'da oturdu. 520'den sonra Roma senatosuyla ilişkisi bozuldu; Boethius ve Symmachus idam edildi. 30 Ağustos 526'da Ravenna'da öldü; yerine küçük torunu Atalarik geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Claudio Azzara, 'Teoderico', Dizionario Biografico degli Italiani, c. 95 (2019), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Ölüm günü kaynakta aynen 30 Ağustos 526; doğum yılı aralık (451-455) olduğu için metne aralık olarak yazıldı. İktidar başlangıcı için kaynakta yalnız ay (Mart 493) var.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-teodorik",
+  "baslik": "Teodorik nasıl hatırlandı?",
+  "olay": [
+   "0526-08-30|Teodorik'in ölümü ve sonraki yargılar"
+  ],
+  "kisa": "Roma-Katolik gelenek onu zalim bir Ariusçu olarak yargıladı, Cermen anlatılarında ise büyük kahraman Dietrich von Bern oldu.",
+  "metin": "Ölümünden kısa süre sonra bellek ikiye ayrıldı. Büyük Gregorius'un Dialogi'sindeki rivayet, Teodorik'i Symmachus ve I. Johannes'in kurbanları tarafından yanardağa atılmış olarak gösterdi; bu, Katolik ve Roma tarafının mahkûmiyetini özetledi ve İtalya'daki anlatıyı uzun süre belirledi. Yakın dönem kaynakları çoğunlukla uzun, adil bir hükümdarlıkla ardından gelen ani bir zulüm dönemini ayırdı; Procopius ise genel olarak olumlu bir değerlendirme yaptı. Orta Çağ Cermen sözlü geleneğinde Dietrich von Bern kahramanına dönüştü (Thidrekssaga, Hildebrandslied, Nibelungenlied). 19-20. yüzyıl Alman kültürü bu 'Cermen kral' imgesini yeniden canlandırdı.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Claudio Azzara, 'Teoderico', Dizionario Biografico degli Italiani, c. 95 (2019), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Tarihyazımı farkı kaynakta açıkça aktarılır; hatırlama ile ilgili ikinci bağımsız kaynak okunmadı. Metinde kullanıcı yorumu yok.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-ii-roger",
+  "ad": "II. Roger (Ruggero II, Sicilya Kralı)",
+  "devlet": "sicilya-kralligi",
+  "f": "1130-12-25",
+  "t": "1154-02-26",
+  "dogum": "1095-12-22",
+  "olum": "1154-02-26",
+  "olum_sebep": "Kaynakta sebep belirtilmez",
+  "gorev": "Kalabriya-Sicilya kontu (babası I. Roger'ın 22 Haziran 1101 ölümünden sonra), Apulia dükü (1127-28), Sicilya kralı (1130)",
+  "eser": "Sicilya Krallığı'nı kurdu; Palermo'da Cappella Palatina; Ariano Assizes'i (1140, 1142); el-İdrisi'ye 'Roger'ın Kitabı'nı yazdırdı; Kuzey Afrika kıyılarında Mahdiya, Trablus dahil fetihler; 1147-49 Bizans'a deniz seferi.",
+  "not": "22 Aralık 1095'te Mileto'da doğdu. 1127-28'de Apulia dukalığını, 1130'da Anakletus II'nin verdiği kral tacını aldı. 26 Şubat 1154'te öldü.",
+  "kaynak": "OKUNAN: Francesco Paolo Tocco, 'Ruggero II, re di Sicilia', Dizionario Biografico degli Italiani, c. 89 (2017), tam madde, treccani.it/enciclopedia/ruggero-ii-re-di-sicilia_(Dizionario-Biografico)/ (tam metin okundu)",
+  "ic_not": "TARİH BEYANI: kral olarak f: kaynak 'investitura il 27 settembre 1130' (Salerno) ve Palermo'da 'nell'imminenza del giorno di Natale, quando fu incoronato' der; 25 Aralık 1130 Noel'e göre çıkarım, kaynakta gün olarak açıkça yazmaz. Papalık tanıması 25 Temmuz 1139 (Mignano). Kaynak metninde Guglielmo'nun ölümü '28 luglio 1227' olarak basılmış, bağlamdan 1127 anlaşılır (baskı hatası). Hepsi 1582 öncesi, çevrilmedi. Tek kaynak okundu. || 23.12.2026 öz-denetim: 25 Temmuz 1139 (II. Innocentius tanıması) okunan DBI maddesinde bulunamadı, çıkarıldı.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ii-roger",
+  "baslik": "II. Roger kimdir?",
+  "olay": [
+   "1154-02-26|Sicilya Kralı II. Roger öldü, oğlu Guglielmo (I. William) ortak kral olarak devam etti"
+  ],
+  "kisa": "II. Roger, 1130'da Sicilya Krallığı'nı kuran Norman hükümdardır.",
+  "metin": "22 Aralık 1095'te Mileto'da doğan Roger, babası I. Roger'ın ölümünden (22 Haziran 1101) sonra annesi Adelasia'nın vesayetinde Kalabriya-Sicilya kontu oldu. 1127'de Salerno'da prens, 1128'de Papa II. Honorius'tan Apulia dukası unvanını aldı. Anakletus II'den kral tacı aldı ve 1130 Noel'inde Palermo'da kral oldu; Ariano meclislerinde (1140, 1142) para reformu ve yasalar çıkardı, el-İdrisi'yi sarayında ağırladı, Kuzey Afrika'da Mahdiya'ya kadar ve Bizans'a karşı Yunanistan'da deniz seferleri yaptı. 26 Şubat 1154'te öldü; 1151'de ortak kral yaptığı Guglielmo halef oldu.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Francesco Paolo Tocco, 'Ruggero II, re di Sicilia', Dizionario Biografico degli Italiani, c. 89 (2017), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Olay günü (ölüm: 26 Şubat 1154) kaynakta aynen. Kral oluş günü ayrı kartta ic_not'ta açıklandı (Noel çıkarımı), bu yüzden olay ölüm olarak seçildi. Metindeki 25 Aralık yazılmadı, 'Noel'inde' denildi. || 23.12.2026 öz-denetim (MACAIR emri): 1139'da II. Innocentius'un tanıması okunan DBI maddesinde bulunamadı, çıkarıldı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ii-roger",
+  "baslik": "II. Roger nasıl hatırlandı?",
+  "olay": [
+   "1154-02-26|II. Roger'ın ölümü ve hakkındaki yargılar"
+  ],
+  "kisa": "Düşmanları ona 'Rex Tyrannus' dedi; modern tarihçiler hoşgörüsünü tartışır.",
+  "metin": "Roger'ın yayılmacı politikaları, birçok düşmanının onu 'Rex Tyrannus' diye nitelemesine yol açtı. Çağdaş Hıristiyan kaynaklara göre amiral Filippo di Mahdia, Müslümanlığını gizlediği için çok ağır bir ölümle cezalandırıldı; Tocco'ya göre ise infaz büyük olasılıkla Bona'nın fethinde kraliyet emirlerine uymadığı için lèse-majesté suçundan verilmiş olabilir. Roger'ın Müslümanlara ve başka kültürlere hoşgörüsü hâlâ tartışılan bir konudur; ona 'mutlak, neredeyse insanüstü bir iktidar anlayışı' atfedilir. Gerçekçi bir portresi yoktur; Martorana mozaiğinde Bizans imparator giysisiyle Tanrı tarafından taç giyerken gösterilir.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Francesco Paolo Tocco, 'Ruggero II, re di Sicilia', Dizionario Biografico degli Italiani, c. 89 (2017), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Hoşgörü tartışması ve Filippo di Mahdia infazının sebebi için kaynakta iki açıklama var (Hıristiyan kaynakların 'sahte din değiştirme' iddiası; yazarın 'lesa majeste' olasılığı); biri seçilmedi. Wieruszowski (Speculum 1963) 'Rex-Tyrannus' çalışması kaynakça listesinde geçer, doğrudan okunmadı. || 23.12.2026 neden-denetimi (MACAIR emri): Tocco (DBI 89, ruggero.txt): 'meritandosi da parte dei molti nemici l'epiteto di Rex Tyrannus' - Papalık ve Bizans'ın bu sıfatı kullandığı yazmıyor (ikisiyle sürtüşme başka cümlelerde anlatılır).",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-ii-friedrich",
+  "ad": "II. Friedrich (Federico II di Svevia, Sicilya Kralı ve Kutsal Roma İmparatoru)",
+  "devlet": "sicilya-kralligi",
+  "f": "1198-05-17",
+  "t": "1250-12-13",
+  "dogum": "1194-12-26",
+  "olum": "1250-12-13",
+  "olum_sebep": "Bağırsak hastalığı (kaynak: 'malattia intestinale'); Sistersiyen giysisiyle öldü",
+  "gorev": "Sicilya Kralı (1198), Roma Kralı (1212-), İmparator (22 Kasım 1220), Kudüs Kralı (1225'ten)",
+  "eser": "Sicilya'da krallık otoritesini yeniden kurdu; Sicilya'da idare ve feodal imtiyaz reformları; Haçlı Seferi'ni aforoza rağmen sürdürdü ve diplomatik yola başvurdu; Papalıkla uzun çatışma; sanat ve bilim himayesi.",
+  "not": "26 Aralık 1194'te Jesi'de doğdu. 17 Mayıs 1198'de annesi Constance tarafından Sicilya kralı olarak taç giydirildi; 22 Kasım 1220'de Roma'da II. Honorius'tan imparatorluk tacını aldı. 13 Aralık 1250'de öldü.",
+  "kaynak": "OKUNAN: Norbert Kamp, 'Federico II di Svevia, imperatore, re di Sicilia e di Gerusalemme, re dei Romani', Dizionario Biografico degli Italiani, c. 45 (1995), tam madde, treccani.it/enciclopedia/federico-ii-di-svevia-imperatore-re-di-sicilia-e-di-gerusalemme-re-dei-romani_(Dizionario-Biografico)/ (tam metin okundu; yer yer kodlama bozuk)",
+  "ic_not": "TARİH BEYANI (hepsi 1582 öncesi, çevrilmedi): doğum 26 Aralık 1194 (kaynak '26dic. 1194'); kral taç giyme 17 Mayıs 1198; imparatorluk tacı 22 Kasım 1220 (Roma); ölüm 13 Aralık 1250 (kaynak 'spirò il 13 dic. 1250'). Almanya kralı seçimi Aralık 1196 ve yeni seçim 5 Aralık 1212 / Mainz'de taç 9 Aralık 1212. Sicilya kralı olarak f, 17 Mayıs 1198 alındı; fiili yönetim 1208'de reşit ilan edilmesiyle başladı (kaynakta yıl). Devlet id'si Sicilya Krallığı olarak yazıldı; imparatorluk unvanı ayrı atlas devleti olabilir. Tek kaynak okundu.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ii-friedrich",
+  "baslik": "II. Friedrich kimdir?",
+  "olay": [
+   "1250-12-13|Sicilya Kralı ve İmparator II. Friedrich öldü, vasiyetiyle Konrad IV varis oldu"
+  ],
+  "kisa": "II. Friedrich, Sicilya kralı ve Kutsal Roma imparatorudur; 1194'te doğdu, 1250'de öldü.",
+  "metin": "Hohenstaufen İmparatoru VI. Heinrich ile Norman Constance'ın oğlu Friedrich, 26 Aralık 1194'te Jesi'de doğdu; babası 1197'de, annesi 27 Kasım 1198'de öldü ve Papa III. Innocentius vasi oldu. 17 Mayıs 1198'de Sicilya kralı olarak taç giydi, 1208'de reşit ilan edildi. 1212'de Alman prensleri onu kral seçti; 22 Kasım 1220'de Roma'da imparatorluk tacını aldı, 1225'te Kudüs kralı unvanını üstlendi. Papa IX. Gregorius onu 29 Eylül 1227'de aforoz etti, ama Haçlı Seferi'ne yine de çıktı. 13 Aralık 1250'de öldü; vasiyetiyle Konrad'ı varis, Manfredi'yi İtalya'da naip bıraktı.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Norbert Kamp, 'Federico II di Svevia...', Dizionario Biografico degli Italiani, c. 45 (1995), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Kaynakta aforoz tarihi '29 settembre' (yıl bu cümlede açıkça yok; bağlam 1227); olay günü bu yüzden ölüm seçildi. Tüm gün tarihleri kaynaktan aynen, Jülyen öncesi çevrilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ii-friedrich",
+  "baslik": "II. Friedrich nasıl hatırlandı?",
+  "olay": [
+   "1250-12-13|II. Friedrich'in ölümü ve sonraki yargılar"
+  ],
+  "kisa": "Düşmanları onu Deccal'in öncüsü saydı, taraftarları ilahî bir göreve sahip gördü; tarihçiler farklı okudu.",
+  "metin": "Aforozdan sonra çıkan geniş polemik yazını, Gioacchino da Fiore'nin kehanetlerine dayanarak imparatoru Deccal'in öncüsü olarak gösterdi; taraftarları ise ona Davud krallığı ve doğu monarşi imgeleriyle bağlanan ilahî bir misyon biçti. Ölümünden sonra yaşadığı sanıldı: Sicilya'da Etna'ya atıldığı, Almanya'da bir dağda uyuduğu söylentileri çıktı ve sahte Friedrich'ler ortaya çıktı; bu uyuyan imparator 1519'dan itibaren Kyffhäuser'de Friedrich I Barbarossa ile özdeşleştirildi. Jacob Burckhardt onu tahtta ilk modern insan olarak gördü; Ernst Kantorowicz (1927) onu mitik bir boyuta yükseltti; yeni araştırma toplumsal ve tarihsel koşullara yöneldi.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Norbert Kamp, 'Federico II di Svevia...', Dizionario Biografico degli Italiani, c. 45 (1995), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Tarihyazımı farkı kaynakta açıkça anlatılır. Burckhardt ve Kantorowicz eserleri doğrudan okunmadı, Kamp'ın aktarımı kullanıldı.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-ii-vittorio-amedeo",
+  "ad": "II. Vittorio Amedeo (Vittorio Amedeo II di Savoia)",
+  "devlet": "savoya",
+  "f": "1675-06-12",
+  "t": "1730-09-03",
+  "dogum": "1666-05-14",
+  "olum": "1732-10-31",
+  "olum_sebep": "Felç nöbeti sonrası kısa ölüm sancısı, Moncalieri'de hapisteyken",
+  "gorev": "Savoya dükü (1675), Sicilya kralı (22 Eylül 1713), Sardunya kralı (1720'den, Sicilya'nın takasıyla)",
+  "eser": "Torino kuşatmasını kaldırdı (Eylül 1706); Utrecht ile Sicilya kralı oldu; 1717'de Devlet Sekreterlikleri, Maliye Konseyi ve ordu reformları; 1720'de Torino Üniversitesi (Ateneo) reformu; soyluluk reformu.",
+  "not": "14 Mayıs 1666'da Torino'da doğdu; babasının 12 Haziran 1675'teki ölümüyle dük oldu, annesi naipti. 22 Eylül 1713'te Sicilya kralı unvanını aldı, 24 Aralık 1713'te Palermo'da taç giydi; 18 Mart 1720'de Sicilya'yı Sardunya ile takas etti. 3 Eylül 1730'da tahtı oğlu III. Carlo Emanuele'ye bıraktı, 31 Ekim 1732'de öldü.",
+  "kaynak": "OKUNAN: Andrea Merlotti, 'Vittorio Amedeo II di Savoia', Dizionario Biografico degli Italiani, c. 99 (2020), tam madde, treccani.it/enciclopedia/vittorio-amedeo-ii-di-savoia_(Dizionario-Biografico)/ (tam metin okundu)",
+  "ic_not": "TARİH BEYANI: f = 12 Haziran 1675 (babası Carlo Emanuele II'nin ölümü); fiilî yönetim 14 Mayıs 1680'de reşit olunca ve 1684 evliliğiyle başladı (kaynak 'A diciotto anni iniziava il proprio regno'). 'f' alanı yalnızca hükümdar olma tarihi olarak alındı. Sicilya kralı 22 Eylül 1713; Quadruple Alliance'a katılım 18 Mart 1720. t = 3 Eylül 1730 (Rivoli'de tahttan çekilme); ölüm 31 Ekim 1732 (akşam 9). Tarihler kaynaktan aynen; Piyemonte 1582 sonrası Gregoryen takvim kullandığı için çevirme yapılmadı (kaynak bunu belirtmez, 'çevrilmedi' olarak yazıldı). Tek kaynak okundu.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ii-vittorio-amedeo",
+  "baslik": "II. Vittorio Amedeo kimdir?",
+  "olay": [
+   "1730-09-03|II. Vittorio Amedeo Rivoli şatosunda tahtı oğlu III. Carlo Emanuele'ye bıraktı"
+  ],
+  "kisa": "II. Vittorio Amedeo, Savoya dükü ve Sicilya, sonra Sardunya kralıdır.",
+  "metin": "14 Mayıs 1666'da Torino'da doğan Vittorio Amedeo, babasının 12 Haziran 1675'teki ölümüyle dük oldu; annesinin naipliği sürdü. 1684'te Anne d'Orléans ile evlenip kendi yönetimini başlattı, Dokuz Yıl Savaşı ve İspanya Veraset Savaşı'nda ittifak değiştirdi; 1706 Eylül'ünde Prens Eugen ile Torino kuşatmasını kaldırdı. Utrecht sonrası 22 Eylül 1713'te Sicilya kralı oldu, 1720'de Sicilya'yı Sardunya ile takas etti. Askerî, idari, mali ve eğitim reformları yaptı. 3 Eylül 1730'da tahttan çekildi, sonra tahtı geri almak isteyince oğlunun emriyle tutuklandı, 31 Ekim 1732'de Moncalieri'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Andrea Merlotti, 'Vittorio Amedeo II di Savoia', Dizionario Biografico degli Italiani, c. 99 (2020), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Tutuklama kaynakta '28 settembre' olarak geçer, yıl açık yazılmaz (bağlamdan 1731); bu nedenle metinde tarih verilmedi. Olay günü kaynaktan aynen: 3 Eylül 1730.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ii-vittorio-amedeo",
+  "baslik": "II. Vittorio Amedeo nasıl hatırlandı?",
+  "olay": [
+   "1732-10-31|II. Vittorio Amedeo'nun ölümü ve sonraki yargılar"
+  ],
+  "kisa": "Çağdaşları onu Avrupa'nın en politik hükümdarlarından biri saydı; Savoya tarihyazımı onu İtalyan birliğinin öncüsü yaptı.",
+  "metin": "Merlotti'ye göre Avrupa kültürü onu hemen 18. yüzyılın en büyük hükümdarlarından biri olarak tanıdı: 1762 tarihli 'The modern part of an universal history' onu 'çağının en politik prensi' diye niteledi, Voltaire 'Siècle de Louis XIV'de 'politik prens' ve 'cesur savaşçı' dedi, ama hem prens hem general olarak hataları olduğunu da yazdı; 1786 Fransızca bir tarihte yasa koyuculuğu Prusya Kralı ve II. Katerina'yla birlikte anıldı. Savoya yanlısı (sabaudista) tarihyazımı ise 1706 zaferini İtalyan birliği sürecinin başlangıcı saydı; Merlotti, Avrupa kültürünün tanımının buna göre 'kısmen daha doğru' olduğunu belirtir. İngiliz elçi Molesworth (1722) onu üstün ve her şeyi bilen biri olarak anlattı.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Andrea Merlotti, 'Vittorio Amedeo II di Savoia', Dizionario Biografico degli Italiani, c. 99 (2020), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Tarihyazımı farkı (Avrupa kültürü ile Savoyacı tarihyazımı) kaynakta açıkça yer alır. Voltaire, Molesworth ve Universal History alıntıları Merlotti üzerinden aktarıldı; birincil metinler doğrudan okunmadı. Savoyacı tarihyazımı kaynakta 'storiografia sabaudista' olarak geçer.",
+  "yayin_adayi": true
+ },
+ {
+  "id": "kisi-ii-vittorio-emanuele",
+  "ad": "II. Vittorio Emanuele (Vittorio Emanuele II di Savoia, İtalya Kralı)",
+  "devlet": "italya",
+  "f": "1861-03-17",
+  "t": "1878-01-09",
+  "dogum": "1820-03-14",
+  "olum": "1878-01-09",
+  "olum_sebep": "Sıtma ateşi (kaynak: 'febbre malarica'), Roma'da öğleden sonra",
+  "gorev": "Sardunya Kralı (1849'dan), İtalya Kralı (17 Mart 1861)",
+  "eser": "1849'da Moncalieri Bildirisi ile Statuto'yu korudu; Cavour'la 1859 Fransa-Piyemonte savaşı; Garibaldi ile Teano görüşmesi (25 Ekim 1860); 1866'da Prusya ile ittifak, Veneto'nun alınması; 20 Eylül 1870 Roma'nın alınışı.",
+  "not": "14 Mart 1820'de Torino'da doğdu. 1849'da Charles Albert'in tahttan çekilmesiyle Sardunya kralı oldu. 17 Mart 1861'de parlamento onu 'İtalya Kralı' olarak tanıdı; 9 Ocak 1878'de Roma'da öldü.",
+  "kaynak": "OKUNAN: Paolo Colombo, 'Vittorio Emanuele II di Savoia, re d'Italia', Dizionario Biografico degli Italiani, c. 100 (2020), tam madde, treccani.it/enciclopedia/vittorio-emanuele-ii-di-savoia-re-d-italia_(Dizionario-Biografico)/ (tam metin okundu)",
+  "ic_not": "TARİH BEYANI: f = 17 Mart 1861 (parlamentonun 'Vittorio Emanuele II, re d'Italia per grazia di Dio e volontà della Nazione' formülünü benimsemesi); parlamento 18 Şubat 1861'de açıldı. Sardunya kralı olarak başlangıç kaynakta yalnız '1849' (gün yok). Tüm tarihler Gregoryen, kaynaktan aynen. Tek kaynak okundu.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ii-vittorio-emanuele",
+  "baslik": "II. Vittorio Emanuele kimdir?",
+  "olay": [
+   "1861-03-17|Parlamento Vittorio Emanuele II'yi 'İtalya Kralı' olarak tanıdı"
+  ],
+  "kisa": "II. Vittorio Emanuele, 1849'dan Sardunya, 1861'den İtalya kralıdır.",
+  "metin": "14 Mart 1820'de Torino'da doğan Vittorio Emanuele, babası Carlo Alberto'nun 1849'daki tahttan çekilmesiyle Sardunya kralı oldu; Radetzky ile barışı görüştü, Proclama di Moncalieri ile Statuto'yu korudu. Cavour ve Massimo d'Azeglio ile çalıştı, 1859'da Fransa ile birlikte Avusturya'ya savaştı, 25 Ekim 1860'ta Teano'da Garibaldi ile buluştu. 18 Şubat 1861'de açılan parlamento 17 Mart 1861'de onun 'İtalya Kralı' unvanını kabul etti. 1866'da Prusya ile ittifakla Veneto'yu aldı, 20 Eylül 1870'te İtalyan birlikleri Roma'ya girdi. 9 Ocak 1878'de Roma'da sıtma ateşinden öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: Paolo Colombo, 'Vittorio Emanuele II di Savoia, re d'Italia', Dizionario Biografico degli Italiani, c. 100 (2020), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "Olay günü (17 Mart 1861) kaynakta aynen. Doğum 14 Mart 1820, ölüm 9 Ocak 1878 aynı kaynaktan.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ii-vittorio-emanuele",
+  "baslik": "II. Vittorio Emanuele nasıl hatırlandı?",
+  "olay": [
+   "1878-01-09|II. Vittorio Emanuele'nin ölümü ve sonraki yargılar"
+  ],
+  "kisa": "'Re galantuomo' ve 'Padre della Patria' diye anıldı; Colombo'ya göre bu imgenin yanında özel diplomasisi ve harcamaları da vardı.",
+  "metin": "Massimo d'Azeglio onun için 're galantuomo' (dürüst kral) sıfatını türetmişti. Colombo metninde ona 'gran re' ve 'padre della Patria' de denir. Colombo'nun aktardığı ayrıntılar daha karmaşıktır: 1849'daki Radetzky görüşmesi hakkında, genç kralın sadık kalmak için baştan çıkarmaya direndiğini söyleyen 'çok kutlayıcı bir versiyon' doğmuştur; kral parlamento dışı özel 'elçi' ağıyla gizli diplomasi yürütmüş, Garibaldi'yi gizlice silahlandırmış, devlet bütçesinden çok büyük ödenek almış, Roma'yı sevmemiştir. Sardunya kralı numarasının (II) İtalya kralı olunca değiştirilmemesi 'piemontesizzazione' eleştirilerine yol açmış, Colombo bunu hanedan sürekliliği vurgusuyla açıklar.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Paolo Colombo, 'Vittorio Emanuele II di Savoia, re d'Italia', Dizionario Biografico degli Italiani, c. 100 (2020), tam madde, treccani.it (tam metin okundu)",
+  "ic_not": "'Re galantuomo' sıfatı kaynakta d'Azeglio'ya atfedilir; 'padre della Patria' kaynakta yalnız metin içinde geçer (kullanım dönemi belirtilmedi). Mack Smith (1972) gibi biyografiler doğrudan okunmadı. Enciclopedia Italiana (Maturi, 1937) arama özetinde 'eleştirel biyografi eksik' notu bulundu ama tam metin okunmadı. Bu kart için ikinci bağımsız kaynak yok.",
+  "yayin_adayi": true
+ }
+]

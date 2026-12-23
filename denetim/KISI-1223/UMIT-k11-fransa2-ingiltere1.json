@@ -1,0 +1,220 @@
+[
+ {
+  "id": "kisi-louis-xi",
+  "ad": "XI. Louis (Örümcek Kral)",
+  "devlet": "fransa",
+  "f": "1461-01-01",
+  "t": "1483-01-01",
+  "dogum": "1423-01-01",
+  "olum": "1483-01-01",
+  "gorev": "Fransa kralı (1461-1483); önceden Dauphin (veliaht)",
+  "eser": "Burgonya dükü Cesur Charles'ın gücünü kırdı, büyük soyluların isyanlarını bastırdı (Kamu Yararı Birliği, 1464-65), 1475 Picquigny ile İngiliz müdahalesini bitirdi, kraliyet gelirini dörde katladı, yeni sanayi ve devlet işletmeciliği denedi.",
+  "not": "Bourges'da VII. Charles ile Anjoulu Marie'nin oğlu olarak doğdu; 1456'dan babasının ölümüne kadar Burgonya Dükü İyi Philip'in korumasında yaşadı. 1461'de tahta çıktı; bütün prensliklerin tacın otoritesine döndüğü bir krallık bıraktı. Oğlu VIII. Charles halef oldu.",
+  "kaynak": "OKUNAN: 'Louis XI', Encyclopedia of World Biography (Gale; imzasız madde), https://www.encyclopedia.com/people/history/french-history-biographies/louis-xi tam metin; ek okuma listesi: Champion (1927), Kendall (1971), Comines Mémoires.",
+  "ic_not": "Kaynakta gün yok: yalnız yıllar (1423-1483; tahta çıkış 1461 babasının ölümüyle; ölüm 1483). Bu yüzden f/t/dogum/olum YYYY-01-01 (yıl hassasiyeti) olarak yazıldı; gerçek gün değildir. Yazarsız tek ansiklopedi maddesi; ikinci kaynak okunmadı. Encyclopaedia Judaica 'Louis' maddesi (B. Blumenkranz) yalnız 1461-1483 yıllarını doğruladı. Hesapla/hafızadan gün yazılmadı. Atlas olayıyla gün karşılaştırması yapılmadı.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-louis-xi",
+  "baslik": "XI. Louis kimdir?",
+  "olay": [
+   "1483-01-01|XI. Louis öldü, VIII. Charles kral oldu"
+  ],
+  "kisa": "XI. Louis, 1461-1483 arasında Fransa'yı yöneten, büyük soyluları ve Burgonya'yı alt eden 'Örümcek Kral'dır.",
+  "metin": "Louis (1423-1483), VII. Charles'ın oğlu olarak Bourges'da doğdu. Dauphin iken babasına karşı komplolara karıştı; 1456'dan 1461'e Burgonya Dükü İyi Philip'in himayesinde yaşadı. 1461'de babasının ölümüyle tahta çıktı. 1464'te Kamu Yararı Birliği isyanıyla karşılaştı; ödünlerle bunu atlattı. 1475'te Picquigny Antlaşması ile İngiltere'yle ateşkes yaptı; Cesur Charles 1477'de Nancy'de öldü. Louis'in krallığı yeniden birleştirdiği, kraliyet gelirini dörde katladığı ve oğlu VIII. Charles'a dolu bir hazine bıraktığı yazılır. Kaynaklarda gün verilmediği için yalnız yıllar yazıldı.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: 'Louis XI', Encyclopedia of World Biography (Gale; imzasız), https://www.encyclopedia.com/people/history/french-history-biographies/louis-xi tam metin.",
+  "ic_not": "Gün kaynakta yok; olay tarihi yıl hassasiyetinde. Yazarsız tek kaynak; ikinci akademik teyit okunmadı.",
+  "yayin_adayi": false
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-louis-xi",
+  "baslik": "XI. Louis nasıl hatırlandı?",
+  "olay": [
+   "1483-01-01|XI. Louis öldü, VIII. Charles kral oldu"
+  ],
+  "kisa": "Çağdaşı Commynes ona hayranlık ve ürpertiyle bakar; ansiklopedi 'Örümcek Kral' lakabını görünüşüne ve otoriter, vicdansız karakterine bağlar.",
+  "metin": "Çağdaş yazar Philippe de Commynes, Louis'in bilgiye açlığını överek 'hiç kimse onun kadar sürekli dinlemedi, bu kadar konuda bilgi aramadı' der; ömrünü tartarken 'iyi günleri sayılsa, her bir rahat gün karşılığında yirmi gün sıkıntı ve tasa bulunur' diye yazar. Ansiklopedi maddesi 'Örümcek Kral' lakabının hem görünüşünden hem otoriter ve vicdansız karakterinden geldiğini söyler; yöntemlerinin onu sevdirmediğini, vergileri sürekli artırdığını ama soyluların suistimalini acımasızca bastırdığını kaydeder. Aktarılan eleştirel literatürde D. B. Wyndham Lewis'in King Spider'ı 'bilgilendirici ama modası geçmiş' sayılır. Commynes'in kendi metni okunmadı; yalnız madde içindeki alıntılar.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: 'Louis XI', Encyclopedia of World Biography (Gale; imzasız), https://www.encyclopedia.com/people/history/french-history-biographies/louis-xi tam metin (Commynes alıntıları ve ek okuma notları buradan).",
+  "ic_not": "Commynes alıntıları ansiklopedi aracılığıyla (ikinci el); özgün Mémoires okunmadı. Yergi tarafı (Burgonya/Bourbon çağdaşları) ve modern tarihyazımı farkı (Champion, Kendall) okunmadı. Yazarsız tek kaynak.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kisi-henri-iv",
+  "ad": "IV. Henri (Navarralı Henri)",
+  "devlet": "fransa",
+  "f": "1589-08-01",
+  "t": "1610-05-14",
+  "dogum": "1553-12-14",
+  "olum": "1610-05-14",
+  "olum_sebep": "Suikast: François Ravaillac tarafından Paris'te öldürüldü",
+  "gorev": "Navarra kralı (1572'den), Fransa kralı (Bourbon hanedanının ilki)",
+  "eser": "Din savaşlarına son verdi; 1598 Nantes Fermanı ile Huguenotlara vicdan ve ibadet özgürlüğü tanıdı; Sully ile maliyeyi düzeltti; 1598 Vervins barışı; Habsburg'lara karşı ittifaklar kurdu.",
+  "not": "Pau'da Antoine de Bourbon ile Navarra kraliçesi Jeanne d'Albret'in oğlu olarak doğdu. III. Henri'nin suikastından sonra tahta çıktı, Protestanlıktan 25 Temmuz 1593'te vazgeçti; 1594'te tacı giydi. 14 Mayıs 1610'da Ravaillac tarafından öldürüldü.",
+  "kaynak": "OKUNAN: D. R. Penn, 'Henry IV, King of France', New Catholic Encyclopedia (Gale), https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/henry-iv-king-france tam metin (imzalı; doğum Pau 14 Aralık 1553, ölüm 14 Mayıs 1610, 1 Ağustos 1589, 25 Temmuz 1593, 13 Nisan 1598); 'Henry IV 1553-1610 King of France', Gale (imzasız) tam metin (1 Ağustos 1589, taç 1594).",
+  "ic_not": "f: iki okunan kaynak da 1 Ağustos 1589'u verir (NCE: III. Henri'nin suikastı bu gündür; Gale: o gün tahta çıktı); bağımsızlıkları kanıtlanmadı, çift teyit denmedi. Tahtın fiilî devri ayrı gün olabilir; kaynakta ayrı verilmedi. Taç giyme: Gale yalnız '1594'; web aramasında Şubat 1594 için 17 vs 27 çelişkisi göründü (EBSCO vs popüler siteler) ama kaynak okunmadığı için kullanılmadı. Bilimsel kaynakta 27 Şubat/17 Şubat çözülmedi. Doğum günü tek kaynaklı (NCE).",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-henri-iv",
+  "baslik": "IV. Henri kimdir?",
+  "olay": [
+   "1610-05-14|IV. Henri suikastla öldürüldü"
+  ],
+  "kisa": "IV. Henri, Fransa'da din savaşlarını bitiren ve Bourbon hanedanını başlatan, 1610'da Ravaillac'ın hançeriyle ölen kraldır.",
+  "metin": "Henri, 14 Aralık 1553'te Pau'da doğdu; Antoine de Bourbon ile Navarra kraliçesi Jeanne d'Albret'in oğluydu. Annesinin isteğiyle Protestan yetiştirildi, 1572'de Navarra kralı oldu. III. Henri'nin 1 Ağustos 1589'daki suikastıyla tahta çıktı; Katolik Birlik ve İspanya'ya karşı Arques (1589) ve Ivry (1590) zaferlerini kazandı, 25 Temmuz 1593'te Saint-Denis'de Protestanlıktan vazgeçti. 13 Nisan 1598'de Nantes Fermanı'nı yayımladı; aynı yıl Vervins barışı imzalandı. Maliyeyi Sully'yle düzeltti; 1610'da Habsburg'lara karşı sefere hazırlanırken 14 Mayıs'ta Ravaillac tarafından öldürüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: D. R. Penn, 'Henry IV, King of France', New Catholic Encyclopedia (Gale), https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/henry-iv-king-france tam metin.",
+  "ic_not": "Günler NCE'den aynen (hepsi 1582-10-15 sonrası, Gregoryen). Henri'nin tahta çıkış günü (1 Ağustos 1589) III. Henri'nin suikast gününe eşitlenmiştir; ikinci bağımsız kaynak okunmadı. Taç giyme günü kaynaklarda yok (yalnız 1594).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-henri-iv",
+  "baslik": "IV. Henri nasıl hatırlandı?",
+  "olay": [
+   "1610-05-14|IV. Henri suikastla öldürüldü"
+  ],
+  "kisa": "Okunan ansiklopediler onu düzeni ve barışı getiren, Fransa'nın en sevilen liderlerinden biri olarak anar; yergi tarafı okunmadı.",
+  "metin": "New Catholic Encyclopedia'daki madde Henri'nin 'büyüklüğünün' dinî ve siyasî çekişmeler ile yabancı müdahalesiyle yıpranmış Fransa'da düzen ve huzuru yeniden kurmasına dayandığını yazar; Sully'yle maliyenin, tarımın ve sanayinin düzelmesi, kraliyet gücünün güçlenmesi ve Richelieu ile XIV. Louis'in devam ettirdiği programın başlangıcı olarak sunulur. Gale ansiklopedisi onu 'Fransa'nın en popüler liderlerinden biri' sayar ve ülkeyi din savaşlarından sonra birleştirdiğini söyler. Çağdaş Katolik Birlik yazarlarının ya da Protestanların eleştirisi, ayrıca Ravaillac'ın gerekçeleri bu çalışmada okunmadı; bu yüzden hatırlama yalnız olumlu ağırlıklı ansiklopedik anlatıdır.",
+  "kesinlik": "iddia",
+  "kaynak": "OKUNAN: D. R. Penn, 'Henry IV, King of France', New Catholic Encyclopedia (Gale), tam metin; 'Henry IV 1553-1610 King of France', Gale (imzasız), https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/henry-iv-1553-1610-king-france tam metin.",
+  "ic_not": "Çağdaş yergi ve modern tarihyazımı karşılaştırması bulunamadı/okunmadı; yalnız ansiklopedik özet. Tek yönlü olduğu için yayın adayı değil.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kisi-napoleon-i",
+  "ad": "I. Napoléon (Napoléon Bonaparte)",
+  "devlet": "fransa",
+  "f": "1804-05-18",
+  "t": "1815-06-22",
+  "dogum": "",
+  "olum": "1821-05-05",
+  "olum_sebep": "Saint Helena'da uzun süren kanser (EWB: 'long suffering from cancer')",
+  "gorev": "Fransızların imparatoru (1804-1814, 1815 Yüz Gün), Birinci Konsül (1799-1804)",
+  "eser": "Fransız ordularını Avrupa'da zaferden zafere taşıdı (Austerlitz, Jena, Friedland); idarî ve hukukî reformlar (EWB: 'liberalism'i yaydı); 1801 Konkordato; kıta ablukası; 1812 Rusya seferi çöküşü.",
+  "not": "Korsika'da Ajaccio'da doğdu; Toulon kuşatmasıyla ünlendi, 1799 Brumaire darbesiyle iktidara geldi. 18 Mayıs 1804'te imparatorluk kuruldu; Waterloo (18 Haziran 1815) sonrası 22 Haziran'da ikinci kez feragat etti ve Saint Helena'ya sürüldü. 5 Mayıs 1821'de orada öldü.",
+  "kaynak": "OKUNAN: 'Napoleon I', Encyclopedia of World Biography (Gale; imzasız), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/napoleon-i tam metin; J. Leflon, 'Napoleon I', New Catholic Encyclopedia (Gale), https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/napoleon-i tam metin (dinî-politik ağırlıklı).",
+  "ic_not": "DOĞUM ÇELİŞKİSİ: EWB 15 Ağustos 1769, NCE (Leflon) 5 Ağustos 1769 yazar; ikisi okundu, üçüncü kaynak okunmadı; hakemli karar yapılmadı, dogum alanı bu yüzden boş bırakıldı (yalnız yıl 1769 ortak). f: EWB 'İmparatorluk 18 Mayıs 1804'te kuruldu'; NCE taç giyme (coronation) 2 Aralık 1804 (aynı metinde gün ve yıl); f olarak 1804-05-18 yazıldı, 2 Aralık 1804 alternatiftir; hangisinin 'tahta çıkış' sayılacağı karar bekler. t: EWB 4 Nisan 1814 (Fontainebleau feragati), Elba'dan dönüş 21 Mart 1815, ikinci feragat 22 Haziran 1815 (EWB); 1815-06-22 saltanatın fiilî sonu olarak yazıldı, ilk feragat (1814-04-04) alternatiftir. Ölüm 5 Mayıs 1821 iki kaynakta da aynıdır (bağımsızlık kanıtlanmadı; EWB kitap listesi ile NCE farklı yazarlar). Hepsi 1582-10-15 sonrası Gregoryen.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-napoleon-i",
+  "baslik": "I. Napoléon kimdir?",
+  "olay": [
+   "1821-05-05|I. Napoléon Saint Helena'da öldü"
+  ],
+  "kisa": "Napoléon, 1799'da iktidara gelip 1804'te imparator olan, Avrupa'nın haritasını yeniden çizen ve 1821'de sürgünde ölen Fransız komutan ve devlet adamıdır.",
+  "metin": "Napoléon 1769'da Korsika'nın Ajaccio kentinde doğdu (EWB 15 Ağustos, NCE 5 Ağustos der). Toulon kuşatması (1793) ona ulusal ün kazandırdı; 1796'da İtalya Ordusu komutanı oldu ve Campoformio Antlaşması'nı (17 Ekim 1797) imzaladı; 1798'de Mısır'a sefer yaptı. Brumaire darbesi (9 Kasım 1799) ile yönetimi ele geçirdi; 18 Mayıs 1804'te imparatorluk ilan edildi, 2 Aralık 1804'te taç giydi. Austerlitz, Jena, Friedland zaferlerinden sonra kıtaya hâkim oldu; 1812 Rusya seferi ordusunu yok etti. 1814'te feragat etti, Elba'ya sürüldü, 1815'te dönüp Waterloo'da yenildi; Saint Helena'da 5 Mayıs 1821'de öldü.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: 'Napoleon I', Encyclopedia of World Biography (Gale; imzasız) tam metin; J. Leflon, 'Napoleon I', New Catholic Encyclopedia (Gale) tam metin.",
+  "ic_not": "Doğum günü iki kaynakta çelişir (15 vs 5 Ağustos 1769); çözülmedi. f 18 Mayıs vs taç 2 Aralık 1804 ayrımı kayit.ic_not'ta. EWB yazarsızdır; NCE yazarlıdır ama dinî-politik odaklıdır.",
+  "yayin_adayi": false
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-napoleon-i",
+  "baslik": "I. Napoléon nasıl hatırlandı?",
+  "olay": [
+   "1821-05-05|I. Napoléon Saint Helena'da öldü"
+  ],
+  "kisa": "Ansiklopediler onu hem 'tarihin en büyük fatihlerinden' hem hukukî-idarî reformlarıyla liberalizmi yayan biri olarak sunar; dinî tutumu için tanıklar birbirine zıttır.",
+  "metin": "Encyclopedia of World Biography onu 'tarihin en büyük fatihlerinden biri' sayar ve haritayı yeniden çizdiğini, 'değerli idarî ve hukukî reformlarla liberalizmin gelişmesini hızlandırdığını' yazar; kıta ablukasının İmparatorluğun çöküşünde büyük pay sahibi olduğunu söyler. Leflon (New Catholic Encyclopedia) ise sürgündeki dinî tutumu için Las Cases, Gourgaud, Bertrand ve Marchand'ın birbirleriyle çeliştiğini belirtir; vasiyetinde Katolik ölmek istemesini Bertrand 'kamu ahlakına yarar' gerekçesine bağlar, 'her tarihçi bu yorumu kabul etmez'. Papa VII. Pius'un, Konkordato'yu 'Hıristiyanca, kahramanca ve yararlı bir eylem', Savona ve Fontainebleau'yu ise 'insani hırsın sürüklediği hata' saydığı aktarılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: 'Napoleon I', Encyclopedia of World Biography (Gale; imzasız) tam metin; J. Leflon, 'Napoleon I', New Catholic Encyclopedia (Gale) tam metin (son bölüm: Saint Helena).",
+  "ic_not": "Sürgün tanıkları (Las Cases vb.) ve Pius VII sözleri Leflon üzerinden ikinci el; özgün metinler okunmadı. Yergi tarafı (Britanya, Rusya, İspanya çağdaşları) ve modern tarihyazımı (Lefebvre, Thompson) yalnız ek okuma listesinde adı geçer, okunmadı.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kisi-buyuk-alfred",
+  "ad": "Büyük Alfred (Alfred the Great)",
+  "devlet": "wessex",
+  "f": "871-01-01",
+  "t": "899-10-26",
+  "dogum": "849-01-01",
+  "olum": "899-10-26",
+  "gorev": "Wessex kralı (871-899); Danelaw dışındaki bütün İngilizlerin kralı",
+  "eser": "Viking işgaline karşı burh (kale-kent) sistemi, fyrd'in ikiye bölünmesi, donanma; yasa kodu; Pastoral Care, Boethius, Augustine çevirileri ve Anglo-Saxon Chronicle'ın derlenmesi; 886'da Londra'nın geri alınması; 878 Edington zaferi ve Guthrum'un vaftizi.",
+  "not": "849'da Berkshire'da doğdu; ağabeyi Æthelred'in 871'de ölümüyle Wessex kralı oldu. 878'de Edington'da Vikingleri yendi; Guthrum'la antlaşma yaptı. 26 Ekim 899'da öldü ve Winchester'e gömüldü.",
+  "kaynak": "OKUNAN: L. A. Lehtola, 'Alfred the Great', New Catholic Encyclopedia (Gale), https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alfred-great tam metin (imzalı; 'died Oct. 26, 899'); 'Alfred (the Great)', The Oxford Companion to British History (J. Cannon ed.), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alfred tam metin; Anglo-Saxon Chronicle (Ingram/Giles çev., Project Gutenberg #657), 871 ve 901 yıllıkları okundu.",
+  "ic_not": "f: yalnız yıl (871): Anglo-Saxon Chronicle 'Easter'dan sonra Ethered öldü, kardeşi Alfred Wessex krallığını aldı' der; gün yok, bu yüzden 871-01-01 (yıl hassasiyeti). t: NCE 26 Ekim 899; Chronicle (Ingram çevirisinde) 'Tüm Azizler ayinine altı gece kala öldü' der (yıllık başlığı 901, çeviride yıl kayması; Oxford ve NCE 899 verir); 'altı gece kala' ifadesi hesapla 26 Ekim'e denk gelir ama bu hesap çalışmada yapıldı, kaynakta doğrudan yazılı değil. Doğum 849: Oxford (Asser'a dayanarak) ve NCE; gün yok. Tarihler Jülyen (1582 öncesi), çevrilmedi.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-buyuk-alfred",
+  "baslik": "Büyük Alfred kimdir?",
+  "olay": [
+   "899-10-26|Büyük Alfred öldü, oğlu Edward kral oldu"
+  ],
+  "kisa": "Alfred, 871-899 arasında Wessex'i Viking istilasından kurtaran ve İngiliz krallığının temelini atan kraldır.",
+  "metin": "Alfred 849'da Berkshire'da doğdu; kral Æthelwulf'un en küçük oğluydu ve çocukken iki kez Roma'ya gitti. Ağabeyi Æthelred'in 871'deki ölümünden sonra Wessex kralı oldu. 878'de Guthrum'un baskınıyla Athelney'e çekildi; Mayıs 878'de Edington'da Vikingleri yendi, Guthrum vaftiz edildi. Burh sistemi, fyrd'in ikiye bölünmesi ve donanmayla savunmayı yeniden kurdu; 886'da Londra'yı geri aldı. Yasa kodu çıkardı, Pastoral Care gibi eserlerin İngilizceye çevrilmesini sağladı. 26 Ekim 899'da öldü ve Winchester'e gömüldü; Chronicle'a göre yönetimi oğlu Edward devraldı.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: L. A. Lehtola, 'Alfred the Great', New Catholic Encyclopedia (Gale), https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alfred-great tam metin; Anglo-Saxon Chronicle (Ingram çev.) Gutenberg #657.",
+  "ic_not": "Ölüm günü NCE'de 26 Ekim 899; Chronicle'ın 'altı gece kala' ifadesi uyumlu ama yıl çeviride 901 yazılı. Tahta çıkış günü yok (yalnız 871). Jülyen dönemi, çevrilmedi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-buyuk-alfred",
+  "baslik": "Büyük Alfred nasıl hatırlandı?",
+  "olay": [
+   "899-10-26|Büyük Alfred öldü, oğlu Edward kral oldu"
+  ],
+  "kisa": "Popüler anlatı onu ulusal süperkahraman gibi sunar; Oxford maddesi aşırı revizyonistlerin onu daha çok bir propaganda ustası saydığını ve Asser'in kutsallaştırdığını belirtir.",
+  "metin": "The Oxford Companion to British History maddesine göre popüler Alfred imgesi, İngilizleri Vikinglerden kurtaran, birleşik İngiltere'nin mimarı, donanma, ordu ve eğitim reformcusu, kutsal ve tanıması kolay bir 'ulusal süpermen'dir; 'aşırı revizyonistler' ise onun propaganda becerisini öne çıkarıp başarılarını küçültür. Yorum büyük ölçüde Asser'in hagiyografik biyografisine dayanır; metnin gerçekliğine itiraz 1995'te yeniden güçlü biçimde dile getirildi. Maddeye göre Asser, Alfred'in düşünceliliğini 'nevrozla sınırlı' ölçüde abartmıştır; gerçekte 'acımasız, kurnaz bir hükümdar'dı. Abingdon kaynaklarında ise manastır mallarına el koyan biri olarak anılır. NCE ise Arthur Bryant'ın 'Hıristiyan bir devleti kurtardığını ve onu kurtarmaya değer kıldığını' aktarır.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: 'Alfred (the Great)', The Oxford Companion to British History (J. Cannon ed.), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alfred tam metin; L. A. Lehtola, 'Alfred the Great', New Catholic Encyclopedia (Gale) tam metin.",
+  "ic_not": "Oxford Companion'ın bu maddesinin yazarı sayfada ayrı verilmemiş (derleyen J. Cannon); bayrak bu yüzden false. Asser, Smyth (1995) ve Keynes-Lapidge'in kendi metinleri okunmadı; yalnız ansiklopedik özet. Bryant sözü NCE aktarımıdır.",
+  "yayin_adayi": false
+ },
+ {
+  "id": "kisi-william-i",
+  "ad": "I. William (Fatih William)",
+  "devlet": "ingiltere",
+  "f": "1066-12-25",
+  "t": "1087-09-09",
+  "dogum": "1028-01-01",
+  "olum": "1087-09-09",
+  "olum_sebep": "Mantes'te aldığı ölümcül yara (NCE: 'mortal injury received at Mantes')",
+  "gorev": "İngiltere kralı (1066-1087); Normandiya dükü (1035-1087)",
+  "eser": "14 Ekim 1066'da Hastings'te Harold Godwineson'u yendi; İngiltere'yi altı yıllık sert seferlerle boyun eğdirdi (Kuzey'in tahribi 1069-70); Norman soyluları İngiliz toprağına yerleştirdi; Domesday Book; Lanfranc'la kilise reformu.",
+  "not": "Falaise'de doğdu (NCE: 'muhtemelen 1028'; Oxford: 1027/8); 1035'te Normandiya dükü oldu. 25 Aralık 1066'da Westminster'de kral olarak taç giydi. 9 Eylül 1087'de öldü ve Caen'de gömüldü; Normandiya oğlu Robert'a, İngiltere William Rufus'a kaldı.",
+  "kaynak": "OKUNAN: C. Duggan, 'William I, King of England', New Catholic Encyclopedia (Gale), https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/william-i-king-england tam metin (imzalı; taç 25 Aralık 1066, ölüm 9 Eylül 1087); D. R. Bates, 'William I', The Oxford Companion to British History, https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/william-i-conqueror tam metin (imzalı); Anglo-Saxon Chronicle (Ingram çev., Gutenberg #657), 1087 yıllığı ('Meryem'in doğumundan bir gün sonra Normandiya'da öldü').",
+  "ic_not": "Doğum yılı iki imzalı kaynakta farklı: NCE 'muhtemelen 1028', Oxford 1027/8; gün yok, dogum 1028-01-01 (yıl hassasiyeti, belirsiz). Ölüm günü: NCE 'Sept. 9, 1087'; Chronicle 'Nativity of St. Mary'nin ertesi günü' (8 Eylül'ün ertesi = 9 Eylül, bu hesap çalışmada yapıldı) uyumlu; bağımsız iki kaynakla yaklaşık çift teyit, ama 'çift teyit' diye iddia edilmedi. Taç 25 Aralık 1066 NCE'de; ikinci kaynakta (Oxford) taç günü yok. Ölüm yeri: NCE 'Saint-Gervais, France', Chronicle 'Normandiya'; Rouen yazılmadı. Tarihler Jülyen (1582 öncesi), çevrilmedi.",
+  "tur": "yabanci-hukumdar"
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-william-i",
+  "baslik": "Fatih William kimdir?",
+  "olay": [
+   "1066-12-25|Fatih William Westminster'de İngiltere kralı olarak taç giydi"
+  ],
+  "kisa": "William, 1066'da Hastings'te Harold'ı yenip İngiltere kralı olan, 1087'ye dek hüküm süren Normandiya dükü ve Norman fatihtir.",
+  "metin": "Falaise'de doğan William, Normandiya dükü Robert'ın gayrimeşru oğluydu ve 1035'te sekiz yaşında dük oldu. 1047'de Norman isyancıları yendi, 1063'te Maine'i aldı. Edward the Confessor'un vaadine dayanarak 14 Ekim 1066'da Hastings'te Harold Godwineson'u yendi; 25 Aralık 1066'da Westminster'de kral olarak taç giydi. Altı yıl süren sert seferlerle, 1069-70 kışındaki 'Kuzey'in tahribi' dahil, İngiltere'yi boyun eğdirdi; Norman soyluları yeni yönetici sınıf oldu, Domesday Book bu düzeni gösterir. Lanfranc'la kilise düzenlemesi yapıldı. 9 Eylül 1087'de Mantes'te aldığı yarayla öldü ve Caen'de gömüldü.",
+  "kesinlik": "kesin",
+  "kaynak": "OKUNAN: C. Duggan, 'William I, King of England', New Catholic Encyclopedia (Gale) tam metin; D. R. Bates, 'William I', The Oxford Companion to British History tam metin.",
+  "ic_not": "Taç ve ölüm günleri NCE'den, ölüm günü Chronicle ile uyumlu. Doğum yılı 1027/8 belirsiz (metinde verilmedi). Jülyen dönemi.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-william-i",
+  "baslik": "Fatih William nasıl hatırlandı?",
+  "olay": [
+   "1087-09-09|Fatih William öldü, Robert Normandiya'yı, William Rufus İngiltere'yi aldı"
+  ],
+  "kisa": "Çağdaş Anglo-Saxon Chronicle onu bilge ve zengin ama iyilere ılımlı, karşı çıkanlara 'ölçüsüz sert' bir kral olarak yazar; modern ansiklopedi 'aşırı zalim' ama usta bir lider der.",
+  "metin": "Anglo-Saxon Chronicle'ın 1087 yıllığı, William'ı yakından tanıyan bir yazarın ağzından 'çok bilge ve çok zengin', iyi insanlara ılımlı ama iradesine karşı çıkanlara 'ölçüsüzce sert' biri olarak anlatır; piskoposları azletmesini, açgözlülüğünü ve halka yüklediği ağır yükü anlatıp 'Eyvah, bir insan böyle kabarıp herkese hava atmaya nasıl kalkışır!' diye hayıflanır; 'Eyvah, ne sefil ve acıklı bir zamandı!' feryadı ise aynı yıldaki veba ve kıtlık içindir. Yazar aynı zamanda büyük manastırlar yaptırdığını ve ülkeyi manastırlarla doldurduğunu övgüyle anar. D. R. Bates (Oxford Companion), modern bir tarihçi olarak onu güçlü bir kişilik ve zorlu bir savaşçı sayar: 'çoğu kez aşırı zulüm ile savaşta liderliği, bükülmez bir irade ve kurnaz bir siyasi zekâ' birleştirdi; Eski İngiliz soyluları mülksüzleştirmek için Edward'ın vaadini 'zekice, muhtemelen sinik biçimde' bir hukuk çerçevesine soktu.",
+  "kesinlik": "tartismali",
+  "kaynak": "OKUNAN: Anglo-Saxon Chronicle (Ingram/Giles çev.), 1087 yıllığı, Project Gutenberg #657 tam metin; D. R. Bates, 'William I', The Oxford Companion to British History, https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/william-i-conqueror tam metin.",
+  "ic_not": "Chronicle yazarı metinde 'onu yakından gören' biri olarak anılır, adı verilmez (İngilizce çeviri okundu, özgün Eski İngilizce okunmadı). 'Eyvah' yakınması 1086-87 kıtlık/açgözlülük bölümündendir. Norman tarafı kaynakları (William of Poitiers, Jumièges) okunmadı; bu yüzden Normanlar'ın övgü tarafı kapsanmadı ve 'çağdaşların övgü/yergisi' yalnız İngiliz tarafı + Bates'tir. || 23.12.2026 neden-denetimi (MACAIR emri): asc.txt 1087: 'Alas! how wretched and how rueful a time was there!' kıtlık/veba bağlamındadır; William için yakınma 'Alas! that any man should presume so to puff himself up'. Kartta nedensel bağ yanlış eşleşmiş.",
+  "yayin_adayi": true
+ }
+]
