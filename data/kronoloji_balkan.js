@@ -323,7 +323,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Hükümdarlığının 50. yılında Nikola I kendini kral ilan etti; Karadağ Prensliği Karadağ Krallığı'na dönüştü.",
   kaynak:"Darko Dukovski, Povijest srednje i jugoistočne Europe II: 'Godine 1910. Crna Gora je proglašena ustavnom monarhijom s kraljem Nikolom I.'; Istočni Jadran. Povijesni atlas (2017): 'proglasila se kraljevinom 1910'; Srkulj Pregled opće i hrvatske povijesti (1912): '1910. prozove se kraljem' — okunan: 1910 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016838","toprak":false,  odak_yer:["Cetinje","Sofya"], taraflar:["karadag"], t:"1912-08-01", b:"Karadağ-Bulgaristan ittifakı imzalandı", tur:"ittifak",
+{ kimlik:"m-016838","toprak":false,  odak_yer:["Cetinje","Sofya"], taraflar:["karadag"], t:"1912-08-26", b:"Karadağ-Bulgaristan ittifakı imzalandı", tur:"ittifak",
   onem:2, dunya:2, kapsam:"dis", etiket:["ittifak","diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["karadag"], kapsam_genis:true,
   d:"Balkan İttifakı'nın parçalarından Karadağ-Bulgaristan antlaşması ağustosta imzalandı.",
   kaynak:"Sinan Koçak, Journal of Universal History Studies 2(1) (2019), s.154-172 (Çalık 2015'e atıfla), https://dergipark.org.tr/en/download/article-file/741217 · İbrahim Kamil, I. Balkan Savaşı ve Bulgar Ordusunda Ermeni Bölüğü (Karadeniz Araştırmaları, Güz 2016, s.1-18), https://dergipark.org.tr/en/download/article-file/1888198 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1912 (sözlü ittifak); Ağustos 1912 ikinci kaynakta" },
@@ -657,10 +657,10 @@ window.KRONOLOJI_BALKAN = [
   d:"1385-1390 arası süren mücadelenin ardından Split, Trogir, Šibenik gibi Dalmaçya kıyı şehirleri ile Brač, Hvar, Korčula adaları Tvrtko I'in hâkimiyetine girdi; kral unvanını 'Sırplar, Bosna, Dalmaçya, Hırvatistan ve Kıyı Ülkesi Kralı'na genişletti. Bu, Kotromanić hanedanının eriştiği en geniş sınırdır — 1391'de kralın ölümüyle bu genişleme kalıcı olamadı.",
   kaynak:"standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV `bosna-hersek` bu genişlemeyi doğrudan doğrulamıyor; gün/ay düzeyi ikincil kaynaklardan, 'yaz 1390' için 06-01 kullanıldı." },
 
-{ taraflar: ["bosna-kralligi"], kimlik:"m-008929","toprak":false,  t:"1391-01-01", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
+{ taraflar: ["bosna-kralligi"], kimlik:"m-008929","toprak":false,  t:"1391-03-10", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","idari","konu-siyasi","konu-idari","konu-kisiler","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Krallığın en güçlü hükümdarı I. Tvrtko'nun ölümüyle merkezî otorite hızla zayıfladı; taht bir dizi kısa ömürlü kral arasında el değiştirdi ve büyük derebeyler (başta Hrvoje Vukčić Hrvatinić) fiilî iktidarı ele geçirdi. Krallığın 1390'da ulaştığı Dalmaçya kıyısı birkaç yıl içinde elden çıktı.",
-  kaynak:"Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), 'Tvrtko I. Kotromanić', https://www.enciklopedija.hr/clanak/tvrtko-i-kotromanic (19.12.2026 okundu). Kaynağın verdiği: 10 Mart 1391 (ölüm); atlas yalnız yıl 1391 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
+  kaynak:"Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), 'Tvrtko I. Kotromanić', https://www.enciklopedija.hr/clanak/tvrtko-i-kotromanic (19.12.2026 okundu). Kaynağın verdiği: 10 Mart 1391 (ölüm); atlas günü 1391-03-10 (19.12.2026 gün işlendi) [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
 
 { kimlik:"m-008980","toprak":false,  odak_yer:["Ösek (Osijek)","Visoko"], taraflar:["bosna-kralligi"], t:"1394-07-01", ic_not_t:"ÇELİŞKİ: Hrvatski biografski leksikon 'Kotromanići': Đakovo buluşması Mayıs 1393'te beklendi ama olmadı ('do sastanka nije došlo'); 1394'te Dobor anlaşması. Madde metni ve günü ikinci akademik kaynakla (Fine 1994) karşılaştırılmalı. (KASA SALI kuyruğu L2-12; KASA PAZAR 4 Kasım 2026)", b:"Đakovo Antlaşması — Macar veraseti kabul edildi, sonra tanınmadı", tur:"antlasma",
   onem:3, dunya:1, kapsam:"dis", etiket:["diplomasi","idari","konu-idari","konu-diplomasi"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
