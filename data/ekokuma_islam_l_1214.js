@@ -6,14 +6,14 @@
 // ============================================================================
 window.EKOKUMA_ISLAM_L = [
 
-{ id:"islam-l-aynuseylem-4-haziran-1086-suleyman-sah", tur:"tartisma", yayin_adayi:false,
+{ id:"islam-l-aynuseylem-4-haziran-1086-suleyman-sah", tur:"tartisma", yayin_adayi:true,
   baslik:"İki Selçuklu hükümdarı Halep önünde: Süleyman Şah Aynüseylem'de (4 Haziran 1086) nasıl öldü?",
   olay:["1086-06-04|Süleyman Şah Halep yakınında Aynüseylem'de Tutuş'a yenilip öldü"],
   kisa:"TDV'ye göre Anadolu Selçuklu kurucusu Süleyman Şah, Suriye Selçuklu hükümdarı Tutuş'la Halep yakınındaki Aynüseylem'de 18 Safer 479'da (4 Haziran 1086) çarpıştı; Emîr Çubuk'un Tutuş tarafına geçmesi ve Artuk Bey'in manevraları ordusunu bozdu.",
   metin:"TDV 'Selçuklular' maddesine göre Süleyman Şah Halep'i kuşattığı sırada Suriye Selçuklu Hükümdarı Tutuş bölgeye geldi. İki Selçuklu hükümdarı Halep'e yakın Aynüseylem'de karşılaştı. Emîr Çubuk'un askerleriyle birlikte Tutuş tarafına geçmesi ve Tutuş'un ordusuna kumanda eden Artuk Bey'in ustaca manevraları sonucunda Süleyman Şah'ın ordusu bozguna uğradı (18 Safer 479 / 4 Haziran 1086); Suriye Selçukluları bölümü savaşı 'Tutuş'un galibiyeti ve Süleyman Şah'ın ölümüyle' sonuçlanmış diye anlatır. Süleyman Şah'ın Ukaylî Emîri Müslim b. Kureyş'i yendiği savaş (478/1085) bundan önceydi. TDV Süleyman Şah'ın İznik'i başşehir yaparak Anadolu Selçuklu Devleti'ni kurduğunu 1075-1080 aralığında verir.",
   kesinlik:"kesin",
   kaynak:"TDV İslâm Ansiklopedisi, «Selçuklular» (islamansiklopedisi.org.tr/selcuklular; Anadolu Selçukluları ve Suriye Selçukluları bölümleri; 14 Aralık 2026 okundu). Başka kaynak OKUNMADI.",
-  ic_not:"Atlas 1086-06-04 TDV (18 Safer 479 = 4 Haziran 1086) ile BİREBİR uyar. Atlastaki 1085-06-20 (Müslim b. Kureyş'in ölümü) günü TDV'de yalnız '478/1085' olarak geçer, 20 Haziran günü TDV'de YOK (madde düzeltme adayı: yıl hassasiyeti). Süleyman Şah'ın İznik'i alışı için atlasta iki anahtar (1075 'kuruldu', 1078 'İznik'i alıp merkez yaptı) vardır; TDV bu olayı '1075-1080' aralığıyla verir ve ayrı yıl vermez: 1078 yılı TDV'de doğrulanmadı. Süleyman Şah'ın ölümünün kaza/intihar rivayetleri TDV'de okunmadı, kartta yok. Çelişki yok."
+  ic_not:"Atlas 1086-06-04 TDV (18 Safer 479 = 4 Haziran 1086) ile BİREBİR uyar. Atlastaki 1085-06-20 (Müslim b. Kureyş'in ölümü) günü TDV'de yalnız '478/1085' olarak geçer, 20 Haziran günü TDV'de YOK (madde düzeltme adayı: yıl hassasiyeti). Süleyman Şah'ın İznik'i alışı için atlasta iki anahtar (1075 'kuruldu', 1078 'İznik'i alıp merkez yaptı) vardır; TDV bu olayı '1075-1080' aralığıyla verir ve ayrı yıl vermez: 1078 yılı TDV'de doğrulanmadı. Süleyman Şah'ın ölümünün kaza/intihar rivayetleri TDV'de okunmadı, kartta yok. Çelişki yok. TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV İslâm Ansiklopedisi, Selçuklular"
 },
 
 { id:"islam-l-kilicarslan-iznik-1092-habur-1107", tur:"tartisma", yayin_adayi:false,

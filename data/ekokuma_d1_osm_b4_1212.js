@@ -106,8 +106,8 @@ window.EKOKUMA_D1_OSM_B4 = [
   metin:"Türker'e göre İtilâf Devletleri, Anadolu'daki direniş güçlendikçe Padişah'a baskı yaparak daha yumuşak bir kabine kurdurdu: Tevfik Paşa hükûmeti 21 Ekim 1920'de iş başına geldi. Yüksek komiserler 25 Ekim'de Sadrazama Sevr'in bir an önce onaylanmasını isteyen ortak bir nota verdi; aynı gün açıklanan hükûmet programı Sevr'in uygulanmasını, İstanbul-Anadolu ikiliğinin kaldırılmasını ve bireysel özgürlükleri öne çıkardı. Bosfor gazetesi Anadolu'ya gidecek heyetin karşılaşacağı ilk sorunun 'Sevr muahedesi tadil edilir mi?' olacağını, bunun İstanbul'a değil müttefiklere bağlı olduğunu yazdı.",
   kesinlik:"kesin",
   kaynak:"OKUNAN: Hasan Türker, Çağdaş Türkiye Tarihi Araştırmaları Dergisi XVII/34 (2017), s. 72-73 ve Sonuç bölümü (dergipark.org.tr/tr/download/article-file/473809). Şimşir ve Tansel atıfları, Alemdar/Vakit/İleri/Bosfor gazete alıntıları yalnız Türker'in dipnotlarından: OKUNMADI, dipnottan.",
-  ic_not:"Nota Türker'de İtilâf Devletleri yüksek komiserlerine dayanır (dn. 20: Şimşir, ss. 386-387; Tansel, s. 186); notanın metni görülmedi. 'Sevr'in tadili' tartışması Bosfor yorumundan alınmıştır, resmî bir tutanak değil. Heyetin sonu (Bilecik, 6 Aralık 1920'de Ankara'ya götürülmesi; Londra Konferansı'nın 'küçük değişikliklerle' kabul ettirme amacı) Türker'in sonuç bölümündedir ve kartın metnine alınmadı. Çift teyit yok.",
-  yayin_adayi:false },
+  ic_not:"Nota Türker'de İtilâf Devletleri yüksek komiserlerine dayanır (dn. 20: Şimşir, ss. 386-387; Tansel, s. 186); notanın metni görülmedi. 'Sevr'in tadili' tartışması Bosfor yorumundan alınmıştır, resmî bir tutanak değil. Heyetin sonu (Bilecik, 6 Aralık 1920'de Ankara'ya götürülmesi; Londra Konferansı'nın 'küçük değişikliklerle' kabul ettirme amacı) Türker'in sonuç bölümündedir ve kartın metnine alınmadı. Çift teyit yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): H. Türker, Çağdaş Türkiye Tarihi Araştırmaları Dergisi 34 (2017), s. 72-73",
+  yayin_adayi:true },
 
 // ── c) 1912-11-08 · SELANİK'İN TESLİMİ ──────────────────────────────────────
 
@@ -280,8 +280,8 @@ window.EKOKUMA_D1_OSM_B4 = [
   metin:"Güner, hatt-ı hümâyûnlarda Vehhâbîler ve Suûdîler için en sık 'râfizî', 'hâricî' ve 'sergerde' sözcüklerinin kullanıldığını yazar; 'düşman-ı padişahî ve düşmanımız olan tâife-i Havâric' gibi ifadeler geçer. Vehhâbîler kendilerinden olmayan Sünnîleri 'mübtedi' sayarken Osmanlı belgeleri aynı sıfatı onlar için kullanır, ve Vehhâbîler kendilerini hiçbir zaman Hâricî diye tanımlamamıştır. Güner'in dikkat çektiği bir başka nokta, 18. yüzyıl ortalarından itibaren şeyhülislâmlık makamının Vehhâbî meselesine dair bir fikrî üretimde bulunmamış olması, Meclis-i Meşveret'te alınan tedbirlere şahit olup fikir bildirseler de hareketin dinî yönünü tartışmaktan uzak durmalarıdır.",
   kesinlik:"tartismali",
   kaynak:"OKUNAN: Selda Güner, Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 17 (2012 Güz), s. 86 (terimler), 89-90 (Hâricî tartışması), 91 (şeyhülislâmlık) (PDF tam metni açıldı: dergipark.org.tr/en/download/article-file/3734672). BOA HAT 19585-B, 19663-A, 19648, 3849, 3789 vb., Ocak (1981-82), Ahmed Cevdet yalnız Güner'in dipnotlarından: OKUNMADI, dipnottan.",
-  ic_not:"Belge terimleri Güner'in aktarımıdır; 'şeyhülislâmlık makamı hiçbir fikrî üretimde bulunmadı' hükmü yazarın tespiti ve çıkarımıdır (Osmanlı fetvalar mecmuaları taranmadı); karşı örnek aranmadı. 'Yeni Hâricilik' benzetmesi Güner'in yorumudur ve kartın metnine alınmadı. Vehhâbîlerin 'Osmanlı'ya karşı kıyam' sayılması çerçevesi için bkz. önceki kartın ic_not'u. Çift teyit yok.",
-  yayin_adayi:false },
+  ic_not:"Belge terimleri Güner'in aktarımıdır; 'şeyhülislâmlık makamı hiçbir fikrî üretimde bulunmadı' hükmü yazarın tespiti ve çıkarımıdır (Osmanlı fetvalar mecmuaları taranmadı); karşı örnek aranmadı. 'Yeni Hâricilik' benzetmesi Güner'in yorumudur ve kartın metnine alınmadı. Vehhâbîlerin 'Osmanlı'ya karşı kıyam' sayılması çerçevesi için bkz. önceki kartın ic_not'u. Çift teyit yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): S. Güner, Türkiyat Araştırmaları Dergisi (Hacettepe) 17 (2012), s. 86-91",
+  yayin_adayi:true },
 
 { id:"tartisma-diriye-galib-1793-tahriri-hareket-1143-merkez-bekledi", tur:"tartisma",
   baslik:"Mekke Şerifi Galib 1793'te hareketin başlangıcını 1730 verdi; merkez yaklaşık otuz yıl şeriflere güvendi",

@@ -55,8 +55,8 @@ window.EKOKUMA_D1_OSM_B3 = [
   metin:"Jenkins'e göre dönemin Avrupalı tarihçileri İbrahim Paşa'nın elçilerin altınıyla satın alınıp Viyana kuşatmasını kaldırdığını ileri sürmüştü. Jenkins, Habsburg-Osmanlı yazışmalarını toplayan Gévay derlemesinde İbrahim'in Avusturyalılarla gizli ilişkisini gösteren bir mektubun bulunmadığını, başka hiçbir derlemede ya da Avusturyalıların kendi yazılarında da anılmadığını söyler. Tersine, Ferdinand'ın 1535-36 tarihli mektupları İbrahim'in barışı koruma çabalarına teşekkür eder. Jenkins ayrıca İbrahim'in sultandan aldığı serveti Habsburg'un verebileceğiyle kıyaslar ve iddiayı 'çok yetersiz veriye' dayandığı için reddeder.",
   kesinlik:"iddia",
   kaynak:"OKUNAN: Jenkins, Ibrahim Pasha, Grand Vizir of Suleiman the Magnificent, Columbia Univ. Studies 46/2, 1911, s. ~86-87 (gifts/bribes bölümü) ve sonuç bölümü ('Was he a traitor or not?'). Baudier, Gévay, Brosch Jenkins'in dipnotlarından: OKUNMADI.",
-  ic_not:"tur: tartisma. Karttaki 'iddia' Avrupalı çağdaş tarihçilerin iddiasıdır; ret Jenkins'indir (1911, tek kaynak, kendi 'belge bulunamadı' argümanı). Osmanlı tarafından bir karşı tanıklık okunmadı. Kaynağı sayfa numarasıyla tam sınanamadı: PDF'te sayfa başlıkları 86 ve [192]/[207] baskı numaraları karışık — sayfa 'yaklaşık' verildi.",
-  yayin_adayi:false },
+  ic_not:"tur: tartisma. Karttaki 'iddia' Avrupalı çağdaş tarihçilerin iddiasıdır; ret Jenkins'indir (1911, tek kaynak, kendi 'belge bulunamadı' argümanı). Osmanlı tarafından bir karşı tanıklık okunmadı. Kaynağı sayfa numarasıyla tam sınanamadı: PDF'te sayfa başlıkları 86 ve [192]/[207] baskı numaraları karışık — sayfa 'yaklaşık' verildi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): H. D. Jenkins, Ibrahim Pasha, Columbia Univ. Studies 46/2 (1911)",
+  yayin_adayi:true },
 
 // ── BAĞDAT 1534 (3) ────────────────────────────────────────────────────────
 { id:"savas-hikayesi-irakeyn-1534-tebrizden-bagdada-kar-ve-top", tur:"savas-hikayesi",
@@ -107,8 +107,8 @@ window.EKOKUMA_D1_OSM_B3 = [
   metin:"Akman'a göre bazı vekiller işgal altındaki İstanbul'da kalacak bir halifenin İngilizlerin etkisinde kalacağını ve esir halifeye biatın caiz olamayacağını savundu; halifenin Ankara'ya getirilmesini isteyen takrirler verildi. Karşı görüş, halifeyi İstanbul'dan çıkarmanın ileride barış görüşmelerinde meclisin İstanbul'a önem vermediği izlenimini vereceğiydi. Mustafa Kemal, hilafet makamını kurtarmanın Türkiye'nin görevi olduğunu, makamı bugünkü şartlarda başka yere nakletmenin doğru olmayacağını söyledi; halifenin nerede kalacağı ve yetkisinin sınırlarının sonra tartışılmasını istedi. Mustafa Kemal ayrıca meclisin Türk milleti adına karar verdiğini ve kararının bütün İslam âlemini bağlamayacağını belirtti.",
   kesinlik:"kesin",
   kaynak:"OKUNAN: Zekeriya Akman, İTOBİAD 8/4 (2019), s. 2431-2435 (https://dergipark.org.tr/en/pub/itobiad/article/599202; TBMM 1985 zabıtlarına dayanır, zabıt OKUNMADI).",
-  ic_not:"tur: tartisma. Tartışmanın varlığı kesindir (zabıt anlatımı); karttaki yorumlar vekillere ve Mustafa Kemal'e atfedilmiştir. Akman'ın kendi değerlendirmesi: meclis kendini 'hilafet makamının üstünde gördü' ve 'tek yetkili makam' saydı — bu karta yorum olarak alınmadı. Yetkilerin ayrıntılı dökümü okunan iki makalede YOK (konu 'sonra tartışılsın' denip bırakıldı); 'yetkiler' için bulunamadı. Çift teyit YOK.",
-  yayin_adayi:false },
+  ic_not:"tur: tartisma. Tartışmanın varlığı kesindir (zabıt anlatımı); karttaki yorumlar vekillere ve Mustafa Kemal'e atfedilmiştir. Akman'ın kendi değerlendirmesi: meclis kendini 'hilafet makamının üstünde gördü' ve 'tek yetkili makam' saydı — bu karta yorum olarak alınmadı. Yetkilerin ayrıntılı dökümü okunan iki makalede YOK (konu 'sonra tartışılsın' denip bırakıldı); 'yetkiler' için bulunamadı. Çift teyit YOK. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Z. Akman, İTOBİAD 8/4 (2019), s. 2431-2435",
+  yayin_adayi:true },
 
 { id:"sebep-sonuc-halife-secimi-1922-oylama-148-oy", tur:"sebep-sonuc",
   baslik:"Halife seçimi: iki oturum, 148 oy ve sayıları tutmayan oy dökümü",

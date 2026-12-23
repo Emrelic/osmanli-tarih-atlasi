@@ -20,24 +20,24 @@
 // ============================================================================
 window.EKOKUMA_TARTISMA_1215 = [
 {
-  id: "tartisma-kurulus-gaza-tezi-1299", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-kurulus-gaza-tezi-1299", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "Osmanlı'nın kuruluşu nasıl açıklanır? Gaza tezi ve karşı görüşler",
   olay: ["1299-01-01|Osmanlı Beyliği'nin kuruluşu"],
   kisa: "Osmanlı beyliğinin doğuşunu gaza ideolojisiyle mi, sınır toplumu ve göçebe hareketliliğiyle mi açıklamak gerektiği yüz yıldır tartışılır.",
   metin: "Erken Osmanlı kaynakları olaylardan 150-200 yıl sonra yazıldığı için kuruluşun nedeni tartışmalıdır. Wittek (1938) gaza ideolojisini genişlemenin motoru sayar; Köprülü süreklilik (Selçuklu mirası, Türkmen göçleri) vurgular; Lindner göçebe aşiretlerin esnek örgütlenmesini, Kafadar çok kültürlü sınır toplumunu öne çıkarır. İnalcık tek bir kuramla açıklanamayacağını söyler. Güncel bir derleme (Gedik-Uzun 2026) bu kuramları birbirini dışlayan değil tamamlayıcı modeller olarak okur. Bapheus (Koyunhisar) savaşı için okunan makalelerde çoğunluk 1302'yi verir. Atlas'ta 1299 'gelenekselleşmiş kuruluş yılı'dır; kaynaklar o yılı bir gün ya da olayla bağlamaz.",
   kesinlik: "tartismali",
   kaynak: "Okundu: İ. Gedik - B. Uzun, Osman Bey Döneminde Devletleşme Süreci ve Stratejik Genişleme, Akademik Tarih ve Düşünce Dergisi, 2026, s.3,7 (dergipark.org.tr/tr/download/article-file/5846497); E. Önen, Bellek 3/2, 2021, s.120-141 (Bapheus 27 Temmuz 1302; Pachymeres + İnalcık'a dayanır); R. Arıkan - M. C. Çetin, Sinop Üniv. SBD 9/1, 2025; Y. Gedikli, Türk Dünyası Araştırmaları 129/255, 2021, s.449-480. Okunmadı: Wittek 1938, Köprülü, Lindner 1983, Kafadar 1995, Lowry 2003, Imber (yalnız makalelerin aktarımı).",
-  ic_not: "TDV 'Osman I' okunamadı (403). Osman'ın ölüm yılı: okunan tek akademik kaynak Gedikli 2021 (1326, geçerken); TDV 724/1324 verir ama OKUNMADI, iki bağımsız okunmuş kaynak yok: BORÇ (hakem). 1301 yalnız bir öğrenci makalesinde (Çakıray), kart dayanağı yapılmadı. İdeolojik uyarı: Gibbons-Köprülü tartışması Türk-Müslüman ↔ Bizans-Hristiyan kutuplu bir çerçevede yürümüştür; kuramlar bu mirasla okunmalıdır. Atlas maddesi m-007851 'gun:1299 (gelenekselleşmiş tarih)'; t:1299-01 ay hassasiyetidir, gün değildir."
+  ic_not: "TDV 'Osman I' okunamadı (403). Osman'ın ölüm yılı: okunan tek akademik kaynak Gedikli 2021 (1326, geçerken); TDV 724/1324 verir ama OKUNMADI, iki bağımsız okunmuş kaynak yok: BORÇ (hakem). 1301 yalnız bir öğrenci makalesinde (Çakıray), kart dayanağı yapılmadı. İdeolojik uyarı: Gibbons-Köprülü tartışması Türk-Müslüman ↔ Bizans-Hristiyan kutuplu bir çerçevede yürümüştür; kuramlar bu mirasla okunmalıdır. Atlas maddesi m-007851 'gun:1299 (gelenekselleşmiş tarih)'; t:1299-01 ay hassasiyetidir, gün değildir. TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): İ. Gedik - B. Uzun, Akademik Tarih ve Düşünce Dergisi (2026)"
 },
 {
-  id: "tartisma-halifelik-devri-1517", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-halifelik-devri-1517", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "Halifelik Yavuz'a 'devredildi' mi? Bir rivayetin tarihi",
   olay: ["1517-09-11|Kahire Abbâsî hilâfetinin sona ermesi — 'devir töreni' rivayeti"],
   kisa: "Son Abbâsî halifesinin 1517'de hilafeti Selim'e devrettiği anlatısı, akademik literatürde geç ortaya çıkmış bir rivayet olarak tartışılır.",
   metin: "Anlatıya göre Kahire'deki Abbâsî halifesi III. Mütevekkil hilafeti Yavuz Selim'e bir törenle devretti. Sümer (Belleten 1992) hiçbir çağdaş kaynakta böyle bir devir bulunmadığını gösterir ve anlatıyı d'Ohsson'un 1788 tarihli eserine bağlar; Barthold, Becker, Arnold ve Halil Edhem de devri reddetmişti. Emecen (2013) ve Demir (2019) ise rivayetin d'Ohsson'dan önce, 18. yüzyıl başında dolaşımda olduğunu, 16.-17. yüzyıl kaynaklarında da devre dair 'güçlü imalar' bulunduğunu savunur; Demir 'devir' yerine 'intikal' kavramını önerir. 19. yüzyıl sonunda II. Abdülhamid devri risalelerinde rivayet yaygın biçimde kullanılmıştır. Atlas maddesi bu yüzden 'devir töreni rivayeti' diye adlandırılmıştır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: F. Sümer, Yavuz Selim Halifeliği Devraldı mı?, Belleten LVI/217, 1992, s.675-701 (belleten.gov.tr/tam-metin-pdf/1381/tur); U. Demir, Hilafetin Osmanlıya Devri Meselesi ve Buna Dair Bir Literatür Değerlendirmesi, Türk Kültürü İncelemeleri Dergisi 40, 2019, s.87-142 (openaccess.marmara.edu.tr). Okunmadı: H. Yılmaz, Caliphate Redefined, Princeton 2018; Emecen 2013 (Demir'in aktarımı); d'Ohsson 1788.",
-  ic_not: "ATLAS GÜNÜ: m-010669 t 1517-09-11, 'gun:923 / 1517'. Okunan makalelerde 11 Eylül günü için DAYANAK YOK (Sümer: tören yok; d'Ohsson yalnız yıl 923/1517). Önerilen: gün kaynağı bulunmazsa 'yalnız yıl teyitli' notu (BORÇ). 'Propaganda' nitelemesi Sümer/Demir'de açıkça yok; kart yalnız siyasî kullanımı (II. Abdülhamid dönemi risaleleri) anar. Kaynaklarda dinî-siyasî meşruiyet gerilimi vardır; kart hüküm vermez."
+  ic_not: "ATLAS GÜNÜ: m-010669 t 1517-09-11, 'gun:923 / 1517'. Okunan makalelerde 11 Eylül günü için DAYANAK YOK (Sümer: tören yok; d'Ohsson yalnız yıl 923/1517). Önerilen: gün kaynağı bulunmazsa 'yalnız yıl teyitli' notu (BORÇ). 'Propaganda' nitelemesi Sümer/Demir'de açıkça yok; kart yalnız siyasî kullanımı (II. Abdülhamid dönemi risaleleri) anar. Kaynaklarda dinî-siyasî meşruiyet gerilimi vardır; kart hüküm vermez. TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): F. Sümer, Belleten 56/217 (1992), s. 675-701"
 },
 {
   id: "tartisma-sehzade-mustafa-1553", tur: "tartisma-meselesi", yayin_adayi: false,
