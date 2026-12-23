@@ -151,3 +151,6 @@ OLAYLAR_ANTIK_YAKIN_DOGU:-1899-01-01:0#d	olay_d	"on binlerce" tablet cevrilirken
 OLAYLAR_ANTIK_YAKIN_DOGU:-2152-01-01:0#d	olay_d	"zayif mirascilik" -> "ضعفا وراثيا" (kalitsal zayiflik) anlamsiz/anlam kaymasi	3	"موثق بوصفه إرثًا ضعيفًا لا تهديدًا خارجيًا قويًا"
 OLAYLAR_ARKEOLOJI_GECIS:-9319-01-01:0#d	olay_d	Epipaleolitik "العصر الحجري الأعلى المتأخر" (Üst Paleolitik karşılığı) diye çevrilmiş; Epipaleolitik değil	3	مجتمعات العصر الحجري القديم المتأخر (الإبيباليوليتي)
 OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	Cevirinin son cumlesinde Turkce "Macaristan Cumhuriyeti zinciri" yerine Latin harfli slug "macaristan-cumhuriyeti" birakilmis (cevrilmemis kisim)	3	وتستمر سلسلة جمهورية المجر.
+OLAYLAR_EK4:1828-10-05:0#d	olay_d	"Gemilere bindirildi" ifadesi "رُكّبت" (monte/kuruldu) ile yanlis; "ركبت/أُركبت" gerekir	3	أُركبت آخر الفرق في السفن
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1258-01-08:0#d	olay_d	yarlig (ferman) terimi "بيرليغ" diye yanlis yazilmis, cumle baglantisi bozuk	3	"ثم قُسمت البلاد إلى قسمين بيرليغ منكو خان" yerine "ثم قُسمت البلاد إلى قسمين بموجب يارليغ (مرسوم) منكو خان"
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1259-01-01:0#d	olay_d	yarlig (ferman) terimi "بيرليغ" diye yanlis yazilmis, cumle baglantisi bozuk	3	"وبيرليغ منكو خان قُسمت البلاد" yerine "وبموجب يارليغ (مرسوم) منكو خان قُسمت البلاد"
