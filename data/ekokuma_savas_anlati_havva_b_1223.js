@@ -1,12 +1,17 @@
 // ============================================================================
-// EK OKUMA — SAVAŞ ANLATISI (HAVVA B, 23 Aralık 2026) — savas-pay-HAVVA.tsv satır 21-40, her savaş seyir + rakam kartı
+// EK OKUMA — SAVAŞ ANLATISI (HAVVA B, 23 Aralık 2026) — savas-pay-HAVVA.tsv satır 21-40 (20 savaştan 15'i), 15 savaş x (seyir + rakam) = 30 kart
 // AD ALANI: yalnız window.EKOKUMA_SAVAS_ANLATI_HAVVA_B_1223. index.html / js/app.js DOKUNULMADI;
 //   yükleme kaydı (_EKOKUMA_DOSYA_ADLARI) koordinatörde.
 // OKUNAN KAYNAKLAR (DergiPark hakemli makaleler, tam PDF metni açılıp okundu; PDF'ler repoda YOK, Documents\atlas-kaynaklar\savas-havva-b\):
-//   Akdağ, Tarih Araştırmaları Dergisi 1964 (Celâlî); Gökçek, Mavi Atlas 14(1) 2026 (Bağdat 1638); Tınas, ABAD 7(14) 2024 (Çanakkale 1657);
+//   Akdağ, Tarih Araştırmaları Dergisi 1964 (Deli Hasan 1603); Gökçek, Mavi Atlas 14(1) 2026 (Bağdat 1638); Tınas, ABAD 7(14) 2024 (Çanakkale 1657);
 //   Katgı, ESOGÜ Tarih Dergisi 6(2) 2023 (Harşan 1687); Özçelik, Istranca Tarih Araştırmaları Dergisi 2025 (Korfu 1716);
-//   Ulutaş-Başer, Uşak Üniv. SBD 2019 (Nâdir/Bağdat 1733).
+//   Ulutaş-Başer, Uşak Üniv. SBD 2019 (Nâdir/Bağdat 1733); Karagöz, Güneydoğu Avrupa Araştırmaları Dergisi 2018 (Hisarcık 1739);
+//   Demlikoğlu, Mukaddime 2025 (Kağaverd 1745); Doğanay, JIEEAS 2024 (İsmail 1790); Örnek, Kent Akademisi 2026 (Akkâ 1799);
+//   Şimşek, Çağdaş Türkiye Tarihi Araştırmaları 2021 (Bisel 1815); Uluerler, Fırat Üniv. SBD 2012 (Osmanlı-İran 1821-23);
+//   Geçili, Tarih ve Gelecek 2020 (Navarin 1827); Kış, Selçuk Üniv. Edebiyat Fak. Dergisi 2015 (Belen 1832); Topaloğlu-Yaman, J. Anglo-Turkish Relations 2020 (Akkâ 1840).
 // TDV İslâm Ansiklopedisi: bot doğrulaması çıktığı için OKUNMADI (atlatma denenmedi).
+// ATLANAN (kart yok): Cecora 1620, Sen Gotar 1664, Granbosa 1692, Kozluca 1774, Reşid 1807 — DergiPark'ta savaşı anlatan okunabilir akademik kaynak bulunamadı;
+//   Navarin için asıl kaynak (Örenç, Tarih Dergisi 2012) taranmış PDF olduğundan okunamadı, yalnız özet düzey makaleyle yazıldı (yayin_adayi:false).
 // Kaynakta olmayan alan "kaynakta yok" diye yazılır, uydurulmaz.
 // ============================================================================
 window.EKOKUMA_SAVAS_ANLATI_HAVVA_B_1223 = [
@@ -129,6 +134,186 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_B_1223 = [
   kesinlik:"belirsiz",
   kaynak:"OKUNAN: Ulutaş-Başer, Uşak Üniversitesi Sosyal Bilimler Dergisi 2019 (dayanak: The London Gazette 1733; Anonim Kronoloji; Hanway). Dücam kesin kaybı: kaynakta yok. OKUNMADI: Osmanlı kronikleri, Lockhart.",
   ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): rakamlar gazete aktarımıdır; savaş anlatıları için ikinci bağımsız kaynak yok. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-hisarcik-1739-seyir", tur:"savas-hikayesi",
+  baslik:"Hisarcık 1739: Osmanlı süvarisi sahada üstün yer tuttu, Wallis savunmada kalıp Belgrad'ı yalnız bıraktı",
+  olay:["1739-07-22|Hisarcık (Grocka) Zaferi — Belgrad yolunun açılması"],
+  kisa:"Habsburg başkomutanı Wallis'in savunmaya dayalı stratejisi karşısında Osmanlı süvarileri Hisarcık'ta avantajlı konum aldı; sonuç Belgrad'ın kuşatılıp 1 Eylül'de ön antlaşmayla bırakılmasıydı.",
+  metin:"Karagöz'ün okunan makalesi Hisarcık Muharebesi'ni ayrıntısıyla anlatmaz; bir değerlendirme cümlesinde ve bir dipnotta geçirir. Habsburg arşiv kaynaklarına dayanarak yazar: muharebede (20 Temmuz 1739) üçüncü süvari birlikleri ordudan ayrılarak harp sahasında avantajlı bir konum elde etti, Osmanlı ordusu muharebeden sonra 'nizamsız cenge devam etmeme' kararı aldı; bunlar Osmanlı askerî başarısının olumlu etkenleridir. Habsburg başkomutanı Feldmarschall Wallis, Prens Eugen'in aksine 'savunmaya dayalı' strateji yürüttü, Belgrad Kalesi ile bağını kopardı; Osmanlı ordusu Belgrad'ı kuşattı; 12 Ağustos'ta Wallis, Osmanlıların St. Elisabeth burcunda gedik açtığını öğrendi; Osmanlı sadrazamı 13 Ağustos'ta barış görüşmelerini kalenin tesliminden sonra kabul edeceğini yazdı. Görüşmeler 23 Ağustos'ta başlayıp 1 Eylül'de ön antlaşmayla bitti.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Hakan Karagöz, 'Belgrad-ı Dârü'l-Cihâd'da Osmanlı Hâkimiyetinin Yeniden Tesisi (1739)', Güneydoğu Avrupa Araştırmaları Dergisi 2018 (DergiPark tam PDF; Hisarcık ve Belgrad barış bölümleri okundu; dayanak: HHStA Türkenkrieg 1739, Subhî Tarihi, BOA Mühimme 147). Okunamadı: Karagöz, Tarih Dergisi 2012 'Belgrad Kuşatması'nda kullanılan toplar' (taranmış PDF, metin çıkmadı). OKUNMADI: Hammer, Jorga, TDV Hisarcık/Belgrad.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Karagöz 2018. Gün çelişkisi: Karagöz Hisarcık Muharebesi'ni 20 Temmuz 1739 (HHStA'ya dayanır) yazar, atlas maddesi 1739-07-22. İkinci akademik kaynak okunmadı; atlas günü değiştirilmedi. Muharebenin kendi seyri (kanatlar, yön) okunan kaynakta yok. yayin_adayi:false (muharebe anlatısı ince, gün çelişiyor).",
+  yayin_adayi:false },
+
+{ id:"sa-hisarcik-1739-rakam", tur:"savas-hikayesi",
+  baslik:"Hisarcık 1739: muharebenin asker ve kayıp sayısı kaynakta yok; Belgrad'da 47 lağımcı, 15 hasta",
+  olay:["1739-07-22|Hisarcık (Grocka) Zaferi — Belgrad yolunun açılması"],
+  kisa:"Okunan makalede iki ordunun gücü ve Hisarcık kaybı yok; Belgrad savunmasında lağımcı ve mühendis hastalığı sayıları var.",
+  metin:"Karagöz'ün makalesi Hisarcık için asker sayısı ve kayıp sayısı vermez: iki ordunun mevcudu kaynakta yok, ölü ve yaralı sayısı kaynakta yok. Belgrad Kalesi'nin Habsburg savunmasına ait sayılar şunlardır. Kalede yalnız 47 lağımcı daha bulunabilmiş, mevcut lağımcıların 15'inin hastalanması da önlenememiştir. Schmettau'nun bildirdiğine göre mühendislerin çoğu hastaydı, her gün 80-100 kadar mühendis rahatsızlanıyor, özellikle cephane naklinde ihtiyaç duyulan denizciler arasında büyük kayıp veriliyordu. Barış süreci: Osmanlı kaynaklarına göre mukaddime-i sulhiyye görüşmeleri 23 Ağustos'ta başlayıp 1 Eylül'de tamamlandı; Wallis 1 Eylül'de Neipperg'in ön antlaşmayı yaptığını bildiren tezkereyi aldı. Belgrad, Semendire ve Orşova bu barışla Habsburglar'dan geri alındı.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Karagöz, Güneydoğu Avrupa Araştırmaları Dergisi 2018 (dipnot 67-68: Schmettau; BOA Mühimme 147). Muharebe sayıları: kaynakta yok. OKUNMADI: Schmettau'nun aslı, Hammer.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): sayılar Hisarcık'a değil Belgrad savunmasına aittir; Hisarcık sayısı için kaynak aranması sürer. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-kagaverd-1745-seyir", tur:"savas-hikayesi",
+  baslik:"Kağaverd 1745: üç gün siper savaşında üstünlük, serasker Yeğen Mehmed Paşa'nın ölümüyle bozgun",
+  olay:["1745-08-21|Kağaverd bozgunu — Yeğen Mehmed Paşa'nın ordusu dağıldı"],
+  kisa:"Yeğen Mehmed Paşa 26 Haziran 1745'te Erzurum'dan İran'a yürüdü; Nâdir Şah'la Revan yakınında karşılaştı, siper savaşında üstündü, serasker çarpışmanın en zor gününde ölünce ordu dağıldı.",
+  metin:"Demlikoğlu'na göre Nâdir'in Kars'ı üçüncü kuşatması (1744) başarısız kalmıştı; Ahmed Paşa hastalanınca Yeğen Mehmed Paşa Kars seraskeri atandı; Yeğen Mehmed 26 Haziran 1745'te Erzurum'dan İran topraklarına ilerledi; Nâdir Şah Revan'ın Murat Tepe bölgesinde ordugâh kurup hazırlandı. Osmanlı ordusu 10 Ağustos 1745'te (12 Receb 1158) Revan yakınında Tegarved denen yerde Nâdir'in siper kazıp savunmaya geçmiş kuvvetleriyle karşılaştı. İlk gün savaşa tutuşuldu, ertesi gün Nâdir kuvvetleri siperlerinin içine kadar sürüldü; metris muharebeleri üç gün sürdü ve Nâdir güç duruma düştü. Ama Yeğen Mehmed'in ağır hastalığı ve sahada görünmemesi süvari levendlerin moralini bozdu; muharebenin çetin gününde ani ölüm haberi ordudaki disiplini dağıttı ve ordu Kars'a çekildi.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Uğur Demlikoğlu, 'Avşarlı (Afşarlı) Nadir Şah'ın Üçüncü Kars Kalesi Muhasarasında Osmanlı Devleti'nin Aldığı Askerî, Lojistik ve Malî Tedbirler (1743-1745)', Mukaddime 16(1) 2025, s.83-112 (DergiPark tam PDF; Kars 1744-45 bölümü okundu; dayanak: İzzî Süleyman Efendi 2019, Uzunçarşılı 2011, Ateş 2012, Shahed 2016). OKUNMADI: İzzî Süleyman Efendi tarihi, Ateş 2012, TDV Yeğen Mehmed Paşa/Kars.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Demlikoğlu 2025. Gün çelişkisi: atlas maddesi 1745-08-21; Demlikoğlu çarpışmanın başlangıcını 10 Ağustos 1745 (12 Receb 1158) verir, bozgun günü kaynakta ayrıca yazılı değil (3 gün metris + ölüm); 21 Ağustos bozgun günü olabilir ama okunan kaynakta doğrulanmadı. Yeğen Mehmed'in ölüm günü kaynakta yok. Atlas günü değiştirilmedi. yayin_adayi:false (tek makale, kronolojik gün teyitsiz).",
+  yayin_adayi:false },
+
+{ id:"sa-kagaverd-1745-rakam", tur:"savas-hikayesi",
+  baslik:"Kağaverd 1745: 20.000'den fazla Osmanlı zayiatı; Kars'ta 10 hücum, 27 gün metris savaşı",
+  olay:["1745-08-21|Kağaverd bozgunu — Yeğen Mehmed Paşa'nın ordusu dağıldı"],
+  kisa:"Demlikoğlu Osmanlı kaybını 20.000'den fazla yazar; İran kaybı ve iki ordunun gücü kaynakta yok.",
+  metin:"Demlikoğlu'na göre Osmanlı ordusu Kağaverd'de 20.000'den fazla zayiat vererek Kars'a çekildi; kaynak olarak Uzunçarşılı ve Ateş gösterilir. Nâdir ordusunun kaybı, iki ordunun mevcudu ve Yeğen Mehmed Paşa'nın ordu sayısı kaynakta yok. Makalenin asıl sayıları bir yıl önceki Kars savunmasına aittir: İzzî Süleyman'a göre kuşatma 70-80 gün sürdü, kale altında 27 gün metris muharebesi oldu, İran ordusunun kaleyi düşürmek için art arda yaptığı 10 hücum başarısız kaldı; 25 Eylül 1744'te Timur Paşa Tabyası'nın batısına siperler kazılıp 5 siper daha açıldı. Serasker Ahmed Paşa'nın maiyetindeki beylerbeyi ve sancakbeylerinin nefer sayıları makalede tablolarla verilir (ör. Kangırı ve Amasya sancakları Vezir Selim Paşa 500 nefer); toplam mevcut için tablo toplamı alınmadı. Merkez, maaşını peşin alan levendlerin geri dönmesine tepki gösterdi.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Demlikoğlu, Mukaddime 16(1) 2025 (dayanak: Uzunçarşılı 2011, Ateş 2012, İzzî Süleyman 2019). Nâdir tarafı kaybı ve toplam ordu sayıları: kaynakta yok. OKUNMADI: İzzî Süleyman tarihinin aslı, Ateş 2012.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): '20.000'den fazla' tek ikincil kaynak aktarımıdır; teyit için ikinci bağımsız kaynak aranmadı. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-ismail-1790-seyir", tur:"savas-hikayesi",
+  baslik:"İsmail 1790: 'Tuna ters aksa teslim etmeyiz' diyen serasker, bir gün süren sokak savaşında düştü",
+  olay:["1790-12-22|İsmail Kalesi'nin düşüşü ve katliamı"],
+  kisa:"Suvorov İsmail'i karadan ve Tuna'dan sardı; 22/23 Aralık 1790 gecesi Bender kapısı yıkıldı, sokak savaşında Serasker Aydoslu Mehmed Paşa ve Giray sultanları öldü.",
+  metin:"Doğanay'a göre Ruslar daha önce Cezayirli Gazi Hasan Paşa birliklerini aşamamış ve geri çekilmişti; Potemkin kışa rağmen kalenin alınmasında ısrar etti. Suvorov kaleyi hem karadan hem Tuna'dan kuşattı; III. Selim hiçbir surette teslim olunmamasını emretti, Aydoslu 'Tuna Nehri ters de aksa, gökyüzü toprağa da düşse kaleyi teslim etmeyiz' dedi. Ruslar birkaç hücumda ağır zayiatla geri çekildi, tabyalar onarıldı. 16 Rebiülâhir 1205 (22/23 Aralık 1790) Ruslar yeniden hücuma geçti; Bender tarafındaki kapı yıkıldı, Suvorov teslim teklif etti, kabul edilmedi. Kalede bütün gün süren sokak savaşı başladı; gemilerden çıkan Rus taburları da şehre girdi, kasabadaki Hristiyanlar Ruslarla anlaşıp Müslümanları tuzağa düşürdü, süvarilerin bir kısmı teslim oldu, bir kısmı gece ona kadar direndi. Aydoslu Mehmed Paşa, Kuban Hanı Bahtgiray'ın kardeşleri Kaplan ve Gazi Giray Sultan şehit düştü.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Pınar Doğanay, 'Arşiv Belgeleri Işığında 1790 Tarihli İsmâil (İzmail) Kuşatması', Journal of International Eastern Europe and Asia Studies 2024 (DergiPark tam PDF; İsmail kuşatması ve Aydoslu bölümleri okundu; dayanak: BOA C.AS 846/866, Ahmed Muhtar, Cevdet, Uzunçarşılı, Hammer, Jorga). OKUNMADI: Ahmed Muhtar, Hammer, Tütüncü-Krasnozhon, Rus kaynakları, TDV İsmail (Emecen).",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Doğanay 2024. Gün: 16 Rebiülâhir 1205 = 22/23 Aralık 1790 (kaynak iki gün yazar, gece saldırısı); atlas maddesi 1790-12-22 uyumlu. Rus tarafı Jülyen takvimi kullanır (aynı olay Rus kaynaklarında 11 Aralık 1790 Jülyen, 11 gün fark); Jülyen günü bu kaynakta yok, okunmadı. yayin_adayi:true (hakemli dergi, tam metin).",
+  yayin_adayi:true },
+
+{ id:"sa-ismail-1790-rakam", tur:"savas-hikayesi",
+  baslik:"İsmail 1790: garnizon 40 bin mi 10-15 bin mi; ölü 30 bin mi 12-13 bin mi",
+  olay:["1790-12-22|İsmail Kalesi'nin düşüşü ve katliamı"],
+  kisa:"Doğanay kroniklerin 40 bin garnizon ve 30 bin ölüsünü, Tütüncü-Krasnozhon'un çok daha düşük sayılarıyla yan yana verir; karar vermez.",
+  metin:"Doğanay, kronikleri ve yeni araştırmayı yan yana koyar. Ahmed Muhtar'a göre kalede yaklaşık 40.000 kişilik Osmanlı ordusu vardı (yarısı yeniçeri, yarısı Kaplan ve Maksud Giray Tatarları). Tütüncü ile Krasnozhon'a göre Türk garnizonu 10-15 bini geçmez, saldırı başlarken şehirde 9 bin sivil, Rus sayısı 31 bindi; garnizonun en fazla 20 bin olduğunu, Türk ölüsünün en çok 12-13 bin olduğunu ve Rus kaybının 12 bine kadar çıkabileceğini, diğer rakamların abartı olduğunu yazarlar. Hammer'a göre Giray sultanlarıyla birlikte yaklaşık 30.000 asker ve sivil öldürüldü; Rus generali Langeron'a göre nehre atılan cesetlerin dışında 22.700 insan toprağa gömüldü, Rus kaybı yaklaşık 15.000'di. Kronikler Türk kaybını 30 bin verir; binlerce kişi de esir alındı. Hiçbir sayı doğrulanmış değil; hakem kaynak okunmadı.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Doğanay, JIEEAS 2024 (dipnotlar 94-96, 105-107: Ahmed Muhtar, Hammer, Langeron, Tütüncü-Krasnozhon 'İsmail Şehri ve Kaleleri'). OKUNMADI: bu kaynakların aslı; Rus arşivi sayımları.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): çelişen rakamlar (Muhtar/Hammer/Langeron ile Tütüncü-Krasnozhon) Doğanay'dan aktarılmıştır, hakem kararı verilmedi; CELISKI-DEFTERI kaydı koordinatöre bırakılır. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-akka-1799-seyir", tur:"savas-hikayesi",
+  baslik:"Akkâ 1799: Cezzâr Ahmed Paşa, Sidney Smith ve 700 Nizâm-ı Cedîd askeri Napolyon'u yedi hafta oyaladı",
+  olay:["1799-05-20|Akkâ Savunması — Napolyon'un püskürtülmesi"],
+  kisa:"Napolyon Yafa'yı alıp 19 Mart 1799'da Akkâ önüne geldi; İngiliz donanma desteği, Osmanlı garnizonu ve Nizâm-ı Cedîd birlikleri yedi hafta direndi, Napolyon ağır topları yok edip geri çekildi.",
+  metin:"Örnek'e göre Napolyon, 24.000 kişilik ordusunun yaklaşık 18.000'ini Suriye'ye sevk etti. Cezzâr Ahmed Paşa, Napolyon'un hazırlıklarını öğrenince Akkâ Kalesi'ni güçlendirdi, Hayfa ve Yafa'ya asker gönderdi; İstanbul onu Mısır serasker'liğine getirdi. Napolyon Gazze'yi alıp 13 Mart 1799'da Yafa'yı düşürdü, 19 Mart 1799'da Akkâ önüne vardı ve hemen kuşatmaya geçti. Amiral Sidney Smith Hayfa'daki ağır silah ve mühimmatı kaleye gönderdi; Rodos üzerinden III. Selim'in gönderdiği Nizâm-ı Cedîd birlikleri garnizona katıldı (İstanbul 3 Eylül 1798'de 700 kişilik Nizâm-ı Cedîd birliği ve mühimmat göndermeye karar vermişti). Kalenin düşeceği genel kanaat olsa da savunma hattı yedi hafta direndi. Art arda hücumlardan sonuç alamayan Napolyon geri çekilme kararı verdi, önce taşınması zor ağır topları yok etti; Fransız birlikleri aşırı sıcak, açlık ve susuzlukla savaşarak Sina Çölü'nü geçti.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Bünyamin Örnek, 'Napolyon'un Mısır Seferinin Askerî Kronolojisi ve Osmanlıya Tesirleri', Kent Akademisi 2026 (DergiPark tam PDF; Suriye Seferi ve Akkâ Direnişi bölümü okundu; dayanak: Cevdet Paşa, Türk Silahlı Kuvvetleri Tarihi 1987, Şimşek 2012, Palmer 1995, COA). OKUNMADI: Uzunçarşılı Belleten 1964 (Bonapart'ın mektubu), TDV Akkâ/Cezzâr.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Örnek 2026. Gün: atlas maddesi 1799-05-20 (kuşatmanın kalkışı); okunan makale kalkış gününü vermiyor, yalnız başlangıç 19 Mart 1799 ve 'yedi hafta' der (19 Mart + 7 hafta ≈ 7 Mayıs; fark ayrıca ölçülmeli). yayin_adayi:false (kalkış günü teyitsiz; tek ikincil makale).",
+  yayin_adayi:false },
+
+{ id:"sa-akka-1799-rakam", tur:"savas-hikayesi",
+  baslik:"Akkâ 1799: Napolyon'un 24.000 kişilik ordusundan 18.000'i Suriye'ye; garnizonda 700 Nizâm-ı Cedîd",
+  olay:["1799-05-20|Akkâ Savunması — Napolyon'un püskürtülmesi"],
+  kisa:"Örnek'te Fransız kuvveti 18.000, Nizâm-ı Cedîd 700; ölü ve yaralı sayısı kaynakta yok.",
+  metin:"Okunan makalede iki tarafın savaş kaybı verilmez: Fransız ölüsü kaynakta yok, Osmanlı-İngiliz garnizon kaybı kaynakta yok, garnizonun toplam mevcudu kaynakta yok. Makalede geçen sayılar şunlardır. Napolyon 19 Mayıs 1798'de 38 bin asker ve 280 parçalık filoyla Toulon'dan denize açıldı; Mısır'daki 24.000 kişilik ordusundan yaklaşık 18.000'ini Suriye'ye gönderdi (Türk Silahlı Kuvvetleri Tarihi 1987'ye dayanır). İstanbul 3 Eylül 1798'de Akkâ'ya 700 kişilik Nizâm-ı Cedîd birliği göndermeye karar verdi. Kuşatma 19 Mart 1799'da başladı ve makaleye göre yedi hafta sürdü.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Örnek, Kent Akademisi 2026 (dayanak: Türk Silahlı Kuvvetleri Tarihi 1987, s.63, 96). Kayıp rakamı: kaynakta yok. OKUNMADI: Uzunçarşılı Belleten 1964, Cevdet, Fransız yayınları.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): sayılar ikincil aktarımdır; Fransız kaybı için ikinci kaynak aranmadı. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-bisel-1815-seyir", tur:"savas-hikayesi",
+  baslik:"Bisel 1815: Mehmed Ali Paşa Taif'in doğusunda Faysal bin Suud'un ordusunu bozdu",
+  olay:["1815-01-20|Bisel Muharebesi: Suûdî kuvvetleri bozguna uğradı"],
+  kisa:"Mekke ve Taif'i 1813'te alan Mısır ordusu, Ocak 1815'te Taif'in doğusundaki Bisl'de Faysal bin Suud'u yendi; Mehmed Ali Mayıs'ta Mısır'a döndü.",
+  metin:"Şimşek'e göre Vehhâbîler 1803-1806'da Mekke ve Medine'yi ele geçirmiş, Osmanlı da meseleyi önce Şam, Mısır ve Bağdat valilerine havale etmiş, sonunda Mısır Valisi Mehmed Ali Paşa'yı görevlendirmişti. Tosun Paşa komutasındaki Mısır ordusu Cidde'ye ilerledi, Ocak 1813'te önce Mekke sonra Taif Vehhâbîlerden alındı; Suud'un oğlu Abdullah Yemen'e, diğer oğlu Osman Mezayifî Taif'e kaçtı. Mehmed Ali Paşa Hicaz ve Güney Asir'de sefer yaptı ve Ocak 1815'te Faysal bin Suud'la Taif'in doğusundaki Bisl'de büyük muharebe yaptı, galip ayrıldı. Faysal'ın emrindeki Vehhâbî ordusu ağır yenilgiyle gücünün önemli bölümünü yitirdi. Mehmed Ali ilerleyip Turabe, Raniye ve Ress'i ve Deriye yolu üzerindeki bir yeri ele geçirdi; istediği neticeyi tam alamayınca askerlerini Tosun'a bırakıp Mayıs 1815'te Mısır'a döndü. Tosun Paşa Abdullah'ı barışa zorladı.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Kamuran Şimşek, 'Mehmet Ali Paşa ve Vehhâbîler', Çağdaş Türkiye Tarihi Araştırmaları Dergisi 21(42) 2021 (DergiPark tam PDF; Hicaz seferi bölümü okundu; dayanak: Cevdet Paşa, HAT, Lutskiy). OKUNMADI: Fahmy, Cabertî, TDV Bisel/Mehmed Ali Paşa.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Şimşek 2021. Muharebe günü: Şimşek yalnız 'Ocak 1815' der; atlas maddesi 1815-01-20 gün kesinliği okunan kaynakta teyitsiz (gün kaynakta yok). Bisl yazımı kaynakta 'Bisl' (atlas 'Bisel'). yayin_adayi:false (gün teyitsiz, anlatı ince).",
+  yayin_adayi:false },
+
+{ id:"sa-bisel-1815-rakam", tur:"savas-hikayesi",
+  baslik:"Bisel 1815: Vehhâbî ordusu 30.000 kişilik; Osmanlı-Mısır gücü ve kayıp kaynakta yok",
+  olay:["1815-01-20|Bisel Muharebesi: Suûdî kuvvetleri bozguna uğradı"],
+  kisa:"Şimşek yalnız Faysal'ın 30.000 kişilik ordusunu anar; Mısır ordusunun gücü ve iki tarafın kaybı yok.",
+  metin:"Şimşek'in makalesine göre Faysal bin Suud'un emri altındaki Vehhâbî ordusu 30.000 kişilikti ve Bisl'de ağır yenilgi alarak gücünü önemli ölçüde yitirdi. Mehmed Ali Paşa kuvvetlerinin sayısı kaynakta yok; iki tarafın ölü ve yaralı sayısı kaynakta yok; esir sayısı kaynakta yok. Aynı bölümde sayı olarak yalnız şu tarihler geçer: Mekke'nin Ocak 1813'te geri alınması, 4 Kasım 1803'te Abdülaziz'in öldürülmesi, Haziran 1805'te Medine'nin Vehhâbîlerce alınması, Mayıs 1815'te Mehmed Ali'nin Mısır'a dönüşü.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Şimşek, Çağdaş Türkiye Tarihi Araştırmaları Dergisi 21(42) 2021. Mısır ordusu ve kayıp: kaynakta yok. OKUNMADI: Mısır ve Suûdî kaynakları.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): 30.000 tek ikincil aktarımdır. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-osmanli-iran-1821-1823-seyir", tur:"savas-hikayesi",
+  baslik:"Osmanlı-İran Savaşı 1821-1823: iki sefer, kolera salgını ve Erzurum Antlaşması",
+  olay:["1823-07-28|Erzurum Antlaşması — İran kuvvetlerinin altmış günde çekilmesi"],
+  kisa:"Abbas Mirza Eylül 1821'de Doğu Anadolu'ya saldırıp üstünlük sağladı, 1822 baharında Şerhacı Celâleddin Paşa'yı yendi; koleradan ordu ve şehzade Muhammed Ali Mirza ölünce barış istedi, Erzurum Antlaşması 28 Temmuz 1823'te imzalandı.",
+  metin:"Uluerler'e göre savaşın sebebi, iki devlet arasında eskiden beri süren gerginlikler ve Abbas Mirza'nın tansiyonu sürekli yükselten faaliyetleriydi; iki taraf da harp hazırlığına girdi. Savaş Eylül 1821'de İran tarafından açıldı ve İran ordusunun başında Abbas Mirza bulundu. Birinci safhada Abbas Mirza Doğu Anadolu'da Osmanlı'ya üstünlük sağladı, Osmanlı askeri İran ordusu karşısında bir şey yapamaz duruma geldi. 1822 baharında başlayan ikinci safhada üstünlük yine İran'daydı; Abbas Mirza komutasındaki ordu Şerhacı Celâleddin Paşa komutasındaki Osmanlı askerini yenilgiye uğrattı. Tam bu sırada İran ordusunda kolera salgını çıktı, pek çok asker öldü; salgında hastalanan büyük şehzade Muhammed Ali Mirza da vefat etti. Birdenbire geri çekilmek zorunda kalan İran tarafı Osmanlı'ya barış teklif etti. Yapılan müzakerelerden sonra 28 Temmuz 1823'te Erzurum Antlaşması imzalandı.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Sıtkı Uluerler, 'Osmanlı-İran Siyasi İlişkilerinde İran Şehzadesi Abbas Mirza'nın Rolü (1800-1833)', Fırat Üniversitesi Sosyal Bilimler Dergisi 2012 (DergiPark tam PDF; 1821-1823 savaşı ve Erzurum Antlaşması bölümü okundu; dayanak: Âsım Tarihi, Sykes, BOA HH). OKUNAMADI (taranmış PDF, metin çıkmadı): Tekdemir, Karadeniz Uluslararası Bilimsel Dergi 2009. OKUNMADI: Azap, Belgeler 2024 (I. Erzurum mazbatası), TDV Osmanlı-İran Savaşları.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Uluerler 2012. Gün: Erzurum Antlaşması 28 Temmuz 1823, atlas maddesiyle uyumlu; savaşın tek bir muharebe günü yok (Eylül 1821 başlangıç, 1822 baharı ikinci safha; kesin gün kaynakta yok). Atlasın kesin sonucu 'belirsiz' ile uyumlu: kaynak İran üstünlüğünü ve koleradan geri çekilmeyi anlatır. yayin_adayi:false (özet düzey; muharebe ayrıntısı okunmadı).",
+  yayin_adayi:false },
+
+{ id:"sa-osmanli-iran-1821-1823-rakam", tur:"savas-hikayesi",
+  baslik:"Osmanlı-İran Savaşı 1821-1823: ordu ve kayıp sayısı kaynakta yok",
+  olay:["1823-07-28|Erzurum Antlaşması — İran kuvvetlerinin altmış günde çekilmesi"],
+  kisa:"Uluerler'de asker ve ölü sayısı yok; verilen yalnız tarihlerdir.",
+  metin:"Okunan makalede iki ordunun asker sayısı kaynakta yok, muharebe kayıpları kaynakta yok, kolera ölüsü sayısı kaynakta yok ('pek çok İran askeri' ölür). Sayı olarak yalnız tarihler verilir: savaşın İran tarafından açılışı Eylül 1821; ikinci saldırı 1822 baharı; Erzurum Antlaşması 28 Temmuz 1823. Atlas kronoloji maddesinin adı 'İran kuvvetlerinin altmış günde çekilmesi'dir; bu 'altmış gün' ifadesi okunan makalede yoktur, doğrulanamadı. Başka bir kaynakta (Tekdemir 2009) sayı olabilir ama PDF taranmış olduğu için okunamadı.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Uluerler, Fırat Üniversitesi Sosyal Bilimler Dergisi 2012. Sayılar: kaynakta yok. OKUNAMADI: Tekdemir 2009 (taranmış PDF).",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): rakam kaynakta yok; 'altmış gün' ifadesi okunan kaynakta teyitsiz. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-navarin-1827-seyir", tur:"savas-hikayesi",
+  baslik:"Navarin 1827: Londra Antlaşması'ndan sonra üç devletin filosu limandaki Osmanlı-Mısır donanmasını yaktı",
+  olay:["1827-10-20|Navarin baskını"],
+  kisa:"Rusya, İngiltere ve Fransa Yunanistan'a muhtariyet vermek ve Türklerin Mora'dan çıkmasını sağlamak için anlaştı; 20 Ekim 1827 sabahı üç donanma Navarin Limanı'ndaki Osmanlı-Mısır donanmasına saldırdı.",
+  metin:"Geçili'nin özet düzeydeki anlatımına göre Rusya, İngiltere ve Fransa 1827'de Londra'da, Yunanistan'a muhtariyet verilmesini ve Türklerin Mora'dan çıkmasını esas alan bir anlaşma yaptı. O sırada Osmanlı-Mısır donanması Mora Yarımadası'nın güneyindeki Navarin Limanı'ndaydı. 20 Ekim 1827 sabahı İngiliz, Rus ve Fransız filoları Osmanlı-Mısır donanmasına saldırdı. Saldırı donanmanın tamamen tahrip edilmesiyle sonuçlandı. Makale bunu Türk denizcilik tarihi için, büyük fedakârlıklarla kurulmuş deniz gücünün yok edilmesi olarak değerlendirir; devlet donanmasız kalmış, denize elverişli ve tecrübeli subay, gemici ve yarı teknik personel de yitirilmişti. Makale Çeşme ve Navarin'i donanma ıslahatını hızlandıran iki facia sayar; II. Mahmud felaketin ardından donanmanın geliştirilmesi için yeni bir program yapılmasını emretti. Muharebenin seyri okunan kaynakta yok.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Derya Geçili, 'On Dokuzuncu Yüzyılda Osmanlı Donanmasında Yapılması Planlanan Islahat Hareketleri', Tarih ve Gelecek Dergisi 6(2) 2020, s.270-280 (DergiPark tam PDF; giriş bölümündeki Navarin anlatısı okundu; dayanak: Armaoğlu 1997, Güleç 2001). OKUNAMADI (taranmış PDF, metin çıkmadı): Ali Fuat Örenç, '1827 Navarin Deniz Savaşı ve Osmanlı Donanması', Tarih Dergisi 2012. OKUNMADI: TDV Navarin.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Geçili 2020 (savaş özeti, reform makalesinin girişi). Gün 20 Ekim 1827 atlas maddesiyle uyumlu. Atlas maddesi adı 'Navarin baskını'; kaynakta savaşa 'Navarin Olayı' denir. Muharebe anlatısı için Örenç 2012 ana kaynak olurdu ama taranmış PDF okunamadı. yayin_adayi:false (özet düzey).",
+  yayin_adayi:false },
+
+{ id:"sa-navarin-1827-rakam", tur:"savas-hikayesi",
+  baslik:"Navarin 1827: kaynakta 64 parçalık donanmanın yok edilişi, 6.000 asker kaybı",
+  olay:["1827-10-20|Navarin baskını"],
+  kisa:"Geçili'ye göre Osmanlı 6.000 asker kaybetti ve 64 parçalık Osmanlı-Mısır donanması tamamen yok oldu; müttefik kaybı ve gemi dökümü kaynakta yok.",
+  metin:"Geçili'nin makalesinde, 20 Ekim 1827 baskınında Osmanlı Devleti'nin 6.000 asker kaybettiği ve 64 parçalık Osmanlı-Mısır donanmasının tamamen tahrip edildiği yazılır (64 rakamı Armaoğlu 1997'ye, genel anlatı Güleç 2001'e dayandırılır). Müttefik donanmaların gemi sayısı kaynakta yok; müttefik kayıpları kaynakta yok; gemi tiplerine göre döküm kaynakta yok; 6.000'in ölü mü, ölü ve yaralı mı olduğu belirtilmemiş. Başka çalışmalarda daha ayrıntılı sayılar bulunabilir ama okunmadı.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Geçili, Tarih ve Gelecek Dergisi 6(2) 2020 (dipnot 3: Armaoğlu 1997 s.180). Müttefik sayıları: kaynakta yok. OKUNAMADI: Örenç 2012 (taranmış PDF).",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): rakam ikincil özet aktarımıdır; ikinci kaynak okunamadı. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-belen-1832-seyir", tur:"savas-hikayesi",
+  baslik:"Belen 1832: Hums'tan sonra Beylan geçidinde ikinci yenilgi, Babıâli bunu gazetede zafer gibi yazdı",
+  olay:["1832-07-29|Belen (Beylan) Geçidi bozgunu — Çukurova açıldı"],
+  kisa:"İbrahim Paşa 15 Haziran 1832'de Şam'ı aldı, Hums'ta Osmanlı ordusunu bozdu, Halep'ten Antakya'ya yürüyüp Beylan (Belen) geçidinde yine üstün geldi; Osmanlı Gülek Boğazı'nın batısına çekildi.",
+  metin:"Kış'a göre Mehmed Ali Paşa Mora seferi karşılığı vaat edilen toprakları alamayınca ayaklandı; oğlu İbrahim Paşa'nın komutasındaki Mısır ordusu 15 Haziran 1832'de Şam'ı alıp Hums'a yürüdü, Hums'ta Osmanlı ordusunu hezimete uğrattı; yenilen ordu Antakya'ya çekildi. İbrahim Paşa Hama'dan sonra 10 Temmuz 1832'de Halep'i aldı ve Osmanlı ordusunu karşılamak üzere Antakya'ya yürüdü. Antakya'daki Beylan (Belen) geçidinde yapılan savaş yine İbrahim Paşa'nın üstünlüğüyle sonuçlandı. Mısır kuvvetleri İskenderun, Antakya, Adana ve Tarsus'u aldı; Osmanlı kuvvetleri Gülek Boğazı'nın batısına çekilmek zorunda kaldı, Mısır ordusu direnişle karşılaşmadan Gülek Boğazı, Ulukışla ve Ereğli'yi ele geçirdi. Belen yenilgisini kamuoyundan gizlemek isteyen Babıâli, Takvim-i Vekâyi'de savaşı zafer gibi gösterdi ve Mısır ordusunun bozguna uğratıldığını yazdı (13 Ağustos 1832 sayısı).",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Salih Kış, 'Kavalalı Mehmet Ali Paşa'nın Anadolu Harekâtı ve Konya Muharebesi', Selçuk Üniversitesi Edebiyat Fakültesi Dergisi 2015 (DergiPark tam PDF; Hums, Belen ve Gülek bölümü okundu; dayanak: BOA HH, Takvim-i Vekâyi, Karal). OKUNMADI: Karabacak 2022, Demir 2023, TDV Beylan/İbrahim Paşa.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Kış 2015. Gün: kaynak Belen savaşının gününü vermez (yalnız 10 Temmuz Halep ve 31 Temmuz 1832 tarihli BOA ukka'sında Osmanlı'nın Gülek'in batısına çekilişi); atlas olay maddesi 1832-07-29 (kronoloji_misir aynı Belen için 07-15 ve 07-29 ve 11-21 üç tarih verir), kaynak okunduğu kadarıyla 29 Temmuz'u doğrulayamıyor. yayin_adayi:false (muharebe günü kaynakta yok).",
+  yayin_adayi:false },
+
+{ id:"sa-belen-1832-rakam", tur:"savas-hikayesi",
+  baslik:"Belen 1832: ordu ve kayıp sayısı yok; Mora'da 16.000 asker ve 150 top, Konya öncesi Osmanlı 65.000",
+  olay:["1832-07-29|Belen (Beylan) Geçidi bozgunu — Çukurova açıldı"],
+  kisa:"Kış, Belen için asker ve kayıp sayısı vermez; sayılar Mora (1825) ve Konya (Aralık 1832) içindir.",
+  metin:"Kış'ın makalesinde Belen geçidi için iki ordunun mevcudu kaynakta yok; ölü, yaralı ve esir sayısı kaynakta yok. Makalede geçen rakamlar başka olaylara aittir: İbrahim Paşa'nın 1825'te Mora'ya 54 savaş gemisi ve 400 nakliye gemisiyle, 16.000 asker ve 150 topla gittiği (dipnot 6, Karal'a dayanır); Karahisar'a çekilen birliklerle birleşip Konya savaşı öncesi toplanan Osmanlı ordusunun mevcudunun 65.000 kişi olduğu (çoğunluğu Rumeli'den toplanan Arnavut ve Boşnak askerleri); Osmanlı ordusunun 10 Aralık 1832'de Akşehir'den Konya'ya hareketi. Konya savaşı 21 Aralık 1832'dedir. Belen'e ait Osmanlı ve Mısır sayıları için başka kaynak okunmadı.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Kış, Selçuk Üniversitesi Edebiyat Fakültesi Dergisi 2015. Belen sayıları: kaynakta yok. OKUNMADI: Karal, Takvim-i Vekâyi, Mısır kaynakları.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): sayılar Belen'e değil; Belen için sayı yok. yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"sa-akka-1840-seyir", tur:"savas-hikayesi",
+  baslik:"Akkâ 1840: ittifak donanması kıyı kalelerini denizden vurdu, kaledeki şiddetli patlama Mısır kuvvetlerini kaçırttı",
+  olay:["1840-11-03|Akkâ iki saatte düştü"],
+  kisa:"Eylül'de başlayan İngiliz-Avusturya-Osmanlı bombardımanı ve çıkarmalar Beyrut ve Sayda'dan sonra Suriye kıyısında Mısır'ın son limanı Akkâ'yı 3 Kasım 1840'ta düşürdü.",
+  metin:"Topaloğlu ve Yaman'a göre Londra Konferansı kararlarını Mehmed Ali ve İbrahim Paşa kabul etmeyince Eylül 1840'tan itibaren Koramiral Robert Stopford ile Tuğamiral Charles Napier komutasında İngiliz, Avusturya ve Osmanlı birlikleri Suriye kıyılarını denizden bombalamaya ve çıkarma yapmaya başladı. Napier 11 Ağustos'ta Beyrut'a ulaşıp Mısır yönetimini bölgeyi teslim etmeye çağırmıştı. İttifak donanması Beyrut ve Sayda'yı denizden bombalayıp aldı; Mısırlı askerler tutsak edildi, İbrahim Paşa ve Süleyman Paşa kaçtı, Mısır askerinin morali çöktü. Suriye bölgesinde Mısır ordusunun elinde kalan son kıyı şehri olan Akkâ da 3 Kasım 1840 itibarıyla zaptedildi. Akkâ kuşatması sırasında Napier'in kalede çok şiddetli bir patlama çıkarması Mısır kuvvetlerinin kısa sürede kaçmasını sağladı. İbrahim Paşa kuvvetleriyle Suriye'yi terk etti.",
+  kesinlik:"yaklaşık",
+  kaynak:"OKUNAN: Bekir Sadık Topaloğlu - Zeynep Yaman, 'İngiliz Amiral Charles Napier'in 1840 Mısır Krizindeki Tutumu ve Osmanlı Devleti Hakkındaki Görüşleri', Journal of Anglo-Turkish Relations 1(2) 2020, s.79 vd. (DergiPark tam PDF; Suriye harekâtı bölümü okundu; dayanak: Farah, Cameron, Journal des Débats, BOA İ.HR). OKUNMADI: Karabacak 2022, Demir 2023, TDV Akkâ, Napier'in kendi eseri.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): kaynak Topaloğlu-Yaman 2020. Gün: '3 Kasım itibariyle' — atlas olay maddesiyle (1840-11-03 'Akkâ iki saatte düştü') uyumlu; 'iki saatte' ifadesi okunan kaynakta yok (atlas başlığı; doğrulanamadı). Makale İngiliz tarafı yaklaşımlı (Journal des Débats'ın İngiliz çıkarma eleştirisi dahil), Osmanlı kaynakları okunmadı. yayin_adayi:false (tek makale, anlatı ince).",
+  yayin_adayi:false },
+
+{ id:"sa-akka-1840-rakam", tur:"savas-hikayesi",
+  baslik:"Akkâ 1840: gemi ve asker sayısı, ölü sayısı okunan kaynakta yok",
+  olay:["1840-11-03|Akkâ iki saatte düştü"],
+  kisa:"Topaloğlu-Yaman Akkâ için sayı vermez; kaynakta yalnız tarihler ve şahıslar var.",
+  metin:"Okunan makalede Akkâ'nın düşüşü için donanma gemisi sayısı kaynakta yok, çıkarma kuvveti sayısı kaynakta yok, Mısır garnizonu sayısı kaynakta yok, ölü ve yaralı sayısı kaynakta yok. Makalede geçen tarihler şunlardır: Napier'in Haziran 1840'ta görevlendirilmesi, 11 Ağustos'ta Beyrut'a varışı, 15 Ağustos bildirisi, Eylül'de bombardıman ve çıkarmaların başlaması, 3 Kasım'da Akkâ'nın alınması. Napier'in Revenge, Wasp ve Phoenix gemilerini kıyı yollarını korumaya koyduğu belirtilir. Makale ayrıca Fransız basınının (Journal des Débats, Courrier du Gard) Eylül-Ekim 1840'ta ittifakı sivil halkı hedef almakla suçladığını, bombalanan bir hastanenin siyah bayrak asmasına rağmen vurulduğu iddiasını aktarır; bunlar teyit edilmemiş basın iddialarıdır.",
+  kesinlik:"belirsiz",
+  kaynak:"OKUNAN: Topaloğlu-Yaman, Journal of Anglo-Turkish Relations 1(2) 2020. Sayılar: kaynakta yok. OKUNMADI: Stopford raporları, Osmanlı kaynakları.",
+  ic_not:"SAVAŞ ANLATISI 23.12 (Emre emri): rakam kaynakta yok. yayin_adayi:false.",
   yayin_adayi:false },
 
 ];
