@@ -4666,16 +4666,10 @@ BILINEN_AYRI = {
      "Dramalı Mahmud Paşa Argos'tan geri çekilmeye başladı"),  # no 130 AYRI: Dramalı Argos'a / Argos'tan çekiliş
     ("Rupert's Land Kanada'ya devredildi — 49. paralel sınırı Kanada'nın oldu",
      "Kuzey-Batı Toprakları Kanada'ya geçti — Alaska sınırı (141. meridyen) Kanada'nın oldu"),  # no 131 PARCA: Rupert's Land / Kuzey-Batı Toprakları (iki sınır kesimi)
-    ("Almanya, Yeni Gine'nin kuzey kiyisini ilhak etti (141. meridyen siniri fiilen basladi)",
-     "Ingiltere, Yeni Gine'nin guney kiyisinda himaye ilan etti"),  # no 134 AYRI: Alman / İngiliz Yeni Gine
     ("Brezilya'da cumhuriyet ilan edildi — 1872 Paraguay sınırı Brezilya Cumhuriyeti'ne geçti",
      "Brezilya'da cumhuriyet ilan edildi — Peru ile Tabatinga–Apaporis hattı Brezilya Cumhuriyeti'ne geçti"),  # no 135 PARCA: Brezilya Cumhuriyeti (Paraguay / Peru sınırı)
     ("Londra Sözleşmesi — Borneo'da Hollanda–İngiliz sınırı 4°10' ve 4°20' paralellerine bağlandı",
      'Londra Sözleşmesi — Sarawak ile Hollanda Borneosu arası su ayrımına bağlandı'),  # no 136 PARCA: Londra Sözleşmesi 1891 (iki kesim)
-    ("İkinci Fransız-Osmanlı düzenlemesi — Tunus-Trablusgarp sınırı Gadames'e kadar uzatıldı",
-     'Fransız-Liberya Sözleşmesi — Cavalla nehri Fildişi Sahili sınırı kabul edildi (sonradan uygulanamaz bulundu)'),  # no 137 AYRI: Fransız-Osmanlı Gadames / Fransız-Liberya
-    ('Fransız-Liberya Sözleşmesi — Cavalla nehri Fildişi Sahili sınırı kabul edildi (sonradan uygulanamaz bulundu)',
-     "Fransız–Osmanlı düzenlemesi — Tunus–Trablusgarp sınırı Gadames'e kadar uzatıldı"),  # no 138 AYRI: Fransız-Liberya / Fransız-Osmanlı Gadames
     ("İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı",
      'Pamir notaları — Vahan koridorunun doğu ucu Çin sınırına dayandı'),  # no 139 PARCA: Pamir notaları (Zorkul / Vahan)
     ("İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı",
