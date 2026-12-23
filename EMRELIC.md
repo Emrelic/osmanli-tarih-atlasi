@@ -1,16 +1,13 @@
-# EMRELIC raporu — 23.12.2026 08:12 — EMRELIC koordinatörü
+# EMRELIC raporu — 23.12.2026 (gün sonu ara raporu) — EMRELIC koordinatörü
 
-## Yapılan (gece; dal + commit; main'e hiçbir şey itilmedi)
-- Savaş anlatısı 152 kart (savas-anlati-emrelic-1223 ve -t1b/-t1c/-t2/-t3).
-- Kişi kartları A 6dcd47a6e · B 6ab0fdecc · C 063c0972e (denetim hedefli okuma; kusur %4-9).
-- Rivayet cf3b5e45b · teyit 18ebae3f1/d2ffae01b/f04afd056 · kron B2 ccaed0374 · tutarlılık 357bb26c1.
-- Yama/öneri (uygulanmadı): bağ b0160000f · yerleşim 295659bbc · kronoloji 55ccfd9db, f4097b24c · örneklem 7bf37f58f.
-## Yapılmakta
-- Dünya sınır denetimi A adımı (Asya+Orta Doğu), dal sinir-dunya-emrelic-1223; veri yerelde vardı.
-## Yapılacak
-- B: iniş main'e gelince yeni haritada ölçüm. C: yama önerisi.
-- Yerleşim yamasındaki yıllar güncellenmeli (Seydişehir 1305 zayıf, Allakaket 1907, Túcume 1100).
+## Yapılan (dal + commit; main'e itilmedi)
+- Sınır denetimi: A sinir-dunya-emrelic-1223 · B -b- 3f70ef034 · B2 b2-emrelic-1223 cd38427b3 (+LOZAN-ETKI) · çapraz KASA b2-capraz-emrelic-1223 d2c2aac9f.
+- Veri (KASA'ya bildirildi): sinir-dunya-veri-emrelic-1223 68d76007f · F8 olay-harita-g6-f8-emrelic-1223 2943999ce · Lozan lozan-parca2-emrelic-1223 886eafcf1 (parça1 dahil) · orta-asya-zincir-emrelic-1223 7d5225727 · orta-asya-olcum-emrelic-1223 cccb0f868.
+- Kaynak araması sinir-dunya-kaynak-emrelic-1223 0963204af.
+## Bekleyen
+- israil-isg-emrelic-1223 f2b5b87b6: KAPIYA GİRMESİN, Emre kararı yok.
 ## Emre'den beklenen
-- Yok.
-## Ölçülemeyen
-- denetle koşturulmadı. C:\atlas ana kopyası geride ve kirli; dokunulmadı.
+- İsrail 1967: Gazze, Han Yûnus, Refah, Nablus işgal (isg:) olarak mı gösterilsin?
+- Engelli kaynakların metni (BORC-DEFTERI B-SINIR-1223-1: Cardiff, Durham, EUP, Helsinki, Soton, TDV).
+## Ölçülemeyen / borç
+- Koşu yok; harita etkisi ölçülmedi. 29 işgal dilimi (C-LOZAN), Yemen/Asir/Katar/Kuveyt kaynak bekliyor. sinir_guney 6 kaydı üreteçte ezilebilir.
