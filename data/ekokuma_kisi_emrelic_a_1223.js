@@ -1693,5 +1693,117 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Treccani, Enciclopedia Italiana, \"TITO imperatore\": https://www.treccani.it/enciclopedia/tito-imperatore_(Enciclopedia-Italiana)/",
   "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Mevcut kayıt doğumu \"MS 40 civarı\" verir (EB1911), bu madde 30 Aralık 39: çelişki, kayıt değiştirilmedi. Kudüs kuşatmasının Yahudi kaynaklarındaki değerlendirmesi okunmadı.",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-valerianus",
+  "baslik": "Valerianus kimdir?",
+  "olay": [
+   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı"
+  ],
+  "kisa": "Valerianus, imparatorluğu oğlu Gallienus ile paylaşan ve Sasanilere esir düşen Roma imparatorudur.",
+  "metin": "Soylu bir aileden gelen Valerianus, Decius döneminde yönetimde önemli bir yer tuttu. 253'te Raetia'daki askerler onu imparator ilan etti, Senato da tanıdı. Sınırlar aynı anda birçok yerden zorlandığı için oğlu Gallienus'u ortak yaptı; Batı'yı ona bırakıp Doğu'yu üstlendi. Sasani hükümdarı I. Şapur'a karşı Suriye'de başarılar kazandı. 257 ve 258 fermanlarıyla Hristiyanlara karşı kovuşturma başlattı; ikinci ferman din adamlarına ölüm cezası getirdi. Ordusu salgınla sarsılmışken Edessa'nın yardımına gitti ve 260 dolayında esir düştü; ömrü esarette bitti. Yakalanışının ayrıntısı belli değildir.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"VALERIANO imperatore\": https://www.treccani.it/enciclopedia/valeriano-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Esaret yılı kaynaklarda 259-260 arasında tartışılır. Değerlendirme kartı yazılmadı: maddede hatırlanışa dair yargı yok; Lactantius sayfası açılamadı (okunmadı).",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-licinius",
+  "baslik": "Licinius kimdir?",
+  "olay": [
+   "0324-09-18|Chrysopolis Savaşı: Konstantin Licinius'u yendi; imparatorluğun tek hâkimi oldu"
+  ],
+  "kisa": "Licinius, Galerius'un yanında yükselip Doğu'nun efendisi olan ve Konstantinos'a yenilen imparatordur.",
+  "metin": "Yoksul bir çiftçi ailesinden gelen Licinius orduda Galerius ile dostluk kurdu; 308'de Carnuntum'da augustus ilan edildi. Konstantinos ile anlaştı, 313'te Milano'da onun kız kardeşi Constantia ile evlendi. Aynı yıl Maximinus Daia'yı Adrianopolis yakınında yenip Doğu'nun tamamını aldı. Konstantinos ile ilk savaşı 314'te Cibalae yenilgisiyle sonuçlandı ve toprak verdi. Zamanla Hristiyanlara karşı açık düşmanlığa yöneldi. 324'te Adrianopolis ve Khrysopolis'te yenilip teslim oldu; canı bağışlanarak Selanik'e sürüldü. 325'te Konstantinos'a karşı komplo suçlamasıyla başı kesildi.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"LICINIO imperatore\": https://www.treccani.it/enciclopedia/licinio-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Augustus ilanı: bu madde 11 Kasım 308, mevcut kayıt (EB1911) 307: çelişki, kayıt değiştirilmedi. Düşmanca kaynaklar galip tarafın döneminden gelir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-licinius",
+  "baslik": "Licinius nasıl hatırlandı?",
+  "olay": [
+   "0324-09-18|Chrysopolis Savaşı: Konstantin Licinius'u yendi; imparatorluğun tek hâkimi oldu"
+  ],
+  "kisa": "Pagan ve Hristiyan kaynaklar onu sert ve zalim anlatır; modern madde askerî ve siyasî yeteneğini de teslim eder.",
+  "metin": "Treccani maddesine göre hem pagan hem Hristiyan kaynaklar Licinius'u şiddetli, zalim, dizginsiz şehvetli ve her türlü kültüre, özellikle hukuk öğrenimine düşman biri olarak betimler. Aynı madde yine de sıra dışı askerî ve siyasî niteliklere sahip olduğunu yazar: orduda disiplini büyük bir enerjiyle korudu, çiftçileri gözetti, kentlerin refahına özen gösterdi, hadım ve saray adamlarının devlet işlerine karışmasına izin vermedi ve kamu parasını ölçülü yönetti. Maddeye göre onu yeteneksizliği değil, rakibi Konstantinos'un açık üstünlüğü yıktı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"LICINIO imperatore\": https://www.treccani.it/enciclopedia/licinio-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Augustus ilanı: bu madde 11 Kasım 308, mevcut kayıt (EB1911) 307: çelişki, kayıt değiştirilmedi. Düşmanca kaynaklar galip tarafın döneminden gelir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-honorius",
+  "baslik": "Honorius kimdir?",
+  "olay": [
+   "0410-01-01|Britannia: Roma idaresi sona erdi (Honorius'un 410 kararı), şehirler için sonrası haritada boş"
+  ],
+  "kisa": "Honorius, Batı Roma'nın ilk ayrı imparatoru olarak Stilicho'nun gölgesinde büyüyen ve Roma'nın 410 yağmasını gören hükümdardır.",
+  "metin": "Theodosius'un küçük oğlu Honorius 9 Eylül 384'te Konstantinopolis'te doğdu; 393'te augustus oldu ve 395'te on bir yaşında Batı'nın başına geçti. Yönetim önce general Stilicho'daydı; imparator onun kızlarıyla art arda evlendi. Saray çevresiyle anlaşmazlık Stilicho'nun öldürülmesine yol açtı. Alarik ile görüşmeler sonuçsuz kalınca Gotlar 24 Ağustos 410'da Roma'yı aldı ve yağmaladı. Sonraki yıllarda komutan Constantius öne çıktı; 421'de ortak augustus yapıldı, birkaç ay sonra öldü. Honorius 15 Ağustos 423'te Ravenna'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ONORIO, Flavio\": https://www.treccani.it/enciclopedia/flavio-onorio_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde 1930'lar tarihlidir; maddenin orta bölümü kısmen okundu. Britanya yazışması bu maddeden değil, mevcut kronolojiden.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-honorius",
+  "baslik": "Honorius nasıl hatırlandı?",
+  "olay": [
+   "0410-01-01|Britannia: Roma idaresi sona erdi (Honorius'un 410 kararı), şehirler için sonrası haritada boş"
+  ],
+  "kisa": "Zayıf ve kararsız bir imparator sayılır; yine de iyi niyetli olduğu ve fena olmayan yasalar çıkardığı belirtilir.",
+  "metin": "Treccani maddesi Honorius'u iyi niyetlerle dolu olmasına rağmen zayıf ve kararsız bir imparator diye değerlendirir. Ona göre Honorius fena olmayan yasalar çıkardı; bunlar İtalya'nın ekonomik toparlanmasını ve Alarik yağmasından sonra Roma'nın yeniden canlanmasını kolaylaştırdı. Çok daha zor zamanlarda babasının çok gerisinde kalan bir hükümdar oldu, yine de onun siyasetini sürdürdü. Aynı maddeye göre saltanatının ilk döneminde sahneye bütünüyle general Stilicho'nun kişiliği egemendi; 410'da Roma'nın düşmesi ise bütün uygar dünyada yıkım duygusu uyandırdı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"ONORIO, Flavio\": https://www.treccani.it/enciclopedia/flavio-onorio_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde 1930'lar tarihlidir; maddenin orta bölümü kısmen okundu. Britanya yazışması bu maddeden değil, mevcut kronolojiden.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-nikephoros-i",
+  "baslik": "I. Nikephoros kimdir?",
+  "olay": [
+   "0802-10-31|Irene devrildi, I. Nikephoros imparator ilan edildi"
+  ],
+  "kisa": "I. Nikephoros, Eirene'yi deviren darbeyle tahta çıkan, maliyeyi sıkılaştıran ve Bulgar seferinde ölen Bizans imparatorudur.",
+  "metin": "Nikephoros Pisidia'da doğdu; Doğu kaynakları ailesini Arap kökenli sayar. Maliye bakanı konumundaki logothetes iken 802'de askerî bir darbeyle tahta getirildi. Eirene'nin vergi indirimlerini geri alıp vergi düzenini yeniledi; kilise mallarını da vergilendirdiği için din adamları ve keşişlerle çatıştı. Laik Nikephoros'u patrik yaptı. Harun Reşid'e ödenen yıllık vergiyi reddetti ve sınırları savundu. Charlemagne'ın imparatorluk unvanını tanımadı; Venedik ve Dalmaçya üzerinde mücadele yürüttü. Temmuz 811'de Bulgar hanı Krum'a karşı seferde Balkan geçitlerinde savaşırken öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"NICEFORO I imperatore d'Oriente\": https://www.treccani.it/enciclopedia/niceforo-i-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde ölüm gününü 25 Temmuz verir; kronoloji ve mevcut kayıt 26 Temmuz (Bury; Mango-Scott): metinde yalnız ay yazıldı. Değerlendirme kartı yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-konstantinos-vii",
+  "baslik": "VII. Konstantinos kimdir?",
+  "olay": [
+   "0944-12-16|I. Romanos oğulları tarafından devrildi; VII. Konstantinos tek başına hükümdar oldu"
+  ],
+  "kisa": "VII. Konstantinos, uzun yıllar naiplerin gölgesinde kalan ve yazdırdığı eserlerle ünlenen Makedonya hanedanı imparatorudur.",
+  "metin": "VI. Leon'un oğlu Konstantinos 905'te doğdu ve babasının ardından çocuk yaşta tahta geçti. Yönetimi önce amcası Aleksandros, sonra naiplik kurulu ve annesi Zoe yürüttü. General Romanos Lekapenos kızı Helena'yı onunla evlendirip kendini ortak imparator yaptı; Konstantinos yıllarca kenarda kalıp tarih ve edebiyatla uğraştı. 944'te Romanos'un oğullarını babalarına karşı kışkırttı; ardından 945'te onları da manastıra kapattırdı. Bundan sonra tek devlet başkanıydı, ancak hükümeti fiilen imparatoriçe Helena ve gözdesi Basileios yürüttü. 9 Kasım 959'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"COSTANTINO VII, Porfirogenito\": https://www.treccani.it/enciclopedia/costantino-vii-porfirogenito-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde tahta geçişi 912 verir; kronoloji 913 (Aleksandros'un ölümü): iki farklı olay, metinde yıl yazılmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-konstantinos-vii",
+  "baslik": "VII. Konstantinos nasıl hatırlandı?",
+  "olay": [
+   "0944-12-16|I. Romanos oğulları tarafından devrildi; VII. Konstantinos tek başına hükümdar oldu"
+  ],
+  "kisa": "Ünü yöneticiliğinden değil yazı işlerinden gelir: derlettiği eserler Bizans tarihinin başlıca kaynakları arasındadır.",
+  "metin": "Treccani maddesi VII. Konstantinos'un yönetime hiçbir zaman kişisel damga vurmadığını ve ününü özellikle edebî çalışmalarına borçlu olduğunu yazar. Kendi kalemiyle ya da onun teşvikiyle yazılan Themalar Üzerine, İmparatorluğun Yönetimi Üzerine ve Saray Törenleri adlı eserler, kusurlarına rağmen çok değerli sayılır; komşu halkların tarihi için İmparatorluğun Yönetimi Üzerine paha biçilmezdir. Dedesi I. Basileios'un hayatı ise onu ideal hükümdar gibi gösteren övücü bir tonla yazılmıştır. Konstantinos ayrıca tarih, tarım ve tıp derlemeleri yaptırdı ve İstanbul'daki yüksek okulu yeniledi.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"COSTANTINO VII, Porfirogenito\": https://www.treccani.it/enciclopedia/costantino-vii-porfirogenito-imperatore-d-oriente_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Madde tahta geçişi 912 verir; kronoloji 913 (Aleksandros'un ölümü): iki farklı olay, metinde yıl yazılmadı.",
+  "yayin_adayi": true
  }
 ];

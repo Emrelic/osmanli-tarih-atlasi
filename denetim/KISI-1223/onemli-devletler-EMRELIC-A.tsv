@@ -1,6 +1,6 @@
 devlet_id	hukumdar_sayisi	secilen	kaynak
-roma-imp	19	augustus,tiberius,traianus,hadrianus,marcus-aurelius,diocletianus,konstantinos1,theodosius1,claudius,nero,vespasianus,antoninus-pius,septimius-severus,aurelianus,caligula,caracalla,iulianus,valens,titus	Treccani (Enciclopedia Italiana / on line)
-bizans	25	iustinianos-i,herakleios,leon-iii-isauros,basileios-ii,aleksios1-komnenos,mikhail8-palaiologos,konstantinos11,anastasios-i,maurikios,konstantinos-v,eirene,basileios-i,nikephoros-ii-phokas,ioannes-i-tzimiskes,manuel1-komnenos,theodosios-ii,zenon,konstans-ii,iustinianos-ii,theophilos,leon-vi,ioannes2-komnenos,andronikos1-komnenos,andronikos2-palaiologos,manuel2-palaiologos	Treccani (Enciclopedia Italiana / Dizionario di Storia / on line)
+roma-imp	21	augustus,tiberius,traianus,hadrianus,marcus-aurelius,diocletianus,konstantinos1,theodosius1,claudius,nero,vespasianus,antoninus-pius,septimius-severus,aurelianus,caligula,caracalla,iulianus,valens,titus,valerianus,licinius	Treccani (Enciclopedia Italiana / on line)
+bizans	27	iustinianos-i,herakleios,leon-iii-isauros,basileios-ii,aleksios1-komnenos,mikhail8-palaiologos,konstantinos11,anastasios-i,maurikios,konstantinos-v,eirene,basileios-i,nikephoros-ii-phokas,ioannes-i-tzimiskes,manuel1-komnenos,theodosios-ii,zenon,konstans-ii,iustinianos-ii,theophilos,leon-vi,ioannes2-komnenos,andronikos1-komnenos,andronikos2-palaiologos,manuel2-palaiologos,nikephoros-i,konstantinos-vii	Treccani (Enciclopedia Italiana / Dizionario di Storia / on line)
 roma-cumhuriyeti	1	caesar	Treccani (Enciclopedia Italiana)
 pontus	1	mithridates-vi	Treccani (Enciclopedia Italiana)
 makedonya	7	philippos2-makedon,iskender-buyuk,demetrios-poliorketes,antigonos-gonatas,philippos5,perseus-makedon,kassandros	Treccani (Enciclopedia Italiana / Dizionario di Storia / on line); antik yazar neşirleri (Perseus, attalus)
@@ -10,3 +10,4 @@ trakya-lysimakhos	1	lysimakhos	Treccani (Enciclopedia Italiana / Dizionario di S
 epir	1	pyrrhos	Treccani (Enciclopedia Italiana / Dizionario di Storia / on line); antik yazar neşirleri (Perseus, attalus)
 syrakusa	3	dionysios1,hieron2,gelon	Treccani (Enciclopedia Italiana / Dizionario di Storia / on line); antik yazar neşirleri (Perseus, attalus)
 atina	1	peisistratos	Treccani (Enciclopedia Italiana); antik yazar neşirleri (Perseus)
+bati-roma	1	honorius	Treccani (Enciclopedia Italiana); antik yazar neşirleri (Perseus)
