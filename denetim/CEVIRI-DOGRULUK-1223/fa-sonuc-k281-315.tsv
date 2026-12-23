@@ -1,0 +1,27 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ARKEOLOJI_D3_ANADOLU_EGE:-1929-01-01:0#d	olay_d	anlam	orta	«IV sonu en erken 1930±10» yanlışlıkla «پایان IV حداقل 1930±10» olmuş; doğrusu «زودترین تاریخ پایان IV: 1930±10»
+OLAYLAR_ARKEOLOJI_D3_ANADOLU_EGE:-2059-01-01:0#d	olay_d	anlam	orta	«en erken» yanlışlıkla «حداقل» olmuş; doğrusu «زودترین تاریخ»
+OLAYLAR_ARKEOLOJI_ZINCIR:-0255-01-01:0#d	olay_d	ad	orta	Qin devleti «دولت کین (Qin)» yerine «دولت چین (Qin)»
+OLAYLAR_ARKEOLOJI_ZINCIR:-0315-01-01:0#d	olay_d	ad	orta	«کین» yerine «چین (Qin)»
+OLAYLAR_ARKEOLOJI_ZINCIR:-0349-01-01:0#d	olay_d	ad	orta	«کین» yerine «چین (Qin)»
+OLAYLAR_ARKEOLOJI_ZINCIR:-0403-01-01:0#d	olay_d	anlam	orta	«ayın sonunda» «در پایان سال» olmuş; doğrusu «در پایان ماه»
+OLAYLAR_ARKEOLOJI_ZINCIR:-1899-01-01:0#d	olay_d	ad	orta	Şimaşki «سیماسکی» yerine «شیماشکی»
+OLAYLAR_ARKEOLOJI_ZINCIR:-2023-01-01:0#d	olay_d	ad	orta	«سیماسکی» yerine «شیماشکی»
+OLAYLAR_ARKEOLOJI_ZINCIR:0386-01-01:0#d	olay_d	ad	orta	«کین پیشین (前秦)» yerine «چین پیشین (前秦)»
+OLAYLAR_AVMAC_B_1029:1848-03-15:0#d	olay_d	ad	orta	Pest «در پشت» (arkada) olmuş; doğrusu «در پِست (Pest)»
+OLAYLAR_AVMAC_B_1029:1849-10-06:0#d	olay_d	anlam	yuksek	«Pest'te kurşuna dizildi» «در پشت تیرباران شد» (sırtından vuruldu) olmuş; doğrusu «در پِست (Pest) تیرباران شد»
+OLAYLAR_AVMAC_B_1029:1804-08-11:0#d	olay_d	dil	orta	«در برابر امپراتور فرانسویان‌شدن ناپلئون» yerine «در واکنش به اینکه ناپلئون امپراتور فرانسویان شد»
+OLAYLAR_DUNYA_AVRUPA_MO:-0545-01-01:1#d	olay_d	ad	orta	Thyreatis «تیره‌آتیس» yerine «تورئاتیس (Thyreatis)»
+OLAYLAR_DUNYA_BOLGE_1109:1519-06-28:0#d	olay_d	dil	orta	Comuneros cümlesi bozuk; öneri «این انتخاب با کشاندن شارل به دوری طولانی از اسپانیا و درخواست‌های مالیاتی سنگین، شورش کومونروس را برانگیخت»
+OLAYLAR_DUNYA_BOLGE_1109:1921-02-21:0#d	olay_d	anlam	yuksek	«Ahmed Şah'ı tahtta bıraksa da» «بر تخت گذاشت» (tahta çıkardı) olmuş; doğrusu «احمدشاه را بر تخت نگاه داشت»
+OLAYLAR_EK10:1469-01-01:0#d	olay_d	anlam	orta	«artık Osmanlı toprağı» «دیگر» ile belirsiz/olumsuz okunuyor; doğrusu «از آن پس سرزمین عثمانی ثبت می‌کند»
+OLAYLAR_CINHINDI1115B:1539-01-01:0#d	olay_d	anlam	orta	«روحیهٔ سپاه و فرماندهان را از دست داد» bozuk; öneri «اعدام دو فرمانده به اتهام خیانت، سپاه را از روحیه و فرماندهانش محروم کرد»
+OLAYLAR_DIN_MUSA_1120:-0596-01-01:0#d	olay_d	terim	orta	«Babil Kroniği» «تاریخ‌نگاری بابلی» yerine «رویدادنامهٔ بابلی»
+OLAYLAR_EK11:1539-02-24:0#d	olay_d	dil	orta	«به اداره عثمانی بسته شد» (بسته = kapandı) yerine «به اداره عثمانی پیوست»
+OLAYLAR_DUNYA_BOLGE_1109:1917-03-15:0#d	olay_d	anlam	orta	Kardeşin reddi «با آنکه ... سر باز زد» (ödünleme) olmuş; doğrusu «با امتناع برادرش میخائیل ...»
+OLAYLAR_EK14:1554-06-01:0#d	olay_d	ad	orta	Tüccar Hakem «حکیم» olmuş; doğrusu «حَکَم»
+OLAYLAR_EK16:1581-07-26:0#d	olay_d	terim	orta	Feragat Bildirgesi «اعلامیهٔ ترک» (Türk bildirisi gibi okunuyor) yerine «اعلامیهٔ خلع وفاداری»
+OLAYLAR_EK3:1686-09-02:0#d	olay_d	ad	orta	Peşte «پشت» (arka) olmuş; doğrusu «پِست»
+OLAYLAR_EK5:1393-01-01:0#d	olay_d	anlam	orta	«öldürtmesiyle Muzafferî hâkimiyeti sona erdi» «با آنکه ... کشت» (ödünleme) olmuş; doğrusu «با کشتار همهٔ اعضای خاندان به دستور تیمور، سلطهٔ مظفری پایان یافت»
+OLAYLAR_EK5:1578-08-04:0#d	olay_d	ad	orta	Vâdisseyl «وادی‌السیل»; Farsça yerleşik ad ve başka kayıttaki karşılık «وادی المخازن»
+# denetlenen=1400 hatali=25 dogrulanamadi=0
