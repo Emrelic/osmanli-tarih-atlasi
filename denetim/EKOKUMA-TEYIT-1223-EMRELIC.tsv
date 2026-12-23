@@ -133,3 +133,23 @@ hindistan-ek5-somnat-1025-gazne-mahmud-amac	data/ekokuma_hindistan_ek5.js	kaldı
 hindistan-ek5-ekber-din-i-ilahi-hosgoru	data/ekokuma_hindistan_ek5.js	kaldı	okuma eksik ya da kartta yazmıyor: araç özeti, teyitsiz
 hindistan-ek5-evrengzib-gerileme-tartismasi	data/ekokuma_hindistan_ek5.js	kaldı	okuma eksik ya da kartta yazmıyor: araç özeti, teyitsiz
 hindistan-ek5-babur-osmanli-iliskisi-okunmadi	data/ekokuma_hindistan_ek5.js	kaldı	okuma eksik ya da kartta yazmıyor: araç özeti, teyitsiz
+ilginc-qin-kitap-yakma-gomme	data/ekokuma_ilginc_1214_a.js	kaldı	zayıf kaynak: hakemli olmayan ders metni
+ilginc-mustasim-olum	data/ekokuma_ilginc_1214_b.js	kaldı	zayıf kaynak: yalnız özet ve dipnot aktarımı, ölüm biçimi çelişkili
+ilginc-kefe-1346-ceset-mancinik	data/ekokuma_ilginc_1214_b.js	kaldı	zayıf kaynak: rivayet, anlatıcı aktarımla
+iran-bayezid-demir-kafes-1402	data/ekokuma_iran_1215.js	kaldı	çelişki: kafes anlatısında Köprülü ile Zema ayrışıyor
+iran-uzun-hasan-venedik-otlukbeli-1473	data/ekokuma_iran_1215.js	açıldı	tek ciddi kaynak okunmuş: S. Kocaoğlu, Türk Tarihi Araştırmaları Dergisi 10/1 (2025), s. 66-80; R. Kılıç, Fatih Devri Osmanlı-Akkoyunlu İlişkileri
+iran-nadir-sah-hindistan-ganimeti-1739	data/ekokuma_iran_1215.js	kaldı	çelişki: Delhi'ye giriş günü, Karnal günü
+iran-tutun-imtiyazi-boykotu-1891	data/ekokuma_iran_1215.js	kaldı	çelişki: fetva günü atlas maddesiyle 2 gün ayrı
+iran-f-bagdat-1258-olu-sayisi	data/ekokuma_iran_f.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Hülâgû; J. A. Boyle, Cambridge History of Iran 5 (1968), s. 346-349
+iran-f-gazan-islam-samimi-mi	data/ekokuma_iran_f.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Gāzân Han; J. A. Boyle, Cambridge History of Iran 5 (1968), s. 378-381
+iran-f-meliksah-olum-av-eti	data/ekokuma_iran_f.js	kaldı	çelişki: ölüm günü 19 Kasım, atlas maddesi 20 Kasım
+iran-f-mesrutiyet-1906-anayasa-sirasi	data/ekokuma_iran_f.js	kaldı	çelişki: şahın ölüm günü TDV ile Browne ayrışıyor
+tartisma-toktamis-moskova-1382-kusatma-hilesi	data/ekokuma_islam_a_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Toktamış Han
+tartisma-kosedag-1243-iki-gun-ibn-bibi-ve-ibnul-adim	data/ekokuma_islam_b_1214.js	kaldı	çelişki: 1/3 Temmuz 1243
+tartisma-sencer-oguz-esareti-muharrem-548-nisan-1153	data/ekokuma_islam_b_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Sencer; Z. Oruç, USAD 12 (2020), s. 241-242
+tartisma-satuk-bugra-islam-920-ya-da-932-940-945	data/ekokuma_islam_c_1214.js	kaldı	çelişki: yıl rivayetleri, atlas günü kaynakta yok
+tartisma-dorylaion-1097-turkler-30-haziran-hucum-1-temmuz-geri-cekilis	data/ekokuma_islam_c_1214.js	kaldı	çelişki: atlasın "yenildi" nitelendirmesi kaynakla uyuşmuyor
+tartisma-multan-1006-1008-1010-uc-fetih-gazneli-mahmud	data/ekokuma_islam_d_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Mültan; Mahmûd-ı Gaznevî
+tartisma-hittin-1187-iki-gunluk-savas-ve-kudus-mirac-yildonumu	data/ekokuma_islam_d_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Selâhaddîn-i Eyyûbî
+tartisma-huseyin-baykara-herat-1469-hutbe-ve-1470-yadigar	data/ekokuma_islam_e_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Hüseyin Baykara; H. R. Roemer, Cambridge History of Iran 6 (1986)
+tartisma-seybani-han-herat-1507-timurlu-horasan-sonu	data/ekokuma_islam_e_1214.js	açıldı	tek ciddi kaynak okunmuş: TDV İslâm Ansiklopedisi, Şeybânî Han
