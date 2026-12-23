@@ -72,7 +72,7 @@ window.EKOKUMA_TOPLUM = [
   zincir:[],
   olay:["1633-10-01|tütün"],
   kaynak:"TDV: tutun",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Tütün maddesi + Şenol Saylan, Tütün Kullanımına Mutedil Bir Yaklaşım, Tasavvur Tekirdağ İlahiyat Dergisi 6/2 (2020), 1399-1439 ve Fatma Gül Karagöz, Hacettepe Hukuk Fakültesi Dergisi 10/2 (2020), 494-554 (1609 ilk yasak, 1633 İstanbul yangını sonrası sıkı uygulama, 1649 Bahâî Efendi şeyhülislâmlığı ve mubah fetvası, 1688 vergilendirme). GÜN TEYİTSİZ (UMIT 17.12.2026): 1633-10-01 olayının ay ve günü doğrulanmadı; Karagöz (Hacettepe Hukuk Fakültesi Dergisi 10/2, 2020) yangını Ağustos, fermanı 2 Eylül 1633 verir." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Tütün maddesi + Şenol Saylan, Tütün Kullanımına Mutedil Bir Yaklaşım, Tasavvur Tekirdağ İlahiyat Dergisi 6/2 (2020), 1399-1439 ve Fatma Gül Karagöz, Hacettepe Hukuk Fakültesi Dergisi 10/2 (2020), 494-554 (1609 ilk yasak, 1633 İstanbul yangını sonrası sıkı uygulama, 1649 Bahâî Efendi şeyhülislâmlığı ve mubah fetvası, 1688 vergilendirme). GÜN TEYİTSİZ (UMIT 17.12.2026): 1633-10-01 olayının ay ve günü doğrulanmadı; Karagöz (Hacettepe Hukuk Fakültesi Dergisi 10/2, 2020) yangını Ağustos, fermanı 2 Eylül 1633 verir. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV tutun — 23.12 HAVVA sınıflama (okunmadı sözü yan not); gün teyitsiz (düzeltme adayı).", yayin_adayi:true },
 
 // ═══ H-0033 — ekonomi (Avrupa karşılaştırmalı) ═════════════════════════════
 
@@ -136,7 +136,7 @@ window.EKOKUMA_TOPLUM = [
   zincir:[],
   olay:["1582-05-29"],
   kaynak:"TDV: mehmed-iii · surname",
-  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): TEYİTSİZ (mevcut değer kalır) - seçilen değer: 1582-05-29 (kalır, tartışmalı). Teyit edenler: TDV Mehmed III / Surnâme (kart). Karşı/okunmayan: Özkan, U.Ü. FEF Sos. Bil. Der. 4/4 (2003): 1 Haziran toplanma, 52 gün; Leiden el yazması tanımı: 6 Haziran-16 Temmuz 1582; G. E. Korkmaz, Sûrnâmelerde 1582 Şenliği, Bilkent YL tezi 2004: Haziran 1582, kaynaklara göre 43-55 gün / Yıllık 1 (2019) makalesi (10 MB sınırı, okunmadı); Atasoy 1997 açılmadı. Gerekçe: Korkmaz başlangıç ve bitişin kaynaklar arasında (aynı metin içinde bile) ayrıştığını yazar; 29 Mayıs'a karşı tek bir alternatif gün iki bağımsız kaynakta çıkmadı (1 Haziran ve 6 Haziran ayrı); TDV günü kalır, süre 52 gün (Sûrnâme-i Hümâyûn) metinde düzeltilebilir" },
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): TEYİTSİZ (mevcut değer kalır) - seçilen değer: 1582-05-29 (kalır, tartışmalı). Teyit edenler: TDV Mehmed III / Surnâme (kart). Karşı/okunmayan: Özkan, U.Ü. FEF Sos. Bil. Der. 4/4 (2003): 1 Haziran toplanma, 52 gün; Leiden el yazması tanımı: 6 Haziran-16 Temmuz 1582; G. E. Korkmaz, Sûrnâmelerde 1582 Şenliği, Bilkent YL tezi 2004: Haziran 1582, kaynaklara göre 43-55 gün / Yıllık 1 (2019) makalesi (10 MB sınırı, okunmadı); Atasoy 1997 açılmadı. Gerekçe: Korkmaz başlangıç ve bitişin kaynaklar arasında (aynı metin içinde bile) ayrıştığını yazar; 29 Mayıs'a karşı tek bir alternatif gün iki bağımsız kaynakta çıkmadı (1 Haziran ve 6 Haziran ayrı); TDV günü kalır, süre 52 gün (Sûrnâme-i Hümâyûn) metinde düzeltilebilir || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV mehmed-iii / surname (gün kaynaklar arasında çelişkili, ic_not'ta) — 23.12 HAVVA sınıflama (okunmadı sözü yan not); gün teyitsiz (düzeltme adayı).", yayin_adayi:true },
 
 // ═══ H-0116 — hanedanda evlilik/nikah/cariyelik ════════════════════════════
 
@@ -163,7 +163,7 @@ window.EKOKUMA_TOPLUM = [
   zincir:[],
   olay:[],
   kaynak:"TDV: darussaade",
-  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1574-75 dârüssaâde ağalığının ayrılması, 1623 terfi): TDV darussaade + Merve Şakir Kolikoğlu, Milli Saraylar 28 (2025), 51-69. Hiyerarşi basamakları ve 1922 iddiası ikinci kaynakta okunmadı." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1574-75 dârüssaâde ağalığının ayrılması, 1623 terfi): TDV darussaade + Merve Şakir Kolikoğlu, Milli Saraylar 28 (2025), 51-69. Hiyerarşi basamakları ve 1922 iddiası ikinci kaynakta okunmadı. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV darussaade + Kolikoğlu, Milli Saraylar 28 (2025) s.51-69 — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 // ═══ H-0118 — kölelik ═══════════════════════════════════════════════════════
 
@@ -177,7 +177,7 @@ window.EKOKUMA_TOPLUM = [
   zincir:[],
   olay:["1362-03"],
   kaynak:"TDV: kole",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kole + Parlatır, Türk Sosyal Hayatında Kölelik, Belleten 47/187 (1983) s.805-830: pençik kanunu 1362'de benimsendi; 1847'de zenci ticareti yasaklandı ve esir pazarları kapandı; 1857'de zenci ticareti yasağı yinelendi; 1890 Brüksel Konferansı. Kartın 1909 ve Hicaz ayrıntısı ile Murad I adı bu kaynakta teyitsiz; ay (1362-03) teyitsiz." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kole + Parlatır, Türk Sosyal Hayatında Kölelik, Belleten 47/187 (1983) s.805-830: pençik kanunu 1362'de benimsendi; 1847'de zenci ticareti yasaklandı ve esir pazarları kapandı; 1857'de zenci ticareti yasağı yinelendi; 1890 Brüksel Konferansı. Kartın 1909 ve Hicaz ayrıntısı ile Murad I adı bu kaynakta teyitsiz; ay (1362-03) teyitsiz. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV kole + Parlatır, Belleten 47/187 (1983) s.805-830 — 23.12 HAVVA sınıflama (okunmadı sözü yan not); gün teyitsiz (düzeltme adayı).", yayin_adayi:true },
 
 // ═══ H-0119 — ticaret ═══════════════════════════════════════════════════════
 
@@ -191,7 +191,7 @@ window.EKOKUMA_TOPLUM = [
   zincir:[],
   olay:["1580-01-01|İngiliz"],
   kaynak:"TDV: ingiltere",
-  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1580 ilk İngiliz ahidnâmesi, III. Murad): TDV ingiltere + Ali Tekin, DEÜ Edebiyat Fakültesi Dergisi 10/2 (2023). Harborne 1578 ve Sokullu aracılığı ikinci kaynakta açıkça okunmadı; gün yok." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1580 ilk İngiliz ahidnâmesi, III. Murad): TDV ingiltere + Ali Tekin, DEÜ Edebiyat Fakültesi Dergisi 10/2 (2023). Harborne 1578 ve Sokullu aracılığı ikinci kaynakta açıkça okunmadı; gün yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV ingiltere + Tekin, DEÜ Edebiyat Fak. Dergisi 10/2 (2023) — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 // ═══ H-0120 — sanayi ════════════════════════════════════════════════════════
 
