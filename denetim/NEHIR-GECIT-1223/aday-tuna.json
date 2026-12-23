@@ -1,0 +1,20 @@
+[
+ {
+  "id": "tuna-lobau-1809",
+  "ad": "Lobau adası geçişi (Napolyon, Viyana yakını)",
+  "nehir": "Tuna",
+  "nehir_ne": "Danube",
+  "ll": [
+   16.487071,
+   48.184638
+  ],
+  "tur": "ordu",
+  "f": "1809-07-05",
+  "t": null,
+  "hassas": "gun",
+  "kunye": "4-5 Temmuz 1809 gecesi Fransız ordusu Lobau adasından Tuna'nın sol kıyısına (Mühlleiten yakını) çıktı; 5 Temmuz sabaha karşı saat ikide altı köprü kurulmuş, ordunun tamamı gece ve sabah erken saatlerde Tuna'yı geçmiştir.",
+  "kaynak": "Howard Douglas, An Essay on the Principles and Construction of Military Bridges and the Passage of Rivers in Military Operations, 2nd ed., London: T. & W. Boone, 1832, s. 191-199, 201-202 (https://www.napoleon-series.org/military-info/battles/1809/AustrianWar/bridges/c_danube1.html)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Douglas 1832 (dönem içi askerî-teknik monografi; hakemli değil, ZAYIF: ikinci kaynakla güçlendirilmeli). Kaynaktaki ifade 'night of 4th-5th July'; f=1809-07-05 (altı köprü ve ordunun geçişi 5'inde sabaha karşı) seçildi, 4 Temmuz gece başlangıcı beyan edilir; koordinat: yerleşimin bilinen konumu (hafızadan yaklaşık, GeoNames ile TEYİT EDİLMEDİ: 16.50E 48.17N) NE ne_10m_rivers Danube hattındaki en yakın köşeye indirildi (1.9 km); kaynak koordinat vermedi",
+  "onem": 1
+ }
+]

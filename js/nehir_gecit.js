@@ -41,7 +41,10 @@
     m.on("mouseenter", "nehir-gecit", function () { m.getCanvas().style.cursor = "pointer"; });
     m.on("mouseleave", "nehir-gecit", function () { m.getCanvas().style.cursor = ""; });
   }
-  var m0 = window.harita;
-  if (!m0) return;
-  if (m0.loaded && m0.loaded()) kur(); else m0.once("load", kur);
+  var dene = 0;
+  (function bekle() {
+    var m0 = window.harita;
+    if (!m0 || !m0.isStyleLoaded || !m0.isStyleLoaded()) { if (dene++ < 120) setTimeout(bekle, 500); return; }
+    kur();
+  })();
 })();
