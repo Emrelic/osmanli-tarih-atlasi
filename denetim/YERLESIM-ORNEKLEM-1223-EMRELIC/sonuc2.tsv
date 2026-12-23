@@ -1,0 +1,34 @@
+no	ad	bolge	devir_tabaka	lat	lon	km	koordinat	ad_h	devir_h	guven	hukum	koordinat_dayanak	devir_dayanak
+1	Vitez	Balkanlar	E 1701+	44.151	17.792	0.4	D	D	D	yüksek	doğru	GeoNames 3187590 Vitez	ICTY Blaškić kararı icty.org/x/cases/blaskic/tjug: 1990'larda Vitez kasabası ve belediyesi
+2	Mersin	Anadolu	D 1282-1700	36.8	34.633	1.4	D	D	T		teyit edilemedi	GeoNames 304531 Mersin	ŞÜPHELİ: kuruluş tarihi literatürde tartışmalı (1671...1836); okunan metinde hüküm yok
+3	Cusco (Qosqo)	Amerika-Güney	B MS 1-1280	-13.532	-71.9675	0.1	D	D	T		teyit edilemedi	GeoNames 3941584 Cusco	kent için asıl metin okunamadı (cambridge.org yalnız 'Cuzco bölgesi' LIP)
+4	Haderslev	Avrupa (Balkan dışı)	C 1281 tabanı	55.249	9.49	0.2	D	D	D	orta	doğru	GeoNames 2620964 Haderslev	tidsskrift.dk Sønderjyske Årbøger (113043): Haderslev stadsret 1292; lex.dk ve snl.no robots, çekilmedi
+5	Bâne	Ortadoğu-Kafkas-İran	D 1282-1700	35.99	45.88	1.0	D	D	T		teyit edilemedi	GeoNames 141584 Bāneh	qdl.qa 403
+6	Preah Vihear	Güney, GD ve Doğu Asya	B MS 1-1280	14.39	104.68	68.8	T	T	T		teyit edilemedi	nokta Preah Vihear tapınağı; GeoNames adayı il/kasaba	akademik/resmî metin bulunamadı
+7	Kestel	Anadolu	A MÖ/taban-öncesi	40.213	29.17	4.0	D	D	T		teyit edilemedi	GeoNames 743404 Kestel	ŞÜPHELİ: kale Bizans yapısı, tarih veren akademik metin yok; atlas MÖ 26'dan gösteriyor
+8	Labuan (Victoria)	Güney, GD ve Doğu Asya	C 1281 tabanı	5.28	115.24	0.8	D	D	T		teyit edilemedi	GeoNames 1733782 Labuan	ŞÜPHELİ: Victoria kasabası 1840'lar (yalnız turizm/ansiklopedi dışı); atlas 1281'den
+9	Kissidougou	Afrika	E 1701+	9.19	-10.1	0.6	D	D	T		teyit edilemedi	GeoNames 2419472 Kissidougou	ŞÜPHELİ: poste 1893 (books.openedition.org/pus/12597), kasaba 1890'lar; atlas 1889; yerel köyün öncesi bilinmiyor
+10	Minto Inlet (Kangiryuarmiut)	Amerika-Kuzey/Orta	C 1281 tabanı	71.4	-114.5	89.3	T	D	T		teyit edilemedi	körfez/yöre temsili	Arctic 44(3) makalesi Kangiryuarmiut'u anıyor; 1281 için tanık yok
+11	Perth (İskoçya)	Avrupa (Balkan dışı)	C 1281 tabanı	56.396	-3.437	0.4	D	D	D	yüksek	doğru	GeoNames 2640358 Perth	pkht.org.uk (Perth & Kinross Heritage Trust): David I, 12. yy kraliyet burgh'ü
+12	Léva (Levice)	Avrupa (Balkan dışı)	B MS 1-1280	48.2172	18.6069	0.2	D	D	D	yüksek	doğru	GeoNames 3059101 Levice	eng.levice.sk History: ilk yazılı kayıt 1156
+13	Sort	Avrupa (Balkan dışı)	D 1282-1700	42.4132	1.1305	0.0	D	D	D	yüksek	doğru	GeoNames 3108663 Sort	enciclopedia.cat Catalunya Romànica: vila 10. yy'dan beri Pallars kont ailesiyle anılır
+14	New Amsterdam (Berbice)	Amerika-Güney	D 1282-1700	6.2495	-57.5207	0.5	D	D	H	orta	devir hatalı	GeoNames 3376762 New Amsterdam	Guyanese Online 'Historic New Amsterdam' s.1 (National Trust metni): kasaba ~1784'te 55 mil yukarıdan bugünkü yerine taşındı; atlas bugünkü noktayı 1627'den gösteriyor
+15	Köysancak (Koya)	Ortadoğu-Kafkas-İran	A MÖ/taban-öncesi	36.0817	44.6283	0.1	D	D	T		teyit edilemedi	GeoNames 94220 Koysinceq	ŞÜPHELİ: hawlergov.org 'bugünkü yer son birkaç yüzyıl'; kayıt yalnız 1281 öncesini gösteriyor
+16	Batman	Anadolu	E 1701+	37.883	41.13	0.5	D	D	D	orta	doğru	GeoNames 321836 Batman	Sunkar & Tonbul, Coğrafya Dergisi (dergipark 231067): petrolden önce küçük İluh köyü
+17	Nikolai (Yukarı Kuskokwim)	Okyanusya	C 1281 tabanı	63.017	-154.383	0.6	D	D	T		teyit edilemedi	GeoNames 5869969 Nikolai	ŞÜPHELİ: tananachiefs.org bugünkü yer ~1918, köy 1880'lerden beri taşınmış; atlas 1281'den
+18	Belaya	Avrupa (Balkan dışı)	E 1701+	51.05878	35.71088	0.0	D	D	T		teyit edilemedi	GeoNames 578230 Belaya	asıl metin aranmadı/bulunamadı
+19	Lagos (Eko)	Afrika	C 1281 tabanı	6.45	3.4	0.7	D	D	T		teyit edilemedi	GeoNames 2332459 Lagos	ŞÜPHELİ: ilk iskân 13.-15. yy (tartışmalı; akademik metin okunamadı); atlas 1281
+20	Sechín Alto	Amerika-Güney	A MÖ/taban-öncesi	-9.4664	-78.2434	0.9	D	D	T		teyit edilemedi	GeoNames 3691955 Sechín Alto	akademik tam metin okunamadı (PUCP ve academia.edu robots)
+21	Rinconada (Puna)	Amerika-Güney	C 1281 tabanı	-22.43	-66.16	1.4	D	D	T		teyit edilemedi	GeoNames 3839023 Rinconada	sömürge öncesi Rinconada pukarası için tarihli asıl metin okunamadı
+22	Yakutsk	Orta/Kuzey Asya + Doğu Asya kuzeyi	D 1282-1700	62.0281	129.7325	0.6	D	D	D	orta	doğru	GeoNames 2013159 Yakutsk	Sakha Milli Kütüphanesi (artsandculture.google.com olonkho-land): 25.09.1632
+23	Ndjamena	Afrika	E 1701+	12.107	15.045	0.1	D	D	T		teyit edilemedi	GeoNames 2427123 N'Djamena	yalnız basın sitesi (ialtchad.com): 29.05.1900
+24	Zencan	Ortadoğu-Kafkas-İran	B MS 1-1280	36.673	48.478	1.7	D	D	T		teyit edilemedi	GeoNames 111453 Zanjan	akademik metin bulunamadı
+25	Saint-Maurice d'Agaune	Avrupa (Balkan dışı)	A MÖ/taban-öncesi	46.214	7.005	0.5	D	D	T		teyit edilemedi	GeoNames 2658864 Saint-Maurice	hls-dhs-dss.ch ve abbaye-stmaurice.ch robots; çekilmedi
+26	Halls Creek	Okyanusya	E 1701+	-18.23	127.67	0.7	D	D	D	yüksek	doğru	GeoNames 2070176 Halls Creek	WA Heritage Council değerlendirmesi: altın 1885, kasaba planı 1887, ilan 1894
+27	Yeni Ürgenç	Ortadoğu-Kafkas-İran	D 1282-1700	41.55	60.6333	0.3	D	D	T		teyit edilemedi	GeoNames 1512473 Urganch	yalnız gezi/amatör siteler: 1646
+28	Korsakov (Güney Sahalin)	Orta/Kuzey Asya + Doğu Asya kuzeyi	E 1701+	46.633	142.786	0.3	D	D	D	yüksek	doğru	GeoNames 2124286 Korsakov	Sahalin Bölge Kütüphanesi calendar.libsakh.ru/event/1094: 1853 Muravyev karakolu (Ainu köyü yerinde)
+29	St. Petersburg	Avrupa (Balkan dışı)	E 1701+	59.934	30.335	1.3	D	D	T		teyit edilemedi	GeoNames 498817 Saint Petersburg	prlib.ru güvenlik denetimi, encspb.ru hata sayfası
+30	Horsham	Okyanusya	E 1701+	-36.71	142.2	0.1	D	D	D	yüksek	doğru	GeoNames 2163055 Horsham	victorianplaces.com.au/horsham: 1842 çiftlik, 1849 dükkân ve kasaba planı
+31	Viana (Maranhão)	Amerika-Güney	E 1701+	-3.2204	-44.9918	1.3	D	D	D	yüksek	doğru	GeoNames 3385122 Viana	Dornelles, Fronteras de la Historia 29 (redalyc 83377835017): Viana yerli köyü/vilası 1757
+32	Doha (Katar)	Ortadoğu-Kafkas-İran	E 1701+	25.285	51.531	0.1	D	D	T		teyit edilemedi	GeoNames 290030 Doha	taranan metinde Doha kuruluş tarihi yok
+33	Puerto Baquerizo Moreno (San Cristóbal, Galápagos)	Amerika-Güney	B MS 1-1280	-0.9019	-89.6119	0.2	D	D	H	yüksek	devir hatalı	GeoNames 3652758 Puerto Baquerizo Moreno	Galápagos Milli Parkı 'Historia Humana Isla San Cristóbal' (2019): adanın ilk sakinleri 1837; atlas noktayı 1000'den gösteriyor (kayıt 1832 öncesi sahibi boş diye beyan ediyor, kur alanı yok)
