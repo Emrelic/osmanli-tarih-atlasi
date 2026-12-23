@@ -1,6 +1,7 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000B:1076-01-01:0":{"b": ["The emir of Mecca, Abū Hāshim, again had the khutba read in the name of the Fatimid caliph", "85b6c0c0"], "d": ["Despite Malik-Shah's efforts to consolidate Sunni influence, the emir of Mecca began again to have the khutba read in the name of the Fatimids; Mecca returned to Fatimid suzerainty.", "a7ec64c5"]},
 "OLAYLAR_T5_1000B:1079-01-01:0":{"b": ["Tutush entered Damascus, the Seljuks of Syria were founded", "b48b38be"], "d": ["Tutush entered the city and founded the Seljuk State of Syria.", "6404e098"]},
 "OLAYLAR_T5_1000B:1080-01-01:0":{"b": ["The emir of Mecca declared allegiance to the Abbasid caliph al-Muqtadī and Sultan Malik-Shah", "38a430a5"], "d": ["The emir of Mecca again became subject to the Abbasid caliph and the Seljuk sultan; this allegiance lasted until Malik-Shah's death (1092).", "41ad14e9"]},
 "OLAYLAR_T5_1000B:1092-01-01:0":{"b": ["On the death of Sultan Malik-Shah the khutba in Mecca returned to the Fatimids", "195a27cd"], "d": ["When the Seljuk Sultan Malik-Shah died, the emir of Mecca again began to have the khutbas read in the name of the Fatimid caliph; Mecca passed to Fatimid suzerainty.", "00e9a74b"]},
