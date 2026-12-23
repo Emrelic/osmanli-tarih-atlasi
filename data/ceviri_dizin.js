@@ -1382,19 +1382,23 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_uz_olay_01.js",
-    "12fe3744"
+    "a7473207"
    ],
    [
     "ceviri_uz_olay_02.js",
-    "a0e6266f"
+    "0d8c4e38"
    ],
    [
     "ceviri_uz_olay_03.js",
-    "ccd06359"
+    "b2025bb3"
    ],
    [
     "ceviri_uz_olay_04.js",
-    "b4c9c152"
+    "ca478936"
+   ],
+   [
+    "ceviri_uz_olay_05.js",
+    "37dae774"
    ]
   ]
  }
