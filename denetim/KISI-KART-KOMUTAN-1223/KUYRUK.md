@@ -458,3 +458,10 @@ Eklenen: Braganza, Vasa, Oldenburg, Orange-Nassau, Normanlar (Hauteville), Anjou
 yayin_adayi:false (yazarsız/kısa/zayıf): Braganza, Vasa, Anjou, Normanlar, Hindenburg, Wallenstein, Castlereagh, Guizot, Colbert, Gladstone.
 Okunamadı: Treccani boş/kısa: Ottoni, Rurik, Lüksemburg, Árpád, Hannover (yalnız şehir), Trastámara (yıl yok), Jül Sezar, Leonidas, Perikles (yalnız ölüm yılı); Thiers, Witte, Godunov adresi bulunamadı (denenmedi ≠ yok). Denenmedi: Welf, Salian, Ming/Qing/Tang, Pepin of Herstal.
 Çelişki adayları: Bolívar Carabobo 21 Haziran (kaynak) ↔ m-038992 1821-06-29 (Caracas'a giriş; farklı olay, bağlanmadı); Gladstone Home Rule 7 Temmuz (Treccani) ↔ m-016350 1886-04-08; Hindenburg Ağustos 1916 (gün yok).
+
+4. DALGA (24.12.2026, Deutsche Biographie NDB + Treccani): +18 kart, toplam 79 (hanedan 24, komutan 27, ikinci kişi 28). Her ajan 6 kart yazdı (verim düşmedi).
+Eklenen: Salier, Welfen, Lüksemburg, Wettin, Hohenlohe, Askanier-Brandenburg · Blücher, Radetzky, Gneisenau, Tilly, Laudon, F. von Wrangel · Pitt Genç, Palmerston, Stein, Witte, Salisbury, Stolypin.
+yayin_adayi:false: Askanier-Brandenburg (tek sayfalık 1953 maddesi).
+Okunamadı/yazılmadı: Wellington (Treccani boş); Ottonen, Zähringer, Babenberger (NDB maddesi bulunamadı/okunamadı); Hardenberg (imzasız), Clemenceau (yalnız yıl). ODNB, ANB ve Marlborough/Washington/Clive/Tudor DENENMEDİ (≠ bulunamadı).
+Çelişki adayları: Laudon Belgrad NDB 8.10.1789 ↔ m-014113 13.10.1789; Wrangel ölüm NDB 1 Kasım ↔ ADB 2 Kasım 1877; Stolypin ölüm kaynak 18 Eylül ↔ m-016801 1911-09-14 (bağlanmadı); Leipzig NDB 16-18 Ekim ↔ kronoloji 19 Ekim; Witte doğum 17 Haziran (kaynak) ↔ başka kaynaklar 28/29 Haziran.
+DEVİR NOTU: yönergeler: dosyalar data/ekokuma_kisi_{hanedan,komutan,ikinci}_1223.js, her dalga dosyayı okuyup aynı diziye ekler, 6 kart/ajan, WebFetch özetinden okunduğu için örneklemle doğrulama önerilir. Sonraki adaylar: ODNB (Wellington, Marlborough, Clive, Tudor, Cromwell dışı), NDB (Ottonen, Zähringer, Babenberger), Washington/Lee/Grant (ANB), Dictionnaire (Turenne, Thiers, Clemenceau). İslâm dünyası adayları (TDV/Iranica 403) borçta.
