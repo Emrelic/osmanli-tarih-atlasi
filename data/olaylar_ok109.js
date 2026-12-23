@@ -388,4 +388,103 @@ window.OLAYLAR_OK109 = [
     kaynak: "Magyar Nemzeti Levéltár Baranya Vármegyei Levéltára, 'Száz éve, 1921. augusztus 22-én ért véget Pécs és Baranya megye szerb megszállása' (mnl.gov.hu) — 'A szerb csapatok augusztus 18-án megkezdték a területek kiürítését, augusztus 20-21-én megtörtént a városi és a megyei közigazgatás átadása a magyar kormány képviselőinek, 22-én pedig bevonultak a magyar Nemzeti Hadsereg egységei.'"
   },
 
+  { taraflar: ["sirbistan-kralligi"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-11-17", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Sırp ordusu Becskerek'e girdi — Orta Banat Sırp askerî idaresine geçti", yer_id:"Becskerek (Zrenjanin)",
+    gun: "17 Kasım 1918",
+    yer: "Becskerek (Zrenjanin), Banat",
+    d: "Son Alman birlikleri Becskerek'ten ayrıldıktan sonra Dragomir Ristić komutasındaki Sırp birlikleri 17 Kasım 1918'de şehre girdi. Haritada Orta Banat'ın yerleşimlerinde bu günden itibaren Sırp işgal taraması görünür; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Bu bir bölge günüdür, köy ve kasabalarda birkaç gün fark olabilir.",
+    kaynak: "M. Milin - D. Njegovan, 'Consiliile naționale și eliberarea Voivodinei', Analele Banatului XXII (2014), s.405 vd. (mnab.ro) · V. Neumann (haz.), Das Temeswarer Banat (De Gruyter 2023), Banat'ın 1918'de Sırp birliklerince denetime alınışı bölümü"
+  },
+
+  { taraflar: ["romanya-kralligi"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-07", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Romen ordusu Brassó'ya (Braşov) girdi", yer_id:"Brassó (Braşov)",
+    gun: "7 Aralık 1918",
+    yer: "Brassó (Braşov), Erdel",
+    d: "Kasım ayında Karpat geçitlerinden Erdel'e giren Romen ordusu 7 Aralık 1918'de Brassó'ya ulaştı. Aynı hafta Székelyföld'ün kasabaları da Romen askerî denetimine girmişti.",
+    kaynak: "L. Balogh Béni, 'Erdély 1918 őszén', 2025, s.22-23 (real.mtak.hu/231117)"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-10", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak birlikleri Váh ve Nitra vadilerini denetimine aldı", yer_id:"Trencsén (Trenčín)",
+    gun: "10 Aralık 1918 dolayı",
+    yer: "Trenčín, Žilina, Nitra (Slovakya)",
+    d: "Çekoslovak gönüllü birlikleri ikinci ilerleyişlerinde 10 Aralık 1918'e kadar Váh vadisini Žilina'ya dek ve Nitra vadisini denetim altına aldı; Vavro Šrobár'ın Slovakya hükûmeti 11 Aralık'tan itibaren Žilina'da çalışmaya başladı. Haritadaki gün bölge günüdür; kimi kasabalara ilk giriş Kasım ayındadır.",
+    kaynak: "M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf), s.37-38 · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163), s.128"
+  },
+
+  { taraflar: ["romanya-kralligi"], "toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-24", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Romen ordusu Kolozsvár'a (Cluj) girdi — Erdel Romen denetiminde", yer_id:"Erdel (Kaloşvar)",
+    gun: "24 Aralık 1918",
+    yer: "Kolozsvár (Cluj), Erdel",
+    d: "Demarkasyon hattını aşan Romen ordusu Aralık ortasında Maros boyunu tuttu ve 24 Aralık 1918'de Erdel'in merkezi Kolozsvár'a girdi. Haritada Erdel yerleşimlerinde bu günden itibaren Romen işgal taraması görünür; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Güneydeki kasabalarda denetim daha erkendir.",
+    kaynak: "L. Balogh Béni, 'Erdély 1918 őszén', 2025, s.22-23 (real.mtak.hu/231117) · A. Irimieș, 'Romanian Cluj heroes of the Great War (1914-1919)', Journal of Romanian Literary Studies 42/2025"
+  },
+
+  { taraflar: ["yugoslavya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1918-12-24", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "SHS birlikleri Međimurje'yi aldı", yer_id:"Čakovec (Csáktornya)",
+    gun: "24 Aralık 1918",
+    yer: "Čakovec, Međimurje",
+    d: "13 Kasım'daki başarısız girişimin ardından hazırlanan askerî harekâtla 24 Aralık 1918'de Međimurje fiilen Sırp-Hırvat-Sloven Krallığı'na katıldı.",
+    kaynak: "I. Vuk, 'Pripojenje Međimurja Kraljevstvu Srba, Hrvata i Slovenaca ...', Časopis za suvremenu povijest 2019/2, s.507-533 (hrcak.srce.hr/file/328266)"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1919-01-02", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak birlikleri Bratislava'yı aldı", yer_id:"Bratislava",
+    gun: "2 Ocak 1919",
+    yer: "Bratislava (Pozsony)",
+    d: "İtalya'daki Çekoslovak lejyonunun 33. Alayı 1 Ocak akşamı ana garı tuttu, 2 Ocak 1919 gecesi şehre girip askerî ve sivil kurumları devraldı. Macar makamları direnmeden işbirliği yaptı.",
+    kaynak: "M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf), s.42 · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163) (1 Ocak der)"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1919-01-09", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak ordusu güney Slovakya'da demarkasyon hattına ulaştı", yer_id:"Komárom (Komárno)",
+    gun: "9 Ocak 1919",
+    yer: "Komárno, Nové Zámky, Levice, Lučenec",
+    d: "Lejyon tümeni 8 Ocak'ta Nové Zámky'ye girdi; 9 Ocak 1919 akşamı Komárno, Štúrovo, Šahy ve Lučenec hattının tutulduğu bildirildi (Komárno'daki resmî karşılama 10 Ocak'tadır).",
+    kaynak: "M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf), s.42-43 · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163), s.113-114"
+  },
+
+  { taraflar: ["cekoslovakya"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+    t: "1919-01-12", k: "isgal", etiket: ["isgal", "konu-askeri"],
+    kapsam:"dis", b: "Çekoslovak birlikleri Ungvár'ı (Uzhhorod) aldı", yer_id:"Ungvár (Uzhhorod)",
+    gun: "12 Ocak 1919",
+    yer: "Uzhhorod, Karpat Rutenyası",
+    d: "Çekoslovak ordusu 12 Ocak 1919'da Uh ırmağının batı yakasını ve eski Ung vilayetinin merkezi Ungvár'ı işgal etti. Bölgenin Çekoslovakya'ya hukuken bağlanması 10 Eylül 1919 Saint-Germain Antlaşması'yladır.",
+    kaynak: "Cs. Fedinec, 'Перехід м. Ужгород під владу Чехословаччини ...', Науковий вісник Чернівецького університету 2008, s.114-119 (real.mtak.hu/121091) · Bencze D., Érsekújvár két kor mezsgyéjén, doktora tezi, Eszterházy Károly Egyetem 2024 (disszertacio.uni-eszterhazy.hu/163) · M. Hronský, 'Hlavné politicko-diplomatické a vojenské dispozície pri utváraní hraníc Slovenska v rokoch 1918-1919 (I)', Vojenská história 1998/2-3, s.29-46 (vhu.sk/data/att/ed2/19497.5d0d51.pdf)"
+  },
+
+  { taraflar: ["irlanda-dail-cumhuriyeti", "ingiltere"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+    t: "1922-01-16", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
+    kapsam:"dis", b: "Dublin Şatosu Geçici Hükûmet'e devredildi — İrlanda'nın güneyinde yönetim el değiştirdi", yer_id:"Dublin",
+    gun: "16 Ocak 1922",
+    yer: "Dublin Şatosu",
+    d: "Michael Collins başkanlığındaki Geçici Hükûmet 16 Ocak 1922'de Dublin Şatosu'nda İngiliz Kral Naibi'nden yönetimi devraldı. İngiliz birlikleri aylar süren bir takvimle çekildi; İrlanda Serbest Devleti hukuken 6 Aralık 1922'de kuruldu.",
+    kaynak: "J. Gibney, 'The castle has fallen: the transfer of power', RTÉ/UCC Century Ireland 2021 (rte.ie/history/2021/1208/1265508): 16.01.1922 Geçici Hükûmet iktidarı aldı · UCC The Irish Revolution, 'The British military withdrawal from southern Ireland, 1922' (ucc.ie/en/theirishrevolution): 16 Ocak yetki devri; çekilme 20 Ocak'ta başladı, Aralık 1922'ye sürdü"
+  },
+
+  { taraflar: ["estonya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+    t: "1918-11-19", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
+    kapsam:"dis", b: "Alman makamları Estonya'da yetkiyi Geçici Hükûmet'e devretti", yer_id:"Tallinn (Reval)",
+    gun: "19 Kasım 1918",
+    yer: "Tallinn, Riga",
+    d: "Almanya'nın mütarekesinden sonra Geçici Hükûmet ülkede idareyi eline aldı; Alman temsilcisi 19 Kasım 1918'de Riga'da imzalanan anlaşmayla yetkiyi resmen devretti. Şubat 1918'den beri süren Alman işgali sona erdi.",
+    kaynak: "K. Tooming, Estonya Ulusal Arşivi, 2018 (blog.ra.ee) · K. Brüggemann - H. Rifk, Zapiski Historyczne 89/2 (2024), s.94: 11 Kasım mütarekesinden sonra ülkeyi Geçici Hükûmet devraldı"
+  },
+
+  { taraflar: ["litvanya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+    t: "1919-07-01", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
+    kapsam:"dis", b: "Kaunas'ta Alman askerî idaresi sona erdi", yer_id:"Kaunas",
+    gun: "Temmuz 1919",
+    yer: "Kaunas",
+    d: "Litvanya hükûmeti Ocak 1919'dan beri Kaunas'ta çalışıyordu; ama şehri Temmuz 1919'a kadar Alman askerî idaresi yönetti. Yönetim Litvanya kurumlarına bu ayda, adım adım geçti. Kaynak yalnız ay vermektedir.",
+    kaynak: "G. Jakštys, 'Lithuanian Military-Civilian Relations in Kaunas 1919', VAC XXVIII (2025), s.2 (du.lv): 'until the July of 1919, Kaunas was actually controlled and governed by German military administration'"
+  },
+
 ];
