@@ -25,3 +25,10 @@ Armada 1588 · Haçlı deniz seferleri.
 
 ## Ölçülecekler (kaynak okumadan önce, modelsiz)
 `kimlik:` eşlemesi: her aday için `grep` ile `t:"<gün>"` + anahtar; SEFERLER'de `f/t` örtüşmesi; SAVASLAR mükerrer.
+
+## ÇELİŞKİ ADAYI (24.12.2026; defteri koordinatör işler)
+- Kıbrıs 1570 Tuzla (Larnaka) çıkarma günü: Kâtib Çelebi Tuhfetü'l-Kibâr (Bostan neşri, TÜBA) "24 Temmuz 1570" ↔ Tanrıvermiş, Harp Tarihi Dergisi 10 (2024) 57-90, BOA jurnalleri 4 Temmuz 1570 (30 Muharrem 978); Limasol 2 Temmuz hem TDV hem BOA. Hakem: BOA jurnali dayanaklı makale tercih; ikinci bağımsız kaynak yok → hakem kaydı gerekir.
+- Preveze 1538 savaş günü: Tuhfe 27 Eylül (3 Cumâdelûlâ 945) ↔ Korpás 28 Eylül (makale kendi içinde 27/28 şafağı); atlas 28 Eylül.
+
+## DURUM 24.12
+Pilot bitti (Preveze/İnebahtı/Çanakkale kartı + İnebahtı oku). Dalga 1 (Zonchio, Cerbe, Malta, Diu, Girit 1645, Rodos 1522, Kıbrıs 1570, Çeşme) sürüyor.

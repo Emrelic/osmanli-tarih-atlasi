@@ -14535,6 +14535,8 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_akdeniz",     // window.EKOKUMA_AKDENIZ — EKO-AKDENIZ teslimi, tür 'tartisma'
   "ekokuma_deniz",       // window.EKOKUMA_DENIZ — EKO-DENIZ-0069 teslimi (0069/H-0001, 4 kart)
   "ekokuma_deniz_savas", // window.EKOKUMA_DENIZ_SAVAS — DENIZ-SEFER-1223, tür 'deniz-savasi'
+  "ekokuma_deniz_savas_2", // window.EKOKUMA_DENIZ_SAVAS_2 — dalga 1A: Zonchio, Cerbe, Malta, Diu
+  "ekokuma_deniz_savas_3", // window.EKOKUMA_DENIZ_SAVAS_3 — dalga 1B: Girit 1645, Rodos 1522, Kıbrıs 1570, Çeşme 1770
   "ekokuma_bakis",       // window.EKOKUMA_BAKIS — EKO-BAKIS-0069 teslimi (0069/H-0003, tür karsi-anlati, 17 kart)
   // 🆕 20 Eylül 2026 — EKOKUMA-SIMGE-0070 (0070/H-0009)
   "ekokuma_misir1805",   // window.EKOKUMA_MISIR1805 — 13 Mayıs 1805'in Mısır tarih yazımındaki yeri (1 kart)
