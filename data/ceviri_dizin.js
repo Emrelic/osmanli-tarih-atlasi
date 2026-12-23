@@ -505,7 +505,7 @@ window.CEVIRI_DIZIN = {
   "ja": [
    [
     "ceviri_ja_arayuz.js",
-    "4855dc8a"
+    "dc133194"
    ],
    [
     "ceviri_ja_devlet.js",
