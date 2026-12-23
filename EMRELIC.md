@@ -1,13 +1,14 @@
-# EMRELIC raporu — 23.12.2026 akşam — EMRELIC koordinatörü
+# EMRELIC raporu — 23.12.2026 19:00 sonrası — EMRELIC koordinatörü (son)
 
-## Yapılan (dal + commit; main'e itilmedi; hepsinde koşu yok)
-- Veri (KASA'ya bildirildi): sinir-dunya-veri-emrelic-1223 68d76007f · olay-harita-g6-f8-emrelic-1223 2943999ce · lozan-parca3-emrelic-1223 fc61bf177 (parça 1+2 dahil) · orta-asya-zincir-emrelic-1223 7d5225727 · siam-1909-emrelic-1223 f403a59b9 · guney-arabistan-emrelic-1223 8b1f521ee (renkler.py; koşu öncesi şart).
-- Ölçüm: b2-emrelic-1223 871b79af4 (B2, Lozan etkisi, İsrail-Filistin karar belgesi) · b2-capraz-emrelic-1223 d2c2aac9f · orta-asya-olcum-emrelic-1223 cccb0f868.
+## Yapılan (dal + uç; main'e itilmedi, koşu yok)
+- Çeviri doğruluk denetimi 10 dil: ceviri-dogruluk-emrelic-1223 028ee0ff7 (özet EMRELIC-OZET.md; düzeltme yok).
+- israil-filistin-emrelic-1223 7dac1df52 (isg düzeni + ilhak raporu; f2b5b87b6 alınmasın).
+- osmanli-istanbul-isgal-emrelic-1223 90a8ccaeb (renkler.py tek tuz: G.Arabistan + İtilaf + Ürdün + Filistin; koşu öncesi).
+- osmanli-veri-emrelic-1223 · lozan-parca3-emrelic-1223 fc61bf177 · siam-1909-emrelic-1223 f403a59b9 · orta-asya-zincir-emrelic-1223 7d5225727 · olay-harita-g6-f8-emrelic-1223 2943999ce · sinir-dunya-veri-emrelic-1223 68d76007f.
 ## Bekleyen
-- israil-isg-emrelic-1223 f2b5b87b6 KAPIYA GİRMESİN.
-- Yeni maddeler kimliksiz/çevirisiz (KASA). sinir_guney 6 kaydı üreteçte ezilebilir.
+- 90a8ccaeb: Ürdün açık boyası 1946 sonrası Ürdün'ü de açıyor; karar verilmeden alınmasın.
+- Yeni maddeler kimliksiz/çevirisiz.
 ## Emre'den beklenen
-- İsrail-Filistin 5 konu (ISRAIL-FILISTIN-KARARLAR.md; öneri 1B 2B 3B 4B 5B).
-- Engelli kaynakların metni (BORC-DEFTERI B-SINIR-1223-1).
+- Engelli kaynakların metni (BORC-DEFTERI).
 ## Ölçülemeyen
-- Harita etkisi (koşu yok). Yemen/Asir/Lahsa kaynak bekliyor.
+- Harita etkisi (koşu yok). Çeviri yargısının niteliği (yalnız okunduğu ölçüldü).
