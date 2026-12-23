@@ -1087,16 +1087,16 @@ window.YERLESIMLER_AMERIKA = [
 // k gerekçesi: adanın ilk ve en büyük İspanyol şehri — k:1
 
 { ad:"Baracoa", tur:"sehir", lat:20.3467, lon:-74.4958, g:0, k:3, kur:"1511-08-15",
-  s:[{f:"1511-08-15",t:"1898-12-10",d:"ispanya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası» (1511-08-15, yer kolu) kaynağı — Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · hassasiyet: YIL (1511) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
-     {f:"1898-12-10",t:"1902-05-20",d:"abd"},
+  s:[{f:"1511-08-15",t:"1899-01-01",d:"ispanya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası» (1511-08-15, yer kolu) kaynağı — Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · hassasiyet: YIL (1511) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
+     {f:"1899-01-01",t:"1902-05-20",d:"abd"},
      {f:"1902-05-20",t:"2000-12-31",d:"kuba-cumhuriyeti"}] },
 // kaynak: peoplesworld.org (500. yıldönümü haberi) + Diego Velázquez biyografik girişi
 //         (Encyclopedia.com) çapraz doğrulandı — Küba'nın ilk yerleşimi ve ilk başkenti (1515'e kadar).
 // k gerekçesi: 1515'ten sonra kademesi düştü — k:3
 
 { ad:"Santiago de Cuba", tur:"sehir", lat:20.0247, lon:-75.8219, g:1, k:2, kur:"1515-07-25",
-  s:[{f:"1515-07-25",t:"1898-12-10",d:"ispanya"},
-     {f:"1898-12-10",t:"1902-05-20",d:"abd"},
+  s:[{f:"1515-07-25",t:"1899-01-01",d:"ispanya"},
+     {f:"1899-01-01",t:"1902-05-20",d:"abd"},
      {f:"1902-05-20",t:"2000-12-31",d:"kuba-cumhuriyeti"}] },
 // kaynak: standart akademik/kurumsal tarih — 1515-1553 arası Küba'nın başkenti (Velázquez).
 // k gerekçesi: 1553'te başkentlik Havana'ya geçti — k:2
@@ -1104,8 +1104,8 @@ window.YERLESIMLER_AMERIKA = [
 { ad:"Havana (La Habana)", tur:"sehir", lat:23.1136, lon:-82.3666, g:1, k:1, kur:"1519-11-16",
   s:[{f:"1519-11-16",t:"1762-08-13",d:"ispanya"},
      {f:"1762-08-13",t:"1763-02-10",d:"ingiltere"},
-     {f:"1763-02-10",t:"1898-12-10",d:"ispanya"},
-     {f:"1898-12-10",t:"1902-05-20",d:"abd"},
+     {f:"1763-02-10",t:"1899-01-01",d:"ispanya"},
+     {f:"1899-01-01",t:"1902-05-20",d:"abd"},
      {f:"1902-05-20",t:"2000-12-31",d:"kuba-cumhuriyeti"}] },
 // kaynak: FIU Institute for Cuban Studies; Library of Congress "Cuba in 1898"; Louis A. Pérez
 //         Jr., "Cuba: Between Reform and Revolution" (Oxford UP) — 1762-08-13 Havana teslimi,
@@ -1115,8 +1115,8 @@ window.YERLESIMLER_AMERIKA = [
 { ad:"Camagüey bölgesi (Taino)", tur:"bolge", lat:21.3808, lon:-77.9169, g:0, k:0,
   kasitli_bosluk:true, bos:"devletsiz",
   neden:"Küba'nın orta kesimindeki Taino/Ciboney toprağı; Diego Velázquez'in 1513-1515 fetih seferleri bölgeyi İspanyol idaresine soktu.",
-  s:[{f:"1514-01-01",t:"1898-12-10",d:"ispanya",kaynak:"UMIT 19 KASIM kaynak turu · Britannica /place/Camaguey-Cuba https://www.britannica.com/place/Camaguey-Cuba : \"The city was founded in 1514 as Santa María del Puerto del Príncipe (also called Puerto Príncipe), at the site of present-day Nuevitas, but was moved inland in 1528 to the Indian village of Camagüey.\" Avalon Project https://avalon.law.yale.edu/19th_century/sp1898.asp (sayfa basligi 'Treaty of Peace Between the United States and Spain; December 10, 1898'): \"Spain relinquishes all claim of sovereignty over and title to Cuba.\" t=1898-12-10 antlasma imza gunu (birincil belge); yururluk/devir 1899'dadir (beyan). f=1514 yil duzeyi. · [yaklasik]"},
-     {f:"1898-12-10",t:"1902-05-20",d:"abd",kaynak:"UMIT 19 KASIM kaynak turu · Avalon Project https://avalon.law.yale.edu/19th_century/sp1898.asp : \"Spain relinquishes all claim of sovereignty over and title to Cuba.\" (Paris Antlasmasi, sayfa basligi 10 Aralik 1898; birincil belge). US Office of the Historian https://history.state.gov/countries/cuba : \"On May 20, 1902, the United States relinquished its occupation authority over Cuba, but claimed a continuing right to intervene in Cuba.\" Ikinci kaynak ayni sayfada: \"the Republic of Cuba was formally installed on May 19, 1902\" (1 gun fark, ic_not beyani gerekir). Ayni kaynak: US forces occupied Cuba until 1902. · [kesin]"},
+  s:[{f:"1514-01-01",t:"1899-01-01",d:"ispanya",kaynak:"UMIT 19 KASIM kaynak turu · Britannica /place/Camaguey-Cuba https://www.britannica.com/place/Camaguey-Cuba : \"The city was founded in 1514 as Santa María del Puerto del Príncipe (also called Puerto Príncipe), at the site of present-day Nuevitas, but was moved inland in 1528 to the Indian village of Camagüey.\" Avalon Project https://avalon.law.yale.edu/19th_century/sp1898.asp (sayfa basligi 'Treaty of Peace Between the United States and Spain; December 10, 1898'): \"Spain relinquishes all claim of sovereignty over and title to Cuba.\" t=1898-12-10 antlasma imza gunu (birincil belge); yururluk/devir 1899'dadir (beyan). f=1514 yil duzeyi. · [yaklasik]"},
+     {f:"1899-01-01",t:"1902-05-20",d:"abd",kaynak:"UMIT 19 KASIM kaynak turu · Avalon Project https://avalon.law.yale.edu/19th_century/sp1898.asp : \"Spain relinquishes all claim of sovereignty over and title to Cuba.\" (Paris Antlasmasi, sayfa basligi 10 Aralik 1898; birincil belge). US Office of the Historian https://history.state.gov/countries/cuba : \"On May 20, 1902, the United States relinquished its occupation authority over Cuba, but claimed a continuing right to intervene in Cuba.\" Ikinci kaynak ayni sayfada: \"the Republic of Cuba was formally installed on May 19, 1902\" (1 gun fark, ic_not beyani gerekir). Ayni kaynak: US forces occupied Cuba until 1902. · [kesin]"},
      {f:"1902-05-20",t:"2000-12-31",d:"kuba-cumhuriyeti",kaynak:"UMIT 19 KASIM kaynak turu · US Office of the Historian https://history.state.gov/countries/cuba : \"On May 20, 1902, the United States relinquished its occupation authority over Cuba, but claimed a continuing right to intervene in Cuba.\" Ayni sayfa: \"the Republic of Cuba was formally installed on May 19, 1902\" (1 gun fark beyanli). Platt Degisikligi nedeniyle kismi egemenlik kisitli (beyan). Tam gun (1902-05-20). · [kesin]"}] },
 // kaynak: Wilson (1990); Irving Rouse, "The Tainos" (Yale UP, 1992).
 // 🔴 DİKKAT: devletler.js'te "kuba" id'si ZATEN VAR ama Orta Afrika'daki Kuba Krallığı —
@@ -1136,14 +1136,14 @@ window.YERLESIMLER_AMERIKA = [
 // olarak muhtemelen doğru (San Juan'a çok yakın, aynı ada) ama ÖLÇÜLMEDİ.
 
 { ad:"San Germán", tur:"sehir", lat:18.0803, lon:-67.0450, g:0, k:2, kur:"1512-01-01",
-  s:[{f:"1512-01-01",t:"1898-12-10",d:"ispanya"},
-     {f:"1898-12-10",t:"1899-04-11",d:"abd"},{f:"1899-04-11",t:"2000-12-31",d:"puerto-riko",kaynak:"Britannica 'Puerto Rico' (Commonwealth 1952-07-25) | 1923 ESKİ UFUK DÜZELTMESİ (DUNYA-1102, KASA 4 Kasım 2026; UMIT EK-1923-ufuk): kırılma 1923-10-29'dan 1899-04-11'e taşındı; gün künyeden: Paris Antlaşması yürürlüğü 11 Nisan 1899 (CRS 97-526; künye puerto-riko, beyanlı f)"}] },
+  s:[{f:"1512-01-01",t:"1898-10-18",d:"ispanya"},
+     {f:"1898-10-18",t:"1899-04-11",d:"abd"},{f:"1899-04-11",t:"2000-12-31",d:"puerto-riko",kaynak:"Britannica 'Puerto Rico' (Commonwealth 1952-07-25) | 1923 ESKİ UFUK DÜZELTMESİ (DUNYA-1102, KASA 4 Kasım 2026; UMIT EK-1923-ufuk): kırılma 1923-10-29'dan 1899-04-11'e taşındı; gün künyeden: Paris Antlaşması yürürlüğü 11 Nisan 1899 (CRS 97-526; künye puerto-riko, beyanlı f)"}] },
 // kaynak: Britannica "San Germán"; topuertorico.org — Porto Riko'nun ikinci en eski yerleşimi.
 // k gerekçesi: adanın güney idari bölgesi merkezi — k:2
 
 { ad:"San Juan", tur:"sehir", lat:18.4655, lon:-66.1057, g:1, k:1, kur:"1521-01-01",
-  s:[{f:"1521-01-01",t:"1898-12-10",d:"ispanya"},
-     {f:"1898-12-10",t:"1899-04-11",d:"abd"},{f:"1899-04-11",t:"2000-12-31",d:"puerto-riko",kaynak:"Britannica 'Puerto Rico' (Commonwealth 1952-07-25) | 1923 ESKİ UFUK DÜZELTMESİ (DUNYA-1102, KASA 4 Kasım 2026; UMIT EK-1923-ufuk): kırılma 1923-10-29'dan 1899-04-11'e taşındı; gün künyeden: Paris Antlaşması yürürlüğü 11 Nisan 1899 (CRS 97-526; künye puerto-riko, beyanlı f)"}] },
+  s:[{f:"1521-01-01",t:"1898-10-18",d:"ispanya"},
+     {f:"1898-10-18",t:"1899-04-11",d:"abd"},{f:"1899-04-11",t:"2000-12-31",d:"puerto-riko",kaynak:"Britannica 'Puerto Rico' (Commonwealth 1952-07-25) | 1923 ESKİ UFUK DÜZELTMESİ (DUNYA-1102, KASA 4 Kasım 2026; UMIT EK-1923-ufuk): kırılma 1923-10-29'dan 1899-04-11'e taşındı; gün künyeden: Paris Antlaşması yürürlüğü 11 Nisan 1899 (CRS 97-526; künye puerto-riko, beyanlı f)"}] },
 // kaynak: EBSCO Research Starters; Picó (2006). 1898 sonrası Porto Riko ABD toprağı olarak
 //         KALDI (bağımsızlık yok), yeni kimlik gerekmiyor.
 // k gerekçesi: Porto Riko'nun idari başkenti (1521'den) — k:1
