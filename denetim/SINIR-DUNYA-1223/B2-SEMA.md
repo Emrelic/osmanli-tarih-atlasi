@@ -45,6 +45,7 @@ olay_id	bolge	cshapes_gunu	atlas_d_gunu	f8_gunu	f8_kaynak	sinif	alt_sinif	otomat
 | `f8_gunu` | F8'e göre de jure gün; kaynak yoksa `TEYITSIZ` |
 | `f8_kaynak` | yazar, eser, yıl, sayfa/URL (akademik; Vikipedi/forum/blog yazılmaz) |
 | `sinif` | `UYUMLU` · `KISMI` · `UYUMSUZ` · `NA-STATU` (statü değişimi: haritada kırılma beklenmez, sayıma girmez) |
+| (eşik) | **UYUMLU:** atlas `d:` günü = `f8_gunu` ve sahip doğru · **KISMI:** sahip doğru, gün farkı 1-30 gün ya da gün doğru ama kronoloji maddesi/`isg:` eksik · **UYUMSUZ:** gün farkı > 30 gün ya da sahip yanlış/eksik (EMRELIC çapraz denetimi 23.12: eşik tanımsızdı) |
 | `alt_sinif` | `VERI` · `VERI(kunye)` (künye eksiği) · `ARAC` · `TASARIM` · `BAYAT` (yalnız KISMI/UYUMSUZ'da) |
 | `otomatik_oneri` | betiğin önerdiği sınıf (karar değil, karşılaştırma için) |
 | `guven` | `cift` (iki bağımsız akademik) · `tek` · `teyitsiz` |
