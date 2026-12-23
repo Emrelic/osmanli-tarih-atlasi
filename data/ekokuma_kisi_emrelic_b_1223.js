@@ -640,8 +640,8 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kisa": "Türk askerlerinden yeni bir ordu kurup başkenti Sâmerrâ'ya taşıyan Abbâsî halifesi.",
   "metin": "Mu'tasım-Billâh, Hârûnürreşîd'in oğlu ve Me'mûn'un kardeşidir; 794 dolaylarında Bağdat'ta doğdu, annesi Mâride adında bir Türktü. Me'mûn'un Tarsus'ta ölmesi ve onu veliaht göstermiş olması üzerine 833'te halife oldu. Ordudaki Türk askerleri Mansûr zamanından beri vardı, fakat devletin güvenlik gücünde ağırlık kazanmaları onunla başladı. Türk birliklerine büyük yer verdi ve en çok onlara güvendi. Bağdat'ın kuzeyinde, Dicle'nin doğu kıyısında Sâmerrâ'yı kurup başkent yaptı. 842'de öldü; yerine oğlu Vâsik geçti.",
   "kesinlik": "kesin",
-  "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu' (dergipark.org.tr article-file/30727)",
-  "ic_not": "Doğum yılı kaynakta h.178 ya da 179. Ölüm yılı atlas maddesiyle uyumlu; Şahin-Akoğlu makalesi de 227/842 verir. Kaynağın yayın yeri ve yılı PDF'in okunan bölümünde yazılı değil.",
+  "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu', Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 19 (2003); https://dergipark.org.tr/tr/pub/atauniilah/article/36306",
+  "ic_not": "Doğum yılı kaynakta h.178 ya da 179. Ölüm yılı atlas maddesiyle uyumlu; Şahin-Akoğlu makalesi de 227/842 verir. Künye DergiPark makale sayfasından doğrulandı (yıl 2003, sayı 19); dergi sayfası çift kör hakemli ve TR Dizin kaydını beyan ediyor (bugünkü beyan).",
   "yayin_adayi": true
  },
  {
@@ -656,7 +656,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "kisa": "Halk şikâyetleriyle açıklanan taşınma ve Câhiz'in Türk askerlerine hayranlığı.",
   "metin": "Müslüman Arap tarihçileri Sâmerrâ'nın kuruluşunu çoğunlukla Türk askerlerinin Bağdat sokaklarında at koşturup yaşlılara, kadınlara ve çocuklara çarpmasından doğan halk şikâyetlerine bağlar. Tarihçi Bahattin Kök ise başkentin taşınmasının tek sebebi olmadığını, birden çok etkenin rol oynadığını savunur. Öte yandan çağdaşı yazar Câhiz, Me'mûn'un bir seferinde gördüğü sahneyi anlatır: öğle sıcağında öteki askerlerin çoğu yere serilmişken Türk atlıları sıralarını bozmadan at üstünde beklemektedir; Câhiz, Mu'tasım'ın onları bu yüzden çevresinde topladığından şüphesi olmadığını söyler.",
   "kesinlik": "tartismali",
-  "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu' (dergipark.org.tr article-file/30727)",
+  "kaynak": "Bahattin Kök, 'Samerra'nın Kuruluşu', Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 19 (2003); https://dergipark.org.tr/tr/pub/atauniilah/article/36306",
   "ic_not": "Câhiz ve Arap tarihçileri Kök'ün aktarımıyladır.",
   "yayin_adayi": true
  },
@@ -789,10 +789,10 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu"
   ],
   "kisa": "Döneminde Bağdat'ın zenginliğiyle ün kazandığı Abbâsî halifesi.",
-  "metin": "Hârûnürreşîd 786'dan 809'a kadar hüküm süren Abbâsî halifesidir. Genç yaştan savaşçı olarak yetiştirildi ve birçok seferde komutanlık yaptı. Döneminde Bağdat zenginliği ve kültürel gelişmesiyle tanınan müreffeh bir şehir oldu; cami, okul, hastane, kervansaray, yol ve köprü yapımları refahın artışıyla birlikte anılır. Önemli meseleler için âlimlerin çağrıldığı meclisler toplandı; şiir ve musiki meclisleri de düzenlendi. İmam Ebû Yûsuf'u başkadı yaptı ve dinî konularda ona danıştı. Eşi Zübeyde siyasette ve kültür hayatında etkiliydi, Mekke hac yoluna su getirten hayır eserleriyle anıldı.",
+  "metin": "Hârûnürreşîd 786'dan 809'a kadar hüküm süren Abbâsî halifesidir. Genç yaştan savaşçı olarak yetiştirildi ve birçok seferde komutanlık yaptı. Döneminde Bağdat zenginliği ve kültürel gelişmesiyle tanınan müreffeh bir şehir oldu; cami, okul, hastane, kervansaray, yol ve köprü yapımları refahın artışıyla birlikte anılır. Önemli meseleler için âlimlerin çağrıldığı meclisler toplandı; şiir ve musiki meclisleri de düzenlendi. İmam Ebû Yûsuf'u başkadı yaptı ve dinî konularda ona danıştı. Eşi Zübeyde siyasette ve kültür hayatında etkiliydi, Mekke hac yoluna su getirten hayır eserleriyle anıldı. Nadir Karakuş'a göre Hârûn daha şehzadeyken İmparatoriçe İrene'yi ödemeye bağladı; halifeyken itaate yanaşmayan Nikeforos üzerine Konya Ereğlisi'ne kadar yürüyüp vergiyi artırdı.",
   "kesinlik": "kesin",
-  "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289; saltanat yılları: Bahattin Kök, 'Samerra'nın Kuruluşu' (dergipark.org.tr article-file/30727)",
-  "ic_not": "Özet, giriş ve Zübeyde bölümleri okundu. Kaynak Zübeyde üzerinedir; Hârûn'a ilişkin genel değerlendirmeler Üçok'a dayanır.",
+  "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289; Nadir Karakuş, 'Abbasî Halîfesi ve Frenk Hükümdarı Büyük Karl İlişkisi', Hitit Üniversitesi İlahiyat Fakültesi Dergisi 16/32 (2017), 463-486; saltanat yılları: Bahattin Kök, 'Samerra'nın Kuruluşu', Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 19 (2003); https://dergipark.org.tr/tr/pub/atauniilah/article/36306",
+  "ic_not": "Seçen'in özet, giriş ve Zübeyde bölümleri okundu; o kaynak Zübeyde üzerinedir ve Hârûn'a ilişkin genel değerlendirmeleri Üçok'a dayanır. Bizans cümlesi doğrudan Hârûn üzerine olan Karakuş makalesinin özet ve girişindendir.",
   "yayin_adayi": true
  },
  {
@@ -804,10 +804,130 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
    "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu"
   ],
   "kisa": "İslâm tarihinin 'en parlak devri' ve Binbir Gece'nin halifesi.",
-  "metin": "Hârûn'un devri yaygın biçimde İslâm tarihinin en parlak dönemlerinden sayılır; ihtişamlı konumuna karşın dinine bağlılığını koruduğu anlatılır ve şöhreti geniş coğrafyalara yayılmıştır. Asıl kalıcı imgesini ise Binbir Gece Masalları kurdu: halife, eşi Zübeyde ve veziri Cafer el-Bermekî masalların kahramanları olarak görünür; saray entrikaları, meclisler ve gece anlatılarının merkezinde yer alır. Masallar Bermekîlerin yükselişini ve ani düşüşünü de işler; bu düşüşün sebebi belirsizliğini korur. Seçen, bu anlatıları dönemin insanlarının saray hayatını nasıl algıladığına dair bir pencere olarak okur.",
+  "metin": "Hârûn'un devri yaygın biçimde İslâm tarihinin en parlak dönemlerinden sayılır; ihtişamlı konumuna karşın dinine bağlılığını koruduğu anlatılır ve şöhreti geniş coğrafyalara yayılmıştır. Asıl kalıcı imgesini ise Binbir Gece Masalları kurdu: halife, eşi Zübeyde ve veziri Cafer el-Bermekî masalların kahramanları olarak görünür; saray entrikaları, meclisler ve gece anlatılarının merkezinde yer alır. Masallar Bermekîlerin yükselişini ve ani düşüşünü de işler; bu düşüşün sebebi belirsizliğini korur. Seçen, bu anlatıları dönemin insanlarının saray hayatını nasıl algıladığına dair bir pencere olarak okur. Charlemagne'a gönderilen armağanların anlatıları ayrı bir efsane katmanıdır: Nadir Karakuş, elçilerin gidip gelmiş olabileceği ama böyle bir armağan alışverişinin yaşanmadığı, anlatının sonradan uydurulmuş olabileceği sonucuna varır.",
   "kesinlik": "tartismali",
-  "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289",
+  "kaynak": "Remziye Seçen, 'Zubaidah bint Ja'far and Her Effects in Cultural, Artistic, and Social Life in Her Period', Kültür Araştırmaları Dergisi 20 (2024), 130-151, doi:10.46250/kulturder.1427289; Nadir Karakuş, 'Abbasî Halîfesi ve Frenk Hükümdarı Büyük Karl İlişkisi', Hitit Üniversitesi İlahiyat Fakültesi Dergisi 16/32 (2017), 463-486",
   "ic_not": "Binbir Gece bir edebiyat eseridir; tarihî olay kanıtı sayılmaz.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-velid-1",
+  "baslik": "I. Velîd kimdir?",
+  "olay": [
+   "0705-10-08|Abdülmelik vefat etti; I. Velîd halife oldu",
+   "0715-02-24|I. Velîd vefat etti; Süleyman b. Abdülmelik halife oldu"
+  ],
+  "kisa": "Sınırların Çin'den İspanya'ya uzandığı ve büyük inşa işlerinin yapıldığı dönemin Emevî halifesi.",
+  "metin": "I. Velîd (Velid b. Abdülmelik, 705-715) Emevîlerin altıncı halifesidir; babası Abdülmelik'ten sonra tahta geçti. Onun zamanındaki fetihlerle devletin sınırları doğuda Çin'e, batıda İspanya'ya, kuzeyde İç Anadolu ve Kafkasya'ya uzandı; gelirler arttı. Bu zenginlik yoğun bir imar hareketini besledi: Şam'da Emeviyye Camii yapıldı, Remle ve Aynü'l-Cerr gibi yeni şehirler kuruldu, camiler büyütülüp onarıldı, özellikle Ürdün'de çok sayıda kasır inşa edildi. 715'te öldü; yerine kardeşi Süleyman geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Mehmet Şimşir – Kemal Demir, 'Velid b. Abdülmelik Dönemi İmar Faaliyetleri', SEFAD 49 (2023), 291-314, doi:10.21497/sefad.1313340",
+  "ic_not": "Özet, sonuç ve seçili bölümler okundu. 715'te yerine Süleyman'ın geçmesi atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-velid-1",
+  "baslik": "I. Velîd'in yapıları nasıl okundu?",
+  "olay": [
+   "0705-10-08|Abdülmelik vefat etti; I. Velîd halife oldu",
+   "0715-02-24|I. Velîd vefat etti; Süleyman b. Abdülmelik halife oldu"
+  ],
+  "kisa": "Görkemli camiler kesin bir miras; çöl kasırlarının amacı ise tartışmalı.",
+  "metin": "Velîd döneminin en görünür mirası Şam'daki Emeviyye Camii'dir; Şimşir ve Demir'e göre bu yapı bugün bile ihtişamını korur. Öteki eserleri üzerinde ise tablo daha az açıktır. Kaynaklar ve arkeolojik buluntular Suriye, Ürdün ve Filistin dışındaki inşaat için az bilgi verir. Çölde kurulan kasırların amacı farklı yorumlanmıştır: yazlık saray, salgın ya da güvenlik tehlikesinde sığınak, av konağı, şehirden uzak bir eğlence yeri. Yazarlar tek bir sebep olmadığı sonucuna varır. 88/706'da emrettiği hastanenin İslâm dünyasının ilk tam teşekküllü hastanesi sayılıp sayılmayacağı da tartışmalıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Mehmet Şimşir – Kemal Demir, 'Velid b. Abdülmelik Dönemi İmar Faaliyetleri', SEFAD 49 (2023), 291-314, doi:10.21497/sefad.1313340",
+  "ic_not": "Sonuç ve hastane/kasır bölümleri okundu.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-hisam",
+  "baslik": "Hişâm b. Abdülmelik kimdir?",
+  "olay": [
+   "0724-01-01|Hişâm b. Abdülmelik halife oldu (105/724); 743'e kadar hüküm sürdü.",
+   "0743-02-06|Hişâm b. Abdülmelik Rusâfe'de vefat etti"
+  ],
+  "kisa": "Yirmi yıla yakın hüküm sürüp isyanları bastıran onuncu Emevî halifesi.",
+  "metin": "Hişâm b. Abdülmelik (105-125/724-743) Emevîlerin onuncu halifesidir. Yirmi yıla yakın süren hilâfetinde dışarıda fetihlere önem verdi ve sınırları güçlendirdi; içeride çeşitli isyanlarla uğraştı. Kûfe'de ayaklanan Zeyd b. Ali öldürüldü, yıllarca süren Berberî isyanları kanlı biçimde bastırıldı, Horasan'daki Hâris b. Süreyc ayaklanmasına karşı da mücadele edildi. Aynı yıllar, Horasan'da gizlice yürüyen Abbâsî davetinin büyük bölümünü içine alır. İsmail Hakkı Atçeken'e göre bu isyanlar devletin otoritesini sarstı ve davetin gelişmesine katkıda bulundu. 743'te Rusâfe'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "İsmail Hakkı Atçeken, 'Abbâsî Propagandası Sürecinde Hişâm b. Abdülmelik Dönemi', Selçuk Üniversitesi İlahiyat Fakültesi Dergisi 17 (2004); https://dergipark.org.tr/tr/download/article-file/184403",
+  "ic_not": "Makalenin giriş, kişilik ve sonuç bölümleri okundu. Dergi adı ve sayısı PDF üst bilgisi ile yazarın DergiPark yayın listesinden (2004) çıkarıldı. Ya'kûbî, Mes'ûdî, Makrîzî ve Kennedy makalenin aktarımıyladır. Rusâfe ve ölüm günü atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-hisam",
+  "baslik": "Hişâm nasıl hatırlandı?",
+  "olay": [
+   "0724-01-01|Hişâm b. Abdülmelik halife oldu (105/724); 743'e kadar hüküm sürdü.",
+   "0743-02-06|Hişâm b. Abdülmelik Rusâfe'de vefat etti"
+  ],
+  "kisa": "Abbâsî halifesi Mansûr'un bile örnek aldığı söylenen idareci.",
+  "metin": "Tarih yazarları Hişâm'ın idarecilik yeteneğini över. Ya'kûbî onu Ümeyye oğullarının en akıllı ve tedbirli kişilerinden sayar; Mes'ûdî siyaset ve güzel idare kapılarının onun ölümüyle kapandığını söyler. Aktarıldığına göre kendisini yıkan hanedanın halifesi Mansûr bile onun idare yöntemini takdir eder, çoğu işte izlerdi. Modern tarihçi Hugh Kennedy, hilâfet yıllarını Emevî devrinin en rahat ve sakin dönemi olarak görür. Öte yandan Abbâsîler iktidara gelince mezarı açıldı ve cesedine kamçı vuruldu; bu, hanedanına karşı biriken öfkenin hatırasıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "İsmail Hakkı Atçeken, 'Abbâsî Propagandası Sürecinde Hişâm b. Abdülmelik Dönemi', Selçuk Üniversitesi İlahiyat Fakültesi Dergisi 17 (2004); https://dergipark.org.tr/tr/download/article-file/184403",
+  "ic_not": "Makalenin giriş, kişilik ve sonuç bölümleri okundu. Dergi adı ve sayısı PDF üst bilgisi ile yazarın DergiPark yayın listesinden (2004) çıkarıldı. Ya'kûbî, Mes'ûdî, Makrîzî ve Kennedy makalenin aktarımıyladır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-seffah",
+  "baslik": "Ebü'l-Abbas es-Seffâh kimdir?",
+  "olay": [
+   "0749-11-28|Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu",
+   "0754-06-09|Ebü'l-Abbas es-Seffâh öldü; kardeşi Mansûr halife oldu"
+  ],
+  "kisa": "Kûfe'de biat alarak Abbâsî hilâfetini başlatan ilk halife.",
+  "metin": "Ebü'l-Abbas Abdullah es-Seffâh, Emevî Devleti'nin yıkılmasıyla başa geçen ilk Abbâsî halifesidir. Kûfe'de biat aldı ve kısa bir süre (132-136/750-754) hüküm sürdü. Tahta çıkış hutbesinde kendisini Emevî hanedanının yıkıcısı anlamıyla es-Seffâh, yani kan döken diye andı. 754'te Enbâr'da öldü. Temel kaynakların çoğu ölüm sebebi olarak çiçek hastalığını gösterir; humma ve zatülcenp rivayetleri de vardır, Murat Akkuş zatülcenbi reddeder. Yerine kardeşi Ebû Ca'fer el-Mansûr geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Murat Akkuş, 'Abbâsî Halîfelerinin Ölüm Sebepleri', İstem 11/21 (2013), 195-227",
+  "ic_not": "Halife sırası ve Seffâh'ın ölümü bölümleri okundu. Atlas maddesinin biat tarihi (749) ile kaynağın 132/750 yıl aralığı hicrî 132 başlangıcından ayrışır; ÇELİŞKİ-DEFTERİ adayı değil, hicrî yıl sınırı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-seffah",
+  "baslik": "es-Seffâh adı ne anlatır?",
+  "olay": [
+   "0749-11-28|Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu",
+   "0754-06-09|Ebü'l-Abbas es-Seffâh öldü; kardeşi Mansûr halife oldu"
+  ],
+  "kisa": "Halifenin kendine verdiği lakap ve gölgede kalan kurucu rolü.",
+  "metin": "Ebü'l-Abbas, hatırada en çok kendi hutbesinde seçtiği lakapla yaşar: es-Seffâh, kan döken. Murat Akkuş bu lakabı halifenin Emevî hanedanının yıkıcısı olarak kendini sunmasıyla açıklar. Aynı yazar, kısa saltanatı yüzünden Abbâsî hanedanının asıl kurucusunun o değil, ardından tahta çıkan kardeşi Mansûr olduğunu belirtir. Böylece Seffâh, devleti ilan eden ama kalıcı düzeni kurması ardılına kalan halife olarak anılır. Ölümü üzerine rivayetler de tek değildir: çiçek ağır basar, humma ve zatülcenp de anılır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Murat Akkuş, 'Abbâsî Halîfelerinin Ölüm Sebepleri', İstem 11/21 (2013), 195-227",
+  "ic_not": "Lakabın başka (cömert) yorumları bu kaynakta işlenmediği için metne alınmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-yezid-1",
+  "baslik": "I. Yezîd kimdir?",
+  "olay": [
+   "0680-04-07|Muâviye öldü; Yezîd Dımaşk'ta halife olarak biat aldı",
+   "0683-11-10|I. Yezîd Huvvârîn'de öldü"
+  ],
+  "kisa": "Babası Muâviye'nin veliaht yaptığı, döneminde Kerbelâ ve Harre olayları yaşanan halife.",
+  "metin": "I. Yezîd (Yezîd b. Muâviye) babası tarafından sağlığında veliaht tayin edildi; bu, İslâm tarihinde ilk veliahtlık uygulaması olarak anılır ve hilâfetin saltanata dönüşmesinde dönüm noktası sayılır. 680'de Muâviye ölünce devletin başına geçti. Veliahtlığına karşı direniş başlamıştı. Kısa saltanatında Hz. Hüseyin Kerbelâ'da öldürüldü, Medine'de Harre olayında büyük bir kıyım yaşandı ve Mekke kuşatılıp Kâbe mancınıkla taşa tutuldu. 683'te Huvvârîn'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Abdullah Namlı, 'Yezîd'in Halifeliğinin Meşrûiyeti Meselesi', Recep Tayyip Erdoğan Üniversitesi İlahiyat Fakültesi Dergisi 16 (2019), 521-547, doi:10.32950/rteuifd.603328",
+  "ic_not": "Özet, halifeliği ve sonuç bölümleri okundu. Ölüm yeri ve günü atlas maddesindendir.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-yezid-1",
+  "baslik": "Yezîd'in sorumluluğu nasıl tartışıldı?",
+  "olay": [
+   "0680-04-07|Muâviye öldü; Yezîd Dımaşk'ta halife olarak biat aldı",
+   "0683-11-10|I. Yezîd Huvvârîn'de öldü"
+  ],
+  "kisa": "Lanet edenler, sorumluluğu valilere yükleyenler ve arada kalan çoğunluk.",
+  "metin": "Yezîd İslâm tarih yazımının en ağır eleştirilen halifelerindendir. Abdullah Namlı'ya göre Müslümanların büyük çoğunluğu onu adaletli saymaz; ancak ona lanet etmekte çekingen davranır. Şiî çevreler lanet etmeyi caiz görür, bazı Sünnî kelamcılar da bundan etkilenmiştir; kimi aşırı gruplar kesin delil olmadığı halde onu kâfir saymıştır. Bazı yazarlar ise Kerbelâ ve Harre'nin suçunu valilere ve komutanlara yükleyerek onu aklamaya çalışır. Namlı bunu reddeder: emri verip vermediği bilinmese de sorumluluk makamında o vardı ve valilerini görevden almadı.",
+  "kesinlik": "tartismali",
+  "kaynak": "Abdullah Namlı, 'Yezîd'in Halifeliğinin Meşrûiyeti Meselesi', Recep Tayyip Erdoğan Üniversitesi İlahiyat Fakültesi Dergisi 16 (2019), 521-547, doi:10.32950/rteuifd.603328",
+  "ic_not": "Namlı'nın kendi yargısı metinde ona atfedilmiştir.",
   "yayin_adayi": true
  }
 ];
