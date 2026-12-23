@@ -5594,6 +5594,16 @@ window.DEVLETLER = [
     { kimlik:"m-025065", odak_yer:["Delhi"], t:"1526-04-21", tur:"son", b:"Birinci Pânîpet Savaşı: Bâbür İbrâhîm-i Lûdî'yi yendi; Lûdî hanedanı ve Delhi Sultanlığı sona erdi", kaynak:"TDV «Delhi Sultanlığı»: 21 Nisan 1526" }
   ]
 },
+// SINIR-DUNYA-1223: Bâbür'ün Panipat öncesi Kâbil beyliği. harita:"babur-imparatorlugu" ⇒ ayrı boya gerekmez.
+// P4-KUME2-1113 kararı (imparatorluk künyesi 1526'da başlar) korunur; bu dilim ayrı künyedir.
+{ id:"babur-kabil", ad:"Bâbür'ün Kâbil Beyliği", tur:"devlet", bolge:"guney-asya", f:"1504-10-01", t:"1526-04-21", baskent:"Kâbil", harita:"babur-imparatorlugu",
+  ozet:"Timurlu şehzadesi Bâbür'ün Ekim 1504'te Kâbil ile Gazne'yi alarak kurduğu, 1526 Panipat zaferine dek süren beylik; Bâbürlü İmparatorluğu'nun öncülü.",
+  kaynak:"Babur-nama, İng. çev. A. S. Beveridge, Londra 1922, c. I, s. 199 (archive.org baburnamainengli01babuuoft): H. 910 Rebîülâhir'in son on günü (Ekim 1504) «I obtained and made subject to me Kabul and Ghazni and their dependent districts»",
+  kronoloji:[
+    { kimlik:"m-200181", t:"1504-10-01", tur:"kurulus", b:"Bâbür Kâbil ile Gazne'yi aldı", odak_yer:["Kâbil"], kaynak:"Babur-nama, İng. çev. A. S. Beveridge, Londra 1922, c. I, s. 199 (archive.org baburnamainengli01babuuoft): H. 910 Rebîülâhir'in son on günü (Ekim 1504) «I obtained and made subject to me Kabul and Ghazni and their dependent districts»" },
+    { kimlik:"m-200182", t:"1526-04-21", tur:"son", b:"Panipat zaferiyle Kâbil beyliği Bâbürlü İmparatorluğu'na dönüştü", odak_yer:["Kâbil"], kaynak:"TDV, «Hindistan» maddesi (islamansiklopedisi.org.tr/hindistan): «21 Nisan 1526’da Pânîpet zaferini kazanarak Hindistan’a yerleşti»" }
+  ]
+},
 { id:"babur-imparatorlugu", ad:"Bâbürlü (Timurlu-Hint) İmparatorluğu", tur:"imparatorluk", bolge:"guney-asya",
   f:"1526-04-21", t:"1857-09-21", baskent:"Delhi / Agra", harita:"babur-imparatorlugu",
   ozet:"Bâbür'ün Birinci Panipat zaferiyle kurduğu, Ekber, Cihangir, Şah Cihan ve Evrengzîb dönemlerinde Hindistan'ın büyük bölümüne hâkim olan İslâm imparatorluğu; 1857 Büyük Ayaklanması sonrası İngilizler tarafından resmen kaldırıldı. (kaynak: TDV, madde: babur — yalnız kurucusu için; imparatorluğun devamı standart akademik kaynağa göre)",
