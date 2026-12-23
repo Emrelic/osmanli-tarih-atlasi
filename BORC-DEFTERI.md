@@ -2334,3 +2334,18 @@ Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu otu
 - **B-IST-1223-2:** `isg:` yalnız kaynağın adıyla andığı 5 noktaya yazıldı. Rumeli Hisarı, Beykoz, Boğaziçi (Rumeli yakası), Çatalca, Gelibolu, Çanakkale ve çevresi için başlangıç günü/işgal tanığı okunmadı; semtlerin ayrı tahliye günleri de yazılmadı. Açık.
 - **B-IST-1223-3:** yeni 02.10.1923 maddesi ve künyenin üç maddesi çevrilmedi. Açık.
 - **B-IST-1223-4:** Ürdün işgali (isg: urdun-hasimi-krallik) GRİ çiziliyor; uret_devirler rengi yalnız BOYALAR.get(id) ile arıyor. Kalıcı çözüm: üreteç harita: takma adına düşsün (motor kodu; şimdi yapılmadı). Açık.
+| B-OSM-VERI-1223-1 | 23.12 | EMRELİC | **İstanbul `isg:` yok (m-017535)** | B. Bakar (İLKE 23, 2009) okundu: fiilî 13.11.1918, resmî 16.03.1920, tahliye 02.10.1923. BOYALAR'da «İtilaf» kimliği yok; üç komşu nokta da aynı durumda. | işgalci kimliği kararı | açık |
+| B-OSM-VERI-1223-2 | 23.12 | EMRELİC | **Bursa 1402: Îsâ Çelebi (m-009123)** | `s:` 1402-07-28, madde 12-20. Kaynak okunmadı. | akademik kaynak | açık |
+| B-OSM-VERI-1223-3 | 23.12 | EMRELİC | **Yanbolu 1410-02-13 (m-009232)** | Künye `fetret-musa` f 1411-02-17 engeli. | künye kararı | açık |
+| B-OSM-VERI-1223-4 | 23.12 | EMRELİC | **Çankırı 1413-1417 (m-009323)** | `d:` 1413'ten Osmanlı; madde 1417'de Kasım Bey'e verildiğini söylüyor. Aday: Y. Yücel 1964; okunmadı. | akademik kaynak | açık |
+| B-OSM-VERI-1223-5 | 23.12 | EMRELİC | **Yanova 1693 (m-012991)** | `d:` sonu 1693-01-01, madde 05-27. Gün veren akademik kaynak bulunamadı. | kaynak | açık |
+| B-OSM-VERI-1223-6 | 23.12 | EMRELİC | **Tilimsan 1552/1554 (m-011255)** | `d:` 1552-01-01, madde 1554 «kesin fetih». Akademik kaynak okunmadı. | kaynak | açık |
+| B-OSM-VERI-1223-7 | 23.12 | EMRELİC | **Meciboj 1686/1699 (m-012871)** | Madde 1686 tahliye; `d:` 1699-09-22 (Stolicki). Çelişki, kaynak okunmadı. | kaynak | açık |
+| B-OSM-VERI-1223-8 | 23.12 | EMRELİC | **Lahsa 1838-1840 Mısır denetimi (m-015342)** | Zincirde modellenmemiş; madde günü 1841-10-01 kaynaksız. | Kelly/Winder | açık |
+| B-OSM-VERI-1223-9 | 23.12 | EMRELİC | **Tebriz 1054 (m-004585)** | Zincir 1054-01-01, madde 04-12 (1 Muharrem 446). Öneri: iki uç 04-12; TDV bu oturumda açılmadı. | teyit | açık |
+| B-OSM-VERI-1223-10 | 23.12 | EMRELİC | **Artvin/Tûs/Zerenc 1157 (m-005775)** | Üç ayrı gün: 01-01, 02-13, 04-26. | kaynak | açık |
+| B-OSM-VERI-1223-11 | 23.12 | EMRELİC | **Kadıköy 1352 maddesi (m-008482)** | `d:` 1329-06-01 (post-it #198); madde 1352'de «hâkimiyetine girdi» diyor. Öneri: toprak maddesi olmaktan çıkar. | madde kararı | açık |
+| B-OSM-VERI-1223-12 | 23.12 | EMRELİC | **Harput/Palu 1234 (m-006886)** | Madde 01-01, Harput zinciri 08-01, Palu 01-01. Öneri: üçü 08-01; kaynak bu oturumda açılmadı. | teyit | açık |
+| B-OSM-VERI-1223-13 | 23.12 | EMRELİC | **Hemedan 1043/1047 (m-004524)** | Madde Kinkever'i anlatıyor; zincir 1043. | kaynak | açık |
+| B-OSM-VERI-1223-14 | 23.12 | EMRELİC | **Oran künyesi `ispanyol-oran-2` t=1792-09-12** | Kayıtlar 1792-02-12'ye alındı (m-014183); künyeye dokunulmadı. | künye düzeltmesi | açık |
+| B-OSM-VERI-1223-15 | 23.12 | EMRELİC | **Tobruk ve Dongola gün teyidi** | Tobruk 4/8 Ekim 1911; Dongola 1820 günü yok. Kerma 1896 `isg:` yazılmadı. | ikinci kaynak | açık |

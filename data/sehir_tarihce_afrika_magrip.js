@@ -868,8 +868,8 @@ window.SEHIR_TARIHCE_AFRIKA_MAGRIP = [
     "kaynak": "TDV İslâm Ansiklopedisi, 'VEHRÂN', https://islamansiklopedisi.org.tr/vehran"
    },
    {
-    "t": "1792-09-12",
-    "gun": "12 Eylül 1792",
+    "t": "1792-02-12",
+    "gun": "12 Şubat 1792",
     "k": "fetih",
     "b": "Kuloğlu Mehmed b. Osman şehri İspanyollar'dan geri aldı.",
     "kaynak": "TDV İslâm Ansiklopedisi, 'VEHRÂN', https://islamansiklopedisi.org.tr/vehran"
