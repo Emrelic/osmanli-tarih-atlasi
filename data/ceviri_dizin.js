@@ -931,7 +931,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ur_olay_09.js",
-    "df3269fc"
+    "851ea5be"
    ]
   ],
   "sw": [
