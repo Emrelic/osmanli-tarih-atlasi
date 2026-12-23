@@ -516,7 +516,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1724-06-24|Mukāsemenâmesi"],
   kaynak:"TDV: ahmed-iii (Derbend-Bakü meselesi, Bonnac aracılığı, 24 Haziran 1724, sonraki fetihler, Eşref Han) · TDV: iran (Rusya-Tahmasb anlaşması, 1136/1724 ahidnâmesi, paylaşımın resmîleşmesi) · TDV: hemedan (31 Ağustos 1724 fethi)", teyit: "TDV ahmed-iii + hemedan tam metin okundu (Chrome, 16.12): UYUSUR - 24 Haziran 1724 Bonnac araciligi, sehir listesi (Gence...Hemedan), Hemedan 31 Agustos 1724 elli dokuz gun kusatma, Tahmasb, Esref Han'in tanimamasi, Kasim 1726 Nihavend. Okunmadi: TDV iran maddesi 1136 ahidnamesi; Isfahan tesebbusu ve Mir Uveys ayrintisi.",
-  ic_not:"TDV antlaşmanın paylaşım çizgisini ayrıntılı VERMİYOR (hangi vilâyetin kime düştüğü okunmadı); kart bilerek genel kaldı. || 16.12 PAY7 ÇİFT TEYİT: çift teyit: k1 (TDV ahmed-iii/iran/hemedan) + k2 (CHI 7): 24 Haziran 1724'te Fransız elçisinin arabuluculuğuyla Rusya ile Babıâli arasında KB İran'ı paylaşan antlaşma. Teyit edilmeyen: Hemedan 31 Ağustos 1724 (59 gün kuşatma), Kasım 1726 Nihâvend yenilgisi, şehir listesi (k2'de aranmadı/bulunamadı). Paylaşım çizgisi ayrıntısı TDV'de de k2'de de okunmadı (kart bilerek genel). [k2: The Cambridge History of Iran, c. 7 (ed. Avery-Hambly-Melville, Cambridge UP 1991), Safevî sonu / Rus-Osmanlı bölümü, archive.org tam metin OCR (sayfa numarası OCR'dan çıkarılamadı)]" },
+  ic_not:"TDV antlaşmanın paylaşım çizgisini ayrıntılı VERMİYOR (hangi vilâyetin kime düştüğü okunmadı); kart bilerek genel kaldı. || 23.12: ikinci teyit kaynağı izinsiz yükleme kopyası olduğu için çıkarıldı; dayanak yalnız TDV (tek kaynak)." },
 
 // ── 1727 HEMEDAN ANTLAŞMASI ────────────────────────────────────────────────
 { id:"antlasma4-hemedan-1727", tur:"sebep-sonuc",
