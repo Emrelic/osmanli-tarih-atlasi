@@ -74,7 +74,7 @@ window.EKOKUMA_PORTEKIZ_D = [
   kesinlik:"kismen",
   olay:["1908-02-01|Regicide"],
   kaynak:"1911 Encyclopaedia Britannica «Portugal» https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Portugal (1906-1908 diktatörlüğü; suikast; Manuel II'nin 6 Mayıs 1908 yemini) · Solsten (ed.), Portugal: A Country Study (LoC 1994) https://countrystudies.us/portugal/40.htm («On February 1, 1908, the king and the royal family were attacked by two disgruntled republicans as they crossed the Praça do Comércio by open landau»)",
-  ic_not:"ÇELİŞKİ (kimin öldüğü): EB1911 'kral + veliaht', LoC 'kral + en küçük oğul'; üçüncü akademik kaynak okunmadı, atlas m-016730 başlığı (kral ve veliaht) EB1911'le uyumlu, LoC'yle çelişir. Gün (1 Şubat) iki kaynakta aynı: çift teyit. Atlasa dokunulmadı; CELISKI-DEFTERI önerisi." },
+  ic_not:"ÇELİŞKİ (kimin öldüğü): EB1911 'kral + veliaht', LoC 'kral + en küçük oğul'; üçüncü akademik kaynak okunmadı, atlas m-016730 başlığı (kral ve veliaht) EB1911'le uyumlu, LoC'yle çelişir. Gün (1 Şubat) iki kaynakta aynı: çift teyit. Atlasa dokunulmadı; CELISKI-DEFTERI önerisi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Solsten (ed.), Portugal: A Country Study (LoC 1994) + EB1911 Portugal — 23.12 HAVVA sınıflama (okunmadı sözü yan not)", yayin_adayi:true },
 
 { id:"portekiz-d-1910-devrim-bombarda", tur:"sebep-sonuc",
   baslik:"1910 Cumhuriyet devrimi: Bombarda cinayeti, savaş gemileri ve üç günlük sokak çatışması",
