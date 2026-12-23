@@ -1567,5 +1567,131 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "kaynak": "Polybios, Histories 7.8, çev. E. S. Shuckburgh (1889), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0234:book=7:chapter=8 ; Treccani, Enciclopedia Italiana (1932), \"GERONE II\", yazar Gaetano De Sanctis: https://www.treccani.it/enciclopedia/gerone-ii_(Enciclopedia-Italiana)/",
   "ic_not": "Kişi kartı, EMRELİC-A 23.12 (dördüncü parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Mevcut data/ kişi kaydı yok; kayıt açılmadı. Maddelerin çoğu 1929-1937 Enciclopedia Italiana; güncel biyografiler okunmadı. Polybios kesiti 7.8 (Hieron'un karakteri).",
   "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-peisistratos",
+  "baslik": "Peisistratos kimdir?",
+  "olay": [
+   "-0545-01-01|Pallene Savaşı: Peisistratos Atina'da kalıcı tiranlığı kurdu"
+  ],
+  "kisa": "Peisistratos, MÖ 6. yüzyılda Atina'da tiranlığı yerleştiren, kentin ekonomisini ve yapı hayatını güçlendiren yöneticidir.",
+  "metin": "Peisistratos yaklaşık MÖ 600'de doğdu; Megara'ya karşı savaşta ün kazandı. Atina'daki hizip çekişmesinde dağlık bölge halkına dayanan üçüncü bir parti kurdu, halktan aldığı koruma birliğiyle Akropolis'i ele geçirdi (561-560). Gelenek iki kez sürüldüğünü anlatır; ansiklopedi bunu tek bir sürgünün yinelenmesi sayar. Pallene'deki zaferle döndü ve ölümüne dek iktidarda kaldı. Toprak ürünlerinden yüzde beşlik sürekli vergi koydu, Panathenaia ve Dionysia şenliklerini büyüttü, Sigeion'u aldı ve Ege'de nüfuz kurdu. MÖ 528-527'de öldü; oğulları arasında Hippias vardır.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"PISISTRATO\": https://www.treccani.it/enciclopedia/pisistrato_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Ana kaynaklar Herodotos, Thukydides ve Aristoteles'tir; bu tur açılmadı. Takma Athena anlatısı maddede uydurma sayılır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-peisistratos",
+  "baslik": "Peisistratos nasıl hatırlandı?",
+  "olay": [
+   "-0545-01-01|Pallene Savaşı: Peisistratos Atina'da kalıcı tiranlığı kurdu"
+  ],
+  "kisa": "Antik gelenek onu yasalara saygılı, yumuşak bir tiran diye anar; modern ansiklopedi iktidarı sıkıca elinde tuttuğunu da vurgular.",
+  "metin": "Treccani maddesine göre gelenek genellikle Peisistratos'tan yanadır: yönetimi yumuşak, Solon yasalarına bağlı ve anayasal biçimlere saygılı gösterilir, görevliler eskisi gibi seçilirdi; bazen bu dönem altın çağa bile benzetilir. Madde ise gerçekte iktidarı sıkıca elinde tuttuğunu, seçimleri, görevlileri, Areopagos'u ve halk meclisini etkileyerek yönettiğini ve paralı bir muhafız bulundurduğunu ekler. Yine de antik tiranlar arasında neredeyse yalnız onun sahip olduğu yumuşaklık ününü hak edilmemiş saymanın güç olduğunu, halkı refaha kavuşturarak istemeden tiranlığın sonunu hazırladığını yazar.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"PISISTRATO\": https://www.treccani.it/enciclopedia/pisistrato_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Ana kaynaklar Herodotos, Thukydides ve Aristoteles'tir; bu tur açılmadı. Takma Athena anlatısı maddede uydurma sayılır.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-gelon",
+  "baslik": "Gelon kimdir?",
+  "olay": [
+   "-0482-01-01|Syrakousai tiranı Gelon Megara Hyblaia'yı aldı, halkı sürdü (MÖ 483/482)"
+  ],
+  "kisa": "Gelon, Gela'dan Syrakusa'ya geçip Sicilya'nın doğusunu yöneten ve MÖ 480'de Himera'da Kartacalıları yenen tirandır.",
+  "metin": "Gelalı Deinomenes'in en büyük oğlu Gelon, tiran Hippokrates'in süvari komutanı oldu. Hippokrates ölünce oğullarını bir yana bırakıp Gela'yı yönetti. Syrakusa'da halk toprak sahiplerini kovunca onları geri götürdü ve kente efendi olarak yerleşti; Gela'yı kardeşi Hieron'a bıraktı. Kamarina ve Gela halkının bir bölümünü yeni başkentine taşıdı, Megara'yı teslim olmaya zorlayıp halkının bir kısmını sattırdı. Akragas tiranı Theron ile akrabalık kurdu; 480'de Himera'ya yardıma gidip Kartaca ordusunu ağır yenilgiye uğrattı. MÖ 478 ya da 477'de hastalıktan öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"GELONE\": https://www.treccani.it/enciclopedia/gelone_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Megara halkının satışı antik anlatıya dayanır. Diodoros saltanatını yedi yıl sayar.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-gelon",
+  "baslik": "Gelon nasıl hatırlandı?",
+  "olay": [
+   "-0482-01-01|Syrakousai tiranı Gelon Megara Hyblaia'yı aldı, halkı sürdü (MÖ 483/482)"
+  ],
+  "kisa": "Diodoros onu iyiliksever bir hükümdar diye över; Syrakusalılar mezarında ona kahraman onurları verdi.",
+  "metin": "Sicilyalı tarihçi Diodoros, Gelon'un Sicilya Yunanları üzerinde iyiliksever bir yönetim kurduğunu, kentlerine düzen ve bolluk sağladığını yazar. Ölümü yaklaşınca, gösterişli cenazeleri yasaklayan yasanın kendisi için de uygulanmasını emretmiştir. Halkın tümü, uzaklığa rağmen cenazesini kentten uğurlamış, ona görkemli bir mezar dikip kahramanlara yakışan onurlar vermiştir. Mezarı sonradan Kartacalılar, yanındaki kuleleri de kıskançlıkla Agathokles yıktı; Diodoros'a göre yine de hiçbiri Gelon'un ününü elinden alamadı ve tarih iyiliksever yöneticilerin anısını korumalıdır.",
+  "kesinlik": "tartismali",
+  "kaynak": "Diodoros 11.38, çev. C. H. Oldfather (Loeb), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=11:chapter=38",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Megara halkının satışı antik anlatıya dayanır. Diodoros saltanatını yedi yıl sayar.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-kassandros",
+  "baslik": "Kassandros kimdir?",
+  "olay": [
+   "-0314-01-01|Kassandros Selanik'i kurdu"
+  ],
+  "kisa": "Kassandros, Antipatros'un oğlu olup İskender'in ailesini ortadan kaldırarak Makedonya kralı olan ve Selanik'i kuran komutandır.",
+  "metin": "Antipatros'un büyük oğlu Kassandros MÖ 355-350 dolaylarında doğdu; İskender seferdeyken Makedonya'da kaldı ve kralla arası iyi olmadı. Babası 319'da naipliği Polyperkhon'a bırakınca ona karşı savaştı; Atina'yı aldı, İskender'in annesi Olympias'ı teslim olmaya zorlayıp ölüme mahkûm ettirdi. II. Philippos'un kızı Thessalonike ile evlendi ve onun adıyla Selanik'i kurdu. 310-309'da İskender'in küçük oğlunu annesi Roksane ile birlikte öldürttü. Antigonos'a karşı öteki komutanlarla birleşti; 306'da kral unvanı aldı. MÖ 298-297'de öldü, yerine oğlu Philippos geçti.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"CASSANDRO\": https://www.treccani.it/enciclopedia/cassandro_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Treccani maddesi Antigonos'un düştüğü savaşı \"Isso\" yazar (İpsos olmalı); metne alınmadı. Değerlendirme kartı yazılmadı: maddede hatırlanışa dair yargı yok.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-ptolemaios2",
+  "baslik": "II. Ptolemaios Philadelphos kimdir?",
+  "olay": [
+   "-0279-01-01|Karia Savaşı: II. Ptolemaios İyonya, Karia, Likya, Pamfilya ve Kilikya’nın bir kısmını Antiokhos I’den aldı"
+  ],
+  "kisa": "II. Ptolemaios, İskenderiye'yi kültür merkezi olarak büyüten ve Mısır'ın Doğu Akdeniz'deki gücünü sürdüren Ptolemaios kralıdır.",
+  "metin": "I. Ptolemaios ile Berenike'nin oğlu olarak MÖ 309-308'de Kos'ta doğdu; babası 285'te tahtı ona bıraktı. Önce Lysimakhos'un kızı Arsinoe ile evlendi, sonra onu uzaklaştırıp kız kardeşi II. Arsinoe'yi aldı; dış siyaset ve devlet örgütü büyük ölçüde onun eliyle yürüdü. İskenderiye'yi güzelleştirdi, büyük şenlikler düzenledi, kütüphane ile Mouseion'u güçlendirdi, edebiyatçıları sarayına çekti. Kos yakınında ağır bir deniz yenilgisi aldı; Suriye ile barışı kızı Berenike'nin II. Antiokhos ile evliliğiyle pekiştirdi. MÖ 246'da öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"Tolomeo II Filadelfo\": https://www.treccani.it/enciclopedia/tolomeo-ii-filadelfo-re-d-egitto_(Enciclopedia-Italiana)/ ; Treccani, Dizionario di Storia, \"Tolomeo II Filadelfo\": https://www.treccani.it/enciclopedia/tolomeo-ii-filadelfo_(Dizionario-di-Storia)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Mizaç yargısı 1937 ansiklopedisinin yorumudur; güncel Ptolemaios tarihyazımı okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-ptolemaios2",
+  "baslik": "II. Ptolemaios Philadelphos nasıl hatırlandı?",
+  "olay": [
+   "-0279-01-01|Karia Savaşı: II. Ptolemaios İyonya, Karia, Likya, Pamfilya ve Kilikya’nın bir kısmını Antiokhos I’den aldı"
+  ],
+  "kisa": "Sanat koruyucusu ve görkemli bir hükümdar olarak anılır; zaferleri ise daha çok komutanlarının işi sayılır.",
+  "metin": "Treccani'nin Enciclopedia Italiana maddesi II. Ptolemaios'u yumuşak ve zevke düşkün mizaçlı, savaşa pek yatkın olmayan, barış sanatlarına tutkuyla bağlanan cömert ve gösterişli bir hükümdar diye niteler. Sarayına çektiği şairler, özellikle Theokritos, onun görkemini ve işlerini övmüştür. Aynı madde askerî zaferlerin ve fetihlerin komutanlarının, dış siyaset ile devlet örgütünün ise başta enerjik ve becerikli kız kardeş eşi II. Arsinoe'nin eseri olduğunu yazar; yerli Mısırlılara az ilgi gösterip belirgin biçimde Yunan yanlısı bir siyaset izlediğini de ekler.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"Tolomeo II Filadelfo\": https://www.treccani.it/enciclopedia/tolomeo-ii-filadelfo-re-d-egitto_(Enciclopedia-Italiana)/ ; Treccani, Dizionario di Storia, \"Tolomeo II Filadelfo\": https://www.treccani.it/enciclopedia/tolomeo-ii-filadelfo_(Dizionario-di-Storia)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Mizaç yargısı 1937 ansiklopedisinin yorumudur; güncel Ptolemaios tarihyazımı okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "kimdir",
+  "id": "kimdir-titus",
+  "baslik": "Titus kimdir?",
+  "olay": [
+   "0070-01-01|Titus Kudüs'ü kuşattı; Mâbed ve şehir yandı, Roma yıkımı Yahudi isyanının fiilî sonu oldu"
+  ],
+  "kisa": "Titus, Kudüs'ü alan komutan ve 79-81 yıllarında Vezüv felaketiyle sınanan Flavius hanedanı imparatorudur.",
+  "metin": "Titus 30 Aralık 39'da Roma'da Vespasianus'un oğlu olarak doğdu ve Britannicus ile birlikte eğitildi. Germania ve Britannia'da görev yaptı, Yahudi savaşında babasının yanında savaştı. 70'te Kudüs'ü uzun ve korkunç bir kuşatmayla aldı; Tapınak yandı. Roma'da zafer alayı yaptı, babasının ortağı ve praetorium komutanı oldu. 24 Haziran 79'da imparator oldu. Saltanatında Vezüv patlaması, Roma yangını ve salgın yaşandı; kurbanlara yardım etti, Colosseum'u tamamlayıp 80'de açtı. 81'de ateşli hastalığa yakalandı ve 13 Eylül'de Aquae Cutiliae'de öldü.",
+  "kesinlik": "kesin",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"TITO imperatore\": https://www.treccani.it/enciclopedia/tito-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Mevcut kayıt doğumu \"MS 40 civarı\" verir (EB1911), bu madde 30 Aralık 39: çelişki, kayıt değiştirilmedi. Kudüs kuşatmasının Yahudi kaynaklarındaki değerlendirmesi okunmadı.",
+  "yayin_adayi": true
+ },
+ {
+  "tur": "karsi-anlati",
+  "id": "hatirlandi-titus",
+  "baslik": "Titus nasıl hatırlandı?",
+  "olay": [
+   "0070-01-01|Titus Kudüs'ü kuşattı; Mâbed ve şehir yandı, Roma yıkımı Yahudi isyanının fiilî sonu oldu"
+  ],
+  "kisa": "Tahta çıkmadan önce yeni bir Nero olacağından korkuldu; ölümünde ise \"insan soyunun sevgisi ve neşesi\" diye anıldı.",
+  "metin": "Treccani maddesine göre Titus, babasının yanında sert bir yöneticiydi: kuşkulandıklarını hızla tutuklatıp idam ettiriyordu. Açgözlülüğü, hovarda yaşamı ve Yahudi prensesi Berenike ile ilişkisi yüzünden kötü bir ün edindi; öyle ki 79'da tahta çıktığında yeni bir Nero olacağından korkuldu. Bu korkular boşa çıktı: imparator olarak kusurlarından sıyrılıp yeteneklerini kamu yararına kullandı ve hiç kimseyi ölüme mahkûm etmedi. Ölümü herkeste yas uyandırdı ve \"insan soyunun sevgisi ve neşesi\" sıfatıyla anıldı. Aynı madde büyük harcamalarının devlet bütçesine zarar verdiğini de belirtir.",
+  "kesinlik": "tartismali",
+  "kaynak": "Treccani, Enciclopedia Italiana, \"TITO imperatore\": https://www.treccani.it/enciclopedia/tito-imperatore_(Enciclopedia-Italiana)/",
+  "ic_not": "Kişi kartı, EMRELİC-A 23.12 (beşinci parti). Gösterilen sayfalar 23.12.2026'da açılıp okundu; uzun maddelerde ilgili bölümler okundu. Ansiklopedi maddeleri çoğunlukla 1929-1937 tarihlidir; güncel biyografiler okunmadı. Mevcut kayıt doğumu \"MS 40 civarı\" verir (EB1911), bu madde 30 Aralık 39: çelişki, kayıt değiştirilmedi. Kudüs kuşatmasının Yahudi kaynaklarındaki değerlendirmesi okunmadı.",
+  "yayin_adayi": true
  }
 ];
