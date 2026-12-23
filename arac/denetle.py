@@ -4458,8 +4458,8 @@ BILINEN_AYRI = {
     # 🔴 BAŞLIK DEĞİŞTİRİLMEDİ: listenin başındaki kural gereği, ölçütü
     #    atlatmak için başlığı yeniden yazmak maddeyi mükerrer olmaktan
     #    çıkarmaz, yalnız SAYACI kör eder. Beyan burada yapılır.
-    ("Danzig Müttefik emanetine geçti: Almanya şehirden vazgeçti",
-     "Memel Müttefik emanetine geçti: Almanya bölgeden vazgeçti"),
+    # Danzig↔Memel çifti SİLİNDİ (KASA 23 Aralık 2026, F8): Danzig maddesi 1919-06-28'e
+    # taşındı ve başlığı değişti; girdi artık hiçbir çifti bastırmıyordu (ölü istisna).
     # ⭐ "AYNI GÜN / AYNI ORDU / AYRI ŞEHİR" — 6 Ekim 2026, P84-BRASSO-TEMESVAR.
     # Temeşvar maddesi inince tavan 95 → 96 oldu; çift YANLIŞ POZİTİF ve sınıfı
     # listenin BAŞINDAKİ Kielce↔Łódź emsalinin BİREBİR AYNISI: aynı gün, aynı ordu,
