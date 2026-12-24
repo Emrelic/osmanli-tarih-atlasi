@@ -32,3 +32,6 @@ Armada 1588 · Haçlı deniz seferleri.
 
 ## DURUM 24.12
 Pilot bitti (Preveze/İnebahtı/Çanakkale kartı + İnebahtı oku). Dalga 1 (Zonchio, Cerbe, Malta, Diu, Girit 1645, Rodos 1522, Kıbrıs 1570, Çeşme) sürüyor.
+
+## ELLI/LIMNI KRONOLOJI MADDE ONERISI (24.12.2026)
+- 1912-12-16 Elli (Imroz) deniz muharebesi; 1913-01-18 Limni (Mondros) deniz muharebesi — kaynak Bayur, Belleten C. XLII s.98-103. Ayrintilar DEVIR.md.
