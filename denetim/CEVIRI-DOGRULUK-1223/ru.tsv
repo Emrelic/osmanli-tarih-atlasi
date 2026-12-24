@@ -1,0 +1,106 @@
+# dil=ru kayit=15668 (arayuz 2461, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=260 bayrakli_kayit=85 oran=0.54% yuksek=22 orta=44 dusuk=38 sure=4.2s | sayi_kaybi=49 yil_kaybi=18 cevrilmemis=14 yabanci_betik=9 yil_degisimi=9 yil_eklenmis=4 betik_uyumsuz=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
+OLAYLAR_ARKEOLOJI_MISIR_NIL_SAHRA:-1449-01-01:0#d	olay_d	yil_kaybi	yuksek	Üçüncü Katarakt altında Kerma merkezli Nubya krallığı; Eski Kerma (~2500), Orta, Klasik Ke	eksik: 2500 | Нубийское царство с центром в Керме ниже Третьего порога; пройдя фазы Ранней
+OLAYLAR_ARKEOLOJI_MISIR_NIL_SAHRA:-2499-01-01:0#d	olay_d	yil_kaybi	yuksek	Üçüncü Katarakt altında Kerma merkezli Nubya krallığı; Eski Kerma (~2500), Orta, Klasik Ke	eksik: 2500 | Нубийское царство с центром в Керме ниже Третьего порога; пройдя фазы Ранней
+bulgaristan-halk	devlet	yil_kaybi	yuksek	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	eksik: 1947 | Болгария (республика 1946 → Народная Республика 04.12.1947)
+eritre	devlet	yil_kaybi	yuksek	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	eksik: 1991 | Государство Эритрея (фактически с 24.05.1991; официально провозглашено 24 ма
+gilbert-ellice-kolonisi	devlet	yil_kaybi	yuksek	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	eksik: 1916 | Острова Гилберта и Эллис (протекторат → колония 12.01.1916)
+gine-bissau	devlet	yil_kaybi	yuksek	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	eksik: 1973,1974 | Гвинея-Бисау (провозглашение ПАИГК 24.09.1973; признание Португалией 10
+guadeloupe	devlet	yil_kaybi	yuksek	Guadeloupe (Fransız koloni → DOM 1946-03-19)	eksik: 1946 | Гваделупа (французская колония → заморский департамент 19.03.1946)
+guyana	devlet	yil_kaybi	yuksek	Guyana (Kooperatif Cumhuriyeti 1970-02-23)	eksik: 1970 | Гайана (Кооперативная Республика 23.02.1970)
+herzeg-bosna	devlet	yil_kaybi	yuksek	Herzeg-Bosna (Hırvat Topluluğu 1991 → Hırvat Cumhuriyeti 1993-08-28)	eksik: 1993 | Герцег-Босна (Хорватская община 1991 → Хорватская Республика 28.08.1993)
+irlanda-cumhuriyeti	devlet	yil_kaybi	yuksek	İrlanda (Éire 1937-12-29 → Cumhuriyet 1949-04-18)	eksik: 1937,1949 | Ирландия (Эйре 29.12.1937 → республика 18.04.1949)
+kongo-kinsasa	devlet	yil_kaybi	yuksek	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	eksik: 1971,1997 | Конго (Леопольдвиль) → Заир (27.10.1971) → Демократическая Республика К
+macaristan-halk	devlet	yil_kaybi	yuksek	Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)	eksik: 1949 | Венгрия (Вторая республика 1946 → Народная Республика 20.08.1949)
+makedonya	devlet	yil_kaybi	yuksek	Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya)	eksik: 2019 | Республика Македония (с 12.02.2019 Северная Македония)
+malta	devlet	yil_kaybi	yuksek	Malta (bağımsızlık 1964; Cumhuriyet 1974-12-13)	eksik: 1974 | Мальта (независимость 1964; республика 13.12.1974)
+martinik	devlet	yil_kaybi	yuksek	Martinik (Fransız koloni → DOM 1946-03-19)	eksik: 1946 | Мартиника (французская колония → заморский департамент 19.03.1946)
+puerto-riko	devlet	yil_kaybi	yuksek	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	eksik: 1952 | Пуэрто-Рико (управление США → Содружество 25.07.1952)
+yugoslavya-federal	devlet	yil_kaybi	yuksek	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 1945,1963 | Югославия (ФНРЮ 29.11.1945 → СФРЮ 07.04.1963)
+yunanistan-cumhuriyeti	devlet	yil_kaybi	yuksek	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 1973,1974 | Греция (республика хунты 01.06.1973 → Третья республика 08.12.1974)
+OLAYLAR_EK14:1650-01-01:0#d	olay_d	sayi_kaybi	orta	İltizam usulü (vergi tahsilinin bir bedel karşılığında özel şahıslara ihalesi) 15. yüzyılı	eksik: 15,16 | Порядок ильтизам (отдача сбора налогов частным лицам за плату) применялся с
+OLAYLAR_EK14:1794-06-01:0#d	olay_d	sayi_kaybi	orta	TDV'nin Esnaf maddesine göre, kuruluşundan itibaren ahî teşkilatıyla iç içe geçen Osmanlı 	eksik: 18,19 | По статье TDV об эснафе, в османской цеховой системе, с момента возникновен
+bulgaristan-halk	devlet	sayi_kaybi	orta	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	eksik: 04,12 | Болгария (республика 1946 → Народная Республика 04.12.1947)
+fiji	devlet	sayi_kaybi	orta	Fiji (Dominyon; Cumhuriyet 1987-10-07)	eksik: 07,10 | Фиджи (доминион; республика с 7 октября 1987 года)
+gana	devlet	sayi_kaybi	orta	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 01,07 | Гана (доминион; республика с 1 июля 1960 года)
+gilbert-ellice-kolonisi	devlet	sayi_kaybi	orta	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	eksik: 01,12 | Острова Гилберта и Эллис (протекторат → колония 12.01.1916)
+gine-bissau	devlet	sayi_kaybi	orta	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	eksik: 09,10,24 | Гвинея-Бисау (провозглашение ПАИГК 24.09.1973; признание Португалией 10.
+guadeloupe	devlet	sayi_kaybi	orta	Guadeloupe (Fransız koloni → DOM 1946-03-19)	eksik: 03,19 | Гваделупа (французская колония → заморский департамент 19.03.1946)
+guyana	devlet	sayi_kaybi	orta	Guyana (Kooperatif Cumhuriyeti 1970-02-23)	eksik: 02,23 | Гайана (Кооперативная Республика 23.02.1970)
+herzeg-bosna	devlet	sayi_kaybi	orta	Herzeg-Bosna (Hırvat Topluluğu 1991 → Hırvat Cumhuriyeti 1993-08-28)	eksik: 08,28 | Герцег-Босна (Хорватская община 1991 → Хорватская Республика 28.08.1993)
+irlanda-cumhuriyeti	devlet	sayi_kaybi	orta	İrlanda (Éire 1937-12-29 → Cumhuriyet 1949-04-18)	eksik: 04,12,18,29 | Ирландия (Эйре 29.12.1937 → республика 18.04.1949)
+kongo-kinsasa	devlet	sayi_kaybi	orta	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	eksik: 05,10,17,27 | Конго (Леопольдвиль) → Заир (27.10.1971) → Демократическая Республика
+macaristan-halk	devlet	sayi_kaybi	orta	Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)	eksik: 08,20 | Венгрия (Вторая республика 1946 → Народная Республика 20.08.1949)
+makedonya	devlet	sayi_kaybi	orta	Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya)	eksik: 02,12 | Республика Македония (с 12.02.2019 Северная Македония)
+malta	devlet	sayi_kaybi	orta	Malta (bağımsızlık 1964; Cumhuriyet 1974-12-13)	eksik: 12,13 | Мальта (независимость 1964; республика 13.12.1974)
+martinik	devlet	sayi_kaybi	orta	Martinik (Fransız koloni → DOM 1946-03-19)	eksik: 03,19 | Мартиника (французская колония → заморский департамент 19.03.1946)
+nijerya	devlet	sayi_kaybi	orta	Nijerya Federasyonu (Cumhuriyet 1963-10-01)	eksik: 01,10 | Федерация Нигерия (республика с 1 октября 1963 года)
+puerto-riko	devlet	sayi_kaybi	orta	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	eksik: 07,25 | Пуэрто-Рико (управление США → Содружество 25.07.1952)
+rodezya-udi	devlet	sayi_kaybi	orta	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	eksik: 02,03 | Родезия (государство УДИ; республика с 2 марта 1970 года)
+yugoslavya-federal	devlet	sayi_kaybi	orta	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 04,07,11,29 | Югославия (ФНРЮ 29.11.1945 → СФРЮ 07.04.1963)
+yukari-volta-burkina	devlet	sayi_kaybi	orta	Yukarı Volta (1984-08-04'ten Burkina Faso)	eksik: 04,08 | Верхняя Вольта (с 4 августа 1984 года Буркина-Фасо)
+yunanistan-cumhuriyeti	devlet	sayi_kaybi	orta	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 01,06,08,12 | Греция (республика хунты 01.06.1973 → Третья республика 08.12.1974)
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # января # (по юлианскому календарю; 居攝三年/初始元年 #-й месяц 戊辰)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Через три дня после падения Тунгуаня (甲午) Сюаньцзун издал указ «выступаю в поход л
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Смерть тибетского цэнпо произошла на 2-м году эры Хуэйчан (842); на 12-м месяце ти
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | В день 戊寅 10-го месяца Юэ Фэй и Чжан Сянь были брошены в тюрьму Далисы и допрошены
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Да Чанхэ (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Да Тяньсин (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Да Инин (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Режим Уцзюнь в Хунани (武平軍; Ван Куй — Чжоу Синфэн)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Режим армии Вэйу (威武軍; Ли Жэньда, Фучжоу)
+OLAYLAR:1827-10-20:0#d	olay_d	yil_degisimi	orta	Yunan isyanını bastırmakta olan Osmanlı-Mısır donanması, savaş ilanı olmaksızın limana gir	fazla: 1829 | Османско-египетский флот, подавлявший греческое восстание, был сожжён в Нава
+OLAYLAR:1877-04-24:0#b	olay_b	yil_degisimi	orta	93 Harbi (1877–78 Osmanlı-Rus Savaşı)	fazla: 1878 | «Война 93-го года» (русско-турецкая война 1877–1878)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | Хаттусили I (ок. 1650–1620) перешёл Тавр и совершил поход на северную Сирию;
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-3184-01-01:0#d	olay_d	yil_degisimi	orta	2012'de yeniden kazilan San Marcos magarasindaki 3 oriklenin en eskileri 5,300-4,970 cal B	fazla: 4970,5300 | Древнейшие из 3 образцов из пещеры Сан-Маркос, раскопанной заново в 201
+OLAYLAR_EK10:1877-08-23:0#d	olay_d	yil_degisimi	orta	93 Harbi'nde Lofça 5 Haziran 1877'de Ruslar tarafından işgal edilmiş, Rifat Paşa komutasın	fazla: 1878 | В Русско-турецкой войне 1877–1878 гг. Ловеч был занят русскими 5 июня 1877 г
+OLAYLAR_EK14:1859-06-01:0#d	olay_d	yil_degisimi	orta	Şeyh Şâmil'in 1859'da Ruslara esir düşmesinin ardından Kırım Tatarları'yla birlikte Kafkas	fazla: 1878 | После того как шейх Шамиль в 1859 г. попал в плен к русским, вместе с крымск
+OLAYLAR_EK5:1551-11-06:0#d	olay_d	yil_degisimi	orta	Sokullu Mehmed Paşa'nın Ekim 1551'de aldığı Lipova'yı General Castaldo'nun ordusu 4 Kasım'	fazla: 5000 | Липову, взятую Соколлу Мехмед-пашой в октябре 1551 года, армия генерала Каст
+OLAYLAR_EK5:1875-10-06:0#d	olay_d	yil_degisimi	orta	1854'ten beri üst üste alınan istikrazlar, Kırım Savaşı masrafları, saray inşaatları ve 18	fazla: 1874 | Займы, берущиеся один за другим с 1854 года, расходы Крымской войны, строите
+OLAYLAR_UMIT19_ASIRET_1119:1896-12-04:0#d	olay_d	yil_degisimi	orta	David Carnegie'nin 9 Temmuz 1896'da Coolgardie'den yola çıkan deve seferi 4 Aralık'ta Hall	fazla: 1413 | Верблюжья экспедиция Дэвида Карнеги, выступившая из Кулгарди 9 июля 1896 год
+OLAYLAR_EK10:1877-04-24:0#b	olay_b	yil_eklenmis	orta	Rusya'nın savaş ilânı — Doksanüç Harbi'nin başlaması	fazla: 1877,1878 | Объявление войны Россией — начало Русско-турецкой войны 1877–1878 гг.
+OLAYLAR_EK5:1713-06-24:0#b	olay_b	yil_eklenmis	orta	Rusya ile Edirne Antlaşması	fazla: 1713 | Адрианопольский мир 1713 года с Россией
+OLAYLAR_EK5:1827-02-01:0#d	olay_d	yil_eklenmis	orta	Yeniçeri Ocağı'nın kaldırılmasından bir yıl sonra, Rumeli ve Anadolu'daki elli üç sancakta	fazla: 5200 | Через год после упразднения корпуса янычар около 5200 тимариотов-сипахи в пя
+OLAYLAR_EK7:1877-02-05:0#d	olay_d	yil_eklenmis	orta	Kanun-i Esasi'nin mimarı Sadrazam Midhat Paşa, ilanından altı hafta sonra II. Abdülhamid t	fazla: 1876 | Великий визирь Мидхат-паша, архитектор Основного закона (конституции 1876 г.
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+olay k-	arayuz	cevrilmemis	dusuk	olay k-	olay k-
+olay var">	arayuz	cevrilmemis	dusuk	olay var">	olay var">
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR:1827-10-20:0#d	olay_d	sayi_kaybi	dusuk	Yunan isyanını bastırmakta olan Osmanlı-Mısır donanması, savaş ilanı olmaksızın limana gir	eksik: 29 | Османско-египетский флот, подавлявший греческое восстание, был сожжён в Навари
+OLAYLAR_AMERIKA0920:1774-01-01:0#d	olay_d	sayi_kaybi	dusuk	José de Escandón'un 1740'lardan itibaren yürüttüğü Nuevo Santander iskân programı, Rio Gra	eksik: 19 | Программа заселения Нуэво-Сантандера, проводимая Хосе де Эскандоном с 1740-х г
+OLAYLAR_ARKEOLOJI_CIN:-1080-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Shang başkenti; kehanet kemikleri (oracle bones) kral evrelerine göre Bayesçi 14C ile 	eksik: 14 | Столица позднего Шан; оракульные кости датированы байесовским радиоуглеродным 
+OLAYLAR_ARKEOLOJI_CIN:-1224-01-01:0#b	olay_b	sayi_kaybi	dusuk	Yinxu (Anyang, Geç Shang başkenti): Wu Ding evresi (kehanet kemiği 14C): Yinxu'nun tarihli	eksik: 14 | Иньсюй (Аньян, столица позднего Шан): фаза У Дин (радиоуглеродные даты оракуль
+OLAYLAR_ARKEOLOJI_CIN:-1224-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Shang başkenti; kehanet kemikleri (oracle bones) kral evrelerine göre Bayesçi 14C ile 	eksik: 14 | Столица позднего Шан; оракульные кости датированы байесовским радиоуглеродным 
+OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU:-1509-01-01:0#d	olay_d	sayi_kaybi	dusuk	KD Tayland'da Neolitik çeltikçi yerleşim/mezarlığı; Higham kısa kronolojisine göre MÖ 16. 	eksik: 16 | Неолитическое поселение/могильник рисоводов на северо-востоке Таиланда; по кор
+OLAYLAR_ARKEOLOJI_D3_MISIR_AFRIKA:-1531-01-01:0#d	olay_d	sayi_kaybi	dusuk	Ahmose'nin Avaris'i alması Hiksos 15. Hanedan'ın sonunu işaretler; Tell el-Dab'a'da bu 'şe	eksik: 15 | Взятие Авариса Яхмосом знаменует конец XV династии гиксосов; в Телль-эд-Даба э
+OLAYLAR_ARKEOLOJI_ZINCIR:-0403-01-01:0#b	olay_b	sayi_kaybi	dusuk	Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) → sah	eksik: 27 | Мемфис (Мен-нефер / Мит-Рахина): Египет Ахеменидов (XXVII династия, 1-е персид
+OLAYLAR_ARKEOLOJI_ZINCIR:-0524-01-01:0#b	olay_b	sayi_kaybi	dusuk	Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönem	eksik: 27 | Мемфис (Менфе / Мит-Рахина): начало периода «Ахеменидский Египет (XXVII династ
+OLAYLAR_ARKEOLOJI_ZINCIR:-0524-01-01:0#d	olay_d	sayi_kaybi	dusuk	Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönem	eksik: 27 | Мемфис (Менфе / Мит-Рахина): начинается период «Ахеменидский Египет (XXVII дин
+OLAYLAR_AVMAC_A_1029:1194-01-01:0#d	olay_d	sayi_kaybi	dusuk	Şehir 1192-94 dolayında V. Leopold tarafından Macar sınırına karşı kuruldu; kuruluş yılı 1	eksik: 94 | Город был основан Леопольдом V около 1192–1194 годов как заслон на венгерской 
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | Миллер пишет, что графство Салона пало в феврале 1394 года в ходе османского п
+OLAYLAR_EK14:1425-01-01:0#d	olay_d	sayi_kaybi	dusuk	Uzun yıllar Bursa kadılığı yapan âlim Molla Fenârî'nin 1425'te Bursa müftülüğüne tayini, T	eksik: 16 | Назначение учёного Молла Фенари, многие годы бывшего кадием Бурсы, в 1425 г. б
+OLAYLAR_EK14:1548-06-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılda Avrupalıların ticarî ağırlık merkezi Şam'dan Halep'e kaydı. Bu değişimin somu	eksik: 16 | В XVI в. центр европейской торговли переместился из Дамаска в Алеппо. Конкретн
+OLAYLAR_EK14:1859-06-01:0#d	olay_d	sayi_kaybi	dusuk	Şeyh Şâmil'in 1859'da Ruslara esir düşmesinin ardından Kırım Tatarları'yla birlikte Kafkas	eksik: 78 | После того как шейх Шамиль в 1859 г. попал в плен к русским, вместе с крымским
+OLAYLAR_EK16:1667-02-09:0#d	olay_d	sayi_kaybi	dusuk	1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes	eksik: 135 | Андрусовское перемирие, положившее конец польско-русской войне 1654–1667 гг.,
+OLAYLAR_EK2:1611-03-25:0#d	olay_d	sayi_kaybi	dusuk	Elli yılı aşkın gezilerini on ciltlik Seyahatnâme'de toplayan Evliya Çelebi, 17. yüzyıl Os	eksik: 17 | Эвлия Челеби, собравший свои путешествия, длившиеся более пятидесяти лет, в де
+OLAYLAR_EK5:1474-01-01:0#d	olay_d	sayi_kaybi	dusuk	Gedik Ahmed Paşa'nın 1474'te Karamanoğulları'nı sona erdirmesiyle Kayseri Osmanlı idaresin	eksik: 15 | Когда Гедик Ахмед-паша в 1474 году покончил с Караманидами, Кайсери перешёл по
+OLAYLAR_EK5:1875-10-06:0#d	olay_d	sayi_kaybi	dusuk	1854'ten beri üst üste alınan istikrazlar, Kırım Savaşı masrafları, saray inşaatları ve 18	eksik: 74 | Займы, берущиеся один за другим с 1854 года, расходы Крымской войны, строитель
+OLAYLAR_EK6:1795-04-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin Kuveyt maddesine göre iskeleyi Necid'den gelen Utûb kabilesi 18. yüzyıl başında ku	eksik: 18 | По статье TDV о Кувейте, гавань основало в начале XVIII века племя Утуб, прише
+OLAYLAR_EK7:1552-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV İslâm Ansiklopedisi'nin Tâun maddesine göre, İslâm dünyasını etkileyen 16. yüzyıl salg	eksik: 16 | Согласно статье «Чума» в TDV İslâm Ansiklopedisi, одна из эпидемий XVI века, п
+OLAYLAR_EK7:1739-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin "Tâun" maddesine göre, İslam coğrafyasında 1739-1743 yılları arasında etkili olan 	eksik: 18 | По статье «Чума» в TDV, эпидемия чумы, действовавшая в исламском мире в 1739–1
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | В 1803 году Иркутская губерния была разделена на Иркутский, Нижнеудинский, Вер
+OLAYLAR_P0043KIRIM:1526-01-01:0#d	olay_d	sayi_kaybi	dusuk	Kırım Hanlığı'nın 15. yüzyıl ortasından beri elinde tuttuğu Kızıkermen kalesi ve Dinyeper'	eksik: 15 | Крепость Кызыкермен и правый берег Днепра, которыми Крымское ханство владело с
+OLAYLAR_P0051:1480-01-01:0#d	olay_d	sayi_kaybi	dusuk	Karadeniz'in kuzeybatı kıyısındaki Kaçibey limanı, 15. yüzyılın başında Litvanya büyük dük	eksik: 15 | Порт Качибей на северо-западном берегу Чёрного моря был укреплён в начале XV в
+OLAYLAR_P0051:1570-01-01:0#d	olay_d	sayi_kaybi	dusuk	Don üzerinde kazakların varlığına dair bilgiler 16. yüzyılın ortasından başlar. Rus askerî	eksik: 16 | Сведения о присутствии казаков на Дону начинаются с середины XVI в. По русской
+OLAYLAR_P0051:1585-01-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılın sonunda bugünkü Sloboda Ukrayna'sı ve Don'un yukarı havzası, Tatarların Mosko	eksik: 16 | В конце XVI в. нынешняя Слобожанщина и верхний бассейн Дона были безлюдной дик

@@ -1,0 +1,13 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+wei-devleti-zhou	devlet	terim	orta	دولت وِی (دورهٔ دولت‌های جنگ‌طلب؛ جدا از تسائو وِی) («جنگ‌های دولت‌ها» دوره را نمی‌رساند)
+zhao-devleti	devlet	terim	orta	دولت ژائو (دورهٔ دولت‌های جنگ‌طلب)
+OLAYLAR_2S_0918:1899-04-09:0#b	olay_b	ad	orta	کابالگا، پادشاه بونیورو، اسیر شد، پادشاهی به تحت‌الحمایهٔ اوگاندای بریتانیا پیوست (Kabalega = کابالگا، نه «کاباراگا»)
+OLAYLAR_2S_0919:1668-01-01:0#b	olay_b	terim	orta	مارکت هیئت تبشیری (میسیون) فرانسوی را در سو سنت ماری بنیان نهاد («مأموریت» معنای وظیفه می‌دهد)
+OLAYLAR_AMERIKA0920:1718-05-01:0#b	olay_b	terim	orta	میسیون (هیئت تبشیری) San Antonio de Valero بنیان نهاده شد — هستهٔ تگزاس اسپانیایی
+OLAYLAR_ANTIK_AKDENIZ:-0404-01-01:0#b	olay_b	terim	orta	دیونیسیوس یکم در سیراکوز تیران (فرمانروای خودکامه) شد («ستمگر شد» یعنی ظالم شد)
+OLAYLAR_ANTIK_MISIR_NUBYA:-0321-01-01:0#b	olay_b	cevrilmemis	orta	بطلمیوس کورنه (کیرنائیکا) را به مصر افزود
+OLAYLAR_ANTIK_MISIR_NUBYA:0115-01-01:0#b	olay_b	cevrilmemis	orta	شورش یهودیان در مصر، کورنه و قبرس: روم در دورهٔ تراژان با دشواری منطقه را سرکوب کرد
+OLAYLAR_ANTIK_YAKIN_DOGU:-0279-01-01:0#b	olay_b	cevrilmemis	orta	جنگ کاریه: بطلمیوس دوم یونیه، کاریه، لیکیه، پامفیلیا و بخشی از کیلیکیه را از آنتیوخوس یکم گرفت
+OLAYLAR_ANTIK_YAKIN_DOGU:-0304-01-01:1#b	olay_b	cevrilmemis	orta	سلوکوس یکم در هند با چاندراگوپتا موریا پیمان بست؛ آراخوزیا، گدروزیا و پاروپامیسادای به موریا واگذار شد
+OLAYLAR_ANTIK_YAKIN_DOGU:-0498-01-01:0#b	olay_b	cevrilmemis	orta	شورش ایونی آغاز شد: با ناکام ماندن لشکرکشی آریستاگوراس به ناکسوس، شهرهای یونانی ایونیا بر پارس شوریدند
+# denetlenen=1400 hatali=11 dogrulanamadi=0

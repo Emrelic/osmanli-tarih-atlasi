@@ -1,0 +1,7 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+Dış olaylar: Osmanlı dışı devletlerin olaylarından hangi önem puanındakilerin görüneceği. Puansız dış maddeler yalnız "hepsi"de görünür.	arayuz	cevrilmemis	dusuk	"hepsi" Türkçe kalmış (arayüzdeki seçenek etiketine bağlıysa kabul edilebilir)
+C — belgeli ama KABA sınır: tek renk siyah. Koordinatı milimetrik değildir, boya bu hatta OTURTULMAZ	arayuz	bozuk	dusuk	"მორგდება" yazım hatası gibi; doğrusu "მოერგება"	საღებავი ამ ხაზზე არ მოერგება
+Devlet sahipliğine bakılmaz: bütün devlet kronolojilerinden o tarihteki ilk madde seçilir ve kronoloji de o maddenin devletine geçer.	arayuz	DOGRULANAMADI	dusuk	tr bos
+Ekim # (# Cemâziyelevveli) — ay hassasiyeti	arayuz	DOGRULANAMADI	dusuk	tr bos
+Ekim # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr bos
+Ekim # — ay hassasiyeti (TDV `abbas-i`: "Safevî tahtına oturttu (Ekim #)"; `safeviler` hükümdar listesi: Abbas I # (#))	arayuz	DOGRULANAMADI	dusuk	tr bos

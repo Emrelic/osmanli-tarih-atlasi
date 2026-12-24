@@ -1,0 +1,9 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_2S1019:1687-09-06:0#d	olay_d	ad	yuksek	Varadin (Tuna üzerindeki Petrovaradin) "바라주딘" (Hırvatistan'daki Varaždin) olmuş, kayıtta 3 kez geçiyor; doğrusu "페트로바라딘"
+OLAYLAR_ARKEOLOJI_AFRIKA_IRAN:-4744-01-01:0#d	olay_d	anlam	yuksek	"en geç başlangıcı" (en geç bu tarihte başlamış) "가장 늦게 시작된 사례" olmuş, anlam ters; doğrusu "뉴기니의 독립적 농경은 늦어도 이 시기에 시작: 바나나(Musa)의 집약 재배, 숲의 초지 전환."
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-0374-01-01:0#d	olay_d	anlam	yuksek	"Erken Monte Alban I sonunda" (evrenin sonu) "몬테알반 I기 초" (başı) olmuş; doğrusu "몬테알반 전기 I기 말에"
+OLAYLAR_ANTIK_YAKIN_DOGU:-0330-10-01:0#d	olay_d	anlam	orta	Cümle, Pers ordusu İskender'in sol kanadını yarmış gibi okunuyor; öneri "알렉산드로스가 좌익을 지키며 적진을 돌파해 들어간 공격에 다리우스의 대군은 무너졌고" (Türkçe kaynak cümle de bozuk, ayrıca bakılmalı)
+OLAYLAR_ANTIK_YAKIN_DOGU:-0663-01-01:0#d	olay_d	ad	orta	"Tanutamun" "탄타무나" olmuş; doğrusu "타누타문" (Mısır-Nubya maddelerindeki "탄타마니" ile aynı kişi, birlikte "타누타문(탄타마니)")
+OLAYLAR_ANTIK_YAKIN_DOGU:-1224-01-01:0#d	olay_d	terim	orta	"orta çağın en güçlü devleti" "중세 최강의 국가" olmuş; kastedilen Orta Asur dönemi, "중기 아시리아 시대 최강의 국가" (Türkçe kaynaktaki "orta çağın" ifadesi de düzeltilmeli)
+OLAYLAR_ARKEOLOJI_CIN:-1080-01-01:0#d,OLAYLAR_ARKEOLOJI_CIN:-1224-01-01:0#d	olay_d	ad	orta	Shang kralları "Di Yi/Di Xin" "디이/디신" olarak çevriyazılmış; Korece yerleşik ad "제을(帝乙)/제신(帝辛)"
+# denetlenen=1400 hatali=8 dogrulanamadi=0

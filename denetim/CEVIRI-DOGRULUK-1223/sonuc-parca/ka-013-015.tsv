@@ -1,0 +1,9 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+#-# Mart # (alt uç # Mart; Mehdî çekilişinin kendi günü kaynakta yok)	arayuz	anlam	dusuk	Mehdî (kişi) çekilişi, çeviride Mahdistler topluluğunun çekilişi olmuş	#-# მარტი # (ქვედა ზღვარი # მარტი; მაჰდის უკან დახევის საკუთარი დღე წყაროში არ არის)
+# Şâban # / # Kasım # (İzladi Geçidi) — sefer Ekim #-Ocak #	arayuz	DOGRULANAMADI	dusuk	tr bos
+# — YIL hassasiyeti · TDV malatya ay/gün vermiyor (uzun kayıt)	arayuz	DOGRULANAMADI	dusuk	tr bos
+# — yıl hassasiyeti; ay ve gün kaynakta yok	arayuz	DOGRULANAMADI	dusuk	tr bos
+#-#-# [ozet; teyit bekler]	arayuz	DOGRULANAMADI	dusuk	tr bos
+#/# Mayıs # (Jülyen/Gregoryen)	arayuz	DOGRULANAMADI	dusuk	tr bos
+(data/dolgu.js yok) — bu ayar şimdilik bir şey değiştirmez	arayuz	DOGRULANAMADI	dusuk	tr bos
+(kaç kez önce→sonra — Emre'nin tarifi #)	arayuz	DOGRULANAMADI	dusuk	tr bos

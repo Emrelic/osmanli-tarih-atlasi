@@ -1,0 +1,27 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_P0069:1670-01-01:0#b	olay_b	dil	orta	دوباره قلعهٔ عثمانی شدن Cetin («بازگشت Cetin به قلعهٔ عثمانی» یعنی بازگشتن به یک قلعهٔ دیگر)
+OLAYLAR_SEHIR_ILK:1779-01-01:0#b	olay_b	terim	orta	Rum (Yunan tebaa) «رومی‌ها» değil «یونانیان (رومیان عثمانی)»
+OLAYLAR_SENKRON_0930:1414-01-01:0#b	olay_b	terim	orta	«دولکادرلی‌ها» yerine «ذوالقدریان / آل ذوالقدر»
+OLAYLAR_SENKRON_0930:1418-01-01:0#b	olay_b	terim	orta	«دولکادرلی محمد بیگ» yerine «محمد بیگ ذوالقدر»
+OLAYLAR_SENKRON_0930:1436-01-01:0#b	olay_b	terim	orta	«دولکادرلی» yerine «ذوالقدر»
+OLAYLAR_SENKRON_0930:1467-01-01:0#b	olay_b	terim	orta	«شهسوار بیگ ذوالقدر»
+OLAYLAR_SENKRON_0930:1557-01-01:0#b	olay_b	ad	orta	Szapolyai «سزاپولیای» bozuk; «ساپویای (زاپولیا)»
+OLAYLAR_SENUSI_0919:1738-05-08:0#b	olay_b	terim	orta	muhafız (kale garnizonu) «پاسدار» değil «پادگان / محافظان قلعه»
+KRONOLOJI_ALMAN_1517_1648:1629-01-01:0#d	olay_d	anlam	orta	«دخالت آلمانی کریستین چهارم» yerine «دخالت کریستین چهارم در آلمان»
+OLAYLAR:1299-01:0#d	olay_d	ad	orta	Şeyh Edebali «ادب‌العلی» olmuş; «شیخ اده‌بالی»
+OLAYLAR:1413-07-05:0#d	olay_d	dil	orta	hesaplaşma «حساب‌رسی» (muhasebe denetimi) değil «تسویه‌حساب / رویارویی واپسین»; Çamurlu «چامورلو»
+OLAYLAR:1473-01-01:0#d	olay_d	anlam	orta	«eski Osmanlı topçuları» = «توپچیان پیشین عثمانی» (کهن değil); Taşeli «تاش‌ایلی»
+OLAYLAR:1683-09-12:0#d	olay_d	anlam	orta	gerileme «عقب‌نشینی بزرگ» değil «آغاز افول/انحطاط»
+OLAYLAR:1918-10-30:0#d	olay_d	terim	orta	Agamemnon zırhlısı «زره‌پوش» (zırhlı araç) değil «ناو زره‌دار آگاممنون»
+OLAYLAR_0073_IRAN_YANYA:1820-03-01:0#d	olay_d	terim	orta	Yunan bağlamında «رومیان / ایالت رومی» yerine «یونانیان / ایالت یونانی»
+OLAYLAR_0073_IRAN_YANYA:1822-02-14:0#d	olay_d	terim	orta	«قیام/شورشیان رومی» yerine «یونانی»
+OLAYLAR_2S0920:1723-11-18:0#d	olay_d	terim	orta	Rus Çarlığı «تزاریسم روسیه» (rejim) değil «تزارنشین روسیه»
+OLAYLAR_ANTIK_AKDENIZ:-0271-01-01:1#d	olay_d	dil	orta	cümle bozuk: «شهرهای یونانی ایتالیای جنوبی، همراه با بروتیوم و لوکانیا، هم‌پیمان روم شدند»
+OLAYLAR_ANTIK_AKDENIZ:-0449-01-01:0#d	olay_d	ad	orta	Teres «ترس» yazılmış («korku» diye okunur); «تِرِس (Teres)»
+OLAYLAR_ANTIK_AKDENIZ:-0479-01-01:0#d	olay_d	dil	orta	«سالامیس همان روز پیروز شد» yerine «نبرد سالامیس همان روز به پیروزی انجامید»
+OLAYLAR_ANTIK_MISIR_NUBYA:-0663-01-01:1#d	olay_d	terim	orta	Delta beyleri «بیگ‌های دلتا» (anakronik Türk unvanı) değil «امیران/بزرگان دلتا»
+OLAYLAR_ANTIK_MISIR_NUBYA:-1293-01-01:0#d	olay_d	dil	orta	Şasu cümlesi fiilsiz kalmış: «نخست بدویان Shasu را سرکوب کرد، سپس ... مطیع ساخت»; «بیگ‌های لبنان» yerine «امیران لبنان»
+OLAYLAR_ANTIK_MISIR_NUBYA:0172-01-01:0#d	olay_d	anlam	orta	isyancıların birliğini bozmak «از هم پاشاندن یگان» değil «با برهم‌زدن اتحاد شورشیان»
+OLAYLAR_ANTIK_YAKIN_DOGU:-0551-01-01:0#d	olay_d	terim	orta	Babil takvimindeki Nisan «آوریل» değil «ماه نیسان (نیسانو)»
+OLAYLAR_ARKEOLOJI_AVRUPA:-2871-01-01:0#d	olay_d	cevrilmemis	orta	«bank+خندق» yerine «خاکریز و خندق»
+# denetlenen=1400 hatali=25 dogrulanamadi=0

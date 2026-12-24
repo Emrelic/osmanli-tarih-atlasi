@@ -1,0 +1,53 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme	tur_no
+OLAYLAR_LAB19_2S_P1:0613-05-07:0#b	olay_b	cevrilmemis	orta	Ingilizce 'Stela/Initial Series/Ruler' terimleri cevrilmeden kalmis	Cobá Stela 6: İlkin Sıra 9.9.0.0.0 (Hökmdar A)	1
+OLAYLAR_LAB19_2S_P1:0780-11-26:0#b	olay_b	cevrilmemis	orta	Ingilizce 'Stela/Initial Series/Ruler' terimleri cevrilmeden kalmis	Cobá Stela 20: İlkin Sıra 9.17.10.0.0 (Hökmdar C; k'atun sonu)	1
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1014-10-06:0#b	olay_b	cevrilmemis	yuksek	Turkce metin aynen kalmis	Çar Samuil öldü -> Çar Samuil vəfat etdi	1
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1180-09-24:0#b	olay_b	cevrilmemis	yuksek	Turkce metin aynen kalmis	Manuel Komnenos vəfat etdi	1
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0#b	olay_b	cevrilmemis	yuksek	Turkce metin aynen kalmis	Pelayo vəfat etdi.	1
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1014-02-03:0#b	olay_b	cevrilmemis	yuksek	'öldü' Turkce kalmis	Kral Svend Tveskæg (Forkbeard) vəfat etdi	1
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0#d	olay_d	cevrilmemis	yuksek	Turkce metin aynen kalmis	Pelayo vəfat etdi.	1
+# — önemsizleri ele	arayuz	cevrilmemis	orta	"ele" (ele/ayıkla) çevrilmemiş, Türkiye Türkçesi fiili kalmış	# — əhəmiyyətsizləri kənarlaşdır	1
+📖 Kaynakça	arayuz	dil	orta	Türkçe kalıntı: Qaynakça (Türkçe -ça eki, az. dilinde yerleşik değil)	📖 Qaynaqça	1
+📖 Kaynakça indeksi	arayuz	dil	orta	Türkçe kalıntı: Qaynakça	📖 Qaynaqça indeksi	1
+akhaia-birligi	devlet	ad	orta	Achaean League (Akhaia) icin Axeya yanlis yazim; Axaya olmali	Axaya Birliyi	1
+dadiwan-laoguantai	devlet	ad	orta	Laoguantai Laoquantai olarak yazilmis	Dadiwan I / Laoguantai (Qansu, Yanqşao öncəsi)	1
+daewi-myocheong	devlet	ad	orta	Myocheong ve Seogyeong adlari bozulmus (Myoçeonqun Soqyonq)	Daewi (Myocheongun Seogyeong Üsyanı Dövləti)	1
+KRONOLOJI_ALMAN_1945_2000:1949-05-08:0#b	olay_b	tarih_sayi	yuksek	Oy sayilari ters: kaynak 53 kabul, 12 ret; ceviri 12 kabul, 53 ret anlami veriyor.	Parlamentarischer Rat Əsas Qanunu 12-yə qarşı 53 səslə qəbul etdi	1
+KRONOLOJI_ALMAN_962_1337:1046-12-20:0#b	olay_b	anlam	orta	"vəzifədən saldırdı" yanlis fiil: saldirmaq "hucum etmek" demek; "gorevden aldirdi" anlami kayboldu.	Sutri sinodu: III Heinrich iki papanı vəzifədən kənarlaşdırdı	1
+OLAYLAR_ANTIK_AKDENIZ:-0478-01-01:0#b	olay_b	bozuk	orta	"geri oturduldu" Azerbaycan Turkcesinde anlamsiz; "geri puskurtuldu" karsiligi degil	Salamis (29 sentyabr 480) və Plataia: Fars işğalı geri oturduldu -> Salamis (29 sentyabr 480) və Plataia: Fars işğalı dəf edildi	1
+OLAYLAR_EK5:1475-01-10:0#b	olay_b	ad	orta	Racova yer adi "Rakova" olmus	Boğdanda Racova (Vaslui) məğlubiyyəti	1
+OLAYLAR_EK5:1516-08-29:0#b	olay_b	ad	orta	Gökmeydan yer adi "Göküdan" olmus	Hələb Gökmeydanda Abbasi Xəlifəsi III Mütəvəkkil ilə görüş	1
+OLAYLAR_EK5:1799-05-20:0#b	olay_b	bozuk	orta	"geri oturdulması" Azərbaycan dilində anlamsız/yanlış fel; "püskürtülmesi" qarşılığı olmalı	Akka Müdafiəsi — Napoleonun dəf edilməsi	1
+OLAYLAR_NAPOLYON_ITALYA_1028:1797-02-19:0#b	olay_b	ad	orta	Romagna bolgesi "Romanya" (ulke) olarak cevrilmis	Tolentino müqaviləsi: Papa Bolonya, Ferrara və Romanyanı (Romagna) Fransaya verdi	1
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1215-01-01:0#b	olay_b	cevrilmemis	orta	Türkiye Türkçesi eki kalmış: "alınca"	Xarəzmşah Əlaəddin Məhəmməd Qəznəni aldıqda Kabil bölgəsi də Qurlulardan Xarəzmşahlara keçdi	1
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1077-01-01:0#b	olay_b	anlam	orta	IV. Heinrich af dilemiş; çeviride edilgen "diləndi" ile özne kaybolmuş, af dileyen belirsiz.	Kanossa yürüşü: IV Henrix Papa VII Qreqorinin hüzurunda Matildanın qalasında əfv dilədi	1
+OLAYLAR_ORTACAG_ORTADOGU:0746-09-22:0#b	olay_b	dil	orta	Xaricі sözündə Kiril hərfi (U+0456 і) var	Xarici (İbazi) lider Talibül-Həqq Hədramutdan sonra Sənanı (Sənaa) Əməvilərdən aldı (129/746)	1
+OLAYLAR_ARKEOLOJI_GECIS:0349-01-01:0#d	olay_d	anlam	orta	Kus Krallığı "çarlığı" diye çevrilmiş (çarlıq = Rus çarlığı); krallık anlamı kaymış.	Meroe: Kuş (Napata–Meroe) krallığı dövrü sona çatır.	1
+OLAYLAR_ARKEOLOJI_ZINCIR:-0403-01-01:0#d	olay_d	bozuk	orta	Ceviride alinti tirnaklarinda fazladan ters bolu (\\\") kalmis; kaynakta duz tirnak var.	"Egypt was governed from Memphis by a satrap" (tirnaklardan once ters bolu kaldirilmali)	1
+OLAYLAR_AVMAC_C_1029:1918-11-16:0#d	olay_d	anlam	orta	Pat Çiçeği (Aster) Devrimi "Xrizantema" diye çevrilmiş; xrizantema krizantemdir	Aster İnqilabı	1
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	cevrilmemis	orta	"Macaristan Cumhuriyeti" yerine Türkçe kalıp slug (macaristan-cumhuriyeti) bırakılmış	Macarıstan Respublikası zənciri davam edir	1
+OLAYLAR_BK_ZINCIR_1024:1346-06-15:0#d	olay_d	cevrilmemis	orta	"Cenovalı" Türkiye Türkçesi biçiminde kalmış (Cenevizli); aynı cümlede Genuya kullanılmış	Genuyalı armator Simone Vignosi	1
+OLAYLAR_BK_ZINCIR_1024:1355-01-01:0#d	olay_d	cevrilmemis	orta	"Cenovalı" Türkiye Türkçesi biçiminde kalmış (Cenevizli)	Genuyalı qayınbiraderi Françesco Gattilusioya	1
+OLAYLAR_EK3:1695-02-22:0#d	olay_d	ad	orta	Koyun Adalari "Quzu Adalari" diye cevrilmis; koyun = qoyun, quzu = kuzu	Qoyun Adalari donanma savaslarinda	1
+OLAYLAR_MISIR1801:1801-05-14:0#d	olay_d	dil	orta	Turkiye Turkcesi ek kalintisi: aprelde (Az. apreldə)	Dəmyat apreldə süquta uğrayan Rəşidin ardınca Fransız nəzarətindən çıxan ikinci Nil ağzı şəhəri oldu.	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0934-01-01:0#d	olay_d	cevrilmemis	orta	Fırat Türkiye Türkçesi biçiminde kalmış; Azərbaycan dilində Fərat	Fəratadək irəlilədi	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1092-01-01:0#d	olay_d	tarih_sayi	orta	Kaynakta bahar (1092 baharinda) var; ceviride yaz (yazinda) yazilmis.	1092-ci ilin baharinda	1
+OLAYLAR_ORTACAG_CIN:0881-01-08:0#d	olay_d	anlam	orta	"ikindiye doğru" için "əsrə yaxın" yazılmış; Azərbaycan dilində "əsr" yüzyıl demektir, ikindi vaxtı değil	ikindiyə yaxın öncül general Chai Cun Chang'ana girdi	1
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1004-01-01:0#d	olay_d	ad	orta	Reggio yer adi Reccoda diye yanlis cevrilmis (Recco baska yer)	1005-ci ilde Reggioda	1
+OLAYLAR_P0063:1724-09-11:0#d	olay_d	anlam	orta	"geri püskürtüldüğü" yanlış çevrilmiş: "geri oturduğu" (geri oturmaq) anlamı bozuyor.	İşğal dövründə Rusların İran daxilində silahla geri qovulduğu nadir hadisələrdən biridir.	1
+OLAYLAR_P0063:1738-08-17:0#d	olay_d	tarih_sayi	orta	Kaynakta "1738 ilkbaharında"; çeviride "yayında" (yaz) yazılmış, mevsim değişmiş.	1738-ci ilin yazında yürüşə çıxan Osmanlı ordusu	1
+OLAYLAR_P0068B:1790-01-01:0#d	olay_d	anlam	orta	"geri püskürtüldü" yanlış çevrilmiş: "geri oturduldu" anlamsız/yanlış.	sürətlə geri oturduldu -> sürətlə geri çəkilməyə məcbur edildi (geri dəf edildi)	1
+OLAYLAR:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2

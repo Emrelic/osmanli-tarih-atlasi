@@ -1,0 +1,17 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+en uzun görev	arayuz	terim	orta	Performans ölçümü ("long task"), "missione" değil: "attività più lunga"
+bu resmi nottan çıkar	arayuz	anlam	orta	"Resmi nottan çıkar" = resmi nottan sil; çeviri "resim notundan sil" diyor: "rimuovi questa immagine dalla nota"
+bu gün taralı	arayuz	anlam	orta	Taralı olan gün değil alan: "tratteggiato in questa data"
+geo ≥# [lon,lat] noktalı halka değil	arayuz	eksik	orta	Özne "geo" düşmüş: "geo non è un anello con ≥# punti [lon,lat]"
+kız	arayuz	terim	orta	Çocuk sayısı etiketi (js/app.js "Çocukları: N oğlan, N kız"): "ragazza" değil "figlie" / "femmine"
+oğlan	arayuz	terim	orta	Çocuk sayısı etiketi: "ragazzo" değil "figli maschi" / "maschi"
+km yakınındaki taşma örtüldü).	arayuz	dil	orta	Başına sayı gelir ("... N km yakınındaki"); "vicino ai km" bozuk: "km di sconfinamento attorno alla linea coperti)."
+— hepsi tutmalı	arayuz	anlam	orta	"Tutmalı" = uyuşmalı/eşleşmeli: "— devono corrispondere tutti"
+’ten itibaren (açık uç)	arayuz	dil	orta	Önünde tarih gelir; "a partire dal ’" artık kesme işareti ve ters sıra veriyor: "in poi (estremo aperto)"
+’ten itibaren — bu hat # sınırından	arayuz	dil	orta	Önünde tarih gelir: "in poi — questa linea dal confine di #"
+⏳ Atlasın zaman ufkunun (	arayuz	dil	orta	Devamı tarih aralığı + ") dışında" (js/app.js:123); "Dell'orizzonte" yarım kalıyor: "⏳ Fuori dall'orizzonte temporale dell'atlante (" (") dışında" çevirisiyle birlikte sına)
+🔎 Kronoloji ara (ör. venedik)	arayuz	anlam	orta	Kronoloji listesinde arama (kronoloji içinde değil): "🔎 Cerca cronologia (es. venezia)"
+için seyrek havuz,	arayuz	dil	orta	Sayıdan sonra gelen parça; "per, serbatoio rado," bozuk: "giorni: pool ridotto,"
+bagdat-memlukleri	devlet	cevrilmemis	orta	"Kölemen" Türkçe kalmış (= memlûk): "Mamelucchi di Baghdad (dinastia mamelucca Eyüplü)"
+’i süzgeçle gizli)	arayuz	dil	orta	Önünde sayı gelir; "’ nascosto" artık kesme işareti bırakıyor: "nascosti dal filtro)"
+# denetlenen=1400 hatali=15 dogrulanamadi=0

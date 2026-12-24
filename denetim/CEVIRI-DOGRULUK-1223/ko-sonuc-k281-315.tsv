@@ -1,0 +1,19 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ARKEOLOJI_GECIS:-2049-01-01:0#d	olay_d	ad	orta	"류량주" yanlış; Liangzhu için "량주" yazılmalı.
+OLAYLAR_ARKEOLOJI_GECIS:-9319-01-01:0#d,OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU:-11219-01-01:0#d,OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU:-12649-01-01:0#d	olay_d	terim	orta	Epipaleolitik "후기 구석기" (Üst Paleolitik) diye çevrilmiş; "종말기 구석기(에피팔레올리틱)" olmalı (-12649 kaydında ayrıca "후기 후기 구석기" yinelemesi var).
+OLAYLAR_ARKEOLOJI_ZINCIR:-0140-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-0147-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-0310-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-0709-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-1099-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-1219-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-1474-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-1731-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-1899-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-2023-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-2024-01-01:0#d,OLAYLAR_ARKEOLOJI_ZINCIR:-2299-01-01:0#d	olay_d	cevrilmemis	orta	Kaynak notlarındaki Türkçe parçalar çevrilmemiş (ör. "(Bagayasha sayfasi); dipnot:", "Livius.org yeni okuma ve dipnotları", "ceviri-tasiyicisi, sütun", "Kisim I/Orta Kronoloji=MC", "kronoloji Boese 1982", "Tablo 39 s."); Koreceye çevrilmeli.
+OLAYLAR_ARKEOLOJI_ZINCIR:-0403-01-01:0#d	olay_d	anlam	orta	"ayın sonunda" ifadesi "연말에" (yıl sonunda) olmuş; "그 달 말에" olmalı.
+OLAYLAR_AVMAC_B_1029:1803-02-25:0#d,OLAYLAR_AVMAC_B_1029:1805-12-26:0#d	olay_d	terim	orta	Brixen/Trient prens-piskoposlukları "대주교령" (başpiskoposluk) olmuş; "주교후령" olmalı.
+OLAYLAR_BK_ZINCIR_1024:1813-01-01:0#d	olay_d	anlam	yuksek	"Gülistan ile" Gülistan Antlaşması demek, KO yer adı sanmış; "굴리스탄 조약으로 칸국의 대부분이 러시아에 넘어갔다".
+OLAYLAR_EK10:1484-08-04:0#d	olay_d	ad	orta	Boğdan voyvodası III. Petru "표트르 3세" değil "페트루 3세"; Özü eyaleti "외지" değil "외쥐(오차코프) 주".
+OLAYLAR_EK10:1595-10-01:0#d	olay_d	anlam	orta	Ordunun ardından gelen akıncılar Mihai'nin baskınına uğradı (KO akıncıların orduyu takip ettiğini söylüyor); "군대의 뒤를 따르던 아큰즈들이 주르주에서 미하이의 기습을 받았다".
+OLAYLAR_EK13:1569-01-01:0#d	olay_d	cevrilmemis	yuksek	TDV alıntısı Türkçe kalmış; "1569년 오스만의 두 번째 개입까지 스페인의 보호 아래, 물라이 아흐메드 3세의 통치하에".
+OLAYLAR_EK13:1861-05-21:0#d	olay_d	cevrilmemis	yuksek	TDV alıntısı Türkçe kalmış ("1861년 5월 21일 영국과, 바레인을 대표한 셰이흐 무함마드의 동생 알리가 이 지역의 노예 무역과 해적 행위를 금지하는 협정에 서명했다"); ayrıca son cümlenin olumluluğu ters: "이 체제 밖에 남았다" olmalı.
+OLAYLAR_EK15:1659-01-01:0#d	olay_d	cevrilmemis	yuksek	TDV alıntısı ve "TDV İslâm Ansiklopedisi" Türkçe kalmış; alıntı "모로코를 통치한 이슬람 왕조(1511~1659)".
+OLAYLAR_EK16:1941-07-09:0#d	olay_d	cevrilmemis	orta	Kaynak notu Türkçe kalmış; "프스코프시 연표 ... (검색 요약에서 가져온 정보)".
+OLAYLAR_EK17:1534-06-01:0#d	olay_d	anlam	orta	"kuvvetle muhtemel" (büyük olasılıkla) "병력에 의해" (askerî güçle) sanılmış; "이때 편입되었을 가능성이 매우 높다".
+OLAYLAR_EK17:1800-04-02:0#d	olay_d	ad	orta	"Cezâyir-i Seb'a-i Müctemia Cumhuru" bozuk aktarılmış ("세브아 아다 연합 공화국"); "제자이리 세바이 뮈즈테미아 공화국(7개 섬 연합 공화국)".
+OLAYLAR_EK21:1811-04-01:0#d	olay_d	cevrilmemis	yuksek	Uzun TDV alıntısı tümüyle Türkçe kalmış (Ekim 1810'da Niğbolu'yu Kutuzov kuvvetleri aldı; Ruslar Nisan 1811'de ayrılmadan kalenin büyük kısmını havaya uçurup şehre ağır zarar verdi); Koreceye çevrilmeli.
+OLAYLAR_EK4:1832-09-13:0#d	olay_d	terim	orta	Gülek Boğazı dağ geçididir, "귈렉 해협" (deniz boğazı) yanlış; "귈레크 협곡".
+OLAYLAR_EK5:1716-10-13:0#d	olay_d	ad	orta	"Varadin bozgunu" (Petrovaradin) "바라드 패전" (Varad = Oradea) olmuş; "페트로바라딘 패전" olmalı.
+# denetlenen=1400 hatali=31 dogrulanamadi=0

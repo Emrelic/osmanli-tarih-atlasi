@@ -1,0 +1,22 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+MÖ # Aralık #	arayuz	yil_sayi	yuksek	# de dezembro de # a.C.  (kaynakta ilk sayı gün, ikinci sayı yıl; mevcut çeviri günü MÖ yılı yapıyor)
+MÖ # Ağustos #	arayuz	yil_sayi	yuksek	# de agosto de # a.C.
+MÖ # Ekim #	arayuz	yil_sayi	yuksek	# de outubro de # a.C.
+MÖ # Eylül #	arayuz	yil_sayi	yuksek	# de setembro de # a.C.
+MÖ # Haziran #	arayuz	yil_sayi	yuksek	# de junho de # a.C.
+MÖ # Kasım #	arayuz	yil_sayi	yuksek	# de novembro de # a.C.
+MÖ # Mart #	arayuz	yil_sayi	yuksek	# de março de # a.C.
+MÖ # Mayıs #	arayuz	yil_sayi	yuksek	# de maio de # a.C.
+MÖ # Nisan #	arayuz	yil_sayi	yuksek	# de abril de # a.C.
+MÖ # Ocak #	arayuz	yil_sayi	yuksek	# de janeiro de # a.C.
+MÖ # Temmuz #	arayuz	yil_sayi	yuksek	# de julho de # a.C.
+MÖ # Şubat #	arayuz	yil_sayi	yuksek	# de fevereiro de # a.C.
+menzil durağı —	arayuz	cevrilmemis	orta	paragem de alcance —
+menzil hattı	arayuz	cevrilmemis	orta	linha de alcance
+📍 ② Yerleşim	arayuz	terim	orta	📍 ② Povoamentos
+# sefer mevsimi — gün komşudan: kronoloji_safevi.js #-#-# 'Sufiyan Muharebesi' (kendi kaynağı: Cambridge History of Iran, c. #)	arayuz	anlam	orta	temporada de campanha de # — dia tomado do registo vizinho: kronoloji_safevi.js #-#-# «Batalha de Sufiyan» (fonte própria: Cambridge History of Iran, vol. #)
+# (#) yazı, Semendire'nin düşüşünden sonra — gün kaynakta yok; t ALT SINIR	arayuz	ad	dusuk	verão de # (#), após a queda de Smederevo — dia ausente na fonte; t LIMITE INFERIOR
+afrigoglu-harezm	devlet	terim	orta	Afríguidas (Xás da Corásmia, Kath)
+afrasiyabiler	devlet	cevrilmemis	dusuk	Afrasiyabidas (filhos de Afrasiyab, Baçorá)
+ahlatsahlar	devlet	dil	dusuk	Ahlatxás (Sökmenidas, Xá-Arménios)
+# denetlenen=1000 hatali=20 dogrulanamadi=0

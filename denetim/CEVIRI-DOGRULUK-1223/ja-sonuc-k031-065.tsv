@@ -1,0 +1,17 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+Yerleşim	arayuz	anlam	orta	Kamera ayarı etiketi (olay yeri ortada mı, kenardan mı); "居住地" yanlış → 配置
+📍 ② Yerleşim	arayuz	anlam	orta	Kamera yerleşimi grup başlığı, yerleşim yeri değil: 📍 ② 配置
+keşif	arayuz	terim	orta	"偵察" (askerî keşif) yanlış; kategori/tepki olarak buluş-keşif kastediliyor → 発見
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	anlam	orta	"tarama" haritadaki taralı gösterim, "走査" (scan) yanlış: 🗺 反乱の斜線表示（ワラキア · モルダヴィア · トランシルヴァニア）
+⚠️ Siyasî katman kapalı — tarama şu an görünmüyor.	arayuz	anlam	orta	"スキャン" yanlış → ⚠️ 政治レイヤーがオフのため、斜線は現在表示されない。
+eski takvim # Eylül → Gregoryen # Eylül #	arayuz	dil	orta	Japonca tarih sırası bozuk (öteki "eski takvim" kayıtlarıyla da tutarsız): 旧暦9月#1日 → グレゴリオ暦#3年9月#2日
+MÖ # (Neriglissar'ın ölümü sonrası, Labaşi-Marduk'u deviren darbe)	arayuz	cevrilmemis	orta	Adlar Latin/Türkçe yazımıyla kalmış: ネリグリッサル, ラバシ・マルドゥク
+MÖ # (yaklaşık; Untaş-Napiriša c. #-#)	arayuz	cevrilmemis	orta	Untaş-Napiriša → ウンタシュ・ナピリシャ
+MÖ # (yaklaşık; İşbi-Erra yıl #)	arayuz	cevrilmemis	orta	İşbi-Erra → イシュビ・エッラ
+MÖ # (yaklaşık; Şu-Sin'in #. yılı)	arayuz	cevrilmemis	orta	Şu-Sin → シュ・シン
+MÖ # (yaklaşık; Şutruk-Nahhunte c. #-#)	arayuz	cevrilmemis	orta	Şutruk-Nahhunte → シュトルク・ナフンテ
+MÖ # civarı (Şaruhen sonrası)	arayuz	cevrilmemis	orta	Şaruhen → シャルヘン
+MÖ # (yaklaşık; Karmir-blur, Çavuştepe, Bastam)	arayuz	cevrilmemis	orta	Yer adları Latin/Türkçe kalmış: カルミル・ブルル, チャヴシュテペ, バスタム
+Ramazan # (Eylül #) — orduların Revan önüne varışı; gün kaynakta yok	arayuz	cevrilmemis	orta	Revan → エレバン（レヴァン）
+Rötuş notu — ne neye bağlansın? (ör. "İbrail'i Eflak'a bağla")	arayuz	cevrilmemis	orta	İbrail → ブライラ
+# denetlenen=1400 hatali=15 dogrulanamadi=0

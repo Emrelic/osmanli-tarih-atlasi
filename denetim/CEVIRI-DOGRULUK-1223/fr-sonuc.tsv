@@ -1,0 +1,6 @@
+dil	paket	n	parti	id	tur	siddet	hata_turu	aciklama	guven
+fr	fr_arayuz_02	151	20	) dışında — okunur, harita bu tarihe gidemez.	arayuz	orta	atlanan	"tr'de ""dışında"" (aralığın dışında) var; ceviride karsiligi yok, anlam eksik kaliyor"	orta
+fr	fr_devlet_02	5	80	cobanogullari	devlet	orta	terim	"Cobanogullari (Kastamonu beyligi) ""les Chobanides"" diye cevrilmis; bu Cobaniler (Ilhanli sonrasi Chobanides) ile ayni, ayri iki devlet karisiyor"	orta
+fr	fr_olay_b_02	360	147	OLAYLAR_ANTIK_YAKIN_DOGU:-0187-01-01:0#b	olay_b	orta	terim	"tr: Selevkos Toros'un batisindan cekildi; fr: ""se retirent a l'ouest du Taurus"" (batiya cekildi anlami, yon kaymasi)"	orta
+fr	fr_olay_d_08	80	304	OLAYLAR_EK14:1568-01-01:0#d	olay_d	orta	eklenen	"Ceviriye tr'de olmayan ""(son achevement figure deja dans la chronologie)"" parantezi eklenmis; kaynakta yok."	orta
+fr	fr_olay_d_20	121	377	OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	orta	diger	"tr ""amcasi kizi Constance"" (kuzen); ceviri ""tante paternelle"" (hala). Akrabalik bagi kaynaktan farkli (tr'nin kendisi hatali olabilir)."	orta

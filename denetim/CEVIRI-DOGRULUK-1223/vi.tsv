@@ -1,0 +1,115 @@
+# dil=vi kayit=15539 (arayuz 2324, devlet 2321, olay_b 5447, olay_d 5447) bayat_atlanan=0 yetim=131 bayrakli_kayit=112 oran=0.72% yuksek=39 orta=20 dusuk=54 sure=10.6s | cevrilmemis=76 yabanci_betik=11 tekrar_kelime=11 sayi_kaybi=8 yil_eklenmis=3 turkce_kalinti=2 yil_degisimi=2
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+#, # Ajaw # Pax (December #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Pax (December #, #)	#, # Ajaw # Pax (December #, #)
+#, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+OLAYLAR_GEZGINLER:1586-01-01:0#b	olay_b	cevrilmemis	yuksek	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)
+OLAYLAR_GEZGINLER:1774-10-28:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Tashilhunpo (Bogle, 1774)	Phari – Gyantse – Tashilhunpo (Bogle, 1774)
+OLAYLAR_GEZGINLER:1795-12-03:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo
+OLAYLAR_GEZGINLER:1805-05-04:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)
+OLAYLAR_GEZGINLER:1811-11-05:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Lhasa (Manning, 1811)	Phari – Gyantse – Lhasa (Manning, 1811)
+OLAYLAR_GEZGINLER:1818-05-28:0#b	olay_b	cevrilmemis	yuksek	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)
+OLAYLAR_GEZGINLER:1824-02-23:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1824: Kano – Sokoto (Sackatoo)	Clapperton 1824: Kano – Sokoto (Sackatoo)
+OLAYLAR_GEZGINLER:1826-03-18:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)
+OLAYLAR_GEZGINLER:1826-05-02:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Wawa – Zaria – Kano	Clapperton 1826: Wawa – Zaria – Kano
+OLAYLAR_GEZGINLER:1827-04-30:0#b	olay_b	cevrilmemis	yuksek	Segenhoe (Scone) – Darling Downs (Cunningham 1827)	Segenhoe (Scone) – Darling Downs (Cunningham 1827)
+OLAYLAR_GEZGINLER:1841-02-25:0#b	olay_b	cevrilmemis	yuksek	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban
+OLAYLAR_GEZGINLER:1846-01-01:0#b	olay_b	cevrilmemis	yuksek	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)
+OLAYLAR_GEZGINLER:1851-03-09:0#b	olay_b	cevrilmemis	yuksek	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa
+OLAYLAR_GEZGINLER:1853-05-08:0#b	olay_b	cevrilmemis	yuksek	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)
+OLAYLAR_GEZGINLER:1853-06-24:0#b	olay_b	cevrilmemis	yuksek	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu
+OLAYLAR_GEZGINLER:1860-10-20:0#b	olay_b	cevrilmemis	yuksek	Bangkok – Ayutthaya – Pak Phriao – Kaeng Khoi – Korat (Mouhot)	Bangkok – Ayutthaya – Pak Phriao – Kaeng Khoi – Korat (Mouhot)
+OLAYLAR_GEZGINLER:1871-05-15:0#b	olay_b	cevrilmemis	yuksek	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)
+OLAYLAR_GEZGINLER:1872-02-14:0#b	olay_b	cevrilmemis	yuksek	Pretoria – Wakkerstroom (Marthinus Wesselstroom) – Utrecht – Greytown – Pietermaritzburg (	Pretoria – Wakkerstroom (Marthinus Wesselstroom) – Utrecht – Greytown – Pietermaritzburg (
+OLAYLAR_GEZGINLER:1881-11-07:0#b	olay_b	cevrilmemis	yuksek	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)
+OLAYLAR_GEZGINLER:1882-05-14:0#b	olay_b	cevrilmemis	yuksek	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)
+OLAYLAR_LAB19_2S_P1:0613-05-07:0#b	olay_b	cevrilmemis	yuksek	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
+lamuri	devlet	cevrilmemis	yuksek	Lamuri (Ilamuridesam / Lan-wu-li)	Lamuri (Ilamuridesam / Lan-wu-li)
+triyu-viet-vuong	devlet	cevrilmemis	yuksek	Triệu Việt Vương (Triệu Quang Phục)	Triệu Việt Vương (Triệu Quang Phục)
+OLAYLAR_AVMAC_C_1029:1955-05-15:0#d	olay_d	tekrar_kelime	yuksek	ABD, SSCB, Britanya, Fransa ve Avusturya 15 Mayıs 1955'te Belvedere Sarayı'nda Devlet Antl	ngày tháng năm x4 | Hoa Kỳ, Liên Xô, Anh, Pháp và Áo ký Hiệp ước Quốc gia ngày 15 tháng 5 
+OLAYLAR_CUKUROVA_0907:1921-12-25:0#d	olay_d	tekrar_kelime	yuksek	Ankara Antlaşması'nın ardından Fransız kuvvetleri Antep'i boşalttı. Şehir 17 Aralık 1918'd	ngày tháng năm x4 | Sau Hiệp ước Ankara, quân Pháp rút khỏi Antep. Thành phố bị quân Anh c
+OLAYLAR_EK11:1581-04-16:0#d	olay_d	tekrar_kelime	yuksek	Kardinal Kral Henrique'nin vârissiz ölümüyle açılan veraset kavgası Alcântara Muharebesi'n	bồ đào nha x5 | Cuộc tranh chấp kế vị nổ ra khi Hồng y – Quốc vương Henrique qua đời không
+OLAYLAR_EK13:1521-01-01:0#d	olay_d	tekrar_kelime	yuksek	Cebrî hükümdarı Mukrin b. Zâmil'in Hürmüz'e vergi ödemeyi reddetmesi üzerine Portekiz dona	bồ đào nha x4 | Khi nhà cai trị Jabrid là Muqrin b. Zamil từ chối nộp cống cho Hormuz, hạm
+OLAYLAR_FRANSA_KONTROL_1027:1791-09-14:0#d	olay_d	tekrar_kelime	yuksek	Avignon'da papalık vicelegatının kovulmasından (12 Haziran 1790) sonra Kurucu Meclis birle	ngày tháng năm x4 | Sau khi phó đặc sứ giáo hoàng bị trục xuất khỏi Avignon (ngày 12 tháng
+OLAYLAR_FRANSA_KONTROL_1027:1918-11-17:0#d	olay_d	tekrar_kelime	yuksek	Mütareke'den (11 Kasım 1918) altı gün sonra Fransız birlikleri Mulhouse'a girdi. Versay md	ngày tháng năm x4 | Sáu ngày sau hiệp định đình chiến (ngày 11 tháng 11 năm 1918), quân Ph
+OLAYLAR_OK109:1918-10-28:0#d	olay_d	tekrar_kelime	yuksek	Avusturya-Macaristan'ın savaşta gücünü yitirmesi ve ülke içindeki grev, gösteri ve ayaklan	ngày tháng năm x4 | Khi Áo-Hung mất sức trong chiến tranh và trước các cuộc bãi công, biểu
+OLAYLAR_OK109:1919-06-28:0#d	olay_d	tekrar_kelime	yuksek	Paris Barış Konferansı 18 Ocak 1919'da toplandı ve 28 Haziran'da Almanya ile Versailles An	ngày tháng năm x6 | Hội nghị Hòa bình Paris họp ngày 18 tháng 1 năm 1919 và Hiệp ước Versa
+OLAYLAR_P0049:1920-02-11:0#d	olay_d	tekrar_kelime	yuksek	İngilizlerin 22 Şubat 1919'da işgal ettiği Maraş, iki devlet arasındaki anlaşmayla 29 Ekim	ngày tháng năm x4 | Maraş, bị người Anh chiếm đóng ngày 22 tháng 2 năm 1919, đã được giao 
+OLAYLAR_P0049:1921-02-09:0#d	olay_d	tekrar_kelime	yuksek	İngilizlerin 17 Aralık 1918'de girdiği Antep, 5 Kasım 1919'da Fransızlara bırakılmıştı; An	ngày tháng năm x6 | Antep, nơi quân Anh tiến vào ngày 17 tháng 12 năm 1918, đã được giao c
+OLAYLAR_P0050:1922-03-15:0#d	olay_d	tekrar_kelime	yuksek	İngiltere 18 Aralık 1914'te Osmanlı Devleti'nin Mısır üzerindeki hükümranlık haklarını tek	ngày tháng năm x4 | Ngày 18 tháng 12 năm 1914, Anh đã đơn phương bãi bỏ quyền chủ quyền củ
+OLAYLAR_EK14:1650-01-01:0#d	olay_d	sayi_kaybi	orta	İltizam usulü (vergi tahsilinin bir bedel karşılığında özel şahıslara ihalesi) 15. yüzyılı	eksik: 15,16 | Phương thức iltizam (giao việc thu thuế cho tư nhân thầu với một khoản tiền
+OLAYLAR_EK14:1794-06-01:0#d	olay_d	sayi_kaybi	orta	TDV'nin Esnaf maddesine göre, kuruluşundan itibaren ahî teşkilatıyla iç içe geçen Osmanlı 	eksik: 18,19 | Theo mục từ Thợ thủ công (Esnaf) của TDV, trong trật tự phường hội Ottoman 
+OLAYLAR_2S1019:1417-02-18:0#b	olay_b	turkce_kalinti	orta	Çelebi Mehmed'in Candaroğulları seferi: Çankırı Osmanlı himayesindeki Kasım Bey'e verildi	Chiến dịch Candaroğlu của Çelebi Mehmed: Çankırı được giao cho Kasım Bey dưới sự bảo hộ Ot
+OLAYLAR_EK17:1369-01-01:0#b	olay_b	turkce_kalinti	orta	Istıranca kaleleri: Pınarhisar, Kırkkilise (Kırklareli) ve Vize'nin fethi	Các pháo đài vùng Istranca: chinh phục Pınarhisar, Kırkkilise (Kırklareli) và Vize
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # tháng 1 năm # (lịch Julius; 居攝三年/初始元年 tháng #. 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # tháng 7 năm # (nội dung theo TDV; ESBE «Брянская флотилия» ghi # tháng 7 lịch
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | Tháng 9 năm # (TDV; ESBE «Хотин» ghi #)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Ba ngày sau khi Tongguan thất thủ (甲午), Xuanzong ban chiếu 'trẫm đích thân xuất ch
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Zanpu Tây Tạng qua đời vào năm Huichang thứ 2 (842); vào tháng 12, các sứ thần Tây
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | Vào ngày 戊寅 của tháng 10, Yue Fei và Zhang Xian bị bỏ vào Ngục Dali và thẩm vấn; v
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Vương quốc Đại Trường Hòa (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Đại Thiên Hưng (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Đại Nghĩa Ninh (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Chính quyền Vũ Bình ở Hồ Nam (武平軍; Vương Quỳ – Chu Hành Phùng)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Chính quyền Uy Vũ quân (威武軍; Lý Nhân Đạt, Phúc Châu)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | Hattusili I (khoảng 1650-1620) vượt Taurus và tiến hành chiến dịch vào bắc S
+OLAYLAR_EK5:1918-04-25:0#d	olay_d	yil_degisimi	orta	Brest-Litovsk'ta 1878 Berlin Antlaşması'yla kaybedilen üç sancağın — Kars, Ardahan ve Batu	fazla: 1877 | Tại Brest-Litovsk, hai bên quyết định trả lại ba sanjak mất theo Hiệp ước Be
+OLAYLAR_EK5:1877-07-19:0#d	olay_d	yil_eklenmis	orta	93 Harbi'nde Tuna'yı geçen Rus ordusunun İstanbul yolunu kesmek üzere Vidin'den Plevne'ye 	fazla: 1877 | Trong Chiến tranh Nga – Ottoman 1877–78, Osman Pasha hành quân từ Vidin đến 
+OLAYLAR_EK5:1878-01-31:0#b	olay_b	yil_eklenmis	orta	Edirne Mütarekesi: 93 Harbi'nde silahların susması	fazla: 1877 | Hiệp định đình chiến Edirne: tiếng súng im trong Chiến tranh Nga – Ottoman 1
+OLAYLAR_EK5:1878-03-03:0#d	olay_d	yil_eklenmis	orta	93 Harbi'ni bitiren Ayastefanos Antlaşması, Ege'ye kadar uzanan ve Makedonya'yı içine alan	fazla: 1877 | Hiệp ước San Stefano chấm dứt Chiến tranh Nga – Ottoman 1877–78 đã lập ra mộ
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+Söğüt	arayuz	cevrilmemis	dusuk	Söğüt	Söğüt
+akragas	devlet	cevrilmemis	dusuk	Akragas (Agrigentum)	Akragas (Agrigentum)
+arua	devlet	cevrilmemis	dusuk	Aruã (Marajó)	Aruã (Marajó)
+barbados	devlet	cevrilmemis	dusuk	Barbados	Barbados
+belize	devlet	cevrilmemis	dusuk	Belize	Belize
+cacaxtla	devlet	cevrilmemis	dusuk	Cacaxtla-Xochitécatl (Olmeca-Xicalanca)	Cacaxtla-Xochitécatl (Olmeca-Xicalanca)
+charrua	devlet	cevrilmemis	dusuk	Charrúa (Minuan · Guenoa)	Charrúa (Minuan · Guenoa)
+dilmun	devlet	cevrilmemis	dusuk	Dilmun	Dilmun
+etowah	devlet	cevrilmemis	dusuk	Etowah	Etowah
+grenada	devlet	cevrilmemis	dusuk	Grenada	Grenada
+himera	devlet	cevrilmemis	dusuk	Himera	Himera
+janggala	devlet	cevrilmemis	dusuk	Janggala	Janggala
+kedah-kadaram	devlet	cevrilmemis	dusuk	Kedah (Kataha / Kadaram)	Kedah (Kataha / Kadaram)
+kutai-martapura	devlet	cevrilmemis	dusuk	Kutai Martapura (Mulavarman)	Kutai Martapura (Mulavarman)
+kyme-cumae	devlet	cevrilmemis	dusuk	Kyme (Cumae)	Kyme (Cumae)
+langkasuka	devlet	cevrilmemis	dusuk	Langkasuka	Langkasuka
+lavo	devlet	cevrilmemis	dusuk	Lavo (Lopburi)	Lavo (Lopburi)
+leontinoi	devlet	cevrilmemis	dusuk	Leontinoi	Leontinoi
+morityus	devlet	cevrilmemis	dusuk	Mauritius	Mauritius
+moundville	devlet	cevrilmemis	dusuk	Moundville	Moundville
+mutapa	devlet	cevrilmemis	dusuk	Mwene Mutapa (Monomotapa)	Mwene Mutapa (Monomotapa)
+natchez	devlet	cevrilmemis	dusuk	Natchez (Grand Village)	Natchez (Grand Village)
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+olay k-	arayuz	cevrilmemis	dusuk	olay k-	olay k-
+olay var">	arayuz	cevrilmemis	dusuk	olay var">	olay var">
+pakistan	devlet	cevrilmemis	dusuk	Pakistan	Pakistan
+phayao	devlet	cevrilmemis	dusuk	Phayao	Phayao
+saint-lucia	devlet	cevrilmemis	dusuk	Saint Lucia	Saint Lucia
+siyera-leon	devlet	cevrilmemis	dusuk	Sierra Leone	Sierra Leone
+spiro	devlet	cevrilmemis	dusuk	Spiro	Spiro
+sri-ksetra	devlet	cevrilmemis	dusuk	Sri Ksetra (Thayekhittaya)	Sri Ksetra (Thayekhittaya)
+sybaris	devlet	cevrilmemis	dusuk	Sybaris	Sybaris
+tambralinga	devlet	cevrilmemis	dusuk	Tambralinga	Tambralinga
+taras	devlet	cevrilmemis	dusuk	Taras (Tarentum)	Taras (Tarentum)
+tarumanagara	devlet	cevrilmemis	dusuk	Tarumanagara	Tarumanagara
+tondo	devlet	cevrilmemis	dusuk	Tondo	Tondo
+tuvalu	devlet	cevrilmemis	dusuk	Tuvalu	Tuvalu
+xochicalco	devlet	cevrilmemis	dusuk	Xochicalco	Xochicalco
+zankle-messana	devlet	cevrilmemis	dusuk	Zankle (Messana)	Zankle (Messana)
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+ℹ️ Atlas	arayuz	cevrilmemis	dusuk	ℹ️ Atlas	ℹ️ Atlas
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_AMERIKA0920:1774-01-01:0#d	olay_d	sayi_kaybi	dusuk	José de Escandón'un 1740'lardan itibaren yürüttüğü Nuevo Santander iskân programı, Rio Gra	eksik: 19 | Chương trình định cư Nuevo Santander do José de Escandón tiến hành từ thập niê
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | Miller viết rằng bá quốc Salona thất thủ vào tháng 2 năm 1394 trong chiến dịch
+OLAYLAR_EK14:1425-01-01:0#d	olay_d	sayi_kaybi	dusuk	Uzun yıllar Bursa kadılığı yapan âlim Molla Fenârî'nin 1425'te Bursa müftülüğüne tayini, T	eksik: 16 | Việc bổ nhiệm học giả Molla Fenârî, người giữ chức kadı Bursa nhiều năm, làm m
+OLAYLAR_EK14:1548-06-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılda Avrupalıların ticarî ağırlık merkezi Şam'dan Halep'e kaydı. Bu değişimin somu	eksik: 16 | Trong thế kỷ XVI, trọng tâm buôn bán của người châu Âu chuyển từ Damascus sang
+OLAYLAR_EK5:1878-03-03:0#d	olay_d	sayi_kaybi	dusuk	93 Harbi'ni bitiren Ayastefanos Antlaşması, Ege'ye kadar uzanan ve Makedonya'yı içine alan	eksik: 93 | Hiệp ước San Stefano chấm dứt Chiến tranh Nga – Ottoman 1877–78 đã lập ra một 
+OLAYLAR_P0043KIRIM:1526-01-01:0#d	olay_d	sayi_kaybi	dusuk	Kırım Hanlığı'nın 15. yüzyıl ortasından beri elinde tuttuğu Kızıkermen kalesi ve Dinyeper'	eksik: 15 | Pháo đài Kızıkermen và hữu ngạn sông Dnieper, nằm trong tay Hãn quốc Crimea từ

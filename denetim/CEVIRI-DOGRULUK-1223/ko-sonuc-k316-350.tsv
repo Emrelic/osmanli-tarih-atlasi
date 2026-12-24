@@ -1,0 +1,10 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_EK6:1806-01-01:0#d	olay_d	terim	orta	"surre" karşılığı "수레(성지 하사금)" yanlış (수레 = araba); "수르라(surre, 성지 하사금)" olmalı.
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	anlam	orta	tr "torununun torunu II. George Tupou" (고손자), ko "증손자". Tarihen II. George Tupou I. George'un torununun oğludur (증손자): Türkçe kaynak hatalı olabilir, önce tr doğrulanmalı.
+OLAYLAR_EK:1461-06-01:0#d	olay_d	ad	orta	"Candaroğlu" Ç sesiyle "찬다르오울루/찬다르오오울루" yazılmış; "잔다르오울루(잔다르 가문)" olmalı.
+OLAYLAR_KAMERIKA:1851-09-17:0#d	olay_d	dil	orta	"경계는 곧 넘어섰다" bozuk cümle; "경계는 곧 침범되었다" olmalı.
+OLAYLAR_OK109:1919-09-10:0#d	olay_d	ad	orta	"Yazlofça" (Jazłowiec/Yazlovets) "야블룬코프" (Jablunkov) diye çevrilmiş; "야즐로비에츠" (atlasta başka yerde "야즐로프체") olmalı.
+OLAYLAR_OK109:1920-06-04:0#d	olay_d	ad	orta	Listedeki "Baç" (kasaba, Bač) bölge adı "바치카" diye çevrilmiş; "바치(Bač)" olmalı.
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1225-01-13:0#d	olay_d	terim	orta	"çarkçı" (çarh = kundaklı yay) "투석병" (sapancı/taş atıcı) diye çevrilmiş; "쇠뇌병" olmalı.
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1277-06-04:0#d	olay_d	anlam	yuksek	"Pervâne'nin de ihanetini anlayarak hayatına son verdiler" "목숨을 끊었으며" (intihar etti) diye çevrilmiş; "페르바네의 배신도 알아채고 그를 처형했으며" olmalı.
+# denetlenen=1400 hatali=8 dogrulanamadi=0

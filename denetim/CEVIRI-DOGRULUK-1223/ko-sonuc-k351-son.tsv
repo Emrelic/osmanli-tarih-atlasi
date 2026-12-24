@@ -1,0 +1,23 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1205-01-01:0#d	olay_d	anlam	yuksek	Uydurulmuş olumsuzlama ("제4차 십자군 20년 뒤가 아니라 ...") silinmeli: "제4차 십자군 20년 뒤 십자군이 테살로니키를 점령하여..." (not: TR'deki "yirmi yıl sonra" ifadesi de tarihçe kuşkulu, kaynak kontrol edilmeli).
+OLAYLAR_ORTACAG_ORTADOGU:0683-08-27:0#d	olay_d	anlam	yuksek	"Müslim" komutan adıdır (Müslim b. Ukbe), "무슬림은" Müslümanlar diye okunuyor: "지휘관 무슬림 이븐 우크바는 메디나 북동쪽 하라에 진영을 쳤다".
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1281-07-03:0#d	olay_d	anlam	orta	İttifakın tarafları "Venedik ve Bizans'a karşı" diye okunuyor: "필리프(보두앵 2세의 아들), 베네치아 공화국과 함께 비잔티움에 맞서는 동맹 조약".
+OLAYLAR_ORTACAG_CIN:0763-11-18:0#d	olay_d	ad	orta	"광무왕 성홍" yanlış ad okuması (Li Chenghong 李承宏): "광무왕 이승굉(李承宏)".
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1010-08-15:0#d,OLAYLAR_ORTACAG_IBERYA_MAGRIB:1021-01-01:0#d,OLAYLAR_ORTACAG_IBERYA_MAGRIB:1065-11-10:0#d	olay_d	ad	orta	Âmirî (Amirid) hanedanı "아미르"(emir) diye okunuyor: "아미리 왕조 / 아미리 타이파".
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0931-01-24:0#d	olay_d	terim	orta	"Kisrâ" Sezar değildir: "옛 이란 카이사르들" yerine "옛 이란의 호스로(키스라) 왕들".
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1001-01-01:0#d	olay_d	anlam	orta	"Fas" ülkedir, "페스" (Fez şehri) değil: "시질마사를 제외한 모로코".
+OLAYLAR_ORTACAG_IRAN_TURAN:1048-01-01:0#d,OLAYLAR_ORTACAG_IRAN_TURAN:1059-07-23:0#d	olay_d	anlam	orta	"Anne bir kardeş" tersine çevrilmiş ("이복형제" = anne ayrı): "동복(이부)형제".
+OLAYLAR_ORTACAG_IRAN_TURAN:1257-05-01:0#d	olay_d	dil	orta	Özne-nesne bozuk (Kaykavus birini tahta oturtmuş gibi): "카이카부스 2세는 코냐에서 다시 왕위에 올랐다".
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1032-01-01:0#d	olay_d	ad	orta	Doj adı Flabanico: "도메니코 플라비아노" yerine "도메니코 플라바니코".
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	anlam	orta	TR "amcası kızı" iken "고모의 딸" denmiş. Tarihte Constance II. William'ın halasıdır: "고모 콘스탄차" (TR kaynak metin de yanlış, düzeltilmeli).
+OLAYLAR_ORTACAG_ORTADOGU:0946-07-04:0#d	olay_d	anlam	orta	Ünûcûr'un başa geçtiği anlamı zayıflamış: "아들 우누주르가 카푸르의 후견 아래 뒤를 이었다".
+OLAYLAR_ORTACAG_ORTADOGU:1076-08-05:0#d,OLAYLAR_T5_1000A:1163-01-01:0#d	olay_d	ad	orta	"Benî" "벤이" diye yazılmış: "바누 무라", "바누 문타피크"; 1076 kaydında ayrıca "알우윤" yerine "알우유니".
+OLAYLAR_P0057:1921-04-07:0#d,OLAYLAR_SENKRON_0930:1471-01-01:0#d	olay_d	cevrilmemis	orta	Tırnak içindeki TDV alıntısı Türkçe bırakılmış (madde adı da): alıntı Korece'ye çevrilmeli.
+OLAYLAR_P0057B:1648-01-01:0#d	olay_d	terim	orta	"Mahalle" "마을" (köy) olmuş, sur içinde 18 köy diye okunuyor: "열여덟 개의 동네(마할레)".
+OLAYLAR_T5_1000A:1008-01-01:0#d,OLAYLAR_T5_1000A:1100-01-01:0#d,OLAYLAR_T5_1000A:1116-01-01:0#d,OLAYLAR_T5_1000A:1134-01-01:0#d,OLAYLAR_T5_1000A:1142-01-01:0#d,OLAYLAR_T5_1000A:1160-01-01:0#d,OLAYLAR_T5_1000A:1204-04-13:0#d,OLAYLAR_T5_1000A:1211-01-01:0#d	olay_d	dil	orta	Şablon artığı "을(를)" metinde kalmış: ada uygun tek ek yazılmalı (바툼을, 니크사르를, 니으데를, 카이세리를, 케마흐를, 바쿠를, 퀴타히아를, 카스타모누를).
+OLAYLAR_T5_1000A:1095-01-01:0#d,OLAYLAR_T5_1000A:1183-04-29:0#d,OLAYLAR_P0068:1427-01-01:0#d	olay_d	ad	orta	İnal/Yinal adı "이날" yazılınca "bu gün" diye okunuyor (ör. "이날 왕조는 끝났다"): "이날르(İnal) 왕조", "이날(Yinal) 공"; 1427'de "날짜는 이날 공의 재위 시작 연도".
+OLAYLAR_P0917KOSU13:1770-09-01:0#d	olay_d	terim	orta	"Gedik bataryaları" "쪼갠 포대" olmuş (anlamsız): "성벽 돌파용 포대".
+OLAYLAR_P0917KOSU13:1788-09-01:0#d	olay_d	anlam	orta	"Rus barışının bitimine kadar" (barış yapılıncaya kadar) "평화가 끝날 때까지" diye ters anlaşılıyor: "러시아와의 강화가 체결될 때까지".
+OLAYLAR_P0917TARAF:1906-10-01:0#d	olay_d	terim	orta	"Hidiv komiserleri" unvanı "총독" olmuş: "헤디브(이집트 부왕)의 위원".
+OLAYLAR_T5_1000B:1204-08-12:0#d	olay_d	yil_sayi	orta	"100.000" Korece'de 100 virgül sıfır diye okunur: "은 100,000" (10만).
+# denetlenen=1514 hatali=35 dogrulanamadi=0

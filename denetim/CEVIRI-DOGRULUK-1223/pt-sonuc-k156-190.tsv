@@ -1,0 +1,31 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_GEZGINLER:1615-07-04:0#b	olay_b	terim	dusuk	"país dos Huronianos" yerine "país dos Hurões" (Huroniano jeolojik devirdir)
+OLAYLAR_H7_ASAMA:1529-05-10:0#b	olay_b	ad	dusuk	Partida de Solimão, o Magnífico (Kanunî), para a campanha de Viena — a guerra com os Habsburgos recomeçou
+OLAYLAR_H7_ASAMA:1566-05-01:0#b	olay_b	ad	dusuk	A última campanha de Solimão, o Magnífico — partida de Istambul com Szigetvár e Eger como objetivos
+OLAYLAR_KURULUS_GERI_1021:0670-01-01:0#b	olay_b	ad	dusuk	Cairuão foi fundada (Uqba ibn Nafi, omíada)
+OLAYLAR_KURULUS_GERI_1021:0745-01-01:0#b	olay_b	ad	dusuk	Abd al-Rahman ibn Habib revoltou-se: Cairuão saiu da administração omíada
+OLAYLAR_KURULUS_GERI_1021:0761-01-01:0#b	olay_b	ad	dusuk	Muhammad ibn al-Ashath, nomeado pelos Abássidas, tomou Cairuão
+OLAYLAR_KURULUS_GERI_1021:0762-01-01:0#b	olay_b	ad	dusuk	"Medînetüsselâm" yerine "Madinat al-Salam"
+OLAYLAR_KURULUS_GERI_1021:0800-01-01:0#b	olay_b	ad	dusuk	Ibrahim ibn al-Aghlab tornou-se governador: os Aglábidas em Cairuão
+OLAYLAR_KURULUS_GERI_1021:0945-12-19:0#b	olay_b	ad	dusuk	"Ahmed (Muizzüddevle)" yerine "Ahmad (Mu'izz al-Dawla)"
+OLAYLAR_LAB19_2S_P6:1643-01-01:0#b	olay_b	terim	dusuk	"Os iaribidas" yerine "Os Yarubidas (Ya'rubis)"
+OLAYLAR_LAB19_2S_P6:1650-01-01:0#b	olay_b	terim	dusuk	"Os iaribidas" yerine "Os Yarubidas (Ya'rubis)"
+OLAYLAR_ONCE1000_1019:0990-03-31:0#b	olay_b	ad	dusuk	"Ebü'z-Zevvâd" yerine "Abu al-Dhawwad"
+OLAYLAR_ONCE1281_GERIYE:1238-05-12:0#b	olay_b	ad	dusuk	Muhammad ibn Yusuf ibn al-Ahmar fundou o Estado Nasrida em Granada
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1054-11-05:0#b	olay_b	ad	dusuk	O ukaylida Quraysh mandou ler a khutba em nome de Tughril Bey
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1064-01-01:0#b	olay_b	cevrilmemis	dusuk	"ao Şeddâdî Ebû Şücâ‘ Menûçihr" yerine "ao xadádida Abu Shuja Manuchihr"
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1085-06-20:0#b	olay_b	ad	dusuk	Muslim ibn Quraysh foi derrotado e morto em Kurzahil por Süleyman Şah
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1130-01-01:0#b	olay_b	cevrilmemis	dusuk	"O Şeddâdî Fazl IV" yerine "O xadádida Fadl IV"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0936-11-19:0#b	olay_b	ad	dusuk	"Medînetüzzehrâ" yerine "Madinat al-Zahra"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0960-11-13:0#b	olay_b	cevrilmemis	dusuk	O comandante fatímida Jawhar al-Siqilli tomou Fez (20 Ramadão 349)
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0961-10-15:0#b	olay_b	ad	dusuk	Abd al-Rahman III morreu em Córdova (2 Ramadão 350); o califado passou para al-Hakam II
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1052-04-14:0#b	olay_b	ad	dusuk	"Muiz b. Bâdîs" yerine "al-Muizz ibn Badis"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1086-10-23:0#b	olay_b	ad	dusuk	"Yûsuf b. Tâşfîn" yerine "Yusuf ibn Tashfin" (diğer kayıtlarla tutarlı)
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1145-03-01:0#b	olay_b	ad	dusuk	"Tâşfîn b. Ali" yerine "Tashfin b. Ali"
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0957-12-01:0#b	olay_b	cevrilmemis	dusuk	Marzuban morre em Ramadão de 346 (dezembro de 957); sucede-lhe Justan.
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0998-08-01:0#b	olay_b	cevrilmemis	orta	Qabus, regressado do exílio samânida, derrota Majd al-Dawla e recupera o trono ziyárida de Gorgan (Sha'ban de 388 / agosto de 998).
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1001-01-01:0#b	olay_b	anlam	orta	Buradaki "Fas" şehir değil ülke (Sicilmâse Fez'in parçası değil): "o governo de Marrocos, exceto Sijilmassa"
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1041-09-01:0#b	olay_b	cevrilmemis	dusuk	Ala al-Dawla Muhammad morre no regresso de Dinawar (Muharram de 433 / setembro de 1041).
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1046-04-01:0#b	olay_b	cevrilmemis	dusuk	Abu al-Shawk morre em Sirwan (Ramadão de 437 / abril de 1046).
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1107-06-01:0#b	olay_b	cevrilmemis	dusuk	Surkhab b. Badr morre (Shawwal de 500 / junho de 1107); sucede-lhe Abu Mansur.
+# denetlenen=1400 hatali=29 dogrulanamadi=0

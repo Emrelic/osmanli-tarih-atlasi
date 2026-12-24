@@ -1,0 +1,77 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme	tur_no
+) dışında — zaman çubuğu ve harita	arayuz	anlam	orta	"dışında" = kapsam dışı; "с изключение на" (hariç) anlamı kaydırıyor	) извън обхвата — времевата лента и картата	1
+☪ Osmanlı ▾	arayuz	bozuk	orta	Османи kesik/yanlış biçim; benzer kayıtta Османска kullanılmış	☪ Османска ▾	1
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	anlam	orta	"Щриховка" (щриховане) yanlış; "tarama" burada inceleme/gösterim anlamında	🗺 Преглед на бунтовете (Влашко · Молдова · Трансилвания)	1
+hollanda-brezilyasi	devlet	eksik	orta	Kaynaktaki (Nieuw Holland) parantezi cevirede yok	Нидерландска Бразилия (Nieuw Holland)	1
+italyan-somali	devlet	ad	orta	Somaliland ayri bir bolgedir; Italyan Somalisi = Italianska Somalia	Италианска Сомалия (колония Бенадир)	1
+shimao-kultur	devlet	ad	orta	Shaanxi (Şensi) yerine Shanxi (Шанси) yazılmış; farklı eyalet.	Култура Шимао (Шънси)	1
+OLAYLAR_DUNYA_BOLGE_1109:1921-02-21:0#b	olay_b	cevrilmemis	orta	Rıza Han adı Latin harfleriyle çevrilmeden bırakılmış	Преврат на Реза хан	1
+OLAYLAR_KURULUS_GERI_1021:1085-05-25:0#b	olay_b	cevrilmemis	orta	VI. Alfonso adi Latin harfleriyle birakilmis	Алфонсо VI влиза в Толедо: градът преминава под кастилско господство	1
+OLAYLAR_ORTACAG_ORTADOGU:0684-06-22:0#b	olay_b	dil	orta	"получил" Rusça biçim (Bulgarca değil); "Mervân I, Câbiye'de biat edilen" cümlesi Rusçaya kaymış.	Mervân I, на когото е положена клетва за вярност в Câbiye, става халиф; халифатът преминава от клона Süfyânî към клона Mervânî.	1
+OLAYLAR_ORTACAG_ORTADOGU:1236-01-01:0#b	olay_b	cevrilmemis	orta	el-Azîz Muhammed ve en-Nâsır Yûsuf adları Türkçe yazımla bırakılmış, Kiril harfine çevrilmemiş	Ал-Азиз Мухаммед почина; седемгодишният му син ан-Насир Юсуф II стана владетел на Алепо (Рабии ал-ауал 634 / ноември 1236; денят е неизвестен).	1
+OLAYLAR_P0067:1788-09-21:0#b	olay_b	eksik	orta	Kaynaktaki "Sebeş" adi ceviride yok, yalniz Karansebeş var	Битката при Себеш (Карансебеш) — нощното отстъпление на австрийската армия	1
+OLAYLAR_AVMAC_C_1029:1918-11-16:0#d	olay_d	cevrilmemis	orta	Pat Çiçeği Devrimi Türkçe kalmış; Eğri ve Varad da Türkçe/yerel biçimde bırakılmış	Революцията на астрите; Eger (Егер), Nagyvárad (Надьварад)	1
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	cevrilmemis	orta	Zincir kimliği "macaristan-cumhuriyeti" çevrilmemiş	веригата на Унгарската република продължава	1
+OLAYLAR_EK11:1502-01-01:0#d	olay_d	cevrilmemis	orta	Çeviride birçok özel ad ve terim Latin harfli Türkçe kalmış (Elvend Bey, Şerûr, Uzun Hasan, Murad, Irâk-ı Acem, Çaldıran, Aşkale, Pasinler).	Елвенд бей, Шерур, Узун Хасан, Мурад, Ирак-и Аджем, Чалдъран, Ашкале, Пасинлер	1
+OLAYLAR_EK14:1568-01-01:0#d	olay_d	cevrilmemis	orta	Dâvud Ağa ve "arasta" Latin harfli Türkçe kalmış.	Давуд ага; западните дюкяни на арастата	1
+OLAYLAR_EK15:1371-01-01:0#d	olay_d	cevrilmemis	orta	Gîlân, Lâhîcan, Kârkiyâ Türkçe yazımla Latin harfiyle kalmış	Гилан, Лахиджан, Каркия	1
+OLAYLAR_EK15:1659-01-01:0#d	olay_d	cevrilmemis	orta	Sa'dîler, Vattâsî, Alevî, Tâfilâlt, Fas, Mevlây vb. Latin harfli Türkçe yazımla kalmış	Саадити, Ваттасиди, Алауити (Филали), Тафилалт, Фес, Мулай Рашид, Мулай Исмаил	1
+OLAYLAR_EK15:1689-01-01:0#d	olay_d	cevrilmemis	orta	Arâîş, Asîle, Mamûra, Filâlî, Sa'dî, Mevlây İsmâil Latin harfli Türkçe yazımla kalmış	ал-Араиш, Асила, Мамура, Филали, Саадити, Мулай Исмаил	1
+OLAYLAR_EK15:1695-01-01:0#d	olay_d	cevrilmemis	orta	Dârfûr, Fûr, Kîrâ, Süleyman Solonc, Dâcû, Tuncûr Latin harfli Türkçe yazımla kalmış	Дарфур, фур, Кира, Сюлейман Солондж, даджу, тунджури	1
+OLAYLAR_EK15:1899-12-29:0#d	olay_d	cevrilmemis	orta	Aynı Sâlih, Tîdîkelt, Tuvât, Gûrâre Latin harfli Türkçe yazımla kalmış	Ин Салах, Тидикелт, Туат, Гурара	1
+OLAYLAR_EK15:1901-02-21:0#d	olay_d	cevrilmemis	orta	Tuvât, Gûrâre, Tîdîkelt, Advâr, Tîmîmûn, Reggân, Benî Abbâs Latin harfli Türkçe yazımla kalmış	Туат, Гурара, Тидикелт, Адрар, Тимимун, Реган, Бени Аббес	1
+OLAYLAR_EK15:1903-11-11:0#d	olay_d	cevrilmemis	orta	Beşşâr ve Tuvât Latin harfli Türkçe yazımla kalmış	Бешар, Туат	1
+OLAYLAR_EK16:1509-05-17:0#d	olay_d	cevrilmemis	orta	Vehrân (Oran) ve Tilimsân Latin harfli Türkçe yazımla kalmış	Оран, Тлемсен	1
+OLAYLAR_EK16:1703-05-27:0#d	olay_d	cevrilmemis	orta	Parantez icinde Turkce "Kalesi" cevrilmeden kalmis.	(Петър и Павел)	1
+OLAYLAR_EK17:1789-04-07:0#d	olay_d	ad	orta	Madde adi "Abdülhamid I" yerine dahili slug "abdulhamid-i" yazilmis.	Според статията «Abdülhamid I» на TDV İslâm Ansiklopedisi	1
+OLAYLAR_EK5:1535-07-21:0#d	olay_d	cevrilmemis	orta	Halkulvâd Latin harfli Türkçe biçimiyle bırakılmış; Bulgarca metinde Kiril karşılığı yok.	Халк ал-Вад (Голета)	1
+OLAYLAR_EK5:1537-10-01:0#d	olay_d	cevrilmemis	orta	Kaşot (Kasos) adı Latin harfli Türkçe yazımla çevrilmeden kalmış.	Касос	1
+OLAYLAR_EK5:1538-08-01:0#d	olay_d	cevrilmemis	orta	Eğriboz iki yerde Latin harfli Türkçe yazımla kalmış (Skiros'un konumu ve 1470 fethi).	Негропонте (Евбея)	1
+OLAYLAR_EK5:1551-11-06:0#d	olay_d	cevrilmemis	orta	Sokullu Mehmed Paşa ve Ulama Paşa adları Latin harfli bırakılmış; aynı partide Соколлу Мехмед паша yazılmış.	Соколлу Мехмед паша; Улама паша	1
+OLAYLAR_EK5:1578-10-05:0#d	olay_d	cevrilmemis	orta	Lala Mustafa Paşa, Ereş ve Demirkapı Latin harfli Türkçe bırakılmış.	Лала Мустафа паша; Ереш; Демиркапъ	1
+OLAYLAR_EK5:1645-08-22:0#d	olay_d	cevrilmemis	orta	Hanya Latin harfli bırakılmış; aynı partide Хания kullanılmış.	Хания	1
+OLAYLAR_EK5:1664-08-09:0#d	olay_d	cevrilmemis	orta	Varad Latin harfli bırakılmış; aynı partide Варад kullanılmış.	Варад	1
+OLAYLAR_EK5:1878-07-13:0#d	olay_d	cevrilmemis	orta	Eleşkirt ve elviye-i selâse Latin harfli Türkçe kalmış	Догубаязит и долината на Елешкирт; население от трите санджака (Елвийе-и селясе)	1
+OLAYLAR_EK5:1878-07-29:0#d	olay_d	cevrilmemis	orta	Banaluka çevrilmemiş (Latin harfli Türkçe yazım)	Баня Лука	1
+OLAYLAR_EK5:1918-03-28:0#d	olay_d	cevrilmemis	orta	Elviye-i Selâse ve Mustafa Sarı Latin harfli bırakılmış	Елвийе-и селясе; Мустафа Сърь	1
+OLAYLAR_EK5:1918-04-03:0#d	olay_d	cevrilmemis	orta	Elviye-i Selâse ve Doksanüç Harbi çevrilmemiş	Елвийе-и селясе; Войната от 93 (Руско-турската война 1877-78)	1
+OLAYLAR_EK5:1918-04-25:0#d	olay_d	cevrilmemis	orta	Elviye-i Selâse ve Doksanüç Harbi çevrilmemiş	„Елвийе-и селясе“; Войната от 93	1
+OLAYLAR_EK5:1918-12-04:0#d	olay_d	cevrilmemis	orta	Yakup Şevki Paşa, Iğdır, Aras-Türk Hükûmeti Latin harfli Türkçe kalmış	Якуб Шевки паша; Ъгдър; Аракско-турско правителство	1
+OLAYLAR_EK5:1919-04-20:0#d	olay_d	cevrilmemis	orta	Cenûb-ı Garbî Kafkas Hükûmeti çevrilmemiş	Югозападнокавказкото правителство	1
+OLAYLAR_EK5:1919-04-30:0#d	olay_d	cevrilmemis	orta	Preston, Karganof, Cenûb-ı Garbî Kafkas Hükûmeti, Kâzım Karabekir Latin harfli	Престън; Карганов; Югозападнокавказкото правителство; Кязъм Карабекир	1
+OLAYLAR_EK6:1535-06-01:0#d	olay_d	cevrilmemis	orta	Irakeyn Seferi çevrilmemiş (başka maddelerde çevrilmiş)	При похода в двата Ирака	1
+OLAYLAR_EK6:1535-09-22:0#d	olay_d	cevrilmemis	orta	Ulama Paşa Latin harfli Türkçe kalmış	Улама паша	1
+OLAYLAR_EK6:1547-01-01:0#d	olay_d	cevrilmemis	orta	Bayezid sancağı Latin harfli bırakılmış	Санджакът Баязид	1
+OLAYLAR_EK6:1553-08-01:0#d	olay_d	cevrilmemis	orta	Nahcıvan, Bayezid, Bayazıt Latin harfli bırakılmış	нахичеванския поход; санджакът Баязид; Баязит	1
+OLAYLAR_EK6:1635-01-01:0#d	olay_d	cevrilmemis	orta	Kāsım, el-Müeyyed Muhammed, Revan Latin harfli Türkçe kalmış	имам Касим; ал-Муайяд Мухаммед; Реван	1
+OLAYLAR_EK6:1770-09-27:0#d	olay_d	ekleme	orta	Kaynak yalnizca sehrin yagmalandigini soyler; ceviride "опожарен" (yakildi) eklenmis.	градът бе ограбен	1
+OLAYLAR_KURULUS_GERI_1021:0692-10-01:0#d	olay_d	cevrilmemis	orta	Haccâc b. Yûsuf Türkçe yazımıyla kalmış	обсадата на ал-Хаджадж ибн Юсуф	1
+OLAYLAR_KURULUS_GERI_1021:0745-01-01:0#d	olay_d	cevrilmemis	orta	Abdurrahman b. Habîb ve Habîbî Türkçe yazımla kalmış	Абдуррахман ибн Хабиб; хабибидите/хариджитите	1
+OLAYLAR_KURULUS_GERI_1021:0750-08-05:0#d	olay_d	cevrilmemis	orta	Mervân II ve Haremeyn çevrilmemiş	Мерван II; наместничество Харамайн	1
+OLAYLAR_KURULUS_GERI_1021:0945-12-19:0#d	olay_d	cevrilmemis	orta	Müstekfî, emîrü l-ümerâ, Büveyhî çevrilmemiş	ал-Мустакфи; емир ал-умара; бувайхидите	1
+OLAYLAR_KURULUS_GERI_1021:0972-10-02:0#d	olay_d	cevrilmemis	orta	Bulukkîn, İfrîkıye, Zîrî çevrilmemiş	Булуггин ибн Зири; Ифрикия; зиридите	1
+OLAYLAR_KURULUS_GERI_1021:1057-01-01:0#d	olay_d	cevrilmemis	orta	Hilâlî, Zîrî, Mehdiye çevrilmemiş	хилалитите; зиридите; Махдия	1
+OLAYLAR_ORTACAG_CIN:0640-10-11:0#d	olay_d	cevrilmemis	orta	Gaochang, Xizhou, An-Xi ve 癸卯 Latin/Çin harfiyle bırakılmış; öteki Çin adları Kirilceye çevrilmiş (tutarsız)	Присъединяването на Гаочан ... в новата провинция Сиджоу ... Генерално управление Анси; ден гуймао	1
+OLAYLAR_ORTACAG_CIN:0907-06-01:1#d	olay_d	cevrilmemis	orta	Tang, Zhaoxuan, Ai, Daliang, Kaifeng, Zhu Wen Latin harfle bırakılmış; Kiril çeviri gerekir	Императорът на Тан Джаосюан (Ай) издаде указ за абдикация; ... в Далян (Кайфън) ... на Джу Уън	1
+OLAYLAR_ORTACAG_CIN:0907-11-03:0#d	olay_d	cevrilmemis	orta	Zhu Wen, Tang, Shu, Wang Jian Latin harfle bırakılmış; Kiril çeviri gerekir	Джу Уън свали Тан, князът на Шу Ван Дзиен призова ...; държавата «Велика Шу»	1
+OLAYLAR_ORTACAG_CIN:0909-05-11:0#d	olay_d	cevrilmemis	orta	Liang, Fujian, Wang Shenzhi, Min, Yiding, Beiping, Guangzhou, Nanping vb. Latin harfle bırakılmış	С указ на Късна Лян военният управител на Фудзиен Ван Шънджъ стана «княз на Мин»; Ван Чуджъ от Идин — «княз на Бейпин»; Лиу Йин от Гуанджоу — «княз на Наньпин»	1
+OLAYLAR_ORTACAG_ORTADOGU:1236-01-01:0#d	olay_d	cevrilmemis	orta	el-Azîz Muhammed ve II. en-Nâsır Yûsuf adlari Latin yazimla (Turkce) birakilmis; Kiril yazimi gerek	Ал-Азиз Мухаммед почина; седемгодишният му син ан-Насир Юсуф II стана владетел на Алепо	1
+OLAYLAR_ORTACAG_YER_SONRASI:1135-01-01:0#d	olay_d	cevrilmemis	orta	Robert, Roger II ve Ischia adlari Latin yazimla birakilmis	пизанците, дошли на помощ на княз Роберт от Капуа в Неапол срещу сицилианския крал Роджер II, разрушиха Амалфи и разграбиха остров Иския	1
+OLAYLAR_P0049:1921-03-16:0#d	olay_d	cevrilmemis	orta	Ahıska ve Acara yer adları Türkçe/Latin yazımla bırakılmış (Ahıska, Acara); Bulgarcaya aktarılmamış.	Ахалцихе с този договор е свързана с Тифлиския вилает ...; Батуми и Аджария (Хуло, Сарп, Мурванети, Махалакаури) са оставени на Съветска Грузия.	1
+OLAYLAR_P0056:1810-06-10:0#d	olay_d	ad	orta	Pazarcık (Silistre çevresi, Dobruca; bugünkü Dobriç) Пазарджик (Trakya) diye çevrilmiş; muhtemelen yanlış yer.	През същите дни Хаджиоглу Пазарджик (Добрич) беше взет с щурм, падна Разград.	1
+OLAYLAR_P0060:1723-01-01:0#d	olay_d	cevrilmemis	orta	Enzeli körfezi adı Latin yazımla (Enzeli) bırakılmış, Bulgarcaya aktarılmamış.	слиза в залива Ензели (Анзали)	1
+OLAYLAR_SESSIZBORC0919:1525-04-08:0#d	olay_d	bozuk	orta	Cümle yanlış yerden bölünmüş: "основава там през 1544. Университета Albertus" (üniversiteyi 1544 yılında kurdu anlamı kopuk).	Албрехт основава там през 1544 Университета Albertus.	1
+OLAYLAR:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1240-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2

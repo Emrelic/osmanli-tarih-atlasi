@@ -1,0 +1,84 @@
+# dil=el kayit=15586 (arayuz 2379, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=178 bayrakli_kayit=81 oran=0.52% yuksek=54 orta=12 dusuk=16 sure=4.5s | cevrilmemis=35 betik_uyumsuz=32 yabanci_betik=11 yil_degisimi=1 sayi_kaybi=1 yil_kaybi=1 tekrar_kelime=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+OLAYLAR_ARKEOLOJI_D2_ITALYA_AVRUPA:-5499-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Formatif Linearbandkeramik (Transdanubia): Transdanubia'da Formatif LBK ortaya çıkar	Formative Linearbandkeramik (Transdanubia): εμφανίζεται το Formative LBK στην Transdanubia
+OLAYLAR_GEZGINLER:1814-03-02:0#b	olay_b	betik_uyumsuz	yuksek	Nil – Sevâkin yolu (Berber – Şendi – Taka – Sevâkin)	Δρόμος Νείλου – Suakin (Berber – Shendi – Taka – Suakin)
+OLAYLAR_GEZGINLER:1820-10-31:0#b	olay_b	betik_uyumsuz	yuksek	Yakutsk – Srednekolimsk – Nijnekolimsk (Cochrane, Kolıma yolu)	Yakutsk – Srednekolymsk – Nizhnekolymsk (Cochrane, δρόμος του Kolyma)
+OLAYLAR_GEZGINLER:1821-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Nijnekolimsk – Srednekolimsk – Ohotsk (Cochrane, Kolıma-Ohotsk kış/bahar yolu)	Nizhnekolymsk – Srednekolymsk – Okhotsk (Cochrane, χειμερινός/ανοιξιάτικος δρόμος Kolyma-O
+OLAYLAR_GEZGINLER:1885-09-24:0#b	olay_b	betik_uyumsuz	yuksek	İrkutsk – Listvyanka (Baykal) – Selenginsk – Verhneudinsk – Çita (Kennan)	Ιρκούτσκ – Listvyanka (Βαϊκάλη) – Selenginsk – Verkhneudinsk – Chita (Kennan)
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1201-06-23:0#b	olay_b	betik_uyumsuz	yuksek	II. Süleyman Şah Malatya'yı kardeşi Muizzüddin Kayser Şah'tan zaptetti	Ο Sulayman Shah Β' κατέλαβε τη Malatya από τον αδελφό του Mu'izz al-Din Qaysar Shah
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0997-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Fahrüddevle ölür; Sellâr İbrâhim b. Merzübân Zencân, Ebher, Sühreverd ve Târum'u alır (387	Ο Fakhr al-Dawla πεθαίνει· ο Sallar Ibrahim ibn Marzuban καταλαμβάνει τη Zanjan, την Abhar
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0997-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Fahrüddevle ölür; Sellâr İbrâhim b. Merzübân Zencân, Ebher, Sühreverd ve Târum'u alır (387	Ο Fakhr al-Dawla πεθαίνει· ο Sallar Ibrahim ibn Marzuban καταλαμβάνει τη Zanjan, την Abhar
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1033-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Benî İfren, Fas şehrini Hamâme b. Muiz'den alır.	Οι Banu Ifran παίρνουν την πόλη Fez από τον Hamama ibn Mu'izz.
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1033-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Benî İfren, Fas şehrini Hamâme b. Muiz'den alır.	Οι Banu Ifran παίρνουν την πόλη Fez από τον Hamama ibn Mu'izz.
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1228-06-29:0#b	olay_b	betik_uyumsuz	yuksek	Ebû Zekeriyyâ Yahyâ el-Hafsî Tunus'a girdi	Ο Abu Zakariyya Yahya al-Hafsi μπήκε στην Τύνιδα
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1087-04-08:0#b	olay_b	betik_uyumsuz	yuksek	Ebû Bekir b. Ömer öldü (480, 1087).	Ο Abu Bakr ibn Umar πέθανε (480, 1087).
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1087-04-08:0#d	olay_d	betik_uyumsuz	yuksek	Ebû Bekir b. Ömer öldü (480, 1087).	Ο Abu Bakr ibn Umar πέθανε (480, 1087).
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1145-03-01:0#b	olay_b	betik_uyumsuz	yuksek	Tâşfîn b. Ali öldü (Ramazan 539, Mart 1145).	Ο Tashfin ibn Ali πέθανε (Ramadan 539, Μάρτιος 1145).
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1145-03-01:0#d	olay_d	betik_uyumsuz	yuksek	Tâşfîn b. Ali öldü (Ramazan 539, Mart 1145).	Ο Tashfin ibn Ali πέθανε (Ramadan 539, Μάρτιος 1145).
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1183-04-26:0#b	olay_b	betik_uyumsuz	yuksek	Yûsuf b. Abdülmü'min Şenterîn ve Üşbûne'yi (Lizbon) kuşattı	Ο Yusuf ibn Abd al-Mu'min πολιόρκησε το Shantarin και τη Λισαβόνα (Ushbuna)
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0991-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Ebü'l-Feth Muhammed b. Annâz Hulvân'da hüküm sürmeye başladı	Ο Abu'l-Fath Muhammad ibn Annaz άρχισε να κυβερνά στη Hulwan
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0991-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Ebü'l-Feth Muhammed b. Annâz Hulvân'da hüküm sürmeye başladı	Ο Abu'l-Fath Muhammad ibn Annaz άρχισε να κυβερνά στη Hulwan
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1010-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Ebü'l-Feth Hulvân'da ölür; oğlu Hüsâmüddevle Ebü'ş-Şevk Fâris yerine geçer.	Ο Abu'l-Fath πεθαίνει στη Hulwan· τον διαδέχεται ο γιος του Husam al-Dawla Abu'l-Shawk Far
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1010-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Ebü'l-Feth Hulvân'da ölür; oğlu Hüsâmüddevle Ebü'ş-Şevk Fâris yerine geçer.	Ο Abu'l-Fath πεθαίνει στη Hulwan· τον διαδέχεται ο γιος του Husam al-Dawla Abu'l-Shawk Far
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1046-04-01:0#b	olay_b	betik_uyumsuz	yuksek	Ebü'ş-Şevk Sîrvân'da ölür (Ramazan 437 / Nisan 1046).	Ο Abu'l-Shawk πεθαίνει στη Sirwan (Ramadan 437 / Απρίλιος 1046).
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1046-04-01:0#d	olay_d	betik_uyumsuz	yuksek	Ebü'ş-Şevk Sîrvân'da ölür (Ramazan 437 / Nisan 1046).	Ο Abu'l-Shawk πεθαίνει στη Sirwan (Ramadan 437 / Απρίλιος 1046).
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1050-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Mühelhil Tuğrul Bey'e itaat etti; Tuğrul Annâzîleri Sîrvân, Dakūkā, Şehrizor ve Samgan'a y	Ο Muhalhil υποτάχθηκε στον Tughrul Bey· ο Tughrul εγκατέστησε ξανά τους Annazides στη Sirw
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1050-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Mühelhil Tuğrul Bey'e itaat etti; Tuğrul Annâzîleri Sîrvân, Dakūkā, Şehrizor ve Samgan'a y	Ο Muhalhil υποτάχθηκε στον Tughrul Bey· ο Tughrul εγκατέστησε ξανά τους Annazides στη Sirw
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1066-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Yıfrenîler (Benî Yıfren - Tilimsan/Sala) sona erdi	Η δυναστεία των Yifrenides (Banu Yifran - Tlemcen/Salé) έληξε
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1066-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Yıfrenîler (Benî Yıfren - Tilimsan/Sala) sona erdi	Η δυναστεία των Yifrenides (Banu Yifran - Tlemcen/Salé) έληξε
+OLAYLAR_ORTACAG_IRAN_TURAN:1156-06-27:0#b	olay_b	betik_uyumsuz	yuksek	Muhammed Şah'ın oğlu Tuğrul Şah Kirman hükümdarı oldu	Ο Tughrul Shah, γιος του Muhammad Shah, έγινε ηγεμόνας του Kerman
+OLAYLAR_ORTACAG_IRAN_TURAN:1186-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Cihan Pehlivan'ın ölümüyle Kızılarslan Osman atabeg oldu; II. Tuğrul'u hapsetti	Με τον θάνατο του Jahan Pahlavan, ο Qizil Arslan Uthman έγινε atabeg· φυλάκισε τον Tughrul
+OLAYLAR_ORTACAG_ORTADOGU:1186-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Selâhaddîn Meyyâfârikīn'i Takıyyüddin Ömer'e verdi.	Ο Σαλαντίν έδωσε το Mayyafariqin στον Taqi al-Din Umar.
+OLAYLAR_ORTACAG_ORTADOGU:1186-01-01:0#d	olay_d	betik_uyumsuz	yuksek	Selâhaddîn Meyyâfârikīn'i Takıyyüddin Ömer'e verdi.	Ο Σαλαντίν έδωσε το Mayyafariqin στον Taqi al-Din Umar.
+ojibwe	devlet	betik_uyumsuz	yuksek	Ojibwe (Anişinabe)	Οτζίμπουε (Anishinabe)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+OLAYLAR_GEZGINLER:1774-10-28:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Tashilhunpo (Bogle, 1774)	Phari – Gyantse – Tashilhunpo (Bogle, 1774)
+OLAYLAR_GEZGINLER:1795-12-03:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo
+OLAYLAR_GEZGINLER:1805-05-04:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)
+OLAYLAR_GEZGINLER:1813-05-11:0#b	olay_b	cevrilmemis	yuksek	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)
+OLAYLAR_GEZGINLER:1818-05-28:0#b	olay_b	cevrilmemis	yuksek	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)
+OLAYLAR_GEZGINLER:1823-12-14:0#b	olay_b	cevrilmemis	yuksek	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano
+OLAYLAR_GEZGINLER:1824-02-23:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1824: Kano – Sokoto (Sackatoo)	Clapperton 1824: Kano – Sokoto (Sackatoo)
+OLAYLAR_GEZGINLER:1826-03-18:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)
+OLAYLAR_GEZGINLER:1826-05-02:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Wawa – Zaria – Kano	Clapperton 1826: Wawa – Zaria – Kano
+OLAYLAR_GEZGINLER:1827-04-30:0#b	olay_b	cevrilmemis	yuksek	Segenhoe (Scone) – Darling Downs (Cunningham 1827)	Segenhoe (Scone) – Darling Downs (Cunningham 1827)
+OLAYLAR_GEZGINLER:1841-02-25:0#b	olay_b	cevrilmemis	yuksek	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban
+OLAYLAR_GEZGINLER:1844-10-01:0#b	olay_b	cevrilmemis	yuksek	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)
+OLAYLAR_GEZGINLER:1846-01-01:0#b	olay_b	cevrilmemis	yuksek	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)
+OLAYLAR_GEZGINLER:1850-08-20:0#b	olay_b	cevrilmemis	yuksek	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)
+OLAYLAR_GEZGINLER:1857-06-27:0#b	olay_b	cevrilmemis	yuksek	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)
+OLAYLAR_GEZGINLER:1873-02-02:0#b	olay_b	cevrilmemis	yuksek	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)
+OLAYLAR_GEZGINLER:1874-08-26:0#b	olay_b	cevrilmemis	yuksek	Nyangwe – Kasongo (Urua) – Dilolo – Bihé – Benguela (Cameron, 1874-75)	Nyangwe – Kasongo (Urua) – Dilolo – Bihé – Benguela (Cameron, 1874-75)
+OLAYLAR_GEZGINLER:1881-11-07:0#b	olay_b	cevrilmemis	yuksek	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+OLAYLAR_P0049:1921-03-16:0#d	olay_d	tekrar_kelime	yuksek	TBMM hükümeti ile Sovyet Rusya arasında 16 Mart 1921'de Moskova Antlaşması imzalandı. TDV'	με τη συνθήκη x4 | Στις 16 Μαρτίου 1921 υπογράφηκε η Συνθήκη της Μόσχας μεταξύ της κυβέρνη
+OLAYLAR_OK109:1919-08-03:0#d	olay_d	yil_kaybi	yuksek	14 Kasım 1918'de Sırp, Aralık başında da Fransız birliklerinin girdiği Timișoara'ya 3 Ağus	eksik: 1918 | Στην Τιμισοάρα, όπου είχαν μπει σερβικές δυνάμεις στις 14 Νοεμβρίου και γαλλ
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # Ιανουαρίου # (Ιουλιανό· 居攝三年/初始元年 #ος μήνας 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # Ιουλίου # (περίληψη TDV· ESBE «Брянская флотилия» # Ιουλίου παλαιό ημερολόγιο
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | Σεπτέμβριος # (TDV· το ESBE «Хотин» λέει #)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Τρεις ημέρες μετά την πτώση του Tongguan (甲午) ο Xuanzong εξέδωσε διάταγμα «βγαίνω 
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Ο θάνατος του tsenpo του Θιβέτ έγινε το 2ο έτος του Huichang (842)· τον 12ο μήνα ο
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | Την ημέρα 戊寅 του 10ου μήνα ο Yue Fei και ο Zhang Xian ρίχτηκαν στη Φυλακή Dali και
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Βασίλειο του Ντα Τσανγκχέ (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Ντα Τιανσίνγκ (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Ντα Γιινίνγκ (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Καθεστώς του Ουπίνγκ στο Χουνάν (武平軍· Wang Kui – Zhou Xingfeng)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Καθεστώς του Στρατού Γουεϊγουού (威武軍· Li Rengda, Φουτζόου)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | Ο Hattusili Α' (περ. 1650-1620) πέρασε τον Ταύρο και εκστράτευσε στη βόρεια 
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+alman-ukrayna	devlet	cevrilmemis	dusuk	Reichskommissariat Ukraine	Reichskommissariat Ukraine
+etowah	devlet	cevrilmemis	dusuk	Etowah	Etowah
+moundville	devlet	cevrilmemis	dusuk	Moundville	Moundville
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+occaneechi	devlet	cevrilmemis	dusuk	Occaneechi	Occaneechi
+ostland	devlet	cevrilmemis	dusuk	Reichskommissariat Ostland	Reichskommissariat Ostland
+spiro	devlet	cevrilmemis	dusuk	Spiro	Spiro
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | Ο Miller γράφει ότι η κομητεία των Σαλώνων έπεσε τον Φεβρουάριο του 1394, κατά

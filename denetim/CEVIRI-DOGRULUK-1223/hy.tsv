@@ -1,0 +1,41 @@
+# dil=hy kayit=15541 (arayuz 2324, devlet 2321, olay_b 5448, olay_d 5448) bayat_atlanan=0 yetim=133 bayrakli_kayit=38 oran=0.24% yuksek=6 orta=19 dusuk=14 sure=4.5s | cevrilmemis=16 yabanci_betik=11 yil_eklenmis=5 sayi_kaybi=3 yil_degisimi=3 betik_uyumsuz=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+#, # Ajaw # Pax (December #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Pax (December #, #)	#, # Ajaw # Pax (December #, #)
+#, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # հունվարի # (հուլյան; 居攝三年/初始元年 #-րդ ամիս 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # հուլիսի # (TDV-ի էությունը; ESBE «Брянская флотилия» # հուլիսի հին տոմարով = 
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | Սեպտեմբեր # (TDV; ESBE «Хотин»-ն ասում է #)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Թունգուանի անկումից երեք օր անց (甲午) Սյուանցզունը հրապարակեց «անձամբ ելնում եմ արշ
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Տիբեթի ցենպոյի մահը տեղի ունեցավ Հուիչանի 2-րդ տարում (842). 12-րդ ամսին տիբեթյան 
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | 10-րդ ամսի 戊寅 օրը Յուե Ֆեյը և Չժան Սյանը նետվեցին Դալիի բանտ և հարցաքննվեցին. 12-ր
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Դա Չանհե (大長和) թագավորություն
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Դա Տյանսին (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Դա Ինին (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Հունանի Վուպինի վարչակարգ (武平軍; Վան Կույ – Չժոու Սինֆեն)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Վեյվու բանակի վարչակարգ (威武軍; Լի Ժենդա, Ֆուչժոու)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | Խաթթուսիլի I-ը (մոտ 1650-1620) անցավ Տավրոսը և արշավեց Հյուսիսային Սիրիա. Ալ
+OLAYLAR_EK5:1918-04-25:0#d	olay_d	yil_degisimi	orta	Brest-Litovsk'ta 1878 Berlin Antlaşması'yla kaybedilen üç sancağın — Kars, Ardahan ve Batu	fazla: 1877 | Բրեստ-Լիտովսկում որոշվել էր 1878 թվականի Բեռլինի պայմանագրով կորցված երեք սա
+OLAYLAR_UMIT19_ASIRET_1119:1896-12-04:0#d	olay_d	yil_degisimi	orta	David Carnegie'nin 9 Temmuz 1896'da Coolgardie'den yola çıkan deve seferi 4 Aralık'ta Hall	fazla: 1413 | Դեյվիդ Կարնեգիի ուղտային արշավախումբը, որ 1896 թ. հուլիսի 9-ին ճամփա էր ելել
+OLAYLAR_EK5:1877-07-19:0#d	olay_d	yil_eklenmis	orta	93 Harbi'nde Tuna'yı geçen Rus ordusunun İstanbul yolunu kesmek üzere Vidin'den Plevne'ye 	fazla: 1877 | 1877-78 թվականների (93-ի) պատերազմում Դանուբն անցած ռուսական բանակի՝ դեպի Ստ
+OLAYLAR_EK5:1878-01-31:0#b	olay_b	yil_eklenmis	orta	Edirne Mütarekesi: 93 Harbi'nde silahların susması	fazla: 1877 | Էդիրնեի զինադադարը. զենքերի լռելը 1877-78 թվականների (93-ի) պատերազմում
+OLAYLAR_EK5:1878-03-03:0#d	olay_d	yil_eklenmis	orta	93 Harbi'ni bitiren Ayastefanos Antlaşması, Ege'ye kadar uzanan ve Makedonya'yı içine alan	fazla: 1877 | 1877-78 թվականների (93-ի) պատերազմն ավարտած Այաստեֆանոսի պայմանագիրը ստեղծու
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:1#d	olay_d	yil_eklenmis	orta	Taejo, Hubaekje kurucusu Gyeon Hwon'un çağrısıyla 936 sonbaharında Cheonan'da toplanıp Ils	fazla: 3200,5700 | Տեձոն, Հուբեկչեի հիմնադիր Գյոն Հվոնի կոչով 936 թ. աշնանը Չեոնանում հավա
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:2#d	olay_d	yil_eklenmis	orta	Taejo, Hubaekje kurucusu Gyeon Hwon'un çağrısıyla 936 sonbaharında Cheonan'da toplanıp Ils	fazla: 3200,5700 | Տեձոն, Հուբեկչեի հիմնադիր Գյոն Հվոնի կոչով 936 թ. աշնանը Չեոնանում հավա
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+alman-ukrayna	devlet	cevrilmemis	dusuk	Reichskommissariat Ukraine	Reichskommissariat Ukraine
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+ostland	devlet	cevrilmemis	dusuk	Reichskommissariat Ostland	Reichskommissariat Ostland
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_ANTIK_AKDENIZ:-1449-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Minos IB sonunda (MÖ 15. yüzyıl ortası) Girit'teki saray merkezleri ve villalar yıkıma	eksik: 15 | Ուշ մինոսյան IB-ի վերջում (մ.թ.ա. XV դարի կեսեր) Կրետեի պալատական կենտրոններն 
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | Միլլերը գրում է, որ Սալոնայի կոմսությունն ընկել է 1394 թ. փետրվարին՝ 1393–1394
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | 1803 թ. Իրկուտսկի նահանգը բաժանվեց Իրկուտսկի, Նիժնեուդինսկի, Վերխնեուդինսկի, Կ

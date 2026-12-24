@@ -1,0 +1,36 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme	tur_no
+Ekranı tam ekran yapar.	arayuz	anlam	orta	"ijaze" izin demek; tam ekran icin "nzima" olmali	Hufanya skrini kuwa nzima.	1
+mainz-elektorlugu	devlet	anlam	orta	Elektörlük "Uchaguzi" (seçim) diye çevrilmiş; elektörlük (prens-seçici devleti) anlamı kaybolmuş	Uchaguzi wa Uaskofu Mkuu wa Mainz -> Utawala wa Mteuzi wa Uaskofu Mkuu wa Mainz (Kurmainz)	1
+numeyri	devlet	cevrilmemis	orta	Türkçe ek "Numayroğlu" çevrilmeden kalmış	Numayrid (Wana wa Numayr)	1
+turkistan-muhtariyeti-hokand	devlet	anlam	orta	Muhtariyet (özerklik) "Uhuru" (bağımsızlık/özgürlük) diye çevrilmiş	Utawala wa Kujitegemea wa Turkestan (Kokand)	1
+KRONOLOJI_ALMAN_WEIMAR:1920-03-13:0#b	olay_b	cevrilmemis	orta	Deniz Tugayi Turkce birakilmis	Mapinduzi ya Kapp-Lüttwitz: Brigedi ya Wanamaji ya Ehrhardt ilikalia wilaya ya serikali huko Berlin	1
+OLAYLAR_AVMAC_A_1029:1282-12-27:0#b	olay_b	anlam	orta	"Habsburg lehninde" (Habsburg lehine/yararina) "kwa lehen ya Habsburg" (feodal mülk) diye yanlis cevrilmis	... Gmünd, Maribor, Hartberg na Wiener Neustadt kwa faida ya Habsburg	1
+OLAYLAR_DEVLETSIZ_1217:1554-01-01:0#b	olay_b	anlam	orta	"kesin olarak" (kesin biçimde) "moja kwa moja" (dogrudan) olmus; anlam kaymis	Salih Reis aliiteka Tlemcen kabisa, nasaba ikakoma	1
+OLAYLAR_GEZGINLER:1871-03-09:0#b	olay_b	anlam	orta	"ön gezi" yerine "safari ya kumi" (onuncu sefer) yazılmış	Beijing – Gubeikou – Dolon-nor – Dalai-nor (Przhevalsky, safari ya awali)	1
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1220-01-01:0#b	olay_b	ad	orta	Tay "Kitai" diye cevrilmis; Kitai Tay degil (Cin/Cathay anlami), Thai/Wathai olmali	kupanda kiti cha enzi kwa Indraditya katika beylik ya Wathai ya Sukhothai (takriban 1220): kujitenga na utawala wa Khmer na mwanzo wa ufalme wa Wathai	1
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1287-01-01:0#b	olay_b	ad	orta	Tay beyleri "mabey wa Kitai" diye cevrilmis; Kitai Tay degil, Wathai olmali	nchi iligawanywa katika utawala mdogo unaotawaliwa na mabey wa Wathai	1
+OLAYLAR_ORTACAG_IRAN_TURAN:1092-11-19:0#b	olay_b	anlam	orta	"imparatorluk" yerine "himaya" (koruma/himaye) denmis; anlam kaymis	Melikşah afariki Baghdad; milki yake ilienea kutoka Kâşgar hadi Aegean na Yemen	1
+KRONOLOJI_ALMAN_1945_2000:1955-11-12:0#d	olay_d	cevrilmemis	orta	Turkce "Kışlası" eki cevrilmeden birakilmis (Ermekeil Kislasi)	Katika ukumbi wa magari wa Kambi ya Ermekeil huko Bonn	1
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-0599-01-01:0#d	olay_d	anlam	orta	200 ha yerlesimin alanidir; ceviride Mound 1 hekta 200 olarak anlasiliyor	kwenye kilele chake eneo kubwa kuliko hekta 200, ikiwa na Mound 1 yenye urefu wa mita 25	1
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-0999-01-01:0#d	olay_d	anlam	orta	200 ha yerlesimin alanidir; ceviride Mound 1 hekta 200 olarak anlasiliyor	kwenye kilele chake eneo kubwa kuliko hekta 200, ikiwa na Mound 1 yenye urefu wa mita 25	1
+OLAYLAR_ARKEOLOJI_D2_ITALYA_AVRUPA:-2166-01-01:0#d	olay_d	anlam	orta	Bakir Cagi (Calcolithic) Tunc Cagi (Enzi ya Shaba) diye cevrilmis	Makazi yenye ukuta ya Enzi ya Shaba-Mawe (Chalcolithic) na necropolis ya megalithic Iberia Kusini-Mashariki	1
+OLAYLAR_ARKEOLOJI_D2_ITALYA_AVRUPA:-3139-01-01:0#d	olay_d	anlam	orta	Bakir Cagi (Calcolithic) Tunc Cagi (Enzi ya Shaba) diye cevrilmis	Makazi yenye ukuta ya Enzi ya Shaba-Mawe (Chalcolithic) na necropolis ya megalithic Iberia Kusini-Mashariki	1
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	cevrilmemis	orta	Ceviride "macaristan-cumhuriyeti" teknik kimlik cevrilmeden kalmis; kaynakta "Macaristan Cumhuriyeti".	mnyororo wa Jamhuri ya Hungaria unaendelea	1
+OLAYLAR_ORTACAG_BATI_AVRUPA:1201-01-01:0#d	olay_d	bozuk	orta	"kunatarehekewa" Svahilide olmayan bozuk sozcuk (kaynak: 16. yuzyila tarihlenir)	kuunganishwa kivitendo kwa maeneo kama Ravenna, Ancona, Bologna, Ferrara kunahusishwa na karne ya 16	1
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0924-01-01:0#d	olay_d	anlam	orta	"Atlattı" (savuşturdu) ters çevrilmiş: diplomasi tehlikeyi aştı, hayatta kalmadı	Simeon alizingira İstanbul tena mwaka 924; diplomasia ya I. Romanos pia iliepusha hatari hii.	1
+OLAYLAR_ORTACAG_CIN:1270-08-18:0#d	olay_d	anlam	orta	Guanzi Sığlığı (sığ yer/shoal) "Maji Marefu" (uzun/derin sular) diye çevrilmiş; anlam kaymış.	Mmeremeta wa Guanzi (maji ya kina kifupi)	1
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	anlam	orta	Kaynak "amcasi kizi" (kuzen); ceviri "binamu wa baba yake" (babasinin kuzeni) demis.	kama mrithi wake alikuwa ametarajiwa binamu yake Constance	1
+OLAYLAR:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-0684-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ANTIK_YAKIN_DOGU:-2110-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_EK14:1730-09-28:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1231-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_BOZKIR:1240-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#b		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2
+OLAYLAR_ORTACAG_IRAN_TURAN:1097-01-01:0#d		YETIM		Türkçe kaynağı yok (yetim kayıt); denetlenemedi		2

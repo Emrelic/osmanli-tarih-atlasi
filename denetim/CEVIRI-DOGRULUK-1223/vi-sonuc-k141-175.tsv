@@ -1,0 +1,11 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0616-01-01:0#b,OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0620-01-01:2#b,OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0620-01-01:3#b,OLAYLAR_DIN_MUHAMMED_MEKKE_1119:0622-01-01:0#b	olay_b	terim	orta	"nübüvvet" (peygamberlik) "thiên sứ" (melek/elçi) diye çevrilmiş; "năm thứ N của thiên sứ" yerine "năm thứ N của sứ mệnh tiên tri"
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-3001-01-01:0#b,OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-3749-01-01:0#b	olay_b	terim	orta	"anıtsal" (monumental) "tưởng niệm" (anma) diye çevrilmiş; "nghĩa địa tưởng niệm" -> "nghĩa địa quy mô hoành tráng", "kiến trúc đài tưởng niệm" -> "kiến trúc hoành tráng (đại công trình)"
+OLAYLAR_BK_ZINCIR_1024:1192-01-01:0#b	olay_b	anlam	orta	"Begtemür của Ahlatshah" Begtemür Ahlatşah'ın adamı gibi okunuyor; "Ahlatshah Begtemür chiếm Bitlis từ nhà Dilmaçoğulları"
+OLAYLAR_EK3:1689-08-01:0#b	olay_b	cevrilmemis	orta	"Pasarofça" Türkçe kalmış: "Požarevac" (iki yerde)
+OLAYLAR_EK3:1685-08-19:0#b	olay_b	ad	orta	Türkçe ad "Uyvar" kalmış: "Mất Nové Zámky (Uyvar)"
+OLAYLAR_EK3:1689-10-25:0#b	olay_b	ad	orta	Türkçe ad "Fethülislâm" kalmış: "Kladovo (Fethülislâm)"
+OLAYLAR_EK5:1475-01-10:0#b	olay_b	ad	orta	"Rahova" başka bir yer (Bulgaristan); "Thất bại Racova (Vaslui) ở Moldavia"
+OLAYLAR_EK20:1807-07-09:0#b	olay_b	terim	orta	Varşova Dukalığı büyük dükalık değil: "Đại công quốc Warsaw" -> "Công quốc Warsaw"
+OLAYLAR_AVMAC_A_1029:1194-01-01:0#b	olay_b	dil	orta	"để chống biên giới Hungary" anlamsız: "để phòng thủ biên giới giáp Hungary"
+# denetlenen=1400 hatali=13 dogrulanamadi=0

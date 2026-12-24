@@ -1,0 +1,5 @@
+dil	paket	n	parti	id	tur	siddet	hata_turu	aciklama	guven
+es	es_arayuz_02	124	20	(kırpmanın TAMAMI — hâl başına düşen = bu ÷ #; #'de # ms)	arayuz	orta	terim	"tr: kırpma (kırpmanın tamamı, işleme/kırpma süresi); ceviri: ""parpadeo"" (göz kırpma/titreme) yanlış terim olabilir"	dusuk
+es	es_devlet_03	231	97	kongre-polonyasi	devlet	orta	terim	"tr parantezde ""Kraliyet Polonyasi"" (Kingdom of Poland); ceviri ""Polonia rusa"" diye farkli bir ad veriyor"	orta
+es	es_olay_d_16	49	350	OLAYLAR_ORTAASYA1115B:1918-07-14:0#d	olay_d	yuksek	sayi_yil	tr: 12 Temmuz Kizil Arvat'taki cinayet tarihi, hukumet 2 gun sonra (14 Temmuz) kuruldu; ceviri hukumetin kurulusunu 12 Temmuz'a, cinayeti 10 Temmuz'a kaydirmis.	orta
+es	es_olay_d_20	123	376	OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	orta	terim	"tr'de Constance ""amcası kızı"" (kuzen); ceviride ""tía paterna"" (hala/teyze) - akrabalik derecesi degismis"	orta

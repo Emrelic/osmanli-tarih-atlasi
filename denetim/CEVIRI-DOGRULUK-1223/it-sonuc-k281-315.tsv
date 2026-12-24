@@ -1,0 +1,12 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	cevrilmemis	orta	Ham kimlik "la catena macaristan-cumhuriyeti prosegue" kalmış; "la catena della Repubblica d'Ungheria prosegue" olmalı.
+OLAYLAR_EK16:1500-07-14:0#d	olay_d	anlam	orta	"Le città di Brjansk e Severia" Severya bölgesini şehir yapıyor; "Brjansk e le città della Severia, prese nella primavera dello stesso anno" olmalı.
+OLAYLAR_EK3:1689-08-01:0#d	olay_d	ad	yuksek	Pasarofça "Paraćin" diye çevrilmiş (iki yerde); doğrusu "Požarevac (Passarowitz)".
+OLAYLAR_EK3:1690-09-27:0#d	olay_d	ad	yuksek	"la presa di Şehirköy, Paraćin e Güvercinlik": Pasarofça "Požarevac (Passarowitz)" olmalı, Paraćin değil.
+OLAYLAR_EK4:1832-12-21:0#d	olay_d	anlam	orta	"non restava alcuna forza capace di fermarsi tra..." yerine "non restava alcuna forza che si frapponesse tra Costantinopoli e le forze egiziane".
+OLAYLAR_EK5:1594-09-27:0#d	olay_d	cevrilmemis	orta	"Yanıkkale" Türkçe ad olarak kalmış; "Győr (Yanıkkale)" olmalı.
+OLAYLAR_EK5:1595-01-17:0#d	olay_d	cevrilmemis	orta	"İbrâil" yerine "Brăila".
+OLAYLAR_EK5:1598-03-29:0#d	olay_d	cevrilmemis	orta	"Yanıkkale" (iki yerde) yerine "Győr (Yanıkkale)".
+OLAYLAR_EK5:1642-02-26:0#d	olay_d	cevrilmemis	orta	"La fortezza di Azak" yerine "La fortezza di Azov".
+OLAYLAR_EK5:1671-01-01:0#d	olay_d	terim	orta	"al sancak e all'obbligo di campagna": buradaki sancak idarî birim değil bayraktır; "alla bandiera e all'obbligo di campagna" olmalı.
+# denetlenen=1400 hatali=10 dogrulanamadi=0

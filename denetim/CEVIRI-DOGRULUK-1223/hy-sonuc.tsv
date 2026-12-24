@@ -1,0 +1,27 @@
+# dil=hy kayit=15541 kusur=25 (yuksek 3, orta 22); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+OLAYLAR:1571-08-01:0#d	olay_d	yuksek	Süre birimi yanlış: on bir AYLIK kuşatma "on bir YILLIK" (տասնմեկամյա; doğrusu տասնմեկամսյա) olmuş	ancak on bir aylık kuşatmadan sonra	միայն տասնմեկամյա պաշարումից հետո
+OLAYLAR_EK5:1688-10-20:0#b	olay_b	yuksek	Özne-nesne ters okunuyor: püskürtülen Venedik'in kuşatması iken çeviri kuşatmayı Venedik'in püskürttüğünü söylüyor	Venedik'in Eğriboz kuşatmasının püskürtülmesi	Վենետիկի կողմից Էվբեայի (Էղրիբոզ) պաշարման հետ մղումը
+OLAYLAR_EK5:1732-01-08:0#d	olay_d	yuksek	Olumsuzluk kaybı: 'merkeze danışmadan' yerine 'merkezle danışarak' denmiş	merkeze danışmadan bir barış metni imzaladı	կենտրոնի հետ խորհրդակցելով՝ ստորագրեց խաղաղության մի տեքստ
+OLAYLAR_ANTIK_AKDENIZ:-0263-01-01:1#d	olay_d	orta	Ulaç yanlış özneye bağlanmış: yardımı Mamertinler değil Roma konsülü istemiş gibi okunuyor	Mamertinler, ... Roma'dan da yardım isteyince Roma konsülü ... Sicilya'ya geçip	Մեսսանայի մամերտինացիները, ... օգնություն խնդրելով, հռոմեական հյուպատոս Ապպիոս Կլավդիոս Կավդեքսը 264 թ. անցավ Սիցիլիա
+OLAYLAR_ANTIK_YAKIN_DOGU:-0630-01-01:0#d	olay_d	orta	Sin-şum-lişir ve Sin-şar-işkun 'vali' yapılmış, Babil onlara karşı ayaklanmış gibi (kaynak cümle de muğlak)	Babil valileri Sin-şum-lişir ve Sin-şar-işkun'a başkaldırdı	Բաբելոնը ապստամբեց կուսակալներ Սին-շում-լիշիրի և Սին-շար-իշկունի դեմ
+OLAYLAR_AVMAC_A_1029:1282-12-27:0#b	olay_b	orta	'Habsburg lehninde' (Habsburg fiefi) 'Habsburgların lehine' diye çevrilmiş; feodal tımar anlamı kayıp	Hartberg ve Wiener Neustadt Habsburg lehninde	հօգուտ Հաբսբուրգների
+OLAYLAR_AVMAC_A_1029:1500-04-12:0#b	olay_b	orta	Lienz, Linz ile aynı yazılmış (Լինց); iki ayrı şehir karışıyor	Leonhard Lienz'de öldü ... (Lienz ve Doğu Tirol)	Լինցում (Lienz) ... (Լինց և Արևելյան Տիրոլ)
+OLAYLAR_AVMAC_B_1029:1540-07-22:0#d	olay_d	orta	'Kısa süre önce' yerine 'birkaç saat önce' yazılmış; cümle haberi oğul almış gibi okunuyor	doğum haberini kısa süre önce aldığı oğlunu varis bırakarak öldü	մի քանի ժամ առաջ ծննդյան լուրը ստացած որդուն ժառանգորդ թողնելով
+OLAYLAR_AVMAC_B_1029:1809-10-14:0#b	olay_b	orta	Lienz yerine Linz okunur (Լինց); yer adı karışmış	(Villach, Tarvis, Lienz)	(Ֆիլախ, Տարվիս, Լինց)
+OLAYLAR_AVMAC_B_1029:1809-10-14:0#d	olay_d	orta	Lienz (Doğu Tirol) 'Linz' diye yazılmış, yer adı karışmış	Villach ve Doğu Tirol'de Lienz dahil	Ֆիլախը և Արևելյան Տիրոլի Լինցը
+OLAYLAR_EK17:1647-01-01:0#d	olay_d	orta	"amber" (güzel koku maddesi) kehribar taşı olarak çevrilmiş	samur kürkü ve amber merakı	սամուրե մուշտակի և սաթի հանդեպ կիրքը
+OLAYLAR_EK17:1686-08-30:0#b	olay_b	orta	'Anabolu'nun Venedik'e kaybı' 'Venedik'i kaybeden/kaybetmiş Nafplion' diye okunuyor; özne-nesne bozuk	Anabolu'nun (Nauplion) Venedik'e kaybı	Վենետիկին կորցրած Նաֆպլիոնը
+OLAYLAR_EK5:1715-07-20:0#b	olay_b	orta	Yer adı yanlış: Anabolu (Nauplion) "Anapoli" diye yazılmış (Նավպլիոն olmalı)	Anabolu'nun fethi	Անապոլիի նվաճումը
+OLAYLAR_EK6:1535-09-22:0#b	olay_b	orta	"Osmanlı tutumu" (elde tutma/hâkimiyet) "yönelim" (կողմնորոշում) diye çevrilmiş, anlam kaymış	Osmanlı tutumu 1534-35'te sona erdi	օսմանյան կողմնորոշումն ավարտվեց 1534-35 թթ.
+OLAYLAR_EK7:1553-12-01:0#d	olay_d	orta	Suçlama değişmiş: malları kendisinin yağmalaması yerine yağmaya izin vermesi denmiş	rüşvet karşılığı Müslümanların mallarını yağmaladığı	կաշառքի դիմաց թույլ է տվել կողոպտել մուսուլմանների ունեցվածքը
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	orta	Akrabalık derecesi farklı: 'torununun torunu' yerine 'torununun oğlu' (kaynak metin de denetlenmeli; tarihen çeviri doğru olabilir)	torununun torunu II. George Tupou	նրա ծոռ Գեորգ Տուպոու II-ը
+OLAYLAR_EK:1328-01-01:0#b	olay_b	orta	Kişi adı yanlış yazılmış: Akça Koca "Koca" kısmı "Ջոջա" olmuş (Քոջա olmalı)	Akça Koca	Աքչա Ջոջան
+OLAYLAR_GEZGINLER:0921-06-21:0#d	olay_d	orta	Kişi adı bozulmuş: er-Ressî, Ռաուսի (Rausi) olmuş	Sevsen er-Ressî	Սևսեն ար-Ռաուսիի
+OLAYLAR_GEZGINLER:1498-08-29:0#d	olay_d	orta	Özne-nesne: Portekizliler rehine alınmışken çeviri Portekizlilerin rehine aldığını söylüyor	Portekizli rehineler alındı	պորտուգալացիները պատանդներ վերցրին
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1266-01-01:0#b	olay_b	orta	Cümle bozuk: özne iki kez (Moğollar ... Memlükler), ulaç yan cümlesi ana cümleye bağlanmıyor	Moğollar Memlüklere yenilip İran'a çekilince Memlükler Kilikya'ya saldırıp	Մոնղոլները, մամլուքներին պարտվելով և Իրան նահանջելով, մամլուքները հարձակվեցին
+OLAYLAR_ORTACAG_CIN:0577-01-17:0#d	olay_d	orta	Akrabalık yanlış: "kuzeni" yerine "yeğeni (erkek kardeş oğlu)"	kuzeni An De Prensi Yanzong'u	իր եղբորորդի Ան Դեի իշխան Յանցզունին
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	orta	Suikast 'cinayete teşebbüs' (մահափորձ) diye çevrilmiş; ölümle biten suikast anlamı bozulmuş	ölümün sebebini (suikast)	մահվան պատճառը (մահափորձ)
+OLAYLAR_ORTACAG_CIN:1100-02-23:0#d	olay_d	orta	"oğulsuz öldü" anlamsız sözcükle verilmiş (անուրդ); anlaşılmıyor	Zhezong oğulsuz öldü	Չժեցզունը անուրդ մահացավ
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	orta	Akrabalık farklı: kaynakta "amcası kızı" (kuzen), çeviride "halası" (kaynağın kendi olgusu da ayrıca kontrol edilmeli)	halefi olarak amcası kızı Constance	որպես հաջորդ նախատեսված էր նրա հորաքույր Կոնստանցիան
+OLAYLAR_T5_1000B:1176-09-17:0#b	olay_b	orta	"Boşalttı" fiili "ազատեց" (kurtardı/özgürleştirdi) diye çevrilmiş; Bizans şehri terk etmek yerine kurtarmış gibi okunuyor	Bizans Dorylaion'u boşalttı	Բյուզանդիան ազատեց Դորիլեոնը

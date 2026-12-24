@@ -1,0 +1,9 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1208-07-16:0#d	olay_d	cevrilmemis	orta	Kişi adları Japonca metinde Türkçe yazımıyla kalmış: Tâceddin Yıldız → タージュッディーン・ユルドゥズ, Nâsırüddin Kabâce → ナースィルッディーン・カバーチャ (metindeki öteki Yıldız geçişleri de ユルドゥズ)
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1221-01-01:0#d	olay_d	cevrilmemis	orta	Adlar Türkçe/Latin kalmış: Barak → バラク, Alâeddin Muhammed → アラーウッディーン・ムハンマド, Gıyâseddin Pîrşah → ギヤースッディーン・ピール・シャー, Kutluğ Han → クトルグ・ハン, Kutluğhan朝 → クトルグ・ハン朝
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1246-06-10:0#d	olay_d	cevrilmemis	orta	Adlar Türkçe/Latin kalmış: Alâeddin Mesud Şah → アラーウッディーン・マスウード・シャー, Mahmûd Nâsırüddin → ナースィルッディーン・マフムード, Kutluğ Han → クトルグ・ハン, Bahâeddin Balaban → バハーウッディーン・バルバン, Uluğ Han → ウルグ・ハン
+OLAYLAR_EK5:1877-07-19:0#d	olay_d	anlam	orta	"ロシア軍がイスタンブルへの道を断つのを阻むため" ifadesi Rusların yolu kestiği anlamına geliyor; öneri: ドナウを渡ったロシア軍のイスタンブルへの進路を遮るため、ヴィディンからプレヴェンへ進軍した
+# (VLE 'Talino istorija' # der)	arayuz	ad	orta	Talino istorija = Tallinn tarihi (Litvanca); #年(VLE『タリン史』は#と記す) — şu anki タリノ史 yanlış yer adı
+# Ekim - Kasım #	arayuz	yil_sayi	orta	Gün numarası Kasım'a kaymış (10月〜11月#日); #2年10月#1日〜11月
+#-# Haziran #	arayuz	dil	orta	Bozuk tarih sırası "#-# 6月 #" (gün-ay-yıl, 年/日 yok); #3年6月#1-#2日
+# denetlenen=1200 hatali=7 dogrulanamadi=0

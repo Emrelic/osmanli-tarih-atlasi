@@ -1,0 +1,4 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+OLAYLAR_P0063:1724-09-11:0#d	olay_d	anlam	orta	"geri püskürtüldüğü" yanlış çevrilmiş: "geri oturduğu" (geri oturmaq) anlamı bozuyor.	İşğal dövründə Rusların İran daxilində silahla geri qovulduğu nadir hadisələrdən biridir.
+OLAYLAR_P0063:1738-08-17:0#d	olay_d	tarih_sayi	orta	Kaynakta "1738 ilkbaharında"; çeviride "yayında" (yaz) yazılmış, mevsim değişmiş.	1738-ci ilin yazında yürüşə çıxan Osmanlı ordusu
+OLAYLAR_P0068B:1790-01-01:0#d	olay_d	anlam	orta	"geri püskürtüldü" yanlış çevrilmiş: "geri oturduldu" anlamsız/yanlış.	sürətlə geri oturduldu -> sürətlə geri çəkilməyə məcbur edildi (geri dəf edildi)

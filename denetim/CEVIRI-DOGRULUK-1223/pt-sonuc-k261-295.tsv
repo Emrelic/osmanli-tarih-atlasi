@@ -1,0 +1,5 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_EK4:1841-02-25:0#d	olay_d	cevrilmemis	orta	Yer adları Türkçe kalmış (Kandiye/Girit, Şam, Kudüs, Yafa, Antakya, Tarsus): "Cândia (Creta), Damasco, Jerusalém, Jafa, Antioquia, Tarso" yazılmalı
+OLAYLAR_EK5:1754-12-13:0#d	olay_d	anlam	orta	"recuperou os territórios perdidos pelo Tratado de Belgrado" anlamı ters; doğrusu: "que recuperou, pelo Tratado de Belgrado, territórios perdidos"
+OLAYLAR_EK:1898-12-22:0#d	olay_d	cevrilmemis	orta	Sondaki yer adları Türkçe kalmış: "Kandiye (Girit), Hanya" yerine "Cândia (Creta), Chania"
+# denetlenen=1400 hatali=3 dogrulanamadi=0

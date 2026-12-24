@@ -1,0 +1,55 @@
+# dil=bn kayit=15586 (arayuz 2379, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=178 bayrakli_kayit=52 oran=0.33% yuksek=12 orta=16 dusuk=25 sure=3.9s | sayi_kaybi=17 cevrilmemis=16 yabanci_betik=11 betik_uyumsuz=6 cok_kisa=2 yil_degisimi=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+OLAYLAR_2S_0919:1861-01-01:0#b	olay_b	betik_uyumsuz	yuksek	El-Hâc Ömer'in Fûlânîleri Cenne'yi aldı	El-Hâc Ömer-এর Fulani-রা Djenné দখল করল
+OLAYLAR_ANTIK_AKDENIZ:-0391-01-01:0#b	olay_b	betik_uyumsuz	yuksek	Korint Argos ile birleşti (Argos–Korint isopolitesi)	Korinthos Argos-এর সঙ্গে যুক্ত হলো (Argos-Korinthos isopoliteia)
+OLAYLAR_DUNYA_BOLGE_1109:1648-05-16:0#b	olay_b	betik_uyumsuz	yuksek	Hmelnitski ayaklanması başladı — Sarı Sular	Khmelnytsky বিদ্রোহ শুরু — Zhovti Vody
+OLAYLAR_T5_1000A:1174-01-01:0#b	olay_b	betik_uyumsuz	yuksek	İldenizli Pehlivan Tebriz'i aldı	İldenizli Pehlivan Tebriz নিলেন
+OLAYLAR_T5_1000A:1205-01-01:0#b	olay_b	betik_uyumsuz	yuksek	İldenizli Ebû Bekir Merâga'yı aldı	İldenizli Ebû Bekir Merâga নিলেন
+#, # Ajaw # Pax (December #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Pax (December #, #)	#, # Ajaw # Pax (December #, #)
+#, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+OLAYLAR_GEZGINLER:1861-10-26:0#b	olay_b	cevrilmemis	yuksek	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Cree	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Cree
+OLAYLAR_GEZGINLER:1871-05-15:0#b	olay_b	cevrilmemis	yuksek	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+Yerleşim yerleri	arayuz	cok_kisa	orta	Yerleşim yerleri	বসতি
+dulefi	devlet	cok_kisa	orta	Dülefîler (Delefîler / Dulafidler)	দুলাফিদ
+OLAYLAR_EK14:1650-01-01:0#d	olay_d	sayi_kaybi	orta	İltizam usulü (vergi tahsilinin bir bedel karşılığında özel şahıslara ihalesi) 15. yüzyılı	eksik: 15,16 | ইলতিজাম পদ্ধতি (কর আদায় মূল্যের বিনিময়ে ব্যক্তিবিশেষকে ইজারা দেওয়া) পঞ্চ
+OLAYLAR_EK14:1794-06-01:0#d	olay_d	sayi_kaybi	orta	TDV'nin Esnaf maddesine göre, kuruluşundan itibaren ahî teşkilatıyla iç içe geçen Osmanlı 	eksik: 18,19 | টিডিভি (TDV)-র ‘এসনাফ’ (কারিগর) নিবন্ধ অনুযায়ী, প্রতিষ্ঠার সময় থেকে আখি স
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # জানুয়ারি # (জুলিয়ান; 居攝三年/初始元年 #-তম মাস 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # জুলাই # (TDV-র সারাংশ; ESBE «Брянская флотилия» # জুলাই পুরোনো পঞ্জিকা = # জু
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | সেপ্টেম্বর # (TDV; ESBE «Хотин» # বলে)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Tongguan পতনের তিন দিন পর (甲午) Xuanzong 'আমি স্বয়ং অভিযানে যাচ্ছি' ফরমান জারি করে
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | তিব্বত zanpu-র মৃত্যু Huichang-এর দ্বিতীয় বছরে (842) ঘটে; 12ম মাসে তিব্বতী দূত Lu
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | 10ম মাসের 戊寅 দিনে Yue Fei ও Zhang Xian Dali কারাগারে নিক্ষিপ্ত হয়ে জিজ্ঞাসাবাদের 
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | দা চাংহে (大長和) রাজ্য
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | দা তিয়ানশিং (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | দা ইনিং (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | হুনান উপিং শাসন (武平軍; ওয়াং কুই – ঝৌ শিংফেং)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | উয়েইউ সেনাবাহিনী শাসন (威武軍; লি রেনদা, ফুঝৌ)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | প্রথম হাত্তুশিলি (আনু. 1650-1620) টরাস পার হয়ে উত্তর সিরিয়ায় অভিযান করলেন
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+occaneechi	devlet	cevrilmemis	dusuk	Occaneechi	Occaneechi
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_2S_0919:1399-02-13:0#d	olay_d	sayi_kaybi	dusuk	Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'	eksik: 200000 | Pisa-র সিনিওর Gherardo Appiani শহরটি ২,০০,০০০ ফ্লোরিনের বিনিময়ে মিলানের শ
+OLAYLAR_ANTIK_AKDENIZ:-1449-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Minos IB sonunda (MÖ 15. yüzyıl ortası) Girit'teki saray merkezleri ve villalar yıkıma	eksik: 15 | Late Minoan IB-র শেষে (খ্রিস্টপূর্ব পঞ্চদশ শতকের মাঝামাঝি) ক্রিটের প্রাসাদকেন্
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | মিলার লিখেছেন, ১৩৯৩–১৩৯৪ সালের উসমানীয় অভিযানে ১৩৯৪ সালের ফেব্রুয়ারিতে সালোন
+OLAYLAR_EK14:1425-01-01:0#d	olay_d	sayi_kaybi	dusuk	Uzun yıllar Bursa kadılığı yapan âlim Molla Fenârî'nin 1425'te Bursa müftülüğüne tayini, T	eksik: 16 | দীর্ঘ বছর বুরসার কাজি থাকা আলিম মোল্লা ফেনারির 1425 সালে বুরসার মুফতি পদে নিয়
+OLAYLAR_EK14:1548-06-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılda Avrupalıların ticarî ağırlık merkezi Şam'dan Halep'e kaydı. Bu değişimin somu	eksik: 16 | ষোড়শ শতকে ইউরোপীয়দের বাণিজ্যিক ভারকেন্দ্র দামেস্ক থেকে আলেপ্পোয় সরে যায়। এ
+OLAYLAR_EK16:1667-02-09:0#d	olay_d	sayi_kaybi	dusuk	1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes	eksik: 135 | 1654-1667 সালের পোলিশ-রুশ যুদ্ধ শেষ করা আন্দ্রুসোভো যুদ্ধবিরতি সাড়ে 13 বছরের
+OLAYLAR_EK5:1474-01-01:0#d	olay_d	sayi_kaybi	dusuk	Gedik Ahmed Paşa'nın 1474'te Karamanoğulları'nı sona erdirmesiyle Kayseri Osmanlı idaresin	eksik: 15 | গেদিক আহমেদ পাশার 1474 সালে কারামানোগুল্লারি বংশের অবসানের ফলে কায়সেরি অটোমান
+OLAYLAR_EK6:1795-04-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin Kuveyt maddesine göre iskeleyi Necid'den gelen Utûb kabilesi 18. yüzyıl başında ku	eksik: 18 | TDV-এর কুয়েত ভুক্তি অনুযায়ী বন্দরটি নাজদ থেকে আসা উতুব গোত্র অষ্টাদশ শতকের শ
+OLAYLAR_EK7:1552-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV İslâm Ansiklopedisi'nin Tâun maddesine göre, İslâm dünyasını etkileyen 16. yüzyıl salg	eksik: 16 | TDV ইসলাম বিশ্বকোষের তাউন ভুক্তি অনুযায়ী ইসলামি বিশ্বকে প্রভাবিত ষোড়শ শতকের 
+OLAYLAR_EK7:1739-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin "Tâun" maddesine göre, İslam coğrafyasında 1739-1743 yılları arasında etkili olan 	eksik: 18 | TDV-এর 'Tâun' ভুক্তি অনুযায়ী ইসলামি অঞ্চলগুলোতে 1739-1743 সালের মধ্যে প্রভাব 
+OLAYLAR_EK:1479-01-25:0#d	olay_d	sayi_kaybi	dusuk	16 yıllık Osmanlı-Venedik savaşı bitti; İşkodra ve Arnavutluk kıyıları Osmanlı'da kaldı. A	eksik: 16 | ষোলো বছরের অটোমান-ভেনিস যুদ্ধ শেষ হলো; ইশকোদ্রা ও আলবেনিয়ার উপকূল অটোমানদের হ
+OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | আন্দালুসীয় লেখক ইবনে জুবায়ের হজের উদ্দেশ্যে গ্রানাডা থেকে যাত্রা করেন এবং তা
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | ১৮০৩ সালে ইরকুটস্ক গুবের্নিয়া ইরকুটস্ক, নিজনেউদিনস্ক, ভেরখনেউদিনস্ক, কিরেনস্ক
+OLAYLAR_ORTACAG_BATI_AVRUPA:1201-01-01:0#d	olay_d	sayi_kaybi	dusuk	Alman imparatoru IV. Otto, 1201 Neuss kapitülasyonuyla Radicofani'den Ceperano geçidine ka	eksik: 16 | জার্মান সম্রাট চতুর্থ অটো 1201 সালের নয়স সমর্পণপত্রে রাদিকোফানি থেকে চেপারানো
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1097-01-01:0#d	olay_d	sayi_kaybi	dusuk	11. yüzyıl ortasındaki pataria hareketi ve kilise reformu mücadelesinin ardından Milano Ko	eksik: 11 | একাদশ শতকের মাঝামাঝি পাতারিয়া আন্দোলন ও চার্চ সংস্কার সংগ্রামের পর মিলান কমিউ

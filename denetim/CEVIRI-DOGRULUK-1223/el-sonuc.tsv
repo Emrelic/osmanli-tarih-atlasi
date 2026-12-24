@@ -1,0 +1,54 @@
+# dil=el kayit=15586 kusur=52 (yuksek 8, orta 44); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+OLAYLAR_2S_0918:1881-03-26:0#d	olay_d	yuksek	Kalas (Galați) yerine başka şehir olan Călărași yazılmış	Yaş, Kalas, İbrail, Köstence	Ιάσιο, Calaraşi, Βραΐλα, Κωνστάντζα
+OLAYLAR_FRANSA_KONTROL_1027:1861-02-02:0#d	olay_d	yuksek	Özne-nesne ters: Piyemonte-Sardunya'nın (Nice'i) devri yerine Piyemonte-Sardunya'nın Fransa'ya devredildiği yazılmış	Piyemonte-Sardunya'nın 1860'ta Nice ile birlikte Fransa'ya devrinin ardından	Μετά τη μεταβίβαση του Πεδεμοντίου-Σαρδηνίας το 1860 στη Γαλλία μαζί με τη Νίκαια
+OLAYLAR_P0049:1920-10-30:0#d	olay_d	yuksek	Özne-nesne ters: Kars Ermenilerden alınmıştı; çeviri "Ermeniler tarafından alınmıştı" diyor	şehir ilk kez Nisan 1918'de Ermenilerden alınmıştı	η πόλη είχε ληφθεί για πρώτη φορά από τους Αρμενίους τον Απρίλιο του 1918
+OLAYLAR_P0055:1799-12-28:0#b	olay_b	yuksek	Özne tersine döndü: "Fransızlardan geri alma" yerine "Fransızlarca geri alma"	Arîş'in Fransızlardan geri alınması	Η ανακατάληψη του Αρίς από τους Γάλλους
+OLAYLAR_P0057:1534-01-01:0#b	olay_b	yuksek	Özne tersine döndü: kaleler Safevîlerden alınmışken Safevîlerce alınmış deniyor	Safevîlerden alındı	καταλήφθηκαν από τους Σαφαβίδες
+OLAYLAR_P0057:1534-01-01:0#d	olay_d	yuksek	Özne-nesne ters: kaleler Safevîlerden alındı; çeviri "Safevîler tarafından alındı" diyor	Pasin, Şüregel ve Oltu kaleleri Safevîlerden alındı	τα κάστρα Πασίν, Σουρεγκέλ και Όλτου μεταξύ Ερζερούμ και Καρς καταλήφθηκαν από τους Σαφαβίδες
+OLAYLAR_P0063:1737-10-16:0#b	olay_b	yuksek	Özne tersine döndü: Niş'i Avusturya geri almış gibi	Niş'in Avusturya'dan geri alınışı	Ανακατάληψη του Νις από την Αυστρία
+OLAYLAR_P0063:1738-08-17:0#b	olay_b	yuksek	Özne tersine döndü: Adakale'yi Avusturya almış gibi	Adakale'nin Avusturya'dan alınışı	Κατάληψη του Αντακαλέ από την Αυστρία
+Ağustos # başı (# Temmuz'da başlayan yirmi beş günlük kuşatmanın sonunda)	arayuz	orta	Gün numarası yıl gibi çevrilmiş ('# Temmuz'da' = ayın #. günü)	# Temmuz'da başlayan	που άρχισε τον Ιούλιο #
+Eylül # [yalnız ay teyitli; t #-#-# gün yer tutucusu — TDV «Estergon» yalnız Eylül # verir, ÇELİŞKİ-# Macaristan hattı]	arayuz	orta	"Gün yer tutucusu" "gün yerleştirme" olmuş; günün geçici/temsilî olduğu kaydı kayboluyor	gün yer tutucusu	τοποθέτηση ημέρας
+F hukukî ve tanınmış (düz, en kalın) · E hukukî (düz) · D fiilî, hukuken geçersiz (sık kesik, soluk)	arayuz	orta	Çizgi stili "düz" (kesiksiz) yerine "doğru/eğrisiz" anlamında çevrilmiş	(düz, en kalın) · E hukukî (düz)	(ευθεία, πιο παχιά) · E νομικό (ευθεία)
+KRONOLOJI_ALMAN_962_1337:1077-03-15:0#d	olay_d	orta	"Karşı kral" (Gegenkönig) "naip/kral vekili" anlamına gelen sözcükle çevrilmiş	Rudolf'u karşı kral seçti	τον δούκα της Σουηβίας Rudolf αντιβασιλιά
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-1346-01-01:0#b	olay_b	orta	Türkçe 'Geyik Taşı-Hirigsuur' Yunanca metinde çevrilmeden bırakılmış	Geyik Tasi-Hirigsuur Kompleksi	Σύμπλεγμα Deer Stone-Khirigsuur (Geyik Taşı-Hirigsuur)
+OLAYLAR_AVMAC_B_1029:1555-01-01:0#b	olay_b	orta	Özne-nesne ters okunuyor: Salzburg geri almış gibi (Salzburg'dan alınmalı)	Ptuj (Pettau) Salzburg'dan geri alınıp	Το Ptuj (Pettau) ανακτήθηκε από το Σάλτσμπουργκ
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	orta	Türkçe iç kimlik Yunanca metne çevrilmeden sızmış	Macaristan Cumhuriyeti zinciri sürer	η αλυσίδα macaristan-cumhuriyeti συνεχίζεται
+OLAYLAR_EK16:1304-01-01:0#b	olay_b	orta	Özne-nesne ters okunuyor: 'πάρθηκε από το Ηγεμόνευμα του Σμολένσκ' = Smolensk aldı; Smolensk'ten alınmalı	Mozhaysk Smolensk Knezliği'nden alınarak	Το Μοζάισκ πάρθηκε από το Ηγεμόνευμα του Σμολένσκ
+OLAYLAR_EK17:1738-08-01:0#b	olay_b	orta	'Habsburg elinden geri alındı', 'από' yüzünden 'Habsburglar geri aldı' diye okunuyor; alan-veren belirsiz/ters	Semendire'nin Habsburg elinden geri alınışı	Η ανάκτηση του Σμεντέρεβο από τους Αψβούργους
+OLAYLAR_EK5:1288-01-01:0#b	olay_b	orta	Yer adı karışmış: Karacahisar 'Καραχισάρ' (Karahisar) olmuş; Καρατζαχισάρ olmalı	Karacahisar'ın fethi	Κατάκτηση του Καραχισάρ
+OLAYLAR_EK5:1415-06-01:0#b	olay_b	orta	Özne-nesne ters okunuyor: 'Cüneyd Bey'den alınışı', 'Cüneyd Bey tarafından alınışı' gibi (από = fail)	İzmir'in Aydınoğlu Cüneyd Bey'den alınışı	Κατάληψη της Σμύρνης από τον Αϊδινογλού Τζουνέιντ Μπέη
+OLAYLAR_EK5:1515-05-19:0#b	olay_b	orta	Özne-nesne ters okunuyor: 'κατάκτηση ... από τους Σαφαβίδες' = Safevîlerin fethi; 'Safevîlerden' alınması anlatılmalı	Kemah Kalesi'nin Safevîler'den fethi	Κατάκτηση του Φρουρίου του Κεμάχ από τους Σαφαβίδες
+OLAYLAR_EK5:1555-09-27:0#b	olay_b	orta	Özne-nesne ters okunuyor: İspanyolların geri alması gibi	Bicâye'nin (Bougie) İspanyollardan alınması	Ανάκτηση της Μπιτζάγιε (Bicâye, Bougie) από τους Ισπανούς
+OLAYLAR_EK5:1566-04-14:0#b	olay_b	orta	Özne-nesne ters okunuyor: Sakız'ı Cenevizliler almış gibi	Sakız'ın Cenevizlilerden alınışı	Κατάληψη της Χίου από τους Γενουάτες
+OLAYLAR_EK5:1622-04-23:0#b	olay_b	orta	Özne-nesne ters okunuyor: Portekizliler geri almış gibi	Hürmüz'ün Portekizlilerden alınması	Η ανάκτηση του Ορμούζ από τους Πορτογάλους
+OLAYLAR_EK5:1642-02-26:0#b	olay_b	orta	Özne-nesne ters okunuyor: Kazaklar geri almış gibi	Azak Kalesi'nin Kazaklardan geri alınışı	Ανάκτηση του Φρουρίου του Αζάκ από τους Κοζάκους
+OLAYLAR_EK5:1708-04-04:0#b	olay_b	orta	Özne-nesne ters okunuyor: İspanyollar ele geçirmiş gibi	Vahran (Oran) ve Mersalkebîr'in İspanyollardan alınışı	Κατάληψη του Βαχράν (Οράν) και του Μερσαλκεμπίρ από τους Ισπανούς
+OLAYLAR_EK5:1798-10-23:0#b	olay_b	orta	Özne-nesne ters okunuyor: Preveze'yi Fransızlar almış gibi	Preveze'nin Fransızlardan alınışı	Η κατάληψη της Πρέβεζας από τους Γάλλους
+OLAYLAR_EK5:1905-04-01:0#b	olay_b	orta	Özne-nesne ters okunuyor: San'a'yı İmam Yahyâ kaybetmiş gibi	San'a'nın İmam Yahyâ'ya kaybı	Απώλεια της Σανάα από τον Ιμάμη Γιαχιά
+OLAYLAR_EK8:1893-02-18:0#d	olay_d	orta	Akrabalık derecesi değişmiş: "torununun torunu" (iki kuşak sonrası torun) "torun çocuğu" (büyük torun) olmuş	torununun torunu II. George Tupou	ο δισέγγονός του Γεώργιος Β΄ Τουπού
+OLAYLAR_EK9:1741-06-20:0#b	olay_b	orta	Özne-nesne ters okunuyor: Tabarka'yı Cenevizliler almış gibi	Tabarka'nın Cenevizlilerden alınması	Η κατάληψη της Ταμπάρκα από τους Γενουάτες
+OLAYLAR_LAB19_2S_P4:1833-07-28:0#d	olay_d	orta	Yardım isteyen yalnız Hadarî kesim iken çeviride her iki kesim yardım istemiş (çoğul fiil)	Fransız garnizonundan yardım isteyen Hadarî kesimle Kuloğlu (Kergalî) kesim arasındaki çekişme	μεταξύ της παράταξης Hadari και της παράταξης Kuloğlu (Kergali), που ζήτησαν βοήθεια από τη γαλλική φρουρά
+OLAYLAR_OK109:1918-10-31:0#d	olay_d	orta	'aslî cumhurbaşkanı' (asıl/kalıcı) 'geçici cumhurbaşkanı' diye ters çevrilmiş	Károlyi 11 Ocak 1919'da aslî cumhurbaşkanı seçildi	ο Κάρολι εξελέγη προσωρινός πρόεδρος της δημοκρατίας στις 11 Ιανουαρίου 1919
+OLAYLAR_OK109:1919-08-03:0#d	olay_d	orta	1918 yılı düşmüş; metindeki tek yıl 1919 olduğu için Sırp/Fransız girişi 1919 sanılabilir	14 Kasım 1918'de Sırp, Aralık başında da Fransız birliklerinin	στις 14 Νοεμβρίου και γαλλικές στις αρχές Δεκεμβρίου
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0960-03-03:0#b	olay_b	orta	Fas şehri ülke adı (Μαρόκο) olarak çevrilmiş; Fâtımîler Fez şehrini aldı	Fas ve Sicilmâse'yi ele geçirir	καταλαμβάνουν το Μαρόκο και τη Σιτζιλμάσα
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0993-02-26:0#b	olay_b	orta	Fas şehri ülke adı (Μαρόκο) olarak çevrilmiş; geri alınan yer Fez olmalı	Fas'ı geri alır	ανακτά το Μαρόκο
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0985-01-01:0#b	olay_b	orta	Fas şehri ülke adı (Μαρόκο) olarak çevrilmiş; ordu Fez ve Sicilmâse'ye gönderildi	Fas ve Sicilmâse'ye gönderdiği ordu	στο Μαρόκο και στη Sijilmasa
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1070-01-01:0#b	olay_b	orta	Fas şehri ülke adı (Μαρόκο) olarak çevrilmiş; Yûsuf b. Tâşfîn Fez'i aldı	Fas'ı alır, Mağrâve emirliği sona erer	καταλαμβάνει το Μαρόκο
+OLAYLAR_ORTACAG_IRAN_TURAN:1104-12-21:0#b	olay_b	orta	"Oğlu II. Melikşah" yerine "II. Melikşah'ın oğlu" okunuyor	oğlu II. Melikşah'ı bertaraf edip	εξουδετέρωσε τον γιο του Β΄ Μελίκσαχ
+OLAYLAR_SEHIR_ILK:1593-01-01:0#d	olay_d	orta	Çevrilmemiş Türkçe sözcük: "Hetmanlık" Yunanca metinde Türkçe bırakılmış	Bu tarihte «Hetmanlık» henüz yoktur (1648)	Την εποχή αυτή το «Hetmanlık» δεν υπάρχει ακόμη (1648)
+Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin.	arayuz	orta	"Yerleşim" burada ekran yerleştirmesi/konumlandırma; "yerleşim yeri" (οικισμός) diye çevrilmiş	Yerleşim: olay mahalli	Οικισμός: ο τόπος του γεγονότος
+ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.	arayuz	orta	"Satırın ipucu" (araç ipucu) "satırın tavsiyesi" olmuş; tarih sınırları da toprak sınırı (σύνορα) diye çevrilmiş	ay kesinliğindeki sınırlar ... satırın ipucunda	τα σύνορα με ακρίβεια μήνα ... στη συμβουλή της γραμμής
+bu gün taralı	arayuz	orta	"Taralı" (çizgilerle taranmış alan) "taslağı çiziliyor" anlamında çevrilmiş	bu gün taralı	η ημέρα αυτή σκιαγραφείται
+hawaii-seflikleri	devlet	orta	"Şeflikler" (kabile reisliği) "şeyhlikler" (Σεϊχοσύνες) diye çevrilmiş	Hawaii Şeflikleri	Σεϊχοσύνες της Χαβάης
+kime/kimden ADAYDIR (ekrandan okundu). Kesin kime/kimden/f/t'yi kontrol K#-K# ÖLÇER.	arayuz	orta	İkinci cümlede özne-nesne ters okunuyor (değerler K#-K#'yi ölçüyor gibi); "kontrol" sözcüğü düşmüş	Kesin kime/kimden/f/t'yi kontrol K#-K# ÖLÇER	Το οριστικό kime/kimden/f/t ΜΕΤΡΑ το K#-K#
+nyamvezi	devlet	orta	Şeflik (kabile reisliği) "şeyhlik" olarak çevrilmiş	Nyamvezi Şeflikleri	Σεϊχοσύνες των Νιαμβέζι
+rarotonga	devlet	orta	Şeflik (kabile reisliği) "şeyhlik" olarak çevrilmiş	Cook Adaları Şeflikleri/Krallığı	Σεϊχοσύνες/Βασίλειο
+serbedariler	devlet	orta	Hanedan adı bozuk biçimde (nötr çoğul, anlaşılmaz) verilmiş	Serbedârîler	Σερμπεντάρια
+tahiti	devlet	orta	Şeflik (kabile reisliği) "şeyhlik" olarak çevrilmiş	Cemiyet Adaları Şeflikleri	Σεϊχοσύνες της Ταϊτής
+taino-seflikleri	devlet	orta	Şeflik "şeyhlik" olarak çevrilmiş	Taíno Şeflikleri (Cacicazgos)	Σεϊχοσύνες των Ταΐνο
+tairona	devlet	orta	Şeflik "şeyhlik" olarak çevrilmiş	Tairona Şeflikleri	Σεϊχοσύνες των Ταϊρόνα
+tanesi bu antlaşmayla boşaltıldı (haritada sahibi değişmediği için ayrıca el değiştirmiş görünmez)	arayuz	orta	"tanesi" (sayıdan sonra "X tanesi") "αριθμός" diye çevrilmiş; cümle anlamsız ("12 αριθμός εκκενώθηκαν")	tanesi bu antlaşmayla boşaltıldı	αριθμός εκκενώθηκαν με αυτή τη συνθήκη
+⚠️ Siyasî katman kapalı — tarama şu an görünmüyor.	arayuz	orta	"tarama" (haritadaki taralı dolgu) "tarayıp inceleme/scan" anlamında σάρωση diye çevrilmiş	tarama şu an görünmüyor	η σάρωση δεν φαίνεται τώρα
+🗺 İsyan taraması (Eflak · Boğdan · Erdel)	arayuz	orta	"tarama" (isyan alanlarının taralı gösterimi) "tarama/scan" anlamında σάρωση diye çevrilmiş	İsyan taraması	Σάρωση εξεγέρσεων

@@ -1,0 +1,14 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_EK5:1724-06-24:0#d	olay_d	anlam	orta	Cümle, Hazar kıyıları Rusya'ya ve Gürcistan'a bırakıldı diye okunuyor. Öneri: کرانه‌های باختری و جنوبی دریای خزر به روسیه؛ و گرجستان، شیروان، آذربایجان و شهرهای ایران غربی به دولت عثمانی واگذار شد.
+OLAYLAR_EK7:1656-03-04:0#d	olay_d	anlam	orta	Sadrazamın kendisinin sürgünü önerilmiş gibi okunuyor. Öneri: پیشنهاد صدراعظم زورنازن مصطفی پاشا دربارهٔ مصادره و تبعید پذیرفته نشد.
+OLAYLAR_EK:1393-06-17:1#d	olay_d	ad	orta	Lofça "لوچ" yazılmış (Farsçada "şaşı" demek); doğrusu لوفچا.
+OLAYLAR_EK:1461-06-01:0#d	olay_d	ad	orta	Candaroğlu "چندارداوغلو" yazılmış (bütün geçişler); doğrusu جاندارداوغلو / جاندارداوغلوها.
+OLAYLAR_FRANSA_KONTROL_1027:1861-02-02:0#d	olay_d	anlam	orta	Piyemonte-Sardunya'nın kendisi Fransa'ya devredilmiş gibi okunuyor. Öneri: پس از آنکه پیمونت-ساردینیا در 1860 (این سرزمین‌ها را) همراه با نیس به فرانسه واگذار کرد، ...
+OLAYLAR_KI117:1684-11-03:0#d	olay_d	ad	orta	Budin "بوده" yazılmış ("olmuş" fiiliyle karışıyor); doğrusu بودین (ya da بودا).
+OLAYLAR_KI117:1686-06-17:0#d	olay_d	ad	orta	İki yerde Budin "بوده"; doğrusu بودین. "به پشتی که" yastık/arka diye okunuyor; به شهر پشت که.
+OLAYLAR_KI117:1686-10-01:0#d	olay_d	ad	orta	Budin "بوده"; doğrusu بودین.
+OLAYLAR_KI117:1695-01-12:0#d	olay_d	terim	orta	"کاپیتولاسیون امضا کرد" Farsçada yargı ayrıcalığı (kapitülasyon hakkı) anlamına gelir; doğrusu تسلیم‌نامه امضا کرد.
+OLAYLAR_ORTACAG_BATI_AVRUPA:0843-08-10:0#d	olay_d	ad	orta	Saône "سن" (Seine) ve Rhône "رن" yazılmış: "موز-سن-رن" → موز-سون-رون؛ "درهای راین-رن" → دره‌های راین-رون.
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0960-03-03:0#d	olay_d	ad	orta	Buradaki Fas şehirdir; "مراکش" değil فاس.
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0993-02-26:0#d	olay_d	ad	orta	Geri alınan Fas şehirdir; "مغرب اقصی" değil فاس.
+# denetlenen=1400 hatali=12 dogrulanamadi=0
