@@ -1,0 +1,24 @@
+{
+ "kaynak_okunamadi": [
+  {
+   "aday": "Estergon 1543 (Tuna geçişi/köprü)",
+   "neden": "İpçioğlu, Osmanlı Araştırmaları X (1990) okundu: sefer günlüğü var (26 Temmuz kuşatma, 16 Ağustos ayrılış) ama köprü/Tuna geçişi geçmiyor. Bu makalede BULUNAMADI, başka kaynak denenmedi"
+  },
+  {
+   "aday": "Lobau 1809 (Napolyon)",
+   "neden": "Ciddi akademik kaynak bulunamadı: aramalar yalnız ansiklopedi/popüler siteler verdi; Rothenberg/Petre/Arnold metinleri çevrimiçi açık değil. Douglas 1832 kaynaklı birinci tur kaydı ZAYIF kalır"
+  },
+  {
+   "aday": "Niğbolu geçişinin günü",
+   "neden": "Daş 2012 yalnız yılı/savaş gününü verir; TDV 403 verdiği için Emecen okunamadı"
+  },
+  {
+   "aday": "Vidin-Kalafat, Rusçuk-Yergöğü, Silistre/Hırsova, Isaccea, Peterwardein",
+   "neden": "DENENMEDİ (bütçe)"
+  },
+  {
+   "aday": "Trajan Köprüsü kesin açılış günü",
+   "neden": "Bjelić yalnız 103-105 verir; gün yok"
+  }
+ ]
+}

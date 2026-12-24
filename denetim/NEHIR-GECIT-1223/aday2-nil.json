@@ -1,0 +1,56 @@
+[
+ {
+  "id": "nil-kasr-ibrim-1172",
+  "ad": "Kasr İbrim (Qasr Ibrim) – Eyyûbî Nübye seferi (Turanşah)",
+  "nehir": "Nil",
+  "nehir_ne": "Nile",
+  "ll": [
+   31.99407,
+   22.681912
+  ],
+  "tur": "ordu",
+  "f": "1172-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Selahaddin, Aswan'a yönelik Nübye saldırısının ardından kardeşi Turanşah komutasında 1172-1173'te Nübye'ye cezalandırma seferi gönderdi; Eyyûbîler Aşağı Nübye'deki müstahkem Kasr İbrim'i ele geçirip işgal etti.",
+  "kaynak": "Henriette Hafsaas, 'The Nubian Frontier as a Refuge Area Warrior Society between c. 1200 and c. 1800 CE: A Comparison between Nubia and the Ottoman Balkans', Dotawo: A Journal of Nubian Studies 6 (2019), DOI 10.5070/D66146252 (hakemli, acik erisim; tam metin PDF okundu: escholarship.org/uc/item/9zn4h301), s. 70",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Hafsaas 2019, s. 70 (sefer 1172-1173, kesin gün yok; hassas yıl, başlangıç 1172); koordinat: kaynak vermedi; yerleşimin bilinen konumu (hafızadan, GeoNames doğrulanmadı) ne_10m_rivers 'Nile' hattının en yakın köşesine indirildi (~3-4 km).",
+  "onem": 2
+ },
+ {
+  "id": "nil-eski-dongola-1276",
+  "ad": "Eski Dongola (Old Dongola) – Memlûk seferi ve Makurya ordusunun yenilgisi",
+  "nehir": "Nil",
+  "nehir_ne": "Nile",
+  "ll": [
+   30.487885,
+   19.204657
+  ],
+  "tur": "ordu",
+  "f": "1276-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Taht adayı Şekende'nin yardım çağrısı üzerine Memlûkler Nübye'ye ordu gönderdi ve 1276'da Eski Dongola'da Makurya ordusunu yendi; Makurya Mısır'a tabi bir devlet oldu, Şekende tahta çıkarıldı.",
+  "kaynak": "Henriette Hafsaas, 'The Nubian Frontier as a Refuge Area Warrior Society between c. 1200 and c. 1800 CE: A Comparison between Nubia and the Ottoman Balkans', Dotawo: A Journal of Nubian Studies 6 (2019), DOI 10.5070/D66146252 (hakemli, acik erisim; tam metin PDF okundu: escholarship.org/uc/item/9zn4h301), s. 74 (Adams, Nubia, s. 526'ya atıfla)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Hafsaas 2019, s. 74 (yalnız yıl 1276; gün yok). Başka kaynaklarda 1286 tarihi anılıyor (arama özeti, okunmadı); çelişki doğrulanmadı; koordinat: kaynak vermedi; yerleşimin bilinen konumu (hafızadan, GeoNames doğrulanmadı) ne_10m_rivers 'Nile' hattının en yakın köşesine indirildi (~3-4 km).",
+  "onem": 2
+ },
+ {
+  "id": "nil-sai-adasi-1584",
+  "ad": "Sai Adası – Osmanlı ordusunun Batn el-Hajar'ı geçip Sai ve Sesibi'yi alması",
+  "nehir": "Nil",
+  "nehir_ne": "Nile",
+  "ll": [
+   30.338308,
+   20.769558
+  ],
+  "tur": "ordu",
+  "f": "1584-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "1584'te bir Osmanlı ordusu Batn el-Hajar'ı aşıp Sai Adası ve Sesibi'yi ele geçirdi; ertesi yıl Sai, Nil üzerindeki en güneydeki Osmanlı eyaletinin bir bölgesi oldu ve en güneydeki Osmanlı kalesi adada kuruldu.",
+  "kaynak": "Henriette Hafsaas, 'The Nubian Frontier as a Refuge Area Warrior Society between c. 1200 and c. 1800 CE: A Comparison between Nubia and the Ottoman Balkans', Dotawo: A Journal of Nubian Studies 6 (2019), DOI 10.5070/D66146252 (hakemli, acik erisim; tam metin PDF okundu: escholarship.org/uc/item/9zn4h301), s. 76",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Hafsaas 2019, s. 76 (1584 seferi; 'Hannek'te Funj yenilgisi' kaynakta 'allegedly' geçer, karta ALINMADI; ertesi yıl = 1585 idarî bağlanma); koordinat: kaynak vermedi; yerleşimin bilinen konumu (hafızadan, GeoNames doğrulanmadı) ne_10m_rivers 'Nile' hattının en yakın köşesine indirildi (~3-4 km).",
+  "onem": 2
+ }
+]

@@ -14629,6 +14629,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_ihtilal",     // window.EKOKUMA_IHTILAL — EKO-IHTILAL teslimi
   "ekokuma_akdeniz",     // window.EKOKUMA_AKDENIZ — EKO-AKDENIZ teslimi, tür 'tartisma'
   "ekokuma_deniz",       // window.EKOKUMA_DENIZ — EKO-DENIZ-0069 teslimi (0069/H-0001, 4 kart)
+  "ekokuma_deniz_savas", // window.EKOKUMA_DENIZ_SAVAS — DENIZ-SEFER-1223, tür 'deniz-savasi'
+  "ekokuma_deniz_savas_2", // window.EKOKUMA_DENIZ_SAVAS_2 — dalga 1A: Zonchio, Cerbe, Malta, Diu
+  "ekokuma_deniz_savas_3", // window.EKOKUMA_DENIZ_SAVAS_3 — dalga 1B: Girit 1645, Rodos 1522, Kıbrıs 1570, Çeşme 1770
+  "ekokuma_deniz_savas_4", // window.EKOKUMA_DENIZ_SAVAS_4 — dalga 2A: Kefe, Otranto, Pîrî Reis, Seydi Ali, Zebîd-Aden, Cidde
+  "ekokuma_deniz_savas_5", // window.EKOKUMA_DENIZ_SAVAS_5 — dalga 2B: Yılan Adası, Navarin, Sinop, Elli, Limni
   "ekokuma_bakis",       // window.EKOKUMA_BAKIS — EKO-BAKIS-0069 teslimi (0069/H-0003, tür karsi-anlati, 17 kart)
   // 🆕 20 Eylül 2026 — EKOKUMA-SIMGE-0070 (0070/H-0009)
   "ekokuma_misir1805",   // window.EKOKUMA_MISIR1805 — 13 Mayıs 1805'in Mısır tarih yazımındaki yeri (1 kart)
@@ -14774,7 +14779,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_tartisma_1216u1", "ekokuma_tartisma_1216u2", "ekokuma_tartisma_1216u3", "ekokuma_tartisma_1216u4", "ekokuma_tartisma_1216u5",
   "ekokuma_tartisma_1216u6", "ekokuma_tartisma_1216u7", "ekokuma_tartisma_1216u8", "ekokuma_tartisma_1216u9", "ekokuma_tartisma_1216u10",
   // Main'e ulaşmamış dallardan 18.12'de devralınan kartlar (MAC 16.12 ve HAVVA 15.12).
-  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215", "ekokuma_kisi_emrelic_a_1223", "ekokuma_kisi_emrelic_b_1223", "ekokuma_kisi_emrelic_c_1223", "ekokuma_kisi_pilot_havva_1223", "ekokuma_padisah_kart_havva_1223", "ekokuma_padisah_kart_umit_1223", "ekokuma_rivayet_emrelic_1223", "ekokuma_savas_anlati_EMRELIC_1223", "ekokuma_savas_anlati_EMRELIC_T1B_1223", "ekokuma_savas_anlati_EMRELIC_T1C_1223", "ekokuma_savas_anlati_EMRELIC_T2_1223", "ekokuma_savas_anlati_EMRELIC_T3_1223", "ekokuma_savas_anlati_havva_1223", "ekokuma_savas_anlati_havva_b_1223", "ekokuma_savas_anlati_havva_c_1223", "ekokuma_savas_anlati_umit2_1223", "ekokuma_savas_anlati_umit_1223", "ekokuma_savas_emrelic_1223"
+  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215", "ekokuma_kisi_emrelic_a_1223", "ekokuma_kisi_emrelic_b_1223", "ekokuma_kisi_emrelic_c_1223", "ekokuma_kisi_pilot_havva_1223", "ekokuma_padisah_kart_havva_1223", "ekokuma_padisah_kart_umit_1223", "ekokuma_rivayet_emrelic_1223", "ekokuma_savas_anlati_EMRELIC_1223", "ekokuma_savas_anlati_EMRELIC_T1B_1223", "ekokuma_savas_anlati_EMRELIC_T1C_1223", "ekokuma_savas_anlati_EMRELIC_T2_1223", "ekokuma_savas_anlati_EMRELIC_T3_1223", "ekokuma_savas_anlati_havva_1223", "ekokuma_savas_anlati_havva_b_1223", "ekokuma_savas_anlati_havva_c_1223", "ekokuma_savas_anlati_umit2_1223", "ekokuma_savas_anlati_umit_1223", "ekokuma_savas_emrelic_1223",
+  // 24 Aralık 2026 — efsane/söylenti kartları (yayin_adayi:false; yayın KASA+Emre)
+  "ekokuma_efsane_01", "ekokuma_efsane_02", "ekokuma_efsane_03",
+  // 24 Aralık 2026 — kart demeti kapi-b2-kart-kasa-1224 (kişi: komutan/hanedan/ikinci/filozof/modern/antik/sanat · bilim-teknoloji)
+  "ekokuma_kisi_komutan_1223", "ekokuma_kisi_hanedan_1223", "ekokuma_kisi_ikinci_1223", "ekokuma_kisi_komutan_1224", "ekokuma_kisi_hanedan_1224", "ekokuma_kisi_ikinci_1224", "ekokuma_kisi_filozof_1223", "ekokuma_kisi_modern_1223", "ekokuma_kisi_antik_1223", "ekokuma_kisi_sanat_1223", "ekokuma_bilim_01", "ekokuma_bilim_02", "ekokuma_bilim_03", "ekokuma_bilim_04", "ekokuma_bilim_05", "ekokuma_bilim_06", "ekokuma_bilim_07"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
@@ -14934,6 +14943,7 @@ var EKOKUMA_TUR = {
   "aile-kunyesi": { etiket: "👪 Aile künyesi", kaynak: function () { return _ekHavuz(); } },
   "magazin":     { etiket: "🎭 Magazin",     kaynak: function () { return _ekHavuz(); } },
   "merak":       { etiket: "❓ Merak",        kaynak: function () { return _merakHavuz(); } },
+  "efsane-soylenti": { etiket: "🌫️ Efsane / Söylenti", kaynak: function () { return _ekHavuz(); } },
   // 🔴🔴 24 Ağustos 2026 — 0034/H-0010: *"TÜM ANLAŞMA içeren maddelerin
   // içine ANLAŞMA METNİ butonu"* (Emre).
   //
@@ -15017,6 +15027,8 @@ var EKOKUMA_TUR = {
   // kendi türünü seçer — YİNELENME riski yok, tek havuz yeter.
   "edebiyat":        { etiket: "🖋️ Edebiyat",         kaynak: function () { return _ekHavuz(); } },
   "savas-hikayesi":  { etiket: "⚔️ Savaşın Hikâyesi", kaynak: function () { return _ekHavuz(); } },
+  // DENIZ-SEFER-1223 (Emre emri 23.12.2026): deniz savaşları/seferleri AYRI kategori.
+  "deniz-savasi":    { etiket: "⚓ Deniz Savaşları", kaynak: function () { return _ekHavuz(); } },
   // 🆕 17 Eylül 2026 — BAGLAMA (M-4435, 1.MURAT onayı). ekokuma_karsi.js
   // (EKO-KARSI, 10 kart) `tur:"karsi-anlati"` taşıyor ama bu anahtar hiç
   // tanımlı değildi — D099: kayıt bağlıydı, buton HİÇ çıkmıyordu.
@@ -15403,6 +15415,17 @@ function ekKartHtml(k) {
     h += "<h4>" + ekEsc(k.baslik || k.kisa) + "</h4>";
     if (k.metin) h += _maddeliMetniHtmle(k.metin);
     if (k.not) h += '<p class="ek-alt">' + ekEsc(k.not) + "</p>";
+  } else if (k.tur === "efsane-soylenti") {
+    var _ALT = { "iddia": "İddia", "halk-inanisi": "Halk inanışı", "sehir-efsanesi": "Şehir efsanesi",
+      "destansi-hikaye": "Destansı hikâye", "soylenti": "Söylenti", "menkibe": "Menkıbe",
+      "rivayet": "Rivayet", "dogru-bilinen-yanlis": "Doğru bilinen yanlış", "populer": "Popüler anlatı" };
+    var _DUR = { "desteklenemiyor": "Akademik kaynakla desteklenemiyor",
+      "aksi-teyitli": "Akademik kaynaklar aksini gösteriyor",
+      "kismen": "Akademik kaynaklarda yalnız kısmen desteklenebiliyor" };
+    h += '<p class="ek-efsane-rozet">⚠️ Bilimsel değil — ' + ekEsc(_DUR[k.bilimsel_durum] || _DUR["desteklenemiyor"]) +
+         (_ALT[k.alt_tur] ? ' <span class="ek-efsane-alt">· ' + ekEsc(_ALT[k.alt_tur]) + "</span>" : "") + "</p>";
+    h += "<h4>" + ekEsc(k.baslik || k.kisa) + "</h4>";
+    if (k.metin) h += _maddeliMetniHtmle(k.metin);
   } else if (k.tur === "merak") {
     h += "<h4>" + ekEsc(k.soru) + "</h4>";
     if (k.kisa) h += "<p>" + ekEsc(k.kisa) + "</p>";
@@ -22582,3 +22605,17 @@ function katmanSeciciKur() {
   if (anaDugme) anaDugme.addEventListener("click", function () { uygula(); });
   uygula();                            // ilk sayım
 }
+
+// NEHIR-GECIT-1223 (PROTOTİP, varsayılan KAPALI): `?nehirgecit=1` ile geçiş noktası katmanı yüklenir.
+// Kapalıyken hiçbir ek istek yoktur. Tasarım: denetim/NEHIR-GECIT-1223/TASARIM.md
+(function () {
+  if (!/[?&]nehirgecit=1(&|$)/.test(location.search)) return;
+  ["data/nehir_gecit_pilot.js", "js/nehir_gecit.js"].reduce(function (onceki, dosya) {
+    return onceki.then(function () {
+      return new Promise(function (ok) {
+        var s = document.createElement("script"); s.src = dosya; s.onload = ok; s.onerror = ok;
+        document.head.appendChild(s);
+      });
+    });
+  }, Promise.resolve());
+})();

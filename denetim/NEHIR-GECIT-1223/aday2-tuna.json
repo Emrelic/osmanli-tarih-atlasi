@@ -1,0 +1,56 @@
+[
+ {
+  "id": "tuna-nigbolu-1396",
+  "ad": "Niğbolu önünde Haçlı ordusunun Tuna geçişi ve kuşatma (1396)",
+  "nehir": "Tuna",
+  "nehir_ne": "Danube",
+  "ll": [
+   24.963145,
+   43.749864
+  ],
+  "tur": "ordu",
+  "f": "1396-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "1396 Niğbolu Haçlı Seferi'nde Haçlı ordusu Tuna'yı geçerek güneye çıktı, Rahova kalesini aldı ve Niğbolu'yu kuşattı; Bayezid'in gelişiyle kuşatma kalktı ve savaş Niğbolu önünde yapıldı.",
+  "kaynak": "Mustafa Daş, 'Saint-Denis Ruhbanının Kroniği Adlı Fransız Kaynağına Göre Niğbolu Savaşı', Tarih İncelemeleri Dergisi XXVII/1 (2012), s. 69-77, özellikle s. 73 (https://dergipark.org.tr/en/download/article-file/58815)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Daş 2012 (hakemli, DergiPark; metin okundu). Kaynak 'Tuna'nın güneyine geçiş', Rahova'nın düşmesi ve Niğbolu kuşatmasını verir ama geçişin gününü vermez; bu yüzden hassas=yil. Savaş günü kaynakta 28 Eylül 1396, TDV (Emecen) 25 Eylül 1396 verir: ÇELİŞKİ, kart savaş gününe bağlı değil; gerekirse CELISKI-DEFTERI'ne. Kaynak geçiş yerini açıkça adlandırmaz: nokta Niğbolu'nun Tuna kıyısı olarak konumlanır, tam geçiş yeri ZAYIF; koordinat: kaynak koordinat vermedi; yerleşimin bilinen konumu (hafızadan yaklaşık, GeoNames ile TEYİT EDİLMEDİ: 24.90E 43.70N) NE ne_10m_rivers Danube hattındaki en yakın köşeye indirildi (7.5; Niğbolu kasabasına 7.5 km, nehir hattı Rumen kıyı tarafına düşebilir km)",
+  "onem": 1
+ },
+ {
+  "id": "tuna-trajan-105",
+  "ad": "Trajan Köprüsü (Drobeta - Pontes)",
+  "nehir": "Tuna",
+  "nehir_ne": "Danube",
+  "ll": [
+   22.699474,
+   44.630886
+  ],
+  "tur": "kopru",
+  "f": "0105-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Trajan Köprüsü, Apollodoros'un tasarımıyla 103 ile 105 arasında, iki Dakya seferi arasında kuruldu; kalıntıları Romanya'daki Drobeta-Turnu Severin ile Sırbistan'daki Kladovo yakını (Pontes) arasındadır.",
+  "kaynak": "Igor Bjelić, 'Use of building materials during the construction of Trajan's Bridge on the Danube', Archaeology and Science 18 (2022), s. 45-58, giriş (https://doi.org/10.18485/arhe_apn.2022.18.4; http://doi.fil.bg.ac.rs/pdf/journals/arhe_apn/2022/arhe_apn-2022-18-4.pdf)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Bjelić 2022 (hakemli, metin okundu). Kaynak 103-105 arası tasarım/inşa der ve 105'te Senato'nun köprü onuruna bastığı sikkeyi anar; f=0105-01-01 (tamamlanma yılı) hassas=yil; açılış gününü kaynak vermez. Yıkım tarihi kartta yok; koordinat: kaynak koordinat vermedi; yerleşimin bilinen konumu (hafızadan yaklaşık, GeoNames ile TEYİT EDİLMEDİ: 22.66E 44.62N Drobeta) NE ne_10m_rivers Danube hattındaki en yakın köşeye indirildi (3.3 km)",
+  "onem": 1
+ },
+ {
+  "id": "sava-belgrad-1521",
+  "ad": "Belgrad önünde Sava-Tuna birleşiminde Kanuni'nin dubalı köprüsü (1521)",
+  "nehir": "Sava (Tuna kolu, Belgrad birleşimi)",
+  "nehir_ne": "Sava",
+  "ll": [
+   20.441173,
+   44.81037
+  ],
+  "tur": "kopru",
+  "f": "1521-08-06",
+  "t": "1521-08-18",
+  "hassas": "gun",
+  "kunye": "1521 Belgrad Seferi'nde Karaca Paşa, Sava'nın Tuna'ya karıştığı noktada, Belgrad Kalesi'nin karşısında dubalardan bir köprü kurdu; yapım 6 Ağustos 1521'de başladı, 18 Ağustos 1521'de tamamlandı (Feridun Bey 16 Ağustos der).",
+  "kaynak": "Derya Deniz, 'Batıya Açılan Kapı: Sava Nehri ve 1521 Belgrad Seferi İçin Kurulan Ahşap Askerî Köprüler', Hazine-i Evrak (2025), 4. bölüm ve dn. 69-71 (https://dergipark.org.tr/tr/download/article-file/4279399)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Deniz 2025 (hakemli, DergiPark; ilgili bölümler okundu). Köprü SAVA üzerindedir, Tuna'nın kendisinde değil; Tuna kolu/birleşimi olduğu için aday olarak sunulur, nehir seçimi ana oturumda. Kaynak içi tarih çelişkisi: 6-18 Ağustos (Deniz, Bostan/Celalzâde) / 16 Ağustos tamam (Feridun Bey). Sultan 26 Temmuz 1521'de Sava'yı Sirem'e geçmiştir (dn. 61, ayrı olay). Kaynak koordinat vermedi; birleşim noktası Belgrad Kalesi karşısı 20.45E 44.81N hafızadan, Sava hattına 0.7 km indirildi; GeoNames TEYİTSİZ",
+  "onem": 2
+ }
+]

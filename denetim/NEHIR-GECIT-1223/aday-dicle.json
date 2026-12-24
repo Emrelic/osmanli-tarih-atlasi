@@ -1,0 +1,20 @@
+[
+ {
+  "id": "dicle-hasankeyf-kopru-1116",
+  "ad": "Hasankeyf (Dicle) taş köprüsü",
+  "nehir": "Dicle",
+  "nehir_ne": "Tigris",
+  "ll": [
+   41.37379,
+   37.736599
+  ],
+  "tur": "kopru",
+  "f": "1116-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Hasankeyf'in en meşhur yapısı olan Dicle üzerindeki köprünün, kitabesi olmamakla birlikte çoğu kaynakta Artuklu Fahreddin Karaaslan tarafından 1116'da yaptırıldığı bildirilir.",
+  "kaynak": "M. Erşed Tokat - Akarcan Güngör, Batman İli Köprülerinin Mimari Açıdan Değerlendirilmesi ve Ticaret Yolları ile İlişkisi, Batman Üniversitesi Yaşam Bilimleri Dergisi 7/2-1 (2017), s. 75-76 (tam metin PDF okundu: dergipark.org.tr/tr/download/article-file/379801)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Tokat-Güngör 2017 s. 75-76 ('M. 1116 ... bildirilmektedir', Miynat 2008, Kılıcı 1987, Çevik 2012'ye atıfla). Aynı makale başka yerde 'Hasankeyf (12.yy)' ve Malabadi (1147) ile yakın tarih der. UYARI: tarih tartışmalı olabilir (başka literatürde 1147-1167 önerisi duyuldu ama OKUNMADI, sayılmaz) -> kullanılmadan önce ikinci kaynakla sına / CELISKI adayı. Makale 1349 tarihli Hasankeyf Vakayinamesi'nde sal/kayık köprü yapım emrini de aktarır (yalnız atıf). Koordinat: Hasankeyf yaklaşık 41.41E 37.71N (hafızadan, doğrulanmadı) -> ne_10m_rivers 'Tigris' hattının en yakın köşesine indirildi ama ~4 km uzakta: hat Hasankeyf'e tam oturmuyor, elle doğrula.",
+  "onem": 2
+ }
+]

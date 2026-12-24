@@ -1,0 +1,20 @@
+{
+ "kaynak_okunamadi": [
+  {
+   "aday": "Hasankeyf köprüsü için 2. kaynak",
+   "neden": "Denendi, bulunamadı: TDV 403 (arama özeti 1116-17 + kitabe yok diyor ama metin OKUNMADI); 1147/1167'yi doğrulayan akademik metin çıkmadı. Tokat-Güngör 2017 tek kaynak kalıyor."
+  },
+  {
+   "aday": "Cizre (Cizre-i İbn Ömer) köprüsü/kelek geçişi",
+   "neden": "Preusser tercümesi (Şırnak Ü. İlahiyat D. 2017/16, DergiPark 405095) Türkçe ÇEVİRİ ve 20. yy başı gözlem olduğundan kabul edilmedi; TDV Cizre Köprüsü okunmadı."
+  },
+  {
+   "aday": "Musul köprüsü",
+   "neden": "Said ed-Divecî, 'Muhtelif Çağlarda Musul Köprüsü' (Çev. T. Yürekli, DergiPark 423852) çeviri; metin indirildi ama kart için OKUNMADI. Akademik makale çevirisi kabul edilir mi kararı Emre'den."
+  },
+  {
+   "aday": "Samarra",
+   "neden": "Denenmedi."
+  }
+ ]
+}
