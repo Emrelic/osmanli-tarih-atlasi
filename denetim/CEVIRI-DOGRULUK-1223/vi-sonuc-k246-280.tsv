@@ -1,0 +1,16 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_P0068B:1792-01-27:0#b,OLAYLAR_P0068B:1792-02-10:0#b	olay_b	cevrilmemis	orta	Türkçe "teyidname"/"tasdikname" çevrilmemiş: "văn thư xác nhận" / "văn kiện phê chuẩn" (ör. "trao đổi các văn kiện phê chuẩn Jassy")
+KRONOLOJI_ALMAN_1338_1517:1378-11-29:0#d	olay_d	terim	orta	Altın Ferman için "Hoàng Ấn" yanlış: "Sắc chỉ Vàng (Goldene Bulle)"
+KRONOLOJI_ALMAN_1945_2000:1946-10-01:0#d	olay_d	anlam	orta	"tội ác chống hòa bình, chiến tranh và nhân loại" savaşa karşı suç okunuyor: "tội ác chống hòa bình, tội ác chiến tranh và tội ác chống nhân loại"
+KRONOLOJI_ALMAN_1945_2000:1977-10-18:0#d	olay_d	cevrilmemis	orta	Türkçe kısaltma "FHKC" kalmış: "PFLP (Mặt trận Nhân dân Giải phóng Palestine)"
+OLAYLAR_0073_IRAN_YANYA:1820-03-01:0#d	olay_d	cevrilmemis	orta	"chức derbendler başbuğu" Türkçe kalmış: "chức tổng chỉ huy lực lượng canh giữ các đèo (derbend)"
+OLAYLAR_ANTIK_AKDENIZ:-0508-01-01:1#d	olay_d	anlam	orta	"còn Carthage tách ra tây Sicilia và Libya" bozuk: "theo đó bờ biển Latium thuộc La Mã, còn tây Sicilia và Libya thuộc phần Carthage"
+OLAYLAR_ANTIK_MISIR_NUBYA:-0924-01-01:0#d,OLAYLAR_ANTIK_YAKIN_DOGU:-0537-01-01:0#d,OLAYLAR_ANTIK_YAKIN_DOGU:-0839-01-01:0#d,OLAYLAR_ANTIK_YAKIN_DOGU:-0929-01-01:0#d	olay_d	terim	orta	"Kinh Torah" yalnız Tevratın beş kitabıdır; anılan Krallar/Ezra kitapları onun dışında: "Kinh Thánh Hebrew" (Türkçe kaynaktaki "Tevrat" da aynı geniş anlamda)
+OLAYLAR_ANTIK_MISIR_NUBYA:-1176-01-01:0#d	olay_d	ad	orta	"Şerden" yerine "Shekelesh" yazılmış (başka bir kavim): "Sherden"
+OLAYLAR_ANTIK_MISIR_NUBYA:-1524-01-01:0#d	olay_d	anlam	orta	Nilde güneye gidiş akıntıya karşıdır; "xuôi dòng về phía nam" yanlış: "ngược sông Nile về phía nam"
+OLAYLAR_ARKEOLOJI_AVRUPA:-2526-01-01:0#d	olay_d	anlam	orta	At nalı ile halka karışmış: "Dựng hình móng ngựa gồm 5 trilithon sarsen và vòng sarsen gồm 30 cột đứng + 30 xà ngang"
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-2549-01-01:0#d	olay_d	yil_sayi	yuksek	"CE28" bir kazı alanı/mezarlık kodu, "vào năm 28 SCN" yapılmış: "giai đoạn được phân biệt tại CE28, trước Kerma Cổ 0"
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-2834-01-01:0#d,OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-7699-01-01:0#d	olay_d	anlam	orta	"Paleogolde" (eski göl kıyısında) "trong Cổ nhân" diye anlamsız çevrilmiş: "Nghĩa địa bên bờ một hồ cổ ở Sahara với hai giai đoạn cư trú riêng biệt"
+OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-0999-01-01:0#d,OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-3001-01-01:0#d,OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA:-3749-01-01:0#d	olay_d	terim	orta	"Anıtsal" (monumental) "đài tưởng niệm/tưởng niệm" (anma anıtı) diye çevrilmiş: "kiến trúc/công trình quy mô lớn (hoành tráng)"
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-0499-01-01:0#d	olay_d	terim	orta	"trung tâm của một nhóm tù trưởng gồm 18-23 làng" yanlış: "trung tâm của một lãnh địa tù trưởng (chiefdom) gồm 18-23 làng"
+# denetlenen=1400 hatali=21 dogrulanamadi=0

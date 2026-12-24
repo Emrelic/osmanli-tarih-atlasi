@@ -1,0 +1,4 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_P0068B:1790-01-01:0#d	olay_d	anlam	yuksek	Anlam ters ("inisiyatif Osmanlı tarafından çıktı" = Osmanlı inisiyatifi kaybetti): "l'iniziativa passò dalla parte ottomana" yerine "la parte ottomana perse l'iniziativa sul fronte austriaco".
+OLAYLAR_SERHAT:1428-01-01:0#d	olay_d	ad	yuksek	Yanlış şehir: Alacahisar = Kruševac, Golubac değil. "prese Golubac (1428)" yerine "prese Kruševac (Alacahisar) (1428)".
+# denetlenen=1572 hatali=2 dogrulanamadi=0

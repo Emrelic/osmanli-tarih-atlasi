@@ -1,0 +1,58 @@
+# dil=bg kayit=15578 (arayuz 2371, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=170 bayrakli_kayit=54 oran=0.35% yuksek=4 orta=21 dusuk=31 sure=4.2s | sayi_kaybi=26 cevrilmemis=12 yabanci_betik=9 yil_eklenmis=4 yil_degisimi=3 betik_uyumsuz=1 cok_kisa=1
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
+dulefi	devlet	cok_kisa	orta	Dülefîler (Delefîler / Dulafidler)	Дулафиди
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-1129-01-01:0#d	olay_d	sayi_kaybi	orta	Huánuco havzasında Waira-jirca çanak çömlek geleneği, Jancao'da beş evre (I-V) olarak mode	eksik: 12,18 | Керамичната традиция Waira-jirca в басейна Huánuco е моделирана в Jancao ка
+OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK:-1769-01-01:0#d	olay_d	sayi_kaybi	orta	Huánuco havzasında Waira-jirca çanak çömlek geleneği, Jancao'da beş evre (I-V) olarak mode	eksik: 12,18 | Керамичната традиция Waira-jirca в басейна Huánuco е моделирана в Jancao ка
+OLAYLAR_EK14:1650-01-01:0#d	olay_d	sayi_kaybi	orta	İltizam usulü (vergi tahsilinin bir bedel karşılığında özel şahıslara ihalesi) 15. yüzyılı	eksik: 15,16 | Системата илтизам (възлагане на събирането на данъците срещу заплащане на ч
+OLAYLAR_EK14:1794-06-01:0#d	olay_d	sayi_kaybi	orta	TDV'nin Esnaf maddesine göre, kuruluşundan itibaren ahî teşkilatıyla iç içe geçen Osmanlı 	eksik: 18,19 | Според статията за еснафите в TDV в османския гилдиен ред, още от създаване
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # януари # (юлиански; 居攝三年/初始元年 #-и месец 戊辰)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Три дни след падането на Тунгуан (甲午) Сюендзун издаде указ 'излизам лично на поход
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Смъртта на тибетския цанпу настъпи през 2-ата година на Хуейчан (842); през 12-ия 
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | В деня 戊寅 на 10-ия месец Yue Fei и Zhang Xian бяха хвърлени в затвора Dali и разпи
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Кралство Да Чанхъ (大長和)
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Да Тиенсин (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Да Инин (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Режим Уупин в Хунан (武平軍; Уан Куей – Джоу Синфън)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Режим на армията Уейу (威武軍; Ли Жънда, Фуджоу)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | Хатушили I (ок. 1650-1620) премина Тавър и предприе поход в Северна Сирия; А
+OLAYLAR_EK14:1504-01-01:0#d	olay_d	yil_degisimi	orta	TDV'nin Güreş maddesine göre II. Bayezid, 1504 yılında güreşçilere 3.000 ve 1.500 kuruşluk	fazla: 1500,3000 | Според статията за борбата в TDV Баязид II през 1504 дава на борците на
+OLAYLAR_UMIT19_ASIRET_1119:1896-12-04:0#d	olay_d	yil_degisimi	orta	David Carnegie'nin 9 Temmuz 1896'da Coolgardie'den yola çıkan deve seferi 4 Aralık'ta Hall	fazla: 1413 | Камилската експедиция на Дейвид Карнеги, потеглила от Кулгарди на 9 юли 1896
+OLAYLAR_EK10:1877-04-24:0#b	olay_b	yil_eklenmis	orta	Rusya'nın savaş ilânı — Doksanüç Harbi'nin başlaması	fazla: 1877,1878 | Русия обявява война — началото на Руско-турската война от 1877-1878
+OLAYLAR_EK5:1877-07-19:0#d	olay_d	yil_eklenmis	orta	93 Harbi'nde Tuna'yı geçen Rus ordusunun İstanbul yolunu kesmek üzere Vidin'den Plevne'ye 	fazla: 1877,1878 | Осман паша, който от Видин тръгна към Плевен, за да прекъсне пътя към И
+OLAYLAR_EK5:1878-01-31:0#b	olay_b	yil_eklenmis	orta	Edirne Mütarekesi: 93 Harbi'nde silahların susması	fazla: 1877,1878 | Одринското примирие: замлъкване на оръжията в Руско-турската война от 1
+OLAYLAR_EK5:1878-03-03:0#d	olay_d	yil_eklenmis	orta	93 Harbi'ni bitiren Ayastefanos Antlaşması, Ege'ye kadar uzanan ve Makedonya'yı içine alan	fazla: 1877,1878 | Санстефанският мирен договор, сложил край на Руско-турската война от 18
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+KRONOLOJI_ALMAN_962_1337:1062-01-01:0#d	olay_d	sayi_kaybi	dusuk	Köln Başpiskoposu Anno, 11 yaşındaki IV. Heinrich'i bir gemiyle Köln'e kaçırdı ve imparato	eksik: 11 | Кьолнският архиепископ Анно отвлече с кораб единадесетгодишния Хайнрих IV в Кь
+OLAYLAR_AMERIKA0920:1774-01-01:0#d	olay_d	sayi_kaybi	dusuk	José de Escandón'un 1740'lardan itibaren yürüttüğü Nuevo Santander iskân programı, Rio Gra	eksik: 19 | Програмата за заселване на Нуево Сантандер, провеждана от Хосе де Ескандон от 
+OLAYLAR_ANTIK_AKDENIZ:-1449-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Minos IB sonunda (MÖ 15. yüzyıl ortası) Girit'teki saray merkezleri ve villalar yıkıma	eksik: 15 | В края на Късноминойски IB (средата на XV в. пр. Хр.) дворцовите центрове и ви
+OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU:-1509-01-01:0#d	olay_d	sayi_kaybi	dusuk	KD Tayland'da Neolitik çeltikçi yerleşim/mezarlığı; Higham kısa kronolojisine göre MÖ 16. 	eksik: 16 | Неолитно селище/гробище на земеделци, отглеждащи ориз, в СИ Тайланд; според къ
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | Милър пише, че графство Салона пада през февруари 1394 г. по време на османски
+OLAYLAR_EK14:1425-01-01:0#d	olay_d	sayi_kaybi	dusuk	Uzun yıllar Bursa kadılığı yapan âlim Molla Fenârî'nin 1425'te Bursa müftülüğüne tayini, T	eksik: 16 | Назначаването през 1425 на дългогодишния кадия на Бурса, учения Молла Фенари, 
+OLAYLAR_EK14:1548-06-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılda Avrupalıların ticarî ağırlık merkezi Şam'dan Halep'e kaydı. Bu değişimin somu	eksik: 16 | През XVI в. центърът на търговските интереси на европейците се премества от Да
+OLAYLAR_EK2:1611-03-25:0#d	olay_d	sayi_kaybi	dusuk	Elli yılı aşkın gezilerini on ciltlik Seyahatnâme'de toplayan Evliya Çelebi, 17. yüzyıl Os	eksik: 17 | Евлия Челеби, който събра пътешествията си, надхвърлящи петдесет години, в дес
+OLAYLAR_EK5:1474-01-01:0#d	olay_d	sayi_kaybi	dusuk	Gedik Ahmed Paşa'nın 1474'te Karamanoğulları'nı sona erdirmesiyle Kayseri Osmanlı idaresin	eksik: 15 | След като Гедик Ахмед паша сложи край на Караманогулларите през 1474, Кайсери 
+OLAYLAR_EK5:1690-04-23:0#d	olay_d	sayi_kaybi	dusuk	1690 Ocak ayından itibaren 60.000 kişilik Habsburg ordusunun sıkı ablukasına alınan Kanije	eksik: 60000 | Канижа, взета от януари 1690 в плътна блокада от 60-хилядна хабсбургска арм
+OLAYLAR_EK5:1878-03-03:0#d	olay_d	sayi_kaybi	dusuk	93 Harbi'ni bitiren Ayastefanos Antlaşması, Ege'ye kadar uzanan ve Makedonya'yı içine alan	eksik: 93 | Санстефанският мирен договор, сложил край на Руско-турската война от 1877–1878
+OLAYLAR_EK6:1795-04-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin Kuveyt maddesine göre iskeleyi Necid'den gelen Utûb kabilesi 18. yüzyıl başında ku	eksik: 18 | Според статията на TDV за Кувейт пристанището е основано в началото на XVIII в
+OLAYLAR_EK7:1552-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV İslâm Ansiklopedisi'nin Tâun maddesine göre, İslâm dünyasını etkileyen 16. yüzyıl salg	eksik: 16 | Според статията за чумата в Ислямската енциклопедия на TDV една от епидемиите 
+OLAYLAR_EK7:1739-06-01:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin "Tâun" maddesine göre, İslam coğrafyasında 1739-1743 yılları arasında etkili olan 	eksik: 18 | Според статията на TDV „Tâun“ чумната епидемия, действала в ислямската географ
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | През 1803 Иркутската губерния беше разделена на Иркутски, Нижнеудински, Верхне
+OLAYLAR_ORTACAG_BATI_AVRUPA:1201-01-01:0#d	olay_d	sayi_kaybi	dusuk	Alman imparatoru IV. Otto, 1201 Neuss kapitülasyonuyla Radicofani'den Ceperano geçidine ka	eksik: 16 | Германският император Отон IV с капитулацията от Нойс през 1201 призна папскат
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1220-01-01:0#d	olay_d	sayi_kaybi	dusuk	Coedès, Sukhothai'nin bağımsızlığına ve Indraditya'nın krallığına dair kesin tarih bulunma	eksik: 13 | Coedès посочва, че няма точна дата за независимостта на Sukhothai и за царуван
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1097-01-01:0#d	olay_d	sayi_kaybi	dusuk	11. yüzyıl ortasındaki pataria hareketi ve kilise reformu mücadelesinin ardından Milano Ko	eksik: 11 | Смята се, че след движението pataria в средата на XI в. и борбата за църковна 
+OLAYLAR_P0043KIRIM:1526-01-01:0#d	olay_d	sayi_kaybi	dusuk	Kırım Hanlığı'nın 15. yüzyıl ortasından beri elinde tuttuğu Kızıkermen kalesi ve Dinyeper'	eksik: 15 | Крепостта Казикермен и десният бряг на Днепър, държани от Кримското ханство от
+OLAYLAR_P0051:1480-01-01:0#d	olay_d	sayi_kaybi	dusuk	Karadeniz'in kuzeybatı kıyısındaki Kaçibey limanı, 15. yüzyılın başında Litvanya büyük dük	eksik: 15 | Пристанището Качибей на северозападното черноморско крайбрежие беше укрепено в
+OLAYLAR_P0051:1570-01-01:0#d	olay_d	sayi_kaybi	dusuk	Don üzerinde kazakların varlığına dair bilgiler 16. yüzyılın ortasından başlar. Rus askerî	eksik: 16 | Сведенията за присъствието на казаци по Дон започват от средата на XVI в. Спор
+OLAYLAR_P0051:1585-01-01:0#d	olay_d	sayi_kaybi	dusuk	16. yüzyılın sonunda bugünkü Sloboda Ukrayna'sı ve Don'un yukarı havzası, Tatarların Mosko	eksik: 16 | В края на XVI в. днешната Слобожанска Украйна и горното течение на Дон бяха пу

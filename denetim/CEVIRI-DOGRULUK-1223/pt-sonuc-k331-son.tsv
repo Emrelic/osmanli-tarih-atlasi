@@ -1,0 +1,13 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_ORTADOGU:0684-06-22:0#d	olay_d	cevrilmemis	orta	"Câbiye" (Türkçe yazım) -> "Jabiya"
+OLAYLAR_ORTACAG_ORTADOGU:0701-01-01:0#d	olay_d	cevrilmemis	orta	"Haccâc derrotou Abdurrahman b. Eş'as em Deyrülcemâcim" -> "al-Hajjaj derrotou Abd al-Rahman ibn al-Ash'ath em Dayr al-Jamajim"
+OLAYLAR_ORTACAG_ORTADOGU:0940-06-24:0#d	olay_d	cevrilmemis	orta	"em Arîş İbn Râiḳ" -> "em al-Arish Ibn Ra'iq"
+OLAYLAR_ORTACAG_ORTADOGU:0940-09-10:0#d	olay_d	cevrilmemis	orta	"Em Lücûn" -> "Em al-Lajjun"
+OLAYLAR_ORTACAG_ORTADOGU:0942-01-01:0#d	olay_d	cevrilmemis	orta	"emîrülümerâ" (iki yerde) Türkçe kalmış -> "amir al-umara (comandante supremo)"; "nâsırüddevle" -> "Nasir al-Dawla"
+OLAYLAR_ORTACAG_ORTADOGU:0950-01-01:0#d	olay_d	cevrilmemis	orta	"(Gazvetü'l-musîbe)" -> "(Ghazwat al-Musiba, a expedição da calamidade)"
+OLAYLAR_ORTACAG_ORTADOGU:1002-01-01:0#d	olay_d	cevrilmemis	orta	"Maarretünnu'mân" -> "Maarrat al-Numan"
+OLAYLAR_P0055:1538-01-01:0#d	olay_d	anlam	orta	"as forças otomanas tinham respondido com outras fortalezas" (anlamsız) -> "as forças otomanas tinham respondido tomando outras fortalezas"
+OLAYLAR_P0057B:1520-01-01:0#d	olay_d	anlam	orta	Neden-sonuç kaymış -> "Como não havia uma história escrita em turco, escreveu o Kitâb-ı Cihannümâ, do qual só chegaram até hoje as secções sobre a história turca pré-islâmica e a história otomana."
+OLAYLAR_SEHIR_ILK:1593-01-01:0#d	olay_d	anlam	orta	"cossacos do Cazaquistão" yanlış (kastedilen Kazak halkı) -> "Não há parentesco étnico com os cazaques do Cazaquistão"
+OLAYLAR_T5_1000A:1096-01-01:0#d	olay_d	cevrilmemis	orta	"aos Ukaylîler" (Türkçe çoğul eki) -> "aos uqaylidas"
+# denetlenen=789 hatali=11 dogrulanamadi=0

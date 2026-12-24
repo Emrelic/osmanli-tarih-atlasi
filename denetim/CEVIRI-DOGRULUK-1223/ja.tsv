@@ -1,0 +1,143 @@
+# dil=ja kayit=15592 (arayuz 2385, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=184 bayrakli_kayit=129 oran=0.83% yuksek=14 orta=74 dusuk=53 sure=12.5s | sayi_kaybi=62 yil_degisimi=24 cok_kisa=21 yil_eklenmis=12 cevrilmemis=11 betik_uyumsuz=4 turkce_kalinti=3 yabanci_betik=2 yil_kaybi=2
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	betik_uyumsuz	yuksek	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	#2年7月#1日(TDV の要旨; ESBE 「Брянская флотилия」 7月#3日 旧暦 = 7月#4日 — 相違)
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+OLAYLAR:1571-10-07:0#b	olay_b	betik_uyumsuz	yuksek	İnebahtı (Lepanto) yenilgisi	レパント（İnebahtı）の敗北
+kayıt (Byzantion? Konstantiniyye? İstanbul yazın)	arayuz	betik_uyumsuz	yuksek	kayıt (Byzantion? Konstantiniyye? İstanbul yazın)	記録（Byzantion？ Konstantiniyye？ İstanbul と入力）
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+guney-han-10krallik	devlet	cok_kisa	yuksek	Güney Han (Nan Han) Krallığı	南漢
+guney-tang	devlet	cok_kisa	yuksek	Güney Tang (Nan Tang) Krallığı	南唐
+kuzey-han-10krallik	devlet	cok_kisa	yuksek	Kuzey Han (Bei Han) Krallığı	北漢
+onceki-shu	devlet	cok_kisa	yuksek	Önceki Shu (Qian Shu) Krallığı	前蜀
+shang	devlet	cok_kisa	yuksek	Shang Hanedanı	殷
+sonraki-shu	devlet	cok_kisa	yuksek	Sonraki Shu (Hou Shu) Krallığı	後蜀
+OLAYLAR_EK5:1454-07-14:0#d	olay_d	yil_kaybi	yuksek	Haziran 1454'te Fâtih Sultan Mehmed ile anlaşan Kırım Hanı Hacı Giray, 7000 atlısıyla Kefe	eksik: 7000 | 1454年6月にファーティフ・スルタン・メフメトと協定を結んだクリム・ハン国のハジ・ギレイは、7千騎でカッファを陸から包囲し、50〜60隻のガレー船から
+OLAYLAR_EK5:1601-09-10:0#d	olay_d	yil_kaybi	yuksek	Bir yıl önce fethedilen Kanije'yi geri almak isteyen Arşidük Ferdinand ve müttefikleri kal	eksik: 9000 | 1年前に征服されたカニジェを取り戻そうとしたフェルディナント大公とその同盟者たちは、城を2か月以上包囲した。ティリヤキ・ハサン・パシャは9千の兵で抵抗し
+bati-han	devlet	cok_kisa	orta	Batı Han Hanedanı	前漢
+bati-jin	devlet	cok_kisa	orta	Batı Jin Hanedanı	西晋
+bati-wei	devlet	cok_kisa	orta	Batı Wei Hanedanı	西魏
+chen	devlet	cok_kisa	orta	Chen Hanedanı	陳
+chenla-toprak	devlet	cok_kisa	orta	Toprak Chenla (Land Chenla)	陸真臘
+dogu-han	devlet	cok_kisa	orta	Doğu Han Hanedanı	後漢
+dogu-jin	devlet	cok_kisa	orta	Doğu Jin Hanedanı	東晋
+dogu-wei	devlet	cok_kisa	orta	Doğu Wei Hanedanı	東魏
+hou-zhao	devlet	cok_kisa	orta	Sonraki Zhao (後趙)	後趙
+kuzey-qi	devlet	cok_kisa	orta	Kuzey Qi Hanedanı	北斉
+kuzey-zhou	devlet	cok_kisa	orta	Kuzey Zhou Hanedanı	北周
+min-krallik	devlet	cok_kisa	orta	Min Krallığı	閩
+ming-hanedani	devlet	cok_kisa	orta	Ming Hanedanı	明
+sui	devlet	cok_kisa	orta	Sui Hanedanı	隋
+tang	devlet	cok_kisa	orta	Tang Hanedanı	唐
+KRONOLOJI_ALMAN_1815_1871:1832-05-27:0#b	olay_b	sayi_kaybi	orta	Hambach Festivali: Pfalz'da 20-30 bin kişilik ulusal birlik ve özgürlük gösterisi	eksik: 20,30 | ハンバッハ祭：プファルツで2万〜3万人規模の国民的統一と自由のデモ
+KRONOLOJI_ALMAN_1815_1871:1832-05-27:0#d	olay_d	sayi_kaybi	orta	Neustadt an der Weinstraße yakınındaki Hambach Şatosu'nda 20-30 bin kişi toplandı; konuşma	eksik: 20,30 | ノイシュタット・アン・デア・ヴァインシュトラーセ近郊のハンバッハ城に2万〜3万人が集まり、演説者たちは国民的統一、思想・出版・集会の自由、諸侯支配の終
+OLAYLAR_0073_IRAN_YANYA:1820-03-01:0#d	olay_d	sayi_kaybi	orta	II. Mahmud'un mahallî güçleri tasfiye siyaseti, otuz üç yıldır Yanya'yı yöneten ve Tesalya	eksik: 15,30,40000,7000 | マフムト2世の地方勢力の一掃政策は、33年間ヤンヤを統治し、テッサリアとエピロスを事実上手中にしていたテペデレンリ・アリー・パシ
+OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU:-1799-01-01:0#d	olay_d	sayi_kaybi	orta	Hendekli, Güneydoğu Asya'nın Neolitik'ten Demir Çağı sonuna en uzun kesintisiz dizisi; 75 	eksik: 3900,4800,5700 | 環濠をもち、東南アジアの新石器時代から鉄器時代末までで最も長い連続した層序。75点の放射性炭素年代(貝、炭、籾、骨)と約700基の埋
+OLAYLAR_DUNYA_BOLGE_1109:1492-03-31:0#d	olay_d	sayi_kaybi	orta	İsabel ve Fernando, hıristiyanlığa dönmeyen bütün Yahudilerin dört ay içinde ülkeyi terk e	eksik: 100000,40000 | イサベルとフェルナンドは、キリスト教に改宗しないすべてのユダヤ人に4か月以内に国を去ることを命じた。4万から10万人の間の人々(推計は異
+OLAYLAR_EK10:1877-04-24:0#d	olay_d	sayi_kaybi	orta	1876 Bulgar İsyanı'nın bastırılışı Avrupa kamuoyunda büyük infial uyandırmış, Rusya bunu B	eksik: 180000,55000 | 1876年のブルガリア蜂起の鎮圧はヨーロッパの世論に大きな憤激を呼び、ロシアはバーブ・アーリー(オスマン政府)を孤立させるためこれを徹底
+OLAYLAR_EK14:1864-07-01:0#d	olay_d	sayi_kaybi	orta	Rusya'nın Kafkasya'yı 1858-1878 arasında, en yoğun biçimde 1861-1864'te işgaliyle 1,2-1,5 	eksik: 12,15 | ロシアによる1858-1878年のカフカス占領、とりわけ最も激しかった1861-1864年に、120万から150万のチェルケス人がオスマン領に強制的に
+OLAYLAR_EK22:1923-07-24:0#d	olay_d	sayi_kaybi	orta	Sevr (10 Ağustos 1920) İstanbul hükûmetine dayatılmış, hiçbir zaman yürürlüğe girmemiş bir	eksik: 12000,50000 | セーヴル(1920年8月10日)はイスタンブル政府に押しつけられた、一度も発効しなかった文書であった。一方ローザンヌ(1923年7月24日
+OLAYLAR_OK109:1918-12-01:0#d	olay_d	sayi_kaybi	orta	Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleş	eksik: 12000000,250000 | オーストリア=ハンガリーの解体によって帝国から分かれたスラヴ人がセルビアと合同した結果、1918年12月1日にセルビア人・クロアチ
+OLAYLAR_OK109:1920-06-04:0#d	olay_d	sayi_kaybi	orta	1 Mart 1920'de Horthy'nin kral nâibliğine getirilmesinden üç ay sonra imzalanan Trianon An	eksik: 283000,35000 | 1920年3月1日にホルティが摂政に就いてから3か月後に署名されたトリアノン条約により、ハンガリーは領土と人口で重い損失を被った:クロア
+OLAYLAR_ORTACAG_CIN:0751-01-01:0#d	olay_d	sayi_kaybi	orta	Sichuan askerî valisi Xianyu Zhongtong'un yaklaşık 80 bin kişilik ordusu Lunan'da ve Xi'er	eksik: 60,80 | 剣南節度使鮮于仲通の約8万人の軍は、濾南と西洱河(洱海)のほとりで南詔王閣羅鳳に敗れた(『資治通鑑』:死者6万);閣羅鳳は死者を集めて戦勝記念碑を建て
+OLAYLAR_ORTACAG_IRAN_TURAN:1243-07-01:0#d	olay_d	sayi_kaybi	orta	Sultan II. Keyhusrev genç kumandanların görüşüyle Sivas'ı arkada bırakıp Kösedağ yükseltis	eksik: 10000,3600000 | スルタンのカイフスラウ2世は若い指揮官たちの意見によりスィヴァスを後にしてキョセ・ダグの高地に進んだ。バイジュ・ノヤンのモンゴル軍は、
+OLAYLAR_P0044:1840-01-01:0#d	olay_d	sayi_kaybi	orta	Tanzimat'ın ilk yıllarında maliyeye gelir bulma arayışı sırasında, sonradan şeyhülislâm ol	eksik: 160000,32000 | タンジマートの最初の年に、財政の収入を見つける探求のなかで、のちにシェイヒュルイスラームとなるアーリフ・ヒクメト・ベイの提案により、エス
+gana	devlet	sayi_kaybi	orta	Gana (Dominyon; Cumhuriyet 1960-07-01)	eksik: 01,07 | ガーナ(自治領。共和国は1960年7月1日)
+rodezya-udi	devlet	sayi_kaybi	orta	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	eksik: 02,03 | ローデシア(一方的独立宣言国家。1970年3月2日から共和国)
+yugoslavya-federal	devlet	sayi_kaybi	orta	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	eksik: 04,07 | ユーゴスラヴィア(FNRJ 1945年11月29日 → SFRJ 1963年4月7日)
+yukari-volta-burkina	devlet	sayi_kaybi	orta	Yukarı Volta (1984-08-04'ten Burkina Faso)	eksik: 04,08 | オートボルタ(1984年8月4日からブルキナファソ)
+yunanistan-cumhuriyeti	devlet	sayi_kaybi	orta	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	eksik: 01,06,08 | ギリシャ(軍事政権下の共和国 1973年6月1日 → 第3共和政 1974年12月8日)
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1208-07-16:0#d	olay_d	turkce_kalinti	orta	Aybeg'in en tehlikeli rakipleri Gurlu emîrleri Tâceddin Yıldız ve Nâsırüddin Kabâce idi. Y	アイバクの最も危険な競争相手は、ゴール朝の首長Tâceddin YıldızとNâsırüddin Kabâceであった。Yıldızが盟約を破ると、アイバクはラホールに進軍して彼
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1221-01-01:0#d	olay_d	turkce_kalinti	orta	Barak, Karahıtay Gürhanı'nın hâcibiydi; Karahıtaylar'ın yıkılışından sonra Hârizmşah Alâed	Barakはカラ・キタイ・グル・ハンの侍従であった;カラ・キタイの滅亡後、ホラズム・シャーAlâeddin Muhammedに仕えた。その子Gıyâseddin Pîrşahがイラ
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1246-06-10:0#d	olay_d	turkce_kalinti	orta	Alâeddin Mesud Şah'ın öldürülmesi üzerine Behrâiç'ten gizlice Delhi'ye gelen Mahmûd Nâsırü	Alâeddin Mesud Şahの殺害により、バフライチからひそかにデリーに来たMahmûd Nâsırüddinは、ヒジュラ暦644年1月23日 / 1246年6月10日にス
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | #2年7月#1日(TDV の要旨; ESBE 「Брянская флотилия」 7月#3日 旧暦 = 7月#4日 — 相違)
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | #1年9月(TDV; ESBE 「Хотин」は#2とする)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | ハットゥシリ1世(前1650-1620年ごろ)はトロスを越えて北シリアへ遠征した。アララハは破壊され、アレッポ(ヤムハド)王国は攻撃されたが、アレッポは
+OLAYLAR_EK10:1484-07-15:0#d	olay_d	yil_degisimi	orta	Boğdan 1455 eylülünden beri yılda iki bin altın haraç ödeyen tâbi bir voyvodalıktı, ama Ka	fazla: 2000 | モルダヴィアは1455年9月から毎年2000金を貢納する臣従のヴォイヴォダ領であったが、黒海に開く二つの港はなおヴォイヴォダの手にあり、ドナウからの交易
+OLAYLAR_EK10:1877-04-24:0#d	olay_d	yil_degisimi	orta	1876 Bulgar İsyanı'nın bastırılışı Avrupa kamuoyunda büyük infial uyandırmış, Rusya bunu B	fazla: 5000 | 1876年のブルガリア蜂起の鎮圧はヨーロッパの世論に大きな憤激を呼び、ロシアはバーブ・アーリー(オスマン政府)を孤立させるためこれを徹底的に利用した。イ
+OLAYLAR_EK10:1912-10-23:0#d	olay_d	yil_degisimi	orta	Osmanlı Şark Ordusu 23 Ekim 1912'de kendisinden üç kat kalabalık Bulgar ordusuna yenilerek	fazla: 5000 | オスマンの東軍は1912年10月23日に、自軍の3倍の兵力のブルガリア軍に敗れ、イスタンブルの30キロ西のチャタルジャ線まで後退した。首都は戦争の最初の
+OLAYLAR_EK14:1504-01-01:0#d	olay_d	yil_degisimi	orta	TDV'nin Güreş maddesine göre II. Bayezid, 1504 yılında güreşçilere 3.000 ve 1.500 kuruşluk	fazla: 1500,3000 | TDVのGüreş項によれば、バヤジト2世は1504年に力士たちに3000と1500クルシュの賞を与えた。これはオスマン宮廷がレスリングという
+OLAYLAR_EK16:1793-01-23:0#d	olay_d	yil_degisimi	orta	1791 anayasa reformlarının Rusya ve Prusya'yı tedirgin etmesi üzerine, iki devlet 23 Ocak 	fazla: 7000 | 1791年の憲法改革がロシアとプロイセンを不安にさせたため、二国は1793年1月23日にサンクトペテルブルクで調印した条約により、ポーランドを再び分割し
+OLAYLAR_EK16:1797-10-17:0#d	olay_d	yil_degisimi	orta	Napolyon Bonapart ile Avusturya temsilcisi Kont Cobenzl arasında 17 Ekim 1797'de imzalanan	fazla: 1000 | ナポレオン・ボナパルトとオーストリア代表コベンツル伯の間で1797年10月17日に調印されたカンポ・フォルミオ条約は、1000年の歴史をもつヴェネツィア
+OLAYLAR_EK16:1905-06-07:0#d	olay_d	yil_degisimi	orta	Norveç hükûmetinin ayrı konsolosluk kurma talebini Kral II. Oscar'ın veto etmesi ve yeni b	fazla: 1000 | ノルウェー政府の別個の領事館設置の要求を国王オスカル2世が拒否し、新しい政府を組織できないと表明したことを受け、ノルウェーのストーティング(議会)は19
+OLAYLAR_EK19:1789-07-14:0#d	olay_d	yil_degisimi	orta	Kral XVI. Louis'nin maliye bakanı Necker'i azletmesinin (11 Temmuz 1789) yarattığı öfke ve	fazla: 3000 | 国王ルイ16世が財務長官ネッケルを罷免したこと(1789年7月11日)が引き起こした怒りと経済危機のさなか、パリの民衆は武器と火薬を求めてバスティーユ要
+OLAYLAR_EK20:1807-07-09:0#d	olay_d	yil_degisimi	orta	Jena-Auerstedt bozgunundan sonra Prusya, Napolyon ile Tilsit'te ağır bir barışı kabul etme	fazla: 2000 | イエナ・アウアーシュタットの敗北の後、プロイセンはナポレオンとティルジットで過酷な講和を受け入れざるをえなかった(1807年7月9日)。エルベ川以西のす
+OLAYLAR_EK20:1870-09-20:0#d	olay_d	yil_degisimi	orta	Fransa-Prusya Savaşı'nda III. Napolyon'un devrilmesi, Roma'yı koruyan Fransız garnizonunu 	fazla: 1000 | 普仏戦争でナポレオン3世が倒れ、ローマを守っていたフランス守備隊が撤退すると、イタリア軍が都市に入り、教皇はヴァチカンに退いた。こうして1000年を超え
+OLAYLAR_EK22:1923-07-24:0#d	olay_d	yil_degisimi	orta	Sevr (10 Ağustos 1920) İstanbul hükûmetine dayatılmış, hiçbir zaman yürürlüğe girmemiş bir	fazla: 2000 | セーヴル(1920年8月10日)はイスタンブル政府に押しつけられた、一度も発効しなかった文書であった。一方ローザンヌ(1923年7月24日)は、アンカラ
+OLAYLAR_EK5:1333-08-01:0#d	olay_d	yil_degisimi	orta	TDV Orhan maddesi: Orhan 733 (1333) yazında İzmit'i büyük bir ordu ve mancınıklarla kuşatt	fazla: 2000 | TDVのオルハンの項：オルハンはヒジュラ暦733年（1333年）の夏に、イズミットを大軍と投石機で包囲し、皇帝は条約に同意した。包囲を断念することの見返
+OLAYLAR_EK5:1551-11-06:0#d	olay_d	yil_degisimi	orta	Sokullu Mehmed Paşa'nın Ekim 1551'de aldığı Lipova'yı General Castaldo'nun ordusu 4 Kasım'	fazla: 5000 | ソコルル・メフメト・パシャが1551年10月に取ったリポヴァを、カスタルド将軍の軍が11月4日に包囲した。2日後に町はオーストリア人の手に渡った。ウラマ
+OLAYLAR_EK5:1792-01-10:0#d	olay_d	yil_degisimi	orta	Beş yıllık savaşın sonunda imzalanan antlaşmayla Turla (Dinyester) nehri sınır kabul edild	fazla: 1200 | 5年に及ぶ戦争の末に署名された条約で、トゥルラ（ドニエストル）川が国境とされた。川の左岸はロシアに、右岸はオスマン帝国に残され、オチャーコフとその周辺は
+OLAYLAR_EK7:1834-07-08:0#d	olay_d	yil_degisimi	orta	Asâkir-i Mansûre-i Muhammediyye'ye destek verecek bir yedek kuvvet olarak Redif teşkilatı,	fazla: 1400 | ムハンマド常勝軍を支える予備戦力として、レディフ(予備軍)組織は1834年7月8日付の規則により創設された。TDV『イスラーム百科事典』のRedif項に
+OLAYLAR_EK9:1427-01-01:0#d	olay_d	yil_degisimi	orta	1293'te Karamanoğlu Mecdüddin Mahmud Bey'in ele geçirdiği Alâiye, Karamanoğulları'nın bir 	fazla: 5000 | 1293年にカラマン朝のメジュデュッディン・マフムト・ベイが奪ったアラーイエは、カラマン朝の一支族により治められる別個の侯国となっていた。イブン・バット
+OLAYLAR_EK9:1852-12-04:0#d	olay_d	yil_degisimi	orta	General Pélissier altı bin kişilik bir kuvvetle 21 Kasım 1852'de Ağvât'ı kuşattı ve 4 Aral	fazla: 6000 | ペリシエ将軍は6000人の部隊で1852年11月21日にアグワートを包囲し、12月4日に市は血なまぐさい突撃の末に陥落した。アグワートは、テルとサハラの
+OLAYLAR_OK109:1918-12-01:0#d	olay_d	yil_degisimi	orta	Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleş	fazla: 1200 | オーストリア=ハンガリーの解体によって帝国から分かれたスラヴ人がセルビアと合同した結果、1918年12月1日にセルビア人・クロアチア人・スロヴェニア人王
+OLAYLAR_OK109:1920-06-04:0#d	olay_d	yil_degisimi	orta	1 Mart 1920'de Horthy'nin kral nâibliğine getirilmesinden üç ay sonra imzalanan Trianon An	fazla: 3000,5000 | 1920年3月1日にホルティが摂政に就いてから3か月後に署名されたトリアノン条約により、ハンガリーは領土と人口で重い損失を被った:クロアチアを
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1048-06-16:0#d	olay_d	yil_degisimi	orta	Çağrı Bey'in oğlu Kavurd Bey, 5-6000 atlıyla Kirman'ın kuzeyine girip merkez Berdesîr'i ku	fazla: 5000 | チャグリ・ベグの子カヴルト・ベグが5000-6000騎でキルマーン北部に入り、中心ベルデスィルを包囲すると、ブワイフ朝の名で統治していたバフラーム・ブン
+OLAYLAR_ORTACAG_IRAN_TURAN:1035-06-29:0#d	olay_d	yil_degisimi	orta	Sultan Mesud'un gönderdiği Hâcib Begtoğdı kumandasındaki 17.000 kişilik ordu 19 Şâban 426'	fazla: 7000 | スルタンのマスウードが派遣した侍従長ベグトグドゥの率いる1万7000人の軍は、ヒジュラ暦426年シャアバーン月19日（1035年6月29日）にニサー近郊
+OLAYLAR_P0044:1840-01-01:0#d	olay_d	yil_degisimi	orta	Tanzimat'ın ilk yıllarında maliyeye gelir bulma arayışı sırasında, sonradan şeyhülislâm ol	fazla: 2000 | タンジマートの最初の年に、財政の収入を見つける探求のなかで、のちにシェイヒュルイスラームとなるアーリフ・ヒクメト・ベイの提案により、エスハームの制度の発
+birlesik-arap-cumhuriyeti	devlet	yil_degisimi	orta	Birleşik Arap Cumhuriyeti (Mısır-Suriye; Suriye 28.09.1961'de ayrıldı, Mısır adı 1971'e de	fazla: 1961 | アラブ連合共和国(エジプト・シリア。シリアは1961年9月28日に離脱し、エジプトは1971年まで国名を保持した)
+OLAYLAR_ANTIK_YAKIN_DOGU:-0187-01-01:0#d	olay_d	yil_eklenmis	orta	Roma ile Antiokhos III arasındaki antlaşma Toros’un batısındaki Anadolu’yu Roma müttefikle	fazla: 5000 | ローマとアンティオコス3世の間の和約により、トロスの西のアナトリアはローマの同盟国(ペルガモン、ロドス)に与えられた。セレウコス朝の艦隊と象の数は制限さ
+OLAYLAR_ANTIK_YAKIN_DOGU:-0878-01-01:0#d	olay_d	yil_eklenmis	orta	II. Aşşurnasirpal küçük bir kasaba olan Kalhu'yu 47 bin işçiyle büyük bir başkente dönüştü	fazla: 7000 | アッシュルナツィルパル2世は小さな町だったカルフを、4万7000人の労働者で大首都に変えた。アッシュルの6倍の広さの都市に北西宮殿が築かれた。カルフは7
+OLAYLAR_DEVLETSIZ_1217:1876-05-02:0#d	olay_d	yil_eklenmis	orta	Bulgar İç Devrimci Örgütü'nün örgütlediği ayaklanma özellikle Filibe vilâyeti kırsalında p	fazla: 8000 | ブルガリア内部革命組織が組織した蜂起は、とりわけプロヴディフ州の農村部で勃発した。トルコ人の村々が焼かれ、約1万8000人の兵力で蜂起が鎮圧される中、バ
+OLAYLAR_EK5:1552-09-04:0#d	olay_d	yil_eklenmis	orta	Temeşvar'ın alınmasından sonra birleşen iki Osmanlı ordusu, Tisa üzerindeki Solnok'u paral	fazla: 2000 | ティミショアラの占領後に合流した二つのオスマン軍は、ティサ川沿いのソルノクを、傭兵守備隊が要塞を放棄したためほとんど戦闘なしに占領した。続いて包囲された
+OLAYLAR_EK5:1801-04-01:0#d	olay_d	yil_eklenmis	orta	Necid'den kalkan Vehhâbî kuvvetleri Kerbelâ'ya girerek şehri yağmaladı, Hz. Hüseyin türbes	fazla: 3000 | ナジュドから出陣したワッハーブ派の軍はカルバラーに入って都市を略奪し、フサイン(ホセイン)の廟を破壊して、3000人以上を殺害した。オスマン帝国のイラク
+OLAYLAR_EK5:1827-02-01:0#d	olay_d	yil_eklenmis	orta	Yeniçeri Ocağı'nın kaldırılmasından bir yıl sonra, Rumeli ve Anadolu'daki elli üç sancakta	fazla: 5200 | イェニチェリ軍団の廃止から1年後、ルメリアとアナトリアの53のサンジャクにいた約5200人のティマール保有騎兵(シパーヒー)は、ティマールの収入とともに
+OLAYLAR_EK5:1875-06-19:0#d	olay_d	yil_eklenmis	orta	Ağır vergiler ve âyan baskısı yüzünden Nevesinje çevresindeki Hıristiyan köylülerin ayakla	fazla: 1877 | 重い税と地方名士（アーヤーン）の圧迫のために、ネヴェシニェ周辺のキリスト教徒の農民が起こした蜂起はまもなくヘルツェゴヴィナ全域に広がり、セルビアとモンテ
+OLAYLAR_EK5:1877-07-19:0#d	olay_d	yil_eklenmis	orta	93 Harbi'nde Tuna'yı geçen Rus ordusunun İstanbul yolunu kesmek üzere Vidin'den Plevne'ye 	fazla: 1877 | 93年戦争（1877年から78年の露土戦争）でドナウを渡ったロシア軍がイスタンブルへの道を断つのを阻むため、ヴィディンからプレヴェンへ進軍したオスマン・
+OLAYLAR_EK7:1853-11-30:0#d	olay_d	yil_eklenmis	orta	Rus Karadeniz filosu, Amiral Nahimov komutasında Sinop Limanı'nda demirli Osmanlı donanmas	fazla: 2000 | ロシア黒海艦隊は、ナヒーモフ提督の指揮のもと、宣戦布告なしにシノプ港に停泊するオスマン艦隊を襲撃した。12隻の艦船が沈み、2000人を超える兵士が殉職し
+OLAYLAR_ORTACAG_IRAN_TURAN:0888-06-21:0#d	olay_d	yil_eklenmis	orta	7 Safer 275'te (21 Haziran 888) Humâreveyh'in isyanı yüzünden Amr ile barış yapan Muvaffak	fazla: 1000 | ヒジュラ暦275年サファル月7日（888年6月21日）、フマーラワイフの反乱のためにアムルと和したムワッファクは、ケルマーン、ファールス、ホラーサーンを
+OLAYLAR_ORTACAG_ORTADOGU:1099-05-16:0#b	olay_b	yil_eklenmis	orta	Raymond de Saint-Gilles, Fahrülmülk'ten 15.000 dinar ve hediyeler alarak Arka kuşatmasını 	fazla: 5000 | レーモン・ド・サン=ジルは、ファフル・アルムルクから1万5000ディナールと贈り物を受け取ってアルカの包囲を解いた。
+OLAYLAR_ORTACAG_ORTADOGU:1099-05-16:0#d	olay_d	yil_eklenmis	orta	Raymond de Saint-Gilles, Fahrülmülk'ten 15.000 dinar ve hediyeler alarak Arka kuşatmasını 	fazla: 5000 | レーモン・ド・サン=ジルは、ファフル・アルムルクから1万5000ディナールと贈り物を受け取ってアルカの包囲を解いた。
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_0073_IRAN_YANYA:1821-01-01:1#d	olay_d	sayi_kaybi	dusuk	Doğu Anadolu'daki harekâtla eş zamanlı olarak İran kuvvetleri Osmanlı idaresindeki Kuzey I	eksik: 10000 | 東アナトリアでの作戦と同時に、イラン軍はオスマンの統治下にある北イラクとバグダード州に広範な攻撃を行った。バグダードを当時統治していたのは1817年か
+OLAYLAR_2S_0919:1399-02-13:0#d	olay_d	sayi_kaybi	dusuk	Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'	eksik: 200000 | ピサの領主ゲラルド・アッピアーニは、都市を20万フロリンでミラノの支配者ジャン・ガレアッツォ・ヴィスコンティに譲った。ピオンビーノ、スヴェレート、ス
+OLAYLAR_ANTIK_AKDENIZ:-0087-01-01:0#b	olay_b	sayi_kaybi	dusuk	Mithridates Asia eyaletini işgal etti; Efes Vespers'i (80.000 Romalı katliamı)	eksik: 80000 | ミトリダテスがアシア属州に侵攻した:エフェソスの虐殺(8万人のローマ人の殺戮)
+OLAYLAR_ANTIK_AKDENIZ:-0166-01-01:1#d	olay_d	sayi_kaybi	dusuk	III. Makedonya Savaşı'nın ardından Epir'in Perseus'a yakın kalan Molossis kentleri Aemiliu	eksik: 150000 | 第3次マケドニア戦争の後、ペルセウスに近いままだったエピロスのモロッシスの諸都市は、アエミリウス・パウルスの命令で略奪され、約15万人が奴隷にされた
+OLAYLAR_ANTIK_AKDENIZ:-0200-01-01:0#b	olay_b	sayi_kaybi	dusuk	Zama sonrası barış: Kartaca Hispania ve Akdeniz adalarını, filosunu yitirdi, 10.000 talent	eksik: 10000 | ザマ後の和約:カルタゴはヒスパニアと地中海の島々、艦隊を失い、1万タラントンの賠償金を負った
+OLAYLAR_ANTIK_YAKIN_DOGU:-0187-01-01:0#d	olay_d	sayi_kaybi	dusuk	Roma ile Antiokhos III arasındaki antlaşma Toros’un batısındaki Anadolu’yu Roma müttefikle	eksik: 15000 | ローマとアンティオコス3世の間の和約により、トロスの西のアナトリアはローマの同盟国(ペルガモン、ロドス)に与えられた。セレウコス朝の艦隊と象の数は制限
+OLAYLAR_ANTIK_YAKIN_DOGU:-0304-01-01:0#d	olay_d	sayi_kaybi	dusuk	Seleukos Babil’in yakınında Dicle kıyısında Seleukeia’yı kurup Babil nüfusunu buraya aktar	eksik: 300 | セレウコスはバビロン近くのティグリス河畔にセレウキアを建設し、バビロンの人口をここへ移し始めた。セレウキアは約30万の人口をもつ東方最大のヘレニズム都市と
+OLAYLAR_AVMAC_B_1029:1848-09-11:0#d	olay_d	sayi_kaybi	dusuk	Hırvatistan Banı Jelačić, Habsburg sarayının desteğiyle yaklaşık 50.000 kişilik ordusuyla 	eksik: 50000 | クロアチア総督イェラチッチは、ハプスブルク宮廷の支援のもと約5万人の軍でハンガリー=クロアチアの国境であるドラヴァ川を越えた。同日バッチャーニ内閣は辞
+OLAYLAR_EK14:1502-06-01:0#d	olay_d	sayi_kaybi	dusuk	Tebriz'den gelen kervanlar Gîlân, Esterâbâd ve Sârî ipeklerini Bursa'ya taşıyor, burada Ce	eksik: 150000 | タブリーズから来た隊商はギーラーン、アスタラーバード、サーリーの絹をブルサに運び、ここでジェノヴァ、ヴェネツィア、フィレンツェ、ユダヤの商人が競って
+OLAYLAR_EK14:1775-06-01:0#d	olay_d	sayi_kaybi	dusuk	Küçük Kaynarca Antlaşması'nın getirdiği 7,5 milyon kuruşluk tazminat yükü karşısında 1775'	eksik: 75 | キュチュク・カイナルジャ条約がもたらした750万クルシュの賠償金の負担を前に、1775年にエスハーム制度が創設された。マーリカーネ(終身徴税権)の限界を超え
+OLAYLAR_EK14:1830-12-01:0#d	olay_d	sayi_kaybi	dusuk	II. Mahmud, askere alınacak nüfusu tesbit amacıyla ilk defa 1830 sonlarında düzenli bir sa	eksik: 75 | マフムト2世は、徴兵の対象となる人口を把握する目的で、1830年の終わりに初めて体系的な調査を行わせた。男性人口のみが記録され、アナトリアとルメリアで約75
+OLAYLAR_EK14:1833-06-01:0#d	olay_d	sayi_kaybi	dusuk	Yeniçeri Ocağı'nın 1826'da kaldırılmasından sonra kurulan Asâkir-i Mansûre-i Muhammediyye 	eksik: 15 | 1826年のイェニチェリ軍団廃止後に創設されたアサーキリ・マンスーレ・ムハンマディイェ軍のフェズ需要を満たすため、まずカドゥルガのジュンディ広場でフェズが生
+OLAYLAR_EK16:1667-02-09:0#d	olay_d	sayi_kaybi	dusuk	1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes	eksik: 135 | 1654-1667年のポーランド・ロシア戦争を終結させたアンドルソヴォ休戦は、13年半の停戦をもたらした。ロシアは、スモレンスク、チェルニゴフ・セヴェルス
+OLAYLAR_EK20:1326-10-09:0#d	olay_d	sayi_kaybi	dusuk	İlhanlı Devleti'nin Anadolu genel valisi Emîr Çoban'ın oğlu Demirtaş, bağımsızlıklarını il	eksik: 80000 | イルハン朝のアナトリア総督エミール・チョパンの子デミルタシュは、独立を宣言したトルクメンの侯国に対して行動を起こし、ベイシェヒルに入って、かつて自分を
+OLAYLAR_EK20:1489-03-04:0#b	olay_b	sayi_kaybi	dusuk	Cem Sultan Roma'ya getirildi — rehin diplomasisi ve yıllık 40.000 duka	eksik: 40000 | ジェム・スルタンがローマに連れてこられる — 人質外交と年4万ドゥカート
+OLAYLAR_EK20:1807-07-09:0#d	olay_d	sayi_kaybi	dusuk	Jena-Auerstedt bozgunundan sonra Prusya, Napolyon ile Tilsit'te ağır bir barışı kabul etme	eksik: 42000 | イエナ・アウアーシュタットの敗北の後、プロイセンはナポレオンとティルジットで過酷な講和を受け入れざるをえなかった(1807年7月9日)。エルベ川以西の
+OLAYLAR_EK5:1352-01-01:0#d	olay_d	sayi_kaybi	dusuk	Venedik-Ceneviz savaşı sırasında Cenevizliler'le anlaşan Orhan Gazi, Şubat 1352'deki Boğaz	eksik: 60000 | ヴェネツィア-ジェノヴァ戦争の間にジェノヴァ人と手を結んだオルハン・ガーズィーは、1352年2月の海峡の海戦の後、ペラの防衛に弓兵1000人を送り、兵
+OLAYLAR_EK5:1547-06-19:0#d	olay_d	sayi_kaybi	dusuk	Osmanlı ile Habsburglar arasında beş yıl süreli bir barış imzalandı; Ferdinand elinde tutt	eksik: 30000 | オスマンとハプスブルクの間で5年期限の和平が結ばれ、フェルディナントは保持するハンガリー領に対し年3万ドゥカートを支払うことを受け入れた。条約は、ハン
+OLAYLAR_EK5:1559-05-30:0#d	olay_d	sayi_kaybi	dusuk	Taht mücadelesine giren Şehzade Bayezid yaklaşık 30.000 kişilik kuvvetiyle Konya önlerine 	eksik: 30000 | 王位争いに入ったシェフザーデ・バヤジトは約3万の兵でコンヤの前に来たが、2日続いた戦闘で弟のシェフザーデ・セリムに敗れた。敗走したバヤジトはアマスヤ経
+OLAYLAR_EK5:1593-07-19:0#d	olay_d	sayi_kaybi	dusuk	Bosna beylerbeyi Hasan Paşa'nın Siska (Sisak) önünde bozguna uğrayıp şehit düşmesinden son	eksik: 12000 | ボスニア総督ハサン・パシャがシサク(Sisak)の前で敗れて殉死した後、大宰相コジャ・スィナン・パシャは、巧みな言葉と約束でスルタンを戦争に同意させ、
+OLAYLAR_EK5:1664-08-09:0#d	olay_d	sayi_kaybi	dusuk	Sen Gotar bozgununa rağmen imzalanan antlaşma, Uyvar ve Varad'ın Osmanlı'da kalmasını, Erd	eksik: 200000 | ザンクト・ゴットハルトの敗北にもかかわらず結ばれた条約は、ノヴェー・ザームキ（ウイヴァール）とヴァラドがオスマンに留まること、トランシルヴァニアがオ
+OLAYLAR_EK5:1690-04-23:0#d	olay_d	sayi_kaybi	dusuk	1690 Ocak ayından itibaren 60.000 kişilik Habsburg ordusunun sıkı ablukasına alınan Kanije	eksik: 60000 | 1690年1月から6万の兵のハプスブルク軍の厳重な封鎖下に置かれたカニジェは、数か月にわたり援助を得られないまま抵抗した後、最後の守将ムスタファ・パシ
+OLAYLAR_EK5:1716-04-24:0#d	olay_d	sayi_kaybi	dusuk	Avusturya'ya savaş ilan edilmesinin ardından serdâr-ı ekrem Ali Paşa, 100.000'i aşkın bir 	eksik: 100000 | オーストリアへの宣戦の後、セルダール・エクレム(総司令官)アリ・パシャは10万を超える軍でオーストリア遠征に出発した。艦隊は同じ夏にコルフに向かった
+OLAYLAR_EK5:1878-07-13:0#d	olay_d	sayi_kaybi	dusuk	Berlin Antlaşması'yla Osmanlı Devleti Kars, Ardahan ve Batum'u savaş tazminatının bir kısm	eksik: 100000 | ベルリン条約により、オスマン帝国はカルス、アルダハン、バトゥムを戦争賠償の一部の代わりにロシアに譲った。サン・ステファノでロシアに与えられたドゥバヤ
+OLAYLAR_EK7:1703-07-17:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin "Edirne Vak'ası" maddesine göre, ulufelerini alamayan askerlerin ayaklanmasıyla ba	eksik: 60000 | TDVの「Edirne Vak'ası」項によれば、俸給を受け取れなかった兵士の蜂起に始まった動きは、短期間のうちにイェニチェリ、メドレセの学生、商工
+OLAYLAR_EK8:1920-08-10:0#d	olay_d	sayi_kaybi	dusuk	Osmanlı hükümetinin İtilâf devletleriyle imzaladığı ve imparatorluğu fiilen tasfiye eden m	eksik: 50700 | オスマン政府が連合国と調印し、帝国を事実上解体する文書。条項:東トラキアとイズミル地方はギリシアに。東アナトリアには独立のアルメニアと自治のクルディス
+OLAYLAR_EK:1916-04-29:0#d	olay_d	sayi_kaybi	dusuk	Kût'ta kuşatılan İngiliz tümeni komutanı ve 13 bin askeriyle teslim oldu — I. Dünya Savaşı	eksik: 13 | クートで包囲されたイギリス軍の師団の司令官は、1万3千人の兵とともに降伏した — 第一次世界大戦におけるオスマン朝の最大の勝利の一つである。
+OLAYLAR_FRANSA_KONTROL_1027:1348-06-09:0#d	olay_d	sayi_kaybi	dusuk	Provence Kontesi sıfatıyla Napoli Kraliçesi Giovanna, 9 Haziran 1348'de Avignon şehrini 80	eksik: 80000 | プロヴァンス伯の資格でナポリ女王ジョヴァンナは、1348年6月9日にアヴィニョン市を8万フローリンで教皇クレメンス6世に売却した。同市は1791年まで
+OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | アンダルスの書記イブン・ジュバイルは、巡礼の意図でグラナダを発ち、タリファとセウタからジェノヴァの船でアレクサンドリアへ出た。旅は2年半続き、『リフラ』と題
+OLAYLAR_H7_ASAMA:1625-11-13:0#d	olay_d	sayi_kaybi	dusuk	1623'te Bağdat'ı kaybeden Osmanlı, sadrazam ve serdar Hâfız Ahmed Paşa komutasında şehri g	eksik: 30000 | 1623年にバグダードを失ったオスマン帝国は、大宰相で総司令官のハーフィズ・アフメド・パシャの指揮下で市を取り戻すために進軍した。キルクークで開かれた
+OLAYLAR_OK109:1919-09-10:0#d	olay_d	sayi_kaybi	dusuk	Savaştan sonra Avusturya müttefiklerle Saint-Germain Barış Antlaşması'nı imzaladı. Antlaşm	eksik: 30000 | 戦後、オーストリアは連合国とサン=ジェルマン講和条約に署名した。条約によりオーストリアは、ハンガリー、チェコスロバキア、ユーゴスラヴィアの独立を承認し
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1101-08-01:0#d	olay_d	sayi_kaybi	dusuk	Bohemund'u esaretten kurtarmak için Ankara'yı alıp Çankırı yönünde ilerleyen Lombard Haçlı	eksik: 20000 | ボエモンを捕囚から救うためアンカラを占領しチャンクル方面へ進んだロンバルディア人の十字軍は、ギュミュシュテギン、クルチ・アルスラーン1世、アレッポ王リ
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1153-03-29:0#d	olay_d	sayi_kaybi	dusuk	Saltuk'un kızına talip olup reddedilen Ani Emîri Şeddâd, şehri Saltuk'a satıp hizmetine gi	eksik: 100000 | サルトゥクの娘を望んで断られたアニのアミール、シャッダードは、都市をサルトゥクに売って仕えたいと伝えた。サルトゥクが軍とともに来ると、ジョージア王に
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1163-07-01:0#d	olay_d	sayi_kaybi	dusuk	İldeniz, Sökmen, İzzeddin Saltuk, İbn Aksungur ve Arslanşah'ın katıldığı 50.000'i aşkın mü	eksik: 50000 | イルデニズ、ソクメン、イッズッディーン・サルトゥク、イブン・アクスンクル、アルスラーン・シャーが参加した5万を超えるムジャーヒドがジョージアに侵攻した
+OLAYLAR_ORTACAG_CIN:0617-12-12:0#d	olay_d	sayi_kaybi	dusuk	Li Yuan'ın ordusu Changle Sarayı'nda 200 bin kişiye ulaştıktan sonra şehre karşı koyan Sui	eksik: 200 | 李淵の軍は長楽宮で20万人に達した後、都市で抵抗する隋の守備兵を破った;大興は攻略され、抵抗した司令官は処刑され、数日後に楊侑(恭帝)が隋の皇帝と宣言され
+OLAYLAR_ORTACAG_CIN:0755-12-16:0#d	olay_d	sayi_kaybi	dusuk	Fanyang (Youzhou) askerî valisi An Lushan, yaklaşık 150 bin kişilik Tong-luo, Xi, Khitan v	eksik: 150 | 范陽(幽州)節度使の安禄山は、約15万人の、同羅、奚、契丹、室韋を含む軍で、「楊国忠を討つ」ことを口実に長安に進軍した;7年以上続く安史の乱が始まった。
+OLAYLAR_ORTACAG_CIN:0757-11-14:0#d	olay_d	sayi_kaybi	dusuk	Ordu başkomutanı Guangping Prensi (Li Chu) komutasındaki yaklaşık 200 bin kişilik Tang-Uyg	eksik: 200 | 軍の総司令官広平王(李俶)指揮下の約20万人の唐・ウイグル・アラブ混成軍は、香積寺の北西で反乱軍の諸将を破った(『旧唐書』:6万の首級);翌日、西京長安が
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#b	olay_b	sayi_kaybi	dusuk	Song-Jin barış şartları belirlendi: sınır Huai Nehri, yıllık 250 bin tael gümüş ve 250 bin	eksik: 250 | 宋・金の和議の条件が定められた:国境は淮河、毎年銀25万両と絹25万匹
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#d	olay_d	sayi_kaybi	dusuk	Jin elçisi Xiao Yi ve arkadaşlarının Song sarayında kabul edilmesiyle barış yemini şartlar	eksik: 250 | 金の使節蕭毅らが宋の朝廷で引見されて、和平の誓いの条件が定められた:国境は淮河の中央を通り、唐州と鄧州は金に残され、宋は毎年銀25万両と絹25万匹を支払う
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1255-02-10:0#b	olay_b	sayi_kaybi	dusuk	Merînîler Fas yakınlarında 80.000 kişilik Muvahhid ordusunu yendi	eksik: 80000 | マリーン朝がフェズ近郊で8万人のムワッヒド軍を破った
+OLAYLAR_ORTACAG_IRAN_TURAN:1000-01-01:1#b	olay_b	sayi_kaybi	dusuk	Gazneli Mahmud Sîstan'a yürüdü; Halef 100.000 dinar ödeyip hutbeyi Mahmud adına okutmayı k	eksik: 100000 | ガズナ朝のマフムードがスィースターンに進軍した。ハラフは10万ディナールを支払い、マフムードの名でフトバを読ませることに同意した
+OLAYLAR_ORTACAG_ORTADOGU:1099-05-16:0#b	olay_b	sayi_kaybi	dusuk	Raymond de Saint-Gilles, Fahrülmülk'ten 15.000 dinar ve hediyeler alarak Arka kuşatmasını 	eksik: 15000 | レーモン・ド・サン=ジルは、ファフル・アルムルクから1万5000ディナールと贈り物を受け取ってアルカの包囲を解いた。
+OLAYLAR_ORTACAG_ORTADOGU:1099-05-16:0#d	olay_d	sayi_kaybi	dusuk	Raymond de Saint-Gilles, Fahrülmülk'ten 15.000 dinar ve hediyeler alarak Arka kuşatmasını 	eksik: 15000 | レーモン・ド・サン=ジルは、ファフル・アルムルクから1万5000ディナールと贈り物を受け取ってアルカの包囲を解いた。
+birlesik-arap-cumhuriyeti	devlet	sayi_kaybi	dusuk	Birleşik Arap Cumhuriyeti (Mısır-Suriye; Suriye 28.09.1961'de ayrıldı, Mısır adı 1971'e de	eksik: 2809 | アラブ連合共和国(エジプト・シリア。シリアは1961年9月28日に離脱し、エジプトは1971年まで国名を保持した)

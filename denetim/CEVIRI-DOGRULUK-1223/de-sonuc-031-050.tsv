@@ -1,0 +1,78 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+Haritayı el değiştiren bölgelere çerçevele	arayuz	dil	dusuk	Karte auf die den Besitzer wechselnden Regionen einpassen
+Menzil durağı (dolu altın: kaynakla doğrulanmış)	arayuz	dil	dusuk	Poststation (goldfarben ausgefüllt: quellenbelegt)
+Osmanlı tâbi	arayuz	terim	dusuk	Osmanischer Vasall
+Osmanlı tâbii	arayuz	terim	dusuk	Osmanischer Vasall
+Osmanlı tâbiî	arayuz	terim	dusuk	Osmanischer Vasall
+Tanınmayan	arayuz	anlam	orta	Nicht anerkannt
+bayt arttı — biçim uyuşmuyor	arayuz	dil	dusuk	Bytes mehr — Format stimmt nicht überein
+bu gün taralı	arayuz	dil	dusuk	an diesem Tag schraffiert
+Haritada görünsün:	arayuz	DOGRULANAMADI	dusuk	tr boş
+Haritadaki simgelerin ne anlama geldiğini gösterir (lejant).	arayuz	DOGRULANAMADI	dusuk	tr boş
+Haritayı üreten motor koşusu	arayuz	DOGRULANAMADI	dusuk	tr boş
+Haziran # (ay hassasiyeti; gün kaynakta yok)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Haziran # [yalnız yıl-ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+Henüz rötuş kaydı yok (data/rotus.js)	arayuz	DOGRULANAMADI	dusuk	tr boş
+KATMANLAR — birden çok seçilebilir	arayuz	DOGRULANAMADI	dusuk	tr boş
+Kamera yüksekliği	arayuz	DOGRULANAMADI	dusuk	tr boş
+Kamera yüksekliği: Otomatik, her maddeyi türüne ve büyüklüğüne göre uygun yükseklikten gösterir; Benim tercihim hepsini aşağıdaki görüş genişliğinde gösterir.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Kasım # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Katman kutuları	arayuz	DOGRULANAMADI	dusuk	tr boş
+Kaynakla kesinleşmiş sahiplik — bu tarihte	arayuz	DOGRULANAMADI	dusuk	tr boş
+Kaynaklı sahiplik (⑧)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Kişi, savaş ve antlaşma dizinleri; birine tıklayınca o güne gidilir.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Komşu devletlerin olayları. ⚠️ `bolge` alanı veride henüz yok — bugün `onem` vekil olarak kullanılıyor ve bu panelde BEYAN EDİLİYOR	arayuz	DOGRULANAMADI	dusuk	tr boş
+Komşu devletlerle ilgili olaylar. `bolge` puanı olmayan maddede `onem` kullanılır ve özet satırında beyan edilir	arayuz	DOGRULANAMADI	dusuk	tr boş
+Konu başlıkları	arayuz	DOGRULANAMADI	dusuk	tr boş
+Mayıs # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Mayıs # [yalnız yıl-ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+Mayıs # başı [yalnız ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+Motor/geometri notu — Opus oturumu aç	arayuz	DOGRULANAMADI	dusuk	tr boş
+MÖ # (ALT SINIR; donem-toplami MÖ #–#)	arayuz	DOGRULANAMADI	dusuk	tr boş
+MÖ # (ALT SINIR; yerlesim-suresi MÖ #–#)	arayuz	DOGRULANAMADI	dusuk	tr boş
+MÖ # (Aralık)	arayuz	DOGRULANAMADI	dusuk	tr boş
+MÖ # (Ekim sonu)	arayuz	DOGRULANAMADI	dusuk	tr boş
+MÖ # (Livius: ~#; Herodotos geleneği)	arayuz	DOGRULANAMADI	dusuk	tr boş
+MÖ # (tarihli en erken uç; ALT SINIR)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Ne gördün? Ne araştırılsın / düzeltilsin / teyit edilsin?	arayuz	DOGRULANAMADI	dusuk	tr boş
+ODAK	arayuz	DOGRULANAMADI	dusuk	tr boş
+Ocak # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Ocak # (gün Kahire'den — bk. ic_not_t)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Open Sans Bold	arayuz	DOGRULANAMADI	dusuk	tr boş
+Osmanlı Devleti	arayuz	DOGRULANAMADI	dusuk	tr boş
+Otomatik varsayılan	arayuz	DOGRULANAMADI	dusuk	tr boş
+Reddet	arayuz	DOGRULANAMADI	dusuk	tr boş
+Seçili kronoloji bu tarihte henüz başlamamış.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Seçili kronoloji bu tarihte çoktan bitmiş.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Siteyi geliştirmek için ziyaretleri sayarız: hangi madde, hangi dil, ne kadar kalındı.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Sonbahar # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+Sürüm	arayuz	DOGRULANAMADI	dusuk	tr boş
+Sınırların antlaşmaya göre mi (Hukukî), fiilî duruma göre mi (Fiilî) çizileceğini seçer.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Sıra Claude'da	arayuz	DOGRULANAMADI	dusuk	tr boş
+Sıra sende: Claude cevap/soru yazdı	arayuz	DOGRULANAMADI	dusuk	tr boş
+Sıradaki olaya geçilince haritanın ne yapacağı:	arayuz	DOGRULANAMADI	dusuk	tr boş
+Tarih Atlası	arayuz	DOGRULANAMADI	dusuk	tr boş
+Tarih Atlası'na hoş geldiniz	arayuz	DOGRULANAMADI	dusuk	tr boş
+Temmuz # (ay hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Temmuz # (Şâban #)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Temmuz # [yalnız yıl-ay teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr boş
+Temmuz-Ağustos # (gün kaynakta yok; Temeşvar'ın teslimi ALT SINIR)	arayuz	DOGRULANAMADI	dusuk	tr boş
+Tıklayınca araç menüsü açılır:	arayuz	DOGRULANAMADI	dusuk	tr boş
+Uçuş ayarları — şimdiki kip:	arayuz	DOGRULANAMADI	dusuk	tr boş
+Uçuş kipi ayarları: irtifa, yakınlık, hız, kenar payı	arayuz	DOGRULANAMADI	dusuk	tr boş
+Uçuşun irtifa, yakınlık ve hızını, ayrıca kronoloji görünüm ayarlarını açar.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yalnız bu değerin ÜSTÜNDEKİ dünya öneminde maddeler eklenir	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yalnız haritada Osmanlı toprağının değiştiği günlerin maddeleri	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yalnız toprak değişimi	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yerleşim yerleri, yollar, harekât okları, siyasî yapılar, küre görünüm… Kutucukla açılıp kapatılır, birden çoğu seçilebilir.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yürüyüş ufku	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yürüyüş ufku — # gün bugünkü harita (A); # ve # gün ek bantları gösterir.	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yürüyüş ufku — yalnız # gün (A) var; #/# gün bantları	arayuz	DOGRULANAMADI	dusuk	tr boş
+Yıl geçersiz (“	arayuz	DOGRULANAMADI	dusuk	tr boş
+bant yok	arayuz	DOGRULANAMADI	dusuk	tr boş
+bağlam	arayuz	DOGRULANAMADI	dusuk	tr boş
+bağlam yok	arayuz	DOGRULANAMADI	dusuk	tr boş
+başlık	arayuz	DOGRULANAMADI	dusuk	tr boş
+beslediği, yerleşimden # km'den uzak toprak hiçbir ufukta boyanmaz.	arayuz	DOGRULANAMADI	dusuk	tr boş
+biçim tanınmadı	arayuz	DOGRULANAMADI	dusuk	tr boş
+# denetlenen=800 hatali=8 dogrulanamadi=68

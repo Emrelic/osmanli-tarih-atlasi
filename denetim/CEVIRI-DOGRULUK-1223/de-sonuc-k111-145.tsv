@@ -1,0 +1,27 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_EK10:1448-01-01:0#b	olay_b	terim	orta	Die Annexion der Saray-Ebene – die Errichtung der osmanischen Grenzmark innerhalb Bosniens ("uç" = Grenzmark, nicht "Spitze")
+OLAYLAR_EK10:1594-08-28:0#b	olay_b	terim	dusuk	"osmanfreundliche Beys" -> "osmanfreundliche Bojaren"
+OLAYLAR_EK14:1281-01-01:0#b	olay_b	anlam	dusuk	Ahî Evran — Gründervater der Ahî-Organisation ("kurucu pir" = Gründer, nicht nur "Schutzpatron")
+OLAYLAR_EK15:1400-01-01:0#b	olay_b	ad	dusuk	Die Herrschaft der Daju in Darfur geht an die Tunjur über
+OLAYLAR_EK15:1899-12-29:0#b	olay_b	ad	orta	Besetzung von In Salah (Tidikelt) durch die Franzosen ("Aynı Sâlih" ist eine türkische Namensform)
+OLAYLAR_EK15:1901-02-21:0#b	olay_b	ad	dusuk	Annexion der Oasen Touat · Gourara · Tidikelt durch Frankreich
+OLAYLAR_EK17:1711-07-21:0#b	olay_b	anlam	dusuk	Die Überlieferung von Baltacı Mehmed Pascha und der Zarin Katharina
+OLAYLAR_EK21:1537-01-01:0#b	olay_b	dil	dusuk	... der Eckpfeiler der Ostgrenze (statt "der Nagel der Ostgrenze")
+OLAYLAR_EK2:1844-01-01:0#b	olay_b	cevrilmemis	dusuk	Münzreform (Tashîh-i sikke): die Mecidiye-Ordnung
+OLAYLAR_EK3:1686-09-02:0#b	olay_b	anlam	orta	Verlust Budas – 145 Jahre lang (osmanisch gehaltene) ungarische Hauptstadt; "145-jährige Hauptstadt" verfälscht den Sinn
+OLAYLAR_EK5:1329-01-01:0#b	olay_b	dil	dusuk	Chios den Zaccaria abgenommen und an Byzanz angeschlossen (statt "gebunden")
+OLAYLAR_EK5:1352-01-01:0#b	olay_b	terim	orta	Orhan Ghazis erste Kapitulationen (Handelsprivilegien) für die Genuesen ("Kapitulation mit" liest sich als Unterwerfung)
+OLAYLAR_EK5:1523-01-05:0#b	olay_b	dil	dusuk	Abzug der Ritter: Übergabe von Bodrum, Kos und des Dodekanes
+OLAYLAR_EK5:1550-01-01:1#b	olay_b	ad	dusuk	"Erdelân" -> "Ardalan": Verlust Schahrisurs – der Herr von Ardalan, Sührab, neigte den Safawiden zu
+OLAYLAR_EK5:1617-11-22:0#b	olay_b	cevrilmemis	orta	Tod Ahmeds I. und Thronbesteigung Mustafas I. – das Senioratsprinzip (ekberiyet)
+OLAYLAR_EK5:1622-04-23:0#b	olay_b	anlam	orta	Einnahme von Hormus von den Portugiesen (tr: Einnahme, nicht "Rückeroberung")
+OLAYLAR_EK5:1732-01-08:0#b	olay_b	dil	dusuk	Ahmed-Pascha-Vertrag (Vertrag des Ahmed Pascha) — Rückgabe des größten Teils Westirans
+OLAYLAR_EK5:1867-04-18:0#b	olay_b	anlam	orta	Abzug der letzten osmanischen Garnisonen aus Belgrad und den serbischen Festungen
+OLAYLAR_EK5:1908-12-17:0#b	olay_b	terim	orta	Zusammentritt des ersten Meclis-i Meb'ûsan der Zweiten Verfassungsperiode (nicht "Zweiten Konstitution")
+OLAYLAR_EK6:1693-05-27:0#b	olay_b	ad	dusuk	Verlust von Ineu (Yanova) – Schließung des Weges nach Siebenbürgen
+OLAYLAR_EK6:1912-11-11:0#b	olay_b	dil	dusuk	Das Ausscheiden von Samos aus der osmanischen Verwaltung
+OLAYLAR_EK7:1810-09-26:0#b	olay_b	ad	dusuk	Die Übergabe von Ruse (Rusçuk) – auch das Südufer der Donau geht verloren
+OLAYLAR_EK8:1554-08-22:0#b	olay_b	ad	dusuk	Die Eroberung von Schahrizur (Şehrizor) – die Einnahme der Festung Zalm
+OLAYLAR_EK8:1688-09-11:0#b	olay_b	anlam	orta	Der Verlust von Knin an Venedig – die seit 166 Jahren (osmanische) Grenzfestung in Dalmatien fiel
+OLAYLAR_EK:1387-06-08:0#b	olay_b	dil	dusuk	Osmanisch-genuesische Ahdname – Erneuerung des Vertrags von 1352
+# denetlenen=1400 hatali=25 dogrulanamadi=0

@@ -1,0 +1,395 @@
+# dil=az kayit=15586 (arayuz 2379, devlet 2321, olay_b 5443, olay_d 5443) bayat_atlanan=0 yetim=178 bayrakli_kayit=388 oran=2.49% yuksek=80 orta=20 dusuk=293 sure=1.8s | cevrilmemis=369 yabanci_betik=11 yil_degisimi=5 sayi_kaybi=4 yil_eklenmis=4
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+#, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+OLAYLAR_GEZGINLER:1772-02-01:0#b	olay_b	cevrilmemis	yuksek	Whydah (Ouidah) – Allada – Abomey (Dahomey kral yolu, Norris 1772)	Whydah (Ouidah) – Allada – Abomey (Dahomey kral yolu, Norris 1772)
+OLAYLAR_GEZGINLER:1774-10-28:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Tashilhunpo (Bogle, 1774)	Phari – Gyantse – Tashilhunpo (Bogle, 1774)
+OLAYLAR_GEZGINLER:1795-12-03:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo
+OLAYLAR_GEZGINLER:1796-07-21:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1796: Segu – Sansanding – Modiboo – Silla (Niger vadisi)	Mungo Park 1796: Segu – Sansanding – Modiboo – Silla (Niger vadisi)
+OLAYLAR_GEZGINLER:1805-05-04:0#b	olay_b	cevrilmemis	yuksek	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)
+OLAYLAR_GEZGINLER:1811-11-05:0#b	olay_b	cevrilmemis	yuksek	Phari – Gyantse – Lhasa (Manning, 1811)	Phari – Gyantse – Lhasa (Manning, 1811)
+OLAYLAR_GEZGINLER:1813-05-11:0#b	olay_b	cevrilmemis	yuksek	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)
+OLAYLAR_GEZGINLER:1817-04-26:0#b	olay_b	cevrilmemis	yuksek	Bowdich 1817: Cape Coast – Annamaboe yolu – Mansu – Assin – Fomena – Kumasi (Asante yolu)	Bowdich 1817: Cape Coast – Annamaboe yolu – Mansu – Assin – Fomena – Kumasi (Asante yolu)
+OLAYLAR_GEZGINLER:1818-01-01:0#b	olay_b	cevrilmemis	yuksek	Padang – Padang Panjang – Bukittinggi – Batusangkar/Pagaruyung (Minangkabau yolu)	Padang – Padang Panjang – Bukittinggi – Batusangkar/Pagaruyung (Minangkabau yolu)
+OLAYLAR_GEZGINLER:1818-05-28:0#b	olay_b	cevrilmemis	yuksek	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)
+OLAYLAR_GEZGINLER:1823-12-14:0#b	olay_b	cevrilmemis	yuksek	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano
+OLAYLAR_GEZGINLER:1824-02-23:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1824: Kano – Sokoto (Sackatoo)	Clapperton 1824: Kano – Sokoto (Sackatoo)
+OLAYLAR_GEZGINLER:1826-03-18:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)
+OLAYLAR_GEZGINLER:1826-05-02:0#b	olay_b	cevrilmemis	yuksek	Clapperton 1826: Wawa – Zaria – Kano	Clapperton 1826: Wawa – Zaria – Kano
+OLAYLAR_GEZGINLER:1827-04-30:0#b	olay_b	cevrilmemis	yuksek	Segenhoe (Scone) – Darling Downs (Cunningham 1827)	Segenhoe (Scone) – Darling Downs (Cunningham 1827)
+OLAYLAR_GEZGINLER:1828-03-23:0#b	olay_b	cevrilmemis	yuksek	Caillié 1828: Djenné – (Debo gölü, Sa, Alcodia) – Kabara – Timbuktu	Caillié 1828: Djenné – (Debo gölü, Sa, Alcodia) – Kabara – Timbuktu
+OLAYLAR_GEZGINLER:1841-02-25:0#b	olay_b	cevrilmemis	yuksek	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Alban
+OLAYLAR_GEZGINLER:1844-08-10:0#b	olay_b	cevrilmemis	yuksek	Adelaide – Moorundie – Menindee – Depot Glen – Cooper Creek (Sturt 1844-46)	Adelaide – Moorundie – Menindee – Depot Glen – Cooper Creek (Sturt 1844-46)
+OLAYLAR_GEZGINLER:1844-10-01:0#b	olay_b	cevrilmemis	yuksek	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)
+OLAYLAR_GEZGINLER:1846-01-01:0#b	olay_b	cevrilmemis	yuksek	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)
+OLAYLAR_GEZGINLER:1850-08-20:0#b	olay_b	cevrilmemis	yuksek	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)
+OLAYLAR_GEZGINLER:1851-03-09:0#b	olay_b	cevrilmemis	yuksek	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa
+OLAYLAR_GEZGINLER:1853-05-08:0#b	olay_b	cevrilmemis	yuksek	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)
+OLAYLAR_GEZGINLER:1853-06-24:0#b	olay_b	cevrilmemis	yuksek	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu
+OLAYLAR_GEZGINLER:1853-11-11:0#b	olay_b	cevrilmemis	yuksek	Linyanti – Sesheke – Naliele – Dilolo – Cassange – Golungo Alto – Luanda (Livingstone, 185	Linyanti – Sesheke – Naliele – Dilolo – Cassange – Golungo Alto – Luanda (Livingstone, 185
+OLAYLAR_GEZGINLER:1857-06-27:0#b	olay_b	cevrilmemis	yuksek	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)
+OLAYLAR_GEZGINLER:1861-10-26:0#b	olay_b	cevrilmemis	yuksek	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Cree	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Cree
+OLAYLAR_GEZGINLER:1873-02-02:0#b	olay_b	cevrilmemis	yuksek	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)
+OLAYLAR_GEZGINLER:1881-11-07:0#b	olay_b	cevrilmemis	yuksek	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)
+OLAYLAR_GEZGINLER:1882-05-14:0#b	olay_b	cevrilmemis	yuksek	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)
+OLAYLAR_LAB19_2S_P1:0613-05-07:0#b	olay_b	cevrilmemis	yuksek	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)
+OLAYLAR_LAB19_2S_P1:0780-11-26:0#b	olay_b	cevrilmemis	yuksek	Cobá Stela 20: Initial Series 9.17.10.0.0 (Ruler C; k'atun sonu)	Cobá Stela 20: Initial Series 9.17.10.0.0 (Ruler C; k'atun sonu)
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1014-02-03:0#b	olay_b	cevrilmemis	yuksek	Kral Svend Tveskæg (Forkbeard) öldü	Kral Svend Tveskæg (Forkbeard) öldü
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+altava-mauro-roma	devlet	cevrilmemis	yuksek	Altava (Mauro-Roma) Krallığı	Altava (Mauro-Roma) Krallığı
+balhae	devlet	cevrilmemis	yuksek	Balhae (Bohai/Parhae) Krallığı	Balhae (Bohai/Parhae) Krallığı
+bemba	devlet	cevrilmemis	yuksek	Bemba Krallığı (Citimukulu)	Bemba Krallığı (Citimukulu)
+bono-manso	devlet	cevrilmemis	yuksek	Bono (Bono-Manso / Takyiman) Krallığı	Bono (Bono-Manso / Takyiman) Krallığı
+bu token → Permissions → Contents: Read and write (	arayuz	cevrilmemis	yuksek	bu token → Permissions → Contents: Read and write (	bu token → Permissions → Contents: Read and write (
+chengjia-gongsun-shu	devlet	cevrilmemis	yuksek	Chengjia (成家, Gongsun Shu)	Chengjia (成家, Gongsun Shu)
+da-chu-zhang-bangchang	devlet	cevrilmemis	yuksek	Da Chu (Zhang Bangchang, 大楚)	Da Chu (Zhang Bangchang, 大楚)
+danimarka-hindistani	devlet	cevrilmemis	yuksek	Danimarka Hindistanı (Tranquebar-Serampore)	Danimarka Hindistanı (Tranquebar-Serampore)
+denyanke	devlet	cevrilmemis	yuksek	Denyanke (Denianke) Krallığı — Futa Toro	Denyanke (Denianke) Krallığı — Futa Toro
+gengshi	devlet	cevrilmemis	yuksek	Gengshi Rejimi (Xuan Han / Lulin)	Gengshi Rejimi (Xuan Han / Lulin)
+hunan-wuping-rejimi	devlet	cevrilmemis	yuksek	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)
+iskodra-pasaligi	devlet	cevrilmemis	yuksek	İşkodra Paşalığı (Buşatlılar)	İşkodra Paşalığı (Buşatlılar)
+jukun-kvararafa	devlet	cevrilmemis	yuksek	Kvararafa (Jukun) Krallığı	Kvararafa (Jukun) Krallığı
+karakene	devlet	cevrilmemis	yuksek	Karakene (Mesene) Krallığı	Karakene (Mesene) Krallığı
+kazak-hetmanligi	devlet	cevrilmemis	yuksek	Kazak Hetmanlığı (Hetmanat)	Kazak Hetmanlığı (Hetmanat)
+kenedugu	devlet	cevrilmemis	yuksek	Kenedugu Krallığı (Sikasso)	Kenedugu Krallığı (Sikasso)
+kulasekhara-cera	devlet	cevrilmemis	yuksek	Kulasekhara (İkinci Çera / Çera Perumallar) Krallığı	Kulasekhara (İkinci Çera / Çera Perumallar) Krallığı
+lamuri	devlet	cevrilmemis	yuksek	Lamuri (Ilamuridesam / Lan-wu-li)	Lamuri (Ilamuridesam / Lan-wu-li)
+langobard	devlet	cevrilmemis	yuksek	Lombard (Langobard) Krallığı	Lombard (Langobard) Krallığı
+madurai-sultanligi	devlet	cevrilmemis	yuksek	Madurai Sultanlığı (Ma'bar)	Madurai Sultanlığı (Ma'bar)
+maori-kingitanga	devlet	cevrilmemis	yuksek	Maori Krallığı (Kīngitanga)	Maori Krallığı (Kīngitanga)
+matabele	devlet	cevrilmemis	yuksek	Matabele (Ndebele) Krallığı	Matabele (Ndebele) Krallığı
+mitanni	devlet	cevrilmemis	yuksek	Mitanni (Hanigalbat) Krallığı	Mitanni (Hanigalbat) Krallığı
+nan-ping-jingnan	devlet	cevrilmemis	yuksek	Nan Ping (Jingnan) Krallığı	Nan Ping (Jingnan) Krallığı
+norvec-1814	devlet	cevrilmemis	yuksek	Norveç Krallığı (Eidsvoll)	Norveç Krallığı (Eidsvoll)
+parsua	devlet	cevrilmemis	yuksek	Parsua (Parsumaş) Krallığı	Parsua (Parsumaş) Krallığı
+perlak	devlet	cevrilmemis	yuksek	Perlak (Peureulak) Sultanlığı	Perlak (Peureulak) Sultanlığı
+piedras-negras-yokib	devlet	cevrilmemis	yuksek	Piedras Negras (Yo'kib) Krallığı	Piedras Negras (Yo'kib) Krallığı
+pontianak	devlet	cevrilmemis	yuksek	Pontianak Sultanlığı (Borneo)	Pontianak Sultanlığı (Borneo)
+prilep-mrnjavcevic	devlet	cevrilmemis	yuksek	Prilep Krallığı (Mrnjavčević / Kral Marko)	Prilep Krallığı (Mrnjavčević / Kral Marko)
+ruanda	devlet	cevrilmemis	yuksek	Ruanda Krallığı (Nyiginya)	Ruanda Krallığı (Nyiginya)
+srivijaya	devlet	cevrilmemis	yuksek	Srivicaya (Śrīvijaya) Krallığı	Srivicaya (Śrīvijaya) Krallığı
+strathclyde	devlet	cevrilmemis	yuksek	Strathclyde (Alt Clut) Krallığı	Strathclyde (Alt Clut) Krallığı
+sunda-pajajaran	devlet	cevrilmemis	yuksek	Sunda Krallığı (Pajajaran)	Sunda Krallığı (Pajajaran)
+thaton-mon	devlet	cevrilmemis	yuksek	Thaton (Ramannadesa / Mon)	Thaton (Ramannadesa / Mon)
+trinh-lordlari	devlet	cevrilmemis	yuksek	Trịnh Lordları (Đàng Ngoài)	Trịnh Lordları (Đàng Ngoài)
+tripura-manikya	devlet	cevrilmemis	yuksek	Tripura (Hill Tippera) Manikya Krallığı	Tripura (Hill Tippera) Manikya Krallığı
+triyu-viet-vuong	devlet	cevrilmemis	yuksek	Triệu Việt Vương (Triệu Quang Phục)	Triệu Việt Vương (Triệu Quang Phục)
+vidin-carligi	devlet	cevrilmemis	yuksek	Vidin Çarlığı (İvan Sracimir)	Vidin Çarlığı (İvan Sracimir)
+weiwu-li-rengda	devlet	cevrilmemis	yuksek	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)
+yan-krallik-chuhan	devlet	cevrilmemis	yuksek	Yan (燕) Krallığı (Chu-Han)	Yan (燕) Krallığı (Chu-Han)
+yashovarman-kannauj	devlet	cevrilmemis	yuksek	Yaşovarman Krallığı (Kannauj)	Yaşovarman Krallığı (Kannauj)
+yaxchilan	devlet	cevrilmemis	yuksek	Yaxchilán (Pa' Chan) Krallığı	Yaxchilán (Pa' Chan) Krallığı
+zaporojye	devlet	cevrilmemis	yuksek	Zaporojye Kazak Hetmanlığı	Zaporojye Kazak Hetmanlığı
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | # Yanvar # (Yulian; 居攝三年/初始元年 #. ay 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | # İyul # (TDV özü; ESBE «Брянская флотилия» # İyul köhnə təqvim = # İyul — fərq
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | Sentyabr # (TDV; ESBE «Хотин» # deyir)
+OLAYLAR_ORTACAG_CIN:0756-07-14:0#d	olay_d	yabanci_betik	orta	Tongguan düştükten üç gün sonra (甲午) Xuanzong 'bizzat sefere çıkıyorum' fermanı verdi; ert	han:4 | Tongguan düşdükdən üç gün sonra (甲午) Xuanzong 'şəxsən yürüşə çıxıram' fərmanı verd
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	yabanci_betik	orta	Tibet zanpusunun ölümü Huichang 2. yılında (842) gerçekleşti; 12. ayda Tibet elçileri Lun 	han:4 | Tibet zanpusunun ölümü Huichangın 2-ci ilində (842) baş verdi; 12-ci ayda Tibet el
+OLAYLAR_ORTACAG_CIN:1142-01-27:0#d	olay_d	yabanci_betik	orta	10. ayın 戊寅 gününde Yue Fei ve Zhang Xian Dali Hapishanesi'ne atılıp sorguya çekildi; 12. 	han:4 | 10-cu ayın 戊寅 günündə Yue Fei və Zhang Xian Dali Həbsxanasına salınıb dindirildi; 
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | Da Changhe (大長和) Krallığı
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | Da Tianxing (大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | Da Yining (大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)
+KRONOLOJI_ALMAN_962_1337:1311-01-06:0#d	olay_d	yil_degisimi	orta	VII. Heinrich 1310 sonbaharında az bir birlikle (yaklaşık 5.000 kişi) İtalya'ya hareket et	fazla: 5000 | VII Heinrich 1310-cu ilin payızında az sayda qüvvə (təxminən 5000 nəfər) ilə
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | I Hattuşili (təxminən 1650-1620) Torosu keçib şimali Suriyaya yürüş etdi; Al
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1257-01-01:0#d	olay_d	yil_degisimi	orta	Nanzhao'yu (Yunnan) ezen Uriyangqadai, 1257 yaz-sonbaharında yaklaşık 25.000 kişilik (5.00	fazla: 5000 | Nanzhaonu (Yunnan) əzən Uriyangqadai 1257-ci ilin yay-payızında təxminən 25.
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1273-05-16:0#d	olay_d	yil_degisimi	orta	1273 baharında 160 gemi ve on binden fazla askerle Jeju'ya çıkan Kim Bang-gyeong ile Hindu	fazla: 1300 | 1273-cü ilin baharında 160 gəmi və on mindən çox əsgərlə Jejuya çıxan Kim Ba
+OLAYLAR_UMIT19_ASIRET_1119:1896-12-04:0#d	olay_d	yil_degisimi	orta	David Carnegie'nin 9 Temmuz 1896'da Coolgardie'den yola çıkan deve seferi 4 Aralık'ta Hall	fazla: 1413 | Devid Karneqinin 1896-cı il iyulun 9-da Kulqardidən yola çıxan dəvə ekspedis
+OLAYLAR_GEZGINLER:1493-09-25:0#d	olay_d	yil_eklenmis	orta	Kolomb, yaklaşık 1.200 kişi ve 17 gemiyle yerleşim kurmak üzere Kadiz'den ayrıldı. Bu, ilk	fazla: 1200 | Kolumb, təxminən 1200 nəfər və 17 gəmi ilə məskən salmaq üçün Kadisdən ayrıl
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:0#d	olay_d	yil_eklenmis	orta	Taejo, Hubaekje kurucusu Gyeon Hwon'un çağrısıyla 936 sonbaharında Cheonan'da toplanıp Ils	fazla: 3200,5700 | Taejo Hubaekje qurucusu Gyeon Hwonun çağırışı ilə 936-cı ilin payızında
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:1#d	olay_d	yil_eklenmis	orta	Taejo, Hubaekje kurucusu Gyeon Hwon'un çağrısıyla 936 sonbaharında Cheonan'da toplanıp Ils	fazla: 3200,5700 | Taejo Hubaekje qurucusu Gyeon Hwonun çağırışı ilə 936-cı ilin payızında
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:2#d	olay_d	yil_eklenmis	orta	Taejo, Hubaekje kurucusu Gyeon Hwon'un çağrısıyla 936 sonbaharında Cheonan'da toplanıp Ils	fazla: 3200,5700 | Taejo Hubaekje qurucusu Gyeon Hwonun çağırışı ilə 936-cı ilin payızında
+# Mart #	arayuz	cevrilmemis	dusuk	# Mart #	# Mart #
+# başı	arayuz	cevrilmemis	dusuk	# başı	# başı
+# sonları	arayuz	cevrilmemis	dusuk	# sonları	# sonları
+# sonu	arayuz	cevrilmemis	dusuk	# sonu	# sonu
+# sonu – # (# sonu – #)	arayuz	cevrilmemis	dusuk	# sonu – # (# sonu – #)	# sonu – # (# sonu – #)
+#-# Mart #	arayuz	cevrilmemis	dusuk	#-# Mart #	#-# Mart #
+#-# arası	arayuz	cevrilmemis	dusuk	#-# arası	#-# arası
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+(boş)	arayuz	cevrilmemis	dusuk	(boş)	(boş)
+(yaş	arayuz	cevrilmemis	dusuk	(yaş	(yaş
+, bunların	arayuz	cevrilmemis	dusuk	, bunların	, bunların
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+Adınızı seçin	arayuz	cevrilmemis	dusuk	Adınızı seçin	Adınızı seçin
+Afrika	arayuz	cevrilmemis	dusuk	Afrika	Afrika
+Amerika	arayuz	cevrilmemis	dusuk	Amerika	Amerika
+Ay adı tanınmadı: “	arayuz	cevrilmemis	dusuk	Ay adı tanınmadı: “	Ay adı tanınmadı: “
+Balkanlar	arayuz	cevrilmemis	dusuk	Balkanlar	Balkanlar
+Başa	arayuz	cevrilmemis	dusuk	Başa	Başa
+Başlığı kopyala	arayuz	cevrilmemis	dusuk	Başlığı kopyala	Başlığı kopyala
+Bitir ✓	arayuz	cevrilmemis	dusuk	Bitir ✓	Bitir ✓
+Doğum:	arayuz	cevrilmemis	dusuk	Doğum:	Doğum:
+Dünya	arayuz	cevrilmemis	dusuk	Dünya	Dünya
+Görüş	arayuz	cevrilmemis	dusuk	Görüş	Görüş
+Hazırsınız	arayuz	cevrilmemis	dusuk	Hazırsınız	Hazırsınız
+Hesabı sil	arayuz	cevrilmemis	dusuk	Hesabı sil	Hesabı sil
+Hesabım	arayuz	cevrilmemis	dusuk	Hesabım	Hesabım
+Hesabınız silindi	arayuz	cevrilmemis	dusuk	Hesabınız silindi	Hesabınız silindi
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Mart #	arayuz	cevrilmemis	dusuk	Mart #	Mart #
+Mart # başı	arayuz	cevrilmemis	dusuk	Mart # başı	Mart # başı
+Mart # ortası	arayuz	cevrilmemis	dusuk	Mart # ortası	Mart # ortası
+Mart # sonrası	arayuz	cevrilmemis	dusuk	Mart # sonrası	Mart # sonrası
+OLAYLAR_DUNYA_BOLGE_1109:1629-01-19:0#b	olay_b	cevrilmemis	dusuk	Şah Abbas öldü	Şah Abbas öldü
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1014-10-06:0#b	olay_b	cevrilmemis	dusuk	Çar Samuil öldü	Çar Samuil öldü
+OLAYLAR_ORTACAG_BIZANS_BALKAN:1180-09-24:0#b	olay_b	cevrilmemis	dusuk	Manuel Komnenos öldü	Manuel Komnenos öldü
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0#b	olay_b	cevrilmemis	dusuk	Pelayo öldü.	Pelayo öldü.
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0#d	olay_d	cevrilmemis	dusuk	Pelayo öldü.	Pelayo öldü.
+Osmanlı	arayuz	cevrilmemis	dusuk	Osmanlı	Osmanlı
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+Rumeli / Balkanlar	arayuz	cevrilmemis	dusuk	Rumeli / Balkanlar	Rumeli / Balkanlar
+Sonrası ·	arayuz	cevrilmemis	dusuk	Sonrası ·	Sonrası ·
+Süvari	arayuz	cevrilmemis	dusuk	Süvari	Süvari
+Tam ekran (F#)	arayuz	cevrilmemis	dusuk	Tam ekran (F#)	Tam ekran (F#)
+Tanınmayan	arayuz	cevrilmemis	dusuk	Tanınmayan	Tanınmayan
+Uçuş	arayuz	cevrilmemis	dusuk	Uçuş	Uçuş
+Yalnız #	arayuz	cevrilmemis	dusuk	Yalnız #	Yalnız #
+abenaki	devlet	cevrilmemis	dusuk	Abenaki (Wabanaki)	Abenaki (Wabanaki)
+adsız	arayuz	cevrilmemis	dusuk	adsız	adsız
+adsız atlandı.	arayuz	cevrilmemis	dusuk	adsız atlandı.	adsız atlandı.
+ahom	devlet	cevrilmemis	dusuk	Ahom Krallığı (Assam)	Ahom Krallığı (Assam)
+aksum	devlet	cevrilmemis	dusuk	Aksum Krallığı	Aksum Krallığı
+aleut	devlet	cevrilmemis	dusuk	Aleut (Unangax̂)	Aleut (Unangax̂)
+alman-kamerun	devlet	cevrilmemis	dusuk	Alman Kamerunu	Alman Kamerunu
+alman-ukrayna	devlet	cevrilmemis	dusuk	Reichskommissariat Ukraine	Reichskommissariat Ukraine
+alutiiq	devlet	cevrilmemis	dusuk	Alutiiq (Sugpiaq)	Alutiiq (Sugpiaq)
+an-lushan-yan	devlet	cevrilmemis	dusuk	Yan (An Lushan, 大燕)	Yan (An Lushan, 大燕)
+antemoro	devlet	cevrilmemis	dusuk	Antemoro Krallığı	Antemoro Krallığı
+arakan	devlet	cevrilmemis	dusuk	Arakan (Mrauk U) Krallığı	Arakan (Mrauk U) Krallığı
+arua	devlet	cevrilmemis	dusuk	Aruã (Marajó)	Aruã (Marajó)
+aydin	devlet	cevrilmemis	dusuk	Aydınoğulları	Aydınoğulları
+ağlama	arayuz	cevrilmemis	dusuk	ağlama	ağlama
+bamum	devlet	cevrilmemis	dusuk	Bamum Krallığı	Bamum Krallığı
+banten-sultanligi	devlet	cevrilmemis	dusuk	Banten Sultanlığı	Banten Sultanlığı
+barbados	devlet	cevrilmemis	dusuk	Barbados	Barbados
+basuto	devlet	cevrilmemis	dusuk	Basuto (Basotho) Krallığı	Basuto (Basotho) Krallığı
+bağlı)	arayuz	cevrilmemis	dusuk	bağlı)	bağlı)
+belcika	devlet	cevrilmemis	dusuk	Belçika Krallığı	Belçika Krallığı
+beothuk	devlet	cevrilmemis	dusuk	Beothuk	Beothuk
+bharatpur-cat	devlet	cevrilmemis	dusuk	Bharatpur Krallığı (Jat)	Bharatpur Krallığı (Jat)
+bima-sultanligi	devlet	cevrilmemis	dusuk	Bima Sultanlığı	Bima Sultanlığı
+bophuthatswana	devlet	cevrilmemis	dusuk	Bophuthatswana (Bantustan)	Bophuthatswana (Bantustan)
+botsvana	devlet	cevrilmemis	dusuk	Botsvana	Botsvana
+boyasız	arayuz	cevrilmemis	dusuk	boyasız	boyasız
+bundela-orcha	devlet	cevrilmemis	dusuk	Orchha (Bundela) Krallığı	Orchha (Bundela) Krallığı
+bunyoro	devlet	cevrilmemis	dusuk	Bunyoro-Kitara Krallığı	Bunyoro-Kitara Krallığı
+burundi	devlet	cevrilmemis	dusuk	Burundi Krallığı	Burundi Krallığı
+buton	devlet	cevrilmemis	dusuk	Buton (Wolio) Sultanlığı	Buton (Wolio) Sultanlığı
+butuan	devlet	cevrilmemis	dusuk	Butuan Racalığı	Butuan Racalığı
+cao-wei	devlet	cevrilmemis	dusuk	Cao Wei	Cao Wei
+charrua	devlet	cevrilmemis	dusuk	Charrúa (Minuan · Guenoa)	Charrúa (Minuan · Guenoa)
+cheng-han	devlet	cevrilmemis	dusuk	Cheng-Han (成漢)	Cheng-Han (成漢)
+chu-ma	devlet	cevrilmemis	dusuk	Chu (Ma Chu) Krallığı	Chu (Ma Chu) Krallığı
+cikasav	devlet	cevrilmemis	dusuk	Çikasav (Chickasaw)	Çikasav (Chickasaw)
+cimma-sultanligi	devlet	cevrilmemis	dusuk	Cimma (Jimma) Sultanlığı	Cimma (Jimma) Sultanlığı
+ciskei	devlet	cevrilmemis	dusuk	Ciskei (Bantustan)	Ciskei (Bantustan)
+cobanogullari	devlet	cevrilmemis	dusuk	Çobanoğulları	Çobanoğulları
+colla-krallik	devlet	cevrilmemis	dusuk	Colla (Qulla) Krallığı	Colla (Qulla) Krallığı
+da-changhe	devlet	cevrilmemis	dusuk	Da Changhe (大長和) Krallığı	Da Changhe (大長和) Krallığı
+da-qi-liu-yu	devlet	cevrilmemis	dusuk	Da Qi (Liu Yu, 大齊)	Da Qi (Liu Yu, 大齊)
+da-tianxing	devlet	cevrilmemis	dusuk	Da Tianxing (大天興)	Da Tianxing (大天興)
+da-yining	devlet	cevrilmemis	dusuk	Da Yining (大義寧)	Da Yining (大義寧)
+dahomey	devlet	cevrilmemis	dusuk	Dahomey Krallığı	Dahomey Krallığı
+dal-riata	devlet	cevrilmemis	dusuk	Dál Riata Krallığı	Dál Riata Krallığı
+dali-kralligi	devlet	cevrilmemis	dusuk	Dali Krallığı (Yunnan)	Dali Krallığı (Yunnan)
+demak	devlet	cevrilmemis	dusuk	Demak Sultanlığı (Cava)	Demak Sultanlığı (Cava)
+dendi	devlet	cevrilmemis	dusuk	Dendi Krallığı	Dendi Krallığı
+dian	devlet	cevrilmemis	dusuk	Dian Krallığı (Yunnan)	Dian Krallığı (Yunnan)
+dilmun	devlet	cevrilmemis	dusuk	Dilmun	Dilmun
+don-kazak	devlet	cevrilmemis	dusuk	Don Kazak Ordası	Don Kazak Ordası
+dongou	devlet	cevrilmemis	dusuk	Dongou Krallığı (東甌)	Dongou Krallığı (東甌)
+dublin-krallik	devlet	cevrilmemis	dusuk	Dublin (Norse) Krallığı	Dublin (Norse) Krallığı
+ebla-1	devlet	cevrilmemis	dusuk	Ebla Birinci Krallığı	Ebla Birinci Krallığı
+ek-balam	devlet	cevrilmemis	dusuk	Ek' Balam Krallığı	Ek' Balam Krallığı
+elam-yeni	devlet	cevrilmemis	dusuk	Yeni Elam Krallığı	Yeni Elam Krallığı
+etowah	devlet	cevrilmemis	dusuk	Etowah	Etowah
+fransa	devlet	cevrilmemis	dusuk	Fransa Krallığı	Fransa Krallığı
+fransiz-hindistani	devlet	cevrilmemis	dusuk	Fransız Hindistanı	Fransız Hindistanı
+friz-krallik	devlet	cevrilmemis	dusuk	Frizya Krallığı (Radbod)	Frizya Krallığı (Radbod)
+funan	devlet	cevrilmemis	dusuk	Funan Krallığı	Funan Krallığı
+futa-callon	devlet	cevrilmemis	dusuk	Futa Callon İmamlığı	Futa Callon İmamlığı
+germiyan	devlet	cevrilmemis	dusuk	Germiyanoğulları	Germiyanoğulları
+gün	arayuz	cevrilmemis	dusuk	gün	gün
+gün)	arayuz	cevrilmemis	dusuk	gün)	gün)
+halin	devlet	cevrilmemis	dusuk	Halin (Pyu)	Halin (Pyu)
+hamat	devlet	cevrilmemis	dusuk	Hamat Krallığı	Hamat Krallığı
+hayda	devlet	cevrilmemis	dusuk	Hayda	Hayda
+hehe	devlet	cevrilmemis	dusuk	Hehe Krallığı	Hehe Krallığı
+hengshan-krallik	devlet	cevrilmemis	dusuk	Hengshan (衡山) Krallığı	Hengshan (衡山) Krallığı
+hidatsa	devlet	cevrilmemis	dusuk	Hidatsa	Hidatsa
+himera	devlet	cevrilmemis	dusuk	Himera	Himera
+hu-xia	devlet	cevrilmemis	dusuk	Hu Xia (胡夏)	Hu Xia (胡夏)
+imereti	devlet	cevrilmemis	dusuk	İmereti Krallığı	İmereti Krallığı
+inuit	devlet	cevrilmemis	dusuk	İnuit	İnuit
+istisna görünür	arayuz	cevrilmemis	dusuk	istisna görünür	istisna görünür
+isvec	devlet	cevrilmemis	dusuk	İsveç Krallığı	İsveç Krallığı
+kaffa-kralligi	devlet	cevrilmemis	dusuk	Kaffa Krallığı	Kaffa Krallığı
+kalusa	devlet	cevrilmemis	dusuk	Kalusa (Calusa)	Kalusa (Calusa)
+kamata	devlet	cevrilmemis	dusuk	Kamata Krallığı	Kamata Krallığı
+kantoli	devlet	cevrilmemis	dusuk	Kantoli (Kan-t'o-li)	Kantoli (Kan-t'o-li)
+karpat-ukrayna	devlet	cevrilmemis	dusuk	Karpat Ukraynası	Karpat Ukraynası
+kassit-babil	devlet	cevrilmemis	dusuk	Kassit Babil Krallığı	Kassit Babil Krallığı
+kayor	devlet	cevrilmemis	dusuk	Kayor (Cayor) Krallığı	Kayor (Cayor) Krallığı
+kazembe	devlet	cevrilmemis	dusuk	Mvata Kazembe Krallığı	Mvata Kazembe Krallığı
+kebbi	devlet	cevrilmemis	dusuk	Kebbi Krallığı	Kebbi Krallığı
+kedah-kadaram	devlet	cevrilmemis	dusuk	Kedah (Kataha / Kadaram)	Kedah (Kataha / Kadaram)
+kidarit	devlet	cevrilmemis	dusuk	Kidarit Hunlar	Kidarit Hunlar
+km², sağ	arayuz	cevrilmemis	dusuk	km², sağ	km², sağ
+komanci	devlet	cevrilmemis	dusuk	Komançi (Comanchería)	Komançi (Comanchería)
+kotte-krallik	devlet	cevrilmemis	dusuk	Kotte Krallığı	Kotte Krallığı
+kri	devlet	cevrilmemis	dusuk	Kri (Nehiyaw)	Kri (Nehiyaw)
+kroton	devlet	cevrilmemis	dusuk	Kroton	Kroton
+kuba	devlet	cevrilmemis	dusuk	Kuba Krallığı	Kuba Krallığı
+kuca	devlet	cevrilmemis	dusuk	Kuça (Qiuci) Krallığı	Kuça (Qiuci) Krallığı
+kyme-cumae	devlet	cevrilmemis	dusuk	Kyme (Cumae)	Kyme (Cumae)
+lan-na	devlet	cevrilmemis	dusuk	Lan Na Krallığı	Lan Na Krallığı
+larsa	devlet	cevrilmemis	dusuk	Larsa Krallığı	Larsa Krallığı
+lavo	devlet	cevrilmemis	dusuk	Lavo (Lopburi)	Lavo (Lopburi)
+leon-kralligi	devlet	cevrilmemis	dusuk	León Krallığı	León Krallığı
+lesoto	devlet	cevrilmemis	dusuk	Lesoto Krallığı	Lesoto Krallığı
+linjiang-krallik	devlet	cevrilmemis	dusuk	Linjiang (臨江) Krallığı	Linjiang (臨江) Krallığı
+liu-song	devlet	cevrilmemis	dusuk	Liu Song	Liu Song
+lozi	devlet	cevrilmemis	dusuk	Lozi (Barotse) Krallığı	Lozi (Barotse) Krallığı
+lupaqa-krallik	devlet	cevrilmemis	dusuk	Lupaqa Krallığı	Lupaqa Krallığı
+malavi	devlet	cevrilmemis	dusuk	Malavi	Malavi
+maliseet	devlet	cevrilmemis	dusuk	Maliseet (Wolastoqiyik)	Maliseet (Wolastoqiyik)
+mandan	devlet	cevrilmemis	dusuk	Mandan	Mandan
+mangbetu	devlet	cevrilmemis	dusuk	Mangbetu Krallığı	Mangbetu Krallığı
+manica	devlet	cevrilmemis	dusuk	Manica Krallığı	Manica Krallığı
+manna	devlet	cevrilmemis	dusuk	Manna (Mannea) Krallığı	Manna (Mannea) Krallığı
+matamba	devlet	cevrilmemis	dusuk	Matamba Krallığı	Matamba Krallığı
+mataram-sultanligi	devlet	cevrilmemis	dusuk	Mataram Sultanlığı (Cava)	Mataram Sultanlığı (Cava)
+mayorka	devlet	cevrilmemis	dusuk	Mayorka Krallığı	Mayorka Krallığı
+melayu-jambi	devlet	cevrilmemis	dusuk	Melayu (Mo-lo-yu, Jambi)	Melayu (Mo-lo-yu, Jambi)
+miami	devlet	cevrilmemis	dusuk	Miami (Myaamia)	Miami (Myaamia)
+mikmak	devlet	cevrilmemis	dusuk	Mikmak (Mi'kmaq)	Mikmak (Mi'kmaq)
+min-krallik	devlet	cevrilmemis	dusuk	Min Krallığı	Min Krallığı
+moab	devlet	cevrilmemis	dusuk	Moab Krallığı	Moab Krallığı
+mohave	devlet	cevrilmemis	dusuk	Mohave (Aha Macav)	Mohave (Aha Macav)
+moundville	devlet	cevrilmemis	dusuk	Moundville	Moundville
+naiman	devlet	cevrilmemis	dusuk	Naymanlar	Naymanlar
+nanzhao	devlet	cevrilmemis	dusuk	Nanzhao Krallığı	Nanzhao Krallığı
+navaho	devlet	cevrilmemis	dusuk	Navaho (Diné)	Navaho (Diné)
+navarra	devlet	cevrilmemis	dusuk	Navarra Krallığı	Navarra Krallığı
+nayman	devlet	cevrilmemis	dusuk	Naymanlar	Naymanlar
+nez-perce	devlet	cevrilmemis	dusuk	Nez Perce (Nimíipuu)	Nez Perce (Nimíipuu)
+nkore	devlet	cevrilmemis	dusuk	Nkore (Ankole) Krallığı	Nkore (Ankole) Krallığı
+nuu-cah-nulth	devlet	cevrilmemis	dusuk	Nuu-chah-nulth (Mowachaht)	Nuu-chah-nulth (Mowachaht)
+nuxalk	devlet	cevrilmemis	dusuk	Nuxalk (Bella Coola)	Nuxalk (Bella Coola)
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+occaneechi	devlet	cevrilmemis	dusuk	Occaneechi	Occaneechi
+ostland	devlet	cevrilmemis	dusuk	Reichskommissariat Ostland	Reichskommissariat Ostland
+oğlan	arayuz	cevrilmemis	dusuk	oğlan	oğlan
+pakistan	devlet	cevrilmemis	dusuk	Pakistan	Pakistan
+pan-pan	devlet	cevrilmemis	dusuk	Pan Pan	Pan Pan
+pavni	devlet	cevrilmemis	dusuk	Pavni (Pawnee)	Pavni (Pawnee)
+payut	devlet	cevrilmemis	dusuk	Payut (Paiute)	Payut (Paiute)
+pedi	devlet	cevrilmemis	dusuk	Pedi Krallığı	Pedi Krallığı
+phayao	devlet	cevrilmemis	dusuk	Phayao	Phayao
+piktler	devlet	cevrilmemis	dusuk	Pikt (Fortriu) Krallığı	Pikt (Fortriu) Krallığı
+poni	devlet	cevrilmemis	dusuk	Po-ni (Poni) Krallığı	Po-ni (Poni) Krallığı
+ponka	devlet	cevrilmemis	dusuk	Ponka (Ponca)	Ponka (Ponca)
+qi-li-maozhen	devlet	cevrilmemis	dusuk	Qi (Li Maozhen, 岐)	Qi (Li Maozhen, 岐)
+quirigua	devlet	cevrilmemis	dusuk	Quiriguá Krallığı	Quiriguá Krallığı
+ramazanoglu	devlet	cevrilmemis	dusuk	Ramazanoğulları	Ramazanoğulları
+ran-wei	devlet	cevrilmemis	dusuk	Ran Wei (冉魏)	Ran Wei (冉魏)
+roma-kralligi	devlet	cevrilmemis	dusuk	Roma Krallığı	Roma Krallığı
+ryukyu	devlet	cevrilmemis	dusuk	Ryukyu Krallığı	Ryukyu Krallığı
+sakalava-boina	devlet	cevrilmemis	dusuk	Boina Sakalava Krallığı	Boina Sakalava Krallığı
+sakalava-menabe	devlet	cevrilmemis	dusuk	Menabe Sakalava Krallığı	Menabe Sakalava Krallığı
+samudra-pasai	devlet	cevrilmemis	dusuk	Samudra Pasai Sultanlığı	Samudra Pasai Sultanlığı
+sauk	devlet	cevrilmemis	dusuk	Sauk (Asakiwaki)	Sauk (Asakiwaki)
+savni	devlet	cevrilmemis	dusuk	Şavni (Shawnee)	Şavni (Shawnee)
+secwepemc	devlet	cevrilmemis	dusuk	Secwépemc (Shuswap)	Secwépemc (Shuswap)
+seçildi	arayuz	cevrilmemis	dusuk	seçildi	seçildi
+shu-han	devlet	cevrilmemis	dusuk	Shu Han	Shu Han
+sirakuza	devlet	cevrilmemis	dusuk	Sirakuza (Syrakousai)	Sirakuza (Syrakousai)
+sirvansah	devlet	cevrilmemis	dusuk	Şirvanşahlar	Şirvanşahlar
+sitavaka-krallik	devlet	cevrilmemis	dusuk	Sitavaka Krallığı	Sitavaka Krallığı
+solima-yalunka	devlet	cevrilmemis	dusuk	Solima Yalunka Krallığı	Solima Yalunka Krallığı
+solomon-adalari	devlet	cevrilmemis	dusuk	Solomon Adaları	Solomon Adaları
+sonrasında	arayuz	cevrilmemis	dusuk	sonrasında	sonrasında
+sosoni	devlet	cevrilmemis	dusuk	Şoşoni	Şoşoni
+spiro	devlet	cevrilmemis	dusuk	Spiro	Spiro
+sri-ksetra	devlet	cevrilmemis	dusuk	Sri Ksetra (Thayekhittaya)	Sri Ksetra (Thayekhittaya)
+sui-liang-liang-shidu	devlet	cevrilmemis	dusuk	Liang (Liang Shidu, 梁)	Liang (Liang Shidu, 梁)
+sui-liang-xiao-xian	devlet	cevrilmemis	dusuk	Liang (Xiao Xian, 梁)	Liang (Xiao Xian, 梁)
+sui-qin-xue-ju	devlet	cevrilmemis	dusuk	Qin (Xue Ju, 秦)	Qin (Xue Ju, 秦)
+sui-wei-li-mi	devlet	cevrilmemis	dusuk	Wei (Li Mi, Wagang, 魏)	Wei (Li Mi, Wagang, 魏)
+sui-xia-dou-jiande	devlet	cevrilmemis	dusuk	Xia (Dou Jiande, 夏)	Xia (Dou Jiande, 夏)
+sui-zheng-wang-shichong	devlet	cevrilmemis	dusuk	Zheng (Wang Shichong, 鄭)	Zheng (Wang Shichong, 鄭)
+sulu-sultanligi	devlet	cevrilmemis	dusuk	Sulu Sultanlığı	Sulu Sultanlığı
+sun-wu	devlet	cevrilmemis	dusuk	Wu (Sun Wu)	Wu (Sun Wu)
+surakarta	devlet	cevrilmemis	dusuk	Surakarta Sunanlığı	Surakarta Sunanlığı
+susu-kralligi	devlet	cevrilmemis	dusuk	Susu (Sosso) Krallığı	Susu (Sosso) Krallığı
+sutayogullari	devlet	cevrilmemis	dusuk	Sutayoğulları	Sutayoğulları
+svazi	devlet	cevrilmemis	dusuk	Svazi Krallığı	Svazi Krallığı
+tacikistan	devlet	cevrilmemis	dusuk	Tacikistan	Tacikistan
+tamna	devlet	cevrilmemis	dusuk	Tamna Krallığı (Jeju)	Tamna Krallığı (Jeju)
+tancur-maratha	devlet	cevrilmemis	dusuk	Tancur Maratha Krallığı	Tancur Maratha Krallığı
+taras	devlet	cevrilmemis	dusuk	Taras (Tarentum)	Taras (Tarentum)
+tikal-mutul	devlet	cevrilmemis	dusuk	Mutul (Tikal) Krallığı	Mutul (Tikal) Krallığı
+tio	devlet	cevrilmemis	dusuk	Tio (Teke) Krallığı	Tio (Teke) Krallığı
+tolunogullari	devlet	cevrilmemis	dusuk	Tolunoğulları	Tolunoğulları
+tondo	devlet	cevrilmemis	dusuk	Tondo	Tondo
+toro	devlet	cevrilmemis	dusuk	Toro Krallığı	Toro Krallığı
+torva	devlet	cevrilmemis	dusuk	Torva Krallığı (Khami)	Torva Krallığı (Khami)
+tuvalu	devlet	cevrilmemis	dusuk	Tuvalu	Tuvalu
+ukrayna	devlet	cevrilmemis	dusuk	Ukrayna	Ukrayna
+urartu	devlet	cevrilmemis	dusuk	Urartu Krallığı	Urartu Krallığı
+ute	devlet	cevrilmemis	dusuk	Ute (Núuchiu)	Ute (Núuchiu)
+uçuş	arayuz	cevrilmemis	dusuk	uçuş	uçuş
+valo	devlet	cevrilmemis	dusuk	Valo (Waalo) Krallığı	Valo (Waalo) Krallığı
+vandal	devlet	cevrilmemis	dusuk	Vandal Krallığı	Vandal Krallığı
+venda	devlet	cevrilmemis	dusuk	Venda Krallığı	Venda Krallığı
+venda-bantustan	devlet	cevrilmemis	dusuk	Venda (Bantustan)	Venda (Bantustan)
+wu-zhou	devlet	cevrilmemis	dusuk	Wu Zhou (Wu Zetian)	Wu Zhou (Wu Zetian)
+wuyue	devlet	cevrilmemis	dusuk	Wuyue Krallığı	Wuyue Krallığı
+xochicalco	devlet	cevrilmemis	dusuk	Xochicalco	Xochicalco
+yafna	devlet	cevrilmemis	dusuk	Yafna (Jaffna) Krallığı	Yafna (Jaffna) Krallığı
+yalnız #	arayuz	cevrilmemis	dusuk	yalnız #	yalnız #
+yan-liu-shouguang	devlet	cevrilmemis	dusuk	Yan (Liu Shouguang, 燕)	Yan (Liu Shouguang, 燕)
+yang-wu	devlet	cevrilmemis	dusuk	Wu (Yang Wu) Krallığı	Wu (Yang Wu) Krallığı
+yavapai	devlet	cevrilmemis	dusuk	Yavapai	Yavapai
+yeke	devlet	cevrilmemis	dusuk	Yeke Krallığı (Msiri)	Yeke Krallığı (Msiri)
+yeni-fransa	devlet	cevrilmemis	dusuk	Yeni Fransa (Nouvelle-France)	Yeni Fransa (Nouvelle-France)
+yeni-isvec	devlet	cevrilmemis	dusuk	Yeni İsveç	Yeni İsveç
+yin-krallik	devlet	cevrilmemis	dusuk	Yin (殷) Krallığı	Yin (殷) Krallığı
+yong-krallik	devlet	cevrilmemis	dusuk	Yong (雍) Krallığı	Yong (雍) Krallığı
+yupik	devlet	cevrilmemis	dusuk	Yupik	Yupik
+zambiya	devlet	cevrilmemis	dusuk	Zambiya	Zambiya
+zankle-messana	devlet	cevrilmemis	dusuk	Zankle (Messana)	Zankle (Messana)
+zapotek-krallik	devlet	cevrilmemis	dusuk	Zapotek Krallığı	Zapotek Krallığı
+zhao-wang-rong	devlet	cevrilmemis	dusuk	Zhao (Wang Rong, 趙)	Zhao (Wang Rong, 趙)
+zulu-kralligi	devlet	cevrilmemis	dusuk	Zulu Krallığı	Zulu Krallığı
+zuni	devlet	cevrilmemis	dusuk	Zuni (A:shiwi)	Zuni (A:shiwi)
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+· görünür	arayuz	cevrilmemis	dusuk	· görünür	· görünür
+Ölüm:	arayuz	cevrilmemis	dusuk	Ölüm:	Ölüm:
+İran	arayuz	cevrilmemis	dusuk	İran	İran
+İstanbul	arayuz	cevrilmemis	dusuk	İstanbul	İstanbul
+— ikisi ayrı şeydir.	arayuz	cevrilmemis	dusuk	— ikisi ayrı şeydir.	— ikisi ayrı şeydir.
+ℹ️ Atlas	arayuz	cevrilmemis	dusuk	ℹ️ Atlas	ℹ️ Atlas
+← Geri	arayuz	cevrilmemis	dusuk	← Geri	← Geri
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+↶ Geri al	arayuz	cevrilmemis	dusuk	↶ Geri al	↶ Geri al
+↺ Yalnız Osmanlı	arayuz	cevrilmemis	dusuk	↺ Yalnız Osmanlı	↺ Yalnız Osmanlı
+⇥ Daralt	arayuz	cevrilmemis	dusuk	⇥ Daralt	⇥ Daralt
+⇥ Panel	arayuz	cevrilmemis	dusuk	⇥ Panel	⇥ Panel
+◀ Geri	arayuz	cevrilmemis	dusuk	◀ Geri	◀ Geri
+☪ Osmanlı	arayuz	cevrilmemis	dusuk	☪ Osmanlı	☪ Osmanlı
+☪ Osmanlı ▾	arayuz	cevrilmemis	dusuk	☪ Osmanlı ▾	☪ Osmanlı ▾
+⛶ Tam ekran	arayuz	cevrilmemis	dusuk	⛶ Tam ekran	⛶ Tam ekran
+✓ kopyalandı	arayuz	cevrilmemis	dusuk	✓ kopyalandı	✓ kopyalandı
+🌍 Dünya	arayuz	cevrilmemis	dusuk	🌍 Dünya	🌍 Dünya
+🌍 Dünyada	arayuz	cevrilmemis	dusuk	🌍 Dünyada	🌍 Dünyada
+💬 Forum	arayuz	cevrilmemis	dusuk	💬 Forum	💬 Forum
+🪪 Kimdir?	arayuz	cevrilmemis	dusuk	🪪 Kimdir?	🪪 Kimdir?
+OLAYLAR_ANTIK_AKDENIZ:-1449-01-01:0#d	olay_d	sayi_kaybi	dusuk	Geç Minos IB sonunda (MÖ 15. yüzyıl ortası) Girit'teki saray merkezleri ve villalar yıkıma	eksik: 15 | Gec Minos IB sonunda (e.ə. XV əsrin ortası) Kritdəki saray mərkəzləri və villa
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | Miller yazır ki, Salona qraflığı 1393–1394-cü illərin Osmanlı yürüşündə, 1394-
+OLAYLAR_LAB19_BOS_1119_SIBIRYA:1803-01-01:0#d	olay_d	sayi_kaybi	dusuk	1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yaku	eksik: 19 | 1803-cü ildə İrkutsk quberniyası İrkutsk, Nijneudinsk, Verxneudinsk, Kirensk, 
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1220-01-01:0#d	olay_d	sayi_kaybi	dusuk	Coedès, Sukhothai'nin bağımsızlığına ve Indraditya'nın krallığına dair kesin tarih bulunma	eksik: 13 | Coedès Sukhothainin müstəqilliyinə və Indradityanın krallığına dair dəqiq tari

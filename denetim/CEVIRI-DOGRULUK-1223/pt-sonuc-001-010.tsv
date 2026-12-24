@@ -1,0 +1,46 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	terim	dusuk	'suikast' = assassinato, 'atentado' degil: O Jiu Tang shu não regista a causa da morte (assassinato).
+# (Yayça'nın alınmasından sonra; süre 'kısa')	arayuz	ad	dusuk	# (após a tomada de Jajce; duração «curta»)
+# (gün kaynakta yok; Tebriz'den önce)	arayuz	ad	dusuk	# (dia ausente na fonte; antes de Tabriz)
+# (Gelibolu'nun fethi #)	arayuz	ad	dusuk	# (conquista de Galípoli em #)
+# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)	arayuz	ad	dusuk	# de outubro de # (dia da rendição de Smederevo; o dia de Belgrado NÃO consta da fonte)
+# Ekim # (Niş'ten # gün sonra)	arayuz	ad	dusuk	# de outubro de # (# dias depois de Niš)
+# Aralık # (vefat; cülus günü kaynakta ayrıca yok)	arayuz	anlam	dusuk	# de dezembro de # (falecimento; a fonte não indica separadamente o dia da entronização)
+# Ekim # (Madgearu #, Sırp salnameleri; TDV eflak yalnız yıl #). ÇELİŞKİ-# E#: eski # Mayıs # günü Hilandar el yazmasındaki Ioan Dragaš'a ait nota dayanıyordu	arayuz	anlam	dusuk	'Ioan Dragaš'a ait not' = nota de Ioan Dragaš (sobre degil): ... baseava-se na nota de Ioan Dragaš no manuscrito de Hilandar
+# Ekim # — kaldırılış # Rebîülâhir # (# Kasım #)	arayuz	terim	dusuk	'kaldırılış' = abolição: # de outubro de # — abolição a # Rabi al-thani # (# de novembro de #)
+# Eylül # (seçim: # Eylül #, Kamba/Reno)	arayuz	dil	dusuk	eksik 'de': # de setembro de # (eleição: # de setembro de #, Kamba/Reno)
+# Haziran # (anonim Bulgar kronikleri; TDV aktarımı)	arayuz	dil	dusuk	# de junho de # (crónicas búlgaras anónimas; conforme relatado pelo TDV)
+# (#) yazı, Semendire'nin düşüşünden sonra — gün kaynakta yok; t ALT SINIR	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (#) — hicrî kesişimin ilk günü	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (#) — yıl hassasiyeti; ay ve gün kaynakta yok	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (hicrî # başı; gün temsilî)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (hicrî #; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır, uydurma değil)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (kaynaklar YIL hassasiyetinde; "potkraj #" = # sonu)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (temsilî)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (yalnız dönüm noktaları)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (yalnız yıl teyitli; gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# (yaz; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Aralık	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ağustos	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ağustos # (saldırı günü; JewishGen'e göre Kızıl Ordu üç gün içinde çekildi ⇒ #-# Ağustos arası, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ekim	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ekim # (Gregoryen; Jülyen # Ekim)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ekim # (isyan #-# Ekim)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ekim # (pakt # Ekim)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Ekim # — meydan savaşı ve şehre giriş (Cengiz #); Halep Kalesi daha sonra düştü, günü verilmiyor · eski t #-#-# ay başı yer tutucuydu	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Eylül	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Eylül # (Gregoryen takvim, TDV isvec; Jülyen takvimle # Ağustos)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Eylül # [gün teyitsiz — ÇELİŞKİ-#: TDV «Uyvar» kuşatmanın # Ağustos'ta başladığını ve çarpışmaların # Eylül'e kadar sürdüğünü yazar, ayrı teslim günü vermez; Vikipedi # Eylül der (dayanak değil); Yüce-Sevim #, Pálffy, Ágoston OKUNMADI]	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Eylül # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# H / # (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Haziran	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Haziran # [gün teyitsiz — aramada doğrulanamadı]	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Haziran # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Kasım	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Kasım # (Cihan Şah'ın ölümü) · Hasan Ali Eylül #'de yenildi, Şevval # / Nisan #'da öldürüldü (gün kaynakta yok, AY hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# Kasım # (Gregoryen)	arayuz	DOGRULANAMADI	dusuk	tr bos; kaynakla karsilastirilamadi
+# denetlenen=400 hatali=11 dogrulanamadi=33

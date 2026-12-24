@@ -1,0 +1,12 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_H7_ASAMA:1744-07-29:0#d	olay_d	dil	orta	"o serasker de Kars levá-lo-ia por Tabriz a Isfahan e o entronizaria" ("levá-lo-ia ... e entronizá-lo" bozuk yapı)
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0936-11-19:0#d	olay_d	cevrilmemis	orta	"Medînetüzzehrâ" -> "Madinat al-Zahra" (Medina Azahara)
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1086-06-30:0#d	olay_d	cevrilmemis	orta	"Cezîretülhadrâ" -> "Algeciras"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1110-01-24:0#d	olay_d	cevrilmemis	orta	"de Belensiye para Sarakusta (Saragoça)" -> "de Valência para Saragoça"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1163-05-16:0#d	olay_d	cevrilmemis	orta	"que viera a Ribâtülfeth" -> "que viera a Ribat al-Fath (Rabat)"
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1275-09-08:0#d	olay_d	cevrilmemis	orta	"em İsticce" -> "em Écija"
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1246-06-10:0#d	olay_d	cevrilmemis	orta	"tornou-se naib-i memleket" -> "tornou-se regente do reino (na'ib-i mamlakat)"
+OLAYLAR_ORTACAG_IRAN_TURAN:0999-11-01:0#d	olay_d	cevrilmemis	orta	"«Yemînüddevle ve emînü'l-mille»" (Türkçe "ve" kalmış) -> "«Yamin al-Dawla wa Amin al-Milla»"
+OLAYLAR_ORTACAG_IRAN_TURAN:1026-01-08:0#d	olay_d	cevrilmemis	orta	"«Kehfüddevle ve'l-İslâm»" -> "«Kahf al-Dawla wa al-Islam»"
+OLAYLAR_ORTACAG_IRAN_TURAN:1030-04-30:0#d	olay_d	dil	orta	"o Estado estendia-se das terras do Azerbaijão, a oeste, ao vale do alto Ganges, na Índia, a leste, e da Corásmia, a norte, às costas do Oceano Índico, a sul."
+# denetlenen=1400 hatali=10 dogrulanamadi=0

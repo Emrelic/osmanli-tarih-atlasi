@@ -1,0 +1,8 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+MÖ # civarı (saltanatının #. yılı, Shaw #'e göre)	arayuz	yil_sayi	orta	기원전 #년경 (재위 #년, Shaw #에 따름) — # sırası değişmiş (Shaw sayısı ile saltanat yılı yer değiştirir)
+Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin.	arayuz	anlam	yuksek	배치: 사건 장소를 화면 중앙에 둘지, 가장자리에서 들어오게 할지 정합니다. (burada "Yerleşim" yerleştirme/konumlandırma demek, 취락 değil)
+📍 ② Yerleşim	arayuz	anlam	yuksek	📍 ② 배치 (uçuş ayarları başlığı; 취락 değil)
+kayıt (Byzantion? Konstantiniyye? İstanbul yazın)	arayuz	anlam	orta	기록 (Byzantion? Konstantiniyye? İstanbul을 입력하세요)
+— parti dosyasına H-maddesi eki olarak ekleyin	arayuz	terim	orta	— 묶음(배치) 파일에 H 항목 부록으로 추가하세요 (parti = parti/grup dosyası, 파티 değil)
+budjak-ordasi	devlet	terim	orta	부자크 타타르 오르다 — Orda hanlık (칸국) değildir
+# denetlenen=1400 hatali=6 dogrulanamadi=0

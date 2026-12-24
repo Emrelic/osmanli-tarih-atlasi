@@ -1,0 +1,5 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ARKEOLOJI_GECIS:-2049-01-01:0#b	olay_b	ad	orta	"류량주" bozuk yazım; Liangzhu = 량주: "량주: 소유 시기 종료 — 량주 문화"
+OLAYLAR_AVMAC_A_1029:0895-01-01:0#b	olay_b	ad	orta	Honfoglalás "호놀포글라라슈" diye bozuk yazılmış; "혼포글랄라시" olmalı
+OLAYLAR_EK4:1832-09-13:0#b	olay_b	terim	orta	Gülek Boğazı dağ geçididir, deniz boğazı (해협) değil: "귈레크 고개 함락 — ..." (aynı partideki 1833-06-15 kaydı da "귈레크" yazıyor)
+# denetlenen=1400 hatali=3 dogrulanamadi=0

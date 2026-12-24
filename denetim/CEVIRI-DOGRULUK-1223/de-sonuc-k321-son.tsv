@@ -1,0 +1,5 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_YER_SONRASI:1052-01-01:0#d	olay_d	anlam	orta	Die Vertreibung ist vollzogen, nicht nur versucht: "Die Amalfitaner vertreiben Herzog Manso und versuchen, sich der Vormundschaft Salernos zu entziehen."
+OLAYLAR_P0068B:1789-01-01:0#d	olay_d	dil	orta	Ungrammatisches "wurde ... hinrichten lassen": "Tayfur Pascha, der die Festung ohne Kampf übergeben hatte, wurde auf Veranlassung des Großwesirs Cezayirli Gazi Hasan Pascha hingerichtet."
+OLAYLAR_P0068B:1790-03-30:0#d	olay_d	anlam	orta	"gedrängtesten Winter" gibt "en sıkışık kış" falsch wieder: "war in den bedrängtesten (kritischsten) Winter des Krieges gefallen."
+# denetlenen=853 hatali=3 dogrulanamadi=0

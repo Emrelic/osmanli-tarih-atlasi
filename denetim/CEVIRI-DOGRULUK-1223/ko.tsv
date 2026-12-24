@@ -1,0 +1,136 @@
+# dil=ko kayit=15536 (arayuz 2321, devlet 2321, olay_b 5447, olay_d 5447) bayat_atlanan=0 yetim=128 bayrakli_kayit=129 oran=0.83% yuksek=25 orta=50 dusuk=59 sure=14.0s | sayi_kaybi=57 yabanci_betik=19 cevrilmemis=18 yil_kaybi=13 cok_kisa=12 yil_degisimi=10 betik_uyumsuz=3 yil_eklenmis=2
+kayit_id	tur	kural	ciddiyet	kaynak_parca	ceviri_parca
+# Eylül # (gün: Azmi Süslü, "Osmanlı-Fransız Diplomatik İlişkileri, #-#", TTK Belleten XLVII/#, #)	arayuz	betik_uyumsuz	yuksek	# Eylül # (gün: Azmi Süslü, "Osmanlı-Fransız Diplomatik İlişkileri, #-#", TTK Belleten XLV	# 9월 # (날짜: Azmi Süslü, "Osmanlı-Fransız Diplomatik İlişkileri, #-#", TTK Belleten XLVII/#
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	betik_uyumsuz	yuksek	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	7월 #일, #년 (TDV 요지; ESBE «Брянская флотилия» 구력 7월 #일 = 7월 #일 — 불일치)
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	betik_uyumsuz	yuksek	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+#, # Ajaw # Pax (December #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Pax (December #, #)	#, # Ajaw # Pax (December #, #)
+#, # Ajaw # Sotz' (May #, #)	arayuz	cevrilmemis	yuksek	#, # Ajaw # Sotz' (May #, #)	#, # Ajaw # Sotz' (May #, #)
+#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	arayuz	cevrilmemis	yuksek	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi	#ob-detay, #ob-baslik, #ob-ozel, #olay-bilgi
+Only select → osmanli-tarih-atlasi	arayuz	cevrilmemis	yuksek	Only select → osmanli-tarih-atlasi	Only select → osmanli-tarih-atlasi
+TDV İslâm Ansiklopedisi, «	arayuz	cevrilmemis	yuksek	TDV İslâm Ansiklopedisi, «	TDV İslâm Ansiklopedisi, «
+balhae	devlet	cok_kisa	yuksek	Balhae (Bohai/Parhae) Krallığı	발해
+guney-tang	devlet	cok_kisa	yuksek	Güney Tang (Nan Tang) Krallığı	남당
+onceki-shu	devlet	cok_kisa	yuksek	Önceki Shu (Qian Shu) Krallığı	전촉
+sonraki-shu	devlet	cok_kisa	yuksek	Sonraki Shu (Hou Shu) Krallığı	후촉
+OLAYLAR_2S_0919:1510-01-01:0#d	olay_d	yil_kaybi	yuksek	Gemilerle gelen 8000 kişilik İspanyol ordusu Bicâye'yi işgal etti; şehir halkı paniğe kapı	eksik: 8000 | 배를 타고 온 8,000명의 에스파냐군이 베자이아를 점령했다. 도시 주민들은 공황에 빠져 고향을 버렸다.
+OLAYLAR_CINHINDI1115B:1707-01-01:0#d	olay_d	yil_kaybi	yuksek	1700'de Sai-Ong-Hué Vietnam desteğiyle Vientiane'yi alıp kral oldu; Souligna-Vongsa'nın to	eksik: 6000 | 1700년 사이옹후에가 베트남의 지원으로 비엔티안을 점령해 왕이 되었다. 술리냐봉사의 손자 킹키차랏과 인타솜은 십송파나에서 모은 6천 명
+OLAYLAR_DUNYA_AVRUPA_MO:-0505-01-01:0#d	olay_d	yil_kaybi	yuksek	Atina'nın Peloponnes–Khalkis–Boiotia ittifakına karşı zaferi; Khalkis toprağına 4000 kleru	eksik: 4000 | 아테네가 펠로폰네소스-칼키스-보이오티아 동맹에 거둔 승리. 칼키스 땅에 4천 명의 클레루코스가 정착했다.
+OLAYLAR_EK20:1887-01-07:0#d	olay_d	yil_kaybi	yuksek	Dâvûd Aussa imamı olunca Oromolar'ın idaresindeki toprakların ortasında kalan Harar yenide	eksik: 5000 | 다우드가 아우사의 이맘이 되자, 오로모인이 지배하는 땅 한가운데에 남게 된 하라르는 다시 독립 토후국이 되었고, 1887년 아비시니아에 
+OLAYLAR_EK5:1454-07-14:0#d	olay_d	yil_kaybi	yuksek	Haziran 1454'te Fâtih Sultan Mehmed ile anlaşan Kırım Hanı Hacı Giray, 7000 atlısıyla Kefe	eksik: 7000 | 1454년 6월 정복자 술탄 메흐메드와 합의한 크림 칸 하즈 기라이는 기병 7천 명으로 카파를 육지에서 포위했고, 50-60척의 갤리선으
+OLAYLAR_EK5:1601-09-10:0#d	olay_d	yil_kaybi	yuksek	Bir yıl önce fethedilen Kanije'yi geri almak isteyen Arşidük Ferdinand ve müttefikleri kal	eksik: 9000 | 1년 전에 정복된 카니제를 되찾으려는 페르디난트 대공과 그 동맹군은 두 달 넘게 요새를 포위했으나, 티랴키 하산 파샤는 9천 명의 병력으
+OLAYLAR_LAB19_2S_P4:1833-07-28:0#d	olay_d	yil_kaybi	yuksek	Vehrân'daki Fransız garnizonundan yardım isteyen Hadarî kesimle Kuloğlu (Kergalî) kesim ar	eksik: 3000 | 오랑의 프랑스 수비대에 도움을 청한 하다리 쪽과 쿨올루(케르갈리) 쪽 사이의 다툼은 프랑스에 서부 알제리 해안의 새 문을 열어 주었다. 
+OLAYLAR_MOGOLISTAN1115B:1635-07-11:0#d	olay_d	yil_kaybi	yuksek	Ligdan Han'ın 1634'te ölmesinden sonra Dorgon, Yolo, Hooge ve Sahaliyan on bin atlıyla Lig	eksik: 1500 | 릭단 칸이 1634년 죽은 뒤 도르곤, 욜로, 후게, 사할리얀이 1만 기병으로 릭단의 아들 에제이를 데려오도록 보내졌다. 군대는 시라 주
+OLAYLAR_OK109:1919-08-03:0#d	olay_d	yil_kaybi	yuksek	14 Kasım 1918'de Sırp, Aralık başında da Fransız birliklerinin girdiği Timișoara'ya 3 Ağus	eksik: 1918 | 11월 14일 세르비아, 12월 초에는 프랑스 부대가 들어왔던 티미쇼아라에 1919년 8월 3일 아침 비르길 에코노무 대령이 지휘하는 루
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1119-01-01:0#d	olay_d	yil_kaybi	yuksek	Emîr Gazi, Mayıs 1119'da 7000 kişilik bir orduyla Antakya'ya akın düzenledi ve üzerine yür	eksik: 7000 | 에미르 가지는 1119년 5월 7천 명의 군대로 안티오키아를 습격했고 진군해 온 안티오키아 공 루제로를 격파했다.
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1161-08-01:0#d	olay_d	yil_kaybi	yuksek	Gürcü Kralı Giorgi'nin Ani'yi ele geçirmesinin ardından Ahlat Şahı II. Sökmen, II. İzzeddi	eksik: 9000 | 조지아 왕 기오르기가 아니를 차지한 뒤 아흘라트 샤 쇠크멘 2세, 이제딘 살투크 2세, 에르젠과 비틀리스의 베이 파흐르 앗다울라 데블레트
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1048-06-16:0#d	olay_d	yil_kaybi	yuksek	Çağrı Bey'in oğlu Kavurd Bey, 5-6000 atlıyla Kirman'ın kuzeyine girip merkez Berdesîr'i ku	eksik: 6000 | 차으르 베이의 아들 카부르드 베이가 5-6천 기병과 함께 케르만 북부에 들어가 중심 바르다시르를 포위하자, 부와이흐의 이름으로 다스리던 
+OLAYLAR_P0049:1303-09-01:0#d	olay_d	yil_kaybi	yuksek	Batı Anadolu'da Türk beylikleri karşısında toprak kaybeden Bizans İmparatorluğu, Roger de 	eksik: 6500 | 서부 아나톨리아에서 튀르크 베이국들에 맞서 영토를 잃던 비잔티움 제국은 로저 데 플로르가 이끄는 약 6,500명의 카탈루냐 부대를 용병으
+bati-jin	devlet	cok_kisa	orta	Batı Jin Hanedanı	서진
+bati-wei	devlet	cok_kisa	orta	Batı Wei Hanedanı	서위
+chenla-toprak	devlet	cok_kisa	orta	Toprak Chenla (Land Chenla)	육진랍
+dogu-jin	devlet	cok_kisa	orta	Doğu Jin Hanedanı	동진
+dogu-wei	devlet	cok_kisa	orta	Doğu Wei Hanedanı	동위
+dongdan	devlet	cok_kisa	orta	Dongdan (Doğu Dan) Krallığı	동단국
+kuzey-qi	devlet	cok_kisa	orta	Kuzey Qi Hanedanı	북제
+kuzey-zhou	devlet	cok_kisa	orta	Kuzey Zhou Hanedanı	북주
+KRONOLOJI_ALMAN_1815_1871:1832-05-27:0#b	olay_b	sayi_kaybi	orta	Hambach Festivali: Pfalz'da 20-30 bin kişilik ulusal birlik ve özgürlük gösterisi	eksik: 20,30 | 함바흐 축제: 팔츠에서 2만~3만 명이 참가한 민족 통일과 자유의 시위
+KRONOLOJI_ALMAN_1815_1871:1832-05-27:0#d	olay_d	sayi_kaybi	orta	Neustadt an der Weinstraße yakınındaki Hambach Şatosu'nda 20-30 bin kişi toplandı; konuşma	eksik: 20,30 | 노이슈타트 안 데어 바인슈트라세 근처 함바흐 성에 2만~3만 명이 모였고, 연사들은 민족 통일, 사상·언론·집회의 자유, 제후 지배의 
+OLAYLAR_0073_IRAN_YANYA:1820-03-01:0#d	olay_d	sayi_kaybi	orta	II. Mahmud'un mahallî güçleri tasfiye siyaseti, otuz üç yıldır Yanya'yı yöneten ve Tesalya	eksik: 15,30,40000,7000 | 마흐무트 2세의 지방 세력 청산 정책은 서른세 해째 야니나를 다스리며 테살리아와 에피로스를 사실상 쥐고 있던 테페델
+OLAYLAR_DUNYA_BOLGE_1109:1492-03-31:0#d	olay_d	sayi_kaybi	orta	İsabel ve Fernando, hıristiyanlığa dönmeyen bütün Yahudilerin dört ay içinde ülkeyi terk e	eksik: 100000,40000 | 이사벨과 페르난도는 그리스도교로 개종하지 않은 모든 유대인에게 넉 달 안에 나라를 떠나라고 명령했다. 4만에서 10만 사이
+OLAYLAR_EK10:1877-04-24:0#d	olay_d	sayi_kaybi	orta	1876 Bulgar İsyanı'nın bastırılışı Avrupa kamuoyunda büyük infial uyandırmış, Rusya bunu B	eksik: 180000,55000 | 1876년 불가리아 봉기의 진압은 유럽 여론에 큰 분노를 일으켰고, 러시아는 이를 바브알리를 고립시키는 데 끝까지 활용했다
+OLAYLAR_EK14:1864-07-01:0#d	olay_d	sayi_kaybi	orta	Rusya'nın Kafkasya'yı 1858-1878 arasında, en yoğun biçimde 1861-1864'te işgaliyle 1,2-1,5 	eksik: 12,15 | 러시아가 1858년에서 1878년 사이, 가장 집중적으로는 1861~1864년에 캅카스를 점령하면서 120만~150만 명의 체르케스인이
+OLAYLAR_EK22:1923-07-24:0#d	olay_d	sayi_kaybi	orta	Sevr (10 Ağustos 1920) İstanbul hükûmetine dayatılmış, hiçbir zaman yürürlüğe girmemiş bir	eksik: 12000,50000 | 세브르(1920년 8월 10일)는 이스탄불 정부에 강요된, 한 번도 발효되지 않은 문서였다. 반면 로잔(1923년 7월 24
+OLAYLAR_GEZGINLER:1271-01-01:0#d	olay_d	sayi_kaybi	orta	Venedikli tüccar Niccolò ve Maffeo Polo, 15-17 yaşındaki Marco'yla birlikte Papa'nın Hubil	eksik: 15,17 | 베네치아 상인 니콜로와 마페오 폴로는 열다섯에서 열일곱 살의 마르코와 함께 교황이 쿠빌라이에게 보내는 서한과 성유를 가지고 아크레를 떠
+OLAYLAR_ORTACAG_CIN:0751-01-01:0#d	olay_d	sayi_kaybi	orta	Sichuan askerî valisi Xianyu Zhongtong'un yaklaşık 80 bin kişilik ordusu Lunan'da ve Xi'er	eksik: 60,80 | 사천 절도사 선우중통의 약 8만 대군이 노남과 서이하(이해) 기슭에서 남조왕 각라봉에게 패했다(『자치통감』: 사망 6만). 각라봉은 시
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:1257-01-01:0#d	olay_d	sayi_kaybi	orta	Nanzhao'yu (Yunnan) ezen Uriyangqadai, 1257 yaz-sonbaharında yaklaşık 25.000 kişilik (5.00	eksik: 20000,25000,5000 | 남조(윈난)를 무너뜨린 우량카다이는 1257년 여름·가을 약 2만 5천 명(몽골 5천, 윈난인 2만)의 병력으로 홍
+OLAYLAR_ORTACAG_IRAN_TURAN:1157-04-13:0#d	olay_d	sayi_kaybi	orta	Sencer Ramazan 551'de (Ekim-Kasım 1156) esaretten kurtulduktan kısa süre sonra Rebîülevvel	eksik: 14,24 | 상자르는 라마단 551(1156년 10~11월) 포로에서 풀려난 직후 라비 알아왈 552(1157년 4월 26일 또는 5월 6일)에 죽
+# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	arayuz	yabanci_betik	orta	# Ocak # (Jülyen; 居攝三年/初始元年 #. ay 戊辰)	han:10 | 1월 #일, #년 (율리우스력; 居攝三年/初始元年 음력 #월 戊辰)
+# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	arayuz	yabanci_betik	orta	# Temmuz # (TDV özü; ESBE «Брянская флотилия» # Temmuz eski takvim = # Temmuz — ayrışma)	kiril:16 | 7월 #일, #년 (TDV 요지; ESBE «Брянская флотилия» 구력 7월 #일 = 7월 #일 — 불일치)
+Eylül # (TDV; ESBE «Хотин» # diyor)	arayuz	yabanci_betik	orta	Eylül # (TDV; ESBE «Хотин» # diyor)	kiril:5 | #년 9월 (TDV; ESBE «Хотин» 항목은 #라고 함)
+OLAYLAR_ARKEOLOJI_ZINCIR:-1196-01-01:0#b	olay_b	yabanci_betik	orta	Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi sona erer	han:4 | 안양 / 인쉬(殷墟), 인쉬(안양): 무주(無主) 공백기 종료
+OLAYLAR_ARKEOLOJI_ZINCIR:-1196-01-01:0#d	olay_d	yabanci_betik	orta	Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık sona eriyor. Bu tarih ayrı bir olay d	han:4 | 안양 / 인쉬(殷墟), 인쉬(안양): 무주(無主) 공백기가 끝난다. 이 날짜는 별개의 사건이 아니라 해당 시기의 끝을 나타내며, 자세한 내용과 출처
+OLAYLAR_ARKEOLOJI_ZINCIR:-1253-01-01:0#b	olay_b	yabanci_betik	orta	Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi başlar	han:4 | 안양 / 인쉬(殷墟), 인쉬(안양): 무주(無主) 공백기 시작
+OLAYLAR_ARKEOLOJI_ZINCIR:-1253-01-01:0#d	olay_d	yabanci_betik	orta	Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık başlıyor. Bu tarih ayrı bir olay deği	han:4 | 안양 / 인쉬(殷墟), 인쉬(안양): 무주(無主) 공백기가 시작된다. 이 날짜는 별개의 사건이 아니라 해당 시기의 시작을 나타내며, 자세한 내용과 
+OLAYLAR_ARKEOLOJI_ZINCIR:0025-01-01:0#b	olay_b	yabanci_betik	orta	Çengdu (Chengdu): sahipsiz aralık → Chengjia (成家, Gongsun Shu)	han:4 | 청두(成都): 소유자 없는 구간 → 청자(成家, 공손술)
+OLAYLAR_ARKEOLOJI_ZINCIR:0025-01-01:0#d	olay_d	yabanci_betik	orta	Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralıktan Chengjia (成家, Gongsun Shu)'ya ge	han:4 | 청두(成都) 지점에서 소유가 소유자 없는 구간에서 청자(成家, 공손술)로 넘어간다. 출처 전환 정보: 후한서 13(공손술): 경시 연간에 '촉왕'이
+OLAYLAR_ARKEOLOJI_ZINCIR:0036-01-01:0#b	olay_b	yabanci_betik	orta	Çengdu (Chengdu): Chengjia (成家, Gongsun Shu) → sahipsiz aralık	han:4 | 청두(成都): 청자(成家, 공손술) → 소유자 없는 구간
+OLAYLAR_ARKEOLOJI_ZINCIR:0036-01-01:0#d	olay_d	yabanci_betik	orta	Çengdu (Chengdu) noktalarında sahiplik Chengjia (成家, Gongsun Shu)'dan sahipsiz aralığa geç	han:4 | 청두(成都) 지점에서 소유가 청자(成家, 공손술)에서 소유자 없는 구간으로 넘어간다. 출처 전환 정보: 삼국지 32(선주전): 유비가 청두를 수십 
+OLAYLAR_ARKEOLOJI_ZINCIR:0304-01-01:0#d	olay_d	yabanci_betik	orta	Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralık'dan Cheng-Han (成漢)'ya geçer. Kaynak	han:4 | 청두 지점에서 소유권은 무소속 공백기에서 성한(成漢)으로 넘어간다. 전환 출처 정보: 『진서』 121(이웅전): 나특(羅特)이 성문을 열어 이웅을 
+OLAYLAR_ARKEOLOJI_ZINCIR:0397-01-01:0#d	olay_d	yabanci_betik	orta	Dunhuang, Zhangye (Ganzhou) noktalarında sahiplik sahipsiz aralık'dan Kuzey Liang (北涼)'ya 	han:6 | 둔황, 장예(간저우) 지점에서 소유권은 무소속 공백기에서 북량(北涼)으로 넘어간다. 전환 출처 정보: 『진서』 129(저거몽손전): 단업이 건강(建
+OLAYLAR_ARKEOLOJI_ZINCIR:0400-01-01:0#d	olay_d	yabanci_betik	orta	Dunhuang noktalarında sahiplik Kuzey Liang (北涼)'dan sahipsiz aralık'ya geçer. Kaynak geçiş	han:3 | 둔황 지점에서 소유권은 북량(北涼)에서 무소속 공백기로 넘어간다. 전환 출처 정보: 『진서』 87(양 무소왕 이현성/이호전): 융안 4년에 진창 측
+da-changhe	devlet	yabanci_betik	orta	Da Changhe (大長和) Krallığı	han:3 | 대장화(大長和) 왕국
+da-tianxing	devlet	yabanci_betik	orta	Da Tianxing (大天興)	han:3 | 대천흥(大天興)
+da-yining	devlet	yabanci_betik	orta	Da Yining (大義寧)	han:3 | 대의녕(大義寧)
+hunan-wuping-rejimi	devlet	yabanci_betik	orta	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	han:3 | 호남 무평 정권(武平軍; 왕규 – 주행봉)
+weiwu-li-rengda	devlet	yabanci_betik	orta	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	han:3 | 위무군 정권(威武軍; 이인달, 푸저우)
+OLAYLAR_ANTIK_YAKIN_DOGU:-1629-01-01:0#d	olay_d	yil_degisimi	orta	Hattuşili I (c.1650-1620) Toros'u aşıp kuzey Suriye'ye sefer yaptı; Alalakh yıkıldı ve Hal	fazla: 1650 | 하투실리 1세(약 기원전 1650-1620)는 토로스를 넘어 북부 시리아에 원정했다. 알라라크가 파괴되었고 알레포(얌하드) 왕국이 공격받
+OLAYLAR_EK10:1484-07-15:0#d	olay_d	yil_degisimi	orta	Boğdan 1455 eylülünden beri yılda iki bin altın haraç ödeyen tâbi bir voyvodalıktı, ama Ka	fazla: 2000 | 몰다비아는 1455년 9월부터 매년 금화 2000개를 공납하는 속국 보이보드령이었으나, 흑해로 열린 두 항구는 여전히 보이보드의 손에 있
+OLAYLAR_EK10:1877-04-24:0#d	olay_d	yil_degisimi	orta	1876 Bulgar İsyanı'nın bastırılışı Avrupa kamuoyunda büyük infial uyandırmış, Rusya bunu B	fazla: 5000 | 1876년 불가리아 봉기의 진압은 유럽 여론에 큰 분노를 일으켰고, 러시아는 이를 바브알리를 고립시키는 데 끝까지 활용했다. 불가리아를 
+OLAYLAR_EK10:1912-10-23:0#d	olay_d	yil_degisimi	orta	Osmanlı Şark Ordusu 23 Ekim 1912'de kendisinden üç kat kalabalık Bulgar ordusuna yenilerek	fazla: 5000 | 오스만 동부군은 1912년 10월 23일 자기보다 세 배나 많은 불가리아군에게 패하여 이스탄불 서쪽 30킬로미터의 차탈자 방어선까지 후퇴
+OLAYLAR_EK7:1834-07-08:0#d	olay_d	yil_degisimi	orta	Asâkir-i Mansûre-i Muhammediyye'ye destek verecek bir yedek kuvvet olarak Redif teşkilatı,	fazla: 1400 | 아사키리 만수레이 무함마디예를 지원할 예비 병력으로 레디프 조직이 1834년 7월 8일자 규정에 따라 창설되었다. TDV 이슬람 백과사전
+OLAYLAR_EK9:1427-01-01:0#d	olay_d	yil_degisimi	orta	1293'te Karamanoğlu Mecdüddin Mahmud Bey'in ele geçirdiği Alâiye, Karamanoğulları'nın bir 	fazla: 5000 | 1293년 카라만오을루 메즈뒤딘 마흐무드 베이가 점령한 알라이예는 카라만 가문의 한 분파가 다스리는 별도의 베이국이 되었다. 이븐 바투타
+OLAYLAR_EK9:1852-12-04:0#d	olay_d	yil_degisimi	orta	General Pélissier altı bin kişilik bir kuvvetle 21 Kasım 1852'de Ağvât'ı kuşattı ve 4 Aral	fazla: 6000 | 펠리시에 장군은 6000명의 병력으로 1852년 11월 21일 라구아트를 포위했고, 12월 4일 도시는 유혈의 돌격으로 함락되었다. 라구
+OLAYLAR_SEHIR_ILK:1452-04-03:0#d	olay_d	yil_degisimi	orta	Mostar'ın adı ilk defa 3 Nisan 1452 tarihli bir Dubrovnik belgesinde geçer; yerleşim Herse	fazla: 1468 | 모스타르의 이름은 1452년 4월 3일 자 두브로브니크 문서에 처음 나타난다. 이 정주지는 헤르체고비나 공작령의 영토 안에 있었다. 오스
+OLAYLAR_SEHIR_ILK:1494-02-06:0#d	olay_d	yil_degisimi	orta	Banja Luka adı ilk kez Macar-Hırvat kralı II. Vladislav'ın 6 Şubat 1494 tarihli bir talima	fazla: 1528 | 바냐루카라는 이름은 헝가리-크로아티아 왕 블라디슬라프 2세의 1494년 2월 6일 자 훈령에 처음 나타난다. 이 지역은 야이체 반령(ba
+OLAYLAR_SEHIR_ILK:1494-10-02:0#d	olay_d	yil_degisimi	orta	Halk, bedevî saldırılarına karşı daha emniyetli bulduğu ve suyunu daha rahat karşılayabild	fazla: 1495 | 주민들은 베두인의 습격에 대해 더 안전하고 물을 더 쉽게 확보할 수 있다고 여긴 오늘날의 바스라에 점차 정착하기 시작하였으며, 새 부지로
+OLAYLAR_EK7:1853-11-30:0#d	olay_d	yil_eklenmis	orta	Rus Karadeniz filosu, Amiral Nahimov komutasında Sinop Limanı'nda demirli Osmanlı donanmas	fazla: 2000 | 나히모프 제독이 지휘하는 러시아 흑해 함대는 선전 포고 없이 시노프 항에 정박한 오스만 함대를 기습했다. 배 12척이 침몰하고 2000명
+OLAYLAR_ORTACAG_IRAN_TURAN:0888-06-21:0#d	olay_d	yil_eklenmis	orta	7 Safer 275'te (21 Haziran 888) Humâreveyh'in isyanı yüzünden Amr ile barış yapan Muvaffak	fazla: 1000 | 사파르 7일 275(888년 6월 21일) 후마라웨이의 반란 때문에 암르와 평화를 맺은 무와파크는 키르만, 파르스, 호라산을 1000만 
+#devlet-secici-liste-baslik i	arayuz	cevrilmemis	dusuk	#devlet-secici-liste-baslik i	#devlet-secici-liste-baslik i
+#devlet-secici-panel summary	arayuz	cevrilmemis	dusuk	#devlet-secici-panel summary	#devlet-secici-panel summary
+A-Za-zÇĞİıÖŞÜçğöşü	arayuz	cevrilmemis	dusuk	A-Za-zÇĞİıÖŞÜçğöşü	A-Za-zÇĞİıÖŞÜçğöşü
+History of Transylvania	arayuz	cevrilmemis	dusuk	History of Transylvania	History of Transylvania
+Issues → Read and write	arayuz	cevrilmemis	dusuk	Issues → Read and write	Issues → Read and write
+Repository access:	arayuz	cevrilmemis	dusuk	Repository access:	Repository access:
+ob-kutu ob-antlasma ob-madde-fark	arayuz	cevrilmemis	dusuk	ob-kutu ob-antlasma ob-madde-fark	ob-kutu ob-antlasma ob-madde-fark
+olay ek-madde	arayuz	cevrilmemis	dusuk	olay ek-madde	olay ek-madde
+olay k-	arayuz	cevrilmemis	dusuk	olay k-	olay k-
+olay odak-madde	arayuz	cevrilmemis	dusuk	olay odak-madde	olay odak-madde
+olay var">	arayuz	cevrilmemis	dusuk	olay var">	olay var">
+· Permissions:	arayuz	cevrilmemis	dusuk	· Permissions:	· Permissions:
+↗ GitHub	arayuz	cevrilmemis	dusuk	↗ GitHub	↗ GitHub
+OLAYLAR_0073_IRAN_YANYA:1821-01-01:1#d	olay_d	sayi_kaybi	dusuk	Doğu Anadolu'daki harekâtla eş zamanlı olarak İran kuvvetleri Osmanlı idaresindeki Kuzey I	eksik: 10000 | 동아나톨리아의 작전과 동시에 이란군은 오스만 통치 아래의 북이라크와 바그다드 주에 대규모 공격을 벌였다. 바그다드는 그때 1817년부터
+OLAYLAR_2S_0919:1399-02-13:0#d	olay_d	sayi_kaybi	dusuk	Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'	eksik: 200000 | 피사의 영주 게라르도 아피아니는 20만 플로린을 받고 도시를 밀라노의 지배자 잔 갈레아초 비스콘티에게 넘겼다. 그는 피옴비노, 수베레
+OLAYLAR_ANTIK_AKDENIZ:-0087-01-01:0#b	olay_b	sayi_kaybi	dusuk	Mithridates Asia eyaletini işgal etti; Efes Vespers'i (80.000 Romalı katliamı)	eksik: 80000 | 미트리다테스가 아시아 속주를 침공했다. 에페소스 학살(로마인 8만 명 학살)
+OLAYLAR_ANTIK_AKDENIZ:-0166-01-01:1#d	olay_d	sayi_kaybi	dusuk	III. Makedonya Savaşı'nın ardından Epir'in Perseus'a yakın kalan Molossis kentleri Aemiliu	eksik: 150000 | 제3차 마케도니아 전쟁 뒤 페르세우스에게 가까웠던 에피로스의 몰로시스 도시들이 아이밀리우스 파울루스의 명으로 약탈당했고 약 15만 명
+OLAYLAR_ANTIK_AKDENIZ:-0200-01-01:0#b	olay_b	sayi_kaybi	dusuk	Zama sonrası barış: Kartaca Hispania ve Akdeniz adalarını, filosunu yitirdi, 10.000 talent	eksik: 10000 | 자마 이후 강화: 카르타고가 히스파니아와 지중해 섬들, 함대를 잃고 1만 탈란톤 배상금을 떠안았다
+OLAYLAR_ANTIK_YAKIN_DOGU:-0187-01-01:0#d	olay_d	sayi_kaybi	dusuk	Roma ile Antiokhos III arasındaki antlaşma Toros’un batısındaki Anadolu’yu Roma müttefikle	eksik: 15000 | 로마와 안티오코스 3세 사이의 조약은 토로스 서쪽의 아나톨리아를 로마의 동맹(페르가몬, 로도스)에게 주었다. 셀레우코스 함대와 코끼리 
+OLAYLAR_ANTIK_YAKIN_DOGU:-0304-01-01:0#d	olay_d	sayi_kaybi	dusuk	Seleukos Babil’in yakınında Dicle kıyısında Seleukeia’yı kurup Babil nüfusunu buraya aktar	eksik: 300 | 셀레우코스는 바빌론 가까이 티그리스 강변에 셀레우키아를 세워 바빌론 주민을 이곳으로 옮기기 시작했다. 셀레우키아는 인구 약 30만으로 동방
+OLAYLAR_AVMAC_B_1029:1848-09-11:0#d	olay_d	sayi_kaybi	dusuk	Hırvatistan Banı Jelačić, Habsburg sarayının desteğiyle yaklaşık 50.000 kişilik ordusuyla 	eksik: 50000 | 크로아티아 반 옐라치치는 합스부르크 궁정의 지원으로 약 5만 명의 군대와 함께 헝가리-크로아티아 국경인 드라바 강을 건넜다. 같은 날 
+OLAYLAR_DEVLETSIZ_1217:1394-02-01:0#d	olay_d	sayi_kaybi	dusuk	Miller, Salona kontluğunun 1393-94 Osmanlı harekâtında Şubat 1394'te düştüğünü yazar. Gün 	eksik: 94 | 밀러는 살로나 백국이 1393~1394년 오스만 원정 중인 1394년 2월에 함락되었다고 쓴다. 사료에 날짜는 없으며 정확도는 월 단위이다.
+OLAYLAR_EK14:1775-06-01:0#d	olay_d	sayi_kaybi	dusuk	Küçük Kaynarca Antlaşması'nın getirdiği 7,5 milyon kuruşluk tazminat yükü karşısında 1775'	eksik: 75 | 퀴치크 카이나르자 조약이 부과한 750만 쿠루시의 배상금 부담에 직면하여 1775년 에샴 제도가 창설되었다. 말리카네(종신 징세 청부)의 한
+OLAYLAR_EK14:1830-12-01:0#d	olay_d	sayi_kaybi	dusuk	II. Mahmud, askere alınacak nüfusu tesbit amacıyla ilk defa 1830 sonlarında düzenli bir sa	eksik: 75 | 마흐무드 2세는 징병 대상 인구를 파악하기 위해 1830년 말에 처음으로 정규 인구 조사를 실시하게 했다. 남성 인구만 기록되었으며, 아나톨
+OLAYLAR_EK14:1833-06-01:0#d	olay_d	sayi_kaybi	dusuk	Yeniçeri Ocağı'nın 1826'da kaldırılmasından sonra kurulan Asâkir-i Mansûre-i Muhammediyye 	eksik: 15 | 1826년 예니체리 군단 폐지 후 창설된 아사키리 만수레이 무함마디예 군대의 페즈 수요를 충당하기 위해 처음에는 카드르가의 쥔디 광장에서 페
+OLAYLAR_EK16:1667-02-09:0#d	olay_d	sayi_kaybi	dusuk	1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes	eksik: 135 | 1654~1667년의 폴란드-러시아 전쟁을 끝낸 안드루소보 휴전은 13년 6개월의 휴전을 보장했다. 러시아는 스몰렌스크, 체르니고프-세베르
+OLAYLAR_EK20:1326-10-09:0#d	olay_d	sayi_kaybi	dusuk	İlhanlı Devleti'nin Anadolu genel valisi Emîr Çoban'ın oğlu Demirtaş, bağımsızlıklarını il	eksik: 80000 | 일 칸국의 아나톨리아 총독인 아미르 추판의 아들 데미르타시는 독립을 선언한 튀르크멘 베이국들을 상대로 행동에 나섰으며, 베이셰히르에 들
+OLAYLAR_EK20:1489-03-04:0#b	olay_b	sayi_kaybi	dusuk	Cem Sultan Roma'ya getirildi — rehin diplomasisi ve yıllık 40.000 duka	eksik: 40000 | 젬 술탄이 로마로 옮겨짐 — 인질 외교와 연 4만 두카트
+OLAYLAR_EK20:1807-07-09:0#d	olay_d	sayi_kaybi	dusuk	Jena-Auerstedt bozgunundan sonra Prusya, Napolyon ile Tilsit'te ağır bir barışı kabul etme	eksik: 42000 | 예나-아우어슈테트 참패 이후 프로이센은 나폴레옹과 틸지트에서 가혹한 평화를 받아들여야 했다(1807년 7월 9일). 엘베강 서쪽의 모든
+OLAYLAR_EK5:1547-06-19:0#d	olay_d	sayi_kaybi	dusuk	Osmanlı ile Habsburglar arasında beş yıl süreli bir barış imzalandı; Ferdinand elinde tutt	eksik: 30000 | 오스만과 합스부르크 사이에 5년 기한의 강화가 체결되었다. 페르디난트는 자신이 보유한 헝가리 영토에 대해 매년 3만 두카트를 바치기로 
+OLAYLAR_EK5:1559-05-30:0#d	olay_d	sayi_kaybi	dusuk	Taht mücadelesine giren Şehzade Bayezid yaklaşık 30.000 kişilik kuvvetiyle Konya önlerine 	eksik: 30000 | 왕위 다툼에 뛰어든 바예지드 왕자는 약 3만 명의 병력을 이끌고 코니아 앞에 이르렀으나, 이틀간의 전투에서 동생 셀림 왕자에게 패했다.
+OLAYLAR_EK5:1593-07-19:0#d	olay_d	sayi_kaybi	dusuk	Bosna beylerbeyi Hasan Paşa'nın Siska (Sisak) önünde bozguna uğrayıp şehit düşmesinden son	eksik: 12000 | 보스니아 베일레르베이 하산 파샤가 시사크 앞에서 패하여 전사한 뒤, 대재상 코자 시난 파샤는 화려한 말과 약속으로 술탄에게 전쟁을 승낙
+OLAYLAR_EK5:1664-08-09:0#d	olay_d	sayi_kaybi	dusuk	Sen Gotar bozgununa rağmen imzalanan antlaşma, Uyvar ve Varad'ın Osmanlı'da kalmasını, Erd	eksik: 200000 | 장크트고트하르트 패전에도 불구하고 체결된 이 조약은 우이바르와 바라드가 오스만에 남고, 트란실바니아는 오스만의 보호 아래 중립으로 두
+OLAYLAR_EK5:1690-04-23:0#d	olay_d	sayi_kaybi	dusuk	1690 Ocak ayından itibaren 60.000 kişilik Habsburg ordusunun sıkı ablukasına alınan Kanije	eksik: 60000 | 1690년 1월부터 6만 명의 합스부르크군에게 엄중히 봉쇄당한 카니제는 몇 달 동안 지원을 받지 못한 채 버티다가, 마지막 수비대장 무
+OLAYLAR_EK5:1716-04-24:0#d	olay_d	sayi_kaybi	dusuk	Avusturya'ya savaş ilan edilmesinin ardından serdâr-ı ekrem Ali Paşa, 100.000'i aşkın bir 	eksik: 100000 | 오스트리아에 선전포고한 뒤, 총사령관(세르다르 이 에크렘) 알리 파샤는 10만 명이 넘는 군대를 이끌고 오스트리아 원정에 나섰고, 함
+OLAYLAR_EK5:1878-07-13:0#d	olay_d	sayi_kaybi	dusuk	Berlin Antlaşması'yla Osmanlı Devleti Kars, Ardahan ve Batum'u savaş tazminatının bir kısm	eksik: 100000 | 베를린 조약으로 오스만 국가는 전쟁 배상금의 일부 대신 카르스, 아르다한, 바투미를 러시아에 넘겼다. 반면 산스테파노에서 러시아에 주
+OLAYLAR_EK7:1703-07-17:0#d	olay_d	sayi_kaybi	dusuk	TDV'nin "Edirne Vak'ası" maddesine göre, ulufelerini alamayan askerlerin ayaklanmasıyla ba	eksik: 60000 | TDV의 '에디르네 사건' 항목에 따르면, 급료를 받지 못한 병사들의 봉기로 시작된 움직임은 곧 예니체리, 마드라사 학생, 장인, 주민
+OLAYLAR_EK8:1920-08-10:0#d	olay_d	sayi_kaybi	dusuk	Osmanlı hükümetinin İtilâf devletleriyle imzaladığı ve imparatorluğu fiilen tasfiye eden m	eksik: 50700 | 오스만 정부가 연합국과 서명했으며 제국을 사실상 청산한 문서이다. 조항: 동트라키아와 이즈미르 지역은 그리스에, 동아나톨리아에는 독립 
+OLAYLAR_EK:1916-04-29:0#d	olay_d	sayi_kaybi	dusuk	Kût'ta kuşatılan İngiliz tümeni komutanı ve 13 bin askeriyle teslim oldu — I. Dünya Savaşı	eksik: 13 | 쿠트에서 포위된 영국 사단은 사단장과 1만 3천 명의 병사와 함께 항복했다. 이는 제1차 세계 대전에서 오스만이 거둔 가장 큰 승리 가운데 
+OLAYLAR_FRANSA_KONTROL_1027:1348-06-09:0#d	olay_d	sayi_kaybi	dusuk	Provence Kontesi sıfatıyla Napoli Kraliçesi Giovanna, 9 Haziran 1348'de Avignon şehrini 80	eksik: 80000 | 프로방스 여백작 자격의 나폴리 여왕 조반나는 1348년 6월 9일 아비뇽 시를 8만 플로린에 교황 클레멘스 6세에게 팔았다. 도시는 1
+OLAYLAR_FRANSA_KONTROL_1027:1560-12-05:0#d	olay_d	sayi_kaybi	dusuk	II. François 5 Aralık 1560'ta öldü; kardeşi IX. Charles (10 yaşında) tahta çıktı, annesi C	eksik: 10 | 프랑수아 2세는 1560년 12월 5일 죽었고 형제 샤를 9세(열 살)가 왕위에 올랐으며 어머니 카트린 드 메디시스가 섭정이 되었다.
+OLAYLAR_GEZGINLER:1183-02-03:0#d	olay_d	sayi_kaybi	dusuk	Endülüslü kâtip İbn Cübeyr, Gırnata'dan hac niyetiyle yola çıktı, Tarifa ve Sebte'den Cene	eksik: 25 | 안달루시아 출신 서기관 이븐 주바이르는 순례 목적으로 그라나다를 떠나 타리파와 세우타에서 제노바 선박으로 알렉산드리아로 향했다. 여행은 2년
+OLAYLAR_GEZGINLER:1325-06-14:0#d	olay_d	sayi_kaybi	dusuk	Faslı hukukçu İbn Battûta 21 yaşında tek başına hac yolculuğuna çıkar. Kuzey Afrika kıyısı	eksik: 21 | 모로코 출신 법학자 이븐 바투타는 스물한 살에 홀로 순례길에 올랐다. 북아프리카 해안을 따라 튀니스까지 간 뒤 순례 대상과 함께 알렉산드리아
+OLAYLAR_H7_ASAMA:1625-11-13:0#d	olay_d	sayi_kaybi	dusuk	1623'te Bağdat'ı kaybeden Osmanlı, sadrazam ve serdar Hâfız Ahmed Paşa komutasında şehri g	eksik: 30000 | 1623년 바그다드를 잃은 오스만은 대재상이자 사령관 하피즈 아흐메트 파샤의 지휘로 도시를 되찾으러 진군했다. 키르쿠크에서 열린 회의에
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1101-08-01:0#d	olay_d	sayi_kaybi	dusuk	Bohemund'u esaretten kurtarmak için Ankara'yı alıp Çankırı yönünde ilerleyen Lombard Haçlı	eksik: 20000 | 보에몽을 구하려고 앙카라를 차지하고 찬크르 쪽으로 진군한 롬바르디아 십자군은 귀뮈슈테긴, 클르츠 아르슬란 1세, 알레포 왕 르드완, 하
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1118-01-01:0#d	olay_d	sayi_kaybi	dusuk	David, Kuzey Kafkasya ve Güney Rus steplerinden 45.000 Kıpçak ailesiyle anlaşarak bunları 	eksik: 45000 | 다비드는 북캅카스와 남러시아 초원의 킵차크 4만 5천 가족과 합의해 1118년부터 이들을 조지아로 데려왔고 이들의 도움으로 1121년 
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1153-03-29:0#d	olay_d	sayi_kaybi	dusuk	Saltuk'un kızına talip olup reddedilen Ani Emîri Şeddâd, şehri Saltuk'a satıp hizmetine gi	eksik: 100000 | 살투크의 딸에게 청혼했다 거절당한 아니 아미르 샤다드는 도시를 살투크에게 팔고 그를 섬기고 싶다고 알렸다; 살투크가 군대와 함께 오자
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1163-07-01:0#d	olay_d	sayi_kaybi	dusuk	İldeniz, Sökmen, İzzeddin Saltuk, İbn Aksungur ve Arslanşah'ın katıldığı 50.000'i aşkın mü	eksik: 50000 | 일데니즈, 쇠크멘, 이제딘 살투크, 이븐 아크순구르, 아르슬란샤가 참여한 5만 명이 넘는 무자히드가 조지아를 침입했다; 1163년 7월
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1225-01-13:0#b	olay_b	sayi_kaybi	dusuk	Ermeni Kralı Hetum Keykubad'dan barış istedi; yıllık 40.000 altın haraç ve asker yardımı k	eksik: 40000 | 아르메니아 왕 헤툼이 카이쿠바드에게 평화를 청함; 해마다 4만 금 조공과 군사 지원을 조건으로 평화가 이루어짐
+OLAYLAR_ORTACAG_CIN:0617-12-12:0#d	olay_d	sayi_kaybi	dusuk	Li Yuan'ın ordusu Changle Sarayı'nda 200 bin kişiye ulaştıktan sonra şehre karşı koyan Sui	eksik: 200 | 이연의 군대는 장락궁에서 20만 명에 이른 뒤 성에 저항하는 수나라 수비대를 격파했다. 대흥이 함락되고 저항한 장수들이 처형되었으며, 며칠
+OLAYLAR_ORTACAG_CIN:0755-12-16:0#d	olay_d	sayi_kaybi	dusuk	Fanyang (Youzhou) askerî valisi An Lushan, yaklaşık 150 bin kişilik Tong-luo, Xi, Khitan v	eksik: 150 | 범양(유주) 절도사 안녹산은 동라, 해, 거란, 실위가 가담한 약 15만 군대로 '양국충을 토벌한다'는 구실로 장안을 향해 진군했다. 7년
+OLAYLAR_ORTACAG_CIN:0757-11-14:0#d	olay_d	sayi_kaybi	dusuk	Ordu başkomutanı Guangping Prensi (Li Chu) komutasındaki yaklaşık 200 bin kişilik Tang-Uyg	eksik: 200 | 원수 광평왕(이숙)이 지휘하는 약 20만의 당·위구르·아랍 혼성군은 향적사 서북쪽에서 반군 장수들을 격파했고(『구당서』: 6만 급), 이튿
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#b	olay_b	sayi_kaybi	dusuk	Song-Jin barış şartları belirlendi: sınır Huai Nehri, yıllık 250 bin tael gümüş ve 250 bin	eksik: 250 | 송·금 화의 조건이 정해졌다: 국경은 회수, 연 은 25만 냥과 비단 25만 필
+OLAYLAR_ORTACAG_CIN:1141-12-17:0#d	olay_d	sayi_kaybi	dusuk	Jin elçisi Xiao Yi ve arkadaşlarının Song sarayında kabul edilmesiyle barış yemini şartlar	eksik: 250 | 금 사신 소의 등이 송 조정에서 접견되면서 화의 맹약의 조건이 정해졌다. 국경은 회수 한가운데로 하고, 당주와 등주는 금에 넘기며, 송은 
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1255-02-10:0#b	olay_b	sayi_kaybi	dusuk	Merînîler Fas yakınlarında 80.000 kişilik Muvahhid ordusunu yendi	eksik: 80000 | 마린 왕조가 페스 인근에서 8만 명의 무와히드군을 격파
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1141-01-01:0#d	olay_d	sayi_kaybi	dusuk	Karahıtaylar Sencer'i Katvân'da yenip bütün Mâverâünnehir'e hâkim olduktan sonra, aynı yıl	eksik: 30000 | 카라키타이가 상자르를 카트완에서 격파하고 트란스옥시아나 전역을 지배한 뒤 같은 해 호라즘샤도 카라키타이에 복속해 조공을 바치기로 했다(
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1198-01-01:0#d	olay_d	sayi_kaybi	dusuk	1198 yılında Gurlular'dan Bahâeddin Sâm b. Muhammed, Karahıtaylar'a bağlı bir Türk beyi ta	eksik: 12000 | 1198년 구르의 바하 앗딘 삼 b. 무함마드는 카라키타이에 속한 튀르크 베이가 다스리던 발흐 도시를 차지했다; 이에 타양구가 지휘하는
+OLAYLAR_SEHIR_ILK:1452-04-03:0#d	olay_d	sayi_kaybi	dusuk	Mostar'ın adı ilk defa 3 Nisan 1452 tarihli bir Dubrovnik belgesinde geçer; yerleşim Herse	eksik: 68 | 모스타르의 이름은 1452년 4월 3일 자 두브로브니크 문서에 처음 나타난다. 이 정주지는 헤르체고비나 공작령의 영토 안에 있었다. 오스만의
+OLAYLAR_SEHIR_ILK:1494-02-06:0#d	olay_d	sayi_kaybi	dusuk	Banja Luka adı ilk kez Macar-Hırvat kralı II. Vladislav'ın 6 Şubat 1494 tarihli bir talima	eksik: 28 | 바냐루카라는 이름은 헝가리-크로아티아 왕 블라디슬라프 2세의 1494년 2월 6일 자 훈령에 처음 나타난다. 이 지역은 야이체 반령(bana

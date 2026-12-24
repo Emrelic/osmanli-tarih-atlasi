@@ -1,0 +1,19 @@
+kayit_id	tur	hata_turu	ciddiyet	duzeltme
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1228-01-01:1#b	olay_b	ad	yuksek	Kırşehir "کیرشهیر" yazılmış (Farsçada müstehcen okunuyor); doğrusu "قیرشهر": «قیرشهر به او اقطاع داده شد»
+OLAYLAR_ORTACAG_IRAN_TURAN:1173-01-01:0#b	olay_b	ad	yuksek	"کیرشهیر" → "قیرشهر" (müstehcen okunan yanlış ad)
+OLAYLAR_ORTACAG_IRAN_TURAN:1240-01-01:0#b	olay_b	ad	yuksek	"دشت ملیای کیرشهیر" → "دشت مالیای قیرشهر" (müstehcen okunan yanlış ad)
+OLAYLAR_ORTACAG_BATI_AVRUPA:0911-01-01:0#b	olay_b	anlam	yuksek	Özne ve nesne ters (Normanlar Normandiya'ya bırakılmış); doğrusu: «پیمان سن‌کلر-سور-اپت: شارل ساده نورماندی امروزی را به نورمان‌ها وامی‌گذارد»
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0960-03-03:0#b	olay_b	ad	orta	Buradaki Fas şehirdir, Marakeş/ülke değil: «فاطمیان فاس و سجلماسه را تصرف می‌کنند.»
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0993-02-26:0#b	olay_b	ad	orta	Fas şehri "مغرب اقصی" olmuş: «... و فاس را بازپس می‌گیرد؛ ساختن وجده را آغاز می‌کند.»
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1047-06-28:0#b	olay_b	ad	orta	Kinkever "کینکور" yazılmış; doğrusu "کنگاور": «دژ کنگاور تسلیم می‌شود»
+OLAYLAR_ORTACAG_IRAN_TURAN:1104-12-21:0#b	olay_b	anlam	orta	"پسرش ملکشاه دوم" Tapar'ın oğlu gibi okunuyor (Melikşah II Berkyaruk'un oğludur): «محمد تپر ملکشاه دوم، پسر برکیارق، را کنار زد»
+OLAYLAR_ORTACAG_IRAN_TURAN:1128-01-01:1#b	olay_b	anlam	orta	Atsız Sencer'in oğlu gibi okunuyor (Kutbüddin Muhammed'in oğludur): «سنجر با منشوری اتسز، پسر قطب‌الدین، را خوارزمشاه گماشت»
+OLAYLAR_ORTACAG_IRAN_TURAN:1131-01-01:0#b	olay_b	anlam	orta	Dâvud Aksungur'un oğlu gibi okunuyor (Sultan Mahmud'un oğludur): «وزیر و اتابک آقسنقر داوود، پسر محمود، را بر تخت نشاندند»
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1244-01-01:0#b	olay_b	ad	orta	Yasavur "یاسابور" yazılmış; doğrusu "یساور نویان"
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1246-01-01:0#b	olay_b	ad	orta	Akşehir "آق‌شهیر" → "آق‌شهر" ("شهیر" = ünlü)
+OLAYLAR_ORTACAG_ANADOLU_KAFKASYA:1288-11-22:0#b	olay_b	ad	orta	Akşehir "آق‌شهیر" → "آق‌شهر"
+OLAYLAR_P0057:1920-06-22:0#b	olay_b	ad	orta	Alaşehir "آلاشهیر" → "آلاشهر"
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1203-01-01:1#b	olay_b	ad	orta	Benî Gâniye "غانیه‌اوغلی‌ها" yazılmış; doğrusu "بنی‌غانیه"
+OLAYLAR_P0055:1369-01-01:0#b	olay_b	ad	orta	Elhova "الخووو" diye bozuk yazılmış; doğrusu "الخووا"
+OLAYLAR_P0057B:1431-01-01:0#b	olay_b	ad	orta	Arvanid sancağı "آرواناد" yazılmış; doğrusu "سنجق آروانید"
+# denetlenen=1400 hatali=17 dogrulanamadi=0
