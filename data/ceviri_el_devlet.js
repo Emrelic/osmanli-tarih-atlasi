@@ -632,6 +632,7 @@ Ceviri.ekle("el","devlet",{
 "filistin-devleti":["Κράτος της Παλαιστίνης (Διακήρυξη Ανεξαρτησίας, Αλγέρι)", "a7a6a816"],
 "filistin-mandasi":["Βρετανική Εντολή της Παλαιστίνης", "b8df9bdd"],
 "filistin-pentapolis":["Φιλισταϊκές Πόλεις-Κράτη", "44e83ffa"],
+"filistin-statusu-belirsiz":["Παλαιστίνη (τελικό καθεστώς απροσδιόριστο)", "c65c5940"],
 "finlandiya":["Δημοκρατία της Φινλανδίας", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Μεγάλο Δουκάτο της Φινλανδίας", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Δημοκρατική Δημοκρατία της Φινλανδίας (Τεριγιόκι)", "b20167f1"],

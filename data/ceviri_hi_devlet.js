@@ -632,6 +632,7 @@ Ceviri.ekle("hi","devlet",{
 "filistin-devleti":["फ़िलिस्तीन राज्य (स्वतंत्रता घोषणा, अल्जीयर्स)", "a7a6a816"],
 "filistin-mandasi":["ब्रिटिश फ़िलिस्तीन मैंडेट", "b8df9bdd"],
 "filistin-pentapolis":["फ़िलिस्ती नगर-राज्य", "44e83ffa"],
+"filistin-statusu-belirsiz":["फ़िलिस्तीन (अंतिम दर्जा अनिर्धारित)", "c65c5940"],
 "finlandiya":["फ़िनलैंड गणराज्य", "4c124204"],
 "finlandiya-buyuk-dukaligi":["फ़िनलैंड महान डची", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["फ़िनलैंड लोकतांत्रिक गणराज्य (तेरिजोकी)", "b20167f1"],

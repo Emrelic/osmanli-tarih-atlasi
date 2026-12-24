@@ -632,6 +632,7 @@ Ceviri.ekle("sw","devlet",{
 "filistin-devleti":["Dola ya Palestina (Tangazo la Uhuru, Algiers)", "a7a6a816"],
 "filistin-mandasi":["Mamlaka ya Kiingereza ya Palestina", "b8df9bdd"],
 "filistin-pentapolis":["Majiji-Dola ya Wafilisti", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestina (hadhi ya mwisho haijaamuliwa)", "c65c5940"],
 "finlandiya":["Jamhuri ya Ufini", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Dukedi Kuu ya Ufini", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Jamhuri ya Kidemokrasia ya Ufini (Terijoki)", "b20167f1"],

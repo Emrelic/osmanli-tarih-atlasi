@@ -632,6 +632,7 @@ Ceviri.ekle("hu","devlet",{
 "filistin-devleti":["Palesztin Állam (Függetlenségi Nyilatkozat, Algír)", "a7a6a816"],
 "filistin-mandasi":["Brit Palesztin Mandátum", "b8df9bdd"],
 "filistin-pentapolis":["Filiszteus Városállamok", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palesztina (végleges státusa rendezetlen)", "c65c5940"],
 "finlandiya":["Finn Köztársaság", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Finn Nagyhercegség", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Finn Demokratikus Köztársaság (Terijoki)", "b20167f1"],

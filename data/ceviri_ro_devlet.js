@@ -632,6 +632,7 @@ Ceviri.ekle("ro","devlet",{
 "filistin-devleti":["Statul Palestina (Declarația de Independență, Alger)", "a7a6a816"],
 "filistin-mandasi":["Mandatul britanic asupra Palestinei", "b8df9bdd"],
 "filistin-pentapolis":["Cetățile-state filisteene", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestina (statut final nedeterminat)", "c65c5940"],
 "finlandiya":["Republica Finlanda", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Marele Ducat al Finlandei", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Republica Democratică Finlandeză (Terijoki)", "b20167f1"],

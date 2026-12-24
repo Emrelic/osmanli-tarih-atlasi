@@ -632,6 +632,7 @@ Ceviri.ekle("fa","devlet",{
 "filistin-devleti":["دولت فلسطین (اعلامیهٔ استقلال، الجزایر)", "a7a6a816"],
 "filistin-mandasi":["قیمومت بریتانیا بر فلسطین", "b8df9bdd"],
 "filistin-pentapolis":["دولت‌شهرهای فلسطی", "44e83ffa"],
+"filistin-statusu-belirsiz":["فلسطین (وضعیت نهایی نامشخص)", "c65c5940"],
 "finlandiya":["جمهوری فنلاند", "4c124204"],
 "finlandiya-buyuk-dukaligi":["دوک‌نشین بزرگ فنلاند", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["جمهوری دموکراتیک فنلاند (تریوکی)", "b20167f1"],

@@ -632,6 +632,7 @@ Ceviri.ekle("az","devlet",{
 "filistin-devleti":["Fələstin Dövləti (İstiqlal Bəyannaməsi, Əlcəzair)", "a7a6a816"],
 "filistin-mandasi":["Britaniya Fələstin Mandatı", "b8df9bdd"],
 "filistin-pentapolis":["Filist Şəhər Dövlətləri", "44e83ffa"],
+"filistin-statusu-belirsiz":["Fələstin (yekun statusu qeyri-müəyyən)", "c65c5940"],
 "finlandiya":["Finlandiya Respublikası", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Finlandiya Böyük Hersoqluğu", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Finlandiya Demokratik Respublikası (Terijoki)", "b20167f1"],

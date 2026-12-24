@@ -632,6 +632,7 @@ Ceviri.ekle("ja","devlet",{
 "filistin-devleti":["パレスチナ国(独立宣言、アルジェ)", "a7a6a816"],
 "filistin-mandasi":["イギリス委任統治領パレスチナ", "b8df9bdd"],
 "filistin-pentapolis":["ペリシテ人都市国家群", "44e83ffa"],
+"filistin-statusu-belirsiz":["パレスチナ（最終的地位は未確定）", "c65c5940"],
 "finlandiya":["フィンランド共和国", "4c124204"],
 "finlandiya-buyuk-dukaligi":["フィンランド大公国", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["フィンランド民主共和国(テリヨキ)", "b20167f1"],

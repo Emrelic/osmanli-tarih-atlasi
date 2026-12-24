@@ -632,6 +632,7 @@ Ceviri.ekle("ar","devlet",{
 "filistin-devleti":["دولة فلسطين (إعلان الاستقلال، الجزائر)", "a7a6a816"],
 "filistin-mandasi":["الانتداب البريطاني على فلسطين", "b8df9bdd"],
 "filistin-pentapolis":["دول المدن الفلستية", "44e83ffa"],
+"filistin-statusu-belirsiz":["فلسطين (الوضع النهائي غير محدد)", "c65c5940"],
 "finlandiya":["جمهورية فنلندا", "4c124204"],
 "finlandiya-buyuk-dukaligi":["دوقية فنلندا الكبرى", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["جمهورية فنلندا الديمقراطية (تيريوكي)", "b20167f1"],

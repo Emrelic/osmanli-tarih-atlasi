@@ -632,6 +632,7 @@ Ceviri.ekle("vi","devlet",{
 "filistin-devleti":["Nhà nước Palestine (Tuyên ngôn Độc lập, Algiers)", "a7a6a816"],
 "filistin-mandasi":["Lãnh thổ Ủy trị Palestine thuộc Anh", "b8df9bdd"],
 "filistin-pentapolis":["Các thành bang Philistine", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestine (quy chế cuối cùng chưa được xác định)", "c65c5940"],
 "finlandiya":["Cộng hòa Phần Lan", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Đại công quốc Phần Lan", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Cộng hòa Dân chủ Phần Lan (Terijoki)", "b20167f1"],

@@ -632,6 +632,7 @@ Ceviri.ekle("fr","devlet",{
 "filistin-devleti":["l'État de Palestine (Déclaration d'indépendance, Alger)", "a7a6a816"],
 "filistin-mandasi":["le mandat britannique sur la Palestine", "b8df9bdd"],
 "filistin-pentapolis":["les cités-États philistines", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestine (statut final indéterminé)", "c65c5940"],
 "finlandiya":["la République de Finlande", "4c124204"],
 "finlandiya-buyuk-dukaligi":["le grand-duché de Finlande", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["la République démocratique de Finlande (Terijoki)", "b20167f1"],

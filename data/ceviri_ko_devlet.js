@@ -632,6 +632,7 @@ Ceviri.ekle("ko","devlet",{
 "filistin-devleti":["팔레스타인국(알제 독립선언)", "a7a6a816"],
 "filistin-mandasi":["영국의 팔레스타인 위임통치령", "b8df9bdd"],
 "filistin-pentapolis":["블레셋 도시국가", "44e83ffa"],
+"filistin-statusu-belirsiz":["팔레스타인 (최종 지위 미확정)", "c65c5940"],
 "finlandiya":["핀란드 공화국", "4c124204"],
 "finlandiya-buyuk-dukaligi":["핀란드 대공국", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["핀란드 민주공화국(테리요키)", "b20167f1"],

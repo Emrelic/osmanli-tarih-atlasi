@@ -632,6 +632,7 @@ Ceviri.ekle("id","devlet",{
 "filistin-devleti":["Negara Palestina (Deklarasi Kemerdekaan, Aljir)", "a7a6a816"],
 "filistin-mandasi":["Mandat Inggris Palestina", "b8df9bdd"],
 "filistin-pentapolis":["Negara-kota Filistin", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestina (status akhir belum ditentukan)", "c65c5940"],
 "finlandiya":["Republik Finlandia", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Kadipaten Agung Finlandia", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Republik Demokratik Finlandia (Terijoki)", "b20167f1"],

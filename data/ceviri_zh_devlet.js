@@ -632,6 +632,7 @@ Ceviri.ekle("zh","devlet",{
 "filistin-devleti":["巴勒斯坦国（独立宣言，阿尔及尔）", "a7a6a816"],
 "filistin-mandasi":["英属巴勒斯坦托管", "b8df9bdd"],
 "filistin-pentapolis":["非利士城邦", "44e83ffa"],
+"filistin-statusu-belirsiz":["巴勒斯坦（最终地位未定）", "c65c5940"],
 "finlandiya":["芬兰共和国", "4c124204"],
 "finlandiya-buyuk-dukaligi":["芬兰大公国", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["芬兰民主共和国（泰里约基）", "b20167f1"],

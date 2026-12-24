@@ -632,6 +632,7 @@ Ceviri.ekle("ru","devlet",{
 "filistin-devleti":["Государство Палестина (Декларация независимости, Алжир)", "a7a6a816"],
 "filistin-mandasi":["Британский мандат в Палестине", "b8df9bdd"],
 "filistin-pentapolis":["Филистимские города-государства", "44e83ffa"],
+"filistin-statusu-belirsiz":["Палестина (окончательный статус не определён)", "c65c5940"],
 "finlandiya":["Финляндская Республика", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Великое княжество Финляндское", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Финляндская Демократическая Республика (Терийоки)", "b20167f1"],

@@ -632,6 +632,7 @@ Ceviri.ekle("bn","devlet",{
 "filistin-devleti":["ফিলিস্তিন রাষ্ট্র (স্বাধীনতার ঘোষণা, আলজিয়ার্স)", "a7a6a816"],
 "filistin-mandasi":["ব্রিটিশ ফিলিস্তিন ম্যান্ডেট", "b8df9bdd"],
 "filistin-pentapolis":["ফিলিস্তিয়া নগর-রাষ্ট্রসমূহ", "44e83ffa"],
+"filistin-statusu-belirsiz":["ফিলিস্তিন (চূড়ান্ত মর্যাদা অনির্ধারিত)", "c65c5940"],
 "finlandiya":["ফিনল্যান্ড প্রজাতন্ত্র", "4c124204"],
 "finlandiya-buyuk-dukaligi":["ফিনল্যান্ডের গ্র্যান্ড ডাচি", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["ফিনল্যান্ড গণতান্ত্রিক প্রজাতন্ত্র (তেরিওকি)", "b20167f1"],
