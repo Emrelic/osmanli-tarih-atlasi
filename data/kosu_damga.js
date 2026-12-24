@@ -43,12 +43,14 @@ window.KOSU_DAMGA = {
   // bayraklar 1218 ile aynı (yalnız dizin yolları farklı). Koşu 20.12 20:53'te başladı (zaman.txt), önbellek 1218'den klonlandı (tuz değişmedi).
   // KOŞU 1222 ELLE yazıldı (MacAir, 23 Aralık 2026): ~/atlas-kosu-1222.noindex/{zaman,bayraklar,taban}.txt'ten;
   // bayraklar 1220 ile aynı (MO_SINIR/TARIH_BASI_MERKEZ eklenmedi — BORC-DEFTERI). Koşu 22.12 16:53'te başladı, önbellek 1221'den taşındı (tuz değişmedi).
-  no: "1222",                     // koşu kimliği kosu-1222-165329 — arayüzde "KOŞU 1222"
-  tarih: "2026-12-23",             // koşunun bittiği gün
+  // KOŞU 1224 ELLE yazıldı (MacAir, 24 Aralık 2026): ~/atlas-kosu-1224.noindex/{zaman,bayraklar,taban}.txt'ten; bayraklar 1222 ile aynı.
+  // renkler.py tuzu değişti (+3 devlet rengi) ⇒ BOŞ önbellekle TAM İNŞA; koşu 24.12 02:49'da başladı.
+  no: "1224",                     // koşu kimliği kosu-1224-024916 — arayüzde "KOŞU 1224"
+  tarih: "2026-12-24",             // koşunun bittiği gün
   makine: "MACAIR",                // koşuyu KOŞTURAN makine
-  commit: "1ec8ef30e",             // koşu ağacı = origin/main 1ec8ef30e (22.12 16:53)
-  temel: "1ec8ef30e",              // koşunun girdi temeli = origin/main
-  sure: "17 sa 10 dk",             // motor 16:53→02:23 (çıkış 0) + Ⓑ dolgu 02:23→10:03 (çıkış 0, 5 işçi)
+  commit: "9d57dec89",             // koşu ağacı = origin/main 9d57dec89 (24.12 02:49)
+  temel: "9d57dec89",              // koşunun girdi temeli = origin/main
+  sure: "17 sa 5 dk",              // motor 02:49→12:20 (çıkış 0) + Ⓑ dolgu 12:20→19:54 (çıkış 0, 5 işçi)
   bayraklar: {
     yuruyus: true,                 // MOTOR_YURUYUS=1
     yuruyus_saat: 40,              // MOTOR_YURUYUS_SAAT=40
