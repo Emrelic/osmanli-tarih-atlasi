@@ -1,0 +1,11 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+# H / # (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Haziran # [gün teyitsiz — aramada doğrulanamadı]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Haziran # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Kasım # (Cihan Şah'ın ölümü) · Hasan Ali Eylül #'de yenildi, Şevval # / Nisan #'da öldürüldü (gün kaynakta yok, AY hassasiyeti)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Kasım # (Gregoryen)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Mart # (Müjde/Annunciation mütarekesi)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Nisan # (Jülyen # Nisan)	arayuz	bozuk	dusuk	Julyen sözcüğü yanlış yazılmış (Juliasi)	# Aprili # (Juliani # Aprili)
+# Ocak # (Jülyen) / # Şubat # (Gregoryen)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Ocak # (imzalar # Ocak-# Mart arası şeyhlik şeyhlik tamamlandı)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# Ocak # (kaynak özeti teyit bekler)	arayuz	DOGRULANAMADI	dusuk	tr bos	

@@ -1,0 +1,12 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+# — önemsizleri ele	arayuz	cevrilmemis	orta	"ele" (ele/ayıkla) çevrilmemiş, Türkiye Türkçesi fiili kalmış	# — əhəmiyyətsizləri kənarlaşdır
+(kırpmanın TAMAMI — hâl başına düşen = bu ÷ #; #'de # ms)	arayuz	anlam	dusuk	"kırpma" (kırpma/kesme) yanıb-sönmə (göz kırpma) diye çevrilmiş; anlam şüpheli	(kəsilmənin ÜMUMİSİ — hər hala düşən = bu ÷ #; #-də # ms)
+# — yıl hassasiyeti; ay ve gün kaynakta yok	arayuz	DOGRULANAMADI	dusuk	tr bos	
+#-# Eylül # gecesi	arayuz	DOGRULANAMADI	dusuk	tr bos	
+#-#-# [ozet; teyit bekler]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+#/# Mayıs # (Jülyen/Gregoryen)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+#/# md.	arayuz	DOGRULANAMADI	dusuk	tr bos	
+#/# Şubat #	arayuz	DOGRULANAMADI	dusuk	tr bos	
+(data/dolgu.js yok) — bu ayar şimdilik bir şey değiştirmez	arayuz	DOGRULANAMADI	dusuk	tr bos	
+(kapalıyken tek renk: lacivert, tâbi tarafta açık kırmızı)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+(kaç kez önce→sonra — Emre'nin tarifi #)	arayuz	DOGRULANAMADI	dusuk	tr bos	

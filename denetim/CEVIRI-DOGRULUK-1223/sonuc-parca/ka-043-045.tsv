@@ -1,0 +1,10 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+Yürüyüş ufku — # gün bugünkü harita (A); # ve # gün ek bantları gösterir.	arayuz	DOGRULANAMADI	dusuk	tr bos
+Yürüyüş ufku — yalnız # gün (A) var; #/# gün bantları	arayuz	DOGRULANAMADI	dusuk	tr bos
+bant yok	arayuz	DOGRULANAMADI	dusuk	tr bos
+beslediği, yerleşimden # km'den uzak toprak hiçbir ufukta boyanmaz.	arayuz	DOGRULANAMADI	dusuk	tr bos
+biçim tanınmadı	arayuz	DOGRULANAMADI	dusuk	tr bos
+c. # [yalnız yıl teyitli; gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos
+antlaşma	arayuz	anlam	dusuk	antlaşma = treaty; ზავი ateşkes/barış anlamına kayıyor	ხელშეკრულება
+antlaşma / karar	arayuz	anlam	dusuk	antlaşma = treaty; ზავი ateşkes/barış anlamına kayıyor	ხელშეკრულება / გადაწყვეტილება
+antlaşmanın	arayuz	anlam	dusuk	antlaşma = treaty; ზავი ateşkes/barış anlamına kayıyor	ხელშეკრულების

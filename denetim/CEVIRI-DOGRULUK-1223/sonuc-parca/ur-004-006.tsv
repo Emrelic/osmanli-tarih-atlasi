@@ -1,0 +1,17 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+# (#) yazı, Semendire'nin düşüşünden sonra — gün kaynakta yok; t ALT SINIR	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (#) — hicrî kesişimin ilk günü	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (#) — yıl hassasiyeti; ay ve gün kaynakta yok	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (hicrî # başı; gün temsilî)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (hicrî #; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (kaynak YIL hassasiyetinde; gün bilinmiyor — `YYYY-#-#` beyandır, uydurma değil)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (kaynaklar YIL hassasiyetinde; "potkraj #" = # sonu)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (temsilî)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (yalnız dönüm noktaları)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (yalnız yıl teyitli; gün bilinmiyor)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (yalnız yıl teyitli; gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+# (yaz; yalnız yıl teyitli, gün teyitsiz)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+OLAYLAR_ORTACAG_CIN:0842-01-01:0#d	olay_d	ad	dusuk	Huichang donemi cevirede چھانگ (Huichang) diye yazilmis; Hui hecesi dusmus	ہوئی چھانگ (Huichang)
+OLAYLAR_P0043KIRIM:1526-01-01:0#d	olay_d	cevrilmemis	dusuk	Kızıkermen, Bahçesaray ve Or Kapı adları Latin harfli Türkçe bırakılmış	قزی کرمان، باغچہ سرائے اور اور قاپی

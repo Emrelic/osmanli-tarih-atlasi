@@ -1,0 +1,14 @@
+kayit_id	tur	hata_turu	ciddiyet	aciklama	onerilen_duzeltme
+≤# Temmuz # [gün teyitsiz]	arayuz	DOGRULANAMADI	dusuk	tr bos	
+① Altlık	arayuz	DOGRULANAMADI	dusuk	tr bos	
+② Yerleşim yerleri	arayuz	DOGRULANAMADI	dusuk	tr bos	
+③ Yollar ve koridorlar	arayuz	DOGRULANAMADI	dusuk	tr bos	
+④ Harekât okları	arayuz	DOGRULANAMADI	dusuk	tr bos	
+⑤ Siyasî yapılar	arayuz	DOGRULANAMADI	dusuk	tr bos	
+⑤b Rötuşlar	arayuz	DOGRULANAMADI	dusuk	tr bos	
+⑦ Yumuşak renk (coğrafya alttan görünür)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+⑧ Küre görünüm (dünya yuvarlak)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+Ⓑ Ufuk bandı (kutusu yok — ④c seçicisi yönetir)	arayuz	DOGRULANAMADI	dusuk	tr bos	
+☑ Tümünü seç	arayuz	DOGRULANAMADI	dusuk	tr bos	
+⚠️ Bu değerler MapLibre'nin belgelenmiş varsayılanları (curve #) çevresinde kuruldu — bu oturumda harita render olmadığı için GÖZLE ayarlanamadı. İlk gerçek kullanımda gözden geçirilmeli.	arayuz	DOGRULANAMADI	dusuk	tr bos	
+☪ Osmanlı ▾	arayuz	bozuk	orta	Османи kesik/yanlış biçim; benzer kayıtta Османска kullanılmış	☪ Османска ▾
