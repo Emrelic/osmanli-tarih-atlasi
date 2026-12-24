@@ -14629,6 +14629,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_ihtilal",     // window.EKOKUMA_IHTILAL — EKO-IHTILAL teslimi
   "ekokuma_akdeniz",     // window.EKOKUMA_AKDENIZ — EKO-AKDENIZ teslimi, tür 'tartisma'
   "ekokuma_deniz",       // window.EKOKUMA_DENIZ — EKO-DENIZ-0069 teslimi (0069/H-0001, 4 kart)
+  "ekokuma_deniz_savas", // window.EKOKUMA_DENIZ_SAVAS — DENIZ-SEFER-1223, tür 'deniz-savasi'
+  "ekokuma_deniz_savas_2", // window.EKOKUMA_DENIZ_SAVAS_2 — dalga 1A: Zonchio, Cerbe, Malta, Diu
+  "ekokuma_deniz_savas_3", // window.EKOKUMA_DENIZ_SAVAS_3 — dalga 1B: Girit 1645, Rodos 1522, Kıbrıs 1570, Çeşme 1770
+  "ekokuma_deniz_savas_4", // window.EKOKUMA_DENIZ_SAVAS_4 — dalga 2A: Kefe, Otranto, Pîrî Reis, Seydi Ali, Zebîd-Aden, Cidde
+  "ekokuma_deniz_savas_5", // window.EKOKUMA_DENIZ_SAVAS_5 — dalga 2B: Yılan Adası, Navarin, Sinop, Elli, Limni
   "ekokuma_bakis",       // window.EKOKUMA_BAKIS — EKO-BAKIS-0069 teslimi (0069/H-0003, tür karsi-anlati, 17 kart)
   // 🆕 20 Eylül 2026 — EKOKUMA-SIMGE-0070 (0070/H-0009)
   "ekokuma_misir1805",   // window.EKOKUMA_MISIR1805 — 13 Mayıs 1805'in Mısır tarih yazımındaki yeri (1 kart)
@@ -15017,6 +15022,8 @@ var EKOKUMA_TUR = {
   // kendi türünü seçer — YİNELENME riski yok, tek havuz yeter.
   "edebiyat":        { etiket: "🖋️ Edebiyat",         kaynak: function () { return _ekHavuz(); } },
   "savas-hikayesi":  { etiket: "⚔️ Savaşın Hikâyesi", kaynak: function () { return _ekHavuz(); } },
+  // DENIZ-SEFER-1223 (Emre emri 23.12.2026): deniz savaşları/seferleri AYRI kategori.
+  "deniz-savasi":    { etiket: "⚓ Deniz Savaşları", kaynak: function () { return _ekHavuz(); } },
   // 🆕 17 Eylül 2026 — BAGLAMA (M-4435, 1.MURAT onayı). ekokuma_karsi.js
   // (EKO-KARSI, 10 kart) `tur:"karsi-anlati"` taşıyor ama bu anahtar hiç
   // tanımlı değildi — D099: kayıt bağlıydı, buton HİÇ çıkmıyordu.
