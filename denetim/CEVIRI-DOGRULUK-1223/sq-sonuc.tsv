@@ -1,0 +1,17 @@
+dil	paket	n	parti	id	tur	siddet	hata_turu	aciklama	guven
+sq	sq_02	302	20	AYKIRI — aykırılık onayla geçmez (karar ④)	arayuz	dusuk	terim	tr: AYKIRI/aykırılık (ihlal, aykırı); ceviri: PËRJASHTIM/përjashtimi (istisna) - anlam farkli	orta
+sq	sq_03	27	25	Cumhurbaşkanı	arayuz	orta	cevrilmemis	"tr: Cumhurbaşkanı (Cumhurbaşkanı unvanı); ceviride Ingilizce ""President"" birakilmis, Arnavutca ""Presidenti"" olmali."	yuksek
+sq	sq_03	28	25	Cumhurbaşkanı ·	arayuz	orta	cevrilmemis	"tr: Cumhurbaşkanı ·; ceviride Ingilizce ""President ·"" birakilmis, Arnavutca karsilik yok."	yuksek
+sq	sq_04	159	40	Osmanlı	arayuz	orta	terim	"tr'de Osmanlı (devlet/hanedan) var; ceviride ""Osman"" (kisi adi) yazilmis, ""Osmane/Perandoria Osmane"" olmali"	orta
+sq	sq_05	224	54	Çıkış yap	arayuz	yuksek	diger	"tr: Çıkış yap (oturumu kapat); ceviri: ""Dil"" (Dil/Language), baska kayda ait metin"	yuksek
+sq	sq_05	268	55	İdarî	arayuz	orta	cevrilmemis	"tr: İdarî; ceviri: ""Administrative"" Ingilizce, Arnavutcaya cevrilmemis"	yuksek
+sq	sq_06	450	72	cemisgezek-beyligi	devlet	orta	terim	"tr: Çemişgezek Beyliği (bejlik/principatë); ceviri: ""Beglerbeu i Çemişgezekut"" (beylerbeyi unvanı, valilik), Beyliği karşılığı değil"	yuksek
+sq	sq_olay_b_04	272	175	OLAYLAR_EK5:1515-05-19:0#b	olay_b	orta	diger	tr: Kemah Kalesi Safevilerden fethedildi; ceviri: 'pushtimi ... nga safavidët' fail/kaynak belirsiz, Safevilerce fethi gibi okunur	orta
+sq	sq_olay_b_09	194	232	OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1112-01-01:0#b	olay_b	orta	terim	"tr: ""Kontluğun başkenti"" (kontluk=county); ceviri ""kontesë"" = kontes (countess), yanlış terim (kontea olmalıydı)"	orta
+sq	sq_olay_b_09	396	238	OLAYLAR_ORTACAG_ORTADOGU:1119-01-01:0#b	olay_b	orta	terim	"tr: ""kontluğun yönetimini"" (county); ceviri ""administratën e kontesë"" = kontes (countess), yanlış terim"	orta
+sq	sq_olay_b_09	412	239	OLAYLAR_ORTACAG_ORTADOGU:1164-01-01:0#b	olay_b	orta	terim	"tr: ""kontluk naiplerle yönetildi"" (county); ceviri ""kontesën e qeverisën regjentë"" = kontes (countess) yönetildi, yanlış terim"	orta
+sq	sq_olay_b_10	51	242	OLAYLAR_P0049:1595-01-01:0#b	olay_b	orta	ad	"tr'de Rusçuk (Ruse) yakıldı; ceviride ""Rusja"" (Rusya) yazılmış, yer adı yanlış"	yuksek
+sq	sq_olay_d_05	2	288	OLAYLAR_AVMAC_A_1029:1523-01-01:0#d	olay_d	dusuk	terim	"tr: Montfort-Bregenz kontlugunun (county) yarisi; ceviride ""gjysma e kontesë"" (kontes/countess) denmis, unvan terimi yanlis"	orta
+sq	sq_olay_d_06	222	300	OLAYLAR_EK16:1905-06-07:0#d	olay_d	orta	sayi_yil	tr: 371.000'e karsi 184 oy (feshe evet 371.000); ceviri '184 vota kundër 371.000-ve' sayilari ters/belirsiz, evet-hayir yer degisimi gibi okunur	orta
+sq	sq_olay_d_16	45	355	OLAYLAR_ORTACAG_CIN:0626-07-02:0#d	olay_d	dusuk	ad	tr'de kardes Yuanji; ceviride Yuanjin (ad kaymasi)	orta
+sq	sq_olay_d_16	105	357	OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA:0936-09-26:0#d	olay_d	dusuk	terim	tr 'bulut gibi kilic'; ceviride 'reja si shpate' (bulut gibi kilic yerine kilic gibi bulut, ters)	dusuk

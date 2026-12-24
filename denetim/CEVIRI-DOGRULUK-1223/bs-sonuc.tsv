@@ -1,0 +1,29 @@
+dil	paket	n	parti	id	tur	siddet	hata_turu	aciklama	guven
+bs	bs_04	394	46	Zamanı kendiliğinden ilerletir: harita ve kronoloji birlikte akar. Tekrar basınca durur.	arayuz	dusuk	diger	"tr: zamanı kendiliğinden ilerletir; ceviri: ""Samo pomiče vrijeme"" (yalnızca/sadece anlamı, ""sam/automatski"" olmalıydı)"	orta
+bs	bs_05	59	50	için seyrek havuz,	arayuz	orta	bozuk	tr: 'için seyrek havuz,' (seyrek havuz = rijetki skup/bazen); ceviride 'rijedak bazen za,' sozcuk sirasi/anlam bozuk, 'havuz' yok	orta
+bs	bs_05	85	51	koşu	arayuz	dusuk	terim	tr 'koşu' (motorun uretim kosusu, run); ceviri 'proračun' (hesaplama) yaniltici terim, 'pokretanje/izvođenje' beklenir	dusuk
+bs	bs_06	5	61	📍 ② Yerleşim	arayuz	dusuk	terim	tr: Yerleşim (yerlesim/naselje); ceviride Smještaj (konaklama/accommodation), yaniltici terim	orta
+bs	bs_06	172	65	arborea	devlet	dusuk	terim	tr: Arborea Yargiciligi (Sardinya judikati); ceviride Sudstvo (yargi sistemi/judiciary), judikat karsiligi degil	orta
+bs	bs_devlet_02	151	100	orta-anadolu-neolitik	devlet	orta	ad	"tr: Konya Ovasi (yer adi); ceviri: ""Konjska ravnica"" (konj=at, 'At ovasi' anlami; Konya adi yanlis cevrilmis)"	orta
+bs	bs_olay_b_01	411	128	OLAYLAR_2S_0919:1494-01-01:0#b	olay_b	orta	ad	"tr'de Zagha (Dia) (Mali'deki yer); ceviride ""Zaghu (Diu)"" - Dia yerine Hindistan'daki Diu yazilmis, yer adi bozulmus"	orta
+bs	bs_olay_b_03	67	144	OLAYLAR_ARKEOLOJI_D2_ANADOLU_EGE:-7999-01-01:0#b	olay_b	orta	ad	"tr: Konya havzasi (yer adi); ceviri: ""Konjski bazen"" (Konj = at), yer adi yanlis cevrilmis"	yuksek
+bs	bs_olay_b_03	68	144	OLAYLAR_ARKEOLOJI_D2_ANADOLU_EGE:-8099-01-01:0#b	olay_b	orta	ad	"tr: Konya havzasi; ceviri: ""Konjski bazen"" (konj = at), yer adi yanlis"	yuksek
+bs	bs_olay_b_03	69	144	OLAYLAR_ARKEOLOJI_D2_ANADOLU_EGE:-8299-01-01:0#b	olay_b	orta	ad	"tr: Konya havzasi; ceviri: ""Konjski bazen"" (konj = at), yer adi yanlis"	yuksek
+bs	bs_olay_b_03	70	144	OLAYLAR_ARKEOLOJI_D2_ANADOLU_EGE:-9599-01-01:0#b	olay_b	orta	ad	"tr: Konya havzasi; ceviri: ""Konjski bazen"" (konj = at), yer adi yanlis"	yuksek
+bs	bs_olay_b_05	206	171	OLAYLAR_EK4:1832-09-13:1#b	olay_b	orta	ad	"tr: Konya Ereglisi (yer adi); ceviri: ""Konjski Eregli"" (Konya yanlis cevrilmis, 'konjski'=at)"	orta
+bs	bs_olay_b_05	442	177	OLAYLAR_EK5:1553-10-05:0#b	olay_b	orta	ad	"tr: Konya Ereglisi'nde idam; ceviri: ""Konjskom Ereglijju"" (Konya yanlis cevrilmis, 'konjski'=at)"	orta
+bs	bs_olay_b_10	458	237	OLAYLAR_ORTACAG_ORTADOGU:1072-01-01:0#b	olay_b	orta	terim	tr: yegenleri (sinovci/nećaci) Dzelalulmulk ve Fahrulmulk; ceviri: bratića (amidžići/rođaci), akrabalik derecesi yanlis	orta
+bs	bs_olay_b_11	42	239	OLAYLAR_ORTACAG_ORTADOGU:1178-01-01:0#b	olay_b	orta	terim	tr: yeğeni (el-Muzaffer Ömer, kardeş oğlu); ceviri: bratiću (= amidžić/tetkić, kuzen) yerine nećak gerekirdi	orta
+bs	bs_olay_b_11	466	250	OLAYLAR_SERHAT:1428-01-01:0#b	olay_b	orta	ad	tr: Alacahisar (Kruševac) alındı; ceviri: Aleksinac yazılmış, yanlış yer (n=468 aynı ad Alaca-Hisar)	orta
+bs	bs_olay_d_01	85	266	OLAYLAR_ANTIK_AKDENIZ:-0032-01-01:0#d	olay_d	orta	sayi_yil	"tr: ""25'te Juba II'ye verildi"" (MÖ 25 yili); ceviri: ""25. dana je Jubi II."" yil yerine gun yazilmis, yil bilgisi bozuk."	yuksek
+bs	bs_olay_d_06	190	299	OLAYLAR_EK16:1702-10-22:0#d	olay_d	dusuk	diger	tr: Nöteborg Ladoga'nın çıkışında; ceviri: 'na istoku Neve iz Ladoge' (Neva'nın doğusu) yer tarifini kaydırıyor	dusuk
+bs	bs_olay_d_07	41	301	OLAYLAR_EK17:1617-11-22:0#d	olay_d	orta	terim	tr: 'yeğeni' (II. Osman, I. Ahmed'in oğlu = yeğen) ; ceviri: 'bratića' (amidža/dajdža çocuğu, kuzen)	orta
+bs	bs_olay_d_09	74	314	OLAYLAR_EK5:1695-02-06:0#d	olay_d	orta	terim	tr: 'yeğeni II. Mustafa' (kardeşinin oğlu); ceviri: 'bratić' (amca/dayı oğlu, kuzen) - akrabalık derecesi yanlış (nećak olmalıydı)	orta
+bs	bs_olay_d_14	11	342	OLAYLAR_OK109:1918-10-31:0#d	olay_d	dusuk	terim	tr: Karolyi 'aslî cumhurbaşkanı' seçildi; ceviri: 'privremenog predsjednika' (geçici).	orta
+bs	bs_olay_d_14	182	347	OLAYLAR_ORTACAG_BATI_AVRUPA:0800-12-25:0#d	olay_d	dusuk	sayi_yil	tr: 800'de Roma'ya gitti, 'ertesi Noel gününde' taçlandı; ceviri 'iduće godine na Božić' (ertesi yıl) diye yıl ekliyor.	orta
+bs	bs_olay_d_16	37	355	OLAYLAR_ORTACAG_CIN:0577-01-17:0#d	olay_d	orta	diger	tr'de Yanzong Kuzey Qi hukumdarinin kuzeni; ceviride sinovac (nephew) denmis	orta
+bs	bs_olay_d_16	209	359	OLAYLAR_ORTACAG_IBERYA_MAGRIB:1183-04-26:0#d	olay_d	orta	diger	tr'de Kastilya ile is birligi yapan Yusuf; ceviride Kastilya ile savasta olan Portekizliler (fail kaymasi)	orta
+bs	bs_olay_d_18	129	369	OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	dusuk	terim	tr: Constance 'amcasi kizi' (amca kizi); ceviri: 'tetka' (hala/teyze) - akrabalik bagi degismis	orta
+bs	bs_olay_d_19	20	373	OLAYLAR_ORTACAG_ORTADOGU:1072-01-01:0#d	olay_d	dusuk	terim	tr 'yeğenleri' (kardesin cocuklari); ceviride 'bratića' (amidza/dayi cocuklari) - akrabalik terimi yanlis	orta
+bs	bs_olay_d_19	84	374	OLAYLAR_ORTACAG_ORTADOGU:1178-01-01:0#d	olay_d	dusuk	terim	tr 'yeğeni' el-Muzaffer Ömer (Selahaddin'in yegeni); ceviride 'bratiću' (kuzen) - akrabalik terimi yanlis	orta
+bs	bs_olay_d_21	28	385	OLAYLAR_SERHAT:1428-01-01:0#d	olay_d	orta	ad	tr: Alacahisar (Kruševac) alindi; ceviri: Aleksinac (baska yer; n=30'da ayni ad Alaca-Hisar diye cevrilmis)	orta
