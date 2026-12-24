@@ -2819,6 +2819,10 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
   background: var(--panel-koyu);
 }
 .ek-kart:last-child { margin-bottom: 0; }
+/* EFSANE-SOYLENTI-1223: bilimsel olmayan iddia rozeti (kehribar uyarı; suçlayıcı kırmızı değil) */
+.ek-efsane-rozet { display: inline-block; margin: 0 0 6px; padding: 2px 8px; border-radius: 10px;
+  background: #fff1cc; border: 1px solid #d9a521; color: #7a5200; font-size: 12px; font-weight: 600; }
+.ek-efsane-alt { font-weight: 400; }
 .ek-kart h4 { font-size: 13.5px; color: #6b4a1f; margin-bottom: 6px; }
 /* 🆕 UI-HARITA (DALGA-0064 H-0004) — kartvizit satırları (künye/nasıl
    bilirdiniz/magazin) `.ek-kart` sınıfını taşımıyor, ama açılan gövdede AYNI

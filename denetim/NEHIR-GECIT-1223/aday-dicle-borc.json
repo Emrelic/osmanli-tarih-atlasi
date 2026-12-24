@@ -1,0 +1,20 @@
+{
+ "kaynak_okunamadi": [
+  {
+   "aday": "Büyük İskender Dicle geçişi 331 (Cizre/Basorin yakını)",
+   "neden": "Antichthon 56 (2022) s.77-104, Marciak-Sobiech-Pirowski: yalnız arama özeti görüldü; tam metin okunamadı (cambridge.org yanıt vermedi, philarchive 403)"
+  },
+  {
+   "aday": "Diyarbakır On Gözlü (Dicle) Köprüsü",
+   "neden": "Hale Demir, Milli Folklor 17/132 (2021) s.226-249: yalnız özet sayfası okundu; tarih arama özetlerinde çelişkili (1065 Mervânî / Artuklu / Emevî kaydı) -> teyitsiz"
+  },
+  {
+   "aday": "Ktesifon/Medain, Bağdat, Samarra, Musul, Cizre köprüsü, Kut, Opis",
+   "neden": "Iranica ve TDV 403 verdi, aşılmadı; denenmedi/okunmadı"
+  },
+  {
+   "aday": "Hüsrev II Dicle feribot geçişi (~590)",
+   "neden": "Butler 1902 'across the Tigris' der, yer adı vermez; nokta olamaz"
+  }
+ ]
+}

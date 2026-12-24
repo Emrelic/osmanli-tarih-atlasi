@@ -1,0 +1,38 @@
+[
+ {
+  "id": "nil-babil-ravza-giza-kopru-641",
+  "ad": "Babylon (Fustat)–Ravza (Roda)–Giza gemi köprüsü",
+  "nehir": "Nil",
+  "nehir_ne": "Nile",
+  "ll": [
+   31.220876,
+   30.007758
+  ],
+  "tur": "kopru",
+  "f": "641-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Babylon kalesinin düşmesinden (9 Nisan 641) sonra Amr, Babylon'dan Ravza adasına ve Ravza'dan Giza'ya uzanan, Nil'in bütün genişliğini kapayan bir gemi (kayık) köprüsünü kurdurdu ya da yeniden kurdurdu.",
+  "kaynak": "Alfred J. Butler, The Arab Conquest of Egypt and the Last Thirty Years of the Roman Dominion, Oxford: Clarendon Press, 1902 (tam metin PDF okundu: cristoraul.org/BYZANTIUM/The-Arab-Conquest-Of-Egypt.pdf), s. 280 (kalenin düşüşü: s. 273 ve ek kronoloji)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Butler 1902, s. 280. Butler köprü emrini kalenin düşüşünden SONRA, çıkarım olarak koyar ('It must have been after the fall...'), gün vermez; hassas yıl. Kale: Butler 9 Nisan 641 (s. 273). Butler'a göre Ravza'nın güneyi barış zamanı zaten kaleye gemi köprüsüyle bağlıydı (s. 250). Koordinat: Babylon/Roda güney ucu yaklaşık 31.23E 30.005N (kaynak koordinat vermedi; konum hafızadan, GeoNames doğrulanmadı) -> ne_10m_rivers 'Nile' hattının en yakın köşesine indirildi (~0.9 km).",
+  "onem": 1
+ },
+ {
+  "id": "nil-babil-ravza-feribot-640",
+  "ad": "Babylon–Ravza (Roda) adası kayık geçişi (Ubâde'nin elçiliği)",
+  "nehir": "Nil",
+  "nehir_ne": "Nile",
+  "ll": [
+   31.220876,
+   30.007758
+  ],
+  "tur": "feribot",
+  "f": "640-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Babylon kuşatması sırasında (yüksek Nil'de) Araplar kayıklarla Ravza adasına geçirildi; Ubâde b. es-Sâmit adada Mukavkıs ile müzakere etti. Kuşatma yedi ay sürüp 9 Nisan 641'de bitti.",
+  "kaynak": "Alfred J. Butler, The Arab Conquest of Egypt and the Last Thirty Years of the Roman Dominion, Oxford: Clarendon Press, 1902 (tam metin PDF okundu: cristoraul.org/BYZANTIUM/The-Arab-Conquest-Of-Egypt.pdf), s. 257 (geçiş), s. 250 (ada ile kale arası kayık ulaşımı), s. 273 (kuşatma süresi/son)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Butler 1902 s. 257. Kuşatma yedi ay sürdü ve 9 Nisan 641'de bitti (Butler s. 273) -> başlangıç 640 yazı-sonbahar; gün yok, hassas yıl 640. Koordinat önceki kayıtla aynı yöntem (NE Nile köşesi, ~0.9 km).",
+  "onem": 2
+ }
+]

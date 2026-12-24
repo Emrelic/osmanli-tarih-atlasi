@@ -1,0 +1,9 @@
+{
+ "kaynak_okunamadi": [
+  {"aday": "Thapsacus (İskender MÖ 331 Haziran-Temmuz geçişi; Kyros MÖ 401)", "neden": "Konum akademik kaynakta okunamadı: Gawlikowski, Iraq 58 (1996) 123-33 (Cambridge) zaman aşımı, Iranica 403. Primer metinler okundu (Arrian 3.7 Chinnock 1884: iki gemi köprüsü, Hekatombaion = Haziran-Temmuz MÖ 331; Xenophon Anabasis 1.4.11 Dakyns: Fırat yarım mil geniş, Thapsacus) ama Thapsacus'un Zeugma ile aynı mı ayrı mı (Dibse/Meskene/Suriye) olduğu kaynaklarda tartışmalı; ll yazılamadı."},
+  {"aday": "Sıffîn (657, Fırat kıyısı, Rakka yakını)", "neden": "İMAD 4/2 (2019) 318-345 okundu: yalnız 'Rakka yakınında Sıffîn, 37/657' diyor; Fırat geçidi, gün, koordinat yok. TDV ve Iranica 403, aşılmadı. Geçit değil savaş yeri."},
+  {"aday": "Kömürhan (İsmet Paşa) Köprüsü 1932; İzoli ahşap köprüsü; IV. Murad, I. Mahmud, II. Abdülhamid girişimleri", "neden": "Çakar vd., TÜBA-KED 30 (2024) 111-126: yalnız DergiPark özeti okundu (1930 karar, 1932 açılış, İzoli ahşap köprü 1929 selinde yıkıldı; sultan girişimlerinin yılları özette yok); tam metin alınamadı. Okunmadı, teyitsiz."},
+  {"aday": "Karkamış (605 Babil Kroniği), Samsat, Rakka-Rusafa, Dura-Europos, Hit/Ana, Birecik geçidi, Keban, Kerbela/Anbar köprüsü", "neden": "Denenmedi/okunmadı: bütçe Zeugma PDF'i, Gutenberg primer metinler ve DergiPark taramasına gitti; Karkamış için Grayson ABC 5 ya da açık erişimli akademik metin bulunamadı (arama sonuçları yalnız Vikipedi ve popüler siteler)."},
+  {"aday": "Alexander'ın Zeugma'da geçtiği iddiası (Pliny zinciri, Dio 40.17.3)", "neden": "Aylward kendi metninde Alexander'ın Fırat geçişini MÖ 333 yazıyor (Arrian/Chinnock notu MÖ 331); iç tutarsızlık, Dio'ya doğrudan bakılmadı. ÇELİŞKİ-DEFTERİ adayı, karta girmedi."}
+ ]
+}
