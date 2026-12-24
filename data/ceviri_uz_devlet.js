@@ -632,6 +632,7 @@ Ceviri.ekle("uz","devlet",{
 "filistin-devleti":["Falastin davlati (Mustaqillik deklaratsiyasi, Jazoir)", "a7a6a816"],
 "filistin-mandasi":["Britaniya Falastin mandati", "b8df9bdd"],
 "filistin-pentapolis":["Filistim shahar-davlatlari", "44e83ffa"],
+"filistin-statusu-belirsiz":["Falastin (yakuniy maqomi belgilanmagan)", "c65c5940"],
 "finlandiya":["Finlyandiya Respublikasi", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Finlyandiya Buyuk knyazligi", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Finlyandiya Demokratik Respublikasi (Terijoki)", "b20167f1"],

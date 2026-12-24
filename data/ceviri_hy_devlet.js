@@ -632,6 +632,7 @@ Ceviri.ekle("hy","devlet",{
 "filistin-devleti":["Պաղեստին պետություն (Անկախության հռչակագիր, Ալժիր)", "a7a6a816"],
 "filistin-mandasi":["Պաղեստինի բրիտանական մանդատ", "b8df9bdd"],
 "filistin-pentapolis":["Փղշտական քաղաք-պետություններ", "44e83ffa"],
+"filistin-statusu-belirsiz":["Պաղեստին (վերջնական կարգավիճակը որոշված չէ)", "c65c5940"],
 "finlandiya":["Ֆինլանդիայի Հանրապետություն", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Ֆինլանդիայի մեծ դքսություն", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Ֆինլանդիայի Դեմոկրատական Հանրապետություն (Տերիյոկի)", "b20167f1"],

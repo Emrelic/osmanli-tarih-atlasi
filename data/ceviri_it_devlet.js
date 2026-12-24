@@ -632,6 +632,7 @@ Ceviri.ekle("it","devlet",{
 "filistin-devleti":["Stato di Palestina (Dichiarazione d'indipendenza, Algeri)", "a7a6a816"],
 "filistin-mandasi":["Mandato britannico di Palestina", "b8df9bdd"],
 "filistin-pentapolis":["Città-stato filistee", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestina (status finale indeterminato)", "c65c5940"],
 "finlandiya":["Repubblica di Finlandia", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Granducato di Finlandia", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Repubblica Democratica di Finlandia (Terijoki)", "b20167f1"],

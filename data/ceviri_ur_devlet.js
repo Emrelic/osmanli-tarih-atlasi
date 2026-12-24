@@ -632,6 +632,7 @@ Ceviri.ekle("ur","devlet",{
 "filistin-devleti":["ریاستِ فلسطین (اعلانِ آزادی، الجزائر)", "a7a6a816"],
 "filistin-mandasi":["برطانوی فلسطین مینڈیٹ", "b8df9bdd"],
 "filistin-pentapolis":["فلستی شہری ریاستیں", "44e83ffa"],
+"filistin-statusu-belirsiz":["فلسطین (حتمی حیثیت غیر متعین)", "c65c5940"],
 "finlandiya":["جمہوریہ فن لینڈ", "4c124204"],
 "finlandiya-buyuk-dukaligi":["فن لینڈ کی عظیم ڈچی", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["فن لینڈ جمہوری جمہوریہ (Terijoki)", "b20167f1"],

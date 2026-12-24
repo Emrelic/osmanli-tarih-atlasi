@@ -632,6 +632,7 @@ Ceviri.ekle("ku","devlet",{
 "filistin-devleti":["Dewleta Filistînê (Danezana Serxwebûnê, Cezayîr)", "a7a6a816"],
 "filistin-mandasi":["Mandaya Brîtanî ya Filistînê", "b8df9bdd"],
 "filistin-pentapolis":["Bajarê-Dewletên Filîstî", "44e83ffa"],
+"filistin-statusu-belirsiz":["Filistîn (statuya dawî ne diyar e)", "c65c5940"],
 "finlandiya":["Komara Finlandiyayê", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Dûkatiya Mezin a Finlandiyayê", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Komara Demokratîk a Finlandiyayê (Terijoki)", "b20167f1"],

@@ -632,6 +632,7 @@ Ceviri.ekle("he","devlet",{
 "filistin-devleti":["מדינת פלסטין (הכרזת העצמאות, אלג'יר)", "a7a6a816"],
 "filistin-mandasi":["המנדט הבריטי על פלסטין", "b8df9bdd"],
 "filistin-pentapolis":["ערי-המדינה הפלשתיות", "44e83ffa"],
+"filistin-statusu-belirsiz":["פלסטין (המעמד הסופי לא הוכרע)", "c65c5940"],
 "finlandiya":["הרפובליקה של פינלנד", "4c124204"],
 "finlandiya-buyuk-dukaligi":["הדוכסות הגדולה של פינלנד", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["הרפובליקה הדמוקרטית של פינלנד (טריוקי)", "b20167f1"],

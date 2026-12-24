@@ -632,6 +632,7 @@ Ceviri.ekle("bs","devlet",{
 "filistin-devleti":["Država Palestina (Deklaracija o nezavisnosti, Alžir)", "a7a6a816"],
 "filistin-mandasi":["Britanski mandat nad Palestinom", "b8df9bdd"],
 "filistin-pentapolis":["Filistejski gradovi-države", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestina (konačni status neodređen)", "c65c5940"],
 "finlandiya":["Republika Finska", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Veliko vojvodstvo Finska", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Finska Demokratska Republika (Terijoki)", "b20167f1"],

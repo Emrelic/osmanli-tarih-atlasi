@@ -632,6 +632,7 @@ Ceviri.ekle("sq","devlet",{
 "filistin-devleti":["Shteti i Palestinës (Deklarata e Pavarësisë, Algjer)", "a7a6a816"],
 "filistin-mandasi":["Mandati Britanik i Palestinës", "b8df9bdd"],
 "filistin-pentapolis":["Qytet-shtetet Filistine", "44e83ffa"],
+"filistin-statusu-belirsiz":["Palestina (statusi përfundimtar i papërcaktuar)", "c65c5940"],
 "finlandiya":["Republika e Finlandës", "4c124204"],
 "finlandiya-buyuk-dukaligi":["Dukati i Madh i Finlandës", "61a5d59c"],
 "finlandiya-demokratik-cumhuriyeti":["Republika Demokratike e Finlandës (Terijoki)", "b20167f1"],
