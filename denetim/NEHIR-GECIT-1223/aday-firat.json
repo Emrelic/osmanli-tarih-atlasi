@@ -1,0 +1,32 @@
+[
+ {
+  "id": "firat-zeugma-1",
+  "ad": "Zeugma (Belkis Tepe) Fırat geçidi",
+  "nehir": "Fırat",
+  "nehir_ne": "Euphrates",
+  "ll": [37.869395, 37.065212],
+  "tur": "kopru",
+  "f": "-0299-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Zeugma, Fırat'ın batıya en uzak büküntüsünde Belkis Tepe'de, I. Seleukos Nikator'un MÖ 300'de kurduğu şehirdir; Belkis Tepe'deki nehir geçidi ticaret ve savaş bakımından tarihsel önem taşır ve Seleukos'tan beri kıyıları bir tür geçişin (köprünün) bağladığı muhtemeldir.",
+  "kaynak": "William Aylward, 'The Rescue Excavations at Zeugma in 2000', Excavations at Zeugma Conducted by Oxford Archaeology, cilt 1 (Packard Humanities Institute), bölüm 1, Introduction ve tarihsel çerçeve tablosu; PDF: https://zeugma.packhum.org/pdfs/v1ch01.pdf",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Aylward, Zeugma kazı yayını c.1 böl.1 (PDF metni okundu). Kuruluş yılı kaynakta 'MÖ 300' (yıl düzeyi; tablo: Foundation by Seleucus I Nicator); MÖ yazımı astronomik (-0299). Kaynak 'some form of crossing probably' diyor; köprünün yapısı için doğrudan kanıt yok (yalnız pontoon anılar), bu yüzden kart kuruluş yılını geçidin başlangıcı olarak 'olası' düzeyinde taşır. Koordinat: kaynak vermedi; Belkis Tepe/Zeugma'nın bilinen konumuna (yaklaşık 37.05K 37.86D, GeoNames ile çapraz sınanmadı) en yakın Natural Earth 'Firat' hattı köşesi (37.8694, 37.0652); yer bugün Birecik Barajı gölü altındadır.",
+  "onem": 1
+ },
+ {
+  "id": "firat-zeugma-2",
+  "ad": "Zeugma, Crassus'un Fırat'ı geçişi (Carrhae seferi)",
+  "nehir": "Fırat",
+  "nehir_ne": "Euphrates",
+  "ll": [37.869395, 37.065212],
+  "tur": "ordu",
+  "f": "-0052-01-01",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "MÖ 53'te Crassus, Roma ordusunu Zeugma üzerinden Carrhae'ye götürdü; Plutarkhos'un anlatımında geçiş sırasında bir fırtına sal/pontonu parçaladı.",
+  "kaynak": "William Aylward, 'The Rescue Excavations at Zeugma in 2000', Excavations at Zeugma (PHI) c.1 böl.1: tarihsel çerçeve tablosu (53 B.C.), dipnot 65 ve 194-205 (Cassius Dio 40.17.3, 40.20; Plutarkhos Crass. 17.2, 19.3-20.2); PDF: https://zeugma.packhum.org/pdfs/v1ch01.pdf",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Aylward, Zeugma kazı yayını c.1 böl.1 (PDF metni okundu). Gün kaynakta yok; yıl MÖ 53 (astronomik -0052). Tablo satırı 'Crassus leads Roman army to Carrhae through Zeugma'; Kazı bulgusu için yazar 'may have stopped here' ihtiyatı koyuyor, geçişin kendisi antik kaynaklara (Dio, Plutarkhos) dayanıyor. Koordinat: Zeugma-1 ile aynı yöntem (Natural Earth 'Firat' hattı köşesi, 37.8694 37.0652).",
+  "onem": 1
+ }
+]

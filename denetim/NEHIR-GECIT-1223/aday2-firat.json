@@ -1,0 +1,38 @@
+[
+ {
+  "id": "firat-rakka-1",
+  "ad": "Rakka (ar-Raqqa) Fırat gemi köprüsü, Ali'nin geçişi",
+  "nehir": "Fırat",
+  "nehir_ne": "Euphrates",
+  "ll": [
+   39.008718,
+   35.931586
+  ],
+  "tur": "ordu",
+  "f": "0656-07-03",
+  "t": null,
+  "hassas": "yil",
+  "kunye": "Halife Ali, Sıffîn'e giderken 36/656 yılında Rakka yakınında Fırat'ı bir gemi köprüsü (Schiffsbrücke) yardımıyla geçti; şehir o sırada Muaviye taraftarı Simak b. Mahrame'nin komutasındaydı.",
+  "kaynak": "Stefan Heidemann - Andrea Becker (ed.), Raqqa II: Die islamische Stadt, DAI / Philipp von Zabern, Mainz 2003, böl. II 'Die Geschichte von ar-Raqqa/ar-Rafiqa - ein Überblick', alt başlık 3.5 (PDF: aai.uni-hamburg.de/voror/personen/heidemann/medien/heidemann-raqqa-ii-2003-geschichte-von-al-raqqa.pdf)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Heidemann 2003 (Almanca, DAI monografisi; PDF metni okundu, OCR bozuk; 'Schiffsbrücke' dipnot 104 ile). Kaynak yılı '36/656' yazıyor; 36 H = 656-07-03..657-06-21 (tablo hesabı) ∩ 656 -> kesişimin ilk günü 0656-07-03 (hicrî yıl kuralı); hassasiyet YIL, gün değil. Aynı bölümde Sıffîn '37/656' diye geçiyor: kaynakta iç tutarsızlık, tarih ±1 yıl belirsiz (ÇELİŞKİ adayı). Dipnot 104'ün birincil kaynağı okunmadı. Koordinat: Natural Earth 'Al Furat' hattında Rakka merkezine (35.95N 39.02E, hafızadan) en yakın köşe (2,3 km).",
+  "onem": 2
+ },
+ {
+  "id": "firat-komurhan-1",
+  "ad": "Kömürhan (İsmet Paşa) Köprüsü, Fırat",
+  "nehir": "Fırat",
+  "nehir_ne": "Euphrates",
+  "ll": [
+   38.810476,
+   38.440375
+  ],
+  "tur": "kopru",
+  "f": "1932-04-03",
+  "t": null,
+  "hassas": "gun",
+  "kunye": "Malatya-Elazığ arasında Kömürhan Boğazı'nda Fırat üzerindeki köprü 3 Nisan 1932'de tamamlandı; 18 Temmuz 1932 emriyle İsmet Paşa Köprüsü adını aldı. Öncesinde geçiş kayık ve keleklerle sağlanıyordu; 1929 selinde İzoli ahşap köprüsü yıkılmıştı.",
+  "kaynak": "Çakar vd., 'Osmanlı Döneminde Kömürhan ve İzoli'de Köprü Yapma Çalışmaları', TÜBA-KED 30 (2024), DOI 10.22520/tubaked.1430794 (dergipark.org.tr/tr/download/article-file/3703326; dayanak BCA 1931-32, Haykır 2016 s.573-574)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TÜBA-KED 30/2024 (hakemli; tam metin okundu). Gün: 'inşaatı 3 Nisan 1932 tarihinde tamamlanmış'. Ek: Evliya Çelebi'ye göre IV. Murad Kömürhan'da köprü istedi ama yapılamadı (17. yy ortasında köprü yoktu, geçiş gemi/kelek); 22 Nisan 1929 taşkını İzoli ahşap köprüsünü yıktı; 26.7.1930 mukavele. Koordinat ZAYIF: kaynak vermedi; NE 'Firat' hattı bu kesimde seyrek, en yakın köşe konum tahminine ~20 km uzakta (Kömürhan Malatya'ya 48, Elazığ'a 52 km) -> elle doğrula (GeoNames/OSM).",
+  "onem": 2
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "ren-kaub-1",
+  "ad": "Kaub geçişi (Blücher, Pfalz yanı)",
+  "nehir": "Ren",
+  "nehir_ne": "Rhine",
+  "ll": [
+   7.757091,
+   50.086127
+  ],
+  "tur": "ordu",
+  "f": "1814-01-01",
+  "t": null,
+  "hassas": "gun",
+  "kunye": "31 Aralık 1813 - 1 Ocak 1814 gecesi Kaub'un Pfalz'ında köprü yapımına başlandı; sabaha karşı saat 3 civarında 200 tüfekçi tekneyle sol kıyıya çıktı; ilk köprü akıntıyla bozuldu, köprü ancak 2 Ocak sabahı tamamlandı.",
+  "kaynak": "Maurice Weil, The Campaign of 1814, ch. III (çev. Greg Gorsuch) (https://www.napoleon-series.org/military-info/battles/1814/Weil/c_Weil3a.html)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Weil (askerî tarih monografisi, çeviri metin üzerinden okundu; ZAYIF-ORTA). f=1814-01-01 ilk sol kıyıya çıkış; köprü 2 Ocak'ta bitti (beyan); koordinat: yerleşimin bilinen konumu (hafızadan yaklaşık, GeoNames ile TEYİT EDİLMEDİ: 7.765E 50.0875N) NE ne_10m_rivers Rhine hattındaki en yakın köşeye indirildi (0.6 km); kaynak koordinat vermedi",
+  "onem": 1
+ },
+ {
+  "id": "ren-remagen-1",
+  "ad": "Remagen Ludendorff Köprüsü",
+  "nehir": "Ren",
+  "nehir_ne": "Rhine",
+  "ll": [
+   7.243093,
+   50.582953
+  ],
+  "tur": "kopru",
+  "f": "1945-03-07",
+  "t": null,
+  "hassas": "gun",
+  "kunye": "Koblenz ile Bonn arasındaki Remagen'de Ludendorff Demiryolu Köprüsü 7 Mart 1945'te ABD 9. Zırhlı Tümeni birlikleri tarafından sağlam ele geçirildi.",
+  "kaynak": "United States Holocaust Memorial Museum, Holocaust Encyclopedia, 'Remagen' (https://encyclopedia.ushmm.org/content/en/article/remagen)",
+  "ic_not": "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): USHMM Holocaust Encyclopedia maddesi (kurumsal yazar; ZAYIF: akademik sınıf sınırda, MacDonald 'The Last Offensive' (1973) ile güçlendirilmeli, okunamadı); sayfa nehir adını açıkça vermiyor, 'Ren' coğrafî olgudur; koordinat: yerleşimin bilinen konumu (hafızadan yaklaşık, GeoNames ile TEYİT EDİLMEDİ: 7.2297E 50.5786N) NE ne_10m_rivers Rhine hattındaki en yakın köşeye indirildi (1.1 km); kaynak koordinat vermedi",
+  "onem": 1
+ }
+]

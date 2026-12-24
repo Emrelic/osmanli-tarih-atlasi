@@ -1,0 +1,20 @@
+{
+ "kaynak_okunamadi": [
+  {
+   "aday": "Niğbolu geçişi/geçidi (1396)",
+   "neden": "TDV Niğbolu ve Niğbolu Savaşı maddeleri 403 verdi; cdn PDF 403; DergiPark PDF ikili veri, metin çıkarılamadı (PDF aracı yok). OKUNMADI, yok değil"
+  },
+  {
+   "aday": "Trajan Köprüsü (Drobeta)",
+   "neden": "LacusCurtius sertifika süresi dolmuş, Perseus Dio 68 yönlendirme; Glišić-Mehrotra (J. Cultural Heritage) okunmadı. OKUNMADI"
+  },
+  {
+   "aday": "Isaccea 1828 Rus geçişi",
+   "neden": "Düzen 2026 (Karadeniz Araştırmaları 23/91) PDF okunamadı. OKUNMADI"
+  },
+  {
+   "aday": "Vidin-Kalafat, Rusçuk-Yergöğü, Silistre/Hırsova, Belgrad-Zemun, Peterwardein, Estergon/Esek köprüleri, Dobruca-Babadağ",
+   "neden": "DENENMEDİ (bütçe/araç sınırı: PDF çıkarma aracı yok, TDV 403)"
+  }
+ ]
+}
