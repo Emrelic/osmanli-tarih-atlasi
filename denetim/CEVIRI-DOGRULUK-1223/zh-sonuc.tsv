@@ -1,0 +1,40 @@
+# dil=zh kayit=15578 kusur=38 (yuksek 0, orta 38); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+. binyıl	arayuz	orta	Sıra sayısı eki (sayıdan sonraki nokta) Çince cümle noktasına çevrilmiş: '3。千年' okunur, '第…千年' anlamı kaybolur	. binyıl	。千年
+. olay:	arayuz	orta	Sıra sayısı eki Çince cümle noktasına çevrilmiş: 'N。事件' okunur, 'N. olay' anlamı bozulur	. olay:	。事件：
+. yüzyıl	arayuz	orta	Sıra sayısı eki Çince cümle noktasına çevrilmiş: '15。世纪' okunur, 'N. yüzyıl' anlamı bozulur	. yüzyıl	。世纪
+Güney Afrika	arayuz	orta	Bölge adı (Afrika'nın güneyi) Güney Afrika ülkesinin adıyla verilmiş; 南非 Çincede ülke anlamına gelir (bölge: 非洲南部)	Güney Afrika	南非
+Himaye: iç renk yerel devletin, kalın dış hat koruyan devletin rengi	arayuz	orta	Koruyan (hami) devlet 保护国 diye çevrilmiş; Çincede 保护国 korunan devlet (protektora) demektir, ilişki ters okunur	kalın dış hat koruyan devletin rengi	粗外线为保护国颜色
+MÖ # civarı (Livius; Herodotos geleneği daha erken)	arayuz	orta	Kaynak adı Livius (Livius.org; öteki kayıtlarda Latin harfiyle bırakılmış) Romalı tarihçi Livy (李维) diye çevrilmiş; yanlış kaynak atfı	Livius; Herodotos geleneği daha erken	李维；希罗多德的传统说法更早
+OLAYLAR:1402-07-28:0#d	olay_d	orta	Yer adı yanlış: Söke "泽凯" diye yazılmış (doğrusu 瑟凯)	Söke	泽凯
+OLAYLAR:1520-09-30:0#d	olay_d	orta	Yavuz'un adı düşmüş; yalnız lakap "冷酷者" kalmış, kimin öldüğü anlaşılmıyor	Yavuz'un ölümü üzerine	冷酷者去世后
+OLAYLAR:1739-09-18:0#d	olay_d	orta	"Belgrad'ın tarihi (günü) esas alındı" yanlış anlaşılmış: "Belgrad'ın tarihçesi" olmuş	Belgrad'ın tarihi esas alındı	以贝尔格莱德的历史为准
+OLAYLAR_ANTIK_AKDENIZ:-0095-01-01:0#d	olay_d	orta	Özne/nesne bozuk: "Roma (Kyrenaika'yı) eyalete dönüştürmeyi geciktirdi" yerine "Roma'yı eyalet yapma işi" olmuş	Roma eyalete dönüştürme işini 74'e dek geciktirdi	将罗马设为行省的工作推迟到74年
+OLAYLAR_ANTIK_MISIR_NUBYA:-2299-01-01:0#b	olay_b	orta	"Nubyalı birliklerle" (Nubyalı birliklerin katılımıyla) çeviride sefer hedefi/ek öğe gibi "ve Nubya birlikleri" olmuş, anlam bozuk	Kenan sınırına ve Nubyalı birliklerle büyük sefer	对迦南边界的大规模远征及努比亚部队
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	orta	Devlet adı çevrilmemiş; Türkçe kimlik slug'ı (macaristan-cumhuriyeti) metne basılmış	Macaristan Cumhuriyeti zinciri sürer.	macaristan-cumhuriyeti链条延续。
+OLAYLAR_EK10:1595-10-01:0#d	olay_d	orta	Osmanlı akıncıları (dönen orduyu izleyen artçı) 'orduyu kovalayan baskın birliği' olmuş; kimin baskına uğradığı ters okunuyor	Eflak'tan dönen orduyu takip eden akıncılar Yergöğü'nde Mihail'in baskınına uğradılar.	追赶从瓦拉几亚返回的军队的突袭部队在久尔久遭到米哈伊的袭击。
+OLAYLAR_EK17:1617-11-22:0#d	olay_d	orta	"Kardeşinin sağ bıraktığı" (öldürtmediği) anlamı kayıp; "ağabeyinin geride bıraktığı ilk şehzade" olmuş	kardeşinin sağ bıraktığı ilk şehzade olarak	作为其兄长留下的第一位王子
+OLAYLAR_EK2:1740-05-30:0#b	olay_b	orta	"sürekli hâle getirildi" (kalıcı/süresiz kılındı) "制度化" (kurumsallaştırıldı) olmuş, kalıcılık bilgisi düşmüş	Kapitülasyonlar sürekli hâle getirildi	治外法权制度化
+OLAYLAR_EK3:1683-01-01:0#b	olay_b	orta	Yanıkkale (Győr, 杰尔) "亚诺什堡" olarak yanlış yer adıyla verilmiş	hedef Yanıkkale'den Viyana'ya çevrildi	目标由亚诺什堡改为维也纳
+OLAYLAR_EK3:1683-01-01:0#d	olay_d	orta	Yanıkkale (Győr) yanlış yer adı: "Yanoş kalesi" olmuş	Yanıkkale'yi almak üzere	前进攻取亚诺什堡
+OLAYLAR_EK4:1833-05-06:0#b	olay_b	orta	"Kavalalı'ya" (Mehmed Ali'ye) "Kavala şehrine" gibi çevrilmiş; kişi şehre dönüşmüş	Suriye ve Adana Kavalalı'ya	叙利亚和阿达纳归卡瓦拉
+OLAYLAR_EK5:1467-11-10:0#d	olay_d	orta	Kişi adı yanlış: Uğurlu Mehmed "Ulu Mehmed" olmuş	Uzun Hasan'ın oğlu Uğurlu Mehmed tarafından	被乌宗·哈桑之子乌鲁·穆罕默德俘获
+OLAYLAR_EK5:1578-08-04:0#b	olay_b	orta	Kasrılkebir yer adı (el-Kasrü'l-Kebîr, Alcácer Quibir) sözcük sözcük "大宫殿" (büyük saray) diye çevrilmiş; yer adı tanınmaz olmuş	Vâdisseyl (Kasrılkebir) Savaşı	瓦迪塞伊勒（大宫殿）之战
+OLAYLAR_EK5:1594-09-27:0#d	olay_d	orta	Yer adı yanlış: Yanıkkale (Győr, 杰尔) "亚诺什堡" olmuş	Yanıkkale'yi teslim aldı	接收了...亚诺什堡
+OLAYLAR_EK5:1598-03-29:0#d	olay_d	orta	Yer adı yanlış: Yanıkkale (Győr, 杰尔) "亚诺什堡" olmuş	Yanıkkale'yi geri aldı	夺回了亚诺什堡
+OLAYLAR_EK8:1830-02-03:0#d	olay_d	orta	Ada adı yanlış: Değirmenlik (Milos) "Antiparos" olmuş	Paros, Değirmenlik, Sire	帕罗斯、安蒂帕罗斯、锡罗斯
+OLAYLAR_FRANSA_KONTROL_1027:1317-01-09:0#b	olay_b	orta	X. Louis "路易十日" (Louis, ayın onu) yazılmış; "路易十世" olmalı, hükümdar adı bozulmuş	X. Louis'nin ölümünden sonra regent iken	在路易十日去世之后任摄政时
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:0960-03-03:0#b	olay_b	orta	"Fas" burada Fes şehri (Sicilmâse ile birlikte), çeviri "Fas ülkesi (摩洛哥)" yapmış	Fâtımîler Fas ve Sicilmâse'yi ele geçirir.	法蒂玛王朝夺取摩洛哥和西吉勒马萨。
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1202-01-01:0#d	olay_d	orta	Akrabalik ters: küçük kardeş Tuğrul Şah "ağabey" (兄) yapılmış (aynı atlasta başka yerde 其弟)	Erzurum'u Saltuklular'dan alıp kardeşi Tuğrul Şah'a verdi	交给其兄图赫鲁勒沙
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1202-06-25:0#d	olay_d	orta	Akrabalik ters: Süleyman Şah'ın küçük kardeşi "ağabey" (之兄) yapılmış	şehir Süleyman Şah'ın kardeşi Erzurum Meliki Mugīsüddin Tuğrul Şah	苏莱曼沙之兄、埃尔祖鲁姆王穆吉斯丁·图赫鲁勒沙
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:0928-01-17:0#b	olay_b	orta	Hafs kişi adı (İbn Hafsûn'un oğlu, teslim oldu); çeviri "Hafs" adlı direniş merkezi/yer yapmış	Son direniş merkezi Hafs'ın teslimiyle	最后的抵抗中心哈夫斯投降
+OLAYLAR_ORTACAG_IBERYA_MAGRIB:1061-01-26:0#b	olay_b	orta	"Fas bölgesi" 法斯 diye harf çevirisi yapılmış; tanınmaz ad (非斯 / 摩洛哥 olmalı)	Fas bölgesinin yönetimi Yûsuf b. Tâşfîn'e bırakıldı	法斯地区的统治权交给优素福·本·塔什芬
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1189-01-01:0#d	olay_d	orta	Akrabalik yanlis: "amcası kızı" (amca/baba kardeşinin kızı) "halasının kızı" (姑母之女) yapılmış	halefi olarak amcası kızı Constance	原定的继承人是其姑母之女康斯坦丝
+OLAYLAR_ORTACAG_ORTADOGU:1108-01-01:1#b	olay_b	orta	Kişi adı Çavlı tanınmaz yazılmış (乔利); başka kayıtta 恰夫利 (Çavlı Sakavu)	Baudouin du Bourg Çavlı tarafından fidye karşılığı serbest bırakıldı	鲍德温·杜布尔被乔利以赎金释放
+OLAYLAR_ORTACAG_ORTADOGU:1204-01-01:0#d	olay_d	orta	Akrabalik ters: I. Keyhusrev'in tutunamadığı kardeş ağabeyi II. Süleyman Şah'tır, "küçük kardeş" (其弟) yapılmış	kardeşi karşısında tutunamayınca	在其弟面前站不住脚
+OLAYLAR_P0036:1913-07-29:0#d	olay_d	orta	"İngiliz-Osmanlı" sözleşmesi "英奥公约" (İngiliz-Avusturya diye okunur) olmuş	İngiliz-Osmanlı sözleşmesiyle	英奥公约
+OLAYLAR_P0050:1882-03-06:0#d	olay_d	orta	Yer adı karışmış: Ürküp (Prokuplje) "于斯屈普" (Üsküp) olmuş; Üsküp Sırbistan Krallığı'nda değildi	Leskofça, Ürküp, Şehirköy	莱斯科瓦茨、于斯屈普、谢希尔科伊
+OLAYLAR_P0057B:1520-01-01:0#d	olay_d	orta	Sebep bağı bozulmuş: eser Türkçe tarih bulunmadığı için yazılmıştı; çeviri, Türkçe tarih olmadığı için yalnız bazı bölümleri günümüze ulaştı der	Türkçe yazılmış bir tarih bulunmadığı için kaleme aldığı Kitâb-ı Cihannümâ'nın	由于没有以土耳其语写成的史书，他所撰《世界之镜》（Kitâb-ı Cihannümâ）至今只有…流传下来
+Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin.	arayuz	orta	Buradaki 'Yerleşim' ekran yerleşimi (konumlandırma) demek; 'köy-kasaba' anlamında 聚落 çevrilmiş, ayar açıklaması yanlış (ayrıca tek başına 'Yerleşim' etiketi de 聚落, denetlenmeli)	Yerleşim: olay mahalli ekranın ortasına mı gelsin	聚落：事件地点是居中
+sambyeolcho-rejimi	devlet	orta	Sambyeolcho (三别抄) adı "üç soyadlı" 三姓别抄 olarak yanlış çevrilmiş (kaynaktaki "Samseongbyeolcho" biçiminden)	Samseongbyeolcho Rejimi	三姓别抄政权
+🗣️ Nasıl bilirdiniz	arayuz	orta	Cenaze sorusu (merhumu nasıl bilirdiniz = kişi hakkında tanıklık) "siz ne derdiniz" olmuş	Nasıl bilirdiniz	您会怎么说

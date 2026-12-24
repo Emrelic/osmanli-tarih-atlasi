@@ -1,0 +1,26 @@
+# dil=ru kayit=15654 kusur=24 (yuksek 1, orta 23); dusuk ciddiyet bu dosyada yok
+kayit_id	tur	ciddiyet	sorun	kaynak_parca	ceviri_parca
+OLAYLAR_ANTIK_YAKIN_DOGU:-0187-01-01:0#b	olay_b	yuksek	Yön tersine: Selevkoslar Torosların batısındaki topraklardan çekildi; çeviri 'Toros'un batısına çekildiler' diyor	Selevkos Toros Dağları'nın batısından çekildi	Селевкиды отступили к западу от Тавра
+KRONOLOJI_ALMAN_1338_1517:1400-08-21:0#d	olay_d	orta	Yer adı bozuk: Lahnstein 'Lanovştayn' diye yazılmış (doğrusu Ланштайн)	Lahnstein'da IV. Wenzel'in tahttan indirildiği ilan edilmişti	в Лановштайне было объявлено о низложении Венцеля IV
+KRONOLOJI_ALMAN_1815_1871:1832-05-27:0#d	olay_d	orta	Vormärz terimi bozuk ve anlaşılmaz aktarılmış (doğrusu Формэрц)	Vormärz döneminin başlangıcı sayılır	началом эпохи Форэрц
+OLAYLAR:1534-11-28:0#b	olay_b	orta	"Irakeyn Seferi" (İki Irak Seferi) Rusçada anlamsız bir türetmeyle verilmiş, anlaşılmıyor	Irakeyn Seferi	Ирак-ейнский поход
+OLAYLAR_2S1019:1633-01-01:0#b	olay_b	orta	Yer adı yanlış: Cülfâr (Julfar, Rusça Джульфар) "Кульфар" olmuş	Cülfâr'ı Portekiz'den aldı	взял Кульфар у португальцев
+OLAYLAR_2S_0919:1890-01-01:0#b	olay_b	orta	Colof (Jolof devleti) halk adı Volof ile karıştırılmış; doğrusu Джолоф	Colof'un tamamına hâkim oldu	овладели всем Волофом
+OLAYLAR_2S_0919:1890-01-01:0#d	olay_d	orta	Ülke adı karışmış: Colof (Jolof/Djolof) krallığı halk adı Volof olarak verilmiş	Fransızlar 1890'da Colof'un tamamına hâkim oldu	в 1890 г. овладели всем Волофом
+OLAYLAR_2S_0919:1910-05-31:0#d	olay_d	orta	Oranj Nehri Kolonisi, ilk cümlede 'Oranj nehri' olarak çevrilmiş (nehir birliğe katılmış gibi)	Kap, Natal, Transvaal ve Oranj Nehri kolonileri	колонии Капская, Наталь, Трансвааль и река Оранжевая
+OLAYLAR_ANTIK_AKDENIZ:-0035-01-01:0#d	olay_d	orta	Kaynakta olmayan cümle eklenmiş	Kappadokia MS 17'de Roma eyaleti oldu.	стала римской провинцией (это событие — отдельная запись в хронологии)
+OLAYLAR_ANTIK_AKDENIZ:-0338-01-01:0#d	olay_d	orta	Anlam kaymış: İskit gücünün batıda Tuna'nın ötesine (geriye) kayması, batıya doğru hareket gibi anlaşılıyor	İskit gücü batıda Tuna'nın ötesine kaydı.	Скифская мощь отошла на запад за Дунай.
+OLAYLAR_ARKEOLOJI_AFRIKA_IRAN:-4744-01-01:0#b	olay_b	orta	Toprak yığını (tümsek) tarımı 'kurgan (mezar höyüğü) tarımı' olmuş	hoyuk (mound) tarimi	курганное земледелие
+OLAYLAR_ARKEOLOJI_D2_IRAN_ORTA_ASYA:-5919-01-01:0#b	olay_b	orta	Yerleşim höyüğü (tell) 'kurgan' (mezar tümülüsü) diye çevrilmiş	höyüğün ilk katmanları	первые слои кургана
+OLAYLAR_ARKEOLOJI_D3_HINT_CIN:-1499-01-01:1#d	olay_d	orta	Kaynakta olmayan ibare eklenmiş ("önceki dalga" — iç çalışma notu)	~1600 (Dönemlendirme Projesi; Guangming Daily/Lee 2007)	~1600 (Проект периодизации; предыдущая волна, Guangming Daily/Lee 2007)
+OLAYLAR_ARKEOLOJI_ZINCIR:0263-01-01:0#d	olay_d	orta	Sondaki 'okunmadı' beyan cümlesi atlanmış	Son uç (Batı Jin 265, 'Sima Yan') okunmadı.	(затем эпизод Чжун Хуэя и Дэн Ая). [cümle yok]
+OLAYLAR_AVMAC_C_1029:2004-05-01:0#d	olay_d	orta	Devlet adı çevrilmemiş, Türkçe kimlik dizgisi olarak kalmış	Macaristan Cumhuriyeti zinciri sürer.	цепочка macaristan-cumhuriyeti продолжается.
+OLAYLAR_EK3:1689-10-25:0#d	olay_d	orta	"yeniden doğrulanmadı" (teyitsizlik beyanı) atlanmış	Gün Bánlaky/Röder'e dayanır, yeniden doğrulanmadı.	Дата опирается на Банлаки и Рёдера.
+OLAYLAR_GEZGINLER:1720-10-07:0#b	olay_b	orta	Kişi adı Rusçaya aktarılmamış, Türkçe yazımla Latin harfli bırakılmış	Yirmisekiz Çelebi Mehmed Efendi	Yirmisekiz Çelebi Mehmed-эфенди
+OLAYLAR_GEZGINLER:1871-03-09:0#b	olay_b	orta	'ön gezi' yerine 'on yolculuk' anlamında uydurma ifade	(Przhevalsky, ön gezi)	(Пржевальский, десять путешествий)
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1254-02-01:0#d	olay_d	orta	"выкрест" Hristiyanlığa (vaftizle) geçen kişi demektir; kaynakta Hintli dönme (İslam'a geçmiş) kastediliyor	Rakibi Hint dönmesi Reyhân'ın azlinden sonra	После смещения его соперника, индийского выкреста Райхана
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1115-07-24:0#d	olay_d	orta	Kaynakta olmayan ham URL metne eklenmiş, cümleyi de bölüyor	Treccani'nin 'Matilde di Canossa' maddesine göre Matilda'nın mülkü	Согласно статье Treccani 'Matilde di Canossa' https://www.treccani.it/enciclopedia/matilde-di-canossa/ : владения Матильды
+OLAYLAR_P0917KOSU13:1864-02-01:0#d	olay_d	orta	Kıyıya inmek "denizden çıkarma yapmak" olmuş; kaynakta deniz çıkarması yok	Rus birlikleri Çerkez kıyısına inerek	русские части высадились на черкесском побережье
+OLAYLAR_T5_1000A:1222-01-01:0#d	olay_d	orta	Alanya maddesi "Alania (Alan ülkesi/Osetya)" adıyla karışmış; doğrusu Аланья	alanya maddesi 1221 der	статья об Алании называет 1221 год
+darul-kuti	devlet	orta	Parantezdeki Senûsî (sultanın adı) "Senûsîler" (tarikat mensupları) diye çevrilmiş	(Senûsî)	(сануситы)
+kamag-mogol	devlet	orta	"Cengiz öncesi Moğol Hanlığı" ifadesi "Moğol öncesi (домонгольский) dönem" diye çevrilmiş, Moğol hanlığıyla çelişiyor	Cengiz öncesi Moğol Hanlığı	домонгольский период до Чингисхана
