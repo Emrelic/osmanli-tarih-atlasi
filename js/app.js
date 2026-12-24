@@ -14781,7 +14781,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // Main'e ulaşmamış dallardan 18.12'de devralınan kartlar (MAC 16.12 ve HAVVA 15.12).
   "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215", "ekokuma_kisi_emrelic_a_1223", "ekokuma_kisi_emrelic_b_1223", "ekokuma_kisi_emrelic_c_1223", "ekokuma_kisi_pilot_havva_1223", "ekokuma_padisah_kart_havva_1223", "ekokuma_padisah_kart_umit_1223", "ekokuma_rivayet_emrelic_1223", "ekokuma_savas_anlati_EMRELIC_1223", "ekokuma_savas_anlati_EMRELIC_T1B_1223", "ekokuma_savas_anlati_EMRELIC_T1C_1223", "ekokuma_savas_anlati_EMRELIC_T2_1223", "ekokuma_savas_anlati_EMRELIC_T3_1223", "ekokuma_savas_anlati_havva_1223", "ekokuma_savas_anlati_havva_b_1223", "ekokuma_savas_anlati_havva_c_1223", "ekokuma_savas_anlati_umit2_1223", "ekokuma_savas_anlati_umit_1223", "ekokuma_savas_emrelic_1223",
   // 24 Aralık 2026 — efsane/söylenti kartları (yayin_adayi:false; yayın KASA+Emre)
-  "ekokuma_efsane_01", "ekokuma_efsane_02", "ekokuma_efsane_03"
+  "ekokuma_efsane_01", "ekokuma_efsane_02", "ekokuma_efsane_03",
+  // 24 Aralık 2026 — kart demeti kapi-b2-kart-kasa-1224 (kişi: komutan/hanedan/ikinci/filozof/modern/antik/sanat · bilim-teknoloji)
+  "ekokuma_kisi_komutan_1223", "ekokuma_kisi_hanedan_1223", "ekokuma_kisi_ikinci_1223", "ekokuma_kisi_komutan_1224", "ekokuma_kisi_hanedan_1224", "ekokuma_kisi_ikinci_1224", "ekokuma_kisi_filozof_1223", "ekokuma_kisi_modern_1223", "ekokuma_kisi_antik_1223", "ekokuma_kisi_sanat_1223", "ekokuma_bilim_01", "ekokuma_bilim_02", "ekokuma_bilim_03", "ekokuma_bilim_04", "ekokuma_bilim_05", "ekokuma_bilim_06", "ekokuma_bilim_07"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
