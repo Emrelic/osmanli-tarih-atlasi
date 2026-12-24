@@ -29,7 +29,8 @@ ARALIK = {
 }
 BEKLENEN = {"ar": "arap", "fa": "arap", "ur": "arap", "ps": "arap", "ru": "kiril", "uk": "kiril", "bg": "kiril",
             "el": "yunan", "ka": "gürcü", "hy": "ermeni", "hi": "deva", "bn": "bengal", "ko": "hangul",
-            "ja": "han", "zh": "han", "he": "ibrani"}
+            "ja": "han", "zh": "han", "he": "ibrani", "sr": "kiril",
+            "ro": "latin", "hu": "latin", "uz": "latin"}   # latin varsayılandır; yeni diller açıkça yazıldı
 CJK = {"ja", "zh", "ko"}
 HARF = re.compile(r"[^\W\d_]", re.U)
 TR_HARF = re.compile(r"[şğıİŞĞ]")
