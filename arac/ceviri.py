@@ -42,14 +42,16 @@ DILLER = [("tr", "Türkçe"), ("en", "English"), ("ar", "العربية"), ("es"
           # ku = Kurmancî (Latin). "ko" yukarıda zaten tanımlıydı.
           ("uk", "Українська"), ("vi", "Tiếng Việt"), ("jv", "Basa Jawa"), ("ps", "پښتو"),
           ("sq", "Shqip"), ("bs", "Bosanski · Hrvatski · Srpski"), ("hy", "Հայերեն"),
-          ("ka", "ქართული"), ("ku", "Kurdî (Kurmancî)")]
+          ("ka", "ქართული"), ("ku", "Kurdî (Kurmancî)"),
+          # YENI-DILLER-1223 (Emre, 23 Aralik 2026): ro hu sr(Kiril) uz(Latin) he(RTL)
+          ("ro", "Română"), ("hu", "Magyar"), ("sr", "Српски"), ("uz", "Oʻzbekcha"), ("he", "עברית")]
 
 # YARIM DİL (YENI-DILLER-1126): bu kümedeki dilin dosyası olsa da dil seçicide GÖRÜNMEZ, ülkeye göre
 # otomatik seçilmez ve çeviri tavanını AŞTIRMAZ (borcu bilgi olarak basılır). Dizinde "gizli": true
 # durur; yalnız ?dil=<kod> ile sınanabilir. Dil tamamlanınca kod BU KÜMEDEN ÇIKARILIR (o andan
 # sonra tavanı 0'dır).
 # 8 Aralık 2026 (Emre): uk, vi, ko, sq, bs, hy, ka, ku tamamlandı ve betik taramasından geçti → açıldı.
-YAYINDA_DEGIL = {"jv", "ps"}
+YAYINDA_DEGIL = {"jv", "ps", "ro", "hu", "sr", "uz", "he"}   # 23.12.2026: tamamlaninca + Emre onayi + KASA kapisiyla cikar
 
 # TAVANLAR (CLAUDE.md "Tavanlar"): 4 Kasım 2026 ölçümü, birleşik dal. {dil: {tür: sayı}}.
 # Yalnız GERİLEME bloke eder; iyileşince aynı commit'te İNDİRİLİR, YÜKSELTİLMEZ (yeni Türkçe
