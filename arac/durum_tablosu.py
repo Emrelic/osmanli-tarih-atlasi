@@ -139,8 +139,10 @@ def kimlik_evreni(Y=None):
       hızlı (ölçüldü: regex 0,97 sn · `yukle()` 0,65 sn).
     `Y` verilirse yeniden yüklenmez (`olc()` zaten yüklemiş)."""
     d = _oku("data/devletler.js")
-    diz = (set(re.findall(r'\bid:\s*"([^"]+)"', d))
-           | set(re.findall(r'\bharita:\s*"([^"]+)"', d)))
+    # 25.12 postit-371: JSON biçimli künye ("id":"x", "harita":"y" — alevi-devleti-lazkiye,
+    # oeta-bati-fransiz) eski regexe GÖRÜNMÜYORDU => dizinsiz kimlik sahte alarmı; anahtar tırnağı opsiyonel.
+    diz = (set(re.findall(r'\bid"?:\s*"([^"]+)"', d))
+           | set(re.findall(r'\bharita"?:\s*"([^"]+)"', d)))
     if Y is None:
         Y = girdi.yukle(sessiz=True)
     return kimlik_sayaci(Y), diz
