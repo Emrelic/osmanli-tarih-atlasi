@@ -744,7 +744,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          doldu, şimdi butonların içine giriyor. id="bolge" AYNI kaldı —
          js/app.js id üzerinden çalışıyor, tek satır kod değişmedi. -->
     <select id="bolge" title="Bölgeye yakınlaş">
-      <option value="">🌍 Tüm imparatorluk</option>
+      <option value="">🌍 Otomatik kadraj (devletin tamamı)</option>
       <option value="anadolu">Anadolu</option>
       <option value="rumeli">Rumeli / Balkanlar</option>
       <option value="avrupa">Orta Avrupa (Macaristan)</option>
@@ -759,7 +759,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     </div>
     <div class="menu-grup" id="mg-topluluk"><div class="menu-grup-baslik">Topluluk ve bilgi</div>
     <button id="btn-forum" title="Kahvehane — tarih forumu" onclick="location.href='forum/'">💬 Forum</button>
-    <button id="btn-atif" title="Altlık, veri ve lisans atfı — göster / gizle">ⓘ Kaynaklar</button>
+    <button id="btn-atif" title="Altlık, veri ve lisans atfı — göster / gizle">ⓘ Atıf ve lisans</button>
     <button id="btn-genel-ayar" title="Görünüm, emojiler, dünya ve bölgesel olaylar">⚙ Ayarlar</button>
     </div>
     <!-- ⚙ Ayarlar düğmesi §⑧②'de kronoloji başlığına taşındı — burada
@@ -1357,10 +1357,10 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     </div>
   </div>
 </div>
-<div id="ucus-pencere" class="gizli">
+<div id="ucus-pencere" class="gizli" role="dialog" aria-modal="true" aria-labelledby="ucus-baslik">
   <div id="ucus-kutu">
-    <button id="ucus-kapat" title="Kapat">✕</button>
-    <h3>✈ Uçuş ayarları</h3>
+    <button id="ucus-kapat" title="Kapat" aria-label="Kapat">✕</button>
+    <h3 id="ucus-baslik">✈ Uçuş ayarları</h3>
     <div id="ucus-govde">
     <fieldset class="ucus-kip-grup">
       <legend>Harita olaya nasıl gitsin?</legend>

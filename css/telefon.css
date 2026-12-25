@@ -211,3 +211,25 @@
   #govde:has(#yanpanel.katli) #sol-govde { flex: 1 1 auto; }
   #zamanbar { padding: 2px 6px; }
 }
+
+/* ======================================================================
+   AYAR-DUZELTME-1225 (Emre, ayar/buton analizi): dokunmatikte ayar pencereleri ve ☰ Butonlar
+   katman kutuları ≥44 px dokunma hedefi (WCAG 2.5.5); onay kutuları büyür, etiketin tamamı hedeftir.
+   İstatistik/çerez şeridi kısa ekranda kompakt (uçuş penceresini örtmesin; z-index style.css'te).
+   ====================================================================== */
+@media all {
+  #katman-grup label, #ucus-pencere label, #ucus-pencere .ayar-satir-anahtar {
+    min-height: 44px; box-sizing: border-box; align-items: center;
+  }
+  #katman-grup label { display: flex; gap: 8px; }
+  #katman-grup input[type="checkbox"], #ucus-pencere input[type="checkbox"],
+  .ayar-satir input[type="checkbox"], .ayar-satir-anahtar input[type="checkbox"] { width: 22px; height: 22px; }
+  #katman-grup select, #ucus-pencere select, .ayar-satir select, #menu-butonlar select, #menu-butonlar button {
+    min-height: 44px;
+  }
+  #ucus-pencere button, #ucus-kapat { min-height: 44px; min-width: 44px; }
+}
+@media (max-height: 700px) {
+  #ka-cerez { padding: 8px 10px; font-size: 12px; bottom: 6px; }
+  #ka-cerez .ka-dugmeler { margin-top: 6px; }
+}
