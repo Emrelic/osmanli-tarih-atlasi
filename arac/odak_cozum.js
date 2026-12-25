@@ -615,8 +615,9 @@ tumu.forEach(function (r) { cikti.evren_sayi[r[2]]++; });
 if (G.yay_dogrula) {
   const _yuk = [];
   const _taze = { head: { appendChild: function (s) {
-    try { geval(oku(path.join(KOK, "data", "devlet_parcalar.js"))); }
-    catch (e) { olculemedi("data/devlet_parcalar.js koşmadı: " + e.message); }
+    const _dy = String(s.src).split("?")[0];     // havuz birden çok dosya: devlet_parcalar.js · _2.js …
+    try { geval(oku(path.join(KOK, _dy))); }
+    catch (e) { olculemedi(_dy + " koşmadı: " + e.message); }
     if (s.onload) s.onload();
   } }, createElement: function () { return {}; }, querySelector: _bos, getElementById: _bos };
   global.document = _taze;
