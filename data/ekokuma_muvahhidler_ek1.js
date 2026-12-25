@@ -4,14 +4,14 @@ window.EKOKUMA_MUVAHHIDLER_EK1 = [
   tur: "kimdir",
   devlet: "muvahhidler",
   teyit: "okundu",
-  yayin_adayi: false,
+  yayin_adayi: true,
   baslik: "İbn Tûmert kimdi ve ölümü neden üç yıl gizlendi?",
   olay: ["1130-08-21|İbn Tûmert öldü"],
   kisa: "Muvahhid hareketinin kurucusu Mehdî İbn Tûmert 1130'da öldü; yerine geçen Abdülmü'min hareket dağılmasın diye bu ölümü üç yıl gizledi.",
   metin: "İlyas Uçar'a göre İbn Tûmert Masmûde Berberîleri'nden, Herga kabilesindendi. Doğum yılı kaynaklarda 1080 ile 1092 arasında değişir.\n\nUçar'a göre Muvahhid devletin kuruluşu İbn Tûmert'in 515/1121'de Mehdî unvanıyla biat almasıyla başlatılır; ilk biat edenler arasında Abdülmü'min ve en yakın on arkadaşı vardı. Murâbıtlar onu Merakeş'e sürmeyi düşünmüştü ama geç kaldı; İbn Tûmert sarp Tinmel mevkiine çekilip silahlı mücadeleye girişti. 524 Hicrî yılında (Uçar miladî karşılığını vermez) Merakeş'i almak için gönderilen 40.000 kişilik ordu altı ay kadar süren kuşatmadan sonuç alamadı ve Buheyre civarında yenildi.\n\nBundan kısa süre sonra hastalanan İbn Tûmert, 14 Ramazan 524/21 Ağustos 1130'da öldü ve Tinmel'e gömüldü. Uçar'ın aktardığına göre yerine geçen Abdülmü'min ölümü üç yıl gizledi ve bu süre içinde Mehdî unvanıyla hareket etti. Gerekçe, hareketin dağılmaması ve gücünü kaybetmemesiydi.",
   kesinlik: "kesin",
   kaynak: "İlyas Uçar, 'Bir Berberî Hanedânlık: Muvahhidler (1147-1229)', Kalemname 4/7 (2019), 49-64, s. 51-52, https://dergipark.org.tr/en/download/article-file/754793",
-  ic_not: "PDF metni birebir okundu (s. 51-52); Uçar'ın kendisi ikincil kaynaklara (Adıgüzel, DİA 'İbn Tûmert', Munis) dayanıyor; birincil kaynağa inilmedi. Ölüm günü: Uçar 14 Ramazan 524/21 Ağustos 1130 verir (atlasla uyumlu), dipnotta Hüseyin Munis'in 29 Ramazan dediğini belirtir; iki gün kaynakta çelişir. Doğum yılı çelişkisi (1080 / 1082 / 1092) kaynakta açıkça beyan edilmiş. 'Ölümün üç yıl gizlenmesi' Uçar'da Munis ve Aytekin'e dayanıyor, TDV 'İbn Tûmert' maddesi bu makine 403 verdiğinden okunamadı."
+  ic_not: "PDF metni birebir okundu (s. 51-52); Uçar'ın kendisi ikincil kaynaklara (Adıgüzel, DİA 'İbn Tûmert', Munis) dayanıyor; birincil kaynağa inilmedi. Ölüm günü: Uçar 14 Ramazan 524/21 Ağustos 1130 verir (atlasla uyumlu), dipnotta Hüseyin Munis'in 29 Ramazan dediğini belirtir; iki gün kaynakta çelişir. Doğum yılı çelişkisi (1080 / 1082 / 1092) kaynakta açıkça beyan edilmiş. 'Ölümün üç yıl gizlenmesi' Uçar'da Munis ve Aytekin'e dayanıyor, TDV 'İbn Tûmert' maddesi bu makine 403 verdiğinden okunamadı. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): İlyas Uçar, Kalemname 4/7 (2019), 49-64 (DergiPark PDF indirilip metni yeniden okundu, 25.12.2026): kartın bütün yıl/gün/rakamları metinde var; 14 Ramazan 524/21 Ağustos 1130 ve Munis'in 29 Ramazan notu ic_not'ta beyanlı."
 },
 {
   id: "muvahhidler-ek1-murabitlardan-muvahhidlere",
