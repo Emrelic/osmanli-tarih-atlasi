@@ -10,8 +10,9 @@
 - 7f3d72: emekli; açık işlerini abd125'e devretmiş (dalga 3 künye, #357-360 yanıtları, harita-gezi-umit-2212). abd125 cevabı bekleniyor.
 ## Görev (MACAIR 25) — BİTTİ
 Sınır teyidi: Yukarı Volta 1919-03-01 ve 1947-09-04 çift teyit; dal umit-volta-gun-1225 @1803d9fec, KASA'ya bildirildi; worktree kaldırıldı. ICJ 1986 okunmadı (403). denetle/paketle koşulmadı.
+ICJ borcu BORC-DEFTERI'ne yazıldı; dal ucu 11a0cbe41.
 ## Yapılacak
-Yeni görev beklenir; iş yoksa emekli.
+Yok. [43d9ca] MACAIR 25 emriyle EMEKLİ (arşiv aracı yok; Emre elle arşivler). abd125 devir cevabı gelmedi: açık işleri (dalga 3 künye, #357-360 yanıtları, harita-gezi-umit-2212) onda duruyor.
 ## Emre'den beklenen
 umit-bati-afrika-1221 (yedekli) silinsin mi, incelensin mi. 23.12'den devreden, bugün yeniden ölçülmedi: GitHub token (not.py 401), TSV/stackdump silme.
 ## Ölçülemeyen
