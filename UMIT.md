@@ -1,13 +1,13 @@
-# UMIT raporu — 23.12.2026 02:10 — UMIT koordinatörü [e8ceca] (yeni; /devir makine UMIT)
+# UMIT raporu — 25.12.2026 14:15 — UMIT koordinatörü [43d9ca] (yeni; /devir makine UMIT)
 ## Yapılan
-Ölçüm: UMIT CPU %7, RAM %64 (sınır ≤%25 CPU, uygun). C:\atlas main 7f4692430, origin/main'in 3811 commit gerisinde (yazı yapılmadı). Süren atlas süreci 0, stash 0.
+Ölçüm: CPU %16, RAM %75. Süren atlas süreci 0, stash 0. origin/main 823b662df; ana checkout main 7f4692430, 4398 commit geride (dokunulmadı). Worktree 7 (ana dahil).
 ## Yapılmakta / yarım
-- Worktree'ler (6): ekokuma-teyit-umit-2212 (temiz, origin'le aynı), umit-kron-bosluk-1219 (temiz, main'de), harita-gezi-tara-umit [olay-harita-umit-2212], kron-capraz-umit [padisah-kart-umit-1223] (ikisi temiz; origin'e itilmişlik ölçülemedi), umit-bati-afrika-1221 [harita-gezi-umit-2212] locked, commit'siz 483 dosya (378 M, 104 D, 1 R; hepsi indekste), HEAD main'de. DOKUNULMADI.
-- Eski UMIT koordinatörleri hâlâ listede: abd125 (busy), 7f3d72 (idle), eczane-rc-umit-14 [c7ae29] (waiting). abd125 meşgul olduğu için üstlenme/emekli mesajı gönderilmedi.
-- 21.12 raporundan açık: not.py HTTP 401 (token), TSV x4 + stackdump silme kararı, umit-kron-bosluk-1219 kapısı.
+- ekokuma-teyit-umit-2212 [umit-cift-kimlik-1225]: 49 ceviri_* dosyası "M" görünüyor, içerik farkı yok (git diff boş; satır sonu). HEAD a14fd9121 origin/main'de. Kayıp riski yok.
+- umit-bati-afrika-1221 (locked): 483 dosya indekste; indeks = origin/yedek-umit-2412/umit-bati-afrika-1221 (aaae25774), fark 0 dosya. Yedekli, incelenmemiş, main'e girmez. Dokunulmadı.
+- Eski UMIT oturumları: e8ceca, abd125, 7f3d72 (üçü idle) — devir mesajı gönderildi, cevap bekleniyor. eczane-rc-umit-14 (waiting) koordinatör sayılmadı.
 ## Yapılacak
-Genel koordinatörden görev beklenir; yeni iş başlatılmadı. Dalga 3 (kraliyet-prusyasi, benin; künye önerileri) önceki rapordan.
+Genel koordinatörden bugünün görevi beklenir (GENEL.md hâlâ 23.12). Yeni iş başlatılmadı.
 ## Emre'den beklenen
-GitHub token yenileme · TSV/stackdump silinsin mi · umit-bati-afrika-1221'deki 483 commit'siz dosyanın akıbeti.
+umit-bati-afrika-1221 (yedekli) silinsin mi, incelensin mi. 23.12'den devreden, bugün yeniden ölçülmedi: GitHub token (not.py 401), TSV/stackdump silme.
 ## Ölçülemeyen
-Bu oturumda archive/set_session_title/Remote Control araçları yok: ad, RC ve eski oturumları emekli etme yapılamadı. Bu checkout'ta arac/devir.py yok (origin/main'den okundu).
+Haftalık token (get_usage yok). Bu oturumda list_sessions/archive/başlık/Remote Control araçları yok: ad, RC, üst düzey teyidi ve eski oturumları emekli etme yapılamadı.
