@@ -2483,3 +2483,9 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - **Grenada GA 38/7:** tarama PDF'in metni yok; bu makinede tesseract/ocrmypdf denenmedi, atlandı.
 - **Okunmayan kalan (EMRELIC listesi):** Aruba 1986 Kraliyet Beyannamesi, Karabağ reyon günleri, Sina/Taba, Batı Sahra, Kıbrıs çıkarma günü, Doğu Timor 7.12.1975 (BM kararlarında yok).
 - **Chrome notu:** TDV (islamansiklopedisi.org.tr arama + madde) bu Mac'te açılıyor; get_page_text arama sonucunu verir, madde için javascript_tool ile document.body.innerText ile bölüm alınır (çıktı 1000 karakterde kesilir, dilimle).
+
+## MAC KAYNAK OKUMA TURU 3 (25.12.2026, dal mac-kaynak-borc-1225)
+
+- **KAPANDI — Lübnan çekilme günü (tur 2'deki kısmî satırı günceller):** BM S/2000/590 (SG, 16.6.2000, 12 s.) İsrail kuvvetlerinin Lübnan'dan 425 (1978) sayılı karara uygun çekildiğini ONAYLAR; BM hattı 24 Mayıs-2 Haziran arasında belirlenmiş, sahada işaretleme 7 Haziran 2000'de bitmiştir. Çekilmenin fiilî günü: S/2000/718 "24 Mayıs itibarıyla (IDF/DFF) neredeyse tüm mevzileri boşaltmıştı". Atlas için kaynaklı gün: **24 Mayıs 2000** (boşaltma), doğrulama 16 Haziran 2000. 25 Mayıs günü hiçbir BM belgesinde yok; 25 Mayıs yazılmaz. Veri değiştirilmedi.
+- **Grenada GA 38/7:** bu Mac'te tesseract ve ocrmypdf YOK; taranmış PDF'in OCR'ı yapılamadı → OKUNAMADI (atlandı, MACAIR 25 talimatı).
+- **Hâlâ okunmadı (denenmedi):** Aruba 1986, Karabağ reyon günleri, Sina/Taba, Batı Sahra, #331 Lewis (archive.org ödünç), Kıbrıs çıkarma günü, Doğu Timor 7.12.1975.
