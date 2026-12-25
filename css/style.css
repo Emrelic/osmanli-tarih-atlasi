@@ -4409,3 +4409,45 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
 .ardil-dugmeler button { padding: 9px 12px; border: 1px solid #8a6d2f; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; }
 .ardil-evet { background: #ffe9a8; font-weight: 600; }
 .ardil-hayir { background: transparent; }
+
+/* ---------- 25 Aralık 2026 (Emre): ⏮ Geri · ▶ Oynat · İleri ⏭ — büyük, adlı, vurgulu ----------
+   İlk girenin gözüne çarpsın: oynat birincil (altın dolgu + halka), öteki ikisi ikincil.
+   Dokunma hedefi ≥ 44 px; ad her genişlikte görünür (eski "yalnız yatay telefonda" kuralı kalktı).
+   Özgüllük "#zamanbar button#…" (2 kimlik): telefon.css'in dar kurallarını geçer. */
+#zamanbar button#btn-geri, #zamanbar button#btn-oynat, #zamanbar button#btn-ileri {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  width: auto; min-width: 44px; height: 46px; padding: 0 14px;
+  border-radius: 10px; border: 2px solid var(--altin);
+  font-weight: 700; font-size: 15px; line-height: 1; font-family: inherit; white-space: nowrap; flex: 0 0 auto;
+  background: #f3e6c8; color: #2a0a10;
+  box-shadow: 0 2px 0 rgba(0,0,0,.35); transition: transform .08s, background .15s, box-shadow .15s;
+}
+#zamanbar button#btn-geri:hover, #zamanbar button#btn-ileri:hover { background: #ffe9a8; }
+#zamanbar button#btn-oynat {
+  height: 52px; min-width: 132px; padding: 0 22px; font-size: 18px; gap: 9px;
+  background: linear-gradient(180deg, #ffd978, #e0a526); color: #2a0a10;
+  border-color: #fff3c4; box-shadow: 0 3px 0 #7a5410, 0 0 0 3px rgba(224,165,38,.35);
+}
+#zamanbar button#btn-oynat:hover { background: linear-gradient(180deg, #ffe39a, #efb437); }
+#zamanbar button#btn-geri:active, #zamanbar button#btn-oynat:active, #zamanbar button#btn-ileri:active {
+  transform: translateY(2px); box-shadow: none;
+}
+#zamanbar button#btn-geri:focus-visible, #zamanbar button#btn-oynat:focus-visible, #zamanbar button#btn-ileri:focus-visible {
+  outline: 3px solid #fff; outline-offset: 2px;
+}
+#zamanbar #btn-geri .dg-ad, #zamanbar #btn-oynat .dg-ad, #zamanbar #btn-ileri .dg-ad { display: inline; font-size: inherit; }
+#zamanbar #btn-geri .dg-simge, #zamanbar #btn-oynat .dg-simge, #zamanbar #btn-ileri .dg-simge { margin: 0; font-size: 1.25em; line-height: 1; }
+/* ilk ziyaret: oynat düğmesi nabız atar; oynatSimge() ilk oynatmada .ilk sınıfını kaldırır */
+#zamanbar button#btn-oynat.ilk { animation: oynat-nabiz 1.8s ease-out infinite; }
+@keyframes oynat-nabiz {
+  0%   { box-shadow: 0 3px 0 #7a5410, 0 0 0 3px rgba(224,165,38,.35), 0 0 0 0 rgba(255,217,120,.85); }
+  70%  { box-shadow: 0 3px 0 #7a5410, 0 0 0 3px rgba(224,165,38,.35), 0 0 0 16px rgba(255,217,120,0); }
+  100% { box-shadow: 0 3px 0 #7a5410, 0 0 0 3px rgba(224,165,38,.35), 0 0 0 0 rgba(255,217,120,0); }
+}
+@media (prefers-reduced-motion: reduce) { #zamanbar button#btn-oynat.ilk { animation: none; } }
+/* RTL: zaman çubuğu .ceviri-rtl kapsamında DEĞİL (yön LTR kalır): Geri solda, İleri sağda; simge çevirmeye gerek yok. */
+@media (max-width: 480px) {
+  #zamanbar button#btn-geri, #zamanbar button#btn-ileri { padding: 0 8px; gap: 4px; font-size: 13px; }
+  #zamanbar button#btn-oynat { min-width: 104px; padding: 0 12px; font-size: 16px; gap: 6px; }
+  #zamanbar { gap: 4px; }
+}

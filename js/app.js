@@ -15653,7 +15653,8 @@ var _oynatNesil = 0;
 // 24 Kasım 2026 (Emre): yatay telefonda düğme adlı gösterilir ("Oynat"/"Duraklat"); simge + ad ayrı span,
 // ad yalnız CSS ile yatay telefonda görünür. textContent yazmak adı SİLERDİ — hep bu işlev.
 function oynatSimge(oynuyor) {
-  btnOynat.innerHTML = '<span class="dg-simge">' + (oynuyor ? "⏸" : "▶") + '</span><span class="dg-ad">' + (oynuyor ? "Duraklat" : "Oynat") + '</span>';
+  if (oynuyor) btnOynat.classList.remove("ilk");   // 25 Aralık: nabız yalnız hiç oynatılmamışken
+  btnOynat.innerHTML = '<span class="dg-simge" aria-hidden="true">' + (oynuyor ? "⏸" : "▶") + '</span><span class="dg-ad">' + (oynuyor ? "Duraklat" : "Oynat") + '</span>';
 }
 function oynatDurdur() {
   if (zamanlayici) {

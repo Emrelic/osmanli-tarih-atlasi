@@ -888,9 +888,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     <input type="range" id="zaman" min="0" max="0" step="1">
     <span id="zaman-eksen" class="zaman-eksen" aria-hidden="true"></span>
     </span>
-    <button id="btn-geri" title="Önceki olaya git"><span class="dg-simge">⏮</span><span class="dg-ad">Önceki</span></button>
-    <button id="btn-oynat" title="Oynat / Duraklat"><span class="dg-simge">▶</span><span class="dg-ad">Oynat</span></button>
-    <button id="btn-ileri" title="Sonraki olaya git"><span class="dg-ad">Sonraki</span><span class="dg-simge">⏭</span></button>
+    <button id="btn-geri" title="Önceki olaya git" aria-label="Önceki olaya git"><span class="dg-simge" aria-hidden="true">⏮</span><span class="dg-ad">Geri</span></button>
+    <button id="btn-oynat" class="ilk" title="Oynat / Duraklat" aria-label="Oynat / Duraklat"><span class="dg-simge" aria-hidden="true">▶</span><span class="dg-ad">Oynat</span></button>
+    <button id="btn-ileri" title="Sonraki olaya git" aria-label="Sonraki olaya git"><span class="dg-ad">İleri</span><span class="dg-simge" aria-hidden="true">⏭</span></button>
     <select id="akis-modu" title="Akış tipi: doğrusal zaman veya olay olay">
       <!-- 🔴 23 Ağustos, 0029/H-0001 — Emre: "sayfa açılışında varsayılan
            olarak olay ilerlemesi seçili olmalı. yani zaman süre şeklinde
