@@ -1,6 +1,12 @@
-# KASA raporu — 25.12.2026 16:05 — KASA 25 ARALIK [6a24ba] (Emre: emekli OLMASIN)
-## Yapılan: bugün 4 kapı koşusu, main 16194dc9 (denetle 0, yayın 0, canlı güncel): koşu inişi, 20 dal, ayar+uçuş, volta + postit-319/325/370 + geçmiş borç.
-## Yarım: yok. Sırada (Emre onayı yok): emrelic-sinir-okunmadi-1225 42db644d9, emrelic-sinir-2000-1225 b9d8579fb (yalnız okuma notu/borç).
-## Borç: C-KASA-1225 (117 arayüz metni × 29 dil, /ceviri-yenile); F-1225-TRAVEMUNDE (kur 1813).
-## Emre'den: uçbirim oturumları [1394e1] [aa9702] "waiting" (arşivlenemedi); KASA GitHub token 401; Gmail iletisim.kronoatlas (ölçülmedi).
-## Ölçülemeyen: site gözle bakılmadı.
+# KASA raporu — 25.12 — KASA 25 ARALIK
+## Yapılan (main)
+412bc2fd: veritabani-reform-karari-1225, borc-kararlar, kural-britannica (CLAUDE.md, Emre KASA ekranında onayladı). Önce 75288aa6: iki EMRELIC sınır not dalı. denetle 0.
+## Yapılmakta / yarım
+Yok; kapı boş.
+## Yapılacak
+Onay gelince: havva-tang-teyit-1225 (0305f059a), postit-331 (9d49e413d), postit-376 (253887045).
+Borç: C-KASA-1225 (117 arayüz metni x29 çeviri) · F-1225-TRAVEMUNDE; yeni Britannica kuralıyla Travemünde kaydı yalnız EB1911'e dayanıyor (teyit gerek; etkilenen kayıt sayısı ölçülmedi) · KASA GitHub token 401.
+## Emre'den beklenen
+Üç dalın itme onayı.
+## Ölçülemeyen
+Britannica'ya dayanan kayıt sayısı; terminal oturumları [1394e1]/[aa9702] "waiting".
