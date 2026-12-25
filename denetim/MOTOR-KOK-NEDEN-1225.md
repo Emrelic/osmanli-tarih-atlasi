@@ -1,0 +1,149 @@
+# MOTOR KÖK NEDEN — post-it şikâyetlerinin ortak sebebi ve çözüm önerisi (25 Aralık 2026)
+
+Ölçüm yeri: MacBook Air, worktree `motor-kok-neden-1225-febd73` (`origin/main` 8459053ef), yayındaki koşu
+çıktısı **kosu-1224** (`data/devlet_parcalar.js`, `dolgu_parcalar*.js`; `kodla.py coz-c` ile scratchpad'e çözüldü).
+Motor dosyalarına dokunulmadı, koşu yapılmadı, `denetle`/`push_kapisi` koşturulmadı.
+
+## 0. Kısa cevap: sınır hattı varken boya neden hatta dayanmıyor?
+
+Üç ayrı sebep var; üçü de ölçüldü.
+
+1. **Motorun sınır kuralı yalnız KESER, hatta kadar DOLDURMAZ.** `MOTOR_SINIR_KISIT`
+   (`uret_petek.py:8345` `_sinir_kisit_uygula`) iki iş yapar: hattı aşan gövdeyi keser, kesilen payı karşı
+   tarafa ekler. Gövde hatta hiç ulaşmamışsa (yerleşimden 5 günlük yürüyüş tavanının ötesi) aradaki toprak
+   sahipsiz kalır. Dolgu katmanı bunun yalnız küçük bir kısmını kapatır.
+2. **Çizginin kendisi veride yok.** Motorun okuduğu 40 hat dosyasında (1.487 kayıt) 1914-01-01 günü geçerli
+   138 hat var; **Osmanlı–İran sınırı için tek kayıt yok**, 1453'te hiç hat yok. Not #378-380'de görülen
+   "çizgi" bir sınır hattı değil, iki gövdenin birbirine değdiği kenar; o kenar yerleşimlerin ortasından
+   geçen bisektördür, gerçek sınır değil. Ayrıca Osmanlı taraflı 18 hat kaydı gövde kısıtında bilerek
+   atlanıyor (`uret_petek.py:8031`, "Osmanlı taraf (v1 kapsam dışı)").
+3. **Dolgu hattı aşıyor.** Dolgu eklenince taşma iki katına çıkıyor (aşağıdaki tablo).
+
+### Ölçüm: hat-yaka dayanma oranı (`hat_olc.py`)
+
+Her geçerli C/D/E/F hattı 5 km'de bir örneklendi; her iki taraf için gövde sınırının hatta uzaklığı ölçüldü
+(≤ 2 km = değiyor).
+
+| Gün | Katman | Hat-yaka km | Değiyor | Boşluk (boya gelmemiş) | Taşma (boya aşmış) | Gövde yok |
+|---|---|---|---|---|---|---|
+| 1914-01-01 | A (gövde) | 54.173 | %66,7 | %27,5 | %3,4 | %2,4 |
+| 1914-01-01 | A+B (gövde + dolgu) | 54.173 | %69,2 | %21,7 | %6,6 | %2,4 |
+| 1999-12-10 | A (gövde) | 383.396 | %77,4 | %21,5 | %0,5 | %0,6 |
+| 1999-12-10 | A+B (gövde + dolgu) | 383.396 | %80,0 | %18,5 | %1,1 | %0,4 |
+
+Boşluğun derinliği (A+B, 1999-12-10, toplam 70.991 km): 2-10 km 12.479 · 10-50 km 27.011 · 50-200 km 22.661 ·
+200 km üstü 8.840. Yani hattın beşte birinde boya hatta gelmiyor ve eksik çoğu yerde 10-200 km derinlikte.
+"Gövde yok" = o tarafın gövdesi `devletler_harita`da değil (Osmanlı `donemler`dedir; ölçülmedi).
+
+## 1. Not → kök neden tablosu (91 açık not)
+
+Sınıflama notun metni ve sitenin yazdığı bağlamdan (alan boyu, içindeki yerleşim sayısı, "boyasız" payı)
+kuralla yapıldı (`sinif.py`); 91 notun her biri tek tek haritada incelenmedi. 27 notta alanın içinde hiç
+yerleşim yok, 54 notta alanda "boyasız" örnek var, 10 not açıkça "kodu düzelt" diyor.
+
+| # | Kök neden | Not | Notlar |
+|---|---|---|---|
+| 3 | Boşluk: gövde hatta/komşuya ulaşmıyor (yürüyüş tavanı + dolgunun kapatamadığı) | 33 | 245 249 280 289 290 292 295 296 299 303 305 306 308 326 332 338 341-345 348-351 356 357 360 362-365 374 |
+| 2 | Sınır hattına dayanmama, taşma, üst üste binme | 22 | 284 286 287 291 294 297 298 301 302 304 309 310 331 333 334 339 340 359 367 368 378 380 |
+| 5 | Veri/künye sorusu (devlet var mıydı, sahipsiz yerleşim, eksik hat) | 21 | 132 133 217 260 293 300 312 313 315 320 321 327 328 330 335 346 347 352 366 369 371 |
+| 1 | Noktasız bölge: bisektör gerçek sınırdan kayıyor | 10 | 281 282 283 285 288 307 370 372 373 379 |
+| 4 | Izgara izi (dama tahtası, kare yama, yuvarlak enklav) | 5 | 336 337 355 376 377 |
+
+**Ortak sıkıntı:** 3 + 2 = 55 not (%60) aynı eksikten doğuyor: hat varken gövdeyi hatta oturtan bir adım yok.
+1 ve 4 (15 not) motorun ızgarasından ve noktasız bölgenin paylaşımından; 5 (21 not) veriden.
+
+Örnek ölçümler:
+- **#376 Belgrad (1453):** 60 × 80 km'lik pencerede 5 yerleşim var, ikisi (Vinča, Orašac) o gün sahipsiz.
+  Yayındaki gövdede Macar/Sırp sınırı 7 parça, 5 kopuk yama (32 km²); köşelerin %80-85'i tam 0,05° ızgara
+  düğümünde. Görsel: `MOTOR-KOK-NEDEN-1225/belgrad-once-sonra.png` (sol panel = yayındaki dama tahtası).
+- **#371 Lazkiye/Cebele (2000):** iki şehir de o gün `s:` zincirinde sahipsiz; bu saf veri eksiği, motor değil.
+- **#378-380 İran sınırı (1914):** hat verisi yok (yukarıda madde 2).
+- **Sahra 1999 (#294, #295):** hat-yaka dayanma %40,5; Cezayir–Mali hattında (1.256 km) iki taraf da %0 değiyor,
+  boşluk medyanı 209-245 km.
+
+## 2. Dama tahtası nereden geliyor (#376)
+
+Kod okuması + yayındaki gövdenin ölçümü; motor koşturularak adım adım yeniden üretilmedi.
+
+- Sahnede olmayan (ölü, doğmamış, merkez sayılmayan) yerleşimin peteği `petek_epok` içinde canlı komşulara
+  yürüyüş ızgarasıyla dağıtılıyor (`uret_petek.py:6332`). Dağıtılan pay `_yr_etiket_poligon` (`:2623`) ile
+  **ham 0,05° ızgara hücrelerinden** kuruluyor ve yalnız `coverage_simplify(0,05°)` görüyor.
+- Asıl petekler yaslama + Chaikin'den geçiyor; devredilen pay geçmiyor. "Izgara sınır çizmez" kuralı
+  (`:1360`) bu adımda bozuluyor: iki farklı yoldan gelen geometri birleşince kare yamalar kalıyor.
+- Aynı adımda ızgara ile yumuşatılmış petek arasındaki boş hücreler `maximum_filter` ile dolduruluyor
+  (`:6440`): hücre, komşularından **indisi en büyük** yerleşime veriliyor. Bu bir yakınlık ölçütü değil.
+- `MOTOR_TARIH_BASI_MERKEZ=1` ile merkez olmayan bütün noktalar bu yoldan devrediliyor; yani ham ızgara
+  parçası istisna değil, haritanın büyük kısmının yapı taşı.
+
+Kendi prototipimde (motorun Dijkstra'sının aynası, aynı DEM, aynı 0,05° ızgara) dama tahtası çıkmıyor; tek
+pürüzsüz bisektör çıkıyor. Bu, kusurun sahiplik hesabında değil, payın poligona çevrildiği adımda olduğunu
+gösteriyor. Belgrad'ın güneye uzanan dili ise ızgaradan değil: düz km Voronoi'de de Macar toprağı Belgrad'ın
+36 km güneyine iniyor. Onun çaresi veri (bölgeye 1453'te var olan kaynaklı yerleşim).
+
+## 3. Çözüm seçenekleri
+
+### Ç1 — Hatta dayama (önerilen ilk adım)
+Sınır kuralına üçüncü fiil: KES · EKLE · **DAYA**. O gün geçerli C/D/E/F hattı ile o yakadaki gövde arasında
+kalan sahipsiz şerit o tarafa verilir. Başka devletin gövdesine dokunmaz, derinlik tavanı vardır, yaka
+geometrisi olarak motorda zaten bulunan `_sk_bolge` / dolgu duvarı kullanılır. Osmanlı taraflı hatlar da
+kapsama alınır (18 kayıt). Dolgunun hattı aşması aynı duvarla kesilir.
+- **Kanıt (prototip, `proto_dayama.py`, Sahra 1999, 9 hat):** dayanma %40,5 → %92,8 (tavan 100 km) ·
+  %90,0 (tavan 250 km); eklenen 528.404 / 973.758 km²; yeni binme 0 km².
+  Görsel: `MOTOR-KOK-NEDEN-1225/sahra-1999-hatta-dayama-D250.png` (sol önce, sağ sonra).
+  Prototip kaba: tek yanlı tampon dönemeçlerde %2,4-3,8 taşma üretiyor ve şerit kenarları düz kesik.
+  Gerçek uygulama motorun kendi yaka geometrisiyle yapılmalı.
+- **Etkilenen notlar:** kök neden 2 ve 3 = 55 not (hat verisi olan yerlerde).
+- **Bedel:** dolgu katmanında (`arac/dolgu.py`, yeni cins) yapılırsa A gövdesine ve önbellek tuzuna dokunmaz;
+  yalnız dolgu yeniden üretilir (süre ölçülmedi, tahmin: tam koşudan kısa). A gövdesinde yapılırsa tuz
+  değişir, tam yeniden inşa 7-8 saat. Değişmez 8 iyileşmeli, 1/2/3 etkilenmez; kabul ölçütü bu belgedeki
+  dayanma tablosu (hedef: boşluk %5'in altı, taşma artmasın).
+- **Emre'nin 21.12.2026 çöl kuralıyla uyum:** belgeli sınır çağında çöl belgeye göre bölünür; hat yoksa
+  5 günlük tavan aynen kalır. Ç1 yalnız hat olan yerde çalışır.
+
+### Ç2 — Epok devrinde ham ızgara yerine alt-hücre bisektör
+Devredilen pay hücre etiketinden değil, iki tarafın maliyet alanının farkından (sıfır eşyükseltisi) çizilir;
+`maximum_filter` yerine en ucuz komşu. Motor eşyükseltiyi 40 saat tavanında zaten kullanıyor (`contourpy`).
+- **Kanıt (prototip, `belgrad_f.py`, aynı pencere, 0,01° ölçü ızgarası):**
+
+  | | Sınır kenarı (px) | Parça | Kopuk yama | Boş |
+  |---|---|---|---|---|
+  | Önce: yayındaki gövde | 232 | 7 | 5 (32 km²) | 2 km² |
+  | Sonra: maliyet alanı + alt-hücre bisektör | 134 | 2 | 0 | 0 |
+  | Karşılaştırma: düz km Voronoi | 138 | 2 | 0 | 0 |
+
+- **Etkilenen notlar:** kök neden 4 (5 not) kesin; kök neden 1'deki basamaklı sınırlar kısmen.
+- **Bedel:** `uret_petek.py` değişir ⇒ tuz, tam yeniden inşa 7-8 saat; bütün dönem gövdeleri değişir, Değişmez 8
+  yeniden ölçülür. Önceki yamalar gibi `denetim/*.diff` olarak hazırlanıp bir sonraki tam inşaya bindirilir.
+
+### Ç3 — Veri: eksik hat ve eksik nokta
+Motor değişikliği gerektirmez. Osmanlı–İran 1914 gibi hattı olmayan sınırlara kaynaklı hat; noktasız
+bölgelere kaynaklı yerleşim (`arac/sinir_bisektor_olc.py` aday üretir). Kök neden 1 ve 5'in (31 not) ve
+#378-380'in çaresi budur; Ç1 hat olmayan yerde hiçbir şey yapmaz.
+
+### Ç4 — Sınır-öncelikli motor (uzun vade, şimdi önerilmez)
+Hat olan çağda gövde, hatların kapattığı yüzlerden kurulur; petek yalnız hat olmayan yerde. Büyük yeniden
+yazım; Ç1 uygulanıp dayanma tablosu yeniden ölçülmeden karar verilmemeli.
+
+## 4. Öneri
+
+1. **Ç1'i dolgu katmanında** uygula (tuz değişmez), dayanma tablosunu yeniden ölç.
+2. **Ç2'yi yama olarak hazırla**, bir sonraki tam inşaya bindir.
+3. **Ç3** post-it oturumlarında sürsün; hattı olmayan sınırlar listelensin.
+
+Uygulama Emre'nin ayrı onayını bekler; bu dalda yalnız rapor, ölçüm araçları ve prototipler var.
+
+## 5. Yapılmayan / ölçülmeyen
+
+- Osmanlı gövdesi (`donemler`) dayanma ölçümüne girmedi; Osmanlı taraflı hatların gerçek durumu ölçülmedi.
+- Dama tahtası gerçek motorla dar kutuda yeniden üretilmedi (kod + çıktı ölçümüyle teşhis).
+- Lazkiye için prototip yapılmadı (sebep veri).
+- Ç1'in dolgu katmanında yeniden üretim süresi ölçülmedi.
+- Not sınıflaması kural tabanlı; tek tek gözle doğrulanmadı.
+
+## 6. Dosyalar (`denetim/MOTOR-KOK-NEDEN-1225/`)
+
+`hat_olc.py` dayanma ölçümü · `hat_dok.js` hatları motorun yoluyla döker · `proto_dayama.py` Ç1 prototipi ·
+`proto_ortak.py`, `belgrad_e.py`, `belgrad_f.py` Ç2 prototipi · `gercek_cikar.py`, `gercek_olc.py` yayındaki
+gövdeyi çıkarır/ölçer · `metrik.py`, `sinif.py` not sınıflaması · üç PNG.
+Betikler scratchpad yollarıyla yazıldı (`SP` sabiti); yeniden koşturmak için önce
+`py arac/kodla.py coz-c data <SP>/devletler_harita.js` ve `... <SP>/dolgu.js dolgu`.
