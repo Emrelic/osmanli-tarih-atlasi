@@ -11017,11 +11017,16 @@ function _cParalelGeometrisi(kayit) {
     // yon_kurali (veride serbest metin) BURADA AYNI davranışla sabit
     // kodlanıyor — string parse edilmiyor (isim değil ÖLÇÜM esas, §4b'nin
     // aynı disiplini): "lat >= e -> taraflar[0]" ÜST parça, taraflar[0].
+    // 🔴 POSTIT-311 (Emre, 22 Aralık 2026): kutu DOLGUSU ÇİZİLMEZ, yalnız hat.
+    // İki yarım kutu (20-24°K × 25-36,887°D) `fill-opacity:1` ile A haritasının
+    // ÜSTÜNE opak dikdörtgen basıyordu: kuzey yarı gri (#9a9a9a — misir-kavalali
+    // DEVLET_HARITA'da yok, `_cTarafRengi` griye düşüyor), güney yarı İngiliz
+    // Sudanı turkuazı. Kutunun 20°K/24°K/25°D kenarları belgede YOK (gösterim
+    // kutusu); sahiplik A katmanının (petek + çöl kuralı) işidir — ikili sistem
+    // olmaz (#98). `ust`/`alt` hesabı ileride yarı saydam gösterim için durur.
+    void ust; void alt;
     return {
-      dolgu: [
-        { type: "Feature", properties: { renk: _cTarafRengi(taraflar[0]), kayit_id: kayit.id }, geometry: { type: "Polygon", coordinates: [ust] } },
-        { type: "Feature", properties: { renk: _cTarafRengi(taraflar[1]), kayit_id: kayit.id }, geometry: { type: "Polygon", coordinates: [alt] } }
-      ],
+      dolgu: [],
       hat: { type: "Feature", properties: { kayit_id: kayit.id }, geometry: { type: "LineString", coordinates: [[kutu.lon_min, e], [kutu.lon_max, e]] } }
     };
   }
@@ -11030,11 +11035,9 @@ function _cParalelGeometrisi(kayit) {
     if (b == null || b < kutu.lon_min || b > kutu.lon_max) return null;
     var sol = [[kutu.lon_min, kutu.lat_min], [b, kutu.lat_min], [b, kutu.lat_max], [kutu.lon_min, kutu.lat_max], [kutu.lon_min, kutu.lat_min]];
     var sag = [[b, kutu.lat_min], [kutu.lon_max, kutu.lat_min], [kutu.lon_max, kutu.lat_max], [b, kutu.lat_max], [b, kutu.lat_min]];
+    void sol; void sag;   // POSTIT-311: paralel ile aynı — opak kutu dolgusu yok, yalnız hat
     return {
-      dolgu: [
-        { type: "Feature", properties: { renk: _cTarafRengi(taraflar[0]), kayit_id: kayit.id }, geometry: { type: "Polygon", coordinates: [sol] } },
-        { type: "Feature", properties: { renk: _cTarafRengi(taraflar[1]), kayit_id: kayit.id }, geometry: { type: "Polygon", coordinates: [sag] } }
-      ],
+      dolgu: [],
       hat: { type: "Feature", properties: { kayit_id: kayit.id }, geometry: { type: "LineString", coordinates: [[b, kutu.lat_min], [b, kutu.lat_max]] } }
     };
   }
