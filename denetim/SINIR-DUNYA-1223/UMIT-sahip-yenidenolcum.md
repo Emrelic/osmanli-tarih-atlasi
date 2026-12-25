@@ -1,0 +1,10 @@
+# UMIT — sahip_id YENİDEN ÖLÇÜM (Amerika+Okyanusya, 23.12.2026)
+
+Ölçüm: `UMIT-olaylar.tsv`te sahip_id=YOK görünen 30 olay, `data/devletler.js` (`f`/`t` ömrü) ve yerleşim `s:` dönemleriyle (Port Moresby, Daru, Samarai, Madang, Herbertshöhe/Rabaul, Tulagi, Papeete) yeniden ölçüldü. Eşleme tablosu (HARITA-CSHAPES-ESLEME-1215) eski olduğu için 30 satırın tamamı "YOK" çıkmıştı; neden: ilk betik yalnız ELLE/ELLE-KUNYE/YAKIN satırlarını saydı, OTO ve BOS eşleme durumlarını saymadı.
+
+## Sonuç
+- **Değişmez 1 (sahipsizlik) riski: yok.** 30 olayın hepsinde olay gününde ömrü kapsayan bir devlet kimliği ya da ana devlet var. Tablo BOS dediği Okyanusya satırlarının sahipleri yerleşim dönemlerindedir: Papua/Port Moresby–Daru–Samarai: ingiltere 1884-11-06→1906-09-01, avustralya →1949-07-01, papua-yeni-gine-avustralya →1975-09-16; Alman Yeni Gine (Madang, Rabaul): almanya 1884-11-03→1914-09-17, avustralya →1949-07-01; Solomon (Tulagi): ingiltere 1893-01-01→1978-07-07, sonra solomon-adalari; Fransız Polinezyası (Papeete): fransa-cumhuriyet 1842-09-09→. Queensland: devletler.js `queensland` 1859-06-06→1901-01-01 (CShapes bitişi 1900-12-31, uyumlu).
+- **Tanımsız kimlik: 0** (tablo kimliklerinin hepsi devletler.js'te var).
+- **Künye eksiği (ayrı devlet kimliği yok, yerleşimler ana devlette):** British New Guinea/Papua (1888-1949), Alman Yeni Gine / Kaiser-Wilhelmsland (1884/1899-1914), Britanya Solomon Himayesi (1893-1978), Fransız Polinezyası (CShapes 1903-05-19 oluşum). Bunlar hayalet değil, künye eksiği: Değişmez 1 sağlanır; CShapes'in ayrı kodunu atlas ana devletin içinde gösterir.
+- **Gün farkları (yerleşim dönemleri ↔ CShapes; `ic_not` ile beyan edilmeli, tek kaynak okunmadı):** Papua 1906-09-01 (atlas) ↔ CShapes Papua statü 1905-11-16; Solomon 1893-01-01 (atlas, yıl hassasiyeti) ↔ CShapes 1893-03-15.
+- **Sınırı:** devlet kimliği düzeyinde ölçüldü; yerleşim `s:` dönemlerinin hepsi (ör. Panama/Kolombiya/Peru/Paraguay) taranmadı, yalnız Okyanusya örnekleri. Motor çıktısı (petek boyası) ölçülmedi: o B adımıdır.
