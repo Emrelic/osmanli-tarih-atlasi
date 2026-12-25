@@ -160,6 +160,11 @@ BEKLENEN_CEVIRI_EKSIK = {
     "el": {"arayuz": 0, "devlet": 0, "olay": 0},
     "az": {"arayuz": 0, "devlet": 0, "olay": 0},
 }
+# 25 Aralık 2026 (KASA 25 ARALIK, tavan AÇILDI: önce ölç, aç, raporla) — ÖLÇÜM: arayüz eksik 0 -> 117,
+# yayındaki 29 dilin her birinde. Kaynak: ayar-duzeltme-1225 + ucus-ayar-aciklama-1225 (js/ucus_aciklama.js)
+# yeni arayüz metinleri. Borç: /ceviri-yenile (BORC-DEFTERI C-KASA-1225); çevrilince 0'a iner.
+for _dil in ("en ar es fr ru zh hi pt de ja fa it ko pl nl el id bn ur sw az bg uk vi sq bs hy ka ku").split():
+    BEKLENEN_CEVIRI_EKSIK.setdefault(_dil, {"arayuz": 0, "devlet": 0, "olay": 0})["arayuz"] = 117
 # 13 Kasım 2026 (KASA batch 15): bayat olay en/ar/es/de 71→72 (ÖLÇÜM) — UMIT p08 / EMRELİC ant17 ana maddelere `antlasma_id` yazdı
 # (Zitvatorok/Buçaş/Vasvar/İstanbul 1700, Yergöğü, İngiliz 1799). Kaynak ölçüldü; çeviri işi site bitince (Emre, 13 Kasım).
 BEKLENEN_CEVIRI_BAYAT = {
