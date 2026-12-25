@@ -8,7 +8,7 @@
 window.OLAYLAR_AVMAC_B_1029 = [
 
 { taraflar: ["habsburg", "bohemya"], kimlik:"m-010820","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"taht", kapsam:"dis", bolge:3, t:"1526-10-23", k:"taht", etiket:["siyaset","konu-siyasi"],
-  b:"I. Ferdinand Bohemya kralı seçildi — Habsburg Bohemya tacını aldı", gun:"23 Ekim 1526", yer:"Prag, Brno, Broumov (Braunau), Glatz (Kłodzko), Hradec Králové, Olomouc, Ostrava (Mährisch Ostrau), Třeboň (Wittingau), České Budějovice (Budweis)", yer_id:"Prag", kisiler:"I. Ferdinand",
+  b:"I. Ferdinand Bohemya kralı seçildi — Habsburg Bohemya tacını aldı", gun:"23 Ekim 1526", yer:"Prag, Brno, Broumov (Braunau), Glatz (Kłodzko), Hradec Králové, Olomouc, Ostrava (Mährisch Ostrau), Třeboň (Wittingau), České Budějovice (Budweis), Litomerice, Zatec", yer_id:"Prag", kisiler:"I. Ferdinand",
   d:"Mohaç'ta II. Lajos'un ölümünün ardından Bohemya Diyeti, seçim şartları (imtiyazların teyidi) karşılığında Ferdinand'ı kral seçti; taç giyme Şubat 1527'dedir. Bohemya, Moravya ve Silezya böylece Habsburg tacına bağlandı.",
   ic_not_d:"GÜN ÇELİŞKİSİ: bir Çek kaynak özeti 23 Ekim 1526 verir (aramada tek başına teyit edilmedi); bir müzayede/ansiklopedi özeti 24 Ekim der; atlasın Prag kırılması 22 Ekim 1526'dır. Bu madde 23 Ekim'i taşır, kaynak teyidi borçtur. Bohemya+Moravya yerleşimlerinin (Prag, Brno, Olomouc, Ostrava, Glatz, Hradec Králové, Broumov, Třeboň, České Budějovice) Habsburg'a geçiş uçları 1526-08-29 (Mohaç) idi, bu maddenin gününe (1526-10-23) çekildi; Silezya yerleşimleri ayrı maddede (1526-12-05, olaylar_2s_1019.js). (UMIT TOP100-1103 48-habsburg.md, KASA 4 Kasım 2026)",
   kaynak:"Habsburger.net «Ferdinand I: new crowns for the Habsburgs» · Encyclopedia.com «Ferdinand I» · bulunamadı (TDV, gün)", duygu:["👑"] },

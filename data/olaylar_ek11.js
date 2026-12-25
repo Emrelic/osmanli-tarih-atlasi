@@ -150,7 +150,7 @@ window.OLAYLAR_EK11 = [
 { kimlik:"m-010504","toprak":true,  dunya:2, bolge_onem:5, puan_s:"v2", tur:"savas", bolge:4, ic_not_bolge:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 3→4 — Merv'de Şeybânî'nin yenilgisiyle Safevî Horasan'ı alıp sırtını güvenceye aldı; Çaldıran öncesi Safevî gücünün zirvesi", t:"1510-12-02", k:"savas", etiket:["savas","siyaset","konu-askeri","konu-siyasi"],
   kapsam:"dis", onem:4, b:"Merv Savaşı: Özbekler ağır yenilgiye uğradı, Merv ve Herat alındı",
   gun:"1510 sonu", ic_not_gun:"(916 h.; TDV yalnız yılı veriyor, veri 1510-12-02 taşıyor)",
-  yer:"Merv, Herat — Horasan", yer_id:"Merv (Mari)", kisiler:"Şah İsmail, Şeybânî Han (Muhammed Şeybânî)",
+  yer:"Merv, Herat — Horasan, Bocnûrd, Bîrcend, Dihistan ovası (Meşhed-i Misriyân), Ebîverd, Esferâyin, Esterâbâd (Gürgân), Göktepe (Gökdepe / Geok Tepe), Kelât-ı Nâdirî, Kâin, Kûçân, Meşhed, Nesâ, Nîşâbur, Sebzevâr, Serahs, Tebbes, Turbet-i Câm, Turbet-i Haydariye, Turşiz (Kâşmer), Tûs, Zerenc (Sîstan)", yer_id:"Merv (Mari)", kisiler:"Şah İsmail, Şeybânî Han (Muhammed Şeybânî)",
   d:"Batıda Akkoyunlu mirasını tamamlayan Şah İsmâil doğuya, Horasan'a yürüdü ve Merv önlerinde Özbekler'i ağır bir yenilgiye uğrattı; Şeybânî Han savaş meydanında öldü. Merv ve Herat Safevî hâkimiyetine girdi ve Safevî Devleti Fırat'tan Ceyhun'a uzanan sınırlarına kavuştu. Böylece 1501 yazında Tebriz'e girişle başlayan süreç dokuz yılda tamamlanmış oldu: Akkoyunlu mirası bütünüyle Safevî idaresine geçti ve Osmanlı Devleti doğusunda kendi büyüklüğünde ikinci bir devletle komşu hâle geldi.",
   kaynak:"safeviler", duygu:["⚔️","😔"] },
 
