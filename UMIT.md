@@ -8,8 +8,10 @@
 ## Eski oturumlardan devir (cevaplar)
 - e8ceca: süreç/itilmemiş iş yok. KASA 25'e bildirilen, main'de olmayan dallar: umit-ekokuma-teyit-1225 5ce32a043, umit-hakem-deniz-1225 1c11d18f5, umit-uyum-2000-1225 faccc3d65, umit-ceviri-dogrula-1225 3cd5bd007, umit-cift-kimlik-1225 a14fd9121. Dil sahibi göz denetimi (uk el bg ka hy) Emre'den bekliyor. Ana checkout'ta 4 TSV + bash.exe.stackdump duruyor.
 - 7f3d72: emekli; açık işlerini abd125'e devretmiş (dalga 3 künye, #357-360 yanıtları, harita-gezi-umit-2212). abd125 cevabı bekleniyor.
+## Görev (MACAIR 25) — BİTTİ
+Sınır teyidi: Yukarı Volta 1919-03-01 ve 1947-09-04 çift teyit; dal umit-volta-gun-1225 @1803d9fec, KASA'ya bildirildi; worktree kaldırıldı. ICJ 1986 okunmadı (403). denetle/paketle koşulmadı.
 ## Yapılacak
-Genel koordinatörden bugünün görevi beklenir (GENEL.md hâlâ 23.12). Yeni iş başlatılmadı.
+Yeni görev beklenir; iş yoksa emekli.
 ## Emre'den beklenen
 umit-bati-afrika-1221 (yedekli) silinsin mi, incelensin mi. 23.12'den devreden, bugün yeniden ölçülmedi: GitHub token (not.py 401), TSV/stackdump silme.
 ## Ölçülemeyen
