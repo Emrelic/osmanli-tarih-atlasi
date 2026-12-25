@@ -30589,7 +30589,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-038133", odak_yer:["Victoria (Mahé, Seyşeller)"], t:"1976-06-29", tur:"kurulus", b:"Seyşeller İngiliz egemenliğinden bağımsız egemen cumhuriyet oldu; İngiltere hükûmetinin yönetim sorumluluğu bu gün sona erdi.", kaynak:"Seychelles Act 1976 (c.19) s.1(1), legislation.gov.uk (okundu); UNTS vol. 1023, I-15022 (okundu)",  }
   ] },
-{ id:"vietnam-sosyalist-cumhuriyeti", ad:"Vietnam Sosyalist Cumhuriyeti", tur:"cumhuriyet", bolge:"guneydogu-asya", f:"1976-07-02", baskent:"Hanoi", ozet:"2 Temmuz 1976'da Ulusal Meclis birleşmiş ülkenin adını Vietnam Sosyalist Cumhuriyeti olarak kabul etti; Kuzey ve Güney resmen tek devlet oldu.", kaynak:"Vietnam Anayasası 1992, Önsöz (ICL, servat.unibe.ch) (okundu); Vietnam Law Magazine, '1975-1986 state structure' (okundu); bpb.de (okundu)",
+{ id:"vietnam-sosyalist-cumhuriyeti", harita:"vietnam-dc", ad:"Vietnam Sosyalist Cumhuriyeti", tur:"cumhuriyet", bolge:"guneydogu-asya", f:"1976-07-02", baskent:"Hanoi", ozet:"2 Temmuz 1976'da Ulusal Meclis birleşmiş ülkenin adını Vietnam Sosyalist Cumhuriyeti olarak kabul etti; Kuzey ve Güney resmen tek devlet oldu.", kaynak:"Vietnam Anayasası 1992, Önsöz (ICL, servat.unibe.ch) (okundu); Vietnam Law Magazine, '1975-1986 state structure' (okundu); bpb.de (okundu)",
   
   kronoloji:[
     { kimlik:"m-038134", odak_yer:["Vietnam"], t:"1976-07-02", tur:"kurulus", b:"Vietnam Ulusal Meclisi, birleşmiş ülkenin adını Vietnam Sosyalist Cumhuriyeti olarak ilan etti; Kuzey ve Güney resmen tek devlet oldu.", kaynak:"Vietnam Anayasası 1992, Önsöz (ICL, servat.unibe.ch) (okundu); Vietnam Law Magazine, '1975-1986 state structure' (okundu); bpb.de (okundu)",  }
