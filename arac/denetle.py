@@ -1409,6 +1409,8 @@ BEYAN_EDILEN_BOSLUK = {
     # 18.12 KASA (post-it #259 noktalari): aralikta sahibi gosteren okunmus kaynak yok; borc D-KASA-LORIKAPAN-1218.
     ("Lori", "1101-01-01", "1281-01-01"),
     ("Kapan", "1170-01-01", "1281-01-01"),
+    # 25.12 postit-371: Cebele (Jablah) 1101-1285 — TDV «Cebele» sahibi yıl düzeyinde ve çekişmeli (Ammâr/Tancred/Selâhaddîn/Templier) veriyor, tek devlete bağlanmadı; kayıtta neden: yazılı.
+    ("Cebele (Jablah)", "1101-01-01", "1285-01-01"),
     # ⚠️ Bu satır İLK YAZILDIĞINDA `1700-01-01 → 1893-01-01`di ve nöbetçi
     # onu ANINDA "BAYAT BEYAN" diye bildirdi: nokta oturumu `massina`
     # (1818-1862) ve `tekrur` (1862-1893) dönemlerini yazmıştı, boşluk
