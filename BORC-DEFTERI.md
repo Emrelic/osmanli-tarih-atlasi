@@ -2488,4 +2488,4 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 ## Dolgu paketi — DOLGU-DILIM-1225 (Mac, 25 Aralık 2026; dal claude/bold-turing-e9b9e2)
 - **AÇIK — ilk ziyaret ≤25 MB yalnız Türkiye açılışında tuttu** (~24,0 MB). ABD 28,8 · Almanya 35,9 · Rusya 25,5 MB. En büyük kalem devlet gövdesi dilimleri. Ayrıntı: `denetim/VERITABANI-REFORM-1225/SONUC-DOLGU.md`.
 - **AÇIK — `odak_olc.py --yay-dogrula` çalışmıyor** (`devletKutusu is not defined`; `odak_cozum.js` işlevi almıyor, `main`de de böyle).
-- **EMRE'DEN BEKLENEN:** dalı `origin`e itme onayı (oturum ekranında soruldu).
+- **SIRADA:** dal 25.12'de Emre onayıyla origin'e itildi; KASA kapısını bekliyor (--uretilen-onay ister).
