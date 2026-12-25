@@ -708,11 +708,18 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
         </select><em id="kat-sayi-altlik"></em></label>
       <label><input type="checkbox" data-katman="yerlesim" checked> <span>Yerleşim yerleri</span><em id="kat-sayi-yerlesim"></em></label>
       <label><input type="checkbox" data-katman="siyasi" checked> <span>Siyasî yapılar</span><em id="kat-sayi-siyasi"></em></label>
-      <label><input type="checkbox" data-katman="dolgu" checked> <span>Dolgu (şehirler arası boşlukları tamamla)</span><em id="kat-sayi-dolgu"></em></label>
+      <!-- AYAR-DUZELTME-1225: Dolgu kullanıcıdan GİZLİ (hep açık, Emre kararı 7 Aralık "varsayılan açık" + analiz: kapatmanın
+           yararı yok, 31 MB indirmeyi bile atlatıyordu). Kutu DOM'da kalır (js/app.js `dolguHepAcik` ve katman sayacı ona bağlı). -->
+      <label hidden><input type="checkbox" data-katman="dolgu" checked> <span>Dolgu (şehirler arası boşlukları tamamla)</span><em id="kat-sayi-dolgu"></em></label>
       <label><input type="checkbox" data-katman="yumusak" checked> <span>Yumuşak renk (coğrafya alttan görünür)</span><em id="kat-sayi-yumusak"></em></label>
       <div id="d-gorunum-grup"></div>
       <label><input type="checkbox" data-katman="harekat" checked> <span>Harekât okları</span><em id="kat-sayi-harekat"></em></label>
-      <label><input type="checkbox" data-katman="yollar"> <span>Menzil yolları (1539–1839)</span><em id="kat-sayi-yollar"></em></label>
+      <!-- AYAR-DUZELTME-1225: uzman/seyrek kullanılan katmanlar "Gelişmiş" altında (varsayılan kapalı kutu).
+           `kaynaklı sahiplik halkaları` kutusunu js/app.js `kaynakliHalkaAyarKur` buraya ekler. -->
+      <details id="katman-gelismis">
+        <summary>Gelişmiş</summary>
+        <label><input type="checkbox" data-katman="yollar"> <span>Menzil yolları (1539–1839)</span><em id="kat-sayi-yollar"></em></label>
+      </details>
       <div id="katman-not"></div>
     </div>
     <button id="btn-lejant" title="Harita işaretleri (lejant) — göster / gizle">🗺 Harita işaretleri</button>
@@ -726,7 +733,10 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          kutudan ÖNCE dururken kutu onun SAĞINA sarıyor, altında boş bir
          sütun kalıyordu (ekranda ölçüldü). Burada ⛶ ve bölge seçiciyle aynı
          son satıra düşüyor. -->
-    <button id="btn-zoom" title="Otomatik yakınlaştırma: toprak büyüdükçe uzaklaş">🔍 Oto</button>
+    <!-- AYAR-DUZELTME-1225: oto-odak TEK yerde — ✈ Uçuş ayarları > "Otomatik odaklama" (`#ayar-oto-odak`).
+         Bu düğme menüde GÖRÜNMEZ (hidden); öğe ve `.pasif` sınıfı kalır çünkü js/app.js durumu bu öğeye de yazıyor
+         (`_otoOdakUygula`, bölge seçici, gezinme.js). Değişken ikisinde de `otoZoom` — çift kaynak yok. -->
+    <button id="btn-zoom" hidden title="Otomatik yakınlaştırma: toprak büyüdükçe uzaklaş">🔍 Oto</button>
     <!-- 🔴 DALGA-0074/H-0003 (21 Eylül 2026) — D sınırları görünüm anahtarı
          (Hukukî / Fiilî) haritanın SAĞ ÜST köşesinden BURAYA taşındı. Emre:
          "fiili D görünümü ile C görünümü ayarı haritadan butonlar alanına
@@ -1700,10 +1710,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          süzülemez; TOPLAM sayaç bu sayede DÜRÜST kalır (kapalıyken 8.
          boyut maddeleri `olaylar.length`e hiç girmez, "N gizli" gibi bir
          ek not gerekmez). -->
-    <div class="ayar-satir ayar-satir-anahtar">
-      <label for="dunya-ac">🌍 Dünya olayları <span class="ayar-ipucu">(8. boyut — Osmanlı'yla doğrudan ilgisi olmayan dünya tarihi olayları, ör. Fransız Devrimi; deneysel)</span></label>
-      <input type="checkbox" id="dunya-ac">
-    </div>
+    <!-- AYAR-DUZELTME-1225: "🌍 Dünya olayları" kutusu (`dunya-ac`) kalktı; aşağıdaki "Dünya olayları" satırı
+         (`dunya-esik`) ikisini birden sürer (js/app.js: eşik > 0 ⇒ `dunyaAc` = 1). -->
+    <input type="checkbox" id="dunya-ac" hidden aria-hidden="true" tabindex="-1">
     <!-- 🆕 PAKET-UI3 · İŞ 2 (14 Eylül 2026) — Emre: "dış olayların 4 ya da 5 puan
          olanlarını göster seçeneği işaretliyse … 4 üstü seçilirse 4 ve 5 puan olanlar
          kronolojide zikredilecek." Yalnız kapsam:"dis" maddeleri etkiler; iç maddeler
@@ -1722,7 +1731,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
          `dunya` puanı eşiği geçen maddeler Osmanlı listesine bağlanır (kopya yok).
          Değişince sayfa yenilenir (js/app.js dunyaEsik). Adres: ?dunya=. -->
     <div class="ayar-satir ayar-satir-anahtar">
-      <label for="dunya-esik">🌍 Devletlerin dünya kronolojilerini göster <span class="ayar-ipucu">(her madde kendi devletinin kronolojisindedir; "🌍 Dünya" etiketli olanlar — Amerika'nın keşfi, Fransız İhtilali gibi — devlet ve bölge etiketiyle seçili devletin listesine de gelir; dünya önemi puanına göre. Varsayılan: gösterme<span id="dunya-esik-bilgi"></span>)</span></label>
+      <label for="dunya-esik">🌍 Dünya olayları <span class="ayar-ipucu">(Osmanlı'yla doğrudan ilgisi olmayan dünya tarihi olayları ve devlet kronolojilerinin "🌍 Dünya" maddeleri; deneysel. Her madde kendi devletinin kronolojisindedir; "🌍 Dünya" etiketli olanlar — Amerika'nın keşfi, Fransız İhtilali gibi — devlet ve bölge etiketiyle seçili devletin listesine de gelir; dünya önemi puanına göre. Varsayılan: gösterme<span id="dunya-esik-bilgi"></span>)</span></label>
       <select id="dunya-esik">
         <option value="0" selected>gösterme</option>
         <option value="5">yalnız 5 (çağ açan)</option>

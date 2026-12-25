@@ -1954,7 +1954,9 @@ function dolguGuncelle(t) {
 //    haritanın ilk çizimini BEKLETMEZ: ilk `idle`dan sonra (en geç 15 sn) başlar.
 var DOLGU_TERCIH_ANAHTAR = "atlas-dolgu-kapali";
 function dolguKapaliTercih() {
-  try { return window.localStorage.getItem(DOLGU_TERCIH_ANAHTAR) === "1"; } catch (e) { return false; }
+  // AYAR-DUZELTME-1225: Dolgu kutusu kullanıcıdan gizlendi (hep açık); eski "kapalı" tercihi temizlenir.
+  try { window.localStorage.removeItem(DOLGU_TERCIH_ANAHTAR); } catch (e) { /* gizli sekme */ }
+  return false;
 }
 // ⚠️ Tercih BETİK YÜKLENİRKEN uygulanır: katman seçicinin `uygula`sı (styledata) kurulumdaki
 //    `dolguHepAcik`ten ÖNCE koşabiliyor ve işaretli kutuyu görünce veriyi indiriyordu
@@ -2864,7 +2866,7 @@ harita.on("error", function (e) {
     var msg = String((e && e.error && e.error.message) || (e && e.message) || "");
     // Güven paketi (9 Aralık 2026): aynı iç yarış öteki `agirKaynak()` kaynaklarında da çıkıyor
     // (LAB: osmanli/vassal/himaye; açılışta 9-10 console.error). Aynı koşul: yalnız bu ileti + bu kaynaklar.
-    if (e && /^(devlet|osmanli|vassal|vassal-ic|himaye|imparatorluk|ufuk-bant|dolgu)$/.test(e.sourceId || "") && /reading 'points'/.test(msg)) return;
+    if (e && /^(devlet|osmanli|vassal|vassal-ic|himaye|imparatorluk|ufuk-bant|dolgu)(-kenar)?$/.test(e.sourceId || "") && /reading 'points'/.test(msg)) return;
   } catch (x) { /* süzme hatası gerçek hatayı gizlememeli */ }
   console.error((e && e.error) || e);
 });
@@ -9269,6 +9271,9 @@ var dunyaEsik = (function () {
   return DUNYA_ESIK_VARSAYILAN;
 })();
 var dunyaEsikSayi = +dunyaEsik;           // 0 = kapalı
+// AYAR-DUZELTME-1225: "Dünya olayları" kutusu ile "dünya kronolojileri" eşiği TEK satırda birleşti —
+// 8. boyut (`kapsam:"konu"`) maddeleri eşik > 0 iken açılır (eski `dunyaAc` kaydı artık okunmaz).
+dunyaAcik = dunyaEsikSayi > 0;
 function dunyaPuanGecer(o) {
   if (!(dunyaEsikSayi > 0 && o)) return false;
   var p = Math.max(typeof o.dunya === "number" ? o.dunya : 0, o._dunyaDevir || 0);
@@ -11592,7 +11597,8 @@ function kaynakliHalkaAyarKur() {
   var lab = document.createElement("label");
   lab.title = "Bir kaynağın belli bir tarihte bir devlete ait gösterdiği yerler, o devletin koyu harita renginde halka ile işaretlenir. Tıklayınca kaynak ve alıntı.";
   lab.innerHTML = '<input type="checkbox" id="ayar-halka"> <span>Kaynaklı sahiplik halkaları</span><em id="kat-sayi-halka"></em>';
-  menu.insertBefore(lab, document.getElementById("katman-not"));
+  var gelismis = document.getElementById("katman-gelismis");      // AYAR-DUZELTME-1225: Gelişmiş altında
+  if (gelismis) gelismis.appendChild(lab); else menu.insertBefore(lab, document.getElementById("katman-not"));
   var kutu = lab.querySelector("input");
   var kayitli = null;
   try { kayitli = localStorage.getItem("halkaAc"); } catch (e) { kayitli = null; }
@@ -15923,11 +15929,9 @@ document.getElementById("btn-tamekran").addEventListener("click", function () {
 var tamEkranSoruAcildi;   // pencere bu ziyarette bir kez kuruldu mu
 // js/ziyaret.js sorar: "soru henüz açılmadı ama açılacak mı?" — açılacaksa bildirim onu bekler.
 function tamEkranSoruBekliyor() {
-  if (tamEkranSoruAcildi || window.ATLAS_TELEFON) return false;
-  if (!document.fullscreenEnabled || !document.documentElement.requestFullscreen) return false;
-  if (document.fullscreenElement) return false;
-  try { if (localStorage.getItem("tamEkranSorma") === "1") return false; } catch (e) { /* özel pencere */ }
-  return true;
+  // AYAR-DUZELTME-1225 (Emre kararı: tam ekran sorusu kalktı): soru artık HİÇ açılmaz; istatistik bildirimi
+  // (js/ziyaret.js) ekranın altındaki şeritte kendi başına durur. Tam ekran: menüdeki ⛶ düğmesi, telefonda ilk dokunuş.
+  return false;
 }
 function tamEkranSor() {
   if (!document.fullscreenEnabled || !document.documentElement.requestFullscreen) return;
@@ -15960,48 +15964,7 @@ function tamEkranSor() {
       return;
     }
   } catch (e) { /* medya sorgusu yok: eski soru akışı */ }
-  try { if (localStorage.getItem("tamEkranSorma") === "1") return; } catch (e) { /* özel pencere */ }
-  var bas = Date.now();
-  (function bekle() {
-    if (document.getElementById("acilis") && Date.now() - bas < 8000) { setTimeout(bekle, 250); return; }
-    if (document.fullscreenElement || document.getElementById("tamekran-soru")) return;
-    var ort = document.createElement("div");
-    ort.id = "tamekran-soru";
-    ort.setAttribute("role", "dialog");
-    ort.setAttribute("aria-modal", "true");
-    ort.setAttribute("aria-labelledby", "tamekran-soru-baslik");
-    ort.innerHTML =
-      '<div class="tamekran-kutu">' +
-        '<div id="tamekran-soru-baslik" class="tamekran-baslik">Haritayı tam ekran gezmek ister misiniz?</div>' +
-        '<div class="tamekran-not">Tam ekrandan çıkmak için istediğiniz an <kbd>Esc</kbd> tuşuna basmanız yeter.</div>' +
-        '<label class="tamekran-sorma"><input type="checkbox"> Bir daha sorma</label>' +
-        '<div class="tamekran-dugmeler">' +
-          '<button type="button" class="tamekran-evet">Evet, tam ekran</button>' +
-          '<button type="button" class="tamekran-hayir">Hayır</button>' +
-        '</div>' +
-      '</div>';
-    document.body.appendChild(ort);
-    tamEkranSoruAcildi = true;
-    if (window.KA_RIZA) window.KA_RIZA.pencereye(ort.querySelector(".tamekran-kutu"));
-    function kapat() {
-      try { if (ort.querySelector(".tamekran-sorma input").checked) localStorage.setItem("tamEkranSorma", "1"); } catch (e) { /* özel pencere */ }
-      document.removeEventListener("keydown", tus, true);
-      if (window.KA_RIZA) window.KA_RIZA.pencereden(ort);
-      ort.remove();
-    }
-    function tus(e) { if (e.key === "Escape") { e.stopPropagation(); kapat(); } }
-    document.addEventListener("keydown", tus, true);
-    ort.querySelector(".tamekran-evet").addEventListener("click", function () {
-      kapat();
-      try {
-        var p = document.documentElement.requestFullscreen();
-        if (p && p.catch) p.catch(function (e) { console.warn("tam ekran reddedildi:", e); });
-      } catch (e) { console.warn("tam ekran açılamadı:", e); }
-    });
-    ort.querySelector(".tamekran-hayir").addEventListener("click", kapat);
-    ort.addEventListener("click", function (e) { if (e.target === ort) kapat(); });
-    ort.querySelector(".tamekran-evet").focus();
-  })();
+  // AYAR-DUZELTME-1225: masaüstü "tam ekran ister misiniz?" penceresi KALDIRILDI (eski akış git geçmişindedir).
 }
 
 // Telefonda ekran uyanık kalsın (Emre, 20 Aralık 2026). Screen Wake Lock API; destek yoksa sessizce atlanır.
@@ -16274,7 +16237,7 @@ var dunyaAcEl = document.getElementById("dunya-ac");
   }
   el.addEventListener("change", function () {
     if (DUNYA_ESIK_DEGERLER.indexOf(el.value) < 0) return;
-    try { localStorage.setItem("dunyaEsik", el.value); } catch (e) { /* depolama kapalı */ }
+    try { localStorage.setItem("dunyaEsik", el.value); localStorage.setItem("dunyaAc", el.value === "0" ? "0" : "1"); } catch (e) { /* depolama kapalı */ }
     var u = new URL(window.location.href);
     if (u.searchParams.has("dunya")) u.searchParams.set("dunya", el.value);
     location.replace(u.toString());
@@ -16296,6 +16259,12 @@ function disEsikBilgiYaz(ds, gizliSay) {
   if (!ds) {
     el.textContent = "";
     console.debug("[dış eşik] js/suzgec.js eski sürüm (önbellek) — süzgeç çalışmıyor, bilgi satırı yazılmadı.");
+    return;
+  }
+  if (disEsik === "hepsi") {
+    // AYAR-DUZELTME-1225: "hepsi" seçiliyken "N gizli" demek yanıltıyordu — o N madde arkeolojik dış maddelerdir
+    // (suzgec.js `disArkeolojikMi`: eşik ne olursa olsun Osmanlı akışında değil, 🏺 Arkeoloji künyesinde).
+    el.textContent = " — hepsi açık" + (gizliSay ? " · " + gizliSay + " arkeolojik madde Osmanlı akışında değil, 🏺 Arkeoloji künyesinde" : "");
     return;
   }
   el.textContent = " — şu an " + gizliSay + " dış madde gizli" +
@@ -18599,15 +18568,7 @@ function odakOfseti(hedef, kap) {
    ["ayar-merkez-km", "ayarMerkezKm"], ["ayar-sinir-km", "ayarSinirKm"],   // OTO-KAMERA-1220
    ["ayar-otesi-km", "ayarOtesiKm"], ["ayar-sinir-kenar", "ayarSinirKenar"],
    ["ayar-yatay-esik", "ayarYatayEsik"]].forEach(function (p) {
-    // 🔴 TEK SEFERLİK GEÇİŞ — `kmDanZoom` sabiti düzeltildi (yukarı bak) ve
-    // kayıtlı "görüş genişliği" tercihi KUSURLU davranışa göre seçilmişti.
-    // Yarıya indirilmezse kullanıcının haritası bir gecede iki kat
-    // uzaklaşırdı. Bayrak olmadan her açılışta tekrar bölerdi.
-    if (p[0] === "ayar-genislik-km" && !localStorage.getItem("genislikKmYariland")) {
-      var _eskiG = localStorage.getItem(p[1]);
-      if (_eskiG) localStorage.setItem(p[1], String(Math.max(100, Math.round(+_eskiG / 2))));
-      localStorage.setItem("genislikKmYariland", "1");
-    }
+    // (AYAR-DUZELTME-1225: `genislikKmYariland` tek seferlik yarılama göçü SİLİNDİ — aylar önce uygulandı.)
     var girdi = document.getElementById(p[0]);
     var deger = document.getElementById(p[0] + "-deger");
     if (!girdi) return;                       // eski sürgü kaldırılmış olabilir
@@ -18671,21 +18632,66 @@ function odakOfseti(hedef, kap) {
       e.dispatchEvent(new Event("change", { bubbles: true }));
     });
   });
-  function _pAc(p) { ucusPencere.classList.add("gizli"); pencere.classList.add("gizli"); p.classList.remove("gizli"); }
+  // AYAR-DUZELTME-1225 — seçili kipte işe yaramayan kontroller gri + devre dışı (etkisiz sürgü "çalışmıyor" sanılırdı).
+  function ucusGriGuncelle() {
+    var kip = ucusKipEl ? ucusKipEl.value : "ucus";
+    var zoomElle = _ayarMetin("ayar-kamera-kip", "oto") === "benim";
+    var konumElle = _ayarMetin("ayar-konum-kip", "oto") === "elle";
+    var hareketYok = kip !== "ucus";
+    [["ayar-genislik-km", !zoomElle, "Zoom “Otomatik” iken kullanılmaz (Elle seçilince geçerli)"],
+     ["ayar-genislik-kip", !zoomElle, "Zoom “Otomatik” iken kullanılmaz (Elle seçilince geçerli)"],
+     ["ayar-merkez-km", zoomElle, "Zoom “Elle” iken kullanılmaz (Otomatik seçilince geçerli)"],
+     ["ayar-sinir-km", zoomElle, "Zoom “Elle” iken kullanılmaz (Otomatik seçilince geçerli)"],
+     ["ayar-otesi-km", zoomElle, "Zoom “Elle” iken kullanılmaz (Otomatik seçilince geçerli)"],
+     ["ayar-sinir-kenar", konumElle, "Konum “Elle” iken kullanılmaz (Otomatik seçilince geçerli)"],
+     ["ayar-yerlesim", !konumElle, "Konum “Otomatik” iken kullanılmaz (Elle seçilince geçerli)"],
+     ["ayar-kenarpay", !konumElle, "Konum “Otomatik” iken kullanılmaz (Elle seçilince geçerli)"],
+     ["ayar-hiz-kms", hareketYok, "Yalnız “Uçuş” kipinde geçerli"],
+     ["ayar-sure-taban", hareketYok, "Yalnız “Uçuş” kipinde geçerli"],
+     ["ayar-sure-tavan", hareketYok, "Yalnız “Uçuş” kipinde geçerli"],
+     ["ayar-hareket", hareketYok, "Yalnız “Uçuş” kipinde geçerli"],
+     ["ayar-yatay-esik", hareketYok, "Yalnız “Uçuş” kipinde geçerli"]
+    ].forEach(function (k) {
+      var e = document.getElementById(k[0]);
+      if (!e) return;
+      var satir = e.closest(".ayar-satir");
+      e.disabled = k[1];
+      if (satir) {
+        satir.classList.toggle("ayar-gri", k[1]);
+        if (k[1]) satir.setAttribute("title", k[2]); else satir.removeAttribute("title");
+      }
+    });
+  }
+  ucusPencere.addEventListener("change", ucusGriGuncelle);
+  ucusGriGuncelle();
+  // Pencere açılınca odak içeri (✕ düğmesi), kapanınca açan düğmeye döner; Esc kapatır.
+  var _pAcan = null;
+  function _pAc(p) {
+    ucusPencere.classList.add("gizli"); pencere.classList.add("gizli"); p.classList.remove("gizli");
+    _pAcan = document.activeElement;
+    if (p === ucusPencere) ucusGriGuncelle();
+    var kd = p.querySelector("#ucus-kapat, #ayarlar-kapat");
+    if (kd) { try { kd.focus(); } catch (e) { /* odak yok */ } }
+  }
+  function _pKapat(p) {
+    p.classList.add("gizli");
+    if (_pAcan && _pAcan.focus) { try { _pAcan.focus(); } catch (e) { /* odak yok */ } }
+    _pAcan = null;
+  }
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    [ucusPencere, pencere].forEach(function (p) { if (!p.classList.contains("gizli")) _pKapat(p); });
+  });
   document.getElementById("btn-ucus-ayar").addEventListener("click", function () { _pAc(ucusPencere); });
   document.getElementById("btn-genel-ayar").addEventListener("click", function () { _pAc(pencere); });
   document.getElementById("btn-ucus-genel").addEventListener("click", function () { _pAc(pencere); });
-  document.getElementById("ayarlar-kapat").addEventListener("click", function () {
-    pencere.classList.add("gizli");
-  });
-  document.getElementById("ucus-kapat").addEventListener("click", function () {
-    ucusPencere.classList.add("gizli");
-  });
+  document.getElementById("ayarlar-kapat").addEventListener("click", function () { _pKapat(pencere); });
+  document.getElementById("ucus-kapat").addEventListener("click", function () { _pKapat(ucusPencere); });
   pencere.addEventListener("click", function (e) {
-    if (e.target === pencere) pencere.classList.add("gizli");
+    if (e.target === pencere) _pKapat(pencere);
   });
   ucusPencere.addEventListener("click", function (e) {
-    if (e.target === ucusPencere) ucusPencere.classList.add("gizli");
+    if (e.target === ucusPencere) _pKapat(ucusPencere);
   });
 })();
 
@@ -21517,7 +21523,7 @@ var IPUCU_EK = [
   ["label:⑨", "Kaynakla kesinleşmiş sahiplik halkaları: kaynağı bulunmuş şehirlerde devlet renginde halka."],
   // ── ② ⚙ Ayarlar (22) — metinler pencerenin kendi açıklama satırlarından ─
   ["#duygu-ac", "Duygu emojileri: maddelerin yanında okuyanın tepkisini gösterir (kaynağın hükmü değildir)."],
-  ["#dunya-ac", "Dünya olayları: Osmanlı'yla doğrudan ilgisi olmayan dünya tarihi olaylarını da kronolojiye katar (deneysel)."],
+  ["#dunya-esik", "Dünya olayları: Osmanlı'yla doğrudan ilgisi olmayan dünya tarihi olaylarını (dünya önemi puanına göre) kronolojiye katar (deneysel). Değişince sayfa yenilenir."],
   ["#dis-esik", "Dış olaylar: Osmanlı dışı devletlerin olaylarından hangi önem puanındakilerin görüneceği. Puansız dış maddeler yalnız \"hepsi\"de görünür."],
   ["#ayarlar-pencere summary", function (el) {
     return "\"" + (el.textContent || "").trim() + "\" ayarlarını açar/kapatır.";
@@ -21530,7 +21536,7 @@ var IPUCU_EK = [
   ["#ayar-sinir-km", "Sınır olaylarında ekranın sağdan sola en çok kaç km göstereceği."],
   ["#ayar-otesi-km", "Devletin sınırları dışındaki olaylarda ekranın en çok kaç km göstereceği; devlet buna sığmazsa yalnız olay yeri gösterilir."],
   ["#ayar-sinir-kenar", "Sınır olayının ekranın kenarından ne kadar içeride duracağı; devletin gövdesi karşı tarafta kalır."],
-  ["#btn-ucus-varsayilan", "Bu penceredeki bütün ayarları varsayılana döndürür: konum ve zoom otomatik olur."],
+  ["#btn-ucus-varsayilan", "Bu penceredeki ayarları ilk değerlerine döndürür: konum ve zoom otomatik olur. Uçuş kipi (Pasif / Ani geçiş / Uçuş) değişmez."],
   ["#ayar-genislik-kip", "Genişlik kipi: odak devlet büyüdükçe görüş alanı da büyüsün mü, yoksa hep aynı km mi kalsın."],
   ["#ayar-oto-odak", "Otomatik odaklama: toprak değişince harita devletin sınırlarına sıçrasın mı. Kapalı önerilir; adaptif genişlik bunun yumuşak hâlidir."],
   ["#ayar-yerlesim", "Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin."],
@@ -22441,6 +22447,34 @@ function katmanSeciciKur() {
   // Seçici artık `#menu-butonlar`ın İÇİNDE; kendi açılır menüsü YOK.
   var menu = document.getElementById("katman-grup");
   if (!menu) return;                    // markup yoksa sessizce geç, çökme
+
+  // 25 Aralık 2026 (AYAR-DUZELTME-1225): katman kutuları + altlık TEK localStorage nesnesinde kalıcı
+  // (`atlas-katman`). Sayfa yenilenince Küre/altlık/yerleşim/siyasî/yumuşak/harekât seçimi geri gelir.
+  // Dışarıda: `dolgu` (artık gizli, hep açık) ve `yollar` (Emre 31 Ekim: varsayılan KAPALI, kalıcı değil).
+  // Kayıt yoksa/bozuksa varsayılan (HTML'deki `checked`) kalır.
+  var KATMAN_KAYIT = "atlas-katman";
+  var KATMAN_KALICI = ["kure", "yerlesim", "siyasi", "yumusak", "harekat"];
+  (function katmanKayitGeriYukle() {
+    var o = null;
+    try { o = JSON.parse(localStorage.getItem(KATMAN_KAYIT) || "null"); } catch (e) { o = null; }
+    if (!o || typeof o !== "object") return;
+    KATMAN_KALICI.forEach(function (a) {
+      var k = menu.querySelector('input[data-katman="' + a + '"]');
+      if (k && typeof o[a] === "boolean") k.checked = o[a];
+    });
+    var sec = document.getElementById("altlik-sec");
+    if (sec && typeof o.altlik === "string" && sec.querySelector('option[value="' + o.altlik + '"]')) sec.value = o.altlik;
+  })();
+  menu.addEventListener("change", function () {
+    var o = {};
+    KATMAN_KALICI.forEach(function (a) {
+      var k = menu.querySelector('input[data-katman="' + a + '"]');
+      if (k) o[a] = k.checked;
+    });
+    var sec = document.getElementById("altlik-sec");
+    if (sec) o.altlik = sec.value;
+    try { localStorage.setItem(KATMAN_KAYIT, JSON.stringify(o)); } catch (e) { /* özel pencere */ }
+  });
 
   function uygula() {
     var kova = katmanSinifla();

@@ -1639,34 +1639,28 @@ function _dGorunumAnahtariKur() {
   // açık (ayrı anahtar kalktı: 24 Eylül'deki tasarım varsayılan oldu). Hukukî/Fiilî ayrımı SAKLANDI: fiilî
   // görünüm yalnız çizgi eklemez, renk yaslamasını da (_dYaslaSiniflari) değiştirir — birleştirmek ayrı karar.
   _dIkiRenk = true;
-  var k = document.createElement("label");
-  k.title = "Belgeye/antlaşmaya dayalı milimetrik sınır çizgilerini göster / gizle. Çizginin her yarısı o yandaki devletin renginin koyusudur; hatta tıklayınca kaynak açılır.";
-  var kutu = document.createElement("input");
-  kutu.type = "checkbox";
-  kutu.checked = _dGoster;
-  var ka = document.createElement("span");
-  ka.textContent = "Sınır çizgileri";
-  k.appendChild(kutu); k.appendChild(ka);
-  kutu.addEventListener("change", function () {
-    _dGoster = kutu.checked;
-    try { localStorage.setItem("dSinirGoster", _dGoster ? "1" : "0"); } catch (e) {}
-    _dGorunurlukUygula();
-  });
-  yuva.appendChild(k);
+  // AYAR-DUZELTME-1225: "Sınır çizgileri" kutusu + "Sınır türü" seçicisi TEK satırda birleşti:
+  // Kapalı · Hukukî · Hukukî + fiilî. Değişkenler (_dGoster, _dGorunum) ve kalıcılık anahtarı aynı.
   var t = document.createElement("label");
   t.className = "secici-satir";
+  t.title = "Belgeye/antlaşmaya dayalı milimetrik sınır çizgilerini göster / gizle. Çizginin her yarısı o yandaki devletin renginin koyusudur; hatta tıklayınca kaynak açılır.";
   var ta = document.createElement("span");
-  ta.textContent = "Sınır türü";
+  ta.textContent = "Sınır çizgileri";
   var sec = document.createElement("select");
-  sec.title = "Hukukî: yalnız barış antlaşması/protokolle kararlaştırılmış sınırlar. Hukukî + fiilî: hukuken geçersiz olsa da fiilî (işgal/ateşkes) hat varsa o da gösterilir ve renk ona yaslanır.";
-  [["hukuki", "Hukukî"], ["fiili", "Hukukî + fiilî"]].forEach(function (o) {
+  sec.title = "Kapalı: çizgi yok. Hukukî: yalnız barış antlaşması/protokolle kararlaştırılmış sınırlar. Hukukî + fiilî: hukuken geçersiz olsa da fiilî (işgal/ateşkes) hat varsa o da gösterilir ve renk ona yaslanır.";
+  [["kapali", "Kapalı"], ["hukuki", "Hukukî"], ["fiili", "Hukukî + fiilî"]].forEach(function (o) {
     var op = document.createElement("option"); op.value = o[0]; op.textContent = o[1]; sec.appendChild(op);
   });
-  sec.value = _dGorunum;
+  sec.value = _dGoster ? _dGorunum : "kapali";
   sec.addEventListener("change", function () {
-    if (_dGorunum === sec.value) return;
-    _dGorunum = sec.value;
-    if (typeof haritaHazir !== "undefined" && haritaHazir && typeof suanki !== "undefined") {
+    var kapali = sec.value === "kapali";
+    var yeniGorunum = kapali ? _dGorunum : sec.value;
+    var gorunumDegisti = yeniGorunum !== _dGorunum;
+    _dGoster = !kapali;
+    _dGorunum = yeniGorunum;
+    try { localStorage.setItem("dSinirGoster", _dGoster ? "1" : "0"); } catch (e) {}
+    _dGorunurlukUygula();
+    if (gorunumDegisti && typeof haritaHazir !== "undefined" && haritaHazir && typeof suanki !== "undefined") {
       _dSinirGuncelle(suanki);
       _dYaslaPlanla(suanki);
     }
