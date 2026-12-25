@@ -1263,7 +1263,7 @@ Ceviri.ekle("bs","devlet",{
 "lozi":["Kraljevina Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Kraljevina Luang Prabang (nasljednica Lan Xanga)", "4ab9b939"],
 "luba":["Carstvo Luba", "3abb7c04"],
-"lubeck-sehri":["Slobodni carski grad Lübeck", "d2c4b4eb"],
+"lubeck-sehri":["Slobodni i hanzeatski grad Lübeck", "323830ff"],
 "lubnan-cumhuriyeti":["Libanska Republika (nezavisna)", "bddf450e"],
 "lubnan-emirligi":["Libanski emirat (Maanovići · Šihabi)", "386d1e35"],
 "lubnan-kaymakamliklari":["Dvojni kajmakamluk Džebel-i Libana (kršćanski i druzki kajmakamluk)", "e164c7b2"],

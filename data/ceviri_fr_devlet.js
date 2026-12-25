@@ -1263,7 +1263,7 @@ Ceviri.ekle("fr","devlet",{
 "lozi":["le royaume lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["le royaume de Luang Prabang (successeur du Lan Xang)", "4ab9b939"],
 "luba":["l'Empire luba", "3abb7c04"],
-"lubeck-sehri":["la ville impériale libre de Lübeck", "d2c4b4eb"],
+"lubeck-sehri":["Ville libre et hanséatique de Lübeck", "323830ff"],
 "lubnan-cumhuriyeti":["la République libanaise (indépendante)", "bddf450e"],
 "lubnan-emirligi":["l'émirat du Liban (Maan · Chehab)", "386d1e35"],
 "lubnan-kaymakamliklari":["la double caïmacamie du Mont-Liban (caïmacamies chrétienne et druze)", "e164c7b2"],

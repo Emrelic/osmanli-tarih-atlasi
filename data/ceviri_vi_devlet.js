@@ -1263,7 +1263,7 @@ Ceviri.ekle("vi","devlet",{
 "lozi":["Vương quốc Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Vương quốc Luang Prabang (kế thừa Lan Xang)", "4ab9b939"],
 "luba":["Đế quốc Luba", "3abb7c04"],
-"lubeck-sehri":["Thành phố Đế chế Tự do Lübeck", "d2c4b4eb"],
+"lubeck-sehri":["Thành bang Hanse Tự do Lübeck", "323830ff"],
 "lubnan-cumhuriyeti":["Cộng hòa Liban (độc lập)", "bddf450e"],
 "lubnan-emirligi":["Tiểu vương quốc Liban (dòng họ Ma'n · Shihab)", "386d1e35"],
 "lubnan-kaymakamliklari":["Chế độ hai Kaymakam ở Núi Liban (các khu Kaymakam Kitô giáo và Druze)", "e164c7b2"],

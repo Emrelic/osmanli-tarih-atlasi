@@ -1263,7 +1263,7 @@ Ceviri.ekle("ko","devlet",{
 "lozi":["로지(바로체) 왕국", "b184dbbd"],
 "luang-prabang-krallik":["루앙프라방 왕국(란쌍의 후계국)", "4ab9b939"],
 "luba":["루바 제국", "3abb7c04"],
-"lubeck-sehri":["뤼베크 자유제국도시", "d2c4b4eb"],
+"lubeck-sehri":["뤼베크 자유 한자 도시", "323830ff"],
 "lubnan-cumhuriyeti":["레바논 공화국(독립)", "bddf450e"],
 "lubnan-emirligi":["레바논 토후국(마안 가문 · 시하브 가문)", "386d1e35"],
 "lubnan-kaymakamliklari":["레바논산 이중 카이마캄령(기독교도·드루즈파 카이마캄령)", "e164c7b2"],

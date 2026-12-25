@@ -1263,7 +1263,7 @@ Ceviri.ekle("zh","devlet",{
 "lozi":["洛兹（巴罗策）王国", "b184dbbd"],
 "luang-prabang-krallik":["琅勃拉邦王国（澜沧继承者）", "4ab9b939"],
 "luba":["卢巴帝国", "3abb7c04"],
-"lubeck-sehri":["吕贝克自由帝国城市", "d2c4b4eb"],
+"lubeck-sehri":["吕贝克自由汉萨市", "323830ff"],
 "lubnan-cumhuriyeti":["黎巴嫩共和国（独立）", "bddf450e"],
 "lubnan-emirligi":["黎巴嫩酋长国（马恩家族·谢哈布家族）", "386d1e35"],
 "lubnan-kaymakamliklari":["黎巴嫩山区双总督区（基督教与德鲁兹总督区）", "e164c7b2"],

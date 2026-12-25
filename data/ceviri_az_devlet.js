@@ -1263,7 +1263,7 @@ Ceviri.ekle("az","devlet",{
 "lozi":["Lozi (Barotse) Krallığı", "b184dbbd"],
 "luang-prabang-krallik":["Luanq Prabanq Krallığı (Lan Xanq varisi)", "4ab9b939"],
 "luba":["Luba İmperiyası", "3abb7c04"],
-"lubeck-sehri":["Lübek Azad İmperiya Şəhəri", "d2c4b4eb"],
+"lubeck-sehri":["Lübek Azad və Hanza Şəhəri", "323830ff"],
 "lubnan-cumhuriyeti":["Livan Respublikası (müstəqil)", "bddf450e"],
 "lubnan-emirligi":["Livan Əmirliyi (Maanoğulları · Şihaboğulları)", "386d1e35"],
 "lubnan-kaymakamliklari":["Cəbəl Livan İkili Qaymaqamlığı (Xristian və Druz Qaymaqamlıqları)", "e164c7b2"],

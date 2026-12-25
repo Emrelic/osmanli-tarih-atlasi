@@ -1263,7 +1263,7 @@ Ceviri.ekle("sq","devlet",{
 "lozi":["Mbretëria Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Mbretëria e Luang Prabangut (pasardhëse e Lan Xangut)", "4ab9b939"],
 "luba":["Perandoria Luba", "3abb7c04"],
-"lubeck-sehri":["Qyteti i Lirë Perandorak i Lybekut", "d2c4b4eb"],
+"lubeck-sehri":["Qyteti i Lirë dhe Hanseatik i Lybekut", "323830ff"],
 "lubnan-cumhuriyeti":["Republika e Libanit (e pavarur)", "bddf450e"],
 "lubnan-emirligi":["Emirati i Libanit (Ma'nidët · Shihabidët)", "386d1e35"],
 "lubnan-kaymakamliklari":["Kaimakamllëku i Dyfishtë i Malit Liban (kaimakamllëqet e krishtera dhe druze)", "e164c7b2"],

@@ -1263,7 +1263,7 @@ Ceviri.ekle("ja","devlet",{
 "lozi":["ロジ（バロツェ）王国", "b184dbbd"],
 "luang-prabang-krallik":["ルアンパバーン王国（ラーンサーンの後継）", "4ab9b939"],
 "luba":["ルバ帝国", "3abb7c04"],
-"lubeck-sehri":["リューベック帝国自由都市", "d2c4b4eb"],
+"lubeck-sehri":["自由ハンザ都市リューベック", "323830ff"],
 "lubnan-cumhuriyeti":["レバノン共和国(独立)", "bddf450e"],
 "lubnan-emirligi":["レバノン首長国(マアン家・シハーブ家)", "386d1e35"],
 "lubnan-kaymakamliklari":["レバノン山二重カーイム・マカーム制(キリスト教徒およびドルーズ派カーイム・マカーム領)", "e164c7b2"],

@@ -1263,7 +1263,7 @@ Ceviri.ekle("nl","devlet",{
 "lozi":["Koninkrijk Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Koninkrijk Luang Prabang (opvolger van Lan Xang)", "4ab9b939"],
 "luba":["Luba-rijk", "3abb7c04"],
-"lubeck-sehri":["Vrije Rijksstad Lübeck", "d2c4b4eb"],
+"lubeck-sehri":["Vrije en Hanzestad Lübeck", "323830ff"],
 "lubnan-cumhuriyeti":["Republiek Libanon (onafhankelijk)", "bddf450e"],
 "lubnan-emirligi":["Emiraat Libanon (Ma'n-dynastie · Shihab-dynastie)", "386d1e35"],
 "lubnan-kaymakamliklari":["Dubbel kaymakamaat van Libanonberg (christelijke en Druzische kaymakamaten)", "e164c7b2"],

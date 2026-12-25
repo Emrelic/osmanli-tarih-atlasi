@@ -1263,7 +1263,7 @@ Ceviri.ekle("sw","devlet",{
 "lozi":["Ufalme wa Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Ufalme wa Luang Prabang (mrithi wa Lan Xang)", "4ab9b939"],
 "luba":["Milki ya Luba", "3abb7c04"],
-"lubeck-sehri":["Jiji Huru la Kifalme la Lübeck", "d2c4b4eb"],
+"lubeck-sehri":["Mji Huru wa Kihansa wa Lübeck", "323830ff"],
 "lubnan-cumhuriyeti":["Jamhuri ya Lebanon (huru)", "bddf450e"],
 "lubnan-emirligi":["Umirati wa Lebanon (Ma'n · Shihab)", "386d1e35"],
 "lubnan-kaymakamliklari":["Kaymakamate Mbili za Mlima Lebanon (Kaymakamate za Wakristo na Wadruze)", "e164c7b2"],

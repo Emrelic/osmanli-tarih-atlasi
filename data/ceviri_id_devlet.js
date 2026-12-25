@@ -1263,7 +1263,7 @@ Ceviri.ekle("id","devlet",{
 "lozi":["Kerajaan Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Kerajaan Luang Prabang (penerus Lan Xang)", "4ab9b939"],
 "luba":["Kekaisaran Luba", "3abb7c04"],
-"lubeck-sehri":["Kota Kekaisaran Bebas Lübeck", "d2c4b4eb"],
+"lubeck-sehri":["Kota Hansa Merdeka Lübeck", "323830ff"],
 "lubnan-cumhuriyeti":["Republik Lebanon (merdeka)", "bddf450e"],
 "lubnan-emirligi":["Emirat Lebanon (Ma'n · Shihab)", "386d1e35"],
 "lubnan-kaymakamliklari":["Dua Kaymakamat Gunung Lebanon (Kaymakamat Kristen dan Druze)", "e164c7b2"],

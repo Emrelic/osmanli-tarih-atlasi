@@ -1263,7 +1263,7 @@ Ceviri.ekle("fa","devlet",{
 "lozi":["پادشاهی لوزی (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["پادشاهی لوانگ پرابانگ (جانشین لان ژانگ)", "4ab9b939"],
 "luba":["امپراتوری لوبا", "3abb7c04"],
-"lubeck-sehri":["شهر آزاد امپراتوری لوبک", "d2c4b4eb"],
+"lubeck-sehri":["شهر آزاد و هانزایی لوبک", "323830ff"],
 "lubnan-cumhuriyeti":["جمهوری لبنان (مستقل)", "bddf450e"],
 "lubnan-emirligi":["امارت لبنان (معنیان · شهابیان)", "386d1e35"],
 "lubnan-kaymakamliklari":["قائم‌مقامی دوگانهٔ جبل لبنان (قائم‌مقامی‌های مسیحی و دُروز)", "e164c7b2"],

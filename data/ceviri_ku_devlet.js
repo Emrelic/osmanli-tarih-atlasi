@@ -1263,7 +1263,7 @@ Ceviri.ekle("ku","devlet",{
 "lozi":["Qraliyeta Lozi (Barotse)", "b184dbbd"],
 "luang-prabang-krallik":["Qraliyeta Luang Prabang (dewamkara Lan Xang)", "4ab9b939"],
 "luba":["Împeratoriya Luba", "3abb7c04"],
-"lubeck-sehri":["Bajarê Azad ê Împeratoriyê yê Lübeckê", "d2c4b4eb"],
+"lubeck-sehri":["Bajarê Azad û Hansayî yê Lübeckê", "323830ff"],
 "lubnan-cumhuriyeti":["Komara Libnanê (serbixwe)", "bddf450e"],
 "lubnan-emirligi":["Mîrektiya Libnanê (Manî · Şîhabî)", "386d1e35"],
 "lubnan-kaymakamliklari":["Du Qaymeqamtiyên Çiyayê Libnanê (Qaymeqamtiyên Xiristiyan û Durzî)", "e164c7b2"],
