@@ -1,0 +1,55 @@
+# BALKAN-KAYNAK-1208 — parti 2 (38 madde)
+
+Veri dosyaları değiştirilmedi. Erişim: web, 8 Aralık 2026.
+Durum: teyit = atlas günü okunan kaynakta var; yalnız yıl = yalnız yıl/ay okundu; çelişki = gün, yıl ya da başlıktaki olgu kaynakla uyuşmuyor; bulunamadı; denenmedi (kaynak biliniyor, okunmadı).
+"Arama özeti" diye geçen bilgi sayfa açılarak okunmadı; dayanak sayılmaz.
+Sayfalar araçla (küçük modelin alıntılayarak özetlediği biçimde) okundu; data'ya alıntı taşınacaksa cümle yerinde doğrulanmalı.
+
+Kısaltmalar: TDV = TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/ + slug · HE = Hrvatska enciklopedija (LZMK), enciklopedija.hr/clanak/ + slug · Fordham = Berlin Antlaşması metni (13 Temmuz 1878), https://sourcebooks.web.fordham.edu/mod/1878berlin.asp · HBL = Hrvatski biografski leksikon, https://hbl.lzmk.hr/clanak/kosace (P. Ćošković, E. Kurtović).
+
+| devlet | atlas t | başlık | önerilen gün | durum | kaynak | not |
+|---|---|---|---|---|---|---|
+| bulgaristan-prensligi | 1878-07-13 | Berlin ile özerk prenslik | 1878-07-13 | teyit | Fordham md. I; TDV bulgaristan (Halaçoğlu/İpşirli, yalnız 1878) | |
+| bulgaristan-prensligi | 1885-09-18 | Doğu Rumeli'yi ilhak | 1885-09-18 | teyit | M. Aydın, "Tophane Konferansı", Tarih Dergisi 53 (2011/1), s.115-174 (pdf s.5), https://dergipark.org.tr/en/download/article-file/102185 ; Belleten, https://belleten.gov.tr/tam-metin/425/tur (yazar okunmadı) | Çift teyit. 6 Eylül Jülyen karşılığı (arama özeti). TDV yalnız yıl. Osmanlı'nın kabulü 1886 (okunmadı) |
+| bulgaristan-prensligi | 1908-10-05 | Bağımsızlık ilanı | 1908-10-05 | teyit | TDV bulgaristan (Kuyucuklu) | Tek okunan kaynak |
+| dubrovnik | 1365-01-01 | I. Murad'a elçi, haraç karşılığı himaye | 1365-01-01 (beyanlı) | çelişki | TDV dubrovnik (Ş. Turan): "Dubrovnik kaynaklarına göre 1365"; TDV vasal: ilişki 1365'e uzanır, en eski tarihli ahidnâme 1430, düzenli yıllık ödeme yaklaşık 1440'tan | Düzenli haraç ve himaye 1365'e bağlanamıyor; başlık yumuşatılmalı ya da beyan edilmeli |
+| dubrovnik | 1458-01-01 | Haraç Fatih döneminde 12.500 flori | 1478-01-01 | çelişki | TDV dubrovnik: 1459'da 1.500 filori; 1478'de gümrükle birleşip 12.500; HE (https://enciklopedija.hr/natuknica.aspx?id=16442): tribut 1458'den, 12.500 dukat 1478'den | İki kaynak aynı: 12.500'ün yılı 1478 |
+| dubrovnik | 1699-01-26 | Karlofça ile Avusturya Dalmaçya'yı aldı | 1699-01-26 | çelişki (başlık) | Gün: HE karlovacki-mir; TDV (Amcazâde Hüseyin Paşa alıntısı). HE karlovacki-mir: Dalmaçya'daki kazanımlar (Knin, Sinj, Vrgorac, Gabela) VENEDİK'in | TDV dubrovnik "Avusturya Dalmaçya'yı ele geçirince" diyor; HE ile çelişiyor. HE: Dubrovnik, Venedik'le temas etmemek için Osmanlı koridorları istedi; "bağ zayıfladı" yargısı ayrıca teyit edilmedi |
+| dubrovnik | 1806-05-27 | Fransız işgali | 1806-05-27 | teyit | TDV dubrovnik; HE id=16442 | Çift teyit. Bir Hırvat makalesi 25 Mayıs diyor (arama özeti) |
+| dubrovnik | 1808-01-31 | Marmont cumhuriyeti ilga etti | 1808-01-31 | teyit | HE id=16442; HE marmont-auguste-frederic-louis-viesse-de | Aynı yayıncı, bağımsız sayılmaz. TDV devletin sonunu 1806'ya bağlıyor |
+| eflak | 1330-11-09 | Basarab I bağımsızlık | 1330-11-09 | yalnız yıl | TDV eflak (K. Karpat): 1330 Posada; https://mek.oszk.hu/02100/02114/html/63.html (1330 seferi) | Savaş 9-12 Kasım diye anılıyor (Iosipescu başlığı vb., arama özeti; okunmadı). Gün teyitsiz |
+| eflak | 1417-01-01 | Osmanlı haraçgüzarlığı | karar gerekli | çelişki | TDV eflak: 1417; TDV vasal: 1394'ten beri vergi; TDV mehmed-i: Neşrî'ye göre Mircea'nın haraç kabulü, 1419 seferi | TDV içinde üç ayrı yıl (1394 / 1417 / 1419). Bağımsız akademik hakem kaynak okunmadı |
+| eflak | 1821-01-01 | Tudor Vladimirescu isyanı | 1821-01-01 | yalnız yıl | TDV eflak; HE vladimirescu-tudor ("1821 başında") | Padeş bildirisi 23 Ocak/4 Şubat 1821 yalnız arama özetinde; okunmadı |
+| eflak | 1859-02-05 | Boğdan'la kişisel birlik | 1859-02-05 | çelişki | TDV eflak: 1859; TDV bogdan: Eflak seçimi "24 Şubat"; HE cuza-alexandru-ioan: 1859 | 24 Ocak (Jülyen) = 5 Şubat (Gregoryen) bilgisi yalnız arama özetinde; TDV'nin "24 Şubat"ı ay hatası olabilir. Rumence akademik kaynak okunmalı |
+| erdel | 1570-08-16 | Speyer ile prenslik statüsü | karar gerekli | çelişki | T. Oborni, Korunk 2007/7, https://epa.oszk.hu/00400/00458/00127/3638.html : antlaşma Aralık 1570; https://mek.oszk.hu/03400/03407/html/103.html : onay 10 Mart 1571 | 16 Ağustos okunan hiçbir sayfada yok (arama özetinde var; Arcanum 403, okunamadı). 1 Aralık 1570 (Kisteleki) arama özeti. "Bağımsız" ifadesi sorunlu: Osmanlı'ya tâbi. TDV erdel Speyer'i anmıyor |
+| erdel | 1571-05-25 | Báthory István voyvoda | 1571-05-25 | teyit | Erdély története, https://mek.oszk.hu/02100/02109/html/93.html ; Fransızca kronolojisi https://mek.oszk.hu/02100/02114/html/261.html ; TDV erdel (1571-1576) | İki mek sayfası aynı eser ailesi. Lehistan krallığı 1576 ayrıca sınanmadı |
+| erdel | 1613-10-23 | Bethlen Gábor tahtta | 1613-10-23 | teyit | https://mek.oszk.hu/03400/03407/html/174.html ; https://mek.oszk.hu/02100/02114/html/261.html ; TDV erdel (1613) | Aynı eser ailesi (History of Transylvania). "Altın çağ" yorum |
+| erdel | 1660-08-27 | Osmanlı Várad'ı aldı | 1660-08-27 | teyit | TDV varad (M. Maxim); Borovszky, Bihar vármegye, https://mek.oszk.hu/09500/09536/html/0005/22.html | Çift teyit. "İzinsiz Polonya seferi" bağı: TDV erdel Lehistan hevesini anıyor, tarih vermiyor. Bir makale 27 Temmuz diyor (arama özeti) |
+| erdel | 1683-09-12 | Viyana bozgunu sonrası Habsburg baskısı | 1683-09-12 | teyit | TDV viyana (K. Beydilli): kuşatma 14 Temmuz-12 Eylül; TDV erdel (1683 bozgunu Erdel'i etkiledi) | Gün Viyana'nın günü; Erdel'e özgü olay değil |
+| hersek | 1435-01-01 | Kosača'nın özerk beyliği | 1435-01-01 | yalnız yıl | HBL; HE kosaca-stjepan-vukcic | 1435'te amcası Sandalj'ın mirasını aldı; "kurdu" ve "doğu Bosna" ifadesi kaynakla birebir değil |
+| hersek | 1448-01-01 | III. Friedrich'ten Herceg unvanı | 1448-10-01 (ay) | çelişki (başlık) | HBL: Ekim 1448'de kendini herceg ilan etti, Friedrich mülklerini onayladı; M. Premović, Hercegovina 3 (2017) 99-115, https://hrcak.srce.hr/clanak/275978 (özet): Ekim 1448 | Unvanı Friedrich'in verdiği okunmadı; TDV bosna-hersek de "kendisini ... ilân eden" |
+| hersek | 1466-01-01 | Stjepan Vukčić öldü | 1466-05-22 | teyit (yıl); gün öneri | HBL: 21 Mayıs vasiyet, ertesi gün öldü | Gün tek okunan kaynakta |
+| hersek | 1482-01-01 | Son Kosača kaleleri (Novi) Osmanlı'da | 1482-01-27 | çelişki | HBL: Novi 27 ya da 28 Ocak 1482'de alındı; TDV bosna-hersek (Djurdjev): "1482 başlarında"; HE kosaca-stjepan-vukcic: Novi 1483 | İki kaynak 1482; atlas yılı korunur. 27/28 belirsizliği beyan edilmeli |
+| hirvatistan-kralligi | 0925-01-01 | Papa mektubunda Tomislav kral | 0925-01-01 | yalnız yıl | https://proleksis.lzmk.hr/48920/ : X. Ioannes ona rex dedi; 925 konsili; unvanı "muhtemelen 925 dolayında" | Mektubun 925 tarihi doğrudan cümlede okunmadı (arama özeti) |
+| hirvatistan-kralligi | 1074-01-01 | Trpimirović kesintisiz ana kolu bitti | 1074-01-01 | yalnız yıl | HE trpimirovici: kesintisiz dizi 1074'e dek | Hanedan II. Stjepan ile 1090'a dek sürdü |
+| hirvatistan-kralligi | 1075-10-08 | Zvonimir Solin'de taç giydi | karar gerekli | çelişki | HE zvonimir: Ekim 1076; https://proleksis.lzmk.hr/51137/ : 1075'ten itibaren hüküm sürdü | Aynı yayıncının iki eseri ayrışıyor. 8 Ekim okunan sayfada yok. 1075 / 1076 hakem araştırması gerekli. Vikipedi dayanağı kaldırılmalı |
+| hirvatistan-kralligi | 1093-01-01 | Petar Snačić kral seçildi | 1093-01-01 | yalnız yıl | M. Ilkić, D. Filipčić, Starohrvatska prosvjeta III/50 (2023), s.285 vd. (pdf s.2), https://hrcak.srce.hr/file/458081 | Vikipedi yerine kullanılabilir |
+| hirvatistan-kralligi | 1102-01-01 | Taç Árpád'lara; şahsi birlik | 1102-01-01 | yalnız yıl | HE koloman (https://enciklopedija.hr/natuknica.aspx?ID=32460) | Kaynak: 1097 Gvozd, 1102 Biograd'da taç. "Şahsi birlik" niteliği tartışmalı (arama özeti) |
+| italyan-karadag | 1942-07-24 | Çetnik/işbirlikçi komitesi kuruldu | — | denenmedi | Okunacak: M. J. Milazzo, The Chetnik Movement and the Yugoslav Resistance (JHU Press), açık erişim https://muse.jhu.edu/book/68487 (kitap sayfası açıldı, PDF indirilmedi) | Arama özetine göre 24 Temmuz Đukanović-Pirzio Biroli ANLAŞMASI'dır ve var olan komiteyi tanır; başlık "komite kuruldu" yanlış olabilir. Vikipedi dayanağı hâlâ tek |
+| karadag | 1516-01-01 | Vladikalık olarak örgütlenme | — | bulunamadı | TDV karadag ve HE Crna Gora'da (https://www.enciklopedija.hr/natuknica.aspx?id=12765) 1516 yok | Arama özetinde Britannica 1519 diyor (okunmadı) |
+| karadag | 1696-01-01 | Petrović-Njegoš kalıtsallaştırdı | 1697-01-01 | çelişki | HE danilo-crnogorski-vladika: 1697'de seçildi, halefini belirleme hakkı sağladı; HE petrovici-njegosi: hanedan 1697-1918 | Kalıtsallaşmanın yılı verilmiyor; 1697 Danilo'nun seçilme yılı |
+| karadag | 1852-01-01 | Laik kalıtsal prenslik | 1852-01-01 | yalnız yıl | HE Crna Gora id=12765: Danilo 1852'de knez ilan etti; TDV karadag (Moačanin): "II. Danilo (1852-1860)" | Numaralama farkı: TDV II. Danilo, HE'de Danilo I |
+| karadag | 1858-05-13 | Grahovo zaferi | 1858-05-13 | teyit | Z. Gölen, Belleten 78/282 (2014), https://belleten.gov.tr/tam-metin/209/tur : savaş 11-13 Mayıs; TDV karadag (1858) | 13 Mayıs savaşın son günü. "Sınırlarını genişletti" 1858-60 sınır tespitiyle |
+| karadag | 1878-07-13 | Berlin'de bağımsızlık | 1878-07-13 | teyit | Fordham md. XXVI; TDV karadag | |
+| karadag | 1910-08-28 | I. Nikola kral | 1910-08-28 | yalnız yıl | HE nikola-i-petrovic-njegos; HE Crna Gora; https://proleksis.lzmk.hr/16175/ | 28 Ağustos yalnız arama özetlerinde (DergiPark özeti, Britannica); Britannica 403 |
+| karadag | 1912-10-08 | Osmanlı'ya savaş ilanı | 1912-10-08 | teyit | TDV balkan-savasi (C. Küçük) | Tek okunan kaynak |
+| karadag | 1918-11-26 | Podgorica Meclisi birleşme | 1918-11-26 | teyit | HE Crna Gora id=12765: 26 Kasım 1918 | TDV yugoslavya "26 Ekim 1918" diyor (ay hatası görünüyor). İkinci bağımsız teyit okunmadı (1914-1918-online bot koruması, okunamadı) |
+| romanya | 1859-02-05 | Cuza önderliğinde birleşme | 1859-02-05 | çelişki | TDV bogdan ("24 Şubat"); TDV romanya (1859-1862); HE cuza-alexandru-ioan (1859) | eflak 1859 satırıyla aynı sorun |
+| romanya | 1877-05-21 | Bağımsızlık ilanı | 1877-05-21 | teyit | TDV romanya (M. Maxim): 9 Mayıs 1877 | 9 Mayıs Jülyen = 21 Mayıs Gregoryen (çeviri bizim; ic_not'ta iki gün yazılmalı). Tek kaynak |
+| romanya | 1878-07-13 | Berlin'de tanınma | 1878-07-13 | teyit | Fordham md. XLIII; TDV romanya | Tanıma koşulluydu (md. XLIII sonrası koşullar) |
+
+## Borç
+
+- Okunmadı: Milazzo (açık erişim PDF); Posada günü için Iosipescu; Padeş 1821; Cuza seçim günü için Rumence akademik kaynak; Zvonimir 1075/1076 ve Speyer günü için hakem kaynak; Karadağ 1910 günü.
+- Okunamadı: Arcanum (403), Britannica (403), 1914-1918-online (bot koruması), Avalon Berlin sayfası (404; Fordham kullanıldı).
+- Araç iki makale PDF'ini kendiliğinden oturum önbelleğine kaydetti (hrcak 458081, DergiPark 102185); metin oradan okundu, depoya dosya girmedi.
