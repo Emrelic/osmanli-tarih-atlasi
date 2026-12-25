@@ -6752,7 +6752,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"avustralya", ad:"Avustralya Milletler Topluluğu", tur:"cumhuriyet", bolge:"okyanusya",
-  f:"1901-01-01", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Melbourne → Canberra",
+  f:"1901-01-01", ic_not_f:"Boyama ölçütü FİİLÎ denetimdir: Topluluk hukuken bütün kıtada egemenlik iddia eder, ama atlas iç kesimde yalnız yerleşim/karakol peteklerini boyar; denetimin dışındaki çöl alanları Aborijin topluluk kayıtlarına bırakılmıştır (#346).", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Melbourne → Canberra",
   ozet:"Altı ayrı İngiliz kolonisinin federasyonuyla kurulan, İngiliz Milletler Topluluğu içinde özerk dominyon. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"avustralya",
   kronoloji:[
@@ -30393,7 +30393,7 @@ window.DEVLETLER = [
   ic_not_f:"f = ATLAS UFKU, kuruluş yılı DEĞİL; topluluğun kökeni bu künyede iddia edilmez.",
   ic_not_t:"topluluk atlas ufkunda sürüyor; bitiş yazılmadı — ilk temas/sömürge iddiası siyasî bitiş sayılmadı (HAVVA kararı, 18 Kasım 2026).",
   ozet:"Büyük/Küçük Kum, Gibson ve Büyük Victoria çöllerinin göçebe toplulukları. Merkezî devlet kaydı yok; klan/band/köy düzeyinde örgütlü topluluk alanı (halk sahası).",
-  kaynak:"AIATSIS, 'Map of Indigenous Australia' (aiatsis.gov.au) ve 'Our Societies' (lryb.aiatsis.gov.au): Aborijin toplumları devletsiz, klan/soy grupları ve akrabalık yükümlülükleriyle örgütlü ayrı dil toplulukları olarak tarif edilir. Grup adları yerleşim kayıtlarındaki bölgesel atıftan devralındı; AIATSIS sayfaları BU TURDA AÇILMADI (önceki oturum alıntısı).",
+  kaynak:"AIATSIS, 'Map of Indigenous Australia' (aiatsis.gov.au) ve 'Our Societies' (lryb.aiatsis.gov.au): Aborijin toplumları devletsiz, klan/soy grupları ve akrabalık yükümlülükleriyle örgütlü ayrı dil toplulukları olarak tarif edilir. Grup adları yerleşim kayıtlarındaki bölgesel atıftan devralındı; AIATSIS sayfaları BU TURDA AÇILMADI (önceki oturum alıntısı). 1914 durumu için ek kaynak (okundu): Peter Burke, 'The Enigma of Traditional Western Desert Land Tenure', Law's Anthropology (ANU E Press, 2011), s.175-176, 185: Batı Çölü ortak dilli tek bir kültür bloğudur; Elkin 1930'da, Tindale 1933'te çöl halkını bağımsız göçebe avcı-toplayıcı ve beyazlarla sınırlı temaslı buldu, son aile 1984'te çölden çıktı (Myers 1986); Berndt 1959: diyalekt-grubu 'kabile'nin sosyolojik karşılığı ve kesin sınırı yoktur, gruplar akışkandır => 1914'te fiilî egemenlik sömürge idaresinde değildi, sınır bölge-düzeyinde yaklaşıklıktır.",
   kronoloji:[] },
 { id:"orta-avustralya-aborijin", ad:"Orta Avustralya Aborijin Toplulukları (Arrernte · Wangkangurru · Warlpiri)", tur:"devlet", bolge:"okyanusya",
   f:"1281-01-01", t:"2000-12-31", baskent:"—", boya_gerekli:true,
