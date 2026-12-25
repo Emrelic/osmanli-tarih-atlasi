@@ -512,7 +512,7 @@ body {
 
 /* İSTATİSTİK BİLDİRİMİ (js/ziyaret.js) — tek başına: ekranın altında koyu şerit. */
 #ka-cerez {
-  position: fixed; left: 10px; right: 10px; bottom: 14px; margin: 0 auto; z-index: 2147483000;
+  position: fixed; left: 10px; right: 10px; bottom: 14px; margin: 0 auto; z-index: 55; /* 25 Aralık: uçuş/ayar pencereleri (60) üstte; eskiden 2147483000 onları örtüyordu */
   max-width: 560px; box-sizing: border-box; background: #1c1f26; color: #eef0f4;
   border: 1px solid #3a4150; border-radius: 10px; padding: 12px 14px;
   font: 13px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.45);
@@ -1334,8 +1334,6 @@ body {
   gap: 1px; white-space: nowrap; flex: 0 0 auto;
 }
 #ucus-grup { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; white-space: nowrap; }
-#ucus-kontrol { display: flex; align-items: center; gap: 3px; cursor: pointer; font-size: 12px; }
-#ucus-kip { font-size: 11px; padding: 1px 4px; }
 /* 24 Kasım 2026 — kip kutusu + ⚙ TEK düğme oldu: "✈ Uçuş ayarları" (+ kipi gösteren nokta). */
 #zamanbar #btn-ucus-ayar {
   width: auto; padding: 0 9px; font-size: 12px; line-height: 1; white-space: nowrap;
@@ -1540,7 +1538,6 @@ body {
    Uçuş grubu ikinci satırın en sağına yaslı. */
 #zamanbar > #zaman-sarmal { flex: 1 1 100%; padding: 0 4px; }
 #zamanbar > #ucus-grup { margin-left: auto; }
-#zamanbar #ucus-kip { max-width: 90px; }
 #zaman { width: 100%; margin: 0; accent-color: var(--osmanli-kirmizi); height: 5px; }
 /* Çağ ekseni — ana çubuk ve yerleşim çubuğu ortak (js/app.js `zamanEksenDoldur`).
    Yazılar `left:%` ile ölçekteki GERÇEK konumda; ilk/son kenara yaslanır. */
@@ -3604,6 +3601,13 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
   cursor: pointer;
   white-space: nowrap;
 }
+#katman-grup label[hidden] { display: none; }   /* AYAR-DUZELTME-1225: `display:flex` hidden'ı ezmesin (Dolgu) */
+#katman-gelismis > summary { cursor: pointer; padding: 5px 8px; font-size: 11px; color: rgba(247, 241, 227, 0.7); }
+#katman-gelismis[open] > summary { color: #f7f1e3; }
+#btn-zoom[hidden] { display: none; }
+/* Uçuş ayarları: seçili kipte işe yaramayan kontroller (js/app.js `ucusGriGuncelle`) */
+.ayar-satir.ayar-gri { opacity: 0.42; }
+.ayar-satir.ayar-gri label { cursor: not-allowed; }
 #katman-grup label:hover { background: rgba(247, 241, 227, 0.09); }
 #katman-grup input { margin: 0; cursor: pointer; }
 /* ① Altlık seçicisi — kutuların hizasında dursun, satırı büyütmesin.

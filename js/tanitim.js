@@ -72,7 +72,7 @@
                  ["Bölge seçici", "Anadolu, Rumeli, Kafkasya… Seçilen bölgeye yakınlaşır."]] } },
     { hedef: ["#mg-topluluk"], ac: true, baslik: "Butonlar: Topluluk ve bilgi",
       m: [["💬 Forum", "Kahvehane: tarih forumu."],
-          ["ⓘ Kaynaklar", "Altlık harita, veri ve lisans atıfları. Maddelerin kaynakları Dizin içindeki Kaynaklar sekmesindedir."]] },
+          ["ⓘ Atıf ve lisans", "Altlık harita, veri ve lisans atıfları. Maddelerin kaynakları 📖 Kaynakça düğmesinde ve Dizin içindeki Kaynaklar sekmesindedir."]] },
     { hedef: ["#btn-panel"], baslik: "⇥ Daralt / Kapat / Genişlet",
       p: ["Sağdaki kronoloji sütununun genişliğini ayarlar. Her basışta sırayla: geniş, dar, kapalı, yeniden geniş.",
           "Düğmenin üstünde, basınca gideceği hâl yazar: Daralt, Kapat ya da Genişlet. Haritayı büyütmek için sütunu kapatın; aynı düğmeyle geri açılır."] },
