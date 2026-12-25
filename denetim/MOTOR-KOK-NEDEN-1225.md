@@ -100,6 +100,21 @@ kapsama alınır (18 kayıt). Dolgunun hattı aşması aynı duvarla kesilir.
 - **Emre'nin 21.12.2026 çöl kuralıyla uyum:** belgeli sınır çağında çöl belgeye göre bölünür; hat yoksa
   5 günlük tavan aynen kalır. Ç1 yalnız hat olan yerde çalışır.
 
+### Ç2'nin temeli — hazır yama `MOTOR_DEVIR_ETIKET` (postit-376 oturumu, 25.12.2026)
+Aynı kusurun birinci yarısı (`maximum_filter`, `:6440`) postit-376 oturumunda bağımsız bulundu ve yaması hazır:
+dal `origin/postit-376` (253887045), `denetim/MOTOR-DEVIR-ETIKET-1225.diff`, bayrak `MOTOR_DEVIR_ETIKET=1`.
+Yama boş hücreyi indisi en büyük komşuya değil, ızgaranın o günkü gerçek sahibine, o da yoksa en yakın etikete
+(≤ 4,3 hücre) verir. O oturumun ölçümü: Balkan penceresi 1453 kopuk parça 23 → 6, Belgrad 8 → 0; dünya
+ölçeğinde sınanmadı, ~18 km² boyasız kalıyor. Emre "Katılsın" dedi; bir sonraki tam inşaya girer.
+- **Çakışma:** aşağıdaki Ç2 aynı işleve (`petek_epok`, `:6436-6445`) ve `_yr_etiket_poligon`a dokunur. Ç2 bu
+  yamanın YERİNE değil ÜSTÜNE yazılır: önce yama uygulanır, Ç2 diff'i yamalı ağaçtan üretilir, bayrağı
+  `MOTOR_DEVIR_ETIKET=1`i şart koşar. İki yama ayrı ayrı `git apply` ile temiz geçmeli.
+- **Ç2'den geriye kalan iş:** yama etiketi düzeltir, geometriyi düzeltmez. Devredilen pay hâlâ ham 0,05°
+  hücreden kurulup yalnız `coverage_simplify` görüyor (basamaklı kenar, ızgara düğümünde köşe). Alt-hücre
+  bisektör bu ikinci yarıdır; gerekip gerekmediği yama girdikten sonraki koşuda "0,05° ızgarada köşe oranı"
+  (bugün %80-85) ölçülerek karar verilir.
+- **Ç1 ile çakışma yok:** Ç1 `arac/dolgu.py`dedir, `uret_petek.py`ye dokunmaz.
+
 ### Ç2 — Epok devrinde ham ızgara yerine alt-hücre bisektör
 Devredilen pay hücre etiketinden değil, iki tarafın maliyet alanının farkından (sıfır eşyükseltisi) çizilir;
 `maximum_filter` yerine en ucuz komşu. Motor eşyükseltiyi 40 saat tavanında zaten kullanıyor (`contourpy`).
