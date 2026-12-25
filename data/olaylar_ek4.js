@@ -98,7 +98,7 @@ window.OLAYLAR_EK4 = [
   // `odak_kimlik` madde GÜNÜNDE o kimliğe ait atlas noktalarının kutusunu
   // kurar. Ölçüldü (1816-09-01): 14 yerleşim · kutu [40.65, 21.94, 50.56, 28.65]
   // (künye `harita:"suud"` olduğu için `s:"suud"` kayıtları da eşleşiyor).
-{ taraflar: ["osmanli"], kimlik:"m-014828","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1818-09-09", k:"fetih", etiket:["toprak-kazanc","konu-askeri"], b:"Dir'iye düştü — ilk Suûdî Devleti sona erdi", gun:"9 Eylül 1818", yer:"Dir'iye, Necid",
+{ taraflar: ["osmanli"], kimlik:"m-014828","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1818-09-09", k:"fetih", etiket:["toprak-kazanc","konu-askeri"], b:"Dir'iye düştü — ilk Suûdî Devleti sona erdi", gun:"9 Eylül 1818", yer:"Dir'iye, Necid, Buraydâ (Kasîm), Cübeyl, Dilem (Harc), Havta (Havtat Benî Temîm), Hurma (Tâif doğusu), Katîf, Lahsa, Leylâ (Eflâc), Menfûha, Necid içi, Nefud çölü, Riyad, Türabe, Ukayr (Uceyr), Uneyze, Şakrâ",
   kisiler:"İbrâhim Paşa (Kavalalı), Abdullah b. Suûd",
   d:"Altı ay süren kuşatmanın ardından Dir'iye teslim oldu ve yıkıldı. Emîr Abdullah b. Suûd İstanbul'a gönderilerek idam edildi. Osmanlı bayrağı Arabistan'ın içlerinde ilk defa bu kadar derine ulaştı; Necid garnizonu 1824'e kadar kaldı. Aynı tarihte katılan öteki yerler: Dir'iye (Necid).", ic_not_d:"eski ifade: Aynı tarihte haritaya katılan diğer yerleşimler:",
   kaynak:"diriye", duygu:["🎉"], yer_id:"Dir'iye (Necid)" },
