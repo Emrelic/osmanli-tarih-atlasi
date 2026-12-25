@@ -15,6 +15,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ceviri as C
 
 
+_LAT = r"[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ'’\-]*"
+SERI = re.compile(r"(?<![A-Za-zÀ-ɏ'’\-])" + _LAT + r"(?: " + _LAT + r"){2,}")
+
+
 def diller():
     return sorted({re.match(r"ceviri_([a-z]+)_", f).group(1) for f in os.listdir(C.DATA)
                    if re.match(r"ceviri_[a-z]{2}_(olay|devlet|arayuz)", f)})
@@ -51,7 +55,27 @@ def main():
             if not k:
                 continue
 
+            # Hız: tüm kurallar "kelime" ise TEK birleşik regex (839 kural × 11 bin alan yavaştı)
+            basit = [r for r in kurallar if r.get("kelime") and not r.get("onek") and not r.get("id")
+                     and r.get("tur", t) == t]
+            hepsi_basit = a.kural == "sozluk" and basit and len(basit) == len(kurallar)
+            if hepsi_basit:
+                sz = {r["eski"]: r["yeni"] for r in basit}
+                kalip = re.compile(r"(?<![A-Za-zÀ-ɏ'’\-])(" + "|".join(
+                    re.escape(x) for x in sorted(sz, key=len, reverse=True)) +
+                    r")(?![A-Za-zÀ-ɏ\-]|['’][A-Za-zÀ-ɏ])")
+
             def f(id_, m):
+                if hepsi_basit:
+                    # Başlık/eser adı koruması: ≥3 ardışık Latin sözcükten oluşan dizi (ör. «TDV İslâm
+                    # Ansiklopedisi», «Nizâm-ı Cedîd Risalesi») KARIŞIK yazıya girmesin: o dizi olduğu gibi kalır.
+                    seri = [(x.start(), x.end()) for x in SERI.finditer(m)]
+                    def _d(mm):
+                        if any(b <= mm.start() < e for b, e in seri):
+                            return mm.group(0)
+                        return sz[mm.group(1)]
+                    y = kalip.sub(_d, m)
+                    return y if y != m else None
                 if a.kural == "kacis":
                     return m.replace('\\"', '"') if '\\"' in m else None
                 y = m
