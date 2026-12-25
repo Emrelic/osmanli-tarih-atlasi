@@ -100,6 +100,46 @@ kapsama alınır (18 kayıt). Dolgunun hattı aşması aynı duvarla kesilir.
 - **Emre'nin 21.12.2026 çöl kuralıyla uyum:** belgeli sınır çağında çöl belgeye göre bölünür; hat yoksa
   5 günlük tavan aynen kalır. Ç1 yalnız hat olan yerde çalışır.
 
+#### Ç1 UYGULANDI — `arac/dolgu.py`, bayrak `MOTOR_DOLGU_DAYAMA=1` (Emre kararı 25.12.2026: "Ç1 dolguda")
+
+- **Ne yazıldı:** `_dayama_hatlar` (hatları ve yaka şeritlerini kurar), `_hatta_dayama` (kesit başına parçalar),
+  `dayama_ozeti`; `kesit_dolgu_cagli` bayrak açıkken kesidin dolgusuna dayama parçalarını ekler. Yeni cins
+  `hat-dayama`. **Bayrak kapalıyken hiçbir satırı koşmaz, çıktı eskisiyle aynıdır.** Motor tuz dosyalarına
+  (`uret_petek.py`, `renkler.py`, `girdi.py`, `motor_onbellek.py`) dokunulmadı; gövde (A) değişmez, tam koşu
+  gerekmez, yalnız dolgu yeniden üretilir.
+- **Kural:** o gün geçerli C/D/E/F hattının bir yakasında, hatta değen ve o yakanın devletinin gövdesine ya da
+  dolgusuna değen sahipsiz kara parçası o devlete verilir (derinlik tavanı `MOTOR_DOLGU_DAYAMA_KM`, varsayılan
+  250 km). Başka devletin gövdesine/dolgusuna yazmaz; devletin taraf olduğu öteki hatların karşı yakasına geçmez;
+  engel noktası (kabile/devletsiz yerleşim) taşıyan parça verilmez; iki şerit aynı toprağı isterse parça hattı daha
+  yakın olana gider. Sonra devletin kendi toprağıyla tamamen çevrili kalan, içinde başka devlet olmayan delik de
+  o devlete verilir (çöl kuralı ③). Osmanlı taraflı hatlar dahildir (A'nın "v1 kapsam dışı" atlaması burada yok).
+- **Ölçüm (`sina_dayama.py`, koşu-1224 çıktısı, 1999-12-10, bütün dünya, 514 hat, 383.396 km hat-yaka):**
+
+  | | değiyor | boşluk | taşma | boşluğun sahipsiz kısmı | başkasının toprağı |
+  |---|---|---|---|---|---|
+  | önce (A+B) | %80,0 | %18,5 | %1,1 | 54.312 km | 16.678 km |
+  | sonra (A+B+dayama) | %90,3 | %8,1 | %1,2 | 14.699 km (%3,8) | 16.297 km (%4,3) |
+
+  225 parça, 4.973.114 km² (48'i kapalı delik, 592.565 km²); yeni parça × (A∪B) binme 0,0 km², yeni × yeni
+  0,8 km²; hata 0. Boşluk derinliği >50 km olan uzunluk 31.501 km → 5.687 km.
+  Görsel: `sahra-1999-dolgu-dayama.png` (sol önce, sağ sonra; Moritanya–Mali–Cezayir).
+- **Kalan %8,1'in yarısı dolguyla kapanmaz:** 16.297 km'de hattın o yakasında BAŞKA devletin toprağı duruyor
+  (komşu hattı aşmış ya da hat ile gövde uyuşmuyor); bu A'nın kesme adımının ya da hat/yerleşim verisinin işi.
+  Sahipsiz kalan 14.699 km: gövdesi şeride hiç ulaşmayan yaka (250 km'den uzak), 25 km² eşiğinin altındaki
+  kırıntı ve engelli parçalar (ayrıştırılmadı).
+- **Süre:** ilk kesit 119 sn (hat başına fark alma), aynı gövdelerle ikinci çağrı 0,6 sn (ezber; sonuç aynı).
+  Tam dolgu koşusuna eklediği süre **ölçülmedi**; tahmin: gövdesi değişen hat-yaka başına bir hesap, kesitlerin
+  çoğu ezberden.
+- **Bilinen sınırlar:** ① hat okuma ve yaka şeridi mantığı `uret_petek.py:_dg_duvar_hazirla`nın kopyasıdır
+  (tuz dosyasına dokunmamak için); bir sonraki tam inşada tek yere indirilmeli. ② Dayama kesit önbelleğine
+  girmez, `KURAL_SURUM` değişmedi (kapalı çıktı aynı kalsın diye); açık koşuda her kesitte yeniden hesaplanır.
+  ③ Sınavda Osmanlı gövdesi (`donemler`) okunmadı; Osmanlı taraflı hat 1999'da yok, 1914 öncesi ölçülmedi.
+  ④ Tek yanlı tampon keskin dönemeçte şeridin dışına taşabilir; taşma %1,1 → %1,2 bunun ölçüsü.
+  ⑤ Arayüz (`js/app.js`) cinsi yalnız özellik olarak taşır; `hat-dayama` için ayrı gösterim yok, gerekmez.
+- **Yayına giden yol (Emre onayı gerekir, bu dalda yapılmadı):** dolgu, koşu makinesinde
+  `MOTOR_DOLGU_DAYAMA=1` ile yeniden üretilir (`anlik_kos` ya da koşu bayrağı), `hat_olc.py` ile ölçülür,
+  sonra iniş zinciri. `denetle` bu dalda koşturulmadı.
+
 ### Ç2'nin temeli — hazır yama `MOTOR_DEVIR_ETIKET` (postit-376 oturumu, 25.12.2026)
 Aynı kusurun birinci yarısı (`maximum_filter`, `:6440`) postit-376 oturumunda bağımsız bulundu ve yaması hazır:
 dal `origin/postit-376` (253887045), `denetim/MOTOR-DEVIR-ETIKET-1225.diff`, bayrak `MOTOR_DEVIR_ETIKET=1`.

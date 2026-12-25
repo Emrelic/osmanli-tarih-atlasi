@@ -1958,7 +1958,367 @@ def _cakisma_denetle(parcalar, govdeler=None):
     return n, km
 
 
+# ═══════════════════════════════════════════════════════════
+# 🧭 HAT-DAYAMA-1225 (Emre 25 Aralık 2026, "Ç1 dolguda") — denetim/MOTOR-KOK-NEDEN-1225.md
+# ═══════════════════════════════════════════════════════════
+# KUSUR (ölçüldü, koşu-1224): A'nın sınır kısıtı hattı aşan gövdeyi KESER ama hatta ulaşmayan gövdeyi
+# hatta kadar DOLDURMAZ. 1999-12-10'da hat-yaka uzunluğunun %18,5'inde (A+B) boya hatta gelmiyor.
+# ÇARE: o gün geçerli C/D/E/F hattının bir yakasında, hatta DEĞEN ve o yakanın devletinin gövdesine
+# (ya da dolgusuna) DEĞEN sahipsiz kara parçası o devlete verilir. Cins: "hat-dayama".
+#   • Yalnız SAHİPSİZ toprağa yazar: A gövdelerine ve öteki dolgu parçalarına dokunmaz.
+#   • Derinlik tavanı `MOTOR_DOLGU_DAYAMA_KM` (varsayılan 250 = dolgu duvarı tamponu).
+#   • Devletin TARAF olduğu hiçbir hattın karşı yakasına geçmez.
+#   • Kabile/devletsiz engel noktası taşıyan parça verilmez (sayılır).
+#   • İki hattın şeridi aynı toprağı isterse parça, HATTI DAHA YAKIN olana gider (parça bütün verilir).
+# Hat kaynağı ve yaka geometrisi motorun `_dg_duvar_hazirla`sıyla AYNI (d_sinirlar*, node okuması,
+# km uzayında tek yanlı tampon, tâbi süzgeci). Burada yeniden kuruluyor çünkü motor dosyası tuzdur;
+# iki kopya ayrışırsa dayama ile duvar farklı hat görür — bir sonraki tam inşada tek yere indirilmeli.
+# 🔴 VARSAYILAN KAPALI (`MOTOR_DOLGU_DAYAMA=1`). Kapalıyken bu bloğun hiçbir satırı koşmaz ⇒ çıktı
+#    BİT BİT eski. Kesit önbelleğine GİRMEZ (önbellekten dönen kesidin üstüne her seferinde hesaplanır).
+DAYAMA = os.environ.get("MOTOR_DOLGU_DAYAMA") == "1"
+DAYAMA_KM = float(os.environ.get("MOTOR_DOLGU_DAYAMA_KM", "250") or "250")
+DAYAMA_SINIF = ("C", "D", "E", "F")
+DAYAMA_CINS = "hat-dayama"
+if DAYAMA and DAYAMA_CINS not in CINSLER:
+    CINSLER = CINSLER + (DAYAMA_CINS,)      # yalnız açıkken: kapalı koşunun özet satırı aynen kalır
+_DY_HATLAR = None
+_DY_EZBER = {}        # (hat, yaka, şeride değen gövde/dolgu özetleri, taraf hatları, engel, eşik) → parçalar
+_DY_SAYAC = {"kesit": 0, "hat_gun": 0, "parca": 0, "km2": 0.0, "engel_n": 0, "cekisme_n": 0,
+             "govdesiz_yaka": 0, "hata": 0}
+
+
+def _dy_pad(s):
+    if not isinstance(s, str) or not s or s[0] == "-":
+        return s
+    y, ayr, kal = s.partition("-")
+    return (y.zfill(4) + ayr + kal) if (y.isdigit() and len(y) < 4) else s
+
+
+def _dayama_hatlar():
+    """Hatları BİR KEZ kurar: [{id,f,t,ks,kg,hat,yaka:{ks:…,kg:…},tabi:[…]}]. Elenen sebebiyle basılır."""
+    global _DY_HATLAR
+    if _DY_HATLAR is not None:
+        return _DY_HATLAR
+    import re
+    import subprocess
+    from shapely.affinity import affine_transform
+    from shapely.geometry import LineString, MultiLineString
+    import girdi
+    from renkler import BOYALAR
+    _DY_HATLAR = []
+    idx = io.open(os.path.join(KOK, "index.html"), encoding="utf-8").read()
+    dos = sorted({os.path.join(KOK, *m.split("/")) for m in re.findall(r'src="(data/d_sinirlar[^"?]*)', idx)})
+    if not dos:
+        raise SystemExit("MOTOR_DOLGU_DAYAMA=1 ama index.html'de d_sinirlar dosyası YOK")
+    js = ("global.window={};for(const f of %s)eval(require('fs').readFileSync(f,'utf8'));"
+          "process.stdout.write(JSON.stringify(Object.values(window).filter(Array.isArray).flat()"
+          ".filter(r=>r&&r.id&&r.hat&&r.hat.length)));" % json.dumps(dos))
+    c = subprocess.run(["node", "-e", js], capture_output=True, encoding="utf-8", timeout=300)
+    if c.returncode != 0 or not c.stdout.strip():
+        raise SystemExit("MOTOR_DOLGU_DAYAMA=1: d_sinirlar okunamadı (node): " + (c.stderr or "").strip()[-300:])
+    ham = json.loads(c.stdout)
+    # künye: boya anahtarı ve Osmanlı'ya tâbi pencereler. Motor koşusunda `girdi.DATA` anlık görüntüye
+    # çevrilmiştir ve devletler.js orada yoktur ⇒ gerçek data/ ile okunur, sonra geri konur.
+    _eski = girdi.DATA
+    girdi.DATA = os.path.join(KOK, "data")
+    try:
+        kunye = girdi.oku_devletler()
+    finally:
+        girdi.DATA = _eski
+    alt, tabi = {}, {}
+    for k in kunye:
+        if k.get("id") and k.get("harita"):
+            alt[k["id"]] = k["harita"]
+        if k.get("id") and isinstance(k.get("tabi"), list):
+            pp = [(_dy_pad(p.get("f") or "-9999"), _dy_pad(p.get("t") or "9999"))
+                  for p in k["tabi"] if isinstance(p, dict) and p.get("ust") == "osmanli"]
+            if pp:
+                tabi[k["id"]] = pp
+
+    def bk(p):
+        if p in ("osmanli", "OSMANLI"):
+            return "OSMANLI"
+        if p in BOYALAR:
+            return p
+        a = alt.get(p)
+        return a if a in BOYALAR else p
+
+    atla = {}
+    for r in ham:
+        sn = r.get("sinif") or r.get("kategori") or "?"
+        if sn not in DAYAMA_SINIF:
+            atla["sınıf kısıt değil"] = atla.get("sınıf kısıt değil", 0) + 1
+            continue
+        tf = r.get("taraflar") or []
+        sol = r.get("sol_taraf")
+        if len(tf) != 2 or not sol or sol not in tf or tf[0] == tf[1]:
+            atla["iki taraflı değil / sol_taraf boş"] = atla.get("iki taraflı değil / sol_taraf boş", 0) + 1
+            continue
+        sag = tf[1] if tf[0] == sol else tf[0]
+        ks, kg = bk(sol), bk(sag)
+        if ks == kg:
+            atla["aynı taraf"] = atla.get("aynı taraf", 0) + 1
+            continue
+        f, t = _dy_pad(r.get("f") or "-9999"), _dy_pad(r.get("t") or "9999")
+        try:
+            if _gk(t) <= _gk(f):
+                atla["ters pencere"] = atla.get("ters pencere", 0) + 1
+                continue
+        except Exception:
+            atla["tarih okunamadı"] = atla.get("tarih okunamadı", 0) + 1
+            continue
+        h = r["hat"]
+        p = h if isinstance(h[0][0], list) else [h]
+        p = [q for q in p if len(q) >= 2]
+        if not p:
+            atla["geometri yok"] = atla.get("geometri yok", 0) + 1
+            continue
+        xs = [q[0] for pp in p for q in pp]
+        ys = [q[1] for pp in p for q in pp]
+        lon0, lat0 = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+        ka = 111.32 * math.cos(math.radians(lat0))
+        M = [ka, 0, 0, 111.32, -lon0 * ka, -lat0 * 111.32]
+        Mi = [1 / M[0], 0, 0, 1 / M[3], -M[4] / M[0], -M[5] / M[3]]
+        try:
+            def tp(w):
+                return _temiz(unary_union([_temiz(affine_transform(LineString(q), M).buffer(w, single_sided=True))
+                                           for q in p]))
+            sy = _temiz(affine_transform(tp(DAYAMA_KM), Mi))        # SOL yaka (sol_taraf'ın)
+            gy = _temiz(affine_transform(tp(-DAYAMA_KM), Mi))       # SAĞ yaka
+        except Exception as e:
+            atla["geometri hatası"] = atla.get("geometri hatası", 0) + 1
+            print("  ⚠️ HAT-DAYAMA: %s KURULAMADI (%s: %s)" % (r.get("id"), type(e).__name__, str(e)[:80]))
+            continue
+        _DY_HATLAR.append({"id": r.get("id"), "f": f, "t": t, "ks": ks, "kg": kg,
+                           "hat": MultiLineString(p) if len(p) > 1 else LineString(p[0]),
+                           "yaka": {ks: sy, kg: gy},
+                           "tabi": tabi.get(sol, []) + tabi.get(sag, [])})
+    print("  🧭 HAT-DAYAMA: AÇIK · %d hat dosyası · %d hat (%s) · derinlik %g km · elenen: %s" % (
+        len(dos), len(_DY_HATLAR), "+".join(DAYAMA_SINIF), DAYAMA_KM,
+        " · ".join("%s %d" % kv for kv in sorted(atla.items())) or "yok"), flush=True)
+    return _DY_HATLAR
+
+
+def _hatta_dayama(tarih, govdeler, parcalar, kara_hazir, engel=None):
+    """`tarih` günü geçerli hatlar için dayama parçaları: [{"kim", "cins": "hat-dayama", "g"}].
+    `govdeler` = [(kim, g, …)] A gövdeleri · `parcalar` = bu kesidin öteki dolgu parçaları (YALNIZ okunur)."""
+    hl = _dayama_hatlar()
+    ag = _gk(tarih)
+    ak = [L for L in hl if _gk(L["f"]) <= ag < _gk(L["t"])
+          and not any(_gk(f) <= ag < _gk(t) for f, t in L["tabi"])]
+    if not ak:
+        return []
+    _DY_SAYAC["kesit"] += 1
+    _DY_SAYAC["hat_gun"] += len(ak)
+    # dolu toprak: A gövdeleri + bu kesidin dolgu parçaları; kim → kendi geometrileri
+    dolu, dolu_kim, kimin = [], [], {}
+    for x in govdeler:
+        g = x[1]                              # nesne AYNEN: `_oz` ezberi kimlikle çalışır
+        if g is not None and not g.is_empty:
+            dolu.append(g)
+            dolu_kim.append(x[0])
+            kimin.setdefault(x[0], []).append(g)
+    for pc in parcalar:
+        if not pc["g"].is_empty:
+            dolu.append(pc["g"])
+            dolu_kim.append(pc["kim"])
+            kimin.setdefault(pc["kim"], []).append(pc["g"])
+    if not dolu:
+        return []
+    d_agac = STRtree(dolu)
+    k_agac = {k: (STRtree(v), v) for k, v in kimin.items()}
+    _eng_oz = _oz(engel) if engel is not None else "-"
+    _taraf_hat = {}
+    for L in ak:
+        for _k in (L["ks"], L["kg"]):
+            _taraf_hat.setdefault(_k, []).append(str(L["id"]))
+    _taraf_hat = {k: tuple(sorted(v)) for k, v in _taraf_hat.items()}
+    # devletin TARAF olduğu hatların karşı yakası (geçilmez)
+    karsi = {}
+    for L in ak:
+        karsi.setdefault(L["ks"], []).append(L["yaka"][L["kg"]])
+        karsi.setdefault(L["kg"], []).append(L["yaka"][L["ks"]])
+    istek = []                               # (kim, hat sırası, parça)
+    for hi, L in enumerate(sorted(ak, key=lambda L: str(L["id"]))):
+        for kim in (L["ks"], L["kg"]):
+            if kim not in k_agac:
+                _DY_SAYAC["govdesiz_yaka"] += 1
+                continue
+            try:
+                y = L["yaka"][kim]
+                if y.is_empty:
+                    continue
+                ka_, kl = k_agac[kim]
+                # ucuz eleme: şeride değen kendi gövdesi yoksa bu yakada iş yok
+                if len(ka_.query(y, predicate="intersects")) == 0:
+                    continue
+                # şeridin KARA kesimi tarihten bağımsızdır: hat-yaka başına BİR KEZ
+                _kr = L.setdefault("kara", {})
+                bos = _kr.get(kim)
+                if bos is None:
+                    bos = _kr[kim] = (kara_hazir.kes(y) if kara_hazir is not None else y)
+                if bos.is_empty:
+                    continue
+                ix = sorted(int(q) for q in d_agac.query(bos, predicate="intersects"))
+                # EZBER: aynı hat-yaka, şeride değen AYNI gövde/dolgu kümesi, AYNI taraf hatları ⇒ aynı parçalar
+                _an = (str(L["id"]), kim, tuple(sorted((dolu_kim[q], _oz(dolu[q])) for q in ix)),
+                       _taraf_hat.get(kim, ()), _eng_oz, ESIK_KM2)
+                _ps = _DY_EZBER.get(_an)
+                if _ps is None:
+                    _ps = []
+                    if ix:
+                        bos = _poli(bos.difference(unary_union([dolu[q] for q in ix])))
+                    # kendi öteki hatlarının karşı yakası (bu hattın kendi karşı yakası `y`nin zaten dışında)
+                    eng = [w for w in karsi.get(kim, ()) if w.intersects(bos)]
+                    if eng:
+                        bos = _poli(bos.difference(unary_union(eng)))
+                    kendi = [dolu[q] for q in ix if dolu_kim[q] == kim]
+                    for p in _parcalar(bos):
+                        if p.geom_type != "Polygon" or _km2(p) < ESIK_KM2:
+                            continue
+                        if p.distance(L["hat"]) > TEMAS:
+                            continue                          # hatta değmiyor: "hat ile gövde arası" değil
+                        if not any(p.distance(g) <= TEMAS for g in kendi):
+                            continue                          # kendi gövdesine/dolgusuna değmiyor
+                        if engel is not None and not engel.is_empty and p.intersects(engel):
+                            _DY_SAYAC["engel_n"] += 1
+                            continue
+                        _ps.append(p)
+                    if len(_DY_EZBER) > 40000:
+                        _DY_EZBER.clear()
+                    _DY_EZBER[_an] = _ps
+                else:
+                    _DY_SAYAC["ezber"] = _DY_SAYAC.get("ezber", 0) + 1
+                for p in _ps:
+                    istek.append((kim, hi, L, p))
+            except Exception as e:
+                _DY_SAYAC["hata"] += 1
+                _hata("hat-dayama", "%s · %s" % (kim, L["id"]), e)
+    if not istek:
+        return []
+    # çekişme: iki istek aynı toprağı kapsıyorsa ortak kısım, hattı daha yakın olana (parça bütün)
+    out = []
+    verilen = []                              # [(kim, g)]
+    i_agac = STRtree([x[3] for x in istek])
+    for n, (kim, hi, L, p) in enumerate(istek):
+        g = p
+        try:
+            for m in sorted(int(q) for q in i_agac.query(p, predicate="intersects")):
+                if m == n:
+                    continue
+                k2, _h2, L2, p2 = istek[m]
+                ort = _poli(g.intersection(p2))
+                if ort.is_empty or _km2(ort) < 1.0:
+                    continue
+                if k2 == kim:
+                    if m < n:                 # aynı devletin iki hattı: ilki alır (çift yazma olmasın)
+                        g = _poli(g.difference(p2))
+                    continue
+                _DY_SAYAC["cekisme_n"] += 1
+                kalan = []
+                for o in _parcalar(ort):
+                    rp = o.representative_point()
+                    d1, d2 = rp.distance(L["hat"]), rp.distance(L2["hat"])
+                    if d1 < d2 or (d1 == d2 and (kim, str(L["id"])) < (k2, str(L2["id"]))):
+                        kalan.append(o)
+                g = _poli(g.difference(ort))
+                if kalan:
+                    g = _poli(unary_union([g] + kalan))
+            for q in _parcalar(g):
+                if q.geom_type == "Polygon" and _km2(q) >= ESIK_KM2:
+                    out.append({"kim": kim, "cins": DAYAMA_CINS, "g": _temiz(q)})
+                    _DY_SAYAC["parca"] += 1
+                    _DY_SAYAC["km2"] += _km2(q)
+        except Exception as e:
+            _DY_SAYAC["hata"] += 1
+            _hata("hat-dayama çekişme", "%s · %s" % (kim, L["id"]), e)
+    # KAPALI DELİK (Emre 21.12.2026 çöl kuralı ③): dayamadan sonra devletin (gövde + dolgu + dayama)
+    # toprağıyla TAMAMEN çevrili kalan, içinde başka devlet toprağı ve engel noktası olmayan sahipsiz
+    # delik o devlete verilir. Şeritlerin 250 km'de bıraktığı iç adacıkları kapatır.
+    try:
+        per = {}
+        for x in out:
+            per.setdefault(x["kim"], []).append(x["g"])
+        o_agac = STRtree([x["g"] for x in out]) if out else None
+        ek = []
+        for kim in sorted(per):
+            ka_, kl = k_agac[kim]
+            yakin = {int(q) for g in per[kim] for q in ka_.query(g.buffer(TEMAS), predicate="intersects")}
+            # EZBER: bu devletin dayama parçaları + zarfına değen bütün dolu toprak ve öteki dayama parçaları
+            # aynıysa delikler de aynıdır (zarf = ihtiyatlı anahtar; birleşim ancak ıskada hesaplanır).
+            _b = [g.bounds for g in per[kim]] + [kl[q].bounds for q in yakin]
+            _zarf = box(min(b[0] for b in _b), min(b[1] for b in _b), max(b[2] for b in _b), max(b[3] for b in _b))
+            _dan = ("delik", kim, tuple(sorted(_oz(g) for g in per[kim])),
+                    tuple(sorted((dolu_kim[int(q)], _oz(dolu[int(q)])) for q in d_agac.query(_zarf))),
+                    tuple(sorted(_oz(out[int(q)]["g"]) for q in o_agac.query(_zarf) if out[int(q)]["kim"] != kim)),
+                    _eng_oz, ESIK_KM2)
+            _dv = _DY_EZBER.get(_dan)
+            if _dv is not None:
+                _DY_SAYAC["ezber"] = _DY_SAYAC.get("ezber", 0) + 1
+                ek.extend({"kim": kim, "cins": DAYAMA_CINS, "g": g} for g in _dv)
+                continue
+            _ek0 = len(ek)
+            _DY_EZBER[_dan] = _dv = []
+            U = unary_union(per[kim] + [kl[q] for q in sorted(yakin)]).buffer(TEMAS).buffer(-TEMAS)
+            for pg in _parcalar(U):
+                if pg.geom_type != "Polygon":
+                    continue
+                for halka in pg.interiors:
+                    d = Polygon(halka)
+                    if _km2(d) < ESIK_KM2:
+                        continue
+                    ix = [int(q) for q in d_agac.query(d, predicate="intersects")]
+                    if any(dolu_kim[q] != kim and _km2(_poli(d.intersection(dolu[q]))) >= 1.0 for q in ix):
+                        continue                              # içinde başka devlet var: enklav, dokunma
+                    if any(out[int(q)]["kim"] != kim and _km2(_poli(d.intersection(out[int(q)]["g"]))) >= 1.0
+                           for q in o_agac.query(d, predicate="intersects")):
+                        continue
+                    if engel is not None and not engel.is_empty and d.intersects(engel):
+                        _DY_SAYAC["engel_n"] += 1
+                        continue
+                    b = kara_hazir.kes(d) if kara_hazir is not None else d
+                    cik = [dolu[q] for q in ix] + [out[int(q)]["g"] for q in o_agac.query(d, predicate="intersects")]
+                    if cik:
+                        b = _poli(b.difference(unary_union(cik)))
+                    for q in _parcalar(b):
+                        if q.geom_type == "Polygon" and _km2(q) >= ESIK_KM2:
+                            ek.append({"kim": kim, "cins": DAYAMA_CINS, "g": _temiz(q)})
+                            _DY_SAYAC["delik_n"] = _DY_SAYAC.get("delik_n", 0) + 1
+                            _DY_SAYAC["delik_km2"] = _DY_SAYAC.get("delik_km2", 0.0) + _km2(q)
+            _dv.extend(x["g"] for x in ek[_ek0:])
+        out.extend(ek)
+    except Exception as e:
+        _DY_SAYAC["hata"] += 1
+        _hata("hat-dayama delik", "-", e)
+    return out
+
+
+def dayama_ozeti():
+    """Koşu sonu tek satır (çağıran basar). Kapalıysa None."""
+    if not DAYAMA:
+        return None
+    s = _DY_SAYAC
+    return ("🧭 HAT-DAYAMA: %d kesit · %d hat-gün · %d parça · %.0f km² · engelli %d · çekişme %d · "
+            "gövdesiz yaka %d · kapalı delik %d (%.0f km²) · ezber isabeti %d · hata %d" % (
+                s["kesit"], s["hat_gun"], s["parca"], s["km2"], s["engel_n"], s["cekisme_n"],
+                s["govdesiz_yaka"], s.get("delik_n", 0), s.get("delik_km2", 0.0), s.get("ezber", 0), s["hata"]))
+
+
 def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
+    """`kesit_dolgu` + MÖ kısıtı (bkz. `MO_YARICAP_KM`) + (bayrakla) hatta dayama."""
+    if not DAYAMA:
+        return _kesit_dolgu_cagli(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
+    parcalar, rapor = _kesit_dolgu_cagli(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
+    ek = _hatta_dayama(tarih, govdeler, parcalar, kara_hazir, kw.get("engel"))
+    if ek:
+        parcalar = list(parcalar) + ek        # önbellekten gelen liste YERİNDE değiştirilmez
+        rapor = dict(rapor)
+        rapor["dayama_n"] = len(ek)
+        rapor["dayama_km2"] = sum(_km2(x["g"]) for x in ek)
+    return parcalar, rapor
+
+
+def _kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
     """`kesit_dolgu` + MÖ kısıtı (bkz. `MO_YARICAP_KM`). MS günlerinde birebir `kesit_dolgu`."""
     global ESIK_KM2
     if not (MO_YARICAP_KM > 0 and _gk(tarih) < _gk("0001-01-01")):
@@ -2479,6 +2839,8 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
                  izi={"ufuk_gun": _ug, "yaricap_km": _r_km,
                       "esik_km2": ESIK_KM2,
                       "kesit": len(tarihler)})
+    if DAYAMA:
+        print("  " + dayama_ozeti(), flush=True)
     return len(kayitlar), boy, cins_sayac, time.time() - t0
 
 
