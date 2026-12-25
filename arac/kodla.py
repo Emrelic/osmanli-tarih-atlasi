@@ -40,8 +40,9 @@ KULLANIM
     py arac/kodla.py kodla   <girdi.js> <cikti.bin>  sınavı geçerse yaz
     py arac/kodla.py coz     <girdi.bin> <cikti.js>  özgün metni geri üret
     py arac/kodla.py secenek <girdi.js>              yayın seçeneklerini ölç
-  ZAMAN DİLİMLİ PARÇA (P1 ②; `yay` devlet/donem için kendiliğinden koşar):
-    py arac/kodla.py dilim-yaz   data <devlet|donem>         parçalar + manifest (+ sınav)
+  ZAMAN DİLİMLİ PARÇA (P1 ②; `yay` devlet/donem/dolgu için kendiliğinden koşar):
+    py arac/kodla.py bol         data                        havuzları böl + dolgu dilimleri (idempotent)
+    py arac/kodla.py dilim-yaz   data <devlet|donem|dolgu>       parçalar + manifest (+ sınav)
     py arac/kodla.py dilim-sina  data <devlet|donem> [N]     bayt bayt + N tarih kapsama
     py arac/kodla.py dilim-coz   data <cikti.js> <hedef>     coz-c EŞDEĞERİ (yalnız parçalardan)
     py arac/kodla.py dilim-liste data <liste.txt>            commit yol listesi (silinenler dâhil)
@@ -624,6 +625,8 @@ HEDEFLER = {
         "kat1_komut": "on-dilim",
         # ZAMAN DİLİMLİ PARÇA (P1 ②, 16 Kasım 2026): data/dilim/dp_<k>_<w>.js
         "dilim": "dp",
+        # 25 Aralık 2026: tek dosya 91,4 MiB'a çıkmıştı (kapı 95'te durur) ⇒ bölünür.
+        "bol_mib": 48,
     },
     "donem": {
         "kaynak": "donemler.js", "havuz": "window.PARCALAR = ",
@@ -674,6 +677,10 @@ HEDEFLER = {
         #    ölçeği KAYIPLIYDI; gidiş-dönüş sınavı 440. baytta yakaladı.
         #    Ölçek `__DG_B64_OLCEK` satırıyla dosyaya yazılır, çözücü oradan okur.
         "olcek": 100000,
+        # DOLGU-DILIM-1225: havuz + KAYITLAR zaman dilimine bölünür (data/dilim/dg_*.js).
+        # Site yalnız bakılan yılın parçalarını indirir (ölçüldü: 46 MB → günde 0,1–2,2 MB).
+        # l0=4: 8'e göre 1914 günü 5,1 → 2,2 MB, dosya 426 → 682; l0=2 yalnız 0,4 MB daha kazandırır.
+        "dilim": "dg", "dilim_l0": 4,
     },
 }
 
@@ -997,7 +1004,8 @@ def _dilim_donem_halkalari(dizin, hedef):
     """[(yf, yt, [halka indeksleri]), …] — tarayıcının çizdiği HER dönem kaydı.
 
     devlet: DEVLET_HARITA[].dnm[].g → DEVLET_PARCA_HALKA (app.js:761)
-    dönem : DONEMLER[].o · v · h[].g → PARCA_HALKA (app.js:636-657)"""
+    dönem : DONEMLER[].o · v · h[].g → PARCA_HALKA (app.js:636-657)
+    dolgu : DOLGU[].p → DOLGU_PARCA_HALKA; liste sırası = kayıt sırası"""
     sonuc = []
 
     def halkalar(kodlar, ph):
@@ -1015,6 +1023,10 @@ def _dilim_donem_halkalari(dizin, hedef):
         for dev in harita:
             for p in dev.get("dnm", []):
                 sonuc.append((_dilim_yil(p["f"]), _dilim_yil(p["t"]), halkalar(p.get("g"), ph)))
+    elif hedef == "dolgu":
+        kayitlar, ph = _ust_degerleri(dizin, hedef, ["DOLGU", "DOLGU_PARCA_HALKA"])
+        for r in kayitlar:
+            sonuc.append((_dilim_yil(r["f"]), _dilim_yil(r["t"]), halkalar(r["p"], ph)))
     else:
         donemler, ph = _ust_degerleri(dizin, hedef, ["DONEMLER", "PARCA_HALKA"])
         for d in donemler:
@@ -1061,6 +1073,59 @@ def _halka_sinirlari(b):
     return n, bas, son, kum, eksi
 
 
+def _dilim_anahtar(yf, yt, kat):
+    """Kullanım aralığı [yf, yt] → (katman, pencere)."""
+    k = next(i for i, L in enumerate(kat) if yt - yf <= L)
+    return k, yf // kat[k]
+
+
+# ── DOLGU KAYITLARI (DOLGU-DILIM-1225) ────────────────────────────────────
+# `dolgu` hedefinde yalnız halkalar değil KAYITLAR da (DOLGU + DOLGU_PARCA_HALKA)
+# parçaya bölünür; yoksa 15 MB'lık `dolgu_ust.js` yine bütünüyle inerdi. Kayıt,
+# halkalarla AYNI kurala göre kendi [f, t] yıllarından TEK bir parçaya düşer ⇒ dilim
+# sınırını aşan kayıt ne kaybolur ne iki kez çizilir. GLOBAL sıra numarası korunur:
+# tarayıcı onu `dolgular[i]` yerine koyar, çizim sırası bölünmemiş hâliyle aynıdır.
+# Biçim: {"s": [dizgiler], "r": [[Δi, f, t, k, c, parça, [halkalar], …], …]}
+#   f·t·k·c = `s` indeksi; parça = DOLGU_PARCA_HALKA indeksi (global).
+_KAYIT_ALAN = ("f", "t", "k", "c")
+
+
+def _kayit_kodla(D, PH, idx):
+    s, si, r, onc = [], {}, [], 0
+    for i in idx:
+        d = D[i]
+        if tuple(d) != _KAYIT_ALAN + ("p",):
+            raise ValueError("dolgu kaydı %d beklenmeyen alanlar taşıyor: %s" % (i, list(d)))
+        sat = [i - onc]
+        onc = i
+        for a in _KAYIT_ALAN:
+            if d[a] not in si:
+                si[d[a]] = len(s)
+                s.append(d[a])
+            sat.append(si[d[a]])
+        for p in d["p"]:
+            sat += [p, PH[p]]
+        r.append(sat)
+    return {"s": s, "r": r}
+
+
+def _kayit_coz(kj):
+    """→ ({kayıt no: kayıt}, {parça no: halkalar}) — js/app.js `_dolguKayitEkle` ile AYNI."""
+    s, i, kayit, parca = kj["s"], 0, {}, {}
+    for sat in kj["r"]:
+        i += sat[0]
+        kayit[i] = dict(zip(_KAYIT_ALAN, (s[x] for x in sat[1:5])), p=sat[5::2])
+        for p, hs in zip(sat[5::2], sat[6::2]):
+            if parca.setdefault(p, hs) != hs:
+                raise ValueError("parça %d iki kayıtta farklı halkalar taşıyor" % p)
+    return kayit, parca
+
+
+def _kayit_metni(kj):
+    import json
+    return json.dumps(kj, ensure_ascii=False, separators=(",", ":"))
+
+
 def _dilim_plan(donem_halka, n, l0=DILIM_L0):
     """→ {parça adı: artan halka indeksleri} ve {ad: (k, w)}."""
     kul = {}
@@ -1081,9 +1146,7 @@ def _dilim_plan(donem_halka, n, l0=DILIM_L0):
         if u is None:
             key = (-1, 0)
         else:
-            om = u[1] - u[0]
-            k = next(i for i, L in enumerate(kat) if om <= L)
-            key = (k, u[0] // kat[k])
+            key = _dilim_anahtar(u[0], u[1], kat)
         pr.setdefault(key, []).append(r)
     adlar = {}
     for key, idx in pr.items():
@@ -1167,18 +1230,28 @@ def _manifest_yaz(dizin, man):
                 % json.dumps(man, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
 
 
+def _dilim_sha(pb, kayit_m):
+    """Parça damgası: ikili + (varsa) kayıt metni. Yalnız kaydı değişen parça da yeni
+    `?v=` alsın diye ikisi birlikte özetlenir; kayıtsız hedefte eskisiyle aynıdır."""
+    import hashlib
+    h = hashlib.sha256(pb)
+    if kayit_m is not None:
+        h.update(kayit_m.encode("utf-8"))
+    return h.hexdigest()
+
+
 def _dilim_dosya_oku(yol):
-    """Parça dosyası → (gömülü sha, ikili). Biçim `dilim_yaz`ın yazdığıdır."""
+    """Parça dosyası → (gömülü sha, ikili, kayıt metni | None)."""
     import base64
     with open(yol, encoding="utf-8") as f:
         t = f.read()
-    m = re.search(r'\]=\{sha:"([0-9a-f]{64})",b64:"([A-Za-z0-9+/=]*)"\};', t)
+    m = re.search(r'\]=\{sha:"([0-9a-f]{64})",b64:"([A-Za-z0-9+/=]*)"(?:,kayit:(.*))?\};\n$', t)
     if not m:
         raise ValueError("%s biçimi tanınmadı" % os.path.basename(yol))
-    return m.group(1), base64.b64decode(m.group(2))
+    return m.group(1), base64.b64decode(m.group(2)), m.group(3)
 
 
-def dilim_yaz(dizin, hedef, l0=DILIM_L0):
+def dilim_yaz(dizin, hedef, l0=None):
     """Havuzu zaman dilimli parçalara böl, data/dilim/ altına yaz, manifestoyu
     güncelle; YAZILAN DOSYALARDAN gidiş-dönüş sınavı geçmezse 1 döner."""
     import base64
@@ -1187,27 +1260,38 @@ def dilim_yaz(dizin, hedef, l0=DILIM_L0):
     t0 = time.perf_counter()
     hedef_sec(hedef)
     onek_ad = HEDEFLER[hedef]["dilim"]
+    l0 = l0 or HEDEFLER[hedef].get("dilim_l0", DILIM_L0)
     onek, havuz_b, _sonek, ozgun_sha = _oku_c(dizin)
     if not ozgun_sha:
         print("🔴 %s içinde %s YOK — dilim havuza bağlanamaz" % (DP_JS, SHA_ADI))
         return 1
     n, bas, son, kum, eksi = _halka_sinirlari(havuz_b)
     eh = _eksi_halka(eksi, kum)
-    plan, kul = _dilim_plan(_dilim_donem_halkalari(dizin, hedef), n, l0)
+    dh = _dilim_donem_halkalari(dizin, hedef)
+    plan, kul = _dilim_plan(dh, n, l0)
+    kayit_plan = {}
+    if hedef == "dolgu":
+        D, PH = _ust_degerleri(dizin, hedef, ["DOLGU", "DOLGU_PARCA_HALKA"])
+        kat = _dilim_katlar(l0)
+        for i, (yf, yt, _hs) in enumerate(dh):
+            kayit_plan.setdefault(_dilim_anahtar(yf, yt, kat), []).append(i)
     ddir = os.path.join(dizin, DILIM_DIZIN)
     os.makedirs(ddir, exist_ok=True)
     kayit, yazilan = {}, set()
-    for key in sorted(plan):
-        idx = plan[key]
+    for key in sorted(set(plan) | set(kayit_plan)):
+        idx = plan.get(key, [])
+        kayit_m = (_kayit_metni(_kayit_kodla(D, PH, kayit_plan.get(key, [])))
+                   if hedef == "dolgu" else None)
         pb = _dilim_parca(havuz_b, idx, bas, son, kum, eh)
-        sha = hashlib.sha256(pb).hexdigest()
+        sha = _dilim_sha(pb, kayit_m)
         ad = _dilim_ad(onek_ad, key)
         yol = os.path.join(ddir, ad + ".js")
         with open(yol, "w", encoding="utf-8", newline="") as f:
             f.write("// Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz\n")
             f.write("window.__DILIM=window.__DILIM||{};\n")
-            f.write('window.__DILIM["%s"]={sha:"%s",b64:"%s"};\n'
-                    % (ad, sha, base64.b64encode(pb).decode()))
+            f.write('window.__DILIM["%s"]={sha:"%s",b64:"%s"%s};\n'
+                    % (ad, sha, base64.b64encode(pb).decode(),
+                       "" if kayit_m is None else ",kayit:" + kayit_m))
         yazilan.add(ad + ".js")
         kayit[ad] = [key[0], key[1], len(idx), sha[:12], os.path.getsize(yol)]
     # Önek + damgalar: `dilim-coz` (coz-c eşdeğeri) tam metni PARÇALARDAN kurar.
@@ -1228,6 +1312,8 @@ def dilim_yaz(dizin, hedef, l0=DILIM_L0):
     man["kok"] = "data/%s/" % DILIM_DIZIN
     man[hedef] = {"onek": onek_ad, "l0": l0, "kat": _dilim_katlar(l0),
                   "ozgun_sha": ozgun_sha, "halka": n, "p": kayit}
+    if hedef == "dolgu":
+        man[hedef].update(kayit=len(D), olcek=OLCEK)
     _manifest_yaz(dizin, man)
     kul_say = len(kul)
     print("dilim %s: halka %d (kullanılan %d) · parça %d · eski parça silindi %d · %.0f sn"
@@ -1268,6 +1354,7 @@ def dilim_sina(dizin, hedef, havuz_b=None, tarih_sayisi=40, tohum=1116, sessiz=F
     ④ ≥30 rastgele tarih (+ uçlar): o tarihte ETKİN dönemlerin her halkası, tarayıcı
        kuralının (`_dilim_gerekli`) seçtiği parçalarda VAR."""
     import hashlib
+    import json
     import random
     hedef_sec(hedef)
     m = _manifest_oku(dizin).get(hedef)
@@ -1289,6 +1376,7 @@ def dilim_sina(dizin, hedef, havuz_b=None, tarih_sayisi=40, tohum=1116, sessiz=F
 
     sahip = [None] * n
     halka_bayt, halka_eksi = {}, {}
+    kayitlar, kayit_sahip, parcalar = {}, {}, {}      # yalnız dolgu
     for ad, (k, w, adet, kisa, bayt) in sorted(m["p"].items()):
         yol = os.path.join(ddir, ad + ".js")
         if not os.path.isfile(yol):
@@ -1296,10 +1384,21 @@ def dilim_sina(dizin, hedef, havuz_b=None, tarih_sayisi=40, tohum=1116, sessiz=F
             continue
         if os.path.getsize(yol) != bayt:
             hat("bayt boyu tutmuyor: %s" % ad)
-        sha, pb = _dilim_dosya_oku(yol)
-        if hashlib.sha256(pb).hexdigest() != sha or sha[:12] != kisa:
+        sha, pb, kayit_m = _dilim_dosya_oku(yol)
+        if _dilim_sha(pb, kayit_m) != sha or sha[:12] != kisa:
             hat("sha tutmuyor: %s" % ad)
             continue
+        if (kayit_m is not None) != (hedef == "dolgu"):
+            hat("kayıt bölümü beklenmedik: %s" % ad)
+        elif kayit_m is not None:
+            kk, pp = _kayit_coz(json.loads(kayit_m))
+            for i, r in kk.items():
+                if i in kayitlar:
+                    hat("kayıt %d iki parçada: %s · %s" % (i, kayit_sahip[i], ad))
+                kayitlar[i], kayit_sahip[i] = r, ad
+            for p, hs in pp.items():
+                if parcalar.setdefault(p, hs) != hs:
+                    hat("parça %d halkaları parçalar arasında FARKLI: %s" % (p, ad))
         idx, hb, he = _dilim_parca_ac(pb)
         if len(idx) != adet:
             hat("halka sayısı tutmuyor: %s" % ad)
@@ -1340,6 +1439,21 @@ def dilim_sina(dizin, hedef, havuz_b=None, tarih_sayisi=40, tohum=1116, sessiz=F
             hat("parçalardan kurulan akış tam havuzla AYNI DEĞİL")
     # ④ kapsama
     dh = _dilim_donem_halkalari(dizin, hedef)
+    # ⑤ dolgu: parçalardaki kayıtların birleşimi = bölünmemiş DOLGU, kayıt kayıt
+    if hedef == "dolgu":
+        D, PH = _ust_degerleri(dizin, hedef, ["DOLGU", "DOLGU_PARCA_HALKA"])
+        if len(kayitlar) != len(D) or m.get("kayit") != len(D):
+            hat("kayıt sayısı: parçalarda %d · manifestte %s · bölünmemişte %d"
+                % (len(kayitlar), m.get("kayit"), len(D)))
+        for i, r in enumerate(D):
+            if kayitlar.get(i) != r:
+                hat("kayıt %d FARKLI" % i)
+        for p, hs in parcalar.items():
+            if PH[p] != hs:
+                hat("parça %d halka listesi FARKLI" % p)
+        if not sessiz and not hata:
+            print("  ✓ kayıt: %d/%d BİREBİR · parça %d (kullanılan)"
+                  % (len(kayitlar), len(D), len(parcalar)))
     yillar = sorted({y for yf, yt, _ in dh for y in (yf, yt)})
     rnd = random.Random(tohum)
     ornek = {yillar[0], yillar[-1], 1281, 1453, 1683, 1914, 1990}
@@ -1347,9 +1461,11 @@ def dilim_sina(dizin, hedef, havuz_b=None, tarih_sayisi=40, tohum=1116, sessiz=F
         ornek.add(rnd.randint(yillar[0], yillar[-1]))
     for Y in sorted(ornek):
         gerek = set(_dilim_gerekli(m, Y))
-        for yf, yt, hs in dh:
+        for sira, (yf, yt, hs) in enumerate(dh):
             if not (yf <= Y <= yt):
                 continue
+            if hedef == "dolgu" and kayit_sahip.get(sira) not in gerek:
+                hat("yıl %d: dolgu kaydı %d seçilen parçalarda YOK" % (Y, sira))
             for r in hs:
                 if r < n and sahip[r] not in gerek:
                     hat("yıl %d: halka %d (%s) seçilen parçalarda YOK" % (Y, r, sahip[r]))
@@ -1378,7 +1494,7 @@ def dilim_coz(dizin, cikti, hedef):
     n = ok["halka"]
     halka_bayt, halka_eksi = [None] * n, [None] * n
     for ad in m["p"]:
-        _sha, pb = _dilim_dosya_oku(os.path.join(ddir, ad + ".js"))
+        _sha, pb, _km = _dilim_dosya_oku(os.path.join(ddir, ad + ".js"))
         idx, hb, he = _dilim_parca_ac(pb)
         for r in idx:
             halka_bayt[r] = hb[r]
@@ -1436,6 +1552,36 @@ def dilim_liste(dizin, cikti):
     with open(cikti, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(yollar + silinen) + "\n")
     print("dilim liste: %d dosya + %d silinen → %s" % (len(yollar), len(silinen), cikti))
+    return 0
+
+
+def bol(dizin):
+    """TEK KOMUT, İDEMPOTENT (DOLGU-DILIM-1225): depodaki havuzları güncel biçime getir.
+
+    ① `bol_mib` taşıyan havuz dosyaları sınırın altına bölünür (dosya sayısı zaten
+       doğruysa dokunulmaz; içerik ve damga aynı kalır)
+    ② dolgu zaman dilimlerine bölünür (data/dilim/dg_*.js + manifest)
+    Ham `.js` (dolgu.js, devletler_harita.js) İSTEMEZ. Koşu inişi araya girerse çıktı
+    birleştirilmez: main'in havuz dosyaları alınır, bu komut yeniden koşar."""
+    for ad, h in HEDEFLER.items():
+        if not h.get("bol_mib") or not os.path.isfile(os.path.join(dizin, h["parca"])):
+            continue
+        hedef_sec(ad)
+        ozgun = _oku_c(dizin)
+        onek, havuz_b, sonek, sha = ozgun
+        dosyalar = [os.path.join(dizin, DP_JS)] + _ek_dosyalar(dizin)
+        if len(dosyalar) == len(_dilimle(havuz_b)):
+            print("bol %s: zaten %d dosya, dokunulmadı" % (ad, len(dosyalar)))
+            continue
+        _yaz_c(dizin, onek, havuz_b, sonek, sha)
+        if _oku_c(dizin) != ozgun:
+            print("🔴 bol %s: yazılan dosyalar aynı havuzu VERMİYOR" % ad)
+            return 1
+        print("bol %s: %s" % (ad, " · ".join(
+            "%s %.1f MiB" % (os.path.basename(y), os.path.getsize(y) / 1048576)
+            for y in [os.path.join(dizin, DP_JS)] + _ek_dosyalar(dizin))))
+    if os.path.isfile(os.path.join(dizin, HEDEFLER["dolgu"]["parca"])):
+        return dilim_yaz(dizin, "dolgu")
     return 0
 
 
@@ -1879,9 +2025,11 @@ if __name__ == "__main__":
         sys.exit(on_dilim(a[1], a[2] if len(a) == 3 else "1281-01-01"))
     if a[0] == "on-dilim-donem" and len(a) in (2, 3):
         sys.exit(on_dilim_donem(a[1], a[2] if len(a) == 3 else "1281-01-01"))
-    # ZAMAN DİLİMLİ PARÇA (P1 ②) — hedef ZORUNLU (devlet | donem)
+    if a[0] == "bol" and len(a) == 2:
+        sys.exit(bol(a[1]))
+    # ZAMAN DİLİMLİ PARÇA (P1 ②) — hedef ZORUNLU (devlet | donem | dolgu)
     if a[0] == "dilim-yaz" and len(a) in (3, 4):
-        sys.exit(dilim_yaz(a[1], a[2], int(a[3]) if len(a) == 4 else DILIM_L0))
+        sys.exit(dilim_yaz(a[1], a[2], int(a[3]) if len(a) == 4 else None))
     if a[0] == "dilim-sina" and len(a) in (3, 4):
         sys.exit(1 if dilim_sina(a[1], a[2], tarih_sayisi=int(a[3]) if len(a) == 4 else 40)
                  else 0)

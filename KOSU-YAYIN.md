@@ -56,6 +56,10 @@ py arac/surum_damgala.py  # index.html'deki ?v=rNN damgasını yükselt
   `py arac/denetle_dilim.py data` (0 değilse DUR). Commit: `kodla.py dilim-liste data <liste.txt>`
   → `git add --pathspec-from-file=<liste.txt>` + aynı listeyle commit (silinen eski parçalar dâhil;
   dizin pathspec'i YASAK). Bayat manifest `kodla.py kapi`da "dilim … BAYAT" diye durur.
+  🆕 **DOLGU DA DİLİMLİ (DOLGU-DILIM-1225, 25 Aralık 2026):** `yay data/dolgu.js data dolgu` `data/dilim/dg_*.js`i
+  kendisi yeniler. `devlet_parcalar.js` artık `_2.js` ile birlikte commit'lenir (≤48 MiB). Dolgu/devlet havuzunu eski
+  biçimde getiren bir iniş `main`e girdiyse çıktı birleştirilmez: havuz dosyaları `main`den alınır,
+  `py arac/kodla.py bol data` koşar (ham `.js` istemez, idempotent), sonra `surum_damgala.py`.
   ② `coz-c` ×2 (devletler_harita.js, donemler.js `donem`) — yay'ların HEPSİ çıkış 0 verdikten sonra
   ③ `uret_devirler.py` · `uret_bolge_pencere.py` · `renk_olc.py` · `uret_altlik.py`
   ④ **`uret_bekleyenler.py`** (`BEKLEYENLER.md` koşudan beri değiştiyse `bekleyenler.js` bayatlar ve

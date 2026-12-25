@@ -925,6 +925,12 @@ var TABI_RENK = acikTon("#8e0b22");
 //    Sıra ZORUNLU: ust → parçalar → ek dilimler → çöz (ufukYukle deseni).
 //    Geometri kayıt başına TEMBEL kurulur (dolguGuncelle, ilk görünüşte) — 160 bin
 //    kaydın hepsini açılışta çözmek gereksiz bellek.
+// 🔴 DOLGU-DILIM-1225 (Emre, 25 Aralık 2026): yukarıdaki bölünmemiş yol (46 MB gzip) artık YEDEKTİR
+//    (`?parca=0` ya da manifestte dolgu kaydı yoksa). Olağan yol: kayıtlar ve halkalar
+//    `data/dilim/dg_*.js` zaman dilimlerinde; `geo_coz.js` parcaGerek(yıl) o yılın (ve ±4 yıl
+//    komşusunun) dilimlerini indirir, `__dolguYenile` kancası kayıtları GLOBAL sıra numarasıyla
+//    `dolgular[i]`ye koyar. Her kayıt TEK dilimdedir ⇒ iki kez çizilmez; çizim sırası değişmez.
+//    Kanıt: `py arac/kodla.py dilim-sina data dolgu` (kayıt kayıt birleşim).
 var DOLGU_DOSYALAR = ["data/dolgu_ust.js", "data/dolgu_parcalar.js"];
 var _dolguYuk = { durum: window.DOLGU ? "hazir" : "yok", bekleyen: [] };   // yok · iniyor · hazir · hata
 var dolgular = [];
@@ -955,7 +961,42 @@ function _dolguKur() {
     r.fi = gunIdx(r.f); r.ti = gunIdx(r.t); r.ft = null;   // geometri: _dolguFt (tembel)
   });
 }
+function _dolguDilimAc() {                 // true = dilim kipi açıldı
+  var m = typeof window.parcaAc === "function" &&
+          window.parcaAc("dolgu", idxTarih(suanki).y);
+  if (!m) return false;
+  DOLGU_PARCALAR = window.DOLGU_PARCALAR = window.DOLGU_PARCALAR || [];
+  DOLGU_PARCA_HALKA = [];
+  dolgular = new Array(m.kayit);            // delikli: henüz inmemiş dilimin kaydı boş
+  _dolguKayitAl();
+  return true;
+}
+function _dolguKayitAl() {                 // inen dilimlerin kayıtları (biçim: kodla.py _kayit_kodla)
+  var kuyruk = window.__DILIM_KAYIT || [], kj;
+  while ((kj = kuyruk.shift())) {
+    var s = kj.s, i = 0;
+    for (var n = 0; n < kj.r.length; n++) {
+      var x = kj.r[n], p = [];
+      i += x[0];
+      for (var q = 5; q < x.length; q += 2) { p.push(x[q]); DOLGU_PARCA_HALKA[x[q]] = x[q + 1]; }
+      dolgular[i] = { f: s[x[1]], t: s[x[2]], k: s[x[3]], c: s[x[4]], p: p,
+                      fi: gunIdx(s[x[1]]), ti: gunIdx(s[x[2]]), ft: null };
+    }
+  }
+}
+window.__dolguYenile = function () {
+  _dolguKayitAl();
+  try { dolguGuncelle(suanki); } catch (e) { /* stil hazır değil: sonraki guncelle() çizer */ }
+};
+// Halkaları henüz inmemiş kayıt ÇİZİLMEZ ve önbelleğe ALINMAZ (dış halkası eksik bir
+// poligonda delik, gövde diye boyanırdı); halkanın dilimi inince kanca yeniden çizer.
+function _dolguTam(r) {
+  return r.p.every(function (p) {
+    return DOLGU_PARCA_HALKA[p].every(function (h) { return !!DOLGU_PARCALAR[h]; });
+  });
+}
 function _dolguFt(r) {
+  if (!r.ft && !_dolguTam(r)) return null;
   if (!r.ft)
     r.ft = { type: "Feature",
              properties: { renk: DOLGU_RENK[r.k] || "#8e0b22", kim: r.k, cins: r.c },
@@ -969,12 +1010,15 @@ function dolguVerisiYukle(cb) {
   _dolguYuk.bekleyen.push(cb);
   if (_dolguYuk.durum === "iniyor") return;
   _dolguYuk.durum = "iniyor";
+  var dilimli = false;
+  try { dilimli = _dolguDilimAc(); } catch (e) { console.error("[dolgu] dilim kipi açılamadı:", e); }
   function bitti(ok) {
-    if (ok) { try { _dolguKur(); } catch (e) { ok = false; console.error("[dolgu] çözülemedi:", e); } }
+    if (ok && !dilimli) { try { _dolguKur(); } catch (e) { ok = false; console.error("[dolgu] çözülemedi:", e); } }
     _dolguYuk.durum = ok && dolgular.length ? "hazir" : "hata";
     var b = _dolguYuk.bekleyen; _dolguYuk.bekleyen = [];
     b.forEach(function (f) { try { f(_dolguYuk.durum === "hazir"); } catch (e) { console.error(e); } });
   }
+  if (dilimli) { bitti(true); return; }     // dilimler arkadan iner, her biri kancayla çizilir
   var dosyalar = DOLGU_DOSYALAR.slice(), ekEklendi = false;
   function sonraki(i) {
     if (i >= dosyalar.length) { bitti(true); return; }
@@ -1922,9 +1966,9 @@ function dolguGuncelle(t) {
   var fs = [], imza = "", kb = {};
   for (var i = 0; i < dolgular.length; i++) {
     var r = dolgular[i];
-    if (!aktifAralik(r.fi, r.ti, t)) continue;
+    if (!r || !aktifAralik(r.fi, r.ti, t)) continue;     // !r = dilimi henüz inmedi
     var ft = _dolguFt(r);
-    if (!ft.geometry || !ft.geometry.coordinates.length) continue;
+    if (!ft || !ft.geometry || !ft.geometry.coordinates.length) continue;
     // DOLGU-AYNI-RENK-1207: renk devletin O GÜNKÜ A rengidir (tâbi günlerinde açık ton).
     var _rk = r.k === "OSMANLI" ? "#8e0b22" : tabiGovdeRengi(r.k, t, DOLGU_RENK[r.k] || "#8e0b22");
     if (ft.properties.renk !== _rk) ft.properties.renk = _rk;

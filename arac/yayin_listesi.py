@@ -190,6 +190,10 @@ def kodla_turevleri(kok):
         tur = [h["parca"], h["ust"], h["on"]] + (on_dilim if ad == "devlet" else [])
         if h.get("kat1"):               # katman 1 dosyası (örn. donem_parca_on.js)
             tur.append(h["kat1"])
+        # `bol_mib`: havuzun ek dosyaları (<parca>_2.js …) — biri unutulursa kapı durur.
+        tur += sorted(os.path.basename(y) for y in glob.glob(
+            os.path.join(kok, "data", h["parca"][:-3] + "_*.js"))
+            if re.fullmatch(r"_\d+\.js", os.path.basename(y)[len(h["parca"]) - 3:]))
         sonuc[h["kaynak"]] = (h["sha"], h["parca"], tur)
     return sonuc
 
@@ -211,7 +215,7 @@ def dilim_turevleri(kok):
         m = json.JSONDecoder().raw_decode(s, b)[0]
         kd = m["kok"]
         yollar = []
-        for hedef in ("devlet", "donem"):
+        for hedef in ("devlet", "donem", "dolgu"):
             h = m.get(hedef)
             if not h:
                 continue
@@ -289,6 +293,8 @@ def turet(kok=KOK):
     for kaynak, (_sha, _p, tur) in turev.items():
         if "data/" + kaynak in U:
             for t in tur:
+                if re.search(r"_parcalar_\d+\.js$", t):      # adı JS'te kurulur (önek + k + ".js")
+                    Y.setdefault("data/" + t, []).append("bölünmüş havuzun ek dosyası (dinamik)")
                 U.setdefault("data/" + t, []).append("kodla.py türevi ← %s" % kaynak)
     for kaynak in sorted(k for k in paket if k in U):
         for pk, _sh in paket[kaynak]:

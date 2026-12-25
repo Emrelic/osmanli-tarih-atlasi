@@ -17,15 +17,22 @@ görmesini engeller.
      (tembel) yüklediği ve index.html'de ETİKETİ OLMAYAN dosyalar (petek_govde_*, ek
      okuma, kaynaklı halka, devlet_parcalar…) ile ekrandaki sürüm etiketi bunu kullanır.
      Her yayında değişir ⇒ yalnız push kapısı yazar (oturumlar DOKUNMAZ).
+  ③ `data/damga_dizin.json` (25 Aralık 2026; ②'yi yazan --yayin ile birlikte): index.html'de
+     etiketi OLMAYAN her data/js dosyasının İÇERİK damgası. ②'yi taşıyan tembel istekler her
+     yayında yeniden iniyordu; `sw.js` `?v=<genel damga>` isteğini bu dizinle `?v=<içerik
+     damgası>`na çevirir ⇒ değişmeyen dosya önbellekten gelir. app.js'e dokunulmaz ve yeni bir
+     tembel dosya kendiliğinden kapsanır. Dizin yoksa/uymuyorsa sw.js eski davranışa döner.
+     (data/dilim/* dışarıda: kendi içerik damgasını parca_manifest.js'ten alır.)
 
 unpkg/jsdelivr gibi dış adreslere dokunmaz.
 """
-import hashlib, io, os, re, subprocess, sys
+import hashlib, io, json, os, re, subprocess, sys
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 YOL = os.path.join(KOK, "index.html")
 SURUM_SATIRI = re.compile(r'window\.SURUM\s*=\s*"r\d+"')
 BETIK = re.compile(r'(src="((?:js|data)/[^"?]+\.js))(?:\?v=[^"]*)?"')
+DIZIN = "data/damga_dizin.json"
 STIL = re.compile(r'(href="(css/[^"?]+\.css))(?:\?v=[^"]*)?"')
 
 
@@ -98,6 +105,24 @@ def damgala(metin, kok=KOK):
     return metin, {"etiket": say, "degisen": degisen, "eksik": eksik}
 
 
+def dizin_yaz(metin, surum, kok=KOK):
+    """data/damga_dizin.json ← git'in izlediği, `metin`de etiketi olmayan js dosyaları. → sayı"""
+    etiketli = {m.group(2) for m in BETIK.finditer(metin)}
+    ls = subprocess.check_output(["git", "ls-files", "-z", "--", "data", "js"], cwd=kok).decode("utf-8")
+    d = {}
+    for y in sorted(set(ls.split("\0"))):
+        if not y.endswith(".js") or y in etiketli or y.startswith("data/dilim/"):
+            continue
+        damga = dosya_damgasi(y, kok)
+        if damga:
+            d[y] = damga
+    with open(os.path.join(kok, DIZIN), "w", encoding="utf-8", newline="\n") as f:
+        # Satır başına bir dosya: fark okunur kalsın.
+        f.write('{"surum":"%s","d":{\n%s\n}}\n' % (surum, ",\n".join(
+            "%s:%s" % (json.dumps(y, ensure_ascii=False), json.dumps(v)) for y, v in d.items())))
+    return len(d)
+
+
 def main(argv):
     yayin = "--yayin" in argv
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
@@ -113,7 +138,7 @@ def main(argv):
             return 2
         sv = surum_no()
         h = SURUM_SATIRI.sub('window.SURUM="%s"' % sv, h, count=1)
-        msg += " · genel damga %s" % sv
+        msg += " · genel damga %s · damga dizini %d dosya" % (sv, dizin_yaz(h, sv))
     open(YOL, "w", encoding="utf-8", newline="").write(h)
     print(msg)
     return 2 if s["eksik"] else 0
