@@ -78,7 +78,7 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Larnaka» (islamansiklopedisi.org.tr/larnaka) — «29 Muharrem 978'de (3 Temmuz 1570) Larnaka körfezine demir atan donanma» · TDV «Lala Mustafa Paşa» (islamansiklopedisi.org.tr/lala-mustafa-pasa): «Kıbrıs seferi açıldığında bu harekâtın serdarlığına getirildi»",
   ic_not:"Hicrî 29 Muharrem 978 ↔ 3 Temmuz 1570 (TDV, Jülyen). 'Ertesi gün' çıkarma kaynakta tarihsiz; ayrı madde yazılmadı. Limasol 2 Temmuz maddesiyle birlikte okunmalı (iç tutarsızlık notu orada)." },
 
-{ kimlik:"m-232331", t:"1570-07-04", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı ordusu Tuzla (Larnaka) limanında karaya çıkmaya başladı — Kıbrıs seferinin asıl çıkarması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tuzla (Larnaka)",
+{ kimlik:"m-232334", t:"1570-07-04", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı ordusu Tuzla (Larnaka) limanında karaya çıkmaya başladı — Kıbrıs seferinin asıl çıkarması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tuzla (Larnaka)",
   etiket:["askeri","konu-askeri"],
   gun:"4 Temmuz 1570 (30 Muharrem 978, Jülyen)",
   d:"Osmanlı donanması 3 Temmuz'da Larnaka körfezine demirlemişti; 4 Temmuz 1570'te Tuzla limanında asker, zahire ve top karaya çıkarılmaya başlandı. Lefkoşa kuşatması 27 Temmuz'da başladı.",
