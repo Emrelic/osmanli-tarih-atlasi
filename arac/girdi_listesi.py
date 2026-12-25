@@ -787,4 +787,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_357_360.js",
     # POSTIT-349 (21 Aralik 2026): 1914 Dogu Fengtian/Jiandao yerlesim kapsami (Yanji, Hunchun, Linjiang)
     "yerlesimler_postit_349.js",
+    # POSTIT-343 (25 Aralik 2026): 1914 Patagonya (Aysen/Santa Cruz bati) bos araziler - BEYANLI noktalar
+    "yerlesimler_postit_343.js",
 ]
