@@ -31,6 +31,8 @@ SENARYO = {
     "1960-trsyr": dict(gun="1960-05-27", kutu=(35.0, 42.0, 34.5, 49.0), ulke={
         "TUR": "turkiye-cumhuriyeti", "SYR": "birlesik-arap-cumhuriyeti", "IRQ": "irak-kralligi",
         "IRN": "iran", "ARM": "sovyet-rusya", "AZE": "sovyet-rusya", "GEO": "sovyet-rusya"}),
+    "2000-trsyr": dict(gun="2000-01-01", kutu=(36.0, 38.0, 40.0, 43.5), ulke={
+        "TUR": "turkiye-cumhuriyeti", "SYR": "suriye-arap-cumhuriyeti", "IRQ": "irak-kralligi"}),
     "1914-irn": dict(gun="1914-01-01", kutu=(29.0, 39.5, 43.0, 49.5), ulke={
         "TUR": "OSMANLI", "IRQ": "OSMANLI", "SYR": "OSMANLI", "IRN": "kacar", "ARM": "rusya", "AZE": "rusya", "GEO": "rusya"}),
     "1914-afg": dict(gun="1914-01-01", kutu=(28.0, 38.5, 60.0, 75.0), ulke={
@@ -143,6 +145,8 @@ def ana():
     kut = collections.Counter()
     for i in bad:
         kut[(round(T[i][1] * 2) / 2, round(T[i][0] * 2) / 2, T[i][2], m[i])] += 1
+    if os.environ.get("HAM"):
+        print("HAM", [(round(T[i][1], 1), round(T[i][0], 1), m[i][:4]) for i in bad])
     for k, v in kut.most_common(25):
         print("  %.1fK %.1fD gercek=%s model=%s n=%d" % (k[0], k[1], k[2], k[3], v))
     if not aday:
