@@ -1,14 +1,13 @@
-# EMRELIC raporu — 23.12.2026 19:00 sonrası — EMRELIC koordinatörü (son)
-
-## Yapılan (dal + uç; main'e itilmedi, koşu yok)
-- Çeviri doğruluk denetimi 10 dil: ceviri-dogruluk-emrelic-1223 028ee0ff7 (özet EMRELIC-OZET.md; düzeltme yok).
-- israil-filistin-emrelic-1223 7dac1df52 (isg düzeni + ilhak raporu; f2b5b87b6 alınmasın).
-- osmanli-istanbul-isgal-emrelic-1223 90a8ccaeb (renkler.py tek tuz: G.Arabistan + İtilaf + Ürdün + Filistin; koşu öncesi).
-- osmanli-veri-emrelic-1223 · lozan-parca3-emrelic-1223 fc61bf177 · siam-1909-emrelic-1223 f403a59b9 · orta-asya-zincir-emrelic-1223 7d5225727 · olay-harita-g6-f8-emrelic-1223 2943999ce · sinir-dunya-veri-emrelic-1223 68d76007f.
-## Bekleyen
-- 90a8ccaeb: Ürdün açık boyası 1946 sonrası Ürdün'ü de açıyor; karar verilmeden alınmasın.
-- Yeni maddeler kimliksiz/çevirisiz.
+# EMRELIC raporu — 25 Aralık 2026 — /devir komutuyla koordinatör devri [513d72]
+## Yapılan (dal + commit)
+- emrelic-sinir-2000-1225 b205cce91: denetim/SINIR-2000-EMRELIC-1225/sonuc-1.tsv; BM belgeleri (documents.un.org API) okundu; Lübnan 2000-06-16, Falkland 1982-04-02, Palau 1994 teyit; Golan kısmi. Veri dosyasına dokunulmadı.
+- kron-capraz-emrelic-2212, olay-harita-emrelic-2212, ek-pilot-emrelic-1223: origin ile eşit.
+## Yapılmakta / yarım
+- Süren süreç yok. Sınır işi: Grenada, Aruba, Gazze-Eriha, Kıbrıs, Doğu Timor 1975-12-07, Karabağ reyon günleri okunmadı (Chrome gerekir).
+## Yapılacak
+- Chrome bağlanınca bu maddeler; sonra 1974 öncesi BORC-A/B maddeleri (açık PDF yolu).
 ## Emre'den beklenen
-- Engelli kaynakların metni (BORC-DEFTERI).
+- EMRELİC'teki Chrome'da Claude eklentisini bağlaması (switch_browser iki denemede de Mac'i seçti).
+- isg: Kuveyt/Gazze/Golan/Kıbrıs kayıtları için onay.
 ## Ölçülemeyen
-- Harita etkisi (koşu yok). Çeviri yargısının niteliği (yalnız okunduğu ölçüldü).
+- Bu oturumun adı EMRELIC 23/25 ARALIK değil (adı "/devir komutuyla koordinatör devri"); yeniden adlandırma Emre'den cevap bekliyor.
