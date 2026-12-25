@@ -795,4 +795,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_343.js",
     # POSTIT-344 (25 Aralik 2026): 1914 Amazon ic kesimi Beyan kapsam noktalari (23)
     "yerlesimler_postit_344.js",
+    # POSTIT-396 (26 Aralik 2026): Kosova-Makedonya-Arnavutluk sinir seridi kapsam noktalari (4)
+    "yerlesimler_postit_396.js",
 ]
