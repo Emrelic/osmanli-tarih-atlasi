@@ -1,12 +1,11 @@
-# HAVVA raporu — 23.12.2026 gece — HAVVA 23 ARALIK
+# HAVVA raporu — 25.12.2026 — HAVVA 23 ARALIK (eski oturum; bugünün HAVVA 25 ARALIK oturumu henüz açılmadı)
 ## Yapılan (dal + commit)
-- ceviri-dogruluk-havva-1223 @87b8e3408 (birleşik sonuç) + @fdf67ccc7 (ham parça yedeği): ur sw az bg ka tüm kayıtlar, 2 tur; hata ur 109 · sw 21 · az 38 · bg 62 · ka 38. MACAIR kabul etti.
-- sinir-dunya-b-havva-1223 @7cb3d93a8 (yama5) · b2-havva-1223 @e9f258d30 · mukerrer-madde-havva-1223 @a4f078de6: KASA'ya bildirildi.
-- isg-ilke-havva-1223 @2c341a06f: taslak; Emre emriyle duruyor, KASA'ya bildirilmedi.
+- Post-it gecesi bitti: 10 veri dalı KASA'da (postit-374/342/341/343/344/332/346/312/311/368-369), hepsi tam denetle 0. Defter dalı defter-havva-2512 @cf1d0b76a (3 çelişki, ~14 borç).
 ## Yapılmakta / yarım
-- Çapraz örneklem (çeviri, ~%2): 00:00 sonrası, Opus ikinci geçiş (MACAIR kararı).
+- Yok. İtilmemiş commit 0, commit'siz değişiklik 0, süreç/ajan 0, post-it tutulmuyor.
+## Yapılacak
+- 47 eski worktree (hepsi temiz+itilmiş, ~30 GB) silinmesi: Emre kararı soruldu.
 ## Emre'den beklenen
-- Mükerrer tavan: 49'a indir mi, inf kalsın mı (cevapsız).
-- HAVVA worktree'leri (5) silinsin mi: hepsi itildi; izsiz dosyalar KASA commit kopyaları ve yeniden üretilebilir parti JSON'u.
+- #369 tam dalga kararı (pilot 200 seçildi) · TDV için tarayıcı seçimi · HAVVA 25 ARALIK oturumunu elle açmak (/devir makine HAVVA).
 ## Ölçülemeyen
-- Alt ajanların okuma titizliği (kayıt sayısı raporları ara sıra yanlış).
+- Eczane programı durumu.
