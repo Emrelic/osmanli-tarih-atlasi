@@ -1939,5 +1939,15 @@ window.YERLESIMLER_A78_AMERIKA = [
   s:[{f:"1922-03-23",t:"2000-12-31",d:"arjantin-cumhuriyeti"}],
   kaynak:"Gobierno de la Provincia de Santa Cruz, Municipios: https://www.santacruz.gob.ar/nuestra-provincia/municipios — Gobernador Gregores bloğunda \"Fundación: 23 de Marzo de 1922.\"",
   neden:"Önceki raporda BULUNAMADI dedim çünkü resmî sayfadaki tarih bloğunu bağlayamamıştım; HTML yeniden ölçüldü: 23 Mart 1922 Gobernador Gregores bloğunun içinde. 1923'te Santa Cruz Millî Toprağı'nda Cañadón León köyü (ad 2 Ocak 1925 Toprak kararnamesiyle).",
-  not:"SORUN (araştırma): Hedefe 124 km (80 km içinde uygun yer yok). 1922 'fundación'ının hangi devlet işlemine dayandığı (kararname, comisaría?) resmî sayfada yazmıyor; 1923'te fiilî devlet kurumu ayrıca belgelenmedi. · hedef -48.25, -71.75 · 124 km" }
+  not:"SORUN (araştırma): Hedefe 124 km (80 km içinde uygun yer yok). 1922 'fundación'ının hangi devlet işlemine dayandığı (kararname, comisaría?) resmî sayfada yazmıyor; 1923'te fiilî devlet kurumu ayrıca belgelenmedi. · hedef -48.25, -71.75 · 124 km" },
+{ ad:"Guarapuava (Paraná)",
+  tur:"sehir",
+  lat:-25.3907,
+  lon:-51.4628,
+  g:0,
+  kur:"1818-08-19",
+  s:[{f:"1818-08-19",t:"1822-09-07",d:"portekiz-brezilyasi"},{f:"1822-09-07",t:"1889-11-15",d:"brezilya-imparatorlugu"},{f:"1889-11-15",t:"2000-12-31",d:"brezilya-cumhuriyeti"}],
+  kaynak:"IBGE Cidades — Histórico / Formação Administrativa (Guarapuava), https://cidades.ibge.gov.br/brasil/pr/guarapuava/historico (API: https://servicodados.ibge.gov.br/api/v1/biblioteca?codmun=4109401&aspas=3) · \"Freguesia criada pelo Decreto de 19-08-1818, com a denominação de Nossa Senhora de Belém ... Elevada à condição de cidade pela Lei Provincial n.º 271, de 12-04-1871.\"",
+  neden:"#342: 1914 Paraná iç kesiminde (Catanduvas çevresi) yerleşim noktası yoktu, harita boş kalıyordu; Guarapuava 1914'te belediye (1911 bölünmesinde sede distrito) ve Brezilya egemenliğinde (Paraná eyaleti). Sahip zinciri bağımsızlık (1822-09-07) ve cumhuriyet (1889-11-15) günlerinde kırılır.",
+  not:"konum_kesinlik: kesin (şehir merkezi). Kuruluş = freguesia kararnamesi (IBGE); Fortim Atalaia 1810 öncesi. Mükerrer taraması: ad ve 3 km içinde kayıt yok." },
 ];
