@@ -60,6 +60,21 @@ def _sahip(y, gun):
     return r
 
 
+def _degisti_kutular(gun):
+    """data/d_sinirlar*.js icinde degisti + kutu tasiyan (hat=null) kayitlarin, gun'de gecerli kutulari."""
+    import glob, re
+    k = []
+    for f in glob.glob(os.path.join("data", "d_sinirlar*.js")):
+        for ln in open(f, encoding="utf-8"):
+            if '"degisti"' not in ln or '"kutu"' not in ln:
+                continue
+            m = re.search(r'"f":"([^"]*)","t":"([^"]*)"', ln)
+            q = re.search(r'"kutu":\[([-0-9.,]+)\]', ln)
+            if m and q and m.group(1) <= gun < m.group(2):
+                k.append(tuple(float(v) for v in q.group(1).split(",")))
+    return k
+
+
 def ana():
     ad = sys.argv[1]
     sc = SENARYO[ad]
@@ -94,6 +109,11 @@ def ana():
         a3 = f["properties"].get("ADM0_A3") or f["properties"].get("ISO_A3")
         if a3 in sc["ulke"]:
             poly[a3] = prep(shape(f["geometry"]))
+    # 1914'te bugunku sinirdan FARKLI olan kesimler (d_sinirlar "degisti" kutulari: Kotur, Bacirge, Kucuk Agri...):
+    # orada "gercek sahip = bugunku sinir" kabulu YANLISTIR, izgara noktasi olculmez (sahte uyusmazlik uretir).
+    dis = _degisti_kutular(gun)
+    if dis:
+        print("  degisti kutusu (olculmez): %d" % len(dis))
     ys = np.arange(la0, la1, 0.1)
     xs = np.arange(lo0, lo1, 0.1)
     G, T = [], []
@@ -101,6 +121,8 @@ def ana():
         for lo in xs:
             p = Point(lo, la)
             t = None
+            if any(k[0] <= lo <= k[2] and k[1] <= la <= k[3] for k in dis):
+                continue
             for a3, pg in poly.items():
                 if pg.contains(p):
                     t = sc["ulke"][a3]
