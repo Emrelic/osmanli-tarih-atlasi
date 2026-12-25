@@ -1,4 +1,4 @@
-# MOTOR-DEVIR-ETIKET — "dama tahtası" yaması (post-it #376) · ÖNERİ, UYGULANMADI
+# MOTOR-DEVIR-ETIKET — "dama tahtası" yaması (post-it #376) · ONAYLANDI (Emre, 25.12.2026), bir sonraki tam inşayı bekliyor
 
 Tarih: 25.12.2026 · Makine: MAC · Yama: `denetim/MOTOR-DEVIR-ETIKET-1225.diff` (`git apply --check` temiz)
 Bayrak: `MOTOR_DEVIR_ETIKET=1`; varsayılan kapalı.
@@ -40,5 +40,5 @@ Bayrak kapalıyken yamalı dosya bugünkü sayıları aynen verdi.
 - Kalan 4-6 kopuk parçanın nedeni incelenmedi (gerçek enklav/ada olabilir).
 - Sınır basamaklı/köşeli kalıyor: devir payı yaslama ve Chaikin'den geçmiyor. Bu ayrı bir iyileştirme konusu.
 - 18 km² boyasız kalıyor (pencerenin %0,004'ü); tam koşuda Değişmez 1 ile ölçülmeli.
-- Motor dosyası değiştiği için önbellek tuzu değişir ⇒ tam inşa (7-8 saat). Öneri: ayrı koşu açmadan
-  bir sonraki tam inşaya katmak. Emre onayı gerekir.
+- Motor dosyası değiştiği için önbellek tuzu değişir ⇒ tam inşa (7-8 saat). Emre kararı: ayrı koşu açılmaz,
+  bir sonraki tam inşaya katılır.
