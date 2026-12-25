@@ -18670,7 +18670,7 @@ function odakOfseti(hedef, kap) {
     ucusPencere.classList.add("gizli"); pencere.classList.add("gizli"); p.classList.remove("gizli");
     _pAcan = document.activeElement;
     if (p === ucusPencere) ucusGriGuncelle();
-    var kd = p.querySelector("#ucus-kapat, #ayarlar-kapat");
+    var kd = p.querySelector("#ucus-kapat") || p.querySelector("#ayarlar-kapat");
     if (kd) { try { kd.focus(); } catch (e) { /* odak yok */ } }
   }
   function _pKapat(p) {
