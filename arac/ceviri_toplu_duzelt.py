@@ -58,7 +58,12 @@ def main():
                 for r in kurallar:
                     if r.get("tur", t) != t or r.get("id", id_) != id_:
                         continue
-                    y = y.replace(r["eski"], r["yeni"])
+                    if r.get("onek") and not id_.startswith(r["onek"]):
+                        continue
+                    if r.get("kelime"):      # yalnız TAM sözcük (Latin harf komşusu yok)
+                        y = re.sub(r"(?<![A-Za-zÀ-ɏ'’\-])" + re.escape(r["eski"]) + r"(?![A-Za-zÀ-ɏ\-]|['’][A-Za-zÀ-ɏ])", r["yeni"], y)
+                    else:
+                        y = y.replace(r["eski"], r["yeni"])
                 return y if y != m else None
             n, ornek = degistir(k, t, f)
             if n:
