@@ -2528,3 +2528,8 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - **Hâlâ okunmadı (denenmedi):** Aruba 1986, Karabağ reyon günleri, Sina/Taba, Batı Sahra, #331 Lewis (archive.org ödünç), Kıbrıs çıkarma günü, Doğu Timor 7.12.1975.
 
 - **#382 (Halâib, 25 Aralık 2026):** Halâib 1885-02-05→1899-01-19 ingiltere dilimi ve Akîk'in aynı dilimi Masavva İtalyan işgali maddesinden devralmadır (yerleşim tanıklığı değil); 1899-1923 Halâib ingiliz-sudani'ye çevrildi. Teyit borcu: 1885-1899 gerçek sahip + 1902 Sudan idarî devri + Emre'nin bildirdiği Mısır içi/çevresi taralı-kahverengi alanlar (bölge 4/5/7 boyasız, Osmanlı tâbiî tarama; Mısır'ın 1914-12-18 öncesi "Osmanlı tâbiî" gösterimi) ayrı ölçülmedi. Harita etkisi koşu ister.
+
+## #377 Karakilise–Diyadin arası Rus taşması (Mac kaynak turu, 25.12.2026)
+- OKUNDU: Enes Mert Demir, "XIX. Yüzyılın Son Çeyreğinde Ağrı'daki (Karakilise) Asayiş ve Hudut Olayları", Hazine-i Evrak 6/6 (2024) s.241-270, doi 10.59054/hed.1560865 (PDF tam okundu): Berlin sonrası "Ağrı'nın (Karakilise) kuzeyinde Rusya, doğusunda İran" (s.243); Taşlıçay'da Osmanlı nöbetçi/jandarma kordonu. Kutudaki (39.73-39.97K 43.27-43.53D) Rus payı kuzey kenarda DOĞRU olabilir; Kuelluek bisektörü kaynak değildir.
+- OKUNAMADI: hat koordinatı. Makaledeki haritanın (BOA HRT.h 0413) görüntüsü metne dönmedi; 1913-14 sınır komisyonu/haritalı yayın bulunamadı (DergiPark aramaları 0 sonuç; TDV Kağızman/Iğdır maddeleri hat vermedi). Kaynaksız çizgi çizilmedi, veri değişmedi.
+- AÇIK: ATASE Doğu Cephesi haritası ya da BOA HRT.h 0413 görüntüsünden hat okunmalı; sonra Taşlıçay/Meliksan benzeri Osmanlı yardımcı nokta eklenir.
