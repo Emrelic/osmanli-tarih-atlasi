@@ -1,21 +1,23 @@
-# KASA raporu — 25.12.2026 ~10:50 — KASA 25 ARALIK [6a24ba] (koordinatör, devir)
+# KASA raporu — 25.12.2026 ~12:25 — KASA 25 ARALIK [6a24ba]
 
 ## Yapılan
-- Devralındı. Eski KASA [ffbbac] rapor verip emekli oldu (kayıtsız açık iş yok).
-- 9 bayat CCD oturumu arşivlendi: KASA 14 ARA, 4 Kasım, 29 KASIM, 16 KASIM, 17 KASIM, uzak erişim, forum, post-it #186, #175.
-- Ölçüm: yarım worktree 0, stash 0, süren atlas süreci 0. origin/main 874344961.
+- kosu-1224-inis GİRDİ (main 6c860104; denetle 0, denetle_yayin 0).
+- Demet GİRDİ (main 823b662d; denetle 0, denetle_yayin 0): oynat-dugmeleri, umit-ekokuma-teyit, umit-hakem-deniz, umit-uyum-2000, umit-ceviri-dogrula, umit-cift-kimlik, postit-374/342/341/343/344/332/346/312/311/368-369, defter-havva, macair-borc, antigravity-ceviri-bulgu, emrelic-sinir-2000.
+- Çatışmalar iki taraf korunarak çözüldü (a78_amerika, index.html, girdi_listesi). Tuzla 1570 maddesi m-232334.
+- Eski KASA oturumu emekli; 9 bayat CCD oturumu arşivlendi; kapı worktree'leri kaldırıldı.
 
 ## Yapılmakta / yarım
-- kosu-1224-inis (e75aacffb, main'in 2 önünde): push kapısı KURU koşu, worktree .claude/worktrees/kapi-kosu1224. Sahip KASA 25 ARALIK; bitiş: main'de.
+- Canlı site güncellemesi arka planda izleniyor.
 
-## Yapılacak (kapı sırası)
-- kosu-1224-inis → oynat-dugmeleri-1225 → yedek-mac-2512/macair-borc → umit-ekokuma-teyit-1225 → defter-havva-2512.
+## Yapılacak
+- yedek-mac-2512/macair-borc'ta yeni commit 885c13a07 (12:06, yalnız denetim/ dosyası): sıradaki kapıyla birlikte.
+- worktree-ucus-ayar-aciklama-1225 (dfd3d81d1): Emre'nin KASA ekranındaki onayı bekleniyor. ~90 arayüz metni çevrilmedi.
 
 ## Emre'den beklenen
-- KASA ekranında main'e itme onayı.
-- İki eski KASA uçbirim oturumu ([1394e1], [aa9702]) "waiting": cevap bekliyor olabilir; bu araçlarla arşivlenemiyor.
-- Forum oturumundan kalan: iletisim.kronoatlas@gmail.com Gmail kurulumu (18.11'den; güncel mi ölçülmedi).
-- KASA'da GitHub token 401 (py arac/not.py okuyamıyor).
+- ucus-ayar-aciklama dalı için itme onayı.
+- İki eski KASA uçbirim oturumu ([1394e1], [aa9702]) "waiting".
+- KASA'da GitHub token 401 (not.py).
+- forum devri: iletisim.kronoatlas Gmail kurulumu (güncel mi ölçülmedi).
 
 ## Ölçülemeyen
-- Post-it #186 ve #175 durumu (401). Main'de olmayan 233 uzak dalın içeriği.
+- Sitede gözle bakılmadı. Post-it durumları (401).
