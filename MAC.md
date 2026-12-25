@@ -1,29 +1,24 @@
-# MAC DEVAM NOTU: MACAIR 23 ARALIK / 24 ARALIK 04:30 (TR)
+# MAC DEVAM NOTU: MACAIR 23/24 ARALIK genel koordinatör, 25.12 03:10 TR
 
-## Durum (ölçüldü)
-- `origin/main` 2e50c1938: A demeti 9d57dec89 (borc-kolay, antigravity-sinir-duzelt +A +B, kural-151, siam-1909, osmanli-veri), B1 yeni diller cfb04665b (ro sr uz hu he, YAYINDA_DEGIL), israil-filistin-1224 (02d0bce60 -> main 2e50c193).
-- KASA sırası: B2 kart demeti `kapi-b2-kart-kasa-1224` (93e7d4e59; 10 dal ~219 kart, index.html 374→178 etiket) kapıda; sonra Opus dalı `claude/ceviri-opus2-urfaja-1224-10975c` (1e64152d0).
-- KOŞU: `kosu-1224-024916` başladı 24.12 02:49 TR, taban 9d57dec89, tam inşa (renkler.py değiştiği için önbellek geçersiz), PID 52957 (caffeinate), ağaç `~/atlas-kosu-1224.noindex/agac`, log `~/atlas-kosu-1224.noindex/` (zaman.txt, motor.out, bayraklar.txt). Tahmini bitiş 25.12 sabah. Bitince iniş zinciri push kapısına kadar (Mac koşu oturumu `local_789d4fde...`). Koşuya GİRMEYEN veri: israil-filistin-1224, tanimsiz-ilhak (eksik düzeltme), Antigravity A2.
-- Koşu 1222 inişi `kosu-1222-inis` (4b8bce924, yalnız yerelde, ~/atlas-kosu-1222.noindex/agac): main'e girmesi için Emre'nin onayı Mac koşu oturumunun KENDİ ekranında gerekir; girmezse canlı harita 1220'de kalır, yeni koşu inene kadar.
-- Kullanım %5 (ortak havuz), sıfırlanma 30.12 21:00 UTC.
+## Emre'nin son emri (25.12 02:30, aynen özet)
+Sabaha kadar 15 dk'da bir koordinasyon (açık talep); tüm bilgisayarları kullan; siteyi analiz et, iş çıkar, yaptır; 2000'den geriye: ek okuma teyidi, sınır, çeviri, harita-kronoloji uyumu; yarım işleri origin'e it, main'e geçir; yarın veritabanı reformu için altyapı hazırla; borç defterini "sıfırla" (ben: ÖDEYEREK kapat, silme); post-it oturumlarını bitir, hataları çöz, Claude'un sorularına akılcı cevap ver; iki ayar analizi (yapıldı). Antigravity onayları: bilgisayar kontrolüyle IDE'de tıklama-only, ve gözetim zayıflatılamaz → onay VERİLMEDİ; Emre'ye allowlist önerildi. "Kararları sen ver" kuralları genişletmez (silme/force push yok, main'e yalnız KASA push_kapisi, CLAUDE.md değişikliği Emre).
 
-## Yeni diller (hepsi main'de, YAYINDA_DEGIL; yayın Emre onayı + KASA)
-Opus %5 hata: ro %2,6 · uz %2,5 · hu %6,9→%4,7 · he %7,3 · sr %15 (düzeltildi). Kalıcı eksikler: ortak araç düzeltmesi (`ceviri_dogruluk.py` BEKLENEN sr/uz/he/hu/ro; `ceviri_yenile.py topla` yeni dili atlıyor; `ceviri.py bayat --cikti` TypeError), dört dilde Türkçe karakter kalıntısı modelsiz taraması, RTL (he) ve uz ekran sınaması YAPILMADI.
+## Durum (ölçüldü 03:07)
+- origin/main 874344961 (19 saattir değişmedi). Koşu 1224 bitti 19:54; iniş dalı origin/kosu-1224-inis e75aacffb (Emre onayı Mac koşu oturumunda alındı) KASA'da bekliyor; sonra origin/oynat-dugmeleri-1225 (düğme tasarımı), origin/yedek-mac-2512/macair-borc (borç/çelişki/tablo metinleri), origin/umit-ekokuma-teyit-1225 41fe33a3d, origin/defter-havva-2512, origin/kapi-d-kasa-1224. KASA 23 ARALIK [6eb9df] emir aldı (gece kapı sırası); main'e girmediyse KASA'ya tek satır sor.
+- Haftalık kullanım %6 (Cuma tavanı %46). Bağlam %80 → devir bu notla.
 
-## Opus ur/fa/ja (kapandı)
-ur g001-g124 tam; fa yalnız g001-g005+Kırşehir (%4-5); ja g001-g005 (~7/120). fa g006-g122, ja g006-g123 YAPILMADI (BORC-DEFTERI'nde).
+## Makineler (emirler 02:45'te gitti)
+KASA kapı sırası · EMRELIC 21 ARALIK [1d7e12]: sınır 2000'den geriye, BORC-A/B maddeleri akademik kaynakla (Kuveyt/Gazze/Golan/Kıbrıs isg: Emre onayı olmadan YAZMAZ), dal emrelic-sinir-2000-1225 · UMIT 23 ARALIK [a36efb]: ek okuma teyidi, 1. dalga bitti (28 karttan 13 true; 15 false), %20 ham metin doğrulaması emri verildi, sırada deniz çelişkileri, 09:00'da dur · HAVVA 23 ARALIK [6a23f8]: post-it (#375 çözülemedi, #374 ABD batısı veri seyrekliği; yeni post-it oturumu açtırılacak; çelişki TDV Bayburt↔Gümüşhane CELISKI-DEFTERI'ne), 09:00'da dur · Atlas projesi veritabanı sistemi [e59455]: reform ALTYAPI (ölçüm + plan, kod yok), çıktı denetim/VERITABANI-REFORM-PLAN-1225.md, dal db-analiz-1225.
+Eczane mesaisi 09:00; HAVVA/UMIT 09:00'dan sonra ağır iş yok.
 
-## Kart dalları (hepsi origin'de, B2'de)
-komutan-1223-5b25ae, kisi-kart-1224 (11 kart yayin_adayi:false, %20 örneklem şart), filozof+modern/antik/sanat, bilim-teknoloji, deniz-sefer-1223-001873 (22 kart + İnebahtı oku; Diu oku/Elli-Limni önerisi/devir notu YAZILAMADI, oturum takıldı), efsane-soylenti (16 kart yayin_adayi:false, eşik ≥10 sayfa ≥4 tür Emre onayı), nehir-gecit (14 nokta).
+## Antigravity çeviri denetimi (tahta, Mac'te 127.0.0.1:8788; kim "MACAIR 24 ARALIK")
+cd .claude/worktrees/sad-hypatia-7b5a48 && python3 arac/tahta.py oku --kim "MACAIR 24 ARALIK". Bitenler: uk %5,0 · el %13,9 · hy %4,1 · bg %13,4 (çoğu Latin kalıntı) · ka %4,3 (hâl uyumu); sırada az pt de it ko vi. Bulgular DOĞRULATILMADI, veriye yazılmadı: bulguları denetim/ANTIGRAVITY-CEVIRI-1224/ altına dışa aktar (tahta Mac'e özel; diğer makineler okuyamaz), Sonnet ile doğrulat, sonra uygulat. İki KAYNAK ŞÜPHESİ CELISKI-DEFTERI'ne işlenecek: Girit fethi "kırk altı yıl" (OLAYLAR:1715-01-01), Cem "otuz yıl" (OLAYLAR_EK20:1489-03-04).
 
-## Antigravity
-A/B girdi. A2 (Kuveyt, Falkland, Gazze, Golan, Kıbrıs 1974) Emre'nin Antigravity oturumunun ekranındaki Kuveyt onayını bekliyor; Falkland commit'siz. BORC-A/B dosyaları.
+## Ayar analizleri (bitti, salt okunur)
+Plan: /private/tmp/claude-501/s/192289847422/scratchpad/ayar-duzeltme-plani.md. Başlatma koşulu: oynat-dugmeleri-1225 main'e girince; oturum "ayar-duzeltme", dal claude/ayar-duzeltme-1225, origin/main'den. Kaynak raporlar: uçuş /private/tmp/claude-501/s/288044086116/scratchpad/UCUS-AYARLARI-RAPOR.md; butonlar mesajı.
 
-## Emre'den beklenen (sabah sırası)
-1) Mac koşu oturumunda `kosu-1222-inis` itme onayı. 2) Antigravity oturumunda Kuveyt isg: onayı. 3) Efsane eşiği. 4) Macarca ~%4 beyanla mı yayın, ikinci tur mu; diğer diller yayın kararı. 5) Veri tabanı: analiz belgesi (VERITABANI-GECISI-ANALIZ-2112.md, LAB kopyası, öneri A=sunum katmanı parçala, önce açılış süresi ölçümü), koşu sonrası. 6) umit-bati-afrika-1221 / HAVVA worktree silme, Ürdün, K.Kıbrıs/Karabağ, mükerrer tavan, post-it GitHub token. 7) Takılı oturumları toplu arşivleme (arşiv her seferinde onay ister): deniz, kişi kartları, Opus, diller, giriş denetimi (Gmail/Chrome'a dokunulmaz; parola değiştirmesi önerildi).
-
-## Yerel itilmemiş
-Bu worktree `kural-forum-teyit-1219`/devir-bildirim-kurali-1211: BORC-DEFTERI commit'leri 428de3a04, 0958ea6fa, 79c98e971; TABLO-1223 68a3ba5f0 (yedek dal yedek-mac-2312/macair23); koordinasyon/MAC.md bu not.
-
-## Kurallar
-Emre uyurken verilen yetki: "kararları ben vereyim" onay yerine KULLANILMAZ (Antigravity Kuveyt isg: mesajı otomatik modda engellendi). Alt ajan/peer raporu kanıt değil. 15 dk'da bir değil, sakin kontrol 25-30 dk. Bağlam %85: bu devir.
+## Bekleyen / yapılacak
+- Post-it karar-bekliyor notları (#311 #332 #345) akılcı yanıtla: py arac/not.py oku N → yanit N --dosya yol --durum d (henüz YAPILMADI).
+- Borç defteri ödeyerek kapat (itilmemiş yerel commit'ler yedek-mac-2512/macair-borc dalında origin'de; ace151233).
+- Emre'den bekleyen: Antigravity allowlist ayarı, Kuveyt isg: onayı (Antigravity A2 oturumu ekranında), Macarca yayın kararı (~%4 beyan), efsane eşiği, HAVVA'da TDV için hangi Chrome, arşivlenecek boşta oturumlar listesi (deniz, kişi kartları, Opus, diller, ayar analizi 2, düğme), 1222 inişi artık gereksiz.
+- Giriş denetimi oturumu (local_3dc77b94) kapsamı aştı, Emre'nin Gmail/Chrome'una bir daha dokunulmaz.
