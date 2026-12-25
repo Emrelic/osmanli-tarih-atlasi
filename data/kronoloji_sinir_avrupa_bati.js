@@ -606,7 +606,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Treccani «Belluno» («unita al Regno d'Italia nel 1866») · Viyana Barışı (3 Ekim 1866)" },
 
 { kimlik:"m-015973","toprak":true,  t:"1871-01-18", devlet:"almanya", devletler:["almanya","prusya"], sinir_id:"",
-  b:"Alman İmparatorluğu ilan edildi — Prusya eyaletleri imparatorluğun parçası oldu", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"Köln",
+  yer:"Bad Oldesloe, Gross Ippener, Hambergen, Kalkhorst, Mettendorf, Ratzeburg, Schwanewede, Suesel, Syke, Waxweiler, Wilstedt", b:"Alman İmparatorluğu ilan edildi — Prusya eyaletleri imparatorluğun parçası oldu", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"Köln",
   etiket:["konu-siyasi","almanya","prusya"],
   ic_not_ham_d:"18 Ocak 1871'de Versay'da Prusya Kralı I. Wilhelm Alman İmparatoru ilan edildi. Prusya'nın Ren, Vestfalya ve Saksonya eyaletleri (Köln, Aachen, Trier, Koblenz, Düsseldorf, Münster, Dortmund, Erfurt) Alman İmparatorluğu'nun parçası oldu; atlas bu tarihten itibaren onları Almanya rengiyle gösterir.", d:"18 Ocak 1871'de Versay'da Prusya Kralı I. Wilhelm Alman İmparatoru ilan edildi. Prusya'nın Ren, Vestfalya ve Saksonya eyaletleri (Köln, Aachen, Trier, Koblenz, Düsseldorf, Münster, Dortmund, Erfurt) Alman İmparatorluğu'nun parçası oldu; harita bu tarihten itibaren onları Almanya rengiyle gösterir.",
   kaynak:"Alman İmparatorluğu ilanı (18 Ocak 1871, Versay)" },
