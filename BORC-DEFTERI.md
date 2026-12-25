@@ -2466,3 +2466,9 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 
 **Kapandı / defterde (bu bölüme girmedi):** koşu 1222 ve 1224 inişleri (main'de) · oynat düğmeleri · telefon yatay düzen · Karesi ilhakı 1345 · dolgu sınır çizgisi · denetle bellek azaltma · SEO "dünya için gün hassasiyeti" iddiası (geri alındı, ESKİMİŞ) · Himaye etiketi teyitsizleri (`F-1221-HIMAYE-*`) · Facebook/SMTP (`A28/A29`) · antigravity ~40 teyitsiz bulgu (`ANTIGRAVITY-SINIR-1223/BORC-B.md`) · Diu kartı (`C-SV-1214-2`).
 - F-1225-TRAVEMUNDE (KASA 25.12, kapıda): denetle Değişmez 1c Travemünde'yi 1813 öncesi sahipsiz buldu; kayda `kur: 1813-01-01` (haritada görünme alt sınırı, kuruluş değil) yazıldı. 1813 öncesi Lübeck sahipliği akademik kaynakla okununca kaldırılır.
+
+## KARARLAR 25.12.2026 (Emre: "sen belirle, sıra ile hepsini çöz" — MACAIR 25 verdi, işlenirken geri alınabilir)
+- **K-1225-1 İhtilaflı yerler (`isg:` Kuveyt/Gazze/Golan/Kıbrıs…):** haritada FİİLÎ denetleyen devlet boyanır; künye/`ic_not`ta "ihtilaflı; uluslararası tanınan sahip: X" + BM kararı/akademik kaynak beyanı yazılır. Beyansız boyama yok; kaynak bulunamayan yer boşluk merdivenine girer.
+- **K-1225-2 NDH / Mançukuo / öteki kukla devletler:** ayrı devlet künyesi + `tabi:` (himaye/kukla) etiketi + kendi `harita:` boyası (patronun yakın tonu); varlık günleri antlaşma/ilan gününe bağlanır, kaynakla. Sıra: önce NDH (1941-04-10), sonra Mançukuo (1932-03-09).
+- **K-1225-3 Eski worktree silme:** CLAUDE.md "işi biten worktree sorulmadan silinir" kuralı geçerli; ölç (commit'siz değerli dosya yok, itilmemiş commit yok, süren iş yok), yalnız sağlayanı sil, sağlamayanı bildir; dallar silinmez. Yedeklenmemiş commit varsa önce `yedek-<makine>-GGAA/` olarak origin'e. Uygulayıcı: makine koordinatörleri kendi makinesinde.
+- Sıra: K-1 (veri/kaynak işi) → K-2 → K-3 (mekanik, ucuz). Uygulama Emre'nin başka bir yönergesine kadar post-it/kaynak oturumlarının bitiminden sonra, tek oturumda.
