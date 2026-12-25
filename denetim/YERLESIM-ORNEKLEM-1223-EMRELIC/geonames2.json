@@ -1,0 +1,1999 @@
+{
+"1": {
+"ad": "Vitez",
+"aday": {
+"id": "3187590",
+"name": "Vitez",
+"altname": "Vitezas,Витез,維特茲",
+"lat": "44.15424",
+"lng": "17.79009",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "BA",
+"population": "8140",
+"km": 0.4,
+"es": true,
+"q": "Vitez"
+},
+"sorgu": [
+"Vitez:9"
+]
+},
+"2": {
+"ad": "Mersin",
+"aday": {
+"id": "304531",
+"name": "Mersin",
+"altname": "Mersin,Mersino,Myrte,Mêrsîn,QIN,İçel,Μερσίνη,Мерсин",
+"lat": "36.81196",
+"lng": "34.63886",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "TR",
+"population": "537842",
+"km": 1.4,
+"es": true,
+"q": "Mersin"
+},
+"sorgu": [
+"Mersin:51"
+]
+},
+"3": {
+"ad": "Cusco (Qosqo)",
+"aday": {
+"id": "3941584",
+"name": "Cusco",
+"altname": "CUZ,Cosco,Cuschum,Cusco,Cuscu,Cuzco,Kuskas,Kusko,Qusqu,Κούσκο,Куска,Куско,Կուսկո,קוסקו,قوسقو,کسکو,کوزکو,कुज़्को,कुस्को,কোস্কো,ਕੁਸਕੋ,குசுக்கோ,กุสโก,კუსკო,ኩስኮ,クスコ,庫斯科,쿠스코",
+"lat": "-13.53188",
+"lng": "-71.96701",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "PE",
+"population": "428450",
+"km": 0.1,
+"es": true,
+"q": "Cusco"
+},
+"sorgu": [
+"Cusco:51"
+]
+},
+"4": {
+"ad": "Haderslev",
+"aday": {
+"id": "2620964",
+"name": "Haderslev",
+"altname": "Haderslev,Haderslevas,Haderslevo,Хадерслев,Хадэрслеў,ჰადერსლევი",
+"lat": "55.24943",
+"lng": "9.48771",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "DK",
+"population": "22011",
+"km": 0.2,
+"es": true,
+"q": "Haderslev"
+},
+"sorgu": [
+"Haderslev:51"
+]
+},
+"5": {
+"ad": "Bâne",
+"aday": {
+"id": "141584",
+"name": "Bāneh",
+"altname": "Бани,بانه",
+"lat": "35.9975",
+"lng": "45.8853",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "IR",
+"population": "110218",
+"km": 1.0,
+"es": true,
+"q": "Baneh|IR"
+},
+"sorgu": [
+"Baneh|IR:51"
+]
+},
+"6": {
+"ad": "Preah Vihear",
+"aday": {
+"id": "1826288",
+"name": "Pou",
+"altname": "Pou",
+"lat": "13.8642",
+"lng": "105.01661",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "KH",
+"population": "0",
+"km": 68.8,
+"es": true,
+"q": "Tbeng Meanchey|KH"
+},
+"sorgu": [
+"Tbeng Meanchey|KH:23",
+"Preah Vihear:51"
+]
+},
+"7": {
+"ad": "Kestel",
+"aday": {
+"id": "743404",
+"name": "Kestel",
+"altname": "Кестел",
+"lat": "40.19828",
+"lng": "29.21237",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "TR",
+"population": "36185",
+"km": 4.0,
+"es": true,
+"q": "Kestel"
+},
+"sorgu": [
+"Kestel:51"
+]
+},
+"8": {
+"ad": "Labuan (Victoria)",
+"aday": {
+"id": "1733782",
+"name": "Labuan",
+"altname": "Labuan,Виктория,Лабуан,لابوان,लाबुआन,লাবুয়ান,ਲਾਬੁਆਨ,ላቡዋን,ラブアン,纳闽",
+"lat": "5.28028",
+"lng": "115.2475",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "MY",
+"population": "95120",
+"km": 0.8,
+"es": true,
+"q": "Labuan"
+},
+"sorgu": [
+"Labuan:51"
+]
+},
+"9": {
+"ad": "Kissidougou",
+"aday": {
+"id": "2419472",
+"name": "Kissidougou",
+"altname": "KSI,Кисидугу",
+"lat": "9.1848",
+"lng": "-10.09987",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "GN",
+"population": "116019",
+"km": 0.6,
+"es": true,
+"q": "Kissidougou"
+},
+"sorgu": [
+"Kissidougou:51"
+]
+},
+"10": {
+"ad": "Minto Inlet (Kangiryuarmiut)",
+"aday": {
+"id": "6075018",
+"name": "Minto Inlet",
+"altname": "",
+"lat": "71.33424",
+"lng": "-117.00464",
+"c": "INLT",
+"fcn": "inlet",
+"cc": "CA",
+"population": "0",
+"km": 89.3,
+"es": true,
+"q": "Minto Inlet"
+},
+"sorgu": [
+"Minto Inlet:1",
+"Kangiryuarmiut:0"
+]
+},
+"11": {
+"ad": "Perth (İskoçya)",
+"aday": {
+"id": "2640358",
+"name": "Perth",
+"altname": "PSL,Pairth,Peairt,Pert,Pertas,Perth,Perth i Skottland,Περθ,Перт,Пърт,פרת,بيرث,پرت,پرتھ,پرتھ، سکاٹ لینڈ,パース,伯斯,퍼스",
+"lat": "56.39522",
+"lng": "-3.43139",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "GB",
+"population": "47350",
+"km": 0.4,
+"es": true,
+"q": "Perth"
+},
+"sorgu": [
+"Perth:51"
+]
+},
+"12": {
+"ad": "Léva (Levice)",
+"aday": {
+"id": "3059101",
+"name": "Levice",
+"altname": "Leua,Levice,Levicė,Léva,Lеvitsе,Љевице,Левице,Левіцэ,لوه,ليفيتسا,萊維采",
+"lat": "48.21563",
+"lng": "18.60705",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "SK",
+"population": "30556",
+"km": 0.2,
+"es": true,
+"q": "Léva"
+},
+"sorgu": [
+"Léva:51"
+]
+},
+"13": {
+"ad": "Sort",
+"aday": {
+"id": "3108663",
+"name": "Sort",
+"altname": "Σορτ,Сор,Сорт,Սորտ,索尔特",
+"lat": "42.41319",
+"lng": "1.13045",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "ES",
+"population": "2164",
+"km": 0.0,
+"es": true,
+"q": "Sort"
+},
+"sorgu": [
+"Sort:50"
+]
+},
+"14": {
+"ad": "New Amsterdam (Berbice)",
+"aday": {
+"id": "3376762",
+"name": "New Amsterdam",
+"altname": "Naujasis Amsterdamas,Nueva Ámsterdam,QSX,Нью-Амстэрдам,ניו אמסטרדם,新阿姆斯特丹,뉴암스테르담",
+"lat": "6.24924",
+"lng": "-57.51578",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "GY",
+"population": "35039",
+"km": 0.5,
+"es": true,
+"q": "New Amsterdam"
+},
+"sorgu": [
+"New Amsterdam:51"
+]
+},
+"15": {
+"ad": "Köysancak (Koya)",
+"aday": {
+"id": "94220",
+"name": "Koysinceq",
+"altname": "كوية,كۆيە",
+"lat": "36.08289",
+"lng": "44.62873",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "IQ",
+"population": "44987",
+"km": 0.1,
+"es": true,
+"q": "Koy Sanjaq|IQ"
+},
+"sorgu": [
+"Koy Sanjaq|IQ:1"
+]
+},
+"16": {
+"ad": "Batman",
+"aday": {
+"id": "321836",
+"name": "Batman",
+"altname": "BAL,Batman,Batman i Tyrkia,Batmanas,Êlih,Μπατμάν,Батман,Баҭман,Էլէհ,בטמן,ئێلح,باتمان,باتمان، ترکی,بتمن,بطمان,ضلع باتمان,बैटमैन,ব্যাটম্যান,ਬੈਟਮੈਨ,ბათმანი,ባትማን,バトマン,巴特曼,바트만",
+"lat": "37.88738",
+"lng": "41.13221",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "TR",
+"population": "452157",
+"km": 0.5,
+"es": true,
+"q": "Batman"
+},
+"sorgu": [
+"Batman:51"
+]
+},
+"17": {
+"ad": "Nikolai (Yukarı Kuskokwim)",
+"aday": {
+"id": "5869969",
+"name": "Nikolai",
+"altname": "NIB,Nikolai,Николаи,Николай,Ніколай,نيكولاى,نيكولاي,نیکولای، آلاسکا,निकोलाइ,尼古拉",
+"lat": "63.01333",
+"lng": "-154.375",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "US",
+"population": "93",
+"km": 0.6,
+"es": true,
+"q": "Nikolai"
+},
+"sorgu": [
+"Nikolai:51"
+]
+},
+"18": {
+"ad": "Belaya",
+"aday": {
+"id": "578230",
+"name": "Belaya",
+"altname": "Belaja,Belaya,Белая",
+"lat": "51.05878",
+"lng": "35.71088",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "RU",
+"population": "2810",
+"km": 0.0,
+"es": true,
+"q": "Belaya"
+},
+"sorgu": [
+"Belaya:51"
+]
+},
+"19": {
+"ad": "Lagos (Eko)",
+"aday": {
+"id": "2332459",
+"name": "Lagos",
+"altname": "LOS,Lacupolis,Lagos,Lagosa,Lagosas,Lagoso,Laguosos,Laqos,Èkó,Λάγος,Лагас,Лагос,Лагос шаары,Лаґос,Լագոս,לאגאס,לאגוס,لاجوس,لاغوس,لاگوس,لاگۆس,लागोस,লেগোস,ਲਾਗੋਸ,લાગોસ,லாகோஸ்,లాగోస్,ಲಾಗೊಸ್,ലാഗോസ്,เลกอส,လေးဂို့စ်မြို့,ლაგოსი,ሌጎስ,ラゴス,拉哥斯,라고스",
+"lat": "6.45407",
+"lng": "3.39467",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "NG",
+"population": "15388000",
+"km": 0.7,
+"es": true,
+"q": "Lagos"
+},
+"sorgu": [
+"Lagos:51"
+]
+},
+"20": {
+"ad": "Sechín Alto",
+"aday": {
+"id": "3691955",
+"name": "Sechín Alto",
+"altname": "Carbonería",
+"lat": "-9.45991",
+"lng": "-78.2389",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "PE",
+"population": "0",
+"km": 0.9,
+"es": true,
+"q": "Sechín Alto"
+},
+"sorgu": [
+"Sechín Alto:1"
+]
+},
+"21": {
+"ad": "Rinconada (Puna)",
+"aday": {
+"id": "3839023",
+"name": "Rinconada",
+"altname": "Rinconada,Ринконада,رنکونادا,رينكونادا,رینکونادا,रिनकोनाडा,রিনকোনাডা,ਰਿਨਕੋਨਾਡਾ,ሪንኮናዳ,リンコナダ",
+"lat": "-22.44084",
+"lng": "-66.16724",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "AR",
+"population": "0",
+"km": 1.4,
+"es": true,
+"q": "Rinconada"
+},
+"sorgu": [
+"Rinconada:51"
+]
+},
+"22": {
+"ad": "Yakutsk",
+"aday": {
+"id": "2013159",
+"name": "Yakutsk",
+"altname": "Iakoutsk,Jakutsk,YKS,Yakutsk,Дьокуускай,Якутск,ياكوتسك,یاکوتسک,याकुत्स्क,ইয়াকুটস্ক,ਯਾਕੁਤਸਕ,ያኩትስክ,ヤクーツク,야쿠츠크",
+"lat": "62.03114",
+"lng": "129.72288",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "RU",
+"population": "235600",
+"km": 0.6,
+"es": true,
+"q": "Yakutsk"
+},
+"sorgu": [
+"Yakutsk:8"
+]
+},
+"23": {
+"ad": "Ndjamena",
+"aday": {
+"id": "2427123",
+"name": "N'Djamena",
+"altname": "Indschamina,N'Djamena,NDJ,Ndjamena,Ndżamena,Ndžamena,Nĝameno,N’Djamena,N’Dj·amèna,Yamena,Τζαμένα,Нджамена,נג'מנה,انجامنا,انجمينا,نجامینا,نجامێنا,نجمینا,ܢܓܡܝܢܐ,ንጃሜና,ンジャメナ,恩賈梅納,은자메나",
+"lat": "12.10672",
+"lng": "15.0444",
+"c": "PPLC",
+"fcn": "capital of a political entity",
+"cc": "TD",
+"population": "1359526",
+"km": 0.1,
+"es": true,
+"q": "Ndjamena"
+},
+"sorgu": [
+"Ndjamena:10"
+]
+},
+"24": {
+"ad": "Zencan",
+"aday": {
+"id": "111453",
+"name": "Zanjan",
+"altname": "JWN,Zandschan,Zandžan,Zanjan,Zəncan,Зенджан,زنجان",
+"lat": "36.67642",
+"lng": "48.49628",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "IR",
+"population": "357471",
+"km": 1.7,
+"es": true,
+"q": "Zanjan|IR"
+},
+"sorgu": [
+"Zanjan|IR:51"
+]
+},
+"25": {
+"ad": "Saint-Maurice d'Agaune",
+"aday": {
+"id": "2658864",
+"name": "Saint-Maurice",
+"altname": "Agaunum,Saint-Maurice VS,Saint-Maurice i Sveits,San Mauricio,Sent-Môris,سن‌موریس,聖莫里斯",
+"lat": "46.21826",
+"lng": "7.0032",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "CH",
+"population": "3701",
+"km": 0.5,
+"es": true,
+"q": "Saint-Maurice|CH"
+},
+"sorgu": [
+"Saint-Maurice|CH:51"
+]
+},
+"26": {
+"ad": "Halls Creek",
+"aday": {
+"id": "2070176",
+"name": "Halls Creek",
+"altname": "HCQ,Halls Creek",
+"lat": "-18.22485",
+"lng": "127.66647",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "AU",
+"population": "1734",
+"km": 0.7,
+"es": true,
+"q": "Halls Creek"
+},
+"sorgu": [
+"Halls Creek:51"
+]
+},
+"27": {
+"ad": "Yeni Ürgenç",
+"aday": {
+"id": "1512473",
+"name": "Urganch",
+"altname": "Ourguentch,UGC,Urganch,Urgench,Urgentj,Ürgenç,Урганч,Ургенч,Ургунҷ,Үргенш,أورجينج,ارجنج,ارجنچ,उर्गेंच,উর্গেঞ্চ,ਉਰਗੇਂਚ,ኡርጌንች,ウルゲンチ,우르겐치",
+"lat": "41.55177",
+"lng": "60.63143",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "UZ",
+"population": "145000",
+"km": 0.3,
+"es": true,
+"q": "Urgench|UZ"
+},
+"sorgu": [
+"Urgench|UZ:3"
+]
+},
+"28": {
+"ad": "Korsakov (Güney Sahalin)",
+"aday": {
+"id": "2124286",
+"name": "Korsakov",
+"altname": "Korsakov,Korsakow,Карсакаў,Корсаков,كورسكوف,کورساکوف,コルサコフ,科尔萨科夫,코르사코프",
+"lat": "46.63406",
+"lng": "142.78288",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "RU",
+"population": "35091",
+"km": 0.3,
+"es": true,
+"q": "Korsakov"
+},
+"sorgu": [
+"Korsakov:10"
+]
+},
+"29": {
+"ad": "St. Petersburg",
+"aday": {
+"id": "498817",
+"name": "Saint Petersburg",
+"altname": "LED,Lungsod ng Sankt-Peterburg,Peterburi,Petrohrad,Petropolis,Pietari,Piiteri,Pétursborg,Saint Petersburg,Saint Pétersbourg,Saint-Pétersbourg,San Petersburgo,San Pietroburgo,San Pietruburgu,Sankt Peterburg,Sankt Peterburgas,Sankt Petersborg,Sankt Petersburg,Sankt Péitersbuerg,Sankt-Peterburg,Sankt-Peterburgo,Sankt-Peterburq,Sankt-Petersburg,Sanktpēterburga,Sant Petersburg,Sant Petersburgo,Sant-Petersbourg,Santa Peterburg,Sint Petersbork,Sint-Petersburch,Sint-Petersburg,St Petersburg,St. Petersburg,Szentpétervár,São Petersburgo,sankt. peterburg,Αγία Πετρούπολη,Бетъырбух,Санкт Петербург,Санкт-Петербург,Սանկտ Պետերբուրգ,סנקט פטרבורג,سانت بطرسبرغ,سن پترزبورگ,سینٹ پیٹرز برگ,सेंट पीटर्सबर्ग,সেন্ট পিটার্সবার্গ,ਸੇਂਟ ਪੀਟਰਸਬਰਗ,เซนต์ปีเตอร์สเบิร์ก,სანკტ-პეტერბურგი,ሴንት ፒተርስበርግ,サンクトペテルブルク,圣彼得堡,聖彼得堡,상트페테르부르크",
+"lat": "59.93863",
+"lng": "30.31413",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "RU",
+"population": "5351935",
+"km": 1.3,
+"es": true,
+"q": "St. Petersburg"
+},
+"sorgu": [
+"St. Petersburg:51"
+]
+},
+"30": {
+"ad": "Horsham",
+"aday": {
+"id": "2163055",
+"name": "Horsham",
+"altname": "HSM,Horsham,Horšama,Horšamas,Χόρσαμ,Горшам,Хоршем,הורשם,هورشام,هورشام، ویکتوریا,ھۆرشەم، ڤیکتۆریا,ہورشم,ہوشیم، وکٹوریہ,हॉर्शम,হরশাম,હોર્શમ,ஹார்ஷம்,హోర్ షం,ಹಾರ್ಶಾಂ,හෝර්ෂැම්,ฮอร์ชัม,ჰორშემი,ᱦᱚᱨᱥᱟᱢ,ホーシャム,霍舍姆,호샴",
+"lat": "-36.71131",
+"lng": "142.19981",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "AU",
+"population": "16985",
+"km": 0.1,
+"es": true,
+"q": "Horsham"
+},
+"sorgu": [
+"Horsham:51"
+]
+},
+"31": {
+"ad": "Viana (Maranhão)",
+"aday": {
+"id": "3385122",
+"name": "Viana",
+"altname": "Виана",
+"lat": "-3.22028",
+"lng": "-45.00361",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "BR",
+"population": "51442",
+"km": 1.3,
+"es": true,
+"q": "Viana"
+},
+"sorgu": [
+"Viana:51"
+]
+},
+"32": {
+"ad": "Doha (Katar)",
+"aday": {
+"id": "290030",
+"name": "Doha",
+"altname": "Ad-Dauha,Ad-Dawḩah,DOH,Dauhá,Dawḥa,Dewhe,Doh,Doha,Doho,Dooxa,Doʻha,Doḥa,Duoha,Däuha,Ντόχα,Дохæ,Доха,Дохо,Доҳа,Доһа,Դոհա,דאכא,דוחא,الدوحة,الدوحه,دوحه,دوحہ,دوحە,دوھا,دەوحە,दोहा,দোহা,দোহার,ਦੋਹਾ,தோகா,ದೊಹಾ,ദോഹ,โดฮา,དྷོ་ཧ།,ဒိုဟာမြို့,დოჰა,ዶሃ,ドーハ,多哈,도하",
+"lat": "25.28545",
+"lng": "51.53096",
+"c": "PPLC",
+"fcn": "capital of a political entity",
+"cc": "QA",
+"population": "344939",
+"km": 0.1,
+"es": true,
+"q": "Doha"
+},
+"sorgu": [
+"Doha:51"
+]
+},
+"33": {
+"ad": "Puerto Baquerizo Moreno (San Cristóbal, Galápagos)",
+"aday": {
+"id": "3652758",
+"name": "Puerto Baquerizo Moreno",
+"altname": "Puerto Bakeriso Morenas,Puerto Baquerizo Moreno,Пуерто-Бакерісо-Морено,Пуэрто-Бакерисо-Морено,פוארטו בקריסו מורנו,بويرتو بكويريزو مورينو,پورتو باکوریزو مورینو,پویرتو باکریزو مورنو,پویرتو باکریزو مورینو,پویرتو باکویریسو مورینو,प्यूर्टो बैक्वेरीज़ो मोरेनो,পুয়ের্তো বাকেরিজো মোরেনো,ਪੁਏਰਤੋ ਬਾਕੇਰਿਜ਼ੋ ਮੋਰੇਨੋ,ፖርቱ ባከሪዞ ሞሬኖ,プエルト・バケリソ・モレノ,巴克里索莫雷諾港,푸에르토바케리소모레노",
+"lat": "-0.90172",
+"lng": "-89.61021",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "EC",
+"population": "7290",
+"km": 0.2,
+"es": true,
+"q": "Puerto Baquerizo Moreno"
+},
+"sorgu": [
+"Puerto Baquerizo Moreno:6"
+]
+},
+"34": {
+"ad": "Margat (Marqab)",
+"aday": {
+"id": "166224",
+"name": "Qal‘at al Marqab",
+"altname": "Markab Castle",
+"lat": "35.15107",
+"lng": "35.94972",
+"c": "RUIN",
+"fcn": "ruin(s)",
+"cc": "SY",
+"population": "0",
+"km": 0.1,
+"es": true,
+"q": "Marqab|SY"
+},
+"sorgu": [
+"Marqab|SY:10"
+]
+},
+"35": {
+"ad": "Ibrahim al Khalil",
+"aday": {
+"id": "6998238",
+"name": "Ibrāhīm al Khalīl",
+"altname": "ابراهيم الخليل,ڕزگارى",
+"lat": "37.13963",
+"lng": "42.56995",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "IQ",
+"population": "0",
+"km": 0.0,
+"es": true,
+"q": "Ibrahim al Khalil"
+},
+"sorgu": [
+"Ibrahim al Khalil:39"
+]
+},
+"36": {
+"ad": "Christchurch",
+"aday": {
+"id": "2192362",
+"name": "Christchurch",
+"altname": "CHC,Christchurch,Christopolis,Crīstcirice,Kraistčerčas,Kraistčērča,Kraystcherch,Kraysçörç,Kristkirko,Ōtautahi,Κράισττσερτς,Крайстчерч,Крайстчърч,Крайстчэрч,Крайстчёрч,Крајстчерч,קרייסטצרץ,كرايستشرش,کرائسٹ چرچ,کرایست‌چرچ,کرایسټ چرچ,क्राइस्टचर्च,ক্রাইস্টচার্চ,ਕ੍ਰਾਈਸਟਚਰਚ,கிறைஸ்ட்சேர்ச்,ക്രൈസ്റ്റ്‌ചർച്ച്‍,ไครสต์เชิร์ช,ခရစ်ချပ်ချ်မြို့,კრაისტჩერჩი,ክራይስትቹርች,クライストチャーチ,基督城,크라이스트처치",
+"lat": "-43.53333",
+"lng": "172.63333",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "NZ",
+"population": "419200",
+"km": 0.3,
+"es": true,
+"q": "Christchurch"
+},
+"sorgu": [
+"Christchurch:51"
+]
+},
+"37": {
+"ad": "Nikolayevsk (Amur ağzı)",
+"aday": {
+"id": "2122850",
+"name": "Nikolayevsk-on-Amure",
+"altname": "NLI,Nikolaevsk-na-Amur,Nikolajevsk aan de Amoer,Nikolajevsk-na-Amure,Nikolayevsk-on-Amur,Nikolaïevsk-sur-l'Amour,Nikołajewsk nad Amurem,Николаевск-на-Амуре,Николајевск на Амуру,ニコラエフスク・ナ・アムーレ,尼古拉耶夫斯克,니콜라옙스크나아무레",
+"lat": "53.14657",
+"lng": "140.72287",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "RU",
+"population": "27152",
+"km": 0.9,
+"es": true,
+"q": "Nikolayevsk-na-Amure|RU"
+},
+"sorgu": [
+"Nikolayevsk-na-Amure|RU:3"
+]
+},
+"38": {
+"ad": "Yebrîn (Jabrin)",
+"aday": {
+"id": "100442",
+"name": "Yabrīn",
+"altname": "Jabrin,Jabrin Oasis,Jabrīn,Wahat Jabrin,Wāḩat Jabrīn,Yabrin,Yabrīn",
+"lat": "23.25",
+"lng": "48.98333",
+"c": "OAS",
+"fcn": "oasis(-es)",
+"cc": "SA",
+"population": "0",
+"km": 9.5,
+"es": true,
+"q": "Jabrin"
+},
+"sorgu": [
+"Yebrîn:1",
+"Jabrin:10"
+]
+},
+"39": {
+"ad": "Garapan (Saipan)",
+"aday": {
+"id": "13527050",
+"name": "Garapan",
+"altname": "",
+"lat": "15.21107",
+"lng": "145.72038",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "MP",
+"population": "3096",
+"km": 3.6,
+"es": true,
+"q": "Garapan"
+},
+"sorgu": [
+"Garapan:14"
+]
+},
+"40": {
+"ad": "Praisos",
+"aday": {
+"id": "12534369",
+"name": "Praesus",
+"altname": "Πραισός",
+"lat": "35.12217",
+"lng": "26.09097",
+"c": "ANS",
+"fcn": "archaeological/prehistoric site",
+"cc": "GR",
+"population": "0",
+"km": 0.1,
+"es": false,
+"q": "Praisos"
+},
+"sorgu": [
+"Praisos:2"
+]
+},
+"41": {
+"ad": "Chocontá",
+"aday": {
+"id": "3686422",
+"name": "Chocontá",
+"altname": "",
+"lat": "5.14468",
+"lng": "-73.68578",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "CO",
+"population": "7592",
+"km": 0.4,
+"es": true,
+"q": "Chocontá"
+},
+"sorgu": [
+"Chocontá:11"
+]
+},
+"42": {
+"ad": "Srebrenik",
+"aday": {
+"id": "3190158",
+"name": "Srebrenik",
+"altname": "Srebrenikas,Сребреник",
+"lat": "44.70819",
+"lng": "18.48834",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "BA",
+"population": "6723",
+"km": 0.4,
+"es": true,
+"q": "Srebrenik"
+},
+"sorgu": [
+"Srebrenik:15"
+]
+},
+"43": {
+"ad": "Chignik (Alaska Yarımadası)",
+"aday": {
+"id": "5859193",
+"name": "Chignik",
+"altname": "Chignik,KCL,Чигник,Чигнік,تشيجنيك,تشيغنيك,چیقنیک، آلاسکا,چیگنیک، آلاسکا,चिगनिक,ചിഗ്നിക്,奇格尼克",
+"lat": "56.29442",
+"lng": "-158.4038",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "US",
+"population": "87",
+"km": 0.7,
+"es": true,
+"q": "Chignik"
+},
+"sorgu": [
+"Chignik:39"
+]
+},
+"44": {
+"ad": "Xochicalco",
+"aday": {
+"id": "11228599",
+"name": "Xochicalco",
+"altname": "Zona Arqueológica Xochicalco",
+"lat": "18.80399",
+"lng": "-99.29636",
+"c": "ANS",
+"fcn": "archaeological/prehistoric site",
+"cc": "MX",
+"population": "0",
+"km": 0.0,
+"es": true,
+"q": "Xochicalco"
+},
+"sorgu": [
+"Xochicalco:9"
+]
+},
+"45": {
+"ad": "Palu",
+"aday": {
+"id": "302912",
+"name": "Palu",
+"altname": "Palu,Romanopolis,Παλού,Палу,Բալու,Ῥωμανοῦπολις",
+"lat": "38.69135",
+"lng": "39.91984",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "TR",
+"population": "11271",
+"km": 1.5,
+"es": true,
+"q": "Palu"
+},
+"sorgu": [
+"Palu:51"
+]
+},
+"46": {
+"ad": "Dimbos",
+"aday": {
+"id": "747476",
+"name": "Erdoğan",
+"altname": "",
+"lat": "40.20681",
+"lng": "29.36571",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "TR",
+"population": "0",
+"km": 8.0,
+"es": true,
+"q": "Dimboz|TR"
+},
+"sorgu": [
+"Dimboz|TR:1"
+]
+},
+"47": {
+"ad": "Sivas",
+"aday": {
+"id": "300619",
+"name": "Sivas",
+"altname": "Sebastea,Sivas,Sivasas,Sêwas,VAS,Σεβάστεια,Сивас,Сівас,Սեբաստիա,סיווס,سيواس,سیواس,سێواس,सिवास,সিভাস,სივასი,ሲቫስ,スィヴァス,錫瓦斯,시바스",
+"lat": "39.74833",
+"lng": "37.01611",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "TR",
+"population": "264022",
+"km": 0.2,
+"es": true,
+"q": "Sivas"
+},
+"sorgu": [
+"Sivas:51"
+]
+},
+"48": {
+"ad": "Pensacola",
+"aday": {
+"id": "4168228",
+"name": "Pensacola",
+"altname": "PNS,Pensacola,Pensacola i Florida,Pensakola,Пенсакола,بينساكولا,پنساکولا، فلوریدا,पेन्साकोला,ペンサコーラ,彭萨科拉,彭薩哥拉,펜서콜라",
+"lat": "30.42131",
+"lng": "-87.21691",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "US",
+"population": "53724",
+"km": 0.0,
+"es": true,
+"q": "Pensacola"
+},
+"sorgu": [
+"Pensacola:51"
+]
+},
+"49": {
+"ad": "Bolayır",
+"aday": {
+"id": "750525",
+"name": "Bolayır",
+"altname": "Bulair",
+"lat": "40.51498",
+"lng": "26.75725",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "TR",
+"population": "1053",
+"km": 2.0,
+"es": true,
+"q": "Bolayır"
+},
+"sorgu": [
+"Bolayır:2"
+]
+},
+"50": {
+"ad": "San Salvador Kalesi, Heping Adasi (Keelung)",
+"aday": {
+"id": "1678228",
+"name": "Keelung",
+"altname": "Chilung,Cơ Long,Giĕ-lè̤ng,Ke-lâng-chhī,Keelung,Kota Keelung,Kî-lùng-sṳ,Ťi-lung,Ши-лун,كي لنغ,基隆市,지룽 시",
+"lat": "25.13089",
+"lng": "121.74094",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "TW",
+"population": "362487",
+"km": 2.5,
+"es": true,
+"q": "Keelung"
+},
+"sorgu": [
+"San Salvador Kalesi, Heping Adasi:0",
+"Keelung:51"
+]
+},
+"51": {
+"ad": "Kangamba",
+"aday": {
+"id": "3351776",
+"name": "Luchazes",
+"altname": "Bala Cangamba,Cangamba",
+"lat": "-13.70245",
+"lng": "19.86453",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "AO",
+"population": "0",
+"km": 0.7,
+"es": true,
+"q": "Cangamba|AO"
+},
+"sorgu": [
+"Cangamba|AO:12"
+]
+},
+"52": {
+"ad": "Luanda",
+"aday": {
+"id": "2240449",
+"name": "Luanda",
+"altname": "LAD,Louanda,Luand,Luanda,Luando,Lwanda,Lúanda,Λουάντα,Луандæ,Луанда,Լուանդա,לואנדה,לואנדע,لوآندا,لواندا,لونڈا,लुआंडा,लुआण्डा,লুয়ান্ডা,ਲੁਆਂਦਾ,லுவாண்டா,ลูอันดา,ལའུན་ཌ།,ლუანდა,ሏንዳ,ルアンダ,盧安達,罗安达,루안다",
+"lat": "-8.83682",
+"lng": "13.23432",
+"c": "PPLC",
+"fcn": "capital of a political entity",
+"cc": "AO",
+"population": "2776168",
+"km": 0.6,
+"es": true,
+"q": "Luanda"
+},
+"sorgu": [
+"Luanda:51"
+]
+},
+"53": {
+"ad": "Pliska",
+"aday": {
+"id": "728199",
+"name": "Pliska",
+"altname": "Aboba,Pliska,Плиска",
+"lat": "43.36667",
+"lng": "27.11667",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "BG",
+"population": "1263",
+"km": 0.0,
+"es": true,
+"q": "Pliska"
+},
+"sorgu": [
+"Pliska:10"
+]
+},
+"54": {
+"ad": "Ternate",
+"aday": {
+"id": "1624041",
+"name": "Ternate",
+"altname": "Ternate,Тернате,テルナテ島,테르나테 섬",
+"lat": "0.79065",
+"lng": "127.38424",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "ID",
+"population": "210836",
+"km": 1.9,
+"es": true,
+"q": "Ternate"
+},
+"sorgu": [
+"Ternate:51"
+]
+},
+"55": {
+"ad": "Liaoyang",
+"aday": {
+"id": "2036113",
+"name": "Liaoyang",
+"altname": "LQQ,Liao-jang,Liaojangas,Liaoyang,Liâu-iông-chhī,Lièu-iòng,Liêu Dương,Ljaojan,Љаојанг,Ляоян,لياۋياڭ شەھەر,لیاویانگ,辽阳市,遼陽,遼陽市,랴오양 시",
+"lat": "41.27194",
+"lng": "123.17306",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "CN",
+"population": "687890",
+"km": 0.6,
+"es": true,
+"q": "Liaoyang"
+},
+"sorgu": [
+"Liaoyang:51"
+]
+},
+"56": {
+"ad": "Ashkasham",
+"aday": {
+"id": "1148268",
+"name": "Ashkāsham",
+"altname": "",
+"lat": "36.68333",
+"lng": "71.53333",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "AF",
+"population": "12120",
+"km": 0.0,
+"es": true,
+"q": "Ashkasham"
+},
+"sorgu": [
+"Ashkasham:2"
+]
+},
+"57": {
+"ad": "Hohhot (İç Moğolistan)",
+"aday": {
+"id": "2036892",
+"name": "Hohhot",
+"altname": "Chöch Chot,Chöch chot,HET,Hohhot,Hohhot-chhī,Hohhot-sṳ,Hohotas,Hoxhot,Hoĥoto,Huhhot,Hūhéhàotè,Kökxot shehiri,Хох хот,Хохот,Хух-Хото,חוחחוט,هوهوت,ہو ہاٹ,ہوہوٹ,होहोत,होह्होट,হোহহট,ਹੋਹ੍ਹੋਟ,ฮูฮอต,མཁར་སྔོན་གྲོང་ཁྱེར།,ሆህሆት,ᠬᠥᠬᠡᠬᠣᠲᠠ,フフホト,呼和浩特,呼市,후허하오터 시",
+"lat": "40.81056",
+"lng": "111.65222",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "CN",
+"population": "3446100",
+"km": 1.0,
+"es": true,
+"q": "Hohhot"
+},
+"sorgu": [
+"Hohhot:51"
+]
+},
+"58": {
+"ad": "Sincar",
+"aday": {
+"id": "448149",
+"name": "Sinjār",
+"altname": "Sincar,Sindjar,Sindschar,Sindżar,Sindžar,Sindžár,Sinjar,Σιντζάρ,Синджар,Синџар,Սինջար,סינג'אר,سنجار,شنگال,شەنگال,ܫܝܓܳܪ",
+"lat": "36.3209",
+"lng": "41.87656",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "IQ",
+"population": "38294",
+"km": 0.7,
+"es": true,
+"q": "Sincar"
+},
+"sorgu": [
+"Sincar:1"
+]
+},
+"59": {
+"ad": "Ilam",
+"aday": {
+"id": "1283333",
+"name": "Ilām",
+"altname": "",
+"lat": "26.90943",
+"lng": "87.92824",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "NP",
+"population": "17491",
+"km": 0.3,
+"es": true,
+"q": "Ilam"
+},
+"sorgu": [
+"Ilam:51"
+]
+},
+"60": {
+"ad": "Punta Arenas",
+"aday": {
+"id": "3874787",
+"name": "Punta Arenas",
+"altname": "PUQ,Ponta Arenasos,Promontorium Arenosum,Punta Arenas,Punta Arenasas,Puntaarenasa,Πούντα Αρένας,Пунта Аренас,Пунта Арэнас,Пунта-Аренас,פּונטא ארענאס,פונטה ארנס,بونتا أرينس,پونتا آرناس,پونتا اریناس,پونتا ارینس,پونتہ ارینس,पुंता अरेनास,পুন্তা আরেনাস,ਪੁੰਤਾ ਅਰੇਨਾਸ,ปุนตาอาเรนัส,პუნტა-არენასი,ፑንታ አሬናስ,プンタ・アレーナス,蓬塔阿雷纳斯,푼타아레나스",
+"lat": "-53.16282",
+"lng": "-70.90922",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "CL",
+"population": "117430",
+"km": 1.2,
+"es": true,
+"q": "Punta Arenas"
+},
+"sorgu": [
+"Punta Arenas:51"
+]
+},
+"61": {
+"ad": "Kenai (Nikolayevskiy Redut)",
+"aday": {
+"id": "5866063",
+"name": "Kenai",
+"altname": "ENA,Kenai,Кенай,Кинај,קנאי,كيناي,کنای، آلاسکا,کینائی، الاسکا,केनाइ,キナイ,基奈",
+"lat": "60.55444",
+"lng": "-151.25833",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "US",
+"population": "7661",
+"km": 0.1,
+"es": true,
+"q": "Kenai"
+},
+"sorgu": [
+"Kenai:51"
+]
+},
+"62": {
+"ad": "Roșiori de Vede",
+"aday": {
+"id": "668605",
+"name": "Roșiorii de Vede",
+"altname": "",
+"lat": "44.11667",
+"lng": "24.98333",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "RO",
+"population": "27416",
+"km": 1.3,
+"es": false,
+"q": "Roșiori de Vede"
+},
+"sorgu": [
+"Roșiori de Vede:4"
+]
+},
+"63": {
+"ad": "Nuestra Señora de Caraballeda",
+"aday": {
+"id": "3481365",
+"name": "El Caribe",
+"altname": "",
+"lat": "10.6129",
+"lng": "-66.84756",
+"c": "PPLX",
+"fcn": "section of populated place",
+"cc": "VE",
+"population": "0",
+"km": 1.9,
+"es": true,
+"q": "Caraballeda|VE"
+},
+"sorgu": [
+"Caraballeda|VE:6"
+]
+},
+"64": {
+"ad": "Bayonne",
+"aday": {
+"id": "3034475",
+"name": "Bayonne",
+"altname": "Baiona,Bajona,Bajonna,Bajono,Bayona,Bayonne,XBY,Байон,Байонна,Баёна,Бајон,באיון,بايون,بایون,บายอน,バイヨンヌ,巴约讷,바욘",
+"lat": "43.49316",
+"lng": "-1.473",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "FR",
+"population": "44396",
+"km": 0.2,
+"es": true,
+"q": "Bayonne"
+},
+"sorgu": [
+"Bayonne:51"
+]
+},
+"65": {
+"ad": "Westport (Kansas City)",
+"aday": {
+"id": "4393217",
+"name": "Kansas City",
+"altname": "Caasimada Kansas,Dinas Kansas,KCMO,Kansas City,Kansas City i Missouri,Kansas Lakanbalen,Kansasurbo,Kanzas Shehiri,Kanzas Siti,Kanzas Sitis,Kanzassitija,Kota Kansas,Lungsod ng Kansas,MKC,Ìlú Kansas,Κάνσας Σίτυ,Канзас Сити,Канзас-Сити,Канзас-Сіті,Канзас-Сіці,Կանզաս Սիթի,קנזס סיטי,كانساس سيتي,کانزاس‌سیتی، میزوری,کنساس شہر، مسوری,कॅन्सस सिटी,কানসাস সিটি,கேன்சஸ் நகரம்,แคนซัสซิตี,კანზას-სიტი,カンザスシティ,堪薩斯城,캔자스시티",
+"lat": "39.09973",
+"lng": "-94.57857",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "US",
+"population": "475378",
+"km": 0.1,
+"es": true,
+"q": "Westport"
+},
+"sorgu": [
+"Westport:51"
+]
+},
+"66": {
+"ad": "Mojácar",
+"aday": {
+"id": "2513786",
+"name": "Mojacar",
+"altname": "Mojacar Pueblo,Mojácar",
+"lat": "37.1402",
+"lng": "-1.85102",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "ES",
+"population": "5154",
+"km": 0.1,
+"es": true,
+"q": "Mojácar"
+},
+"sorgu": [
+"Mojácar:51"
+]
+},
+"67": {
+"ad": "Çatalca",
+"aday": {
+"id": "749644",
+"name": "Çatalca",
+"altname": "",
+"lat": "41.14073",
+"lng": "28.45967",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "TR",
+"population": "39678",
+"km": 0.3,
+"es": true,
+"q": "Çatalca"
+},
+"sorgu": [
+"Çatalca:51"
+]
+},
+"68": {
+"ad": "Tehuantepec",
+"aday": {
+"id": "3516107",
+"name": "Estación Tehuantepec",
+"altname": "Estacion Tehuantepec,Estación Tehuantepec,Tehuantepec",
+"lat": "16.31645",
+"lng": "-95.23845",
+"c": "RSTN",
+"fcn": "railroad station",
+"cc": "MX",
+"population": "0",
+"km": 0.8,
+"es": true,
+"q": "Tehuantepec"
+},
+"sorgu": [
+"Tehuantepec:51"
+]
+},
+"69": {
+"ad": "Putre",
+"aday": {
+"id": "3874552",
+"name": "Putre",
+"altname": "Путре,პუტრე,普特雷",
+"lat": "-18.19821",
+"lng": "-69.56071",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "CL",
+"population": "2765",
+"km": 0.3,
+"es": true,
+"q": "Putre"
+},
+"sorgu": [
+"Putre:51"
+]
+},
+"70": {
+"ad": "Vikramapura (Bikrampur)",
+"aday": {
+"id": "7485449",
+"name": "Bikrampur",
+"altname": "Bikrampur",
+"lat": "22.8961",
+"lng": "88.949",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "BD",
+"population": "0",
+"km": 178.9,
+"es": true,
+"q": "Bikrampur|BD"
+},
+"sorgu": [
+"Bikrampur|BD:2",
+"Vikramapura:0",
+"Bikrampur:51"
+]
+},
+"71": {
+"ad": "Kamakura",
+"aday": {
+"id": "1860672",
+"name": "Kamakura",
+"altname": "Kamakura,Kamakura-chhī,Камакура,كاماكورا,کاماکورا، کاناگاوا,คะมะกุระ,鎌倉市,镰仓市,가마쿠라 시",
+"lat": "35.31085",
+"lng": "139.54698",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "JP",
+"population": "172929",
+"km": 0.9,
+"es": true,
+"q": "Kamakura"
+},
+"sorgu": [
+"Kamakura:51"
+]
+},
+"72": {
+"ad": "Ahmîm",
+"aday": {
+"id": "361661",
+"name": "Akhmīm",
+"altname": "Ахмим,أخميم",
+"lat": "26.5622",
+"lng": "31.74566",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "EG",
+"population": "151430",
+"km": 0.2,
+"es": true,
+"q": "Akhmim|EG"
+},
+"sorgu": [
+"Akhmim|EG:3"
+]
+},
+"73": {
+"ad": "Telida / Denali eteği (Atabask)",
+"aday": {
+"id": "5875962",
+"name": "Telida",
+"altname": "TLF,Telida",
+"lat": "63.38345",
+"lng": "-153.28031",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "US",
+"population": "0",
+"km": 14.1,
+"es": true,
+"q": "Telida"
+},
+"sorgu": [
+"Telida:7",
+"Atabask:0",
+"Denali eteği:0"
+]
+},
+"74": {
+"ad": "İşkodra",
+"aday": {
+"id": "3184081",
+"name": "Shkodër",
+"altname": "Scutari,Shkoder,Shkodra,Shkodër,Skadar,Szkodra,İşkodra,Şkodra,Škodra,Скадар,Шкодер,Шкодра,שקודר,سكوتاري,شکودر,شکودرا,शकोडर,শকোডার,ਸ਼ਕੋਡਰ,ስኮደር,シュコドラ",
+"lat": "42.06828",
+"lng": "19.51258",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "AL",
+"population": "95553",
+"km": 0.1,
+"es": true,
+"q": "İşkodra"
+},
+"sorgu": [
+"İşkodra:1"
+]
+},
+"75": {
+"ad": "Meroe",
+"aday": {
+"id": "370131",
+"name": "Meroe",
+"altname": "Meroe,Meroé,Meroë,Meroė,Meróe,Méroé,Мерое,Мероэ,מרואה,أهرامات مروي,مرواه,مرواہ,मेरोइ,მეროე,メロエ,麦罗埃,메로에",
+"lat": "16.93779",
+"lng": "33.71008",
+"c": "ANS",
+"fcn": "archaeological/prehistoric site",
+"cc": "SD",
+"population": "0",
+"km": 4.3,
+"es": true,
+"q": "Meroe"
+},
+"sorgu": [
+"Meroe:11"
+]
+},
+"76": {
+"ad": "Vişâkapatnam",
+"aday": {
+"id": "7302833",
+"name": "Gajuwaka",
+"altname": "Gajuwaka,Гаюуака,گاجوواکا,गजुवका,गाजुवाका,গাজুৱাকা,காஜுவாகா,గాజువాక,加久瓦卡",
+"lat": "17.7",
+"lng": "83.21667",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "IN",
+"population": "258944",
+"km": 1.5,
+"es": true,
+"q": "Visakhapatnam|IN"
+},
+"sorgu": [
+"Visakhapatnam|IN:51"
+]
+},
+"77": {
+"ad": "Brixen (Bressanone)",
+"aday": {
+"id": "3181550",
+"name": "Bressanone",
+"altname": "Bresanona,Bressanone,Brixen,Brixen in Südtirol,Brixino,Брессаноне,ブレッサノーネ",
+"lat": "46.71503",
+"lng": "11.65598",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "IT",
+"population": "15868",
+"km": 0.0,
+"es": true,
+"q": "Brixen"
+},
+"sorgu": [
+"Brixen:51"
+]
+},
+"78": {
+"ad": "Mustafapaşa (Svilengrad)",
+"aday": {
+"id": "726546",
+"name": "Svilengrad",
+"altname": "Свиленград",
+"lat": "41.76836",
+"lng": "26.19775",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "BG",
+"population": "16959",
+"km": 0.8,
+"es": true,
+"q": "Svilengrad"
+},
+"sorgu": [
+"Mustafapaşa:1",
+"Svilengrad:51"
+]
+},
+"79": {
+"ad": "Chichén Itzá",
+"aday": {
+"id": "3530977",
+"name": "Chichén-Itzá",
+"altname": "CZA,Chichén Itzá,Chichén-Itzá,Ruinas Chichén-Itzá,Чичен Ица,சிச்சென் இட்சா,奇琴伊察",
+"lat": "20.68346",
+"lng": "-88.56912",
+"c": "PPLL",
+"fcn": "populated locality",
+"cc": "MX",
+"population": "0",
+"km": 0.2,
+"es": true,
+"q": "Chichén Itzá"
+},
+"sorgu": [
+"Chichén Itzá:14"
+]
+},
+"80": {
+"ad": "Teotihuacan",
+"aday": {
+"id": "3515936",
+"name": "Zona Arqueológica Teotihuacán",
+"altname": "Molinos Azteca De Chalco  S.A. de C.V.,Teotihuacan,Teotihuacán,Teotiŭakano,teotihuacan,Теотивакан,Теотиуакан,טאוטיהואקן,テオティワカン,提奧提華坎",
+"lat": "19.69315",
+"lng": "-98.84286",
+"c": "ANS",
+"fcn": "archaeological/prehistoric site",
+"cc": "MX",
+"population": "0",
+"km": 0.1,
+"es": true,
+"q": "Teotihuacan"
+},
+"sorgu": [
+"Teotihuacan:51"
+]
+},
+"81": {
+"ad": "Zvŭnartsi",
+"aday": {
+"id": "725218",
+"name": "Zvŭnartsi",
+"altname": "Звънарци",
+"lat": "43.90494",
+"lng": "26.47636",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "BG",
+"population": "0",
+"km": 0.0,
+"es": true,
+"q": "Zvŭnartsi"
+},
+"sorgu": [
+"Zvŭnartsi:1"
+]
+},
+"82": {
+"ad": "Ulguniq (Wainwright) / Icy Cape",
+"aday": {
+"id": "5877543",
+"name": "Wainwright",
+"altname": "AIN,Ulġuniq,Wainwright,Вејнрајт,Уейнрайт,Уэйнрайт,وينرايت,وین‌رایت، آلاسکا,वेनराइट,温赖特",
+"lat": "70.63694",
+"lng": "-160.03833",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "US",
+"population": "580",
+"km": 0.5,
+"es": true,
+"q": "Ulguniq"
+},
+"sorgu": [
+"Ulguniq:1"
+]
+},
+"83": {
+"ad": "Ömnögovi (Dalanzadgad)",
+"aday": {
+"id": "2032007",
+"name": "Dalandzadgad",
+"altname": "DLZ,Dalandzadgad,Dalanzadgad,Даланзадгад,دالانزادجاد,دالانزادګاد,دالانزادگاد,دالانزادگاڈ,दालानजाडगाड,ডালানজাডগাড,ਦਾਲਾਨਜਾਡਗਾਡ,ዳላንዛድጋድ,ダランザドガド",
+"lat": "43.57083",
+"lng": "104.425",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "MN",
+"population": "24863",
+"km": 0.4,
+"es": true,
+"q": "Ömnögovi"
+},
+"sorgu": [
+"Ömnögovi:51"
+]
+},
+"84": {
+"ad": "Kuala Lumpur",
+"aday": {
+"id": "1735161",
+"name": "Kuala Lumpur",
+"altname": "Gizlungzpoh,KUL,Kouala Loumpou,Kuala Lumpur,Kuala-Lumpur,Kuala-Lumpuro,Kualalumpūra,Kvala Lumpūras,Kúala Lúmpúr,Κουάλα Λουμπούρ,Куалæ-Лумпур,Куала Лумпур,Куала-Лумпур,Կուալա Լումպուր,קואלה לומפור,كوالا لامبور,كوالالمبور,كۇئالالۇمپۇر,کوالا لمپور,کوالالامپور,کوالالمپور,کوالالومپور,कुआ लालम्पुर,क्वालालंपूर,কুয়ালালামপুর,ਕੁਆਲਾ ਲੁੰਪੁਰ,କୁଆଲାଲୁମ୍ପୁର,கோலாலம்பூர்,ಕೌಲಾಲಂಪುರ್,കോലാലമ്പൂർ,กัวลาลัมเปอร์,ཁལ་ལུང་ཕུ།,ကွာလာလမ်ပူမြို့,კუალა-ლუმპური,ኩዋላ ሉምፑር,クアラルンプール,吉隆坡,쿠알라룸푸르",
+"lat": "3.1412",
+"lng": "101.68653",
+"c": "PPLC",
+"fcn": "capital of a political entity",
+"cc": "MY",
+"population": "1453975",
+"km": 0.3,
+"es": true,
+"q": "Kuala Lumpur"
+},
+"sorgu": [
+"Kuala Lumpur:51"
+]
+},
+"85": {
+"ad": "Hâmi (Kumul)",
+"aday": {
+"id": "1529484",
+"name": "Hami",
+"altname": "HMI,Hami,Kumul,Хами,قۇمۇل شەھىرى,クムル市,哈密市,하미",
+"lat": "42.83393",
+"lng": "93.50601",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "CN",
+"population": "246373",
+"km": 1.0,
+"es": true,
+"q": "Hâmi"
+},
+"sorgu": [
+"Hâmi:51"
+]
+},
+"86": {
+"ad": "San José (Kosta Rika)",
+"aday": {
+"id": "3621849",
+"name": "San José",
+"altname": "SJO,San Chosė,San Hose,San Jose,San José,San José de Costa Rica,San José i Costa Rica,San Jozé,San Jusiy,San Xose,San Xosé,San-Joseo,San-Xose,Sanhosē,Urbs Sancti Iosephi in Costarica,Σαν Χοσέ,Сан Хозе,Сан Хосе,Сан-Хасэ,Сан-Хосе,Սան Խոսե,סן חוסה,سان جوز,سان خوزه,سان خوزے، کوسٹاریکا,سان خوسيه,سان خوسې,सान होज़े,सान होजे,স্যান হোসে,ਸਾਨ ਹੋਸੇ,சான் ஹொசே,ซันโฮเซ,སན་ཇོ་སེ།,სან-ხოსე,ሳን ሆዜ,サンホセ,聖荷西,산호세",
+"lat": "9.93388",
+"lng": "-84.08489",
+"c": "PPLC",
+"fcn": "capital of a political entity",
+"cc": "CR",
+"population": "335007",
+"km": 0.5,
+"es": true,
+"q": "San José"
+},
+"sorgu": [
+"San José:51"
+]
+},
+"87": {
+"ad": "Bargiri (Muradiye)",
+"aday": {
+"id": "304138",
+"name": "Muradiye",
+"altname": "Bêgirî‎,Muradiye,Բերկրի",
+"lat": "38.98568",
+"lng": "43.7531",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "TR",
+"population": "0",
+"km": 1.5,
+"es": true,
+"q": "Bargiri"
+},
+"sorgu": [
+"Bargiri:5"
+]
+},
+"88": {
+"ad": "Santa Cruz de La Palma",
+"aday": {
+"id": "2511180",
+"name": "Santa Cruz de la Palma",
+"altname": "SPC,Santa Cruz de La Palma,Santa Cruz de la Palma,Санта-Крус-де-ла-Пальма",
+"lat": "28.68351",
+"lng": "-17.76421",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "ES",
+"population": "15674",
+"km": 0.0,
+"es": true,
+"q": "Santa Cruz de La Palma"
+},
+"sorgu": [
+"Santa Cruz de La Palma:51"
+]
+},
+"89": {
+"ad": "Camooweal",
+"aday": {
+"id": "2075074",
+"name": "Camooweal",
+"altname": "CML",
+"lat": "-19.92154",
+"lng": "138.12013",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "AU",
+"population": "539",
+"km": 0.2,
+"es": true,
+"q": "Camooweal"
+},
+"sorgu": [
+"Camooweal:3"
+]
+},
+"90": {
+"ad": "Sero",
+"aday": {
+"id": "116339",
+"name": "Serow",
+"altname": "سِرُو",
+"lat": "37.7275",
+"lng": "44.6427",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "IR",
+"population": "0",
+"km": 0.0,
+"es": true,
+"q": "Sero|IR"
+},
+"sorgu": [
+"Sero|IR:1"
+]
+},
+"91": {
+"ad": "Yenişehir (Bursa)",
+"aday": {
+"id": "737611",
+"name": "Yenişehir",
+"altname": "YEI,Yenişehir",
+"lat": "40.26444",
+"lng": "29.65306",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "TR",
+"population": "28656",
+"km": 1.7,
+"es": true,
+"q": "Yenişehir"
+},
+"sorgu": [
+"Yenişehir:51"
+]
+},
+"92": {
+"ad": "Pingyang (Linfen)",
+"aday": {
+"id": "1803567",
+"name": "Linfen",
+"altname": "LFQ,Lin-fen,Linfen,Lâm Phần,Lìng-hŭng,Lîm-hun-chhī,Линфен,Линьфэнь,لینفن,لینفین,临汾,临汾市,臨汾,臨汾市,린펀 시",
+"lat": "36.08889",
+"lng": "111.51889",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "CN",
+"population": "959198",
+"km": 0.0,
+"es": true,
+"q": "Pingyang"
+},
+"sorgu": [
+"Pingyang:51"
+]
+},
+"93": {
+"ad": "Ceibal",
+"aday": {
+"id": "3597369",
+"name": "El Ceibal",
+"altname": "Ceibal,El Ceibal,Seibal",
+"lat": "16.54002",
+"lng": "-90.05389",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "GT",
+"population": "0",
+"km": 3.2,
+"es": true,
+"q": "Ceibal"
+},
+"sorgu": [
+"Ceibal:51"
+]
+},
+"94": {
+"ad": "Belasica güney eteği (Kerkini)",
+"aday": {
+"id": "735813",
+"name": "Kerkíni",
+"altname": "Kerkini,Kerkíni,Κερκίνη,Бутково",
+"lat": "41.21887",
+"lng": "23.08454",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "GR",
+"population": "980",
+"km": 19.7,
+"es": true,
+"q": "Kerkini"
+},
+"sorgu": [
+"Belasica güney eteği:0",
+"Kerkini:3"
+]
+},
+"95": {
+"ad": "Azemmûr",
+"aday": {
+"id": "2556657",
+"name": "Azemmour",
+"altname": "Azamor",
+"lat": "33.28952",
+"lng": "-8.3425",
+"c": "PPLA3",
+"fcn": "seat of a third-order administrative division",
+"cc": "MA",
+"population": "44683",
+"km": 0.1,
+"es": true,
+"q": "Azemmour|MA"
+},
+"sorgu": [
+"Azemmour|MA:19"
+]
+},
+"96": {
+"ad": "Liangzhu",
+"aday": {
+"id": "1803935",
+"name": "Liangzhu",
+"altname": "Liang-chu,Liang-chu-chen,Liangzhu,Liangzhu Zhen,liang zhu,liang zhu zhen,良渚,良渚镇",
+"lat": "30.3793",
+"lng": "120.04703",
+"c": "PPLA4",
+"fcn": "seat of a fourth-order administrative division",
+"cc": "CN",
+"population": "0",
+"km": 5.7,
+"es": true,
+"q": "Liangzhu"
+},
+"sorgu": [
+"Liangzhu:3"
+]
+},
+"97": {
+"ad": "Volsk",
+"aday": {
+"id": "472278",
+"name": "Vol’sk",
+"altname": "Vol'sk,Volsk,Вольск",
+"lat": "52.04172",
+"lng": "47.38267",
+"c": "PPLA2",
+"fcn": "seat of a second-order administrative division",
+"cc": "RU",
+"population": "70500",
+"km": 0.5,
+"es": true,
+"q": "Volsk"
+},
+"sorgu": [
+"Volsk:8"
+]
+},
+"98": {
+"ad": "Kalküta",
+"aday": {
+"id": "1275004",
+"name": "Kolkata",
+"altname": "CCU,Calcuta,Calcutta,Calcutá,Calcúta,Caligardamana,Kalkata,Kalkota,Kalkuta,Kalkutta,Kalkútta,Kalküta,Kolkat,Kolkata,Kolkato,Kälküttä,Kəlkətə,Καλκούτα,Калькута,Калькуттæ,Калькутта,Колката,Колкате,Կալկաթա,כלכותה,קאלקאטא,كلكتا,كولكاتا,کلکته,کلکتہ,کولکاتہ,کَلٕکَتا,کەلکەتە,कलकत्ता,कोलकाता,কলকাতা,ਕੋਲਕਾਤਾ,કોલકાતા,କଲିକତା,கொல்கத்தா,కోల్‌కాతా,ಕೊಲ್ಕತ್ತ,കൊൽക്കത്ത,โกลกาตา,ཀ་ལི་ཀུ་ཏ,ကာလကတ္တားမြို့,კოლკატა,ኮልካታ,コルカタ,加尔各答,架利吉打,콜카타",
+"lat": "22.56263",
+"lng": "88.36304",
+"c": "PPLA",
+"fcn": "seat of a first-order administrative division",
+"cc": "IN",
+"population": "4631392",
+"km": 1.0,
+"es": true,
+"q": "Kalküta"
+},
+"sorgu": [
+"Kalküta:1"
+]
+},
+"99": {
+"ad": "Kotosh",
+"aday": null,
+"sorgu": [
+"Kotosh:0"
+]
+},
+"100": {
+"ad": "Mirbât",
+"aday": {
+"id": "287218",
+"name": "Mirbāţ",
+"altname": "",
+"lat": "16.99638",
+"lng": "54.69063",
+"c": "PPL",
+"fcn": "populated place",
+"cc": "OM",
+"population": "0",
+"km": 1.1,
+"es": true,
+"q": "Mirbât"
+},
+"sorgu": [
+"Mirbât:20"
+]
+}
+}

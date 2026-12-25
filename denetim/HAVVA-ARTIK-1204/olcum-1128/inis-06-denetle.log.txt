@@ -1,0 +1,391 @@
+30.11 03:43:23 GRUP denetle BAŞLADI (kök C:/atlas-inis-1130)
+30.11 03:43:23 ▶ py arac/denetle.py
+Veri okunuyor...
+  i 19 nokta çifti 3.0 km'den yakın ve BEYANSIZ:
+      0.00 km  Karthago <-> Kartaca (Carthage)
+      0.00 km  Lusitania <-> Baetica
+      0.00 km  Kalavrita (Kalavryta) <-> Kalavryta
+      0.00 km  Vostitsa (Aigion) <-> Aigion
+      0.03 km  Erbil <-> Adiabene
+      0.19 km  Filistin <-> Remle (Ramla)
+      0.24 km  Kurtuba (Córdoba) <-> Endülüs
+      0.36 km  Dimitrofça (Sremska Mitrovica) <-> Sirmium (Sremska Mitrovica)
+      0.42 km  Kayrevan <-> İfrîkıye
+      0.70 km  Mısır <-> Eski Kahire (Babilon Kalesi)
+  i ikiz beyanı: 4 çift — 3 km altı AMA beyanlı, ihlal DEĞİL (gözden geçirme kovası):
+      0.82 km  Belgrad <-> Belgrad Kalesi (Kalemegdan)
+      1.41 km  Sault Ste. Marie <-> Sault Ste. Marie (Ontario)
+      1.54 km  Anadolu Hisarı <-> Rumeli Hisarı
+      1.57 km  Aquincum-Óbuda-Pest <-> Peşte
+  5650 yerleşim, 8170 kronoloji maddesi
+
+Negatif yıl kapısı  ✓  74281 tarih, motor SAYAÇLI
+Değişmez 1  ✓  5650 yerleşim, 200 sahipsiz (beklenen 207)
+            ⚠️ TAVAN GEVŞEK — BEKLENEN_SAHIPSIZ = 200 yapılmalı. Aradaki 7 puanlık gerçek regresyon GÖRÜNMEZ.
+            ! yerleşim sayısı beklenenden farklı (5650 ≠ 4299) — sadece bilgi
+            ⓘ ZAMAN-GENİŞ-1008 KAPSAM DIŞI: 2053 (yerleşim × devir) — o devire hiç s/d/v verisi YOK · geri -11999-01-01→1281-01-01: 2053 · borçla TOPLANMAZ (borç: 200) · liste: --ayrinti
+            ⓘ ZAMAN-GENİŞ-1008 VERİLİ DEVİR DELİĞİ: 907 — o devirde verisi VAR ama örnek günde sahipsiz (GERÇEK borç, kovaya girmez): Mudanya (geri, ilk boş -011); Otranto (geri, ilk boş -011); Taranto (geri, ilk boş -011); Enez (geri, ilk boş -011); Datça (geri, ilk boş -011); Fethiye (Makri) (geri, ilk boş -011); Kuşadası (geri, ilk boş -011); Eskişehir (geri, ilk boş -011); İzmit (geri, ilk boş -011); Kütahya (geri, ilk boş -011); Isparta (geri, ilk boş -011); İzmir (geri, ilk boş -011)
+Değişmez 1c ✓  sahipsiz ve BELGESİZ: 0 (tavan 0) — belgeli 200
+Değişmez 1b ✓  BEYANSIZ pencere arası boşluk: 0 (beklenen 0) · beyanlı 4/4 — tam tarama
+    🟢 beyanlı  Poti (Faş Kalesi)        1640-01-01 → 1724-03-01  (30740 gün)
+    🟢 beyanlı  Katar Yarımadası (iç, dolgu) 1795-04-01 → 1868-01-01  (26572 gün)
+    🟢 beyanlı  Cenne (Djenné)           1591-04-13 → 1596-01-01  (1724 gün)
+    🟢 beyanlı  Timbuktu                 1893-01-01 → 1894-01-01  (365 gün)
+Boşluk cinsi ✓  cinsi yazılmamış: 0 (beklenen 0) — dağılım: col 1, devletsiz 131, hata 6, insansiz 13, kabile 64, veri-yok 23
+
+Değişmez 2  ✓  765 kırılma, 0 açık (beklenen 0)
+            ! kırılma sayısı beklenenden farklı (765 ≠ 623) — sadece bilgi
+Değişmez 2s ✓  3966 YABANCI kırılması · 261 AÇIK (tavan inf) · 867 KAPSAM DIŞI · 552 YIL-TEMSİLÎ BORÇ
+            i AÇIK = ±30 günde maddesi olan AMA o maddenin kırılan
+              YERİ ya da TARAFLARI anmadığı kırılma (20 Eylül 2026:
+              takvim yakınlığı tek başına artık kapatmıyor).
+Değişmez 2sk ⚠️  kapanışın SINIFI: 14686 kapalı = 9018 YER anılarak + 5668 YALNIZ TARAF ile · yalnız-taraf görünür+maskeli 6095 (tavan 5938)
+            GÜN    YER  6952 · TARAF  4783 · maskeli YER 608 · TARAF 427
+            OCAK-1 YER  2066 · TARAF   885 · maske YOK (yıl-temsilî kova birim başına sayılır)
+            EŞ-AD  YER kolundan MUAF (`_2S_ES_AD`): 4 birim · TARAF-KAPATTI 4 · ÖLÇÜLEMEDİ 0
+              TARAF-KAPATTI 1889-11-15  Cotegipe (Campo Largo)  ← Brezilya'da cumhuriyet ilan edildi — 1872 Paraguay sınırı Br
+              TARAF-KAPATTI 1897-01-01  Buna (Bouna)  ← Bagirmi Sultanlığı Fransız himayesine girdi
+              TARAF-KAPATTI 1920-04-23  Ordu (Bayramlı)  ← Kızıl Ordu Azerbaycan'ı işgal etti — Demokratik Cumhuriyet'i
+              TARAF-KAPATTI 1960-08-07  Buna (Bouna)  ← Fransiz Fildisi Sahili (Abidjan bolgesi, Buake, Daloa, Man) 
+            🔴 MASKE: 1035 birim AÇIKLANMIŞ olduğu hâlde SAYILMIYOR (YER 608 · TARAF 427) —
+               maskeli TARAF: 427  ← tavanın içinde, SESSİZ DEĞİL
+               kovaları TEK bir eksik yüzünden açık kaldı. `degismez2` güne
+               göre tek kova kurar; kovadaki bir yer açıklanmazsa kovadaki
+               HİÇBİR birim kapalı sayılmaz. Ölçülen vaka (6 Ekim 2026):
+               1918-11-11 kovası 28 YER + 75 TARAF açıklanmış, AÇIKLANMAMIŞ 4
+               (Częstochowa · Gdansk · Varşova · Łódź).
+               ⇒ Görünür 14686 bu maskenin ARKASINDAN okunuyor. Maske
+                 kalkarsa görünür sayı BÜYÜR ama veri KÖTÜLEŞMEZ; tavan bu
+                 yüzden görünür+maskeli TOPLAMA kuruludur.
+            🔴 'YALNIZ TARAF' kapanışı YER DÜZEYİNDE DOĞRULANMAMIŞTIR:
+               ölçtüğü şey 'o gün o DEVLETİN bir olayı var', 'bu YER o gün
+               el değiştirdi' DEĞİL. Künyeden devralınmış sahte günler
+               (D207) tam bu kovada saklanır — Avusturya-109 böyle
+               yakalandı (109 nokta tek güne, günün kaynak desteği SIFIR).
+            i Bu bir İHLAL DEĞİL, BORÇtur: AÇIK sayısı ve hüküm etkilenmez.
+              Tavan yalnız GERİLEMEYİ bloke eder; iyileşince indirilir.
+            ⚠️ TAVAN AŞILDI (6095 > 5938) — yer düzeyinde doğrulanmamış kapanış ARTTI; yeni künye-devralması
+               yazılmış olabilir. İhlal değil, ama SINIFI istenir.
+            ⚠️ YIL-TEMSİLÎ BORÇ tavanı aşıldı (552 > 436) — ihlal DEĞİL, ama yeni `YYYY-01-01` kırılması yazılmış olabilir.
+            i KAPSAM DIŞI = Osmanlı küresine 2014 km'den uzak; maddesi bu kronolojide OLAMAZ, yazılmamış DEĞİL.
+Değişmez 2i ✓  349 İŞGAL kırılması, 0 açık (tavan 1)
+            i iki yabancı devlet arasındaki devir de haritada renk
+              değiştirir; Değişmez 2 bunu bugüne kadar hiç sormadı.
+    -0199-01-01  (  4) Akkâ, Cahuachi, Gelibolu                     | en yakın 31g: Panion Muharebesi: III. Antiokhos Skop
+    -0322-06-10  (  4) Akkâ, Ankara, Aydın                          | en yakın 31g: İskenderiye: Ptolemai (Lagid) Krallığı
+    -0331-01-01  (  4) Akkâ, Asyut, Benhâ (Kalyûbiye)               | en yakın 31g: İskender Mısır'a girdi; Pers satrapı M
+    -0332-01-01  (  4) Ankara, Konya, Maraş                         | en yakın 305g: Issos Savaşı: İskender III. Dareios'u 
+    -0333-01-01  (  4) Ayasuluk (Selçuk), Aydın, Bergama            | en yakın 31g: Batı Anadolu kıyısı İskender'e geçti: 
+    1311-03-15  (  4) Alasonya (Elassona), Dömeke, Golos (Volos)   | en yakın 120g: Matteo Visconti Milano'nun imparatorlu
+    1388-05-02  (  4) Alasonya (Elassona), Dömeke, Golos (Volos)   | en yakın 117g: Bileća yenilgisi
+    1402-07-28  (  4) Ahtapolu (Ahtopol), Aksaray, Akşehir         | en yakın 31g: Ankara Savaşı — Fetret Devri başladı
+    … 253 satır daha (--ayrinti)
+Kuyruk      i  yerlesimler_ortaasya2.js: 7 nokta · 19 kırılma · 0 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_avrupa.js: 306 nokta · 591 kırılma · 81 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_asya.js: 365 nokta · 948 kırılma · 177 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_ek19.js: 6 nokta · 6 kırılma · 2 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_gdasya.js: 128 nokta · 160 kırılma · 32 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_emilme.js: 33 nokta · 52 kırılma · 3 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_sibirya.js: 9 nokta · 10 kırılma · 0 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_kalite4.js: 5 nokta · 28 kırılma · 2 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_ek21.js: 6 nokta · 9 kırılma · 3 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_h2_afrika.js: 180 nokta · 63 kırılma · 3 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_h2_rusya.js: 89 nokta · 76 kırılma · 11 MADDESİZ — iş kuyruğu, borç değil
+Kuyruk      i  yerlesimler_h2_kuzeyafrika.js: 64 nokta · 100 kırılma · 7 MADDESİZ — iş kuyruğu, borç değil
+            i tavana katılmaz (borç etiketi alarmı uyuşturur —
+              2s 119→192 vakası); kuyruk EKSİLİR: madde yazıldıkça
+              iner, düşmüyorsa VERİ KRONOLOJİ'ye haber ver.
+Değişmez 2t ✓  kırılmasız madde: 114 (tavan inf) — bilinen borç
+            i kronoloji 'Girit Mehmed Ali'ye bırakıldı' diyor ama
+              hiçbir nokta el değiştirmiyor — madde var, kırılma yok.
+            tür dağılımı: None×105, fetih×4, kayip×4, diplomasi×1
+            ⚠️ `antlasma` çoğunlukla MEŞRU: statükoyu teyit eden
+               barış (Kasr-ı Şirin, Zitvatorok) o gün sınır oynatmaz.
+            2t defteri: 49 kayıt · YENİ 112 · KAPANAN 47
+              + YENİ    -0022-01-01|Petronius Kush'a karşı sefere çıkıp Pselkis, Premnis ve Napata'yı 
+              + YENİ    -0035-01-01|Antonius Kleopatra'ya Kıbrıs, Fenike, Koile-Suriye ve Kilikya'nın 
+              + YENİ    -0087-01-01|Mithridates Asia eyaletini işgal etti; Efes Vespers'i (80.000 Roma
+              + YENİ    -0095-01-01|Ptolemaios Apion Kyrene'yi Roma'ya vasiyet etti
+              + YENİ    -0104-01-01|Bocchus Jugurtha'yı Roma'ya teslim etti; Numidia'nın batısı Mauret
+              + YENİ    -0108-01-01|V. Pairisades krallığı VI. Mithridates'e bıraktı: Bosporos Pontus'
+              + YENİ    -0117-01-01|Narbo Martius kuruldu: Güney Galya (Gallia Transalpina) Roma eyale
+              + YENİ    -0185-01-01|Teb isyanı bastırıldı: Komanos Yukarı Mısır'ı Ptolemaios hâkimiyet
+              + YENİ    -0196-01-01|Hispania'da iki Roma eyaleti kuruldu: Citerior ve Ulterior
+              + YENİ    -0210-01-01|Capua Roma'ya düştü: Hannibal'in Kampanya üssü kaybedildi
+              - KAPANAN 1362-03|I. Murad tahta çıktı
+              - KAPANAN 1362-09-01|Rumeli Beylerbeyliği kuruldu
+              - KAPANAN 1381-10-01|Eretna Beyliği'nin sona ermesi ve Kadı Burhâneddin Devleti'nin kuru
+              - KAPANAN 1400-08-01|Timur Sivas'ı yerle bir etti
+              - KAPANAN 1402-12-14|Timur İzmir'i Saint Jean şövalyelerinden aldı
+              - KAPANAN 1402-12-20|Îsâ Çelebi Bursa'yı ele geçirdi — Anadolu payı doğdu
+               ASIL SİNYAL `fetih` — bir yer fethedilip hiçbir nokta
+               el değiştirmemişse ya madde ya veri yanlıştır.
+    1417-02-18  Çelebi Mehmed'in Candaroğulları seferi: Çankırı Osmanlı himaye
+    1906-04-13  İbn Suûd Reşîdî emîrini yendi — Kasîm Şammar Emirliği'nden Suû
+    1820-11-01  Dongola şiddetsiz Mısır ordusuna geçti (Memlükler Haziran 1820
+    1684-11-03  Peşte'nin Osmanlı'ya geri dönüşü
+
+Sayaç       ·  617 `m:`/egemen uyuşmazlığı — ŞEMA borcu, veri kusuru DEĞİL
+               `m:` zamansız; her yeni yerleşim bu sayıyı artırır.
+               Tavanı yok, ihlal değil — bkz. MIMARI.md §3.4
+
+Değişmez 3z ·  zamansız (`m:`) 617  |  zamanlı (`kd:`) 191  |  gerçek `kd:` yazılı kayıt: 434
+               🟢 434 kayıt gerçek zaman derinliği taşıyor;
+               iki sayının AYRIŞMASI beklenen davranıştır.
+
+Değişmez 4  ✓  0 hayalet dönem (beklenen 0) — devlet ömrü dışında boyama
+               tolerans 400 gün: bölgesel teslim gecikmesi MEŞRU, yıllar mertebesi DEĞİL
+
+Değişmez 4c ✓  0 dönem devletin ÖLÜMÜNÜ AŞIYOR (beklenen 0)
+               ⚠️ 4'ten AYRI KOVA: orada dönem devletin ömrünün TAMAMEN dışında,
+                  burada İÇİNDE başlayıp ölümünü aşıyor — başlangıç testine takılmaz.
+               🔴 DÜZELTME BİR TARİH KARARIDIR (`§3.5`): sınırı aşan dönemi BÖLMEK
+                  mekanik iş değil — ardıl künye hangi gün devraldı, kaynağa sorulur.
+
+Değişmez 4d ✓  0 dönem devletin DOĞUMUNDAN ÖNCE başlıyor (beklenen 0)
+               ⚠️ BU BİR KUSUR SAYISI DEĞİL, BİR SORU SAYISIDIR —
+                  `isvec` künyesi 1523'te (Vasa) başlıyor; veri daha erken
+                  'İsveç' diyorsa KÜNYENİN DAR olması da olabilir. Çare çoğu
+                  zaman künyeyi GENİŞLETMEKTİR, veriyi kısaltmak değil.
+
+Değişmez 4s ✓  0 dönem künyeyi TAMAMEN SARIYOR (beklenen 2)
+               🔴 AYRI KOVA DEĞİL KESİŞİM — 4c ∩ 4d. ÜÇÜ TOPLANMAZ:
+                  4c yalnız 0 · 4d yalnız 0 · ikisi birden 0 · BİRLEŞİK 0
+               📌 Bir dönem künyeyi tamamen sarıyorsa o kimlik bir DEVLET olarak
+                  değil bir BÖLGE ETİKETİ olarak kullanılıyor olabilir — `§3.5`in
+                  `iran` vakası (künye Pehlevî İran'ı, veri ortaçağ Persia'sı).
+               ✓ künyesiz kimlik: 0 — her `s:d` bir künyeye çözülüyor (`id:` ∪ `harita:`)
+               🟡 3 dönem ÇOK KÜNYELİ `harita:` takma adı (2 ad) — KESİN künye tarihe göre seçilemedi; BİRLEŞİM penceresiyle sınandı ve geçti
+                 sardinya             2 dönem → ['savoya', 'sardinya-piyemonte']
+                 sirbistan            1 dönem → ['sirbistan-nemanjic', 'sirp-despotlugu', 'sirbistan-prensligi', 'sirbistan-kralligi']
+
+Değişmez 5  ✓  0 çelişki (beklenen 0) — dönem `kur:`dan ÖNCE başlıyor
+Değişmez 5a-muaf ✓  1 kayıt `devir_beyani` ile muaf (tavan 2) — motorun petek devri BU BİÇİMLE tetikleniyor
+    Çanakkale                kur:1452-01-01  ilk dönem 1281-01-01 (bizans)  171.0 yıl ÖNCE  · beyan: EPOK-SAHIP-1008 · TDV canakkale: 'kuruluşu pek eski dönemler
+Değişmez 5b i  103 nokta: `kur:` YOK ve ilk dönemi 1381'den sonra başlıyor
+               ⇒ İHLAL DEĞİL, BORÇ LİSTESİ. Bir nokta gerçekten
+                 eski olup ilk kaydı geç başlıyor OLABİLİR — ama
+                 sayılmayan borç yarın kusur diye keşfedilir.
+                 Onondaga (İrokua Konfederasyon Merkezi) ilk 1450-01-01 (haudenosaunee )   43.03,  -76.18
+                 Mohawk (Kayenlaha'ke)      ilk 1450-01-01 (haudenosaunee )   42.95,  -74.33
+                 Seneca (Ganondagan)        ilk 1450-01-01 (haudenosaunee )   42.91,  -77.43
+                 Cayuga                     ilk 1450-01-01 (haudenosaunee )   42.73,  -76.75
+                 Oneida                     ilk 1450-01-01 (haudenosaunee )   43.09,  -75.63
+                 Cajamarca                  ilk 1465-01-01 (inka-imparatorlugu)   -7.16,  -78.51
+                 Tumbes                     ilk 1470-01-01 (inka-imparatorlugu)   -3.57,  -80.45
+                 Cenne (Djenné)             ilk 1473-01-01 (songhay-imparatorlugu)   13.91,   -4.55
+                 Quito                      ilk 1487-01-01 (inka-imparatorlugu)   -0.23,  -78.52
+                 Jaragua (Taino cacicazgosu) ilk 1503-01-01 (ispanya       )   18.51,  -72.63
+                 … 93 tane daha (--ayrinti)
+Değişmez 5c i  2660 nokta: `kur:` HİÇ YOK ve 1281'de ZATEN SAHİPLİ
+               🔴 BU SAYI KÜRESEL OLARAK İŞE YARAMAZ ve sebebini
+                 yazıyorum: Bursa · Konya · Kahire de bu kovada,
+                 üçü de MEŞRU. 1281'de var olmak Anadolu'da
+                 normaldir, SİBİRYA'da şüphelidir — yani anlamı
+                 BÖLGEYE bağlı ve bu dal bölge bilmiyor.
+               ⇒ KULLANIMI: kendi kutunda süz. Aşağıdaki DOSYA
+                 dağılımı o yüzden basılıyor — bir araştırma
+                 partisi kendi dosyasının satırına bakar.
+               ⚠️ `tur:"bolge"` dolgu noktaları DIŞARIDA tutuldu
+                 (kurulmazlar, hep vardırlar). Kalanı meşru/şüpheli
+                 diye ayırmak ARAŞTIRMADIR — bu dal nereye
+                 BAKILACAĞINI söyler, ne YAZILACAĞINI değil.
+                 yerlesimler.js                     569
+                 yerlesimler_avrupa.js              259
+                 yerlesimler_asya.js                239
+                 yerlesimler_afrika.js              141
+                 yerlesimler_h2_afrika.js           118
+                 yerlesimler_gdasya.js              113
+                 yerlesimler_kamerika.js            110
+                 yerlesimler_once1281_yt_avrupa.js  90
+
+Değişmez 7  🧊  2859 sorgusuz enklav (beklenen 731) — kopuk gövde, koridor sorulmadı
+            🧊 TABAN DONDU — Emre'nin hükmü (25 Eylül 2026): kampanya
+               boyunca yükseltilmez, KAMPANYA SONUNDA bir kez hesaplanır.
+               ⚠️ ŞU AN 2128 AŞIM VAR ve bu İHLAL SAYILMIYOR — sayı
+                  saklanmıyor, hükmü erteleniyor. Aşımın SINIFI aşağıdaki
+                  kovalardan okunur; A-koridor ise çare ara nokta, C-hakiki
+                  ise çare `enklav:true` ya da muafiyet kusuru.
+               🔴 Kampanya bitince `KAMPANYA_DONDURMA = False` — yapılmazsa
+                  bu dondurma bir GEVŞETMEYE dönüşür (`D004`).
+            muaf: beyan 141 · cografi-tecrit 7076 · ada-fethi 115 · kucuk-devlet 2061 · gecici-cephe 181
+            🔴 BU DAL VERİ DEĞİL YÖNTEM ÖLÇER. Bir ada, veri YANLIŞ
+               olduğu için de DOĞRU olduğu için de doğar. Aşağıdaki
+               liste *"burada bir SORU SORULMADI"* der, *"burası
+               YANLIŞ"* DEMEZ. Kayıtları silerek kapatmak, hakiki
+               enklavları yok etmek olur.
+            A-koridor     1950   ana gövde ≤300 km ⇒ ARADAKİ KAYITLARA dönem yazılmalı mı?
+            B-bilinmiyor   782   300-800 km ⇒ kaynak susuyorsa KAYDET, uydurma
+            C-hakiki       127   800 km üstü / gövdesiz ⇒ muhtemelen HAKİKİ enklav, çare `enklav:true`
+    ── A-koridor (1950)
+       1202-06-25  Erzurum                → selcuklu           300 km  ada: Bayburt+Erzurum
+       1588-01-01  Kaşev (Cacheu)         → portekiz           300 km  ada: Kaşev (Cacheu)
+       1700-01-01  Malanje                → ovimbundu          300 km  ada: Malanje
+       1337-09-09  Dâmgan                 → serbedariler       299 km  ada: Bistâm+Dihistan ovası (Meşhed-i Misriyân)+D…
+       1386-01-01  Dâmgan                 → timurlu            299 km  ada: Bistâm+Dihistan ovası (Meşhed-i Misriyân)+D…
+       1865-01-01  Masavva                → OSMANLI            298 km  ada: Arkîko+Dahlak+Masavva
+       … 1944 tane daha (--ayrinti)
+    ── B-bilinmiyor (782)
+       0150-01-01  Broaç (Bharuch)        → __BOSLUK__         798 km  ada: Broaç (Bharuch)
+       1510-07-25  Trablus                → ispanya            792 km  ada: Trablus
+       0697-01-01  Tire                   → emevi              792 km  ada: Tire
+       1521-01-01  Çaul (Chaul)           → portekiz           789 km  ada: Çaul (Chaul)
+       -0189-01-01  Manisa                 → roma-cumhuriye     787 km  ada: Manisa
+       -1499-01-01  Kerma                  → __BOSLUK__         786 km  ada: Kerma
+       … 776 tane daha (--ayrinti)
+    ── C-hakiki (127)
+       -1199-01-01  Chavín de Huántar      → __BOSLUK__       11615 km  ada: Chavín de Huántar
+       -0499-01-01  Calakmul               → __BOSLUK__        8186 km  ada: Calakmul
+       1656-05-12  Kolombo                → hollanda          7888 km  ada: Kolombo
+       1916-06-06  Gitega (Burundi)       → belcika           6342 km  ada: Bucumbura+Gitega (Burundi)+Kigali+Nyanza (R…
+       1916-06-06  Bucumbura              → belcika           6317 km  ada: Bucumbura+Gitega (Burundi)+Kigali+Nyanza (R…
+       1916-05-06  Nyanza (Ruanda)        → belcika           6222 km  ada: Kigali+Nyanza (Ruanda)
+       … 121 tane daha (--ayrinti)
+            isg: 47 işgal cebi (işgalcinin fiilî gövdesinden kopuk; ana sayıya KATILMADI) · 141 egemen dönemi işgal altında başlıyor (sorulmadı)
+                 isg muaf: beyan 0 · cografi-tecrit 49 · ada-fethi 2 · kucuk-devlet 2 · gecici-cephe 12
+       1789-05-01  Kalas (Galatz)         → isg:rusya              299 km  ada: Kalas (Galatz)
+       1737-07-25  Karasubazar            → isg:rusya              294 km  ada: Karasubazar
+       1941-04-27  Eleusis (Attika)       → isg:almanya            293 km  ada: Atina+Eleusis (Attika)
+       1919-01-01  Urfa                   → isg:ingiltere          289 km  ada: Antep+Kilis+Urfa
+       1914-08-26  Yendi (Dagbon)         → isg:ingiltere          260 km  ada: Salaga (Gonja)+Yendi (Dagbon)
+       1918-12-29  Kassa (Košice)         → isg:cekoslovakya       249 km  ada: Kassa (Košice)
+       … 41 tane daha (--ayrinti)
+
+Ek denetim  ✓  dönem sağlığı: 0 sıfır-uzunluk, 0 ters, 0 kategori-içi çakışma (beklenen: hepsi 0)
+            i 158 s×d/v + 31 d×v örtüşmesi — uret_petek.py'de kasıtlı (Osmanlı/tâbi kazanır), ihlal SAYILMADI
+Ek denetim  ✓  kaynaksız `s:` kaydı: 43 (tavan 43) · kayıt-kaynaksız 2210 (tavan 2210) — BEYAN borcu, yalnız gerileme bloke eder
+            i dönem-içi kaynaklı 2167 (BİLGİ — iyileşmeyle iki yönde de hareket eder) · 2210 = 2167 + 43 · `s:` taşıyan 5231
+            i BEYANLI SINIR: 40 kayıt pencerede dönem-içi sayılır ama kaynağı yalnız 1281 öncesini tarihler (`_BEYANLI_SINIR`, çare kaynak_f — ayrı kalem)
+            i `isg:` kaynaksız dönem: 1 (dönem+kayıt) · dönemin kendi kaynağı yok 4 · `isg:` dönemi 693 — AYRI kova, `s:` ile toplanmaz
+              tavan YOK (`isg_defter` yazılmadı) ⇒ yalnız BİLGİ, kapı ölçmüyor
+Ek denetim  ℹ  mükerrer KÜME ikizi (sayılmadı, kayıt ≥3 çiftte): 90 çift
+Ek denetim  ✓  mükerrer madde: 166 şüpheli çift (beklenen ≤inf — BORÇ, hedef 0)
+    [kişi!kralli] -134  -1349-01-01  Şuppiluliuma I Hitit tahtına çıktı; Yeni Krallık dön
+           -1349-01-01  Ugarit (Ras Şamra): Ugarit Krallığı dönemi başlar
+    [kişi!mernep] -120  -1208-01-01  Merneptah Libya ve Deniz Kavimleri ittifakını batı D
+           -1208-01-01  Merneptah Steli: 'İsrail' adının bilinen en eski anı
+    [kişi!kartac] -081  -0813-01-01  Kartaca'nın geleneksel kuruluşu (Timaios: MÖ 814/813
+           -0813-01-01  Karthago: Kartaca (Pön) Devleti dönemi başlar
+    [başlık] -073  -0732-01-01  Sirakuza Korintli Archias tarafından kuruldu
+           -0732-01-01  Korkyra (Kerkyra), Korintliler tarafından kuruldu
+    [kişi!kralli,yahuda] -058  -0585-01-01  Kudüs yıkıldı, Süleyman Mâbedi yandı; Yahuda Krallığ
+           -0585-01-01  Kudüs: Yahuda Krallığı dönemi sona erer
+    [kişi!impara,pers] -054  -0545-01-01  Pasargad: Ahameniş (Pers) İmparatorluğu dönemi başla
+           -0545-01-01  Kyros Lidya'yı yendi; Anadolu Pers İmparatorluğu'na 
+    [kişi!misir',pers] -052  -0524-01-01  Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (
+           -0524-01-01  Pers Kralı Kambises Mısır'ı fethetti: Sais'te XXVI. 
+    [kişi!ahamen,impara,pers] -051  -0517-01-01  Persepolis: Ahameniş (Pers) İmparatorluğu dönemi baş
+           -0517-01-01  Ahameniş Darius Gandhara'yı fethetti: Taksila bölges
+    [kişi!himera,kartac] -040  -0408-01-01  Hannibal Mago Selinus ve Himera'yı yıktı: Kartaca ba
+           -0408-01-01  Kartacalılar Himera'yı neredeyse tamamen yıktı (MÖ 4
+    [kişi!kartac] -040  -0408-01-01  Hannibal Mago Selinus ve Himera'yı yıktı: Kartaca ba
+           -0408-01-01  Kartacalılar Selinous'u yıktı (MÖ 409)
+    [başlık] -040  -0402-01-01  Zhou Kralı Weilie Han hanedanını lord olarak tanıdı:
+           -0402-01-01  Zhou Kralı Weilie Wei hanedanını lord olarak tanıdı:
+    [başlık] -040  -0402-01-01  Zhou Kralı Weilie Han hanedanını lord olarak tanıdı:
+           -0402-01-01  Zhou Kralı Weilie Zhao hanedanını lord olarak tanıdı
+    [başlık] -040  -0402-01-01  Zhou Kralı Weilie Wei hanedanını lord olarak tanıdı:
+           -0402-01-01  Zhou Kralı Weilie Zhao hanedanını lord olarak tanıdı
+    [kişi!cumhur,roma] -033  -0337-01-01  Capua: Roma Cumhuriyeti dönemi başlar
+           -0337-01-01  Latium: Latium düzenlendi (Latin Savaşı sonu): bölge
+    [kişi!babil,iskend] -033  -0330-10-22  İskender Babil'e girdi; Mazaios şehri teslim etti ve
+           -0330-10-22  Babil, Uruk: Ahameniş (Pers) İmparatorluğu → Büyük İ
+    [başlık] -033  -0330-10-22  Babil, Uruk: Ahameniş (Pers) İmparatorluğu → Büyük İ
+           -0329-01-01  Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → B
+    [kişi!ahamen,impara] -032  -0329-01-01  Ahameniş İmparatorluğu / Kyros II'nin Persis krallığ
+           -0329-01-01  Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → B
+    [başlık] -031  -0310-01-01  Babil, Uruk: Büyük İskender İmparatorluğu (Argead no
+           -0309-01-01  Pasargad, Susa: Büyük İskender İmparatorluğu (Argead
+    [kişi!aleksa,argead] -030  -0309-01-01  IV. Aleksandros annesi Roxane ile öldürüldü; Argead 
+           -0309-01-01  Pasargad, Susa: Büyük İskender İmparatorluğu (Argead
+    [başlık] -029  -0293-01-01  Demetrios Poliorketes Makedonya kralı ilan edildi
+           -0292-01-01  Demetrios Poliorketes kendini Makedonya kralı ilân e
+    … 146 çift daha GİZLİ (tavan aşılınca hepsi basılır; şimdi görmek için --ayrinti)
+    → gerçekten ayrı olaylarsa denetle.py'deki BILINEN_AYRI kümesine ekle
+            i 140 çift ZAYIF ölçütte (aynı kişi + ±3 gün, AYRI gün) — İHLAL DEĞİL, yukarıdaki listeyle KARIŞTIRMA
+              (gözden geçirme listesi — tamamı için --ayrinti)
+            i 52 çift ÖNEK ölçütünde (ortak kök var ama 6-harf kırpma öldürüyor) — ihlal DEĞİL, gözden geçirme
+              0.600  1962-10-01  BM Geçici İdaresi (UNTEA) Batı Yeni Gine'de 
+                     1963-05-01  UNTEA Batı Yeni Gine idaresini Endonezya'ya 
+              0.600  1102-01-01  Murâbıtlar Belensiye'yi zaptetti
+                     1102-05-05  Belensiye (Valensiya) Murâbıtlar tarafından 
+              0.545  1919-06-28  Versailles Antlaşması — Alsas-Loren'in Frans
+                     1920-01-10  Versay Antlaşması yürürlüğe girdi — Alsas-Lo
+              0.500  1553-12-01  Kaptan-ı derya Pîrî Reis idam edildi
+                     1554-01-01  Pîrî Reis'in idamı
+              0.500  1099-07-15  Haçlılar Kudüs'ü Fâtımîlerden aldı; Kudüs Kr
+                     1099-07-15  Remle: Fâtımî Devleti → Kudüs Haçlı Krallığı
+              0.500  1099-07-15  Haçlılar Kudüs'ü Fâtımîlerden aldı; Kudüs Kr
+                     1099-07-15  Nablus: Fâtımî Devleti → Kudüs Haçlı Krallığ
+              … 46 çift daha (--ayrinti)
+Ek denetim  ✓  ölü istisna: 0 / 113 `BILINEN_AYRI` girdisi hiçbir çifti bastırmıyor (beklenen ≤0)
+Ek denetim  i  savaş senkronu: 160/168 kaydın ±30 gün içinde maddesi var
+            i 8 kayıt açık — ihlal DEĞİL, çünkü çoğu
+              KUŞATMA BAŞLANGICI↔SONUÇ kaymasıdır: dizin kuşatmanın
+              başladığı günü, kronoloji bittiği günü yazıyor.
+              İkinci tarih alanı gelince ölçüt sonuca bakacak.
+              1364-07-01  meydan   Sırpsındığı                     -522g  Margarete Maultasch Tirol'ü Habsbu
+              1620-09-17  meydan   Cecora (Ţuţora)                 +106g  Görülmemiş kış — İstanbul Boğazı'n
+              1416-09-01  isyan    Torlak Kemal                     -95g  Gelibolu deniz yenilgisi (Venedik)
+              1480-05-23  kusatma  Rodos kuşatması                  +66g  Rodos kuşatmasının başarısızlığı
+              1638-11-15  kusatma  Bağdat kuşatması                 +39g  Kemankeş Kara Mustafa Paşa sadraza
+              1621-09-02  kusatma  Hotin kuşatması                  +37g  Hotin Seferi ve Hotin Antlaşması
+              1657-07-19  deniz    Çanakkale zaferi                 +37g  Çanakkale zaferi ve Bozcaada'nın g
+              1511-03-01  isyan    Şahkulu (Teke)                   +31g  Şahkulu isyanının başlaması
+Ek denetim  i  zincir_kaynagi: 0 kayıt beyanlı — bayat kopya sorusu SORULACAK beyan yok (serbest metin kopyaları bu kapıya GÖRÜNMEZ)
+Değişmez 8a ✗  şehir peteği D hattını aşıyor: 313 birim (tavan 283) — ≥5 km · 798 (hat, gün) ölçüldü · gövde 2026-11-30 03:31 · uret_petek a60af734 · bölge PENCERELİ
+Değişmez 8b ✓  Osmanlı bölgesi yabancı gövdede: 0 (bölge, gün) (tavan 0) — ≥50 km² ve ≥%1
+            i ayrı kovalar (ihlal DEĞİL, sayılır): C/YOK hattı taşması 62 · ölçülemeyen (hat, gün) 110 · süre 120+8 sn
+Değişmez 8k ✗  ölçülemeyen hat: 46 TAM KÖR (hiçbir günü ölçülmedi) · 18 yarım · 110 (hat,gün) · defter 109 üye
+            i D8_SINIF (D/E/F, tavan sınıfı) tam kör hat: 23 — bu hatlarda taşma HİÇ SORULMADI (taşması 0 görünür); öteki sınıflar 23
+            i körlük SAYIYLA ayırt edilemez: bir hat ölçülmemeye başlayınca tavan 'iyileşti' der
+            i iki taraflı olmayan D kaydı (karşı yakası tanımsız, soru SORULAMAZ, SAYILIR): 0
+            i defterde olup artık ölçülen 15 (hat,gün) — iyi haber, defteri daralt
+    8k YENİ  d1899-sudan-misir-kavalali¦1899-01-19
+    8k YENİ  d1899-sudan-misir-kavalali¦1914-12-17
+    8k YENİ  d1914-sudan-misir-sultanligi¦1914-12-18
+    8k YENİ  d1914-sudan-misir-sultanligi¦1922-03-14
+    8k YENİ  d1917-no-sov-petsamo¦1920-12-30
+    8k YENİ  d1923-cad-libya¦1919-09-08
+    8k YENİ  d1923-cad-libya¦1923-10-28
+    8k YENİ  d1923-filistin-urdun¦1922-09-16
+    8k YENİ  d1923-filistin-urdun¦1923-10-28
+    8k YENİ  d1923-ingiliz-italyan-somalisi¦1894-05-05
+    8k YENİ  d1923-ingiliz-italyan-somalisi¦1923-10-28
+    8k YENİ  d1923-jp-cn-tumen¦1923-10-28
+    8k YENİ  d1923-sudan-misir-kondominyum¦1922-03-15
+    8k YENİ  d1923-sudan-misir-kondominyum¦1923-10-28
+    8k YENİ  d1923-tr-gr-2¦1923-07-24
+            ⇒ defterde OLMAYAN 16 (hat,gün) ölçülemez hâle geldi (9 hat): körleşme iyileşme DEĞİLDİR.
+Değişmez 8m ✓  hat muhasebesi: 460 hat = 408 ölçülen + 46 tam kör + 6 atlanan + 0 muhasebe dışı · gün süzgecinde düşen (hat,gün) 0
+    8a YENİ  d1890-de-lu-lorraine|1890-11-23|sag|Lüksemburg
+    8a YENİ  d1890-de-lu-lorraine|1918-11-10|sag|Lüksemburg
+    8a YENİ  d1913-osm-ir-1|1913-11-17|sol|Şeyhrumi (Yücelen)
+    8a YENİ  d1913-osm-ir-1|1920-04-22|sol|Şeyhrumi (Yücelen)
+    8a YENİ  d1918-fr-lu-lorraine-isgal|1918-11-11|sag|Lüksemburg
+    8a YENİ  d1918-fr-lu-lorraine-isgal|1920-01-09|sag|Lüksemburg
+    8a YENİ  d1919-hu-cs-fiili-1|1921-07-25|sag|Komárom (Komárno)
+    8a YENİ  d1919-hu-cs-fiili-1|1921-07-25|sag|Léva (Levice)
+    8a YENİ  d1919-hu-cs-fiili-2|1921-07-25|sag|Kassa (Košice)
+    8a YENİ  d1919-hu-cs-fiili-3|1921-07-25|sag|Ungvár (Uzhhorod)
+    8a YENİ  d1923-at-cs-morava|1920-07-16|sag|Bratislava
+    8a YENİ  d1923-at-cs-morava|1923-10-28|sag|Bratislava
+    8a YENİ  d1923-at-cs|1920-07-16|sag|Brno
+    8a YENİ  d1923-at-cs|1920-07-16|sol|Freistadt
+    8a YENİ  d1923-at-cs|1920-07-16|sol|Gmünd (Aşağı Avusturya)
+    → `--ayrinti` bütün birimleri basar
+Değişmez R  ✓  harita rötuşu: 0 kayıt
+   ⚠️ SINIRDA: 8 nokta ham göl poligonunun içinde ama sadeleştirilmişin dışında (ihlal DEĞİL, motor da böyle görüyor — ama nokta suyun üstünde): Detroit (Fort Pontchartrain du Détroit), Hantayka zimovyesi, Fort Rae (Behchokǫ̀), Ennadai (Ihalmiut, Karayer İnuit), Big Trout Lake (Kitchenuhmaykoosib), Nichicun (HBC iç karakolu)
+Ek denetim  ✓  konum: 0 nokta kara maskesinin dışında (beklenen 0)
+
+Değişmez 7e ✓  2202 kopuk Osmanlı parçası · 667/769 kırılma gününde (tavan inf) — Delaunay ≤400 km
+            🟢 İYİLEŞME: tavan inf -> 2202 yapılabilir (inf parça) — aynı commit'te, Emre onayıyla.
+Değişmez 3b ✓  gövde binmesi: 46/51 örnek günde binme · 153481 km² (tavan 51 gün · 742663 km²)
+
+🔴 ÖLÇÜLEMEYEN SORU: 1 — bu kapı o soruda TEMİZ DEĞİL
+     • Değişmez 8 körlük      defterde olmayan 16 (hat,gün) körleşti, 9 hat: d1899-sudan-misir-kavalali, d1914-sudan-misir-sultanligi, d1917-no-sov-petsamo, d1923-cad-libya, d1923-filistin-u
+   ⇒ Eksik bağımlılık ya da eksik dosya; ölçüm YAPILMADI.
+     'ölçülemedi' ≠ 'yok' ≠ 'temiz' (CLAUDE.md §11).
+SONUÇ: İHLAL VAR — çıkış kodu 1
+30.11 03:56:57 ◀ çıkış 1 · py arac/denetle.py
+30.11 03:56:57 GRUP denetle DURDU: çıkış 1

@@ -1,0 +1,67 @@
+dosya	kart	bag	hukum	tarama_notu	durum
+ekokuma_antlasma10.js	antlasma10-cavalla-1892	1892-01-01|Cavalla	madde yok	aynı gün, ayırt edici başlıkta yok	
+ekokuma_antlasma2.js	sebep-sonuc-edirne-1829	1821-03-25	madde yok	uyan madde bulunamadı	
+ekokuma_bohemya.js	bohemya-podebrad-krallik-1458	1458-03-02|Prag	MADDE VAR, kesin.tsv'ye alındı	tarih farklı (99 gün)	
+ekokuma_bohemya.js	bohemya-podebrad-krallik-1458	1469-05-03|Prag	MADDE VAR, kesin.tsv'ye alındı	aynı ayırt edici, 607 gün uzak	
+ekokuma_bohemya.js	bohemya-podebrad-krallik-1458	1471-05-27|Prag	MADDE VAR, kesin.tsv'ye alındı	tarih farklı (147 gün)	
+ekokuma_danimarka.js	danimarka-kopenhag-1658-mutlakiyet	1658-11-08|Kopenhag	madde yok	tarih farklı (180 gün)	
+ekokuma_danimarka.js	danimarka-kopenhag-1658-mutlakiyet	1661-01-20|Kopenhag	madde yok	tarih farklı (227 gün)	
+ekokuma_dev_venedik_03.js	venedik-kimdir-angelo-querini	1755-01-01|Querini	madde yok	uyan madde bulunamadı	
+ekokuma_dev_venedik_04.js	venedik-antlasma-girit-iskan-1211	1211-09-10|Carta	madde yok	uyan madde bulunamadı	
+ekokuma_devrim_a_1214.js	devrim-polonya-1791-3-mayis-anayasasi	1791-05-03|3 Mayıs anayasası — Avrupa'nın ilk yazılı anayasası	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_LEHISTAN	gizli(yayin_adayi:false)
+ekokuma_ingiltere_ikinci.js	ingiltere2-birlik-yasasi-1707	1707-01-27|Edinburgh	madde yok	uyan madde bulunamadı	
+ekokuma_ingiltere_merkez.js	ingiltere-manastirlarin-kapatilmasi-1536	1534-01-01|Londra	madde yok	uyan madde bulunamadı	
+ekokuma_ingiltere_merkez.js	ingiltere-ustunluk-yasasi-1534	1536-01-01|Londra	madde yok	uyan madde bulunamadı	
+ekokuma_kabile_1215.js	kabile-livingstone-kazembe-1867	1867-01-01|Livingstone Kazembe'nin sarayını ziyaret etti; krallığın birçok eyaleti o zamana dek kopmuş, Msiri batı Luapula kıyısını ele geçirmişti.	madde yok	aynı gün, ayırt edici başlıkta yok	gizli(yayin_adayi:false)
+ekokuma_kavram_lab_1215b.js	kavram-serbest-ticaret-korumacilik	1846-06-26|Tahıl Yasaları kaldırıldı — serbest ticaret çağı başladı	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_INGILTERE	gizli(yayin_adayi:false)
+ekokuma_lehistan_1214.js	leh14-3-mayis-anayasasi-metinde-ne-var-1791	1791-05-03|3 Mayıs anayasası	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_LEHISTAN	
+ekokuma_lehistan_1214.js	leh14-varsova-konfederasyonu-1573-soylu-barisi	1573-01-28|Varşova Konfederasyonu	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_LEHISTAN	
+ekokuma_lehistan_2_1214.js	leh2-kosciuszko-esirler-1794	1794-03-24|KOŚCIUSZKO ayaklanması	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_LEHISTAN	
+ekokuma_lehistan_2_1214.js	leh2-nihil-novi-1505	1505-01-01|kral tek başına kanun koyamaz	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_COK_LEHISTAN	
+ekokuma_lehistan_ek5.js	lehistan-ek5-liberum-veto-altin-ozgurluk	1791-05-03|anayasası	madde yok	tarih farklı (123 gün)	
+ekokuma_lehistan_ek5.js	lehistan-ek5-liberum-veto-altin-ozgurluk	1652-03-09|Liberum veto	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_LEHISTAN	
+ekokuma_ortaasya.js	ortaasya-buhara-protektorasi-1868-1885	1885-01-01|Buhara	madde yok	uyan madde bulunamadı	
+ekokuma_roma_bizans_1212.js	sok-kara-olum-istanbul-1347	1347-01-01|Kara Ölüm İstanbul'a ulaştı	madde yok	aynı gün, ayırt edici başlıkta yok	gizli(yayin_adayi:false)
+ekokuma_rusya_ikinci.js	rusya2-ic-savas-1917-1922	1918-08-30|Moskova	madde yok	tarih farklı (171 gün)	
+ekokuma_rusya_ikinci.js	rusya2-napolyon-1812	1812-10-24|Maloyaroslavets	madde yok	uyan madde bulunamadı	
+ekokuma_rusya_ikinci.js	rusya2-napolyon-1812	1812-11-27|Berezina	madde yok	uyan madde bulunamadı	
+ekokuma_rusya_ikinci.js	rusya2-smuta-romanov-1613	1598-01-01|Moskova	madde yok	aynı ayırt edici, 730 gün uzak	
+ekokuma_rusya_ikinci.js	rusya2-smuta-romanov-1613	1613-07-21|Moskova	madde yok	tarih farklı (257 gün)	
+ekokuma_sistem_1214_a.js	sistem-yazili-anayasa-1791-3-mayis	1791-05-03|3 Mayıs anayasası — Avrupa'nın ilk yazılı anayasası	GİZLİ MADDE (sitede gösterilmiyor)	madde var ama sitede gösterilmiyor (güvensiz kaynak ya da künyeye inmiyor): KRONOLOJI_LEHISTAN	
+ekokuma_tartisma_1216m1.js	tartisma-hollanda-haga-sefareti-sonuclari	1639-01-01|Haga'nın elçilikten dönüşü, ardından maslahatgüzar dönemi (yalnız yıl)	madde yok	uyan madde bulunamadı	yükleyiciye bağlı değil; gizli(yayin_adayi:false)
+ekokuma_tartisma_1216m2.js	tartisma-hollanda-1627-haga-esir-raporu-garp-ocaklari	1627-06-12|Haga'nın Staten Generaal'e derya beylerindeki Hollandalı esirleri bildiren raporu	madde yok	uyan madde bulunamadı	yükleyiciye bağlı değil; gizli(yayin_adayi:false)
+ekokuma_tartisma_1216m2.js	tartisma-hollanda-lale-busbecq-1554-ilk-getiren-kim	1554-01-01|Busbecq'in Edirne-İstanbul yolunda 'tulipan'ı ilk kez gördüğü varsayılan yıl	madde yok	uyan madde bulunamadı	yükleyiciye bağlı değil; gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u1.js	tartisma-isvec-1739-ittifak-gercek-etkisi	1740-02-18|İsveç Kralı Frederik'in ittifak tasdiknâmesini Stockholm'de yazması (Ünver BOA kaydı)	madde yok	benzer başlık, gün yakın	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u1.js	tartisma-isvec-1788-savasi-osmanli-esgudumu-ittifak-yili	1788-01-01|İsveç'in 1787-1792 Osmanlı-Rus savaşına Rusya'ya karşı müdahil olması (yalnız yıl; Ünver ve Vatansever yıl verir, gün yok)	madde yok	aynı gün, ayırt edici başlıkta yok	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u10.js	tartisma-kibris-1570-sefer-karari-sokollu	1570-03-23|Kubad Çavuş'un Venedik Senatosu'na II. Selim'in nâmesini ve Sokollu Mehmed Paşa'nın mektubunu sunması; ikisi de Kıbrıs'ın barışla devrini ister	madde yok	benzer başlık, gün yakın	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u10.js	tartisma-kibris-1570-sefer-karari-sokollu	1570-07-01|Osmanlı donanmasının Kıbrıs açıklarında (Baf yakınında) görünmesi, savaşın başlangıcı (Burkiewicz'e göre)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u2.js	tartisma-almanya-1878-bismarck-namuslu-simsar	1878-06-13|Berlin Kongresi'nin ilk toplantısı ve Bismarck'ın başkan seçilmesi (Altıntaş 2012, BOA yazısına atıfla)	madde yok	benzer başlık, gün yakın	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u2.js	tartisma-almanya-1878-bismarck-namuslu-simsar	1878-02-19|Bismarck'ın Reichstag'da Almanya'nın 'namuslu simsar' rolünü üstleneceğini söylemesi (Altıntaş 2012, Türkgeldi'ye atıfla)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u2.js	tartisma-almanya-1883-goltz-askeri-heyet-etkisi	1883-01-01|Von der Goltz'un Osmanlı ordusunda göreve başlaması (yalnız yıl; kaynak 'yaz' diyor, gün yok)	madde yok	aynı gün, ayırt edici başlıkta yok	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u3.js	tartisma-bogdan-1538-karabogdan-seferi-sebepleri	1538-07-09|Kanunî Sultan Süleyman'ın Boğdan seferi için İstanbul'dan çıkışı (Erdoğru: 9 Temmuz 1538 = 11 Safer 945)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u3.js	tartisma-eflak-1462-vlad-sefer-sebebi-anlatilari	1462-06-17|Vlad Tepeş'in Osmanlı ordugâhına gece baskını (Heper: 17/18 Haziran gecesi)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u3.js	tartisma-eflak-1462-vlad-sefer-sebebi-anlatilari	1462-11-26|Vlad'ın Macar tarafından yakalanması (Heper: 25 veya 26 Kasım 1462; gün kaynakta iki seçenek)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u4.js	tartisma-1569-astarhan-seferi-don-volga-amaci	1563-09-03|Osmanlıların Astarhan üzerine sefer fikrinin ilk kez dile getirildiği gün (Işık'ın aktardığı bir kaynağa göre)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u4.js	tartisma-1569-astarhan-seferi-don-volga-amaci	1569-09-26|Osmanlı ordusunun Volga boyundan çekilmeye başlaması (Işık)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u4.js	tartisma-aceh-1567-osmanli-yardimi-ne-kadar-ulasti	1568-01-15|Aceh'e ayrılan adamların ve gemilerin Yemen isyanı yüzünden Yemen'e çevrilmesini bildiren mektup (Kadı'ya göre; 22 Receb 975)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u4.js	tartisma-bayezid-1562-tahmasb-teslim-karari-neden	1562-07-16|Osmanlı elçilerinin Kazvin'e varışı	madde yok	benzer başlık, gün yakın	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u4.js	tartisma-bayezid-1562-tahmasb-teslim-karari-neden	1559-10-23|Şehzade Bayezid'in Kazvin'e varışı ve Şah Tahmasb'ın törenle karşılaması	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u4.js	tartisma-fas-1576-abdulmelik-osmanli-tabi-mi-mustakil-mi	1576-03-18|Abdülmelik'in Tetuan kaidine mektubu: kendini Osmanlı sultanının hâdimi ve Fas'ın hâkimi olarak bildirmesi (Ceran)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u5.js	tartisma-iskender-bey-1443-kruja-donusu-ve-isyan-anlami	1443-11-03|Niş Muharebesi; İskender Bey'in Osmanlı saflarında bulunduğu kampta karışıklık (Rruga'ya göre gün)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u6.js	tartisma-baysungur-1632-istanbul-gercek-mi-sahtekar-mi	1632-01-01|Bâbürlü şehzadesi Baysungur'un İstanbul'a gelişi (yalnız yıl)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u6.js	tartisma-ekber-sah-osmanli-halifeligi-tutumu-1573-1578	1573-01-01|Ekber'in Gücerat'ı alıp vilayet yapması (Şahin; yalnız yıl)	MADDE VAR, kesin.tsv'ye alındı	aynı gün, ayırt edici başlıkta yok	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u6.js	tartisma-ekber-sah-osmanli-halifeligi-tutumu-1573-1578	1578-01-01|Ekber'in Portekizlilerle birlikte Yemen'e hareketinin gerçekleşmediği yıl (Şahin; yalnız yıl)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u7.js	tartisma-cezayir-1519-osmanli-baglanma-tarihi-ve-niteligi	1516-01-01|Oruç ve Hızır Reis'in Cezayir şehrini ve Şerşel'i alması (yalnız yıl)	madde yok	aynı gün, ayırt edici başlıkta yok	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u7.js	tartisma-cezayir-1519-osmanli-baglanma-tarihi-ve-niteligi	1519-11-03|Cezayir ileri gelenlerinin payitahta başvuru mektubu (Taş'ın dipnot 7'de verdiği BOA TS.MA.e 757/63 kaydı, kaynak günü)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u7.js	tartisma-mir-ali-bey-1585-1589-dogu-afrika-seferleri-ve-akibet	1589-03-07|Coutinho'nun karaya asker çıkarıp Mombasa'yı yakması (Önalan, kaynak günü)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u7.js	tartisma-mir-ali-bey-1585-1589-dogu-afrika-seferleri-ve-akibet	1592-07-25|Mir Ali Bey'in Lizbon'da Hristiyanlığa geçişi, bir kayda göre vaftiz günü (Önalan)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u9.js	tartisma-diriyye-1818-dusus-gunu-ve-yikim-zamani	1818-12-17|Abdullah b. Suûd'un İstanbul'da idamı (Urhan 2026'ya göre)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma_1216u9.js	tartisma-yemen-1872-sana-giris-gunu-ve-sebebi	1872-04-25|Ahmed Muhtar Paşa'nın San'a'nın alındığını İstanbul'a bildirmesi (Akgül 2014'e göre; atlasta 1872-04-01)	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_tartisma.js	tartisma-lehistan-ikinci-paylasim-1793	1791-05-03|Anayasa	madde yok	tarih farklı (123 gün)	
+ekokuma_venedik_ek17.js	venedik-kimdir-elena-cornaro-piscopia	1678-06-25|Elena Cornaro Piscopia	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_venedik_ek17.js	venedik-magazin-arsenal-danimarka-krali-1709	1709-01-18|Danimarka kralı Venedik ziyareti	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_venedik_ek17.js	venedik-magazin-casanova-piombi-1756	1756-11-01|Casanova Piombi	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_venedik_ek17.js	venedik-mimari-arsenal-1437-standart-galeri	1437-06-04|Arsenal galere standardı	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_venedik_ek17.js	venedik-mimari-bucintoro-1728-1798	1728-01-12|Bucintoro	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_venedik_ek17.js	venedik-mimari-fondaco-dei-turchi-1621	1621-03-27|Fondaco dei Turchi	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
+ekokuma_venedik_ek17.js	venedik-sebep-sonuc-murano-cam-1291	1291-01-01|Murano camcıları	madde yok	uyan madde bulunamadı	gizli(yayin_adayi:false)
