@@ -2465,3 +2465,4 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 | G-KAZI-1225-23 | 17.12 | Dünya sınır denetimi (`f2eddcdf`) | EMRELIC hat partisinin Tripuri/Ngāruawāhia/Şefşâven kayıtlarını atlaması sonucu ölçülmedi | BELİRSİZ |
 
 **Kapandı / defterde (bu bölüme girmedi):** koşu 1222 ve 1224 inişleri (main'de) · oynat düğmeleri · telefon yatay düzen · Karesi ilhakı 1345 · dolgu sınır çizgisi · denetle bellek azaltma · SEO "dünya için gün hassasiyeti" iddiası (geri alındı, ESKİMİŞ) · Himaye etiketi teyitsizleri (`F-1221-HIMAYE-*`) · Facebook/SMTP (`A28/A29`) · antigravity ~40 teyitsiz bulgu (`ANTIGRAVITY-SINIR-1223/BORC-B.md`) · Diu kartı (`C-SV-1214-2`).
+- F-1225-TRAVEMUNDE (KASA 25.12, kapıda): denetle Değişmez 1c Travemünde'yi 1813 öncesi sahipsiz buldu; kayda `kur: 1813-01-01` (haritada görünme alt sınırı, kuruluş değil) yazıldı. 1813 öncesi Lübeck sahipliği akademik kaynakla okununca kaldırılır.
