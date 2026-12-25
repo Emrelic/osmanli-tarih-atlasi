@@ -1,16 +1,14 @@
-# HAVVA raporu — 25.12.2026 14:20 — HAVVA 25 ARALIK · açılış 25.12 [b9bf55]
+# HAVVA raporu — 25.12.2026 14:30 — HAVVA 25 ARALIK · açılış 25.12 [b9bf55] — SON RAPOR
 ## Yapılan (dal + commit)
-- Devralındı: HAVVA 23 ARALIK [2131e6]'dan (son raporu 25.12 14:06: post-it gecesi 10 veri dalı KASA'da, defter-havva-2512 @cf1d0b76a).
-- Ölçüm (devir.py olc, 14:11): 48 worktree, itilmemiş commit 0, stash 0, süren atlas süreci 0.
-- Tek "yarım" satır incelendi: ek-okuma-alman-1214 [havva-gb-tur-1215] commit'siz `veri-kaynak/geoboundaries-adm0/` (135 dosya, 34 MB) = origin/main'de zaten var; commit gerekmez, iş kaybı yok.
+- Devir: HAVVA 23 ARALIK [2131e6]'dan devralındı; ölçüm 48 worktree, itilmemiş 0, stash 0, süreç 0.
+- Ek okuma teyidi (B-HAVVA-1214-5, dördüncü tur): dal `havva-tang-teyit-1225` @0305f059a (YALNIZ YEREL, C:\atlas\.claude\worktrees\havva-tang-teyit-1225). `onem-tang-an-lushan-36-milyon` kartı açıldı: Fitzgerald, China: A Short Cultural History (rev. 1950) s. 312-315 okundu; Deng 2004 karşı görüş olarak metne yazıldı. Dosya: 12 kart, 10 açık, 2 gizli.
 ## Yapılmakta / yarım
-- Yok. Görev bekleniyor (genel koordinatörden istendi).
+- Dalın origin'e itilmesi: Emre'nin bu oturumdaki onayını bekliyor (soruldu 14:25). İtilince KASA'ya bildirilecek. denetle / paketle / surum_damgala koşturulmadı (yazma makinesi kipi): KASA yapar.
 ## Yapılacak
-- Genel koordinatörün vereceği iş (rol: post-it dağıtma/araştırma/düzeltme; yoksa KALITE-KONULARI.md listesinden).
+- Yeni iş alınmayacak (genel koordinatör 25.12: iş bitince emekli).
 ## Emre'den beklenen
-- 48 eski worktree (~30 GB, hepsi temiz+itilmiş) silme kararı · #369 tam dalga kararı · TDV için tarayıcı seçimi.
-- Bu makinedeki eski oturumların elle arşivi (araç yok): [2131e6] HAVVA 23 ARALIK, [965136], [c8dbd0].
+- `havva-tang-teyit-1225` itme onayı · bu oturumun ve eski HAVVA oturumlarının ([2131e6] [965136] [c8dbd0]) elle arşivi (araç yok) · 48 eski worktree silme kararı · #369 tam dalga · TDV tarayıcı seçimi.
 ## Ölçülemeyen
-- Oturum araçları (list_sessions, set_session_title, set_remote_control, detach, archive, get_usage) bu oturumda yüklü değil: başlık, üst düzey, Remote Control, haftalık kullanım ölçülemedi/ayarlanamadı.
-- Ana checkout C:\atlas yerel main origin/main'in 1664 commit gerisinde (ölçüm 14:10; çekilmedi). devir.py olc içindeki fetch başarısız dedi; elle fetch başarılıydı.
-- Eczane programı durumu.
+- BORÇ (B-HAVVA-1214-5 eki): Wu'nun bebeği ve kedi yasağı kartları gizli kaldı; OKUNAMADI: Project MUSE 9780824862589-10 (HTTP 403, dolanılmadı), Idema "Mouse vs. Cat" 2019 (açık erişim değil), SOAS eprints 29319 (DNS çözülmedi). Fitzgerald 1950'de yalnız kelime araması yapıldı, ilgili geçiş çıkmadı.
+- Deng 2004 bu turda yeniden okunmadı (14.12 kaydına dayanıldı); kaynak satırındaki makale başlığı hafızadan, teyitsiz.
+- Haftalık kullanım (get_usage yok), eczane programı durumu.
