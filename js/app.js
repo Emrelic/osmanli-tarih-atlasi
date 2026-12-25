@@ -21580,6 +21580,8 @@ var IPUCU_EK = [
   }]
 ];
 function ipucuMetni(el) {
+  // UCUS-ACIKLAMA-1225: ✈ Uçuş ayarları penceresinin kendi açıklama paneli var (js/ucus_aciklama.js); balon orada susar.
+  if (window.UCUS_ACIKLAMA && el.closest && el.closest("#ucus-govde")) return null;
   // ① IPUCU_EK — öğeden yukarı doğru, ilk tutan kural
   for (var n = el; n && n !== document.body; n = n.parentElement) {
     for (var i = 0; i < IPUCU_EK.length; i++) {
