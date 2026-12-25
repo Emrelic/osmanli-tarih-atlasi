@@ -516,6 +516,22 @@ window.YERLESIMLER_AFRIKA2 = [
   neden:"KUTU-VERI-1015 C: eski kayıt 1898-01-01..1923-10-29 İNGİLTERE diyor, 1923-10-29'da Fransa'ya 'geçiyordu' — 1923-10-29 pencere ucu işaretidir, devir değil (HALEF 1715b9156 ufuk kesiğini Dahomey halefiyle uzatırken ilk sahibi yanlış bıraktı). Nikki 1898 sözleşmesiyle Fransız tarafında kaldı. Kırılma yıl düzeyinde tutuldu (borgu künyesi t:1898-01-01); sözleşme günü 1898-06-14.",
   kaynak:"Hertslet, The Map of Africa by Treaty, 3. bs. (1909) c. 2 No. 241 (14 Haziran 1898)" },
 
+{ ad:"Djougou", tur:"sehir", lat:9.7080, lon:1.6660, g:0, k:0,
+  s:[{f:"1960-08-01",t:"2000-12-31",d:"dahomey-benin",kesinlik:"yil",kaynak:"Postit-385: Benin ic kesimi nokta eksigi (Togo petegi sizdi); sahip Benin devletinin 1960-08-01 kunyesinden; yerlesim tanikligi degil, BEYANLI"}],
+  kaynak:"bulunamadı" },
+
+{ ad:"Bassila", tur:"sehir", lat:9.0170, lon:1.6670, g:0, k:0,
+  s:[{f:"1960-08-01",t:"2000-12-31",d:"dahomey-benin",kesinlik:"yil",kaynak:"Postit-385: Benin ic kesimi nokta eksigi (Togo petegi sizdi); sahip Benin devletinin 1960-08-01 kunyesinden; yerlesim tanikligi degil, BEYANLI"}],
+  kaynak:"bulunamadı" },
+
+{ ad:"Parakou", tur:"sehir", lat:9.3370, lon:2.6300, g:0, k:0,
+  s:[{f:"1960-08-01",t:"2000-12-31",d:"dahomey-benin",kesinlik:"yil",kaynak:"Postit-385: Benin ic kesimi nokta eksigi (Togo petegi sizdi); sahip Benin devletinin 1960-08-01 kunyesinden; yerlesim tanikligi degil, BEYANLI"}],
+  kaynak:"bulunamadı" },
+
+{ ad:"Save (Benin)", tur:"sehir", lat:8.0330, lon:2.4830, g:0, k:0,
+  s:[{f:"1960-08-01",t:"2000-12-31",d:"dahomey-benin",kesinlik:"yil",kaynak:"Postit-385: Benin ic kesimi nokta eksigi (Togo petegi sizdi); sahip Benin devletinin 1960-08-01 kunyesinden; yerlesim tanikligi degil, BEYANLI"}],
+  kaynak:"bulunamadı" },
+
 { ad:"Cos (Jos)", tur:"sehir", lat:9.9000, lon:8.8600, g:0, k:0,
   s:[{f:"1281-01-01",t:"1903-01-01",d:"birom-plato"},
      {f:"1903-01-01",t:"1960-10-01",d:"ingiltere"},{f:"1960-10-01",t:"2000-12-31",d:"nijerya",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
