@@ -1,10 +1,11 @@
-// Kullanım: node olc.mjs <telefon|masaustu>
+// Kullanım: node olc.mjs <telefon|masaustu> [adres=https://kronoatlas.com/]
 import { spawn } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 const kip = process.argv[2] || "telefon";
 const tel = kip === "telefon";
+const adres = process.argv[3] || "https://kronoatlas.com/";
 const port = tel ? 9333 : 9334;
 const prof = mkdtempSync(join(tmpdir(), "olc-"));
 const ch = spawn("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -36,7 +37,7 @@ if (tel) {
 }
 for (const tur of ["soguk", "sicak"]) {
   bayt = istek = hata = 0;
-  await c("Page.navigate", { url: tur === "soguk" ? "https://kronoatlas.com/" : "https://kronoatlas.com/?t=2" });
+  await c("Page.navigate", { url: tur === "soguk" ? adres : adres + (adres.includes("?") ? "&" : "?") + "t=2" });
   let load = 0; const t0 = Date.now(); let bLoad = 0, iLoad = 0;
   while (Date.now() - t0 < 150000 && !cokme) {
     await bekle(1000);

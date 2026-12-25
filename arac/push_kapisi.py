@@ -65,6 +65,7 @@ URETILEN_DESEN = ("data/*parca*.js", "data/*_ust.js", "data/bolgeler.js",
                   "data/bolge_pencere.js", "data/devirler.js")
 # Rebase çatışmasında KAPININ çözdüğü üretilmiş dosyalar (paketle.py + surum_damgala.py çıktısı).
 PAKET_DESEN = ("data/paket_*.js", "data/paket_kunye.json")
+DAMGA_DIZIN = "data/damga_dizin.json"   # tembel dosyaların içerik damgası — yalnız damga_yaz yazar
 CEVIRI_DIZIN = "data/ceviri_dizin.js"   # çeviri dosyalarının özeti — üretilmiş, kapı yeniden hesaplar
 # STATİK SAYFALAR (SEO-STATIK-1117, Emre 18 Kasım 2026: "push kapısı"): `node arac/statik_sayfa.js`
 # çıktısı. Veriden türer ⇒ rebase çatışmasında origin tarafı alınır, sonra kapı yeniden üretir.
@@ -357,7 +358,7 @@ def rebase_cozumlu(hedef="origin/main", autostash=False):
                                        capture_output=True, text=True, encoding="utf-8", errors="replace")
                 continue
             raise Olculemedi("rebase durdu ama çözülmemiş dosya yok:\n" + (r.stdout + r.stderr)[-400:])
-        gercek = [f for f in u if not (paket_mi(f) or f == INDEX or f == CEVIRI_DIZIN or statik_mi(f))]
+        gercek = [f for f in u if not (paket_mi(f) or f == INDEX or f in (CEVIRI_DIZIN, DAMGA_DIZIN) or statik_mi(f))]
         if gercek:
             git("rebase", "--abort", kontrol=False)
             raise Catisma("GERÇEK VERİ ÇATIŞMASI (rebase geri alındı): " + ", ".join(gercek[:8])
@@ -478,15 +479,16 @@ def damga_yaz():
     print("   damga: " + (r.stdout.strip().splitlines() or ["(çıktı yok)"])[-1])
     if r.returncode != 0:
         raise Olculemedi("surum_damgala.py --yayin çıkış %d: %s" % (r.returncode, r.stdout.strip()[-300:]))
-    if git("diff", "--quiet", "--", "index.html", kontrol=False).returncode == 0:
+    dosyalar = ["index.html", DAMGA_DIZIN]
+    git("add", "--", *dosyalar)
+    if git("diff", "--cached", "--quiet", "--", *dosyalar, kontrol=False).returncode == 0:
         return False
     from surum_damgala import DAMGA_KONU
     onceki = git("log", "-1", "--format=%s").stdout.startswith(DAMGA_KONU)
-    git("add", "--", "index.html")
     if onceki:      # kapı daha önce koştu (ölçüm düştü, yeniden deneniyor) ⇒ commit çoğalmasın
-        git("commit", "-q", "--amend", "--no-edit", "--", "index.html")
+        git("commit", "-q", "--amend", "--no-edit", "--", *dosyalar)
     else:
-        git("commit", "-q", "-m", DAMGA_KONU + " + genel sürüm damgası (push kapısı)", "--", "index.html")
+        git("commit", "-q", "-m", DAMGA_KONU + " + genel sürüm damgası (push kapısı)", "--", *dosyalar)
     return True
 
 
