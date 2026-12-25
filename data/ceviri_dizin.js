@@ -1088,7 +1088,7 @@ window.CEVIRI_DIZIN = {
   "uk": [
    [
     "ceviri_uk_arayuz.js",
-    "9c83ee63"
+    "670622de"
    ],
    [
     "ceviri_uk_devlet.js",
@@ -1096,15 +1096,15 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_uk_olay_01.js",
-    "13794bfd"
+    "9e625d9b"
    ],
    [
     "ceviri_uk_olay_02.js",
-    "8d994ed5"
+    "8d169612"
    ],
    [
     "ceviri_uk_olay_03.js",
-    "9acd35d2"
+    "1b9be2de"
    ],
    [
     "ceviri_uk_olay_04.js",
@@ -1116,15 +1116,15 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_uk_olay_06.js",
-    "754e4f81"
+    "22995141"
    ],
    [
     "ceviri_uk_olay_07.js",
-    "4d7d1a8e"
+    "bc9337ee"
    ],
    [
     "ceviri_uk_olay_08.js",
-    "cdd1920f"
+    "1a255f87"
    ],
    [
     "ceviri_uk_olay_09.js",
@@ -1252,11 +1252,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_hy_devlet.js",
-    "1da0c231"
+    "130196ab"
    ],
    [
     "ceviri_hy_olay_01.js",
-    "33959a18"
+    "78ab67ad"
    ],
    [
     "ceviri_hy_olay_02.js",
@@ -1264,7 +1264,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_hy_olay_03.js",
-    "1facb7b5"
+    "2473cc53"
    ],
    [
     "ceviri_hy_olay_04.js",
@@ -1272,7 +1272,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_hy_olay_05.js",
-    "baba83dd"
+    "e81b9f67"
    ],
    [
     "ceviri_hy_olay_06.js",
@@ -1288,7 +1288,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_hy_olay_09.js",
-    "e479e2bb"
+    "8a4f9347"
    ],
    [
     "ceviri_hy_olay_10.js",
@@ -1302,15 +1302,15 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ka_devlet.js",
-    "3e0a0d89"
+    "2e14270c"
    ],
    [
     "ceviri_ka_olay_01.js",
-    "824175d1"
+    "09505798"
    ],
    [
     "ceviri_ka_olay_02.js",
-    "676f1246"
+    "ccbb8304"
    ],
    [
     "ceviri_ka_olay_03.js",
@@ -1330,7 +1330,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ka_olay_07.js",
-    "3df92471"
+    "babb214b"
    ],
    [
     "ceviri_ka_olay_08.js",
@@ -1342,11 +1342,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ka_olay_10.js",
-    "bcbaad04"
+    "8dd84e4f"
    ],
    [
     "ceviri_ka_olay_11.js",
-    "a859737d"
+    "98087283"
    ],
    [
     "ceviri_ka_olay_12.js",
