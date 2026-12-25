@@ -938,7 +938,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
 {
  "id": "sv-enderta-1562",
  "tur": "savas-hikayesi",
- "yayin_adayi": false,
+ "yayin_adayi": true,
  "baslik": "Enderta 1562: Osman Paşa ateşli silahlarla Habeş Kralı Minas'ı nasıl bozdu?",
  "olay": [
   "1562-04-20|Enderta"
@@ -947,7 +947,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "metin": "■ NE ZAMAN / NEREDE — 20 Nisan 1562, Enderta (Güney Tigre), Habeşistan; saha muharebesi.\n\n■ TARAFLAR — Osmanlı Habeş Eyaleti (Osman Paşa) + ona katılan Habeş kuvvetleri ↔ Habeş Kralı Minas.\n\n■ KOMUTANLAR — Özdemiroğlu Osman Paşa ↔ Kral Minas (1559-1563).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Osman Paşa babası Özdemir Paşa'nın ölümünden sonra kaybedilen yerleri geri almaya çalıştı; Deniz eyaletleri hâkimi Yeşhak ile Minas arasındaki çekişmeden yararlandı (1561 Temmuz'da Minas Yeşhak'ı Wagara'da yenmişti).\n\n■ SEYİR — Portekiz kaynaklarına göre Debarva ve çevresi Ocak 1562'de Osmanlı eline geçti; Osman Paşa Habeş kuvvetlerinin yardımıyla Enderta'da Minas'ı büyük bozguna uğrattı, zaferde ateşli silahlardan yararlandı.\n\n■ SONUÇ — Osman Paşa Habeşistan'da Katolik misyonerliğin yayılmasını önlemeye çalıştı; Minas 1563'te öldü.\n\n■ HARİTADA — Debarva çevresi (Tigre) Osmanlı eyaletinin etki alanına girdi.",
  "kesinlik": "tartismali",
  "kaynak": "okundu: Reyhan Şahin Allahverdi, 'Kızıldeniz'de Osmanlı Hâkimiyeti: Özdemiroğlu Osman Paşa'nın Habeşistan Beylerbeyliği (1561-1567)', The Studies of the Ottoman Domain, 3/5, Ağustos 2013, https://dergipark.org.tr/tr/download/article-file/113483 (Enderta paragrafı; makale Orhonlu'ya dayanır).",
- "ic_not": "Tek tam makale okundu; gün (20 Nisan 1562) makalede açık. Aynı tarihi arama özetinde bir Vikipedi aynası da verir (kaynak sayılmadı). Makalede Osman Paşa'nın görev yılları 1561-67, bazı kaynaklarda 1555-62: tarih aralığı çelişkisi (Özdemir Paşa'nın ölümü 1559 ↔ 1560 ↔ 1561). Sayı ve kayıp yok. Çift teyit yok.",
+ "ic_not": "Tek tam makale okundu; gün (20 Nisan 1562) makalede açık. Aynı tarihi arama özetinde bir Vikipedi aynası da verir (kaynak sayılmadı). Makalede Osman Paşa'nın görev yılları 1561-67, bazı kaynaklarda 1555-62: tarih aralığı çelişkisi (Özdemir Paşa'nın ölümü 1559 ↔ 1560 ↔ 1561). Sayı ve kayıp yok. Çift teyit yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Allahverdi, The Studies of the Ottoman Domain 3/5 (2013), DergiPark PDF indirilip metni okundu (26.12.2026): 20 Nisan 1562, Enderta, Minas, ateşli silah, Ocak 1562 Debarva, 1563 ve Wagara kart rakamları metinde var.",
  "zincir": []
 },
 {
