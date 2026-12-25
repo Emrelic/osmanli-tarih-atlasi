@@ -8638,7 +8638,7 @@ function dizindenUc(lat, lon) {
     var kap = _haritaKutu();
     var km = kmArasi(harita.getCenter().lat, harita.getCenter().lng, lat, lon);
     harita.flyTo({ center: [lon, lat],
-                   zoom: kmDanZoom(+_ayar("ayar-genislik-km", 1500), lat, kap.width),
+                   zoom: kmDanZoom(+_ayar("ayar-genislik-km", 750), lat, kap.width),
                    duration: ucusSuresiMs(km),
                    curve: ucusYayi(km) });
   } catch (e) {
@@ -16334,6 +16334,9 @@ var disEsikEl = document.getElementById("dis-esik");
 // ⚠️ Ayrı ayrı `ucusKipEl.value !== "pasif"` yazmak cazipti; yazılmadı,
 // çünkü bu projede aynı sorunun iki ayrı yerde sorulması defalarca
 // ayrışma üretti (`§11`: "bir bilgi iki yerde duruyorsa biri bayatlar").
+// ADI YANILTICI (25.12.2026): "pasif değil" demektir; hem "ucus" hem "ani" kipte true döner.
+// Davranış bilerek korundu (Ani geçişte de kamera/odak çalışır); yalnız uçuş animasyonunu
+// sormak için ucusKipEl.value === "ucus" kullan.
 function ucusAcik() {
   return !!(ucusKipEl && ucusKipEl.value !== "pasif");
 }
@@ -17918,7 +17921,7 @@ function gorusGenisligiKm(lat, madde) {
   return km;
 }
 function _gorusGenisligiHam(lat) {
-  var taban = +_ayar("ayar-genislik-km", 1500);
+  var taban = +_ayar("ayar-genislik-km", 750);
   if (_ayarMetin("ayar-genislik-kip", "sabit") !== "korele") return taban;
   var d = (typeof aktifDonem !== "undefined" && aktifDonem >= 0
            && typeof donemler !== "undefined" && donemler[aktifDonem])
