@@ -778,47 +778,47 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_el_olay_01.js",
-    "be12824f"
+    "21e006b6"
    ],
    [
     "ceviri_el_olay_02.js",
-    "6b04c583"
+    "ffd7e767"
    ],
    [
     "ceviri_el_olay_03.js",
-    "23a83fa2"
+    "936ad4b1"
    ],
    [
     "ceviri_el_olay_04.js",
-    "66d32593"
+    "558cef5a"
    ],
    [
     "ceviri_el_olay_05.js",
-    "efef8349"
+    "48b3692c"
    ],
    [
     "ceviri_el_olay_06.js",
-    "4511bfc1"
+    "f1c1a5bf"
    ],
    [
     "ceviri_el_olay_07.js",
-    "afbfc45e"
+    "203b890f"
    ],
    [
     "ceviri_el_olay_08.js",
-    "01bfccfd"
+    "1f422aa8"
    ],
    [
     "ceviri_el_olay_09.js",
-    "cd9afe7e"
+    "120bc905"
    ],
    [
     "ceviri_el_olay_10.js",
-    "e4fb2d89"
+    "8135b76a"
    ],
    [
     "ceviri_el_olay_11.js",
-    "966caf57"
+    "72fa209c"
    ]
   ],
   "id": [
@@ -1046,43 +1046,43 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bg_olay_01.js",
-    "801dc417"
+    "52318aeb"
    ],
    [
     "ceviri_bg_olay_02.js",
-    "97cd4807"
+    "dc790b33"
    ],
    [
     "ceviri_bg_olay_03.js",
-    "487d0c5d"
+    "e4539de5"
    ],
    [
     "ceviri_bg_olay_04.js",
-    "d1fa911f"
+    "4fe2ec76"
    ],
    [
     "ceviri_bg_olay_05.js",
-    "d6fa0842"
+    "67441110"
    ],
    [
     "ceviri_bg_olay_06.js",
-    "040190bc"
+    "2847f2a9"
    ],
    [
     "ceviri_bg_olay_07.js",
-    "3b7eee98"
+    "5c524165"
    ],
    [
     "ceviri_bg_olay_08.js",
-    "2b5ae4dc"
+    "69269a02"
    ],
    [
     "ceviri_bg_olay_09.js",
-    "256fa087"
+    "ce2923c2"
    ],
    [
     "ceviri_bg_olay_10.js",
-    "881214aa"
+    "0d5c7b76"
    ]
   ],
   "uk": [
@@ -1096,43 +1096,43 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_uk_olay_01.js",
-    "9413b8d7"
+    "9e625d9b"
    ],
    [
     "ceviri_uk_olay_02.js",
-    "1e1480c9"
+    "8d169612"
    ],
    [
     "ceviri_uk_olay_03.js",
-    "c30cbdfd"
+    "1b9be2de"
    ],
    [
     "ceviri_uk_olay_04.js",
-    "d4282934"
+    "25d317ea"
    ],
    [
     "ceviri_uk_olay_05.js",
-    "1d330a39"
+    "310db86a"
    ],
    [
     "ceviri_uk_olay_06.js",
-    "c37a4301"
+    "22995141"
    ],
    [
     "ceviri_uk_olay_07.js",
-    "6af8d0d1"
+    "bc9337ee"
    ],
    [
     "ceviri_uk_olay_08.js",
-    "7b8d5ef0"
+    "2f72b93f"
    ],
    [
     "ceviri_uk_olay_09.js",
-    "11d18441"
+    "70f4fa46"
    ],
    [
     "ceviri_uk_olay_10.js",
-    "e7813d6b"
+    "aa57661e"
    ]
   ],
   "vi": [
