@@ -274,8 +274,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_avrupa_orta.js",
-     "sha": "c10fb865e854533d",
-     "bayt": 96592
+     "sha": "9879e2ccfc3f47e2",
+     "bayt": 100235
     },
     {
      "yol": "data/kronoloji_sinir_avrupa_bati.js",
@@ -498,7 +498,7 @@
      "bayt": 21185
     }
    ],
-   "bayt": 3900759
+   "bayt": 3903887
   },
   {
    "paket": "data/paket_10.js",
@@ -718,8 +718,8 @@
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
-     "sha": "a82966db0f2ba31e",
-     "bayt": 1502562
+     "sha": "b2d67421ce9f0915",
+     "bayt": 1506263
     },
     {
      "yol": "data/yerlesimler_asya.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1551176
+   "bayt": 1552171
   },
   {
    "paket": "data/paket_14.js",
