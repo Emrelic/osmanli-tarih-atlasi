@@ -69,6 +69,43 @@ Betikler: `denetim/VERITABANI-REFORM-1225/`. Tekrar: `node olc.mjs telefon` (ilk
 4. **`olay_id`.** Şema `VERI-YAPISI.md`ye yazılır, yeni kayıtlarda denetlenir. ±30 gün kuralı (Değişmez 2) aynen sürer.
 5. **Yeniden ölçüm.** Aynı betikle; 4. karardaki eşikler aşılırsa çizgi havuzu denemesi Emre'ye getirilir.
 
+## Reform sürerken öteki oturumlar çalışabilir mi?
+
+**Evet; veri yazan oturumlar (post-it, kart, çeviri, kronoloji) durmaz.** Elle yazılan dosyaların biçimi değişmiyor,
+yalnız üretilmiş çıktının bölünmesi ve yayın yeri değişiyor. Kaynağın dönüştürüldüğü bir "kesim günü" bu yüzden yok.
+
+| Konu | Plan |
+|---|---|
+| Dal | Her iş kendi worktree'sinde ve dalında; `main` kapıdan geçene kadar eski biçimde kalır. Üç kabuk: dolgu paketi, yayın dalı, denetim. Ayrı ayrı iner |
+| Dönüşüm | Bölme elle değil `arac/kodla.py` yolunda yapılır ve idempotent olur: aynı girdiyle ikinci çalıştırma hiçbir baytı değiştirmez. Kapıdan hemen önce dal güncel `main`e alınır, bölme tek komutla yeniden üretilir; son koşunun çıktısı böyle alınır |
+| Üretilmiş dosya çatışması | Birleştirilmez, yeniden üretilir |
+| Motor tuzu | `uret_petek.py`, `renkler.py`, `girdi.py`, `motor_onbellek.py` hiçbir adımda değişmez; tam koşu (7-8 saat) gerekmez. Bir adım bunlara dokunmak zorunda kalırsa durur ve Emre'ye sorulur; koşu sürerken `main`e girmez |
+
+### Kısa beklemeler
+
+| An | Ne bekler | Ne kadar (TAHMİN) |
+|---|---|---|
+| Dolgu paketi `main`e inerken | KASA kapısı başka dal almaz; oturumlar kendi dallarına yazmayı sürdürür. O sırada koşu inişi yapılmaz | 1 saatten az (yeniden üretim + kapı) |
+| Pages kaynağı yayın dalına çevrilirken | Yalnız `main`e push durur. Emre'nin ayrı onayıyla | 30 dakikadan az (derleme ~5 dk + canlı sınama) |
+| Denetim SQLite'ı, `olay_id` | Bekleme yok. `olay_id` zorunluluğu ilan edilen günden sonra eklenen kayıtlara uygulanır; açık dallar geriye dönük takılmaz | 0 |
+
+Saat: KASA kuyruğu boşken; koşu sürerken ya da inişi beklerken değil.
+
+### Çatışma riski (25.12.2026, origin/main ve itilmiş dallar)
+
+| Dosya | Ölçüm | Risk ve önlem |
+|---|---|---|
+| `js/app.js` | Son 7 günde `main`de 23 commit; 22.12'den beri itilen, `main`le birleşmemiş görünen 6 dal dokunuyor | **En yüksek.** Dolgu işi yalnız dolgu bölümünü değiştirir, dal kısa yaşar, her gün rebase edilir. O sürede dolgu bölümüne başka oturum yazmaz |
+| `arac/denetle.py` | 14 commit; 11 dal dokunuyor (çoğu KASA'nın eski kapı dalı) | Orta. Yalnız `devlet_parcalar` okuyan yer değişir; yeni kurallar ayrı dosyaya yazılır |
+| `data/devlet_parcalar.js` | 4 commit (koşu inişleri) | Orta. Koşu inişi araya girerse bölme yeniden üretilir |
+| `kodla.py`, `surum_damgala.py`, `push_kapisi.py`, `yayin_paketle.py` | 0 commit | Düşük |
+| Elle yazılan `data/*.js` | Reform dokunmaz | Yok |
+
+Dal sayıları fazladan sayabilir: içeriği başka commit'le inmiş dal "birleşmemiş" görünür. İtilmemiş yerel dallar ölçülmedi.
+
+**Geri dönüş:** dolgu paketi tek `git revert` ile, yayın dalı Pages ayarını `main`e çevirerek geri alınır.
+Araya koşu inişi girdiyse revert'ten sonra dolgu ve `devlet_parcalar` bölünmemiş biçimde yeniden üretilir.
+
 ## Yapılmayacaklar
 
 Kaynağı SQLite/Postgres/Neon'a taşımak · kaynak biçimini JS'ten JSON'a çevirmek · git geçmişini yeniden yazmak ·
