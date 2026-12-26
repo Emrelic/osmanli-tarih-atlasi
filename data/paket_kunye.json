@@ -1227,8 +1227,8 @@
     },
     {
      "yol": "data/yerlesimler_gamerika.js",
-     "sha": "90cce0f258d97405",
-     "bayt": 133925
+     "sha": "1974e60af179f67c",
+     "bayt": 141462
     },
     {
      "yol": "data/yerlesimler_kamerika.js",
@@ -1241,7 +1241,7 @@
      "bayt": 8177
     }
    ],
-   "bayt": 259143
+   "bayt": 260416
   },
   {
    "paket": "data/paket_23.js",
