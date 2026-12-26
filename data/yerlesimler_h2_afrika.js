@@ -917,7 +917,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 // ===========================================================================
 
 // Darb el-Erbaîn kervan yolunun natron kuyusu; Vaday-Mısır yolunun düğümü.
-{ ad:"Bîr Natrûn", tur:"bolge", lat:18.200, lon:26.000, g:0, k:0,
+{ ad:"Bîr Natrûn", tur:"bolge", lat:18.200, lon:26.000, g:0, k:0, kaynak:"Kayıt düzeyi (KASA, dönem kaynağından aktarıldı, yeni okuma yok): POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur.", 
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — hiçbir devletin fiilî idaresi yoktu; kervan kuyusu",
   s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
@@ -929,7 +929,7 @@ window.YERLESIMLER_H2_AFRIKA = [
   kasitli_bosluk:true,bos:"devletsiz", neden:"Darb el-Erbaîn kuyusu — fiilî idare yok",
   s:[], d:[], v:[] },
 
-{ ad:"Vâdî Hovâr", tur:"bolge", lat:17.400, lon:24.800, g:0, k:0,
+{ ad:"Vâdî Hovâr", tur:"bolge", lat:17.400, lon:24.800, g:0, k:0, kaynak:"Kayıt düzeyi (KASA, dönem kaynağından aktarıldı, yeni okuma yok): POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur.", 
   kasitli_bosluk:true,bos:"devletsiz", neden:"kurumuş vadi — fiilî idare yok",
   s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
@@ -953,7 +953,7 @@ window.YERLESIMLER_H2_AFRIKA = [
   kasitli_bosluk:true,bos:"devletsiz", neden:"Bayûda-Libya çölü geçişi — fiilî idare yok",
   s:[], d:[], v:[] },
 
-{ ad:"Kordofan kuzeybatı çölü", tur:"bolge", lat:16.500, lon:26.500, g:0, k:0,
+{ ad:"Kordofan kuzeybatı çölü", tur:"bolge", lat:16.500, lon:26.500, g:0, k:0, kaynak:"Kayıt düzeyi (KASA, dönem kaynağından aktarıldı, yeni okuma yok): POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur.", 
   kasitli_bosluk:true,bos:"devletsiz", neden:"Dârfûr ile Kordofan arası kum kuşağı — fiilî idare yok",
   s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
@@ -1195,7 +1195,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 // kapatıldı. Üçü çöl dolgusu (kasten sahipsiz), ikisi yerleşim.
 // ===========================================================================
 
-{ ad:"Vâdî el-Milk", tur:"bolge", lat:17.500, lon:28.000, g:0, k:0,
+{ ad:"Vâdî el-Milk", tur:"bolge", lat:17.500, lon:28.000, g:0, k:0, kaynak:"Kayıt düzeyi (KASA, dönem kaynağından aktarıldı, yeni okuma yok): POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur.", 
   kasitli_bosluk:true,bos:"devletsiz", neden:"Dongola-Kordofan arası kurumuş vadi yolu — fiilî idare yok",
   s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 

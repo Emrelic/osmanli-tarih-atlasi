@@ -140,10 +140,12 @@ window.YERLESIMLER_E9353F = [
 //   Niani'ye özel bir fetih tarihi BULAMADIM, o yüzden Fransız dönemi
 //   YAZMADIM. Sahipsizlik bilinçlidir.
 { ad:"Niani", tur:"sehir", lat:11.383, lon:-8.667, g:1, k:1,
-  s:[{f:"1281-01-01", t:"1670-01-01", d:"mali-imparatorlugu", kaynak:"mali"}],
-  d:[], v:[],
-  bos:"veri-yok",
-  neden:"veri-yok — 1670 sonrasi sahipsiz: mali-imparatorlugu kunyesi 1670'te bitiyor, ardili (Bambara Segu / Kaarta / Toucouleur) icin devletler.js'te KUNYE YOK. Kaynak SUSMUYOR (TDV mali maddesi bu devletleri sayiyor) ama dizinimiz onlari tanimiyor. Ayrica Niani'ye ozel Fransiz fetih tarihi bulunamadi; TDV mali yalniz bolge geneli veriyor (Segu ve Sikasso 1898)." },
+  s:[{f:"1281-01-01", t:"1670-01-01", d:"mali-imparatorlugu", kaynak:"mali"},
+     {f:"1670-01-01", t:"1879-01-01", d:"bate", kesinlik:"belirsiz", kaynak:"ABİ MERKEZ: Kankan — TDV İslâm Ansiklopedisi «Gine» (islamansiklopedisi.org.tr/gine; Chrome'dan okundu 26.12.2026): Mandinkalar Kankan/Bate'yi kurdu; Samori Ture'nin başşehri Bissandugu «Kankan yakınlarında», topraklarının tamamı işgal edilince Samori esir alındı (1898). BEYANLI YAKLAŞIKLIK: Niani'ye özel sahiplik tanıklığı bulunamadı (TDV Niani'yi anmaz); zincir Kankan künyelerinden devralındı (Kankan ~139 km); 1670-1879 Bate varsayımı yaklaşıktır."},
+     {f:"1879-01-01", t:"1898-09-29", d:"vasulu", kesinlik:"belirsiz", kaynak:"ABİ MERKEZ: Kankan — TDV İslâm Ansiklopedisi «Gine» (islamansiklopedisi.org.tr/gine; Chrome'dan okundu 26.12.2026): Mandinkalar Kankan/Bate'yi kurdu; Samori Ture'nin başşehri Bissandugu «Kankan yakınlarında», topraklarının tamamı işgal edilince Samori esir alındı (1898). BEYANLI YAKLAŞIKLIK: Niani'ye özel sahiplik tanıklığı bulunamadı (TDV Niani'yi anmaz); zincir Kankan künyelerinden devralındı (Kankan ~139 km); 1670-1879 Bate varsayımı yaklaşıktır."},
+     {f:"1898-09-29", t:"1958-10-02", d:"fransa-cumhuriyet", kesinlik:"belirsiz", kaynak:"ABİ MERKEZ: Kankan — TDV İslâm Ansiklopedisi «Gine» (islamansiklopedisi.org.tr/gine; Chrome'dan okundu 26.12.2026): Mandinkalar Kankan/Bate'yi kurdu; Samori Ture'nin başşehri Bissandugu «Kankan yakınlarında», topraklarının tamamı işgal edilince Samori esir alındı (1898). BEYANLI YAKLAŞIKLIK: Niani'ye özel sahiplik tanıklığı bulunamadı (TDV Niani'yi anmaz); zincir Kankan künyelerinden devralındı (Kankan ~139 km); 1670-1879 Bate varsayımı yaklaşıktır."},
+     {f:"1958-10-02", t:"2000-12-31", d:"gine", kaynak:"Kankan zincirinden devralındı: TDV «Gine» — bağımsız Gine 2 Ekim 1958; Niani bugün Gine sınırları içindedir."}],
+  d:[], v:[] },
 
 // VALATA (Velâte / Oualata) — Mali'nin kuzey ticaret kapısı, çöl kenarı.
 // TDV `mali`: "Tevârikler'in 1430'da Tinbüktü, Velâte, Aravuan ve Gao'yu

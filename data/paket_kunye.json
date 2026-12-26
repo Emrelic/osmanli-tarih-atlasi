@@ -859,8 +859,8 @@
     },
     {
      "yol": "data/yerlesimler_h2_afrika.js",
-     "sha": "0bd8ed9c16b7aaa5",
-     "bayt": 335029
+     "sha": "c1bb0d6d31f9e401",
+     "bayt": 337449
     },
     {
      "yol": "data/yerlesimler_h2_rusya.js",
@@ -928,7 +928,7 @@
      "bayt": 458129
     }
    ],
-   "bayt": 518685
+   "bayt": 518921
   },
   {
    "paket": "data/paket_15.js",
@@ -1036,8 +1036,8 @@
     },
     {
      "yol": "data/bos_alanlar.js",
-     "sha": "71895f4bf63596cc",
-     "bayt": 127666
+     "sha": "4ffb18d7ecab0102",
+     "bayt": 127255
     },
     {
      "yol": "data/yerlesimler_amerika.js",
@@ -1045,7 +1045,7 @@
      "bayt": 273256
     }
    ],
-   "bayt": 252261
+   "bayt": 251850
   },
   {
    "paket": "data/paket_17.js",
@@ -1067,11 +1067,11 @@
     },
     {
      "yol": "data/yerlesimler_e9353f.js",
-     "sha": "afbf62429bbb2170",
-     "bayt": 90025
+     "sha": "d243b1ecb853e37a",
+     "bayt": 91537
     }
    ],
-   "bayt": 100685
+   "bayt": 102197
   },
   {
    "paket": "data/paket_18.js",
@@ -1191,11 +1191,11 @@
     },
     {
      "yol": "data/yerlesimler_ok110.js",
-     "sha": "ecd09e414eb5a873",
-     "bayt": 39291
+     "sha": "cde5552004a9c3da",
+     "bayt": 49147
     }
    ],
-   "bayt": 33094
+   "bayt": 34846
   },
   {
    "paket": "data/paket_22.js",
@@ -1293,11 +1293,11 @@
     },
     {
      "yol": "data/yerlesimler_afrika2.js",
-     "sha": "de8fdab5799a5c43",
-     "bayt": 597220
+     "sha": "4a5c1fb2230887e1",
+     "bayt": 598845
     }
    ],
-   "bayt": 232038
+   "bayt": 232702
   },
   {
    "paket": "data/paket_24.js",
@@ -1384,8 +1384,8 @@
     },
     {
      "yol": "data/yerlesimler_odak_yedek_1023.js",
-     "sha": "308ef81fe0e42545",
-     "bayt": 109804
+     "sha": "90b63b09819cc72a",
+     "bayt": 110233
     },
     {
      "yol": "data/yerlesimler_once1281_yt_avrupa.js",
@@ -1404,8 +1404,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_afrika.js",
-     "sha": "5c8d70dedc1c1d42",
-     "bayt": 15450
+     "sha": "390324c78fa61e45",
+     "bayt": 19582
     },
     {
      "yol": "data/yerlesimler_once1281_yt_yer3.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 781983
+   "bayt": 782631
   },
   {
    "paket": "data/paket_25.js",
