@@ -808,4 +808,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_397.js",
     # POSTIT-402 (26 Aralik 2026): 2000 Varmiya-Mazurya (Olsztyn, Szczytno, Ketrzyn, Elk vb.) Polonya kapsam noktalari (8)
     "yerlesimler_postit_402.js",
+    # POSTIT-420 (26 Aralik 2026): Nikaragua dogusu (Karayip yakasi) 2000 kapsam noktalari (8)
+    "yerlesimler_postit_420.js",
 ]
