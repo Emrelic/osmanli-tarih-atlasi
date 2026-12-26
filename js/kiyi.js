@@ -151,7 +151,8 @@ function katmanKur() {
   if (harita.getLayer("kiyi-su")) return true;
   if (!harita.getLayer("devlet-dolgu") || !harita.getLayer("koridor-yol-kasa")) return false;
   harita.addSource("kiyi-su", { type: "geojson", maxzoom: 9, buffer: 8, tolerance: 0.3, data: BOS });
-  harita.addSource("kiyi-hat", { type: "geojson", maxzoom: 9, buffer: 16, tolerance: 0.3, data: BOS });
+  harita.addSource("kiyi-hat", { type: "geojson", maxzoom: 9, buffer: 16, tolerance: 0.3, data: BOS,
+    attribution: ["©", "OpenStreetMap", "ODbL"].join(" ") });      // lisans şartı; özel ad, çevrilmez
   // Bütün dolguların ALTINDA: Esri kıyısı ile gerçek kıyı arasındaki şerit kara rengi olur.
   harita.addLayer({ id: "kiyi-bant", type: "line", source: "kiyi-hat", minzoom: ESIK_ZOOM,
     layout: { "line-join": "round" },
