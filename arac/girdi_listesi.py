@@ -805,4 +805,6 @@ GIRDI_DOSYALARI = [
     # POSTIT-396 (26 Aralik 2026): Kosova-Makedonya-Arnavutluk sinir seridi kapsam noktalari (4)
     "yerlesimler_postit_396.js",
     "yerlesimler_postit_397.js",
+    # POSTIT-402 (26 Aralik 2026): 2000 Varmiya-Mazurya (Olsztyn, Szczytno, Ketrzyn, Elk vb.) Polonya kapsam noktalari (8)
+    "yerlesimler_postit_402.js",
 ]
