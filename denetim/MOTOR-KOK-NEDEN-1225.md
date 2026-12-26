@@ -140,6 +140,38 @@ kapsama alınır (18 kayıt). Dolgunun hattı aşması aynı duvarla kesilir.
   `MOTOR_DOLGU_DAYAMA=1` ile yeniden üretilir (`anlik_kos` ya da koşu bayrağı), `hat_olc.py` ile ölçülür,
   sonra iniş zinciri. `denetle` bu dalda koşturulmadı.
 
+#### Ç1 TAM ÜRETİM — 26.12.2026 03:17 (Emre: "Yeniden üret", "Evet, yayına hazırla")
+
+Mac'te koşu 1224'ün anlık görüntüsünden (`~/atlas-kosu-1224.noindex/_dolgu_anlik`, yalnız okundu) ve
+önbelleğinin KOPYASINDAN, `MOTOR_DOLGU_DAYAMA=1` ile: `py arac/dolgu.py --anlik … --isci 1`.
+Çıktı `~/atlas-dayama-1225.noindex/dolgu.js` (199.189 KB).
+
+- **Koşu:** çıkış 0 · 4826 kesit (hepsi kesit önbelleğinden, `kesit_disk 4826`) · **21.883 sn (6,1 saat)**;
+  koşu 1224'ün kendi dolgu adımı 203 sn idi ⇒ dayama tam dolguya ~6 saat ekliyor (tek işçi).
+- **Kayıt:** 162.492 = koşu 1224 dolgusunun 157.135 kaydı (bosluk 132.879 · koridor 8.448 · enklav-bag 485 ·
+  paylasim 15.323, sayılar birebir aynı) + **hat-dayama 5.357**.
+- **Sayaçlar:** duvar aşan 0 · dolgu×dolgu çakışma 0 · yalıtılan hata 0 · dayama hata 0 · 3008 kesitte hat var ·
+  çekişme 1176 · gövdesiz yaka 20.500 · kapalı delik 6.733.
+- **Dayanma (`hat_olc.py`, A = koşu 1224 gövdesi):**
+
+  | gün | hat-yaka km | B | değiyor | boşluk | taşma | boşluk >50 km |
+  |---|---|---|---|---|---|---|
+  | 1999-12-10 | 383.396 | yayındaki (koşu 1216) | %80,0 | %18,5 | %1,1 | 31.501 km |
+  | 1999-12-10 | | koşu 1224, dayamasız | %80,0 | %18,7 | %0,7 | 32.234 km |
+  | 1999-12-10 | | **koşu 1224 + dayama** | **%89,7** | **%9,0** | %0,8 | 9.240 km |
+  | 1914-01-01 | 54.173 | yayındaki (koşu 1216) | %69,2 | %21,7 | %6,6 | 3.394 km |
+  | 1914-01-01 | | koşu 1224, dayamasız | %71,4 | %22,7 | %3,4 | 4.113 km |
+  | 1914-01-01 | | **koşu 1224 + dayama** | **%79,5** | **%14,6** | %3,5 | 2.630 km |
+
+- **Binme (`binme.py`; hat-dayama parçaları × A gövdesi / öteki dolgu / kendi arası, km²):**
+  1914-01-01: 0,0 / 0,1 / 0,0 · 1960-07-01: 0,3 / 0,2 / 0,2 · 1999-12-10: 0,6 / 0,4 / 0,5
+  (hepsi kıymık; başka devletle binme ≤ 0,1 km²).
+- 🔴 **BULGU — yayındaki dolgu bayat:** `main`deki `data/dolgu_ust.js` `DOLGU_IZI.kesit = 4771`dir ve son kez
+  koşu 1216 inişinde (`2597aacf0`) yazılmıştır; gövde ise koşu 1224'tendir (`31ee3735b`). Koşu 1220/1222/1224
+  inişleri dolguyu yaymamış. 1914'teki %6,6 taşmanın yarısı bu uyumsuzluktan. Yeni dolgu inince ikisi de kapanır.
+- **Kalan boşluk** (1999: %9,0): önceki sınavdaki ayrıma göre yaklaşık yarısı başka devletin gövdesi (A'nın
+  kestiği yer; dolguyla kapanmaz, tam inşa/veri işi), kalanı 250 km şeridin ötesi ve gövdesiz yakalar.
+
 ### Ç2'nin temeli — hazır yama `MOTOR_DEVIR_ETIKET` (postit-376 oturumu, 25.12.2026)
 Aynı kusurun birinci yarısı (`maximum_filter`, `:6440`) postit-376 oturumunda bağımsız bulundu ve yaması hazır:
 dal `origin/postit-376` (253887045), `denetim/MOTOR-DEVIR-ETIKET-1225.diff`, bayrak `MOTOR_DEVIR_ETIKET=1`.
