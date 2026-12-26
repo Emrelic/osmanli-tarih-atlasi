@@ -30,6 +30,9 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
+- [ ] DEVIR-2612 (26.12.2026, MACAIR 26): tam devirde uzaktan açma KASA/HAVVA/UMIT/EMRELIC'te 'Permission denied (publickey)' (Mac'te SSH anahtarı yüklü değil). Emre: ssh-add --apple-use-keychain ~/.ssh/id_ed25519. LAB atlas dışı. UMIT 25 çevrimdışı.
+- [ ] DEVIR-2612-2 (26.12.2026): Mac'te ek-okuma-teyit-1225 (7 commit) ve ek-okuma-teyit-2-1226 (11 commit) origin'e itilmedi: Emre itme onayı bekliyor.
+
 | No | Tarih | Soran | Başlık | Ayrıntı | Durum |
 |---|---|---|---|---|---|
 | A-ARDIL-1217 | 17.12 | MAC devlet-ardil-gecis oturumu | **Ardıl kronoloji sorusu: bağlanmayan çiftler + yayın** | Dal `devlet-ardil-gecis` (`worktree-ek-kart-odak` üstüne kurulu), main'de değil; itme için Emre onayı bekliyor. 110 bağ `data/devlet_ardil.js`te. Kaynağı eksik/dolaylı olduğu için bağlanmayan: Sonraki Zhou→Song, Avusturya markgraflığı→dükalığı, Hırvat dükalığı→krallığı, İfat→Adal, Cape Hollanda→İngiliz, İrlanda Dáil→Serbest Devlet, Macar Sovyet→naiplik, Rupenliler→Kilikya, Buhara→Buhara Halk, Hawaii şeflikleri→krallığı, Arnavutluk halk cum.→cumhuriyet. Japonya 1947 ve Çin 1949 sonrası çiftler taranmadı. A23/A14 zincir soruları açık. | AÇIK |
