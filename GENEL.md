@@ -16,7 +16,8 @@
 - HAVVA: 25 sahipsiz not, 6 grup, aynı anda en çok 2 yürütücü.
 - EMRELIC: sınır günlerinin akademik kaynakları (Chrome seçimi Emre'de).
 - KASA: kapı (demet19, defter-mac-2612, sonra HAVVA/EMRELIC dalları).
-- UMIT, LAB: emekli.
+- UMIT, LAB: emekli (UMIT teyit etti; listeden elle arşivlenecek).
+- HAVVA'da oturum açma aracı yok: 2 yürütücüyü Emre elle açacak; #419 kucuk2000 grubunda (26 not).
 
 ## Mac oturumları
 - Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
@@ -25,7 +26,7 @@
 - Takipçi: girdi_listesi.py'de #393 ve #399 satırı eksik diyor (#399 main'de 4deaf3321 ile eklenmiş görünüyor; #393 ölçülmedi).
 
 ## Emre'den beklenen
-ssh-add; tam koşu (~13 sa); yayın dalı (depo 1,37 GB); sahipsiz #401-#408 ve #428-#432; #295/#387 kararları; 124 eski dal; KASA GitHub token.
+HAVVA'da 2 yürütücü oturumu elle açmak (dolgu, asya2000); tam koşu (~13 sa); yayın dalı (depo 1,37 GB); iki silme sorusu (DEVIR-2612-3, -4); #295/#387 kararları; 124 eski dal; KASA GitHub token.
 
 ## Kayıt
 Borç: dal defter-mac-2612 (origin'de, KASA kapısında). Önceki not: koordinasyon geçmişinde 26.12 01:19.
