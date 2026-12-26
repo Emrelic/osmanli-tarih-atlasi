@@ -28,6 +28,11 @@
 - Dağıtım Mac'te tek oturumda: "postit-sahiplendirme" local_288ad89a. HAVVA ve eski takipçi dağıtmıyor. "2 yürütücüyü HAVVA'da elle aç" maddesi düştü.
 - Antigravity, Emre adına notları okuyup yorumluyor ve yönlendiriyor (push/silme/koşu onayı sayılmaz).
 
+## Karar turu (Emre, 26.12 gece)
+1) KASA'nın 4 veri düzeltmesi: dördü de. 2) isg: yalnız günü okunmuş kaynakla doğrulananlar (Kuveyt, Gazze, Golan, Kıbrıs). 3) 26 padişah kartı: 22.12 kuralı (tek ciddi kaynak). 4) Yayın dalı: hazırlık raporu okunup doğrulandıktan sonra bir kez daha sorulacak. 5) umit-bati-afrika ve lab-teyit2 klasörleri: sil (dallar kalır).
+6) #295: açık; Emre "sınır için yerleşim gerekmez, hukuki hatta iki renk yaslansın" dedi. Kalan: #7 eski 124 dal, #8 Macarca yayın.
+- Pilot: KASA 11, HAVVA 25, LAB 13, EMRELIC 19 bulgu (dallar yerelde); UMIT bekleniyor.
+
 ## Mac oturumları
 - Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
 - Arşivlenemedi: 1886-2000 hat yaslama (canlı iş / Remote Control istemcisi).
