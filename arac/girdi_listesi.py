@@ -779,6 +779,7 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_312.js",
     # POSTIT-309-331 (20 Aralik 2026): Aras, Turkiye-Suriye-Irak (1960), Irak-Iran (1914), Afganistan (1914) sinir bisektorleri
     "yerlesimler_postit_309_331.js",
+    "yerlesimler_postit_393.js",
     "yerlesimler_postit_370.js",
     "yerlesimler_postit_373.js",
     "yerlesimler_postit_398.js",
