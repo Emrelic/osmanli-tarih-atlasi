@@ -1,12 +1,11 @@
-# KASA raporu — 25.12 — KASA 25 ARALIK
-## Yapılan (main)
-412bc2fd: veritabani-reform-karari-1225, borc-kararlar, kural-britannica (CLAUDE.md, Emre KASA ekranında onayladı). Önce 75288aa6: iki EMRELIC sınır not dalı. denetle 0.
+# KASA raporu — 26.12 — KASA 25 ARALIK
+## Yapılan (main dcf91269; denetle 0, denetle_yayin 0)
+Bugünün hazır dalları, iki dolgu paketi (çağlara bölme, Ç1 hat-dayama), post-it 291/294/371/373/385-400 dalları, 75 eski rapor dalı.
 ## Yapılmakta / yarım
 Yok; kapı boş.
 ## Yapılacak
-Onay gelince: havva-tang-teyit-1225 (0305f059a), postit-331 (9d49e413d), postit-376 (253887045).
-Borç: C-KASA-1225 (117 arayüz metni x29 çeviri) · F-1225-TRAVEMUNDE; yeni Britannica kuralıyla Travemünde kaydı yalnız EB1911'e dayanıyor (teyit gerek; etkilenen kayıt sayısı ölçülmedi) · KASA GitHub token 401.
+124 eski dal (veri/kod/defter): Emre kararı bekliyor. postit-291-295-2212 çatışıyor, yerine postit-291-yeni girdi. postit-387 (eski) yerine postit-387-temiz girdi.
 ## Emre'den beklenen
-Üç dalın itme onayı.
+124 eski dal kararı. KASA GitHub token 401 (not.py okuyamıyor).
 ## Ölçülemeyen
-Britannica'ya dayanan kayıt sayısı; terminal oturumları [1394e1]/[aa9702] "waiting".
+Dolgu ve yeni noktalar tarayıcıda görülmedi. Canlı site son push için henüz güncellenmemişti. Haritaya yeni noktalar MAC koşusundan sonra yansır.
