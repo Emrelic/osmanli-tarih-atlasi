@@ -7,6 +7,11 @@
 - HAVVA 25: iş bitti, emekli; havva-tang-teyit-1225 @0305f059a origin'de.
 - EMRELIC 25: emrelic-sinir-okunmadi-1225 42db644d9 origin'de; yarım: Kıbrıs, D.Timor, Karabağ, Grenada, Aruba, Gazze-Eriha, Sina/Taba, B.Sahra, Lübnan (akademik kaynak gerek). isg: onayı Emre'de.
 
+## 19:22 güncellemesi
+- SSH anahtarı yüklendi; KASA/HAVVA/UMIT/EMRELIC 26 ARALIK oturumları açık (ListAgents). "Uzaktan açma BAŞARISIZ" satırı eskidi.
+- KASA 26: ek okuma dalları KASA 25'in demet19'unda; defter-mac-2612 45563a9af sonraki kapıya. HAVVA 26: yarım yok, post-it dağıtıcısı. UMIT 26: yarım yok, 3 temiz worktree kaldırıldı; locked umit-bati-afrika-1221 silinsin mi (Emre). EMRELIC 26: rapor bekleniyor.
+- Sahipsiz not 25: #371, #401-419, #428-432. Yürütücü açılmadı; Emre planı bekleniyor.
+
 ## Mac oturumları
 - Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
 - Arşivlenemedi: 1886-2000 hat yaslama (canlı iş / Remote Control istemcisi).
