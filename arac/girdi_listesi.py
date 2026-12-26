@@ -795,4 +795,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_343.js",
     # POSTIT-344 (25 Aralik 2026): 1914 Amazon ic kesimi Beyan kapsam noktalari (23)
     "yerlesimler_postit_344.js",
+    # POSTIT-402 (26 Aralik 2026): 2000 Varmiya-Mazurya (Olsztyn, Szczytno, Ketrzyn, Elk vb.) Polonya kapsam noktalari (8)
+    "yerlesimler_postit_402.js",
 ]
