@@ -36,3 +36,5 @@
 - Yeni koordinatöre geçiş istendi (detach_session, cevap bekleniyor): dağıtıcı (eski 26'dan); koşu, hat yaslama, yayın dalı (eski 25'ten). Cevap gelince eski 26 arşivlenir.
 - Takipçi ve altındaki açık notlu post-it oturumları (#295 #377-380 #382 #383 #387 #389-392): aynı worktree'yi paylaştıkları için taşınamaz; arşivlenirse hepsi arşivlenir. Bu yüzden takipçi ve eski 25 arşivlenmez.
 - postit-404 dalı (worktree postit-404): 2 commit itilmemiş, Asya yürütücüsünde.
+- 22:20: dört oturum üst düzeye alındı (dağıtıcı, koşu, hat yaslama, yayın dalı; listede doğrulandı). Eski 26 arşivlenemedi (araç: canlı iş/Remote Control) → Emre kenar çubuğundan.
+- postit-413 itme onayı Emre'de.
