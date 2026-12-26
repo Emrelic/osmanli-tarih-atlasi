@@ -356,3 +356,6 @@ ClaudEmre-kutu/
 
 # Kişisel ayar (depo herkese açık) — arac/_wa_uyar.py numarası
 arac/.wa_numara
+
+# Denetim SQLite'i (arac/denetim_sqlite.py) - metinden kurulur, git'e girmez
+denetim.sqlite
