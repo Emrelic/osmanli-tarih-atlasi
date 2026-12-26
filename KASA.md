@@ -1,11 +1,11 @@
-# KASA raporu — 26.12 gece — KASA 26 ARALIK
+# KASA raporu — 27.12 gece — KASA 26 ARALIK
 ## Yapılan
-main 693126fc (borç defteri, denetle 0). Site denetimi pilotu: 20 madde, 11 bulgu, origin/denetim-KASA-2612 d44da26674 (main'de değil).
+main 2b2e5fc2 (denetle 0, yayın denetimi 0; Emre bu ekranda onayladı): 4 veri düzeltmesi (A-ESKIDAL-2612 kapandı; defterdeki satır henüz işaretlenmedi), postit-412, postit-413, Karabağ gün verisi, padişah kartları, postit-383/387, reform ve hat-yaslama defter notları, 4 site denetim TSV, 29 dilde 4 yeni/bayat metin.
 ## Yapılmakta
-Kapı (demet20, 295f486e74): reform-sqlite c7fef1dbb, defter-mac dc457f3ba, emrelic-sinir 117e34348, post-it 401-403. denetle + yayın denetimi sürüyor. Motor tuzu dosyası yok.
+Yok.
 ## Yapılacak
-4 veri düzeltmesi (Emre bu ekranda onayladı; itmeden önce yine sorulacak). Kapıda bekleyen: postit-383 (yalnız borç, itme onayı istenmedi); #404/#407 dalı origin'de bulunamadı.
+postit-404 (origin 0ef95ee5e) kapıda reddedildi, main'e girmedi: Moynak kara maskesinin 29.12 km dışında (öneri 43.5089,58.9843); d2000-kg-tj-2 iki günde ölçülemiyor. Yazan oturum düzeltecek. BORC satırı: postit-404 açık.
 ## Emre'den beklenen
-postit-383 itme onayı; 4 düzeltmenin itme onayı; KASA GitHub token (401, KASA 25'ten).
+KASA GitHub token (401, KASA 25'ten).
 ## Ölçülemeyen
-Haftalık kullanım, bağlam %; kapı sonucu henüz yok; canlı site görsel denetimi.
+Haftalık kullanım, bağlam %; canlı site görsel denetimi yapılmadı. İmroz 04.10.1923 günü kaynakla doğrulanamadı.
