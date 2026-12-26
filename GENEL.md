@@ -12,6 +12,12 @@
 - KASA 26: ek okuma dalları KASA 25'in demet19'unda; defter-mac-2612 45563a9af sonraki kapıya. HAVVA 26: yarım yok, post-it dağıtıcısı. UMIT 26: yarım yok, 3 temiz worktree kaldırıldı; locked umit-bati-afrika-1221 silinsin mi (Emre). EMRELIC 26: rapor bekleniyor.
 - Sahipsiz not 25: #371, #401-419, #428-432. Yürütücü açılmadı; Emre planı bekleniyor.
 
+## Onaylı plan (Emre, 26.12 akşam: "Post-it ve kaynak")
+- HAVVA: 25 sahipsiz not, 6 grup, aynı anda en çok 2 yürütücü.
+- EMRELIC: sınır günlerinin akademik kaynakları (Chrome seçimi Emre'de).
+- KASA: kapı (demet19, defter-mac-2612, sonra HAVVA/EMRELIC dalları).
+- UMIT, LAB: emekli.
+
 ## Mac oturumları
 - Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
 - Arşivlenemedi: 1886-2000 hat yaslama (canlı iş / Remote Control istemcisi).
