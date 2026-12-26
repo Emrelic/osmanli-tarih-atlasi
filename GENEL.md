@@ -1,46 +1,20 @@
-# GENEL koordinatör — MACAIR 26 ARALIK [d92b4c] — 26.12.2026 ~19:10 (tam devir)
+# GENEL koordinatör devri (bağlam %90) — MACAIR 26 ARALIK [d92b4c] — 26.12.2026 ~21:45
 
-## Durum (ölçüldü)
-- origin/main dcf912693; KASA kapısı boş. Canlı sitenin güncellendiği tarayıcıda doğrulanmadı (KASA). Haftalık kullanım %12 (Cumartesi tavanı %64). Mac'te koşu/dolgu süreci yok.
-- Uzaktan açma BAŞARISIZ (KASA/HAVVA/UMIT/EMRELIC: publickey reddi). Yeni makine oturumu açılmadı (19:12 ikinci deneme de: ssh-agent boş). UMIT 25 çevrimdışı; LAB atlas dışı.
-- KASA 25: yarım yok; 124 eski dal Emre kararında; GitHub token 401.
-- HAVVA 25: iş bitti, emekli; havva-tang-teyit-1225 @0305f059a origin'de.
-- EMRELIC 25: emrelic-sinir-okunmadi-1225 42db644d9 origin'de; yarım: Kıbrıs, D.Timor, Karabağ, Grenada, Aruba, Gazze-Eriha, Sina/Taba, B.Sahra, Lübnan (akademik kaynak gerek). isg: onayı Emre'de.
+## Süren
+- TAM KOŞU Mac'te 21:06'dan beri (tam-kosu-1226, local_990e5620, ağaç ~/atlas-kosu-1226.noindex); bitiş ≈ 27.12 öğleden sonra, sonra iniş. Mac fişe takılmalı (21:12'de pilde %61). main'e motor tuzu dosyası girmesin (KASA'ya iletildi).
+- Post-it dağıtıcı local_288ad89a (boşluk/Avustralya için Emre'nin o ekrana yazması gerek); Asya yürütücüsü local_4143cc98. 25 sahipsiz not (21:12). #406, #408 Emre cevabı bekliyor. Antigravity Emre adına yorumluyor.
+- Yayın dalı hazırlığı local_356fac10 (rapor okunmadı). Eski koordinatör local_b5404c47 (needs_input).
+- Makineler: KASA/HAVVA/UMIT/EMRELIC/LAB 26 ARALIK oturumları bağlı; yeni koordinatör bunlara adını bildirmeli.
 
-## 19:22 güncellemesi
-- SSH anahtarı yüklendi; KASA/HAVVA/UMIT/EMRELIC 26 ARALIK oturumları açık (ListAgents). "Uzaktan açma BAŞARISIZ" satırı eskidi.
-- KASA 26: ek okuma dalları KASA 25'in demet19'unda; defter-mac-2612 45563a9af sonraki kapıya. HAVVA 26: yarım yok, post-it dağıtıcısı. UMIT 26: yarım yok, 3 temiz worktree kaldırıldı; locked umit-bati-afrika-1221 silinsin mi (Emre). EMRELIC 26: rapor bekleniyor.
-- Sahipsiz not 25: #371, #401-419, #428-432. Yürütücü açılmadı; Emre planı bekleniyor.
+## Site denetimi pilotu (5/5 bitti; dallar yerel, itme onayı her makinede Emre'de)
+KASA 11 (d44da26674) · HAVVA 25 (a0f5e6266) · LAB 13 (8698cd283) · EMRELIC 19 (c4e0534f0) · UMIT 16 (36a651592) = 84 bulgu satırı. Görüntü ~76. Haftalık kullanım %13→%14 (bu aradaki bütün işler dahil). Kapsam eksik: oynatma, tek tek harita/sınır bakışı, kaynak ekleme çoğunlukla yapılmadı. Tam denetim için Emre kararı verilmedi.
 
-## Onaylı plan (Emre, 26.12 akşam: "Post-it ve kaynak")
-- HAVVA: 25 sahipsiz not, 6 grup, aynı anda en çok 2 yürütücü.
-- EMRELIC: sınır günlerinin akademik kaynakları (Chrome seçimi Emre'de).
-- KASA: kapı (demet19, defter-mac-2612, sonra HAVVA/EMRELIC dalları).
-- UMIT, LAB: emekli (UMIT teyit etti; listeden elle arşivlenecek).
-- HAVVA'da oturum açma aracı yok: 2 yürütücüyü Emre elle açacak; #419 kucuk2000 grubunda (26 not).
+## KASA kapısında bekleyen dallar (itme onayı KASA ekranında)
+emrelic-sinir-kaynak-1226 117e34348 · defter-mac-2612 dc457f3ba · claude/reform-sqlite-olayid c7fef1dbb · post-it 401-404, 407.
 
-## Site denetimi pilotu (Emre onayı 26.12)
-- 20'şer madde: KASA Osmanlı, HAVVA İngiltere, EMRELIC Rusya, UMIT Avusturya, LAB Bizans. UMIT/LAB emekli emri geri alındı.
-- Bulgu: denetim/SITE-DENETIM-2612/<AD>.tsv, dal denetim-<AD>-2612. Başlangıç haftalık kullanım %13 (tüm modeller); bitişte fark ölçülecek.
-- Bekleyen: KASA'nın 4 veri düzeltmesi için Emre teyidi.
+## Emre kararları (26.12 gece)
+1) KASA 4 veri düzeltmesi: dördü de. 2) isg: yalnız günü okunmuş kaynakla. 3) 26 padişah kartı: 22.12 kuralı (UYGULANMADI, iş açılmalı). 4) Yayın dalı: rapor doğrulanınca Emre'ye bir kez daha sor. 5) umit-bati-afrika silindi; lab-teyit2 LAB'a iletildi.
 
-## Post-it (Emre, 26.12 ~20:50)
-- Dağıtım Mac'te tek oturumda: "postit-sahiplendirme" local_288ad89a. HAVVA ve eski takipçi dağıtmıyor. "2 yürütücüyü HAVVA'da elle aç" maddesi düştü.
-- Antigravity, Emre adına notları okuyup yorumluyor ve yönlendiriyor (push/silme/koşu onayı sayılmaz).
-
-## Karar turu (Emre, 26.12 gece)
-1) KASA'nın 4 veri düzeltmesi: dördü de. 2) isg: yalnız günü okunmuş kaynakla doğrulananlar (Kuveyt, Gazze, Golan, Kıbrıs). 3) 26 padişah kartı: 22.12 kuralı (tek ciddi kaynak). 4) Yayın dalı: hazırlık raporu okunup doğrulandıktan sonra bir kez daha sorulacak. 5) umit-bati-afrika ve lab-teyit2 klasörleri: sil (dallar kalır).
-6) #295: açık; Emre "sınır için yerleşim gerekmez, hukuki hatta iki renk yaslansın" dedi. Kalan: #7 eski 124 dal, #8 Macarca yayın.
-- Pilot: KASA 11, HAVVA 25, LAB 13, EMRELIC 19 bulgu (dallar yerelde); UMIT bekleniyor.
-
-## Mac oturumları
-- Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
-- Arşivlenemedi: 1886-2000 hat yaslama (canlı iş / Remote Control istemcisi).
-- Açık bırakıldı: post-it takipçisi ve notu açık post-it oturumları (#295 #371 #377-380 #382 #383 #387 #389-392); ek okuma teyidi 1 ve 2 (dalları origin'de, KASA kapısında); eski koordinatör MACAIR 25 (altında süren iş var).
-- Takipçi: girdi_listesi.py'de #393 ve #399 satırı eksik diyor (#399 main'de 4deaf3321 ile eklenmiş görünüyor; #393 ölçülmedi).
-
-## Emre'den beklenen
-HAVVA'da 2 yürütücü oturumu elle açmak (dolgu, asya2000); tam koşu (~13 sa); yayın dalı (depo 1,37 GB); iki silme sorusu (DEVIR-2612-3, -4); #295/#387 kararları; 124 eski dal; KASA GitHub token.
-
-## Kayıt
-Borç: dal defter-mac-2612 (origin'de, KASA kapısında). Önceki not: koordinasyon geçmişinde 26.12 01:19.
+## Açık sorular
+- #295: Emre "sınır için yerleşim gerekmez, hukuki hatta iki renk yaslansın; milimetrik hat yok mu" dedi. Ölçüm: hatlar data/d_sinirlar_afrika_modern.js'te (mli-ner, dza-mli, dza-ner, dza-lby, lby-ner) sınıf C. Sorulan: antlaşmalardan doğrulayıp kesin sınıra yükselt (öneri) / hepsini kesin say / koşuyu bekle.
+- Karar turu kalanı: 124 eski dal, Macarca yayın; sonra efsane eşiği, çeviri göz denetimi, #369, dalga 3 künye, #387, KASA GitHub token.
