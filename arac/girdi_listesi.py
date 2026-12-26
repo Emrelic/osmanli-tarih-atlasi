@@ -804,4 +804,9 @@ GIRDI_DOSYALARI = [
     # POSTIT-396 (26 Aralik 2026): Kosova-Makedonya-Arnavutluk sinir seridi kapsam noktalari (4)
     "yerlesimler_postit_396.js",
     "yerlesimler_postit_397.js",
+    # BOSLUK-2000 (26 Aralik 2026): post-it #412 Sibirya, #417 guney Afrika, #418 Yukon, #427 Etiyopya-Kenya (24)
+    "yerlesimler_postit_412.js",
+    "yerlesimler_postit_417.js",
+    "yerlesimler_postit_418.js",
+    "yerlesimler_postit_427.js",
 ]
