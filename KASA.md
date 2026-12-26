@@ -4,6 +4,7 @@ Devir okundu, ölçüldü. origin/main dcf912693. İçerik/kapı işi yapılmad�
 ## Yapılmakta / yarım (neden, nerede, sahip, bitiş koşulu)
 Push kapısı: demet19 (defter-mac-2612 + ek-okuma-teyit-2; dal kapi-demet19-kasa25 @32859f95f1, itilmemiş). Sahip KASA 25 ARALIK; bitiş: main'e push + geri okuma. Devralan kapıya dokunmuyor; KASA 25'e devir mesajı gitti, cevap bekleniyor.
 ## Yapılacak
+defter-mac-2612 @45563a9af (yalnız borç defteri, çatışmasız) sonraki kapıya, Emre onayıyla. ek-okuma-teyit 5d0c6649f ve teyit-2 b09f1e252 demet19'da; Tang ve sinir-okunmadi main'de. Kapı worktree'sinde itilmemiş 4 commit (KASA 25'in süren işi); commit'siz 0, stash 0.
 KASA 25 bitince: main'i doğrula, sonra emeklilik. Eski KASA devir oturumları ([1394e1] [ffbbac] [aa9702]) kapatılacak.
 ## Emre'den beklenen
 124 eski dal kararı; KASA GitHub token (401, KASA 25 raporundan). Bu oturumda ad/Remote Control/arşiv aracı yok: elle.
