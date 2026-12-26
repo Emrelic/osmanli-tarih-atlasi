@@ -804,4 +804,6 @@ GIRDI_DOSYALARI = [
     # POSTIT-396 (26 Aralik 2026): Kosova-Makedonya-Arnavutluk sinir seridi kapsam noktalari (4)
     "yerlesimler_postit_396.js",
     "yerlesimler_postit_397.js",
+    # POSTIT-404-411 (26 Aralik 2026, grup asya-2000): 2000 Orta/Dogu Asya kapsama boslugu noktalari (45)
+    "yerlesimler_postit_404.js",
 ]
