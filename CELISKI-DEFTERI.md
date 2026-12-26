@@ -1667,3 +1667,7 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Moritanya–Polisario antlaşması: atlas 1979-08-05 · EMRELIC'in okuduğu belge 1979-08-10. Kaynak adları: denetim/SINIR-KAYNAK-EMRELIC-1226/sonuc.tsv.
 - Güney Lübnan'dan çekilme: atlas 2000-05-25 · EMRELIC'in okuduğu belgeler 2000-05-24. İlgili borç: Mac kaynak turu (S/2000/590, S/2000/718).
 
+**KARAR (26.12.2026, EMRELIC, dal emrelic-gun-karabag-1226):** iki gün de veriye işlendi.
+- Moritanya–Polisario 1979-08-10. GUN 26.12.2026 EMRELIC: 5 -> 10 Agustos 1979. BM A/34/427-S/13503 Ek I anlasma metni 'signed at Algiers on 10 August 1979'; A. Kalicka-Mikolajczyk, Opole Studies in Administration and Law 18/4 (2020). 5 Agustos'u UCDP catisma sayfasi verir (UCDP anlasma kaydi 10 Agustos).
+- Güney Lübnan 2000-05-24. GUN 26.12.2026 EMRELIC: 25 -> 24 Mayis 2000. BM A/54/890-S/2000/512 (Israil mektubu, s.1); S/2000/718; A. R. Norton, 'Hizrallah and the Israeli Withdrawal from Southern Lebanon', Warfare in the Middle East since 1945, Routledge 2008 (yalniz ozet okundu). 25 Mayis: Barak'in Knesset konusmasi.
+- Ayrı borç: Fas'ın Tiris el-Garbiyye'yi fiilen devralışı 11-14 Ağustos 1979 (m-018772 metni); atlas kırılması anlaşma gününde kaldı.
