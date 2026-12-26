@@ -441,6 +441,33 @@ renginden bu yolla mahrumdu. Düzeltildi.
 
 ---
 
+## `olay_id` — toprak değişimini maddesine bağlayan kimlik *(Emre, 25 Aralık 2026 · veritabanı reformu, karar 5)*
+
+`s:` · `d:` · `v:` · `isg:` dönem nesnesine yazılır. Değeri, o değişimi anlatan kronoloji maddesinin
+değişmez `kimlik`idir (`m-000123`; maddeye kimliği `arac/kronoloji_kimlik.js` verir).
+
+```js
+// SKALER — dönemin `f:` kırılmasını bağlar (olağan hâl)
+s:[{f:"1878-07-13", t:"1908-10-05", d:"x", olay_id:"m-000123"}]
+// NESNE — uçlar ayrı; `t` yalnız ardından dönem gelmiyorsa gerekir
+isg:[{f:"1918-11-13", t:"1918-12-01", d:"x", olay_id:{f:"m-000123", t:"m-000456"}}]
+```
+
+| Kural | |
+|---|---|
+| Kimde zorunlu | **Yalnız yeni kırılmada:** taban commit'te (`693126fc9`, 26 Aralık 2026) o yerleşimde o gün hiç dönem ucu yoksa. Yeni yerleşimin bütün kırılmaları yenidir. UFUK damgaları kırılma sayılmaz |
+| Eskiler | ±30 gün kuralıyla kalır; **geriye dönük eşleme yapılmaz** |
+| Aynı gün iki uç | Biten dönemin `t`si ile başlayan dönemin `f`si tek kırılmadır; `olay_id`yi birinin taşıması yeter |
+| Sınanan | biçim · kimlik var mı · Değişmez 2 evreninde mi (`olaylar*`/`kronoloji_sinir*`) · madde günü kırılmaya ±30 gün mü. Yazılmış her `olay_id` sınanır, eski kayıtta da |
+| Düzey | **Uyarı.** `py arac/olay_id_denetle.py` (`--sinav` öz sınav). Kapıya ve `denetle.py`ye bağlı değil |
+| Değişmez 2 | **Aynen sürer.** `olay_id` ±30 gün koşulunun yerine geçmez, onu gevşetmez |
+
+⚠️ `girdi.py` `olay_id`yi henüz tanımıyor: alan yazılınca yükleyici «`s.olay_id` BILINEN_ALANLAR'da yok»
+uyarısı basar (zararsız; çıkış kodunu değiştirmez). `girdi.py` motor tuzunda olduğu için kayıt, koşu
+sürmezken ayrıca yapılır.
+
+---
+
 ## `data/devletler.js` — devletler dizini
 
 ```js

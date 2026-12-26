@@ -85,7 +85,7 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r21339";</script>
+<script>window.SURUM="r21358";</script>
 <script>/* NEHIR-GECIT-1223 (PROTOTİP, varsayılan KAPALI): yalnız ?nehirgecit=1 ile geçiş noktası katmanı yüklenir; kapalıyken ek istek yok. */
 if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.search)) addEventListener("load", function () {
   ["data/nehir_gecit_pilot.js", "js/nehir_gecit.js"].reduce(function (p, d) { return p.then(function () { return new Promise(function (ok) {
@@ -122,6 +122,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
   } catch (e) { /* betik-denetçisi ya da eski tarayıcı */ }
 })();
 </script>
+
 
 
 
@@ -284,11 +285,13 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/yerlesimler_postit_312.js?v=r57473701">
 <link rel="preload" as="script" href="data/yerlesimler_postit_309_331.js?v=r136628445">
 <link rel="preload" as="script" href="data/yerlesimler_postit_393.js?v=r54172317">
+<link rel="preload" as="script" href="data/yerlesimler_postit_401.js?v=r114926279">
 <link rel="preload" as="script" href="data/yerlesimler_postit_370.js?v=r210592711">
 <link rel="preload" as="script" href="data/yerlesimler_postit_373.js?v=r119698323">
 <link rel="preload" as="script" href="data/yerlesimler_postit_398.js?v=r66424142">
 <link rel="preload" as="script" href="data/yerlesimler_postit_399.js?v=r207555530">
 <link rel="preload" as="script" href="data/yerlesimler_postit_400.js?v=r259993023">
+<link rel="preload" as="script" href="data/yerlesimler_postit_403.js?v=r42366846">
 <link rel="preload" as="script" href="data/yerlesimler_postit_314.js?v=r64389915">
 <link rel="preload" as="script" href="data/yerlesimler_postit_316_321.js?v=r103853203">
 <link rel="preload" as="script" href="data/yerlesimler_postit_357_360.js?v=r231888176">
@@ -299,6 +302,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/yerlesimler_postit_344.js?v=r239250299">
 <link rel="preload" as="script" href="data/yerlesimler_postit_396.js?v=r160504500">
 <link rel="preload" as="script" href="data/yerlesimler_postit_397.js?v=r44049184">
+<link rel="preload" as="script" href="data/yerlesimler_postit_402.js?v=r148006133">
 <link rel="preload" as="script" href="data/yerlesimler_postit_412.js?v=r252468833">
 <link rel="preload" as="script" href="data/yerlesimler_postit_417.js?v=r89882675">
 <link rel="preload" as="script" href="data/yerlesimler_postit_418.js?v=r44734646">
@@ -2734,11 +2738,13 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/yerlesimler_postit_312.js?v=r57473701"></script>
 <script src="data/yerlesimler_postit_309_331.js?v=r136628445"></script>
 <script src="data/yerlesimler_postit_393.js?v=r54172317"></script>
+<script src="data/yerlesimler_postit_401.js?v=r114926279"></script>
 <script src="data/yerlesimler_postit_370.js?v=r210592711"></script>
 <script src="data/yerlesimler_postit_373.js?v=r119698323"></script>
 <script src="data/yerlesimler_postit_398.js?v=r66424142"></script>
 <script src="data/yerlesimler_postit_399.js?v=r207555530"></script>
 <script src="data/yerlesimler_postit_400.js?v=r259993023"></script>
+<script src="data/yerlesimler_postit_403.js?v=r42366846"></script>
 <script src="data/yerlesimler_postit_314.js?v=r64389915"></script>
 <script src="data/yerlesimler_postit_316_321.js?v=r103853203"></script>
 <script src="data/yerlesimler_postit_357_360.js?v=r231888176"></script>
@@ -2749,6 +2755,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/yerlesimler_postit_344.js?v=r239250299"></script>
 <script src="data/yerlesimler_postit_396.js?v=r160504500"></script>
 <script src="data/yerlesimler_postit_397.js?v=r44049184"></script>
+<script src="data/yerlesimler_postit_402.js?v=r148006133"></script>
 <script src="data/yerlesimler_postit_412.js?v=r252468833"></script>
 <script src="data/yerlesimler_postit_417.js?v=r89882675"></script>
 <script src="data/yerlesimler_postit_418.js?v=r44734646"></script>

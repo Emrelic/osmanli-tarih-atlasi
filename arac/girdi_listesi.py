@@ -785,6 +785,8 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_373.js",
     "yerlesimler_postit_398.js",
     "yerlesimler_postit_400.js",
+    "yerlesimler_postit_401.js",
+    "yerlesimler_postit_403.js",
     # POSTIT-314 (21 Aralik 2026): Pljevlja (Taslica) 1914'te Habsburg'a emiliyordu; Karadag noktasi
     "yerlesimler_postit_314.js",
     # POSTIT-316-321 (21 Aralik 2026): 1914 Luksemburg/Belcika/Almanya, Hollanda-Belcika, Lubeck, Bremen sinir bisektorleri (22)
@@ -804,6 +806,8 @@ GIRDI_DOSYALARI = [
     # POSTIT-396 (26 Aralik 2026): Kosova-Makedonya-Arnavutluk sinir seridi kapsam noktalari (4)
     "yerlesimler_postit_396.js",
     "yerlesimler_postit_397.js",
+    # POSTIT-402 (26 Aralik 2026): 2000 Varmiya-Mazurya (Olsztyn, Szczytno, Ketrzyn, Elk vb.) Polonya kapsam noktalari (8)
+    "yerlesimler_postit_402.js",
     # BOSLUK-2000 (26 Aralik 2026): post-it #412 Sibirya, #417 guney Afrika, #418 Yukon, #427 Etiyopya-Kenya (24)
     "yerlesimler_postit_412.js",
     "yerlesimler_postit_417.js",
