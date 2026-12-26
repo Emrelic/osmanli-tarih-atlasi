@@ -938,7 +938,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
 {
  "id": "sv-enderta-1562",
  "tur": "savas-hikayesi",
- "yayin_adayi": false,
+ "yayin_adayi": true,
  "baslik": "Enderta 1562: Osman Paşa ateşli silahlarla Habeş Kralı Minas'ı nasıl bozdu?",
  "olay": [
   "1562-04-20|Enderta"
@@ -947,7 +947,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "metin": "■ NE ZAMAN / NEREDE — 20 Nisan 1562, Enderta (Güney Tigre), Habeşistan; saha muharebesi.\n\n■ TARAFLAR — Osmanlı Habeş Eyaleti (Osman Paşa) + ona katılan Habeş kuvvetleri ↔ Habeş Kralı Minas.\n\n■ KOMUTANLAR — Özdemiroğlu Osman Paşa ↔ Kral Minas (1559-1563).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Osman Paşa babası Özdemir Paşa'nın ölümünden sonra kaybedilen yerleri geri almaya çalıştı; Deniz eyaletleri hâkimi Yeşhak ile Minas arasındaki çekişmeden yararlandı (1561 Temmuz'da Minas Yeşhak'ı Wagara'da yenmişti).\n\n■ SEYİR — Portekiz kaynaklarına göre Debarva ve çevresi Ocak 1562'de Osmanlı eline geçti; Osman Paşa Habeş kuvvetlerinin yardımıyla Enderta'da Minas'ı büyük bozguna uğrattı, zaferde ateşli silahlardan yararlandı.\n\n■ SONUÇ — Osman Paşa Habeşistan'da Katolik misyonerliğin yayılmasını önlemeye çalıştı; Minas 1563'te öldü.\n\n■ HARİTADA — Debarva çevresi (Tigre) Osmanlı eyaletinin etki alanına girdi.",
  "kesinlik": "tartismali",
  "kaynak": "okundu: Reyhan Şahin Allahverdi, 'Kızıldeniz'de Osmanlı Hâkimiyeti: Özdemiroğlu Osman Paşa'nın Habeşistan Beylerbeyliği (1561-1567)', The Studies of the Ottoman Domain, 3/5, Ağustos 2013, https://dergipark.org.tr/tr/download/article-file/113483 (Enderta paragrafı; makale Orhonlu'ya dayanır).",
- "ic_not": "Tek tam makale okundu; gün (20 Nisan 1562) makalede açık. Aynı tarihi arama özetinde bir Vikipedi aynası da verir (kaynak sayılmadı). Makalede Osman Paşa'nın görev yılları 1561-67, bazı kaynaklarda 1555-62: tarih aralığı çelişkisi (Özdemir Paşa'nın ölümü 1559 ↔ 1560 ↔ 1561). Sayı ve kayıp yok. Çift teyit yok.",
+ "ic_not": "Tek tam makale okundu; gün (20 Nisan 1562) makalede açık. Aynı tarihi arama özetinde bir Vikipedi aynası da verir (kaynak sayılmadı). Makalede Osman Paşa'nın görev yılları 1561-67, bazı kaynaklarda 1555-62: tarih aralığı çelişkisi (Özdemir Paşa'nın ölümü 1559 ↔ 1560 ↔ 1561). Sayı ve kayıp yok. Çift teyit yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Allahverdi, The Studies of the Ottoman Domain 3/5 (2013), DergiPark PDF indirilip metni okundu (26.12.2026): 20 Nisan 1562, Enderta, Minas, ateşli silah, Ocak 1562 Debarva, 1563 ve Wagara kart rakamları metinde var.",
  "zincir": []
 },
 {
@@ -968,7 +968,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
 {
  "id": "sv-addi-karro-1579",
  "tur": "savas-hikayesi",
- "yayin_adayi": false,
+ "yayin_adayi": true,
  "baslik": "Addi Karro 1579: Osmanlı Habeş Eyaleti Sarsa Dengel'e neden yenildi?",
  "olay": [
   "1579-01-01|Addi Karro"
@@ -977,7 +977,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "metin": "■ NE ZAMAN / NEREDE — 1579 (kaynak yalnız yıl verir), Addi Karro (Addı Qarro) çevresi, Tigre/Habeş Eyaleti; saha muharebesi.\n\n■ TARAFLAR — Osmanlı Habeş Eyaleti ↔ Habeş Krallığı.\n\n■ KOMUTANLAR — Habeş Beylerbeyi Ahmed Paşa ↔ Kral Sarsa Dengel.\n\n■ KUVVET VE KAYIP — kaynakta toplam sayı yok; Ahmed Paşa 500 askeriyle öldü.\n\n■ SEBEP — Ahmed Paşa Debrava'yı geri alıp surlar ve saray yaptırmıştı; Habeş Portekiz'den yardım istemişti. İstanbul'dan yardım talebi ciddiye alınmadı; Yemen'den 200 asker gelmeden Dengel hızlı saldırdı.\n\n■ SEYİR — Dengel Addi Karro'da Ahmed Paşa'nın ordusuna saldırdı; Osmanlı donanmasında panik çıktı, çabaya rağmen Habeş kralı kazandı.\n\n■ SONUÇ — Dengel Arkiko ve Debrava'yı geri aldı, Osmanlı'nın cami, medrese ve surlarını yıktı; Harar emirliği Osmanlı ile iş birliği yapınca ilerleyemedi. Aralık 1579'da Hızır Paşa atandı ve Masavva-Arkiko'yu geri aldı (Debrava hariç).\n\n■ HARİTADA — Osmanlı Habeş Eyaleti'nin Tigre içlerindeki (Debrava çevresi) toprakları kaybedildi.",
  "kesinlik": "tartismali",
  "kaynak": "okundu: Aydın Özkan, 'XVI. Yüzyıl Osmanlı-Habeş Eyaleti ve Hüdaverdi Paşa'nın (1587-1592) Beylerbeyliği Dönemi', ESAM Ekonomik ve Sosyal Araştırmalar Dergisi 4/2, 2023, s. 123-144 (s.130) https://dergipark.org.tr/en/download/article-file/3369360 (makale Orhonlu 1996, Adwan 2019, BOA 40/698'e dayanır).",
- "ic_not": "Makale yalnız 1579 yılını verir: atlasın 01-01 günü yıl-yer tutucusu, gün bulunamadı. Tek akademik makale (ikincil kaynak) okundu; Orhonlu'nun asıl eseri okunmadı. Arama özetinde Dengel'in Ahmed Paşa'yı öldürdüğü başka sitelerde de geçer (Vikipedi aynaları; kaynak sayılmadı). Çift teyit yok.",
+ "ic_not": "Makale yalnız 1579 yılını verir: atlasın 01-01 günü yıl-yer tutucusu, gün bulunamadı. Tek akademik makale (ikincil kaynak) okundu; Orhonlu'nun asıl eseri okunmadı. Arama özetinde Dengel'in Ahmed Paşa'yı öldürdüğü başka sitelerde de geçer (Vikipedi aynaları; kaynak sayılmadı). Çift teyit yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Aydın Özkan, ESAM 4/2 (2023), s.130 (DergiPark PDF metni yeniden okundu 25.12.2026): 1579 yılı/olgu metinde var; gün iddiası yok (olay satırındaki 01-01 yıl yer tutucusu).",
  "zincir": []
 },
 {
@@ -1014,7 +1014,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
 {
  "id": "sv-kucum-son-1598",
  "tur": "savas-hikayesi",
- "yayin_adayi": false,
+ "yayin_adayi": true,
  "baslik": "Küçüm Han'ın son yenilgisi 1598: Ob kıyısındaki baskın Sibir Hanlığı'nı nasıl bitirdi?",
  "olay": [
   "1598-08-20|Küçüm Han'ın son Savaşı"
@@ -1023,7 +1023,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "metin": "■ NE ZAMAN / NEREDE — 20 Ağustos 1598, Ob Nehri yakınındaki Ormın çayırlığı; ordugâh baskını.\n\n■ TARAFLAR — Rus Çarlığı (Tara kalesi) ↔ Sibir Hanı Küçüm'ün kalan kuvvetleri.\n\n■ KOMUTANLAR — Tara Askerî Valisi A. M. Voyeykov (Çar Boris Godunov adına) ↔ Küçüm Han.\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı. Esirler: oğulları Asmanak, Şaim, Bipadşah, Mulla, Kömeş, Kanay; hatunları, kızları, mirzaları ve kardeşi Altın Moskova'ya gönderildi.\n\n■ SEBEP — 1588'de Seydak'ın esir alınıp İsker'in Rusların eline geçmesinden sonra Küçüm Han Rusları bölgeden çıkarma savaşını sürdürdü; 1 Ağustos 1591'de Çil-göl'de de saldırıya uğramıştı.\n\n■ SEYİR — Voyeykov Küçüm'e Çar'a bağlanma çağrısı yaptı; Küçüm reddetti; baskınla ordugâhı ele geçirildi.\n\n■ SONUÇ — Küçüm yalnız oğlu Ali'yi alıkoyup Nogaylara gitti, orada öldü; Sibir Hanlığı fiilen sona erdi.\n\n■ HARİTADA — Sibir Hanlığı topraklarının Rus Çarlığı'na kalıcı geçişi.",
  "kesinlik": "tartismali",
  "kaynak": "okundu: Topsakal-Yılmaz, 'Bağımsızlığa Adanmış Bir Hayat: Küçüm Han', Tarih Dergisi 75 (2021/3), 17-31, dn.57 ve 'Sonuç' https://dergipark.org.tr/en/download/article-file/1901391",
- "ic_not": "Tek akademik makale okundu (dipnot 57 gün ve yeri verir; Atlasi'ye dayanır, s.102, 116-117). Muharebeden çok ordugâh baskınıdır; atlas 'son savaş' adını makaledeki 'son çarpışma' ile tutuyor. Rus kaynak günü Jülyen olabilir (Rusya 1918'e dek): Gregoryen karşılığı +10 gün, makale takvimi belirtmiyor. Çift teyit yok.",
+ "ic_not": "Tek akademik makale okundu (dipnot 57 gün ve yeri verir; Atlasi'ye dayanır, s.102, 116-117). Muharebeden çok ordugâh baskınıdır; atlas 'son savaş' adını makaledeki 'son çarpışma' ile tutuyor. Rus kaynak günü Jülyen olabilir (Rusya 1918'e dek): Gregoryen karşılığı +10 gün, makale takvimi belirtmiyor. Çift teyit yok. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Topsakal-Yılmaz, Tarih Dergisi 75 (2021/3), dn.57 ve Sonuç (DergiPark PDF metni yeniden okundu 25.12.2026): yıl ve 20 Ağustos/1 Ağustos günleri metinde var; Jülyen/Gregoryen farkı ic_not'ta beyanlı.",
  "zincir": []
 },
 {
