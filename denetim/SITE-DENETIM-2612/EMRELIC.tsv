@@ -1,0 +1,20 @@
+madde_id	denetim_no	bulgu	kanit	oneri
+m-011230,m-011231,m-011232,m-011233	1	Kazan'ın düşüşü Rusya listesinde dört ayrı madde	Liste sıra 6-9	Tek maddede birleştir
+m-011230,m-011231,m-011232,m-011233	3	Aynı olay iki günle: m-011230 ve m-011231 t=2 Ekim, m-011232/233 t=15 Ekim; harita 2 Ekim'de el değiştiriyor; m-011231'in görünen günü "15 Ekim", t'si ve metni 2 Ekim	data kayıtları; yerlesimler.js Kazan 1552-10-02; TDV kazan-hanligi "15 Ekim 1552'de Kazan düştü" (26.12 okundu)	Hakem kararı (ek bağımsız akademik kaynak) sonrası tek gün; m-011231 gun alanı t ile eşitlenmeli
+m-011231	1	Okura görünen metinde iç denetim notu ve dayanaksız "13 günlük çeviri farkı" yorumu var	d alanı	Takvim notu ic_not'a taşınsın
+m-011230	1	Anlatım: "devletlerinden birinin ilk kez tamamen ilhakıydı" cümlesi bozuk	d alanı	"ilk kez bir Moğol-Tatar devleti bütünüyle ilhak ediliyordu"
+m-011138,m-011139	1	Çar unvanı iki ayrı madde (mükerrer)	Liste sıra 1-2	Birleştir
+m-011294,m-011301,m-011302	1	Astrahan ilhakı mükerrer (listede 2 satır; 011302 veride 011294'ün aynısı)	Liste sıra 11-12; data	Birleştir
+m-011226	1	Kuşatma metni m-011225 ile aynı cümleleri taşıyor (m-011225 Rusya listesinde yok)	data	Tek madde
+m-011157,m-011172,m-011138,m-011294,m-011331	2	Kaynak genel kitap adı; cilt/sayfa yok, okunduğu gösterilmiyor	kaynak alanı	Sayfalı okuma; bu turda okunmadı
+m-011349	2	Kaynak Vikipedi + arama özeti, "elle doğrulama bekler"	kaynak alanı	encyclopedia.com "Livonian War" (26.12 okundu)
+m-011349	3	Gün "bilinmiyor" denip 1 Mayıs yazılmış; okunan kaynak 11 Mayıs veriyor; harita 1 Mayıs'ta dönüyor	encyclopedia.com: "Narva (May 11)"; yerlesimler_ek11.js	11 Mayıs 1558 (madde + yerleşim birlikte); takvim Jülyen kabul edilmeli, ikinci kaynak aranmalı
+m-011350	3	Gün "bilinmiyor" (1 Temmuz); okunan kaynak 19 Temmuz veriyor	encyclopedia.com: "Dorpat (July 19)"	19 Temmuz 1558 (madde + yerleşim birlikte)
+m-011342	1	Dorpat maddesi m-011350 ile mükerrer; "Reval'i kuşattı" (1558) okunan sayfada doğrulanmadı	Liste sıra 16 ve 19	Birleştir; Reval ifadesini kaynakla ya da çıkar
+m-011326	1	Başlıkta yazım: "Korfezi" → "Körfezi" (sefer adında da)	b alanı; seferler_gezginler.js:165	Düzelt
+m-011391	3	12 Temmuz 1561 günü geç dönem (+13 gün) çevirisi olabilir	ölçülmedi, kaynak okunmadı	Günü kaynakta doğrula
+m-011349,m-011350,m-011294	3	Gün bilinmeyen maddelerde üst şerit uydurma gün gösteriyor ("1 Mayıs 1558", "1 Temmuz 1558", "1 Ocak 1556")	Site ekranı	Üst şerit hassasiyete göre yalnız ay/yıl yazsın
+m-011230	4	Kasım Hanlığı Osmanlı'ya tâbi kırmızısına çok yakın renkte (Rusya'ya bağlı hanlık)	Site 2.10.1552; renkler.py kasim #fc425a	Renk değiştir (motor tuzu: sonraki tam inşada)
+m-011230	4	1552 haritasında modern baraj gölleri (Kuybışev; Yaroslavl-Kostroma arasında kırmızı konturlu şekil) görünüyor	Site ekranı; nedeni ölçülmedi	Altlık/kıyı verisi kontrol edilsin
+m-011226,m-011230,m-011349,m-011350	5	Kazan kuşatması, Narva ve Dorpat için savaş simgesi/sefer oku bulunamadı	savaslar*/seferler* araması boş; ekranda yok	savaslar.js'e kuşatma kayıtları
+m-011157,m-011172,m-011331,m-011349,m-011350	1	Ek okuma kartı aranan kimliklerde bulunamadı (yalnız Kazan maddelerinde var)	ekokuma*.js araması (sınırlı desen)	Öncelik: Livonya Savaşı kartı
