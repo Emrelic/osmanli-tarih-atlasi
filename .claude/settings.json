@@ -37,7 +37,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "py arac/kabuk_nobetci.py",
+            "command": "py \"${CLAUDE_PROJECT_DIR}/arac/kabuk_nobetci.py\"",
             "timeout": 15,
             "statusMessage": "§11 nobetcisi"
           }
@@ -48,7 +48,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "py arac/kilit_kanca.py",
+            "command": "py \"${CLAUDE_PROJECT_DIR}/arac/kilit_kanca.py\"",
             "timeout": 15,
             "statusMessage": "dosya kilidi"
           }
