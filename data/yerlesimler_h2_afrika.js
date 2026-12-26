@@ -919,7 +919,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 // Darb el-Erbaîn kervan yolunun natron kuyusu; Vaday-Mısır yolunun düğümü.
 { ad:"Bîr Natrûn", tur:"bolge", lat:18.200, lon:26.000, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — hiçbir devletin fiilî idaresi yoktu; kervan kuyusu",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
 { ad:"Merga vahası", tur:"bolge", bit:"1899-01-19", lat:19.350, lon:26.300, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Libya çölü — fiilî idare yok",
@@ -931,7 +931,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 
 { ad:"Vâdî Hovâr", tur:"bolge", lat:17.400, lon:24.800, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"kurumuş vadi — fiilî idare yok",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
 { ad:"Cebel Ûveynât", tur:"bolge", bit:"1934-07-20", ic_not:"bit: Libya-Sudan hattı 1934-07-20 Roma nota teatisi (Mısır-İngiltere-İtalya): Cebel Uweynat'tan 25°D boyunca güneyde 20°K'ye; Sarra Üçgeni İtalya'ya — ICJ, Libya/Chad, 1994, §32; tarih Török 2011 ile teyit; UK Cmd.4694 metni okunmadı. Üçlü nokta 25°D/22°K (IBS-61 s.3). Öncesi: Milner-Scialoja 1919 sözde, hat yok (IBS-61 s.2).", lat:21.870, lon:25.020, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Mısır-Libya-Sudan üçgeni; fiilî idare yok",
@@ -955,7 +955,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 
 { ad:"Kordofan kuzeybatı çölü", tur:"bolge", lat:16.500, lon:26.500, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Dârfûr ile Kordofan arası kum kuşağı — fiilî idare yok",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
 // ===========================================================================
 // 18) SUDAN — parti 2 yerleşimleri
@@ -1197,7 +1197,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 
 { ad:"Vâdî el-Milk", tur:"bolge", lat:17.500, lon:28.000, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Dongola-Kordofan arası kurumuş vadi yolu — fiilî idare yok",
-  s:[], d:[], v:[] },
+  s:[{f:"1956-01-01", t:"2000-12-31", d:"sudan-cumhuriyeti", kaynak:"POST-IT #388: modern dilim — nokta 1999'da Sudan sınırları içinde (Sudan Sözleşmesi 22°K 1899; Sudan–Libya 25°D 1934; Çad 24°D); sınır metni okunmadı, BEYANLI YAKLAŞIKLIK. Ön-modern boşluk bildirimi korunur."}], d:[], v:[] },
 
 // Nil'in iki kavsi arasındaki iç çöl; Merevî-Hartum kervan kestirmesi.
 { ad:"Bayûda çölü", tur:"bolge", bit:"1899-01-19", lat:17.900, lon:32.000, g:0, k:0,
