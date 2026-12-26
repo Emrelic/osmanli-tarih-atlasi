@@ -1,14 +1,16 @@
-# HAVVA raporu — 25.12.2026 14:30 — HAVVA 25 ARALIK · açılış 25.12 [b9bf55] — SON RAPOR
+# HAVVA raporu — 26.12.2026 19:30 — HAVVA 26 ARALIK (ListAgents adı: "Çok bilgisayarlı koordinatör devri" [c5b24a])
 ## Yapılan (dal + commit)
-- Devir: HAVVA 23 ARALIK [2131e6]'dan devralındı; ölçüm 48 worktree, itilmemiş 0, stash 0, süreç 0.
-- Ek okuma teyidi (B-HAVVA-1214-5, dördüncü tur): dal `havva-tang-teyit-1225` @0305f059a (YALNIZ YEREL, C:\atlas\.claude\worktrees\havva-tang-teyit-1225). `onem-tang-an-lushan-36-milyon` kartı açıldı: Fitzgerald, China: A Short Cultural History (rev. 1950) s. 312-315 okundu; Deng 2004 karşı görüş olarak metne yazıldı. Dosya: 12 kart, 10 açık, 2 gizli.
+- Devir: HAVVA 25 ARALIK son raporu devralındı. Ölçüm: 48 kayıtlı worktree, itilmemiş commit (worktree) 0, stash 0, süren atlas süreci (devir.py ölçümü) 0.
+- HAVVA 25'in bekleyen itmesi kapanmış: havva-tang-teyit-1225 @0305f059a origin'de ve origin/main'de (ölçüldü).
 ## Yapılmakta / yarım
-- Dalın origin'e itilmesi: Emre'nin bu oturumdaki onayını bekliyor (soruldu 14:25). İtilince KASA'ya bildirilecek. denetle / paketle / surum_damgala koşturulmadı (yazma makinesi kipi): KASA yapar.
+- Yok. Tek "commit'siz" kayıt: worktree ek-okuma-alman-1214 (dal havva-gb-tur-1215, HEAD main'de) içinde izlenmeyen veri-kaynak/geoboundaries-adm0/ (33 MB, indirme, 15.12). Dokunulmadı, silinmedi.
 ## Yapılacak
-- Yeni iş alınmayacak (genel koordinatör 25.12: iş bitince emekli).
+- HAVVA için GENEL planında iş yok: görev bekliyor. 21.12 kuralı post-it dağıtıcılığını varsayılan HAVVA'ya veriyor; GENEL'e göre takipçi Mac'te. HAVVA alsın mı, sen karar ver.
 ## Emre'den beklenen
-- `havva-tang-teyit-1225` itme onayı · bu oturumun ve eski HAVVA oturumlarının ([2131e6] [965136] [c8dbd0]) elle arşivi (araç yok) · 48 eski worktree silme kararı · #369 tam dalga · TDV tarayıcı seçimi.
+- Eski HAVVA oturumlarının elle arşivi: [2131e6] [965136] [c8dbd0] [b9bf55] (bu oturumda arşiv aracı yok: arşivlenemedi).
+- Bu oturumda ad ve Remote Control elle: /rename "HAVVA 26 ARALIK · açılış 26.12", /remote-control.
+- Eski worktree silme kararı (48 kayıtlı).
 ## Ölçülemeyen
-- BORÇ (B-HAVVA-1214-5 eki): Wu'nun bebeği ve kedi yasağı kartları gizli kaldı; OKUNAMADI: Project MUSE 9780824862589-10 (HTTP 403, dolanılmadı), Idema "Mouse vs. Cat" 2019 (açık erişim değil), SOAS eprints 29319 (DNS çözülmedi). Fitzgerald 1950'de yalnız kelime araması yapıldı, ilgili geçiş çıkmadı.
-- Deng 2004 bu turda yeniden okunmadı (14.12 kaydına dayanıldı); kaynak satırındaki makale başlığı hafızadan, teyitsiz.
-- Haftalık kullanım (get_usage yok), eczane programı durumu.
+- Haftalık kullanım (get_usage yok); oturumların bağlı/alt oturum durumu (list_sessions yok).
+- .claude/worktrees altında 77 klasör, 48 kayıtlı: fark incelenmedi.
+- C:\atlas ana checkout origin/main'den 2054 commit geride (güncellenmedi).
