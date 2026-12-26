@@ -1,0 +1,8 @@
+D2S-ACIK-1114 KASA duzeltmesi: Valensiya 1085 gun teyitsiz beyani; Karmatî/Mirdâsî t tasima anahtarlari
+
+- olaylar_ortacag_iberya_magrib.js: Toledo/Valensiya 1085-05-08 maddesi kesinlik yil, gun "[yalnız yıl teyitli; gün teyitsiz]", ic_not_d: 8 Mayis atlas kaydi, dogrulanmadi. t 05-08'de KALDI: madde yerlesim kirilmasinin +-30 gun bagi (CLAUDE.md Teyit kampanyasi: siniri bagli madde YYYY-01-01'e inmez; inerse Degismez 2 sessiz kirilma olurdu).
+- olay_taraf.js: Karmati anahtari 0929-01-01|eski b -> 0929-02-14|yeni b (madde b metni degismisti).
+- ceviri_{ar,de,en,es,pt}_olay_*: OLAYLAR_ORTACAG_ORTADOGU:1024-01-01:0 -> 1024-03-15:0 (Mirdasi). Karmati ceviri anahtari (0929-01-01:0) kasten DEGISTIRILMEDI: madde b metni degistigi icin ceviri hash'i (22863bab) bayat; ceviri yenilenmesi KASA ceviri partisinde.
+denetle/paketle olculmedi; node --check temiz.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

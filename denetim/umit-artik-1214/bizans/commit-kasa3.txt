@@ -1,0 +1,5 @@
+BALKAN-1114c(3): EMREYE-SORULAR.md icerigi EMRE-SORULARI-1114.md'ye birlestirildi
+
+Eski dosya silinmedi; basina birlestirme notu yazildi. Veri dosyasi degismedi.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

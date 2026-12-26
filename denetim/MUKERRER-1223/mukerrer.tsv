@@ -1,0 +1,8 @@
+sinif	km	ad1	dosya1	ad2	dosya2
+A-MUKERRER-ADAY (ad + 3 km + omur kesisiyor)	0.82	Belgrad	yerlesimler.js	Belgrad Kalesi (Kalemegdan)	yerlesimler.js
+A-MUKERRER-ADAY (ad + 3 km + omur kesisiyor)	1.37	İzvornik (Zvornik)	yerlesimler.js	Mali Zvornik	yerlesimler_halef_1946.js
+A-MUKERRER-ADAY (ad + 3 km + omur kesisiyor)	1.41	Sault Ste. Marie	yerlesimler_kamerika.js	Sault Ste. Marie (Ontario)	yerlesimler_kamerika.js
+B-ad + 3 km, omur ayrik (ardil kayit olabilir)	1.98	Washington D.C.	yerlesimler_kamerika.js	Washington (D.C.)	yerlesimler_odak_yedek_1023.js
+C-farkli ad, <=1 km, omur kesisiyor (inceleme)	0.0	Karthago	yerlesimler_mo_zincir.js	Kartaca (Carthage)	yerlesimler_dogu_500_1281.js
+C-farkli ad, <=1 km, omur kesisiyor (inceleme)	0.36	Dimitrofça (Sremska Mitrovica)	yerlesimler_ek_bosluk.js	Sirmium (Sremska Mitrovica)	yerlesimler_once1281_yt_avrupa.js
+C-farkli ad, <=1 km, omur kesisiyor (inceleme)	0.85	el-Hüseyme (Alhucemas)	yerlesimler_h2_kuzeyafrika.js	Al Hoceima	yerlesimler_postit_290_298.js

@@ -319,7 +319,7 @@ dersler/                 kuralların vakaları (DIZIN.md) · denetim/ teslimler 
   olamaz.** Forum, blog, içerik çiftliği, YZ metni, popüler tarih sitesi, YouTube kullanılmaz.
 - 🔴 **TEYİTSİZ KAYNAKTAN VERİ ALINMAZ** (Emre, 19 Aralık 2026 — KURAL): forum, blog, Vikipedi, sosyal
   medya, herkesin bilgi yazabildiği ya da teyide muhtaç her site (r/AskHistorians, Historum, Ekşi,
-  Quora, popüler tarih siteleri, YZ özetleri dahil) **konu keşfi içindir, veri kaynağı değildir.**
+  Quora, popüler tarih siteleri, YZ özetleri, **Britannica (her baskı; Emre, 25 Aralık 2026)** dahil) **konu keşfi ve kaynağa ulaşma içindir, veri kaynağı ya da teyit değildir.**
   Oradan gelen bir olay, tarih, sahiplik, sınır ya da sayı **akademik-bilimsel kaynaktan teyit
   edilmeden atlasa girmez** — kronoloji, künye, yerleşim/dönem, ek okuma kartı, çeviri, harita.
   İş akışı: ① keşif listesi "ADAY" adıyla tutulur (örn. `denetim/FORUM-KONU-*.md`); ② kronolojide ve
@@ -339,7 +339,7 @@ dersler/                 kuralların vakaları (DIZIN.md) · denetim/ teslimler 
   metni **okunmuş** (özet/arama sonucu değil) ② kartın günü ve olgusu o kaynakta **aynen** var; kaynakta
   olmayan cümle, gün ya da sayı karttan çıkarılır ya da yıl düzeyine indirilir ③ başka kaynakla çelişki yok
   (çelişki varsa "Hakemli karar" işler) ④ `ic_not`a "TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): <kaynak>"
-  yazılır. Vikipedi, forum, blog, YZ özeti, popüler tarih sitesi, Britannica 1911 gibi eski genel
+  yazılır. Vikipedi, forum, blog, YZ özeti, popüler tarih sitesi, Britannica (her baskı) ve eski genel
   ansiklopedi yine kaynak olamaz. "Çift teyit" yine geçerli ve daha güçlü bir kanıttır; ama kartı açmak
   için **şart değildir** (bu kural yalnız ek okuma kartları içindir; kronoloji günü, künye ve
   `__BOSLUK__` kararları kendi kurallarında kalır, "Hakemli karar" çelişkide iki bağımsız kaynak ister).

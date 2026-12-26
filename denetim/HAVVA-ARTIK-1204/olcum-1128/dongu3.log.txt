@@ -1,0 +1,3 @@
+29.11 12:50:37 TUR 1 BAŞLADI: nöbetçi PID 6844 · kullanılabilir 15.2 GB
+29.11 17:24:11 TUR 1: kullanılabilir 2.70 GB < 3.0 ⇒ ağaç durduruldu (9 süreç) · 4.56 sa sürdü · durdurma sonrası 12.7 GB
+29.11 17:24:11 TUR 2 BAŞLADI: nöbetçi PID 19864 · kullanılabilir 12.7 GB

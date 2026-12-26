@@ -1,0 +1,5 @@
+BALKAN-1114c(1): Sibenik 1390/1391 Bosna uc maddeleri Degismez 2 evrenine (olaylar_2s_0918.js) + olay_taraf
+
+1390-06-01 (macaristan->bosna-kralligi) ve 1391-01-01 (bosna-kralligi->macaristan); kaynak HE Sibenik + Treccani Sebenico; gun komsudan kronoloji_balkan.js:693/698 (kendi kaynagi), kesinlik yil; kronoloji maddesi cogaltilmadi, ic_not'ta atif. denetle kosturulmadi.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

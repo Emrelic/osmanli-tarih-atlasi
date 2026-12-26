@@ -228,6 +228,9 @@
     min-height: 44px;
   }
   #ucus-pencere button, #ucus-kapat { min-height: 44px; min-width: 44px; }
+  /* UCUS-AYAR-1225: 15 sürgü 16 px, 4 bölüm başlığı 19 px idi (ölçüldü, 375x812) */
+  #ucus-pencere input[type="range"] { height: 44px; margin: 0; }
+  #ucus-pencere summary { min-height: 44px; line-height: 44px; }
 }
 @media (max-height: 700px) {
   #ka-cerez { padding: 8px 10px; font-size: 12px; bottom: 6px; }

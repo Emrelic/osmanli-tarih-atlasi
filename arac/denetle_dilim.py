@@ -1,15 +1,16 @@
 # -*- coding: utf-8 -*-
-"""ZAMAN DİLİMLİ PARÇA SINAVI (P1 ②, 16 Kasım 2026) — iki hedef, tek komut.
+"""ZAMAN DİLİMLİ PARÇA SINAVI (P1 ②, 16 Kasım 2026) — üç hedef, tek komut.
 
     py arac/denetle_dilim.py [dizin=data] [tarih_sayisi=40]
 
-Her hedef (devlet, donem) için `kodla.py dilim_sina`:
+Her hedef (devlet, donem, dolgu) için `kodla.py dilim_sina`:
   ① manifest ↔ dosya: gömülü sha256 = sha256(ikili) = manifest kısa sha, boyut tutuyor,
      manifestte olmayan parça dosyası yok
   ② havuzdaki HER halka TAM BİR parçada, baytları tam havuzla BİREBİR (eksi sıfır dâhil)
   ③ parçalardan kurulan tam akış = havuz akışı
   ④ ≥30 tarih (sabit tohum + uçlar + 1281/1453/1683/1914/1990): o yıl ETKİN her dönemin
      her halkası, tarayıcının seçtiği parçalarda (js/geo_coz.js kuralı) VAR
+  ⑤ dolgu: parçalardaki kayıtların birleşimi bölünmemiş DOLGU ile kayıt kayıt aynı
 Bellek: tam havuz ÇÖZÜLMEZ, bayt dilimleriyle kıyaslanır (devlet ~10 sn, ~0,3 GB).
 Çıkış: 0 temiz · 1 ihlal · 2 ölçülemedi (manifest yok / dosya okunamadı).
 """
@@ -31,7 +32,7 @@ def main(argv):
         print("⚪ dilim sınavı: %s/%s YOK — ölçülemedi" % (dizin, kodla.DILIM_MANIFEST))
         return 2
     hata = 0
-    for hedef in ("devlet", "donem"):
+    for hedef in ("devlet", "donem", "dolgu"):
         if hedef not in man:
             print("🔴 dilim sınavı: manifestte %s kaydı YOK" % hedef)
             return 2

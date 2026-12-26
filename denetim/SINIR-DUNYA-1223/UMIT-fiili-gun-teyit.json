@@ -1,0 +1,101 @@
+{
+  "adaylar": [
+    {
+      "no": 1,
+      "olay": "Leticia (Trapecio Amazonico) fiili devri Peru -> Kolombiya",
+      "durum": "teyit",
+      "gun": "1930-08-17",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "Marty Ames Zegarra - Ana Maria Angeles Lazo, Revista Gobierno y Gestion Publica (USMP, Lima), vol.5, 2018-2, ISSN 2414-4991, PDF s.31 ve dipnot 61 s.40", "pasaj": "\"el 17 de agosto de 1930, se lleva a cabo la entrega de Leticia a Colombia, consumandose de esa manera la ejecucion del Tratado Salomon-Lozano\"; dipnot: \"A los pocos dias de entregarse Leticia a Colombia (17 agosto 1930) ... golpe de Estado contra Leguia (22 agosto 1930)\"", "okundu": true},
+        {"kunye": "UNAL (Univ. Nacional de Colombia, sede Amazonia) tez/bolum 'Cap. II, 3.1 Los primeros intentos por construir una ciudad: 1930-1950', s.33-34 (repositorio bffrepositorio.unal.edu.co; baslik/yazar PDF'te yok -> kunye eksik)", "pasaj": "\"la entrega de Leticia por parte del Peru a Colombia se llevo a cabo ... encabezadas por el Coronel Luis Acevedo ... y el coronel Temistocles Molina por el Peru, el dia 17 de agosto de 1930\"; ayni metin: ilk comisario Abdon Villarreal 23 Agosto 1930", "okundu": true},
+        {"kunye": "Pedro Lopez Gomez, 'El capitan Francisco Iglesias Brage en Leticia', Estudios Americanos LVIII-2 (2001), s.589 (dn.22-23: Memorial de los pueblos de Loreto)", "pasaj": "\"mediante un acta final de 2 de agosto de 1930, suscrita en Iquitos por ... Molina Derteano y Acevedo ... sin un acto material que lo consolidase\" (acta 2 Agustos Iquitos; fiili tören gunu vermiyor)", "okundu": true}
+      ],
+      "not": "Iki bagimsiz ikincil akademik kaynak 17 Agustos 1930 veriyor (Peru + Kolombiya). Ayri madde: 2 Agustos 1930 Iquitos acta final (Lopez Gomez 2001). Birincil acta metni OKUNMADI (bulunamadi). Vikipedi/blog kullanilmadi. Peru-Kolombiya 1922-03-24 imza ayri madde; Rio 1934 ayri."
+    },
+    {
+      "no": 2,
+      "olay": "Porto Riko fiili ABD denetimi (Ispanya bosaltma + Brooke askeri yonetim)",
+      "durum": "teyit",
+      "gun": "1898-10-18",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "Ex parte Baez, 177 U.S. 378 (1900) (law.cornell.edu/supremecourt/text/177/378), olgu bolumu", "pasaj": "\"the evacuation and retirement of the Spanish forces from the island of Puerto Rico occurred on the 18th day of October, 1898. Thereupon, and on said date, Major General John R. Brooke ... assumed the government of the said island ... by General Order No. 1, of said date\" (Not: bu cumleler dilekcenin olgu anlatimi; mahkeme metninde aktarilmis)", "okundu": true},
+        {"kunye": "William Dinwiddie, Puerto Rico: Its Conditions and Possibilities (Harper, 1899), 'The Evacuation' bolumu (kamu malı metin; tota.world alintisi, tam kitap OKUNMADI)", "pasaj": "\"Spain formally released Puerto Rico from her sovereignty at twelve o'clock on Tuesday, October 18, 1898, by the withdrawal of her troops from the capital city of San Juan\"", "okundu": true}
+      ],
+      "not": "Fiili denetim 1898-10-18 (ogle 12). Atlas 1899-01-01 'ABD askeri yonetimi' kaynaksiz: 1899-01-01 Kuba tarihi, Porto Riko'ya kaydirilmis olabilir (tahmin). Hukuki devir ayri maddeler: 1898-12-10 Paris imza; 1899-04-11 yururluk. Brooke'un Raporu (War Dept 1899) ve LoC/House History sayfasi bu turda OKUNMADI."
+    },
+    {
+      "no": 3,
+      "olay": "Kuba: Ispanyol egemenliginin sona ermesi (Havana, ABD askeri hukumeti)",
+      "durum": "teyit",
+      "gun": "1899-01-01",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "Neely v. Henkel, 180 U.S. 109 (1901) (tile.loc.gov/storage-services/service/ll/usrep/usrep180/usrep180109/usrep180109.pdf), PDF s.8-9", "pasaj": "\"On the 1st day of January, 1899, at the palace of the Spanish Governor-General in Havana, the sovereignty of Spain was formally relinquished and General Brooke immediately entered upon the full exercise of his duties as Military Governor of Cuba.\"; 28 Aralik 1898 Brooke komutayi aldi", "okundu": true},
+        {"kunye": "Willis Fletcher Johnson, The History of Cuba, cilt 4 (B.F. Buck, 1920), s.122-123 (pdf latinamericanstudies.org)", "pasaj": "\"The end came. It was on January 1, 1899 ... The official representatives of Spain and the United States met at noon in the Hall of State in the Governor's Palace ... General Jiminez Castellanos ... Major-General John R. Brooke\"", "okundu": true}
+      ],
+      "not": "Johnson 1920 genel tarih (ikincil, akademik degil); asil dayanak ABD Yuksek Mahkemesi kararinin resmi kayit metni. Brooke 'Civil Report' (1900, archive.org aex9627.0001.001) bulundu ama OKUNMADI. Atlasta Paris imza gunu 1898-12-10 ispanya->abd kirilmasi fiili devre 22 gun onde."
+    },
+    {
+      "no": 4,
+      "olay": "Hawaii devir toreni / fiili ABD egemenligi (Iolani Sarayi)",
+      "durum": "teyit",
+      "gun": "1898-08-12",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "Ka Loea Kalaiaina, 12 Agustos 1899, s.2 ('Ka la 12 o Augate'), Bishop Museum He Aupuni Palapala 'The 12th of August, 125 years ago' (blog.bishopmuseum.org/nupepa), ceviri Bishop Museum", "pasaj": "\"At 12 noon on this day, your Beloved Flag descended once more ... At the same time the starred flag of the United States of America was raised above Hawai'i\" (yil donumu yazisi; 1898 tarihi)", "okundu": true},
+        {"kunye": "US House of Representatives History, Art & Archives, 'Hawaii' (Exclusion and Empire, history.house.gov/Exhibitions-and-Publications/APA/Historical-Essays/Exclusion-and-Empire/Hawaii/), res. dn.200 Hawaii State Archives", "pasaj": "\"A crowd gathers outside Iolani Palace in Honolulu on August 12, 1898, as legislation annexing Hawaii to the United States went into effect.\"", "okundu": true}
+      ],
+      "not": "Iki bagimsiz kaynak 12 Agustos 1898. Newlands 1898-07-07 imza ayri madde (SDSU kopyasi 'Approved July 7th, 1898' yalniz arama ozetinde goruldu, OKUNMADI). Kuykendall / Congressional Record / Hawaii State Archives belgesi OKUNMADI."
+    },
+    {
+      "no": 5,
+      "olay": "Sili-Arjantin Andes hakem karari (VII. Edward)",
+      "durum": "teyit",
+      "gun": "1902-11-20",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "UN RIAA vol. IX pp.29-49, 'The Cordillera of the Andes Boundary Case' (legal.un.org/riaa/cases/vol_IX/29-49.pdf), karar metni s.38", "pasaj": "\"Given in triplicate under Our hand and seal, at Our Court of St. James', this twentieth day of November, one thousand nine hundred and two\"; baslik: AWARD: 20 November 1902; Tribunal raporu 19 November 1902", "okundu": true},
+        {"kunye": "UN RIAA vol. XXII, Argentina/Chile Frontier Case (1966 Court of Arbitration Report), PDF s.20-21 ve par.17, 46 (legal.un.org/riaa/cases/vol_XXII/3-149.pdf)", "pasaj": "\"The Arbitral Award of 20 November 1902 established the boundary ...\"; \"Immediately after the pronouncement of the Award on 20 November 1902 Argentina produced a map\"; \"session on 19 November 1902 the Tribunal approved and signed its report\"", "okundu": true},
+        {"kunye": "Thomas H. Holdich, The Countries of the King's Award (Hurst & Blackett, 1904) (archive.org countriesofkings00hold), Onsoz + s.4 + Patagonya bolumu", "pasaj": "\"the Award of King Edward VII. in November 1902\"; \"setting the iron pillars into position ... in 1903\"", "okundu": true}
+      ],
+      "not": "Onceki ajan 'PDF taranmis, okunmadi' demisti: RIAA IX metni aslinda okunabiliyor. Gun 20 Kasim 1902 kararin kendi metninde. Holdich yalniz AY veriyor (gun yok). Fiili saha isaretleme 1903 yazi (Holdich) ayri madde. Hukuki sinir tanimi karar gununde; fiili el degisimi gun bilgisi bulunamadi, oneri: kirilma gunu = 1902-11-20 + ic_not 'hakem karari; sahada isaretleme 1903'."
+    },
+    {
+      "no": 6,
+      "olay": "Puna de Atacama: Buchanan karari ve fiili devir",
+      "durum": "duzey-indir",
+      "gun": "1899-03-24",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "UN RIAA vol. XXVIII pp.323-330, Award ... Puna de Atacama, 24 March 1899 (legal.un.org/riaa/cases/vol_XXVIII/323-330.pdf; BFSP vol.96, 1906, p.379'dan), PDF s.4-5", "pasaj": "\"IN Buenos Ayres, on the 24th of the month of March of the year 1899, the Members of the Demarcation Commission, Dr. Jose E. Uriburu ... Don Enrique MacIver ... and Mr. William I. Buchanan ... met together\"", "okundu": true},
+        {"kunye": "Silvina Noemi Balma, 'Desvistiendo un santo para vestir a otro: Argentina, Bolivia, Chile y la disputa por la Puna de Atacama', XVII Jornadas Interescuelas/Dptos de Historia, UNCa, Catamarca 2019 (aacademica.org/000-040/45), son bolumler", "pasaj": "Ley 3906 (sancionada 9 Enero 1900, promulgada 4 gun sonra): Territorio Nacional de Los Andes; \"el Estado Argentino asento en ella su soberania en forma definitiva cuando creo ... en el mes de enero de 1900 el Territorio Nacional de Los Andes\"", "okundu": true}
+      ],
+      "not": "Karar gunu 24 Mart 1899 birincil metinle TEYITLI (hukuki). Fiili devir gunu BULUNAMADI: haritadaki 1899-07-05 hicbir kaynakta dayanak bulmadi. Oneri: kirilmayi 1899-03-24'e al (kararin kendisi cizgiyi tanimliyor) ve ic_not'a 'fiili idare: Los Andes Territorio Nacional Ocak 1900 (Ley 3906)'; fiili gun aranacaksa Susques/Los Andes ilk vali atamasi (1900) incelenmeli (OKUNMADI).  Gun kullanilacaksa 1899-03-24; '1899-07-05' kaldirilmali."
+    },
+    {
+      "no": 7,
+      "olay": "1909-11-09 harita degisimi (Brezilya +15.675 / Bolivya -14.283 / Peru -1.626)",
+      "durum": "teyit",
+      "gun": "1909-11-09",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "Bolivya: Ley de 9 de noviembre de 1909 (lexivox.org/norms/BO-L-19091109-2.xhtml; Compendio de leyes 1825-2007, Bolivya Kongresi Kutuphanesi CD)", "pasaj": "\"En la ciudad de La Paz, a los nueve dias del mes de noviembre del ano 1909 ... proceder al canje de las ratificaciones del Tratado sobre fronteras, concluido y firmado en La Paz el 17 de septiembre del ano mil novecientos nueve ... se verifico el canje\"", "okundu": true},
+        {"kunye": "Peru Disisleri Bakanligi (apps.rree.gob.pe webtratados B-0296) 'Tratado de rectificacion de fronteras entre Peru y Bolivia'", "pasaj": "\"Fecha de Firma: Sep 17, 1909 ... Resolucion Legislativa N 1138, Oct 25, 1909 ... Fecha de Entrada en Vigor: Nov 9, 1909 ... El canje de los instrumentos de ratificacion se realizo en la ciudad de La Paz (Bolivia), el 09/11/1909\"", "okundu": true}
+      ],
+      "not": "1909-11-09 = Peru-Bolivya Polo-Bustamante antlasmasi (imza 17 EYLUL 1909, La Paz; Mac raporundaki '15 Eylul protokol' yanlis) onay belgelerinin degisimi/yururluk, birincil metinle iki devletin kaydi ayni. Antlasma Argentina hakem karari (1909-07-09) sonrasi Bolivya-Peru takasi; Madde 2 hatti Heath-Madre de Dios-Yaverija/Acre. BREZILYA payi bu antlasmada YOK: haritadaki Brezilya +15.675 baska bir olaya (Brezilya-Peru 8 Eylul 1909 Velarde-Rio Branco, yururluk 1910-04-30 - yalniz arama ozeti, OKUNMADI) ya da motor etkisine aittir. Oneri: Peru-Bolivya degisimi 1909-11-09 kalsin; Brezilya degisimi ayri kaynakla sinanmali. Hakem aday 1909-07-09 (laudo; antlasma metni 'laudo ... el 9 de julio' diyor, teyit) ayri madde."
+    },
+    {
+      "no": 8,
+      "olay": "Hawaii 1898-07-06 CShapes 'olusum' gunu",
+      "durum": "teyit",
+      "gun": "1898-07-06",
+      "oneri_duzey": "gun",
+      "kaynaklar": [
+        {"kunye": "US House of Representatives History, Art & Archives, 'Hawaii' (Exclusion and Empire), res. dn.205 civari", "pasaj": "\"The Senate ... approved the resolution, 42 to 21, on July 6. The President signed H. Res. 259 into law the next day.\"", "okundu": true}
+      ],
+      "not": "1898-07-06 = Senato'nun Newlands karar tasarisini kabul gunu (hukuki surecin parcasi, devir degil). Imza 07-07 (House History). Tek kaynak okundu; ikinci kaynak (Congressional Record / Senate Journal / Statutes 30 Stat. 750) OKUNMADI. CShapes 'olusum' gunu fiili egemenlik degisimi degil -> haritada bu gune kirilma KURULMAMALI; fiili gun 1898-08-12 (aday 4)."
+    }
+  ]
+}

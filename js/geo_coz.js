@@ -260,7 +260,7 @@
   //   (çökmez), katman 2 gelince tam hâli çizilir.
   // `hedef` verilirse (zaman dilimli parça) halkalar o MEVCUT seyrek havuza
   // ÖZGÜN indeksleriyle yerleştirilir; verilmezse yeni bir seyrek dizi döner.
-  function seyrekCoz(u8, hedef) {
+  function seyrekCoz(u8, hedef, olcek) {
     var i = 0;
     function v() {
       var z = 0, k = 0, c;
@@ -269,7 +269,7 @@
     }
     var n = v(), idx = new Array(n), onc = 0;
     for (var j = 0; j < n; j++) { onc += v(); idx[j] = onc; }
-    var halkalar = havuzCoz(u8.subarray(i));
+    var halkalar = havuzCoz(u8.subarray(i), olcek);
     if (halkalar.length !== n) {
       throw new Error("geo_coz: seyrek katmanda " + n + " indeks ama " +
                       halkalar.length + " halka");
@@ -291,6 +291,8 @@
   // Dönem katman 1'i (`donem_parca_on.js`, 25 Ekim 2026): açılış günü havuzun
   // %0,01'ini (1 halka) ister; 13,5 MB'lık tam havuz ilk boyamayı BEKLETMEZ.
   var TAM_DEVLET = { dosya: "data/devlet_parcalar.js", b64: "__DP_B64",
+                     // 25 Aralık 2026: havuz ≤48 MiB'lık dosyalara bölünür (kodla.py bol_mib).
+                     ek: function (k) { return "data/devlet_parcalar_" + k + ".js"; },
                      kuresel: "DEVLET_PARCALAR", ms: "__DP_TAM_MS",
                      halka: "__DP_TAM_HALKA", hata: "__DP_TAM_HATA",
                      kanca: "__govdeYenile", ad: "devlet" };
@@ -312,6 +314,25 @@
     s.async = true;
     s.onload = function () {
       var t = (kok.performance && kok.performance.now) ? kok.performance.now() : 0;
+      // Bölünmüş havuzun ek dosyaları SIRAYLA iner, base64 dizgileri uç uca eklenir.
+      function ekDosyalar(k, n) {
+        if (k > n) {
+          var b64 = kok[c.b64];
+          for (var j = 2; j <= n; j++) {
+            if (typeof kok[c.b64 + "_" + j] !== "string") throw new Error(c.b64 + "_" + j + " gelmedi");
+            b64 += kok[c.b64 + "_" + j];
+            kok[c.b64 + "_" + j] = null;
+          }
+          kok[c.b64] = null;
+          dilimliCoz(b64, bitti, hata);
+          return;
+        }
+        var e = kok.document.createElement("script");
+        e.src = c.ek(k) + surumEki();
+        e.onload = function () { try { ekDosyalar(k + 1, n); } catch (x) { hata(x); } };
+        e.onerror = function () { hata(new Error(c.ek(k).split("/").pop() + " İNDİRİLEMEDİ")); };
+        kok.document.head.appendChild(e);
+      }
       function hata(e) {
         kok[c.hata] = String(e);
         if (kok.console) console.error("🔴 geo_coz tam havuz BAŞARISIZ [" + c.ad + "]:", e);
@@ -336,9 +357,8 @@
       }
       try {
         if (!kok[c.b64]) throw new Error(c.b64 + " gelmedi");
-        var b64 = kok[c.b64];
-        kok[c.b64] = null;
-        dilimliCoz(b64, bitti, hata);
+        var n = c.ek ? (kok[c.b64 + "_PARCA"] || 1) : 1;
+        ekDosyalar(2, n);
       } catch (e) { hata(e); }
     };
     s.onerror = function () {
@@ -373,11 +393,15 @@
     devlet: { m: MAN && MAN.devlet, kuresel: "DEVLET_PARCALAR", kanca: "__govdeYenile",
               ad: "devlet", zaman: null },
     donem:  { m: MAN && MAN.donem, kuresel: "PARCALAR", kanca: "__donemYenile",
-              ad: "dönem", zaman: null }
+              ad: "dönem", zaman: null },
+    // Ⓑ DOLGU (DOLGU-DILIM-1225): aynı parça düzeni + parçada KAYITLAR (`kayit`).
+    // `kapali`: app.js `parcaAc("dolgu")` diyene kadar (haritanın ilk `idle`ı) istenmez.
+    dolgu:  { m: MAN && MAN.dolgu, kuresel: "DOLGU_PARCALAR", kanca: "__dolguYenile",
+              ad: "dolgu", zaman: null, kapali: true }
   };
   var PARCA_KIP = !!(MAN && MAN.kok && !parcaKapali && kok.document &&
                      (PD.devlet.m || PD.donem.m));
-  if (!PARCA_KIP) { PD.devlet.m = null; PD.donem.m = null; }
+  if (!PARCA_KIP) { PD.devlet.m = null; PD.donem.m = null; PD.dolgu.m = null; }
   var pDurum = {};          // ad → 0 inmekte · 1 indi
   var pKuyruk = [], pUcta = 0, P_ESZAMAN = 4;
   var pSayfaHazir = false, pBekleyenYil = null, pSonYil = null;
@@ -386,7 +410,7 @@
 
   function pGerekenler(H, yil) {
     var m = H.m, out = [];
-    if (!m) return out;
+    if (!m || H.kapali) return out;
     for (var k = 0; k < m.kat.length; k++) {
       var W = m.kat[k], w = Math.floor(yil / W);
       for (var j = w - 1; j <= w; j++) {
@@ -431,7 +455,8 @@
                           String(d.sha).slice(0, 12) + " ≠ " + kayit[3] + ")");
         }
         if (!kok[H.kuresel]) kok[H.kuresel] = [];
-        seyrekCoz(b64Coz(d.b64), kok[H.kuresel]);
+        seyrekCoz(b64Coz(d.b64), kok[H.kuresel], H.m.olcek);
+        if (d.kayit) (kok.__DILIM_KAYIT = kok.__DILIM_KAYIT || []).push(d.kayit);   // app.js kancası alır
         pDurum[ad] = 1;
         kok.__PARCA_OLCUM.inen++;
         kok.__PARCA_OLCUM.bayt += kayit[4];
@@ -507,6 +532,16 @@
     return true;
   }
   kok.parcaGerek = parcaGerek;
+  // Kapalı hedefi aç (yalnız dolgu): manifest kaydını döndürür; dilim kipi yoksa null
+  // ⇒ çağıran bölünmemiş havuza döner. O yılın parçaları hemen istenir.
+  kok.parcaAc = function (hedef, yil) {
+    var H = PD[hedef];
+    if (!H || !H.m) return null;
+    H.kapali = false;
+    pSonYil = null;
+    parcaGerek(yil);
+    return H.m;
+  };
   // Teşhis: o yıl için GEREKEN parçaların hepsi indi mi?
   kok.parcaHazirMi = function (yil) {
     if (!PARCA_KIP) return true;

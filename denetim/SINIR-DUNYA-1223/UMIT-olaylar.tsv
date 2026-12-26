@@ -1,0 +1,69 @@
+gun	tur	bolge	gwcode	cshapes_ulke	alan_farki_km2	atlas_durum	atlas_kunye_idleri	sahip_id	kron_30g	en_yakin_fark_gun	gun_durumu	yakin_maddeler(t|devlet|b)
+1981-09-21	statu-degisimi(alan=0)	Amerika	80	Belize	0	OTO	belize|guatemala|honduras-cumhuriyeti	YOK	1	0	UYUMLU(0g)	1981-09-21|belize|Britanya Honduras'ı Belize adıyla bağımsız oldu
+1978-07-07	statu-degisimi(alan=0)	Okyanusya	940	Solomon Islands	0	OTO	solomon-adalari	YOK	1	0	UYUMLU(0g)	1978-07-07|solomon-adalari|Solomon Adaları Britanya'dan bağımsız oldu
+1975-11-25	statu-degisimi(alan=0)	Amerika	115	Surinam	0	ELLE	surinam	VAR	1	0	UYUMLU(0g)	1975-11-25|surinam|Hollanda Guyanası Surinam adıyla bağımsız oldu
+1975-09-16	statu-degisimi(alan=0)	Okyanusya	910	Papua New Guinea	0	ELLE	papua-yeni-gine	VAR	1	0	UYUMLU(0g)	1975-09-16|papua-yeni-gine|Papua Yeni Gine Avustralya yönetiminden bağımsız oldu
+1973-07-10	statu-degisimi(alan=0)	Amerika	31	Bahamas	0	ELLE	bahamalar	VAR	1	0	UYUMLU(0g)	1973-07-10|bahamalar|Bahamalar Britanya'dan bagimsiz oldu (Mangrove Cay)
+1970-10-10	statu-degisimi(alan=0)	Okyanusya	950	Fiji	0	ELLE	fiji	VAR	1	0	UYUMLU(0g)	1970-10-10|fiji|Fiji Britanya'dan bagimsiz oldu (Suva, Levuka)
+1970-08-03	statu-degisimi(alan=0)	Amerika	80	Belize	0	YAKIN	guatemala|honduras-cumhuriyeti|el-salvador-cumhuriyeti	VAR	0		MADDE-YOK	
+1966-11-30	statu-degisimi(alan=0)	Amerika	53	Barbados	0	ELLE	barbados	VAR	1	0	UYUMLU(0g)	1966-11-30|barbados|Barbados Britanya'dan bağımsızlığını kazandı (Speightstown, 
+1966-05-26	statu-degisimi(alan=0)	Amerika	110	Guyana	0	ELLE	guyana	VAR	1	0	UYUMLU(0g)	1966-05-26|guyana|Britanya Guyanasi Guyana adiyla bagimsiz oldu (Georgetown, N
+1962-08-31	statu-degisimi(alan=0)	Amerika	52	Trinidad and Tobago	0	ELLE	trinidad-tobago	VAR	1	0	UYUMLU(0g)	1962-08-31|trinidad-tobago|Trinidad ve Tobago, Birleşik Krallık'tan bağımsız oldu; Port
+1962-08-06	statu-degisimi(alan=0)	Amerika	51	Jamaica	0	OTO	jamaika|kuba-cumhuriyeti|haiti	YOK	1	0	UYUMLU(0g)	1962-08-06|jamaika|Jamaika, Birleşik Krallık'tan bağımsız oldu; Kingston, Spani
+1960-04-21	statu-degisimi(alan=0)	Amerika	140	Brazil	0	ELLE	brezilya-cumhuriyeti	VAR	0		MADDE-YOK	
+1959-08-21	sinir-degisimi	Amerika	2	United States of America	16690	ELLE	abd|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko	VAR	0		MADDE-YOK	
+1959-08-20	bitis	Amerika	4	Hawaii		ELLE	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri|hawaii-cumhuriyeti	VAR	0		MADDE-YOK	
+1959-01-03	sinir-degisimi	Amerika	2	United States of America	1506240	ELLE	abd|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko	VAR	0		MADDE-YOK	
+1959-01-02	bitis	Amerika	3	Alaska		ELLE	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri	VAR	0		MADDE-YOK	
+1954-12-15	statu-degisimi(alan=0)	Amerika	115	Surinam	0	ELLE	hollanda-guyanasi	VAR	0		MADDE-YOK	
+1952-01-01	statu-degisimi(alan=0)	Okyanusya	940	Solomon Islands	0	BOS		YOK	0		MADDE-YOK	
+1949-07-01	olusum	Okyanusya	910	Papua New Guinea		BOS		YOK	0		MADDE-YOK	
+1949-06-30	bitis	Okyanusya	911	Papua		BOS		YOK	1	1	UYUMLU(+1g)	1949-07-01|papua-yeni-gine-avustralya|Papua ve Yeni Gine Yasası ile Avustralya idaresindeki Papua 
+1949-06-30	bitis	Okyanusya	912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)		BOS		YOK	0		MADDE-YOK	
+1948-07-22	sinir-degisimi	Amerika	20	Canada	398420	ELLE	kanada	VAR	0		MADDE-YOK	
+1948-07-21	bitis	Amerika	21	Newfoundland		ELLE	newfoundland-dominyonu|newfoundland-komisyon-hukumeti	VAR	0		MADDE-YOK	
+1946-03-19	sinir-degisimi	Amerika	120	French Guyana	70643	OTO	fransiz-guyanasi|hollanda-guyanasi|surinam	YOK	0		MADDE-YOK	
+1942-01-29	sinir-degisimi	Amerika	130	Ecuador	-86495	OTO	ekvador-cumhuriyeti	YOK	3	0	UYUMLU(0g)	1942-01-29||Rio Protokolü: Ekvador tartışmalı Amazon topraklarının büyük ;; 1942-01-29|peru-cumhuriyeti|Rio de Janeiro Protokolu ile Ekvador, tartismali Amazon topr ;; 1942-01-28||Rio Konferansı: Brezilya, Peru, Ekvador, Paraguay ve Uruguay
+1942-01-29	sinir-degisimi	Amerika	135	Peru	86490	YAKIN	peru-cumhuriyeti	VAR	3	0	UYUMLU(0g)	1942-01-29||Rio Protokolü: Ekvador tartışmalı Amazon topraklarının büyük ;; 1942-01-29|peru-cumhuriyeti|Rio de Janeiro Protokolu ile Ekvador, tartismali Amazon topr ;; 1942-01-28||Rio Konferansı: Brezilya, Peru, Ekvador, Paraguay ve Uruguay
+1938-07-21	sinir-degisimi	Amerika	145	Bolivia	-105300	YAKIN	bolivya-cumhuriyeti	VAR	1	0	UYUMLU(0g)	1938-07-21||Chaco Barış Antlaşması Buenos Aires'te imzalandı
+1938-07-21	sinir-degisimi	Amerika	150	Paraguay	105299	OTO	paraguay-cumhuriyeti	YOK	1	0	UYUMLU(0g)	1938-07-21||Chaco Barış Antlaşması Buenos Aires'te imzalandı
+1934-08-15	statu-degisimi(alan=0)	Amerika	41	Haiti	0	OTO	haiti|dominik-cumhuriyeti|jamaika	YOK	1	0	UYUMLU(0g)	1934-08-15||ABD deniz piyadeleri Haiti'den çekildi; 1915'ten beri süren 
+1930-07-06	sinir-degisimi	Amerika	120	French Guyana	-70643	OTO	fransiz-guyanasi|hollanda-guyanasi|oyana-trio-halklari	YOK	0		MADDE-YOK	
+1927-05-09	statu-degisimi(alan=0)	Okyanusya	900	Australia	0	ELLE	avustralya|papua-yeni-gine-avustralya|nauru-vesayeti	VAR	1	0	UYUMLU(0g)	1927-05-09||Avustralya Parlamentosu yeni başkent Canberra'da toplandı
+1922-03-24	sinir-degisimi	Amerika	100	Colombia	41820	OTO	kolombiya-cumhuriyeti	YOK	0		MADDE-YOK	
+1922-03-24	sinir-degisimi	Amerika	135	Peru	-41820	YAKIN	peru-cumhuriyeti	VAR	0		MADDE-YOK	
+1920-12-17	statu-degisimi(alan=0)	Okyanusya	911	Papua	0	BOS		YOK	0		MADDE-YOK	
+1920-06-28	sinir-degisimi	Okyanusya	912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	9456	BOS		YOK	0		MADDE-YOK	
+1915-07-05	statu-degisimi(alan=0)	Amerika	41	Haiti	0	OTO	haiti|dominik-cumhuriyeti	YOK	0		MADDE-YOK	
+1914-11-11	statu-degisimi(alan=0)	Okyanusya	912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	0	BOS		YOK	0		MADDE-YOK	
+1910-01-01	statu-degisimi(alan=0)	Okyanusya	912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	0	BOS		YOK	0		MADDE-YOK	
+1909-07-09	sinir-degisimi	Amerika	135	Peru	-31490	YAKIN	peru-cumhuriyeti	VAR	0		MADDE-YOK	
+1909-07-09	sinir-degisimi	Amerika	140	Brazil	34800	ELLE	brezilya-cumhuriyeti	VAR	0		MADDE-YOK	
+1909-07-09	sinir-degisimi	Amerika	145	Bolivia	-3300	YAKIN	bolivya-cumhuriyeti	VAR	0		MADDE-YOK	
+1907-09-01	statu-degisimi(alan=0)	Okyanusya	920	New Zealand	0	ELLE	yeni-zelanda	VAR	1	25	FARKLI(+25g)	1907-09-26||Yeni Zelanda Dominyon statüsü kazandı
+1905-11-16	statu-degisimi(alan=0)	Okyanusya	911	Papua	0	BOS		YOK	0		MADDE-YOK	
+1903-11-17	sinir-degisimi	Amerika	140	Brazil	125400	ELLE	brezilya-cumhuriyeti	VAR	0		MADDE-YOK	
+1903-11-17	sinir-degisimi	Amerika	145	Bolivia	-125400	YAKIN	bolivya-cumhuriyeti	VAR	0		MADDE-YOK	
+1903-11-03	olusum	Amerika	95	Panama		OTO	panama-cumhuriyeti|kosta-rika-cumhuriyeti|panama-kanali-bolgesi	YOK	0		MADDE-YOK	
+1903-11-03	sinir-degisimi	Amerika	100	Colombia	-74110	OTO	kolombiya-cumhuriyeti	YOK	0		MADDE-YOK	
+1903-05-19	olusum	Okyanusya	960	French Polynesia		BOS		YOK	0		MADDE-YOK	
+1902-11-20	sinir-degisimi	Amerika	155	Chile	44681	ELLE	sili-cumhuriyeti	VAR	0		MADDE-YOK	
+1902-11-20	sinir-degisimi	Amerika	160	Argentina	-44680	ELLE	arjantin-cumhuriyeti	VAR	0		MADDE-YOK	
+1902-05-20	statu-degisimi(alan=0)	Amerika	40	Cuba	0	ELLE	kuba-cumhuriyeti	VAR	0		MADDE-YOK	
+1901-01-01	olusum	Okyanusya	900	Australia		ELLE	avustralya	VAR	1	0	UYUMLU(0g)	1901-01-01||Avustralya Milletler Topluluğu (federasyon) ilan edildi
+1900-12-31	bitis	Okyanusya	901	New South Wales		YAKIN	ingiltere|yeni-guney-galler|van-diemens-land|bati-avustralya|guney-avustralya|viktorya-kolonisi|queensland|kuzey-bolgesi-sa|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz	VAR	1	1	UYUMLU(+1g)	1901-01-01||Avustralya Milletler Topluluğu (federasyon) ilan edildi
+1900-12-31	bitis	Okyanusya	902	Western Australia		OTO	bati-avustralya|pilbara-murchison-aborijin	YOK	1	1	UYUMLU(+1g)	1901-01-01||Avustralya Milletler Topluluğu (federasyon) ilan edildi
+1900-12-31	bitis	Okyanusya	903	South Australia		YAKIN	guney-avustralya|viktorya-kolonisi	VAR	1	1	UYUMLU(+1g)	1901-01-01||Avustralya Milletler Topluluğu (federasyon) ilan edildi
+1900-12-31	bitis	Okyanusya	904	Victoria		OTO	viktorya-kolonisi|tazmanya-aborijinleri|van-diemens-land	YOK	2	1	UYUMLU(+1g)	1901-01-01||Avustralya Milletler Topluluğu (federasyon) ilan edildi ;; 1901-01-22||Victoria öldü, VII. Edward tahta çıktı
+1900-12-31	bitis	Okyanusya	905	Queensland		BOS		YOK	0		MADDE-YOK	
+1900-12-31	bitis	Okyanusya	906	Tasmania		YAKIN	van-diemens-land|tazmanya-aborijinleri	VAR	1	1	UYUMLU(+1g)	1901-01-01||Avustralya Milletler Topluluğu (federasyon) ilan edildi
+1900-01-01	statu-degisimi(alan=0)	Okyanusya	912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	0	BOS		YOK	0		MADDE-YOK	
+1899-11-14	sinir-degisimi	Okyanusya	940	Solomon Islands	7220	BOS		YOK	0		MADDE-YOK	
+1899-03-24	sinir-degisimi	Amerika	155	Chile	-47293	ELLE	sili-cumhuriyeti	VAR	0		MADDE-YOK	
+1899-03-24	sinir-degisimi	Amerika	160	Argentina	47290	ELLE	arjantin-cumhuriyeti	VAR	0		MADDE-YOK	
+1898-12-10	statu-degisimi(alan=0)	Amerika	6	Puerto Rico	0	ELLE	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri|danimarka-bati-hint	VAR	1	22	FARKLI(+22g)	1899-01-01||İspanyol egemenliği Küba'da sona erdi, ABD askerî yönetimi b
+1898-12-10	statu-degisimi(alan=0)	Amerika	40	Cuba	0	ELLE	kuba	VAR	0		MADDE-YOK	
+1898-07-06	olusum	Amerika	4	Hawaii		ELLE	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri|hawaii-cumhuriyeti	VAR	0		MADDE-YOK	
+1893-03-15	olusum	Okyanusya	940	Solomon Islands		BOS		YOK	0		MADDE-YOK	
+1891-01-01	statu-degisimi(alan=0)	Okyanusya	912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	0	BOS		YOK	0		MADDE-YOK	
+1888-01-01	statu-degisimi(alan=0)	Okyanusya	911	Papua	0	BOS		YOK	0		MADDE-YOK	

@@ -1,0 +1,30 @@
+--- a/arac/uret_petek.py
++++ b/arac/uret_petek.py
+@@ -5885,6 +5885,9 @@
+ # İbrail'e giden toprağı tutuyordu. Bayrak açıkken `kur > gün` olan yerleşim sahibi
+ # yazılı olmasa da devredilir. Env değişkeni önbellek tuzuna girer.
+ MOTOR_KUR_DEVIR = os.environ.get("MOTOR_KUR_DEVIR") == "1"
++# 📌 post-it #376 (Belgrad güneyi dama tahtası): devir penceresinde ölü grubun DIŞINDAKİ hücreyi
++# en büyük indeksli komşuyla değil, ızgaranın o günkü gerçek sahibiyle etiketler.
++MOTOR_DEVIR_ETIKET = os.environ.get("MOTOR_DEVIR_ETIKET") == "1"
+ 
+ 
+ def devir_kumesi(g):
+@@ -6433,7 +6436,16 @@
+                 _i1 = min(_kvnx, int(_gi.max()) + 4)
+                 _L = _np.full((_j1 - _j0, _i1 - _i0), -1, dtype=_np.int32)
+                 _L[_gj - _j0, _gi - _i0] = _gY
+-                for _ in range(3):        # kıyı hücresine taş: gerçek kıyıyı alan keser
++                if MOTOR_DEVIR_ETIKET:    # #376: önce ızgaranın o günkü sahibi, sonra en yakın etiket
++                    _tam = _YR_SAHIP[_j0:_j1, _i0:_i1].copy()
++                    _tj, _ti = _np.divmod(_yr_D, _kvnx)
++                    _ok = (_tj >= _j0) & (_tj < _j1) & (_ti >= _i0) & (_ti < _i1)
++                    _tam[_tj[_ok] - _j0, _ti[_ok] - _i0] = _yr_Y[_ok]
++                    _L = _np.where((_L == -1) & (_tam >= 0), _tam, _L)
++                    if (_L == -1).any() and (_L != -1).any():
++                        _uz, _ix = _ndi.distance_transform_edt(_L == -1, return_indices=True)
++                        _L = _np.where((_L == -1) & (_uz <= 4.3), _L[tuple(_ix)], _L)
++                for _ in range(0 if MOTOR_DEVIR_ETIKET else 3):  # kıyı hücresine taş: gerçek kıyıyı alan keser
+                     _bos = _L == -1
+                     if not _bos.any():
+                         break
