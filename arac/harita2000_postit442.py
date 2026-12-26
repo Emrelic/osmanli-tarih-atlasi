@@ -62,8 +62,6 @@ def kayit(kid, a, b, f, coords, not_):
 def hatlar(N):
     out = []
     for kid, na, nb, ta, tb, f in [
-        ("p442-at-hu", "Austria", "Hungary", "avusturya-ikinci-cumhuriyet", "macaristan-naiplik", "1945-04-27"),
-        ("p442-sk-hu", "Slovakia", "Hungary", "slovakya", "macaristan-naiplik", "1993-01-01"),
         ("p462-eh-mr", "Western Sahara", "Mauritania", "sahra-arap-demokratik-cumhuriyeti", "moritanya", "1976-02-27"),
         ("p462-eh-dz", "Western Sahara", "Algeria", "sahra-arap-demokratik-cumhuriyeti", "cezayir", "1976-02-27"),
     ]:
@@ -93,10 +91,10 @@ def transdinyester(N):
 
 # (GeoNames ulke, ad, atlasta ad, devlet, baslangic, not no)
 AT, CZ, SK = ("avusturya-ikinci-cumhuriyet", "1945-04-27"), ("cekya", "1993-01-01"), ("slovakya", "1993-01-01")
-DE, HU = ("almanya-birlesik", "1990-10-03"), ("macaristan-naiplik", "1947-02-10")
+DE, HU = ("almanya-birlesik", "1990-10-03"), ("macaristan-cumhuriyeti", "1989-10-23")
 MD, UA = ("moldova", "1991-08-27"), ("ukrayna", "1991-08-24")
 TD = ("transdinyester", "1990-09-02")
-DZ, TN = ("cezayir", "1962-07-05"), ("tunus", "1956-03-20")
+DZ, TN = ("cezayir", "1962-07-05"), ("tunus", "1957-07-25")
 MR, ML = ("moritanya", "1960-11-28"), ("mali", "1960-09-22")
 
 NOKTA = [
@@ -149,6 +147,8 @@ def noktalar(N, yollar):
             sorun.append("bulunamadi: %s %s" % (cc, ad))
             continue
         lat, lon, gid, _ = bulunan[(cc, ad)]
+        if ad == "Nouâmghâr":  # GeoNames noktasi NE 10m kara disinda (~90 m); ~1,5 km iceri alindi
+            lon = -16.5000
         if not N[NE_ADI[cc]].buffer(0.005).contains(Point(lon, lat)):
             sorun.append("NE ulke disi: %s %s" % (cc, ad))
             continue

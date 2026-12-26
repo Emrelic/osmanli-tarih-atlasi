@@ -2574,6 +2574,6 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 
 ## Post-it #442-#445 #462 #463 (27.12.2026, grup avrupa-sinir-2000, dal postit-442)
 
-- [ ] P442-1 (#442/#443/#444, MOTOR): yayındaki koşuda sınır çizgisini aşan küçük kopuk parçalar ölçüldü (Korneuburg'da Avusturya içinde 34 km² Slovakya; Almanya içinde 11 km² kopuk parça; ~4 km² Avusturya parçası). Motor dosyasına dokunulmadı. EMRE KARARI BEKLİYOR: Opus oturumunda motor düzeltmesi.
+- [ ] P442-1 (#442/#443/#444, MOTOR): yayındaki koşuda sınır çizgisini aşan küçük kopuk parçalar ölçüldü (Korneuburg'da Avusturya içinde 34 km² Slovakya; Almanya içinde 11 km² kopuk parça; ~4 km² Avusturya parçası). Motor dosyasına dokunulmadı. KARAR (#442 yorumu, 27.12): önce yeni noktalarla koşu görülecek; parça kalırsa motor düzeltmesi açılacak. #443 güneyindeki Macaristan taşmasının nedeni belirlenemedi (hatlar atlasta zaten var).
 - [ ] P442-2 (#445): Moldova–Transdinyester fiilî Dinyester hattı yazılmadı (NE'de yok); Bender'in 1992 sonrası fiilî idaresi akademik kaynaktan DOĞRULANMADI (atlasta Moldova, değiştirilmedi).
 - [ ] P442-3 (#462/#463): yeni hatların antlaşma metinleri OKUNMADI; NE çizgisi CShapes ile ÖLÇÜLMEDİ; Transdinyester kesim uçları yaklaşık. Haritada etki koşu bekliyor (süren 1226 koşusu bu dalı içermez). denetle/paketle/surum_damgala KASA kapısında.
