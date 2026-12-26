@@ -391,6 +391,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-KASA-1223-17 | 23.12 | KASA (lozan-parca3-emrelic-1223) | **KOŞU ÖNCESİ ŞART: yerlesimler_sinir_guney.js üreteci isg: kopyalamıyor** | Lozan yamasında 6 kayıt (liste: EMRELIC LOZAN-PARCA1.md) üretilmiş dosyada elle isg: aldı; üreteç yeniden koşarsa ezilir. Yeni koşudan ÖNCE üreteç düzeltilir ya da 6 kayıt elle yazılan girdiye taşınır; çözülmeden koşu başlamaz (MACAIR 23.12; koşuyu Emre başlatır). | AÇIK |
 | B-KASA-1223-18 | 23.12 | KASA (guney-arabistan-emrelic-1223) | **KOŞU ÖNCESİ ŞART: Güney Arabistan künyesi arac/renkler.py BOYALAR'ı değiştirir (motor tuzu)** | Dal yalnız yeni koşudan önce ve koşu sürmezken main'e girer; kapıda --tuz-onay gerekir. Dal ucu EMRELIC'ten bekleniyor. | AÇIK |
 
+| C-HATYASLAMA-1225 | 25.12 | hat-yaslama-1886-2000 | **Hat yaslama: yapılmayanlar** (rapor `denetim/HAT-YASLAMA-1886-2000-1225.md`, araç `denetim/HAT-YASLAMA-1225/olc.js`) | ① 1900/1920/1975/2000 kesitleri ölçülmedi (tarayıcı sekmesi çok kesitte belleği doldurup çöker; kesit başına ~2 dk, her kesit ayrı sayfa yüklemesiyle) ② `js/d_katman.js` yaslama: üçlü nokta (#269), ince şerit (#244), koridor (#261) ölçülmedi/yapılmadı ③ Ç2 (alt-hücre bisektör) gerekli mi: devir etiketi koşusu bitince "0,05° ızgarada köşe oranı" ölçülüp karar ④ S3 yanlış-yaka Afrika sömürge hatları (1914 %17, 1960 %9,6) yerleşim `s:` zinciriyle sınanmadı ⑤ koşu sonrası aynı kesitlerde `olc.js` ile yeniden ölç (hedef doğru ≥%85, yanlış ≤%3) | koşu sonrası ölçüm; JS işi için oturum | AÇIK |
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
