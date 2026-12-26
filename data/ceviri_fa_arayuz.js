@@ -154,6 +154,7 @@ Ceviri.ekle("fa","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# اکتبر # (روز تسلیم سمندریه؛ روز بلگراد در منبع نیست)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# اکتبر # (TDV 'beyrut': اشغال منطقه به دست نیروهای فرانسوی). برخی منابع پیاده شدن را # اکتبر می‌دهند. طرابلس شام 'اکتبر #' (TDV، بدون روز).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# اکتبر # (TDV: # اکتبر — تقویم قدیم)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["# اکتبر # (عقب‌نشینی یونان # سپتامبر #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# اکتبر # (روز: Bilgili #، BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# اکتبر # (امضا # اکتبر)", "ae3dee2a"],
 "# Ekim # (isyan #-# Ekim)":["# اکتبر # (شورش #-# اکتبر)", "f1ad5013"],

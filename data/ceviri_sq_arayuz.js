@@ -153,6 +153,7 @@ Ceviri.ekle("sq","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# tetor # (dita e dorëzimit të Smederevës; dita e Beogradit MUNGON te burimi)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# tetor # (TDV 'beyrut': pushtimi i zonës nga forcat franceze). Disa burime japin zbarkimin më # tetor. Tripoli i Libanit 'tetor #' (TDV, pa ditë).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# tetor # (TDV: # tetor — kalendari i vjetër)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["# tetor # (tërheqja greke # shtator #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# tetor # (dita: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# tetor # (nënshkrimi # tetor)", "ae3dee2a"],
 "# Ekim # (konsilin ilk oturumu)":["# tetor # (seanca e parë e koncilit)", "db587f80"],

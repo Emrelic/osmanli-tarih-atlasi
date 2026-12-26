@@ -1,6 +1,10 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1258-01-01:2":{"b": ["Maraş was left to the Armenians", "6161f1a5"], "d": ["ʿImād al-Dīn of the family of Ḥusām al-Dīn, finding no support, abandoned Maraş to the Armenians of Cilicia.", "9ea1e7ff"]},
+"OLAYLAR_T5_1000A:1258-01-01:3":{"b": ["Wasit passed to Ilkhanid rule", "fbdf83fc"], "d": ["With the Ilkhanids' seizure of Iraq, Wasit came under their administration.", "5f4aee6b"]},
+"OLAYLAR_T5_1000A:1258-02-10:0":{"b": ["The Mongols took Baghdad; the end of the Abbasid caliphate", "41c34bd4"], "d": ["The Mongols under Hülegü's command attacked Baghdad and Caliph al-Mustaʿṣim surrendered; the city passed to Ilkhanid rule.", "1c979d91"]},
+"OLAYLAR_T5_1000A:1262-01-01:0":{"b": ["The Mongols took Mosul, the Luʾluʾid dynasty came to an end", "035d0121"], "d": ["Mosul of al-Malik al-Ṣāliḥ Ismāʿīl, who had sided with Baybars, suffered Mongol destruction, and he himself was killed in Hülegü's presence.", "69cc41a9"]},
 "OLAYLAR_T5_1000B:1069-10-20:0":{"b": ["The Meccan khutba was changed from the Fatimids to the Abbasid caliph and Sultan Alp Arslan", "df951887"], "d": ["When supplies did not arrive because of the famine in Egypt, the Emir of Mecca Abu Hashim Muhammad b. Ja'far had the khutba read in the name of the Abbasid Caliph al-Qa'im bi-Amr Allah and the Seljuk Sultan Alp Arslan; Mecca passed to the suzerainty of the Great Seljuks.", "c8a5b1f7"]},
 "OLAYLAR_T5_1000B:1075-01-01:0":{"b": ["Atsız b. Uvak took Damascus", "8eea047f"], "d": ["Atsız seized Syria and had the khutba read in the name of the Abbasid caliph and Malik-Shah.", "1de51f0c"]},
 "OLAYLAR_T5_1000B:1076-01-01:0":{"b": ["The emir of Mecca, Abū Hāshim, again had the khutba read in the name of the Fatimid caliph", "85b6c0c0"], "d": ["Despite Malik-Shah's efforts to consolidate Sunni influence, the emir of Mecca began again to have the khutba read in the name of the Fatimids; Mecca returned to Fatimid suzerainty.", "a7ec64c5"]},

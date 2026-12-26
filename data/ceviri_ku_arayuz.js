@@ -153,6 +153,7 @@ Ceviri.ekle("ku","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# Cotmeh # (roja teslîma Semendireyê; roja Belgradê di çavkaniyê de TUNE ye)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# Cotmeh # (TDV 'beyrut': dagirkirina herêmê ji aliyê hêzên fransî ve). Hin çavkanî derketina bejahiyê # Cotmeh didin. Trablusşam 'Cotmeh #' (TDV, roj tune).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# Cotmeh # (TDV: # Cotmeh — salnameya kevn)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["# Cotmeh # (vekişîna Yewnanî # Îlon #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# Cotmeh # (roj: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# Cotmeh # (îmze # Cotmeh)", "ae3dee2a"],
 "# Ekim # (konsilin ilk oturumu)":["# Cotmeh # (rûniştina yekem a konsîlê)", "db587f80"],

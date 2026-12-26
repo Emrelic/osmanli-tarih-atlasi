@@ -153,6 +153,7 @@ Ceviri.ekle("ko","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["10월 #일, #년 (스메데레보 항복일; 베오그라드의 날짜는 사료에 없음)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["10월 #일, #년 (TDV 'beyrut': 프랑스군의 해당 지역 점령). 일부 사료는 상륙일을 10월 #일로 제시함. 트리폴리(레바논)는 '#년 10월' (TDV, 날짜 없음).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["10월 #일, #년 (TDV: 10월 #일 — 구력)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["#2년 10월 #1일 (그리스군 철수 #4년 9월 #3일)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["10월 #일, #년 (날짜: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["10월 #일, #년 (서명 10월 #일)", "ae3dee2a"],
 "# Ekim # (konsilin ilk oturumu)":["10월 #일, #년 (공의회 제1차 회기)", "db587f80"],

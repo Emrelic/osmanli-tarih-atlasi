@@ -1,6 +1,11 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1233-01-01:1":{"b": ["Badr ad-Din Lu'lu' sułtanem Mosulu", "73268628"], "d": ["Po śmierci ostatniego atabega zengidzkiego Badr ad-Din Lu'lu' został ogłoszony przez kalifa sułtanem. (Rabi al-awwal 631 / grudzień 1233; przyjęto tu tylko rok.)", "182be408"]},
+"OLAYLAR_T5_1000A:1234-08-01:0":{"b": ["Seldżucy zajęli Harput", "3b9391eb"], "d": ["Wojska Alâeddina Keykubada po dwudziestoczterodniowym oblężeniu przejęły twierdzę Harput; Artukidzi z Harputu dobiegli końca.", "1ae6c0d9"]},
+"OLAYLAR_T5_1000A:1240-07-23:0":{"b": ["Gıyâseddin Keyhusrev II zdobył Amid", "c37c3b04"], "d": ["Sułtan Seldżuków anatolijskich Gıyâseddin Keyhusrev II odebrał Amid Ajjubidom.", "f8a0cc8c"]},
+"OLAYLAR_T5_1000A:1253-01-01:0":{"b": ["Möngke Chan mianował İftihârüddina namiestnikiem Kazwinu", "fc650d13"], "d": ["Wielki Chan Mongołów Möngke mianował namiestnika w Kazwinie; rozpoczął się okres İftihârich.", "c042dadd"]},
+"OLAYLAR_T5_1000A:1256-01-01:0":{"b": ["Przybycie Hulagu: Kazwin i Nachiczewan przeszły pod władzę Ilchanidów", "24673608"], "d": ["Wraz z przybyciem Hulagu do Iranu zarząd mongolski przeszedł na państwo Ilchanidów; Kazwin i Nachiczewan znalazły się pod władzą Ilchanidów (użyta data nie jest dniem podanym w źródle). W Szirwanie (Baku, Szamacha) inwazja mongolska przyniosła ciężkie zniszczenia, lecz Szirwanszahowie przetrwali jako lokalna dynastia; na mapie te dwa miejsca są pokazane w kolorze Szirwanszahów.", "9842fe68"]},
 "OLAYLAR_T5_1000A:1257-01-01:0":{"b": ["Mongołowie zajęli Tikrit", "60af2df0"], "d": ["Podczas inwazji mongolskiej Tikrit został zajęty i splądrowany; miasto wyszło spod władzy abbasydzkiej.", "1a51fdd7"]},
 "OLAYLAR_T5_1000A:1257-03-27:0":{"b": ["Hulagu wyruszył z Hamadanu na Bagdad", "5f0c77b5"], "d": ["Hulagu wyruszył z Hamadanu, gdzie znajdował się jego tabor, na wyprawę przeciw Bagdadowi (świadectwo władzy Ilchanidów).", "303cbae8"]},
 "OLAYLAR_T5_1000A:1258-01-01:0":{"b": ["Bogatimur zajął Kufę i Basrę", "dec82b4e"], "d": ["Wojska mongolskie pod dowództwem Bogatimura zajęły Kufę, Wasit i Basrę.", "10fd1496"]},

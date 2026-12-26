@@ -153,6 +153,7 @@ Ceviri.ekle("uk","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# жовтня # (день здачі Смедерева; дня для Белграда в джерелі НЕМАЄ)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# жовтня # (TDV 'beyrut': окупація регіону французькими військами). Деякі джерела датують висадку # жовтня. Триполі — «жовтень #» (TDV, без дня).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# жовтня # (TDV: # жовтня — за старим стилем)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["# жовтня # (відхід греків # вересня #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# жовтня # (день: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# жовтня # (підписання # жовтня)", "ae3dee2a"],
 "# Ekim # (konsilin ilk oturumu)":["# жовтня # (перше засідання собору)", "db587f80"],

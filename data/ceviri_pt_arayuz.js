@@ -157,6 +157,7 @@ Ceviri.ekle("pt","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# de outubro de # (dia da rendição de Semendire; o dia de Belgrado NÃO consta da fonte)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# de outubro de # (TDV «beyrut»: ocupação da região pelas forças francesas). Algumas fontes dão o desembarque em # de outubro. Trípoli da Síria «outubro de #» (TDV, sem dia).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# de outubro de # (TDV: # de outubro — calendário antigo)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["# de outubro de # (retirada grega: # de setembro de #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# de outubro de # (dia: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# de outubro de # (assinatura a # de outubro)", "ae3dee2a"],
 "# Ekim # (isyan #-# Ekim)":["# de outubro de # (revolta de #-# de outubro)", "f1ad5013"],

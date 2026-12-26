@@ -154,6 +154,7 @@ Ceviri.ekle("zh","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["10月#日，#年（斯梅代雷沃的移交日；贝尔格莱德的日期史料无载）", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["10月#日，#年（TDV“贝鲁特”条目：法军占领该地区）。部分史料称登陆日为10月#日。的黎波里作“#年10月”（TDV，无具体日期）。", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["10月#日，#年（TDV：10月#日——旧历）", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["#2年10月#1日（希腊撤军：#4年9月#3日）", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["10月#日，#年（日期：比尔吉利 #，BOA MD #）", "882554a5"],
 "# Ekim # (imza # Ekim)":["10月#日，#年（签字于10月#日）", "ae3dee2a"],
 "# Ekim # (isyan #-# Ekim)":["10月#日，#年（叛乱于10月#—#日）", "f1ad5013"],

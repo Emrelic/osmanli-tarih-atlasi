@@ -154,6 +154,7 @@ Ceviri.ekle("pl","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# października # (dzień kapitulacji Smedereva; dnia Belgradu BRAK w źródle)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# października # (TDV «beyrut»: zajęcie regionu przez siły francuskie). Niektóre źródła podają lądowanie # października. Trypolis — «październik #» (TDV, bez dnia).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# października # (TDV: # października — stary kalendarz)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["# października # (wycofanie Greków # września #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# października # (dzień: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# października # (podpis # października)", "ae3dee2a"],
 "# Ekim # (isyan #-# Ekim)":["# października # (bunt #-# października)", "f1ad5013"],

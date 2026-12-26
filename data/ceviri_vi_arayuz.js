@@ -153,6 +153,7 @@ Ceviri.ekle("vi","arayuz",{
 "# Ekim # (Semendire'nin teslim günü; Belgrad'ın günü kaynakta YOK)":["# tháng 10 năm # (ngày Smederevo đầu hàng; nguồn KHÔNG ghi ngày của Belgrade)", "b74f5d8b"],
 "# Ekim # (TDV 'beyrut': Fransız kuvvetlerinin bölgeyi işgali). Bazı kaynaklar karaya çıkışı # Ekim verir. Trablusşam 'Ekim #' (TDV, gün yok).":["# tháng 10 năm # (TDV 'beyrut': quân Pháp chiếm đóng khu vực). Một số nguồn ghi ngày đổ bộ là # tháng 10. Tripoli 'tháng 10 năm #' (TDV, không có ngày).", "70b40163"],
 "# Ekim # (TDV: # Ekim — eski takvim)":["# tháng 10 năm # (TDV: # tháng 10 — lịch cũ)", "fb5b833f"],
+"# Ekim # (Yunan çekilişi # Eylül #)":["Ngày # tháng 10 năm # (Hy Lạp rút quân ngày # tháng 9 năm #)", "4a285751"],
 "# Ekim # (gün: Bilgili #, BOA MD #)":["# tháng 10 năm # (ngày: Bilgili #, BOA MD #)", "882554a5"],
 "# Ekim # (imza # Ekim)":["# tháng 10 năm # (ký kết ngày # tháng 10)", "ae3dee2a"],
 "# Ekim # (konsilin ilk oturumu)":["# tháng 10 năm # (phiên họp đầu tiên của công đồng)", "db587f80"],
