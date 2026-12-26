@@ -30,3 +30,9 @@
 - KASA demet20 main'de (origin/main 295f486e7).
 - Eski 26 ve 25 açık sözlerini bildirdi; altlarında süren iş (dağıtıcı, koşu) bitene kadar arşivlenmez.
 - Hat yaslama (e4e510844) Emre'nin koşu kararını bekliyor. Post-it dağıtıcı 4 grup için onay bekliyor (13 sahipsiz not).
+
+## Güncelleme 22:15 — Emre: biteni emekli et, biteni olmayanı üstlen; post-it dağıtıcısı SÜREKLİ oturum
+- Ek emekli (6): eski #404-#408 oturumları (işi yeni Asya yürütücüsünde), postit-371.
+- Yeni koordinatöre geçiş istendi (detach_session, cevap bekleniyor): dağıtıcı (eski 26'dan); koşu, hat yaslama, yayın dalı (eski 25'ten). Cevap gelince eski 26 arşivlenir.
+- Takipçi ve altındaki açık notlu post-it oturumları (#295 #377-380 #382 #383 #387 #389-392): aynı worktree'yi paylaştıkları için taşınamaz; arşivlenirse hepsi arşivlenir. Bu yüzden takipçi ve eski 25 arşivlenmez.
+- postit-404 dalı (worktree postit-404): 2 commit itilmemiş, Asya yürütücüsünde.
