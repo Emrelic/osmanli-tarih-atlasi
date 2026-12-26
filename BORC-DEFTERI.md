@@ -30,6 +30,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
+- [ ] DEVIR-2612-3 (26.12.2026, Emre kararı bekliyor): UMIT'te locked umit-bati-afrika-1221 worktree'si (483 dosya, origin yedek dalıyla fark 0) silinsin mi?
+- [ ] DEVIR-2612-4 (26.12.2026, Emre kararı bekliyor): LAB'da lab-teyit2-1216-* dal/worktree silme izni (öneri: dallar kalsın, yalnız bitmiş worktree kalksın).
 - [ ] DEVIR-2612 (26.12.2026, MACAIR 26): tam devirde uzaktan açma KASA/HAVVA/UMIT/EMRELIC'te 'Permission denied (publickey)' (Mac'te SSH anahtarı yüklü değil). Emre: ssh-add --apple-use-keychain ~/.ssh/id_ed25519. LAB atlas dışı. UMIT 25 çevrimdışı. 19:12 ikinci deneme de başarısız: sunucu anahtarı kabul ediyor, ssh-agent boş (ssh-add -l).
 - [x] DEVIR-2612-2 (26.12.2026): ek okuma dalları origin'e itildi (Emre onayı): claude/ek-okuma-teyit-1225-7995bc 5d0c6649f, claude/ek-okuma-teyit-2-1226-fe4031 b09f1e252. KASA'ya bildirildi.
 
