@@ -2867,7 +2867,7 @@ var harita = new maplibregl.Map({
         //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
         //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
         //    hangisi geçerli olursa olsun ihlal doğmuyor.
-        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
+        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Kıyı çizgisi: © OpenStreetMap katkıcıları (ODbL 1.0) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
       }
     },
     layers: [
@@ -2883,6 +2883,7 @@ var harita = new maplibregl.Map({
   // `atifKontrol`de tutulsun diye; davranışı orada anlatılıyor).
   attributionControl: false
 });
+if (window.kiyiKur) window.kiyiKur();        // KIYI-1227 — js/kiyi.js
 
 // ═══ ARAYUZ-0082 / H-0086 + H-0087 — ATIF SATIRI (30 Eylül 2026) ═══════════
 // Emre: *"bu bilgi haritanın en başta açıldığında görünsün sonra ikinci
@@ -3199,6 +3200,7 @@ function altlikKip(kip) {
     harita.setLayoutProperty("altlik", "visibility", kip === "esri" ? "visible" : "none");
     if (kip === "esri") acikSayi++;
   }
+  if (window.kiyiRenk) window.kiyiRenk();
   var rozet = document.getElementById("kat-sayi-altlik");
   if (rozet) rozet.textContent = acikSayi;
   return acikSayi;
@@ -22400,7 +22402,7 @@ var KATMAN_KUMESI = [
   //    kutusuna dokun → altlik "visible" 🔴, düğme HÂLÂ "etkin".
   //    ⇒ Ayrı kova + düğmenin kutuyu SENKRONLAMASI (bkz. `altlikGoster`).
   { anahtar: "altlik", ad: "Fizikî altlık", kalip: /^altlik$/ },
-  { anahtar: "cografya", ad: "Coğrafya",  kalip: /^(zemin|g-)/ },
+  { anahtar: "cografya", ad: "Coğrafya",  kalip: /^(zemin|g-|kiyi-)/ },
   // 🔴 HAREKÂT OKLARI KENDİ KOVASINDA — `yollar`DAN ÖNCE. 20 Eylül 2026,
   // SEFER-OK-0070 (paket 0070 H-0006). Ve bu, H-0006'nın KÖK SEBEBİ:
   //   ÖLÇÜLDÜ (denetim/ARAC-SEFER-OK-TESHIS-0070.js, headless Chrome):

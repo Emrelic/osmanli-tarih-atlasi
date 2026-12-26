@@ -1,0 +1,2 @@
+// ÜRETİLMİŞ — arac/kiyi_uret.py · kıyı: © OpenStreetMap katkıcıları (ODbL 1.0) · göl: Natural Earth
+(window.__KIYI=window.__KIYI||{})["k_11_3"]={kutu:[218453,17605,262144,56264],su:"AhAKqtUaipMCAIbcBNaqBQAAhdwE1aoFAArwhB7MzwIVDRMXEAgaHg6Ehh680AIBFAsBIUFhP3BAIjAKgoYe2NACBBQNAgAVCgAI9oUeqtECAikQKBECIsDPHca/AxcMDQMPGgQTJBUOBA0HEAluLR14KQEIExgICENHEgcMDLTPHZjAAyAnCwEiAwcULRoI/q8boroEIykqCQU0",kay:"AA=="};
