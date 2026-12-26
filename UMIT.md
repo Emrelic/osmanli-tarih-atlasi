@@ -7,7 +7,7 @@ not.py liste/oku bu makinede çalışıyor (dünkü 401 okuma için geçmiş; ya
 - umit-bati-afrika-1221 (locked, dal harita-gezi-umit-2212): 483 dosya indekste; indeks = origin/yedek-umit-2412/umit-bati-afrika-1221 (fark 0). Sahibi: Emre kararı (sil / incele).
 - ekokuma-teyit-umit-2212: 49 "M" dosya, satır sonu dışında fark 0.
 - harita-gezi-tara-umit (olay-harita-umit-2212, 3e6e29f44): temiz, uzakta var, HEAD main'de değil.
-- kron-capraz-umit, umit-kron-bosluk-1219, umit-kunye-dalga3-2312: temiz, HEAD main'de; kaldırılabilir (kaldırılmadı).
+- kron-capraz-umit, umit-kron-bosluk-1219, umit-kunye-dalga3-2312: KALDIRILDI (26.12, temiz, HEAD main'de, süreç 0; dallar duruyor).
 - abd125'ten devir cevabı gelmemişti: #357/#360 artık havva-bosluk1914'te, #358/#359 açık not listesinde yok; #357-360 borç satırları main'de var (BORC-DEFTERI ~1986-2002). Künye dalga 3 ve harita-gezi işinin içerikçe bitip bitmediği ölçülmedi.
 ## Yapılacak
 GENEL planında UMIT'e görev yok; görev bekleniyor (yoksa emekli).
