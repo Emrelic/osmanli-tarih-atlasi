@@ -1,11 +1,11 @@
-# KASA raporu — 26.12 — KASA 25 ARALIK
-## Yapılan (main dcf91269; denetle 0, denetle_yayin 0)
-Bugünün hazır dalları, iki dolgu paketi (çağlara bölme, Ç1 hat-dayama), post-it 291/294/371/373/385-400 dalları, 75 eski rapor dalı.
-## Yapılmakta / yarım
-Yok; kapı boş.
+# KASA raporu — 26.12 19:20 — KASA 26 ARALIK (devir alan; oturum listede "Makine KASA koordinatör devri [3f4e8f]")
+## Yapılan (dal + commit)
+Devir okundu, ölçüldü. origin/main dcf912693. İçerik/kapı işi yapılmadı.
+## Yapılmakta / yarım (neden, nerede, sahip, bitiş koşulu)
+Push kapısı: demet19 (defter-mac-2612 + ek-okuma-teyit-2; dal kapi-demet19-kasa25 @32859f95f1, itilmemiş). Sahip KASA 25 ARALIK; bitiş: main'e push + geri okuma. Devralan kapıya dokunmuyor; KASA 25'e devir mesajı gitti, cevap bekleniyor.
 ## Yapılacak
-124 eski dal (veri/kod/defter): Emre kararı bekliyor. postit-291-295-2212 çatışıyor, yerine postit-291-yeni girdi. postit-387 (eski) yerine postit-387-temiz girdi.
+KASA 25 bitince: main'i doğrula, sonra emeklilik. Eski KASA devir oturumları ([1394e1] [ffbbac] [aa9702]) kapatılacak.
 ## Emre'den beklenen
-124 eski dal kararı. KASA GitHub token 401 (not.py okuyamıyor).
+124 eski dal kararı; KASA GitHub token (401, KASA 25 raporundan). Bu oturumda ad/Remote Control/arşiv aracı yok: elle.
 ## Ölçülemeyen
-Dolgu ve yeni noktalar tarayıcıda görülmedi. Canlı site son push için henüz güncellenmemişti. Haritaya yeni noktalar MAC koşusundan sonra yansır.
+Haftalık kullanım (araç yok; GENEL 19:13: %12). Oturum arşiv durumları. Canlı site tarayıcıda görülmedi.
