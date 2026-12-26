@@ -1671,3 +1671,10 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Moritanya–Polisario 1979-08-10. GUN 26.12.2026 EMRELIC: 5 -> 10 Agustos 1979. BM A/34/427-S/13503 Ek I anlasma metni 'signed at Algiers on 10 August 1979'; A. Kalicka-Mikolajczyk, Opole Studies in Administration and Law 18/4 (2020). 5 Agustos'u UCDP catisma sayfasi verir (UCDP anlasma kaydi 10 Agustos).
 - Güney Lübnan 2000-05-24. GUN 26.12.2026 EMRELIC: 25 -> 24 Mayis 2000. BM A/54/890-S/2000/512 (Israil mektubu, s.1); S/2000/718; A. R. Norton, 'Hizrallah and the Israeli Withdrawal from Southern Lebanon', Warfare in the Middle East since 1945, Routledge 2008 (yalniz ozet okundu). 25 Mayis: Barak'in Knesset konusmasi.
 - Ayrı borç: Fas'ın Tiris el-Garbiyye'yi fiilen devralışı 11-14 Ağustos 1979 (m-018772 metni); atlas kırılması anlaşma gününde kaldı.
+
+## Karabağ hakem araştırması (26.12.2026, EMRELIC, alt ajan okuması; veri değişmedi)
+- Şuşa: atlas 1992-05-08 KALIR. 8 Mayıs: Bardakçı Tosun 2026 (Karadeniz Araştırmaları XXIII/90), Azerbaycan Dışişleri kronolojisi, Çeliksoy 2021. 9 Mayıs: CRS IB92109 (2003), USC kronolojisi. Accord 17 (2005) "8-9 Mayıs". AÇIK, çelişki beyanlı.
+- Fuzuli (atlasta nokta yok): 23.8.1993 (BM S/26345, Azerbaycan mektubu; Azerbaycan literatürü) ↔ 20.8.1993 (HRW 1994 s.53). Nokta eklenirse çelişki ic_not'a.
+- Ağdere/Martakert: ATLAS EKSİK (1991-2000 kesintisiz daglik-karabag). Geri alınış 1993-06-28: BM S/26013 (Azerbaycan bildirisi) + HRW 1994 s.35 n.79, bağımsız. Azerbaycan'ın alışı 1992-07-04: Accord 17 s.3 + report.az (ikisi de hakemli değil; akademik teyit ZAYIF). İşlenirse 2 dönem kırılması + 2 yeni madde + çeviriler gerekir. AÇIK.
+- Hocavend (nokta Martuni kasabası): atlas 1992-05-08 için kaynak bulunamadı; 1992-10-02 ilçe anlatısıdır, kasabaya uygulanmaz. Kayıt kaynağı kendine atıf yapıyor. AÇIK.
+- Yan bulgu: data/yer_yama_zend_kacar.js:150 Şuşa'yı hâlâ 1991-2000 Azerbaycan gösteriyor (index.html/girdi/denetle atfı bulunmadı). postit-260 dalı main'de; BORC B-POSTIT260-3 "dalda" notu bayat.
