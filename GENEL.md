@@ -1,20 +1,27 @@
-# GENEL koordinatör devri (bağlam %90) — MACAIR 26 ARALIK [d92b4c] — 26.12.2026 ~21:45
+# GENEL koordinatör devri — MACAIR 26 ARALIK-B — 26.12.2026 ~21:55
+
+## Devir
+- Yeni genel koordinatör: "MACAIR 26 ARALIK-B" (local_a01ff4df). Devir bildirimi: MAC oturumları + KASA/HAVVA/EMRELIC/UMIT/LAB 26 ARALIK.
+- Eski 26 (local_6c326e8f) ve 25 (local_b5404c47) arşivlenmedi: altlarında süren iş var.
 
 ## Süren
-- TAM KOŞU Mac'te 21:06'dan beri (tam-kosu-1226, local_990e5620, ağaç ~/atlas-kosu-1226.noindex); bitiş ≈ 27.12 öğleden sonra, sonra iniş. Mac fişe takılmalı (21:12'de pilde %61). main'e motor tuzu dosyası girmesin (KASA'ya iletildi).
-- Post-it dağıtıcı local_288ad89a (boşluk/Avustralya için Emre'nin o ekrana yazması gerek); Asya yürütücüsü local_4143cc98. 25 sahipsiz not (21:12). #406, #408 Emre cevabı bekliyor. Antigravity Emre adına yorumluyor.
-- Yayın dalı hazırlığı local_356fac10 (rapor okunmadı). Eski koordinatör local_b5404c47 (needs_input).
-- Makineler: KASA/HAVVA/UMIT/EMRELIC/LAB 26 ARALIK oturumları bağlı; yeni koordinatör bunlara adını bildirmeli.
+- TAM KOŞU Mac'te (uret_petek, 21:06'dan beri, ağaç ~/atlas-kosu-1226.noindex; Mac fişte, %64). Sonra iniş (local_990e5620). Motor tuzu main'e girmez.
+- KASA kapısı demet20 (295f486e74): reform-sqlite, defter-mac, emrelic-sinir 117e34348, post-it 401-403. Sonuç bekleniyor.
+- KASA: 4 veri düzeltmesi sırada (itme onayı yine sorulacak).
+- Post-it dağıtıcı local_288ad89a; yürütücüler #404 Asya, #412 boşluk, #413 Avustralya.
 
-## Site denetimi pilotu (5/5 bitti; dallar yerel, itme onayı her makinede Emre'de)
-KASA 11 (d44da26674) · HAVVA 25 (a0f5e6266) · LAB 13 (8698cd283) · EMRELIC 19 (c4e0534f0) · UMIT 16 (36a651592) = 84 bulgu satırı. Görüntü ~76. Haftalık kullanım %13→%14 (bu aradaki bütün işler dahil). Kapsam eksik: oynatma, tek tek harita/sınır bakışı, kaynak ekleme çoğunlukla yapılmadı. Tam denetim için Emre kararı verilmedi.
+## Alt oturum çizelgesi (eski 25 ve 26'nın altı)
+- Emekli (7): #401, #402, #403, postit-320, postit-321, ek okuma teyit 1 ve 2 (commit'ler origin'de; kalan ~1.059 kart, B-EKTEYIT-1225-1).
+- Üstlenildi, süren: dağıtıcı + 3 yürütücü, koşu, hat-yaslama (durum soruldu), yayın dalı (1 itilmemiş commit, rapor okunmadı).
+- Üstlenildi, uyuyan (açık notu var, mesaj atılmadı): takipçi oturumu; #295 #377 #378 #379 #380 #382 #383 #387 #389 #390 #391 #392; 25'in #404-408 oturumları; postit-371 (not sahipsiz).
+- Arşivlenemedi: yok (denenip reddedilen yok). Uzak makinelerin eski oturumları elle arşivlenmeli (UMIT 26 emekli bildirdi).
 
-## KASA kapısında bekleyen dallar (itme onayı KASA ekranında)
-emrelic-sinir-kaynak-1226 117e34348 · defter-mac-2612 dc457f3ba · claude/reform-sqlite-olayid c7fef1dbb · post-it 401-404, 407.
+## Makineler
+- KASA kapıda. HAVVA, EMRELIC boşta, görev bekliyor. UMIT emekli. LAB: atlas işi yok; denetim-LAB-2612 8698cd283 yerel.
 
-## Emre kararları (26.12 gece)
-1) KASA 4 veri düzeltmesi: dördü de. 2) isg: yalnız günü okunmuş kaynakla. 3) 26 padişah kartı: 22.12 kuralı (UYGULANMADI, iş açılmalı). 4) Yayın dalı: rapor doğrulanınca Emre'ye bir kez daha sor. 5) umit-bati-afrika silindi; lab-teyit2 LAB'a iletildi.
-
-## Açık sorular
-- #295: Emre "sınır için yerleşim gerekmez, hukuki hatta iki renk yaslansın; milimetrik hat yok mu" dedi. Ölçüm: hatlar data/d_sinirlar_afrika_modern.js'te (mli-ner, dza-mli, dza-ner, dza-lby, lby-ner) sınıf C. Sorulan: antlaşmalardan doğrulayıp kesin sınıra yükselt (öneri) / hepsini kesin say / koşuyu bekle.
-- Karar turu kalanı: 124 eski dal, Macarca yayın; sonra efsane eşiği, çeviri göz denetimi, #369, dalga 3 künye, #387, KASA GitHub token.
+## Emre'den beklenen
+- KASA: postit-383 ve 4 düzeltmenin itme onayı; GitHub token.
+- LAB: denetim-LAB-2612 itme onayı; lab-teyit2-3r klasörü elle silme.
+- #406/#408, #295 cevapları; isg (Kuveyt/Gazze/Golan/Kıbrıs); Karabağ hakem.
+- Yayın dalı raporu doğrulanınca onay; tam site denetimi kararı; bulut "Reform 3-4" oturumu cevap bekliyor.
+- Koordinatör 26 padişah kartı kararını (22.12 kuralı) henüz uygulatmadı.
