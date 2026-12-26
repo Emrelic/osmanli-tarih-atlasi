@@ -19,6 +19,11 @@
 - UMIT, LAB: emekli (UMIT teyit etti; listeden elle arşivlenecek).
 - HAVVA'da oturum açma aracı yok: 2 yürütücüyü Emre elle açacak; #419 kucuk2000 grubunda (26 not).
 
+## Site denetimi pilotu (Emre onayı 26.12)
+- 20'şer madde: KASA Osmanlı, HAVVA İngiltere, EMRELIC Rusya, UMIT Avusturya, LAB Bizans. UMIT/LAB emekli emri geri alındı.
+- Bulgu: denetim/SITE-DENETIM-2612/<AD>.tsv, dal denetim-<AD>-2612. Başlangıç haftalık kullanım %13 (tüm modeller); bitişte fark ölçülecek.
+- Bekleyen: KASA'nın 4 veri düzeltmesi için Emre teyidi.
+
 ## Mac oturumları
 - Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
 - Arşivlenemedi: 1886-2000 hat yaslama (canlı iş / Remote Control istemcisi).
