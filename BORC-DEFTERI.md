@@ -2563,7 +2563,7 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #419 ABD–Meksika "taralı alan": `devlet` gövde verisinde sınıra dik ince dişler (abd/meksika sırayla; 1925 · 1975 · 2000 aynı, 1880 yok). Desen katmanı değil. Kaynağı (koşu 1224 gövdesi mi, parçaya yayma mı) ÖLÇÜLMEDİ; MOTOR/veri işi.
 - [ ] #420: 8 Nikaragua noktası haritaya ancak MAC koşusunda yansır; etkisi ölçülmedi. Laguna de Perlas GeoNames'te bu adla bulunamadı.
 - [ ] #421/#423: `d_sinirlar_postit423.js` 31 kesim (NE 10m); antlaşma metinleri OKUNMADI, günler beyan. Ekvador'da yanlış renk 112 → 69/506 örnek; kalanı hat şeridinin erişemediği Peru peteği (koşu/nokta işi).
-- [ ] #421: Venezuela güneyi, Guyana, Surinam boyasız alanları (33 · 29 örnek) için nokta eklenmedi.
+- [ ] #421: Güney Venezuela + Guyana 5 nokta eklendi (`yerlesimler_postit_421.js`); etkisi MAC koşusunda, ölçülmedi. Başlangıç günlerinin antlaşma metni OKUNMADI; Surinam boşluğu açık.
 - [ ] D hattı kapsamı genel kusur: `arac/harita_kesit_hat.py` CShapes eşiğini geçmeyen kesimleri sessizce düşürüyor (Bolivya–Brezilya, Paraguay–Arjantin vb. de eksik).
 - [ ] `denetle` / `paketle` / `surum_damgala` koşturulmadı (iki yeni <script> satırı ?v damgasız). Yaslama süresi tek ölçümde 26,6 sn → 47,1 sn (gizli panel, gürültülü).
 
