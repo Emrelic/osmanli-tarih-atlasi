@@ -3,7 +3,9 @@
      #/              bölümler
      #/b/<id>        bölümün konuları
      #/k/<id>        konu + iç içe cevaplar + tepkiler
-     #/yeni/<bolum>?tarih=&lng=&lat=&z=&madde=&etiket=   yeni konu (harita bağlamıyla)
+     #/m/<m-000000>  kronoloji maddesi = ana başlık (PLAN-FORUM F1); ?kart=<id> o ek okumaya iner
+     #/yeni/<bolum>?tarih=&lng=&lat=&z=&madde=&kart=&etiket=   yeni konu (harita bağlamıyla)
+   Atlasın arka katmanında (js/forum_kopru.js) çerçeve içinde de çalışır: `gomulu`.
      #/giris · #/kayit · #/sifre · #/profil
    GÜVENLİK: kullanıcı metni HİÇBİR ZAMAN innerHTML'e girmez — her şey textContent /
    createElement ile kurulur. Yetki kararı tarayıcıda değil, veritabanı RLS'indedir;
@@ -133,6 +135,39 @@
   }
   function git(h) { if (location.hash === h) yonlendir(); else location.hash = h; }
 
+  // ─── ATLAS KÖPRÜSÜ (PLAN-FORUM F1) ──────────────────────────────────────────
+  // Forum atlasın arka katmanında açıksa üst pencere aynı kökendir ve FORUM_KOPRU taşır.
+  // Yabancı bir site forumu çerçevelerse erişim hata verir → gömülü sayılmaz.
+  var gomulu = null;
+  try { if (window.parent !== window && window.parent.FORUM_KOPRU) gomulu = window.parent.FORUM_KOPRU; } catch (x) { gomulu = null; }
+  if (gomulu) document.documentElement.classList.add("gomulu");
+  var KIMLIK = /^m-\d{6}$/;
+  function anaKimlik(k) { return window.forumAnaKimlik ? window.forumAnaKimlik(k) : k; }
+
+  // Madde künyesi: önce açık atlastan (en taze), yoksa üretilmiş dizinden (arac/forum_dizin.js).
+  var dizinOnbellek = {};
+  async function maddeKunyesi(kimlik) {
+    var acik = gomulu && gomulu.madde && gomulu.madde(kimlik);
+    var p = Math.floor(+kimlik.slice(2) / 500);
+    if (!dizinOnbellek[p]) {
+      dizinOnbellek[p] = fetch("dizin/" + p + ".json").then(function (y) { return y.ok ? y.json() : {}; });
+      dizinOnbellek[p].catch(function () { delete dizinOnbellek[p]; });
+    }
+    var d = null;
+    try { d = (await dizinOnbellek[p])[kimlik] || null; } catch (x) { d = null; }
+    if (!acik) return d;
+    // Atlastaki liste yalnız açık maddenin kartlarıdır; dizin demet üyelerininkini de taşır → birleşim.
+    ((d && d.e) || []).forEach(function (x) { if (!acik.e.some(function (y) { return y[0] === x[0]; })) acik.e.push(x); });
+    return acik;
+  }
+  function atlastaAc(kimlik) {
+    return el("a", { href: "../?madde=" + kimlik, sinif: "dugme", metin: "🗺 Haritada göster", onclick: function (ev) {
+      if (gomulu) { ev.preventDefault(); gomulu.haritadaGoster(kimlik); }
+    } });
+  }
+  // forum_f2_madde.sql koşmadıysa: sütun (42703) ya da görünüm (42P01 / PGRST205) yok.
+  function bagYok(h) { return !!h && /^(42703|42P01|PGRST20[45])$/.test(h.code || ""); }
+
   // ─── oturum ────────────────────────────────────────────────────────────────
   async function profilYukle() {
     profil = null;
@@ -173,10 +208,110 @@
             el("span", { sinif: "aciklama", metin: b.aciklama || "" })),
           el("span", { sinif: "sayi", metin: (n == null ? "–" : n) + " konu" }))));
     });
+    var son = await sb.from("forum_madde_sayim").select("madde_kimlik,konu,mesaj,son").order("son", { ascending: false }).limit(60);
+    var gorulen = {}, sonKutu = null;
+    ((son && son.data) || []).forEach(function (x) {
+      var g = gorulen[x.madde_kimlik] = gorulen[x.madde_kimlik] || { k: x.madde_kimlik, konu: 0, mesaj: 0 };
+      g.konu += x.konu; g.mesaj += x.mesaj;
+    });
+    var sonlar = Object.keys(gorulen).slice(0, 8).map(function (k) { return gorulen[k]; });
+    if (sonlar.length) {
+      var kunyeler = await Promise.all(sonlar.map(function (g) { return maddeKunyesi(g.k); }));
+      sonKutu = el("ul", { sinif: "konu-liste" });
+      sonlar.forEach(function (g, i) {
+        var m = kunyeler[i];
+        sonKutu.appendChild(el("li", { sinif: "konu-satir" },
+          el("a", { href: "#/m/" + g.k, sinif: "konu-baslik", metin: m ? m.b : g.k }),
+          el("div", { sinif: "konu-alt", metin: m ? [m.g || m.t, m.y].filter(Boolean).join(" · ") : "" }),
+          el("div", { sinif: "konu-sayac" }, el("span", { metin: g.konu + " konu" }), el("span", { metin: g.mesaj + " cevap" }))));
+      });
+    }
     goster(
       el("h1", { metin: "Kahvehane" }),
+      sonKutu ? el("h2", { metin: "Son tartışılan kronoloji maddeleri" }) : null,
+      sonKutu,
+      sonKutu ? el("h2", { metin: "Bölümler" }) : null,
       el("p", { sinif: "giris-yazi", metin: "Osmanlı kahvehanesi sohbetin ve münazaranın evidir. Haritada gördüğünüzü, kronolojide okuduğunuzu burada tartışın." }),
       liste);
+  }
+
+  function konuSatiri(k) {
+    return el("li", { sinif: "konu-satir" + (k.sabit ? " sabit" : "") },
+      el("a", { href: "#/k/" + k.id, sinif: "konu-baslik" },
+        k.sabit ? el("span", { sinif: "isaret", title: "Sabitlenmiş", metin: "📌 " }) : null,
+        k.kilitli ? el("span", { sinif: "isaret", title: "Kilitli", metin: "🔒 " }) : null,
+        k.baslik),
+      el("div", { sinif: "konu-alt" },
+        yazarRozeti(k.yazar), " · ", zaman(k.olusturma),
+        k.baglam_tarih ? el("span", { sinif: "baglam-rozet", title: k.baglam_etiket || "", metin: "🗺 " + tarihYaz(k.baglam_tarih) }) : null),
+      el("div", { sinif: "konu-sayac" },
+        el("span", { metin: k.mesaj_sayisi + " cevap" }),
+        el("span", { sinif: "son" }, "son: ", zaman(k.son_etkinlik))));
+  }
+  function yeniKonuBagi(kimlik, m, kart, yazi) {
+    var q = new URLSearchParams({ madde: kimlik });
+    if (kart) q.set("kart", kart[0]);
+    return el("a", { href: oturum ? "#/yeni/?" + q.toString() : "#/giris", sinif: "dugme" + (kart ? "" : " vurgu"),
+                     metin: oturum ? yazi : "Yazmak için giriş yapın" });
+  }
+
+  // ─── ANA BAŞLIK: bir kronoloji maddesi; altında genel konular ve ek okuma başlıkları ───
+  async function sayfaMadde(istenen, kartId) {
+    if (!KIMLIK.test(istenen)) return goster(hata("Madde bulunamadı."));
+    var kimlik = anaKimlik(istenen);
+    goster(bilgi("Başlık yükleniyor…"));
+    var sonuc = await Promise.all([
+      maddeKunyesi(kimlik),
+      sb.from("konular")
+        .select("id,baslik,olusturma,son_etkinlik,mesaj_sayisi,kilitli,sabit,silindi,kart_id,yazar:profiller(kullanici_adi,gorunen_ad,unvan,rol)")
+        .eq("madde_kimlik", kimlik).eq("silindi", false)
+        .order("sabit", { ascending: false }).order("son_etkinlik", { ascending: false }).limit(500)
+    ]);
+    var m = sonuc[0], r = sonuc[1], konular = r.data || [];
+    if (!m && !konular.length && !r.error) return goster(hata("Bu kimlikte bir kronoloji maddesi yok: " + kimlik));
+    var baslik = m ? m.b : kimlik;
+    document.title = baslik + " — KRONOATLAS Forumu";
+
+    var kapali = bagYok(r.error);
+    var genel = konular.filter(function (k) { return !k.kart_id; });
+    var liste = el("ul", { sinif: "konu-liste" });
+    if (!genel.length) liste.appendChild(el("li", { sinif: "bos", metin: "Bu maddede henüz konu yok. İlk başlığı siz açın!" }));
+    genel.forEach(function (k) { liste.appendChild(konuSatiri(k)); });
+
+    var kartlar = (m && m.e) || [];
+    // Kart maddeden ayrılmış olsa da konuları kaybolmaz.
+    konular.forEach(function (k) {
+      if (k.kart_id && !kartlar.some(function (x) { return x[0] === k.kart_id; })) kartlar = kartlar.concat([[k.kart_id, "Kaldırılmış ek okuma"]]);
+    });
+    var kartKutu = el("div", { sinif: "kart-basliklar" });
+    kartlar.forEach(function (x) {
+      var bunlar = konular.filter(function (k) { return k.kart_id === x[0]; });
+      var ul = el("ul", { sinif: "konu-liste" });
+      bunlar.forEach(function (k) { ul.appendChild(konuSatiri(k)); });
+      var acik = x[0] === kartId || (!kartId && bunlar.length > 0);
+      var dt = el("details", { sinif: "kart-baslik" + (x[0] === kartId ? " vurgulu" : "") },
+        el("summary", null, el("span", { sinif: "kart-ad", metin: x[1] }),
+          el("span", { sinif: "sayi", metin: bunlar.length ? bunlar.length + " konu" : "" })),
+        bunlar.length ? ul : bilgi("Bu ek okumada henüz konu yok."),
+        kapali ? null : yeniKonuBagi(kimlik, m, x, "+ Bu ek okuma için konu aç"));
+      dt.open = acik;
+      kartKutu.appendChild(dt);
+    });
+
+    goster(
+      el("nav", { sinif: "iz" }, el("a", { href: "#/", metin: "Kahvehane" }), " › Kronoloji maddesi"),
+      el("section", { sinif: "madde-kart" },
+        el("div", { sinif: "madde-gun", metin: m ? [m.g || m.t, m.y].filter(Boolean).join(" · ") : "" }),
+        el("h1", { metin: baslik }),
+        m && m.o ? el("p", { metin: m.o }) : null,
+        m ? null : bilgi("Bu madde kronolojiden kaldırılmış; tartışması korunuyor."),
+        el("div", { sinif: "form-alt" }, m ? atlastaAc(kimlik) : null)),
+      kapali ? bilgi("Madde tartışmaları henüz açılmadı; yakında burada olacak.") : r.error ? hata(hataMetni(r.error)) : null,
+      kapali || r.error ? null : el("div", { sinif: "baslik-satir" }, el("h2", { metin: "Genel tartışma" }), yeniKonuBagi(kimlik, m, null, "+ Yeni konu")),
+      kapali || r.error ? null : liste,
+      kartlar.length ? el("h2", { metin: "Ek okumalar" }) : null,
+      kartlar.length ? kartKutu : null);
+    if (kartId) { var v = kartKutu.querySelector(".vurgulu"); if (v) v.scrollIntoView({ block: "center" }); }
   }
 
   async function sayfaBolum(id, sayfa) {
@@ -195,17 +330,7 @@
     var tablo = el("ul", { sinif: "konu-liste" });
     if (!satirlar.length) tablo.appendChild(el("li", { sinif: "bos", metin: "Bu bölümde henüz konu yok. İlk konuyu siz açın!" }));
     satirlar.forEach(function (k) {
-      tablo.appendChild(el("li", { sinif: "konu-satir" + (k.sabit ? " sabit" : "") },
-        el("a", { href: "#/k/" + k.id, sinif: "konu-baslik" },
-          k.sabit ? el("span", { sinif: "isaret", title: "Sabitlenmiş", metin: "📌 " }) : null,
-          k.kilitli ? el("span", { sinif: "isaret", title: "Kilitli", metin: "🔒 " }) : null,
-          k.baslik),
-        el("div", { sinif: "konu-alt" },
-          yazarRozeti(k.yazar), " · ", zaman(k.olusturma),
-          k.baglam_tarih ? el("span", { sinif: "baglam-rozet", title: k.baglam_etiket || "", metin: "🗺 " + tarihYaz(k.baglam_tarih) }) : null),
-        el("div", { sinif: "konu-sayac" },
-          el("span", { metin: k.mesaj_sayisi + " cevap" }),
-          el("span", { sinif: "son" }, "son: ", zaman(k.son_etkinlik)))));
+      tablo.appendChild(konuSatiri(k));
     });
     var gezinti = el("div", { sinif: "sayfalama" },
       sayfa > 0 ? el("a", { href: "#/b/" + id + "?s=" + (sayfa - 1), metin: "← Yeni konular" }) : null,
@@ -230,7 +355,7 @@
   function baglamKutusu(k) {
     if (!k.baglam_tarih && k.baglam_lng == null && !k.baglam_madde && !k.baglam_etiket) return null;
     var q = new URLSearchParams();
-    if (k.baglam_tarih) q.set("tarih", k.baglam_tarih);
+    if (k.baglam_tarih) q.set("gun", k.baglam_tarih);      // atlas `gun` okur (js/app.js derinBaglantiUygula)
     if (k.baglam_lng != null && k.baglam_lat != null) { q.set("lng", k.baglam_lng); q.set("lat", k.baglam_lat); }
     if (k.baglam_zoom != null) q.set("z", k.baglam_zoom);
     if (k.baglam_madde) q.set("madde", k.baglam_madde);
@@ -422,10 +547,11 @@
 
     goster(
       el("nav", { sinif: "iz" }, el("a", { href: "#/", metin: "Kahvehane" }), " › ",
-        k.bolum ? el("a", { href: "#/b/" + k.bolum.id, metin: k.bolum.ad }) : "?"),
+        k.madde_kimlik ? el("a", { href: "#/m/" + k.madde_kimlik + (k.kart_id ? "?kart=" + encodeURIComponent(k.kart_id) : ""), metin: "📜 " + (k.baglam_etiket || k.madde_kimlik) })
+          : k.bolum ? el("a", { href: "#/b/" + k.bolum.id, metin: k.bolum.ad }) : "?"),
       el("h1", null, k.kilitli ? "🔒 " : "", k.baslik),
       k.silindi ? hata("Bu konu kaldırılmış (yalnız siz ve moderatörler görüyor).") : null,
-      baglamKutusu(k),
+      k.madde_kimlik ? null : baglamKutusu(k),
       konuKart,
       el("h2", { sinif: "cevap-sayi", metin: mesajlar.length + " cevap" }),
       agac,
@@ -457,7 +583,12 @@
     var lng = parseFloat(q.lng), lat = parseFloat(q.lat), z = parseFloat(q.z);
     if (isFinite(lng) && isFinite(lat) && Math.abs(lng) <= 180 && Math.abs(lat) <= 90) { bag.baglam_lng = lng; bag.baglam_lat = lat; }
     if (isFinite(z) && z >= 0 && z <= 22) bag.baglam_zoom = z;
-    if (q.madde) bag.baglam_madde = String(q.madde).slice(0, 200);
+    var maddeBagi = KIMLIK.test(q.madde || "") ? anaKimlik(q.madde) : null, maddeM = null, maddeKart = null;
+    if (maddeBagi) {
+      maddeM = await maddeKunyesi(maddeBagi);
+      maddeKart = q.kart ? ((maddeM && maddeM.e) || []).filter(function (x) { return x[0] === q.kart; })[0] || null : null;
+      b.data.forEach(function (x, i) { if (x.ad === "Kronoloji Tartışmaları") secim.selectedIndex = i; });
+    } else if (q.madde) bag.baglam_madde = String(q.madde).slice(0, 200);
     if (q.etiket) bag.baglam_etiket = String(q.etiket).slice(0, 200);
     var bagVar = Object.keys(bag).length > 0;
     if (q.etiket && !q.baslik) baslik.value = String(q.etiket).slice(0, 200);
@@ -472,16 +603,22 @@
       gonder.disabled = true; durum.textContent = "Gönderiliyor…";
       var satir = { bolum_id: +secim.value, baslik: baslik.value.trim(), govde: metin.value.trim(), yazar_id: oturum.user.id };
       if (bagVar && bagTut.checked) Object.assign(satir, bag);
+      if (maddeBagi) {
+        satir.madde_kimlik = maddeBagi;
+        if (maddeKart) satir.kart_id = maddeKart[0];
+        if (maddeM) satir.baglam_etiket = String(maddeM.b).slice(0, 200);
+      }
       var r = await sb.from("konular").insert(satir).select("id").single();
       gonder.disabled = false;
       if (r.error) { durum.textContent = hataMetni(r.error); return; }
       git("#/k/" + r.data.id);
     } },
-      el("label", null, "Bölüm", secim),
+      maddeBagi ? el("p", { sinif: "baglam-kutu" }, el("strong", { metin: "📜 " + (maddeM ? maddeM.b : maddeBagi) }),
+        maddeKart ? el("span", { metin: "📚 " + maddeKart[1] }) : null) : el("label", null, "Bölüm", secim),
       el("label", null, "Başlık", baslik),
       el("label", null, "Mesaj", metin),
       bagVar ? el("div", { sinif: "baglam-sec" }, bagKutu, el("label", { sinif: "satir" }, bagTut, " Bu harita bağlamını konuya ekle")) : null,
-      el("div", { sinif: "form-alt" }, gonder, el("a", { href: bolumId ? "#/b/" + bolumId : "#/", sinif: "dugme", metin: "Vazgeç" }), durum));
+      el("div", { sinif: "form-alt" }, gonder, el("a", { href: maddeBagi ? "#/m/" + maddeBagi : bolumId ? "#/b/" + bolumId : "#/", sinif: "dugme", metin: "Vazgeç" }), durum));
     goster(el("nav", { sinif: "iz" }, el("a", { href: "#/", metin: "Kahvehane" }), " › Yeni konu"),
       el("h1", { metin: "Yeni konu aç" }), form);
     baslik.focus();
@@ -492,8 +629,13 @@
     return location.origin + location.pathname;
   }
 
+  var girisDonus = null;     // giriş istenmeden önceki sayfa; girişten sonra oraya dönülür
   function sayfaGiris() {
-    if (oturum) return git("#/");
+    if (oturum) { var d = girisDonus || "#/"; girisDonus = null; return git(d); }
+    if (gomulu && gomulu.giris()) {
+      return goster(el("h1", { metin: "Giriş" }), bilgi("Giriş penceresi açıldı. Giriş yapınca kaldığınız yerden devam edeceksiniz."),
+        el("button", { type: "button", sinif: "dugme vurgu", metin: "Giriş penceresini yeniden aç", onclick: function () { gomulu.giris(); } }));
+    }
     var eposta = el("input", { type: "email", required: true, autocomplete: "email" });
     var sifre = el("input", { type: "password", required: true, autocomplete: "current-password" });
     var durum = el("p", { sinif: "durum", "aria-live": "polite" });
@@ -506,7 +648,7 @@
         var r = await sb.auth.signInWithPassword({ email: eposta.value.trim(), password: sifre.value });
         gonder.disabled = false;
         if (r.error) { durum.textContent = hataMetni(r.error); return; }
-        git("#/");
+        var don = girisDonus || "#/"; girisDonus = null; git(don);
       } },
         el("label", null, "E-posta", eposta),
         el("label", null, "Şifre", sifre),
@@ -620,6 +762,7 @@
       if (!y.length) return await sayfaBolumler();
       if (y[0] === "b" && y[1]) return await sayfaBolum(+y[1], +(h.q.s || 0));
       if (y[0] === "k" && y[1]) return await sayfaKonu(+y[1]);
+      if (y[0] === "m" && y[1]) return await sayfaMadde(y[1], h.q.kart);
       if (y[0] === "yeni") return await sayfaYeniKonu(y[1], h.q);
       if (y[0] === "giris") return sayfaGiris();
       if (y[0] === "kayit") return sayfaKayit();
@@ -659,7 +802,16 @@
       }
     });
     if (/[?&]code=/.test(location.search)) history.replaceState(null, "", location.pathname + location.hash);
-    window.addEventListener("hashchange", yonlendir);
+    window.addEventListener("hashchange", function (ev) {
+      var eski = (ev.oldURL || "").split("#")[1] || "";
+      if (/^#\/giris/.test(location.hash) && /^\/(m|k|b|yeni)\//.test(eski)) girisDonus = "#" + eski;
+      yonlendir();
+    });
+    var atlasa = document.querySelector(".atlasa-don");
+    if (gomulu && atlasa) atlasa.addEventListener("click", function (ev) { ev.preventDefault(); gomulu.kapat(); });
+    if (gomulu) document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && !/^(TEXTAREA|INPUT|SELECT)$/.test((ev.target || {}).tagName || "")) gomulu.kapat();
+    });
     yonlendir();
   }
   basla();

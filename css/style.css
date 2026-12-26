@@ -2097,6 +2097,18 @@ html:has(#yanpanel.dar) #olay-detay { width: var(--panel-dar); }
 #sekme-bar button.sekme-gri { opacity: .45; cursor: not-allowed; }
 #sekme-bar button:focus-visible { outline: 2px solid #5c1020; outline-offset: -3px; }
 #sekme-bar #sekme-ek .sekme-say { font-weight: 400; font-size: 11px; margin-left: 2px; }
+/* FORUM KÖPRÜSÜ (PLAN-FORUM F1, js/forum_kopru.js) — 💬 bir sekme değil KAPIDIR: arka katmanı açar. */
+#sekme-bar #sekme-forum { background: #5c1020; color: #f3e6c8; }
+#sekme-bar #sekme-forum:hover { background: #7a1a2c; }
+#sekme-forum .sekme-say, .ek-forum .sekme-say { font-weight: 400; font-size: 11px; }
+.ek-forum { display: none; margin: 4px 0 8px 8px; padding: 4px 10px; border: 1px solid #5c1020; border-radius: 6px; background: transparent; color: #5c1020; font: 700 12px/1.2 system-ui, sans-serif; cursor: pointer; }
+.ek-ak-baslik[aria-expanded="true"] ~ .ek-forum { display: inline-block; }
+.ek-forum:hover { background: #5c1020; color: #f3e6c8; }
+#forum-katman { position: fixed; inset: 0; z-index: 8900; background: #f7f1e3; display: none; }   /* giriş penceresi (9000) üstte kalır */
+#forum-katman iframe { width: 100%; height: 100%; border: 0; display: block; }
+html.forum-acik #forum-katman { display: block; animation: forum-gel .22s ease-out; }
+@keyframes forum-gel { from { opacity: 0; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { html.forum-acik #forum-katman { animation: none; } }
 @media (max-width: 360px) { #sekme-bar button { font-size: 12px; padding: 7px 2px; } }
 #yanpanel #olay-bilgi-kapat { display: none !important; }
 #olay-bilgi-kapat {

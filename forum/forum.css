@@ -183,3 +183,19 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--altin); out
   .alt-dal { margin-left: 8px; padding-left: 8px; }
   .forum-marka span { display: none; }
 }
+
+/* ANA BAŞLIK = kronoloji maddesi (PLAN-FORUM F1) */
+.madde-kart { background: var(--kagit); border: 1px solid var(--cizgi); border-left: 4px solid var(--altin); border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; }
+.madde-kart h1 { margin: 2px 0 8px; }
+.madde-kart p { margin: 0 0 12px; }
+.madde-gun { font-size: 14px; color: var(--soluk); }
+.kart-baslik { background: var(--kagit); border: 1px solid var(--cizgi); border-radius: 10px; padding: 0 14px; margin-bottom: 8px; }
+.kart-baslik[open] { padding-bottom: 12px; }
+.kart-baslik summary { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; padding: 11px 0; cursor: pointer; }
+.kart-baslik summary::before { content: "▸"; color: var(--soluk); flex: none; }
+.kart-baslik[open] summary::before { content: "▾"; }
+.kart-baslik summary::-webkit-details-marker { display: none; }
+.kart-ad { flex: 1; min-width: 0; font-weight: 600; color: var(--ust1); overflow-wrap: anywhere; }
+.kart-baslik.vurgulu { border-color: var(--altin); box-shadow: 0 0 0 2px #ffd98a; }
+.kart-baslik .konu-satir { border: 1px solid var(--cizgi); border-radius: 8px; margin-bottom: 8px; }
+summary:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--altin); outline-offset: 2px; }

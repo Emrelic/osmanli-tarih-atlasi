@@ -10194,7 +10194,16 @@ function derinBaglantiUygula() {
   var q = new URL(window.location.href).searchParams;
   var mid = q.get("madde"), gun = q.get("gun");
   if (!mid && !gun) return;
-  if (mid) {
+  // PLAN-FORUM F1: değişmez kimlik (`m-009724`) — forum bununla bağlanır; sıra numarası kaymaz.
+  if (/^m-\d{6}$/.test(mid || "")) {
+    for (var ki = 0; ki < olaylar.length; ki++) {
+      if (olaylar[ki].kimlik === mid) { olayaGit(olaylar[ki], true, true); return; }
+    }
+    if (!gun) Object.keys(window).some(function (ad) {
+      if (!/^(OLAYLAR|KRONOLOJI)/.test(ad) || !Array.isArray(window[ad])) return false;
+      return window[ad].some(function (x) { if (x && x.kimlik === mid) { gun = x.t; return true; } return false; });
+    });
+  } else if (mid) {
     var p = /^([A-Za-z0-9_]+):([+-]?\d+(?:-\d{2}){0,2}):(\d+)$/.exec(mid);
     var dizi = p && Array.isArray(window[p[1]]) ? window[p[1]] : null;
     if (dizi) {

@@ -30,10 +30,10 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
-- [ ] FORUM-1227-1 (27.12.2026, Emre'de bekliyor; soran: forum oturumu, MAC, dal worktree-forum-dorduncu-boyut-1227): karakter belgesi (`FORUM-KARAKTERLER.md`) ve F1 aşaması (`PLAN-FORUM.md` §7; atlas ile forumu bağlar, bot içermez) onaylanıyor mu? Onaysız kod yazılmaz.
-- [ ] FORUM-1227-2 (27.12.2026, Emre'de bekliyor): hassas konular (1915, Dersim, mezhep çatışmaları…; `FORUM-KARAKTERLER.md` §7) Emre tek tek onaylamadan botlara kapalı kalsın mı? Öneri: evet. F1'i bekletmez.
-- [ ] FORUM-1227-3 (27.12.2026, Emre'de bekliyor): botun karakter tipi (ör. "önyargılı") profil sayfasında görünsün mü? Öneri: evet. F1'i bekletmez.
-- [ ] FORUM-1227-4 (27.12.2026, Emre'de bekliyor): bot metinlerini yayından önce kim onaylayacak? Öneri: pilotta Emre, sonra atayacağı moderatör. F1'i bekletmez.
+- [x] FORUM-1227-1 (27.12.2026, KARAR VERİLDİ: uygun, F1 yazılıyor (itme, yayın ve canlı Supabase için Emre onayı ayrıca gerekir); Emre genel koordinatör ekranında seçti, genel koordinatör iletti; soran: forum oturumu, MAC, dal worktree-forum-dorduncu-boyut-1227): karakter belgesi (`FORUM-KARAKTERLER.md`) ve F1 aşaması (`PLAN-FORUM.md` §7; atlas ile forumu bağlar, bot içermez) onaylanıyor mu? Onaysız kod yazılmaz.
+- [x] FORUM-1227-2 (27.12.2026, KARAR VERİLDİ: evet, tek tek onay olmadan bota kapalı; Emre genel koordinatör ekranında seçti, genel koordinatör iletti): hassas konular (1915, Dersim, mezhep çatışmaları…; `FORUM-KARAKTERLER.md` §7) Emre tek tek onaylamadan botlara kapalı kalsın mı? Öneri: evet. F1'i bekletmez.
+- [x] FORUM-1227-3 (27.12.2026, KARAR VERİLDİ: evet, karakter tipi profilde yazar; Emre genel koordinatör ekranında seçti, genel koordinatör iletti): botun karakter tipi (ör. "önyargılı") profil sayfasında görünsün mü? Öneri: evet. F1'i bekletmez.
+- [x] FORUM-1227-4 (27.12.2026, KARAR VERİLDİ: pilotta Emre, sonra atayacağı moderatör; Emre genel koordinatör ekranında seçti, genel koordinatör iletti): bot metinlerini yayından önce kim onaylayacak? Öneri: pilotta Emre, sonra atayacağı moderatör. F1'i bekletmez.
 - [ ] DEVIR-2612-3 (26.12.2026, Emre kararı bekliyor): UMIT'te locked umit-bati-afrika-1221 worktree'si (483 dosya, origin yedek dalıyla fark 0) silinsin mi?
 - [ ] DEVIR-2612-4 (26.12.2026, Emre kararı bekliyor): LAB'da lab-teyit2-1216-* dal/worktree silme izni (öneri: dallar kalsın, yalnız bitmiş worktree kalksın).
 - [ ] DEVIR-2612 (26.12.2026, MACAIR 26): tam devirde uzaktan açma KASA/HAVVA/UMIT/EMRELIC'te 'Permission denied (publickey)' (Mac'te SSH anahtarı yüklü değil). Emre: ssh-add --apple-use-keychain ~/.ssh/id_ed25519. LAB atlas dışı. UMIT 25 çevrimdışı. 19:12 ikinci deneme de başarısız: sunucu anahtarı kabul ediyor, ssh-agent boş (ssh-add -l).
