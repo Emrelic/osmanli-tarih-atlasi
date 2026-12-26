@@ -815,4 +815,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_427.js",
     # POSTIT-404-411 (26 Aralik 2026, grup asya-2000): 2000 Orta/Dogu Asya kapsama boslugu noktalari (44)
     "yerlesimler_postit_404.js",
+    # POSTIT-420 (26 Aralik 2026): Nikaragua dogusu (Karayip yakasi) 2000 kapsam noktalari (8)
+    "yerlesimler_postit_420.js",
 ]
