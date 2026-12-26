@@ -2,7 +2,7 @@
 
 ## Durum (ölçüldü)
 - origin/main dcf912693; KASA kapısı boş. Canlı sitenin güncellendiği tarayıcıda doğrulanmadı (KASA). Haftalık kullanım %12 (Cumartesi tavanı %64). Mac'te koşu/dolgu süreci yok.
-- Uzaktan açma BAŞARISIZ (KASA/HAVVA/UMIT/EMRELIC: publickey reddi). Yeni makine oturumu açılmadı. UMIT 25 çevrimdışı; LAB atlas dışı.
+- Uzaktan açma BAŞARISIZ (KASA/HAVVA/UMIT/EMRELIC: publickey reddi). Yeni makine oturumu açılmadı (19:12 ikinci deneme de: ssh-agent boş). UMIT 25 çevrimdışı; LAB atlas dışı.
 - KASA 25: yarım yok; 124 eski dal Emre kararında; GitHub token 401.
 - HAVVA 25: iş bitti, emekli; havva-tang-teyit-1225 @0305f059a origin'de.
 - EMRELIC 25: emrelic-sinir-okunmadi-1225 42db644d9 origin'de; yarım: Kıbrıs, D.Timor, Karabağ, Grenada, Aruba, Gazze-Eriha, Sina/Taba, B.Sahra, Lübnan (akademik kaynak gerek). isg: onayı Emre'de.
@@ -10,11 +10,11 @@
 ## Mac oturumları
 - Emekli: KASA vekili (+Post-it B, #312, #313), motor kök neden, uçuş ayarları, geçmiş kazı D2, veritabanı istişaresi (+dolgu çağlara böl), Mac kaynak borcu, post-it #291-294 #370 #372 #373 #381 #384-386 #388 #393-395.
 - Arşivlenemedi: 1886-2000 hat yaslama (canlı iş / Remote Control istemcisi).
-- Açık bırakıldı: post-it takipçisi ve notu açık post-it oturumları (#295 #371 #377-380 #382 #383 #387 #389-392); ek okuma teyidi 1 ve 2 (itilmemiş 7 ve 11 commit); eski koordinatör MACAIR 25 (altında süren iş var).
+- Açık bırakıldı: post-it takipçisi ve notu açık post-it oturumları (#295 #371 #377-380 #382 #383 #387 #389-392); ek okuma teyidi 1 ve 2 (dalları origin'de, KASA kapısında); eski koordinatör MACAIR 25 (altında süren iş var).
 - Takipçi: girdi_listesi.py'de #393 ve #399 satırı eksik diyor (#399 main'de 4deaf3321 ile eklenmiş görünüyor; #393 ölçülmedi).
 
 ## Emre'den beklenen
-ssh-add; iki ek okuma dalının itilmesi; tam koşu (~13 sa); yayın dalı (depo 1,37 GB); sahipsiz #401-#408 ve #428-#432; #295/#387 kararları; 124 eski dal; KASA GitHub token.
+ssh-add; tam koşu (~13 sa); yayın dalı (depo 1,37 GB); sahipsiz #401-#408 ve #428-#432; #295/#387 kararları; 124 eski dal; KASA GitHub token.
 
 ## Kayıt
-Borç: dal defter-mac-2612 (yerel, itilmedi). Önceki not: koordinasyon geçmişinde 26.12 01:19.
+Borç: dal defter-mac-2612 (origin'de, KASA kapısında). Önceki not: koordinasyon geçmişinde 26.12 01:19.
