@@ -38,3 +38,9 @@
 - postit-404 dalı (worktree postit-404): 2 commit itilmemiş, Asya yürütücüsünde.
 - 22:20: dört oturum üst düzeye alındı (dağıtıcı, koşu, hat yaslama, yayın dalı; listede doğrulandı). Eski 26 arşivlenemedi (araç: canlı iş/Remote Control) → Emre kenar çubuğundan.
 - postit-413 itme onayı Emre'de.
+
+## Güncelleme gece (bu bölüm yukarıdakini geçer)
+- 🔴 KARAR (Emre, 26.12): yayın dalı KOŞU İNİŞİNDEN SONRA. İniş bitince onay sırası Emre'ye hatırlatılır; o zamana dek dokunulmaz. Onaylar yayın dalı oturumunun (local_356fac10) kendi ekranında: ① origin/yayin ilk itme ② Pages kaynağı main→yayin ③ push_kapisi adımı (② ile birlikte) ④ geçmiş yeniden yazımı (öneri: yapma). Commit 5487458cd yalnız Mac'te, itilmedi. BORÇ: defterine iniş sırasında işlenecek.
+- KASA: demet21 koşuyor (postit 412/413, Karabağ, padişah kartları); postit-404 (0ef95ee5e) ikinci turda.
+- postit-412/413, emrelic-gun-karabag-1226, hat-yaslama borç commit'i origin'de ve KASA'ya bildirildi. Eski 26 arşivlendi.
+- Post-it: dağıtıcı en çok 2 yürütücü çalıştırır (Emre: kuyrukla, ikişer).
