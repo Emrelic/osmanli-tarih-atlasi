@@ -791,6 +791,8 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_349.js",
     # POSTIT-341 (25 Aralik 2026): 1914 And ekseni (Sili-Bolivya-Arjantin) bos araziler - Uyuni, Calama, Pica, Oran, Yacuiba, Villa Montes
     "yerlesimler_postit_341.js",
+    # POSTIT-395 (26 Aralik 2026): Moldova sinir bisektorleri (Giurgiulesti, Briceni, Lipcani, Edinet)
+    "yerlesimler_postit_395.js",
     # POSTIT-343 (25 Aralik 2026): 1914 Patagonya (Aysen/Santa Cruz bati) bos araziler - BEYANLI noktalar
     "yerlesimler_postit_343.js",
     # POSTIT-344 (25 Aralik 2026): 1914 Amazon ic kesimi Beyan kapsam noktalari (23)
