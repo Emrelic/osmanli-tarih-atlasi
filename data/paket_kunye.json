@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "8ca258c874f7c101",
-     "bayt": 6975715
+     "sha": "2eb3542f07c9d751",
+     "bayt": 6977792
     }
    ],
-   "bayt": 6365953
+   "bayt": 6365970
   },
   {
    "paket": "data/paket_06.js",
@@ -364,8 +364,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_halef_1923_2000.js",
-     "sha": "c667b5717809e033",
-     "bayt": 450543
+     "sha": "78fa78da65fdb634",
+     "bayt": 450862
     },
     {
      "yol": "data/kronoloji_sinir_once1281_geriye.js",
@@ -498,7 +498,7 @@
      "bayt": 21185
     }
    ],
-   "bayt": 3906561
+   "bayt": 3906589
   },
   {
    "paket": "data/paket_10.js",
@@ -889,8 +889,8 @@
     },
     {
      "yol": "data/yerlesimler_emilme.js",
-     "sha": "d63a02c95a755159",
-     "bayt": 54127
+     "sha": "4a0ad7aeb742bd61",
+     "bayt": 56053
     },
     {
      "yol": "data/yerlesimler_ek23.js",
@@ -928,7 +928,7 @@
      "bayt": 458129
     }
    ],
-   "bayt": 518921
+   "bayt": 519320
   },
   {
    "paket": "data/paket_15.js",
@@ -1052,8 +1052,8 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler_ek30.js",
-     "sha": "ee13d9d7936fe6f8",
-     "bayt": 23477
+     "sha": "f446a6ab0b40a095",
+     "bayt": 25953
     },
     {
      "yol": "data/yerlesimler_ek31.js",
@@ -1071,7 +1071,7 @@
      "bayt": 91537
     }
    ],
-   "bayt": 102197
+   "bayt": 102574
   },
   {
    "paket": "data/paket_18.js",
@@ -1217,8 +1217,8 @@
     },
     {
      "yol": "data/yerlesimler_okyanusya.js",
-     "sha": "48a999a36ad69b33",
-     "bayt": 115832
+     "sha": "de7ef6ddfb03c224",
+     "bayt": 129790
     },
     {
      "yol": "data/yerlesimler_sibirya2.js",
@@ -1241,7 +1241,7 @@
      "bayt": 8177
     }
    ],
-   "bayt": 260416
+   "bayt": 262511
   },
   {
    "paket": "data/paket_23.js",
@@ -1304,8 +1304,8 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler_a78_afrika.js",
-     "sha": "c961912e57b5ced1",
-     "bayt": 14799
+     "sha": "3584faf49beee923",
+     "bayt": 14803
     },
     {
      "yol": "data/yerlesimler_a78_amerika.js",
