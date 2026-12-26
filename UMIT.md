@@ -15,3 +15,6 @@ GENEL planında UMIT'e görev yok; görev bekleniyor (yoksa emekli).
 umit-bati-afrika-1221 silinsin mi, incelensin mi; dil sahibi göz denetimi (uk el bg ka hy); ana checkout'taki 4 TSV + stackdump (dünkü rapordan; bugün git status temiz görünüyor).
 ## Ölçülemeyen
 Haftalık token (get_usage yok). list_sessions/başlık/Remote Control/arşiv araçları yok: üst düzey ve RC teyidi yapılamadı (süreç --remote-control "UMIT 26 ARALIK" ile başlatılmış).
+## Ek (26.12 aksam)
+- umit-bati-afrika-1221 worktree SILINDI (Emre: isi bittiyse sil; 484 yolda main'de hic olmamis icerik 0; yedek origin/yedek-umit-2412 ve dal harita-gezi-umit-2212 duruyor).
+- Site denetimi pilotu (Avusturya ilk 20): denetim/SITE-DENETIM-2612/UMIT.tsv, dal denetim-UMIT-2612 @36a651592, ITILMEDI (Emre onayi bekliyor).
