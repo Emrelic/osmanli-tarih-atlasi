@@ -24,4 +24,9 @@
 - LAB: denetim-LAB-2612 itme onayı; lab-teyit2-3r klasörü elle silme.
 - #406/#408, #295 cevapları; isg (Kuveyt/Gazze/Golan/Kıbrıs); Karabağ hakem.
 - Yayın dalı raporu doğrulanınca onay; tam site denetimi kararı; bulut "Reform 3-4" oturumu cevap bekliyor.
-- Koordinatör 26 padişah kartı kararını (22.12 kuralı) henüz uygulatmadı.
+
+## Güncelleme 22:05 (bu bölüm yukarıdakini geçer)
+- Emre: İKİ MAKİNE. HAVVA: 26 padişah kartı (22.12 kuralı). EMRELIC: Moritanya/Lübnan günleri + Karabağ hakem. İkisine de mesaj gitti; rapor bekleniyor.
+- KASA demet20 main'de (origin/main 295f486e7).
+- Eski 26 ve 25 açık sözlerini bildirdi; altlarında süren iş (dağıtıcı, koşu) bitene kadar arşivlenmez.
+- Hat yaslama (e4e510844) Emre'nin koşu kararını bekliyor. Post-it dağıtıcı 4 grup için onay bekliyor (13 sahipsiz not).
