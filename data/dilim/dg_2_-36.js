@@ -1,3 +1,3 @@
 // Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
 window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_2_-36"]={sha:"16186f8bfa1aa6f4e481bbd1c8ff31d9995e220e8c809e6d5595153d031f89aa",b64:"ApYCAnKV4rQH7dBxoJYFnqcBiQKLS5DcBu8XANtdnx/XNv98vz4An5wBz4YDn5wBzw+fnAG/PgAA//AEoJwBn5wBAK/qAaCcAY9OAL+4ArDqAQCgnAGfnAGS4ALNZPNwuELSswL5KwDFI5sa7QqnpgGmF8TAAYE34NQDALCZAa+ZAaXoB9nUCPL6AsmHE/WAAob5AsMDrlqXlAGqlQHvQdxn9Wi69gzj5gKvAa4Q4NIBvmGA8gLNKrTaAZJx8xH4CuBdp8MBoOQCAKDLAp+cAQCPTqCcAY9OAJBOoJwBn5wBAL/qAsDOA7f1AoBLrSCZGb8LoIcBsxzfLpUaqjSoRqgUlxGolQjvRJRZ+iDRGAA=",kayit:{"s":["-2301-01-01","-2269-01-01","kotosh-dini-gelenek","bosluk"],"r":[[141,0,1,2,3,132,[139]]]}};
+window.__DILIM["dg_2_-36"]={sha:"9acebd8a6165a36708ce1e7c8f343276bfd5acb1a1b3a5bb9e496953195b5c4d",b64:"ArYLAgj3k8MHl71moT3suQHCrwLtvQGf8gGCBAA=",kayit:{"s":["-2301-01-01","-2269-01-01","casma-sechin","bosluk"],"r":[[798,0,1,2,3,730,[731]]]}};

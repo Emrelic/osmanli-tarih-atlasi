@@ -45,7 +45,10 @@ window.KOSU_DAMGA = {
   // bayraklar 1220 ile aynı (MO_SINIR/TARIH_BASI_MERKEZ eklenmedi — BORC-DEFTERI). Koşu 22.12 16:53'te başladı, önbellek 1221'den taşındı (tuz değişmedi).
   // KOŞU 1224 ELLE yazıldı (MacAir, 24 Aralık 2026): ~/atlas-kosu-1224.noindex/{zaman,bayraklar,taban}.txt'ten; bayraklar 1222 ile aynı.
   // renkler.py tuzu değişti (+3 devlet rengi) ⇒ BOŞ önbellekle TAM İNŞA; koşu 24.12 02:49'da başladı.
-  no: "1224",                     // koşu kimliği kosu-1224-024916 — arayüzde "KOŞU 1224"
+  // Ⓑ DOLGU 26 Aralık 2026'da YENİDEN ÜRETİLDİ (MacAir): koşu 1224 anlık görüntüsünden, MOTOR_DOLGU_DAYAMA=1
+  // (hatta dayama, arac/dolgu.py 921d491e6); gövde DEĞİŞMEDİ. 162.492 kayıt (hat-dayama 5.357), 6,1 saat, tek işçi.
+  // O güne dek yayındaki dolgu koşu 1216'dan kalmaydı (DOLGU_IZI.kesit 4771). Ölçüm: denetim/MOTOR-KOK-NEDEN-1225.md.
+  no: "1224",                    // koşu kimliği kosu-1224-024916 — arayüzde "KOŞU 1224"
   tarih: "2026-12-24",             // koşunun bittiği gün
   makine: "MACAIR",                // koşuyu KOŞTURAN makine
   commit: "9d57dec89",             // koşu ağacı = origin/main 9d57dec89 (24.12 02:49)

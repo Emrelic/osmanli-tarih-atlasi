@@ -1,3 +1,0 @@
-// Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
-window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_0_-81"]={sha:"fabe92b04c3bd10731458af856994fa5c6db6401d34e89877f5b0082d9d14a8a",b64:"AooQAnDYq8cEhKm0A/tZpowB9rEKzKYH8JAEmuITtC7zggGPB5Vjlj+HWtAN5WvIIN86sLgB97QBmHKNQYDxAtWHAf6ZCe2kAe7FAe/wAtL0Aem4AYKZAoF+uEWJOKraBL2bApSIB+ujAb/WGP+dB9OmBdO5ENu6AfgxucYB2d8FtxfI+AKHDrhJ/zGwIocOgK8Bhw7gRNcd6DnfK7gwlw6OCuGJAZqLAaUE8BG3MIgnowjaBOVY3FmtAboChw6YEdcdwCWhKJAdjakB8KoBudUBjHieZvtNm6IB4DavIohAt0mIQP/gAbiUAQDIGtdoANeBAaCcAd8rAIdWxE3HaOycAcNFAPdJzkLUe6ZPAA==",kayit:{"s":["-0322-06-10","-0320-01-01","iskender-imparatorlugu","bosluk"],"r":[[1046,0,1,2,3,987,[1029]]]}};

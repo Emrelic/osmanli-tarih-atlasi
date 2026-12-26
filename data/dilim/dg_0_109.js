@@ -1,3 +1,0 @@
-// Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
-window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_0_109"]={sha:"2456a6b00d44df76f89ded29ec60ebb82d8617dff651d6cf8cda0497ba724e65",b64:"BP5PBARYoMpF8Ny7AwC0RsLAA9JfmvIJluQFp7UCrkPyFrgH9tsB1yLC8QHnYeiCA+oh+pcBgH2pMcqUAbBR/R+uFP4Ort8C1TqOd/tT0K0B4xUAj3O0DwDcPt/UA49OAACfnAGPTp+cAY9O37YNn5wBj04Aj06v6gGPTpBOj06PTo9OAK/qAZ+cAY9Oj07PhgOfnAGPTgCZggGfH9Up/3y/PgCVaIcniTSHJwAAqTHP/QHsswbtygHhPpf4AaSRDffzCq7kBb6TAd5JGKDKRaa3wQPwW/IY9qsBqxDogASGfLQ8wB2ymQKujAKAnwKluwGMnQGZIgCPev3ZCJmLBcHAA9FfAIKUBQA=",kayit:{"s":["0439-01-01","0440-01-01","bati-roma","bosluk","vandal","paylasim"],"r":[[5610,0,1,2,3,5026,[5119]],[1,0,1,4,3,5027,[5120]],[1,0,1,4,5,5028,[5121]]]}};

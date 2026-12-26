@@ -1,3 +1,0 @@
-// Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
-window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_0_-86"]={sha:"4edb3b7230bf47f35e0493f242be6ddc36987ccdc82eafcb845d1327a86c5296",b64:"BOoMBgQmlrDwAdLcgASK7wmH6gIAmSAAr+oBr+oBj06PTq/qAd1G76IEsQcAAJM5h50HqusGr0SREaFB+DasP9YLqSHMzQKzkgWcugG9MvpJ9AGiWYMbwBKg+gaTUV7oquwBhPnwA/4MqpABoDuIHY0V4iXoILAlzzPOPbRUrAe3DM0/xBCoFuoEpxb4gAHMS98rjoAB+0DxevggnHDVNewm2HGEkAPXuwHo1QHMFMMUxDySF80GjijmafRH2wHWTNSmAd4pmmjbV5RM9xnaiQGLmgGk/gG7tgSawQPb8QGCMoveAqZwp3D6K4d6oJwBj04Ar+oBwLgCn5wBuDAA6GuPTsC4Ao9OkE6fnAGI7ALYgQGYoQPHMwCgPNKNA6IIqaAI2YEEka4U4qYLu5cBpXi/XJA93lfAWAA=",kayit:{"s":["-0341-01-01","-0337-01-01","makedonya-krallik","bosluk","paylasim"],"r":[[848,0,1,2,3,794,[821]],[3,0,1,2,4,797,[824]]]}};
