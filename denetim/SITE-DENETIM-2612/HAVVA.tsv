@@ -1,0 +1,26 @@
+madde_id	denetim_no	bulgu	kanıt	öneri
+GENEL	3	İngiltere'nin güneybatısı (Cornwall, Devon'un batısı) ve Galler'in güneyi boyasız delik	kronoatlas.com 1016 görünümü (yakınlaştırma); 927-07-12..1016-04-23 görünümlerinde de soluk	Bölgede yerleşim noktası/dönemi var mı ölç; sahipsiz dönemi kapat
+GENEL	4	York 410-1000 arası __BOSLUK__; maddeler 927 ve 954'te York'un alındığını söylüyor	data/yerlesimler_avrupa: York __BOSLUK__ 0410>1000, ingiltere 1000>	York dönemlerini (Danelaw/Northumbria, 927, 939, 944, 954) kaynakla yaz
+GENEL	4	Londra 927-1000 arası __BOSLUK__	data/yerlesimler: Londra wessex 0886>0927, __BOSLUK__ 0927>1000, ingiltere 1000>	Londra dönemini düzelt (boşluk 73 yıl)
+GENEL	4	Southampton ve Lincoln 410-1281 boyunca __BOSLUK__	data/yerlesimler_avrupa	Kaynakla sahiplik yaz
+GENEL	4	937 ve 991 görünümlerinde (uzak zoom) Galler İngiltere rengi ve çerçevesi içinde görünüyor; 1013'te Powys ayrı renkte	kronoatlas.com 937/991 ekran görüntüsü (yalnız uzak zoomda görüldü)	Zoom düzeyine göre boya farkını incele
+m-038278 / m-038279	1	Aynı olay iki madde (927 York)	kronoloji_ingiltere_heptarsi.js + kronoloji_ingiltere_orta.js	Birleştir; ad yazımı tek biçim (Æthelstan/Athelstan)
+m-003631 / m-038285	1	Aynı olay iki madde (937 Brunanburh)	cok_ms1_1000_batiavrupa + ingiltere_orta	Birleştir
+m-003754 / m-038290	1	Aynı olay iki madde (954); Erik/Eric ve Eadred/Edred yazımı farklı	cok_ms1_1000_batiavrupa + ingiltere_orta	Birleştir, yazımı tekleştir
+m-004214 / m-038334	1	Aynı olay iki madde (1013 Sweyn)	cok_once1281_avrupa + ingiltere_orta	Birleştir; Sven/Sweyn, Knut/Cnut tekleştir
+m-003631, m-003682, m-003693, m-003754, m-004214, m-004239	1	Kaynak notu tarih sütununda kullanıcıya görünüyor (ör. "937 (Britannica 'Athelstan')", "c. 1016 (bazı kaynaklar 1018; gün bilinmiyor)")	sayfadaki kronoloji listesi; veri gun alanı	gun alanını yalnız tarih yap, açıklamayı ic_not'a taşı
+m-038280	1	Dilbilgisi: "bağlılık yeminini etti"	başlık	"bağlılık yemini etti"
+m-038334	1	Dilbilgisi: "Sweyn, Ethelred'i tahttan etti"	detay	"tahttan indirdi" / "tahtından etti"
+m-004214	1	Başlık geniş zaman ("fetheder, kabul edilir"), diğerleri geçmiş zaman; m-004239 ve m-004247 de öyle	başlıklar	Zaman kipini tekleştir
+m-038285	1	"Galler ve Dublin Vikinglerle ittifak" anlatımı bozuk; "İskoç-Galli-Viking" m-003631'deki "İskoç-Strathclyde-Dublin" ile çelişiyor	başlık+detay	Strathclyde Britonları mı Galliler mi, akademik kaynaktan teyit et
+m-038303	1	"Aelfthryth taç giyen ilk kraliçedir" iddiası tartışmalı olabilir (denetçi bilgisi, teyitsiz)	detay	Akademik kaynaktan teyit; yoksa cümleyi çıkar
+m-038339 / m-004247	3	Sıra çelişkisi: Ashingdon savaşı 1016-01-01 ile II. Æthelred'in ölümünden (23.04.1016) önce listeleniyor; m-004247 metni savaşı ölümden sonra anlatıyor	liste sırası; m-004247 detay; m-038339 ic_not "gün araştırılmalı"	Savaş gününü akademik kaynaktan yaz (literatürde Ekim 1016 bilinir; teyitsiz)
+m-003631, m-003682, m-003754, m-004214, m-004239	2	Tek dayanak Britannica (25.12 kuralı: veri kaynağı değil)	kaynak alanları	ODNB ya da hakemli kaynakla değiştir
+m-003693, m-004247	2	Tek dayanak encyclopedia.com	kaynak alanları	Akademik kaynakla değiştir
+m-038285, m-038303, m-038304, m-038308, m-038319, m-038325, m-038334, m-038339	2	Dayanak royal.uk (resmî site, akademik değil) ve/veya ASC çevirisi; akademik ikincil kaynak yok	kaynak alanları	Akademik ikincil kaynak ekle
+m-038335	2	3 Şubat günü tek kaynaktan hesap; 2/3 Şubat belirsizliği ic_not'ta	ic_not	İkinci akademik kaynakla gün teyidi
+m-038285, m-038319, m-038339, m-004239	5	Savaş maddesinde haritada nokta/savaş simgesi yok ("Bu maddenin haritada nokta yeri işaretlenmemiş"); sefer oku görülmedi	sayfa uyarısı; yer_id boş	Yer noktası ve savaş simgesi ekle (yeri tartışmalıysa beyanla)
+m-038334 / m-038339	3	1013 fethi ve 1016 bölüşmesi haritada görünmüyor (renk değişmiyor; toprak=true)	1013/1016 görünümleri	Danimarka egemenliği dönemlerini yerleşimlere işle
+m-004239	3	Carham: Lothian'ın İskoçya'ya geçişi haritada denetlenemedi; kamera olaya gitmiyor	1016 görünümü güneyde kaldı	Edinburgh/Lothian noktası ve dönemi kontrol et
+m-038308	3	Olay yeri Corfe, yer alanı Southampton	yer_id	Corfe noktası ya da beyan
+GENEL	1	İlk 20 maddenin hiçbirine bağlı ek okuma kartı bulunamadı	ekokuma_ingiltere_*.js: 900-1030 tarihli kart yok (yalnız dosya taraması)	Brunanburh ve 1016 için kart düşün
