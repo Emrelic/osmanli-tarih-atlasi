@@ -576,7 +576,7 @@ def k_is_bekle(a):
             hepsi = notlar()
             benim = [i for i in hepsi if OTURUM + kim in sahip_etiketleri(i)]
             cevap = [i for i in benim if kimde(i) == "claude"]
-            canli = [i for i in benim if kimde(i) in ("claude", "antigravity")]
+            canli = cevap      # sınır yalnız sırası Claude'da olanı sayar
             for i in cevap:
                 print("CEVAP #%d%s · %s" % (i["number"], " [mutabik: uygula, kapat]" if MUTABIK in etiketler(i) else "",
                                             (i.get("title") or "")[:70]))
@@ -620,7 +620,7 @@ def k_al(a):
         digerleri = [i for i in notlar()
                      if OTURUM + kim in sahip_etiketleri(i) and i["number"] != a.no]
         if a.havuz:                   # yürütücü havuzu: ayrı konular da alınır; biten ve Emre'yi bekleyen sayılmaz
-            digerleri = [i for i in digerleri if kimde(i) in ("claude", "antigravity")]
+            digerleri = [i for i in digerleri if kimde(i) == "claude" and i["number"] != a.no]
             if len(digerleri) >= GRUP_UST:
                 print("Havuz dolu: %d canlı not (üst sınır %d)." % (len(digerleri), GRUP_UST))
                 return BOS_YOK

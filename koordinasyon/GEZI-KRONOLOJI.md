@@ -1,0 +1,33 @@
+# Madde madde harita gezisi (Emre, 27 Aralık 2026)
+
+Her bilgisayarda bir GEZGİN oturumu bir devletin kronolojisini baştan sona, madde madde yürür; tuhaflık ve yanlış görünce
+post-it açar. Not çözme gezginin işi değildir (yürütücü: `POSTIT-ZINCIR.md`). Pilot: MAC, `osmanli`.
+
+## Paylaşım
+| Makine | İlk iş | Sonra |
+|---|---|---|
+| MAC | `osmanli` | güney ve orta Asya devletleri |
+| HAVVA, EMRELIC, UMIT, KASA, LAB | `node arac/gezi_devlet.js sirada <AD> 5` listesindeki ilk devlet | listedeki sıradaki |
+
+## Döngü (devlet kimliği = `gezi_madde.js` argümanı)
+1. `node arac/gezi_madde.js sirada <devlet> 10` → sıradaki on madde ve sitede açan bağlantılar.
+2. Her madde için bağlantıyı aç (tek sekme) ya da sitede oynatma düğmesiyle ilerle. Başlığı **ve detayı** oku, sonra bak:
+   - **Harita uyumu:** maddede anlatılan değişim haritada tam o günde görünüyor mu (bir gün öncesiyle karşılaştır).
+   - **Semboller:** savaş, kuşatma, antlaşma işaretleri doğru yerde ve doğru günde mi.
+   - **Boşluk, enklav, eksklav:** her biri sorgulanır; gerçek mi, veri eksiği mi.
+   - **Etiketler:** o gün var olmayan ad, devlet ya da şehir adı (anakronizm).
+   - **Ek okuma:** kartlar bu maddeyle ilgili mi, içlerinde yanlış var mı, son kullanıcıya anlamsız metin var mı
+     (dosya adı, commit, not numarası, "BEYANLI YAKLAŞIKLIK" gibi çalışma dili, kırık karakter).
+3. Sorun varsa: `py arac/not_ac.py --kim <AD> --gun <t> --enlem … --boylam … --dosya F`. İlk satır yer + sorun; sonra
+   **Görünen · Olması gereken · Madde** (`t#n`) · **Veride**. Aynı kök nedenin birçok yeri tek nottur.
+4. On madde bitince `node arac/gezi_madde.js bitti <devlet> <son t#n>`; 1'e dön.
+
+## Ayırt et
+Yayındaki harita son koşunun çıktısıdır. Not açmadan önce `origin/main` verisine bak: veri doğru, yalnız harita eskiyse not
+açma, raporunda "koşu bekliyor" yaz. Bakamadığın şeyi "baktım" yazma; site açılmıyorsa "yalnız veri" yaz.
+
+## Sınırlar
+- Çözülmeyi bekleyen gezi notu 20'yi geçince `not_ac.py` açmaz: geziyi durdurma, sorunları raporuna biriktir.
+- Veri, kod, üretilmiş dosya değiştirme; itme, koşu, denetle, paketle yok. Haiku kullanılmaz.
+- 50 maddede bir ya da bağlam %60'ı geçince ≤5 satır rapor ver: gezilen aralık, açılan notlar, atlanan.
+- Haftalık token tavanı geçerlidir (Pazar %79).

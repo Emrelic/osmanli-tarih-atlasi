@@ -13,7 +13,7 @@ Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çö
 | Antigravity neye bakacağını bilmiyordu | sıra listesi yoktu | `agy-sira --bekle`, `agy-yanit` |
 
 ## Yürütücü oturumu (her bilgisayarda 1, işi çoksa 2)
-Bir oturum en çok 8 canlı notun sahibidir; not başına ayrı oturum açılmaz (kaynak ve token).
+Bir oturum, sırası Claude'da olan en çok 8 notu birlikte taşır; not başına ayrı oturum açılmaz (kaynak ve token).
 Aynı bölge ve kök nedendeki notları birlikte çöz. Emre'yi bekleyen ve biten not sayılmaz.
 1. `py arac/not.py is-bekle --model <sonnet|opus>` — Bash `run_in_background: true`. Model beklerken çalışmaz.
    Bağlam %50'yi geçtiyse `--yalniz-cevap` ekle (yeni not alma).
@@ -30,9 +30,15 @@ Aynı bölge ve kök nedendeki notları birlikte çöz. Emre'yi bekleyen ve bite
 ## Antigravity (Emre'nin yerine değerlendirir)
 Yönerge: `koordinasyon/ANTIGRAVITY-POSTIT.md`. `agy-sira --bekle` ile sırasını bekler, `agy-yanit` ile yazar.
 
+## Arşiv (Emre, 27 Aralık 2026: "işi bitince arşivlenecek"; 16.10'daki "yalnız Emre arşivler" kuralının yerine)
+Yürütücü `py arac/not.py arsivle N` yapar, **ancak** üçü birden sağlanınca: ① Antigravity `--mutabik` yazdı ② Emre'ye soru
+yok (`karar:emre` yok) ③ değişiklik gerekmedi (`dogru-bulundu`) **ya da** düzeltme `origin/main`de (`git merge-base
+--is-ancestor <commit> origin/main`). Dalda bekleyen düzeltme "bitti" değildir: not açık kalır. Harita koşu bekliyorsa bunu
+arşivden önceki son yoruma yaz. Antigravity arşivlemez.
+
 ## Not ne zaman biter
 - **Mutabık + çözüldü:** Antigravity `--mutabik` yazdı, Claude düzeltmeyi commit'leyip `cozuldu` ya da `dogru-bulundu` yaptı.
-  Emre sitede arşivler. "Çözüldü" haritada görünüyor demek değildir: sınır değişikliği bir sonraki koşuyu bekler.
+  Arşiv koşulu yukarıda. "Çözüldü" haritada görünüyor demek değildir: sınır değişikliği bir sonraki koşuyu bekler.
 - **Emre'de:** `karar:emre`. İki yolla konur: karar gerçekten Emre'nindir ya da 4 turda anlaşılamadı. Emre sitede yazınca
   zincir kaldığı yerden sürer.
 - Claude mutabakattan sonra çözümü değiştirirse `mutabik` düşer, Antigravity yeniden bakar.
