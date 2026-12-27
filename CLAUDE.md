@@ -255,6 +255,9 @@ dersler/                 kuralların vakaları (DIZIN.md) · denetim/ teslimler 
 
 ## Veri kuralları
 
+- **"Koşudan sonra görünür" derken koşu numarası yazılır** (Emre, 27 Aralık 2026, post-it #341): düzeltmenin hangi koşuya
+  yetişmediği ve hangisinde görüneceği belirtilir (ör. "Koşu 1224'e yetişmedi; 1224'ten sonraki ilk tam koşuda görünür").
+
 - `s:[{d:"..."}]` içindeki devlet kimliği `devletler.js`teki gerçek `id:` olmalı ve
   `arac/renkler.py` **`BOYALAR`**da tanımlı olmalı; yoksa bölge boyanmaz.
 - Dönemler çakışmaz, ters olmaz, **sıfır uzunlukta olmaz** (Tebriz `f=t` yüzünden Çaldıran'dan

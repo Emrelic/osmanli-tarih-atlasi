@@ -12,6 +12,10 @@ Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çö
 | Yeni not için oturum açılamıyordu | Emre yazmadan başlayan turda uygulama yeni oturumu reddediyor | açık yürütücü işi kendi alır (`is-bekle`) |
 | Antigravity neye bakacağını bilmiyordu | sıra listesi yoktu | `agy-sira --bekle`, `agy-yanit` |
 
+## Donanım freni (Emre, 27 Aralık 2026)
+Bilgisayar sıkışıksa (boş bellek < %20, ya da < %45 iken takas > %80) `is-bekle` bir yürütücüye en çok 2 not verir; rahatlayınca
+8'e döner. Sıkışıkken yeni oturum açılmaz. Ölçüm yalnız macOS'ta; öteki makinede koordinatör gözle yapar.
+
 ## Kapalı döngü (Emre, 27 Aralık 2026: "bisiklet zinciri gibi döngüsel")
 gezgin not açar → yürütücü analiz eder, rapor yazar, düzeltir → Antigravity ölçer, itiraz eder ya da mutabık yazar →
 (Emre'ye soru varsa not onu bekler; döngü öteki notlarla sürer) → düzeltme ana dala girer → yürütücü arşivler →
