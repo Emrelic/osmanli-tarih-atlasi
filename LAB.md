@@ -1,10 +1,18 @@
-# LAB raporu — GEZİ-KRONOLOJİ 3. dilim + `tekrar` denetimi — YALNIZ VERİ — atlas-17 [ef823b] — postit-zincir-1227 71a894143
-Yeni sıra: LAB'ın ilk dört satırı kacar, macaristan-habsburg, turkiye-cumhuriyeti, belcika (maddeleri okundu: 6+7+11+9, görsel yok, `bitti` yok). Yeni not taslağı YOK.
-## `gezi_madde.js tekrar` (26 devlet: yeni 4 + önceki 22)
-Araç 26 devletin hepsinde "0 benzer madde çifti · 0 yinelenen cümle" verdi, AMA bilinen T-1 çiftini (yugoslavya 1929-10-03#1/#2, aynı gün aynı olay) KAÇIRDI: ölçüt Jaccard ≥0,5 (ortak/birleşim); bu çiftte 5/13=0,38. Yani "0" temiz değildir, araç kısa+uzun biçimdeki mükerrere kördür.
-Sınama (yerel kopya, repo değişmedi): ölçüt örtüşme katsayısı (ortak ≥4 sözcük, ortak/küçük küme ≥0,7, 372 gün) → 26 devlette YALNIZ T-1 çıktı; başka çift yok. Önerim: arac/gezi_madde.js:50 ölçütü bu hâle çekilsin (yalnız Emre/koordinatör kararı; ben dosya değiştirmedim).
-Aracın kapsamadığı: devletler ARASI mükerrer. Gördüğüm iki: (1) macaristan 1527-01-01#1 ile macaristan-habsburg 1526-12-17#1 aynı olay (Ferdinand'ın seçilmesi) → T-6'ya ek; (2) burhaneddin 1395#1 ile mutahharten 1395#1 aynı Pulur savaşı (T-8'de var).
-## Okunan yeni maddelerde veri şüphesi
-Yok (kaynak aranmadı). Not: kacar 1821-01-01#1 "(1823'e dek)" ay/gün yok, 01-01 (T-8 sınıfı olabilir, metinde ay yok → belirsiz). Türkiye Cumhuriyeti: 100 yılda 11 madde (1923-2023), 2002+ yok = boşluk bilgisi, not önerisi zayıf.
-## Ölçülemeyen
-Görsel kalemlerin hepsi (site donuyor). Gevşetilmiş ölçütün yanlış-pozitif oranı: 1 çiftte sınandı, genelleme yok.
+# LAB raporu — GEZİ-KRONOLOJİ 4. dilim — YALNIZ VERİ — atlas-17 [ef823b] — postit-zincir-1227 84b1f2fc1
+Okunan: akkoyunlu 11, mainz-elektorlugu 5, hafsi 4 madde (toplam 29 devlet). `tekrar` (yeni eşik) üçünde 0; eşik düzeltmesinden sonra yalnız bu üç devlette koştu, önceki 26'yı yeniden koşmadım. Görsel yok, `bitti` yok.
+
+## T-9 (aç: --gun 1501-07-01 --enlem 38.08 --boylam 46.29 --yaricap 300)
+Aynı olay iki devlette farklı günlerde: akkoyunlu 1501-01-01, safevi 1501-07-01 (Tebriz'in alınışı)
+Görünen: akkoyunlu 1501-01-01#1 "Şah İsmâil Tebriz'i alarak hânedanın merkezî iktidarına son verdi"; safevi 1501-07-01#1 "Şah İsmâil Tebriz'i aldı, On İki İmam Şiîliğini resmî mezhep ilan etti".
+Olması gereken: aynı olay aynı gün (ya da biri yıl-teyitli beyanlı). Hangisinin doğru olduğunu bilmiyorum, kaynak aranmadı.
+Madde: akkoyunlu 1501-01-01#1, safevi 1501-07-01#1.
+
+## T-10 (aç: --gun 1534-09-22 --enlem 36.8 --boylam 10.18 --yaricap 150)
+Barbaros'un Tunus seferi: hafsi 1534-01-01, osmanli 1534-09-22; ikinci olay Tunus 1574: hafsi 1574-09-13, osmanli 1574-08-25
+Görünen: hafsi 1534-01-01#1 "Barbaros Hayreddin Paşa Tunus'u aldı, ertesi yıl V. Karl geri verdi" ↔ osmanli 1534-09-22#1 "Barbaros'un Tunus'u fethi"; hafsi 1574-09-13#1 "Sinan Paşa Tunus'u kesin olarak fethetti" ↔ osmanli 1574-08-25#1 "Tunus'un kesin fethi".
+Olması gereken: iki devlet aynı günü yazar. 1534'te hafsi madde yıl başına, osmanli maddesi Eylül'e yazılı (gün biliniyor); 1574'te 19 gün fark (hangisi kale/hangisi şehir bilinmiyor, kaynak aranmadı).
+Madde: hafsi 1534-01-01#1, 1574-09-13#1; osmanli 1534-09-22#1, 1574-08-25#1.
+
+## Gözlem
+mainz-elektorlugu 5 maddenin 5'i "(yalnız yılı biliniyor)" ve hepsi 01-01 (beyanlı, doğru kural). akkoyunlu 1453-01-01 "tahtına çıktı" ve 1481-01-01 "Hasan Padişah Kanunnâmesi" 01-01 (yıl bilinip bilinmediği metinde yok, T-8 sınıfı belirsiz).
+Ölçülemeyen: görsel kalemler. Kalan LAB sırası: GEZI-SIRA 84b1f2fc1'de 5. satırdan sonra (hafsi'den sonraki LAB satırları) — okumadım.
