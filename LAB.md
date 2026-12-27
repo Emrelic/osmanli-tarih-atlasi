@@ -1,16 +1,12 @@
-# LAB raporu — GEZİ-KRONOLOJİ 6. dilim — YALNIZ VERİ — atlas-17 [ef823b] — postit-zincir-1227 0caf97ff0
-Koordinatör: K-A → #573/#574, K-B → #561 açık; yeni not açılmaz. Ek örnekler (Georgievsk, Amasya, Serbedârîler) 5. dilim raporunda duruyor.
-Okunan bu dilim (15): portekiz 13, bulgaristan-halk 8, adal 4, kirim 9, cungar 4, norvec-kralligi 5, sur-hanedani 4, afgan-durrani 12, bicapur 4, bengal-sultanligi 4, arnavutluk-cumhuriyeti 14, flandre 15, brabant-dukaligi 11, luksemburg-dukaligi 5, schleswig-holstein 4 (toplam 58 devlet). `tekrar`: 15/15'te 0. Görsel yok, `bitti` yok.
-
-## K-C (aç, yeni kök neden: --gun 1946-09-15 --enlem 42.7 --boylam 23.3 --yaricap 300) — kullanıcıya görünen madde başlığında kaynak tartışması / çalışma dili
-Görünen: madde başlığı (`b:`) içinde yazım-süreci metni:
-- "(zayıf kaynak)" / "(gün zayıf kaynak)": 6 madde, data/devletler.js satır 16333 (bulgaristan-halk 1946-09-15 "Monarşi kaldırıldı… (zayıf kaynak: 8 Eylül referandumu sonrası)"), 16371, 16375, 16376 (Yunan İç Savaşı Grammos-Vitsi), 16380 (1973 Ioannidis), 16913 (Holetown/Barbados).
-- Köşeli parantezli kaynak notu: Singapur teslimi "[gün: Britannica 'çıkarma 8-9 Şubat…'; 15 Şubat ikincil kaynaklarla — akademik ikinci kaynak aranacak]" ("aranacak" = yapılacak iş notu); Timor işgali "['en geç 24 Şubat' — Britannica; Dili'nin işgal günü kaynakta ayrı verilmiyor]".
-- Kaynak karşılaştırması başlıkta: "(Wikipedia 1531 yazar, Britannica 1536)" (Monferrato, II. Federico Gonzaga); "(kaynaklar 8 ve 18 Şubat verir; 8 Şubat Britannica ve Polonya Yahudi Tarihi Enstitüsü makalesinde)" (Varşova 1813); "(kaynaklar 1630-1635 arasında verir, Britannica 1631)" (Njinga).
-Ölçüm: devletler.js'te `b:` içinde "Britannica" geçen 35 madde; "zayıf kaynak" 6; "aranacak" 1; "akademik" 3. 35'in hepsi sorunlu değil, çoğu muhtemelen tarih çelişkisi beyanı (CLAUDE.md kaynak kuralı çelişkiyi ic_not'ta ister, başlıkta değil); tek tek bakmadım. Toplam `b:` 13.127.
-Olması gereken: başlık yalın olay cümlesi; kaynak/çelişki/belirsizlik `ic_not` ya da `kaynak` alanında. Kullanıcıya "zayıf kaynak" ya da "Wikipedia yazar" görünmemeli (GEZI-KRONOLOJI "çalışma dili" ölçütü). Sitede görünüp görünmediğini ölçemedim (site donuyor) — yalnız veri.
-Veride: data/devletler.js satırları yukarıda; paket_05.js'te aynı maddeler (üretilmiş).
-
-## Bilgi (not değil)
-Seyrek madde: portekiz 1128→1507 arası 379 yılda madde yok; cungar 4, sur-hanedani 4 madde. Madde sayısı çekirdek olayları (ör. Portekiz için bu aralıkta hiç sefer/antlaşma) kapsamıyor olabilir; kaynak aranmadı, öneri zayıf. adal 1577-01-01 ve 1887-01-06 doğru görünüyor (gün var).
-Ölçülemeyen: görsel kalemler. Kalan LAB satırları: GEZI-SIRA 0caf97ff0 satır 288 (latin-imparatorlugu) ve sonrası.
+# LAB raporu — YARIM — 27.12.2026 — atlas-17 [ef823b]
+## YARIM
+**Gezide kaldığım yer:** GEZI-KRONOLOJI, yalnız veri. Sıra dosyası postit-zincir-1227 0caf97ff0, LAB satırları: okunan 58 devlet, SIRADAKİ satır 288 `latin-imparatorlugu` (ardından kalan LAB satırları; toplam 387). Hiçbir devlet `bitti` işaretlenmedi (görsel ölçülemedi), yani `~/.atlas-gezi-madde-*.txt` defterleri boş; gezi sıfırdan sayılır, ama okunan devletlerin listesi koordinasyon/LAB.md dilim raporlarında (3., 5., 6. dilim, 027d371e9, 4e5921ea7, 1ac64f8cf).
+**Notlar (taslak → durum):**
+- T-1 (yugoslavya 1929 mükerrer), T-2 (burhaneddin 1381/1382), T-3 (eflak 1821): koordinatör açtı (söylendi, numarayı görmedim).
+- K-A → #573/#574, K-B → #561: koordinatör açtı.
+- T-6 (macaristan 1527-01-01 + macaristan-habsburg + dogu-macar üçlüsü) ve T-7 (moskova 1325/1328): AÇILDI MI BİLMİYORUM; taslak olarak LAB.md'de duruyor.
+- K-C (başlıkta "zayıf kaynak"/Britannica/Wikipedia çalışma dili): AÇILMADI; karar koordinatörde.
+- T-4 (yugoslavya "detay yok"): zayıf, açılması önerilmedi.
+**İtilmemiş commit: 0.** Dosya değiştirmedim; ana checkout'taki commit'siz denetim/VERITABANI-GECISI-ANALIZ-2112.md benim değil. Çalışma kopyaları scratchpad'de (zc, om; silinebilir, repoda değil). Süren süreç yok, tarayıcı sekmesi kapalı.
+**Emre'den beklenen:** atlas-17 arşivi; C:\atlas\.claude\worktrees\lab-teyit2-3r elle silinsin; GitHub token yenilenmesi (not_ac 401).
+**Ölçülemeyen:** görsel kalemlerin hepsi (site donuyor); NOT-6 (Güney Ontario) altlık kapalıyken bakılmadı.
