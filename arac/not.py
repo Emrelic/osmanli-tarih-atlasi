@@ -123,16 +123,20 @@ def gh(yol, yontem="GET", govde=None, yazma=False):
                                    data=veri, headers=h, method=yontem)
     # Yarım inen yanıt (IncompleteRead) eskiden yakalanmıyordu ve bekleme betiğini öldürüyordu
     # (27.12.2026). Okuma yeniden denenir; yazma denenmez (yorum iki kez basılmasın).
-    deneme = 4 if yontem == "GET" else 1
+    # Tek istisna: bağlantı hiç kurulamadıysa (URLError) istek gitmemiştir, yazma da yeniden denenir.
     try:
-        for k in range(deneme):
+        for k in range(4):
             try:
                 with urllib.request.urlopen(istek, timeout=30) as r:
                     ham = r.read().decode("utf-8")
                     return json.loads(ham) if ham else None
-            except (http.client.HTTPException, ConnectionError, TimeoutError, ValueError) as e:
-                if k == deneme - 1:
-                    raise Olculemedi("ağ, yanıt yarım geldi: %r" % e)
+            except urllib.error.HTTPError:
+                raise
+            except (http.client.HTTPException, OSError, ValueError) as e:   # Python 3.9: socket.timeout yalnız OSError
+                gitmedi = isinstance(e, urllib.error.URLError)
+                if k == 3 or not (yontem == "GET" or gitmedi):
+                    raise Olculemedi("ağ: %s" % (e.reason if gitmedi else "%r — yazma ulaşmış olabilir, önce oku" % e
+                                                  if yontem != "GET" else repr(e)))
                 time.sleep(2 * (k + 1))
     except urllib.error.HTTPError as e:
         metin = e.read().decode("utf-8", "replace")[:300]
@@ -141,8 +145,6 @@ def gh(yol, yontem="GET", govde=None, yazma=False):
         if e.code == 403:
             raise Olculemedi("GitHub istek sınırı: " + metin)
         raise RuntimeError("GitHub %d: %s" % (e.code, metin))
-    except urllib.error.URLError as e:
-        raise Olculemedi("ağ: %s" % e.reason)
 
 
 def coz(issue):
