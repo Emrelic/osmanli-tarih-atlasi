@@ -328,4 +328,15 @@ window.YERLESIMLER_AMERIKA3 = [
 // çünkü işgalin bu yerleşim için başlangıç/bitiş GÜNÜNÜ ölçemedim.
 // `bulunamadı` demek uydurmaktan iyidir (`CLAUDE.md §4`). AÇIK KALEM.
 
+{ ad:"Ascensión (Chihuahua)",
+  tur:"sehir",
+  lat:31.0910,
+  lon:-107.9969,
+  g:0,
+  k:0,
+  kur:"1887-10-18",
+  s:[{f:"1887-10-18",t:"2000-12-31",d:"meksika"}],
+  kaynak:"INEGI, Evolución histórica de los municipios de México de 1810 a 2020. Chihuahua (2023), s.129 «Creación de los municipios»: Ascensión 18 de octubre de 1887 (municipalidad). https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463909460.pdf · koordinat: OSM Nominatim (ODbL), 27.12.2026",
+  neden:"POSTIT #245 bölge 3 (90×121 km noktasız alan). Modern dilim: 1887 öncesi komşu peteklere kalır (BEYANLI YAKLAŞIKLIK)." },
+
 ];
