@@ -1,3 +1,22 @@
+# GENEL koordinatör notu — 27.12.2026 gece (son) — MACAIR 27 ARALIK-B (local_90a12fa6)
+Bu bölüm aşağıdakilerin hepsine üstündür.
+
+## KARAR (Emre, 27.12 gece, genel koordinatör ekranı): her bilgisayar kendi döngüsünü yürütür
+Kendi payını gezer, notu kendi adıyla açar, kendi Claude'u + Antigravity'si + Chrome'daki kaynaklarıyla çözer. Teker teker kurulur: **önce HAVVA**, döngü kapanınca KASA, UMIT, EMRELIC, LAB. "Antigravity yalnız Mac'te" kuralı bununla kalktı.
+- Kural ve araç: origin/zincir-makine-agy-2712 24b794389 (main'de DEĞİL; iki yönde sahte veriyle sınandı). Kapıya girecek.
+- HAVVA'ya kurulum emri gitti: A kurulum (şimdi) · B var olan `gezi:havva` notları · C gezi (10 devlet, en çok 5 not): yalnız koşu inişinden sonra VE kuyruk 50'nin altındayken ben "başla" yazınca.
+- Kuyruk ölçümü: Claude 23 + Antigravity 68 = 91 not bekliyor, sınır 50. Yeni not açılamaz; önce Antigravity kuyruğu erimeli. Mac Antigravity'si açık ama son commit'i 19:14.
+- UMIT'te Antigravity kurulu bulunamadı; KASA'da C diskinde 13 GB boş; EMRELIC 2,1 GB, LAB 2,8 GB boş bellek (22:10 ölçümü).
+
+## Kapıya hazır dallar (Kapı MAC'e, iniş main'e girince)
+kasa-ceviri-mac6-2712 e4720d199 (emrelic 17d6edb55 + mac6 a7290e612 + 29 dil; birlikte ön kapı ÖLÇÜLMEDİ) · worktree-postit-havva-496 18ac7c044 · claude/reverent-hellman-cc7828 42c5b8767 (UMIT) · emrelic-588-cibal df9f83050 · postit-opus-mac4 63b3e4327 · postit-540-isa dd7d9c0e6 · zincir-makine-agy-2712 24b794389 (hepsi ÖLÇÜLMEDİ).
+ALINMAZ: emrelic-469-gol 6c908fb7a (yedek; #469 Emre'de), postit-agy-2712 ucu, eski 404/419/425/429/432.
+
+## Durum
+Koşu 1226: kuru kapı sınaması bitti, gerçek push turu sürüyor. EMRELIC 27 emekli. KASA `main`e itmiyor.
+Emre'den beklenen: #469 (göl katmanı Urmiye'de fark yaratmıyor; öneri vazgeçmek) · #494 Cimma (tek dayanak Lindahl 2005) · Opus ekranında 11 notu devralma izni · Kapı MAC ekranında main izni · LAB ekranındaki onay · iki Mac önleminin CLAUDE.md'ye yazılması · forum SQL.
+
+---
 # GENEL koordinatör notu — 27.12.2026 22:10 — MACAIR 27 ARALIK-B (local_90a12fa6)
 
 ## PLAN (Emre, 27.12 gece, genel koordinatör ekranında: "tüm makineler çalışsın gerekirse; UMIT ve HAVVA mesaide yavaş ve kontrollü, ötekiler tam gaz")
