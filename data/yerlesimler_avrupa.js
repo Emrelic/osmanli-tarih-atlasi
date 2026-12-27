@@ -864,7 +864,7 @@ window.YERLESIMLER_AVRUPA = [
      {f:"1917-11-07",t:"1918-05-26",d:"transkafkasya",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
      {f:"1918-05-26",t:"1921-02-25",d:"gurcistan-demokratik-cumhuriyeti",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
      {f:"1921-02-25",t:"1922-03-12",d:"sovyet-rusya",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
-     {f:"1922-03-12",t:"1936-12-05",d:"zakafkasya-sfsc",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
+     {f:"1922-03-12",t:"1936-12-05",d:"sovyet-rusya",kaynak:"zincir Kutaisi kaydından devralındı; KÖK NEDEN #484 (27.12.2026): Gürcistan/Transkafkasya yerleşimlerinin hepsi 1921-1991 sovyet-rusya (Tiflis, Kutaisi, Batum, Sohum, Bakü); yalnız bu nokta zakafkasya-sfsc idi = tutarsız iki noktalık yama. Hizalandı: sovyet-rusya (ZSFSC künyesi devletler.js zakafkasya-sfsc ayrı polity olarak durur; tüm Transkafkasya ZSFSC isteniyorsa ayrı karar, borç)."},
      {f:"1936-12-05",t:"1991-04-09",d:"sovyet-rusya",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
      {f:"1991-04-09",t:"2000-12-31",d:"gurcistan-cumhuriyeti",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"}],
   d:[], v:[],
