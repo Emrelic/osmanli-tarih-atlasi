@@ -1,6 +1,9 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1074-01-01:0":{"b": ["Philaretos zajął Malatyę", "9c80e3bd"], "d": ["Philaretos, który założył ormiańskie księstwo w Cylicji, zajął Malatyę, występując jako przedstawiciel Bizancjum, i zarządzał nią przez namiestników (m.in. Gabriela).", "958ede64"]},
+"OLAYLAR_T5_1000A:1074-01-01:1":{"b": ["Emir Danişmend zdobył Tokat", "c9321fb6"], "d": ["Po zwycięstwie pod Manzikertem emir Danişmend zabrał Tokat Bizancjum.", "dcc7f8e2"]},
+"OLAYLAR_T5_1000A:1085-01-01:0":{"b": ["Seldżucy odebrali Hasankeyf Marwanidom", "4fa9d559"], "d": ["Za panowania Malikszaha Seldżucy położyli kres władzy Marwanidów i zajęli także Hasankeyf.", "b9794646"]},
 "OLAYLAR_T5_1000A:1085-05-31:0":{"b": ["Syn Fahr ad-Dawli zajął Amid, władza Marwanidów dobiegła końca", "ecaf6b03"], "d": ["Zaim ar-Ruasa, syn Fahr ad-Dawli Ibn Dżahira, wyznaczonego przez Malikszaha, odebrał Amid Marwanidom.", "8745ce9d"]},
 "OLAYLAR_T5_1000A:1093-01-01:0":{"b": ["Tutusz zajął Diyarbekir", "469b8ebc"], "d": ["Po śmierci Malikszaha Tutusz, pretendent do sułtanatu, zajął okolice Diyarbekiru i wziął do niewoli ostatniego emira marwanidzkiego, Mansura.", "52daa285"]},
 "OLAYLAR_T5_1000A:1095-01-01:0":{"b": ["Turkmeński bej Sadr zaczął panować w Amid", "3d67b786"], "d": ["Po śmierci Tutusza turkmeński bej Sadr objął władzę w Amid; jego następca Inal założył dynastię Inalogullari.", "5fdca35c"]},

@@ -1,6 +1,11 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1100-01-01:0":{"b": ["Niksar under Danishmendid rule — a dated attestation in the source", "81181870"], "d": ["The source shows the city of Niksar under the administration of the Danishmendids at this date; earlier ownership is not dated in the source (the map shows the period before this date as blank).", "94589db1"]},
+"OLAYLAR_T5_1000A:1102-09-18:0":{"b": ["The Danishmendid Gümüştegin Gazi took Malatya", "87f1166c"], "d": ["Gümüştegin Gazi captured Malatya at the end of a siege.", "2d0e9668"]},
+"OLAYLAR_T5_1000A:1106-09-02:0":{"b": ["Kılıcarslan I took possession of Malatya", "eca366d5"], "d": ["After Gümüştegin's death, Kılıcarslan I joined Malatya to Seljuk lands after a siege of more than two months.", "69bdbc2c"]},
+"OLAYLAR_T5_1000A:1108-03-04:0":{"b": ["The Mazyadid Sadaqa died at al-Nuʿmāniyya, Hilla passed to the Seljuks", "e5ecea7c"], "d": ["Muhammad Tapar defeated Sadaqa; his son Dubays was taken prisoner and was not permitted to return to Hilla.", "be1e2910"]},
+"OLAYLAR_T5_1000A:1111-01-01:0":{"b": ["İlarslan retook Elbistan from Tancred", "923962c2"], "d": ["Elbistan, which Tancred, Prince of Antioch, had taken, was retaken by İlarslan, the atabeg of Tuğrul Arslan, the malik of Malatya.", "ce0754bd"]},
 "OLAYLAR_T5_1000A:1112-01-01:0":{"b": ["The Artuqid Belek became master of Harput", "83425a6e"], "d": ["Belek b. Behrâm, a grandson of Artuk Bey, became master of Harput and founded his beylik centred on Palu.", "ff838897"]},
 "OLAYLAR_T5_1000A:1116-01-01:0":{"b": ["Niğde under the rule of the Anatolian (Turkey) Seljuk State — a dated attestation in the source", "dfb24c4b"], "d": ["The source shows the city of Niğde under the administration of the Anatolian (Turkey) Seljuk State at this date; earlier ownership is not dated in the source (the map shows the period before this date as blank).", "a887c210"]},
 "OLAYLAR_T5_1000A:1117-01-01:0":{"b": ["Dubays returned to Hilla", "9bc0e03a"], "d": ["After Muhammad Tapar's death, Dubays was able to go to Hilla in the time of the Iraqi Seljuk sultan Mahmud.", "d9aec87c"]},

@@ -1,6 +1,7 @@
 /* ÇEVİRİ sw · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sw","olay",{
+"OLAYLAR_T5_1000A:1204-01-01:0":{"b": ["Dola ya Kigiriki ya Trabzon yaanzishwa — Giresun na Sinop pia ndani ya mipaka yake", "a99b6ba0"], "d": ["Aleksios Komnenos, aliyekimbilia Trabzon kwa kutekwa kwa Istanbul na Walatini, alijitangaza maliki; mji ukawa kituo cha dola mpya. Dola iliyoanzishwa na wajukuu wa Komnenos Aleksios na David ilienea hadi Sinop; Giresun pia ilibaki ndani ya mipaka ya Dola ya Kigiriki ya Trabzon.", "dd95df25"]},
 "OLAYLAR_T5_1000A:1204-04-13:0":{"b": ["Kütahya chini ya utawala wa Dola ya İznik (Laskaris) — ushahidi wenye tarehe katika chanzo", "d91fa405"], "d": ["Chanzo kinaonyesha mji wa Kütahya katika tarehe hii chini ya utawala wa Dola ya İznik (Laskaris); umiliki wa awali haujawekewa tarehe katika chanzo (ramani inaonyesha kipindi cha kabla ya tarehe hii kikiwa tupu).", "bf3cfab2"]},
 "OLAYLAR_T5_1000A:1205-01-01:0":{"b": ["Ebû Bekir wa İldenizli ateka Merâga", "03faed10"], "d": ["Alâeddin Körpearslan wa Ahmedîlî alilazimika kuiachia Atabeg Ebû Bekir wa İldenizli ngome ya Merâga.", "742aae78"]},
 "OLAYLAR_T5_1000A:1206-01-01:0":{"b": ["Waseljuk waliteka Denizli na Honaz", "1053ccc8"], "d": ["Katika utawala wa pili wa I. Gıyaseddin Keyhusrev, Denizli na Honaz zilipita kwa Waseljuk (vyanzo vya Kibizanti vinasema 1196, makala ya selcuklular inasema 603/1207).", "c102dae3"]},

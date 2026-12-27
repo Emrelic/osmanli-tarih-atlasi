@@ -1,6 +1,8 @@
 /* ÇEVİRİ fr · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("fr","olay",{
+"OLAYLAR_P0057:1918-05-31:0":{"b": ["Fin du pouvoir soviétique à Tomsk", "7a0cd992"], "d": ["Le soviet de Tomsk a décidé le soir du 30 mai d'évacuer la ville ; le 31 mai, un petit détachement tchécoslovaque est arrivé à Tomsk.", "5d9d9f83"]},
+"OLAYLAR_P0057:1918-06-07:0":{"b": ["Les bolcheviks abandonnent Omsk", "222eac28"], "d": ["Le 7 juin 1918, les dirigeants bolcheviks d'Omsk sont partis en bateaux à vapeur en direction de Tobolsk ; la ville est passée aux antisoviétiques.", "0253fe29"]},
 "OLAYLAR_P0057:1918-06-10:0":{"b": ["Les bolcheviks évacuèrent Semipalatinsk", "17632544"], "d": ["À la suite du soulèvement armé, les bolcheviks de Semipalatinsk quittèrent la ville sans combattre le 10 juin 1918.", "4e21e618"]},
 "OLAYLAR_P0057:1918-06-18:0":{"b": ["Fin du pouvoir soviétique à Krasnoïarsk", "27a0fd04"], "d": ["Les dirigeants soviétiques quittèrent la ville le 18 juin 1918.", "18ac1187"]},
 "OLAYLAR_P0057:1918-07-11:0":{"b": ["Les unités tchèques et cosaques prennent Irkoutsk", "ad5fe591"], "d": ["Les gardes rouges s'étaient retirés la veille ; les unités tchèques et cosaques sont entrées à Irkoutsk presque sans résistance le 11 juillet 1918.", "917f3b96"]},
