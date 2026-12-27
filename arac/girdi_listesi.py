@@ -836,4 +836,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_474.js",
     # POSTIT-479-480 (27 Aralik 2026, grup arabistan-1980): Kuzey Suudi/Kuveyt kapsama noktalari
     "yerlesimler_postit_479.js",
+    # POSTIT-471-473 (27 Aralik 2026, grup asya-bosluk): 2000 Sistan, Odisha-Bastar, Tibet-Himalaya kapsama noktalari (29)
+    "yerlesimler_postit_471.js",
 ]
