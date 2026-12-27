@@ -135,3 +135,17 @@ Takvim notu: 15/28 eşlemesi iki farklı günün 13 gün farkından benim çıka
 - Légifrance décret 57-903 (403), marines.mil çalışması (403), CORE Shiraishi PDF (522), haiphong.gov.vn ve dialnet (zaman aşımı): okunamadı; aşılmaya çalışılmadı.
 - Puddu (JAH, Avsa) ve Vũ Ngự Chiêu JAS 1986 İngilizce aslı: ücretli, okunmadı.
 - Asayita için 1936 ve 1941 günü, Cimma 1936 için ikinci bağımsız kaynak: bulunamadı.
+
+# ÜÇÜNCÜ BÖLÜM (27.12, son tur)
+
+## T3-④⑤ Kuzey Sahalin, Semipalatinsk, Güney Osetya
+| yer | gün | eski→yeni | kaynak, sayfa | güven | kısa kanıt |
+|---|---|---|---|---|---|
+| Aleksandrovsk (K. Sahalin) | 1920 ilkbahar (gün yok) | Omsk hükûmeti düşünce→yerel koalisyon sovyeti (Sovyet yönetimi DEĞİL); Japon çıkarmasıyla sona erdi | V.G. Datsışen, Yaponiya. Yejegodnik 43 (2014) PDF s.4 (yearbookjapan.ru/jour/article/download/237/238), göçmen basınından aktarıyor | hakemli, dolaylı | "образовался коалиционный совет, взявший в руки власть" |
+| K. Sahalin, Sovyet yönetiminin 1918-20 başlangıcı | — | bulunamadı | Datsışen'de 1918 Sovyet başlangıcı yok; Şulatov (Slavic Studies 67) Japonca metin sökülemedi: okunamadı | — | — |
+| Semipalatinsk, Aralık 1919 | — | bulunamadı (10.06.1918 dışındaki gün yok); archives.nso.ru bağlanmadı: okunamadı | — | — | — |
+| Tskhinvali | 1920-06-08 | Sovyet iktidarı ilanı (Gürcistan bastırdı) | U.Ş. Tedeeva, Gramota 3(77) 2017, PDF s.3 (gramota.net/article/hss20170245/pdf) | hakemli; Oset bakışlı | "8 июня 1920 г. в Цхинвали была провозглашена советская власть" |
+| Güney Osetya | 1921-02-25 | Gürcistan DC→Sovyet Gürcistanı (Gürcistan geneli günü; bölgeye özgü gün yok) | Tedeeva s.3; İzvestiya KBNTs RAN makalesi s.6 (journals.rcsi.science/1991-6639/article/download/333177/324740) | hakemli | "25 февраля 1921 г. в Грузии была установлена советская власть" |
+| Güney Osetya | 1922-04-20 (çelişki: 24.04) | özerk oblast kuruldu, merkez Tskhinvali, Sovyet Gürcistanı içinde | Tedeeva s.4: 20.04; KBNTs makalesi s.2: kararname 24.04 | hakemli | "20 апреля 1922 г. был издан декрет" |
+| Kazbegi | — | ayrı el değiştirme bulunamadı; 1920'ler verisinde Gürcistan rayonu olarak geçiyor | T.V. Tadtaev, MGPU Vestnik (tarih serisi) PDF s.11 | dolaylı | "Казбегского района Грузии" |
+Öneri: oblast için 1922-04-20; 24.04 farkı ic_not'a.
