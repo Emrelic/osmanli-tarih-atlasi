@@ -2747,3 +2747,4 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #581 1594 ayaklanma günü (13 ya da 23 Kasım; Jülyen/Gregoryen) çözülmedi.
 - [ ] #585 parantezinde ileri tarih taşıyan öteki künye adları ve «Kafkasya sırtı — yerleşim noktası yok» etiketi değiştirilmedi.
 - [ ] KASA: #581 silinen dört madde (m-011551, m-038747, m-011864, m-012159) sonrası denetle + kronoloji_sira uret + paketle + damga + çeviri.
+- [ ] TOPLU İŞ (Antigravity mutabakatı #583/#585/#586, 27.12): tek çeviri turunda ① olaylar*.js b/d çalışma dili (#583; m-012098 d: parantezi dahil; #580 ile birlikte) ② «→»/«…'den» parantezli künye adları (~50) ve «Kafkas ana sırtı · yerleşim noktası yok» etiketi (#585) ③ kalan ~117 ek okuma kartı (#586).
