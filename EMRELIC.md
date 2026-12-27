@@ -1,3 +1,26 @@
+# EMRELIC durum — 27.12.2026 — BEKLEMEDE (koordinatör: yalnız Mac gezsin ve çözsün)
+
+## Yapılan
+- Yerel dal `emrelic-postit-1227` (İTİLMEDİ): bb9b46bd0 (#501, 9 noktada 1517-1557 boşluk) · 395ee44dd (#546, Aseb 1869-1882 boşluk).
+- denetle: çıkış 1; görülen kısımda 3b gövde binmesi ihlal, 8 ölçülemedi. İhlalin bu commit'lerden olup olmadığı ölçülmedi; öteki satırlar okunmadı.
+- #501, #546, #503'e yanıt yazıldı. Aldığım altı not (#501 #503 #546 #519 #494 #535) bırakıldı.
+- Gezi durduruldu: yunanistan 0 madde işaretli, sovyet-rusya yalnız ilk gün bakıldı; yeni post-it açılmadı.
+
+## Yapılacak (alan yürütücüye)
+- #503: kaynaklar aşağıda, veri yazılmadı. #546: Tacûra/Obok/Alî Sabîh/Dikhil bölünmesi. #519, #494, #535: kalan eksikler notlarda.
+
+## Emre'den beklenen
+- `emrelic-postit-1227` dalının origin'e itilmesi için onay.
+
+## #503 kaynak araştırması (alt ajan okuması, sınanmadı)
+- 7.5.1920 Moskova Antlaşması III.1 (http://www.rrc.ge/law/xels_1920_05_07_ru.htm): sınır Kutais ve Tiflis guberniyalarının kuzey sınırı.
+- Tavadze, Georgian Geographical Journal 3(1) 2023: Kazbegi Duşeti, Oni Raça uyezdinde.
+- VTsİK 20.1.1921 Dağlı ÖSSC: http://docs.historyrussia.org/ru/nodes/12851-20-yanvarya-postanovlenie-vtsik-ob-avtonomnoy-gorskoy-sotsialisticheskoy-sovetskoy-respublike
+- Sekinaev tezi: 1936 Kuzey Osetya ÖSSC; 1942 Alman işgali (ilçe düzeyi): https://www.nosu.ru/wp-content/uploads/2023/09/kand.-diss.-sekinaev-s.a.pdf
+- Eksik: 1918-1920 fiilî idare, 1919 Denikin / 1920 dönüş günleri.
+
+---
+
 # EMRELIC raporu — 27.12.2026 16:00 — içtima (MACAIR 27 isteği)
 
 ## Yapılan
