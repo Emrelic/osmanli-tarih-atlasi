@@ -781,6 +781,8 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_309_331.js",
     "yerlesimler_postit_399.js",
     "yerlesimler_postit_393.js",
+    "yerlesimler_postit_438.js",
+    "yerlesimler_postit_425.js",
     "yerlesimler_postit_370.js",
     "yerlesimler_postit_373.js",
     "yerlesimler_postit_398.js",
@@ -816,4 +818,25 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_427.js",
     # POSTIT-404-411 (26 Aralik 2026, grup asya-2000): 2000 Orta/Dogu Asya kapsama boslugu noktalari (44)
     "yerlesimler_postit_404.js",
+    # AVRUPA-2000 (27 Aralik 2026): post-it #453 #455 #457-#461 sinir yakasi kapsama noktalari (36)
+    "yerlesimler_postit_453.js",
+    # POSTIT-420 (26 Aralik 2026): Nikaragua dogusu (Karayip yakasi) 2000 kapsam noktalari (8)
+    "yerlesimler_postit_420.js",
+    # POSTIT-421 (27 Aralik 2026): Guney Venezuela ve Guyana 2000 kapsam noktalari (5)
+    "yerlesimler_postit_421.js",
+    # POSTIT-423 (27 Aralik 2026): Ekvador dogusu (Oriente) 2000 kapsam noktalari (4)
+    "yerlesimler_postit_423.js",
+    "yerlesimler_postit_423_co.js",
+    # POSTIT-446-452 (27 Aralik 2026, grup baltik-2000): 2000 Baltik-Iskandinav kapsama boslugu noktalari (30)
+    "yerlesimler_postit_446.js",
+    # POSTIT-442 (27 Aralik 2026, grup avrupa-sinir-2000): #442-#445 #462 #463 kapsama noktalari (43)
+    "yerlesimler_postit_442.js",
+    # POSTIT-464-470 (27 Aralik 2026, grup kafkasya-2000): 2000 Kafkasya/Irak boyama hatasi noktalari (18)
+    "yerlesimler_postit_464.js",
+    # POSTIT-474-478 (27 Aralik 2026, grup levant-1980): Urdun/Hicaz/Sina kapsama noktalari
+    "yerlesimler_postit_474.js",
+    # POSTIT-479-480 (27 Aralik 2026, grup arabistan-1980): Kuzey Suudi/Kuveyt kapsama noktalari
+    "yerlesimler_postit_479.js",
+    # POSTIT-471-473 (27 Aralik 2026, grup asya-bosluk): 2000 Sistan, Odisha-Bastar, Tibet-Himalaya kapsama noktalari (29)
+    "yerlesimler_postit_471.js",
 ]
