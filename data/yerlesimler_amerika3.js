@@ -328,4 +328,38 @@ window.YERLESIMLER_AMERIKA3 = [
 // çünkü işgalin bu yerleşim için başlangıç/bitiş GÜNÜNÜ ölçemedim.
 // `bulunamadı` demek uydurmaktan iyidir (`CLAUDE.md §4`). AÇIK KALEM.
 
+{ ad:"Ascensión (Chihuahua)",
+  tur:"sehir",
+  lat:31.0910,
+  lon:-107.9969,
+  g:0,
+  k:0,
+  kur:"1887-10-18",
+  s:[{f:"1887-10-18",t:"2000-12-31",d:"meksika"}],
+  kaynak:"INEGI, Evolución histórica de los municipios de México de 1810 a 2020. Chihuahua (2023), s.129 «Creación de los municipios»: Ascensión 18 de octubre de 1887 (municipalidad). https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463909460.pdf · koordinat: OSM Nominatim (ODbL), 27.12.2026",
+  neden:"POSTIT #245 bölge 3 (90×121 km noktasız alan). Modern dilim: 1887 öncesi komşu peteklere kalır (BEYANLI YAKLAŞIKLIK)." },
+
+{ ad:"Deming (New Mexico)",
+  tur:"sehir",
+  lat:32.2687,
+  lon:-107.7586,
+  g:0,
+  k:0,
+  kur:"1881-01-01",
+  kesinlik:"yil",
+  s:[{f:"1881-01-01",t:"2000-12-31",d:"abd"}],
+  kaynak:"National Register of Historic Places kayıt formu, Deming tarihî ticaret bölgesi, s.6: «This area was first platted in 1881 as the Deming Townsite» — https://npgallery.nps.gov/GetAsset/60573212-a7fd-43c7-87d2-a44bd8171db9 · koordinat yaklaşık",
+  neden:"POSTIT #245 bölge 3, ABD yakası." },
+{ ad:"Bakersfield",
+  tur:"sehir",
+  lat:35.3733,
+  lon:-119.0187,
+  g:0,
+  k:0,
+  kur:"1869-01-01",
+  kesinlik:"yil",
+  s:[{f:"1869-01-01",t:"2000-12-31",d:"abd"}],
+  kaynak:"National Register of Historic Places kayıt formu 83001183 (Bakersfield Californian binası): Havilah'taki gazete son sayısını 14 Aralık 1869'da çıkarıp Bakersfield'e taşındı — https://npgallery.nps.gov/pdfhost/docs/nrhp/text/83001183.PDF (taranmış metin) · koordinat yaklaşık",
+  neden:"POSTIT #245 bölge 1-2 arası. 1869 KURULUŞ GÜNÜ DEĞİL, yerleşimin varlık tanığı (BEYANLI)." },
+
 ];
