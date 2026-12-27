@@ -67,8 +67,8 @@
     },
     {
      "yol": "data/olaylar_ek8.js",
-     "sha": "e40263fa594ce89f",
-     "bayt": 55788
+     "sha": "791a552194ddd122",
+     "bayt": 55782
     },
     {
      "yol": "data/olaylar_ek9.js",
@@ -96,7 +96,7 @@
      "bayt": 48332
     }
    ],
-   "bayt": 180645
+   "bayt": 180639
   },
   {
    "paket": "data/paket_03.js",
@@ -708,13 +708,13 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "2f603f2fa0ea134c",
-     "bayt": 3611840
+     "sha": "ce029dc16d96b9ee",
+     "bayt": 3612259
     },
     {
      "yol": "data/yerlesimler_afrika.js",
-     "sha": "4331a840157e60c5",
-     "bayt": 717379
+     "sha": "a33d59cd770169d6",
+     "bayt": 718003
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1562738
+   "bayt": 1562776
   },
   {
    "paket": "data/paket_14.js",
@@ -924,11 +924,11 @@
     },
     {
      "yol": "data/yerlesimler_ek29.js",
-     "sha": "5f5045a7747c7e05",
-     "bayt": 461023
+     "sha": "b8d5628bce18c39e",
+     "bayt": 462280
     }
    ],
-   "bayt": 526586
+   "bayt": 526856
   },
   {
    "paket": "data/paket_15.js",
@@ -1093,11 +1093,11 @@
     },
     {
      "yol": "data/yerlesimler_ek_macaristan.js",
-     "sha": "fe8121127940cab5",
-     "bayt": 61730
+     "sha": "b88cb0b46a241620",
+     "bayt": 62149
     }
    ],
-   "bayt": 23261
+   "bayt": 23351
   },
   {
    "paket": "data/paket_19.js",
@@ -1469,8 +1469,8 @@
     },
     {
      "yol": "data/yerlesimler_zincir64.js",
-     "sha": "676cdf837185ec92",
-     "bayt": 245387
+     "sha": "2657b38f2f83c92c",
+     "bayt": 246290
     },
     {
      "yol": "data/yerlesimler_sahne1108.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 785633
+   "bayt": 785813
   },
   {
    "paket": "data/paket_25.js",
@@ -1840,8 +1840,8 @@
     },
     {
      "yol": "data/kronoloji_cok_libya.js",
-     "sha": "d57c48c6d24feda9",
-     "bayt": 54187
+     "sha": "4a7ff7d3f3746f7b",
+     "bayt": 54245
     },
     {
      "yol": "data/kronoloji_cok_okyanusya.js",
@@ -1949,7 +1949,7 @@
      "bayt": 17430
     }
    ],
-   "bayt": 1007922
+   "bayt": 1007927
   },
   {
    "paket": "data/paket_38.js",
