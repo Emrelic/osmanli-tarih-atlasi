@@ -17,7 +17,7 @@ window.YERLESIMLER_ONCE1281_YT_IRAN_ORTA_ASYA = [
   konum_kesinlik:"bolge",
   not:"YER-TANIMA: kronolojide Soğd adıyla geçer; eski adlar: -; modern: - (-). Pleiades bölge/temsilci noktası (Sogdiana, tip: region, label); BÖLGE TEMSİLCİSİ: yer bilinmiyor, bölge kaynakta",
   kaynak:"TEMSİLCİ NOKTA (çift tanık değil, bölge): Pleiades pleiades.stoa.org/places/60058 (38.9571055737, 66.8077372132) · denetim/yer-arastirma/parti_50_sonuc.json" },
-{ ad:"Cürcân", tur:"bolge", lat:37.1, lon:56.3, g:0, k:0, s:[], d:[], bos:"veri-yok", bit:"1281-01-01",
+{ ad:"Cürcân", tur:"bolge", lat:37.1, lon:56.3, g:0, k:0, s:[{f:"-0137-01-01",t:"0224-04-28",d:"part",kesinlik:{f:"onyil",t:"yil"},kaynak:"Isidoros (Kharaksli), Part Menzilleri (Stathmoi Parthikoi), W. H. Schoff cev., London 1914 (MO 26 sonrasi, milat civari; metin https://www.parthia.com/doc/parthian_stations.htm uzerinden okundu), par. 10: «Beyond is Hyrcania» (Curcan = Hyrkania); guzergahin sonu (par. 19): «As far as this place the land is under the rule of the Parthians.» | BEYANLI YAKLASIKLIK: f, bu yere ozgu bir fetih gunu degildir; Part hakimiyetinin I. Mithradates saltanati sonunda (MO 132 dolayi) kurulu oldugu kabuluyle atlas maddesi m-000907 gunune (MO 138) baglandi."}], d:[], bit:"1281-01-01",
   konum_kesinlik:"bolge",
   not:"YER-TANIMA: kronolojide Cürcân adıyla geçer; eski adlar: -; modern: - (-). Pleiades bölge/temsilci noktası (Varkana/Hyrcania/Gurgan, tip: region); BÖLGE TEMSİLCİSİ: yer bilinmiyor, bölge kaynakta",
   kaynak:"TEMSİLCİ NOKTA (çift tanık değil, bölge): Pleiades pleiades.stoa.org/places/942333 (37.1, 56.3) · denetim/yer-arastirma/parti_50_sonuc.json" },
