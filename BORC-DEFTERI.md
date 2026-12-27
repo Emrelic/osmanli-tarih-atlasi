@@ -2697,3 +2697,5 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #537 ÖNERİ: Singapur isg bitişi 1945-09-05 (İngiliz birlikleri; Kirby V, okundu) ya da 1945-09-12 (resmî teslim); hangisinin ölçüt olduğu karar ister. Değiştirilmedi.
 - [ ] #532: Pekin bitişi 10.10.1945 yalnız Bristol katalog kaydına dayanır; monografi ile sınanmalı. Nanking (postit-537-japon dalı, 9.9.1945) ile ölçüt farkı var.
 
+- [ ] #519 TOPLU İŞ: `transkafkasya` dilimi 38 yerleşimde 1917-11-07'den başlıyor (Gence, Tiflis, Revan, Kars, Kutaisi… ; say: s.f=1917-11-07 ve d=transkafkasya); Komiserlik 28.11.1917'de ilan edildi (m-017248) → 1917-11-28 olmalı; 7-28.11 arasının sahibi (rusya-gecici-hukumet) ve künye f'i ile birlikte tek elden.
+- [ ] #519 ÖNERİ (yazılmadı): Nahçıvan ve Şuşa'da 1917-11-28..1918 beyanlı boşluğu `transkafkasya` YAZILMADI: okunan makaleler (A. Arslan, ATAM; J. Hasanlı, RAS 38) bu iki yerde Komiserliğin fiilî idaresini anlatmıyor (Şuşa: 1917 güzünde silahlı Ermeni müfrezeleri; Nahçıvan: 1918 başında Ermeni millî birlikleri). Komiserlik resmî idaresi esas alınacaksa Emre/koordinatör kararı.
