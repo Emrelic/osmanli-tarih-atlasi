@@ -89,7 +89,7 @@ HIZ_SAAT, HIZ_PAY = 2, 3   # açma hızı = çözme hızı: son 2 saatte açıla
 
 
 def hiz(acik, simdi=None):
-    """(açılan, biten): son HIZ_SAAT saatte açılan gezi notları; biten = arşive giden + 'bitti' aşamasına gelen."""
+    """(açılan, biten): son HIZ_SAAT saatte açılan gezi notları; biten = arşive giden + 'bitti' ya da mutabık olup yalnız koşuyu bekleyen (Emre, 28.12.2026: "Evet, say")."""
     import datetime
     simdi = simdi or datetime.datetime.now(datetime.timezone.utc)
     esik = (simdi - datetime.timedelta(hours=HIZ_SAAT)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -97,7 +97,7 @@ def hiz(acik, simdi=None):
     gezi = lambda i: any(e.startswith("gezi:") for e in N.etiketler(i))
     acilan = sum(1 for i in acik + kapali if gezi(i) and i.get("created_at", "") >= esik)
     biten = sum(1 for i in kapali if (i.get("closed_at") or "") >= esik)
-    biten += sum(1 for i in acik if N.kimde(i) == "bitti" and (i.get("updated_at") or "") >= esik)
+    biten += sum(1 for i in acik if N.kimde(i) in ("bitti", "kosu") and (i.get("updated_at") or "") >= esik)
     return acilan, biten
 
 
