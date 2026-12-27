@@ -3,6 +3,7 @@
 Genel koordinatör: "MACAIR 27 ARALIK · genel koordinatör · açılış 27.12" (local_7712fb02). Önceki GENEL notlarının yerine geçer.
 
 ## Şu anki düzen (Emre, 27.12 akşam)
+**PAUSE (~17:05):** harita gezme ve post-it oluşturma/çözme her makinede ve Antigravity'de duraklatıldı. Koşu dolgusu → iniş → yayın bitince Emre sürdürecek. Kapı (KASA) ve koşu sürer.
 Yeni iş açılmaz; yarım ve süren işler bitirilip main'e alınmaya çalışılır. Gezi ve yeni post-it kapalı.
 
 ## DURDURULANLAR — sonra sürdürülecek
