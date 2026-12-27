@@ -28,7 +28,9 @@ AYLAR = ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kas�
 TOPLAM_UST = 50   # FREN (Emre 27.12: "ortalık boğulmasın"): çözüm bekleyen bütün notlar; aşılınca kimse yeni gezi notu açmaz
 # TEK SEFERLİK İZİN: {makine: (başlangıç UTC, not sayısı)}. Yalnız TOPLAM_UST'u aşar; hız freni ve makine sınırı sürer.
 # Emre, 28.12.2026: "Yalnız HAVVA, yalnız kanıtı hazır dört not; genel sınır 50'de kalır" (İran 1281-1501).
-IZIN = {"HAVVA": ("2026-12-27T21:00:00Z", 20)}   # 28.12 gece: 4 → 20 (Emre: "not sınırını yükselt, sabaha kadar İran'a devam etsin")
+# Emre, 28.12.2026 gece: HAVVA 4 → 20 ("sabaha kadar İran'a devam etsin"); UMIT, KASA, EMRELIC beşer not ("kaynağı okunmuş en çok 5 not").
+IZIN = {"HAVVA": ("2026-12-27T21:00:00Z", 20), "UMIT": ("2026-12-27T23:08:00Z", 5), "KASA": ("2026-12-27T23:08:00Z", 5), "EMRELIC": ("2026-12-27T23:08:00Z", 5),
+        "LAB": ("2026-12-27T23:12:00Z", 5)}   # LAB: Roma-Bizans gezisi, yalnız not açar; çözen: not.py COZEN
 GEZI_UST = 20   # makine başına en çok açık gezi notu: kuyruk çözülemeyecek kadar şişmesin
 
 
@@ -87,7 +89,7 @@ HIZ_SAAT, HIZ_PAY = 2, 3   # açma hızı = çözme hızı: son 2 saatte açıla
 
 
 def hiz(acik, simdi=None):
-    """(açılan, biten): son HIZ_SAAT saatte açılan gezi notları; biten = arşive giden + 'bitti' aşamasına gelen."""
+    """(açılan, biten): son HIZ_SAAT saatte açılan gezi notları; biten = arşive giden + 'bitti' ya da mutabık olup yalnız koşuyu bekleyen (Emre, 28.12.2026: "Evet, say")."""
     import datetime
     simdi = simdi or datetime.datetime.now(datetime.timezone.utc)
     esik = (simdi - datetime.timedelta(hours=HIZ_SAAT)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -95,7 +97,7 @@ def hiz(acik, simdi=None):
     gezi = lambda i: any(e.startswith("gezi:") for e in N.etiketler(i))
     acilan = sum(1 for i in acik + kapali if gezi(i) and i.get("created_at", "") >= esik)
     biten = sum(1 for i in kapali if (i.get("closed_at") or "") >= esik)
-    biten += sum(1 for i in acik if N.kimde(i) == "bitti" and (i.get("updated_at") or "") >= esik)
+    biten += sum(1 for i in acik if N.kimde(i) in ("bitti", "kosu") and (i.get("updated_at") or "") >= esik)
     return acilan, biten
 
 
