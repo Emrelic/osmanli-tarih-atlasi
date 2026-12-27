@@ -82,3 +82,27 @@ Notlar (İş A): Kuching girişinde Kirby çıkarma sabahını (24.12) verir. Po
 | Omsk, Tomsk, İrkutsk, Semipalatinsk (ortak üst yönetim) | 03.11.1918 Sibirya Geçici Hükûmeti son; 18.11.1918 Kolçak darbesi | Sib. Geçici Hükûmeti→Ufa Direktuvarı→Kolçak | OGONB kataloğu (Omsk 2022); V.İ. Şişkin (haz.) belge derlemesi başlığı "26 мая — 3 ноября 1918 г." (Juravlev makalesinde atıf); Direktuvar kuruluşu 23.09.1918: Juravlev, zaimka.ru PDF | "18 ноября 1918 г. в Омске группой офицеров был совершён переворот" |
 
 Notlar (İş B): 14.02.1918 öncesi Rus kaynak günleri eski takvimdir (+13 gün); sovyet kronolojisinin takvim beyanı okunmadı, bağlamdan eski takvim sayıldı. İrkutsk 1917 için iki gün farklı şeyi anlatır (kronoloji ilanı / silahlı mücadelenin sonu); atlas için 30.12.1917 (yeni takvim) daha güvenli. Semipalatinsk 1919-20 için Alaş Batı kolunun 1919 teslimi şehri ilgilendirmez, alınmadı. Okunamayan: omsk-r52.gosweb.gosuslugi.ru, archives.nso.ru, archivesiberia-journal.nso.ru, rosstat (bağlantı zaman aşımı); vestospu.ru (sertifika süresi dolmuş); cyberleninka ve academia.edu (403).
+
+# İKİNCİ BÖLÜM (27.12, ikinci tur)
+
+## T2-① #501 Kızıldeniz kıyısı 1517-1557
+| yer | gün | eski→yeni | kaynak, sayfa | kısa kanıt |
+|---|---|---|---|---|
+| Sevâkin | 1525 | henüz Osmanlı değil | F. Çalık Orhun (Peacock 2012 çevirisi), Tarih ve Gelecek 5/1 (2019) PDF s.5 (dergipark …/704586), Selman Reis raporuna dayanıyor | "1525 tarihli bir rapor ... henüz Osmanlı kontrolünde olmadığını onayladı" |
+| Sevâkin | en geç 1527-28 (yıl) | yerel (Hadâriba/Mekke Şerifi payı)→Osmanlı, Mısır'a bağlı | A.A. Satarov, Habesh Eyalet… (St. Petersburg Üni. tezi, 2024) s.44; Çalık Orhun s.5 (Barkan bütçesi) | "revenues are included in the 1527–1528 Egyptian financial account" |
+| Sevâkin | 1530-31 (farklı görüş) | aynı | Satarov s.45 (Dirar'ı aktarıyor, kaynaksız) | — |
+| Sevâkin | 1554-04-10 | ilk sancakbeyi (Mısır'a bağlı) | Satarov s.100 | "first sanjakbey ... appointed on April 10, 1554" |
+| Sevâkin | 1555-07-05 | Habeş Eyaleti merkezi | Satarov s.100 | "Habesh Eyalet was formed on July 5, 1555" |
+| Halâib, Ebû Ramâd, Akîk, Tokar, Sinkat | — | bulunamadı (16. yy. için okunan metinlerde yer tanığı yok; Halâib yalnız ortaçağ Ayzâb limanı bağlamında) | Satarov s.21 | — |
+Not: ESAM 4/2 (2023) "Sevakin 1524'te Özdemir Paşa'ca alındı" diyor; 1525 raporuyla çelişiyor, sayılmadı. TDV ve İSAM PDF'i okunamadı (403). Orhonlu'nun kitabı okunmadı. Satarov'un gününün takvimi belirtilmiyor (Jülyen sayılır).
+Öneri: Sevâkin Osmanlı 1527-01-01 (yıl hassasiyeti); 1554-55 idarî tarihler. İç yerleşimlere (Tokar, Sinkat) Osmanlı yazmak için dayanak yok.
+
+## T2-⑤ Transkafkasya Komiserliği; Culfa, Ordubad
+| yer | gün | eski→yeni | kaynak, sayfa | kısa kanıt |
+|---|---|---|---|---|
+| Komiserlik | 1917-11-28 (= eski takvim 15.11) | Ozakom→Transkafkasya Komiserliği | Y. Ekici, Vakanüvis 5/1 (2020) s.7 (…/998322); M. Jane, Uludağ İİBF 37/1 (2018) s.9; V. İmanbeyli, AVİD IV/2 (2015) s.7 (…/256845) | "28 Kasım 1917 ... teşkili ilan edilmiştir"; İmanbeyli: 11 Kasım toplantısından "dört gün" sonra |
+| Culfa | 1918-10-25 | Osmanlı birlikleri hâlâ orada (Karabekir geçişi; el değiştirme değil) | İ. Musa, "Azerbaycan-Osmanlı siyasi-askerî ilişkileri (1917-1918)", PDF s.11 | "25 Ekim'de Culfa'ya, sonra ise Nahçıvan'a geldi" |
+| Ordubad | 1920-09 başı → 09-18 | Ermeni saldırısı; Türk ve yerel birlikler geri aldı | U. Rahımlı, DEÜ Edebiyat 10/2 (2023) PDF s.11 | "18 Eylül 1920'de ... Ermeni Ordusu Ordubad'dan kovuldu" |
+| Ordubad | 1920-09/10 (gün yok) | →XI. Kızıl Ordu | BENGİ dergisi, "XI. Kızıl Ordu'nun Nahçıvan'ı İşgali" PDF s.3 (Mədətov 1957'ye dayanıyor) | "sentyabr-oktyabr aylarında Ordubad" |
+| Culfa (1920) | ayrı gün bulunamadı | Nahçıvan zinciri (28.07.1920 Sovyet) | BENGİ aynı s.3 | — |
+Takvim notu: 15/28 eşlemesi iki farklı günün 13 gün farkından benim çıkarımım; makaleler takvim adını yazmıyor.
