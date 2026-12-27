@@ -2868,3 +2868,8 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #535: Tobolsk yazılmadı: yalnız zayıf kaynak (Фирсов 2014: 2.4.1918 tutuklama; Симонов 2002: 11/19.6.1918; 22.10.1919 imzasız yayıncı notu).
 - [ ] #535: Barnaul'da Sovyet sonunun günü yok (yalnız «Haziran 1918 ortasına doğru»); 1918-06-01 ay hassasiyeti. Krasnoyarsk ve Barnaul'da 1917 Sovyet başlangıç günleri (takvim beyansız) değiştirilmedi.
 - [ ] #535: Semipalatinsk'te Alaş Orda dilimi yazılmadı (tek başına yönetim tanığı yok). Семей 2013 derlemesi okunamadı (403). Novosibirsk için yerleşim noktası yok.
+
+## BORÇ — #532 / #533 (27.12.2026, dal emrelic-postit-1227)
+- [x] #533: Hanoi Japon işgali 9.3-19.8.1945 yazıldı (beyanlı; devir günü yok).
+- [ ] #533: Hải Phòng yazılmadı (23.8 günü akademik metinde okunamadı; yerleşim noktası da eşleşmedi). Hanoi'nin Vietnam İmparatorluğu'na devir günü (20.7 iddiası) okunamadı: Marr 1995 s.133, Vũ Ngự Chiêu 1986.
+- [ ] #532: Kalgan yazılmadı: giriş 22.8.1937 (FRUS III 521, ikinci elden) / 26.8.1937 (IMTFE s.349); bitiş için akademik gün yok (23.8.1945 ÇKP resmî kronolojisi).
