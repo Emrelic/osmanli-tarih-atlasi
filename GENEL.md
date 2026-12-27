@@ -11,6 +11,8 @@
 - HAVVA Avrupa · EMRELIC Anadolu, Orta Doğu, İran, Orta Asya · UMIT Afrika · KASA (kuru sınamadan sonra) Asya, Okyanusya · LAB Amerikalar · MAC gezmez (koşu).
 - UMIT notları kendisi açmıyor (ekranında Emre onayı yok): koordinasyon/UMIT.md'ye yazar, genel koordinatör açar.
 - Dağıtıcı notları sahiplendirir, en çok 2 yürütücü. Antigravity Emre'nin yerine yorum yazar; itme, main, yayın, silme, arşiv onayı sayılmaz.
+- DEĞİŞTİ (~03:35): gezide önce 1886-2000 (Emre). Gezi kuyruğunun dağıtıcısı takipçi oturumu local_fcfc6a27; 288ad89a yalnız 442/464/471/474 gruplarını tutar.
+- KASA: 10 dallık demet gerçek kapıda (Emre onayını KASA ekranında verdi, KASA bildirdi); post-it açmaz, notlarını KASA.md'ye yazar, genel koordinatör açar.
 - Takip saatleri: 04:19, 07:13, 11:04 (genel koordinatör).
 
 ## Süren
