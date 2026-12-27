@@ -2755,3 +2755,18 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] Aru-Tanimbar adaları (2 bölge noktası) hiç dönem taşımıyor (1949 sonrası da): 1895 sınır sözleşmesi kapsamı dışında, ayrı iş.
 - [ ] `neden:` metinlerindeki «1281-1923 arasında merkezî devlet yok» cümlesi 1895 sonrası dilimle birlikte okunmalı (metin değiştirilmedi).
 
+## Post-it #564-575 (Mac yürütücüsü, 27.12.2026)
+- TDV (islamansiklopedisi.org.tr) Mac'ten betik isteğine 403, uygulama tarayıcısında Cloudflare engeli: drama, kostendil, nevrekop, besni, divrigi OKUNMADI.
+- #565 (1374 / 1383 Drama-Nevrokop hattı) ve #571 (Bursa 28.07-12.1402 sahibi): kaynak okunamadı, veri DEĞİŞMEDİ.
+- #567: Niğbolu kalesi iki madde (1395-01-01 m-008985, 1395-06-03 m-008999) duruyor; m-008985 Ohri'yi de taşıyor. Yalnız Rovine yılı düzeltildi.
+- #570: antlaşma başına şehir sayısı kadar madde (Troyes, Arras, Provence…): birleştirme YAPILMADI.
+- #572: 3, 4, 5, 6, 7. maddeler (Enez, Brașov, Bizans vasallığı, 1821, Pireneler) YAPILMADI.
+- #575: Kırşehir'in 1419'da Osmanlı'ya dönüş günü teyit edilmedi (madde kaynağı yalnız TDV mehmed-i).
+- Silinen (m-009142, m-009114) ve metni değişen maddelerin çevirileri yenilenmedi; denetle, paketle, kronoloji_sira koşturulmadı.
+
+## Post-it #564-575 ikinci tur (27.12.2026)
+- #567: Antigravity m-008985'i Ohri'ye indirmeyi istedi; yapılmadı: yerleşim zincirinde Ohri Sırp dilimi 1385-01-01'de biter, maddedeki "Ohri 1395" veriyle uyuşmuyor. 1395-01-01'de Debre, Kumanova, Gördüs, Sikyon kırılıyor. Ohri kaynağı yok.
+- #572-4 (Brașov 1918-12-01 / 12-07) ve #572-6 (1821-03-06 / 04-02 aynı yer listesi): yapılmadı.
+- #570: yalnız Troyes, Arras, Provence birleştirildi (#572-7 Pireneler de); öteki tekrar adayları duruyor.
+- Silinen m-008518, m-009360, m-009522, m-010111..13, m-012618 ve değişen başlıkların çevirileri, paketler, kronoloji_sira yenilenmedi; denetle koşturulmadı.
+- Yan bulgu (#570): Provence 1481 maddesinin kaynağı Britannica (CLAUDE.md: kaynak olamaz); düzeltilmedi.

@@ -1717,3 +1717,13 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 | Ç-KUFRA-1931 | 27.12 | postit-tur3 (ajan) | Kufra'nın İtalyanlarca alınış günü | A. Del Boca, «Graziani», DBI 58 (2002); HC Deb 2.2.1931 c.1464W; Nallino, «Senussi», EI (1936); «Colonizzazione», EI | 19.1.1931 (Del Boca: «espugnata») ↔ 24.1.1931 (Hansard, iki EI maddesi: işgal/bayrak) | Dördü okundu | 24.1.1931: çağdaş resmî bildirim ve iki bağımsız madde aynı günü verir; 19'un ayrı bir olayı (çarpışma) tarihlediği tahmindir, okunmadı |
 | Ç-SIYAM-1948 | 27.12 | postit-tur3 (ajan) | Yabancı dilde adın yeniden «Thailand» oluşu | Juntanamalaga, Names 36/1-2 (1988) s.77 ↔ Kasetsiri, JSS 62/2 (1974) dn.28 (bu turda doğrulanamadı) | 8.4.1948 Phibun dönüşünün ardından ↔ 1949 | Yalnız ilki okundu; gün ikisinde de yok | Dilim yazılmadı |
 | Ç-GOSETYA-1922 | 27.12 | postit-tur3 (ajan) | Güney Osetya Özerk Oblastı kararnamesinin günü | Tedeeva, Gramota 3(77) 2017 s.158 ↔ Dzidzoev-Dzidzoev, İzv. KBNTs RAN 27/4 (2025) | 20.4.1922 ↔ 24.4.1922 | İkisi okundu; üçüncü okunmadı | 20.4 (belge derlemesine sayfa atıflı); 24.4 madde metninde anıldı; sahiplik etkilenmez |
+## Divriği / Besni / Darende'nin Osmanlı'ya geçiş yılı: 1398 mi 1399 mu (post-it #569, 27.12.2026)
+- TDV `divrigi` (Balgalmış 1994) ve TDV `besni`: 1398. TDV `malatya`: 1399, Berkuk'un ölümünden sonra (alıntılar `data/olaylar_senkron_0930.js` ic_not'larında; 27.12'de sayfalar 403, yeniden okunmadı).
+- Atlas 1399'da (NOT2-1016). 1400 ve 1401 maddelerinin metninden "1398'de" ifadesi çıkarıldı; yeni hakem kaynak aranmadı. AÇIK.
+
+## Gelibolu Antlaşması'nın günü (post-it #572, 27.12.2026)
+- TDV `fetret-devri` alıntısı: Şubat 1403 (m-009135). m-009141 aynı antlaşmayı 1403-06-01'e yazıyor; Selânik'in d: kırılması da o günde. Kaynak araştırılmadı, gün taşınmadı. AÇIK.
+
+## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
+- m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
+- TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.

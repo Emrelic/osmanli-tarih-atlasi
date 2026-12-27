@@ -285,7 +285,7 @@ window.OLAYLAR_LAB19_2S_P2 = [
   gun:"20 Ağustos 1402",
   etiket:["siyaset","hanedan","konu-siyasi","konu-kisiler"],
   kisiler:"Emîr Süleyman Çelebi",
-  d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı.",
+  d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı. Devlet hazinesini ve arşivini Rumeli'ye taşıyan Süleyman, Edirne'de hükümdarlığını ilân etti; böylece Osmanlı ağırlık merkezi bir süre Balkanlar'a kaydı.",
   ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin suleyman-celebi dilimi f'si kayıtlarda 1402-07-28 (Ankara günü) yazılıdır; bu madde 08-20'dir — dilim ucu yerleşim ucunda (UMIT) düzeltilecektir.",
   kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" }
 ];
