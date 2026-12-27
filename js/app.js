@@ -5041,10 +5041,10 @@ function tekVeri(geo) { return { type: "FeatureCollection",
 // üretiyor: şehir SAHNEDE olduğu sürece adını gösterebiliyor, yalnız bizimken değil.
 // Kalabalık koruması aynen duruyor — g:0 olanlar "geçici", yani her el değiştirmeden
 // sonra YONTEM_SURE gün görünüp kayboluyor; zoom kademesi ve go: sönmesi de yerinde.
+var EPOK_DAMGASI = "1281-01-01";   // gerçek bir el değiştirme değil, atlasın başlangıcı
 // Post-it #516: "Beyan G51.5 B69.5" / "Kapsama 388 · …" yalnız boya kapsaması için konmuş teknik
 // noktalardır, yer adı değildir ⇒ işaret ve etiket almaz. Boya ve kamera (AD_KONUM) etkilenmez.
 function teknikNoktaMi(ad) { return /^(?:Beyan [KG]\d|Kapsama \d)/.test(ad || ""); }
-var EPOK_DAMGASI = "1281-01-01";   // gerçek bir el değiştirme değil, atlasın başlangıcı
 var ISARET_KAYNAK = (window.YERLESIMLER && window.YERLESIMLER.length)
   ? window.YERLESIMLER.filter(function (y) {
         if (teknikNoktaMi(y.ad)) return false;
