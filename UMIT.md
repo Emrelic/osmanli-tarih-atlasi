@@ -1,22 +1,15 @@
-# UMIT raporu — 27.12.2026 — DEVRALMA — UMIT 27 ARALIK
+# UMIT raporu — 27.12.2026 ~20:55 — UMIT 27 ARALIK
 
 ## Yapılan
-- UMIT 26 ARALIK'tan devralındı (cevabı geldi, emekli oluyor). Ad "UMIT 27 ARALIK · makine koordinatörü", üst düzey.
-- Eski Atlas oturumları emekli edildi: 240 (alt ajan sayımı). Açık kalan Atlas oturumu 20: 19 needs_input (arşivlenmedi) + 1 izin reddi ("Hazır kıta 0910 1059", local_0a4347f0; yeniden denenmedi).
-- Ölçüm: itilmemiş commit 0, stash 0, süren atlas süreci 0. Hiçbir worktree/dal silinmedi.
+- UMIT 26'dan devralındı; 240 eski Atlas oturumu emekli (alt ajan sayımı); 20 açık kaldı (19 needs_input + 1 izin reddi, local_0a4347f0). Silme/force push yok.
+- 17:14 sonrası: Emre'nin onayıyla yürütücü açıldı (local_15991b1f), 8 not yanıtladığını bildirdi.
 
 ## Yapılmakta / yarım
-- Gezi + post-it zinciri (dal postit-zincir-1227): UMIT'te yalnız selcuklu gezildi (4/4, "bitti" işaretlenmedi); fetret-mehmed'den itibaren gezi ve yürütücülük BAŞLAMADI. Emre'nin kararı bekleniyor (GENEL 11:09 "UMIT: son rapor, sonra emekli" diyor; zincir ondan sonra verildi).
-- Taslaklar açılmış/işlenmiş (ölçüldü): selcuklu S1-S3 = #566, #568 (açık). Tunus çizgisi = #547 (52a7e75c0, main'de). Togo = #545 (8e50c5fbd, main'de; harita koşu bekliyor, hangi koşuya girdiği ölçülmedi). Bono-Manso = #544 (Emre kararı: sömürgeler kendi renginde mi). Yeni not açılmadı, veri değişmedi.
-- Worktree ekokuma-teyit-umit-2212 ve harita-gezi-tara-umit: UMIT 26 kaldırdı (kimlik_yazilan.txt Documents altına kopyalandığını bildirdi).
-
-## Yapılacak
-- Karar gelirse zincir: GEZI-SIRA UMIT satırları.
+- Dal claude/reverent-hellman-cc7828: 2 commit (d8adb250a, b2fe5586e) İTİLMEDİ, origin'de yok; sahibi yürütücü, Emre'nin itme onayını bekliyor. denetle/paketle koşmadı. #350 #351 #357 açık.
+- UMIT 26 CLI süreci (PID 12728) hâlâ açık, boşta: emekli ol mesajı gönderildi, süreci ben durdurmadım. UMIT 25 offline (ulaşılamıyor).
 
 ## Emre'den beklenen
-- Zincir UMIT'te sürsün mü, koordinatör emekli mi olsun.
-- Remote Control anahtarı UMIT 27'de elle açılmalı (araçla açılamadı: uygulama soramadı).
+- Yürütücü dalının itilmesi (yürütücünün ekranında); UMIT sürecek mi; Remote Control (kapalı/araçla açılamadı).
 
 ## Ölçülemeyen
-- Genel koordinatöre doğrudan ulaşılamadı (Remote Control kapalı).
-- main'de olmayan eski uzak dalların içeriği incelenmedi.
+- 20:54 devir.py olc: fetch başarısız (sonradan koordinasyon fetch'i geçti). Commit'siz dosya 0, stash 0, atlas süreci 0.
