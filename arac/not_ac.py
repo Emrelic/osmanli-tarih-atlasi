@@ -103,7 +103,7 @@ def main():
     acik = N.notlar()
     etiket = "gezi:" + a.kim.lower()
     bekleyen = sum(1 for i in acik if N.kimde(i) in ("claude", "antigravity"))
-    if bekleyen >= TOPLAM_UST:
+    if a.kim.upper() != "MAC" and bekleyen >= TOPLAM_UST:
         print("KUYRUK DOLU: %d not çözüm bekliyor (üst sınır %d). Not açılmadı: sorunu raporunda biriktir, çözme işine yardım et." % (bekleyen, TOPLAM_UST))
         return 1
     # Biten ve Emre'yi bekleyen not sınıra sayılmaz: çözüldükçe makine geziye devam eder.
