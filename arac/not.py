@@ -583,6 +583,8 @@ AGY = "agy"      # Antigravity'nin sahiplik kimliği: `oturum:agy` (Mac); kendi 
 # Kendi döngüsünü kendi yürüten makineler (Emre 27.12: "her bilgisayar kendi açtığını kendi çözsün"). Bu makinelerin
 # `gezi:<ad>` notlarını başka makinenin yürütücüsü ve Antigravity'si almaz. Makine eklenince ad buraya yazılır.
 AYRIK_MAKINELER = ("havva", "umit", "kasa", "emrelic")
+# Yalnız not açan, çözmeyen makine → notlarını çözen makine (Emre 28.12: "lab sadece postit oluştursun, çözmesini diğerleri yapsın").
+COZEN = {"lab": "emrelic"}
 
 
 def makine_alani(i, makine=None):
@@ -590,8 +592,8 @@ def makine_alani(i, makine=None):
     ad = (makine or "").strip().lower()
     e = etiketler(i)
     if ad in AYRIK_MAKINELER:
-        return "gezi:" + ad in e
-    return not any("gezi:" + m in e for m in AYRIK_MAKINELER)
+        return any("gezi:" + m in e for m in [ad] + [a for a, c in COZEN.items() if c == ad])
+    return not any("gezi:" + m in e for m in AYRIK_MAKINELER + tuple(COZEN))
 
 
 def agy_kimligi(makine=None):
