@@ -3901,6 +3901,8 @@ window.SAVASLAR = [
 // kaydin ustunde yazili), 22'sinde muharebe alani yerlesim degil oldugu icin
 // konum tek tek yazildi ve gerekcesi yorumda duruyor.
 // ---------------------------------------------------------------------------
+// koordinat yerlesimler_ek29.js'ten: Zara (Kösedağ geçidi Sivas-Erzincan yolunda Zara doğusundadır)
+{ t:"1243-07-01", kesinlik:"gun", tur:"meydan", ad:"Kösedağ Savaşı", taraf_metin:"Moğol İmparatorluğu (Baycu Noyan)", sonuc:"yenilgi", galip:"mogol-imparatorlugu", lat:39.897, lon:37.759, taraf:["selcuklu","mogol-imparatorlugu"], ozet:"II. Gıyâseddin Keyhüsrev komutasındaki Anadolu Selçuklu ordusu, Sivas-Erzincan arasındaki Kösedağ'da Baycu Noyan komutasındaki Moğol ordusuna ağır yenildi; Anadolu Selçuklu Devleti Moğol vesayetine girdi.", kaynak:"TDV İslâm Ansiklopedisi, «Kösedağ Savaşı» (Faruk Sümer, C.26 s.272-273; İbn Bîbî 11 Muharrem 641 / 1 Temmuz 1243) · Mazlum Şahin Demir, «Rumlaşan Selçuklular Sahte Ricatı Unuttu: Kösedağ Savaşı (3 Temmuz 1243)», Akademik Tarih ve Düşünce Dergisi IV/XII (Ağustos 2017), s. 229, 242 (https://dergipark.org.tr/tr/download/article-file/450724) · Ayşe Dudu Kuşçu - Nagehan Vurgun (https://dergipark.org.tr/tr/download/article-file/2081827), s. 93",  },
 // koordinat yerlesimler.js'ten: Kulacahisar
 { t:"1285-01-01", tur:"kusatma", ad:"Kulacahisar baskını", taraf_metin:"Bizans", sonuc:"zafer", seri:"bizans", lat:40.04, lon:29.45, taraf:["osmanli","bizans"] },
 // koordinat yerlesimler.js'ten: Bilecik
