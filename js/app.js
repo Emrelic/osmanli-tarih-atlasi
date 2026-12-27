@@ -5020,6 +5020,9 @@ var ISARET_KAYNAK = (window.YERLESIMLER && window.YERLESIMLER.length)
         return (y.d && y.d.length) || (y.v && y.v.length) || (y.s && y.s.length);
       })
       .map(function (y) {
+        // `g:` yazılmamış kayıt `g:0` sayılır. Yazılmayınca Math.max(undefined, 1) = NaN oluyor,
+        // `NaN < eşik` hep yanlış çıktığı için işaret HER zoomda adıyla görünüyordu (ölçüldü: 155 işaret).
+        var onem = y.g || 0;
         var pencereler = [];
         ["d", "v", "s"].forEach(function (alan) {
           (y[alan] || []).forEach(function (dn) {
@@ -5037,26 +5040,26 @@ var ISARET_KAYNAK = (window.YERLESIMLER && window.YERLESIMLER.length)
             // ⇒ Pencere KALIR, yalnız edinme simgesi bastırılır — 883 kaydın çoğu
             // zaten ikinci bir pencereye sahip (ilk görünüşleri zaten simgesizdi,
             // fark etmezdi); 130'u için bu TEK pencere ve artık kayboluyorlardı.
-            var epokBaslangici = dn.f === EPOK_DAMGASI && y.g === 0;
+            var epokBaslangici = dn.f === EPOK_DAMGASI && onem === 0;
             // 🔴 27 Eylül 2026 — ARAYUZ-0077 · H-78:3 (Emre, 1281-01-01 Bosna
             // kaleleri: "bu savaş simgesi mi, bütün zamanlarda mı gösteriliyor?").
             // Yöntem simgesi epokta bastırılıyordu ama 🏰 KALE simgesi
             // bastırılmıyordu: `m.kale` yalnız tür bakıyor, pencere epok mu
             // bakmıyordu ⇒ atlas açılır açılmaz her tur:"kale" noktası 550 gün
             // "fethedilmiş" gibi işaretleniyordu. `e` bayrağı bunu taşır.
-            pencereler.push({ f: dn.f, t: dn.t, d: Math.max(y.g, 1), b: y.g === 3,
+            pencereler.push({ f: dn.f, t: dn.t, d: Math.max(onem, 1), b: onem === 3,
                               e: dn.f === EPOK_DAMGASI,
                               y: epokBaslangici ? undefined : (alan === "d" ? dn.y : undefined) });
           });
         });
         pencereler.sort(function (a, b) { return gunIdx(a.f) - gunIdx(b.f); });
-        return { ad: y.ad, tur: y.tur, lat: y.lat, lon: y.lon, gecici: y.g === 0,
+        return { ad: y.ad, tur: y.tur, lat: y.lat, lon: y.lon, gecici: onem === 0,
                  // ⚠️ `g` BURADA TAŞINMALI. Eskiden taşınmıyordu çünkü tek
                  // kullanıcısı `pencereler[].d` idi; şehir öncelik sıralaması
                  // (sehirOncelikKur) onu doğrudan istiyor ve alan yoksa
                  // sıralamanın BİRİNCİ anahtarı sessizce etkisiz kalır —
                  // İstanbul ile Timbuktu aynı kovaya düşerdi.
-                 g: y.g || 0,
+                 g: onem,
                  go: y.go,   // önemin söndüğü gün (isteğe bağlı)
                  k: pencereler,
                  // 🆕 UI-ETKILESIM (DALGA-0063 madde ④) — asıl YERLESIMLER
