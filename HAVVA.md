@@ -1,6 +1,7 @@
-﻿# HAVVA raporu — 27.12.2026 21:00 — HAVVA 27 ARALIK
-## Yapılan: itildi, KASA aldı (sıradaki tur): havva-zincir-1227 1cff9a6ec · havva-borc-2712 1e0276623 (uzakta doğrulandı). denetle koşmadı.
-## Yarım: yalnız ek-okuma-alman-1214 (havva-gb-tur-1215) commit'siz veri-kaynak/geoboundaries-adm0/ (indirilen veri, 33 MB; sahibi eski HAVVA oturumu; dokunulmadı). İtilmemiş commit: 0. Süren süreç: 0.
-## Emeklilik: bu oturumda 39 Desktop oturumu arşivlendi. Arşivlenemeyen: 5 terminal HAVVA oturumu [965136 c8dbd0 2131e6 b9bf55 c5b24a]. Ekim'den kalan doğrulanmamış Desktop oturumları duruyor (sayılmadı).
-## Yapılacak: yeni iş başlatılmadı; var olan post-it çözümü başlamadı (temiz oturum ister). Borç payından 12 satır açık.
-## Emre'den beklenen: bu oturumun Remote Control'ü kapalı (araç açamadı). Ölçülemeyen: KASA birleştirme sonucu.
+﻿# HAVVA raporu — 27.12.2026 — HAVVA 27 ARALIK (emekli oluyor, temiz oturuma devir)
+## Yapılan: havva-zincir-1227 1cff9a6ec ve havva-borc-2712 1e0276623 main'de (67025d2f0). İtilmemiş commit 0, süren süreç 0.
+## Devralana sıra: #496 #507 #489, sonra #500 #525 #485 (GENEL.md 557e681b7). İtme onayı Emre'den kendi ekranında; main'e push yok; yeni post-it yok; `arsivle` yalnız Emre.
+## Bilinenler: #496 Kärdla tek kayıt yerlesimler_postit_446.js · #507 Banská Bystrica postit_496_507.js · #524 Bahama noktaları postit_487_524.js · #525 Batı Sahra 26.2.1976 işlendi · #489 co-ve: postit423 hattının 1298 km'sinden yalnız 31 km'si 1950 hatlarına 2 km içinde (çift çizim değil). #500 #485 bu oturumda incelenmedi.
+## Tuzak: yeni yerleşimden önce BÜTÜN data/yerlesimler*.js'de ad + 3 km mükerrer tara.
+## Yarım: ek-okuma-alman-1214 commit'siz indirilen veri (dokunma). Borç payından 12 satır açık (BORC-DEFTERI.md). Ekim'den doğrulanmamış Desktop oturumları duruyor.
+## Emre'den beklenen: 5 terminal HAVVA oturumunun elle arşivi. Ölçülemeyen: kilit.py durum OSError verdi.
