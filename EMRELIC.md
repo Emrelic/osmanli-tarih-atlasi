@@ -199,3 +199,16 @@ Açılan not: #540 (1402: İsa Çelebi dilimleri 28.07'de başlıyor, kronoloji 
 Bilinen/yeni not açılmadı: "yemen" künyesiz kimliği (#504). Arabistan'daki sahipsizler veride beyanlı (bos: devletsiz).
 Bölge dışı şüphe (UMIT'e; not açılmadı): Aseb 1878-07-13 sahibi "adal"; kaynak okunmadı.
 Koşu bekliyor listesi: ölçülmedi. Gezilmeyen: ekran görüntüsü ve sınır çizgisi/renk denetimi.
+
+# DÖRDÜNCÜ BÖLÜM (27.12)
+
+## T4-④ #540 Bursa 1402
+| olay | gün | kaynak, sayfa | güven | kısa kanıt |
+|---|---|---|---|---|
+| Süleyman Bursa'dan ayrıldı | en geç 1402-08-03 | M.Ç. Keskin, Belleten 78/283 (2014) 891-906 (belleten.gov.tr/eng/full-text/214/tur), dipnotta Sagredo raporu (Alexandrescu-Dersca 1942, s.129-134) | hakemli; rapor dolaylı | "fuggi di Bursa a'3 d'agosto" ("egli"nin Süleyman olduğu metin bağlamından çıkarım) |
+| Timurlu ordusu Bursa'ya girdi, yağmaladı | 1402-08-03 | aynı | hakemli | "savaştan beş gün sonra, 3 Ağustos 1402'de buraya vardığı" |
+| Süleyman Rumeli'ye geçti (Gelibolu) | 1402-08-29 | N. Elam, SDÜ SBE Dergisi 2011/1, 13, PDF s.9 (dergipark …/215481); Anonim Grekçe Kısa Kronik 95/3 (Schreiner) aktarımı | hakemli; kronik dolaylı | "olayı 29 Ağustos 1402'ye tarihliyor" |
+| "20 Ağustos" | — | akademik tam metinde bulunamadı (yalnız Vikipedi/arama özeti; sayılmadı) | — | — |
+| İsa Bursa'yı aldı | gün yok ("Timur henüz Anadolu'dayken") | Keskin, sonuç bölümü, dn.53 | hakemli | "İsa Çelebi, henüz Timur'un Anadolu'da bulunduğu sırada Bursa'yı ele geçirmiştir" |
+Sonuç: Ayrılış için 3 Ağustos okunan kaynakta var, 20 Ağustos yok. Sagredo'ya göre Timur Bursa'ya Bayezid'in bir yeğenini bey koydu (aynı dipnot). Elam ile Keskin ikisi de Alexandrescu-Dersca'yı kullanıyor; tam bağımsız değil. 28.07'den İsa'nın alışına kadar şehir İsa'nın değil: #540 ile uyumlu. TDV okunmadı (403); Kastritsis kitabı açık yasal kopya olmadığı için okunmadı.
+Öneri: 1402-07-28'de İsa dilimleri dayanaksız; en azından 08-03 Timurlu işgali; İsa için yıl/ay düzeyi.
