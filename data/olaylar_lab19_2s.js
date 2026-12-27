@@ -281,13 +281,13 @@ window.OLAYLAR_LAB19_2S_P2 = [
   yer_id:"Gelibolu",
   odak_yer:["Gelibolu"],
   yer:"Gelibolu",
-  b:"Emîr Süleyman Ankara yenilgisinden sonra Bursa'dan Gelibolu'ya geçti",
+  b:"Emîr Süleyman Gelibolu'ya, Rumeli'ye geçti",
   gun:"20 Ağustos 1402",
   etiket:["siyaset","hanedan","konu-siyasi","konu-kisiler"],
   kisiler:"Emîr Süleyman Çelebi",
-  d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı.",
-  ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin suleyman-celebi dilimi f'si kayıtlarda 1402-07-28 (Ankara günü) yazılıdır; bu madde 08-20'dir — dilim ucu yerleşim ucunda (UMIT) düzeltilecektir.",
-  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" }
+  d:"Ankara Savaşı'ndan sonra Bursa'ya kaçan Süleyman Çelebi, Timurlu ordusu şehre varmadan (3 Ağustos 1402'den önce) hazinenin bir bölümünü yanına alarak Bursa'dan ayrıldı. Anonim bir Rumca kısa kroniğe göre 20 Ağustos 1402'de Gelibolu'ya geçti; geçiş yeri araştırmacılar arasında tartışmalıdır. Rumeli'deki Osmanlı toprakları onun payı oldu.",
+  ic_not_d:"20 Ağustos Bursa'dan ayrılışın değil Gelibolu'ya geçişin günüdür. Anonim Rumca Kısa Kronik 95/3 (Schreiner s.634) metni «Tê k' tou augoustou» (20 Ağustos) yazar; N. Elam ana metinde aynı kayda dayanarak 29 Ağustos der, ama kendi 36. dipnotundaki alıntı 20'dir. TDV suleyman-celebi-emir de 20 Ağustos verir (atlasın 19.11.2026 okuması; 27.12.2026'da 403, yeniden okunamadı). Geçiş yeri: Gelibolu (kronik, Zachariadou) / İstanbul yakını (Imber, Alexandrescu-Dersca) / Anadoluhisarı (Gökbilgin) — Elam s.9 aktarımı. Bursa'dan ayrılış günü bilinmiyor; 3.8'den önce (Keskin). Sagredo'nun 3 Ağustos'ta Bursa'dan kaçtığı cümlesi kendisi içindir (Elam s.9).",
+  kaynak:"Nilgün Elam, «Musa Çelebi'nin Rumeli'ye Geçişinde Hıristiyan Aktörlerin Rolü (1403-1410)», SDÜ SBE Dergisi 2011/1, 13, s.[9]-[10] ve dn.35-36 (https://dergipark.org.tr/tr/download/article-file/215481) · M.Ç. Keskin, Belleten 78/283 (https://belleten.gov.tr/tam-metin-pdf/214/tur) · TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir)" }
 ];
 // =====================================================================
 // OLAYLAR_LAB19_2S_P3 — LAB19 Değişmez 2s kapsam borcu, parti 3
