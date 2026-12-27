@@ -1,6 +1,9 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1071-01-01:0":{"b": ["Emir Saltuk zdobył Erzurum", "f52c09dd"], "d": ["Po Manzikercie Alparslan nadał okolice Erzurum w iktâ emirowi Saltukowi; Saltuk w tym samym roku zajął miasto i powstał beylik Saltuklu (według Yinança w 1080).", "505fcc25"]},
+"OLAYLAR_T5_1000A:1071-01-01:1":{"b": ["Dânişmend Gazi zdobył Sivas", "348d7ad3"], "d": ["Dânişmend Gazi, który po Manzikercie zajął nadany mu w iktâ Sivas, założył tu jądro dynastii (data zdobycia jest sporna; istnieje też przekaz o 1080).", "b9b5dd65"]},
+"OLAYLAR_T5_1000A:1071-08-26:0":{"b": ["Daniszmend Gazi zdobył Sivas", "348d7ad3"], "d": ["Daniszmend Gazi, który zajął Sivas, nadane mu jako ikta po Manzikercie, stworzył tu zalążek dynastii (data zdobycia jest sporna; istnieje też przekaz o roku 1080).", "b9b5dd65"]},
 "OLAYLAR_T5_1000A:1074-01-01:0":{"b": ["Philaretos zajął Malatyę", "9c80e3bd"], "d": ["Philaretos, który założył ormiańskie księstwo w Cylicji, zajął Malatyę, występując jako przedstawiciel Bizancjum, i zarządzał nią przez namiestników (m.in. Gabriela).", "958ede64"]},
 "OLAYLAR_T5_1000A:1074-01-01:1":{"b": ["Emir Danişmend zdobył Tokat", "c9321fb6"], "d": ["Po zwycięstwie pod Manzikertem emir Danişmend zabrał Tokat Bizancjum.", "dcc7f8e2"]},
 "OLAYLAR_T5_1000A:1085-01-01:0":{"b": ["Seldżucy odebrali Hasankeyf Marwanidom", "4fa9d559"], "d": ["Za panowania Malikszaha Seldżucy położyli kres władzy Marwanidów i zajęli także Hasankeyf.", "b9794646"]},
