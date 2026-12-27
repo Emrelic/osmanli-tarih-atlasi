@@ -149,3 +149,47 @@ Takvim notu: 15/28 eşlemesi iki farklı günün 13 gün farkından benim çıka
 | Güney Osetya | 1922-04-20 (çelişki: 24.04) | özerk oblast kuruldu, merkez Tskhinvali, Sovyet Gürcistanı içinde | Tedeeva s.4: 20.04; KBNTs makalesi s.2: kararname 24.04 | hakemli | "20 апреля 1922 г. был издан декрет" |
 | Kazbegi | — | ayrı el değiştirme bulunamadı; 1920'ler verisinde Gürcistan rayonu olarak geçiyor | T.V. Tadtaev, MGPU Vestnik (tarih serisi) PDF s.11 | dolaylı | "Казбегского района Грузии" |
 Öneri: oblast için 1922-04-20; 24.04 farkı ic_not'a.
+# Tur 3 — kaynak araştırması (Kufra · Kamboçya · Siyam/Tayland)
+
+İndirilenler: `C:\Users\emrem\AppData\Local\Temp\claude\s\794703458498\scratchpad\indirilen-t3\`
+
+## 1) Kufra
+
+| yer | gün | eski→yeni | kaynak | kanıt | güven |
+|---|---|---|---|---|---|
+| Kufra | 1931-01-19 | Senûsî → İtalya (çarpışma/alış) | Angelo Del Boca, "Graziani, Rodolfo", *Dizionario Biografico degli Italiani* 58 (2002), https://www.treccani.it/enciclopedia/rodolfo-graziani_(Dizionario-Biografico)/ (`tr-5.html`); Maurizio Ulturale, "Siciliani, Domenico", DBI 92 (2018) (`tr-4.html`) | "espugnata il 19 genn. 1931 la città santa di Cufra" | akademik ansiklopedi (yazarlı) |
+| Kufra | 1931-01-24 | İtalyan bayrağı (El Tag) | Mondaini vd., "Colonizzazione", *Enciclopedia Italiana* (1931) (`tr-7.html`); C. A. Nallino, "Senussi", EI (1936) (`tr-2.html`); HC Deb 2.2.1931, c. 247, sütun 1464W, https://api.parliament.uk/historic-hansard/written-answers/1931/feb/02/kufra-occupation-italian-troops | "24 gennaio 1931, la bandiera italiana, issata a El Tag" | resmî (Hansard) + akademik ansiklopedi |
+| Kufra | 1941-03-01 | İtalya → Özgür Fransa (Leclerc) | I.S.O. Playfair, *The Mediterranean and Middle East*, c. I (İngiliz resmî harp tarihi), XV. bölüm, ~s. 297, https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html (`pf-v1c15.html`) | "capture of Kufra on March 1st, by a French force" | resmî tarih |
+| Kufra | 1941-04 (yalnız ay) | İngiliz LRDG karargâhı yerleşti (Fransız idaresinin devri DEĞİL) | Playfair I, aynı yer (`pf-v1c15.html`) | "Headquarters and three Patrols ... moved in April" | resmî tarih |
+
+**Kufra 1931 çelişkisi:** 19 Ocak (Del Boca, Ulturale) ↔ 24 Ocak (Nallino, Mondaini, Hansard). Okunan metinler 19'u "alış/çarpışma", 24'ü "işgal/bayrak" diye veriyor; 19 = Hauuari çarpışması, 24 = bayrak ayrımı benim yorumum (akademik metinde okunmadı). Yaygın "20 Ocak" akademik tam metinde bulunamadı. Öneri: sahiplik değişimi için 19 Ocak (Del Boca) ya da 24 Ocak (resmî duyuru); ikisi de `ic_not`ta.
+
+**1941:** İngiliz/Sudan Savunma Kuvveti'nin garnizonu devralma **günü bulunamadı** (NZ resmî LRDG tarihi Incapsula engeli, okunamadı; Persée PDF 403, sayfa metni kısmî). 1 Mart'ta Kufra Fransız alışıdır; İngiliz "alışı" diye ayrı gün yazılmamalı. Porte'nin 2e DB broşürü "29 février" (1941'de yok) diyor, kullanılmadı.
+
+## 2) Kamboçya
+
+| yer | gün | eski→yeni | kaynak | kanıt | güven |
+|---|---|---|---|---|---|
+| Kamboçya | 1970-10-09 | Kamboçya Krallığı → Khmer Cumhuriyeti | Sak Sutsakhan, *The Khmer Republic at War and the Final Collapse*, US Army Center of Military History, baskı 1980, bas. s. 17-18; https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo52889/pdf/GOVPUB-D114-PURL-gpo52889.pdf (`govinfo.pdf`) | "9 October 1970, date of the proclamation" | resmî (yazarın görüşü; dönemin Khmer generali) |
+| Phnom Penh | 1975-04-17 | Khmer Cumhuriyeti → Kızıl Khmer denetimi | ECCC, Case 002/01 Trial Judgement E313, 7.8.2014; https://www.eccc.gov.kh (`E313.pdf`); ayrıca *Guide to the ECCC* c.1 (`eccc-guide.pdf`) | "On the morning of 17 April 1975 CPK forces entered Phnom Penh" | resmî (mahkeme kararı) |
+| Kamboçya | 1976-01-05 | → Demokratik Kampuçya (anayasa yürürlükte) | ECCC, E313, para 233 (`E313.pdf`) | "On 5 January 1976, the constitution ... came into effect" | resmî |
+| Phnom Penh | 1979-01-07 | Demokratik Kampuçya yönetimi devrildi | *Guide to the ECCC* c.1 (`eccc-guide.pdf`); UN S/13013, Ek II (`S13013.pdf`) | "overthrown at 12.30 p.m., local time, on 7 January 1979" | resmî |
+| Kamboçya | 1979-01-08 | → Kampuçya Halk Devrim Konseyi (KHC yönetimi) | UN Güvenlik Konseyi S/13013, 9.1.1979; https://digitallibrary.un.org/record/2154/files/S_13013-EN.pdf (`S13013.pdf`); R. Ross (ed.), *Cambodia: A Country Study*, LoC (metin countrystudies.us/cambodia/75.htm, `loc-75.txt`) | "statement dated 8 January ... establishment of the ... Revolutionary Council" | resmî. Not: "Halk Cumhuriyeti" adının ilan günü ayrıca okunamadı/bulunamadı (8 Ocak konsey kuruluşu) |
+| Kamboçya | 1989-04-30 | Kampuçya Halk Cumhuriyeti → Kamboçya Devleti | Phalthy Hap, "Introduction to Cambodian Law", UNAM IIJ kitabı bölüm 24, s. 550 Tablo 1 ve dn. 8; https://archivos.juridicas.unam.mx/www/bjv/libros/15/7049/27.pdf (`unam-hap.pdf`) | Tablo: 1981 anayasası değişikliği "April 30, 1989"; yalnız ad değişti | akademik kitap bölümü (hakemlik durumu ölçülmedi) |
+| Kamboçya | 1992-03-15 | UNTAC başlangıcı (SNC/SOC yanında BM geçiş otoritesi) | UN A/47/733, Genel Sekreter raporu, 27.11.1992, para 4; https://digitallibrary.un.org/record/155975/files/A_47_733-EN.pdf (`A47-733.pdf`) | "arrival in Phnom Penh on 15 March 1992 ... initial deployment of UNTAC" | resmî (BM) |
+| Kamboçya | 1993-09-24 | Kamboçya Devleti/UNTAC → Kamboçya Krallığı | 1993 Anayasası, ECCC Legal Compendium ("DATED SEPTEMBER 24, 1993"), https://eccc.gov.kh/sites/default/files/C070-1993-Constitution%20of%20Cambodia-En.pdf (`eccc-const1993.pdf`); *Guide to the ECCC* (`eccc-guide.pdf`); Hap, s. 550 | "24 September 1993 when the Kingdom of Cambodia was founded" | resmî. Kurucu Meclis kabulü 21.9.1993 |
+
+Not: peacekeeping.un.org, un.org 403 verdi (aşılmadı); Heidelberg IAF dergisi bot koruması (aşılmadı).
+
+## 3) Siyam / Tayland
+
+| yer | gün | eski→yeni | kaynak | kanıt | güven |
+|---|---|---|---|---|---|
+| Siyam | 1939-06-24 | Siyam → Tayland (Rattha Niyom 1 ilanı) | Preecha Juntanamalaga, "Thai or Siam?", *Names* 36/1-2 (1988), s. 75; https://ans-names.pitt.edu/ans/article/download/1181/1180 (`names1988.pdf`) | "to be effective from June 24, 1939" | hakemli |
+| Siyam/Tayland | 1939-10-03 (anayasa değişikliği onayı) | aynı adın anayasal onayı | Juntanamalaga, s. 75 | "the Regent approved it on October 3" | hakemli. Resmî Gazete yayını (6.10.1939) yalnız arama parçacığında görüldü; okunmadı |
+| Tayland | 1945-09-07 | Tayland → Siyam (yalnız İngilizce/Fransızca ad; Tayca "Prathet Thai" kaldı) | Juntanamalaga, s. 77; *FRUS 1945*, VI, Siam giriş notu, https://history.state.gov/historicaldocuments/frus1945v06/ch13 | "discarded as of September 7" (FRUS) | hakemli + resmî (çift teyit) |
+| Siyam | 1949 (gün okunamadı; aday 1949-05-11) | Siyam → Tayland | Charnvit Kasetsiri, "The First Phibun Government...", *JSS* 62/2 (1974), dn. 28; https://thesiamsociety.org/wp-content/uploads/1974/03/JSS_062_2d_CharnvitKasetsiri_FirstPhibunGovernmentAndInvolvementInWorldWarII.pdf (`jss1974.pdf`) | "in 1949 he revived the use of the name Thailand" | hakemli (yalnız yıl) |
+
+**1949 günü:** 11 Mayıs 1949 tam metinde okunamadı. BM üye devletler sayfası (un.org/en/node/123087) 403; yalnız arama parçacığında "On 11 May 1949, Siam informed the Secretary-General" görüldü (sayılmaz). Tayland Resmî Gazetesi (ratchakitcha) 403; aşılmadı. Arama parçacığında gazete künyesi: c. 66, sayı 27, s. 3 (Vikipedi aynası; doğrulanmadı). **Çelişki:** Juntanamalaga s. 77 İngilizce "Thailand"ın Phibun'un 8 Nisan 1948'de dönüşüyle derhal geri getirildiğini yazıyor (tablo: 1948). Öneri: gün için resmî belge görülmeden "1949" kalsın ya da 11.05.1949 "teyitsiz gün" notuyla.
+
+
