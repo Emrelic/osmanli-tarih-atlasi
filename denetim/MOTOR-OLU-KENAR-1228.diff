@@ -1,0 +1,115 @@
+diff --git a/arac/uret_petek.py b/arac/uret_petek.py
+index b5f1bc1f6..8775a7f8e 100644
+--- a/arac/uret_petek.py
++++ b/arac/uret_petek.py
+@@ -5658,6 +5658,8 @@ def _kusatilmis(g):
+             pass
+     if KUSATMA_BILESEN:
+         out |= _kusatma_bilesen(g, out)
++    if OLU_KENAR:
++        out |= _kusatma_olu_kenar(g, out)
+     _KUS_ONBELLEK[g] = frozenset(out)
+     sayac("kuşatılmışlık (_kusatilmis)", time.time() - _t_kus)
+     return _KUS_ONBELLEK[g]
+@@ -5748,6 +5750,101 @@ def _kusatma_bilesen(g, tek):
+     return ek
+ 
+ 
++# ═══ 🏚️ ÖLÜ NOKTA KENARI — 28 Aralık 2026 (post-it #383, Musul güneyi; Emre "Hazırla") ═══
++# KUSUR: %90 ölçütünün PAYDASI, sahipsizliğe tanıklık ETMEYEN iki kenarı da sayıyor:
++#   (1) AÇIK KENAR — hiçbir peteğe değmeyen, menzil kırpmasından kalan kenar;
++#   (2) `kur:` DEVİRLİ KOMŞU — MOTOR_KUR_DEVIR=1 iken zaten eşiksiz devredilecek petek.
++# ⇒ `bit:`i geçmiş, sahibi yazılmamış antik nokta dört yanı sahipli ülkede bile delik kalıyor.
++# ÇARE: bu iki kenar NÖTRDÜR (paydadan düşer). Payda = canlı+sahipli · canlı+SAHİPSİZ · öteki
++#   ölü noktalar; eşik (KUSATMA_ESIK) aynı. Bitişik ölü noktalar birlikte de sınanır.
++# KORKULUK: canlı+sahipli ile `kur:` devirli kenar bütün kıyı-dışı çevrenin en az yarısı
++#   olmalı. Ölçülmüş kasıtlı boşluklar (Kuveyt %45,2 · Doha %49,4) bu tabanın altındadır.
++#   `kasitli_bosluk:` istisnası aynen durur; "kime" kuralı (`petek_epok`) DEĞİŞMEZ.
++# Ölçüm: denetim/MOTOR-OLU-KENAR-1228.md.
++# MOTOR_OLU_KENAR=1 değilse HİÇBİR ŞEY değişmez. Env değişkeni önbellek tuzuna girer.
++OLU_KENAR = os.environ.get("MOTOR_OLU_KENAR") == "1"
++OLU_KENAR_TABAN = 0.50
++_OK_CEVRE, _OK_KARAR = {}, {}      # koşu içi (PETEK_D mühürlü)
++
++
++def _ok_cevre(bil):
++    """Ölü grubun (frozenset) kıyı-dışı dış kenarı, uzunluğu ve komşu petekleri — tarihten bağımsız."""
++    v = _OK_CEVRE.get(bil)
++    if v is None:
++        U = PETEK_D[next(iter(bil))] if len(bil) == 1 else unary_union([PETEK_D[k] for k in sorted(bil)])
++        ic = U.boundary.difference(_KIYI_TAMPON)
++        kom = sorted({_KUS_IX[int(q)] for q in _KUS_AGAC.query(U.buffer(0.02), predicate="intersects")} - bil)
++        v = _OK_CEVRE[bil] = (ic, ic.length, tuple(kom))
++    return v
++
++
++def _kusatma_olu_kenar(g, once):
++    """g gününde yeni ölçütle devredilecek ölü noktalar (`once` = eski ölçütün buldukları)."""
++    n = gn(g)
++
++    def kurlu(y):
++        return bool(y.get("kur") and gn(y["kur"]) > n)
++
++    def bitli(y):
++        return bool(y.get("bit") and gn(y["bit"]) <= n)
++
++    aday = [i for i, y in enumerate(YERLER)
++            if bitli(y) and not kurlu(y) and not y.get("kasitli_bosluk") and not _sahipli(y, g)
++            and PETEK_D[i] is not None and not PETEK_D[i].is_empty]
++    aset = set(aday)
++
++    def kusatik(bil):
++        try:
++            ic, boy, kom = _ok_cevre(bil)
++            if boy <= 1e-9:
++                return False
++            canli, kur_, sahipsiz = [], [], []
++            for j in kom:
++                y = YERLER[j]
++                if kurlu(y):
++                    # bayrak kapalıysa devredilmez ⇒ nötr sayılamaz
++                    (kur_ if MOTOR_KUR_DEVIR else sahipsiz).append(j)
++                elif not bitli(y) and _sahipli(y, g):
++                    canli.append(j)
++                else:
++                    sahipsiz.append(j)
++            if not canli:
++                return False
++            anah = (bil, tuple(canli), tuple(kur_))
++            if anah not in _OK_KARAR:
++                uz, kal = [], ic
++                for js in (canli, kur_, sahipsiz):
++                    if js and not kal.is_empty:
++                        B = unary_union([PETEK_D[j] for j in js]).buffer(0.002)
++                        uz.append(kal.intersection(B).length)
++                        kal = kal.difference(B)
++                    else:
++                        uz.append(0.0)
++                _OK_KARAR[anah] = bool(uz[0] > 0 and uz[0] >= KUSATMA_ESIK * (uz[0] + uz[2])
++                                       and uz[0] + uz[1] >= OLU_KENAR_TABAN * boy)
++            return _OK_KARAR[anah]
++        except Exception:
++            return False                  # geometri kurulamadı ⇒ eski karar (devretmemek) korunur
++
++    ek = {i for i in aday if i not in once and kusatik(frozenset([i]))}
++    gor = set()
++    for i in aday:
++        if i in gor:
++            continue
++        yig, bil = [i], []
++        gor.add(i)
++        while yig:
++            k = yig.pop()
++            bil.append(k)
++            for j in _ok_cevre(frozenset([k]))[2]:
++                if j in aset and j not in gor:
++                    gor.add(j)
++                    yig.append(j)
++        if len(bil) > 1 and not all(k in ek or k in once for k in bil) and kusatik(frozenset(bil)):
++            ek |= set(bil)
++    return ek
++
++
+ _DEVIR_EZBER = _tavanli(EZBER_TAVAN, "_DEVIR_EZBER")   # 🆕 BELLEK-1016
+ 
+ 
