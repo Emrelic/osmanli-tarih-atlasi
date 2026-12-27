@@ -30,7 +30,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
-- [ ] POSTIT-MAC-2712-1 (27.12.2026, Mac yürütücüsü): `postit-yurutucu-mac` dalı (e41c5e85a: #287 için 8 Kosova/Sırbistan/Karadağ noktası; 7d85c037b: #245 için Ascensión) yalnız MAC'te, İTİLMEDİ; itme/birleştirme Emre onayı bekliyor. `origin/postit-grup-balkan-2212` (62cbc401d) olduğu gibi birleştirilmesin: Dragaš, Štrpce, Leskovac, Debar main'de zaten var (mükerrer olur).
+- [ ] POSTIT-MAC-2712-1 (27.12.2026, Mac yürütücüsü): `postit-yurutucu-mac` dalı (e41c5e85a: #287 için 8 Kosova/Sırbistan/Karadağ noktası; 7d85c037b: #245 için Ascensión; ea671a7a0: #306/#307 Meriç çıpaları) yalnız MAC'te, İTİLMEDİ; itme/birleştirme Emre onayı bekliyor. `origin/postit-grup-balkan-2212` (62cbc401d) olduğu gibi birleştirilmesin: Dragaš, Štrpce, Leskovac, Debar main'de zaten var (mükerrer olur).
 
 - [ ] DEVIR-2612-3 (26.12.2026, Emre kararı bekliyor): UMIT'te locked umit-bati-afrika-1221 worktree'si (483 dosya, origin yedek dalıyla fark 0) silinsin mi?
 - [ ] DEVIR-2612-4 (26.12.2026, Emre kararı bekliyor): LAB'da lab-teyit2-1216-* dal/worktree silme izni (öneri: dallar kalsın, yalnız bitmiş worktree kalksın).
