@@ -1742,3 +1742,6 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 ## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
 - m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.
+
+## Kalgan: Japon giriş günü 1937 (post-it #532, 27.12.2026)
+- FRUS 1937 III belge 521 (basın bürosundan aktarma) 22.8.1937 ↔ IMTFE kararı s.349 26.8.1937; üçüncü akademik kaynak okunamadı. Veriye 26.8 yazıldı (beyanlı). AÇIK.
