@@ -16,6 +16,27 @@ Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çö
 Bilgisayar sıkışıksa (boş bellek < %20, ya da < %45 iken takas > %80) `is-bekle` bir yürütücüye en çok 2 not verir; rahatlayınca
 8'e döner. Sıkışıkken yeni oturum açılmaz. Ölçüm yalnız macOS'ta; öteki makinede koordinatör gözle yapar.
 
+## Antigravity de çözer (Emre, 27.12)
+Sahipsiz notu Antigravity `agy-al` ile alıp `postit-agy-2712` dalında çözebilir; `agy-coz` ile teslim eder. Claude yürütücüsü
+"ÇÖZÜM (Claude denetlesin)" yazan notta işi baştan yapmaz: commit'i ve kaynağı denetler, doğrulayamadığını geri yazar.
+
+## Kalite kuralları (Emre, 27 Aralık 2026 akşam)
+1. **Anlaşma kanıt değildir.** `cozuldu`/`dogru-bulundu`, `--mutabik` ve `agy-coz` metninde `Kanıt:` satırı zorunlu (araç reddeder):
+   `Kanıt: <yazar, eser, sayfa ya da URL> — "<kısa alıntı>"` ya da `Kanıt: ölçüm — <komut> → <sonuç>`. Alıntı bir cümleyi geçmez.
+   Denetleyen taraf aynı alıntıyı tekrar etmez; kaynağı KENDİ açar ya da ölçümü kendi koşar.
+2. **Kaynak açılmıyorsa** ("403", paywall): engeli dolanma, veri yazma. `not.py kaynak N --istek "TDV isa-celebi: 1402'de nerede"`.
+   Mac'teki kaynak okuyucu Emre'nin Chrome'unda okur, sayfa ve kısa alıntıyla cevaplar; not sana geri döner.
+3. **Toplu değişiklik:** 50'den çok kaydı/maddeyi değiştiren iş AYRI dalda durur; bütünü betikle ölçülür (önce/sonra, kaybolan
+   anlam, boş alan), Opus denetler. Aynı dala başka iş eklenmez.
+4. **Koşu bekleyen:** sınır/sahiplik/nokta düzeltmesi haritada ancak sonraki tam koşudan sonra görünür → `yanit … --durum cozuldu
+   --kosu-bekliyor`. Etiket sitede "Koşu bekliyor" görünür; not AÇIK kalır, kuyruğa sayılmaz. Koşu inince `GEZI-BAK.js` ile
+   haritada bakılır, sonra `arsivle N --haritada-gordum`.
+5. **Tek sahip:** her iş (borç satırı dahil) önce `not.py al` ile sahiplenilir; koordinatör aynı notu iki tarafa vermez.
+   `--model` HER ZAMAN yazılır (`bakan:` etiketi). Motor, çelişki, tasarım işi Opus'undur.
+6. **Ön kapı:** dalı KASA'ya vermeden `python3 arac/on_kapi.py` (Mac ~2 dk; ilk koşu ~4). Çıkış 0 olmadan "hazır" yazma.
+7. **Metin düzeltmeleri birikir:** madde başlığı/detayı değişince 29 dil yeniden çevrilir (27.12'de tur başına ~1,2 M token). Metin
+   değiştiren commit'ler ayrı dalda toplanır, günde BİR kez kapıya girer; harita/veri düzeltmeleri beklemez.
+
 ## Kapalı döngü (Emre, 27 Aralık 2026: "bisiklet zinciri gibi döngüsel")
 gezgin not açar → yürütücü analiz eder, rapor yazar, düzeltir → Antigravity ölçer, itiraz eder ya da mutabık yazar →
 (Emre'ye soru varsa not onu bekler; döngü öteki notlarla sürer) → düzeltme ana dala girer → yürütücü arşivler →
