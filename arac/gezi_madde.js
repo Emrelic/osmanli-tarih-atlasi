@@ -49,7 +49,8 @@ if (is === "tekrar") {
   const cift = [], cumle = new Map();
   for (let a = 0; a < l.length; a++) for (let c = a + 1; c < l.length && say(l[c].t) - say(l[a].t) <= 372; c++) {
     const ortak = [...kume[a]].filter(x => kume[c].has(x)).length, tum = kume[a].size + kume[c].size - ortak;
-    if (ortak >= 3 && ortak / tum >= 0.5) cift.push(l[a].k + " ~ " + l[c].k + "\n  " + l[a].b + "\n  " + l[c].b);
+    const kisa = Math.min(kume[a].size, kume[c].size);
+    if ((ortak >= 3 && ortak / tum >= 0.5) || (ortak >= 4 && ortak / kisa >= 0.7)) cift.push(l[a].k + " ~ " + l[c].k + "\n  " + l[a].b + "\n  " + l[c].b);
   }
   for (const m of l) for (const s of String(m.d || "").split(/(?<=[.!?])\s+/)) {
     const a = duz(s); if (a.length > 70) (cumle.get(a) || cumle.set(a, new Set()).get(a)).add(m.k);
