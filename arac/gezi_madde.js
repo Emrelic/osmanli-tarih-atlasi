@@ -1,7 +1,7 @@
 // MADDE MADDE HARİTA GEZİSİ — kronolojiyi sırayla yürür (Emre, 27 Aralık 2026).
 //
 //   node arac/gezi_madde.js sirada <devlet> [10]   sıradaki maddeler: tarih, başlık, detay, sitede açan bağlantı
-//   node arac/gezi_madde.js bitti <devlet> <t#n>   o maddeye KADAR (kendisi dahil) gezildi diye yaz
+//   node arac/gezi_madde.js bitti <devlet> <t#n> --harita <n>   o maddeye KADAR gezildi; n = haritasına geziBak ile bakılan madde
 //   node arac/gezi_madde.js durum <devlet>
 //
 // <devlet> = data/devletler.js kimliği; `osmanli` data/olaylar*.js maddelerini okur (atlasın çekirdeği).
@@ -9,7 +9,7 @@
 // Çıkış: 0 tamam · 1 yanlış kullanım · 2 veri okunamadı · 3 madde kalmadı.
 const fs = require("fs"), vm = require("vm"), path = require("path"), os = require("os");
 const VERI = path.join(__dirname, "..", "data"), SITE = "https://kronoatlas.com/";
-const [is, devlet, ek] = process.argv.slice(2);
+const [is, devlet, ek, bayrak, bakilan] = process.argv.slice(2);
 if (!["sirada", "bitti", "durum", "tekrar"].includes(is) || !devlet) {
   console.error("kullanım: sirada|bitti|durum|tekrar <devlet-kimliği> [n | t#n]"); process.exit(1);
 }
@@ -62,6 +62,11 @@ if (is === "tekrar") {
   console.log(yinelenen.slice(0, n).map(x => [...x[1]].join(" ") + "\n  " + x[0].slice(0, 160)).join("\n"));
 } else if (is === "bitti") {
   if (!l.some(m => m.k === ek)) { console.error("böyle madde yok: " + ek); process.exit(1); }
+  const yeni = l.findIndex(m => m.k === ek) - i, h = parseInt(bakilan, 10);
+  if (bayrak !== "--harita" || !(h >= 0)) { console.error("--harita <n> gerekli: bu dilimde kaç maddenin haritasına baktın?"); process.exit(1); }
+  if (yeni > 0 && h < yeni * 0.8) {   // Emre 27.12: "gezerken haritaya da bakmalı"
+    console.error("REDDEDİLDİ: " + yeni + " maddenin yalnız " + h + " tanesinde haritaya bakıldı (en az %80). Kalanlara geziBak ile bak."); process.exit(1); }
+  fs.appendFileSync(defter + ".harita", ek + " " + yeni + " " + h + "\n");
   fs.writeFileSync(defter, ek + "\n"); console.log("gezildi: " + (l.findIndex(m => m.k === ek) + 1) + "/" + l.length);
 } else if (is === "durum") {
   console.log(devlet + ": " + bas + "/" + l.length + " madde gezildi" + (son ? " · son " + son : ""));

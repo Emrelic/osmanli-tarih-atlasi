@@ -785,7 +785,33 @@ function _dHukukiDEkle(liste, gun) {
 // Osmanlı `donemler.js`ten (osmanli-dolgu sabiti), yabancılar `devletler2`den;
 // künyenin `harita:` anahtarı varsa o kullanılır (bulgaristan-kralligi →
 // bulgaristan) — app.js'in kendi eşlemesiyle aynı.
-function _dTarafGovdesi(tarafId, gun) {
+// post-it #333 (27.12.2026): iki kimlik AYNI GÜN çizilebilir (1914: `ingiltere` ile
+// `ingiliz-nijerya`; `belcika` ile `belcika-kongo`). `harita:` anahtarı hep kazanınca
+// hatta ANA ÜLKENİN gövdesi geliyor, "yön doğrulanamadı" deyip hat hiç yaslanmıyordu
+// (1914-06-15'te 75 hat yakası). `hat` verilirse, hattın dibinde daha çok bulunan
+// gövde seçilir; eşitlikte eski sıra (harita anahtarı) sürer.
+function _dGovdeSayisi(poli) {
+  var n = 0;
+  for (var i = 0; i < poli.length; i++) for (var j = 0; j < poli[i].length; j++) n += poli[i][j].length;
+  return poli.length + "." + n;
+}
+var _dSecimOnbellek = {};   // gövde çifti + hat → sömürgenin kendi gövdesi mi?
+function _dHatDibindeki(hat, poli) {
+  var yakin = _dKutudakiler(poli, _dSeritDisKutu(hat)), n = 0;
+  if (!yakin.length) return 0;
+  var adim = Math.max(1, Math.floor(hat.length / 30));
+  for (var i = 0; i + 1 < hat.length; i += adim) {
+    var x0 = hat[i][0], y0 = hat[i][1], x1 = hat[i + 1][0], y1 = hat[i + 1][1];
+    var kx = Math.cos(y0 * Math.PI / 180), dx = (x1 - x0) * kx, dy = y1 - y0, L = Math.sqrt(dx * dx + dy * dy);
+    if (!L) continue;
+    [-40, -10, 10, 40].forEach(function (km) {      // hattın iki yanı, 10 ve 40 km
+      var u = km / 111;
+      if (_dNoktaPolide((x0 + x1) / 2 - dy / L * u / kx, (y0 + y1) / 2 + dx / L * u, yakin)) n++;
+    });
+  }
+  return n;
+}
+function _dTarafGovdesi(tarafId, gun, hat) {
   if (tarafId === "osmanli") {
     if (typeof aktifDonem === "undefined" || aktifDonem < 0 || typeof donemler === "undefined") return null;
     var d = donemler[aktifDonem];
@@ -793,7 +819,7 @@ function _dTarafGovdesi(tarafId, gun) {
     var fc = d.o ? tekVeri(d.o) : petekVerisi(d);
     var poli = [];
     (fc.features || []).forEach(function (f) { _dPoliEkle(poli, f.geometry); });
-    return poli.length ? { renk: "#8e0b22", poli: poli, anahtar: "osmanli:" + aktifDonem, hk: "osmanli" } : null;
+    return poli.length ? { renk: "#8e0b22", poli: poli, anahtar: "osmanli:" + aktifDonem + "#" + _dGovdeSayisi(poli), hk: "osmanli" } : null;
   }
   var kunye = (window.DEVLETLER || []).find(function (x) { return x.id === tarafId; });
   var hk = (kunye && kunye.harita) || tarafId;
@@ -808,15 +834,33 @@ function _dTarafGovdesi(tarafId, gun) {
     if (s2) { s = s2; hk = tarafId; }
   }
   if (!s) return _dTabiTaraf(tarafId, gun);
-  for (var i = 0; i < s.dnm.length; i++) {
-    var p = s.dnm[i];
-    if (aktifAralik(p.fi, p.ti, gun)) {
-      var pl = [];
-      _dPoliEkle(pl, p.ft && p.ft.geometry);
-      return pl.length ? { renk: s.renk, poli: pl, anahtar: hk + ":" + i, hk: hk } : null;
+  // Anahtardaki sayı (parça.köşe) geometrinin parmak izidir: parçalar tembel iner
+  // (`__govdeYenile`), dönem indeksi aynı kalırken gövde büyür. İz olmayınca yarım
+  // geometriyle hesaplanan sonuç önbellekten dönüyor, hat o gün hiç yaslanmıyordu.
+  function govde(z, kimlik) {
+    for (var i = 0; i < z.dnm.length; i++) {
+      var p = z.dnm[i];
+      if (aktifAralik(p.fi, p.ti, gun)) {
+        var pl = [];
+        _dPoliEkle(pl, p.ft && p.ft.geometry);
+        if (!pl.length) return null;
+        if (!p.ft._dIz) p.ft._dIz = _dGovdeSayisi(pl);     // geometri yenilenince `p.ft` de yenidir
+        return { renk: z.renk, poli: pl, anahtar: kimlik + ":" + i + "#" + p.ft._dIz, hk: kimlik };
+      }
+    }
+    return undefined;
+  }
+  var g = govde(s, hk);
+  if (hat && hk !== tarafId) {
+    var oz = d2.find(function (x) { return x.id === tarafId; }), go = oz && govde(oz, tarafId);
+    if (go && !g) return go;
+    if (go) {
+      var sa = go.anahtar + "|" + g.anahtar + "|" + hat.length + "|" + hat[0] + "|" + hat[hat.length - 1];
+      if (!(sa in _dSecimOnbellek)) _dSecimOnbellek[sa] = _dHatDibindeki(hat, go.poli) > _dHatDibindeki(hat, g.poli);
+      if (_dSecimOnbellek[sa]) return go;
     }
   }
-  return _dTabiTaraf(tarafId, gun);
+  return g === undefined ? _dTabiTaraf(tarafId, gun) : g;
 }
 // 🆕 5 Ekim 2026 — PAKET-0076-TABI-GOVDE-1004 (0076/H-0118 · H-0120). Hattın bir yanı
 // o gün OSMANLI TÂBİSİ ise (yerleşimin `v:` kid'i; 1910 Tunus `tunus-beyligi-fransiz`,
@@ -854,7 +898,7 @@ function _dTabiTaraf(tarafId, gun) {
   if (!d || !d.v) return null;
   var poli = [];
   (tekVeri(d.v).features || []).forEach(function (f) { _dPoliEkle(poli, f.geometry); });
-  return poli.length ? { renk: "#a53c4e", poli: poli, anahtar: "vassal:" + aktifDonem, hk: "vassal", tabiKid: tarafId } : null;
+  return poli.length ? { renk: "#a53c4e", poli: poli, anahtar: "vassal:" + aktifDonem + "#" + _dGovdeSayisi(poli), hk: "vassal", tabiKid: tarafId } : null;
 }
 // Hattın _D_YASLA_KM şeridinde o gün kaç AYRI tâbi kid'inin noktası var (kaba: hat
 // köşelerine kuş uçuşu). >1 ise birleşik `v` gövdesi şeritte tek bir tâbiyi temsil ETMEZ.
@@ -1384,7 +1428,7 @@ function _dYaslaHazirla(gun) {
     var solId = k.sol_taraf;
     var sagId = tf.filter(function (x) { return x !== solId; })[0];
     if (!solId || !sagId || tf.indexOf(solId) < 0) { atlanan.push(k.id + ": sol_taraf belirsiz"); return; }
-    var gs = _dTarafGovdesi(solId, gun), gr = _dTarafGovdesi(sagId, gun);
+    var gs = _dTarafGovdesi(solId, gun, k.hat), gr = _dTarafGovdesi(sagId, gun, k.hat);
     if (!gs) atlanan.push(k.id + ": " + solId + " gövdesi o gün yok");
     if (!gr) atlanan.push(k.id + ": " + sagId + " gövdesi o gün yok");
     if (!gs || !gr) return;
