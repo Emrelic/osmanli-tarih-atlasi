@@ -5141,6 +5141,13 @@ function adKonumBul(ad) {
 // yansın mı? true = (a) aynı davranış · false = (b) yalnız kamera gider.
 var BOLGE_ISARET = true;
 
+// Post-it #486: etiket o günün adını yazar (data/yer_ad_donem.js). "" = yer o gün terk edilmiş.
+function yerAdiTarihte(ad, t) {
+  var L = (window.YER_AD_DONEM || {})[ad], son = ad;
+  for (var i = 0; L && i < L.length && gunIdx(L[i][0]) <= t; i++) son = L[i][1];
+  return son;
+}
+
 var sehirler = ISARET_KAYNAK.map(function (s) {
   var dis = document.createElement("div");
   var ic = document.createElement("div");
@@ -5158,9 +5165,10 @@ var sehirler = ISARET_KAYNAK.map(function (s) {
   // yöntemi simgesiyle aynı pencereye bağlı: fetihten sonra YONTEM_SURE gün
   // görünür, sonra yalnız ad ve nokta kalır. Ad hiç kaldırılmıyor — kullanıcının
   // "şehirlerin isimleri haritada görünmeli" kuralı bozulmasın.
-  ic.querySelector(".s-ad").textContent = s.ad;
+  var adEl = ic.querySelector(".s-ad");
+  adEl.textContent = s.ad;
   dis.appendChild(ic);
-  return { s: s, ic: ic, gecici: !!s.gecici, kale: s.tur === "kale",
+  return { s: s, ic: ic, adEl: adEl, adYazi: s.ad, gecici: !!s.gecici, kale: s.tur === "kale",
            go: s.go ? gunIdx(s.go) : null,
            yontemEl: ic.querySelector(".s-yontem"),
            fetihEl: ic.querySelector(".s-fetih"), ekli: false,
@@ -5722,6 +5730,10 @@ function sehirGuncelle(t) {
     // 🆕 6 Ekim 2026 (YER-ARAMA-KUTUSU-1006): pencere yüklemi `sehirAktifKayit`a
     // çıkarıldı — "yer ara" kutusu da AYNI işlevi çağırır (iki kopya kural yok).
     var aktif = sehirAktifKayit(m, t);
+    // Post-it #486: tarihli ad. Terk edilmiş yer yalnız açık madde onu anıyorsa görünür.
+    var gunAdi = yerAdiTarihte(m.s.ad, t);
+    if (!gunAdi) { if (anilan[mi]) gunAdi = m.s.ad; else aktif = null; }
+    if (gunAdi && gunAdi !== m.adYazi) { m.adEl.textContent = gunAdi; m.adYazi = gunAdi; }
     // 🔴 GEÇİCİ İŞARET KAPISI KALDIRILDI (kullanıcı kararı a).
     // Eskiden buradaydı ve şöyleydi:
     //     if (aktif && m.gecici && t >= aktif.fi+YONTEM_SURE && !anilan[mi])
