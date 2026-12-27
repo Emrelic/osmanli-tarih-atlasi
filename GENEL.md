@@ -1,3 +1,10 @@
+# EK — 28.12.2026 00:30: gezi payı ve makineler (en yeni)
+- EMRE KARARI (28.12): bilgisayarlar işi BÖLGEYLE paylaşır, her bölge zaman sırasıyla gezilir. HAVVA İran (önce) + Balkanlar + Avrupa · EMRELIC Anadolu, Kafkasya, Irak, Suriye, Arabistan · UMIT Mısır ve Afrika · KASA Doğu/Güneydoğu Asya, Okyanusya · LAB Amerika, İtalya, İberya · MAC Güney/Orta Asya, Sibirya + Osmanlı maddeleri. Dal gezi-bolge-2812 d01fa52bd (tur 4).
+- HAVVA hazır: Chrome kaynakları okunuyor (JSTOR yalnız önizleme), Antigravity #496 #507'de mutabık. Şimdi İran 1281-1501 ADAY listesi; YENİ NOT YOK (kuyruk 89, sınır 50). Öteki makinelere kurulum HAVVA'nın deneme ölçümünden sonra: KASA, UMIT (Antigravity kurulu bulunamadı), EMRELIC, LAB.
+- Kapı: main 6b198100 (tur 2). Tur 3: postit-540-isa 9da94344a, postit-588-cibal b8f2862da, lab-borc-1227-b 4a0ea15b6, claude/yayin-kapi-adimi 19645bfa9. Tur 4: postit-hat-349-392, postit-opus-mac4, postit-havva-zincir 440242888, gezi-bolge-2812.
+- Eski koordinatör local_7712fb02 devre dışı; altındaki Kapı, Opus, kaynak okuyucu bitince arşivlenir. Mac Antigravity'si 27.12 23:5x'te yeni sohbette başladı.
+
+---
 # EK — 27.12.2026 gece: durum ve reform (en yeni)
 - main 1efa2b59e: koşu 1226 (13a3d1ad8, canlıda doğrulandı) + 5 dallık demet. Sonraki kapı turu: lab-borc-1227 9d7d56c8f, claude/mukerrer-madde-1227 195e60bbe (ön kapıda). Geri dönen: emrelic-588-cibal, postit-540-isa (Opus yürütücüde).
 - Koşu 1226'nın verisi 26.12 (a11b32b50): 16 not sonraki koşuyu bekliyor, 4'ü kısmen düzeldi (#342 #349 #392 #395, Opus'ta).
