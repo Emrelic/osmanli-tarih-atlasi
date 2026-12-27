@@ -2935,3 +2935,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 | No | Gün | Kaynak | Borç | Durum |
 |---|---|---|---|---|
 | U-2812-AFRIKA | 28.12 | denetim/GEZI-AFRIKA-1.md | Mısır+Afrika 1281-1501 adayları (A1-A3, B1-B2, C1-C4, D1-D3): teyitsiz aday; kaynak okunmadı, haritaya bakılmadı. | DENENMEDİ |
+- 28.12 UMIT: #494 Cimma giriş günü — AAU tezi (Yonas Seifu 2002) taramasında ve Treccani biyografilerinde gün çıkmadı (BULUNAMADI). #546 — TDV 403 (OKUNMADI), Obsieh tezi HAL zaman aşımı (OKUNMADI), Soulé 2011 (DENENMEDİ).
