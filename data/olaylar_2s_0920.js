@@ -249,16 +249,6 @@ window.OLAYLAR_2S0920 = [
   kaynak:"Carlson, Andrew, 'Emperor Haile Selassie I Returns Triumphant to Ethiopia', Origins: Current Events in Historical Perspective (Ohio State University), Mayıs 2016 — AYNEN: \"On May 5, 1941, Haile Selassie I returned triumphantly to his beloved capital city, Addis Ababa.\" (okundu) · FRUS 1941, cilt III, belge 317 (Roosevelt'ten Haile Selassie'ye telgraf, 20 Mayıs 1941): \"informing me of your return to Addis Ababa\" (okundu; gün vermez) · TDV `etiyopya` (devletler.js künye-içi kronolojide 1941-05-05; okunmadı) · hassasiyet: GÜN",
   ic_not_d:"GÜN BAŞKENTİN DÖNÜŞ GÜNÜDÜR; `yer` alanındaki sekiz yerleşim atlasın kırılma kümesinden (Sokota, Gimbî, Asella, Ağere Maryam, Moyale, Vukro, Negele Borana, Asosa): kaynak bunları tek tek anmaz, bu yerlerin FİİLEN İtalyan elinden çıkışı farklı bir günde olmuş olabilir (Gondar son kale olarak 27 Kasım 1941'de teslim oldu). Bu bir BEYANLI YAKLAŞIKLIKTIR, yerleşim tanıklığı değil. Marcus, 'Haile Sellassie and Italians, 1941–1943', Northeast African Studies 10/3 hakemli dergidir ama sunucu 403 verdi — OKUNMADI, sayılmadı." },
 
-{ taraflar: ["italya", "habesistan"], kimlik:"m-232335","toprak":true,  tur:"kurtulus", bolge:1, t:"1941-07-04", k:"kurtulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Cimma (Jiren)", odak_yer:["Cimma (Jiren)"],
-  b:"General Gazzera Dembidollo'da teslim oldu — Galla-Sidama'da İtalyan idaresi sona erdi",
-  gun:"4 Temmuz 1941",
-  yer:"Dembidollo, Cimma (Jiren)",
-  kisiler:"Pietro Gazzera",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Merkezi Cimma olan Galla-Sidama valiliğinde İtalyan direnişi on üç ay sürdü. Vali ve komutan Pietro Gazzera, İngiliz, Kongo ve Habeş kuvvetlerince Dembidollo'da kuşatılınca 4 Temmuz 1941'de yaklaşık 4000 askeriyle teslim oldu.",
-  kaynak:"Treccani, Dizionario Biografico degli Italiani, 'GAZZERA, Pietro' (https://www.treccani.it/enciclopedia/pietro-gazzera_(Dizionario-Biografico)/) — «Il 4 luglio 1941 il G. ... si arrendeva con circa 4000 uomini» (okundu)",
-  ic_not_d:"Cimma şehrinin düşüş günü daha erkendir ve okunmadı; bu gün valiliğin teslim günüdür." },
-
 // ── 1955 · Cocos (Keeling) ──────────────────────────────────────────
 { taraflar: ["ingiltere", "avustralya"], kimlik:"m-018617","toprak":true,  tur:"ilhak", bolge:1, t:"1955-11-23", k:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Home Island (Cocos Keeling)",
   b:"Cocos (Keeling) Adaları Singapur Kolonisi'nden çıkarılıp Avustralya'ya devredildi",
