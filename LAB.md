@@ -1,6 +1,7 @@
-# LAB raporu — 27.12.2026 07:20 — atlas-17 [ef823b] — 2. tur (kalan Amerika günleri)
-Yeni not taslağı YOK. Önceki rapor (ffc2d86fa) geçerli.
-Yapılan: 07:14 RAM 2,94 GB (eşik üstü). ?gun=1900-01-01 açıldı; yükleme ekranında kaldı, ~40 sn sonra 3 ardışık "Script injection timed out" (sayfa meşgul). Tek bir günde bile harita görülemedi.
-Gezilmeyen (aynen): 1900, 1908, 1913, 1919, 1948, 1975; 1914 Brezilya/Bolivya/Paraguay; 1945 Kanada/Orta Amerika.
-Ölçülemeyen: tarayıcı turu. Veriyle ölçme (yerlesimler*.js'ten gün başına sahip denetimi) kapsamım dışı sayıldı; istenirse ayrı iş olarak yapılır.
-Sekme kapalı, worktree/süreç yok.
+# LAB raporu — 27.12.2026 — atlas-17 [ef823b] — YALNIZ VERİ, GÖRÜNTÜ YOK
+Ölçüm: origin/main data/ (161 yerleşim dosyası, 6403 nokta, 2324 devlet; yükleme hatası 0). Kutu: Amerika (-56..84 enlem, -170..-10 boylam); 1914 GAm ve 1945 Kanada/OrtaAm alt kutularda.
+Günler (kutu/canlı): 1900 1175/1089 · 1908 1175/1116 · 1913 1175/1129 · 1919 1175/1139 · 1948 1175/1147 · 1975 1175/1152 · 1914 GAm 255/246 · 1945 Kanada 258/256 · 1945 OAm 65/65. Doğmamış (kur/f sonrası) sayılmadı.
+Sonuç, 9 ölçümün hepsinde: sahipsiz 0 · __BOSLUK__ 0 · devlet kimliği yok 0 · künye ömrü dışı sahip 0.
+İzole sahip sezgisi (en yakın 6 komşunun ≥5'i başka sahipli): 2-3 aday/gün, hepsi açıklanabilir, NOT AÇILMADI: Leticia (kolombiya, Brezilya sınırında), Riberalta (bolivya), Chucuito (peru) = gerçek sınır kasabaları; Mangrove Cay/Andros 1900 = Bahamalar seyrek, komşu ABD yalnız noktasızlıktan; Scarborough (Tobago) `trinidad-tobago-ingiliz` 1889-1962 komşu `ingiltere` = yalnız renk/kimlik farkı (veri kasıtlı); "Beyan G7.5 B47.5" (Kayapó) 1913/1914/1919'da Brezilya içinde kabile sahipli = beyanlı boşluk (#304/305), 1924'e dek kasıtlı.
+Yani 10 notluk hakkımdan 0 kullanıldı; yeni not yok.
+Ölçülemedi: ülke SINIRI geometrisi (poligon verisi yok, petek çıktısı görülmedi) — "ülke içinde komşu sahibi taşıyan" yalnız nokta komşuluğuyla sezildi, kesin ölçü değil. Noktası biten (son s.t ≤ gün) kayıtlar canlı sayılmadı. "Temiz" = yalnız nokta verisi; harita çıktısı için değil.
