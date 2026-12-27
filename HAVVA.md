@@ -1,10 +1,6 @@
-# HAVVA raporu — 27.12.2026 gece — HAVVA 27 ARALIK · açılış 27.12 [50766e]
-
-## Yapılan
-- 487 ac2957f38 ve havva-zincir-1227 f9a12378c origin'de (c5b24a itti).
-- KASA bildirimi: mükerrer Kärdla tek kayda indi (446), yerel commit 1cff9a6ec (İTİLMEDİ, denetle koşmadı). Banská Bystrica ve Bahama noktalarında 3 km/ad taraması: mükerrer yok.
-- Borç payı: havva-borc-2712 1e0276623 (İTİLMEDİ, denetle koşmadı); 2 satır kapandı, 12 satıra kaynak durumu.
-## Yapılacak
-- Post-it çözme başlatılmadı (bağlam yüksek); temiz oturum önerildi.
-## Emre'den beklenen
-- 1cff9a6ec ve 1e0276623 itme onayı · post-it oturumunun yeri · Remote Control anahtarı.
+﻿# HAVVA raporu — 27.12.2026 21:00 — HAVVA 27 ARALIK
+## Yapılan: itildi, KASA aldı (sıradaki tur): havva-zincir-1227 1cff9a6ec · havva-borc-2712 1e0276623 (uzakta doğrulandı). denetle koşmadı.
+## Yarım: yalnız ek-okuma-alman-1214 (havva-gb-tur-1215) commit'siz veri-kaynak/geoboundaries-adm0/ (indirilen veri, 33 MB; sahibi eski HAVVA oturumu; dokunulmadı). İtilmemiş commit: 0. Süren süreç: 0.
+## Emeklilik: bu oturumda 39 Desktop oturumu arşivlendi. Arşivlenemeyen: 5 terminal HAVVA oturumu [965136 c8dbd0 2131e6 b9bf55 c5b24a]. Ekim'den kalan doğrulanmamış Desktop oturumları duruyor (sayılmadı).
+## Yapılacak: yeni iş başlatılmadı; var olan post-it çözümü başlamadı (temiz oturum ister). Borç payından 12 satır açık.
+## Emre'den beklenen: bu oturumun Remote Control'ü kapalı (araç açamadı). Ölçülemeyen: KASA birleştirme sonucu.
