@@ -76,5 +76,13 @@ D1'in ölçümü doğrulandı: dört adanın dördünde de `kur:` yok, iskâna k
   alamadı; Songay 1473'te aldı. Atlas 1473-1591 Songay, öncesi beyanlı boşluk: **hata yok, not açılmadı**
   (1281-1473 için «Mali'ye bağlı» yazılmamalı).
 
+- **C2 Mossi (Vagadugu):** Amy Niang, «Aspects of Mossi History», *EJAB* c.13 (2012; metni okundu): «many scholars»
+  ilk devletleri XV. yy başına koyuyor. Atlas künyesinin `ic_not_f`'i çelişkiyi zaten beyan ediyor ve f'i
+  bilerek kısaltmamış (18.10.2026): **not açılmadı**. (TDV ilgili turda «XII. yy sonu» demiş.)
+- **Yeni aday — Bobo-Diulasso:** 1281-1896 `mossi-vagadugu`, dayanağı yalnız Britannica (yasak kaynak) + «burkina-faso».
+  TDV maddesi şehrin siyasî geçmişini söylemiyor, Treccani'de de bulunamadı. Okunmuş kaynak olmadan **not açılmadı**;
+  Kong / Gwiriko bağı için akademik kaynak okunmalı.
+- **A2 Tuggurt:** TDV'de «tuggurt» başlıklı madde yok (arama sonuçsuz).
+
 ## Bakılmayan
 Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
