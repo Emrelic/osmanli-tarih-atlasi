@@ -1,6 +1,8 @@
 /* ÇEVİRİ pt · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pt","olay",{
+"OLAYLAR_GEZGINLER:1873-02-02:0":{"b": ["Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)", "d69af185"], "d": ["Itinerário: Bagamoyo → Simbamwenni → Kanyenye (Ugogo) → Kazeh (Tabora) → passagem do Malagarazi → Ujiji. A viagem completa é mostrada no mapa como linha de viagem.", "fa122f5a"]},
+"OLAYLAR_GEZGINLER:1873-07-26:0":{"b": ["Dingyuanying – Galpin Gobi – Urga – Kiakhta (travessia do Gobi desde Alashan; Przhevalsky)", "6083360e"], "d": ["Itinerário: Dingyuanying (Bayanhot) → Urga (Ulan Bator) → Kiakhta. A viagem completa é mostrada no mapa como linha de viagem.", "0f294e6c"]},
 "OLAYLAR_GEZGINLER:1874-01-01:0":{"b": ["Nyangwe – Kasongo (Maniema) (base de Tippu Tip em Maniema)", "30e57b4a"], "d": ["Itinerário: Nyangwe → Kasongo (Maniema). A viagem completa é mostrada no mapa como linha de viagem.", "a29d1a16"]},
 "OLAYLAR_GEZGINLER:1874-08-26:0":{"b": ["Nyangwe – Kasongo (Urua) – Dilolo – Bihé – Benguela (Cameron, 1874-75)", "fc96c1e8"], "d": ["Itinerário: Nyangwe → Kasongo (Urua) → lago Dilolo → Bihé (Kagnombé) → Benguela. A viagem completa é mostrada no mapa como linha de viagem.", "6c670bd1"]},
 "OLAYLAR_GEZGINLER:1874-11-17:0":{"b": ["Bagamoyo – Mpwapwa – Dodoma – Kagehyi (Stanley, expedição ao lago Vitória, 1874-75)", "c39540ec"], "d": ["Itinerário: Bagamoyo → Mpwapwa → Dodoma → Kagehyi (lago Vitória). A viagem completa é mostrada no mapa como linha de viagem.", "f1e59db3"]},
@@ -976,8 +978,5 @@ Ceviri.ekle("pt","olay",{
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0783-08-05:0":{"b": ["Abu al-Qasim b. Samku morreu; sucedeu-lhe o filho Ilyas (167, 783-84).", "388952ae"], "d": ["Abu al-Qasim b. Samku morreu; sucedeu-lhe o filho Ilyas (167, 783-84).", "388952ae"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0828-03-26:0":{"b": ["Talha b. Tahir morreu (213/828).", "5ba6cd97"], "d": ["Talha b. Tahir morreu (213/828).", "5ba6cd97"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0834-01-01:0":{"b": ["Abdullah b. Tahir reprimiu Muhammad b. Qasim, que se revoltara em Taleqan.", "00591821"], "d": ["Abdullah b. Tahir reprimiu Muhammad b. Qasim, que se revoltara em Taleqan.", "00591821"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0844-01-01:0":{"b": ["Abdullah b. Tahir morreu; sucedeu-lhe o filho Tahir II", "d2235609"], "d": ["Abdullah b. Tahir morreu; sucedeu-lhe o filho Tahir II", "d2235609"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0862-03-11:0":{"b": ["Tahir II morreu; Muhammed b. Tahir foi nomeado governador em seu lugar (248/862).", "22af070e"], "d": ["Tahir II morreu; Muhammed b. Tahir foi nomeado governador em seu lugar (248/862).", "22af070e"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0876-09-24:0":{"b": ["Ibn al-Saqiyya morreu; o filho Muhammad subiu ao trono (263, 876-77).", "89f473df"], "d": ["Ibn al-Saqiyya morreu; o filho Muhammad subiu ao trono (263, 876-77).", "89f473df"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0883-07-11:0":{"b": ["Muhammad morreu; o tio al-Yasa II passou ao emirado (270, 883).", "1a21eeb6"], "d": ["Muhammad morreu; o tio al-Yasa II passou ao emirado (270, 883).", "1a21eeb6"]}
+"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0844-01-01:0":{"b": ["Abdullah b. Tahir morreu; sucedeu-lhe o filho Tahir II", "d2235609"], "d": ["Abdullah b. Tahir morreu; sucedeu-lhe o filho Tahir II", "d2235609"]}
 });
