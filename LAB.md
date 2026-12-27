@@ -1,6 +1,6 @@
 # LAB raporu — 27.12.2026 03:55 — atlas-17 [ef823b] (gezi-1227, Amerikalar/Karayipler/Grönland) — GÜNCEL
 Token 401: notlar AÇILMADI; aşağıdakiler not_ac biçiminde, genel koordinatör açar. Yalnız gezdim.
-Gezilen: 1923-10-29 (ABD doğu) · 1914-01-01 (Küba/Bahamalar/Panama/Grönland) · 1945-09-02 (Kolombiya–Venezuela) · 1991-12-31 (Meksika, Kanada-Quebec/Ontario, Yeni İngiltere, Büyük Ovalar, Alaska Panhandle). Gezilmeyen: 1886, 1900, 1908, 1913, 1919, 1939, 1948, 1960, 1975, 2000; Arjantin–Şili (hiçbir günde), Brezilya içi (yalnız Brasília araması), Kanada batısı. RAM ≥2,66 GB.
+Gezilen: 1923-10-29 (ABD doğu) · 1914-01-01 (Küba/Bahamalar/Panama/Grönland) · 1945-09-02 (Kolombiya–Venezuela) · 1991-12-31 (Meksika, Kanada-Quebec/Ontario, Yeni İngiltere, Büyük Ovalar, Alaska Panhandle). · 2000-01-01 (Patagonya, Şili–Arjantin). Gezilmeyen: 1886, 1900, 1908, 1913, 1919, 1939, 1948, 1960, 1975; Brezilya içi (yalnız Brasília araması), Kanada batısı, Arjantin kuzeyi/pampa. RAM ≥2,66 GB.
 
 ## NOT-1 (GÜNCEL; aç: --gun 1991-12-31 --enlem 40 --boylam -95 --yaricap 2500)
 Amerika'da yerleşim adları kuruluş/yerli çağının adıyla bütün çağlarda duruyor (1991'de bile Tenochtitlan, Bytown, Fort Duquesne…)
@@ -37,6 +37,12 @@ Güney Ontario 1991: Kanada iki tonda boyalı (kuzey koyu turkuaz, Huronia/Georg
 **Görünen:** Sainte-Marie-au-pays-des-Hurons–Ossossané çevresi kuzeydeki Kanada renginden farklı açık yeşil.
 **Olması gereken:** tek devlet, tek renk. Kaynak gerekmez; şüphe (kaynaklı/dolgu ayrımı olabilir, harita üstündeki "boşluklar dolguyla tamamlanır" notuna bakılmadı).
 **Veride:** ölçülmedi.
+
+## NOT-7 (aç: --gun 2000-01-01 --enlem -51.5 --boylam -70 --yaricap 500)
+Patagonya 2000: "Beyan G51.5 B69.5", "Beyan G52.5 B74.5", "Beyan G54.5 B67.5" gibi teknik yer tutucu adlar haritada şehir etiketi olarak görünüyor
+**Görünen:** 1 Ocak 2000'de Güney Şili/Arjantin'de Punta Arenas, Porvenir, Ushuaia yanında "Beyan G49.5 B72.5", "Beyan G51.5 B69.5", "Beyan G52.5 B74.5", "Beyan G54.5 B67.5" etiketleri; ayrıca "ŞİLİ CUMHURİYETİ" ~9, "ARJANTİN CUMHURİYETİ" ~4 kez tekrarlanıyor (NOT-4 KOD ile aynı kök).
+**Olması gereken:** 1883 sonrası bu yerde yerli topluluk noktası yok; nokta ya 1883'te biter ya da kullanıcıya görünen etiketi boş/ülke alanı olarak gizlenir. Teknik ad ("Beyan G..") kullanıcı metni değil. Kaynak gerekmez; görsel.
+**Veride:** data/yerlesimler_gamerika.js:150-164 — beyan noktaları 1281-1883 `guney-konu-kanal-halklari`/`pampa-patagonya-halklari`, sonra 1883-2000 `sili-cumhuriyeti`/`arjantin-cumhuriyeti`'ne bağlanmış (ör. :158 `Beyan G51.5 B69.5`, :164 `Beyan G54.5 B67.5`); not alanında "Arjantin–Şili sınırı bu enlemde dağa göre çizili; boylam eşiği (−72) YAKLAŞIK, ölçülmedi" (:152/:157) — veri kendi sınır ölçümünü beyan ediyor. Tür: veri (ad) + KOD (etiket gizleme).
 
 ## Bölge dışı gözlem (HAVVA/EMRELIC için; not AÇMA önerisi değil, bilgi)
 1991'de Balkanlar/Doğu Akdeniz etiketleri: "YUNANİSTAN (CUNTA CUMHURİYETİ 1973-06-01 – III. CUMHURİYET 1974-12-08)", "MAKEDONYA CUMHURİYETİ (2019-02-12 KUZEY MAKEDONYA)" — sonraki tarihler etikette; üstelik 1991 Eritre "fiilî" işgal göstergesi lejandı. Yunanistan etiketi 1991 için "III. Cumhuriyet" olmalı.
