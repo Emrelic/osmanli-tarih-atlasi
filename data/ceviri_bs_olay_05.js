@@ -1,6 +1,7 @@
 /* ÇEVİRİ bs · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("bs","olay",{
+"OLAYLAR_ONCE1281_GERIYE:1147-10-24:0":{"b": ["Afonso Henriques zauzeo Lisabon (Ušbunu); grad postao središte nove Kraljevine Portugal", "24fddde8"], "d": ["Ušbuna je uzeta od Almoravida i prešla u ruke Portugala (27. džumadel-ula 542 / 24. oktobar 1147).", "bd3b3add"]},
 "OLAYLAR_ONCE1281_GERIYE:1229-12-31:0":{"b": ["Jakov I zauzeo grad Majorku (Medina Majurka)", "47fd675c"], "d": ["Aragonski kralj Jakov I uzeo je grad Majorku od muslimana; Palma je prešla Aragonskoj kruni.", "462f0592"]},
 "OLAYLAR_ONCE1281_GERIYE:1238-05-12:0":{"b": ["Muhammed b. Jusuf ibn el-Ahmer osnovao u Granadi Nasridsku državu", "23f66f33"], "d": ["Nasridska država osnovana je sa središtem u Granadi (26. ramazan 635 / 12. maj 1238).", "04a01554"]},
 "OLAYLAR_ONCE1281_GERIYE:1238-06-01:0":{"b": ["Sporazum u Stensbyju: Njemački viteški red vratio sjevernu Estoniju (Reval) danskom kralju Valdemaru II", "b64c584d"], "d": ["Sporazumom postignutim u junu 1238. u Stensbyju na Sjællandu Reval i sjeverna Estonija vratili su se pod dansku vlast (dan nije naveden u izvoru).", "e8ad663d"]},
