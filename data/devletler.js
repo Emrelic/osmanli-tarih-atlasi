@@ -2182,7 +2182,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-022088", odak_yer:["İznik"], t:"1071-08-26", tur:"savas", b:"Malazgirt zaferi Anadolu'nun kapısını açtı" },
     { kimlik:"m-022780", odak_yer:["İznik"], t:"1176-09-17", tur:"savas", b:"II. Kılıçarslan, Myriokephalon'da Bizans'ı yendi" },
-    { kimlik:"m-023232", odak_yer:["İznik"], t:"1243-01-01", tur:"savas", b:"Kösedağ'da Moğollara yenildi, İlhanlı tâbiliği başladı" },
+    { kimlik:"m-023232", odak_yer:["Sivas"], t:"1243-07-01", tur:"savas", b:"Kösedağ'da Moğollara yenildi, Moğol vesayeti başladı", kaynak:"TDV İslâm Ansiklopedisi, «Kösedağ Savaşı» (Faruk Sümer, C.26 s.272-273; 11 Muharrem 641 / 1 Temmuz 1243, İbn Bîbî) · Mazlum Şahin Demir, «Rumlaşan Selçuklular Sahte Ricatı Unuttu: Kösedağ Savaşı (3 Temmuz 1243)», Akademik Tarih ve Düşünce Dergisi IV/XII (Ağustos 2017), s. 229, 242 (https://dergipark.org.tr/tr/download/article-file/450724) · Ayşe Dudu Kuşçu - Nagehan Vurgun, DergiPark (https://dergipark.org.tr/tr/download/article-file/2081827), s. 93", ic_not:"postit #568: 1243-01-01 günü m-007050/m-007052 ve tabi:[1243-07-01] ile hizalandı; odak_yer İznik->Sivas. Literatürde İbn Bîbî 11 Muharrem 641 (1 Temmuz 1243), İbnü'l-Adîm / Demir 2017 / Kuşçu-Vurgun 13 Muharrem (3 Temmuz 1243) verir; atlas 1 Temmuz'da birleşiktir." },
     { kimlik:"m-023695", odak_yer:["İznik"], t:"1308-01-01", tur:"son", b:"Son Selçuklu sultanının ölümüyle devlet fiilen sona erdi, toprakları beyliklere kaldı" }
   ]
 },
