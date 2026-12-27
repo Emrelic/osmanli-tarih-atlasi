@@ -1679,3 +1679,66 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Ağdere/Martakert: ATLAS EKSİK (1991-2000 kesintisiz daglik-karabag). Geri alınış 1993-06-28: BM S/26013 (Azerbaycan bildirisi) + HRW 1994 s.35 n.79, bağımsız. Azerbaycan'ın alışı 1992-07-04: Accord 17 s.3 + report.az (ikisi de hakemli değil; akademik teyit ZAYIF). İşlenirse 2 dönem kırılması + 2 yeni madde + çeviriler gerekir. AÇIK.
 - Hocavend (nokta Martuni kasabası): atlas 1992-05-08 için kaynak bulunamadı; 1992-10-02 ilçe anlatısıdır, kasabaya uygulanmaz. Kayıt kaynağı kendine atıf yapıyor. AÇIK.
 - Yan bulgu: data/yer_yama_zend_kacar.js:150 Şuşa'yı hâlâ 1991-2000 Azerbaycan gösteriyor (index.html/girdi/denetle atfı bulunmadı). postit-260 dalı main'de; BORC B-POSTIT260-3 "dalda" notu bayat.
+
+## Tilimsan'ın Osmanlı'ya kesin geçiş yılı: 1552 / 1553 / 1555 (post-it #579, 27.12.2026)
+- Atlas kırılması ve m-011206: 1552-01-01. Aynı maddenin metni TDV `tilimsan` için «960'ta (1553)» der (alıntı önceki oturumların; bu oturumda TDV okunamadı, Cloudflare).
+- Treccani, Enciclopedia Italiana «Tlemcen» (okundu 27.12.2026): «fu dal 1555 occupata da questi ultimi».
+- Kırılma TAŞINMADI. TDV okunup 1553 doğrulanırsa Tilimsan grubunun d: kırılması ve madde birlikte taşınır. AÇIK.
+
+## Pîrî Reis'in idam yılı: 1553 sonu / 1554 (post-it #579, 27.12.2026)
+- TDV `piri-reis` alıntısı (m-011245): 960 sonları (1553 sonları). Kaldırılan m-011248: 1554 (kaynak alanı yalnız `piri-reis`). Madde 1553'te bırakıldı; yeni hakem aranmadı. AÇIK.
+
+## Kazan'ın düşüş günü (post-it #579, 27.12.2026)
+- Atlas 1552-10-02 (Jülyen); TDV `kazan-hanligi` alıntısı «15 Ekim 1552». 2 Ekim'i veren kaynak kayıtta yazılı değil. AÇIK.
+
+## Kars kalesinin 1534'te alınışı (post-it #578, 27.12.2026)
+- m-010936: «Gürcü atabegliğinden direnişsiz teslim alındı» (kaynak `kars`); m-010990 ve m-010937, TDV `kars` için «1534'te bağlanmış olması kuvvetle muhtemel, kesin katılış 1537» der ve şehrin Avşar Sevündük Han'da kaldığını yazar. TDV bu oturumda okunamadı; m-010936 DEĞİŞMEDİ. AÇIK.
+## MAC 27.12.2026 (post-it takipçisi, postit-432) açık çelişki
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| CE-NESA-1227 | 27.12 | postit-432-2 | Nesâ Gazneli sahipliğinin sonu | Belleten (belleten.gov.tr/eng/full-text/3791/tur); atlas kaydı (TDV alıntıları Serahs kaydından devralındı, Nesâ maddesi 403 yüzünden okunmadı) | Belleten: Nesâ 1035te Tuğrula verildi; atlas Gazneli ucu 1040-05-23 | ARAŞTIRILMADI (hakem bekliyor) | Atlas 1040-05-23 KALIR; ikinci bağımsız akademik kaynak gelene kadar |
+## MAC 27.12.2026 (post-it takipçisi, postit-429-2) açık çelişki
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| CE-MURZUK-1227 | 27.12 | postit-429-2 | Murzuk (Fizan) kaydı 1912-10-18→1943-01-23 tek parça italya | TDV Fizan (Kemal Kahraman, islamansiklopedisi.org.tr/fizan, Chrome ile okundu); atlas kaydı data/yerlesimler.js Murzuk (Fizan) | TDV: İtalyan girişi Ağustos 1914, sonra geri çekiliş, 1930'da Graziani yeniden işgali, 1942'ye kadar İtalyan idaresi. Atlas: 1912-10-18→1943-01-23 kesintisiz italya | ARAŞTIRILMADI (hakem bekliyor) | Veri ŞİMDİ DEĞİŞTİRİLMEDİ. postit-429-2 İdehân Murzuk, İdehân Ubârî ve Ramletü Murzuk'ta 1912-10-18→1930-01-01 aralığını beyanlı __BOSLUK__ yazdı; ana Murzuk kaydıyla farkı hakem kararına kadar açık |
+
+## postit-483 (27.12.2026)
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-BUHARA-1920-10 | 27.12 | postit-519-535-kaynakli | Buhara Halk Cumhuriyeti'nin ilan günü | TDV Buhara; Avşar, Anemon 11/2 (2023) s.1; Çetin, IJAR 10/19 (2025) s.4; Hatunoğlu, TTAD 1/1 (2016) s.122 | 6 Ekim 1920 (TDV: hanlığın ilgası; Avşar: ilan) ↔ 8 Ekim 1920 (Çetin) · Hatunoğlu: kurultay 6-8 Ekim | Üç hakemli makale okundu (TDV bu turda açılmadı); fark aynı kurultayın ilk/son günüyle açıklanabilir (yorum) | 8 Ekim korundu, beyanlı |
+| Ç-NAHCIVAN-1919 | 27.12 | postit-519-535-kaynakli | Ermeni kuvvetlerinin Nahçıvan'dan çıkarılışı (1919) | Arslan, ATAM Dergisi; Rahımlı 2023; ETÜT 5 (2022) | 19/20 Temmuz (Arslan) ↔ 18-25 Temmuz (Rahımlı) ↔ 30 Ağustos (ETÜT) | Üç hakemli makale okundu; iki bağımsızı Temmuz 3. haftasında birleşiyor | 20 Temmuz 1919 |
+| Ç-OMSK-1919 | 27.12 | postit-519-535-kaynakli | Omsk'un Kızıl Ordu'ya geçiş günü | ОГОНБ kataloğu 2022; FRUS 1919 Russia 236 | 14 Kasım (istasyon alındı; katalog iki yerde 14 der) ↔ 15 Kasım (şehrin tamamı; FRUS «akşam 7») | İkisi okundu; aynı olayın başı/sonu | 14 Kasım, beyanlı |
+| Ç-ZAKAVKOM-1917 | 27.12 | postit-519 (ajan) | Transkafkasya Komiserliği kuruluş günü | İmanbeyli (AVİD IV/2, 2015, s.230): 11.11.1917 toplantısından dört gün sonra hükûmet ↔ Ekici (Vakanüvis 5/1, 2020, s.131): 28.11.1917 ilan (eski takvim 15.11 = yeni 28.11 eşlemesi bizim çıkarımımız) | 15.11 (hangi takvim?) ↔ 28.11 | Madde 28.11 (m-017248); künye ve 38 noktanın 7.11 günü DEĞİŞTİRİLMEDİ (BORC #519) |
+| Ç-HUE-1945 | 27.12 | postit-533 (ajan) | Huế hükûmetinin sonu | Phan Văn Cả (STDJ 2016, s.10): 23.8 ültimatom, 30.8 feragat töreni ↔ Vũ Ngự Chiêu (Hợp Lưu, hakemsiz yayın): 25.8 feragat bildirisi; atlas m-029810 25.8 | 23.8 / 25.8 / 30.8 | isg ve künye t 30.8 (hakemli tek gün) |
+| Ç-CIMMA-1941 | 27.12 | postit-494 (ajan) | Cimma'nın İtalyanlardan alınışı | N. Orpen, East African and Abyssinian Campaigns (1968) böl.23 (https://ibiblio.org/hyperwar/UN/SouthAfrica/EAfrica/EAfrica-23.html), s.318: 22. Doğu Afrika Tugayı şehri 21.6.1941'de işgal etti ↔ Yonas Seifu, A Historical Survey of Jimma Town (1936-1974), AAU YL tezi 2002 (https://etd.aau.edu.et/server/api/core/bitstreams/0b953d66-db95-478a-888e-133e49832aa7/content), PDF s.94: Etiyopyalı Patriotlar 20.6.1941'de girdi, İngilizler ardından | 20.6 / 21.6 | 21.6 (görev talimatı); dilim BEKLET (BORC #494) |
+| Ç-KUFRA-1931 | 27.12 | postit-tur3 (ajan) | Kufra'nın İtalyanlarca alınış günü | A. Del Boca, «Graziani», DBI 58 (2002); HC Deb 2.2.1931 c.1464W; Nallino, «Senussi», EI (1936); «Colonizzazione», EI | 19.1.1931 (Del Boca: «espugnata») ↔ 24.1.1931 (Hansard, iki EI maddesi: işgal/bayrak) | Dördü okundu | 24.1.1931: çağdaş resmî bildirim ve iki bağımsız madde aynı günü verir; 19'un ayrı bir olayı (çarpışma) tarihlediği tahmindir, okunmadı |
+| Ç-SIYAM-1948 | 27.12 | postit-tur3 (ajan) | Yabancı dilde adın yeniden «Thailand» oluşu | Juntanamalaga, Names 36/1-2 (1988) s.77 ↔ Kasetsiri, JSS 62/2 (1974) dn.28 (bu turda doğrulanamadı) | 8.4.1948 Phibun dönüşünün ardından ↔ 1949 | Yalnız ilki okundu; gün ikisinde de yok | Dilim yazılmadı |
+| Ç-GOSETYA-1922 | 27.12 | postit-tur3 (ajan) | Güney Osetya Özerk Oblastı kararnamesinin günü | Tedeeva, Gramota 3(77) 2017 s.158 ↔ Dzidzoev-Dzidzoev, İzv. KBNTs RAN 27/4 (2025) | 20.4.1922 ↔ 24.4.1922 | İkisi okundu; üçüncü okunmadı | 20.4 (belge derlemesine sayfa atıflı); 24.4 madde metninde anıldı; sahiplik etkilenmez |
+| Ç-SULEYMAN-1402 | 27.12 | postit-540 (EMRELIC) | Emîr Süleyman'ın Rumeli'ye geçiş günü (m-009116) | N. Elam, SDÜ (2011), Yunanca kronik üzerinden ↔ TDV «Süleyman Çelebi, Emîr» (maddenin mevcut dayanağı; bu turda 403, yeniden okunmadı) | 29.8.1402 ↔ 20.8.1402 | TDV'ye karşı yalnız tek akademik dayanak var; ikinci bağımsız kaynak aranıyor | TDV günü (20.8) kalıyor; veri değişmedi |
+
+## #551 — II. Mesud'un ilanı / III. Keyhusrev'in ölümü (27.12.2026)
+- TDV «Selçuklular» (maddedeki alıntı; bu turda okunmadı): 681/1282'de «Argun Han» ilan etti ve öldürttü.
+- Encyclopaedia Iranica «Argun Khan» (okundu): 1282'de tahta Ahmed Teküder geçti; Argun 11.08.1284'te tahta çıktı.
+- Durum: AÇIK. Olayın yılı ve faili için Anadolu Selçuklu üzerine ikinci akademik kaynak okunmalı. Yalnız yanlış sıfat (1282'de «taht mücadelesi galibi») çıkarıldı; tarih ve başlık değişmedi.
+
+## #551 ek (27.12.2026, ikinci kaynak okundu)
+- İ. Erdem, «İlhanlılar'da Ahmed Teküder Dönemi ve Selçuklular», AÜ DTCF Tarih Araştırmaları Dergisi 35 (2004), 103-111, dergipark.org.tr/tr/download/article-file/782492 (okundu, s.106-107): ülkeyi 1282'de Ahmed Teküder böldü; III. Keyhusrev Kongurtay'ın öldürülmesinden sonra (1284 başı) azledildi; II. Mesud 682 Zilkade sonunda (Şubat 1284) tek hükümdar oldu.
+- Karar: «Argun ilan etti» ve 1282'de «öldürttü» ifadeleri m-007677'den çıkarıldı. III. Keyhusrev'in ölüm günü ve faili hâlâ AÇIK (bu makalede yok).
+
+## #556 — Sûr'un Memlüklere geçiş günü (27.12.2026)
+- TDV sur--lubnan (atlastaki alıntı; bu turda okunmadı): 14 Temmuz 1291.
+- M. Kılıç, «Memluk Sultanı Eşref Halil ve Siyasi Faaliyetleri», Cumhuriyet Üniv. İlahiyat Fak. Dergisi XIV/1 (2010), 133-171 (PDF s.20-21), dergipark.org.tr/tr/download/article-file/221375 (okundu, s.152): 18 Cemâziyelevvel (19 Mayıs) günü gönderilen kuvvete şehir eman ile teslim oldu; 14 Temmuz aynı makalede Sayda kalesinin günüdür.
+- Durum: AÇIK. İkinci bağımsız akademik kaynak okunmadı; TDV günü korundu.
+## Divriği / Besni / Darende'nin Osmanlı'ya geçiş yılı: 1398 mi 1399 mu (post-it #569, 27.12.2026)
+- TDV `divrigi` (Balgalmış 1994) ve TDV `besni`: 1398. TDV `malatya`: 1399, Berkuk'un ölümünden sonra (alıntılar `data/olaylar_senkron_0930.js` ic_not'larında; 27.12'de sayfalar 403, yeniden okunmadı).
+- Atlas 1399'da (NOT2-1016). 1400 ve 1401 maddelerinin metninden "1398'de" ifadesi çıkarıldı; yeni hakem kaynak aranmadı. AÇIK.
+
+## Gelibolu Antlaşması'nın günü (post-it #572, 27.12.2026)
+- TDV `fetret-devri` alıntısı: Şubat 1403 (m-009135). m-009141 aynı antlaşmayı 1403-06-01'e yazıyor; Selânik'in d: kırılması da o günde. Kaynak araştırılmadı, gün taşınmadı. AÇIK.
+
+## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
+- m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
+- TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.

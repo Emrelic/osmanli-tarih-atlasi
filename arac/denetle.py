@@ -4147,8 +4147,7 @@ BILINEN_AYRI = {
     #          1419 (Orta Anadolu, Karamanoğulları) — Tuna ile İç Anadolu, ayrı olaylar
     ("Babadağı ve çevresinin Osmanlı'ya geçişi — Mircea ile oğlu Mihail yenildi",
      "Torlak Kemal'in idamı — Saruhan kesin olarak Osmanlı'nın"),
-    ("Silistre ve Dobruca'nın geri alınışı — Mircea'nın ölümünden sonra",
-     "Orta Anadolu'nun geri alınışı: Kayseri ve Kırşehir"),
+    # 🗑 SİLİNDİ 27 Ara 2026 — ÖLÜ İSTİSNA: Silistre/Dobruca 1419 ↔ Kayseri-Kırşehir 1419 çifti artık ötmüyor.
     # ⭐ "AYNI YIL İŞARETİ + 'HANEDAN X KRALLIĞI KURDU' KALIBI" — 1 Ekim 2026,
     # koordinatör (YILDIRIM BAYEZIT). Gece yazılan 1574 kronoloji maddesi
     # tavanı 114 → 115 yaptı; doğan çift YANLIŞ POZİTİF.
@@ -4722,8 +4721,6 @@ BILINEN_AYRI = {
      "Büyükelçiler Konferansı Vilnius'u Polonya'ya bıraktı; Litvanya tanımadı"),  # no 165 PARCA: Büyükelçiler 15.3.1923 (Polonya doğu / Vilnius)
     ("Cumhuriyet'in ilanı",
      'Türkiye Cumhuriyeti ilân edildi: TBMM hükümeti Türkiye Cumhuriyeti adını aldı'),  # no 166 GORUNUM: Cumhuriyet'in ilanı
-    ('Ahlat, Meyyâfârikīn: Türkiye Büyük Millet Meclisi Hükûmeti → Türkiye Cumhuriyeti',
-     "Ahlat, Harran, Kadıköy, Meyyâfârikīn, Sart, Sis: Cumhuriyet'in ilanıyla türkiye cumhuriyeti'ne geçti"),  # no 167 PARCA: Cumhuriyet ilanı yer kırılmaları (iki küme)
     ("Kaşgar'da Doğu Türkistan İslâm Cumhuriyeti ilan edildi: Kaşgar Çin Cumhuriyeti'nden ayrıldı",
      "Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine döndü"),  # no 168 AYRI: Doğu Türkistan ilanı / çekilişi
     ("Malaya Birliği kuruldu: Federe Malay Devletleri'nin Perak, Pahang, Negeri Sembilan ve Selangor (Klang) toprakları Birliğe katıldı",
