@@ -192,4 +192,10 @@ Not: peacekeeping.un.org, un.org 403 verdi (aşılmadı); Heidelberg IAF dergisi
 
 **1949 günü:** 11 Mayıs 1949 tam metinde okunamadı. BM üye devletler sayfası (un.org/en/node/123087) 403; yalnız arama parçacığında "On 11 May 1949, Siam informed the Secretary-General" görüldü (sayılmaz). Tayland Resmî Gazetesi (ratchakitcha) 403; aşılmadı. Arama parçacığında gazete künyesi: c. 66, sayı 27, s. 3 (Vikipedi aynası; doğrulanmadı). **Çelişki:** Juntanamalaga s. 77 İngilizce "Thailand"ın Phibun'un 8 Nisan 1948'de dönüşüyle derhal geri getirildiğini yazıyor (tablo: 1948). Öneri: gün için resmî belge görülmeden "1949" kalsın ya da 11.05.1949 "teyitsiz gün" notuyla.
 
-
+# HARİTA GEZİSİ (27.12 sabah, ikinci tur) — yalnız veri, görüntü yok
+Gezilen: 1878-07-13, 1815-06-09, 1774-07-21, 1699-01-26, 1683-07-14, 1566-09-06, 1520-09-22, 1453-05-29, 1402-07-28, 1326-04-06 × Anadolu, Kafkasya, Irak-Suriye-Levant, Arabistan, İran, Orta Asya (origin/main verisi, ~1.000 nokta/gün).
+Ölçülen: künye ömrü dışı sahip · komşularından kopuk tekil sahip · sahipsiz nokta · 3 km içinde çift nokta.
+Açılan not: #540 (1402: İsa Çelebi dilimleri 28.07'de başlıyor, kronoloji 20.12 diyor; 63 kayıt).
+Bilinen/yeni not açılmadı: "yemen" künyesiz kimliği (#504). Arabistan'daki sahipsizler veride beyanlı (bos: devletsiz).
+Bölge dışı şüphe (UMIT'e; not açılmadı): Aseb 1878-07-13 sahibi "adal"; kaynak okunmadı.
+Koşu bekliyor listesi: ölçülmedi. Gezilmeyen: ekran görüntüsü ve sınır çizgisi/renk denetimi.
