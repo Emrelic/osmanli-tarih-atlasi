@@ -1,3 +1,3 @@
 // Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
 window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_0_-69"]={sha:"db9650b8d4ab8e1a9500f3d41287e4f5f514ac80f26c87a86c6609fa2320f9bd",b64:"AAAA",kayit:{"s":["-0275-01-01","-0271-01-01","antigonid-makedonya","bosluk","paylasim","makedonya-krallik"],"r":[[4982,0,1,2,3,4553,[4555]],[1,0,1,2,3,4554,[4556]],[1,0,1,2,3,4555,[4557]],[1,0,1,2,3,4556,[4558]],[1,0,1,2,4,4557,[4559]],[8,0,1,5,3,4565,[4567]]]}};
+window.__DILIM["dg_0_-69"]={sha:"d84158b6db6c59e80ed34ea2d391680f1530fa0ed094a1b4d4ae8cffbefa7379",b64:"AAAA",kayit:{"s":["-0275-01-01","-0271-01-01","antigonid-makedonya","bosluk","koridor","paylasim","makedonya-krallik"],"r":[[4840,0,1,2,3,4454,[4456]],[1,0,1,2,3,4455,[4457]],[1,0,1,2,3,4456,[4458]],[2,0,1,2,4,4458,[4460]],[1,0,1,2,5,4459,[4461]],[8,0,1,6,3,4467,[4469]]]}};
