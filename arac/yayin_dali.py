@@ -10,6 +10,9 @@ KULLANIM (hepsi yerel; hiçbiri push etmez, `--it` hariç):
   py arac/yayin_dali.py --kuru          # yalnız boyut/ölçü yaz, dal değişmez
   py arac/yayin_dali.py --cikar <klasör># site dosyalarını klasöre aç (yerel sunucu sınaması)
   py arac/yayin_dali.py --it --onayli   # origin/yayin'i `--force-with-lease` ile yeniler (YALNIZ yayin dalı)
+  py arac/yayin_dali.py --main --it --onayli
+                                        # HEAD yerine origin/main'den kurar (checkout geride olsa da).
+                                        # Push kapısının çağırdığı komut ve düşen itmenin YENİDEN DENEMESİ.
 
 TEKRARLANABİLİR: aynı main commit'i ⇒ aynı tree ⇒ "değişmedi" der, yeni commit yazmaz.
 `?v=rNN` DAMGASI: dosya damgaları ve `window.SURUM` main'de push kapısı tarafından yazılmıştır;
@@ -33,6 +36,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yayin_paketle as yp
 
 DAL = "yayin"
+# Bu betiğin itebileceği TEK refspec. `git()` başka her push'u reddeder (zorla itme yalnız `yayin`e).
+IZINLI_REFSPEC = "refs/heads/yayin:refs/heads/yayin"
+KAYNAK = "HEAD"           # `--main` ile "origin/main"
 # Dilim kipinde (data/parca_manifest.js var) site bu tam havuzları İSTEMEZ; yalnız `?parca=0`
 # ve manifestsiz eski düzende istenir (js/geo_coz.js TAM_DEVLET/TAM_DONEM, js/app.js DOLGU_DOSYALAR).
 TAM_HAVUZ = re.compile(r"^data/(devlet_parcalar(_\d+)?|donem_parcalar|dolgu_parcalar(_\d+)?)\.js$")
@@ -40,6 +46,10 @@ SINIR_MB = 900
 
 
 def git(*a, env=None, girdi=None):
+    if a and a[0] == "push":
+        refler = [x for x in a[1:] if not x.startswith("-") and x != "origin"]
+        if refler != [IZINLI_REFSPEC]:
+            raise RuntimeError("REDDEDİLDİ: bu betik yalnız `yayin` dalını iter, istenen: %s" % refler)
     e = dict(os.environ); e.update(env or {})
     r = subprocess.run(["git"] + list(a), cwd=KOK, capture_output=True, env=e, input=girdi)
     if r.returncode:
@@ -48,13 +58,13 @@ def git(*a, env=None, girdi=None):
 
 
 def dosyalar():
-    """(göreli yol, bayt) — git'in İZLEDİĞİ site dosyaları, tam havuzlar hariç; HEAD ağacından."""
+    """(göreli yol, bayt) — git'in İZLEDİĞİ site dosyaları, tam havuzlar hariç; KAYNAK ağacından."""
     cikti = []
     for d in yp.KOK_DOSYALAR:
-        r = subprocess.run(["git", "cat-file", "-s", "HEAD:" + d], cwd=KOK, capture_output=True)
+        r = subprocess.run(["git", "cat-file", "-s", KAYNAK + ":" + d], cwd=KOK, capture_output=True)
         if r.returncode == 0:
             cikti.append((d, int(r.stdout)))
-    ls = git("ls-tree", "-r", "-l", "-z", "HEAD", "--", *yp.KLASORLER)
+    ls = git("ls-tree", "-r", "-l", "-z", KAYNAK, "--", *yp.KLASORLER)
     for s in ls.split("\0"):
         if not s.strip():
             continue
@@ -72,7 +82,7 @@ def olc(liste):
     for z in yp.ZORUNLU:
         if z not in adlar:
             sorun.append("EKSİK ZORUNLU: " + z)
-    idx = git("show", "HEAD:index.html")
+    idx = git("show", KAYNAK + ":index.html")
     m = re.search(r'window\.SURUM\s*=\s*"(r\d+)"', idx)
     surum = m.group(1) if m else None
     if not surum:
@@ -93,13 +103,14 @@ def dal_kur(liste, surum):
     env = {"GIT_INDEX_FILE": os.path.join(gecici, "idx")}
     try:
         girdi = "".join("%s\0" % y for y, _ in liste).encode("utf-8")
-        # HEAD ağacından doğrudan indekse: working tree'ye (üretilmiş/eksik dosyalara) bağımlı DEĞİL.
-        git("read-tree", "HEAD", env=env)
+        # KAYNAK ağacından doğrudan indekse: working tree'ye (üretilmiş/eksik dosyalara) bağımlı DEĞİL.
+        git("read-tree", KAYNAK, env=env)
         tum = set(git("ls-files", "-z", env=env).split("\0")) - {""}
         tut = {y for y, _ in liste}
         cikar = sorted(tum - tut)
-        for i in range(0, len(cikar), 500):
-            git("rm", "--cached", "-q", "--", *cikar[i:i + 500], env=env)
+        if cikar:     # `git rm --cached` KAYNAK≠HEAD iken reddeder; update-index etmez
+            git("update-index", "--force-remove", "-z", "--stdin", env=env,
+                girdi="".join("%s\0" % y for y in cikar).encode("utf-8"))
         bos = git("hash-object", "-w", "--stdin", girdi=b"")
         git("update-index", "--add", "--cacheinfo", "100644,%s,.nojekyll" % bos, env=env)
         tree = git("write-tree", env=env)
@@ -111,7 +122,7 @@ def dal_kur(liste, surum):
         eski = None
     if eski == tree:
         return False, tree
-    main_sha = git("rev-parse", "--short", "HEAD")
+    main_sha = git("rev-parse", "--short", KAYNAK)
     msg = "yayin %s · main %s · yalnız site dosyaları (arac/yayin_dali.py)" % (surum, main_sha)
     c = git("commit-tree", tree, "-m", msg)
     git("update-ref", "refs/heads/" + DAL, c)
@@ -129,13 +140,30 @@ def cikar(klasor):
     print("açıldı: %s (%d dosya)" % (klasor, n))
 
 
+def it():
+    """Yerel `yayin`i origin'e iter. Beklenen uzak değer açıkça verilir: tek-dallı klonda
+    `origin/yayin` izleme ref'i olmaz, yalın `--force-with-lease` orada çalışmaz."""
+    uzak = git("ls-remote", "origin", "refs/heads/" + DAL).split()
+    eski = uzak[0] if uzak else ""
+    agac = git("rev-parse", "refs/heads/%s^{tree}" % DAL)
+    if eski:
+        git("fetch", "--quiet", "--no-tags", "origin", "refs/heads/" + DAL)
+        if git("rev-parse", eski + "^{tree}") == agac:
+            print("origin/%s zaten güncel" % DAL)
+            return
+    git("push", "--force-with-lease=refs/heads/%s:%s" % (DAL, eski), "origin", IZINLI_REFSPEC)
+    print("origin/%s güncellendi" % DAL)
+
+
 def main(arg):
+    global KAYNAK
+    KAYNAK = "origin/main" if "--main" in arg else "HEAD"
     kuru = "--kuru" in arg
-    if git("status", "--porcelain", "--untracked-files=no"):
+    if KAYNAK == "HEAD" and git("status", "--porcelain", "--untracked-files=no"):
         print("UYARI: ağaç kirli; dal yine de HEAD commit'inden kurulur (kirli dosyalar girmez).")
     try:
         git("fetch", "origin", "--quiet")
-        geri = int(git("rev-list", "--count", "HEAD..origin/main"))
+        geri = int(git("rev-list", "--count", KAYNAK + "..origin/main"))
         if geri and "--serbest" not in arg:
             print("HEAD origin/main'in %d commit gerisinde; önce güncelle (ya da --serbest)." % geri)
             return 2
@@ -143,7 +171,7 @@ def main(arg):
         print("ölçülemedi (fetch):", e); return 2
     liste = dosyalar()
     surum, mb, sorun = olc(liste)
-    print("taşınacak: %d dosya · %.1f MB · SURUM %s · HEAD %s" % (len(liste), mb, surum, git("rev-parse", "--short", "HEAD")))
+    print("taşınacak: %d dosya · %.1f MB · SURUM %s · %s %s" % (len(liste), mb, surum, KAYNAK, git("rev-parse", "--short", KAYNAK)))
     if sorun:
         for s in sorun:
             print("✗", s)
@@ -159,8 +187,7 @@ def main(arg):
     if "--it" in arg:
         if "--onayli" not in arg:
             print("--it için --onayli gerekir (Emre onayı kendi ekranında)."); return 3
-        git("push", "--force-with-lease", "origin", "refs/heads/%s:refs/heads/%s" % (DAL, DAL))
-        print("origin/%s güncellendi" % DAL)
+        it()
     return 0
 
 
