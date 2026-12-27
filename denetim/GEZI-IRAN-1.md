@@ -102,3 +102,5 @@ Madde: 1340/41 Nîşâbur · 1342 Togay Timur yenilgisi · 1381 tâbiiyet · 138
 
 ## TDV "Tebriz" (A. S. Bilgili), Chrome'da okundu
 İlhanlılar'ın ardından Çobanlı, Altın Orda, Muzafferîler, Celâyirliler. ⑤ iki kaynaklı.
+
+## Düzeltme (28.12, #590): Bağdat yılı ÇELİŞKİLİ — TDV 'Akkoyunlular' 1470; TDV 'Karakoyunlular' teslimden sonra valinin 19.12.1469'da idamı. Yukarıdaki 'Bağdat 1470' hükmü geçersiz; veri değiştirilmedi. Atlastaki m-024688 (19.12.1469 'son kol düştü') idam gününü düşüş günü saymış olabilir.
