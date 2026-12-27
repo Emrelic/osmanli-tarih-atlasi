@@ -843,4 +843,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_217.js",
     # POSTIT-249 (27 Aralik 2026): guney Urdun colu kapsama noktalari
     "yerlesimler_postit_249.js",
+    # POSTIT-333-340 (21 Aralik 2026): 1914 Afrika — Namibya/Botsvana/Angola/Zambiya + Uele sinir seridi kapsama noktalari (31)
+    "yerlesimler_postit_333_340.js",
 ]

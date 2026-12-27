@@ -2013,4 +2013,13 @@ window.YERLESIMLER_A78_AMERIKA = [
   kaynak:"IBGE Cidades — Histórico / Formação Administrativa (Guarapuava), https://cidades.ibge.gov.br/brasil/pr/guarapuava/historico (API: https://servicodados.ibge.gov.br/api/v1/biblioteca?codmun=4109401&aspas=3) · \"Freguesia criada pelo Decreto de 19-08-1818, com a denominação de Nossa Senhora de Belém ... Elevada à condição de cidade pela Lei Provincial n.º 271, de 12-04-1871.\"",
   neden:"#342: 1914 Paraná iç kesiminde (Catanduvas çevresi) yerleşim noktası yoktu, harita boş kalıyordu; Guarapuava 1914'te belediye (1911 bölünmesinde sede distrito) ve Brezilya egemenliğinde (Paraná eyaleti). Sahip zinciri bağımsızlık (1822-09-07) ve cumhuriyet (1889-11-15) günlerinde kırılır.",
   not:"konum_kesinlik: kesin (şehir merkezi). Kuruluş = freguesia kararnamesi (IBGE); Fortim Atalaia 1810 öncesi. Mükerrer taraması: ad ve 3 km içinde kayıt yok." },
+{ ad:"Colônia Militar do Iguaçu (Foz do Iguaçu)",
+  tur:"sehir",
+  lat:-25.5469,
+  lon:-54.5882,
+  kur:"1889-11-22",
+  s:[{f:"1889-11-22",t:"2000-12-31",d:"brezilya-cumhuriyeti"}],
+  kaynak:"IBGE, Foz do Iguaçu (PR) — Histórico (API: https://servicodados.ibge.gov.br/api/v1/biblioteca?codmun=4108304&aspas=3; IBGE'nin andığı asıl metin Foz do Iguaçu Prefeitura 2013) · \"Em 22 de novembro de 1889, o Tenente Antonio Batista da Costa Júnior e o Sargento José Maria de Brito fundaram a Colônia Militar\"",
+  neden:"#342: 1914 Paraná'nın batı ucunda nokta yoktu; 1889'dan beri Brezilya askerî kolonisi. Öncesi komşu peteklere kalır.",
+  not:"konum YAKLAŞIK (bugünkü şehir merkezi). Mükerrer taraması: ad ve 3 km içinde kayıt yok." },
 ];

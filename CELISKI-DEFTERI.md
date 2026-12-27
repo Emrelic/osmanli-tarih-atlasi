@@ -1704,3 +1704,17 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 | Ç-KUFRA-1931 | 27.12 | postit-tur3 (ajan) | Kufra'nın İtalyanlarca alınış günü | A. Del Boca, «Graziani», DBI 58 (2002); HC Deb 2.2.1931 c.1464W; Nallino, «Senussi», EI (1936); «Colonizzazione», EI | 19.1.1931 (Del Boca: «espugnata») ↔ 24.1.1931 (Hansard, iki EI maddesi: işgal/bayrak) | Dördü okundu | 24.1.1931: çağdaş resmî bildirim ve iki bağımsız madde aynı günü verir; 19'un ayrı bir olayı (çarpışma) tarihlediği tahmindir, okunmadı |
 | Ç-SIYAM-1948 | 27.12 | postit-tur3 (ajan) | Yabancı dilde adın yeniden «Thailand» oluşu | Juntanamalaga, Names 36/1-2 (1988) s.77 ↔ Kasetsiri, JSS 62/2 (1974) dn.28 (bu turda doğrulanamadı) | 8.4.1948 Phibun dönüşünün ardından ↔ 1949 | Yalnız ilki okundu; gün ikisinde de yok | Dilim yazılmadı |
 | Ç-GOSETYA-1922 | 27.12 | postit-tur3 (ajan) | Güney Osetya Özerk Oblastı kararnamesinin günü | Tedeeva, Gramota 3(77) 2017 s.158 ↔ Dzidzoev-Dzidzoev, İzv. KBNTs RAN 27/4 (2025) | 20.4.1922 ↔ 24.4.1922 | İkisi okundu; üçüncü okunmadı | 20.4 (belge derlemesine sayfa atıflı); 24.4 madde metninde anıldı; sahiplik etkilenmez |
+
+## #551 — II. Mesud'un ilanı / III. Keyhusrev'in ölümü (27.12.2026)
+- TDV «Selçuklular» (maddedeki alıntı; bu turda okunmadı): 681/1282'de «Argun Han» ilan etti ve öldürttü.
+- Encyclopaedia Iranica «Argun Khan» (okundu): 1282'de tahta Ahmed Teküder geçti; Argun 11.08.1284'te tahta çıktı.
+- Durum: AÇIK. Olayın yılı ve faili için Anadolu Selçuklu üzerine ikinci akademik kaynak okunmalı. Yalnız yanlış sıfat (1282'de «taht mücadelesi galibi») çıkarıldı; tarih ve başlık değişmedi.
+
+## #551 ek (27.12.2026, ikinci kaynak okundu)
+- İ. Erdem, «İlhanlılar'da Ahmed Teküder Dönemi ve Selçuklular», AÜ DTCF Tarih Araştırmaları Dergisi 35 (2004), 103-111, dergipark.org.tr/tr/download/article-file/782492 (okundu, s.106-107): ülkeyi 1282'de Ahmed Teküder böldü; III. Keyhusrev Kongurtay'ın öldürülmesinden sonra (1284 başı) azledildi; II. Mesud 682 Zilkade sonunda (Şubat 1284) tek hükümdar oldu.
+- Karar: «Argun ilan etti» ve 1282'de «öldürttü» ifadeleri m-007677'den çıkarıldı. III. Keyhusrev'in ölüm günü ve faili hâlâ AÇIK (bu makalede yok).
+
+## #556 — Sûr'un Memlüklere geçiş günü (27.12.2026)
+- TDV sur--lubnan (atlastaki alıntı; bu turda okunmadı): 14 Temmuz 1291.
+- M. Kılıç, «Memluk Sultanı Eşref Halil ve Siyasi Faaliyetleri», Cumhuriyet Üniv. İlahiyat Fak. Dergisi XIV/1 (2010), 133-171 (PDF s.20-21), dergipark.org.tr/tr/download/article-file/221375 (okundu, s.152): 18 Cemâziyelevvel (19 Mayıs) günü gönderilen kuvvete şehir eman ile teslim oldu; 14 Temmuz aynı makalede Sayda kalesinin günüdür.
+- Durum: AÇIK. İkinci bağımsız akademik kaynak okunmadı; TDV günü korundu.
