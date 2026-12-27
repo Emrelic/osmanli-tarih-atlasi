@@ -151,13 +151,17 @@ function katmanKur() {
   if (harita.getLayer("kiyi-su")) return true;
   if (!harita.getLayer("devlet-dolgu") || !harita.getLayer("koridor-yol-kasa")) return false;
   harita.addSource("kiyi-su", { type: "geojson", maxzoom: 9, buffer: 8, tolerance: 0.3, data: BOS });
-  harita.addSource("kiyi-hat", { type: "geojson", maxzoom: 9, buffer: 16, tolerance: 0.3, data: BOS,
+  harita.addSource("kiyi-hat", { type: "geojson", maxzoom: 9, buffer: 24, tolerance: 0.3, data: BOS,
     attribution: ["©", "OpenStreetMap", "ODbL"].join(" ") });      // lisans şartı; özel ad, çevrilmez
   // Bütün dolguların ALTINDA: Esri kıyısı ile gerçek kıyı arasındaki şerit kara rengi olur.
+  // #539: Esri'nin denizi karaya Urla'da 3,9 km'ye kadar taşıyor (Bodrum/Fethiye 1,5) ve yarı
+  // saydam dolguyla mor leke oluyordu. Yarı genişlik z8'de 18 px (38° enlemde 4,3 km; son 4 px
+  // yumuşak geçiş). Bedeli: bu kıyı şeridinde kabartma görünmez. 36/2 < buffer 24 kalmalı.
   harita.addLayer({ id: "kiyi-bant", type: "line", source: "kiyi-hat", minzoom: ESIK_ZOOM,
     layout: { "line-join": "round" },
     paint: { "line-color": "#e9e7c8",
-             "line-width": ["interpolate", ["exponential", 2], ["zoom"], 4, 1, 8, 13] } }, "devlet-dolgu");
+             "line-width": ["interpolate", ["exponential", 2], ["zoom"], 4, 2, 8, 36],
+             "line-blur": ["interpolate", ["exponential", 2], ["zoom"], 4, 0, 8, 4] } }, "devlet-dolgu");
   // Dolgu, sınır, tarama katmanlarının ÜSTÜNDE; yol, sefer, etiket katmanlarının altında.
   harita.addLayer({ id: "kiyi-su", type: "fill", source: "kiyi-su", minzoom: ESIK_ZOOM,
     paint: { "fill-color": ESRI_DENIZ, "fill-antialias": false } }, "koridor-yol-kasa");
