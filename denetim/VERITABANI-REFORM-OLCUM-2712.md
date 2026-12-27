@@ -83,12 +83,64 @@ Adres `https://kronoatlas.com/?acilis=XX`. Her ülke **tek koşu**; tekrar yok, 
 
 - **25 MB'ı aşanlar (45 sn sonra toplam):** Almanya 28,0 MB (+3,0), ABD 25,2 MB (+0,2). Rusya 24,8 MB eşiğin 0,2 MB
   altında: tek koşuda bu pay gürültü içinde sayılır. **Yükleme anı ölçütüyle hiçbiri aşmıyor** (23,8–24,6 MB).
-- **Almanya'da yükleme anından sonra +4,2 MB iniyor** (23,8 → 28,0); ABD'de +1,3, Rusya'da +0,2, Türkiye'de +0,5.
-  Hangi dosyaların indiği ölçülmedi (`SONUC-DOLGU.md` Almanya için devlet gövdesi dilimlerini işaret ediyor: 8,6 MB).
-- **Başarısız istek (ABD 28, Rusya 11, Almanya 0):** nedeni araştırılmadı. İptal edilen (yıl değişince vazgeçilen dilim)
-  ya da gerçek hata olabilir; hangisi olduğu bilinmeden bu bayt sayıları **alt sınır** sayılmalı.
+- **Yükleme anından sonra inen:** Almanya +4,2 MB (23,8 → 28,0), ABD +1,3, Rusya +0,2, Türkiye +0,5. Dosya dökümü ve
+  başarısız isteklerin adresi/sebebi aşağıdaki alt bölümde.
+- **Başarısız istek (ilk koşuda ABD 28, Rusya 11, Almanya 0):** hepsi iptal, sitenin kendi dosyası yok; ayrıntı aşağıda.
 - Ölçüm yöntemi `olc.mjs` ile aynı (CDP `Network.loadingFinished` baytları, dış adresler dahil). `SONUC-DOLGU.md`nin
   Almanya 35,9 / ABD 28,8 / Rusya 25,5 rakamları yerel sunucudan ve başka sayaçla; **iyileşme olarak yorumlanmamalı.**
+
+### Başarısız istekler ve yükleme sonrası inenler (ayrıntı)
+
+Koordinatörün ikinci isteği. Aynı yöntem (telefon, soğuk, 45 sn bekleme), bu kez **her isteğin adresi, durumu ve hata
+nedeni** CDP olaylarından (`requestWillBeSent` · `responseReceived` · `loadingFinished` · `loadingFailed`) kaydedildi.
+**İkinci koşu** (ilk koşunun tekrarı değil, ayrı koşu); sayılar iki koşu arasında oynuyor.
+
+**① Başarısız istekler** — ilk koşu / bu koşu: ABD 28 / 41 · Rusya 11 / 23 · Almanya 0 / 5.
+
+| | Sonuç |
+|---|---|
+| Hata türü | **hepsi** `net::ERR_ABORTED`, `canceled=true`, `type=Fetch` (**iptal**; ne 404, ne zaman aşımı, ne engel) |
+| Adres | **hepsi** `https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{x}/{y}`: haritanın dış taban karo servisi (ArcGIS). **Sitenin kendi dosyası yok.** |
+| HTTP 4xx/5xx | **0** (üç ülkede de) |
+| Yükleme sonrası mı | Hayır (`loadSonrasi=false`): yükleme sırasında başlayıp iptal edilmişler |
+| Kısmen inmiş | Yanıt `200` alınıp gövde tamamlanmadan iptal edilen karo: ABD 6/41, Rusya 8/23, Almanya 5/5 |
+
+- **Sitede eksik dosya yok** (bu üç koşuda): 4xx hiç görülmedi, iptallerin hiçbiri `/data`, `/js`, `/img` ya da `/assets`
+  yolunda değil.
+- **Sebep (çıkarım, doğrulanmadı):** harita açılışta kamerayı hareket ettirirken (ülkeye uçuş/yakınlaşma) görünümden
+  çıkan karolar iptal ediliyor; koşular arasında sayının oynaması (ABD 28 → 41) buna uyuyor. Kamera kodu okunmadı.
+- **Bayt etkisi (ölçülmedi):** iptal edilen karoların baytı sayaca girmemiş olabilir. Tamamlanan karolar 4–10 KB
+  (ABD koşusunda görülen), yani 41 iptal bile birkaç yüz KB mertebesinde olurdu; **tahmin**, ölçüm değil. İlk koşudaki
+  "bayt alt sınırdır" çekincesi, kaybın yalnız dış harita karolarından ibaret olması ölçüsünde daralıyor.
+
+**② Yükleme sonrası inen dosyalar** (bu koşu; aktarılan/gzip bayt, 1 KB = 1024):
+
+| Ülke | Yükleme anı | Sonra inen | Dosya | Neler |
+|---|---|---|---|---|
+| Almanya (1871-01-18) | 23,67 MB | **4,16 MB** | 40 | **hepsi `data/dilim/dp_*` (devlet gövdesi dilimi)**; `pr_` (dönem) ve `dg_` (dolgu) ~0 |
+| ABD (1776-07-04) | 23,73 MB | 1,31 MB | 45 | `dp_*` 1,29 MB (13 dosya); dış karolar ~0,02 MB |
+| Rusya (1380-09-08) | 24,30 MB | 0,33 MB | 41 | `dp_*` 0,33 MB (14 dosya) |
+
+Almanya'da inen dört büyük dosya, manifestteki halka sayısı ve ham boyutla:
+
+| Dosya | Yıl penceresi | Halka | Aktarılan | Ham (manifest) |
+|---|---|---|---|---|
+| `dp_0_233.js` | 1864–1871 | 3657 | 2172 KB | 3263 KB |
+| `dp_0_232.js` | 1856–1863 | 2617 | 1280 KB | 2010 KB |
+| `dp_1_58.js` | 1856–1887 (32 yıl) | 3488 | 333 KB | 515 KB |
+| `dp_1_57.js` | 1824–1855 (32 yıl) | 2472 | 280 KB | 433 KB |
+
+- **Mekanizma (koddan, `js/geo_coz.js` `pGerekenler`):** her katmanda (8, 32, 128, … yıllık) bakılan yılın penceresi ve bir
+  öncekisi iner. 1871 için 8 yıllık katmanda 1864–1871 ve 1856–1863 pencereleri; ikisi de yoğun (Alman birliği dönemi:
+  3657 + 2617 halka). Bu dosyaların `load` olayından SONRA inmesi ölçüldü; sebebi (çıkarım): `parcaGerek` sayfa hazır
+  olunca çalışıyor (`geo_coz.js`te `pSayfaHazir` / `pBekleyenYil` var, o kısım okunmadı). Dosyaların açılış için zorunlu
+  olup olmadığı **bilinmiyor**.
+- **ABD ve Rusya'da aynı mekanizma, daha az halka** (1776: 1389 + 393; 1380: 194 + 216) ⇒ 1,3 ve 0,3 MB.
+- Dolgu (`dg_*`) dilimleri üç ülkede de ihmal edilebilir boyutta (0–birkaç KB), yani dolgu dilimlemesi bu açılışlarda
+  eşiği zorlamıyor; zorlayan **devlet gövdesi dilimleri**. (`SONUC-DOLGU.md`nin Almanya için işaret ettiği 8,6 MB ile
+  uyumlu yön.)
+- **Ölçülmeyen:** bu dilimlerin açılışta zorunlu olup olmadığı (yükleme anına çekilebilir mi); katman 0'ı 8 yerine 4 yıldan
+  başlatmanın etkisi (`SONUC-DOLGU.md` ~2,5 MB hesapladı, burada ölçülmedi).
 
 ## Gerçekten kalan işler (karar belgesinde olmayanlar ya da açık olanlar)
 
@@ -96,8 +148,9 @@ Sıra öneridir; hiçbirine başlanmadı, hiçbiri `main`e dokunmadan başlayama
 
 1. **Yan yana ölçüm:** dolgu dilimli yol ↔ `?parca=0` yedek yolu, aynı makine, aynı betik. Sürenin bayta mı işlemciye mi bağlı olduğunun cevabı. Koordinatör Mac'te yaptıracak (LAB'da değil).
 2. **Tek başına telefon koşusu** (çakışmasız) ve en az 3 koşunun ortancası; şu an tek koşu var.
-3. ~~Geç açılış günleri~~ **ölçüldü** (yukarıda): Almanya 28,0 MB eşiği aşıyor, ABD 25,2 sınırda. Açık kalan: Almanya'da
-   yükleme sonrası inen +4,2 MB'ın dökümü ve başarısız isteklerin (ABD 28, Rusya 11) nedeni.
+3. ~~Geç açılış günleri~~ **ölçüldü** (yukarıda): Almanya 28,0 MB eşiği aşıyor, ABD 25,2 sınırda. Almanya'daki yükleme
+   sonrası +4,2 MB'ın tamamı `dp_*` devlet gövdesi dilimleri (`dp_0_233` + `dp_0_232` = 3,45 MB); başarısız istekler
+   dış harita karolarının iptali (sitede eksik dosya yok). Açık kalan: bu dilimlerin yükleme anına çekilip çekilemeyeceği.
 4. **Açılışta gerçekten çalıştırılan betik oranı** (Chrome Coverage / `Profiler`): 388 `data/` betiğinin kaçı ilk karede
    okunuyor? Okunmayanlar tembel yüklenebilir. **Hipotez**, ölçülmedi; hangi dosyaların açılışta zorunlu olduğu
    bilinmeden bölme önerilemez.
