@@ -3,11 +3,10 @@
 Her bilgisayarda bir GEZGİN oturumu bir devletin kronolojisini baştan sona, madde madde yürür; tuhaflık ve yanlış görünce
 post-it açar. Not çözme gezginin işi değildir (yürütücü: `POSTIT-ZINCIR.md`). Pilot: MAC, `osmanli`.
 
-## Paylaşım
-| Makine | İlk iş | Sonra |
-|---|---|---|
-| MAC | `osmanli` | güney ve orta Asya devletleri |
-| HAVVA, EMRELIC, UMIT, KASA, LAB | `node arac/gezi_devlet.js sirada <AD> 5` listesindeki ilk devlet | listedeki sıradaki |
+## Sıra ve paylaşım
+`koordinasyon/GEZI-SIRA.md` (üreten: `node arac/gezi_sira.js`): tarihî ağırlık (yer sayısı × ömür, vekil ölçü) ve Osmanlı'ya
+yakınlık; halka bölge ve çağ olarak genişler. Her makine KENDİ adının satırlarını yukarıdan aşağı, teker teker alır.
+MAC pilot: önce `osmanli`. Bir devlet bitmeden sıradakine geçilmez.
 
 ## Döngü (devlet kimliği = `gezi_madde.js` argümanı)
 1. `node arac/gezi_madde.js sirada <devlet> 10` → sıradaki on madde ve sitede açan bağlantılar.
