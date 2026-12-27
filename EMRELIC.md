@@ -20,3 +20,16 @@
 | Lenkeran | 1920-04-28 | Azerbaycan→Sovyet | aynı, s.21 | "28 Nisan 'da ... askeri devrim komitesi kurdular" |
 | Transkafkasya Komiserliği | 1917-11-15 (28) | — | OKUNAMADI: Charles Univ. ders dosyası (giriş istiyor), Kavkaz 1917 sayısı (410); yalnız arama özeti, SAYILMADI | — |
 Not: Lenkeran'da Mart-Haziran 1919 "Mugan Sovyet" dönemi için gün okunmadı. Mevcut yama dalı (postit-519-2) Nahçıvan'da ADC bitişini 1920-07-28 yazmış (yorumdan); bu tabloya göre Nahçıvan 1919-08-30 sonrası yerel idaredir, fiilî ADC idaresi okunmadı.
+## ④ #483 Buhara Halk Cumhuriyeti
+| yer | gün | eski→yeni | kaynak | kısa kanıt |
+|---|---|---|---|---|
+| Buhara | 1920-10-08 | Emirlik (2.9.1920 yıkıldı)→BHSC ilanı | N. Çetin, IJAR 10/19 (2025) s.4 dergipark.org.tr/tr/download/article-file/4382819 · S. Hatunoğlu, Türk Tarihi Araştırmaları D. s.9 (…/263566; kurultay 6-8 Ekim) | "8 Ekim 1920'de BHSC'nin ilan edilmesiyle" |
+| Buhara | 1920-10-06 (çelişki) | aynı | A. Avşar (2023) s.1 (…/2844948) | "6 Ekim 1920'de Buhara Halk Cumhuriyeti ... ilan edilmiştir" |
+| Buhara | 1924-10-27 | BHSC kaldırıldı→Özbek SSC (31.10.1924) | Hatunoğlu s.1 | "siyasi hayatına 27 Ekim 1924 tarihinde son vermiş" |
+Öneri: atlastaki 1920-10-08 ve 1924-10-27 hakemli makalede var, ikisi korunabilir (6/8 Ekim farkı 6-8 Ekim kurultayıyla açıklanıyor olabilir). Aynı makale s.11: cumhuriyetler Kasım 1924'te kendini lağvetti. Iranica: 403, okunamadı.
+## ⑤ #503 Güney Osetya / Kazbegi
+| yer | gün | durum | kaynak | kısa kanıt |
+|---|---|---|---|---|
+| Tskhinvali | 1918-03-19/20 | Gürcü yönetimine karşı silahlı olay; Gürcistan'da kaldı | Mghebrishvili, BSJ Pub. Soc. Sci. 5/1 (2022) s.6 (…/2034038) | "Tskhinvali tragedy of March 19 - 20" |
+| Tskhinvali bölgesi | 1918-1920 | Gürcistan DC içinde ayaklanmalar (Haziran 1920 dahil); el değiştirme günü bulunamadı | aynı; Mghebrishvili, Karadeniz 50 (2021) s.5 (…/1804872) | "In the second half of June 1920" |
+Bulunamadı: 1801 ilhak, 1921 Sovyetleşme, 1922 özerk oblast günü (bu iki makalede yok). Okunamadı: Silakadze PDF (410), arar.sci.am (bağlanmadı). İki makale Gürcü bakışlı; Oset/Rus akademik kaynakla sınanmadı. Kazbegi için kaynak okunmadı.
