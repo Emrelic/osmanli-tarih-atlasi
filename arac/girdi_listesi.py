@@ -809,7 +809,9 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_396.js",
     "yerlesimler_postit_397.js",
     # POSTIT-402 (26 Aralik 2026): 2000 Varmiya-Mazurya (Olsztyn, Szczytno, Ketrzyn, Elk vb.) Polonya kapsam noktalari (8)
+    "yerlesimler_postit_487_524.js",
     "yerlesimler_postit_402.js",
+    "yerlesimler_postit_496_507.js",
     # BOSLUK-2000 (26 Aralik 2026): post-it #412 Sibirya, #417 guney Afrika, #418 Yukon, #427 Etiyopya-Kenya (24)
     "yerlesimler_postit_412.js",
     "yerlesimler_postit_417.js",
