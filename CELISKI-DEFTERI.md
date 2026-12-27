@@ -1679,3 +1679,9 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Ağdere/Martakert: ATLAS EKSİK (1991-2000 kesintisiz daglik-karabag). Geri alınış 1993-06-28: BM S/26013 (Azerbaycan bildirisi) + HRW 1994 s.35 n.79, bağımsız. Azerbaycan'ın alışı 1992-07-04: Accord 17 s.3 + report.az (ikisi de hakemli değil; akademik teyit ZAYIF). İşlenirse 2 dönem kırılması + 2 yeni madde + çeviriler gerekir. AÇIK.
 - Hocavend (nokta Martuni kasabası): atlas 1992-05-08 için kaynak bulunamadı; 1992-10-02 ilçe anlatısıdır, kasabaya uygulanmaz. Kayıt kaynağı kendine atıf yapıyor. AÇIK.
 - Yan bulgu: data/yer_yama_zend_kacar.js:150 Şuşa'yı hâlâ 1991-2000 Azerbaycan gösteriyor (index.html/girdi/denetle atfı bulunmadı). postit-260 dalı main'de; BORC B-POSTIT260-3 "dalda" notu bayat.
+
+## MAC 27.12.2026 (post-it takipçisi, postit-432) açık çelişki
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| CE-NESA-1227 | 27.12 | postit-432-2 | Nesâ Gazneli sahipliğinin sonu | Belleten (belleten.gov.tr/eng/full-text/3791/tur); atlas kaydı (TDV alıntıları Serahs kaydından devralındı, Nesâ maddesi 403 yüzünden okunmadı) | Belleten: Nesâ 1035te Tuğrula verildi; atlas Gazneli ucu 1040-05-23 | ARAŞTIRILMADI (hakem bekliyor) | Atlas 1040-05-23 KALIR; ikinci bağımsız akademik kaynak gelene kadar |
