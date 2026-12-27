@@ -11,7 +11,7 @@ değişmedi. Dal `db-analiz-1225`, taban `origin/main` `1efa2b59e`.
   (kopya depoda yok). Aynı kip: masaüstü kısmasız · telefon = 390×844, 4× işlemci kısması, 9 Mbps / 60 ms.
 - **Mac ile LAB doğrudan karşılaştırılamaz** (işlemci, işletim sistemi). Bayt sayıları makineden bağımsızdır;
   süreler değildir.
-- **Açılış günü:** sitenin varsayılan açılışı (tek gün). Başka açılış günleri ölçülmedi.
+- **Açılış günü:** ana tablolar sitenin varsayılan açılışı (Türkiye, 1453-05-29). ABD, Almanya, Rusya ayrı bölümde.
 
 ## Sonuçlar (soğuk ilk ziyaret)
 
@@ -37,9 +37,10 @@ süre için kullanılamaz, bayt için kullanılabilir.** Telefon koşusunu tek b
    **Hipotez (kanıtlanmadı):** açılış süresi bayttan çok işlemciye ve istek sayısına (~890) bağlı olabilir. Sınamak için:
    aynı makinede dolgu-öncesi sürümle (`?parca=0` yedek yolu) yan yana ölçüm. Koordinatör bunu Mac boşalınca
    Mac'te yaptıracak; LAB'da tekrarlanmaz.
-2. **Karar 4 eşiği (ilk açılış 25 MB):** bu açılış günü için 24,1–24,4 MB, eşiğin hemen altında; payı ~0,6–0,9 MB.
-   `SONUC-DOLGU.md`deki geç açılışlı ülkeler (ABD 28,8 · Almanya 35,9 · Rusya 25,5 MB) bugün **yeniden ölçülmedi**; o
-   rakamlar yerel sunucudandı, ABD/Almanya/Rusya için kabul ölçütü (a) hâlâ açık sayılmalı.
+2. **Karar 4 eşiği (ilk açılış 25 MB):** Türkiye açılışı için 24,1–24,4 MB, eşiğin hemen altında (pay ~0,6–0,9 MB).
+   Geç açılışlı üç ülke aşağıda ölçüldü ("Geç açılışlı ülkeler"): **Almanya eşiği aşıyor (28,0 MB), ABD sınırda (25,2),
+   Rusya eşiğin hemen altında (24,8).** `SONUC-DOLGU.md`nin yerel-sunucu rakamlarından (28,8 · 35,9 · 25,5) farklı
+   yöntemle ölçüldüğünden birebir kıyaslanmaz.
 3. **İstek sayısı ~890.** `index.html` **421 senkron `<script src>`** yüklüyor (388'i `data/`, `defer`/`async` yok;
    2'si dış CDN: maplibre-gl, polygon-clipping). Tarayıcı bunları sırayla indirip çalıştırır. Karar belgesi bayta
    odaklıdır; istek sayısı ve senkron betik zinciri hiç anılmıyor.
@@ -66,13 +67,37 @@ süre için kullanılamaz, bayt için kullanılabilir.** Telefon koşusunu tek b
 6. **Windows'ta `olc.mjs` çalışmaz:** Chrome yolu ve `metal` Mac'e sabit; çıkışta geçici profil `EBUSY` verir (ölçüm
    etkilenmez, çıkış kodu 1). Küçük bir düzeltme (yol `CHROME` ortam değişkeninden) ayrı iş.
 
+## Geç açılışlı ülkeler (canlı, telefon taklidi, soğuk ilk ziyaret; 27.12.2026, LAB)
+
+Koordinatörün isteği (MACAIR 27 ARALIK-B). Yalnız bayt ve istek; **süre yazılmadı** (koşular tek tek, çakışmasız).
+Adres `https://kronoatlas.com/?acilis=XX`. Her ülke **tek koşu**; tekrar yok, koşular arası değişim ölçülmedi.
+İki bayt sütunu: **yükleme anı** (`load` olayı) ve **45 sn sonra toplam** (tembel dilimler dahil). Karar belgesi
+"telefon ilk ziyareti ≤25 MB" derken hangisini kastettiğini yazmıyor; ikisi de verildi, eşiği aşanlar **kalın**.
+
+| Ülke (açılış günü) | Yükleme anı | 45 sn sonra toplam | İstek (yükleme anı / toplam) | Başarısız istek |
+|---|---|---|---|---|
+| Türkiye 1453-05-29 (önceki koşu) | 23,6 MB | 24,1 MB | 849 / 891 | 0 |
+| ABD 1776-07-04 | 23,9 MB | **25,2 MB** | 877 / 919 | 28 |
+| Almanya 1871-01-18 | 23,8 MB | **28,0 MB** | 867 / 908 | 0 |
+| Rusya 1380-09-08 | 24,6 MB | 24,8 MB | 871 / 908 | 11 |
+
+- **25 MB'ı aşanlar (45 sn sonra toplam):** Almanya 28,0 MB (+3,0), ABD 25,2 MB (+0,2). Rusya 24,8 MB eşiğin 0,2 MB
+  altında: tek koşuda bu pay gürültü içinde sayılır. **Yükleme anı ölçütüyle hiçbiri aşmıyor** (23,8–24,6 MB).
+- **Almanya'da yükleme anından sonra +4,2 MB iniyor** (23,8 → 28,0); ABD'de +1,3, Rusya'da +0,2, Türkiye'de +0,5.
+  Hangi dosyaların indiği ölçülmedi (`SONUC-DOLGU.md` Almanya için devlet gövdesi dilimlerini işaret ediyor: 8,6 MB).
+- **Başarısız istek (ABD 28, Rusya 11, Almanya 0):** nedeni araştırılmadı. İptal edilen (yıl değişince vazgeçilen dilim)
+  ya da gerçek hata olabilir; hangisi olduğu bilinmeden bu bayt sayıları **alt sınır** sayılmalı.
+- Ölçüm yöntemi `olc.mjs` ile aynı (CDP `Network.loadingFinished` baytları, dış adresler dahil). `SONUC-DOLGU.md`nin
+  Almanya 35,9 / ABD 28,8 / Rusya 25,5 rakamları yerel sunucudan ve başka sayaçla; **iyileşme olarak yorumlanmamalı.**
+
 ## Gerçekten kalan işler (karar belgesinde olmayanlar ya da açık olanlar)
 
 Sıra öneridir; hiçbirine başlanmadı, hiçbiri `main`e dokunmadan başlayamaz.
 
 1. **Yan yana ölçüm:** dolgu dilimli yol ↔ `?parca=0` yedek yolu, aynı makine, aynı betik. Sürenin bayta mı işlemciye mi bağlı olduğunun cevabı. Koordinatör Mac'te yaptıracak (LAB'da değil).
 2. **Tek başına telefon koşusu** (çakışmasız) ve en az 3 koşunun ortancası; şu an tek koşu var.
-3. **Geç açılış günleri** (ABD 1776, Almanya 1871, Rusya 1380) canlıda; karar 2'nin kabul ölçütü (a).
+3. ~~Geç açılış günleri~~ **ölçüldü** (yukarıda): Almanya 28,0 MB eşiği aşıyor, ABD 25,2 sınırda. Açık kalan: Almanya'da
+   yükleme sonrası inen +4,2 MB'ın dökümü ve başarısız isteklerin (ABD 28, Rusya 11) nedeni.
 4. **Açılışta gerçekten çalıştırılan betik oranı** (Chrome Coverage / `Profiler`): 388 `data/` betiğinin kaçı ilk karede
    okunuyor? Okunmayanlar tembel yüklenebilir. **Hipotez**, ölçülmedi; hangi dosyaların açılışta zorunlu olduğu
    bilinmeden bölme önerilemez.
@@ -87,7 +112,8 @@ Sıra öneridir; hiçbirine başlanmadı, hiçbiri `main`e dokunmadan başlayama
 
 ## Ölçülmeyenler (bu belgede de)
 
-Gerçek telefon · 3G/4G · geç açılış günleri · dolgu-öncesi yol ile yan yana · tek başına telefon koşusu ·
+Gerçek telefon · 3G/4G · öteki ülkelerin açılış günleri (yalnız TR, ABD, DE, RU ölçüldü, her biri tek koşu) ·
+dolgu-öncesi yol ile yan yana · tek başına telefon koşusu (TR) ·
 Mac ↔ LAB arası işlemci farkı (süre kıyası kaba) · dilim dosyalarının gerçek boyutu.
 
 Ham çıktılar (bu oturumun scratchpad'inde, depoda değil): masaüstü çakışan koşu `"dclSn":25.1,"loadSn":42.8,"loadMB":24.5`;
