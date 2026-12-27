@@ -2683,3 +2683,9 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #519: Araz Türk Hükûmeti, Nahçıvan Millî Şûrası, Muğan yönetimi için künye yok (öneri; açılmadı). İngiliz askerî valiliğinin (26.1.1919→) bitiş günü çelişkili: yazılmadı.
 - [ ] #519: Hasanlı tek kaynak (Şuşa 1.10.1918, Mayıs 1920); Ermeni bakışlı akademik kaynakla sınanmadı.
 
+## BORÇ — #535 Sibirya (27.12.2026, dal postit-519-535-kaynakli)
+- [ ] #535: Omsk/Tomsk/İrkutsk 1917-11-07→Sovyet günü teyitsiz bırakıldı (kaynaklar eski takvim ya da takvim beyansız); Geçici Hükûmet→Sovyet günleri okunmalı.
+- [ ] #535: Semipalatinsk dokunulmadı (Alaş; Ocak-Mart 1918 günü yok, 1919 ayaklanma günü okunamadı).
+- [ ] #535: Sibirya Geçici Hükûmeti / Siyasi Merkez için künye yok (beyanlı boşluk). İrkutsk Kızıl Ordu girişi (7.3.1920) okunmadı. Yalnız üç şehir düzeltildi; öteki Sibirya noktaları aynı kalıpta, ölçülmedi.
+- [ ] #535: Omsk günleri için hakemli monografi (Smele 1996, Şişkin) okunmadı; ОГОНБ sergi kataloğu akademik sayımı tartışmalı.
+
