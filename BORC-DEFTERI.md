@@ -2588,3 +2588,12 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] **Göl kıyısı:** maskedeki göller hâlâ Natural Earth; İznik, Ulubat, Manyas maskede görünmüyor (NE kümesinde yok ya da eşik altında; hangisi olduğu ölçülmedi). OSM göl çokgenleri indirilmedi (izin yalnız kara dosyası içindi).
 - [ ] **Koşu inişinden sonra** `arac/kiyi_uret.py` yeniden koşturulmalı (kaydırma tablosu havuz noktalarına bağlı; ~3,5 dk). Koşturulmazsa yeni kıyı noktaları kaymaz, maske çalışır. `KOSU-YAYIN.md` zincirine henüz eklenmedi.
 - **GÖRÜNÜM DEĞİŞİKLİĞİ (Emre görsün):** z ≥ 4,4'te kıyıda devlet renginde kalın hat yerine ince gri-mavi kıyı çizgisi var; odaktaki devletin kırmızı vurgusu yakında yalnız kara sınırında görünür.
+## Grup latin-2000 (post-it #419 #420 #421 #423 #424, 27.12.2026, dal postit-419)
+- [ ] #419 ABD–Meksika "taralı alan": `devlet` gövde verisinde sınıra dik ince dişler (abd/meksika sırayla; 1925 · 1975 · 2000 aynı, 1880 yok). Desen katmanı değil. Kaynağı (koşu 1224 gövdesi mi, parçaya yayma mı) ÖLÇÜLMEDİ; MOTOR/veri işi.
+- [ ] #420: 8 Nikaragua noktası haritaya ancak MAC koşusunda yansır; etkisi ölçülmedi. Laguna de Perlas GeoNames'te bu adla bulunamadı.
+- [ ] #421/#423: `d_sinirlar_postit423.js` 31 kesim (NE 10m); antlaşma metinleri OKUNMADI, günler beyan. Ekvador'da yanlış renk 112 → 69/506 örnek; kalanı hat şeridinin erişemediği Peru peteği (koşu/nokta işi).
+- [ ] #421: Güney Venezuela + Guyana 5 nokta eklendi (`yerlesimler_postit_421.js`); etkisi MAC koşusunda, ölçülmedi. Başlangıç günlerinin antlaşma metni OKUNMADI; Surinam boşluğu açık.
+- [ ] D hattı kapsamı genel kusur: `arac/harita_kesit_hat.py` CShapes eşiğini geçmeyen kesimleri sessizce düşürüyor (Bolivya–Brezilya, Paraguay–Arjantin vb. de eksik).
+- [ ] `denetle` / `paketle` / `surum_damgala` koşturulmadı (iki yeni <script> satırı ?v damgasız). Yaslama süresi tek ölçümde 26,6 sn → 47,1 sn (gizli panel, gürültülü).
+
+- [ ] 8k-DP423-2712 (27.12.2026, postit-419-2): dp423-kolombiya-ekvador-1/-2 (2 hat x 2 gun = 4 cift) NEDENI BULUNDU: hatlarin iki yakasinda da bolgede yerlesim yoktu (Ekvador Oriente + Kolombiya Putumayo/Caqueta; 1,5N-1,5S x 77,5-74B kutusunda 0 kayit) => gövde yok => olculemedi. Ekvador yakasi yerlesimler_postit_423.js ile, Kolombiya yakasi yerlesimler_postit_423_co.js (Puerto Leguizamo, Solano) ile eklendi; kor-defter DEGISMEZ-0086 e eklenmedi. AÇIK: MAC kosusundan sonra iki hat olculuyorsa tamam; hala korse petek yetmiyor demektir (hat 14/20 km, en yakin yerlesim 67-83 km) ve defter satiri gerekir. Etkisi koşu olmadan OLCULMEDI.

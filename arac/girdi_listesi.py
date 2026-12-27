@@ -818,4 +818,11 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_404.js",
     # AVRUPA-2000 (27 Aralik 2026): post-it #453 #455 #457-#461 sinir yakasi kapsama noktalari (36)
     "yerlesimler_postit_453.js",
+    # POSTIT-420 (26 Aralik 2026): Nikaragua dogusu (Karayip yakasi) 2000 kapsam noktalari (8)
+    "yerlesimler_postit_420.js",
+    # POSTIT-421 (27 Aralik 2026): Guney Venezuela ve Guyana 2000 kapsam noktalari (5)
+    "yerlesimler_postit_421.js",
+    # POSTIT-423 (27 Aralik 2026): Ekvador dogusu (Oriente) 2000 kapsam noktalari (4)
+    "yerlesimler_postit_423.js",
+    "yerlesimler_postit_423_co.js",
 ]
