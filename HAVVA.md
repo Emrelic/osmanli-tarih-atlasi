@@ -1,9 +1,10 @@
-# HAVVA raporu — 27.12.2026 22:10 — yeni HAVVA oturumu (oturum:9bf36c, terminal)
+# HAVVA raporu — 27.12.2026 — yeni HAVVA oturumu (oturum:9bf36c, terminal)
 ## Yapılan
-- 50766e'den devralındı (emekli). zincir 1cff9a6ec ve borc 1e0276623 main'de (67025d2f0); itilmemiş commit 0.
-## Yapılmakta
-- #496 #507 #489 emekli oturum 850d1d'den --zorla ile devralındı (/devir + GENEL planı); sonra #525 #500 #485 (500/485 genel koordinatör onayıyla).
+- #496 #507 #489: iş zaten main'deydi (67025d2f0), cevap yazıldı.
+- #500 #485: commit 3051ea233, dal worktree-postit-havva-496 (yerel, itilmedi; denetle koşmadı). Notlara cevap yazıldı.
+## Yapılmakta / yarım
+- #525: Tindouf 1934 akademik teyit yok, veri değişmedi (borç B-HAVVA-1227-GEZI3).
 ## Emre'den beklenen
-- Dal itme onayı (bu oturumun ekranında). Remote Control/ad: terminal oturumunda araç yok.
+- 3051ea233'ün origin'e itilmesine onay (bu oturumun ekranında).
 ## Ölçülemeyen
-- ek-okuma-alman-1214'teki commit'siz veri-kaynak/geoboundaries-adm0 (indirilen veri, dokunulmadı).
+- Koşu sonrası görünüm; ek-okuma-alman-1214'teki commit'siz indirilen veri (dokunulmadı).
