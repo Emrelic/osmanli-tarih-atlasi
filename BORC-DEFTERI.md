@@ -2739,3 +2739,46 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] Aru-Tanimbar adaları (2 bölge noktası) hiç dönem taşımıyor (1949 sonrası da): 1895 sınır sözleşmesi kapsamı dışında, ayrı iş.
 - [ ] `neden:` metinlerindeki «1281-1923 arasında merkezî devlet yok» cümlesi 1895 sonrası dilimle birlikte okunmalı (metin değiştirilmedi).
 
+
+## KARAR-2712 — Emre'nin 27.12.2026 post-it kararları (genel koordinatör ekranı)
+- [ ] #469 büyük göller ayrı mavi katman olarak gösterilecek (arayüz işi).
+- [ ] #470 renk kırıntısı süzgeci: KOŞUDAN SONRA ayrı iş (motor).
+- [ ] #534 `butan`/`bhutan` tekilleştirme, Gilbert-Ellice künyeleri, UNTAC `isg`: KOŞUDAN SONRA (motor `renkler.py`).
+- [x] #493 1886 Güney Sudan / güney Etiyopya: beyanlı boşluk kalır; yeni künye açılmaz (ileride ayrı iş).
+- [x] #341 koşu numarası kuralı CLAUDE.md'ye eklendi. #346 kaynak okuyucu sürekli oturum KURAL YAPILMADI; gerektikçe Mac'ten bakılır.
+- [ ] #295 CShapes 2.0 indirme izni verildi; dosya `~/Documents/atlas-kaynaklar/cshapes/` (repoya girmez).
+
+## BEKLEYEN-2712 — bütün makinelerden bekleyen işler (27.12.2026 ~17:10, MACAIR 27 genel koordinatör)
+Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:55, LAB 17:00) ve Mac ölçümü. Gezi + post-it PAUSE.
+
+### Ana dala girmeyi bekleyen
+- [ ] KASA kapıda: `postit-537-japon` 51cf23ae6 (505+508+537) + `postit-zincir-1227` 0caf97ff0.
+- [ ] KASA sonraki demet: `postit-yurutucu-mac`, `-mac2`, `-mac4` (ece6fd9bf), `postit-opus-mac`, `postit-opus-mac3` fa0c6fe80 (ÇATIŞMALI), zincir ucu (CLAUDE.md "koşu numarası" kuralı dahil). denetle/çeviri koşmadı.
+- [ ] `claude/mukerrer-madde-1227` 9dd741388 (87 mükerrer madde; Mac'te yerel, çatışmalı).
+- [ ] `claude/postit-afrika-b-1221` incelenmedi (KASA).
+
+### İtilmemiş (makinede duruyor)
+- [ ] HAVVA: `postit-487-amerika` ac2957f38 (kapı 3 maske dışı nokta yüzünden reddetmişti; bu düzeltmesi) · `havva-zincir-1227` f9a12378c (#507 #496 #524 verisi; denetle koşmadı). Emre onayı HAVVA ekranında.
+- [ ] EMRELIC: `emrelic-postit-1227` bb9b46bd0 (#501), 395ee44dd (#546); denetle 3b ihlali görüldü, bu commit'lerden mi ölçülmedi. Emre onayı EMRELIC ekranında.
+
+### Durdurulan (yayından sonra sürecek)
+- [ ] Mac gezisi Osmanlı 1210/2717 (1657). Nota açılmamış: Bozcaada geri alınışı 30/31 Ağustos 1657 çelişkisi. Harita yalnız iki yerde bakıldı.
+- [ ] Devlet gezisi: LAB satır 288'den (58 devlet okundu, yalnız veri); UMIT fetret-mehmed'den; HAVVA/KASA/EMRELIC başlamadı ya da ilk günde.
+- [ ] Post-it kuyruğu: 80 Claude'u, 22 Emre'yi bekliyor, 24 arşiv bekliyor (16:57). Opus isteyen #298 #301 #302 #303 #333; alınmayan #565-#572, #581-#586.
+- [ ] #503 kaynakları okundu, veri yazılmadı (EMRELIC.md). #546, #519, #494, #535 kalan eksikler notlarda.
+
+### Açık veri / temizlik
+- [ ] HAVVA: Kärdla 1944 giriş günü beyanlı; yeni kırılmaların kronoloji maddesi ölçülmedi. `ek-okuma-alman-1214`te commit'siz `veri-kaynak/geoboundaries-adm0/` (135 dosya, 33 MB; sahibi belirsiz).
+- [ ] UMIT: `ekokuma-teyit-umit-2212` ve `harita-gezi-tara-umit` worktree'leri silinmeye aday.
+- [ ] LAB: `denetim/VERITABANI-GECISI-ANALIZ-2112.md` sahipsiz, commit'siz (origin'de yedekli).
+
+### Koşu ve yayın sonrası
+- [ ] Koşu 1226 inişi (Mac, dolgu sürüyor) → yayın. Sonra: yayın dalı (depo boyutu) onayı `local_356fac10`; dp423 körlük üyeleri; `arac/kiyi_uret.py`; `butan`/`bhutan`, Güney Vietnam ve yerel yönetim künyeleri (renk, motor).
+- [ ] Ana dala girenlerden sonra post-it cevap/etiketleri toplu güncellenecek.
+
+### Emre'den beklenen
+- [ ] HAVVA ve EMRELIC ekranlarında itme onayı.
+- [ ] #344/#345: 1914 iç kesim rengi. Arşiv: #305, #539, #347.
+- [ ] `kanca-mutlak-yol` onayı (KASA; adıyla). KASA ve LAB GitHub anahtarı (401).
+- [ ] UMIT zinciri sürsün mü, emekli mi. UMIT 27 ve HAVVA 27'de Remote Control.
+- [ ] Elle arşiv: eski oturumlar (26 Aralık-B koordinatörü, KASA [1394e1] [ffbbac] [aa9702], HAVVA [965136] [c8dbd0] [2131e6] [b9bf55] [c5b24a], LAB atlas-17); LAB `lab-teyit2-3r` klasörü.

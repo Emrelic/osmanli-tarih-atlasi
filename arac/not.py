@@ -514,6 +514,45 @@ def k_agy_yanit(a):
     son_yaz(i, "emre")
 
 
+AGY = "agy"      # Antigravity'nin sahiplik kimliği: `oturum:agy`
+
+
+def k_agy_al(a):
+    """Antigravity ÇÖZMEK için not alır (Emre 27.12): aynı anda 1 not; yalnız sırası Claude'da olan sahipsiz not."""
+    hepsi = notlar()
+    benim = [i for i in hepsi if OTURUM + AGY in sahip_etiketleri(i)]
+    if benim:
+        no = benim[0]["number"]
+        print("Elinde zaten #%d var: önce onu `agy-coz` ile teslim et." % no)
+        return k_oku(argparse.Namespace(no=no))
+    aday = [gh("/issues/%d" % a.no)] if a.no else sahip_sirasi([i for i in hepsi if sahip_ister(i)])
+    for i in aday:
+        if kimde(i) != "claude" or (sahip_etiketleri(i) and not uyuyor(i)):
+            print("#%d alınamaz (sahipli ya da sırası başkasında)." % i["number"])
+            continue
+        if almaya_calis(i, AGY):
+            print("ALINDI #%d · oturum:%s\n" % (i["number"], AGY))
+            return k_oku(argparse.Namespace(no=i["number"]))
+    print("Alınacak not yok.")
+    return BOS_YOK
+
+
+def k_agy_coz(a):
+    """Antigravity'nin ÇÖZÜM teslimi: yorum yazar, sahipliği bırakır, sırayı Claude'a verir (Claude denetler)."""
+    with open(a.dosya, encoding="utf-8") as f:
+        metin = f.read().strip()
+    if not metin:
+        raise ValueError("yanıt dosyası boş")
+    i = gh("/issues/%d" % a.no)
+    if OTURUM + AGY not in sahip_etiketleri(i):
+        raise ValueError("#%d sende değil; önce `agy-al`" % a.no)
+    c = gh("/issues/%d/comments" % a.no, "POST", {"body": AGY_ONEK + "ÇÖZÜM (Claude denetlesin): " + metin}, yazma=True)
+    print("yazıldı:", c["html_url"])
+    etiket_sil(a.no, MUTABIK)
+    son_yaz(i, "emre")
+    etiket_sil(a.no, OTURUM + AGY)
+
+
 def k_agy_sira(a):
     while True:
         try:
@@ -566,6 +605,24 @@ def k_zincir(a):
     print("Sahibi uyuyan %d: %s" % (len(uyuyan), " ".join("#%d" % n for n in uyuyan)))
 
 
+SIKISIK_UST = 2     # donanım sıkışıkken bir yürütücünün birlikte taşıdığı en çok not (olağanda GRUP_UST)
+
+
+def donanim_sikisik():
+    """Emre 27.12: "donanım kaldırmazsa sahiplendirmeyi yavaşlat". Yalnız macOS ölçülür; ölçülemezse False."""
+    if sys.platform != "darwin":
+        return False
+    import subprocess
+    try:
+        bos = int(re.search(r"(\d+)%", subprocess.run(["memory_pressure", "-Q"], capture_output=True, text=True,
+                                                     timeout=20).stdout).group(1))
+        t = subprocess.run(["sysctl", "-n", "vm.swapusage"], capture_output=True, text=True, timeout=20).stdout
+        top, kul = (float(re.search(k + r" = ([\d.]+)M", t).group(1)) for k in ("total", "used"))
+    except (OSError, AttributeError, subprocess.SubprocessError):
+        return False
+    return bos < 20 or (bos < 45 and top > 0 and kul / top > 0.8)
+
+
 def k_is_bekle(a):
     """YÜRÜTÜCÜ BEKLEMESİ: yeni oturum açılamasa da zincir yürür — açık yürütücü işi kendi alır.
     Bir sorguda iki şeye bakar: kendi notlarımdan sırası Claude'da olan · yer varsa alınacak not.
@@ -581,12 +638,15 @@ def k_is_bekle(a):
                 print("CEVAP #%d%s · %s" % (i["number"], " [mutabik: uygula, kapat]" if MUTABIK in etiketler(i) else "",
                                             (i.get("title") or "")[:70]))
             yeni = []
-            if not a.yalniz_cevap and len(canli) < GRUP_UST:
+            ust = SIKISIK_UST if donanim_sikisik() else GRUP_UST
+            if not a.yalniz_cevap and len(canli) < ust:
                 yeni = [i for i in sahip_sirasi([i for i in hepsi if sahip_ister(i, a.model)]) if i not in benim]
                 if a.makine:     # önce bu makinenin açtığı gezi notları; bitince ötekiler (sıralama kararlı)
                     benim_gezi = "gezi:" + a.makine.lower()
                     yeni.sort(key=lambda i: benim_gezi not in etiketler(i))
-            for i in yeni[:GRUP_UST - len(canli)]:
+                    if a.yalniz_makine:
+                        yeni = [i for i in yeni if benim_gezi in etiketler(i)]
+            for i in yeni[:ust - len(canli)]:
                 print("YENI #%d%s · %s" % (i["number"], " (sahibi uyuyor)" if sahip_etiketleri(i) else "",
                                            (i.get("title") or "")[:70]))
             if cevap or yeni:
@@ -899,12 +959,16 @@ def main():
     g = s.add_mutually_exclusive_group()
     g.add_argument("--mutabik", action="store_true"); g.add_argument("--emre-karari", action="store_true")
     s.set_defaults(f=k_agy_yanit)
+    s = alt.add_parser("agy-al"); s.add_argument("no", type=int, nargs="?"); s.set_defaults(f=k_agy_al)
+    s = alt.add_parser("agy-coz"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
+    s.set_defaults(f=k_agy_coz)
     s = alt.add_parser("agy-sira"); s.add_argument("--bekle", action="store_true")
     s.add_argument("--aralik", type=int, default=120); s.set_defaults(f=k_agy_sira)
     s = alt.add_parser("zincir"); s.set_defaults(f=k_zincir)
     s = alt.add_parser("is-bekle"); s.add_argument("--kim"); s.add_argument("--aralik", type=int, default=120)
     s.add_argument("--yalniz-cevap", action="store_true", help="yeni not alma (bağlam doluyor)")
     s.add_argument("--makine", help="bu makinenin adı: kendi gezi notları önce gelir")
+    s.add_argument("--yalniz-makine", action="store_true", help="--makine ile: yalnız o makinenin gezi notları alınır")
     s.add_argument("--model", choices=["opus", "sonnet", "haiku"]); s.add_argument("--bir-kez", action="store_true")
     s.set_defaults(f=k_is_bekle)
     s = alt.add_parser("al"); s.add_argument("no", type=int, nargs="?"); s.add_argument("--kim")
