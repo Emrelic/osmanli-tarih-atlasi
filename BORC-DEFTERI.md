@@ -2865,3 +2865,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - TDV sayfaları 27.12'de otomatik okumaya HTTP 403 verdi: urdun, nijerya, kongo, bati-trakya bu turda OKUNAMADI.
 - Opatija ve Kraljevica kara maskesine alındı; Opatija `isg:` 1945-11-29'da yugoslavya / yugoslavya-federal diye bölündü; ölü istisna (Silistre/Kayseri) silindi.
 - Ölçülemeyen: tam `denetle`, mükerrer tavanı, 2i tek açık (Leticia 1930-08-17, bu dalların veri farkında yok) origin/main'e karşı ölçülmedi.
+- **B-8K-KENYA (27.12, postit-opus-mac4):** `d1918-kenya-almanya-dogu-afrika` 1890-07-01 körlük defterine GEÇİCİ yazıldı (gerekçe defterin `_GECICI` alanında). 1226'dan sonraki ilk tam koşudan sonra silinecek; o koşuda hâlâ körse yeniden incelenecek.

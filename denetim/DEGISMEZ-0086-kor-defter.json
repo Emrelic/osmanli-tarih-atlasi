@@ -1,5 +1,6 @@
 {
  "_NOT": "Değişmez 8 KÖRLÜK defteri: `degismez8().olculemeyen` (hat, gün) çiftleri. Üyelik `hat¦gun`; tam_kor/yarim yalnız bilgi. 'Defterde var' ≠ 'incelendi ve kabul edildi': bu hatlar bugün de KÖRDÜ, kimse bilmiyordu — defter körlüğü GÖRÜNÜR kılar, kapatmaz. Yazıldığı gövde: 2026-12-24 19:58 · uret_petek 7e30df31 · bölge PENCERELİ",
+ "_GECICI": ["GEÇİCİ (27.12.2026, post-it #333/#298/#301): d1918-kenya-almanya-dogu-afrika¦1890-07-01. Hattın Alman yakası `almanya`dan `alman-dogu-afrikasi`na düzeltildi (0def07ba1). Koşu 1224 haritasında hattın dibindeki `almanya` parçası gerçek yerleşim toprağı değil: motor karşı şeridi hattın ESKİ `sol_taraf`ıyla boyamış; yeni kimliğin hatta yakın ilk toprağı (Tanga) 1890-11-04'te başlar. Hat 1918-11-10 gününde ölçülüyor. KALDIRMA ŞARTI: düzeltilmiş hatla (1226'dan sonra) yapılan ilk tam koşu; o koşuda hâlâ körse yeniden incele."],
  "cift": [
   "a2-1851-br-uy-imp-2¦1851-10-12",
   "a2-1881-ar-cl-ates-1¦1881-07-23",
@@ -88,6 +89,7 @@
   "d1910-alman-kameru-fransiz-ekva-2-1¦1911-12-31",
   "d1913-nijerya-kamerun-almanya¦1913-03-11",
   "d1913-nijerya-kamerun-almanya¦1916-02-17",
+  "d1918-kenya-almanya-dogu-afrika¦1890-07-01",
   "d1920-filistin-misir-manda¦1920-07-01",
   "d1920-filistin-misir-manda¦1922-03-14",
   "d1923-becuanaland-guneybati-afrika-caprivi¦1920-12-17",
@@ -700,6 +702,7 @@
   "d1900-alman-dogu-a-portekiz-moz-7",
   "d1900-alman-dogu-a-portekiz-moz-8",
   "d1900-alman-dogu-a-portekiz-moz-9",
+  "d1918-kenya-almanya-dogu-afrika",
   "d1923-fi-lb",
   "d1923-filistin-misir",
   "d1923-filistin-urdun",
