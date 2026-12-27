@@ -31,6 +31,8 @@ Yayındaki harita son koşunun çıktısıdır. Not açmadan önce `origin/main`
 açma, raporunda "koşu bekliyor" yaz. Bakamadığın şeyi "baktım" yazma; site açılmıyorsa "yalnız veri" yaz.
 
 ## Sınırlar
+- **Hız freni (Emre, 27.12: "açılma hızı çözülme hızıyla aynı olsun"):** son 2 saatte açılan gezi notu, aynı sürede biten
+  (arşivlenen ya da "bitti" olan) nottan en çok 3 fazla olabilir. Reddedilen bulguyu biriktir, sonra yeniden dene.
 - **Toplam fren:** çözüm bekleyen not (Claude + Antigravity) 100'e ulaşınca `not_ac.py` hiçbir makineye yeni not açtırmaz. O zaman
   geziyi sürdür, sorunları raporunda biriktir; aynı kök nedenli olanları tek notta toplamaya hazırla.
 - Çözülmeyi bekleyen gezi notu 20'yi geçince `not_ac.py` açmaz: geziyi durdurma, sorunları raporuna biriktir.
