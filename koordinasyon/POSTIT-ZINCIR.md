@@ -94,10 +94,16 @@ Antigravity ve Claude içerikte anlaşıp **dalda** düzeltir. `main`, yayın, k
 bu zincirin dışındadır: onayı Emre'den o oturumun kendi ekranında istenir. Kaynaksız anlaşma çözüm değildir:
 akademik kaynak yoksa veri değişmez, `BORC-DEFTERI.md`ye "teyitsiz aday" yazılır.
 
-## Devlet devlet gezi
-`node arac/gezi_devlet.js ozet` (2.324 devlet): HAVVA Avrupa 406 · EMRELIC Osmanlı çekirdeği ve Orta Doğu 401 · UMIT Afrika 419 ·
-KASA Doğu ve Güneydoğu Asya, Okyanusya 421 · LAB Amerika, İtalya, İberya 392 · MAC Güney ve Orta Asya, Sibirya 285.
-1. `node arac/gezi_devlet.js sirada <AD> 10` → sıradaki on devlet: bakılacak gün ve yer, veriden hesaplanan şüpheler (önce şüpheliler).
+## Bölge bölge gezi
+Emre kararı, 28 Aralık 2026: her bilgisayar bir coğrafyayı alır ve onu zaman sırasıyla gezer. Pay tek yerdedir: `arac/gezi_pay.js`.
+- **Sıra:** bölge → zaman dilimi (1281-1501 · 1501-1736 · 1736-1925 · 1925-bugün · 1281 öncesi) → `GEZI-SIRA.md` önem sırası.
+- **Zincir izle:** devleti tek başına değil, toprağın el değiştirmesiyle gez: kim aldı, kimden, hangi gün, maddesi var mı, haritada görünüyor mu.
+- **İki bölgenin sınırı:** sorunu ilk gören yazar; not açmadan önce o yer ve günde açık not var mı bakılır.
+- Osmanlı madde madde gezilir (`gezi_madde.js`), tek gezgini MAC'tir.
+
+`node arac/gezi_devlet.js ozet` (2.324 devlet): HAVVA önce İran, sonra Balkanlar ve Avrupa 471 · EMRELIC Anadolu, Kafkasya, Irak, Suriye, Arabistan 336 ·
+UMIT Mısır ve Afrika 419 · KASA Doğu ve Güneydoğu Asya, Okyanusya 421 · LAB Amerika, İtalya, İberya 392 · MAC Güney ve Orta Asya, Sibirya 285.
+1. `node arac/gezi_devlet.js sirada <AD> 10` → sıradaki on devlet: bakılacak gün ve yer, veriden hesaplanan şüpheler.
 2. Sitede o gün o yere git. Bak: rengi ve sınırı doğru mu, komşuya taşıyor mu, delik var mı, adı ve ömrü doğru mu, kronolojide
    değişim anlatılıyor mu. Emin olmak için `origin/main` verisini oku: veri doğru, harita eskiyse not açma, "koşu bekliyor" yaz.
 3. Şüpheliyse `py arac/not_ac.py --kim <AD> --gun … --enlem … --boylam … --dosya F`. Mükerrerse (çıkış 3) açma.
