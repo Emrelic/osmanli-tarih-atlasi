@@ -2726,3 +2726,9 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] Jesselton (Kota Kinabalu) 1899-1963 dilimlerinin `ingiltere` olduğu notta iddia ediliyor: ölçülmedi/dokunulmadı (#541 kapsamı dışı).
 - [ ] Çeviri: m-016234 (değişti), yeni 1878 maddesi, `kuzey-borneo` ad dilimi ve özet yenilenecek.
 
+## BORÇ — Post-it #542 Batı Yeni Gine (27.12.2026, dal postit-tur4-kaynakli; yerel commit, itilmedi)
+- [ ] 1828-1895: ada batısı boyasız bırakıldı (1828 ilanı, 1848'de Tidore'ye bağlama: IBS 160 s.2 — kâğıt üstü iddia). Emre isterse ayrı karar.
+- [ ] Merauke/Fakfak/Manokwari/Jayapura `kur:` (1898/1902) değiştirilmedi; 1895-98 alanı bölge noktalarının peteğiyle dolacak, görünüm KOŞU sonrası ölçülecek.
+- [ ] Aru-Tanimbar adaları (2 bölge noktası) hiç dönem taşımıyor (1949 sonrası da): 1895 sınır sözleşmesi kapsamı dışında, ayrı iş.
+- [ ] `neden:` metinlerindeki «1281-1923 arasında merkezî devlet yok» cümlesi 1895 sonrası dilimle birlikte okunmalı (metin değiştirilmedi).
+
