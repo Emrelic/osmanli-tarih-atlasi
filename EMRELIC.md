@@ -1,11 +1,11 @@
-# EMRELIC raporu — 27.12.2026 ~21:00 — EMRELIC 27 (yürütücü, sonnet)
+# EMRELIC devir notu — 27.12.2026 gece — eski yürütücü «/devir … [5f9c0c]» → yeni EMRELIC oturumu
 ## Yapılan (dal emrelic-postit-1227, itilmiş, uç 17d6edb55)
-- #535 (1bad71e7d, Mac ön kapı temiz) · #533 Hanoi (83de0bdee) · #532 Kalgan 26.8.1937-21.8.1945 beyanlı (17d6edb55). Son ikisinde ön kapı koşmadı.
-## Yapılmakta
-- #532 #533 #535 cevap bekliyor (yeni not alınmıyor).
+- #535 Sibirya (koşu bekliyor) · #533 Hanoi · #532 Kalgan. 17d6edb55 ön kapısını KASA ölçüyor.
+## Devralınacak
+- #532 #533 (etiket hâlâ oturum:0e69e8): cevapları oku. #532 açık: giriş günü çelişkisi 22.8/26.8. #533 açık: Hải Phòng günü.
+- Bu oturumda arka planda süreç yok (bellek yüzünden not beklemesi durdu); dosya kilitleri bırakıldı.
+- Yeni not alınmıyordu. Opus'a: #379 #380 #382 #383 #387 #388 #540.
 ## Ölçüm
-- İtilmemiş commit: 0 (tüm yerel dallar). postit-388 origin'de, main'de olmayan commit'i yok (ada8ebd5e).
-- Commit'siz dosyalı worktree: 74 / ~113 (127465 satır; çoğu incelenmedi). Silme yapılmadı.
-- Oturum emekliliği: bu oturumda arşiv aracı yok; EMRELIC 25 ARALIK ve iki eski «/devir» oturumu listede boşta, kenar çubuğundan Emre kapatmalı.
+- İtilmemiş commit 0; 74 worktree commit'siz dosyalı (incelenmedi, silinmedi). EMRELIC 25 ARALIK ve eski «/devir» oturumu kenar çubuğundan arşivlenmeli.
 ## Emre'den beklenen
 - #494 Cimma başlangıç günü, Ağdere 1992-93, isg: onayı (Kuveyt, Gazze, Golan, Kıbrıs).
