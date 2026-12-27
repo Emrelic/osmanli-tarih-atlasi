@@ -1,7 +1,7 @@
 // ARKEOLOJİ KATMANI — Misir, Nubya, Sahra, Sahra-alti Afrika (d3-misir-afrika) · ARKEOLOJI-KATMANI-SARTNAME-1018 · üretici denetim/arkeoloji_uret_1020.py · 20 Ekim 2026
 // Girdi: denetim/arastirma/d3-misir-afrika.json. Her tarih kaynaktan; orta nokta/alt sınır/tek değer beyanı ic_not_d'de. Üretilmiştir: elle düzenleme, JSON'u düzelt.
 window.OLAYLAR_ARKEOLOJI_D3_MISIR_AFRIKA = [
- { kimlik:"m-001000","toprak":true,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001000", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-000999 «Mısır (Aegyptus) Roma hâkimiyetine girdi» — Aegyptus eyaleti: Roger S. Bagnall (ed.), Roman Egypt: A History, Cambridge University Press 2021, böl. 2 «The coming of Roman rule» (cambridge.org/core/books/roman-egypt/coming-of-roman-rule/1B57599BF9EFEED6C4E5D2DCD26168DC, 13.11.2026 özet okundu): Octavianus (Augustus) Actium'dan sonra MÖ 30'da Mısır'ın denetimini aldı (MÖ 30 = astronomik -0029) [yalnız yıl teyitli; gün teyitsiz] · TDV İslâm Ansiklopedisi «Mısır» (islamansiklopedisi.org.tr/misir): Octavianus Actium'da yendi, Ptolemaios devleti düştü (yıl yok). BEYAN: zincir eyalet geneli (Aegyptus), şehre özgü kayıt yok ⇒ BEYANLI YAKLAŞIKLIK", "taraflar": ["roma-cumhuriyeti"],"toprak":true,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0029-01-01",
   "k": "fetih",
   "b": "Roma Misiri'nin basi - Octavian Iskenderiye'yi alir: Roma Mısır'ı alır (Octavian)",
