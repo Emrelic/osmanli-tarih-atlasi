@@ -2870,3 +2870,8 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #585 parantezinde ileri tarih taşıyan öteki künye adları ve «Kafkasya sırtı — yerleşim noktası yok» etiketi değiştirilmedi.
 - [ ] KASA: #581 silinen dört madde (m-011551, m-038747, m-011864, m-012159) sonrası denetle + kronoloji_sira uret + paketle + damga + çeviri.
 - [ ] TOPLU İŞ (Antigravity mutabakatı #583/#585/#586, 27.12): tek çeviri turunda ① olaylar*.js b/d çalışma dili (#583; m-012098 d: parantezi dahil; #580 ile birlikte) ② «→»/«…'den» parantezli künye adları (~50) ve «Kafkas ana sırtı · yerleşim noktası yok» etiketi (#585) ③ kalan ~117 ek okuma kartı (#586).
+
+## Post-it MAC6 (27.12.2026, dal postit-yurutucu-mac6)
+
+- [ ] #365 Caquetá–Putumayo–Napo iç şeridi (1914): beyanlı ihtilaflı boşluk kaldı (Antigravity ile mutabık öneri; A-P364-366-1). Peru fiilî idaresi (Casa Arana, La Chorrera/El Encanto) TEYİTSİZ ADAY, akademik kaynak okunmadı.
+- [ ] #366 Leticia Peru idaresi 1916-1922 için ayrı tanık okunmadı (1867-1916 Convers Pinzón 1937; 1922-1930 isg kaydı).
