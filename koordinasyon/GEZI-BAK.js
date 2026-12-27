@@ -34,7 +34,8 @@ window.geziBak = async function (t, parca, nokta) {
     for (var i = 1; i <= 15; i++) for (var j = 1; j <= 11; j++) {
       var f = harita.queryRenderedFeatures([W * i / 16, H * j / 12], { layers: liste })[0];
       if (!f) { s.push("boş"); continue; }
-      var p = f.properties, ad = p.ad || p.id || p.kid || p.v || "", kat = KATMAN[f.layer.id];
+      // Boşluk dolgusu (dolgu-b-alan) devlet kimliğini `kim` alanında taşır; o katmanda `id` yoktur.
+      var p = f.properties, ad = p.ad || p.id || p.kim || p.kid || p.v || "", kat = KATMAN[f.layer.id];
       s.push(kat ? kat + (ad && kat !== "deniz" && kat !== "OSMANLI" ? ":" + ad : "") : ad || "?");
     }
     return s;
