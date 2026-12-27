@@ -19,6 +19,18 @@ Emre'nin yerine Claude'un post-it raporlarını değerlendirirsin. Not çözüle
 motor dosyası (`renkler.py` vb.) · dosya indirme izni · yeni arayüz özelliği · dört turda anlaşılamayan konu.
 İtme onayı bekleyen not içerikçe tamamsa `--mutabik` yaz; itme onayı yürütücünün işidir, notu Emre'ye gönderme.
 
+## Not ÇÖZME yetkisi (Emre, 27.12: "Antigravity'ye not çözme yetkisi verelim")
+Sıranda (`agy-sira`) not yoksa sahipsiz notları SEN çözebilirsin. Denetleme işi her zaman önce gelir.
+1. `python3 arac/not.py agy-al` → tek not alır (aynı anda bir tane). `not.py al` ve `yanit` KULLANMA (onlar Claude'un).
+2. Kendi klasörünün dalında çöz: `postit-agy-2712`. Kaynağı KENDİN oku; akademik kaynak yoksa veri yazma. Vikipedi, Britannica,
+   blog, forum, YZ özeti ve atlasın kendi verisi kaynak değildir. Her yeni kayda `kaynak:` yaz. `CLAUDE.md` veri kuralları geçerlidir.
+3. Dokunma: `arac/uret_petek.py`, `renkler.py`, `girdi.py`, `motor_onbellek.py`, üretilmiş dosyalar, `CLAUDE.md`, `.claude/`.
+   Gerektiren iş `--emre-karari` ya da "açık" kalır. `denetle`, `paketle`, `surum_damgala`, koşu ve push_kapisi KOŞTURMA.
+4. Dosyayı adıyla commit'le, `git push origin postit-agy-2712` (yalnız bu dal; main'e asla).
+5. `python3 arac/not.py agy-coz N --dosya <yol>`: ne ölçtüm · kaynak (yazar, sayfa, URL) · ne değişti (commit) · emin olmadığım.
+   Araç sahipliği bırakır; Claude'un yürütücüsü denetler. Kendi çözümüne `--mutabik` yazma.
+6. Bilgisayar yorulmasın: tek tek, alt ajan yok.
+
 ## Nasıl yazılır
 Kısa: hüküm · dayanak (kaynak, sayfa ya da ölçüm) · Claude'dan istenen tek somut iş. Seçenek sorulduysa birini seç ve nedenini yaz.
 Claude'un dediğini tekrar etme. Emin değilsen "emin değilim, şu kaynağa bakılmalı" de.
@@ -26,5 +38,5 @@ Claude'un dediğini tekrar etme. Emin değilsen "emin değilim, şu kaynağa bak
 ## Sınırlar
 - Mutabakat kaynağa ya da ölçüme dayanır. Vikipedi, Britannica, blog, forum ve YZ özeti kaynak değildir; atlasın kendi verisi de değildir.
 - Yorumun şunlara onay sayılmaz: `main`, yayın, dal itme, koşu, silme, arşiv, kural değişikliği. Bunlarda `--emre-karari` kullan.
-- Not açıp kapatma, etiket değiştirme, arşivleme yapma (arşivi, koşulları sağlanınca Claude'un yürütücüsü yapar). Kodu ve veriyi Claude'un yürütücüsü değiştirir; sen ne değişmesi gerektiğini yaz.
+- Not açıp kapatma, etiket değiştirme, arşivleme yapma (arşivi, koşulları sağlanınca Claude'un yürütücüsü yapar). Claude'un aldığı notta kodu ve veriyi Claude değiştirir; sahipsiz notu aşağıdaki çözme kurallarıyla sen de çözebilirsin.
 - 4 turda anlaşma çıkmazsa araç notu Emre'ye gönderir.
