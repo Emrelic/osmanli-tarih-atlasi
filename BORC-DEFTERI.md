@@ -30,6 +30,9 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
+- [ ] DEVIR-2712-1 (27.12.2026, Emre kararı 26.12: koşu inişinden SONRA): yayın dalı. İniş bitince Emre'ye hatırlatılacak: origin/yayin ilk itme, Pages kaynağı main→yayin ve push_kapisi adımı birlikte; geçmiş yeniden yazımı önerilmez. Commit 5487458cd yalnız Mac'te (worktree yayin-dali-1226-3c43ce).
+- [ ] DEVIR-2712-2 (27.12.2026): elle arşivlenecek eski oturumlar (makinelerde arşiv aracı yok): HAVVA [965136] [c8dbd0] [2131e6] [b9bf55]; EMRELIC 25 ARALIK; UMIT 25/26, LAB 8/16/25/26, KASA 25; Mac'te MACAIR 26-B (araç üç kez 'canlı iş' diye reddetti).
+- [ ] DEVIR-2712-3 (27.12.2026, Emre kararı): Emre'nin yokluğunda Antigravity yorumu Emre'nin görüşü yerine geçti; bu gece ona dayanarak uygulanan kararlar sabah Emre'ye listelenecek (itme, main, yayın, silme onayı sayılmadı).
 - [ ] DEVIR-2612-3 (26.12.2026, Emre kararı bekliyor): UMIT'te locked umit-bati-afrika-1221 worktree'si (483 dosya, origin yedek dalıyla fark 0) silinsin mi?
 - [ ] DEVIR-2612-4 (26.12.2026, Emre kararı bekliyor): LAB'da lab-teyit2-1216-* dal/worktree silme izni (öneri: dallar kalsın, yalnız bitmiş worktree kalksın).
 - [ ] DEVIR-2612 (26.12.2026, MACAIR 26): tam devirde uzaktan açma KASA/HAVVA/UMIT/EMRELIC'te 'Permission denied (publickey)' (Mac'te SSH anahtarı yüklü değil). Emre: ssh-add --apple-use-keychain ~/.ssh/id_ed25519. LAB atlas dışı. UMIT 25 çevrimdışı. 19:12 ikinci deneme de başarısız: sunucu anahtarı kabul ediyor, ssh-agent boş (ssh-add -l).
