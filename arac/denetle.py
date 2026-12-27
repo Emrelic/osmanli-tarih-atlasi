@@ -4722,8 +4722,6 @@ BILINEN_AYRI = {
      "Büyükelçiler Konferansı Vilnius'u Polonya'ya bıraktı; Litvanya tanımadı"),  # no 165 PARCA: Büyükelçiler 15.3.1923 (Polonya doğu / Vilnius)
     ("Cumhuriyet'in ilanı",
      'Türkiye Cumhuriyeti ilân edildi: TBMM hükümeti Türkiye Cumhuriyeti adını aldı'),  # no 166 GORUNUM: Cumhuriyet'in ilanı
-    ('Ahlat, Meyyâfârikīn: Türkiye Büyük Millet Meclisi Hükûmeti → Türkiye Cumhuriyeti',
-     "Ahlat, Harran, Kadıköy, Meyyâfârikīn, Sart, Sis: Cumhuriyet'in ilanıyla türkiye cumhuriyeti'ne geçti"),  # no 167 PARCA: Cumhuriyet ilanı yer kırılmaları (iki küme)
     ("Kaşgar'da Doğu Türkistan İslâm Cumhuriyeti ilan edildi: Kaşgar Çin Cumhuriyeti'nden ayrıldı",
      "Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine döndü"),  # no 168 AYRI: Doğu Türkistan ilanı / çekilişi
     ("Malaya Birliği kuruldu: Federe Malay Devletleri'nin Perak, Pahang, Negeri Sembilan ve Selangor (Klang) toprakları Birliğe katıldı",
