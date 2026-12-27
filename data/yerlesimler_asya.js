@@ -1115,7 +1115,7 @@ window.YERLESIMLER_ASYA = [
 // tekrar İngiliz işgalinde kaldı, sonra 1950'ye kadar Fransız.
 { ad:"Çandernagor", tur:"liman", lat:22.8620, lon:88.3570, g:0, k:3, d:[],
   kur:"1688-01-01",
-  s:[{f:"1688-01-01", t:"1757-03-23", d:"fransa",enklav:true},{f:"1757-03-23", t:"1763-02-10", d:"ingiltere",enklav:true},{f:"1763-02-10", t:"1793-06-10", d:"fransa",enklav:true},{f:"1793-06-10", t:"1816-12-04", d:"ingiltere",enklav:true},{f:"1816-12-04",t:"1950-05-02",d:"fransa-cumhuriyet", enklav: true,kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.» (1950-05-02, yer kolu) kaynağı — Digithèque de matériaux juridiques et politiques (MJP), Université de Perpignan: 'Chandernagor, Établissements français en Inde, 1949' (https://mjp.univ-perp.fr/france/reft1949chandernagor.htm; fiilî devir 2 Mayıs 1950, imza 2 Şubat 1951, yürürlük 9 Haziran 1952); Treaty between India and France to confirm the Cession of the Territory of the Free Town of Chandernagore, Paris 2 Şubat 1951, Indian … · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1950-05-02",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
+  s:[{f:"1688-01-01", t:"1757-03-23", d:"fransiz-hindistani",enklav:true},{f:"1757-03-23", t:"1763-02-10", d:"ingiltere",enklav:true},{f:"1763-02-10", t:"1793-06-10", d:"fransiz-hindistani",enklav:true},{f:"1793-06-10", t:"1816-12-04", d:"ingiltere",enklav:true},{f:"1816-12-04",t:"1950-05-02",d:"fransiz-hindistani", enklav: true,kaynak:"#511 (27.12.2026): kimlik fransiz-hindistani yapıldı (Karaikal, Mahé, Yanam ile tek kimlik); günler DEĞİŞMEDİ, yeniden teyit edilmedi | DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.» (1950-05-02, yer kolu) kaynağı — Digithèque de matériaux juridiques et politiques (MJP), Université de Perpignan: 'Chandernagor, Établissements français en Inde, 1949' (https://mjp.univ-perp.fr/france/reft1949chandernagor.htm; fiilî devir 2 Mayıs 1950, imza 2 Şubat 1951, yürürlük 9 Haziran 1952); Treaty between India and France to confirm the Cession of the Territory of the Free Town of Chandernagore, Paris 2 Şubat 1951, Indian … · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1950-05-02",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
 
 // ORISSA: Doğu Ganga (1281-1434) ve Gacapati (1434-1568) hânedanları tek
 // "orissa" kimliğinde; ikisi de aynı krallığın hânedanlarıdır. 1568'de
@@ -1494,15 +1494,15 @@ window.YERLESIMLER_ASYA = [
 // en çok kırılan noktadır ve hepsi belgelidir.
 { ad:"Pondişeri", tur:"liman", lat:11.9340, lon:79.8300, g:1, k:3, d:[],
   kur:"1674-01-01",
-  s:[{f:"1674-01-01", t:"1693-09-06", d:"fransa",enklav:true},
+  s:[{f:"1674-01-01", t:"1693-09-06", d:"fransiz-hindistani",enklav:true},
      {f:"1693-09-06", t:"1699-09-01", d:"hollanda"},
-     {f:"1699-09-01", t:"1761-01-16", d:"fransa",enklav:true},
+     {f:"1699-09-01", t:"1761-01-16", d:"fransiz-hindistani",enklav:true},
      {f:"1761-01-16", t:"1765-01-01", d:"ingiltere",enklav:true},
-     {f:"1765-01-01", t:"1778-10-18", d:"fransa",enklav:true},
+     {f:"1765-01-01", t:"1778-10-18", d:"fransiz-hindistani",enklav:true},
      {f:"1778-10-18", t:"1785-01-01", d:"ingiltere",enklav:true},
-     {f:"1785-01-01", t:"1793-08-23", d:"fransa",enklav:true},
+     {f:"1785-01-01", t:"1793-08-23", d:"fransiz-hindistani",enklav:true},
      {f:"1793-08-23", t:"1816-12-04", d:"ingiltere",enklav:true},
-     {f:"1816-12-04",t:"1954-11-01",d:"fransa-cumhuriyet", enklav: true,kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Fransa Pondişeri, Karaikal, Mahé ve Yanam'ı fiilen Hindistan'a devreder; Pondişeri» (1954-11-01, yer kolu) kaynağı — Nehru Memorial archive, Lok Sabha Pondicherry Bill, 22 Kasım 1962; Treaty establishing De Jure Cession of French Establishments in India (1956) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1954-11-01",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
+     {f:"1816-12-04",t:"1954-11-01",d:"fransiz-hindistani", enklav: true,kaynak:"#511 (27.12.2026): kimlik fransiz-hindistani yapıldı (Karaikal, Mahé, Yanam ile tek kimlik); günler DEĞİŞMEDİ, yeniden teyit edilmedi | DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Fransa Pondişeri, Karaikal, Mahé ve Yanam'ı fiilen Hindistan'a devreder; Pondişeri» (1954-11-01, yer kolu) kaynağı — Nehru Memorial archive, Lok Sabha Pondicherry Bill, 22 Kasım 1962; Treaty establishing De Jure Cession of French Establishments in India (1956) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1954-11-01",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
 
 // Nagapatnam — Portekiz 1554, Hollanda 1658 (Hollanda Koromandel'inin
 // başkenti), İngiliz 12 Kasım 1781.
