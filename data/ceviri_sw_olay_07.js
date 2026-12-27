@@ -1,6 +1,10 @@
 /* ÇEVİRİ sw · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sw","olay",{
+"OLAYLAR_T5_1000A:1204-04-13:0":{"b": ["Kütahya chini ya utawala wa Dola ya İznik (Laskaris) — ushahidi wenye tarehe katika chanzo", "d91fa405"], "d": ["Chanzo kinaonyesha mji wa Kütahya katika tarehe hii chini ya utawala wa Dola ya İznik (Laskaris); umiliki wa awali haujawekewa tarehe katika chanzo (ramani inaonyesha kipindi cha kabla ya tarehe hii kikiwa tupu).", "bf3cfab2"]},
+"OLAYLAR_T5_1000A:1205-01-01:0":{"b": ["Ebû Bekir wa İldenizli ateka Merâga", "03faed10"], "d": ["Alâeddin Körpearslan wa Ahmedîlî alilazimika kuiachia Atabeg Ebû Bekir wa İldenizli ngome ya Merâga.", "742aae78"]},
+"OLAYLAR_T5_1000A:1206-01-01:0":{"b": ["Waseljuk waliteka Denizli na Honaz", "1053ccc8"], "d": ["Katika utawala wa pili wa I. Gıyaseddin Keyhusrev, Denizli na Honaz zilipita kwa Waseljuk (vyanzo vya Kibizanti vinasema 1196, makala ya selcuklular inasema 603/1207).", "c102dae3"]},
+"OLAYLAR_T5_1000A:1208-07-16:0":{"b": ["I. Gıyaseddin Keyhusrev aliunganisha tena Maraş na Waseljuk", "91b1544e"], "d": ["Keyhusrev alifanya msafara dhidi ya Waarmenia na kuunganisha Maraş kwenye ardhi za Seljuk.", "5ffaa2f3"]},
 "OLAYLAR_T5_1000A:1211-01-01:0":{"b": ["Kastamonu chini ya utawala wa Çobanoğulları — ushuhuda wenye tarehe katika chanzo", "10b682ba"], "d": ["Chanzo kinaonyesha mji wa Kastamonu kuwa chini ya utawala wa Çobanoğulları katika tarehe hii; umiliki wa awali haujatarehekewa katika chanzo (ramani inaonyesha kipindi cha kabla ya tarehe hii kikiwa tupu).", "fb9c7489"]},
 "OLAYLAR_T5_1000A:1214-11-02:0":{"b": ["I. Izzeddin Keykavus aliteka Sinop", "463ea2b9"], "d": ["Sultani wa Seljuk I. Izzeddin Keykavus aliteka Sinop kutoka kwa Wakomnenoi wa Trabzon.", "0a71d5c6"]},
 "OLAYLAR_T5_1000A:1222-01-01:0":{"b": ["I. Alaeddin Keykubad aliteka Kalonoros (Alaiye)", "5a4d6ac2"], "d": ["Ngome ya Kalonoros mashariki mwa Antalya ilitekwa na Waseljuk, ikajengwa upya na ikapata jina Alaiye (makala ya alanya inasema 1221).", "a00756da"]},

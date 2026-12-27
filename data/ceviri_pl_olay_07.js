@@ -1,6 +1,10 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1085-05-31:0":{"b": ["Syn Fahr ad-Dawli zajął Amid, władza Marwanidów dobiegła końca", "ecaf6b03"], "d": ["Zaim ar-Ruasa, syn Fahr ad-Dawli Ibn Dżahira, wyznaczonego przez Malikszaha, odebrał Amid Marwanidom.", "8745ce9d"]},
+"OLAYLAR_T5_1000A:1093-01-01:0":{"b": ["Tutusz zajął Diyarbekir", "469b8ebc"], "d": ["Po śmierci Malikszaha Tutusz, pretendent do sułtanatu, zajął okolice Diyarbekiru i wziął do niewoli ostatniego emira marwanidzkiego, Mansura.", "52daa285"]},
+"OLAYLAR_T5_1000A:1095-01-01:0":{"b": ["Turkmeński bej Sadr zaczął panować w Amid", "3d67b786"], "d": ["Po śmierci Tutusza turkmeński bej Sadr objął władzę w Amid; jego następca Inal założył dynastię Inalogullari.", "5fdca35c"]},
+"OLAYLAR_T5_1000A:1096-01-01:0":{"b": ["Kürboğa zajął Mosul", "462a238f"], "d": ["Emir seldżucki Kürboğa odebrał Mosul Ukajlidom. (Zu al-kada 489 / listopad 1096; przyjęto tu tylko rok.)", "5b0cd1c9"]},
 "OLAYLAR_T5_1000A:1100-01-01:0":{"b": ["Niksar pod władzą Danişmendydów — poświadczenie datowane w źródle", "81181870"], "d": ["Źródło ukazuje miasto Niksar w tej dacie pod zarządem Danişmendydów; wcześniejsze posiadanie nie jest w źródle datowane (mapa pokazuje okres przed tą datą jako pusty).", "94589db1"]},
 "OLAYLAR_T5_1000A:1102-09-18:0":{"b": ["Danişmendyda Gümüştegin Gazi zajął Malatyę", "87f1166c"], "d": ["Gümüştegin Gazi zdobył Malatyę po zakończeniu oblężenia.", "2d0e9668"]},
 "OLAYLAR_T5_1000A:1106-09-02:0":{"b": ["Kılıcarslan I przejął Malatyę", "eca366d5"], "d": ["Po śmierci Gümüştegina Kılıcarslan I przyłączył Malatyę do ziem seldżuckich po oblężeniu trwającym ponad dwa miesiące.", "69bdbc2c"]},

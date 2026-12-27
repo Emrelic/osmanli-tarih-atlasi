@@ -1746,3 +1746,6 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti).
 - KAPANDI (Drama, Nevrokop, Köstendil; 27.12, postit-opus-mac4): TDV `drama` Eylül 1383 der, Drama 1374'ten 1383-09-19'a taşındı. TDV `nevrekop` 1374-1383 aralığı verir, aralığın başı kaldı. Köstendil 1374 maddesinden çıkarıldı (kaydı 1371/1395). AÇIK: Petriç (kaynak okunmadı); Kavala: TDV `drama` 1383, atlas 1387-04-09.
 | Ç-KARDLA-1941 | 27.12 | HAVVA 27 ARALIK (post-it #496) | Almanların Kärdla'yı aldığı gün | Estonya Savaş Müzesi (esm.ee, sõjasuvi 1941, Hiiumaa) ↔ mil.hiiumaa.ee (iki yazı; biri 1943 takvim kitabına dayanıyor) | 16.10.1941 ↔ 18.10.1941 | Yalnız bu kaynaklar okundu (alt ajan, özet okuma); hakemli yayın aranmadı/okunmadı | 16.10 (kurumsal müze); veri böyle yazıldı |
+
+## Kalgan: Japon giriş günü 1937 (post-it #532, 27.12.2026)
+- FRUS 1937 III belge 521 (basın bürosundan aktarma) 22.8.1937 ↔ IMTFE kararı s.349 26.8.1937; üçüncü akademik kaynak okunamadı. Veriye 26.8 yazıldı (beyanlı). AÇIK.

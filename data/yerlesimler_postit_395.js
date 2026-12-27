@@ -24,4 +24,8 @@ window.YERLESIMLER_POSTIT_395 = [
   neden:"kur: KURULUŞ DEĞİL — HARİTADA GÖRÜNME ALT SINIRI (şırnak kalıbı): kent çok daha eskidir; kayıt yalnız Moldova'nın kuzey sınırını gerçek sınıra oturtmak için (post-it #395) eklendi.",
   s:[{f:"1991-08-27",t:"2000-12-31",d:"moldova",kaynak:"POSTIT-395: çağdaş egemenlik Moldova (künye moldova f 1991-08-27); nokta Natural Earth 10m admin-0 «Moldova» çokgeninin içinde. Yalnız modern dilim; öncesi komşu peteklere kalır."}], d:[],
   kaynak:"koordinat: yaklaşık (48.1683 K; 27.3042 D) · sahiplik: Natural Earth 10m admin-0 nokta-içinde-çokgen · POSTIT-395" },
+{ ad:"Reni", tur:"sehir", lat:45.4565, lon:28.2894, g:0, k:0, kur:"1991-08-24", kesinlik:"gun",
+  neden:"kur: KURULUŞ DEĞİL — HARİTADA GÖRÜNME ALT SINIRI (şırnak kalıbı): kent çok daha eskidir; kayıt yalnız Giurgiuleşti'nin doğusundaki Moldova-Ukrayna sınır ortayını gerçek sınıra yaklaştırmak için (post-it #395) eklendi.",
+  s:[{f:"1991-08-24",t:"2000-12-31",d:"ukrayna",kaynak:"POSTIT-395: çağdaş egemenlik Ukrayna (künye ukrayna f 1991-08-24); nokta Natural Earth 10m admin-0 «Ukraine» çokgeninin içinde. Yalnız modern dilim; öncesi komşu peteklere kalır."}], d:[],
+  kaynak:"koordinat: yaklaşık (45.4565 K; 28.2894 D) · sahiplik: Natural Earth 10m admin-0 nokta-içinde-çokgen · POSTIT-395" },
 ];
