@@ -343,7 +343,8 @@ window.YERLESIMLER_E9353F = [
 //   bölge en yakın peteğe emilir ve YANLIŞ bir devletle boyanır (§2).
 //   Sahipsiz nokta hiç değilse "burada kimse yok" diyor; noktasızlık
 //   "burada komşum var" diye YALAN söylüyor.
-{ ad:"İfe (Ile-Ife)", tur:"sehir", lat:7.467, lon:4.567, g:0, k:3,
+{ ad:"İfe (Ile-Ife)", kaynak:"Treccani, «Nigeria», treccani.it/enciclopedia/nigeria (okundu 27.12.2026): protektoralar 1914 te tek sömürge; bağımsızlık 1 Ekim 1960 · İfe nin adı bu maddede geçmiyor: bugünkü Nijerya içindeki konumdan çıkarım, BEYANLI YAKLAŞIKLIK",
+  tur:"sehir", lat:7.467, lon:4.567, g:0, k:3,
   s:[{f:"1914-01-01", t:"1960-10-01", d:"ingiliz-nijerya", kaynak:"POSTIT-333 (21 Aralık 2026): 1914-01-01 HARİTADA GÖRÜNME ALT SINIRI, İfe'nin katılış günü DEĞİL — devletler.js ingiliz-nijerya künyesi (Kuzey+Güney birleşmesi 1914-01-01); İfe'nin bu çatı içinde olduğu Güneybatı Nijerya'da 1914'te bilinen gerçektir, kaynak okunmadı. 1914 öncesi sahipsiz bırakıldı (künye yok)."},
      {f:"1960-10-01", t:"2000-12-31", d:"nijerya", kaynak:"POSTIT-333: devletler.js nijerya künyesi; komşu kayıtlarla aynı zincir"}], d:[], v:[],
   bos:"veri-yok",
@@ -516,7 +517,8 @@ window.YERLESIMLER_E9353F = [
   neden:"veri-yok — 1281-1837 arasi sahipsiz ve gerekcesi OLCULDU: TDV gabon maddesinin govdesi okundu ve somurge oncesi siyasi orgutlenme icin ACIKCA SUSUYOR (Ogooue havzasinda krallik/seflik anmiyor, Orungu'yu hic kurmuyor). Devletsiz OLDUGU soylenmiyor, bilinmedigi soyleniyor. loango kunyesi f:1550, 1281 icin karsiliksiz. DOLGU NOKTASIDIR, sehir degil." },
 
 // UBANGİ-UELE havzası — havzanın kuzey kenarı, Sudan kuşağının güneyi.
-{ ad:"Ubangi-Uele havzası", tur:"bolge", lat:3.500, lon:22.000, g:0, k:0,
+{ ad:"Ubangi-Uele havzası", kaynak:"Treccani, «Repubblica Democratica del Congo», treccani.it/enciclopedia/repubblica-democratica-del-congo (okundu 27.12.2026): 1908 de yönetim Belçika hükümetine geçti, bağımsızlık 30 Haziran 1960 · bölge dolgu noktası, havza adıyla tanıklık yok: BEYANLI YAKLAŞIKLIK; 11-15 günü künyeden",
+  tur:"bolge", lat:3.500, lon:22.000, g:0, k:0,
   s:[{f:"1908-11-15", t:"1960-06-30", d:"belcika-kongo", kaynak:"POSTIT-334 (21 Aralık 2026): bölge noktası (dolgu) Belçika Kongosu içinde; çevresi Belçika Kongosu yerleşimleriyle kapalı (Gemena, Businga, Buta, Aketi) ve içinde başka devlet/yerleşim yok — Emre kararı: tek devletle kapalı boşluk o devlete boyanır. Dönem künyeden (devletler.js belcika-kongo f:1908-11-15 t:1960-06-30); 1908 öncesi ve 1960 sonrası sahipsiz bırakıldı. Kaynak okunmadı (Vanthemsche, Belgium and the Congo, 1885–1980, CUP 2012 — sayfa yok)."}], d:[], v:[],
   bos:"veri-yok",
   neden:"veri-yok — kaynak SUSUYOR. TDV kongo-demokratik-cumhuriyeti maddesinin bu kusakta verdigi tek sey Mangbetu Kralligi (1815) — yani 1281'den 534 yil sonrasi. DOLGU NOKTASIDIR. Kuzeydeki komsulari (Yambio, Tembura, Maridi) `kabile` kovasinda; ben `veri-yok` yazdim cunku kaynagim bu havza icin KONUSMUYOR, oysa `kabile` diyebilmek icin kaynagin kabile duzeninden SOZ ETMESI gerekirdi." },

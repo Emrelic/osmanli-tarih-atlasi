@@ -4147,8 +4147,7 @@ BILINEN_AYRI = {
     #          1419 (Orta Anadolu, Karamanoğulları) — Tuna ile İç Anadolu, ayrı olaylar
     ("Babadağı ve çevresinin Osmanlı'ya geçişi — Mircea ile oğlu Mihail yenildi",
      "Torlak Kemal'in idamı — Saruhan kesin olarak Osmanlı'nın"),
-    ("Silistre ve Dobruca'nın geri alınışı — Mircea'nın ölümünden sonra",
-     "Orta Anadolu'nun geri alınışı: Kayseri ve Kırşehir"),
+    # 🗑 SİLİNDİ 27 Ara 2026 — ÖLÜ İSTİSNA: Silistre/Dobruca 1419 ↔ Kayseri-Kırşehir 1419 çifti artık ötmüyor.
     # ⭐ "AYNI YIL İŞARETİ + 'HANEDAN X KRALLIĞI KURDU' KALIBI" — 1 Ekim 2026,
     # koordinatör (YILDIRIM BAYEZIT). Gece yazılan 1574 kronoloji maddesi
     # tavanı 114 → 115 yaptı; doğan çift YANLIŞ POZİTİF.

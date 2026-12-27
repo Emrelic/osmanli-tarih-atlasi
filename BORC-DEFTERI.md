@@ -2810,3 +2810,12 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 
 ## Post-it #567 (27.12.2026)
 - Debre (Dibra) 1395-01-01 Osmanlı başlangıcı (data/yerlesimler_ok104.js) kaynaksız; m-008985 yalnız odak_yer bağıyla taşıyor. TDV kumanova yeniden okunmadı.
+
+## MAC dalları birleştirme ve KASA ihlal düzeltmesi (27.12.2026, postit-mac-duzeltme-2712)
+- Kayıt düzeyi `kaynak:` yazıldı (14 kayıt): postit_217 ×5 (dönemlerde zaten okunmuş LZMK/Bartulović/Sobolevski atıfları), postit_249 ×3, postit_396 ×4 (abi merkez), e9353f İfe + Ubangi-Uele (Treccani «Nigeria», «Repubblica Democratica del Congo», okundu).
+- TEYİTSİZ: postit_249 noktalarının Maan'a bağını gösteren kaynak okunmadı; 1925-01-01 ve 1946-05-25 günleri Maan kaydından, teyit edilmedi. Maan kaydının 1946 dönem kaynağı Britannica (kaynak olamaz): değiştirilmeli.
+- TEYİTSİZ: postit_396 dört noktasının abi merkez bağı yalnız coğrafi yakınlık; Edirne/Svilengrad/Çirmen/Ferecik zincirleri yeniden okunmadı. 1973-06-01 günü künyeden (Treccani «Grecia» yalnız 1973'ü verir); Çirmen/Ferecik 1973 kaynağı Britannica: değiştirilmeli.
+- TEYİTSİZ: İfe ve Ubangi-Uele adları okunan maddelerde geçmiyor (konumdan çıkarım); Uele 11-15 günü künyeden.
+- TDV sayfaları 27.12'de otomatik okumaya HTTP 403 verdi: urdun, nijerya, kongo, bati-trakya bu turda OKUNAMADI.
+- Opatija ve Kraljevica kara maskesine alındı; Opatija `isg:` 1945-11-29'da yugoslavya / yugoslavya-federal diye bölündü; ölü istisna (Silistre/Kayseri) silindi.
+- Ölçülemeyen: tam `denetle`, mükerrer tavanı, 2i tek açık (Leticia 1930-08-17, bu dalların veri farkında yok) origin/main'e karşı ölçülmedi.
