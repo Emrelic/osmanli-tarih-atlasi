@@ -1,0 +1,44 @@
+# GEZİ AFRİKA 1 — Mısır ve Afrika, 1281-1501 · ADAY listesi
+
+UMIT, 28 Aralık 2026 gecesi. **Yalnız veri taraması:** `origin/main` 545d55255 verisi betikle okundu.
+Kaynak okunmadı, haritaya bakılmadı, veri değişmedi, post-it açılmadı. Aşağıdakiler **ADAY**dır, hüküm değildir.
+
+Ölçülen: dilimdeki 89 devlet kaydı; kaba coğrafî kutuyla seçilen 1.204 Afrika noktası (kutu yaklaşıktır);
+örnek günler 1281-06-01, 1350-06-01, 1420-06-01, 1500-06-01. Sahibi boyasız (`BOYALAR` dışı) nokta: 0.
+
+## A. Künyesi var, o dönemde haritada görünmüyor
+
+| # | Aday | Ölçüm | Bakılacak |
+|---|---|---|---|
+| A1 | Ammâroğulları (Trablusgarp) 1327-1401 | hiçbir nokta bu kimliği taşımıyor; `Trablus` 1281-1510 kesintisiz `hafsi` | Trablus 1327-1401 ayrı yönetim mi |
+| A2 | Tuggurt Sultanlığı (Benî Celleb) 1414-1854 | hiçbir nokta taşımıyor; `Tuggurt` 1281-1552 `zeyyani` | 1414-1552 Tuggurt'un sahibi (künye özeti: 1552'de Cezayir'e haraç) |
+| A3 | Beja Krallıkları (`beja-krallik`, 0800-) | hiçbir nokta yok | Kızıldeniz kıyısındaki beyanlı boşlukla ilişkisi (#501) |
+
+## B. Çift künye şüphesi
+
+| # | Aday | Ölçüm |
+|---|---|---|
+| B1 | `evfat` ve `ifat-sultanligi` | ikisi de 1285-1415; yalnız `ifat-sultanligi` haritada |
+| B2 | `tuareg-air` ve `agadez-sultanligi` | ikisi de 1405-1906, ikisi de haritada (3 ve 1 nokta); aynı yapı olabilir |
+
+## C. 1281'den başlatılan halk/devlet kayıtları — başlangıç sınanmalı
+
+Aşağıdakiler 1281-01-01'den beri haritada. Şüphenin dayanağı **genel bilgidir, kaynak okunmadı**.
+
+| # | Kayıt | Şüphe |
+|---|---|---|
+| C1 | `nama-orlam` (Bethanie çevresi) | Orlam kolunun bölgeye gelişi çok daha geç olmalı |
+| C2 | `mossi-vagadugu` | Vagadugu krallığının kuruluşu 1281'den sonra olabilir |
+| C3 | `herero`, `xhosa`, `tiv`, `vollayta-kralligi` | o coğrafyada 1281'de varlıkları tanıklı mı |
+| C4 | `bamum` (1394) | hanedanın kuruluşu daha geç olabilir |
+
+## D. Küçük / sistemli
+
+| # | Aday | Ölçüm |
+|---|---|---|
+| D1 | İskân öncesi ada noktaları (Funchal, São Tomé, Ribeira Grande, Georgetown) | 1350'de beyanlı boşluk noktası olarak duruyor; `kur:` yok gibi görünüyor |
+| D2 | Dönemsiz Afrika noktaları | dört örnek günde 82-83 nokta (çoğu çöl/bozkır adı: Tibesti, Hoggar, Serîr, Ogaden…); çöl sahipliği kuralıyla (CLAUDE.md, 21 Aralık) ayrıca taranmalı |
+| D3 | Somali iç bölgeleri | 1350'de onlarca nokta beyanlı boşluk; yeni künye kararı ister (#493 ile aynı türden) |
+
+## Bakılmayan
+Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
