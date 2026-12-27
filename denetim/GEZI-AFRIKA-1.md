@@ -72,5 +72,9 @@ D1'in ölçümü doğrulandı: dört adanın dördünde de `kur:` yok, iskâna k
 - **A2 Tuggurt:** okunabilen akademik metin bulunamadı (Encyclopédie berbère'de madde doğrulanamadı).
 - **C1 Nama-Orlam:** künye Nama'yı da kapsadığı için 1281 başlangıcı yalnız Orlam göçüyle çürütülemez; aday zayıf.
 
+- **E1 Cenne (TDV «Cenne», Mehmet Aykaç, c.7 s.373-374, metni okundu):** Mali kralları şehri birçok kez kuşattı,
+  alamadı; Songay 1473'te aldı. Atlas 1473-1591 Songay, öncesi beyanlı boşluk: **hata yok, not açılmadı**
+  (1281-1473 için «Mali'ye bağlı» yazılmamalı).
+
 ## Bakılmayan
 Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
