@@ -547,7 +547,11 @@ def tur(ar):
         print("⑤ --kuru: push YAPILMADI — kapı geçti.")
         return True
     print("⑤ push")
-    r = git("push", "origin", "HEAD:main", kontrol=False)
+    os.environ["ATLAS_PUSH_KAPISI"] = "1"     # MAIN KİLİDİ (arac/git-kancalar/pre-push) yalnız bu itmeyi geçirir
+    try:
+        r = git("push", "origin", "HEAD:main", kontrol=False)
+    finally:
+        os.environ.pop("ATLAS_PUSH_KAPISI", None)
     if r.returncode != 0:
         if "rejected" in r.stderr or "fetch first" in r.stderr or "non-fast-forward" in r.stderr:
             print("   reddedildi — başka biri itti; baştan.")

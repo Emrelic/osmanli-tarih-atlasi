@@ -1,10 +1,24 @@
 #!/bin/sh
-# pre-push kancası — asıl iş arac/git-kancalar/pre_push.py'de (çatışma işareti taraması).
-# Kurulum: py arac/kanca_kur.py   ·   Atlamak (bilerek): git push --no-verify
-d=$(dirname "$0")
+# pre-push kancası. Kurulum (makine başına bir kez): py arac/kanca_kur.py  → ortak .git/hooks/pre-push'a kopyalanır.
+# ① MAIN KİLİDİ (Emre, 28 Aralık 2026): origin/main'e yalnız arac/push_kapisi.py iter (ATLAS_PUSH_KAPISI=1).
+#    Python gerekmez; kaza önler, kasten atlatmayı değil. Öteki dallara dokunmaz.
+# ② Çatışma işareti taraması: çalışılan ağacın arac/git-kancalar/pre_push.py'si.
+girdi=$(cat)
+if [ "$ATLAS_PUSH_KAPISI" != "1" ]; then
+  case "$girdi" in
+    *" refs/heads/main "*)
+      echo "MAIN KİLİDİ: main'e doğrudan itme durduruldu. Dalını it; main'e yalnız push kapısı alır: arac/push_kapisi.py" >&2
+      echo "(Bunu push kapısı koşarken gördüysen: kapı güncellendi, aynı komutu bir kez daha koştur.)" >&2
+      exit 1 ;;
+  esac
+fi
+kok=$(git rev-parse --show-toplevel 2>/dev/null)
+betik="$kok/arac/git-kancalar/pre_push.py"
+[ -f "$betik" ] || exit 0
 for p in py python3 python; do
   if command -v "$p" >/dev/null 2>&1; then
-    exec "$p" "$d/pre_push.py" "$@"
+    printf '%s\n' "$girdi" | "$p" "$betik" "$@"
+    exit $?
   fi
 done
 echo "pre-push: Python bulunamadı — ÇATIŞMA İŞARETİ TARAMASI YAPILAMADI (ölçülemedi ≠ temiz)" >&2
