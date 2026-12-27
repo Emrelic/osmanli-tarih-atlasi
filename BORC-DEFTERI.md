@@ -2931,5 +2931,13 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #588: beyanlı boşluk kaldı: Rey 224-943, 1040-1042, 1194-1281; Kum 1194-1281; Kazvin 1194-1217, 1221-1253. TDV «Rey», «Kum», «Kazvin» bu turda açılmadı (Mac'ten 403).
 - **B-349 (27.12, postit-opus-mac4):** Yalu ve Tümen hatları (C) meiji-japonya adına yazılıydı; Kore kıyısı bu yüzden Japonya boyanıyordu, japon-kore yapıldı. KALAN: hatlar 1923-10-29'da bitiyor; 1923-1932 (Çin) ve 1932-1945 (Mançukuo) Kore hattı yok. Paektu kesimi (tartışmalı) ve aşağı Tümen (Rusya) hatsız. `d_sinirlar_asya.js`teki hatsız `...BILINMIYOR...` Kore kayıtları hâlâ meiji-japonya taşıyor (motor okumaz).
 - **B-392 (27.12, postit-opus-mac4):** BAE-Umman hattı eklendi (Natural Earth, bugünkü çizgi, BEYANLI). Antlaşma metinleri okunmadı. Medha ve Nahva küçük parçaları yazılmadı: kapalı halka hatta motorun 80 km koridoru taşar (motor işi, sınanmadı).
+
+## UMIT gece taraması (28 Aralık 2026)
+
+| No | Gün | Kaynak | Borç | Durum |
+|---|---|---|---|---|
+| U-2812-AFRIKA | 28.12 | denetim/GEZI-AFRIKA-1.md | Mısır+Afrika 1281-1501 adayları (A1-A3, B1-B2, C1-C4, D1-D3): teyitsiz aday; kaynak okunmadı, haritaya bakılmadı. | DENENMEDİ |
+- 28.12 UMIT: #494 Cimma giriş günü — AAU tezi (Yonas Seifu 2002) taramasında ve Treccani biyografilerinde gün çıkmadı (BULUNAMADI). #546 — TDV 403 (OKUNMADI), Obsieh tezi HAL zaman aşımı (OKUNMADI), Soulé 2011 (DENENMEDİ).
+- 28.12 UMIT #546: Alî Sabîh ve Dikhil'in 1577-1884 sahibi TEYİTSİZ (atlas hâlâ `adal` gösteriyor); okunan Soulé CFEE bölüm I ve TDV Cibuti sahibini söylemiyor. Soulé II-III. bölümlerini ben okumadım.
 | B-EKSKLAV-KOPRU-1228 | 28.12 | post-it #592 (Mac Opus) | **Dolgu, iki kopuk parça arasındaki köprüyü siliyor** (motor, `arac/dolgu.py` `_cins` + `_koridor_kirp`). Ölçüldü 1657-08-31, Koşu 1226: kapanış Gât ile Fizan arasını (yaklaşık 150-200 km) dolduruyor; köprünün iki ucu açık olduğu için `koridor` sayılıyor ve ağızlardan ağız uzunluğu kadar kırpılınca tamamı gidiyor. `enklav-bag` yalnız ağzı olmayan parçaya veriliyor. Çare önerisi: iki ayrı gövde parçasına değen parça kırpılmasın. #246'daki 3 günlük doğal yol şeridi de yok. | Emre kararı + Opus motor işi; tam koşu gerekir | AÇIK |
 - [ ] B-HAVVA-1228-525 (28.12.2026, HAVVA): p525-fr-mrt sınır hattı (Fransız Cezayiri - Moritanya, 28.11.1960-5.7.1962) tam koşudan SONRA data/d_sinirlar_postit525.js'e geri eklenecek (geometri afm-dza-mrt-1962-cezayir; 8k koşu öncesi ölçülemiyor).
