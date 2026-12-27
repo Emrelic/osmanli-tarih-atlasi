@@ -1679,3 +1679,17 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Ağdere/Martakert: ATLAS EKSİK (1991-2000 kesintisiz daglik-karabag). Geri alınış 1993-06-28: BM S/26013 (Azerbaycan bildirisi) + HRW 1994 s.35 n.79, bağımsız. Azerbaycan'ın alışı 1992-07-04: Accord 17 s.3 + report.az (ikisi de hakemli değil; akademik teyit ZAYIF). İşlenirse 2 dönem kırılması + 2 yeni madde + çeviriler gerekir. AÇIK.
 - Hocavend (nokta Martuni kasabası): atlas 1992-05-08 için kaynak bulunamadı; 1992-10-02 ilçe anlatısıdır, kasabaya uygulanmaz. Kayıt kaynağı kendine atıf yapıyor. AÇIK.
 - Yan bulgu: data/yer_yama_zend_kacar.js:150 Şuşa'yı hâlâ 1991-2000 Azerbaycan gösteriyor (index.html/girdi/denetle atfı bulunmadı). postit-260 dalı main'de; BORC B-POSTIT260-3 "dalda" notu bayat.
+
+## Tilimsan'ın Osmanlı'ya kesin geçiş yılı: 1552 / 1553 / 1555 (post-it #579, 27.12.2026)
+- Atlas kırılması ve m-011206: 1552-01-01. Aynı maddenin metni TDV `tilimsan` için «960'ta (1553)» der (alıntı önceki oturumların; bu oturumda TDV okunamadı, Cloudflare).
+- Treccani, Enciclopedia Italiana «Tlemcen» (okundu 27.12.2026): «fu dal 1555 occupata da questi ultimi».
+- Kırılma TAŞINMADI. TDV okunup 1553 doğrulanırsa Tilimsan grubunun d: kırılması ve madde birlikte taşınır. AÇIK.
+
+## Pîrî Reis'in idam yılı: 1553 sonu / 1554 (post-it #579, 27.12.2026)
+- TDV `piri-reis` alıntısı (m-011245): 960 sonları (1553 sonları). Kaldırılan m-011248: 1554 (kaynak alanı yalnız `piri-reis`). Madde 1553'te bırakıldı; yeni hakem aranmadı. AÇIK.
+
+## Kazan'ın düşüş günü (post-it #579, 27.12.2026)
+- Atlas 1552-10-02 (Jülyen); TDV `kazan-hanligi` alıntısı «15 Ekim 1552». 2 Ekim'i veren kaynak kayıtta yazılı değil. AÇIK.
+
+## Kars kalesinin 1534'te alınışı (post-it #578, 27.12.2026)
+- m-010936: «Gürcü atabegliğinden direnişsiz teslim alındı» (kaynak `kars`); m-010990 ve m-010937, TDV `kars` için «1534'te bağlanmış olması kuvvetle muhtemel, kesin katılış 1537» der ve şehrin Avşar Sevündük Han'da kaldığını yazar. TDV bu oturumda okunamadı; m-010936 DEĞİŞMEDİ. AÇIK.

@@ -51,7 +51,7 @@ window.OLAYLAR_P0055 = [
   kaynak:"sehirkoy · musa-celebi · nis", duygu:["⚔️"] },
 
 // ── ③a 1538 · Herseknovi (Castelnuovo) zaptedildi ───────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-011013","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1538-10-27", kesinlik:"yil", k:"kayip", kapsam:"ic", etiket:["toprak-kayip","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011013","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1538-10-27", kesinlik:"gun", "ic_not_578":"#578 (27.12.2026): gün Treccani EI «Castelnuovo di Cattaro»dan (27 ottobre 1538); aşağıdaki ic_not_gun ve ic_not_d'deki «gün bulunamadı / sıra verilmiyor» kaydı bununla kapandı. TDV dalmacya kaleyi Andrea Doria'nın aldığını yazar; Treccani hücumu Vincenzo Cappello'ya verir, asker çıkaran Doria'dır.", k:"kayip", kapsam:"ic", etiket:["toprak-kayip","savas","konu-askeri"],
   b:"Herseknovi (Castelnuovo) müttefiklerce zaptedildi",
   gun:"27 Ekim 1538",
   yer:"Herseknovi (Nova / Castelnuovo, bugünkü Herceg Novi)", yer_id:"Herseknovi (Herceg Novi)",

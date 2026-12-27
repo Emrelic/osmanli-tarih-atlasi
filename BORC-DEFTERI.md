@@ -2596,3 +2596,10 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [x] #493 1886 Güney Sudan / güney Etiyopya: beyanlı boşluk kalır; yeni künye açılmaz (ileride ayrı iş).
 - [x] #341 koşu numarası kuralı CLAUDE.md'ye eklendi. #346 kaynak okuyucu sürekli oturum KURAL YAPILMADI; gerektikçe Mac'ten bakılır.
 - [ ] #295 CShapes 2.0 indirme izni verildi; dosya `~/Documents/atlas-kaynaklar/cshapes/` (repoya girmez).
+
+## Post-it #576-579 (Mac yürütücüsü mac4, 27.12.2026)
+- TDV okunamadı (Cloudflare): tilimsan, kars, piri-reis, dalmacya, kazan-hanligi.
+- Silinen maddeler m-009271, m-009945, m-010767, m-011248, m-011255, m-011302; metni değişen maddelerin çevirileri yenilenmedi; denetle (D2 dahil), paketle, surum_damgala, kronoloji_sira uret koşturulmadı.
+- `node arac/kronoloji_sira.js uret`: kimliksiz iki madde (Bozcaada, İmroz) yüzünden HATA veriyor (bu dalın değişikliğinden önce de var).
+- #578: m-010766 (Bregenz 1523) yalnız ikincil kaynaklı (Vikipedi, açılamayan HLS); akademik teyit borcu.
+- Herseknovi: isg: ve m-011013 1538-10-27'ye taşındı; haritada görünmesi koşu/paket bekler.
