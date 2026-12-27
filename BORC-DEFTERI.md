@@ -2885,6 +2885,8 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-368 (27.12, postit-opus-mac4):** 1453 Kafkasya'da binme 0; ama Karaçay/Uçkulan güneyinde üç Kabartay «dili» (~42,0-42,7° D) ve Kutaisi-Gori arasında ince dikdörtgen çizgi var. Motor işi; Koşu 1226 inince yeniden bakılacak.
 - **B-391 (27.12, postit-opus-mac4):** 1965 Suudi-Katar sınır anlaşmasının metni okunmadı.
 - **B-486 (27.12, postit-opus-mac4):** tarihli etiket (`data/yer_ad_donem.js`) altı yer için dolduruldu. Kingston, Albany, Oaxaca, Meksiko, Boise ad günleri ile Jamestown, Fort Fetterman, Quivira, Pawnee köylerinin terk günleri okunmadı. Yeni dosya pakete girmedi (`paketle topla` + damga KASA'da).
+- **B-549 (27.12, postit-opus-mac4):** Çemişgezek ve Palu'nun 1450-1457 sahibi için doğrudan tanık okunmadı (Çemişgezek Akkoyunlu: Taşkıran 2020 s. 320, Osman Bey devri). Kelkit ve Kiğı'nın Akkoyunluya dönüş yılı Erzincan'dan. Şebinkarahisar'da TDV'nin 1418-1459 Karakoyunlu cümlesi hâlâ uygulanmadı. Gümüşhane 1453'te beyanlı boşluk (#375).
+- **B-587 (27.12, postit-opus-mac4):** KÖK NEDEN: `arac/dolgu.py` B dolgusunun 201,6 km şişir-büz kapanışı iki uç nokta arasında cetvel gibi kiriş bırakıyor (1071 Artvin-Iğdır-Nahçıvan). Veriyle Kars ve Dvin dolduruldu; kiriş başka kesitlerde de çıkabilir. MOTOR İŞİ: kapanış kenarı sırta/nehre/petek kenarına yaslanmalı (`MOTOR_DOLGU_DAYAMA` kapalı duruyor); motor donuk, ayrı iş. Kars 1080-1239, Ahıska 1068-1267, Dvin 1075-1236 boş.
 
 ## BORÇ — #535 Sibirya, ikinci tur (27.12.2026, dal emrelic-postit-1227)
 - [x] #535: Semipalatinsk, Krasnoyarsk, Barnaul 1918-1920 dilimleri yazıldı.
