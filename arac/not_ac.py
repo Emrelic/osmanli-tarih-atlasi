@@ -26,11 +26,13 @@ N = importlib.import_module("not")  # "not" anahtar sözcük: olağan import sat
 
 AYLAR = ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık").split()
 TOPLAM_UST = 50   # FREN (Emre 27.12: "ortalık boğulmasın"): çözüm bekleyen bütün notlar; aşılınca kimse yeni gezi notu açmaz
-# TEK SEFERLİK İZİN: {makine: (başlangıç UTC, not sayısı)}. Yalnız TOPLAM_UST'u aşar; hız freni ve makine sınırı sürer.
-# Emre, 28.12.2026: "Yalnız HAVVA, yalnız kanıtı hazır dört not; genel sınır 50'de kalır" (İran 1281-1501).
-# Emre, 28.12.2026 gece: HAVVA 4 → 20 ("sabaha kadar İran'a devam etsin"); UMIT, KASA, EMRELIC beşer not ("kaynağı okunmuş en çok 5 not").
-IZIN = {"HAVVA": ("2026-12-27T21:00:00Z", 20), "UMIT": ("2026-12-27T23:08:00Z", 5), "KASA": ("2026-12-27T23:08:00Z", 5), "EMRELIC": ("2026-12-27T23:08:00Z", 5),
-        "LAB": ("2026-12-27T23:12:00Z", 5)}   # LAB: Roma-Bizans gezisi, yalnız not açar; çözen: not.py COZEN
+# RİTİM (Emre, 28.12.2026: "tıkanmayacakları, boğulmayacakları, belli bir ritimde çalışabilecekleri sayıda post-it"):
+# {makine: aynı anda çözüm bekleyen en çok yeni not}. Kendi notunu çözdükçe yer açılır; öteki makinelerin kuyruğu onu durdurmaz.
+# Yalnız RITIM_BAS'tan beri açılan notlar sayılır (eski birikim makineyi kilitlemesin). Üst emniyet: 24 saatte en çok GUN_UST not.
+# LAB yalnız açar, çözen: not.py COZEN. Listede olmayan makine (MAC) eski frenlere tabidir.
+RITIM = {"HAVVA": 6, "KASA": 5, "EMRELIC": 5, "LAB": 4, "UMIT": 3}
+RITIM_BAS = "2026-12-27T21:00:00Z"
+GUN_UST = 20
 GEZI_UST = 20   # makine başına en çok açık gezi notu: kuyruk çözülemeyecek kadar şişmesin
 
 
@@ -101,14 +103,22 @@ def hiz(acik, simdi=None):
     return acilan, biten
 
 
-def izin_kaldi(kim, acik):
-    """TOPLAM_UST'a rağmen açılabilecek not sayısı: izin eksi o andan beri açılanlar (kapananlar da sayılır)."""
-    if kim not in IZIN:
-        return 0
-    bas, kac = IZIN[kim]
-    kapali = N.gh("/issues?labels=%s&state=closed&since=%s&per_page=100" % (N.ETIKET, bas)) or []
+def ritim(kim, acik, simdi=None):
+    """Makine şimdi not açamıyorsa sebebi, açabiliyorsa None."""
+    import datetime
+    simdi = simdi or datetime.datetime.now(datetime.timezone.utc)
+    dun = (simdi - datetime.timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
     et = "gezi:" + kim.lower()
-    return kac - sum(1 for i in acik + kapali if et in N.etiketler(i) and (i.get("created_at") or "") >= bas)
+    kendi = lambda i: et in N.etiketler(i)
+    ne_zaman = lambda i: i.get("created_at") or ""
+    bekleyen = sum(1 for i in acik if kendi(i) and ne_zaman(i) >= RITIM_BAS and N.kimde(i) in ("claude", "antigravity", "kaynak"))
+    if bekleyen >= RITIM[kim]:
+        return "RİTİM: %s için %d yeni not çözüm bekliyor (üst sınır %d). Önce onlar çözülsün; bu arada kaynak oku, aday biriktir." % (kim, bekleyen, RITIM[kim])
+    kapali = N.gh("/issues?labels=%s&state=closed&since=%s&per_page=100" % (N.ETIKET, dun)) or []
+    gun = sum(1 for i in acik + kapali if kendi(i) and ne_zaman(i) >= max(dun, RITIM_BAS))
+    if gun >= GUN_UST:
+        return "RİTİM: %s son 24 saatte %d not açtı (üst sınır %d)." % (kim, gun, GUN_UST)
+    return None
 
 
 def main():
@@ -133,20 +143,26 @@ def main():
         p.error("metin boş")
     acik = N.notlar()
     etiket = "gezi:" + a.kim.lower()
-    acilan, biten = hiz(acik)
-    if acilan >= biten + HIZ_PAY:
-        print("HIZ FRENİ: son %d saatte %d gezi notu açıldı, %d not bitti. Not açılmadı: bulguyu biriktir, geziye devam et; "
-              "çözüldükçe yer açılır." % (HIZ_SAAT, acilan, biten))
-        return 1
-    bekleyen = sum(1 for i in acik if N.kimde(i) in ("claude", "antigravity"))
-    if a.kim.upper() != "MAC" and bekleyen >= TOPLAM_UST and izin_kaldi(a.kim.upper(), acik) <= 0:
-        print("KUYRUK DOLU: %d not çözüm bekliyor (üst sınır %d). Not açılmadı: sorunu raporunda biriktir, çözme işine yardım et." % (bekleyen, TOPLAM_UST))
-        return 1
-    # Biten ve Emre'yi bekleyen not sınıra sayılmaz: çözüldükçe makine geziye devam eder.
-    say = sum(1 for i in acik if etiket in N.etiketler(i) and N.kimde(i) in ("claude", "antigravity"))
-    if say >= GEZI_UST:
-        print("%s için çözülmeyi bekleyen %d gezi notu var (üst sınır %d): yeni not açılmadı, önce onlar çözülsün." % (a.kim, say, GEZI_UST))
-        return 1
+    if a.kim.upper() in RITIM:
+        sebep = ritim(a.kim.upper(), acik)
+        if sebep:
+            print(sebep)
+            return 1
+    else:
+        acilan, biten = hiz(acik)
+        if acilan >= biten + HIZ_PAY:
+            print("HIZ FRENİ: son %d saatte %d gezi notu açıldı, %d not bitti. Not açılmadı: bulguyu biriktir, geziye devam et; "
+                  "çözüldükçe yer açılır." % (HIZ_SAAT, acilan, biten))
+            return 1
+        bekleyen = sum(1 for i in acik if N.kimde(i) in ("claude", "antigravity"))
+        if a.kim.upper() != "MAC" and bekleyen >= TOPLAM_UST:
+            print("KUYRUK DOLU: %d not çözüm bekliyor (üst sınır %d). Not açılmadı: sorunu raporunda biriktir, çözme işine yardım et." % (bekleyen, TOPLAM_UST))
+            return 1
+        # Biten ve Emre'yi bekleyen not sınıra sayılmaz: çözüldükçe makine geziye devam eder.
+        say = sum(1 for i in acik if etiket in N.etiketler(i) and N.kimde(i) in ("claude", "antigravity"))
+        if say >= GEZI_UST:
+            print("%s için çözülmeyi bekleyen %d gezi notu var (üst sınır %d): yeni not açılmadı, önce onlar çözülsün." % (a.kim, say, GEZI_UST))
+            return 1
     b = benzer(acik, a.gun, [a.boylam, a.enlem], a.yaricap)
     if b and not a.yine:
         print("BENZER AÇIK NOT VAR, açılmadı (ayrı sorunsa --yine):")
