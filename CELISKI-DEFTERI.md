@@ -1690,3 +1690,9 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
 | CE-MURZUK-1227 | 27.12 | postit-429-2 | Murzuk (Fizan) kaydı 1912-10-18→1943-01-23 tek parça italya | TDV Fizan (Kemal Kahraman, islamansiklopedisi.org.tr/fizan, Chrome ile okundu); atlas kaydı data/yerlesimler.js Murzuk (Fizan) | TDV: İtalyan girişi Ağustos 1914, sonra geri çekiliş, 1930'da Graziani yeniden işgali, 1942'ye kadar İtalyan idaresi. Atlas: 1912-10-18→1943-01-23 kesintisiz italya | ARAŞTIRILMADI (hakem bekliyor) | Veri ŞİMDİ DEĞİŞTİRİLMEDİ. postit-429-2 İdehân Murzuk, İdehân Ubârî ve Ramletü Murzuk'ta 1912-10-18→1930-01-01 aralığını beyanlı __BOSLUK__ yazdı; ana Murzuk kaydıyla farkı hakem kararına kadar açık |
+
+## postit-483 (27.12.2026)
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-BUHARA-1920-10 | 27.12 | postit-519-535-kaynakli | Buhara Halk Cumhuriyeti'nin ilan günü | TDV Buhara; Avşar, Anemon 11/2 (2023) s.1; Çetin, IJAR 10/19 (2025) s.4; Hatunoğlu, TTAD 1/1 (2016) s.122 | 6 Ekim 1920 (TDV: hanlığın ilgası; Avşar: ilan) ↔ 8 Ekim 1920 (Çetin) · Hatunoğlu: kurultay 6-8 Ekim | Üç hakemli makale okundu (TDV bu turda açılmadı); fark aynı kurultayın ilk/son günüyle açıklanabilir (yorum) | 8 Ekim korundu, beyanlı |
