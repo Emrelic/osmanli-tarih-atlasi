@@ -16,6 +16,10 @@ Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çö
 Bilgisayar sıkışıksa (boş bellek < %20, ya da < %45 iken takas > %80) `is-bekle` bir yürütücüye en çok 2 not verir; rahatlayınca
 8'e döner. Sıkışıkken yeni oturum açılmaz. Ölçüm yalnız macOS'ta; öteki makinede koordinatör gözle yapar.
 
+## Antigravity de çözer (Emre, 27.12)
+Sahipsiz notu Antigravity `agy-al` ile alıp `postit-agy-2712` dalında çözebilir; `agy-coz` ile teslim eder. Claude yürütücüsü
+"ÇÖZÜM (Claude denetlesin)" yazan notta işi baştan yapmaz: commit'i ve kaynağı denetler, doğrulayamadığını geri yazar.
+
 ## Kapalı döngü (Emre, 27 Aralık 2026: "bisiklet zinciri gibi döngüsel")
 gezgin not açar → yürütücü analiz eder, rapor yazar, düzeltir → Antigravity ölçer, itiraz eder ya da mutabık yazar →
 (Emre'ye soru varsa not onu bekler; döngü öteki notlarla sürer) → düzeltme ana dala girer → yürütücü arşivler →
