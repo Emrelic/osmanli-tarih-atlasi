@@ -1,12 +1,6 @@
-# LAB raporu — YARIM — 27.12.2026 — atlas-17 [ef823b]
-## YARIM
-**Gezide kaldığım yer:** GEZI-KRONOLOJI, yalnız veri. Sıra dosyası postit-zincir-1227 0caf97ff0, LAB satırları: okunan 58 devlet, SIRADAKİ satır 288 `latin-imparatorlugu` (ardından kalan LAB satırları; toplam 387). Hiçbir devlet `bitti` işaretlenmedi (görsel ölçülemedi), yani `~/.atlas-gezi-madde-*.txt` defterleri boş; gezi sıfırdan sayılır, ama okunan devletlerin listesi koordinasyon/LAB.md dilim raporlarında (3., 5., 6. dilim, 027d371e9, 4e5921ea7, 1ac64f8cf).
-**Notlar (taslak → durum):**
-- T-1 (yugoslavya 1929 mükerrer), T-2 (burhaneddin 1381/1382), T-3 (eflak 1821): koordinatör açtı (söylendi, numarayı görmedim).
-- K-A → #573/#574, K-B → #561: koordinatör açtı.
-- T-6 (macaristan 1527-01-01 + macaristan-habsburg + dogu-macar üçlüsü) ve T-7 (moskova 1325/1328): AÇILDI MI BİLMİYORUM; taslak olarak LAB.md'de duruyor.
-- K-C (başlıkta "zayıf kaynak"/Britannica/Wikipedia çalışma dili): AÇILMADI; karar koordinatörde.
-- T-4 (yugoslavya "detay yok"): zayıf, açılması önerilmedi.
-**İtilmemiş commit: 0.** Dosya değiştirmedim; ana checkout'taki commit'siz denetim/VERITABANI-GECISI-ANALIZ-2112.md benim değil. Çalışma kopyaları scratchpad'de (zc, om; silinebilir, repoda değil). Süren süreç yok, tarayıcı sekmesi kapalı.
-**Emre'den beklenen:** atlas-17 arşivi; C:\atlas\.claude\worktrees\lab-teyit2-3r elle silinsin; GitHub token yenilenmesi (not_ac 401).
-**Ölçülemeyen:** görsel kalemlerin hepsi (site donuyor); NOT-6 (Güney Ontario) altlık kapalıyken bakılmadı.
+# LAB raporu — 27.12.2026 — atlas-17 [ef823b] — borç dalı itildi
+① `lab-borc-1227` ŞİMDİ origin'de: 9d7d56c8f (taban origin/main 165e8b6f5), Emre onayıyla itildi, main'e değil. İçerik: borç 2679 (olaylar_ek5.js Bozcaada/İmroz kimlik m-272006/7) + 2441 (devletler.js 14 tırnaklı {"id"} → tırnaksız, DEVLETLER dizisi birebir aynı). 2720 (m-009114) ana dalda zaten yok. Push kapısı --kuru: denetle 0, denetle_yayin 0 (taban a39fecea2).
+   #552/#580: itilmedi, YEREL dal worktree-lab-duzelt-1227-b, commit 28b8e199e (taban 2e89e40a1), worktree C:\atlas\.claude\worktrees\lab-duzelt-1227 (kaldırılmadı). Antigravity reddedilirse bu alınır; eski tabandır, yeniden kurulması gerekir.
+② Emre'den beklenen onay: şu an ekranımda bekleyen onay YOK. Beklenen (onay değil iş): atlas-17 arşivi; C:\atlas\.claude\worktrees\lab-teyit2-3r elle silinsin; GitHub token yenileme.
+③ Emekli etme: bende archive_session aracı yok; LAB 25 dahil başka oturumu emekli edemedim. Bu oturumu da kendim arşivleyemem.
+Açık borç payı: 2624 (ölü yama ölçümü, başlamadım). 2737: ölçüldü, METİN DEĞİŞMEDİ: Batı Yeni Gine'de 8 yerleşimin `neden:` metni "1281-1923 arasında merkezî devlet kaydı yoktur" diyor, `s:` ise 1895-07-20'den hollanda-dogu-hint taşıyor (Aru-Tanimbar 2 nokta `s:` boş). Yeni tarih iddiası yazmak kaynak ister; karar sende.
