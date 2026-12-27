@@ -825,4 +825,6 @@ GIRDI_DOSYALARI = [
     # POSTIT-423 (27 Aralik 2026): Ekvador dogusu (Oriente) 2000 kapsam noktalari (4)
     "yerlesimler_postit_423.js",
     "yerlesimler_postit_423_co.js",
+    # POSTIT-446-452 (27 Aralik 2026, grup baltik-2000): 2000 Baltik-Iskandinav kapsama boslugu noktalari (30)
+    "yerlesimler_postit_446.js",
 ]

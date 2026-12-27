@@ -2597,3 +2597,10 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] `denetle` / `paketle` / `surum_damgala` koşturulmadı (iki yeni <script> satırı ?v damgasız). Yaslama süresi tek ölçümde 26,6 sn → 47,1 sn (gizli panel, gürültülü).
 
 - [ ] 8k-DP423-2712 (27.12.2026, postit-419-2): dp423-kolombiya-ekvador-1/-2 (2 hat x 2 gun = 4 cift) NEDENI BULUNDU: hatlarin iki yakasinda da bolgede yerlesim yoktu (Ekvador Oriente + Kolombiya Putumayo/Caqueta; 1,5N-1,5S x 77,5-74B kutusunda 0 kayit) => gövde yok => olculemedi. Ekvador yakasi yerlesimler_postit_423.js ile, Kolombiya yakasi yerlesimler_postit_423_co.js (Puerto Leguizamo, Solano) ile eklendi; kor-defter DEGISMEZ-0086 e eklenmedi. AÇIK: MAC kosusundan sonra iki hat olculuyorsa tamam; hala korse petek yetmiyor demektir (hat 14/20 km, en yakin yerlesim 67-83 km) ve defter satiri gerekir. Etkisi koşu olmadan OLCULMEDI.
+
+- [ ] #446-#452 (27.12.2026, grup baltik-2000, dal postit-446): 30 kapsama noktası eklendi; haritada MAC koşusundan sonra. denetle/paketle KOŞMADI (KASA ölçecek).
+- [ ] MOTOR (baltik-2000, #447): D-hattı kısıtı 80 km koridorla sınırlı (arac/uret_petek.py SINIR_KISIT_KM); noktasız bölgede yabancı petek koridorun ötesine taşabiliyor (Ozersk → Polonya, hattan ~100 km). Aday çare (MAC/Opus, motor dondurma kuralı): ufku ülke hattına bağlamak ya da koşudan önce modelsiz "ülke içinde en yakın aktif noktaya uzak alan" taraması. Koddan okundu, motor koşturularak DOĞRULANMADI.
+- [ ] MOTOR (baltik-2000, #450): yerleşimsiz adayı (Åland) deniz üstünden iki kıyı devleti bölüyor; deniz sınırı hattı/kuralı yok. #449/#450'de veriyle kapatıldı, genel kural yazılmadı.
+- [ ] VERİ (baltik-2000): d2000-pl-lt/pl-ru/lt-ru-2 ve lv-lt/lv-by/lt-by üçlü kavşaklarında 2-4 km'lik çakışan hat ucu var (Natural Earth ile ölçüldü); zararı küçük, düzeltilmedi (harita-2000 hat üreticisinin işi).
+- [ ] VERİ (baltik-2000): d1923-fi-se hattı 1923-10-29'da bitiyor; 2000 için Finlandiya–İsveç (Tornio) hattı yok. Ölçülmedi/düzeltilmedi.
+- [ ] KAYNAK (baltik-2000): 1921 Åland, 1945 PL-SSCB, 1920 Tartu, 1905 Karlstad metinleri OKUNMADI; sahiplik Natural Earth + künye dayanağıyla BEYANLI.
