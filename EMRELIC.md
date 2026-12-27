@@ -212,3 +212,62 @@ Koşu bekliyor listesi: ölçülmedi. Gezilmeyen: ekran görüntüsü ve sınır
 | İsa Bursa'yı aldı | gün yok ("Timur henüz Anadolu'dayken") | Keskin, sonuç bölümü, dn.53 | hakemli | "İsa Çelebi, henüz Timur'un Anadolu'da bulunduğu sırada Bursa'yı ele geçirmiştir" |
 Sonuç: Ayrılış için 3 Ağustos okunan kaynakta var, 20 Ağustos yok. Sagredo'ya göre Timur Bursa'ya Bayezid'in bir yeğenini bey koydu (aynı dipnot). Elam ile Keskin ikisi de Alexandrescu-Dersca'yı kullanıyor; tam bağımsız değil. 28.07'den İsa'nın alışına kadar şehir İsa'nın değil: #540 ile uyumlu. TDV okunmadı (403); Kastritsis kitabı açık yasal kopya olmadığı için okunmadı.
 Öneri: 1402-07-28'de İsa dilimleri dayanaksız; en azından 08-03 Timurlu işgali; İsa için yıl/ay düzeyi.
+# Tur 4 — Kuzeydoğu Borneo, Batı Yeni Gine, Kamboçya
+
+İndirilen dosyalar: `C:\Users\emrem\AppData\Local\Temp\claude\s\794703458498\scratchpad\indirilen-t4\`
+
+## 1. Kuzeydoğu Borneo (Sandakan, Tawau), 1878-1881
+
+| konu/yer | gün | bulgu | kaynak | kısa kanıt | güven |
+|---|---|---|---|---|---|
+| Brunei beratı | 1877-12-29 | Overbeck "Mihrace/yüce hükümdar" atanıyor; yetkiler egemen yetkisi, ama "devredilen" (delegate). Doğu kıyısı Sibuco'ya kadar | Belge neşri: *British North Borneo Treaties, 1877*, Commission from Sultan of Borneo (Sabah eyalet hukuk sitesi, sagc.sabah.gov.my), s.1; `sabah-brunei1877.pdf` | "sovereign rulers and which we hereby delegate to him" | resmî |
+| Sulu hibesi | 1878-01-22 | Pandassan'dan Sibuko'ya toprak üzerindeki "hak ve yetkiler" hibe; Sandakan racalığı unvanı. Yıllık ödemeli | W. H. Treacher (ilk vali), *British Borneo*, JSBRAS 20-21 / 1891, Gutenberg 27547; `treacher.html` | "a grant of his rights and powers over the territories" | resmî tanık, hakemsiz |
+| Devir mi kira mı | 1878 | Tartışmalı. Kuzey Borneo Yüksek Mahkemesi (Macaskie, 18.12.1939) yan görüşte (obiter) devir saydı; Filipin tezi (Salonga) kira diyor. Yazarın sonucu: Sulu'da en çok itibari "bakiye egemenlik" kalmış | F. E. Lobrigo, "The Sabah Question in International Law", *Philippine Yearbook of International Law*, s.89-99; `lobrigo.pdf` | "residual or nominal sovereignty ... full administration ... handed over" | akademik yıllık; hakemlilik ölçülmedi |
+| Charter ile egemenlik (hükümet) | 1882-03-13 (Charter 1881-11) | Dışişleri Bakanı Granville: Charter Kraliçe'ye egemenlik vermez; ülke Sultan'ın süzerenliğinde, yönetim şirkete devredilmiş | Hansard, HL Deb 13.03.1882 vol 267 cc716-717; `lords1882.html` | "remains under the suzerainty of the Sultan ... delegated the administrative power" | resmî |
+| Aynı konu (Başbakan) | 1882-03-17 | Gladstone: şirketin yetkileri egemenliğin özünü içerir, yerli reisin süzerenliği örtüsü altında | Hansard, HC Deb 17.03.1882 vol 267 cc1148-1230; `hansard1882.html` | "essence of Sovereignty, though covered by the Suzerainty" | resmî |
+| İspanya iddiası | 1878-07-22; 1885-03-07 | Sulu Sultanı hibeden altı ay sonra İspanya'ya teslim antlaşması imzaladı; İspanya Kuzey Borneo iddiasından 1885 Madrid Protokolü ile vazgeçti | Lobrigo, s.87; Hansard 17.03.1882 (Gorst) | "Spain recognized British sovereignty over North Borneo" | akademik + resmî |
+| Fiilî yerleşme, Sandakan | 1878 | Overbeck Sandakan, Tampassuk ve Pappar'a birer Avrupalı ve az sayıda polis bıraktı; bugünkü Sandakan'ı Pryer 1878'de kurdu | Treacher, a.g.e., s.95 civarı ve s.104; `treacher.html` | "hoisted his flag ... at Sandakan ... Tampassuk and Pappar" | resmî tanık |
+| Tawau kesimi | 1879 sonu - 1883+ | Hollanda Batu Tinagat'ta (4°19' K) bayrak çekip güneyini istedi; şirket Sibuko'ya ancak Eylül 1883'te bayrakla karşılık verdi; anlaşmazlık o sırada sürüyordu. Tawau bu enlemin güneyinde (koordinat bilgisi bendendir, kaynaktan değil) | Treacher, a.g.e., s.97-98 | "the Dutch hoisted their flag at Batu Tinagat" | resmî tanık, taraf |
+| Tawau'da 1878-81 karakolu | - | bulunamadı | - | - | - |
+
+Okunamayan: UAD Ligitan/Sipadan kararı (icj-cij.org 403, aşılmadı); Ortiz 1963 (archium.ateneo.edu 403); Michigan tezi (deepblue 403); UMS *MANU* 32(1) 2021 makalesi (bağlanılamadı).
+
+**Atlas önerisi:** 22.1.1878 - 1.11.1881 arasında Sandakan "Britanya" boyanmamalı; en doğrusu "Kuzey Borneo (Dent-Overbeck imtiyaz yönetimi; Brunei/Sulu süzerenliği)" ayrı yönetim, künyede "devir/kira tartışmalı". Tawau için 1878-81'de şirket idaresi kanıtlanmadı: Sulu (hibe kapsamında, fiilî idare beyansız yazılmasın), 1879 sonundan itibaren Hollanda (Bulungan) ile ihtilaflı notu.
+
+## 2. Batı Yeni Gine
+
+| konu/yer | gün | bulgu | kaynak | kısa kanıt | güven |
+|---|---|---|---|---|---|
+| Hollanda ilanı ve Merkus-oord (Fort Du Bus), Triton Körfezi | 1828-08-24 | İlan 141° D'ya kadar güneyde; Triton Körfezi'nde garnizonlu ilk karakol kuruldu | US Dept. of State, *International Boundary Study* 160 (1977), s.2, `ibs160.pdf`; J. Overweel, "Keep them out!", *The Great Circle* 43/1, s.19-35, `keepout.pdf` | "A proclamation in 1828 claimed for the Dutch Crown" | resmî + hakemli dergi |
+| Merkus-oord'un terki | 1835 karar, 1836 tahliye | 1835'te bırakma kararı; 1836'da Diana son kişileri aldı | Overweel, a.g.m., s.29-30 ve s.34 (görsel altı) | "In 1836 Diana picked up the last people" | hakemli dergi |
+| Tidore'ye bağlama | 1848-07-30 (gizli karar); IBS "kararname" der | 141° D batısı Tidore Sultanlığı'na tahsis edildi; sınır güneyde 141°, kuzeyde Cap Bonpland. Tidore yönetimi altında fiilen Hollanda himayesi | J. Overweel (ed.), *Topics relating to Netherlands New Guinea in Ternate Residency memoranda of transfer*, Irian Jaya Source Materials 13, 1995 (Ternate residentlerinin devir raporları neşri), `overweel.pdf`; IBS 160 s.2 | "rule of the Sultan of Tidore to all territory" | birincil neşir + resmî |
+| 1885 kararı | 1885-04 (Londra) | Nisan 1885 Londra anlaşması İngiliz-Alman sınırıdır; Hollanda sınırını belirlemez. "1885 Hollanda sınır kararı" için kaynak bulunamadı | IBS 160 s.2 | "delimited a boundary between the British and German territories" | resmî |
+| İngiliz-Hollanda sözleşmesi | 1895-05-16 (teati 20.07.1895, Lahey) | Güney kıyıda Bensbach ağzından (141°1'47.9" D) başlayan sınır; İngiliz Yeni Ginesi ile Hollanda toprağı | IBS 160 s.2-3 (metin BFSP 87, s.18-21'den) | "signed a convention on May 16, 1895" | resmî/antlaşma metni |
+| Fiilî idare, 1898 öncesi | 1836-1898 | 1898'e kadar yalnız resmen (kâğıt üstünde) Hollanda; yalnız seyrek gemi ziyaretleri; ilk hükümet karakolları Manokwari ve Fakfak | Overweel (ed.) 1995, Giriş; `overweel.pdf` | "western half of New Guinea was only formally under Dutch authority" | birincil neşir editörü (akademik) |
+| Manokwari / Fakfak ilk raporları | 1898-12-10 / 1899-01-09 | Karakolların ilk aylık raporlarının tarihleri (kuruluş günü diye okunmamalı; Manokwari yerleşimi Ekim-Kasım 1898'de inşa halindeydi) | Aynı eser, belge 3a-b | "Manokwari, 10 December 1898, by Van Oostersee" | birincil neşir |
+| Merauke | 1902 | Güneyde üçüncü karakol; 1901 ek sözleşmeyle güney doğrudan yönetime geçti | Aynı eser, Giriş | "later in 1902, in Merauke" | birincil neşir |
+| Geçerlilik algısı | 19. yy | Hak, Tidore'nin belirsiz iddiasına dayandırıldı; Avrupa iddiaları yerli halk için pek anlam taşımadı | P. Drooglever, "An Act of Free Choice: Summary", Huygens ING seminer bildirileri, s.113; `summary_afc.pdf` | "these European claims meant little to the local population" | resmî tarih özeti |
+
+**Atlas önerisi:** 1828-1898 arası egemen "Hollanda (Tidore Sultanlığı üzerinden, ismî)" yazılmalı; doğrudan sömürge boyası yalnız 1828-1836 Triton Körfezi noktasında, 1898'den Manokwari/Fakfak, 1902'den Merauke çevresinde. İç bölgeler için "fiilî idare yok" beyanı; doğu sınırı 1895 sözleşmesiyle kesin.
+
+## 3. Kamboçya 1863-1887
+
+| konu/yer | gün | bulgu | kaynak | kısa kanıt | güven |
+|---|---|---|---|---|---|
+| Himaye antlaşması | 1863-08-11 (Udong) | Fransa krala koruma verir; Fransız Resident "himaye yazılarının" uygulanmasını gözetir; yabancı konsoloslar için Fransa'ya danışılır | Antlaşma metni, Digithèque MJP (J.-P. Maury, Univ. Perpignan), md.1, 2, 4; `mjp1863.html` | "accorde sa protection à S.M. le Roi du Cambodge" | resmî metin neşri |
+| 1884 sözleşmesi | 1884-06-17 (Phnom Penh) | Kral reformları peşinen kabul eder; ülkesini yönetmeye devam eder (kısıtlarla); il merkezlerine Fransız rezidanları, Resident général | Aynı yerde metin, md.1-4, 9, 11; `mjp1863.html` | "continuera ... à gouverner ses États" | resmî metin neşri |
+| Sözleşmenin uygulanması | 1884-1891, 1897 | Hoşnutsuzluk yüzünden kısmi uygulama bile 1891'e ertelendi; 11.07.1897 kraliyet fermanıyla bakanlar kurulu Fransız Resident Supérieur başkanlığına geçti | Albay E. Diguet, *Annam et Indo-Chine française* (Paris, Challamel), s.77-79; archive.org, `annam-digu.pdf` (OCR) | "dut être ajournée jusqu'en 1891" | dönem kitabı, hakemsiz |
+| Çinhindi Birliği kararnamesi | 1887-10-17 (JORF 18.10.1887, s.4610) | Kamboçya "himaye" olarak sayılır (Cochinchina "koloni"); üstte sivil genel vali; Resident général yetkisini 17.07.1885 yasasıyla onaylanan sözleşmeden alır | Décret du 17 octobre 1887, md.1, 3, 4; MJP, `mjp-ich1887.html` | "des protectorats du Tonkin, de l'Annam et du Cambodge" | resmî |
+| 1887'de statü | 1887-10-17 | Sunuş raporu: idarî birlik sayılan ortak hizmetlerle sınırlı; her ülke özerkliğini, bütçesini ve hükümdarlarla yapılan diplomatik belgelerden doğan düzenini korur | Aynı metin, Rapport au Président de la République | "Chaque pays conservera son autonomie, son budget" | resmî |
+| Krallık adı 1887 sonrası | 1897 | Kral 1897'de de ferman imzalıyor (kararları kral imzalar, Resident karşı imzalar) | Diguet, s.78 | "décisions du conseil des ministres sont signées par le roi" (OCR'den) | hakemsiz, dolaylı |
+| Modern hakemli hukuk değerlendirmesi | - | bulunamadı / okunamadı (Cambridge JAS "Establishment of the French Protectorate over Cambodia" yalnız özet; Chandler, Osborne kitapları açık değil) | - | - | - |
+
+**Atlas önerisi:** 11.8.1863'ten 1887'ye ve sonrasında da "Kamboçya Krallığı (Fransız himayesi)" doğru; 17.10.1887 hükümdarlık/himaye statüsünü değiştirmez, yalnız "Fransız Çinhindi Birliği üyesi" etiketi eklenir (koloni boyasına çevrilmez; Cochinchina'dan ayrı tutulur). Bu maddelerin okuduğum kaynaklarında üst sınır 1887 değildir; fiilî idare sıkılaşması 1884 (hukuken) ve 1897 (uygulamada) olarak `ic_not`a yazılabilir.
+
+## Kullanılmayan / okunamayan
+
+- M. Blanchard, "L'Indochine française de 1886 à 1889" (1953): üçüncü taraf sitedeki JSTOR kopyasının izni belirsiz; indirildi (`blanchard.pdf`) ama tabloda dayanak yapılmadı.
+- OAPEN Drooglever tam kitabı: sunucu 500/503, okunamadı (yalnız resmî özet okundu).
+- 1891 İngiliz-Hollanda Borneo sınır sözleşmesi ve 1881 Charter'ın kendi metni bu turda okunmadı.
+- Charter tarihi: 1.11.1881 (Lobrigo, "geçici charter" der); Lords görüşmesinde 8.11.1881 verildi diye geçer (yayın/ilan farkı olabilir; ölçülmedi).
+
