@@ -839,4 +839,8 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_479.js",
     # POSTIT-471-473 (27 Aralik 2026, grup asya-bosluk): 2000 Sistan, Odisha-Bastar, Tibet-Himalaya kapsama noktalari (29)
     "yerlesimler_postit_471.js",
+    # POSTIT-217 (27 Aralik 2026): Fiume cevresi (Susak, Bakar, Kraljevica, Kastav, Opatija)
+    "yerlesimler_postit_217.js",
+    # POSTIT-249 (27 Aralik 2026): guney Urdun colu kapsama noktalari
+    "yerlesimler_postit_249.js",
 ]
