@@ -665,7 +665,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-eflak-1594-seyir", tur:"savas-hikayesi",
   baslik:"Eflak 1594: Mihail'in Bükreş'te isyanı ve Osmanlı'nın Eflak'ı eyalete çevirme kararı",
-  olay:["1594-11-01|Bükreş ayaklanması ve Tuna kalelerine saldırı"],
+  olay:["1594-11-01|Eflak, Boğdan ve Erdel Osmanlı'ya karşı birlikte ayaklandı"],
   kisa:"Mihail Habsburg-Erdel ittifakına katılıp 13 Kasım 1594'te Bükreş'te fiilen isyan etti, Tuna boyu yerleşimlerine saldırdı; Osmanlı Eflak'ı eyalete çevirmeye karar verdi.",
   metin:"Heper (GTTAD 2023) şunu yazar: Habsburg İmparatoru II. Rudolf 1594 başında Erdel Prensi Sigismund Báthory’yle anlaştı, anlaşma Eflak ve Boğdan’ı kapsayacak şekilde genişledi ve üç Romen prensliği Osmanlı’ya karşı birlikte hareket etmeyi kabul etti. Mihail, Erdel ve Boğdan’a elçi göndererek ortak saldırıyı önerdi; Báthory yaklaşık 4.000 seçkin Sekel askerini 45 topla Mihai Horváth ve Thury Ferenc önderliğinde Eflak’a gönderdi. Mihail 13 Kasım 1594’te Bükreş’te Osmanlı Devleti’ne karşı fiilen isyan etti ve Tuna boyunda kasaba ve köylere saldırarak halka büyük zarar verdi. Tuna hattının güvenliği tehlikeye girince Osmanlı makamları Eflak Voyvodalığı’nı doğrudan eyalete çevirdi, Satırcı Mehmed Paşa beylerbeyi atandı, Bükreş ve Târgovişte’deki kalelere ulufeli asker yazıldı; kararı uygulama görevi Ferhad Paşa’ya verildi.",
   kesinlik:"kesin",
@@ -675,7 +675,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-eflak-1594-rakam", tur:"savas-hikayesi",
   baslik:"Eflak 1594: Erdel yardımı 4.000 Sekel ve 45 top, Mihail'in İstanbul borcu 7.000 yük akçe",
-  olay:["1594-11-01|Bükreş ayaklanması ve Tuna kalelerine saldırı"],
+  olay:["1594-11-01|Eflak, Boğdan ve Erdel Osmanlı'ya karşı birlikte ayaklandı"],
   kisa:"Heper'e göre Báthory yaklaşık 4.000 Sekel askerini 45 topla Eflak'a gönderdi; Mihail'in voyvodalık için İstanbul'da harcadığı para 7.000 yük akçe (700.000.000 akçe) denir.",
   metin:"Heper (GTTAD 2023) isyanın askerî rakamı olarak yalnız şunu verir: Erdel Prensi Báthory yaklaşık 4.000 seçkin Sekel askerini 45 topla Eflak’a yolladı (Mihai Horváth ve Thury Ferenc önderliğinde). Osmanlı tarafının Eflak’taki asker sayısı, Mihail’in kendi kuvveti ve isyandaki kayıplar bu okunan bölümde yok. Başka bir rakam mali kökenlidir: Mihail’in voyvodalık makamına gelişine kadar İstanbul’da harcadığı para 7.000 yük akçe (700.000.000 akçe) idi; bir kısmını kuzeni Andronic Cantacuzino karşıladı, kalanı için İstanbul’da Rum, Yahudi ve Türk tüccarlardan borç aldı. Arama özetinde başka bir makalenin Mihail’in Sinan Paşa’ya 100.000 altın pîşkeş verdiğini ve 1595’te 100.000 kişilik bir Osmanlı ordusunun yürüdüğünü yazdığı görüldü; bu iddialar açılıp okunmadığından kullanılmadı.",
   kesinlik:"yaklaşık",

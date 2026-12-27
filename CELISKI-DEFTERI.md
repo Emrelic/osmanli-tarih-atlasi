@@ -1742,3 +1742,4 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 ## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
 - m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.
+| Ç-TIFLIS-1603 | 27.12 | postit-yurutucu-mac5 (#582) | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | İki makale cümlesi okundu; TDV bu turda okunmadı (atlastaki alıntı) | 1603 tutuldu; m-012038 yalnız Gence'ye çekildi; fark iki maddenin ic_not'unda |

@@ -2862,3 +2862,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - TDV sayfaları 27.12'de otomatik okumaya HTTP 403 verdi: urdun, nijerya, kongo, bati-trakya bu turda OKUNAMADI.
 - Opatija ve Kraljevica kara maskesine alındı; Opatija `isg:` 1945-11-29'da yugoslavya / yugoslavya-federal diye bölündü; ölü istisna (Silistre/Kayseri) silindi.
 - Ölçülemeyen: tam `denetle`, mükerrer tavanı, 2i tek açık (Leticia 1930-08-17, bu dalların veri farkında yok) origin/main'e karşı ölçülmedi.
+## BORÇ — Post-it #563/#581-#586 (27.12.2026, dal postit-yurutucu-mac5; yerel commit, itilmedi; denetle/paketle/damga/çeviri koşmadı)
+- [x] #582 Tiflis 1603 tutuldu (Bilgili 2009 s.29; Küpeli 2015 s.99 1606 der — Ç-TIFLIS-1603); a655e3fd9.
+- [ ] #586 yayın adayı kartların okur alanlarında çalışma notu taraması: 120 kart / 184 alan kalıba takılıyor (yanlış pozitif dahil); yalnız 3'ü düzeltildi.
+- [ ] #583 kronoloji b/d alanlarında 140 alan kalıba takılıyor (yanlış pozitif dahil); yalnız notta adı geçen 2'si düzeltildi.
+- [ ] #581 1594 ayaklanma günü (13 ya da 23 Kasım; Jülyen/Gregoryen) çözülmedi.
+- [ ] #585 parantezinde ileri tarih taşıyan öteki künye adları ve «Kafkasya sırtı — yerleşim noktası yok» etiketi değiştirilmedi.
+- [ ] KASA: #581 silinen dört madde (m-011551, m-038747, m-011864, m-012159) sonrası denetle + kronoloji_sira uret + paketle + damga + çeviri.
+- [ ] TOPLU İŞ (Antigravity mutabakatı #583/#585/#586, 27.12): tek çeviri turunda ① olaylar*.js b/d çalışma dili (#583; m-012098 d: parantezi dahil; #580 ile birlikte) ② «→»/«…'den» parantezli künye adları (~50) ve «Kafkas ana sırtı · yerleşim noktası yok» etiketi (#585) ③ kalan ~117 ek okuma kartı (#586).
