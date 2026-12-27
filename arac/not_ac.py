@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 N = importlib.import_module("not")  # "not" anahtar sözcük: olağan import satırı yazılamaz
 
 AYLAR = ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık").split()
+TOPLAM_UST = 100  # FREN (Emre 27.12: "ortalık boğulmasın"): çözüm bekleyen bütün notlar; aşılınca kimse yeni gezi notu açmaz
 GEZI_UST = 20   # makine başına en çok açık gezi notu: kuyruk çözülemeyecek kadar şişmesin
 
 
@@ -101,6 +102,10 @@ def main():
         p.error("metin boş")
     acik = N.notlar()
     etiket = "gezi:" + a.kim.lower()
+    bekleyen = sum(1 for i in acik if N.kimde(i) in ("claude", "antigravity"))
+    if bekleyen >= TOPLAM_UST:
+        print("KUYRUK DOLU: %d not çözüm bekliyor (üst sınır %d). Not açılmadı: sorunu raporunda biriktir, çözme işine yardım et." % (bekleyen, TOPLAM_UST))
+        return 1
     # Biten ve Emre'yi bekleyen not sınıra sayılmaz: çözüldükçe makine geziye devam eder.
     say = sum(1 for i in acik if etiket in N.etiketler(i) and N.kimde(i) in ("claude", "antigravity"))
     if say >= GEZI_UST:
