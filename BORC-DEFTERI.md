@@ -2588,3 +2588,11 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] **Göl kıyısı:** maskedeki göller hâlâ Natural Earth; İznik, Ulubat, Manyas maskede görünmüyor (NE kümesinde yok ya da eşik altında; hangisi olduğu ölçülmedi). OSM göl çokgenleri indirilmedi (izin yalnız kara dosyası içindi).
 - [ ] **Koşu inişinden sonra** `arac/kiyi_uret.py` yeniden koşturulmalı (kaydırma tablosu havuz noktalarına bağlı; ~3,5 dk). Koşturulmazsa yeni kıyı noktaları kaymaz, maske çalışır. `KOSU-YAYIN.md` zincirine henüz eklenmedi.
 - **GÖRÜNÜM DEĞİŞİKLİĞİ (Emre görsün):** z ≥ 4,4'te kıyıda devlet renginde kalın hat yerine ince gri-mavi kıyı çizgisi var; odaktaki devletin kırmızı vurgusu yakında yalnız kara sınırında görünür.
+
+## KARAR-2712 — Emre'nin 27.12.2026 post-it kararları (genel koordinatör ekranı)
+- [ ] #469 büyük göller ayrı mavi katman olarak gösterilecek (arayüz işi).
+- [ ] #470 renk kırıntısı süzgeci: KOŞUDAN SONRA ayrı iş (motor).
+- [ ] #534 `butan`/`bhutan` tekilleştirme, Gilbert-Ellice künyeleri, UNTAC `isg`: KOŞUDAN SONRA (motor `renkler.py`).
+- [x] #493 1886 Güney Sudan / güney Etiyopya: beyanlı boşluk kalır; yeni künye açılmaz (ileride ayrı iş).
+- [x] #341 koşu numarası kuralı CLAUDE.md'ye eklendi. #346 kaynak okuyucu sürekli oturum KURAL YAPILMADI; gerektikçe Mac'ten bakılır.
+- [ ] #295 CShapes 2.0 indirme izni verildi; dosya `~/Documents/atlas-kaynaklar/cshapes/` (repoya girmez).
