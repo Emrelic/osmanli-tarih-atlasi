@@ -1,11 +1,11 @@
-# EMRELIC raporu — 26 Aralık 2026 (içtima) — EMRELIC 26 [5f9c0c]
-## Yapılan (dal + commit)
-- emrelic-sinir-kaynak-1226 117e34348 (sınır kaynakları; ajan okumaları; veri değişmedi) · denetim-EMRELIC-2612 c4e0534f0 (Rusya pilotu, 19 bulgu; Emre onayıyla itildi).
+# EMRELIC raporu — 27 Aralık 2026 — /devir komutuyla koordinatör devri (bu oturum)
+## Yapılan
+Moritanya/Lübnan gün düzeltmesi (66a4a26c1) + Karabağ çelişki defteri (463188b26): ikisi de origin/main'de (ölçüldü, main 304c1891b). Karabağ araştırması bitti, veri değişmedi; Ağdere 1992-93 dönemi eksik (deftere yazılı).
 ## Yapılmakta / yarım
-- Süren iş yok. Açık: atlasla çelişen günler (Moritanya 5→10.8.1979, Lübnan 25→24.5.2000) veriye işlenmedi; Karabağ Şuşa/Fuzuli/Hocavend/Ağdere hakem kararı istiyor.
+Süren iş yok. olc: itilmemiş commit 0, python süreci 0, 114 worktree, 1 stash. Eski worktree'lerdeki commit'siz dosyalar (ceviri-1223, koşu çıktıları, 2 PDF; önceki ölçüm) sahipsiz; bitiş koşulu: Emre karar verene kadar dokunulmaz.
 ## Yapılacak
-- Yeni görev bekliyor.
+Yeni görev bekleniyor. Emekli adayı (arşiv aracım yok): "EMRELIC 25 ARALIK" [1bedf9], "/devir komutuyla koordinatör devri" [513d72]; işleri bitti mi ölçülemedi.
 ## Emre'den beklenen
-- isg: Kuveyt/Gazze/Golan/Kıbrıs onayı; oturum adı /rename; eski oturumların arşivi.
+isg: onayı (Kuveyt/Gazze/Golan/Kıbrıs); eski oturumların arşivi; bu oturumun adını "EMRELIC 26 ARALIK" yapması; Ağdere dönemi eklensin mi (öneri: hakemli kaynak bekle).
 ## Ölçülemeyen
-- Haftalık kullanım, bağlam %. Commit'siz eski worktree içerikleri (ceviri-1223 vb.) silinmedi.
+Kaynak: boş RAM 3,6/11,9 GB, CPU %6 (anlık). Remote Control ayarı doğrudan okunamadı; uzak mesaj alınıp gönderilebiliyor. main'deki paketlenmiş dosyaların yeni günü taşıdığı denetlenmedi.
