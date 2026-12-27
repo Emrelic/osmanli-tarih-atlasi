@@ -582,7 +582,7 @@ def k_agy_yanit(a):
 AGY = "agy"      # Antigravity'nin sahiplik kimliği: `oturum:agy` (Mac); kendi Antigravity'si olan makinede `oturum:agy-<ad>`
 # Kendi döngüsünü kendi yürüten makineler (Emre 27.12: "her bilgisayar kendi açtığını kendi çözsün"). Bu makinelerin
 # `gezi:<ad>` notlarını başka makinenin yürütücüsü ve Antigravity'si almaz. Makine eklenince ad buraya yazılır.
-AYRIK_MAKINELER = ("havva",)
+AYRIK_MAKINELER = ("havva", "umit", "kasa", "emrelic")
 
 
 def makine_alani(i, makine=None):

@@ -23,6 +23,12 @@ def git(*a):
                           encoding="utf-8", errors="replace")
 
 
+def bizim_eski(yol, ortak):
+    """core.hooksPath bu deponun kendi eski kanca klasörü mü? Göreli de mutlak da yazılmış olabilir (UMIT: mutlak)."""
+    d = lambda p: os.path.normcase(os.path.realpath(p))
+    return yol == ESKI_YOL or d(yol) == d(os.path.join(os.path.dirname(ortak), *ESKI_YOL.split("/")))
+
+
 def main(argv):
     ortak = git("rev-parse", "--path-format=absolute", "--git-common-dir").stdout.strip()
     if not ortak or not os.path.isfile(KAYNAK):
@@ -38,7 +44,7 @@ def main(argv):
         print("%s · %s%s" % (hedef, "KURULU, güncel" if tamam else "KURULU DEĞİL ya da eski",
                              " · core.hooksPath=%s" % yol if yol else ""))
         return 0 if tamam else 1
-    if yol and yol != ESKI_YOL:
+    if yol and not bizim_eski(yol, ortak):
         print("⚠️  core.hooksPath zaten %r — başka kanca düzeni ezilmedi. Elle karar ver." % yol)
         return 2
     if var is not None and IMZA not in var:
