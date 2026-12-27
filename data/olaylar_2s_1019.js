@@ -507,7 +507,7 @@ window.OLAYLAR_2S1019 = [
   dunya:1,
   kapsam:"ic",
   yer_id:"Soçi (Sâşe)",
-  b:"Kefe'nin teslimi ve Kırım hanının tâbiliği — Çerkezya kıyısı (Soçi, Tuapse, Maykop) gevşek himaye alanı olarak Kırım Hanlığı'na bağlandı",
+  b:"Çerkezya kıyısı (Soçi, Tuapse, Maykop) Kırım Hanlığı'nın gevşek himayesinde",
   gun:"6 Haziran 1475",
   yer:"Soçi (Sâşe), Tuapse, Maykop (Çerkezya)",
   kisiler:"Gedik Ahmed Paşa, Mengli Giray",

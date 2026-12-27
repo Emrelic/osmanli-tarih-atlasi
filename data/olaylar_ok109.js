@@ -295,15 +295,6 @@ window.OLAYLAR_OK109 = [
     kaynak: "Muzeul Național de Istorie a României — Muzeul Virtual al Unirii (mvu.ro, 'How Transilvania, Banatul, Crisana and Maramuresul got togheter') — 'On November 14, 1918, the Serbian troops occupied Timisoara, dissolved the national guards and took over the military administration and, shortly, the civilian side of Banat.' · Fransızlar: Ziua de Vest (gazete, 02.08.2024) 'la începutul lunii decembrie 1918, ele au fost urmate de cele franceze' — nitelik notu: kurumsal (devlet müzesi) + gazete; akademik kaynak BULUNAMADI"
   },
 
-  { kimlik:"m-017418","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
-    t: "1918-12-01", kesinlik:"ay", k: "isgal", etiket: ["isgal", "konu-askeri"],
-    kapsam:"dis", onem:2, b: "Romen ordusu Brașov'a (Brassó) girdi ve törenle karşılandı", yer_id:"Brassó (Braşov)",
-    gun: "Aralık 1918 (kaynak aynı olaya iki gün veriyor: 24 Kasım / 7 Aralık ve 10 Aralık)",
-    yer: "Brassó (Brașov)",
-    d: "Romen ordusu Aralık 1918'de Brașov'a girdi; şehrin Rumen önde gelenleri orduyu ve General Berthelot'yu törenle karşıladı.",
-    ic_not_d: "AY DÜZEYİ (D213) — OKUMA, seçim değil. Kaynakta iki cümle: (A) 'avea să conducă ceremonialul primirii armatei române în Braşov, avându-l în frunte pe generalul Berthelot în 24 noiembrie - 7 decembrie 1918' (24 Kasım Jülyen = 7 Aralık Gregoryen, TEK gün) · (B) 'manifestările prilejuite de intrarea triumfală a Armatei Române în Braşov pe 10 decembrie 1918'. İkisi de AYNI olayı — Romen ordusunun Brașov'a gelişi ve karşılanışını — tarihliyor: (A) 'ordunun Brașov'da karşılanma töreni', (B) 'ordunun Brașov'a zafer girişi'nin kutlamaları; ayrı bir ikinci giriş anlatılmıyor. Ayrı olay olduklarını gösteren bağımsız kaynak BULUNAMADI (aranan: Brașov kurumları, akademik makale). ⇒ 7 mi 10 mu okunamıyor, ikisinin ortak en kaba güvenli düzeyi AY (Aralık 1918). Haritadaki `isg:` 1918-12-07 (A) ile başlıyordu; P84-BRASSO-TEMESVAR-1006 yerleşim kaydını da AY düzeyine (1918-12-01, kesinlik ay) indirmeyi önerdi (KOORD diff). Bağımsız kurumsal tanık bölge düzeyinde aynı ayı veriyor: MNIR mvu.ro 'The Romanian army entered South East Transylvania at the beginning of December 1918' — şehir günü vermez, 7/10 ayrımını çözmez.",
-    kaynak: "Adevărul (gazete, S. Dan, 01.12.2015 — Şchei Aziz Nikola Kilisesi arşivine dayanarak), 'Brașovul la 1 Decembrie 1918' — (A) 'ceremonialul primirii armatei române în Braşov … în 24 noiembrie - 7 decembrie 1918' · (B) 'intrarea triumfală a Armatei Române în Braşov pe 10 decembrie 1918' — nitelik notu: gazete, ikincil; akademik ikinci kaynak BULUNAMADI"
-  },
 
   { kimlik:"m-017423","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
     t: "1918-12-19", k: "isgal", etiket: ["isgal", "konu-askeri"],
@@ -397,7 +388,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "M. Milin - D. Njegovan, 'Consiliile naționale și eliberarea Voivodinei', Analele Banatului XXII (2014), s.405 vd. (mnab.ro) · V. Neumann (haz.), Das Temeswarer Banat (De Gruyter 2023), Banat'ın 1918'de Sırp birliklerince denetime alınışı bölümü"
   },
 
-  { kimlik:"m-200197", taraflar: ["romanya-kralligi"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
+  { kimlik:"m-200197", "ic_not_572":"#572 (27.12.2026): aynı girişi anlatan m-017418 (t 1918-12-01; tek kaynağı gazete, 24 Kasım/7 Aralık ve 10 Aralık günlerini veriyordu) kaldırıldı.", taraflar: ["romanya-kralligi"], "toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", bolge:2,
     t: "1918-12-07", k: "isgal", etiket: ["isgal", "konu-askeri"],
     kapsam:"dis", b: "Romen ordusu Brassó'ya (Braşov) girdi", yer_id:"Brassó (Braşov)",
     gun: "7 Aralık 1918",
