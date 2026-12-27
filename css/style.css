@@ -4400,3 +4400,10 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
   #zamanbar button#btn-oynat { min-width: 104px; padding: 0 12px; font-size: 16px; gap: 6px; }
   #zamanbar { gap: 4px; }
 }
+
+/* post-it #560: 701-1100 px arasında yan panel açıkken #ustbar-orta tarihten dar kalıyor, tarih büyük
+   yılın yanında yarım görünüyordu. Tarihe yer ayrılır, düğme araları daralır. */
+@media (min-width: 701px) and (max-width: 1100px) {
+  #ustbar { gap: 6px; }
+  #ustbar-orta { min-width: 96px; }
+}
