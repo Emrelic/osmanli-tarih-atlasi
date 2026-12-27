@@ -2766,3 +2766,5 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 | POSTIT-MAC2-2712-8 | 27.12 | #305 | Mutabık + dogru-bulundu; arşiv otomatik kipte ENGELLENDİ, Emre onayı bekliyor. |
 | POSTIT-MAC2-2712-9 | 27.12 | #551/#556/#562/#563 | TDV Mac'ten Cloudflare 403 (betik + yerleşik tarayıcı); kaynak OKUNMADI, veri değişmedi. |
 | POSTIT-MAC2-2712-10 | 27.12 | #555/#550 | js/acilis.js ve kronoloji metni dalda; paketle yenile + surum_damgala + çeviri yenileme KASA'da. Tarayıcıda denenmedi. #560 CSS açık. |
+| POSTIT-MAC2-2712-11 | #563: Çankırı'nın Osmanlı başlangıcı 1354-08-01 dayanaksız. Okunan üç DergiPark makalesi 1392'de Kastamonu kolunun alınışını veriyor, Çankırı'nın gününü/yılını vermiyor; TDV 403. Veri değişmedi. |
+| POSTIT-MAC2-2712-12 | #556: Sûr günü çelişkisi (CELISKI-DEFTERI); Beyrut/Sayda düzeltildi. · #346: NMA sayfası da 403; iç bölge Aborijin statüsü teyitsiz, veri değişmedi. |

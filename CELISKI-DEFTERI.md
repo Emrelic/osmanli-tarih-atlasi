@@ -1709,3 +1709,12 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - TDV «Selçuklular» (maddedeki alıntı; bu turda okunmadı): 681/1282'de «Argun Han» ilan etti ve öldürttü.
 - Encyclopaedia Iranica «Argun Khan» (okundu): 1282'de tahta Ahmed Teküder geçti; Argun 11.08.1284'te tahta çıktı.
 - Durum: AÇIK. Olayın yılı ve faili için Anadolu Selçuklu üzerine ikinci akademik kaynak okunmalı. Yalnız yanlış sıfat (1282'de «taht mücadelesi galibi») çıkarıldı; tarih ve başlık değişmedi.
+
+## #551 ek (27.12.2026, ikinci kaynak okundu)
+- İ. Erdem, «İlhanlılar'da Ahmed Teküder Dönemi ve Selçuklular», AÜ DTCF Tarih Araştırmaları Dergisi 35 (2004), 103-111, dergipark.org.tr/tr/download/article-file/782492 (okundu, s.106-107): ülkeyi 1282'de Ahmed Teküder böldü; III. Keyhusrev Kongurtay'ın öldürülmesinden sonra (1284 başı) azledildi; II. Mesud 682 Zilkade sonunda (Şubat 1284) tek hükümdar oldu.
+- Karar: «Argun ilan etti» ve 1282'de «öldürttü» ifadeleri m-007677'den çıkarıldı. III. Keyhusrev'in ölüm günü ve faili hâlâ AÇIK (bu makalede yok).
+
+## #556 — Sûr'un Memlüklere geçiş günü (27.12.2026)
+- TDV sur--lubnan (atlastaki alıntı; bu turda okunmadı): 14 Temmuz 1291.
+- M. Kılıç, «Memluk Sultanı Eşref Halil ve Siyasi Faaliyetleri», Cumhuriyet Üniv. İlahiyat Fak. Dergisi XIV/1 (2010), 133-171 (PDF s.20-21), dergipark.org.tr/tr/download/article-file/221375 (okundu, s.152): 18 Cemâziyelevvel (19 Mayıs) günü gönderilen kuvvete şehir eman ile teslim oldu; 14 Temmuz aynı makalede Sayda kalesinin günüdür.
+- Durum: AÇIK. İkinci bağımsız akademik kaynak okunmadı; TDV günü korundu.
