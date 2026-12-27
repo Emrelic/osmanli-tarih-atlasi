@@ -51,5 +51,16 @@ Aşağıdakiler 1281-01-01'den beri haritada. Şüphenin dayanağı **genel bilg
 
 D1'in ölçümü doğrulandı: dört adanın dördünde de `kur:` yok, iskâna kadar `__BOSLUK__`.
 
+## F. Kaynak ve beyan bakışı (28.12, veri yine değişmedi)
+
+- **A1 güçlendi (en güçlü aday):** `devletler.js` künyesi TDV `ammarogullari--trablusgarp` alıntısını taşıyor
+  (727/1327 – 803/1401) ve kronolojide `m-023780` (kuruluş) var; ama hiçbir `yerlesimler*.js` kaydı
+  `ammarogullari` kullanmıyor. Yani madde okunuyor, haritada değişim görünmüyor. TDV sayfasını bu gece açmadım
+  (site otomatik isteği 403 ile reddediyor); dayanak künyedeki alıntıdır. Yazılmadan önce Ceneviz (1355) ve
+  Benî Mekkî arası için akademik kaynak okunmalı (web aramasında yalnız ikincil/ansiklopedi dışı sayfalar çıktı).
+- **E1, E2, E3 düzeltmesi:** bu noktalar `bos:"veri-yok"` (Cenne ayrıca `kasitli_bosluk`) taşıyor, yani
+  boşluk **beyanlıdır**. Aday olarak kalan yalnız kaynak arama işidir, veri hatası değildir.
+- **Cenne 1281-1473:** Mali'ye bağlı olup olmadığı web aramasında çelişkili çıktı; akademik kaynak okunmadı.
+
 ## Bakılmayan
 Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
