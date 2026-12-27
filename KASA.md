@@ -1,13 +1,13 @@
-# KASA raporu — 27.12 15:47 — KASA 26 ARALIK
+# KASA raporu — 27.12 17:00 — KASA 26 ARALIK
 ## Yapılan
-main: 2b2e5fc2 (demet21) · 304c1891 (404-2) · 618bfe04 (435, 453-2, 377, 383, kiyi) · 2e89e40a (gece-demet-1227; denetle 0, yayın 0). Gezi: NOT-1..14 taslak.
-## Yapılmakta / yarım
-postit-487-amerika (6deaba78f) push kapısında (py push_kapisi, worktree kapi-404-2); bitiş: origin/main güncellenince, ~16:15.
-## Yapılacak (itme onayı bekliyor)
-postit-zincir-1227 (8a7cf15e9). HAVVA 505+508+537 zinciri (itilmemişti; uç SHA bekleniyor). claude/postit-afrika-b-1221 incelenmedi. 481 (b87c3bf977) durumu ölçülmedi.
+main: 2b2e5fc2 · 304c1891 · 618bfe04 · 2e89e40a (gece-demet-1227; denetle 0, yayın 0). postit-481 main'de.
+## YARIM
+- Kapıda: postit-537-japon 51cf23ae6 (505+508+537) + postit-zincir-1227 0caf97ff0; yerel birleşim worktree kapi-404-2 (0090020d28); bitiş ~17:15.
+- Sonraki demet (kapıya girmedi): postit-yurutucu-mac, mac2 (9819824f6), mac4 (ece6fd9bf), postit-opus-mac, opus-mac3 (fa0c6fe80, main ile çatışmalı), postit-zincir-1227 (471c378cf; CLAUDE.md kuralı itmeden önce okunacak). denetle/çeviri koşmadı.
+- postit-487-amerika: ilk deneme reddedildi (3 maske dışı nokta); düzeltme ac2957f38 itilmemiş, HAVVA'da onay bekliyor.
+- Eski 404/419/425/429/432 (ve 442/446): ALINMAYACAK (404-2 main'de; ötekilerin yeni sürümleri gece demetinde, koordinatör bildirimi).
+- claude/postit-afrika-b-1221 incelenmedi. kanca-mutlak-yol: adıyla onay ister.
 ## Emre'den beklenen
-postit-zincir-1227 itme onayı · HAVVA zinciri itme onayı · kanca-mutlak-yol · KASA GitHub token (401) · eski oturumların elle arşivi [1394e1] [ffbbac] [aa9702].
-## İtilmemiş commit / süren süreç
-kapi-404-2: yalnız süren kapının 487 merge + damga commit'leri (31 "değişik" dosya satır sonu farkı). atlas-push-kmuwt2yn: kapının ölçüm ağacı. Stash 0. Süreç: push_kapisi + denetle.
+kanca kararı; eski oturumların elle arşivi [1394e1] [ffbbac] [aa9702].
 ## Ölçülemeyen
-devir.py olc içinde fetch başarısız (uzak karşılaştırma bayat olabilir); haftalık kullanım, bağlam %; açık not listesi. KASA 25 [6a24ba] açık, boşta.
+Haftalık kullanım, bağlam %.
