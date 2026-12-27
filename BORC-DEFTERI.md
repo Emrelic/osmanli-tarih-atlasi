@@ -2914,3 +2914,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #588: Tahran yazılmadı (abi merkez Rey bağını gösteren sayfa okunmadı; TDV 403). Sâve 1000-1118 beyanlı boşlukta kaldı.
 - [x] #588: Rey, Kazvin, Kum 1118-1194 Irak Selçuklu yazıldı (Küsgün s. 391).
 - [ ] #588: beyanlı boşluk kaldı: Rey 224-943, 1040-1042, 1194-1281; Kum 1194-1281; Kazvin 1194-1217, 1221-1253. TDV «Rey», «Kum», «Kazvin» bu turda açılmadı (Mac'ten 403).
+- **B-349 (27.12, postit-opus-mac4):** Yalu ve Tümen hatları (C) meiji-japonya adına yazılıydı; Kore kıyısı bu yüzden Japonya boyanıyordu, japon-kore yapıldı. KALAN: hatlar 1923-10-29'da bitiyor; 1923-1932 (Çin) ve 1932-1945 (Mançukuo) Kore hattı yok. Paektu kesimi (tartışmalı) ve aşağı Tümen (Rusya) hatsız. `d_sinirlar_asya.js`teki hatsız `...BILINMIYOR...` Kore kayıtları hâlâ meiji-japonya taşıyor (motor okumaz).
+- **B-392 (27.12, postit-opus-mac4):** BAE-Umman hattı eklendi (Natural Earth, bugünkü çizgi, BEYANLI). Antlaşma metinleri okunmadı. Medha ve Nahva küçük parçaları yazılmadı: kapalı halka hatta motorun 80 km koridoru taşar (motor işi, sınanmadı).
