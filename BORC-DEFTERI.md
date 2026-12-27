@@ -2677,3 +2677,9 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #534 ölçüm/öneri (veri değişmedi): butan↔bhutan birleştirmesi 38 elle dosyayı etkiler (devletler.js, renkler.py [motor dosyası], acilis_tablosu.js BT satırı, bolge_etiket.js, 34 ceviri_*_devlet.js); 6 kronoloji maddesi bhutan'a taşınmalı. gilbert-ellice-kolonisi: Tarawa, Banaba, Funafuti hâlâ ingiltere (kaynakla bağlanmalı). untac: yalnız uygulanmamış yer_yama_halef_1946.js'te. bima-sultanligi, mangkunegaran, luwu, buton: yerleşimde 0.
 - [ ] Yan bulgu: data/olaylar_ek5.js'te 2 kronoloji maddesi kimliksiz (kronoloji_kimlik.js; m-232335/6 verecekti, bu dalda dokunulmadı).
 
+## BORÇ — #519 Güney Kafkasya (27.12.2026, dal postit-519-535-kaynakli)
+- [ ] #519: Culfa, Ordubad, Hocavend için ayrı tanık yok; Sovyet dilimleri (1917-11-07→1991) duruyor. Şerur, Ahılkelek, Ahıska ölçülmedi.
+- [ ] #519: Transkafkasya Komiserliği dönemi (1917-11 → ilk okunan gün) Nahçıvan/Şuşa'da beyanlı boşluk; Lenkeran 1917-11-07..1918-08-04 «sovyet-rusya» teyitsiz bırakıldı.
+- [ ] #519: Araz Türk Hükûmeti, Nahçıvan Millî Şûrası, Muğan yönetimi için künye yok (öneri; açılmadı). İngiliz askerî valiliğinin (26.1.1919→) bitiş günü çelişkili: yazılmadı.
+- [ ] #519: Hasanlı tek kaynak (Şuşa 1.10.1918, Mayıs 1920); Ermeni bakışlı akademik kaynakla sınanmadı.
+
