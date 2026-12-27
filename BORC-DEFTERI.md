@@ -2721,3 +2721,8 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] Kamboçya: 1941-1946 Tayland'ın batı illerini alışı atlasta yok; 1945 Japon dönemi yok (kaynak okunmadı). Stung Treng (ve Preah Vihear kuzeyi) 1904 öncesi Siyam/Lao olabilir, veri `kamboc-kralligi` diyor (ölçülmedi).
 - [ ] Çeviri: `fransiz-cinhindi` yeni ad dilimi «Fransız Koşinşini ve himayeleri» (arayüz dilleri) yenilenecek.
 
+## BORÇ — Post-it #541 Kuzey Borneo 1878-1881 (27.12.2026, dal postit-tur4-kaynakli; yerel commit, itilmedi)
+- [ ] Tawau 22.1.1878-1.11.1881: yalnız imtiyaz belgesi; fiilî idare kanıtı bulunamadı; Hollanda'nın Batu Tinagat iddiası (Treacher) bu turda metinde yeniden bulunamadı (sayfanın bir kısmı okundu). Tawau noktasının güney kesimi 1891 sözleşmesine dek ihtilaflı.
+- [ ] Jesselton (Kota Kinabalu) 1899-1963 dilimlerinin `ingiltere` olduğu notta iddia ediliyor: ölçülmedi/dokunulmadı (#541 kapsamı dışı).
+- [ ] Çeviri: m-016234 (değişti), yeni 1878 maddesi, `kuzey-borneo` ad dilimi ve özet yenilenecek.
+
