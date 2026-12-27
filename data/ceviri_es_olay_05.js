@@ -1,6 +1,7 @@
 /* ÇEVİRİ es · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("es","olay",{
+"OLAYLAR_GEZGINLER:1554-08-10:0":{"b": ["La flota otomana combate con los portugueses en el estrecho de Ormuz", "215b54ba"], "d": ["Seydi Ali, al descender de Basora a Ormuz, libra dos combates con la flota portuguesa, es sorprendido por una tormenta y arrastra sus naves a la costa india, a Guyarat.", "d1c333b5"]},
 "OLAYLAR_GEZGINLER:1554-09-28:0":{"b": ["Seydi Ali llega al puerto de Surat, en Guyarat", "99b7c6d2"], "d": ["Seydi Ali, que perdió su flota, llega a Surat, en el Sultanato de Guyarat, y luego va a Ahmedabad; la flota queda en la costa india y él decide volver a Estambul por tierra.", "6089762d"]},
 "OLAYLAR_GEZGINLER:1555-10-15:0":{"b": ["Seydi Ali cruza Sind y el Punyab y llega a Delhi", "da11500b"], "d": ["Se ve envuelto en un enfrentamiento en Sind, llega a Delhi por Multán y Lahore; tras la muerte de Humayun Shah, obtiene permiso del nuevo soberano y se dirige a Kabul.", "7c373d2f"]},
 "OLAYLAR_GEZGINLER:1557-05-01:0":{"b": ["Seydi Ali regresa a Estambul por Samarcanda, Irán y Bagdad", "ccbf10c4"], "d": ["Desde Samarcanda, Bujará y Corasmia pasa a Jorasán y, en Mashhad y Qazvin, a la corte del shah safávida Tahmasp I, y vuelve a Estambul por Bagdad; escribe el Mir'atü'l-memalik.", "bbbe1641"]},
