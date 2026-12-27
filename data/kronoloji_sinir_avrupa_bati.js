@@ -484,7 +484,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Floransa'nın yardımıyla Treviso topraklarından geçen Francesco Novello, 21 Haziran 1390'da Padova'ya baskınla girip şehri aldı; kaleye kapanan Visconti garnizonu 27 Ağustos'ta teslim oldu ve Anziani 8 Eylül'de senyörlüğü ona yeniden verdi.",
   kaynak:"Treccani, Dizionario Biografico «Carrara, Francesco da, il Novello» · KUTU-HATALI-1015 (0083/H-0007)" },
 
-{ kimlik:"m-008995","toprak":true,  t:"1395-05-11", devlet:"milano-dukaligi", devletler:["milano-dukaligi","visconti"], sinir_id:"",
+{ kimlik:"m-008995", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-008997 «Legnano: Visconti Senyörlüğü (Milano) → Milano Dükalığı» — Treccani Enciclopedia Italiana (1933) LEGNANO «Il castello, donato a Oldrado Lampugnano da Filippo Maria Visconti» | Treccani online Legnano «nel 15° sec. si stabilirono a L. i Lampugnano» | BEYANLI YAKLAŞIKLIK: Filippo Maria Visconti Milano dükü (1412-47) · VERI-MS1-1281", "taraflar": ["milano-dukaligi", "visconti"],"toprak":true,  t:"1395-05-11", devlet:"milano-dukaligi", devletler:["milano-dukaligi","visconti"], sinir_id:"",
   b:"Gian Galeazzo Visconti Milano dükü oldu — Milano Dükalığı'nın kuruluşu", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["konu-siyasi","milano-dukaligi","visconti"],
   d:"Kral Wenzel'in beklenen tanıması 11 Mayıs 1395'te geldi; Gian Galeazzo 5 Eylül 1395'te Sant'Ambrogio'da düklük tacını giydi. Milano ile Bergamo, Brescia, Verona, Parma, Piacenza ve Valtellina'yı kapsayan Visconti senyörlüğü böylece Milano Dükalığı oldu.",
@@ -538,11 +538,6 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"1007'den beri Bamberg Piskoposluğu'nun eksklavı olan Villach, Kanal vadisi (Tarvis) ve öteki Karintiya mülkleri 1759'da İmparatoriçe Maria Theresia'ya satıldı ve Habsburg Karintiyası'na katıldı. Kaynak yalnız yılı veriyor.",
   kaynak:"villach.at «Stadtgeschichte» (Villach belediyesi)" },
 
-{ kimlik:"m-014167","toprak":true,  t:"1791-09-14", devlet:"fransa", devletler:["fransa","papalik"], sinir_id:"",
-  b:"Avignon ve Comtat Venaissin Fransa'ya katıldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Carpentras",
-  etiket:["konu-siyasi","fransa","papalik"],
-  d:"1274'ten beri Papalık toprağı olan Comtat Venaissin (başkenti 1320'den Carpentras) ile 1348'de satın alınan Avignon, 14 Eylül 1791 kararıyla Fransa'ya katıldı. Komünlerin temsilcileri birleşmeye Ağustos 1791'de karar vermişti.",
-  kaynak:"Encyclopedia.com «Comtat Venaissin» (New Catholic Encyclopedia) · APRA «L'annexion du Comtat et d'Avignon»" },
 
 { kimlik:"m-014601","toprak":true,  t:"1809-10-14", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg"], sinir_id:"",
   b:"Görz, Trieste ve Villach dairesi Fransız İlirya Eyaletleri'ne katıldı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Görz (Gorizia)",

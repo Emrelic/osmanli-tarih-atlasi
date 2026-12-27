@@ -153,7 +153,7 @@ window.EKOKUMA_D1_OSM_B2 = [
 
 { id:"sebep-sonuc-cumhuriyet-hukumet-bunalimi-28-29-ekim-1923", tur:"sebep-sonuc",
   baslik:"Cumhuriyet nasıl ilan edildi: iki günlük hükümet bunalımının çözümü",
-  olay:["1923-10-29|Cumhuriyet'in ilanı"],
+  olay:["1923-10-29|Cumhuriyet'in ilanı: Türkiye Cumhuriyeti kuruldu"],
   kisa:"Ankara'nın başkent ilanından (13 Ekim) iki hafta sonra, Fethi Okyar hükümetinin istifasıyla çıkan bunalım Çankaya'daki 28 Ekim akşamından 29 Ekim akşamına kadar anayasa değişikliğiyle çözüldü.",
   metin:"Yolcu ve Doğan'a göre TBMM 13 Ekim 1923'te Ankara'nın hükûmet merkezi olduğunu kararlaştırdı. Fethi Okyar hükümeti Ekim sonunda istifa etti, iki gün yeni hükümet kurulamadı; partinin Meclis İkinci Başkanlığı ve İçişleri adayları konusunda Mustafa Kemal ile grup arasındaki görüş ayrılığı bunalımı derinleştirdi. 28 Ekim akşamı Çankaya'daki yemekte Mustafa Kemal, devlet şeklinin cumhuriyet olmasından başka çare olmadığını söyledi; İsmet Paşa'yla Teşkilât-ı Esasiye'nin 1. maddesine 'Türkiye devletinin şekli hükümet-i cumhuriyettir' ibaresini ekleyen beş maddelik taslağı hazırladı. 29 Ekim'de önce Halk Fırkası grubunda, sonra Meclis'te kabul edildi; Mustafa Kemal yaklaşık on beş dakika sonra Cumhurbaşkanı seçildi, ilan 101 top atışıyla duyuruldu.",
   kesinlik:"kesin",
@@ -163,7 +163,7 @@ window.EKOKUMA_D1_OSM_B2 = [
 
 { id:"tartisma-rauf-orbay-cumhuriyet-demeci-1923", tur:"tartisma",
   baslik:"Rauf Orbay Cumhuriyet'e karşı mıydı? 'Gayr-i mesul zat' demeci",
-  olay:["1923-10-29|Cumhuriyet'in ilanı"],
+  olay:["1923-10-29|Cumhuriyet'in ilanı: Türkiye Cumhuriyeti kuruldu"],
   kisa:"Rauf Orbay'ın ilandan birkaç gün sonra İstanbul gazetelerine verdiği demeç Ankara'da tepki gördü; 22 Kasım 1923 Halk Fırkası oturumunda 'Cumhuriyetçiyim' dedi, ama sözlerini geri almadı.",
   metin:"Doğan'a göre Orbay, Vatan'ın başyazarı Ahmet Emin Yalman ve Tevhid-i Efkâr'ın Velid Ebuzziya ile yaptığı söyleşide (Vatan, 1 Kasım 1923) anayasa değişikliğini basından öğrendiğini, cumhuriyetin 'gayr-i mesul' kişilerce emrivaki biçimde ilan edildiğini ve halkta endişe doğurduğunu söyledi. Cebel-i Bereket Mebusu İhsan Bey'in önergesi üzerine 22 Kasım'da Halk Fırkası grubunda İsmet Paşa, Hamdullah Suphi, Yunus Nadi, Ahmet Ağaoğlu ve başkaları onu eleştirdi. Orbay 'Tekrar ediyorum ki Cumhuriyetçiyim' dedi, 'gayr-i mesul'ü danışma heyetleri için kullandığını, Ankara'dan kırgın ayrıldığını söyledi ve sözlerini geri almadı. Doğan onun cumhuriyet karşıtı değil, kendisine haber verilmediği için kırgın olduğu sonucuna varır; İsmet İnönü sonradan Abdi İpekçi'ye bu tavrın 'açık bir delile dayanmadığını' söyledi.",
   kesinlik:"tartismali",

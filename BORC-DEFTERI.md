@@ -2906,3 +2906,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 | U-2712-362 | 27.12 | #362 | 3191dae56'daki Paraguay-Brezilya-Arjantin sınır noktaları main'e hiç girmedi (yedek-mac-2112 dalında); bu turda yalnız #363'ün Puna noktaları alındı. | AÇIK |
 | U-2712-363 | 27.12 | #363 | 1899 Puna de Atacama hakem kararı metni okunmadı (C-P363-2); üç nokta komşu merkez zinciriyle, beyanlı. | OKUNMADI |
 - **B-346 (27.12, postit-opus-mac4):** Batı Çölü için NMA «About Warakurna» künyeye yazıldı. Orta ve Güney Avustralya ile Pilbara-Murchison için AIATSIS/Tindale (1974) hâlâ okunmadı.
+- [ ] MUKERRER-MADDE-1227 (27.12.2026, dal claude/mukerrer-madde-1227): EMRE'DEN BEKLENEN:  şehir şehir bölünmüş aynı olay aileleri birleştirilsin mi (çeviri bedeli). AÇIK: devlet listelerinde 235 benzer başlıklı çift okunmadı; belirsiz çiftler ve ayrıntı `denetim/MUKERRER-MADDE-1227.md`.
