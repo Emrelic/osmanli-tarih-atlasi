@@ -17,3 +17,35 @@ kaynak okunmadı, **not açılmadı**. "Şüphe" hüküm değildir; bakılacak y
 | 9 | Serbedârî | 1381-01-01 (20 yer) · 1381-04-01 Meşhed · 1386-01-01 (4 yer) | tek hanedana iki-üç ayrı son günü; yalnız Herat maddesi var | veri | TDV serbedariler; Iranica sarbadarids |
 | 10 | Serbedârî | 1337-1381 · Zerenc (Sîstan) | Sîstan Serbedârî görünüyor (hipotez: yerel Sîstan melikleri) | veri | TDV sistan; Iranica sistan |
 | 11 | (ek) Cebrî | 1417-01-01 · Lahsa, Katîf, Ukayr, Cübeyl | madde yalnız Bahreyn adalarını anlatıyor | veri (madde) | TDV cebriler |
+
+## Kaynak okuması (28.12.2026, gece). Veri DEĞİŞTİRİLMEDİ.
+
+### ⑤ Çobanlılar / Tebriz 1335-1357 — hüküm: VERİ YANLIŞ
+- Iranica, "Chobanids" (C. Melville, A. Zaryab, V/5, 496-502), https://www.iranicaonline.org/articles/chobanids-chupanids-pers/ : hanedan Azerbaycan, Arrân ve batı-orta İran'ın bir kısmını 30.11.1335'ten Melik Eşref'in 758/1357'deki ölümüne dek yönetti. Çobanlı zaferleri: Alatağ 16.7.1338, Jağatu 26.6.1340. 758/1357 ilkbahar sonunda Canı Beg girdi.
+- TDV "Celâyirliler" (M. Ürekli): Üveys Azerbaycan ve Tebriz'i 1358'de aldı.
+- Kesinlik: yıl (1357 Canı Beg, 1358 Celâyirli). Tebriz kesin; 59 yerin hangisinin Çobanlı olduğu bu kaynaklardan tek tek çıkmıyor.
+
+### ⑥ Bağdat 1393-1405 — hüküm: maddeler eksik; 1402 dolayındaki dönüş veride yok
+- TDV "Ahmed Celâyir" (F. Sümer): 1393 Timur; Ahmed, Timur Semerkant'a dönünce Bağdat'a döndü (yıl yazılmıyor); 1400 kaçtı; Timur-Yıldırım mücadelesi sırasında yeniden aldı, sonra Kara Yûsuf'a bırakmak zorunda kaldı; 1405'te yeniden tahta oturdu; 1410 öldürüldü.
+- TDV "Celâyirliler": 1405'te yeniden hâkim.
+- Kesinlik: 1405 yıl; 1394 ve 1402 dönüşleri için bu iki madde yetmez.
+
+### ⑦ Şîraz İncu → Muzafferî — hüküm: VERİ YANLIŞ (Şîraz)
+- TDV "İncûlular" (R. Kurtuluş, XXII, 280-281): İncûlular 1325'ten Şîraz ve Fars'a hâkim; 740/1340'ta Çobanlı Pîr Hüseyin Şîraz'ı yönetti; Ebû İshak bir yıl sonra geri aldı; 754/1353'te Mübârizüddin Muhammed Şîraz'ı aldı; Ebû İshak 12.5.1357'de öldürüldü. İsfahan 1353'ten sonra Muzafferîlere geçti (yıl yazılmıyor).
+- Veri: Şîraz ve çevresi 1335-12'den Muzafferî. Kesinlik: yıl (1353). 19 yerin her biri kaynakta adıyla geçmiyor.
+
+### ③ Akkoyunlu 1467/1469 — hüküm: Bağdat günü YANLIŞ; Tebriz'den ayrı
+- TDV "Uzun Hasan" (F. Sümer, XLII, 261-264): Cihan Şah 10.11.1467'de öldürüldü; Hasan Ali Merend'de Eylül 1468'de yenildi; Ebû Said 29.1.1469; Hasan Ali Nisan-Mayıs 1469'da Hemedan'da öldürüldü; Bağdat da Akkoyunlu idaresine katıldı (yıl o cümlede yok). 872/1468 Bağdat kuşatması kaldırılmıştı.
+- TDV "Akkoyunlular" (F. Sümer, II, 270-274): Kirman 1469, Bağdat 1470.
+- TDV "Tebriz": 1469'da Uzun Hasan Tebriz'i başşehir yaptı.
+- Veri: Bağdat 1469-01-01 (kaynak 1470). Hakkâri-Kotur hattı 1467-01-01: 10.11.1467 savaşından önceye düşüyor. Tebriz 1469-04-01: yıl uyuyor, gün bu kaynaklarda yok.
+
+### ⑨ Serbedârîler — hüküm: VERİ YANLIŞ (toplu başlangıç günü), son gün tutarsız
+- TDV "Serbedârîler" (E. Merçil, XXXVI, 549-550): Sebzevâr 9.9.1337; Nîşâbur 741/1340-41; Damgan, Simnân, Gürgân Togay Timur'un 1.2.1342 yenilgisinden sonra; Derviş Azîz'in Meşhed isyanı ve Tûs'u alması 1361 dolayında; 783/1381 Timur yürüdü, Hâce Ali ona tâbi olarak iktidarda kaldı; 788/1386'da öldürülmesiyle hanedan bitti.
+- Veri: 25 yer (Meşhed, Simnân, Damgan dahil) tek günde 9.9.1337'de Serbedârî; 20 yer 1381-01-01'de doğrudan Timurlu, 4 yer 1386-01-01'de. 1381-1386 tâbilik (v:) adayı.
+
+### ⑩ Sîstan (Zerenc) — hüküm: KAYNAK YETMEZ
+- TDV "Serbedârîler" en geniş sahayı Câm-Damgan, Habûşân-Türşîz diye verir; Sîstan sayılmaz. Sîstan maddesi okunmadı.
+
+### Okunmayan
+①②④⑧⑪; ⑩ için Sîstan; ⑥ için TDV "Bağdat" uzun maddesi.
