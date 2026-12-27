@@ -1,14 +1,17 @@
-# HAVVA raporu — 27.12.2026 (temiz oturuma devir) — HAVVA koordinatörü
+# HAVVA raporu — 27.12.2026 ~16:45 — HAVVA 27 ARALIK · açılış 27.12
+Koordinatör [50766e]. c5b24a'dan devralındı (teyit: süren süreç/alt ajan yok). MACAIR'e mesaj gönderilemedi: bu oturumda Remote Control kapalı.
+
 ## Yapılan
-- Gezi + #487-#538 grupları; postit-505-grup f0f743e2a · 508-grup 8069cc7a8 · 537-japon 51cf23ae6 origin'de (main'e değil).
-- Zincir 1. grup: #487 #488 #489 #514 #523 #524 #537 #538 yanıtlandı.
-## Yapılmakta / yarım (itilmemiş, Emre onayı bekliyor)
-- worktree-postit-487-amerika ac2957f38: 3 nokta kara maskesine alındı, 537 zinciri üstünde; KASA bekliyor (kapı reddetmişti).
-- havva-zincir-1227 3c1640c37 (.claude/worktrees/havva-zincir-1227): origin/postit-zincir-1227 12c474c0d + main + ac2957f38 + 1. grup düzeltmeleri. denetle koşmadı.
-## Yapılacak (temiz oturum)
-- Önce: git fetch; origin/postit-zincir-1227 84b1f2fc1'i al (is-bekle --makine HAVVA). Gezgin: GEZI-SIRA HAVVA satırları; yürütücü: 2. grup (Emre onayıyla).
-- Açık veri: #507 Banská Bystrica, #496 Kärdla, #524 Mayaguana/Acklins, #489 co-ve çift sınır; BORC-DEFTERI satırlarında.
+- Devir; 30 eski atlas Desktop oturumu arşivlendi (eski koordinatörler + notu açık listede olmayan post-it'ler).
+## Yapılmakta / yarım
+- İTİLMEDİ: worktree-postit-487-amerika ac2957f38; havva-zincir-1227 3c1640c37 (5 commit, ac2957f38'i içerir, denetle koşmadı). origin/postit-zincir-1227 (84b1f2fc1) ayrı ilerlemiş. Sahip: bu oturum; bitiş: Emre onayıyla it, SHA KASA'ya.
+- ek-okuma-alman-1214: commit'siz veri-kaynak/geoboundaries-adm0/ (135 dosya, 33 MB, indirilmiş veri); dokunulmadı.
+## Yapılacak
+- GENEL (11:09): HAVVA'ya yeni iş yok. Zincir 2. grubu Emre onayı ister.
 ## Emre'den beklenen
-- ac2957f38'in itilmesi · zincir 2. grubu · eski oturumların arşivi [965136] [c8dbd0] [2131e6] [b9bf55].
+- İki dalın itilmesi · Remote Control anahtarı · #507 Banská Bystrica (ve #496) araştırılsın mı (istek Antigravity'den, onay sayılmadı).
+- #249 (çözüldü, arşivlenmedi) ve dağıtıcı oturumu duruyor.
+- Terminal oturumları elle kapatılmalı (arşiv aracı görmüyor): [965136] [c8dbd0] [2131e6] [b9bf55] [c5b24a].
+- En az 49 Ekim tarihli eski atlas oturumu duruyor (tek tek doğrulanmadı).
 ## Ölçülemeyen
-- Haftalık kullanım HAVVA'da ölçülemiyor (koordinatör Mac'te %19 ölçtü).
+- Ekim oturumlarının işlerinin bitip bitmediği.
