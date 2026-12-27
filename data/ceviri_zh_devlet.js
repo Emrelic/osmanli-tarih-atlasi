@@ -1056,7 +1056,7 @@ Ceviri.ekle("zh","devlet",{
 "karpat-ukrayna":["喀尔巴阡乌克兰", "50030a67"],
 "kars-vanand-kralligi":["卡尔斯（瓦南德）亚美尼亚王国", "ad1fa944"],
 "kartaca":["迦太基（布匿）国", "518a1405"],
-"kartli-kralligi":["卡尔特利王国（1762年起卡尔特利—卡赫季）", "fdd8914c"],
+"kartli-kralligi":["卡尔特利王国", "9cd011a1"],
 "karya-hekatomnid":["卡里亚赫卡托姆努斯总督王朝", "80061fe5"],
 "kasance":["卡桑杰（Kasanje）王国", "ce2c2c5a"],
 "kasgar-shule":["疏勒（喀什）王国", "2c8f5b1e"],

@@ -479,11 +479,11 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"905 (1500) yılında Akkoyunlu Devleti resmen ikiye ayrıldı: Elvend'e Âmid, Azerbaycan ve Arrân; Murad'a Irakeyn, Kirman ve Fars düştü.", ic_not_d:"🔴 Bu bölünme, bir yıl sonra Şah İsmâil'in iki parçayı ayrı ayrı yenmesini mümkün kıldı — birleşik bir Akkoyunlu ordusu karşısında Safevî hareketinin başarı şansı çok daha düşük olurdu. İmparatorluk çapında bir yapı değişimi olduğu için belirli bir yere bağlanmadı.",
   kaynak:"akkoyunlular", kapsam_genis:true },
 
-{ kimlik:"m-010361","toprak":true,  t:"1501-01-01", b:"Şah İsmâil Tebriz'e girdi — Safevî Devleti kuruldu", gun:"1501", ic_not_gun:"1501 — yıl hassasiyeti · eski t 1501-04-01'in AYI kaynakta YOK (d'deki ay ifadesi (Nisan 1501) TDV'de YOK; TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular`) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"kayip",
+{ kimlik:"m-010361","toprak":true,  t:"1501-07-01", kesinlik:"ay", b:"Şah İsmâil Tebriz'e girdi — Safevî Devleti kuruldu", gun:"Temmuz–Ağustos 1501", ic_not_gun:"postit #573: 1501-01-01 -> 1501-07-01 (ay hassasiyeti, gün kaynakta yok). Sebahattin Şimşir, ATDD 6/5 (Kış 2019), s. 79 (https://dergipark.org.tr/tr/download/article-file/970144): «Temmuz – Ağustos 1501'de Şerur mevkiinde Akkoyunlu Elvend Mirza'nın da hezimete uğratılması sonucu Tebriz'in de ele geçirilmesi neticesinde Safevi Devleti kurulmuştur.» Eski d:'deki kaynaksız «Nisan 1501» düzeltildi; safevi.f, m-010368, m-024872/m-024873 ve Tebriz yerleşim kırılması (1501-07-01) ile hizalandı.", tur:"kayip",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","donum-noktasi","safevi","konu-askeri","konu-siyasi"],
   yer_id:"Tebriz",
-  d:"Nisan 1501'de Şah İsmâil, Elvend'i yenerek Tebriz'e girdi ve Safevî Devleti kuruldu. Akkoyunlu'nun başkenti ve Azerbaycan'ın merkezi elden çıktı.", ic_not_d:"🔴 AMA DEVLET BİTMEDİ: Murad'ın elindeki Irak, Fars ve Kirman on üç yıl daha Akkoyunlu idaresinde kaldı. `CLAUDE.md §3.5`: *merkezin kaybı ≠ devletin sonu* — bu ayrım yapılmazsa harita 1501'de biten bir Akkoyunlu gösterir ve yanılır.",
-  kaynak:"akkoyunlular" },
+  d:"Temmuz–Ağustos 1501'de Şah İsmâil, Şerur'da Elvend'i yenerek Tebriz'e girdi ve Safevî Devleti kuruldu. Akkoyunlu'nun başkenti ve Azerbaycan'ın merkezi elden çıktı.", ic_not_d:"🔴 AMA DEVLET BİTMEDİ: Murad'ın elindeki Irak, Fars ve Kirman on üç yıl daha Akkoyunlu idaresinde kaldı. `CLAUDE.md §3.5`: *merkezin kaybı ≠ devletin sonu* — bu ayrım yapılmazsa harita 1501'de biten bir Akkoyunlu gösterir ve yanılır.",
+  kaynak:"akkoyunlular · Sebahattin Şimşir, «Şah İsmail: Hayatı ve Şahsiyeti», Akademik Tarih ve Düşünce Dergisi 6/5 (Kış 2019), s. 79 (https://dergipark.org.tr/tr/download/article-file/970144)" },
 
 // ───────────────────────── SON ON ÜÇ YIL (1501-1514)
 

@@ -1056,7 +1056,7 @@ Ceviri.ekle("ko","devlet",{
 "karpat-ukrayna":["카르파티아 우크라이나", "50030a67"],
 "kars-vanand-kralligi":["카르스(바난드) 아르메니아 왕국", "ad1fa944"],
 "kartaca":["카르타고(포에니)국", "518a1405"],
-"kartli-kralligi":["카르틀리 왕국(1762년부터 카르틀리-카헤티)", "fdd8914c"],
+"kartli-kralligi":["카르틀리 왕국", "9cd011a1"],
 "karya-hekatomnid":["카리아 헤카톰노스 태수 왕조", "80061fe5"],
 "kasance":["카산제 왕국", "ce2c2c5a"],
 "kasgar-shule":["소륵(카슈가르) 왕국", "2c8f5b1e"],

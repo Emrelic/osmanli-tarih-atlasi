@@ -1056,7 +1056,7 @@ Ceviri.ekle("vi","devlet",{
 "karpat-ukrayna":["Ukraina Karpat", "50030a67"],
 "kars-vanand-kralligi":["Vương quốc Armenia Kars (Vanand)", "ad1fa944"],
 "kartaca":["Nhà nước Carthage (Punic)", "518a1405"],
-"kartli-kralligi":["Vương quốc Kartli (từ 1762 là Kartli–Kakheti)", "fdd8914c"],
+"kartli-kralligi":["Vương quốc Kartli", "9cd011a1"],
 "karya-hekatomnid":["Triều đại satrap Hecatomnid xứ Caria", "80061fe5"],
 "kasance":["Vương quốc Kasanje (Kasanje)", "ce2c2c5a"],
 "kasgar-shule":["Vương quốc Sơ Lặc (Kashgar)", "2c8f5b1e"],

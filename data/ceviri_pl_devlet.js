@@ -1056,7 +1056,7 @@ Ceviri.ekle("pl","devlet",{
 "karpat-ukrayna":["Ruś Zakarpacka (Ukraina Karpacka)", "50030a67"],
 "kars-vanand-kralligi":["Ormiańskie Królestwo Karsu (Vanand)", "ad1fa944"],
 "kartaca":["Państwo Kartaginy (punickie)", "518a1405"],
-"kartli-kralligi":["Królestwo Kartlii (od 1762 Kartlia-Kachetia)", "fdd8914c"],
+"kartli-kralligi":["Królestwo Kartlii", "9cd011a1"],
 "karya-hekatomnid":["Dynastia satrapów Hekatomnidów w Karii", "80061fe5"],
 "kasance":["Królestwo Kasanje", "ce2c2c5a"],
 "kasgar-shule":["Królestwo Kaszgaru (Shule)", "2c8f5b1e"],

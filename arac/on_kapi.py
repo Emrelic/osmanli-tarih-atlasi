@@ -32,6 +32,9 @@ def main():
         print("ÖN KAPI yalnız ayrı worktree'de koşar (burası ana checkout).")
         return 3
     git("fetch", "-q", "origin")
+    if git("diff", "--name-only", "--diff-filter=U"):
+        print("ÖLÇÜLEMEDİ: çözülmemiş birleştirme çatışması var:\n" + git("diff", "--name-only", "--diff-filter=U"))
+        return 2
     geri = git("rev-list", "--count", "HEAD..origin/main")
     if geri not in ("", "0"):
         print("UYARI: dal origin/main'den %s commit geride; ölçüm güncel ana dalı temsil etmez (önce merge/rebase)." % geri)
@@ -53,14 +56,18 @@ def main():
         else git("rev-parse", "--git-dir")
     with open(os.path.join(kayit, "on_kapi.log"), "w", encoding="utf-8") as f:
         f.write("\n".join(satir))
-    if r.returncode:
+    kod = r.returncode
+    if not any(x.startswith("SONUÇ") for x in satir):     # çökme de çıkış 1 verir; ihlal değil, ölçülemedidir
+        print("ÖLÇÜLEMEDİ: denetle hükme varmadan durdu\n" + "\n".join(x for x in satir if x.strip())[-900:])
+        kod = 2
+    elif kod:
         for i, x in enumerate(satir):
             if "✗" in x or "❌" in x or "Traceback" in x or x.startswith("SONUÇ"):
                 print("\n".join(satir[i:i + 4]))
-    ad = {0: "TEMİZ", 1: "İHLAL", 2: "ÖLÇÜLEMEDİ"}.get(r.returncode, "?")
-    print("ÖN KAPI: %s (çıkış %d) · %d sn · tam çıktı: %s" % (ad, r.returncode, time.time() - t0,
+    ad = {0: "TEMİZ", 1: "İHLAL", 2: "ÖLÇÜLEMEDİ"}.get(kod, "?")
+    print("ÖN KAPI: %s (çıkış %d) · %d sn · tam çıktı: %s" % (ad, kod, time.time() - t0,
                                                              os.path.join(kayit, "on_kapi.log")))
-    return r.returncode
+    return kod
 
 
 if __name__ == "__main__":

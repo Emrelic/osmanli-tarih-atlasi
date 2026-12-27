@@ -1056,7 +1056,7 @@ Ceviri.ekle("fa","devlet",{
 "karpat-ukrayna":["اوکراین کارپات", "50030a67"],
 "kars-vanand-kralligi":["پادشاهی ارمنی قارص (وانند)", "ad1fa944"],
 "kartaca":["دولت کارتاژ (پونی)", "518a1405"],
-"kartli-kralligi":["پادشاهی کارتلی (از 1762 کارتلی-کاختی)", "fdd8914c"],
+"kartli-kralligi":["پادشاهی کارتلی", "9cd011a1"],
 "karya-hekatomnid":["ساتراپ‌نشین-دودمان هکاتومنی کاریه", "80061fe5"],
 "kasance":["پادشاهی کاسانژه (Kasanje)", "ce2c2c5a"],
 "kasgar-shule":["پادشاهی کاشغر (شوله)", "2c8f5b1e"],

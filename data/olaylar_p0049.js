@@ -200,7 +200,7 @@ window.OLAYLAR_P0049 = [
   ic_not_gun:"TDV tiflis '1603'te Tiflis Şah Abbas'ın eline geçti' · TDV gurcistan '1603'te Şah I. Abbas Tiflis şehrini Osmanlılar'dan geri alıp Kartli'yi hanlık olarak ilân etti' — YIL, ay/gün yok. ⚠️ YYYY-01-01 kuralı bu maddeyi Abbas'ın 1603 sonbahar seferinden (Tebriz 21 Ekim 1603) önceye düşürür; sıra beyanlıdır. Eski yerleşim ucu 1606, TDV'deki II. Luarsab'ın tahta çıkışı / Lori-Tumanıs yılıydı, Tiflis'in değil. Yerleşim: Tiflis d · Zagem v · Gori d · Telavi v. KUTU-A-1014 (0081/H-0051).",
   yer:"Tiflis, Gori, Zagem (Kaheti), Telavi", yer_id:"Tiflis", kisiler:"I. Abbas",
   d:"Şah I. Abbas 1603'te Tiflis'i Osmanlılar'dan geri aldı ve Kartli'yi hanlık olarak ilân etti; Kahet'te de Safevî idaresi kuruldu. 1578'de Lala Mustafa Paşa'nın seferiyle başlayan Osmanlı'nın Doğu Gürcistan'daki idaresi böylece sona erdi; Tiflis ancak 1723'te yeniden Osmanlı eline geçecekti.",
-  kaynak:"tiflis" },
+  kaynak:"tiflis · Ali Sinan Bilgili, «Osmanlı ve Safevi Hâkimiyetlerinde Tiflis (XVIII. Yüzyıl)», Türk Kültürü İncelemeleri Dergisi 21 (2009), s. 29", ic_not:"#582 literatür farkı: Bilgili s.29 ve TDV 1603; Özer Küpeli (Cihannüma I/1, 2015, s.99) Tiflis'in 1606 başında Gence'den sonra elden çıktığını yazar. 1603 tutuldu." },
 { taraflar: ["osmanli"], kimlik:"m-011765","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1587-01-01", k:"idari", etiket:["toprak-kazanc"],
   b:"Gori eyaleti kuruldu — Kartli'nin batısında doğrudan Osmanlı idaresi",
   gun:"1587",

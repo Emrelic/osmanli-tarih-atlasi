@@ -1056,7 +1056,7 @@ Ceviri.ekle("sw","devlet",{
 "karpat-ukrayna":["Ukraine ya Carpathian", "50030a67"],
 "kars-vanand-kralligi":["Ufalme wa Kiarmenia wa Kars (Vanand)", "ad1fa944"],
 "kartaca":["Dola ya Carthage (Wapuni)", "518a1405"],
-"kartli-kralligi":["Ufalme wa Kartli (Kartli-Kakheti tangu 1762)", "fdd8914c"],
+"kartli-kralligi":["Ufalme wa Kartli", "9cd011a1"],
 "karya-hekatomnid":["Nasaba ya Satrapi ya Hecatomnid ya Caria", "80061fe5"],
 "kasance":["Ufalme wa Kasanje", "ce2c2c5a"],
 "kasgar-shule":["Ufalme wa Kashgar (Shule)", "2c8f5b1e"],
