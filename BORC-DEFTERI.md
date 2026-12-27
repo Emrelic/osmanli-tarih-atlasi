@@ -2862,3 +2862,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - TDV sayfaları 27.12'de otomatik okumaya HTTP 403 verdi: urdun, nijerya, kongo, bati-trakya bu turda OKUNAMADI.
 - Opatija ve Kraljevica kara maskesine alındı; Opatija `isg:` 1945-11-29'da yugoslavya / yugoslavya-federal diye bölündü; ölü istisna (Silistre/Kayseri) silindi.
 - Ölçülemeyen: tam `denetle`, mükerrer tavanı, 2i tek açık (Leticia 1930-08-17, bu dalların veri farkında yok) origin/main'e karşı ölçülmedi.
+
+## BORÇ — #535 Sibirya, ikinci tur (27.12.2026, dal emrelic-postit-1227)
+- [x] #535: Semipalatinsk, Krasnoyarsk, Barnaul 1918-1920 dilimleri yazıldı.
+- [ ] #535: Tobolsk yazılmadı: yalnız zayıf kaynak (Фирсов 2014: 2.4.1918 tutuklama; Симонов 2002: 11/19.6.1918; 22.10.1919 imzasız yayıncı notu).
+- [ ] #535: Barnaul'da Sovyet sonunun günü yok (yalnız «Haziran 1918 ortasına doğru»); 1918-06-01 ay hassasiyeti. Krasnoyarsk ve Barnaul'da 1917 Sovyet başlangıç günleri (takvim beyansız) değiştirilmedi.
+- [ ] #535: Semipalatinsk'te Alaş Orda dilimi yazılmadı (tek başına yönetim tanığı yok). Семей 2013 derlemesi okunamadı (403). Novosibirsk için yerleşim noktası yok.
