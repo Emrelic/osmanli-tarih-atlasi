@@ -1718,3 +1718,13 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - TDV sur--lubnan (atlastaki alıntı; bu turda okunmadı): 14 Temmuz 1291.
 - M. Kılıç, «Memluk Sultanı Eşref Halil ve Siyasi Faaliyetleri», Cumhuriyet Üniv. İlahiyat Fak. Dergisi XIV/1 (2010), 133-171 (PDF s.20-21), dergipark.org.tr/tr/download/article-file/221375 (okundu, s.152): 18 Cemâziyelevvel (19 Mayıs) günü gönderilen kuvvete şehir eman ile teslim oldu; 14 Temmuz aynı makalede Sayda kalesinin günüdür.
 - Durum: AÇIK. İkinci bağımsız akademik kaynak okunmadı; TDV günü korundu.
+## Divriği / Besni / Darende'nin Osmanlı'ya geçiş yılı: 1398 mi 1399 mu (post-it #569, 27.12.2026)
+- TDV `divrigi` (Balgalmış 1994) ve TDV `besni`: 1398. TDV `malatya`: 1399, Berkuk'un ölümünden sonra (alıntılar `data/olaylar_senkron_0930.js` ic_not'larında; 27.12'de sayfalar 403, yeniden okunmadı).
+- Atlas 1399'da (NOT2-1016). 1400 ve 1401 maddelerinin metninden "1398'de" ifadesi çıkarıldı; yeni hakem kaynak aranmadı. AÇIK.
+
+## Gelibolu Antlaşması'nın günü (post-it #572, 27.12.2026)
+- TDV `fetret-devri` alıntısı: Şubat 1403 (m-009135). m-009141 aynı antlaşmayı 1403-06-01'e yazıyor; Selânik'in d: kırılması da o günde. Kaynak araştırılmadı, gün taşınmadı. AÇIK.
+
+## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
+- m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
+- TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.

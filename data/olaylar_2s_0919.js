@@ -435,12 +435,6 @@ window.OLAYLAR_2S_0919 = [
   d:"Timur'un 1394'te zaptettiği Diyarbekir 1401'de Karayülük Osman Bey'e verildi ve böylece bölgede Akkoyunlu hâkimiyeti başladı.",
   kaynak:"TDV `diyarbakir` — AYNEN: \"şehir 1401’de Karayülük Osman Bey’e verildi ve böylece bölgede Akkoyunlu hâkimiyeti başlamış oldu\" · hassasiyet: YIL" },
 
-// ── Enez 1355 ────────────────────────────────────────────────────────
-{ kimlik:"m-008518","toprak":true,  bolge:3, t:"1355-01-01", b:"Enez Ceneviz idaresine geçti (Gattilusi ailesi)", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Enez",
-  etiket:["siyasi","toprak-kazanc","konu-siyasi"],
-  d:"Bizans devrinde önemli bir liman şehri olan Enez 1355'te Ceneviz idaresine geçti ve Gattilusi ailesince yönetildi.",
-  kaynak:"TDV `ayasofya-camii--enez` — AYNEN: \"Bizans devrinde önemli bir liman şehri olan Enez 1355’te Cenova idaresine geçmiş ve Gattelusi ailesi tarafından idare edilmişti.\" · hassasiyet: YIL · (`enez` slug'ı 302/ölü)" },
-
 // ── Erzincan-Bayburt 1378 ────────────────────────────────────────────
 { taraflar: ["mutahharten", "eretna"], kimlik:"m-008739","toprak":true,  bolge:2, t:"1378-01-01", b:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt Mutahharten'e geçti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzincan",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
