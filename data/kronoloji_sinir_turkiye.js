@@ -47,7 +47,7 @@ window.KRONOLOJI_SINIR_TURKIYE = [
 { kimlik:"m-017082", t:"1915-09-06", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1915-osm-bg",
   b:"Sofya Sözleşmesi — Osmanlı-Bulgar sınırının düzeltilmesi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Dimetoka",
   etiket:["antlasma","sinir","konu-siyasi"],
-  d:"Bulgaristan'ın savaşa Osmanlı yanında girmesi öncesinde imzalanan sözleşme, 1913 İstanbul Antlaşması'nın Osmanlı-Bulgar sınırını düzeltti. Hattın Doğu Trakya kesimi 1921'de Neuilly komisyonunca işaretlendi ve Lozan'da teyit edildi. Düzeltmenin Meriç ucundaki tam etkisi bu kayıtta ölçülmedi.",
+  d:"Bulgaristan'ın savaşa Osmanlı yanında girmesi öncesinde imzalanan sözleşme, 1913 İstanbul Antlaşması'nın Osmanlı-Bulgar sınırını düzeltti. Hattın Doğu Trakya kesimi 1921'de Neuilly komisyonunca işaretlendi ve Lozan'da teyit edildi.",
   kaynak:"IBS No. 49 Bulgaria–Turkey (1965) s.10-12 — 'signed at Sofia, August 24 (September 6), 1915'" },
 
 { kimlik:"m-017510","toprak":true,  t:"1920-01-01", devlet:"yunanistan", taraflar:["yunanistan","bulgaristan-kralligi"], hat:"d1920-yunan-isgal-bg",

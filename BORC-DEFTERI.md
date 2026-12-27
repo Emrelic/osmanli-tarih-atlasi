@@ -30,6 +30,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
+- [ ] POSTIT-MAC-2712-1 (27.12.2026, Mac yürütücüsü): `postit-yurutucu-mac` dalı (e41c5e85a: #287 için 8 Kosova/Sırbistan/Karadağ noktası; 7d85c037b: #245 için Ascensión; ea671a7a0: #306/#307 Meriç çıpaları; a3a0de0d4: #245 Deming/Bakersfield) yalnız MAC'te, İTİLMEDİ; itme/birleştirme Emre onayı bekliyor. `origin/postit-grup-balkan-2212` (62cbc401d) olduğu gibi birleştirilmesin: Dragaš, Štrpce, Leskovac, Debar main'de zaten var (mükerrer olur).
+
 - [ ] DEVIR-2612-3 (26.12.2026, Emre kararı bekliyor): UMIT'te locked umit-bati-afrika-1221 worktree'si (483 dosya, origin yedek dalıyla fark 0) silinsin mi?
 - [ ] DEVIR-2612-4 (26.12.2026, Emre kararı bekliyor): LAB'da lab-teyit2-1216-* dal/worktree silme izni (öneri: dallar kalsın, yalnız bitmiş worktree kalksın).
 - [ ] DEVIR-2612 (26.12.2026, MACAIR 26): tam devirde uzaktan açma KASA/HAVVA/UMIT/EMRELIC'te 'Permission denied (publickey)' (Mac'te SSH anahtarı yüklü değil). Emre: ssh-add --apple-use-keychain ~/.ssh/id_ed25519. LAB atlas dışı. UMIT 25 çevrimdışı. 19:12 ikinci deneme de başarısız: sunucu anahtarı kabul ediyor, ssh-agent boş (ssh-add -l).
@@ -105,6 +107,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-PI226-1217 | 17.12 | HAVVA post-it #226 | **MÖ 753 İtalya: boyasız yarıklar ve yarımadanın Roma Krallığı'na boyanması (dolgu)** | Canlı sitede ölçüldü: yarıklar 21-46 km², ne gövde ne dolgu; arac/dolgu.py ESIK_KM2=200 altı parçayı yazmıyor (büyük olasılık; motorla yeniden üretilmedi). Seçenek a) yalnız yarık düzeltmesi b) yarık + MÖ'de dolguyu kısmak (önerilen). Kod değişmedi; cevap gelene dek değişmez. | AÇIK — Emre |
 | B-DEVLETSIZ-1217-A | 17.12 | devletsiz-bağla oturumu | **18 Osmanlı maddesinden 3'ü taşınmadı: ana listede eşi var** (15'i taşındı; Emre 17.12) | m-015947 Bulgar Eksarhlığı 1870-03-11 (eşi m-015946, kesin) · m-011135 Lahsa 1547 ve m-011238 Lahsa 1553 (eşi m-011170 1550-01-01; 1547/1550 tarih çelişkisi zaten açık, KUTU-H1-1015). Kronoloji dosyasındaki eski kayıtlar duruyor. Ayrıca taşınan m-015497 'Şeyzer: Osmanlı hâkimiyeti sona erdi' 1850 tarihi terk edilişi gösterir, başlığı yanıltıcı | Emre | Açık |
 | A-PI226-1217 | 17.12 | HAVVA post-it #226 | **MÖ 753 İtalya: boyasız yarıklar ve yarımadanın Roma Krallığı'na boyanması (dolgu)** | Canlı sitede ölçüldü: yarıklar 21-46 km², ne gövde ne dolgu; arac/dolgu.py ESIK_KM2=200 altı parçayı yazmıyor (büyük olasılık; motorla yeniden üretilmedi). Seçenek a) yalnız yarık düzeltmesi b) yarık + MÖ'de dolguyu kısmak (önerilen). Kod değişmedi; cevap gelene dek değişmez. | AÇIK — Emre |
+| B-HAVVA-1227-AMERIKA | 27.12 | postit-487-amerika | **#487 #488 #514 #523 #524 dalda (yerel; denetle KOŞMADI).** Açık: #489 Inírida, Puerto Ayacucho, San Fernando de Atabapo noktaları yok, kaynak aranmadı; etiket tekrarı kod işi. #515 iki nokta da `kanada`, veri değişmedi (altlık karosu şüphesi, doğrulanmadı). #524 Mayaguana ve Acklins eklenmedi (kaynak/koordinat yok). #523 `bahama-ingiliz` #cc2490 rengi `ispanya` #ea0cea'ya yakın: renk önerisi, koşu sonrası. #487 Ammassalik 1894 yalnız yıl. | AÇIK |
 | B-HAVVA-1227-JAPON | 27.12 | postit-537-japon | **#537 #538 #532 kısmen:** isg yazılan: Hong Kong, Hagåtña, Nauru (26.8.1942 hesapla), Aleksandrovsk, Nanking. BULUNAMADI (yazılmadı): Port Blair (yalnız adalar düzeyi 23.3.1942-7.10.1945), Kuala Lumpur bitiş (giriş kanıtı 11.1.1942 AWM), Kuching giriş (bitiş 11.9.1945), Brunei bitiş (giriş 22.12.1941), Jesselton bitiş (giriş 9.1.1942), Pekin giriş (bitiş 10.10.1945), Kalgan (1937: FRUS 22.8; 1945: yalnız ordu gazetesi 23.8); Kuzey Sahalin'in Aleksandrovsk dışı noktaları işlenmedi. ŞÜPHELİ, ölçülmedi/okunmadı: Manila, Singapur ve a78_asya meiji-japonya isg bitişleri toptan 1945-09-02. Kukla yönetim (mengjiang, nanjing-wang-jingwei) sorusu #532'de Emre'de. | AÇIK EMRE KARARI (27.12.2026, #532): yalnız işgal taraması, kukla yönetim ayrı sahip YAPILMAYACAK; Mengjiang ayrı boyama SONRAYA (şehirleri ve geçiş günleri kaynaktan çıkarılmadı: denenmedi). |
 | B-HAVVA-1227-GEZI2 | 27.12 | postit-508-grup | **#508 #520 #497 dalda (yerel, itme onayı yok; denetle/paketle KOŞMADI).** #520: İngiliz çekilme günü bulunamadı → İngiliz bölgesi YAZILMADI (BEKLET); Sovyet şehir giriş günleri beyanlı yaklaşık; Azerbaycan'dan 6.5.1946 çekilişi tartışmalı. #508: işgalin tamamlanma günü bulunamadı. #497: Antigravity imzalı yorumdaki yolla uygulandı, Emre geri isteyebilir. Dönemli ad alanı (#506 #518 #522 #528): Antigravity imzalı 'a onaylandı' yorumu var; Emre'den ekranda onay bekleniyor, kod değişmedi. | AÇIK |
 
@@ -2599,6 +2602,22 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] **Göl kıyısı:** maskedeki göller hâlâ Natural Earth; İznik, Ulubat, Manyas maskede görünmüyor (NE kümesinde yok ya da eşik altında; hangisi olduğu ölçülmedi). OSM göl çokgenleri indirilmedi (izin yalnız kara dosyası içindi).
 - [ ] **Koşu inişinden sonra** `arac/kiyi_uret.py` yeniden koşturulmalı (kaydırma tablosu havuz noktalarına bağlı; ~3,5 dk). Koşturulmazsa yeni kıyı noktaları kaymaz, maske çalışır. `KOSU-YAYIN.md` zincirine henüz eklenmedi.
 - **GÖRÜNÜM DEĞİŞİKLİĞİ (Emre görsün):** z ≥ 4,4'te kıyıda devlet renginde kalın hat yerine ince gri-mavi kıyı çizgisi var; odaktaki devletin kırmızı vurgusu yakında yalnız kara sınırında görünür.
+
+## KARAR-2712 — Emre'nin 27.12.2026 post-it kararları (genel koordinatör ekranı)
+- [ ] #469 büyük göller ayrı mavi katman olarak gösterilecek (arayüz işi).
+- [ ] #470 renk kırıntısı süzgeci: KOŞUDAN SONRA ayrı iş (motor).
+- [ ] #534 `butan`/`bhutan` tekilleştirme, Gilbert-Ellice künyeleri, UNTAC `isg`: KOŞUDAN SONRA (motor `renkler.py`).
+- [x] #493 1886 Güney Sudan / güney Etiyopya: beyanlı boşluk kalır; yeni künye açılmaz (ileride ayrı iş).
+- [x] #341 koşu numarası kuralı CLAUDE.md'ye eklendi. #346 kaynak okuyucu sürekli oturum KURAL YAPILMADI; gerektikçe Mac'ten bakılır.
+- [ ] #295 CShapes 2.0 indirme izni verildi; dosya `~/Documents/atlas-kaynaklar/cshapes/` (repoya girmez).
+
+## Post-it #576-579 (Mac yürütücüsü mac4, 27.12.2026)
+- TDV okunamadı (Cloudflare): tilimsan, kars, piri-reis, dalmacya, kazan-hanligi.
+- Silinen maddeler m-009271, m-009945, m-010767, m-011248, m-011255, m-011302; metni değişen maddelerin çevirileri yenilenmedi; denetle (D2 dahil), paketle, surum_damgala, kronoloji_sira uret koşturulmadı.
+- `node arac/kronoloji_sira.js uret`: kimliksiz iki madde (Bozcaada, İmroz) yüzünden HATA veriyor (bu dalın değişikliğinden önce de var).
+- #578: m-010766 (Bregenz 1523) yalnız ikincil kaynaklı (Vikipedi, açılamayan HLS); akademik teyit borcu.
+- Herseknovi: isg: ve m-011013 1538-10-27'ye taşındı; haritada görünmesi koşu/paket bekler.
+- #576: m-009314 (Şeyh Bedreddin isyanı) t 1416-05-01'in ayını gösteren kaynak okunmadı (maddede yalnız yıl); yıl düzeyine indirme açık.
 ## Grup latin-2000 (post-it #419 #420 #421 #423 #424, 27.12.2026, dal postit-419)
 - [ ] #419 ABD–Meksika "taralı alan": `devlet` gövde verisinde sınıra dik ince dişler (abd/meksika sırayla; 1925 · 1975 · 2000 aynı, 1880 yok). Desen katmanı değil. Kaynağı (koşu 1224 gövdesi mi, parçaya yayma mı) ÖLÇÜLMEDİ; MOTOR/veri işi.
 - [ ] #420: 8 Nikaragua noktası haritaya ancak MAC koşusunda yansır; etkisi ölçülmedi. Laguna de Perlas GeoNames'te bu adla bulunamadı.
@@ -2748,3 +2767,106 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #585 parantezinde ileri tarih taşıyan öteki künye adları ve «Kafkasya sırtı — yerleşim noktası yok» etiketi değiştirilmedi.
 - [ ] KASA: #581 silinen dört madde (m-011551, m-038747, m-011864, m-012159) sonrası denetle + kronoloji_sira uret + paketle + damga + çeviri.
 - [ ] TOPLU İŞ (Antigravity mutabakatı #583/#585/#586, 27.12): tek çeviri turunda ① olaylar*.js b/d çalışma dili (#583; m-012098 d: parantezi dahil; #580 ile birlikte) ② «→»/«…'den» parantezli künye adları (~50) ve «Kafkas ana sırtı · yerleşim noktası yok» etiketi (#585) ③ kalan ~117 ek okuma kartı (#586).
+## KARAR-2712 — Emre'nin 27.12.2026 post-it kararları (genel koordinatör ekranı)
+- [ ] #469 büyük göller ayrı mavi katman olarak gösterilecek (arayüz işi).
+- [ ] #470 renk kırıntısı süzgeci: KOŞUDAN SONRA ayrı iş (motor).
+- [ ] #534 `butan`/`bhutan` tekilleştirme, Gilbert-Ellice künyeleri, UNTAC `isg`: KOŞUDAN SONRA (motor `renkler.py`).
+- [x] #493 1886 Güney Sudan / güney Etiyopya: beyanlı boşluk kalır; yeni künye açılmaz (ileride ayrı iş).
+- [x] #341 koşu numarası kuralı CLAUDE.md'ye eklendi. #346 kaynak okuyucu sürekli oturum KURAL YAPILMADI; gerektikçe Mac'ten bakılır.
+- [ ] #295 CShapes 2.0 indirme izni verildi; dosya `~/Documents/atlas-kaynaklar/cshapes/` (repoya girmez).
+
+## BEKLEYEN-2712 — bütün makinelerden bekleyen işler (27.12.2026 ~17:10, MACAIR 27 genel koordinatör)
+Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:55, LAB 17:00) ve Mac ölçümü. Gezi + post-it PAUSE.
+
+### Ana dala girmeyi bekleyen
+- [ ] KASA kapıda: `postit-537-japon` 51cf23ae6 (505+508+537) + `postit-zincir-1227` 0caf97ff0.
+- [ ] KASA sonraki demet: `postit-yurutucu-mac`, `-mac2`, `-mac4` (ece6fd9bf), `postit-opus-mac`, `postit-opus-mac3` fa0c6fe80 (ÇATIŞMALI), zincir ucu (CLAUDE.md "koşu numarası" kuralı dahil). denetle/çeviri koşmadı.
+- [ ] `claude/mukerrer-madde-1227` 9dd741388 (87 mükerrer madde; Mac'te yerel, çatışmalı).
+- [ ] `claude/postit-afrika-b-1221` incelenmedi (KASA).
+
+### İtilmemiş (makinede duruyor)
+- [ ] HAVVA: `postit-487-amerika` ac2957f38 (kapı 3 maske dışı nokta yüzünden reddetmişti; bu düzeltmesi) · `havva-zincir-1227` f9a12378c (#507 #496 #524 verisi; denetle koşmadı). Emre onayı HAVVA ekranında.
+- [ ] EMRELIC: `emrelic-postit-1227` bb9b46bd0 (#501), 395ee44dd (#546); denetle 3b ihlali görüldü, bu commit'lerden mi ölçülmedi. Emre onayı EMRELIC ekranında.
+
+### Durdurulan (yayından sonra sürecek)
+- [ ] Mac gezisi Osmanlı 1210/2717 (1657). Nota açılmamış: Bozcaada geri alınışı 30/31 Ağustos 1657 çelişkisi. Harita yalnız iki yerde bakıldı.
+- [ ] Devlet gezisi: LAB satır 288'den (58 devlet okundu, yalnız veri); UMIT fetret-mehmed'den; HAVVA/KASA/EMRELIC başlamadı ya da ilk günde.
+- [ ] Post-it kuyruğu: 80 Claude'u, 22 Emre'yi bekliyor, 24 arşiv bekliyor (16:57). Opus isteyen #298 #301 #302 #303 #333; alınmayan #565-#572, #581-#586.
+- [ ] #503 kaynakları okundu, veri yazılmadı (EMRELIC.md). #546, #519, #494, #535 kalan eksikler notlarda.
+
+### Açık veri / temizlik
+- [ ] HAVVA: Kärdla 1944 giriş günü beyanlı; yeni kırılmaların kronoloji maddesi ölçülmedi. `ek-okuma-alman-1214`te commit'siz `veri-kaynak/geoboundaries-adm0/` (135 dosya, 33 MB; sahibi belirsiz).
+- [ ] UMIT: `ekokuma-teyit-umit-2212` ve `harita-gezi-tara-umit` worktree'leri silinmeye aday.
+- [ ] LAB: `denetim/VERITABANI-GECISI-ANALIZ-2112.md` sahipsiz, commit'siz (origin'de yedekli).
+
+### Koşu ve yayın sonrası
+- [ ] Koşu 1226 inişi (Mac, dolgu sürüyor) → yayın. Sonra: yayın dalı (depo boyutu) onayı `local_356fac10`; dp423 körlük üyeleri; `arac/kiyi_uret.py`; `butan`/`bhutan`, Güney Vietnam ve yerel yönetim künyeleri (renk, motor).
+- [ ] Ana dala girenlerden sonra post-it cevap/etiketleri toplu güncellenecek.
+
+### Emre'den beklenen
+- [ ] HAVVA ve EMRELIC ekranlarında itme onayı.
+- [ ] #344/#345: 1914 iç kesim rengi. Arşiv: #305, #539, #347.
+- [ ] `kanca-mutlak-yol` onayı (KASA; adıyla). KASA ve LAB GitHub anahtarı (401).
+- [ ] UMIT zinciri sürsün mü, emekli mi. UMIT 27 ve HAVVA 27'de Remote Control.
+- [ ] Elle arşiv: eski oturumlar (26 Aralık-B koordinatörü, KASA [1394e1] [ffbbac] [aa9702], HAVVA [965136] [c8dbd0] [2131e6] [b9bf55] [c5b24a], LAB atlas-17); LAB `lab-teyit2-3r` klasörü.
+- **B-HAVVA-1225-217 → VERI YAZILDI (27.12, Opus yurutucusu, dal postit-opus-mac, ITILMEDI):** 5 nokta (data/yerlesimler_postit_217.js) + 4 madde (data/olaylar_postit_217.js). ACIK: ① denetle kosturulmadi ② 4 yeni madde 29 dile cevrilmedi (ceviri tavani kapida olculecek) ③ Krk ve Rab kayitlari 1941-43 Italyan ilhakini gostermiyor (LZMK rimski-ugovori), Fiume ve komsular 1943-45 OZAK gostermiyor: ayri duzeltme ④ Susak isgalinin baslangic gunu Rijeka gunudur (kendi gunu okunmadi); 1918-20 Kastav/Opatija Italyan isgali okunmadi ⑤ repository.pravri.uniri.hr / zir.nsk.hr (418) ve ojs.inz.si (403) OKUNMADI ⑥ harita MAC kosusunu bekler.
+- **#249 (27.12, dal postit-opus-mac, ITILMEDI):** 3 guney Urdun kapsama noktasi yazildi (zincir Maan). OLCULMEDI: kosu sonrasi boyanin D hattina dayanip dayanmadigi, denetle; #428 noktalari da kosu bekliyor. Kosu sonrasi hat boyunca bosluk kalirsa motor/dolgu (B-250-1, #250 #251) ele alinir.
+
+## post-it #333 #334 #338 #340 (A grubu, oturum postit-afrika-a-1221, 21.12.2026) — 1914 Afrika renk/sınır anomalileri
+
+| No | Tarih | Kaynak | Borç | Durum |
+|---|---|---|---|---|
+| A-1221-GORSEL | 21.12 | #333/#334/#338/#340 | **Görsel doğrulama YAPILMADI; koşu yok.** Ölçüm modelsiz nokta-petek benzetimiyle (en yakın nokta, 200 km tavan, Natural Earth modern sınırı = 1914 sınırı varsayımı); motorun duvar/dolgu kuralları ve gerçek petek yok. Uyuşmayan hücre (0,5°): Ovambo/Kalahari kutusu 108→69, Ubangi-Uele 59→38, Nijerya-Kamerun 102→90. Siteye MAC tam koşusundan sonra yansır; koşudan sonra #333/#334/#338/#340 yeniden bakılmalı. | AÇIK |
+| A-1221-NOKTA-KAYNAK | 21.12 | aynı | 33 kapsama noktası (`data/yerlesimler_postit_333_340.js`): koordinatlar YAKLAŞIK (±10 km, GeoNames/NE kaydı okunmadı; bellekten, nokta-poligon sınaması ile ülke içi doğrulandı); sahiplik bugünkü sınıra dayanır (Namibya–Botsvana–Zambiya–Angola = 1886 Alman–Portekiz + 1 Temmuz 1890 Anglo-Alman hatları; Belçika Kongosu–Fransız Ekvator Afrikası = 1894 Fransız–Kongo hattı). Bu antlaşma metinleri/ICJ 1999 (Kasikili/Sedudu) kararı bu turda OKUNMADI; "okunmadı" diye yazıldı. Akademik teyit ya da `ic_not` çift teyit bekliyor. | AÇIK |
+| A-1221-OVAMBO | 21.12 | #338 | Ovambo Krallıkları iki ülkeye (Angola Kvanyama / Namibya Ondonga) yayılıyor: tek devlet kimliği `ovambo` iki yakada da sürdürüldü (bölünme tarihsel: 1886 hattı, 17°G). Alman himayesi altındaki Namibya Ovambolandı ile bağımsız Kvanyama (Mandume 1915-17) ayrımı kaynakla doğrulanmadı; Ondjiva/Ondangva dönem sonu 1917-02-06 künyeden. Emre'nin "eksklav/boşluk" gözlemi: benzetimde Ovambo bloğu tek parça, boşluk Kaokoveld kıyısındaydı (Opuwo/Sesfontein ile kapandı). Yeni nokta eklenmedi, devlet eklenmedi. | AÇIK (kaynak) |
+| A-1221-OYO-BIT | 21.12 | #333 | Oyo-İle kaydına `bit:1836-01-01` yazıldı (künye t'sine bağlı; önceki yazar terk yılı kaynaksız diye YAZMAMIŞTI). Terk tarihi akademik kaynakla (Law, The Oyo Empire, 1977) teyit edilmedi. | AÇIK |
+| A-1221-BUEA | 21.12 | #333 | Buea/Bamenda/Kumba: 1901-01-01 "görünme alt sınırı" ile Alman Kamerunu dönemi eklendi (Buea başkent 1901-16 künyeden; Bamenda/Kumba kuruluş/ilhak günleri kaynakla BULUNAMADI/OKUNMADI). 1916-02-18→1922-07-20 İngiltere (Dikva zinciri). | AÇIK (kaynak) |
+| A-1221-IFE | 21.12 | #333 | İfe (Ile-Ife): `s:` 1914-01-01→1960-10-01 ingiliz-nijerya + nijerya (alt sınır künyedeki 1914-01-01 birleşme; İfe'nin ilhak günü kaynaksız). 1914 öncesi sahipsiz kaldı (`ife` künyesi yok). | AÇIK |
+| A-1221-UELE | 21.12 | #334 | `Ubangi-Uele havzası` bölge noktasına Belçika Kongosu dönemi yazıldı (Emre kuralı: tek devletle kapalı boşluk o devlete). Kaynak okunmadı (Vanthemsche 2012). Kalan: Uele'de (4–5°K, 23–27°D) Fransız (Obo/Zemio/Rafai) rengi hâlâ ~21 hücre Belçika tarafına taşıyor (Bomu hattı) — Doruma/Bambesa vb. Belçika noktaları eklenmeli. | AÇIK |
+| A-1221-KALAN | 21.12 | #338/#340 | Benzetimde kalan: Kalahari'de Botsvana'nın iç/doğu kesimi (BWA 7 hücre boyasız, 10 hücre Alman GBA) ve Güney Namibya–Orange hattı (Walvis Körfezi/Cape rengi ~8 hücre Namibya'ya); Zambiya–Botsvana–Zimbabve köşesi (Kuzey/Güney Rodezya etiketleri #335 kapsamında). Çöl kararı: 1914 antlaşmalı çağ ⇒ antlaşma hattı; Kalahari iç doğusu için ek nokta (Nata/Tuli) araştırılmadı. | AÇIK |
+| A-1221-NIJER | 21.12 | #333 | Nijer–Nijerya–Benin–Togo şeridinde 1914 sınırı modern sınırdan FARKLI (Dikva/Alman Kamerunu 1913 hattı, Fransa–Britanya 1904/1910 Nijer–Nijerya hattı): benzetim uyuşmazlığı (NER→ingiltere 12, NGA→fransa 15, BEN→alman-togo 10) bu hatlara ait olabilir; tarihî hat kaynaksız olduğundan nokta EKLENMEDİ. Yapılacak: Fransız–Alman Togo/Dahomey 1897, Fransız–İngiliz Nijer 1898/1904/1910 hatları için akademik/antlaşma teyidi, sonra sınır noktaları. | AÇIK |
+| A-1221-ZAMBIYA-ETIKET | 21.12 | #335/#336/#337 | Zambiya'da 15 yerleşimin 1899/1890→1964 dönemi genel `ingiltere` idi, 3'ü `ingiliz-kuzey-rodezya`: iki ayrı BOYALAR rengi (turuncu/mor) yan yana → "ikiye bölünmüş devlet". 15'i (+Sioma) `ingiliz-kuzey-rodezya`ya çekildi (künye f 1890-01-01; hiçbir dönem künye dışına taşmadı). Barotseland (Lealui/Kalabo/Senanga/Sesheke/Kabompo/Zambezi/Kaoma) 1890-06-27'den: Lewanika himayesi künye f ile uyumlu; ayrı Barotseland himaye kimliği YOK, gerekirse yeni devlet borcu. Kaynak (Rotberg/Gann BSAC) OKUNMADI. | AÇIK (kaynak) |
+| A-1221-MALAVI-ETIKET | 21.12 | #339 | Malavi: Karonga/Mbande/Nkhotakota/Mankhamba/Blantyre/Mangoçi/Zomba `ingiltere`→`ingiliz-nyasaland` (künye f 1891-05-14). Blantyre/Mangoçi/Zomba 1891-05-14 öncesi `ingiltere` bırakıldı (yeni kırılma 1891-05-14: Değişmez 2 için kronoloji maddesi var mı ÖLÇÜLMEDİ — denetle koşturulmadı). | AÇIK |
+| A-1221-KATANGA | 21.12 | #335 | Elisabethville/Jadotville/Lusaka yalnız 1960/1953 sonrası dönemliydi: 1914'te sahipsiz → Katanga ve orta Zambiya komşu Rodezya rengine/boyasıza kayıyordu. Belçika Kongosu (1908-11-15) / Kuzey Rodezya (1890-01-01) GÖRÜNME ALT SINIRI olarak yazıldı (kuruluş günü DEĞİL; kaynak okunmadı; BEYANLI). Petauke/Katete/Mazabuka kapsama noktaları (koordinat bellekten, ±10 km, NE ülke içinde sınandı; GeoNames okunmadı). | AÇIK (kaynak) |
+| A-1221-LUANGWA | 21.12 | #339 | Benzetimde kalan: Luangwa vadisi güneydoğu Zambiya (29.5–34°D, 14.5–16°G) ~12 hücre hâlâ Zumbo (Portekiz Mozambiği) renginde; Zambiya tarafına nokta gerekir (Feira/Luangwa Zumbo'ya <3 km, mükerrer kuralı). Ayrıca Zambiya–Angola 22°D hattında 0,5° bisektör sapması (Rivungo/Kalabo); 1905 Viktor Emmanuel III hakemlik kararı OKUNMADI. Botsvana (Shakawe/Kasane) 1914'te genel `ingiltere`: `ingiliz-becuanaland` ile mi (BOYALAR'da var) karar önceki turdan beri açık. | AÇIK |
+| A-1221-TARAMA | 21.12 | #336/#337/#339 | Emre'nin "tarama/raptiye/küçük sıralı renk" sorusu: haritada görünen şeritlerin katman karşılığı (dolgu/yumuşak/harekât) BU turda görsel doğrulanmadı (koşu yok, yazma-makinesi kipi); verilen yanıt veri düzeyindeki sebebi (çift etiket + sahipsiz Katanga/Lusaka) açıklar. Koşudan sonra görsel teyit gerekir. | AÇIK |
+| POSTIT-MAC2-2712-1 | 27.12 | #334/#336/#337 | a45570bd0 + df92b3fd3 güncel main'e taşındı (dal postit-yurutucu-mac2, fc98e62ea); denetle koşulmadı, main'de değil. Antigravity'nin Uele/Ubangi önerisi (14.08.1894 metni, Hertslet) OKUNMADI, yeni nokta eklenmedi; koşudan sonra haritada ölçülecek. |
+| POSTIT-MAC2-2712-2 | 27.12 | #338 | Ovambo 1914 statüsü + Ağustos 1915 bölünmesi: Clarence-Smith (CUP 1979) ve Hayes OKUNMADI; ic_not/dönem değişmedi. |
+| POSTIT-MAC2-2712-3 | 27.12 | #341 | EMRE'DEN ONAY BEKLİYOR: "koşudan sonra görünür" denirken koşu numarası belirtilmesi kuralı (CLAUDE.md + postit SKILL). Eklenmedi. Ancón 1883 / 1904 antlaşma metinleri OKUNMADI. |
+| POSTIT-MAC2-2712-4 | 27.12 | #342 | Concepción/Villarrica (Paraguay) kaynakları OKUNMADI, eklenmedi. |
+| POSTIT-MAC2-2712-5 | 27.12 | #344/#345 | EMRE KARARI: 1914 Amazon/Guyana iç kesimi halk alanı mı, devlet rengi mi. Veri değişmedi. |
+| POSTIT-MAC2-2712-6 | 27.12 | #346 | EMRE KARARI: kaynak okuyucu oturumu kuralı. 3 Aborijin alanı için AIATSIS/Tindale OKUNMADI. |
+| POSTIT-MAC2-2712-7 | 27.12 | #347 | KAPANDI: 1885 hattı Van der Veur s.57-59'dan okundu; noktalar doğru yakada, veri değişmedi. |
+| POSTIT-MAC2-2712-8 | 27.12 | #305 | Mutabık + dogru-bulundu; arşiv otomatik kipte ENGELLENDİ, Emre onayı bekliyor. |
+| POSTIT-MAC2-2712-9 | 27.12 | #551/#556/#562/#563 | TDV Mac'ten Cloudflare 403 (betik + yerleşik tarayıcı); kaynak OKUNMADI, veri değişmedi. |
+| POSTIT-MAC2-2712-10 | 27.12 | #555/#550 | js/acilis.js ve kronoloji metni dalda; paketle yenile + surum_damgala + çeviri yenileme KASA'da. Tarayıcıda denenmedi. #560 CSS açık. |
+| POSTIT-MAC2-2712-11 | #563: Çankırı'nın Osmanlı başlangıcı 1354-08-01 dayanaksız. Okunan üç DergiPark makalesi 1392'de Kastamonu kolunun alınışını veriyor, Çankırı'nın gününü/yılını vermiyor; TDV 403. Veri değişmedi. |
+| POSTIT-MAC2-2712-12 | #556: Sûr günü çelişkisi (CELISKI-DEFTERI); Beyrut/Sayda düzeltildi. · #346: NMA sayfası da 403; iç bölge Aborijin statüsü teyitsiz, veri değişmedi. |
+
+## Post-it #564-575 (Mac yürütücüsü, 27.12.2026)
+- TDV (islamansiklopedisi.org.tr) Mac'ten betik isteğine 403, uygulama tarayıcısında Cloudflare engeli: drama, kostendil, nevrekop, besni, divrigi OKUNMADI.
+- #565 (1374 / 1383 Drama-Nevrokop hattı) ve #571 (Bursa 28.07-12.1402 sahibi): kaynak okunamadı, veri DEĞİŞMEDİ.
+- #567: Niğbolu kalesi iki madde (1395-01-01 m-008985, 1395-06-03 m-008999) duruyor; m-008985 Ohri'yi de taşıyor. Yalnız Rovine yılı düzeltildi.
+- #570: antlaşma başına şehir sayısı kadar madde (Troyes, Arras, Provence…): birleştirme YAPILMADI.
+- #572: 3, 4, 5, 6, 7. maddeler (Enez, Brașov, Bizans vasallığı, 1821, Pireneler) YAPILMADI.
+- #575: Kırşehir'in 1419'da Osmanlı'ya dönüş günü teyit edilmedi (madde kaynağı yalnız TDV mehmed-i).
+- Silinen (m-009142, m-009114) ve metni değişen maddelerin çevirileri yenilenmedi; denetle, paketle, kronoloji_sira koşturulmadı.
+
+## Post-it #564-575 ikinci tur (27.12.2026)
+- #567: Antigravity m-008985'i Ohri'ye indirmeyi istedi; yapılmadı: yerleşim zincirinde Ohri Sırp dilimi 1385-01-01'de biter, maddedeki "Ohri 1395" veriyle uyuşmuyor. 1395-01-01'de Debre, Kumanova, Gördüs, Sikyon kırılıyor. Ohri kaynağı yok.
+- #572-4 (Brașov 1918-12-01 / 12-07) ve #572-6 (1821-03-06 / 04-02 aynı yer listesi): yapılmadı.
+- #570: yalnız Troyes, Arras, Provence birleştirildi (#572-7 Pireneler de); öteki tekrar adayları duruyor.
+- Silinen m-008518, m-009360, m-009522, m-010111..13, m-012618 ve değişen başlıkların çevirileri, paketler, kronoloji_sira yenilenmedi; denetle koşturulmadı.
+- Yan bulgu (#570): Provence 1481 maddesinin kaynağı Britannica (CLAUDE.md: kaynak olamaz); düzeltilmedi.
+
+## Post-it #567 (27.12.2026)
+- Debre (Dibra) 1395-01-01 Osmanlı başlangıcı (data/yerlesimler_ok104.js) kaynaksız; m-008985 yalnız odak_yer bağıyla taşıyor. TDV kumanova yeniden okunmadı.
+
+## MAC dalları birleştirme ve KASA ihlal düzeltmesi (27.12.2026, postit-mac-duzeltme-2712)
+- Kayıt düzeyi `kaynak:` yazıldı (14 kayıt): postit_217 ×5 (dönemlerde zaten okunmuş LZMK/Bartulović/Sobolevski atıfları), postit_249 ×3, postit_396 ×4 (abi merkez), e9353f İfe + Ubangi-Uele (Treccani «Nigeria», «Repubblica Democratica del Congo», okundu).
+- TEYİTSİZ: postit_249 noktalarının Maan'a bağını gösteren kaynak okunmadı; 1925-01-01 ve 1946-05-25 günleri Maan kaydından, teyit edilmedi. Maan kaydının 1946 dönem kaynağı Britannica (kaynak olamaz): değiştirilmeli.
+- TEYİTSİZ: postit_396 dört noktasının abi merkez bağı yalnız coğrafi yakınlık; Edirne/Svilengrad/Çirmen/Ferecik zincirleri yeniden okunmadı. 1973-06-01 günü künyeden (Treccani «Grecia» yalnız 1973'ü verir); Çirmen/Ferecik 1973 kaynağı Britannica: değiştirilmeli.
+- TEYİTSİZ: İfe ve Ubangi-Uele adları okunan maddelerde geçmiyor (konumdan çıkarım); Uele 11-15 günü künyeden.
+- TDV sayfaları 27.12'de otomatik okumaya HTTP 403 verdi: urdun, nijerya, kongo, bati-trakya bu turda OKUNAMADI.
+- Opatija ve Kraljevica kara maskesine alındı; Opatija `isg:` 1945-11-29'da yugoslavya / yugoslavya-federal diye bölündü; ölü istisna (Silistre/Kayseri) silindi.
+- Ölçülemeyen: tam `denetle`, mükerrer tavanı, 2i tek açık (Leticia 1930-08-17, bu dalların veri farkında yok) origin/main'e karşı ölçülmedi.

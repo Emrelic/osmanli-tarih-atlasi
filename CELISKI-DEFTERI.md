@@ -1680,6 +1680,19 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Hocavend (nokta Martuni kasabası): atlas 1992-05-08 için kaynak bulunamadı; 1992-10-02 ilçe anlatısıdır, kasabaya uygulanmaz. Kayıt kaynağı kendine atıf yapıyor. AÇIK.
 - Yan bulgu: data/yer_yama_zend_kacar.js:150 Şuşa'yı hâlâ 1991-2000 Azerbaycan gösteriyor (index.html/girdi/denetle atfı bulunmadı). postit-260 dalı main'de; BORC B-POSTIT260-3 "dalda" notu bayat.
 
+## Tilimsan'ın Osmanlı'ya kesin geçiş yılı: 1552 / 1553 / 1555 (post-it #579, 27.12.2026)
+- Atlas kırılması ve m-011206: 1552-01-01. Aynı maddenin metni TDV `tilimsan` için «960'ta (1553)» der (alıntı önceki oturumların; bu oturumda TDV okunamadı, Cloudflare).
+- Treccani, Enciclopedia Italiana «Tlemcen» (okundu 27.12.2026): «fu dal 1555 occupata da questi ultimi».
+- Kırılma TAŞINMADI. TDV okunup 1553 doğrulanırsa Tilimsan grubunun d: kırılması ve madde birlikte taşınır. AÇIK.
+
+## Pîrî Reis'in idam yılı: 1553 sonu / 1554 (post-it #579, 27.12.2026)
+- TDV `piri-reis` alıntısı (m-011245): 960 sonları (1553 sonları). Kaldırılan m-011248: 1554 (kaynak alanı yalnız `piri-reis`). Madde 1553'te bırakıldı; yeni hakem aranmadı. AÇIK.
+
+## Kazan'ın düşüş günü (post-it #579, 27.12.2026)
+- Atlas 1552-10-02 (Jülyen); TDV `kazan-hanligi` alıntısı «15 Ekim 1552». 2 Ekim'i veren kaynak kayıtta yazılı değil. AÇIK.
+
+## Kars kalesinin 1534'te alınışı (post-it #578, 27.12.2026)
+- m-010936: «Gürcü atabegliğinden direnişsiz teslim alındı» (kaynak `kars`); m-010990 ve m-010937, TDV `kars` için «1534'te bağlanmış olması kuvvetle muhtemel, kesin katılış 1537» der ve şehrin Avşar Sevündük Han'da kaldığını yazar. TDV bu oturumda okunamadı; m-010936 DEĞİŞMEDİ. AÇIK.
 ## MAC 27.12.2026 (post-it takipçisi, postit-432) açık çelişki
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
@@ -1705,3 +1718,28 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 | Ç-SIYAM-1948 | 27.12 | postit-tur3 (ajan) | Yabancı dilde adın yeniden «Thailand» oluşu | Juntanamalaga, Names 36/1-2 (1988) s.77 ↔ Kasetsiri, JSS 62/2 (1974) dn.28 (bu turda doğrulanamadı) | 8.4.1948 Phibun dönüşünün ardından ↔ 1949 | Yalnız ilki okundu; gün ikisinde de yok | Dilim yazılmadı |
 | Ç-GOSETYA-1922 | 27.12 | postit-tur3 (ajan) | Güney Osetya Özerk Oblastı kararnamesinin günü | Tedeeva, Gramota 3(77) 2017 s.158 ↔ Dzidzoev-Dzidzoev, İzv. KBNTs RAN 27/4 (2025) | 20.4.1922 ↔ 24.4.1922 | İkisi okundu; üçüncü okunmadı | 20.4 (belge derlemesine sayfa atıflı); 24.4 madde metninde anıldı; sahiplik etkilenmez |
 | Ç-TIFLIS-1603 | 27.12 | postit-yurutucu-mac5 (#582) | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | İki makale cümlesi okundu; TDV bu turda okunmadı (atlastaki alıntı) | 1603 tutuldu; m-012038 yalnız Gence'ye çekildi; fark iki maddenin ic_not'unda |
+| Ç-SULEYMAN-1402 | 27.12 | postit-540 (EMRELIC) | Emîr Süleyman'ın Rumeli'ye geçiş günü (m-009116) | N. Elam, SDÜ (2011), Yunanca kronik üzerinden ↔ TDV «Süleyman Çelebi, Emîr» (maddenin mevcut dayanağı; bu turda 403, yeniden okunmadı) | 29.8.1402 ↔ 20.8.1402 | TDV'ye karşı yalnız tek akademik dayanak var; ikinci bağımsız kaynak aranıyor | TDV günü (20.8) kalıyor; veri değişmedi |
+
+## #551 — II. Mesud'un ilanı / III. Keyhusrev'in ölümü (27.12.2026)
+- TDV «Selçuklular» (maddedeki alıntı; bu turda okunmadı): 681/1282'de «Argun Han» ilan etti ve öldürttü.
+- Encyclopaedia Iranica «Argun Khan» (okundu): 1282'de tahta Ahmed Teküder geçti; Argun 11.08.1284'te tahta çıktı.
+- Durum: AÇIK. Olayın yılı ve faili için Anadolu Selçuklu üzerine ikinci akademik kaynak okunmalı. Yalnız yanlış sıfat (1282'de «taht mücadelesi galibi») çıkarıldı; tarih ve başlık değişmedi.
+
+## #551 ek (27.12.2026, ikinci kaynak okundu)
+- İ. Erdem, «İlhanlılar'da Ahmed Teküder Dönemi ve Selçuklular», AÜ DTCF Tarih Araştırmaları Dergisi 35 (2004), 103-111, dergipark.org.tr/tr/download/article-file/782492 (okundu, s.106-107): ülkeyi 1282'de Ahmed Teküder böldü; III. Keyhusrev Kongurtay'ın öldürülmesinden sonra (1284 başı) azledildi; II. Mesud 682 Zilkade sonunda (Şubat 1284) tek hükümdar oldu.
+- Karar: «Argun ilan etti» ve 1282'de «öldürttü» ifadeleri m-007677'den çıkarıldı. III. Keyhusrev'in ölüm günü ve faili hâlâ AÇIK (bu makalede yok).
+
+## #556 — Sûr'un Memlüklere geçiş günü (27.12.2026)
+- TDV sur--lubnan (atlastaki alıntı; bu turda okunmadı): 14 Temmuz 1291.
+- M. Kılıç, «Memluk Sultanı Eşref Halil ve Siyasi Faaliyetleri», Cumhuriyet Üniv. İlahiyat Fak. Dergisi XIV/1 (2010), 133-171 (PDF s.20-21), dergipark.org.tr/tr/download/article-file/221375 (okundu, s.152): 18 Cemâziyelevvel (19 Mayıs) günü gönderilen kuvvete şehir eman ile teslim oldu; 14 Temmuz aynı makalede Sayda kalesinin günüdür.
+- Durum: AÇIK. İkinci bağımsız akademik kaynak okunmadı; TDV günü korundu.
+## Divriği / Besni / Darende'nin Osmanlı'ya geçiş yılı: 1398 mi 1399 mu (post-it #569, 27.12.2026)
+- TDV `divrigi` (Balgalmış 1994) ve TDV `besni`: 1398. TDV `malatya`: 1399, Berkuk'un ölümünden sonra (alıntılar `data/olaylar_senkron_0930.js` ic_not'larında; 27.12'de sayfalar 403, yeniden okunmadı).
+- Atlas 1399'da (NOT2-1016). 1400 ve 1401 maddelerinin metninden "1398'de" ifadesi çıkarıldı; yeni hakem kaynak aranmadı. AÇIK.
+
+## Gelibolu Antlaşması'nın günü (post-it #572, 27.12.2026)
+- TDV `fetret-devri` alıntısı: Şubat 1403 (m-009135). m-009141 aynı antlaşmayı 1403-06-01'e yazıyor; Selânik'in d: kırılması da o günde. Kaynak araştırılmadı, gün taşınmadı. AÇIK.
+
+## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
+- m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
+- TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.
