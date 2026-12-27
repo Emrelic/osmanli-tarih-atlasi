@@ -1,3 +1,10 @@
+# EK — 27.12.2026 gece: durum ve reform (en yeni)
+- main 1efa2b59e: koşu 1226 (13a3d1ad8, canlıda doğrulandı) + 5 dallık demet. Sonraki kapı turu: lab-borc-1227 9d7d56c8f, claude/mukerrer-madde-1227 195e60bbe (ön kapıda). Geri dönen: emrelic-588-cibal, postit-540-isa (Opus yürütücüde).
+- Koşu 1226'nın verisi 26.12 (a11b32b50): 16 not sonraki koşuyu bekliyor, 4'ü kısmen düzeldi (#342 #349 #392 #395, Opus'ta).
+- REFORM: "Atlas projesi veritabanı sistemi" [e59455] oturumu Emre'nin isteğiyle (27.12) genel koordinatöre bağlı; başka makinede olduğu için kenar çubuğunda altına alınamaz, bağ rapor düzeniyledir. Dalı db-analiz-1225 (yalnız iki belge, itilmedi). Karar belgesi: denetim/VERITABANI-REFORM-KARARI-1225.md.
+- Reformda sıra bekleyen: yayın dalına geçiş (koşu indikten sonra sakin saatte, Emre onayıyla; yayın 769 -> 604 MB, depo küçülmez) · girdi.py'ye olay_id (motor tuzu; koşu yokken, tam koşudan hemen önce).
+
+---
 # GENEL koordinatör notu — 27.12.2026 gece (son) — MACAIR 27 ARALIK-B (local_90a12fa6)
 Bu bölüm aşağıdakilerin hepsine üstündür.
 
