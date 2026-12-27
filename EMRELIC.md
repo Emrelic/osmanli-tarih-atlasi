@@ -1,3 +1,19 @@
+# EMRELIC — 27.12.2026 — YARIM
+
+## Biten
+- origin/emrelic-postit-1227 (itildi, onay Emre'den bu ekranda): bb9b46bd0 (#501), 395ee44dd (#546), b03f81968 (#503). KASA'ya bildirildi. main'e girmedi.
+- denetle: dalda ve main'de çıkış 1; 3b gövde binmesi ikisinde birebir aynı (32/51 gün, 33641526 km²) ⇒ bu commit'lerden değil. Değişmez 8 ikisinde de ölçülemedi. 2sk uyarısı dalda 7818, main'de 7808 (tavan 7488; tabanlar farklı olduğundan farkın kaynağı ölçülmedi).
+
+## YARIM
+- #503: 1918-1920 Kuzey Osetya idaresi ve 1942 Alman işgali yazılmadı. #546: Tacûra, Obok, Alî Sabîh, Dikhil bölünmedi. #501: Orhonlu okunmadı.
+- Borç dağıtımı (#519, #535, Japon işgali/GD Asya): henüz başlanmadı.
+- Arşivlenecek not çıkmadı (#498, #505 düzeltmesi main'de değildi).
+
+## Emre'den beklenen
+- isg: onayı (Kuveyt, Gazze, Golan, Kıbrıs); Ağdere 1992-93; #494 Cimma giriş günü (tek kaynak).
+
+---
+
 # EMRELIC durum — 27.12.2026 — BEKLEMEDE (koordinatör: yalnız Mac gezsin ve çözsün)
 
 ## Yapılan
