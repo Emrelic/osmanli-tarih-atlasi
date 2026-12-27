@@ -140,6 +140,9 @@
       console.log("Atlas açılış: kullanıcı zamanı zaten değiştirdi — açılış maddesi uygulanmadı");
       return false;
     }
+    // Derin bağlantı (?madde / ?gun) açılış maddesinden önce gelir; bağlantı günü pencere
+    // başlangıcına eşitse yukarıdaki "kullanıcı değiştirdi" koşulu onu yakalayamaz (post-it #550).
+    if (/[?&](madde|gun)=/.test(location.search)) return false;
     try { performance.mark("acilis-maddesi-basla"); } catch (e) { /* eski tarayici */ }
     var sec = ulkeBul();
     if (sec && sec.kapali) { console.log("Atlas açılış: ?acilis=yok — veri penceresinin başından açıldı"); return false; }

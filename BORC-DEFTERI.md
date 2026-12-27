@@ -2764,3 +2764,5 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 | POSTIT-MAC2-2712-6 | 27.12 | #346 | EMRE KARARI: kaynak okuyucu oturumu kuralı. 3 Aborijin alanı için AIATSIS/Tindale OKUNMADI. |
 | POSTIT-MAC2-2712-7 | 27.12 | #347 | van der Veur 1966 / BFSP c.76 OKUNMADI; Yeni Gine iç hattı teyitsiz. |
 | POSTIT-MAC2-2712-8 | 27.12 | #305 | Mutabık + dogru-bulundu; arşiv otomatik kipte ENGELLENDİ, Emre onayı bekliyor. |
+| POSTIT-MAC2-2712-9 | 27.12 | #551/#556/#562/#563 | TDV Mac'ten Cloudflare 403 (betik + yerleşik tarayıcı); kaynak OKUNMADI, veri değişmedi. |
+| POSTIT-MAC2-2712-10 | 27.12 | #555/#550 | js/acilis.js ve kronoloji metni dalda; paketle yenile + surum_damgala + çeviri yenileme KASA'da. Tarayıcıda denenmedi. #560 CSS açık. |
