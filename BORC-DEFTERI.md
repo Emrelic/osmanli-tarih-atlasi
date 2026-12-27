@@ -2603,3 +2603,4 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - `node arac/kronoloji_sira.js uret`: kimliksiz iki madde (Bozcaada, İmroz) yüzünden HATA veriyor (bu dalın değişikliğinden önce de var).
 - #578: m-010766 (Bregenz 1523) yalnız ikincil kaynaklı (Vikipedi, açılamayan HLS); akademik teyit borcu.
 - Herseknovi: isg: ve m-011013 1538-10-27'ye taşındı; haritada görünmesi koşu/paket bekler.
+- #576: m-009314 (Şeyh Bedreddin isyanı) t 1416-05-01'in ayını gösteren kaynak okunmadı (maddede yalnız yıl); yıl düzeyine indirme açık.
