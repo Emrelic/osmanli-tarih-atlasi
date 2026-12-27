@@ -29,7 +29,8 @@ TOPLAM_UST = 50   # FREN (Emre 27.12: "ortalık boğulmasın"): çözüm bekleye
 # TEK SEFERLİK İZİN: {makine: (başlangıç UTC, not sayısı)}. Yalnız TOPLAM_UST'u aşar; hız freni ve makine sınırı sürer.
 # Emre, 28.12.2026: "Yalnız HAVVA, yalnız kanıtı hazır dört not; genel sınır 50'de kalır" (İran 1281-1501).
 # Emre, 28.12.2026 gece: HAVVA 4 → 20 ("sabaha kadar İran'a devam etsin"); UMIT, KASA, EMRELIC beşer not ("kaynağı okunmuş en çok 5 not").
-IZIN = {"HAVVA": ("2026-12-27T21:00:00Z", 20), "UMIT": ("2026-12-27T23:08:00Z", 5), "KASA": ("2026-12-27T23:08:00Z", 5), "EMRELIC": ("2026-12-27T23:08:00Z", 5)}
+IZIN = {"HAVVA": ("2026-12-27T21:00:00Z", 20), "UMIT": ("2026-12-27T23:08:00Z", 5), "KASA": ("2026-12-27T23:08:00Z", 5), "EMRELIC": ("2026-12-27T23:08:00Z", 5),
+        "LAB": ("2026-12-27T23:12:00Z", 5)}   # LAB: Roma-Bizans gezisi, yalnız not açar; çözen: not.py COZEN
 GEZI_UST = 20   # makine başına en çok açık gezi notu: kuyruk çözülemeyecek kadar şişmesin
 
 
