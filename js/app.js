@@ -3231,6 +3231,18 @@ function nehriUsteAl() {
   return 0;
 }
 
+// BÜYÜK GÖLLER (post-it #469, Emre 27.12.2026): siyasî boyanın üstüne su renginde,
+// nehirlerin hemen altında. Veri: data/buyuk_goller.js (arac/uret_buyuk_goller.py).
+// "yok" kipinde coğrafya kapalıdır, göller de kapanır.
+function buyukGolKur() {
+  if (!window.BUYUK_GOLLER || harita.getLayer("buyuk-gol")) return;
+  harita.addSource("buyuk-gol", { type: "geojson", data: window.BUYUK_GOLLER });
+  harita.addLayer({ id: "buyuk-gol", type: "fill", source: "buyuk-gol",
+    layout: { visibility: ALTLIK_KIP === "yok" ? "none" : "visible" },
+    paint: { "fill-color": SU_RENGI, "fill-opacity": 1 } },
+    harita.getLayer("g-nehir") ? "g-nehir" : undefined);
+}
+
 // 🔴 29 Eylül 2026 — `altlikGoster(grup, acik)` YERİNE GEÇTİ (ARAYUZ-SADELESTIR-0929).
 // Eskisi iki ayrı denetimden biriydi: `🗺 Coğrafya` düğmesi onu çağırıyor,
 // `① Coğrafya` kutusu ise AYNI katmanları kendi başına açıp kapatıyordu.
@@ -3269,6 +3281,7 @@ function altlikKip(kip) {
     harita.setLayoutProperty("altlik", "visibility", kip === "esri" ? "visible" : "none");
     if (kip === "esri") acikSayi++;
   }
+  if (harita.getLayer("buyuk-gol")) harita.setLayoutProperty("buyuk-gol", "visibility", kip === "yok" ? "none" : "visible");
   if (window.kiyiRenk) window.kiyiRenk();
   var rozet = document.getElementById("kat-sayi-altlik");
   if (rozet) rozet.textContent = acikSayi;
@@ -3359,6 +3372,7 @@ function altlikKurVeUygula() {
     try { var sonuc = window.atlasTani(true); if (sonuc) console.info("Atlas: " + sonuc); } catch (e) { }
   }
   veriSiniriDogrula();
+  altlikBetik("data/buyuk_goller.js", buyukGolKur);
 }
 
 harita.on("load", function () {
