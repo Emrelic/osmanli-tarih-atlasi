@@ -824,6 +824,7 @@ window.__govdeYenile = function () {
     if (window.console) console.error("🔴 __govdeYenile: guncelle() attı:", e);
     return false;
   }
+  _farkKirpYenile();                       // POSTIT-481
   window.__GOVDE_YENILENDI = true;
   return true;
 };
@@ -855,6 +856,7 @@ window.__donemYenile = function () {
     if (window.console) console.error("🔴 __donemYenile: guncelle() attı:", e);
     return false;
   }
+  _farkKirpYenile();                       // POSTIT-481
   window.__DONEM_YENILENDI = true;
   return true;
 };
@@ -13993,8 +13995,110 @@ function _antlasmaYukle(o, fs) {
   if (ANT_FARK.madde === o && !fs) return;
   ANT_FARK.madde = o;
   if (haritaHazir && harita.getSource("antlasma-fark")) {
-    harita.getSource("antlasma-fark").setData({ type: "FeatureCollection", features: ANT_FARK.fs || [] });
+    harita.getSource("antlasma-fark").setData({ type: "FeatureCollection", features: _ulkeSinirinaKirp(ANT_FARK.fs || [], o.gi) });
   }
+}
+// POSTIT-481 (Ceylanpınar, 1923-10-29) — FARK PETEĞİ ÜLKE SINIRINI GEÇMEZ. PETEK_GOVDE ZAMANSIZ taban
+// peteğidir; motorun hat kısıtını (MOTOR_SINIR_KISIT) görmez. Kırpılmadan çizilince vurgu ve kenar çizgisi
+// komşu ülkeye sarkıyordu (Ceylanpınar'ın peteği Suriye içine), oysa haritanın gövdesi hatta duruyordu.
+// Kural: petekten, o gün BAŞKA bir ülkenin gövdesine düşen parça çıkarılır. Yerleşimin kendi noktasını
+// içeren gövde (kendi ülkesi; işgalde nominal sahip) kesmez. Halkaları inmemiş gövde de kesmez.
+// ANT_FARK.fs ham kalır; kırpılan özellik kopyadır. Gövde dilimleri vurgudan SONRA inerse kancalar
+// (__govdeYenile · __donemYenile) _farkKirpYenile ile yeniden kırpar.
+function _farkKirpYenile() {
+  if (typeof ANT_FARK !== "undefined" && ANT_FARK && ANT_FARK.madde && ANT_FARK.fs) _antlasmaYukle(ANT_FARK.madde, ANT_FARK.fs);
+}
+function _ulkeGovdeleri(t) {
+  var out = [];
+  function ekle(kim, dizi, havuz, ph) {
+    if (!dizi || !dizi.length || !havuz || !ph) return;
+    var tam = dizi.every(function (q) {
+      return typeof q === "number" && ph[q] && ph[q].every(function (h) { return !!havuz[h]; });
+    });
+    if (!tam) return;                       // eksik halka: delik gövde sanılırdı
+    parcaCoz(dizi, havuz, ph).coordinates.forEach(function (pol) {
+      if (pol[0]) out.push({ kim: kim, pol: pol, bb: _gvdBbox({ coordinates: [pol] }) });
+    });
+  }
+  devletler2.forEach(function (s) {
+    s.dnm.forEach(function (p) {
+      if (aktifAralik(p.fi, p.ti, t)) ekle(s.id, p.g, DEVLET_PARCALAR, DEVLET_PARCA_HALKA);
+    });
+  });
+  var di = donemBul(t), d = di >= 0 ? (window.DONEMLER || [])[di] : null;
+  if (d) { ekle("OSMANLI", d.o, PARCALAR, PARCA_HALKA); ekle("OSMANLI", d.v, PARCALAR, PARCA_HALKA); }
+  return out;
+}
+// Halkayı kutuya kırpar (Sutherland–Hodgman): büyük gövdenin yalnız petek çevresi kesişime girsin.
+function _halkaKutuya(r, b) {
+  var q = r.slice(0, -1);
+  [[0, b[0], 1], [0, b[2], -1], [1, b[1], 1], [1, b[3], -1]].forEach(function (k) {
+    var e = k[0], v = k[1], yon = k[2], c = [];
+    for (var i = 0; i < q.length; i++) {
+      var a = q[(i + q.length - 1) % q.length], z = q[i];
+      var ai = (a[e] - v) * yon >= 0, zi = (z[e] - v) * yon >= 0;
+      if (ai !== zi) {
+        var o = (v - a[e]) / (z[e] - a[e]);
+        c.push(e ? [a[0] + (z[0] - a[0]) * o, v] : [v, a[1] + (z[1] - a[1]) * o]);
+      }
+      if (zi) c.push(z);
+    }
+    q = c;
+  });
+  if (q.length < 3) return null;
+  q.push(q[0]);
+  return q;
+}
+function _ulkeSinirinaKirp(fs, t) {
+  var pc = window.polygonClipping;
+  if (!pc || !fs.length) return fs;
+  var gov = _ulkeGovdeleri(t), nokta = {};
+  if (!gov.length) return fs;
+  (window.YERLESIMLER || []).forEach(function (y) { nokta[y.ad] = [y.lon, y.lat]; });
+  function icinde(p, g) {
+    return p[0] >= g.bb[0] && p[0] <= g.bb[2] && p[1] >= g.bb[1] && p[1] <= g.bb[3] &&
+           noktaIcinde(p, g.pol[0]) && !g.pol.slice(1).some(function (h) { return noktaIcinde(p, h); });
+  }
+  return fs.map(function (f) {
+    var p = nokta[f.properties.ad];
+    if (!p || typeof p[0] !== "number") return f;
+    var b = _gvdBbox(f.geometry), kutu = [b[0] - 0.01, b[1] - 0.01, b[2] + 0.01, b[3] + 0.01], kes = [], kendi = {};
+    gov.forEach(function (g) { if (!kendi[g.kim] && icinde(p, g)) kendi[g.kim] = 1; });   // ülkenin bütün parçaları
+    gov.forEach(function (g) {
+      if (kendi[g.kim] || g.bb[2] < b[0] || g.bb[0] > b[2] || g.bb[3] < b[1] || g.bb[1] > b[3]) return;
+      var dis = _halkaKutuya(g.pol[0], kutu);
+      if (!dis) return;
+      var parca = [[dis].concat(g.pol.slice(1).map(function (h) { return _halkaKutuya(h, kutu); }).filter(Boolean))];
+      parca.kim = g.kim;
+      kes.push(parca);
+    });
+    if (!kes.length) return f;
+    // Kıyı noktası sadeleşmiş gövdenin DIŞINDA kalabilir (Kılburun, Herceg Novi): kendi ülkesi en YAKIN gövdedir.
+    if (!Object.keys(kendi).length) {
+      var enY = Infinity, enKim = null, kos = Math.cos(p[1] * Math.PI / 180);
+      kes.forEach(function (x) {
+        x[0].forEach(function (r) {
+          for (var i = 1; i < r.length; i++) {
+            var ax = (r[i - 1][0] - p[0]) * kos, ay = r[i - 1][1] - p[1], dx = (r[i][0] - r[i - 1][0]) * kos, dy = r[i][1] - r[i - 1][1];
+            var u = dx * dx + dy * dy, m = u ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / u)) : 0;
+            var uz = Math.hypot(ax + m * dx, ay + m * dy);
+            if (uz < enY) { enY = uz; enKim = x.kim; }
+          }
+        });
+      });
+      kes = kes.filter(function (x) { return x.kim !== enKim; });
+      if (!kes.length) return f;
+    }
+    try {
+      var tum = _gvdAlan(f.geometry);
+      // Kesikten kalan kıymık (peteğin binde beşinden küçük parça) çizgi kalabalığı yapar: atılır.
+      var k = pc.difference.apply(pc, [f.geometry.coordinates].concat(kes)).filter(function (x) {
+        return _gvdAlan({ coordinates: [x] }) > tum * 0.005;
+      });
+      if (!k.length) return f;
+      return { type: "Feature", properties: f.properties, geometry: { type: "MultiPolygon", coordinates: k } };
+    } catch (e) { return f; }               // geometri hatasında eski görünüm
+  });
 }
 // `data/petek_govde.js` — tembel, tek sefer, bekleyenler kuyruğu (ekOkumaMerakYukle
 // deseni: D029 — erken/sahte "bitti" YOK). ⚠️ Dosya ZAMANSIZ taban geometridir
