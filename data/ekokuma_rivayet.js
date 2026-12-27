@@ -26,10 +26,10 @@ window.EKOKUMA_RIVAYET = [
 
 // ── 1 · H-0003 — 1594 üç voyvodalık isyanı ──────────────────────────────────
 { id:"sebep-sonuc-1594-uc-voyvodalik-isyani", tur:"sebep-sonuc",
-  kisa:"Üç voyvodalık aynı yıl, aynı kararla ayaklandı — ve bu, atlasın kronolojisinde hiç yoktu.",
+  kisa:"Üç voyvodalık aynı yıl, aynı kararla ayaklandı.",
   sebep:{ b:"Osmanlı-Habsburg Uzun Harbi'nin (1593-1606) yarattığı fırsat ortamında Avusturya İmparatoru ile Papa VIII. Clemens'in kurduğu Kutsal İttifak'a Boğdan voyvodası Aron Tiran'ın katılması ve Eflak voyvodası Mihai Viteazul'un ağır vergi yükünden duyduğu hoşnutsuzluk", t:"1593-07-01" },
   sonuc:{ b:"1594 ortasında üç voyvodalığın (Eflak, Boğdan, Erdel) ortak hareket kararı ve 13 Kasım 1594'te Eflak ile Boğdan'da eş zamanlı başlayan, Erdel'in desteğiyle Tuna'nın güneyine taşan ayaklanma", t:"1594-11-13" },
-  bag:"Önemi: bu üçlü ittifak, aynı yıllarda süren Uzun Harp'in kuzey/Tuna cephesini açtı ve Osmanlı'yı aynı anda iki cephede (Avusturya'ya karşı Macaristan'da, voyvodalıklara karşı Tuna'nın kuzeyinde) savaşmak zorunda bıraktı. Bu isyanın kronolojide kendi maddesi yoktu; bu boşluk kronolojiye ayrıca yazıldı.",
+  bag:"Önemi: bu üçlü ittifak, aynı yıllarda süren Uzun Harp'in kuzey/Tuna cephesini açtı ve Osmanlı'yı aynı anda iki cephede (Avusturya'ya karşı Macaristan'da, voyvodalıklara karşı Tuna'nın kuzeyinde) savaşmak zorunda bıraktı.",
   metin:"1594 baharında Tuna'nın kuzeyindeki üç voyvodalık aynı kararı aldı: Osmanlı'ya karşı birlikte hareket etmek. Boğdan voyvodası Aron Tiran, Avusturya ve Papalığın öncülüğündeki Kutsal İttifak'a katılıp kendini Erdel Prensliği'ne bağladı; Eflak voyvodası Mihai Viteazul ise ağır vergi talepleriyle bunalan bir voyvoda olarak harekete katıldı. 13 Kasım 1594'te Eflak ve Boğdan'da eş zamanlı ayaklanmalar patlak verdi; Erdel'in askerî desteğiyle isyan Tuna'nın güneyine, doğrudan Osmanlı topraklarına taştı. Mihai Viteazul'un bu isyanı beş-altı yıl içinde (1599-1600) Erdel'i ve Boğdan'ı fiilen ele geçirecek kadar büyütmesi ayrı, sonraki bir safhadır ve bu kartın kapsamı dışındadır.",
   kesinlik:"kesin",
   zincir:["sebep-sonuc-zitvatorok-1606"],

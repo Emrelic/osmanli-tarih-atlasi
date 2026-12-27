@@ -115,10 +115,5 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, DBI «PIO V, papa, santo» (treccani.it/enciclopedia/pio-v-papa-santo_(Dizionario-Biografico)/) — «il 3 ottobre, si apprese la notizia della capitolazione di Famagosta e della morte di Bragadin»",
   ic_not:"Jülyen. 'Donanmaya ulaştı' ifadesi kaynak bağlamının yorumudur (cümlenin öznesi 'si apprese', yer belirtilmez); `yer_id` bu yüzden yaklaşıktır. Tek kaynak." },
 
-{ kimlik:"m-038747","toprak":false,  t:"1572-06-13", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Yeniden kurulan Osmanlı donanması Kılıç Ali Paşa komutasında denize açıldı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"İstanbul",
-  etiket:["askeri","konu-askeri"],
-  d:"İnebahtı yenilgisinden sonra kışı yeni gemi inşasıyla geçiren Osmanlı donanması 13 Haziran 1572'de Kılıç Ali Paşa'nın kaptanıderyâlığı altında denize çıktı.",
-  kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «İnebahtı Deniz Savaşı» (islamansiklopedisi.org.tr/inebahti-deniz-savasi) — «1 Safer 980’de (13 Haziran 1572) Kılıç Ali Paşa’nın kaptanıderyâlığı altında denize açıldı»",
-  ic_not:"Hicrî 1 Safer 980 ↔ 13 Haziran 1572 (TDV, Jülyen). Tek kaynak." }
 
 ];
