@@ -49,3 +49,45 @@ kaynak okunmadı, **not açılmadı**. "Şüphe" hüküm değildir; bakılacak y
 
 ### Okunmayan
 ①②④⑧⑪; ⑩ için Sîstan; ⑥ için TDV "Bağdat" uzun maddesi.
+
+## Düzeltme TASLAĞI (veriye UYGULANMADI, not açılmadı)
+Yalnız yılı bilinen günler YYYY-01-01 + beyan. "bölge" = kaynak bölgeyi söylüyor, yeri adıyla söylemiyor (beyanlı yaklaşıklık gerekir).
+
+### ⑤ Tebriz ve Azerbaycan-Arrân
+| yer | eski | yeni | hassasiyet |
+|---|---|---|---|
+| Tebriz | ilhanli →1340 celayirli →1386 | ilhanli →1338 cobaniler →1357 altin-orda →1358 celayirli →1386 | 1338-01-01, 1357-01-01, 1358-01-01 (yalnız yıl) |
+| Azerbaycan-Arrân (Nahçıvan, Erdebil, Urmiye, Merâga, Hoy, Selmâs, Merend, Culfa, Ahar, Sarâb, Miyâne, Halhâl, Ordubad, Meşkinşehr, Şerur) | 1340 celayirli | Tebriz ile aynı | bölge; 1357 Canı Beg'in hangi yerleri tuttuğu okunmadı |
+| Irak ve Irâk-ı Acem yerleri (Bağdat, Kerkük, Hemedan…) | 1340 celayirli | değişiklik önerilmiyor | kaynak yetmez |
+
+Madde: 1338-07-16 Alatağ (gün Iranica'da) · 1357 Canı Beg Tebriz'de (yıl) · 1358 Üveys Tebriz'i aldı (yıl). Açık soru: 1335-1338 sahibi.
+
+### ⑦ Şîraz ve Fars
+| yer | eski | yeni | hassasiyet |
+|---|---|---|---|
+| Şîraz | 1335-12-01 muzafferi | 1335-12-01 incu →1353 muzafferi | 1353-01-01 (yalnız yıl) |
+| Kâzerûn, Fesâ, Dârâb, Cehrom, Firûzâbâd | aynı | Şîraz ile aynı | bölge ("bütün Fars") |
+| öteki 13 yer (Yezd, Kirman kolu, Hürmüz kıyısı, Mekran) | 1335-12-01 muzafferi | bu kaynaktan hüküm yok | kaynak yetmez; ayrıca bakılmalı |
+
+Madde: 1353 Mübârizüddin Şîraz'ı aldı. 1340-41 Pîr Hüseyin arası taslağa alınmadı.
+
+### ③ Akkoyunlu
+| yer | eski | yeni | hassasiyet |
+|---|---|---|---|
+| Bağdat | karakoyunlu →1469-01-01 | karakoyunlu →1470 akkoyunlu | 1470-01-01 (yalnız yıl) |
+| Irak yerleri (Kerbelâ, Necef, Hille, Kûfe, Vâsıt, Kût, Dîvâniye, Semâve) | 1469-01-01 | Bağdat ile | abi merkez Bağdat, beyanlı |
+| Hakkâri-Kotur hattı (9 yer) | 1467-01-01 | 1467-11-10 | savaş günü; yerlerin geçiş günü değil, beyanlı |
+| Tebriz | 1469-04-01 | değişiklik yok | gün teyitsiz |
+
+Madde: 1467-11-10 (Cihan Şah'ın ölümü; atlasta yoksa) · 1470 Bağdat.
+
+### ⑨ Serbedârîler
+| yer | eski | yeni | hassasiyet |
+|---|---|---|---|
+| Sebzevâr | 1337-09-09 | aynı | gün |
+| Nîşâbur | 1337-09-09 | 1340-06-27 | hicrî 741'in ilk günü, beyanlı |
+| Damgan, Simnân, Esterâbâd | 1337-09-09 | 1342-02-01 | "bu yenilgiden sonra"; en erken gün, beyanlı |
+| Meşhed, Tûs | 1337-09-09 | hüküm yok | 1361 dolayında Derviş Azîz; öncesi kaynak yetmez |
+| 20 yer (Serbedârî → Timurlu) | 1381-01-01 | 1386-01-01; 1381-86 Timur'a tâbi | yalnız yıl |
+
+Madde: 1340/41 Nîşâbur · 1342 Togay Timur yenilgisi · 1381 tâbiiyet · 1386 Hâce Ali'nin ölümü.
