@@ -8,7 +8,7 @@ olduğundan dal depoya ~0 bayt ekler (yalnız tree + commit + `.nojekyll`).
 KULLANIM (hepsi yerel; hiçbiri push etmez, `--it` hariç):
   py arac/yayin_dali.py                 # `yayin` dalını yerelde (yeniden) kurar
   py arac/yayin_dali.py --kuru          # yalnız boyut/ölçü yaz, dal değişmez
-  py arac/yayin_dali.py --cikar <klasör># site dosyalarını klasöre aç (yerel sunucu sınaması)
+  py arac/yayin_dali.py --cikar <klasör># site dosyalarını YENİ/BOŞ klasöre aç (yerel sunucu sınaması)
   py arac/yayin_dali.py --it --onayli   # origin/yayin'i `--force-with-lease` ile yeniler (YALNIZ yayin dalı)
   py arac/yayin_dali.py --main --it --onayli
                                         # HEAD yerine origin/main'den kurar (checkout geride olsa da).
@@ -129,10 +129,15 @@ def dal_kur(liste, surum):
     return True, tree
 
 
+def cikar_engeli(klasor):
+    """Hedef yoksa ya da boş klasörse None. Hiçbir şey SİLİNMEZ (yanlış yol gerçek klasörü götürmesin)."""
+    if os.path.lexists(klasor) and not (os.path.isdir(klasor) and not os.listdir(klasor)):
+        return "--cikar: hedef var ve boş değil, silmiyorum: %s" % klasor
+    return None
+
+
 def cikar(klasor):
-    if os.path.exists(klasor):
-        shutil.rmtree(klasor)
-    os.makedirs(klasor)
+    os.makedirs(klasor, exist_ok=True)
     p = subprocess.Popen(["git", "archive", "--format=tar", "refs/heads/" + DAL], cwd=KOK, stdout=subprocess.PIPE)
     subprocess.run(["tar", "-x", "-C", klasor], stdin=p.stdout, check=True)
     p.wait()
@@ -159,6 +164,13 @@ def main(arg):
     global KAYNAK
     KAYNAK = "origin/main" if "--main" in arg else "HEAD"
     kuru = "--kuru" in arg
+    if "--cikar" in arg:
+        i = arg.index("--cikar") + 1
+        if i >= len(arg) or arg[i].startswith("--"):
+            print("--cikar bir klasör ister."); return 3
+        engel = cikar_engeli(arg[i])
+        if engel:
+            print(engel); return 3
     if KAYNAK == "HEAD" and git("status", "--porcelain", "--untracked-files=no"):
         print("UYARI: ağaç kirli; dal yine de HEAD commit'inden kurulur (kirli dosyalar girmez).")
     try:
