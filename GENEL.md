@@ -1,4 +1,26 @@
-# GENEL koordinatör notu — 27.12.2026 21:05 — MACAIR 27 ARALIK-B (local_90a12fa6), devralan
+# GENEL koordinatör notu — 27.12.2026 22:10 — MACAIR 27 ARALIK-B (local_90a12fa6)
+
+## PLAN (Emre, 27.12 gece, genel koordinatör ekranında: "tüm makineler çalışsın gerekirse; UMIT ve HAVVA mesaide yavaş ve kontrollü, ötekiler tam gaz")
+Aşağıdaki eski bölümlerle çelişirse BU bölüm geçerlidir. Her makine yalnız kendi satırındaki notları `not.py al` ile alır; dalını origin'e itme onayını kendi ekranında Emre'den ister, dal adını bana yazar. `main`e itmez, yeni post-it açmaz.
+| Makine | İş | Bitti ölçütü |
+|---|---|---|
+| MAC | koşu 1226 inişi ve yayın → Kapı MAC → `kosu-bekliyor` notlarını haritada doğrulama → Osmanlı gezgini | iniş main'de, yayın doğrulandı |
+| MAC Opus | #298 #301 #302 #303 #333 #379 #380 #382 #383 #387 #388 (devralma izni Emre'de), #338 #345 #348 #565 #367 #368 #389 #390 #391 #486 #517 | not cevaplı, dal ön kapıdan 0 |
+| KASA | `main`e itmeyi bıraktı; Mac iniş yaparken emrelic-postit-1227 17d6edb55 ön kapısı ve sıradaki demetin çevirisi | sonuç yazılı |
+| EMRELIC (temiz oturum) | #532 #533 (kaynak cevabı notta), #549 #587 #588, sonra #469 (büyük göller, arayüz) | not cevaplı, dal itilmiş |
+| HAVVA (temiz oturum; mesai Pzt-Cmt 09-19 hafif) | #496 #507 #489, sonra #500 #525 #485 | aynı |
+| UMIT (mesaide hafif; en çok 1 yürütücü) | #350 #351 #357 | aynı |
+| LAB | EczAsist önde; ekrandaki onay ve `lab-borc-1227` | rapor |
+
+Emre'nin öteki kararları: yalnız ad ya da rejim değişince TEK anlatı maddesi (iki künye de taraf, toplu "X → Y" maddesi yok); 9dd741388 iniş sonrası güncel main'e uyarlanır (sahibi local_2880217e).
+MACAIR 27'nin aktardığı iki Mac önlemi: ① koşu sürerken Mac'te ön kapı/denetle koşturulmaz ② koşular gece, kapı turları gündüz. (CLAUDE.md'ye yazılması Emre onayı ister.)
+
+## Durum 22:10
+main 67025d2f0 (KASA 6 dallık demet, denetle 0, yayın 0). Dolgu 21:52'de bitti (motor 0, dolgu 0); iniş push kapısının kuru sınamasında. LAB dışında bütün makineler içtimaya cevap verdi. MAC-4 emekli edildi; MAC-5 bağlamı dolu, emekli oluyor (#365 #366 #392 #395 #497 #508 koşu bekliyor, izleyen benim).
+Hazır dallar (Kapı MAC'e): postit-yurutucu-mac6 a7290e612 (ön kapı 0) · emrelic-postit-1227 17d6edb55, postit-opus-mac4 63b3e4327, postit-540-isa dd7d9c0e6 (üçü ÖLÇÜLMEDİ).
+
+---
+# 21:05 notu (önceki)
 
 20:48 notunun (MACAIR 27 ARALIK, local_7712fb02) yerine geçer. main = 27260586e (20:01). Haftalık kullanım %22 (Pazar tavanı %79).
 
