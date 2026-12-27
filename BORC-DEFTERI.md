@@ -2601,6 +2601,22 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] **Göl kıyısı:** maskedeki göller hâlâ Natural Earth; İznik, Ulubat, Manyas maskede görünmüyor (NE kümesinde yok ya da eşik altında; hangisi olduğu ölçülmedi). OSM göl çokgenleri indirilmedi (izin yalnız kara dosyası içindi).
 - [ ] **Koşu inişinden sonra** `arac/kiyi_uret.py` yeniden koşturulmalı (kaydırma tablosu havuz noktalarına bağlı; ~3,5 dk). Koşturulmazsa yeni kıyı noktaları kaymaz, maske çalışır. `KOSU-YAYIN.md` zincirine henüz eklenmedi.
 - **GÖRÜNÜM DEĞİŞİKLİĞİ (Emre görsün):** z ≥ 4,4'te kıyıda devlet renginde kalın hat yerine ince gri-mavi kıyı çizgisi var; odaktaki devletin kırmızı vurgusu yakında yalnız kara sınırında görünür.
+
+## KARAR-2712 — Emre'nin 27.12.2026 post-it kararları (genel koordinatör ekranı)
+- [ ] #469 büyük göller ayrı mavi katman olarak gösterilecek (arayüz işi).
+- [ ] #470 renk kırıntısı süzgeci: KOŞUDAN SONRA ayrı iş (motor).
+- [ ] #534 `butan`/`bhutan` tekilleştirme, Gilbert-Ellice künyeleri, UNTAC `isg`: KOŞUDAN SONRA (motor `renkler.py`).
+- [x] #493 1886 Güney Sudan / güney Etiyopya: beyanlı boşluk kalır; yeni künye açılmaz (ileride ayrı iş).
+- [x] #341 koşu numarası kuralı CLAUDE.md'ye eklendi. #346 kaynak okuyucu sürekli oturum KURAL YAPILMADI; gerektikçe Mac'ten bakılır.
+- [ ] #295 CShapes 2.0 indirme izni verildi; dosya `~/Documents/atlas-kaynaklar/cshapes/` (repoya girmez).
+
+## Post-it #576-579 (Mac yürütücüsü mac4, 27.12.2026)
+- TDV okunamadı (Cloudflare): tilimsan, kars, piri-reis, dalmacya, kazan-hanligi.
+- Silinen maddeler m-009271, m-009945, m-010767, m-011248, m-011255, m-011302; metni değişen maddelerin çevirileri yenilenmedi; denetle (D2 dahil), paketle, surum_damgala, kronoloji_sira uret koşturulmadı.
+- `node arac/kronoloji_sira.js uret`: kimliksiz iki madde (Bozcaada, İmroz) yüzünden HATA veriyor (bu dalın değişikliğinden önce de var).
+- #578: m-010766 (Bregenz 1523) yalnız ikincil kaynaklı (Vikipedi, açılamayan HLS); akademik teyit borcu.
+- Herseknovi: isg: ve m-011013 1538-10-27'ye taşındı; haritada görünmesi koşu/paket bekler.
+- #576: m-009314 (Şeyh Bedreddin isyanı) t 1416-05-01'in ayını gösteren kaynak okunmadı (maddede yalnız yıl); yıl düzeyine indirme açık.
 ## Grup latin-2000 (post-it #419 #420 #421 #423 #424, 27.12.2026, dal postit-419)
 - [ ] #419 ABD–Meksika "taralı alan": `devlet` gövde verisinde sınıra dik ince dişler (abd/meksika sırayla; 1925 · 1975 · 2000 aynı, 1880 yok). Desen katmanı değil. Kaynağı (koşu 1224 gövdesi mi, parçaya yayma mı) ÖLÇÜLMEDİ; MOTOR/veri işi.
 - [ ] #420: 8 Nikaragua noktası haritaya ancak MAC koşusunda yansır; etkisi ölçülmedi. Laguna de Perlas GeoNames'te bu adla bulunamadı.
@@ -2791,3 +2807,6 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - #570: yalnız Troyes, Arras, Provence birleştirildi (#572-7 Pireneler de); öteki tekrar adayları duruyor.
 - Silinen m-008518, m-009360, m-009522, m-010111..13, m-012618 ve değişen başlıkların çevirileri, paketler, kronoloji_sira yenilenmedi; denetle koşturulmadı.
 - Yan bulgu (#570): Provence 1481 maddesinin kaynağı Britannica (CLAUDE.md: kaynak olamaz); düzeltilmedi.
+
+## Post-it #567 (27.12.2026)
+- Debre (Dibra) 1395-01-01 Osmanlı başlangıcı (data/yerlesimler_ok104.js) kaynaksız; m-008985 yalnız odak_yer bağıyla taşıyor. TDV kumanova yeniden okunmadı.
