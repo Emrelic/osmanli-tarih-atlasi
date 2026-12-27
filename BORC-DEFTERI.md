@@ -2907,3 +2907,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 | U-2712-362 | 27.12 | #362 | 3191dae56'daki Paraguay-Brezilya-Arjantin sınır noktaları main'e hiç girmedi (yedek-mac-2112 dalında); bu turda yalnız #363'ün Puna noktaları alındı. | AÇIK |
 | U-2712-363 | 27.12 | #363 | 1899 Puna de Atacama hakem kararı metni okunmadı (C-P363-2); üç nokta komşu merkez zinciriyle, beyanlı. | OKUNMADI |
 - **B-346 (27.12, postit-opus-mac4):** Batı Çölü için NMA «About Warakurna» künyeye yazıldı. Orta ve Güney Avustralya ile Pilbara-Murchison için AIATSIS/Tindale (1974) hâlâ okunmadı.
+- [ ] B-HAVVA-1228-519 (28.12.2026, HAVVA): Hocavend, Mahmudâbâd (1917-11-07..1920-04-27) ve Lenkeran (1917-11-07..1918-08-04) yerel idaresi için kaynak OKUNMADI; beyanlı boşluk yazıldı. Norapat/Kliçatak zinciri Erivan'dan devlet düzeyinde devralındı (yerin kaynağı okunmadı).
