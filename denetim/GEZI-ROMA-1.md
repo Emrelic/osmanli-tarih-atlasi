@@ -5,6 +5,9 @@ Kapsam sırası: 1204 sonrası devletler → Bizans → Roma. Bu dosya YALNIZ ve
 denemem izin sistemince reddedildi ve dolanılmadı. Bu yüzden aşağıdakilerin hiçbiri "nota hazır" değildir.
 "Okunmadı ≠ yok ≠ temiz." Veri değiştirilmedi. Not açılamaz (GitHub 401, Emre yenileyecek).
 
+**Etkilenen yer sayısına göre sıra:** B1 Bari/Güney İtalya (37) › A4 İznik/Kütahya 1233 (5) = A5 Trabzon/Ordu 1350 (5) ›
+A1 Yanya (1 yerleşim, ama Epir 1318-1430 zinciri) › A2 Arta (1) › A3 Kefalonya (1) › B2 Galya (0; devlet hiç boyanmıyor) › B3 Ravenna (1).
+
 Taranan (1204+): latin-imparatorlugu, iznik-imparatorlugu, trabzon-rum, epir-despotlugu, selanik-kralligi,
 selanik-imparatorlugu, atina-dukaligi, mora-despotlugu, ahaya-prinkepsligi, teodoro, kefe-gazaria, kefalonya-palatin.
 Taranmadı: bizans, eksarhlıklar, katepanlık, roma-* (sıra gelmedi).
@@ -53,6 +56,31 @@ Ayıklanan sahte sinyal: `1281-01-01` kırılmaları atlas pencere başıdır (�
 ## A8 — Selanik: Osmanlı fethi (1387-04-09) ile 1402-07-28 arası ve Yanya 1430 sonrası zincir
 - Selanik `v:` (haraçgüzâr) 1372→1387-04-09, `s:` zinciri 1387-04-09'dan sonrasını ölçemedim (yerleşim nesnesinde `s:` ayrı
   ya da başka katmanda; `s:` çıktım 1387'de kesiliyor). Ölçülemedi — hüküm yok.
+
+## ---- Bizans 610-1204, eksarhlıklar, Roma, Batı Roma, Galya (veriden; kaynak OKUNMADI) ----
+Taranan: bizans, ravenna-eksarhligi, bizans-afrika-eksarhligi, bizans-katepanlik-italya, roma-kralligi, roma-cumhuriyeti,
+roma-imp, bati-roma, galya-imp. Ölçüt: `s:` sınır günü ≥2 yerleşim ve ±30 gün içinde konuyla ilgili kronoloji maddesi
+(34554 madde). Sonuç: en kalabalık 8 sınır günü her devlette maddeli göründü (süzgeç gevşek: başlıkta roma/bizans/fetih/arap…
+geçen herhangi bir madde sayıldı, GERÇEK eşleşme okunmadı). `-0128-01-01` ve `-0028-01-01` ilk çıktıda "madde yok" göründü ama
+elle bakınca maddeleri var (Asia eyaleti; Moesia), yani sahte pozitif; aday değil. Yalnız-yıl-başı (`-01-01`) kırılmaları kaynak
+okunmadan gün olarak güvenilmez.
+
+## B1 — Bari ve Güney İtalya: Bizans 1071-01-01'de bitiyor, Katepanlık künyesi 1071-04-16 (yer etkisi: 37 yerleşim)
+- Veri: `bizans` `s:` 1071-01-01'de biten 37 yerleşim (Brindisi, Lecce, … ); `Bari` (41.117, 16.871) `s:` 871-02-03→1071-01-01 `bizans`,
+  sonra `apulya-dukaligi`. Künye `bizans-katepanlik-italya` t = 1071-04-16 (kron: sona erdi). Fark 105 gün; Bari'nin düşüşü
+  için kaynak OKUNMADI (verideki gün 16 Nisan 1071 ile `s:` t = 1 Ocak tutarsız).
+- Yan: Katepanlığın tek yerleşim kaydı 1000-01-01→1068-01-01 (künye 975→1071).
+## B2 — Galya İmparatorluğu haritada görünmüyor (yer etkisi: 0 yerleşim, devlet 14 yıl, Galya+Britanya+Hispania)
+- Veri: `galya-imp` (260-01-01→274-01-01, kron 4 madde) için `s:` kaydı 0. Paris, Lyon, Köln, Trier 260-274 arasında `roma-imp`/`bati-roma`
+  zincirinde. Künye var ama harita hiç boyamıyor. Kaynak okunmadı; kapsam ve gün (yıl başı) kaynağa muhtaç.
+## B3 — Ravenna Eksarhlığı tek yerleşimle temsil ediliyor; sonrasında 756→1276 `__BOSLUK__` (Ravenna)
+- Veri: `ravenna-eksarhligi` 584→751, yalnız `Ravenna` (44.418, 12.203). 751-01-01→756 `langobard`, sonra 520 yıl `__BOSLUK__`.
+  Boşluk Bizans kapsamı dışı (Papalık/Frank dönemi) ama Bizans İtalyası künyesiyle aynı yerde; kaynak okunmadı.
+## B4 — Bizans künyesinde 395-1204 arası kronoloji maddesi yok
+- Veri: `bizans.kronoloji` ilk madde 1204-04-13; 330-1204 arası 0 madde. Başka dosyalarda maddeler var (sınır günleri ±30 g içinde
+  göründü), yani sorun yalnız künye `kronoloji:` dizisinde; Değişmez 2'yi etkilemez. Hüküm verilmedi.
+## B5 — Ravenna `s:` 756-01-01→1276 `__BOSLUK__`, Paris 476→486 ve 843→1000, Lyon 855→933, Cartagena 476→554: boşluklar
+- Bizans/Batı Roma sonrası boşluklar; kapsam dışı olabilir, ölçüldü, kaynağa bakılmadı.
 
 ## Zayıf / ayıklananlar
 - Atina: `s:` t 1456-06-04, künye 1458-06-04, kronoloji 1456-05-01 Turahan (şehir) / 1458 Akropolis: tutarlı görünüyor, aday değil.
