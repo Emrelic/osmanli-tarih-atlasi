@@ -2604,3 +2604,8 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] VERİ (baltik-2000): d2000-pl-lt/pl-ru/lt-ru-2 ve lv-lt/lv-by/lt-by üçlü kavşaklarında 2-4 km'lik çakışan hat ucu var (Natural Earth ile ölçüldü); zararı küçük, düzeltilmedi (harita-2000 hat üreticisinin işi).
 - [ ] VERİ (baltik-2000): d1923-fi-se hattı 1923-10-29'da bitiyor; 2000 için Finlandiya–İsveç (Tornio) hattı yok. Ölçülmedi/düzeltilmedi.
 - [ ] KAYNAK (baltik-2000): 1921 Åland, 1945 PL-SSCB, 1920 Tartu, 1905 Karlstad metinleri OKUNMADI; sahiplik Natural Earth + künye dayanağıyla BEYANLI.
+## grup arabistan-2000 (post-it #371/#425/#426/#428) · 27 Aralık 2026 · oturum-32ab48
+- `postit-425` dalı: 15 kapsama noktası + Vâdî Sirhân sahibi. `denetle` KOŞTURULMADI; haritada MAC koşusundan sonra görünür. Dal itme onayı Emre'den bekleniyor.
+- D hattı eksikleri (üretici `arac/harita_kesit_hat.py` işi, düzeltilmedi): 2000'de Umman-BAE hattı yok · OAC-Çad hattı 21.84-22.19D arasında kopuk (~10.7-10.9K) · 1938 kesit dosyasında Irak-Suudi hattı yok (1950 dosyasındaki iki parça kapsıyor mu, denenmedi).
+- Açık kalan: 1938'de Necef güneyinde Ürdün taşması (8/400 örnek) — Necef 1948-49 zinciri için kaynaklı kayıt yok · Suudi-Yemen arası 12 Haziran 2000 Cidde Antlaşması öncesi belirsiz, nokta konmadı.
+- Okunmadı: Hadda 1925 antlaşma metni, Suudi-Umman 1990, Umman-BAE 1999-2008 metinleri (koordinatlar Natural Earth ve atlas D hattına dayanır).

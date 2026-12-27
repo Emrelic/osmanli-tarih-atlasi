@@ -782,6 +782,7 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_399.js",
     "yerlesimler_postit_393.js",
     "yerlesimler_postit_438.js",
+    "yerlesimler_postit_425.js",
     "yerlesimler_postit_370.js",
     "yerlesimler_postit_373.js",
     "yerlesimler_postit_398.js",
