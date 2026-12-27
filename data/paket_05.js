@@ -10922,7 +10922,7 @@ window.DEVLETLER = [
     { kimlik:"m-024249", odak_yer:["Niğbolu","Vidin"], t:"1396-09-25", tur:"savas", b:"Niğbolu Savaşı: Vidin'e giren Haçlılar, Yıldırım Bayezid'e yenildi", kaynak:"TDV `nigbolu-savasi` (25 Eylül 1396)" },
     { kimlik:"m-024251", odak_yer:["Niğbolu","Bursa","Vidin"], t:"1396-09-25", tur:"son", b:"Niğbolu zaferinden sonra Bayezid Vidin Prensliği'ni Osmanlı'ya kattı, Sracimir Bursa'ya götürüldü (katılma günü kaynakta yok; zafer günü verildi)", kaynak:"TDV `vidin`; TDV `nigbolu-savasi`" }
   ] },
-{ id:"kartli-kralligi", ad:"Kartli Krallığı (1762'den Kartli-Kaheti)", tur:"krallik", bolge:"kafkasya",
+{ id:"kartli-kralligi", ad:"Kartli Krallığı", tur:"krallik", bolge:"kafkasya",
   f:"1484-01-01", t:"1801-09-24",
   ozet:"Gürcistan'ın 15. yüzyıl sonunda bölünmesinden doğan Tiflis merkezli krallık; 1762'de Kaheti ile birleşti, 1801'de Rusya'ya ilhak edildi. gurcistan künyesi (1008-1801) aynı toprağı taşımayı sürdürür; harita rengi verilmedi.",
   kaynak:"f: Encyclopaedia Iranica 'KARTLI': 'From 1484 to 1762 Kartli was as a distinct political entity mostly dominated by Persia' (YIL) · t: TDV `gurcistan`: 'I. Pavel, 1800'de Kartli ve Kahet çarlığını feshedip 12 Eylül 1801 tarihli emirle Rusya'nın bir eyaleti ilân ederek'. Öneren: KRONO-KAFKAS-0929 + KUNYE-DUNYA-0929.",

@@ -36,13 +36,13 @@
     },
     {
      "yol": "data/olaylar_ek5.js",
-     "sha": "0595efa4dd0e2623",
-     "bayt": 537553
+     "sha": "b4780ae5094f4075",
+     "bayt": 536644
     },
     {
      "yol": "data/olaylar_ek6.js",
-     "sha": "88def4387e22971e",
-     "bayt": 75425
+     "sha": "dcde5a2f31dcfbaf",
+     "bayt": 75663
     },
     {
      "yol": "data/olaylar_ilirya_0072.js",
@@ -55,7 +55,7 @@
      "bayt": 128211
     }
    ],
-   "bayt": 1018771
+   "bayt": 1017876
   },
   {
    "paket": "data/paket_02.js",
@@ -77,8 +77,8 @@
     },
     {
      "yol": "data/olaylar_ek10.js",
-     "sha": "9fd67841a3fdf49a",
-     "bayt": 85203
+     "sha": "91c9a1fad1974caf",
+     "bayt": 82828
     },
     {
      "yol": "data/olaylar_ek11.js",
@@ -96,7 +96,7 @@
      "bayt": 48332
     }
    ],
-   "bayt": 182214
+   "bayt": 180645
   },
   {
    "paket": "data/paket_03.js",
@@ -113,11 +113,11 @@
     },
     {
      "yol": "data/olaylar_ek16.js",
-     "sha": "76eeb60f84e96bba",
-     "bayt": 157652
+     "sha": "2dce6fae39446279",
+     "bayt": 155427
     }
    ],
-   "bayt": 211202
+   "bayt": 210435
   },
   {
    "paket": "data/paket_04.js",
@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "f010af35f4db6848",
-     "bayt": 7009837
+     "sha": "fef15ce7ee66a66c",
+     "bayt": 7009812
     }
    ],
-   "bayt": 6397496
+   "bayt": 6397471
   },
   {
    "paket": "data/paket_06.js",
@@ -617,7 +617,7 @@
     },
     {
      "yol": "data/olaylar_2s_0918.js",
-     "sha": "79d84d016bb5b432",
+     "sha": "94973f0350468106",
      "bayt": 51618
     },
     {
@@ -965,8 +965,8 @@
     },
     {
      "yol": "data/olaylar_p0049.js",
-     "sha": "67070282cbc88566",
-     "bayt": 35581
+     "sha": "070b0e9646ebef16",
+     "bayt": 35913
     },
     {
      "yol": "data/olaylar_p0050.js",
@@ -1015,8 +1015,8 @@
     },
     {
      "yol": "data/olaylar_p0059.js",
-     "sha": "8645648c0c4c6bb6",
-     "bayt": 3833
+     "sha": "1f8cede8628271bf",
+     "bayt": 5063
     },
     {
      "yol": "data/olaylar_sehir_ilk.js",
@@ -1024,7 +1024,7 @@
      "bayt": 31208
     }
    ],
-   "bayt": 176322
+   "bayt": 176886
   },
   {
    "paket": "data/paket_16.js",
@@ -2132,8 +2132,8 @@
     },
     {
      "yol": "data/olaylar_fransa_kontrol_1027.js",
-     "sha": "4a53303135d4876e",
-     "bayt": 48142
+     "sha": "a3b5883fedbdb8cc",
+     "bayt": 48135
     },
     {
      "yol": "data/olaylar_napolyon_italya_1028.js",
@@ -2141,7 +2141,7 @@
      "bayt": 58294
     }
    ],
-   "bayt": 134539
+   "bayt": 134532
   },
   {
    "paket": "data/paket_36.js",
