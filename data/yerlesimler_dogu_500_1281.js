@@ -558,11 +558,9 @@ window.YERLESIMLER_DOGU_500_1281 = [
     "kesinlik": "yil",
     "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu), «VII. THE ALAUNGPAYA DYNASTY 1752–1824»; Alaungpaya Halin çevresinde: «He went out and met those Talaings in the scrub jungle south of Halin in Shwebo district.»; son: D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Operations began on 14 November, and a fortnight later, after an almost bloodless campaign, Mandalay was occupied and Thibaw surrendered.»; «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions» | BEYANLI YAKLAŞIKLIK: 1752 yılı içinde gün bulunamadı."
    },
-   {
-    "f": "1886-01-01",
-    "t": "1948-01-04",
-    "d": "ingiliz-burma",
-    "kesinlik": "gun",
+   {"f":"1886-01-01", "t":"1937-04-01", "d":"ingiliz-hindistani", "kesinlik":{"f":"gun","t":"yil"}, "kaynak":"D. G. E. Hall, A History of South-East Asia (Macmillan 1968; önceki oturumda okundu): «Burma therefore was united as a province of British India» | #512 (27.12.2026): 1937-04-01 öncesi Burma, İngiliz Hindistanı'nın parçası olarak boyanır (Mandalay ve öteki Burma noktalarıyla tek kural; kırılma maddesi m-029541, Government of Burma Act 1935; 1 Nisan günü teyitsiz, yıl teyitli)"},
+     {"f":"1937-04-01", "t":"1948-01-04", "d":"ingiliz-burma",
+    "kesinlik": {"f":"yil","t":"gun"},
     "kaynak": "D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions»; «Burma therefore was united as a province of British India»"
    },
    {
