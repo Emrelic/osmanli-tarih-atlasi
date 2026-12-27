@@ -69,15 +69,15 @@ window.OLAYLAR_EK20 = [
 
 // ④ 1467-01-01 — veri: Van · Bitlis · Bargiri · Hoşap · Kotur  karakoyunlu → akkoyunlu
 //    TDV `akkoyunlular` YILI VERİYOR, GÜNÜ VERMİYOR ⇒ `YYYY-01-01`
-{ kimlik:"m-009891","toprak":true,  bolge:4, t:"1467-01-01",
-  b:"Uzun Hasan Karakoyunlu Devleti'ne son verdi — Van gölü havzası Akkoyunlu'ya geçti",
+{ kimlik:"m-009891", "sonra":["m-009902"], "sira_dayanak":"mantıksal (kaynaksız): maddenin kendi anlatımında havza Cihan Şah'ın ortadan kalkması üzerine el değiştirir (#577)","toprak":true,  bolge:4, t:"1467-01-01",
+  b:"Van gölü havzası Akkoyunlu idaresine geçti",
   tur:"savas",
   onem:4, dunya:2, kapsam:"dis",
   etiket:["toprak-kazanc","savas","konu-askeri"],
   yer:"Van",
   yer_id:"Eski Van (Tuşpa)",
   kisiler:"Uzun Hasan, Karakoyunlu Cihan Şah",
-  d:"Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak Karakoyunlu Devleti'ne son verdi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasıyla Van gölü havzası — Van, Bitlis, Bargiri (Muradiye), Hoşap ve Kotur — Karakoyunlu'dan Akkoyunlu idaresine geçti. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu.", ic_not_d:"TDV maddesi yılı veriyor, günü vermiyor.",
+  d:"Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasıyla Van gölü havzası — Van, Bitlis, Bargiri (Muradiye), Hoşap ve Kotur — Karakoyunlu'dan Akkoyunlu idaresine geçti. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu.", ic_not_d:"TDV maddesi yılı veriyor, günü vermiyor.",
   kaynak:"akkoyunlular" },
 
 // ⑤ 1490-01-01 — veri: Kutaisi `s:` 1490-01-01 · en yakın madde 309 GÜN ötede

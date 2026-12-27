@@ -51,15 +51,15 @@ window.OLAYLAR_P0055 = [
   kaynak:"sehirkoy · musa-celebi · nis", duygu:["⚔️"] },
 
 // ── ③a 1538 · Herseknovi (Castelnuovo) zaptedildi ───────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-011013","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1538-01-01", kesinlik:"yil", k:"kayip", kapsam:"ic", etiket:["toprak-kayip","savas","konu-askeri"],
-  b:"Herseknovi (Castelnuovo) Andrea Doria tarafından zaptedildi",
-  gun:"1538 — kaynak ay ve gün vermiyor",
+{ taraflar: ["osmanli"], kimlik:"m-011013","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1538-10-27", kesinlik:"gun", "ic_not_578":"#578 (27.12.2026): gün Treccani EI «Castelnuovo di Cattaro»dan (27 ottobre 1538); aşağıdaki ic_not_gun ve ic_not_d'deki «gün bulunamadı / sıra verilmiyor» kaydı bununla kapandı. TDV dalmacya kaleyi Andrea Doria'nın aldığını yazar; Treccani hücumu Vincenzo Cappello'ya verir, asker çıkaran Doria'dır.", k:"kayip", kapsam:"ic", etiket:["toprak-kayip","savas","konu-askeri"],
+  b:"Herseknovi (Castelnuovo) müttefiklerce zaptedildi",
+  gun:"27 Ekim 1538",
   yer:"Herseknovi (Nova / Castelnuovo, bugünkü Herceg Novi)", yer_id:"Herseknovi (Herceg Novi)",
   kisiler:"Andrea Doria",
-  d:"Osmanlı'ya karşı birleşen müttefik donanmanın kumandanı Andrea Doria, Adriyatik kıyısında Dalmaçya'nın güneyindeki Herseknovi (Castelnuovo) kalesini ele geçirdi. Aynı yıl Dalmaçya'da Venedikliler de Osmanlı elindeki bazı kasabaları almış, Osmanlı kuvvetleri başka kalelerle karşılık vermişti. Kale bir yıl sonra geri alındı; Osmanlı hükümranlığı hukuken sürdüğü için bu ara dönem haritada taralı işgal örtüsüyle gösterilir.",
+  d:"Preveze'den bir ay sonra müttefikler Herseknovi (Castelnuovo) kalesine yöneldi. Andrea Doria asker ve top çıkardı; Venedik kumandanı Vincenzo Cappello 27 Ekim'de kaleyi hücumla aldı ve kale İspanyollara bırakıldı. Aynı yıl Dalmaçya'da Venedikliler de Osmanlı elindeki bazı kasabaları almış, Osmanlı kuvvetleri başka kalelerle karşılık vermişti. Kale bir yıl sonra geri alındı; Osmanlı hükümranlığı hukuken sürdüğü için bu ara dönem haritada taralı işgal örtüsüyle gösterilir.",
   ic_not_gun:"TDV dalmacya: «Castelnuovo Kalesi ise aynı yıl Andrea Doria tarafından zaptedilmiş» — «aynı yıl» cümleden önce anlatılan 1538 Venedik taarruzunun yılı. Ay/gün BULUNAMADI (aranacak: C. H. Imber, Archivum Ottomanicum IV, 1972, s. 203-216 — okunmadı). Veride isg f:1538-01-01 zaten vardı.",
   ic_not_d:"YAMA-A6C M-0063-2 taslağındaki «Preveze Savaşı'ndan sonra düştü» yan cümlesi YAZILMADI: TDV barbaros-hayreddin-pasa yalnız «daha önce ele geçirilen» diyor, Preveze'ye göre sırayı vermiyor. Taslaktaki «İspanyol garnizonu» ifadesi de bu oturumun okuduğu TDV gövdelerinde yok — yazılmadı (isg d:'ispanya' önceki oturumun kaydı, dokunulmadı).",
-  kaynak:"dalmacya · barbaros-hayreddin-pasa", duygu:["⚔️"] },
+  kaynak:"dalmacya · barbaros-hayreddin-pasa · Treccani, Enciclopedia Italiana, «Castelnuovo di Cattaro» (treccani.it/enciclopedia/castelnuovo-di-cattaro_(Enciclopedia-Italiana); okundu 27.12.2026): «il 27 ottobre assaltò ed espugnò la fortezza»", duygu:["⚔️"] },
 
 // ── ③b 10 Ağustos 1539 · Herseknovi geri alındı ─────────────────────────
 { taraflar: ["osmanli"], kimlik:"m-011044","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1539-08-10", kesinlik:"gun", k:"fetih", kapsam:"ic", etiket:["toprak-kazanc","savas","konu-askeri"],

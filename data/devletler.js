@@ -13459,9 +13459,9 @@ window.DEVLETLER = [
   ]
 },
 { id:"kudus-kralligi", ad:"Kudüs Haçlı Krallığı", tur:"krallik", bolge:"suriye-filistin",
-  f:"1099-07-15", t:"1291-07-14", baskent:"Kudüs (1099-1187) → Akkâ (1191-1291; 1229-1244 Kudüs yeniden elde)", boya_gerekli:true,
+  f:"1099-07-15", t:"1291-07-22", baskent:"Kudüs (1099-1187) → Akkâ (1191-1291; 1229-1244 Kudüs yeniden elde)", boya_gerekli:true,
   ic_not_f:"TDV: kudus (\"Böylece beş hafta süren kuşatmadan sonra şehir düştü (23 Şâban 492 / 15 Temmuz 1099).\") — haclilar başlığı 'Kudüs Krallığı (1099-1291)'.",
-  ic_not_t:"[19 Ekim 2026 kunye turu] t 1291-05-18 (Akka) → 1291-07-14: Haçlı kıyı devleti Sûr’un düşüşüne dek sürdü (TDV sur--lubnan: Halîl 14 Temmuz 1291’de Sûr’u ele geçirdi; Akka 18 Mayıs 1291, TDV haclilar). Aynı polity GENİŞLETİLDİ. | ONCEKI BEYAN: TDV: haclilar (\"Bir buçuk ay süren çatışmalardan sonra 18 Mayıs 1291’de Akkâ fethedildi.\") — t kuşak sınırı 1281'i aşar; künye t'si gerçek tarihtir (brif).",
+  ic_not_t:"[27 Aralık 2026, post-it #556] t 1291-07-14 → 1291-07-22: Haçlılar Beyrut'u 23 Receb 690'a dek tuttu (M. Kılıç 2010, s.153). Aynı polity GENİŞLETİLDİ. | [19 Ekim 2026 kunye turu] t 1291-05-18 (Akka) → 1291-07-14: Haçlı kıyı devleti Sûr’un düşüşüne dek sürdü (TDV sur--lubnan: Halîl 14 Temmuz 1291’de Sûr’u ele geçirdi; Akka 18 Mayıs 1291, TDV haclilar). Aynı polity GENİŞLETİLDİ. | ONCEKI BEYAN: TDV: haclilar (\"Bir buçuk ay süren çatışmalardan sonra 18 Mayıs 1291’de Akkâ fethedildi.\") — t kuşak sınırı 1281'i aşar; künye t'si gerçek tarihtir (brif).",
   ozet:"I. Haçlı Seferi'nin 1099'da Kudüs'ü Fâtımîlerden almasıyla kurulan Latin krallığı; 1187 Hıttîn'den sonra Akkâ merkezli kıyı devletine dönüştü, 1291'de Memlükler Akkâ'yı alınca sona erdi.",
   kaynak:"TDV: kudus #3 (Haçlılar Dönemi, Işın Demirkent); haclilar",
   kronoloji:[
