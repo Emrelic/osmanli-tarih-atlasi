@@ -168,7 +168,7 @@ window.OLAYLAR_P0049 = [
   d:"Gümrü Antlaşması'ndan sonra Doğu Cephesi, elviye-i selâsenin Gürcistan elindeki kısmına yöneldi. TDV'nin Ardahan maddesine göre Gürcü ve Ermeni çeteleriyle süren mücadelenin sonunda 23 Şubat 1921'de Artvin ile birlikte Ardahan sancağı da kurtarıldı. Kâzım Karabekir maddesi bu hamleyle Çürüksu, Acara ve Batum kazaları dışında kalan elviye-i selâse topraklarının geri alındığını yazar.",
   kaynak:"ardahan · kazim-karabekir" },
 
-{ taraflar: ["osmanli"], kimlik:"m-017631","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1921-03-16", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
+{ "taraflar": ["osmanli", "tbmm-turkiye", "sovyet-rusya"], kimlik:"m-017631", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-017629 «Moskova Antlaşması — Türk-Sovyet sınırının tahdidi» — TDV kars: 'Moskova (16 Mart 1921) ve Kars (13 Ekim 1921) antlaşmalarıyla yapılan son sınır tashihleri' · IBS No. 29 Turkey–U.S.S.R. (1964) s.4-6: 'The Treaty of Moscow (1921) delimited the boundary as it exists today'","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1921-03-16", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
   b:"Moskova Antlaşması — TBMM ile Sovyet Rusya doğu sınırını belirledi",
   gun:"16 Mart 1921",
   yer:"Moskova; Kars, Ahıska", yer_id:"Kars", kisiler:"",

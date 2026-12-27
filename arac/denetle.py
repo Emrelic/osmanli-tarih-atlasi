@@ -1208,6 +1208,30 @@ def ikiz_ayikla(Y, yakin):
     return beyansiz, beyanli, bozuk
 
 
+def toplu_devir_tekrari(O):
+    """MUKERRER-1227: otomatik "N yerleşim el değiştirdi" maddesi, aynı günün anlatılı
+    maddesinin zaten andığı yerleri tekrar sayıyorsa listeler (ör. 29.10.1923 "Cumhuriyet
+    ilân edildi" + 5 toplu madde). Yalnız bilgi: bloke etmez."""
+    def oto(o):
+        return ("once1281-geriye" in (o.get("etiket") or [])
+                and "el değiştirdi" in (o.get("d") or ""))
+    gunler = {}
+    for o in O:
+        if not oto(o):
+            gunler.setdefault(o["t"], []).append(
+                _2s_norm(" ".join([o.get("b") or "", o.get("yer") or "", o.get("d") or ""])))
+    bulunan = []
+    for o in O:
+        if not oto(o):
+            continue
+        yerler = [_2s_norm(re.sub(r"\s*\(.*?\)", "", y).strip())
+                  for y in (o.get("yer") or "").split(",") if y.strip()]
+        metinler = gunler.get(o["t"], [])
+        if yerler and all(any(y and y in m for m in metinler) for y in yerler):
+            bulunan.append(o)
+    return bulunan
+
+
 def olaylari_yukle():
     olaylar = []
     # 🔴 24 Eylül 2026, Emre'nin hükmü: `kronoloji_sinir*.js` EVRENE KATILDI.
@@ -3974,7 +3998,6 @@ BILINEN_AYRI = {
     ("Lahor Gazneliler'den Gurlular'a geçti (Hüsrev Melik teslim)", "Gurlular hileyle Lahor'da Hüsrev Melik'i esir alarak Gazneli Devleti'ne son verdi"),
     ('Liaoyang: sahip Jin (Curçen) → Doğu Xia (Pu-xian Wannu)', 'Liaoyang: sahip Doğu Xia (Pu-xian Wannu) → Moğol İmparatorluğu'),
     ("Phagmodrupa mezhebi iç savaşı kazanıp Tibet'in idaresini ele geçirdi", 'Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung'),
-    ('Antonio de Mendoza ilk Yeni İspanya valisi (viceroy) olarak göreve başladı — Tilantongo', 'İlk genel vali Antonio de Mendoza atanıp Yeni İspanya resmen kuruldu'),
     # ==== DOGU-500-1281 BILINEN_AYRI SONU ====
     # 🆕 21 KASIM 2026 — LAB19, EMRELİC kararı: 6 GÖRÜNÜM ÇİFTİ (olaylar_p0917taraf.js × kronoloji_sinir_*).
     # Aynı olay iki dosyada bilerek duruyor: olaylar_* küresel olay listesinde, kronoloji_sinir_* devlet künyelerinde
@@ -4493,8 +4516,6 @@ BILINEN_AYRI = {
     ('Persepolis: Ahameniş (Pers) İmparatorluğu dönemi başlar',
      "Ahameniş Darius Gandhara'yı fethetti: Taksila bölgesi Gandhara krallığından Pers İmparatorluğu'na geçti"),  # no 8 AYRI: Persepolis / Gandhara
     ("Hannibal Mago Selinus ve Himera'yı yıktı: Kartaca batı Sicilya'ya yerleşti",
-     "Kartacalılar Himera'yı neredeyse tamamen yıktı (MÖ 409)"),  # no 9 GORUNUM: Himera yıkımı
-    ("Hannibal Mago Selinus ve Himera'yı yıktı: Kartaca batı Sicilya'ya yerleşti",
      "Kartacalılar Selinous'u yıktı (MÖ 409)"),  # no 10 GORUNUM: Selinus yıkımı
     ("Zhou Kralı Weilie Han hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri",
      "Zhou Kralı Weilie Wei hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri"),  # no 11 AYRI: Zhou: Han / Wei ayrı tanıma
@@ -4510,14 +4531,6 @@ BILINEN_AYRI = {
      'Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu'),  # no 17 AYRI: Ahameniş sonu / Ekbatana devri
     ('Babil, Uruk: Büyük İskender İmparatorluğu (Argead nominal) → Selevkos İmparatorluğu',
      'Pasargad, Susa: Büyük İskender İmparatorluğu (Argead nominal) → sahipsiz aralık; IV. Aleksandros öldürüldü'),  # no 18 AYRI: Babil→Selevkos / Pasargad→sahipsiz
-    ('Demetrios Poliorketes Makedonya kralı ilan edildi',
-     'Demetrios Poliorketes kendini Makedonya kralı ilân ettirdi (MÖ 293)'),  # no 20 GORUNUM: Demetrios kral ilanı
-    ("Samnium Roma'ya katıldı: Üçüncü Samnit Savaşı sona erdi",
-     'Samnium ve Sallentina: Samnit Savaşları sona erdi: Samnium Roma çevresine girdi'),  # no 21 GORUNUM: Samnium Roma'ya katıldı
-    ("Roma Sardinya ve Korsika'yı Kartaca'dan aldı",
-     "Sardinia: Sardinia Roma'ya geçti (Kartaca tanıdı)"),  # no 23 GORUNUM: Sardinya Roma'ya
-    ('Sirakuza, Syrakusai: Sirakuza (Syrakousai) → Roma Cumhuriyeti',
-     "Sicilia: Sirakuza düştü: doğu Sicilya Roma Cumhuriyeti'ne geçti"),  # no 24 GORUNUM: Sirakuza düştü
     ("Zhang Han Yong Kralı oldu, başkent Feiqiu: Feiqiu (Xingping) Yong Krallığı'na geçti",
      "Han Feiqiu'yu aldı, Zhang Han öldü: Feiqiu Yong Krallığı'ndan Han'a geçti"),  # no 26 AYRI: Feiqiu iki ayrı el değiştirme
     ("Han hanedanının kuruluşu - Liu Bang'ın imparator ilanı (MÖ 202): Batı Han hanedanı kurulur",
@@ -4530,68 +4543,30 @@ BILINEN_AYRI = {
      'Pompeius Seleukos Devleti’ni sona erdirdi: Şam Roma Suriye’sine katıldı'),  # no 31 AYRI: Kommagene / Seleukos sonu
     ("Pompeius Bithynia ile Pontus'un batısını birleştirip Bithynia et Pontus eyaletini kurdu",
      'Bithynia et Pontus (Bithynia kısmı) eyaleti: Karadeniz Ereğli Roma hâkimiyetine girdi'),  # no 32 PARCA: Bithynia et Pontus eyaleti (parça: Ereğli)
-    ("Roma Kıbrıs'ı Ptolemaios'tan alıp ilhak etti; Cato adaya gönderildi",
-     'Kıbrıs Roma hâkimiyetine girdi: Lefkoşa, Girne, Tuzla (Larnaka) Roma Cumhuriyeti’nde'),  # no 33 GORUNUM: Kıbrıs ilhakı
-    ("Thapsus: Caesar Juba I'i yendi; Doğu Numidia Africa Nova eyaleti oldu",
-     'Africa Nova (MÖ 46): batı Tunus şehirleri Roma Cumhuriyeti hâkimiyetine girdi'),  # no 34 GORUNUM: Africa Nova
-    ("Roma Misiri'nin basi - Octavian Iskenderiye'yi alir: Roma Mısır'ı alır (Octavian)",
-     'Mısır (Aegyptus) Roma hâkimiyetine girdi'),  # no 35 GORUNUM: Mısır Roma'ya
     ("Raetia ve Noricum Roma'ya katıldı: Tiberius ve Drusus Alp ötesini aldı",
      'Raetia: Roma eyaleti oldu'),  # no 36 PARCA: Raetia (parça)
     ("Raetia ve Noricum Roma'ya katıldı: Tiberius ve Drusus Alp ötesini aldı",
      "Noricum: Roma'ya boyun eğdi, Roma eyaleti oldu"),  # no 37 PARCA: Noricum (parça)
     ("Wang Mang tahta çıktı: Dunhuang ve Zhangye (Ganzhou) Batı Han'dan sahipsiz aralığa geçti",
      "Wang Mang Yüksek Tapınak'ta altın sandık vasiyetini alıp gerçek imparator oldu: Chang'an Han'dan Xin Hanedanı'na geçti"),  # no 38 GORUNUM: Wang Mang tahta çıktı
-    ("Claudius Britannia'yı işgal etti",
-     'Britannia: Roma eyaleti oldu'),  # no 39 GORUNUM: Britannia
-    ("Roma Trakya'yı eyalet yaptı: Odris hanedanı sona erdi",
-     'Thracia eyaleti: Trakya Roma İmparatorluğu’na katıldı (Claudius)'),  # no 40 GORUNUM: Thracia eyaleti
     ("Hâkimiyet değişimi — Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong)",
      "Hâkimiyet değişimi — Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı)"),  # no 41 AYRI: Chang'an iki ayrı el değiştirme
     ('Dunhuang: Kuzey Liang (北涼) → sahipsiz aralık',
      "Faxian Dunhuang'dan Taklamakan'ı geçip Hotan'a yürüyor"),  # no 42 AYRI: Dunhuang / Faxian
-    ("Li Yuan'ın orduları Sui başkenti Daxing'i (Chang'an) aldı",
-     "Hanedan/rejim değişimi — Chang'an (Xi'an): Sui Hanedanı → Tang Hanedanı"),  # no 44 GORUNUM: Chang'an Tang'a
     ("Ebû Tâlib vefat etti (Hatice'den yaklaşık bir ay sonra, Şevval)",
      'Hz. Hatice vefat etti (10 Ramazan / 19 Nisan 620); Ebû Tâlib ~bir ay sonra — «hüzün yılı»'),  # no 45 AYRI: Ebû Tâlib / Hatice vefatları
     ('Doğu Göktürk Devleti Çinliler tarafından ortadan kaldırıldı',
      "Xueyantuo han Yi'nan Doğu Göktürkler'in yıkılışının ardından doğuya döndü: Tola havzası (Ulan Batur) Xueyantuo ordugâhı oldu"),  # no 46 AYRI: Doğu Göktürk sonu / Xueyantuo
     ("Xuanzong Chang'an'dan Shu'ya (Sichuan) kaçtı",
      "Hâkimiyet değişimi — Chang'an (Xi'an): Tang Hanedanı → Yan (An Lushan, 大燕)"),  # no 47 GORUNUM: 756 Chang'an Yan'a
-    ("Xiangji Tapınağı muharebesi: Tang-Uygur ordusu Chang'an'ı geri aldı",
-     "Hâkimiyet değişimi — Chang'an (Xi'an): Yan (An Lushan, 大燕) → Tang Hanedanı"),  # no 48 GORUNUM: 757 Chang'an geri alındı
-    ("Ligor (Nakhon Si Thammarat) steli: Sriwijaya kralı Malay Yarımadası'nda Ligor'a yerleşip Budist tapınaklar yaptırdı (775)",
-     'Nakhon Si Thammarat: srivijaya egemenliği başladı'),  # no 50 GORUNUM: Ligor / Sriwijaya
-    ('II. Jayavarman Kulen tepesinde (Mahendraparvata) kraliyet lingasını diktirip Kmer krallığını Cava üstünlüğünden kurtardı; Angkor dönemi başladı',
-     "Angkor (Siem Reap): Chenla döneminin sonu; Jayavarman II'nin efektif iktidarı (802)"),  # no 51 GORUNUM: II. Jayavarman 802
-    ('Han Krum Edirne’yi aldı',
-     'Edirne ve Dimetoka: Krum aldı, Bizans hâkimiyetinden sonrası haritada boş'),  # no 52 GORUNUM: Krum Edirne
-    ("Mon başkenti Hamsavati (Pegu), Thaton'lu ikiz kardeşler Samala ve Vimala tarafından kuruldu (kroniğe göre 825)",
-     'Pegu: Hamsavati (Pegu) Mon Krallığı egemenliği başladı'),  # no 53 GORUNUM: Pegu kuruluşu
-    ('Sicilia: Müslüman Sicilya fethi başladı (827), Mazara ağlebî oldu',
-     "Ağlebî-Euphemios donanması Mâzere'yi (Mazara del Vallo) fethetti: Sicilya fethi başladı"),  # no 54 GORUNUM: Mazara (yıl/gün iki hassasiyet)
-    ('Malamir döneminde Filibe Bulgar devletine katıldı',
-     "Kuzey Trakya (Filibe, Eski Zağra): Malamir Filibe'yi aldı, Bizans hâkimiyetinden sonrası haritada boş"),  # no 56 GORUNUM: Filibe Bulgar'a
-    ("Xizong Chang'an'dan kaçtı; Huang Chao'nun öncüleri şehre girdi",
-     "Hâkimiyet değişimi — Chang'an (Xi'an): Tang Hanedanı → Büyük Qi (大齊, Huang Chao)"),  # no 58 GORUNUM: 881 Chang'an Huang Chao
-    ('Peçenekler Ten (Don) ile Tuna arasındaki bozkırı hâkimiyetleri altına aldı (282/895)',
-     "Peçenekler Bulgar Kralı Simeon'un müttefiki olarak Macarları Pannonia'ya sürdü ve Don ile Tuna arasındaki bozkıra hâkim oldu"),  # no 60 GORUNUM: Peçenekler bozkır
-    ("Tang hanedanı sona erdi: Aidi tahtı Zhu Wen'e devretti",
-     "Hanedan/rejim değişimi — Chang'an (Xi'an): Tang Hanedanı → Sonraki Liang (Beş Hanedan)"),  # no 61 GORUNUM: Tang sonu 907
     ('Hâkimiyet değişimi — Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)',
      'Hâkimiyet değişimi — Fuzhou: Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou) → Wuyue Krallığı'),  # no 63 AYRI: Fuzhou iki ayrı el değiştirme
     ('Hâkimiyet değişimi — Changsha: Chu (Ma Chu) Krallığı → Güney Tang (Nan Tang) Krallığı',
      'Hâkimiyet değişimi — Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)'),  # no 65 AYRI: Changsha iki ayrı el değiştirme
-    ("Nikephoros Phokas Misis ve Tarsus'u işgal etti (354/965).",
-     'Bizans Tarsus’u geri aldı; Adana ve Misis Tarsus zincirini izledi'),  # no 66 GORUNUM: Tarsus-Misis 965
-    ("Kral I. Henri Burgonya Dükalığı'nı kardeşi Robert'e verir; Capet Burgonya Dükalığı (ilk dük evi) başlar",
-     'Dijon: Fransa Krallığı → Burgonya Dükalığı (Valois)'),  # no 68 GORUNUM: Burgonya Dükalığı 1032
     ("Dandanakan Savaşı: Selçuklular Gazneli ordusunu bozguna uğrattı; Horasan Gazneliler'in elinden çıktı",
      'Horasan, Kûmis ve Kûhistan kasabaları Selçuklu hâkimiyetine girdi'),  # no 70 AYRI: Dandanakan / Horasan kasabaları (sonuç kırılması; BILINEN_AYRI'deki Herat-Dandanakan emsali)
     ('Herat: Gazneli hâkimiyeti sona erdi, Selçuklu hâkimiyeti başladı',
      'Horasan, Kûmis ve Kûhistan kasabaları Selçuklu hâkimiyetine girdi'),  # no 71 AYRI: Herat / Horasan kasabaları (ayrı yer)
-    ("Salerno şehri Robert Guiscard'a düştü; Lombard Salerno Prensliği sona erdi (kale 1077'de teslim oldu)",
-     "Salerno şehri Robert Guiscard'a teslim oldu; Gisulf II kaleye çekildi (Salerno Prensliği, Apulya ve Calabria Dükalığı (Norman))"),  # no 72 GORUNUM: Salerno 1076
     ('Pekin (Hanbalık): Liao Hanedanı (Kitan / Hıtay) → Jin Hanedanı (Jurchen, Kuzey Çin)',
      'Pekin (Hanbalık): Jin Hanedanı (Jurchen, Kuzey Çin) → Song Hanedanı (Çin)'),  # no 78 AYRI: Pekin iki ayrı el değiştirme
     ("Turanşah Yemen'i fetheder, Eyyûbî Yemen kolu başlar",
@@ -4604,32 +4579,20 @@ BILINEN_AYRI = {
      'Remle: Kudüs Haçlı Krallığı → Eyyûbî Sultanlığı'),  # no 84 AYRI: Antakya prensliği / Remle
     ('Meyyâfârikīn: Eyyûbî Sultanlığı → Artukoğulları (Artuklu Beyliği)',
      'Meyyâfârikīn: Artukoğulları (Artuklu Beyliği) → Eyyûbî Sultanlığı'),  # no 86 AYRI: Meyyâfârikīn iki ayrı el değiştirme
-    ("Philippe Auguste Normandiya'yı fetheder: İngiltere ile 1106'dan beri süren birlik sona erer; Maine, Touraine, Anjou ve Poitou 1204-1205'te Fransa'ya geçer",
-     'Angers, Tours: Anjou Kontluğu → Fransa Krallığı'),  # no 87 AYRI: Normandiya / Anjou (ayrı bölge)
-    ('İzmit yeniden Bizans (İznik İmparatorluğu) hâkimiyetine geçti',
-     'İzmit: Latin İstanbul İmparatorluğu → İznik (Laskaris) İmparatorluğu'),  # no 88 GORUNUM: İzmit 1228
     ('Ahlat: Eyyûbî Sultanlığı → Hârizmşahlar (Anuştegin Hânedanı)',
      'Ahlat: hârizmşahlar (anuştegin hânedanı) hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 89 AYRI: Ahlat başlangıç / son
     ('Harran: Eyyûbî Sultanlığı → Anadolu (Türkiye) Selçuklu Devleti',
      'Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 90 AYRI: Harran başlangıç / son
-    ('Rostislav Vidin’i alıp Bulgar çarı unvanını takındı',
-     'Vidin: İkinci Bulgar İmparatorluğu → Macaristan Krallığı (Bağımsız Dönem)'),  # no 92 GORUNUM: Vidin 1257
     ('Harran: ilhanlı devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)',
      'Harran: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 93 AYRI: Harran başlangıç / son
     ('Mazara del Vallo, Taormina: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti sona erdi (devralan kaynakta belirsiz)',
      'Mazara del Vallo, Taormina: sicilya krallığı (aragon/trinacria) hâkimiyeti başladı (öncesi kaynakta belirsiz)'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
-    ("Tver Büyük Knezliği Moskova'ya katıldı",
-     "Tver Büyük Knezliği Moskova'ya katıldı — III. İvan şehri aldı"),  # no 100 GORUNUM: Tver 1485 (gün farkı 254: ÇELİŞKİ)
     ("Portekiz'in Bahreyn'i alışı — Cebrî hâkimiyetinin sonu",
      "Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu"),  # no 102 AYRI: Bahreyn / Açe
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
      "Portekizliler Pasai'yi aldı, Samudra-Pasai Sultanlığı sona erdi"),  # no 103 AYRI: Açe / Pasai
-    ('Bagirmi Sultanlığı kuruldu',
-     'Kenkâ halkı Bagirmi sultanlığını kurdu'),  # no 104 GORUNUM: Bagirmi kuruluşu
-    ('Yeni İspanya Genel Valiliği kuruldu',
-     'İlk genel vali Antonio de Mendoza atanıp Yeni İspanya resmen kuruldu'),  # no 106 GORUNUM: Yeni İspanya 1535
     ('Ovambo krallıkları teşekkül etti',
      'Ngonde krallığı teşekkül etti'),  # no 109 AYRI: Ovambo / Ngonde
     ('Ovambo krallıkları teşekkül etti',
@@ -4720,16 +4683,8 @@ BILINEN_AYRI = {
      "Büyükelçiler Konferansı Polonya'nın doğu sınırlarını tanıdı: Romanya sınırı"),  # no 164 AYRI: Çekoslovakya-Romanya / Polonya doğu sınırı
     ("Büyükelçiler Konferansı Polonya'nın doğu sınırlarını tanıdı: Romanya sınırı",
      "Büyükelçiler Konferansı Vilnius'u Polonya'ya bıraktı; Litvanya tanımadı"),  # no 165 PARCA: Büyükelçiler 15.3.1923 (Polonya doğu / Vilnius)
-    ("Cumhuriyet'in ilanı",
-     'Türkiye Cumhuriyeti ilân edildi: TBMM hükümeti Türkiye Cumhuriyeti adını aldı'),  # no 166 GORUNUM: Cumhuriyet'in ilanı
-    ('Ahlat, Meyyâfârikīn: Türkiye Büyük Millet Meclisi Hükûmeti → Türkiye Cumhuriyeti',
-     "Ahlat, Harran, Kadıköy, Meyyâfârikīn, Sart, Sis: Cumhuriyet'in ilanıyla türkiye cumhuriyeti'ne geçti"),  # no 167 PARCA: Cumhuriyet ilanı yer kırılmaları (iki küme)
     ("Kaşgar'da Doğu Türkistan İslâm Cumhuriyeti ilan edildi: Kaşgar Çin Cumhuriyeti'nden ayrıldı",
      "Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine döndü"),  # no 168 AYRI: Doğu Türkistan ilanı / çekilişi
-    ("Malaya Birliği kuruldu: Federe Malay Devletleri'nin Perak, Pahang, Negeri Sembilan ve Selangor (Klang) toprakları Birliğe katıldı",
-     'Malaya Birligi kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birlige katildi'),  # no 172 PARCA: Malaya Birliği (FMS / UMS)
-    ("Malaya Birliği kuruldu: Federe Malay Devletleri'nin Perak, Pahang, Negeri Sembilan ve Selangor (Klang) toprakları Birliğe katıldı",
-     'Malaya Birligi kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birlige katildi (Labuan zincirde hatali)'),  # no 173 PARCA: Malaya Birliği (FMS / Penang-Malaka)
     # ==== MUKERRER-MADDE-1223 SONU ====
 }
 
@@ -8178,6 +8133,10 @@ def main():
     print(f"Ek denetim  ℹ  mükerrer KÜME ikizi (sayılmadı, kayıt ≥{KUME_ESIK} çiftte): {len(_kume_cift)} çift")
     print(f"Ek denetim  {durum5}  mükerrer madde: {len(mk)} şüpheli çift "
           f"(beklenen ≤{BEKLENEN_MUKERRER} — BORÇ, hedef 0)")
+    _td = toplu_devir_tekrari(O)
+    print(f"Ek denetim  ℹ  toplu devir tekrarı (anlatılı maddeyi yineleyen otomatik madde): {len(_td)}")
+    for _o in _td[:10]:
+        print(f"              {_o['t']}  {_o.get('kimlik')}  {_o['b'][:80]}")
     # 🔴🔴 SIRA BİLEREK BÖYLE — 30 Ağustos 2026, İKİ KEZ ISIRDIKTAN SONRA.
     # Eskiden ZAYIF liste önce basılıyordu ve İHLALLER onun altında kalıyordu.
     # Zayıf liste 47-48 çift, ihlal listesi 1-4 çift ⇒ göz, başlıktaki

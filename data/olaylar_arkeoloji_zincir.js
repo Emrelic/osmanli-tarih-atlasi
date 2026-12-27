@@ -109,7 +109,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { kimlik:"m-000821","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000821", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-000820 «Sicilia: Sirakuza düştü: doğu Sicilya Roma Cumhuriyeti'ne geçti» — ilgili yerleşimlerin ilk dilim kaynağı (bkz. kayıt) · Sirakuza düştü: doğu Sicilya Roma Cumhuriyeti'ne geçti", "taraflar": ["roma-cumhuriyeti"],"toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0211-01-01",
   "k": "diger",
   "b": "Sirakuza, Syrakusai: Sirakuza (Syrakousai) → Roma Cumhuriyeti",

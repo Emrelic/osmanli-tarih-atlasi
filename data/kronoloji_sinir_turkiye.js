@@ -56,11 +56,6 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"Temmuz 1920'de (gün bilinmiyor; tarih alanı yıl hassasiyetindedir) Yunan ordusu Edirne dahil Doğu Trakya'yı işgal etti. Hukukî Osmanlı-Bulgar hattı değişmedi, ama hattın Türk yakasında fiilen Yunan idaresi kuruldu. Sevr Antlaşması hiç yürürlüğe girmediği için bu durum hukukî değil fiilîdir. İşgal Mudanya Mütarekesi'yle sona erdi.",
   kaynak:"TDV edirne (M. Tayyib Gökbilgin): 'Temmuz 1920'de Yunan işgaline uğradı' — gün vermiyor" },
 
-{ kimlik:"m-017629","toprak":true,  t:"1921-03-16", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","sovyet-rusya"], hat:"d1923-tr-sscb-gurcistan",
-  b:"Moskova Antlaşması — Türk-Sovyet sınırının tahdidi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"Batum",
-  etiket:["antlasma","sinir","konu-siyasi"],
-  d:"TBMM Hükûmeti ile Sovyet Rusya arasında imzalanan antlaşma Kars ve Ardahan'ı Türkiye'de, Batum'u Gürcistan'da bıraktı. Arpaçay ve Aras boyunca uzanan doğu sınırı bugünkü yerinde belirlendi; Nahçıvan'la temas da bu hatla doğdu. Hat 1925-26'da karma komisyonca işaretlendi.",
-  kaynak:"TDV kars: 'Moskova (16 Mart 1921) ve Kars (13 Ekim 1921) antlaşmalarıyla yapılan son sınır tashihleri' · IBS No. 29 Turkey–U.S.S.R. (1964) s.4-6: 'The Treaty of Moscow (1921) delimited the boundary as it exists today'" },
 
 { kimlik:"m-017661", t:"1921-10-13", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","sovyet-rusya"], hat:"d1923-tr-sscb-ermenistan",
   b:"Kars Antlaşması — doğu sınırının Kafkas cumhuriyetleriyle teyidi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Kars",

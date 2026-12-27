@@ -186,29 +186,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «甲子，高祖即皇帝位於太極殿 … 改隋義寧二年為唐武德元年» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 甲子 = 618-06-18 ‖ Jiu Tang shu, juan 1 «甲子，高祖即皇帝位於太極殿» (618-06-18; cin1 sui diliminin bitişi) · BEYAN: 618-624 arası Jiangnan'daki rakip rejimler (Du Fuwei, Fu Gongshi vb.) ve 624-902 arası Tang valilikleri için şehir adıyla (Danyang/Shengzhou/Jinling) devir kaynağı OKUNMADI; Tang hanedan egemenliği nominal olarak yazıldı (BEYANLI YAKLAŞIKLIK; Yang Wu künye f=0902-01-01'e kadar). Bitiş: Xin Wudai shi, juan 61 «Wu shi jia» (zh.wikisource.org/wiki/新五代史/卷61): 「昇州刺史馮弘鐸來附」 (Yang Xingmi'ye bağlanış, yıl verilmiyor; Wu künyesi 902).",
   "sinir_id": []
  },
- { "kimlik":"m-001769","toprak":true, 
-  "t": "0557-11-16",
-  "devlet": "chen",
-  "taraflar": [
-   "chen",
-   "liang-guney"
-  ],
-  "b": "Chen Baxian tahta çıktı: Jiankang Chen'in başkenti oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Jiankang (Nanjing)",
-  "yer_id": "Nanking (Nanjing)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Chen Baxian Liang Jing Di'nin feragatini alıp güney sunağında imparator ilan edildi; Jiankang Liang'den Chen'e geçti.",
-  "kaynak": "Yao Silian, Chen shu (636), juan 2 «Gaozu xia»: «永定元年 冬十月乙亥，高祖即皇帝位于南郊» — https://zh.wikisource.org/wiki/陳書/卷2 | gün: 乙亥 = 557-11-16",
-  "sinir_id": []
- },
  { "kimlik":"m-001868","toprak":true, 
   "t": "0589-02-12",
   "devlet": "sui",
@@ -924,32 +901,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "936, 11. ay, ganzhi 丁酉 (Jülyen 936-11-28)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası).",
-  "sinir_id": []
- },
- { "kimlik":"m-003634","toprak":true, 
-  "t": "0937-01-11",
-  "devlet": "sonraki-tang-5hanedan",
-  "taraflar": [
-   "sonraki-jin-5hanedan",
-   "sonraki-tang-5hanedan"
-  ],
-  "b": "Zhengding: Sonraki Tang imparatoru Li Congke kendini yaktı; Luoyang, Kaifeng ve Tang toprakları Sonraki Jin’e geçti",
-  "tur": "toprak-kayip",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Zhengding · Kaifeng · Luoyang · Xi'an (Chang'an)",
-  "yer_id": "Zhengding",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Kitan ve Jin ordularının Luoyang’a yaklaşması üzerine son Tang imparatoru kendini yaktı; Sonraki Tang sona erdi, başkent bölgesi ve Henan Sonraki Jin’in eline geçti. (Zhengding sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Kitan ve Jin ordularının Luoyang’a yaklaşması üzerine son Tang imparatoru kendini yaktı; Sonraki Tang sona erdi, başkent bölgesi ve Henan Sonraki Jin’in eline geçti. (Kaifeng sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Kitan ve Jin ordularının Luoyang’a yaklaşması üzerine son Tang imparatoru kendini yaktı; Sonraki Tang sona erdi, başkent bölgesi ve Henan Sonraki Jin’in eline geçti. (Luoyang sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Sonraki Tang'ın son imparatoru Luoyang'da kendini yaktığı gün Shi Jingtang Tang'ın iki başkentinin (Luoyang, Kaifeng) sahibi oldu. ‖ Luoyang Tang'ın batı başkentiydi; imparatorun ölümüyle şehir Sonraki Jin'e geçti. ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Tang iken Sonraki Jin oldu. Ayrıntı ve kaynak aşağıdadır. ‖ Zhengding yerleşiminin sahibi Sonraki Tang iken Sonraki Jin oldu. Ayrıntı ve kaynak aşağıdadır.",
-  "kaynak": "Xin Wudai shi, juan 7 «Tang Fei Di benji» (zh.wikisource.org/wiki/新五代史/卷07; okundu): «甲戌，契丹及晉人至于潞州。丁丑，至自河陽。辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉» ‖ Ouyang Xiu, Xin Wudai shi, juan 7 «Tang Fei-di ben ji» (zh.wikisource.org/wiki/新五代史/卷07, okundu): 「丁酉，契丹立晉。閏月甲子，楊光遠殺張敬達，……辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉」 · Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「己卯，次河陽，……辛巳，至自太原。盧文紀、姚顗罷。甲申，大赦，殺張延朗、劉延朗」 ‖ Ouyang Xiu, Xin Wudai shi, juan 7 «Tang Fei-di ben ji» (zh.wikisource.org/wiki/新五代史/卷07, okundu): 「丁酉，契丹立晉。閏月甲子，楊光遠殺張敬達，……辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉」 · Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「己卯，次河陽，……辛巳，至自太原。盧文紀、姚顗罷。甲申，大赦，殺張延朗、劉延朗」 | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Xi'an (Chang'an)'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK). ‖ Ouyang Xiu, Xin Wudai shi, juan 7 «Tang Fei-di ben ji» (zh.wikisource.org/wiki/新五代史/卷07, okundu): 「丁酉，契丹立晉。閏月甲子，楊光遠殺張敬達，……辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉」 · Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「己卯，次河陽，……辛巳，至自太原。盧文紀、姚顗罷。甲申，大赦，殺張延朗、劉延朗」 | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Zhengding'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK).",
-  "gun": "936 (Qingtai 3), artık 11. ay, ganzhi 辛巳 (Jülyen 937-01-11)",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Qingtai 3 artık 11. ay 辛巳 = 937-01-11 (Gregoryen 937-01-16). Astronomik tablo artık ayı bir ay kaydırır: hesap 17 Aralık 936’da başlayan ayı (artık 11. ay) esas aldı; CIN_RAPOR2 (bağımsız ganzhi çevrimi) de 937-01-11 verir.",
   "sinir_id": []
  },
  { "kimlik":"m-003691","toprak":true, 
@@ -2713,33 +2664,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "Aralık ilk yılı alındı; kaynakta 'merkezi Jambi' ifadesi."
- },
- { "kimlik":"m-002840","toprak":true, 
-  "t": "0802-01-01",
-  "devlet": "angkor-kmer",
-  "taraflar": [
-   "angkor-kmer",
-   "chenla"
-  ],
-  "ic_not_ham_b":"Angkor (Siem Reap): Chenla künyesi sonu; Jayavarman II'nin efektif iktidarı (802)", "b": "Angkor (Siem Reap): Chenla döneminin sonu; Jayavarman II'nin efektif iktidarı (802)",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Angkor (Siem Reap) · Battambang · Kompong Cham · Kompong Thom · Kratie · Stung Treng · Takeo · Preah Vihear · Sisophon · Pursat · Kampot",
-  "yer_id": "Angkor (Siem Reap)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  "d": "Jayavarman II'nin efektif hükümdarlığı 802'de başlar; ülke o ana dek çok sayıda rakip prenslik arasında bölünmüştü. Bu yerleşimin sonraki sahibi (Angkor-Kmer) bu kümede yazılmadı. ‖ Jayavarman II'nin efektif hükümdarlığı 802'de başlar; ülke o ana dek çok sayıda rakip prenslik arasında bölünmüştü. Takeo'nun sonraki sahibi (Angkor-Kmer) bu kümede yazılmadı. ‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «we have abundant evidence that the effective beginning of the reign was 802» ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «we have abundant evidence that the effective beginning of the reign was 802» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «Although his effective authority undoubtedly did not extend beyond the region of the Great Lake» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-1: «His authority extended from the region of Chaudoc, where he dedicated a vimana to Siva in the old sanctuary of Phnom Bayang» · «to the region northwest of Ubon» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-1: «certain parts of Preah Vihear» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm X-1: «Sivaite monuments of Phnom Sandak, Preah Vihear, and Vat Ph'u» | BEYANLI YAKLAŞIKLIK: Preah Vihear tapınağı 889'dan beri Khmer devlet tapınağıdır (Yasovarman); yerleşim noktası 802-889 için kanıtsız. Gdasya1 bu yerleşim için yama yazmadı. ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «we have abundant evidence that the effective beginning of the reign was 802» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «Although his effective authority undoubtedly did not extend beyond the region of the Great Lake» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-1: «His authority extended from the region of Chaudoc, where he dedicated a vimana to Siva in the old sanctuary of Phnom Bayang» · «to the region northwest of Ubon» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-1: «the region west of the Great Lake, where his inscriptions are particularly numerous» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XI-1: «Banteay Ch'mar in the northwest» | BEYANLI YAKLAŞIKLIK: Banteay Chhmar VII. Jayavarman dönemi (12-13. yy); 802-1002 arası yerel kanıt yok, Büyük Göl batısı genel egemenliği esas alınmıştır. ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «we have abundant evidence that the effective beginning of the reign was 802» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «Although his effective authority undoubtedly did not extend beyond the region of the Great Lake» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-1: «His authority extended from the region of Chaudoc, where he dedicated a vimana to Siva in the old sanctuary of Phnom Bayang» · «to the region northwest of Ubon» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-1: «the region west of the Great Lake, where his inscriptions are particularly numerous» | BEYANLI YAKLAŞIKLIK: Pursat Büyük Göl'ün batısındadır; yerel yazıt gösterilmedi. ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «we have abundant evidence that the effective beginning of the reign was 802» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-1: «Although his effective authority undoubtedly did not extend beyond the region of the Great Lake» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-1: «His authority extended from the region of Chaudoc, where he dedicated a vimana to Siva in the old sanctuary of Phnom Bayang» · «to the region northwest of Ubon» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-1: «the coast of the Gulf of Siam between the regions of Chanthabun» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-1: «His authority extended from the region of Chaudoc, where he dedicated a vimana to Siva in the old sanctuary of Phnom Bayang» · «to the region northwest of Ubon» | BEYANLI YAKLAŞIKLIK: Yasovarman yazıtları Siyam Körfezi kıyısında Chanthabun ile Hatien arasına kadar uzanır; Kampot bu kıyıdadır, yerel yazıt gösterilmedi.",
-  "gun": "802 (yıl)",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "BEYANLI YAKLAŞIKLIK: yerleşimin 802'de Jayavarman II'ye geçtiği kaynakta yerleşim adıyla doğrulanmadı; Chenla künye sonuna (devletler.js t=0802) hizalandı."
  },
  { "kimlik":"m-002966",
   "t": "0832-01-01",
@@ -5847,12 +5771,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005934","toprak":true, 
+ { "kimlik":"m-005934", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-005932 «Gazne: Gazneliler (Gazneli Devleti) → Gurlular (Şensebânîler)» — TDV gazne: «1186 yılına kadar Afganistan ve çevresine sahip olan Gazneli hükümdarlarının çoğu Gazne’de oturdu» TDV gazne: «Daha sonra Gurlular’dan Muizzüddin Gazne’yi 1173’te ele geçirdi ve başşehir yaptı». BEYANLI YAKLAŞIKLIK: kaynak Gazneli şehrini 963'ten 1173'e kadar sürekli kuşatmıştır, ancak Sencer'in istilâları (1117, 1135), Alâeddin Hüseyin'in yakıp yıkması (1150-51) ve tarihsiz Oğuz işgali bu dilimin içinde kalır. 1173 = yıl hassasiyeti. f 1000-01-01 UFUK SINIR İŞARETİDİR (sahiplik öncesinden sürüyor). · VERI-MS1-1281","toprak":true, 
   "t": "1173-01-01",
   "devlet": "gurlu",
-  "taraflar": [
-   "gurlu"
-  ],
+  "taraflar": ["gurlu", "gazneli"],
   "b": "Gurlular Gazne'yi alınca Kâbil bölgesi de Gurlu idaresine girdi (ABİ MERKEZ: Gazne)",
   "tur": "toprak-kazanc",
   "onem": 2,
@@ -9047,30 +8969,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "1354 fiilî zafer, 1358 resmî iktidar devri (Snellgrove & Richardson); 1354 seçildi."
  },
- { "kimlik":"m-012417","toprak":true, 
-  "t": "1642-01-01",
-  "devlet": "tibet-ganden-phodrang",
-  "taraflar": [
-   "tibet-ganden-phodrang",
-   "tibet"
-  ],
-  "b": "Tibet (Dalai Lama Hükûmeti, Ganden Phodrang) egemenliğine geçti — Yarlung",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Yarlung",
-  "yer_id": "Yarlung (Nêdong/Tsetang)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "Yarlung yerleşiminin sahibi Tibet (Phagmodrupa · Rinpungpa · Tsangpa) iken Tibet (Dalai Lama Hükûmeti, Ganden Phodrang) oldu. Tarih yıl hassasiyetindedir.",
-  "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): kronoloji: «1642 Gu-shri Khan, leader of Qogot Mongols, defeats Karma bs Tan-skyong and sets up Vth Dalai Lama as ruler of Tibet.» | BEYANLI YAKLAŞIKLIK: Qing amban/himaye dönemi (1720–1912) ve 1912–50 fiilî bağımsızlık atlas künyesi tibet-ganden-phodrang içinde sayıldı.",
-  "kesinlik": "yil",
-  "sinir_id": []
- },
  { "kimlik":"m-018597","toprak":true, 
   "t": "1951-05-23",
   "devlet": "cin-halk-cumhuriyeti",
@@ -10411,31 +10309,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "t=2000-12-31 ufuk işareti."
  },
- { "kimlik":"m-002715","toprak":true, 
-  "t": "0761-08-07",
-  "devlet": "abbasi",
-  "taraflar": [
-   "abbasi"
-  ],
-  "b": "Abbâsî valisi Muhammed b. Eş‘as Kayrevan’ı zaptetti; İfrîkıye Abbâsî idaresine girdi — Kartaca",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kartaca",
-  "yer_id": "Kartaca (Carthage)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "Kartaca yerleşiminin sahibi boşluk (sahipsiz) iken Abbâsî Hilâfeti oldu. Gün/yıl hassasiyeti: ay.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Kayrevan», https://islamansiklopedisi.org.tr/kayrevan (açıldı 22.10.2026): «Ardından şehri, Abbâsî Halifesi Ebû Ca‘fer el-Mansûr’un İfrîkıye ve Mağrib valiliğine getirdiği Muhammed b. Eş‘as el-Huzâî zaptetti (Cemâziyelevvel 144 / Ağustos 761)» | BEYANLI YAKLAŞIKLIK: Kartaca için abi merkez Kayrevan; ABİ MERKEZ: Kayrevan — TDV «Ağlebîler»: «Eski Kartaca şehrinin yerini alan Kayrevan başşehir…»",
-  "kesinlik": "ay",
-  "sinir_id": [],
-  "ic_not": "Takvim: Cemâziyelevvel 144 ∩ Ağustos 761 — kesişimin ilk günü 761-08-07 (tabular hicrî hesap, Jülyen, ±2 gün); ay hassasiyeti.",
-  "ic_not_takvim": "Takvim: Cemâziyelevvel 144 ∩ Ağustos 761 — kesişimin ilk günü 761-08-07 (tabular hicrî hesap, Jülyen, ±2 gün); ay hassasiyeti."
- },
  { "kimlik":"m-002831","toprak":true, 
   "t": "0800-02-01",
   "devlet": "aglebi",
@@ -11006,52 +10879,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.",
   "kaynak": "Sima Guang, Zizhi tongjian, juan 158 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷158, okundu), Datong 7 (541): Jiaozhou valisi Liang'dan Wulin Hou Xiao Zi: 「會交州刺史武林侯諮以刻暴失眾心」; ayaklanma sonrası Xiao Zi Guangzhou'ya kaçtı → Liang'ın fiilî hâkimiyeti 541-544 arasında Li Ben'e geçti ama 'Yue imparatoru' ilanı 544'tür (ZZ 158, Datong 10 ilk ay: 「春，正月，李賁自稱越帝」). BEYANLI YAKLAŞIKLIK: 541-544 arası isyanın fiilî kontrolü; resmî devlet kimliği (van-xuan f=0544) 544'te başlar. Liang 502'de kurulur", "ic_not_kaynak":"(devletler.js)",
-  "sinir_id": []
- },
- { "kimlik":"m-002933","toprak":true, 
-  "t": "0825-01-01",
-  "devlet": "hamsavati-pegu",
-  "taraflar": [
-   "hamsavati-pegu"
-  ],
-  "ic_not_ham_b":"Pegu: hamsavati-pegu egemenliği başladı", "b": "Pegu: Hamsavati (Pegu) Mon Krallığı egemenliği başladı",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Pegu (Bago)",
-  "yer_id": "Pegu (Bago)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  "d": "Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «a chronicle gives 825 as the date for the foundation of Pegu» · «by Samala and Vimala, twin brothers from Thaton» | f=0825 KRONİK tarihidir (Coedès: kronikler \"impossible to verify\"); kuruluş yılı kesin değil, yerleşimin görünme alt sınırı.",
-  "sinir_id": []
- },
- { "kimlik":"m-002756","toprak":true, 
-  "t": "0775-01-01",
-  "devlet": "srivijaya",
-  "taraflar": [
-   "srivijaya"
-  ],
-  "b": "Nakhon Si Thammarat: srivijaya egemenliği başladı",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Nakhon Si Thammarat",
-  "yer_id": "Nakhon Si Thammarat",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  "d": "Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VI-1: «reveals that the Sumatran kingdom had established a foothold on the Malay Peninsula at Ligor» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XI-7: «Tan-ma-ling (Tambralinga, in the region of Ligor)» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-3: «whose center was at Ligor» | BEYANLI YAKLAŞIKLIK: Ligor/Tambralinga 775 Srivijaya yazıtından 1230 Chandrabhanu bağımsızlığına dek Srivijaya'ya bağımlıdır (Chao Ju-kua 1225 Tan-ma-ling'i San-fo-ch'i bağımlısı sayar); 1025 Chola akını Madamalingam'ı da kapsar; dilim Srivijaya üst egemenliği olarak yazıldı, Tambralinga yerel krallığı bu dilimde adlı sahip değildir.",
   "sinir_id": []
  },
  { "kimlik":"m-003429","toprak":true, 

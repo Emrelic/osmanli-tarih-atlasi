@@ -293,7 +293,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001770","toprak":true, 
+ { "kimlik":"m-001770", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-001769 «Chen Baxian tahta çıktı: Jiankang Chen'in başkenti oldu» — Yao Silian, Chen shu (636), juan 2 «Gaozu xia»: «永定元年 冬十月乙亥，高祖即皇帝位于南郊» — https://zh.wikisource.org/wiki/陳書/卷2 | gün: 乙亥 = 557-11-16","toprak":true, 
   "t": "0557-11-16",
   "devlet": "chen",
   "taraflar": [
@@ -425,33 +425,6 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
- },
- { "kimlik":"m-001952","toprak":true, 
-  "t": "0617-12-12",
-  "devlet": "tang",
-  "taraflar": [
-   "sui",
-   "tang"
-  ],
-  "b": "Hanedan/rejim değişimi — Chang'an (Xi'an): Sui Hanedanı → Tang Hanedanı",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 2,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 12 Aralık 617 (Jülyen; ganzhi 丙辰). Chang'an (Xi'an): Sui Hanedanı → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
-  "kaynak": "Sui shu 1 · Jiu Tang shu 1 (舊唐書/卷1) — https://zh.wikisource.org/wiki/隋書/卷01 ; Jiu Tang shu 1 · Jiu Tang shu 6 (舊唐書/卷6) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"12 Aralık 617 (Jülyen; ganzhi 丙辰)", "gun": "12 Aralık 617 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙辰 → Jülyen 0617-12-12 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0617-12-15; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-001956","toprak":true, 
   "t": "0618-01-01",
@@ -638,60 +611,6 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0756-07-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0756-07-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-002690","toprak":true, 
-  "t": "0757-11-14",
-  "devlet": "tang",
-  "taraflar": [
-   "an-lushan-yan",
-   "tang"
-  ],
-  "ic_not_ham_b":"Hâkimiyet değişimi — Chang'an (Xi'an): an-lushan-yan → Tang Hanedani", "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Yan (An Lushan, 大燕) → Tang Hanedanı",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 14 Kasım 757 (Jülyen; ganzhi 癸卯). Chang'an (Xi'an): an-lushan-yan → Tang Hanedani. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: 14 Kasım 757 (Jülyen; ganzhi 癸卯). Chang'an (Xi'an): Yan (An Lushan, 大燕) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
-  "kaynak": "ZZTJ 218 (資治通鑑/卷218) · Jiu Tang shu 10 (舊唐書/卷10) ; Jiu Tang shu 10 · Jiu Tang shu 200下 (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"14 Kasım 757 (Jülyen; ganzhi 癸卯)", "gun": "14 Kasım 757 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 癸卯 → Jülyen 0757-11-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0757-11-18; 1582 öncesi gün Jülyen kalır"
- },
- { "kimlik":"m-003190","toprak":true, 
-  "t": "0881-01-08",
-  "devlet": "tai-qi-huang-chao",
-  "taraflar": [
-   "tang",
-   "tai-qi-huang-chao"
-  ],
-  "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Tang Hanedanı → Büyük Qi (大齊, Huang Chao)",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 8 Ocak 881 (Jülyen; ganzhi 甲申). Chang'an (Xi'an): Tang Hanedanı → Büyük Qi (大齊, Huang Chao). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
-  "kaynak": "Jiu Tang shu 10 · Jiu Tang shu 200下 ; Jiu Tang shu 200下 · Xin Tang shu 9 (新唐書/卷009) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"8 Ocak 881 (Jülyen; ganzhi 甲申)", "gun": "8 Ocak 881 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0881-01-08 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0881-01-12; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-003197","toprak":true, 
   "t": "0883-05-20",
   "devlet": "tang",
@@ -796,33 +715,6 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
- },
- { "kimlik":"m-003368","toprak":true, 
-  "t": "0907-06-01",
-  "devlet": "sonraki-liang-5hanedan",
-  "taraflar": [
-   "tang",
-   "sonraki-liang-5hanedan"
-  ],
-  "b": "Hanedan/rejim değişimi — Chang'an (Xi'an): Tang Hanedanı → Sonraki Liang (Beş Hanedan)",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 2,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 1 Haziran 907 (Jülyen; ganzhi 甲子). Chang'an (Xi'an): Tang Hanedanı → Sonraki Liang (Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
-  "kaynak": "Xin Tang shu 10 (新唐書/卷010) · Xin Wudai shi 2 (新五代史/卷02) ; Xin Wudai shi 2 · Xin Wudai shi 60 (新五代史/卷60) · ZZTJ 266/267/272 (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"1 Haziran 907 (Jülyen; ganzhi 甲子)", "gun": "1 Haziran 907 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0907-06-01 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0907-06-06; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-003499","toprak":true, 
   "t": "0923-12-31",
