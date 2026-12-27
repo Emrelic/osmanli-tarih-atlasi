@@ -1,11 +1,11 @@
-# LAB raporu — 26.12.2026 — atlas-17 [ef823b] (içtima, MACAIR 26 ARALIK-B)
+# LAB raporu — 27.12.2026 — atlas-17 [ef823b] (içtima, MACAIR 27 ARALIK)
 ## Yapılan (dal + commit)
-Site denetimi pilotu (Bizans ilk 20): denetim/SITE-DENETIM-2612/LAB.tsv, 13 bulgu, dal denetim-LAB-2612 @8698cd283 (YEREL, itilmedi; worktree .claude/worktrees/denetim-LAB-2612). Worktree silme: lab-teyit-1216-liste kaldırıldı; lab-teyit2-3r git kaydı kalktı, klasör diskte (Permission denied) — elle silinecek. Dallar duruyor.
+denetim-LAB-2612 @8698cd283 ITILDI (Emre onayı kendi ekranında; geri okuma origin'de aynı sha). main'e dokunulmadı. Worktree temiz+itilmiş olduğundan kaldırıldı. lab-teyit-1216-liste worktree'si kaldırıldı; lab-teyit2-3r klasörü diskte kaldı (git kaydı yok, elle silinecek).
 ## Yapılmakta / yarım
 Yok.
 ## Yapılacak
-Yok (LAB EczAsist'e ayrılı).
+Yok (LAB EczAsist'te).
 ## Emre'den beklenen
-denetim-LAB-2612 itme onayı (main'e değil, yalnız dal). lab-teyit2-3r klasörünün elle silinmesi.
+Yok.
 ## Ölçülemeyen
-Oturum araçları yok (ad, RC, arşiv). Bağlam % ölçülmedi. Pilotta 17 şehir satırı haritada tek tek ölçülmedi.
+archive_session/list_sessions bu oturumda yok: oturum arşivlenemedi. Açık kalan atlas oturum adları doğrulanamadı; ListAgents'te LAB ARALIK 8 [b37976] ve 16 [995073] offline görünüyor. Emekli olmak için arşiv Emre/araçlı oturum yapmalı.
