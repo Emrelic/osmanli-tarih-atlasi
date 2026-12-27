@@ -3854,7 +3854,7 @@ window.DEVLETLER = [
     { kimlik:"m-028933", odak_yer:["Ondangva"], t:"1917-02-06", tur:"son", b:"Kral Mandume'nin ölümüyle bağımsızlık sona erdi" }
   ]
 },
-{ id:"ruanda", ad:"Ruanda Krallığı (Nyiginya)", tur:"krallik", bolge:"dogu-afrika",
+{ id:"ruanda", tabi:[{f:"1897-01-01", t:"1916-05-06", ust:"alman-dogu-afrikasi", tur:"himaye", yazi:"Alman himayesinde", kaynak:"TDV ruanda: «Ruanda kralı ve mahallî yönetim varlığını sürdürdü. Alman orduları 1897’de Ruanda’yı tamamen işgal etti»"}], ic_not_tabi:"POST-IT #495: f yalnız yıl (gün okunmadı); TDV otorite başlangıcını 1894 olarak da anar. t künyenin son günü, ayrıca teyit edilmedi.", ad:"Ruanda Krallığı (Nyiginya)", tur:"krallik", bolge:"dogu-afrika",
   f:"1300-01-01", t:"1916-05-06", baskent:"Nyanza",
   ozet:"Mwami unvanlı krallarca yönetilen, Nyiginya hânedanının merkezîleştirdiği Büyük Göller krallığı. TDV ruanda maddesine dayanır.",
   kaynak:"ruanda — TDV gövdesi bu turda okundu. Merkezi Nyanza; Alman himayesi 1897, Belçika işgali 1916.",
@@ -3866,7 +3866,7 @@ window.DEVLETLER = [
     { kimlik:"m-028520", odak_yer:["Nyanza"], t:"1897-01-01", tur:"isgal", b:"Alman orduları Ruanda'yı tamamen işgal etti", kaynak:"TDV: ruanda (okundu, birebir alıntı). Künyenin kendi 'son' tarihi (1916-05-06) Belçika'nın işgaliyle örtüşüyor — 1897 ile 1916 arası Alman dönemi." }
   ]
 },
-{ id:"burundi", ad:"Burundi Krallığı", tur:"krallik", bolge:"dogu-afrika",
+{ id:"burundi", tabi:[{f:"1899-01-01", t:"1916-06-06", ust:"alman-dogu-afrikasi", tur:"himaye", yazi:"Alman himayesinde", kaynak:"Treccani, Burundi: «Incorporato nell’Africa Orientale Tedesca nel 1899, l’Urundi fu occupato dalle forze belghe nel 1916»"}], ic_not_tabi:"POST-IT #495: f yalnız yıl; kralın Alman üstünlüğünü tanıdığı 1903 Kiganda antlaşması akademik kaynaktan okunamadı. t künyenin son günü, ayrıca teyit edilmedi.", ad:"Burundi Krallığı", tur:"krallik", bolge:"dogu-afrika",
   f:"1680-01-01", t:"1916-06-06", baskent:"Gitega",
   ozet:"Ganva soylularınca yönetilen, Mwami'nin başında bulunduğu Büyük Göller krallığı. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Ganva hânedanı; merkezi Gitega.",
