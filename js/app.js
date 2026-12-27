@@ -12514,7 +12514,12 @@ function _donemliAdlar(hid) {
 function _yaDizinKur() {
   var D = [];
   sehirler.forEach(function (m) {
-    D.push({ tip: "yer", m: m, ad: m.s.ad, g: m.s.g || 0, a: _yaAnahtarlar(m.s.ad) });
+    var ya = _yaAnahtarlar(m.s.ad);
+    // Post-it #486: tarihli adların hepsi aranır; listede o günkü ad yazılır (yerAraAktif).
+    ((window.YER_AD_DONEM || {})[m.s.ad] || []).forEach(function (x) {
+      _yaAnahtarlar(x[1]).forEach(function (k) { if (ya.indexOf(k) < 0) ya.push(k); });
+    });
+    D.push({ tip: "yer", m: m, ad: m.s.ad, g: m.s.g || 0, a: ya });
   });
   devletler2.forEach(function (s) {
     var ad = devletAdi(s.id);
@@ -12537,9 +12542,13 @@ function yerAraAktif(t) {
   if (!_YA.dizin) _yaDizinKur();
   if (_YA.gun === t && _YA.aktif) return _YA.aktif;
   _YA.aktif = _YA.dizin.filter(function (e) {
-    return e.tip === "yer" ? !!sehirAktifKayit(e.m, t) : !!devletAktifDonem(e.s, t);
+    // Post-it #486: o gün terk edilmiş yer ("" etiket) haritada yoktur, listede de gelmez.
+    return e.tip === "yer" ? !!sehirAktifKayit(e.m, t) && yerAdiTarihte(e.m.s.ad, t) !== ""
+                           : !!devletAktifDonem(e.s, t);
   });
-  _YA.aktif.forEach(function (e) { if (e.tip === "devlet") e.ad = etiketAdiTarihte(e.s.id, e.genel, t); });
+  _YA.aktif.forEach(function (e) {
+    e.ad = e.tip === "devlet" ? etiketAdiTarihte(e.s.id, e.genel, t) : yerAdiTarihte(e.m.s.ad, t);
+  });
   _YA.gun = t;
   return _YA.aktif;
 }
