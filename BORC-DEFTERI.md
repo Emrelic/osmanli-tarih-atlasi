@@ -2678,3 +2678,22 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] Yan bulgu: data/olaylar_ek5.js'te 2 kronoloji maddesi kimliksiz (kronoloji_kimlik.js; m-232335/6 verecekti, bu dalda dokunulmadı).
 
 - [ ] B-AD-DONEM-1227-B (27.12.2026, #529, dal postit-529-ad): B-AD-DONEM-1227 ③ tarandı; 21 künyeye dilim yazıldı. Angola (1992-09-16), Mozambik (1990-11-30), Etiyopya (1987-02-22) ②'den düştü. Hollanda, Danimarka, Rusya: etikette hata yok, dokunulmadı. AÇIK: ① Kamboçya gövdesinin harita etiketi 1975-1993'te de «Kamboçya Krallığı (Post-Angkor)»: `kamboc-kralligi` künyesinin `t`si yok, ardıl adı seçilemiyor (künye ömrü ya da js/app.js işi). ② Kampuçya→Kamboçya Devleti: dilim yazılmadı, gün teyitsiz: 30.04/01.05.1989 (akademik kaynakta gün yok; Larousse yalnız «Nisan 1989», BM A/44/265 duyuruyu 1 Mayıs sayar, 30 Nisan yalnız Open Development Cambodia kaydında). ③ Teyit edilemedi, sade ad yazıldı: Somali ad değişimleri, Ürdün «Şarkî Ürdün»→«Ürdün» günü; Singapur 3 Haziran 1959 günü ayrıca okunmadı (künye kaynağı Britannica). ④ ÇELİŞKİ: Bulgaristan «Halk Cumhuriyeti» 15.09.1946 (LZMK, etikette) ↔ 04.12.1947 (künyenin genel adı); Arnavutluk cumhuriyeti 21.01.1925 (MJP, etikette) ↔ 31.01.1925 (künye ic_not). ⑤ yeni adların çevirisi yok.
+## BORÇ — #519 Güney Kafkasya (27.12.2026, dal postit-519-535-kaynakli)
+- [ ] #519: Culfa, Ordubad, Hocavend için ayrı tanık yok; Sovyet dilimleri (1917-11-07→1991) duruyor. Şerur, Ahılkelek, Ahıska ölçülmedi.
+- [ ] #519: Transkafkasya Komiserliği dönemi (1917-11 → ilk okunan gün) Nahçıvan/Şuşa'da beyanlı boşluk; Lenkeran 1917-11-07..1918-08-04 «sovyet-rusya» teyitsiz bırakıldı.
+- [ ] #519: Araz Türk Hükûmeti, Nahçıvan Millî Şûrası, Muğan yönetimi için künye yok (öneri; açılmadı). İngiliz askerî valiliğinin (26.1.1919→) bitiş günü çelişkili: yazılmadı.
+- [ ] #519: Hasanlı tek kaynak (Şuşa 1.10.1918, Mayıs 1920); Ermeni bakışlı akademik kaynakla sınanmadı.
+
+## BORÇ — #535 Sibirya (27.12.2026, dal postit-519-535-kaynakli)
+- [ ] #535: Omsk/Tomsk/İrkutsk 1917-11-07→Sovyet günü teyitsiz bırakıldı (kaynaklar eski takvim ya da takvim beyansız); Geçici Hükûmet→Sovyet günleri okunmalı.
+- [ ] #535: Semipalatinsk dokunulmadı (Alaş; Ocak-Mart 1918 günü yok, 1919 ayaklanma günü okunamadı).
+- [ ] #535: Sibirya Geçici Hükûmeti / Siyasi Merkez için künye yok (beyanlı boşluk). İrkutsk Kızıl Ordu girişi (7.3.1920) okunmadı. Yalnız üç şehir düzeltildi; öteki Sibirya noktaları aynı kalıpta, ölçülmedi.
+- [ ] #535: Omsk günleri için hakemli monografi (Smele 1996, Şişkin) okunmadı; ОГОНБ sergi kataloğu akademik sayımı tartışmalı.
+
+## BORÇ — #537 / #532 Japon işgali (27.12.2026, dal postit-519-535-kaynakli)
+- [ ] #532: Kalgan giriş günü çelişkili (22.8.1937 FRUS 1937 III 521 / 26.8.1937 IMTFE), çıkış günü yok (Ağustos 1945). İkinci okuma yapılmadı; yazılmadı.
+- [ ] #537: Jesselton giriş 8.1.1942 (Kirby I s.223, okundu) ama bitiş günü yok (en geç 28.9.1945, AWM foto 120774, okunmadı); isg yazılmadı.
+- [ ] #537 ÖNERİ: Manila isg bitişi 1945-09-02 yerine 1945-03-03 (R.R. Smith, Triumph in the Philippines, böl. 16; EMRELIC alt ajanı okudu, ikinci okuma yapılmadı). Değiştirilmedi.
+- [ ] #537 ÖNERİ: Singapur isg bitişi 1945-09-05 (İngiliz birlikleri; Kirby V, okundu) ya da 1945-09-12 (resmî teslim); hangisinin ölçüt olduğu karar ister. Değiştirilmedi.
+- [ ] #532: Pekin bitişi 10.10.1945 yalnız Bristol katalog kaydına dayanır; monografi ile sınanmalı. Nanking (postit-537-japon dalı, 9.9.1945) ile ölçüt farkı var.
+
