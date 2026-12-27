@@ -2889,3 +2889,8 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [x] #533: Hanoi Japon işgali 9.3-19.8.1945 yazıldı (beyanlı; devir günü yok).
 - [ ] #533: Hải Phòng yazılmadı (23.8 günü akademik metinde okunamadı; yerleşim noktası da eşleşmedi). Hanoi'nin Vietnam İmparatorluğu'na devir günü (20.7 iddiası) okunamadı: Marr 1995 s.133, Vũ Ngự Chiêu 1986.
 - [x] #532: Kalgan Japon işgali 26.8.1937-21.8.1945 yazıldı (beyanlı). Açık: giriş günü çelişkisi (22.8/26.8) ve şehrin 1945'te alındığı gün.
+
+## Post-it MAC6 (27.12.2026, dal postit-yurutucu-mac6)
+
+- [ ] #365 Caquetá–Putumayo–Napo iç şeridi (1914): beyanlı ihtilaflı boşluk kaldı (Antigravity ile mutabık öneri; A-P364-366-1). Peru fiilî idaresi (Casa Arana, La Chorrera/El Encanto) TEYİTSİZ ADAY, akademik kaynak okunmadı.
+- [ ] #366 Leticia Peru idaresi 1916-1922 için ayrı tanık okunmadı (1867-1916 Convers Pinzón 1937; 1922-1930 isg kaydı).
