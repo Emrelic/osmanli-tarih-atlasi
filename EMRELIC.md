@@ -1,11 +1,22 @@
-# EMRELIC raporu — 27 Aralık 2026 gecesi — /devir komutuyla koordinatör devri (bu oturum)
-## Yapılan
-Moritanya/Lübnan gün + Karabağ defteri (main'de). Harita gezisi (yalnız veri): #483 #484 #485 #503 #504 #509 #510 #511 #512. emrelic-gezi-1227 dalında commit yok.
-## Yapılmakta / yarım
-Yok. Ekran taraması yapılmadı (tek sekme boş RAM'i 0,6 GB'a indirdi).
-## Yapılacak
-Başka iş verilmezse emekli (arşiv aracım yok: Emre kenar çubuğundan).
-## Emre'den beklenen
-isg: onayı (Kuveyt/Gazze/Golan/Kıbrıs); eski EMRELIC oturumlarının ve bu oturumun arşivi; Ağdere 1992-93 dönemi (öneri: hakemli kaynak bekle).
-## Ölçülemeyen
-Sınır/renk taşması ve delikler haritada görülmedi. Saygon 1975 ve Palau 1981 şüphesi not edilmedi. TDV Buhara okunamadı (403).
+# EMRELIC raporu — 27 Aralık 2026 — kaynak araştırması (veri yazılmadı)
+## ① #519 Güney Kafkasya 1917-1921 (yalnız tam metni okunan makaleler)
+| yer | gün | eski→yeni sahip | kaynak | kısa kanıt |
+|---|---|---|---|---|
+| Nahçıvan | 1918-07-20 | Ermeni kuvvetleri→Osmanlı | A. Arslan (ATAM Dergisi tam metin PDF 872) s.3 atamdergi.gov.tr/tam-metin-pdf/872/tur | "Türk kuvvetleri 20 Temmuz 1918'de Nahçıvan'a girdi" |
+| Nahçıvan | 1918-11-03 | Osmanlı→Araz Türk Hükûmeti (3-20.11.1918), sonra Millî Şûra | aynı, s.7-9 | "Araş Türk Hükümeti (3 Kasım 1918 - 20 Kasım 1918)" |
+| Nahçıvan | 1919-01-26 | Millî Şûra→İngiliz askerî valiliği | aynı, s.12 | "26 Ocak'ta Albay Laughton ... Askerî Valiliği'ne tayin edildi" |
+| Nahçıvan | 1919-05-24 (3.5 beyanname) | →Ermenistan idaresi | aynı, s.14 | "24 Mayıs 1919'da Nahçıvan'ı işgal ettiler" |
+| Nahçıvan | 1919-08-30 | Ermenistan→yerel (Şûra) | Akbaba, ETÜT 5 (2022), PDF s.7 dergipark.org.tr/en/download/article-file/2704893 | "30 Ağustos 1919 tarihinde de Ermeni çeteciler Nahçıvan'dan çıkartılmıştır" |
+| Nahçıvan | 1920-07-28 | yerel→Sovyet (Nahçıvan SSC) | U. Rahımlı, DEÜ Edeb. Fak. D. 10/2 (2023) s.280 dergipark .../3149330 | "28 Temmuz 1920'de Nahçıvan'da Sovyet iktidarının kuruluşu resmen ilan edildi" |
+| Ordubad | 1920-09-18 (tek cümle, ŞÜPHE) | Ermeni kuvveti çıkarıldı | Rahımlı s.11 | "18 Eylül 1920'de Ermeni Ordusu'nun Ordubad'dan çıkarılmasında" |
+| Culfa, Ordubad | ayrı gün bulunamadı | Nahçıvan zinciri (beyanlı); Ermeni idaresine girdikleri okunmadı | — | — |
+| Şuşa | 1918-10-01 | Ermeni (Taşnak) →Osmanlı-Azerbaycan | J. Hasanlı, Review of Armenian Studies 38 (2018), PDF s.4 dergipark .../838731 | "seized Shusha on October 1 without a blow" |
+| Şuşa/Karabağ | 1919-01 (başı) | →Azerbaycan genel valiliği (Sultanov), İngiliz onayıyla | aynı, s.4 | "In early January 1919 ... Khosrov-bey Sultanov" |
+| Karabağ (dağlık) | 1919-08-15 | Ermeni kongresi Azerbaycan'a bağlılığı kabul | aynı, s.5 | "decided on 15 August 1919 to be subordinated" |
+| Şuşa/Karabağ | 1920-05 sonu (~) | Azerbaycan→Sovyet (gün yok) | aynı, s.5 | "a month after they had occupied Baku" (Bakü 28.4.1920) |
+| Hocavend | ayrı tanık bulunamadı | Dağlık Karabağ zinciri (beyanlı) | — | — |
+| Lenkeran | 1918-08 (4-5.8 kongresi) | →Mugan "geçici diktatörlük" | B. Kerimov, Vakanüvis 9/1 (2024) s.3 dergipark .../3445090 | "beş üyeli bir 'geçici diktatörlük' kurdu" |
+| Lenkeran | 1919-08-12 | Bolşevik/Denikin yanlısı güçler→Azerbaycan HC | aynı, s.16 | "12 Ağustos 1919 ... hakimiyeti sona erdi" |
+| Lenkeran | 1920-04-28 | Azerbaycan→Sovyet | aynı, s.21 | "28 Nisan 'da ... askeri devrim komitesi kurdular" |
+| Transkafkasya Komiserliği | 1917-11-15 (28) | — | OKUNAMADI: Charles Univ. ders dosyası (giriş istiyor), Kavkaz 1917 sayısı (410); yalnız arama özeti, SAYILMADI | — |
+Not: Lenkeran'da Mart-Haziran 1919 "Mugan Sovyet" dönemi için gün okunmadı. Mevcut yama dalı (postit-519-2) Nahçıvan'da ADC bitişini 1920-07-28 yazmış (yorumdan); bu tabloya göre Nahçıvan 1919-08-30 sonrası yerel idaredir, fiilî ADC idaresi okunmadı.
