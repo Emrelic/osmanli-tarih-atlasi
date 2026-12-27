@@ -2879,7 +2879,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] TOPLU İŞ (Antigravity mutabakatı #583/#585/#586, 27.12): tek çeviri turunda ① olaylar*.js b/d çalışma dili (#583; m-012098 d: parantezi dahil; #580 ile birlikte) ② «→»/«…'den» parantezli künye adları (~50) ve «Kafkas ana sırtı · yerleşim noktası yok» etiketi (#585) ③ kalan ~117 ek okuma kartı (#586).
 - **B-8K-KENYA (27.12, postit-opus-mac4):** `d1918-kenya-almanya-dogu-afrika` 1890-07-01 körlük defterine GEÇİCİ yazıldı (gerekçe defterin `_GECICI` alanında). 1226'dan sonraki ilk tam koşudan sonra silinecek; o koşuda hâlâ körse yeniden incelenecek.
 - **B-565 (27.12, postit-opus-mac4):** Petriç'in Osmanlı'ya geçiş yılı için kaynak okunmadı (1374/1383 komşudan). Kavala: TDV `drama` 1383 der, atlas 1387-04-09; `kavala` maddesiyle hakemlenmeli.
-- **B-344 (27.12, postit-opus-mac4):** Decreto 8.072 (20.6.1910) okundu (camara.leg.br, planalto.gov.br): yerlilere yardım servisi kurar, egemenlik ya da toprak değişimi yazmaz. Bu yüzden 1910-06-20 kırılması yazılmadı; hangi belge gününden sonra Brezilya rengi verileceği karar bekliyor.
+- **B-344 (27.12, postit-opus-mac4):** Decreto 8.072 (20.6.1910) okundu (camara.leg.br, planalto.gov.br): yerlilere yardım servisi kurar, egemenlik ya da toprak değişimi yazmaz. 1910-06-20 kırılması yazılmadı. KAPANDI: 37 noktanın Brezilya'ya geçişi belge günlerine bağlandı (1889-11-15: 32, 1900-12-01: 4, 1903-11-17: 1); 1226'dan sonraki ilk tam koşudan sonra 1914 yeniden ölçülecek.
 - **B-345 (27.12, postit-opus-mac4):** üç nokta 1899-10-03'ten sonra Venezuela / İngiliz Guyanası; Koşu 1226'ya yetişmedi. Akawaio ve Ye'kuana için akademik sayfa okunmadı.
 
 ## BORÇ — #535 Sibirya, ikinci tur (27.12.2026, dal emrelic-postit-1227)
@@ -2905,3 +2905,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 | U-2712-357 | 27.12 | #357 | Gar, Rutog, Nagqu, Xainza, Nyima, Saga, Ngamring'e 1912-1951 Ganden Phodrang dilimi yazıldı (Sherring 1906; Teichman 1922) — yerleşim düzeyinde tanıklık değil, beyanlı. Goldstein 1989 hâlâ okunmadı; önceki notta adı geçen Coqên atlasta yok. | BEYANLI YAKLAŞIKLIK |
 | U-2712-362 | 27.12 | #362 | 3191dae56'daki Paraguay-Brezilya-Arjantin sınır noktaları main'e hiç girmedi (yedek-mac-2112 dalında); bu turda yalnız #363'ün Puna noktaları alındı. | AÇIK |
 | U-2712-363 | 27.12 | #363 | 1899 Puna de Atacama hakem kararı metni okunmadı (C-P363-2); üç nokta komşu merkez zinciriyle, beyanlı. | OKUNMADI |
+- **B-346 (27.12, postit-opus-mac4):** Batı Çölü için NMA «About Warakurna» künyeye yazıldı. Orta ve Güney Avustralya ile Pilbara-Murchison için AIATSIS/Tindale (1974) hâlâ okunmadı.
