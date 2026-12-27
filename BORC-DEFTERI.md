@@ -2629,3 +2629,12 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - **B-POSTIT464-3** (#469): Urmiye gölü güneyinde İran boyası altlık rasterinin (ESRI World Physical) suyunun üstüne taşıyor: motor göl maskesi Natural Earth 10m, altlık daha geniş kıyı gösteriyor. Değişiklik yapılmadı, Emre kararı bekliyor.
 - **B-POSTIT464-4** (#465): 1993-2000 Zengilan/Kubadlı (Ermeni işgali) için nokta eklenmedi: de facto Dağlık Karabağ mı, hukuken Azerbaycan mı gösterilsin, Emre kararı bekliyor (bkz. B-POSTIT260-2).
 - **B-POSTIT464-5**: am-az / az-tr / ge-tr hat başlangıç günleri ve antlaşma metinleri OKUNMADI (Moskova 1921, Kars 1921 yalnız ad); 1991 öncesi (SSCB dönemi) için bu hatlar yazılmadı. Küçük enklavlar (Askipara, Barhudarlı, Artsvaşen) hatsız. denetle/paketle KOŞTURULMADI (yazma-makinesi kipi).
+
+## Post-it #474-#478 (27.12.2026, grup levant-1980, dal postit-474)
+
+- [ ] **Koşu bekliyor:** `data/yerlesimler_postit_474.js` (7 kapsama noktası) haritaya ancak MAC koşusuyla yansır. `denetle`, `paketle`, `surum_damgala` KOŞMADI (yazma-makinesi kipi).
+- [ ] **İşgal taraması ülke sınırıyla kırpılmıyor:** `isg:` alanı petekten üretiliyor, D yaslaması `isgal` katmanına dokunmuyor. Taba taraması Ürdün/Suudi'ye, Batı Şeria taraması Ürdün içine taşıyor. Kalıcı çözüm motor ya da `uret_devirler` işi (yapılmadı).
+- [ ] **Dikelya üssü:** `p474-dek-*` ve `p474-ktfd-dek-1` hatlarının yaslaması "yön doğrulanamadı" diye atlandı (petek iki yana taşıyor). Koşudan sonra yeniden bakılmalı.
+- [ ] **Nuveybi/Şarm işgal ucu:** nokta yerleşimine özgü gün okunmadı; 25.04.1982 genel çekilme günü (antlaşma Ek I + kronoloji m-038137).
+- [ ] **Uç kancası:** `js/d_katman.js` düzeltmesi 160 sınır kaydını etkiliyor; yalnız 20 km şeritte ölçüldü (1465 yeni / 11 eski), bütün genişliklerde ve haritada tek tek bakılmadı.
+- [ ] **`postit-425` bağımlılığı:** Azrak, Ruveyşid ve Kureyyât kapsaması (#477, #478) `origin/postit-425`teki `yerlesimler_postit_425.js`tedir; o dal `main`e alınmazsa #478 boşluğu kapanmaz.
