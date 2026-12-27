@@ -2878,3 +2878,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-565 (27.12, postit-opus-mac4):** Petriç'in Osmanlı'ya geçiş yılı için kaynak okunmadı (1374/1383 komşudan). Kavala: TDV `drama` 1383 der, atlas 1387-04-09; `kavala` maddesiyle hakemlenmeli.
 - **B-344 (27.12, postit-opus-mac4):** Decreto 8.072 (20.6.1910) okundu (camara.leg.br, planalto.gov.br): yerlilere yardım servisi kurar, egemenlik ya da toprak değişimi yazmaz. Bu yüzden 1910-06-20 kırılması yazılmadı; hangi belge gününden sonra Brezilya rengi verileceği karar bekliyor.
 - **B-345 (27.12, postit-opus-mac4):** üç nokta 1899-10-03'ten sonra Venezuela / İngiliz Guyanası; Koşu 1226'ya yetişmedi. Akawaio ve Ye'kuana için akademik sayfa okunmadı.
+
+## BORÇ — #535 Sibirya, ikinci tur (27.12.2026, dal emrelic-postit-1227)
+- [x] #535: Semipalatinsk, Krasnoyarsk, Barnaul 1918-1920 dilimleri yazıldı.
+- [ ] #535: Tobolsk yazılmadı: yalnız zayıf kaynak (Фирсов 2014: 2.4.1918 tutuklama; Симонов 2002: 11/19.6.1918; 22.10.1919 imzasız yayıncı notu).
+- [ ] #535: Barnaul'da Sovyet sonunun günü yok (yalnız «Haziran 1918 ortasına doğru»); 1918-06-01 ay hassasiyeti. Krasnoyarsk ve Barnaul'da 1917 Sovyet başlangıç günleri (takvim beyansız) değiştirilmedi.
+- [ ] #535: Semipalatinsk'te Alaş Orda dilimi yazılmadı (tek başına yönetim tanığı yok). Семей 2013 derlemesi okunamadı (403). Novosibirsk için yerleşim noktası yok.
