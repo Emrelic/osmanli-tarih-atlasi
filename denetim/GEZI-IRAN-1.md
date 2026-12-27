@@ -91,3 +91,14 @@ Madde: 1467-11-10 (Cihan Şah'ın ölümü; atlasta yoksa) · 1470 Bağdat.
 | 20 yer (Serbedârî → Timurlu) | 1381-01-01 | 1386-01-01; 1381-86 Timur'a tâbi | yalnız yıl |
 
 Madde: 1340/41 Nîşâbur · 1342 Togay Timur yenilgisi · 1381 tâbiiyet · 1386 Hâce Ali'nin ölümü.
+
+## Alt ajan okuması (①②④⑧⑪ ve ⑤ yeniden) — TDV/Iranica WebFetch'e 403 verdi; aşağısı açık PDF'lerden, ben yeniden okumadım
+- ① İncu/Muzafferî: S. Alıç, "İncu Hanedanı", SUTAD 55 (2022) 379-402, https://dergipark.org.tr/en/download/article-file/2601736 : Muzafferîler Şîraz'a 3 Şevval 754 / 1.11.1353'te girdi (⑦ için gün); İsfahan 1357. F. Özen, AÜ doktora 2021: Yezd 736, Kert 736/1335. Hüküm: tek gün desteklenmiyor; Şîraz yanlış.
+- ② E. Gördeğir, Tarih ve Gelecek 5/2 (2019) 335-343: 1307'ye dek Gîlân Moğollardan bağımsız; Reşt'in 1281-1340 boşluğu yanlış. Lâr: kaynak yetmez.
+- ④ Zencan 1410: kaynak yetmez (E. Keleş, Vakanüvis 2017; Ö. H. Aydın, AÜ YL 2020 Zencan'ı adıyla anmıyor).
+- ⑧ el-Bâlekî ve Mîrû (2026): Lur-i Büzürg 827 H'ye dek sürdü, Timur'a tâbi. Zayıf kaynak; Ahvaz-Şüşter'in sahibi görülmedi.
+- ⑪ Y. Kurnaz, Dergiabant 12/2 (2024) 463-482: Lahsâ 1417'ye yakın, Katîf 821/1418; aynı yazıda Katîf için 1437-43 ve 1475 anlatısı (ÇELİŞKİ). Ukayr, Cübeyl: kaynak yetmez.
+- ⑤ T. Uygur, Ekev 97 (2024): Melik Eşref Canı Beg'e dek Tebriz'i tuttu; aynı yazıda idam için "5 Receb 754 / 6.8.1358" (hicrî-milâdî tutarsız; Iranica 758/1357). ÇELİŞKİ.
+
+## TDV "Tebriz" (A. S. Bilgili), Chrome'da okundu
+İlhanlılar'ın ardından Çobanlı, Altın Orda, Muzafferîler, Celâyirliler. ⑤ iki kaynaklı.
