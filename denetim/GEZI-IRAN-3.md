@@ -51,3 +51,7 @@ Yalnız veri taraması; kaynak okunmadı, not açılmadı. kayit 6701 iran 335 o
 | # | yer · dilim | görünen → olması gereken | okunan kaynak |
 |---|---|---|---|
 | C | zend→kacar 1.1.1794, 85 yer (İsfahan, Şîraz, Hemedan, Kirmanşah, Luristan…) | tek gün → İsfahan 1785, Hemedan/Irâk-ı Acem 1786, Şîraz 10.7.1793, Kirman 1794 | TDV Zendler https://islamansiklopedisi.org.tr/zendler ; TDV Ağa Muhammed Şah https://islamansiklopedisi.org.tr/aga-muhammed-sah (Tahran 12.3.1786 tahta; Şîraz 1789da alınamadı) |
+
+## Kaynak okuması (28.12 03:00)
+- Herat 1819-1863 __BOSLUK__: TDV "Herat" Kaçar kuşatmalarının (1833, 1837) başarısız olduğunu söyler, 1819-1863 sahibini adlandırmaz. KAYNAK YETMEZ; not açılmadı.
+- 1813-10-24 (Gülistan) ve 1796 Meşhed "madde: YOK" satırları YANLIŞ: maddeler devletler.js/olaylar başka dosyada var (m-014708, m-026608). Tarama bütün kronoloji dosyalarına bakmamış; "madde: YOK" sayıları üst sınırdır.
