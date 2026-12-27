@@ -1749,3 +1749,5 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 
 ## Kalgan: Japon giriş günü 1937 (post-it #532, 27.12.2026)
 - FRUS 1937 III belge 521 (basın bürosundan aktarma) 22.8.1937 ↔ IMTFE kararı s.349 26.8.1937; üçüncü akademik kaynak okunamadı. Veriye 26.8 yazıldı (beyanlı). AÇIK.
+| Ç-AJDIR-1925 | 27.12 | HAVVA 27 ARALIK (post-it #500) | Ajdir'in Abdülkerim'in elinden çıktığı gün | Kharchich, Historia Actual Online 46 (2018) s.31 (Fransız askerî bülteni) ↔ İspanyol askerî tarih bildirisi (dialnet 5201136) | 2.10.1925 ↔ 13.10.1925 | Yalnız bu iki metin okundu (alt ajan); üçüncü kaynak aranmadı | AÇIK; veri 2.10 (beyanlı) |
+| Ç-TINDOUF-1934 | 27.12 | HAVVA 27 ARALIK (post-it #525) | 1934 işgalinden sonra Tindouf kimin idaresinde (Cezayir / Fas) | Vergniot, ROMM 41-42 (1986) s.121-133 | Cezayir genel valiliği art ülkesi sayar ↔ Rabat Fas sultanlığı toprağı sayar; 1934'te «geçici» | Tek makale (Mac okuyucusu, OCR); Trout 1969 okunmadı | AÇIK; veri `fransa-cumhuriyet` (beyanlı) |
