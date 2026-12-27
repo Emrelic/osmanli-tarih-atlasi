@@ -270,11 +270,11 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"6 Ekim 1865" },
 
 { kimlik:"m-016064","toprak":true,  t:"1875-01-01", b:"Gât'a Osmanlı bayrağı çekildi — Tevârik kabilelerinin başvurusu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
-  etiket:["toprak","konu-siyasi"], yer_id:"Gât", taraflar:["trablusgarp-ocagi"],
+  etiket:["toprak","konu-siyasi"], yer_id:"Gât", taraflar:["osmanli","tuareg-accer"],
   d:"Orta Afrika yolunun kilidi sayılan Gât halkı 1849'dan beri Fizan kaymakamına başvurarak asker istiyordu. Bâbıâli, Ezgar ve Hoggar Tevâriklerinin de başvurusu üzerine 1875'te Gât'a bayrak çekti ve kasaba kaza oldu. Adım, Fransa'nın Sahrâ'daki ilerleyişine karşı Fizan'ı güçlendirdi.",
   kaynak:"TDV `libya`: \"1875’te Gātlılar’a ek olarak Tevârik (Tuareg) aşiretlerinden Ezgarlar’ın hepsinin ve Hükkârlar’ın (Hoggarlar) büyük kısmının müracaatı üzerine Gāt’a Türk bayrağını çekti\" · TDV `fizan`: \"Gāt’ın 1875’te Osmanlı topraklarına katılarak kaza statüsü kazanması\"",
   gun:"1875 (TDV gün vermez)",
-  ic_not_d:"Harita Gât'ı 1577'den beri OSMANLI gösteriyor; TDV katılımı 1875'e koyuyor. CAKISMA'ya yazıldı." },
+  ic_not_d:"ÇÖZÜLDÜ (post-it #592, 28.12.2026): harita Gât'ı 1577'den beri Osmanlı gösteriyordu; TDV ve Encyclopédie berbère 1875 der, kayıt 1875'e çekildi." },
 
 { kimlik:"m-016179","toprak":false,  t:"1879-01-01", b:"Bingazi Dahiliye Nezâreti'ne bağlı müstakil vilâyet oldu", tur:"idari", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","konu-idari"], yer_id:"Bingazi", taraflar:["trablusgarp-ocagi"],
