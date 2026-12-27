@@ -26,6 +26,9 @@ N = importlib.import_module("not")  # "not" anahtar sözcük: olağan import sat
 
 AYLAR = ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık").split()
 TOPLAM_UST = 50   # FREN (Emre 27.12: "ortalık boğulmasın"): çözüm bekleyen bütün notlar; aşılınca kimse yeni gezi notu açmaz
+# TEK SEFERLİK İZİN: {makine: (başlangıç UTC, not sayısı)}. Yalnız TOPLAM_UST'u aşar; hız freni ve makine sınırı sürer.
+# Emre, 28.12.2026: "Yalnız HAVVA, yalnız kanıtı hazır dört not; genel sınır 50'de kalır" (İran 1281-1501).
+IZIN = {"HAVVA": ("2026-12-27T21:00:00Z", 4)}
 GEZI_UST = 20   # makine başına en çok açık gezi notu: kuyruk çözülemeyecek kadar şişmesin
 
 
@@ -96,6 +99,16 @@ def hiz(acik, simdi=None):
     return acilan, biten
 
 
+def izin_kaldi(kim, acik):
+    """TOPLAM_UST'a rağmen açılabilecek not sayısı: izin eksi o andan beri açılanlar (kapananlar da sayılır)."""
+    if kim not in IZIN:
+        return 0
+    bas, kac = IZIN[kim]
+    kapali = N.gh("/issues?labels=%s&state=closed&since=%s&per_page=100" % (N.ETIKET, bas)) or []
+    et = "gezi:" + kim.lower()
+    return kac - sum(1 for i in acik + kapali if et in N.etiketler(i) and (i.get("created_at") or "") >= bas)
+
+
 def main():
     p = argparse.ArgumentParser(description="Harita gezisi: yeni post-it aç")
     p.add_argument("--kim", required=True, help="makine adı: KASA HAVVA UMIT EMRELIC LAB MAC")
@@ -124,7 +137,7 @@ def main():
               "çözüldükçe yer açılır." % (HIZ_SAAT, acilan, biten))
         return 1
     bekleyen = sum(1 for i in acik if N.kimde(i) in ("claude", "antigravity"))
-    if a.kim.upper() != "MAC" and bekleyen >= TOPLAM_UST:
+    if a.kim.upper() != "MAC" and bekleyen >= TOPLAM_UST and izin_kaldi(a.kim.upper(), acik) <= 0:
         print("KUYRUK DOLU: %d not çözüm bekliyor (üst sınır %d). Not açılmadı: sorunu raporunda biriktir, çözme işine yardım et." % (bekleyen, TOPLAM_UST))
         return 1
     # Biten ve Emre'yi bekleyen not sınıra sayılmaz: çözüldükçe makine geziye devam eder.
