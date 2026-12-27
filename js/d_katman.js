@@ -947,7 +947,35 @@ function _dHalkaSeridi(h, w) {
   for (var i = 0; i + 1 < h.length; i++) A += h[i][0] * h[i + 1][1] - h[i + 1][0] * h[i][1];
   return { sol: A > 0 ? ic : dis, sag: A > 0 ? dis : ic, kapsam: [[kutu]] };
 }
+// Post-it #475 (27.12.2026) — UÇ KANCASI. CShapes hatlarının bir bölümü kıyıda
+// ya da üçlü noktada geriye kıvrılan birkaç km'lik kuyrukla biter. Aşağıdaki
+// kesme çizgisi SON parçanın yönünde 1,5·w uzatıldığı için kanca yanları
+// ülkenin içine doğru ters çeviriyordu (Lübnan–Suriye: Trablusşam'ın
+// kuzeydoğusunda Suriye renkli üçgen). Uçtan _D_KANCA_KM içinde _D_KANCA_DERECE'den
+// keskin dönüş varsa kuyruk YALNIZ ŞERİT HESABINDA atılır; çizilen hat aynı kalır.
+var _D_KANCA_KM = 6, _D_KANCA_DERECE = 110;
+function _dKancaKirp(h) {
+  var son = h[h.length - 1];
+  if (h.length < 4 || (h[0][0] === son[0] && h[0][1] === son[1])) return h;   // kapalı halka: uç yok
+  function uctan(d) {                       // d'nin SONUNDAKİ kancayı atar
+    var L = 0;
+    for (var i = d.length - 2; i > 0; i--) {
+      var a = d[i - 1], b = d[i], c = d[i + 1];
+      var kx = 111.32 * Math.cos(b[1] * Math.PI / 180), ky = 110.57;
+      var ux = (b[0] - a[0]) * kx, uy = (b[1] - a[1]) * ky;
+      var vx = (c[0] - b[0]) * kx, vy = (c[1] - b[1]) * ky;
+      L += Math.sqrt(vx * vx + vy * vy);
+      if (L > _D_KANCA_KM) break;
+      if (Math.abs(Math.atan2(ux * vy - uy * vx, ux * vx + uy * vy)) * 180 / Math.PI > _D_KANCA_DERECE) {
+        d = d.slice(0, i + 1);
+      }
+    }
+    return d;
+  }
+  return uctan(uctan(h).slice().reverse()).reverse();
+}
 function* _dSeritTekAdim(h, w) {
+  h = _dKancaKirp(h);
   var sol = [], sag = [], onceki = null;
   for (var i = 0; i + 1 < h.length; i++) {
     var p = h[i], q = h[i + 1];

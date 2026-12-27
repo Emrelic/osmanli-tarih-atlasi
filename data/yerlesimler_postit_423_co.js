@@ -1,0 +1,11 @@
+// -*- coding: utf-8 -*-
+// YERLESIMLER_POSTIT_423_CO - post-it #423 (KASA 27.12): Kolombiya Amazon yakası kapsam noktaları
+// NEDEN: dp423-kolombiya-ekvador-1/-2 hatlarının Kolombiya yakasında bölgede HİÇ Kolombiya yerleşimi yoktu
+//   (yerlesimler*.js taraması: Putumayo/Caquetá 1,5°K-1,5°G × 77,5°-74°B kutusunda 0 kayıt) ⇒ o yakanın gövdesi yok,
+//   Değişmez 8k hattı ÖLÇEMİYORDU. Ekvador yakası yerlesimler_postit_423.js ile kapandı.
+// AD ALANI: data/yerlesimler_postit_423_co.js -> window.YERLESIMLER_POSTIT_423_CO
+// BAGLAMA: arac/girdi_listesi.py + index.html. Haritaya yansima MAC kosusunu bekler.
+window.YERLESIMLER_POSTIT_423_CO = [
+{"ad": "Puerto Leguízamo", "tur": "kasaba", "lat": -0.19337, "lon": -74.78189, "g": 0, "k": 3, "sinir": true, "kur": "1942-01-29", "kesinlik": "gun", "neden": "kur: KURULUŞ DEĞİL — HARİTADA GÖRÜNME ALT SINIRI (şırnak kalıbı); yalnız post-it #423 hatlarının (dp423-kolombiya-ekvador) Kolombiya yakasını ölçülebilir kılmak için eklendi.", "s": [{"f": "1942-01-29", "t": "2000-12-31", "d": "kolombiya-cumhuriyeti", "kaynak": "sahiplik: Natural Earth 10m admin-0 nokta-içinde-çokgen (Colombia); başlangıç günü beyan (hat f), antlaşma/kuruluş metni OKUNMADI · modern dilim, öncesi komşu peteklere kalır · BEYANLI YAKLAŞIKLIK"}], "d": [], "v": [], "kaynak": "koordinat: GeoNames CO dökümü (CC-BY) id 3671437 | sahiplik: Natural Earth 10m admin-0 nokta-içinde-çokgen (Colombia); başlangıç günü beyan, antlaşma/kuruluş metni OKUNMADI | POSTIT-423"},
+{"ad": "Solano", "tur": "kasaba", "lat": 0.69937, "lon": -75.25353, "g": 0, "k": 3, "sinir": true, "kur": "1942-01-29", "kesinlik": "gun", "neden": "kur: KURULUŞ DEĞİL — HARİTADA GÖRÜNME ALT SINIRI (şırnak kalıbı); yalnız post-it #423 hatlarının (dp423-kolombiya-ekvador) Kolombiya yakasını ölçülebilir kılmak için eklendi.", "s": [{"f": "1942-01-29", "t": "2000-12-31", "d": "kolombiya-cumhuriyeti", "kaynak": "sahiplik: Natural Earth 10m admin-0 nokta-içinde-çokgen (Colombia); başlangıç günü beyan (hat f), antlaşma/kuruluş metni OKUNMADI · modern dilim, öncesi komşu peteklere kalır · BEYANLI YAKLAŞIKLIK"}], "d": [], "v": [], "kaynak": "koordinat: GeoNames CO dökümü (CC-BY) id 3667868 | sahiplik: Natural Earth 10m admin-0 nokta-içinde-çokgen (Colombia); başlangıç günü beyan, antlaşma/kuruluş metni OKUNMADI | POSTIT-423"}
+];
