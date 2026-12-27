@@ -1,3 +1,11 @@
+# EK — 28.12.2026 01:15: akşam koşusu ve main kilidi (en yeni)
+- EMRE KARARI (28.12 01:1x, genel koordinatör ekranı: "Akşam başlat"): yeni tam koşu 28.12 akşamı MAC'te başlar (~19:00). KOŞUL: tur 4 main'e inmiş, kapı/ön kapı/denetle süreci yok. Tur 4 inmediyse başlatılmaz, Emre'ye bildirilir. Tur 5 (defter-2812, postit-havva-zincir) yetişirse o da girer.
+- Koşuyu genel koordinatör (local_90a12fa6) başlatır. Koşu ~25 saat; o sürede Mac'te kapı, ön kapı, denetle yok. Bitince iniş hemen (KOSU-YAYIN.md).
+- `girdi.py`ye `olay_id` (motor tuzu) koşudan hemen önce; dal hazır değilse koşu onu beklemez.
+- MAIN KİLİDİ (Emre: "Kilidi kur"): main-kilidi-2812 9c5312fca, tur 4'te. HAVVA'da kurulu ve sınandı. Mac: dal main'e girdikten sonra Kapı MAC. KASA, UMIT, EMRELIC, LAB: kurulum sırasıyla.
+- HAVVA: #589 #590 #591 düzeltildi, Antigravity'de. Ç-BAGDAT-1469 karara bağlandı (yıl 1469); Ç-TEBRIZ-1357 ve Ç-KATIF-1418 açık.
+
+---
 # EK — 28.12.2026 00:30: gezi payı ve makineler (en yeni)
 - EMRE KARARI (28.12): bilgisayarlar işi BÖLGEYLE paylaşır, her bölge zaman sırasıyla gezilir. HAVVA İran (önce) + Balkanlar + Avrupa · EMRELIC Anadolu, Kafkasya, Irak, Suriye, Arabistan · UMIT Mısır ve Afrika · KASA Doğu/Güneydoğu Asya, Okyanusya · LAB Amerika, İtalya, İberya · MAC Güney/Orta Asya, Sibirya + Osmanlı maddeleri. Dal gezi-bolge-2812 d01fa52bd (tur 4).
 - HAVVA hazır: Chrome kaynakları okunuyor (JSTOR yalnız önizleme), Antigravity #496 #507'de mutabık. Şimdi İran 1281-1501 ADAY listesi; YENİ NOT YOK (kuyruk 89, sınır 50). Öteki makinelere kurulum HAVVA'nın deneme ölçümünden sonra: KASA, UMIT (Antigravity kurulu bulunamadı), EMRELIC, LAB.
