@@ -1,6 +1,11 @@
 /* ÇEVİRİ sw · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sw","olay",{
+"OLAYLAR_T5_1000A:1150-04-30:0":{"b": ["Sultani Mesud ampa Sâlârkerd Hille", "4bdbd034"], "d": ["Baada ya kifo cha Mezyedî Ali, Sultani Mesud alimpa kamanda wake Sâlârkerd Hille.", "059e9aeb"]},
+"OLAYLAR_T5_1000A:1152-04-08:0":{"b": ["Sultani Mesud afariki; Khalifa Muktefî awa mtawala pekee Iraq, ateka Hille, Kûfe na Vâsıt", "21192405"], "d": ["Kwa kifo cha Sultani Mesud, Khalifa Muktefî-Liemrillâh alianzisha utawala huru kutoka ushawishi wa Seljuk Baghdad na Iraq; vizier wa khalifa alichukua Hille, na Kûfe na Vâsıt pia zilitekwa.", "cd348b82"]},
+"OLAYLAR_T5_1000A:1156-01-01:0":{"b": ["Yağıbasan ateka Elbistan", "824708d3"], "d": ["Baada ya kifo cha Mesud, meliki wa Dânişmend wa Sivas Yağıbasan alichukua Elbistan; kwa makubaliano utawala ulimwachia.", "d413e508"]},
+"OLAYLAR_T5_1000A:1156-01-01:1":{"b": ["Makamanda wa Seljuk wateka Hille, Wamezyedî wafungamana na naibu", "43afd955"], "d": ["Hille ilichukuliwa na makamanda wa Sultani Muhammed b. Mahmûd; Wamezyedî waliendelea kutawala wakiwa tegemezi wa naibu wa sultani.", "c6c81147"]},
+"OLAYLAR_T5_1000A:1160-01-01:0":{"b": ["Baku chini ya utawala wa Şirvanşah — ushahidi wenye tarehe katika chanzo", "1f2863e4"], "d": ["Chanzo kinaonyesha mji wa Baku katika tarehe hii chini ya utawala wa Şirvanşah; umiliki wa awali haujawekewa tarehe katika chanzo (ramani inaonyesha kipindi cha kabla ya tarehe hii kikiwa tupu).", "122114e3"]},
 "OLAYLAR_T5_1000A:1163-01-01:0":{"b": ["Khalifa Müstencid ateka Hille, Wamezyedî wafikia mwisho", "4348923c"], "d": ["Vikosi vya Khalifa Müstencid na Benî Müntefik viliiteka Hille, Wamezyedî walitawanywa.", "da071466"]},
 "OLAYLAR_T5_1000A:1165-01-01:0":{"b": ["II. Kılıcarslan ateka Elbistan na Darende", "7c109007"], "d": ["II. Kılıcarslan, akitumia mzozo kati ya Dânişmend, aliteka Elbistan, Darende na eneo la Gedük.", "d258bac6"]},
 "OLAYLAR_T5_1000A:1172-01-01:0":{"b": ["Mleh wa Rupenî achukua Tarsus kutoka kwa Bizanti", "2f98fd11"], "d": ["Mleh wa Rupenî, kwa msaada wa Nûreddin Zengî, alirudisha Adana, Misis na Tarsus kutoka kwa Wabizanti.", "e1cfa006"]},

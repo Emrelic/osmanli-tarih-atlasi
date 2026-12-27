@@ -1,6 +1,11 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1054-01-01:0":{"b": ["Maragha came under Seljuk rule", "c011cac9"], "d": ["Maragha, held by the Rawwadids, came under Seljuk rule through Tughril Beg's Azerbaijan campaign.", "2ff74d2d"]},
+"OLAYLAR_T5_1000A:1055-12-18:0":{"b": ["Tughril Beg entered Baghdad", "38af55c2"], "d": ["Tughril Beg, who came to Baghdad at the invitation of the caliph al-Qāʾim bi-Amr Allāh, put an end to Buyid rule.", "f7f905d1"]},
+"OLAYLAR_T5_1000A:1056-01-01:0":{"b": ["Mosul passed into the hands of the Seljuks", "20b8da93"], "d": ["Mosul passed to the Seljuks together with Iraq; despite al-Basāsīrī's brief occupation, it remained in Seljuk hands for four years.", "a55cff1d"]},
+"OLAYLAR_T5_1000A:1061-01-01:0":{"b": ["Mosul again with the Uqaylids", "8b7c0603"], "d": ["In 1061 Mosul again came under Uqaylid rule; even after the Seljuk seizure of 1084, Malik-Shah returned the city to the Uqaylid emir.", "71824a2b"]},
+"OLAYLAR_T5_1000A:1064-01-01:0":{"b": ["Alp Arslan ended the shahdom of Nakhchivan", "5620360e"], "d": ["Alp Arslan, who defeated the Rawwadids, abolished the shahdom of Nakhchivan founded by the Dulafids.", "f9fd7d73"]},
 "OLAYLAR_T5_1000A:1071-01-01:0":{"b": ["Emir Saltuk conquered Erzurum", "f52c09dd"], "d": ["After Manzikert, Alp Arslan granted the Erzurum region as an iqta to Emir Saltuk; Saltuk took the city in the same year and the Saltukid Beylik was founded (1080 according to Yinanç).", "505fcc25"]},
 "OLAYLAR_T5_1000A:1071-01-01:1":{"b": ["Danishmend Gazi conquered Sivas", "348d7ad3"], "d": ["Danishmend Gazi, who took Sivas, which had been granted to him as an iqta after Manzikert, founded the core of the dynasty there (the date of the conquest is disputed; there is also a tradition of 1080).", "b9b5dd65"]},
 "OLAYLAR_T5_1000A:1071-08-26:0":{"b": ["Danishmend Ghazi conquered Sivas", "348d7ad3"], "d": ["Danishmend Ghazi, who took Sivas, granted to him as an iqta after Manzikert, established the nucleus of the dynasty there (the date of the conquest is disputed; there is also an account giving 1080).", "b9b5dd65"]},
