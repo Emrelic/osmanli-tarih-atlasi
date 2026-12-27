@@ -6105,6 +6105,7 @@ window.DEVLETLER = [
   f:"1431-01-01", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — monarşinin kaldırılması (1970) ölçülemedi", baskent:"Phnom Penh", harita:"kamboc-kralligi",
   ozet:"Angkor'un Siyam baskısıyla terk edilmesinden sonra küçülerek varlığını sürdüren Khmer krallığı; Fransız protektorasına girerek yıkılmaktan kurtuldu. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"kamboc",
+  tabi:[{f:"1863-08-11", t:"1953-11-09", ust:"fransa-cumhuriyet", tur:"himaye"}],
   ad_donem:[
     { f:"1970-10-09", t:"1975-04-17", ad:"Khmer Cumhuriyeti (Lon Nol)", kaynak:"Sak Sutsakhan, The Khmer Republic at War and the Final Collapse, US Army CMH: «October 9. Proclamation of the Khmer Republic», https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo52889/pdf/GOVPUB-D114-PURL-gpo52889.pdf ; Phalthy Hap, «Introduction to Cambodian Law», UNAM IIJ, s.550 Tablo 1 ve dn.8, https://archivos.juridicas.unam.mx/www/bjv/libros/15/7049/27.pdf" },
     { f:"1975-04-17", t:"1979-01-07", ad:"Kampuçya (Demokratik Kampuçya, Kızıl Kmerler)", kaynak:"J.-P. Maury (haz.), Digithèque MJP, Université de Perpignan, Cambodge, https://mjp.univ-perp.fr/constit/kh.htm (17.4.1975) ; Phalthy Hap, «Introduction to Cambodian Law», UNAM IIJ, s.550 Tablo 1 ve dn.8, https://archivos.juridicas.unam.mx/www/bjv/libros/15/7049/27.pdf (DK anayasası 5.1.1976)" },
@@ -8255,6 +8256,9 @@ window.DEVLETLER = [
   f:"1859-02-17", t:"1954-07-21", baskent:"Saygon → Hanoi",
   ozet:"Fransa'nın Vietnam-Kamboçya-Laos'u tek sömürge idaresinde birleştirdiği yapı; Saygon'un düşüşüyle başladı (1923 sonrasında da sürdü, 1954'e dek). ÜLKE/COĞRAFYA SÜREKLİLİĞİ kimliğidir — hanedan değil, sömürge idaresinin coğrafi kapsamını temsil eder. TDV'de ayrı maddesi yok; tarihler standart akademik kaynağa göredir.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
+  ad_donem:[
+    { f:"1859-02-17", t:"1887-10-17", ad:"Fransız Koşinşini ve himayeleri", kaynak:"Çinhindi Birliği 17.10.1887 kararnamesiyle kuruldu (JORF 18.10.1887, s.4610; https://mjp.univ-perp.fr/constit/ich1887.htm)" }
+  ],
   kronoloji:[
     { kimlik:"m-027704", odak_yer:["Saygon"], t:"1859-02-17", tur:"isgal", b:"Fransız donanması Saygon'u ele geçirdi" },
     { kimlik:"m-027791", odak_yer:["Saygon"], t:"1863-08-11", tur:"vassal", b:"Kral Norodom, Fransa ile antlaşma imzalayıp Kamboçya'yı Fransız himayesine soktu; rakip Siyam'a karşı Fransız korumasını tercih etti", ic_not_b:"eski b: Kral Norodom, Fransa ile antlaşma imzalayıp Kamboçya'yı Fransız himayesine soktu; rakip Siyam'a karşı Fransız korumasını tercih etti (bkz. [[kamboc-kralligi]]) (standart akademik kaynak)" },
