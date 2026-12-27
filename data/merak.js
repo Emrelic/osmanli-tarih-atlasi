@@ -113,7 +113,7 @@ window.MERAK = [
     { tez:"Dağ coğrafyası ilhakı pahalılaştırıyordu",
       dayanak:"Kafkas vadileri kale kale tutulmayı gerektiriyor, gelirse tımara bölünecek kadar toplu değildi. Haraç ve asker sağlayan bir tâbi krallık, masrafı kendi üstlenen bir eyaletten kârlıydı." }
   ],
-  baglanti:["1490-01-01|Kaheti","1555-05-29","1606-01-01|Tiflis","1639-05-17","1723-06-15","1723-08-01"],
+  baglanti:["1490-01-01|Kaheti","1555-05-29","1606-01-01|Gence","1639-05-17","1723-06-15","1723-08-01"],
   kesinlik:"tartismali",
   kaynak:"TDV: GÜRCİSTAN · TİFLİS · AMASYA ANTLAŞMASI" },
 
