@@ -79,16 +79,6 @@ def benzer(acik, gun, merkez, r):
     return cik
 
 
-def acik_notlar():
-    cik, s = [], 1
-    while True:
-        l = N.gh("/issues?labels=%s&state=open&per_page=100&page=%d" % (N.ETIKET, s))
-        cik += [i for i in l if "pull_request" not in i]
-        if len(l) < 100:
-            return cik
-        s += 1
-
-
 def main():
     p = argparse.ArgumentParser(description="Harita gezisi: yeni post-it aç")
     p.add_argument("--kim", required=True, help="makine adı: KASA HAVVA UMIT EMRELIC LAB MAC")
@@ -109,11 +99,12 @@ def main():
         metin = f.read().strip()
     if not metin:
         p.error("metin boş")
-    acik = acik_notlar()
+    acik = N.notlar()
     etiket = "gezi:" + a.kim.lower()
-    say = sum(1 for i in acik if etiket in [e["name"] for e in i["labels"]])
+    # Biten ve Emre'yi bekleyen not sınıra sayılmaz: çözüldükçe makine geziye devam eder.
+    say = sum(1 for i in acik if etiket in N.etiketler(i) and N.kimde(i) in ("claude", "antigravity"))
     if say >= GEZI_UST:
-        print("%s için %d açık gezi notu var (üst sınır %d): yeni not açılmadı." % (a.kim, say, GEZI_UST))
+        print("%s için çözülmeyi bekleyen %d gezi notu var (üst sınır %d): yeni not açılmadı, önce onlar çözülsün." % (a.kim, say, GEZI_UST))
         return 1
     b = benzer(acik, a.gun, [a.boylam, a.enlem], a.yaricap)
     if b and not a.yine:

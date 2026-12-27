@@ -26,6 +26,16 @@ POST-İT KUYRUĞU (Emre 16 Ekim 2026 — `/postit` skill'i, 1 not = 1 oturum):
                                                      oturumda; `oturum:<id>` + `grup:<ad>`. Grup dışı 1 not kuralı sürer.
     py arac/not.py bekle --grup                      oturumun bütün notlarından birine cevap gelene kadar bekle
 
+ZİNCİR (Emre 27 Aralık 2026 — Claude yazar, Antigravity Emre'nin yerine değerlendirir, çözülene kadar sürer):
+    py arac/not.py zincir                            her not kimde bekliyor (model harcamaz, yalnız okur)
+    py arac/not.py is-bekle                          YÜRÜTÜCÜ, ARKA PLANDA: kendi notuna cevap gelince ya da
+                                                     yer varken sahipsiz/uyuyan not çıkınca biter (0)
+    py arac/not.py al N --havuz                      yürütücü birbirinden ayrı notlar da alabilir (en çok 8 canlı not)
+    py arac/not.py agy-sira [--bekle]                ANTIGRAVITY: sırası ondaki notlar (boşsa çıkış 3; --bekle bekler)
+    py arac/not.py agy-yanit N --dosya F [--mutabik | --emre-karari]
+Ek etiketler: `mutabik` = Antigravity çözümü kabul etti, Claude kapatır · `karar:emre` = yalnız Emre
+karar verebilir (yayın, silme, arşiv, kural, görünüş) ya da TUR_UST turda anlaşılamadı.
+
 Etiketler: `son:claude` | `son:emre` = son sözü kim söyledi (site listede gösterir) ·
 `oturum:<id>` = notun sahibi oturum (id = CLAUDE_CODE_SESSION_ID'nin ilk 6 hanesi,
 kilit.py'nin `oturum-xxxxxx` adıyla aynı).
@@ -50,10 +60,12 @@ dosyası. Token'ı Emre koyar.
 Çıkış: 0 tamam · 1 hata (yanlış kullanım, GitHub reddetti) · 2 ölçülemedi (ağ / token yok).
 """
 import argparse
+import http.client
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -71,6 +83,12 @@ GRUP_UST = 8        # bir grup oturumunda en çok not (Emre kararı, 21 Aralık 
 GRUP_BAGLAM_ESIK = 50   # oturum bağlamı bu yüzdeyi geçtiyse not PASLANMAZ (dağıtıcı get_usage ile bakar)
 GRUP = "grup:"     # aynı işle ilgili notlar tek yürütücüde: `oturum:<id>` + `grup:<ad>` (POSTIT-YONETIMI.md)
 SURE_SAAT = 7 * 24
+UYKU_SAAT = 6       # sıra Claude'dayken not bu kadar saat hiç kımıldamadıysa sahip uyuyor: not alınabilir
+AGY_ONEK = "[Antigravity — Emre adına] "
+MUTABIK = "mutabik"
+KARAR_EMRE = "karar:emre"
+TUR_UST = 4         # Emre'nin son sözünden beri Antigravity bu kadar yazdı, mutabakat yoksa karar Emre'ye çıkar
+KAPALI = ("cozuldu", "dogru-bulundu")
 MODEL_OPUS = "model:opus"   # motor/geometri notu: Sonnet oturumu almaz, sitede 🧠 Opus rozeti
 BOS_YOK = 3          # `al`: alınacak not yok (hata değil)
 
@@ -103,10 +121,19 @@ def gh(yol, yontem="GET", govde=None, yazma=False):
         h["Content-Type"] = "application/json"
     istek = urllib.request.Request(yol if yol.startswith("http") else API + yol,
                                    data=veri, headers=h, method=yontem)
+    # Yarım inen yanıt (IncompleteRead) eskiden yakalanmıyordu ve bekleme betiğini öldürüyordu
+    # (27.12.2026). Okuma yeniden denenir; yazma denenmez (yorum iki kez basılmasın).
+    deneme = 4 if yontem == "GET" else 1
     try:
-        with urllib.request.urlopen(istek, timeout=30) as r:
-            ham = r.read().decode("utf-8")
-            return json.loads(ham) if ham else None
+        for k in range(deneme):
+            try:
+                with urllib.request.urlopen(istek, timeout=30) as r:
+                    ham = r.read().decode("utf-8")
+                    return json.loads(ham) if ham else None
+            except (http.client.HTTPException, ConnectionError, TimeoutError, ValueError) as e:
+                if k == deneme - 1:
+                    raise Olculemedi("ağ, yanıt yarım geldi: %r" % e)
+                time.sleep(2 * (k + 1))
     except urllib.error.HTTPError as e:
         metin = e.read().decode("utf-8", "replace")[:300]
         if e.code in (401, 403) and "rate limit" not in metin.lower():
@@ -199,12 +226,57 @@ def son_yaz(issue, kim):
 
 def etiket_olaylari(no):
     """{etiket adı: (son 'labeled' olay id'si, zamanı)} — yalnız `oturum:` etiketleri."""
-    cik = {}
-    for o in gh("/issues/%d/events?per_page=100" % no) or []:
-        ad = (o.get("label") or {}).get("name", "")
-        if o.get("event") == "labeled" and ad.startswith(OTURUM):
-            cik[ad] = (o["id"], o["created_at"])
-    return cik
+    cik, sayfa = {}, 1
+    while True:                       # uzun yazışmada 100'den çok olay olur; ilk sayfa yetmez
+        l = gh("/issues/%d/events?per_page=100&page=%d" % (no, sayfa)) or []
+        for o in l:
+            ad = (o.get("label") or {}).get("name", "")
+            if o.get("event") == "labeled" and ad.startswith(OTURUM):
+                cik[ad] = (o["id"], o["created_at"])
+        if len(l) < 100:
+            return cik
+        sayfa += 1
+
+
+def yorumlar_hepsi(no):
+    cik, sayfa = [], 1
+    while True:
+        l = gh("/issues/%d/comments?per_page=100&page=%d" % (no, sayfa)) or []
+        cik += l
+        if len(l) < 100:
+            return cik
+        sayfa += 1
+
+
+def yazan(govde):
+    """Yorumu kim yazdı: claude | antigravity | emre (üçü de aynı GitHub hesabından yazar)."""
+    b = (govde or "").lstrip()
+    if re.match(r"(🤖|\*\*Claude)", b):
+        return "claude"
+    if re.match(r"\[Antigravity|\*\*Önerilen grup", b):
+        return "antigravity"
+    return "emre"
+
+
+def kimde(issue):
+    """Not kimi bekliyor: 'bitti' | 'emre' | 'claude' | 'antigravity' — yalnız etiketlerden."""
+    et, durum = etiketler(issue), coz(issue)[1]
+    son = son_yazan(issue)
+    if son == "claude" and MUTABIK in et and durum in KAPALI:
+        return "bitti"                # Emre sitede arşivler
+    if son == "claude" and KARAR_EMRE in et:
+        return "emre"
+    return "antigravity" if son == "claude" else "claude"
+
+
+def uyuyor(issue):
+    """Sıra Claude'da ama UYKU_SAAT boyunca notta hiçbir hareket yok: sahip oturum ölmüş/uyuyor."""
+    import datetime
+    if kimde(issue) != "claude" or not issue.get("updated_at"):
+        return False
+    t = datetime.datetime.strptime(issue["updated_at"], "%Y-%m-%dT%H:%M:%SZ")
+    simdi = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+    return (simdi - t).total_seconds() > UYKU_SAAT * 3600
 
 
 def bayat(zaman):
@@ -232,6 +304,8 @@ def alinabilir_mi(issue, kim, zorla=False, model=None):
     sahipler = [s for s in sahip_etiketleri(issue) if s != OTURUM + kim]
     if not sahipler:
         return True, ""
+    if uyuyor(issue):
+        return True, "%d saattir uyuyan sahip düşürülecek: %s" % (UYKU_SAAT, ", ".join(sahipler))
     if zorla:
         return True, "Emre'nin isteğiyle devralınıyor: " + ", ".join(sahipler)
     ol = etiket_olaylari(issue["number"])
@@ -263,10 +337,10 @@ def almaya_calis(issue, kim):
 def notlar(hepsi=False):
     cik, sayfa = [], 1
     while True:
-        l = gh("/issues?labels=%s&state=%s&per_page=100&page=%d"
+        l = gh("/issues?labels=%s&state=%s&per_page=30&page=%d"
                % (ETIKET, "all" if hepsi else "open", sayfa))
         cik += [i for i in l if "pull_request" not in i]
-        if len(l) < 100:
+        if len(l) < 30:               # küçük sayfa: ~1 MB'lık tek yanıt ağda yarım iniyordu
             return cik
         sayfa += 1
 
@@ -397,8 +471,130 @@ def k_yanit(a):
         print("durum:", a.durum)
     i = gh("/issues/%d" % a.no)
     son_yaz(i, "claude")
+    if KARAR_EMRE in etiketler(i) and son_yazan(i) != "claude":
+        etiket_sil(a.no, KARAR_EMRE)      # Emre cevap vermişti; yeni tur başlıyor
+    if a.emre_karari:
+        gh("/issues/%d/labels" % a.no, "POST", {"labels": [KARAR_EMRE]}, yazma=True)
+    if MUTABIK in etiketler(i) and coz(i)[1] not in KAPALI:
+        etiket_sil(a.no, MUTABIK)         # çözüm değişti: Antigravity yeniden baksın
     if a.birak:
         k_birak(a)
+
+
+def k_agy_yanit(a):
+    """Antigravity'nin Emre adına yorumu. `son:emre` → sıra Claude'a geçer, sahibin betiği uyanır.
+    --emre-karari: sıra Claude'a GEÇMEZ, not Emre'yi bekler."""
+    with open(a.dosya, encoding="utf-8") as f:
+        metin = f.read().strip()
+    if not metin:
+        raise ValueError("yanıt dosyası boş")
+    i = gh("/issues/%d" % a.no)
+    if i.get("state") != "open":
+        raise ValueError("#%d kapalı" % a.no)
+    if kimde(i) != "antigravity":
+        raise ValueError("#%d sırası Antigravity'de değil (%s bekleniyor)" % (a.no, kimde(i)))
+    tur = 1
+    for c in reversed(yorumlar_hepsi(a.no)):
+        k = yazan(c.get("body"))
+        if k == "emre":
+            break
+        tur += k == "antigravity"
+    metin = re.sub(r"^\s*\[Antigravity[^\]]*\]\s*", "", metin)
+    emre = a.emre_karari or (tur >= TUR_UST and not a.mutabik)
+    c = gh("/issues/%d/comments" % a.no, "POST", {"body": AGY_ONEK + metin}, yazma=True)
+    print("yazıldı:", c["html_url"], "· tur %d" % tur)
+    if emre:
+        gh("/issues/%d/labels" % a.no, "POST", {"labels": [KARAR_EMRE]}, yazma=True)
+        print("karar Emre'ye çıktı" + ("" if a.emre_karari else " (%d turda anlaşılamadı)" % tur))
+        return
+    if a.mutabik:
+        gh("/issues/%d/labels" % a.no, "POST", {"labels": [MUTABIK]}, yazma=True)
+    son_yaz(i, "emre")
+
+
+def k_agy_sira(a):
+    while True:
+        try:
+            l = sorted((i for i in notlar() if kimde(i) == "antigravity"),
+                       key=lambda i: i.get("updated_at") or "")
+            if l:
+                for i in l:
+                    print("#%d %s · %s" % (i["number"], coz(i)[1], (i.get("title") or "")[:80]))
+                return 0
+            if not a.bekle:
+                print("Antigravity'nin sırasında not yok.")
+                return BOS_YOK
+        except (Olculemedi, RuntimeError) as e:
+            if not a.bekle:
+                raise
+            print("geçici hata, sürüyor: %s" % e, file=sys.stderr)
+        sys.stdout.flush()
+        time.sleep(max(60, a.aralik))
+
+
+def sahip_ister(i, model=None):
+    """Bitmemiş, Emre'yi beklemeyen ve sahibi olmayan (ya da sahibi uyuyan) not."""
+    if kimde(i) in ("bitti", "emre") or (model and model != "opus" and MODEL_OPUS in etiketler(i)):
+        return False
+    return not sahip_etiketleri(i) or uyuyor(i)
+
+
+def sahip_sirasi(l):
+    """Önce cevap bekleyen (sıra Claude'da), sonra yalnız sahipsiz kalan; içinde en eski numara."""
+    return sorted(l, key=lambda i: (kimde(i) != "claude", i["number"]))
+
+
+def k_zincir(a):
+    k = {"claude": [], "antigravity": [], "emre": [], "bitti": []}
+    sahipsiz, uyuyan = [], []
+    for i in notlar():
+        k[kimde(i)].append(i)
+        if kimde(i) in ("claude", "antigravity"):
+            if not sahip_etiketleri(i):
+                sahipsiz.append(i["number"])
+            elif uyuyor(i):
+                uyuyan.append(i["number"])
+    ad = {"claude": "Claude'u bekliyor", "antigravity": "Antigravity'yi bekliyor",
+          "emre": "Emre'yi bekliyor", "bitti": "Bitti, arşiv bekliyor"}
+    for x, l in k.items():
+        en = min((i.get("updated_at") or "" for i in l), default="-")
+        print("%-26s %3d · en eski hareket %s · %s" % (ad[x], len(l), en,
+              " ".join("#%d" % i["number"] for i in sorted(l, key=lambda i: i["number"]))))
+    print("Sahipsiz %d: %s" % (len(sahipsiz), " ".join("#%d" % n for n in sahipsiz)))
+    print("Sahibi uyuyan %d: %s" % (len(uyuyan), " ".join("#%d" % n for n in uyuyan)))
+
+
+def k_is_bekle(a):
+    """YÜRÜTÜCÜ BEKLEMESİ: yeni oturum açılamasa da zincir yürür — açık yürütücü işi kendi alır.
+    Bir sorguda iki şeye bakar: kendi notlarımdan sırası Claude'da olan · yer varsa alınacak not.
+    Çıkış 0 iş var · 3 `--bir-kez`te iş yok."""
+    kim = kim_coz(a)
+    while True:
+        try:
+            hepsi = notlar()
+            benim = [i for i in hepsi if OTURUM + kim in sahip_etiketleri(i)]
+            cevap = [i for i in benim if kimde(i) == "claude"]
+            canli = [i for i in benim if kimde(i) in ("claude", "antigravity")]
+            for i in cevap:
+                print("CEVAP #%d%s · %s" % (i["number"], " [mutabik: uygula, kapat]" if MUTABIK in etiketler(i) else "",
+                                            (i.get("title") or "")[:70]))
+            yeni = []
+            if not a.yalniz_cevap and len(canli) < GRUP_UST:
+                yeni = [i for i in sahip_sirasi([i for i in hepsi if sahip_ister(i, a.model)]) if i not in benim]
+            for i in yeni[:GRUP_UST - len(canli)]:
+                print("YENI #%d%s · %s" % (i["number"], " (sahibi uyuyor)" if sahip_etiketleri(i) else "",
+                                           (i.get("title") or "")[:70]))
+            if cevap or yeni:
+                return 0
+            if a.bir_kez:
+                print("İş yok. Canlı notum: %d" % len(canli))
+                return BOS_YOK
+        except (Olculemedi, RuntimeError) as e:
+            if a.bir_kez:
+                raise
+            print("geçici hata, sürüyor: %s" % e, file=sys.stderr)
+        sys.stdout.flush()
+        time.sleep(max(60, a.aralik))
 
 
 def ad_hatirlat(no, devam=False):
@@ -421,7 +617,12 @@ def k_al(a):
         # Grup dışı: 1 oturum = 1 not. Grup (--grup): yalnız AYNI gruptaki notlar birlikte alınır.
         digerleri = [i for i in notlar()
                      if OTURUM + kim in sahip_etiketleri(i) and i["number"] != a.no]
-        if digerleri and not (grup and all(grup in etiketler(i) for i in digerleri)):
+        if a.havuz:                   # yürütücü havuzu: ayrı konular da alınır; biten ve Emre'yi bekleyen sayılmaz
+            digerleri = [i for i in digerleri if kimde(i) in ("claude", "antigravity")]
+            if len(digerleri) >= GRUP_UST:
+                print("Havuz dolu: %d canlı not (üst sınır %d)." % (len(digerleri), GRUP_UST))
+                return BOS_YOK
+        elif digerleri and not (grup and all(grup in etiketler(i) for i in digerleri)):
             d0 = digerleri[0]["number"]
             if grup:
                 print("Bu oturumun #%d notu başka grupta/grupsuz — farklı grup alınmaz (yeni oturum aç)." % d0)
@@ -446,6 +647,7 @@ def k_al(a):
             r = k_oku(argparse.Namespace(no=i["number"]))
             ad_hatirlat(i["number"], devam=True)
             return r
+        adaylar = [i for i in adaylar if kimde(i) not in ("bitti", "emre")]
         # Sıra: sahipsizler önce (sahipliler yalnız 7 gün sessizse alınır); içinde Emre'nin
         # yazdıkları (son:emre) önce, sonra eski notlar; en eski önce.
         adaylar = sorted(adaylar, key=lambda i: (bool(sahip_etiketleri(i)),
@@ -516,7 +718,6 @@ def k_bekle(a):
     Beklerken model çalışmaz → token harcanmaz. Yorumları yalnız sayı değişince çeker.
     Çıkış: 0 Emre cevap yazdı (yorumlar basılır) · 10 not arşive gitti · 11 not artık
     bu oturumda değil (Emre sahipsiz bıraktı / devralındı)."""
-    import time
     kim = kim_coz(a)
     if a.grup:
         return k_bekle_grup(a, kim)
@@ -556,7 +757,6 @@ def k_bekle_grup(a, kim):
     Çıkış: 0 cevap geldi (hangi not basılır) · 10 grubun bütün notları arşivde ·
     11 oturumun hiç notu kalmadı (sahipsiz bırakıldı/devralındı). Gruptaki notlar tek tek
     cevaplandıkça `sayilar` sayaçları her notun yorum sayısını ayrı izler."""
-    import time
     sayilar, gordu = {}, False
     while True:
         try:
@@ -586,20 +786,16 @@ def k_bekle_grup(a, kim):
 
 
 def sahipsiz_adaylar(atla=()):
-    """Dağıtıcının (yazma makinesi) alacağı notlar: AÇIK · `oturum:` etiketi YOK ·
-    `not:karar-bekliyor` YOK · sırası Emre'de değil (`son:claude` YOK: Claude son yazdıysa
-    top Emre'dedir, yeni oturum açmak boşuna olur). Sıra `al` ile aynı: Emre'nin son yazdığı
-    (`son:emre`) önce, sonra en eski numara. `atla`: bu dağıtıcı turunda zaten işleme
+    """Dağıtıcının (yazma makinesi) alacağı notlar: AÇIK, bitmemiş, Emre'nin kararını
+    beklemeyen ve sahibi olmayan ya da sahibi uyuyan. 27.12.2026'ya kadar `son:claude` ve
+    `karar-bekliyor` notlar burada elenirdi: 25 not sahipsiz kalıp görünmez oldu. Artık
+    elenmez, yalnız arkaya düşer. `atla`: bu dağıtıcı turunda zaten işleme
     alınmış numaralar (etiket henüz düşmemiş olabilir)."""
     cik = []
     for i in notlar():
-        et = etiketler(i)
-        if sahip_etiketleri(i) or "not:karar-bekliyor" in et or i["number"] in atla:
-            continue
-        if son_yazan(i) == "claude":
-            continue
-        cik.append(i)
-    return sorted(cik, key=lambda i: (son_yazan(i) != "emre", i["number"]))
+        if i["number"] not in atla and sahip_ister(i):
+            cik.append(i)
+    return sahip_sirasi(cik)
 
 
 def acik_gruplar():
@@ -622,7 +818,6 @@ def k_sahipsiz_bekle(a):
     sıradaki bildirimini bekleyen tek süreç.
     Çıkış: 0 sahipsiz not bulundu (stdout: `SAHIPSIZ #<no> model=<opus|sonnet> son=<…> · <başlık>`)
     · 3 `--bir-kez` ile bakıldı, not yok · 2 ölçülemedi (`--bir-kez`te; döngüde geçici hata sürer)."""
-    import time
     atla = set(int(x) for x in re.split(r"[,\s]+", a.atla or "") if x.strip().isdigit())
     aralik = max(60, min(a.aralik, 600))
     if a.gecikme > 0:            # meşgul dağıtıcı: önce N dk sus, sonra bak (anlık yeniden uyanma yok)
@@ -693,10 +888,23 @@ def main():
     s = alt.add_parser("oku"); s.add_argument("no", type=int); s.set_defaults(f=k_oku)
     s = alt.add_parser("yanit"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
     s.add_argument("--durum", choices=DURUMLAR); s.add_argument("--birak", action="store_true")
+    s.add_argument("--emre-karari", action="store_true", help="yalnız Emre karar verebilir (karar:emre)")
     s.add_argument("--kim"); s.set_defaults(f=k_yanit)
+    s = alt.add_parser("agy-yanit"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
+    g = s.add_mutually_exclusive_group()
+    g.add_argument("--mutabik", action="store_true"); g.add_argument("--emre-karari", action="store_true")
+    s.set_defaults(f=k_agy_yanit)
+    s = alt.add_parser("agy-sira"); s.add_argument("--bekle", action="store_true")
+    s.add_argument("--aralik", type=int, default=120); s.set_defaults(f=k_agy_sira)
+    s = alt.add_parser("zincir"); s.set_defaults(f=k_zincir)
+    s = alt.add_parser("is-bekle"); s.add_argument("--kim"); s.add_argument("--aralik", type=int, default=120)
+    s.add_argument("--yalniz-cevap", action="store_true", help="yeni not alma (bağlam doluyor)")
+    s.add_argument("--model", choices=["opus", "sonnet", "haiku"]); s.add_argument("--bir-kez", action="store_true")
+    s.set_defaults(f=k_is_bekle)
     s = alt.add_parser("al"); s.add_argument("no", type=int, nargs="?"); s.add_argument("--kim")
     s.add_argument("--zorla", action="store_true"); s.add_argument("--model", choices=["opus", "sonnet", "haiku"])
     s.add_argument("--grup", help="aynı işle ilgili notları bu oturumda topla (grup:<ad> etiketi)")
+    s.add_argument("--havuz", action="store_true", help="yürütücü: ayrı konulu notlar da alınır (en çok 8 canlı)")
     s.set_defaults(f=k_al)
     s = alt.add_parser("opus"); s.add_argument("no", type=int); s.add_argument("--kim"); s.add_argument("--dosya")
     s.set_defaults(f=k_opus)
