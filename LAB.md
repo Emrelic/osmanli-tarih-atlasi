@@ -1,4 +1,4 @@
-# LAB raporu — 27.12.2026 04:05 — atlas-17 [ef823b] (gezi-1227, Amerikalar/Karayipler/Grönland)
+# LAB raporu — 27.12.2026 03:59 (ölçüldü; önceki başlıkta 04:05 yanlıştı) — atlas-17 [ef823b] (gezi-1227, Amerikalar/Karayipler/Grönland)
 Yalnız açılmamış taslak: NOT-9. Token genel koordinatörde.
 Gezilen: 1923-10-29 · 1914-01-01 · 1945-09-02 · 1991-12-31 · 2000-01-01 · 1886-01-01 (Río de la Plata, Karayipler, Patagonya) · 1939-09-01 (Newfoundland) · 1960-12-31 (Jamaika, Haiti, Küba doğusu). 1886 Patagonya: 1881 hattı tutarlı, ayrı bulgu yok. 1939 Newfoundland: "Komisyon Hükümeti (Taç Kolonisi)" doğru. 1960 Jamaika/Haiti/Dominik: sahip ve renk tutarlı.
 
