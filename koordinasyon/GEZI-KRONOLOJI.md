@@ -21,6 +21,11 @@ MAC pilot: önce `osmanli`. Bir devlet bitmeden sıradakine geçilmez.
    **Görünen · Olması gereken · Madde** (`t#n`) · **Veride**. Aynı kök nedenin birçok yeri tek nottur.
 4. On madde bitince `node arac/gezi_madde.js bitti <devlet> <son t#n>`; 1'e dön.
 
+## Maddelerin birbiriyle ilintisi (Emre, 27 Aralık 2026)
+Bir devlete başlarken `node arac/gezi_madde.js tekrar <devlet>` koştur: mükerrer madde ve yinelenen cümle ADAYLARINI listeler.
+Gezerken de komşu maddelere birlikte bak: aynı olay iki kez mi anlatılıyor, aynı söz anlamsızca birkaç yerde mi geçiyor, sıra
+ve neden-sonuç tutarlı mı, biri ötekiyle çelişiyor mu. Devletin bütün tekrarları tek notta toplanır (t#n çiftleriyle).
+
 ## Ayırt et
 Yayındaki harita son koşunun çıktısıdır. Not açmadan önce `origin/main` verisine bak: veri doğru, yalnız harita eskiyse not
 açma, raporunda "koşu bekliyor" yaz. Bakamadığın şeyi "baktım" yazma; site açılmıyorsa "yalnız veri" yaz.

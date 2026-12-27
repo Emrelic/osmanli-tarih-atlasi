@@ -23,7 +23,8 @@ Emre'den istenir, verilmişse sonraki commit'ler sorulmadan itilir ve KASA'ya te
 ## Yürütücü oturumu (her bilgisayarda 1, işi çoksa 2)
 Bir oturum, sırası Claude'da olan en çok 8 notu birlikte taşır; not başına ayrı oturum açılmaz (kaynak ve token).
 Aynı bölge ve kök nedendeki notları birlikte çöz. Emre'yi bekleyen ve biten not sayılmaz.
-1. `py arac/not.py is-bekle --model <sonnet|opus>` — Bash `run_in_background: true`. Model beklerken çalışmaz.
+1. `py arac/not.py is-bekle --model <sonnet|opus> --makine <AD>` — Bash `run_in_background: true`. Model beklerken çalışmaz.
+   `--makine`: önce bu bilgisayarın açtığı gezi notları gelir; bitince ötekilere yardım edilir.
    Bağlam %50'yi geçtiyse `--yalniz-cevap` ekle (yeni not alma).
 2. Uyanınca:
    - `YENI #N` → `py arac/not.py al N --havuz --model <…>` · çıkış 3 ise geç. Önceki bütün yorumları oku, kaldığı yerden sürdür.

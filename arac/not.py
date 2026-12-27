@@ -583,6 +583,9 @@ def k_is_bekle(a):
             yeni = []
             if not a.yalniz_cevap and len(canli) < GRUP_UST:
                 yeni = [i for i in sahip_sirasi([i for i in hepsi if sahip_ister(i, a.model)]) if i not in benim]
+                if a.makine:     # önce bu makinenin açtığı gezi notları; bitince ötekiler (sıralama kararlı)
+                    benim_gezi = "gezi:" + a.makine.lower()
+                    yeni.sort(key=lambda i: benim_gezi not in etiketler(i))
             for i in yeni[:GRUP_UST - len(canli)]:
                 print("YENI #%d%s · %s" % (i["number"], " (sahibi uyuyor)" if sahip_etiketleri(i) else "",
                                            (i.get("title") or "")[:70]))
@@ -901,6 +904,7 @@ def main():
     s = alt.add_parser("zincir"); s.set_defaults(f=k_zincir)
     s = alt.add_parser("is-bekle"); s.add_argument("--kim"); s.add_argument("--aralik", type=int, default=120)
     s.add_argument("--yalniz-cevap", action="store_true", help="yeni not alma (bağlam doluyor)")
+    s.add_argument("--makine", help="bu makinenin adı: kendi gezi notları önce gelir")
     s.add_argument("--model", choices=["opus", "sonnet", "haiku"]); s.add_argument("--bir-kez", action="store_true")
     s.set_defaults(f=k_is_bekle)
     s = alt.add_parser("al"); s.add_argument("no", type=int, nargs="?"); s.add_argument("--kim")

@@ -1,324 +1,324 @@
 # Gezi sırası (2324 devlet)
 
 Üreten: `node arac/gezi_sira.js`. Her makine kendi adının satırlarını yukarıdan aşağı alır.
-Dalga: 1 Anadolu-Balkan · 2 komşu halka · 3 uzak komşu · 4 dünya (1281-1923 devletleri); +2 yalnız öncesi/sonrası, +3 İlk Çağ. Haritada 5'ten az yeri olanlar en sonda.
+İlk 27 satır Emre'nin baş listesidir; sonrası ağırlık sırası. Dalga: 1 Anadolu-Balkan · 2 komşu halka · 3 uzak komşu · 4 dünya (1281-1923 devletleri); +2 yalnız öncesi/sonrası, +3 İlk Çağ. Haritada 5'ten az yeri olanlar en sonda.
 
 | Sıra | Makine | Kimlik | Devlet | Ömür | Yer | Dalga |
 |---|---|---|---|---|---|---|
 | 0 | MAC | osmanli | Osmanlı (pilot; madde madde) | 1281 – 1923 | … | 0 |
 | 1 | MAC | bizans | Bizans (Doğu Roma) İmparatorluğu | 0330-05-11 – 1453-05-29 | 437 | 1 |
-| 2 | HAVVA | turkiye-cumhuriyeti | Türkiye Cumhuriyeti | 1923-10-29 – … | 315 | 1 |
-| 3 | KASA | tbmm-turkiye | Türkiye Büyük Millet Meclisi Hükûmeti | 1920-04-23 – 1923-10-29 | 309 | 1 |
-| 4 | EMRELIC | yunanistan | Yunanistan Krallığı | 1821-03-25 – 1973-06-01 | 140 | 1 |
-| 5 | UMIT | selcuklu | Anadolu (Türkiye) Selçuklu Devleti | 1078-01-01 – 1308-01-01 | 87 | 1 |
-| 6 | LAB | yugoslavya | Sırp-Hırvat-Sloven Krallığı (SHS) | 1918-12-01 – 1945-11-29 | 122 | 1 |
-| 7 | MAC | romanya-kralligi | Romanya Krallığı | 1881-03-26 – 1947-12-30 | 90 | 1 |
-| 8 | HAVVA | bulgaristan-kralligi | Bulgaristan Krallığı (Çarlık) | 1908-10-05 – 1946-09-15 | 90 | 1 |
-| 9 | KASA | sirbistan-nemanjic | Sırbistan Krallığı (Nemanjić Hanedanı) | 1166-01-01 – 1402-01-01 | 54 | 1 |
-| 10 | EMRELIC | sirbistan-kralligi | Sırbistan Krallığı | 1882-03-06 – 1918-12-01 | 62 | 1 |
-| 11 | UMIT | fetret-mehmed | Çelebi Mehmed Saltanatı (Amasya/Anadolu) | 1402-07-28 – 1413-07-05 | 75 | 1 |
-| 12 | LAB | eflak | Eflak Voyvodalığı (Wallachia) | 1330-01-01 – 1859-02-05 | 32 | 1 |
-| 13 | MAC | bulgar-carligi | İkinci Bulgar İmparatorluğu | 1185-01-01 – 1396-10-01 | 35 | 1 |
-| 14 | HAVVA | eretna | Eretna Beyliği | 1335-01-01 – 1381-03-28 | 37 | 1 |
-| 15 | KASA | fetret-isa | İsa Çelebi Saltanatı (Bursa) | 1403-01-01 – 1403-09-01 | 63 | 1 |
-| 16 | EMRELIC | karaman | Karamanoğulları | 1256-01-01 – 1483-01-01 | 25 | 1 |
-| 17 | UMIT | romanya | Romanya | 1859-02-05 – 1881-03-26 | 35 | 1 |
-| 18 | LAB | bogdan | Boğdan Voyvodalığı (Moldavia) | 1359-01-01 – 1859-02-05 | 18 | 1 |
-| 19 | MAC | rodos-sovalyeleri | Rodos (Saint Jean/Malta Şövalyeleri) | 1310-01-01 – 1798-06-12 | 18 | 1 |
-| 20 | HAVVA | sirbistan-prensligi | Sırbistan Prensliği | 1804-02-14 – 1882-03-06 | 24 | 1 |
-| 21 | KASA | sirp-despotlugu | Sırp Despotluğu | 1402-01-01 – 1459-06-20 | 25 | 1 |
-| 22 | EMRELIC | dulkadir | Dulkadiroğulları | 1337-01-01 – 1522-01-01 | 18 | 1 |
-| 23 | UMIT | artuklu | Artukoğulları (Artuklu Beyliği) | 1085-01-01 – 1409-01-01 | 14 | 1 |
-| 24 | LAB | bosna-kralligi | Bosna Krallığı | 1180-01-01 – 1463-06-01 | 14 | 1 |
-| 25 | MAC | trabzon-rum | Trabzon Rum İmparatorluğu | 1204-01-01 – 1461-08-15 | 13 | 1 |
-| 26 | HAVVA | kilikya-ermeni | Kilikya Ermeni Krallığı | 1199-01-06 – 1375-04-14 | 13 | 1 |
-| 27 | KASA | candar | Candaroğulları (İsfendiyaroğulları) | 1309-01-01 – 1461-06-01 | 13 | 1 |
-| 28 | EMRELIC | arnavutluk-bagimsiz | Arnavutluk Krallığı (Bağımsız Devlet: Prenslik → Cumhuriyet 1925 → Krallık 1928) | 1912-11-28 – 1939-04-07 | 17 | 1 |
-| 29 | UMIT | hamid | Hamîdoğulları | 1297-01-01 – 1391-01-01 | 13 | 1 |
-| 30 | LAB | karesi | Karesioğulları | 1297-01-01 – 1345-01-01 | 14 | 1 |
-| 31 | MAC | naksa-dukaligi | Naxos (Nakşa) Dukalığı | 1207-01-01 – 1579-01-01 | 9 | 1 |
-| 32 | HAVVA | oniki-ada-italyan | İtalya'nın Oniki Ada İşgali | 1912-05-04 – 1947-09-15 | 13 | 1 |
-| 33 | KASA | mora-despotlugu | Mora Despotluğu | 1349-01-01 – 1460-05-30 | 10 | 1 |
-| 34 | EMRELIC | zeta | Zeta Prensliği (Balšić / Crnojević) | 1356-01-01 – 1514-01-01 | 9 | 1 |
-| 35 | UMIT | germiyan | Germiyanoğulları | 1300-01-01 – 1429-01-01 | 9 | 1 |
-| 36 | LAB | burhaneddin | Kadı Burhâneddin Devleti (Sivas) | 1381-03-28 – 1398-07-15 | 13 | 1 |
-| 37 | MAC | karadag | Karadağ (Montenegro) | 1516-01-01 – 1918-11-26 | 7 | 1 |
-| 38 | HAVVA | bulgaristan-prensligi | Bulgaristan Prensliği | 1878-07-13 – 1908-10-05 | 11 | 1 |
-| 39 | KASA | kibris-krallik | Kıbrıs Krallığı (Lüzinyan) | 1192-01-01 – 1489-02-26 | 7 | 1 |
-| 40 | EMRELIC | aydin | Aydınoğulları | 1308-01-01 – 1425-06-01 | 8 | 1 |
-| 41 | UMIT | epir-despotlugu | Epir (Yanya) Despotluğu — Tocco dönemi dâhil | 1204-04-13 – 1430-10-09 | 7 | 1 |
-| 42 | LAB | mutahharten | Erzincan-Kemah Beyliği (Mutahharten) | 1378-01-01 – 1410-01-01 | 9 | 1 |
-| 43 | MAC | mentese | Menteşeoğulları | 1280-01-01 – 1424-01-01 | 6 | 1 |
-| 44 | HAVVA | birlesik-iyon-adalari | Birleşik Iyon Adaları Devleti | 1815-11-05 – 1864-06-02 | 7 | 1 |
-| 45 | KASA | katalan | Katalan Dukalığı (Atina-Neopatras Kumpanyası) | 1311-03-15 – 1388-05-02 | 6 | 1 |
-| 46 | EMRELIC | haciemir | Hacıemîroğulları (Bayramlı/Ordu) | 1350-01-01 – 1427-06-01 | 5 | 1 |
-| 47 | UMIT | hersek | Hersek (Kosača Dukalığı) | 1435-01-01 – 1482-01-01 | 5 | 1 |
-| 48 | LAB | septinsular | Yedi Ada Cumhuriyeti | 1800-03-21 – 1807-07-07 | 7 | 1 |
-| 49 | MAC | fetret-suleyman | Emîr Süleyman Çelebi Saltanatı (Rumeli) | 1402-07-28 – 1411-02-17 | 6 | 1 |
-| 50 | HAVVA | shs-devleti | Slovenler, Hırvatlar ve Sırplar Devleti (Država SHS) | 1918-10-29 – 1918-12-01 | 7 | 1 |
-| 51 | KASA | fetret-musa | Musa Çelebi Saltanatı (Rumeli) | 1411-02-17 – 1413-07-05 | 6 | 1 |
-| 52 | EMRELIC | rusya | Rusya Çarlığı / İmparatorluğu | 1547-01-16 – 1917-03-15 | 567 | 2 |
-| 53 | UMIT | sovyet-rusya | Sovyet Rusya / SSCB | 1917-11-07 – 1991-12-26 | 566 | 2 |
-| 54 | LAB | cezayir-fransiz | Fransız Cezayir İşgali | 1830-07-05 – 1962-07-05 | 350 | 2 |
-| 55 | MAC | almanya | Almanya (Kutsal Roma 962-1806) | 0962-02-02 – 1945-06-05 | 225 | 2 |
-| 56 | HAVVA | safevi | Safevî Devleti (İran) | 1501-07-01 – 1736-03-08 | 242 | 2 |
-| 57 | KASA | ilhanli | İlhanlı Devleti | 1256-01-01 – 1353-01-01 | 264 | 2 |
-| 58 | EMRELIC | rusya-gecici-hukumet | Rusya Geçici Hükûmeti | 1917-03-15 – 1917-11-07 | 525 | 2 |
-| 59 | UMIT | akkoyunlu | Akkoyunlu Devleti | 1340-01-01 – 1514-01-01 | 182 | 2 |
-| 60 | LAB | macaristan | Macaristan Krallığı (bağımsız dönem) | 1000-01-01 – 1527-01-01 | 139 | 2 |
-| 61 | MAC | memluk | Memlûk Sultanlığı (Mısır-Suriye) | 1250-01-01 – 1517-04-13 | 152 | 2 |
-| 62 | HAVVA | karakoyunlu | Karakoyunlu Devleti | 1351-01-01 – 1469-12-19 | 170 | 2 |
-| 63 | KASA | venedik | Venedik Cumhuriyeti | 0697-01-01 – 1797-05-12 | 112 | 2 |
-| 64 | EMRELIC | kacar | Kaçar Hanedanı (İran) | 1789-03-21 – 1925-10-31 | 144 | 2 |
-| 65 | UMIT | italya | İtalya Krallığı | 1861-03-17 – 1946-06-18 | 152 | 2 |
-| 66 | LAB | nurnberg-imparatorluk-sehri | Nürnberg Özgür İmparatorluk Şehri | 1219-01-01 – 1806-01-01 | 108 | 2 |
-| 67 | MAC | afsar | Afşar Devleti (Nadir Şah) | 1736-03-08 – 1796-01-01 | 162 | 2 |
-| 68 | HAVVA | macaristan-habsburg | Macaristan Krallığı (Habsburg Tacı) | 1526-12-17 – 1918-11-16 | 114 | 2 |
-| 69 | KASA | augsburg-imparatorluk-sehri | Augsburg Özgür İmparatorluk Şehri | 1276-01-01 – 1806-01-01 | 106 | 2 |
-| 70 | EMRELIC | mainz-elektorlugu | Mainz Başpiskoposluğu Elektörlüğü (Kurmainz) | 1356-01-01 – 1803-02-25 | 82 | 2 |
-| 71 | UMIT | koeln-elektorlugu | Köln Başpiskoposluğu Elektörlüğü (Kurköln) | 1356-01-01 – 1801-01-01 | 81 | 2 |
-| 72 | LAB | moskova | Moskova Büyük Knezliği | 1283-01-01 – 1547-01-16 | 78 | 2 |
-| 73 | MAC | celayirli | Celâyirliler | 1340-01-01 – 1431-01-01 | 94 | 2 |
-| 74 | HAVVA | ingiliz-sudani | İngiliz Sudanı (Anglo-Mısır Kondominyumu) | 1899-01-19 – 1956-01-01 | 101 | 2 |
-| 75 | KASA | zend | Zend Hanedanı (İran) | 1751-01-01 – 1794-01-01 | 100 | 2 |
-| 76 | EMRELIC | hafsi | Hafsîler (Tunus) | 1228-01-01 – 1574-09-13 | 63 | 2 |
-| 77 | UMIT | macaristan-naiplik | Macaristan (1918 Sonrası: Cumhuriyet → Naiplik) | 1918-11-16 – 1946-02-01 | 85 | 2 |
-| 78 | LAB | nube | Nûbe Krallıkları (Makurya-Alve) | 0543-01-01 – 1504-01-01 | 43 | 2 |
-| 79 | MAC | lehistan | Lehistan-Litvanya Birliği | 1569-07-01 – 1795-10-24 | 53 | 2 |
-| 80 | HAVVA | merini | Merînî ve Vattâsî Fas Krallığı | 1196-01-01 – 1549-01-01 | 48 | 2 |
-| 81 | KASA | fas | Fas (Sâdî / Alevî Şerifleri) | 1549-01-01 – … | 45 | 2 |
-| 82 | EMRELIC | funj | Func (Sennâr) Sultanlığı | 1504-01-01 – 1821-06-14 | 46 | 2 |
-| 83 | UMIT | napoli | Napoli Krallığı / İki Sicilya | 1282-03-30 – 1861-02-13 | 40 | 2 |
-| 84 | LAB | litvanya-buyuk-dukalik | Litvanya Büyük Dükalığı | 1236-01-01 – 1569-07-01 | 42 | 2 |
-| 85 | MAC | novgorod | Novgorod Cumhuriyeti | 1136-01-01 – 1478-01-15 | 40 | 2 |
-| 86 | HAVVA | prusya | Prusya Krallığı | 1701-01-18 – 1871-01-18 | 44 | 2 |
-| 87 | KASA | mehdi | Mehdî Devleti (Sudan) | 1881-03-01 – 1898-09-02 | 68 | 2 |
-| 88 | EMRELIC | misir-kralligi | Mısır Krallığı (I. Fuad) | 1922-03-15 – 1953-06-18 | 60 | 2 |
-| 89 | UMIT | sicilya-kralligi | Sicilya Krallığı (Norman Sicilya Kontluğu dahil) | 1072-01-01 – 1282-03-30 | 41 | 2 |
-| 90 | LAB | zeyyani | Zeyyânîler (Tilimsan) | 1235-01-01 – 1553-01-01 | 38 | 2 |
-| 91 | MAC | gurcistan | Gürcistan Krallığı/Krallıkları | 1008-01-01 – 1801-09-24 | 31 | 2 |
-| 92 | HAVVA | sadi | Sâdî Hanedanı (Fas) | 1511-01-01 – 1659-01-01 | 40 | 2 |
-| 93 | KASA | irak-kralligi | Irak Krallığı (Faysal I, İngiliz Mandası) | 1921-08-23 – 1958-07-14 | 49 | 2 |
-| 94 | EMRELIC | polonya-erken | Polonya Krallığı (Birlik Öncesi) | 0966-01-01 – 1569-07-01 | 27 | 2 |
-| 95 | UMIT | sardinya-piyemonte | Sardinya-Piyemonte Krallığı (Savoya) | 1720-08-02 – 1861-03-17 | 34 | 2 |
-| 96 | LAB | misir-sultanligi | Mısır Sultanlığı (İngiliz Himayesi) | 1914-12-18 – 1922-03-15 | 59 | 2 |
-| 97 | MAC | tunus-beyligi-fransiz | Tunus Beyliği (Fransız Himayesi Dönemi) | 1881-05-12 – 1956-03-20 | 37 | 2 |
-| 98 | HAVVA | isvicre | İsviçre Konfederasyonu | 1291-08-01 – … | 24 | 2 |
-| 99 | KASA | suriye-lubnan-mandasi | Fransız Suriye-Lübnan Manda İdaresi | 1920-07-01 – 1946-04-17 | 40 | 2 |
-| 100 | EMRELIC | umman | Umman (Ya'rubî / Bû Saîd) Sultanlığı | 1624-01-01 – … | 23 | 2 |
-| 101 | UMIT | fas-fransiz-himayesi | Fas Fransız Himayesi | 1912-03-30 – 1956-03-02 | 34 | 2 |
-| 102 | LAB | muzafferi | Muzafferî Hanedanı | 1318-01-01 – 1393-01-01 | 30 | 2 |
-| 103 | MAC | italya-napolyon | Cisalpin Cumhuriyeti → İtalya Cumhuriyeti → İtalya Krallığı (Napolyon) | 1797-07-09 – 1814-04-16 | 40 | 2 |
-| 104 | HAVVA | suud-ucuncu | III. Suûdî Devleti (Necid ve Hicaz Sultanlığı) | 1902-01-15 – 1932-09-18 | 35 | 2 |
-| 105 | KASA | cekoslovakya | Çekoslovakya Cumhuriyeti | 1918-10-28 – 1992-12-31 | 28 | 2 |
-| 106 | EMRELIC | cenova | Cenova Cumhuriyeti | 1099-01-01 – 1797-06-14 | 18 | 2 |
-| 107 | UMIT | nebhani | Nebhânîler (Uman) | 1281-01-01 – 1624-01-01 | 20 | 2 |
-| 108 | LAB | bohemya | Bohemya Krallığı | 1198-01-01 – 1526-12-05 | 20 | 2 |
-| 109 | MAC | suud-birinci | I. Suûdî Devleti (Vehhâbî Emirliği) | 1726-01-01 – 1818-09-09 | 25 | 2 |
-| 110 | HAVVA | papalik | Papalık Devleti | 0756-01-01 – 1870-09-20 | 15 | 2 |
-| 111 | KASA | serbedariler | Serbedârîler | 1337-09-09 – 1386-01-01 | 25 | 2 |
-| 112 | EMRELIC | milano-dukaligi | Milano Dükalığı | 1097-01-01 – 1859-11-10 | 15 | 2 |
-| 113 | UMIT | transkafkasya | Transkafkasya (Komiserlik → Seym → Demokratik Federatif Cumhuriyet) | 1917-11-07 – 1918-05-28 | 38 | 2 |
-| 114 | LAB | yemen-zeydi | Yemen Zeydî İmamlığı | 0897-01-01 – 1962-09-26 | 13 | 2 |
-| 115 | MAC | sicilya-aragon | Sicilya Krallığı (Aragon/Trinacria) | 1282-08-30 – 1816-12-01 | 14 | 2 |
-| 116 | HAVVA | darfur | Dârfûr Sultanlığı (Keira Hanedanı) | 1695-01-01 – 1916-11-06 | 16 | 2 |
-| 117 | KASA | saksonya | Saksonya (Wettin: Meissen Markgraflığı → Elektörlük → Krallık) | 1123-01-01 – 1918-11-13 | 12 | 2 |
-| 118 | EMRELIC | tunciler | Tunciler (Tunjur) Hanedanlığı | 1400-01-01 – 1695-01-01 | 14 | 2 |
-| 119 | UMIT | dacu | Dâcû (Daju) Hanedanlığı | 1200-01-01 – 1400-01-01 | 14 | 2 |
-| 120 | LAB | livonya-tarikati | Kılıç Kardeşleri / Livonya Tarikatı | 1202-01-01 – 1561-11-28 | 12 | 2 |
-| 121 | MAC | visconti | Visconti Senyörlüğü (Milano) | 1311-07-13 – 1395-05-11 | 15 | 2 |
-| 122 | HAVVA | kazak-hetmanligi | Kazak Hetmanlığı (Hetmanat) | 1648-01-01 – 1764-11-21 | 14 | 2 |
-| 123 | KASA | sirvansah | Şirvanşahlar | 0799-02-12 – 1538-10-01 | 10 | 2 |
-| 124 | EMRELIC | savoya | Savoya Kontluğu / Dükalığı | 1032-01-01 – 1720-08-02 | 10 | 2 |
-| 125 | UMIT | suud-ikinci | II. Suûdî Devleti (Necid Emirliği) | 1824-06-01 – 1891-01-24 | 15 | 2 |
-| 126 | LAB | gurcistan-demokratik-cumhuriyeti | Gürcistan Demokratik Cumhuriyeti | 1918-05-26 – 1921-03-16 | 23 | 2 |
-| 127 | MAC | itilaf-emaneti | Müttefik emaneti (Versay md. 99/100, Saint-Germain md. 91) | 1919-06-28 – 1923-03-15 | 22 | 2 |
-| 128 | HAVVA | polonya | Polonya Cumhuriyeti (II. Cumhuriyet) | 1918-11-11 – 1939-10-06 | 16 | 2 |
-| 129 | KASA | sammar | Şammar (Reşîdî) Emirliği | 1835-01-01 – 1921-11-02 | 12 | 2 |
-| 130 | EMRELIC | ermenistan-demokratik-cumhuriyeti | Ermenistan Demokratik Cumhuriyeti | 1918-05-28 – 1920-12-02 | 22 | 2 |
-| 131 | UMIT | avusturya-cumhuriyet | Avusturya Cumhuriyeti (I. Cumhuriyet) | 1918-11-12 – 1938-03-13 | 16 | 2 |
-| 132 | LAB | revan-hanligi | Revan (Erivan) Hanlığı | 1747-01-01 – 1828-04-02 | 10 | 2 |
-| 133 | MAC | lur-i-buzurg | Lür-i Büzürg Atabegliği (Hazaraspîler) | 1155-01-01 – 1424-01-01 | 8 | 2 |
-| 134 | HAVVA | kudus-kralligi | Kudüs Haçlı Krallığı | 1099-07-15 – 1291-07-14 | 8 | 2 |
-| 135 | KASA | bavyera | Bavyera (Dükalık → Elektörlük → Krallık) | 1506-07-08 – 1918-11-08 | 7 | 2 |
-| 136 | EMRELIC | hicaz-kralligi | Hicaz Krallığı (Şerif Hüseyin) | 1916-06-10 – 1925-12-31 | 14 | 2 |
-| 137 | UMIT | toskana | Floransa / Toskana Büyük Dükalığı | 1532-05-01 – 1860-03-22 | 7 | 2 |
-| 138 | LAB | resuli | Resûlîler | 1229-01-01 – 1454-01-01 | 7 | 2 |
-| 139 | MAC | pomeranya-dukaligi | Pomeranya Dükalığı | 1121-01-01 – 1637-03-10 | 6 | 2 |
-| 140 | HAVVA | erdel | Erdel Prensliği (Transilvanya) | 1541-08-29 – 1699-01-26 | 7 | 2 |
-| 141 | KASA | abdulkadir | Emîr Abdülkādir Devleti | 1832-11-22 – 1847-12-23 | 11 | 2 |
-| 142 | EMRELIC | helvetik-cumhuriyeti | Helvetik Cumhuriyeti | 1798-04-12 – 1803-02-19 | 13 | 2 |
-| 143 | UMIT | kartli-kralligi | Kartli Krallığı (1762'den Kartli-Kaheti) | 1484-01-01 – 1801-09-24 | 6 | 2 |
-| 144 | LAB | incu | İncû Hanedanı | 1325-01-01 – 1357-01-01 | 9 | 2 |
-| 145 | MAC | filistin-mandasi | İngiliz Filistin Mandası | 1920-07-01 – 1948-05-14 | 9 | 2 |
-| 146 | HAVVA | habsburg | Habsburg Avusturya | 1282-12-27 – 1918-11-12 | 5 | 2 |
-| 147 | KASA | hannover | Hannover (Elektörlük → Krallık, Welf) | 1692-03-22 – 1866-10-01 | 6 | 2 |
-| 148 | EMRELIC | guanche-politileri | Kanarya Adaları yerli politileri (Guanche menceyatları ve guanartemelikleri) | 1000-01-01 – 1496-01-01 | 5 | 2 |
-| 149 | UMIT | benihalid | Benî Hâlid Emirliği (Lahsa) | 1670-01-01 – 1830-01-01 | 6 | 2 |
-| 150 | LAB | piza | Pisa Cumhuriyeti | 1000-01-01 – 1406-10-09 | 5 | 2 |
-| 151 | MAC | graubunden | Üç Lig (Graubünden) | 1471-01-01 – 1799-04-21 | 5 | 2 |
-| 152 | HAVVA | teuton-devleti | Töton Şövalyeleri Devleti (Prusya) | 1230-01-01 – 1525-04-08 | 5 | 2 |
-| 153 | KASA | ukrayna-halk-cumhuriyeti | Ukrayna Halk Cumhuriyeti | 1917-11-20 – 1920-11-21 | 11 | 2 |
-| 154 | EMRELIC | kacar-esterabad | Kaçar Beyliği (Esterâbâd, Muhammed Hasan Han) | 1747-06-20 – 1759-02-13 | 9 | 2 |
-| 155 | UMIT | letonya | Letonya Cumhuriyeti | 1918-11-18 – 1940-08-05 | 8 | 2 |
-| 156 | LAB | mazenderan-marasi | Mar'aşî Seyyidleri (Mâzenderan) | 1359-01-01 – 1596-01-01 | 5 | 2 |
-| 157 | MAC | azerbaycan-demokratik-cumhuriyeti | Azerbaycan Demokratik Cumhuriyeti | 1918-05-28 – 1920-04-27 | 11 | 2 |
-| 158 | HAVVA | kuba-hanligi | Kuba Hanlığı | 1735-01-01 – 1813-10-24 | 6 | 2 |
-| 159 | KASA | silezya-piast | Silezya (Piast) Dükalıkları | 1138-01-01 – 1335-08-24 | 5 | 2 |
-| 160 | EMRELIC | karabag-hanligi | Karabağ Hanlığı | 1747-01-01 – 1822-01-01 | 6 | 2 |
-| 161 | UMIT | guney-rusya-beyaz | Güney Rusya Silahlı Kuvvetleri ve Hükûmeti (Denikin → Wrangel) | 1919-01-08 – 1920-11-14 | 11 | 2 |
-| 162 | LAB | dogu-macar-kralligi | Doğu Macar Krallığı (Szapolyai / Zapolya) | 1526-08-29 – 1541-08-29 | 8 | 2 |
-| 163 | MAC | ukrayna-devleti-1918 | Ukrayna Devleti (Skoropadski Hetmanlığı) | 1918-04-29 – 1918-12-14 | 11 | 2 |
-| 164 | HAVVA | fas-ispanyol-himayesi | Fas İspanyol Himayesi (Kuzey bölgesi) | 1912-11-27 – 1956-04-05 | 6 | 2 |
-| 165 | KASA | cebri | Cebrîler (Benî Cebr) | 1417-01-01 – 1524-01-01 | 5 | 2 |
-| 166 | EMRELIC | kongre-polonyasi | Kongre Polonyası (Kraliyet Polonyası) | 1815-06-09 – 1915-08-05 | 5 | 2 |
-| 167 | UMIT | varsova-dukaligi | Varşova Büyük Dukalığı | 1807-07-09 – 1815-06-09 | 8 | 2 |
-| 168 | LAB | estonya | Estonya Cumhuriyeti | 1918-02-24 – 1940-08-06 | 6 | 2 |
-| 169 | MAC | moldova-demokratik-cum | Moldova Demokratik Cumhuriyeti (Besarabya) | 1917-12-15 – 1918-04-09 | 8 | 2 |
-| 170 | HAVVA | ingiltere | İngiltere / Büyük Britanya | 0927-01-01 – … | 520 | 3 |
-| 171 | KASA | fransa-cumhuriyet | Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon) | 1792-09-22 – … | 518 | 3 |
-| 172 | EMRELIC | ispanya | İspanya (Kastilya-Aragon) | 1479-01-19 – … | 279 | 3 |
-| 173 | UMIT | ingiliz-nyasaland | Nyasaland Protektorası (İngiliz Orta Afrikası) | 1891-05-14 – 1964-07-06 | 368 | 3 |
-| 174 | LAB | ingiliz-kenya-kolonisi | İngiliz Kenyası (Doğu Afrika Protektorası → Kenya Kolonisi ve Protektorası) | 1895-07-01 – 1963-12-12 | 368 | 3 |
-| 175 | MAC | fransa | Fransa Krallığı | 0987-07-03 – 1792-09-22 | 155 | 3 |
-| 176 | HAVVA | timurlu | Timurlu Devleti | 1370-04-09 – 1507-05-24 | 190 | 3 |
-| 177 | KASA | altinorda | Altın Orda (Deşt-i Kıpçak Hanlığı) | 1242-01-01 – 1502-01-01 | 160 | 3 |
-| 178 | EMRELIC | ingiliz-hindistani | İngiliz Hindistanı (Şirket ve Taç Dönemi) | 1757-06-23 – 1947-08-15 | 142 | 3 |
-| 179 | UMIT | habesistan | Habeşistan İmparatorluğu | 1270-01-01 – 1974-09-12 | 91 | 3 |
-| 180 | LAB | yugoslavya-federal | Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07) | 1945-11-29 – 1992-04-27 | 141 | 3 |
-| 181 | MAC | babur-imparatorlugu | Bâbürlü (Timurlu-Hint) İmparatorluğu | 1526-04-21 – 1857-09-21 | 95 | 3 |
-| 182 | HAVVA | hollanda | Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık) | 1581-07-26 – … | 88 | 3 |
-| 183 | KASA | yunanistan-cumhuriyeti | Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08) | 1973-06-01 – … | 138 | 3 |
-| 184 | EMRELIC | portekiz | Portekiz Krallığı | 1097-01-01 – … | 70 | 3 |
-| 185 | UMIT | isvec | İsveç Krallığı | 1523-06-06 – … | 75 | 3 |
-| 186 | LAB | delhi-sultanligi | Delhi Sultanlığı | 1206-01-01 – 1526-04-21 | 79 | 3 |
-| 187 | MAC | danimarka | Danimarka Krallığı (1814'e kadar Danimarka-Norveç) | 0950-01-01 – … | 59 | 3 |
-| 188 | HAVVA | buhara | Buhara Hanlığı / Emirliği | 1500-01-01 – 1921-02-21 | 58 | 3 |
-| 189 | KASA | somali | Somali Sultanlıkları | 1500-01-01 – 1927-01-01 | 53 | 3 |
-| 190 | EMRELIC | bulgaristan-halk | Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04) | 1946-09-15 – 1990-11-15 | 76 | 3 |
-| 191 | UMIT | burgonya | Burgonya Dükalığı | 1032-01-01 – 1482-03-27 | 45 | 3 |
-| 192 | LAB | cagatay | Çağatay Hanlığı | 1227-01-01 – 1370-04-09 | 51 | 3 |
-| 193 | MAC | afganistan | Afganistan (Bârekzâyî Emirliği) | 1819-01-01 – … | 46 | 3 |
-| 194 | HAVVA | yugoslavya-federal-cumhuriyeti | Yugoslavya Federal Cumhuriyeti (Sırbistan ve Karadağ) | 1992-04-27 – 2003-02-04 | 78 | 3 |
-| 195 | KASA | bulgaristan-cumhuriyeti | Bulgaristan Cumhuriyeti | 1990-11-15 – … | 78 | 3 |
-| 196 | EMRELIC | adal | Adal Sultanlığı / Harar Emirliği | 1415-01-01 – 1887-01-06 | 37 | 3 |
-| 197 | UMIT | isvec-birlik-oncesi | İsveç Krallığı (Kalmar Birliği Öncesi ve Dönemi) | 1000-01-01 – 1523-06-06 | 36 | 3 |
-| 198 | LAB | romanya-halk | Romanya Halk Cumhuriyeti → Sosyalist Cumhuriyeti (1965) | 1947-12-30 – 1989-12-22 | 57 | 3 |
-| 199 | MAC | kastilya | Kastilya Tacı | 1035-01-01 – 1479-01-19 | 34 | 3 |
-| 200 | HAVVA | belcika | Belçika Krallığı | 1830-10-04 – … | 40 | 3 |
-| 201 | KASA | ispanya-cumhuriyet-1 | İspanya I. Cumhuriyeti (1873-1874) | 1873-02-11 – 1874-12-29 | 83 | 3 |
-| 202 | EMRELIC | habsburg-hollandasi | Habsburg Hollandası (On Yedi Eyalet) | 1482-03-27 – 1581-07-26 | 41 | 3 |
-| 203 | UMIT | kirim | Kırım Hanlığı | 1441-01-01 – 1783-04-19 | 32 | 3 |
-| 204 | LAB | hirvatistan | Hırvatistan Cumhuriyeti | 1991-06-25 – … | 60 | 3 |
-| 205 | MAC | romanya-cumhuriyeti | Romanya | 1989-12-22 – … | 57 | 3 |
-| 206 | HAVVA | maratha | Maratha Konfederasyonu | 1674-06-06 – 1818-06-03 | 34 | 3 |
-| 207 | KASA | iznik-imparatorlugu | İznik (Laskaris) İmparatorluğu | 1204-04-13 – 1261-07-25 | 37 | 3 |
-| 208 | EMRELIC | norvec | Norveç Krallığı (bağımsız) | 1905-06-07 – … | 33 | 3 |
-| 209 | UMIT | cungar | Cungar Hanlığı (Kalmuk) | 1634-01-01 – 1758-01-01 | 31 | 3 |
-| 210 | LAB | kazak-hanligi | Kazak Hanlığı | 1465-01-01 – 1847-01-01 | 25 | 3 |
-| 211 | MAC | aragon | Aragon Tacı | 1035-01-01 – 1479-01-19 | 24 | 3 |
-| 212 | HAVVA | mogulistan | Moğulistan (Doğu Çağatay Hanlığı) | 1347-01-01 – 1680-01-01 | 25 | 3 |
-| 213 | KASA | racput | Racput Devletleri (Mevar, Mârvâr, Amber, Bikaner) | 1000-01-01 – 1947-08-15 | 21 | 3 |
-| 214 | EMRELIC | iskocya | İskoçya Krallığı | 0843-01-01 – 1707-05-12 | 21 | 3 |
-| 215 | UMIT | norvec-kralligi | Norveç Krallığı (Birlik Öncesi ve Kalmar Dönemi) | 0865-01-01 – 1537-01-01 | 21 | 3 |
-| 216 | LAB | umman-zengibar | Umman-Zengibar Sultanlığı | 1698-01-01 – 1964-01-12 | 23 | 3 |
-| 217 | MAC | irlanda | İrlanda (Gal Beylikleri ve Krallığı) | 1000-01-01 – 1603-04-09 | 20 | 3 |
-| 218 | HAVVA | finlandiya | Finlandiya Cumhuriyeti | 1917-12-06 – … | 26 | 3 |
-| 219 | KASA | alman-dogu-afrikasi | Alman Doğu Afrikası | 1885-02-27 – 1919-06-28 | 31 | 3 |
-| 220 | EMRELIC | ingiliz-tanganika-mandasi | Tanganika Toprağı (İngiliz Mandası) | 1922-07-20 – 1961-12-09 | 29 | 3 |
-| 221 | UMIT | sur-hanedani | Sûrîler (Sûr Hânedanı) | 1540-05-17 – 1564-01-01 | 32 | 3 |
-| 222 | LAB | portekiz-mozambik | Portekiz Mozambiği (Portekiz Doğu Afrikası) | 1505-01-01 – 1975-06-25 | 18 | 3 |
-| 223 | MAC | behmeni | Behmenî Sultanlığı (Dekken) | 1347-01-01 – 1527-01-01 | 20 | 3 |
-| 224 | HAVVA | avusturya-hollandasi | Avusturya Hollandası | 1714-01-01 – 1795-10-01 | 23 | 3 |
-| 225 | KASA | finlandiya-buyuk-dukaligi | Finlandiya Büyük Dükalığı | 1809-09-17 – 1917-12-06 | 21 | 3 |
-| 226 | EMRELIC | vijayanagara | Vijayanagara İmparatorluğu | 1336-01-01 – 1646-01-01 | 17 | 3 |
-| 227 | UMIT | afgan-durrani | Dürrânî (Afgan) Devleti | 1747-10-01 – 1819-01-01 | 22 | 3 |
-| 228 | LAB | nepal | Nepal (Malla Krallıkları → Gorkha/Şah Hânedanı) | 1000-01-01 – … | 14 | 3 |
-| 229 | MAC | bosna-hersek | Bosna-Hersek Cumhuriyeti / Bosna-Hersek | 1992-03-03 – … | 33 | 3 |
-| 230 | HAVVA | norvec-isvec-birligi | Norveç Krallığı (İsveç ile Birlik) | 1814-11-04 – 1905-06-07 | 20 | 3 |
-| 231 | KASA | haydarabad-nizam | Haydarabad Nizamlığı (Âsafcâh Hanedanı) | 1724-10-11 – 1948-09-17 | 16 | 3 |
-| 232 | EMRELIC | batav-cumhuriyeti | Batav Cumhuriyeti / Holland Krallığı | 1795-01-19 – 1810-07-09 | 27 | 3 |
-| 233 | UMIT | bicapur | Âdilşâhî Sultanlığı (Bîcâpûr) | 1489-01-01 – 1686-09-22 | 16 | 3 |
-| 234 | LAB | svahili-sehirleri | Svahili Şehir Devletleri (Kıyı) | 1000-01-01 – 1698-12-13 | 13 | 3 |
-| 235 | MAC | mervani | Mervânîler (Mervanoğulları) | 0983-01-01 – 1085-08-30 | 18 | 3 |
-| 236 | HAVVA | hokand | Hokand Hanlığı | 1710-01-01 – 1876-02-19 | 16 | 3 |
-| 237 | KASA | gucerat-sultanligi | Gucerât Sultanlığı | 1407-01-01 – 1573-01-01 | 16 | 3 |
-| 238 | EMRELIC | nogay | Nogay Ordası | 1440-01-01 – 1783-01-01 | 14 | 3 |
-| 239 | UMIT | bengal-sultanligi | Bengal Sultanlığı | 1340-01-01 – 1576-01-01 | 14 | 3 |
-| 240 | LAB | slovenya | Slovenya Cumhuriyeti | 1991-06-25 – … | 26 | 3 |
-| 241 | MAC | yadava | Yadava Hanedanı (Devagiri) | 1187-01-01 – 1318-01-01 | 15 | 3 |
-| 242 | HAVVA | makedonya | Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya) | 1991-09-08 – … | 25 | 3 |
-| 243 | KASA | arnavutluk-halk-cumhuriyeti | Arnavutluk (Komünist Yönetim → Halk Cumhuriyeti) | 1944-11-29 – 1991-04-29 | 17 | 3 |
-| 244 | EMRELIC | sih-imparatorlugu | Sih İmparatorluğu (Pencap) | 1801-04-12 – 1849-03-29 | 16 | 3 |
-| 245 | UMIT | arnavutluk-cumhuriyeti | Arnavutluk Cumhuriyeti | 1991-04-29 – … | 21 | 3 |
-| 246 | LAB | sirbistan-nedic | Sırbistan Millî Kurtuluş Hükûmeti (Nedić) | 1941-08-29 – 1944-10-06 | 24 | 3 |
-| 247 | MAC | irlanda-serbest-devlet | İrlanda Serbest Devleti | 1922-12-06 – 1937-12-29 | 19 | 3 |
-| 248 | HAVVA | luksemburg-kontlugu | Lüksemburg Kontluğu | 0963-01-01 – 1354-03-13 | 10 | 3 |
-| 249 | KASA | italyan-somali | İtalyan Somalisi (Banaadir Kolonisi) | 1905-03-19 – 1941-02-25 | 15 | 3 |
-| 250 | EMRELIC | danismendli | Dânişmendliler | 1071-01-01 – 1178-10-25 | 12 | 3 |
-| 251 | UMIT | flandre | Flandre Kontluğu | 0862-01-01 – 1384-01-30 | 9 | 3 |
-| 252 | LAB | hollanda-kontlugu | Hollanda Kontluğu | 1000-01-01 – 1433-04-12 | 9 | 3 |
-| 253 | MAC | bengal-nevabligi | Bengal Nevablığı | 1717-01-01 – 1757-06-23 | 14 | 3 |
-| 254 | HAVVA | yarkent-hanligi | Yarkent (Sa'îdiyye) Hanlığı | 1514-01-01 – 1705-01-01 | 10 | 3 |
-| 255 | KASA | unmik-kosova | Kosova (BM UNMIK idaresi) | 1999-06-10 – 2008-02-17 | 18 | 3 |
-| 256 | EMRELIC | portekiz-cumhuriyet | Portekiz I. Cumhuriyeti (1910-1926) | 1910-10-05 – 1926-05-28 | 16 | 3 |
-| 257 | UMIT | brabant-dukaligi | Brabant Dükalığı | 1190-01-01 – 1795-10-01 | 8 | 3 |
-| 258 | LAB | turkmen | Türkmen Aşiret Konfederasyonları (Yomut, Teke, Salur, Göklen, Eymir) | 1600-01-01 – 1884-01-01 | 9 | 3 |
-| 259 | MAC | nayak-devletleri | Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) | 1336-01-01 – 1763-01-01 | 8 | 3 |
-| 260 | HAVVA | hive | Hive Hanlığı | 1512-01-01 – 1920-04-26 | 8 | 3 |
-| 261 | KASA | kazan | Kazan Hanlığı | 1437-01-01 – 1552-10-02 | 10 | 3 |
-| 262 | EMRELIC | norvec-1814 | Norveç Krallığı (Eidsvoll) | 1814-02-19 – 1814-11-04 | 20 | 3 |
-| 263 | UMIT | luksemburg-dukaligi | Lüksemburg Dükalığı | 1354-03-13 – 1443-11-21 | 10 | 3 |
-| 264 | LAB | arnavutluk-italyan-koruma | Arnavutluk (İtalyan Şahsî Birliği 1939-43) | 1939-04-12 – 1943-09-08 | 17 | 3 |
-| 265 | MAC | avad | Avad Nevablığı (Oudh) | 1722-01-01 – 1856-02-07 | 9 | 3 |
-| 266 | HAVVA | granada | Gırnata (Nasrî) Emirliği | 1238-05-12 – 1492-01-02 | 8 | 3 |
-| 267 | KASA | provence-kontlugu | Provence Kontluğu | 1000-01-01 – 1481-12-11 | 7 | 3 |
-| 268 | EMRELIC | luksemburg | Lüksemburg Büyük Dükalığı | 1890-11-23 – … | 9 | 3 |
-| 269 | UMIT | schleswig-holstein | Schleswig-Holstein (Danimarka kralına bağlı dukalıklar) | 1460-03-05 – 1864-10-30 | 7 | 3 |
-| 270 | LAB | arnavutluk-alman-himayesi | Arnavutluk (Alman İşgali ve Bağımsız Arnavutluk Krallığı 1943-44) | 1943-09-14 – 1944-11-29 | 17 | 3 |
-| 271 | MAC | yakub-beg | Doğu Türkistan (Yâkub Bey Kâşgar Emirliği) | 1865-01-01 – 1878-03-16 | 13 | 3 |
-| 272 | HAVVA | ahmednagar | Nizamşâhî Sultanlığı (Ahmednagar) | 1490-01-01 – 1636-01-01 | 8 | 3 |
-| 273 | KASA | liege-piskoposlugu | Liège Prens-Piskoposluğu | 1000-01-01 – 1795-10-01 | 6 | 3 |
-| 274 | EMRELIC | lozi | Lozi (Barotse) Krallığı | 1600-01-01 – 1890-06-27 | 7 | 3 |
-| 275 | UMIT | pandya | Pandya Hanedanı (İkinci İmparatorluk) | 1190-01-01 – 1323-01-01 | 8 | 3 |
-| 276 | LAB | bretanya | Bretanya Dükalığı | 0851-01-01 – 1532-08-13 | 6 | 3 |
-| 277 | MAC | sind | Sind (Sûmra, Samma, Ergunlu, Kalhora, Talpur) | 1281-01-01 – 1843-02-17 | 6 | 3 |
-| 278 | HAVVA | meysur | Meysûr Krallığı/Sultanlığı (Vodeyar 1610-1761; Haydar Ali / Tipu Sultan 1761-1799) | 1610-01-01 – 1799-05-04 | 7 | 3 |
-| 279 | KASA | cavnpur-sultanligi | Cavnpur (Jaunpur) Sultanlığı — Şarkî Hanedanı | 1394-01-01 – 1483-01-01 | 8 | 3 |
-| 280 | EMRELIC | golkonda | Kutubşâhî Sultanlığı (Golkonda) | 1512-01-01 – 1687-09-21 | 7 | 3 |
-| 281 | UMIT | kakatiya | Kakatiya Hanedanı (Warangal) | 1163-01-01 – 1323-01-01 | 7 | 3 |
-| 282 | LAB | luksemburg-hollanda-birligi | Lüksemburg Büyük Dükalığı (Hollanda ile Şahsî Birlik) | 1815-06-09 – 1890-11-23 | 8 | 3 |
-| 283 | MAC | zaporojye | Zaporojye Kazak Hetmanlığı | 1552-01-01 – 1775-06-16 | 6 | 3 |
-| 284 | HAVVA | gelre-dukaligi | Gelre (Guelders) Dükalığı | 1339-03-19 – 1543-09-07 | 6 | 3 |
-| 285 | KASA | sibir-hanligi | Sibir Hanlığı | 1430-01-01 – 1598-08-20 | 6 | 3 |
-| 286 | EMRELIC | frizya-ozgurlugu | Frizya (Friesland) Özgürlüğü | 1101-01-01 – 1498-01-01 | 5 | 3 |
-| 287 | UMIT | latin-imparatorlugu | Latin İstanbul İmparatorluğu | 1204-04-13 – 1261-07-25 | 7 | 3 |
-| 288 | LAB | birinci-bulgar | Birinci Bulgar Devleti (Tuna Bulgar Devleti; Samuil dönemi) | 0681-01-01 – 1018-01-01 | 5 | 3 |
-| 289 | MAC | merina | Merina Krallığı (Madagaskar) | 1787-01-01 – 1897-02-28 | 6 | 3 |
-| 290 | HAVVA | astarhan | Astarhan (Ejderhan) Hanlığı | 1466-01-01 – 1556-01-01 | 6 | 3 |
-| 291 | KASA | makdisu-sultanligi | Makdişu (Mogadişu) Sultanlığı (Ebû Bekir b. Fahreddin Hanedanı) | 1269-01-01 – 1500-01-01 | 5 | 3 |
-| 292 | EMRELIC | kibris-cumhuriyeti | Kıbrıs Cumhuriyeti | 1960-08-16 – … | 7 | 3 |
-| 293 | UMIT | sih-konfederasyonu | Sih Konfederasyonu (misl'ler, Dal Khalsa; Pencap 1764-1801) | 1764-01-14 – 1801-04-12 | 7 | 3 |
-| 294 | LAB | bemba | Bemba Krallığı (Citimukulu) | 1700-01-01 – 1899-01-01 | 5 | 3 |
-| 295 | MAC | mengucuklu | Mengücüklüler (Mengücekoğulları) | 1071-08-26 – 1228-01-01 | 5 | 3 |
-| 296 | HAVVA | don-kazak | Don Kazak Ordası | 1570-01-01 – 1721-01-01 | 5 | 3 |
-| 297 | KASA | karnatik | Karnatik Nevablığı (Arcot) | 1690-01-01 – 1801-07-31 | 5 | 3 |
-| 298 | EMRELIC | hirvatistan-bagimsiz | Bağımsız Hırvat Devleti (NDH) | 1941-04-10 – 1945-05-08 | 8 | 3 |
-| 299 | UMIT | madurai-sultanligi | Madurai Sultanlığı (Ma'bar) | 1335-01-01 – 1378-01-01 | 5 | 3 |
-| 300 | LAB | sirp-krajina-cumhuriyeti | Sırp Krajina Cumhuriyeti (RSK; fiilî) | 1991-12-19 – 1996-01-15 | 5 | 3 |
-| 301 | MAC | harezm-halk-cumhuriyeti | Harezm Halk Sovyet Cumhuriyeti | 1920-04-26 – 1924-11-30 | 5 | 3 |
-| 302 | HAVVA | ingiliz-siyera-leon | İngiliz Sierra Leone'si (Koloni ve Protektora) | 1808-01-01 – 1961-04-27 | 408 | 4 |
-| 303 | KASA | ingiliz-becuanaland | Becuanaland Protektorası | 1885-09-30 – 1966-09-30 | 370 | 4 |
-| 304 | EMRELIC | abd | Amerika Birleşik Devletleri | 1776-07-04 – … | 277 | 4 |
-| 305 | UMIT | fransiz-bati-afrika | Fransız Batı Afrikası (AOF) | 1895-06-16 – 1959-01-01 | 349 | 4 |
-| 306 | LAB | rusya-federasyonu | Rusya Federasyonu | 1991-12-26 – … | 342 | 4 |
-| 307 | MAC | kanada | Kanada Dominyonu | 1867-07-01 – … | 184 | 4 |
-| 308 | HAVVA | qing-hanedani | Qing Hanedanı (Mançu) | 1616-01-01 – 1912-02-12 | 153 | 4 |
-| 309 | KASA | brezilya-cumhuriyeti | Brezilya Birleşik Devletleri Cumhuriyeti | 1889-11-15 – … | 170 | 4 |
-| 310 | EMRELIC | cin-cumhuriyeti | Çin Cumhuriyeti | 1911-10-10 – … | 161 | 4 |
-| 311 | UMIT | avustralya | Avustralya Milletler Topluluğu | 1901-01-01 – … | 150 | 4 |
-| 312 | LAB | ingiliz-kuzey-amerika | İngiliz Kuzey Amerika (Kanada) | 1763-02-10 – 1923-10-29 | 125 | 4 |
-| 313 | MAC | iran | İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti) | 1925-10-31 – … | 135 | 4 |
+| 2 | HAVVA | rusya | Rusya Çarlığı / İmparatorluğu | 1547-01-16 – 1917-03-15 | 567 | 2 |
+| 3 | KASA | rusya-gecici-hukumet | Rusya Geçici Hükûmeti | 1917-03-15 – 1917-11-07 | 525 | 2 |
+| 4 | EMRELIC | sovyet-rusya | Sovyet Rusya / SSCB | 1917-11-07 – 1991-12-26 | 566 | 2 |
+| 5 | UMIT | safevi | Safevî Devleti (İran) | 1501-07-01 – 1736-03-08 | 242 | 2 |
+| 6 | LAB | kacar | Kaçar Hanedanı (İran) | 1789-03-21 – 1925-10-31 | 144 | 2 |
+| 7 | MAC | iran | İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti) | 1925-10-31 – … | 135 | 4 |
+| 8 | HAVVA | habsburg | Habsburg Avusturya | 1282-12-27 – 1918-11-12 | 5 | 2 |
+| 9 | KASA | avusturya-cumhuriyet | Avusturya Cumhuriyeti (I. Cumhuriyet) | 1918-11-12 – 1938-03-13 | 16 | 2 |
+| 10 | EMRELIC | venedik | Venedik Cumhuriyeti | 0697-01-01 – 1797-05-12 | 112 | 2 |
+| 11 | UMIT | macaristan | Macaristan Krallığı (bağımsız dönem) | 1000-01-01 – 1527-01-01 | 139 | 2 |
+| 12 | LAB | macaristan-habsburg | Macaristan Krallığı (Habsburg Tacı) | 1526-12-17 – 1918-11-16 | 114 | 2 |
+| 13 | MAC | macaristan-naiplik | Macaristan (1918 Sonrası: Cumhuriyet → Naiplik) | 1918-11-16 – 1946-02-01 | 85 | 2 |
+| 14 | HAVVA | memluk | Memlûk Sultanlığı (Mısır-Suriye) | 1250-01-01 – 1517-04-13 | 152 | 2 |
+| 15 | KASA | polonya-erken | Polonya Krallığı (Birlik Öncesi) | 0966-01-01 – 1569-07-01 | 27 | 2 |
+| 16 | EMRELIC | lehistan | Lehistan-Litvanya Birliği | 1569-07-01 – 1795-10-24 | 53 | 2 |
+| 17 | UMIT | polonya | Polonya Cumhuriyeti (II. Cumhuriyet) | 1918-11-11 – 1939-10-06 | 16 | 2 |
+| 18 | LAB | turkiye-cumhuriyeti | Türkiye Cumhuriyeti | 1923-10-29 – … | 315 | 1 |
+| 19 | MAC | almanya | Almanya (Kutsal Roma 962-1806) | 0962-02-02 – 1945-06-05 | 225 | 2 |
+| 20 | HAVVA | prusya | Prusya Krallığı | 1701-01-18 – 1871-01-18 | 44 | 2 |
+| 21 | KASA | cekoslovakya | Çekoslovakya Cumhuriyeti | 1918-10-28 – 1992-12-31 | 28 | 2 |
+| 22 | EMRELIC | yunanistan | Yunanistan Krallığı | 1821-03-25 – 1973-06-01 | 140 | 1 |
+| 23 | UMIT | ingiltere | İngiltere / Büyük Britanya | 0927-01-01 – … | 520 | 3 |
+| 24 | LAB | belcika | Belçika Krallığı | 1830-10-04 – … | 40 | 3 |
+| 25 | MAC | fransa | Fransa Krallığı | 0987-07-03 – 1792-09-22 | 155 | 3 |
+| 26 | HAVVA | fransa-cumhuriyet | Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon) | 1792-09-22 – … | 518 | 3 |
+| 27 | KASA | ispanya | İspanya (Kastilya-Aragon) | 1479-01-19 – … | 279 | 3 |
+| 28 | EMRELIC | tbmm-turkiye | Türkiye Büyük Millet Meclisi Hükûmeti | 1920-04-23 – 1923-10-29 | 309 | 1 |
+| 29 | UMIT | selcuklu | Anadolu (Türkiye) Selçuklu Devleti | 1078-01-01 – 1308-01-01 | 87 | 1 |
+| 30 | LAB | yugoslavya | Sırp-Hırvat-Sloven Krallığı (SHS) | 1918-12-01 – 1945-11-29 | 122 | 1 |
+| 31 | MAC | romanya-kralligi | Romanya Krallığı | 1881-03-26 – 1947-12-30 | 90 | 1 |
+| 32 | HAVVA | bulgaristan-kralligi | Bulgaristan Krallığı (Çarlık) | 1908-10-05 – 1946-09-15 | 90 | 1 |
+| 33 | KASA | sirbistan-nemanjic | Sırbistan Krallığı (Nemanjić Hanedanı) | 1166-01-01 – 1402-01-01 | 54 | 1 |
+| 34 | EMRELIC | sirbistan-kralligi | Sırbistan Krallığı | 1882-03-06 – 1918-12-01 | 62 | 1 |
+| 35 | UMIT | fetret-mehmed | Çelebi Mehmed Saltanatı (Amasya/Anadolu) | 1402-07-28 – 1413-07-05 | 75 | 1 |
+| 36 | LAB | eflak | Eflak Voyvodalığı (Wallachia) | 1330-01-01 – 1859-02-05 | 32 | 1 |
+| 37 | MAC | bulgar-carligi | İkinci Bulgar İmparatorluğu | 1185-01-01 – 1396-10-01 | 35 | 1 |
+| 38 | HAVVA | eretna | Eretna Beyliği | 1335-01-01 – 1381-03-28 | 37 | 1 |
+| 39 | KASA | fetret-isa | İsa Çelebi Saltanatı (Bursa) | 1403-01-01 – 1403-09-01 | 63 | 1 |
+| 40 | EMRELIC | karaman | Karamanoğulları | 1256-01-01 – 1483-01-01 | 25 | 1 |
+| 41 | UMIT | romanya | Romanya | 1859-02-05 – 1881-03-26 | 35 | 1 |
+| 42 | LAB | bogdan | Boğdan Voyvodalığı (Moldavia) | 1359-01-01 – 1859-02-05 | 18 | 1 |
+| 43 | MAC | rodos-sovalyeleri | Rodos (Saint Jean/Malta Şövalyeleri) | 1310-01-01 – 1798-06-12 | 18 | 1 |
+| 44 | HAVVA | sirbistan-prensligi | Sırbistan Prensliği | 1804-02-14 – 1882-03-06 | 24 | 1 |
+| 45 | KASA | sirp-despotlugu | Sırp Despotluğu | 1402-01-01 – 1459-06-20 | 25 | 1 |
+| 46 | EMRELIC | dulkadir | Dulkadiroğulları | 1337-01-01 – 1522-01-01 | 18 | 1 |
+| 47 | UMIT | artuklu | Artukoğulları (Artuklu Beyliği) | 1085-01-01 – 1409-01-01 | 14 | 1 |
+| 48 | LAB | bosna-kralligi | Bosna Krallığı | 1180-01-01 – 1463-06-01 | 14 | 1 |
+| 49 | MAC | trabzon-rum | Trabzon Rum İmparatorluğu | 1204-01-01 – 1461-08-15 | 13 | 1 |
+| 50 | HAVVA | kilikya-ermeni | Kilikya Ermeni Krallığı | 1199-01-06 – 1375-04-14 | 13 | 1 |
+| 51 | KASA | candar | Candaroğulları (İsfendiyaroğulları) | 1309-01-01 – 1461-06-01 | 13 | 1 |
+| 52 | EMRELIC | arnavutluk-bagimsiz | Arnavutluk Krallığı (Bağımsız Devlet: Prenslik → Cumhuriyet 1925 → Krallık 1928) | 1912-11-28 – 1939-04-07 | 17 | 1 |
+| 53 | UMIT | hamid | Hamîdoğulları | 1297-01-01 – 1391-01-01 | 13 | 1 |
+| 54 | LAB | karesi | Karesioğulları | 1297-01-01 – 1345-01-01 | 14 | 1 |
+| 55 | MAC | naksa-dukaligi | Naxos (Nakşa) Dukalığı | 1207-01-01 – 1579-01-01 | 9 | 1 |
+| 56 | HAVVA | oniki-ada-italyan | İtalya'nın Oniki Ada İşgali | 1912-05-04 – 1947-09-15 | 13 | 1 |
+| 57 | KASA | mora-despotlugu | Mora Despotluğu | 1349-01-01 – 1460-05-30 | 10 | 1 |
+| 58 | EMRELIC | zeta | Zeta Prensliği (Balšić / Crnojević) | 1356-01-01 – 1514-01-01 | 9 | 1 |
+| 59 | UMIT | germiyan | Germiyanoğulları | 1300-01-01 – 1429-01-01 | 9 | 1 |
+| 60 | LAB | burhaneddin | Kadı Burhâneddin Devleti (Sivas) | 1381-03-28 – 1398-07-15 | 13 | 1 |
+| 61 | MAC | karadag | Karadağ (Montenegro) | 1516-01-01 – 1918-11-26 | 7 | 1 |
+| 62 | HAVVA | bulgaristan-prensligi | Bulgaristan Prensliği | 1878-07-13 – 1908-10-05 | 11 | 1 |
+| 63 | KASA | kibris-krallik | Kıbrıs Krallığı (Lüzinyan) | 1192-01-01 – 1489-02-26 | 7 | 1 |
+| 64 | EMRELIC | aydin | Aydınoğulları | 1308-01-01 – 1425-06-01 | 8 | 1 |
+| 65 | UMIT | epir-despotlugu | Epir (Yanya) Despotluğu — Tocco dönemi dâhil | 1204-04-13 – 1430-10-09 | 7 | 1 |
+| 66 | LAB | mutahharten | Erzincan-Kemah Beyliği (Mutahharten) | 1378-01-01 – 1410-01-01 | 9 | 1 |
+| 67 | MAC | mentese | Menteşeoğulları | 1280-01-01 – 1424-01-01 | 6 | 1 |
+| 68 | HAVVA | birlesik-iyon-adalari | Birleşik Iyon Adaları Devleti | 1815-11-05 – 1864-06-02 | 7 | 1 |
+| 69 | KASA | katalan | Katalan Dukalığı (Atina-Neopatras Kumpanyası) | 1311-03-15 – 1388-05-02 | 6 | 1 |
+| 70 | EMRELIC | haciemir | Hacıemîroğulları (Bayramlı/Ordu) | 1350-01-01 – 1427-06-01 | 5 | 1 |
+| 71 | UMIT | hersek | Hersek (Kosača Dukalığı) | 1435-01-01 – 1482-01-01 | 5 | 1 |
+| 72 | LAB | septinsular | Yedi Ada Cumhuriyeti | 1800-03-21 – 1807-07-07 | 7 | 1 |
+| 73 | MAC | fetret-suleyman | Emîr Süleyman Çelebi Saltanatı (Rumeli) | 1402-07-28 – 1411-02-17 | 6 | 1 |
+| 74 | HAVVA | shs-devleti | Slovenler, Hırvatlar ve Sırplar Devleti (Država SHS) | 1918-10-29 – 1918-12-01 | 7 | 1 |
+| 75 | KASA | fetret-musa | Musa Çelebi Saltanatı (Rumeli) | 1411-02-17 – 1413-07-05 | 6 | 1 |
+| 76 | EMRELIC | cezayir-fransiz | Fransız Cezayir İşgali | 1830-07-05 – 1962-07-05 | 350 | 2 |
+| 77 | UMIT | ilhanli | İlhanlı Devleti | 1256-01-01 – 1353-01-01 | 264 | 2 |
+| 78 | LAB | akkoyunlu | Akkoyunlu Devleti | 1340-01-01 – 1514-01-01 | 182 | 2 |
+| 79 | MAC | karakoyunlu | Karakoyunlu Devleti | 1351-01-01 – 1469-12-19 | 170 | 2 |
+| 80 | HAVVA | italya | İtalya Krallığı | 1861-03-17 – 1946-06-18 | 152 | 2 |
+| 81 | KASA | nurnberg-imparatorluk-sehri | Nürnberg Özgür İmparatorluk Şehri | 1219-01-01 – 1806-01-01 | 108 | 2 |
+| 82 | EMRELIC | afsar | Afşar Devleti (Nadir Şah) | 1736-03-08 – 1796-01-01 | 162 | 2 |
+| 83 | UMIT | augsburg-imparatorluk-sehri | Augsburg Özgür İmparatorluk Şehri | 1276-01-01 – 1806-01-01 | 106 | 2 |
+| 84 | LAB | mainz-elektorlugu | Mainz Başpiskoposluğu Elektörlüğü (Kurmainz) | 1356-01-01 – 1803-02-25 | 82 | 2 |
+| 85 | MAC | koeln-elektorlugu | Köln Başpiskoposluğu Elektörlüğü (Kurköln) | 1356-01-01 – 1801-01-01 | 81 | 2 |
+| 86 | HAVVA | moskova | Moskova Büyük Knezliği | 1283-01-01 – 1547-01-16 | 78 | 2 |
+| 87 | KASA | celayirli | Celâyirliler | 1340-01-01 – 1431-01-01 | 94 | 2 |
+| 88 | EMRELIC | ingiliz-sudani | İngiliz Sudanı (Anglo-Mısır Kondominyumu) | 1899-01-19 – 1956-01-01 | 101 | 2 |
+| 89 | UMIT | zend | Zend Hanedanı (İran) | 1751-01-01 – 1794-01-01 | 100 | 2 |
+| 90 | LAB | hafsi | Hafsîler (Tunus) | 1228-01-01 – 1574-09-13 | 63 | 2 |
+| 91 | MAC | nube | Nûbe Krallıkları (Makurya-Alve) | 0543-01-01 – 1504-01-01 | 43 | 2 |
+| 92 | HAVVA | merini | Merînî ve Vattâsî Fas Krallığı | 1196-01-01 – 1549-01-01 | 48 | 2 |
+| 93 | KASA | fas | Fas (Sâdî / Alevî Şerifleri) | 1549-01-01 – … | 45 | 2 |
+| 94 | EMRELIC | funj | Func (Sennâr) Sultanlığı | 1504-01-01 – 1821-06-14 | 46 | 2 |
+| 95 | UMIT | napoli | Napoli Krallığı / İki Sicilya | 1282-03-30 – 1861-02-13 | 40 | 2 |
+| 96 | LAB | litvanya-buyuk-dukalik | Litvanya Büyük Dükalığı | 1236-01-01 – 1569-07-01 | 42 | 2 |
+| 97 | MAC | novgorod | Novgorod Cumhuriyeti | 1136-01-01 – 1478-01-15 | 40 | 2 |
+| 98 | HAVVA | mehdi | Mehdî Devleti (Sudan) | 1881-03-01 – 1898-09-02 | 68 | 2 |
+| 99 | KASA | misir-kralligi | Mısır Krallığı (I. Fuad) | 1922-03-15 – 1953-06-18 | 60 | 2 |
+| 100 | EMRELIC | sicilya-kralligi | Sicilya Krallığı (Norman Sicilya Kontluğu dahil) | 1072-01-01 – 1282-03-30 | 41 | 2 |
+| 101 | UMIT | zeyyani | Zeyyânîler (Tilimsan) | 1235-01-01 – 1553-01-01 | 38 | 2 |
+| 102 | LAB | gurcistan | Gürcistan Krallığı/Krallıkları | 1008-01-01 – 1801-09-24 | 31 | 2 |
+| 103 | MAC | sadi | Sâdî Hanedanı (Fas) | 1511-01-01 – 1659-01-01 | 40 | 2 |
+| 104 | HAVVA | irak-kralligi | Irak Krallığı (Faysal I, İngiliz Mandası) | 1921-08-23 – 1958-07-14 | 49 | 2 |
+| 105 | KASA | sardinya-piyemonte | Sardinya-Piyemonte Krallığı (Savoya) | 1720-08-02 – 1861-03-17 | 34 | 2 |
+| 106 | EMRELIC | misir-sultanligi | Mısır Sultanlığı (İngiliz Himayesi) | 1914-12-18 – 1922-03-15 | 59 | 2 |
+| 107 | UMIT | tunus-beyligi-fransiz | Tunus Beyliği (Fransız Himayesi Dönemi) | 1881-05-12 – 1956-03-20 | 37 | 2 |
+| 108 | LAB | isvicre | İsviçre Konfederasyonu | 1291-08-01 – … | 24 | 2 |
+| 109 | MAC | suriye-lubnan-mandasi | Fransız Suriye-Lübnan Manda İdaresi | 1920-07-01 – 1946-04-17 | 40 | 2 |
+| 110 | HAVVA | umman | Umman (Ya'rubî / Bû Saîd) Sultanlığı | 1624-01-01 – … | 23 | 2 |
+| 111 | KASA | fas-fransiz-himayesi | Fas Fransız Himayesi | 1912-03-30 – 1956-03-02 | 34 | 2 |
+| 112 | EMRELIC | muzafferi | Muzafferî Hanedanı | 1318-01-01 – 1393-01-01 | 30 | 2 |
+| 113 | UMIT | italya-napolyon | Cisalpin Cumhuriyeti → İtalya Cumhuriyeti → İtalya Krallığı (Napolyon) | 1797-07-09 – 1814-04-16 | 40 | 2 |
+| 114 | LAB | suud-ucuncu | III. Suûdî Devleti (Necid ve Hicaz Sultanlığı) | 1902-01-15 – 1932-09-18 | 35 | 2 |
+| 115 | MAC | cenova | Cenova Cumhuriyeti | 1099-01-01 – 1797-06-14 | 18 | 2 |
+| 116 | HAVVA | nebhani | Nebhânîler (Uman) | 1281-01-01 – 1624-01-01 | 20 | 2 |
+| 117 | KASA | bohemya | Bohemya Krallığı | 1198-01-01 – 1526-12-05 | 20 | 2 |
+| 118 | EMRELIC | suud-birinci | I. Suûdî Devleti (Vehhâbî Emirliği) | 1726-01-01 – 1818-09-09 | 25 | 2 |
+| 119 | UMIT | papalik | Papalık Devleti | 0756-01-01 – 1870-09-20 | 15 | 2 |
+| 120 | LAB | serbedariler | Serbedârîler | 1337-09-09 – 1386-01-01 | 25 | 2 |
+| 121 | MAC | milano-dukaligi | Milano Dükalığı | 1097-01-01 – 1859-11-10 | 15 | 2 |
+| 122 | HAVVA | transkafkasya | Transkafkasya (Komiserlik → Seym → Demokratik Federatif Cumhuriyet) | 1917-11-07 – 1918-05-28 | 38 | 2 |
+| 123 | KASA | yemen-zeydi | Yemen Zeydî İmamlığı | 0897-01-01 – 1962-09-26 | 13 | 2 |
+| 124 | EMRELIC | sicilya-aragon | Sicilya Krallığı (Aragon/Trinacria) | 1282-08-30 – 1816-12-01 | 14 | 2 |
+| 125 | UMIT | darfur | Dârfûr Sultanlığı (Keira Hanedanı) | 1695-01-01 – 1916-11-06 | 16 | 2 |
+| 126 | LAB | saksonya | Saksonya (Wettin: Meissen Markgraflığı → Elektörlük → Krallık) | 1123-01-01 – 1918-11-13 | 12 | 2 |
+| 127 | MAC | tunciler | Tunciler (Tunjur) Hanedanlığı | 1400-01-01 – 1695-01-01 | 14 | 2 |
+| 128 | HAVVA | dacu | Dâcû (Daju) Hanedanlığı | 1200-01-01 – 1400-01-01 | 14 | 2 |
+| 129 | KASA | livonya-tarikati | Kılıç Kardeşleri / Livonya Tarikatı | 1202-01-01 – 1561-11-28 | 12 | 2 |
+| 130 | EMRELIC | visconti | Visconti Senyörlüğü (Milano) | 1311-07-13 – 1395-05-11 | 15 | 2 |
+| 131 | UMIT | kazak-hetmanligi | Kazak Hetmanlığı (Hetmanat) | 1648-01-01 – 1764-11-21 | 14 | 2 |
+| 132 | LAB | sirvansah | Şirvanşahlar | 0799-02-12 – 1538-10-01 | 10 | 2 |
+| 133 | MAC | savoya | Savoya Kontluğu / Dükalığı | 1032-01-01 – 1720-08-02 | 10 | 2 |
+| 134 | HAVVA | suud-ikinci | II. Suûdî Devleti (Necid Emirliği) | 1824-06-01 – 1891-01-24 | 15 | 2 |
+| 135 | KASA | gurcistan-demokratik-cumhuriyeti | Gürcistan Demokratik Cumhuriyeti | 1918-05-26 – 1921-03-16 | 23 | 2 |
+| 136 | EMRELIC | itilaf-emaneti | Müttefik emaneti (Versay md. 99/100, Saint-Germain md. 91) | 1919-06-28 – 1923-03-15 | 22 | 2 |
+| 137 | UMIT | sammar | Şammar (Reşîdî) Emirliği | 1835-01-01 – 1921-11-02 | 12 | 2 |
+| 138 | LAB | ermenistan-demokratik-cumhuriyeti | Ermenistan Demokratik Cumhuriyeti | 1918-05-28 – 1920-12-02 | 22 | 2 |
+| 139 | MAC | revan-hanligi | Revan (Erivan) Hanlığı | 1747-01-01 – 1828-04-02 | 10 | 2 |
+| 140 | HAVVA | lur-i-buzurg | Lür-i Büzürg Atabegliği (Hazaraspîler) | 1155-01-01 – 1424-01-01 | 8 | 2 |
+| 141 | KASA | kudus-kralligi | Kudüs Haçlı Krallığı | 1099-07-15 – 1291-07-14 | 8 | 2 |
+| 142 | EMRELIC | bavyera | Bavyera (Dükalık → Elektörlük → Krallık) | 1506-07-08 – 1918-11-08 | 7 | 2 |
+| 143 | UMIT | hicaz-kralligi | Hicaz Krallığı (Şerif Hüseyin) | 1916-06-10 – 1925-12-31 | 14 | 2 |
+| 144 | LAB | toskana | Floransa / Toskana Büyük Dükalığı | 1532-05-01 – 1860-03-22 | 7 | 2 |
+| 145 | MAC | resuli | Resûlîler | 1229-01-01 – 1454-01-01 | 7 | 2 |
+| 146 | HAVVA | pomeranya-dukaligi | Pomeranya Dükalığı | 1121-01-01 – 1637-03-10 | 6 | 2 |
+| 147 | KASA | erdel | Erdel Prensliği (Transilvanya) | 1541-08-29 – 1699-01-26 | 7 | 2 |
+| 148 | EMRELIC | abdulkadir | Emîr Abdülkādir Devleti | 1832-11-22 – 1847-12-23 | 11 | 2 |
+| 149 | UMIT | helvetik-cumhuriyeti | Helvetik Cumhuriyeti | 1798-04-12 – 1803-02-19 | 13 | 2 |
+| 150 | LAB | kartli-kralligi | Kartli Krallığı (1762'den Kartli-Kaheti) | 1484-01-01 – 1801-09-24 | 6 | 2 |
+| 151 | MAC | incu | İncû Hanedanı | 1325-01-01 – 1357-01-01 | 9 | 2 |
+| 152 | HAVVA | filistin-mandasi | İngiliz Filistin Mandası | 1920-07-01 – 1948-05-14 | 9 | 2 |
+| 153 | KASA | hannover | Hannover (Elektörlük → Krallık, Welf) | 1692-03-22 – 1866-10-01 | 6 | 2 |
+| 154 | EMRELIC | guanche-politileri | Kanarya Adaları yerli politileri (Guanche menceyatları ve guanartemelikleri) | 1000-01-01 – 1496-01-01 | 5 | 2 |
+| 155 | UMIT | benihalid | Benî Hâlid Emirliği (Lahsa) | 1670-01-01 – 1830-01-01 | 6 | 2 |
+| 156 | LAB | piza | Pisa Cumhuriyeti | 1000-01-01 – 1406-10-09 | 5 | 2 |
+| 157 | MAC | graubunden | Üç Lig (Graubünden) | 1471-01-01 – 1799-04-21 | 5 | 2 |
+| 158 | HAVVA | teuton-devleti | Töton Şövalyeleri Devleti (Prusya) | 1230-01-01 – 1525-04-08 | 5 | 2 |
+| 159 | KASA | ukrayna-halk-cumhuriyeti | Ukrayna Halk Cumhuriyeti | 1917-11-20 – 1920-11-21 | 11 | 2 |
+| 160 | EMRELIC | kacar-esterabad | Kaçar Beyliği (Esterâbâd, Muhammed Hasan Han) | 1747-06-20 – 1759-02-13 | 9 | 2 |
+| 161 | UMIT | letonya | Letonya Cumhuriyeti | 1918-11-18 – 1940-08-05 | 8 | 2 |
+| 162 | LAB | mazenderan-marasi | Mar'aşî Seyyidleri (Mâzenderan) | 1359-01-01 – 1596-01-01 | 5 | 2 |
+| 163 | MAC | azerbaycan-demokratik-cumhuriyeti | Azerbaycan Demokratik Cumhuriyeti | 1918-05-28 – 1920-04-27 | 11 | 2 |
+| 164 | HAVVA | kuba-hanligi | Kuba Hanlığı | 1735-01-01 – 1813-10-24 | 6 | 2 |
+| 165 | KASA | silezya-piast | Silezya (Piast) Dükalıkları | 1138-01-01 – 1335-08-24 | 5 | 2 |
+| 166 | EMRELIC | karabag-hanligi | Karabağ Hanlığı | 1747-01-01 – 1822-01-01 | 6 | 2 |
+| 167 | UMIT | guney-rusya-beyaz | Güney Rusya Silahlı Kuvvetleri ve Hükûmeti (Denikin → Wrangel) | 1919-01-08 – 1920-11-14 | 11 | 2 |
+| 168 | LAB | dogu-macar-kralligi | Doğu Macar Krallığı (Szapolyai / Zapolya) | 1526-08-29 – 1541-08-29 | 8 | 2 |
+| 169 | MAC | ukrayna-devleti-1918 | Ukrayna Devleti (Skoropadski Hetmanlığı) | 1918-04-29 – 1918-12-14 | 11 | 2 |
+| 170 | HAVVA | fas-ispanyol-himayesi | Fas İspanyol Himayesi (Kuzey bölgesi) | 1912-11-27 – 1956-04-05 | 6 | 2 |
+| 171 | KASA | cebri | Cebrîler (Benî Cebr) | 1417-01-01 – 1524-01-01 | 5 | 2 |
+| 172 | EMRELIC | kongre-polonyasi | Kongre Polonyası (Kraliyet Polonyası) | 1815-06-09 – 1915-08-05 | 5 | 2 |
+| 173 | UMIT | varsova-dukaligi | Varşova Büyük Dukalığı | 1807-07-09 – 1815-06-09 | 8 | 2 |
+| 174 | LAB | estonya | Estonya Cumhuriyeti | 1918-02-24 – 1940-08-06 | 6 | 2 |
+| 175 | MAC | moldova-demokratik-cum | Moldova Demokratik Cumhuriyeti (Besarabya) | 1917-12-15 – 1918-04-09 | 8 | 2 |
+| 176 | HAVVA | ingiliz-nyasaland | Nyasaland Protektorası (İngiliz Orta Afrikası) | 1891-05-14 – 1964-07-06 | 368 | 3 |
+| 177 | KASA | ingiliz-kenya-kolonisi | İngiliz Kenyası (Doğu Afrika Protektorası → Kenya Kolonisi ve Protektorası) | 1895-07-01 – 1963-12-12 | 368 | 3 |
+| 178 | EMRELIC | timurlu | Timurlu Devleti | 1370-04-09 – 1507-05-24 | 190 | 3 |
+| 179 | UMIT | altinorda | Altın Orda (Deşt-i Kıpçak Hanlığı) | 1242-01-01 – 1502-01-01 | 160 | 3 |
+| 180 | LAB | ingiliz-hindistani | İngiliz Hindistanı (Şirket ve Taç Dönemi) | 1757-06-23 – 1947-08-15 | 142 | 3 |
+| 181 | MAC | habesistan | Habeşistan İmparatorluğu | 1270-01-01 – 1974-09-12 | 91 | 3 |
+| 182 | HAVVA | yugoslavya-federal | Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07) | 1945-11-29 – 1992-04-27 | 141 | 3 |
+| 183 | KASA | babur-imparatorlugu | Bâbürlü (Timurlu-Hint) İmparatorluğu | 1526-04-21 – 1857-09-21 | 95 | 3 |
+| 184 | EMRELIC | hollanda | Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık) | 1581-07-26 – … | 88 | 3 |
+| 185 | UMIT | yunanistan-cumhuriyeti | Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08) | 1973-06-01 – … | 138 | 3 |
+| 186 | LAB | portekiz | Portekiz Krallığı | 1097-01-01 – … | 70 | 3 |
+| 187 | MAC | isvec | İsveç Krallığı | 1523-06-06 – … | 75 | 3 |
+| 188 | HAVVA | delhi-sultanligi | Delhi Sultanlığı | 1206-01-01 – 1526-04-21 | 79 | 3 |
+| 189 | KASA | danimarka | Danimarka Krallığı (1814'e kadar Danimarka-Norveç) | 0950-01-01 – … | 59 | 3 |
+| 190 | EMRELIC | buhara | Buhara Hanlığı / Emirliği | 1500-01-01 – 1921-02-21 | 58 | 3 |
+| 191 | UMIT | somali | Somali Sultanlıkları | 1500-01-01 – 1927-01-01 | 53 | 3 |
+| 192 | LAB | bulgaristan-halk | Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04) | 1946-09-15 – 1990-11-15 | 76 | 3 |
+| 193 | MAC | burgonya | Burgonya Dükalığı | 1032-01-01 – 1482-03-27 | 45 | 3 |
+| 194 | HAVVA | cagatay | Çağatay Hanlığı | 1227-01-01 – 1370-04-09 | 51 | 3 |
+| 195 | KASA | afganistan | Afganistan (Bârekzâyî Emirliği) | 1819-01-01 – … | 46 | 3 |
+| 196 | EMRELIC | yugoslavya-federal-cumhuriyeti | Yugoslavya Federal Cumhuriyeti (Sırbistan ve Karadağ) | 1992-04-27 – 2003-02-04 | 78 | 3 |
+| 197 | UMIT | bulgaristan-cumhuriyeti | Bulgaristan Cumhuriyeti | 1990-11-15 – … | 78 | 3 |
+| 198 | LAB | adal | Adal Sultanlığı / Harar Emirliği | 1415-01-01 – 1887-01-06 | 37 | 3 |
+| 199 | MAC | isvec-birlik-oncesi | İsveç Krallığı (Kalmar Birliği Öncesi ve Dönemi) | 1000-01-01 – 1523-06-06 | 36 | 3 |
+| 200 | HAVVA | romanya-halk | Romanya Halk Cumhuriyeti → Sosyalist Cumhuriyeti (1965) | 1947-12-30 – 1989-12-22 | 57 | 3 |
+| 201 | KASA | kastilya | Kastilya Tacı | 1035-01-01 – 1479-01-19 | 34 | 3 |
+| 202 | EMRELIC | ispanya-cumhuriyet-1 | İspanya I. Cumhuriyeti (1873-1874) | 1873-02-11 – 1874-12-29 | 83 | 3 |
+| 203 | UMIT | habsburg-hollandasi | Habsburg Hollandası (On Yedi Eyalet) | 1482-03-27 – 1581-07-26 | 41 | 3 |
+| 204 | LAB | kirim | Kırım Hanlığı | 1441-01-01 – 1783-04-19 | 32 | 3 |
+| 205 | MAC | hirvatistan | Hırvatistan Cumhuriyeti | 1991-06-25 – … | 60 | 3 |
+| 206 | HAVVA | romanya-cumhuriyeti | Romanya | 1989-12-22 – … | 57 | 3 |
+| 207 | KASA | maratha | Maratha Konfederasyonu | 1674-06-06 – 1818-06-03 | 34 | 3 |
+| 208 | EMRELIC | iznik-imparatorlugu | İznik (Laskaris) İmparatorluğu | 1204-04-13 – 1261-07-25 | 37 | 3 |
+| 209 | UMIT | norvec | Norveç Krallığı (bağımsız) | 1905-06-07 – … | 33 | 3 |
+| 210 | LAB | cungar | Cungar Hanlığı (Kalmuk) | 1634-01-01 – 1758-01-01 | 31 | 3 |
+| 211 | MAC | kazak-hanligi | Kazak Hanlığı | 1465-01-01 – 1847-01-01 | 25 | 3 |
+| 212 | HAVVA | aragon | Aragon Tacı | 1035-01-01 – 1479-01-19 | 24 | 3 |
+| 213 | KASA | mogulistan | Moğulistan (Doğu Çağatay Hanlığı) | 1347-01-01 – 1680-01-01 | 25 | 3 |
+| 214 | EMRELIC | racput | Racput Devletleri (Mevar, Mârvâr, Amber, Bikaner) | 1000-01-01 – 1947-08-15 | 21 | 3 |
+| 215 | UMIT | iskocya | İskoçya Krallığı | 0843-01-01 – 1707-05-12 | 21 | 3 |
+| 216 | LAB | norvec-kralligi | Norveç Krallığı (Birlik Öncesi ve Kalmar Dönemi) | 0865-01-01 – 1537-01-01 | 21 | 3 |
+| 217 | MAC | umman-zengibar | Umman-Zengibar Sultanlığı | 1698-01-01 – 1964-01-12 | 23 | 3 |
+| 218 | HAVVA | irlanda | İrlanda (Gal Beylikleri ve Krallığı) | 1000-01-01 – 1603-04-09 | 20 | 3 |
+| 219 | KASA | finlandiya | Finlandiya Cumhuriyeti | 1917-12-06 – … | 26 | 3 |
+| 220 | EMRELIC | alman-dogu-afrikasi | Alman Doğu Afrikası | 1885-02-27 – 1919-06-28 | 31 | 3 |
+| 221 | UMIT | ingiliz-tanganika-mandasi | Tanganika Toprağı (İngiliz Mandası) | 1922-07-20 – 1961-12-09 | 29 | 3 |
+| 222 | LAB | sur-hanedani | Sûrîler (Sûr Hânedanı) | 1540-05-17 – 1564-01-01 | 32 | 3 |
+| 223 | MAC | portekiz-mozambik | Portekiz Mozambiği (Portekiz Doğu Afrikası) | 1505-01-01 – 1975-06-25 | 18 | 3 |
+| 224 | HAVVA | behmeni | Behmenî Sultanlığı (Dekken) | 1347-01-01 – 1527-01-01 | 20 | 3 |
+| 225 | KASA | avusturya-hollandasi | Avusturya Hollandası | 1714-01-01 – 1795-10-01 | 23 | 3 |
+| 226 | EMRELIC | finlandiya-buyuk-dukaligi | Finlandiya Büyük Dükalığı | 1809-09-17 – 1917-12-06 | 21 | 3 |
+| 227 | UMIT | vijayanagara | Vijayanagara İmparatorluğu | 1336-01-01 – 1646-01-01 | 17 | 3 |
+| 228 | LAB | afgan-durrani | Dürrânî (Afgan) Devleti | 1747-10-01 – 1819-01-01 | 22 | 3 |
+| 229 | MAC | nepal | Nepal (Malla Krallıkları → Gorkha/Şah Hânedanı) | 1000-01-01 – … | 14 | 3 |
+| 230 | HAVVA | bosna-hersek | Bosna-Hersek Cumhuriyeti / Bosna-Hersek | 1992-03-03 – … | 33 | 3 |
+| 231 | KASA | norvec-isvec-birligi | Norveç Krallığı (İsveç ile Birlik) | 1814-11-04 – 1905-06-07 | 20 | 3 |
+| 232 | EMRELIC | haydarabad-nizam | Haydarabad Nizamlığı (Âsafcâh Hanedanı) | 1724-10-11 – 1948-09-17 | 16 | 3 |
+| 233 | UMIT | batav-cumhuriyeti | Batav Cumhuriyeti / Holland Krallığı | 1795-01-19 – 1810-07-09 | 27 | 3 |
+| 234 | LAB | bicapur | Âdilşâhî Sultanlığı (Bîcâpûr) | 1489-01-01 – 1686-09-22 | 16 | 3 |
+| 235 | MAC | svahili-sehirleri | Svahili Şehir Devletleri (Kıyı) | 1000-01-01 – 1698-12-13 | 13 | 3 |
+| 236 | HAVVA | mervani | Mervânîler (Mervanoğulları) | 0983-01-01 – 1085-08-30 | 18 | 3 |
+| 237 | KASA | hokand | Hokand Hanlığı | 1710-01-01 – 1876-02-19 | 16 | 3 |
+| 238 | EMRELIC | gucerat-sultanligi | Gucerât Sultanlığı | 1407-01-01 – 1573-01-01 | 16 | 3 |
+| 239 | UMIT | nogay | Nogay Ordası | 1440-01-01 – 1783-01-01 | 14 | 3 |
+| 240 | LAB | bengal-sultanligi | Bengal Sultanlığı | 1340-01-01 – 1576-01-01 | 14 | 3 |
+| 241 | MAC | slovenya | Slovenya Cumhuriyeti | 1991-06-25 – … | 26 | 3 |
+| 242 | HAVVA | yadava | Yadava Hanedanı (Devagiri) | 1187-01-01 – 1318-01-01 | 15 | 3 |
+| 243 | KASA | makedonya | Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya) | 1991-09-08 – … | 25 | 3 |
+| 244 | EMRELIC | arnavutluk-halk-cumhuriyeti | Arnavutluk (Komünist Yönetim → Halk Cumhuriyeti) | 1944-11-29 – 1991-04-29 | 17 | 3 |
+| 245 | UMIT | sih-imparatorlugu | Sih İmparatorluğu (Pencap) | 1801-04-12 – 1849-03-29 | 16 | 3 |
+| 246 | LAB | arnavutluk-cumhuriyeti | Arnavutluk Cumhuriyeti | 1991-04-29 – … | 21 | 3 |
+| 247 | MAC | sirbistan-nedic | Sırbistan Millî Kurtuluş Hükûmeti (Nedić) | 1941-08-29 – 1944-10-06 | 24 | 3 |
+| 248 | HAVVA | irlanda-serbest-devlet | İrlanda Serbest Devleti | 1922-12-06 – 1937-12-29 | 19 | 3 |
+| 249 | KASA | luksemburg-kontlugu | Lüksemburg Kontluğu | 0963-01-01 – 1354-03-13 | 10 | 3 |
+| 250 | EMRELIC | italyan-somali | İtalyan Somalisi (Banaadir Kolonisi) | 1905-03-19 – 1941-02-25 | 15 | 3 |
+| 251 | UMIT | danismendli | Dânişmendliler | 1071-01-01 – 1178-10-25 | 12 | 3 |
+| 252 | LAB | flandre | Flandre Kontluğu | 0862-01-01 – 1384-01-30 | 9 | 3 |
+| 253 | MAC | hollanda-kontlugu | Hollanda Kontluğu | 1000-01-01 – 1433-04-12 | 9 | 3 |
+| 254 | HAVVA | bengal-nevabligi | Bengal Nevablığı | 1717-01-01 – 1757-06-23 | 14 | 3 |
+| 255 | KASA | yarkent-hanligi | Yarkent (Sa'îdiyye) Hanlığı | 1514-01-01 – 1705-01-01 | 10 | 3 |
+| 256 | EMRELIC | unmik-kosova | Kosova (BM UNMIK idaresi) | 1999-06-10 – 2008-02-17 | 18 | 3 |
+| 257 | UMIT | portekiz-cumhuriyet | Portekiz I. Cumhuriyeti (1910-1926) | 1910-10-05 – 1926-05-28 | 16 | 3 |
+| 258 | LAB | brabant-dukaligi | Brabant Dükalığı | 1190-01-01 – 1795-10-01 | 8 | 3 |
+| 259 | MAC | turkmen | Türkmen Aşiret Konfederasyonları (Yomut, Teke, Salur, Göklen, Eymir) | 1600-01-01 – 1884-01-01 | 9 | 3 |
+| 260 | HAVVA | nayak-devletleri | Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) | 1336-01-01 – 1763-01-01 | 8 | 3 |
+| 261 | KASA | hive | Hive Hanlığı | 1512-01-01 – 1920-04-26 | 8 | 3 |
+| 262 | EMRELIC | kazan | Kazan Hanlığı | 1437-01-01 – 1552-10-02 | 10 | 3 |
+| 263 | UMIT | norvec-1814 | Norveç Krallığı (Eidsvoll) | 1814-02-19 – 1814-11-04 | 20 | 3 |
+| 264 | LAB | luksemburg-dukaligi | Lüksemburg Dükalığı | 1354-03-13 – 1443-11-21 | 10 | 3 |
+| 265 | MAC | arnavutluk-italyan-koruma | Arnavutluk (İtalyan Şahsî Birliği 1939-43) | 1939-04-12 – 1943-09-08 | 17 | 3 |
+| 266 | HAVVA | avad | Avad Nevablığı (Oudh) | 1722-01-01 – 1856-02-07 | 9 | 3 |
+| 267 | KASA | granada | Gırnata (Nasrî) Emirliği | 1238-05-12 – 1492-01-02 | 8 | 3 |
+| 268 | EMRELIC | provence-kontlugu | Provence Kontluğu | 1000-01-01 – 1481-12-11 | 7 | 3 |
+| 269 | UMIT | luksemburg | Lüksemburg Büyük Dükalığı | 1890-11-23 – … | 9 | 3 |
+| 270 | LAB | schleswig-holstein | Schleswig-Holstein (Danimarka kralına bağlı dukalıklar) | 1460-03-05 – 1864-10-30 | 7 | 3 |
+| 271 | MAC | arnavutluk-alman-himayesi | Arnavutluk (Alman İşgali ve Bağımsız Arnavutluk Krallığı 1943-44) | 1943-09-14 – 1944-11-29 | 17 | 3 |
+| 272 | HAVVA | yakub-beg | Doğu Türkistan (Yâkub Bey Kâşgar Emirliği) | 1865-01-01 – 1878-03-16 | 13 | 3 |
+| 273 | KASA | ahmednagar | Nizamşâhî Sultanlığı (Ahmednagar) | 1490-01-01 – 1636-01-01 | 8 | 3 |
+| 274 | EMRELIC | liege-piskoposlugu | Liège Prens-Piskoposluğu | 1000-01-01 – 1795-10-01 | 6 | 3 |
+| 275 | UMIT | lozi | Lozi (Barotse) Krallığı | 1600-01-01 – 1890-06-27 | 7 | 3 |
+| 276 | LAB | pandya | Pandya Hanedanı (İkinci İmparatorluk) | 1190-01-01 – 1323-01-01 | 8 | 3 |
+| 277 | MAC | bretanya | Bretanya Dükalığı | 0851-01-01 – 1532-08-13 | 6 | 3 |
+| 278 | HAVVA | sind | Sind (Sûmra, Samma, Ergunlu, Kalhora, Talpur) | 1281-01-01 – 1843-02-17 | 6 | 3 |
+| 279 | KASA | meysur | Meysûr Krallığı/Sultanlığı (Vodeyar 1610-1761; Haydar Ali / Tipu Sultan 1761-1799) | 1610-01-01 – 1799-05-04 | 7 | 3 |
+| 280 | EMRELIC | cavnpur-sultanligi | Cavnpur (Jaunpur) Sultanlığı — Şarkî Hanedanı | 1394-01-01 – 1483-01-01 | 8 | 3 |
+| 281 | UMIT | golkonda | Kutubşâhî Sultanlığı (Golkonda) | 1512-01-01 – 1687-09-21 | 7 | 3 |
+| 282 | LAB | kakatiya | Kakatiya Hanedanı (Warangal) | 1163-01-01 – 1323-01-01 | 7 | 3 |
+| 283 | MAC | luksemburg-hollanda-birligi | Lüksemburg Büyük Dükalığı (Hollanda ile Şahsî Birlik) | 1815-06-09 – 1890-11-23 | 8 | 3 |
+| 284 | HAVVA | zaporojye | Zaporojye Kazak Hetmanlığı | 1552-01-01 – 1775-06-16 | 6 | 3 |
+| 285 | KASA | gelre-dukaligi | Gelre (Guelders) Dükalığı | 1339-03-19 – 1543-09-07 | 6 | 3 |
+| 286 | EMRELIC | sibir-hanligi | Sibir Hanlığı | 1430-01-01 – 1598-08-20 | 6 | 3 |
+| 287 | UMIT | frizya-ozgurlugu | Frizya (Friesland) Özgürlüğü | 1101-01-01 – 1498-01-01 | 5 | 3 |
+| 288 | LAB | latin-imparatorlugu | Latin İstanbul İmparatorluğu | 1204-04-13 – 1261-07-25 | 7 | 3 |
+| 289 | MAC | birinci-bulgar | Birinci Bulgar Devleti (Tuna Bulgar Devleti; Samuil dönemi) | 0681-01-01 – 1018-01-01 | 5 | 3 |
+| 290 | HAVVA | merina | Merina Krallığı (Madagaskar) | 1787-01-01 – 1897-02-28 | 6 | 3 |
+| 291 | KASA | astarhan | Astarhan (Ejderhan) Hanlığı | 1466-01-01 – 1556-01-01 | 6 | 3 |
+| 292 | EMRELIC | makdisu-sultanligi | Makdişu (Mogadişu) Sultanlığı (Ebû Bekir b. Fahreddin Hanedanı) | 1269-01-01 – 1500-01-01 | 5 | 3 |
+| 293 | UMIT | kibris-cumhuriyeti | Kıbrıs Cumhuriyeti | 1960-08-16 – … | 7 | 3 |
+| 294 | LAB | sih-konfederasyonu | Sih Konfederasyonu (misl'ler, Dal Khalsa; Pencap 1764-1801) | 1764-01-14 – 1801-04-12 | 7 | 3 |
+| 295 | MAC | bemba | Bemba Krallığı (Citimukulu) | 1700-01-01 – 1899-01-01 | 5 | 3 |
+| 296 | HAVVA | mengucuklu | Mengücüklüler (Mengücekoğulları) | 1071-08-26 – 1228-01-01 | 5 | 3 |
+| 297 | KASA | don-kazak | Don Kazak Ordası | 1570-01-01 – 1721-01-01 | 5 | 3 |
+| 298 | EMRELIC | karnatik | Karnatik Nevablığı (Arcot) | 1690-01-01 – 1801-07-31 | 5 | 3 |
+| 299 | UMIT | hirvatistan-bagimsiz | Bağımsız Hırvat Devleti (NDH) | 1941-04-10 – 1945-05-08 | 8 | 3 |
+| 300 | LAB | madurai-sultanligi | Madurai Sultanlığı (Ma'bar) | 1335-01-01 – 1378-01-01 | 5 | 3 |
+| 301 | MAC | sirp-krajina-cumhuriyeti | Sırp Krajina Cumhuriyeti (RSK; fiilî) | 1991-12-19 – 1996-01-15 | 5 | 3 |
+| 302 | HAVVA | harezm-halk-cumhuriyeti | Harezm Halk Sovyet Cumhuriyeti | 1920-04-26 – 1924-11-30 | 5 | 3 |
+| 303 | KASA | ingiliz-siyera-leon | İngiliz Sierra Leone'si (Koloni ve Protektora) | 1808-01-01 – 1961-04-27 | 408 | 4 |
+| 304 | EMRELIC | ingiliz-becuanaland | Becuanaland Protektorası | 1885-09-30 – 1966-09-30 | 370 | 4 |
+| 305 | UMIT | abd | Amerika Birleşik Devletleri | 1776-07-04 – … | 277 | 4 |
+| 306 | LAB | fransiz-bati-afrika | Fransız Batı Afrikası (AOF) | 1895-06-16 – 1959-01-01 | 349 | 4 |
+| 307 | MAC | rusya-federasyonu | Rusya Federasyonu | 1991-12-26 – … | 342 | 4 |
+| 308 | HAVVA | kanada | Kanada Dominyonu | 1867-07-01 – … | 184 | 4 |
+| 309 | KASA | qing-hanedani | Qing Hanedanı (Mançu) | 1616-01-01 – 1912-02-12 | 153 | 4 |
+| 310 | EMRELIC | brezilya-cumhuriyeti | Brezilya Birleşik Devletleri Cumhuriyeti | 1889-11-15 – … | 170 | 4 |
+| 311 | UMIT | cin-cumhuriyeti | Çin Cumhuriyeti | 1911-10-10 – … | 161 | 4 |
+| 312 | LAB | avustralya | Avustralya Milletler Topluluğu | 1901-01-01 – … | 150 | 4 |
+| 313 | MAC | ingiliz-kuzey-amerika | İngiliz Kuzey Amerika (Kanada) | 1763-02-10 – 1923-10-29 | 125 | 4 |
 | 314 | HAVVA | ming-hanedani | Ming Hanedanı | 1368-01-23 – 1644-04-25 | 102 | 4 |
 | 315 | KASA | meksika | Meksika (Bağımsız Dönem) | 1821-09-27 – … | 103 | 4 |
 | 316 | EMRELIC | yuan-hanedani | Yuan Hanedanı (Moğol Çin) | 1260-01-01 – 1368-09-14 | 111 | 4 |
