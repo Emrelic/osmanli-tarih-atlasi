@@ -2884,3 +2884,12 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #535: Tobolsk yazılmadı: yalnız zayıf kaynak (Фирсов 2014: 2.4.1918 tutuklama; Симонов 2002: 11/19.6.1918; 22.10.1919 imzasız yayıncı notu).
 - [ ] #535: Barnaul'da Sovyet sonunun günü yok (yalnız «Haziran 1918 ortasına doğru»); 1918-06-01 ay hassasiyeti. Krasnoyarsk ve Barnaul'da 1917 Sovyet başlangıç günleri (takvim beyansız) değiştirilmedi.
 - [ ] #535: Semipalatinsk'te Alaş Orda dilimi yazılmadı (tek başına yönetim tanığı yok). Семей 2013 derlemesi okunamadı (403). Novosibirsk için yerleşim noktası yok.
+
+## post-it #350-#364 ikinci tur (Yürütücü UMIT, 27.12.2026)
+
+| No | Tarih | Not | Borç | Durum |
+|---|---|---|---|---|
+| U-2712-350 | 27.12 | #350/#351 | KBK dolgu kuralı (F-1221-KBK) hâlâ kodlanmadı: KOSU-YAYIN'a eklenecek diff yok. Motor işi (Opus + MAC koşusu). Koryak toprakları 1914'te sahipsiz kalıyor (Forsyth 1992 okunmadı). | AÇIK |
+| U-2712-357 | 27.12 | #357 | Kuzey Tibet noktaları (Nagqu, Nyima, Xainza, Coqên, Saga, Ngamring, Rutog) 1951'de başlıyor; 1912-1951 Ganden Phodrang dilimi için Goldstein 1989 okunmadı. | OKUNMADI |
+| U-2712-362 | 27.12 | #362 | 3191dae56'daki Paraguay-Brezilya-Arjantin sınır noktaları main'e hiç girmedi (yedek-mac-2112 dalında); bu turda yalnız #363'ün Puna noktaları alındı. | AÇIK |
+| U-2712-363 | 27.12 | #363 | 1899 Puna de Atacama hakem kararı metni okunmadı (C-P363-2); üç nokta komşu merkez zinciriyle, beyanlı. | OKUNMADI |
