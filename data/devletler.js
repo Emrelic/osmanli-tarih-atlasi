@@ -592,8 +592,8 @@ window.DEVLETLER = [
     { kimlik:"m-024113", t:"1380-01-01", tur:"hukumdar", b:"Kara Mehmed tahta çıktı (Tebriz'i 790/1388'de alarak devleti güçlendirdi)", ic_not:"Düzeltme 9 Aralık 2026: Tebriz'in alınışı 790/1388 (tahta çıkış 1380); dayanak: TDV karakoyunlular (denetim/KUNYE-KAYNAK-1209/parti1-A.tsv); LAB denetimi: DOĞRU" },
     { kimlik:"m-024276", t:"1400-01-01", tur:"antlasma", b:"Memlûk sığınma isteğini kabul etmeyince Osmanlı ülkesine sığındı (802/1400)", ic_not:"Düzeltme 9 Aralık 2026: 'Timur'a yenilip tâbi oldu'→Memlûk sığınmayı kabul etmeyince Osmanlı'ya sığınma (kaynakta Timur'a tâbi olma yok); dayanak: islamansiklopedisi.org.tr/karakoyunlular; LAB denetimi: DOĞRU" },
     { kimlik:"m-024612", odak_yer:["Herat"], t:"1458-01-01", tur:"toprak-kazanc", b:"Timurlu iç kargaşasından yararlanıp Herat'ı kısa süreliğine aldı" },
-    { kimlik:"m-024686", t:"1469-04-01", tur:"toprak-kayip", b:"Akkoyunlu'ya yenildi; son hükümdar Hasan Ali öldürüldü", kaynak:"TDV: karakoyunlular / uzun-hasan: Şevval 873 (Nisan 1469) — AY hassasiyeti" },
-    { kimlik:"m-024688", t:"1469-12-19", tur:"son", b:"Bağdat'taki son Karakoyunlu kolu da düştü; hanedan sona erdi", kaynak:"TDV: karakoyunlular: 14 Cemâziyelâhir 874 / 19 Aralık 1469 (KRONO-DOGU-ISLAM-0929)" }
+    { kimlik:"m-024686", t:"1469-04-01", tur:"toprak-kayip", b:"Akkoyunlu'ya yenildi; Tebriz tahtındaki Hasan Ali öldürüldü", kaynak:"TDV: karakoyunlular / uzun-hasan: Şevval 873 (Nisan 1469) — AY hassasiyeti" },
+    { kimlik:"m-024688", t:"1469-12-19", tur:"son", b:"Bağdat'ı Akkoyunlulara teslim etmiş olan son Karakoyunlu beyi Şah Mansûr idam edildi; hanedan sona erdi", kaynak:"TDV: karakoyunlular: 14 Cemâziyelâhir 874 / 19 Aralık 1469 (idam günü)", ic_not:"POSTIT-590: Bağdat'ın Akkoyunlu'ya teslimi 1469 (Iranica, Zaryab, EIr XIII/5 s.550-556, genel koordinatör aktarımı; TDV 'Karakoyunlular', F. Sümer); TDV 'Akkoyunlular' 1470 der (ÇELİŞKİ, karar 1469). Gün yok; 19.12.1469 Şah Mansûr'un idam günüdür." }
   ]
 },
 
