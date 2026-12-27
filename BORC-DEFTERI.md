@@ -2741,7 +2741,7 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 
 
 ## BORÇ — Post-it #563/#581-#586 (27.12.2026, dal postit-yurutucu-mac5; yerel commit, itilmedi; denetle/paketle/damga/çeviri koşmadı)
-- [ ] #582 Tiflis'in Safevîlere geçiş yılı (1603 mü 1606 mı): TDV 403, Iranica 403 — OKUNMADI; veri değişmedi.
+- [x] #582 Tiflis 1603 tutuldu (Bilgili 2009 s.29; Küpeli 2015 s.99 1606 der — Ç-TIFLIS-1603); a655e3fd9.
 - [ ] #586 yayın adayı kartların okur alanlarında çalışma notu taraması: 120 kart / 184 alan kalıba takılıyor (yanlış pozitif dahil); yalnız 3'ü düzeltildi.
 - [ ] #583 kronoloji b/d alanlarında 140 alan kalıba takılıyor (yanlış pozitif dahil); yalnız notta adı geçen 2'si düzeltildi.
 - [ ] #581 1594 ayaklanma günü (13 ya da 23 Kasım; Jülyen/Gregoryen) çözülmedi.
