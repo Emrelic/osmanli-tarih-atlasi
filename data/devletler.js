@@ -2449,7 +2449,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"fetret-isa", ad:"İsa Çelebi Saltanatı (Bursa)", tur:"sehzadelik", bolge:"anadolu",
-  f:"1403-01-01", t:"1403-09-01", baskent:"Bursa", harita:"isa-celebi",
+  f:"1402-11-01", t:"1403-09-01", baskent:"Bursa", harita:"isa-celebi",
+  ic_not_f:"post-it #540: TDV «Îsâ Çelebi» (N. Aykut, EK-1, 2. basım 2020, s. 645-647, https://islamansiklopedisi.org.tr/isa-celebi) hâkimiyetini Kasım 1402'de başlatır (AY); saltanat ilanı 1402 sonu – Ocak 1403.",
   ozet:"Ankara Savaşı sonrası Anadolu'da hükümdarlığını ilan eden şehzade; kardeşi Çelebi Mehmed'e yenilip Eskişehir'de öldürüldü.",
   kaynak:"isa-celebi",
   kronoloji:[
