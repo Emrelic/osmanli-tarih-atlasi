@@ -44,3 +44,13 @@
 - KASA: demet21 koşuyor (postit 412/413, Karabağ, padişah kartları); postit-404 (0ef95ee5e) ikinci turda.
 - postit-412/413, emrelic-gun-karabag-1226, hat-yaslama borç commit'i origin'de ve KASA'ya bildirildi. Eski 26 arşivlendi.
 - Post-it: dağıtıcı en çok 2 yürütücü çalıştırır (Emre: kuyrukla, ikişer).
+
+## Gece devri 27.12 ~03:05 (bu bölüm yukarıdakilerin yerine geçer)
+- Emre (yatarken): "sabaha kadar koordinasyona devam et, postitleri çöz, antigravity ile birlikte çalış, koşuyu da devam et". Onay vermiş sayılmaz: itme/yayın onayı her oturumun kendi ekranında.
+- Genel koordinatör: MACAIR 26 ARALIK-B, bağlam %82. Yeni oturum açılırsa bu notu okur, üst düzey olur, aşağıdakileri devralır.
+- Koşu: uret_petek sürüyor (gövde 1193/2280, 02:57); takas 01:48'de 11 GB (durdurma ölçütü), şimdi 4,4 GB. Koşu oturumu local_990e5620 iniş yapar. Haftalık kullanım %15 (Pazar tavanı %79).
+- Post-it dağıtıcısı local_288ad89a (sürekli): en çok 2 çalışan yürütücü, Mac'te ağır komut yok, sabah listesi tutar.
+- Açık alt işler: forum local_6dbecf9d (F1 4fd33b1eb; SQL Emre'de), kronoloji tekrar taraması local_2880217e, #295 Sahra hatları local_a05c3991 (önce kaynak).
+- KASA'da main onayı bekleyen: 419, 425, 429, 432, 435, 453-2, 446, kıyı, kanca ayarı. 442 (5c97e4541) BİRLEŞTİRİLMESİN; düzeltme 121a0abd5 yerelde.
+- Emre'de: forum SQL; #377 "bozukluk neye benziyor"; #383 kaynak; yayın dalı (inişten sonra hatırlat: itme, Pages kaynağı, kapı adımı birlikte); UMIT ekokuma-teyit-umit-2212 49 commit'siz dosya (31'i farklı, yedeksiz); uzak makinelerde oturum arşivi elle (araç yok); LAB arşiv raporu gelmedi.
+- BORÇ (deftere işlenmedi): yayın dalı ertelemesi; HAVVA 4 oturum arşivi; UMIT 49 dosya.
