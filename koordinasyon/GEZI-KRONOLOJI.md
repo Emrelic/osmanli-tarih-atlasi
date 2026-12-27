@@ -5,7 +5,8 @@ post-it açar. Not çözme gezginin işi değildir (yürütücü: `POSTIT-ZINCIR
 
 ## Sıra ve paylaşım
 `koordinasyon/GEZI-SIRA.md` (üreten: `node arac/gezi_sira.js`): tarihî ağırlık (yer sayısı × ömür, vekil ölçü) ve Osmanlı'ya
-yakınlık; halka bölge ve çağ olarak genişler. Her makine KENDİ adının satırlarını yukarıdan aşağı, teker teker alır.
+yakınlık; halka bölge ve çağ olarak genişler. Pay BÖLGEYLEDİR (Emre, 28.12.2026; `arac/gezi_pay.js`): makine sıradaki devleti
+`node arac/gezi_devlet.js sirada <AD>` ile alır (bölge → zaman dilimi → bu listenin sırası), teker teker.
 MAC pilot: önce `osmanli`. Bir devlet bitmeden sıradakine geçilmez.
 
 ## Döngü (devlet kimliği = `gezi_madde.js` argümanı)

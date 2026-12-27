@@ -6,18 +6,12 @@
 //   node arac/gezi_devlet.js durum HAVVA           kaç devlet gezildi, kaçı kaldı
 //   node arac/gezi_devlet.js ozet                  altı makinenin payı
 //
-// Şüphe satırı veriden hesaplanır, model harcamaz; ŞÜPHEDİR, hüküm değildir. Şüpheli devletler önce gelir.
+// Şüphe satırı veriden hesaplanır, model harcamaz; ŞÜPHEDİR, hüküm değildir. Sıra: bölge → zaman dilimi →
+// koordinasyon/GEZI-SIRA.md'deki önem sırası (pay ve dilim: gezi_pay.js).
 // Yalnız data/ okur; depoya yazmaz. Çıkış: 0 tamam · 1 yanlış kullanım · 2 veri okunamadı.
 const fs = require("fs"), vm = require("vm"), path = require("path"), os = require("os");
 const KOK = path.join(__dirname, ".."), VERI = path.join(KOK, "data");
-const BOLGE = {
-  HAVVA: ["balkanlar", "orta-avrupa", "dogu-avrupa", "bati-avrupa", "kuzey-avrupa"],
-  EMRELIC: ["anadolu", "kafkasya", "iran", "mezopotamya", "suriye-filistin", "arabistan"],
-  UMIT: ["misir-sudan", "kuzey-afrika", "dogu-afrika", "bati-afrika", "orta-afrika", "guney-afrika", "sahra"],
-  KASA: ["dogu-asya", "guneydogu-asya", "okyanusya"],
-  LAB: ["kuzey-amerika", "orta-amerika", "orta-amerika-karayip", "guney-amerika", "italya", "iberya"],
-  MAC: ["guney-asya", "orta-asya", "sibirya-bozkir"],
-};
+const { BOLGE, DILIM, makine, bolgeSira, dilim } = require("./gezi_pay.js");
 const w = {}, ortam = vm.createContext({ window: w, console });
 function yukle(ad) { vm.runInContext(fs.readFileSync(path.join(VERI, ad), "utf8"), ortam); }
 function say(t) {                       // "-0026-01-16" de sıralansın
@@ -89,10 +83,10 @@ if (!["sirada", "bitti", "durum", "ozet"].includes(is) || (is !== "ozet" && !BOL
 }
 try { yukle("devletler.js"); if (!w.DEVLETLER || !w.DEVLETLER.length) throw new Error("DEVLETLER boş"); }
 catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
-const D = w.DEVLETLER, pay = k => D.filter(d => BOLGE[k].includes(d.bolge));
+const D = w.DEVLETLER, pay = k => D.filter(d => makine(d) === k);
 if (is === "ozet") {
   for (const k in BOLGE) console.log(k.padEnd(8), pay(k).length, BOLGE[k].join(", "));
-  const acik = D.filter(d => !Object.values(BOLGE).flat().includes(d.bolge));
+  const acik = D.filter(d => !makine(d));
   console.log("toplam " + D.length + " · hiçbir makineye düşmeyen " + acik.length + (acik.length ? ": " + acik.slice(0, 9).map(d => d.id + "/" + d.bolge) : ""));
 } else if (is === "bitti") {
   const gecerli = new Set(pay(kim).map(d => d.id)), yok = ek.filter(x => !gecerli.has(x));
@@ -103,11 +97,17 @@ if (is === "ozet") {
   const b = biten(kim), l = pay(kim); console.log(kim + ": " + l.filter(d => b.has(d.id)).length + "/" + l.length + " devlet gezildi");
 } else {
   let y; try { y = yerler(); } catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
-  const b = biten(kim);
+  const b = biten(kim), onem = new Map();
+  try {
+    for (const s of fs.readFileSync(path.join(KOK, "koordinasyon", "GEZI-SIRA.md"), "utf8").split("\n")) {
+      const m = /^\| (\d+) \| \w+ \| ([^ |]+) \|/.exec(s); if (m) onem.set(m[2], +m[1]);
+    }
+    if (!onem.size) throw new Error("satır yok");
+  } catch (e) { console.error("ÖLÇÜLEMEDİ: GEZI-SIRA.md: " + e.message); process.exit(2); }
   const l = pay(kim).filter(d => !b.has(d.id)).map(d => ({ d, i: incele(d, y[d.id] || y[d.harita]) }))
-    .sort((a, c) => (c.i.suphe.length > 0) - (a.i.suphe.length > 0) || !!a.i.yok - !!c.i.yok || (say(c.d.t) ?? 9e9) - (say(a.d.t) ?? 9e9));
+    .sort((a, c) => bolgeSira(a.d) - bolgeSira(c.d) || dilim(a.d) - dilim(c.d) || (onem.get(a.d.id) ?? 9e9) - (onem.get(c.d.id) ?? 9e9));
   console.log(kim + " · kalan " + l.length + " devlet, " + l.filter(x => x.i.suphe.length).length + " tanesinde veri şüphesi var");
   for (const { d, i } of l.slice(0, +ek[0] || 10))
-    console.log("\n" + d.id + " · " + d.ad + " · " + d.f + " – " + (d.t || "bitiş yazılmamış") +
+    console.log("\n[" + d.bolge + " · " + DILIM[dilim(d)] + "] " + d.id + " · " + d.ad + " · " + d.f + " – " + (d.t || "bitiş yazılmamış") +
       "\n  bak: " + (i.bak.join(" | ") || "haritada yeri yok, yalnız künyesi var: o günlerde orada kim görünüyor, haritada olmalı mı") + (i.suphe.length ? "\n  ŞÜPHE: " + i.suphe.join(" · ") : ""));
 }

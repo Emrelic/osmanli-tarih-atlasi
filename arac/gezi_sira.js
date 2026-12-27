@@ -4,11 +4,11 @@
 //   node arac/gezi_sira.js            koordinasyon/GEZI-SIRA.md'yi yeniden üretir
 //
 // DALGA = bölge halkası + çağ cezası. İçinde AĞIRLIK = haritadaki yer sayısı × log10(ömür yılı + 10).
-// Ağırlık bir VEKİLDİR, tarihî önem hükmü değildir. Makine paylaşımı sıra numarasından (6'ya bölümden kalan) gelir:
+// Ağırlık bir VEKİLDİR, tarihî önem hükmü değildir. Makine BÖLGEDEN gelir (gezi_pay.js; Emre, 28.12.2026):
 // ortak durum dosyası gerekmez, iki makine aynı devleti almaz. Yalnız data/ okur. Çıkış: 0 tamam · 2 okunamadı.
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const KOK = path.join(__dirname, ".."), VERI = path.join(KOK, "data");
-const MAKINE = ["MAC", "HAVVA", "KASA", "EMRELIC", "UMIT", "LAB"];
+const { DILIM, makine, dilim } = require("./gezi_pay.js");
 const HALKA = [["anadolu", "balkanlar"],
   ["suriye-filistin", "mezopotamya", "iran", "kafkasya", "misir-sudan", "arabistan", "kuzey-afrika", "dogu-avrupa", "orta-avrupa", "italya"],
   ["bati-avrupa", "iberya", "kuzey-avrupa", "orta-asya", "sibirya-bozkir", "guney-asya", "dogu-afrika"]];
@@ -35,7 +35,9 @@ try {
   }
   if (!w.DEVLETLER.length || !Object.keys(yerler).length) throw new Error("veri boş");
 } catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
-const l = w.DEVLETLER.map(d => {
+const paysiz = w.DEVLETLER.filter(d => !makine(d));
+if (paysiz.length) { console.error("ÖLÇÜLEMEDİ: bölgesi hiçbir makineye düşmeyen: " + paysiz.map(d => d.id + "/" + d.bolge).join(", ")); process.exit(2); }
+const l = w.DEVLETLER.filter(d => d.id !== "osmanli").map(d => {
   const f = yil(d.f), t = yil(d.t) ?? 2000;
   const p = (yerler[d.id] || yerler[d.harita] || []).filter(q => q[2] >= f && q[1] <= t);
   const yer = new Set(p.map(q => q[0])).size;
@@ -52,11 +54,11 @@ if (eksik.length) { console.error("ÖLÇÜLEMEDİ: baş listede künyesi olmayan
 const bas = x => { const i = BAS.indexOf(x.d.id); return i < 0 ? BAS.length : i; };
 // Küçükler (haritada 5'ten az yeri olan) büyüklerin arkasına: önce ağırlığı olan devletler.
 l.sort((a, b) => bas(a) - bas(b) || (a.yer < 5) - (b.yer < 5) || a.dalga - b.dalga || b.agirlik - a.agirlik);
-const satir = l.map((x, i) => "| " + (i + 1) + " | " + MAKINE[i % 6] + " | " + x.d.id + " | " + x.d.ad.replace(/\|/g, "/") +
-  " | " + x.d.f + " – " + (x.d.t || "…") + " | " + x.yer + " | " + x.dalga + " |");
+const satir = l.map((x, i) => "| " + (i + 1) + " | " + makine(x.d) + " | " + x.d.id + " | " + x.d.ad.replace(/\|/g, "/") +
+  " | " + x.d.f + " – " + (x.d.t || "…") + " | " + x.d.bolge + " | " + DILIM[dilim(x.d)] + " | " + x.yer + " | " + x.dalga + " |");
 fs.writeFileSync(path.join(KOK, "koordinasyon", "GEZI-SIRA.md"), ["# Gezi sırası (" + l.length + " devlet)", "",
-  "Üreten: `node arac/gezi_sira.js`. Her makine kendi adının satırlarını yukarıdan aşağı alır.",
+  "Üreten: `node arac/gezi_sira.js`. Bu dosya ÖNEM sırasıdır; makine kendi işini `node arac/gezi_devlet.js sirada <AD>` ile alır (bölge → zaman dilimi → bu sıra).",
   "İlk 27 satır Emre'nin baş listesidir; sonrası ağırlık sırası. Dalga: 1 Anadolu-Balkan · 2 komşu halka · 3 uzak komşu · 4 dünya (1281-1923 devletleri); +2 yalnız öncesi/sonrası, +3 İlk Çağ. Haritada 5'ten az yeri olanlar en sonda.", "",
-  "| Sıra | Makine | Kimlik | Devlet | Ömür | Yer | Dalga |", "|---|---|---|---|---|---|---|", "| 0 | MAC | osmanli | Osmanlı (pilot; madde madde) | 1281 – 1923 | … | 0 |", ...satir, ""].join("\n"));
+  "| Sıra | Makine | Kimlik | Devlet | Ömür | Bölge | Dilim | Yer | Dalga |", "|---|---|---|---|---|---|---|---|---|", "| 0 | MAC | osmanli | Osmanlı (madde madde: gezi_madde.js) | 1281 – 1923 | anadolu | 1281-1501 | … | 0 |", ...satir, ""].join("\n"));
 console.log(l.length + " devlet · 5+ yerli " + l.filter(x => x.yer >= 5).length);
 console.log(satir.slice(0, 18).join("\n"));
