@@ -13478,7 +13478,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"kudus-kralligi", ad:"Kudüs Haçlı Krallığı", tur:"krallik", bolge:"suriye-filistin",
-  f:"1099-07-15", t:"1291-07-14", baskent:"Kudüs (1099-1187) → Akkâ (1191-1291; 1229-1244 Kudüs yeniden elde)", boya_gerekli:true,
+  f:"1099-07-15", t:"1291-07-22", baskent:"Kudüs (1099-1187) → Akkâ (1191-1291; 1229-1244 Kudüs yeniden elde)", boya_gerekli:true,
   
   
   ozet:"I. Haçlı Seferi'nin 1099'da Kudüs'ü Fâtımîlerden almasıyla kurulan Latin krallığı; 1187 Hıttîn'den sonra Akkâ merkezli kıyı devletine dönüştü, 1291'de Memlükler Akkâ'yı alınca sona erdi.",
