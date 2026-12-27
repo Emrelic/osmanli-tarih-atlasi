@@ -40,5 +40,16 @@ Aşağıdakiler 1281-01-01'den beri haritada. Şüphenin dayanağı **genel bilg
 | D2 | Dönemsiz Afrika noktaları | dört örnek günde 82-83 nokta (çoğu çöl/bozkır adı: Tibesti, Hoggar, Serîr, Ogaden…); çöl sahipliği kuralıyla (CLAUDE.md, 21 Aralık) ayrıca taranmalı |
 | D3 | Somali iç bölgeleri | 1350'de onlarca nokta beyanlı boşluk; yeni künye kararı ister (#493 ile aynı türden) |
 
+## E. İkinci tur ölçümü (1420-06-01)
+
+| # | Aday | Ölçüm | Bakılacak |
+|---|---|---|---|
+| E1 | `Cenne (Djenné)` | 1420'de dönemsiz; ilk dönemi 1700 | Mali/Songhay çağında sahibi |
+| E2 | `İfe (Ile-Ife)` | 1420'de dönemsiz; ilk dönemi 1914 | İfe yönetimi için kayıt ya da beyanlı boşluk |
+| E3 | Kongo ve Büyük Göller havza noktaları (`Malebo Havuzu`, `Upemba`, `Kasai`, `Ubangi-Uele`, `Ogooué`) | 1420'de dönemsiz | beyan mı, yerel yapı mı |
+| E4 | Kronolojide kimliği hiç geçmeyen kayıtlar | dilimdeki 89'un 31'i (`olaylar*`/`kronoloji*` dosyalarında kimlik metni aranarak; madde başlığında adıyla geçiyor olabilir) | maddesiz devlet mi |
+
+D1'in ölçümü doğrulandı: dört adanın dördünde de `kur:` yok, iskâna kadar `__BOSLUK__`.
+
 ## Bakılmayan
 Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
