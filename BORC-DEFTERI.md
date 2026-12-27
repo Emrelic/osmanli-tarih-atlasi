@@ -2716,3 +2716,8 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #540 (tur4) m-009116 başlık+metni değişti: çeviri yenilenecek. m-009114 aynı olayın ikinci maddesi (mükerrer; dokunulmadı).
 - Yeni m-232940 ve değişen m-009111 / m-009123 metinleri: çeviri yenilenecek. Kimlik m-232940 öteki dallarla çakışırsa yeniden numaralanır.
 
+## BORÇ — Post-it #543 Kamboçya himayesi (27.12.2026, dal postit-tur4-kaynakli; yerel commit, itilmedi)
+- [ ] TUTARSIZLIK: Annam/Tonkin (1883/1884'ten) ve Laos (1893'ten) noktaları hâlâ `fransiz-cinhindi` (himaye eden boyası); atlasın öteki himayelerinde (Tunus, Fas, 31 `tur:"himaye"` kaydı) ve #543'te Kamboçya'da sahip himaye edilen devlet. Huế için `nguyen-hanedani` + tabi, Laos için `luang-prabang-krallik` + tabi aday (kaynakla, ayrı iş).
+- [ ] Kamboçya: 1941-1946 Tayland'ın batı illerini alışı atlasta yok; 1945 Japon dönemi yok (kaynak okunmadı). Stung Treng (ve Preah Vihear kuzeyi) 1904 öncesi Siyam/Lao olabilir, veri `kamboc-kralligi` diyor (ölçülmedi).
+- [ ] Çeviri: `fransiz-cinhindi` yeni ad dilimi «Fransız Koşinşini ve himayeleri» (arayüz dilleri) yenilenecek.
+
