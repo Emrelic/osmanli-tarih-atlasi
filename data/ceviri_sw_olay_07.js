@@ -1,6 +1,7 @@
 /* ÇEVİRİ sw · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sw","olay",{
+"OLAYLAR_T5_1000A:1233-01-01:0":{"b": ["I. Alaeddin Keykubad aliteka Kütahya kutoka kwa Himaya ya İznik", "e0b9a7f7"], "d": ["Kütahya, iliyopita tena kwa Bizanti katika machafuko ya baada ya 1182, ilirudishwa kutoka kwa Himaya ya İznik wakati wa I. Alaeddin Keykubad.", "90db8b27"]},
 "OLAYLAR_T5_1000A:1233-01-01:1":{"b": ["Bedreddin Lu'lu' sultani wa Mosul", "73268628"], "d": ["Kwa kifo cha atabeg wa mwisho wa Zengid, Bedreddin Lu'lu' alitangazwa sultani na khalifa. (Rabi' al-Awwal 631 / Desemba 1233; hapa mwaka tu ndio uliotumika.)", "182be408"]},
 "OLAYLAR_T5_1000A:1234-08-01:0":{"b": ["Waseljuk waliteka Harput", "3b9391eb"], "d": ["Jeshi la Alaeddin Keykubad lilipokea ngome ya Harput baada ya kuzingirwa kwa siku ishirini na nne; Waartuqid wa Harput walimalizika.", "1ae6c0d9"]},
 "OLAYLAR_T5_1000A:1240-07-23:0":{"b": ["II. Gıyaseddin Keyhusrev aliteka Amid", "c37c3b04"], "d": ["Sultani wa Seljuk wa Anatolia II. Gıyaseddin Keyhusrev aliteka Amid kutoka kwa Wayubi.", "f8a0cc8c"]},

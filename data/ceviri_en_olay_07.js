@@ -1,6 +1,7 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1148-01-01:0":{"b": ["Nakhchivan joined the Ildegizids", "774400cc"], "d": ["With the dissolution of the Seljuks, Nakhchivan joined the State of the Ildegizids and was their centre until 1174 (the year of joining is not specified; the beginning of the dynasty has been taken as the basis).", "9f7c001c"]},
 "OLAYLAR_T5_1000A:1149-01-01:0":{"b": ["Tikrit passed to the Begtegînids (EI2)", "a2caf5af"], "d": ["According to what TDV reports from EI2, Tikrit was under the rule of the Begtegînids between 1149 and 1190.", "d10d23e8"]},
 "OLAYLAR_T5_1000A:1150-04-30:0":{"b": ["Sultan Mas'ud gave Hilla to Salarkurd", "4bdbd034"], "d": ["After the death of the Mazyadid Ali, Sultan Mas'ud gave Hilla to his commander Salarkurd.", "059e9aeb"]},
 "OLAYLAR_T5_1000A:1152-04-08:0":{"b": ["Sultan Mas'ud died; Caliph al-Muqtafi became sole ruler in Iraq and took Hilla, Kufa and Wasit", "21192405"], "d": ["With the death of Sultan Mas'ud, Caliph al-Muqtafi li-Amr Allah established rule in Baghdad and Iraq independent of Seljuk influence; the caliph's vizier seized Hilla, and Kufa and Wasit were also taken.", "cd348b82"]},
