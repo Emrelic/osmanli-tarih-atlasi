@@ -2689,3 +2689,10 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] #535: Sibirya Geçici Hükûmeti / Siyasi Merkez için künye yok (beyanlı boşluk). İrkutsk Kızıl Ordu girişi (7.3.1920) okunmadı. Yalnız üç şehir düzeltildi; öteki Sibirya noktaları aynı kalıpta, ölçülmedi.
 - [ ] #535: Omsk günleri için hakemli monografi (Smele 1996, Şişkin) okunmadı; ОГОНБ sergi kataloğu akademik sayımı tartışmalı.
 
+## BORÇ — #537 / #532 Japon işgali (27.12.2026, dal postit-519-535-kaynakli)
+- [ ] #532: Kalgan giriş günü çelişkili (22.8.1937 FRUS 1937 III 521 / 26.8.1937 IMTFE), çıkış günü yok (Ağustos 1945). İkinci okuma yapılmadı; yazılmadı.
+- [ ] #537: Jesselton giriş 8.1.1942 (Kirby I s.223, okundu) ama bitiş günü yok (en geç 28.9.1945, AWM foto 120774, okunmadı); isg yazılmadı.
+- [ ] #537 ÖNERİ: Manila isg bitişi 1945-09-02 yerine 1945-03-03 (R.R. Smith, Triumph in the Philippines, böl. 16; EMRELIC alt ajanı okudu, ikinci okuma yapılmadı). Değiştirilmedi.
+- [ ] #537 ÖNERİ: Singapur isg bitişi 1945-09-05 (İngiliz birlikleri; Kirby V, okundu) ya da 1945-09-12 (resmî teslim); hangisinin ölçüt olduğu karar ister. Değiştirilmedi.
+- [ ] #532: Pekin bitişi 10.10.1945 yalnız Bristol katalog kaydına dayanır; monografi ile sınanmalı. Nanking (postit-537-japon dalı, 9.9.1945) ile ölçüt farkı var.
+
