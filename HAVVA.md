@@ -1,16 +1,16 @@
-# HAVVA raporu — 27.12.2026 (son) — HAVVA koordinatörü, gezi 11:00'de kapandı
-## Yapılan (yerel commit, İTİLMEDİ; denetle/paketle koşmadı; dört worktree'de commit'siz dosya yok; her dal origin/main'den 14 commit geride)
-- worktree-postit-505-grup 2b2a6610c (2 commit): Białystok, Kuressaare, Zvolen, Ruhr işgali + kronoloji
-- worktree-postit-508-grup c94d6a9e6 (1): 1871 Alman eyaletleri, 1941-46 K. İran Sovyet işgali, Bileća/Blagay
-- worktree-postit-487-amerika 6deaba78f (2): 13 Amerika/Grönland noktası, Andros sahibi
-- worktree-postit-537-japon 96be2fd0a (1): Hong Kong, Hagåtña, Nauru, Aleksandrovsk, Nanking işgali + 10 madde
-- Önceki turda 18 post-it (bu dosyanın 04:04 sürümü).
+# HAVVA raporu — 27.12.2026 15:45 (içtima) — HAVVA koordinatörü
+## Yapılan
+- Gezi: 18 post-it (04:04 sürümü). Ardından #487-#538 grupları çözüldü ya da soruya bağlandı.
+- postit-505-grup, 508-grup, 487-amerika, 537-japon origin'e itildi (Emre onayıyla, main'e değil). 487 KASA kapısında.
+- 505/508/537 yeni main (2e89e40a1) üstüne oturtuldu: Kuressaare tek kayıt, maddelere kimlik verildi.
 ## Yapılmakta / yarım
-- Yeni iş yok. Yalnız açılmış notların cevabı bekleniyor. Bulunamayan günler her dalın BORC-DEFTERI satırında.
-- ad_donem (#506/#518/#522/#528): origin/gece-demet-1227'de 6007903e6 var, main'de değil; burada ikinci kod yazılmadı, incelenmedi.
+- İtilmemiş (Emre onayı bekliyor): 505 f0f743e2a · 508 8069cc7a8 · 537 924b2338c (zincirli: 537 ⊃ 508 ⊃ 505; uzakta eski uçlar duruyor). denetle koşmadı.
+- Açılmış notlar için cevap bekleme betiği bu oturumda (boştayken çalışır).
+- Başka işe ait: ek-okuma-alman-1214 worktree'sinde commit'siz 1 dosya (bu oturum dokunmadı, incelemedi).
 ## Yapılacak
-- Dört dal: itme onayı gelince itilip KASA'ya bildirilecek. Aynı kronoloji dosyasına yazan dallar var, birleşimde çatışma olabilir.
+- Onay gelince üç dal itilecek, uç SHA'lar KASA'ya yazılacak.
 ## Emre'den beklenen
-- Dört dalın itilmesi (HAVVA ekranında onay); #532 kukla yönetim sorusu; eski 4 oturumun elle arşivi [965136] [c8dbd0] [2131e6] [b9bf55].
+- Üç dalın yeniden itilmesi (HAVVA ekranında) · KASA'daki main onayı · #532 kukla yönetim sorusu.
+- Boştaki eski HAVVA oturumlarının elle arşivi: [965136] [c8dbd0] [2131e6] [b9bf55]. "Git pull son hali" [b126bb] bu oturumun değil, incelenmedi.
 ## Ölçülemeyen
-- Haftalık token kullanımı. Başka bilgisayardaki Chrome'da donan sekme açık kalmış olabilir. Çatışma denemesi yapılmadı.
+- Haftalık token kullanımı. main'de olmayan 162 uzak dal (son 7 gün) tek tek incelenmedi.
