@@ -2881,6 +2881,15 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-565 (27.12, postit-opus-mac4):** Petriç'in Osmanlı'ya geçiş yılı için kaynak okunmadı (1374/1383 komşudan). Kavala: TDV `drama` 1383 der, atlas 1387-04-09; `kavala` maddesiyle hakemlenmeli.
 - **B-344 (27.12, postit-opus-mac4):** Decreto 8.072 (20.6.1910) okundu (camara.leg.br, planalto.gov.br): yerlilere yardım servisi kurar, egemenlik ya da toprak değişimi yazmaz. 1910-06-20 kırılması yazılmadı. KAPANDI: 37 noktanın Brezilya'ya geçişi belge günlerine bağlandı (1889-11-15: 32, 1900-12-01: 4, 1903-11-17: 1); 1226'dan sonraki ilk tam koşudan sonra 1914 yeniden ölçülecek.
 - **B-345 (27.12, postit-opus-mac4):** üç nokta 1899-10-03'ten sonra Venezuela / İngiliz Guyanası; Koşu 1226'ya yetişmedi. Akawaio ve Ye'kuana için akademik sayfa okunmadı.
+- **B-346 (27.12, postit-opus-mac4):** Batı Çölü için NMA «About Warakurna» künyeye yazıldı. Orta ve Güney Avustralya ile Pilbara-Murchison için AIATSIS/Tindale (1974) hâlâ okunmadı.
+- **B-348 (27.12, postit-opus-mac4):** 1914'te Moğolistan içinde 104, Çin'de 297, Güney Sibirya'da 115 boş hücre (0,5°) kaldı; kaynaklı nokta ister. m-348001…004 günleri teyitsiz (IBS 173 ay/yıl verir). Ölgiy'in 1912-08-20 kırılmasının maddesi yok (2s listesinde 1 yeni açık): Kobdo'nun alınışı için kaynak okunmadı.
+- **B-338 (27.12, postit-opus-mac4):** Ovambo'nun sonu 1915 (Shiweda 2005) mi 1917-02-06 (atlas) mı: Hayes 1993 okunmadı. m-027943 ve m-028200 Britannica'ya dayanıyor (yasak kaynak). Shiweda tezi web okuyucusundan alındı, PDF yarım indi.
+- **B-367 (27.12, postit-opus-mac4):** Tigri (Yeni Nehir) üçgeni 1914 için kaynak okunmadı; iki Surinam ve bir Bolivya beyan noktası hâlâ 1924-01-01'de geçiyor.
+- **B-368 (27.12, postit-opus-mac4):** 1453 Kafkasya'da binme 0; ama Karaçay/Uçkulan güneyinde üç Kabartay «dili» (~42,0-42,7° D) ve Kutaisi-Gori arasında ince dikdörtgen çizgi var. Motor işi; Koşu 1226 inince yeniden bakılacak.
+- **B-391 (27.12, postit-opus-mac4):** 1965 Suudi-Katar sınır anlaşmasının metni okunmadı.
+- **B-486 (27.12, postit-opus-mac4):** tarihli etiket (`data/yer_ad_donem.js`) altı yer için dolduruldu. Kingston, Albany, Oaxaca, Meksiko, Boise ad günleri ile Jamestown, Fort Fetterman, Quivira, Pawnee köylerinin terk günleri okunmadı. Yeni dosya pakete girmedi (`paketle topla` + damga KASA'da).
+- **B-549 (27.12, postit-opus-mac4):** Çemişgezek ve Palu'nun 1450-1457 sahibi için doğrudan tanık okunmadı (Çemişgezek Akkoyunlu: Taşkıran 2020 s. 320, Osman Bey devri). Kelkit ve Kiğı'nın Akkoyunluya dönüş yılı Erzincan'dan. Şebinkarahisar'da TDV'nin 1418-1459 Karakoyunlu cümlesi hâlâ uygulanmadı. Gümüşhane 1453'te beyanlı boşluk (#375).
+- **B-587 (27.12, postit-opus-mac4):** KÖK NEDEN: `arac/dolgu.py` B dolgusunun 201,6 km şişir-büz kapanışı iki uç nokta arasında cetvel gibi kiriş bırakıyor (1071 Artvin-Iğdır-Nahçıvan). Veriyle Kars ve Dvin dolduruldu; kiriş başka kesitlerde de çıkabilir. MOTOR İŞİ: kapanış kenarı sırta/nehre/petek kenarına yaslanmalı (`MOTOR_DOLGU_DAYAMA` kapalı duruyor); motor donuk, ayrı iş. Kars 1080-1239, Ahıska 1068-1267, Dvin 1075-1236 boş.
 
 ## BORÇ — #535 Sibirya, ikinci tur (27.12.2026, dal emrelic-postit-1227)
 - [x] #535: Semipalatinsk, Krasnoyarsk, Barnaul 1918-1920 dilimleri yazıldı.
@@ -2912,3 +2921,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-382 (28.12):** `uret_devirler.py` ölü nokta payını işgal örtüsüne katıyor; `data/devirler.js` yeniden üretilmedi (koşu zinciri). Gilf el-Kebîr ve Cebel Uveynât 1914'te beyanlı boş kaldı. Taba'nın 1882-1906 işgal kaydı yazılmadı.
 - **B-383 (28.12):** Musul güneyi kapandı. İç Hamâd'ın kuzey şeridi hâlâ beyanlı boşluk: 1914 Zor ve Dûleym sınırını veren kaynak okunmadı.
 - **B-387/388/303 (28.12):** Kariyat el-Fav çevresinde küçük bir delik kalabilir. Libya çöl noktaları 1969'dan geriye uzatılmadı (1911-1951 sahipliği ayrı kaynak ister).
+- **B-540 (27.12, dal postit-540-isa):** 63 yerin Îsâ Çelebi dilimi 28.7.1402'den 1.11.1402'ye (53 yer) ve 20.12.1402'ye (Bursa ile Karesi, 10 yer) çekildi; arası Osmanlı. AÇIK: Timurlu askerin Bursa'dan çekiliş günü, Bursa'nın Îsâ'ya geçiş günü, yerleşim bazında tanık. Eski dal `postit-540` (Bursa Timurlu) bu dalla aşıldı; birleştirilmemeli. Ön kapı koşturulmadı (Mac'te dolgu sürüyor).
+## BORÇ — #588 Cibâl 1071 (27.12.2026, dal emrelic-588-cibal)
+- [x] #588: Rey, Kazvin (21.8.1042), Kum, Kâşân (15.5.1051) → 6.5.1118 Büyük Selçuklu dilimi yazıldı.
+- [ ] #588: Tahran yazılmadı (abi merkez Rey bağını gösteren sayfa okunmadı; TDV 403). Sâve 1000-1118 beyanlı boşlukta kaldı.
+- [x] #588: Rey, Kazvin, Kum 1118-1194 Irak Selçuklu yazıldı (Küsgün s. 391).
+- [ ] #588: beyanlı boşluk kaldı: Rey 224-943, 1040-1042, 1194-1281; Kum 1194-1281; Kazvin 1194-1217, 1221-1253. TDV «Rey», «Kum», «Kazvin» bu turda açılmadı (Mac'ten 403).
+- **B-349 (27.12, postit-opus-mac4):** Yalu ve Tümen hatları (C) meiji-japonya adına yazılıydı; Kore kıyısı bu yüzden Japonya boyanıyordu, japon-kore yapıldı. KALAN: hatlar 1923-10-29'da bitiyor; 1923-1932 (Çin) ve 1932-1945 (Mançukuo) Kore hattı yok. Paektu kesimi (tartışmalı) ve aşağı Tümen (Rusya) hatsız. `d_sinirlar_asya.js`teki hatsız `...BILINMIYOR...` Kore kayıtları hâlâ meiji-japonya taşıyor (motor okumaz).
+- **B-392 (27.12, postit-opus-mac4):** BAE-Umman hattı eklendi (Natural Earth, bugünkü çizgi, BEYANLI). Antlaşma metinleri okunmadı. Medha ve Nahva küçük parçaları yazılmadı: kapalı halka hatta motorun 80 km koridoru taşar (motor işi, sınanmadı).

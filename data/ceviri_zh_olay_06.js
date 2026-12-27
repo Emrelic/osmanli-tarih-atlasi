@@ -1,6 +1,7 @@
 /* ÇEVİRİ zh · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("zh","olay",{
+"OLAYLAR_ORTACAG_ORTADOGU:1186-03-24:0":{"b": ["马利克·扎希尔·加齐被任命到阿勒颇；阿勒颇的阿尤布一支开始", "cf8bc79c"], "d": ["马利克·扎希尔·加齐被任命到阿勒颇；阿勒颇的阿尤布一支开始", "cf8bc79c"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1187-01-01:0":{"b": ["在萨拉丁夺取耶路撒冷王国大部之后，博希蒙德三世为公国取得保证。", "b3657919"], "d": ["在萨拉丁夺取耶路撒冷王国大部之后，博希蒙德三世为公国取得保证。", "b3657919"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1187-07-04:0":{"b": ["萨拉丁在哈丁歼灭十字军（战斗为1187年7月3-4日；结果日为7月4日）。", "74be7592"], "d": ["萨拉丁在哈丁歼灭十字军（战斗为1187年7月3-4日；结果日为7月4日）。", "74be7592"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1187-07-05:0":{"b": ["哈丁之后，萨拉丁攻取太巴列（提比里亚）", "b0b977e9"], "d": ["哈丁之战后，萨拉丁攻取太巴列（583/1187年）。", "5f4ba629"]},
