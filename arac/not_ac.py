@@ -80,6 +80,22 @@ def benzer(acik, gun, merkez, r):
     return cik
 
 
+HIZ_SAAT, HIZ_PAY = 2, 3   # açma hızı = çözme hızı: son 2 saatte açılan gezi notu < biten not + 3
+
+
+def hiz(acik, simdi=None):
+    """(açılan, biten): son HIZ_SAAT saatte açılan gezi notları; biten = arşive giden + 'bitti' aşamasına gelen."""
+    import datetime
+    simdi = simdi or datetime.datetime.now(datetime.timezone.utc)
+    esik = (simdi - datetime.timedelta(hours=HIZ_SAAT)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    kapali = N.gh("/issues?labels=%s&state=closed&since=%s&per_page=100" % (N.ETIKET, esik)) or []
+    gezi = lambda i: any(e.startswith("gezi:") for e in N.etiketler(i))
+    acilan = sum(1 for i in acik + kapali if gezi(i) and i.get("created_at", "") >= esik)
+    biten = sum(1 for i in kapali if (i.get("closed_at") or "") >= esik)
+    biten += sum(1 for i in acik if N.kimde(i) == "bitti" and (i.get("updated_at") or "") >= esik)
+    return acilan, biten
+
+
 def main():
     p = argparse.ArgumentParser(description="Harita gezisi: yeni post-it aç")
     p.add_argument("--kim", required=True, help="makine adı: KASA HAVVA UMIT EMRELIC LAB MAC")
@@ -102,6 +118,11 @@ def main():
         p.error("metin boş")
     acik = N.notlar()
     etiket = "gezi:" + a.kim.lower()
+    acilan, biten = hiz(acik)
+    if acilan >= biten + HIZ_PAY:
+        print("HIZ FRENİ: son %d saatte %d gezi notu açıldı, %d not bitti. Not açılmadı: bulguyu biriktir, geziye devam et; "
+              "çözüldükçe yer açılır." % (HIZ_SAAT, acilan, biten))
+        return 1
     bekleyen = sum(1 for i in acik if N.kimde(i) in ("claude", "antigravity"))
     if a.kim.upper() != "MAC" and bekleyen >= TOPLAM_UST:
         print("KUYRUK DOLU: %d not çözüm bekliyor (üst sınır %d). Not açılmadı: sorunu raporunda biriktir, çözme işine yardım et." % (bekleyen, TOPLAM_UST))
