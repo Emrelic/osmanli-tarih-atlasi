@@ -48,12 +48,15 @@ window.KOSU_DAMGA = {
   // Ⓑ DOLGU 26 Aralık 2026'da YENİDEN ÜRETİLDİ (MacAir): koşu 1224 anlık görüntüsünden, MOTOR_DOLGU_DAYAMA=1
   // (hatta dayama, arac/dolgu.py 921d491e6); gövde DEĞİŞMEDİ. 162.492 kayıt (hat-dayama 5.357), 6,1 saat, tek işçi.
   // O güne dek yayındaki dolgu koşu 1216'dan kalmaydı (DOLGU_IZI.kesit 4771). Ölçüm: denetim/MOTOR-KOK-NEDEN-1225.md.
-  no: "1224",                    // koşu kimliği kosu-1224-024916 — arayüzde "KOŞU 1224"
-  tarih: "2026-12-24",             // koşunun bittiği gün
+  // KOŞU 1226 ELLE yazıldı (MacAir, 27 Aralık 2026): ~/atlas-kosu-1226.noindex/{zaman,bayraklar,taban}.txt'ten;
+  // bayraklar 1224 ile aynı + MOTOR_DEVIR_ETIKET=1 (#376) + MOTOR_DOLGU_DAYAMA=1 (dolgu içinde, hat-dayama). Tuz 1af25fae6dac, boş önbellek ⇒ TAM İNŞA.
+  // Koşu tabanı a11b32b50 = origin/main 693126fc9 + DEVIR-ETIKET yaması; Ⓑ dolgu DUVAR aşan 0.
+  no: "1226",                    // koşu kimliği kosu-1226-210637 — arayüzde "KOŞU 1226"
+  tarih: "2026-12-27",             // koşunun bittiği gün
   makine: "MACAIR",                // koşuyu KOŞTURAN makine
-  commit: "9d57dec89",             // koşu ağacı = origin/main 9d57dec89 (24.12 02:49)
-  temel: "9d57dec89",              // koşunun girdi temeli = origin/main
-  sure: "17 sa 5 dk",              // motor 02:49→12:20 (çıkış 0) + Ⓑ dolgu 12:20→19:54 (çıkış 0, 5 işçi)
+  commit: "a11b32b50",             // koşu ağacı = origin/main 693126fc9 + devir-etiket yaması (26.12 21:06)
+  temel: "693126fc9",              // koşunun girdi temeli = origin/main
+  sure: "24 sa 46 dk",             // motor 26.12 21:06→27.12 08:01 (çıkış 0) + Ⓑ dolgu 08:01→21:52 (çıkış 0, 5 işçi)
   bayraklar: {
     yuruyus: true,                 // MOTOR_YURUYUS=1
     yuruyus_saat: 40,              // MOTOR_YURUYUS_SAAT=40
@@ -71,7 +74,9 @@ window.KOSU_DAMGA = {
     b_dolgu: true,                 // MOTOR_B_DOLGU=1 · MOTOR_DOLGU_UFUK_GUN=10 · MOTOR_DOLGU_KAPALI=1
     sinir_kisit: true,             // MOTOR_SINIR_KISIT=1
     puan_kapali: true,             // MOTOR_PUAN_KAPALI=1 · MOTOR_MO_PUAN_KAPISI=0 · MOTOR_MO_YURUYUS_GUN=5
-    enklav_kirp_km: 10             // MOTOR_ENKLAV_KIRP_KM=10
+    enklav_kirp_km: 10,            // MOTOR_ENKLAV_KIRP_KM=10
+    devir_etiket: true,            // MOTOR_DEVIR_ETIKET=1 (KOŞU 1226'dan itibaren)
+    dolgu_dayama: true             // MOTOR_DOLGU_DAYAMA=1
   },
   // Koşu günlüğü: SINIR-KISIT hata 0 · Ⓑ dolgu çakışma 0 · sessiz yutma 0 · yalıtılan hata 0.
   denetim: "denetim/DEGISMEZ-0086-kor-defter.json"
