@@ -12583,13 +12583,13 @@ window.DEVLETLER = [
 },
 // ── ONCE1281-ANADOLU (birleştiren KUNYE-1945-0930, 30 Eylül 2026) ──
 { id:"danismendli", ad:"Dânişmendliler", tur:"beylik", bolge:"anadolu",
-  f:"1071-01-01", t:"1178-10-25", baskent:"Sivas / Niksar → Kayseri; Malatya kolu: Malatya", boya_gerekli:true,
-  ic_not_f:"TDV hicrî 464 / milâdî 1071 verir, gün yok ⇒ 1071-01-01 (kaynak yıl verir). DİKKAT: fetih Malazgirt'ten (26 Ağustos 1071) SONRADIR; 01-01 ölçüm değil hassasiyet işaretidir. TDV başlığı da '1071-1178' der.",
+  f:"1071-08-26", t:"1178-10-25", baskent:"Sivas / Niksar → Kayseri; Malatya kolu: Malatya", boya_gerekli:true,
+  ic_not_f:"postit #566: 1071-01-01 -> 1071-08-26 (Malazgirt alt sınırı; fetih Malazgirt'ten 26 Ağustos 1071 sonradır, ayrıca TDV'nin verdiği H. 464 yılı 29 Eylül 1071'de başlar; kesinlik yıl / alt-sınır, gün iddiası değildir). TDV danismendliler 464/1071, İsmail Turan (ESOSDER 20/79, 2021, s. 1454, 1456) Malazgirt sonrası fetih ve 1080 rivayetini anar.",
   ic_not_t:"Gün TDV'de açık: 'Nihayet 25 Ekim 1178’de Malatya’yı zapteden II. Kılıcarslan Dânişmendliler’in bu şubesini de ortadan kaldırdı.' [TDV: danismendliler] Künye dış zarfı Malatya kolunun sonudur; Sivas kolu 1175 yazında bitti (kronolojide).",
   ozet:"Malazgirt sonrası Dânişmend Gazi'nin Sivas'ta kurduğu Türkmen hânedanı; Emîr Gazi devrinde (1124-1134) Anadolu'nun en güçlü devleti oldu. 1143'ten sonra Sivas, Malatya ve Kayseri kollarına bölündü; II. Kılıcarslan Sivas kolunu 1175'te, Malatya kolunu 25 Ekim 1178'de ortadan kaldırdı.",
-  kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER, Abdülkerim Özaydın, 1993) — gövde okundu, HTTP 200",
+  kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER, Abdülkerim Özaydın, 1993) — gövde okundu, HTTP 200 · İsmail Turan, ESOSDER 20/79 (Temmuz 2021), s. 1454, 1456 (https://dergipark.org.tr/en/download/article-file/1398327)",
   kronoloji:[
-    { kimlik:"m-022079", odak_yer:["Sivas"], t:"1071-01-01", tur:"kurulus", b:"Dânişmend Gazi, Malazgirt sonrası kendisine iktâ edilen Sivas'ı fethederek hânedanın çekirdeğini kurdu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (464/1071; ay-gün yok)", kaynak:"TDV: danismendliler" },
+    { kimlik:"m-022079", odak_yer:["Sivas"], t:"1071-08-26", tur:"kurulus", b:"Dânişmend Gazi, Malazgirt sonrası kendisine iktâ edilen Sivas'ı fethederek hânedanın çekirdeğini kurdu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (464/1071; ay-gün yok); #566: t 1071-01-01 -> 1071-08-26 (Malazgirt alt sınırı)", kaynak:"TDV: danismendliler · İsmail Turan, ESOSDER 20/79 (2021), s. 1454, 1456 (https://dergipark.org.tr/en/download/article-file/1398327)" },
     { kimlik:"m-022324", odak_yer:["Malatya"], t:"1102-09-18", tur:"toprak-kazanc", b:"Süryânî askerler kapıları açarak Malatya'yı Gümüştegin Gazi'ye teslim etti", kaynak:"TDV: danismendliler: 'şehri Gümüştegin’e teslim ettiler (18 Eylül 1102)'" },
     { kimlik:"m-022566", odak_yer:["Kayseri","Malatya","Sivas"], t:"1143-12-06", tur:"bolunme", b:"Melik Muhammed Kayseri'de öldü; hânedan Sivas, Malatya ve Kayseri olmak üzere üç kola ayrıldı", kaynak:"TDV: danismendliler (gün Süryânî Mikhail'e göre; İbnü'l-Kalânisî 536, İbnü'l-Esîr 537 der — kaynaklar ayrışıyor)" },
     { kimlik:"m-022768", odak_yer:["Niksar","Tokat","Sivas"], t:"1175-01-01", tur:"toprak-kayip", b:"II. Kılıcarslan Sivas, Niksar, Tokat ve öteki Dânişmendli topraklarını zaptetti; Sivas kolu sona erdi (1175 yazı)", kaynak:"TDV: danismendliler: '1175 yazında zaptetti' — ay: yaz, gün yok" },
