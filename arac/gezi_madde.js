@@ -10,8 +10,8 @@
 const fs = require("fs"), vm = require("vm"), path = require("path"), os = require("os");
 const VERI = path.join(__dirname, "..", "data"), SITE = "https://kronoatlas.com/";
 const [is, devlet, ek] = process.argv.slice(2);
-if (!["sirada", "bitti", "durum"].includes(is) || !devlet) {
-  console.error("kullanım: sirada|bitti|durum <devlet-kimliği> [n | t#n]"); process.exit(1);
+if (!["sirada", "bitti", "durum", "tekrar"].includes(is) || !devlet) {
+  console.error("kullanım: sirada|bitti|durum|tekrar <devlet-kimliği> [n | t#n]"); process.exit(1);
 }
 const w = {}, ortam = vm.createContext({ window: w, console });
 const yukle = ad => vm.runInContext(fs.readFileSync(path.join(VERI, ad), "utf8"), ortam);
@@ -42,7 +42,24 @@ for (const m of l) m.k = m.t + "#" + (gunSayac[m.t] = (gunSayac[m.t] ?? 0) + 1);
 const defter = path.join(os.homedir(), ".atlas-gezi-madde-" + devlet + ".txt");
 let son = ""; try { son = fs.readFileSync(defter, "utf8").trim(); } catch (e) {}
 const i = l.findIndex(m => m.k === son), bas = i + 1;
-if (is === "bitti") {
+if (is === "tekrar") {
+  // MÜKERRER ADAYI: 400 gün içinde sözcüklerinin yarıdan çoğu ortak iki madde, ya da aynı uzun cümle iki maddede. Aday; hüküm değil.
+  const duz = s => String(s || "").toLocaleLowerCase("tr").replace(/[^\p{L}\p{N} ]+/gu, " ").replace(/\s+/g, " ").trim();
+  const kume = l.map(m => new Set(duz(m.b).split(" ").filter(x => x.length > 2)));
+  const cift = [], cumle = new Map();
+  for (let a = 0; a < l.length; a++) for (let c = a + 1; c < l.length && say(l[c].t) - say(l[a].t) <= 372; c++) {
+    const ortak = [...kume[a]].filter(x => kume[c].has(x)).length, tum = kume[a].size + kume[c].size - ortak;
+    if (ortak >= 3 && ortak / tum >= 0.5) cift.push(l[a].k + " ~ " + l[c].k + "\n  " + l[a].b + "\n  " + l[c].b);
+  }
+  for (const m of l) for (const s of String(m.d || "").split(/(?<=[.!?])\s+/)) {
+    const a = duz(s); if (a.length > 70) (cumle.get(a) || cumle.set(a, new Set()).get(a)).add(m.k);
+  }
+  const yinelenen = [...cumle].filter(x => x[1].size > 1);
+  console.log(devlet + ": " + cift.length + " benzer madde çifti · " + yinelenen.length + " yinelenen cümle");
+  const n = +ek || 30;
+  console.log(cift.slice(0, n).join("\n"));
+  console.log(yinelenen.slice(0, n).map(x => [...x[1]].join(" ") + "\n  " + x[0].slice(0, 160)).join("\n"));
+} else if (is === "bitti") {
   if (!l.some(m => m.k === ek)) { console.error("böyle madde yok: " + ek); process.exit(1); }
   fs.writeFileSync(defter, ek + "\n"); console.log("gezildi: " + (l.findIndex(m => m.k === ek) + 1) + "/" + l.length);
 } else if (is === "durum") {

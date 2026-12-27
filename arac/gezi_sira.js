@@ -43,13 +43,20 @@ const l = w.DEVLETLER.map(d => {
   const cag = t >= 1281 && f <= 1923 ? 0 : t < 600 ? 3 : 2;
   return { d, yer, dalga: d.id === "osmanli" ? 0 : 1 + halka + cag, agirlik: yer * Math.log10(Math.max(0, t - f) + 10) };
 });
+// EMRE'NİN BAŞ LİSTESİ (27.12.2026): büyük devletler bu sırayla, her birinin ardılları yanında; sonra ağırlık sırası.
+const BAS = ["bizans", "rusya", "rusya-gecici-hukumet", "sovyet-rusya", "safevi", "kacar", "iran", "habsburg", "avusturya-cumhuriyet",
+  "venedik", "macaristan", "macaristan-habsburg", "macaristan-naiplik", "memluk", "polonya-erken", "lehistan", "polonya",
+  "turkiye-cumhuriyeti", "almanya", "prusya", "cekoslovakya", "yunanistan", "ingiltere", "belcika", "fransa", "fransa-cumhuriyet", "ispanya"];
+const eksik = BAS.filter(k => !l.some(x => x.d.id === k));
+if (eksik.length) { console.error("ÖLÇÜLEMEDİ: baş listede künyesi olmayan: " + eksik.join(", ")); process.exit(2); }
+const bas = x => { const i = BAS.indexOf(x.d.id); return i < 0 ? BAS.length : i; };
 // Küçükler (haritada 5'ten az yeri olan) büyüklerin arkasına: önce ağırlığı olan devletler.
-l.sort((a, b) => (a.d.id !== "osmanli") - (b.d.id !== "osmanli") || (a.yer < 5) - (b.yer < 5) || a.dalga - b.dalga || b.agirlik - a.agirlik);
+l.sort((a, b) => bas(a) - bas(b) || (a.yer < 5) - (b.yer < 5) || a.dalga - b.dalga || b.agirlik - a.agirlik);
 const satir = l.map((x, i) => "| " + (i + 1) + " | " + MAKINE[i % 6] + " | " + x.d.id + " | " + x.d.ad.replace(/\|/g, "/") +
   " | " + x.d.f + " – " + (x.d.t || "…") + " | " + x.yer + " | " + x.dalga + " |");
 fs.writeFileSync(path.join(KOK, "koordinasyon", "GEZI-SIRA.md"), ["# Gezi sırası (" + l.length + " devlet)", "",
   "Üreten: `node arac/gezi_sira.js`. Her makine kendi adının satırlarını yukarıdan aşağı alır.",
-  "Dalga: 1 Anadolu-Balkan · 2 komşu halka · 3 uzak komşu · 4 dünya (1281-1923 devletleri); +2 yalnız öncesi/sonrası, +3 İlk Çağ. Haritada 5'ten az yeri olanlar en sonda.", "",
+  "İlk 27 satır Emre'nin baş listesidir; sonrası ağırlık sırası. Dalga: 1 Anadolu-Balkan · 2 komşu halka · 3 uzak komşu · 4 dünya (1281-1923 devletleri); +2 yalnız öncesi/sonrası, +3 İlk Çağ. Haritada 5'ten az yeri olanlar en sonda.", "",
   "| Sıra | Makine | Kimlik | Devlet | Ömür | Yer | Dalga |", "|---|---|---|---|---|---|---|", "| 0 | MAC | osmanli | Osmanlı (pilot; madde madde) | 1281 – 1923 | … | 0 |", ...satir, ""].join("\n"));
 console.log(l.length + " devlet · 5+ yerli " + l.filter(x => x.yer >= 5).length);
 console.log(satir.slice(0, 18).join("\n"));
