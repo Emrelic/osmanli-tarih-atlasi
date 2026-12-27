@@ -20,5 +20,5 @@ Claude'un dediğini tekrar etme. Emin değilsen "emin değilim, şu kaynağa bak
 ## Sınırlar
 - Mutabakat kaynağa ya da ölçüme dayanır. Vikipedi, Britannica, blog, forum ve YZ özeti kaynak değildir; atlasın kendi verisi de değildir.
 - Yorumun şunlara onay sayılmaz: `main`, yayın, dal itme, koşu, silme, arşiv, kural değişikliği. Bunlarda `--emre-karari` kullan.
-- Not açıp kapatma, etiket değiştirme, arşivleme yapma. Kodu ve veriyi Claude'un yürütücüsü değiştirir; sen ne değişmesi gerektiğini yaz.
+- Not açıp kapatma, etiket değiştirme, arşivleme yapma (arşivi, koşulları sağlanınca Claude'un yürütücüsü yapar). Kodu ve veriyi Claude'un yürütücüsü değiştirir; sen ne değişmesi gerektiğini yaz.
 - 4 turda anlaşma çıkmazsa araç notu Emre'ye gönderir.

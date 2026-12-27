@@ -1,0 +1,55 @@
+// MADDE MADDE HARİTA GEZİSİ — kronolojiyi sırayla yürür (Emre, 27 Aralık 2026).
+//
+//   node arac/gezi_madde.js sirada <devlet> [10]   sıradaki maddeler: tarih, başlık, detay, sitede açan bağlantı
+//   node arac/gezi_madde.js bitti <devlet> <t#n>   o maddeye KADAR (kendisi dahil) gezildi diye yaz
+//   node arac/gezi_madde.js durum <devlet>
+//
+// <devlet> = data/devletler.js kimliği; `osmanli` data/olaylar*.js maddelerini okur (atlasın çekirdeği).
+// İlerleme bu makinede ~/.atlas-gezi-madde-<devlet>.txt dosyasında (depoya yazılmaz). Model harcamaz.
+// Çıkış: 0 tamam · 1 yanlış kullanım · 2 veri okunamadı · 3 madde kalmadı.
+const fs = require("fs"), vm = require("vm"), path = require("path"), os = require("os");
+const VERI = path.join(__dirname, "..", "data"), SITE = "https://kronoatlas.com/";
+const [is, devlet, ek] = process.argv.slice(2);
+if (!["sirada", "bitti", "durum"].includes(is) || !devlet) {
+  console.error("kullanım: sirada|bitti|durum <devlet-kimliği> [n | t#n]"); process.exit(1);
+}
+const w = {}, ortam = vm.createContext({ window: w, console });
+const yukle = ad => vm.runInContext(fs.readFileSync(path.join(VERI, ad), "utf8"), ortam);
+const say = t => { const m = /^(-?\d+)-(\d\d)-(\d\d)/.exec(t || ""); return m ? +m[1] * 372 + +m[2] * 31 + +m[3] : 0; };
+let l = [];
+try {
+  if (devlet === "osmanli") {
+    for (const ad of fs.readdirSync(VERI).filter(a => /^olaylar.*\.js$/.test(a)).sort()) yukle(ad);
+    for (const dizi of Object.keys(w).filter(k => /^OLAYLAR/.test(k) && Array.isArray(w[k]))) {
+      const sayac = {};
+      for (const m of w[dizi]) {
+        if (!m || !m.t || !m.b || say(m.t) < say("1281-01-01") || say(m.t) > say("1923-10-29") || /ARKEOLOJI/.test(dizi)) continue;   // Osmanlı çekirdeği 1281-1923
+        const n = (sayac[m.t] = (sayac[m.t] ?? -1) + 1);
+        l.push({ t: m.t, b: m.b, d: m.d, bag: "?madde=" + dizi + ":" + m.t + ":" + n + "&gun=" + m.t });
+      }
+    }
+  } else {
+    yukle("devletler.js");
+    const d = w.DEVLETLER.find(x => x.id === devlet);
+    if (!d) { console.error("devlet yok: " + devlet); process.exit(1); }
+    l = (d.kronoloji || []).filter(m => m && m.t && m.b).map(m => ({ t: m.t, b: m.b, d: m.d, bag: "?gun=" + m.t }));
+  }
+} catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
+if (!l.length) { console.error("ÖLÇÜLEMEDİ: madde okunamadı (" + devlet + ")"); process.exit(2); }
+l.sort((a, c) => say(a.t) - say(c.t) || (a.b < c.b ? -1 : 1));
+const gunSayac = {};
+for (const m of l) m.k = m.t + "#" + (gunSayac[m.t] = (gunSayac[m.t] ?? 0) + 1);
+const defter = path.join(os.homedir(), ".atlas-gezi-madde-" + devlet + ".txt");
+let son = ""; try { son = fs.readFileSync(defter, "utf8").trim(); } catch (e) {}
+const i = l.findIndex(m => m.k === son), bas = i + 1;
+if (is === "bitti") {
+  if (!l.some(m => m.k === ek)) { console.error("böyle madde yok: " + ek); process.exit(1); }
+  fs.writeFileSync(defter, ek + "\n"); console.log("gezildi: " + (l.findIndex(m => m.k === ek) + 1) + "/" + l.length);
+} else if (is === "durum") {
+  console.log(devlet + ": " + bas + "/" + l.length + " madde gezildi" + (son ? " · son " + son : ""));
+} else {
+  if (bas >= l.length) { console.log("madde kalmadı"); process.exit(3); }
+  console.log(devlet + " · " + bas + "/" + l.length + " gezildi");
+  for (const m of l.slice(bas, bas + (+ek || 10)))
+    console.log("\n" + m.k + " · " + m.b + "\n  " + String(m.d || "(detay yok)").replace(/\s+/g, " ").slice(0, 500) + "\n  " + SITE + m.bag);
+}
