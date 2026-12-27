@@ -1403,6 +1403,32 @@ function _himayeler(t) {
   }
   return _himayeListe.filter(function (h) { return h.fi <= t && t < h.ti; });
 }
+// Post-it #547: motor çıktısındaki iplik gövdeler (7-8 köşeli, ~1,5 km enli, 100 km
+// boylu şeritler ve tarak dişleri) 5-7 px hatla çevrilince kalın çubuk ve yelpaze
+// oluyordu. YALNIZ himaye hattı için süzülür; dolgu ve sınır verisi değişmez.
+function _himayeHalka(r) {
+  if (_kenarEnKm(r) < 2) return null;
+  var p = r.slice(0, -1);
+  function km(a, b) {
+    var dx = (a[0] - b[0]) * Math.cos(a[1] * Math.PI / 180), dy = a[1] - b[1];
+    return Math.sqrt(dx * dx + dy * dy) * 111.32;
+  }
+  for (var i = 0; i < p.length; i++) {
+    for (var k = Math.min(8, p.length - 3); k >= 2; k--) {
+      var j = (i + k) % p.length, ag = km(p[i], p[j]);
+      if (ag > 4) continue;                     // diş dibi dar
+      var dis = [], yol = 0;
+      for (var m = 0; m <= k; m++) dis.push(p[(i + m) % p.length]);
+      for (var n = 1; n <= k; n++) yol += km(dis[n - 1], dis[n]);
+      if (yol < 30 || yol < 5 * ag || _kenarEnKm(dis.concat([p[i]])) > 2.5) continue;
+      if (j > i) p.splice(i + 1, k - 1);
+      else { p = p.slice(j, i + 1); i = -1; }   // diş dizi başından taşıyor
+      break;
+    }
+  }
+  p.push(p[0]);
+  return p.length >= 4 ? p : null;
+}
 function himayeHatGuncelle(veri) {
   var kaynak = harita.getSource("himaye-hat");
   if (!kaynak || !window.polygonClipping || _himayeGun === null) return;
@@ -1425,7 +1451,8 @@ function himayeHatGuncelle(veri) {
   var fs = Object.keys(gruplar).map(function (ust) {
     var yerel = gruplar[ust].map(function (id) { return govde[id]; });
     // YALNIZ dış halka: iç boşluklar (enklav, boyasız bozkır) kalın hatla çevrilmez.
-    var birlesim = _kenarBirlestir(yerel).map(function (p) { return [p[0]]; });
+    var birlesim = _kenarBirlestir(yerel).map(function (p) { return _himayeHalka(p[0]); })
+      .filter(Boolean).map(function (r) { return [r]; });
     var ix = _cDevletIx()[ust];
     var r = _DEVLET_RENK[ust] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
     return { type: "Feature", properties: { id: ust, renk: koyuTon(r, 0.35) },
