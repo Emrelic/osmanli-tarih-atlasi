@@ -579,25 +579,47 @@ def k_agy_yanit(a):
     son_yaz(i, "emre")
 
 
-AGY = "agy"      # Antigravity'nin sahiplik kimliği: `oturum:agy`
+AGY = "agy"      # Antigravity'nin sahiplik kimliği: `oturum:agy` (Mac); kendi Antigravity'si olan makinede `oturum:agy-<ad>`
+# Kendi döngüsünü kendi yürüten makineler (Emre 27.12: "her bilgisayar kendi açtığını kendi çözsün"). Bu makinelerin
+# `gezi:<ad>` notlarını başka makinenin yürütücüsü ve Antigravity'si almaz. Makine eklenince ad buraya yazılır.
+AYRIK_MAKINELER = ("havva",)
+
+
+def makine_alani(i, makine=None):
+    """Bu not bu makinenin alanında mı? Ayrık makine yalnız kendi gezi notlarına, ötekiler ayrık olmayan notlara bakar."""
+    ad = (makine or "").strip().lower()
+    e = etiketler(i)
+    if ad in AYRIK_MAKINELER:
+        return "gezi:" + ad in e
+    return not any("gezi:" + m in e for m in AYRIK_MAKINELER)
+
+
+def agy_kimligi(makine=None):
+    ad = (makine or "").strip().lower()
+    return AGY + "-" + ad if ad in AYRIK_MAKINELER else AGY
 
 
 def k_agy_al(a):
     """Antigravity ÇÖZMEK için not alır (Emre 27.12): aynı anda 1 not; yalnız sırası Claude'da olan sahipsiz not."""
     hepsi = notlar()
-    benim = [i for i in hepsi if OTURUM + AGY in sahip_etiketleri(i)]
+    kimlik = agy_kimligi(a.makine)
+    benim = [i for i in hepsi if OTURUM + kimlik in sahip_etiketleri(i)]
     if benim:
         no = benim[0]["number"]
         print("Elinde zaten #%d var: önce onu `agy-coz` ile teslim et." % no)
         return k_oku(argparse.Namespace(no=no))
     aday = [gh("/issues/%d" % a.no)] if a.no else sahip_sirasi([i for i in hepsi if sahip_ister(i)])
     for i in aday:
+        if not makine_alani(i, a.makine):
+            if a.no:
+                print("#%d başka makinenin alanında." % i["number"])
+            continue
         if kimde(i) != "claude" or (sahip_etiketleri(i) and not uyuyor(i)):
             print("#%d alınamaz (sahipli ya da sırası başkasında)." % i["number"])
             continue
-        if almaya_calis(i, AGY):
+        if almaya_calis(i, kimlik):
             gh("/issues/%d/labels" % i["number"], "POST", {"labels": [BAKAN + "antigravity"]}, yazma=True)
-            print("ALINDI #%d · oturum:%s\n" % (i["number"], AGY))
+            print("ALINDI #%d · oturum:%s\n" % (i["number"], kimlik))
             return k_oku(argparse.Namespace(no=i["number"]))
     print("Alınacak not yok.")
     return BOS_YOK
@@ -611,19 +633,20 @@ def k_agy_coz(a):
         raise ValueError("yanıt dosyası boş")
     kanit_iste(metin)
     i = gh("/issues/%d" % a.no)
-    if OTURUM + AGY not in sahip_etiketleri(i):
+    kimlik = agy_kimligi(a.makine)
+    if OTURUM + kimlik not in sahip_etiketleri(i):
         raise ValueError("#%d sende değil; önce `agy-al`" % a.no)
     c = gh("/issues/%d/comments" % a.no, "POST", {"body": AGY_ONEK + "ÇÖZÜM (Claude denetlesin): " + metin}, yazma=True)
     print("yazıldı:", c["html_url"])
     etiket_sil(a.no, MUTABIK)
     son_yaz(i, "emre")
-    etiket_sil(a.no, OTURUM + AGY)
+    etiket_sil(a.no, OTURUM + kimlik)
 
 
 def k_agy_sira(a):
     while True:
         try:
-            l = sorted((i for i in notlar() if kimde(i) == "antigravity"),
+            l = sorted((i for i in notlar() if kimde(i) == "antigravity" and makine_alani(i, a.makine)),
                        key=lambda i: i.get("updated_at") or "")
             if l:
                 for i in l:
@@ -707,7 +730,8 @@ def k_is_bekle(a):
             yeni = []
             ust = SIKISIK_UST if donanim_sikisik() else GRUP_UST
             if not a.yalniz_cevap and len(canli) < ust:
-                yeni = [i for i in sahip_sirasi([i for i in hepsi if sahip_ister(i, a.model)]) if i not in benim]
+                yeni = [i for i in sahip_sirasi([i for i in hepsi if sahip_ister(i, a.model) and makine_alani(i, a.makine)])
+                        if i not in benim]
                 if a.makine:     # önce bu makinenin açtığı gezi notları; bitince ötekiler (sıralama kararlı)
                     benim_gezi = "gezi:" + a.makine.lower()
                     yeni.sort(key=lambda i: benim_gezi not in etiketler(i))
@@ -1032,10 +1056,12 @@ def main():
     g = s.add_mutually_exclusive_group()
     g.add_argument("--mutabik", action="store_true"); g.add_argument("--emre-karari", action="store_true")
     s.set_defaults(f=k_agy_yanit)
-    s = alt.add_parser("agy-al"); s.add_argument("no", type=int, nargs="?"); s.set_defaults(f=k_agy_al)
+    s = alt.add_parser("agy-al"); s.add_argument("no", type=int, nargs="?"); s.add_argument("--makine")
+    s.set_defaults(f=k_agy_al)
     s = alt.add_parser("agy-coz"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
+    s.add_argument("--makine")
     s.set_defaults(f=k_agy_coz)
-    s = alt.add_parser("agy-sira"); s.add_argument("--bekle", action="store_true")
+    s = alt.add_parser("agy-sira"); s.add_argument("--bekle", action="store_true"); s.add_argument("--makine")
     s.add_argument("--aralik", type=int, default=120); s.set_defaults(f=k_agy_sira)
     s = alt.add_parser("zincir"); s.set_defaults(f=k_zincir)
     s = alt.add_parser("is-bekle"); s.add_argument("--kim"); s.add_argument("--aralik", type=int, default=120)
