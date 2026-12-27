@@ -1056,7 +1056,7 @@ Ceviri.ekle("az","devlet",{
 "karpat-ukrayna":["Karpat Ukraynası", "50030a67"],
 "kars-vanand-kralligi":["Qars (Vanand) Erməni Krallığı", "ad1fa944"],
 "kartaca":["Karfagen (Pun) Dövləti", "518a1405"],
-"kartli-kralligi":["Kartli Krallığı (1762-dən Kartli-Kaxeti)", "fdd8914c"],
+"kartli-kralligi":["Kartli çarlığı", "9cd011a1"],
 "karya-hekatomnid":["Kariya Hekatomnid Satrap-Sülaləsi", "80061fe5"],
 "kasance":["Kasanje (Kasance) Krallığı", "ce2c2c5a"],
 "kasgar-shule":["Kaşqar (Shule) Krallığı", "2c8f5b1e"],

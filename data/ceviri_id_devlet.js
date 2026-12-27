@@ -1056,7 +1056,7 @@ Ceviri.ekle("id","devlet",{
 "karpat-ukrayna":["Ukraina Karpatia", "50030a67"],
 "kars-vanand-kralligi":["Kerajaan Armenia Kars (Vanand)", "ad1fa944"],
 "kartaca":["Negara Kartago (Punik)", "518a1405"],
-"kartli-kralligi":["Kerajaan Kartli (dari 1762 Kartli-Kakheti)", "fdd8914c"],
+"kartli-kralligi":["Kerajaan Kartli", "9cd011a1"],
 "karya-hekatomnid":["Dinasti Satrap Hekatomnid Caria", "80061fe5"],
 "kasance":["Kerajaan Kasanje", "ce2c2c5a"],
 "kasgar-shule":["Kerajaan Kashgar (Shule)", "2c8f5b1e"],

@@ -1,6 +1,10 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1127-01-01:1":{"b": ["ʿImād al-Dīn Zengī atabeg of Mosul (Zengids)", "ba79276b"], "d": ["The Iraqi Seljuk sultan Mahmud granted Mosul as an iqta to ʿImād al-Dīn Zengī; the Atabegate of Mosul was founded.", "a1929772"]},
+"OLAYLAR_T5_1000A:1134-01-01:0":{"b": ["Kayseri under Danishmendid rule — a dated attestation in the source", "3b9b8604"], "d": ["The source shows the city of Kayseri under the administration of the Danishmendids at this date; earlier ownership is not dated in the source (the map shows the period before this date as blank).", "f0b31cab"]},
+"OLAYLAR_T5_1000A:1142-01-01:0":{"b": ["Kemah under Mengujekid (Mengücekoğulları) rule — a dated attestation in the source", "d86927c6"], "d": ["The source shows the city of Kemah under the administration of the Mengujekids (Mengücekoğulları) at this date; earlier ownership is not dated in the source (the map shows the period before this date as blank).", "b70a409d"]},
+"OLAYLAR_T5_1000A:1144-01-01:0":{"b": ["Sultan Mesud took Elbistan", "825e2c56"], "d": ["Mesud I seized Elbistan and Ceyhan from ʿAyn al-Dawla and appointed his son Kılıcarslan as malik.", "d69cdacb"]},
 "OLAYLAR_T5_1000A:1148-01-01:0":{"b": ["Nakhchivan joined the Ildegizids", "774400cc"], "d": ["With the dissolution of the Seljuks, Nakhchivan joined the State of the Ildegizids and was their centre until 1174 (the year of joining is not specified; the beginning of the dynasty has been taken as the basis).", "9f7c001c"]},
 "OLAYLAR_T5_1000A:1149-01-01:0":{"b": ["Tikrit passed to the Begtegînids (EI2)", "a2caf5af"], "d": ["According to what TDV reports from EI2, Tikrit was under the rule of the Begtegînids between 1149 and 1190.", "d10d23e8"]},
 "OLAYLAR_T5_1000A:1150-04-30:0":{"b": ["Sultan Mas'ud gave Hilla to Salarkurd", "4bdbd034"], "d": ["After the death of the Mazyadid Ali, Sultan Mas'ud gave Hilla to his commander Salarkurd.", "059e9aeb"]},

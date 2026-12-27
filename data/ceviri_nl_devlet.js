@@ -1056,7 +1056,7 @@ Ceviri.ekle("nl","devlet",{
 "karpat-ukrayna":["Karpato-Oekraïne", "50030a67"],
 "kars-vanand-kralligi":["Armeens Koninkrijk Kars (Vanand)", "ad1fa944"],
 "kartaca":["Karthaagse (Punische) staat", "518a1405"],
-"kartli-kralligi":["Koninkrijk Kartli (vanaf 1762 Kartli-Kachetië)", "fdd8914c"],
+"kartli-kralligi":["Koninkrijk Kartli", "9cd011a1"],
 "karya-hekatomnid":["Satrapendynastie der Hekatomniden van Karië", "80061fe5"],
 "kasance":["Koninkrijk Kasanje", "ce2c2c5a"],
 "kasgar-shule":["Koninkrijk Kashgar (Shule)", "2c8f5b1e"],

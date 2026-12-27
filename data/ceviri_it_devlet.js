@@ -1056,7 +1056,7 @@ Ceviri.ekle("it","devlet",{
 "karpat-ukrayna":["Rutenia subcarpatica", "50030a67"],
 "kars-vanand-kralligi":["Regno armeno di Kars (Vanand)", "ad1fa944"],
 "kartaca":["Stato di Cartagine (punico)", "518a1405"],
-"kartli-kralligi":["Regno di Kartli (dal 1762 Kartli-Cachezia)", "fdd8914c"],
+"kartli-kralligi":["Regno di Cartalia", "9cd011a1"],
 "karya-hekatomnid":["Dinastia satrapica ecatomnide di Caria", "80061fe5"],
 "kasance":["Regno di Kasanje", "ce2c2c5a"],
 "kasgar-shule":["Regno di Kashgar (Shule)", "2c8f5b1e"],

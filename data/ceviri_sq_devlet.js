@@ -1056,7 +1056,7 @@ Ceviri.ekle("sq","devlet",{
 "karpat-ukrayna":["Ukraina Karpatike", "50030a67"],
 "kars-vanand-kralligi":["Mbretëria Armene e Karsit (Vanandit)", "ad1fa944"],
 "kartaca":["Shteti Kartagjenas (Punik)", "518a1405"],
-"kartli-kralligi":["Mbretëria e Kartlisë (nga 1762 Kartli-Kaheti)", "fdd8914c"],
+"kartli-kralligi":["Mbretëria e Kartlisë", "9cd011a1"],
 "karya-hekatomnid":["Satrapia dinastike Hekatomnide e Karisë", "80061fe5"],
 "kasance":["Mbretëria Kasanje", "ce2c2c5a"],
 "kasgar-shule":["Mbretëria Kashgar (Shule)", "2c8f5b1e"],
