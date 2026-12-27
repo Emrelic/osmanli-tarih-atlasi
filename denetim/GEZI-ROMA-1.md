@@ -69,6 +69,13 @@ okunmadan gün olarak güvenilmez.
 - Veri: `bizans` `s:` 1071-01-01'de biten 37 yerleşim (Brindisi, Lecce, … ); `Bari` (41.117, 16.871) `s:` 871-02-03→1071-01-01 `bizans`,
   sonra `apulya-dukaligi`. Künye `bizans-katepanlik-italya` t = 1071-04-16 (kron: sona erdi). Fark 105 gün; Bari'nin düşüşü
   için kaynak OKUNMADI (verideki gün 16 Nisan 1071 ile `s:` t = 1 Ocak tutarsız).
+- **KAYNAK OKUNDU (yalnız Bari için, 28.12.2026 02:25):** Georgios Theotokis, *The campaigns of the Norman dukes of southern Italy
+  against Byzantium, in the years between 1071 and 1108 AD*, PhD tezi, Univ. of Glasgow, 2010 (açık erişim:
+  theses.gla.ac.uk/1884/1/2010theotokisphd.pdf). PDF s.175: «Bari's surrender on 16th April 1071 … the last Byzantine stronghold not only
+  in Apulia but in the entire Italian Peninsula»; dipnot 672 (Lupus Protospatharius s.a. 1071; Skylitzes II 722-23; Cecaumenos 66-7):
+  «Brindisi fell to the Normans shortly before Bari's capitulation». PDF s.180: «Once Bari had capitulated on the 16th April 1071».
+  Sonuç: Bari'nin `s:` t=1071-01-01'i ~105 gün erken; olması gereken 1071-04-16 (künye t ile aynı). Çift teyit YOK (tek kaynak);
+  Brindisi'nin tam günü kaynakta yok («kısa süre önce»). Öteki 36 yerleşim (Brindisi, Lecce…) için ÖLÇÜLMEDİ.
 - Yan: Katepanlığın tek yerleşim kaydı 1000-01-01→1068-01-01 (künye 975→1071).
 ## B2 — Galya İmparatorluğu haritada görünmüyor (yer etkisi: 0 yerleşim, devlet 14 yıl, Galya+Britanya+Hispania)
 - Veri: `galya-imp` (260-01-01→274-01-01, kron 4 madde) için `s:` kaydı 0. Paris, Lyon, Köln, Trier 260-274 arasında `roma-imp`/`bati-roma`
