@@ -33,13 +33,16 @@ istediği "toplam kayıp" ancak savaş penceresiyle çıkar:
 import hashlib
 import io
 import json
+import math
 import os
 import re
 import sys
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
-from shapely.geometry import shape, MultiPolygon, Polygon
+import shapely
+from shapely.affinity import scale
+from shapely.geometry import shape, box, MultiPoint, MultiPolygon, Point, Polygon
 from shapely.ops import unary_union
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -248,7 +251,49 @@ def yuvarla(g):
     return parca
 
 
-def isgalleri_uret(PETEK_GOVDE, PAR):
+def olu_nokta_payi(Y, adlar, f, g, osm, petek_g):
+    """İşgalli yerlerin arasında kalan ÖLÜ petekleri işgal gövdesine katar (post-it #382).
+
+    PETEK_GOVDE zamansızdır: 1281'de biten Memphis'in peteği 1914'te hâlâ Memphis'indir,
+    oysa motor o toprağı yaşayan komşuya vermiştir. İşgal örtüsü yalnız adı geçen yerlerin
+    peteklerinden kurulunca bu toprak tarasız kalıyordu (Mısır 1914: ~80 bin km²).
+    Kural: o günkü Osmanlı gövdesinin içinde olup yaşayan hiçbir yerin peteğine düşmeyen
+    toprak en yakın yaşayan yere yazılır; o yer işgalliyse işgale katılır, değilse DOKUNULMAZ.
+    osm: f günündeki Osmanlı (o+v) gövdesi. petek_g(ad): peteğin geometrisi ya da None.
+    """
+    if osm is None or g is None or g.is_empty:
+        return g
+    kutu = box(*g.bounds).buffer(1.0)
+    # Komşular daha geniş kutudan: peteği kutuya taşan ama noktası dışarıda kalan yer unutulursa
+    # onun toprağı "sahipsiz" görünüp işgale yazılır (ölçüldü: 1921 Yunan işgaline 81 bin km²).
+    genis = kutu.buffer(5.0)
+    yakin = [y for y in Y if genis.contains(Point(y["lon"], y["lat"]))]
+    yasayan = [y for y in yakin if not (y.get("bit") and y["bit"] <= f) and not (y.get("kur") and y["kur"] > f)
+               and any(q["f"] <= f < q["t"] for k in "dvs" for q in (y.get(k) or []))]
+    if not yasayan:
+        return g
+    isgalli = set(adlar)
+    dolu = unary_union([g] + [p for p in (petek_g(y["ad"]) for y in yasayan if y["ad"] not in isgalli) if p])
+    kalan = osm.intersection(kutu).difference(dolu)
+    if kalan.is_empty:
+        return g
+    # Kalan toprak yaşayan yerlere en yakınlıkla bölünür (Voronoi; boylam enleme göre ölçekli).
+    k = math.cos(math.radians(g.centroid.y))
+    yer = {}
+    for y in yasayan:
+        yer.setdefault((round(y["lon"] * k, 5), round(y["lat"], 5)), y["ad"])
+    if len(yer) < 2:
+        return g
+    hucre = shapely.voronoi_polygons(MultiPoint(list(yer)), extend_to=scale(genis, k, 1, origin=(0, 0)))
+    agac = shapely.STRtree(list(hucre.geoms))
+    pay = [hucre.geoms[agac.query(Point(n), predicate="intersects")[0]] for n, ad in yer.items() if ad in isgalli]
+    if not pay:
+        return g
+    alinan = kalan.intersection(scale(unary_union(pay), 1 / k, 1, origin=(0, 0)))
+    return unary_union([g, alinan.buffer(0.002)])
+
+
+def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
     """`isg:` dönemlerinden `window.ISGALLER` kayıtlarını kurar.
 
     PETEK_GOVDE: petek indeksi → PARCALAR indeks listesi. Motorun çıktısında
@@ -269,6 +314,7 @@ def isgalleri_uret(PETEK_GOVDE, PAR):
         for p in y.get("isg") or []:
             bolum[(p.get("d"), p["f"], p["t"])].append(y["ad"])
 
+    onbellek = {}
     cikti = []
     for (isgalci, f, t), adlar in sorted(bolum.items(), key=lambda x: x[0][1]):
         # de jure taban: bu bölümün yerleşimleri o gün `v:` mi `d:` mi
@@ -303,6 +349,20 @@ def isgalleri_uret(PETEK_GOVDE, PAR):
         if g is None or g.is_empty:
             print("  ✗ %-12s %s → %s : gövde kurulamadı" % (isgalci, f, t))
             continue
+
+        if osmanli is not None:
+            def petek_g(ad):
+                i = ad_ix.get(ad)
+                if i is None or i >= len(PETEK_GOVDE):
+                    return None
+                if i not in onbellek:
+                    onbellek[i] = govde(coz(PETEK_GOVDE[i], PAR))
+                return onbellek[i]
+            once = g.area
+            g = olu_nokta_payi(Y, adlar, f, g, osmanli(f), petek_g)
+            if g.area - once > 0.01:
+                print("     + ölü nokta payı ~%.0f km²"
+                      % ((g.area - once) * 111.3 ** 2 * math.cos(math.radians(g.centroid.y))))
 
         renk = (BOYALAR.get(isgalci) or ("?", "#888888"))[1]
         cikti.append({
@@ -457,7 +517,7 @@ def main():
         # ⇒ İki havuzun aynı indeks uzayını paylaşmaması tesadüf; paylaşsaydı
         # bu hata hiç yakalanmazdı. Yakalanmasının tek sebebi, çıktıya
         # güvenmeyip indeks aralığını ÖLÇMEM oldu.
-        isgaller = isgalleri_uret(PETEK_GOVDE, GOVDE_PARCA)
+        isgaller = isgalleri_uret(PETEK_GOVDE, GOVDE_PARCA, osmanli_govdesi)
 
     yol = os.path.join(DATA, "devirler.js")
     with io.open(yol, "w", encoding="utf-8") as f:
