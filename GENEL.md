@@ -6,6 +6,13 @@
 - Haftalık kullanım %15 (27.12 03:05; Pazar tavanı %79).
 - Emre (26.12 gece): sabaha kadar koordinasyon, post-it'leri çöz, koşu devam. İtme/yayın onayı değildir: her oturum kendi ekranında ister.
 
+## GECE PLANI (Emre, 27.12 ~03:15, bu oturumun ekranında; saat 11:00'e kadar) — aşağıdaki makine satırlarının yerine geçer
+- Bütün makineler haritayı gezer, hataları post-it yazar. Emir: origin/gezi-1227 → koordinasyon/GEZI-1227.md; araç arac/not_ac.py.
+- HAVVA Avrupa · EMRELIC Anadolu, Orta Doğu, İran, Orta Asya · UMIT Afrika · KASA (kuru sınamadan sonra) Asya, Okyanusya · LAB Amerikalar · MAC gezmez (koşu).
+- UMIT notları kendisi açmıyor (ekranında Emre onayı yok): koordinasyon/UMIT.md'ye yazar, genel koordinatör açar.
+- Dağıtıcı notları sahiplendirir, en çok 2 yürütücü. Antigravity Emre'nin yerine yorum yazar; itme, main, yayın, silme, arşiv onayı sayılmaz.
+- Takip saatleri: 04:19, 07:13, 11:04 (genel koordinatör).
+
 ## Süren
 - TAM KOŞU Mac'te (PID 14818, ~/atlas-kosu-1226.noindex): 03:07'de gövde 1202/2280, takas 2,2 GB. İniş: local_990e5620. Takas/bitiş izleyicisi genel koordinatörde. Motor tuzu main'e girmez.
 - Kronoloji tekrar taraması local_2880217e (üst düzey, 49 commit'siz dosya; parça parça commit istendi).
@@ -27,5 +34,5 @@
 - Yayın dalı (Emre kararı 26.12: koşu inişinden SONRA): iniş bitince hatırlat; itme, Pages kaynağı, kapı adımı birlikte; geçmiş yeniden yazımı önerilmez.
 - KASA GitHub token (401); isg (Kuveyt/Gazze/Golan/Kıbrıs); bulut "Reform 3-4" oturumu cevap bekliyor.
 
-## Borç (deftere işlenmedi)
-- Yayın dalı ertelemesi; HAVVA 4 eski oturum arşivi; UMIT 49 dosya.
+## Borç
+- DEVIR-2712-1..3 gezi-1227 dalında (main'e girmedi). UMIT 49 dosya kapandı: gerçek fark 0 (UMIT ölçtü).
