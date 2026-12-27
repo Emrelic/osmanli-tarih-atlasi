@@ -3,8 +3,10 @@
 Genel koordinatör: "MACAIR 27 ARALIK · genel koordinatör · açılış 27.12" (local_7712fb02). Önceki GENEL notlarının yerine geçer.
 
 ## Şu anki düzen (Emre, 27.12 akşam)
-**PAUSE (~17:05):** harita gezme ve post-it oluşturma/çözme her makinede ve Antigravity'de duraklatıldı. Koşu dolgusu → iniş → yayın bitince Emre sürdürecek. Kapı (KASA) ve koşu sürer.
-Yeni iş açılmaz; yarım ve süren işler bitirilip main'e alınmaya çalışılır. Gezi ve yeni post-it kapalı.
+**PAUSE KALDIRILDI (~17:20, Emre genel koordinatör ekranında):** VAR OLAN post-it'ler çözülsün: Claude okur, sahiplenir, çözer;
+soruları Antigravity Emre'nin yerine karara bağlar; 4 turda çözülmeyen Emre'ye; biten oturum arşivlenir. Bilgisayarlar yorulmasın
+(makine başına 1 yürütücü, alt ajan ve ağır iş yok). **Gezi ve YENİ post-it hâlâ kapalı.** Emre dönene kadar koordinasyon MACAIR 27'de.
+İtme/yayın/silme/kural onayı yine Emre'de, her oturumun kendi ekranında.
 
 ## DURDURULANLAR — sonra sürdürülecek
 - **Mac gezisi (Osmanlı, madde madde):** 1210/2717'de (1657; son `1657-11-15#1`). Sürdürmek: yeni gezgin, `koordinasyon/GEZI-KRONOLOJI.md`; ilerleme `~/.atlas-gezi-madde-osmanli.txt`. Nota açılmamış bulgu: Bozcaada'nın geri alınış günü (30 / 31 Ağustos 1657) iki maddede çelişiyor. Haritaya yalnız iki yerde bakıldı; ek okuma yalnız desen taraması.
