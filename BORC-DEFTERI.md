@@ -2759,3 +2759,8 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 | POSTIT-MAC2-2712-1 | 27.12 | #334/#336/#337 | a45570bd0 + df92b3fd3 güncel main'e taşındı (dal postit-yurutucu-mac2, fc98e62ea); denetle koşulmadı, main'de değil. Antigravity'nin Uele/Ubangi önerisi (14.08.1894 metni, Hertslet) OKUNMADI, yeni nokta eklenmedi; koşudan sonra haritada ölçülecek. |
 | POSTIT-MAC2-2712-2 | 27.12 | #338 | Ovambo 1914 statüsü + Ağustos 1915 bölünmesi: Clarence-Smith (CUP 1979) ve Hayes OKUNMADI; ic_not/dönem değişmedi. |
 | POSTIT-MAC2-2712-3 | 27.12 | #341 | EMRE'DEN ONAY BEKLİYOR: "koşudan sonra görünür" denirken koşu numarası belirtilmesi kuralı (CLAUDE.md + postit SKILL). Eklenmedi. Ancón 1883 / 1904 antlaşma metinleri OKUNMADI. |
+| POSTIT-MAC2-2712-4 | 27.12 | #342 | Concepción/Villarrica (Paraguay) kaynakları OKUNMADI, eklenmedi. |
+| POSTIT-MAC2-2712-5 | 27.12 | #344/#345 | EMRE KARARI: 1914 Amazon/Guyana iç kesimi halk alanı mı, devlet rengi mi. Veri değişmedi. |
+| POSTIT-MAC2-2712-6 | 27.12 | #346 | EMRE KARARI: kaynak okuyucu oturumu kuralı. 3 Aborijin alanı için AIATSIS/Tindale OKUNMADI. |
+| POSTIT-MAC2-2712-7 | 27.12 | #347 | van der Veur 1966 / BFSP c.76 OKUNMADI; Yeni Gine iç hattı teyitsiz. |
+| POSTIT-MAC2-2712-8 | 27.12 | #305 | Mutabık + dogru-bulundu; arşiv otomatik kipte ENGELLENDİ, Emre onayı bekliyor. |
