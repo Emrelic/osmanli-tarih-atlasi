@@ -2770,3 +2770,6 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - #570: yalnız Troyes, Arras, Provence birleştirildi (#572-7 Pireneler de); öteki tekrar adayları duruyor.
 - Silinen m-008518, m-009360, m-009522, m-010111..13, m-012618 ve değişen başlıkların çevirileri, paketler, kronoloji_sira yenilenmedi; denetle koşturulmadı.
 - Yan bulgu (#570): Provence 1481 maddesinin kaynağı Britannica (CLAUDE.md: kaynak olamaz); düzeltilmedi.
+
+## Post-it #567 (27.12.2026)
+- Debre (Dibra) 1395-01-01 Osmanlı başlangıcı (data/yerlesimler_ok104.js) kaynaksız; m-008985 yalnız odak_yer bağıyla taşıyor. TDV kumanova yeniden okunmadı.
