@@ -62,5 +62,15 @@ D1'in ölçümü doğrulandı: dört adanın dördünde de `kur:` yok, iskâna k
   boşluk **beyanlıdır**. Aday olarak kalan yalnız kaynak arama işidir, veri hatası değildir.
 - **Cenne 1281-1473:** Mali'ye bağlı olup olmadığı web aramasında çelişkili çıktı; akademik kaynak okunmadı.
 
+## G. Gezi notu izni sonrası (28.12, 02:10) — not açılmadı
+
+- **A1 Ammâroğulları:** Treccani Enciclopedia Italiana «Tripoli»
+  (https://www.treccani.it/enciclopedia/tripoli_%28Enciclopedia-Italiana%29/) ve «Tripolitania»
+  (metin okundu): Banū Thābit / Banū ‘Ammār **1324 – 1400 (yaklaşık)**, Hafsî hâkimiyeti 1510'a dek nominal;
+  1355'te Filippo Doria şehri birkaç ay tuttu. TDV (künyedeki alıntı): **1327 – 1401**. Yıllar çeliştiği için
+  koordinatör talimatı gereği not açılmadı; `ÇELİŞKİ:` olarak bildirildi.
+- **A2 Tuggurt:** okunabilen akademik metin bulunamadı (Encyclopédie berbère'de madde doğrulanamadı).
+- **C1 Nama-Orlam:** künye Nama'yı da kapsadığı için 1281 başlangıcı yalnız Orlam göçüyle çürütülemez; aday zayıf.
+
 ## Bakılmayan
 Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
