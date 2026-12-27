@@ -46,10 +46,14 @@ YERİNE bu kapı geçer: kişi değil, KAPI. Sıra:
   ⑤ `git push origin HEAD:main` — reddedilirse (başka makine itti) ②'den
      yeniden, en çok 3 tur. Git makineler arası kilidin kendisidir.
   ⑥ origin/main == HEAD geri okunur; kilit HER yolda bırakılır.
+  ⑦ YALNIZ `YAYIN_DALI_ACIK` ise (varsayılan KAPALI): `yayin_dali.py --main --it --onayli`
+     origin/yayin'i yeniler. Düşerse kapı başarı SAYMAZ: çıkış 5 (main itildi, site ESKİ).
+     Yeniden deneme tek komut: `py arac/yayin_dali.py --main --it --onayli`.
 
 ÇIKIŞ: 0 itildi / itilecek yok · 1 REDDEDİLDİ (kural) ya da kilit sırası zaman aşımı ·
        2 ÖLÇÜLEMEDİ / arıza · 3 yanlış kullanım · 4 ÇATIŞMA (gerçek veri çatışması;
        kilit bırakıldı, rebase geri alındı — çöz, yeniden koştur). 2 TEMİZ DEĞİLDİR (CLAUDE.md §3).
+       5 main İTİLDİ ama yayın dalı yenilenemedi (yalnız `YAYIN_DALI_ACIK` iken).
 """
 import glob, json, os, re, shutil, subprocess, sys, tempfile, threading, time
 
@@ -57,6 +61,12 @@ sys.stdout.reconfigure(encoding="utf-8")
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PY = sys.executable
 KILIT_AD = "__MAIN_PUSH__"
+# YAYIN DALI ANAHTARI (reform 2. adım). KAPALI iken kapının davranışı değişmez.
+# Açmak = origin/yayin'in her yayında ZORLA itilmesine izin vermek: yalnız Emre'nin onayıyla,
+# `yayin` dalının ilk itilmesiyle birlikte (denetim/YAYIN-DALI-PLANI-1226.md). Pages kaynağı
+# `yayin`e çevrilmeden ÖNCE açılmalı, yoksa site güncellenmeyi keser.
+YAYIN_DALI_ACIK = False
+YAYIN_KOMUT = "py arac/yayin_dali.py --main --it --onayli"
 TUZ = {"arac/uret_petek.py", "arac/renkler.py", "arac/girdi.py", "arac/motor_onbellek.py"}
 # MOTOR çıktısı (uret_petek → kodla) — yalnız koşucu iter. Ham .js'ler gitignore'da,
 # burada TAKİPLİ türevler sayılır. `paket_*.js` BURADA DEĞİL: `paketle.py yenile`
@@ -548,6 +558,7 @@ def tur(ar):
     if h != o:
         raise Olculemedi("push sonrası origin/main %s ≠ HEAD %s" % (o[:8], h[:8]))
     print("⑥ origin/main = %s ✓" % h[:8])
+    ar["_itildi"] = True
     return True
 
 
@@ -644,6 +655,8 @@ def main(argv):
     try:
         for n in range(3):
             if tur(ar):
+                if YAYIN_DALI_ACIK and ar.get("_itildi") and not yayin_dali_yenile():
+                    return 5
                 print("🟢 PUSH KAPISI: tamam")
                 return 0
         print("🔴 3 turda da reddedildi — push yok.")
@@ -663,6 +676,18 @@ def main(argv):
             kuru_geri_al(kuru_bas)
         nabiz.dur.set()
         _kilit("birak", KILIT_AD, "--kim", ar["--kim"], "--sessiz")
+
+
+def yayin_dali_yenile():
+    """main itildikten sonra origin/yayin'i yeniler. → True başarılı."""
+    print("⑦ yayın dalı")
+    k = kos("yayin_dali.py --main --it --onayli",
+            [PY, "arac/yayin_dali.py", "--main", "--it", "--onayli"], KOK)
+    if k == 0:
+        return True
+    print("🔴 main İTİLDİ ama `yayin` dalı YENİLENEMEDİ (çıkış %d) — SİTE ESKİ KALDI.\n"
+          "   Yeniden dene: %s" % (k, YAYIN_KOMUT))
+    return False
 
 
 def kuru_geri_al(bas):
