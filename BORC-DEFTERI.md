@@ -2911,4 +2911,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 ## BORÇ — #588 Cibâl 1071 (27.12.2026, dal emrelic-588-cibal)
 - [x] #588: Rey, Kazvin (21.8.1042), Kum, Kâşân (15.5.1051) → 6.5.1118 Büyük Selçuklu dilimi yazıldı.
 - [ ] #588: Tahran yazılmadı (abi merkez Rey bağını gösteren sayfa okunmadı; TDV 403). Sâve 1000-1118 beyanlı boşlukta kaldı.
-- [ ] #588: Rey, Kazvin, Kum'da 1118-05-06 sonrası (Irak Selçuklu ve ardılları, ilk kayıtlı dilime dek) boş; Küsgün yaklaşık 150 yıl Selçuklu egemenliği diyor, dilim yazılmadı.
+- [x] #588: Rey, Kazvin, Kum 1118-1194 Irak Selçuklu yazıldı (Küsgün s. 391).
+- [ ] #588: beyanlı boşluk kaldı: Rey 224-943, 1040-1042, 1194-1281; Kum 1194-1281; Kazvin 1194-1217, 1221-1253. TDV «Rey», «Kum», «Kazvin» bu turda açılmadı (Mac'ten 403).
