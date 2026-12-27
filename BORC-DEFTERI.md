@@ -2588,3 +2588,11 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] **Göl kıyısı:** maskedeki göller hâlâ Natural Earth; İznik, Ulubat, Manyas maskede görünmüyor (NE kümesinde yok ya da eşik altında; hangisi olduğu ölçülmedi). OSM göl çokgenleri indirilmedi (izin yalnız kara dosyası içindi).
 - [ ] **Koşu inişinden sonra** `arac/kiyi_uret.py` yeniden koşturulmalı (kaydırma tablosu havuz noktalarına bağlı; ~3,5 dk). Koşturulmazsa yeni kıyı noktaları kaymaz, maske çalışır. `KOSU-YAYIN.md` zincirine henüz eklenmedi.
 - **GÖRÜNÜM DEĞİŞİKLİĞİ (Emre görsün):** z ≥ 4,4'te kıyıda devlet renginde kalın hat yerine ince gri-mavi kıyı çizgisi var; odaktaki devletin kırmızı vurgusu yakında yalnız kara sınırında görünür.
+
+## BORÇ — Post-it Doğu/Kuzeydoğu Afrika paketi (27 Aralık 2026; dal postit-491-afrika)
+- [ ] #491: seçim Emre'de — (a) Zengibar `umman-zengibar` + himaye etiketi (uygulandı, öneri) · (b) ada, Pemba ve kıyı `ingiltere`. Kıyı şeridinin 1895 devri okunmadı.
+- [ ] #495: Bamum (Fumban) himaye günü için akademik kaynak BULUNAMADI (tek tur). 1903 Kiganda antlaşması akademik kaynaktan teyitsiz. 1914-1918-online OKUNAMADI (ağ yanıt vermedi).
+- [ ] #494: Asâyita (Avsa) İtalyan işgali YAZILMADI — gün için akademik kaynak bulunamadı. Cimma'da şehre giriş ve 1941 düşüş günü okunmadı. Madde m-232335 çevirisiz.
+- [ ] #493: Leka Nekemte, İllubabor, Gumma künyesi/rengi yok (renkler.py = motor, koşu); Emin Paşa'nın 1886 Ekvatorya istasyonları araştırılmadı.
+- [ ] #501: Halâib/Ebû Ramâd 1517-1557 sahibi bulunamadı (beyanlı boşluk). Orhonlu, Habeş Eyaleti OKUNMADI; TDV habes-eyaleti OKUNAMADI (403). Aynı kaynaksız `habesistan 1517-1557` dilimi 8 noktada daha duruyor (Sevâkin, Akîk, Tokar, Sinkat ve h2_afrika'daki 4 kayıt).
+- [ ] TDV sitesi bu makineden otomatik istekle 403 (Cloudflare) veriyor; TDV yalnız `denetim/*-tdv-onbellek` kopyalarından okundu.
