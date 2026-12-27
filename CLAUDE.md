@@ -161,6 +161,10 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   konuşması gereken iş için gerekir — o zaman Emre'den iste.
 - Birikmiş maddelerde önce **dokundukları dosyaya göre grupla**; aynı dosyaya dokunanları tek
   elden yap (dosya bir kez okunur).
+- 🔴 **Push kapısı MAC'te** (Emre, 27 Aralık 2026: "kapı koşudan sonra Mac'e taşınsın"; ölçüm: tur KASA'da 32 dk, `denetle`
+  orada ~20 dk, Mac'te ~2,5 dk): `main`e alma işi Mac'teki "Kapı MAC" oturumunundur. **Koşu Mac'teyken kapı KASA'dadır** (yedek);
+  iki kapı aynı anda itmez, geçişi genel koordinatör bildirir. Aşağıda "KASA'ya bildir" yazan yerler "kapıya bildir" diye okunur.
+  Dal kapıya verilmeden `arac/on_kapi.py` çıkış 0 olmalı; belleği yetmeyen makinenin dalını Mac ölçer.
 - **Makineler ve roller (Emre, 11 Aralık 2026 — donanım ve ayrıntı `MAKINELER.md`):** **MAC** (MacBook
   Air M5) koşu + yayın hazırlığı + kullanıcı bakışı + genel koordinasyon · **HAVVA** post-it (dağıtma,
   araştırma, düzeltme) · **KASA push kapısı + `main` birleştirme** + yayın + bulut dalları (içerik yazmaz;
