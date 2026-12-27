@@ -5,6 +5,13 @@ description: Haritadaki post-it notlarından (GitHub Issues, etiket harita-notu)
 
 # /postit — bir post-it, bir oturum (ya da bir GRUP, bir oturum)
 
+## Yürütücü biçimi: `/postit havuz` (Emre, 27 Aralık 2026 — VARSAYILAN)
+Args `havuz` ise ya da dağıtıcı/makine koordinatörü seni yürütücü olarak açtıysa **`koordinasyon/POSTIT-ZINCIR.md`yi oku ve
+"Yürütücü oturumu" adımlarını uygula**; aşağıdaki tek not ve grup kuralları bu biçimde uygulanmaz (yazma-makinesi kipi,
+model kapısı, kaynak ve cevap biçimi kuralları geçerlidir). Oturum adı: `Yürütücü <MAKİNE> · açılış GG.AA`. Bir oturum en çok 8 canlı
+not taşır, işi `not.py is-bekle` ile kendisi bulur; yeni oturum açmaya bağlı değildir. Son söz sırası artık Antigravity'dedir
+(`karar:emre` olanlar dışında); Antigravity'nin yorumu içerikte Emre'nin yerine geçer, itme/`main`/yayın/silme/arşiv onayı değildir.
+
 ## İki çalışma biçimi (Emre, 22 Aralık 2026)
 Dağıtıcı her sahipsiz not için hangi biçimin uygun olduğuna **kendisi karar verir** (Emre'ye sormaz):
 - **TEKİL:** sahipsiz tek not, başka notla ortak kök nedeni/bölgesi/dosyası yok → yeni oturum,

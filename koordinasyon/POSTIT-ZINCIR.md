@@ -1,0 +1,76 @@
+# Post-it zinciri — gez, yaz, sahiplen, denetle, değerlendir, çöz (Emre, 27 Aralık 2026)
+
+Emre'nin isteği: altı bilgisayar her devleti gezsin, şüpheliyi post-it yapsın; her notun sahibi bir oturum olsun;
+Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çözülene kadar yazışsınlar ve düzeltsinler.
+
+## 27 Aralık gecesi neden koptu (ölçüldü)
+| Kopan yer | Sebep | Çare |
+|---|---|---|
+| Claude yazdıktan sonra not sahipsiz kaldı (25 not) | dağıtıcı `son:claude` ve `karar-bekliyor` notları listeden atıyordu | artık atmaz (`sahip_ister`) |
+| Antigravity yazdı, Claude dönmedi (55 not) | sahip oturum uyumuş; not 7 gün kimseye açılmıyordu | sıra Claude'dayken 6 saat hareketsiz not yeniden alınabilir |
+| Bekleme betiği ölüyordu | ~1 MB'lık liste ağda yarım iniyor, hata yakalanmıyordu | küçük sayfa + yeniden deneme |
+| Yeni not için oturum açılamıyordu | Emre yazmadan başlayan turda uygulama yeni oturumu reddediyor | açık yürütücü işi kendi alır (`is-bekle`) |
+| Antigravity neye bakacağını bilmiyordu | sıra listesi yoktu | `agy-sira --bekle`, `agy-yanit` |
+
+## Kapalı döngü (Emre, 27 Aralık 2026: "bisiklet zinciri gibi döngüsel")
+gezgin not açar → yürütücü analiz eder, rapor yazar, düzeltir → Antigravity ölçer, itiraz eder ya da mutabık yazar →
+(Emre'ye soru varsa not onu bekler; döngü öteki notlarla sürer) → düzeltme ana dala girer → yürütücü arşivler →
+gezgin sıradaki maddeye geçer. Hiçbir halka bir öncekini beklerken durmaz: bekleyen not kenarda kalır, sıradaki alınır.
+Uzayan yürütücü devir notu yazar ve koordinatöre "taze yürütücü gerekiyor" der.
+Döngünün kapanması için düzeltme dalının `origin`e itilip KASA kapısından geçmesi gerekir; itme onayı o oturumda
+Emre'den istenir, verilmişse sonraki commit'ler sorulmadan itilir ve KASA'ya tek satır bildirilir.
+
+## Yürütücü oturumu (her bilgisayarda 1, işi çoksa 2)
+Bir oturum, sırası Claude'da olan en çok 8 notu birlikte taşır; not başına ayrı oturum açılmaz (kaynak ve token).
+Aynı bölge ve kök nedendeki notları birlikte çöz. Emre'yi bekleyen ve biten not sayılmaz.
+1. `py arac/not.py is-bekle --model <sonnet|opus> --makine <AD>` — Bash `run_in_background: true`. Model beklerken çalışmaz.
+   `--makine`: önce bu bilgisayarın açtığı gezi notları gelir; bitince ötekilere yardım edilir.
+   Bağlam %50'yi geçtiyse `--yalniz-cevap` ekle (yeni not alma).
+2. Uyanınca:
+   - `YENI #N` → `py arac/not.py al N --havuz --model <…>` · çıkış 3 ise geç. Önceki bütün yorumları oku, kaldığı yerden sürdür.
+   - `CEVAP #N` → `py arac/not.py oku N`; Antigravity'nin dediğini uygula ya da kaynağıyla itiraz et.
+   - `CEVAP #N [mutabik]` → kalan düzeltmeyi bitir, commit'le, kapat.
+3. Araştır, kaynağı **kendin oku**, düzelt, kendi dalında commit'le.
+4. `py arac/not.py yanit N --dosya F --durum <arastiriliyor|cozuldu|dogru-bulundu|karar-bekliyor>`.
+   Her yanıt şunu taşır: ne ölçtüm · kaynak · ne değişti (dal + commit) ya da neden değişmedi · Antigravity'ye açık soru.
+   Yalnız Emre'nin verebileceği kararda ayrıca `--emre-karari`.
+5. 1'e dön. "Bekliyorum" yazmak yetmez: betik gerçekten arka planda koşuyor olmalı.
+
+## Antigravity (Emre'nin yerine değerlendirir)
+Yönerge: `koordinasyon/ANTIGRAVITY-POSTIT.md`. `agy-sira --bekle` ile sırasını bekler, `agy-yanit` ile yazar.
+
+## Arşiv (Emre, 27 Aralık 2026: "işi bitince arşivlenecek"; 16.10'daki "yalnız Emre arşivler" kuralının yerine)
+Yürütücü `py arac/not.py arsivle N` yapar, **ancak** üçü birden sağlanınca: ① Antigravity `--mutabik` yazdı ② Emre'ye soru
+yok (`karar:emre` yok) ③ değişiklik gerekmedi (`dogru-bulundu`) **ya da** düzeltme `origin/main`de (`git merge-base
+--is-ancestor <commit> origin/main`). Dalda bekleyen düzeltme "bitti" değildir: not açık kalır. Harita koşu bekliyorsa bunu
+arşivden önceki son yoruma yaz. Antigravity arşivlemez.
+
+## Not ne zaman biter
+- **Mutabık + çözüldü:** Antigravity `--mutabik` yazdı, Claude düzeltmeyi commit'leyip `cozuldu` ya da `dogru-bulundu` yaptı.
+  Arşiv koşulu yukarıda. "Çözüldü" haritada görünüyor demek değildir: sınır değişikliği bir sonraki koşuyu bekler.
+- **Emre'de:** `karar:emre`. İki yolla konur: karar gerçekten Emre'nindir ya da 4 turda anlaşılamadı. Emre sitede yazınca
+  zincir kaldığı yerden sürer.
+- Claude mutabakattan sonra çözümü değiştirirse `mutabik` düşer, Antigravity yeniden bakar.
+
+## Yetki sınırı
+Antigravity ve Claude içerikte anlaşıp **dalda** düzeltir. `main`, yayın, koşu, silme, arşiv, kural değişikliği ve dal itme
+bu zincirin dışındadır: onayı Emre'den o oturumun kendi ekranında istenir. Kaynaksız anlaşma çözüm değildir:
+akademik kaynak yoksa veri değişmez, `BORC-DEFTERI.md`ye "teyitsiz aday" yazılır.
+
+## Devlet devlet gezi
+`node arac/gezi_devlet.js ozet` (2.324 devlet): HAVVA Avrupa 406 · EMRELIC Osmanlı çekirdeği ve Orta Doğu 401 · UMIT Afrika 419 ·
+KASA Doğu ve Güneydoğu Asya, Okyanusya 421 · LAB Amerika, İtalya, İberya 392 · MAC Güney ve Orta Asya, Sibirya 285.
+1. `node arac/gezi_devlet.js sirada <AD> 10` → sıradaki on devlet: bakılacak gün ve yer, veriden hesaplanan şüpheler (önce şüpheliler).
+2. Sitede o gün o yere git. Bak: rengi ve sınırı doğru mu, komşuya taşıyor mu, delik var mı, adı ve ömrü doğru mu, kronolojide
+   değişim anlatılıyor mu. Emin olmak için `origin/main` verisini oku: veri doğru, harita eskiyse not açma, "koşu bekliyor" yaz.
+3. Şüpheliyse `py arac/not_ac.py --kim <AD> --gun … --enlem … --boylam … --dosya F`. Mükerrerse (çıkış 3) açma.
+4. `node arac/gezi_devlet.js bitti <AD> <kimlik…>`.
+Makine başına çözülmeyi bekleyen not 20'yi geçemez: araç yeni not açmaz, çözüldükçe yer açılır. HAVVA ve UMIT'te eczane işi önce
+gelir; mesaide (Pzt-Cmt 09-19) tarayıcı gezisi yapılmaz, yalnız hafif veri okuması. LAB'da site donarsa yalnız veri şüphelerine bakılır.
+
+## Ücretli ve girişli kaynaklar
+Emre Mac'teki Claude tarayıcısında oturum açar; parolayı yalnız o yazar. Girişli kaynak isteyen notu Mac'teki yürütücü okur. Başka
+makinedeki yürütücü notta "girişli kaynak gerek: <künye>" yazar. Kapalı siteye dolambaçlı yoldan girilmez; açılmayan "okunmadı" yazılır.
+
+## Sağlık ölçümü (model harcamaz)
+`py arac/not.py zincir` → her not kimde bekliyor, sahipsiz ve sahibi uyuyan sayısı. İyi durum: sahipsiz 0, uyuyan 0.
