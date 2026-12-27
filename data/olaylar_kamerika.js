@@ -59,7 +59,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Doğu Şoşonileri ile Bannockların ABD ile imzaladığı antlaşma, Washakie önderliğindeki Şoşonilere Wind River havzasında bir rezervasyon tanıdı. Şoşoniler, ovalarda ABD'ye karşı savaşan öteki halkların aksine ittifak yolunu seçmiş ve yurtlarının bir bölümünü bu sayede elde tutmuştu. Antlaşma, Büyük Havza'nın kuzey kesimindeki Şoşoni topraklarının hukukî statüsünü belirledi.", "ic_not_d": "TDV bu coğrafyayı kapsamamaktadır; Handbook of North American Indians c.11 (Smithsonian) esas alındı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: WyoHistory + birincil metin (15 Stat. 673/674; başlangıç sayfası kaynakta 673-674 olarak değişiyor). Gün 1868-07-03. Uyarı: 1863 Fort Bridger antlaşmasıyla karıştırılmamalı. Konvansiyon: antlaşma imza günü. [k2: Kappler, Indian Affairs: Laws and Treaties, 15 Stat. 673-674 (govinfo.gov/link/statute/15/674): 'made the third Day of July, 1868, at Fort Bridger', onay 26 Şubat 1869; Wyoming State Parks/Fort Bridger anma kayıtları (arama özeti)]"
   },
 
-  { kimlik:"m-010961","toprak":true,  onem:5, bolge_onem:4, puan_s:"v2","bolge": 1, 
+  { kimlik:"m-010961", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-010959 «İlk genel vali Antonio de Mendoza atanıp Yeni İspanya resmen kuruldu» — devletler.js “yeni-ispanya” künye kronolojisi (kaynak: amerika)", "taraflar": ["yeni-ispanya"],"toprak":true,  onem:5, bolge_onem:4, puan_s:"v2","bolge": 1, 
     "t": "1535-04-17",
     "k": "siyaset",
     "etiket": [

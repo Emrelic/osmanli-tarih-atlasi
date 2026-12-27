@@ -1,6 +1,9 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1093-01-01:0":{"b": ["Tutush seized Diyarbekir", "469b8ebc"], "d": ["After Malik-Shah's death, Tutush, who was claiming the sultanate, took the Diyarbekir region and took the last Marwanid emir, Mansur, prisoner.", "52daa285"]},
+"OLAYLAR_T5_1000A:1095-01-01:0":{"b": ["The Turkmen bey Sadr began to rule in Amid", "3d67b786"], "d": ["After Tutush's death the Turkmen bey Sadr became master of Amid; his successor İnal founded the dynasty of the İnaloğulları.", "5fdca35c"]},
+"OLAYLAR_T5_1000A:1096-01-01:0":{"b": ["Kerbogha seized Mosul", "462a238f"], "d": ["The Seljuk emir Kerbogha took Mosul from the Uqaylids. (Dhu'l-Qa'da 489 / November 1096; here only the year has been taken as the basis.)", "5b0cd1c9"]},
 "OLAYLAR_T5_1000A:1100-01-01:0":{"b": ["Niksar under Danishmendid rule — a dated attestation in the source", "81181870"], "d": ["The source shows the city of Niksar under the administration of the Danishmendids at this date; earlier ownership is not dated in the source (the map shows the period before this date as blank).", "94589db1"]},
 "OLAYLAR_T5_1000A:1102-09-18:0":{"b": ["The Danishmendid Gümüştegin Gazi took Malatya", "87f1166c"], "d": ["Gümüştegin Gazi captured Malatya at the end of a siege.", "2d0e9668"]},
 "OLAYLAR_T5_1000A:1106-09-02:0":{"b": ["Kılıcarslan I took possession of Malatya", "eca366d5"], "d": ["After Gümüştegin's death, Kılıcarslan I joined Malatya to Seljuk lands after a siege of more than two months.", "69bdbc2c"]},

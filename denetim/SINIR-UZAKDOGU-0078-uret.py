@@ -35,7 +35,7 @@ PAEKTU_PAY_KM = 30.0
 DAMGA = "SINIR-UZAKDOGU-0078 (24 Eyl 2026)"
 IBS17 = "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs017.pdf"
 FRAVEL = "https://www.taylorfravel.com/documents/research/fravel.2005.IS.regime.insecurity.pdf"
-JP, CN, RU = "meiji-japonya", "cin-cumhuriyeti", "sovyet-rusya"
+JP, CN, RU = "japon-kore", "cin-cumhuriyeti", "sovyet-rusya"
 
 
 def km(a, b):
@@ -163,7 +163,7 @@ for p in parcalar:
         "kesinlik_km": None, "kesinlik_not": KESIN, "dayanak": k["dayanak"],
         "not": f"{DAMGA}. Nehir etiketi NE 10m rivers (≤{ESIK_NEHIR_KM:g} km): {ad}. {PAY_NOT} "
                "f 1911-10-10: taraf künyesi cin-cumhuriyeti o gün başlıyor (hattın belgesi daha eski; öncesi Faz 2'nin işi). "
-               "Kore 1910-08-29'dan beri meiji-japonya gövdesinde (ilhak) — ayrı künye yok. "
+               "Kore 1910-08-29'dan beri japon-kore künyesinde (post-it #349: eski kayıt meiji-japonya yazıyordu, hat Kore'ye uygulanmıyordu). "
                + ("Doğu ucu bugünkü ÇHC–KDHC–Rusya üçlü noktası; 1860/1886 Rus–Çin 'T' direğinin yeri ile örtüşmesi ölçülmedi."
                   if ad == "Tumen" else "Batı ucu bugünkü hattın deniz ucu (Yalu ağzı).")})
 
