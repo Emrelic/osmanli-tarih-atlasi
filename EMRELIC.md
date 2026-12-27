@@ -1,11 +1,15 @@
-# EMRELIC devir notu — 27.12.2026 gece — eski yürütücü «/devir … [5f9c0c]» → yeni EMRELIC oturumu
-## Yapılan (dal emrelic-postit-1227, itilmiş, uç 17d6edb55)
-- #535 Sibirya (koşu bekliyor) · #533 Hanoi · #532 Kalgan. 17d6edb55 ön kapısını KASA ölçüyor.
-## Devralınacak
-- #532 #533 (etiket hâlâ oturum:0e69e8): cevapları oku. #532 açık: giriş günü çelişkisi 22.8/26.8. #533 açık: Hải Phòng günü.
-- Bu oturumda arka planda süreç yok (bellek yüzünden not beklemesi durdu); dosya kilitleri bırakıldı.
-- Yeni not alınmıyordu. Opus'a: #379 #380 #382 #383 #387 #388 #540.
-## Ölçüm
-- İtilmemiş commit 0; 74 worktree commit'siz dosyalı (incelenmedi, silinmedi). EMRELIC 25 ARALIK ve eski «/devir» oturumu kenar çubuğundan arşivlenmeli.
+﻿# EMRELIC raporu — 27.12.2026 gece — «/devir komutuyla koordinatör devri» [398a49] (Sonnet)
+## Yapılan
+- Devralındı: eski yürütücü [5f9c0c] "süren iş / commit'siz dosya / süreç yok" dedi. Önceki iş emrelic-postit-1227 17d6edb55 (itilmiş; ön kapıyı KASA ölçüyor).
+- Genel koordinatöre (MACAIR 27-B) bağlanıldı. Worktree: emrelic-postit-1227b (yeni iş ayrı dalda).
+## Yapılmakta
+- #532 #533: cevaplı, dalda; açık kalanlar kaynak teyitsiz (Hải Phòng günü, Vietnam devir günü).
+- #588: araştırılacak (Sonnet).
+## Yapılacak
+- #469 alınamadı: oturum:086415 üstünde (zorlanmadı).
+- #549 (kaynak çelişkisi), #587 (geometri): model kapısı gereği Opus ister; Emre'den /model opus beklenecek.
 ## Emre'den beklenen
-- #494 Cimma başlangıç günü, Ağdere 1992-93, isg: onayı (Kuveyt, Gazze, Golan, Kıbrıs).
+- Bu oturumda /model opus · eski «/devir» oturumları ile EMRELIC 25 ARALIK'ın elle arşivi (bu oturumda arşiv aracı yok) · #494 Cimma günü, Ağdere 1992-93, isg: onayı (önceki rapordan).
+## Ölçülemeyen
+- Haftalık kullanım (get_usage yok) · Remote Control durumu · oturum adı değiştirilemedi.
+
