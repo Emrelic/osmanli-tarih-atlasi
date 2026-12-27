@@ -46,3 +46,8 @@ Yalnız veri taraması; kaynak okunmadı, not açılmadı. kayit 6701 iran 335 o
 - 1902-01-15 sammar > suud-ucuncu | 2 Necid içi,Şakrâ | madde: YOK
 - 1918-05-28 transkafkasya > ermenistan-demokratik-cumhuriyeti | 4 Yeğegnadzor (Keşişkend),Goris,Meğri,Kapan | madde: YOK
 - 1920-12-03 ermenistan-demokratik-cumhuriyeti > tbmm-turkiye | 1 Beri | madde: YOK
+
+## Kanıtı hazır (not hız sırasını bekliyor)
+| # | yer · dilim | görünen → olması gereken | okunan kaynak |
+|---|---|---|---|
+| C | zend→kacar 1.1.1794, 85 yer (İsfahan, Şîraz, Hemedan, Kirmanşah, Luristan…) | tek gün → İsfahan 1785, Hemedan/Irâk-ı Acem 1786, Şîraz 10.7.1793, Kirman 1794 | TDV Zendler https://islamansiklopedisi.org.tr/zendler ; TDV Ağa Muhammed Şah https://islamansiklopedisi.org.tr/aga-muhammed-sah (Tahran 12.3.1786 tahta; Şîraz 1789da alınamadı) |
