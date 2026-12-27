@@ -1,31 +1,32 @@
-# LAB raporu — GEZİ-KRONOLOJİ (postit-zincir-1227, 12c474c0d) — YALNIZ VERİ, GÖRÜNTÜ YOK — atlas-17 [ef823b]
-Site: 1918-12-01 açılışı 20 sn sonra hâlâ yükleme ekranında, sonra "Script injection timed out" → görüntü ölçülemedi, "yalnız veri" yazıldı.
-Gezilen (GEZI-SIRA LAB satırları, `gezi_madde.js sirada`, 56 madde, hepsi `bitti` İŞARETLENMEDİ — görüntüsüz gezi gezildi sayılmaz): yugoslavya 9 · eflak 5 · bogdan 6 · bosna-kralligi 6 · karesi 4 · burhaneddin 9 · mutahharten 10 · septinsular 7. Kalan LAB satırları: cezayir-fransiz, macaristan, nurnberg-imparatorluk-sehri, moskova ve ötesi; devlet gezisi (Amerika/İtalya/İberya 392) başlamadı.
-not_ac.py: token 401 sürüyor varsayıldı, denenmedi → taslak (koordinatör açar). Hepsi veri okumasıyla, kaynak aranmadı, şüphe.
+# LAB raporu — GEZİ-KRONOLOJİ 2. dilim — YALNIZ VERİ, GÖRÜNTÜ YOK — atlas-17 [ef823b]
+Yürütücülük bende değil (koordinatör). T-1..T-3 koordinatörde. Hiçbir devlet `bitti` işaretlenmedi (görüntü ölçülemedi). not_ac.py denenmedi, taslak.
+Okunan (toplam 22 devlet, ~130 madde; kaynak `gezi_madde.js sirada`, postit-zincir-1227 12c474c0d): 1. dilim yugoslavya eflak bogdan bosna-kralligi karesi burhaneddin mutahharten septinsular · 2. dilim cezayir-fransiz 13, macaristan 13, nurnberg 2, moskova 10, nube 5, litvanya-buyuk-dukalik 4, zeyyani 4, misir-sultanligi 9, muzafferi 7, bohemya 5, yemen-zeydi 6, livonya-tarikati 10, gurcistan-demokratik-cumhuriyeti 12, revan-hanligi 7.
+Kaynak aranmadı; hepsi metnin kendi içindeki tutarsızlıktan okunan şüphe. Harita/sembol/etiket/ek okuma ölçülemedi.
 
-## T-1 (aç: --gun 1929-10-03 --enlem 44.82 --boylam 20.46 --yaricap 50)
-Yugoslavya 1929-10-03: aynı olay iki madde (t#1 ve t#2)
-Görünen: yugoslavya kronolojisinde 1929-10-03'te "Devletin adı Yugoslavya Krallığı oldu" ve "Kral Aleksandar'ın kişisel yönetimi ilanının ardından devletin resmî adı 'Yugoslavya Krallığı' oldu" art arda.
-Olması gereken: tek madde (ikisi de aynı TDV cümlesine dayanıyor).
-Madde: 1929-10-03#1, #2. Veride: data/devletler.js:5147 (m-029441, tur:kurulus) ve :5148 (m-029442, tur:siyaset); kaynak:"TDV: yugoslavya: '3 Ekim 1929'da devletin adı Krallık Yugoslavyası ... oldu'". #1'de ic_not_b "eski b:" var = elle yeniden yazılmış; #2 eski metin. Birini sil/birleştir (ortak harita değişimi: ad değişimi).
+## T-5 (aç: --gun 1921-02-11 --enlem 41.72 --boylam 44.79 --yaricap 200)
+Gürcistan DC: Kızıl Ordu saldırısı maddesi 1921-01-01'de, metni "11 Şubat-17 Mart 1921 harekâtı" diyor
+Görünen: gurcistan-demokratik-cumhuriyeti 1921-01-01#1 "Kızıl Ordu Gürcistan'a saldırıya geçti (11 Şubat-17 Mart 1921 harekâtı)"; sıra: 1921-01-01 saldırı → 02-21 anayasa → 02-25 Tiflis işgali.
+Olması gereken: madde günü metindeki başlangıç gününe (11 Şubat) yazılır; 01-01 ile haritada saldırı 6 hafta erken oynanır.
+Madde: 1921-01-01#1.
 
-## T-2 (aç: --gun 1381-01-01 --enlem 39.75 --boylam 37.02 --yaricap 150)
-Kadı Burhâneddin: iki madde 1381-01-01'e, künye 1381-03-28'de başlıyor; "sonbaharında" ve "ilkbahar ve yazda" olayları 01-01'e yazılı
-Görünen: burhaneddin maddeleri 1381-01-01#1 "sultanlığını ilan etti", #2 "ilan ettiği yılın sonbaharında Amasya emîri Hacı Şadgeldi'yi yenip öldürttü" (veride m-024124, devletler.js:2213, odak Amasya), 1382-01-01#1 "Tokat'ı ilkbahar ve yazda iki kez kuşattı". Künye f = 1381-03-28 (GEZI-SIRA).
-Olması gereken: sezon/ay açıkça bilinen olay yıl başına yazılmaz ya da "yalnız yıl teyitli" notuyla; künyeden önceki gün olmaz (Değişmez: künye aşımı). Kaynak aranmadı.
-Madde: 1381-01-01#1/#2, 1382-01-01#1. Veride: devletler.js:2213. Not: 1395 Pulur savaşı hem burhaneddin 1395-01-01#1 hem mutahharten 1395-01-01#1'de, kaynak aynı "Muharrem 798 / Ekim 1395" — iki devlette aynı olay, ay bilindiği hâlde 01-01 (CLAUDE.md "ay-yıl genişler senkronu bozar").
+## T-6 (aç: --gun 1527-01-01 --enlem 47.5 --boylam 19.04 --yaricap 300)
+Macaristan 1527-01-01 maddesi 1526 olaylarını anlatıyor; künye 1527-01-01'de bitiyor
+Görünen: macaristan 1527-01-01#1 "I. Ferdinand'ın da kral seçilmesiyle (17 Aralık 1526; Hırvatlar 1527) tek krallık ikiye bölündü"; önceki madde 1526-11-10 Szapolyai seçimi.
+Olması gereken: bölünme günü olayın günü (1526-12-17) ya da 1527 olayı ayrı madde; künye t = madde günü olduğundan 01-01'de devlet "bitiyor" ama metin 1526'yı anlatıyor (Değişmez 2 yakınlığı).
+Madde: 1527-01-01#1.
 
-## T-3 (aç: --gun 1821-01-01 --enlem 44.43 --boylam 26.10 --yaricap 150)
-Eflak: Tudor Vladimirescu isyanı 1821-01-01, tek kaynak Britannica 1911 (TDV/akademik değil)
-Görünen: eflak 1821-01-01#1 "Tudor Vladimirescu isyanı" (m-027122, data/devletler.js:1098), kaynak: Encyclopaedia Britannica 11. baskı (1911), "Rumania".
-Olması gereken: kaynak sırasına göre TDV/akademik kaynak; gün bilinmiyorsa "yalnız yıl" beyanı. İsyanın yıl içindeki seyri (başlangıç, Mart) kaynaksız bilgim, doğrulanmadı.
-Madde: 1821-01-01#1. Veride: devletler.js:1098.
+## T-7 (aç: --gun 1325-01-01 --enlem 55.75 --boylam 37.62 --yaricap 150)
+Moskova: Kalita'nın "büyük knez" unvanı 1325'te, ama kendi sonraki maddesi 1328 yarlığını anıyor
+Görünen: moskova 1325-01-01#1 "I. İvan (Kalita) 'büyük knez' unvanını aldı"; 1331-01-01#1 "…Vladimir büyük knezliğinin tek sahibi oldu (kaynaklar 1328 yarlığını da anar; tek hâkimiyet 1331)".
+Olması gereken: iki madde çelişmez; unvan günü kaynaklı ve tek. Kaynak aranmadı (1325 mi 1328 mi bilmiyorum), yalnız iç tutarsızlık.
+Madde: 1325-01-01#1, 1331-01-01#1.
 
-## T-4 (genel gözlem, aç: --gun 1918-12-01 --enlem 44.8 --boylam 20.5 --yaricap 300)
-Yugoslavya gezisi: 9 maddenin 9'unda `gezi_madde.js` "(detay yok)"
-Görünen: yugoslavya 9 maddenin hepsinde detay alanı boş; ek okuma/karta bağlı değil gibi.
-Olması gereken: şüpheli — madde detay metni şart mı (VERI-YAPISI.md) belli değil. Siteyi açamadım, kullanıcıya boş detay görünüyor mu ölçülemedi. Yalnız bilgi; not açma önerisi zayıf.
+## T-8 (genel; aç: --gun 1237-05-01 --enlem 56.95 --boylam 24.1 --yaricap 300)
+Metinde ay/gün yazılı, t: 01-01 — birden çok devlette (CLAUDE.md "ay-yıl genişler, senkron bozulur")
+Görünen: livonya-tarikati 1237-01-01#1 (metin "Mayıs 1237"), 1346-01-01#1 (metin "1 Kasım 1346'da devredildi"); burhaneddin 1395-01-01#1 ve mutahharten 1395-01-01#1 ("Ekim 1395"); T-2'deki sezonlu maddeler; T-5 aynı sınıf. Muzafferi/yemen vb. hicrî-yıllı maddeler (718, 759, 789, 795) 01-01: hicrî kural gereği "kesişimin ilk günü" beyanı veride görünmedi (bakılmadı).
+Olması gereken: gün biliniyorsa gün; bilinmiyorsa "[yalnız yıl teyitli]" beyanı. Sistematik, tek not.
+Madde: yukarıdakiler.
 
-## Atlananlar / ölçülemeyen
-Harita uyumu, semboller, enklav/eksklav, etiketler, ek okuma kartı: HİÇBİRİ ölçülemedi (site). Yalnız kronoloji metni/veri okundu. "Temiz" değil.
-Kalan: LAB sırası (satır 54 cezayir-fransiz 350 yer, 60 macaristan, 66 nurnberg, 72 moskova…) ve devlet gezisi.
+## Gözlem (not değil)
+cezayir-fransiz: 1848-01-01'den 1962-07-05'e 114 yılda tek madde yok (1871 Kabylie, 1954-62 savaşın başlangıcı yok; 350 yer). Eksik madde = veri/araştırma boşluğu, kaynak aranmadı, not önerisi zayıf. nurnberg: 587 yılda 2 madde (108 yer). Misir-sultanligi 1914-12-21 maddesi ("İstanbul tayinli kadı… kadılık makamını kaldırdı") sade ve önemli, ek okuma kartı olup olmadığı görülmedi.
+Ölçülemeyen: bütün görsel kalemler. Sıradaki LAB satırları: resuli incu piza mazenderan-marasi dogu-macar-kralligi estonya ingiliz-kenya-kolonisi yugoslavya-federal…
