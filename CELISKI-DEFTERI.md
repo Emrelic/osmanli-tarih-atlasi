@@ -1679,3 +1679,10 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Ağdere/Martakert: ATLAS EKSİK (1991-2000 kesintisiz daglik-karabag). Geri alınış 1993-06-28: BM S/26013 (Azerbaycan bildirisi) + HRW 1994 s.35 n.79, bağımsız. Azerbaycan'ın alışı 1992-07-04: Accord 17 s.3 + report.az (ikisi de hakemli değil; akademik teyit ZAYIF). İşlenirse 2 dönem kırılması + 2 yeni madde + çeviriler gerekir. AÇIK.
 - Hocavend (nokta Martuni kasabası): atlas 1992-05-08 için kaynak bulunamadı; 1992-10-02 ilçe anlatısıdır, kasabaya uygulanmaz. Kayıt kaynağı kendine atıf yapıyor. AÇIK.
 - Yan bulgu: data/yer_yama_zend_kacar.js:150 Şuşa'yı hâlâ 1991-2000 Azerbaycan gösteriyor (index.html/girdi/denetle atfı bulunmadı). postit-260 dalı main'de; BORC B-POSTIT260-3 "dalda" notu bayat.
+
+## Divriği / Besni / Darende'nin Osmanlı'ya geçiş yılı: 1398 mi 1399 mu (post-it #569, 27.12.2026)
+- TDV `divrigi` (Balgalmış 1994) ve TDV `besni`: 1398. TDV `malatya`: 1399, Berkuk'un ölümünden sonra (alıntılar `data/olaylar_senkron_0930.js` ic_not'larında; 27.12'de sayfalar 403, yeniden okunmadı).
+- Atlas 1399'da (NOT2-1016). 1400 ve 1401 maddelerinin metninden "1398'de" ifadesi çıkarıldı; yeni hakem kaynak aranmadı. AÇIK.
+
+## Gelibolu Antlaşması'nın günü (post-it #572, 27.12.2026)
+- TDV `fetret-devri` alıntısı: Şubat 1403 (m-009135). m-009141 aynı antlaşmayı 1403-06-01'e yazıyor; Selânik'in d: kırılması da o günde. Kaynak araştırılmadı, gün taşınmadı. AÇIK.

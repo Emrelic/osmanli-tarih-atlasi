@@ -2588,3 +2588,12 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] **Göl kıyısı:** maskedeki göller hâlâ Natural Earth; İznik, Ulubat, Manyas maskede görünmüyor (NE kümesinde yok ya da eşik altında; hangisi olduğu ölçülmedi). OSM göl çokgenleri indirilmedi (izin yalnız kara dosyası içindi).
 - [ ] **Koşu inişinden sonra** `arac/kiyi_uret.py` yeniden koşturulmalı (kaydırma tablosu havuz noktalarına bağlı; ~3,5 dk). Koşturulmazsa yeni kıyı noktaları kaymaz, maske çalışır. `KOSU-YAYIN.md` zincirine henüz eklenmedi.
 - **GÖRÜNÜM DEĞİŞİKLİĞİ (Emre görsün):** z ≥ 4,4'te kıyıda devlet renginde kalın hat yerine ince gri-mavi kıyı çizgisi var; odaktaki devletin kırmızı vurgusu yakında yalnız kara sınırında görünür.
+
+## Post-it #564-575 (Mac yürütücüsü, 27.12.2026)
+- TDV (islamansiklopedisi.org.tr) Mac'ten betik isteğine 403, uygulama tarayıcısında Cloudflare engeli: drama, kostendil, nevrekop, besni, divrigi OKUNMADI.
+- #565 (1374 / 1383 Drama-Nevrokop hattı) ve #571 (Bursa 28.07-12.1402 sahibi): kaynak okunamadı, veri DEĞİŞMEDİ.
+- #567: Niğbolu kalesi iki madde (1395-01-01 m-008985, 1395-06-03 m-008999) duruyor; m-008985 Ohri'yi de taşıyor. Yalnız Rovine yılı düzeltildi.
+- #570: antlaşma başına şehir sayısı kadar madde (Troyes, Arras, Provence…): birleştirme YAPILMADI.
+- #572: 3, 4, 5, 6, 7. maddeler (Enez, Brașov, Bizans vasallığı, 1821, Pireneler) YAPILMADI.
+- #575: Kırşehir'in 1419'da Osmanlı'ya dönüş günü teyit edilmedi (madde kaynağı yalnız TDV mehmed-i).
+- Silinen (m-009142, m-009114) ve metni değişen maddelerin çevirileri yenilenmedi; denetle, paketle, kronoloji_sira koşturulmadı.
