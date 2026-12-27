@@ -2884,3 +2884,8 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #535: Tobolsk yazılmadı: yalnız zayıf kaynak (Фирсов 2014: 2.4.1918 tutuklama; Симонов 2002: 11/19.6.1918; 22.10.1919 imzasız yayıncı notu).
 - [ ] #535: Barnaul'da Sovyet sonunun günü yok (yalnız «Haziran 1918 ortasına doğru»); 1918-06-01 ay hassasiyeti. Krasnoyarsk ve Barnaul'da 1917 Sovyet başlangıç günleri (takvim beyansız) değiştirilmedi.
 - [ ] #535: Semipalatinsk'te Alaş Orda dilimi yazılmadı (tek başına yönetim tanığı yok). Семей 2013 derlemesi okunamadı (403). Novosibirsk için yerleşim noktası yok.
+
+## BORÇ — #588 Cibâl 1071 (27.12.2026, dal emrelic-588-cibal)
+- [x] #588: Rey, Kazvin (21.8.1042), Kum, Kâşân (15.5.1051) → 6.5.1118 Büyük Selçuklu dilimi yazıldı.
+- [ ] #588: Tahran yazılmadı (abi merkez Rey bağını gösteren sayfa okunmadı; TDV 403). Sâve 1000-1118 beyanlı boşlukta kaldı.
+- [ ] #588: Rey, Kazvin, Kum'da 1118-05-06 sonrası (Irak Selçuklu ve ardılları, ilk kayıtlı dilime dek) boş; Küsgün yaklaşık 150 yıl Selçuklu egemenliği diyor, dilim yazılmadı.
