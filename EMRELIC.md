@@ -1,3 +1,33 @@
+# EMRELIC raporu — 27.12.2026 16:00 — içtima (MACAIR 27 isteği)
+
+## Yapılan
+- Devir; sınır araştırması; Rusya site denetimi pilotu; iki harita gezisi (post-it'ler, #540 dahil); araştırma tur 1-4 (veri yazılmadı). Ayrıntı: önceki rapor, koordinasyon 8b0678004.
+- Önceki dallar main'de (Moritanya/Lübnan gün düzeltmesi, Karabağ hakemliği).
+
+## Yapılmakta / yarım
+- Çalışan süreç, alt ajan, yeni iş yok.
+- Bu bilgisayarda itilmemiş commit: 0 (bütün yerel dallar, tek ölçüm).
+- 114 worktree; çoğunda commit'siz dosya var (devir.py olc). En büyükleri: ceviri-1223 (4559 dosya), ana checkout C:\atlas (2205), vigilant-villani-3029c7 (83). İçerikleri incelenmedi; hiçbiri silinmedi.
+- Bu çalışma ağacı origin/main'den 122 commit geride (commit'i yok).
+
+## Bu bilgisayardaki oturumlar (ListAgents; içerikleri okunmadı)
+- Bu oturum (EMRELIC koordinatörü): boşta, iş bekliyor.
+- EMRELIC 25 ARALIK: boşta.
+- "/devir komutuyla koordinatör devri" [513d72], 5 gün önce: boşta.
+- "Tavla uygulaması Crawford hatası": başka proje, boşta.
+
+## Yapılacak
+- Atanmış iş yok.
+
+## Emre'den beklenen
+- isg: onayı (Kuveyt, Gazze, Golan, Kıbrıs); Ağdere 1992-93 dönem kararı.
+- Eski EMRELİC oturumlarının ve bu oturumun arşivlenmesi; yeniden adlandırma.
+
+## Ölçülemeyen
+- Başka worktree'lerde doğrudan git koşturulamadı (oturum kendi ağacına kilitli); commit'siz dosyaların değeri ölçülmedi.
+
+---
+
 # EMRELIC raporu — 27 Aralık 2026 — kaynak araştırması (veri yazılmadı)
 ## ① #519 Güney Kafkasya 1917-1921 (yalnız tam metni okunan makaleler)
 | yer | gün | eski→yeni sahip | kaynak | kısa kanıt |
