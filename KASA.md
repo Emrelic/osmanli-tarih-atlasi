@@ -1,11 +1,14 @@
-# KASA raporu — 27.12 gece — KASA 26 ARALIK
+# KASA raporu — 27.12 sabah — KASA 26 ARALIK
 ## Yapılan
-main 2b2e5fc2 (denetle 0, yayın denetimi 0; Emre bu ekranda onayladı): 4 veri düzeltmesi (A-ESKIDAL-2612 kapandı; defterdeki satır henüz işaretlenmedi), postit-412, postit-413, Karabağ gün verisi, padişah kartları, postit-383/387, reform ve hat-yaslama defter notları, 4 site denetim TSV, 29 dilde 4 yeni/bayat metin.
+main 618bfe04 (denetle 0, yayın denetimi 0): postit-404-2, 435, 453-2, 377, 383, kiyi-hassasiyet-1227. Daha önce 304c1891 ve 2b2e5fc2 (demet21). Gezi: NOT-1..10 gönderildi (veri, görüntü yok).
 ## Yapılmakta
-Yok.
+Yok; yazandan düzeltme bekleniyor, gelen dal Emre'nin "sabaha kadar" onayıyla kapıya alınacak.
 ## Yapılacak
-postit-404 (origin 0ef95ee5e) kapıda reddedildi, main'e girmedi: Moynak kara maskesinin 29.12 km dışında (öneri 43.5089,58.9843); d2000-kg-tj-2 iki günde ölçülemiyor. Yazan oturum düzeltecek. BORC satırı: postit-404 açık.
+Düzeltme bekleyen: 419 (San Carlos maske dışı; dp423-kolombiya-ekvador 8k), 425 (Vâdî Sirhân kaynaksız), 429 (3 Libya kum noktası 1912-51 sahipsiz), 432 (Nesâ boşluğu), 446 (3 İskandinav noktası maske dışı), 442 (düzeltme itilmedi). claude/postit-afrika-b-1221 incelenmedi. 8k-KG-TJ-2612 açık.
 ## Emre'den beklenen
-KASA GitHub token (401, KASA 25'ten).
+kanca-mutlak-yol kararı (.claude/settings.json); KASA GitHub token (401); eski oturumların elle arşivi [1394e1] [ffbbac] [aa9702].
 ## Ölçülemeyen
-Haftalık kullanım, bağlam %; canlı site görsel denetimi yapılmadı. İmroz 04.10.1923 günü kaynakla doğrulanamadı.
+Haftalık kullanım, bağlam %; canlı sitede görsel denetim (kıyı katmanı dahil) yapılmadı; açık not listesi okunamadı.
+
+## Gezi listesi (ad/künye, tek not)
+untac 1992-93, gilbert-ellice-kolonisi, bima, mangkunegaran, luwu, buton kullanılmıyor; vietnam-sosyalist (#530).
