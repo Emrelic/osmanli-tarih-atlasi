@@ -3833,6 +3833,7 @@ window.YERLESIMLER_ASYA = [
 // HAYALET-KUNYE-1008-K · `lan-xang` künyesi 1353-01-01'de başlıyor (kesinlik yil); 1281→1353-01-01 dilimi → `__BOSLUK__`.
 //   __BOSLUK__ = künyesi olmayan yerel yapı (Raipur emsali), 'kimsenin değil' DEĞİL; komşuya İTİLMEDİ.
 { ad:"Vientiane", tur:"sehir", lat:17.9750, lon:102.6300, g:1, k:1,kd:[{f:"1281-01-01",t:"1893-10-03",k:1,m:"Vientiane"}], d:[],
+  isg:[{f:"1945-10-12",t:"1946-04-24",d:"lao-issara-hukumeti",kesinlik:"gun",kaynak:"#533: Eiji Murashima (Waseda), 'Thailand and Indochina 1945-1951', Part Two (https://waseda.repo.nii.ac.jp/record/39284/files/VietnamIndochinaJapanRelations_Murashima.pdf, 27.12.2026 okundu): 12.10.1945'te Vientiane'de Lao Issara anayasası ilan edildi; 24.04.1946'da Vientiane Fransız kuvvetlerine düştü, hükûmet Tayland'a çekildi. Tanınmayan fiilî idare: isg (Fransız hukukî sahipliği s: içinde sürer). Yalnız Vientiane yazıldı."}],
   s:[{f:"1281-01-01", t:"1353-01-01", d:"__BOSLUK__"},
      {f:"1353-01-01", t:"1707-01-01", d:"lan-xang"},
      {f:"1707-01-01", t:"1828-11-01", d:"vientiane-krallik"},
