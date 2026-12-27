@@ -789,8 +789,8 @@
     },
     {
      "yol": "data/yerlesimler_ek9.js",
-     "sha": "ccaaf7927eeacea0",
-     "bayt": 40613
+     "sha": "e84c1fadb4f2f835",
+     "bayt": 42212
     },
     {
      "yol": "data/yerlesimler_ek13.js",
@@ -814,8 +814,8 @@
     },
     {
      "yol": "data/yerlesimler_ek18.js",
-     "sha": "db27311962f4a536",
-     "bayt": 33885
+     "sha": "c3b724930315511b",
+     "bayt": 36319
     },
     {
      "yol": "data/yerlesimler_ek16.js",
@@ -928,7 +928,7 @@
      "bayt": 458129
     }
    ],
-   "bayt": 525600
+   "bayt": 526166
   },
   {
    "paket": "data/paket_15.js",
@@ -1005,8 +1005,8 @@
     },
     {
      "yol": "data/olaylar_p0057.js",
-     "sha": "d7b51e28810a2b26",
-     "bayt": 61619
+     "sha": "2ec4c487b0f444fd",
+     "bayt": 65068
     },
     {
      "yol": "data/olaylar_p0058.js",
@@ -1024,7 +1024,7 @@
      "bayt": 31208
     }
    ],
-   "bayt": 177934
+   "bayt": 181185
   },
   {
    "paket": "data/paket_16.js",
