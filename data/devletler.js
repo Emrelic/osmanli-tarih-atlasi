@@ -6061,9 +6061,9 @@ window.DEVLETLER = [
   ozet:"Ayutthaya'nın yıkılışından sonra Taksin'in kısa Thonburi döneminin ardından I. Rama'nın kurduğu, Güneydoğu Asya'da sömürgeleşmeyen tek krallık. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"tayland",
   ad_donem:[
-    { f:"1782-04-06", t:"1939-01-01", ad:"Siyam Krallığı", kaynak:"künyenin kendi başlangıcı ; J.-P. Maury (haz.), Digithèque MJP, Université de Perpignan, Thaïlande (ex-Siam), https://mjp.univ-perp.fr/constit/th.htm" },
-    { f:"1939-01-01", ad:"Tayland Krallığı", kaynak:"J.-P. Maury (haz.), Digithèque MJP, Université de Perpignan, («1939 - Le Siam devient Pratet Thai, la Thaïlande»), https://mjp.univ-perp.fr/constit/th.htm ; Hrvatska enciklopedija (LZMK), «Tajland» (od 1939), https://www.enciklopedija.hr/clanak/tajland" }
-  ], ad_donem_not:"YALNIZ YIL teyitli (1939); gün okunan akademik kaynakta yok. 1945-49'da adın geçici olarak Siyam'a dönmesi günleriyle teyit edilemedi, dilim yazılmadı (BORÇ B-AD-DONEM-1227).",
+    { f:"1782-04-06", t:"1939-06-24", ad:"Siyam Krallığı", kaynak:"künyenin kendi başlangıcı ; Preecha Juntanamalaga, «Thai or Siam?», Names 36/1-2 (1988) s.75, https://ans-names.pitt.edu/ans/article/download/1181/1180" },
+    { f:"1939-06-24", ad:"Tayland Krallığı", kaynak:"Preecha Juntanamalaga, «Thai or Siam?», Names 36/1-2 (1988) s.75: «to be effective from June 24, 1939» (anayasal onay 3.10.1939), https://ans-names.pitt.edu/ans/article/download/1181/1180" }
+  ], ad_donem_not:"24.6.1939: ad değişikliği duyurusunun yürürlük günü. 1945-48 ARASI DİLİM BİLEREK YAZILMADI: 7.9.1945'te yalnız İngilizce ve Fransızca ad «Siam»a döndü, Tayca «Prathet Thai» değişmedi (Juntanamalaga s.77; FRUS 1945 VI, Siam giriş notu, https://history.state.gov/historicaldocuments/frus1945v06/ch13); Türkçe adın o yıllarda «Siyam»a döndüğünü gösteren kaynak okunmadı. Bitiş de günsüz: aynı makale 8.4.1948 sonrası «promptly» der, yaygın 1949 yılı ve günü okunan metinde doğrulanamadı.",
   kronoloji:[
     { kimlik:"m-026454", odak_yer:["Bangkok"], t:"1782-04-06", tur:"kurulus", b:"General Chakri (I. Rama), Bangkok'u başkent yaparak hanedanı kurdu" },
     { kimlik:"m-027634", odak_yer:["Bangkok"], t:"1855-01-01", tur:"antlasma", b:"Bowring Antlaşması ile İngiltere'ye ticarî ayrıcalıklar verildi" },
