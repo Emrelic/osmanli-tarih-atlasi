@@ -1685,3 +1685,8 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
 | CE-NESA-1227 | 27.12 | postit-432-2 | Nesâ Gazneli sahipliğinin sonu | Belleten (belleten.gov.tr/eng/full-text/3791/tur); atlas kaydı (TDV alıntıları Serahs kaydından devralındı, Nesâ maddesi 403 yüzünden okunmadı) | Belleten: Nesâ 1035te Tuğrula verildi; atlas Gazneli ucu 1040-05-23 | ARAŞTIRILMADI (hakem bekliyor) | Atlas 1040-05-23 KALIR; ikinci bağımsız akademik kaynak gelene kadar |
+## MAC 27.12.2026 (post-it takipçisi, postit-429-2) açık çelişki
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| CE-MURZUK-1227 | 27.12 | postit-429-2 | Murzuk (Fizan) kaydı 1912-10-18→1943-01-23 tek parça italya | TDV Fizan (Kemal Kahraman, islamansiklopedisi.org.tr/fizan, Chrome ile okundu); atlas kaydı data/yerlesimler.js Murzuk (Fizan) | TDV: İtalyan girişi Ağustos 1914, sonra geri çekiliş, 1930'da Graziani yeniden işgali, 1942'ye kadar İtalyan idaresi. Atlas: 1912-10-18→1943-01-23 kesintisiz italya | ARAŞTIRILMADI (hakem bekliyor) | Veri ŞİMDİ DEĞİŞTİRİLMEDİ. postit-429-2 İdehân Murzuk, İdehân Ubârî ve Ramletü Murzuk'ta 1912-10-18→1930-01-01 aralığını beyanlı __BOSLUK__ yazdı; ana Murzuk kaydıyla farkı hakem kararına kadar açık |
