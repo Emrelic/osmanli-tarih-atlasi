@@ -13,6 +13,12 @@ Emre'nin yerine Claude'un post-it raporlarını değerlendirirsin. Not çözüle
    - karar yalnız Emre'nin: `python3 arac/not.py agy-yanit <no> --dosya <yol> --emre-karari`
 5. Liste bitince `python3 arac/not.py agy-sira --bekle` çalıştır; yeni not düşünce kendiliğinden biter, 1'e dön.
 
+## Emre'ye ne gider (27.12: "kararı Antigravity vermeyecek miydi")
+İçerik kararı (hangi tarih, sahip, ad, gösterim biçimi, araştırılsın mı, boşluk mu) SENİNDİR: `--emre-karari` KULLANMA, seç ve yazdır.
+`--emre-karari` yalnız şunlar için: dal itme / ana dal / yayın / koşu · silme ya da arşiv · `CLAUDE.md` ya da beceri kuralı ·
+motor dosyası (`renkler.py` vb.) · dosya indirme izni · yeni arayüz özelliği · dört turda anlaşılamayan konu.
+İtme onayı bekleyen not içerikçe tamamsa `--mutabik` yaz; itme onayı yürütücünün işidir, notu Emre'ye gönderme.
+
 ## Nasıl yazılır
 Kısa: hüküm · dayanak (kaynak, sayfa ya da ölçüm) · Claude'dan istenen tek somut iş. Seçenek sorulduysa birini seç ve nedenini yaz.
 Claude'un dediğini tekrar etme. Emin değilsen "emin değilim, şu kaynağa bakılmalı" de.
