@@ -566,6 +566,24 @@ def k_zincir(a):
     print("Sahibi uyuyan %d: %s" % (len(uyuyan), " ".join("#%d" % n for n in uyuyan)))
 
 
+SIKISIK_UST = 2     # donanım sıkışıkken bir yürütücünün birlikte taşıdığı en çok not (olağanda GRUP_UST)
+
+
+def donanim_sikisik():
+    """Emre 27.12: "donanım kaldırmazsa sahiplendirmeyi yavaşlat". Yalnız macOS ölçülür; ölçülemezse False."""
+    if sys.platform != "darwin":
+        return False
+    import subprocess
+    try:
+        bos = int(re.search(r"(\d+)%", subprocess.run(["memory_pressure", "-Q"], capture_output=True, text=True,
+                                                     timeout=20).stdout).group(1))
+        t = subprocess.run(["sysctl", "-n", "vm.swapusage"], capture_output=True, text=True, timeout=20).stdout
+        top, kul = (float(re.search(k + r" = ([\d.]+)M", t).group(1)) for k in ("total", "used"))
+    except (OSError, AttributeError, subprocess.SubprocessError):
+        return False
+    return bos < 20 or (bos < 45 and top > 0 and kul / top > 0.8)
+
+
 def k_is_bekle(a):
     """YÜRÜTÜCÜ BEKLEMESİ: yeni oturum açılamasa da zincir yürür — açık yürütücü işi kendi alır.
     Bir sorguda iki şeye bakar: kendi notlarımdan sırası Claude'da olan · yer varsa alınacak not.
@@ -581,14 +599,15 @@ def k_is_bekle(a):
                 print("CEVAP #%d%s · %s" % (i["number"], " [mutabik: uygula, kapat]" if MUTABIK in etiketler(i) else "",
                                             (i.get("title") or "")[:70]))
             yeni = []
-            if not a.yalniz_cevap and len(canli) < GRUP_UST:
+            ust = SIKISIK_UST if donanim_sikisik() else GRUP_UST
+            if not a.yalniz_cevap and len(canli) < ust:
                 yeni = [i for i in sahip_sirasi([i for i in hepsi if sahip_ister(i, a.model)]) if i not in benim]
                 if a.makine:     # önce bu makinenin açtığı gezi notları; bitince ötekiler (sıralama kararlı)
                     benim_gezi = "gezi:" + a.makine.lower()
                     yeni.sort(key=lambda i: benim_gezi not in etiketler(i))
                     if a.yalniz_makine:
                         yeni = [i for i in yeni if benim_gezi in etiketler(i)]
-            for i in yeni[:GRUP_UST - len(canli)]:
+            for i in yeni[:ust - len(canli)]:
                 print("YENI #%d%s · %s" % (i["number"], " (sahibi uyuyor)" if sahip_etiketleri(i) else "",
                                            (i.get("title") or "")[:70]))
             if cevap or yeni:
