@@ -30,11 +30,13 @@ süre için kullanılamaz, bayt için kullanılabilir.** Telefon koşusunu tek b
 
 ## Karar belgesine göre farklar
 
-1. **Bayt düştü, süre düşmedi.** Aktarım 70 → ~24 MB (−%65, her iki kipte), ama masaüstü `load` 17,6 → 18,9 sn
-   (Mac ↔ LAB, kaba) ve telefon `load` 72,7 → 73,7 sn. Betik süresi 7,6 sn (masaüstü) ve 21,8 sn (telefon, 4× kısma).
-   **Yorum (kanıtlanmadı):** açılış bant genişliğine değil işlemciye ve istek sayısına bağlı; dolgu dilimlemesi baytı
-   azalttı, süreyi azaltmadı. Mac'te 70 MB'ı 17,6 sn'de indiren aynı açılış, 24 MB'ta aynı sürede bitiyorsa darboğaz
-   bayt değildir. Doğrulamak için: aynı makinede dolgu-öncesi sürümle (`?parca=0` yedek yolu) yan yana ölçüm.
+1. **Bayt düştü: geçerli. Süre için karşılaştırma YOK.** Aktarım 70 → ~24 MB (−%65, her iki kipte); bayt sayısı
+   makineden bağımsızdır, bu karşılaştırma geçerlidir. Süreler (25.12 Mac, 27.12 LAB) **farklı makine, işlemci ve ağda**
+   ölçüldü; "süre düştü/düşmedi" denemez. Aynı makinede önce/sonra ölçümü **yapılmadı.** LAB'daki tek mutlak süre:
+   masaüstü `load` 18,9 sn, betik süresi 7,6 sn; telefon (çakışan koşu) betik süresi 21,8 sn.
+   **Hipotez (kanıtlanmadı):** açılış süresi bayttan çok işlemciye ve istek sayısına (~890) bağlı olabilir. Sınamak için:
+   aynı makinede dolgu-öncesi sürümle (`?parca=0` yedek yolu) yan yana ölçüm. Koordinatör bunu Mac boşalınca
+   Mac'te yaptıracak; LAB'da tekrarlanmaz.
 2. **Karar 4 eşiği (ilk açılış 25 MB):** bu açılış günü için 24,1–24,4 MB, eşiğin hemen altında; payı ~0,6–0,9 MB.
    `SONUC-DOLGU.md`deki geç açılışlı ülkeler (ABD 28,8 · Almanya 35,9 · Rusya 25,5 MB) bugün **yeniden ölçülmedi**; o
    rakamlar yerel sunucudandı, ABD/Almanya/Rusya için kabul ölçütü (a) hâlâ açık sayılmalı.
@@ -68,7 +70,7 @@ süre için kullanılamaz, bayt için kullanılabilir.** Telefon koşusunu tek b
 
 Sıra öneridir; hiçbirine başlanmadı, hiçbiri `main`e dokunmadan başlayamaz.
 
-1. **Yan yana ölçüm:** dolgu dilimli yol ↔ `?parca=0` yedek yolu, aynı makine, aynı betik. Süre bayttan mı çıkıyor sorusunun cevabı.
+1. **Yan yana ölçüm:** dolgu dilimli yol ↔ `?parca=0` yedek yolu, aynı makine, aynı betik. Sürenin bayta mı işlemciye mi bağlı olduğunun cevabı. Koordinatör Mac'te yaptıracak (LAB'da değil).
 2. **Tek başına telefon koşusu** (çakışmasız) ve en az 3 koşunun ortancası; şu an tek koşu var.
 3. **Geç açılış günleri** (ABD 1776, Almanya 1871, Rusya 1380) canlıda; karar 2'nin kabul ölçütü (a).
 4. **Açılışta gerçekten çalıştırılan betik oranı** (Chrome Coverage / `Profiler`): 388 `data/` betiğinin kaçı ilk karede
