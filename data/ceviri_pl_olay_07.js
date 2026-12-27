@@ -1,6 +1,11 @@
 /* ÇEVİRİ pl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pl","olay",{
+"OLAYLAR_T5_1000A:1100-01-01:0":{"b": ["Niksar pod władzą Danişmendydów — poświadczenie datowane w źródle", "81181870"], "d": ["Źródło ukazuje miasto Niksar w tej dacie pod zarządem Danişmendydów; wcześniejsze posiadanie nie jest w źródle datowane (mapa pokazuje okres przed tą datą jako pusty).", "94589db1"]},
+"OLAYLAR_T5_1000A:1102-09-18:0":{"b": ["Danişmendyda Gümüştegin Gazi zajął Malatyę", "87f1166c"], "d": ["Gümüştegin Gazi zdobył Malatyę po zakończeniu oblężenia.", "2d0e9668"]},
+"OLAYLAR_T5_1000A:1106-09-02:0":{"b": ["Kılıcarslan I przejął Malatyę", "eca366d5"], "d": ["Po śmierci Gümüştegina Kılıcarslan I przyłączył Malatyę do ziem seldżuckich po oblężeniu trwającym ponad dwa miesiące.", "69bdbc2c"]},
+"OLAYLAR_T5_1000A:1108-03-04:0":{"b": ["Mazjadyda Sadaka zginął pod Numanijją, Hilla przeszła pod Seldżuków", "e5ecea7c"], "d": ["Muhammad Tapar pokonał Sadakę; jego syn Dubajs dostał się do niewoli i nie pozwolono mu wrócić do Hilli.", "be1e2910"]},
+"OLAYLAR_T5_1000A:1111-01-01:0":{"b": ["İlarslan odzyskał Elbistan od Tankreda", "923962c2"], "d": ["İlarslan, atabeg melika Malatyi Tuğrul Arslana, odzyskał Elbistan zajęty przez Tankreda, księcia Antiochii.", "ce0754bd"]},
 "OLAYLAR_T5_1000A:1112-01-01:0":{"b": ["Artukida Belek zapanował nad Harputem", "83425a6e"], "d": ["Belek b. Behram, wnuk Artuk Beja, zapanował nad Harputem i założył swój beylik z ośrodkiem w Palu.", "ff838897"]},
 "OLAYLAR_T5_1000A:1116-01-01:0":{"b": ["Niğde pod władzą państwa Seldżuków anatolijskich (tureckich) — poświadczenie datowane w źródle", "dfb24c4b"], "d": ["Źródło ukazuje miasto Niğde w tej dacie pod zarządem państwa Seldżuków anatolijskich (tureckich); wcześniejsze posiadanie nie jest w źródle datowane (mapa pokazuje okres przed tą datą jako pusty).", "a887c210"]},
 "OLAYLAR_T5_1000A:1117-01-01:0":{"b": ["Dubajs wrócił do Hilli", "9bc0e03a"], "d": ["Po śmierci Muhammada Tapara Dubajs mógł udać się do Hilli za panowania sułtana seldżuckiego Iraku, Mahmuda.", "d9aec87c"]},

@@ -1,6 +1,7 @@
 /* ÇEVİRİ it · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("it","olay",{
+"OLAYLAR_GEZGINLER:1872-02-14:0":{"b": ["Pretoria – Wakkerstroom (Marthinus Wesselstroom) – Utrecht – Greytown – Pietermaritzburg (Baines 1872)", "d685e73a"], "d": ["Itinerario: Pretoria → Marthinus Wesselstroom (Wakkerstroom) → Utrecht → Greytown → Pietermaritzburg. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "6e63156a"]},
 "OLAYLAR_GEZGINLER:1873-02-02:0":{"b": ["Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)", "d69af185"], "d": ["Itinerario: Bagamoyo → Simbamwenni → Kanyenye (Ugogo) → Kazeh (Tabora) → guado del Malagarazi → Ujiji. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "fa122f5a"]},
 "OLAYLAR_GEZGINLER:1873-07-26:0":{"b": ["Dingyuanying – Galpin Gobi – Urga – Kjachta (attraversamento del Gobi dall'Alashan; Prževal'skij)", "6083360e"], "d": ["Itinerario: Dingyuanying (Bayanhot) → Urga (Ulan Bator) → Kjachta. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "0f294e6c"]},
 "OLAYLAR_GEZGINLER:1874-01-01:0":{"b": ["Nyangwe – Kasongo (Maniema) (base di Tippu Tip nel Maniema)", "30e57b4a"], "d": ["Itinerario: Nyangwe → Kasongo (Maniema). L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "a29d1a16"]},
