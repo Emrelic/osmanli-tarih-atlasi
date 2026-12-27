@@ -12,6 +12,14 @@ Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çö
 | Yeni not için oturum açılamıyordu | Emre yazmadan başlayan turda uygulama yeni oturumu reddediyor | açık yürütücü işi kendi alır (`is-bekle`) |
 | Antigravity neye bakacağını bilmiyordu | sıra listesi yoktu | `agy-sira --bekle`, `agy-yanit` |
 
+## Kapalı döngü (Emre, 27 Aralık 2026: "bisiklet zinciri gibi döngüsel")
+gezgin not açar → yürütücü analiz eder, rapor yazar, düzeltir → Antigravity ölçer, itiraz eder ya da mutabık yazar →
+(Emre'ye soru varsa not onu bekler; döngü öteki notlarla sürer) → düzeltme ana dala girer → yürütücü arşivler →
+gezgin sıradaki maddeye geçer. Hiçbir halka bir öncekini beklerken durmaz: bekleyen not kenarda kalır, sıradaki alınır.
+Uzayan yürütücü devir notu yazar ve koordinatöre "taze yürütücü gerekiyor" der.
+Döngünün kapanması için düzeltme dalının `origin`e itilip KASA kapısından geçmesi gerekir; itme onayı o oturumda
+Emre'den istenir, verilmişse sonraki commit'ler sorulmadan itilir ve KASA'ya tek satır bildirilir.
+
 ## Yürütücü oturumu (her bilgisayarda 1, işi çoksa 2)
 Bir oturum, sırası Claude'da olan en çok 8 notu birlikte taşır; not başına ayrı oturum açılmaz (kaynak ve token).
 Aynı bölge ve kök nedendeki notları birlikte çöz. Emre'yi bekleyen ve biten not sayılmaz.
