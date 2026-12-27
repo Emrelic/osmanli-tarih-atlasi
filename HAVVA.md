@@ -1,8 +1,7 @@
 # HAVVA raporu — 27.12.2026 — yeni HAVVA oturumu (oturum:9bf36c, terminal)
-## Yapılan (dal worktree-postit-havva-496, yerel)
-- #496 #507 #489 cevaplandı (main'de). #500 #485: 3051ea233. #525: kaynak isteği açık.
-- Borç payı: 3 satır ölçümle kapanmış, 4 satırda kaynak arandı gün çıkmadı (borç B-HAVVA-1227-BORCPAY).
+## Yapılan
+- #496 #507 #489 cevaplandı (main'de). #500 #485 #525 ve borç defteri: origin/worktree-postit-havva-496 = 18ac7c044 (itildi; denetle koşmadı).
 ## Yapılacak
-- Borç 2556, 2614, 2630, 2644 denenmedi; 2669 postit-425'i, 2704 kaynağı, 2706 kararı bekliyor.
+- Ön kapı (genel koordinatör, iniş sonrası). Borç 2556, 2614, 2630, 2644 denenmedi; 2669 postit-425'i, 2706 Cimma kararını bekliyor.
 ## Emre'den beklenen
-- Dalın origin'e itilmesine onay (bu oturumun ekranında).
+- Yok (itme onayı verildi). Cimma 18.11.1936 tek kaynak kararı açık.
