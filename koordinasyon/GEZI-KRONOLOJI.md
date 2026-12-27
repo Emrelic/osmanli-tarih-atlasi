@@ -19,7 +19,12 @@ MAC pilot: önce `osmanli`. Bir devlet bitmeden sıradakine geçilmez.
      (dosya adı, commit, not numarası, "BEYANLI YAKLAŞIKLIK" gibi çalışma dili, kırık karakter).
 3. Sorun varsa: `py arac/not_ac.py --kim <AD> --gun <t> --enlem … --boylam … --dosya F`. İlk satır yer + sorun; sonra
    **Görünen · Olması gereken · Madde** (`t#n`) · **Veride**. Aynı kök nedenin birçok yeri tek nottur.
-4. On madde bitince `node arac/gezi_madde.js bitti <devlet> <son t#n>`; 1'e dön.
+   **HARİTA ZORUNLU (Emre, 27.12 akşam):** her maddede `koordinasyon/GEZI-BAK.js`teki `geziBak(gün, başlık)` koşulur (sayfada bir kez
+   yüklenir; madde başına ~6 sn). Bir gün önce ile o günü karşılaştırır: madde toprak değişimi anlatıyor ama `degisim` boşsa,
+   ya da harita değişiyor ama madde anlatmıyorsa BULGUDUR. `bos` > 0 karada boyasız yer demektir. Toprak değişimi olan ya da
+   sayımı tuhaf çıkan her maddede ekran görüntüsü alıp gözle bak: etiket, sembol, sınır hizası, leke, enklav.
+   Metin kusurları (mükerrer, çalışma dili) önce betikle aranır; gezginin asıl işi haritadır.
+4. On madde bitince `node arac/gezi_madde.js bitti <devlet> <son t#n> --harita <n>` (dilimin en az %80'inde haritaya bakılmadıysa reddeder); 1'e dön.
 
 ## Maddelerin birbiriyle ilintisi (Emre, 27 Aralık 2026)
 Bir devlete başlarken `node arac/gezi_madde.js tekrar <devlet>` koştur: mükerrer madde ve yinelenen cümle ADAYLARINI listeler.

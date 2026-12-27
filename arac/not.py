@@ -33,7 +33,12 @@ ZİNCİR (Emre 27 Aralık 2026 — Claude yazar, Antigravity Emre'nin yerine de�
     py arac/not.py al N --havuz                      yürütücü birbirinden ayrı notlar da alabilir (en çok 8 canlı not)
     py arac/not.py agy-sira [--bekle]                ANTIGRAVITY: sırası ondaki notlar (boşsa çıkış 3; --bekle bekler)
     py arac/not.py agy-yanit N --dosya F [--mutabik | --emre-karari]
-Ek etiketler: `mutabik` = Antigravity çözümü kabul etti, Claude kapatır · `karar:emre` = yalnız Emre
+    py arac/not.py kaynak N --istek "TDV isa-celebi: ..."   kaynağı açamadım, okuyucu okusun
+    py arac/not.py kaynak-sira [--bekle] | kaynak-yanit N --dosya F     KAYNAK OKUYUCU (Mac, Chrome)
+    py arac/not.py yanit N --dosya F --durum cozuldu --kosu-bekliyor    haritada sonraki koşuda görünecek
+    py arac/not.py arsivle N --haritada-gordum       koşu bekleyen not, haritada bakıldıktan sonra
+KANIT ŞARTI: `cozuldu`/`dogru-bulundu` yanıtı, `--mutabik` ve `agy-coz` metninde "Kanıt:" satırı yoksa araç reddeder.
+Ek etiketler: `kosu-bekliyor` · `kaynak-bekliyor` · `bakan:<model>` · `mutabik` = Antigravity çözümü kabul etti, Claude kapatır · `karar:emre` = yalnız Emre
 karar verebilir (yayın, silme, arşiv, kural, görünüş) ya da TUR_UST turda anlaşılamadı.
 
 Etiketler: `son:claude` | `son:emre` = son sözü kim söyledi (site listede gösterir) ·
@@ -87,6 +92,9 @@ UYKU_SAAT = 6       # sıra Claude'dayken not bu kadar saat hiç kımıldamadıy
 AGY_ONEK = "[Antigravity — Emre adına] "
 MUTABIK = "mutabik"
 KARAR_EMRE = "karar:emre"
+KOSU = "kosu-bekliyor"        # düzeltme hazır ama haritada ancak sonraki tam koşudan sonra görünür (Emre 27.12)
+KAYNAK = "kaynak-bekliyor"    # kaynağı bu oturum açamadı; Chrome'lu kaynak okuyucu okuyacak
+BAKAN = "bakan:"              # nota bakan modelin izi: bakan:opus | bakan:sonnet | bakan:antigravity
 TUR_UST = 4         # Emre'nin son sözünden beri Antigravity bu kadar yazdı, mutabakat yoksa karar Emre'ye çıkar
 KAPALI = ("cozuldu", "dogru-bulundu")
 MODEL_OPUS = "model:opus"   # motor/geometri notu: Sonnet oturumu almaz, sitede 🧠 Opus rozeti
@@ -264,7 +272,11 @@ def kimde(issue):
     """Not kimi bekliyor: 'bitti' | 'emre' | 'claude' | 'antigravity' — yalnız etiketlerden."""
     et, durum = etiketler(issue), coz(issue)[1]
     son = son_yazan(issue)
+    if KAYNAK in et:
+        return "kaynak"
     if son == "claude" and MUTABIK in et and durum in KAPALI:
+        if KOSU in et:
+            return "kosu"
         return "bitti"                # Emre sitede arşivler
     if son == "claude" and KARAR_EMRE in et:
         return "emre"
@@ -460,12 +472,61 @@ def durum_yaz(no, yeni):
     gh("/issues/%d/labels" % no, "PUT", {"labels": etiketler}, yazma=True)
 
 
+def kanit_iste(metin):
+    """İki yapay zekânın anlaşması kanıt değildir (Emre 27.12): çözüm ya da mutabakat yazan yorum dayanağını gösterir."""
+    if not re.search(r"(?im)^[\W_]*Kanıt\s*:[\s*_]*\S.{14,}", metin):
+        raise ValueError("'Kanıt:' satırı yok. Biçim: `Kanıt: <yazar, eser, sayfa ya da URL> — \"<kısa alıntı>\"` "
+                         "ya da `Kanıt: ölçüm — <komut> → <sonuç>`. Kaynağı açamadıysan: not.py kaynak N --istek \"...\"")
+
+
+def k_kaynak(a):
+    """Kaynağı açamayan oturum isteğini yazar; not, okuyucu cevap verene kadar kimsenin sırasını tutmaz."""
+    gh("/issues/%d/comments" % a.no, "POST", {"body": ONEK + "**KAYNAK İSTEĞİ:** " + a.istek.strip()}, yazma=True)
+    gh("/issues/%d/labels" % a.no, "POST", {"labels": [KAYNAK]}, yazma=True)
+    print("#%d kaynak bekliyor" % a.no)
+
+
+def k_kaynak_sira(a):
+    while True:
+        try:
+            l = [i for i in notlar() if KAYNAK in etiketler(i)]
+            for i in l:
+                ist = [c["body"] for c in yorumlar_hepsi(i["number"]) if "KAYNAK İSTEĞİ:" in (c.get("body") or "")]
+                print("#%d %s\n    %s" % (i["number"], (i.get("title") or "")[:80],
+                                          " ".join((ist[-1] if ist else "istek yazılmamış").split())[:500]))
+            if l or not a.bekle:
+                return 0 if l else BOS_YOK
+        except (Olculemedi, RuntimeError) as e:
+            if not a.bekle:
+                raise
+            print("geçici hata, sürüyor: %s" % e, file=sys.stderr)
+        sys.stdout.flush()
+        time.sleep(180)
+
+
+def k_kaynak_yanit(a):
+    """Okuyucunun cevabı: ne okundu, sayfa, KISA alıntı. Sıra Claude'a döner (yorum son:emre gibi uyandırır)."""
+    with open(a.dosya, encoding="utf-8") as f:
+        metin = f.read().strip()
+    kanit_iste(metin)
+    i = gh("/issues/%d" % a.no)
+    gh("/issues/%d/comments" % a.no, "POST", {"body": ONEK + "**KAYNAK OKUNDU:** " + metin}, yazma=True)
+    etiket_sil(a.no, KAYNAK)
+    son_yaz(i, "emre")
+    print("#%d kaynak cevabı yazıldı" % a.no)
+
+
 def k_yanit(a):
     with open(a.dosya, encoding="utf-8") as f:
         metin = f.read().strip()
     if not metin:
         raise ValueError("yanıt dosyası boş")
     metin = re.sub(r"^\s*🤖\s*\*\*Claude\*\*\s*—\s*", "", metin)   # önek iki kez basılmasın
+    if a.durum in KAPALI:
+        kanit_iste(metin)
+    if a.kosu_bekliyor:
+        metin += "\n\n🗺️ **KOŞU BEKLİYOR:** düzeltme veride hazır; haritada ancak sonraki tam koşudan sonra görünür. " \
+                 "Koşudan sonra haritada bakılmadan arşivlenmez."
     c = gh("/issues/%d/comments" % a.no, "POST", {"body": ONEK + metin}, yazma=True)
     print("yazıldı:", c["html_url"])
     if a.durum:
@@ -477,6 +538,8 @@ def k_yanit(a):
         etiket_sil(a.no, KARAR_EMRE)      # Emre cevap vermişti; yeni tur başlıyor
     if a.emre_karari:
         gh("/issues/%d/labels" % a.no, "POST", {"labels": [KARAR_EMRE]}, yazma=True)
+    if a.kosu_bekliyor:
+        gh("/issues/%d/labels" % a.no, "POST", {"labels": [KOSU]}, yazma=True)
     if MUTABIK in etiketler(i) and coz(i)[1] not in KAPALI:
         etiket_sil(a.no, MUTABIK)         # çözüm değişti: Antigravity yeniden baksın
     if a.birak:
@@ -490,6 +553,8 @@ def k_agy_yanit(a):
         metin = f.read().strip()
     if not metin:
         raise ValueError("yanıt dosyası boş")
+    if a.mutabik:
+        kanit_iste(metin)
     i = gh("/issues/%d" % a.no)
     if i.get("state") != "open":
         raise ValueError("#%d kapalı" % a.no)
@@ -531,6 +596,7 @@ def k_agy_al(a):
             print("#%d alınamaz (sahipli ya da sırası başkasında)." % i["number"])
             continue
         if almaya_calis(i, AGY):
+            gh("/issues/%d/labels" % i["number"], "POST", {"labels": [BAKAN + "antigravity"]}, yazma=True)
             print("ALINDI #%d · oturum:%s\n" % (i["number"], AGY))
             return k_oku(argparse.Namespace(no=i["number"]))
     print("Alınacak not yok.")
@@ -543,6 +609,7 @@ def k_agy_coz(a):
         metin = f.read().strip()
     if not metin:
         raise ValueError("yanıt dosyası boş")
+    kanit_iste(metin)
     i = gh("/issues/%d" % a.no)
     if OTURUM + AGY not in sahip_etiketleri(i):
         raise ValueError("#%d sende değil; önce `agy-al`" % a.no)
@@ -575,7 +642,7 @@ def k_agy_sira(a):
 
 def sahip_ister(i, model=None):
     """Bitmemiş, Emre'yi beklemeyen ve sahibi olmayan (ya da sahibi uyuyan) not."""
-    if kimde(i) in ("bitti", "emre") or (model and model != "opus" and MODEL_OPUS in etiketler(i)):
+    if kimde(i) not in ("claude", "antigravity") or (model and model != "opus" and MODEL_OPUS in etiketler(i)):
         return False
     return not sahip_etiketleri(i) or uyuyor(i)
 
@@ -586,7 +653,7 @@ def sahip_sirasi(l):
 
 
 def k_zincir(a):
-    k = {"claude": [], "antigravity": [], "emre": [], "bitti": []}
+    k = {"claude": [], "antigravity": [], "kaynak": [], "emre": [], "kosu": [], "bitti": []}
     sahipsiz, uyuyan = [], []
     for i in notlar():
         k[kimde(i)].append(i)
@@ -596,7 +663,7 @@ def k_zincir(a):
             elif uyuyor(i):
                 uyuyan.append(i["number"])
     ad = {"claude": "Claude'u bekliyor", "antigravity": "Antigravity'yi bekliyor",
-          "emre": "Emre'yi bekliyor", "bitti": "Bitti, arşiv bekliyor"}
+          "emre": "Emre'yi bekliyor", "kaynak": "Kaynak okunmasını bekliyor", "kosu": "Koşu bekliyor (haritada)", "bitti": "Bitti, arşiv bekliyor"}
     for x, l in k.items():
         en = min((i.get("updated_at") or "" for i in l), default="-")
         print("%-26s %3d · en eski hareket %s · %s" % (ad[x], len(l), en,
@@ -712,7 +779,7 @@ def k_al(a):
             r = k_oku(argparse.Namespace(no=i["number"]))
             ad_hatirlat(i["number"], devam=True)
             return r
-        adaylar = [i for i in adaylar if kimde(i) not in ("bitti", "emre")]
+        adaylar = [i for i in adaylar if kimde(i) in ("claude", "antigravity")]
         # Sıra: sahipsizler önce (sahipliler yalnız 7 gün sessizse alınır); içinde Emre'nin
         # yazdıkları (son:emre) önce, sonra eski notlar; en eski önce.
         adaylar = sorted(adaylar, key=lambda i: (bool(sahip_etiketleri(i)),
@@ -734,6 +801,8 @@ def k_al(a):
         if almaya_calis(i, kim):
             if grup:
                 gh("/issues/%d/labels" % i["number"], "POST", {"labels": [grup]}, yazma=True)
+            if a.model:
+                gh("/issues/%d/labels" % i["number"], "POST", {"labels": [BAKAN + a.model]}, yazma=True)
             print("ALINDI #%d · oturum:%s%s%s\n" % (i["number"], kim, (" · " + grup) if grup else "",
                                                   (" · " + neden) if neden else ""))
             if grup:
@@ -935,6 +1004,9 @@ def k_durum(a):
 
 
 def k_arsivle(a):
+    if KOSU in etiketler(gh("/issues/%d" % a.no)) and not a.haritada_gordum:
+        raise ValueError("#%d koşu bekliyor: koşudan sonra haritada bak (koordinasyon/GEZI-BAK.js), sonra "
+                         "`arsivle %d --haritada-gordum`" % (a.no, a.no))
     gh("/issues/%d/labels" % a.no, "POST", {"labels": ["not:arsiv"]}, yazma=True)
     gh("/issues/%d" % a.no, "PATCH", {"state": "closed", "state_reason": "completed"}, yazma=True)
     print("#%d arşive gitti" % a.no)
@@ -954,6 +1026,7 @@ def main():
     s = alt.add_parser("yanit"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
     s.add_argument("--durum", choices=DURUMLAR); s.add_argument("--birak", action="store_true")
     s.add_argument("--emre-karari", action="store_true", help="yalnız Emre karar verebilir (karar:emre)")
+    s.add_argument("--kosu-bekliyor", action="store_true", help="sonuç haritada ancak sonraki tam koşudan sonra görünür")
     s.add_argument("--kim"); s.set_defaults(f=k_yanit)
     s = alt.add_parser("agy-yanit"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
     g = s.add_mutually_exclusive_group()
@@ -991,7 +1064,13 @@ def main():
     s.set_defaults(f=k_sahipsiz_bekle)
     s = alt.add_parser("durum"); s.add_argument("no", type=int); s.add_argument("durum", choices=DURUMLAR)
     s.set_defaults(f=k_durum)
-    s = alt.add_parser("arsivle"); s.add_argument("no", type=int); s.set_defaults(f=k_arsivle)
+    s = alt.add_parser("kaynak"); s.add_argument("no", type=int); s.add_argument("--istek", required=True)
+    s.set_defaults(f=k_kaynak)
+    s = alt.add_parser("kaynak-sira"); s.add_argument("--bekle", action="store_true"); s.set_defaults(f=k_kaynak_sira)
+    s = alt.add_parser("kaynak-yanit"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
+    s.set_defaults(f=k_kaynak_yanit)
+    s = alt.add_parser("arsivle"); s.add_argument("no", type=int)
+    s.add_argument("--haritada-gordum", action="store_true", help="koşudan sonra haritada bakıldı"); s.set_defaults(f=k_arsivle)
     a = p.parse_args()
     try:
         return a.f(a) or 0

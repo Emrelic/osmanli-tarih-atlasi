@@ -236,7 +236,7 @@
     var v = null;
     if (m) { try { v = JSON.parse(m[1]); } catch (e) { v = null; } }
     if (!v) return null;
-    var durum = "acik", son = null, oturum = [], opus = false, yeni = false;
+    var durum = "acik", son = null, oturum = [], opus = false, yeni = false, kosu = false, karar = false;
     (is.labels || []).forEach(function (l) {
       var n = typeof l === "string" ? l : l.name;
       if (n && n.indexOf("not:") === 0 && DURUM[n.slice(4)]) durum = n.slice(4);
@@ -244,12 +244,14 @@
       if (n && n.indexOf("son:") === 0) son = n.slice(4);
       if (n && n.indexOf("oturum:") === 0) oturum.push(n.slice(7));
       if (n === "model:opus") opus = true;
+      if (n === "kosu-bekliyor") kosu = true;    // düzeltme hazır, haritada sonraki tam koşuda (Emre 27.12)
+      if (n === "karar:emre") karar = true;
       if (n === YENI) yeni = true;
     });
     if (!son && !is.comments) son = "emre";
     var gi = gunIdx(v.gun);
     return {
-      no: is.number, baslik: is.title, durum: durum, url: is.html_url, son: son, oturum: oturum, opus: opus, yeni: yeni,
+      no: is.number, baslik: is.title, durum: durum, url: is.html_url, son: son, oturum: oturum, opus: opus, yeni: yeni, kosu: kosu, karar: karar,
       yorum: is.comments || 0, veri: v, gi: gi,
       fi: v.gorunur ? gunIdx(v.gorunur.f) : gi,
       ti: v.gorunur ? gunIdx(v.gorunur.t) : gi
@@ -1129,6 +1131,8 @@
   }
   function oturumCip(n) {
     var f = document.createDocumentFragment();
+    if (n.kosu) { var ks = el("span", "gn-oturum gn-kosu", "🗺️ Koşu bekliyor"); ks.title = "Düzeltme hazır; haritada sonraki tam koşudan sonra görünür"; f.appendChild(ks); }
+    if (n.karar) { var kr = el("span", "gn-oturum gn-karar", "❓ Senin kararın"); kr.title = "Claude ve Antigravity karara bağlayamadı"; f.appendChild(kr); }
     if (n.opus) { var o = el("span", "gn-oturum gn-opus", "🧠 Opus"); o.title = "Motor/geometri notu — Opus oturumu aç"; f.appendChild(o); }
     if (n.oturum && n.oturum.length) f.appendChild(el("span", "gn-oturum", "🔒 " + n.oturum.join(", ")));
     return f.childNodes.length ? f : null;

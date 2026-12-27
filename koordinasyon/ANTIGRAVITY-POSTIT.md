@@ -31,6 +31,12 @@ Sıranda (`agy-sira`) not yoksa sahipsiz notları SEN çözebilirsin. Denetleme 
    Araç sahipliği bırakır; Claude'un yürütücüsü denetler. Kendi çözümüne `--mutabik` yazma.
 6. Bilgisayar yorulmasın: tek tek, alt ajan yok.
 
+## Kalite kuralları (27.12 akşam)
+`--mutabik` ve `agy-coz` metninde `Kanıt:` satırı zorunludur (araç reddeder): `Kanıt: <yazar, eser, sayfa/URL> — "<kısa alıntı>"`
+ya da `Kanıt: ölçüm — <komut> → <sonuç>`. Kaynağı kendin AÇMADIYSAN yazma; arama özeti okuma sayılmaz. Açılmıyorsa
+`not.py kaynak N --istek "…"`. 50'den çok kaydı değiştiren iş ayrı dalda durur ve Opus denetler. Dalını vermeden önce
+`python3 arac/on_kapi.py` çıkış 0. Harita düzeltmesinde sonuç metnine "koşu bekliyor" yaz. Ayrıntı: `POSTIT-ZINCIR.md`.
+
 ## Nasıl yazılır
 Kısa: hüküm · dayanak (kaynak, sayfa ya da ölçüm) · Claude'dan istenen tek somut iş. Seçenek sorulduysa birini seç ve nedenini yaz.
 Claude'un dediğini tekrar etme. Emin değilsen "emin değilim, şu kaynağa bakılmalı" de.
