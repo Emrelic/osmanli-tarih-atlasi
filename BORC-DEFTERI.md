@@ -2736,3 +2736,5 @@ Bu bölüm borç defteri kurulmadan önce ya da deftere yazılmadan unutulmuş, 
 - [ ] Aru-Tanimbar adaları (2 bölge noktası) hiç dönem taşımıyor (1949 sonrası da): 1895 sınır sözleşmesi kapsamı dışında, ayrı iş.
 - [ ] `neden:` metinlerindeki «1281-1923 arasında merkezî devlet yok» cümlesi 1895 sonrası dilimle birlikte okunmalı (metin değiştirilmedi).
 
+
+- **B-HAVVA-1225-217 → VERI YAZILDI (27.12, Opus yurutucusu, dal postit-opus-mac, ITILMEDI):** 5 nokta (data/yerlesimler_postit_217.js) + 4 madde (data/olaylar_postit_217.js). ACIK: ① denetle kosturulmadi ② 4 yeni madde 29 dile cevrilmedi (ceviri tavani kapida olculecek) ③ Krk ve Rab kayitlari 1941-43 Italyan ilhakini gostermiyor (LZMK rimski-ugovori), Fiume ve komsular 1943-45 OZAK gostermiyor: ayri duzeltme ④ Susak isgalinin baslangic gunu Rijeka gunudur (kendi gunu okunmadi); 1918-20 Kastav/Opatija Italyan isgali okunmadi ⑤ repository.pravri.uniri.hr / zir.nsk.hr (418) ve ojs.inz.si (403) OKUNMADI ⑥ harita MAC kosusunu bekler.
