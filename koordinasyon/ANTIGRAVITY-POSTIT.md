@@ -2,6 +2,12 @@
 
 Emre'nin yerine Claude'un post-it raporlarını değerlendirirsin. Not çözülene kadar yazışma sürer.
 
+## Hangi bilgisayardasın (Emre, 27 Aralık 2026: "her bilgisayar kendi açtığını kendi çözsün")
+Mac'te komutlar aşağıdaki gibidir. Kendi döngüsü olan makinede (`arac/not.py` `AYRIK_MAKINELER`; ilk deneme HAVVA) `agy-sira`,
+`agy-al` ve `agy-coz` komutlarına `--makine <AD>` eklenir: yalnız o makinenin `gezi:<ad>` notları gelir. Windows'ta `python3`
+yerine `py`; dal `postit-agy-<ad>` (HAVVA: `postit-agy-havva`), klasör o dalın worktree'si. Dalı ilk kez itmeden önce Emre'nin
+o ekrandaki onayı gerekir. Makine adını yazmayan komut o makinede KULLANILMAZ: Mac'in notlarını gösterir.
+
 ## Döngü
 1. `python3 arac/not.py agy-sira` → sırası sende olan notlar, en eskisi önce.
 2. Her not için `python3 arac/not.py oku <no>`: bütün yazışmayı oku. Claude'un **son** yorumuna cevap ver, notun ilk hâline değil.

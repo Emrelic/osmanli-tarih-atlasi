@@ -12,7 +12,19 @@ Claude ilk denetimini yazsın; Antigravity Emre'nin yerine değerlendirsin; çö
 | Yeni not için oturum açılamıyordu | Emre yazmadan başlayan turda uygulama yeni oturumu reddediyor | açık yürütücü işi kendi alır (`is-bekle`) |
 | Antigravity neye bakacağını bilmiyordu | sıra listesi yoktu | `agy-sira --bekle`, `agy-yanit` |
 
+## Her bilgisayar kendi döngüsünü yürütür (Emre, 27 Aralık 2026 gece) — teker teker kurulur
+Sıra: HAVVA (deneme) → KASA → UMIT → EMRELIC → LAB. Yeni makine, öncekinin döngüsü kapanınca eklenir: ad `arac/not.py`
+`AYRIK_MAKINELER`e yazılır. O andan sonra `gezi:<ad>` notlarını yalnız o makinenin Claude yürütücüsü ve Antigravity'si alır.
+- **Gezgin + yürütücü:** kendi payını gezer (`gezi_devlet.js sirada <AD>`), notu `not_ac.py --kim <AD>` ile açar,
+  `is-bekle --makine <AD> --yalniz-makine` ile kendi notlarını alır. Boş bellek 4 GB'ın altındaysa gezi, Claude ve Antigravity aynı anda çalışmaz.
+- **Antigravity:** `ANTIGRAVITY-POSTIT.md`, `--makine <AD>`, dal `postit-agy-<ad>`. İşini o makinenin Claude'u denetler.
+- **Kaynak siteleri:** o makinenin Chrome'unda; girişi Emre yapar. Açılmayan kaynak için `not.py kaynak N --istek` yine Mac'e gider.
+- **Ortak kalan:** `main` kapısı tektir, koşu tektir, toplam not sınırı ve hız freni bütün makineler içindir.
+- **Deneme ölçütü (HAVVA):** 10 devlet, en çok 5 not. Kapandı sayılır: her notta Claude raporu + Antigravity cevabı var,
+  düzeltmeler tek dalda ön kapıdan 0 ile geçip `main`e girdi, sahipsiz ve uyuyan not yok.
+
 ## Donanım freni (Emre, 27 Aralık 2026)
+Koşu Mac'te sürerken Mac'te `on_kapi.py`/`denetle` koşturulmaz; koşular gece, kapı turları gündüz (Emre, 27.12).
 Bilgisayar sıkışıksa (boş bellek < %20, ya da < %45 iken takas > %80) `is-bekle` bir yürütücüye en çok 2 not verir; rahatlayınca
 8'e döner. Sıkışıkken yeni oturum açılmaz. Ölçüm yalnız macOS'ta; öteki makinede koordinatör gözle yapar.
 
