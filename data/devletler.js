@@ -538,7 +538,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"karesi", ad:"Karesioğulları", tur:"beylik", bolge:"anadolu",
-  f:"1297-01-01", t:"1345-01-01", baskent:"Balıkesir (Erdek, Biga, Edremit, Bergama'ya kadar hâkim)", harita:"karesi",
+  f:"1297-01-01", t:"1359-01-01", ic_not_t:"post-it #603 (29.12.2026): beyliğin merkezi 1345'te Osmanlı'ya geçti; Boğaz kıyısındaki Karesi kolu sürdü. TDV balikesir (M. İlgürel): fetih 1359'da Çanakkale Boğazı'na uzatıldı. Yalnız yıl.", baskent:"Balıkesir (Erdek, Biga, Edremit, Bergama'ya kadar hâkim)", harita:"karesi",
   ozet:"İlk Türk deniz beyliklerinden (hanedan ömrü); muhtemelen 1296-97'de kuruldu, 1345 civarında Orhan Bey'in eline geçerek Osmanlı'nın ilhak ettiği ilk beylik oldu.",
   kaynak:"karesiogullari",
   kronoloji:[
