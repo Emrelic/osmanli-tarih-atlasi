@@ -2900,7 +2900,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 ## BORÇ — #602 / #605 (28.12.2026, dal postit-kasa-zincir)
 - [ ] #602: 1368-01-23'te Ming'e geçen öteki 18 yerleşim (Yangzhou, Xuzhou vb.) SINANMADI; liste yöntemi `denetim/GEZI-ASYA-1.md` ①.
-- [ ] #605: Hami'nin 1404 statüsü (Ming'e bağlı beylik mi, doğrudan toprak mı) okunmadı; 1488 yağması ayrı dönem yazılmadı; 1495 sonrası 1513'e kadar okunmadı.
+- [ ] #605: Hami'nin 1404 statüsü (Ming'e bağlı beylik mi, doğrudan toprak mı) okunmadı; 1488 yağması ayrı dönem yazılmadı; 1495 sonrası 1513'e kadar okunmadı. 1488-1489: Antigravity'ye göre 明史 卷329 Turfan komutanı Yalan'ın Hami'de bırakıldığını, ertesi yıl çıkarıldığını yazıyor (KASA bu metni okumadı, veriye yazılmadı).
 
 ## BORÇ — #532 / #533 (27.12.2026, dal emrelic-postit-1227)
 - [x] #533: Hanoi Japon işgali 9.3-19.8.1945 yazıldı (beyanlı; devir günü yok).
