@@ -13,3 +13,6 @@ Veri taraması (1.320 Afrika noktası, 179 yerleşim dosyası; kutu yaklaşık).
 
 ## Bakıldı, sorun görülmedi (yalnız veri, kaynak okunmadı)
 Ceuta, Tanca, Agadir, Safi, Gorée, Elmina, Cape Town, Mombasa, Luanda, Sofala.
+
+## Ek (29.12 gece): Ümit Burnu 1795-1806, kaynakla düzeltildi
+Atlas uçları 1795-01-01 / 1802-01-01 / 1806-01-01 idi; Stellenbosch, Svellendam, Graaff-Reinet 1795-1803 İngiliz işgalini hiç göstermiyordu. Yeni: İngiliz 1795-09-16..1803-02-21, sonra Hollanda, sonra İngiliz (Cape Town 1806-01-10, iç kasabalar 01-18). m-572003/4/5. Kaynaklar kayıtlarda (Theal, Records I s.179; Theal, History I s.97; London Gazette 15893 s.256). 18 Ocak 1806 bu turda okunmadı.
