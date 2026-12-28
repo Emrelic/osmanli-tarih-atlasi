@@ -418,6 +418,14 @@ window.OLAYLAR_2S_0919 = [
 // ═════════════════════════════════════════════════════════════════════
 
 // ── Diyarbakır zinciri (TDV diyarbakir) ─────────────────────────────
+{ "kimlik":"m-599001", "toprak":true,  bolge:2, t:"1336-07-01", kesinlik:"ay", b:"Sutayoğulları Diyarbekir, Musul ve Erzurum arasında hâkimiyet kurdu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzurum",
+  etiket:["siyasi","toprak-kazanc","konu-siyasi"], taraflar:["ilhanli","sutayogullari"],
+  d:"Celâyirli Şeyh Hasan ile Sutaylılar Temmuz 1336'da Aladağ yakınında Uyrat Ali Padişah'ı yendi; Sutay Noyan'ın oğulları Barımbay ve Hacı Togay Diyarbekir, Van ve Erzurum yörelerine hâkim oldu; Muş, Erciş, Pasinler (Hasankale) ve Aşkale de bu bölge içinde sayıldı (bölge düzeyi yaklaşıklık).",
+  kaynak:"Erol Keleş, «Vilâyet-i Ermen Vâlisi Emir Sutay Noyan ve Sutaylılar», MÜTAD VIII/1 (2021), s. 82-83 (dergipark article-file/1812354); Ensar Macit - Yunus Emre Aydın, Van YYÜ SBE Dergisi 57 (2022), s. 54 (dergipark article-file/2545142)" },
+{ "kimlik":"m-599002", "toprak":true,  bolge:2, t:"1343-06-04", kesinlik:"gun", b:"Hacı Togay öldürüldü; Erzurum yöresinde Sutaylı hâkimiyeti dağıldı", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzurum",
+  etiket:["siyasi","toprak-kayip","konu-siyasi"], taraflar:["sutayogullari"],
+  d:"İbrâhim Şah amcası Hacı Togay'ı öldürdü. Bundan sonra Erzurum, Pasinler (Hasankale) ve Aşkale'nin kimde olduğu kaynaklarda açık değildir.",
+  kaynak:"Ensar Macit - Yunus Emre Aydın, Van YYÜ SBE Dergisi 57 (2022), s. 56 (dergipark article-file/2545142; 10 Muharrem 744)" },
 { kimlik:"m-008346","toprak":true,  bolge:2, t:"1343-01-01", b:"Sutayoğulları'ndan İbrâhim Şah Diyarbekir'e hâkim oldu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"İlhanlı Devleti dağıldıktan sonra Celâyirliler ile Çobanlılar arasında mücadelelere sahne olan Diyarbekir yöresine Sutayoğulları'ndan İbrâhim Şah hâkim oldu; hâkimiyeti 1353'e kadar sürdü.",
