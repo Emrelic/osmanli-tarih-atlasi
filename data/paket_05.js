@@ -5821,7 +5821,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"ming-hanedani", ad:"Ming Hanedanı", tur:"hanedanlik", bolge:"dogu-asya",
-  f:"1368-01-23", t:"1644-04-25", baskent:"Nanjing → Pekin", harita:"ming-hanedani",
+  f:"1356-04-10",  t:"1644-04-25", baskent:"Nanjing → Pekin", harita:"ming-hanedani",
   ozet:"Moğol Yuan'ı devirip Çin'i yeniden Çin hanedanının eline veren, Zheng He'nin deniz seferleriyle tanınan hanedan; köylü isyanı ve ardından Mançu istilasıyla yıkıldı.",
   kaynak:"cin--ulke",
   kronoloji:[
