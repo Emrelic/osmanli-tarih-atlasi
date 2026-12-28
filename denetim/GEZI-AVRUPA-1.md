@@ -4,24 +4,29 @@
 
 Eşleştirme yer adı ve taraf kimliğiyledir; `denetle`nin hükmü değildir. Künyelerin içindeki kronoloji maddeleri de sayıldığı için "maddesiz" listesi `denetle`ninkinden kısa olabilir.
 
-## Önce bakılacaklar
+## Önce bakılacaklar: hükümler (29.12.2026)
 
-Elle seçildi; her satırda atlasın kendi kaydı kendi içinde ya da komşusuyla çelişiyor. Zincirleri okundu, kaynakları (belirtilenler dışında) okunmadı.
+Kaynakları okundu; doğrulananlar aynı dalda düzeltildi. Yazımdan sonra yalnız `node --check` ile hedefli zincir ve madde taraması yapıldı; `denetle` koşmadı. Kaynakların tam künyesi kayıtların `kaynak:` alanındadır. Düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
 
-1. **Como 1714-1859 kesintisiz `avusturya`.** Milano, Bergamo, Brescia ve Sondrio aynı dönemde Napolyon İtalyası'na girip çıkıyor.
-2. **Arta 1281-1449 `bizans`; Preveze ve Vonitsa için de aynı soru.** Yanya 1281'den sonra `epir-despotlugu`, Arta ise 1281'de Epir'den çıkıyor. m-032532 (1356) de Arta'yı Epir'e bağlıyor.
-3. **Magosa 1281-1489 `kibris-krallik`.** m-008703 (1373) şehrin Cenevizlilerce alındığını, m-009863 (1464) Kıbrıs'a döndüğünü yazıyor.
-4. **Atina 1204-1456 tek parça `atinadukaligi`.** 1311 Katalan (m-007997), 1388 Floransa (m-008886) ve 1402'de Venedik'ten geri alınış (m-009090) maddeleri haritada görünmüyor.
-5. **Peç 1281-1456 `sirbistan`.** Çevresindeki şehirler `sirbistan-nemanjic`, ardından `sirp-despotlugu`. Aynı devlet için iki kimlik olabilir.
-6. **Taşoz 1281-1455 `ceneviz`, Semadirek 1281-1335 `venedik`.** Çevrelerindeki kıyı bütünüyle Bizans. Başlangıçlarının dayanağına bakılmalı.
-7. **Rostock 1281-1945 `almanya`.** Aynı dükalıktaki Schwerin 1358-1815 arasında `mecklenburg-dukaligi`.
-8. **Bremen, Hamburg ve Lübeck aynı ilhakı üç ayrı günde yaşıyor:** 1810-01-01, 1810-12-13 ve 1810-12-01.
-9. **1871 sonrası Hansa şehirleri:** Hamburg `almanya` (29.12'de #613 ile yazıldı), Bremen 1934'e, Lübeck 1937'ye kadar kendi kimliğinde. Tek kural seçilmeli.
-10. **Benevento 1051-1861 kesintisiz `papalik`.** Treccani «Benevento» (okundu) 1768-1774'te Napoli, 1806-1815'te Talleyrand'ın prensliği diyor; m-015706 geçişi Eylül 1860'a koyuyor.
-11. **Varşova, Vilnius ve Kaunas'ta 1915 Alman işgali `s:` ile yazılı.** Białystok, Brest-Litovsk ve Grodno'da `isg:` (29.12'de yazıldı). Emre'nin `isg:` kararına göre üçü de çevrilmeli.
-12. **Güney İtalya'da 18 yer 1861-02-13'te `italya` oluyor.** İtalya künyesi 17 Mart 1861'de başlıyor.
-13. **Venedik'e bağlı 33 yer 1797-10-17'ye kadar `venedik`.** Künye 12 Mayıs 1797'de bitiyor.
-14. **Čakovec 1526-08-29'da `macaristan-habsburg` oluyor.** Künye 17 Aralık 1526'da başlıyor; Mohaç'tan sonraki Macar kaydı eksik.
+| No | Yer | Hüküm | Kaynak | Yapılan / kalan |
+|---|---|---|---|---|
+| 1 | Como 1714-1859 | DOĞRULANDI | Treccani «Como»: 1797'de Napolyon idaresinde Lario departmanının merkezi | 1796-1814 Milano zinciriyle yazıldı (günler komşudan) |
+| 2 | Arta 1281-1449 | DOĞRULANDI | Treccani «Epiro» ve «Arta»: despotluğun başkenti, 1449'da Türklere geçti | Epir 1281-1340 ve 1356-1449, arada Bizans; künye 1449'a uzatıldı. 1340 ve 1356 yılları m-032526 ve m-032532'den; Osswald ve Miller'ın Epir bölümü OKUNMADI. Spata ve Tocco beyleri ayrı değil. |
+| 2b | Preveze, Vonitsa | OKUNMADI | İki yer için ayrı kaynak bulunmadı | Değişmedi |
+| 3 | Magosa 1281-1489 | DOĞRULANDI | Miller 1921 s. 298: 1374-1464 Ceneviz; Treccani «Cipro»: 1373 | 1373-1464 Ceneviz yazıldı. Treccani «Famagosta» 1371 ve 1481 der (çelişki defterinde) |
+| 4 | Atina 1204-1456 | DOĞRULANDI | Treccani «Atene»: 1311 Katalan, 1387-88 Acciaiuoli, 1395-1402 Venedik | Beş döneme bölündü. İstefe (Tebai) aynı sorunu taşıyor, düzeltilmedi |
+| 5 | Peç 1281-1456 | ÇÜRÜTÜLDÜ | Kayıt: `sirbistan` iki künyenin ortak boya anahtarı; Treccani «Serbia» devletin sürekliliğini doğruluyor | Harita yanlış değil. TDV `ipek--kosova` bu makineden OKUNMADI (403) |
+| 6 | Taşoz, Semadirek | DOĞRULANDI | Miller 1921 s. 288, 297, 326-330; Treccani «Taso» ve «Gattilusio» | İkisi de Bizans'a, sonra Gattilusio'ya çevrildi; m-008233 1335'ten 1431'e taşındı. TDV semadirek'e karşı hakemli karar (çelişki defterinde) |
+| 7 | Rostock 1281-1945 | DOĞRULANDI | Deutsche Biographie «Mecklenburg»: 1348; Treccani «Rostock» | 1348-1815 Mecklenburg Dükalığı. 1300 sonrası Danimarka tımarı yazılmadı |
+| 8 | Hansa ilhakı | DOĞRULANDI | T. Lentz, Fondation Napoléon: 13 Aralık 1810 senato kararı | Bremen ve Lübeck Hamburg'un gününe alındı; m-014611 ve m-014634 taşındı |
+| 9 | 1871 sonrası Hansa | DOĞRULANDI | 1871 Reich anayasası md. 1: üçü de federal devlet | Bremen ve Lübeck 18 Ocak 1871'de `almanya` (Hamburg ve Bavyera ile aynı kural). 20.12'de yazılan Bremen 1934 kararını değiştirir |
+| 10 | Benevento | DOĞRULANDI | Treccani «Benevento»; Isernia 1895, III/XIII, XV, XVI, XVIII | 1768-1774 Napoli işgali `isg:`; 1806-1815 Fransa rengiyle Talleyrand; 25 Ekim 1860 Sardinya-Piyemonte. 1799 yazılmadı |
+| 11 | Varşova, Vilnius, Kaunas | DOĞRULANDI | Weeks 2021; Gimžauskas 2012; Kulesza ve Szulc 2014; Treccani «Kaunas» | `isg:` yapıldı. Vilnius 2 Ocak 1919'da, Varşova 11 Kasım 1918'de, Kaunas Temmuz 1919'da bitiyor. Kongre Polonyası künyesi 1918'e uzatıldı (beyanlı) |
+| 12 | Güney İtalya 1861-02-13 | DOĞRULANDI | Atlas maddeleri m-015729 ve m-015733 (kaynakları orada) | 18 yer 13 Şubat - 17 Mart arasında Sardinya-Piyemonte (Gaeta ile aynı) |
+| 13 | Venedik'e bağlı 33 yer | ÇÜRÜTÜLDÜ | Treccani «Istria»: Campoformio (17 Ekim 1797) ile Avusturya'ya bırakıldı; «Dalmazia»: 12 Mayıs'tan sonra sahipsiz bir ara dönem | F8'e göre antlaşma günü doğru, veri değişmedi. Künye 12 Mayıs'ta bitiyor; beş aylık fark beyanlı kalır |
+| 14 | Čakovec 1526 | DOĞRULANDI | Hrvatska enciklopedija «Čakovec»; m-010824 (TDV): 17 Aralık 1526 | 17 Aralık 1526'ya alındı. Treccani «Ferdinando I» seçimi 27 Aralık'a koyar |
+
+**11'le aynı düzende kalanlar.** 1914-1918 Alman ya da Avusturya işgalini hâlâ `s:` ile taşıyan yerler: Łódź, Częstochowa, Lublin, Kielce, Radom, Zamość, Chełm; Riga, Jelgava, Liepāja; Belçika ve Lüksemburg şehirleri. Çevrilene kadar haritada Varşova komşularından farklı görünür.
 
 ## 1. Komşularından geri kalan yerler (83)
 
