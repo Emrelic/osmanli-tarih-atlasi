@@ -23,3 +23,8 @@ Atlas Gorée'yi 1677'den, Saint-Louis'yi 1659'dan beri kesintisiz Fransız göst
 - Yalnız yıl (aynı makale, kendi içinde gevşek): Gorée İngiliz 1758-63 ve 1779-83; Saint-Louis İngiliz 1758-79, 1809'dan 1814/1816'ya.
 - Akademik günü bulunamadı: 1758, 1779, 1783, 1800, 1817. Okunacak: L. Jore, Outre-Mers 1964 (Persée PDF 403).
 - Réunion (Saint-Denis): 1810-1815 İngiliz işgali atlasta yok; kaynak aranmadı.
+
+## Ek 2 (29.12): işgaller isg: olarak işlendi (m-572006..012)
+Saint-Louis 1758-05-02..1779 · Gorée 1758..1763-09-14 ve 1779..1783 · Réunion 1810-07-09..1815-04-06. Haritaya bakılmadı, denetle koşmadı.
+Borçta: Saint-Louis 1809-1817 (Sene bitişi hem 1814 hem 1816 veriyor), Gorée 1800-1804 ve 1804-1817 (bitiş/başlangıç kaynağı yok).
+Kilwa (1512 sonrası sahip) ve Tolanaro (1674 sonrası sahip): OKUNMADI (Cairn, JHU, Gallica 403; yalnız arama özeti), veri değişmedi.
