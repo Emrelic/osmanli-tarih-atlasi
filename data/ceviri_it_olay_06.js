@@ -796,6 +796,7 @@ Ceviri.ekle("it","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["I partigiani entrarono a Barnaul", "1a4db04b"], "d": ["I reggimenti partigiani rossi entrarono a Barnaul il 10 dicembre 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Rovesciato a Tomsk il potere di Kolčak", "7a40bd80"], "d": ["Il 17 dicembre 1919, dopo un'insurrezione, a Tomsk un comitato di coalizione assunse l'amministrazione.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["L'Armata Rossa entrò a Tomsk", "5deb28ab"], "d": ["La 30ª Divisione della 5ª Armata Rossa entrò a Tomsk il 20 dicembre 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["A Krasnojarsk ebbe fine il potere di Kolčak", "63a51563"], "d": ["Con la rivolta della guarnigione, dal 24 dicembre 1919 in città non vi fu più il potere di Kolčak.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Insurrezione del Centro politico a Irkutsk", "fa527664"], "d": ["Nella notte tra il 4 e il 5 i sostenitori del Centro politico si impadronirono degli uffici pubblici di Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["L'Armata Rossa entrò a Krasnojarsk", "bfbaa54d"], "d": ["Le unità d'avanguardia della 5ª Armata Rossa entrarono in città la sera del 6 gennaio 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Il potere a Irkutsk passò ai bolscevichi", "7c8a9f94"], "d": ["L'amministrazione del Centro politico consegnò il potere ai bolscevichi il 21 gennaio 1920.", "f2c5c4e7"]},

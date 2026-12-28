@@ -51,6 +51,7 @@ Ceviri.ekle("de","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Partisanen rückten in Barnaul ein", "1a4db04b"], "d": ["Rote Partisanenregimenter rückten am 10. Dezember 1919 in Barnaul ein.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["In Tomsk wurde Koltschaks Herrschaft gestürzt", "7a40bd80"], "d": ["Am 17. Dezember 1919 übernahm in Tomsk nach einem Aufstand ein Koalitionskomitee die Verwaltung.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Die Rote Armee rückte in Tomsk ein", "5deb28ab"], "d": ["Die 30. Division der 5. Roten Armee rückte am 20. Dezember 1919 in Tomsk ein.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["Koltschaks Herrschaft in Krasnojarsk endete", "63a51563"], "d": ["Mit dem Aufstand der Garnison gab es ab dem 24. Dezember 1919 in der Stadt keine Herrschaft Koltschaks mehr.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Aufstand des Politischen Zentrums in Irkutsk", "fa527664"], "d": ["In der Nacht vom 4. auf den 5. besetzten Anhänger des Politischen Zentrums die Amtsgebäude in Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Die Rote Armee rückte in Krasnojarsk ein", "bfbaa54d"], "d": ["Die Vorausabteilungen der 5. Roten Armee rückten am Abend des 6. Januar 1920 in die Stadt ein.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Die Macht in Irkutsk ging an die Bolschewiki über", "7c8a9f94"], "d": ["Die Verwaltung des Politischen Zentrums übergab am 21. Januar 1920 die Macht an die Bolschewiki.", "f2c5c4e7"]},

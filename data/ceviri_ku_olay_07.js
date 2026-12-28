@@ -1,6 +1,7 @@
 /* ÇEVİRİ ku · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ku","olay",{
+"OLAYLAR_P0917KOSU13:1789-11-14:0":{"b": ["Teslîmbûna Kela Benderê bo Potemkîn", "a661bafa"], "d": ["Di şerê Osmanî-Rûs ê 1787-1792an de Kela Benderê ya li ser Dnyesterê teslîmî artêşa Rûs a di bin fermandariya Potemkîn de bû. Kel bi Peymana Yaşê ya 1792an ji Osmaniyan re hat vegerandin.", "b150e1c5"]},
 "OLAYLAR_P0917KOSU13:1790-10-24:0":{"b": ["Teslîmbûna Kela Kîliyê bo Rûsan", "5e88acfe"], "d": ["Di sefera 1790an de kela Kîliyê ya li devê Tûnayê di 4ê Cotmehê de (salnameya kevn) hat dorpêçkirin û neh roj şûnda teslîmî General Gudoviç bû. Kel bi Peymana Yaşê ya 1792an ji Osmaniyan re hat vegerandin.", "45089b90"]},
 "OLAYLAR_P0917KOSU13:1809-09-26:0":{"b": ["Teslîmbûna Kela Îsmaîlê bo General Zass", "dc74c6d0"], "d": ["Di dema şerê Osmanî-Rûs ê 1806-1812an de kela Îsmaîlê ya li ser Tûnayê teslîmî General Zass bû. Kel bi Peymana Bukreşê ya 1812an digel Besarabyayê ji Rûsyayê re hat hiştin.", "4d43c35c"]},
 "OLAYLAR_P0917KOSU13:1838-01-01:0":{"b": ["Rûsan li peravê Çerkezan bendergehên Soçî û Tuapseyê girtin", "75679594"], "d": ["Li peravê Çerkezên ku Peymana Edîrneyê nas nedikirin û bi kiryar serbixwe man, Rûsan di 1838an de bendergehên Soçî û Tuapseyê bi dest xistin. Dagirkirina hundirê Çerkezan di 1861-1864an de temam bû.", "36d3e541"]},

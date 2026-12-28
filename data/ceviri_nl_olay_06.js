@@ -906,6 +906,7 @@ Ceviri.ekle("nl","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Partizanen trokken Barnaoel binnen", "1a4db04b"], "d": ["Rode partizanenregimenten trokken op 10 december 1919 Barnaoel binnen.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Koltsjaks bewind in Tomsk omvergeworpen", "7a40bd80"], "d": ["Op 17 december 1919 nam in Tomsk na een opstand een coalitiecomité het bestuur over.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Het Rode Leger trok Tomsk binnen", "5deb28ab"], "d": ["De 30e Divisie van het 5e Rode Leger trok op 20 december 1919 Tomsk binnen.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["In Krasnojarsk kwam een einde aan het bewind van Koltsjak", "63a51563"], "d": ["Door de opstand van het garnizoen was er vanaf 24 december 1919 in de stad geen bewind van Koltsjak meer.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Opstand van het Politiek Centrum in Irkoetsk", "fa527664"], "d": ["In de nacht van de 4e op de 5e namen aanhangers van het Politiek Centrum de overheidskantoren in Irkoetsk in.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Het Rode Leger trok Krasnojarsk binnen", "bfbaa54d"], "d": ["De voorhoede-eenheden van het 5e Rode Leger trokken op de avond van 6 januari 1920 de stad binnen.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["De macht in Irkoetsk ging over op de bolsjewieken", "7c8a9f94"], "d": ["Het bestuur van het Politiek Centrum droeg de macht op 21 januari 1920 over aan de bolsjewieken.", "f2c5c4e7"]},

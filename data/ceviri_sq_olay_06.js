@@ -773,6 +773,7 @@ Ceviri.ekle("sq","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Partizanët hynë në Barnaul", "1a4db04b"], "d": ["Regjimentet e partizanëve të Kuq hynë në Barnaul më 10 dhjetor 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Në Tomsk u rrëzua pushteti i Kollçakut", "7a40bd80"], "d": ["Më 17 dhjetor 1919, pas një kryengritjeje në Tomsk, drejtimin e mori një komitet koalicioni.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Ushtria e Kuqe hyri në Tomsk", "5deb28ab"], "d": ["Divizioni i 30-të i Armatës së 5-të të Kuqe hyri në Tomsk më 20 dhjetor 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["Pushteti i Kolçakut mori fund në Krasnojarsk", "63a51563"], "d": ["Me kryengritjen e garnizonit, nga 24 dhjetori 1919 në qytet nuk mbeti më pushtet i Kolçakut.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Kryengritja e Qendrës Politike në Irkutsk", "fa527664"], "d": ["Natën e 4 drejt 5, përkrahësit e Qendrës Politike shtinë në dorë zyrat shtetërore në Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Ushtria e Kuqe hyri në Krasnojarsk", "bfbaa54d"], "d": ["Njësitë pararojë të Ushtrisë së 5-të të Kuqe hynë në qytet në mbrëmjen e 6 janarit 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Pushteti në Irkutsk kaloi te bolshevikët", "7c8a9f94"], "d": ["Administrata e Qendrës Politike ua dorëzoi pushtetin bolshevikëve më 21 janar 1920.", "f2c5c4e7"]},

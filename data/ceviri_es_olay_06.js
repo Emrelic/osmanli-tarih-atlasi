@@ -934,6 +934,7 @@ Ceviri.ekle("es","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Los partisanos entraron en Barnaúl", "1a4db04b"], "d": ["Los regimientos de partisanos rojos entraron en Barnaúl el 10 de diciembre de 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Derrocado el régimen de Kolchak en Tomsk", "7a40bd80"], "d": ["El 17 de diciembre de 1919, tras un levantamiento, un comité de coalición asumió la administración en Tomsk.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["El Ejército Rojo entró en Tomsk", "5deb28ab"], "d": ["La 30.ª División del 5.º Ejército Rojo entró en Tomsk el 20 de diciembre de 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["El poder de Kolchak llegó a su fin en Krasnoyarsk", "63a51563"], "d": ["Con la sublevación de la guarnición, desde el 24 de diciembre de 1919 ya no quedó poder de Kolchak en la ciudad.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Levantamiento del Centro Político en Irkutsk", "fa527664"], "d": ["En la noche del 4 al 5, los partidarios del Centro Político se apoderaron de las oficinas oficiales de Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["El Ejército Rojo entró en Krasnoyarsk", "bfbaa54d"], "d": ["Las unidades de vanguardia del 5.º Ejército Rojo entraron en la ciudad la tarde del 6 de enero de 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["El poder en Irkutsk pasó a los bolcheviques", "7c8a9f94"], "d": ["La administración del Centro Político entregó el poder a los bolcheviques el 21 de enero de 1920.", "f2c5c4e7"]},

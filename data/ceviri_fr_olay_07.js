@@ -37,6 +37,7 @@ Ceviri.ekle("fr","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Les partisans entrèrent à Barnaoul", "1a4db04b"], "d": ["Les régiments de partisans rouges entrèrent à Barnaoul le 10 décembre 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Le pouvoir de Koltchak renversé à Tomsk", "7a40bd80"], "d": ["Le 17 décembre 1919, à la suite d'un soulèvement, un comité de coalition a pris en charge l'administration à Tomsk.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["L'Armée rouge entre à Tomsk", "5deb28ab"], "d": ["La 30e division de la 5e Armée rouge est entrée à Tomsk le 20 décembre 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["Le pouvoir de Koltchak prit fin à Krasnoïarsk", "63a51563"], "d": ["Avec le soulèvement de la garnison, à partir du 24 décembre 1919 il n'y eut plus de pouvoir de Koltchak dans la ville.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Soulèvement du Centre politique à Irkoutsk", "fa527664"], "d": ["Dans la nuit du 4 au 5, les partisans du Centre politique se sont emparés des administrations officielles d'Irkoutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["L'Armée rouge entra à Krasnoïarsk", "bfbaa54d"], "d": ["Les unités d'avant-garde de la 5e Armée rouge entrèrent dans la ville le soir du 6 janvier 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Le pouvoir à Irkoutsk passe aux bolcheviks", "7c8a9f94"], "d": ["L'administration du Centre politique a remis le pouvoir aux bolcheviks le 21 janvier 1920.", "f2c5c4e7"]},

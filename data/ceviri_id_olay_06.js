@@ -587,6 +587,7 @@ Ceviri.ekle("id","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Para partisan memasuki Barnaul", "1a4db04b"], "d": ["Resimen-resimen partisan Merah memasuki Barnaul pada 10 Desember 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Pemerintahan Kolchak digulingkan di Tomsk", "7a40bd80"], "d": ["Pada 17 Desember 1919, setelah pemberontakan di Tomsk, sebuah komite koalisi mengambil alih pemerintahan.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Tentara Merah memasuki Tomsk", "5deb28ab"], "d": ["Divisi ke-30 dari Tentara Merah ke-5 memasuki Tomsk pada 20 Desember 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["Kekuasaan Kolchak berakhir di Krasnoyarsk", "63a51563"], "d": ["Dengan pemberontakan garnisun, sejak 24 Desember 1919 tidak ada lagi kekuasaan Kolchak di kota itu.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Pemberontakan Pusat Politik di Irkutsk", "fa527664"], "d": ["Pada malam tanggal 4 menjelang 5, para pendukung Pusat Politik menguasai kantor-kantor pemerintah di Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Tentara Merah memasuki Krasnoyarsk", "bfbaa54d"], "d": ["Pasukan pelopor Tentara Merah ke-5 memasuki kota itu pada malam 6 Januari 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Kekuasaan di Irkutsk beralih ke kaum Bolshevik", "7c8a9f94"], "d": ["Pemerintahan Pusat Politik menyerahkan kekuasaan kepada kaum Bolshevik pada 21 Januari 1920.", "f2c5c4e7"]},

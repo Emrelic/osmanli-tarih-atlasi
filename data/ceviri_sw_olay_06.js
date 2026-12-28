@@ -665,6 +665,7 @@ Ceviri.ekle("sw","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Wanamgambo wa msituni waliingia Barnaul", "1a4db04b"], "d": ["Vikosi vya wanamgambo Wekundu viliingia Barnaul tarehe 10 Desemba 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Utawala wa Kolchak wapinduliwa Tomsk", "7a40bd80"], "d": ["Tarehe 17 Desemba 1919, baada ya uasi huko Tomsk, kamati ya muungano ilichukua uongozi.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Jeshi Jekundu liliingia Tomsk", "5deb28ab"], "d": ["Divisheni ya 30 ya Jeshi Jekundu la 5 iliingia Tomsk tarehe 20 Desemba 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["Utawala wa Kolchak ulikoma huko Krasnoyarsk", "63a51563"], "d": ["Kufuatia uasi wa kikosi cha ulinzi wa mji, kuanzia tarehe 24 Desemba 1919 hapakuwa tena na utawala wa Kolchak mjini.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Uasi wa Kituo cha Kisiasa huko Irkutsk", "fa527664"], "d": ["Usiku wa kuamkia tarehe 5, kutoka tarehe 4, wafuasi wa Kituo cha Kisiasa waliteka ofisi za serikali huko Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Jeshi Jekundu liliingia Krasnoyarsk", "bfbaa54d"], "d": ["Vikosi vya mbele vya Jeshi la 5 Jekundu viliingia mjini jioni ya tarehe 6 Januari 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Mamlaka huko Irkutsk yahamia kwa Wabolsheviki", "7c8a9f94"], "d": ["Utawala wa Kituo cha Kisiasa ulikabidhi mamlaka kwa Wabolsheviki tarehe 21 Januari 1920.", "f2c5c4e7"]},

@@ -404,6 +404,7 @@ Ceviri.ekle("bs","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Partizani su ušli u Barnaul", "1a4db04b"], "d": ["Crveni partizanski pukovi ušli su u Barnaul 10. decembra 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["U Tomsku zbačena Kolčakova vlast", "7a40bd80"], "d": ["Dana 17. decembra 1919, nakon ustanka u Tomsku, upravu je preuzeo koalicioni komitet.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Crvena armija ušla u Tomsk", "5deb28ab"], "d": ["30. divizija 5. crvene armije ušla je u Tomsk 20. decembra 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["U Krasnojarsku je okončana Kolčakova vlast", "63a51563"], "d": ["Pobunom garnizona od 24. decembra 1919. u gradu više nije bilo Kolčakove vlasti.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Ustanak Političkog centra u Irkutsku", "fa527664"], "d": ["U noći sa 4. na 5. pristalice Političkog centra zauzele su državne urede u Irkutsku.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Crvena armija ušla u Krasnojarsk", "bfbaa54d"], "d": ["Prethodnice 5. crvene armije ušle su u grad uveče 6. januara 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Vlast u Irkutsku prešla na boljševike", "7c8a9f94"], "d": ["Uprava Političkog centra predala je vlast boljševicima 21. januara 1920.", "f2c5c4e7"]},
