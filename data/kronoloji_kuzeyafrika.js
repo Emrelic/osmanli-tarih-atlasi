@@ -322,20 +322,22 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Sultan Ebû Amr Osman'ın ölümünün ardından devlet karışıklığa girdi ve Avrupa devletlerinin sahil saldırıları yoğunlaştı — hanedanın çöküş sürecinin başlangıcı.",
   kaynak:"TDV `tunus`: Sultan ölümünün ardından devlet karışıklığa girdi; Avrupa devletlerinin saldırıları yoğunlaştı (1488)" },
 
-{ kimlik:"m-010941","toprak":true,  taraflar:["hafsi"], t:"1534-08-16", b:"Barbaros Hayreddin Paşa Tunus'u fethetti", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-010941","toprak":true,  taraflar:["hafsi"], t:"1534-09-22", b:"Barbaros Hayreddin Paşa Tunus'u fethetti", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı kaptan-ı deryası Barbaros Hayreddin Paşa, Tunus şehri ile Halkulvâdî (La Goletta) kalesini ele geçirdi; Hafsî hanedanı fiilen bağımlı hâle geldi. Osmanlı-İspanya Akdeniz rekabetinin dönüm noktalarından biri.",
-  kaynak:"TDV `tunus`: Barbaros Hayreddin Paşa'nın Tunus ve Halkulvâdî'nin fethi (1534)" },
+  kaynak:"TDV `tunus`: Barbaros Hayreddin Paşa'nın Tunus ve Halkulvâdî'nin fethi (1534)",
+  ic_not:"postit #574: 1534-08-16 -> 1534-09-22 (eski gün kaynaksızdı); m-010943, m-010944, m-025120 ve Tunus/Annaba kırılmasıyla hizalandı. Gün çelişkisi açık: CELISKI-DEFTERI Ç-TUNUS-1534." },
 
 { kimlik:"m-010968","toprak":true,  taraflar:["hafsi"], t:"1535-07-21", b:"V. Karl (Şarlken) donanmasıyla Tunus'u geri aldı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Kutsal Roma-Cermen İmparatoru V. Karl'ın büyük donanması Tunus'u geri aldı ve İspanyol askerlerinin şehre yerleşmesini sağladı; Hafsî hanedanı artık bir İspanyol koruması altındaydı. Habsburg-Osmanlı Akdeniz rekabetinin doğrudan bir cephesiydi.",
   kaynak:"TDV `tunus`: \"İspanyol askerlerinin yerleşmesini uygun buldu\" (V. Karl'ın donanmasıyla Tunus'un geri alınması, 1535)" },
 
-{ kimlik:"m-011589","toprak":true,  taraflar:["hafsi"], t:"1574-08-24", b:"Sinan Paşa ve Kılıç Ali Paşa Tunus'u kesin olarak fethetti", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-011589","toprak":true,  taraflar:["hafsi"], t:"1574-09-12", b:"Sinan Paşa ve Kılıç Ali Paşa Tunus'u kesin olarak fethetti", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri","konu-siyasi"],
   d:"Osmanlı vezirleri Koca Sinan Paşa ve Kılıç Ali Paşa, altı günlük kuşatmanın ardından 12 Eylül 1574'te Tunus'u kesin olarak fethetti; Halkulvâdî (Goletta) kalesi otuz üç gün direndikten sonra 24 Ağustos 1574'te düştü. Hafsî hanedanı sona erdi, Tunus doğrudan Osmanlı eyaleti oldu.",
-  kaynak:"TDV `tunus`: \"altı günlük bir muhasaranın ardından 12 Eylül 1574'te Tunus'u geri aldı… Halkulvâdî Kalesi de otuz üç gün direndiyse de… 24 Ağustos 1574 ele geçirildi\"" },
+  kaynak:"TDV `tunus`: \"altı günlük bir muhasaranın ardından 12 Eylül 1574'te Tunus'u geri aldı… Halkulvâdî Kalesi de otuz üç gün direndiyse de… 24 Ağustos 1574 ele geçirildi\" · Ahmet Kavas, «Tunus Savaşı (1574)», SBFD I/1 (2016), s. 35 (https://dergipark.org.tr/en/download/article-file/297107): 12 Eylül 1574",
+  ic_not:"postit #574: 1574-08-24 -> 1574-09-12; 24 Ağustos Halkulvâdî'nin günüdür, madde Tunus'un kesin fethini anlatır (m-011591, m-039686, m-025353 ile hizalı)." },
 
 // ══════════════════════════════════════════════════════════════════
 // IV. ZEYYÂNÎLER (TİLİMSAN/ABDÜLVÂDÎLER, 1236-1554)
