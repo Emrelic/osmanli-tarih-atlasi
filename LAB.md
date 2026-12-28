@@ -1,6 +1,13 @@
-# LAB raporu — 27.12.2026 — atlas-17 [ef823b] — borç dalı itildi
-① `lab-borc-1227` ŞİMDİ origin'de: 9d7d56c8f (taban origin/main 165e8b6f5), Emre onayıyla itildi, main'e değil. İçerik: borç 2679 (olaylar_ek5.js Bozcaada/İmroz kimlik m-272006/7) + 2441 (devletler.js 14 tırnaklı {"id"} → tırnaksız, DEVLETLER dizisi birebir aynı). 2720 (m-009114) ana dalda zaten yok. Push kapısı --kuru: denetle 0, denetle_yayin 0 (taban a39fecea2).
-   #552/#580: itilmedi, YEREL dal worktree-lab-duzelt-1227-b, commit 28b8e199e (taban 2e89e40a1), worktree C:\atlas\.claude\worktrees\lab-duzelt-1227 (kaldırılmadı). Antigravity reddedilirse bu alınır; eski tabandır, yeniden kurulması gerekir.
-② Emre'den beklenen onay: şu an ekranımda bekleyen onay YOK. Beklenen (onay değil iş): atlas-17 arşivi; C:\atlas\.claude\worktrees\lab-teyit2-3r elle silinsin; GitHub token yenileme.
-③ Emekli etme: bende archive_session aracı yok; LAB 25 dahil başka oturumu emekli edemedim. Bu oturumu da kendim arşivleyemem.
-Açık borç payı: 2624 (ölü yama ölçümü, başlamadım). 2737: ölçüldü, METİN DEĞİŞMEDİ: Batı Yeni Gine'de 8 yerleşimin `neden:` metni "1281-1923 arasında merkezî devlet kaydı yoktur" diyor, `s:` ise 1895-07-20'den hollanda-dogu-hint taşıyor (Aru-Tanimbar 2 nokta `s:` boş). Yeni tarih iddiası yazmak kaynak ister; karar sende.
+# LAB raporu — 29.12.2026 00:45 — atlas-74 [595bff] (/devir makine LAB)
+## Yapılan (dal + commit)
+- LAB yeniden açıldı; devir.py olc --ad LAB ölçüldü (00:38): süren süreç 0, stash 0, 6 worktree.
+## Yapılmakta / yarım (neden, nerede, sahip, bitiş koşulu)
+- gezi-lab-roma 1ee71ce12 (3 commit, yalnız denetim/GEZI-ROMA-1.md +98 satır; Roma/Bizans aday listesi, Bari 16.4.1071 kaynaklı): origin'de YOK. Sahip: LAB. Bitiş: Emre onayıyla dala itilir (main'e değil). Worktree C:\atlas\.claude\worktrees\lab-duzelt-1227.
+- C:\atlas (lab-1004) commit'siz 1 dosya: denetim/VERITABANI-GECISI-ANALIZ-2112.md (21.12 analiz kaydı; sonrasında VERITABANI-REFORM-KARARI-1225 main'de). Silinmedi; commit'lensin mi Emre'ye soruldu.
+- Eski worktree'ler: db-analiz-1225, ek-okuma-...-1214 [lab-kavram-1215c], lab-borc-1217, scratchpad deneme/lab-inis-dolgu-1130 — itilmemiş commit ölçümü olc'ye göre yarım değil; silinmedi.
+## Yapılacak
+- GENEL planında LAB: Amerika, İtalya, İberya gezisi (+ Roma/Avrupa). Not ritmi LAB 4. Görev bekliyorum.
+## Emre'den beklenen
+- gezi-lab-roma'yı itme onayı · VERITABANI-GECISI-ANALIZ-2112.md kararı · eski LAB oturumlarının (LAB 25/26 ARALIK, 16 ARALIK, "/devir makine LAB" 06721f) arşivi.
+## Ölçülemeyen
+- Bu oturumda list_sessions/set_session_title/set_remote_control/archive_session araçları YOK: ad değiştirilemedi, Remote Control ve üst düzey durumu teyit edilemedi, eski oturumlar emekli edilemedi.
