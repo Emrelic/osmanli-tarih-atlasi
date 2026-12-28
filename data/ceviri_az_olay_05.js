@@ -1,6 +1,8 @@
 /* ÇEVİRİ az · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("az","olay",{
+"OLAYLAR_GEZGINLER:1879-05-30:0":{"b": ["Tümen – Tobolsk – Tomsk (Lansdell, quru + paroxod)", "5e26a540"], "d": ["Marşrut: Tümen → Tobolsk → Tomsk. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "64c7a75b"]},
+"OLAYLAR_GEZGINLER:1879-07-10:0":{"b": ["İrkutsk – Listvyanka (Baykal) – Verxneudinsk – Kyaxta (Lansdell)", "eb7e8324"], "d": ["Marşrut: İrkutsk → Listvyanka → Verxneudinsk → Kyaxta. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "68cda785"]},
 "OLAYLAR_GEZGINLER:1881-11-07:0":{"b": ["Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)", "37d2dd2f"], "d": ["Marşrut: Darjeeling → Kangpa-chan (Kambachen) → Shigatse (Tashilhunpo). Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "b72db6fb"]},
 "OLAYLAR_GEZGINLER:1882-05-14:0":{"b": ["Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)", "bc264905"], "d": ["Marşrut: Gyantse → Nangartse (Nagarze) → Chaksam → Lhasa. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "60884a90"]},
 "OLAYLAR_GEZGINLER:1883-02-01:0":{"b": ["Mombasa – Rabai – Taveta – Ngongo (Kikuyu sərhədi) – Naivasha – Baringo – Viktoriya gölü (Thomson, 1883)", "2a6e3fd0"], "d": ["Marşrut: Mombasa → Rabai → Taveta → Ngong (Kikuyu sərhədi) → Naivasha gölü → Baringo gölü → Kavirondo (Viktoriya gölü sahili). Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "b08adc33"]},
@@ -967,7 +969,5 @@ Ceviri.ekle("az","olay",{
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1269-09-09:0":{"b": ["Mərini sultanı Əbu Yusuf Mərakeşə girdi; Müvəhhid dövləti sona çatdı", "a0d8bd46"], "d": ["Mərini Sultanı Əbu Yusuf Yəqub 10 Müharrəm 668-də (9 sentyabr 1269) Mərakeşə girib yeddi ay qaldı; Müvəhhid xəlifəsi Əbu Dəbbus və Mərakeşdə qalan Müvəhhid ağsaqqalları bu zaman aradan götürüldü.", "dea7284f"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1275-09-08:0":{"b": ["Mərinilər Écija (İsticə) döyüşündə Don Nuño de Laranın Kastiliya ordusunu məğlub etdi", "77d0e14e"], "d": ["Əbu Yusuf Yəqub Əndəlüsə keçib Kordoba yaxınlığındakı İsticədə Kastiliya ordusunu məğlub etdi (15 Rəbiüləvvəl 674 / 8 sentyabr 1275); çoxlu əsir və qənimət aldı.", "94faa00f"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0765-01-01:0":{"b": ["Yifrenilər (Bəni Yifren - Tilimsan/Sala) quruldu", "d351b252"], "d": ["Yifrenilər (Bəni Yifren - Tilimsan/Sala) quruldu", "d351b252"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0783-08-05:0":{"b": ["Əbül-Qasım b. Semkû öldü; yerinə oğlu İlyas keçdi (167, 783-84).", "388952ae"], "d": ["Əbül-Qasım b. Semkû öldü; yerinə oğlu İlyas keçdi (167, 783-84).", "388952ae"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0828-03-26:0":{"b": ["Talha b. Tahir öldü (213/828).", "5ba6cd97"], "d": ["Talha b. Tahir öldü (213/828).", "5ba6cd97"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0834-01-01:0":{"b": ["Abdullah b. Tahir Talekanda üsyan edən Məhəmməd b. Qasimi yatırdı.", "00591821"], "d": ["Abdullah b. Tahir Talekanda üsyan edən Məhəmməd b. Qasimi yatırdı.", "00591821"]}
+"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0783-08-05:0":{"b": ["Əbül-Qasım b. Semkû öldü; yerinə oğlu İlyas keçdi (167, 783-84).", "388952ae"], "d": ["Əbül-Qasım b. Semkû öldü; yerinə oğlu İlyas keçdi (167, 783-84).", "388952ae"]}
 });
