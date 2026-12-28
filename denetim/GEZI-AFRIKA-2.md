@@ -7,7 +7,7 @@ Veri taraması (1.320 Afrika noktası, 179 yerleşim dosyası; kutu yaklaşık).
 
 ## Aday (veri değişmedi)
 - **Kilwa:** Portekiz kalesi 1512'de bırakıldı (J. Campos, FORTMED2024); atlas 1698'e kadar Portekiz gösteriyor. 1512 sonrası sahip kaynağı gerek; `kilva-sultanligi` künyesi 1505'te bitiyor.
-- **Tolanaro (Fort Dauphin):** 1674-1792 `fransa`; Fransızların 1674'te çekildiği genel bilgisi okunmuş kaynakla sınanmadı.
+- **Tolanaro (Fort Dauphin):** 1674te terk edildiği teyitli (P. M. Larson, JSAS 48/4, 2022, yalnız özet okundu); atlas 1674-1792 fransa gösteriyor. Arada Fransız dönüşü olup olmadığı ve sonraki sahip okunmadı (Larson 2007 PDF 403), veri değişmedi.
 - **Dendi:** künye 1591-1901 var, hiçbir nokta boyanmıyor.
 - **Fîgîg, Hunayfire:** Merînî dönemi künye bitişini 30 gün aşıyor (1549-01-31); önemsiz.
 
