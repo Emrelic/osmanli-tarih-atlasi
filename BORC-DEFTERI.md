@@ -2936,3 +2936,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - Nahçıvan ve Revan `celayirli → timurlu` 1386-01-01: Antigravity 789/1387 öneriyor (TDV `nahcivan`; Iranica `erevan`). Claude bu iki sayfayı okuyamadı; Nesirov (SUTAD 42, s. 428-429) Azerbaycan'ın 1386'da işgal edildiğini yazıyor (şehir adı vermeden). **Veri değiştirilmedi.** Kapatmak için: TDV `nahcivan` metni insan gözüyle okunmalı.
 - Nahçıvan'ın 1387-1412 arası el değiştirme yılları, Alıncak Kalesi'nin düşüş yılı ve Culfa'nın 1386-1408 tanıklığı bulunamadı (Macit 2022 kitabı okunmadı).
 - Nahçıvan bitişi: atlas 1408-04-13; Antigravity'nin aktardığı TDV 815 (1412). Okunmadı.
+
+## #601 — Amasya emirliği rengi, sonraki motor değişikliğiyle
+
+- Genel koordinatör kararı (Emre onayı değil). Hazırlık: denetim/EMRELIC-601-AMASYA.md.
