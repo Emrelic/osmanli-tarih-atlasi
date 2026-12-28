@@ -2915,7 +2915,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 | No | Tarih | Not | Borç | Durum |
 |---|---|---|---|---|
-| U-2712-350 | 27.12 | #350/#351 | KBK dolgu kuralı (F-1221-KBK) hâlâ kodlanmadı: KOSU-YAYIN'a eklenecek diff yok. Motor işi (Opus + MAC koşusu). Koryak toprakları 1914'te sahipsiz kalıyor (Forsyth 1992 okunmadı). | AÇIK |
+| U-2712-350 | 27.12 | #350/#351 | KBK dolgu kuralı (F-1221-KBK) hâlâ kodlanmadı: KOSU-YAYIN'a eklenecek diff yok. Motor işi (Opus + MAC koşusu). Koryak toprakları 1914'te sahipsiz kalıyor (Forsyth 1992 okunmadı). **29.12:** Antigravity iki notta da veri işi istemedi; yalnız motor işi kaldı: KBK kuralı kodlanacak, Koşu 1228'den sonraki motor listesine girer (eşik ve devletsiz noktalar için F-1221-KBK'ye bak). | AÇIK, MOTOR |
 | U-2712-357 | 27.12 | #357 | Gar, Rutog, Nagqu, Xainza, Nyima, Saga, Ngamring'e 1912-1951 Ganden Phodrang dilimi yazıldı (Sherring 1906; Teichman 1922) — yerleşim düzeyinde tanıklık değil, beyanlı. Goldstein 1989 hâlâ okunmadı; önceki notta adı geçen Coqên atlasta yok. | BEYANLI YAKLAŞIKLIK |
 | U-2712-362 | 27.12 | #362 | 3191dae56'daki Paraguay-Brezilya-Arjantin sınır noktaları main'e hiç girmedi (yedek-mac-2112 dalında); bu turda yalnız #363'ün Puna noktaları alındı. | AÇIK |
 | U-2712-363 | 27.12 | #363 | 1899 Puna de Atacama hakem kararı metni okunmadı (C-P363-2); üç nokta komşu merkez zinciriyle, beyanlı. | OKUNMADI |
