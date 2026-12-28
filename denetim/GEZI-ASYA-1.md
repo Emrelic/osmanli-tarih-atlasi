@@ -29,3 +29,7 @@ yer adını anan madde bulunamadı. Künye aşımı 0, dönemler arası delik 0.
 
 - ① Kaynak veriyle çelişiyor: Hok-Lam Chan, HJAS 68/1 (2008) s.110 (Nanking, Nisan 1356), s.115 (Suzhou/Pingjiang, Ekim 1367), https://www.jstor.org/stable/40213653. Öteki 18 yer sınanmadı.
 - ④ Sonuçlanmadı: Winstedt, JMBRAS 10/3 (1932) yalnız s.10 okundu (Mansur Shah dönemi toprak bağışları); Johor/Muar/Jambi için katılış günü okunmadı. Wang Gungwu, JMBRAS 41/1 (1968) yalnız giriş.
+- ① → not #602.
+- ⑭ → not #605: Rossabi, CAJ 16/3 (1972) s.216: Turfan 1473'te Hami'yi işgal etti; veride 1404-1513 kesintisiz Ming. 1404 statüsü ve geri alınış günü okunmadı.
+- ⑪ Jeju: sonuçsuz. J. S. Lee, Forces of Nature (2023) s.40: Moğollar yarımadadan çekilirken atları Jeju'da kaldı; 1374 seferi metinde bulunamadı. Bohnet (2020) 1. bölümde "1374" geçmiyor. Not açılmadı.
+- ⑮ Semarang: TDV demak "XV. yüzyılın son çeyreği" diyor; 1478 ile çelişmiyor, not açılmadı.
