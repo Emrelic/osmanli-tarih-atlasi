@@ -8,9 +8,9 @@ window.YER_AD_DONEM = {
   // 1664. It was renamed New York City." Gregoryen gün (Jülyen 29 Ağustos). Ad için ayrı karar günü bulunamadı.
   // nyc.gov/assets/records/pdf/featured-collections/new-amsterdam-records.pdf
   "New Amsterdam (New York)": [["1664-09-08", "New York"]],
-  // Birincil neşir: G. S. Kimball (ed.), Correspondence of William Pitt (1906), c. 1, s. 406: Forbes'un Kasım 1758
-  // mektubunun başlığı "Pittsbourgh" (archive.org/details/correspondenceof01pitt). Taramada gün rakamı okunmuyor;
-  // 27 Kasım günü Heinz History Center / Fort Pitt Museum'un aktardığı mektup tarihinden.
+  // Birincil neşir: G. S. Kimball (ed.), Correspondence of William Pitt (1906), c. 1: içindekilerde belge 210
+  // "General Forbes to Pitt, November 27, 1758", s. 406; mektubun başlığı "Pittsbourgh" (s. 406).
+  // archive.org/details/correspondenceof01pitt
   "Fort Duquesne (Pittsburgh)": [["1758-11-27", "Pittsburgh"]],
   // Kanada hükümeti, "History of Parliament Hill": "On January 1, 1855, Bytown officially incorporates as a city…"
   // canada.ca/en/public-services-procurement/services/infrastructure-buildings/parliamentary-precinct/history.html
@@ -37,8 +37,9 @@ window.YER_AD_DONEM = {
   // toponymie.gouv.qc.ca/ct/salle-de-presse/chroniques-toponymiques/semaine-2017-01-18.html
   // Gün ve yıl yok; yüzyılın ilk günü yazıldı: BEYANLI YAKLAŞIKLIK.
   "Montreal (Ville-Marie)": [["1701-01-01", "Montreal"]],
-  // Oaxaca Kongresi: şehre 1872'de "Oaxaca de Juárez" adı verildi. congresooaxaca.gob.mx/docs65.congresooaxaca.gob.mx/
-  // efemerides/efemerides_abr2024/Efe_Ciudad_abr.pdf · Belge günde çelişkili (4 / 10 Ekim), yıl yazıldı. 1821'de iki
-  // ad birlikte kullanılıyordu (Sánchez Silva, UNAM IIH); 1872 geç uçtur: BEYANLI YAKLAŞIKLIK.
-  "Antequera (Oaxaca)": [["1872-01-01", "Oaxaca de Juárez"]]
+  // Oaxaca Kongresi, belediye kronolojisi, PDF s. 2-3: 28 Temmuz 1823 kararnamesinin 3. maddesi "Oaxaca"yı eyaletin
+  // başkenti sayar (resmî adın ilk tanığı; 1821'de iki ad birlikte kullanılıyordu, ad değiştiren ayrı karar bulunamadı);
+  // 10 Ekim 1872, 4 numaralı kararname, 6. madde: ad "Oaxaca de Juárez" oldu.
+  // congresooaxaca.gob.mx/docs65.congresooaxaca.gob.mx/efemerides/efemerides_abr2024/Efe_Ciudad_abr.pdf
+  "Antequera (Oaxaca)": [["1823-07-28", "Oaxaca"], ["1872-10-10", "Oaxaca de Juárez"]]
 };
