@@ -2216,7 +2216,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"eretna", ad:"Eretna Beyliği", tur:"beylik", bolge:"anadolu",
-  f:"1335-01-01", t:"1381-03-28", ic_not_t:"UMIT 19 KASIM · 19 Kas 2026 (EMRELİC 19 onayı): t 1381-01-01 → 1381-03-28. TDV KÂDÎ BURHÂNEDDİN: «Sivas’ta hükümdarlığını ilân etti (783/1381)», «Böylece Eretnaoğulları Beyliği’ne son veren Kadı Burhâneddin»; hicrî 783 = 1381-03-28..1382-03-17, kesişimin ilk günü 1381-03-28 (yıl hassasiyeti, gün teyitsiz, BEYANLI). 14 Zilkade 782 / 9 Şubat 1381 nâib tayinidir (hükümdarlık ilânı değil).", baskent:"Sivas → Kayseri", harita:"eretna",
+  f:"1335-11-30", ic_not_f:"post-it #604 (29.12.2026): TDV eretnaogullari (K. Göde) vekilliği Ebû Said'in ölümüne bağlar, ay ve gün vermez. Ölüm 13 Rebîülâhir 736 / 30 Kasım 1335: F. Özen, DPÜ Sosyal Bilimler Dergisi (2022), dergipark article-file/2575096. Vekilliğin günü bilinmiyor; ölüm günü alt sınır olarak yazıldı (BEYANLI).", t:"1381-03-28", ic_not_t:"UMIT 19 KASIM · 19 Kas 2026 (EMRELİC 19 onayı): t 1381-01-01 → 1381-03-28. TDV KÂDÎ BURHÂNEDDİN: «Sivas’ta hükümdarlığını ilân etti (783/1381)», «Böylece Eretnaoğulları Beyliği’ne son veren Kadı Burhâneddin»; hicrî 783 = 1381-03-28..1382-03-17, kesişimin ilk günü 1381-03-28 (yıl hassasiyeti, gün teyitsiz, BEYANLI). 14 Zilkade 782 / 9 Şubat 1381 nâib tayinidir (hükümdarlık ilânı değil).", baskent:"Sivas → Kayseri", harita:"eretna",
   ozet:"İlhanlı valiliğinden doğan, Orta Anadolu'yu Sivas-Kayseri ekseninde yöneten beylik; Kadı Burhâneddin'in iktidarı ele geçirmesiyle sona erdi. (kaynak: TDV, madde: eretnaogullari)",
   kaynak:"eretnaogullari",
   kronoloji:[
