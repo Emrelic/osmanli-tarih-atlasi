@@ -1772,3 +1772,9 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - **1361 sonrası:** Derin, Milel ve Nihal 21/1 (2024), s.123: Truva ve Edremit taraflarındaki sahil kesimi.
 - İki makale de Uzunçarşılı'ya dayanır: TEK kaynak sayılır. Uzunçarşılı okunmadı.
 - **Durum:** TDV bekliyor (`karesiogullari`, `edremit`, `balikesir`); veri DEĞİŞMEDİ. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
+
+### Ç-AMASYA-OSMANLI (post-it #601, 29.12.2026)
+- **Atlas:** Amasya `burhaneddin` 1381..1393-06-01, sonra `osmanli`.
+- **TDV amasya** (kaynak okuyucu): Osmanlı'ya katılış 1398; savunan Emîr Ahmed. TDV 'I. Bayezid' için arama özetlerinde 1392 geçiyor, o madde OKUNMADI.
+- **Özcan** (Amasya Ü. İlahiyat 5, s.73): 1386. **Yücel**, **Zachariadou**: 1391'de Ahmed hâlâ Amasya emîri.
+- **Durum:** veri DEĞİŞMEDİ. 1398'e çekmek, emirlik rengi olmadığı için Burhâneddin boyasını 1398'e uzatır; kaynaklar bunu yalanlıyor. Emirlik rengiyle (motor değişikliği) birlikte düzeltilecek.
