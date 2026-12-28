@@ -5802,7 +5802,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"ming-hanedani", ad:"Ming Hanedanı", tur:"hanedanlik", bolge:"dogu-asya",
-  f:"1368-01-23", t:"1644-04-25", baskent:"Nanjing → Pekin", harita:"ming-hanedani",
+  f:"1356-04-01", ic_not_f:"Postit #602: f = Zhu Yuanzhang'ın Jiqing'i (Nanking) alışı, Nisan 1356 (Hok-Lam Chan, \"The 'Song' Dynasty Legacy\", Harvard Journal of Asiatic Studies 68/1 (2008) s.110); Zhu yönetimi Ming'in doğrudan öncülü olarak aynı künyede (gün beyanlı). İmparatorluk ilanı 1368-01-23 kronolojide ayrı maddedir.", t:"1644-04-25", baskent:"Nanjing → Pekin", harita:"ming-hanedani",
   ozet:"Moğol Yuan'ı devirip Çin'i yeniden Çin hanedanının eline veren, Zheng He'nin deniz seferleriyle tanınan hanedan; köylü isyanı ve ardından Mançu istilasıyla yıkıldı.",
   kaynak:"cin--ulke",
   kronoloji:[
