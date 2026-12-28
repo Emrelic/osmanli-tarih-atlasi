@@ -596,8 +596,8 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-014001","toprak":true,  t:"1782-02-05", b:"Menorca'nın İngilizlerden geri alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Menorka (Mahon)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Amerikan Bağımsızlık Savaşı'nın yan cephelerinden birinde İspanyol-Fransız kuvvetleri, yedi aylık kuşatmanın ardından 1713'ten beri İngiliz elinde olan Menorca'yı geri aldı. Ada 1802'ye dek (Amiens Barışı'na kadar) İspanya'da kalacaktı.",
-  kaynak:"standart akademik kaynak (Kamen)" },
+  d:"Amerikan Bağımsızlık Savaşı'nın yan cephelerinden birinde İspanyol-Fransız kuvvetleri, yedi aylık kuşatmanın ardından 1713'ten beri İngiliz elinde olan Menorca'yı geri aldı. Ada 1798'de yeniden İngilizlerin eline geçti, 1802 Amiens Barışı'yla kesin olarak İspanya'da kaldı.",
+  kaynak:"J. Mena Sal, «Menorca entre las monarquías hispánica y británica en el siglo XVIII», eHumanista/IVITRA 29 (https://www.ehumanista.ucsb.edu/sites/default/files/sitefiles/ivitra/volume29/2.6.%20Mena.pdf): yıl; gün teyitsiz", ic_not:"POST-IT #614 (29.12.2026): eski metin 1802'ye kadar İspanya diyordu; 1798-1802 İngiliz dönemi eklendi. 5 Şubat günü okunan kaynakta yok." },
 
 { kimlik:"m-014016","toprak":false,  odak_yer:["Bacatá (Bogotá)"], t:"1783-01-01", b:"Yeni Granada Kraliyet Botanik Seferi'nin başlaması", tur:"bilim", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["bilim","konu-bilim"],
