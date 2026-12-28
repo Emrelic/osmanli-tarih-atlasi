@@ -2898,6 +2898,10 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] #535: Barnaul'da Sovyet sonunun günü yok (yalnız «Haziran 1918 ortasına doğru»); 1918-06-01 ay hassasiyeti. Krasnoyarsk ve Barnaul'da 1917 Sovyet başlangıç günleri (takvim beyansız) değiştirilmedi.
 - [ ] #535: Semipalatinsk'te Alaş Orda dilimi yazılmadı (tek başına yönetim tanığı yok). Семей 2013 derlemesi okunamadı (403). Novosibirsk için yerleşim noktası yok.
 
+## BORÇ — #602 / #605 (28.12.2026, dal postit-kasa-zincir)
+- [ ] #602: 1368-01-23'te Ming'e geçen öteki 18 yerleşim (Yangzhou, Xuzhou vb.) SINANMADI; liste yöntemi `denetim/GEZI-ASYA-1.md` ①.
+- [ ] #605: Hami'nin 1404 statüsü (Ming'e bağlı beylik mi, doğrudan toprak mı) okunmadı; 1488 yağması ayrı dönem yazılmadı; 1495 sonrası 1513'e kadar okunmadı.
+
 ## BORÇ — #532 / #533 (27.12.2026, dal emrelic-postit-1227)
 - [x] #533: Hanoi Japon işgali 9.3-19.8.1945 yazıldı (beyanlı; devir günü yok).
 - [ ] #533: Hải Phòng yazılmadı (23.8 günü akademik metinde okunamadı; nokta `data/yerlesimler_gdasya.js:85` `Hai Phong`); Đà Nẵng da aynı durumda. Hanoi devir günü 20.7.1945 okundu ve yazıldı (Vũ Ngự Chiêu 1986 s.311). Marr 1995 okunmadı. `vietnam-imparatorlugu-1945` özetindeki "25 Ağustos" ve "f [gun yok]" cümleleri eski; metin değişikliği çeviri turuna.
