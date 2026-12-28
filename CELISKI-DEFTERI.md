@@ -1773,3 +1773,4 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - İki makale de Uzunçarşılı'ya dayanır: TEK kaynak sayılır. Uzunçarşılı okunmadı.
 - **Durum:** TDV bekliyor (`karesiogullari`, `edremit`, `balikesir`); veri DEĞİŞMEDİ. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
 - AÇIK (28.12.2026, HAVVA, Zend→Kaçar): Şîraz'ın alınışı Iranica 'zand-dynasty' 21.07.1792 ↔ TDV 'zendler' 10.07.1793 · Gîlân Iranica 'gilan-vi' 1787 ↔ 'russia-i-relations' 1785-86 (arama özeti) · Bem/Cîruft Iranica 'fath-ali-shah-qajar-2' 1792-93 ↔ 'zand-dynasty' 1794. Hakem araştırması yapılmadı.
+- AÇIK (28.12.2026, HAVVA, #606): Karakoyunlu'nun Bağdat'ı alışı: Iranica 'Jalayerids' 1412 ↔ veri 1411-01-01 ↔ atlas maddesi m-009076 metni 1410. Hakem araştırması yapılmadı; veri değiştirilmedi.

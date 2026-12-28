@@ -1956,7 +1956,7 @@ window.OLAY_TARAF = {
  "1399-02-13|Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu": ["piza","milano-dukaligi"],
  "1400-01-01|Dârfûr'da Dâcû hâkimiyetinin Tuncûrlar'a geçmesi": ["dacu","tunciler"],
  "1401-01-01|Diyarbekir Karayülük Osman Bey'e verildi — Akkoyunlu hâkimiyeti başladı": ["akkoyunlu","timurlu"],
- "1401-01-01|Timur Bağdat'ı ikinci defa işgal etti — şehrin Abbâsî mahalleleri yıkıldı": ["timurlu","celayirli"],
+ "1401-07-09|Timur Bağdat'ı ikinci defa işgal etti — şehrin Abbâsî mahalleleri yıkıldı": ["timurlu","celayirli"],
  "1404-01-01|Vytautas Smolensk'i aldı — Smolensk Knezliği Litvanya'ya katıldı": ["smolensk-knezligi","litvanya-buyuk-dukalik"],
  "1406-10-15|Aras zaferi: Kara Yûsuf, Timurlu Ebû Bekir Mirza'yı yendi": ["karakoyunlu","timurlu"],
  "1408-01-01|Erzurum ve Aşkale bölgesi Karakoyunlu-Timurlu çekişmesinde el değiştirdi": ["karakoyunlu","timurlu"],
