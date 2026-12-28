@@ -1,6 +1,7 @@
 /* ÇEVİRİ pt · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("pt","olay",{
+"OLAYLAR_ORTACAG_IBERYA_MAGRIB:1213-01-01:0":{"b": ["Após a morte de al-Nasir, Yusuf al-Mustansir, de tenra idade, torna-se califa; a desagregação do Estado acelera-se.", "81476dee"], "d": ["Após a morte de al-Nasir, Yusuf al-Mustansir, de tenra idade, torna-se califa; a desagregação do Estado acelera-se.", "81476dee"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1229-11-20:0":{"b": ["O hafsida Abu Zakariyya declarou a independência face aos Almóadas", "d1f63c2f"], "d": ["Abu Zakariyya, no início do ano 627, alegando que as crenças do califa almóada Idris al-Mamun eram contrárias ao sunismo, suspendeu a khutba e, proclamando a independência com o título de 'emir', tornou-se o verdadeiro fundador da dinastia hafsida.", "74908f3f"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1235-01-01:0":{"b": ["Yaghmurasan b. Zayyan fundou em Tlemcen a dinastia abdalvádida (zeyyânida)", "5c80da4e"], "d": ["Num período de enfraquecimento dos Almóadas, Yaghmurasan b. Zayyan, chefe dos berberes Banu Abdalvade, fundou a dinastia em Tlemcen (632/1235).", "7f35119e"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1236-01-01:0":{"b": ["Fernando III tomou Córdova", "1431c9e8"], "d": ["Córdova, enfraquecida, foi facilmente conquistada em 1236 por Fernando III, rei de Castela e Leão; após o domínio dos hudidas, a cidade passou para o domínio cristão.", "883b568e"]},

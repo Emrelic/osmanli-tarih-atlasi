@@ -1,6 +1,11 @@
 /* ÇEVİRİ az · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("az","olay",{
+"OLAYLAR_GEZGINLER:1881-11-07:0":{"b": ["Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)", "37d2dd2f"], "d": ["Marşrut: Darjeeling → Kangpa-chan (Kambachen) → Shigatse (Tashilhunpo). Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "b72db6fb"]},
+"OLAYLAR_GEZGINLER:1882-05-14:0":{"b": ["Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)", "bc264905"], "d": ["Marşrut: Gyantse → Nangartse (Nagarze) → Chaksam → Lhasa. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "60884a90"]},
+"OLAYLAR_GEZGINLER:1883-02-01:0":{"b": ["Mombasa – Rabai – Taveta – Ngongo (Kikuyu sərhədi) – Naivasha – Baringo – Viktoriya gölü (Thomson, 1883)", "2a6e3fd0"], "d": ["Marşrut: Mombasa → Rabai → Taveta → Ngong (Kikuyu sərhədi) → Naivasha gölü → Baringo gölü → Kavirondo (Viktoriya gölü sahili). Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "b08adc33"]},
+"OLAYLAR_GEZGINLER:1885-06-11:0":{"b": ["Perm – Yekaterinburq – Tümen (Kennan, Uraldan Sibirə giriş)", "51073c4e"], "d": ["Marşrut: Perm → Yekaterinburq → Tümen. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "b54cc767"]},
+"OLAYLAR_GEZGINLER:1885-06-30:0":{"b": ["Tümen – İşim – Omsk – Pavlodar – Semipalatinsk (Kennan, poçt yolu)", "38cf5734"], "d": ["Marşrut: Tümen → İşim → Omsk → Pavlodar → Semipalatinsk. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "6e173245"]},
 "OLAYLAR_GEZGINLER:1885-08-28:0":{"b": ["Tomsk – Açinsk – Krasnoyarsk (Kennan, Böyük Sibir yolu)", "11af8d7b"], "d": ["Marşrut: Tomsk → Açinsk → Krasnoyarsk. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "2dbebae4"]},
 "OLAYLAR_GEZGINLER:1885-09-24:0":{"b": ["İrkutsk – Listvyanka (Baykal) – Selenginsk – Verxneudinsk – Çita (Kennan)", "c0a18681"], "d": ["Marşrut: İrkutsk → Listvyanka → Selenginsk → Verxneudinsk → Çita. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "498cf501"]},
 "OLAYLAR_GEZGINLER:1885-10-24:0":{"b": ["Çita – Nerçinsk – Stretensk (Kennan, Qara həbsxanalarına gedən İnqoda-Şilka yolu)", "6fc2c1bc"], "d": ["Marşrut: Çita → Nerçinsk → Stretensk. Səyahətin hamısı xəritədə səyahət xətti kimi göstərilir.", "7acb634f"]},
@@ -964,10 +969,5 @@ Ceviri.ekle("az","olay",{
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0765-01-01:0":{"b": ["Yifrenilər (Bəni Yifren - Tilimsan/Sala) quruldu", "d351b252"], "d": ["Yifrenilər (Bəni Yifren - Tilimsan/Sala) quruldu", "d351b252"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0783-08-05:0":{"b": ["Əbül-Qasım b. Semkû öldü; yerinə oğlu İlyas keçdi (167, 783-84).", "388952ae"], "d": ["Əbül-Qasım b. Semkû öldü; yerinə oğlu İlyas keçdi (167, 783-84).", "388952ae"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0828-03-26:0":{"b": ["Talha b. Tahir öldü (213/828).", "5ba6cd97"], "d": ["Talha b. Tahir öldü (213/828).", "5ba6cd97"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0834-01-01:0":{"b": ["Abdullah b. Tahir Talekanda üsyan edən Məhəmməd b. Qasimi yatırdı.", "00591821"], "d": ["Abdullah b. Tahir Talekanda üsyan edən Məhəmməd b. Qasimi yatırdı.", "00591821"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0844-01-01:0":{"b": ["Abdullah b. Tahir öldü; yerinə oğlu II Tahir keçdi", "d2235609"], "d": ["Abdullah b. Tahir öldü; yerinə oğlu II Tahir keçdi", "d2235609"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0862-03-11:0":{"b": ["II Tahir öldü; yerinə Məhəmməd b. Tahir vali təyin edildi (248/862).", "22af070e"], "d": ["II Tahir öldü; yerinə Məhəmməd b. Tahir vali təyin edildi (248/862).", "22af070e"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0876-09-24:0":{"b": ["İbnüs-Sakıyyə öldü; oğlu Məhəmməd taxta keçdi (263, 876-77).", "89f473df"], "d": ["İbnüs-Sakıyyə öldü; oğlu Məhəmməd taxta keçdi (263, 876-77).", "89f473df"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0883-07-11:0":{"b": ["Məhəmməd öldü; əmisi II Elyəsa əmirliyə keçdi (270, 883).", "1a21eeb6"], "d": ["Məhəmməd öldü; əmisi II Elyəsa əmirliyə keçdi (270, 883).", "1a21eeb6"]},
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0903-07-01:0":{"b": ["Qərmətilər Dəməşqi mühasirəyə aldı; lider Sahibünnaqə Yəhya mühasirə zamanı öldürüldü", "9b876cc8"], "d": ["Zikrəveyh b. Mihrəveyhin oğullarından Sahibünnaqə kimi tanınan Yəhya 290-cı ilin şəban ayında (iyul 903) Dəməşq mühasirəsi zamanı öldürüldü; yerini qardaşı Sahibüşşamə aldı və Hələbə uğursuz hücumdan sonra Həma, Hims, Məərrətün-Numan və Baalbəkki ələ keçirdi.", "9980a87c"]}
+"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:0834-01-01:0":{"b": ["Abdullah b. Tahir Talekanda üsyan edən Məhəmməd b. Qasimi yatırdı.", "00591821"], "d": ["Abdullah b. Tahir Talekanda üsyan edən Məhəmməd b. Qasimi yatırdı.", "00591821"]}
 });

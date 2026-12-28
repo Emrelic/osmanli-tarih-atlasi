@@ -1,6 +1,8 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_T5_1000A:1008-01-01:0":{"b": ["Batumi under the rule of the Kingdom/Kingdoms of Georgia — a dated attestation in the source", "62cd2833"], "d": ["The source shows the city of Batumi under the administration of the Kingdom/Kingdoms of Georgia at this date; earlier ownership is not dated in the source (the map shows the period before this date as blank).", "4dc769fa"]},
+"OLAYLAR_T5_1000A:1024-01-01:0":{"b": ["The Marwanid Nasr al-Dawla added Amid to his emirate", "9fbc8c85"], "d": ["The Marwanid emir Nasr al-Dawla Ahmad added Amid (Diyarbekir) to the lands of the emirate; the following year he also took Edessa.", "d585a28b"]},
 "OLAYLAR_T5_1000A:1054-01-01:0":{"b": ["Maragha came under Seljuk rule", "c011cac9"], "d": ["Maragha, held by the Rawwadids, came under Seljuk rule through Tughril Beg's Azerbaijan campaign.", "2ff74d2d"]},
 "OLAYLAR_T5_1000A:1055-12-18:0":{"b": ["Tughril Beg entered Baghdad", "38af55c2"], "d": ["Tughril Beg, who came to Baghdad at the invitation of the caliph al-Qāʾim bi-Amr Allāh, put an end to Buyid rule.", "f7f905d1"]},
 "OLAYLAR_T5_1000A:1056-01-01:0":{"b": ["Mosul passed into the hands of the Seljuks", "20b8da93"], "d": ["Mosul passed to the Seljuks together with Iraq; despite al-Basāsīrī's brief occupation, it remained in Seljuk hands for four years.", "a55cff1d"]},
