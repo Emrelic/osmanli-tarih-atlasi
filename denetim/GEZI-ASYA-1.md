@@ -24,3 +24,8 @@ yer adını anan madde bulunamadı. Künye aşımı 0, dönemler arası delik 0.
 | 15 | Majapahit → Demak | 1478-01-01 · Semarang | yılbaşı, madde yok | TDV demak |
 
 Ölçüm betiği: scratchpad `tara.js` (depoya girmedi).
+
+## Kaynak okuması (28.12.2026, gece). Veri DEĞİŞTİRİLMEDİ, not açılmadı.
+
+- ① Kaynak veriyle çelişiyor: Hok-Lam Chan, HJAS 68/1 (2008) s.110 (Nanking, Nisan 1356), s.115 (Suzhou/Pingjiang, Ekim 1367), https://www.jstor.org/stable/40213653. Öteki 18 yer sınanmadı.
+- ④ Sonuçlanmadı: Winstedt, JMBRAS 10/3 (1932) yalnız s.10 okundu (Mansur Shah dönemi toprak bağışları); Johor/Muar/Jambi için katılış günü okunmadı. Wang Gungwu, JMBRAS 41/1 (1968) yalnız giriş.
