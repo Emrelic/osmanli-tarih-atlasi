@@ -289,8 +289,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_afrika.js",
-     "sha": "5a99bd354abfbd79",
-     "bayt": 71392
+     "sha": "3a49fb8341304b7b",
+     "bayt": 72991
     },
     {
      "yol": "data/kronoloji_sinir_asya.js",
@@ -498,7 +498,7 @@
      "bayt": 19874
     }
    ],
-   "bayt": 3854428
+   "bayt": 3855766
   },
   {
    "paket": "data/paket_10.js",
@@ -713,8 +713,8 @@
     },
     {
      "yol": "data/yerlesimler_afrika.js",
-     "sha": "37d1ccc85381dbe8",
-     "bayt": 718702
+     "sha": "07a5e44efe853479",
+     "bayt": 719428
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1567681
+   "bayt": 1567738
   },
   {
    "paket": "data/paket_14.js",
