@@ -1,4 +1,4 @@
-{"surum":"r21890","d":{
+{"surum":"r21898","d":{
 "data/acilis_m/AF.js":"r238022401",
 "data/acilis_m/AM.js":"r44256138",
 "data/acilis_m/AR.js":"r215253124",
@@ -801,7 +801,7 @@
 "data/kademe_d48240.js":"r72207094",
 "data/kademe_e9353f.js":"r124218891",
 "data/kademe_f5c9a5.js":"r195163162",
-"data/kaynakca.js":"r100010394",
+"data/kaynakca.js":"r185008040",
 "data/kaynakli_halka_bagdat.js":"r192347534",
 "data/kaynakli_halka_ferhatpasa.js":"r115098480",
 "data/kaynakli_halka_fetih.js":"r191193173",
@@ -1014,7 +1014,7 @@
 "data/kronoloji_rusya.js":"r1437769",
 "data/kronoloji_safevi.js":"r122252118",
 "data/kronoloji_sinir_adalar_dogu_asya.js":"r80231990",
-"data/kronoloji_sinir_afrika.js":"r81090418",
+"data/kronoloji_sinir_afrika.js":"r251188194",
 "data/kronoloji_sinir_akdeniz3_1024.js":"r231955858",
 "data/kronoloji_sinir_amerika.js":"r149979025",
 "data/kronoloji_sinir_amerika_afrika3_1024.js":"r153761028",
@@ -1490,7 +1490,7 @@
 "data/yerlesimler_a78_asya.js":"r261769694",
 "data/yerlesimler_a78_avrupa.js":"r111111763",
 "data/yerlesimler_a78_okyanusya.js":"r140447218",
-"data/yerlesimler_afrika.js":"r46752377",
+"data/yerlesimler_afrika.js":"r144325334",
 "data/yerlesimler_afrika2.js":"r186952161",
 "data/yerlesimler_amerika.js":"r150099738",
 "data/yerlesimler_amerika2.js":"r225987246",
