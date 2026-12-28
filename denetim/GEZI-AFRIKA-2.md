@@ -15,7 +15,7 @@ Veri taraması (1.320 Afrika noktası, 179 yerleşim dosyası; kutu yaklaşık).
 Ceuta, Tanca, Agadir, Safi, Gorée, Elmina, Cape Town, Mombasa, Luanda, Sofala.
 
 ## Ek (29.12 gece): Ümit Burnu 1795-1806, kaynakla düzeltildi
-Atlas uçları 1795-01-01 / 1802-01-01 / 1806-01-01 idi; Stellenbosch, Svellendam, Graaff-Reinet 1795-1803 İngiliz işgalini hiç göstermiyordu. Yeni: İngiliz 1795-09-16..1803-02-21, sonra Hollanda, sonra İngiliz (Cape Town 1806-01-10, iç kasabalar 01-18). m-572003/4/5. Kaynaklar kayıtlarda (Theal, Records I s.179; Theal, History I s.97; London Gazette 15893 s.256). 18 Ocak 1806 bu turda okunmadı.
+Atlas uçları 1795-01-01 / 1802-01-01 / 1806-01-01 idi; Stellenbosch, Svellendam, Graaff-Reinet 1795-1803 İngiliz işgalini hiç göstermiyordu. Yeni: İngiliz 1795-09-16..1803-02-21, sonra Hollanda, sonra İngiliz (Cape Town 1806-01-10, iç kasabalar 01-18). m-572003/4/5. Kaynaklar kayıtlarda (Theal, Records I s.179; Theal, History I s.97; London Gazette 15893 s.256). 18 Ocak 1806 sonradan okundu (Theal, History c.I, IV. bölüm başlığı): doğrulandı.
 
 ## Aday: Saint-Louis ve Gorée İngiliz işgalleri (veri değişmedi)
 Atlas Gorée'yi 1677'den, Saint-Louis'yi 1659'dan beri kesintisiz Fransız gösteriyor. Yukarıdaki «sorun görülmedi» satırındaki Gorée hükmü yanlıştı.
