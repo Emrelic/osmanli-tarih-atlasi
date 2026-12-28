@@ -1,3 +1,11 @@
+## DÜZEN 29.12 gece: HER MAKİNE KENDİ NOTUNU BİTİRİR (Emre bu ekranda: "her bilgisayar kendi postitini açsın kendi postitini sahiplendirsin kendi claudesinde araştırsın kendi antigravitysinde denetlesin benim yerime yazsın")
+Açan makine = sahiplenen = çözen = denetleyen (o makinenin Antigravity'si, Emre adına). Araçlar zaten böyle çalışır (`not.py` AYRIK_MAKINELER, `--makine`).
+- LAB kapalı: notlarını EMRELIC çözer ve denetler.
+- Mac: gezi:mac notları + Emre'nin kendi yazdığı eski notlar (43'ü Mac Antigravity'sinin kuyruğunda; Emre metni yapıştırınca ilerler).
+- Geçiş: #500'ü HAVVA düzeltir, UMIT denetler · #517 HAVVA'ya, #553 EMRELIC'e (Opus başlamadıysa).
+- Emre'ye yalnız geri alınamaz, dışa dönük ya da kişisel tercih isteyen iş sorulur.
+Aşağıdaki gece planındaki "Antigravity denetimi" sütunu İPTAL; "Çözülecek" ve "Gezi" sütunları geçerli.
+
 ## GECE PLANI 28.12 23:50 (Emre bu ekranda: "tüm bilgisayarlarda gezme postit oluşturma ve postit çözme yapalım ... birikmiş postitleride bitirelim")
 Koşu 1228 Mac'te 22:34'ten beri sürüyor (taban a8baaae4). Kapı kapalı; dallar koşudan sonraki tura bekler. Haftalık kullanım %28.
 115 açık not: 38 bitti (mutabık) · 49 Antigravity denetimi bekliyor · 22 çözülmedi · 6 Emre kararı.
