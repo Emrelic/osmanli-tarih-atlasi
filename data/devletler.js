@@ -2220,7 +2220,7 @@ window.DEVLETLER = [
   ozet:"İlhanlı valiliğinden doğan, Orta Anadolu'yu Sivas-Kayseri ekseninde yöneten beylik; Kadı Burhâneddin'in iktidarı ele geçirmesiyle sona erdi. (kaynak: TDV, madde: eretnaogullari)",
   kaynak:"eretnaogullari",
   kronoloji:[
-    { kimlik:"m-023824", odak_yer:["Sivas"], t:"1335-01-01", tur:"kurulus", b:"Alâeddin Eretna, İlhanlı valiliği altında beyliğin temelini attı (bağımsızlık 1341)", ic_not:"Düzeltme 9 Aralık 2026: 'bağımsızlaştı'→'beyliğin temelini attı'; 1335'te vekil olarak temel, 1340'ta hutbe kesildi, bağımsızlık ilanı ertesi yıl (1341); dayanak: islamansiklopedisi.org.tr/eretnaogullari; LAB denetimi: DOĞRU. Tarih değiştirilmedi" },
+    { kimlik:"m-023824", odak_yer:["Sivas"], t:"1335-11-30", tur:"kurulus", b:"Alâeddin Eretna, İlhanlı valiliği altında beyliğin temelini attı (bağımsızlık 1341)", ic_not:"#604: gün Ebû Said'in ölümü (30.11.1335), vekilliğin günü bilinmiyor — alt sınır (BEYANLI). Düzeltme 9 Aralık 2026: 'bağımsızlaştı'→'beyliğin temelini attı'; 1335'te vekil olarak temel, 1340'ta hutbe kesildi, bağımsızlık ilanı ertesi yıl (1341); dayanak: islamansiklopedisi.org.tr/eretnaogullari; LAB denetimi: DOĞRU. Tarih değiştirilmedi" },
     { kimlik:"m-023970", odak_yer:["Sivas"], t:"1352-01-01", tur:"hukumdar", b:"Gıyâseddin Mehmed Bey tahta çıktı" },
     { kimlik:"m-024042", odak_yer:["Sivas"], t:"1365-01-01", tur:"hukumdar", b:"Alâeddin Ali Bey tahta çıktı" },
     { kimlik:"m-024126", odak_yer:["Sivas"], t:"1381-01-01", tur:"son", b:"Vezir Kadı Burhâneddin iktidarı ele geçirdi, beylik sona erdi" }
