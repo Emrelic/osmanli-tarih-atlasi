@@ -1,3 +1,13 @@
+# EK — 28.12.2026 gündüz (EN YENİ; aşağıdakilerle çelişirse bu geçerli)
+- EMRE KARARI (28.12, genel koordinatör ekranı: "Koşudan sonra"): TAM DEVİR, akşam koşusu bitip yayınlandıktan sonra yapılır. O zamana kadar yeni oturum açılmaz.
+- main = 521f1e176 (tur 11, r21868; canlıda görüldü). Kapı Mac'te.
+- Tur 12 BEKLİYOR: postit-599 (EMRELIC, uç 14ac706d2) m-588004/m-588005 kimliklerini main'deki #596 maddeleriyle çakıştırdı; EMRELIC m-599001/002 yapacak. Yeni uçla birlikte postit-emrelic-zincir 104a7d5e5 alınır. 18:30'dan sonra yeni tur yok.
+- Bu akşam ~19:00 tam koşu (Mac). renkler.py ve öteki motor dosyaları DEĞİŞTİRİLMEZ; postit-motor-olu-kenar KATILMAZ. #601 Amasya emirliği rengi sonraki motor değişikliğine.
+- Tam devirde bakılacaklar: Mac'te 25, 26-B ve eski 27 Aralık koordinatörleri (altlarında post-it oturumları, Kapı MAC, Opus, kaynak okuyucu) · Mac'te commit'siz dosyası olan eski worktree'ler · 22-24 Aralık'tan main'de görünmeyen ~100 dal (içerikleri ölçülmedi) · EMRELIC C:\atlas'ta 2205 kirli kayıt (değeri ölçülmedi) · LAB'da itilmemiş gezi-lab-roma 1ee71ce12. İncelenmeden silinmez.
+- İtme izinleri oturuma bağlıdır: yeni oturumlarda Emre'den yeniden istenir.
+- Emre'den beklenen: #600 TDV "Nahcivan" için Mac kaynak okuyucusu izni · KASA'da yeni not + #535 #537 #538 · LAB'ı açmak · karar:emre notları #305 #347 #469 #494 #519 #539.
+
+---
 # EK — 28.12.2026 01:15: akşam koşusu ve main kilidi (en yeni)
 - EMRE KARARI (28.12 01:1x, genel koordinatör ekranı: "Akşam başlat"): yeni tam koşu 28.12 akşamı MAC'te başlar (~19:00). KOŞUL: tur 4 main'e inmiş, kapı/ön kapı/denetle süreci yok. Tur 4 inmediyse başlatılmaz, Emre'ye bildirilir. Tur 5 (defter-2812, postit-havva-zincir) yetişirse o da girer.
 - Koşuyu genel koordinatör (local_90a12fa6) başlatır. Koşu ~25 saat; o sürede Mac'te kapı, ön kapı, denetle yok. Bitince iniş hemen (KOSU-YAYIN.md).
