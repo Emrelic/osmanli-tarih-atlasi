@@ -2,12 +2,12 @@
 | Dal | Uç | İçerik |
 |---|---|---|
 | postit-havva-zincir | 0786aa7bf (ya da daha yeni uç) | Zend-Kaçar 8 yer, #606 Bağdat 1401 |
-| postit-umit-zincir | 2cc940e55 | yalnız defter/denetim kaydı |
+| postit-umit-zincir | bfdd227db | Arzila, Ümit Burnu, Saint-Louis, Gorée, Réunion (#617) |
 | postit-kasa-zincir | 70434c945f | #608 Nagasaki, mutabık |
 | postit-534 | d9f374eb5e | Butan, Gilbert-Ellice, UNTAC, mutabık |
 | postit-mac-gece-2812 | 57bd79b68 (DONDURULDU) | #517 #553 #295 #348 #367 #587 #610-614, Avrupa adayları, 1915 işgali isg:; çeviri ister |
 | postit-604 | dad81fa61 | Eretna 30.11.1335 |
-| postit-603 | e9c3b3967 | Çanakkale kıyısı 1359 |
+| postit-603 | 3a0cf901b | Çanakkale kıyısı 1359 |
 | postit-607 | d93c568fd | Basra 1695/1697/1701; müntefik-basra ilk kez boyanır, renk_olc'a bak |
 postit-601 (c5f9f4fe3): yalnız defter; Amasya 1398 + Ahmed emirliği rengi sonraki motor değişikliğinde. Aynı pencere: #350 #351 #465 #470 #368 #469, tuareg-air = agadez-sultanligi, girdi.py olay_id.
 Mac Antigravity kuyruğu 29.12 00:37'de yürümeye başladı (54 → 52). Opus itirazları postit-mac-gece-2912 dalında karşılar.
