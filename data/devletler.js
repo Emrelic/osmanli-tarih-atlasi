@@ -729,9 +729,9 @@ window.DEVLETLER = [
 // Horasan/toga-timur ile aynı mantık): Gilân için 1335-12-01→1371-01-01,
 // Mâzenderan için 1335-12-01→1359-01-01 arası `d:"ilhanli"` kalacak.
 { id:"gilan-kiya", ad:"Kârkiyâ Hânedanı (Gilân)", tur:"hanedanlik", bolge:"iran",
-  f:"1371-01-01", t:"1592-01-01", baskent:"Lâhîcân",
+  f:"1371-01-01", t:"1592-07-15", baskent:"Lâhîcân",
   ozet:"Doğu Gilân'da (Biyepîş) Zeydî bir seyyid ailesinin kurduğu yerel hanedan; TDV `gilan` maddesi kuruluşu İlhanlı Hükümdarı Olcaytu'nun 1306-07'deki başarısız ilhak girişiminden sonra diye tarihsiz anlatıyor, kesin yıl (773/1371-72, Emîr Kiyâ'nın oğlu Ali Kiyâ'nın bölgeye dönüp hâkimiyeti tesis etmesi) Encyclopaedia Iranica'nın `KĀR KIĀ` maddesinden alındı. Safevî Şahı I. Abbas'ın 1592'de bölgeyi doğrudan hâkimiyetine almasıyla sona erdi (TDV `gilan` maddesiyle BİREBİR tarihli). ⚠️ f:1371, İlhanlı'nın çöküşünden (1335) 36 yıl SONRAdır — bu aralıkta veride `ilhanli` köprüsü kullanılacak (künye tarafında ek işlem gerekmiyor).",
-  kaynak:"gilan (TDV, bitiş tarihi) + Encyclopaedia Iranica, madde: KĀR KIĀ (kuruluş tarihi, 773/1371-72)",
+  kaynak:"gilan (TDV, bitiş yılı) + Encyclopaedia Iranica «Gīlān v» (bitiş günü 15.7.1592) + Encyclopaedia Iranica, madde: KĀR KIĀ (kuruluş tarihi, 773/1371-72)",
   kronoloji:[
     { kimlik:"m-024070", odak_yer:["Lâhîcan"], t:"1371-01-01", tur:"kurulus", b:"Ali Kiyâ, babası Emîr Kiyâ'nın ailesiyle Doğu Gilân'a dönüp hâkimiyeti tesis etti (773 AH)", ic_not_b:"eski b: Ali Kiyâ, babası Emîr Kiyâ'nın ailesiyle Doğu Gilân'a dönüp hâkimiyeti tesis etti (773 AH, tam gün yok)", kaynak:"yıl künyeden: Encyclopaedia Iranica «Kār Kiā»: 773/1371-72 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024110", odak_yer:["Kazvin"], t:"1379-04-19", tur:"toprak-kazanc", b:"Kiyâlar yedi yıl (781-88 h./1379-86) sürecek şekilde Kazvin'i denetimlerine aldı (781 h.; hicrî yılın ilk günü alındı).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
@@ -746,7 +746,7 @@ window.DEVLETLER = [
     { kimlik:"m-025267", odak_yer:["Lâhîcan"], t:"1558-01-01", tur:"siyaset", b:"Şah Tahmasb Sultan Mahmud'u Biyepes'e atadı; Hân Ahmed Han vekil olarak idarede kaldı (965 h./1558).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
     { kimlik:"m-025313", odak_yer:["Lâhîcan"], t:"1568-06-26", tur:"siyaset", b:"Hân Ahmed Han hapsedildi; esaret 986 h.'ye (1578) kadar sürdü (976 h./1568; hicrî yılın ilk günü alındı).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
     { kimlik:"m-025368", odak_yer:["Lâhîcan"], t:"1578-01-01", tur:"siyaset", b:"Hân Ahmed Han, Şah Sultan Muhammed Hudâbende tarafından serbest bırakıldı (985 h./1578).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
-    { kimlik:"m-025422", odak_yer:["Lâhîcan"], t:"1592-01-01", tur:"son", b:"Şah I. Abbas bölgeyi doğrudan hâkimiyeti altına aldı, hanedan sona erdi" }
+    { kimlik:"m-025422", odak_yer:["Lâhîcan"], t:"1592-07-15", tur:"son", b:"Şah I. Abbas bölgeyi doğrudan hâkimiyeti altına aldı, hanedan sona erdi" }
   ]
 },
 { id:"mazenderan-marasi", ad:"Mar'aşî Seyyidleri (Mâzenderan)", tur:"hanedanlik", bolge:"iran",
