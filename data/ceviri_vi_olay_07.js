@@ -1,6 +1,7 @@
 /* ÇEVİRİ vi · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("vi","olay",{
+"OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1100-08-01:0":{"b": ["Cuộc Thập tự chinh chính thức đầu tiên của Comune Genova lên đường", "4be1bc2c"], "d": ["Sau các sáng kiến Thập tự chinh riêng lẻ (1097; chiến dịch 1098-99 của Guglielmo Embriaco), hạm đội Thập tự chinh chính thức đầu tiên của Comune Genova khởi hành ngày 1 tháng 8 năm 1100; chủ nghĩa thực dân Genova ở phương Đông bắt đầu.", "2ac9e677"]},
 "OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1102-01-01:0":{"b": ["Kálmán chinh phục Croatia (1097-1102) và Dalmatia (1102-1105)", "312e9720"], "d": ["Kálmán, sau khi dẹp cuộc nổi dậy của người Croatia, đã chinh phục Croatia trong giai đoạn 1097-1102; trong giai đoạn 1102-1105 ông cũng đặt các thành phố Dalmatia dưới quyền thống trị của Hungary (khởi đầu quyền thống trị Hungary ở Zadar là năm 1105 hoặc 1107). Các thành phố Dalmatia giữ được đặc quyền đô thị.", "faa4f775"]},
 "OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1111-01-01:0":{"b": ["Roger Borsa qua đời, con trai William II kế vị", "f50e48f0"], "d": ["Roger Borsa qua đời; con trai ông là William II kế vị.", "824b3661"]},
 "OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1112-01-01:0":{"b": ["Kinh đô của bá quốc được dời đến Palermo", "091eb9c0"], "d": ["Năm 1112, Adelasia, người giám hộ của Roger trẻ, dời kinh đô của Bá quốc Sicilia đến Palermo, nơi dân số Hồi giáo đông đúc; điều này nhấn mạnh định hướng Địa Trung Hải của nhà nước.", "60bcb773"]},
@@ -434,6 +435,7 @@ Ceviri.ekle("vi","olay",{
 "OLAYLAR_P0057:1919-12-10:0":{"b": ["Du kích tiến vào Barnaul", "1a4db04b"], "d": ["Các trung đoàn du kích Đỏ tiến vào Barnaul ngày 10 tháng 12 năm 1919.", "5213021f"]},
 "OLAYLAR_P0057:1919-12-17:0":{"b": ["Chính quyền Kolchak ở Tomsk bị lật đổ", "7a40bd80"], "d": ["Ngày 17 tháng 12 năm 1919, sau cuộc nổi dậy ở Tomsk, một ủy ban liên hiệp tiếp quản chính quyền.", "d057bc3e"]},
 "OLAYLAR_P0057:1919-12-20:0":{"b": ["Hồng quân tiến vào Tomsk", "5deb28ab"], "d": ["Sư đoàn 30 thuộc Tập đoàn quân Đỏ số 5 tiến vào Tomsk ngày 20 tháng 12 năm 1919.", "01f505b7"]},
+"OLAYLAR_P0057:1919-12-24:0":{"b": ["Chính quyền Kolchak chấm dứt tại Krasnoyarsk", "63a51563"], "d": ["Với cuộc nổi dậy của quân đồn trú, từ ngày 24 tháng 12 năm 1919 trong thành phố không còn chính quyền Kolchak.", "889b57ae"]},
 "OLAYLAR_P0057:1920-01-05:0":{"b": ["Cuộc nổi dậy của Trung tâm Chính trị tại Irkutsk", "fa527664"], "d": ["Đêm mồng 4 rạng ngày 5, những người ủng hộ Trung tâm Chính trị chiếm các công sở ở Irkutsk.", "48674270"]},
 "OLAYLAR_P0057:1920-01-06:0":{"b": ["Hồng quân tiến vào Krasnoyarsk", "bfbaa54d"], "d": ["Các đơn vị tiền phong của Tập đoàn quân Đỏ số 5 tiến vào thành phố tối ngày 6 tháng 1 năm 1920.", "0380de71"]},
 "OLAYLAR_P0057:1920-01-21:0":{"b": ["Chính quyền ở Irkutsk chuyển sang người Bolshevik", "7c8a9f94"], "d": ["Chính quyền Trung tâm Chính trị trao quyền cho người Bolshevik ngày 21 tháng 1 năm 1920.", "f2c5c4e7"]},

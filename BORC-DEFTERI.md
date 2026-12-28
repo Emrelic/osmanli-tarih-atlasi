@@ -2932,6 +2932,13 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-349 (27.12, postit-opus-mac4):** Yalu ve Tümen hatları (C) meiji-japonya adına yazılıydı; Kore kıyısı bu yüzden Japonya boyanıyordu, japon-kore yapıldı. KALAN: hatlar 1923-10-29'da bitiyor; 1923-1932 (Çin) ve 1932-1945 (Mançukuo) Kore hattı yok. Paektu kesimi (tartışmalı) ve aşağı Tümen (Rusya) hatsız. `d_sinirlar_asya.js`teki hatsız `...BILINMIYOR...` Kore kayıtları hâlâ meiji-japonya taşıyor (motor okumaz).
 - **B-392 (27.12, postit-opus-mac4):** BAE-Umman hattı eklendi (Natural Earth, bugünkü çizgi, BEYANLI). Antlaşma metinleri okunmadı. Medha ve Nahva küçük parçaları yazılmadı: kapalı halka hatta motorun 80 km koridoru taşar (motor işi, sınanmadı).
 
+## BORÇ — #600 Nahçıvan 1386-1412 (28.12.2026, dal postit-600)
+
+- Nahçıvan noktası TDV `nahcivan` ile taşındı (1387, 1412). `postit-599` dalındaki `#600 — teyitsiz aday` başlığının Nahçıvan kısmı bununla kapanır.
+- Kars, Revan, Culfa (ve Ordubad) 1386-1408'de bırakıldı: `nahcivan` maddesi onlara dayanak değil; her biri kendi kaynağını bekliyor.
+- Nahçıvan 832-839 (1429-1435) yine Timurlu (TDV `nahcivan`): henüz dilim açılmadı, iki yeni kronoloji maddesi ister.
+- 1387-1412 arasında Celâyirli dönüşlerinin yılı yok; Alıncak kalesinin düşüşü kaynakta geçmiyor.
+
 ## UMIT gece taraması (28 Aralık 2026)
 
 | No | Gün | Kaynak | Borç | Durum |
@@ -2940,6 +2947,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - 28.12 UMIT: #494 Cimma giriş günü — AAU tezi (Yonas Seifu 2002) taramasında ve Treccani biyografilerinde gün çıkmadı (BULUNAMADI). #546 — TDV 403 (OKUNMADI), Obsieh tezi HAL zaman aşımı (OKUNMADI), Soulé 2011 (DENENMEDİ).
 - 28.12 UMIT #546: Alî Sabîh ve Dikhil'in 1577-1884 sahibi TEYİTSİZ (atlas hâlâ `adal` gösteriyor); okunan Soulé CFEE bölüm I ve TDV Cibuti sahibini söylemiyor. Soulé II-III. bölümlerini ben okumadım.
 | B-EKSKLAV-KOPRU-1228 | 28.12 | post-it #592 (Mac Opus) | **Dolgu, iki kopuk parça arasındaki köprüyü siliyor** (motor, `arac/dolgu.py` `_cins` + `_koridor_kirp`). Ölçüldü 1657-08-31, Koşu 1226: kapanış Gât ile Fizan arasını (yaklaşık 150-200 km) dolduruyor; köprünün iki ucu açık olduğu için `koridor` sayılıyor ve ağızlardan ağız uzunluğu kadar kırpılınca tamamı gidiyor. `enklav-bag` yalnız ağzı olmayan parçaya veriliyor. Çare önerisi: iki ayrı gövde parçasına değen parça kırpılmasın. #246'daki 3 günlük doğal yol şeridi de yok. | Emre kararı + Opus motor işi; tam koşu gerekir | AÇIK |
+
+## Post-it #600 — teyitsiz aday: Nahçıvan / Revan / Culfa 1386-1412 (EMRELIC, 28.12.2026)
+
+- Nahçıvan ve Revan `celayirli → timurlu` 1386-01-01: Antigravity 789/1387 öneriyor (TDV `nahcivan`; Iranica `erevan`). Claude bu iki sayfayı okuyamadı; Nesirov (SUTAD 42, s. 428-429) Azerbaycan'ın 1386'da işgal edildiğini yazıyor (şehir adı vermeden). **Veri değiştirilmedi.** Kapatmak için: TDV `nahcivan` metni insan gözüyle okunmalı.
+- Nahçıvan'ın 1387-1412 arası el değiştirme yılları, Alıncak Kalesi'nin düşüş yılı ve Culfa'nın 1386-1408 tanıklığı bulunamadı (Macit 2022 kitabı okunmadı).
+- Nahçıvan bitişi: atlas 1408-04-13; Antigravity'nin aktardığı TDV 815 (1412). Okunmadı.
+
+## #601 — Amasya emirliği rengi, sonraki motor değişikliğiyle
+
+- Genel koordinatör kararı (Emre onayı değil). Hazırlık: denetim/EMRELIC-601-AMASYA.md.
 - [ ] B-HAVVA-1228-525 (28.12.2026, HAVVA): p525-fr-mrt sınır hattı (Fransız Cezayiri - Moritanya, 28.11.1960-5.7.1962) tam koşudan SONRA data/d_sinirlar_postit525.js'e geri eklenecek (geometri afm-dza-mrt-1962-cezayir; 8k koşu öncesi ölçülemiyor).
 - [ ] B-HAVVA-1228-595 (28.12.2026, HAVVA): #595 kalan: Zend→Kaçar 1794-01-01 kırılmasında Azerbaycan/Kürdistan, Gîlân-Mâzenderan-Esterâbâd, Kirmanşah-Luristan-Huzistan, Yezd, Kirman kolu, Körfez ve Horasan sınırı yerlerinin günü OKUNMADI (değiştirilmedi). Ayrıca bu yerlerin 1751-1794 Zend sayılması da sınanmalı.
 - 28.12 UMIT #594: Benî Mekkî künyesi YOK (1355-1371 Trablus; TDV Ammâroğulları: Ahmed b. Ali el-Mekkî). Dilim beyanlı boşluk; yeni künye + boya (renkler.py, tuz) ister.
