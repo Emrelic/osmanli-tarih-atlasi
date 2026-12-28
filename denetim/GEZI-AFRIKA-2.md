@@ -16,3 +16,10 @@ Ceuta, Tanca, Agadir, Safi, Gorée, Elmina, Cape Town, Mombasa, Luanda, Sofala.
 
 ## Ek (29.12 gece): Ümit Burnu 1795-1806, kaynakla düzeltildi
 Atlas uçları 1795-01-01 / 1802-01-01 / 1806-01-01 idi; Stellenbosch, Svellendam, Graaff-Reinet 1795-1803 İngiliz işgalini hiç göstermiyordu. Yeni: İngiliz 1795-09-16..1803-02-21, sonra Hollanda, sonra İngiliz (Cape Town 1806-01-10, iç kasabalar 01-18). m-572003/4/5. Kaynaklar kayıtlarda (Theal, Records I s.179; Theal, History I s.97; London Gazette 15893 s.256). 18 Ocak 1806 bu turda okunmadı.
+
+## Aday: Saint-Louis ve Gorée İngiliz işgalleri (veri değişmedi)
+Atlas Gorée'yi 1677'den, Saint-Louis'yi 1659'dan beri kesintisiz Fransız gösteriyor. Yukarıdaki «sorun görülmedi» satırındaki Gorée hükmü yanlıştı.
+- Okunan günler: Gorée 1804-01-18 Fransız, 1804-03-08 İngiliz (London Gazette 15696 s.517); Saint-Louis 1809 Temmuz İngiliz (Gazette 16291 s.1343, 14'ü bağlamdan); Gorée 1763-09-14 Fransız (Sene, Itinerario 2026, n.46).
+- Yalnız yıl (aynı makale, kendi içinde gevşek): Gorée İngiliz 1758-63 ve 1779-83; Saint-Louis İngiliz 1758-79, 1809'dan 1814/1816'ya.
+- Akademik günü bulunamadı: 1758, 1779, 1783, 1800, 1817. Okunacak: L. Jore, Outre-Mers 1964 (Persée PDF 403).
+- Réunion (Saint-Denis): 1810-1815 İngiliz işgali atlasta yok; kaynak aranmadı.
