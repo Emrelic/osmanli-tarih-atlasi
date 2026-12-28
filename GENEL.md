@@ -23,6 +23,16 @@
 # GENEL koordinatör notu — 27.12.2026 gece (son) — MACAIR 27 ARALIK-B (local_90a12fa6)
 Bu bölüm aşağıdakilerin hepsine üstündür.
 
+
+## 28.12 gece 03:05 (en yeni; aşağıdakilerle çelişirse bu geçerli)
+- main = 939c560a (tur 10, r21848). Tur 6-10 indi: not izinleri/ritim, #592 #593 #594 #546 #566 #533 #486-tur2, HAVVA İran #595-598 (Zend-Kaçar 20 yer; 68'i borçta).
+- Not ritmi (arac/not_ac.py RITIM): aynı anda çözüm bekleyen yeni not HAVVA 6, KASA 5, EMRELIC 5, LAB 4, UMIT 3; 24 saatte 20. MAC eski frende. LAB'ın notlarını EMRELIC çözer (not.py COZEN).
+- Çalışan: HAVVA (İran), UMIT (Afrika, 09:00'da durur), KASA (Asya), EMRELIC (Anadolu, #599 #600). LAB Emre'nin isteğiyle KAPALI; sabah elle açılır. LAB'da yerel dal gezi-lab-roma 1ee71ce12 İTİLMEDİ (Roma-Bizans adayları; Bari 16.4.1071 doğrulandı).
+- Antigravity kotası bütün makinelerde ORTAK: 02:46-02:52 doldu, 03:30'da açılır. Kredi aşımı düğmesine basılmaz.
+- HAVVA'da Antigravity izin pencerelerini Claude onaylayabilir (Emre'nin HAVVA ekranındaki sözü); öteki makinelerde değil.
+- 09:00: dört makinenin raporu tek özet. 18:47: akşam koşusu (Emre: "Akşam başlat"); 18:30'dan sonra tur yok; postit-motor-olu-kenar KATILMAZ.
+- Emre'den beklenen: KASA ekranında yeni not + #535 #537 #538 · Mac Antigravity'ye metin (49 not) · LAB GitHub anahtarı + Chrome izni · EMRELIC Chrome seçimi · #519 #494 · Benî Mekkî künyesi (1355-1371 Trablus).
+
 ## KARAR (Emre, 27.12 gece, genel koordinatör ekranı): her bilgisayar kendi döngüsünü yürütür
 Kendi payını gezer, notu kendi adıyla açar, kendi Claude'u + Antigravity'si + Chrome'daki kaynaklarıyla çözer. Teker teker kurulur: **önce HAVVA**, döngü kapanınca KASA, UMIT, EMRELIC, LAB. "Antigravity yalnız Mac'te" kuralı bununla kalktı.
 - Kural ve araç: origin/zincir-makine-agy-2712 24b794389 (main'de DEĞİL; iki yönde sahte veriyle sınandı). Kapıya girecek.
