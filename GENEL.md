@@ -1,3 +1,20 @@
+## GECE PLANI 28.12 23:50 (Emre bu ekranda: "tüm bilgisayarlarda gezme postit oluşturma ve postit çözme yapalım ... birikmiş postitleride bitirelim")
+Koşu 1228 Mac'te 22:34'ten beri sürüyor (taban a8baaae4). Kapı kapalı; dallar koşudan sonraki tura bekler. Haftalık kullanım %28.
+115 açık not: 38 bitti (mutabık) · 49 Antigravity denetimi bekliyor · 22 çözülmedi · 6 Emre kararı.
+Sıra: önce birikmiş, sonra gezi. Ritim ve sınırlar arac/not_ac.py'de.
+
+| Makine | Çözülecek | Antigravity denetimi | Gezi |
+|---|---|---|---|
+| HAVVA | 500 | 549 573 379 380 382 387 388 389 390 391 392 395 | İran 1501-1736, sonra 1736-1925 |
+| UMIT | 350 351 357 | 356 360 363 364 365 366 517 553 565 574 588 592 593 | Afrika 1501-1800 |
+| KASA | 602 605 kapat; 534 dalda hazırla | 298 302 303 342 344 345 346 349 486 561 580 | Doğu/Güneydoğu Asya 1501-1736 |
+| EMRELIC | 601 603 604 (TDV okuması bekliyor) | 599 524 487 288 306 307 333 334 336 337 338 339 340 | Anadolu-Kafkasya-Irak-Suriye 1501-1736 |
+| MAC Opus | 517 553 295 301 348 367 368 378 383 587; 287 571 durumu | - | Avrupa 1617-1800 |
+
+Koşudan sonra (motor): 465 470. LAB kapalı; Emre açarsa Roma ve Avrupa.
+Koşudan sonraki tura bekleyen dallar: postit-havva-zincir 0786aa7bf · postit-umit-zincir 2cc940e55.
+Düzeltme: main'de görünmeyen uzak dal sayısı ~100 değil 946.
+
 # EK — 28.12.2026 gündüz (EN YENİ; aşağıdakilerle çelişirse bu geçerli)
 - EMRE KARARI (28.12, genel koordinatör ekranı: "Koşudan sonra"): TAM DEVİR, akşam koşusu bitip yayınlandıktan sonra yapılır. O zamana kadar yeni oturum açılmaz.
 - main = 521f1e176 (tur 11, r21868; canlıda görüldü). Kapı Mac'te.
