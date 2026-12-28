@@ -86,3 +86,14 @@ D1'in ölçümü doğrulandı: dört adanın dördünde de `kur:` yok, iskâna k
 
 ## Bakılmayan
 Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 öncesi ve 1501 sonrası dilimler.
+
+## H. 28.12 akşam turu (UMIT, veri değişmedi)
+
+- **A1 kapandı:** Trablus kaydında Ammâroğulları artık işli (1327-1355 ve 1371-1401, #594). Kalan iki yıl farkı:
+  D. Valérian, "Tripoli dans les réseaux d’échanges intercontinentaux à la fin du Moyen Âge", Tripoli, port de mer, port de désert, s.354-355
+  (https://shs.hal.science/halshs-00974009v1, metni okundu): Banū Thābit iktidarı ilk kez **1324**; 1369 şehre dönüş; Abū Fāris 1400-1401.
+  Başlangıç: Valérian + Treccani 1324, TDV 727/1327 -> hakemli karar kuralına göre 1324 öne geçer (iki ayrı yayın; ortak kaynaktan beslenip beslenmedikleri ölçülmedi).
+  Dönüş: Valérian 1369, atlas 1371 -> tek kaynak, mevcut değer kalır.
+- **B2 doğrulandı (veri):** tuareg-air ve agadez-sultanligi aynı ömürle (1405-1906) iki ayrı künye ve iki ayrı boya (#1e6c84, #2a2a42);
+  Agadez noktası agadez-sultanligi, üç nokta tuareg-air. Tek siyasî yapı haritada iki renk görünüyor olabilir (haritaya bakılmadı).
+  Birleştirme renkler.py (tuz) dokunuşu ister; motor penceresine bırakılmalı.
