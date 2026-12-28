@@ -1772,3 +1772,4 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - **1361 sonrası:** Derin, Milel ve Nihal 21/1 (2024), s.123: Truva ve Edremit taraflarındaki sahil kesimi.
 - İki makale de Uzunçarşılı'ya dayanır: TEK kaynak sayılır. Uzunçarşılı okunmadı.
 - **Durum:** TDV bekliyor (`karesiogullari`, `edremit`, `balikesir`); veri DEĞİŞMEDİ. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
+- AÇIK (28.12.2026, HAVVA, Zend→Kaçar): Şîraz'ın alınışı Iranica 'zand-dynasty' 21.07.1792 ↔ TDV 'zendler' 10.07.1793 · Gîlân Iranica 'gilan-vi' 1787 ↔ 'russia-i-relations' 1785-86 (arama özeti) · Bem/Cîruft Iranica 'fath-ali-shah-qajar-2' 1792-93 ↔ 'zand-dynasty' 1794. Hakem araştırması yapılmadı.
