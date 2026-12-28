@@ -2932,6 +2932,13 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-349 (27.12, postit-opus-mac4):** Yalu ve Tümen hatları (C) meiji-japonya adına yazılıydı; Kore kıyısı bu yüzden Japonya boyanıyordu, japon-kore yapıldı. KALAN: hatlar 1923-10-29'da bitiyor; 1923-1932 (Çin) ve 1932-1945 (Mançukuo) Kore hattı yok. Paektu kesimi (tartışmalı) ve aşağı Tümen (Rusya) hatsız. `d_sinirlar_asya.js`teki hatsız `...BILINMIYOR...` Kore kayıtları hâlâ meiji-japonya taşıyor (motor okumaz).
 - **B-392 (27.12, postit-opus-mac4):** BAE-Umman hattı eklendi (Natural Earth, bugünkü çizgi, BEYANLI). Antlaşma metinleri okunmadı. Medha ve Nahva küçük parçaları yazılmadı: kapalı halka hatta motorun 80 km koridoru taşar (motor işi, sınanmadı).
 
+## BORÇ — #600 Nahçıvan 1386-1412 (28.12.2026, dal postit-600)
+
+- Nahçıvan noktası TDV `nahcivan` ile taşındı (1387, 1412). `postit-599` dalındaki `#600 — teyitsiz aday` başlığının Nahçıvan kısmı bununla kapanır.
+- Kars, Revan, Culfa (ve Ordubad) 1386-1408'de bırakıldı: `nahcivan` maddesi onlara dayanak değil; her biri kendi kaynağını bekliyor.
+- Nahçıvan 832-839 (1429-1435) yine Timurlu (TDV `nahcivan`): henüz dilim açılmadı, iki yeni kronoloji maddesi ister.
+- 1387-1412 arasında Celâyirli dönüşlerinin yılı yok; Alıncak kalesinin düşüşü kaynakta geçmiyor.
+
 ## UMIT gece taraması (28 Aralık 2026)
 
 | No | Gün | Kaynak | Borç | Durum |
