@@ -539,13 +539,14 @@ window.DEVLETLER = [
 },
 { id:"karesi", ad:"Karesioğulları", tur:"beylik", bolge:"anadolu",
   f:"1297-01-01", t:"1359-01-01", ic_not_t:"post-it #603 (29.12.2026): beyliğin merkezi 1345'te Osmanlı'ya geçti; Boğaz kıyısındaki Karesi kolu sürdü. TDV balikesir (M. İlgürel): fetih 1359'da Çanakkale Boğazı'na uzatıldı. Yalnız yıl.", baskent:"Balıkesir (Erdek, Biga, Edremit, Bergama'ya kadar hâkim)", harita:"karesi",
-  ozet:"İlk Türk deniz beyliklerinden (hanedan ömrü); muhtemelen 1296-97'de kuruldu, 1345 civarında Orhan Bey'in eline geçerek Osmanlı'nın ilhak ettiği ilk beylik oldu.",
+  ozet:"İlk Türk deniz beyliklerinden (hanedan ömrü); muhtemelen 1296-97'de kuruldu, 1345 civarında merkezi Orhan Bey'in eline geçerek Osmanlı'nın ilhak ettiği ilk beylik oldu; Çanakkale Boğazı kıyısındaki kolu 1359'a kadar sürdü.",
   kaynak:"karesiogullari",
   kronoloji:[
     { kimlik:"m-023627", odak_yer:["Balıkesir"], t:"1297-01-01", tur:"kurulus", b:"Karesi Bey tarafından kuruldu" },
     { kimlik:"m-023796", odak_yer:["Balıkesir"], t:"1330-01-01", tur:"hukumdar", b:"Demirhan Bey tahta çıktı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1330; TDV karesiogullari: Andronikos 1328'de Biga'ya gelip Demirhan Bey'le saldırmazlık anlaşması yaptı, yani 1328'de Demirhan zaten bey. Tahta çıkış yılı bulunamadı; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-023836", odak_yer:["Balıkesir"], t:"1336-01-01", tur:"toprak-kayip", b:"Yahşi Bey, Orhan Gazi'nin safına geçerek beyliğin doğu kesimini Osmanlı'ya bıraktı", kaynak:"ÇELİŞKİ-1113 BEYLİKLER: 1336 TDV «Karesioğulları»da YOK (Yahşi Bey 1334'te donanmayla Edirne/Trakya akını; ilhak 746/1345 veya hemen sonrası); H. Kayhan, Çanakkale Araştırmaları Türk Yıllığı 15/22 (2017) s.53-62 Orhan'a geçiş yılı vermez. Kaynaksız yıl [yalnız yıl yer tutucusu]; Zachariadou/Belleten 80 OKUNMADI." },
-    { kimlik:"m-023908", odak_yer:["Balıkesir"], t:"1345-01-01", tur:"son", b:"Orhan Bey tarafından ilhak edildi — Osmanlı'nın ilk beylik ilhakı" }
+    { kimlik:"m-023908", odak_yer:["Balıkesir"], t:"1345-01-01", tur:"toprak-kayip", b:"Orhan Bey Karesi merkezini ilhak etti — Osmanlı'nın ilk beylik ilhakı" },
+    { kimlik:"m-603002", odak_yer:["Çanakkale"], t:"1359-01-01", tur:"son", b:"Boğaz kıyısındaki Karesi toprakları Osmanlı'ya geçti", kaynak:"TDV balikesir (yalnız yıl; TDV canakkale 1360 der)" }
   ]
 },
 
