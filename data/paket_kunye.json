@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "b1f80df07d76fffb",
-     "bayt": 7064028
+     "sha": "6d102f795fc7856b",
+     "bayt": 7065778
     }
    ],
-   "bayt": 6366534
+   "bayt": 6367886
   },
   {
    "paket": "data/paket_06.js",
@@ -612,8 +612,8 @@
     },
     {
      "yol": "data/kronoloji_kuzeyafrika.js",
-     "sha": "78e0242f2896e28d",
-     "bayt": 53595
+     "sha": "09cc3c3df03fd309",
+     "bayt": 54137
     },
     {
      "yol": "data/olaylar_2s_0918.js",
@@ -701,7 +701,7 @@
      "bayt": 174702
     }
    ],
-   "bayt": 2049631
+   "bayt": 2049772
   },
   {
    "paket": "data/paket_13.js",
