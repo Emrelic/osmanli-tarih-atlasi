@@ -1,0 +1,66 @@
+# Gezi — İran havzası 5: 600-1281 (600 öncesi taranmadı) (HAVVA, 28.12.2026)
+
+Yalnız veri taraması; kaynak okunmadı, not açılmadı. kayit 6701 iran 335 olay 8405 kirilma 185
+±30 günde madde bulunamayan 61 kırılma (madde eşleştirmesi yer adı ve taraf kimliğiyledir; denetle'nin hükmü değildir):
+
+- 0638-01-23 sasani > hulefa-yi-rasidin | 1 Şüşter | madde: YOK
+- 0650-01-01 null > hulefa-yi-rasidin | 1 Tûs | madde: YOK
+- 0656-01-01 null > hulefa-yi-rasidin | 1 Yezd | madde: YOK
+- 0705-01-02 null > __BOSLUK__ | 1 Vâsıt | madde: YOK
+- 0749-11-28 emevi > abbasi | 2 Urmiye,Tûs | madde: YOK
+- 0796-03-16 abbasi > __BOSLUK__ | 1 Zerenc (Sîstan) | madde: YOK
+- 0809-01-01 null > abbasi | 1 Merâga | madde: YOK
+- 0888-05-16 null > taberistan-zeydi | 1 Esterâbâd (Gürgân) | madde: YOK
+- 0890-01-01 abbasi > sacogullari | 1 Tebriz | madde: YOK
+- 0890-04-25 taberistan-zeydi > __BOSLUK__ | 1 Esterâbâd (Gürgân) | madde: YOK
+- 0893-03-23 abbasi > sacogullari | 1 Merâga | madde: YOK
+- 0899-01-17 null > karmati | 1 Katîf | madde: YOK
+- 0900-01-07 saffari > samani | 1 Tûs | madde: YOK
+- 0910-09-09 saffari > __BOSLUK__ | 1 Yezd | madde: YOK
+- 0911-01-01 saffari > samani | 1 Zerenc (Sîstan) | madde: YOK
+- 0922-05-01 __BOSLUK__ > taberistan-zeydi-ii | 1 Esterâbâd (Gürgân) | madde: YOK
+- 0928-02-25 taberistan-zeydi-ii > __BOSLUK__ | 1 Esterâbâd (Gürgân) | madde: YOK
+- 0929-02-14 null > karmati | 1 Lahsa | madde: YOK
+- 0929-09-09 sacogullari > __BOSLUK__ | 2 Tebriz,Merâga | madde: YOK
+- 0941-09-26 abbasi > __BOSLUK__ | 1 Simnân | madde: YOK
+- 0945-08-13 abbasi > buveyhi | 1 Şüşter | madde: YOK
+- 0957-04-04 abbasi > __BOSLUK__ | 1 Urmiye | madde: YOK
+- 0970-01-01 null > sunik-kralligi | 1 Kapan | madde: YOK
+- 0979-01-01 __BOSLUK__ > revvadi | 1 Tebriz | madde: YOK
+- 0981-07-07 __BOSLUK__ > buveyhi | 1 Esterâbâd (Gürgân) | madde: YOK
+- 0982-06-26 null > __BOSLUK__ | 1 Kâşân | madde: YOK
+- 0987-01-01 buveyhi > __BOSLUK__ | 1 Esterâbâd (Gürgân) | madde: YOK
+- 0999-01-01 samani > gazneli | 1 Tûs | madde: YOK
+- 1000-01-01 buveyhi > hasanveyhiler | 1 Dînever | madde: YOK
+- 1000-01-01 null > buveyhi | 1 Şiraz | madde: YOK
+- 1000-01-01 null > mezyedi | 1 Hille | madde: YOK
+- 1000-01-01 null > musafiri | 1 Zencan | madde: YOK
+- 1015-01-01 hasanveyhiler > __BOSLUK__ | 1 Dînever | madde: YOK
+- 1023-01-01 buveyhi > kakuyi | 1 Hemedan | madde: YOK
+- 1030-01-09 __BOSLUK__ > gazneli | 1 Simnân | madde: YOK
+- 1030-01-09 __BOSLUK__ > kakuyi | 1 Yezd | madde: YOK
+- 1030-01-09 null > kakuyi | 2 Nâin,Ebrekûh | madde: YOK
+- 1051-05-15 null > buyuk-selcuklu | 1 Erdistan | madde: YOK
+- 1054-01-01 revvadi > buyuk-selcuklu | 1 Tebriz | madde: YOK
+- 1055-12-18 null > buyuk-selcuklu | 3 Kerkük,Kerbelâ,Altınköprü | madde: YOK
+- 1061-01-01 __BOSLUK__ > ukayli | 1 Erbil | madde: YOK
+- 1061-01-01 null > ukayli | 4 Rewândiz,Yüksekova (Gever),Bacirge (Esendere),Şemdinli (Şemdinni) | madde: YOK
+- 1076-08-05 karmati > __BOSLUK__ | 1 Lahsa | madde: YOK
+- 1096-11-01 ukayli > buyuk-selcuklu | 5 Erbil,Rewândiz,Yüksekova (Gever),Bacirge (Esendere),Şemdinli (Şemdinni) | madde: YOK
+- 1152-01-01 irak-selcuklu > abbasi | 7 Kerkük,Bağdat,Kerbelâ,Hille,Kûfe | madde: YOK
+- 1157-01-01 buyuk-selcuklu > __BOSLUK__ | 2 Zerenc (Sîstan),Tûs | madde: YOK
+- 1170-01-01 sunik-kralligi > null | 1 Kapan | madde: YOK
+- 1175-01-01 __BOSLUK__ > gurlu | 1 Herat | madde: YOK
+- 1222-01-01 harizmsah > kutlughanli | 1 Kirman | madde: YOK
+- 1230-01-01 __BOSLUK__ > salgurlu | 1 Kiş (Kish) | madde: YOK
+- 1233-01-01 null > abbasi | 1 Şehrizor | madde: YOK
+- 1262-01-01 lului > ilhanli | 4 Rewândiz,Yüksekova (Gever),Bacirge (Esendere),Şemdinli (Şemdinni) | madde: YOK
+- 1281-01-01 bavendi > ilhanli | 2 Sârî,Âmül | madde: YOK
+- 1281-01-01 null > altinorda | 1 Çeleken | madde: YOK
+- 1281-01-01 null > hurmuz-sultanligi | 2 Hürmüz Adası,Kişm (Qeshm) | madde: YOK
+- 1281-01-01 null > ilhanli | 80 Mahmudâbâd,Luristan,Erdebil,Kum,Zagros içi | madde: YOK
+- 1281-01-01 null > nebhani | 1 Ras el-Hayme (Cülfâr) | madde: YOK
+- 1281-01-01 null > usfuri | 2 Ukayr (Uceyr),Cübeyl | madde: YOK
+- 1281-01-01 salgurlu > hurmuz-sultanligi | 1 Kiş (Kish) | madde: YOK
+- 1281-01-01 salgurlu > ilhanli | 1 Şiraz | madde: YOK
+- 1281-01-01 yezd-atabegligi > ilhanli | 1 Yezd | madde: YOK

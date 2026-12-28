@@ -4,20 +4,42 @@
 //   etiket "" ise yer o günden sonra haritada işaretlenmez (terk edilmiş yerleşim; toprağı kalır).
 // Okuyan: js/app.js yerAdiTarihte(). Yeni satır akademik ya da resmî kaynakla yazılır.
 window.YER_AD_DONEM = {
-  // Teslim 1664: NPS, "The Rise and Fall of New Netherland" (nps.gov/mava) — yalnız yıl. Gün atlasın sahiplik
-  // gününden; NYC Municipal Archives "New Amsterdam records" 8 Eylül 1664 der (arama özeti; sayfa 403, okunmadı).
+  // NYC Municipal Archives, "New Amsterdam Records" rehberi, s. 1-2: "surrendered to the English on September 8,
+  // 1664. It was renamed New York City." Gregoryen gün (Jülyen 29 Ağustos). Ad için ayrı karar günü bulunamadı.
+  // nyc.gov/assets/records/pdf/featured-collections/new-amsterdam-records.pdf
   "New Amsterdam (New York)": [["1664-09-08", "New York"]],
-  // Forbes'un Pitt'e mektubu, 27 Kasım 1758, "Pittsburgh" (Heinz History Center / Fort Pitt Museum,
-  // heinzhistorycenter.org/blog/fort-pitt-museum-happy-thanksgiving-happy-birthday-pittsburgh)
+  // Birincil neşir: G. S. Kimball (ed.), Correspondence of William Pitt (1906), c. 1: içindekilerde belge 210
+  // "General Forbes to Pitt, November 27, 1758", s. 406; mektubun başlığı "Pittsbourgh" (s. 406).
+  // archive.org/details/correspondenceof01pitt
   "Fort Duquesne (Pittsburgh)": [["1758-11-27", "Pittsburgh"]],
-  // Canada.ca, "History of Parliament Hill": 1 Ocak 1855'te şehir oldu ve Ottawa adını aldı.
+  // Kanada hükümeti, "History of Parliament Hill": "On January 1, 1855, Bytown officially incorporates as a city…"
+  // canada.ca/en/public-services-procurement/services/infrastructure-buildings/parliamentary-precinct/history.html
   "Bytown (Ottawa)": [["1855-01-01", "Ottawa"]],
-  // City of Toronto (toronto.ca): York kasabası 6 Mart 1834'te City of Toronto oldu.
+  // City of Toronto Archives, "Resources on former municipalities": "March 6, 1834: York is incorporated as the
+  // City of Toronto". toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/using-the-archives/research-by-topic/resources-on-former-municipalities/
   "York (Toronto)": [["1834-03-06", "Toronto"]],
-  // Kesin ad günü yok: ad 1847 dolaylarında yaygınlaştı (Alaska DNR, Castle Hill Archaeological Project).
-  // Etiket ABD'ye devir gününde değişir — BEYANLI YAKLAŞIKLIK.
+  // Devir protokolü, FRUS 1868/I, belge 248: "eighteenth (6–18) day of October" (18 Ekim Gregoryen, 6 Ekim Jülyen).
+  // history.state.gov/historicaldocuments/frus1868p1/d248 · Kesin ad günü yok, ad 1847 dolaylarında yaygınlaştı
+  // (Alaska DNR, dnr.alaska.gov/parks/oha/projects/castlehill.htm). Etiket devirde değişir: BEYANLI YAKLAŞIKLIK.
   "Novoarkhangelsk (Sitka)": [["1867-10-18", "Sitka"]],
-  // Powhatan 1609'da Werowocomoco'dan ayrıldı (NPS Ulusal Tarihî Yerler dosyası 036-5049,
-  // powhatan.wm.edu) — yalnız yıl biliniyor.
-  "Werowocomoco (Powhatan Konfederasyonu Başkenti)": [["1609-01-01", ""]]
+  // NPS, "Werowocomoco: A Brief History": "Indians moved away from Werowocomoco in 1609."
+  // nps.gov/articles/000/werowocomoco-brief-history.htm · Gallivan vd., 2003 kazı raporu (William & Mary),
+  // PDF s. 23: Powhatan köyü bütünüyle bıraktı (powhatan.wm.edu/resources/downloads/W2003d.pdf). Yalnız yıl.
+  "Werowocomoco (Powhatan Konfederasyonu Başkenti)": [["1609-01-01", ""]],
+  // NPS, "A Short History of Jamestown": başkent 1699'da Williamsburg'a taşındı, adada oturanlar kaldı "but it
+  // ceased to be a town". nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm. Yalnız yıl.
+  "Jamestown": [["1699-01-01", ""]],
+  // Kademeli geçiş: L. Villafuerte García, Con-temporánea (INAH) 7/12 (2020), s. 231: belediye meclisi tutanakları
+  // "a partir de 1531 consignaron sólo Mexico". revistas.inah.gob.mx/index.php/contemporanea/article/download/17285/18511
+  // Tek kaynak, yalnız yıl: BEYANLI YAKLAŞIKLIK.
+  "Tenochtitlan (Mexico City)": [["1531-01-01", "Mexico City"]],
+  // Commission de toponymie du Québec: Montréal adı Ville-Marie'nin yerini "définitivement" 18. yüzyıl başında aldı.
+  // toponymie.gouv.qc.ca/ct/salle-de-presse/chroniques-toponymiques/semaine-2017-01-18.html
+  // Gün ve yıl yok; yüzyılın ilk günü yazıldı: BEYANLI YAKLAŞIKLIK.
+  "Montreal (Ville-Marie)": [["1701-01-01", "Montreal"]],
+  // Oaxaca Kongresi, belediye kronolojisi, PDF s. 2-3: 28 Temmuz 1823 kararnamesinin 3. maddesi "Oaxaca"yı eyaletin
+  // başkenti sayar (resmî adın ilk tanığı; 1821'de iki ad birlikte kullanılıyordu, ad değiştiren ayrı karar bulunamadı);
+  // 10 Ekim 1872, 4 numaralı kararname, 6. madde: ad "Oaxaca de Juárez" oldu.
+  // congresooaxaca.gob.mx/docs65.congresooaxaca.gob.mx/efemerides/efemerides_abr2024/Efe_Ciudad_abr.pdf
+  "Antequera (Oaxaca)": [["1823-07-28", "Oaxaca"], ["1872-10-10", "Oaxaca de Juárez"]]
 };

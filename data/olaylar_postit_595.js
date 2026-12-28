@@ -1,0 +1,5 @@
+// POSTIT-595: Zend -> Kaçar kademeli geçiş (HAVVA, 28.12.2026)
+window.OLAYLAR_EK595 = [
+{ "kimlik":"m-588007","t": "1786-03-12", "b": "Kaçarlar Irâk-ı Acem’de hâkimiyet kurdu", "d": "Ağa Muhammed Han 1786’dan itibaren İsfahan, Hemedan, Kazvin ve çevresini kapsayan Irâk-ı Acem’de hâkimiyetini yerleştirdi. Şehirlerin geçiş günleri bilinmiyor.", "tur": "toprak-kazanc", "onem": 3, "dunya": 2, "bolge_onem": 3, "kapsam": "dis", "yer_id": "Isfahan", "odak_yer": ["Isfahan"], "taraflar": ["kacar", "zend"], "etiket": ["siyaset", "konu-siyasi"], "kesinlik": "yil", "kaynak": "POSTIT-595: TDV 'Ağa Muhammed Şah'"},
+{ "kimlik":"m-588009","t": "1793-07-10", "b": "Kaçarlar Şîraz’ı aldı", "d": "Ağa Muhammed Han 10 Temmuz 1793’te Zend başşehri Şîraz’a girdi; Fars Kaçar idaresine geçti.", "tur": "toprak-kazanc", "onem": 3, "dunya": 2, "bolge_onem": 3, "kapsam": "dis", "yer_id": "Şiraz", "odak_yer": ["Şiraz"], "taraflar": ["kacar", "zend"], "etiket": ["siyaset", "konu-siyasi"], "kesinlik": "gun", "kaynak": "POSTIT-595: TDV 'Zendler'"}
+];
