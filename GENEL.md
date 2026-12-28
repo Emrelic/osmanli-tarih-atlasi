@@ -1,3 +1,15 @@
+## KOŞUDAN SONRAKİ KAPI TURUNA BEKLEYENLER (29.12, 00:30; hiçbirinde denetle koşmadı)
+| Dal | Uç | İçerik |
+|---|---|---|
+| postit-havva-zincir | 0786aa7bf (ya da daha yeni uç) | Zend-Kaçar 8 yer, #606 Bağdat 1401 |
+| postit-umit-zincir | 2cc940e55 | yalnız defter/denetim kaydı |
+| postit-mac-gece-2812 | 4dc04457b (Opus eklemeyi sürdürüyor) | #517 #553 #295 #348 #367 #587 #610-614, Besançon, Berg/Westfalya, 1915 işgali; 29 yeni madde, çeviri ister |
+| postit-604 | dad81fa61 | Eretna 30.11.1335 |
+| postit-603 | e9c3b3967 | Çanakkale kıyısı 1359 |
+| postit-534 | KASA hazırlıyor | Butan, Gilbert-Ellice, UNTAC |
+postit-601 (c5f9f4fe3): yalnız defter; Amasya 1398 + Ahmed emirliği rengi sonraki motor değişikliğinde. Aynı pencere: #465 #470 #368 #469, tuareg-air = agadez-sultanligi, girdi.py olay_id.
+Mac Antigravity kuyruğu 54 not, Emre metni yapıştırınca yürür. Opus bu yüzden yeni not açmıyor.
+
 ## DÜZEN 29.12 gece: HER MAKİNE KENDİ NOTUNU BİTİRİR (Emre bu ekranda: "her bilgisayar kendi postitini açsın kendi postitini sahiplendirsin kendi claudesinde araştırsın kendi antigravitysinde denetlesin benim yerime yazsın")
 Açan makine = sahiplenen = çözen = denetleyen (o makinenin Antigravity'si, Emre adına). Araçlar zaten böyle çalışır (`not.py` AYRIK_MAKINELER, `--makine`).
 - LAB kapalı: notlarını EMRELIC çözer ve denetler.
