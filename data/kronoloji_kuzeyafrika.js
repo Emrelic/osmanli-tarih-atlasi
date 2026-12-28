@@ -326,7 +326,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı kaptan-ı deryası Barbaros Hayreddin Paşa, Tunus şehri ile Halkulvâdî (La Goletta) kalesini ele geçirdi; Hafsî hanedanı fiilen bağımlı hâle geldi. Osmanlı-İspanya Akdeniz rekabetinin dönüm noktalarından biri.",
   kaynak:"TDV `tunus`: Barbaros Hayreddin Paşa'nın Tunus ve Halkulvâdî'nin fethi (1534)",
-  ic_not:"postit #574: 1534-08-16 -> 1534-09-22 (eski gün kaynaksızdı); m-010943, m-010944, m-025120 ve Tunus/Annaba kırılmasıyla hizalandı. Gün çelişkisi açık: CELISKI-DEFTERI Ç-TUNUS-1534." },
+  ic_not:"postit #574: 1534-08-16 -> 1534-09-22 (eski gün kaynaksızdı); m-010943, m-010944, m-025120 ve Tunus/Annaba kırılmasıyla hizalandı. Naki 2016 18 Ağustos der, TDV günü kaldı: CELISKI-DEFTERI Ç-TUNUS-1534." },
 
 { kimlik:"m-010968","toprak":true,  taraflar:["hafsi"], t:"1535-07-21", b:"V. Karl (Şarlken) donanmasıyla Tunus'u geri aldı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
