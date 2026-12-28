@@ -26,7 +26,7 @@ Kaynakları okundu; doğrulananlar aynı dalda düzeltildi. Yazımdan sonra yaln
 | 13 | Venedik'e bağlı 33 yer | ÇÜRÜTÜLDÜ | Treccani «Istria»: Campoformio (17 Ekim 1797) ile Avusturya'ya bırakıldı; «Dalmazia»: 12 Mayıs'tan sonra sahipsiz bir ara dönem | F8'e göre antlaşma günü doğru, veri değişmedi. Künye 12 Mayıs'ta bitiyor; beş aylık fark beyanlı kalır |
 | 14 | Čakovec 1526 | DOĞRULANDI | Hrvatska enciklopedija «Čakovec»; m-010824 (TDV): 17 Aralık 1526 | 17 Aralık 1526'ya alındı. Treccani «Ferdinando I» seçimi 27 Aralık'a koyar |
 
-**11'le aynı düzendekiler (29.12, ikinci tur).** Łódź, Częstochowa, Kielce, Radom, Lublin, Chełm, Zamość, Riga, Jelgava ve Liepāja da `isg:` düzenine geçirildi; mevcut günler korundu. Belçika ve Lüksemburg şehirleri zaten `isg:` ile yazılıymış, önceki listede yanlış sayılmıştı. Rus işgalini hâlâ `s:` ile taşıyan üç kayıt kaldı: Gümüşhane, Çayeli ve Çayeli (Mapavri).
+**11'le aynı düzendekiler (29.12, ikinci tur).** Łódź, Częstochowa, Kielce, Radom, Lublin, Chełm, Zamość, Riga, Jelgava ve Liepāja da `isg:` düzenine geçirildi; mevcut günler korundu. Belçika ve Lüksemburg şehirleri zaten `isg:` ile yazılıymış, önceki listede yanlış sayılmıştı. Rus işgalini `s:` ile taşıyan son canlı kayıt (Çayeli) da çevrildi; bağlı olmayan dosyadaki mükerrer Çayeli (Mapavri) kaydı ona katıldı. Canlı Gümüşhane kaydı zaten `isg:` düzenindeydi.
 
 ## 1. Komşularından geri kalan yerler (83)
 
