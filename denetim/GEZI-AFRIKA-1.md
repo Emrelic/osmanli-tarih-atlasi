@@ -97,3 +97,4 @@ Kronoloji maddeleri, sınır/petek görünümü, renk çakışması, 1281 önces
 - **B2 doğrulandı (veri):** tuareg-air ve agadez-sultanligi aynı ömürle (1405-1906) iki ayrı künye ve iki ayrı boya (#1e6c84, #2a2a42);
   Agadez noktası agadez-sultanligi, üç nokta tuareg-air. Tek siyasî yapı haritada iki renk görünüyor olabilir (haritaya bakılmadı).
   Birleştirme renkler.py (tuz) dokunuşu ister; motor penceresine bırakılmalı.
+  SONUÇ (28.12 akşam): 1324 için bağımsız iki kaynak gösterilemedi (Treccani yazarlarından E. Rossi; Valérian aynı anlatıda Rossi ve İbn Haldûn'a dayanıyor) -> **1327 kalır**.
