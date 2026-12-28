@@ -1759,3 +1759,10 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 
 - AÇIK (28.12.2026, HAVVA, #597/#598): (a) Lahsâ'da Osmanlı başlangıcı: TDV 'Lahsâ' 1547, veride d: 1550. (b) Hürmüz'ün Portekiz'e bağlanması: TDV 'Hürmüz' 1514, veride 1515-04-01. (a) için hakem araştırması yapılmadı. (b) KAPALI: Ç-K6-T2L-14 hakemi (19.12) 1515'i seçmişti; yeniden araştırılmaz. Veri günleri değiştirilmedi.
 | Ç-TRABLUS-AMMAR | 28.12 | UMIT 27 ARALIK (Afrika gezisi; işleyen: genel koordinatör) | Trablusgarp'ta Ammâroğulları (Benî Ammâr) hâkimiyetinin yılları | Treccani, Enciclopedia Italiana "Tripoli", "Tripolitania" ↔ TDV (atlas künyesindeki alıntı) | 1324-1400 ↔ 727/1327 - 803/1401 | Treccani metni okundu; TDV sayfası açılamadı, alıntı doğrulanmadı. İki kaynak şehri hanedanın yönettiğinde birleşiyor | AÇIK (uç yıllar); TDV metni doğrulanırsa kural gereği TDV yılları kullanılır. Atlas 1281-1510 `hafsi` yazıyor, sahiplik düzeltmesi için post-it açılacak |
+
+### Ç-KARESI-KIYI (post-it #603, 28.12.2026)
+- **Atlas:** 1345-01-01 (14 nokta Karesi'den Osmanlı'ya; devlet künyesi de 1345'te biter). Dayanak: künye `karesi` kaynağı TDV `karesiogullari` (746/1345; `m-008361` metninden aktarma, bu turda okunmadı). Aynı maddenin kendi `kaynak`ı TDV `orhan` ise 735 (1334-35) verir: `t` 1345, `gun` alanı 1334-35.
+- **1357 sonrası:** Sözlü, OTAM 47 (2020), s.107: Edremit ve körfezin kuzeyinden Çanakkale Boğazı'na kadar olan kesim.
+- **1361 sonrası:** Derin, Milel ve Nihal 21/1 (2024), s.123: Truva ve Edremit taraflarındaki sahil kesimi.
+- İki makale de Uzunçarşılı'ya dayanır: TEK kaynak sayılır. Uzunçarşılı okunmadı.
+- **Durum:** TDV bekliyor (`karesiogullari`, `edremit`, `balikesir`); veri DEĞİŞMEDİ. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
