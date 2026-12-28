@@ -1748,6 +1748,12 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - KAPANDI (Drama, Nevrokop, Köstendil; 27.12, postit-opus-mac4): TDV `drama` Eylül 1383 der, Drama 1374'ten 1383-09-19'a taşındı. TDV `nevrekop` 1374-1383 aralığı verir, aralığın başı kaldı. Köstendil 1374 maddesinden çıkarıldı (kaydı 1371/1395). AÇIK: Petriç (kaynak okunmadı); Kavala: TDV `drama` 1383, atlas 1387-04-09.
 | Ç-KARDLA-1941 | 27.12 | HAVVA 27 ARALIK (post-it #496) | Almanların Kärdla'yı aldığı gün | Estonya Savaş Müzesi (esm.ee, sõjasuvi 1941, Hiiumaa) ↔ mil.hiiumaa.ee (iki yazı; biri 1943 takvim kitabına dayanıyor) | 16.10.1941 ↔ 18.10.1941 | Yalnız bu kaynaklar okundu (alt ajan, özet okuma); hakemli yayın aranmadı/okunmadı | 16.10 (kurumsal müze); veri böyle yazıldı |
 
+## Nahçıvan'ın Karakoyunlu'ya geçişi: 1408 mi 1412 mi (post-it #600, 28.12.2026)
+
+- TDV `karakoyunlular`: Serdrûd (13.04.1408) Azerbaycan'ı Karakoyunlu'ya kazandırdı (bölge cümlesi, şehri anmaz).
+- TDV `nahcivan` (Karamanlı, İA 32, 294-297): şehir 815'e (1412) kadar Timurlu-Celâyirli arasında el değiştirdi, 815'te Karakoyunlu'ya katıldı.
+- Karar: Nahçıvan noktasında şehri adıyla tarihleyen 1412 alındı; Tebriz zinciri 1408'de kaldı. Şehir için 1408 diyen ikinci bir kaynak bulunmadı (aranması Kars/Revan turuna kaldı).
+
 ## Kalgan: Japon giriş günü 1937 (post-it #532, 27.12.2026)
 - FRUS 1937 III belge 521 (basın bürosundan aktarma) 22.8.1937 ↔ IMTFE kararı s.349 26.8.1937; üçüncü akademik kaynak okunamadı. Veriye 26.8 yazıldı (beyanlı). AÇIK.
 | Ç-AJDIR-1925 | 27.12 | HAVVA 27 ARALIK (post-it #500) | Ajdir'in Abdülkerim'in elinden çıktığı gün | Kharchich, Historia Actual Online 46 (2018) s.31 (Fransız askerî bülteni) ↔ İspanyol askerî tarih bildirisi (dialnet 5201136) | 2.10.1925 ↔ 13.10.1925 | Yalnız bu iki metin okundu (alt ajan); üçüncü kaynak aranmadı | AÇIK; veri 2.10 (beyanlı) |
