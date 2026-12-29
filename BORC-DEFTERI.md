@@ -3053,3 +3053,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-KASA-GEZI-1511-JOHOR (29.12, KASA gezisi, ADAY, kaynak okunmadı): 1511-08-10 Malaka düşünce Johor, Bintan, Muar, Jambi, Siak, Deli, Indragiri 1528'e kadar `__BOSLUK__`. Soru: sürgündeki Malaka sultanlığı (Bintan/Kampar) bu yerlerin sahibi miydi? Önce akademik kaynak.
 - [ ] B-EMRELIC-1229-SIVEREK (29.12.2026, post-it #644-#646) TEYITSIZ ADAY, veri geri alindi (bf5cc5bbe): Siverek 1241-04-06 > 1250-04-30 `eyyubi-halep`. Dayanak Y. Aktas, Uluslararasi Sosyal Arastirmalar Dergisi 8/39 (2015), PDF s. 6 ("Harran, Siverek/Suveyda, Urfa ve Suruc'un Eyyubilere"). (1) Derginin o yil TR Dizin'de oldugu teyit edilemedi (search.trdizin.gov.tr: makale ve dergi aramasinda bulunamadi). (2) Ikinci kaynak TERSINI soyluyor: T. K. El-Azhari, «Dayfa Khatun, Ayyubid Queen of Aleppo 634-640 A.H./1236-1242 A.D.», AJAMES 15 (2000), PDF metin s. 47 (Ibn al-Adim III 255-258; Ibn Wasil V 294-295): Halep, sefer giderine karsilik «al-Suwayda'» kasabasini ve Amid'i Selcuklulara verdi. Suveyda = Siverek eslemesi ayrica teyit ister. Cozum icin ucuncu akademik kaynak (Humphreys 1977, Ibn Wasil V 294) okunacak; Selcuklu cikarsa dilim `turkiye-selcuklu` kimligiyle ve 06.04.1241 maddesiyle yazilir.
 - [ ] B-EMRELIC-1229-KETA (29.12.2026): Keta eklendi (dal postit-keta-2912). Açık: (1) m-635711..714 çevirileri yok; (2) Anlo künyesi/boyası yok, 1859-1874 boşluk; (3) 1784 öncesi (1714'ten Danimarka, Hollanda, Danimarka ticaret noktaları) yazılmadı; (4) Amenumey makalesinin yalnız açık özeti okundu; (5) Keta 1914-1957 için Alman Togosu ile Altın Sahili sınır kesimi ayrıca ölçülmedi.
+
+## B-MAC-3012 — gezi bulguları (dal `postit-mac-3012`, 30.12.2026)
+
+- [ ] B-MAC-3012-1: TDV bir süre sonra 403 verdi (otomatik erişim reddi). Okunmadı: hadramut, tahiriler--yemen, budin,
+  memluk/mekke maddeleri; padişah cülûs günlerinden III. Mehmed (1595) ve sonrası doğrulanmadı, o satırlar AY
+  hassasiyetinde kaldı (`olum:`/`tahta:` alanlarında gün zaten yazılı).
+- [ ] B-MAC-3012-2: Memlûk künyesi 1517-04-13'te bitiyor; Mekke, Cidde 1517-07-06'ya, Zebîd 07-06'ya kadar `memluk`.
+  ÖNERİ (uygulanmadı): Mekke/Cidde 04-13→07-06 `mekke-serifligi`; Zebîd için Yemen'deki Memlûk emirlerine ardıl künye
+  ya da `v:` başlangıcının 04-13'e alınması. Önce TDV mekke/zebid ve akademik kaynak okunmalı.
+- [ ] B-MAC-3012-3: çeviri: m-010659 (b, d), m-025113 (b), m-025112 (b), toskana ozet. Floransa 1 Mayıs: m-010903 `d`
+  hâlâ «1 Mayıs'ta fiilen tahta çıktı» diyor (dayanağı okunmadı). Treccani DBI alıntısı bu turda açılamadı.
+- [ ] B-MAC-3012-4: `denetle`, paketle, damga, koşu yapılmadı; yerleşim dönem uçları (Floransa, Legnano, Hadramut)
+  üretilmiş haritaya koşudan sonra yansır.

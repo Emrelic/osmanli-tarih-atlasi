@@ -1827,3 +1827,17 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-BIHAC-1527 — Bihaç 1527'de kısa süre Osmanlı mı? (MAC-3012, 30.12.2026)
+
+TDV «Bihaç»: «Mohaç Savaşı'nı (1526) izleyen yılda Yayça Kalesi'nin alınmasından sonra Bihaç kısa bir süre için yeniden
+Osmanlılar'ın idaresine geçti» · Hrvatska enciklopedija «Bihać» (enciklopedija.hr/clanak/bihac-grad): 1527'de Yayça
+banlığının düşüşünden sonra Bihać Osmanlılara karşı başlıca dayanak; 1528'den itibaren kendi kapetanları; Osmanlı yönetimi
+19 Haziran 1592'den başlar (ara bir Osmanlı dönemi anmaz). Üçüncü kaynak okunmadı. Atlas: madde m-010835 duruyor
+(TDV), yerleşimde dönem yok (bitiş günü hiçbir kaynakta yok). Durum: TEYİTSİZ, ARAŞTIRMA SÜRÜYOR.
+
+## Ç-BERKA-1517 — Berka 1517'den sonra Mısır idaresine bağlandı mı? (MAC-3012, 30.12.2026)
+
+TDV «Berka»: bölge Mısır'ın Osmanlılar tarafından fethinden sonra o idareye bağlandı · TDV «Bingazi»: Berka 1551
+Trablusgarp seferi sırasında Osmanlı hâkimiyetine girdi. Atlas 1551-08-15 (Bingazi, Derne, Merc boşluk). İkinci akademik
+kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle de sınanmalı. Durum: ARAŞTIRILMADI.
