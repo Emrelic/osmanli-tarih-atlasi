@@ -1,3 +1,19 @@
+# GENEL — 30.12.2026 00:35 — 24 SAATLİK TAM GAZ PLANI (en yeni; ötekilerin üstünde)
+Emre (30.12, 00:1x): Perşembe 00:00'a kadar kalan token işe çevrilir. Koşu YOK, push kapısı YOK (dallar birikir; tek birleşik kapı Perşembe 00:00'dan sonra). Kullanım 00:12'de %38, Çarşamba tavanı %100.
+Öncelik: gezi, kusur, not, kaynak araştırması, düzeltme. Yeni not sınırı makine başına 20; kesin ve kaynaklı kusur NOT AÇMADAN dalda düzeltilir, not yalnız karar/çizim isteyene açılır. Açtığını kendin çözersin.
+HIZLI GEZİ ARACI (dal origin/gezi-dokum-2912, c8ee76ea5): `node arac/gezi_goruntu.mjs <baş> <bitiş> <adet> <klasör>`: madde başı ~5 sn, resim + liste.txt; sekme gerekmez (kendi başsız Chrome'unu açar kapatır). Node 22+ ister. Resimlere Read ile bakılır, sonra `gezi_madde.js bakti osmanli <t#n ...>`. "KAMERA OYNAMADI" yazan maddeler öncekiyle aynı yere bakar.
+Dağıtım:
+- MAC: Osmanlı 1566-09-07 → 1774-07-21 (675 madde) + 1517-1566 bulgularının düzeltmesi (postit-mac-3012) + İtalya/antik Roma teyidi (teyit-mac-3012) + sonda çeviri.
+- EMRELIC: Osmanlı 1774-07-21 → 1850-01-01 (514).
+- KASA: Osmanlı 1850-01-01 → 1923-11-01 (641). Bitince İran.
+- HAVVA (02:00-08:30, yalnız eczane sakinse; sonra 19:00+): teyitsiz günlerin kaynağı: kronoloji_bosluk1219_b/c/d, kronoloji_hindistan, kronoloji_guney_asya.
+- UMIT (02:03-08:30, yalnız eczane sakinse; sonra 19:00+): önce kendi notları, sonra teyitsiz günler: olaylar_ek16, olaylar_ek5, kronoloji_sinir_lehistan_ukrayna_1028, kronoloji_balkan, kronoloji_rusya_knez.
+Teyit kuralı: "gün teyitsiz" maddeye akademik kaynak aranır; bulunan gün + kaynak yazılır, bağlı kırılma birlikte taşınır; bulunmayan "arandı, bulunamadı" kalır. Gün uydurulmaz.
+Mesai 09:00-19:00: HAVVA/UMIT yalnız metin/kaynak okuma, tek alt ajan, CPU <%25.
+Rapor her 100 maddede ya da iş bitince, ≤8 satır. Son itme 21:00.
+Mac gezisi 1517-04-13 → 1566-09-07: 179/248 bakıldı, 61 yersiz, 8 güzergâh maddesi bakılmadı.
+Yayın dalı: paket yerelde canlıyla birebir aynı çıktı (dal yayin-dali-hazirlik-2912); geçiş Emre'nin onayını bekliyor.
+
 KOSU 1228 YAYINDA (29.12 23:20, main 20785a8a8, Mac kapisi). Aksam paketi kapi-aksam-2912 (16 dal) Mac kapisinda. 77 not sinavi: Yurutucu MAC Opus. KASA gezisi 1517-04-13te durdu (RAM). Yeni borc: B-MAC-1228-KETA, B-MAC-1228-HAT-TARAF.
 KOSU 1228 YAYINDA (29.12 23:20, main 20785a8a8, Mac kapisi). Aksam paketi kapi-aksam-2912 (16 dal) Mac kapisinda. 77 not sinavi: Yurutucu MAC Opus. KASA gezisi 1517-04-13te durdu (RAM). Yeni borc: B-MAC-1228-KETA, B-MAC-1228-HAT-TARAF.
 ## 29.12 22:30 - İnişten sonraki kapı turu (güncel dal listesi)
