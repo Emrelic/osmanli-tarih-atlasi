@@ -368,7 +368,7 @@ window.OLAYLAR_EK10 = [
   b:"Mecklenburg imparatorluk dükalığı oldu — Stargard toprağı dahil",
   yer:"Neubrandenburg", yer_id:"Neubrandenburg",
   d:"IV. Karl, Prag’da II. Albrecht ile I. Johann’ı dük ve imparatorluk prensi yaptı; Neubrandenburg’un bulunduğu Stargard toprağı 1352 bölüşümünde Johann’ın payı oldu.",
-  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 dükalık · HLB «Neugliederung des Reiches»: 17 Haziran 1815 büyük dükalık", yer_kon:[53.557,13.261] },
+  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): «am 8. Juli 1348 zu Herzogen erhob»; Stargard 25 Kasım 1352 bölüşümüyle Johann’a", yer_kon:[53.557,13.261] },
 
 { taraflar:["wurttemberg", "baden"], kimlik:"m-950107","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-07-12", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Biberach Baden’den Württemberg’e geçti (Rheinbund Senedi)",
@@ -381,13 +381,13 @@ window.OLAYLAR_EK10 = [
   yer:"Ulm", yer_id:"Ulm",
   d:"İki krallık sınırlarını yeniden çizdi: Ulm (Tuna’nın güney yakası Bavyera’da kaldı) ve Ravensburg Württemberg’e geçti.",
   ic_not:"Antlaşma günü; fiilî devir Kasım 1810, günü okunmadı.",
-  kaynak:"Bayern-Württemberg sınır antlaşması, 18 Mayıs 1810 (Kletke, Die Staats-Verträge des Königreichs Bayern 1806-1858; de.wikisource.org/wiki/Grenzvertrag_zwischen_Bayern_und_Württemberg_von_1810)", yer_kon:[48.401,9.987] },
+  kaynak:"Bayern-Württemberg sınır antlaşması, 18 Mayıs 1810 (Kletke, Die Staats-Verträge des Königreichs Bayern 1806-1858; de.wikisource.org/wiki/Grenzvertrag_zwischen_Bayern_und_Württemberg_von_1810); Beschreibung des Oberamts Ulm, Kapitel A 7 (1810’da Württemberg’e)", yer_kon:[48.401,9.987] },
 
 { taraflar:["mecklenburg-schwerin", "mecklenburg-strelitz"], kimlik:"m-950109","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-06-17", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Mecklenburg dükleri büyük dük unvanını aldı",
   yer:"Schwerin", yer_id:"Schwerin",
   d:"Viyana Kongresi düzeni içinde Mecklenburg-Schwerin ve Mecklenburg-Strelitz hükümdarları büyük dük oldu.",
-  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 dükalık · HLB «Neugliederung des Reiches»: 17 Haziran 1815 büyük dükalık", yer_kon:[53.629,11.415] },
+  kaynak:"Deutsche Biographie «Friedrich Franz I.» (deutsche-biographie.de/sfz56970.html): «Am 17. Juni erhielten beide mecklenburgische Fürsten die großherzogliche Würde» (1815)", yer_kon:[53.629,11.415] },
 
 { taraflar:["prusya", "isvec"], kimlik:"m-950110","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-10-23", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"İsveç Pomeranyası Prusya’ya teslim edildi — Stralsund’da bayrak değişti",
@@ -420,37 +420,11 @@ window.OLAYLAR_EK10 = [
   d:"General Randon ile M’zab’ın yedi şehrinin cemaatleri arasında yapılan antlaşmayla konfederasyon yıllık vergi karşılığında iç işlerinde serbest bir Fransız himayesine girdi. Doğrudan ilhak 1882’de oldu.",
   kaynak:"Fransa–M’zab himaye antlaşması, 29 Nisan 1853 (Rouard de Card, Traités de la France avec les pays de l’Afrique du Nord, 1906, s. 94; mjp.univ-perp.fr/constit/dz1830.htm)", yer_kon:[32.49,3.673] },
 
-{ taraflar:["hamburg-sehri"], kimlik:"m-950115","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-08-06", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
-  b:"Kutsal Roma dağıldı — Hamburg egemen şehir oldu",
-  yer:"Hamburg", yer_id:"Hamburg",
-  d:"II. Franz’ın imparatorluk tacını bırakmasıyla Hamburg hiçbir üst egemeni olmayan bir şehir devleti hâline geldi; 1810’da Fransa’ya katılacaktır.",
-  kaynak:"6 Ağustos 1806 Kutsal Roma İmparatorluğu’nun sona ermesiyle Hamburg İmparatorluk şehrinden egemen şehre dönüştü (künye hamburg-sehri)", yer_kon:[53.55,10.0] },
-
-{ taraflar:["bavyera", "fransa-cumhuriyet"], kimlik:"m-950116","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1810-02-28", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
-  b:"Tirol bölündü — Lienz İlirya Eyaletleri’ne",
-  yer:"Lienz", yer_id:"Lienz",
-  d:"Fransa ile Bavyera arasındaki antlaşma Tirol’ü üçe ayırdı: kuzey ve orta kesim Bavyera’da kaldı, Lienz havzası Fransa’nın İlirya Eyaletleri’ne verildi.",
-  kaynak:"Tirol-Atlas (Universität Innsbruck), tirolatlas.uibk.ac.at/analog/docs/f10.pdf: Fransa-Bavyera antlaşması 28 Şubat 1810; Lienz havzası İlirya Eyaletleri’ne, Brixen Bavyera’da", yer_kon:[46.83,12.77] },
-
 { taraflar:["bavyera", "fransa-cumhuriyet"], kimlik:"m-950117","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1810-09-19", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Salzburg Bavyera’ya geçti",
   yer:"Salzburg", yer_id:"Salzburg",
   d:"Frankfurt’ta imzalanan teslim protokolünün ardından Bavyera Salzburg ve Berchtesgaden’ı resmen devraldı.",
   kaynak:"HLB, «Salzachkreis (1810-1816)»: 12 Eylül 1810 Frankfurt teslim protokolü, 19 Eylül 1810 mülk edinme beratı (historisches-lexikon-bayerns.de/Lexikon/Salzachkreis_(1810-1816))", yer_kon:[47.8,13.04] },
-
-{ taraflar:["fransa-cumhuriyet", "prusya"], kimlik:"m-950118","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-01-01", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
-  b:"Erfurt Napolyon’un elinde",
-  yer:"Erfurt", yer_id:"Erfurt",
-  d:"Prusya’nın yenilgisinin ardından Erfurt Fransız yönetimine girdi ve doğrudan Napolyon’a bağlı bir imparatorluk toprağı oldu.",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] 1806.",
-  kaynak:"Treccani, Enciclopedia Italiana, «Erfurt»: RDHS ile Prusya’ya, «nel 1806 fu occupata da Napoleone», Napolyon’un düşüşünden sonra yine Prusya (1806 ve 1814 yıl hassasiyeti; gün okunmadı)", yer_kon:[50.98,11.03] },
-
-{ taraflar:["prusya", "fransa-cumhuriyet"], kimlik:"m-950119","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1814-01-01", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
-  b:"Erfurt yeniden Prusya’nın",
-  yer:"Erfurt", yer_id:"Erfurt",
-  d:"Napolyon’un çöküşüyle Erfurt yeniden Prusya’ya döndü.",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] 1814.",
-  kaynak:"Treccani, Enciclopedia Italiana, «Erfurt»: RDHS ile Prusya’ya, «nel 1806 fu occupata da Napoleone», Napolyon’un düşüşünden sonra yine Prusya (1806 ve 1814 yıl hassasiyeti; gün okunmadı)", yer_kon:[50.98,11.03] },
 
 { taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Tırnova'nın Rus kuvvetlerince işgali",
@@ -458,7 +432,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"General Gurko",
   d:"Tuna'yı geçen Rus ordusunun General Gurko komutasındaki öncü kolu, Balkan geçitlerine giden yol üzerindeki eski Bulgar başşehri Tırnova'yı kısa bir çarpışmanın ardından ele geçirdi. Şehir Berlin Antlaşması'na kadar Rus askerî idaresi altında kaldı; hukuken Osmanlı toprağı sayıldığı için harita bu dönemi işgal taramasıyla gösterir.",
   ic_not:"Gün: F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879) 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (2020, ATASE) 8 Temmuz. Bkz. CELISKI-DEFTERI Ç-GEZID-TIRNOVA.",
-  kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.08,25.63] },
+  kaynak:"F. V. Greene, Report on the Russian Army and its Campaigns in Turkey in 1877-1878 (1879): 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (ATASE, 2020): 8 Temmuz", duygu:["😔"], yer_kon:[43.08,25.63] },
 
 { taraflar: ["osmanli"], kimlik:"m-950104","toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-06-07", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Katîf'in Osmanlı kuvvetlerince alınması",
@@ -466,7 +440,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Nâfiz Paşa, Midhat Paşa",
   d:"Basra'dan yola çıkan sefer kuvveti körfez kıyısında karaya çıkarak Katîf, Demmam ve çevredeki kaleleri aldı. Nâfiz Paşa 7 Haziran'da Katîf kalesinin ele geçirildiğini Bağdat'a bildirdi.",
   ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, telgrafın günüdür; kalenin alınış günü daha erken olabilir.",
-  kaynak:"lahsa", duygu:["🎉"], yer_kon:[26.56,50.0] },
+  kaynak:"Z. Kurşun, «Basra Körfezinde Osmanlı-İngiliz Çekişmesi…», Belleten 63/236 (1999)", duygu:["🎉"], yer_kon:[26.56,50.0] },
 
 { taraflar: ["osmanli"], kimlik:"m-950105","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-07-15", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Lahsâ'da Osmanlı hâkimiyetinin yeniden kurulması: Hüfûf",
@@ -474,7 +448,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Nâfiz Paşa, Midhat Paşa",
   d:"Katîf'ten Haziran sonunda iç kesime yürüyen Osmanlı kuvvetleri, ciddi bir direnişle karşılaşmadan Lahsâ'nın merkezi Hüfûf'a ve bütün bölgeye hâkim oldu; Hüfûf camisinde cuma hutbesi padişah adına okundu.",
   ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, Nâfiz Paşa'nın telgrafının günüdür.",
-  kaynak:"lahsa", duygu:["🎉"], yer_kon:[25.38,49.59] },
+  kaynak:"Z. Kurşun, «Basra Körfezinde Osmanlı-İngiliz Çekişmesi…», Belleten 63/236 (1999)", duygu:["🎉"], yer_kon:[25.38,49.59] },
 
 { taraflar: ["osmanli"], kimlik:"m-950103","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1898-06-06", k:"kayip", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   b:"Teselya'nın tahliyesinin tamamlanması",
@@ -482,7 +456,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"II. Abdülhamid, Edhem Paşa",
   d:"1897 savaşında ele geçirilen Teselya, barış antlaşmasıyla büyük devletlerin baskısı altında Yunanistan'a bırakıldı. Osmanlı ordusu tazminat taksitlerine bağlanan tahliyeye 7 Mayıs 1898'de başladı; Bâbıâli 6 Haziran'da büyükelçilere boşaltmanın tamamlandığını bildirdi.",
   ic_not:"Z. Bay, «Hristiyan Toprağı Müslümanlara Terk Edilemez: 1897-1898 Teselya Meselesi», Kafkas Üniversitesi İlahiyat Fakültesi Dergisi (2025). Şehir şehir boşaltma günleri okunmadı; bütün Teselya kayıtları bu günü kullanır.",
-  duygu:["😔"], yer_kon:[39.64,22.42] },
+  duygu:["😔"], kaynak:"Z. Bay, «Hristiyan Toprağı Müslümanlara Terk Edilemez: 1897-1898 Teselya Meselesi», Kafkas Üniversitesi İlahiyat Fakültesi Dergisi (2025)", yer_kon:[39.64,22.42] },
 
 { taraflar: ["osmanli"], kimlik:"m-950102","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1879-03-08", k:"kazanc", etiket:["toprak-kazanc","konu-askeri","konu-diplomasi"],
   b:"Rus ordusunun Edirne'yi boşaltması",
@@ -490,7 +464,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Rauf Paşa, General Skobelev",
   d:"Berlin Antlaşması Rus askerinin Şarkî Rumeli ve Bulgaristan dışındaki Osmanlı topraklarından çekilmesini gerektiriyordu. Ocak 1878'den beri işgal altında bulunan Edirne, yeni vali Rauf Paşa'nın gelişinin ardından boşaltıldı ve şehrin idaresi yeniden Osmanlı makamlarına geçti.",
   ic_not:"Gün: H. Mevsim, «Bir Bulgar'ın Tanıklığıyla Rus İşgalindeki Edirne (1878-1879)», Tarih Araştırmaları Dergisi 39/67 (2020) s. 373-384 (P. Karapetrov'un hatıratı; Rumî/Jülyen ayrımı makalede belirtilmiyor).",
-  kaynak:"edirne", duygu:["🙂"], yer_kon:[41.68,26.56] },
+  kaynak:"H. Mevsim, «Bir Bulgar’ın Tanıklığıyla Rus İşgalindeki Edirne (1878-1879)», Tarih Araştırmaları Dergisi 39/67 (2020), s. 373-384", duygu:["🙂"], yer_kon:[41.68,26.56] },
 
 { taraflar: ["osmanli"], kimlik:"m-016128","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1877-07-19", k:"kayip", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Şıpka Geçidi'nin tahliyesi — Balkan hattının yarılması",
