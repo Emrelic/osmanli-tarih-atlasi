@@ -31,13 +31,13 @@
     },
     {
      "yol": "data/olaylar_ek4.js",
-     "sha": "89df4d41d46f6e00",
-     "bayt": 63774
+     "sha": "53a8ef772fc48627",
+     "bayt": 63960
     },
     {
      "yol": "data/olaylar_ek5.js",
-     "sha": "2d885ddf8e83f113",
-     "bayt": 540355
+     "sha": "1ccff219271b72be",
+     "bayt": 542871
     },
     {
      "yol": "data/olaylar_ek6.js",
@@ -55,7 +55,7 @@
      "bayt": 128211
     }
    ],
-   "bayt": 1021933
+   "bayt": 1023756
   },
   {
    "paket": "data/paket_02.js",
@@ -82,8 +82,8 @@
     },
     {
      "yol": "data/olaylar_ek11.js",
-     "sha": "1052a2f226469387",
-     "bayt": 30642
+     "sha": "c1806f9192ec6ee4",
+     "bayt": 30669
     },
     {
      "yol": "data/olaylar_ek12.js",
@@ -92,11 +92,11 @@
     },
     {
      "yol": "data/olaylar_ek13.js",
-     "sha": "4a50985544c8aa33",
-     "bayt": 48332
+     "sha": "fa2e5d966274b781",
+     "bayt": 48783
     }
    ],
-   "bayt": 180639
+   "bayt": 181081
   },
   {
    "paket": "data/paket_03.js",
@@ -113,11 +113,11 @@
     },
     {
      "yol": "data/olaylar_ek16.js",
-     "sha": "b83e4f44e78dfd49",
-     "bayt": 156257
+     "sha": "1621ad2e21a1a8b6",
+     "bayt": 156724
     }
    ],
-   "bayt": 210780
+   "bayt": 210728
   },
   {
    "paket": "data/paket_04.js",
@@ -134,8 +134,8 @@
     },
     {
      "yol": "data/olaylar_ek20.js",
-     "sha": "a89e2b0a638a7b61",
-     "bayt": 34114
+     "sha": "08140d42075506e2",
+     "bayt": 43490
     },
     {
      "yol": "data/olaylar_ek21.js",
@@ -158,7 +158,7 @@
      "bayt": 35080
     }
    ],
-   "bayt": 92785
+   "bayt": 99336
   },
   {
    "paket": "data/paket_05.js",
@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "cc36b1ed41ea3bbe",
-     "bayt": 7066784
+     "sha": "2833783421901a4b",
+     "bayt": 7070927
     }
    ],
-   "bayt": 6368226
+   "bayt": 6370044
   },
   {
    "paket": "data/paket_06.js",
@@ -217,8 +217,8 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_memluk.js",
-     "sha": "c0e9771b24a80f89",
-     "bayt": 139896
+     "sha": "9099b88f6e8c004a",
+     "bayt": 140282
     },
     {
      "yol": "data/kronoloji_kirim.js",
@@ -231,7 +231,7 @@
      "bayt": 99909
     }
    ],
-   "bayt": 257837
+   "bayt": 257908
   },
   {
    "paket": "data/paket_08.js",
@@ -279,8 +279,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_avrupa_bati.js",
-     "sha": "84103a0e9084bfc4",
-     "bayt": 120981
+     "sha": "83fe89eed1d4b162",
+     "bayt": 133724
     },
     {
      "yol": "data/kronoloji_sinir_ortadogu.js",
@@ -289,13 +289,13 @@
     },
     {
      "yol": "data/kronoloji_sinir_afrika.js",
-     "sha": "3a49fb8341304b7b",
-     "bayt": 72991
+     "sha": "29d166f4aee2f4fb",
+     "bayt": 95395
     },
     {
      "yol": "data/kronoloji_sinir_asya.js",
-     "sha": "5ba4bc05aa122811",
-     "bayt": 111960
+     "sha": "76d3acab085c5ce2",
+     "bayt": 117241
     },
     {
      "yol": "data/kronoloji_sinir_amerika.js",
@@ -324,8 +324,8 @@
     },
     {
      "yol": "data/kronoloji_ispanya.js",
-     "sha": "20e802b2230aa9a8",
-     "bayt": 121185
+     "sha": "5d1d1a3c37242b5e",
+     "bayt": 121572
     },
     {
      "yol": "data/kronoloji_portekiz.js",
@@ -354,8 +354,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_nokta2.js",
-     "sha": "478041156117aaa3",
-     "bayt": 124261
+     "sha": "e04884004bf4a4f0",
+     "bayt": 125463
     },
     {
      "yol": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
@@ -364,8 +364,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_halef_1923_2000.js",
-     "sha": "842c4adc4db0ce7d",
-     "bayt": 457460
+     "sha": "f1432fddb27fbcc3",
+     "bayt": 459871
     },
     {
      "yol": "data/kronoloji_sinir_once1281_geriye.js",
@@ -469,8 +469,8 @@
     },
     {
      "yol": "data/yerlesimler_nokta2.js",
-     "sha": "6ef0f0c19b87d10f",
-     "bayt": 62835
+     "sha": "7bc4f8f69b54b750",
+     "bayt": 64621
     },
     {
      "yol": "data/yerlesimler_halef_1946.js",
@@ -498,7 +498,7 @@
      "bayt": 19874
     }
    ],
-   "bayt": 3855766
+   "bayt": 3895185
   },
   {
    "paket": "data/paket_10.js",
@@ -562,8 +562,8 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_anadolu.js",
-     "sha": "8a3890aabe2372b4",
-     "bayt": 176315
+     "sha": "8b9d07299db4f20f",
+     "bayt": 176816
     },
     {
      "yol": "data/kronoloji_arabistan.js",
@@ -592,8 +592,8 @@
     },
     {
      "yol": "data/kronoloji_gurcistan.js",
-     "sha": "8c65afb07e8a1a2e",
-     "bayt": 36744
+     "sha": "424618a1c8437f45",
+     "bayt": 37992
     },
     {
      "yol": "data/kronoloji_iran_ardillari.js",
@@ -627,8 +627,8 @@
     },
     {
      "yol": "data/olaylar_2s_0919.js",
-     "sha": "f59b2edb505bc2db",
-     "bayt": 89317
+     "sha": "a5b12512dad5a0ad",
+     "bayt": 89257
     },
     {
      "yol": "data/olaylar_amerika_0920.js",
@@ -701,30 +701,30 @@
      "bayt": 174702
     }
    ],
-   "bayt": 2052641
+   "bayt": 2053553
   },
   {
    "paket": "data/paket_13.js",
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "32ba70a53239be93",
-     "bayt": 3691210
+     "sha": "436854b1559aaa70",
+     "bayt": 3716335
     },
     {
      "yol": "data/yerlesimler_afrika.js",
-     "sha": "07a5e44efe853479",
-     "bayt": 719428
+     "sha": "209a5d8256aebf99",
+     "bayt": 719856
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
-     "sha": "2311f663131bd5b9",
-     "bayt": 1509071
+     "sha": "6cc953b27df4631a",
+     "bayt": 1524303
     },
     {
      "yol": "data/yerlesimler_asya.js",
-     "sha": "bea1ddbef383b4b2",
-     "bayt": 1464207
+     "sha": "11148ee101c1911e",
+     "bayt": 1468089
     },
     {
      "yol": "data/yerlesimler_ek.js",
@@ -753,8 +753,8 @@
     },
     {
      "yol": "data/yerlesimler_ek3.js",
-     "sha": "44b73e6864755ef7",
-     "bayt": 47792
+     "sha": "3908b3bdd18a7972",
+     "bayt": 48914
     },
     {
      "yol": "data/yerlesimler_ek4.js",
@@ -772,15 +772,15 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1568121
+   "bayt": 1574720
   },
   {
    "paket": "data/paket_14.js",
    "kaynak": [
     {
      "yol": "data/yerlesimler_ek7.js",
-     "sha": "e4193503de65e14f",
-     "bayt": 132253
+     "sha": "5ee1e6b6c8db42d7",
+     "bayt": 136280
     },
     {
      "yol": "data/yerlesimler_ek8.js",
@@ -819,8 +819,8 @@
     },
     {
      "yol": "data/yerlesimler_ek16.js",
-     "sha": "b23648c41e52f6df",
-     "bayt": 54028
+     "sha": "b24196f93454c669",
+     "bayt": 57830
     },
     {
      "yol": "data/yerlesimler_ek20.js",
@@ -859,8 +859,8 @@
     },
     {
      "yol": "data/yerlesimler_h2_afrika.js",
-     "sha": "c2890386cc724cdf",
-     "bayt": 356338
+     "sha": "b5fd3a08c305e633",
+     "bayt": 361474
     },
     {
      "yol": "data/yerlesimler_h2_rusya.js",
@@ -919,16 +919,16 @@
     },
     {
      "yol": "data/yerlesimler_ek28.js",
-     "sha": "5371ffacc0045c2c",
-     "bayt": 74451
+     "sha": "acb3d8783d4185ff",
+     "bayt": 75087
     },
     {
      "yol": "data/yerlesimler_ek29.js",
-     "sha": "9b51d01c2e09965c",
-     "bayt": 462592
+     "sha": "558628dfede897e8",
+     "bayt": 462091
     }
    ],
-   "bayt": 528081
+   "bayt": 528969
   },
   {
    "paket": "data/paket_15.js",
@@ -1005,8 +1005,8 @@
     },
     {
      "yol": "data/olaylar_p0057.js",
-     "sha": "be81d1c4912bb1cc",
-     "bayt": 73092
+     "sha": "0bfe7ca93370650d",
+     "bayt": 80373
     },
     {
      "yol": "data/olaylar_p0058.js",
@@ -1024,7 +1024,7 @@
      "bayt": 31208
     }
    ],
-   "bayt": 188657
+   "bayt": 195508
   },
   {
    "paket": "data/paket_16.js",
@@ -1067,11 +1067,11 @@
     },
     {
      "yol": "data/yerlesimler_e9353f.js",
-     "sha": "fa359adcfc9f985f",
-     "bayt": 93460
+     "sha": "6a83927523f7ec26",
+     "bayt": 93933
     }
    ],
-   "bayt": 104497
+   "bayt": 104970
   },
   {
    "paket": "data/paket_18.js",
@@ -1088,8 +1088,8 @@
     },
     {
      "yol": "data/yerlesimler_ek_ferhadpasa.js",
-     "sha": "b230ed8b98b8c70b",
-     "bayt": 22760
+     "sha": "da94041b9bb49230",
+     "bayt": 23429
     },
     {
      "yol": "data/yerlesimler_ek_macaristan.js",
@@ -1097,7 +1097,7 @@
      "bayt": 62149
     }
    ],
-   "bayt": 23351
+   "bayt": 23435
   },
   {
    "paket": "data/paket_19.js",
@@ -1130,8 +1130,8 @@
     },
     {
      "yol": "data/yerlesimler_sinir_dogu.js",
-     "sha": "a6df1bfc0dddca41",
-     "bayt": 60638
+     "sha": "51ca3fef7b68368c",
+     "bayt": 60952
     },
     {
      "yol": "data/yerlesimler_sinir_guney.js",
@@ -1191,11 +1191,11 @@
     },
     {
      "yol": "data/yerlesimler_ok110.js",
-     "sha": "ccfbe9a4afddc6c4",
-     "bayt": 105908
+     "sha": "63652f860a92bae5",
+     "bayt": 136840
     }
    ],
-   "bayt": 52955
+   "bayt": 63495
   },
   {
    "paket": "data/paket_22.js",
@@ -1253,12 +1253,12 @@
     },
     {
      "yol": "data/yerlesimler_p0037.js",
-     "sha": "a0c9ff5206d60218",
-     "bayt": 67376
+     "sha": "1ae8e49b83c9bf1c",
+     "bayt": 69533
     },
     {
      "yol": "data/yerlesimler_anadolu_0914.js",
-     "sha": "fc0f53320d8a90a0",
+     "sha": "a56be3e8d7fa047b",
      "bayt": 39331
     },
     {
@@ -1293,11 +1293,11 @@
     },
     {
      "yol": "data/yerlesimler_afrika2.js",
-     "sha": "348cb84c81ebb0b3",
-     "bayt": 601534
+     "sha": "5bc4f2037242b7b1",
+     "bayt": 609512
     }
    ],
-   "bayt": 233588
+   "bayt": 235147
   },
   {
    "paket": "data/paket_24.js",
@@ -1319,23 +1319,23 @@
     },
     {
      "yol": "data/yerlesimler_a78_avrupa.js",
-     "sha": "7bf37349648870d8",
-     "bayt": 231258
+     "sha": "d9f4468e16eed031",
+     "bayt": 232740
     },
     {
      "yol": "data/yerlesimler_a78_okyanusya.js",
-     "sha": "14c889bffb9bd746",
-     "bayt": 73674
+     "sha": "1b24564a693cc6ed",
+     "bayt": 74374
     },
     {
      "yol": "data/yerlesimler_p77_avrupa.js",
-     "sha": "71ee87c84b7de597",
-     "bayt": 23694
+     "sha": "63d4fbe3fd8065c2",
+     "bayt": 23979
     },
     {
      "yol": "data/yerlesimler_once1281_avrupa.js",
-     "sha": "b7be05512eed53cb",
-     "bayt": 14547
+     "sha": "0400c16fd5b7dc83",
+     "bayt": 16184
     },
     {
      "yol": "data/yerlesimler_dogu_500_1281.js",
@@ -1389,8 +1389,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_avrupa.js",
-     "sha": "a4829b96946927b1",
-     "bayt": 377338
+     "sha": "ada10b3cb13d293e",
+     "bayt": 397922
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
@@ -1409,8 +1409,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_yer3.js",
-     "sha": "77ef467101db2fb7",
-     "bayt": 124020
+     "sha": "df336b56212de3e5",
+     "bayt": 124334
     },
     {
      "yol": "data/yerlesimler_mo_boya_bekleyen.js",
@@ -1454,13 +1454,13 @@
     },
     {
      "yol": "data/yerlesimler_ms1_1281_yeni.js",
-     "sha": "9ce278502b5a2ab6",
-     "bayt": 155975
+     "sha": "1d1dc8fcf6263c1c",
+     "bayt": 156468
     },
     {
      "yol": "data/yerlesimler_hint_adalar.js",
-     "sha": "a2f34977f5f3b3ee",
-     "bayt": 15693
+     "sha": "29679d352eaeadee",
+     "bayt": 16115
     },
     {
      "yol": "data/yerlesimler_ek_pasifik_adalar.js",
@@ -1469,8 +1469,8 @@
     },
     {
      "yol": "data/yerlesimler_zincir64.js",
-     "sha": "dfe4b82c409286b5",
-     "bayt": 246874
+     "sha": "6942d0d2e1e14dd6",
+     "bayt": 249304
     },
     {
      "yol": "data/yerlesimler_sahne1108.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 785859
+   "bayt": 789189
   },
   {
    "paket": "data/paket_25.js",
@@ -2194,8 +2194,8 @@
     },
     {
      "yol": "data/olaylar_ortacag_ortadogu.js",
-     "sha": "faf202686cc3cf01",
-     "bayt": 145644
+     "sha": "c8afeb003fafbe0d",
+     "bayt": 145596
     },
     {
      "yol": "data/olaylar_ortacag_iran_turan.js",
@@ -2416,7 +2416,7 @@
     },
     {
      "yol": "data/olay_taraf.js",
-     "sha": "0f6fed48c333832e",
+     "sha": "04be2908fd55d17c",
      "bayt": 288483
     }
    ],
@@ -2681,8 +2681,8 @@
     },
     {
      "yol": "data/olaylar_alm_1115b.js",
-     "sha": "a43cf4d74c4afc07",
-     "bayt": 22238
+     "sha": "511e1269d33c6539",
+     "bayt": 23047
     },
     {
      "yol": "data/yerlesimler_cin_1115b.js",
@@ -2715,7 +2715,7 @@
      "bayt": 2894
     }
    ],
-   "bayt": 99355
+   "bayt": 99986
   },
   {
    "paket": "data/paket_41.js",
