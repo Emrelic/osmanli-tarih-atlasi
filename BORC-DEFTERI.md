@@ -3025,6 +3025,6 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 ## B-ROMALILIK-2912 — Romalılık ek okuma kartları (dal `ek-okuma-romalilik-2912`, 29.12.2026)
 
 - [ ] B-ROMALILIK-2912-1: Öteki iddialar kartı (Bulgar Simeon, Sırp Duşan 1346, Latin İmparatorluğu 1204) **yazılmadı**: açılıp okunan akademik kaynak yok (cris.unibo 403, Treccani/encyclopedia.com adresleri boş).
-- [ ] B-ROMALILIK-2912-2: «Kayser-i Rûm», «Rûm» sözcüğü, Rum Selçukluları **okunmadı** (TDV 403; Strootman 2013 PDF 500); Osmanlı kartı yalnız Gürcan 2021 İngilizce özetine dayanıyor.
+- [ ] B-ROMALILIK-2912-2: «Rûm» sözcüğü ve Rum Selçukluları **okunmadı**; Kayser-i Rûm yalnız Gürcan 2021'e dayanıyor (TDV 403; Strootman 2013 PDF 500). Eksik konuları EMRELIC arayacak (koordinatör, 29.12).
 - [ ] B-ROMALILIK-2912-3: Hieronymus Wolf külliyatı için 1557 yılı ve Du Cange okunan metinde yok; karta yazılmadı.
 - [ ] B-ROMALILIK-2912-4: `denetle`, `paketle`, damga, yayın kapısı ve tarayıcı koşturulmadı (harita koşusu sürüyordu); 8 kart çevrilmedi.
