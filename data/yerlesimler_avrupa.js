@@ -858,8 +858,8 @@ window.YERLESIMLER_AVRUPA = [
 { ad:"Mestia", tur:"kasaba", lat:43.0436, lon:42.724, g:0, k:0,
   s:[
      {f:"1281-01-01",t:"1463-01-01",d:"gurcistan",kaynak:"TDV gurcistan (Gürcü Krallığı; krallığın 15. yüzyılda bölünmesi) · yıl hassasiyeti"},
-     {f:"1463-01-01",t:"1858-01-01",d:"svaneti",kaynak:"Atlas künyesi «svaneti» ve TDV gurcistan (Svanetiya knezliği) · BEYAN: Mestia 'Hür Svaneti' toplulukları içindeydi; prenslik boyası yaklaşıklıktır. ÇELİŞKİ: TDV Rusya ile birleşmeyi 1856, künye sonu 1858 verir."},
-     {f:"1858-01-01",t:"1917-03-15",d:"rusya",kaynak:"TDV gurcistan (Svanetiya Rusya ile birleşti; knezlik feshedildi) · yıl: künye «svaneti» sonu"},
+     {f:"1463-01-01",t:"1858-01-01",d:"svaneti",kaynak:"TDV gurcistan (Svanetiya knezliği) · AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (13.11.1858 Jülyen), s.380-382 · BEYAN: Mestia 'Hür Svaneti' toplulukları içindeydi; prenslik boyası yaklaşıklıktır. TDV'nin 1856'sı birleşmeyi, 1858 pristav yönetimini tarihler."},
+     {f:"1858-01-01",t:"1917-03-15",d:"rusya",kaynak:"TDV gurcistan (Svanetiya Rusya ile birleşti; knezlik feshedildi) · yıl 1858: AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (13.11.1858 Jülyen), s.380-382"},
      {f:"1917-03-15",t:"1917-11-07",d:"rusya-gecici-hukumet",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
      {f:"1917-11-07",t:"1918-05-26",d:"transkafkasya",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},
      {f:"1918-05-26",t:"1921-02-25",d:"gurcistan-demokratik-cumhuriyeti",kaynak:"zincir Zugdidi (Megrelya) ve Kutaisi kayıtlarından devralındı"},

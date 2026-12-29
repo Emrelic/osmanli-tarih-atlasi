@@ -451,15 +451,4 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
   kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26" },
 
-{ kimlik:"m-629001","toprak":true,  bolge:6, t:"1858-01-01", gun:"1858", kesinlik:"yil", taraflar:["rusya","svaneti"],
-  tur:"son",
-  onem:2, dunya:1, kapsam:"dis",
-  etiket:["konu-siyasi","konu-hanedan"],
-  yer:"Mestia",
-  yer_id:"Mestia",
-  b:"Svaneti Prensliği kaldırıldı, Yukarı Svaneti doğrudan Rus idaresine geçti",
-  d:"1857 olaylarının ardından Rus birlikleri 1858 yazında Ingur Svaneti'yi işgal etti; prens ailesinin küçük kolu yalnız toprak sahibi olarak bırakıldı ve bütün Svaneti Rus pristavının yönetimine verildi.",
-  ic_not_d:"Yıl 1858, birincil belge neşrine dayanır: AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (Baryatinski'den Harbiye Nazırı'na, 13.11.1858 (Jülyen), no. 71), s.380 — 1858 Haziran sonunda (Jülyen) Ingur Svaneti işgal edildi ve bütün Svaneti pristavın yönetimine verildi. Ayrı olaylar: TDV gurcistan'ın 1856'sı «birleşme»yi tarihler, prensliğin kaldırılmasını değil; 1857'de yalnız büyük kol Çubehevi üzerindeki haklarını yitirdi (AKAK XII no. 307, 9.11.1857; E. Gabliani 1927 de yalnız Çubehevi'yi anar; A. Urushadze, Journal of Caucasian Studies 3/5, 2017: 1857 yazında prenslik yönetimi sürüyordu).",
-  kaynak:"AKAK XII (1904) no. 312 s.380 · gurcistan · Urushadze 2017" },
-
 ];
