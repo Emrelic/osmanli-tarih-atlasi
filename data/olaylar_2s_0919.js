@@ -537,7 +537,7 @@ window.OLAYLAR_2S_0919 = [
 // KARAR-UYG-1015 (G3) — Eski Kandehar: babur → safevi 1556 (eski 1537 kırılması kaldırıldı)
 { kimlik:"m-011299","toprak":true,  sonra:["m-011305"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı»", bolge:2, t:"1558-01-01", kesinlik:"yil", b:"Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
   etiket:["askeri","toprak-kazanc","konu-askeri"], taraflar:["safevi","babur-imparatorlugu"],
-  d:"Hümâyun'un ölümünden sonraki Bâbürlü valileri arasındaki çekişme sürerken Kandehar 1558'de Safevîlere teslim edildi; Şah Tahmasb'ın amcazadesi Sultan Hüseyin Mirza şehrin başına geçti. Şehir 1595'e kadar Safevî elinde kaldı.",
+  d:"Hümâyun'un ölümünden sonraki Bâbürlü valileri arasındaki çekişme sürerken Kandehar 1558'de Safevîlere teslim edildi; Şah Tahmasb'ın yeğeni (kardeşi Behram Mirza'nın oğlu) Sultan Hüseyin Mirza şehrin başına geçti. Şehir 1595'e kadar Safevî elinde kaldı.",
   kaynak:"Abu'l-Fazl, Akbarnama II, çev. H. Beveridge, s.120-121, https://archive.org/details/in.ernet.dli.2015.55649 · L. Geevers, Safavid Cousins on the Verge of Extinction, JESHO 58/3 (2015), s.307, https://www.jstor.org/stable/43919246 · hassasiyet: YIL (saltanat yılından 1558'e çevrim bizim okumamız)" },
 
 // NOT-DUZELT-1016 (Emre notu #2) — 1281'de Vardar Makedonyası Bizans'taydı; Sırp geçişleri
