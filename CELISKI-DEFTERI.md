@@ -1857,3 +1857,7 @@ banlığının düşüşünden sonra Bihać Osmanlılara karşı başlıca dayan
 TDV «Berka»: bölge Mısır'ın Osmanlılar tarafından fethinden sonra o idareye bağlandı · TDV «Bingazi»: Berka 1551
 Trablusgarp seferi sırasında Osmanlı hâkimiyetine girdi. Atlas 1551-08-15 (Bingazi, Derne, Merc boşluk). İkinci akademik
 kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle de sınanmalı. Durum: ARAŞTIRILMADI.
+
+## Ç-ISFAHAN-1722 — İsfahan'ın Mahmud Hotakî'ye geçiş günü (gezi-c, 30.12.2026)
+
+Matthee, Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim teslim, 25 Ekim Mahmud şehre girdi (Floor) · Iranica «ISFAHAN vii»: 23 Ekim düştü (IOR G/29/15) · atlas künye notu: TDV «safeviler» 10 Kasım (bu oturumda 403, okunmadı). Seçilen: 25 Ekim (m-013337 ile aynı). 21/23 farkı olayın hangi aşaması olduğuna bağlı.

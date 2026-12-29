@@ -13,7 +13,7 @@ window.OLAYLAR_DEVLETSIZ_1217 = [
   yer_id:"Kaşgar",
   d:"XVI. yüzyılın ikinci yarısına ait bir Osmanlı eserinde Kırgızların Kâşgar yakınında bulundukları, bağımsız olmadıkları, beylerine Kaşka dedikleri, sarp dağlarda yaşadıkları ve düşmanlarını asla kendi topraklarına sokmadıkları belirtilir. Bu kayıt, Kırgızlar hakkında Osmanlı dünyasına ulaşmış en erken doğrudan bilgidir.",
   kaynak:"kirgizlar (TDV — Seyfi Çelebi, s. 86-87); tarih YAKLAŞIK, kaynak 'XVI. yüzyılın ikinci yarısı' diyor" },
-{ taraflar: ["osmanli"], kimlik:"m-012920","toprak":false,  t:"1688-09-01", b:"Chiprovtsi (Kiprovça) İsyanı — Katolik Bulgarların ayaklanması", gun:"Eylül 1688", tur:"isyan",
+{ taraflar: ["osmanli"], kimlik:"m-012920","toprak":false,  t:"1688-09-01", odak_yer:["Şehirköy (Pirot)"], b:"Chiprovtsi (Kiprovça) İsyanı — Katolik Bulgarların ayaklanması", gun:"Eylül 1688", tur:"isyan",
   onem:3, dunya:2, kapsam:"ic", etiket:["sosyal","isyan","din","konu-isyan","konu-din","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Kuzeybatı Bulgaristan'daki Katolik maden işçisi topluluğu Chiprovtsi merkezli olarak, Habsburg'un Belgrad'ı ele geçirmesinin (1688) yarattığı umutla Osmanlı'ya karşı ayaklandı; isyan hızla bastırıldı, kasaba yakıldı ve halkının önemli bölümü Eflak ve Habsburg topraklarına göç etti. Bu dönemde ayrı bir Bulgar devleti yoktur; isyan Bulgar halkının Osmanlı idaresine karşı direncinin nadir örneklerinden biridir.", ic_not_d:"Gün kesin değil, ay YYYY-09-01 olarak işaretlendi.",

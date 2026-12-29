@@ -3093,3 +3093,18 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZIB-8: Mani yarımadasında atlas noktası yok (m-012726 odağı Koron+Monemvasia). Mora'da zincirsiz ölü noktalar (Monemvasia, Sellasia) B-GEZIB-1 kapsamında.
 - [ ] B-GEZIB-9: Çeviri bekleyen: 8 yeni madde (m-930101..108, b+d) ve m-012584 (b, yer) 29 dilde. `denetle`, `paketle`, damga, yayın kapısı, tarayıcı koşturulmadı; koşu sonrası görünür.
 - [ ] B-GEZIB-10: `data/yer_yama_1923_1945.js` Santa Fe için eski günü (1680-08-10) taşıyor (üretilmiş/yama dosyası, dokunulmadı; bağlı olup olmadığı ölçülmedi).
+
+## B-GEZIC-3012 — gezi bulguları (dal `gezi-c-3012`, 30.12.2026)
+
+TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damga, yayın kapısı, tarayıcı koşturulmadı. Yeni/değişen madde metinleri çevrilmedi (m-990002..m-990006, m-012901).
+
+- [ ] B-GEZIC-RIYAD: Riyad 1744-1773 haritada boşluk (Dehhâm b. Devvâs emirliği; künye/boya yok, abi merkez bulunamadı). Açık: künye + `renkler.py` boyası (motor dondurma). 1773 yılı yalnız atlasta kayıtlı TDV alıntısından.
+- [ ] B-GEZIC-BILOXI: Biloxi 1780-03-14 ucu Mobile'dan (abi merkez); 1803-12-20'de ABD'ye geçiş SINANMADI (körfez kıyısı 1810-1813'e dek İspanya'da olabilir; Mississippi Encyclopedia 403). Mobile'ın 1813 günü: EoA 13 Nisan (15 Nisan diyen akademik olmayan kaynaklar var).
+- [ ] B-GEZIC-DAGISTAN: Tarku/Ağraham `rusya` 1722 ve 1735 uçları ve Ağraham'ın sahibi yerleşime özgü kaynakla okunmadı.
+- [ ] B-GEZIC-HOTAKI: yalnız İsfahan işlendi. Okunmadı/bulunamadı: Şiraz (Iranica 1723 yağmasını anıyor; Afgan alış günü yok), Kum, Kâşân, Kazvin (1722-23, kısa), Tahran (1729'da Eşref elinde; başlangıç yok), Yezd. Kirman: Iranica «KERMAN vii» Afganların 1722 sonrası şehri alamadığını yazıyor; `safevi` doğru.
+- [ ] B-GEZIC-TIBET: 1717-1720 Tibet yaylası boyasız — Changtang noktalarının `kur:` 1912/1951 (yerlesimler_ok110, _postit_471) + petek menzil tavanı 200 km. O devirde yerleşim varlığı kaynakla okunmadı; uydurulmadı.
+- [ ] B-GEZIC-MOGOL: 1691-1696 Gobi delikleri — «Kapsama 348» noktaları `kur:1886`, post-it #404 noktaları 1911+, ayrıca `bit:` odak noktaları; ölü petek yalnız kuşatılmışsa devrediliyor. Dunhuang 1691-05-30→1720-01-01 `__BOSLUK__`. Öneri: kapsama noktalarının `kur:`unu kaldırıp Halha zinciri (1691) yazmak.
+- [ ] B-GEZIC-AGADEZ: `agadez-sultanligi` = `tuareg-air` aynı yapı (B. Rossi, «The Agadez Chronicles and Y Tarichi», History in Africa: «Sultanate of Aïr … capital in Agadez»). Öneri: tek künyede birleştir (kronolojide 1405/1500/1850 çift).
+- [ ] B-GEZIC-SANMARINO: devlet adı `js/app.js`te sabit [12.446, 43.86] (noktayla aynı boylam, 8,5 km güneyde; petek Monte Titano'yu içermiyor, post-it #216). «Batıda» görülen yazı büyük olasılıkla şehir adı etiketi; ekran görüntüsüyle ölçülmedi.
+- [ ] B-GEZIC-KAMERA: Viyana 1683 ve Oran 1732 maddelerinde `yer_id` doğru ve çözülüyor; veri değiştirilmedi. İstanbul'da kalma çekim zamanlaması/uygulama tarafında olabilir (ölçülmedi).
+- [ ] B-GEZIC-IZIRTU: Izirtu/Gazaka (`bit:1281`) petekleri Taht-ı Süleyman komşuluğunda ayrıca boyasız kalabilir; koşudan sonra bakılmalı.
