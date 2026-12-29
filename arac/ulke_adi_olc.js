@@ -133,12 +133,18 @@ for (const s of window.DEVLET_HARITA) {
 // ad_donem olmayan ve işareti olan = aday. Öncelik: yerleşim × süre.
 const aday = r => r.is.length > 0 && !r.x.turler.has("ad_donem");
 satirlar.sort((a, b) => (aday(b) - aday(a)) || (b.n * b.sure - a.n * a.sure));
-const basliklar = ["kimlik", "etiket", "f", "t", "sure_yil", "yerlesim", "agirlik", "kaynak", "kunyeler(f..t)", "ad_donem_var", "aday", "isaretler"];
+// elle verilmiş hüküm: denetim/ULKE-ADI-2912-KARAR.tsv (kimlik · karar · not)
+const KARAR = {};
+for (const l of fs.readFileSync(path.join(KOK, "denetim/ULKE-ADI-2912-KARAR.tsv"), "utf8").split("\n").slice(1)) {
+  const [id, karar, not_] = l.split("\t");
+  if (id && karar) KARAR[id] = [karar, not_ || ""];
+}
+const basliklar = ["kimlik", "etiket", "f", "t", "sure_yil", "yerlesim", "agirlik", "kaynak", "kunyeler(f..t)", "ad_donem_var", "aday", "isaretler", "karar", "karar_notu"];
 const tsv = [basliklar.join("\t")].concat(satirlar.map(r => {
   const k = [...r.x.kset].map(d => d.id + " " + d.f.slice(0, 4) + ".." + String(d.t || "").slice(0, 4)).join("; ");
   const tumu = KUNYE[r.x.id] || [];
   return [r.x.id, r.x.ad, iso(r.x.f), iso(r.x.t), Math.round(r.sure), r.n, Math.round(r.n * r.sure), [...r.x.turler].join("+"),
-    k, tumu.some(d => d.ad_donem) ? "evet" : "", aday(r) ? "ADAY" : "", r.is.join(",")].join("\t");
+    k, tumu.some(d => d.ad_donem) ? "evet" : "", aday(r) ? "ADAY" : "", r.is.join(","), ...(KARAR[r.x.id] || ["", ""])].join("\t");
 })).join("\n") + "\n";
 if (arg) process.stdout.write(tsv);
 else if (CAKISMA) { // yalın ad yüzünden iki ayrı gövde aynı anda aynı adı mı taşıyor

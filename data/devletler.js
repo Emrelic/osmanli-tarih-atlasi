@@ -1230,6 +1230,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"rodos-sovalyeleri", ad:"Rodos (Saint Jean/Malta Şövalyeleri)", tur:"devlet", bolge:"balkanlar",
+  ad_donem:[{f:"1310-01-01", t:"1523-01-01", ad:"Rodos Şövalyeleri", kaynak:"TDV İslâm Ansiklopedisi «Rodos» (https://islamansiklopedisi.org.tr/rodos): 1309/1522 Saint Jean şövalyeleri"},{f:"1530-01-01", t:"1798-06-12", ad:"Malta Şövalyeleri", kaynak:"TDV İslâm Ansiklopedisi «Malta» (https://islamansiklopedisi.org.tr/malta): «Kanûnî … Rodos’tan çıkardığı (928/1522) Saint Jean şövalyelerini … Malta’ya yerleştirdi (1530)»"}],
+  ad_donem_not:"Yalnız yıl (BEYANLI).",
   f:"1310-01-01", t:"1798-06-12", baskent:"Rodos → (1522-1530 topraksız) → Birgu/Valletta (Malta)", harita:"sovalye",
   ozet:"Haçlı şövalye tarikatının Ege üssü; Kanunî'nin kuşatmasıyla adayı terk edip 1530'da Malta'ya yerleşti, Napolyon'un 1798'de adayı işgaliyle tarikat topraksız kaldı. 1522-1530 arası tarikat topraksızdı, haritada karşılığı yok.",
   kaynak:"rodos",
@@ -8837,6 +8839,8 @@ window.DEVLETLER = [
 // kaynak iddiası kaldırıldı ve `bulunamadı` yazıldı.
 // ===================================================================
 { id:"arjantin-cumhuriyeti", ad:"Arjantin Cumhuriyeti", tur:"cumhuriyet", bolge:"guney-amerika",
+  ad_donem:[{f:"1810-05-25", t:"1816-07-09", ad:"Río de la Plata", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"},{f:"1816-07-09", t:"1826-01-01", ad:"Río de la Plata Birleşik Eyaletleri", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"},{f:"1826-01-01", t:"1862-01-01", ad:"Arjantin", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"},{f:"1862-01-01", ad:"Arjantin Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"}],
+  ad_donem_not:"1826-1862 arasının resmî adları (konfederasyon) için kaynak okunmadı: yalın «Arjantin» (BEYANLI).",
   f:"1810-05-25", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Buenos Aires",
   ozet:"Mayıs Devrimi'nden (1810) doğan, 1816 Tucumán Kongresi'nde bağımsızlığını resmen ilan eden La Plata ardılı. Atlas künyesinin f: tarihi, bağlı veride bu kimliğin kullanıldığı en erken güne hizalandı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"Encyclopedia.com, 'Latin American Wars of Independence' (Gale/Scribner, Encyclopedia of Latin American History and Culture) — resmî bağımsızlık ilanı 9 Temmuz 1816'da Tucumán Kongresi'nde oldu, ama f: bağlı veride bu kimliğin kullanıldığı en erken tarihe (25 Mayıs 1810, Mayıs Devrimi — ilk özerk hükümet cuntası) HİZALANDI, aralık ölçülerek genişletildi.",
@@ -8994,6 +8998,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"kolombiya-cumhuriyeti", ad:"Kolombiya Cumhuriyeti (Yeni Granada soyu)", tur:"cumhuriyet", bolge:"guney-amerika",
+  ad_donem:[{f:"1831-01-01", t:"1858-01-01", ad:"Yeni Granada Cumhuriyeti", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"},{f:"1858-01-01", t:"1863-01-01", ad:"Granada Konfederasyonu", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"},{f:"1863-01-01", t:"1886-01-01", ad:"Kolombiya Birleşik Devletleri", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"},{f:"1886-01-01", ad:"Kolombiya Cumhuriyeti", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"}],
+  ad_donem_not:"Yalnız yıl (BEYANLI).",
   f:"1831-01-01", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Bogotá",
   ozet:"Gran Kolombiya dağıldıktan sonra Yeni Granada soyunu sürdüren cumhuriyet; atlas boyunca Kolombiya kimliği bu künyeden okunur. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"Mevcut 'gran-kolombiya' künyesinin t: tarihiyle BİREBİR hizalandı. NOT: bu tek künye 1831-1858 'Yeni Granada', 1863-1886 'Kolombiya Birleşik Devletleri', 1886 sonrası 'Kolombiya Cumhuriyeti' adlarını taşıyan SÜREKLİ siyasî hat — ayrım istenirse söyle.",
