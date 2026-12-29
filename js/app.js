@@ -16882,6 +16882,21 @@ function maddeOdakKutusu(o) {
                anahtar: "odakg:" + gz.id, n: gz.yol.length, yer: true };
     }
   }
+  // Yolculuk içindeki durak maddesi: o gün süren güzergâhlardan yalnız birinde adı geçen
+  // durağa bakılır (duraklar ↔ yol noktaları sırayla eşlenir; eşlenmiyorsa bir şey yapılmaz).
+  if (o.tur === "kesif" && !o.yer_id && o.yer) {
+    var durakAdi = String(o.yer).split(" (")[0], bulunan = [];
+    (window.SEFERLER_GEZGINLER || []).forEach(function (s) {
+      if (!(s.f <= o.t && o.t <= s.t) || !s.yol || !s.duraklar || s.yol.length !== s.duraklar.length) return;
+      var i = s.duraklar.findIndex(function (d) { return String(d).split(" (")[0] === durakAdi; });
+      if (i >= 0) bulunan.push({ id: s.id, nokta: s.yol[i] });
+    });
+    if (bulunan.length === 1) {
+      var nk = bulunan[0].nokta;
+      return { kutu: [nk[0] - 0.35, nk[1] - 0.35, nk[0] + 0.35, nk[1] + 0.35],
+               anahtar: "odakd:" + bulunan[0].id + ":" + durakAdi, n: 1, yer: true };
+    }
+  }
   return null;
 }
 // ═══════════════════════════════════════════════════════════════════════════
