@@ -1,5 +1,5 @@
 ## 29.12 SABAH — sonraki motor penceresi ve tur 3
-**Motor dalı:** motor-pencere-2912b = 172ecb2c6 (içinde motor-pencere-2912 f4dea5a6f). YALNIZ MAC'TE, itilmedi (itme onayı Emre'den, Opus ekranında). main'e Koşu 1228 inmeden GİRMEZ. Baştan sona motor koşturulmadı, ölçümler Koşu 1226 kesitlerinde.
+**Motor dalı:** motor-pencere-2912b = 172ecb2c6 (içinde motor-pencere-2912 f4dea5a6f). origin'de (Emre onayladı, 29.12). main'e Koşu 1228 inmeden GİRMEZ. Baştan sona motor koşturulmadı, ölçümler Koşu 1226 kesitlerinde.
 | Bayrak (varsayılan kapalı) | Sonraki koşuda | Koşul |
 |---|---|---|
 | MOTOR_DOLGU_KBK (#350/#351) | aç | Grönland istisnası kodda; 1884 eşiğinin dayanağı okunmalı |
