@@ -32,8 +32,8 @@
 //    değişir — seyrek havuzla hesaplanmış sonuç bayat kalamaz. Saklanan şey
 //    DEĞİŞEN koordinatlardır, properties (tâbi rengi güne göre değişir) her
 //    çağrıda güncel girdiden alınır.
-// ⚠️ İşçi kurulamazsa (Worker yok, file://, CDN inmedi) eski eşzamanlı yola
-//    düşülür — davranış kaybolmaz, yalnız hız kazancı olmaz.
+// ⚠️ Worker kurucusu yoksa/atarsa (eski tarayıcı) eski eşzamanlı yola düşülür;
+//    işçi SONRADAN düşerse (CDN inmedi) bir kez yenilenir, yine düşerse gövdeler ham kalır.
 (function () {
   if (typeof window.cakismaGider !== "function") {
     console.warn("ÇAKIŞMA HIZLI: window.cakismaGider bulunamadı — sarmalama BAĞLANAMADI (script sırası app.js'ten önce mi?).");
@@ -72,7 +72,7 @@
     }).filter(function (f) { return f.geometry.type !== "MultiPolygon" || f.geometry.coordinates.length; });
   }
 
-  var isci, sayac = 0, kosan = null;
+  var isci, sayac = 0, kosan = null, dusme = 0;
   // Son istenen anahtar ve girdisi — sonuç ancak ekrandaki güne aitse çizilir,
   // iş ancak ekrandaki gün için açılır.
   var sonIstenen = null, sonFs = null, zaman = null;
@@ -93,11 +93,16 @@
       var w = new Worker("js/cakisma_isci.js" + (typeof ufukSurum === "function" ? ufukSurum() : ""));
       w.onmessage = function (e) { bitti(e.data); };
       w.onerror = function (e) {
-        console.warn("ÇAKIŞMA İŞÇİSİ kurulamadı — eşzamanlı yola dönülüyor:", e && e.message);
+        // 30.12.2026: eşzamanlı yola DÖNÜLMEZ. İşçi düşünce (ör. CDN bir kez inmeyince)
+        // sonraki her yeni gün ana iş parçacığında kesiliyor, sayfa 1945'te 23,7 sn,
+        // 1999'da 14,9 sn kilitleniyordu (işçi düşürülerek ölçüldü). İşçi bir kez daha
+        // kurulur; yine düşerse gövdeler ham (üst üste) kalır.
+        console.warn("ÇAKIŞMA İŞÇİSİ düştü" + (dusme ? " — gövdeler ham kalıyor:" : " — yeniden kuruluyor:"), e && e.message);
         try { w.terminate(); } catch (e2) { }
-        isci = null;
+        if (isci !== w) return;
         kosan = null;
-        yenidenCiz();               // bu kez eşzamanlı yoldan düzeltilmiş hâl
+        isci = dusme++ ? null : undefined;
+        if (isciAl()) baslat();
       };
       isci = w;
     } catch (e) { isci = null; }
@@ -164,7 +169,7 @@
     var a = anahtarKur(fs);
     sonIstenen = a; sonFs = fs;
     if (a in SONUC) return uygula(fs, SONUC[a]);
-    if (!isciAl()) return esGider(fs);
+    if (!isciAl()) return dusme ? fs : esGider(fs);   // Worker hiç yoksa eski yol
     // Aynı anda tek iş; ekrandaki gün SAKİN_MS durulunca açılır (yukarıda).
     if (zaman) clearTimeout(zaman);
     zaman = setTimeout(baslat, SAKIN_MS);
