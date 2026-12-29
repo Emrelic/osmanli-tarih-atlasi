@@ -1,3 +1,7 @@
+## 29.12 15:50 - TUR 2 YAYINDA: origin/main = 10c0ce2da (tur 1+2; push_kapisi KASA, denetle 0, denetle_yayin 0)
+Sirada tur 3+4 tek kapida: postit-birlesik4-2912 (EMRELIC 6 maddeyi ceviriyor, yeni ucu yazacak). Antigravity #616 #630 #632yi 19:00a kadar gormezse gecer. #553 #561 #580 #615 arsivlendi.
+Inis: kosu tabani a8baaae41, main ilerledi; rebase catismasi KOSU-YAYIN.md satir 69a gore cozulur.
+
 ## 29.12 14:30 — YENİ NOT AÇMA DURDU (Emre: var olan notları eritelim)
 Açık 131: 117 mutabık, 8 denetim bekliyor, 4 çözülmedi (#350 #601 #616 #621), 2 karar (#351 #469; içerik kararı koordinatörde: #469 kıyı düzelsin).
 - KASA: yalnız kapı. Tur 2 (3d225aa2fc) → tur 3 (birlesik3, ön kapıda) → tur 4. Onay KASA ekranında Emre'den.
