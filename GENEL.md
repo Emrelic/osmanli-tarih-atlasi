@@ -1,3 +1,17 @@
+## GECE 29.12 03:25 — Emre: "sabaha kadar çalış, diğer bilgisayarları koordine et, benden istenecek işleri sen çöz"
+İçerik kararları genel koordinatörde; itme/izin/silme onayı bu cümleyle başka oturuma geçmez.
+KASA ön kapı (dallar tek tek): umit-zincir bfdd227db, havva-zincir 1aca52e7b, mac-gece-2812 57bd79b68, 604 ed5b88de6, 607 ab734db84 TEMİZ; postit-603 3a0cf901b İHLAL (Değişmez 5, Çanakkale kur:1452) → EMRELIC düzeltiyor. Çakışma yok, tuz dosyası yok.
+| Makine | Gece işi |
+|---|---|
+| KASA | sekiz dalın birleşik ön kapısı (postit-birlesik-2912), çeviri sayımı, sonra Asya 1501-1736 |
+| EMRELIC | 603 düzeltme, Anadolu-Kafkasya gezisi, LAB notlarının denetimi |
+| HAVVA | Abadan, İran 1501-1925; dal postit-havva-gece-2912 |
+| UMIT | Senegal, Gorée, Kilwa, Tolanaro, Afrika 1801-1885; dal postit-umit-gece-2912 |
+| LAB | İtalya-İberya-Amerika 1281-1800 |
+| MAC Opus | sonraki koşunun motor değişikliği, dal motor-pencere-2912 (main'e koşudan önce GİRMEZ) |
+Koordinatör kararları: #351/#350 tek devletle kapalı boşluk motorda kodlanır (CLAUDE.md çöl kuralı ③) · #469 kıyı taşması motorda çözülür (mavi katman işe yaramadı). Emre itiraz ederse dal girmez.
+Sabah Emre'ye kalan: yayın dalına geçiş, CLAUDE.md dalı, eczane yedeği, Mac Antigravity penceresi.
+
 ## KOŞUDAN SONRAKİ KAPI TURUNA BEKLEYENLER (29.12, 00:50; denetle hiçbirinde koşmadı, KASA'nınkilerde ön kapı 0)
 | Dal | Uç | İçerik |
 |---|---|---|
