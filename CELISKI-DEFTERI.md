@@ -1827,3 +1827,7 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-BIT-XIAN-1643 — Li Zicheng'in Xi'an'ı alışı (30 Aralık 2026)
+
+Atlas kayıtları 1643-10-11 · Ming shi j.24: Chongzhen 16, 10. ay («冬十月…壬申，李自成陷西安»), Gregoryen Kasım 1643'e düşer. Kamerî tarih Gregoryen sanılmış olabilir. Takvim tablosu okunmadı; atlas günü değiştirilmedi.

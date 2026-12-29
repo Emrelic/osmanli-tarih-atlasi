@@ -3056,11 +3056,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 ## BİT-YAŞAYAN (dal bit-yasayan-3012, 30.12.2026)
 
-- [ ] B-BIT-1: `bit:"1281-01-01"` taşıyan 498 noktadan (rapordaki 504 değil) ad bilgisine dayalı ayrım: 205 yaşayan, 117 terk edilmiş, 98 belirsiz, 66 bölge etiketi, 12 mükerrer (3 km içinde yaşayan kayıt). Ayrım kayıt kayıt kaynaklanmadı. 83 nokta düzeltildi (mükerrer/bölge dışı); kalan yaşayanlar (~120) ve belirsizler açık.
-- [ ] B-BIT-2 (ZAYIF BAĞ): 18 noktada abi merkez bağı yalnız coğrafî (Getty TGN + mesafe), siyasî bağ kaynağı okunmadı; kayıtların kaynak: alanında "ZAYIF BAĞ" yazılı, ayrı commit 8d29fa196 (geri alınabilir): Nin, Ras, Karytaina, Cangas, Albarracín, Steyr, Pereyaslavl, Płock, Malbork, Bamburgh, Tirol, Patara, Samsat, Paithan, Rajgir, Gampola, Kodungallur, Dhar.
+- [ ] B-BIT-1: `bit:"1281-01-01"` taşıyan 498 noktadan ad bilgisine dayalı ayrım: 205 yaşayan, 117 terk edilmiş, 98 belirsiz, 66 bölge etiketi, 12 mükerrer. 127 nokta düzeltildi; kalan yaşayanlar (çevresi karışık ve kendi kaynağı yok) ile belirsizler açık.
+- [ ] B-BIT-2: koordinatör kararıyla yalnız coğrafî bağ sayılmadı; bu noktalar "TEK DEVLETLE ÇEVRİLİ" ölçüsüne (en yakın 5 yaşayan komşu, dönem dönem) çevrildi, tutmayan dönemler beyanlı boşluk. Ölçü deniz/dağ engeli tanımaz; kendi kaynaklarıyla sınanmadı.
 - [ ] B-BIT-3: 66 bölge etiketi noktası (Yemen, Libya, Tibet, Macaristan...) için bit kararı: etiket noktası boyanacak mı?
 - [ ] B-BIT-4: mükerrerler dokunulmadı: Filistin, Cibâl, Tholing, Kamboçya, Washington (D.C.), Bağuz, Aigion, Sirmium, Kalavryta, İfrîkıye, Endülüs, Adiabene; eşik sınırında Kaifeng (Daliang), Khovd, Doclea.
 - [ ] B-BIT-5: Necran: M. Bostancı (KAREN) yalnız 1934 öncesi İbn Suud'a bağlılığı veriyor; 1281-1933 sahibi kaynaklanmadı, yazılmadı.
 - [ ] B-BIT-6 (okunmadı/erişilemedi): TDV ve Iranica 403; British History Online 403; Treccani'de birçok madde boş gövde (Oderzo, Chiusi, Potenza, Bojano, Ostia, İngiliz ve Fransız kasabaları); DergiPark 389867 / 796021 / 782613 taranmış ya da sıkıştırılmış PDF (Zile, Samsat, Ergani) okunmadı.
 - [ ] B-BIT-7: merkez zinciri 1281'den sonra başlayan noktalarda erken dönem delik kalır (Riyad, Harc ve test çıktısındakiler); Vienne 1450 ilhak günü yalnız yıl teyitli.
-- [ ] B-BIT-8: d:/v: kirilmalarinda maddesiz yok; abi merkezden devralinan s: kirilmalarindan 1281 sonrasi olanlar (1370, 1497, 1503, 1531, 1540, 1561, 1633, 1643-1681, 1936) merkezde de maddesiz; 2s tavani push kapisinda yukselebilir.
+- [ ] B-BIT-8: d:/v: maddesiz kırılma 0. Gevşek s: ölçüsünde 1281+ 20 kırılma maddesiz; hiçbiri yeni açık gün değil (707 = 707). Sıkı 2s (yer/taraf şartı, tavanı kaldırılmış, bilgi satırı) ise yeni yer adları anılmadığı için yaklaşık +60 gün artar. m-980101/102 çevirileri yok.
