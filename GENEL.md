@@ -1,3 +1,8 @@
+# 30.12.2026 02:25 TDV BEKLEYENLER
+TDV HAVVA da robot dogrulamasi gosterdi (~40 istekten sonra); asilmaz, bu gece istek yok, baska makineden dolasilmaz. Okunacak listeler: teyit-kunye-3012 denetim/TDV-GEREKEN-3012.md (23), bit-yasayan-3012 denetim/TDV-GEREKEN-BIT-3012.md, sonrakiler TDV-GEREKEN-*.md. Emre isterse sayfayi kendi acar.
+motor-pencere-3012 (7a468e191) yalniz Mac te yerel; itme izni Opus ekraninda Emre bekliyor.
+Kapi listesine ek: bit-yasayan-3012 (UC alinmali, cherry-pick degil), teyit-kunye-3012, gezi-iran-coz-3012, gezi-iran2-3012, teyit-avrupa-3012. bit-yasayan index.html satiri ekliyor (kronoloji_sinir_bit3012.js).
+
 # 30.12.2026 MOTOR PENCERESI EKI: OLU NOKTA
 Dal olu-nokta-3012, denetim/OLU-NOKTA-3012.md + .patch. uret_petek.py 5912 ve KUSATMA_ESIK 0.90: bit: gecmis noktanin petegi delik kaliyor. Yama MOTOR_BIT_DEVIR=1; Filistin kutusunda 29 -> 1 bos nokta. Onbellek tuzu degisir, tam insa ister: sonraki kosuya tek seferde. Ikinci kusur dolgu.py _koridor_kirp (kiyi = koridor agzi, Kudus-Gazze cebi). Koylere: kutular disinda etkisi olculmedi, kosudan once Avrupa/Afrika/Amerika kutusu denenmeli.
 Veri: 504 noktada bit:1281-01-01, bir bolumu yasayan yer; dal bit-yasayan-3012 ayikliyor.
