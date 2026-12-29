@@ -1827,3 +1827,7 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-ISFAHAN-1722 — İsfahan'ın Mahmud Hotakî'ye geçiş günü (gezi-c, 30.12.2026)
+
+Matthee, Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim teslim, 25 Ekim Mahmud şehre girdi (Floor) · Iranica «ISFAHAN vii»: 23 Ekim düştü (IOR G/29/15) · atlas künye notu: TDV «safeviler» 10 Kasım (bu oturumda 403, okunmadı). Seçilen: 25 Ekim (m-013337 ile aynı). 21/23 farkı olayın hangi aşaması olduğuna bağlı.
