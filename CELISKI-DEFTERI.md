@@ -27,6 +27,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
+| Ç-MAC-2912-1 | 29.12 | MAC Opus post-it (#379, #325) | 1932'de Kotur ve Bacirge toprak değişiminin yönü | IBS 28 (1964) s. 5-6 · İstanbul Protokolü 17.11.1913 md. I · Tahran İtilafnamesi 23.1.1932 md. 1 (As makalesi s. 246-249) · Iranica Boundaries v (OKUNMADI, yalnız arama özeti) | IBS 28: ikisi de İran lehine ↔ Kotur'da antlaşma metinleri Türkiye lehine (Haratil, Çillik, Panamerik 1913'te İran'da, bugün Türkiye'de) ↔ Iranica özeti: ikisi de Türkiye lehine | AÇIK: Iranica maddesi ve 1880 protokolü okunmalı | |
 | Ç-HAVVA-2312-1 | 23.12 | HAVVA 23 ARALIK (mukerrer-madde-havva-1223, çift no 64) | Fuzhou 947 → Wuyue: önceki sahip | iki atlas maddesi (kaynakları dalda OZET.md) | önceki sahip Weiwu ↔ Güney Tang | ARAŞTIRILMADI | |
 | Ç-HAVVA-2312-2 | 23.12 | HAVVA 23 ARALIK (çift no 74) | Dilmaçoğulları / Bitlis iktâsı günü | iki atlas maddesi | 118 gün ara | ARAŞTIRILMADI | |
 | Ç-HAVVA-2312-3 | 23.12 | HAVVA 23 ARALIK (çift no 79) | Malatya 1124 | iki atlas maddesi | 13 Haziran ↔ 10 Aralık | ARAŞTIRILMADI | |
