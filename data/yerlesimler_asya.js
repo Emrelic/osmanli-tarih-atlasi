@@ -378,10 +378,10 @@ window.YERLESIMLER_ASYA = [
      {f:"1394-01-01", t:"1479-01-01", d:"cavnpur-sultanligi"},
      {f:"1479-01-01", t:"1526-04-21", d:"delhi-sultanligi"},
      {f:"1526-04-21", t:"1540-05-17", d:"babur-imparatorlugu"},
-     {f:"1540-05-17", t:"1555-07-23", d:"sur-hanedani"},
-     {f:"1555-07-23", t:"1722-01-01", d:"babur-imparatorlugu"},
+     {f:"1540-05-17", t:"1559-01-01", d:"sur-hanedani"},
+     {f:"1559-01-01", t:"1722-01-01", d:"babur-imparatorlugu"},
      {f:"1722-01-01", t:"1775-01-01", d:"avad"},
-     {f:"1775-01-01", t:"1947-08-15", d:"ingiliz-hindistani"},{f:"1947-08-15",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye hindistan-cumhuriyeti f ucunun kaynağı — Indian Independence Act 1947, s.1 (legislation.gov.uk/ukpga/Geo6/10-11/30/enacted) — «As from the fifteenth day of August, nineteen hundred and forty-seven, two independent Dominions shall be set up in India» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Indian Independence Act 1947; Britannica India (Cumhuriyet 1950-01-26)"}] },
+     {f:"1775-01-01", t:"1947-08-15", d:"ingiliz-hindistani"},{f:"1947-08-15",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Jaunpur İbrahim Sûr'daydı; Ali Kulı Han şehri Ekber'in 4. saltanat yılında savaşsız aldı (Abu'l-Fazl, Akbarnama II, çev. H. Beveridge, https://archive.org/details/in.ernet.dli.2015.55649; The Cambridge History of India c.IV, The Mughul Period) · hassasiyet: YIL"}] },
 
 // Benâres (Vârânasî) — 1775'te Avad'dan İngilizlere devredildi.
 { ad:"Benâres (Vârânasî)", tur:"sehir", lat:25.3170, lon:83.0060, g:1, k:2,kd:[{f:"1911-01-01",t:"1923-10-29",k:1,m:"Benâres (Vârânasî)"}], d:[],
@@ -903,9 +903,9 @@ window.YERLESIMLER_ASYA = [
      {f:"1398-01-01", t:"1518-01-01", d:"racput"},
      {f:"1518-01-01", t:"1526-04-21", d:"delhi-sultanligi"},
      {f:"1526-04-21", t:"1540-05-17", d:"babur-imparatorlugu"},
-     {f:"1540-05-17", t:"1555-07-23", d:"sur-hanedani"},
-     {f:"1555-07-23", t:"1783-07-21", d:"babur-imparatorlugu"},
-     {f:"1783-07-21", t:"1948-05-28", d:"gvalyar"},{f:"1948-05-28",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Gvalyar 1948 Madhya Bharat'a katildi (Britannica Gwalior)"}] },
+     {f:"1540-05-17", t:"1559-01-01", d:"sur-hanedani"},
+     {f:"1559-01-01", t:"1783-07-21", d:"babur-imparatorlugu"},
+     {f:"1783-07-21", t:"1948-05-28", d:"gvalyar"},{f:"1948-05-28",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Gwalior kalesi Mubâriz Han Âdilî adına Bhil Han'ın elindeydi; Bâbürlüler Kiya Han'ın kuşatmasıyla 1559 başında teslim aldı (Abu'l-Fazl, Akbarnama II, çev. H. Beveridge, https://archive.org/details/in.ernet.dli.2015.55649; The Cambridge History of India c.IV, The Mughul Period: 'surrendered early in 1559') · hassasiyet: YIL"}] },
   // 🔴 KITA 5 (12 Eylül) — "maratha" → "gvalyar" (Sindiya Hanedanı), ve
   // KITA 8'in ÜÇ ADAY (künye 1731 · veri 1784 · TDV 1761) sorusuna CEVAP:
   // ÜÇÜ DE FARKLI SORUYU cevaplıyordu. 1731 Ranoji Sindiya'nın hânedanı
