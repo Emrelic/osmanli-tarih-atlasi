@@ -1,8 +1,9 @@
-// GEZİ GÖRÜNTÜSÜ — sıradaki Osmanlı maddelerinin haritasını başsız Chrome'la çeker (30 Aralık 2026).
+// GEZİ GÖRÜNTÜSÜ — sıradaki Osmanlı (ya da `--devlet <kimlik>`) maddelerinin haritasını başsız Chrome'la çeker (30 Aralık 2026).
 //
-//   node arac/gezi_goruntu.mjs <baş gün> <bitiş gün> <adet> <çıktı klasörü> [site]
+//   node arac/gezi_goruntu.mjs <baş gün> <bitiş gün> <adet> <çıktı klasörü> [site] [--devlet <kimlik>]
 //
 // Sırayı `gezi_madde.js sirada osmanli` verir; site maddeye kendi tıklamasıyla (`olayaGit`) gider, kamera sitenindir.
+// Başka devlette site önce o devlete odaklanır (`ODAK_AYARLA`), maddeye odak gezintisiyle (`ODAK_GEZINTI.git`) gider.
 // Madde başına bir JPG (<sıra>.jpg; üstünde anahtar ve başlık yazılı) ve liste.txt (anahtar, başlık, detay, kamera).
 // Görüntüye BAKAN okuyucudur; bu betik `bakti` yazmaz. Kendi Chrome'unu açar ve yalnız onu kapatır.
 // Çıkış: 0 tamam · 1 yanlış kullanım · 2 ölçülemedi · 3 madde kalmadı.
@@ -11,11 +12,12 @@ import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync } from "node:
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-const [, , bas, bit, adet, cikti, SITE = "https://kronoatlas.com/"] = process.argv;
-if (!cikti) { console.error("kullanım: gezi_goruntu.mjs <baş> <bitiş> <adet> <klasör> [site]"); process.exit(1); }
-const r = spawnSync(process.execPath, [join(dirname(fileURLToPath(import.meta.url)), "gezi_madde.js"), "sirada", "osmanli", adet, bas, bit], { encoding: "utf8", maxBuffer: 1 << 26 });
+const argv = process.argv.slice(2), di = argv.indexOf("--devlet"), DEVLET = di < 0 ? "osmanli" : argv.splice(di, 2)[1];
+const [bas, bit, adet, cikti, SITE = "https://kronoatlas.com/"] = argv;
+if (!cikti || !DEVLET) { console.error("kullanım: gezi_goruntu.mjs <baş> <bitiş> <adet> <klasör> [site] [--devlet <kimlik>]"); process.exit(1); }
+const r = spawnSync(process.execPath, [join(dirname(fileURLToPath(import.meta.url)), "gezi_madde.js"), "sirada", DEVLET, adet, bas, bit], { encoding: "utf8", maxBuffer: 1 << 26 });
 if (r.status) { console.error(r.stdout + r.stderr); process.exit(r.status); }
-const L = [...r.stdout.matchAll(/^(\S+#\d+) · (.*)\n  (.*)\n  \S*\?madde=([A-Z0-9_]+):(\S+?):(\d+)&/gm)].map(m => ({ k: m[1], b: m[2], d: m[3], dizi: m[4], t: m[5], n: +m[6] }));
+const L = [...r.stdout.matchAll(/^(\S+#\d+) · (.*)\n  (.*)\n  \S*\?(?:madde=([A-Z0-9_]+):(\S+?):(\d+)&)?gun=/gm)].map(m => ({ k: m[1], b: m[2], d: m[3], dizi: m[4], t: m[5] ?? m[1].split("#")[0], n: +m[6] }));
 if (!L.length) { console.error("ÖLÇÜLEMEDİ: liste okunamadı"); process.exit(2); }
 mkdirSync(cikti, { recursive: true });
 const CHROME = [process.env.CHROME, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "C:/Program Files/Google/Chrome/Application/chrome.exe",
@@ -43,8 +45,13 @@ await js(`(()=>{const e=document.createElement('div');e.id='gz-yazi';e.style.css
 const satir = [];
 for (let i = 0; i < L.length; i++) {
   const m = L[i];
-  const z = await js(`(async()=>{const o=(window[${JSON.stringify(m.dizi)}]||[]).filter(x=>x&&x.t===${JSON.stringify(m.t)})[${m.n}];if(!o)return'MADDE YOK';
-    const once=harita.getCenter().toArray()+'';olayaGit(o.gi==null?Object.assign({},o,{gi:gunIdx(o.t)}):o,false,true);await new Promise(r=>setTimeout(r,1500));
+  // Osmanlı: maddenin kendisi `olayaGit`e. Başka devlet: sitenin odak yolu (acilis.js `uygula`).
+  const git = DEVLET === "osmanli"
+    ? `const o=(window[${JSON.stringify(m.dizi)}]||[]).filter(x=>x&&x.t===${JSON.stringify(m.t)})[${m.n}];if(!o)return'MADDE YOK';
+    const once=harita.getCenter().toArray()+'';olayaGit(o.gi==null?Object.assign({},o,{gi:gunIdx(o.t)}):o,false,true);`
+    : `ODAK_AYARLA(${JSON.stringify(DEVLET)});const o=ODAK_GEZINTI.liste().find(x=>x.m.t===${JSON.stringify(m.t)}&&x.m.b.startsWith(${JSON.stringify(m.b)}));if(!o)return'MADDE YOK';
+    const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(o);`;
+  const z = await js(`(async()=>{${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
     document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
     const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':'');})()`);
