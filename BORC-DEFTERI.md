@@ -3066,3 +3066,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
   hâlâ «1 Mayıs'ta fiilen tahta çıktı» diyor (dayanağı okunmadı). Treccani DBI alıntısı bu turda açılamadı.
 - [ ] B-MAC-3012-4: `denetle`, paketle, damga, koşu yapılmadı; yerleşim dönem uçları (Floransa, Legnano, Hadramut)
   üretilmiş haritaya koşudan sonra yansır.
+
+## B-TEYITK — Künye gün teyidi (teyit-kunye-3012, 30.12.2026)
+
+- [ ] B-TEYITK-1: günü teyit edilemeyen (bulunamadı) künye maddeleri, ayrıntı her maddenin `kaynak:`ında: m-024147, m-024485,
+  m-024567, m-024703, m-024943, m-025206, m-025350, m-025934, m-026127, m-026273, m-026459, m-026784, m-026849, m-027296,
+  m-028958. Atlas günleri değiştirilmedi.
+- [ ] B-TEYITK-2: TDV 403; 23 madde `denetim/TDV-GEREKEN-3012.md`de (eczane bilgisayarları).
+- [ ] B-TEYITK-3: okunmadı/erişilemedi: Mississippi Encyclopedia (403), NLB (boş gövde), bigenc.ru (401), vle.lt (403),
+  Te Ara (403), historytogo.utah.gov (403).
+- [ ] B-TEYITK-4: Britannica/Wikipedia tek dayanaklı kalan künye maddeleri (Britannica dayanak sayılmaz, akademik kaynak
+  gerekli): m-025420 (Mạc'ın Thăng Long'dan çıkarılışı 1592), m-027468, m-027665 (Gulab Singh 1845/1857),
+  m-027296 ve m-025206 (Wikipedia).
+- [ ] B-TEYITK-5: Lucca Cumhuriyeti t=1799-01-01; Treccani 4 Şubat 1799 veriyor. Gün yazılacaksa yerleşim uçlarıyla birlikte.
