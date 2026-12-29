@@ -562,7 +562,7 @@ qing-hanedani	Qing Hanedanı	1636-05-14	1912-08-20	276	166	45860	ad_donem+boya	q
 rusya	Rus Çarlığı	1547-01-16	1721-11-02	175	251	43874	ad_donem	rusya 1547..1917	evet			duzeltildi	Rus Çarlığı 1547 / Rusya İmparatorluğu 1721
 altinorda	Altın Orda	1281-01-01	1502-01-01	221	182	40221	ad_donem	altinorda 1242..1502	evet		UZUN	duzeltildi	
 sovyet-rusya	Sovyetler Birliği	1922-12-30	1991-12-26	69	582	40152	ad_donem	sovyet-rusya 1917..1991	evet		COK_CAG	gecerli	dönemli adı zaten vardı
-bizans	Bizans	1281-01-01	1453-05-29	172	209	36032	boya	bizans 0330..1453					
+bizans	Roma İmparatorluğu (Bizans)	1281-01-01	1453-05-29	172	209	36032	ad_donem	bizans 0330..1453	evet		COK_CAG,PARANTEZ		
 ingiliz-hindistani	İngiliz Hindistanı	1757-01-02	1947-08-15	191	155	29545	boya+kunye	ingiliz-hindistani 1757..1947; ingiliz-burma 1826..1948					
 timurlu	Timurlu valiliği	1370-04-09	1507-05-24	137	190	26053	boya	timurlu 1370..1507					
 yunanistan	Yunanistan	1821-01-01	2000-12-31	180	142	25560	boya+ad_donem	yunanistan 1821..1973; yunanistan-cumhuriyeti 1973..	evet		KURULUS_ONCESI:1973	gecerli	
