@@ -1786,8 +1786,8 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 |---|---|---|---|---|---|---|
 | 29.12.2026 | EMRELIC | Bağdat'ın Karakoyunlu'ya geçiş yılı | TDV karakoyunlular (Sümer, c.24 s.434-438) · TDV bagdat (c.4 s.425-433) · Delibalta, Ahbar 5 (2026) s.33 · Macit, USAD 11 (2019) s.29 | 1411 ↔ 1410 (TDV bagdat, dönem çerçevesi) ↔ 1412 (Iranica, HAVVA okuması) | İki akademik makale 814 Muharrem 5 (29.04.1411) der; ikisi de Sümer'i anar | KARAR: yıl 1411; devlet kaydı 1410 -> 1411. Gün yazılmadı |
 
-## Ç-SVANETI-SON — Svaneti Prensliği'nin sonu: 1856 / 1857 / 1858 (#629, EMRELIC 29.12.2026)
+## Ç-SVANETI-SON — Svaneti Prensliği'nin sonu: 1856 / 1857 / 1858 (#629, EMRELIC 29.12.2026) — KARARA BAĞLANDI: 1858
 
-Yıl kesin değil: TDV gurcistan Svanetiya'nın birleşmesini 1856 verir; A. Urushadze, Journal of Caucasian Studies 3/5 (2017) s.111-132 prenslik yönetiminin 1857 yazında sürdüğünü gösterir; E. Gabliani, თავისუფალი სვანეთი (Tiflis 1927) Çubehevi prensliğinin Gagarin'in 1857'de öldürülmesi üzerine kaldırıldığını yazar. 1858 için akademik kaynak okunmadı (Gabliani'nin andığı Baryatinski raporu 13.11.1858, AKAK XII s.380, okunmadı).
+Yıl 1858, birincil belge neşrine dayanır: AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (Baryatinski'den Harbiye Nazırı'na, 13.11.1858 (Jülyen), no. 71), s.380 — 1858 Haziran sonunda (Jülyen) Ingur Svaneti işgal edildi ve bütün Svaneti pristavın yönetimine verildi. Ayrı olaylar: TDV gurcistan'ın 1856'sı «birleşme»yi tarihler, prensliğin kaldırılmasını değil; 1857'de yalnız büyük kol Çubehevi üzerindeki haklarını yitirdi (AKAK XII no. 307, 9.11.1857; E. Gabliani 1927 de yalnız Çubehevi'yi anar; A. Urushadze, Journal of Caucasian Studies 3/5, 2017: 1857 yazında prenslik yönetimi sürüyordu).
 
-Karar: atlas 1858'de bırakıldı. Kuralın harfi TDV yılını (1856) kalıcı sayar; uygulanmadı, çünkü okunan iki kaynak 1857'de prensliğin sürdüğünü gösteriyor ve TDV'nin «birleşme» tarihinin fesih mi olduğu belirsiz. İki bağımsız kaynak aynı bitiş yılını verince yeniden bakılacak.
+Gün yazılmadı (yıl düzeyi).
