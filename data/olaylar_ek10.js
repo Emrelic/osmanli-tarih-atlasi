@@ -372,6 +372,14 @@ window.OLAYLAR_EK10 = [
   ic_not:"Gün: F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879) 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (2020, ATASE) 8 Temmuz. Bkz. CELISKI-DEFTERI Ç-GEZID-TIRNOVA.",
   kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.08,25.63] },
 
+{ taraflar: ["osmanli"], kimlik:"m-950103","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1898-06-06", k:"kayip", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
+  b:"Teselya'nın tahliyesinin tamamlanması",
+  gun:"6 Haziran 1898", yer:"Yenişehir (Larissa), Teselya", yer_id:"Yenişehir (Larissa)",
+  kisiler:"II. Abdülhamid, Edhem Paşa",
+  d:"1897 savaşında ele geçirilen Teselya, barış antlaşmasıyla büyük devletlerin baskısı altında Yunanistan'a bırakıldı. Osmanlı ordusu tazminat taksitlerine bağlanan tahliyeye 7 Mayıs 1898'de başladı; Bâbıâli 6 Haziran'da büyükelçilere boşaltmanın tamamlandığını bildirdi.",
+  ic_not:"Z. Bay, «Hristiyan Toprağı Müslümanlara Terk Edilemez: 1897-1898 Teselya Meselesi», Kafkas Üniversitesi İlahiyat Fakültesi Dergisi (2025). Şehir şehir boşaltma günleri okunmadı; bütün Teselya kayıtları bu günü kullanır.",
+  duygu:["😔"], yer_kon:[39.64,22.42] },
+
 { taraflar: ["osmanli"], kimlik:"m-950102","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1879-03-08", k:"kazanc", etiket:["toprak-kazanc","konu-askeri","konu-diplomasi"],
   b:"Rus ordusunun Edirne'yi boşaltması",
   gun:"8 Mart 1879", yer:"Edirne", yer_id:"Edirne",
