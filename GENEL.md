@@ -1,4 +1,5 @@
 KOSU 1228 YAYINDA (29.12 23:20, main 20785a8a8, Mac kapisi). Aksam paketi kapi-aksam-2912 (16 dal) Mac kapisinda. 77 not sinavi: Yurutucu MAC Opus. KASA gezisi 1517-04-13te durdu (RAM). Yeni borc: B-MAC-1228-KETA, B-MAC-1228-HAT-TARAF.
+KOSU 1228 YAYINDA (29.12 23:20, main 20785a8a8, Mac kapisi). Aksam paketi kapi-aksam-2912 (16 dal) Mac kapisinda. 77 not sinavi: Yurutucu MAC Opus. KASA gezisi 1517-04-13te durdu (RAM). Yeni borc: B-MAC-1228-KETA, B-MAC-1228-HAT-TARAF.
 ## 29.12 22:30 - İnişten sonraki kapı turu (güncel dal listesi)
 - gezi-dokum-2912 · postit-617-2912 · postit-gun-etiketi-2912 · postit-sabac-2912 (postit-kasa-2912e dahil) · postit-odak-2912 (kasa-2912e tabanlı) · postit-1243c-2912 (1243 ve 1243b dahil) · claude/ulke-adi-2912-eee8b8 (Roma İmparatorluğu (Bizans) adı) · ek-okuma-romalilik-2912 · postit-mac-2912c · postit-capraz-2912 (yalnız denetim).
 - Sonra: ek-okuma-romalilik-b-2912 (EMRELIC yazıyor). KAPIYA GİRMEZ: postit-emrelic-2912d.
