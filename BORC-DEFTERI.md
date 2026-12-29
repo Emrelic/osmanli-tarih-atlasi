@@ -2964,3 +2964,17 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-HAVVA-1228-525 (28.12.2026, HAVVA): p525-fr-mrt sınır hattı (Fransız Cezayiri - Moritanya, 28.11.1960-5.7.1962) tam koşudan SONRA data/d_sinirlar_postit525.js'e geri eklenecek (geometri afm-dza-mrt-1962-cezayir; 8k koşu öncesi ölçülemiyor).
 - [ ] B-HAVVA-1228-595 (28.12.2026, HAVVA): #595 kalan: Zend→Kaçar 1794-01-01 kırılmasında Azerbaycan/Kürdistan, Gîlân-Mâzenderan-Esterâbâd, Kirmanşah-Luristan-Huzistan, Yezd, Kirman kolu, Körfez ve Horasan sınırı yerlerinin günü OKUNMADI (değiştirilmedi). Ayrıca bu yerlerin 1751-1794 Zend sayılması da sınanmalı.
 - 28.12 UMIT #594: Benî Mekkî künyesi YOK (1355-1371 Trablus; TDV Ammâroğulları: Ahmed b. Ali el-Mekkî). Dilim beyanlı boşluk; yeni künye + boya (renkler.py, tuz) ister.
+
+## DEVAM NOTU — motor penceresi, dal `motor-pencere-2912` (29.12.2026, Mac Opus)
+
+Bağlam dolduğu için durdu; kalan iş temiz bir oturuma. Koşu 1228 sürerken dal `main`e girmez.
+
+**Yapılan:** `olay_id` alanı · Amasya emirliği rengi ve künyesi · `tuareg-air` boyası `agadez-sultanligi`ne düşer · kapalı boşluk (`MOTOR_DOLGU_KBK=1`) · eksklav köprüsü (`MOTOR_DOLGU_KOPRU=1`). İki bayrak da varsayılan KAPALI; koşu komutuna eklenmeden etki etmez.
+
+- [ ] **B-MP-1 renk kırıntısı süzgeci (B-POSTIT464-2):** YAPILMADI. Süzgeç dolguda değil A gövdesinde olmalı (`uret_petek.py`, gövde dolguya girmeden önce): ana gövdeden kopuk, içinde o gün kendi yerleşimi olmayan, eksklav/ada olmayan küçük parça silinir, yerini komşunun kapanışı doldurur. Sınama verisi: `denetim/ARAC-KESIT-CEK-2912.py` (2000-01-01, 36,96 K 42,43 D).
+- [ ] **B-MP-2 Urmiye kıyısı (#469) ve düz kenar (B-587):** BAŞLANMADI.
+- [ ] **B-MP-3 köprü gerçek veride ÖLÇÜLMEDİ:** yalnız yapay sınama geçti; 1657-08-31 Gât-Fizan kesidi `kesit_dolgu` ile iki bayrak hâlinde karşılaştırılmalı.
+- [ ] **B-MP-4 kapalı boşlukta karar:** eşik 1884-01-01 tasarımın varsayılanıdır (Emre itirazına açık). Kural 1914'te Grönland'ın bütününü (2,03 milyon km²) Danimarka'ya boyar; Danimarka'nın bütün ada üzerindeki egemenliğinin o gün belgeli olup olmadığı OKUNMADI. Amazon (2000, 1,26 milyon km²) ve Tibet (0,69) da dolar.
+- [ ] **B-MP-5 süre:** kapalı boşluk kesit başına ~10 sn; 1884 sonrası yaklaşık 885 kesit, tek süreçte ~2,5 saat (tahmin).
+- [ ] **B-MP-6 #601:** Amasya'nın Osmanlı'ya geçişi 1398'e TAŞINMADI. TDV «Amasya» 1398, TDV «Bayezid I» (m-008959'un dayanağı, okunmadı) 1393 der. Merzifon ve Ladik Burhâneddin'de bırakıldı. Yeni maddeler (m-601001, m-601002) ve künye çevrilmedi.
+- ÖLÇÜLMEDİ: `denetle`, `paketle`, tam koşu.
