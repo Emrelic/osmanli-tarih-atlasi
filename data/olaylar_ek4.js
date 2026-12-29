@@ -257,7 +257,7 @@ window.OLAYLAR_EK4 = [
   kaynak:"hunkar-iskelesi-antlasmasi", duygu:["🤝"], yer_id:"İstanbul" },
 
 // ---------- VI. İKİ KRİZ ARASI (1834-1838) ----------
-{ kimlik:"m-015192","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", tur:"isyan", kapsam:"ic", odak_yer:["Nablus","Hebron"], t:"1834-05-19", k:"isyan", etiket:["isyan","ekonomi","konu-isyan","konu-ekonomi"], b:"Filistin-Nablus isyanı Mısır idaresine karşı", gun:"Mayıs 1834", yer:"Nablus, Kudüs, Halil",
+{ kimlik:"m-015192","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", tur:"isyan", kapsam:"ic", odak_yer:["Nablus","Kudüs"], t:"1834-05-19", k:"isyan", etiket:["isyan","ekonomi","konu-isyan","konu-ekonomi"], b:"Filistin-Nablus isyanı Mısır idaresine karşı", gun:"Mayıs 1834", yer:"Nablus, Kudüs, Halil",
   kisiler:"İbrâhim Paşa (Kavalalı)",
   d:"Zorunlu askerlik, silah toplama ve yeni vergiler Filistin'de geniş bir ayaklanmaya yol açtı. İsyan sertçe bastırıldı; Mısır idaresinin yerel halk nezdindeki desteği hızla eridi.",
   kaynak:"suriye", duygu:["✊"], yer_id:"Nablus" },
