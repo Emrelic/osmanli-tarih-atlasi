@@ -3021,3 +3021,6 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.
 
 - B-KASA-2912-GWL: Gvalyar (Gwalior) 1948-05-28 hindistan-cumhuriyeti diliminin kaynagi yasak listedeki Britannica (eski kayit; #630 onariminda oldugu gibi geri kondu). Akademik kaynakla degistirilecek.
+- [ ] B-KASA-2912-ODAK (29.12.2026, KASA gezi): Kolomb/Dias duraklarında (Mossel Bay, Büyük Balık Irmağı, Palos, Guanahani, San Nicolás) kamera odağı yok; yer atlasta yerleşim değil, koordinat kaynağı gerekir. Aynı sebeple gezgin dosyasında toplam 99 madde odaksız (dal postit-odak-2912).
+- [ ] B-KASA-2912-KRUJA (29.12.2026, KASA gezi): Kruja/Akçahisar maddesi 15.06.1478, veri kırılması 16.06.1478; gün kaynağı okunmadı. Değişmez 2 ihlali değil (±30 gün).
+- [ ] B-MAC-2912-ONCEDEN (29.12.2026, MAC): #360/#302 için birleştirmeyi üretimde önceden hesaplama denemesi (shapely; 1914-01-01 ve 1999-12-10: süre, atlanan parça, gzip büyüklüğü). EMRELIC'te bellek yetmedi; koşu inince MAC'te denenecek. postit-emrelic-2912d kapıya girmez.
