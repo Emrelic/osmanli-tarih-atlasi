@@ -350,4 +350,17 @@ window.OLAYLAR_EK20 = [
   d:"Otuzyıl savaşlarını (1618-1648) bitiren antlaşmalar Münster ve Osnabrück'te aynı gün imzalandı (24 Ekim 1648). Kutsal Roma İmparatorluğu'nun üç yüz kadar prensliği kendi dış siyasetini yürütme hakkı kazandı; imparatorluk bir devlet olmaktan çıkıp bir çatıya dönüştü. İsveç Batı Pomeranya'yı ve Stettin'i aldı, Brandenburg Doğu Pomeranya ile Magdeburg başpiskoposluğunun beklentisini kazandı — Hohenzollern'in 1701'de krallığa yürüyecek toprak birikimi burada başlar. Hollanda ve İsviçre'nin bağımsızlığı resmen tanındı. Osmanlı açısından önemi dolaylı ama büyüktür: Habsburglar batı cephesinden çekilince Orta Avrupa'da yeniden doğuya dönebilecek bir güç doğdu.", ic_not_d:"TDV `almanya` maddesi barışı ve parçalanmayı anlatır («Almanya 300'e yakın devlete bölündü») ama toprak ayrıntısına girmez; toprak devri standart akademik anlatıya dayanır.",
   kaynak:"almanya" },
 
+// #619: 1350 Konya/Ilgın karaman -> eretna kırılmasının maddesi (yalnız yıl)
+{ kimlik:"m-619001","toprak":true,  bolge:3, t:"1350-01-01",
+  b:"Konya Eretnalıların eline geçti",
+  tur:"toprak-kayip",
+  onem:2, dunya:1, kapsam:"dis",
+  etiket:["toprak-kayip","beylik","konu-siyasi"],
+  yer:"Konya, Ilgın",
+  yer_id:"Konya",
+  kisiler:"Alâeddin Eretna, Karamanoğlu Ahmed Bey",
+  d:"Karamanoğlu Ahmed Bey'in 1350'de ölümünün ardından Konya, Eretnalıların eline geçti. Şehir 1366-1367'de Karamanoğlu Alâeddin Bey tarafından geri alınacaktır.",
+  ic_not_d:"Kaynak yalnız yıl veriyor. Ilgın, Konya ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihte geçirilmiştir; kaynak Ilgın'ı anmaz.",
+  kaynak:"Yıldırım - Günler, Selçuklu Medeniyeti Araştırmaları Dergisi 9 (2024), s.4 (Yücel - Sevim 1989 s.350 ve Cahen s.352-353 atfıyla)" },
+
 ];
