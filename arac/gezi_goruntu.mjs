@@ -66,7 +66,9 @@ for (let i = 0; i < L.length; i++) {
     : `ODAK_AYARLA(${JSON.stringify(DEVLET)});const uy=x=>x.t===${JSON.stringify(m.t)}&&x.b.startsWith(${JSON.stringify(m.b)});
     let o=ODAK_GEZINTI.liste().find(x=>uy(x.m));
     if(!o){const d=window.DEVLETLER.find(x=>x.id===${JSON.stringify(DEVLET)}),k=(d.kronoloji||[]).find(uy)||(d.kronoloji||[]).find(x=>x.t===${JSON.stringify(m.t)});   // site aynı olayı başka başlıkla tutabilir
-    if(!k)return'MADDE YOK';o={gi:gunIdx(k.t),t:k.t,b:k.b,d:d,m:k};}   // panel süzgecinin elediği madde
+    // Künyeye inmeyen kronoloji*.js maddesi: dizinin kendisinden (yer_id · yer_kon onunla gelir).
+    const h=k||Object.keys(window).filter(x=>/^(KRONOLOJI|OLAYLAR)/.test(x)&&Array.isArray(window[x])).flatMap(x=>window[x]).find(x=>x&&x.t===${JSON.stringify(m.t)}&&String(x.b).startsWith(${JSON.stringify(m.b)}));
+    if(!h)return'MADDE YOK';o={gi:gunIdx(h.t),t:h.t,b:h.b,d:d,m:h};}   // panel süzgecinin elediği ya da sitede künyeye inmeyen madde
     // Odak her maddede o maddenin GÜNÜNDE yeniden kurulur: yeri olmayan devlet maddesinde site kamerayı oynatmaz.
     // O gün kurulamazsa (devletin toprağı yok) kurulabilen ilk maddenin karesi kullanılır ve liste.txt'ye yazılır.
     const dur=ms=>new Promise(r=>setTimeout(r,ms));

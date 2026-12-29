@@ -6,6 +6,7 @@
 //   node arac/gezi_madde.js durum <devlet>
 //
 // <devlet> = data/devletler.js kimliği; `osmanli` data/olaylar*.js maddelerini okur (atlasın çekirdeği).
+// Öteki devlette künye kronolojisine `devlet:"<kimlik>"` taşıyan kronoloji*.js / olaylar*.js maddeleri (1281-1923) katılır.
 // İlerleme bu makinede ~/.atlas-gezi-madde-<devlet>.txt (metin ucu) ve .bakilan.txt (haritasına bakılanlar) dosyalarında.
 // Devlet, bölge, yüzyıl dökümü: arac/gezi_dokum.js. Model harcamaz.
 // Çıkış: 0 tamam · 1 yanlış kullanım · 2 veri okunamadı · 3 madde kalmadı.
@@ -40,7 +41,25 @@ try {
 if (!l.length) { console.error("ÖLÇÜLEMEDİ: madde okunamadı (" + devlet + ")"); process.exit(2); }
 l.sort((a, c) => say(a.t) - say(c.t) || (a.b < c.b ? -1 : 1));
 const gunSayac = {};
-for (const m of l) m.k = m.t + "#" + (gunSayac[m.t] = (gunSayac[m.t] ?? 0) + 1);
+const anahtarla = m => { m.k = m.t + "#" + (gunSayac[m.t] = (gunSayac[m.t] ?? 0) + 1); };
+for (const m of l) anahtarla(m);
+// Devletin data/kronoloji*.js ve olaylar*.js maddeleri (`devlet` alanı, 1281-1923). Anahtarları künye maddelerinden SONRA
+// numaralanır: eski .bakilan.txt defterlerindeki t#n anahtarları yerinde kalır.
+if (devlet !== "osmanli") {
+  const imza = m => m.t + "|" + m.b, gorulen = new Set(l.map(imza)), ilave = [];
+  try {
+    for (const ad of fs.readdirSync(VERI).filter(a => /^(kronoloji|olaylar).*\.js$/.test(a)).sort()) yukle(ad);
+  } catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
+  for (const dizi of Object.keys(w).filter(k => /^(KRONOLOJI|OLAYLAR)/.test(k) && Array.isArray(w[k])))
+    for (const m of w[dizi]) {
+      if (!m || !m.t || !m.b || ![].concat(m.devlet || []).includes(devlet) || say(m.t) < say("1281-01-01") || say(m.t) > say("1923-12-31") || gorulen.has(imza(m))) continue;
+      gorulen.add(imza(m));
+      ilave.push({ t: m.t, b: m.b, d: m.d, bag: "?gun=" + m.t });
+    }
+  ilave.sort((a, c) => say(a.t) - say(c.t) || (a.b < c.b ? -1 : 1));
+  for (const m of ilave) anahtarla(m);
+  l = l.concat(ilave).sort((a, c) => say(a.t) - say(c.t) || a.k.split("#")[1] - c.k.split("#")[1]);
+}
 const defter = path.join(os.homedir(), ".atlas-gezi-madde-" + devlet + ".txt");
 let son = ""; try { son = fs.readFileSync(defter, "utf8").trim(); } catch (e) {}
 const i = l.findIndex(m => m.k === son), bas = i + 1;
