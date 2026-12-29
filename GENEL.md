@@ -1,3 +1,8 @@
+## 29.12 GEZİ DÖKÜMÜ VE DÜZELTME
+- Döküm: koordinasyon dalında GEZI-DURUM.md (devlet, bölge, yüzyıl) + GEZI-DEVLETLER.tsv (her devlet). Üreten: arac/gezi_dokum.js, dal gezi-dokum-2912 (koşu inişinden sonra kapıya).
+- DÜZELTME: Osmanlı'nın 1657'ye kadarki maddelerinin METNİ okundu; HARİTASINA yalnız 9 maddede bakıldı (27.12 oturum kaydından ölçüldü; ayrıca iki gün: 1590-04-01 Kafkasya, 1596-10-27 Macaristan). Aşağıdaki "madde madde gezi 1215/2749" sözü bu yüzden yanlış.
+- Emre'ye soruldu: harita gezisi 1281'den mi başlasın, 1657'den mi sürsün.
+
 ## GEZİ SIRASI TAM (Emre, 29.12)
 Osmanlı → İran, Rusya, Avusturya, Lehistan, Venedik → İspanya, İngiltere, Fransa, İsveç, Hollanda, Portekiz, Memlük, Ceneviz, Macaristan, Papalık (bu sırayla).
 

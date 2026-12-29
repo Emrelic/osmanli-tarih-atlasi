@@ -1,0 +1,2325 @@
+sira	kimlik	devlet	bolge	dilim	madde	okunan	haritasina_bakilan	durum
+1	osmanli	Osmanlı Devleti	anadolu	1281-1501	2784	1238	9	başladı
+2	safevi	Safevî Devleti (İran)	iran	1501-1736	10	0	0	gezilmedi
+2	afsar	Afşar Devleti (Nadir Şah)	iran	1736-1925	5	0	0	gezilmedi
+2	kacar	Kaçar Hanedanı (İran)	iran	1736-1925	6	0	0	gezilmedi
+2	iran	İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti)	iran	1925-bugün	8	0	0	gezilmedi
+2	akkoyunlu	Akkoyunlu Devleti	iran	1281-1501	11	0	0	gezilmedi
+2	karakoyunlu	Karakoyunlu Devleti	iran	1281-1501	6	0	0	gezilmedi
+2	zend	Zend Hanedanı (İran)	iran	1736-1925	4	0	0	gezilmedi
+3	moskova	Moskova Büyük Knezliği	dogu-avrupa	1281-1501	10	0	0	gezilmedi
+3	rusya	Rusya Çarlığı / İmparatorluğu	dogu-avrupa	1501-1736	15	0	0	gezilmedi
+3	rusya-gecici-hukumet	Rusya Geçici Hükûmeti	dogu-avrupa	1736-1925	4	0	0	gezilmedi
+3	sovyet-rusya	Sovyet Rusya / SSCB	dogu-avrupa	1736-1925	6	0	0	gezilmedi
+4	avusturya-hollandasi	Avusturya Hollandası	bati-avrupa	1501-1736	7	0	0	gezilmedi
+4	habsburg	Habsburg Avusturya	orta-avrupa	1281-1501	14	0	0	gezilmedi
+4	macaristan-habsburg	Macaristan Krallığı (Habsburg Tacı)	orta-avrupa	1501-1736	7	0	0	gezilmedi
+4	avusturya-cumhuriyet	Avusturya Cumhuriyeti (I. Cumhuriyet)	orta-avrupa	1736-1925	12	0	0	gezilmedi
+4	avusturya-ikinci-cumhuriyet	Avusturya Cumhuriyeti (II. Cumhuriyet)	orta-avrupa	1925-bugün	9	0	0	gezilmedi
+4	avusturya-dukaligi	Avusturya Dükalığı (Babenberg ve II. Ottokar dönemi)	orta-avrupa	1281 öncesi	11	0	0	gezilmedi
+4	avusturya-marki	Avusturya Markı (Babenberg Doğu Markı, Ostarrichi)	orta-avrupa	1281 öncesi	3	0	0	gezilmedi
+5	polonya-erken	Polonya Krallığı (Birlik Öncesi)	dogu-avrupa	1281-1501	12	0	0	gezilmedi
+5	lehistan	Lehistan-Litvanya Birliği	dogu-avrupa	1501-1736	12	0	0	gezilmedi
+5	polonya	Polonya Cumhuriyeti (II. Cumhuriyet)	dogu-avrupa	1736-1925	7	0	0	gezilmedi
+6	venedik	Venedik Cumhuriyeti	italya	1281-1501	10	0	0	gezilmedi
+7	ispanya	İspanya (Kastilya-Aragon)	iberya	1281-1501	15	0	0	gezilmedi
+7	kastilya	Kastilya Tacı	iberya	1281-1501	5	0	0	gezilmedi
+7	aragon	Aragon Tacı	iberya	1281-1501	4	0	0	gezilmedi
+7	ispanya-milliyetci	Milliyetçi İspanya (Franco, Burgos)	iberya	1925-bugün	23	0	0	gezilmedi
+7	ispanya-cumhuriyet-1	İspanya I. Cumhuriyeti (1873-1874)	iberya	1736-1925	4	0	0	gezilmedi
+7	ispanya-cumhuriyet-2	İspanya II. Cumhuriyeti (1931-1939)	iberya	1925-bugün	3	0	0	gezilmedi
+8	ingiltere	İngiltere / Büyük Britanya	bati-avrupa	1281-1501	13	0	0	gezilmedi
+8	ingiltere-irlanda-krallik	İrlanda Krallığı (İngiliz Tacı)	bati-avrupa	1501-1736	5	0	0	gezilmedi
+9	fransa	Fransa Krallığı	bati-avrupa	1281-1501	13	0	0	gezilmedi
+9	fransa-cumhuriyet	Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	bati-avrupa	1736-1925	19	0	0	gezilmedi
+10	isvec-birlik-oncesi	İsveç Krallığı (Kalmar Birliği Öncesi ve Dönemi)	kuzey-avrupa	1281-1501	12	0	0	gezilmedi
+10	isvec	İsveç Krallığı	kuzey-avrupa	1501-1736	8	0	0	gezilmedi
+11	hollanda	Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık)	bati-avrupa	1501-1736	14	0	0	gezilmedi
+11	hollanda-kontlugu	Hollanda Kontluğu	bati-avrupa	1281-1501	4	0	0	gezilmedi
+12	portekiz	Portekiz Krallığı	iberya	1281-1501	13	0	0	gezilmedi
+12	portekiz-cumhuriyet	Portekiz I. Cumhuriyeti (1910-1926)	iberya	1736-1925	3	0	0	gezilmedi
+13	memluk	Memlûk Sultanlığı (Mısır-Suriye)	misir-sudan	1281-1501	9	0	0	gezilmedi
+14	cenova	Cenova Cumhuriyeti	italya	1281-1501	10	0	0	gezilmedi
+15	macaristan	Macaristan Krallığı (bağımsız dönem)	orta-avrupa	1281-1501	13	0	0	gezilmedi
+15	macaristan-naiplik	Macaristan (1918 Sonrası: Cumhuriyet → Naiplik)	orta-avrupa	1736-1925	9	0	0	gezilmedi
+15	macaristan-halk	Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)	orta-avrupa	1925-bugün	8	0	0	gezilmedi
+15	macaristan-cumhuriyeti	Macaristan Cumhuriyeti	orta-avrupa	1925-bugün	6	0	0	gezilmedi
+15	macaristan-halk-cumhuriyeti	Macaristan Halk Cumhuriyeti (Károlyi)	orta-avrupa	1736-1925	5	0	0	gezilmedi
+16	papalik	Papalık Devleti	italya	1281-1501	6	0	0	gezilmedi
+16	vatikan	Vatikan Şehir Devleti (Kutsal Makam)	italya	1925-bugün	10	0	0	gezilmedi
+	karaman	Karamanoğulları	anadolu	1281-1501	11	0	0	gezilmedi
+	germiyan	Germiyanoğulları	anadolu	1281-1501	5	0	0	gezilmedi
+	aydin	Aydınoğulları	anadolu	1281-1501	6	0	0	gezilmedi
+	saruhan	Saruhanoğulları	anadolu	1281-1501	5	0	0	gezilmedi
+	mentese	Menteşeoğulları	anadolu	1281-1501	4	0	0	gezilmedi
+	hamid	Hamîdoğulları	anadolu	1281-1501	4	0	0	gezilmedi
+	candar	Candaroğulları (İsfendiyaroğulları)	anadolu	1281-1501	5	0	0	gezilmedi
+	dulkadir	Dulkadiroğulları	anadolu	1281-1501	5	0	0	gezilmedi
+	ramazanoglu	Ramazanoğulları	anadolu	1281-1501	11	0	0	gezilmedi
+	karesi	Karesioğulları	anadolu	1281-1501	5	0	0	gezilmedi
+	kibris-krallik	Kıbrıs Krallığı (Lüzinyan)	anadolu	1281-1501	12	0	0	gezilmedi
+	kilikya-ermeni	Kilikya Ermeni Krallığı	anadolu	1281-1501	5	0	0	gezilmedi
+	kibris-ingiliz	Kıbrıs'ın İngiliz İdaresi	anadolu	1736-1925	5	0	0	gezilmedi
+	selcuklu	Anadolu (Türkiye) Selçuklu Devleti	anadolu	1281-1501	4	0	0	gezilmedi
+	eretna	Eretna Beyliği	anadolu	1281-1501	4	0	0	gezilmedi
+	burhaneddin	Kadı Burhâneddin Devleti (Sivas)	anadolu	1281-1501	9	0	0	gezilmedi
+	artuklu	Artukoğulları (Artuklu Beyliği)	anadolu	1281-1501	4	0	0	gezilmedi
+	ahiler	Ahi Birliği (Ankara)	anadolu	1281-1501	4	0	0	gezilmedi
+	cobanogullari	Çobanoğulları	anadolu	1281-1501	7	0	0	gezilmedi
+	pervane	Pervâneoğulları (Sinop)	anadolu	1281-1501	7	0	0	gezilmedi
+	esrefogullari	Eşrefoğulları	anadolu	1281-1501	5	0	0	gezilmedi
+	inancogullari	İnançoğulları (Denizli/Lâdik Beyliği)	anadolu	1281-1501	9	0	0	gezilmedi
+	sahibata	Sâhib Ataoğulları	anadolu	1281-1501	9	0	0	gezilmedi
+	taceddin	Tâceddinoğulları (Canik)	anadolu	1281-1501	4	0	0	gezilmedi
+	alaiye	Alâiye Beyliği (Alanya)	anadolu	1281-1501	7	0	0	gezilmedi
+	teke	Tekeoğulları	anadolu	1281-1501	9	0	0	gezilmedi
+	haciemir	Hacıemîroğulları (Bayramlı/Ordu)	anadolu	1281-1501	4	0	0	gezilmedi
+	sebinkarahisar-emirligi	Şebinkarahisar Emirliği (Melik Ahmed–Hasan Bey)	anadolu	1281-1501	1	0	0	gezilmedi
+	gozleroglu	Gözleroğlu (Şebinkarahisar)	anadolu	1281-1501	2	0	0	gezilmedi
+	mutahharten	Erzincan-Kemah Beyliği (Mutahharten)	anadolu	1281-1501	10	0	0	gezilmedi
+	fetret-isa	İsa Çelebi Saltanatı (Bursa)	anadolu	1281-1501	5	0	0	gezilmedi
+	fetret-mehmed	Çelebi Mehmed Saltanatı (Amasya/Anadolu)	anadolu	1281-1501	6	0	0	gezilmedi
+	trabzon-rum	Trabzon Rum İmparatorluğu	anadolu	1281-1501	14	0	0	gezilmedi
+	tbmm-turkiye	Türkiye Büyük Millet Meclisi Hükûmeti	anadolu	1736-1925	13	0	0	gezilmedi
+	eyyubi-hisnikeyfa	Hısnıkeyfâ Eyyûbîleri	anadolu	1281-1501	8	0	0	gezilmedi
+	sutayogullari	Sutayoğulları	anadolu	1281-1501	7	0	0	gezilmedi
+	cemisgezek-beyligi	Çemişgezek Beyliği (Melkişî)	anadolu	1281-1501	4	0	0	gezilmedi
+	turkiye-cumhuriyeti	Türkiye Cumhuriyeti	anadolu	1736-1925	11	0	0	gezilmedi
+	danismendli	Dânişmendliler	anadolu	1281 öncesi	5	0	0	gezilmedi
+	saltuklu	Saltuklular (Saltukoğulları)	anadolu	1281 öncesi	12	0	0	gezilmedi
+	mengucuklu	Mengücüklüler (Mengücekoğulları)	anadolu	1281 öncesi	5	0	0	gezilmedi
+	ahlatsahlar	Ahlatşahlar (Sökmenliler, Şâh-i Ermenler)	anadolu	1281 öncesi	9	0	0	gezilmedi
+	mervani	Mervânîler (Mervanoğulları)	anadolu	1281 öncesi	4	0	0	gezilmedi
+	inalogullari	İnaloğulları (Âmid)	anadolu	1281 öncesi	7	0	0	gezilmedi
+	dilmacogullari	Dilmaçoğulları (Bitlis-Erzen)	anadolu	1281-1501	8	0	0	gezilmedi
+	cubukogullari	Çubukoğulları (Harput)	anadolu	1281 öncesi	8	0	0	gezilmedi
+	iznik-imparatorlugu	İznik (Laskaris) İmparatorluğu	anadolu	1281 öncesi	5	0	0	gezilmedi
+	eyyubi-meyyafarikin	Meyyâfârikîn Eyyûbîleri (Cebel ve Sincar kolu)	anadolu	1281 öncesi	9	0	0	gezilmedi
+	filaretos-devleti	Filaretos Brakamios Devleti	anadolu	1281 öncesi	4	0	0	gezilmedi
+	kibris-cumhuriyeti	Kıbrıs Cumhuriyeti	anadolu	1925-bugün	6	0	0	gezilmedi
+	akrotiri-dekelya	Akrotiri ve Dekelya Egemen Üs Bölgeleri	anadolu	1925-bugün	7	0	0	gezilmedi
+	kibris-turk-federe-devleti	Kıbrıs Türk Federe Devleti	anadolu	1925-bugün	8	0	0	gezilmedi
+	kktc	Kuzey Kıbrıs Türk Cumhuriyeti	anadolu	1925-bugün	10	0	0	gezilmedi
+	kibris-ingiliz-kolonisi	Kıbrıs (İngiliz ilhakı 1914 → Taç Kolonisi 1925)	anadolu	1736-1925	9	0	0	gezilmedi
+	kibris-ingiliz-ussler	Akrotiri ve Dikelya Egemen Üs Bölgeleri	anadolu	1925-bugün	7	0	0	gezilmedi
+	kibris-venedik	Kıbrıs - Venedik İdaresi	anadolu	1281-1501	4	0	0	gezilmedi
+	caka-beyligi	Çaka Bey (İzmir) Beyliği	anadolu	1281 öncesi	4	0	0	gezilmedi
+	rupeniler	Rupenî (Ermeni) Prensliği	anadolu	1281 öncesi	9	0	0	gezilmedi
+	izmir-haclisi	İzmir Haçlı İttifakı (Hospitaller İzmir)	anadolu	1281-1501	4	0	0	gezilmedi
+	cizre-botan	Cizre-Botan Emirliği	anadolu	1281-1501	4	0	0	gezilmedi
+	yunan-izmir-bolgesi	İzmir Yunan İşgal Bölgesi	anadolu	1736-1925	4	0	0	gezilmedi
+	kilikya-fransiz	Kilikya Fransız İşgal Bölgesi	anadolu	1736-1925	12	0	0	gezilmedi
+	antalya-italyan	Antalya-Konya İtalyan İşgal Bölgesi	anadolu	1736-1925	12	0	0	gezilmedi
+	kizzuwatna	Kizzuwatna Krallığı	anadolu	1281 öncesi	3	0	0	gezilmedi
+	yeni-hitit	Yeni Hitit (Luvi-Arami) Şehir Devletleri (Karkamış, Melid, Hamat, Gurgum, Kummuh, Tabal vb.)	anadolu	1281 öncesi	4	0	0	gezilmedi
+	lidya	Lidya Krallığı	anadolu	1281 öncesi	4	0	0	gezilmedi
+	frigya	Frigya Krallığı (Gordion, Midas)	anadolu	1281 öncesi	3	0	0	gezilmedi
+	urartu	Urartu Krallığı	anadolu	1281 öncesi	5	0	0	gezilmedi
+	bergama	Bergama (Attalos) Krallığı	anadolu	1281 öncesi	5	0	0	gezilmedi
+	bitinya	Bitinya Krallığı	anadolu	1281 öncesi	13	0	0	gezilmedi
+	pontus	Pontus (Mithridates) Krallığı	anadolu	1281 öncesi	5	0	0	gezilmedi
+	kapadokya-krallik	Kapadokya Krallığı	anadolu	1281 öncesi	13	0	0	gezilmedi
+	kommagene	Kommagene Krallığı	anadolu	1281 öncesi	4	0	0	gezilmedi
+	galatya-keltleri	Galatia (Kelt) Tetrarşileri	anadolu	1281 öncesi	6	0	0	gezilmedi
+	tigran-imp	Büyük Tigran'ın İmparatorluğu	anadolu	1281 öncesi	4	0	0	gezilmedi
+	hayasa-azzi	Hayaşa-Azzi Konfederasyonu	anadolu	1281 öncesi	4	0	0	gezilmedi
+	hitit	Hitit Krallığı ve İmparatorluğu (Hatti)	anadolu	1281 öncesi	11	0	0	gezilmedi
+	sofene	Sofene (Tsopk) Krallığı	anadolu	1281 öncesi	4	0	0	gezilmedi
+	likya-birligi	Likya Birligi (Roma himayesinde)	anadolu	1281 öncesi	4	0	0	gezilmedi
+	karya-hekatomnid	Karya Hekatomnid Satrap-Hanedanlığı	anadolu	1281 öncesi	7	0	0	gezilmedi
+	sakiz-polis	Sakız (Khios) Şehir Devleti	anadolu	1281 öncesi	4	0	0	gezilmedi
+	midilli-polis	Midilli (Mytilene) Şehir Devleti	anadolu	1281 öncesi	3	0	0	gezilmedi
+	kibris-isaakios	Kıbrıs (İsaakios Dukas Komnenos Hâkimiyeti)	anadolu	1281 öncesi	2	0	0	gezilmedi
+	antigonos-krallik	Antigonos ve Demetrios Krallığı (Antigonos Monophthalmos – Demetrios Poliorketes)	anadolu	1281 öncesi	9	0	0	gezilmedi
+	malatya-ermeni-beyligi	Malatya Ermeni Beyliği (Philaretos ve valileri)	anadolu	1281 öncesi	2	0	0	gezilmedi
+	orta-anadolu-neolitik	Orta Anadolu Aseramik–Seramik Neolitik toplulukları (Konya Ovası, Kapadokya)	anadolu	1281 öncesi	2	0	0	gezilmedi
+	tarsus-emirlik	Tarsus Tuğur Emirliği	anadolu	1281 öncesi	2	0	0	gezilmedi
+	tefrike	Tefrike Pavlikan Devleti	anadolu	1281 öncesi	2	0	0	gezilmedi
+	suud-birinci	I. Suûdî Devleti (Vehhâbî Emirliği)	arabistan	1501-1736	5	0	0	gezilmedi
+	yemen-zeydi	Yemen Zeydî İmamlığı	arabistan	1281-1501	6	0	0	gezilmedi
+	umman	Umman (Ya'rubî / Bû Saîd) Sultanlığı	arabistan	1501-1736	12	0	0	gezilmedi
+	suud-ikinci	II. Suûdî Devleti (Necid Emirliği)	arabistan	1736-1925	8	0	0	gezilmedi
+	suud-ucuncu	III. Suûdî Devleti (Necid ve Hicaz Sultanlığı)	arabistan	1736-1925	9	0	0	gezilmedi
+	hail-ibn-ali	Hâil Emirliği (İbn Ali ailesi — Abde/Şemmer)	arabistan	1736-1925	4	0	0	gezilmedi
+	sammar	Şammar (Reşîdî) Emirliği	arabistan	1736-1925	5	0	0	gezilmedi
+	hicaz-kralligi	Hicaz Krallığı (Şerif Hüseyin)	arabistan	1736-1925	8	0	0	gezilmedi
+	usfuri	Usfûrîler (Benî Usfûr)	arabistan	1281-1501	4	0	0	gezilmedi
+	cebri	Cebrîler (Benî Cebr)	arabistan	1281-1501	5	0	0	gezilmedi
+	nebhani	Nebhânîler (Uman)	arabistan	1281-1501	3	0	0	gezilmedi
+	benihalid	Benî Hâlid Emirliği (Lahsa)	arabistan	1501-1736	7	0	0	gezilmedi
+	aiz	Âiz Emirliği (Ebhâ / Asîr)	arabistan	1736-1925	5	0	0	gezilmedi
+	kuveyt	Kuveyt (Sabah Şeyhliği)	arabistan	1736-1925	9	0	0	gezilmedi
+	bahreyn	Bahreyn (Âl Halîfe Şeyhliği)	arabistan	1736-1925	9	0	0	gezilmedi
+	katar	Katar (Âl Sânî Şeyhliği)	arabistan	1736-1925	8	0	0	gezilmedi
+	irak-kralligi	Irak Krallığı (Faysal I, İngiliz Mandası)	arabistan	1736-1925	13	0	0	gezilmedi
+	suriye-lubnan-mandasi	Fransız Suriye-Lübnan Manda İdaresi	arabistan	1736-1925	5	0	0	gezilmedi
+	filistin-mandasi	İngiliz Filistin Mandası	arabistan	1736-1925	9	0	0	gezilmedi
+	urdun-emirligi	Şarkî Ürdün Emirliği (Abdullah bin Hüseyin)	arabistan	1736-1925	5	0	0	gezilmedi
+	kesiri-sultanligi	Kesîrî Sultanlığı (Hadramut iç kesimi)	arabistan	1281-1501	9	0	0	gezilmedi
+	kuayti-sultanligi	Kuaytî Sultanlığı (Şihr-Mükellâ, Hadramut kıyısı)	arabistan	1736-1925	8	0	0	gezilmedi
+	mekke-serifligi	Mekke Şerifliği	arabistan	1281-1501	5	0	0	gezilmedi
+	sani-emirligi	Âl-i Sânî Emirliği (Katar)	arabistan	1736-1925	7	0	0	gezilmedi
+	sabah-emirligi	Sabah Emirliği (Kuveyt)	arabistan	1736-1925	4	0	0	gezilmedi
+	lubnan-emirligi	Lübnan Emirliği (Ma'noğulları · Şihaboğulları)	arabistan	1501-1736	15	0	0	gezilmedi
+	cebel-i-lubnan-mutasarrifligi	Cebel-i Lübnan Mutasarrıflığı	arabistan	1736-1925	11	0	0	gezilmedi
+	harfusogullari	Harfûşoğulları (Baalbek Emirliği)	arabistan	1501-1736	10	0	0	gezilmedi
+	suriye-arap-kralligi	Suriye Arap Krallığı (Faysal)	arabistan	1736-1925	4	0	0	gezilmedi
+	tahiri	Tâhirîler (Yemen)	arabistan	1281-1501	6	0	0	gezilmedi
+	suudi-arabistan	Suudi Arabistan Krallığı	arabistan	1925-bugün	7	0	0	gezilmedi
+	karmati	Bahreyn Karmatî Devleti	arabistan	1281 öncesi	15	0	0	gezilmedi
+	uyuni	Uyûnîler	arabistan	1281 öncesi	7	0	0	gezilmedi
+	suleyhi	Suleyhîler	arabistan	1281 öncesi	13	0	0	gezilmedi
+	zureyi	Zürey‘îler	arabistan	1281 öncesi	8	0	0	gezilmedi
+	necahi	Necâhîler (Benî Necâh)	arabistan	1281 öncesi	12	0	0	gezilmedi
+	hamdani-yemen	Yemen Hemdânîleri (San‘a)	arabistan	1281 öncesi	10	0	0	gezilmedi
+	benu-mehdi-zebid	Mehdîler (Benî Mehdî, Zebîd)	arabistan	1281 öncesi	6	0	0	gezilmedi
+	resuli	Resûlîler	arabistan	1281-1501	11	0	0	gezilmedi
+	medine-emirligi	Medine Emirliği (Hüseynî emîrler)	arabistan	1281-1501	11	0	0	gezilmedi
+	hulefa-yi-rasidin	Hulefâ-yi Râşidîn Devri (Medine Hilâfeti)	arabistan	1281 öncesi	14	0	0	gezilmedi
+	ziyadi	Ziyâdîler (Yemen Tihâmesi)	arabistan	1281 öncesi	7	0	0	gezilmedi
+	birlesik-arap-devletleri	Birleşik Arap Devletleri (BAC + Yemen Mütevekkilî Krallığı)	arabistan	1925-bugün	3	0	0	gezilmedi
+	aden-kolonisi	Aden Kolonisi	arabistan	1925-bugün	5	0	0	gezilmedi
+	trucial-states	Muahede (Trucial) Sahili Şeyhlikleri	arabistan	1736-1925	4	0	0	gezilmedi
+	umman-ic-imamlik	İç Umman İbâdî İmamlığı	arabistan	1736-1925	4	0	0	gezilmedi
+	eyyubi-yemen	Yemen Eyyûbîleri	arabistan	1281 öncesi	12	0	0	gezilmedi
+	lahic-sultanligi	Abdâlî (Lahic) Sultanlığı	arabistan	1501-1736	5	0	0	gezilmedi
+	ukaydir	Ukaydirîler (Yemâme)	arabistan	1281-1501	5	0	0	gezilmedi
+	dilmun	Dilmun	arabistan	1281-1501	1	0	0	gezilmedi
+	himyar	Himyar Krallığı	arabistan	1281 öncesi	7	0	0	gezilmedi
+	saba	Saba Krallığı	arabistan	1281 öncesi	4	0	0	gezilmedi
+	hadramavt	Hadramavt Krallığı	arabistan	1281 öncesi	2	0	0	gezilmedi
+	ma-in	Ma'in Krallığı (Minai)	arabistan	1281 öncesi	0	0	0	maddesi yok
+	kataban	Kataban Krallığı	arabistan	1281 öncesi	0	0	0	maddesi yok
+	kinde	Kinde Krallığı	arabistan	1281 öncesi	5	0	0	gezilmedi
+	medine-devleti	Medine Islam Devleti (Hz. Muhammed donemi)	arabistan	1281 öncesi	7	0	0	gezilmedi
+	zubeyri	Abdullah b. Zubeyr Hilafeti (Mekke)	arabistan	1281 öncesi	6	0	0	gezilmedi
+	uman-ibadi	Uman Ibadi Imamligi (I. imamlik)	arabistan	1281-1501	7	0	0	gezilmedi
+	yufiri	Yu'firiler (Yemen)	arabistan	1281 öncesi	7	0	0	gezilmedi
+	irak-cumhuriyeti	Irak Cumhuriyeti (14 Temmuz 1958'den)	arabistan	1925-bugün	18	0	0	gezilmedi
+	arap-birligi-irak-urdun	Arap Birliği (Irak-Ürdün Federasyonu)	arabistan	1925-bugün	4	0	0	gezilmedi
+	urdun-hasimi-krallik	Ürdün Haşimî Krallığı (Şarkî Ürdün Haşimî Krallığı → 1950 Ürdün)	arabistan	1925-bugün	4	0	0	gezilmedi
+	guney-arabistan-federasyonu	Güney Arabistan Federasyonu	arabistan	1925-bugün	3	0	0	gezilmedi
+	guney-yemen	Güney Yemen (Halk Cumhuriyeti)	arabistan	1925-bugün	9	0	0	gezilmedi
+	yemen-cumhuriyeti	Yemen Cumhuriyeti	arabistan	1925-bugün	10	0	0	gezilmedi
+	birlesik-arap-emirlikleri	Birleşik Arap Emirlikleri	arabistan	1925-bugün	5	0	0	gezilmedi
+	mahra-sultanligi	Mahra Sultanlığı (Kışn ve Sokotra, İngiliz himayesi)	arabistan	1501-1736	5	0	0	gezilmedi
+	yemen-arap-cumhuriyeti	Yemen Arap Cumhuriyeti (Kuzey Yemen)	arabistan	1925-bugün	9	0	0	gezilmedi
+	idrisi-asir	Idrisi Asir Emirliği	arabistan	1736-1925	8	0	0	gezilmedi
+	ebuzabi-seyhligi	Ebûzabî Şeyhliği (Benî Yâs, Âl-i Bû Felâh)	arabistan	1736-1925	5	0	0	gezilmedi
+	mekke-kureys	Mekke Kureyş Şehir Yönetimi	arabistan	1281 öncesi	2	0	0	gezilmedi
+	yemame-museylime	Yemâme (Müseylime / Benî Hanîfe)	arabistan	1281 öncesi	2	0	0	gezilmedi
+	esved-ansi-yemen	Esved el-Ansî Yemen Yönetimi	arabistan	1281 öncesi	2	0	0	gezilmedi
+	abna-yemen	Ebnâ (Sasani Yemen Valiliği)	arabistan	1281 öncesi	2	0	0	gezilmedi
+	nebhani-umman	Nebhânîler (Umman Meliklikleri)	arabistan	1281-1501	2	0	0	gezilmedi
+	bizans	Bizans (Doğu Roma) İmparatorluğu	balkanlar	1281-1501	15	0	0	gezilmedi
+	sirbistan-nemanjic	Sırbistan Krallığı (Nemanjić Hanedanı)	balkanlar	1281-1501	8	0	0	gezilmedi
+	sirp-despotlugu	Sırp Despotluğu	balkanlar	1281-1501	5	0	0	gezilmedi
+	bulgar-carligi	İkinci Bulgar İmparatorluğu	balkanlar	1281-1501	6	0	0	gezilmedi
+	bosna-kralligi	Bosna Krallığı	balkanlar	1281-1501	6	0	0	gezilmedi
+	arnavutluk-iskenderbey	Arnavutluk (Kastriota Direnişi)	balkanlar	1281-1501	13	0	0	gezilmedi
+	eflak	Eflak Voyvodalığı (Wallachia)	balkanlar	1281-1501	5	0	0	gezilmedi
+	bogdan	Boğdan Voyvodalığı (Moldavia)	balkanlar	1281-1501	6	0	0	gezilmedi
+	dobruca-despotlugu	Dobruca Prensliği (Dobrotiç Devleti)	balkanlar	1281-1501	3	0	0	gezilmedi
+	mora-despotlugu	Mora Despotluğu	balkanlar	1281-1501	8	0	0	gezilmedi
+	atina-dukaligi	Atina Dukalığı	balkanlar	1281-1501	11	0	0	gezilmedi
+	katalan	Katalan Dukalığı (Atina-Neopatras Kumpanyası)	balkanlar	1281-1501	5	0	0	gezilmedi
+	naksa-dukaligi	Naxos (Nakşa) Dukalığı	balkanlar	1281-1501	5	0	0	gezilmedi
+	rodos-sovalyeleri	Rodos (Saint Jean/Malta Şövalyeleri)	balkanlar	1281-1501	7	0	0	gezilmedi
+	sirbistan-prensligi	Sırbistan Prensliği	balkanlar	1736-1925	5	0	0	gezilmedi
+	yunanistan	Yunanistan Krallığı	balkanlar	1736-1925	15	0	0	gezilmedi
+	karadag	Karadağ (Montenegro)	balkanlar	1501-1736	8	0	0	gezilmedi
+	bulgaristan-prensligi	Bulgaristan Prensliği	balkanlar	1736-1925	12	0	0	gezilmedi
+	romanya	Romanya	balkanlar	1736-1925	4	0	0	gezilmedi
+	bosna-isgal	Bosna-Hersek (Avusturya İşgali)	balkanlar	1736-1925	8	0	0	gezilmedi
+	girit-devleti	Girit Devleti (Özerk)	balkanlar	1736-1925	10	0	0	gezilmedi
+	oniki-ada-italyan	İtalya'nın Oniki Ada İşgali	balkanlar	1736-1925	6	0	0	gezilmedi
+	itilaf-isgal-kuvvetleri	İtilaf Devletleri ortak işgali (İngiltere/Fransa/İtalya)	balkanlar	1736-1925	3	0	0	gezilmedi
+	sarki-rumeli	Şarkî Rumeli Vilayeti (Özerk)	balkanlar	1736-1925	5	0	0	gezilmedi
+	garbi-trakya	Garbî Trakya Hükûmet-i Müstakillesi	balkanlar	1736-1925	6	0	0	gezilmedi
+	bulgaristan-kralligi	Bulgaristan Krallığı (Çarlık)	balkanlar	1736-1925	4	0	0	gezilmedi
+	sirbistan-kralligi	Sırbistan Krallığı	balkanlar	1736-1925	10	0	0	gezilmedi
+	romanya-kralligi	Romanya Krallığı	balkanlar	1736-1925	7	0	0	gezilmedi
+	arnavutluk-bagimsiz	Arnavutluk Krallığı (Bağımsız Devlet: Prenslik → Cumhuriyet 1925 → Krallık 1928)	balkanlar	1736-1925	4	0	0	gezilmedi
+	fetret-suleyman	Emîr Süleyman Çelebi Saltanatı (Rumeli)	balkanlar	1281-1501	7	0	0	gezilmedi
+	fetret-musa	Musa Çelebi Saltanatı (Rumeli)	balkanlar	1281-1501	4	0	0	gezilmedi
+	dubrovnik	Dubrovnik (Ragusa) Cumhuriyeti	balkanlar	1281-1501	5	0	0	gezilmedi
+	hersek	Hersek (Kosača Dukalığı)	balkanlar	1281-1501	4	0	0	gezilmedi
+	zeta	Zeta Prensliği (Balšić / Crnojević)	balkanlar	1281-1501	6	0	0	gezilmedi
+	shs-devleti	Slovenler, Hırvatlar ve Sırplar Devleti (Država SHS)	balkanlar	1736-1925	2	0	0	gezilmedi
+	yugoslavya	Sırp-Hırvat-Sloven Krallığı (SHS)	balkanlar	1736-1925	8	0	0	gezilmedi
+	topia	Topia (Thopia) Beyliği	balkanlar	1281-1501	4	0	0	gezilmedi
+	dukagin	Dukagin (Dukagjini) Prensliği	balkanlar	1281-1501	5	0	0	gezilmedi
+	arvanid-sancagi	Arvanid Sancağı (Arnavut-ili)	balkanlar	1281-1501	10	0	0	gezilmedi
+	crnojevic-zetasi	Crnojević Zetası	balkanlar	1281-1501	6	0	0	gezilmedi
+	dejanovic-prensligi	Dejanović Prensliği (Kostadin-ili)	balkanlar	1281-1501	5	0	0	gezilmedi
+	sirbistan-eyaleti	Osmanlı Sırbistan'ı (Doğrudan İdare Dönemi)	balkanlar	1281-1501	4	0	0	gezilmedi
+	bosna-eyaleti	Osmanlı Bosna'sı (sancak → 1580 eyalet → 1866 vilâyet)	balkanlar	1281-1501	5	0	0	gezilmedi
+	iskodra-pasaligi	İşkodra Paşalığı (Buşatlılar)	balkanlar	1736-1925	9	0	0	gezilmedi
+	arnavutluk-osmanli	Osmanlı Arnavutluğu (İşkodra/Yanya/Manastır/Kosova sancak ve vilâyetleri)	balkanlar	1501-1736	10	0	0	gezilmedi
+	epir-despotlugu	Epir (Yanya) Despotluğu — Tocco dönemi dâhil	balkanlar	1281-1501	9	0	0	gezilmedi
+	vidin-carligi	Vidin Çarlığı (İvan Sracimir)	balkanlar	1281-1501	4	0	0	gezilmedi
+	hirvatistan-bagimsiz	Bağımsız Hırvat Devleti (NDH)	balkanlar	1925-bugün	4	0	0	gezilmedi
+	arnavutluk-halk-cumhuriyeti	Arnavutluk (Komünist Yönetim → Halk Cumhuriyeti)	balkanlar	1925-bugün	10	0	0	gezilmedi
+	latin-imparatorlugu	Latin İstanbul İmparatorluğu	balkanlar	1281 öncesi	14	0	0	gezilmedi
+	ahaya-prinkepsligi	Ahaya (Mora) Prinkepsliği	balkanlar	1281-1501	5	0	0	gezilmedi
+	selanik-kralligi	Latin Selânik Krallığı	balkanlar	1281 öncesi	6	0	0	gezilmedi
+	selanik-imparatorlugu	Selânik İmparatorluğu (Komnenos Dukas kolu)	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	birinci-bulgar	Birinci Bulgar Devleti (Tuna Bulgar Devleti; Samuil dönemi)	balkanlar	1281 öncesi	15	0	0	gezilmedi
+	duklja	Duklja (Zeta) Prensliği/Krallığı	balkanlar	1281 öncesi	10	0	0	gezilmedi
+	hirvatistan-kralligi	Hırvatistan Krallığı	balkanlar	1281 öncesi	9	0	0	gezilmedi
+	romanya-halk	Romanya Halk Cumhuriyeti → Sosyalist Cumhuriyeti (1965)	balkanlar	1925-bugün	9	0	0	gezilmedi
+	romanya-cumhuriyeti	Romanya	balkanlar	1925-bugün	9	0	0	gezilmedi
+	bulgaristan-halk	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	balkanlar	1925-bugün	8	0	0	gezilmedi
+	bulgaristan-cumhuriyeti	Bulgaristan Cumhuriyeti	balkanlar	1925-bugün	10	0	0	gezilmedi
+	arnavutluk-cumhuriyeti	Arnavutluk Cumhuriyeti	balkanlar	1925-bugün	14	0	0	gezilmedi
+	yunanistan-gecici-demokratik-hukumet	Yunanistan Geçici Demokratik Hükûmeti (Markos, iç savaş)	balkanlar	1925-bugün	6	0	0	gezilmedi
+	yunanistan-cumhuriyeti	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	balkanlar	1925-bugün	9	0	0	gezilmedi
+	yugoslavya-federal	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	balkanlar	1925-bugün	4	0	0	gezilmedi
+	yugoslavya-federal-cumhuriyeti	Yugoslavya Federal Cumhuriyeti (Sırbistan ve Karadağ)	balkanlar	1925-bugün	14	0	0	gezilmedi
+	slovenya	Slovenya Cumhuriyeti	balkanlar	1925-bugün	14	0	0	gezilmedi
+	hirvatistan	Hırvatistan Cumhuriyeti	balkanlar	1925-bugün	14	0	0	gezilmedi
+	sirp-krajina-cumhuriyeti	Sırp Krajina Cumhuriyeti (RSK; fiilî)	balkanlar	1925-bugün	12	0	0	gezilmedi
+	dogu-slavonya-untaes	Doğu Slavonya, Baranya ve Batı Sirmiyum (BM Geçici İdaresi, UNTAES)	balkanlar	1925-bugün	6	0	0	gezilmedi
+	bosna-hersek	Bosna-Hersek Cumhuriyeti / Bosna-Hersek	balkanlar	1925-bugün	4	0	0	gezilmedi
+	bosna-sirp-cumhuriyeti	Sırp Cumhuriyeti (Republika Srpska)	balkanlar	1925-bugün	8	0	0	gezilmedi
+	herzeg-bosna	Herzeg-Bosna (Hırvat Topluluğu 1991 → Hırvat Cumhuriyeti 1993-08-28)	balkanlar	1925-bugün	8	0	0	gezilmedi
+	makedonya	Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya)	balkanlar	1925-bugün	13	0	0	gezilmedi
+	kosova-golge-cumhuriyeti	Kosova Cumhuriyeti (gölge devlet, Rugova)	balkanlar	1925-bugün	5	0	0	gezilmedi
+	unmik-kosova	Kosova (BM UNMIK idaresi)	balkanlar	1925-bugün	10	0	0	gezilmedi
+	fiume-serbest-devleti	Fiume Serbest Devleti	balkanlar	1736-1925	7	0	0	gezilmedi
+	carnaro-naiplik	Carnaro İtalyan Naipliği (D'Annunzio)	balkanlar	1736-1925	4	0	0	gezilmedi
+	raska-buyuk-prensligi	Raşka Büyük Prensliği (Vukanoviç)	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	prilep-mrnjavcevic	Prilep Krallığı (Mrnjavčević / Kral Marko)	balkanlar	1281-1501	3	0	0	gezilmedi
+	kosova-brankovic	Brankoviç Toprakları (Kosova)	balkanlar	1281-1501	2	0	0	gezilmedi
+	kefalonya-palatin	Kefalonya-Zakintos Palatin Kontluğu (Orsini→Tocco)	balkanlar	1281-1501	9	0	0	gezilmedi
+	euboea-negroponte	Negroponte (Eğriboz) — Venedik Krallığı	balkanlar	1281-1501	4	0	0	gezilmedi
+	gattilusio	Gattilusio Lordluğu (Midilli, Limni, Taşoz, Enez)	balkanlar	1281-1501	5	0	0	gezilmedi
+	sakiz-maona	Sakız Maona'sı (Giustiniani)	balkanlar	1281-1501	8	0	0	gezilmedi
+	galata-pera	Galata (Pera) Ceneviz Kolonisi	balkanlar	1281-1501	4	0	0	gezilmedi
+	girit-venedik	Girit (Candia) Krallığı - Venedik	balkanlar	1281-1501	11	0	0	gezilmedi
+	samos-prensligi	Samos Prensliği	balkanlar	1736-1925	4	0	0	gezilmedi
+	septinsular	Yedi Ada Cumhuriyeti	balkanlar	1736-1925	7	0	0	gezilmedi
+	birlesik-iyon-adalari	Birleşik Iyon Adaları Devleti	balkanlar	1736-1925	4	0	0	gezilmedi
+	sirp-voyvodaligi	Sırp Voyvodalığı ve Tamiş Banatı	balkanlar	1736-1925	4	0	0	gezilmedi
+	karniola-dukaligi	Karniola Dükalığı	balkanlar	1281-1501	8	0	0	gezilmedi
+	sirbistan-nedic	Sırbistan Millî Kurtuluş Hükûmeti (Nedić)	balkanlar	1925-bugün	5	0	0	gezilmedi
+	italyan-karadag	Karadağ İtalyan Valiliği	balkanlar	1925-bugün	4	0	0	gezilmedi
+	ljubljana-ili	Ljubljana İli (İtalyan)	balkanlar	1925-bugün	4	0	0	gezilmedi
+	arnavutluk-italyan-koruma	Arnavutluk (İtalyan Şahsî Birliği 1939-43)	balkanlar	1925-bugün	11	0	0	gezilmedi
+	minos	Minos (Minos Saray) Uygarlığı	balkanlar	1281 öncesi	5	0	0	gezilmedi
+	miken	Miken (Mykene) Saray Devletleri	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	sparta	Sparta (Lakedaimon)	balkanlar	1281 öncesi	6	0	0	gezilmedi
+	korint	Korint	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	delos-birligi	Delos (Atina Deniz) Birliği	balkanlar	1281 öncesi	6	0	0	gezilmedi
+	peloponnes-birligi	Peloponnes Birliği	balkanlar	1281 öncesi	12	0	0	gezilmedi
+	ikinci-atina-birligi	İkinci Atina Birliği	balkanlar	1281 öncesi	8	0	0	gezilmedi
+	korint-birligi	Korint (Hellen) Birliği	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	akhaia-birligi	Akhaia Birliği	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	aitolia-birligi	Aitolia Birliği	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	epir	Epir (Molossia) Krallığı	balkanlar	1281 öncesi	5	0	0	gezilmedi
+	lizimakhos	Lizimakhos (Trakya) Krallığı	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	odris	Odris (Trakya) Krallığı	balkanlar	1281 öncesi	12	0	0	gezilmedi
+	dakya	Dakya (Burebista-Decebalus) Krallığı	balkanlar	1281 öncesi	6	0	0	gezilmedi
+	gepid	Gepid Krallığı	balkanlar	1281 öncesi	8	0	0	gezilmedi
+	antigonid-makedonya	Antigonid Makedonya Krallığı	balkanlar	1281 öncesi	6	0	0	gezilmedi
+	boiotia-birligi	Boiotia (Teb) Birliği	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	atina-demokrasisi	Atina (bagimsiz demokratik polis)	balkanlar	1281 öncesi	7	0	0	gezilmedi
+	makedonya-krallik	Makedonya Krallığı (Argead-Antigonid)	balkanlar	1281 öncesi	7	0	0	gezilmedi
+	alman-isgali-karadag	Alman İşgali Altındaki Karadağ	balkanlar	1925-bugün	7	0	0	gezilmedi
+	ozak	Adriyatik Kıyı Harekât Bölgesi (OZAK)	balkanlar	1925-bugün	6	0	0	gezilmedi
+	arnavutluk-alman-himayesi	Arnavutluk (Alman İşgali ve Bağımsız Arnavutluk Krallığı 1943-44)	balkanlar	1925-bugün	4	0	0	gezilmedi
+	byzantion-polis	Byzantion Şehir Devleti	balkanlar	1281 öncesi	5	0	0	gezilmedi
+	rodos-polis	Rodos Şehir Devleti	balkanlar	1281 öncesi	6	0	0	gezilmedi
+	odessos-polis	Odessos (Varna) Şehir Devleti	balkanlar	1281 öncesi	4	0	0	gezilmedi
+	girit-emirligi	Girit Emirliği (Ebû Hafs Hânedanı)	balkanlar	1281 öncesi	2	0	0	gezilmedi
+	makedon-merisleri	Makedon Merisleri (Dört Makedon Cumhuriyeti)	balkanlar	1281 öncesi	2	0	0	gezilmedi
+	lepenski-vir-trapez	Lepenski Vir — trapez yapılı Mezolitik-Neolitik geçiş evresi	balkanlar	1281 öncesi	2	0	0	gezilmedi
+	lepenski-vir-kultur	Lepenski Vir (Proto-LV → Mezolitik-Neolitik geçiş → Erken Neolitik, Demir Kapılar)	balkanlar	1281 öncesi	2	0	0	gezilmedi
+	vinca-kultur	Vinča Kültürü (Belo Brdo dizisi)	balkanlar	1281 öncesi	2	0	0	gezilmedi
+	veligosti-damala-baronluk	Veligosti-Damala Baronluğu	balkanlar	1281-1501	2	0	0	gezilmedi
+	chalandritsa-baronluk	Chalandritsa Baronluğu	balkanlar	1281-1501	2	0	0	gezilmedi
+	delmatai-federasyon	Delmatai (Dalmatlar) Federasyonu	balkanlar	1281 öncesi	2	0	0	gezilmedi
+	hirvat-dukalik	Hırvat Dükalığı (Dalmaçya, Trpimirović öncesi ve Trpimirović)	balkanlar	1281 öncesi	5	0	0	gezilmedi
+	futa-callon	Futa Callon İmamlığı	bati-afrika	1736-1925	6	0	0	gezilmedi
+	futa-toro	Futa Toro Almamiliği	bati-afrika	1736-1925	4	0	0	gezilmedi
+	colof	Colof (Jolof) İmparatorluğu	bati-afrika	1281-1501	4	0	0	gezilmedi
+	kayor	Kayor (Cayor) Krallığı	bati-afrika	1501-1736	4	0	0	gezilmedi
+	valo	Valo (Waalo) Krallığı	bati-afrika	1281-1501	4	0	0	gezilmedi
+	sine-salum	Sine ve Salum Krallıkları (Serer)	bati-afrika	1281-1501	4	0	0	gezilmedi
+	bundu	Bundu Emirliği	bati-afrika	1501-1736	6	0	0	gezilmedi
+	moritanya-emirlikleri	Moritanya Emirlikleri (Trarza · Brakna · Tagant · Adrar)	bati-afrika	1501-1736	13	0	0	gezilmedi
+	berabis	Berâbîş Kabile Konfederasyonu	bati-afrika	1501-1736	2	0	0	gezilmedi
+	gambiya-mandinka	Gambiya Mandinka Devletçikleri (Niumi · Kombo · Vuli)	bati-afrika	1281-1501	5	0	0	gezilmedi
+	vasulu	Vâsûlû Devleti (Samori Ture)	bati-afrika	1736-1925	9	0	0	gezilmedi
+	solima-yalunka	Solima Yalunka Krallığı	bati-afrika	1501-1736	4	0	0	gezilmedi
+	bambara	Bambara Krallıkları (Segu ve Kaarta)	bati-afrika	1501-1736	4	0	0	gezilmedi
+	kenedugu	Kenedugu Krallığı (Sikasso)	bati-afrika	1501-1736	4	0	0	gezilmedi
+	mossi-vagadugu	Mossi Krallığı (Vagadugu)	bati-afrika	1281-1501	4	0	0	gezilmedi
+	yatenga	Yatenga Krallığı	bati-afrika	1501-1736	10	0	0	gezilmedi
+	gurma	Gurma Krallığı	bati-afrika	1281-1501	3	0	0	gezilmedi
+	liptako	Liptako Emirliği (Dori)	bati-afrika	1736-1925	4	0	0	gezilmedi
+	zerma	Zerma (Djerma) Devletçikleri	bati-afrika	1281-1501	3	0	0	gezilmedi
+	kong-vattara	Kong Devleti (Vattara)	bati-afrika	1501-1736	8	0	0	gezilmedi
+	gyaaman	Gyaaman Krallığı	bati-afrika	1501-1736	4	0	0	gezilmedi
+	buna	Buna Krallığı (Kulango)	bati-afrika	1501-1736	3	0	0	gezilmedi
+	gonja	Gonja Krallığı	bati-afrika	1501-1736	5	0	0	gezilmedi
+	dagbon	Dagbon Krallığı (Dagomba)	bati-afrika	1281-1501	7	0	0	gezilmedi
+	eve-notse	Eve (Ewe) Notse Birliği	bati-afrika	1281-1501	3	0	0	gezilmedi
+	borgu	Borgu Bariba Krallıkları (Nikki · Busa)	bati-afrika	1281-1501	4	0	0	gezilmedi
+	ibadan	İbadan Devleti	bati-afrika	1736-1925	4	0	0	gezilmedi
+	aro-konfederasyonu	Aro Konfederasyonu	bati-afrika	1501-1736	4	0	0	gezilmedi
+	nijer-deltasi	Nijer Deltası Şehir Devletleri (Kalabar · Bonny)	bati-afrika	1281-1501	4	0	0	gezilmedi
+	jukun-kvararafa	Kvararafa (Jukun) Krallığı	bati-afrika	1281-1501	4	0	0	gezilmedi
+	tiv	Tiv Halkı	bati-afrika	1281-1501	3	0	0	gezilmedi
+	birom-plato	Jos Platosu Halkları (Birom · Jarava)	bati-afrika	1281-1501	2	0	0	gezilmedi
+	damagaram	Damagaram Sultanlığı (Zinder)	bati-afrika	1501-1736	7	0	0	gezilmedi
+	adar	Adar Hausa Sahası (Tahoua · Konni · Madaova)	bati-afrika	1281-1501	3	0	0	gezilmedi
+	tuareg-air	Aïr Tuareg Sultanlığı (Kel Ayr)	bati-afrika	1281-1501	5	0	0	gezilmedi
+	tuareg-adag	Kel Adag Tuareg Konfederasyonu (Adrar des Ifoghas)	bati-afrika	1281-1501	3	0	0	gezilmedi
+	tuareg-ivellemmedan	İvellemmedan Tuareg Konfederasyonu	bati-afrika	1281-1501	5	0	0	gezilmedi
+	liberya	Liberya Cumhuriyeti	bati-afrika	1736-1925	9	0	0	gezilmedi
+	dan-guro	Dan · Guro · Bete Halkları (Fildişi orman kuşağı)	bati-afrika	1281-1501	2	0	0	gezilmedi
+	kru-grebo	Kru ve Grebo Halkları	bati-afrika	1281-1501	3	0	0	gezilmedi
+	bate	Baté Mandinka Devleti (Kankan)	bati-afrika	1501-1736	3	0	0	gezilmedi
+	mali-imparatorlugu	Mali İmparatorluğu	bati-afrika	1281-1501	4	0	0	gezilmedi
+	songhay-imparatorlugu	Songhay İmparatorluğu	bati-afrika	1281-1501	5	0	0	gezilmedi
+	hausa-sehir-devletleri	Hausa Şehir Devletleri	bati-afrika	1281-1501	6	0	0	gezilmedi
+	sokoto	Sokoto Halifeliği	bati-afrika	1736-1925	11	0	0	gezilmedi
+	asanti	Aşanti İmparatorluğu	bati-afrika	1501-1736	7	0	0	gezilmedi
+	dahomey	Dahomey Krallığı	bati-afrika	1501-1736	9	0	0	gezilmedi
+	benin-kralligi	Benin Krallığı (Nijerya)	bati-afrika	1281-1501	4	0	0	gezilmedi
+	oyo-imparatorlugu	Oyo İmparatorluğu (Yoruba)	bati-afrika	1281-1501	4	0	0	gezilmedi
+	massina	Masina Halifeliği (Hamdullahi)	bati-afrika	1736-1925	4	0	0	gezilmedi
+	tekrur	Toucouleur Devleti (Umarî / Segu Tukulor)	bati-afrika	1736-1925	7	0	0	gezilmedi
+	agadez-sultanligi	Agadez (Aïr) Sultanlığı — Tuareg	bati-afrika	1281-1501	10	0	0	gezilmedi
+	arma	Arma Paşalığı (Tinbüktü)	bati-afrika	1736-1925	2	0	0	gezilmedi
+	ingiliz-nijerya	İngiliz Nijeryası (Lagos Kolonisi → Nijerya Kolonisi ve Protektorası)	bati-afrika	1736-1925	4	0	0	gezilmedi
+	fransiz-bati-afrika	Fransız Batı Afrikası (AOF)	bati-afrika	1736-1925	8	0	0	gezilmedi
+	ingiliz-altin-kiyisi	İngiliz Altın Kıyısı (Gold Coast Kolonisi)	bati-afrika	1736-1925	4	0	0	gezilmedi
+	ingiliz-siyera-leon	İngiliz Sierra Leone'si (Koloni ve Protektora)	bati-afrika	1736-1925	8	0	0	gezilmedi
+	portekiz-gine	Portekiz Ginesi	bati-afrika	1736-1925	9	0	0	gezilmedi
+	gane	Gāne (Gana) Devleti	bati-afrika	1281 öncesi	3	0	0	gezilmedi
+	susu-kralligi	Susu (Sosso) Krallığı	bati-afrika	1281 öncesi	4	0	0	gezilmedi
+	tekrur-kralligi	Tekrûr Krallığı (Senegal vadisi)	bati-afrika	1281-1501	3	0	0	gezilmedi
+	kevkev	Kevkev (Gao) Krallığı — Songay Zâ Hânedanı	bati-afrika	1281-1501	3	0	0	gezilmedi
+	fransiz-birligi	Fransız Birliği (Union française)	bati-afrika	1925-bugün	5	0	0	gezilmedi
+	gana	Gana (Dominyon; Cumhuriyet 1960-07-01)	bati-afrika	1925-bugün	7	0	0	gezilmedi
+	ingiliz-togoland	İngiliz Togolandı (Mandat/Vesayet)	bati-afrika	1736-1925	5	0	0	gezilmedi
+	fransiz-togo	Fransız Togosu (Mandat → Vesayet)	bati-afrika	1736-1925	4	0	0	gezilmedi
+	togo	Togo Cumhuriyeti	bati-afrika	1925-bugün	5	0	0	gezilmedi
+	gine	Gine Cumhuriyeti	bati-afrika	1925-bugün	6	0	0	gezilmedi
+	mali-federasyonu	Mali Federasyonu (Senegal + Sudan Cumhuriyeti)	bati-afrika	1925-bugün	6	0	0	gezilmedi
+	senegal	Senegal Cumhuriyeti	bati-afrika	1925-bugün	6	0	0	gezilmedi
+	mali	Mali Cumhuriyeti	bati-afrika	1925-bugün	4	0	0	gezilmedi
+	senegambiya	Senegambiya Konfederasyonu	bati-afrika	1925-bugün	5	0	0	gezilmedi
+	ingiliz-gambiya	Gambiya Kolonisi ve Himayesi	bati-afrika	1736-1925	9	0	0	gezilmedi
+	gambiya	Gambiya	bati-afrika	1925-bugün	6	0	0	gezilmedi
+	moritanya	Moritanya İslam Cumhuriyeti	bati-afrika	1925-bugün	5	0	0	gezilmedi
+	siyera-leon	Sierra Leone	bati-afrika	1925-bugün	7	0	0	gezilmedi
+	fildisi-sahili	Fildişi Sahili Cumhuriyeti	bati-afrika	1925-bugün	4	0	0	gezilmedi
+	dahomey-benin	Dahomey Cumhuriyeti (1975-11-30'dan Benin)	bati-afrika	1925-bugün	7	0	0	gezilmedi
+	yukari-volta-burkina	Yukarı Volta (1984-08-04'ten Burkina Faso)	bati-afrika	1925-bugün	7	0	0	gezilmedi
+	nijer	Nijer Cumhuriyeti	bati-afrika	1925-bugün	8	0	0	gezilmedi
+	nijerya	Nijerya Federasyonu (Cumhuriyet 1963-10-01)	bati-afrika	1925-bugün	13	0	0	gezilmedi
+	biafra	Biafra Cumhuriyeti	bati-afrika	1925-bugün	5	0	0	gezilmedi
+	yesilburun	Yeşilburun Cumhuriyeti	bati-afrika	1925-bugün	6	0	0	gezilmedi
+	gine-bissau	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	bati-afrika	1925-bugün	5	0	0	gezilmedi
+	alman-togo	Alman Togolandı	bati-afrika	1736-1925	6	0	0	gezilmedi
+	gambiya-kolonisi	İngiliz Gambiyası	bati-afrika	1736-1925	4	0	0	gezilmedi
+	kaabu	Kaabu (Gabu) İmparatorluğu	bati-afrika	1501-1736	2	0	0	gezilmedi
+	denyanke	Denyanke (Denianke) Krallığı — Futa Toro	bati-afrika	1501-1736	8	0	0	gezilmedi
+	nri	Nri Krallığı (İgbo)	bati-afrika	1281-1501	8	0	0	gezilmedi
+	akwamu	Akwamu Devleti	bati-afrika	1501-1736	4	0	0	gezilmedi
+	fante	Fante Konfederasyonu	bati-afrika	1736-1925	7	0	0	gezilmedi
+	dendi	Dendi Krallığı	bati-afrika	1501-1736	5	0	0	gezilmedi
+	kebbi	Kebbi Krallığı	bati-afrika	1501-1736	4	0	0	gezilmedi
+	bono-manso	Bono (Bono-Manso / Takyiman) Krallığı	bati-afrika	1281-1501	2	0	0	gezilmedi
+	sahra-sanhaca	Sahra Sanhâceleri / Evdeguşt Emirliği	bati-afrika	1281 öncesi	2	0	0	gezilmedi
+	wagadu-gane-erken	Wagadu (Gāne) — Erken Dönem	bati-afrika	1281 öncesi	2	0	0	gezilmedi
+	kevkev-erken	Kevkev (Gao) — Erken Dönem	bati-afrika	1281 öncesi	2	0	0	gezilmedi
+	tekrur-erken	Tekrûr Krallığı — Erken Dönem	bati-afrika	1281 öncesi	2	0	0	gezilmedi
+	yukari-volta-somurgesi	Yukarı Volta Sömürgesi (Fransız Batı Afrikası, 1919-1932)	bati-afrika	1736-1925	2	0	0	gezilmedi
+	iskocya	İskoçya Krallığı	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	irlanda	İrlanda (Gal Beylikleri ve Krallığı)	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	irlanda-serbest-devlet	İrlanda Serbest Devleti	bati-avrupa	1736-1925	10	0	0	gezilmedi
+	bretanya	Bretanya Dükalığı	bati-avrupa	1281-1501	13	0	0	gezilmedi
+	burgonya	Burgonya Dükalığı	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	belcika	Belçika Krallığı	bati-avrupa	1736-1925	9	0	0	gezilmedi
+	luksemburg	Lüksemburg Büyük Dükalığı	bati-avrupa	1736-1925	10	0	0	gezilmedi
+	luksemburg-hollanda-birligi	Lüksemburg Büyük Dükalığı (Hollanda ile Şahsî Birlik)	bati-avrupa	1736-1925	5	0	0	gezilmedi
+	habsburg-hollandasi	Habsburg Hollandası (On Yedi Eyalet)	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	batav-cumhuriyeti	Batav Cumhuriyeti / Holland Krallığı	bati-avrupa	1736-1925	14	0	0	gezilmedi
+	vichy-fransasi	Fransız Devleti (Vichy)	bati-avrupa	1925-bugün	5	0	0	gezilmedi
+	normandiya	Normandiya Dükalığı	bati-avrupa	1281 öncesi	12	0	0	gezilmedi
+	flandre	Flandre Kontluğu	bati-avrupa	1281-1501	15	0	0	gezilmedi
+	toulouse	Toulouse Kontluğu	bati-avrupa	1281 öncesi	9	0	0	gezilmedi
+	arles-kralligi	Burgonya (Arles) Krallığı	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	gwynedd	Gwynedd Krallığı / Galler Prensliği	bati-avrupa	1281-1501	13	0	0	gezilmedi
+	glyndwr-galler	Galler Prensliği (Owain Glyndŵr ayaklanması)	bati-avrupa	1281-1501	3	0	0	gezilmedi
+	irlanda-cumhuriyeti	İrlanda (Éire 1937-12-29 → Cumhuriyet 1949-04-18)	bati-avrupa	1925-bugün	11	0	0	gezilmedi
+	monako	Monako Prensliği	bati-avrupa	1281-1501	5	0	0	gezilmedi
+	man-adasi	Man Adası (Taç Bağımlılığı)	bati-avrupa	1736-1925	8	0	0	gezilmedi
+	kanal-adalari	Kanal Adaları (Jersey ve Guernsey Bailiwick'leri)	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	akitanya-dukaligi	Akitanya (Guyenne) Dükalığı	bati-avrupa	1281-1501	11	0	0	gezilmedi
+	anjou-kontlugu	Anjou Kontluğu	bati-avrupa	1281 öncesi	10	0	0	gezilmedi
+	provence-kontlugu	Provence Kontluğu	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	franche-comte	Burgonya Kontluğu (Franche-Comté)	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	lorraine-dukaligi	Lorraine Dükalığı	bati-avrupa	1281-1501	12	0	0	gezilmedi
+	brabant-dukaligi	Brabant Dükalığı	bati-avrupa	1281-1501	11	0	0	gezilmedi
+	liege-piskoposlugu	Liège Prens-Piskoposluğu	bati-avrupa	1281-1501	10	0	0	gezilmedi
+	man-ve-adalar-krallik	Man ve Adalar Krallığı	bati-avrupa	1281 öncesi	10	0	0	gezilmedi
+	elsass-lothringen	Alsas-Loren İmparatorluk Bölgesi (Reichsland)	bati-avrupa	1736-1925	7	0	0	gezilmedi
+	kilkenny-konfederasyonu	İrlanda Katolik Konfederasyonu (Kilkenny)	bati-avrupa	1501-1736	7	0	0	gezilmedi
+	irlanda-dail-cumhuriyeti	İrlanda Cumhuriyeti (Dáil Éireann)	bati-avrupa	1736-1925	4	0	0	gezilmedi
+	orange-prensligi	Orange Prensliği	bati-avrupa	1281-1501	6	0	0	gezilmedi
+	avignon-venaissin	Avignon-Comtat Venaissin (Papalık eksklavı)	bati-avrupa	1281-1501	5	0	0	gezilmedi
+	foix-kontlugu	Foix Kontluğu	bati-avrupa	1281-1501	8	0	0	gezilmedi
+	utrecht-piskoposlugu	Utrecht Prens-Piskoposluğu (Nedersticht)	bati-avrupa	1281-1501	7	0	0	gezilmedi
+	hainaut-kontlugu	Hainaut Kontluğu	bati-avrupa	1281-1501	10	0	0	gezilmedi
+	frizya-ozgurlugu	Frizya (Friesland) Özgürlüğü	bati-avrupa	1281-1501	4	0	0	gezilmedi
+	deheubarth	Deheubarth Krallığı (Güney Galler)	bati-avrupa	1281 öncesi	9	0	0	gezilmedi
+	powys	Powys Krallığı	bati-avrupa	1281-1501	6	0	0	gezilmedi
+	massalia	Massalia (Marsilya)	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	bati-roma	Batı Roma İmparatorluğu	bati-avrupa	1281 öncesi	4	0	0	gezilmedi
+	galya-imp	Galya İmparatorluğu (Postumus)	bati-avrupa	1281 öncesi	4	0	0	gezilmedi
+	burgund	Burgund Krallığı	bati-avrupa	1281 öncesi	4	0	0	gezilmedi
+	frank	Frank Krallığı/İmparatorluğu (Merovenj-Karolenj)	bati-avrupa	1281 öncesi	9	0	0	gezilmedi
+	bati-francia	Batı Francia	bati-avrupa	1281 öncesi	7	0	0	gezilmedi
+	orta-francia-lotharingia	Lotharingia (II. Lothar Krallığı / Lorraine Dukalığı)	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	wessex	Wessex Krallığı	bati-avrupa	1281 öncesi	5	0	0	gezilmedi
+	mercia	Mercia Krallığı	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	northumbria	Northumbria Krallığı	bati-avrupa	1281 öncesi	8	0	0	gezilmedi
+	jorvik	Jorvik (Viking York) Krallığı	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	strathclyde	Strathclyde (Alt Clut) Krallığı	bati-avrupa	1281 öncesi	4	0	0	gezilmedi
+	dal-riata	Dál Riata Krallığı	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	piktler	Pikt (Fortriu) Krallığı	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	dublin-krallik	Dublin (Norse) Krallığı	bati-avrupa	1281 öncesi	5	0	0	gezilmedi
+	kent-kralligi	Kent Krallığı (Anglosakson)	bati-avrupa	1281 öncesi	6	0	0	gezilmedi
+	sussex-kralligi	Sussex (Güney Sakson) Krallığı	bati-avrupa	1281 öncesi	5	0	0	gezilmedi
+	dogu-anglia	Doğu Anglia Krallığı (Anglosakson)	bati-avrupa	1281 öncesi	4	0	0	gezilmedi
+	danelaw	Danelaw (Guthrum'un Doğu Anglia'sı ve Danimarkalı Bölge)	bati-avrupa	1281 öncesi	5	0	0	gezilmedi
+	catuvellauni-krallik	Catuvellauni-Trinovantes Krallığı (Cunobelinus)	bati-avrupa	1281 öncesi	4	0	0	gezilmedi
+	champagne-kontlugu	Champagne Kontluğu	bati-avrupa	1281-1501	7	0	0	gezilmedi
+	dauphine-viennois	Dauphiné (Viennois Dofenliği)	bati-avrupa	1281-1501	6	0	0	gezilmedi
+	luksemburg-kontlugu	Lüksemburg Kontluğu	bati-avrupa	1281-1501	7	0	0	gezilmedi
+	luksemburg-dukaligi	Lüksemburg Dükalığı	bati-avrupa	1281-1501	5	0	0	gezilmedi
+	gelre-dukaligi	Gelre (Guelders) Dükalığı	bati-avrupa	1281-1501	10	0	0	gezilmedi
+	orkney-gec-neolitik	Orkney Geç Neolitik / Grooved Ware (Skara Brae)	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	soissons-devleti	Soissons Devleti (Aegidius-Syagrius)	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	britanya-imparatorlugu-carausius	Britanya Galya Ayrılıkçı Devleti (Carausius ve Allectus)	bati-avrupa	1281 öncesi	7	0	0	gezilmedi
+	neustria	Neustria Krallığı (Merovenj)	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	austrasia	Austrasia Krallığı (Merovenj)	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	vasconia	Vasconia Dükalığı	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	friz-krallik	Frizya Krallığı (Radbod)	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	essex	Essex (Doğu Sakson) Krallığı	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	waterford-norse	Waterford (Norse) Krallığı	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	limerick-norse	Limerick (Norse) Krallığı	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	septimania-gotia	Septimania / Gotia Markizligi	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	nevers-kontlugu	Nevers Kontluğu (Nivernais)	bati-avrupa	1281-1501	1	0	0	gezilmedi
+	maine-kontlugu	Maine Kontluğu	bati-avrupa	1281-1501	1	0	0	gezilmedi
+	orta-francia	Orta Francia (Francia Media, I. Lothar)	bati-avrupa	1281 öncesi	2	0	0	gezilmedi
+	habesistan	Habeşistan İmparatorluğu	dogu-afrika	1281-1501	14	0	0	gezilmedi
+	evfat	Evfât (İfat) Emirliği	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	adal	Adal Sultanlığı / Harar Emirliği	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	kaffa-kralligi	Kaffa Krallığı	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	cimma-sultanligi	Cimma (Jimma) Sultanlığı	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	sidamo-kralliklari	Sidamo Krallıkları	dogu-afrika	1281-1501	3	0	0	gezilmedi
+	vollayta-kralligi	Vollayta (Wolaita) Krallığı	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	makdisu-sultanligi	Makdişu (Mogadişu) Sultanlığı (Ebû Bekir b. Fahreddin Hanedanı)	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	somali	Somali Sultanlıkları	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	ruanda	Ruanda Krallığı (Nyiginya)	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	burundi	Burundi Krallığı	dogu-afrika	1501-1736	4	0	0	gezilmedi
+	bunyoro	Bunyoro-Kitara Krallığı	dogu-afrika	1501-1736	7	0	0	gezilmedi
+	nkore	Nkore (Ankole) Krallığı	dogu-afrika	1281-1501	7	0	0	gezilmedi
+	karagve	Karagve Krallığı	dogu-afrika	1281-1501	6	0	0	gezilmedi
+	toro	Toro Krallığı	dogu-afrika	1736-1925	5	0	0	gezilmedi
+	nyamvezi	Nyamvezi Şeflikleri (Unyanyembe · Mirambo)	dogu-afrika	1281-1501	9	0	0	gezilmedi
+	hehe	Hehe Krallığı	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	ngoni	Ngoni Devletleri	dogu-afrika	1736-1925	6	0	0	gezilmedi
+	yao	Yao Sultanlıkları	dogu-afrika	1736-1925	6	0	0	gezilmedi
+	maravi	Maravi Konfederasyonu	dogu-afrika	1281-1501	8	0	0	gezilmedi
+	ngonde	Ngonde Krallığı	dogu-afrika	1501-1736	8	0	0	gezilmedi
+	fipa-nyakyusa	Fipa ve Nyakyusa Halkları	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	lozi	Lozi (Barotse) Krallığı	dogu-afrika	1501-1736	4	0	0	gezilmedi
+	kazembe	Mvata Kazembe Krallığı	dogu-afrika	1736-1925	8	0	0	gezilmedi
+	bemba	Bemba Krallığı (Citimukulu)	dogu-afrika	1501-1736	9	0	0	gezilmedi
+	kaonde-ila	Kaonde ve İla Halkları	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	kenya-kuzey-halklari	Kuzey Kenya Halkları (Borana · Rendille · Turkana · Somali klanları)	dogu-afrika	1281-1501	8	0	0	gezilmedi
+	kamba	Kamba Halkı	dogu-afrika	1281-1501	5	0	0	gezilmedi
+	sakalava-menabe	Menabe Sakalava Krallığı	dogu-afrika	1501-1736	9	0	0	gezilmedi
+	sakalava-boina	Boina Sakalava Krallığı	dogu-afrika	1501-1736	4	0	0	gezilmedi
+	betsileo	Betsileo Krallıkları	dogu-afrika	1281-1501	5	0	0	gezilmedi
+	antemoro	Antemoro Krallığı	dogu-afrika	1281-1501	8	0	0	gezilmedi
+	antandroy	Antandroy ve Bara Halkları	dogu-afrika	1281-1501	10	0	0	gezilmedi
+	betsimisaraka	Betsimisaraka Konfederasyonu	dogu-afrika	1501-1736	7	0	0	gezilmedi
+	merina-oncesi	İmerina Krallıkları (Merina birleşmesi öncesi)	dogu-afrika	1281-1501	9	0	0	gezilmedi
+	buganda	Buganda Krallığı	dogu-afrika	1281-1501	12	0	0	gezilmedi
+	merina	Merina Krallığı (Madagaskar)	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	svahili-sehirleri	Svahili Şehir Devletleri (Kıyı)	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	umman-zengibar	Umman-Zengibar Sultanlığı	dogu-afrika	1501-1736	6	0	0	gezilmedi
+	ingiliz-tanganika-mandasi	Tanganika Toprağı (İngiliz Mandası)	dogu-afrika	1736-1925	6	0	0	gezilmedi
+	ruanda-urundi-mandasi	Ruanda-Urundi (Belçika Mandası)	dogu-afrika	1736-1925	8	0	0	gezilmedi
+	ingiliz-kenya-kolonisi	İngiliz Kenyası (Doğu Afrika Protektorası → Kenya Kolonisi ve Protektorası)	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	portekiz-mozambik	Portekiz Mozambiği (Portekiz Doğu Afrikası)	dogu-afrika	1501-1736	15	0	0	gezilmedi
+	ingiliz-nyasaland	Nyasaland Protektorası (İngiliz Orta Afrikası)	dogu-afrika	1736-1925	13	0	0	gezilmedi
+	italyan-dogu-afrikasi	İtalyan Doğu Afrikası	dogu-afrika	1925-bugün	4	0	0	gezilmedi
+	zagve	Zague (Zagwe) Hânedanı — Etiyopya	dogu-afrika	1281 öncesi	5	0	0	gezilmedi
+	suve-emirligi	Şüve (Shoa) Mahzûmî Emirliği	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	etiyopya-derg	Etiyopya Geçici Askerî İdare Konseyi (Derg) / Halk Demokratik Cumhuriyeti (1987)	dogu-afrika	1925-bugün	9	0	0	gezilmedi
+	etiyopya-gecis-hukumeti	Etiyopya Geçiş Hükümeti (TGE)	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	etiyopya-federal	Etiyopya Federal Demokratik Cumhuriyeti	dogu-afrika	1925-bugün	10	0	0	gezilmedi
+	eritre-ingiliz-askeri-idaresi	Eritre İngiliz Askerî İdaresi	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	eritre-federasyon	Etiyopya-Eritre Federasyonu (Eritre özerk birimi)	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	eritre	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	dogu-afrika	1925-bugün	10	0	0	gezilmedi
+	somali-ingiliz-himayesi	İngiliz Somalilandı Himayesi	dogu-afrika	1736-1925	5	0	0	gezilmedi
+	somali-ingiliz-askeri-idaresi	İtalyan Somalisi İngiliz Askerî İdaresi	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	somali-italyan-vesayet	İtalyan Somalisi BM Vesayet İdaresi (AFIS)	dogu-afrika	1925-bugün	4	0	0	gezilmedi
+	somaliland-1960	Somaliland Devleti (1960 kısa bağımsızlık)	dogu-afrika	1925-bugün	3	0	0	gezilmedi
+	somali-cumhuriyeti	Somali Cumhuriyeti (1969'dan Demokratik Cumhuriyet; 1991'de merkez çöktü)	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	somaliland-cumhuriyeti	Somaliland Cumhuriyeti (tanınmamış fiilî devlet)	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	puntland	Puntland Devleti (özerk)	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	somali-ulusal-gecis-hukumeti	Somali Geçici Ulusal Hükümeti (Arta/Cibuti)	dogu-afrika	1925-bugün	9	0	0	gezilmedi
+	afar-issa-fransiz-bolgesi	Afarlar ve İssalar Fransız Bölgesi	dogu-afrika	1925-bugün	8	0	0	gezilmedi
+	cibuti	Cibuti Cumhuriyeti	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	kenya	Kenya (Dominyon; Cumhuriyet 12 Aralık 1964)	dogu-afrika	1925-bugün	4	0	0	gezilmedi
+	ingiliz-uganda-himayesi	Uganda Himayesi (İngiliz)	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	uganda	Uganda (1967'ye dek krallıkların federal yapısı)	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	tanganika	Tanganika (bağımsız)	dogu-afrika	1925-bugün	7	0	0	gezilmedi
+	zengibar-bagimsiz-sultanlik	Zengibar Sultanlığı (bağımsız)	dogu-afrika	1925-bugün	4	0	0	gezilmedi
+	zengibar-halk-cumhuriyeti	Zengibar ve Pemba Halk Cumhuriyeti	dogu-afrika	1925-bugün	8	0	0	gezilmedi
+	tanzanya	Tanzanya Birleşik Cumhuriyeti	dogu-afrika	1925-bugün	13	0	0	gezilmedi
+	ruanda-cumhuriyeti	Ruanda Cumhuriyeti	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	burundi-krallik	Burundi Krallığı (bağımsız)	dogu-afrika	1925-bugün	7	0	0	gezilmedi
+	burundi-cumhuriyeti	Burundi Cumhuriyeti	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	madagaskar-fransiz	Fransız Madagaskarı	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	fransiz-komorlari	Fransız Komorları (himaye → sömürge → TOM)	dogu-afrika	1736-1925	5	0	0	gezilmedi
+	komorlar	Komor Devleti (Mayotte Fransa'da kaldı)	dogu-afrika	1925-bugün	10	0	0	gezilmedi
+	anjuan-devleti	Anjuan Devleti (ayrılıkçı)	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	ingiliz-mauritius	İngiliz Mauritiusu (Rodrigues dahil)	dogu-afrika	1736-1925	5	0	0	gezilmedi
+	morityus	Mauritius	dogu-afrika	1925-bugün	4	0	0	gezilmedi
+	malavi	Malavi	dogu-afrika	1925-bugün	8	0	0	gezilmedi
+	zambiya	Zambiya	dogu-afrika	1925-bugün	4	0	0	gezilmedi
+	mozambik-gecis-hukumeti	Mozambik Geçiş Hükümeti (Lusaka Anlaşması)	dogu-afrika	1925-bugün	5	0	0	gezilmedi
+	mozambik	Mozambik Halk Cumhuriyeti	dogu-afrika	1925-bugün	9	0	0	gezilmedi
+	italyan-eritre	İtalyan Eritresi	dogu-afrika	1736-1925	4	0	0	gezilmedi
+	italyan-somali	İtalyan Somalisi (Banaadir Kolonisi)	dogu-afrika	1736-1925	5	0	0	gezilmedi
+	fransiz-somali	Fransız Somali Sahili / Afarlar ve Issalar Fransız Bölgesi (Cibuti)	dogu-afrika	1736-1925	14	0	0	gezilmedi
+	dervis-devleti	Derviş Devleti (Muhammed Abdullah Hasan)	dogu-afrika	1736-1925	6	0	0	gezilmedi
+	uganda-protektorasi	Uganda Protektorası	dogu-afrika	1736-1925	5	0	0	gezilmedi
+	alman-dogu-afrikasi	Alman Doğu Afrikası	dogu-afrika	1736-1925	6	0	0	gezilmedi
+	shewa	Şewa Krallığı (Menelik öncesi)	dogu-afrika	1736-1925	6	0	0	gezilmedi
+	aksum	Aksum Krallığı	dogu-afrika	1281-1501	4	0	0	gezilmedi
+	dahlak-sultanligi	Dahlak Sultanlığı (Dehlek)	dogu-afrika	1281-1501	7	0	0	gezilmedi
+	kilva-sultanligi	Kilve (Kilwa Kisiwani) Sultanlığı	dogu-afrika	1281-1501	5	0	0	gezilmedi
+	madagaskar	Madagaskar Cumhuriyeti	dogu-afrika	1925-bugün	6	0	0	gezilmedi
+	turkana-pastoral-neolitik	Turkana Pastoral Neolitiği ('pillar sites' geleneği)	dogu-afrika	1281 öncesi	2	0	0	gezilmedi
+	mogadisu-erken	Makdişu Erken Dönem Birliği (Mukri/Kahtânî öncesi sultanlık)	dogu-afrika	1281 öncesi	2	0	0	gezilmedi
+	zeyla-emirlik	Zeyla Emirliği	dogu-afrika	1281-1501	2	0	0	gezilmedi
+	ifat-sultanligi	Ifat (Evfât) Sultanlığı (Veleşma/Walasma Hanedanı)	dogu-afrika	1281-1501	2	0	0	gezilmedi
+	seyseller	Seyşeller Cumhuriyeti	dogu-afrika	1925-bugün	1	0	0	gezilmedi
+	song	Song Hanedanı (Çin)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	jin-hanedani	Jin Hanedanı (Jurchen, Kuzey Çin)	dogu-asya	1281 öncesi	15	0	0	gezilmedi
+	mogol-imparatorlugu	Moğol İmparatorluğu (bölünmemiş)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	yuan-hanedani	Yuan Hanedanı (Moğol Çin)	dogu-asya	1281-1501	5	0	0	gezilmedi
+	ming-hanedani	Ming Hanedanı	dogu-asya	1281-1501	4	0	0	gezilmedi
+	xi-liang-li-gao	Batı Liang (Li Gao, 西涼)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hou-liang-lu-guang	Sonraki Liang (Lü Guang, 後涼)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	qing-hanedani	Qing Hanedanı (Mançu)	dogu-asya	1501-1736	6	0	0	gezilmedi
+	qing-halha-aymaklari	Qing Halha Aymakları (Tüşetü Han, Çeçen Han, Sain Noyan, Zasaktu Han — Dış Moğolistan)	dogu-asya	1501-1736	4	0	0	gezilmedi
+	goryeo	Goryeo Hanedanı (Kore)	dogu-asya	1281-1501	15	0	0	gezilmedi
+	joseon	Joseon Hanedanı (Kore)	dogu-asya	1281-1501	5	0	0	gezilmedi
+	kamakura	Kamakura Şogunluğu (Japonya)	dogu-asya	1281-1501	4	0	0	gezilmedi
+	muromachi	Muromachi (Ashikaga) Şogunluğu	dogu-asya	1281-1501	11	0	0	gezilmedi
+	edo-bakufu	Edo (Tokugawa) Şogunluğu	dogu-asya	1501-1736	5	0	0	gezilmedi
+	meiji-japonya	Meiji ve Sonrası Japonya İmparatorluğu	dogu-asya	1736-1925	12	0	0	gezilmedi
+	sanzan	Sanzan Dönemi (Üç Krallık, Okinawa)	dogu-asya	1281-1501	8	0	0	gezilmedi
+	ryukyu	Ryukyu Krallığı	dogu-asya	1281-1501	10	0	0	gezilmedi
+	tibet-ganden-phodrang	Tibet (Dalai Lama Hükûmeti, Ganden Phodrang)	dogu-asya	1501-1736	8	0	0	gezilmedi
+	tibet	Tibet (Phagmodrupa · Rinpungpa · Tsangpa)	dogu-asya	1281-1501	4	0	0	gezilmedi
+	kuzey-yuan	Kuzey Yuan (Moğol Hanlığı)	dogu-asya	1281-1501	4	0	0	gezilmedi
+	azuchi-momoyama	Azuchi-Momoyama Dönemi (Oda-Toyotomi Japonyası)	dogu-asya	1501-1736	5	0	0	gezilmedi
+	guney-ming	Güney Ming (Hongguang, Longwu, Yongli Sarayları)	dogu-asya	1501-1736	4	0	0	gezilmedi
+	hosut	Hoşut (Kokonor) Hanlığı	dogu-asya	1501-1736	4	0	0	gezilmedi
+	tungning	Tungning Krallığı (Zheng / Koxinga)	dogu-asya	1501-1736	4	0	0	gezilmedi
+	cin-cumhuriyeti	Çin Cumhuriyeti	dogu-asya	1736-1925	10	0	0	gezilmedi
+	mogolistan	Moğolistan (Bogd Hanlık)	dogu-asya	1736-1925	5	0	0	gezilmedi
+	kenmu	Kenmu Restorasyonu (Japonya)	dogu-asya	1281-1501	5	0	0	gezilmedi
+	san-fan	Üç Vasal İsyanı (San Fan)	dogu-asya	1501-1736	4	0	0	gezilmedi
+	dashun	Dashun (Li Zicheng)	dogu-asya	1501-1736	4	0	0	gezilmedi
+	taiping	Taiping Cennetsel Krallığı	dogu-asya	1736-1925	11	0	0	gezilmedi
+	pingnan	Pingnan Devleti (Panthay, Du Wenxiu)	dogu-asya	1736-1925	7	0	0	gezilmedi
+	mogolistan-halk-cumhuriyeti	Moğolistan Halk Cumhuriyeti	dogu-asya	1736-1925	6	0	0	gezilmedi
+	mancukuo	Mançukuo	dogu-asya	1925-bugün	4	0	0	gezilmedi
+	nanjing-wang-jingwei	Çin Cumhuriyeti Yeniden Düzenlenmiş Millî Hükûmeti (Wang Jingwei, Nanjing)	dogu-asya	1925-bugün	6	0	0	gezilmedi
+	liao-hanedani	Liao Hanedanı (Kitan / Hıtay)	dogu-asya	1281 öncesi	15	0	0	gezilmedi
+	bati-xia	Batı Xia (Tangut) Devleti	dogu-asya	1281 öncesi	15	0	0	gezilmedi
+	dali-kralligi	Dali Krallığı (Yunnan)	dogu-asya	1281 öncesi	10	0	0	gezilmedi
+	dongxia	Doğu Xia (Dongxia / Dazhen) Devleti	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	heian-japonya	Japonya — Heian Dönemi İmparatorluk Sarayı	dogu-asya	1281 öncesi	9	0	0	gezilmedi
+	oshu-fujiwara	Ōshū Fujiwara (Kuzey Fujiwara) Hanedanlığı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	guge	Guge Krallığı (Batı Tibet)	dogu-asya	1281-1501	10	0	0	gezilmedi
+	sakya	Sakya Yönetimi (Moğol-Yuan himayesinde Tibet)	dogu-asya	1281-1501	10	0	0	gezilmedi
+	hong-kong-ingiliz	Hong Kong (İngiliz Kolonisi)	dogu-asya	1736-1925	7	0	0	gezilmedi
+	weihaiwei-ingiliz	Weihaiwei (İngiliz Kira Bölgesi)	dogu-asya	1736-1925	2	0	0	gezilmedi
+	makao-portekiz	Makao (Portekiz İdaresi)	dogu-asya	1736-1925	8	0	0	gezilmedi
+	ryukyu-abd-idaresi	Ryukyu Adaları ABD İdaresi	dogu-asya	1925-bugün	7	0	0	gezilmedi
+	mengjiang	Mengjiang (Moğol Askerî Hükûmeti → Moğol Birleşik Özerk Hükûmeti)	dogu-asya	1925-bugün	5	0	0	gezilmedi
+	japon-kore	Japon Kore'si (Chōsen Genel Valiliği)	dogu-asya	1736-1925	5	0	0	gezilmedi
+	kore-gecici-hukumeti	Kore Cumhuriyeti Geçici Hükûmeti	dogu-asya	1736-1925	4	0	0	gezilmedi
+	hollanda-formosa	Hollanda Formosası	dogu-asya	1501-1736	7	0	0	gezilmedi
+	ispanyol-formosa	İspanyol Formosası	dogu-asya	1501-1736	7	0	0	gezilmedi
+	formosa-cumhuriyeti	Formosa Cumhuriyeti	dogu-asya	1736-1925	8	0	0	gezilmedi
+	japon-tayvani	Japon Tayvanı	dogu-asya	1736-1925	5	0	0	gezilmedi
+	ezo-cumhuriyeti	Ezo Cumhuriyeti (Hakodate)	dogu-asya	1736-1925	6	0	0	gezilmedi
+	cin-sovyet-cumhuriyeti	Çin Sovyet Cumhuriyeti (Jiangxi)	dogu-asya	1925-bugün	5	0	0	gezilmedi
+	doguhebei-ozerk	Doğu Hebei Komünizm Karşıtı Özerk Hükûmeti	dogu-asya	1925-bugün	4	0	0	gezilmedi
+	daxi-zhang	Daxi (Zhang Xianzhong, Xi Hanedanı)	dogu-asya	1501-1736	7	0	0	gezilmedi
+	tsongkha	Tsongkha (Qingtang, Gusiluo) Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	nanzhao	Nanzhao Krallığı	dogu-asya	1281 öncesi	7	0	0	gezilmedi
+	balhae	Balhae (Bohai/Parhae) Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	shang	Shang Hanedanı	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	bati-zhou	Batı Zhou	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	dogu-zhou	Doğu Zhou (Bahar-Güz ve Savaşan Devletler dönemi hanedanı)	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	qin-devleti	Qin Devleti	dogu-asya	1281 öncesi	12	0	0	gezilmedi
+	qin-hanedani	Qin Hanedanı (birleşik İmparatorluk)	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	han-devleti-zhou	Han Devleti (Savasan Devletler; Han hanedanindan ayri)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	zhao-devleti	Zhao Devleti (Savasan Devletler)	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	wei-devleti-zhou	Wei Devleti (Savasan Devletler; Cao Wei'den ayri)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	bati-han	Batı Han Hanedanı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	dogu-han	Doğu Han Hanedanı	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	cao-wei	Cao Wei	dogu-asya	1281 öncesi	7	0	0	gezilmedi
+	shu-han	Shu Han	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	sun-wu	Wu (Sun Wu)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	bati-jin	Batı Jin Hanedanı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	dogu-jin	Doğu Jin Hanedanı	dogu-asya	1281 öncesi	10	0	0	gezilmedi
+	han-zhao	Han-Zhao (Onceki Zhao / Kuzey Han)	dogu-asya	1281 öncesi	9	0	0	gezilmedi
+	liu-song	Liu Song	dogu-asya	1281 öncesi	9	0	0	gezilmedi
+	guney-qi	Güney Qi	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	liang-guney	Liang (Güney Hanedanı)	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	chen	Chen Hanedanı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	sui	Sui Hanedanı	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	tang	Tang Hanedanı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	wu-zhou	Wu Zhou (Wu Zetian)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	sonraki-liang-5hanedan	Sonraki Liang (Beş Hanedan)	dogu-asya	1281 öncesi	11	0	0	gezilmedi
+	sonraki-tang-5hanedan	Sonraki Tang (Shatuo, Beş Hanedan)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	sonraki-jin-5hanedan	Sonraki Jin (Shatuo, Beş Hanedan)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	sonraki-han-5hanedan	Sonraki Han (Shatuo, Beş Hanedan)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	sonraki-zhou-5hanedan	Sonraki Zhou (Beş Hanedan)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	gojoseon	Gojoseon (Eski Joseon)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	wiman-joseon	Wiman Joseon	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	goguryeo	Goguryeo Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	baekje	Baekje Krallığı	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	silla	Silla Krallığı (Birleşik Silla dahil)	dogu-asya	1281 öncesi	7	0	0	gezilmedi
+	yamato	Yamato Devleti (Kofun)	dogu-asya	1281 öncesi	11	0	0	gezilmedi
+	nara-japonya	Japonya - Nara Dönemi İmparatorluk Sarayı	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	chu-devleti	Chu Devleti (Zhou donemi; wang unvanli krallik)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	qi-devleti	Qi Devleti (Jiang Qi ve Tian Qi)	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	nanyue	Nanyue (Nam Viet) Krallığı (Zhao hanedani)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	dian	Dian Krallığı (Yunnan)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	tibet-imparatorlugu	Tibet İmparatorluğu (Tubo / Yarlung)	dogu-asya	1281 öncesi	7	0	0	gezilmedi
+	yang-wu	Wu (Yang Wu) Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	guney-tang	Güney Tang (Nan Tang) Krallığı	dogu-asya	1281 öncesi	11	0	0	gezilmedi
+	nan-ping-jingnan	Nan Ping (Jingnan) Krallığı	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	chu-ma	Chu (Ma Chu) Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	onceki-shu	Önceki Shu (Qian Shu) Krallığı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	sonraki-shu	Sonraki Shu (Hou Shu) Krallığı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	min-krallik	Min Krallığı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	kuzey-han-10krallik	Kuzey Han (Bei Han) Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	guney-han-10krallik	Güney Han (Nan Han) Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	wuyue	Wuyue Krallığı	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	kuzey-wei	Kuzey Wei (Tuoba/Tabgaç) Hanedanı	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	dogu-wei	Doğu Wei Hanedanı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	bati-wei	Batı Wei Hanedanı	dogu-asya	1281 öncesi	10	0	0	gezilmedi
+	kuzey-qi	Kuzey Qi Hanedanı	dogu-asya	1281 öncesi	7	0	0	gezilmedi
+	kuzey-zhou	Kuzey Zhou Hanedanı	dogu-asya	1281 öncesi	6	0	0	gezilmedi
+	hubaekje	Sonraki Baekje (Hubaekje)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	taebong	Sonraki Goguryeo (Majin / Taebong)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	tuyuhun	Tuyuhun (Tuguhun) Hanlığı	dogu-asya	1281 öncesi	8	0	0	gezilmedi
+	dai-tuoba	Dai Prensliği (Tuoba/Tabgaç)	dogu-asya	1281 öncesi	9	0	0	gezilmedi
+	guiyi-jun-dunhuang	Guiyi Jun (Dunhuang/Shazhou Askerî Valiliği)	dogu-asya	1281 öncesi	4	0	0	gezilmedi
+	guney-saray-nanbokucho	Güney Saray (Yoshino, Nanboku-chō)	dogu-asya	1281-1501	5	0	0	gezilmedi
+	japonya-devleti	Japonya Devleti (1947 Anayasası)	dogu-asya	1925-bugün	14	0	0	gezilmedi
+	cin-halk-cumhuriyeti	Çin Halk Cumhuriyeti	dogu-asya	1925-bugün	15	0	0	gezilmedi
+	abd-ordu-askeri-hukumeti-kore	Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi)	dogu-asya	1925-bugün	13	0	0	gezilmedi
+	guney-kore	Kore Cumhuriyeti (Güney Kore)	dogu-asya	1925-bugün	13	0	0	gezilmedi
+	kuzey-kore-sovyet-idaresi	Kuzey Kore Sovyet Sivil Idaresi	dogu-asya	1925-bugün	11	0	0	gezilmedi
+	kuzey-kore	Kore Demokratik Halk Cumhuriyeti (Kuzey Kore)	dogu-asya	1925-bugün	11	0	0	gezilmedi
+	peiligang	Peiligang Kültürü	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	yangshao	Yangshao Kültürü	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	shangshan	Shangshan Kültürü	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	kuahuqiao	Kuahuqiao Kültürü	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hemudu	Hemudu Kültürü	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	liangzhu	Liangzhu Kültürü	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	jiahu-kultur	Jiahu Kültürü (Henan)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	dadiwan-laoguantai	Dadiwan I / Laoguantai (Gansu, Yangshao öncesi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	taosi-kultur	Taosi Kültürü (Longshan sonu, Shanxi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	shimao-kultur	Shimao Kültürü (Shaanxi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	erlitou-kultur	Erlitou Kültürü (Henan)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sanxingdui-kultur	Sanxingdui Kültürü (Sichuan)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	guney-xiongnu	Güney Xiongnu (Han vasalı)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	bati-qin-qifu	Batı Qin (Qifu Xianbei)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	dongou	Dongou Krallığı (東甌)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	xin-hanedani	Xin Hanedanı (Wang Mang)	dogu-asya	1281 öncesi	5	0	0	gezilmedi
+	cheng-han	Cheng-Han (成漢)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	onceki-yan	Önceki Yan (前燕)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	guney-liang-16	Güney Liang (南涼)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	gansu-uygur	Gansu (Kançou / Sarı) Uygur Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hou-liang-xi-liang	Sonraki Liang / Batı Liang (後梁, Xiao Liang)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sui-zheng-wang-shichong	Zheng (Wang Shichong, 鄭)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sui-wei-li-mi	Wei (Li Mi, Wagang, 魏)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sui-qin-xue-ju	Qin (Xue Ju, 秦)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sui-liang-xiao-xian	Liang (Xiao Xian, 梁)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	an-lushan-yan	Yan (An Lushan, 大燕)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	xiazhou-dangxiang	Xiazhou Dangxiang Yönetimi (Dingnan jun)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ganzhou-uygur	Ganzhou Uygur Krallığı (Hexi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	tang-jin-shatuo-prensligi	Jin (Li Keyong, Shatuo prensliği)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	qi-li-maozhen	Qi (Li Maozhen, 岐)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	zhao-wang-rong	Zhao (Wang Rong, 趙)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	yan-liu-shouguang	Yan (Liu Shouguang, 燕)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	dongdan	Dongdan (Doğu Dan) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	dingan-guo	Dingan Devleti (Jeongan)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	da-chu-zhang-bangchang	Da Chu (Zhang Bangchang, 大楚)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	da-qi-liu-yu	Da Qi (Liu Yu, 大齊)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	baekje-restorasyon	Baekje Restorasyon Hareketi (Buheung)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	bodeok-goguryeo	Bodeok (Geç Goguryeo — Ansŭng Krallığı)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	masakado-shinno	Taira no Masakado'nun Yeni İmparatorluğu (Shinnō)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	taira-rejimi	Taira Rejimi (Antoku Sarayı — Batı Denizi dönemi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ryukyu-shunten-eiso	Ryukyu Shunten ve Eiso (Urasoe)	dogu-asya	1281-1501	2	0	0	gezilmedi
+	daewi-myocheong	Daewi (Myocheong'un Seogyeong İsyanı Devleti)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	heungyo-guk	Heungyo (Xingliao) — Dae Yeon-rim'in Liaodong İsyan Devleti	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	yarlung-krallik	Yarlung Krallığı (Tibet, imparatorluk öncesi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	qiuchi	Qiuchi (Chouchi, 仇池) / Wuxing Yang krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sui-liang-liang-shidu	Liang (Liang Shidu, 梁)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sui-xia-dou-jiande	Xia (Dou Jiande, 夏)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	da-changhe	Da Changhe (大長和) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	da-tianxing	Da Tianxing (大天興)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	da-yining	Da Yining (大義寧)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ba-devleti	Ba Devleti (巴)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	abe-mutsu	Abe Klanı Mutsu Yönetimi (Oku no Rokugun)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	gaya-konfederasyonu	Gaya Konfederasyonu	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	tamna	Tamna Krallığı (Jeju)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sambyeolcho-rejimi	Samseongbyeolcho Rejimi (Pae Jung-son / Seunghwa-hu On)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ongut	Öngütler (Ongut)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	zheng-devleti	Zheng Devleti	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	wu-devleti	Wu Devleti (吳, Gou Wu)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	bati-chu-xiang-yu	Batı Chu (Xiang Yu)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	yong-krallik	Yong (雍) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	xi-wei-krallik	Batı Wei (西魏) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	yin-krallik	Yin (殷) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hengshan-krallik	Hengshan (衡山) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	linjiang-krallik	Linjiang (臨江) Krallığı	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	yan-krallik-chuhan	Yan (燕) Krallığı (Chu-Han)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	gengshi	Gengshi Rejimi (Xuan Han / Lulin)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	chimei-jianshi	Kızıl Kaşlılar Rejimi (Jianshi)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	chengjia-gongsun-shu	Chengjia (成家, Gongsun Shu)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	gongsun-liaodong	Gongsun Liaodong Yönetimi (Yan)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hou-zhao	Sonraki Zhao (後趙)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ran-wei	Ran Wei (冉魏)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	onceki-qin	Önceki Qin (前秦)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	kuzey-liang	Kuzey Liang (北涼)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hu-xia	Hu Xia (胡夏)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	bati-yan	Batı Yan (西燕, Murong Chong)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	hunan-wuping-rejimi	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sonraki-qin	Sonraki Qin (後秦, Yao hanedanı)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	tai-qi-huang-chao	Büyük Qi (大齊, Huang Chao)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	weiwu-li-rengda	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	xiao-xian-liang	Xiao Xian'ın Liang'ı (梁, Jiangling)	dogu-asya	1281 öncesi	2	0	0	gezilmedi
+	chuzan-krallik	Chūzan Krallığı (Okinawa)	dogu-asya	1281-1501	2	0	0	gezilmedi
+	novgorod	Novgorod Cumhuriyeti	dogu-avrupa	1281-1501	5	0	0	gezilmedi
+	pskov	Pskov Cumhuriyeti	dogu-avrupa	1281-1501	10	0	0	gezilmedi
+	tver	Tver Büyük Knezliği	dogu-avrupa	1281-1501	10	0	0	gezilmedi
+	litvanya-buyuk-dukalik	Litvanya Büyük Dükalığı	dogu-avrupa	1281-1501	4	0	0	gezilmedi
+	ryazan	Ryazan Knezliği	dogu-avrupa	1281-1501	11	0	0	gezilmedi
+	varsova-dukaligi	Varşova Büyük Dukalığı	dogu-avrupa	1736-1925	7	0	0	gezilmedi
+	kongre-polonyasi	Kongre Polonyası (Kraliyet Polonyası)	dogu-avrupa	1736-1925	7	0	0	gezilmedi
+	polonya-naiplik-kralligi	Polonya Naiplik Krallığı (Regency Kingdom, Alman-Avusturya himayesi)	dogu-avrupa	1736-1925	3	0	0	gezilmedi
+	letonya	Letonya Cumhuriyeti	dogu-avrupa	1736-1925	15	0	0	gezilmedi
+	litvanya	Litvanya Cumhuriyeti	dogu-avrupa	1736-1925	4	0	0	gezilmedi
+	estonya	Estonya Cumhuriyeti	dogu-avrupa	1736-1925	14	0	0	gezilmedi
+	teodoro	Theodoro (Gotya) Prensliği	dogu-avrupa	1281-1501	4	0	0	gezilmedi
+	danzig-serbest-sehri	Danzig Serbest Şehri	dogu-avrupa	1736-1925	12	0	0	gezilmedi
+	krakow-serbest-sehri	Krakov Serbest Şehri	dogu-avrupa	1736-1925	5	0	0	gezilmedi
+	danzig-serbest-sehri-1807	Danzig Serbest Şehri (Napolyon Dönemi)	dogu-avrupa	1736-1925	4	0	0	gezilmedi
+	ukrayna-devleti-1918	Ukrayna Devleti (Skoropadski Hetmanlığı)	dogu-avrupa	1736-1925	4	0	0	gezilmedi
+	ukrayna-halk-cumhuriyeti	Ukrayna Halk Cumhuriyeti	dogu-avrupa	1736-1925	10	0	0	gezilmedi
+	livonya-tarikati	Kılıç Kardeşleri / Livonya Tarikatı	dogu-avrupa	1281-1501	10	0	0	gezilmedi
+	riga-baspiskoposlugu	Riga Başpiskoposluğu	dogu-avrupa	1281-1501	5	0	0	gezilmedi
+	riga-hur-sehri	Riga Hür Şehri	dogu-avrupa	1501-1736	2	0	0	gezilmedi
+	kiev-rusu	Kiev Rus'u (Kiev Büyük Knezliği)	dogu-avrupa	1281 öncesi	15	0	0	gezilmedi
+	galicya-volhinya	Galiçya-Volhinya Knezliği (Rus Krallığı)	dogu-avrupa	1281-1501	21	0	0	gezilmedi
+	vladimir-suzdal	Vladimir-Suzdal Büyük Knezliği	dogu-avrupa	1281-1501	11	0	0	gezilmedi
+	polonya-halk	Polonya (PKWN → Polonya Halk Cumhuriyeti, 1952)	dogu-avrupa	1925-bugün	12	0	0	gezilmedi
+	polonya-iii-cumhuriyet	Polonya Cumhuriyeti (III. Cumhuriyet)	dogu-avrupa	1925-bugün	5	0	0	gezilmedi
+	rusya-federasyonu	Rusya Federasyonu	dogu-avrupa	1925-bugün	9	0	0	gezilmedi
+	ukrayna	Ukrayna	dogu-avrupa	1925-bugün	8	0	0	gezilmedi
+	belarus	Belarus Cumhuriyeti	dogu-avrupa	1925-bugün	6	0	0	gezilmedi
+	moldova	Moldova Cumhuriyeti	dogu-avrupa	1925-bugün	5	0	0	gezilmedi
+	transdinyester	Transdinyester (Pridnestrovie)	dogu-avrupa	1925-bugün	6	0	0	gezilmedi
+	estonya-cumhuriyeti-yeniden	Estonya Cumhuriyeti (yeniden bağımsızlık)	dogu-avrupa	1925-bugün	7	0	0	gezilmedi
+	letonya-cumhuriyeti-yeniden	Letonya Cumhuriyeti (yeniden bağımsızlık)	dogu-avrupa	1925-bugün	7	0	0	gezilmedi
+	litvanya-cumhuriyeti-yeniden	Litvanya Cumhuriyeti (yeniden bağımsızlık)	dogu-avrupa	1925-bugün	9	0	0	gezilmedi
+	bati-ukrayna-halk-cumhuriyeti	Batı Ukrayna Halk Cumhuriyeti	dogu-avrupa	1736-1925	6	0	0	gezilmedi
+	belarus-halk-cumhuriyeti	Belarus Halk Cumhuriyeti	dogu-avrupa	1736-1925	3	0	0	gezilmedi
+	orta-litvanya	Orta Litvanya Cumhuriyeti	dogu-avrupa	1736-1925	6	0	0	gezilmedi
+	memel-bolgesi	Memel (Klaipėda) Bölgesi	dogu-avrupa	1736-1925	6	0	0	gezilmedi
+	polonya-genel-hukumeti	Polonya Genel Hükûmeti	dogu-avrupa	1925-bugün	5	0	0	gezilmedi
+	ostland	Reichskommissariat Ostland	dogu-avrupa	1925-bugün	6	0	0	gezilmedi
+	alman-ukrayna	Reichskommissariat Ukraine	dogu-avrupa	1925-bugün	4	0	0	gezilmedi
+	kraliyet-prusyasi	Kraliyet (Polonya) Prusyası	dogu-avrupa	1281-1501	4	0	0	gezilmedi
+	mazovya-dukaligi	Mazovya Dükalığı	dogu-avrupa	1281-1501	4	0	0	gezilmedi
+	kurland-dukaligi	Kurland ve Semigallia Dükalığı	dogu-avrupa	1501-1736	11	0	0	gezilmedi
+	moldova-demokratik-cum	Moldova Demokratik Cumhuriyeti (Besarabya)	dogu-avrupa	1736-1925	4	0	0	gezilmedi
+	kazak-hetmanligi	Kazak Hetmanlığı (Hetmanat)	dogu-avrupa	1501-1736	7	0	0	gezilmedi
+	pecenek-konfederasyonu	Peçenek Konfederasyonu	dogu-avrupa	1281 öncesi	6	0	0	gezilmedi
+	guney-rusya-beyaz	Güney Rusya Silahlı Kuvvetleri ve Hükûmeti (Denikin → Wrangel)	dogu-avrupa	1736-1925	6	0	0	gezilmedi
+	gdansk-kral-sehri	Gdańsk (Danzig) Kraliyet Şehri	dogu-avrupa	1281-1501	4	0	0	gezilmedi
+	smolensk-knezligi	Smolensk Knezliği	dogu-avrupa	1281-1501	5	0	0	gezilmedi
+	cernigov-knezligi	Çernigov Knezliği	dogu-avrupa	1281 öncesi	5	0	0	gezilmedi
+	polotsk-knezligi	Polotsk Knezliği	dogu-avrupa	1281-1501	9	0	0	gezilmedi
+	pereyaslavl-knezligi	Pereyaslavl (Güney) Knezliği	dogu-avrupa	1281 öncesi	4	0	0	gezilmedi
+	rostov-knezligi	Rostov Knezliği (Vladimir bağlısı)	dogu-avrupa	1281-1501	5	0	0	gezilmedi
+	yaroslavl-knezligi	Yaroslavl Knezliği	dogu-avrupa	1281-1501	9	0	0	gezilmedi
+	nijni-novgorod-suzdal	Suzdal-Nijni Novgorod Büyük Knezliği	dogu-avrupa	1281-1501	9	0	0	gezilmedi
+	beloozero-knezligi	Beloozero Knezliği	dogu-avrupa	1281-1501	8	0	0	gezilmedi
+	kiev-knezligi-litvanya	Kiev Knezliği (Litvanya vasalı)	dogu-avrupa	1281-1501	4	0	0	gezilmedi
+	budjak-ordasi	Bucak (Budjak) Tatar Ordası	dogu-avrupa	1501-1736	8	0	0	gezilmedi
+	bosporos-krallik	Bosporos (Kırım) Krallığı	dogu-avrupa	1281 öncesi	4	0	0	gezilmedi
+	skit-krallik	İskit (Pontus Bozkırı) Devletleri	dogu-avrupa	1281 öncesi	5	0	0	gezilmedi
+	hun-avrupa	Avrupa Hun İmparatorluğu (Attila)	dogu-avrupa	1281 öncesi	4	0	0	gezilmedi
+	buyuk-bulgaristan	Büyük Bulgaristan (Kubrat)	dogu-avrupa	1281 öncesi	2	0	0	gezilmedi
+	buyuk-polonya-dukaligi	Büyük Polonya Dükalığı (Poznań–Gniezno)	dogu-avrupa	1281-1501	2	0	0	gezilmedi
+	hazar	Hazar Kağanlığı	dogu-avrupa	1281 öncesi	2	0	0	gezilmedi
+	pecenek	Peçenek Konfederasyonu	dogu-avrupa	1281 öncesi	2	0	0	gezilmedi
+	utigur	Utigurlar (Utigur Hun-Bulgar Birliği)	dogu-avrupa	1281 öncesi	2	0	0	gezilmedi
+	sabir	Sabirler (Sabir Hun Birliği)	dogu-avrupa	1281 öncesi	2	0	0	gezilmedi
+	onogur	Onogur Konfederasyonu	dogu-avrupa	1281 öncesi	2	0	0	gezilmedi
+	torva	Torva Krallığı (Khami)	guney-afrika	1281-1501	4	0	0	gezilmedi
+	rozvi	Rozvi İmparatorluğu (Changamire)	guney-afrika	1501-1736	4	0	0	gezilmedi
+	matabele	Matabele (Ndebele) Krallığı	guney-afrika	1736-1925	4	0	0	gezilmedi
+	manica	Manica Krallığı	guney-afrika	1281-1501	4	0	0	gezilmedi
+	pedi	Pedi Krallığı	guney-afrika	1501-1736	5	0	0	gezilmedi
+	venda	Venda Krallığı	guney-afrika	1501-1736	4	0	0	gezilmedi
+	svazi	Svazi Krallığı	guney-afrika	1736-1925	5	0	0	gezilmedi
+	basuto	Basuto (Basotho) Krallığı	guney-afrika	1736-1925	5	0	0	gezilmedi
+	griqua	Griqua Devletleri (Griqualand Batı ve Doğu)	guney-afrika	1736-1925	8	0	0	gezilmedi
+	tsvana	Tsvana Krallıkları (Ngvato · Kvena · Ngvaketse · Kgatla · Tavana)	guney-afrika	1501-1736	5	0	0	gezilmedi
+	herero	Herero Halkı	guney-afrika	1281-1501	8	0	0	gezilmedi
+	nama-orlam	Nama ve Orlam Kaptanlıkları	guney-afrika	1281-1501	8	0	0	gezilmedi
+	xhosa	Xhosa Krallıkları	guney-afrika	1281-1501	9	0	0	gezilmedi
+	zulu-kralligi	Zulu Krallığı	guney-afrika	1736-1925	9	0	0	gezilmedi
+	transvaal	Transvaal (Güney Afrika Cumhuriyeti — Zuid-Afrikaansche Republiek)	guney-afrika	1736-1925	10	0	0	gezilmedi
+	oranj	Oranj Hür Devleti (Oranje Vrijstaat)	guney-afrika	1736-1925	11	0	0	gezilmedi
+	mutapa	Mwene Mutapa (Monomotapa)	guney-afrika	1281-1501	4	0	0	gezilmedi
+	zimbabve-kralligi	Büyük Zimbabve Krallığı	guney-afrika	1281-1501	2	0	0	gezilmedi
+	guney-afrika-birligi	Güney Afrika Birliği	guney-afrika	1736-1925	9	0	0	gezilmedi
+	guneybati-afrika-mandasi	Güneybatı Afrika (Güney Afrika Mandası)	guney-afrika	1736-1925	10	0	0	gezilmedi
+	ingiliz-becuanaland	Becuanaland Protektorası	guney-afrika	1736-1925	6	0	0	gezilmedi
+	ingiliz-guney-rodezya	Güney Rodezya (İngiliz Güney Afrika Şirketi → Özyönetimli Koloni)	guney-afrika	1736-1925	4	0	0	gezilmedi
+	ingiliz-kuzey-rodezya	Kuzey Rodezya (İngiliz Güney Afrika Şirketi İdaresi → İngiliz Protektorası)	guney-afrika	1736-1925	7	0	0	gezilmedi
+	mapungubwe	Mapungubwe Krallığı	guney-afrika	1281-1501	1	0	0	gezilmedi
+	rodezya-nyasaland-federasyonu	Rodezya ve Nyasaland Federasyonu (Orta Afrika Federasyonu)	guney-afrika	1925-bugün	6	0	0	gezilmedi
+	guney-afrika-cumhuriyeti	Güney Afrika Cumhuriyeti	guney-afrika	1925-bugün	6	0	0	gezilmedi
+	transkei	Transkei (Bantustan, 'bağımsız')	guney-afrika	1925-bugün	5	0	0	gezilmedi
+	bophuthatswana	Bophuthatswana (Bantustan)	guney-afrika	1925-bugün	4	0	0	gezilmedi
+	venda-bantustan	Venda (Bantustan)	guney-afrika	1925-bugün	5	0	0	gezilmedi
+	ciskei	Ciskei (Bantustan)	guney-afrika	1925-bugün	4	0	0	gezilmedi
+	namibya-gecici-ulusal-birlik-hukumeti	Güneybatı Afrika Geçici Ulusal Birlik Hükümeti	guney-afrika	1925-bugün	8	0	0	gezilmedi
+	namibya	Namibya Cumhuriyeti	guney-afrika	1925-bugün	8	0	0	gezilmedi
+	botsvana	Botsvana	guney-afrika	1925-bugün	11	0	0	gezilmedi
+	ingiliz-basutoland	Basutoland (İngiliz himayesi/kolonisi)	guney-afrika	1736-1925	6	0	0	gezilmedi
+	lesoto	Lesoto Krallığı	guney-afrika	1925-bugün	6	0	0	gezilmedi
+	ingiliz-svaziland	Svaziland Himayesi (İngiliz)	guney-afrika	1736-1925	5	0	0	gezilmedi
+	svaziland	Svaziland Krallığı (2018'den eSwatini)	guney-afrika	1925-bugün	8	0	0	gezilmedi
+	rodezya-udi	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	guney-afrika	1925-bugün	4	0	0	gezilmedi
+	zimbabve-rodezya	Zimbabve-Rodezya	guney-afrika	1925-bugün	8	0	0	gezilmedi
+	zimbabve	Zimbabve Cumhuriyeti	guney-afrika	1925-bugün	11	0	0	gezilmedi
+	alman-guneybati-afrikasi	Alman Güneybatı Afrikası	guney-afrika	1736-1925	8	0	0	gezilmedi
+	cape-hollanda	Hollanda Kap Kolonisi	guney-afrika	1501-1736	9	0	0	gezilmedi
+	cape-ingiliz	İngiliz Kap Kolonisi	guney-afrika	1736-1925	5	0	0	gezilmedi
+	natal-kolonisi	Natal Kolonisi	guney-afrika	1736-1925	7	0	0	gezilmedi
+	natalia	Natalia (Boer) Cumhuriyeti	guney-afrika	1736-1925	4	0	0	gezilmedi
+	oranj-nehri-kolonisi	Orange Nehri Kolonisi	guney-afrika	1736-1925	4	0	0	gezilmedi
+	basutoland	Basutoland (İngiliz Himayesi)	guney-afrika	1736-1925	7	0	0	gezilmedi
+	ranquel	Ranquel Konfederasyonu	guney-amerika	1281-1501	8	0	0	gezilmedi
+	charrua	Charrúa (Minuan · Guenoa)	guney-amerika	1281-1501	3	0	0	gezilmedi
+	guarani-misyonlari	Guaraní Cizvit Misyonları (Otuz Pueblo)	guney-amerika	1501-1736	10	0	0	gezilmedi
+	arua	Aruã (Marajó)	guney-amerika	1281-1501	10	0	0	gezilmedi
+	inka-imparatorlugu	İnka İmparatorluğu (Tahuantinsuyu)	guney-amerika	1281-1501	5	0	0	gezilmedi
+	ispanyol-peru	Peru Genel Valiliği	guney-amerika	1501-1736	15	0	0	gezilmedi
+	portekiz-brezilyasi	Portekiz Brezilyası	guney-amerika	1501-1736	4	0	0	gezilmedi
+	brezilya-imparatorlugu	Brezilya İmparatorluğu	guney-amerika	1736-1925	9	0	0	gezilmedi
+	gran-kolombiya	Büyük Kolombiya (Gran Colombia)	guney-amerika	1736-1925	8	0	0	gezilmedi
+	arjantin-cumhuriyeti	Arjantin Cumhuriyeti	guney-amerika	1736-1925	11	0	0	gezilmedi
+	bolivya-cumhuriyeti	Bolivya Cumhuriyeti	guney-amerika	1736-1925	12	0	0	gezilmedi
+	sili-cumhuriyeti	Şili Cumhuriyeti	guney-amerika	1736-1925	16	0	0	gezilmedi
+	paraguay-cumhuriyeti	Paraguay Cumhuriyeti	guney-amerika	1736-1925	13	0	0	gezilmedi
+	peru-cumhuriyeti	Peru Cumhuriyeti	guney-amerika	1736-1925	15	0	0	gezilmedi
+	uruguay-cumhuriyeti	Uruguay Doğu Cumhuriyeti	guney-amerika	1736-1925	14	0	0	gezilmedi
+	ekvador-cumhuriyeti	Ekvador Cumhuriyeti	guney-amerika	1736-1925	7	0	0	gezilmedi
+	venezuela-cumhuriyeti	Venezuela Cumhuriyeti	guney-amerika	1736-1925	13	0	0	gezilmedi
+	kolombiya-cumhuriyeti	Kolombiya Cumhuriyeti (Yeni Granada soyu)	guney-amerika	1736-1925	9	0	0	gezilmedi
+	brezilya-cumhuriyeti	Brezilya Birleşik Devletleri Cumhuriyeti	guney-amerika	1736-1925	11	0	0	gezilmedi
+	chimu-krallik	Chimu Krallığı (Chimor)	guney-amerika	1281-1501	5	0	0	gezilmedi
+	colla-krallik	Colla (Qulla) Krallığı	guney-amerika	1281-1501	3	0	0	gezilmedi
+	lupaqa-krallik	Lupaqa Krallığı	guney-amerika	1281-1501	2	0	0	gezilmedi
+	diaguita-calchaqui-konfederasyonu	Diaguita-Calchaquí Konfederasyonu	guney-amerika	1281-1501	6	0	0	gezilmedi
+	mapuche-araukanya	Mapuche (Araukanya)	guney-amerika	1281-1501	10	0	0	gezilmedi
+	muisca-konfederasyonu	Muisca Konfederasyonu	guney-amerika	1281-1501	8	0	0	gezilmedi
+	ingiliz-guyanasi	İngiliz Guyanası	guney-amerika	1736-1925	10	0	0	gezilmedi
+	hollanda-guyanasi	Hollanda Guyanası (Surinam)	guney-amerika	1501-1736	13	0	0	gezilmedi
+	fransiz-guyanasi	Fransız Guyanası	guney-amerika	1736-1925	7	0	0	gezilmedi
+	yeni-granada-valiligi	Yeni Granada Genel Valiliği	guney-amerika	1501-1736	6	0	0	gezilmedi
+	rio-de-la-plata-valiligi	Río de la Plata Genel Valiliği	guney-amerika	1736-1925	5	0	0	gezilmedi
+	venezuela-genel-kaptanligi	Venezuela Genel Kaptanlığı	guney-amerika	1736-1925	5	0	0	gezilmedi
+	hollanda-brezilyasi	Hollanda Brezilyası (Nieuw Holland)	guney-amerika	1501-1736	7	0	0	gezilmedi
+	guyana	Guyana (Kooperatif Cumhuriyeti 1970-02-23)	guney-amerika	1925-bugün	6	0	0	gezilmedi
+	surinam	Surinam (bağımsız)	guney-amerika	1925-bugün	4	0	0	gezilmedi
+	falkland-ingiliz	Falkland (Malvinas) Adaları (İngiliz)	guney-amerika	1736-1925	5	0	0	gezilmedi
+	falkland-arjantin-isgali	Falkland/Malvinas — Arjantin yönetimi	guney-amerika	1925-bugün	5	0	0	gezilmedi
+	sili-kaptanligi	Şili Genel Kaptanlığı	guney-amerika	1501-1736	8	0	0	gezilmedi
+	peru-bolivya-konfederasyonu	Peru–Bolivya Konfederasyonu	guney-amerika	1736-1925	9	0	0	gezilmedi
+	palmares	Palmares Quilombo Devleti	guney-amerika	1501-1736	10	0	0	gezilmedi
+	tairona	Tairona Şeflikleri	guney-amerika	1281-1501	4	0	0	gezilmedi
+	sican	Sicán (Lambayeque) Devleti	guney-amerika	1281-1501	5	0	0	gezilmedi
+	caral-norte-chico	Norte Chico (Caral-Supe) Uygarligi	guney-amerika	1281 öncesi	3	0	0	gezilmedi
+	chavin	Chavin Kültürü	guney-amerika	1281 öncesi	5	0	0	gezilmedi
+	nazca	Nazca Kültürü	guney-amerika	1281 öncesi	4	0	0	gezilmedi
+	moche	Moche (Mochica) Devletleri	guney-amerika	1281 öncesi	10	0	0	gezilmedi
+	wari	Wari (Huari) İmparatorluğu	guney-amerika	1281 öncesi	3	0	0	gezilmedi
+	tiwanaku-devleti	Tiwanaku Devleti	guney-amerika	1281 öncesi	5	0	0	gezilmedi
+	tiwanaku	Tiwanaku Devleti	guney-amerika	1281 öncesi	4	0	0	gezilmedi
+	casma-sechin	Casma Vadisi Geç Arkaik–Formatif toplulukları (Sechín Bajo, Cerro Sechín, Sechín Alto)	guney-amerika	1281 öncesi	2	0	0	gezilmedi
+	paracas-kultur	Paracas Kültürü (Ica, Güney Peru kıyısı)	guney-amerika	1281 öncesi	2	0	0	gezilmedi
+	kotosh-dini-gelenek	Kotosh Dini Geleneği (Orta And)	guney-amerika	1281 öncesi	2	0	0	gezilmedi
+	kuzco-krallik	Kuzco Krallığı (Hurin-Hanan, Inka öncesi/erken)	guney-amerika	1281-1501	2	0	0	gezilmedi
+	chincha	Chincha Krallığı	guney-amerika	1281-1501	2	0	0	gezilmedi
+	aymara-senyorlukler	Altiplano Aymara Krallıkları (Colla/Lupaqa)	guney-amerika	1281-1501	2	0	0	gezilmedi
+	pampa-patagonya-halklari	Pampa ve Patagonya Halkları (Tehuelche · Puelche · Pampa; Arjantin Tarafı)	guney-amerika	1281-1501	1	0	0	gezilmedi
+	xingu-halklari	Xingu Halkları (Yukarı ve Orta Xingu)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	mato-grosso-rondonia-halklari	Aripuanã-Juruena ve Rondônia Halkları	guney-amerika	1281-1501	0	0	0	maddesi yok
+	purus-madeira-halklari	Yukarı Purus ve Madeira Halkları (Mura vb.)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	ge-kayapo-halklari	Gê ve Kayapó Halkları (Araguaia-Tocantins)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	mundurucu-halklari	Mundurucú Halkları (Tapajós-Xingu)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	oyana-trio-halklari	Wayana · Trio · Oyapock Halkları (Tumucumaque)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	waiwai-halki	Waiwai Halkı (Mapuera)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	macushi-wapishana-halklari	Macushi ve Wapishana Halkları (Rupununi · Tacutu)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	yanomami-halklari	Yanomami Halkları (Guaharibo · Waica · Shiriana)	guney-amerika	1281-1501	7	0	0	gezilmedi
+	guney-konu-kanal-halklari	Güney Koni ve Kanal Halkları (Yahgan · Alacaluf · Chono · Ona · Tehuelche)	guney-amerika	1281-1501	0	0	0	maddesi yok
+	delhi-sultanligi	Delhi Sultanlığı	guney-asya	1281-1501	7	0	0	gezilmedi
+	delhi-memluk	Delhi Sultanlığı — Memlûk (Muizzî/Köle) Hanedanı	guney-asya	1281-1501	2	0	0	gezilmedi
+	delhi-halaci	Delhi Sultanlığı — Halacî Hanedanı	guney-asya	1281-1501	3	0	0	gezilmedi
+	delhi-tugluk	Delhi Sultanlığı — Tuğluk Hanedanı	guney-asya	1281-1501	3	0	0	gezilmedi
+	delhi-seyyid	Delhi Sultanlığı — Seyyid Hanedanı	guney-asya	1281-1501	4	0	0	gezilmedi
+	delhi-ludi	Delhi Sultanlığı — Lûdî Hanedanı	guney-asya	1281-1501	4	0	0	gezilmedi
+	babur-kabil	Bâbür'ün Kâbil Beyliği	guney-asya	1501-1736	2	0	0	gezilmedi
+	babur-imparatorlugu	Bâbürlü (Timurlu-Hint) İmparatorluğu	guney-asya	1501-1736	6	0	0	gezilmedi
+	behmeni	Behmenî Sultanlığı (Dekken)	guney-asya	1281-1501	4	0	0	gezilmedi
+	vijayanagara	Vijayanagara İmparatorluğu	guney-asya	1281-1501	4	0	0	gezilmedi
+	maratha	Maratha Konfederasyonu	guney-asya	1501-1736	5	0	0	gezilmedi
+	sih-imparatorlugu	Sih İmparatorluğu (Pencap)	guney-asya	1736-1925	4	0	0	gezilmedi
+	sih-konfederasyonu	Sih Konfederasyonu (misl'ler, Dal Khalsa; Pencap 1764-1801)	guney-asya	1736-1925	3	0	0	gezilmedi
+	meysur	Meysûr Krallığı/Sultanlığı (Vodeyar 1610-1761; Haydar Ali / Tipu Sultan 1761-1799)	guney-asya	1501-1736	6	0	0	gezilmedi
+	ingiliz-hindistani	İngiliz Hindistanı (Şirket ve Taç Dönemi)	guney-asya	1736-1925	5	0	0	gezilmedi
+	sur-hanedani	Sûrîler (Sûr Hânedanı)	guney-asya	1501-1736	4	0	0	gezilmedi
+	gucerat-sultanligi	Gucerât Sultanlığı	guney-asya	1281-1501	4	0	0	gezilmedi
+	racput	Racput Devletleri (Mevar, Mârvâr, Amber, Bikaner)	guney-asya	1281-1501	4	0	0	gezilmedi
+	bicapur	Âdilşâhî Sultanlığı (Bîcâpûr)	guney-asya	1281-1501	4	0	0	gezilmedi
+	ahmednagar	Nizamşâhî Sultanlığı (Ahmednagar)	guney-asya	1281-1501	4	0	0	gezilmedi
+	golkonda	Kutubşâhî Sultanlığı (Golkonda)	guney-asya	1501-1736	4	0	0	gezilmedi
+	nayak-devletleri	Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi)	guney-asya	1281-1501	4	0	0	gezilmedi
+	orissa	Orissa (Doğu Ganga ve Gacapati Krallığı)	guney-asya	1281-1501	5	0	0	gezilmedi
+	sind	Sind (Sûmra, Samma, Ergunlu, Kalhora, Talpur)	guney-asya	1281-1501	4	0	0	gezilmedi
+	kesmir	Keşmir Sultanlığı (Şah Mîr Hânedanı)	guney-asya	1281-1501	5	0	0	gezilmedi
+	malva-sultanligi	Mâlvâ Sultanlığı	guney-asya	1281-1501	5	0	0	gezilmedi
+	bidar	Barîdşâhî Sultanlığı (Bîdar)	guney-asya	1281-1501	4	0	0	gezilmedi
+	berar	İmâdşâhî Sultanlığı (Berâr)	guney-asya	1281-1501	4	0	0	gezilmedi
+	gond-kralliklari	Gond Krallıkları (Garha-Mandla, Deogarh)	guney-asya	1281-1501	4	0	0	gezilmedi
+	ahom	Ahom Krallığı (Assam)	guney-asya	1281-1501	4	0	0	gezilmedi
+	manipur	Manipûr Krallığı	guney-asya	1281-1501	5	0	0	gezilmedi
+	nepal	Nepal (Malla Krallıkları → Gorkha/Şah Hânedanı)	guney-asya	1281-1501	9	0	0	gezilmedi
+	ladak	Ladakh Krallığı (Namgyal Hânedanı)	guney-asya	1281-1501	4	0	0	gezilmedi
+	kalikut	Kalikut Zamorinliği	guney-asya	1281-1501	5	0	0	gezilmedi
+	travankur	Travankur Krallığı (Venâd)	guney-asya	1281-1501	4	0	0	gezilmedi
+	kandy	Kandy Krallığı (Seylan)	guney-asya	1281-1501	5	0	0	gezilmedi
+	yafna	Yafna (Jaffna) Krallığı	guney-asya	1281-1501	4	0	0	gezilmedi
+	bengal-sultanligi	Bengal Sultanlığı	guney-asya	1281-1501	4	0	0	gezilmedi
+	haydarabad-nizam	Haydarabad Nizamlığı (Âsafcâh Hanedanı)	guney-asya	1501-1736	6	0	0	gezilmedi
+	bengal-nevabligi	Bengal Nevablığı	guney-asya	1501-1736	4	0	0	gezilmedi
+	yadava	Yadava Hanedanı (Devagiri)	guney-asya	1281-1501	5	0	0	gezilmedi
+	avad	Avad Nevablığı (Oudh)	guney-asya	1501-1736	4	0	0	gezilmedi
+	cavnpur-sultanligi	Cavnpur (Jaunpur) Sultanlığı — Şarkî Hanedanı	guney-asya	1281-1501	6	0	0	gezilmedi
+	kakatiya	Kakatiya Hanedanı (Warangal)	guney-asya	1281-1501	4	0	0	gezilmedi
+	pandya	Pandya Hanedanı (İkinci İmparatorluk)	guney-asya	1281-1501	5	0	0	gezilmedi
+	madurai-sultanligi	Madurai Sultanlığı (Ma'bar)	guney-asya	1281-1501	5	0	0	gezilmedi
+	karnatik	Karnatik Nevablığı (Arcot)	guney-asya	1501-1736	4	0	0	gezilmedi
+	cammu-kesmir	Cammû-Keşmir (Dogra Hanedanı)	guney-asya	1736-1925	4	0	0	gezilmedi
+	hoysala	Hoysala Hanedanı	guney-asya	1281-1501	4	0	0	gezilmedi
+	seylan-sinhala	Seylan Sinhala Krallıkları (Portekiz Öncesi)	guney-asya	1281-1501	4	0	0	gezilmedi
+	bahavelpur	Bahavelpur Emirliği (Dâvudpotralar)	guney-asya	1736-1925	5	0	0	gezilmedi
+	bharatpur-cat	Bharatpur Krallığı (Jat)	guney-asya	1501-1736	6	0	0	gezilmedi
+	bhopal	Bopal (Bhopal) Devleti	guney-asya	1501-1736	6	0	0	gezilmedi
+	cunagadh	Cunagadh (Junagadh) Nevablığı	guney-asya	1736-1925	4	0	0	gezilmedi
+	kocin	Kochi (Cochin) Krallığı — Portekiz Öncesi	guney-asya	1281-1501	5	0	0	gezilmedi
+	multan-langah	Multan Langah Sultanlığı	guney-asya	1281-1501	7	0	0	gezilmedi
+	farukiler	Fârûkîler (Handeş Sultanlığı)	guney-asya	1281-1501	4	0	0	gezilmedi
+	meysur-racaligi	Meysûr Racalığı (Wodeyar Hanedanı, İngiliz himayesinde)	guney-asya	1736-1925	10	0	0	gezilmedi
+	gvalyar	Gvalyar Devleti (Sindiya Hanedanı)	guney-asya	1501-1736	9	0	0	gezilmedi
+	indor	İndor Devleti (Holkar Hanedanı)	guney-asya	1501-1736	10	0	0	gezilmedi
+	kolhapur	Kolhapur Devleti (Şivâcî'nin İkinci Kolu)	guney-asya	1501-1736	11	0	0	gezilmedi
+	baroda	Baroda Devleti (Gaikvad Hanedanı)	guney-asya	1501-1736	10	0	0	gezilmedi
+	nagpur-bhonsle	Nagpur Bhonsle Krallığı	guney-asya	1501-1736	5	0	0	gezilmedi
+	cola	Çola (Chola) İmparatorluğu	guney-asya	1281 öncesi	11	0	0	gezilmedi
+	bati-calukya	Batı Çalukya (Kalyani Çalukyaları)	guney-asya	1281 öncesi	10	0	0	gezilmedi
+	dogu-calukya	Doğu Çalukya (Vengi Çalukyaları)	guney-asya	1281 öncesi	8	0	0	gezilmedi
+	pala	Pâla Hanedanı (Bengal-Bihar)	guney-asya	1281 öncesi	9	0	0	gezilmedi
+	sena	Sena Hanedanı (Bengal)	guney-asya	1281 öncesi	4	0	0	gezilmedi
+	gahadavala	Gâhadavâla Hanedanı (Kannauj-Varanasi)	guney-asya	1281 öncesi	9	0	0	gezilmedi
+	cahamana	Çavhan (Çâhamâna) Hanedanı — Şakambhari/Ecmîr	guney-asya	1281 öncesi	8	0	0	gezilmedi
+	paramara	Paramâra Hanedanı (Mâlva)	guney-asya	1281-1501	9	0	0	gezilmedi
+	caulukya	Çaulukya (Solanki) Hanedanı — Gucerat	guney-asya	1281-1501	10	0	0	gezilmedi
+	candela	Çandela (Candella) Hanedanı — Bundelkhand	guney-asya	1281-1501	8	0	0	gezilmedi
+	gurjara-pratihara	Gürcara-Pratihâra Hanedanı (Kannauj)	guney-asya	1281 öncesi	3	0	0	gezilmedi
+	kabace	Nâsırüddin Kabâce Devleti (Mültan-Uç-Sind)	guney-asya	1281 öncesi	5	0	0	gezilmedi
+	maldivler-sultanligi	Maldiv Sultanlığı (İngiliz himayesi 1887-1965)	guney-asya	1281-1501	8	0	0	gezilmedi
+	hindu-sahiler	Hindu Şâhîler (Udabhandapura / Vahand)	guney-asya	1281 öncesi	10	0	0	gezilmedi
+	bundela-orcha	Orchha (Bundela) Krallığı	guney-asya	1501-1736	5	0	0	gezilmedi
+	kotte-krallik	Kotte Krallığı	guney-asya	1281-1501	4	0	0	gezilmedi
+	sitavaka-krallik	Sitavaka Krallığı	guney-asya	1501-1736	4	0	0	gezilmedi
+	portekiz-seylani	Portekiz Seylanı	guney-asya	1501-1736	12	0	0	gezilmedi
+	hollanda-seylani	Hollanda Seylanı (VOC)	guney-asya	1501-1736	4	0	0	gezilmedi
+	ingiliz-seylan	İngiliz Seylanı	guney-asya	1736-1925	10	0	0	gezilmedi
+	kulasekhara-cera	Kulasekhara (İkinci Çera / Çera Perumallar) Krallığı	guney-asya	1281 öncesi	8	0	0	gezilmedi
+	kalat-hanligi	Kalat Hanlığı (Brahui / Ahmedzay)	guney-asya	1501-1736	4	0	0	gezilmedi
+	sikkim-krallik	Sikkim (Namgyal / Çogyal) Krallığı	guney-asya	1501-1736	7	0	0	gezilmedi
+	bhutan	Bhutan (Drukyul, Şabdrung Devleti → Wangchuck Krallığı)	guney-asya	1501-1736	10	0	0	gezilmedi
+	portekiz-hindistani-goa	Portekiz Hindistanı (Estado da Índia, Goa)	guney-asya	1501-1736	12	0	0	gezilmedi
+	fransiz-hindistani	Fransız Hindistanı	guney-asya	1501-1736	5	0	0	gezilmedi
+	danimarka-hindistani	Danimarka Hindistanı (Tranquebar-Serampore)	guney-asya	1501-1736	13	0	0	gezilmedi
+	kalacuri-tripuri	Kalaçuri (Tripuri/Çedi) Hanedanı	guney-asya	1281-1501	8	0	0	gezilmedi
+	swat-devleti	Swat Devleti (Yusufzay / Akhund)	guney-asya	1736-1925	6	0	0	gezilmedi
+	tancur-maratha	Tancur Maratha Krallığı	guney-asya	1501-1736	4	0	0	gezilmedi
+	harappa	Harappa (Indus) Uygarlığı (Olgun evre)	guney-asya	1281 öncesi	3	0	0	gezilmedi
+	sakalar-bati-satraplar	İndo-İskit Batı Kşatrapaları	guney-asya	1281 öncesi	10	0	0	gezilmedi
+	magadha	Magadha (Haryanka-Sisunaga-Nanda)	guney-asya	1281 öncesi	6	0	0	gezilmedi
+	maurya	Maurya İmparatorluğu	guney-asya	1281 öncesi	6	0	0	gezilmedi
+	sunga	Sunga Hanedanı	guney-asya	1281 öncesi	4	0	0	gezilmedi
+	kanva	Kanva Hanedanı	guney-asya	1281 öncesi	5	0	0	gezilmedi
+	gupta	Gupta İmparatorluğu	guney-asya	1281 öncesi	8	0	0	gezilmedi
+	badami-calukya	Badami (Erken) Calukya	guney-asya	1281 öncesi	12	0	0	gezilmedi
+	rastrakuta	Rastrakuta Hanedanı	guney-asya	1281 öncesi	4	0	0	gezilmedi
+	harsha	Harşa'nın İmparatorluğu (Pushyabhuti)	guney-asya	1281 öncesi	5	0	0	gezilmedi
+	pandya-1	Birinci Pandya İmparatorluğu	guney-asya	1281-1501	8	0	0	gezilmedi
+	indo-grek	Hint-Grek (Indo-Greek) Krallıkları	guney-asya	1281 öncesi	9	0	0	gezilmedi
+	satavahana	Satavahana Hanedanı (Andhra)	guney-asya	1281 öncesi	6	0	0	gezilmedi
+	bati-ganga	Batı Ganga (Talakad Gangaları) Hanedanı	guney-asya	1281 öncesi	9	0	0	gezilmedi
+	karkota	Karkota Hanedanı (Keşmir)	guney-asya	1281 öncesi	9	0	0	gezilmedi
+	pallava	Pallava Hanedanı (Kançipuram)	guney-asya	1281 öncesi	6	0	0	gezilmedi
+	utpala-kesmir	Utpala Hanedanı (Keşmir)	guney-asya	1281 öncesi	5	0	0	gezilmedi
+	kamarupa	Kamarupa Krallığı (Varman, Mleccha, Pala hanedanları)	guney-asya	1281 öncesi	7	0	0	gezilmedi
+	bhopal-eyaleti-1949	Bopal Eyaleti (Part C, 1949-1956)	guney-asya	1925-bugün	5	0	0	gezilmedi
+	sri-lanka	Seylan / Sri Lanka	guney-asya	1925-bugün	9	0	0	gezilmedi
+	hindistan-cumhuriyeti	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26)	guney-asya	1925-bugün	11	0	0	gezilmedi
+	pakistan	Pakistan	guney-asya	1925-bugün	13	0	0	gezilmedi
+	banglades	Banglades	guney-asya	1925-bugün	13	0	0	gezilmedi
+	argun	Argunlar (Kandehar, sonra Sind)	guney-asya	1281-1501	4	0	0	gezilmedi
+	erken-harappa	Erken Harappa Dönemi	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	gec-harappa	Geç Harappa Dönemi	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	mehrgarh-neolitik	Mehrgarh Neolitiği (Kaççi Ovası, Belucistan)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	guney-hint-neolitik-megalitik	Güney Hint Neolitiği → Megalitik geçiş (Sanganakallu-Kupgal)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	gandhara-mahajanapada	Gandhara Mahajanapadası (Taksila/Pushkalavati)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	nanda	Nanda Hanedanı (Magadha)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	vishnukundina	Vişnukundina Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	maitraka	Maitraka Hanedanı (Valabhi)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	maukhari	Maukhari Hanedanı (Kannauj)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	sonraki-gupta	Sonraki Gupta (Magadha) Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	gauda-shashanka	Gauda (Shashanka) Krallığı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	khadga	Khadga Hanedanı (Samatata)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	turk-sahi	Türk Şahi (Kâbil Şahileri)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	chamba	Chamba Krallığı	guney-asya	1281-1501	2	0	0	gezilmedi
+	katyuri	Katyuri / Nimbara Hanedanı (Kartikeyapura, Kumaon-Garhwal)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	sailodbhava	Sailodbhava Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	bhauma-kara	Bhauma-Kara Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	somavamsi	Somavamsi Hanedanı (Kosala-Utkala)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	cac-sind	Brahman (Çaç) Hanedanı — Sind	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	habbari	Habbârî (Hebbârî) Emirliği — Mansûre / Sind	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	multan-emirligi	Multan Emirliği (Munebbihî / Karmatî)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	tomara	Tomara (Delhi) Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	kadamba-goa	Goa Kadambaları	guney-asya	1281-1501	2	0	0	gezilmedi
+	silahara	Silahara (Konkan) Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	saindhava	Saindhava (Jayadratha) Hanedanı — Batı Saurashtra	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	chapa-vardhamana	Chapa (Chavotaka) Hanedanı — Vardhamana (Wadhwan)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	kachchhapaghata-gwalior	Kachchhapaghata Hanedanı — Gwalior kolu	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	kalacuri-ratnapura	Kalachuri Hanedanı — Ratnapura (Ratanpur)	guney-asya	1281-1501	2	0	0	gezilmedi
+	koch-bihar	Koch Krallığı / Koch Bihar (Biswa Singha–Naranarayan hanedanı)	guney-asya	1501-1736	7	0	0	gezilmedi
+	tripura-manikya	Tripura (Hill Tippera) Manikya Krallığı	guney-asya	1281-1501	8	0	0	gezilmedi
+	sumra	Sumra Hanedanı (Sind)	guney-asya	1281-1501	2	0	0	gezilmedi
+	karnata-mithila	Karnata (Simraungarh) Hanedanı	guney-asya	1281-1501	2	0	0	gezilmedi
+	kamata	Kamata Krallığı	guney-asya	1281-1501	2	0	0	gezilmedi
+	chutiya	Chutiya Krallığı	guney-asya	1281-1501	2	0	0	gezilmedi
+	pattikera	Pattikera Krallığı (Doğu Bengal–Tripura)	guney-asya	1281-1501	1	0	0	gezilmedi
+	deva-samatata	Deva Hanedanı (Samatata ve Vanga)	guney-asya	1281-1501	1	0	0	gezilmedi
+	khayaravala-japila	Khayaravala Hanedanı (Japila, Shahabad)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	parihara-gwalior	Parihara (Pratihâra) Hanedanı — Gwalior kolu	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	yashovarman-kannauj	Yaşovarman Krallığı (Kannauj)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	ayudha-kannauj	Ayudha Hanedanı (Kannauj)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	rashtrakuta-kannauj	Raştrakûta Hanedanı (Kannauj–Budaun)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	anuradhapura	Anuradhapura Krallığı (Sri Lanka)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	kalabhra	Kalabhra Hanedanı (Tamil ülkesi)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	kadamba-banavasi	Kadamba (Banavasi) Hanedanı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	licchavi-nepal	Licchavi Nepal Krallığı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	alkhon	Alkhon (Hint Hunları — Toramana / Mihirakula)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	dogu-ganga	Doğu Ganga Hanedanı (Kalinga)	guney-asya	1281-1501	2	0	0	gezilmedi
+	guhila-mevar	Guhila Hanedanı (Mevar)	guney-asya	1281-1501	2	0	0	gezilmedi
+	nepal-thakuri	Thakuri / Erken Malla Nepal	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	lohara	Lohara Hanedanı (Keşmir)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	polonnaruwa	Polonnaruwa Krallığı	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	kalyani-kalacuri	Kalyani Kalacurileri	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	gazneli-lahor	Gaznelilerin Lahor Kolu	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	ranthambore-cauhan	Ranthambore Çauhanları (Ranastambhapura)	guney-asya	1281-1501	2	0	0	gezilmedi
+	vaghela	Vaghela Hanedanı (Gucerat)	guney-asya	1281-1501	2	0	0	gezilmedi
+	varman-vanga	Varman Hanedanı (Vikramapura, Doğu Bengal)	guney-asya	1281 öncesi	2	0	0	gezilmedi
+	maldivler-budist	Maldiv Budist Krallıkları (İslâm öncesi)	guney-asya	1281 öncesi	1	0	0	gezilmedi
+	rai-sind	Rai Hanedanı (Sind)	guney-asya	1281 öncesi	1	0	0	gezilmedi
+	maldivler-cumhuriyeti	Maldivler Cumhuriyeti	guney-asya	1925-bugün	7	0	0	gezilmedi
+	vakataka	Vakataka Hanedanı	guney-asya	1281 öncesi	4	0	0	gezilmedi
+	majapahit	Majapahit İmparatorluğu (Cava)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	malaka-sultanligi	Malaka Sultanlığı	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	ayutthaya	Ayutthaya Krallığı (Siyam)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	siyam-chakri	Siyam Krallığı (Rattanakosin / Chakri Hanedanı)	guneydogu-asya	1736-1925	8	0	0	gezilmedi
+	le-hanedani	Lê Hanedanı (Đại Việt)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	nguyen-hanedani	Nguyễn Hanedanı (Vietnam)	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	kamboc-kralligi	Kamboçya Krallığı (Post-Angkor)	guneydogu-asya	1281-1501	9	0	0	gezilmedi
+	toungoo	Toungoo Hanedanı (Birmanya)	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	konbaung	Konbaung Hanedanı (Birmanya)	guneydogu-asya	1736-1925	4	0	0	gezilmedi
+	ace-sultanligi	Açe Sultanlığı (Sumatra)	guneydogu-asya	1501-1736	6	0	0	gezilmedi
+	mataram-sultanligi	Mataram Sultanlığı (Cava)	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	poni	Po-ni (Poni) Krallığı	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	brunei-sultanligi	Brunei Sultanlığı	guneydogu-asya	1281-1501	10	0	0	gezilmedi
+	sulu-sultanligi	Sulu Sultanlığı	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	hollanda-dogu-hint	Hollanda Doğu Hint Adaları	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	ingiliz-malaya	İngiliz Malaya	guneydogu-asya	1736-1925	4	0	0	gezilmedi
+	demak	Demak Sultanlığı (Cava)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	surakarta	Surakarta Sunanlığı	guneydogu-asya	1736-1925	6	0	0	gezilmedi
+	yogyakarta	Yogyakarta Sultanlığı	guneydogu-asya	1736-1925	4	0	0	gezilmedi
+	arakan	Arakan (Mrauk U) Krallığı	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	ava	Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	lan-na	Lan Na Krallığı	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	san-devletleri	Şan Beylikleri (Sawbwa'lıklar)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	lan-xang	Lan Xang Krallığı (Laos)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	angkor-kmer	Kmer (Angkor) İmparatorluğu	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	campa	Champa Krallığı	guneydogu-asya	1281-1501	6	0	0	gezilmedi
+	mac-hanedani	Mạc Hanedanı (Đại Việt)	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	malay-sultanliklari	Malay Sultanlıkları (Kedah, Patani, Perak, Selangor, Trengganu, Pahang)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	cohor-sultanligi	Cohor (Johor) Sultanlığı	guneydogu-asya	1501-1736	5	0	0	gezilmedi
+	palembang-sultanligi	Palembang Sultanlığı	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	banten-sultanligi	Banten Sultanlığı	guneydogu-asya	1501-1736	9	0	0	gezilmedi
+	banjar-sultanligi	Bancar (Banjar) Sultanlığı	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	gova-makassar	Gova (Makassar) Sultanlığı	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	ternate-sultanligi	Ternate Sultanlığı (Moluk)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	tidore-sultanligi	Tidore Sultanlığı (Moluk)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	banda-adalari	Banda Adaları (Orang Kaya Meclisleri)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	bali-kralliklari	Bali Krallıkları (Gelgel, Klungkung, Karangasem)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	pagaruyung	Pagaruyung (Minangkabau) Krallığı	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	timor-beylikleri	Timor Beylikleri (Liurai'lar)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	filipin-racaliklari	Filipin Racalıkları (Tondo, Maynila, Cebu, Butuan)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	magindanao-sultanligi	Magindanao Sultanlığı	guneydogu-asya	1501-1736	5	0	0	gezilmedi
+	nguyen-beyligi	Nguyễn Beyleri (Đàng Trong)	guneydogu-asya	1501-1736	5	0	0	gezilmedi
+	fransiz-cinhindi	Fransız Çinhindi (Indochine française)	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	hanthawaddy	Hanthawaddy Krallığı (Mon, Peygu)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	pagan	Pagan Krallığı (Burma) — Son Dönem	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	tay-son	Tay Sơn Hanedanı	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	singhasari	Singhasari Krallığı (Cava)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	ho-hanedani	Hồ Hanedanı (Vietnam)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	tonburi	Thonburi Krallığı (Siyam)	guneydogu-asya	1736-1925	4	0	0	gezilmedi
+	tran-hanedani	Trần Hanedanı (Vietnam)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	laos-kralliklari	Laos Krallıkları (Luang Prabang, Vientiane, Champasak)	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	luang-prabang-krallik	Luang Prabang Krallığı (Lan Xang ardılı)	guneydogu-asya	1501-1736	1	0	0	gezilmedi
+	vientiane-krallik	Vientiane Krallığı (Lan Xang ardılı)	guneydogu-asya	1501-1736	2	0	0	gezilmedi
+	champasak-krallik	Champasak (Bassak) Krallığı (Lan Xang ardılı)	guneydogu-asya	1501-1736	1	0	0	gezilmedi
+	sukhothai	Sukhothai Krallığı (Siyam)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	samudra-pasai	Samudra Pasai Sultanlığı	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	sarawak-brooke	Sarawak (Brooke Hanedanı)	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	sunda-pajajaran	Sunda Krallığı (Pajajaran)	guneydogu-asya	1281-1501	8	0	0	gezilmedi
+	dogu-sumatra-sultanliklari	Doğu Sumatra Sultanlıkları (Jambi, Siyak, Deli, Indragiri)	guneydogu-asya	1501-1736	6	0	0	gezilmedi
+	pontianak	Pontianak Sultanlığı (Borneo)	guneydogu-asya	1736-1925	8	0	0	gezilmedi
+	kutai	Kutai Sultanlığı (Doğu Borneo)	guneydogu-asya	1501-1736	6	0	0	gezilmedi
+	bugis-kralliklari	Bugis Krallıkları (Bone, Wajo, Soppeng — Tellumpoccoe)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	bali-kralliklari-pejeng	Bali Pejeng Krallığı	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	endonezya-cumhuriyeti	Endonezya Cumhuriyeti	guneydogu-asya	1925-bugün	5	0	0	gezilmedi
+	filipin-commonwealth	Filipinler Milletler Topluluğu (Commonwealth)	guneydogu-asya	1925-bugün	7	0	0	gezilmedi
+	tien-le-hanedani	Erken Lê Hanedanı (Đại Cồ Việt)	guneydogu-asya	1281 öncesi	5	0	0	gezilmedi
+	ly-hanedani	Lý Hanedanı (Đại Việt)	guneydogu-asya	1281 öncesi	17	0	0	gezilmedi
+	srivijaya	Srivicaya (Śrīvijaya) Krallığı	guneydogu-asya	1281 öncesi	7	0	0	gezilmedi
+	medang	Medang (Mataram) Krallığı (Cava)	guneydogu-asya	1281 öncesi	8	0	0	gezilmedi
+	kahuripan	Kahuripan Krallığı (Airlangga, Doğu Cava)	guneydogu-asya	1281 öncesi	4	0	0	gezilmedi
+	jayakatwang-kadiri	Jayakatwang Kadiri'si (Cava)	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	kediri	Kediri (Panjalu) Krallığı (Doğu Cava)	guneydogu-asya	1281 öncesi	5	0	0	gezilmedi
+	bali-warmadewa	Bali Krallığı (Warmadewa Hanedanı)	guneydogu-asya	1281-1501	6	0	0	gezilmedi
+	hariphunchai	Hariphunchai (Haripuñjaya) Krallığı	guneydogu-asya	1281-1501	1	0	0	gezilmedi
+	lao-issara-hukumeti	Lao Issara Hükûmeti	guneydogu-asya	1925-bugün	4	0	0	gezilmedi
+	laos-kralligi	Laos Krallığı (tam bağımsızlık 1953)	guneydogu-asya	1925-bugün	4	0	0	gezilmedi
+	pathet-lao-hukumeti	Pathet Lao (Neo Lao Issara) Direniş Hükûmeti	guneydogu-asya	1925-bugün	5	0	0	gezilmedi
+	demokratik-kampucya	Kampuçya (Demokratik Kampuçya, Kızıl Kmerler)	guneydogu-asya	1925-bugün	9	0	0	gezilmedi
+	untac	UNTAC (BM Kamboçya Geçiş İdaresi)	guneydogu-asya	1925-bugün	10	0	0	gezilmedi
+	fed-malay-devletleri	Federe Malay Devletleri (Perak, Selangor, Negeri Sembilan, Pahang)	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	federe-olmayan-malay-devletleri	Federe Olmayan Malay Devletleri (Johor, Kedah, Kelantan, Perlis, Terengganu)	guneydogu-asya	1736-1925	4	0	0	gezilmedi
+	malaya-birligi	Malaya Birliği (Malayan Union)	guneydogu-asya	1925-bugün	4	0	0	gezilmedi
+	singapur-kolonisi	Singapur Kolonisi	guneydogu-asya	1925-bugün	4	0	0	gezilmedi
+	singapur	Singapur (özyönetim 1959; Malezya içi 1963-65; Cumhuriyet 1965)	guneydogu-asya	1925-bugün	8	0	0	gezilmedi
+	pasundan-devleti	Pasundan Devleti (Batı Cava)	guneydogu-asya	1925-bugün	5	0	0	gezilmedi
+	endonezya-dogu-timor	Doğu Timor (Endonezya idaresi, 27. eyalet)	guneydogu-asya	1925-bugün	13	0	0	gezilmedi
+	ispanyol-filipinler	İspanyol Filipinleri (Manila Genel Valiliği)	guneydogu-asya	1501-1736	5	0	0	gezilmedi
+	filipin-malolos-cumhuriyeti	Filipinler Birinci (Malolos) Cumhuriyeti	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	amerikan-filipinleri	Amerikan Filipinleri (Insular Government)	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	ming-annam-idaresi	Ming Çin'i Đại Việt İdaresi (Giao Chỉ)	guneydogu-asya	1281-1501	10	0	0	gezilmedi
+	vietnam-imparatorlugu-1945	Vietnam İmparatorluğu (Bảo Đại, Japon himayesi)	guneydogu-asya	1925-bugün	6	0	0	gezilmedi
+	bima-sultanligi	Bima Sultanlığı	guneydogu-asya	1501-1736	5	0	0	gezilmedi
+	mangkunegaran	Mangkunegaran Prensliği (Surakarta)	guneydogu-asya	1736-1925	8	0	0	gezilmedi
+	vietnam-dc	Vietnam Demokratik Cumhuriyeti (ilân)	guneydogu-asya	1925-bugün	7	0	0	gezilmedi
+	ingiliz-burma	İngiliz Burması	guneydogu-asya	1736-1925	6	0	0	gezilmedi
+	kuzey-borneo	İngiliz Kuzey Borneo (Chartered Company)	guneydogu-asya	1736-1925	5	0	0	gezilmedi
+	hollanda-malaka	Hollanda Malakası	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	portekiz-malaka	Portekiz Malakası	guneydogu-asya	1501-1736	6	0	0	gezilmedi
+	portekiz-timor	Portekiz Timoru	guneydogu-asya	1501-1736	4	0	0	gezilmedi
+	sipsong-panna	Sipsong Panna (Çiang Rung, Tai Lü) Krallığı	guneydogu-asya	1281-1501	12	0	0	gezilmedi
+	funan	Funan Krallığı	guneydogu-asya	1281 öncesi	5	0	0	gezilmedi
+	chenla	Chenla (Zhenla) Krallığı	guneydogu-asya	1281 öncesi	7	0	0	gezilmedi
+	linyi-champa	Linyi (Champa'nın İlk Dönemi)	guneydogu-asya	1281 öncesi	12	0	0	gezilmedi
+	dvaravati	Dvaravati Mon Krallıkları	guneydogu-asya	1281 öncesi	4	0	0	gezilmedi
+	van-xuan	Van Xuan (Erken Ly)	guneydogu-asya	1281 öncesi	6	0	0	gezilmedi
+	dinh	Dinh Hanedanı (Dai Co Viet)	guneydogu-asya	1281 öncesi	4	0	0	gezilmedi
+	sarawak-tac-kolonisi	Sarawak Tac Kolonisi	guneydogu-asya	1925-bugün	7	0	0	gezilmedi
+	filipinler-cumhuriyeti	Filipinler Cumhuriyeti	guneydogu-asya	1925-bugün	6	0	0	gezilmedi
+	kuzey-borneo-tac-kolonisi	Kuzey Borneo Tâc Kolonisi (İngiliz, Labuan dahil)	guneydogu-asya	1925-bugün	4	0	0	gezilmedi
+	malezya	Malezya (Malaya Federasyonu 1957; Malezya 1963-09-16)	guneydogu-asya	1925-bugün	11	0	0	gezilmedi
+	myanmar-birmanya	Birmanya Birligi (Myanmar)	guneydogu-asya	1925-bugün	7	0	0	gezilmedi
+	untaet	UNTAET (BM Doğu Timor Geçici İdaresi)	guneydogu-asya	1925-bugün	8	0	0	gezilmedi
+	guney-vietnam	Güney Vietnam (Vietnam Devleti 1949 -> Vietnam Cumhuriyeti 1955)	guneydogu-asya	1925-bugün	7	0	0	gezilmedi
+	khmer-cumhuriyeti	Khmer Cumhuriyeti (Lon Nol)	guneydogu-asya	1925-bugün	8	0	0	gezilmedi
+	kampucya-halk-cumhuriyeti	Kampucya Halk Cumhuriyeti -> Kambocya Devleti	guneydogu-asya	1925-bugün	11	0	0	gezilmedi
+	laos-demokratik-halk-cumhuriyeti	Laos Demokratik Halk Cumhuriyeti	guneydogu-asya	1925-bugün	10	0	0	gezilmedi
+	luwu	Luwu Krallığı (Güney Sulawesi)	guneydogu-asya	1281-1501	5	0	0	gezilmedi
+	buton	Buton (Wolio) Sultanlığı	guneydogu-asya	1281-1501	7	0	0	gezilmedi
+	khok-phanom-di-neolitik	Khok Phanom Di Neolitiği (Orta Tayland kıyısı)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ban-chiang-kultur	Ban Chiang Kültürü (Kuzeydoğu Tayland)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	kalingga-holing	Kalingga (Holing)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	tambralinga	Tambralinga	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	lavo	Lavo (Lopburi)	guneydogu-asya	1281-1501	9	0	0	gezilmedi
+	vesali-chandra	Vesali (Chandra Hanedanı, Arakan)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	khuc-tu-tri	Khúc Özerk Valiliği (An Nam)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	ngo-hanedani	Ngo Hanedanı (Ngo Quyen)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	duong-dinh-nghe	Dương Đình Nghệ Özerkliği	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	12-su-quan	On Iki Sứ Quân	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	chitu	Chitu (Kızıl Toprak)	guneydogu-asya	1281-1501	1	0	0	gezilmedi
+	perlak	Perlak (Peureulak) Sultanlığı	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	hamsavati-pegu	Hamsavati (Pegu) Mon Krallığı	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	launggyet	Arakan - Launggyet Hanedanı	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	janggala	Janggala	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	phayao	Phayao	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	halin	Halin (Pyu)	guneydogu-asya	1281 öncesi	5	0	0	gezilmedi
+	pyu-sehir-devletleri	Pyu Şehir Devletleri	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	sri-ksetra	Sri Ksetra (Thayekhittaya)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	langkasuka	Langkasuka	guneydogu-asya	1281-1501	7	0	0	gezilmedi
+	kedah-kadaram	Kedah (Kataha / Kadaram)	guneydogu-asya	1281-1501	4	0	0	gezilmedi
+	kutai-martapura	Kutai Martapura (Mulavarman)	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	pan-pan	Pan Pan	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	kantoli	Kantoli (Kan-t'o-li)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	tarumanagara	Tarumanagara	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	triyu-viet-vuong	Triệu Việt Vương (Triệu Quang Phục)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	melayu-jambi	Melayu (Mo-lo-yu, Jambi)	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	sailendra	Sailendra Hanedanı	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	chenla-su	Su Chenla (Water Chenla)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	chenla-toprak	Toprak Chenla (Land Chenla)	guneydogu-asya	1281 öncesi	3	0	0	gezilmedi
+	tondo	Tondo	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	thaton-mon	Thaton (Ramannadesa / Mon)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	mi-chen	Mi-ch'en (Pegu Körfezi krallığı)	guneydogu-asya	1281 öncesi	2	0	0	gezilmedi
+	butuan	Butuan Racalığı	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	cebu-racaligi	Cebu Racalığı	guneydogu-asya	1501-1736	2	0	0	gezilmedi
+	lamuri	Lamuri (Ilamuridesam / Lan-wu-li)	guneydogu-asya	1281-1501	2	0	0	gezilmedi
+	trinh-lordlari	Trịnh Lordları (Đàng Ngoài)	guneydogu-asya	1501-1736	5	0	0	gezilmedi
+	timor-leste	Doğu Timor Demokratik Cumhuriyeti (Timor-Leste)	guneydogu-asya	1925-bugün	4	0	0	gezilmedi
+	vietnam-sosyalist-cumhuriyeti	Vietnam Sosyalist Cumhuriyeti	guneydogu-asya	1925-bugün	1	0	0	gezilmedi
+	granada	Gırnata (Nasrî) Emirliği	iberya	1281-1501	5	0	0	gezilmedi
+	navarra	Navarra Krallığı	iberya	1281-1501	4	0	0	gezilmedi
+	mayorka	Mayorka Krallığı	iberya	1281-1501	15	0	0	gezilmedi
+	endulus-emevi	Endülüs Emevîleri (Kurtuba Emirliği / Hilâfeti)	iberya	1281 öncesi	14	0	0	gezilmedi
+	endulus-tavaif	Mülûkü't-tavâif (Endülüs tâife emirlikleri)	iberya	1281 öncesi	16	0	0	gezilmedi
+	leon-kralligi	León Krallığı	iberya	1281 öncesi	10	0	0	gezilmedi
+	barselona-kontlugu	Barselona Kontluğu (Katalan kontlukları)	iberya	1281 öncesi	13	0	0	gezilmedi
+	andorra	Andorra Eş-Prensliği	iberya	1281-1501	14	0	0	gezilmedi
+	cebelitarik-ingiliz	Cebelitarık (İngiliz Denizaşırı Toprağı)	iberya	1501-1736	8	0	0	gezilmedi
+	toledo-zunnunler	Zünnûnîler (Toledo Taifası)	iberya	1281 öncesi	6	0	0	gezilmedi
+	zaragoza-hudiler	Hûdîler (Saragosa Taifası)	iberya	1281 öncesi	4	0	0	gezilmedi
+	murcia-ibn-merdenis	Murcia/Valensiya Emirliği (İbn Merdenîş)	iberya	1281 öncesi	5	0	0	gezilmedi
+	sevilla-abbadiler	Abbâdîler (Sevilla Taifası)	iberya	1281 öncesi	9	0	0	gezilmedi
+	granada-ziriler	Zîrîler (Gırnata Taifası)	iberya	1281 öncesi	9	0	0	gezilmedi
+	cid-valensiya	Valensiya (El Cid) Prensliği	iberya	1281 öncesi	4	0	0	gezilmedi
+	vizigot	Vizigot (Batı Got) Krallığı (Tolosa -> Toledo)	iberya	1281 öncesi	6	0	0	gezilmedi
+	suev	Suev Krallığı (Galicia)	iberya	1281 öncesi	5	0	0	gezilmedi
+	asturias	Asturias Krallığı	iberya	1281 öncesi	11	0	0	gezilmedi
+	valensiya-kralligi	Valensiya Krallığı (Aragon Tacı)	iberya	1281-1501	7	0	0	gezilmedi
+	los-millares-kultur	Los Millares Bakır Çağı topluluğu (Almería)	iberya	1281 öncesi	2	0	0	gezilmedi
+	el-argar-kultur	El Argar Kültürü (Güneydoğu İberya)	iberya	1281 öncesi	2	0	0	gezilmedi
+	galicia-kralligi	Galiçya Krallığı	iberya	1281 öncesi	2	0	0	gezilmedi
+	sobrarbe-ribagorza	Sobrarbe-Ribagorza Kontluklari	iberya	1281 öncesi	2	0	0	gezilmedi
+	pallars	Pallars Kontluklari	iberya	1281 öncesi	2	0	0	gezilmedi
+	urgell	Urgell Kontluğu	iberya	1281-1501	2	0	0	gezilmedi
+	empuries	Empuries (Ampurias) Kontluğu	iberya	1281-1501	2	0	0	gezilmedi
+	besalu	Besalu Kontluğu	iberya	1281 öncesi	2	0	0	gezilmedi
+	bobastro	Bobastro (İbn Hafsun Emirliği)	iberya	1281 öncesi	2	0	0	gezilmedi
+	badajoz-aftasiler	Aftasiler (Badajoz Taifesi)	iberya	1281 öncesi	2	0	0	gezilmedi
+	denia	Daniye Taifesi (Mucahid)	iberya	1281 öncesi	2	0	0	gezilmedi
+	almeria-tavaif	Elmeriyye Taifesi	iberya	1281 öncesi	2	0	0	gezilmedi
+	malaga-hammudiler	Hammudiler (Malaga Taifesi)	iberya	1281 öncesi	2	0	0	gezilmedi
+	valensiya-amiriler	Amiriler (Belensiye Taifesi)	iberya	1281 öncesi	2	0	0	gezilmedi
+	albarracin	Beni Razin (Albarrasin)	iberya	1281 öncesi	2	0	0	gezilmedi
+	niebla	Niebla Taifesi	iberya	1281 öncesi	2	0	0	gezilmedi
+	tortosa-lleida	Turtusa-Larida Taifeleri	iberya	1281 öncesi	2	0	0	gezilmedi
+	balear-tavaif	Mayurka Taifesi (Murtada)	iberya	1281 öncesi	2	0	0	gezilmedi
+	kacar-esterabad	Kaçar Beyliği (Esterâbâd, Muhammed Hasan Han)	iran	1736-1925	5	0	0	gezilmedi
+	celayirli	Celâyirliler	iran	1281-1501	6	0	0	gezilmedi
+	lur-i-buzurg	Lür-i Büzürg Atabegliği (Hazaraspîler)	iran	1281-1501	6	0	0	gezilmedi
+	lur-i-kucek	Lür-i Küçek Atabegliği	iran	1281-1501	5	0	0	gezilmedi
+	serbedariler	Serbedârîler	iran	1281-1501	14	0	0	gezilmedi
+	kert	Kertler (Herat)	iran	1281-1501	9	0	0	gezilmedi
+	muzafferi	Muzafferî Hanedanı	iran	1281-1501	7	0	0	gezilmedi
+	incu	İncû Hanedanı	iran	1281-1501	9	0	0	gezilmedi
+	kutlughanli	Kutluğhanlılar	iran	1281-1501	12	0	0	gezilmedi
+	gilan-kiya	Kârkiyâ Hânedanı (Gilân)	iran	1281-1501	14	0	0	gezilmedi
+	mazenderan-marasi	Mar'aşî Seyyidleri (Mâzenderan)	iran	1281-1501	6	0	0	gezilmedi
+	ilhanli	İlhanlı Devleti	iran	1281-1501	8	0	0	gezilmedi
+	galzay	Galzaylar (Hotakî Afgan Devleti)	iran	1501-1736	10	0	0	gezilmedi
+	hurmuz-sultanligi	Hürmüz Sultanlığı	iran	1281-1501	7	0	0	gezilmedi
+	buyuk-selcuklu	Büyük Selçuklu Devleti	iran	1281 öncesi	12	0	0	gezilmedi
+	kirman-selcuklu	Kirman Selçukluları	iran	1281 öncesi	9	0	0	gezilmedi
+	irak-selcuklu	Irak Selçukluları	iran	1281 öncesi	11	0	0	gezilmedi
+	buveyhi	Büveyhîler	iran	1281 öncesi	12	0	0	gezilmedi
+	ziyari	Ziyârîler	iran	1281 öncesi	11	0	0	gezilmedi
+	kakuyi	Kâkûyîler (Kâkeveyhîler)	iran	1281 öncesi	11	0	0	gezilmedi
+	revvadi	Revvâdîler	iran	1281 öncesi	11	0	0	gezilmedi
+	bavendi	Bâvendîler	iran	1281-1501	5	0	0	gezilmedi
+	salgurlu	Salgurlular (Fars Atabegleri)	iran	1281-1501	10	0	0	gezilmedi
+	ildenizli	İldenizliler (Azerbaycan Atabegleri)	iran	1281 öncesi	10	0	0	gezilmedi
+	ahmedili	Ahmedîlîler (Merâga Atabegleri)	iran	1281 öncesi	11	0	0	gezilmedi
+	yezd-atabegligi	Yezd Atabegleri	iran	1281-1501	7	0	0	gezilmedi
+	alamut-nizari	Nizârî İsmâilî Devleti (Alamut)	iran	1281 öncesi	8	0	0	gezilmedi
+	annazi	Annâzîler	iran	1281 öncesi	11	0	0	gezilmedi
+	musafiri	Müsâfirîler (Sellârîler, Kengerîler)	iran	1281 öncesi	10	0	0	gezilmedi
+	badusbani	Bâdüsbânîler (Rûyân üstândârları)	iran	1281-1501	13	0	0	gezilmedi
+	sasani	Sâsânî İmparatorluğu	iran	1281 öncesi	15	0	0	gezilmedi
+	tahiri-horasan	Tâhirîler (Horasan)	iran	1281 öncesi	8	0	0	gezilmedi
+	saffari	Saffârîler	iran	1281 öncesi	14	0	0	gezilmedi
+	gilan-sovyet-cumhuriyeti	İran Sosyalist Sovyet Cumhuriyeti (Gîlân Cumhuriyeti, Kuçek Han)	iran	1736-1925	6	0	0	gezilmedi
+	cobaniler	Çobânîler (Çûbânîler)	iran	1281-1501	4	0	0	gezilmedi
+	musasa	Müşa'şa'îler (Hüveyze, Arabistan/Huzistan)	iran	1281-1501	12	0	0	gezilmedi
+	elam-simaski	Elam — Şimaşki Hanedanı	iran	1281 öncesi	2	0	0	gezilmedi
+	elam-sukkalmah	Elam — Sukkalmah (Eparti) Hanedanı	iran	1281 öncesi	2	0	0	gezilmedi
+	elam-orta	Orta Elam Krallığı (Kidinuid, Igehalkid, Sutrukid)	iran	1281 öncesi	5	0	0	gezilmedi
+	elam-yeni	Yeni Elam Krallığı	iran	1281 öncesi	10	0	0	gezilmedi
+	ahamenis	Ahameniş (Pers) İmparatorluğu	iran	1281 öncesi	8	0	0	gezilmedi
+	iskender-imparatorlugu	Büyük İskender İmparatorluğu	iran	1281 öncesi	8	0	0	gezilmedi
+	part	Part (Arsakid) İmparatorluğu	iran	1281 öncesi	6	0	0	gezilmedi
+	elymais	Elymais Krallığı	iran	1281 öncesi	4	0	0	gezilmedi
+	taberistan-zeydi	Taberistan Zeydileri (Aleviler) — I. donem	iran	1281 öncesi	4	0	0	gezilmedi
+	awan	Awan Krallığı (Elam, Erken Elam)	iran	1281 öncesi	3	0	0	gezilmedi
+	medya	Medya (Med) Krallığı	iran	1281 öncesi	7	0	0	gezilmedi
+	manna	Manna (Mannea) Krallığı	iran	1281 öncesi	4	0	0	gezilmedi
+	dulefi	Dülefîler (Delefîler / Dulafidler)	iran	1281 öncesi	6	0	0	gezilmedi
+	taberistan-zeydi-ii	Taberistan Zeydîleri (Hüseynî kolu) — II. dönem	iran	1281 öncesi	2	0	0	gezilmedi
+	hissar-kultur	Hissar I–III (Damghan, İran platosu)	iran	1281 öncesi	2	0	0	gezilmedi
+	yahya-donemleri	Tepe Yahya Dönemleri VII–I (Kirman)	iran	1281 öncesi	2	0	0	gezilmedi
+	parsua	Parsua (Parsumaş) Krallığı	iran	1281 öncesi	2	0	0	gezilmedi
+	teispid-pers	Teispid Pers Krallığı	iran	1281 öncesi	2	0	0	gezilmedi
+	sacilar	Sâcîler (Ebü's-Sâcoğulları)	iran	1281 öncesi	2	0	0	gezilmedi
+	hasanveyhiler	Hasanveyhîler (Berzikânî Kürt emirliği)	iran	1281 öncesi	2	0	0	gezilmedi
+	azerbaycan-milli-hukumeti	Azerbaycan Millî Hükûmeti (Pişeverî — Muhtar Azerbaycan Cumhuriyeti)	iran	1925-bugün	4	0	0	gezilmedi
+	sistan-mihribani	Mihribânîler (Sistan Melikleri)	iran	1281-1501	5	0	0	gezilmedi
+	napoli	Napoli Krallığı / İki Sicilya	italya	1281-1501	6	0	0	gezilmedi
+	milano-dukaligi	Milano Dükalığı	italya	1281-1501	5	0	0	gezilmedi
+	floransa	Floransa Cumhuriyeti	italya	1281-1501	4	0	0	gezilmedi
+	toskana	Floransa / Toskana Büyük Dükalığı	italya	1501-1736	4	0	0	gezilmedi
+	savoya	Savoya Kontluğu / Dükalığı	italya	1281-1501	9	0	0	gezilmedi
+	sardinya-piyemonte	Sardinya-Piyemonte Krallığı (Savoya)	italya	1501-1736	4	0	0	gezilmedi
+	italya	İtalya Krallığı	italya	1736-1925	11	0	0	gezilmedi
+	siena	Siena Cumhuriyeti	italya	1281-1501	9	0	0	gezilmedi
+	ferrara	Este Devleti (Ferrara / Modena)	italya	1281-1501	4	0	0	gezilmedi
+	modena	Modena ve Reggio Dükalığı (Este)	italya	1501-1736	2	0	0	gezilmedi
+	bonacolsi	Bonacolsi Senyörlüğü (Mantova)	italya	1281-1501	8	0	0	gezilmedi
+	della-scala	Della Scala (Scaligeri) Senyörlüğü (Verona)	italya	1281-1501	4	0	0	gezilmedi
+	como-komunu	Como Komünü	italya	1281-1501	2	0	0	gezilmedi
+	brescia-komunu	Brescia Komünü	italya	1281-1501	1	0	0	gezilmedi
+	bergamo-komunu	Bergamo Komünü	italya	1281-1501	2	0	0	gezilmedi
+	carrara	Carrara Senyörlüğü (Padova)	italya	1281-1501	6	0	0	gezilmedi
+	visconti	Visconti Senyörlüğü (Milano)	italya	1281-1501	6	0	0	gezilmedi
+	mantua	Mantua Dukalığı (Gonzaga)	italya	1281-1501	9	0	0	gezilmedi
+	parma	Parma Dukalığı (Farnese / Bourbon)	italya	1501-1736	13	0	0	gezilmedi
+	piza	Pisa Cumhuriyeti	italya	1281-1501	12	0	0	gezilmedi
+	piza-ikinci-cumhuriyet	Pisa İkinci Cumhuriyeti (1494-1509)	italya	1281-1501	2	0	0	gezilmedi
+	piombino	Piombino Prensliği (Appiani → Ludovisi → Boncompagni)	italya	1281-1501	10	0	0	gezilmedi
+	italya-napolyon	Cisalpin Cumhuriyeti → İtalya Cumhuriyeti → İtalya Krallığı (Napolyon)	italya	1736-1925	12	0	0	gezilmedi
+	arborea	Arborea Yargıçlığı (Sardinya)	italya	1281-1501	4	0	0	gezilmedi
+	sicilya-emirligi	Sicilya Emirliği (Kelbîler ve ardıl mahallî emirlikler)	italya	1281 öncesi	13	0	0	gezilmedi
+	apulya-dukaligi	Apulya ve Calabria Dükalığı (Norman)	italya	1281 öncesi	7	0	0	gezilmedi
+	sicilya-kralligi	Sicilya Krallığı (Norman Sicilya Kontluğu dahil)	italya	1281-1501	10	0	0	gezilmedi
+	italya-cumhuriyeti	İtalya Cumhuriyeti	italya	1925-bugün	9	0	0	gezilmedi
+	triyeste-serbest-toprak	Triyeste Serbest Toprağı (A bölgesi Anglo-Amerikan, B bölgesi Yugoslav askerî idaresi)	italya	1925-bugün	5	0	0	gezilmedi
+	malta-ingiliz	Malta (İngiliz himayesi 1800 → Taç Kolonisi 1813)	italya	1736-1925	5	0	0	gezilmedi
+	malta	Malta (bağımsızlık 1964; Cumhuriyet 1974-12-13)	italya	1925-bugün	4	0	0	gezilmedi
+	anglo-korsika-krallik	Anglo-Korsika Krallığı	italya	1736-1925	6	0	0	gezilmedi
+	amalfi-cumhuriyeti	Amalfi Cumhuriyeti/Dükalığı	italya	1281 öncesi	8	0	0	gezilmedi
+	napoli-dukaligi	Napoli Dükalığı	italya	1281 öncesi	7	0	0	gezilmedi
+	salerno-prensligi	Salerno Prensliği	italya	1281 öncesi	6	0	0	gezilmedi
+	benevento-papalik	Benevento Prensliği	italya	1281 öncesi	2	0	0	gezilmedi
+	sicilya-aragon	Sicilya Krallığı (Aragon/Trinacria)	italya	1281-1501	11	0	0	gezilmedi
+	sardinya-aragon	Sardinya Krallığı (Aragon/İspanyol)	italya	1281-1501	11	0	0	gezilmedi
+	lombardiya-venedik	Lombardiya-Venedik Krallığı	italya	1736-1925	5	0	0	gezilmedi
+	verona-scaliger	Verona (Della Scala) Signoria'sı	italya	1281-1501	8	0	0	gezilmedi
+	montferrat-markizligi	Montferrat Markizliği	italya	1281-1501	5	0	0	gezilmedi
+	aquileia-patrikligi	Aquileia Patrikhanesi (Friuli)	italya	1281-1501	8	0	0	gezilmedi
+	salo-cumhuriyeti	İtalyan Sosyal Cumhuriyeti (Salò)	italya	1925-bugün	6	0	0	gezilmedi
+	san-marino	San Marino Cumhuriyeti	italya	1281-1501	7	0	0	gezilmedi
+	malta-fransiz	Malta Fransız İşgali	italya	1736-1925	4	0	0	gezilmedi
+	roma-cumhuriyeti-1798	Roma Cumhuriyeti (Fransız himayesi)	italya	1736-1925	8	0	0	gezilmedi
+	roma-cumhuriyeti-1849	Roma Cumhuriyeti (Mazzini)	italya	1736-1925	5	0	0	gezilmedi
+	partenopea-cumhuriyeti	Partenopa Cumhuriyeti	italya	1736-1925	4	0	0	gezilmedi
+	ligurya-cumhuriyeti	Ligurya Cumhuriyeti	italya	1736-1925	6	0	0	gezilmedi
+	korsika-cumhuriyeti	Korsika (Paoli) Cumhuriyeti	italya	1736-1925	9	0	0	gezilmedi
+	gaeta-dukaligi	Gaeta Dükalığı	italya	1281 öncesi	9	0	0	gezilmedi
+	taranto-prensligi	Taranto Prensliği	italya	1281-1501	8	0	0	gezilmedi
+	rimini-malatesta	Rimini Malatesta Senyörlüğü	italya	1281-1501	2	0	0	gezilmedi
+	urbino-dukaligi	Urbino Dükalığı	italya	1281-1501	11	0	0	gezilmedi
+	padova-carrara	Padova (Carrara) Signoria'sı	italya	1281-1501	7	0	0	gezilmedi
+	saluzzo-markizligi	Saluzzo Markizliği	italya	1281-1501	6	0	0	gezilmedi
+	trento-piskoposlugu	Trento Prens-Piskoposluğu	italya	1281-1501	10	0	0	gezilmedi
+	venedik-1848	San Marco (Venedik) Cumhuriyeti 1848	italya	1736-1925	5	0	0	gezilmedi
+	lucca-dukaligi	Lucca Dükalığı	italya	1736-1925	5	0	0	gezilmedi
+	malta-kolonisi	Malta (İngiliz Koruması / Taç Kolonisi)	italya	1736-1925	5	0	0	gezilmedi
+	sirakuza	Sirakuza (Syrakousai)	italya	1281 öncesi	11	0	0	gezilmedi
+	roma-kralligi	Roma Krallığı	italya	1281 öncesi	8	0	0	gezilmedi
+	roma-cumhuriyeti	Roma Cumhuriyeti	italya	1281 öncesi	9	0	0	gezilmedi
+	roma-imp	Roma İmparatorluğu (Prinkipat-Dominat, birleşik)	italya	1281 öncesi	9	0	0	gezilmedi
+	odoakar	Odoakar'ın İtalya Krallığı	italya	1281 öncesi	9	0	0	gezilmedi
+	dogu-got	Doğu Got (Ostrogot) Krallığı	italya	1281 öncesi	6	0	0	gezilmedi
+	langobard	Lombard (Langobard) Krallığı	italya	1281 öncesi	8	0	0	gezilmedi
+	karolenj-italya	İtalya Krallığı (Karolenj-Berengar dönemi)	italya	1281 öncesi	6	0	0	gezilmedi
+	etrusk-sehir-devletleri	Etrüsk Şehir Devletleri (Oniki Şehir Birliği)	italya	1281 öncesi	9	0	0	gezilmedi
+	ravenna-eksarhligi	Ravenna Eksarhlığı (Bizans İtalyası)	italya	1281 öncesi	7	0	0	gezilmedi
+	lucca-cumhuriyeti	Lucca Cumhuriyeti (Komünü)	italya	1281-1501	7	0	0	gezilmedi
+	malta-gantija-tarxien	Malta Neolitiği: Ġgantija ve Tarxien evreleri	italya	1281 öncesi	2	0	0	gezilmedi
+	etrusk-tarquinia	Tarquinia (Tarchna) Şehir Devleti	italya	1281 öncesi	2	0	0	gezilmedi
+	sybaris	Sybaris	italya	1281 öncesi	2	0	0	gezilmedi
+	kroton	Kroton	italya	1281 öncesi	2	0	0	gezilmedi
+	taras	Taras (Tarentum)	italya	1281 öncesi	2	0	0	gezilmedi
+	leontinoi	Leontinoi	italya	1281 öncesi	2	0	0	gezilmedi
+	megara-hyblaia	Megara Hyblaia	italya	1281 öncesi	2	0	0	gezilmedi
+	selinous	Selinous	italya	1281 öncesi	2	0	0	gezilmedi
+	himera	Himera	italya	1281 öncesi	2	0	0	gezilmedi
+	mozia	Mozia (Motya)	italya	1281 öncesi	2	0	0	gezilmedi
+	insubres-kabile-devleti	Insubres Kelt Birliği	italya	1281 öncesi	2	0	0	gezilmedi
+	friuli-dukaligi-lombard	Friuli Lombard Dukalığı	italya	1281 öncesi	2	0	0	gezilmedi
+	spoleto-dukaligi	Spoleto Dukalığı	italya	1281 öncesi	2	0	0	gezilmedi
+	capua-prensligi	Capua Prensliği (Lombard ve Norman)	italya	1281 öncesi	2	0	0	gezilmedi
+	bari-emirligi	Bari Emirliği	italya	1281 öncesi	2	0	0	gezilmedi
+	bizans-katepanlik-italya	Bizans İtalya Katepanlığı	italya	1281 öncesi	2	0	0	gezilmedi
+	toskana-markizligi	Toskana Markizliği	italya	1281 öncesi	2	0	0	gezilmedi
+	ivrea-markizligi	Ivrea Markizliği	italya	1281 öncesi	2	0	0	gezilmedi
+	torino-markizligi	Torino (Arduinik) Markizliği	italya	1281 öncesi	2	0	0	gezilmedi
+	kanosa-hanedani	Kanosa Hanedanlığı (Canossa/Matilda)	italya	1281 öncesi	2	0	0	gezilmedi
+	aversa-kontlugu	Aversa Kontluğu	italya	1281 öncesi	2	0	0	gezilmedi
+	apulya-kontlugu-melfi	Apulya Kontluğu (Melfi)	italya	1281 öncesi	2	0	0	gezilmedi
+	lombard-birligi	Lombard Birliği (Lega Lombarda)	italya	1281 öncesi	2	0	0	gezilmedi
+	roma-komunu	Roma Komünü ve Senatosu	italya	1281 öncesi	2	0	0	gezilmedi
+	bologna-komunu	Bologna Komünü	italya	1281-1501	2	0	0	gezilmedi
+	padova-komunu	Padova Komünü	italya	1281-1501	2	0	0	gezilmedi
+	verona-komunu	Verona Komünü	italya	1281 öncesi	2	0	0	gezilmedi
+	ezzelino-signoria	Ezzelino da Romano Signoria'sı	italya	1281 öncesi	2	0	0	gezilmedi
+	ancona-cumhuriyeti	Ancona Cumhuriyeti	italya	1281-1501	2	0	0	gezilmedi
+	pavia-komunu	Pavia Komünü	italya	1281-1501	2	0	0	gezilmedi
+	cremona-komunu	Cremona Komünü	italya	1281-1501	2	0	0	gezilmedi
+	parma-komunu	Parma Komünü	italya	1281-1501	2	0	0	gezilmedi
+	piacenza-komunu	Piacenza Komünü	italya	1281-1501	2	0	0	gezilmedi
+	modena-komunu	Modena Komünü	italya	1281-1501	2	0	0	gezilmedi
+	perugia-komunu	Perugia Komünü	italya	1281-1501	2	0	0	gezilmedi
+	asti-komunu	Asti Komünü	italya	1281-1501	2	0	0	gezilmedi
+	vercelli-komunu	Vercelli Komünü	italya	1281-1501	2	0	0	gezilmedi
+	alessandria-komunu	Alessandria Komünü	italya	1281-1501	2	0	0	gezilmedi
+	visconti-signoria	Visconti Signoria'sı (Milano)	italya	1281-1501	2	0	0	gezilmedi
+	brixen-piskoposlugu	Brixen (Bressanone) Prens-Piskoposluğu	italya	1281-1501	2	0	0	gezilmedi
+	della-torre-signoria	Della Torre (Torriani) Signoria'sı (Milano)	italya	1281 öncesi	2	0	0	gezilmedi
+	kyme-cumae	Kyme (Cumae)	italya	1281 öncesi	2	0	0	gezilmedi
+	zankle-messana	Zankle (Messana)	italya	1281 öncesi	2	0	0	gezilmedi
+	akragas	Akragas (Agrigentum)	italya	1281 öncesi	2	0	0	gezilmedi
+	alalia-korsika	Alalia (Fokaia kolonisi, Korsika)	italya	1281 öncesi	2	0	0	gezilmedi
+	bruttii-birligi	Brettii Birliği	italya	1281 öncesi	2	0	0	gezilmedi
+	gurcistan	Gürcistan Krallığı/Krallıkları	kafkasya	1281-1501	12	0	0	gezilmedi
+	imereti	İmereti Krallığı	kafkasya	1281-1501	8	0	0	gezilmedi
+	gurcistan-demokratik-cumhuriyeti	Gürcistan Demokratik Cumhuriyeti	kafkasya	1736-1925	12	0	0	gezilmedi
+	ermenistan-demokratik-cumhuriyeti	Ermenistan Demokratik Cumhuriyeti	kafkasya	1736-1925	11	0	0	gezilmedi
+	azerbaycan-demokratik-cumhuriyeti	Azerbaycan Demokratik Cumhuriyeti	kafkasya	1736-1925	11	0	0	gezilmedi
+	sirvansah	Şirvanşahlar	kafkasya	1281-1501	7	0	0	gezilmedi
+	transkafkasya	Transkafkasya (Komiserlik → Seym → Demokratik Federatif Cumhuriyet)	kafkasya	1736-1925	8	0	0	gezilmedi
+	kabartay	Kabartay (Kabardey) Beylikleri	kafkasya	1281-1501	2	0	0	gezilmedi
+	kumuk-samhalligi	Kumuk Şamhallığı (Tarki)	kafkasya	1501-1736	4	0	0	gezilmedi
+	kaheti-kralligi	Kaheti Krallığı	kafkasya	1281-1501	13	0	0	gezilmedi
+	cerkez	Çerkez Kabile Birlikleri — Batı Grubu (Adige)	kafkasya	1281-1501	4	0	0	gezilmedi
+	kuba-hanligi	Kuba Hanlığı	kafkasya	1501-1736	4	0	0	gezilmedi
+	samtshe-atabegligi	Samçhe (Meskheti, Ahıska/Çıldır) Atabekliği	kafkasya	1281-1501	6	0	0	gezilmedi
+	revan-hanligi	Revan (Erivan) Hanlığı	kafkasya	1736-1925	7	0	0	gezilmedi
+	cenub-i-garbi-kafkas	Cenûb-ı Garbî Kafkas Hükûmet-i Muvakkate-i Milliyesi (Kars)	kafkasya	1736-1925	6	0	0	gezilmedi
+	kartli-kralligi	Kartli Krallığı	kafkasya	1281-1501	10	0	0	gezilmedi
+	megrelya-prensligi	Megrelya (Dadyan / Odişi) Prensliği	kafkasya	1501-1736	11	0	0	gezilmedi
+	guria-prensligi	Guria (Güryel) Prensliği	kafkasya	1501-1736	4	0	0	gezilmedi
+	abhazya-prensligi	Abhazya (Şervaşidze / Çaçba) Prensliği	kafkasya	1281-1501	9	0	0	gezilmedi
+	ani-bagratli-kralligi	Ani Bagratlı Ermeni Krallığı	kafkasya	1281 öncesi	9	0	0	gezilmedi
+	kars-vanand-kralligi	Kars (Vanand) Ermeni Krallığı	kafkasya	1281 öncesi	6	0	0	gezilmedi
+	lori-kralligi	Taşir-Dzoraget (Lori) Ermeni Krallığı	kafkasya	1281 öncesi	7	0	0	gezilmedi
+	seddadiler-gence	Şeddâdîler (Gence/Arrân kolu)	kafkasya	1281 öncesi	4	0	0	gezilmedi
+	seddadiler-ani	Şeddâdîler (Ani kolu)	kafkasya	1281 öncesi	5	0	0	gezilmedi
+	derbent-hasimi-emirligi	Derbend (Bâbülebvâb) Hâşimî Emirliği	kafkasya	1281 öncesi	13	0	0	gezilmedi
+	sacogullari	Sâcoğulları (Azerbaycan)	kafkasya	1281 öncesi	15	0	0	gezilmedi
+	gurcistan-cumhuriyeti	Gürcistan Cumhuriyeti	kafkasya	1925-bugün	6	0	0	gezilmedi
+	ermenistan-cumhuriyeti	Ermenistan Cumhuriyeti	kafkasya	1925-bugün	6	0	0	gezilmedi
+	abhazya-cumhuriyeti	Abhazya Cumhuriyeti (fiilî)	kafkasya	1925-bugün	3	0	0	gezilmedi
+	guney-osetya	Güney Osetya (fiilî)	kafkasya	1925-bugün	10	0	0	gezilmedi
+	daglik-karabag	Dağlık Karabağ Cumhuriyeti (Artsakh; fiilî)	kafkasya	1925-bugün	8	0	0	gezilmedi
+	azerbaycan-cumhuriyeti	Azerbaycan Cumhuriyeti	kafkasya	1925-bugün	7	0	0	gezilmedi
+	ickerya	Çeçenistan Içkerya Cumhuriyeti (fiilî)	kafkasya	1925-bugün	7	0	0	gezilmedi
+	vaspurakan-kralligi	Vaspurakan Ermeni Krallığı (Artsruni)	kafkasya	1281 öncesi	6	0	0	gezilmedi
+	tiflis-emirligi	Tiflis Emirliği	kafkasya	1281 öncesi	9	0	0	gezilmedi
+	karabag-hanligi	Karabağ Hanlığı	kafkasya	1736-1925	12	0	0	gezilmedi
+	gence-hanligi	Gence Hanlığı	kafkasya	1736-1925	10	0	0	gezilmedi
+	seki-hanligi	Şeki Hanlığı	kafkasya	1736-1925	4	0	0	gezilmedi
+	baku-hanligi	Bakü Hanlığı	kafkasya	1736-1925	7	0	0	gezilmedi
+	derbent-hanligi	Derbent Hanlığı	kafkasya	1736-1925	4	0	0	gezilmedi
+	nahcivan-hanligi	Nahçıvan Hanlığı	kafkasya	1736-1925	8	0	0	gezilmedi
+	sirvan-hanligi	Şirvan (Şamahı) Hanlığı	kafkasya	1736-1925	4	0	0	gezilmedi
+	talis-hanligi	Talış Hanlığı	kafkasya	1736-1925	6	0	0	gezilmedi
+	kafkas-imamligi	Kafkas (Dağıstan-Çeçenistan) İmamlığı	kafkasya	1736-1925	8	0	0	gezilmedi
+	zakafkasya-sfsc	Zakafkasya Sosyalist Federatif Sovyet Cumhuriyeti	kafkasya	1736-1925	7	0	0	gezilmedi
+	svaneti	Svaneti Prensliği	kafkasya	1281-1501	5	0	0	gezilmedi
+	atropatene	Atropatene (Med Atropatene) Krallığı	kafkasya	1281 öncesi	4	0	0	gezilmedi
+	ermenistan-yervantuni	Yervandit (Orontid) Ermenistan	kafkasya	1281 öncesi	4	0	0	gezilmedi
+	artaksiad	Artaksiad Ermenistan	kafkasya	1281 öncesi	6	0	0	gezilmedi
+	arsakuni-ermenistan	Arşakuni Ermenistan (Part dalı)	kafkasya	1281 öncesi	5	0	0	gezilmedi
+	alania-krallik	Alan (Alania) Krallığı (Kuzey Kafkasya)	kafkasya	1281 öncesi	5	0	0	gezilmedi
+	orta-gurcistan-bagrati	Orta Gürcistan (Kartli) Bagratlı Krallığı (Kuropalat Bagratlıları)	kafkasya	1281 öncesi	2	0	0	gezilmedi
+	babek-hurremi	Bâbek'in Hürremî isyanı (Bezz, Azerbaycan)	kafkasya	1281 öncesi	3	0	0	gezilmedi
+	iberya-kartli	İberya (Kartli) Krallığı	kafkasya	1281 öncesi	2	0	0	gezilmedi
+	abhazya-krallik	Abhazya Krallığı	kafkasya	1281 öncesi	2	0	0	gezilmedi
+	mihranid-gardman	Mihranidler (Gardman/Arran)	kafkasya	1281 öncesi	2	0	0	gezilmedi
+	kafkas-arnavutlugu-krallik	Kafkas Arnavutluğu (Albania) Krallığı	kafkasya	1281 öncesi	3	0	0	gezilmedi
+	sunik-kralligi	Sünik (Bağk) Krallığı	kafkasya	1281 öncesi	4	0	0	gezilmedi
+	kaheti-hereti-kralligi	Kaheti-Hereti Krallığı	kafkasya	1281 öncesi	4	0	0	gezilmedi
+	cezayir-ocagi	Cezayir Ocağı	kuzey-afrika	1501-1736	6	0	0	gezilmedi
+	tunus-ocagi	Tunus Ocağı (Hüseynî Hanedanı)	kuzey-afrika	1501-1736	5	0	0	gezilmedi
+	trablusgarp-ocagi	Trablusgarp Ocağı (Karamanlı Hanedanı)	kuzey-afrika	1501-1736	4	0	0	gezilmedi
+	sadi	Sâdî Hanedanı (Fas)	kuzey-afrika	1501-1736	4	0	0	gezilmedi
+	fas	Fas (Sâdî / Alevî Şerifleri)	kuzey-afrika	1501-1736	11	0	0	gezilmedi
+	cezayir-fransiz	Fransız Cezayir İşgali	kuzey-afrika	1736-1925	13	0	0	gezilmedi
+	abdulkadir	Emîr Abdülkādir Devleti	kuzey-afrika	1736-1925	6	0	0	gezilmedi
+	hafsi	Hafsîler (Tunus)	kuzey-afrika	1281-1501	4	0	0	gezilmedi
+	zeyyani	Zeyyânîler (Tilimsan)	kuzey-afrika	1281-1501	4	0	0	gezilmedi
+	senusi	Senûsî Tarikatı (Senûsiyye)	kuzey-afrika	1736-1925	8	0	0	gezilmedi
+	tuareg-ahaggar	Kel Ahaggar Tuareg Konfederasyonu	kuzey-afrika	1281-1501	2	0	0	gezilmedi
+	tuareg-accer	Kel Accer Tuareg Konfederasyonu	kuzey-afrika	1281-1501	2	0	0	gezilmedi
+	merini	Merînî ve Vattâsî Fas Krallığı	kuzey-afrika	1281-1501	6	0	0	gezilmedi
+	rif-cumhuriyeti	Rif Cumhuriyeti (Abdülkerim el-Hattâbî)	kuzey-afrika	1736-1925	4	0	0	gezilmedi
+	ammarogullari	Ammâroğulları (Trablusgarp)	kuzey-afrika	1281-1501	6	0	0	gezilmedi
+	konstantin-beyligi	Konstantin Beyliği (Ahmed Bey)	kuzey-afrika	1736-1925	4	0	0	gezilmedi
+	tunus-beyligi-fransiz	Tunus Beyliği (Fransız Himayesi Dönemi)	kuzey-afrika	1736-1925	10	0	0	gezilmedi
+	murabitlar	Murâbıtlar Devleti	kuzey-afrika	1281 öncesi	13	0	0	gezilmedi
+	muvahhidler	Muvahhidler Devleti	kuzey-afrika	1281 öncesi	10	0	0	gezilmedi
+	ziriler	Zîrîler (Kuzey Afrika)	kuzey-afrika	1281 öncesi	12	0	0	gezilmedi
+	hammadiler	Hammâdîler	kuzey-afrika	1281 öncesi	10	0	0	gezilmedi
+	magrave-sicilmase	Mağrâve Emirliği (Sicilmâse)	kuzey-afrika	1281 öncesi	6	0	0	gezilmedi
+	aglebi	Ağlebîler	kuzey-afrika	1281 öncesi	14	0	0	gezilmedi
+	idrisi	İdrîsîler	kuzey-afrika	1281 öncesi	15	0	0	gezilmedi
+	rustemi	Rüstemîler	kuzey-afrika	1281 öncesi	9	0	0	gezilmedi
+	midrari	Midrârîler (Sicilmâse)	kuzey-afrika	1281 öncesi	14	0	0	gezilmedi
+	fas-fransiz-himayesi	Fas Fransız Himayesi	kuzey-afrika	1736-1925	6	0	0	gezilmedi
+	fas-ispanyol-himayesi	Fas İspanyol Himayesi (Kuzey bölgesi)	kuzey-afrika	1736-1925	8	0	0	gezilmedi
+	tanca-uluslararasi-bolge	Tanca Uluslararası Bölgesi	kuzey-afrika	1736-1925	5	0	0	gezilmedi
+	fas-krallik	Fas Krallığı (bağımsız, Alevî)	kuzey-afrika	1925-bugün	11	0	0	gezilmedi
+	ifni-ispanyol	İspanyol Ifni	kuzey-afrika	1925-bugün	10	0	0	gezilmedi
+	cabo-juby-ispanyol	Cabo Juby (Tarfaya) İspanyol Bölgesi	kuzey-afrika	1736-1925	7	0	0	gezilmedi
+	ispanyol-sahra	İspanyol Sahrası (Río de Oro + Sakiyet el-Hamra)	kuzey-afrika	1736-1925	6	0	0	gezilmedi
+	sahra-arap-demokratik-cumhuriyeti	Sahra Arap Demokratik Cumhuriyeti (Polisario)	kuzey-afrika	1925-bugün	4	0	0	gezilmedi
+	tiris-el-garbiyye	Moritanya Tiris el-Garbiyye İli	kuzey-afrika	1925-bugün	6	0	0	gezilmedi
+	cezayir-gpra	Cezayir Cumhuriyeti Geçici Hükümeti (GPRA)	kuzey-afrika	1925-bugün	5	0	0	gezilmedi
+	cezayir	Cezayir Demokratik ve Halk Cumhuriyeti	kuzey-afrika	1925-bugün	7	0	0	gezilmedi
+	tunus-krallik	Tunus Krallığı (Hüseynî)	kuzey-afrika	1925-bugün	8	0	0	gezilmedi
+	tunus	Tunus Cumhuriyeti	kuzey-afrika	1925-bugün	5	0	0	gezilmedi
+	libya-ingiliz-askeri-idaresi	Libya İngiliz Askerî İdaresi (Trablusgarp ve Bingazi)	kuzey-afrika	1925-bugün	8	0	0	gezilmedi
+	libya-fransiz-fizan	Fizan-Gadames Fransız Askerî İdaresi	kuzey-afrika	1925-bugün	6	0	0	gezilmedi
+	bingazi-emirligi	Sirenayka (Bingazi) Emirliği (İdris es-Senûsî)	kuzey-afrika	1925-bugün	7	0	0	gezilmedi
+	libya-krallik	Libya Birleşik Krallığı	kuzey-afrika	1925-bugün	8	0	0	gezilmedi
+	libya-cumhuriyet-cemahiriye	Libya Arap Cumhuriyeti → Libya Arap Cemahiriyesi (1977)	kuzey-afrika	1925-bugün	5	0	0	gezilmedi
+	fezzan	Fezzan Sultanlığı (Evlâd Muhammed)	kuzey-afrika	1501-1736	4	0	0	gezilmedi
+	touggourt	Tuggurt Sultanlığı (Benî Celleb)	kuzey-afrika	1281-1501	2	0	0	gezilmedi
+	berqavata	Bergavata Devleti	kuzey-afrika	1281 öncesi	4	0	0	gezilmedi
+	ganiyeler	Gâniyeoğulları (Benî Gâniye)	kuzey-afrika	1281 öncesi	4	0	0	gezilmedi
+	tunus-benihorasan	Benî Horasan (Tunus) Emirliği	kuzey-afrika	1281 öncesi	4	0	0	gezilmedi
+	trablus-benihazrun	Benî Hazrun (Trablus) Emirliği	kuzey-afrika	1281 öncesi	5	0	0	gezilmedi
+	italyan-libya	İtalyan Libya	kuzey-afrika	1736-1925	5	0	0	gezilmedi
+	tanca-bolgesi	Tanca Uluslararası Bölgesi	kuzey-afrika	1736-1925	4	0	0	gezilmedi
+	garamant	Garamantes Krallığı	kuzey-afrika	1281 öncesi	7	0	0	gezilmedi
+	numidia	Numidya Krallığı (Massyli-Masaesyli birlesik)	kuzey-afrika	1281 öncesi	5	0	0	gezilmedi
+	mauretania-krallik	Mauretania Krallığı (Mauri)	kuzey-afrika	1281 öncesi	5	0	0	gezilmedi
+	kartaca	Kartaca (Pön) Devleti	kuzey-afrika	1281 öncesi	5	0	0	gezilmedi
+	kyrene	Kyrene (Kirene) Devleti	kuzey-afrika	1281 öncesi	16	0	0	gezilmedi
+	vandal	Vandal Krallığı	kuzey-afrika	1281 öncesi	4	0	0	gezilmedi
+	magrave-fas	Mağrâve Emirliği (Fes)	kuzey-afrika	1281 öncesi	8	0	0	gezilmedi
+	bizans-afrika-eksarhligi	Bizans Afrika Eksarhlığı	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	nekor-emirligi	Nekor (Nekkûr) Emirliği	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	ifraniler-tilimsan	Yıfrenîler (Benî Yıfren - Tilimsan/Sala)	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	kabis-emirligi	Kâbis (Gabès) Emirliği	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	norman-ifrikiye	Norman Afrika (İfrîkıye) Krallığı	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	sfaks-hammu-emirligi	Sfaks (Sefâkus) Emirliği — Hammû b. Mellîl el-Bargavâtî	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	sfaks-firyani-emirligi	Sfaks Emirliği — Ömer b. Ebü'l-Hüseyin el-Firyânî (Norman sonrası)	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	kafsa-benirend-emirligi	Kafsa (Gafsa) Emirliği — Benî Rend	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	auris-masties	Aurès Krallığı (Masties, Iabdas, Dihya/Kâhine)	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	altava-mauro-roma	Altava (Mauro-Roma) Krallığı	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	ibadi-imamlik-trablus	Trablus İbâdî İmamlığı (Ebü’l-Hattâb el-Meâfirî)	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	zawila-hattabiler	Zavîle (Fizan) Hattâbî Emirliği	kuzey-afrika	1281 öncesi	2	0	0	gezilmedi
+	guanche-politileri	Kanarya Adaları yerli politileri (Guanche menceyatları ve guanartemelikleri)	kuzey-afrika	1281-1501	1	0	0	gezilmedi
+	ispanyol-oran-1	İspanyol Oran (I. dönem) ve Mers el-Kebir	kuzey-afrika	1501-1736	2	0	0	gezilmedi
+	ispanyol-oran-2	İspanyol Oran (II. dönem)	kuzey-afrika	1501-1736	0	0	0	maddesi yok
+	ispanyol-halkulvad	İspanyol Halkulvâd (La Goulette) ve Tunus himayesi	kuzey-afrika	1501-1736	0	0	0	maddesi yok
+	ingiliz-tanca	İngiliz Tanca	kuzey-afrika	1501-1736	0	0	0	maddesi yok
+	kanada	Kanada Dominyonu	kuzey-amerika	1736-1925	7	0	0	gezilmedi
+	inuit	İnuit	kuzey-amerika	1281-1501	6	0	0	gezilmedi
+	dene	Dene (Atabask Halkları)	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	kri	Kri (Nehiyaw)	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	ojibwe	Ojibwe (Anişinabe)	kuzey-amerika	1281-1501	9	0	0	gezilmedi
+	metis	Métis Ulusu	kuzey-amerika	1736-1925	4	0	0	gezilmedi
+	lakota	Lakota (Teton Sioux)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	navaho	Navaho (Diné)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	nez-perce	Nez Perce (Nimíipuu)	kuzey-amerika	1281-1501	9	0	0	gezilmedi
+	hayda	Hayda	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	tlingit	Tlingit	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	vendat	Vendat (Huron) Konfederasyonu	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	beothuk	Beothuk	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	savni	Şavni (Shawnee)	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	miami	Miami (Myaamia)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	sauk	Sauk (Asakiwaki)	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	abenaki	Abenaki (Wabanaki)	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	mikmak	Mikmak (Mi'kmaq)	kuzey-amerika	1281-1501	9	0	0	gezilmedi
+	maliseet	Maliseet (Wolastoqiyik)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	cikasav	Çikasav (Chickasaw)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	sosoni	Şoşoni	kuzey-amerika	1281-1501	10	0	0	gezilmedi
+	ute	Ute (Núuchiu)	kuzey-amerika	1281-1501	13	0	0	gezilmedi
+	mandan	Mandan	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	hidatsa	Hidatsa	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	karga	Karga (Apsáalooke)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	pavni	Pavni (Pawnee)	kuzey-amerika	1281-1501	9	0	0	gezilmedi
+	wicita	Wiçita	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	aleut	Aleut (Unangax̂)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	alutiiq	Alutiiq (Sugpiaq)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	yupik	Yupik	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	zuni	Zuni (A:shiwi)	kuzey-amerika	1281-1501	10	0	0	gezilmedi
+	nuxalk	Nuxalk (Bella Coola)	kuzey-amerika	1281-1501	5	0	0	gezilmedi
+	secwepemc	Secwépemc (Shuswap)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	nuu-cah-nulth	Nuu-chah-nulth (Mowachaht)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	kalusa	Kalusa (Calusa)	kuzey-amerika	1281-1501	9	0	0	gezilmedi
+	mohave	Mohave (Aha Macav)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	klamath	Klamath (Maklaks)	kuzey-amerika	1281-1501	5	0	0	gezilmedi
+	sahaptin	Sahaptin (Orta Columbia halkları)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	ponka	Ponka (Ponca)	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	occaneechi	Occaneechi	kuzey-amerika	1281-1501	5	0	0	gezilmedi
+	etowah	Etowah	kuzey-amerika	1281-1501	3	0	0	gezilmedi
+	moundville	Moundville	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	spiro	Spiro	kuzey-amerika	1281-1501	2	0	0	gezilmedi
+	payut	Payut (Paiute)	kuzey-amerika	1281-1501	10	0	0	gezilmedi
+	yavapai	Yavapai	kuzey-amerika	1281-1501	6	0	0	gezilmedi
+	meskalero-apaci	Meskalero Apaçileri	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	abd	Amerika Birleşik Devletleri	kuzey-amerika	1736-1925	9	0	0	gezilmedi
+	ingiliz-kuzey-amerika	İngiliz Kuzey Amerika (Kanada)	kuzey-amerika	1736-1925	12	0	0	gezilmedi
+	teksas-cumhuriyeti	Teksas Cumhuriyeti	kuzey-amerika	1736-1925	4	0	0	gezilmedi
+	cahokia	Cahokia (Mississippi Kültürü)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	cherokee	Cherokee Ulusu	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	choctaw	Choctaw Konfederasyonu	kuzey-amerika	1281-1501	11	0	0	gezilmedi
+	creek-konfederasyonu	Creek (Mvskoke) Konfederasyonu	kuzey-amerika	1501-1736	4	0	0	gezilmedi
+	haudenosaunee	Haudenosaunee (İrokua) Konfederasyonu	kuzey-amerika	1281-1501	4	0	0	gezilmedi
+	powhatan	Powhatan Konfederasyonu (Tsenacomoco)	kuzey-amerika	1501-1736	4	0	0	gezilmedi
+	natchez	Natchez (Grand Village)	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	pueblo-bagimsizligi	Pueblo Bağımsızlığı	kuzey-amerika	1501-1736	4	0	0	gezilmedi
+	apaci-ovalar	Ovalar Apaçileri (Plains Apache)	kuzey-amerika	1281-1501	6	0	0	gezilmedi
+	komanci	Komançi (Comanchería)	kuzey-amerika	1736-1925	9	0	0	gezilmedi
+	norse-gronland	Norse Grönland (Vestribygð–Eystribygð)	kuzey-amerika	1281-1501	8	0	0	gezilmedi
+	newfoundland-dominyonu	Newfoundland (Sorumlu Hükûmet → Dominyon)	kuzey-amerika	1736-1925	11	0	0	gezilmedi
+	ata-pueblo	Ata Pueblo Kültürü (Anasazi) — Chaco ve Mesa Verde	kuzey-amerika	1281-1501	7	0	0	gezilmedi
+	gronland-dan	Grönland (Danimarka'ya bağlı; 1953 anayasa; 1979 Home Rule)	kuzey-amerika	1736-1925	9	0	0	gezilmedi
+	newfoundland-komisyon-hukumeti	Newfoundland Komisyon Hükûmeti (Taç Kolonisi)	kuzey-amerika	1925-bugün	7	0	0	gezilmedi
+	yeni-fransa	Yeni Fransa (Nouvelle-France)	kuzey-amerika	1501-1736	4	0	0	gezilmedi
+	louisiana	Louisiana (Fransız/İspanyol)	kuzey-amerika	1501-1736	6	0	0	gezilmedi
+	ispanyol-florida	İspanyol Florida	kuzey-amerika	1501-1736	5	0	0	gezilmedi
+	yeni-hollanda	Yeni Hollanda	kuzey-amerika	1501-1736	8	0	0	gezilmedi
+	yeni-isvec	Yeni İsveç	kuzey-amerika	1501-1736	5	0	0	gezilmedi
+	on-uc-koloni	On Üç İngiliz Kolonisi	kuzey-amerika	1501-1736	5	0	0	gezilmedi
+	rus-amerikasi	Rus Amerikası (Rus-Amerikan Şirketi)	kuzey-amerika	1736-1925	5	0	0	gezilmedi
+	ruperts-land	Rupert Toprakları (Hudson Körfezi Şirketi)	kuzey-amerika	1501-1736	10	0	0	gezilmedi
+	konfedere-devletler	Amerika Konfedere Devletleri	kuzey-amerika	1736-1925	4	0	0	gezilmedi
+	hohokam	Hohokam Kültürü (son evre)	kuzey-amerika	1281-1501	9	0	0	gezilmedi
+	seminole	Seminole	kuzey-amerika	1736-1925	8	0	0	gezilmedi
+	poverty-point-kultur	Poverty Point Kültürü (Geç Arkaik, Louisiana)	kuzey-amerika	1281 öncesi	2	0	0	gezilmedi
+	deseret	Deseret Devleti (Mormon geçici hükûmeti)	kuzey-amerika	1736-1925	1	0	0	gezilmedi
+	danimarka	Danimarka Krallığı (1814'e kadar Danimarka-Norveç)	kuzey-avrupa	1281-1501	11	0	0	gezilmedi
+	finlandiya	Finlandiya Cumhuriyeti	kuzey-avrupa	1736-1925	8	0	0	gezilmedi
+	norvec-kralligi	Norveç Krallığı (Birlik Öncesi ve Kalmar Dönemi)	kuzey-avrupa	1281-1501	5	0	0	gezilmedi
+	norvec	Norveç Krallığı (bağımsız)	kuzey-avrupa	1736-1925	9	0	0	gezilmedi
+	izlanda	İzlanda	kuzey-avrupa	1736-1925	10	0	0	gezilmedi
+	norvec-isvec-birligi	Norveç Krallığı (İsveç ile Birlik)	kuzey-avrupa	1736-1925	9	0	0	gezilmedi
+	izlanda-serbest-devleti	İzlanda Serbest Devleti (Althing dönemi)	kuzey-avrupa	1281 öncesi	10	0	0	gezilmedi
+	feroe-adalari	Faroe Adaları (Danimarka içinde özerk)	kuzey-avrupa	1925-bugün	9	0	0	gezilmedi
+	svalbard	Svalbard (Norveç egemenliği)	kuzey-avrupa	1925-bugün	4	0	0	gezilmedi
+	orkney-kontlugu	Orkney Kontluğu	kuzey-avrupa	1281-1501	4	0	0	gezilmedi
+	schleswig-holstein	Schleswig-Holstein (Danimarka kralına bağlı dukalıklar)	kuzey-avrupa	1281-1501	4	0	0	gezilmedi
+	schleswig-holstein-1848	Schleswig-Holstein Geçici Hükûmeti	kuzey-avrupa	1736-1925	8	0	0	gezilmedi
+	finlandiya-buyuk-dukaligi	Finlandiya Büyük Dükalığı	kuzey-avrupa	1736-1925	8	0	0	gezilmedi
+	norvec-1814	Norveç Krallığı (Eidsvoll)	kuzey-avrupa	1736-1925	5	0	0	gezilmedi
+	izlanda-norvec-danimarka	İzlanda (Norveç/Danimarka tacı altında)	kuzey-avrupa	1281-1501	6	0	0	gezilmedi
+	finlandiya-demokratik-cumhuriyeti	Finlandiya Demokratik Cumhuriyeti (Terijoki)	kuzey-avrupa	1925-bugün	8	0	0	gezilmedi
+	danimarka-erken	Danimarka Kralları (Godfred dönemi, Erken Dani Krallık)	kuzey-avrupa	1281 öncesi	6	0	0	gezilmedi
+	abbasi	Abbâsî Hilâfeti	mezopotamya	1281 öncesi	15	0	0	gezilmedi
+	ukayli	Ukaylîler	mezopotamya	1281 öncesi	13	0	0	gezilmedi
+	mezyedi	Mezyedîler	mezopotamya	1281 öncesi	13	0	0	gezilmedi
+	zengi-musul	Zengîler (Musul Atabegliği)	mezopotamya	1281 öncesi	13	0	0	gezilmedi
+	begteginli	Begteginliler (Erbil Atabegliği)	mezopotamya	1281 öncesi	8	0	0	gezilmedi
+	lului	Lü'lü' Hânedanı (Musul)	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	numeyri	Nümeyrîler (Nümeyroğulları)	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	urfa-kontlugu	Urfa (Edessa) Haçlı Kontluğu	mezopotamya	1281 öncesi	12	0	0	gezilmedi
+	hamdani-musul	Hamdânîler (Musul kolu)	mezopotamya	1281 öncesi	10	0	0	gezilmedi
+	sumer-lagas-1	Lagas I. Hanedan (sehir devleti)	mezopotamya	1281 öncesi	3	0	0	gezilmedi
+	akad	Akad İmparatorluğu	mezopotamya	1281 öncesi	8	0	0	gezilmedi
+	gutium	Gutium (Gutiler) Hakimiyeti	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	ur-3	Ur III (Üçüncü Ur Hanedanı)	mezopotamya	1281 öncesi	6	0	0	gezilmedi
+	isin	Isin Krallığı (I. Hanedan)	mezopotamya	1281 öncesi	8	0	0	gezilmedi
+	larsa	Larsa Krallığı	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	esnunna	Esnunna Krallığı	mezopotamya	1281 öncesi	5	0	0	gezilmedi
+	eski-asur	Eski Asur Devleti (Assur sehir devleti)	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	samsi-adad	Ust Mezopotamya Krallığı (Samsi-Adad I)	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	babil-eski	Eski Babil (Amorit) Krallığı	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	sealand-1	Birinci Deniz Ülkesi Hanedanı	mezopotamya	1281 öncesi	5	0	0	gezilmedi
+	kassit-babil	Kassit Babil Krallığı	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	isin-2	Isin II. Hanedan (Babil, Nabukudurusur I)	mezopotamya	1281 öncesi	8	0	0	gezilmedi
+	orta-asur	Orta Asur İmparatorluğu	mezopotamya	1281 öncesi	7	0	0	gezilmedi
+	yeni-babil	Yeni Babil (Keldani) İmparatorluğu	mezopotamya	1281 öncesi	4	0	0	gezilmedi
+	mitanni	Mitanni (Hanigalbat) Krallığı	mezopotamya	1281 öncesi	5	0	0	gezilmedi
+	karakene	Karakene (Mesene) Krallığı	mezopotamya	1281 öncesi	6	0	0	gezilmedi
+	lahmi	Lahmiler (Hire)	mezopotamya	1281 öncesi	8	0	0	gezilmedi
+	kis-egemenlik	Kiş Şehir Devleti ve Egemenliği (Erken Hanedan III)	mezopotamya	1281 öncesi	5	0	0	gezilmedi
+	uruk-erken-hanedan	Uruk Şehir Devleti (Erken Hanedan; Gılgameş'ten Lugalzagesi'ye)	mezopotamya	1281 öncesi	3	0	0	gezilmedi
+	ur-1-hanedan	Ur I. Hanedanı (Kraliyet Mezarlığı dönemi)	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	umma-erken-hanedan	Umma Şehir Devleti (Erken Hanedan; Lugalzagesi)	mezopotamya	1281 öncesi	3	0	0	gezilmedi
+	lagas-2	Lagaş II. Dönemi (Ur-Baba, Gudea, Ur-Ningirsu)	mezopotamya	1281 öncesi	6	0	0	gezilmedi
+	yeni-asur	Yeni Asur İmparatorluğu	mezopotamya	1281 öncesi	9	0	0	gezilmedi
+	bagdat-memlukleri	Bağdat Memlükleri (Eyüplü–Kölemen Hanedanı)	mezopotamya	1501-1736	8	0	0	gezilmedi
+	celili-musul	Celîlîler (Musul Paşalığı Yerli Hanedanı)	mezopotamya	1501-1736	6	0	0	gezilmedi
+	urfa-toros-beyligi	Urfa Ermeni Beyliği (Kuropalat Toros)	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	zengi-cizre	Zengîler (Cezîre-i İbn Ömer / Cizre kolu)	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	ubaid-kultur	Ubaid Kültürü (Güney Mezopotamya)	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	halaf-kultur	Halaf Kültürü	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	uruk-gec-kultur	Geç Uruk Kültürü (Uruk IV–III, yazının ortaya çıkışı)	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	osrhoene	Osrhoene (Edessa) Krallığı	mezopotamya	1281 öncesi	2	0	0	gezilmedi
+	baban-emirligi	Bâbân Emirliği (Babanzâdeler)	mezopotamya	1501-1736	11	0	0	gezilmedi
+	cizre-emirligi	Cizre Emirliği (Cizre beyleri)	mezopotamya	1501-1736	2	0	0	gezilmedi
+	bohtan-emirligi	Bohtan Emirliği (Hükûmet-i Cezîre, Bedirhan Bey)	mezopotamya	1736-1925	8	0	0	gezilmedi
+	muntefik-basra	Müntefik (Âl-i Sa'dûn) Basra hâkimiyeti	mezopotamya	1501-1736	8	0	0	gezilmedi
+	afrasiyabiler	Afrâsiyâblar (Afrâsiyâboğulları, Basra)	mezopotamya	1501-1736	9	0	0	gezilmedi
+	ingiliz-mezopotamya-idaresi	İngiliz Mezopotamya İşgal İdaresi (askerî yönetim → geçici Arap hükümeti)	mezopotamya	1736-1925	11	0	0	gezilmedi
+	irak-sam-islam-devleti	Irak ve Şam İslam Devleti (IŞİD / DEAŞ, "hilafet")	mezopotamya	1925-bugün	14	0	0	gezilmedi
+	misir-kavalali	Mısır Kavalalı Hanedanı	misir-sudan	1736-1925	6	0	0	gezilmedi
+	fransiz-misir-seferi	Napolyon'un Mısır Seferi	misir-sudan	1736-1925	4	0	0	gezilmedi
+	funj	Func (Sennâr) Sultanlığı	misir-sudan	1501-1736	6	0	0	gezilmedi
+	dacu	Dâcû (Daju) Hanedanlığı	misir-sudan	1281-1501	2	0	0	gezilmedi
+	tunciler	Tunciler (Tunjur) Hanedanlığı	misir-sudan	1281-1501	3	0	0	gezilmedi
+	darfur	Dârfûr Sultanlığı (Keira Hanedanı)	misir-sudan	1501-1736	4	0	0	gezilmedi
+	mehdi	Mehdî Devleti (Sudan)	misir-sudan	1736-1925	5	0	0	gezilmedi
+	nube	Nûbe Krallıkları (Makurya-Alve)	misir-sudan	1281-1501	5	0	0	gezilmedi
+	misir-sultanligi	Mısır Sultanlığı (İngiliz Himayesi)	misir-sudan	1736-1925	9	0	0	gezilmedi
+	misir-kralligi	Mısır Krallığı (I. Fuad)	misir-sudan	1736-1925	13	0	0	gezilmedi
+	ingiliz-sudani	İngiliz Sudanı (Anglo-Mısır Kondominyumu)	misir-sudan	1736-1925	11	0	0	gezilmedi
+	misir-eyaleti	Osmanlı Mısır Eyaleti	misir-sudan	1501-1736	4	0	0	gezilmedi
+	fatimi	Fâtımî Devleti	misir-sudan	1281 öncesi	15	0	0	gezilmedi
+	eyyubi	Eyyûbî Sultanlığı	misir-sudan	1281 öncesi	15	0	0	gezilmedi
+	tolunogullari	Tolunoğulları	misir-sudan	1281 öncesi	10	0	0	gezilmedi
+	ihsidi	İhşîdîler	misir-sudan	1281 öncesi	9	0	0	gezilmedi
+	misir-cumhuriyeti	Mısır Cumhuriyeti	misir-sudan	1925-bugün	9	0	0	gezilmedi
+	birlesik-arap-cumhuriyeti	Birleşik Arap Cumhuriyeti (Mısır-Suriye; Suriye 28.09.1961'de ayrıldı, Mısır adı 1971'e dek korudu)	misir-sudan	1925-bugün	4	0	0	gezilmedi
+	misir-arap-cumhuriyeti	Mısır Arap Cumhuriyeti	misir-sudan	1925-bugün	8	0	0	gezilmedi
+	arap-cumhuriyetleri-federasyonu	Arap Cumhuriyetleri Federasyonu (Mısır-Libya-Suriye, nominal)	misir-sudan	1925-bugün	4	0	0	gezilmedi
+	sudan-cumhuriyeti	Sudan Cumhuriyeti	misir-sudan	1925-bugün	5	0	0	gezilmedi
+	guney-sudan-ozerk-bolge	Güney Sudan Özerk Bölgesi (Addis Ababa Anlaşması)	misir-sudan	1925-bugün	11	0	0	gezilmedi
+	turk-misir-sudani	Türk-Mısır Sudanı (Türkiyye)	misir-sudan	1736-1925	11	0	0	gezilmedi
+	misir-erken-hanedan	Mısır Erken Hanedan Dönemi (1.-2. Hanedan)	misir-sudan	1281 öncesi	4	0	0	gezilmedi
+	misir-eski-krallik	Mısır Eski Krallık (3.-6. Hanedan)	misir-sudan	1281 öncesi	9	0	0	gezilmedi
+	herakleopolis	Herakleopolis Krallığı (9.-10. Hanedan, 1. Ara Dönem)	misir-sudan	1281 öncesi	3	0	0	gezilmedi
+	tebai-11-hanedan	Tebai 11. Hanedan (birlesme oncesi)	misir-sudan	1281 öncesi	5	0	0	gezilmedi
+	misir-orta-krallik	Mısır Orta Krallık (11.-13. Hanedan)	misir-sudan	1281 öncesi	6	0	0	gezilmedi
+	hiksos-15	Hiksos (15. Hanedan)	misir-sudan	1281 öncesi	3	0	0	gezilmedi
+	tebai-17-hanedan	Tebai 17. Hanedan	misir-sudan	1281 öncesi	4	0	0	gezilmedi
+	misir-yeni-krallik	Mısır Yeni Krallık (18.-20. Hanedan)	misir-sudan	1281 öncesi	6	0	0	gezilmedi
+	misir-3-ara	Mısır 3. Ara Dönem (21.-25. Hanedan: Tanis, Libya, Kuş)	misir-sudan	1281 öncesi	9	0	0	gezilmedi
+	kush-25-hanedan	Kuşi 25. Hanedan (Mısır)	misir-sudan	1281 öncesi	5	0	0	gezilmedi
+	sait-26-hanedan	Sait (26.) Hanedan	misir-sudan	1281 öncesi	12	0	0	gezilmedi
+	ahamenis-misir	Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği)	misir-sudan	1281 öncesi	6	0	0	gezilmedi
+	misir-28-30-hanedan	Mısır 28.-30. Hanedan (son yerli firavunlar)	misir-sudan	1281 öncesi	8	0	0	gezilmedi
+	ahamenis-misir-2	Ahameniş Mısır'ı (31. Hanedan, 2. Pers egemenliği)	misir-sudan	1281 öncesi	6	0	0	gezilmedi
+	ptolemai	Ptolemai (Lagid) Krallığı	misir-sudan	1281 öncesi	16	0	0	gezilmedi
+	kerma	Kerma Krallığı (Klasik Kerma)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	kush-krallik	Kus (Napata–Meroe) Krallığı	misir-sudan	1281 öncesi	7	0	0	gezilmedi
+	naqada-kultur	Naqada Kültürü (Yukarı Mısır)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	pre-kerma	Pre-Kerma Kültürü (Nubya)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	erken-hartum	Erken Hartum Mezolitiği (Orta Sudan)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	fayum-neolitik	Fayum Neolitiği ve Erken Holosen İskânı	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	shaheinab-neolitik	Shaheinab Neolitiği (Orta Sudan)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	kerma-erken	Erken ve Orta Kerma Krallığı	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	misir-21-hanedan	21. Hanedan (Tanis)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	tulunoglu	Tolunoğulları (Mısır-Suriye)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	beja-krallik	Beja Krallıkları (Hadariba/Baqlin vb.)	misir-sudan	1281-1501	1	0	0	gezilmedi
+	kenzu-ddevle	Kenzü'd-devle (Benî Kenz) Emirliği (Asvan)	misir-sudan	1281 öncesi	2	0	0	gezilmedi
+	hawaii-kralligi	Hawaii Krallığı	okyanusya	1736-1925	12	0	0	gezilmedi
+	hawaii-cumhuriyeti	Hawaii Geçici Hükümeti ve Cumhuriyeti	okyanusya	1736-1925	3	0	0	gezilmedi
+	tonga-kralligi	Tonga Krallığı	okyanusya	1736-1925	6	0	0	gezilmedi
+	yeni-zelanda	Yeni Zelanda (İngiliz Kolonisi/Dominyonu)	okyanusya	1736-1925	5	0	0	gezilmedi
+	avustralya	Avustralya Milletler Topluluğu	okyanusya	1736-1925	10	0	0	gezilmedi
+	yeni-guney-galler	Yeni Güney Galler Kolonisi	okyanusya	1736-1925	3	0	0	gezilmedi
+	van-diemens-land	Van Diemen's Land (Tazmanya) Kolonisi	okyanusya	1736-1925	1	0	0	gezilmedi
+	bati-avustralya	Batı Avustralya (Swan River) Kolonisi	okyanusya	1736-1925	2	0	0	gezilmedi
+	guney-avustralya	Güney Avustralya Kolonisi	okyanusya	1736-1925	1	0	0	gezilmedi
+	viktorya-kolonisi	Viktorya Kolonisi	okyanusya	1736-1925	1	0	0	gezilmedi
+	queensland	Queensland Kolonisi	okyanusya	1736-1925	1	0	0	gezilmedi
+	kuzey-bolgesi-sa	Kuzey Bölgesi (Güney Avustralya'ya bağlı, 1863–1911)	okyanusya	1736-1925	2	0	0	gezilmedi
+	samoa-kralligi	Samoa Krallığı (Berlin Senedi, üçlü gözetim)	okyanusya	1736-1925	3	0	0	gezilmedi
+	yeni-zelanda-birlesik-kabileler	Yeni Zelanda Birleşik Kabileler Konfederasyonu (Te Whakaminenga)	okyanusya	1736-1925	1	0	0	gezilmedi
+	yeni-hebridler-kondominyumu	Yeni Hebridler Anglo-Fransız Kondominyumu	okyanusya	1736-1925	2	0	0	gezilmedi
+	vanuatu	Vanuatu Cumhuriyeti	okyanusya	1925-bugün	1	0	0	gezilmedi
+	tui-tonga-imparatorlugu	Tuʻi Tonga İmparatorluğu	okyanusya	1281-1501	14	0	0	gezilmedi
+	rapa-nui	Rapa Nui (Paskalya Adası) Soyları	okyanusya	1281-1501	9	0	0	gezilmedi
+	tahiti	Tahiti ve Cemiyet Adaları Şeflikleri (→ Pomare Krallığı)	okyanusya	1281-1501	20	0	0	gezilmedi
+	hawaii-seflikleri	Hawaii Şeflikleri (Birleşme Öncesi)	okyanusya	1281-1501	7	0	0	gezilmedi
+	untea	UNTEA (BM Geçici İdaresi, Batı Yeni Gine)	okyanusya	1925-bugün	8	0	0	gezilmedi
+	papua-yeni-gine-avustralya	Papua ve Yeni Gine Toprakları (Avustralya İdaresi)	okyanusya	1925-bugün	8	0	0	gezilmedi
+	nauru-vesayeti	Nauru (BM Vesayeti: Avustralya-Yeni Zelanda-İngiltere)	okyanusya	1925-bugün	8	0	0	gezilmedi
+	solomon-adalari	Solomon Adaları	okyanusya	1925-bugün	8	0	0	gezilmedi
+	gilbert-ellice-kolonisi	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	okyanusya	1736-1925	8	0	0	gezilmedi
+	tuvalu	Tuvalu	okyanusya	1925-bugün	6	0	0	gezilmedi
+	kiribati	Kiribati Cumhuriyeti	okyanusya	1925-bugün	12	0	0	gezilmedi
+	fiji-kolonisi	Fiji Kolonisi	okyanusya	1736-1925	4	0	0	gezilmedi
+	fiji	Fiji (Dominyon; Cumhuriyet 1987-10-07)	okyanusya	1925-bugün	11	0	0	gezilmedi
+	amerikan-samoasi	Amerikan Samoası	okyanusya	1736-1925	5	0	0	gezilmedi
+	pasifik-adalari-vesayet-toprak	Pasifik Adaları Vesayet Toprakları (TTPI; ABD)	okyanusya	1925-bugün	12	0	0	gezilmedi
+	palau	Palau Cumhuriyeti	okyanusya	1925-bugün	4	0	0	gezilmedi
+	fiji-cakobau	Fiji Krallığı (Cakobau)	okyanusya	1736-1925	4	0	0	gezilmedi
+	maori-kingitanga	Maori Krallığı (Kīngitanga)	okyanusya	1736-1925	4	0	0	gezilmedi
+	moriori	Moriori (Chatham Adaları)	okyanusya	1281-1501	3	0	0	gezilmedi
+	rarotonga	Rarotonga ve Cook Adaları Şeflikleri/Krallığı	okyanusya	1281-1501	6	0	0	gezilmedi
+	chamorro	Chamorro (Mariana) Toplulukları	okyanusya	1281-1501	14	0	0	gezilmedi
+	saudeleur	Saudeleur Hanedanı (Nan Madol)	okyanusya	1281-1501	5	0	0	gezilmedi
+	papua-yeni-gine	Papua Yeni Gine	okyanusya	1925-bugün	15	0	0	gezilmedi
+	nauru-cumhuriyeti	Nauru Cumhuriyeti	okyanusya	1925-bugün	8	0	0	gezilmedi
+	mikronezya-federe-devletleri	Mikronezya Federe Devletleri	okyanusya	1925-bugün	13	0	0	gezilmedi
+	marshall-adalari	Marshall Adalari Cumhuriyeti	okyanusya	1925-bugün	13	0	0	gezilmedi
+	bagimsiz-samoa	Bağımsız Samoa Devleti (Batı Samoa)	okyanusya	1925-bugün	11	0	0	gezilmedi
+	tonga-lapita	Tonga Lapita iskânı (Nukuleka)	okyanusya	1281 öncesi	2	0	0	gezilmedi
+	maori-iwi	Māori İwi Toplulukları (1835 Öncesi, Aotearoa)	okyanusya	1281-1501	1	0	0	gezilmedi
+	nauru-kabileleri	Nauru On İki Aşireti (Alman İlhakı Öncesi)	okyanusya	1281-1501	1	0	0	gezilmedi
+	marshall-irojlari	Marshall Adaları İroj (Şef) Toplulukları (Alman İlhakı Öncesi)	okyanusya	1281-1501	1	0	0	gezilmedi
+	vanuatu-topluluklari	Yeni Hebridler (Vanuatu) Ada Toplulukları (Kondominyum Öncesi)	okyanusya	1281-1501	1	0	0	gezilmedi
+	yolngu-aborijin	Yolŋu ve Arnhem Land Toplulukları (Aborijin)	okyanusya	1281-1501	0	0	0	maddesi yok
+	kimberley-aborijin	Kimberley Aborijin Toplulukları (Worrorra · Ngarinyin · Bardi · Bunuba · Gooniyandi)	okyanusya	1281-1501	0	0	0	maddesi yok
+	cape-york-aborijin	Cape York Aborijin Toplulukları (Wik · Kuku Yalanji)	okyanusya	1281-1501	0	0	0	maddesi yok
+	bati-col-aborijin	Batı Çölü Aborijin Toplulukları (Martu · Walmajarri · Pintupi · Ngaanyatjarra · Pitjantjatjara · Pila Nguru)	okyanusya	1281-1501	0	0	0	maddesi yok
+	orta-avustralya-aborijin	Orta Avustralya Aborijin Toplulukları (Arrernte · Wangkangurru · Warlpiri)	okyanusya	1281-1501	0	0	0	maddesi yok
+	guney-avustralya-aborijin	Güney Avustralya Aborijin Toplulukları (Mirning · Nyoongar · Barngarla · Kokatha)	okyanusya	1281-1501	0	0	0	maddesi yok
+	pilbara-murchison-aborijin	Pilbara-Murchison Aborijin Toplulukları (Nyiyaparli · Banyjima · Wajarri)	okyanusya	1281-1501	0	0	0	maddesi yok
+	tazmanya-aborijinleri	Tazmanya Aborijinleri	okyanusya	1281-1501	3	0	0	gezilmedi
+	adamava	Adamava Emirliği (Fumbina)	orta-afrika	1736-1925	10	0	0	gezilmedi
+	bamum	Bamum Krallığı	orta-afrika	1281-1501	6	0	0	gezilmedi
+	vaday	Vaday Sultanlığı	orta-afrika	1501-1736	13	0	0	gezilmedi
+	bagirmi	Bagirmi Sultanlığı	orta-afrika	1501-1736	4	0	0	gezilmedi
+	rabih	Râbih b. Zübeyr Devleti	orta-afrika	1736-1925	8	0	0	gezilmedi
+	kanem-tubu	Kanem Tubu Sahası (Teda-Daza)	orta-afrika	1281-1501	8	0	0	gezilmedi
+	darul-kuti	Dârü'l-Kûtî Sultanlığı (Senûsî)	orta-afrika	1736-1925	6	0	0	gezilmedi
+	zende	Zende (Azande) Sultanlıkları	orta-afrika	1736-1925	7	0	0	gezilmedi
+	mangbetu	Mangbetu Krallığı	orta-afrika	1736-1925	8	0	0	gezilmedi
+	banda-gbaya	Banda ve Gbaya Halkları	orta-afrika	1281-1501	7	0	0	gezilmedi
+	tio	Tio (Teke) Krallığı	orta-afrika	1281-1501	4	0	0	gezilmedi
+	kasance	Kasance (Kasanje) Krallığı	orta-afrika	1501-1736	12	0	0	gezilmedi
+	matamba	Matamba Krallığı	orta-afrika	1281-1501	5	0	0	gezilmedi
+	ovimbundu	Ovimbundu Krallıkları (Bailundu · Viye · Vambu)	orta-afrika	1501-1736	8	0	0	gezilmedi
+	ovambo	Ovambo Krallıkları (Ondonga · Kvanyama)	orta-afrika	1501-1736	4	0	0	gezilmedi
+	yeke	Yeke Krallığı (Msiri)	orta-afrika	1736-1925	6	0	0	gezilmedi
+	tubu-tibesti	Tibesti Teda (Tubu) Konfederasyonu	orta-afrika	1281-1501	8	0	0	gezilmedi
+	kanem-bornu	Kanem-Bornu İmparatorluğu	orta-afrika	1281-1501	4	0	0	gezilmedi
+	kongo-kralligi	Kongo Krallığı	orta-afrika	1281-1501	4	0	0	gezilmedi
+	ndongo	Ndongo Krallığı (Angola)	orta-afrika	1281-1501	13	0	0	gezilmedi
+	loango	Loango Krallığı	orta-afrika	1501-1736	4	0	0	gezilmedi
+	luba	Luba İmparatorluğu	orta-afrika	1501-1736	4	0	0	gezilmedi
+	kuba	Kuba Krallığı	orta-afrika	1501-1736	4	0	0	gezilmedi
+	lunda-imparatorlugu	Lunda İmparatorluğu	orta-afrika	1501-1736	6	0	0	gezilmedi
+	fransiz-kamerun-mandasi	Fransız Kamerunu (Fransız Mandası)	orta-afrika	1736-1925	11	0	0	gezilmedi
+	belcika-kongo	Belçika Kongosu	orta-afrika	1736-1925	9	0	0	gezilmedi
+	fransiz-ekvator-afrikasi	Fransız Ekvator Afrikası (AEF)	orta-afrika	1736-1925	10	0	0	gezilmedi
+	portekiz-angola	Portekiz Angolası	orta-afrika	1501-1736	15	0	0	gezilmedi
+	kamerun	Kamerun Cumhuriyeti (1961 Federal; 1972 Birleşik; 1984 Kamerun)	orta-afrika	1925-bugün	4	0	0	gezilmedi
+	ingiliz-kamerun	İngiliz Kamerunu (Mandat → Vesayet)	orta-afrika	1736-1925	4	0	0	gezilmedi
+	cad	Çad Cumhuriyeti	orta-afrika	1925-bugün	4	0	0	gezilmedi
+	cad-gunt	Çad Ulusal Birlik Geçiş Hükümeti (GUNT)	orta-afrika	1925-bugün	8	0	0	gezilmedi
+	orta-afrika-cumhuriyeti	Orta Afrika Cumhuriyeti	orta-afrika	1925-bugün	10	0	0	gezilmedi
+	orta-afrika-imparatorlugu	Orta Afrika İmparatorluğu (Bokassa)	orta-afrika	1925-bugün	4	0	0	gezilmedi
+	kongo-brazzaville	Kongo Cumhuriyeti (1969-12-31'den Halk Cumhuriyeti)	orta-afrika	1925-bugün	14	0	0	gezilmedi
+	gabon	Gabon Cumhuriyeti	orta-afrika	1925-bugün	10	0	0	gezilmedi
+	ekvator-ginesi	Ekvator Ginesi Cumhuriyeti	orta-afrika	1925-bugün	10	0	0	gezilmedi
+	kongo-kinsasa	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	orta-afrika	1925-bugün	9	0	0	gezilmedi
+	katanga	Katanga Devleti	orta-afrika	1925-bugün	7	0	0	gezilmedi
+	angola-gecis-hukumeti	Angola Geçiş Hükümeti (Alvor)	orta-afrika	1925-bugün	6	0	0	gezilmedi
+	angola	Angola Halk Cumhuriyeti (MPLA) / Angola Cumhuriyeti	orta-afrika	1925-bugün	6	0	0	gezilmedi
+	angola-unita-fnla	Angola Demokratik Halk Cumhuriyeti (UNITA–FNLA, Huambo)	orta-afrika	1925-bugün	4	0	0	gezilmedi
+	kongo-serbest-devleti	Kongo Serbest Devleti	orta-afrika	1736-1925	9	0	0	gezilmedi
+	alman-kamerun	Alman Kamerunu	orta-afrika	1736-1925	6	0	0	gezilmedi
+	vedday-sultanligi	Vedây (Wadai/Ouaddaï) Sultanlığı	orta-afrika	1501-1736	8	0	0	gezilmedi
+	sao-tome-ve-principe	São Tomé ve Príncipe Cumhuriyeti	orta-afrika	1925-bugün	1	0	0	gezilmedi
+	aztek-imparatorlugu	Aztek (Mexica) İmparatorluğu	orta-amerika	1281-1501	4	0	0	gezilmedi
+	maya-sehir-devletleri	Maya Şehir Devletleri (Post-Klasik)	orta-amerika	1281-1501	4	0	0	gezilmedi
+	yeni-ispanya	Yeni İspanya Genel Valiliği	orta-amerika	1501-1736	4	0	0	gezilmedi
+	meksika	Meksika (Bağımsız Dönem)	orta-amerika	1736-1925	10	0	0	gezilmedi
+	haiti	Haiti Cumhuriyeti	orta-amerika	1736-1925	9	0	0	gezilmedi
+	orta-amerika-federasyonu	Orta Amerika Federal Cumhuriyeti	orta-amerika	1736-1925	8	0	0	gezilmedi
+	yeni-ispanya-ilk-donem	Yeni İspanya — Genel Valilik Öncesi (Cortés ve Audiencia, 1521-1535)	orta-amerika	1501-1736	8	0	0	gezilmedi
+	toltek	Toltek Devleti (Tollan/Tula)	orta-amerika	1281 öncesi	4	0	0	gezilmedi
+	ikinci-meksika-imparatorlugu	İkinci Meksika İmparatorluğu (Maximilian)	orta-amerika	1736-1925	4	0	0	gezilmedi
+	guatemala-kaptanligi	Guatemala Genel Kaptanlığı	orta-amerika	1501-1736	8	0	0	gezilmedi
+	olmek	Olmek Kültürü (San Lorenzo-La Venta)	orta-amerika	1281 öncesi	4	0	0	gezilmedi
+	maya-klasik	Klasik Maya Şehir Devletleri (genel çatı)	orta-amerika	1281 öncesi	6	0	0	gezilmedi
+	copan	Copan (Oxwitik)	orta-amerika	1281 öncesi	4	0	0	gezilmedi
+	teotihuacan	Teotihuacan Şehir Devleti	orta-amerika	1281 öncesi	6	0	0	gezilmedi
+	palenque-baak	Palenque (Bakʼ) Krallığı	orta-amerika	1281 öncesi	5	0	0	gezilmedi
+	caracol-maya	Caracol Krallığı	orta-amerika	1281 öncesi	7	0	0	gezilmedi
+	mayapan-birligi	Mayapan Birligi (Mayapan Ligi)	orta-amerika	1281-1501	2	0	0	gezilmedi
+	kaqchikel-kralligi	Kaqchikel (Cakchiquel) Krallığı	orta-amerika	1281-1501	7	0	0	gezilmedi
+	zapotek-monte-alban	Monte Albán Zapotek Devleti	orta-amerika	1281 öncesi	8	0	0	gezilmedi
+	xochicalco	Xochicalco	orta-amerika	1281 öncesi	1	0	0	gezilmedi
+	tikal-mutul	Mutul (Tikal) Krallığı	orta-amerika	1281 öncesi	19	0	0	gezilmedi
+	maya-orta-preklasik	Orta Preklasik Maya (Mirador Havzası ve Petén)	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	oaxaca-formatif	Oaxaca Vadisi Formatif köyleri (San José Mogote, Rosario evresine dek)	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	la-blanca-formatif	La Blanca (Pasifik kıyısı Guatemala) Orta Formatif anıtsal merkez	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	kaminaljuyu-providencia	Kaminaljuyú Providencia evresi	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	kaanul	Kaanul (Kaan, Yılan Krallığı)	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	dos-pilas-petexbatun	Dos Pilas / Petexbatún Krallığı	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	uxmal	Uxmal (Puuc) Devleti	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	chichen-itza	Chichén Itzá Devleti	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	el-tajin	El Tajín (Totonak)	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	ek-balam	Ek' Balam Krallığı	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	tututepec	Tututepec (Mixtek krallığı)	orta-amerika	1281-1501	2	0	0	gezilmedi
+	yaxchilan	Yaxchilán (Pa' Chan) Krallığı	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	piedras-negras-yokib	Piedras Negras (Yo'kib) Krallığı	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	quirigua	Quiriguá Krallığı	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	naranjo-saal	Naranjo (Saal / Wak Kab'nal) Krallığı	orta-amerika	1281 öncesi	7	0	0	gezilmedi
+	ceibal	Ceibal (Seibal) Krallığı	orta-amerika	1281 öncesi	5	0	0	gezilmedi
+	cholula	Cholula (Olmeca-Xicalanca / Tolteca-Chichimeca) Şehir Devleti	orta-amerika	1281-1501	5	0	0	gezilmedi
+	coba	Cobá Krallığı	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	cacaxtla	Cacaxtla-Xochitécatl (Olmeca-Xicalanca)	orta-amerika	1281 öncesi	2	0	0	gezilmedi
+	tilantongo-mixtek	Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo	orta-amerika	1281-1501	2	0	0	gezilmedi
+	taino-seflikleri	Taíno Şeflikleri (Cacicazgos)	orta-amerika	1281-1501	2	0	0	gezilmedi
+	azcapotzalco-tepanek	Azcapotzalco (Tepanekler)	orta-amerika	1281-1501	2	0	0	gezilmedi
+	los-altos	Los Altos Devleti (Guatemala)	orta-amerika	1736-1925	2	0	0	gezilmedi
+	dominik-cumhuriyeti	Dominik Cumhuriyeti	orta-amerika-karayip	1736-1925	11	0	0	gezilmedi
+	kuba-cumhuriyeti	Küba Cumhuriyeti	orta-amerika-karayip	1736-1925	10	0	0	gezilmedi
+	guatemala	Guatemala Cumhuriyeti	orta-amerika-karayip	1736-1925	10	0	0	gezilmedi
+	nahua-sehir-devletleri	Nahua Şehir-Devletleri (Altepetl'ler)	orta-amerika-karayip	1281-1501	10	0	0	gezilmedi
+	purepecha-imparatorlugu	Purépecha (Tarasko) İmparatorluğu	orta-amerika-karayip	1281-1501	6	0	0	gezilmedi
+	tututepec-krallik	Tututepec Krallığı (Yucu Dzaa)	orta-amerika-karayip	1281-1501	1	0	0	gezilmedi
+	zapotek-krallik	Zapotek Krallığı	orta-amerika-karayip	1281-1501	4	0	0	gezilmedi
+	panama-cumhuriyeti	Panama Cumhuriyeti	orta-amerika-karayip	1736-1925	9	0	0	gezilmedi
+	kosta-rika-cumhuriyeti	Kosta Rika Cumhuriyeti	orta-amerika-karayip	1736-1925	7	0	0	gezilmedi
+	honduras-cumhuriyeti	Honduras Cumhuriyeti	orta-amerika-karayip	1736-1925	8	0	0	gezilmedi
+	nikaragua-cumhuriyeti	Nikaragua Cumhuriyeti	orta-amerika-karayip	1736-1925	7	0	0	gezilmedi
+	el-salvador-cumhuriyeti	El Salvador Cumhuriyeti	orta-amerika-karayip	1736-1925	7	0	0	gezilmedi
+	ingiliz-hondurasi	İngiliz Hondurası (Belize)	orta-amerika-karayip	1736-1925	10	0	0	gezilmedi
+	bati-hint-federasyonu	Batı Hint Adaları Federasyonu	orta-amerika-karayip	1925-bugün	8	0	0	gezilmedi
+	jamaika	Jamaika (bağımsızlık)	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	jamaika-ingiliz	Jamaika Kolonisi (İngiliz)	orta-amerika-karayip	1501-1736	6	0	0	gezilmedi
+	trinidad-tobago	Trinidad ve Tobago	orta-amerika-karayip	1925-bugün	8	0	0	gezilmedi
+	trinidad-tobago-ingiliz	Trinidad ve Tobago Kolonisi	orta-amerika-karayip	1736-1925	8	0	0	gezilmedi
+	barbados	Barbados	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	barbados-ingiliz	Barbados Kolonisi	orta-amerika-karayip	1501-1736	4	0	0	gezilmedi
+	bahamalar	Bahamalar	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	bahama-ingiliz	Bahama Adaları Kolonisi	orta-amerika-karayip	1501-1736	7	0	0	gezilmedi
+	grenada	Grenada	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	grenada-devrimci-hukumet	Grenada Halk Devrimci Hükûmeti (PRG → Devrimci Askerî Konsey)	orta-amerika-karayip	1925-bugün	7	0	0	gezilmedi
+	dominika	Dominika Milletler Topluluğu	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	saint-lucia	Saint Lucia	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	saint-vincent-grenadinler	Saint Vincent ve Grenadinler	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	antigua-barbuda	Antigua ve Barbuda	orta-amerika-karayip	1925-bugün	10	0	0	gezilmedi
+	saint-kitts-nevis	Saint Kitts ve Nevis Federasyonu	orta-amerika-karayip	1925-bugün	11	0	0	gezilmedi
+	belize	Belize	orta-amerika-karayip	1925-bugün	9	0	0	gezilmedi
+	hollanda-antilleri	Hollanda Antilleri	orta-amerika-karayip	1925-bugün	11	0	0	gezilmedi
+	aruba-ozerk	Aruba (ayrı ülke statüsü)	orta-amerika-karayip	1925-bugün	6	0	0	gezilmedi
+	puerto-riko	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	orta-amerika-karayip	1736-1925	8	0	0	gezilmedi
+	panama-kanali-bolgesi	Panama Kanalı Bölgesi (ABD)	orta-amerika-karayip	1736-1925	11	0	0	gezilmedi
+	guadeloupe	Guadeloupe (Fransız koloni → DOM 1946-03-19)	orta-amerika-karayip	1501-1736	5	0	0	gezilmedi
+	martinik	Martinik (Fransız koloni → DOM 1946-03-19)	orta-amerika-karayip	1501-1736	4	0	0	gezilmedi
+	saint-domingue	Fransız Saint-Domingue	orta-amerika-karayip	1501-1736	6	0	0	gezilmedi
+	ispanyol-santo-domingo	İspanyol Santo Domingo	orta-amerika-karayip	1281-1501	6	0	0	gezilmedi
+	danimarka-bati-hint	Danimarka Batı Hint Adaları	orta-amerika-karayip	1501-1736	5	0	0	gezilmedi
+	ispanyol-kuba	İspanyol Küba	orta-amerika-karayip	1501-1736	5	0	0	gezilmedi
+	timurlu	Timurlu Devleti	orta-asya	1281-1501	7	0	0	gezilmedi
+	cagatay	Çağatay Hanlığı	orta-asya	1281-1501	5	0	0	gezilmedi
+	buhara	Buhara Hanlığı / Emirliği	orta-asya	1281-1501	7	0	0	gezilmedi
+	hive	Hive Hanlığı	orta-asya	1501-1736	5	0	0	gezilmedi
+	turkmen	Türkmen Aşiret Konfederasyonları (Yomut, Teke, Salur, Göklen, Eymir)	orta-asya	1501-1736	5	0	0	gezilmedi
+	hokand	Hokand Hanlığı	orta-asya	1501-1736	4	0	0	gezilmedi
+	kazak-hanligi	Kazak Hanlığı	orta-asya	1281-1501	5	0	0	gezilmedi
+	cungar	Cungar Hanlığı (Kalmuk)	orta-asya	1501-1736	4	0	0	gezilmedi
+	yakub-beg	Doğu Türkistan (Yâkub Bey Kâşgar Emirliği)	orta-asya	1736-1925	5	0	0	gezilmedi
+	yarkent-hanligi	Yarkent (Sa'îdiyye) Hanlığı	orta-asya	1501-1736	4	0	0	gezilmedi
+	mogulistan	Moğulistan (Doğu Çağatay Hanlığı)	orta-asya	1281-1501	9	0	0	gezilmedi
+	afgan-durrani	Dürrânî (Afgan) Devleti	orta-asya	1736-1925	12	0	0	gezilmedi
+	afganistan	Afganistan (Bârekzâyî Emirliği)	orta-asya	1736-1925	9	0	0	gezilmedi
+	sibir-hanligi	Sibir Hanlığı	orta-asya	1281-1501	4	0	0	gezilmedi
+	harezm-halk-cumhuriyeti	Harezm Halk Sovyet Cumhuriyeti	orta-asya	1736-1925	6	0	0	gezilmedi
+	buhara-halk-cumhuriyeti	Buhara Halk Sovyet Cumhuriyeti	orta-asya	1736-1925	6	0	0	gezilmedi
+	gazneli	Gazneliler (Gazneli Devleti)	orta-asya	1281 öncesi	14	0	0	gezilmedi
+	gurlu	Gurlular (Şensebânîler)	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	karahanli	Karahanlılar (bölünme öncesi birleşik devlet)	orta-asya	1281 öncesi	10	0	0	gezilmedi
+	dogu-karahanli	Doğu Karahanlılar	orta-asya	1281 öncesi	8	0	0	gezilmedi
+	bati-karahanli	Batı Karahanlılar	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	karahitay	Karahıtaylar (Batı Liao)	orta-asya	1281 öncesi	9	0	0	gezilmedi
+	harizmsah	Hârizmşahlar (Anuştegin hânedanı)	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	samani	Sâmânîler	orta-asya	1281 öncesi	15	0	0	gezilmedi
+	kerayit	Kerâyitler (Ong Han ülkesi)	orta-asya	1281 öncesi	5	0	0	gezilmedi
+	nayman	Naymanlar	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	koco-uygur	Koço (Turfan) Uygur Devleti — İdikutlar	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	kuca-hocalari	Kuça Hocaları (Döngen-Uygur Birleşik Hükûmeti)	orta-asya	1736-1925	3	0	0	gezilmedi
+	kazakistan	Kazakistan	orta-asya	1925-bugün	4	0	0	gezilmedi
+	ozbekistan	Özbekistan	orta-asya	1925-bugün	11	0	0	gezilmedi
+	kirgizistan	Kırgızistan	orta-asya	1925-bugün	11	0	0	gezilmedi
+	tacikistan	Tacikistan	orta-asya	1925-bugün	5	0	0	gezilmedi
+	turkmenistan	Türkmenistan	orta-asya	1925-bugün	8	0	0	gezilmedi
+	ogedey-ulusu	Ögedey Ulusu (Ögedeyîler)	orta-asya	1281-1501	3	0	0	gezilmedi
+	dogu-turkistan-islam-cumhuriyeti	Doğu Türkistan İslâm Cumhuriyeti (I, Kaşgar)	orta-asya	1925-bugün	2	0	0	gezilmedi
+	dogu-turkistan-cumhuriyeti-gulca	Doğu Türkistan Cumhuriyeti (II, Gulca / Üç Vilayet)	orta-asya	1925-bugün	5	0	0	gezilmedi
+	turkistan-muhtariyeti-hokand	Türkistan (Hokand) Muhtariyeti	orta-asya	1736-1925	3	0	0	gezilmedi
+	turkistan-ossc	Türkistan Özerk Sovyet Sosyalist Cumhuriyeti	orta-asya	1736-1925	6	0	0	gezilmedi
+	transkaspi-hukumeti	Sosyal Devrimci Transhazar (Transkaspiya) Geçici Hükûmeti	orta-asya	1736-1925	8	0	0	gezilmedi
+	greko-baktria	Greko-Baktriya Krallığı	orta-asya	1281 öncesi	7	0	0	gezilmedi
+	kusan	Kuşan İmparatorluğu	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	kusan-sasani	Kuşano-Sasani Krallığı (Kuşanşahlar)	orta-asya	1281 öncesi	5	0	0	gezilmedi
+	kidarit	Kidarit Hunlar	orta-asya	1281 öncesi	5	0	0	gezilmedi
+	hivite-afrigid	Hârezm Afrigîleri	orta-asya	1281 öncesi	5	0	0	gezilmedi
+	gaochang	Gaochang (Turfan) Krallığı - Qu hanedanı	orta-asya	1281 öncesi	8	0	0	gezilmedi
+	hunnu-xiongnu	Xiongnu (Hunnu) Konfederasyonu	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	xianbei	Xianbei Konfederasyonu (Tanşihuai)	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	rouran	Rouran Kağanlığı	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	gokturk-1	Birinci Göktürk Kağanlığı	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	dogu-gokturk	Doğu Göktürk Kağanlığı (I)	orta-asya	1281 öncesi	4	0	0	gezilmedi
+	dogu-gokturk-2	Doğu Göktürk Kağanlığı (II, İkinci Göktürk)	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	turges	Türgiş Kağanlığı	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	karluk	Karluk Devleti (Yabgu -> Kara-ordu)	orta-asya	1281 öncesi	5	0	0	gezilmedi
+	kirgiz-yenisey	Yenisey Kırgız Kağanlığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	eftalit	Eftalit (Beyaz Hun) Krallığı	orta-asya	1281 öncesi	5	0	0	gezilmedi
+	xueyantuo-kaganligi	Xueyantuo (Sir-Tardus) Kaganligi	orta-asya	1281 öncesi	6	0	0	gezilmedi
+	memuni-harezm	Me'mûnîler (Gürgenç Hârezmşahları)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	bati-gokturk	Batı Göktürk Kağanlığı	orta-asya	1281 öncesi	3	0	0	gezilmedi
+	jeitun-kultur	Jeitun Kültürü (Kopet Dağ, Türkmenistan)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	anau-ia-kultur	Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	afrigoglu-harezm	Afrigoğulları (Hârizmşahlar, Kât)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	tohar-yabgu	Toharistan Yabguluğu (Batı Göktürk vasalı)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	basmil	Basmıl Kağanlığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	semerkant-ihsid	Semerkant Soğd İhşîdleri (Gûrek)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	kamag-mogol	Kamag Moğol (Cengiz öncesi Moğol Hanlığı)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	kuclug-karahitay	Küçlüğ Yönetimindeki Karahıtay (Nayman Küçlüğ)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	xueyantuo	Xueyantuo (Sir-Tarduş) Kağanlığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	uygur	Uygur Kağanlığı (Ötüken)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	kerait	Kerâyitler (Kereyid, Ong Han ülkesi)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	kuca	Kuça (Qiuci) Krallığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	khotan	Hotan (Yutian) Krallığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	kasgar-shule	Kâşgar (Shule) Krallığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	fergana-dayuan	Fergana (Dayuan) Krallığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	cac-tudun	Çaç (Taşkent) Tudunluğu	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	buhara-hudat	Buhara Hudâtları (Buhar-hudât)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	naiman	Naymanlar	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	tatar	Tatar Konfederasyonu (Otuz/Dokuz Tatar)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	oguz-yabgu	Oğuz Yabgu Devleti	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	usrusana-afsin	Üsrûşana Afşinleri	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	yanqi-karashahr	Yanqi (Agni, Karaşar) Krallığı	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	horasan-oguz-hakimiyeti	Horasan ve Gazne Oğuz Hâkimiyeti (Sencer’in esareti sonrası)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	muayyed-ay-aba-emirligi	Müeyyed Ay-aba ve Halefleri Emirliği (Nîşâbur-Tûs)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	sultan-sah-emirligi	Sultan Şah Emirliği (Merv-Serahs-Tûs)	orta-asya	1281 öncesi	2	0	0	gezilmedi
+	erdel	Erdel Prensliği (Transilvanya)	orta-avrupa	1501-1736	7	0	0	gezilmedi
+	almanya	Almanya (Kutsal Roma 962-1806)	orta-avrupa	1281-1501	11	0	0	gezilmedi
+	bohemya	Bohemya Krallığı	orta-avrupa	1281-1501	5	0	0	gezilmedi
+	cekoslovakya	Çekoslovakya Cumhuriyeti	orta-avrupa	1736-1925	14	0	0	gezilmedi
+	prusya	Prusya Krallığı	orta-avrupa	1501-1736	6	0	0	gezilmedi
+	itilaf-emaneti	Müttefik emaneti (Versay md. 99/100, Saint-Germain md. 91)	orta-avrupa	1736-1925	4	0	0	gezilmedi
+	isvicre	İsviçre Konfederasyonu	orta-avrupa	1281-1501	8	0	0	gezilmedi
+	valais-cumhuriyeti	Valais (Rodan) Cumhuriyeti (1802-1810)	orta-avrupa	1736-1925	2	0	0	gezilmedi
+	orta-macar-kralligi	Orta Macar Krallığı (Tököli İmre)	orta-avrupa	1501-1736	4	0	0	gezilmedi
+	saar-havzasi-mandasi	Saar Havzası Bölgesi (Milletler Cemiyeti İdaresi)	orta-avrupa	1736-1925	7	0	0	gezilmedi
+	prusya-dukaligi	Prusya Dükalığı	orta-avrupa	1501-1736	9	0	0	gezilmedi
+	bavyera	Bavyera (Dükalık → Elektörlük → Krallık)	orta-avrupa	1501-1736	4	0	0	gezilmedi
+	slovakya-cumhuriyeti	Slovak Cumhuriyeti (1939-1945)	orta-avrupa	1925-bugün	5	0	0	gezilmedi
+	bohemya-moravya-protektorasi	Bohemya ve Moravya Protektorası	orta-avrupa	1925-bugün	7	0	0	gezilmedi
+	almanya-muttefik-isgali	Almanya — Müttefik İşgal İdaresi	orta-avrupa	1925-bugün	6	0	0	gezilmedi
+	dogu-macar-kralligi	Doğu Macar Krallığı (Szapolyai / Zapolya)	orta-avrupa	1501-1736	8	0	0	gezilmedi
+	teuton-devleti	Töton Şövalyeleri Devleti (Prusya)	orta-avrupa	1281-1501	17	0	0	gezilmedi
+	brandenburg-prusya	Brandenburg Elektörlüğü (Hohenzollern)	orta-avrupa	1281-1501	12	0	0	gezilmedi
+	saksonya	Saksonya (Wettin: Meissen Markgraflığı → Elektörlük → Krallık)	orta-avrupa	1281-1501	9	0	0	gezilmedi
+	pfalz	Ren Pfalzı (Kurpfalz — Wittelsbach Elektörlüğü)	orta-avrupa	1281-1501	12	0	0	gezilmedi
+	hannover	Hannover (Elektörlük → Krallık, Welf)	orta-avrupa	1501-1736	13	0	0	gezilmedi
+	baden	Baden (Markgraflık → Büyük Dükalık)	orta-avrupa	1281-1501	8	0	0	gezilmedi
+	wurttemberg	Württemberg (Dükalık → Krallık)	orta-avrupa	1281-1501	8	0	0	gezilmedi
+	alman-konfederasyonu	Alman Konfederasyonu (Deutscher Bund)	orta-avrupa	1736-1925	12	0	0	gezilmedi
+	almanya-federal-cumhuriyeti-bati	Almanya Federal Cumhuriyeti (Batı Almanya)	orta-avrupa	1925-bugün	11	0	0	gezilmedi
+	almanya-demokratik-cumhuriyeti	Almanya Demokratik Cumhuriyeti (Doğu Almanya)	orta-avrupa	1925-bugün	14	0	0	gezilmedi
+	almanya-birlesik	Almanya Federal Cumhuriyeti (birleşik)	orta-avrupa	1925-bugün	10	0	0	gezilmedi
+	berlin-bati	Batı Berlin (üç Müttefik sektörü, özel statü)	orta-avrupa	1925-bugün	6	0	0	gezilmedi
+	saar-protektorati	Saar Protektorası (Fransa ile ekonomik birlik)	orta-avrupa	1925-bugün	5	0	0	gezilmedi
+	cekya	Çek Cumhuriyeti	orta-avrupa	1925-bugün	5	0	0	gezilmedi
+	slovakya	Slovakya Cumhuriyeti	orta-avrupa	1925-bugün	5	0	0	gezilmedi
+	liechtenstein	Lihtenştayn Prensliği	orta-avrupa	1501-1736	5	0	0	gezilmedi
+	helvetik-cumhuriyeti	Helvetik Cumhuriyeti	orta-avrupa	1736-1925	9	0	0	gezilmedi
+	karintiya-dukaligi	Karintiya Dükalığı	orta-avrupa	1281-1501	8	0	0	gezilmedi
+	pomeranya-dukaligi	Pomeranya Dükalığı	orta-avrupa	1281-1501	7	0	0	gezilmedi
+	mecklenburg-schwerin	Mecklenburg-Schwerin (Büyük Dükalık)	orta-avrupa	1736-1925	11	0	0	gezilmedi
+	mecklenburg-strelitz	Mecklenburg-Strelitz (Büyük Dükalık)	orta-avrupa	1736-1925	11	0	0	gezilmedi
+	nassau	Nassau Dükalığı	orta-avrupa	1736-1925	11	0	0	gezilmedi
+	saksonya-weimar	Saxe-Weimar-Eisenach (Büyük Dükalık)	orta-avrupa	1736-1925	11	0	0	gezilmedi
+	anhalt-dukaligi	Anhalt Dükalığı	orta-avrupa	1736-1925	8	0	0	gezilmedi
+	ren-konfederasyonu	Ren Konfederasyonu	orta-avrupa	1736-1925	11	0	0	gezilmedi
+	westfalya-krallik	Westfalya Krallığı	orta-avrupa	1736-1925	7	0	0	gezilmedi
+	berg-buyuk-dukaligi	Berg Büyük Dükalığı	orta-avrupa	1736-1925	8	0	0	gezilmedi
+	frankfurt-serbest-sehri	Frankfurt Serbest Şehri	orta-avrupa	1736-1925	5	0	0	gezilmedi
+	hanse-birligi	Hanse Birliği (Lübeck önderliğinde)	orta-avrupa	1281-1501	5	0	0	gezilmedi
+	lubeck-sehri	Lübeck Hür ve Hanse Şehri	orta-avrupa	1281-1501	8	0	0	gezilmedi
+	hamburg-sehri	Hamburg Özgür ve Hanse Şehri	orta-avrupa	1501-1736	8	0	0	gezilmedi
+	bremen-sehri	Bremen Özgür Hanse Şehri	orta-avrupa	1501-1736	8	0	0	gezilmedi
+	bavyera-konsey-cumhuriyeti	Bavyera Konsey (Sovyet) Cumhuriyeti	orta-avrupa	1736-1925	5	0	0	gezilmedi
+	karpat-ukrayna	Karpat Ukraynası	orta-avrupa	1925-bugün	4	0	0	gezilmedi
+	macar-sovyet-cumhuriyeti	Macar Sovyet Cumhuriyeti	orta-avrupa	1736-1925	4	0	0	gezilmedi
+	silezya-piast	Silezya (Piast) Dükalıkları	orta-avrupa	1281-1501	7	0	0	gezilmedi
+	lihtenstayn	Lihtenştayn Prensliği	orta-avrupa	1501-1736	8	0	0	gezilmedi
+	schwaben-dukaligi	Schwaben (Swabia) Dükalığı	orta-avrupa	1281 öncesi	6	0	0	gezilmedi
+	thuringia-landgrafligi	Thüringen Landgraflığı (Ludowinger dönemi)	orta-avrupa	1281 öncesi	5	0	0	gezilmedi
+	magdeburg-basepiskoposlugu	Magdeburg Başpiskoposluğu	orta-avrupa	1281-1501	4	0	0	gezilmedi
+	stiriya-dukaligi	Stiriya (Steiermark) Dükalığı (Otakar evresi)	orta-avrupa	1281 öncesi	3	0	0	gezilmedi
+	moravya-markgraflik	Moravya Markgraflığı	orta-avrupa	1281-1501	4	0	0	gezilmedi
+	cenevre-cumhuriyeti	Cenevre Cumhuriyeti	orta-avrupa	1501-1736	6	0	0	gezilmedi
+	graubunden	Üç Lig (Graubünden)	orta-avrupa	1281-1501	4	0	0	gezilmedi
+	alamanlar	Alamanlar (Alemanni) Konfederasyonu	orta-avrupa	1281 öncesi	4	0	0	gezilmedi
+	dogu-francia	Doğu Francia (Alman Krallığı, Sakson öncesi dahil)	orta-avrupa	1281 öncesi	5	0	0	gezilmedi
+	buyuk-moravya	Büyük Moravya	orta-avrupa	1281 öncesi	6	0	0	gezilmedi
+	macar-prensligi	Macar (Magyar) Prensliği	orta-avrupa	1281 öncesi	5	0	0	gezilmedi
+	avar	Avar Kağanlığı	orta-avrupa	1281 öncesi	12	0	0	gezilmedi
+	samo-devleti	Samo'nun Slav Krallığı	orta-avrupa	1281 öncesi	8	0	0	gezilmedi
+	nitra-prensligi	Nitra Prensliği (bağımsız dönem)	orta-avrupa	1281 öncesi	3	0	0	gezilmedi
+	hessen-landgrafligi	Hessen Landgraflığı	orta-avrupa	1281-1501	7	0	0	gezilmedi
+	braunschweig-luneburg-dukaligi	Braunschweig-Lüneburg Dükalığı (Welf)	orta-avrupa	1281-1501	4	0	0	gezilmedi
+	bern-cumhuriyeti	Bern Cumhuriyeti (Şehir-Devleti)	orta-avrupa	1281-1501	7	0	0	gezilmedi
+	salzburg-prens-basepiskoposlugu	Salzburg Prens-Başpiskoposluğu	orta-avrupa	1281-1501	10	0	0	gezilmedi
+	mecklenburg-dukaligi	Mecklenburg Dükalığı (1348-1815)	orta-avrupa	1281-1501	8	0	0	gezilmedi
+	lbk-szederkeny	Formatif/Erken LBK ve Vinča-Ražište karışık Neolitik (Transdanubia)	orta-avrupa	1281 öncesi	2	0	0	gezilmedi
+	bavyera-agilolfing	Bavyera Dükalığı (Agilolfinger)	orta-avrupa	1281 öncesi	2	0	0	gezilmedi
+	saksonya-eski	Eski Saksonya (Sakson Kabile Birliği)	orta-avrupa	1281 öncesi	2	0	0	gezilmedi
+	saksonya-dukaligi	Saksonya Dükalığı (Liudolfinger–Billung–Welf, Kabile Dükalığı)	orta-avrupa	1281 öncesi	2	0	0	gezilmedi
+	obotrit-prensligi	Obotritler (Abodrit) Prensliği	orta-avrupa	1281 öncesi	2	0	0	gezilmedi
+	nordmark	Kuzey Mark (Nordmark / Sakson Doğu Markı)	orta-avrupa	1281 öncesi	2	0	0	gezilmedi
+	brandenburg-markgrafligi	Brandenburg Markgraflığı (Askanier, Elektörlük)	orta-avrupa	1281-1501	2	0	0	gezilmedi
+	mecklenburg	Mecklenburg (Lordluk → Dukalık → Büyük Dukalık)	orta-avrupa	1281-1501	2	0	0	gezilmedi
+	tirol-kontlugu	Tirol Kontluğu	orta-avrupa	1281-1501	2	0	0	gezilmedi
+	bohemya-dukaligi	Bohemya Dükalığı (Přemyslid)	orta-avrupa	1281 öncesi	5	0	0	gezilmedi
+	nurnberg-imparatorluk-sehri	Nürnberg Özgür İmparatorluk Şehri	orta-avrupa	1281-1501	2	0	0	gezilmedi
+	augsburg-imparatorluk-sehri	Augsburg Özgür İmparatorluk Şehri	orta-avrupa	1281-1501	2	0	0	gezilmedi
+	mainz-elektorlugu	Mainz Başpiskoposluğu Elektörlüğü (Kurmainz)	orta-avrupa	1281-1501	5	0	0	gezilmedi
+	koeln-elektorlugu	Köln Başpiskoposluğu Elektörlüğü (Kurköln)	orta-avrupa	1281-1501	3	0	0	gezilmedi
+	gobero-kultur	Gobero Holosen yerleşimi (Kiffian–Tenerian, Ténéré)	sahra	1281 öncesi	2	0	0	gezilmedi
+	altinorda	Altın Orda (Deşt-i Kıpçak Hanlığı)	sibirya-bozkir	1281-1501	5	0	0	gezilmedi
+	kirim	Kırım Hanlığı	sibirya-bozkir	1281-1501	9	0	0	gezilmedi
+	zaporojye	Zaporojye Kazak Hetmanlığı	sibirya-bozkir	1501-1736	4	0	0	gezilmedi
+	kasim	Kasım Hanlığı (Kasimov)	sibirya-bozkir	1281-1501	14	0	0	gezilmedi
+	kazan	Kazan Hanlığı	sibirya-bozkir	1281-1501	15	0	0	gezilmedi
+	astarhan	Astarhan (Ejderhan) Hanlığı	sibirya-bozkir	1281-1501	5	0	0	gezilmedi
+	nogay	Nogay Ordası	sibirya-bozkir	1281-1501	6	0	0	gezilmedi
+	don-kazak	Don Kazak Ordası	sibirya-bozkir	1501-1736	6	0	0	gezilmedi
+	uryanhay-himayesi	Uryanhay (Tuva) — Rus himayesi	sibirya-bozkir	1736-1925	2	0	0	gezilmedi
+	tannu-tuva	Tannu Tuva Halk Cumhuriyeti	sibirya-bozkir	1736-1925	2	0	0	gezilmedi
+	kipcak	Kıpçaklar (Kumanlar) — Deşt-i Kıpçak	sibirya-bozkir	1281 öncesi	9	0	0	gezilmedi
+	idil-bulgar	İdil (Volga) Bulgar Hanlığı	sibirya-bozkir	1281 öncesi	5	0	0	gezilmedi
+	hazar-kaganligi	Hazar Kağanlığı	sibirya-bozkir	1281 öncesi	9	0	0	gezilmedi
+	uygur-kaganligi	Uygur Kağanlığı (Ötüken)	sibirya-bozkir	1281 öncesi	6	0	0	gezilmedi
+	kalmuk-hanligi	Kalmuk Hanlığı (Volga)	sibirya-bozkir	1501-1736	4	0	0	gezilmedi
+	kefe-gazaria	Ceneviz Gazaria (Kefe)	sibirya-bozkir	1281-1501	7	0	0	gezilmedi
+	kolcak-omsk-hukumeti	Kolçak Hükûmeti (Omsk, Rusya Yüce Hükümdarlığı)	sibirya-bozkir	1736-1925	2	0	0	gezilmedi
+	ebulhayr-ozbek-ulusu	Ebü'l-Hayr Hanlığı (Özbek Ulusu, Ebü'l-Hayrîler)	sibirya-bozkir	1281-1501	8	0	0	gezilmedi
+	yenisey-kirgiz	Yenisey Kırgızları (Kırgız Kağanlığı)	sibirya-bozkir	1281 öncesi	3	0	0	gezilmedi
+	alas-ozerkligi	Alaş Özerkliği (Alaş Orda)	sibirya-bozkir	1736-1925	4	0	0	gezilmedi
+	uzak-dogu-cumhuriyeti	Uzak Doğu Cumhuriyeti (Çita Cumhuriyeti)	sibirya-bozkir	1736-1925	8	0	0	gezilmedi
+	kimek	Kimek Kağanlığı (İrtiş)	sibirya-bozkir	1281-1501	1	0	0	gezilmedi
+	kirgiz-erken	Kırgızlar (müstakil evre, Göktürk fetret devri)	sibirya-bozkir	1281 öncesi	2	0	0	gezilmedi
+	merkit	Merkitler	sibirya-bozkir	1281 öncesi	2	0	0	gezilmedi
+	filistin-statusu-belirsiz	Filistin (nihai statüsü belirsiz)	suriye-filistin	1925-bugün	0	0	0	maddesi yok
+	hatay-devleti	Hatay Devleti	suriye-filistin	1925-bugün	8	0	0	gezilmedi
+	suriye-selcuklu	Suriye Selçukluları	suriye-filistin	1281 öncesi	12	0	0	gezilmedi
+	zengi-halep	Zengîler (Halep kolu – Nûreddin Mahmud)	suriye-filistin	1281 öncesi	9	0	0	gezilmedi
+	hamdani-halep	Hamdânîler (Halep kolu)	suriye-filistin	1281 öncesi	10	0	0	gezilmedi
+	mirdasi	Mirdâsîler	suriye-filistin	1281 öncesi	12	0	0	gezilmedi
+	boriler	Dımaşk Atabegliği (Tuğteginliler / Börîler)	suriye-filistin	1281 öncesi	10	0	0	gezilmedi
+	munkizogullari	Şeyzer Münkızoğulları Emirliği	suriye-filistin	1281 öncesi	11	0	0	gezilmedi
+	beni-ammar-trablussam	Ammâroğulları (Trablusşam Benî Ammâr Kadıları)	suriye-filistin	1281 öncesi	11	0	0	gezilmedi
+	kudus-kralligi	Kudüs Haçlı Krallığı	suriye-filistin	1281-1501	12	0	0	gezilmedi
+	antakya-prinkipsligi	Antakya Prinkepsliği	suriye-filistin	1281 öncesi	9	0	0	gezilmedi
+	trablus-kontlugu	Trablus Haçlı Kontluğu	suriye-filistin	1281-1501	11	0	0	gezilmedi
+	eyyubi-halep	Halep Eyyûbîleri	suriye-filistin	1281 öncesi	14	0	0	gezilmedi
+	eyyubi-hama	Hama Eyyûbîleri	suriye-filistin	1281-1501	6	0	0	gezilmedi
+	emevi	Emevî Hilâfeti (Benî Ümeyye)	suriye-filistin	1281 öncesi	12	0	0	gezilmedi
+	lubnan-cumhuriyeti	Lübnan Cumhuriyeti (bağımsız)	suriye-filistin	1925-bugün	12	0	0	gezilmedi
+	israil-devleti	İsrail Devleti	suriye-filistin	1925-bugün	12	0	0	gezilmedi
+	filistin-devleti	Filistin Devleti (Bağımsızlık Bildirgesi, Cezayir)	suriye-filistin	1925-bugün	16	0	0	gezilmedi
+	mari-lim	Mari Lim Hanedanı (Yahdun-Lim–Zimri-Lim)	suriye-filistin	1281 öncesi	7	0	0	gezilmedi
+	ebla-1	Ebla Birinci Krallığı	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	aram-sam	Aram-Sam (Dimask) Krallığı	suriye-filistin	1281 öncesi	8	0	0	gezilmedi
+	fenike-sehirleri	Fenike Şehir Devletleri (Sur, Sayda, Cübeyl, Arvad)	suriye-filistin	1281 öncesi	8	0	0	gezilmedi
+	filistin-pentapolis	Filisti Şehir Devletleri	suriye-filistin	1281 öncesi	6	0	0	gezilmedi
+	israil-krallik	Israil Krallığı (Samiriye)	suriye-filistin	1281 öncesi	4	0	0	gezilmedi
+	yahuda	Yahuda Krallığı	suriye-filistin	1281 öncesi	5	0	0	gezilmedi
+	selevkos	Selevkos İmparatorluğu	suriye-filistin	1281 öncesi	5	0	0	gezilmedi
+	palmira	Palmira (Odaenathus-Zenobia) İmparatorluğu	suriye-filistin	1281 öncesi	5	0	0	gezilmedi
+	nabatiye	Nabatiye Krallığı	suriye-filistin	1281 öncesi	4	0	0	gezilmedi
+	hasmoni	Hasmoni Devleti (Yahudiye)	suriye-filistin	1281 öncesi	5	0	0	gezilmedi
+	herodes-krallik	Herodes Hanedanı Krallığı (Roma vasalı)	suriye-filistin	1281 öncesi	6	0	0	gezilmedi
+	gassani	Gassaniler	suriye-filistin	1281 öncesi	4	0	0	gezilmedi
+	mari-erken	Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad)	suriye-filistin	1281 öncesi	4	0	0	gezilmedi
+	mari-sakkanakku	Mari Şakkanakku Hanedanı	suriye-filistin	1281 öncesi	3	0	0	gezilmedi
+	ebla-orta-tunc	Ebla (II.-III. Krallık, Orta Tunç)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	yamhad	Yamhad (Halep) Krallığı	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	ugarit	Ugarit Krallığı	suriye-filistin	1281 öncesi	6	0	0	gezilmedi
+	zahir-el-omer-seyhligi	Zâhir el-Ömer Akka-Celile Şeyhliği	suriye-filistin	1736-1925	8	0	0	gezilmedi
+	buyuk-lubnan-devleti	Büyük Lübnan Devleti (Fransız Mandası altında)	suriye-filistin	1736-1925	6	0	0	gezilmedi
+	suriye-cumhuriyeti-1946	Suriye Cumhuriyeti (bağımsız, BAC öncesi)	suriye-filistin	1925-bugün	9	0	0	gezilmedi
+	suriye-arap-cumhuriyeti	Suriye Arap Cumhuriyeti (1961'den)	suriye-filistin	1925-bugün	10	0	0	gezilmedi
+	misir-suriye-idaresi	Mısır Kavalalı Suriye İdaresi (İbrahim Paşa, 1832-1840)	suriye-filistin	1736-1925	8	0	0	gezilmedi
+	lubnan-kaymakamliklari	Cebel-i Lübnan Çifte Kaymakamlığı (Hristiyan ve Dürzî Kaymakamlıkları)	suriye-filistin	1736-1925	5	0	0	gezilmedi
+	atsiz-beyligi	Atsız b. Uvak Beyliği (Filistin - Dımaşk)	suriye-filistin	1281 öncesi	5	0	0	gezilmedi
+	natufiyen	Natufiyen Kültürü (Levant)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	ppna-guney-levant	PPNA — Çanak Öncesi Neolitik A (Güney Levant)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	ppnb-guney-levant	PPNB — Çanak Öncesi Neolitik B (Güney Levant)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	ppnc-guney-levant	PPNC — Çanak Öncesi Neolitik C (Güney Levant)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	aseramik-kuzey-levant-anadolu	Epipaleolitik–Çanak Öncesi Neolitik toplulukları (Kuzey Levant, Fırat, Güneydoğu Anadolu)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	hamat	Hamat Krallığı	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	moab	Moab Krallığı	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	bar-kohba	Bar Kohba Devleti (İsrail Hürriyeti)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	tenuh	Tenûh (Tanûh) Konfederasyonu	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	cerrahi	Cerrâhîler (Tay, Remle Emirliği)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	sur-kadilari	Sûr (Tire) Kadıları Emirliği (İbn Ebî Akīl)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	cebele-kadilari	Cebele (Jabala) Kadıları Emirliği	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	nizari-suriye	Suriye Nizârî İsmâilîleri (Haşşâşîn Kaleleri)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	eyyubi-kerek	Kerek Eyyûbîleri (en-Nâsır Dâvûd)	suriye-filistin	1281 öncesi	2	0	0	gezilmedi
+	sam-devleti	Şam Devleti (Fransız mandası alt devleti)	suriye-filistin	1736-1925	6	0	0	gezilmedi
+	halep-devleti	Halep Devleti (Fransız mandası alt devleti)	suriye-filistin	1736-1925	6	0	0	gezilmedi
+	alevi-devleti-lazkiye	Alevîler Devleti / Lazkiye Hükümeti (Fransız mandası)	suriye-filistin	1736-1925	7	0	0	gezilmedi
+	cebel-durzi-devleti	Cebel Dürzî Devleti (Fransız mandası)	suriye-filistin	1736-1925	7	0	0	gezilmedi
+	iskenderun-sancagi-ozel-idare	İskenderun Sancağı (Fransız mandasında özel idare)	suriye-filistin	1736-1925	9	0	0	gezilmedi
+	oeta-guney	Düşman İşgal Toprakları İdaresi — Güney (OETA South, İngiliz askerî idaresi, Filistin)	suriye-filistin	1736-1925	7	0	0	gezilmedi
+	oeta-bati-fransiz	Düşman İşgal Toprakları İdaresi — Batı/Kuzey (OETA West/North, Fransız askerî idaresi, Lübnan-Suriye sahili)	suriye-filistin	1736-1925	7	0	0	gezilmedi
+	misir-gazze-idaresi	Gazze Şeridi (Mısır idaresi)	suriye-filistin	1925-bugün	6	0	0	gezilmedi
