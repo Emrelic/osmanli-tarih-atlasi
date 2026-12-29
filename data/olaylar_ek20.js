@@ -451,4 +451,26 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
   kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26" },
 
+{ kimlik:"m-635001","toprak":true,  bolge:3, t:"1388-01-01", gun:"1388", kesinlik:"yil", taraflar:["mora-despotlugu","venedik"],
+  tur:"fetih",
+  onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Argos",
+  yer_id:"Argos",
+  b:"Mora Despotu Theodoros Argos'u ele geçirdi",
+  d:"Venedik Argos ve Anabolu senyörlüğünü Maria d'Enghien'den satın aldı; Argos'u ise teslim alamadan Mora Despotu I. Theodoros Palaiologos ele geçirdi.",
+  ic_not_d:"W. Miller, The Latins in the Levant (London 1908) s.342 (1394'te Venedik) · W. Miller, Essays on the Latin Orient (Cambridge 1921) s.111, 125, 136",
+  kaynak:"Miller 1908 s.342 · Miller 1921 s.136" },
+
+{ kimlik:"m-635002","toprak":true,  bolge:3, t:"1394-01-01", gun:"1394", kesinlik:"yil", taraflar:["mora-despotlugu","venedik"],
+  tur:"antlasma",
+  onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Argos",
+  yer_id:"Argos",
+  b:"Argos Venedik'e geçti",
+  d:"Uzun süren anlaşmazlığın ardından Mora Despotu Argos'u Venedik'e bıraktı.",
+  ic_not_d:"W. Miller, The Latins in the Levant (London 1908) s.342 (1394'te Venedik) · W. Miller, Essays on the Latin Orient (Cambridge 1921) s.111, 125, 136",
+  kaynak:"Miller 1908 s.342 · Miller 1921 s.136" },
+
 ];
