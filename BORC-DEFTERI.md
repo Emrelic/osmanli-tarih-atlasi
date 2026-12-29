@@ -3162,3 +3162,14 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - [ ] B-TEYITK-6 (2. tur, 30.12): B-TEYITK-4 ve -5 kapandı (yıl düzeyinde akademik kaynak bulundu; Lucca 1799-02-04 işlendi).
   m-027665 (30 Haziran) ve m-025206 (23 Şubat) günleri hâlâ teyitsiz. Antik (hitit, 10 madde) yapılmadı: Bryce metnine
   erişilemedi. m-021418: Treccani «Sicilia» 948, atlas 947 (TDV 335/947); gün değiştirilmedi.
+
+## BİT-YAŞAYAN (dal bit-yasayan-3012, 30.12.2026)
+
+- [ ] B-BIT-1: `bit:"1281-01-01"` taşıyan 498 noktadan ad bilgisine dayalı ayrım: 205 yaşayan, 117 terk edilmiş, 98 belirsiz, 66 bölge etiketi, 12 mükerrer. 127 nokta düzeltildi; kalan yaşayanlar (çevresi karışık ve kendi kaynağı yok) ile belirsizler açık.
+- [ ] B-BIT-2: koordinatör kararıyla yalnız coğrafî bağ sayılmadı; bu noktalar "TEK DEVLETLE ÇEVRİLİ" ölçüsüne (en yakın 5 yaşayan komşu, dönem dönem) çevrildi, tutmayan dönemler beyanlı boşluk. Ölçü deniz/dağ engeli tanımaz; kendi kaynaklarıyla sınanmadı.
+- [ ] B-BIT-3: 66 bölge etiketi noktası (Yemen, Libya, Tibet, Macaristan...) için bit kararı: etiket noktası boyanacak mı?
+- [ ] B-BIT-4: mükerrerler dokunulmadı: Filistin, Cibâl, Tholing, Kamboçya, Washington (D.C.), Bağuz, Aigion, Sirmium, Kalavryta, İfrîkıye, Endülüs, Adiabene; eşik sınırında Kaifeng (Daliang), Khovd, Doclea.
+- [ ] B-BIT-5: Necran: M. Bostancı (KAREN) yalnız 1934 öncesi İbn Suud'a bağlılığı veriyor; 1281-1933 sahibi kaynaklanmadı, yazılmadı.
+- [ ] B-BIT-6 (okunmadı/erişilemedi): TDV ve Iranica 403; British History Online 403; Treccani'de birçok madde boş gövde (Oderzo, Chiusi, Potenza, Bojano, Ostia, İngiliz ve Fransız kasabaları); DergiPark 389867 / 796021 / 782613 taranmış ya da sıkıştırılmış PDF (Zile, Samsat, Ergani) okunmadı.
+- [ ] B-BIT-7: merkez zinciri 1281'den sonra başlayan noktalarda erken dönem delik kalır (Riyad, Harc ve test çıktısındakiler); Vienne 1450 ilhak günü yalnız yıl teyitli.
+- [ ] B-BIT-8: d:/v: maddesiz kırılma 0. Gevşek s: ölçüsünde 1281+ 20 kırılma maddesiz; hiçbiri yeni açık gün değil (707 = 707). Sıkı 2s (yer/taraf şartı, tavanı kaldırılmış, bilgi satırı) ise yeni yer adları anılmadığı için yaklaşık +60 gün artar. m-980101/102 çevirileri yok.

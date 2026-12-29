@@ -1892,3 +1892,7 @@ Atlas günü değiştirilmedi; hakem sonucu yok. Durum: TEYİTSİZ.
 - Alaş (m-028958): e-history.kz kurultay 5-12 Aralık (eski) = en geç 25 Aralık · atlas 26 Aralık (13 Aralık eski).
 - İkinci Paylaşım (m-026558): zpe.gov.pl 23 Ocak 1793 (atlasla aynı) · encyclopedia.com 4 Ocak 1793.
 - Kelbî emirliği başlangıcı (m-021418): TDV «Kelbîler» 335/947 · Treccani EI «Sicilia» 948; atlas 947 kaldı. TEYİTSİZ.
+
+## Ç-BIT-XIAN-1643 — Li Zicheng'in Xi'an'ı alışı (30 Aralık 2026)
+
+Atlas kayıtları 1643-10-11 · Ming shi j.24: Chongzhen 16, 10. ay («冬十月…壬申，李自成陷西安»), Gregoryen Kasım 1643'e düşer. Kamerî tarih Gregoryen sanılmış olabilir. Takvim tablosu okunmadı; atlas günü değiştirilmedi.
