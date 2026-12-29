@@ -364,6 +364,38 @@ window.OLAYLAR_EK10 = [
   d:"Savaşın başlamasıyla Romanya topraklarına giren ve bu prensliği kendi tarafına çeken Ruslar, biri Dobruca diğeri Bükreş istikametinde olmak üzere iki koldan ilerledi. Tuna, Rusçuk ile Niğbolu arasından geçildi ve 27 Haziran'da Ziştovi ele geçirildi. Tahliyesi emredildiği halde bu hususa itina gösterilmediği için Niğbolu da bir müddet direndikten sonra teslim oldu. Birinci savunma hattının bir hafta içinde yarılması İstanbul'da büyük paniğe yol açtı; saltanat merkezinin Bursa'ya nakledileceğine dair haberler bile yayıldı ve savaşın idaresi başşehirde kurulan bir askerî meclise devredildi.",
   kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.62,25.35] },
 
+{ taraflar:["mecklenburg-dukaligi"], kimlik:"m-950106","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1348-07-08", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Mecklenburg imparatorluk dükalığı oldu — Stargard toprağı dahil",
+  yer:"Neubrandenburg", yer_id:"Neubrandenburg",
+  d:"IV. Karl, Prag’da II. Albrecht ile I. Johann’ı dük ve imparatorluk prensi yaptı; Neubrandenburg’un bulunduğu Stargard toprağı 1352 bölüşümünde Johann’ın payı oldu.",
+  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 dükalık · HLB «Neugliederung des Reiches»: 17 Haziran 1815 büyük dükalık", yer_kon:[53.557,13.261] },
+
+{ taraflar:["wurttemberg", "baden"], kimlik:"m-950107","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-07-12", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Biberach Baden’den Württemberg’e geçti (Rheinbund Senedi)",
+  yer:"Biberach an der Riss", yer_id:"Biberach an der Riss",
+  d:"Ren Konfederasyonu Senedi Biberach şehrini ve toprağını Württemberg egemenliğine verdi; Württemberg şehri 24 Ekim 1806’da teslim aldı.",
+  kaynak:"Beschreibung des Oberamts Biberach (1837), Kapitel A 7 (de.wikisource.org/wiki/Beschreibung_des_Oberamts_Biberach/Kapitel_A_7)", yer_kon:[48.098,9.788] },
+
+{ taraflar:["wurttemberg", "bavyera"], kimlik:"m-950108","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1810-05-18", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Bavyera-Württemberg sınır antlaşması — Ulm ve Ravensburg Württemberg’e",
+  yer:"Ulm", yer_id:"Ulm",
+  d:"İki krallık sınırlarını yeniden çizdi: Ulm (Tuna’nın güney yakası Bavyera’da kaldı) ve Ravensburg Württemberg’e geçti.",
+  ic_not:"Antlaşma günü; fiilî devir Kasım 1810, günü okunmadı.",
+  kaynak:"Bayern-Württemberg sınır antlaşması, 18 Mayıs 1810 (Kletke, Die Staats-Verträge des Königreichs Bayern 1806-1858; de.wikisource.org/wiki/Grenzvertrag_zwischen_Bayern_und_Württemberg_von_1810)", yer_kon:[48.401,9.987] },
+
+{ taraflar:["mecklenburg-schwerin", "mecklenburg-strelitz"], kimlik:"m-950109","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-06-17", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Mecklenburg dükleri büyük dük unvanını aldı",
+  yer:"Schwerin", yer_id:"Schwerin",
+  d:"Viyana Kongresi düzeni içinde Mecklenburg-Schwerin ve Mecklenburg-Strelitz hükümdarları büyük dük oldu.",
+  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 dükalık · HLB «Neugliederung des Reiches»: 17 Haziran 1815 büyük dükalık", yer_kon:[53.629,11.415] },
+
+{ taraflar:["prusya", "isvec"], kimlik:"m-950110","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-10-23", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"İsveç Pomeranyası Prusya’ya teslim edildi — Stralsund’da bayrak değişti",
+  yer:"Stralsund", yer_id:"Stralsund",
+  d:"Stralsund komutanlık binasında İsveç bayrağı indirilip Prusya bayrağı çekildi; Stralsund, Greifswald ve Wolgast Prusya’ya geçti, İsveç’in Pomeranya’daki yaklaşık iki yüzyıllık egemenliği sona erdi.",
+  ic_not:"Devrin antlaşma temeli: Prusya-İsveç, 7 Haziran 1815.",
+  kaynak:"Historische Kommission für Pommern, 2015 konferans duyurusu (hiko-pommern.de/wp-content/uploads/2015/08/Tagungsflyer-final.pdf): «am 23. Oktober 1815 … die schwedische Fahne eingeholt und die preußische gehisst»", yer_kon:[54.309,13.082] },
+
 { taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Tırnova'nın Rus kuvvetlerince işgali",
   gun:"7 Temmuz 1877", yer:"Tırnova", yer_id:"Tırnova",
