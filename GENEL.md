@@ -1,3 +1,6 @@
+## GEZİ SIRASI TAM (Emre, 29.12)
+Osmanlı → İran, Rusya, Avusturya, Lehistan, Venedik → İspanya, İngiltere, Fransa, İsveç, Hollanda, Portekiz, Memlük, Ceneviz, Macaristan, Papalık (bu sırayla).
+
 ## GEZİ SIRASI (Emre, 29.12): Osmanlı bitince büyük komşuları: İran, Rusya, Avusturya, Lehistan, Venedik (bu sırayla)
 
 ## GEZI KARARI (Emre, 29.12): once Osmanli bitsin
