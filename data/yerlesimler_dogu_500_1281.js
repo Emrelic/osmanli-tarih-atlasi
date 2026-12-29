@@ -1066,10 +1066,21 @@ window.YERLESIMLER_DOGU_500_1281 = [
    },
    {
     "f": "1518-01-01",
+    "t": "1597-05-27",
+    "d": "kotte-krallik",
+    "kaynak": "gezi-b 30.12.2026: Dambadeniya Yedi Korale'de; H. W. Codrington, A Short History of Ceylon, VII-VIII. bölüm (books.lakdiva.org.lk/codrington/chap07.html, chap08.html): Portekiz 1616-17 ve 1640'ta Yedi Korale'yi itaate aldı, 1645'te Yedi Korale'deki Hollanda garnizonu Kandy'ye teslim oldu; günler komşu Kotte/Kolombo zinciri (1597 vasiyet, 1656 Kolombo). 1656 sonrası iç kesimin Kandy'de kalması ve XVI. yy Sitavaka fiilî denetimi BEYANLI YAKLAŞIKLIK"
+   },
+   {
+    "f": "1597-05-27",
+    "t": "1656-05-12",
+    "d": "portekiz-seylani",
+    "kaynak": "gezi-b 30.12.2026: Dambadeniya Yedi Korale'de; H. W. Codrington, A Short History of Ceylon, VII-VIII. bölüm (books.lakdiva.org.lk/codrington/chap07.html, chap08.html): Portekiz 1616-17 ve 1640'ta Yedi Korale'yi itaate aldı, 1645'te Yedi Korale'deki Hollanda garnizonu Kandy'ye teslim oldu; günler komşu Kotte/Kolombo zinciri (1597 vasiyet, 1656 Kolombo). 1656 sonrası iç kesimin Kandy'de kalması ve XVI. yy Sitavaka fiilî denetimi BEYANLI YAKLAŞIKLIK"
+   },
+   {
+    "f": "1656-05-12",
     "t": "1815-03-02",
-    "d": "__BOSLUK__",
-    "kesinlik": "yil",
-    "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Dambadeniya (Yedi Korale) bölgesinin 1518-1815 arası sahibi (Kotte, Sitavaka, Portekiz Seylanı, Kandy ve Hollanda Seylanı arasında el değiştirdi). Açılan kaynaklar: W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols) (yalnız 1527'ye kadar); J. E. Tennent, Ceylon: An Account of the Island, vol. II, London 1859, Part VI «Modern History» ve Part X «The Ruined Cities» (archive.org in.ernet.dli.2015.47867): 1803-04 harekâtı için “the operations of Dambedenia, in the Seven Cories” ve “not one British soldier was left within the dominions of Kandy” (Dambadeniya'nın 1803'te Kandy ülkesi içinde olduğunu gösterir ama başlangıç yılını vermez). Dambadeniya adıyla 1518-1803 arası sahip tanığı bulunamadı ‖ ic not: Kandy 1815-03-02'ye kadar hâkim olduğu için uç kaynaklı; ortası beyanlı boşluk."
+    "d": "kandy",
+    "kaynak": "gezi-b 30.12.2026: Dambadeniya Yedi Korale'de; H. W. Codrington, A Short History of Ceylon, VII-VIII. bölüm (books.lakdiva.org.lk/codrington/chap07.html, chap08.html): Portekiz 1616-17 ve 1640'ta Yedi Korale'yi itaate aldı, 1645'te Yedi Korale'deki Hollanda garnizonu Kandy'ye teslim oldu; günler komşu Kotte/Kolombo zinciri (1597 vasiyet, 1656 Kolombo). 1656 sonrası iç kesimin Kandy'de kalması ve XVI. yy Sitavaka fiilî denetimi BEYANLI YAKLAŞIKLIK"
    },
    {
     "f": "1815-03-02",

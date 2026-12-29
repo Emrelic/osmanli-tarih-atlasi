@@ -3080,3 +3080,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
   hâlâ «1 Mayıs'ta fiilen tahta çıktı» diyor (dayanağı okunmadı). Treccani DBI alıntısı bu turda açılamadı.
 - [ ] B-MAC-3012-4: `denetle`, paketle, damga, koşu yapılmadı; yerleşim dönem uçları (Floransa, Legnano, Hadramut)
   üretilmiş haritaya koşudan sonra yansır.
+
+## B-GEZI-B-3012 — haritada görülen 13 kusur (dal `gezi-b-3012`, 30.12.2026)
+
+- [ ] B-GEZIB-1 (MOTOR, KRİTİK): `uret_petek.devir_kumesi` sahipsiz `bit:`/`kur:` noktasının peteğini DEVRETMİYOR (`_sahipli` şartı) → boyasız yama. Ölçüm (1600-01-01 günü, girdi): 633 nokta `bit` ile ölü ve sahipsiz, 2459 nokta henüz kurulmamış ve sahipsiz (bir kısmını kuşatılmışlık devri kapatır; haritada kaçının delik olduğu ÖLÇÜLMEDİ). Bu dalda yalnız bildirilen yamaların noktaları veriyle kapatıldı. Öneri: motor ya da ortak veri kuralı (tuz değişir, koşu ister).
+- [ ] B-GEZIB-2: TDV Köysancak, Halil (şehir), Ramallah, Askalân OKUNMADI (403). Hebron/Ramallah/Köysancak zincirleri abi merkez yaklaşıklığı; Ramallah'ı adıyla anan kaynak yok.
+- [ ] B-GEZIB-3: Penza `nogay` →1663 ve Volga'daki kopuk Nogay adaları (Syzran, Samara →1556) DOĞRULANMADI, veri değişmedi. Dayanak yalnız ek17 yorumu («Sura-Volga arası Nogay otlağı», kaynaksız); 1663 günü Penza kalesinin kuruluşu (egemenlik devri değil). Web taraması yalnız yerel tarih sitesi verdi (okunmadı/sayılmadı: 1636-48 Lomov-Saransk savunma hatları). Gereken: V. V. Trepavlov, Istoriya Nogayskoy Ordy (okunmadı); Borisoglebsk ve Samara zincirleri aynı işte.
+- [ ] B-GEZIB-4: Cirebon sultanlığı ve Sumedang Larang künyesiz (`renkler.py` BOYALAR gerekir): 1527-1620 Cirebon, 1579-1620 Priangan `__BOSLUK__`. Cirebon'un Mataram'a bağlanma yılı okunmadı (1620 Priangan'dan).
+- [ ] B-GEZIB-5: Stade/Verden: 1803-1813 Fransız/Vestfalya/Hannover-işgali idareleri yazılmadı (Lüneburg zinciri); 1712 ve 1715 günleri okunmadı (yalnız yıl); 1648 öncesi Bremen başpiskoposluğu/Verden piskoposluğu künyesiz (`almanya`); koordinat gazetteer'den sorgulanmadı.
+- [ ] B-GEZIB-6: Dambadeniya: XVI. yy Sitavaka fiilî denetimi ve 1656 sonrası Kandy hâkimiyetinin başlangıç günü kaynakla gün olarak okunmadı (beyanlı).
+- [ ] B-GEZIB-7: `js/app.js` `olayYeriKur` başlık+yer metninde yerleşim adı arıyor: «Köprülü Mehmed Paşa» geçen her madde Köprülü (Veles) şehrini anıyor (isyan/savaş maddesinde 🔥/⚔ konuyor). Bu dalda yalnız Kadızadeliler maddesinin başlığı/yeri değişti; kalıcı çözüm app.js'te (kişi adı süzgeci) — app.js'e dokunulmadı.
+- [ ] B-GEZIB-8: Mani yarımadasında atlas noktası yok (m-012726 odağı Koron+Monemvasia). Mora'da zincirsiz ölü noktalar (Monemvasia, Sellasia) B-GEZIB-1 kapsamında.
+- [ ] B-GEZIB-9: Çeviri bekleyen: 8 yeni madde (m-930101..108, b+d) ve m-012584 (b, yer) 29 dilde. `denetle`, `paketle`, damga, yayın kapısı, tarayıcı koşturulmadı; koşu sonrası görünür.
+- [ ] B-GEZIB-10: `data/yer_yama_1923_1945.js` Santa Fe için eski günü (1680-08-10) taşıyor (üretilmiş/yama dosyası, dokunulmadı; bağlı olup olmadığı ölçülmedi).
