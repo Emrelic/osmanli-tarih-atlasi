@@ -1,3 +1,13 @@
+## 29.12 14:15 — YENİ PLAN (Emre: nöbet gecesi, LAB yalnız EczAsist, kapı KASA'dan)
+| Makine | İş |
+|---|---|
+| KASA | tur 3 birleştirme, sonra **push kapısı KASA'da**: postit-birlesik2-2912 3d225aa2fc. Koşu sürerken yalnız tuz dosyaları yasak; veri dalı girebilir. Tur 3 #616 #630 #632 mutabık olunca. İniş sırasında kapı boş |
+| EMRELIC | Balkanlar–Ege, Altın Orda–Kırım, Arabistan–Yemen (postit-emrelic-2912c); aynı makinede Emre'nin çocuklarının okul projesi öncelikli |
+| HAVVA, UMIT | eczanede nöbet: 00:00'a kadar yalnız hafif iş (CPU <%25, RAM >4 GB, tek not); sonra tam çalışma. UMIT'i koordinatör 00:07'de uyandırır |
+| LAB | atlas DURDU (boş RAM 0,6 GB), yalnız EczAsist. gezi-lab-2912 10ba3f148 itildi; 16d180a90 yerelde |
+| MAC | koşu + Opus: #360 #368 #379 kontrolü, koşu sonrası 62 notun sınav betiği, #469 göl kaynağı (dal postit-mac-2912c) |
+Ölçüm (14:05): 114 mutabık not = 62'si Koşu 1228 inince + 52'si dalda (kapı bekliyor). Tur 4: gezi-lab-2912, postit-emrelic-2912b 2fe300376.
+
 ## 29.12 14:00 civari - TUR 3 KURULUYOR (KASA): postit-birlesik3-2912 = birlesik2 3d225aa2fc + emrelic 77c126dbf + havva 7ecf19825 + kasa-gece fb9e184246
 #616 #630 #632 Antigravity gormedi (KASA AGY 05:23ten beri duruyor); itiraz gelirse tur 4.
 TUR 4 adaylari: origin/gezi-lab-2912 10ba3f148 (Endulus, on kapi KASA; yeni nokta, sonraki kosuda gorunur), postit-emrelic-2912b (#631), 19:00 sonrasi HAVVA postit-havva-2912b ve UMIT.
