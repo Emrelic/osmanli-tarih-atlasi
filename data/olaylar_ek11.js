@@ -46,9 +46,9 @@ window.OLAYLAR_EK11 = [
 // Timurlu, Karakoyunlu ve Akkoyunlu devirlerinin dördünü birden siliyor.
 // Ölçüm ve önerilen zincir: OTURUM-13-ANADOLU.md §2.
 
-{ kimlik:"m-009076","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"dis", bolge:3, t:"1401-01-01", k:"savas", etiket:["yikim","konu-askeri"],
+{ kimlik:"m-009076","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"dis", bolge:3, t:"1401-07-09", k:"savas", etiket:["yikim","konu-askeri"],
   b:"Timur Bağdat'ı ikinci defa işgal etti — şehrin Abbâsî mahalleleri yıkıldı",
-  gun:"1401 (803 h.; ay ve gün kaynakta yok)", yer:"Bağdat, Irâk-ı Arab", yer_id:"Bağdat",
+  gun:"9 Temmuz 1401 (27 Zilkade 803; Encyclopaedia Iranica, Jalayerids)", yer:"Bağdat, Irâk-ı Arab", yer_id:"Bağdat",
   kisiler:"Timur, Ahmed Celâyir",
   d:"Timur Bağdat'ı sekiz yıl arayla iki defa aldı. 1393'teki ilk işgalde şehir fazla zarar görmemişti; 1401'deki ikincisi ise Bağdat'ın kültür hayatına indirilen ikinci ağır darbe sayılır — halk kılıçtan geçirildi, Abbâsî devrinden kalma mahalle ve binaların çoğu tahrip edildi. Celâyirli hükümdarı Ahmed 1405'te şehre dönüp yıkılan surları ve çarşıları onarmaya çalıştıysa da vakit bulamadı; Bağdat 1410'da Karakoyunlu Türkmenleri'nin eline geçti. Bu iki işgal, Ankara Savaşı'na giden yolda Timur'un Osmanlı ve Memlûk sınırlarına ne kadar yaklaştığını gösteren en somut adımlardan biridir.",
   kaynak:"bagdat", duygu:["⚔️","😔"] },
