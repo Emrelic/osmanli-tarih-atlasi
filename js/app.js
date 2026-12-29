@@ -1353,8 +1353,8 @@ function tabiYazisi(id, t) {
     if (gunIdx(l[i].f) <= t && t < gunIdx(l[i].t)) {
       if (l[i].yazi) return l[i].yazi;
       if (l[i].tur === "himaye")
-        return devletAdi(l[i].ust, t).replace(/\s*\(.*\)\s*$/, "") + " himayesinde";
-      return tabiUstEki(devletAdi(l[i].ust, t).replace(/\s*\(.*\)\s*$/, "")) + " tâbi";
+        return _parantezKis(devletAdi(l[i].ust, t)) + " himayesinde";
+      return tabiUstEki(_parantezKis(devletAdi(l[i].ust, t))) + " tâbi";
     }
   }
   return "";
@@ -1552,6 +1552,12 @@ function cakismaGider(fs) {
 // adı alınır (künyenin id'si ya da harita: anahtarı = boya anahtarı); kapsayan künye yoksa
 // eski ad kalır. Boya anahtarları/id'ler DEĞİŞMEZ.
 var _KUNYE_DNM = null;
+// `parantez_kalir:true` taşıyan `ad_donem` adında parantez adın parçasıdır (dizin notu değil):
+// harita ve lejant kısaltmaz. İşaret VERİDEdir; burada devlet adı yazılmaz.
+var _AD_PARANTEZLI = {};
+function _parantezKis(a) {
+  return _AD_PARANTEZLI && _AD_PARANTEZLI[a] ? a : String(a).replace(/\s*\([^)]*\)\s*$/, "");
+}
 // ÖLÇÜLDÜ (14 Aralık, 2000-06-15, 209 gövde): künye adı kapsayan 44 gövdede ad farklı çıkıyor; bunların
 // ~12'sinde eski etiket ÇAĞ DIŞI (aşağıdaki liste), ~15'inde ise kapsayan künyenin adı kendisi çok çağlı
 // ("İspanya (Kastilya-Aragon)", "Nepal (Malla → Gorkha)") ve DAHA KÖTÜ olurdu ⇒ yalnız çağ dışı olduğu
@@ -1568,7 +1574,9 @@ function _adDilimi(x, t) {
     var a = x.dilim[i];
     if (!aktifAralik(a.fi, a.ti, t)) continue;
     var c = window.Ceviri ? window.Ceviri.t(a.ad) : a.ad;
-    return c === a.ad && x.cevrili ? x.ad : c;
+    if (c === a.ad && x.cevrili) return x.ad;
+    if (a.pk && c === a.ad) _AD_PARANTEZLI[c] = true;
+    return c;
   }
   return null;
 }
@@ -1585,7 +1593,7 @@ function etiketAdiTarihte(hid, fallback, t) {
         (_KUNYE_DNM[k] = _KUNYE_DNM[k] || []).push({ fi: fi, ti: ti, ad: d.ad, oz: (k === d.id ? 1 : 0),
           cevrili: d.ad_tr != null,
           dilim: (d.ad_donem || []).map(function (a) {
-            return { fi: gunIdx(a.f), ti: a.t ? gunIdx(a.t) : ti, ad: a.ad };
+            return { fi: gunIdx(a.f), ti: a.t ? gunIdx(a.t) : ti, ad: a.ad, pk: a.parantez_kalir };
           }) });
       });
     });
@@ -1616,7 +1624,7 @@ function etiketAdiTarihte(hid, fallback, t) {
 // çoğu zaman o günden SONRASINI söyler. Yalnız harita etiketi yalınlaşır; dizin ve paneller
 // (`devletAdi`) tam adı gösterir. Çakışma ölçümü: `node arac/ulke_adi_olc.js --cakisma`.
 function _etiketYalin(ad) {
-  if (!ad) return ad;
+  if (!ad || _AD_PARANTEZLI[ad]) return ad;
   var y = ad, o;
   do { o = y; y = y.replace(/\s*\([^()]*\)/g, ""); } while (y !== o);
   return y.trim() || ad;
@@ -6511,7 +6519,7 @@ function taninmayanGuncelle(fs, gun) {
     el.className = "devir-lejant";
     document.getElementById("harita").appendChild(el);
   }
-  var kisa = function (id) { return devletAdi(id, gun).replace(/\s*\([^)]*\)\s*$/, ""); };   // lejant dar: parantezli açıklama düşer
+  var kisa = function (id) { return _parantezKis(devletAdi(id, gun)); };   // lejant dar: parantezli açıklama düşer
   el.style.display = satir.length ? "" : "none";
   el.innerHTML = "<b>Tanınmayan fiilî devlet (noktalar: hukukî sahibi)</b>" + satir.map(function (r) {
     return '<span><i style="background:radial-gradient(circle,' + _taninmayanRenk(r.sahip) + " 35%," +
@@ -12041,7 +12049,7 @@ function dzDuzenle(kutu, sekme, kapaliBasla) {
       var kapali = !q && g.baslik.classList.contains("dz-kapali");
       var say = 0;
       g.satirlar.forEach(function (r) {
-        var ok = !q || r.textContent.toLocaleLowerCase("tr").indexOf(q) >= 0;
+        var ok = !q || (r.textContent + " " + (r.dataset.ara || "")).toLocaleLowerCase("tr").indexOf(q) >= 0;
         if (ok) say++;
         r.style.display = (ok && !kapali) ? "" : "none";
       });
@@ -12069,6 +12077,7 @@ function dizinDoldur(sekme) {
     d.children[0].textContent = sol; d.children[1].textContent = orta; d.children[2].textContent = sag;
     if (tik) d.addEventListener("click", tik);
     kutu.appendChild(d);
+    return d;
   }
   function baslik(ad) {
     var h = document.createElement("div"); h.className = "dz-grup"; h.textContent = ad; kutu.appendChild(h);
@@ -12316,12 +12325,13 @@ function dizinDoldur(sekme) {
              : DEVLET_TUR_ADI[tur] || (tur.charAt(0).toUpperCase() + tur.slice(1));
       baslik(ad + " (" + dgruplar[tur].length + ")");
       dgruplar[tur].forEach(function (d) {
-        satir(d.ad, d.baskent || "", isoDizgi(d.f) + " → " + (d.t ? isoDizgi(d.t) : "…"),
+        var dzSatir = satir(d.ad, d.baskent || "", isoDizgi(d.f) + " → " + (d.t ? isoDizgi(d.t) : "…"),
               function () {
                 var m = dzDevletOlayi(d.id);
                 if (m && m.gi >= gunIdx(d.f) - 366) dzGit(m);
                 else { dizinPencere.classList.add("gizli"); tarihAyarla(gunIdx(d.f)); }
               });
+        if (d.arama_ad) dzSatir.dataset.ara = d.arama_ad.join(" ");
       });
     });
   } else if (sekme === "kartvizitler") {
@@ -12517,7 +12527,9 @@ var _YA = { dizin: null, gun: null, aktif: null, sec: -1, satirlar: [] };
 function _donemliAdlar(hid) {
   var r = [];
   (window.DEVLETLER || []).forEach(function (d) {
-    if (d && d.ad_donem && (d.id === hid || d.harita === hid)) d.ad_donem.forEach(function (a) { r.push(a.ad); });
+    if (!d || (d.id !== hid && d.harita !== hid)) return;
+    (d.ad_donem || []).forEach(function (a) { r.push(a.ad); });
+    (d.arama_ad || []).forEach(function (a) { r.push(a); });
   });
   return r;
 }
@@ -20071,7 +20083,7 @@ function kronoTemsilEdiliyor(k, derin) {
     });
     if (!kelimeler.length) return taban;
     return taban.filter(function (d) {
-      var hedef = trKatla(d.ad) + " " + d.id;
+      var hedef = trKatla(d.ad + " " + (d.arama_ad || []).join(" ")) + " " + d.id;
       return kelimeler.every(function (k) { return hedef.indexOf(k) >= 0; });
     });
   }

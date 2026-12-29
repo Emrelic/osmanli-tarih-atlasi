@@ -25,7 +25,7 @@ const api = new Function("gunIdx", "VERI_SONU", "window",
   kes("function aktifAralik(", "// ---------- Dönem verisi") +
   "var _DEVLET_ADI = null;\n" + kes("function devletAdi(", "function karsiTaraf(") +
   kes("var _KUNYE_DNM = null;", "function devletGuncelle(") +
-  "return {aktifAralik, devletAdi, etiketAdiTarihte, _etiketYalin, _ETIKET_TARIHLI};")(gunIdx, VERI_SONU, window);
+  "return {aktifAralik, devletAdi, etiketAdiTarihte, _etiketYalin, _parantezKis, _ETIKET_TARIHLI};")(gunIdx, VERI_SONU, window);
 
 // künyeler boya anahtarına göre (id ya da harita:)
 const KUNYE = {};
