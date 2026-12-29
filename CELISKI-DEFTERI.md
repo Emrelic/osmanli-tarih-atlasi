@@ -1827,3 +1827,7 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-GEZID-TIRNOVA — Rusların Tırnova'yı alış günü (30.12.2026)
+
+F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879): 7 Temmuz 1877 · A. Taşdemir, Harp Tarihi Dergisi 1 (2020), ATASE: 8 Temmuz · atlasın eski metni (kaynak `doksanuc-harbi`, TDV — bu turda okunmadı): 1 Temmuz. Seçilen: 7 Temmuz (dönem raporu; Jülyen 25 Haziran'ın karşılığı). Hakemli ikinci teyit aranmadı. AÇIK.
