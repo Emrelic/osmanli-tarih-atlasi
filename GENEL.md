@@ -1,3 +1,5 @@
+## GEZİ SIRASI (Emre, 29.12): Osmanlı bitince büyük komşuları: İran, Rusya, Avusturya, Lehistan, Venedik (bu sırayla)
+
 ## GEZI KARARI (Emre, 29.12): once Osmanli bitsin
 Mac, Kosu 1228 yayinlaninca osmanli 1657-11-15ten 1923e madde madde yurur (gezi_madde.js + geziBak + ekran goruntusu). Baska devlete gecilmez; oteki makineler gezmez, var olan notlari bitirir.
 
