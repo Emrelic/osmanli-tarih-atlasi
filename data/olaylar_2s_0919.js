@@ -466,7 +466,7 @@ window.OLAYLAR_2S_0919 = [
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Mâsînâ Devleti'nin garnizon bulundurduğu Cenne, 1861'de el-Hâc Ömer yönetimindeki Fûlânîlerin eline geçti.",
   kaynak:"TDV `cenne` — AYNEN: \"Cenne 1861’de Hacı Ömer el-Hadîdî yönetimindeki Fûlânîler tarafından ele geçirildi\" · hassasiyet: YIL · ÇELİŞKİ: TDV `mali` Mâsînâ'nın sonunu 16 Mayıs 1862 verir (Cenne'yi ayrıca tarihlemez)" },
-{ kimlik:"m-015762","toprak":true,  bolge:1, t:"1862-05-16", b:"El-Hâc Ömer Hamdullahi'yi aldı — Mâsînâ Devleti'nin sonu", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Hamdullahi",
+{ kimlik:"m-015762", odak_yer:["Mopti"],"toprak":true,  bolge:1, t:"1862-05-16", b:"El-Hâc Ömer Hamdullahi'yi aldı — Mâsînâ Devleti'nin sonu", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Hamdullahi",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Segu'dan kaçan Bina Ali'nin sığındığı Mâsînâ'nın müttefik birlikleri yenildi; Mâsînâ'nın merkezi Hamdullahi el-Hâc Ömer'in eline geçti, Bina Ali ve Ahmedü Ahmedü idam edildi.",
   kaynak:"TDV `mali` — AYNEN: \"Mâsînâ’nın merkezi Hamdallahi 16 Mayıs 1862 tarihinde el-Hâc Ömer’in eline geçti; Bina Ali ve Ahmedü Ahmedü idam edildi.\" · hassasiyet: GÜN" },
