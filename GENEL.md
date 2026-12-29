@@ -1,3 +1,11 @@
+## 29.12 21:45 - Gece durumu (genel koordinatör)
+- Osmanlı gezisi: KASA 1281-1453-05-28 bitti, 455/455 maddenin görüntüsüne bakıldı. EMRELIC 1453-05-29dan ileri.
+- İnişten sonra kapıya girecek dallar: gezi-dokum-2912, postit-617-2912, postit-gun-etiketi-2912, postit-kasa-2912e, postit-1243-2912, claude/ulke-adi-2912-eee8b8 (2. tur sürüyor), postit-mac-2912c.
+- KAPIYA GİRMEYECEK: postit-emrelic-2912d (#360: 1914 76/76 doğru ama donma 2,1->7,1 sn; 1999da 2709/2720 parça atlanıyor). Yeni yol: birleştirmeyi üretimde önceden hesaplamak; inişten sonra küçük deneme (dosya büyüklüğü, 1999).
+- Motor işi adayları: #637 Sicilya 1282, #641 Giresun (k>=4 devir kuralı, denenmedi), #469, #350/#351.
+- KASA sırada: 1243 eksikleri (Gazze, Süveyş, Berka, Silistre, Edirne, Ani, Siverek, Leh-Baltık), sonra ~230 maddenin kamera odağı.
+- HAVVA, UMIT nöbette: iş yok.
+
 ## 29.12 20:00 - Akşam düzeni (genel koordinatör)
 - HAVVA, UMIT: eczane nöbeti, atlas işi YOK; Emre yazmadan başlamaz (01:00-02:00 sonrası tenha olursa bakacak).
 - KASA: kapı boşken Osmanlı harita gezisi 1281den, en çok 10 yeni not; iniş/kapı işi öncelikli.
