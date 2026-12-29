@@ -323,10 +323,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
 // künye: racput  ·  1281-01-01 → 1923-10-29  ·  642 yıl
 // ═══════════════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-007888","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1301-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 700/1301 — yalnız yıl; eski gün 1301-07-11 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-007888","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1301-07-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 700/1301 — yalnız yıl; eski gün 1301-07-11 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri","konu-kisiler"], yer_id:"",
   d:"[Racput — Çevhân] Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu.", ic_not_d:"yer_id boş: Ranthambor atlasın yerleşim kayıtlarında yok.",
-  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\"" },
+  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\" · TARİH (30.12.2026 HAVVA, ay düzeyi): Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301" },
 
 { kimlik:"m-007916","toprak":true,  taraflar:["racput"], t:"1303-08-26", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 703/1303 — yıl teyitli; gün sınıra bağlı (yerleşim kırılması) olduğu için korunur (KASA SALI kuyruğu, KASA 4 Kasım 2026)", b:"Çitor Kalesi Alâeddin Halacî'nin eline geçti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
@@ -383,10 +383,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Racput — Mevâr] Çitor'un savunulamayacağını gören rânâ, Aravalli dağlarının içinde göl kenarında yeni bir başşehir kurdu. Coğrafyayı savunma stratejisine çeviren bu tercih, Mevâr'ın Bâbürlü baskısı altında varlığını sürdürmesini sağladı.",
   kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 (Udaipur State, History) s.89: \"Udai Singh (1537-72). He founded Udaipur city in 1559\"; archive.org/details/imperialgazettee24grea" },
 
-{ kimlik:"m-011605","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1576-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] C. Talbot, The Last Hindu Emperor (CUP 2015) böl.5; JESHO 55 (2012): 1576 — yalnız yıl; eski gün 06-18 okunmadı (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Haldigâtî Muharebesi: Mahârânâ Pratap ile Bâbürlü ordusu çarpıştı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-011605","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1576-06-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] C. Talbot, The Last Hindu Emperor (CUP 2015) böl.5; JESHO 55 (2012): 1576 — yalnız yıl; eski gün 06-18 okunmadı (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Haldigâtî Muharebesi: Mahârânâ Pratap ile Bâbürlü ordusu çarpıştı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","direnis","konu-askeri","konu-isyan"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr / Bâbürlü] Ekber'in Racput kumandanı Man Singh'in yönettiği ordu ile Mahârânâ Pratap'ın kuvvetleri dar bir dağ geçidinde karşılaştı. Muharebe Bâbürlü lehine bitse de Pratap ele geçirilemedi ve dağlarda yirmi yıl süren bir gerilla direnişi başlattı — Racputların Racputlarla savaştığı bu meydan, imparatorluğun hem gücünün hem çelişkisinin resmidir. (Haldigâtî geçidi Udeypûr'un kuzeyindedir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.90: \"suffered a severe defeat at Haldighat in 1576\"; Tod, Annals and Antiquities of Rajasthan (Bundi bölümü): S.1632 = 1576 \"Rana Pertap fought the battle of Huldighat against Sultan Selim\"" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.90: \"suffered a severe defeat at Haldighat in 1576\"; Tod, Annals and Antiquities of Rajasthan (Bundi bölümü): S.1632 = 1576 \"Rana Pertap fought the battle of Huldighat against Sultan Selim\" · TARİH (30.12.2026 HAVVA, ay düzeyi): G.N. Sharma, Mewar and the Mughal Emperors (1954); HCIP VII: Haziran 1576" },
 
 { kimlik:"m-011899","toprak":false,  taraflar:["racput"], t:"1597-01-19", b:"Mahârânâ Pratap öldü", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["olum","hukumdar","konu-kisiler","konu-hanedan"], yer_id:"Udeypûr (Udaipur)",
@@ -821,10 +821,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Travankur] Svâti Tirunal'in himayesinde John Caldecott tarafından kurulan rasathane, yer manyetizması ve meteoroloji ölçümleriyle uluslararası ağlara veri sağladı. Bir Hint prensliğinin kendi parasıyla kurduğu ilk modern bilim kurumlarındandır.",
   kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog · Encyclopaedia Britannica 11. baskı (1911) «Trivandrum», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Trivandrum (19.12.2026 okundu). Kaynağın verdiği: Rasathane Trivandrum'da kuruldu, başına Caldecott geçti; okunan pasajda yıl yok [olay teyitli; tarih teyitsiz]" },
 
-{ kimlik:"m-015400","toprak":false,  taraflar:["travankur"], t:"1846-01-01", b:"Svâti Tirunal'in ölümüyle Karnatik müziğinde bir dönem kapandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-015400","toprak":false,  taraflar:["travankur"], t:"1846-12-01", b:"Svâti Tirunal'in ölümüyle Karnatik müziğinde bir dönem kapandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["muzik","kultur","olum","konu-kisiler","konu-sanat","konu-kultur"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Kendisi de dört yüzü aşkın eser besteleyen kral, Tanjavur'dan gelen müzisyenleri sarayında toplayarak Travankur'u Güney Hindistan müziğinin merkezlerinden biri yaptı. Hükümdarın bizzat besteci olması, prenslik saraylarının sanat hâmiliğinde ne kadar ileri gidebildiğini gösterir.",
-  kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog (19.12.2026 okundu). Kaynağın verdiği: Mihrace 1846'da öldü; son hastalık günü 25 Aralık 1846 [yalnız yıl teyitli; gün teyitsiz]" },
+  kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog (19.12.2026 okundu). Kaynağın verdiği: Mihrace 1846'da öldü; son hastalık günü 25 Aralık 1846 [yalnız yıl teyitli; gün teyitsiz] · TARİH (30.12.2026 HAVVA, ay düzeyi): P. Shungoonny Menon, A History of Travancore (1878), s. 437-440: Aralik 1846" },
 
 // ── MANİPUR ────────────────────────────────────────────────────────────────
 
