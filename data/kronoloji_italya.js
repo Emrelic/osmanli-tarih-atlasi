@@ -485,7 +485,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Napolyon'un İtalya Seferi sırasında Cenova, aristokratik anayasası feshedilip Fransız modelinde bir Ligurya Cumhuriyeti'ne dönüştürüldü; yedi yüzyıllık bağımsız Ceneviz Cumhuriyeti böylece resmen sona erdi.",
   kaynak:"TDV İslâm Ansiklopedisi, «ceneviz» (islamansiklopedisi.org.tr/ceneviz) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-014780","toprak":true,  devlet:"sardinya-piyemonte", t:"1815-06-09", b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye katılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Cenova",
+{ kimlik:"m-014780","toprak":false,  devlet:"sardinya-piyemonte", t:"1815-06-09", b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye katılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Viyana Kongresi Nihaî Senedi, kısa ömürlü bağımsız cumhuriyet ilanını (1814) tanımayıp Cenova'yı doğrudan Savoya hanedanının Sardinya-Piyemonte Krallığı'na kattı; şehir bir asrı aşkın süre bu krallığın en önemli liman kenti olarak kalacaktı.",
   kaynak:"Encyclopaedia Britannica, 'Italy — The restoration period': \"His kingdom was later restored, with the addition of Genoa, by the Final Act of the Congress of Vienna (June 9, 1815) ... the Vienna settlement dismantled the three aristocratic republics of Venice, Genoa, and Lucca; it strengthened Piedmont\"", ic_not_kaynak:"(WebSearch ile alıntılandı)" },
