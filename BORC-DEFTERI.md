@@ -2969,3 +2969,12 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] 29.12 UMIT gezi Afrika 2: Kilwa 1505-1698 atlasta kesintisiz portekiz; J. Campos (FORTMED2024, doi 10.4995/Fortmed2024.2024.17944) «the Fort was abandoned in 1512» diyor. 1512 sonrası sahip için kaynak yok, veri değişmedi (TDV kilve 403, okunmadı). Tolanaro 1674 sonrası "fransa" şüphesi: kaynak aranmadı. Arzila maddeleri m-572001/2 çevirisiz; haritada bakılmadı.
 - (29.12, UMIT gezi) Gorée / Saint-Louis İngiliz işgalleri (1758-1817) ve Réunion 1810-1815 atlasta yok; 1758, 1779, 1783, 1800, 1817 için akademik gün bulunamadı (Jore 1964: Persée 403). Ayrıntı: denetim/GEZI-AFRIKA-2.md.
 - (29.12, UMIT gezi) İŞLENDİ: Saint-Louis 1758-1779, Gorée 1758-63 ve 1779-83, Réunion 1810-15 (isg). KALAN: Saint-Louis 1809-1817 (kaynak bitişte çelişkili 1814/1816), Gorée 1800-1817 (gün/yıl kaynağı yok), Kilwa 1512 sonrası ve Tolanaro 1674-1768 sahibi OKUNMADI (Cairn/JHU/Gallica 403). Okunacak: Freeman-Grenville, UNESCO GHA V, Larson, Jore 1964.
+
+## post-it #350-#364 ikinci tur (Yürütücü UMIT, 27.12.2026)
+
+| No | Tarih | Not | Borç | Durum |
+|---|---|---|---|---|
+| U-2712-350 | 27.12 | #350/#351 | KBK dolgu kuralı (F-1221-KBK) hâlâ kodlanmadı: KOSU-YAYIN'a eklenecek diff yok. Motor işi (Opus + MAC koşusu). Koryak toprakları 1914'te sahipsiz kalıyor (Forsyth 1992 okunmadı). | AÇIK |
+| U-2712-357 | 27.12 | #357 | Kuzey Tibet noktaları (Nagqu, Nyima, Xainza, Coqên, Saga, Ngamring, Rutog) 1951'de başlıyor; 1912-1951 Ganden Phodrang dilimi için Goldstein 1989 okunmadı. | OKUNMADI |
+| U-2712-362 | 27.12 | #362 | 3191dae56'daki Paraguay-Brezilya-Arjantin sınır noktaları main'e hiç girmedi (yedek-mac-2112 dalında); bu turda yalnız #363'ün Puna noktaları alındı. | AÇIK |
+| U-2712-363 | 27.12 | #363 | 1899 Puna de Atacama hakem kararı metni okunmadı (C-P363-2); üç nokta komşu merkez zinciriyle, beyanlı. | OKUNMADI |
