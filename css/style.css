@@ -3429,6 +3429,9 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
   line-height: 1;
   pointer-events: none;
   filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff);
+}
+.isyan-ates-isaret > span {
+  display: inline-block;
   animation: isyan-ates-titre 1.4s ease-in-out infinite;
 }
 @keyframes isyan-ates-titre {

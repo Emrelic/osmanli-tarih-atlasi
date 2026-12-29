@@ -375,14 +375,14 @@ window.SAVASLAR = [
 { t:"1416-05-01", tur:"isyan", ad:"Şeyh Bedreddin isyanı",  taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:41.089, lon:23.545, sure:400, taraf:["osmanli"] }, // DÜZELTİLDİ (UYGULAMA-1, p0031/H-0016): eski lon:26.60 Serez'den (isyanın kronoloji konumu) ~250 km doğudaydı, "Meriç civarı" değil. Yeni koordinat data/yerlesimler.js Serez kaydıyla (41.089/23.545) birebir hizalandı.
 { t:"1416-05-01", tur:"isyan", ad:"Börklüce Mustafa",       taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:37.86, lon:27.26, sure:400, taraf:["osmanli"] },
 { t:"1416-09-01", tur:"isyan", ad:"Torlak Kemal",           taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:38.61, lon:27.43, sure:300, taraf:["osmanli"] },
-{ t:"1511-03-01", tur:"isyan", ad:"Şahkulu (Teke)",         taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:36.89, lon:30.70, sure:400, taraf:["osmanli"] },
+{ t:"1511-03-01", tur:"isyan", ad:"Şahkulu (Teke)",         taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:36.89, lon:30.70, sure:153, taraf:["osmanli"] },
 // SEFER-OKU-0087 (paket 0087 H-0001, Emre: "Teke bölgesinden Sivas'a kadar ok çıkarmaya
 // gerek yok, anlamsız"). `isyanYayilmaUret()` bu iki işaretten Teke→Sivas oku üretiyordu;
 // ok Sivas gününde (Şahkulu'nun öldüğü gün) beliriyor ve `sure:400` ile 13 ay kalıyordu.
 // TDV `sahkulu-baba-tekeli` güzergâhı düz bir Teke→Sivas hattı değil: Keçiborlu-Sandıklı-
 // Altıntaş → Kütahya → Alaşehir → Antalya taraflarına dönüş → Sivas yakınında Çubuk.
 // `yayilma_oku:false` = işaretler (🔥) KALIR, yalnız ok üretilmez.
-{ t:"1511-07-02", tur:"isyan", ad:"Şahkulu (Sivas)",        taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:39.75, lon:37.02, sure:400, taraf:["osmanli"], yayilma_oku:false },
+{ t:"1511-07-02", tur:"isyan", ad:"Şahkulu (Sivas)",        taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:39.75, lon:37.02, sure:30, taraf:["osmanli"], yayilma_oku:false },
 { t:"1519-03-01", tur:"isyan", ad:"Bozoklu Şeyh Celâl",     taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:39.82, lon:34.81, sure:400, taraf:["osmanli"] },
 { t:"1524-01-01", tur:"isyan", ad:"Hain Ahmed Paşa",        taraf_metin:"iç isyan", sonuc:"zafer", seri:"ic",  lat:30.05, lon:31.24, sure:300, taraf:["osmanli"] },
 // Ad düzeltmesi (Koordinatör, OTURUM-10 turu): TDV'de "Kalender Çelebi" diye madde
@@ -403,11 +403,22 @@ window.SAVASLAR = [
 // iç isyan kayıtları da galip yazmıyor (arayüz id'yi çözemeyip ham metin basar).
 { t:"1600-09-23", tur:"meydan", ad:"Kayseri ovası (Karayazıcı)", taraf_metin:"Celâlî", sonuc:"yenilgi", seri:"ic", lat:38.73, lon:35.48, sure:300, taraf:["osmanli"] },
 { t:"1601-08-12", tur:"meydan", ad:"Sepetli (Elbistan) — Karayazıcı'nın bozgunu", taraf_metin:"Celâlî", sonuc:"zafer", seri:"ic", lat:38.20, lon:37.20, sure:300, taraf:["osmanli"] },
-{ t:"1603-01-01", tur:"isyan", ad:"Deli Hasan",             taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:39.75, lon:37.02, sure:600, taraf:["osmanli"] },
-{ t:"1607-10-24", tur:"isyan", ad:"Canbolatoğlu Ali Paşa",  taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:36.20, lon:37.13, sure:500, taraf:["osmanli"] },
-{ t:"1608-08-09", tur:"isyan", ad:"Kalenderoğlu",           taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:38.02, lon:36.53, sure:400, taraf:["osmanli"] },
-{ t:"1628-09-22", tur:"isyan", ad:"Abaza Mehmed Paşa",      taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:39.91, lon:41.27, sure:600, taraf:["osmanli"] },
-{ t:"1659-02-16", tur:"isyan", ad:"Abaza Hasan Paşa",       taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:36.20, lon:37.13, sure:400, taraf:["osmanli"] },
+// 🔥 İSYAN ATEŞİ (30 Aralık 2026, MAC gezi): `t` isyanın BAŞLADIĞI gün, `sure` yanma günü
+// (app.js savasGuncelle: t <= gün < t+sure). Aşağıdaki kayıtlarda `t` bastırılma günüydü ve
+// ateş isyan bittikten sonra yanıyordu. Pencere bastırılmadan 30 gün sonra kapanır.
+// Kaynak: A. Gül, "Kuyucu Murad Paşa", Atatürk Ü. SBE YL tezi 2015, pdf s.64-69 (Deli Hasan:
+// Nisan 1603; Kalenderoğlu: 1604, Griswold'dan; Canbolatoğlu: amcası Eylül 1605 sonrası);
+// M. H. Çevrioğlu, Osmanlı Araştırmaları 58 (2021), s.31 (Abaza Mehmed: 1622, 1624, 1626, Eylül 1628);
+// Ö. D. Yoldaşlar, Sabancı Ü. YL tezi 2013, II.3-II.4 (Abaza Hasan: 1658). Yıl düzeyi başlangıçlar
+// 01-01; 1622 ise II. Osman'ın öldürülmesiyle (20 Mayıs) kesişim. Gün iddiası DEĞİL.
+{ t:"1602-02-15", tur:"isyan", ad:"Deli Hasan",             taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:39.75, lon:37.02, sure:410, taraf:["osmanli"] },
+{ t:"1606-01-01", tur:"isyan", ad:"Canbolatoğlu Ali Paşa",  taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:36.20, lon:37.13, sure:691, taraf:["osmanli"] },
+{ t:"1604-01-01", tur:"isyan", ad:"Kalenderoğlu",           taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:38.61, lon:27.43, sure:1712, taraf:["osmanli"] },
+// Kalenderoğlu ateşi Saruhan'da (isyanın alanı); Göksun yalnız son muharebedir:
+{ t:"1608-08-09", tur:"meydan", ad:"Alaçayır (Göksun) — Kalenderoğlu'nun bozgunu", taraf_metin:"Celâlî", sonuc:"zafer", seri:"ic", lat:38.02, lon:36.53, sure:30, taraf:["osmanli"] },
+{ t:"1622-05-20", tur:"isyan", ad:"Abaza Mehmed Paşa",      taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:39.91, lon:41.27, sure:591, taraf:["osmanli"] },
+{ t:"1626-01-01", tur:"isyan", ad:"Abaza Mehmed Paşa — ikinci isyan",      taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:39.91, lon:41.27, sure:1025, taraf:["osmanli"] },
+{ t:"1658-01-01", tur:"isyan", ad:"Abaza Hasan Paşa",       taraf_metin:"Celâlî",   sonuc:"zafer", seri:"ic",  lat:36.20, lon:37.13, sure:441, taraf:["osmanli"] },
 { t:"1795-03-01", tur:"isyan", ad:"Pazvandoğlu Osman",      taraf_metin:"iç isyan", sonuc:"belirsiz", seri:"ic", lat:43.99, lon:22.87, sure:1500, taraf:["osmanli"] },
 { t:"1804-02-14", tur:"isyan", ad:"Birinci Sırp isyanı",    taraf_metin:"Sırplar",  sonuc:"belirsiz", seri:"ic", lat:44.82, lon:20.46, sure:1200, taraf:["osmanli","sirbistan-prensligi"] },
 { t:"1821-04-02", tur:"isyan", ad:"Mora isyanı",            taraf_metin:"Rumlar",   sonuc:"yenilgi", seri:"yunan", lat:37.51, lon:22.38, sure:1500, taraf:["osmanli","yunanistan"], ic_not_takvim:"HAKEM 14 Kasım 2026 (denetim/HAKEM-YUNAN-1821-1114.md): Mora'daki ilk silahlı eylem Kalavrita, 21 Mart 1821 Jülyen = 2 Nisan 1821 Gregoryen (Mathesis ders metni; Hellenic Parliament Foundation kronolojisi '21-24 Mart'; Akyay, ABAD 5(9) 2022, 'Mart ayı sonlarına doğru'; Feyzioğlu, TTK 2024, 'mart sonları'). Mora başlangıcı tek gün değil 17-24 Mart Jülyen kümesidir: Mani toplantısı 17 Mart J (= 1821-03-29), Patra 21-23 Mart J (= 04-02/04), Kalamata 23 Mart J (= 1821-04-04), Doğu Sterea 24 Mart J. ÇELİŞKİ (teyitsiz): Feyzioğlu (Cevdet C.11 s.8'e dayanarak) isyanın 17 Mart 1821'de (12 Cemâziye'l-âhir 1236 = 17 Mart Gregoryen) Argos'ta çıktığını yazar; Yunan kaynaklarla uyuşmaz, ikinci bağımsız akademik teyit bulunamadı, TDV gün vermez; seçilen gün Kalavrita 21 Mart J. 25 Mart (Jülyen = 6 Nisan) Agia Lavra geleneğidir, olay günü sayılmaz." },

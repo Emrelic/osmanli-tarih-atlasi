@@ -4338,6 +4338,17 @@ window.YERLESIMLER_ASYA = [
      {f:"1817-03-25",t:"1949-12-27",d:"hollanda-dogu-hint"},{f:"1949-12-27",t:"2000-12-31",d:"endonezya-cumhuriyeti",kaynak:"Office of the Historian; Britannica Indonesia"}],
   isg:[{f:"1942-03-09",t:"1945-09-02",d:"meiji-japonya",kesinlik:"yil",kaynak:"isg: dönüşümü (ANTIGRAVITY-1223 M-0021/22/23, Emre tek ölçüt: 1932 sonrası tanınmayan işgal her yerde isg:; de jure sahip s:de sürer, tarihler değişmedi) — JAPON ASKERÎ İŞGALİ (ayrı künye yok; meiji-japonya boyasıyla gösterilir — künye 1868-1947 dönemi kapsar): Hollanda Doğu Hint Adaları: Java'daki Hollanda teslimi (9 Mart 1942, Britannica 'Pacific War'); adalara göre fiilî işgal 1942 Ocak-Mart arası farklı günlerdir — noktaya özgü gün teyitsiz, bölgesel tek tarih. Bitiş 1945-09-02: Tokyo Körfezi'nde teslim belgesi (meiji-japonya künye maddesi); yerel teslimler Eylül 1945'te sürdü. Atlas ufkunda bağımsız 'Japon işgal idaresi' künyesi bulunmadığı için meiji-japonya kullanıldı. · GDA-OKYANUSYA ikinci tur, 29 Ekim 2026"}] },
 
+// Kayeli — Buru adasının noktası. Noktasız ada Ambon peteğine emiliyor ve 1576-1605
+// arasında Portekiz boyanıyordu; kaynaklar Buru'yu Ternate'ye bağlar (MAC gezi, 30 Aralık 2026).
+{ ad:"Kayeli", tur:"liman", lat:-3.3800, lon:127.1000, g:0, k:4, m:"Ambon", kur:"1575-01-01", d:[],
+  neden:"kur: kaynaklı ilk tanık alt sınırı (Ternate'nin 1575 sonrası vasalları arasında Buru) — kuruluş değil. Koordinat yaklaşık.",
+  s:[{f:"1575-01-01", t:"1656-01-01", d:"ternate-sultanligi", kaynak:"T. Mostert, 'Scramble for the spices', Clulow–Mostert (ed.), The Dutch and English East India Companies (Amsterdam UP, 2018), s.34 (oxis.org/m-z/mostert-2018.pdf): 16. yy sonunda Buru'da Ternate kimelahası"},
+     {f:"1656-01-01", t:"1810-02-19", d:"hollanda-dogu-hint", kesinlik:{f:"yil"}, olay_id:"m-990007", kaynak:"Atlas of Mutual Heritage (Nationaal Archief · Rijksdienst voor het Cultureel Erfgoed · Rijksmuseum · KB), 'Fort Defensie' (atlasofmutualheritage.nl/page/6896): 'In 1656 governor Arnold de Vlaming van Outshoorn brought the remote Ambonese island of Buru under control of the VOC'; Ternate sultanı adanın resmî hükümdarıydı"},
+     {f:"1810-02-19", t:"1817-03-25", d:"ingiltere", kaynak:"ABİ MERKEZ: Ambon — Buru VOC'ta Ambon valiliğine bağlıydı ('the remote Ambonese island of Buru', AMH). BEYANLI YAKLAŞIKLIK"},
+     {f:"1817-03-25", t:"1949-12-27", d:"hollanda-dogu-hint", kaynak:"ABİ MERKEZ: Ambon (aynı zincir). BEYANLI YAKLAŞIKLIK"},
+     {f:"1949-12-27", t:"2000-12-31", d:"endonezya-cumhuriyeti", kaynak:"ABİ MERKEZ: Ambon (aynı zincir). BEYANLI YAKLAŞIKLIK"}],
+  isg:[{f:"1942-03-09", t:"1945-09-02", d:"meiji-japonya", kesinlik:"yil", kaynak:"ABİ MERKEZ: Ambon (aynı işgal dönemi). BEYANLI YAKLAŞIKLIK"}] },
+
 // Banda Neira — dünyada küçük hindistancevizinin (muskat) yetiştiği TEK
 // yer; Coen 1621'de ada halkını katlederek VOC tekelini kurdu. Run adası
 // 1667 Breda Antlaşması'yla İngiltere'den alınıp karşılığında Yeni

@@ -502,7 +502,7 @@ window.KRONOLOJI_INGILTERE = [
 
 { kimlik:"m-011681","toprak":false,  t:"1580-01-01", b:"Francis Drake dünya turunu tamamladı", tur:"kesif",
   onem:4, dunya:2, kapsam:"dis", etiket:["kesif","askeri","ingiltere","konu-askeri","konu-kesif"],
-  yer_id:"Plymouth",
+  yer_kon:[50.376,-4.143], yer_id:"Plymouth",
   d:"Francis Drake, Golden Hind gemisiyle dünyayı dolaşan ilk İngiliz kaptan olarak Plymouth'a döndü; sefer boyunca İspanyol gemi ve limanlarına saldırılarla büyük bir ganimet topladı. Elizabeth, Drake'i gemisinin güvertesinde şövalye ilan etti.",
   kaynak:"The Oxford Companion to British History (OUP), «Drake, Sir Francis», encyclopedia.com https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/sir-francis-drake — «On the return of the 70-foot-long Golden Hind in 1580» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1580-09-26; güvenilir kaynağın tarihi: 1580; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
