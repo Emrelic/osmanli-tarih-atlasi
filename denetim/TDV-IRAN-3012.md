@@ -46,3 +46,11 @@ tarandı; maddeler baştan sona okunmadı. Yalnız metinde yazan tarih verildi. 
 - Şiraz (ek): 740 (1340) Çobanî Pîr Hüseyin; 754 (1353) Muzafferîler (`siraz`).
 - Kirman (ek): 741 (1340-41) Muzafferîler (`kirman`).
 - Çobanlılar, İncûlular, Toga Timur maddeleri denenmedi.
+
+## 4. Ek soru: Luristan (TDV `luristan`)
+
+- Lur-i Küçük hanedanı: 1184-1597 (metin parantez içinde bu aralığı veriyor).
+- 998 (1590) İstanbul antlaşmasıyla bir ara Osmanlı idaresine bağlandı; Şah I. Abbas Safevîlere tam olarak
+  1603'te bağladı.
+- Safevî valiliğinin başlangıç yılını veren cümle süzgeçte çıkmadı (valilik yılı bulunamadı; madde baştan
+  sona okunmadı).
