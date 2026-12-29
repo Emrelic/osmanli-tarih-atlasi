@@ -327,6 +327,9 @@ BILINEN_ALANLAR = {
 BILINEN_DONEM_ALANLARI = {
     "f": "başlangıç (YYYY-AA-GG)",
     "t": "bitiş",
+    # C-REFORM-2612: dönemi açan/kapatan kronoloji maddesinin kimliği
+    # (arac/olay_id_denetle.py). Motor okumaz; yalnız UYARI basmasın diye burada.
+    "olay_id": "dönemin bağlı olduğu kronoloji maddesi (m-NNNNNN) — motor okumaz",
     "d": "devlet kimliği — s: ve isg: içinde; renkler.py'de tanımlı olmalı",
     "k": "tâbi devletin adı — v: içinde (motor okumaz, gösterim için)",
     # ── 🅑 (Emre, 6 Eylül 2026) — `k` SERBEST METİN, makine SORAMAZ ──

@@ -2226,6 +2226,16 @@ window.DEVLETLER = [
     { kimlik:"m-024126", odak_yer:["Sivas"], t:"1381-01-01", tur:"son", b:"Vezir Kadı Burhâneddin iktidarı ele geçirdi, beylik sona erdi" }
   ]
 },
+{ id:"amasya-emirligi", harita:"amasya-emirligi", ad:"Amasya Emirliği (Şadgeldioğulları)", tur:"devlet", bolge:"anadolu",
+  f:"1360-01-01", t:"1393-06-01", baskent:"Amasya",
+  ozet:"Hacı Şadgeldi'nin Eretna'dan ayrılarak kurduğu şehir emirliği. Oğlu Ahmed, Osmanlı desteğiyle şehri Kadı Burhâneddin'e karşı savundu; sonunda Amasya'yı Yıldırım Bayezid topraklarına kattı.",
+  kaynak:"S. Özcan, Amasya Ü. İlahiyat Fak. Dergisi 5, s. 71 (https://dergipark.org.tr/en/download/article-file/19685) · M. Y. Yücel, s. 135, 141 (https://dergipark.org.tr/tr/download/article-file/783185) · İ. Turan, Ortaçağ Araştırmaları Dergisi 6/2 (2023), s. 462 (https://dergipark.org.tr/en/download/article-file/2967763) · İ. Şahin – F. Emecen, «Amasya», TDV İslâm Ansiklopedisi, c. 3, s. 1-4 (https://islamansiklopedisi.org.tr/amasya)",
+  ic_not:"post-it #601. f: yalnız yıl (Özcan, DİA'ya dayanır); TDV Şadgeldi'nin Ali Bey'i yendiğini yıl vermeden yazar, bu 1366 sonrasını düşündürür. Bu yüzden harita dönemi 1381'den başlar. t: ÇELİŞKİ, TDV iki yıl veriyor: «Bayezid I» 1393 (m-008959'un dayanağı; bu oturumda okunmadı), «Amasya» 1398. Üçüncü kaynak bulunana kadar 1393 kaldı.",
+  kronoloji:[
+    { kimlik:"m-601001", odak_yer:["Amasya"], t:"1360-01-01", kesinlik:"yil", tur:"kurulus", b:"Hacı Şadgeldi, Eretna'dan ayrılarak Amasya'da kendi emirliğini kurdu.", kaynak:"S. Özcan, Amasya Ü. İlahiyat Fak. Dergisi 5, s. 71 (https://dergipark.org.tr/en/download/article-file/19685)" },
+    { kimlik:"m-601002", toprak:true, odak_yer:["Amasya"], t:"1393-06-01", kesinlik:"yil", tur:"son", b:"Yıldırım Bayezid Amasya'yı Osmanlı topraklarına kattı; emirlik sona erdi.", kaynak:"İ. Şahin – F. Emecen, «Amasya», TDV İslâm Ansiklopedisi, c. 3, s. 1-4 (https://islamansiklopedisi.org.tr/amasya)", ic_not:"Gün bilinmiyor (06-01 işarettir). Bu kaynak yılı 1398 verir; m-008959 1393 der. Çelişki açık." }
+  ]
+},
 { id:"burhaneddin", ad:"Kadı Burhâneddin Devleti (Sivas)", tur:"devlet", bolge:"anadolu",
   f:"1381-03-28", ic_not_f:"UMIT 19 KASIM · 19 Kas 2026 (EMRELİC 19 onayı): f 1381-01-01 → 1381-03-28 (eretna t ile aynı gün; TDV KÂDÎ BURHÂNEDDİN: «Sivas’ta hükümdarlığını ilân etti (783/1381)»; hicrî 783 ilk günü 1381-03-28, yıl hassasiyeti, BEYANLI).", t:"1398-07-15", baskent:"Sivas", harita:"burhaneddin",
   ozet:"Eretna beyliğinin vezirinin kurduğu, Karamanoğulları-Akkoyunlu-Osmanlı arasında sıkışan kısa ömürlü devlet; kurucusunun savaş meydanında ölümüyle çöktü. (kaynak: TDV, madde: kadi-burhaneddin)",
@@ -3565,7 +3575,7 @@ window.DEVLETLER = [
     { kimlik:"m-028570", odak_yer:["Tahoua"], t:"1899-01-01", tur:"son", b:"Fransız işgaline uğradı" }
   ]
 },
-{ id:"tuareg-air", ad:"Aïr Tuareg Sultanlığı (Kel Ayr)", tur:"sultanlik", bolge:"bati-afrika",
+{ id:"tuareg-air", harita:"agadez-sultanligi", ad:"Aïr Tuareg Sultanlığı (Kel Ayr)", tur:"sultanlik", bolge:"bati-afrika",
   f:"1405-01-01", t:"1906-01-01", ic_not_t:"1900 → 1906 (2. tur, 29 Ekim 2026): 1900 kaynaksız yuvarlak gündü; TDV nijer Agadez’in Fransız işgalini 1906 verir (sınıf ② aynı polity sürüyor → künye GENİŞLETİLDİ).", baskent:"Agadez",
   ozet:"Aïr dağlarında Agadez sultanı ve Kel Ewey · Kel Fervan konfederasyonlarının paylaştığı, tuz ve kervan ticaretine dayanan yapı. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Agadez sultanlığı ve Kel Ewey · Kel Fervan konfederasyonları; İn Gall · Fachi · Arlit tuz-kervan sahası.",

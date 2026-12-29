@@ -3103,6 +3103,8 @@ BOYALAR = {
     "eretna": ("Eretna Beyliği", "#00bc60"),
     # ↑ Anadolu kümesi (bkz. `candar` üstündeki blok) · ton kayması  0,6°
     "burhaneddin":("Kadı Burhâneddin Devleti","#155412"),
+    # post-it #601: Hacı Şadgeldi ve oğlu Ahmed
+    "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#8e24aa"),
     "artuklu":    ("Artukoğulları",           "#18cca2"),
     # ═══════════════════════════════════════════════════════════════════
     # TOPLU TUR — 26 renk, 53 çift, 8 Ağustos 2026 (RENK 2)
@@ -4230,7 +4232,8 @@ BOYALAR = {
     "tuareg-accer":            ("Kel Accer Tuareg Konfederasyonu",     "#d24e24"),
     "tuareg-adag":             ("Kel Adag Tuareg Konfederasyonu (Adrar des Ifoghas)", "#8a24d8"),
     "tuareg-ahaggar":          ("Kel Ahaggar Tuareg Konfederasyonu",   "#24cc5a"),
-    "tuareg-air":              ("Aïr Tuareg Sultanlığı (Kel Ayr)",     "#1e6c84"),
+    # "tuareg-air" KALDIRILDI (29.12.2026): `agadez-sultanligi` ile aynı devlet.
+    # Künyesi `harita:"agadez-sultanligi"` der; motor boyasız kimlikte oraya düşer.
     "tuareg-ivellemmedan":     ("İvellemmedan Tuareg Konfederasyonu",  "#4812ea"),
     "tubu-tibesti":            ("Tibesti Teda (Tubu) Konfederasyonu",  "#8424d2"),
     "ute":                     ("Ute (Núuchiu)",                       "#1ee41e"),
