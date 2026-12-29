@@ -396,6 +396,24 @@ window.OLAYLAR_EK10 = [
   ic_not:"Devrin antlaşma temeli: Prusya-İsveç, 7 Haziran 1815.",
   kaynak:"Historische Kommission für Pommern, 2015 konferans duyurusu (hiko-pommern.de/wp-content/uploads/2015/08/Tagungsflyer-final.pdf): «am 23. Oktober 1815 … die schwedische Fahne eingeholt und die preußische gehisst»", yer_kon:[54.309,13.082] },
 
+{ taraflar:["osmanli","avusturya"], kimlik:"m-950111","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-08-05", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
+  b:"Avusturya-Macaristan Mostar’a girdi",
+  yer:"Mostar", yer_id:"Mostar",
+  d:"Jovanović komutasındaki 18. Tümen Dalmaçya’dan ilerleyerek Hersek’in merkezi Mostar’ı aldı. Berlin Antlaşması’na göre egemenlik Osmanlı’da kalıyor, yönetim Avusturya-Macaristan’a geçiyordu.",
+  kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[43.34,17.81] },
+
+{ taraflar:["osmanli","avusturya"], kimlik:"m-950112","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-08-19", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
+  b:"Saraybosna sokak çatışmalarıyla işgal edildi",
+  yer:"Saraybosna", yer_id:"Saraybosna",
+  d:"Halk direnişine rağmen Filipović’in ordusu 19 Ağustos’ta Saraybosna’yı sokak sokak çarpışarak aldı. Bosna’daki direniş ekim ayına kadar sürdü.",
+  kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[43.86,18.41] },
+
+{ taraflar:["osmanli","avusturya"], kimlik:"m-950113","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-09-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
+  b:"Trebinye Avusturya-Macaristan işgaline girdi",
+  yer:"Trebinye", yer_id:"Trebinye",
+  d:"Avusturya-Macaristan birlikleri Doğu Hersek’teki Trebinye’yi aldı; çevredeki Klobuk kalesi 28 Eylül’e kadar direndi.",
+  kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[42.71,18.34] },
+
 { taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Tırnova'nın Rus kuvvetlerince işgali",
   gun:"7 Temmuz 1877", yer:"Tırnova", yer_id:"Tırnova",
