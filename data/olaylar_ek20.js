@@ -441,4 +441,11 @@ _id:"Hama",
   ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
   kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26" },
 
+{ kimlik:"m-629001","toprak":true,  bolge:6, t:"1858-01-01", gun:"1858 (yıl kesin değil)", kesinlik:"yil", taraflar:["rusya","svaneti"],
+_id:"Mestia",
+  b:"Svaneti Prensliği kaldırıldı, Yukarı Svaneti doğrudan Rus idaresine geçti",
+  d:"1857'deki Rus müdahalesi ve Prens Konstantine Dadeşkeliani'nin Vali-General Gagarin'i öldürmesinin ardından prenslik yönetimi sona erdi.",
+  ic_not_d:"Yıl kesin değil: TDV gurcistan Svanetiya'nın birleşmesini 1856 verir; A. Urushadze, Journal of Caucasian Studies 3/5 (2017) s.111-132 prenslik yönetiminin 1857 yazında sürdüğünü gösterir; E. Gabliani, თავისუფალი სვანეთი (Tiflis 1927) Çubehevi prensliğinin Gagarin'in 1857'de öldürülmesi üzerine kaldırıldığını yazar. 1858 için akademik kaynak okunmadı (Gabliani'nin andığı Baryatinski raporu 13.11.1858, AKAK XII s.380, okunmadı).",
+  kaynak:"gurcistan · Urushadze 2017 · Gabliani 1927" },
+
 ];
