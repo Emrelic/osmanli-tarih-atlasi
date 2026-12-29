@@ -34,4 +34,32 @@ Kontroller: beşinde de 3 km içinde canlı nokta yok (15 km'de de yok). Yeni k�
 | L8 | Uclés, Sagunto, Santarém, Besalú, Albarracín, Ilipa (Alcalá del Río), Auch | 1281+ | bit 1281, kent 1281 sonrası da var | Treccani denendi: Uclés ve Santarém yanlış maddeye düştü; Sagunto 1281 sahibini vermiyor. Albarracín 1284'e dek Azagra senyörlüğü, ayrı künye ister. Auch Gaskonya, sahibi tartışmalı |
 | L9 | Bölge, harabe ve tarih öncesi bit-1281 kayıtları (Lusitania, Baetica, Gallaecia, Endülüs, İspanya, Emporion, Cangas, Numantia, Bobastro, Los Millares, El Argar) | - | Uzatılmaz | 1281 sonrası canlı yer değil |
 
+## İtalya 1 (yapılan)
+
+| Yer | Önce | Sonra | Kaynak |
+|---|---|---|---|
+| Pavia | bit 1281 | 1281-1359 komün `__BOSLUK__` (beyanlı, Piacenza düzeni) → visconti 13.11.1359 → 1395 sonrası Milano zinciri (ABİ MERKEZ, beyanlı) | Treccani EI «Pavia»: «si arrese al Visconti il 13 novembre 1359»; yeni madde m-990001 |
+
+Madde kimliği LAB bloğundan: **m-990xxx** (not numarası yok; GitHub token 401). Madde m-008995 nesnesinin ardına kondu; Mac dosyanın sonuna eklediği için rebase'de çakışmaz. `kronoloji_sira.json` ve paketler yeniden üretilmedi: ön kapı (KASA) `paketle yenile` ile üretmeli.
+
+## DEVAM (LAB durdu, 29.12.2026: bellek dar, Emre "LAB'da yalnız EczAsist")
+
+Durum etiketleri: **okunmadı** = sayfa açılamadı ya da yanlış maddeye düştü · **bulunamadı** = sayfa okundu, gereken bilgi kaynakta yok.
+
+| Yer | Durum | Not |
+|---|---|---|
+| Almuñécar (L1) | bulunamadı | TDV «Nasrîler», «Mâleka»: Nasrî deniz üssü, teslim günü yok; Treccani EI «Almuñécar»: tarih yok |
+| Niebla (L2) | okunmadı | Treccani araması «nebbia»ya düştü; TDV'de Leble maddesi yok («Yahsubîler» yalnız 11. yüzyıl) |
+| Uclés | okunmadı | Treccani araması «Setúbal»a düştü |
+| Santarém | okunmadı | Treccani sayfası boş geldi |
+| Sagunto | bulunamadı | Treccani EI «Sagunto» 1281 sahibini vermiyor (yalnız yapı tarihleri) |
+| Besalú, Ilipa, Auch | okunmadı | Denenmedi |
+| Albarracín | okunmadı | 1284'e dek Azagra senyörlüğü; ayrı künye gerekebilir |
+| Cremona | yazılmadı, kaynak var | Treccani EI «Cremona»: Visconti 15.07.1344; 1402-1420 Cavalcabò/Fondulo (gün yok) → madde ve beyanlı ara dilim ister |
+| Alessandria | yazılmadı, kaynak var | Treccani EI «Alessandria»: 1198-1348 komün, «sotto i Visconti, gli Sforza e gli Spagnuoli (1348-1708)» (yıl) → 1708 Savoya geçişi ayrıca okunmalı |
+| Asti | yazılmadı, kaynak var | Treccani EI «Asti»: Monferrato/Visconti nöbetleşmesi, 1387 Orléans çeyizi, 1422 Filippo Maria, 1447 Orléans, 1512 Sforza (yıl) |
+| Spoleto, Orvieto, Volterra, Chiusi, Tarquinia, Senigallia, Capua, Aversa, Ivrea, Aquileia, Sassoferrato, Oderzo | okunmadı | İtalya kutusunda bit-1281 ile kapalı öteki kentler; 1281 sonrası var olanlar ayıklanmalı |
+| İtalya 1281-1500 Mac listesi | okunmadı | m-008105, m-008113, m-008138 (Sardinya), m-007746 (Modena), m-009364 (Udine), m-009438 (Brescia), m-009163 (Padova), m-010487, m-010623, m-010126, m-013202 |
+| Amerika 1492-1800 | başlanmadı | |
+
 Mac'in GEZI-AVRUPA-1 listesindeki İtalya ve Sardinya maddeleri (m-008105, m-008113, m-008138, m-007746, m-009364, m-009438, m-009163, m-010487, m-010623, m-010126, m-013202) bu turda okunmadı; Mac'in düzelttikleri (Como, Benevento) yeniden açılmaz.
