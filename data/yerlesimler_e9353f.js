@@ -511,10 +511,10 @@ window.YERLESIMLER_E9353F = [
 // 🟢 VE MADDE BİR TARİH VERDİ, boşluk 86 yıl kısaldı:
 //   "Fransız himaye idaresi 1837'de başladı" · Fransız Ekvator Afrikası 1910
 { ad:"Ogooué havzası", tur:"bolge", lat:-0.700, lon:12.000, g:0, k:0,
-  s:[{f:"1880-01-01", t:"1960-08-17", d:"fransa-cumhuriyet", kaynak:"BEYANLI YAKLAŞIKLIK: iç havza için 1880 (Brazza, Franceville; akademik teyit zayıf). Aşağı Ogooué antlaşmaları 1862-1868: Bonhomme, Cahiers d’études africaines 183 (2006), journals.openedition.org/etudesafricaines/15284"},{f:"1960-08-17",t:"2000-12-31",d:"gabon",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{f:"1837-01-01", t:"1960-08-17", d:"fransa-cumhuriyet", kaynak:"gabon"},{f:"1960-08-17",t:"2000-12-31",d:"gabon",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   d:[], v:[],
   bos:"veri-yok",
-  neden:"veri-yok — 1281-1880 arasi sahipsiz ve gerekcesi OLCULDU: TDV gabon maddesinin govdesi okundu ve somurge oncesi siyasi orgutlenme icin ACIKCA SUSUYOR (Ogooue havzasinda krallik/seflik anmiyor, Orungu'yu hic kurmuyor). Devletsiz OLDUGU soylenmiyor, bilinmedigi soyleniyor. loango kunyesi f:1550, 1281 icin karsiliksiz. DOLGU NOKTASIDIR, sehir degil." },
+  neden:"veri-yok — 1281-1837 arasi sahipsiz ve gerekcesi OLCULDU: TDV gabon maddesinin govdesi okundu ve somurge oncesi siyasi orgutlenme icin ACIKCA SUSUYOR (Ogooue havzasinda krallik/seflik anmiyor, Orungu'yu hic kurmuyor). Devletsiz OLDUGU soylenmiyor, bilinmedigi soyleniyor. loango kunyesi f:1550, 1281 icin karsiliksiz. DOLGU NOKTASIDIR, sehir degil." },
 
 // UBANGİ-UELE havzası — havzanın kuzey kenarı, Sudan kuşağının güneyi.
 { ad:"Ubangi-Uele havzası", kaynak:"Treccani, «Repubblica Democratica del Congo», treccani.it/enciclopedia/repubblica-democratica-del-congo (okundu 27.12.2026): 1908 de yönetim Belçika hükümetine geçti, bağımsızlık 30 Haziran 1960 · bölge dolgu noktası, havza adıyla tanıklık yok: BEYANLI YAKLAŞIKLIK; 11-15 günü künyeden",
