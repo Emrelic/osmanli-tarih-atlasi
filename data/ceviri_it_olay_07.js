@@ -1,6 +1,9 @@
 /* ÇEVİRİ it · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("it","olay",{
+"OLAYLAR_P0917DUNYA:1916-03-01:0":{"b": ["Occupazione russa di Bitlis", "2cdb1cbc"], "d": ["Le forze russe occuparono Bitlis. L'occupazione durò fino all'8 agosto 1916.", "b311d03c"]},
+"OLAYLAR_P0917DUNYA:1916-03-08:0":{"b": ["Occupazione russa di Rize: caduta della costa del Mar Nero orientale", "263f36d3"], "d": ["Le truppe russe, passate all'attacco il 7 febbraio 1916 da Batum in direzione di Arhavi, avanzando verso ovest lungo la costa occuparono Pazar il 4 marzo, Çayeli il 5 marzo, Rize l'8 marzo e Of il 26 marzo. Trebisonda fu presa per via di terra alla fine di questa avanzata, il 18 aprile 1916.", "5edb2835"]},
+"OLAYLAR_P0917DUNYA:1916-04-18:0":{"b": ["Occupazione russa di Trebisonda", "5d166ea1"], "d": ["Le truppe russe, che il 14 aprile avevano sfondato la linea difensiva di Karadere e il 16 aprile erano giunte a Yomra, entrarono a Trebisonda il 18 aprile dopo che la popolazione turca aveva evacuato la città. L'occupazione russa durò fino al 24 febbraio 1918.", "311840b1"]},
 "OLAYLAR_P0917DUNYA:1916-07-16:0":{"b": ["Occupazione russa di Bayburt e Gümüşhane", "a4229eff"], "d": ["Con lo sfondamento della difesa di Kop le truppe russe occuparono Bayburt il 16 luglio 1916, Gümüşhane il 19 luglio e Kelkit il 22 luglio; Erzincan cadde dopo di esse, il 24 luglio.", "04312d2b"]},
 "OLAYLAR_P0917DUNYA:1916-07-24:0":{"b": ["Occupazione russa di Erzincan", "81c11c05"], "d": ["Le forze russe occuparono Erzincan il 24 luglio 1916. La città fu liberata il 26 febbraio 1918.", "964bb144"]},
 "OLAYLAR_P0917DUNYA:1916-08-08:0":{"b": ["Bitlis liberata dall'occupazione russa", "8294f009"], "d": ["L'occupazione russa iniziata il 1° marzo 1916 finì con il ritiro dei Russi dalla città.", "d172c696"]},
