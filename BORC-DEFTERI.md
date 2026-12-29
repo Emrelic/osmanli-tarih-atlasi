@@ -3041,3 +3041,10 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-ULKE-ADI-2912-3: Arjantin 1826-1862 resmî adları **okunmadı**; 8 Aborijin kaydında gövde künye ömrünü aşıyor (`OMUR_DISI`); sömürge gövdeleri ana devlet adını yazıyor (ayrı boya anahtarı ister).
 - [ ] B-ULKE-ADI-2912-4: Sırp Çarlığı 1346-1372 dilimi öneri (`sirbistan-nemanjic`, KASA dalı `postit-kasa-2912e` main'e girince).
 - [ ] B-ULKE-ADI-2912-5: `denetle`, `paketle`, `surum_damgala`, tarayıcı ve yayın kapısı koşturulmadı (harita koşusu sürüyordu); 86 yeni ad metni **çevrilmedi**.
+
+## B-ROMALILIK-2912 — Romalılık ek okuma kartları (dal `ek-okuma-romalilik-2912`, 29.12.2026)
+
+- [ ] B-ROMALILIK-2912-1: Öteki iddialar kartı (Bulgar Simeon, Sırp Duşan 1346, Latin İmparatorluğu 1204) **yazılmadı**: açılıp okunan akademik kaynak yok (cris.unibo 403, Treccani/encyclopedia.com adresleri boş).
+- [ ] B-ROMALILIK-2912-2: «Kayser-i Rûm», «Rûm» sözcüğü, Rum Selçukluları **okunmadı** (TDV 403; Strootman 2013 PDF 500); Osmanlı kartı yalnız Gürcan 2021 İngilizce özetine dayanıyor.
+- [ ] B-ROMALILIK-2912-3: Hieronymus Wolf külliyatı için 1557 yılı ve Du Cange okunan metinde yok; karta yazılmadı.
+- [ ] B-ROMALILIK-2912-4: `denetle`, `paketle`, damga, yayın kapısı ve tarayıcı koşturulmadı (harita koşusu sürüyordu); 8 kart çevrilmedi.
