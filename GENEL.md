@@ -1,5 +1,5 @@
-## 29.12 03:40 KAPI TURU 1 = origin/postit-birlesik-2912 (a02625d494; 8 dal, denetle 0, cakisma yok)
-Kosu bitince ayri ayri dal DEGIL bu dal girer. KASA 6 madde x 29 dil ceviriyi ustune ekliyor. renk_olc: cakisma 9, yakin 81 (tavan 72, uyari) -> Opus motor-pencere-2912.
+## 29.12 03:40 KAPI TURU 1 = origin/postit-birlesik-2912 (0869affdea, DONDURULDU; ceviri tamam; 8 dal, denetle 0, cakisma yok)
+Kosu bitince ayri ayri dal DEGIL bu dal girer. renk_olc: cakisma 9, yakin 81 (tavan 72, uyari) -> Opus motor-pencere-2912.
 KAPI TURU 2 (olculmedi): postit-havva-gece-2912, postit-umit-gece-2912 (kaynak dogrulamasi suruyor), postit-emrelic-gece-2912, postit-mac-gece-2912.
 Antigravity kotasi 29.12 ~05:25'te yenilenir.
 
