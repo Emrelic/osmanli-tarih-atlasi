@@ -3018,3 +3018,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 ## #627 — 1856-57 Kaçar işgali yazıldı, günler yaklaşık (HAVVA 29.12)
 
 - **B-HAVVA-1229-627b** · Giriş günü Iranica (Calmard) yalnız “Ekim 1856 sonu” diyor; boşaltma günü akademik kaynakta **bulunamadı** (Standish 1966 **okunmadı**). Bitiş 1857-05-02 antlaşma onayıdır. 1857-1863 Herat Emirliği dilimi motor penceresini bekliyor (değişmedi).
+- [ ] B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.

@@ -1,6 +1,13 @@
 /* ÇEVİRİ nl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("nl","olay",{
+"OLAYLAR_P0057:1945-06-13:0":{"b": ["Australische eenheden heroverden Brunei Town", "1c1e69ec"], "d": ["De 20e Australische Brigade nam Brunei Town op 13 juni 1945 in.", "dde3d0ff"]},
+"OLAYLAR_P0057:1945-08-19:0":{"b": ["De Việt Minh neemt het bestuur in Hanoi over", "dba798ba"], "d": ["Op 19 augustus 1945 greep een volksbeweging de macht in Hanoi.", "e51b27d3"]},
+"OLAYLAR_P0057:1945-08-21:0":{"b": ["Japans en Binnen-Mongools verzet voor Kalgan eindigt", "08a5e50f"], "d": ["In de versterkte stelling ten noordwesten van Kalgan hielden de verdedigers stand tot 21 augustus 1945; daarna stak de Sovjet-Mongoolse groep de Chinese Muur over.", "e7d81ed1"]},
+"OLAYLAR_P0057:1945-08-30:0":{"b": ["Bảo Đại deed tijdens een plechtigheid in Huế afstand van de troon", "2a64951d"], "d": ["Bảo Đại hield de troonsafstandsplechtigheid op de middag van 30 augustus 1945 bij de Ngọ Môn; het dynastieke bewind kwam ten einde. Na deze dag toont de kaart het eerdere juridische bezit.", "9e49db3c"]},
+"OLAYLAR_P0057:1945-09-11:0":{"b": ["De Japanse troepen in Kuching gaven zich over", "8cb8b927"], "d": ["Brigadegeneraal Eastick aanvaardde op 11 september 1945 de overgave van generaal-majoor Yamamura; dezelfde dag ging de bezettingsmacht aan land.", "9acc054c"]},
+"OLAYLAR_P0057:1945-09-12:0":{"b": ["Britse patrouilles trokken Kuala Lumpur binnen", "215f99de"], "d": ["Toen plunderingen uitbraken, stuurde de 25e Divisie op 12 september patrouilles naar Kuala Lumpur om de orde te herstellen.", "1b6c7df9"]},
+"OLAYLAR_P0057:1945-09-28:0":{"b": ["Australische eenheid geland in Jesselton", "acd2e59d"], "d": ["Compagnie D van het 2/32e Australische Bataljon ging op 28 september 1945 aan land op de kade van Jesselton.", "1425c272"]},
 "OLAYLAR_P0057:1945-10-09:0":{"b": ["De Japanse troepen op de Andamanen gaven zich over", "bf193ac2"], "d": ["De 116e Brigade landde op 7 oktober in Port Blair en nam op 9 oktober de Japanse overgave in ontvangst.", "3943b094"]},
 "OLAYLAR_P0057:1945-10-10:0":{"b": ["Japanse overgaveplechtigheid in Peking", "15fea067"], "d": ["De overgave van de Japanse legers in Noord-China werd op 10 oktober 1945 officieel aanvaard in de Verboden Stad.", "ae7d43ce"]},
 "OLAYLAR_P0057:1958-01-10:0":{"b": ["Spaans-West-Afrika werd verdeeld in de provincies Ifni en Sahara", "6b9a8ea6"], "d": ["De Spaanse regering maakte bij decreet van 10 januari 1958 van Ifni en de Spaanse Sahara twee afzonderlijke provincies; El Aaiún werd de zetel van de gouverneur-generaal van de Sahara.", "345bde87"]},

@@ -1,6 +1,11 @@
 /* ÇEVİRİ id · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("id","olay",{
+"OLAYLAR_T5_1000B:1202-01-01:0":{"b": ["Nishapur digabungkan secara definitif ke Khwarazmshah", "fa4a6cd2"], "d": ["Alaeddin Muhammad b. Tekish menggabungkan kota secara definitif ke wilayah Khwarazmshah.", "58cb9059"]},
+"OLAYLAR_T5_1000B:1204-04-13:0":{"b": ["Semenanjung Gallipoli masuk ke pemerintahan Latin", "27308f59"], "d": ["Setelah Perang Salib Keempat, Gallipoli dan sekitarnya beralih ke pemerintahan Latin pada 1204.", "48b977ad"]},
+"OLAYLAR_T5_1000B:1204-04-13:1":{"b": ["Despotat Epirus didirikan — Ioannina menjadi pusat, Lepanto beralih ke despotat", "d7966877"], "d": ["Setelah Perang Salib Keempat, Mikael Angelos mendirikan Despotat Epirus; Ioannina dijadikan pusat despotat, dan Lepanto tetap berada dalam wilayah despotat.", "632eac4c"]},
+"OLAYLAR_T5_1000B:1204-08-12:0":{"b": ["Kreta dijual kepada Venesia", "f1760e84"], "d": ["Marquis Boniface dari Montferrat menyerahkan Kreta kepada Venesia seharga 100.000 perak dengan perjanjian 12 Agustus 1204.", "cdb2570d"]},
+"OLAYLAR_T5_1000B:1219-01-01:0":{"b": ["Mansura didirikan", "342a6f47"], "d": ["Al-Malik al-Kamil mendirikan Mansura sebagai kamp militer melawan Tentara Salib yang menduduki Damietta.", "35189819"]},
 "OLAYLAR_T5_1000B:1221-04-10:0":{"b": ["Mongol merebut Nishapur", "0e73f075"], "d": ["Kota dihancurkan dengan invasi Mongol.", "be55c768"]},
 "OLAYLAR_T5_1000B:1229-01-01:0":{"b": ["Nuruddin Umar dari Rasulid menguasai Yaman", "ee1ec7ab"], "d": ["Setelah wafatnya al-Mas'ud, Ayyubiyah terakhir di Yaman, Nuruddin Umar menguasai Yaman.", "02cf9719"]},
 "OLAYLAR_T5_1000B:1235-01-01:0":{"b": ["Kaisar Nicaea Vatatzes merebut kembali Gallipoli", "a6936e33"], "d": ["Kaisar Nicaea Ioannes III Vatatzes merebut kembali Gallipoli dari Latin (1235).", "184a089e"]},
