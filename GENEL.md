@@ -1,3 +1,9 @@
+# 30.12.2026 02:45 DURUM / DEVAM NOTU (genel koordinator)
+Kullanim %42 (21 sa kaldi). Kosu yok, kapi yok (Persembe 00:00). TEK ISTISNA bekliyor: donma-3012 (ef2eb7f9f; js/d_katman.js, js/cakisma_hizli.js) erken yayin onayi Emre ye soruldu 02:42, cevap yok; onaysiz yayinlanmaz.
+Mac te suren: gezi-kuzey (Rusya-Lehistan-Avusturya-Venedik-Macaristan), gezi-iran2 (Iran+Memluk kronolojisi), teyit-avrupa 2. tur, gezi-d son kaynak kontrolu, atlama-hizi (1453->2000), Opus (motor-pencere ince ayar + 33 not; yerel sunucu 8941).
+EMRELIC 307/514 sonra Ispanya+Portekiz; KASA 275/641 sonra Ingiltere+Fransa; HAVVA gun teyidi 103/167; UMIT 50/144. HAVVA+UMIT 08:30 da agir isi birakir.
+Sirada: 17:00 toplu ceviri (yeni m-9xxxxx maddeler + borc 3335), 21:00 son itme, sonra birlesik-3012, kapi, Persembe motor penceresi + kosu onayi.
+
 # 30.12.2026 02:32 DAL CAKISMALARI (merge-tree, defterler haric)
 emrelic x postit-mac: yerlesimler.js, yerlesimler_avrupa.js | emrelic x teyit-kunye: ayni iki dosya | gezi-c x gezi-iran-coz (ve iran2): yerlesimler.js | iran2 x kuzey: iki gezi araci | bit-yasayan x gezi-b: yerlesimler_odak_yedek_1023.js, yerlesimler_once1281_yt_ortadogu.js | teyit-kunye x teyit-mac/teyit-avrupa: kronoloji_italya.js | gezi-d x emrelic: ajan cozuyor.
 Oteki ciftler temiz. Aksam itmesinden sonra tek elden birlestirme dali: birlesik-3012 (Mac).
