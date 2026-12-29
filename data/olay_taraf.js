@@ -1891,7 +1891,7 @@ window.OLAY_TARAF = {
  "1329-01-01|Umur Bey İzmir'in liman kalesini Cenevizlilerden aldı": ["aydin"],
  "1333-01-01|Dubrovnik Cumhuriyeti Pelješac'ı Ston'la birlikte Sırp Kralı Dušan'dan satın aldı": ["dubrovnik","sirbistan-nemanjic"],
  "1334-01-01|Cerbe halkı Sicilyalıları adadan kovdu": ["sicilya-aragon"],
- "1335-01-01|Eretna Beyliği'nin kuruluşu — İlhanlı sonrası Orta Anadolu": ["eretna","ilhanli"],
+ "1335-11-30|Eretna Beyliği'nin kuruluşu — İlhanlı sonrası Orta Anadolu": ["eretna","ilhanli"],
  "1335-01-01|Semadirek Venedikliler'den Cenevizli Gattilusio ailesine geçti": ["venedik"],
  "1335-05-01|Habsburgların Karniyola ve Karintiya'ya (Ljubljana) el koyması": ["habsburg"],
  "1335-12-01|İlhanlı Devleti'nin dağılması: Ebû Said Bahadır Han'ın ölümü": ["ilhanli"],
