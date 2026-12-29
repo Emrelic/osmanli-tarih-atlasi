@@ -25,7 +25,10 @@ MAC pilot: önce `osmanli`. Bir devlet bitmeden sıradakine geçilmez.
    ya da harita değişiyor ama madde anlatmıyorsa BULGUDUR. `bos` > 0 karada boyasız yer demektir. Toprak değişimi olan ya da
    sayımı tuhaf çıkan her maddede ekran görüntüsü alıp gözle bak: etiket, sembol, sınır hizası, leke, enklav.
    Metin kusurları (mükerrer, çalışma dili) önce betikle aranır; gezginin asıl işi haritadır.
-4. On madde bitince `node arac/gezi_madde.js bitti <devlet> <son t#n> --harita <n>` (dilimin en az %80'inde haritaya bakılmadıysa reddeder); 1'e dön.
+4. Haritasına baktığın her maddeyi `node arac/gezi_madde.js bakti <devlet> <t#n>...` ile yaz; on madde bitince
+   `node arac/gezi_madde.js bitti <devlet> <son t#n>` (dilimin en az %80'i `bakti` ile yazılmadıysa reddeder); 1'e dön.
+5. Oturum sonunda döküm: `node arac/gezi_dokum.js <klasör>` → `GEZI-DURUM.md` + `GEZI-DEVLETLER.tsv` (ne gezildi, ne kaldı);
+   `koordinasyon` dalına yazılır. "Okundu" ile "haritasına bakıldı" ayrı sayılır; bakılmayana gezildi denmez.
 
 ## Maddelerin birbiriyle ilintisi (Emre, 27 Aralık 2026)
 Bir devlete başlarken `node arac/gezi_madde.js tekrar <devlet>` koştur: mükerrer madde ve yinelenen cümle ADAYLARINI listeler.
