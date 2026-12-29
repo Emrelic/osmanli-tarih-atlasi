@@ -3073,3 +3073,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - B-GEZI-IRAN-3012-12 · Lur-i Küçek: veri atabegliği 1508'de bitiriyor (Luristan safevi 1508-), kronoloji 1596-1597'de "son atabegin yerine vali / atabeglik sona erdi" diyor; 1596 haritası "Luristan (Şâhverdi Han) Osmanlı'ya tâbi". ŞÜPHELİ, TDV luristan bu uç için yeniden okunmadı.
 - B-GEZI-IRAN-3012-13 · Karabağ Hanlığı 1813-1822: Berde karabag-hanligi (Rusya'ya tâbi) 1822'ye dek, ama Şuşa (merkez), Goris, Kapan, Khojavend 1813-10-24'te doğrudan rusya. Hanlık 1822'de lağvedildi; tek gösterim seçilmeli (yerleşim verisi + koşu işi). Ayrıca "1747 hanlığı kurdu" maddesi (1747-01-01, yalnız yıl) Nâdir'in ölümünden (20.06.1747) önceki güne düşüyor.
 - B-GEZI-IRAN-3012-14 · Gîlân Sovyet Cumhuriyeti (1920-06-05 -- 1921) haritada hiç yok: Reşt/Enzeli kesintisiz kacar. Dönem eklemek için başlangıç/bitiş kaynağı okunmadı.
+
+## B-GEZI-KUZEY-3012 — Moskova/Rusya, Lehistan, Habsburg, Venedik, Macaristan harita gezisi (dal `gezi-kuzey-3012`, 30.12.2026)
+
+- [ ] B-GEZI-KUZEY-3012-01 (karar/veri modeli, ANAKRONİZM): `data/yerlesimler_h2_rusya.js` 1325-01-01'den itibaren Yaroslavl, Kostroma, Galiç, Uglich, Dmitrov, Vladimir, Murom, Temnikov, Arzamas, Pereslavl, Kaşira, Kaluga'yı doğrudan `moskova` boyuyor (BEYANLI YAKLAŞIKLIK). Bir bölümü ayrı knezlikti ve çok sonra katıldı (ör. Yaroslavl 1463, Murom 1392 — bu oturumda kaynaktan okunmadı). Düzeltme yeni künye/boya (renkler = motor) ve yer yer araştırma ister.
+- [ ] B-GEZI-KUZEY-3012-02: Osmanlı işgali Sohum'da haritada yok (maddeler 1854-05-01, 1877-05-02 / 08-12; `Sohum` kaydında `isg:` yok). Uç günleri için kaynak okunmadı.
+- [ ] B-GEZI-KUZEY-3012-03: Edirne 1829 Rus işgali haritada yok (`Edirne.isg` yalnız 1913 ve 1920); 1829-08 günlü kronoloji maddesi de bulunamadı. Kaynak okunmadı.
+- [ ] B-GEZI-KUZEY-3012-04: m-014298 (1796-12-24 Gence işgali) yalnız ru.wikipedia ipucuna dayanıyor, haritada da yok. Akademik teyit yok; madde için teyit ya da geri alma gerekir.
+- [ ] B-GEZI-KUZEY-3012-05: m-024932 (`data/devletler.js`, Pskov) `kaynak:` alanında Vikipedi adresi var; gün m-038670'ten alındı, kaynak alanı temizlenmeli.

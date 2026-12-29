@@ -90,7 +90,7 @@ window.KRONOLOJI_COK_RUSYA = [
 { kimlik:"m-010922","toprak":false,  t:"1533-12-04", b:"IV. İvan (sonradan Korkunç), üç yaşında tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-hanedan"],
   yer_id:"Moskova",
-  d:"I. Vasili'nin ölümüyle henüz üç yaşındaki oğlu İvan tahta geçti; annesi Elena Glinskaya'nın naipliği ve ardından boyar aileleri arasındaki iktidar kavgalarıyla geçen çocukluğu, onun sonraki yönetim tarzını derinden etkiledi.",
+  d:"III. Vasili'nin ölümüyle henüz üç yaşındaki oğlu İvan tahta geçti; annesi Elena Glinskaya'nın naipliği ve ardından boyar aileleri arasındaki iktidar kavgalarıyla geçen çocukluğu, onun sonraki yönetim tarzını derinden etkiledi.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia",
   devlet:"moskova", tasindi:"kronoloji_rusya.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
 { kimlik:"m-017241","toprak":true,  t:"1917-11-07", b:"Ekim Devrimi — Bolşevikler Rusya Geçici Hükûmeti'ni devirdi", tur:"son", onem:5, dunya:5, kapsam:"ic",
