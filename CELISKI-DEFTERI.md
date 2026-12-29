@@ -1827,3 +1827,15 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-GDANSK-1281 — Gdańsk 1281-1295: Polonya ↔ Pomerelya Dükalığı (MAC 30.12.2026) — KARAR: Pomerelya Dükalığı
+
+M. Smoliński, Studia Maritima XXXIII (2020), DOI 10.18276/sm.2020.33-03: 1282 Kępno antlaşması II. Mestwin'in ölümünden sonrası için miras hakkı verdi; II. Przemysł dükalığı onun ölümüyle aldı. Enciclopedia Italiana «Pomerania»: Pomerelya dük kolu 1295'te Mestwin'le söndü, Przemysł unvanı 1295-96'da taşıdı. İki bağımsız kaynak aynı yönde: 1282 egemenlik değişimi değildir. Ölüm yılı 1294 (Śliwiński'nin kitap adı) ↔ 1295 (Treccani); günü okunmadı. Atlas dilimi künye gelene dek polonya-erken, beyanlı (B-MAC-3012-POMERELYA).
+
+## Ç-DAUGAVPILS-1281 — Dünaburg 1281-1313: Litvanya ↔ Livonya Tarikatı (MAC 30.12.2026) — KARAR: Litvanya (atlas doğru)
+
+VLE «Daugpilis» ve «Naujinis»: 1281-1313 Litvanya, Jersika karşılığı. E. Strehlke, Scriptores rerum Prussicarum II (1863), s. 56 n. 7: 1305'te başpiskopos kalenin paganlara satıldığını, Tarikat vekili zapt edilip yıkıldığını, 1312 tanığı Tarikat'ın yıkıp para aldığını söyler; 1313'te yeniden yapıldı. Üç anlatım da kalenin 1313 öncesinde Tarikat'ta olmadığında birleşir. lex.dk'nin 1275'i kuruluş yılıdır, sonrasını söylemez. 1281 yılı yalnız VLE'de.
+
+## Ç-BACIRGE-1932 — 1932'de Bacirge toprağının yönü: İran'a ↔ Türkiye'ye (#379, MAC 30.12.2026) — KARAR: Türkiye'den İran'a
+
+İran hükûmetinin 3 Behmen 1310 (23.1.1932) resmî duyurusu (historydocuments.ir, no 4250'de alıntı): Türkiye Bacirge'de toprağının bir kısmını İran'a verdi. IBS 28 (1964): İran lehine. Antlaşma md. 1 (TBMM metni: E. As, dergipark 20513; Meclis-i Şûrâ metni: rc.majlis.ir 92409): Alosan ve Mazbişo İran'a kalır. Karşı görüş yalnız Iranica'nın arama özetinde (site 403, okunmadı). Bacirge köyü iki hatta da Osmanlı/Türkiye tarafında.
