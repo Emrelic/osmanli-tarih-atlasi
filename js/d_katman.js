@@ -1121,10 +1121,14 @@ function _dPcKaba(islem, girdiler) {
   }
   return null;
 }
-// Bir adım: kaba, olmazsa ham; hiçbiri olmazsa null.
+// Bir adım: kaba, olmazsa ham; hiçbiri olmazsa null. Ham deneme yalnız küçük
+// kümede: polygon-clipping büyük kümede HATA VERMEDEN SONSUZ DÖNGÜYE girebiliyor
+// (1999-12-10, 210 parça, 1e6 yuvarlamalı deneme; sekme kilitleniyordu).
+var _D_HAM_EN_FAZLA = 16;
 function _dPcSira(islem, girdiler) {
   var r = _dPcKaba(islem, girdiler);
   if (r) return r;
+  if (girdiler.length - 1 > _D_HAM_EN_FAZLA) return null;
   try { return _dPc(islem, girdiler); } catch (e) { return null; }
 }
 // {kumeler: [{g: gövde poligonları, p: parçalar}], uzak: dokunulmayan poligonlar, n}
