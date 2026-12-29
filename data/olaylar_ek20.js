@@ -361,7 +361,7 @@ window.OLAYLAR_EK20 = [
   kisiler:"Alâeddin Eretna, Karamanoğlu Ahmed Bey",
   d:"Karamanoğlu Ahmed Bey'in ölümünün (750 H. / 1349) ardından Konya 1350'de Eretnalıların eline geçti. Şehir 1366-1367'de Karamanoğlu Alâeddin Bey tarafından geri alınacaktır.",
   ic_not_d:"İHTİYAT: TDV eretnaogullari (K. Göde, c.11 s.295) 1350 alınışını «anlaşılmaktadır» diye kaydeder, kesin demez; TDV karamanogullari Ahmed Bey'in mezar taşındaki ölüm yılını 750 (1349) verir. Kaynak yalnız yıl veriyor. Ilgın, Konya ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihte geçirilmiştir; kaynak Ilgın'ı anmaz.",
-  kaynak:"eretnaogullari (TDV) · karamanogullari (TDV) · Yıldırım - Günler, Selçuklu Medeniyeti Araştırmaları Dergisi 9 (2024), s.4 (Yücel - Sevim 1989 s.350 ve Cahen s.352-353 atfıyla)" },
+  kaynak:"eretnaogullari — K. Göde, c.11 s.295 · karamanogullari — F. Sümer · Yıldırım - Günler, Selçuklu Medeniyeti Araştırmaları Dergisi 9 (2024), s.4 (Yücel - Sevim 1989 s.350 ve Cahen s.352-353 atfıyla)" },
 
 // #622: İmereti'nin Rus himayesine girmesi (Osmanlı tâbiliğinin sonu)
 { kimlik:"m-622001","toprak":true,  bolge:3, t:"1804-05-07", taraflar:["imereti","rusya"],
@@ -388,7 +388,7 @@ window.OLAYLAR_EK20 = [
   kisiler:"Zeyneddin Karaca Bey",
   d:"İlhanlı hâkimiyetinin çözüldüğü yıllarda Türkmen beyi Zeyneddin Karaca Bey Elbistan'ı aldı; Memlük sultanının desteğiyle Elbistan ve Maraş merkezli Dulkadir Beyliği kuruldu. Beylik başlangıçta Memlük himayesindeydi.",
   ic_not_d:"Kaynaklar yalnız yıl veriyor. Göksun, Elbistan ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihtedir. TDV elbistan 1338 der (Antigravity okuması, bu oturumda doğrulanmadı); kuruluş maddesine uyan 1337 alındı.",
-  kaynak:"dulkadirogullari (TDV, R. Yinanç, c.9; cümleyi Antigravity okudu) · R1: DergiPark article-file/183340, s.4 ve s.8 (R. Yinanç 1989: 9-10; Sümer 1970: 103 atfıyla) · R2: DergiPark article-file/1778218, s.2 (Gökhan 2011: 89 atfıyla)" },
+  kaynak:"dulkadirogullari — R. Yinanç, c.9 (cümleyi Antigravity okudu) · R1: DergiPark article-file/183340, s.4 ve s.8 (R. Yinanç 1989: 9-10; Sümer 1970: 103 atfıyla) · R2: DergiPark article-file/1778218, s.2 (Gökhan 2011: 89 atfıyla)" },
 
 // #624: Ramazanoğlu ve Teke kırılmalarının maddeleri
 { kimlik:"m-624002","toprak":true,  bolge:3, t:"1352-02-18", gun:"1352 (753 H.; gün bilinmiyor)", kesinlik:"yil", taraflar:["ramazanoglu","memluk"],
