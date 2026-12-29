@@ -964,6 +964,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"ingiltere", ad:"İngiltere / Büyük Britanya", tur:"krallik", bolge:"bati-avrupa",
+  ad_donem:[{f:"0927-01-01", t:"1707-05-12", ad:"İngiltere", kaynak:"Union with Scotland Act 1706 (6 Ann. c.11), md. I https://www.legislation.gov.uk/aep/Ann/6/11 : birleşme 1 Mayıs 1707 (Jülyen) = 12 Mayıs 1707 (Gregoryen)"}],
   f:"0927-01-01", ic_not_f:"Kaynak yalnız yıl verir (927). Aynı madde taç giyme için 'Crowned king of the whole country at Kingston on Sept. 4, 925' der; krallığın 'bütün İngiltere' kapsamı York ilhakıyla (927) tamamlanır. Atlas kuşağı 1000'den başladığı için koordinatör f'yi 1000-01-01 pencere işaretine de çekebilir; 927 kaynaklı alt sınırdır.", ic_not_t:"t'ye dokunulmadı.", baskent:"Londra", harita:"ingiltere",
   ozet:"1581 Levant Company ile başlayan ticari ilişki, 19. yüzyılda Boğazlar ve Mısır siyasetinde belirleyici güce dönüştü. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"ingiltere",
@@ -1026,6 +1027,7 @@ window.DEVLETLER = [
 // ===================== TIER 4 — BALKAN DEVLET/PRENSLİKLERİ =====================
 
 { id:"sirbistan-nemanjic", ad:"Sırbistan Krallığı (Nemanjić Hanedanı)", tur:"krallik", bolge:"balkanlar",
+  ad_donem:[{f:"1372-01-01", t:"1402-01-01", ad:"Sırbistan", kaynak:"TDV sirbistan: Nemanjići hânedanı 1166-1371; yalnız yıl (BEYANLI)"}],
   f:"1166-01-01", t:"1402-01-01", ic_not_f:"TDV 'yaklaşık 1166' der ve hanedanı 'Nemanjići hânedanı: 1166-1371' diye tarihler. Kaynaklar çelişir: HE 'Nemanjići' 'kojega je 1165. kao velikoga župana potvrdio bizantski car Emanuel I. Komnen' ve saltanatı '(1168–96)'; HE 'Stefan Nemanja' 'Vladao od 1168.' TDV birincil → 1166, 'yaklaşık'. Gün/ay yok.", baskent:"Ras → Skopje → Serez (Duşan döneminde)", harita:"sirbistan",
   ozet:"Stefan Nemanja'nın kurduğu hanedanın krallığa, Stefan Duşan döneminde kısa süreliğine imparatorluğa dönüştüğü ortaçağ Sırp devleti; Duşan'ın ölümüyle parçalandı, Osmanlı karşısındaki yenilgilerle (Çirmen, Kosova) vasallığa düştü. Devam: bkz. [[sirp-despotlugu]]. (kaynak: TDV, madde: sirbistan)",
   kaynak:"sirbistan",
@@ -2203,6 +2205,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"timurlu", ad:"Timurlu Devleti", tur:"devlet", bolge:"orta-asya",
+  ad_donem:[{f:"1370-04-09", t:"1507-05-24", ad:"Timurlu Devleti"}],
   f:"1370-04-09", t:"1507-05-24", ic_not_t:"ÇELİŞKİ-1113 TIMURLU (KASA kararı 13 Kasım 2026): GÜN TEYİTSİZ — ay (Mayıs 1507) doğru, gün aralığı 19-27 Mayıs hiçbir tek kaynakla tutmuyor; 24 Mayıs bu pencerenin içinde, hiçbir kaynakta yok. Kaynaklar: 19 Mayıs 1507 = TDV «Hüseyin Baykara»da Şeybânî Han'ın Bediüzzamân ve Muzaffer Hüseyin'i MAĞLUP ETTİĞİ gün (anlam kontrolü: bu Baykara'nın ölümü [5 Mayıs 1506] DEĞİL, oğullarının yenilgisidir; Herat'ın teslimini açıkça tarihlemez); 20 Mayıs (8 Muharrem 913) düşüş ve 27 Mayıs (15 Muharrem) hutbe = Encyclopaedia Iranica (OKUNAMADI, 403; yalnız bu notun aktarımı); 23 Mayıs (11 Muharrem) = bir arama özeti (Muhsin Mirza maddesi, doğrulanmadı). 22+6 yerleşim dilimi doğrulanmamış bir güne taşınmadı; künye günü korundu [yalnız ay teyitli; gün teyitsiz]. ESKİ NOT: t 1507-05-01 → 1507-05-24: Horasan/Herat yerleşim dönemleri 1507-05-24'te Şeybânî'ye devrediyor (olaylar_ek16); künye 23 gün dardı. Gün 24 ile olaydaki gun metni (Iranica 20 Mayıs düşüş / 27 Mayıs hutbe) uyuşmuyor — Emre'ye soruldu (denetim-orta-asya)", baskent:"Semerkant → Herat", harita:"timurlu",
   ozet:"Timur'un kurduğu bozkır imparatorluğu; 1402'de Ankara Savaşı'nda Yıldırım Bayezid'i esir alarak Osmanlı'yı Fetret Devri'ne soktu. (kaynak: TDV, madde: timurlular)",
   kaynak:"timur",
@@ -7705,6 +7708,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"arakan", ad:"Arakan (Mrauk U) Krallığı", tur:"krallik", bolge:"guneydogu-asya",
+  ad_donem:[{f:"1281-01-01", t:"1433-01-01", ad:"Arakan Krallığı", kaynak:"Hall, A History of South-East Asia, 4. baskı (1981), Ek I: Mrauk U başkent olmadan önce; yalnız yıl (BEYANLI)"}],
   f:"1281-01-01", ic_not_f:"ONCE1281 (18 Ekim 2026): Lemro/Parein/Launggyet sürekliliği (Launggyet 1237 ya da 22 Nisan 1251, Rakhine Razawin Thit) yalnız Vikipedi aktarımıyla görüldü; Leider/Charney açılamadı. f GENİŞLETİLMEDİ, kaynak bekliyor.", t:"1785-01-02", baskent:"Mrauk U", harita:"arakan",
   ozet:"Bengal körfezinin doğu kıyısında Budist krallar altında müslüman unvan ve sikkelerin kullanıldığı melez devlet; Konbaung fethiyle Birmanya'ya katıldı (kaynak: TDV, madde: arakan).",
   kaynak:"arakan",
