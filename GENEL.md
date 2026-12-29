@@ -1,3 +1,7 @@
+## 29.12 16:20 - GEZI SAYIMI VE GORSEL BULGU
+Madde madde gezi: yalniz MAC osmanli 1215/2749 (son 1657-11-15). KASA, EMRELIC, UMIT: defter yok, haritada madde gezisi yok; HAVVA: tek bakis (Bagdat 1258). Bunlar VERI TARAMASI yapti. LAB cevap vermedi (kapali).
+Canlida bakildi: #298 temiz (arsivlendi); #360 ve #379 mutabik oldugu halde BOZUK, geri acildi; #302 olculemedi (Mac yavas). Ders: mutabik = veri dogru; arsivden once goruntu sart.
+
 ## 29.12 15:50 - TUR 2 YAYINDA: origin/main = 10c0ce2da (tur 1+2; push_kapisi KASA, denetle 0, denetle_yayin 0)
 Sirada tur 3+4 tek kapida: postit-birlesik4-2912 (EMRELIC 6 maddeyi ceviriyor, yeni ucu yazacak). Antigravity #616 #630 #632yi 19:00a kadar gormezse gecer. #553 #561 #580 arsivlendi; #615 inisten sonra haritada bakilip arsivlenecek.
 Inis: kosu tabani a8baaae41, main ilerledi; rebase catismasi KOSU-YAYIN.md satir 69a gore cozulur.
