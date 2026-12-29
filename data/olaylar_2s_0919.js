@@ -535,10 +535,10 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"Hertslet, The Map of Africa by Treaty, 2. bs. c.1 No.58 (14 Şubat 1885) s.232 — AYNEN: \"The course of the Congo (Zaire) from its mouth to its junction with the little River Uango-Uango\" · hassasiyet: GÜN" },
 
 // KARAR-UYG-1015 (G3) — Eski Kandehar: babur → safevi 1556 (eski 1537 kırılması kaldırıldı)
-{ kimlik:"m-011299","toprak":true,  sonra:["m-011305"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı»", bolge:2, t:"1556-01-01", kesinlik:"yil", b:"Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
+{ kimlik:"m-011299","toprak":true,  sonra:["m-011305"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı»", bolge:2, t:"1558-01-01", kesinlik:"yil", b:"Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
   etiket:["askeri","toprak-kazanc","konu-askeri"], taraflar:["safevi","babur-imparatorlugu"],
-  d:"Hümâyun'un 1556'da Delhi'de ölümünden sonra Şah Tahmasb, Kandehar ve Zemindâver'deki Bâbürlü valileri arasındaki çekişmeden yararlandı; Zemindâver valisinin davetiyle gelen bir Safevî birliği Kandehar'a girdi ve Tahmasb amcazadesi Sultan Hüseyin Mirza'yı şehre vali atadı. Şehir 1595'e kadar Safevî elinde kaldı.",
-  kaynak:"EIr KANDAHAR iv. From the Mongol Invasion through the Safavid Era (R. Matthee & H. Mashita, 2010) — AYNEN: \"When Homāyun died in Delhi in 1556, the Safavid Shah Ṭahmāsb took advantage of conflict among the Mughal governors of Kandahar and Zamindāvar\" · hassasiyet: YIL (alt sınır; zaptın kendi yılı metinde yok)" },
+  d:"Hümâyun'un ölümünden sonraki Bâbürlü valileri arasındaki çekişme sürerken Kandehar 1558'de Safevîlere teslim edildi; Şah Tahmasb'ın amcazadesi Sultan Hüseyin Mirza şehrin başına geçti. Şehir 1595'e kadar Safevî elinde kaldı.",
+  kaynak:"Abu'l-Fazl, Akbarnama II, çev. H. Beveridge, s.120-121, https://archive.org/details/in.ernet.dli.2015.55649 · L. Geevers, Safavid Cousins on the Verge of Extinction, JESHO 58/3 (2015), s.307, https://www.jstor.org/stable/43919246 · hassasiyet: YIL (saltanat yılından 1558'e çevrim bizim okumamız)" },
 
 // NOT-DUZELT-1016 (Emre notu #2) — 1281'de Vardar Makedonyası Bizans'taydı; Sırp geçişleri
 // TDV'nin verdiği yıllarla (Üsküp 1282 · Debre 1283 · İştip+Köprülü 1330 · Ohri/Ustrumca/Manastır 1334)
