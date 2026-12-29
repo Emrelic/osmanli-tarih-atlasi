@@ -24,6 +24,16 @@ TDV 1355 sonrasını "parçalanma" diye anlatır; 1355-1371 (V. Uroş) için ça
 ## Başka dalda: `postit-kasa-2912e`
 İngiltere 927-1707, Timurlu, Sırbistan 1372-1402, Arakan 1433'e dek.
 
+KASA'nın gezide gördükleri, ölçüm (node; tarayıcı değil), `git merge-tree` ile birleşik hâl, çatışmasız:
+| gün | bu dal tek başına | KASA ile birleşik |
+|---|---|---|
+| Timurlu 1386, 1401 | Timurlu valiliği | Timurlu Devleti |
+| Sırbistan 1386, 1392 | Sırbistan Krallığı | Sırbistan |
+| Arakan 1404 | Arakan Krallığı | Arakan Krallığı |
+| Savoya 1349 | Savoya Kontluğu | Savoya Kontluğu |
+
+Yani dördü için ek düzeltme gerekmiyor; Timurlu ve Sırbistan KASA dalı main'e girince düzelir.
+
 ## Beyanlar ve çelişki
 - Rusya imparatorluk unvanı: Treccani 20 Ekim 1721; yaygın 22 Ekim (Jülyen). Atlas 31 Ekim (20 + 11). İkinci kaynak okunmadı.
 - İki Sicilya: Treccani DdS «l. 22 dic. 1816» ↔ 8 Aralık 1816 unvan (Enciclopedia Italiana). 8 Aralık seçildi.
