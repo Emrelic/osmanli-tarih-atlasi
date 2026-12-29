@@ -1,3 +1,6 @@
+## GEZİ KARARI SON HÂLİ (Emre, 29.12): Osmanlı 1281'den başlar
+Haritasına bakılmamış bütün Osmanlı maddeleri baştan, sırayla gezilir (1657'den sürdürme kararının yerine). Mac, Koşu 1228 yayınlanınca başlar; araç dal gezi-dokum-2912'de (`gezi_madde.js sirada osmanli 10`).
+
 ## 29.12 GEZİ DÖKÜMÜ VE DÜZELTME
 - Döküm: koordinasyon dalında GEZI-DURUM.md (devlet, bölge, yüzyıl) + GEZI-DEVLETLER.tsv (her devlet). Üreten: arac/gezi_dokum.js, dal gezi-dokum-2912 (koşu inişinden sonra kapıya).
 - DÜZELTME: Osmanlı'nın 1657'ye kadarki maddelerinin METNİ okundu; HARİTASINA yalnız 9 maddede bakıldı (27.12 oturum kaydından ölçüldü; ayrıca iki gün: 1590-04-01 Kafkasya, 1596-10-27 Macaristan). Aşağıdaki "madde madde gezi 1215/2749" sözü bu yüzden yanlış.
