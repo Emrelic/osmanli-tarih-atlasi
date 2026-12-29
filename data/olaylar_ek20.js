@@ -451,7 +451,7 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
   kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26" },
 
-{ kimlik:"m-635001","toprak":true,  bolge:3, t:"1388-01-01", gun:"1388", kesinlik:"yil", taraflar:["mora-despotlugu","venedik"],
+{ kimlik:"m-635001","toprak":true,  bolge:3, t:"1388-01-01", gun:"1388", kesinlik:"yil", taraflar:["atina-dukaligi","mora-despotlugu","venedik"],
   tur:"fetih",
   onem:2, dunya:1, kapsam:"dis",
   etiket:["konu-siyasi","konu-askeri"],
@@ -459,10 +459,10 @@ window.OLAYLAR_EK20 = [
   yer_id:"Argos",
   b:"Mora Despotu Theodoros Argos'u ele geçirdi",
   d:"Venedik Argos ve Anabolu senyörlüğünü Maria d'Enghien'den satın aldı; Argos'u ise teslim alamadan Mora Despotu I. Theodoros Palaiologos ele geçirdi.",
-  ic_not_d:"W. Miller, The Latins in the Levant (London 1908) s.342 (1394'te Venedik) · W. Miller, Essays on the Latin Orient (Cambridge 1921) s.111, 125, 136",
-  kaynak:"Miller 1908 s.342 · Miller 1921 s.136" },
+  ic_not_d:"Satış 12.12.1388 (Diplomatarium Veneto-Levantinum II no.126 s.211-212; Antigravity okuması). Theodoros'un şehri alış günü yok; satıştan önce mi (Setton III s.247) sonra mı (Miller 1908 s.340) olduğu kaynaklarda ayrışır.",
+  kaynak:"Miller 1908 s.339-340 · Setton III s.247" },
 
-{ kimlik:"m-635002","toprak":true,  bolge:3, t:"1394-01-01", gun:"1394", kesinlik:"yil", taraflar:["mora-despotlugu","venedik"],
+{ kimlik:"m-635002","toprak":true,  bolge:3, t:"1394-06-11", gun:"11 Haziran 1394", kesinlik:"gun", taraflar:["mora-despotlugu","venedik"],
   tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis",
   etiket:["konu-siyasi","konu-askeri"],
@@ -470,7 +470,7 @@ window.OLAYLAR_EK20 = [
   yer_id:"Argos",
   b:"Argos Venedik'e geçti",
   d:"Uzun süren anlaşmazlığın ardından Mora Despotu Argos'u Venedik'e bıraktı.",
-  ic_not_d:"W. Miller, The Latins in the Levant (London 1908) s.342 (1394'te Venedik) · W. Miller, Essays on the Latin Orient (Cambridge 1921) s.111, 125, 136",
-  kaynak:"Miller 1908 s.342 · Miller 1921 s.136" },
+  ic_not_d:"K. M. Setton (ed.), A History of the Crusades III (1975) s.252 (27.05.1394 Modon antlaşması; 11.06.1394 Argos teslim edildi)",
+  kaynak:"Setton III s.252 · Miller 1908 s.342" },
 
 ];
