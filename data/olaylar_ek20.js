@@ -473,4 +473,28 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"K. M. Setton (ed.), A History of the Crusades III (1975) s.252 (27.05.1394 Modon antlaşması; 11.06.1394 Argos teslim edildi)",
   kaynak:"Setton III s.252 · Miller 1908 s.342" },
 
+// gezi-b 30.12.2026: Bremen-Verden
+{ kimlik:"m-930101","toprak":true, bolge:2, t:"1645-01-01", gun:"1645", kesinlik:"yil", taraflar:["isvec", "almanya"],
+  b:"İsveç Bremen Başpiskoposluğu ile Verden Piskoposluğu topraklarını işgal etti",
+  tur:"savas", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-askeri", "konu-siyasi"],
+  yer:"Stade ve Verden", yer_id:"Stade",
+  d:"Otuzyıl Savaşı'nın son yıllarında, 1645 ilkbaharında İsveç ordusu Bremen Başpiskoposluğu ile Verden Piskoposluğu topraklarını ele geçirdi ve Stade'de bir hükümet kurdu.",
+  kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
+
+{ kimlik:"m-930102","toprak":true, bolge:2, t:"1712-01-01", gun:"1712", kesinlik:"yil", taraflar:["isvec", "danimarka"],
+  b:"Danimarka Bremen ve Verden dükalıklarını İsveç'ten aldı",
+  tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis",
+  etiket:["toprak-kayip", "konu-askeri"],
+  yer:"Stade ve Verden", yer_id:"Stade",
+  d:"Büyük Kuzey Savaşı'nda Danimarka 1712 yazında Elbe ile Weser arasını ele geçirdi; İsveç'in Stade'deki yönetimi sona erdi.",
+  kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
+
+{ kimlik:"m-930103","toprak":true, bolge:2, t:"1715-01-01", gun:"1715", kesinlik:"yil", taraflar:["danimarka", "hannover"],
+  b:"Danimarka Bremen ve Verden'i bedel karşılığında Hannover'e bıraktı",
+  tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-diplomasi", "konu-siyasi"],
+  yer:"Stade ve Verden", yer_id:"Stade",
+  d:"Üç yıllık yönetimin ardından Danimarka 1715'te Bremen ve Verden dükalıklarını para karşılığında Hannover Elektörlüğü'ne devretti. İsveç devri 1719'da Hannover ile yaptığı barışla kabul etti.",
+  kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
 ];
