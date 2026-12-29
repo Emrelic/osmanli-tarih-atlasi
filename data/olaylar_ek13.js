@@ -197,13 +197,13 @@ window.OLAYLAR_EK13 = [
 // ⇒ İKİSİ DE YAZILDI (koordinatörün kuralı). `t:` batı okumasına konuldu
 //   çünkü koordinatörün kuyruk listesi "1549 Arzila" diyor; TDV okuması
 //   metinde duruyor ve kırılma 1550'ye taşınırsa `t:` de taşınmalıdır.
-{ kimlik:"m-011156","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1549-01-01", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-011156","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1550-01-01", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", b:"Arzila'nın boşaltılması — Portekiz kuzey kıyısını daraltıyor",
-  gun:"1549", ic_not_gun:"(TDV `fas` 1550 der ve Kasrüssagīr ile birlikte anar; gün hiçbirinde yok)",
+  gun:"1550", ic_not_gun:"(UMIT 29.12.2026: 1550ye taşındı. TDV `fas` 1550 der ve Kasrüssagīr ile birlikte anar; gün hiçbirinde yok)",
   yer:"Arzila (Asîlâ) — Fas kuzey kıyısı",
   kisiler:"III. João (Portekiz kralı), Muhammed eş-Şeyh",
   d:"Malî bunalım ve Sa'dî baskısının birleşmesiyle III. João, 1471'den beri elde tutulan Arzila'yı boşalttı. Portekiz'in Fas'taki varlığı böylece Sebte, Tanca ve Mazagan'a indi. Arzila 1577'de kısa süre yeniden işgal edilecek, 1589'da kesin olarak bırakılacaktı.", ic_not_d:"TDV `fas` maddesi tarihi bir yıl sonraya koyar ve şehri komşusuyla birlikte anar: \"Portekizliler… 1550'de de Kasrüssagīr ile Asîlâ'yı boşaltmak zorunda kaldılar\"; aynı yıl Fas şehri de Sa'dîler'in eline geçti.",
-  kaynak:"fas", duygu:["😔"], yer_id:"Arzila (Asilah)" },
+  kaynak:"I. Peixoto & J. Correia, «Da arquitetura militar do período português em Arzila», The Iberian Peninsula and North Africa (CHAM, livros.fcsh.unl.pt/cham/catalog/download/120/169/1539): «A evacuação portuguesa de 1550 devolveu a cidade aos árabes»; Paulo Dias, «Arzila», Enciclopédia Virtual da Expansão Portuguesa (CHAM, 2015; eve.fcsh.unl.pt/pt/lugares/arzila) 1549-1550 verir; TDV Fas 1550. Yalnız yıl.", duygu:["😔"], yer_id:"Arzila (Asilah)" },
 
 // ---------------------------------------------------------------------------
 // A-11 — Mazagan'ın boşaltılması   🔴 GÜN KESİN — Portekiz Fası'nın sonu

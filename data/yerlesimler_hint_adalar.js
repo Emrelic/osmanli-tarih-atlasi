@@ -23,6 +23,7 @@ window.YERLESIMLER_HINT_ADALAR = [
   kaynak:"koordinat: Saint-Paul belediye merkezi ≈ -21.01, 55.27 (GeoNames; açılmadı) — yaklaşık." },
 
 { ad:"Saint-Denis (Réunion)", tur:"sehir", lat:-20.8789, lon:55.4481, g:2, k:2, kur:"1669-01-01",
+  isg:[{f:"1810-07-09",t:"1815-04-06",d:"ingiltere",kaynak:"başlangıç: London Gazette no.16417, s.1686 (Rowley raporu): 8 Temmuz gecesi teslim isteği, maddeler ertesi sabah imzalandı; bitiş: Revue philanthrope (2012 sayısı, yayıncı notu): «Les autorités françaises sont installées le 6 avril 1815.» (leboucan.fr/images/Revuephilanthrope/2012) — TEK KAYNAK, derginin akademik ağırlığı sınanmadı"}],
   s:[{f:"1669-01-01",t:"1792-09-22",d:"fransa",kesinlik:"yil",kaynak:"Saint-Denis 1669'da kuruldu, 1738'de Bourbon'un idari merkezi oldu (adayı Mascarene idaresi: Compagnie des Indes). Aday kaynak: Eve (Réunion üniv.) — AÇILMADI; yıl hassasiyeti. HINT-OKYANUSU 28 Ekim 2026."},
      {f:"1792-09-22",t:"2000-12-31",d:"fransa-cumhuriyet",kaynak:"BEYANLI YAKLAŞIKLIK: 1810-1815 İngiliz işgali gösterilmedi (bkz. Saint-Paul)."}],
   kaynak:"koordinat: GeoNames Saint-Denis (-20.8789, 55.4481) — yaklaşık." },
