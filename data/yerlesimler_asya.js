@@ -384,6 +384,17 @@ window.YERLESIMLER_ASYA = [
      {f:"1775-01-01", t:"1947-08-15", d:"ingiliz-hindistani"},{f:"1947-08-15",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"Jaunpur İbrahim Sûr'daydı; Ali Kulı Han şehri Ekber'in 4. saltanat yılında savaşsız aldı (Abu'l-Fazl, Akbarnama II, çev. H. Beveridge, https://archive.org/details/in.ernet.dli.2015.55649; The Cambridge History of India c.IV, The Mughul Period) · hassasiyet: YIL"}] },
 
 // Benâres (Vârânasî) — 1775'te Avad'dan İngilizlere devredildi.
+{ ad:"Çunâr (Chunar)", tur:"kale", lat:25.1270, lon:82.8780, g:2, k:1, d:[], kaynak:"Ganj üzerindeki kale: The Cambridge History of India c.III (https://archive.org/details/cambridgehistory03wols) ve c.IV; 1281-1555 zinciri ABİ MERKEZ Benâres kaydından devralındı (BEYANLI)",
+  s:[{f:"1281-01-01",t:"1394-01-01",d:"delhi-sultanligi",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI YAKLAŞIKLIK: kalenin kendi günü ayrıca okunmadı"},
+     {f:"1394-01-01",t:"1479-01-01",d:"cavnpur-sultanligi",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI YAKLAŞIKLIK: kalenin kendi günü ayrıca okunmadı"},
+     {f:"1479-01-01",t:"1526-04-21",d:"delhi-sultanligi",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI: Cavnpur (Şarkî) beyleri Sikender Lodi'nin 1494-95 seferine kadar Çunâr'da tutundu; kale Lodi garnizonuna bu seferde geçti (The Cambridge History of India c.III, https://archive.org/details/cambridgehistory03wols)"},
+     {f:"1526-04-21",t:"1540-05-17",d:"babur-imparatorlugu",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI: yaklaşık 1530'dan itibaren kale fiilen Şîr Han Sûr'daydı; 1532'de Hümâyun'a bağlılık bildirdi, 1538'de Hümâyun aldı (The Cambridge History of India c.IV, The Mughul Period); Sûrî künyesi 1540'ta başlar"},
+     {f:"1540-05-17",t:"1561-01-01",d:"sur-hanedani",kaynak:"Kale Sûr kolunun elinde kaldı: Âdil Şah Sûr Çunâr'da hüküm sürdü, sonra Afgan komutanı Cemal Han tuttu; 1561'de Âsaf Han'a teslim edildi (The Cambridge History of India c.IV, The Mughul Period) · hassasiyet: YIL"},
+     {f:"1561-01-01",t:"1722-01-01",d:"babur-imparatorlugu",kaynak:"Âsaf Han'a teslim edilip imparatorluğun ileri karakolu oldu (The Cambridge History of India c.IV, The Mughul Period: 'Chunar was surrendered to Asaf Khan') · sonrası ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı"},
+     {f:"1722-01-01",t:"1775-01-01",d:"avad",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI YAKLAŞIKLIK: kalenin kendi günü ayrıca okunmadı"},
+     {f:"1775-01-01",t:"1947-08-15",d:"ingiliz-hindistani",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI YAKLAŞIKLIK: kalenin kendi günü ayrıca okunmadı"},
+     {f:"1947-08-15",t:"2000-12-31",d:"hindistan-cumhuriyeti",kaynak:"ABİ MERKEZ: Benâres (Vârânasî), zincir ondan devralındı · BEYANLI YAKLAŞIKLIK: kalenin kendi günü ayrıca okunmadı"}] },
+
 { ad:"Benâres (Vârânasî)", tur:"sehir", lat:25.3170, lon:83.0060, g:1, k:2,kd:[{f:"1911-01-01",t:"1923-10-29",k:1,m:"Benâres (Vârânasî)"}], d:[],
   s:[{f:"1281-01-01", t:"1394-01-01", d:"delhi-sultanligi"},
      {f:"1394-01-01", t:"1479-01-01", d:"cavnpur-sultanligi"},
