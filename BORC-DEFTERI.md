@@ -2966,3 +2966,12 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-HAVVA-1228-595 (28.12.2026, HAVVA): #595 kalan: Zend→Kaçar 1794-01-01 kırılmasında Azerbaycan/Kürdistan, Gîlân-Mâzenderan-Esterâbâd, Kirmanşah-Luristan-Huzistan, Yezd, Kirman kolu, Körfez ve Horasan sınırı yerlerinin günü OKUNMADI (değiştirilmedi). Ayrıca bu yerlerin 1751-1794 Zend sayılması da sınanmalı.
 - 28.12 UMIT #594: Benî Mekkî künyesi YOK (1355-1371 Trablus; TDV Ammâroğulları: Ahmed b. Ali el-Mekkî). Dilim beyanlı boşluk; yeni künye + boya (renkler.py, tuz) ister.
 - [ ] B-HAVVA-1228-595 DEVAM (28.12.2026): 8 yer işlendi (Esterâbâd, Sârî, Bârfurûş, Eşref, Dâmgan, Reşt, Yezd, Kirman). Kalan 60 yer değiştirilmedi; satır satır durum: denetim/ZEND-KACAR-68-HAVVA-1228.md (bölge düzeyi / bulunamadı / okunmadı; TDV şehir maddeleri bot doğrulaması yüzünden okunmadı). Zend ataması yanlış görünen yerler (Kâin, Bîrcend, Tebbes, Lengeh, Maskat kıyısı, Çâhbahâr) ve Kirmanşah 1785 / Luristan 1796 ayrı iş.
+
+## #627 — Herat Emirliği künyesi: MOTOR PENCERESİ (HAVVA, 29.12.2026)
+
+- [ ] B-HAVVA-1229-627: genel koordinatör kararı (Emre onayı değil): künye veriye GİRMEZ, rengi sonraki motor değişikliğinde (`arac/renkler.py` BOYALAR) verilecek. 1842-1863 Herat dilimi o güne dek beyanlı boşluk.
+  - Taslak: id `herat-emirligi` · ad "Herat Emirliği" · f 1842-01-01 · t 1863-01-01 (yıl hassasiyeti) · başkent Herat.
+  - Hükümdarlar: Yâr Muhammed Han Alikozay 1842-1851 · Seyyid Muhammed Han 1851-Eylül 1855 · Muhammed Yûsuf Mirzâ Sadozay 1855 · Îsâ Han 1856 · (Kaçar işgali Ekim 1856-1857) · 1857-1863 hâkimi Sultan Ahmed Han: OKUNMADI, teyit gerek.
+  - Kaynak: A. Amanat, «Herat vi», Encyclopaedia Iranica XII/2; C. Nöelle-Karimi, «Kāmrān b. Shah Maḥmud», EIr XV/4 (1842); TDV İA «Dost Muhammed» (1863).
+  - Yerleşimler: Herat. Ayrıca bugün `kur:1863` olan Herat çevresi (Gülran, Kale-i Nev, Bâlâ Murgab, Guzarah, Rabat-e Sangi, Qarah Bagh, Sang Atesh, Zindah Jan) için 1842/öncesi görünürlük ayrıca kaynak ister.
+  - Aynı pencerede: 1856-57 Kaçar işgali (`isg:` alttaki sahip bu künyeye bağlı). Kuşatma, giriş ve boşaltma günleri OKUNMADI (Paris Antlaşması günü boşaltma günü değildir).
