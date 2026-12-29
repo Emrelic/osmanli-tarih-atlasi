@@ -2968,3 +2968,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-EMRELIC-1229-619 (29.12.2026): #619 Ilgın 1350-1366 sahibi kaynakta görülmedi (TDV'de kasaba maddesi yok, akademik arama sonuç vermedi); Konya'ya bağlandı (ABİ MERKEZ, beyanlı). Moğol beyi Devletşah'ın Ilgın'ı ne zaman tuttuğu okunursa yeniden bakılır.
 - [ ] B-EMRELIC-1229-624 (29.12.2026): #624 Tarsus 1360-1516 tek Memlük dilimi; Ramazanoğlu/Karaman araları (1415, 1418, 1419) ve Osmanlı araları (1485, 1487-1491) ayrı dilim ve madde olarak işlenmedi (beyanlı).
 - [x] B-EMRELIC-1229-HAMA (29.12.2026): Hama 1310-10-03..1342-01-01 eyyubi-hama (Memlük’e tâbi) yazıldı, m-624005/006; not açılınca denetime girecek.
+- [ ] B-EMRELIC-1229-631 (29.12.2026): m-024818 (1492 Kaheti elçiliği) yalnız EB1911'e dayanıyor; akademik kaynak okunmadı.
