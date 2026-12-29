@@ -414,7 +414,7 @@ window.OLAYLAR_EK10 = [
   d:"Avusturya-Macaristan birlikleri Doğu Hersek’teki Trebinye’yi aldı; çevredeki Klobuk kalesi 28 Eylül’e kadar direndi.",
   kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[42.71,18.34] },
 
-{ taraflar:["fransa-cumhuriyet"], kimlik:"m-950114","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1853-04-29", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+{ taraflar:["fransa-cumhuriyet"], kimlik:"m-950114","toprak":false, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1853-04-29", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"M’zab konfederasyonu Fransız himayesine girdi",
   yer:"Gardâye", yer_id:"Gardâye",
   d:"General Randon ile M’zab’ın yedi şehrinin cemaatleri arasında yapılan antlaşmayla konfederasyon yıllık vergi karşılığında iç işlerinde serbest bir Fransız himayesine girdi. Doğrudan ilhak 1882’de oldu.",
@@ -719,5 +719,23 @@ window.OLAYLAR_EK10 = [
   ic_not_ham_d:"Fetret devri kapandıktan sonra Çelebi Mehmed'in Tuna hattını düzene sokma hamlesi 1420'de meyvesini verdi. Eflak Voyvodası Koca Mircea'nın kendi toprağı üzerinde, masrafını tuz satışıyla karşılayarak yaptırdığı Yergöğü Kalesi bu yıl Osmanlı eline geçti (Dobruca bir yıl önce, 1419 ilkbaharında geri alınmıştı — TDV silistre) ve Tuna'nın sağ kıyısındaki Turnu (Kule/Holovnik) ile Orşova — sonraki adıyla Fethülislâm — ilhak edildi. Böylece nehrin iki yakası birden denetim altına alınmış oldu. Yergöğü'nün önemi coğrafyasındandır: Tuna'nın sol, yani Eflak yakasında kurulmuş bir Osmanlı kalesidir ve karşı kıyıdaki Rusçuk ile aynı geçidin iki ucunu tutar. Osmanlı belgeleri bu ikiliği açıkça yazar — Rusçuk için 'Yergöğü beri yaka', Giurgiu için 'Yergöğü öte yaka' denir. Kale 1427'de Eflaklılar tarafından geri alınacak, 1449'da tekrar Osmanlı denetimine girecek ve Yergöğü kazası Niğbolu sancağına bağlanarak voyvodalık içinde doğrudan idare edilen bir ada hâline gelecekti. Haritada Eflak'ın Tuna boyunun neden koyu renk olduğunun cevabı burada başlar.", d:"Fetret devri kapandıktan sonra Çelebi Mehmed'in Tuna hattını düzene sokma hamlesi 1420'de meyvesini verdi. Eflak Voyvodası Koca Mircea'nın kendi toprağı üzerinde, masrafını tuz satışıyla karşılayarak yaptırdığı Yergöğü Kalesi bu yıl Osmanlı eline geçti (Dobruca bir yıl önce, 1419 ilkbaharında geri alınmıştı — TDV Silistre) ve Tuna'nın sağ kıyısındaki Turnu (Kule/Holovnik) ile Orşova — sonraki adıyla Fethülislâm — ilhak edildi. Böylece nehrin iki yakası birden denetim altına alınmış oldu. Yergöğü'nün önemi coğrafyasındandır: Tuna'nın sol, yani Eflak yakasında kurulmuş bir Osmanlı kalesidir ve karşı kıyıdaki Rusçuk ile aynı geçidin iki ucunu tutar. Osmanlı belgeleri bu ikiliği açıkça yazar — Rusçuk için 'Yergöğü beri yaka', Giurgiu için 'Yergöğü öte yaka' denir. Kale 1427'de Eflaklılar tarafından geri alınacak, 1449'da tekrar Osmanlı denetimine girecek ve Yergöğü kazası Niğbolu sancağına bağlanarak voyvodalık içinde doğrudan idare edilen bir ada hâline gelecekti. Haritada Eflak'ın Tuna boyunun neden koyu renk olduğunun cevabı burada başlar.",
   fethedilen:["Yergöğü (Giurgiu)"],
   kaynak:"yergogu", duygu:["🎉"] },
+
+{ taraflar:["hessen-landgrafligi"], kimlik:"m-301211","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1479-01-01", kesinlik:"yil", gun:"1479", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Katzenelnbogen kontluğu ve Darmstadt Hessen'e geçti",
+  yer:"Darmstadt", yer_id:"Darmstadt",
+  d:"Katzenelnbogen kontları 1479'da erkek mirasçı bırakmadan tükendi; Darmstadt'ın merkez olduğu yukarı kontluk Hessen Landgraflığı'na kaldı.",
+  kaynak:"P. Engels, Zeitschrift des Vereins für hessische Geschichte 123 (2018), s. 73-88 (yalnız yıl)", yer_kon:[49.873,8.651] },
+
+{ taraflar:["hessen-darmstadt"], kimlik:"m-301212","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1816-07-12", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Mainz Hessen Büyük Dükalığı'na devredildi",
+  yer:"Mainz", yer_id:"Mainz",
+  d:"Avusturya, Prusya ve Hessen arasında 30 Haziran 1816 tarihiyle yapılan antlaşma uyarınca, 1814'ten beri Avusturya ile Prusya'nın birlikte yönettiği Mainz 12 Temmuz'da Hessen-Darmstadt'a teslim edildi.",
+  kaynak:"C. Martin, «Mainzer Frage 1814-1816» (https://www.regionalgeschichte.net/bibliothek/aufsaetze/martin-mainzer-frage.html); Mainz şehri, 1816 devir broşürü ve sergi panosu (regionalgeschichte.net)", yer_kon:[49.999,8.273] },
+
+{ taraflar:["fransa-cumhuriyet"], kimlik:"m-301213","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1882-11-30", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Fransa Mîzâb'ı ilhak etti",
+  yer:"Gardâye", yer_id:"Gardâye",
+  d:"1853'ten beri iç işlerinde serbest bir Fransız himayesi olan Mîzâb konfederasyonu 30 Kasım 1882 bildirisiyle ilhak edildi. Bildiri gerekçe olarak şehirlerin düzeni koruma sözünü tutmamasını gösterdi.",
+  kaynak:"29 Nisan 1853 himaye antlaşması ve 30 Kasım 1882 bildirisi (Rouard de Card 1906, s. 94; Amat 1888, s. 26; https://mjp.univ-perp.fr/constit/dz1830.htm); L. Rinn, Le royaume d’Alger sous le dernier dey, madde 129 «Confédération du Mzab (1853, protectorat; 1882, annexion)» (https://archive.org/details/leroyaumedalgers00rinn)", yer_kon:[32.49,3.673] },
 
 ];

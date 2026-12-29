@@ -43,6 +43,8 @@ for _g in os.environ["DK_GUN"].split(","):
         globals()["MOTOR_BIT_DEVIR"], globals()["MERKEZ_AYNI_SAHIP"] = _b, _m
         _DEVIR_EZBER._d.clear()
         _t = time.time(); _son[_kip] = _dk_olc(_g); print("  DK", _g, _kip, "devir", len(_son[_kip][0]), "%.0f sn" % (time.time() - _t), flush=True)
+    for _u, _kim, _pay in sorted(globals().get("_BIT_PAY", {}).get(_g, []), key=lambda z: -z[2]):
+        print("  DK-PAY", _g, "%.2f" % _pay, _kim, ", ".join(YERLER[_i]["ad"] for _i in _u if _i in _IC)[:160])
     _d0, _p0, _v0 = _son["once"]; _PK[_g] = {k: x[2] for k, x in _son.items()}; _JS[_g] = {}
     _dolu0 = unary_union(list(_v0.values())) if _v0 else Polygon()
     _JS[_g]["bos_once_km2"] = round(_ham_km2(poligonal(KARA.intersection(_ORTA).difference(_dolu0))))

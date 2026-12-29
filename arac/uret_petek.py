@@ -5943,10 +5943,77 @@ def _merkez_ayni_sahip(g, sahne_disi, md):
 MOTOR_KUR_DEVIR = os.environ.get("MOTOR_KUR_DEVIR") == "1"
 # OLU-NOKTA-3012: aynı kural `bit:` için. `bit <= gün` olup o gün sahibi yazılmamış nokta (Askalân bit:1270,
 # Birüssebi bit:1281) yalnız %90 KUŞATILMIŞSA devrediliyordu; komşu payı tutmayınca peteği delik kalıyordu.
-# Bayrak açıkken eşik aranmaz: hücre, yürüyüş bütçesi içindeki en yakın sahnedeki noktaya gider (bütçenin
-# ötesi yine boş kalır). `kasitli_bosluk:` istisnası durur. 1281 öncesi günlerde kural zaten budur
-# (`_mo_sahne_disi`). Env değişkeni önbellek tuzuna girer.
+# Bayrak açıkken: bitişik ölü noktalar BİRLİKTE sınanır; bileşenin kara sınırının (kıyı ve zaten devredilen
+# komşu payı düşülür) en az MOTOR_BIT_DEVIR_PAY kadarı TEK bir sahibin canlı peteğine değiyorsa devredilir.
+# Eşik 0,8 ölçüyle seçildi (Kudüs-Gazze 1,00 · Chaco 1850 0,79 · San Lorenzo 1300 0,71 · Libya 0,36).
+# Sahipsiz canlı komşu (çöl, devletsiz bölge) PAYDADA kalır ⇒ Libya çölü ve Chaco gibi yerler boş kalır.
+# Devir yine yürüyüş bütçesiyle sınırlıdır; `kasitli_bosluk:` istisnası durur. 1281 öncesi günlerde ölü
+# nokta zaten koşulsuz sahne dışıdır (`_mo_sahne_disi`). Env değişkenleri önbellek tuzuna girer.
 MOTOR_BIT_DEVIR = os.environ.get("MOTOR_BIT_DEVIR") == "1"
+MOTOR_BIT_DEVIR_PAY = float(os.environ.get("MOTOR_BIT_DEVIR_PAY", "0.8"))
+_BIT_PAY = {}            # gün → [(üyeler, en büyük tek sahip, payı)] — rapor/ölçüm için
+
+
+def _bit_tek_sahipli(g):
+    """g günü bitmiş ve sahibi yazılmamış nokta bileşenlerinden, kara sınırının çoğunluğu tek sahipli olanların üyeleri."""
+    n = gn(g)
+
+    def _olu(y):
+        return bool((y.get("kur") and gn(y["kur"]) > n) or (y.get("bit") and gn(y["bit"]) <= n))
+
+    def _kim(y):
+        if any(gn(p["f"]) <= n < gn(p["t"]) for kat in ("d", "v") for p in y[kat]):
+            return "OSMANLI"
+        d = next((p["d"] for p in y["s"] if gn(p["f"]) <= n < gn(p["t"])), None)
+        return None if d == "__BOSLUK__" else d
+
+    aday = {i for i, y in enumerate(YERLER)
+            if y.get("bit") and gn(y["bit"]) <= n and not y.get("kasitli_bosluk")
+            and not _sahipli(y, g) and PETEK_D[i] is not None and not PETEK_D[i].is_empty}
+    out, gor, rapor = set(), set(), []
+    for i in sorted(aday):
+        if i in gor:
+            continue
+        gor.add(i)
+        yig, bil = [i], []
+        while yig:
+            k = yig.pop()
+            bil.append(k)
+            for q in _KUS_AGAC.query(_cep(k), predicate="intersects"):
+                j = _KUS_IX[int(q)]
+                if j in aday and j not in gor:
+                    gor.add(j)
+                    yig.append(j)
+        bset = set(bil)
+        try:
+            U = unary_union([PETEK_D[k] for k in bil])
+            ic = U.boundary.difference(_KIYI_TAMPON)
+            grup, dus = {}, []
+            for q in _KUS_AGAC.query(U.buffer(0.02), predicate="intersects"):
+                j = _KUS_IX[int(q)]
+                if j in bset:
+                    continue
+                yj = YERLER[j]
+                if _olu(yj):
+                    if _sahipli(yj, g) or (MOTOR_KUR_DEVIR and yj.get("kur") and gn(yj["kur"]) > n):
+                        dus.append(PETEK_D[j])      # kendisi de devrediliyor: sınırın sahibi değil
+                    continue
+                s = _kim(yj)
+                if s is not None:
+                    grup.setdefault(s, []).append(PETEK_D[j])
+            if dus:
+                ic = ic.difference(unary_union(dus).buffer(0.002))
+            if ic.length <= 1e-9 or not grup:
+                continue
+            pay, kim = max((min(ic.intersection(unary_union(p).buffer(0.002)).length / ic.length, 1.0), s)
+                           for s, p in grup.items())
+        except Exception:
+            continue                                # ölçülemedi ⇒ devretme
+        rapor.append((sorted(bil), kim, pay))
+        if pay >= MOTOR_BIT_DEVIR_PAY:
+            out |= bset
+    _BIT_PAY[g] = rapor
+    return out
 # 📌 post-it #376 (Belgrad güneyi dama tahtası): devir penceresinde ölü grubun DIŞINDAKİ hücreyi
 # en büyük indeksli komşuyla değil, ızgaranın o günkü gerçek sahibiyle etiketler.
 MOTOR_DEVIR_ETIKET = os.environ.get("MOTOR_DEVIR_ETIKET") == "1"
@@ -5969,10 +6036,11 @@ def devir_kumesi(g):
     yazili = frozenset(
         i for i, y in enumerate(YERLER)
         if ((MOTOR_KUR_DEVIR and y.get("kur") and gn(y["kur"]) > gn(g))
-            or (MOTOR_BIT_DEVIR and y.get("bit") and gn(y["bit"]) <= gn(g) and not y.get("kasitli_bosluk"))
             or (((y.get("kur") and gn(y["kur"]) > gn(g)) or (y.get("bit") and gn(y["bit"]) <= gn(g)))
                 and _sahipli(y, g))))
     v = yazili | _kusatilmis(g)
+    if MOTOR_BIT_DEVIR and not _mo_gunu(g):
+        v = v | _bit_tek_sahipli(g)
     # 🏺 MO-MOTOR-1020: MÖ sahnesi + tarih başı merkez kuralı (varsayılanda CE günlerinde
     #    ikisi de boş küme ⇒ CE devir kümesi BİREBİR aynı).
     if _mo_gunu(g):

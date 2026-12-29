@@ -665,7 +665,7 @@ BOYALAR = {
     "fetret-isa": ("İsa Çelebi Saltanatı (Bursa)", "#2424e4"),
     "ming-annam-idaresi": ("Ming Çin'i Đại Việt İdaresi (Giao Chỉ)", "#03a6ff"),
     "fetret-musa": ("Musa Çelebi Saltanatı (Rumeli)", "#1e24e4"),
-    "touggourt": ("Tuggurt Sultanlığı (Benî Celleb)", "#3e8b32"),
+    "touggourt": ("Tuggurt Sultanlığı (Benî Cellâb)", "#ccfc84"),
     "arvanid-sancagi": ("Arvanid Sancağı (Arnavut-ili)", "#78c85c"),
     "brandenburg-prusya": ("Brandenburg Elektörlüğü (Hohenzollern)", "#fc480c"),
     "arnavutluk-iskenderbey": ("Arnavutluk (Kastriota Direnişi)", "#fab1cf"),
@@ -3106,6 +3106,10 @@ BOYALAR = {
     # post-it #601: Hacı Şadgeldi ve oğlu Ahmed
     "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#d87836"),
     # MOTOR PENCERESİ 30.12.2026 — renk_olc --oner (üçü birlikte): en yakın engel ΔE 15,5 · 12,2 · 12,1
+    "hessen-kassel": ("Hessen-Kassel (Landgraflık → Elektörlük)", "#e4a8d8"),   # KUNYE-ONERI-GEZID-3012
+    "hessen-darmstadt": ("Hessen-Darmstadt (Landgraflık → Büyük Dükalık)", "#0c5418"),   # KUNYE-ONERI-GEZID-3012
+    "zevave": ("Zevâve (Büyük Kabiliye) birlikleri", "#6030d8"),   # KUNYE-ONERI-GEZID-3012
+    "mzab-konfederasyonu": ("Mîzâb (M'zab) Konfederasyonu", "#0cfc6c"),   # KUNYE-ONERI-GEZID-3012
     "herat-emirligi": ("Herat Emirliği", "#9c24d8"),                          # post-it #627
     "sicilya-komunu": ("Sicilya Komünü (Communitas Siciliae)", "#24b42a"),     # 30.03-30.08.1282
     "pomerelya-dukaligi": ("Pomerelya (Gdańsk) Dükalığı", "#9c4e1e"),          # Ç-GDANSK-1281
