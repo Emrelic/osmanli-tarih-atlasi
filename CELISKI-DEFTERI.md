@@ -1827,3 +1827,12 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-GILAN-1920 — Gîlân Sovyet Cumhuriyeti'nin ilanı: 4 / 5 / 9 Haziran 1920 (B-GEZI-IRAN-3012-14, 30.12.2026) — 5 Haziran
+DergiPark article-file/3141119 (Küçük Han biyografisi): 4 Haziran; aynı metin hükûmet beyannamesi için 8 Haziran der · K. A. Nejad, Slavic Review 82/2 (2023): 9 Haziran 1920. Künye ve harita 5 Haziran (künyenin Iranica atfı, bu turda okunmadı). Gün değiştirilmedi.
+
+## Ç-SIRAZ-1724 — Şiraz'ın Galzay eline geçişi: 1723 / 1724 (B-GEZI-IRAN-3012, 30.12.2026) — 1724 (TDV), AÇIK
+TDV «Şîraz»: 1137 (1724) · M. Y. Akbulut, The Scramble for Iran (Boğaziçi YL tezi, 2015) s.94: Nasrullah Han Şiraz'ı aldı ve Ağustos 1723'te orada öldü (aynı sayfa «early 1724 … defeat in Qazvin and Shiraz» de der). İki bağımsız akademik tanık çıkmadığı için TDV yılı yazıldı (hicrî kuralla 20.09.1724). Lockhart okunmadı.
+
+## Ç-KIRMAN-1722 — Kirman 1722-1729 Afgan elinde miydi (B-GEZI-IRAN-3012, 30.12.2026) — AÇIK
+A. Sadat (DergiPark 290564) ve DergiPark 3755432: Afganlar Kirman'ı elde tuttu · B-GEZIC-HOTAKI kaydındaki Iranica özeti: 1722'den sonra geri alınamadı (bu turda okunmadı, 403). Gün hiçbirinde yok; atlas safevi bıraktı.
