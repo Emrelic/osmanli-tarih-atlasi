@@ -272,7 +272,7 @@ Ceviri.ekle("bs","devlet",{
 "birlesik-iyon-adalari":["Sjedinjene Države Jonskih ostrva", "15ff2023"],
 "birom-plato":["Narodi visoravni Jos (Birom · Jarava)", "63b31c7f"],
 "bitinya":["Bitinijsko kraljevstvo", "05b2b494"],
-"bizans":["Bizantsko (Istočnorimsko) Carstvo", "9e364812"],
+"bizans":["Rimsko Carstvo (Bizant)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Bizantijski afrički egzarhat", "0692ae13"],
 "bizans-katepanlik-italya":["Bizantijski katepanat Italije", "083429c8"],
 "bobastro":["Bobastro (emirat Ibn Hafsuna)", "a5824f6f"],

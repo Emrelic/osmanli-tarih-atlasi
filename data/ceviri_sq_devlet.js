@@ -272,7 +272,7 @@ Ceviri.ekle("sq","devlet",{
 "birlesik-iyon-adalari":["Shtetet e Bashkuara të Ishujve Jonianë", "15ff2023"],
 "birom-plato":["Popujt e Pllajës së Josit (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Mbretëria e Bitinisë", "05b2b494"],
-"bizans":["Perandoria Bizantine (Romake e Lindjes)", "9e364812"],
+"bizans":["Perandoria Romake (Bizanti)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Ekzarkati Bizantin i Afrikës", "0692ae13"],
 "bizans-katepanlik-italya":["Katepanati Bizantin i Italisë", "083429c8"],
 "bobastro":["Bobastro (Emirati i Ibn Hafsunit)", "a5824f6f"],

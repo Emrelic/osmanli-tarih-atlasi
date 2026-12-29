@@ -272,7 +272,7 @@ Ceviri.ekle("ko","devlet",{
 "birlesik-iyon-adalari":["이오니아 제도 합중국", "15ff2023"],
 "birom-plato":["조스고원의 민족들(비롬 · 자라와)", "63b31c7f"],
 "bitinya":["비티니아 왕국", "05b2b494"],
-"bizans":["비잔티움(동로마) 제국", "9e364812"],
+"bizans":["로마 제국(비잔티움)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["비잔티움 아프리카 총독부", "0692ae13"],
 "bizans-katepanlik-italya":["비잔티움 이탈리아 카테파노령", "083429c8"],
 "bobastro":["보바스트로 (이븐 하프순 토후국)", "a5824f6f"],

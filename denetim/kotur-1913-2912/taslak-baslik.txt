@@ -1,0 +1,6 @@
+// denetim/D1913-KOTUR-BACIRGE-TASLAK-2912.js — TASLAK, YAYINDA DEĞİL (index.html bunu okumaz).
+// 1913-1914 Osmanlı-İran hattının Kotur (38,77-38,17K) ve Bacirge (37,86-37,35K) kesimleri.
+// Post-it #379, borç #325 / B-378. Gerekçe, ölçüm ve açık kalanlar: denetim/KOTUR-BACIRGE-1913-2912.md
+// Yerine geçeceği kayıtlar (data/d_sinirlar.js, sinif:"YOK"): d1913-tr-ir-DEGISTI-kotur-1932,
+// d1913-tr-ir-DEGISTI-bacirge-1932-1937, d1923-tr-ir-DEGISTI-kotur-1932, d1923-tr-ir-DEGISTI-bacirge-1932-1937.
+// sinif "C" = belge kaba: adlı noktalar kaynaklı, aralarındaki çizgi sırt izleme ÇIKARIMIDIR.

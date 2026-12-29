@@ -129,8 +129,9 @@ window.KRONOLOJI_GURCISTAN = [
 { kimlik:"m-010200","toprak":true,  odak_yer:["Tiflis","Kutaisi","Telavi"], t:"1490-01-01", b:"Krallığın Kartli, Kaheti ve İmereti'ye bölünmesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","bolunme","konu-siyasi"],
   yer_id:"", kapsam_genis:true,
+  ic_not_t:"#631: 1490 — M. Kapanadze (Kutaisi 2005) s.3 · R. Metreveli, Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110 — krallığın bölünmesi 1490'da tanındı (antlaşmalar 1491-1492). Kakheti için 1465-1466 (Metreveli 2021 s.110; Toumanoff 1951) anlatıları ayrı bir fiilî ayrılıktır; İki kaynak üç krallığı birlikte verir.",
   d:"I. Alexandre'ın (1412-1442) ölümünden sonraki veraset kavgaları krallığı üçe böldü: Kartli, Kaheti ve İmereti. TDV bölünmeyi kesin bir güne bağlamıyor, genel olarak Alexandre sonrası dönemi işaret ediyor; 1490 standart akademik tarihyazımının kabul ettiği kesinleşme tarihidir.",
-  kaynak:"gurcistan (TDV — 'Fakat daha sonra Gürcistan üç krallığa [Kartliya, Kahetya, İmeretiya] ve beş beyliğe ayrıldı') + devletler.js gurcistan/imereti künyeleri" },
+  kaynak:"gurcistan · M. Kapanadze, გაერთიანების ტენდენციები XVI-XVII სს. საქართველოში (Kutaisi 2005) s.3 · R. Metreveli, «Critical Periods in the History of Georgia (15th Century)», Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110" },
 
 { kimlik:"m-010201","toprak":true,  t:"1490-01-01", b:"Samçhe (Meskheti) Atabekliği'nin tam bağımsızlaşması", tur:"bolunme", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","bolunme","konu-siyasi"],
@@ -286,11 +287,11 @@ window.KRONOLOJI_GURCISTAN = [
   kaynak:"gurcistan (TDV, madde: gurcistan — '12 Eylül 1801 tarihli emirle Rusya'nın bir eyaleti ilân')" },
 
 // === E) İMERETİ'NİN AYRI YAZGISI (1804-1810) =================================
-{ kimlik:"m-014463","toprak":true,  t:"1804-01-01", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-014463","toprak":true,  t:"1804-05-07", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"Kutaisi",
-  d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; TDV bu ilişkiyi ayrıntılandırmadan \\\"birleşti\\\" diye anıyor— muhtemelen kesin ilhaktan önceki bir vasallık anlaşmasıdır.", ic_not_d:"(bkz. devletler.js imereti künyesi notu)",
-  kaynak:"gurcistan (TDV, madde: gurcistan — 'İmeretiya ve Guriya [1804]')" },
+  d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; İmereti Kralı II. Solomon 7 Mayıs 1804'te Elaznauri Antlaşması ile Rus himayesini kabul etti; krallık 1810'daki ilhaka kadar sürdü.", ic_not_d:"(bkz. devletler.js imereti künyesi notu) · TDV gurcistan İmereti ve Guriya için yalnız 1804 der; 7 Mayıs günü yalnız İmereti'nindir (Elaznauri), Guriya'nın günü bu kaynaklarda geçmiyor.", ic_not_takvim:"Jülyen 25 Nisan 1804 sayıldı = Gregoryen 7 Mayıs 1804 (makaleler takvimi belirtmiyor; Rus eski takvimi kabulü, BEYANLI)",
+  kaynak:"gurcistan (TDV, madde: gurcistan — 'İmeretiya ve Guriya [1804]') · İmereti'nin günü: H. Ertürk, «1806-1812 Osmanlı-Rus Savaşı Sırasında İmereti Krallığı'nın Siyasi Durumu», Dünya İnsan Bilimleri Dergisi 2025/2, s.270 (Tsurtsumia 2018: 75 atfıyla), https://dergipark.org.tr/tr/download/article-file/4890805 · N. Gümüş, «Son Gürcü Kralı II. Solomon'un Ruslara Karşı Mücadelesi ve Osmanlı Devleti ile İlişkileri», SÜİFD 22 (2006), s.106, https://dergipark.org.tr/tr/download/article-file/184344" },
 
 { kimlik:"m-014615","toprak":true,  t:"1810-03-04", b:"İmereti Krallığı'nın kesin ilhakı — Kral II. Solomon tahttan indirildi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi","konu-darbe"],

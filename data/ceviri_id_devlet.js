@@ -272,7 +272,7 @@ Ceviri.ekle("id","devlet",{
 "birlesik-iyon-adalari":["Negara Serikat Kepulauan Ionia", "15ff2023"],
 "birom-plato":["Bangsa-bangsa Dataran Tinggi Jos (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Kerajaan Bitinia", "05b2b494"],
-"bizans":["Kekaisaran Bizantium (Romawi Timur)", "9e364812"],
+"bizans":["Kekaisaran Romawi (Bizantium)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Eksarkat Afrika Bizantium", "0692ae13"],
 "bizans-katepanlik-italya":["Katepanat Italia Bizantium", "083429c8"],
 "bobastro":["Bobastro (Emirat Ibn Hafsun)", "a5824f6f"],

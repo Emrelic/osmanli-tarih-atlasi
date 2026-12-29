@@ -1,17 +1,19 @@
 // MADDE MADDE HARİTA GEZİSİ — kronolojiyi sırayla yürür (Emre, 27 Aralık 2026).
 //
 //   node arac/gezi_madde.js sirada <devlet> [10]   sıradaki maddeler: tarih, başlık, detay, sitede açan bağlantı
-//   node arac/gezi_madde.js bitti <devlet> <t#n> --harita <n>   o maddeye KADAR gezildi; n = haritasına geziBak ile bakılan madde
+//   node arac/gezi_madde.js bakti <devlet> <t#n>...   bu maddelerin HARİTASINA bakıldı (madde madde yazılır)
+//   node arac/gezi_madde.js bitti <devlet> <t#n>      o maddeye KADAR metin okundu; dilimin %80'i `bakti` ile yazılmış olmalı
 //   node arac/gezi_madde.js durum <devlet>
 //
 // <devlet> = data/devletler.js kimliği; `osmanli` data/olaylar*.js maddelerini okur (atlasın çekirdeği).
-// İlerleme bu makinede ~/.atlas-gezi-madde-<devlet>.txt dosyasında (depoya yazılmaz). Model harcamaz.
+// İlerleme bu makinede ~/.atlas-gezi-madde-<devlet>.txt (metin ucu) ve .bakilan.txt (haritasına bakılanlar) dosyalarında.
+// Devlet, bölge, yüzyıl dökümü: arac/gezi_dokum.js. Model harcamaz.
 // Çıkış: 0 tamam · 1 yanlış kullanım · 2 veri okunamadı · 3 madde kalmadı.
 const fs = require("fs"), vm = require("vm"), path = require("path"), os = require("os");
 const VERI = path.join(__dirname, "..", "data"), SITE = "https://kronoatlas.com/";
-const [is, devlet, ek, bayrak, bakilan] = process.argv.slice(2);
-if (!["sirada", "bitti", "durum", "tekrar"].includes(is) || !devlet) {
-  console.error("kullanım: sirada|bitti|durum|tekrar <devlet-kimliği> [n | t#n]"); process.exit(1);
+const [is, devlet, ...ekler] = process.argv.slice(2), ek = ekler[0];
+if (!["sirada", "bakti", "bitti", "durum", "tekrar"].includes(is) || !devlet) {
+  console.error("kullanım: sirada|bakti|bitti|durum|tekrar <devlet-kimliği> [n | t#n]"); process.exit(1);
 }
 const w = {}, ortam = vm.createContext({ window: w, console });
 const yukle = ad => vm.runInContext(fs.readFileSync(path.join(VERI, ad), "utf8"), ortam);
@@ -42,6 +44,8 @@ for (const m of l) m.k = m.t + "#" + (gunSayac[m.t] = (gunSayac[m.t] ?? 0) + 1);
 const defter = path.join(os.homedir(), ".atlas-gezi-madde-" + devlet + ".txt");
 let son = ""; try { son = fs.readFileSync(defter, "utf8").trim(); } catch (e) {}
 const i = l.findIndex(m => m.k === son), bas = i + 1;
+const bakDefter = defter.replace(/\.txt$/, ".bakilan.txt");
+const bakilan = new Set(); try { for (const s of fs.readFileSync(bakDefter, "utf8").split("\n")) if (s) bakilan.add(s.split("\t")[0]); } catch (e) {}
 if (is === "tekrar") {
   // MÜKERRER ADAYI: 400 gün içinde sözcüklerinin yarıdan çoğu ortak iki madde, ya da aynı uzun cümle iki maddede. Aday; hüküm değil.
   const duz = s => String(s || "").toLocaleLowerCase("tr").replace(/[^\p{L}\p{N} ]+/gu, " ").replace(/\s+/g, " ").trim();
@@ -60,19 +64,26 @@ if (is === "tekrar") {
   const n = +ek || 30;
   console.log(cift.slice(0, n).join("\n"));
   console.log(yinelenen.slice(0, n).map(x => [...x[1]].join(" ") + "\n  " + x[0].slice(0, 160)).join("\n"));
+} else if (is === "bakti") {
+  const yok = ekler.filter(k => !l.some(m => m.k === k));
+  if (!ekler.length || yok.length) { console.error("böyle madde yok: " + (yok.join(" ") || "(madde verilmedi)")); process.exit(1); }
+  const bugun = new Date().toLocaleDateString("sv");
+  fs.appendFileSync(bakDefter, [...new Set(ekler)].filter(k => !bakilan.has(k)).map(k => k + "\t" + bugun + "\n").join(""));
+  console.log("haritasına bakıldı yazıldı: " + ekler.length);
 } else if (is === "bitti") {
-  if (!l.some(m => m.k === ek)) { console.error("böyle madde yok: " + ek); process.exit(1); }
-  const yeni = l.findIndex(m => m.k === ek) - i, h = parseInt(bakilan, 10);
-  if (bayrak !== "--harita" || !(h >= 0)) { console.error("--harita <n> gerekli: bu dilimde kaç maddenin haritasına baktın?"); process.exit(1); }
-  if (yeni > 0 && h < yeni * 0.8) {   // Emre 27.12: "gezerken haritaya da bakmalı"
-    console.error("REDDEDİLDİ: " + yeni + " maddenin yalnız " + h + " tanesinde haritaya bakıldı (en az %80). Kalanlara geziBak ile bak."); process.exit(1); }
-  fs.appendFileSync(defter + ".harita", ek + " " + yeni + " " + h + "\n");
-  fs.writeFileSync(defter, ek + "\n"); console.log("gezildi: " + (l.findIndex(m => m.k === ek) + 1) + "/" + l.length);
+  const son2 = l.findIndex(m => m.k === ek);
+  if (son2 < 0) { console.error("böyle madde yok: " + ek); process.exit(1); }
+  const dilim = l.slice(bas, son2 + 1), h = dilim.filter(m => bakilan.has(m.k)).length;
+  if (dilim.length && h < dilim.length * 0.8) {   // Emre 27.12: "gezerken haritaya da bakmalı"
+    console.error("REDDEDİLDİ: " + dilim.length + " maddenin yalnız " + h + " tanesi `bakti` ile yazılmış (en az %80)."); process.exit(1); }
+  if (dilim.length) fs.writeFileSync(defter, ek + "\n");
+  console.log("okundu: " + Math.max(bas, son2 + 1) + "/" + l.length);
 } else if (is === "durum") {
-  console.log(devlet + ": " + bas + "/" + l.length + " madde gezildi" + (son ? " · son " + son : ""));
-} else {
-  if (bas >= l.length) { console.log("madde kalmadı"); process.exit(3); }
-  console.log(devlet + " · " + bas + "/" + l.length + " gezildi");
-  for (const m of l.slice(bas, bas + (+ek || 10)))
+  console.log(devlet + ": " + bas + "/" + l.length + " maddenin metni okundu, " + l.filter(m => bakilan.has(m.k)).length + " tanesinin haritasına bakıldı" + (son ? " · son " + son : ""));
+} else {   // Emre 29.12: haritasına bakılmamış bütün maddeler baştan, sırayla (metin ucu ayrı tutulur)
+  const kalan = l.filter(m => !bakilan.has(m.k));
+  if (!kalan.length) { console.log("madde kalmadı"); process.exit(3); }
+  console.log(devlet + " · haritasına bakılmamış " + kalan.length + "/" + l.length);
+  for (const m of kalan.slice(0, +ek || 10))
     console.log("\n" + m.k + " · " + m.b + "\n  " + String(m.d || "(detay yok)").replace(/\s+/g, " ").slice(0, 500) + "\n  " + SITE + m.bag);
 }

@@ -272,7 +272,7 @@ Ceviri.ekle("az","devlet",{
 "birlesik-iyon-adalari":["Birləşmiş İon Adaları Dövləti", "15ff2023"],
 "birom-plato":["Jos Platosu Xalqları (Birom · Jarava)", "63b31c7f"],
 "bitinya":["Bitiniya Krallığı", "05b2b494"],
-"bizans":["Bizans (Şərqi Roma) İmperiyası", "9e364812"],
+"bizans":["Roma İmperiyası (Bizans)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Bizans Afrika Ekzarxlığı", "0692ae13"],
 "bizans-katepanlik-italya":["Bizans İtaliya Katepanlığı", "083429c8"],
 "bobastro":["Bobastro (İbn Həfsun Əmirliyi)", "a5824f6f"],
