@@ -363,4 +363,18 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"Kaynak yalnız yıl veriyor. Ilgın, Konya ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihte geçirilmiştir; kaynak Ilgın'ı anmaz.",
   kaynak:"Yıldırım - Günler, Selçuklu Medeniyeti Araştırmaları Dergisi 9 (2024), s.4 (Yücel - Sevim 1989 s.350 ve Cahen s.352-353 atfıyla)" },
 
+// #622: İmereti'nin Rus himayesine girmesi (Osmanlı tâbiliğinin sonu)
+{ kimlik:"m-622001","toprak":true,  bolge:3, t:"1804-05-07",
+  b:"İmereti Krallığı Rus himayesine girdi — Osmanlı tâbiliği sona erdi",
+  tur:"antlasma",
+  onem:3, dunya:1, kapsam:"ic",
+  etiket:["toprak-kayip","antlasma","konu-siyasi"],
+  yer:"Kutaisi",
+  yer_id:"Kutaisi",
+  kisiler:"II. Solomon",
+  gun:"25 Nisan 1804 (Rus takvimi) = 7 Mayıs 1804",
+  d:"İmereti Kralı II. Solomon, Elaznauri Antlaşması ile ülkesinin Rus himayesine girmesini kabul etti. Krallık 1810'daki ilhaka kadar adıyla sürdü.",
+  ic_not_d:"25 Nisan 1804 Rus takvimi (Jülyen) sayıldı → 7 Mayıs 1804 Gregoryen; makaleler takvimi belirtmiyor (BEYANLI).",
+  kaynak:"R1: DergiPark article-file/4890805, s.6 (Elaznauri Antlaşması 25.04.1804; Tsurtsumia 2018: 75 atfıyla) · R2: DergiPark article-file/184344, s.2 (25 Nisan 1804)" },
+
 ];

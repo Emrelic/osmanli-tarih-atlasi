@@ -286,7 +286,7 @@ window.KRONOLOJI_GURCISTAN = [
   kaynak:"gurcistan (TDV, madde: gurcistan — '12 Eylül 1801 tarihli emirle Rusya'nın bir eyaleti ilân')" },
 
 // === E) İMERETİ'NİN AYRI YAZGISI (1804-1810) =================================
-{ kimlik:"m-014463","toprak":true,  t:"1804-01-01", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-014463","toprak":true,  t:"1804-05-07", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"Kutaisi",
   d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; TDV bu ilişkiyi ayrıntılandırmadan \\\"birleşti\\\" diye anıyor— muhtemelen kesin ilhaktan önceki bir vasallık anlaşmasıdır.", ic_not_d:"(bkz. devletler.js imereti künyesi notu)",
