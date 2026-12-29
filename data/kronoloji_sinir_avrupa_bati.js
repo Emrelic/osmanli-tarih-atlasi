@@ -570,11 +570,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Lucca 1369'da özerkliğini İmparator IV. Karl'dan satın aldı ve Pisa hâkimiyetinden çıktı. Bağımsızlığı bir imparatorluk imtiyazına dayanan aristokratik cumhuriyet 1799'a kadar sürdü.",
   kaynak:"Treccani «Lucca»" },
 
-{ kimlik:"m-014359","toprak":true,  t:"1799-01-01", kesinlik:"yil", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","lucca-cumhuriyeti"], sinir_id:"",
+{ kimlik:"m-014359","toprak":true,  t:"1799-02-04", kesinlik:"gun", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","lucca-cumhuriyeti"], sinir_id:"",
   b:"Fransız işgali — Lucca Cumhuriyeti'nin sonu", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
   etiket:["konu-siyasi","fransa-cumhuriyet","lucca-cumhuriyeti"],
   d:"Lucca'nın aristokratik cumhuriyeti 1799'daki Fransız işgaliyle sona erdi. Ardından gelen Lucca Demokratik Cumhuriyeti ve 1805'ten itibaren Napolyon'un kız kardeşi Elisa ile kocası Felice Baciocchi'nin Lucca ve Piombino Prensliği Fransız uydusu oldukları ve ayrı künyeleri bulunmadığı için haritada 1815'e kadar Fransa rengiyle gösterilir; 1799-1800 Avusturya işgali de ayrıca gösterilmez.",
-  kaynak:"Treccani «Lucca»" },
+  kaynak:"Treccani, Enciclopedia Italiana «Lucca» (treccani.it/enciclopedia/lucca_(Enciclopedia-Italiana)/) — 4 Şubat 1799 Sérurier senatoyu toplayıp görevine son verdi; ilk demokratik hükûmet 4 Şubat-17 Temmuz 1799" },
 
 { kimlik:"m-015421","toprak":true,  t:"1847-10-04", gun:"4 Ekim 1847 (devir senedinin imzası)", kesinlik:"gun", devlet:"toskana", devletler:["toskana","lucca-dukaligi"], sinir_id:"",
   b:"Lucca Dükalığı Toskana Büyük Dükalığı'na katıldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
