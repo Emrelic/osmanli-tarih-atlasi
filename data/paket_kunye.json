@@ -289,8 +289,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_afrika.js",
-     "sha": "eae7c6332ab5caf5",
-     "bayt": 95508
+     "sha": "b3ca598856bfe6e9",
+     "bayt": 98635
     },
     {
      "yol": "data/kronoloji_sinir_asya.js",
@@ -498,7 +498,7 @@
      "bayt": 19874
     }
    ],
-   "bayt": 3895298
+   "bayt": 3898270
   },
   {
    "paket": "data/paket_10.js",
@@ -1293,11 +1293,11 @@
     },
     {
      "yol": "data/yerlesimler_afrika2.js",
-     "sha": "5bc4f2037242b7b1",
-     "bayt": 609512
+     "sha": "277e11ec5f897114",
+     "bayt": 611886
     }
    ],
-   "bayt": 235147
+   "bayt": 235712
   },
   {
    "paket": "data/paket_24.js",
@@ -1394,8 +1394,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
-     "sha": "2f76984a87b159f2",
-     "bayt": 42115
+     "sha": "d90e404145704d7e",
+     "bayt": 42130
     },
     {
      "yol": "data/yerlesimler_once1281_yt_afrika_levant.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 791335
+   "bayt": 791352
   },
   {
    "paket": "data/paket_25.js",
