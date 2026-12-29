@@ -1,3 +1,17 @@
+## 29.12 SABAH — sonraki motor penceresi ve tur 3
+**Motor dalı:** motor-pencere-2912b = 172ecb2c6 (içinde motor-pencere-2912 f4dea5a6f). YALNIZ MAC'TE, itilmedi (itme onayı Emre'den, Opus ekranında). main'e Koşu 1228 inmeden GİRMEZ. Baştan sona motor koşturulmadı, ölçümler Koşu 1226 kesitlerinde.
+| Bayrak (varsayılan kapalı) | Sonraki koşuda | Koşul |
+|---|---|---|
+| MOTOR_DOLGU_KBK (#350/#351) | aç | Grönland istisnası kodda; 1884 eşiğinin dayanağı okunmalı |
+| MOTOR_KIRINTI (#465/#470/#368) | aç | önce silinecek parçalar gerçek eksklavlara karşı süzülmeli (aday: 1657 Lucca) |
+| MOTOR_DOLGU_YAY (#587) | aç | önbelleksiz kapanış, süre ölçülmeli |
+| MOTOR_DOLGU_KOPRU | KAPALI kalır (koordinatör kararı) | Gât'ı bağlıyor ama dünyada +577.000 km² boyuyor; dar şerit tasarımı gerek |
+#469 Urmiye: motorda çözülmüyor; data/goller.js'e kaynaklı geniş göl poligonu ister (kaynak aranmadı). Önceki "motorda çözülür" kararının yerine geçer.
+Motor penceresine künye + renk: Herat Emirliği 1842-56, 1857-63 (B-HAVVA-1229-627).
+**Donmuş gece dalları (tur 2):** havva-gece 4fa7a60da · umit-gece abb4520a2 · emrelic-gece 170804008 · kasa-gece (KASA) · mac-gece-2912. birlesik2 955b42ad11 bu uçların gerisinde, yeniden birleştirilecek.
+**Tur 3 (sürüyor):** postit-havva-2912 7ecf19825 · postit-emrelic-2912.
+Yan borç: 115 arayüz metni × 29 dil çevrilmemiş (main'in eski borcu).
+
 ## 29.12 KAPI TURU 2 = origin/postit-birlesik2-2912 (955b42ad11; tur 1 + kasa/havva/umit/emrelic/mac gece; ön kapı 0, çakışma yok)
 Donmadı: Antigravity cevapları bekleniyor.
 DÜZELTME: çeviri ölçümü ESKİ PAKETLE yapılmıştı; tur 1'in çevirisi "tamam" DEĞİL. KASA geçici paketle yenile ile yeniden ölçüp tamamlıyor. Kural: ceviri.py'den önce paketle yenile.
