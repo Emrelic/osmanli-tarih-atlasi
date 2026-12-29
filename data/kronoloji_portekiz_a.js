@@ -119,11 +119,11 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"EB1911 «Portugal»: «the discovery of the West Indies by Columbus rendered desirable a delimitation of the Spanish and Portuguese spheres ... treaty of Tordesillas (June 7, 1494) which modified the delimitation authorized by Pope Alexander VI. in two bulls issued on the 4th of May, 1493.»",
   ic_not:"Gün tek kaynakta (EB1911). Bullaların başlıkları (Inter caetera vb.) ve diğer kaynaklardaki gün farkı (bazı kaynaklar 3 Mayıs) okunmadı — hakemli ikinci kaynak yok. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038707","toprak":true,  t:"1535-01-01", b:"Bahadır Şah, Portekiz'e Diu'da kale yapma izni verdi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
+{ taraflar: ["portekiz"], kimlik:"m-038707","toprak":true,  t:"1535-10-25", b:"Bahadır Şah, Portekiz'e Diu'da kale yapma izni verdi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
   etiket:["diplomasi","hint-okyanusu","portekiz"], yer_id:"Diu",
   d:"Babürlü Hümâyun'la arası açılan Gucerât Sultanı Bahadır Şah, yardım karşılığında Nuno da Cunha'yla Portekizlilerin Diû'da kale yapmasına izin veren bir antlaşma imzaladı. EB1911 Diu'nun elde edilişini 1535 ve Martim Afonso de Sousa'ya bağlar.",
-  kaynak:"TDV «Diû»: «1535 yılında Bâbürlü Hükümdarı Hümâyun'la arası açılan Bahadır Şah, Nuno da Cunha ile ... Portekizliler'in Diû'da bir kale yapmalarına izin veren bir anlaşma imzaladı.»; EB1911 «Portugal»: «the acquisition of Diu (1535) by Martim Affonso de Sousa».",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] TDV «Diû»: 1535. TDV Nuno da Cunha ile EB1911 Martim Afonso de Sousa der (kişi çelişkisi, yıl aynı). 30.12.2026 (teyit-avrupa-3012): Diu yerleşim kırılması 25.10.1535 (okunmuş akademik kaynağı yoktu) 1535-01-01’e indirilip bu maddeyle birleştirildi." },
+  kaynak:"İsa Eryılmaz, «Gücerat’ın Tarihî Coğrafyası», Ortaçağ Araştırmaları Dergisi 7/1 (2024), s. 249-276 (https://dergipark.org.tr/tr/download/article-file/3759982): Bahadır Şah, Portekiz valisi Nuno da Cunha ile «25 Ekim 1535’te» anlaşma yaptı. ; TDV «Diû»: «1535 yılında Bâbürlü Hükümdarı Hümâyun'la arası açılan Bahadır Şah, Nuno da Cunha ile ... Portekizliler'in Diû'da bir kale yapmalarına izin veren bir anlaşma imzaladı.»; EB1911 «Portugal»: «the acquisition of Diu (1535) by Martim Affonso de Sousa».",
+  ic_not:"Gün teyidi 30.12.2026 (teyit-avrupa-3012): 25 Ekim 1535 hakemli dergi makalesinden (kaynak alanı); TDV «Diû» yalnız 1535 yılını verir. TDV Nuno da Cunha ile EB1911 kişi adında çelişir (yıl aynı). Madde Diu yerleşim kırılmasıyla aynı güne taşındı." },
 
 { taraflar: ["portekiz"], kimlik:"m-038710","toprak":false,  t:"1537-02-13", b:"Gucerât Sultanı Bahadır Şah Portekiz gemisinde öldürüldü", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis",
   etiket:["savas","hint-okyanusu","portekiz"], yer_id:"Diu",
