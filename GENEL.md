@@ -1,3 +1,6 @@
+## GEZI KARARI (Emre, 29.12): once Osmanli bitsin
+Mac, Kosu 1228 yayinlaninca osmanli 1657-11-15ten 1923e madde madde yurur (gezi_madde.js + geziBak + ekran goruntusu). Baska devlete gecilmez; oteki makineler gezmez, var olan notlari bitirir.
+
 ## 29.12 - TUR 3+4 YAYINDA: origin/main = 3298aef4 (KASA; denetle 0, denetle_yayin 0). Kapi BOS; Kosu 1228 inisine kadar yeni tur yok.
 
 ## 29.12 16:20 - GEZI SAYIMI VE GORSEL BULGU
