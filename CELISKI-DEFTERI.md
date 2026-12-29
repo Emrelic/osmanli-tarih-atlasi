@@ -1805,3 +1805,8 @@ Gün yazılmadı (yıl düzeyi). Ç-255-SVANETI bu kayıtla kapandı.
 
 TDV «eyyubiler» 1342 (yalnız yıl). Th. Bauer, Mamlūk Studies Review 12.1 (2008) s.26: el-Efdal 742 Rebîülâhir'de (14 Eylül – 12 Ekim 1341) azledildi.
 İkinci bağımsız akademik kaynak okunamadı; 1342 kaldı.
+
+## Ç-GURCISTAN-BOLUNME — Kartli / Kaheti / İmereti ayrılışı: 1466-1492 (#631, EMRELIC 29.12.2026) — 1490
+
+M. Kapanadze (Kutaisi 2005) s.3 · R. Metreveli, Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110 — krallığın bölünmesi 1490'da tanındı (antlaşmalar 1491-1492). Haritada Kartli 1484 ve Kaheti 1492 yerine üçü de 1490.
+Açık kalan: Kaheti'nin fiilî ayrılığını 1465-1466'ya koyan anlatı (Metreveli 2021 s.110; C. Toumanoff, Traditio 7, 1951, dn.102, kısmen okundu) — hukukî tanınma yılı esas alındı. Encyclopaedia Iranica «KARTLI» 1484 der (sayfa okunamadı, 403).
