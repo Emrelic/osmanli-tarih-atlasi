@@ -2996,3 +2996,12 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-EMRELIC-1229-619 (29.12.2026): #619 Ilgın 1350-1366 sahibi kaynakta görülmedi (TDV'de kasaba maddesi yok, akademik arama sonuç vermedi); Konya'ya bağlandı (ABİ MERKEZ, beyanlı). Moğol beyi Devletşah'ın Ilgın'ı ne zaman tuttuğu okunursa yeniden bakılır.
 - [ ] B-EMRELIC-1229-624 (29.12.2026): #624 Tarsus 1360-1516 tek Memlük dilimi; Ramazanoğlu/Karaman araları (1415, 1418, 1419) ve Osmanlı araları (1485, 1487-1491) ayrı dilim ve madde olarak işlenmedi (beyanlı).
 - [x] B-EMRELIC-1229-HAMA (29.12.2026): Hama 1310-10-03..1342-01-01 eyyubi-hama (Memlük’e tâbi) yazıldı, m-624005/006; not açılınca denetime girecek.
+
+## #627 — Herat Emirliği künyesi: MOTOR PENCERESİ (HAVVA, 29.12.2026)
+
+- [ ] B-HAVVA-1229-627: genel koordinatör kararı (Emre onayı değil): künye veriye GİRMEZ, rengi sonraki motor değişikliğinde (`arac/renkler.py` BOYALAR) verilecek. 1842-1863 Herat dilimi o güne dek beyanlı boşluk.
+  - Taslak: id `herat-emirligi` · ad "Herat Emirliği" · f 1842-01-01 · t 1863-01-01 (yıl hassasiyeti) · başkent Herat.
+  - Hükümdarlar: Yâr Muhammed Han Alikozay 1842-1851 · Seyyid Muhammed Han 1851-Eylül 1855 · Muhammed Yûsuf Mirzâ Sadozay 1855 · Îsâ Han 1856 · (Kaçar işgali Ekim 1856-1857) · 1857-1863 hâkimi Sultan Ahmed Han: OKUNMADI, teyit gerek.
+  - Kaynak: A. Amanat, «Herat vi», Encyclopaedia Iranica XII/2; C. Nöelle-Karimi, «Kāmrān b. Shah Maḥmud», EIr XV/4 (1842); TDV İA «Dost Muhammed» (1863).
+  - Yerleşimler: Herat. Ayrıca bugün `kur:1863` olan Herat çevresi (Gülran, Kale-i Nev, Bâlâ Murgab, Guzarah, Rabat-e Sangi, Qarah Bagh, Sang Atesh, Zindah Jan) için 1842/öncesi görünürlük ayrıca kaynak ister.
+  - Aynı pencerede: 1856-57 Kaçar işgali (`isg:` alttaki sahip bu künyeye bağlı). Kuşatma, giriş ve boşaltma günleri OKUNMADI (Paris Antlaşması günü boşaltma günü değildir).
