@@ -3087,3 +3087,18 @@ Bağlam dolduğu için durdu; kalan iş temiz bir oturuma. Koşu 1228 sürerken 
 - [ ] **B-MP3012-4** Teyitsiz günler: Lucca 11 Mayıs 1814 (tek kaynak; arşiv özeti 4 Mayıs, sayfa okunamadı); Pomerelya sonu 25.12.1294 (tek kaynak, ADB; Enciclopedia Italiana 1295; Śliwiński 2016 okunmadı); Herat'ın 1863'teki günü.
 - [ ] **B-MP3012-5** Kaynak istenen sahiplikler: Concepción del Bermejo ve Ciudad Real del Guairá (1632 sonrası Chaco/Guairá), San Lorenzo Tenochtitlán 1300-1453, Snaketown 1848-1853; 1228'de Milas, Birgi, Bergama, Karadeniz Ereğli `bizans` yazıyor (İznik beklenir).
 - [ ] **B-MP3012-6** ADAY: Köln, Mainz, Koblenz, Trier, Aachen, Maastricht, Lüksemburg 9.06.1815'e dek Fransa görünüyor; 1814 başındaki Müttefik işgali yazılmadı, kaynak okunmadı.
+## B-GEZID — 1850-1905 harita gezisi düzeltmeleri (dal `gezi-d-3012`, 30.12.2026)
+
+- [ ] B-GEZID-KOSU: `denetle`, `paketle`, damga, yayın kapısı ve tarayıcı koşturulmadı; yeni maddeler m-950101..105 ve değişen madde metinleri (m-016125, m-015982, m-016170, m-015497) çevrilmedi. Harita değişiklikleri sonraki tam koşuda görünür.
+- [ ] B-GEZID-KABILIYE: Tîzî Vezzû ve Akbû 1830-1857 beyanlı boşluk yapıldı (haritada delik). Yerli Kabil birlikleri için künye + boya (`renkler.py`, koşu sonrası) gerekiyor. Künye taslağı: `denetim/KUNYE-ONERI-GEZID-3012.md`.
+- [x] B-GEZID-SAHRA-OZERK: 6 vaha düzeltildi (bkz. B-GEZID-SAHRA-OZERK-2).
+- [ ] B-GEZID-93HARBI: Rus işgali yalnız Tırnova, Ziştovi, Filibe, Edirne'ye yazıldı. Şıpka için nokta yok; öteki Trakya/Rumeli şehirleri (Kırklareli, Çorlu, Hasköy, Eski Zağra, Tatarpazarcığı 14.01.1878 …) taranmadı. Edirne tahliye günü (8.03.1879) tek hatırata dayanıyor (Mevsim 2020).
+- [ ] B-GEZID-TESELYA: Kalabaka günü abi merkez Tırhala'dan; şehir şehir tahliye günleri okunmadı (hepsi 6.06.1898).
+- [ ] B-GEZID-BOSNA: şehir günleri kısmen ayrıldı (bkz. B-GEZID-BOSNA-2). Kalan: Pljevlja (Taşlıca) 1879-1908 Avusturya garnizonu `isg:` yazılmadı (nokta 1900'de başlıyor; çekilme günü okunmadı).
+- [ ] B-GEZID-ALMANYA (KISMEN ÖDENDİ): 13 nokta 1871-01-18’e kadar kendi devletine yazıldı (m-950106..110). Kalan: Kassel ve Mainz (künye yok; taslak `denetim/KUNYE-ONERI-GEZID-3012.md`). 13 dışında 1806-1871 arasında hâlâ `almanya` görünenler: Hamburg, Frankfurt, Dortmund, Erfurt, Würzburg, Regensburg (+Bregenz, Feldkirch, Landeck, Innsbruck, Lienz, Brixen 1807; Salzburg 1816); 1867-1871: Flensburg, Niebüll, Aabenraa, Sønderborg, Haderslev, Tønder, Kiel. Stralsund 1807-1810 Fransız işgali `isg:` yazılmadı (kaynak okunmadı). Ulm/Ravensburg fiilî devir günü (Kasım 1810) okunmadı; Stadtarchiv Ulm 403.
+- [ ] B-GEZID-SONA-ERDI: m-017180 ve m-017503 metinleri işgal olarak düzeltildi (ödendi). Kalan: m-010095 (Sart 1481) «Fâtih devri» tanığından türetilmiş fetih günü.
+- [ ] B-GEZID-SAHRA-OZERK-2: 6 vaha beyanlı boşluk oldu (Tuggurt, Ağvât, Gardâye, Cilfe, Vargla, el-Vâdî). Aynı türden ama vaha olmayan «Osmanlı hükümranlık iddiası» 1830-07-05..1832-11-22 noktaları (Dellîs, Tenes, Şelif, Mustagānim, Muaskar, Ayn Temûşent, Nedrûme, Mesîle, Bû Sa’âde, Tâhert) sınanmadı.
+- [ ] B-GEZID-BOSNA-2: şehir günü yalnız Mostar, Saraybosna, Travnik, Trebinye, Bihaç, Tuzla, Livno, Vişegrad için ayrıldı (K.K. Kriegs-Archiv 1879). Ötekiler (Banaluka, İzvornik, Foça, Yayça, Bijeljina, Konjic, Bileća …) 29 Temmuz beyanında kaldı. Klobuk noktası yok.
+- [ ] B-GEZID-TABORA: Ucici (Ujiji), Nyangwe, Kasongo'daki `umman-zengibar` sahipliği aynı ölçütle sınanmadı.
+- [ ] B-GEZID-SEVAKIN: İngiliz `isg:` bitişi (1899-01-19) beyanlı; İngiliz varlığının bitiş günü yok.
+- [ ] B-GEZID-TDV: islamansiklopedisi.org.tr 403 verdi; TDV maddeleri bu turda OKUNMADI.

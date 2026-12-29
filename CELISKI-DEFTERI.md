@@ -1839,3 +1839,6 @@ VLE «Daugpilis» ve «Naujinis»: 1281-1313 Litvanya, Jersika karşılığı. E
 ## Ç-BACIRGE-1932 — 1932'de Bacirge toprağının yönü: İran'a ↔ Türkiye'ye (#379, MAC 30.12.2026) — KARAR: Türkiye'den İran'a
 
 İran hükûmetinin 3 Behmen 1310 (23.1.1932) resmî duyurusu (historydocuments.ir, no 4250'de alıntı): Türkiye Bacirge'de toprağının bir kısmını İran'a verdi. IBS 28 (1964): İran lehine. Antlaşma md. 1 (TBMM metni: E. As, dergipark 20513; Meclis-i Şûrâ metni: rc.majlis.ir 92409): Alosan ve Mazbişo İran'a kalır. Karşı görüş yalnız Iranica'nın arama özetinde (site 403, okunmadı). Bacirge köyü iki hatta da Osmanlı/Türkiye tarafında.
+## Ç-GEZID-TIRNOVA — Rusların Tırnova'yı alış günü (30.12.2026)
+
+F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879): 7 Temmuz 1877 · A. Taşdemir, Harp Tarihi Dergisi 1 (2020), ATASE: 8 Temmuz · atlasın eski metni (kaynak `doksanuc-harbi`, TDV — bu turda okunmadı): 1 Temmuz. Seçilen: 7 Temmuz (dönem raporu; Jülyen 25 Haziran'ın karşılığı). Hakemli ikinci teyit aranmadı. AÇIK.
