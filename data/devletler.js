@@ -207,6 +207,8 @@ window.DEVLETLER = [
 },
 
 { id:"altinorda", ad:"Altın Orda (Deşt-i Kıpçak Hanlığı)", tur:"hanlik", bolge:"sibirya-bozkir",
+  ad_donem:[{f:"1242-01-01", t:"1502-01-01", ad:"Altın Orda", kaynak:"TDV İslâm Ansiklopedisi «Altın Orda Hanlığı» (https://islamansiklopedisi.org.tr/altin-orda-hanligi): 1241-1502; yıl"}],
+  ad_donem_not:"Boya adı «Altın Orda ve ardılları» bütün yıllara yazılıyordu.",
   f:"1242-01-01", t:"1502-01-01", ic_not_f:"ÇELİŞKİ-1113 ALTIN-ORDA: ANLAM KONTROLÜ — 1241/1242 iki farklı olayı tarihliyor: Batu'nun Avrupa seferinden dönüşü 1242; Saray'ın kuruluşu ise 1242-1254 arası belirsiz (Sürücü-Macit, Selçuk Türkiyat 65, 2025, s.39, Grigoriyev 1845'e atıfla: Saray Batu'nun Macaristan'dan döndüğü 1242 ile Rubruk'un ziyareti 1254 arasında kuruldu; Berke döneminde 1256-66 şehirleşti; Bostancı, Genel Türk Tarihi Araştırmaları 3/6, 2021 yıl vermez). İkinci bağımsız kaynak aynı yılı vermedi (Vásáry, Halperin, Favereau, Kafalı 1976 OKUNMADI) → teyit çıkmadı, f 1242 yıl düzeyinde kaldı. TDV «Altın Orda Hanlığı» «1241-1502», Batu 1241'de Orda merkezini kurdu; atlas f 1242 (yıl) ↔ TDV 1241 [yalnız yıl teyitli; ≤1 yıl fark, ~50 yerleşim dilimi 1242-01-01'den başlıyor, taşınmadı]. 1441 «Kırım, Kazan, Astrahan, Sibir ayrıştı» tek tarih değil: Kazan 1437/1445, Sibir 1420-30, Astarhan 1466, Kırım 1441-43 (Hacı Giray; sikke yılı). 1395: bkz. kronoloji maddesi (Terek 15 Nisan 1395).", baskent:"Saray", harita:"altinorda",
   ozet:"Moğol kökenli bozkır imparatorluğu (hanedan ömrü, Cuci ulusu); Batu Han'ın 1241'de İdil'de kurduğu merkezden doğdu, Şeyh Ahmed Han döneminde parçalanarak Kırım, Kazan, Nogay, Astarhan ve Sibir hanlıklarına bölündü, 1502'de fiilen sona erdi.",
   kaynak:"altin-orda-hanligi",
@@ -238,6 +240,8 @@ window.DEVLETLER = [
 },
 
 { id:"habsburg", ad:"Habsburg Avusturya", tur:"imparatorluk", bolge:"orta-avrupa",
+  ad_donem:[{f:"1804-08-11", t:"1867-01-01", ad:"Avusturya İmparatorluğu", kaynak:"Neue Deutsche Biographie, «Franz II.» (https://www.deutsche-biographie.de/sfz68336.html): «Dieses Kaisertum war am 11.8.1804 proklamiert worden» · TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): 1804-1867"},{f:"1867-01-01", t:"1918-11-12", ad:"Avusturya-Macaristan", kaynak:"TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): «1867-1918 arasında da Avusturya-Macaristan İmparatorluğu»; yalnız yıl (BEYANLI)"}],
+  ad_donem_not:"1804 öncesi genel ad (Habsburg Avusturya) kalır. 1867 günü okunmadı: yıl başı BEYANLI.",
   f:"1282-12-27", ic_not_f:"AVUSTURYA-MACAR-1027: Augsburg Reichstag 1282-12-27 (atlas kronolojisi kronoloji_sinir_nokta3; habsburger.net: Albrecht+II. Rudolf Avusturya ve Steiermark ile lehenlendirildi; Rudolf II maddesi 27 Aralik, bir Almanca kaynak 17 Aralik der - 1282 yili kesin). Onceki f 1282-01-01 yil basi yuvarlamasiydi.", t:"1918-11-12", baskent:"Viyana", harita:"avusturya",
   ozet:"Mohaç sonrası Macar tacını alan Habsburg hanedanı; üç asır boyunca Osmanlı'nın Orta Avrupa'daki ana rakibi, sonunda Avusturya-Macaristan olarak I. Dünya Savaşı'nda dağıldı.",
   kaynak:"avusturya",
@@ -808,6 +812,8 @@ window.DEVLETLER = [
 // Litvanya Büyük Dükalığı) — hangi noktanın hangisine ait olduğu (coğrafi
 // ayrım) KOORDİNATÖRÜN işi, bu oturum yalnız künyeleri hazırladı.
 { id:"polonya-erken", ad:"Polonya Krallığı (Birlik Öncesi)", tur:"krallik", bolge:"dogu-avrupa",
+  ad_donem:[{f:"0966-01-01", t:"1320-01-20", ad:"Polonya", kaynak:"TDV İslâm Ansiklopedisi «Polonya» (https://islamansiklopedisi.org.tr/polonya): 1138-1320 yerel prenslikler devri"},{f:"1320-01-20", t:"1569-07-01", ad:"Polonya Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Polonya» (https://islamansiklopedisi.org.tr/polonya): IV. Ladislav Lokietek'in taç giymesi (20 Ocak 1320)"}],
+  ad_donem_not:"1025 ve 1295-1296, 1300-1306 kısa krallık dönemleri ayrıca adlandırılmadı.",
   f:"0966-01-01", t:"1569-07-01", ic_not_t:"t değişmedi.", ic_not_f:"966 'geleneksel' kuruluş yılıdır (snl); lex 'Mieszko 1.' Mieszko'yu 'hertug af Polen fra ca. 960' yazar; künyenin eski özeti 963 der — kaynaksız, düzeltilmeli. Gün bilinmiyor.", baskent:"Krakov",
   ozet:"IV. Ladislav Lokietek'in taç giymesiyle fetret döneminin sona erip krallığın yeniden birleştiği dönem; devletleşme kökleri X. yüzyıla (963) uzanır. Litvanya Büyük Dükalığı ile 1386'da kişisel birlik, 1569'da Lublin Birliği ile tam birleşme (bkz. [[litvanya-buyuk-dukalik]], [[lehistan]]). (kaynak: TDV, madde: polonya)",
   kaynak:"polonya",
@@ -875,6 +881,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"napoli", ad:"Napoli Krallığı / İki Sicilya", tur:"krallik", bolge:"italya",
+  ad_donem:[{f:"1282-03-30", t:"1816-12-08", ad:"Napoli Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; 8 Aralık 1816 unvan: Treccani Enciclopedia Italiana «Sicilia» (arama özeti)"},{f:"1816-12-08", t:"1861-02-13", ad:"İki Sicilya Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; 8 Aralık 1816 unvan: Treccani Enciclopedia Italiana «Sicilia» (arama özeti)"}],
+  ad_donem_not:"Gün: Treccani iki gün verir (8 ve 22 Aralık 1816); unvan günü 8 Aralık seçildi (BEYANLI).",
   f:"1282-03-30", t:"1861-02-13", baskent:"Napoli", harita:"napoli",
   ozet:"Güney İtalya krallığı (ülke sürekliliği, birçok hanedan el değiştirdi: Anjou→Aragon→İspanya→Bourbon→Napolyon→Bourbon); Osmanlı'yla teması 1480 Otranto çıkarmasıyla sınırlı kaldı, 1861'de İtalyan birliğiyle ortadan kalktı. ⚠️ TDV `napoli` maddesi Osmanlı-Napoli diplomatik/ticarî temasına odaklanıyor; 1282 bölünmesi, 1734 Bourbon restorasyonu ve 1806-1815 Napolyon dönemi TDV'de YOK, standart akademik kaynaktan (Encyclopaedia Britannica) alındı.",
   kaynak:"napoli (TDV, 1480/1861) + standart akademik kaynak (1282/1734/1806/1815, TDV'de yok)",
@@ -1843,7 +1851,7 @@ window.DEVLETLER = [
   f:"0962-02-02", t:"1945-06-05", ic_not_t:"AVALON wwii/ger01 (Berlin Deklarasyonu): Müttefikler 'hereby assume supreme authority with respect to Germany' — 'BERLIN, GERMANY, June 5, 1945' · koşulsuz teslimin yürürlüğü 8 Mayıs 1945 (AVALON wwii/gs11). 'Nazi Almanyası' AYRI KÜNYE AÇILMADI: aynı polity (Reich) — §3.5 ② sınıfı, kronolojiyle işaretlendi", baskent:"— (seçimli) → Berlin", harita:"almanya",
   ozet:"Alman dünyasının çatı yapısı: 1806'ya dek Kutsal Roma İmparatorluğu, 1871'den sonra Prusya önderliğinde Alman İmparatorluğu; I. Dünya Savaşı'nda Osmanlı'nın müttefiki. (8 Mayıs 1945 koşulsuz teslim; 5 Haziran 1945'te Müttefikler yüce otoriteyi üstlendi — ardılı [[almanya-muttefik-isgali]]. 1933-1945 Nasyonal Sosyalist rejim bu künyenin içindedir.)",
   kaynak:"almanya — TDV İslâm Ansiklopedisi «Almanya» (https://islamansiklopedisi.org.tr/almanya) okundu: «Prusya Kralı I. Wilhelm … Alman imparatoru ilân edildi (18 Ocak 1871)»; «2 Ağustos 1914’te … gizli bir antlaşma ile Osmanlı Devleti savaşa girdi». Künye f 0962-02-02 için TDV 962 günü vermez («X. yüzyılın ortasında … (951)»): f gün kaynağı bulunamadı. Künyenin öteki alanları A11 turunda doğrulanmadı.",
-  ad_donem:[
+  ad_donem:[{f:"0962-02-02", t:"1806-08-06", ad:"Kutsal Roma-Cermen İmparatorluğu", kaynak:"TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): «Kutsal Roma-Cermen İmparatorluğu» adı; son: Neue Deutsche Biographie, «Franz II.», die römische Kaiserwürde erloschen 6.8.1806 (https://www.deutsche-biographie.de/sfz68336.html)"},
     { f:"1806-08-06", t:"1945-06-05", ad:"Almanya", kaynak:"Neue Deutsche Biographie, «Franz II.» («die römische Kaiserwürde für erloschen (6.8.1806)»), https://www.deutsche-biographie.de/sfz68336.html" }
   ], ad_donem_not:"Post-it #220 kuralı js/app.js'ten buraya taşındı. 1806 öncesi dilim yazılmadı: Emre kararı 14.10.2026 (bkz. ad_not) genel ad kalır.",
   kronoloji:[
@@ -1935,6 +1943,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"suud-ucuncu", ad:"III. Suûdî Devleti (Necid ve Hicaz Sultanlığı)", tur:"devlet", bolge:"arabistan",
+  ad_donem:[{f:"1902-01-15", t:"1921-01-01", ad:"Necid Emirliği", kaynak:"TDV İslâm Ansiklopedisi «Suudi Arabistan» (https://islamansiklopedisi.org.tr/suudi-arabistan): 15 Ocak 1902 Riyad; 1921'e dek sultan unvanı yok"},{f:"1921-01-01", t:"1926-01-01", ad:"Necid Sultanlığı", kaynak:"TDV İslâm Ansiklopedisi «Suudi Arabistan» (https://islamansiklopedisi.org.tr/suudi-arabistan): 1921 «Necid sultanı unvanını kullanmaya başladı»; yıl"},{f:"1926-01-01", t:"1932-09-18", ad:"Hicaz ve Necid Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Suudi Arabistan» (https://islamansiklopedisi.org.tr/suudi-arabistan): 1926 Hicaz kralı; yıl"}],
+  ad_donem_not:"1921 ve 1926 günleri okunmadı: yıl başı BEYANLI.",
   f:"1902-01-15", t:"1932-09-18", baskent:"Riyad", harita:"suud",
   ozet:"Abdülazîz bin Suûd'un Riyad'ı Reşîdîlerden geri almasıyla kurulan, sonradan Suûdî Arabistan Krallığı'na dönüşen devlet. Bkz. [[suud-ikinci]], [[sammar]]. 🔴 t: DÜZELTİLDİ (M-3555, 1.MURAT/Emre): künyenin KENDİ `ad:` ve bu ozet zaten 'Necid ve Hicaz Sultanlığı' unvanını taşıyor — bu unvan 1926-1932 arasının unvanıdır. t:'yi 1926'da (Hicaz Krallığı ilanı) bitirmek künyenin kendi adıyla ÇELİŞİRDİ; t: bu yüzden TAM BİRLEŞME'yi (Suûdî Arabistan Krallığı ilanı, 1932-09-18) esas alıyor.",
   kaynak:"abdulaziz-b-suud",
@@ -2092,6 +2102,8 @@ window.DEVLETLER = [
 //    atlasın sol kenarı Evfât'ın kuruluşundan önce. TDV o çağ için bir
 //    devlet adı vermiyor.
 { id:"adal", ad:"Adal Sultanlığı / Harar Emirliği", tur:"sultanlik", bolge:"dogu-afrika",
+  ad_donem:[{f:"1415-01-01", t:"1520-01-01", ad:"Adal Sultanlığı", kaynak:"TDV İslâm Ansiklopedisi «Harar» (https://islamansiklopedisi.org.tr/harar): Zeyla‘/Adel Emirliği; başşehir 926 (1520) Harar'a; yıl"},{f:"1520-01-01", t:"1887-01-06", ad:"Harar Emirliği", kaynak:"TDV İslâm Ansiklopedisi «Harar» (https://islamansiklopedisi.org.tr/harar): 1520'de Harar; 1647-1887 bağımsız emirlik; yıl"}],
+  ad_donem_not:"1577-1647 arası devlet merkezi Aussa'ya taşındı; gövde Harar adıyla bırakıldı (BEYANLI). «Sultanlık» adı: TDV «Valasma hânedanı sultanı».",
   f:"1415-01-01", t:"1887-01-06", baskent:"Zeyla → Harar", harita:"adal",
   ozet:"Osmanlı'dan top ve tüfek desteği alarak Habeşistan'ı istila eden sultanlık; ardılı Harar emirliği 1887'de Habeş'e katıldı.",
   kaynak:"harar",
@@ -5164,6 +5176,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"yugoslavya", ad:"Sırp-Hırvat-Sloven Krallığı (SHS)", tur:"krallik", bolge:"balkanlar",
+  ad_donem:[{f:"1918-12-01", t:"1929-10-03", ad:"Sırp-Hırvat-Sloven Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Yugoslavya» (https://islamansiklopedisi.org.tr/yugoslavya): 1 Aralık 1918 (1918-1929)"},{f:"1929-10-03", t:"1945-11-29", ad:"Yugoslavya Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Yugoslavya» (https://islamansiklopedisi.org.tr/yugoslavya): «3 Ekim 1929’da devletin adı Krallık Yugoslavyası … şeklinde değiştirildi»"}],
   f:"1918-12-01", t:"1945-11-29", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — krallığa son: TDV yugoslavya '29 Kasım 1943' (AVNOJ) — 1945 değil, kaynak ÇELİŞKİSİ bildirildi. 1941-04-17 teslim ve bölünme ARADA: [[hirvatistan-bagimsiz]] vb. Künye ülke sürekliliğidir (② GENİŞLET)", baskent:"Belgrad", harita:"yugoslavya",
   ozet:"Sırbistan Krallığı ile Avusturya-Macaristan'ın güney Slav topraklarının birleşmesinden doğan krallık; 1929'da \"Yugoslavya\" adını aldı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"yugoslavya",
@@ -5387,6 +5400,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"macaristan-naiplik", ad:"Macaristan (1918 Sonrası: Cumhuriyet → Naiplik)", tur:"devlet", bolge:"orta-avrupa",
+  ad_donem:[{f:"1918-11-16", t:"1920-03-01", ad:"Macaristan Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Macaristan» (https://islamansiklopedisi.org.tr/macaristan): 31 Ekim 1918 devriminin ardından halk cumhuriyeti"},{f:"1920-03-01", t:"1946-02-01", ad:"Macaristan Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Macaristan» (https://islamansiklopedisi.org.tr/macaristan): «1 Mart 1920’de Horthy kral nâibliğine getirildi»"}],
+  ad_donem_not:"1919 Sovyet Cumhuriyeti (Mart-Ağustos) ayrıca adlandırılmadı.",
   ic_not:"ANTLAŞMA-GÜNÜ KONVANSİYONU (harita karşılaştırması B, 20 Aralık 2026; CShapes 2.0 ile aynı): Trianon (1920-06-04) ile devredilen topraklar haritada antlaşma gününe dek bu künyede kalır. FİİLÎ durum farklıdır ve beyan edilir: Hırvatistan-Slavonya Sabor kararıyla 1918-10-29'da Macaristan'dan ayrıldı, SHS Krallığı 1918-12-01 (bkz. Zagreb); Slovakya'da Çek birlikleri Ocak 1919'dan işgal etti (Bratislava); Karpat Ruteni'nde Kızıl Ordu 1944-10-27'de girdi, devir antlaşması 1945-06-29 (Ungvár, Munkács; Kassa ise 1945-04-04'te Çek yazılı — kendi içinde tutarsız, BORÇ). Bu günler akademik kaynakla bu turda teyit EDİLMEDİ; konvansiyon politika kararı olarak korunur.",
   f:"1918-11-16", t:"1946-02-01", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — 1946 cumhuriyeti ölçülemedi (OH hungary vermiyor)", baskent:"Budapeşte", harita:"macaristan",
   ozet:"Avusturya-Macaristan'ın dağılmasıyla önce demokratik cumhuriyet, ardından kısa ömürlü bir Sovyet cumhuriyeti olarak kurulan, Romanya işgali sonrası kralsız bir krallığa (Horthy naipliği) dönüşen devlet (1923 sonrasında da sürdü, 1944'e dek). (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
@@ -5834,6 +5849,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"qing-hanedani", ad:"Qing Hanedanı (Mançu)", tur:"hanedanlik", bolge:"dogu-asya",
+  ad_donem:[{f:"1616-01-01", t:"1636-05-14", ad:"Geç Jin (Mançu)", kaynak:"Hummel (ed.), Eminent Chinese of the Ch'ing Period (1943), «Abahai»: 14 Mayıs 1636'da hanedan adı Ch'ing oldu (https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Abahai)"},{f:"1636-05-14", t:"1912-02-12", ad:"Qing Hanedanı (Mançu)", kaynak:"Aynı madde"}],
   f:"1616-01-01", t:"1912-02-12", kesinlik:{ f:"yil", t:"gun" }, baskent:"Hetu Ala → Mukden (Şenyang) → Pekin", harita:"qing-hanedani",
   ozet:"Mançu Nurhaci'nin 1616'da kurduğu Sonraki Jin (Hou Jin) devletinin, oğlu Hong Taiji'nin 15 Mayıs 1636'da Qing adını almasıyla sürdüğü, Ming'in yıkılışından yararlanıp Çin'e hâkim olan son imparatorluk hanedanı; Afyon Savaşları ve Batı baskısıyla zayıflayıp 1911 Devrimi'yle sona erdi. [DENETIM-CIN-MOGOL 1028: künye aşımı sınıfı «aynı polity sürüyor ⇒ künyeyi GENİŞLET»; Mukden/Liaoyang/Lüşun 1621-1636 dilimleri Sonraki Jin dönemidir; f=1616 yıl hassasiyeti, gün doğrulanamadı.]",
   kaynak:"cin--ulke · The Cambridge History of China, cilt 9 (Cambridge UP): Nurhaci 1616'da han ilan etti, devlet adı Jin (Hou Jin); 1636'da Qing",
