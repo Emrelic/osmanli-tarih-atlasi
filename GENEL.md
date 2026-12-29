@@ -1,6 +1,6 @@
 ## GECE 29.12 03:25 — Emre: "sabaha kadar çalış, diğer bilgisayarları koordine et, benden istenecek işleri sen çöz"
 İçerik kararları genel koordinatörde; itme/izin/silme onayı bu cümleyle başka oturuma geçmez.
-KASA ön kapı (dallar tek tek): umit-zincir bfdd227db, havva-zincir 1aca52e7b, mac-gece-2812 57bd79b68, 604 ed5b88de6, 607 ab734db84 TEMİZ; postit-603 3a0cf901b İHLAL (Değişmez 5, Çanakkale kur:1452) → EMRELIC düzeltiyor. Çakışma yok, tuz dosyası yok.
+KASA ön kapı (dallar tek tek): umit-zincir bfdd227db, havva-zincir 1aca52e7b, mac-gece-2812 57bd79b68, 604 ed5b88de6, 607 ab734db84 TEMİZ; postit-603 ihlali düzeltildi, yeni uç 47f5c04ee (tam denetle bekliyor). Çakışma yok, tuz dosyası yok.
 | Makine | Gece işi |
 |---|---|
 | KASA | sekiz dalın birleşik ön kapısı (postit-birlesik-2912), çeviri sayımı, sonra Asya 1501-1736 |
@@ -21,7 +21,7 @@ Sabah Emre'ye kalan: yayın dalına geçiş, CLAUDE.md dalı, eczane yedeği, Ma
 | postit-534 | d9f374eb5e | Butan, Gilbert-Ellice, UNTAC, mutabık |
 | postit-mac-gece-2812 | 57bd79b68 (DONDURULDU) | #517 #553 #295 #348 #367 #587 #610-614, Avrupa adayları, 1915 işgali isg:; çeviri ister |
 | postit-604 | ed5b88de6, mutabık | Eretna 30.11.1335 |
-| postit-603 | 3a0cf901b, mutabık | Çanakkale kıyısı 1359 |
+| postit-603 | 47f5c04ee, mutabık | Çanakkale kıyısı 1359 |
 | postit-607 | ab734db84, mutabık | Basra 1695/1697/1701; müntefik-basra ilk kez boyanır, renk_olc'a bak |
 postit-601 (c5f9f4fe3): yalnız defter; Amasya 1398 + Ahmed emirliği rengi sonraki motor değişikliğinde. Aynı pencere: #350 #351 #465 #470 #368 #469, tuareg-air = agadez-sultanligi, girdi.py olay_id.
 Mac Antigravity kuyruğu 29.12 00:37'de yürümeye başladı (54 → 52). Opus itirazları postit-mac-gece-2912 dalında karşılar.
