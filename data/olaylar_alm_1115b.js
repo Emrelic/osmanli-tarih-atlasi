@@ -9,15 +9,15 @@
 
 window.OLAYLAR_ALM1115B = [
 // ---------------- A · Lübeck ----------------
-{ taraflar: ["fransa-cumhuriyet", "lubeck-sehri"], kimlik:"m-014634","toprak":true,  t:"1810-12-01", kesinlik:"ay", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ taraflar: ["fransa-cumhuriyet", "lubeck-sehri"], kimlik:"m-014634","toprak":true,  t:"1810-12-13", kesinlik:"gun", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Lübeck",
   b:"Napolyon Lübeck'i Fransız İmparatorluğu'na kattı",
-  gun:"Aralık 1810",
+  gun:"13 Aralık 1810",
   yer:"Lübeck",
   etiket:["toprak-kayip","siyaset"],
   d:"Blücher'in Kasım 1806'da Lübeck yakınında teslim olmasının ardından şehir Fransızlarca yağmalanmış, Aralık 1810'da Napolyon şehri kendi imparatorluğuna katmıştır. Lübeck bu tarihe dek 1226'dan beri özgür imparatorluk şehriydi.",
-  ic_not_d:"Gün kaynakta yok (ay hassasiyeti). Künye lubeck-sehri kronolojisi 1811-01-01 (yıl) yazıyor; EB1911 'December 1810' dediği ve Treccani 'nel 1810' dediği için 1810-12 alındı (iki kaynak). Fransız yönetimi sırasındaki sahip kimliği atlasın Ren sol yakası kalıbıyla fransa-cumhuriyet (imparatorluk dönemi dahil) yazıldı.",
-  kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Lübeck' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/L%C3%BCbeck): \"Napoleon annexed it to his empire in December 1810\"; \"it was made a free city of the Empire by Frederick II\" (1226) · Treccani Enciclopedia on line 'Lubecca' (treccani.it/enciclopedia/lubecca/, okundu): «nel 1810 la città fu incorporata nell'Impero francese» · hassasiyet: AY" },
+  ic_not_d:"29.12.2026: gün 13 Aralık 1810 olarak bulundu (Lentz); aşağıdaki gün notu eskidir. Gün kaynakta yok (ay hassasiyeti). Künye lubeck-sehri kronolojisi 1811-01-01 (yıl) yazıyor; EB1911 'December 1810' dediği ve Treccani 'nel 1810' dediği için 1810-12 alındı (iki kaynak). Fransız yönetimi sırasındaki sahip kimliği atlasın Ren sol yakası kalıbıyla fransa-cumhuriyet (imparatorluk dönemi dahil) yazıldı.",
+  kaynak:"T. Lentz, «Les départements réunis et les gouverneurs généraux» (Fondation Napoléon, https://www.napoleon.org/histoire-des-2-empires/articles/institutions-les-departements-reunis-et-les-gouverneurs-generaux-sous-le-consulat-et-lempire/): 13 Aralık 1810 senato kararı Kuzey Almanya'yı ilhak etti · Encyclopaedia Britannica 11. basım (1911), 'Lübeck' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/L%C3%BCbeck): \"Napoleon annexed it to his empire in December 1810\"; \"it was made a free city of the Empire by Frederick II\" (1226) · Treccani Enciclopedia on line 'Lubecca' (treccani.it/enciclopedia/lubecca/, okundu): «nel 1810 la città fu incorporata nell'Impero francese» · hassasiyet: AY" },
 
 { taraflar: ["lubeck-sehri", "fransa-cumhuriyet"], kimlik:"m-014688","toprak":true,  t:"1813-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Lübeck",
@@ -50,15 +50,15 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"YALNIZ YIL teyitli. Künye bremen-sehri kronolojisi 1646-06-01 'Linz Diploması' diyor; bu gün okunamadı (verwaltungsschule.bremen.de PDF'i sıkıştırılmış akıştı, metin okunamadı) → YYYY-01-01 + yıl hassasiyeti, künye f ile aynı. Kaynaklar arasında tanıma yılı çelişkisi var: Catholic Encyclopedia 1731 (okunmadı), EB1911 1646/1720; pencere EB1911'e göre 1646'dan başlatılmıştır.",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bremen_(city), okundu): \"Bremen received the privileges of a free imperial city from the emperor Ferdinand III.\"; \"in 1666 attempted vainly to assert her claims over the city by arms\"; \"he recognized Bremen as a free city\" (1720) · hassasiyet: YIL" },
 
-{ taraflar: ["fransa-cumhuriyet", "bremen-sehri"], kimlik:"m-014611","toprak":true,  t:"1810-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ taraflar: ["fransa-cumhuriyet", "bremen-sehri"], kimlik:"m-014611","toprak":true,  t:"1810-12-13", kesinlik:"gun", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Bremen",
   b:"Bremen Fransız İmparatorluğu'na katıldı — Weser Ağızları departmanının merkezi oldu",
-  gun:"1810",
+  gun:"13 Aralık 1810",
   yer:"Bremen",
   etiket:["toprak-kayip","siyaset"],
   d:"Bremen 1806'da Fransızlarca ele geçirilmiş, 1810'dan 1813'e dek Weser Ağızları (Bouches-du-Weser) departmanının merkezi olmuştur.",
-  ic_not_d:"YALNIZ YIL teyitli (EB1911 '1810 to 1813'); künye 1811-01-01 yazıyor (yıl). Hamburg/Lübeck'te ilhak Aralık 1810 olduğundan Bremen için de 1810 yılı alındı; ay okunmadı.",
-  kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (okundu): \"In 1806 it was taken by the French\"; \"From 1810 to 1813 was the capital of the department of the Mouths of the Weser\" · hassasiyet: YIL" },
+  ic_not_d:"29.12.2026: gün 13 Aralık 1810 olarak bulundu (Lentz); aşağıdaki gün notu eskidir. YALNIZ YIL teyitli (EB1911 '1810 to 1813'); künye 1811-01-01 yazıyor (yıl). Hamburg/Lübeck'te ilhak Aralık 1810 olduğundan Bremen için de 1810 yılı alındı; ay okunmadı.",
+  kaynak:"T. Lentz, «Les départements réunis et les gouverneurs généraux» (Fondation Napoléon, https://www.napoleon.org/histoire-des-2-empires/articles/institutions-les-departements-reunis-et-les-gouverneurs-generaux-sous-le-consulat-et-lempire/): 13 Aralık 1810 senato kararı Kuzey Almanya'yı ilhak etti · Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (okundu): \"In 1806 it was taken by the French\"; \"From 1810 to 1813 was the capital of the department of the Mouths of the Weser\" · hassasiyet: YIL" },
 
 { taraflar: ["bremen-sehri", "fransa-cumhuriyet"], kimlik:"m-014689","toprak":true,  t:"1813-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Bremen",
