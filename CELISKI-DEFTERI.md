@@ -1827,3 +1827,11 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-SANA-1567 — San'a'nın Zeydîlere düşüşü: Haziran ↔ Ağustos 1567 (MAC gezi, 30.12.2026)
+
+C. Edens, "Finding Ottomans in the Great Mosque of Ṣanʿāʾ" (TTK), s.220: Safer 975-Safer 977 / Ağustos 1567-Temmuz 1569 · Ö.E. Akgül, Sabancı tezi, s.54 (H. Yavuz'a dayanarak): Ağustos 1567 · J.W. Hackett 2025 (interpopulum.org; Blackburn'e atıf): Haziran 1567. Atlas 1567-08-07 (ay hassasiyeti). Blackburn'ün kendisi okunmadı; TDV okunmadı. Durum: SÜRÜYOR.
+
+## Ç-CANBOLAT-AMCA — Canbolatoğlu Hüseyin Paşa'nın idamı: 1604 ↔ Eylül 1605 (MAC gezi, 30.12.2026)
+
+Atlas kartı `ekokuma_celali`: 1604 · A. Gül, "Kuyucu Murad Paşa" (Atatürk Ü. YL tezi, 2015): Eylül 1605. Üçüncü kaynak okunmadı. Durum: ARAŞTIRILMADI.
