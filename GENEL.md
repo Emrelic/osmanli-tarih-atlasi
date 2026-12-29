@@ -1,3 +1,8 @@
+## 29.12 03:40 KAPI TURU 1 = origin/postit-birlesik-2912 (a02625d494; 8 dal, denetle 0, cakisma yok)
+Kosu bitince ayri ayri dal DEGIL bu dal girer. KASA 6 madde x 29 dil ceviriyi ustune ekliyor. renk_olc: cakisma 9, yakin 81 (tavan 72, uyari) -> Opus motor-pencere-2912.
+KAPI TURU 2 (olculmedi): postit-havva-gece-2912, postit-umit-gece-2912 (kaynak dogrulamasi suruyor), postit-emrelic-gece-2912, postit-mac-gece-2912.
+Antigravity kotasi 29.12 ~05:25'te yenilenir.
+
 ## GECE 29.12 03:25 — Emre: "sabaha kadar çalış, diğer bilgisayarları koordine et, benden istenecek işleri sen çöz"
 İçerik kararları genel koordinatörde; itme/izin/silme onayı bu cümleyle başka oturuma geçmez.
 KASA ön kapı (dallar tek tek): umit-zincir bfdd227db, havva-zincir 1aca52e7b, mac-gece-2812 57bd79b68, 604 ed5b88de6, 607 ab734db84 TEMİZ; postit-603 ihlali düzeltildi, yeni uç 47f5c04ee (tam denetle bekliyor). Çakışma yok, tuz dosyası yok.
