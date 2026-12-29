@@ -900,8 +900,8 @@ window.YERLESIMLER_AMERIKA = [
 // k gerekçesi: Yeni Fransa'nın başkenti k:2, Montreal büyük merkez k:1
 
 { ad:"New Orleans", tur:"sehir", lat:29.9511, lon:-90.0715, g:2, k:2, kur:"1718-01-01",
-  s:[{f:"1718-01-01",t:"1763-11-03",d:"fransa"},
-     {f:"1763-11-03",t:"1803-04-30",d:"ispanya"},
+  s:[{f:"1718-01-01",t:"1762-11-03",d:"fransa"},
+     {f:"1762-11-03",t:"1803-04-30",d:"ispanya",kaynak:"Fontainebleau 3 Kasım 1762: Neidenbach, «Treaty of Fontainebleau», 64 Parishes (LEH), https://64parishes.org/entry/the-treaty-of-fontainebleau — ırmağın batısı + New Orleans İspanya'ya (gizli). Gün hukukî devir günüdür; fiilî devir geç: ilk İspanyol vali Ulloa 1766, O'Reilly 1769 (aynı madde)."},
      {f:"1803-04-30",t:"1803-12-20",d:"ispanya"},
      {f:"1803-12-20",t:"2000-12-31",d:"abd"}] },
 // kaynak: Eccles (1998); kesin kuruluş GÜNÜ tartışmalı (Richard Campanella, nola.com) — YYYY-01-01.
