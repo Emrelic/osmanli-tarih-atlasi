@@ -15,17 +15,17 @@ window.EKOKUMA_ROMALILIK_2912 = [
   kesinlik:"tartismali",
   kaynak:"(1) Panagiotis Theodoropoulos, «Did the Byzantines call themselves Byzantines?», Byzantine and Modern Greek Studies 45/1 (2021), s. 25-41, DOI 10.1017/byz.2020.28 · (2) Mathieu Couderc, «The Origin of Byzantine Studies» (A.-M. Cheny, Le cercle des byzantinistes, 2024, tanıtımı), La Vie des Idées, https://laviedesidees.fr/The-Origin-of-Byzantine-Studies",
   yayin_adayi:true,
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Wolf'un külliyatı için yaygın verilen 1557 yılı okunan metinlerde geçmedi; karta yazılmadı. Du Cange de okunan metinde yok." },
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Theodoropoulos: açık tam metin PDF'i, giriş ve ilgili bölümler okundu (tamamı değil). La Vie des Idées: tanıtım yazısının tam sayfası; Cheny'nin kitabı okunmadı. Wolf için yaygın verilen 1557 yılı okunan metinlerde geçmedi, karta yazılmadı." },
 
 { id:"rom2912-halk-romali", tur:"kavram",
   baslik:"Onlar kendilerine ne diyordu?",
   olay:["0212-01-01|Constitutio Antoniniana"],
-  kisa:"Romalıydılar: devletleri «Romanía», hükümdarları «Romalıların basileus'u» idi.",
-  metin:"212'de Caracalla, imparatorluktaki yurttaş olmayan özgür sakinlere Roma yurttaşlığı verdi: «Romalı» artık yalnız Roma şehrinden olmak demek değildi. Anthony Kaldellis'in yazdığına göre sonradan «Bizanslı» denen insanlar kendilerine Romalı (Rhomaioi), devletlerine Romanía, başkentlerine Yeni Roma, hükümdarlarına Romalıların basileus'u diyordu. «Byzantios» ise onlar için yalnız Konstantinopolis'te oturanı anlatan, şehrin eski adından gelen arkaik bir sözdü.",
+  kisa:"Romalı diyorlardı: devlet ve seçkinler yüzyıllar boyunca kendini Romalı saydı.",
+  metin:"212'de Caracalla, imparatorluktaki yurttaş olmayan özgür sakinlere Roma yurttaşlığı verdi: «Romalı» artık yalnız Roma şehrinden olmak demek değildi. P. Theodoropoulos'un yazdığına göre, sonradan «Bizanslı» denen devletin ve seçkinlerinin kendini Romalı saydığında tarihçiler birleşir. «Byzantios» ise metinlerde neredeyse hep Konstantinopolis'le bağlantılıdır: I. Iustinianos'un bir yasası şehrin halkını bu adla, Roma şehrinin halkını «Romaios» diye ayırır. 968'de saray, imparatorunu «evrensel Romalılar imparatoru» diye savunuyordu.",
   kesinlik:"kesin",
-  kaynak:"(1) A. Kaldellis, Hellenism in Byzantium, «The world a city: Romans of the East» bölümünün yayınevi özeti (Cambridge University Press), https://www.cambridge.org/core/books/abs/hellenism-in-byzantium/world-a-city-romans-of-the-east/5148D49F7A4C57CA40229C320674E51A · (2) Treccani, Enciclopedia Italiana, «Caracalla» (L'editto di Caracalla), https://www.treccani.it/enciclopedia/caracalla_(Enciclopedia-Italiana)/",
+  kaynak:"(1) Panagiotis Theodoropoulos, «Did the Byzantines call themselves Byzantines?», Byzantine and Modern Greek Studies 45/1 (2021), s. 25-41, DOI 10.1017/byz.2020.28 · (2) Treccani, Enciclopedia Italiana, «Caracalla» (L'editto di Caracalla), https://www.treccani.it/enciclopedia/caracalla_(Enciclopedia-Italiana)/ · (3) Liudprand of Cremona, Relatio de legatione Constantinopolitana, https://sourcebooks.fordham.edu/source/liudprand1.asp",
   yayin_adayi:true,
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Kaldellis bölümünün tamamı değil, yayınevi sayfasındaki yazar özeti okundu." },
+  ic_not:"Theodoropoulos: yayıncının açık tam metin PDF'i; giriş ve ilgili bölümler okundu, makalenin tamamı değil. Kaldellis'in yalnız yayınevi özeti okunduğu için dayanak olmaktan çıkarıldı («Romanía», «Yeni Roma» karttan kaldırıldı)." },
 
 { id:"rom2912-476-alametler", tur:"sebep-sonuc",
   baslik:"476'da imparatorluk alametleri İstanbul'a gitti",
@@ -43,9 +43,9 @@ window.EKOKUMA_ROMALILIK_2912 = [
   kisa:"800'de Batı'da yeniden bir imparator taç giydi; doğuda ise Roma imparatorluğu zaten sürüyordu.",
   metin:"Papa III. Leo 25 Aralık 800'de Charlemagne'a imparatorluk tacı giydirdi; bu gün Kutsal Roma İmparatorluğu'nun simgesel başlangıcı sayılır. 962'de I. Otto ile bu imparatorluk toprakça İtalya ve Almanya'ya dayandı. Unvan tartışmasının bir belgesi 871 tarihli mektuptur: Frank imparatoru II. Louis, Konstantinopolis'in sorguladığı imparatorluk unvanını I. Basileios'a karşı savunur. Mektubun gerçekten gönderilip gönderilmediği kesin değildir; bir vakayinameye geçmiş taslak olabilir.",
   kesinlik:"tartismali",
-  kaynak:"(1) Treccani, «Sacro Romano Impero», https://www.treccani.it/enciclopedia/sacro-romano-impero/ · (2) Studia Ceranea'da 871 mektubu üzerine makale (Łódź Üniversitesi), https://czasopisma.uni.lodz.pl/sceranea/article/download/16383/21359/50480",
+  kaynak:"(1) Treccani, «Sacro Romano Impero», https://www.treccani.it/enciclopedia/sacro-romano-impero/ · (2) Marcin Böhm, «The Role of the Byzantine Navy in the Actions of Emperor Louis II of Italy against Bari in 866–871. Louis II's Letter of 871 to Emperor Basil I», Studia Ceranea 13 (2023), s. 13-27, DOI 10.18778/2084-140X.13.23",
   yayin_adayi:true,
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Łódź makalesinin yazar adı indirilen metinden çıkarılamadı." },
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Böhm: açık tam metin PDF'i; özet ve giriş okundu, makalenin tamamı değil. Yazar ve künye derginin makale sayfasından." },
 
 { id:"rom2912-liutprand-968", tur:"tartisma",
   baslik:"968: «Yunanların imparatoru» demek hakaretti",
@@ -71,11 +71,11 @@ window.EKOKUMA_ROMALILIK_2912 = [
   baslik:"Osmanlı sultanı da mı «Roma imparatoru»ydu?",
   olay:["1606-11-11|Zitvatorok Antlaşması"],
   kisa:"Osmanlılar da Habsburglar da kendilerini Roma mirasının temsilcisi saydı.",
-  metin:"Fatih Gürcan'ın makalesine göre Osmanlılar Roma İmparatorluğu'nun son başkenti İstanbul'u yönetim merkezi yapmış ve Roma coğrafyasının önemli bir bölümünü almıştı. Kutsal Roma imparatoru unvanını taşıyan Habsburglar da aynı mirasa sahip çıkıyordu. Bu yüzden iki taraf için «kayzer», «Sezar», «Roma imparatoru» gibi unvanlar yalnız süs değildi: 16. yüzyılda başlayan rekabette diplomasinin önemli bir konusu oldu.",
+  metin:"Fatih Gürcan'a göre Osmanlılar Roma'nın son başkenti İstanbul'u merkez yapıp Roma coğrafyasının önemli bir bölümünü alınca Roma unvanlarını da kullandılar: Fatih Sultan Mehmed «Kayser-i Rûm» unvanını benimsedi. Kutsal Roma imparatoru unvanlı Habsburglar aynı mirasa sahip çıkıyordu. 16. yüzyılda başlayan rekabette unvanlar diplomasinin önemli konusu oldu; 1606 Zitvatorok Antlaşması'nda Osmanlılar II. Rudolf için «imparator» sözünü kullandı. Gürcan, bunun sanıldığı gibi bir güç kaybı işareti olmadığını savunur.",
   kesinlik:"tartismali",
   kaynak:"Fatih Gürcan, «The Image of the Kaiser in the Ottoman-Austrian Rivalry and the Treaty of Zsitvatorok», Mavi Atlas 9/2 (2021), s. 182-190, DOI 10.18795/gumusmaviatlas.1000591",
   yayin_adayi:true,
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Makalenin İngilizce özeti okundu; Türkçe gövde metni PDF'ten sağlıklı çıkmadı. «Kayser-i Rûm», «Rûm» sözcüğü ve Rum Selçukluları için okunmuş kaynak yok: borç." },
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). Makalenin tam metni (s. 182-190) PDF sayfalarından okundu (29.12.2026)." },
 
 { id:"rom2912-akademik-tartisma", tur:"tartisma",
   baslik:"Tarihçiler «Bizans» demeyi bırakmalı mı?",
@@ -85,6 +85,6 @@ window.EKOKUMA_ROMALILIK_2912 = [
   kesinlik:"tartismali",
   kaynak:"(1) Leonora Neville, Sailing Away from Byzantium Toward East Roman History, Cambridge University Press 2025 (giriş bölümü), DOI 10.1017/9781009595582 · (2) Michael Decker, «Cameron, Byzantine Matters», The Medieval Review 15.08.07, https://scholarworks.iu.edu/journals/index.php/tmr/article/download/19592/25689 · (3) Theodoropoulos, BMGS 45/1 (2021)",
   yayin_adayi:true,
-  ic_not:"Cameron'ın kitabı okunmadı, tanıtım yazısı okundu; karta «Decker'ın tanıtımına göre» diye yazıldı." }
+  ic_not:"Neville: yayınevinin açık verdiği giriş bölümü parçası (kitap metni, özet değil); kitabın tamamı okunmadı. Theodoropoulos: açık tam metin PDF'i, giriş ve ilgili bölümler. Cameron'ın kitabı okunmadı; Decker'ın tanıtım yazısının tam metninden ilgili cümleler okundu, karta «Decker'ın tanıtımına göre» diye yazıldı." }
 
 ];
