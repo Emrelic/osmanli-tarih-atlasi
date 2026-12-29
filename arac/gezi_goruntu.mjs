@@ -1,0 +1,58 @@
+// GEZİ GÖRÜNTÜSÜ — sıradaki Osmanlı maddelerinin haritasını başsız Chrome'la çeker (30 Aralık 2026).
+//
+//   node arac/gezi_goruntu.mjs <baş gün> <bitiş gün> <adet> <çıktı klasörü> [site]
+//
+// Sırayı `gezi_madde.js sirada osmanli` verir; site maddeye kendi tıklamasıyla (`olayaGit`) gider, kamera sitenindir.
+// Madde başına bir JPG (<sıra>.jpg; üstünde anahtar ve başlık yazılı) ve liste.txt (anahtar, başlık, detay, kamera).
+// Görüntüye BAKAN okuyucudur; bu betik `bakti` yazmaz. Kendi Chrome'unu açar ve yalnız onu kapatır.
+// Çıkış: 0 tamam · 1 yanlış kullanım · 2 ölçülemedi · 3 madde kalmadı.
+import { spawn, spawnSync } from "node:child_process";
+import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+const [, , bas, bit, adet, cikti, SITE = "https://kronoatlas.com/"] = process.argv;
+if (!cikti) { console.error("kullanım: gezi_goruntu.mjs <baş> <bitiş> <adet> <klasör> [site]"); process.exit(1); }
+const r = spawnSync(process.execPath, [join(dirname(fileURLToPath(import.meta.url)), "gezi_madde.js"), "sirada", "osmanli", adet, bas, bit], { encoding: "utf8", maxBuffer: 1 << 26 });
+if (r.status) { console.error(r.stdout + r.stderr); process.exit(r.status); }
+const L = [...r.stdout.matchAll(/^(\S+#\d+) · (.*)\n  (.*)\n  \S*\?madde=([A-Z0-9_]+):(\S+?):(\d+)&/gm)].map(m => ({ k: m[1], b: m[2], d: m[3], dizi: m[4], t: m[5], n: +m[6] }));
+if (!L.length) { console.error("ÖLÇÜLEMEDİ: liste okunamadı"); process.exit(2); }
+mkdirSync(cikti, { recursive: true });
+const CHROME = [process.env.CHROME, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe"].find(x => x && existsSync(x));
+if (!CHROME) { console.error("ÖLÇÜLEMEDİ: Chrome yok"); process.exit(2); }
+const bekle = ms => new Promise(r => setTimeout(r, ms)), port = 9400 + process.pid % 500, prof = mkdtempSync(join(tmpdir(), "gezi-"));
+const ch = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, "--no-first-run", "--mute-audio", "--enable-gpu",
+  ...(process.platform === "darwin" ? ["--use-angle=metal"] : []), "about:blank"], { stdio: "ignore" });
+const bitir = async kod => { ch.kill(); await bekle(800); try { rmSync(prof, { recursive: true, force: true }); } catch {} process.exit(kod); };
+let ws;
+for (let i = 0; i < 60 && !ws; i++) { await bekle(250); try { ws = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(t => t.type === "page")?.webSocketDebuggerUrl; } catch {} }
+if (!ws) { console.error("ÖLÇÜLEMEDİ: Chrome bağlanmadı"); await bitir(2); }
+const s = new WebSocket(ws); await new Promise(r => s.onopen = r);
+let id = 0; const bek = new Map();
+s.onmessage = m => { const d = JSON.parse(m.data); if (d.id) { bek.get(d.id)?.(d.result ?? d.error); bek.delete(d.id); } };
+const c = (method, params = {}) => new Promise(r => { const n = ++id; bek.set(n, r); s.send(JSON.stringify({ id: n, method, params })); });
+const js = async e => { const r = await c("Runtime.evaluate", { expression: e, returnByValue: true, awaitPromise: true }); return r?.exceptionDetails ? "HATA " + (r.exceptionDetails.exception?.description || "").slice(0, 160) : r?.result?.value; };
+await c("Page.enable"); await c("Runtime.enable");
+await c("Emulation.setDeviceMetricsOverride", { width: 1200, height: 760, deviceScaleFactor: 1, mobile: false });
+await c("Page.navigate", { url: SITE });
+for (let i = 0; i < 90; i++) { await bekle(1000); if (await js("typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA") === true) break; }
+await bekle(6000);
+console.log("koşu", await js("KOSU_DAMGA.no"), "· madde", L.length);
+await js(`(()=>{const e=document.createElement('div');e.id='gz-yazi';e.style.cssText='position:fixed;left:0;top:0;z-index:2147483647;background:#fff;color:#000;font:bold 15px sans-serif;padding:3px 6px;max-width:760px';document.body.appendChild(e);})()`);
+const satir = [];
+for (let i = 0; i < L.length; i++) {
+  const m = L[i];
+  const z = await js(`(async()=>{const o=(window[${JSON.stringify(m.dizi)}]||[]).filter(x=>x&&x.t===${JSON.stringify(m.t)})[${m.n}];if(!o)return'MADDE YOK';
+    const once=harita.getCenter().toArray()+'';olayaGit(o.gi==null?Object.assign({},o,{gi:gunIdx(o.t)}):o,false,true);await new Promise(r=>setTimeout(r,1500));
+    for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
+    document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
+    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':'');})()`);
+  const g = await c("Page.captureScreenshot", { format: "jpeg", quality: 70, clip: { x: 0, y: 0, width: 780, height: 760, scale: 0.8 } });
+  const ad = String(i + 1).padStart(3, "0") + ".jpg";
+  if (g?.data) writeFileSync(join(cikti, ad), Buffer.from(g.data, "base64"));
+  satir.push(`${ad} | ${m.k} | ${z} | ${m.b} | ${m.d.slice(0, 260)}`);
+}
+writeFileSync(join(cikti, "liste.txt"), satir.join("\n") + "\n");
+console.log("tamam", satir.length, "→", cikti);
+await bitir(0);
