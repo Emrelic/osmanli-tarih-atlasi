@@ -3104,7 +3104,7 @@ BOYALAR = {
     # ↑ Anadolu kümesi (bkz. `candar` üstündeki blok) · ton kayması  0,6°
     "burhaneddin":("Kadı Burhâneddin Devleti","#155412"),
     # post-it #601: Hacı Şadgeldi ve oğlu Ahmed
-    "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#8e24aa"),
+    "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#d87836"),
     "artuklu":    ("Artukoğulları",           "#18cca2"),
     # ═══════════════════════════════════════════════════════════════════
     # TOPLU TUR — 26 renk, 53 çift, 8 Ağustos 2026 (RENK 2)
