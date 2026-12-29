@@ -2979,3 +2979,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 ## #636 — Kotur 1794-1849 (açık soru, HAVVA 29.12)
 
 - **B-HAVVA-1229-636** · Atlas Kotur’u 1794-1849 Kaçar gösteriyor. Derviş Paşa lâyihasına dayanan anlatıda (Uluerler 2015, `post-it #162` notu; Türk-Yiğit, ASEAD) yer 1824/5 ya da 1830-31’e kadar Van’a bağlı Mahmudî’nindir; bu Osmanlı tarafının iddiasıdır, İran tersini söyler. Geçiş yılı için tarafsız ikinci kaynak **denenmedi**. Ayrıca 1878-07-13 antlaşma günüdür; fiilî devir günü **bulunamadı** (1883 sonunda tamamlanmamıştı).
+
+## #627 — 1856-57 Kaçar işgali yazıldı, günler yaklaşık (HAVVA 29.12)
+
+- **B-HAVVA-1229-627b** · Giriş günü Iranica (Calmard) yalnız “Ekim 1856 sonu” diyor; boşaltma günü akademik kaynakta **bulunamadı** (Standish 1966 **okunmadı**). Bitiş 1857-05-02 antlaşma onayıdır. 1857-1863 Herat Emirliği dilimi motor penceresini bekliyor (değişmedi).
