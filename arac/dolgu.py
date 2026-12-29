@@ -2327,12 +2327,18 @@ def dayama_ozeti():
 KBK = os.environ.get("MOTOR_DOLGU_KBK") == "1"
 KBK_GUN = os.environ.get("MOTOR_DOLGU_KBK_GUN", "1884-01-01")
 KBK_CINS = "kapali-bosluk"
+# İSTİSNA — GRÖNLAND: ana adanın boş kısmı KBK ile BOYANMAZ. Çöl kuralı ① belgeli egemenlik ister;
+# Danimarka'nın 1914'te adanın BÜTÜNÜ üzerindeki egemenliğini gösteren belge OKUNMADI (borç B-MP-4).
+# Belge okununca bu satır kaldırılır (ya da belge günüyle sınırlanır). Nokta, adayı kara maskesinde
+# tanımaya yarar; gövde ve olağan (403 km) dolgu etkilenmez.
+KBK_ISTISNA_ADA = {"Grönland": (-42.0, 72.0)}
 KBK_BOYUN = 0.01             # derece: bundan (×2) dar yarık iki boşluğu tek boşluk yapmaz
 if KBK:
     CINSLER = CINSLER + (KBK_CINS,)
 _KBK_BOS = None
 _KBK_EZBER = {}
-_KBK_SAYAC = {"kesit": 0, "parca": 0, "km2": 0.0, "engelli_n": 0, "cok_komsulu_n": 0, "hata": 0}
+_KBK_SAYAC = {"kesit": 0, "parca": 0, "km2": 0.0, "engelli_n": 0, "cok_komsulu_n": 0,
+              "istisna_n": 0, "hata": 0}
 
 
 def _kbk_bos_noktalar(ag):
@@ -2365,6 +2371,7 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
     # tek parçalara ayır: yoksa her küçük ada, değdiği devletin bütün gövdesini birleştirir (kesit 46 sn)
     dolu = [(k, q) for k, g in dolu for q in _parcalar(g)]
     agac, e_agac = STRtree([g for _k, g in dolu]), (STRtree(eng) if eng else None)
+    istisna = list(shapely.points(list(KBK_ISTISNA_ADA.values())))
     out = []
     for ada in _parcalar(kara):
         if _km2(ada) < ESIK_KM2:
@@ -2372,6 +2379,9 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
         ix = [int(q) for q in agac.query(ada, predicate="intersects")]
         if not ix:
             continue                                   # hiçbir devletin değmediği ada: komşu yok
+        if any(ada.covers(q) for q in istisna):
+            _KBK_SAYAC["istisna_n"] += 1
+            continue
         b = _poli(ada.difference(unary_union([dolu[q][1] for q in ix])))
         for c in _parcalar(_poli(b.buffer(-KBK_BOYUN))):
             if _km2(c) < ESIK_KM2:
