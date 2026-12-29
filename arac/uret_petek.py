@@ -8687,6 +8687,39 @@ def _gun_sahipleri(a):
     return kim
 
 
+# ═══ 🆕 KIRINTI-2912 (B-MP-1 · post-it #465/#470) — yerleşimsiz kopuk küçük parça gövdeden silinir ═══
+# Kural ve koşullar: arac/kirinti.py. Önbellekten SONRA uygulanır (gövde anahtarı değişmez).
+# VARSAYILAN KAPALI: MOTOR_KIRINTI=1 açar; tavan MOTOR_KIRINTI_KM2 (500). `himaye_govdeleri` ve ufuk
+# bantları kapsam dışı. Bilinen sınır: dönem ortasında KOMŞU değişirse ölçü dönemin ilk günündedir.
+KIRINTI = os.environ.get("MOTOR_KIRINTI") == "1"
+KIRINTI_KM2 = float(os.environ.get("MOTOR_KIRINTI_KM2", "500") or "500")
+_KIRINTI_LISTE = {}                 # (devlet, dönem başı) → silinen parçalar (Ⓑ komşuya verir)
+if KIRINTI:
+    import kirinti as _kirinti
+    shapely.prepare(KARA)
+
+
+def _kirinti_suz(did, aktif, a, g):
+    """(`g` − yerleşimsiz kopuk küçük parçalar, silinen parçalar) — bkz. arac/kirinti.py."""
+    if g is None or g.is_empty:
+        return g, []
+    sil = []
+
+    def _komsular(kutu):
+        kim, pe = _gun_sahipleri(a), petek_epok(a)
+        x0, y0, x1, y1 = kutu.bounds
+        m = 5.0                        # `_komsu_toprak_cikar` ile aynı pay
+        return [pe[j] for j in map(int, _TUM_AGAC.query(box(x0 - m, y0 - m, x1 + m, y1 + m)))
+                if j not in aktif and kim.get(j, did) != did
+                and pe[j] is not None and not pe[j].is_empty]
+    try:
+        return _kirinti.suz(g, [noktalar[j] for j in sorted(aktif)], _komsular, KARA,
+                            KIRINTI_KM2, sil), sil
+    except Exception as e:             # süzgeç bir düzeltmedir: patlarsa gövde OLDUĞU GİBİ kalır, koşu sürer
+        print(f"  ⚠️ KIRINTI: {did} {a} süzülemedi ({type(e).__name__}: {str(e)[:80]})")
+        return g, []
+
+
 def _komsu_toprak_cikar(did, aktif, a, g, bant=None):
     """`g`den, `a` gününde başka sahibi olan yerleşimlerin peteğini çıkarır.
     `bant` (UFUK-BANT-1117): komşu peteği o ufuk bütçesinin epok listesinden alınır."""
@@ -9015,6 +9048,9 @@ def _yabanci_devlet_faz1(_arg):
         _gk = _komsu_toprak_cikar(did, aktif, a, _mp_geo(_mp))
         if SINIR_KISIT:                # 🆕 MOTOR-SINIR-KISIT-1015 (tanım yukarıda)
             _gk = _sinir_kisit_uygula(did, aktif, a, _gk)
+        _kr = []
+        if KIRINTI:                    # 🆕 KIRINTI-2912
+            _gk, _kr = _kirinti_suz(did, aktif, a, _gk)
         if _gk.is_empty:
             tani.append((_sure, _kesilen, _tamamen))
             continue
@@ -9042,6 +9078,8 @@ def _yabanci_devlet_faz1(_arg):
         ham.append({"f": a, "t": b, "mp": _mp, "c": _c}
                    if not _BANT_HAM else
                    {"f": a, "t": b, "mp": _mp, "c": _c, "ak": sorted(aktif)})
+        if _kr:
+            ham[-1]["kr"] = _kr
         # ⚠️ Alan HER gövde için hesaplanıyor: uzama sonradan olduğu için "bu
         # dönem kesiti kapsıyor mu" sorusu yaratılış anında cevaplanamaz.
         tani.append((_sure, _kesilen, _tamamen))
@@ -9073,6 +9111,8 @@ if _SUREC_YOLU:
                         _MOTOR_IZI)).encode("utf-8"))
         if SINIR_KISIT:                # 🆕 MOTOR-SINIR-KISIT-1015: kısıtsız DEVAM sonucu karışmasın
             _h.update(repr(("SINIR_KISIT", SINIR_KISIT_KM, sorted(_SK_IZ.items()))).encode("utf-8"))
+        if KIRINTI:                    # 🆕 KIRINTI-2912: bayraksız DEVAM sonucu karışmasın
+            _h.update(repr(("KIRINTI", KIRINTI_KM2)).encode("utf-8"))
         if KOMSU_KUR_BOL:              # 🆕 MOTOR-KOMSU-KUR-BOL-1016: bayraksız DEVAM sonucu karışmasın
             _h.update(repr(("KOMSU_KUR_BOL", _kkb_kip, _kkb_pay,
                             sorted(_KKB_NOKTA_GUN.items()))).encode("utf-8"))
@@ -9192,6 +9232,8 @@ if _SUREC_YOLU:
                         "g": havuza(h["mp"], DEV_HALKA, DEV_HALKA_IX,
                                     DEV_PARCA, DEV_PARCA_IX),
                         "c": h["c"]})
+            if "kr" in h:
+                _KIRINTI_LISTE[(did, h["f"])] = h["kr"]
             if _BANT_HAM and "ak" in h:      # Ⓑ (iş parçacığı yolu)
                 _BANT_AKTIF.append((did, h["f"], h["t"], h["ak"]))
         if dnm:
@@ -9299,6 +9341,10 @@ elif os.environ.get("MOTOR_PARALEL_KAPALI") == "1":
             g = _komsu_toprak_cikar(did, aktif, a, _mp_geo(mp_koord(g)))
             if SINIR_KISIT:            # 🆕 MOTOR-SINIR-KISIT-1015 — paralel yolla AYNI
                 g = _sinir_kisit_uygula(did, aktif, a, g)
+            if KIRINTI:                # 🆕 KIRINTI-2912 — paralel yolla AYNI
+                g, _kr = _kirinti_suz(did, aktif, a, g)
+                if _kr:
+                    _KIRINTI_LISTE[(did, a)] = _kr
             if g.is_empty or not mp_koord(g):
                 sayac("yabancı gövde geometrisi", time.time() - _t_gv)
                 continue
@@ -9420,6 +9466,8 @@ else:
                             "g": havuza(h["mp"], DEV_HALKA, DEV_HALKA_IX,
                                         DEV_PARCA, DEV_PARCA_IX),
                             "c": h["c"]})
+                if "kr" in h:
+                    _KIRINTI_LISTE[(did, h["f"])] = h["kr"]
                 if _BANT_HAM and "ak" in h:  # Ⓑ (süreç işçisi yolu)
                     _BANT_AKTIF.append((did, h["f"], h["t"], h["ak"]))
             if dnm:
@@ -9846,6 +9894,14 @@ for i in range(len(tarihler) - 1):
             _OSM_KOMSU_SAYAC["kesilen_birim2"] += _o_kes
             if _o_kes > _OSM_KOMSU_SAYAC["en_buyuk"][0]:
                 _OSM_KOMSU_SAYAC["en_buyuk"] = (_o_kes, a)
+    if KIRINTI and g is not None:      # 🆕 KIRINTI-2912 — iki katman BİRLİKTE ölçülür, silinen ikisinden düşer
+        _ki_b = poligonal(unary_union([x for x in (g, gt) if x is not None and not x.is_empty]))
+        _ki_s, _kr = _kirinti_suz("OSMANLI", aktif, a, _ki_b)
+        if _kr:
+            _KIRINTI_LISTE[("OSMANLI", a)] = _kr
+            _ki_f = unary_union(_kr)
+            g = poligonal(g.difference(_ki_f))
+            gt = poligonal(gt.difference(_ki_f)) if gt is not None else None
     kaplam = unary_union([g, gt]) if gt is not None else g
     x0, y0, x1, y1 = kaplam.bounds
     # Geometri gönderilmez; yalnızca aktif petek indeksleri (delta) ve özetler.
@@ -10620,6 +10676,17 @@ if os.environ.get("MOTOR_B_DOLGU") == "1":
                 if _p.get("g"):
                     _b_ar.append((_p["f"], _p["t"], _d["id"],
                                   _bdolgu._coz(_p["g"], DEV_HALKA, DEV_PARCA)))
+        if KIRINTI:                    # 🆕 KIRINTI-2912: silinen parçalar kendi dönemleriyle Ⓑ'ye gider
+            _ki_t = {("OSMANLI", _r["f"]): _r["t"] for _r in donemler}
+            _ki_t.update({(_d["id"], _p["f"]): _p["t"] for _d in DEVLET_KAYIT for _p in _d["dnm"]})
+            _ki_n = 0
+            for _ki_k in sorted(_KIRINTI_LISTE):
+                if _ki_k in _ki_t:
+                    _ki_n += len(_KIRINTI_LISTE[_ki_k])
+                    _b_ar.append((_ki_k[1], _ki_t[_ki_k], _bdolgu.KIRINTI_KIM,
+                                  MultiPolygon(_KIRINTI_LISTE[_ki_k])))
+            print(f"  🧹 KIRINTI: {len(_KIRINTI_LISTE):,} gövde-dönemden {_ki_n:,} parça silindi "
+                  f"(tavan {KIRINTI_KM2:g} km²) → Ⓑ komşuya verecek")
         _b_n, _b_boy, _b_cins, _b_sn = _bdolgu.kosudan(
             _b_ar, KARA, os.path.join(KOK, "data", "dolgu.js"),
             kesit_sinir=int(os.environ.get("MOTOR_DOLGU_KESIT", "0") or "0"),

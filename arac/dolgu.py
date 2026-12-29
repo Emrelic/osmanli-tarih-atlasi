@@ -2406,9 +2406,66 @@ def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
     return out
 
 
+# ── KIRINTI-2912 (B-MP-1): A gövdesinden silinen kırıntı (arac/kirinti.py) `aralıklar`da KIRINTI_KIM adıyla
+# gelir. Gövde SAYILMAZ; her kesitte o gün en uzun temaslı komşuya verilir. Kırıntı yoksa (MOTOR_KIRINTI
+# kapalı) bu yol hiç çalışmaz.
+KIRINTI_KIM = "__KIRINTI__"
+KIRINTI_CINS = "kirinti"
+KIRINTI_PAY = 0.004          # derece: seyreltmenin bıraktığı kılcal yarık bu payla kapanır
+if os.environ.get("MOTOR_KIRINTI") == "1":
+    CINSLER = CINSLER + (KIRINTI_CINS,)
+_KIRINTI_SAYAC = {"verilen": 0, "km2": 0.0, "komsusuz": 0, "hata": 0}
+
+
+def _kirinti_dolgu(kirintilar, govdeler, parcalar, kara):
+    """[{"kim", "cins": "kirinti", "g"}] — kırıntının boş kalan yeri, en uzun temaslı komşunun."""
+    dolu = [(x[0], x[1]) for x in govdeler if x[1] is not None and not x[1].is_empty]
+    dolu += [(p["kim"], p["g"]) for p in parcalar]
+    dolu = [(k, q) for k, g in dolu for q in _parcalar(g)]
+    if not dolu:
+        return []
+    agac, out = STRtree([g for _k, g in dolu]), []
+    bekleyen = [q for kr in kirintilar for q in _parcalar(kr)]
+    while bekleyen:                       # yalnız başka kırıntıya değen kırıntı, o devredilince sırasını alır
+        kalan = []
+        for q in bekleyen:
+            cev = q.buffer(0.035)           # kirinti.CEVRE'den (0,03) geniş: silinen her parçanın komşusu bulunur
+            yer = [(k, _poli(shapely.clip_by_rect(g, *cev.bounds)))
+                   for k, g in (dolu[int(i)] for i in agac.query(cev, predicate="intersects"))]
+            yer += [(o["kim"], o["g"]) for o in out if o["g"].intersects(cev)]
+            temas = {}
+            for k, g in yer:
+                temas[k] = temas.get(k, 0.0) + g.intersection(cev).area
+            if not temas:
+                kalan.append(q)
+                continue
+            bos = q.buffer(KIRINTI_PAY).difference(unary_union([g for _k, g in yer]))
+            if kara is not None:
+                bos = bos.intersection(_poli(shapely.clip_by_rect(kara, *cev.bounds)))
+            for b in _parcalar(_poli(bos)):
+                if _km2(b) >= 0.1:
+                    out.append({"kim": min(temas, key=lambda k: (-temas[k], k)), "cins": KIRINTI_CINS, "g": b})
+                    _KIRINTI_SAYAC["verilen"] += 1
+                    _KIRINTI_SAYAC["km2"] += _km2(b)
+        if len(kalan) == len(bekleyen):
+            _KIRINTI_SAYAC["komsusuz"] += len(kalan)
+            break
+        bekleyen = kalan
+    return out
+
+
 def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
-    """`_kesit_dolgu_dayamali` + (bayrakla) kapalı boşluk."""
+    """`_kesit_dolgu_dayamali` + (bayrakla) kırıntının devri + (bayrakla) kapalı boşluk."""
+    kirintilar = [x[1] for x in govdeler if x[0] == KIRINTI_KIM]
+    if kirintilar:
+        govdeler = [x for x in govdeler if x[0] != KIRINTI_KIM]
     parcalar, rapor = _kesit_dolgu_dayamali(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
+    if kirintilar:
+        try:
+            parcalar = list(parcalar) + _kirinti_dolgu(kirintilar, govdeler, parcalar, kara)
+        except Exception as e:
+            _KIRINTI_SAYAC["hata"] += 1
+            _hata("kirinti", "-", e)
     if not KBK:
         return parcalar, rapor
     try:
@@ -2957,6 +3014,8 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
                       "kesit": len(tarihler)})
     if DAYAMA:
         print("  " + dayama_ozeti(), flush=True)
+    if KIRINTI_CINS in CINSLER:
+        print("  🧹 KIRINTI devri: %s" % _KIRINTI_SAYAC, flush=True)
     if KBK:
         print("  🧭 KAPALI BOŞLUK: %s" % _KBK_SAYAC, flush=True)
     return len(kayitlar), boy, cins_sayac, time.time() - t0
