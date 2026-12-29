@@ -1772,3 +1772,9 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - **1361 sonrası:** Derin, Milel ve Nihal 21/1 (2024), s.123: Truva ve Edremit taraflarındaki sahil kesimi.
 - İki makale de Uzunçarşılı'ya dayanır: TEK kaynak sayılır. Uzunçarşılı okunmadı.
 - **Durum:** TDV bekliyor (`karesiogullari`, `edremit`, `balikesir`); veri DEĞİŞMEDİ. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
+
+### Ç-SARUHAN-SON (post-it #624, 29.12.2026)
+
+| Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Araştırma durumu | Karar |
+|---|---|---|---|---|---|---|
+| 29.12.2026 | EMRELIC | Saruhanoğulları Manisa kolunun sonu | TDV saruhanogullari (F. Emecen - M. B. Tanman, c.36 s.170-173) · H. Acun, DergiPark article-file/1984026, s.1 · yerleşim kaydındaki beyanın andığı üç akademik kaynak (bu oturumda okunmadı) | TDV: 1411 sonrası, 1415 öncesi (814/1411 sikkesi) · Acun: 1410 | SÜRÜYOR — 1410'u veren ikinci bağımsız akademik kaynağın metni okunmalı | Veri değişmedi (harita 1410'da boşluğa geçiyor) |

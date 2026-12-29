@@ -390,4 +390,27 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"Kaynaklar yalnız yıl veriyor. Göksun, Elbistan ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihtedir.",
   kaynak:"R1: DergiPark article-file/183340, s.4 ve s.8 (R. Yinanç 1989: 9-10; Sümer 1970: 103 atfıyla) · R2: DergiPark article-file/1778218, s.2 (Gökhan 2011: 89 atfıyla)" },
 
+// #624: Ramazanoğlu ve Teke kırılmalarının maddeleri
+{ kimlik:"m-624002","toprak":true,  bolge:3, t:"1352-02-18",
+  b:"Ramazan Bey Memlüklere bağlı Türkmen emirliğine atandı",
+  tur:"kurulus",
+  onem:2, dunya:1, kapsam:"dis",
+  etiket:["beylik","konu-siyasi","konu-hanedan"],
+  yer:"Adana, Tarsus",
+  yer_id:"Adana",
+  kisiler:"Ramazan Bey",
+  d:"İsyana katılan Karaca Bey Türkmen emirliğinden azledilince bu göreve Ramazan Bey getirildi; Ramazanoğulları Beyliği'nin başlangıcı sayılır. Ramazan Bey öldükten sonra 1354'te emirlik oğluna verildi.",
+  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; hicrî 753 ∩ 1352 → ilk gün 1352-02-18 (#624). Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana ve Tarsus'un bu günden gösterilmesi beyanlı yaklaşıklıktır.",
+  kaynak:"ramazanogullari" },
+{ kimlik:"m-624003","toprak":true,  bolge:3, t:"1321-01-01",
+  b:"Antalya yöresi Hamîdoğullarının Teke kolunda",
+  tur:"siyaset",
+  onem:2, dunya:1, kapsam:"dis",
+  etiket:["beylik","konu-siyasi","konu-hanedan"],
+  yer:"Antalya, Finike, Kaş, Elmalı",
+  yer_id:"Antalya",
+  d:"Hamîdoğullarının Antalya'yı alan kolu Tekeoğulları adıyla ayrı yönetildi. Kolun kesin başlangıç yılı bilinmiyor: Antalya'nın alınışı 1308 ile 1319 arasına konur, 1321'de yörede Hamîdoğlu Türkmenleri anılır.",
+  ic_not_d:"TDV tekeogullari (S. Kofoğlu, c.40 s.348-350): başlık 1321-1423; 1321 Ebü'l-Fidâ'nın Antalya-Konya arasında Hamîdoğlu Türkmenlerini bildirdiği yıldır, kuruluş olayı değildir; zapt 1308-1319 (719, İstanoz kitabesi) arasında. Atlas geçişi 1321'de gösterir (BEYANLI YAKLAŞIKLIK).",
+  kaynak:"tekeogullari" },
+
 ];

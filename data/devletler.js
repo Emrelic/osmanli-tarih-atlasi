@@ -520,11 +520,11 @@ window.DEVLETLER = [
   ]
 },
 { id:"ramazanoglu", ad:"Ramazanoğulları", tur:"beylik", bolge:"anadolu",
-  f:"1352-01-01", t:"1608-01-01", baskent:"Adana", harita:"ramazanoglu",
+  f:"1352-02-18", t:"1608-01-01", baskent:"Adana", harita:"ramazanoglu",
   ozet:"Çukurova'da Memlûk tâbiliğinde kurulan beylik (hanedan ömrü); 1352'de Ramazan Bey'in atanmasıyla doğdu, Osmanlı vasalı olarak sürdü, TDV'nin aktardığı bir rivayete göre 1608'de Pîr Mansûr'un beyliği bırakmasıyla sona erdi.",
   kaynak:"ramazanogullari",
   kronoloji:[
-    { kimlik:"m-023969", odak_yer:["Adana"], t:"1352-01-01", tur:"kurulus", b:"Ramazan Bey tarafından Memlûk tâbiliğinde kuruldu" },
+    { kimlik:"m-023969", odak_yer:["Adana"], t:"1352-02-18", tur:"kurulus", b:"Ramazan Bey tarafından Memlûk tâbiliğinde kuruldu" },
     { kimlik:"m-023984", odak_yer:["Adana"], t:"1354-01-01", tur:"hukumdar", b:"Ramazan Bey'in ölümünün ardından oğlu Memlûk Sultanı tarafından emirlikte onaylandı.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynakta Cemâziyelevvel 755 / Haziran 1354)", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «babasına olduğu gibi dirlikle birlikte Türkmenler’in emirliği verilmiştir ... (Cemâziyelevvel 755 / Haziran 1354)» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
     { kimlik:"m-024105", odak_yer:["Adana"], t:"1379-01-01", tur:"savas", b:"Türkmenler Belen'de Memlûk ordusunu yenip komutan Timurbay'ı esir aldı (780/1379).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «Belen’i (Bâbülmelik) tutup Memlük ordusunu ağır bir yenilgiye uğrattılar, Timurbay’ı da esir aldılar (780/1379)» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
     { kimlik:"m-024392", odak_yer:["Tarsus"], t:"1415-01-01", tur:"toprak-kazanc", b:"Ahmed Bey, yedi ay süren kuşatmanın ardından Tarsus'u Karamanoğulları'ndan aldı ve Memlûk Sultanı Şeyh adına hutbe okuttu (818/1415).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «818’de (1415) yedi ay kuşatmadan sonra Tarsus’u Karamanoğlu’nun elinden alarak» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
