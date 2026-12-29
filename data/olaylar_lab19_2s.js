@@ -830,9 +830,9 @@ window.OLAYLAR_LAB19_2S_P6 = [
   gun:"30 Mayıs 1841",
   yer:"Muaskar (Mascara)",
   kisiler:"Bugeaud, Abdülkādir",
-  d:"Mareşal Bugeaud komutasındaki Fransız ordusu 1841 seferinde Takdemt'in ardından 30 Mayıs'ta Muaskar'a girdi; Abdülkādir şehri ciddi biçimde savunmaya çalışmadı.",
+  d:"Mareşal Bugeaud komutasındaki Fransız ordusu 1841 seferinde Takdemt'in ardından 30 Mayıs'ta Muaskar'a girdi; Abdülkādir şehri ciddi biçimde savunmaya çalışmadı. Darphanesi, barut imalâthanesi ve tahıl ambarlarıyla Muaskar, Emîr'in devletinin gerçek başkentiydi; Abdülkādir bundan sonra sabit bir merkez tutmaktan vazgeçip ordusunu 'smala' denen göçer kampa çevirdi.",
   ic_not_d:"LAB19 (19 Kasım 2026): gün Rousset'nin neşrinde açık («L'armée y arriva le 30 mai»); sayfada yıl yazmaz, 1841 bölüm bağlamından (Bugeaud'nun 1841 seferi, Takdemt'ten sonra) alınmıştır. TDV'de 'Muaskar' maddesi yok. Archive.org tam metni ajan okudu, sayfa görüntüsü ayrıca teyit edilmedi; ikinci bağımsız akademik kaynak aranmadı, 'çift teyit' yazılmaz. Atlas yerleşim kırılması aynı günde (Muaskar abdulkadir→fransa-cumhuriyet 1841-05-30).",
-  kaynak:"Camille Rousset, La Conquête de l'Algérie 1841-1857, t. I, Paris, Plon, 1889, s. 35 (archive.org/stream/laconqutedelal01rous/laconqutedelal01rous_djvu.txt): «Il ne tenta pas plus sérieusement de défendre Mascara qu'il n'avait défendu Takdemt. L'armée y arriva le 30 mai.» · hassasiyet: GÜN" },
+  kaynak:"Camille Rousset, La Conquête de l'Algérie 1841-1857, t. I, Paris, Plon, 1889, s. 35 (archive.org/stream/laconqutedelal01rous/laconqutedelal01rous_djvu.txt): «Il ne tenta pas plus sérieusement de défendre Mascara qu'il n'avait défendu Takdemt. L'armée y arriva le 30 mai.» · hassasiyet: GÜN · Başkent anlatısı: TDV «Cezayir» (kaldırılan yıllık kopya m-015329'dan)" },
 
 { taraflar: ["magrave-fas"], kimlik:"m-004434","toprak":true,  t:"1037-01-01",
   kesinlik:"yil",

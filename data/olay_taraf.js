@@ -2300,7 +2300,6 @@ window.OLAY_TARAF = {
  "1832-11-22|Emîr Abdülkādir'in devletinin kuruluşu — batı Cezayir'de direnişin merkezîleşmesi": ["abdulkadir","cezayir-fransiz"],
  "1839-01-01|Nueva Helvetia kuruldu — Meksika, Sacramento vadisini iskâna açtı": ["meksika"],
  "1840-10-08|Hawaii'nin ilk yazılı anayasası ilan edildi": ["hawaii-kralligi"],
- "1841-01-01|Muaskar'ın (Mascara) Fransız işgali — Abdülkādir'in başkentinin kaybı": ["cezayir-fransiz","abdulkadir"],
  "1843-01-01|Şelif vadisi ve Tenes'in işgali — Orléansville'in kurulması": ["cezayir-fransiz","abdulkadir"],
  "1843-06-12|Sîdî Bel Abbès müstahkem kampının kurulması": ["cezayir-fransiz","abdulkadir"],
  "1844-01-01|Nedrûme ve Fas sınır kuşağının Fransız denetimine geçişi": ["cezayir-fransiz","fas","abdulkadir"],
