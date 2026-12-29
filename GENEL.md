@@ -1,3 +1,8 @@
+# 30.12.2026 02:32 DAL CAKISMALARI (merge-tree, defterler haric)
+emrelic x postit-mac: yerlesimler.js, yerlesimler_avrupa.js | emrelic x teyit-kunye: ayni iki dosya | gezi-c x gezi-iran-coz (ve iran2): yerlesimler.js | iran2 x kuzey: iki gezi araci | bit-yasayan x gezi-b: yerlesimler_odak_yedek_1023.js, yerlesimler_once1281_yt_ortadogu.js | teyit-kunye x teyit-mac/teyit-avrupa: kronoloji_italya.js | gezi-d x emrelic: ajan cozuyor.
+Oteki ciftler temiz. Aksam itmesinden sonra tek elden birlestirme dali: birlesik-3012 (Mac).
+Is bolumu: EMRELIC 1850ye varinca Ispanya + Portekiz; KASA 1923e varinca Ingiltere/Fransa.
+
 # 30.12.2026 02:25 TDV BEKLEYENLER
 TDV HAVVA da robot dogrulamasi gosterdi (~40 istekten sonra); asilmaz, bu gece istek yok, baska makineden dolasilmaz. Okunacak listeler: teyit-kunye-3012 denetim/TDV-GEREKEN-3012.md (23), bit-yasayan-3012 denetim/TDV-GEREKEN-BIT-3012.md, sonrakiler TDV-GEREKEN-*.md. Emre isterse sayfayi kendi acar.
 motor-pencere-3012 (7a468e191) yalniz Mac te yerel; itme izni Opus ekraninda Emre bekliyor.
