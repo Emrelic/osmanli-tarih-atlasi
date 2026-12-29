@@ -1,20 +1,17 @@
-﻿# EMRELIC raporu — 29.12.2026 sabah — gezi
+﻿# EMRELIC raporu — 29.12.2026 sabah — 2. parça (Suriye-Filistin-Irak 1281-1517)
 
 ## Yapılan (origin'de; main'e itilen yok)
-- Kapı listesinde: postit-603 47f5c04ee · postit-604 ed5b88de6 · postit-607 ab734db84.
-- postit-emrelic-gece-2912 (uç 170804008; postit-603 içine birleştirildi): m-603001 metni · #619 Konya maddesi · #622 İmereti 1804 · #624 Dulkadir 1337, Ramazanoğlu 1352, Teke 1321, Tarsus 1360 (Memlük).
-- #487 #524: veri main'de, Antigravity mutabık, koşu bekliyor.
-- Antigravity: #619 ve #622 mutabık; #624 son küçük ek yapıldı, kapanış denetimi sürüyor.
+- Donmuş: postit-emrelic-gece-2912 170804008 (postit-603 içinde).
+- postit-emrelic-2912 (170804008'den): #626 Sis 1375 → Nisan 1375 (ay; iki akademik makale), Antigravity mutabık, koşu bekliyor.
+- Bağdat'ın Karakoyunlu'ya geçişi: yıl 1411 (TDV karakoyunlular + iki makale); devlet kaydı 1410 → 1411; çelişki defterinde Ç-BAGDAT-1411. Gün (29.04.1411) yazılmadı.
 
 ## Açık
-- #621 Megrelya: akademik kaynak okunamadı, veri değişmedi (borç).
-- #601: motor rengi bekliyor.
-- Ilgın 1350-1366 sahibi bulunamadı (Konya'ya bağlı, beyanlı, borç). Tarsus'un 15. yüzyıl araları işlenmedi (borç). Saruhan 1410 / 1411-1415 çelişki defterinde.
-- 1381 (Kadı Burhâneddin): postit-mac-gece-2812 main'e inince yeniden karşılaştırılacak.
-- Gürcistan, Şirvan, Dağıstan 1501-1801: bakıldı, fark yok. Karabağ 1805 / Şirvan 1806 Rus tâbiliği haritada gösterilmiyor (kayıtta beyanlı).
+- Aday (not sınırı dolu, borçta): Hama 1310-1342 Eyyûbî emirliği haritada yok.
+- olaylar_ek11 Timur metni hâlâ "1410" diyor; dosya postit-havva-zincir'de değişiyor, o dal inince düzeltilecek.
+- #621, #601, 1381 (mac-gece-2812 inince).
 
 ## Emre'den beklenen
 - Yok.
 
 ## Ölçülemeyen
-- denetle koşulmadı (yazma makinesi).
+- denetle koşulmadı. Tarama yalnız yerleşim kırılmaları ile kronoloji dosyalarını eşleştirdi; yer adı geçmeyen maddeler elle sınanmadı.
