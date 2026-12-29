@@ -394,7 +394,7 @@ window.OLAYLAR_EK10 = [
   yer:"Stralsund", yer_id:"Stralsund",
   d:"Stralsund komutanlık binasında İsveç bayrağı indirilip Prusya bayrağı çekildi; Stralsund, Greifswald ve Wolgast Prusya’ya geçti, İsveç’in Pomeranya’daki yaklaşık iki yüzyıllık egemenliği sona erdi.",
   ic_not:"Devrin antlaşma temeli: Prusya-İsveç, 7 Haziran 1815.",
-  kaynak:"Historische Kommission für Pommern, 2015 konferans duyurusu (hiko-pommern.de/wp-content/uploads/2015/08/Tagungsflyer-final.pdf): «am 23. Oktober 1815 … die schwedische Fahne eingeholt und die preußische gehisst»", yer_kon:[54.309,13.082] },
+  kaynak:"M. Ressel, «Swedish Pomeranian Shipping in the Revolutionary Age (1776–1815)», Forum Navale 68 (2012), s. 65-103 (sjohistoriskasamfundet.se/wp-content/uploads/2017/08/fn68_a02.pdf): «On 23 October 1815, Sweden lost its last remaining conquest of the Thirty Years War»", yer_kon:[54.309,13.082] },
 
 { taraflar:["osmanli","avusturya"], kimlik:"m-950111","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-08-05", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Avusturya-Macaristan Mostar’a girdi",
@@ -440,7 +440,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Nâfiz Paşa, Midhat Paşa",
   d:"Basra'dan yola çıkan sefer kuvveti körfez kıyısında karaya çıkarak Katîf, Demmam ve çevredeki kaleleri aldı. Nâfiz Paşa 7 Haziran'da Katîf kalesinin ele geçirildiğini Bağdat'a bildirdi.",
   ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, telgrafın günüdür; kalenin alınış günü daha erken olabilir.",
-  kaynak:"Z. Kurşun, «Basra Körfezinde Osmanlı-İngiliz Çekişmesi…», Belleten 63/236 (1999)", duygu:["🎉"], yer_kon:[26.56,50.0] },
+  kaynak:"Z. Kurşun, «Basra Körfezi’nde Bir Arap Aşireti: Acman Urbanı (1820-1913)», Belleten 63/236 (1999), s. 135-137 (belleten.gov.tr/tam-metin-pdf/2498/tur)", duygu:["🎉"], yer_kon:[26.56,50.0] },
 
 { taraflar: ["osmanli"], kimlik:"m-950105","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-07-15", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Lahsâ'da Osmanlı hâkimiyetinin yeniden kurulması: Hüfûf",
@@ -448,7 +448,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Nâfiz Paşa, Midhat Paşa",
   d:"Katîf'ten Haziran sonunda iç kesime yürüyen Osmanlı kuvvetleri, ciddi bir direnişle karşılaşmadan Lahsâ'nın merkezi Hüfûf'a ve bütün bölgeye hâkim oldu; Hüfûf camisinde cuma hutbesi padişah adına okundu.",
   ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, Nâfiz Paşa'nın telgrafının günüdür.",
-  kaynak:"Z. Kurşun, «Basra Körfezinde Osmanlı-İngiliz Çekişmesi…», Belleten 63/236 (1999)", duygu:["🎉"], yer_kon:[25.38,49.59] },
+  kaynak:"Z. Kurşun, «Basra Körfezi’nde Bir Arap Aşireti: Acman Urbanı (1820-1913)», Belleten 63/236 (1999), s. 135-137 (belleten.gov.tr/tam-metin-pdf/2498/tur)", duygu:["🎉"], yer_kon:[25.38,49.59] },
 
 { taraflar: ["osmanli"], kimlik:"m-950103","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1898-06-06", k:"kayip", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   b:"Teselya'nın tahliyesinin tamamlanması",
