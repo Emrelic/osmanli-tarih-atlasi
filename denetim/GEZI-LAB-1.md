@@ -1,0 +1,32 @@
+# Gezi LAB 1: İberya 1281-1800 (LAB, 29.12.2026)
+
+Dal `worktree-gezi-lab-2912` (taban origin/main). Ölçüm LAB'da, girdi.yukle ile. `denetle` koşmadı (Mac'te koşu sürüyor; LAB belleği dar: 7,9 GB'ın 0,6 GB'ı boş). Yalnız `node --check` ve hedefli zincir okuması yapıldı.
+Kaynaklar LAB Chrome'undan okundu; TDV bu makinenin betik isteğine 403 verdi (`arac/tdv_oku.py`, kimlik değiştirilmedi).
+GitHub token'ı 401 verdiği için not AÇILMADI; aşağıdaki "Aday" satırları token yenilenince `not_ac.py --kim LAB` ile açılacak.
+
+## Ölçülen ana bulgu
+
+1400-06-01'de İberya kutusunda (36-43,9 K, 9,6 B - 3,4 D) 79 canlı nokta var (7'si kutunun güneyindeki Zeyyânî Mağribi); Granada'da yalnız 8. Endülüs'ün iç kesiminde 24 kayıt `bit:"1281-01-01"` ile kapanıyor. Dosya başlığına göre bu, "motor penceresinde canlı DEĞİL" anlamına geliyor; yerin ortadan kalktığını söylemiyor. Bu kayıtlar 1281 öncesi için açılmış, 1281 sonrası hiç araştırılmamış. Sonuç: Granada-Kastilya sınırı haritada birkaç noktayla çiziliyor.
+
+## Yapılan (commit e8aeb8bc2)
+
+| Yer | Önce | Sonra | Kaynak |
+|---|---|---|---|
+| Entekīre (Antequera) | nokta yok (m-009229 haritada karşılıksız) | granada 1281 → kastilya 1410 (yıl) → ispanya 1479-01-19 | Treccani EI «Antequera»: Eylül 1410 · TDV «Gırnata»: 1410 |
+| Écija (İsticce) | bit 1281 | kastilya 1281 → ispanya 1479-01-19 | Treccani EI «Ecija»: 1265 (kral adı çelişkili, beyanlı) |
+| Arjona (Arcûne) | bit 1281 | kastilya 1281 → ispanya 1479-01-19 | TDV «Kastilya», «Endülüs»: 1246 |
+
+## Aday (not açılacak, kaynak okunacak)
+
+| No | Yer | Yıl | Hata | Bilinen kaynak / eksik |
+|---|---|---|---|---|
+| L1 | Almuñécar (Münekkeb) | 1281-1489 | bit 1281: Nasrî deniz üssü (TDV «Nasrîler») haritada yok | Teslim günü (Aralık 1489) için kaynak okunmadı; TDV ve Treccani'de gün yok |
+| L2 | Niebla (Leble) | 1281-1800 | bit 1281 | Kastilya fethi (1262) için kaynak okunmadı; Treccani maddesi yok |
+| L3 | Entekīre m-009229 | 1410 | Madde 1410-01-01; Treccani ve RAH (maddenin kendi notu) "Eylül 1410" diyor | Madde ve kırılma birlikte 1410-09-01'e (ay) taşınabilir; paket yenileme ister |
+| L4 | Cebelitarık m-009838 | 1462 | Madde 1462-01-01, zincir 1462-08-20 (Mac listesi, bölüm 5) | Madde günü zincirin kaynağıyla hizalanmalı |
+| L5 | Tarifa (Tarîf) | 1292 | Nokta yok; m-007782 haritada karşılıksız | TDV «Nasrîler» olayı anar, gün yok |
+| L6 | Ronda | 1281-1485 | Kaynak yalnız Britannica 1911 (KISMİ DESTEK) | TDV'de «Runde» maddesi yok; RAH ya da hakemli kaynak gerekli |
+| L7 | Ainsa | 1400 | `__BOSLUK__` (Aragon içinde) | Okunmadı |
+| L8 | Endülüs'te kalan 21 bit-1281 kaydı | 1281+ | Aynı sınıf | Tek tek: yer o devirde var mı, sahibi kim |
+
+Mac'in GEZI-AVRUPA-1 listesindeki İtalya ve Sardinya maddeleri (m-008105, m-008113, m-008138, m-007746, m-009364, m-009438, m-009163, m-010487, m-010623, m-010126, m-013202) bu turda okunmadı; Mac'in düzelttikleri (Como, Benevento) yeniden açılmaz.
