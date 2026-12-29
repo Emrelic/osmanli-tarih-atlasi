@@ -1105,10 +1105,10 @@ function _dPc(islem, girdiler) {
   }
 }
 // Gövde birleştirme/kesme birbirine değmeyen KÜMELERLE yapılır (kutu kesişimi).
-// Bir küme düşerse (çok sayıda kıl payı parça: "Unable to find segment", post-it
-// #267 Slovakya; "Unable to complete output ring", post-it #360 İngiltere) sırayla:
-// kaba yuvarlama (~10 m, ~100 m), sonra parçaları İKİYE BÖLME (her adımda kaba,
-// olmazsa ham). Yalnız hata veren tek parça atlanır. Gövde hiç yazılamazsa veren
+// Her küme ÖNCE kaba yuvarlamayla (~10 m, ~100 m), olmazsa ham girdiyle denenir
+// (düşme sebebi çok sayıda kıl payı parça: "Unable to find segment", post-it #267
+// Slovakya; "Unable to complete output ring", post-it #360 İngiltere); ikisi de
+// düşerse parçalar İKİYE BÖLÜNÜR. Yalnız hata veren tek parça atlanır. Gövde hiç yazılamazsa veren
 // taraf kesilmiş, alan taraf eski kalır = haritada DELİK ve ÇİFT BOYA. Parça parça
 // (tek tek) gitmek büyük gövdede dakikalar sürüyor (MAC 18.12.2026: 85 ms/parça).
 var _D_YEDEK_MS = 20000;   // gövde+işlem başına ikiye bölme tavanı (yield'ler sayılmaz)
@@ -1121,7 +1121,7 @@ function _dPcKaba(islem, girdiler) {
   }
   return null;
 }
-// İkiye bölme adımı: kaba, olmazsa ham; hiçbiri olmazsa null.
+// Bir adım: kaba, olmazsa ham; hiçbiri olmazsa null.
 function _dPcSira(islem, girdiler) {
   var r = _dPcKaba(islem, girdiler);
   if (r) return r;
@@ -1158,7 +1158,9 @@ function _dKumele(islem, govde, parcalar) {
 function* _dPcDayanikli(islem, govde, parcalar) {
   // Asıl yol da KÜMELERLE (post-it #360): parçalar yalnız değdikleri poligonlarla
   // işlenir, değmeyen poligon olduğu gibi geçer. Bütün gövdeyi tek çağrıda
-  // işlemek hem yavaş hem düşmeye yatkındı. SÜRE ÖLÇÜLMEDİ.
+  // işlemek düşmeye yatkındı. Her adım önce KABA yuvarlamayla: düşen ham deneme
+  // pahalı (1914-03-07, aynı sayfa: ham önce birleştirme 60 sn, kaba önce 37 sn,
+  // alan farkı en çok 41 km²; eski yöntem 14 sn ama 16 gövdeyi yazmıyordu).
   var K = _dKumele(islem, govde, parcalar);
   if (!K.n) return govde;
   var cikti = K.uzak.slice(), atlanan = 0, uygulanan = 0, harcanan = 0;
@@ -1166,10 +1168,7 @@ function* _dPcDayanikli(islem, govde, parcalar) {
   for (var c = 0; c < K.kumeler.length; c++) {
     var g = K.kumeler[c].g, ps = K.kumeler[c].p, r = null;
     if (!g.length && ps.length === 1) r = [ps[0]];
-    else {
-      try { r = _dPc(islem, arg(g, ps)); }
-      catch (e1) { r = _dPcKaba(islem, arg(g, ps)); }
-    }
+    else r = _dPcSira(islem, arg(g, ps));
     if (r) { uygulanan += ps.length; cikti = cikti.concat(r); yield; continue; }
     // İkiye bölme: parçalar boylama sıralanır ki yarıların kutusu dar kalsın.
     ps = ps.slice().sort(function (a, b) { return _dKutu([a])[0] - _dKutu([b])[0]; });
