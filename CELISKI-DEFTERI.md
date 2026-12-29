@@ -1845,3 +1845,14 @@ banlığının düşüşünden sonra Bihać Osmanlılara karşı başlıca dayan
 TDV «Berka»: bölge Mısır'ın Osmanlılar tarafından fethinden sonra o idareye bağlandı · TDV «Bingazi»: Berka 1551
 Trablusgarp seferi sırasında Osmanlı hâkimiyetine girdi. Atlas 1551-08-15 (Bingazi, Derne, Merc boşluk). İkinci akademik
 kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle de sınanmalı. Durum: ARAŞTIRILMADI.
+
+## Ç-TEYITK-1 — Künye madde günleri (teyit-kunye-3012, 30.12.2026)
+
+Atlas günü değiştirilmedi; hakem sonucu yok. Durum: TEYİTSİZ.
+
+- Vasco da Gama Kalikut (m-024842): Treccani EI 18 Mayıs 1498 · Hrvatska enciklopedija 20 Mayıs 1498 · atlas 1 Mayıs (ay temsilî).
+- Malakka (m-024943): encyclopedia.com «Albuquerque» Temmuz 1511 · NLB (yalnız arama özeti) Ağustos 1511 · atlas 24 Ağustos.
+- Gimri (m-027296): CyberLeninka folklor makalesi «10 Ekim 1832» (takvim belirsiz) · atlas 29 Ekim (O.S. 17 Ekim).
+- Bakü (m-026849): CyberLeninka «3 October 1806» (büyük olasılıkla eski takvim = 15 Ekim Gregoryen) · atlas 3 Ekim.
+- Alaş (m-028958): e-history.kz kurultay 5-12 Aralık (eski) = en geç 25 Aralık · atlas 26 Aralık (13 Aralık eski).
+- İkinci Paylaşım (m-026558): zpe.gov.pl 23 Ocak 1793 (atlasla aynı) · encyclopedia.com 4 Ocak 1793.
