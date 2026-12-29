@@ -1,6 +1,7 @@
 /* ÇEVİRİ ko · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ko","olay",{
+"OLAYLAR_ORTACAG_ORTADOGU:1310-10-03:0":{"b": ["역사가 아불피다가 맘루크 술탄에 의해 하마 총독에 임명되었다(주마다 알우라 8일 710).", "8dbf5f8f"], "d": ["역사가 아불피다가 맘루크 술탄에 의해 하마 총독에 임명되었다(주마다 알우라 8일 710).", "8dbf5f8f"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1312-08-30:0":{"b": ["아불피다가 '알말리크 앗살리흐' 칭호로 하마 말리크가 되었다(라비 알아키르 25일 712).", "e03a1512"], "d": ["아불피다가 '알말리크 앗살리흐' 칭호로 하마 말리크가 되었다(라비 알아키르 25일 712).", "e03a1512"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1320-02-28:0":{"b": ["아불피다가 술탄 칭호를 얻었다(무하람 17일 720).", "8ae22f37"], "d": ["아불피다가 술탄 칭호를 얻었다(무하람 17일 720).", "8ae22f37"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1331-01-01:0":{"b": ["아불피다가 죽었다(732/1331); 하마 베이국은 아들 알아프달 무함마드에게 넘어갔다.", "496b786e"], "d": ["아불피다가 죽었다(732/1331); 하마 베이국은 아들 알아프달 무함마드에게 넘어갔다.", "496b786e"]},

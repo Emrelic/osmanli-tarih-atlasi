@@ -272,7 +272,7 @@ Ceviri.ekle("ku","devlet",{
 "birlesik-iyon-adalari":["Dewleta Yekbûyî ya Giravên Îyonî", "15ff2023"],
 "birom-plato":["Gelên Platoya Josê (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Qraliyeta Bîtînyayê", "05b2b494"],
-"bizans":["Împeratoriya Bîzans (Romaya Rojhilat)", "9e364812"],
+"bizans":["Împaratoriya Romê (Bîzans)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Eksarxiya Bîzansî ya Afrîkayê", "0692ae13"],
 "bizans-katepanlik-italya":["Katepaniya Bîzansî ya Îtalyayê", "083429c8"],
 "bobastro":["Bobastro (Mîrnişîniya Îbn Hefsûn)", "a5824f6f"],

@@ -27,6 +27,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
+| Ç-MAC-2912-1 | 29.12 | MAC Opus post-it (#379, #325) | 1932'de Kotur ve Bacirge toprak değişiminin yönü | IBS 28 (1964) s. 5-6 · İstanbul Protokolü 17.11.1913 md. I · Tahran İtilafnamesi 23.1.1932 md. 1 (As makalesi s. 246-249) · Iranica Boundaries v (OKUNMADI, yalnız arama özeti) | IBS 28: ikisi de İran lehine ↔ Kotur'da antlaşma metinleri Türkiye lehine (Haratil, Çillik, Panamerik 1913'te İran'da, bugün Türkiye'de) ↔ Iranica özeti: ikisi de Türkiye lehine | Kotur: 1880 (Hertslet IV, s. 2973-2976), 1913 ve 1932 metinleri aynı yönü gösteriyor (değişim Türkiye lehine). Bacirge AÇIK: Iranica maddesi okunmalı | |
 | Ç-HAVVA-2312-1 | 23.12 | HAVVA 23 ARALIK (mukerrer-madde-havva-1223, çift no 64) | Fuzhou 947 → Wuyue: önceki sahip | iki atlas maddesi (kaynakları dalda OZET.md) | önceki sahip Weiwu ↔ Güney Tang | ARAŞTIRILMADI | |
 | Ç-HAVVA-2312-2 | 23.12 | HAVVA 23 ARALIK (çift no 74) | Dilmaçoğulları / Bitlis iktâsı günü | iki atlas maddesi | 118 gün ara | ARAŞTIRILMADI | |
 | Ç-HAVVA-2312-3 | 23.12 | HAVVA 23 ARALIK (çift no 79) | Malatya 1124 | iki atlas maddesi | 13 Haziran ↔ 10 Aralık | ARAŞTIRILMADI | |
@@ -1810,3 +1811,19 @@ TDV «eyyubiler» 1342 (yalnız yıl). Th. Bauer, Mamlūk Studies Review 12.1 (2
 
 M. Kapanadze (Kutaisi 2005) s.3 · R. Metreveli, Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110 — krallığın bölünmesi 1490'da tanındı (antlaşmalar 1491-1492). Haritada Kartli 1484 ve Kaheti 1492 yerine üçü de 1490.
 Açık kalan: Kaheti'nin fiilî ayrılığını 1465-1466'ya koyan anlatı (Metreveli 2021 s.110; C. Toumanoff, Traditio 7, 1951, dn.102, kısmen okundu) — hukukî tanınma yılı esas alındı. Encyclopaedia Iranica «KARTLI» 1484 der (sayfa okunamadı, 403).
+
+## Ç-1243-FILIBE — Filibe'nin 1235/1230 ve 1261 sonrası sahibi (#646, MAC 29.12.2026) — AÇIK
+
+Enciclopedia Italiana «Filippopoli»: 1208-1235 Latin, 1235'ten Bulgar, 1261 dolayından 1344'e dek Bizans (İznik), 1344 Bulgar. Atlasın 1281-1372 bulgar-carligi dilimi bununla çelişir. Latin dukalığının sonunu 1230'a koyan akademik kaynak okunmadı. 1235 ve 1261 yazıldı; 1261-1281 beyanlı boşluk; 1281 sonrasına dokunulmadı. İkinci bağımsız kaynak aranacak.
+
+## Ç-1243-RESULAYN — Hârezmliler'in Re'sülayn yenilgisi: 5 / 6 Nisan 1241 / 1240 (#643, MAC 29.12.2026) — AÇIK
+
+Ünal 2025 s.739: 21 Ramazân 638 / 5 Nisan 1241. Paydaş-Narin 2022 s.48: 6 Nisan 1241. Gül, Belleten 257 (2006): 1240. Hicrî günü veren Ünal'ın günü yazıldı (Harran, Rakka, Akçakale, Suruç; ALT SINIR).
+- [ ] C-KASA-ANI (29.12.2026): Ani'nin Curmagun kuvvetlerince alınışı 1236 (Büyükçınar 2018, Mxit'ar Ayrivanetsi'ye dayanarak, dergipark 614787) · 1239 (Özmenli 2021, Dashdondog 2011 s.58'e dayanarak, dergipark 1984658). Atlas: 1239 (hakem araştırması yapılmadı).
+## Ç-RUSYA-IMPARATOR-1721 — unvan günü: 20 ↔ 22 Ekim 1721 (Jülyen) (ülke adı 2912) — 22 Ekim
+
+Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi · S. Dixon, The Modernisation of Russia 1676-1825 (Cambridge UP): Imperator unvanı 22 Ekim şükran ayininde. Atlas 22 Ekim = 2 Kasım Gregoryen. Üçüncü akademik kaynak günüyle okunmadı.
+
+## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
+
+Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.

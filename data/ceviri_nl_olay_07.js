@@ -1,6 +1,8 @@
 /* ÇEVİRİ nl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("nl","olay",{
+"OLAYLAR_P0057:1945-03-09:0":{"b": ["Japanse coup maakt een einde aan het Franse bestuur in Hanoi", "4c39577c"], "d": ["Met de coup van 9 maart 1945 wierp Japan het Franse bestuur in Indochina omver.", "395348cf"]},
+"OLAYLAR_P0057:1945-03-11:0":{"b": ["In Huế werd de onafhankelijkheid van het Keizerrijk Vietnam uitgeroepen", "7b49dd85"], "d": ["Twee dagen na de Japanse staatsgreep van 9 maart verklaarde Bảo Đại dat hij de Franse protectoraatsverdragen had opgezegd; het bestuur in Huế bleef onder Japans militair toezicht.", "7de2ce44"]},
 "OLAYLAR_P0057:1945-06-13:0":{"b": ["Australische eenheden heroverden Brunei Town", "1c1e69ec"], "d": ["De 20e Australische Brigade nam Brunei Town op 13 juni 1945 in.", "dde3d0ff"]},
 "OLAYLAR_P0057:1945-08-19:0":{"b": ["De Việt Minh neemt het bestuur in Hanoi over", "dba798ba"], "d": ["Op 19 augustus 1945 greep een volksbeweging de macht in Hanoi.", "e51b27d3"]},
 "OLAYLAR_P0057:1945-08-21:0":{"b": ["Japans en Binnen-Mongools verzet voor Kalgan eindigt", "08a5e50f"], "d": ["In de versterkte stelling ten noordwesten van Kalgan hielden de verdedigers stand tot 21 augustus 1945; daarna stak de Sovjet-Mongoolse groep de Chinese Muur over.", "e7d81ed1"]},
