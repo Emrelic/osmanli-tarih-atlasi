@@ -684,7 +684,7 @@ BOYALAR = {
     "ispanyol-santo-domingo": ("İspanyol Santo Domingo", "#be7df6"),
     "bavyera": ("Bavyera (Dükalık → Elektörlük → Krallık)", "#fc1200"),
     "guria-prensligi": ("Guria (Güryel) Prensliği", "#8fbf44"),
-    "hamburg-sehri": ("Hamburg Özgür ve Hanse Şehri", "#189046"),
+    "hamburg-sehri": ("Hamburg Özgür ve Hanse Şehri", "#f6f696"),
     "portekiz-malaka": ("Portekiz Malakası", "#03a6ff"),
     "ispanyol-kuba": ("İspanyol Küba", "#7cc460"),
     "denyanke": ("Denyanke (Denianke) Krallığı — Futa Toro", "#f098c8"),
@@ -773,8 +773,8 @@ BOYALAR = {
     "misir-kavalali": ("Mısır Kavalalı Hanedanı", "#60c8a0"),
     "nassau": ("Nassau Dükalığı", "#00d89c"),
     "ren-konfederasyonu": ("Ren Konfederasyonu", "#f14a71"),
-    "berg-buyuk-dukaligi": ("Berg Büyük Dükalığı", "#64c8a0"),
-    "westfalya-krallik": ("Westfalya Krallığı", "#24688c"),
+    "berg-buyuk-dukaligi": ("Berg Büyük Dükalığı", "#de8a2a"),
+    "westfalya-krallik": ("Westfalya Krallığı", "#6642d8"),
     "finlandiya-buyuk-dukaligi": ("Finlandiya Büyük Dükalığı", "#828705"),
     "shewa": ("Şewa Krallığı (Menelik öncesi)", "#9969b3"),
     "norvec-isvec-birligi": ("Norveç Krallığı (İsveç ile Birlik)", "#7cc45c"),
@@ -785,7 +785,7 @@ BOYALAR = {
     "mecklenburg-schwerin": ("Mecklenburg-Schwerin (Büyük Dükalık)", "#fe953f"),
     "mecklenburg-strelitz": ("Mecklenburg-Strelitz (Büyük Dükalık)", "#246c8c"),
     "saksonya-weimar": ("Saxe-Weimar-Eisenach (Büyük Dükalık)", "#80ec48"),
-    "frankfurt-serbest-sehri": ("Frankfurt Serbest Şehri", "#96bf3f"),
+    "frankfurt-serbest-sehri": ("Frankfurt Serbest Şehri", "#5424d8"),
     "birlesik-iyon-adalari": ("Birleşik Iyon Adaları Devleti", "#067218"),
     "gambiya-kolonisi": ("İngiliz Gambiyası", "#e89cc0"),
     "turk-misir-sudani": ("Türk-Mısır Sudanı (Türkiyye)", "#6c8a8a"),
@@ -3070,7 +3070,7 @@ BOYALAR = {
     "ramazanoglu":("Ramazanoğulları",         "#7ec624"),
     # karesi  #6b9e5b → #72b7f0  (toplu tur)
     "karesi": ("Karesioğulları", "#d86018"),
-    "katalan":    ("Katalan Dukalığı (Atina-Neopatras)", "#9e8f3a"),
+    "katalan":    ("Katalan Dukalığı (Atina-Neopatras)", "#def696"),
     # --- Fetret Devri (1402-1413): şehzade payları ---
     # Ankara Savaşı'ndan sonra tek bir Osmanlı gövdesi kalmadı; ülke şehzadeler
     # arasında bölündü. Bu dönemde yerleşimler "Osmanlı" (d) yerine ilgili
