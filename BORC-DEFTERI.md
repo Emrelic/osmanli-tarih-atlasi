@@ -3021,3 +3021,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.
 
 - B-KASA-2912-GWL: Gvalyar (Gwalior) 1948-05-28 hindistan-cumhuriyeti diliminin kaynagi yasak listedeki Britannica (eski kayit; #630 onariminda oldugu gibi geri kondu). Akademik kaynakla degistirilecek.
+- [ ] B-MAC-1228-KETA (29.12, Koşu 1228): Keta/Aflao kıyısı (0.95 D, 6.05 K) 1919-06-27'de haritada `alman-togo`; Koşu 1226'da `ingiliz-altin-kiyisi` idi. Sebep: #544'te Bono-Manso `ingiltere` olunca Altın Kıyısı kimliğiyle boyanan gövde kalmadı. İş: Keta'ya kaynaklı yerleşim noktası (sahip `ingiltere`) ve hattın `taraflar` alanı. 1228'den sonraki ilk tam koşuda görünür.
+- [ ] B-MAC-1228-HAT-TARAF (29.12): 8 hattın `taraflar`/`sol_taraf` alanı eski kimlikte (Drina 1878 ve 1882, Altın Kıyısı-Togo-2, Irak-Suriye 1920, Cezayir-Libya k10, Siyam-Çinhindi k6/k7/k10). Körlük defterine GEÇİCİ yazıldı (`_GECICI`). İş: hatları yeni sahiplere göre böl/düzelt; 1228'den sonraki tam koşuda defterden sil.
