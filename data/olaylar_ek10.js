@@ -358,11 +358,27 @@ window.OLAYLAR_EK10 = [
   // PAKET-0076-BITIR-1004 · 0076/H-0045 — TDV izdin (M. Kiel): "Osmanlılar zamanında (1424-1832)" · "1832'de Yunanlılar bağımsız bir devlet olarak ortaya çıktıktan sonra İzdin bu devletin sınırları içinde kaldı". Gün kaynakta YOK ⇒ YYYY-01-01 (D210).
 
 { taraflar: ["osmanli"], kimlik:"m-016125","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1877-06-27", k:"kayip", etiket:["savas","toprak-kayip","konu-askeri"],
-  b:"Rus ordusunun Tuna'yı geçmesi — Ziştovi ve Tırnova'nın düşüşü",
+  b:"Rus ordusunun Tuna'yı geçmesi — Ziştovi'nin düşüşü",
   gun:"27 Haziran 1877", yer:"Ziştovi (Sviştov), Tuna'nın sağ yakası",
   kisiler:"Grandük Nikola, Abdülkerim Nâdir Paşa",
-  d:"Savaşın başlamasıyla Romanya topraklarına giren ve bu prensliği kendi tarafına çeken Ruslar, biri Dobruca diğeri Bükreş istikametinde olmak üzere iki koldan ilerledi. Tuna, Rusçuk ile Niğbolu arasından geçildi ve 27 Haziran'da Ziştovi, 1 Temmuz'da eski Bulgar başşehri Tırnova ele geçirildi. Tahliyesi emredildiği halde bu hususa itina gösterilmediği için Niğbolu da bir müddet direndikten sonra teslim oldu. Birinci savunma hattının bir hafta içinde yarılması İstanbul'da büyük paniğe yol açtı; saltanat merkezinin Bursa'ya nakledileceğine dair haberler bile yayıldı ve savaşın idaresi başşehirde kurulan bir askerî meclise devredildi.",
+  d:"Savaşın başlamasıyla Romanya topraklarına giren ve bu prensliği kendi tarafına çeken Ruslar, biri Dobruca diğeri Bükreş istikametinde olmak üzere iki koldan ilerledi. Tuna, Rusçuk ile Niğbolu arasından geçildi ve 27 Haziran'da Ziştovi ele geçirildi. Tahliyesi emredildiği halde bu hususa itina gösterilmediği için Niğbolu da bir müddet direndikten sonra teslim oldu. Birinci savunma hattının bir hafta içinde yarılması İstanbul'da büyük paniğe yol açtı; saltanat merkezinin Bursa'ya nakledileceğine dair haberler bile yayıldı ve savaşın idaresi başşehirde kurulan bir askerî meclise devredildi.",
   kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.62,25.35] },
+
+{ taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
+  b:"Tırnova'nın Rus kuvvetlerince işgali",
+  gun:"7 Temmuz 1877", yer:"Tırnova", yer_id:"Tırnova",
+  kisiler:"General Gurko",
+  d:"Tuna'yı geçen Rus ordusunun General Gurko komutasındaki öncü kolu, Balkan geçitlerine giden yol üzerindeki eski Bulgar başşehri Tırnova'yı kısa bir çarpışmanın ardından ele geçirdi. Şehir Berlin Antlaşması'na kadar Rus askerî idaresi altında kaldı; hukuken Osmanlı toprağı sayıldığı için harita bu dönemi işgal taramasıyla gösterir.",
+  ic_not:"Gün: F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879) 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (2020, ATASE) 8 Temmuz. Bkz. CELISKI-DEFTERI Ç-GEZID-TIRNOVA.",
+  kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.08,25.63] },
+
+{ taraflar: ["osmanli"], kimlik:"m-950102","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1879-03-08", k:"kazanc", etiket:["toprak-kazanc","konu-askeri","konu-diplomasi"],
+  b:"Rus ordusunun Edirne'yi boşaltması",
+  gun:"8 Mart 1879", yer:"Edirne", yer_id:"Edirne",
+  kisiler:"Rauf Paşa, General Skobelev",
+  d:"Berlin Antlaşması Rus askerinin Şarkî Rumeli ve Bulgaristan dışındaki Osmanlı topraklarından çekilmesini gerektiriyordu. Ocak 1878'den beri işgal altında bulunan Edirne, yeni vali Rauf Paşa'nın gelişinin ardından boşaltıldı ve şehrin idaresi yeniden Osmanlı makamlarına geçti.",
+  ic_not:"Gün: H. Mevsim, «Bir Bulgar'ın Tanıklığıyla Rus İşgalindeki Edirne (1878-1879)», Tarih Araştırmaları Dergisi 39/67 (2020) s. 373-384 (P. Karapetrov'un hatıratı; Rumî/Jülyen ayrımı makalede belirtilmiyor).",
+  kaynak:"edirne", duygu:["🙂"], yer_kon:[41.68,26.56] },
 
 { taraflar: ["osmanli"], kimlik:"m-016128","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1877-07-19", k:"kayip", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Şıpka Geçidi'nin tahliyesi — Balkan hattının yarılması",
