@@ -80,9 +80,10 @@ if (is === "tekrar") {
   console.log("okundu: " + Math.max(bas, son2 + 1) + "/" + l.length);
 } else if (is === "durum") {
   console.log(devlet + ": " + bas + "/" + l.length + " maddenin metni okundu, " + l.filter(m => bakilan.has(m.k)).length + " tanesinin haritasına bakıldı" + (son ? " · son " + son : ""));
-} else {
-  if (bas >= l.length) { console.log("madde kalmadı"); process.exit(3); }
-  console.log(devlet + " · " + bas + "/" + l.length + " okundu");
-  for (const m of l.slice(bas, bas + (+ek || 10)))
+} else {   // Emre 29.12: haritasına bakılmamış bütün maddeler baştan, sırayla (metin ucu ayrı tutulur)
+  const kalan = l.filter(m => !bakilan.has(m.k));
+  if (!kalan.length) { console.log("madde kalmadı"); process.exit(3); }
+  console.log(devlet + " · haritasına bakılmamış " + kalan.length + "/" + l.length);
+  for (const m of kalan.slice(0, +ek || 10))
     console.log("\n" + m.k + " · " + m.b + "\n  " + String(m.d || "(detay yok)").replace(/\s+/g, " ").slice(0, 500) + "\n  " + SITE + m.bag);
 }
