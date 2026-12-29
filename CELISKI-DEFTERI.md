@@ -1880,3 +1880,15 @@ TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapı
 F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879): 7 Temmuz 1877 · A. Taşdemir, Harp Tarihi Dergisi 1 (2020), ATASE: 8 Temmuz · atlasın eski metni (kaynak `doksanuc-harbi`, TDV — bu turda okunmadı): 1 Temmuz. Seçilen: 7 Temmuz (dönem raporu; Jülyen 25 Haziran'ın karşılığı). Hakemli ikinci teyit aranmadı. AÇIK.
 
 - [ ] Ç-GEZID-LIENZ: Lienz’in Fransız İlirya’sına geçişi. (a) `olaylar_avmac_b_1029.js` Schönbrunn maddesi: 14 Ekim 1809’da Lienz Avusturya’dan ayrıldı (dayanağı ic_not’ta en.wikipedia). (b) Tirol-Atlas F10 (Univ. Innsbruck): Lienz Bavyera Tirol’ündeydi, 28 Şubat 1810 Fransa-Bavyera antlaşması + 7 Haziran 1810 protokolü ile İlirya’ya. Seçilen: 1810-02-28 (okunmuş metin). Schönbrunn maddesinin Lienz cümlesi DÜZELTİLMEDİ (madde sahibi makineye). Dönem sonu 1813 (yıl) Villach’tan beyanlı.
+
+## Ç-TEYITK-1 — Künye madde günleri (teyit-kunye-3012, 30.12.2026)
+
+Atlas günü değiştirilmedi; hakem sonucu yok. Durum: TEYİTSİZ.
+
+- Vasco da Gama Kalikut (m-024842): Treccani EI 18 Mayıs 1498 · Hrvatska enciklopedija 20 Mayıs 1498 · atlas 1 Mayıs (ay temsilî).
+- Malakka (m-024943): encyclopedia.com «Albuquerque» Temmuz 1511 · NLB (yalnız arama özeti) Ağustos 1511 · atlas 24 Ağustos.
+- Gimri (m-027296): CyberLeninka folklor makalesi «10 Ekim 1832» (takvim belirsiz) · atlas 29 Ekim (O.S. 17 Ekim).
+- Bakü (m-026849): CyberLeninka «3 October 1806» (büyük olasılıkla eski takvim = 15 Ekim Gregoryen) · atlas 3 Ekim.
+- Alaş (m-028958): e-history.kz kurultay 5-12 Aralık (eski) = en geç 25 Aralık · atlas 26 Aralık (13 Aralık eski).
+- İkinci Paylaşım (m-026558): zpe.gov.pl 23 Ocak 1793 (atlasla aynı) · encyclopedia.com 4 Ocak 1793.
+- Kelbî emirliği başlangıcı (m-021418): TDV «Kelbîler» 335/947 · Treccani EI «Sicilia» 948; atlas 947 kaldı. TEYİTSİZ.
