@@ -1,3 +1,6 @@
+# 30.12.2026 00:30 NOT TAVANI KALKTI (Emre, kendi sozu)
+Makine basina 20 not siniri YOK (eski 10 ve 50 sinirlari da). Gorulen her kusura not acilir; once mukerrer bak (not.py liste), ayni sebepli kusurlar tek notta toplanir, kanit (gun, yer, veri satiri) yazilir. Hemen kaynakla duzeltilen kusur icin not gerekmez. Acan cozer.
+
 # GENEL — 30.12.2026 00:35 — 24 SAATLİK TAM GAZ PLANI (en yeni; ötekilerin üstünde)
 Emre (30.12, 00:1x): Perşembe 00:00'a kadar kalan token işe çevrilir. Koşu YOK, push kapısı YOK (dallar birikir; tek birleşik kapı Perşembe 00:00'dan sonra). Kullanım 00:12'de %38, Çarşamba tavanı %100.
 Öncelik: gezi, kusur, not, kaynak araştırması, düzeltme. Yeni not sınırı makine başına 20; kesin ve kaynaklı kusur NOT AÇMADAN dalda düzeltilir, not yalnız karar/çizim isteyene açılır. Açtığını kendin çözersin.
