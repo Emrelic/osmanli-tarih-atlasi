@@ -289,8 +289,8 @@ window.KRONOLOJI_GURCISTAN = [
 { kimlik:"m-014463","toprak":true,  t:"1804-05-07", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"Kutaisi",
-  d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; TDV bu ilişkiyi ayrıntılandırmadan \\\"birleşti\\\" diye anıyor— muhtemelen kesin ilhaktan önceki bir vasallık anlaşmasıdır.", ic_not_d:"(bkz. devletler.js imereti künyesi notu)",
-  kaynak:"gurcistan (TDV, madde: gurcistan — 'İmeretiya ve Guriya [1804]')" },
+  d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; İmereti Kralı II. Solomon 7 Mayıs 1804'te Elaznauri Antlaşması ile Rus himayesini kabul etti; krallık 1810'daki ilhaka kadar sürdü.", ic_not_d:"(bkz. devletler.js imereti künyesi notu) · TDV gurcistan İmereti ve Guriya için yalnız 1804 der; 7 Mayıs günü yalnız İmereti'nindir (Elaznauri), Guriya'nın günü bu kaynaklarda geçmiyor.", ic_not_takvim:"Jülyen 25 Nisan 1804 sayıldı = Gregoryen 7 Mayıs 1804 (makaleler takvimi belirtmiyor; Rus eski takvimi kabulü, BEYANLI)",
+  kaynak:"gurcistan (TDV, madde: gurcistan — 'İmeretiya ve Guriya [1804]') · İmereti'nin günü: H. Ertürk, «1806-1812 Osmanlı-Rus Savaşı Sırasında İmereti Krallığı'nın Siyasi Durumu», Dünya İnsan Bilimleri Dergisi 2025/2, s.270 (Tsurtsumia 2018: 75 atfıyla), https://dergipark.org.tr/tr/download/article-file/4890805 · N. Gümüş, «Son Gürcü Kralı II. Solomon'un Ruslara Karşı Mücadelesi ve Osmanlı Devleti ile İlişkileri», SÜİFD 22 (2006), s.106, https://dergipark.org.tr/tr/download/article-file/184344" },
 
 { kimlik:"m-014615","toprak":true,  t:"1810-03-04", b:"İmereti Krallığı'nın kesin ilhakı — Kral II. Solomon tahttan indirildi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi","konu-darbe"],
