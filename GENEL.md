@@ -1,3 +1,7 @@
+# 30.12.2026 MOTOR PENCERESI EKI (Opus)
+#350 #351 MOTOR_DOLGU_KBK=1; #601 amasya-emirligi #d87836; #637 sicilya-komunu 1282-03-30..08-30 #7094cc (renk_olc kosmadi); #641 kucuk yer farkli/bos sahipli merkeze baglanmasin; #379 hat taslagi postit-mac-2912c (Kotur kosesi, Bacirge yonu acik).
+Kapi listesine ek: postit-1243d-2912, gezi-d-3012, postit-opus-3012 (69e8742ab).
+
 # 30.12.2026 MOTOR PENCERESI VE CEVIRI EKI (EMRELIC bildirimi)
 Motor penceresi: #649 Cenova, Lucca, Piombino Nisan 1814 sonrasi Fransiz renginde; kunye + renk gerekiyor.
 Kapi listesine ek dal: yer-esleme-3012 (663c9e41d), gezi-kuzey-3012 (suruyor), olu-nokta-3012 (olcum, suruyor).
