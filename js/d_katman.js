@@ -1105,46 +1105,97 @@ function _dPc(islem, girdiler) {
   }
 }
 // Toplu işlem düşerse (çok sayıda kıl payı parça: "Unable to find segment",
-// ölçüldü post-it #267, Slovakya gövdesi) parça parça uygulanır. Gövde hiç
-// yazılamazsa veren taraf kesilmiş, alan taraf eski kalır = haritada DELİK.
+// ölçüldü post-it #267, Slovakya gövdesi; "Unable to complete output ring", post-it
+// #360, İngiltere gövdesi) gövde birbirine değmeyen KÜMELERE ayrılır (kutu
+// kesişimi); her küme ayrı işlenir. Yedek yolda her adım ÖNCE kaba yuvarlamayla
+// (~10 m, ~100 m), o düşerse ham girdiyle denenir; ikisi de düşerse parçalar
+// İKİYE BÖLÜNÜR ve yalnız hata veren tek parça atlanır. Kaba önce, çünkü düşen
+// ham deneme pahalı (post-it #360, 1914-03-07, 22 düşen işlem: ham önce 52 sn,
+// kaba önce 25 sn, ikisinde de sonuç tam). Gövde hiç yazılamazsa veren taraf kesilmiş, alan taraf eski kalır =
+// haritada DELİK ve ÇİFT BOYA. Parça parça (tek tek) gitmek büyük gövdede
+// dakikalar sürüyor (MAC 18.12.2026: 85 ms/parça, 2000 yaslaması 23 dk üstü).
+var _D_YEDEK_MS = 20000;   // gövde+işlem başına ikiye bölme tavanı (yield'ler sayılmaz)
+var _D_KABA_YUVARLA = [_dYuvarlaK(1e4), _dYuvarlaK(1e3)];
+// Düşen toplu işlemin yedeği: kaba yuvarlama, olmazsa ham; hiçbiri olmazsa null.
+function _dPcSira(islem, girdiler) {
+  for (var i = 0; i < _D_KABA_YUVARLA.length; i++) {
+    try { return window.polygonClipping[islem].apply(null, girdiler.map(_D_KABA_YUVARLA[i])); }
+    catch (e) { }
+  }
+  try { return _dPc(islem, girdiler); } catch (e2) { return null; }
+}
+// {kumeler: [{g: gövde poligonları, p: parçalar}], uzak: dokunulmayan poligonlar, n}
+// Kesmede her gövde poligonu kendi kümesidir (ayrıktırlar); birleştirmede kutusu
+// zincirle değen poligon ve parçalar tek kümedir.
+function _dKumele(islem, govde, parcalar) {
+  var hepsi = [];
+  parcalar.forEach(function (mp) { mp.forEach(function (p) { if (p && p[0]) hepsi.push(p); }); });
+  var gk = govde.map(function (p) { return _dKutu([p]); });
+  var pk = hepsi.map(function (p) { return _dKutu([p]); });
+  var kumeler = [], uzak = [];
+  if (islem === "difference") {
+    govde.forEach(function (g, gi) {
+      var ps = hepsi.filter(function (p, pi) { return _dKutuDeger(gk[gi], pk[pi]); });
+      if (ps.length) kumeler.push({ g: [g], p: ps }); else uzak.push(g);
+    });
+    return { kumeler: kumeler, uzak: uzak, n: hepsi.length };
+  }
+  var ng = govde.length, ata = [];
+  for (var i = 0; i < ng + hepsi.length; i++) ata[i] = i;
+  function bul(x) { while (ata[x] !== x) { ata[x] = ata[ata[x]]; x = ata[x]; } return x; }
+  hepsi.forEach(function (p, pi) {
+    for (var gi = 0; gi < ng; gi++) if (_dKutuDeger(gk[gi], pk[pi])) ata[bul(gi)] = bul(ng + pi);
+    for (var qi = 0; qi < pi; qi++) if (_dKutuDeger(pk[qi], pk[pi])) ata[bul(ng + qi)] = bul(ng + pi);
+  });
+  var m = {};
+  hepsi.forEach(function (p, pi) { var r = bul(ng + pi); (m[r] = m[r] || { g: [], p: [] }).p.push(p); });
+  govde.forEach(function (g, gi) { var r = bul(gi); if (m[r]) m[r].g.push(g); else uzak.push(g); });
+  return { kumeler: Object.keys(m).map(function (k) { return m[k]; }), uzak: uzak, n: hepsi.length };
+}
 function* _dPcDayanikli(islem, govde, parcalar) {
   try { return _dPc(islem, [govde].concat(parcalar)); }
   catch (e) {
-    // Yedek yol YALNIZ Karpat kutusuna değen parçalar için (MAC ölçümü 18.12.2026:
-    // sınırsız yedek, main'de atlanan büyük gövdelere binlerce parçayı 85 ms/parça
-    // ekleyip 2000 yaslamasını 42 sn'den 23 dk üstüne çıkardı). Kutuya değen parça
-    // yoksa main'deki davranış: hata yukarı fırlar, çağıran gövdeyi atlar.
-    var kutuluParca = [];
-    parcalar.forEach(function (mp) {
-      mp.forEach(function (poli) {
-        if (_dKutuDeger(_dKutu([poli]), _D_UCUNCU_KUTU)) kutuluParca.push(poli);
-      });
-    });
-    if (!kutuluParca.length) throw e;
-    var kt = _dKutu(kutuluParca);
-    // Yalnız parçalara KUTUSU değen poligonlar işlenir (MultiPolygon'un poligonları
-    // ayrıktır; değmeyen poligon sonucu değiştirmez).
-    var yakin = _dKutudakiler(govde, kt), uzak = [];
-    if (yakin !== govde) {
-      var set = {};
-      yakin.forEach(function (p) { set[_dPoliAnahtar(p)] = 1; });
-      uzak = govde.filter(function (p) { return !set[_dPoliAnahtar(p)]; });
+    var K = _dKumele(islem, govde, parcalar);
+    if (!K.n) throw e;
+    var cikti = K.uzak.slice(), atlanan = 0, uygulanan = 0, harcanan = 0;
+    var arg = function (s, q) { return [s].concat(q.map(function (p) { return [p]; })); };
+    for (var c = 0; c < K.kumeler.length; c++) {
+      var g = K.kumeler[c].g, ps = K.kumeler[c].p, r = null;
+      if (!g.length && ps.length === 1) r = [ps[0]];
+      else r = _dPcSira(islem, arg(g, ps));
+      if (r) { uygulanan += ps.length; cikti = cikti.concat(r); yield; continue; }
+      // İkiye bölme: parçalar boylama sıralanır ki yarıların kutusu dar kalsın.
+      ps = ps.slice().sort(function (a, b) { return _dKutu([a])[0] - _dKutu([b])[0]; });
+      var sonuc = g, yigin = [ps];
+      while (yigin.length) {
+        var kume = yigin.pop();
+        if (harcanan > _D_YEDEK_MS) { atlanan += kume.length; continue; }
+        var t0 = performance.now();
+        var yakin = _dKutudakiler(sonuc, _dKutu(kume));
+        if (islem === "difference" && !yakin.length) { uygulanan += kume.length; continue; }
+        var rr = _dPcSira(islem, arg(yakin, kume));
+        if (rr) {
+          if (yakin === sonuc) sonuc = rr;
+          else {
+            var set = new Set(yakin);
+            sonuc = sonuc.filter(function (p) { return !set.has(p); }).concat(rr);
+          }
+          uygulanan += kume.length;
+        } else if (kume.length === 1) atlanan++;
+        else {
+          var orta = kume.length >> 1;
+          yigin.push(kume.slice(orta), kume.slice(0, orta));
+        }
+        harcanan += performance.now() - t0;
+        yield;
+      }
+      cikti = cikti.concat(sonuc);
     }
-    // Her parçadan sonra yield (tek dilimde birikmez); 4 sn sınırı yield'lerin
-    // arasını SAYMAZ, yalnız gerçek kesim süresini toplar.
-    var sonuc = yakin, atlanan = 0, harcanan = 0;
-    for (var i = 0; i < kutuluParca.length; i++) {
-      if (harcanan > 4000) { atlanan += kutuluParca.length - i; break; }
-      var t0 = performance.now();
-      try { sonuc = _dPc(islem, [sonuc, [kutuluParca[i]]]); } catch (e2) { atlanan++; }
-      harcanan += performance.now() - t0;
-      yield;
-    }
-    if (atlanan) console.warn("D YASLAMA: " + islem + " — " + atlanan + " parça atlandı");
-    return uzak.length ? sonuc.concat(uzak) : sonuc;
+    if (!uygulanan && K.kumeler.length) throw e;   // hiçbiri olmadıysa gövde atlanır
+    if (atlanan) console.warn("D YASLAMA: " + islem + " — " + atlanan + "/" + K.n + " parça atlandı");
+    return cikti;
   }
 }
-function _dPoliAnahtar(p) { var r = p[0]; return r.length + ":" + r[0] + ":" + r[r.length >> 1]; }
 // EN DAR ŞERİT KARAR VERİR — ve bunu O GÜN AKTİF BÜTÜN HATLAR BİRLİKTE yapar:
 // genişlikler dardan genişe gezilir; bir noktayı ilk kapsayan (en dar) şerit
 // hangi hattın hangi yanıysa o karar verir, sonraki (daha geniş) şeritler o
