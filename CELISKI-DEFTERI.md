@@ -1874,3 +1874,9 @@ Ek (TDV «Kirman», TDV okuması HAVVA 30.12.2026 (denetim/TDV-IRAN-3012.md, dal
 
 ## Ç-TAHRAN-MIHMANDUST — Mihmândûst savaşı: 1141 (1728) ↔ 1729 (B-GEZI-IRAN-3012-15, 30.12.2026) — AÇIK
 TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapıp İsfahan'a döndü · A. Sadat (Vakanüvis 2017, DergiPark 290564) ve genel kronoloji: 1729. Atlas verisine gün yazılmadı.
+
+## Ç-GEZID-TIRNOVA — Rusların Tırnova'yı alış günü (30.12.2026)
+
+F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879): 7 Temmuz 1877 · A. Taşdemir, Harp Tarihi Dergisi 1 (2020), ATASE: 8 Temmuz · atlasın eski metni (kaynak `doksanuc-harbi`, TDV — bu turda okunmadı): 1 Temmuz. Seçilen: 7 Temmuz (dönem raporu; Jülyen 25 Haziran'ın karşılığı). Hakemli ikinci teyit aranmadı. AÇIK.
+
+- [ ] Ç-GEZID-LIENZ: Lienz’in Fransız İlirya’sına geçişi. (a) `olaylar_avmac_b_1029.js` Schönbrunn maddesi: 14 Ekim 1809’da Lienz Avusturya’dan ayrıldı (dayanağı ic_not’ta en.wikipedia). (b) Tirol-Atlas F10 (Univ. Innsbruck): Lienz Bavyera Tirol’ündeydi, 28 Şubat 1810 Fransa-Bavyera antlaşması + 7 Haziran 1810 protokolü ile İlirya’ya. Seçilen: 1810-02-28 (okunmuş metin). Schönbrunn maddesinin Lienz cümlesi DÜZELTİLMEDİ (madde sahibi makineye). Dönem sonu 1813 (yıl) Villach’tan beyanlı.
