@@ -426,4 +426,19 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"TDV tarsus yalnız yıl verir (761/1360).",
   kaynak:"tarsus" },
 
+{ kimlik:"m-624005","toprak":true,  bolge:3, t:"1310-10-03", taraflar:["memluk","eyyubi-hama"],
+_id:"Hama",
+  kisiler:"Ebü'l-Fidâ",
+  b:"Memlüklere tâbi Hama Eyyûbî emirliği yeniden kuruldu",
+  d:"Memlük sultanı tarihçi Ebü'l-Fidâ'yı Hama'ya nâib tayin etti (8 Cemâziyelevvel 710). Ebü'l-Fidâ 1312'de melik unvanını aldı; emirlik Memlük Sultanlığı'na bağlıydı.",
+  ic_not_d:"Harita dilimi atama gününden başlar (o gün nâib; meliklik 30.08.1312). TDV ebul-fida, hama.",
+  kaynak:"ebul-fida · hama" },
+
+{ kimlik:"m-624006","toprak":true,  bolge:3, t:"1342-01-01", gun:"1342", kesinlik:"yil", taraflar:["memluk","eyyubi-hama"],
+_id:"Hama",
+  b:"Hama Eyyûbî emirliği sona erdi, şehir doğrudan Memlük valilerine geçti",
+  d:"Ebü'l-Fidâ'nın oğlu el-Efdal Muhammed Memlük sultanıyla anlaşmazlığa düşüp Dımaşk'a gönderildi; Hama bundan sonra doğrudan Memlük valilerince yönetildi.",
+  ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
+  kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26" },
+
 ];

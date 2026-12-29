@@ -13605,7 +13605,7 @@ window.DEVLETLER = [
     { kimlik:"m-023321", odak_yer:["Meyyâfârikīn"], t:"1260-01-01", tur:"son", b:"Meyyâfârikîn Eyyûbî kolu sona erdi", kaynak:"TDV: meyyafarikin", gun:"658 (1260) — TDV yıl verir, gün yok" }
   ]
 },
-{ id:"eyyubi-hama", ad:"Hama Eyyûbîleri", tur:"beylik", bolge:"suriye-filistin",
+{ id:"eyyubi-hama", ad:"Hama Eyyûbîleri", tur:"beylik", bolge:"suriye-filistin", tabi:[{f:"1310-10-03", t:"1342-01-01", ust:"memluk"}],
   f:"1178-01-01", t:"1342-01-01", baskent:"Hama", boya_gerekli:true,
   ic_not_f:"TDV: hama (\"Hama 570’te (1174-75) Selâhaddîn-i Eyyûbî’nin eline geçti.\") + TDV: hama (\"Selâhaddin dört yıl sonra burayı yeğeni el-Melikü’l-Muzaffer Ömer’e bıraktı.\") ⇒ 570+4 = 574 (Haziran 1178-Mayıs 1179) TÜRETİLMİŞ yıl; TDV açık yıl vermez. Paralel Humus kolu açık yazılı: humus--suriye '574’te (1179)'. Yıl ±1 belirsiz; koordinatör kaynağı yetersiz sayarsa f'yi 1179 (Humus'la aynı tayin dalgası) seçebilir.",
   ic_not_t:"TDV: eyyubiler (\"Hama Eyyûbîleri bazı aralıklarla 1342 yılına kadar devam etti.\") ⚠️ hama maddesi: 698 (1298-99)'da doğrudan Memlük idaresine girdi, 710/1310'da Ebü'l-Fidâ nâib, 712/1312'de melik — yani 1299-1310 arası kesinti var. Kuşak dışı.",
@@ -13616,7 +13616,7 @@ window.DEVLETLER = [
     { kimlik:"m-023710", odak_yer:["Hama"], t:"1310-10-03", tur:"hukumdar", b:"Tarihçi Ebü'l-Fidâ Memlük sultanı tarafından Hama nâibi tayin edildi (8 Cemâziyelevvel 710).", kaynak:"TDV İslâm Ansiklopedisi, 'Hama' maddesi (3 Ekim 1310)" },
     { kimlik:"m-023722", odak_yer:["Hama"], t:"1312-08-30", tur:"hukumdar", b:"Ebü'l-Fidâ 'el-Melikü's-Sâlih' unvanıyla Hama meliki oldu (25 Rebîülâhir 712).", kaynak:"TDV İslâm Ansiklopedisi, 'Hama' maddesi (30 Ağustos 1312)" },
     { kimlik:"m-023752", odak_yer:["Hama"], t:"1320-02-28", tur:"hukumdar", b:"Ebü'l-Fidâ sultan unvanını aldı (17 Muharrem 720).", kaynak:"TDV İslâm Ansiklopedisi, 'Hama' maddesi (28 Şubat 1320)" },
-    { kimlik:"m-023805", odak_yer:["Hama"], t:"1331-01-01", tur:"hukumdar", b:"Ebü'l-Fidâ öldü (732/1331); Hama beyliği oğlu el-Efdal Muhammed'e geçti.", kaynak:"TDV İslâm Ansiklopedisi, 'Ebü'l-Fidâ' maddesi (ö. 732/1331)" },
+    { kimlik:"m-023805", odak_yer:["Hama"], t:"1331-10-26", tur:"hukumdar", b:"Ebü'l-Fidâ öldü (732/1331); Hama beyliği oğlu el-Efdal Muhammed'e geçti.", kaynak:"TDV İslâm Ansiklopedisi, 'Ebü'l-Fidâ' maddesi (26 Ekim 1331, 23 Muharrem 732)" },
     { kimlik:"m-023884", odak_yer:["Hama"], t:"1342-01-01", tur:"son", b:"Hama Eyyûbî beyliği sona erdi", kaynak:"TDV: eyyubiler", gun:"1342 (TDV yıl verir)", ic_not_t:"1281 sonrası — kuşak dışı, yalnız künye iskeleti" }
   ]
 },
