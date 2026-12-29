@@ -1,3 +1,8 @@
+# 30.12.2026 MOTOR PENCERESI VE CEVIRI EKI (EMRELIC bildirimi)
+Motor penceresi: #649 Cenova, Lucca, Piombino Nisan 1814 sonrasi Fransiz renginde; kunye + renk gerekiyor.
+Kapi listesine ek dal: yer-esleme-3012 (663c9e41d), gezi-kuzey-3012 (suruyor), olu-nokta-3012 (olcum, suruyor).
+Toplu ceviri: postit-emrelic-3012 009fa2fd9 icinde Toskana 1 Mayis 1814 maddesi cevirisiz; Lenkeran maddesinin anahtari degisti (13 Ocak 1813).
+
 # 30.12.2026 01:20 KAPI ONCESI LISTE (Mac)
 Dallar: gezi-dokum-2912, postit-mac-3012, teyit-mac-3012, gezi-mac-3012, gezi-b-3012, gezi-c-3012, gezi-komsu-3012, donma-3012, atlama-hizi-3012, postit-opus-3012, postit-emrelic-3012, postit-kasa-3012, postit-havva-3012, postit-umit-3012, yayin-dali-hazirlik-2912 (yalniz paketleyici).
 Birlestirmeden once: (1) yeni kimlikler m-99xxxx dallar arasinda CAKISABILIR, yeniden numarala; (2) Anvers 1585-08-17 gunu yalniz arama ozetinden, kaynagi OKU; (3) js/app.js adKonumBul: parantezli ad tuzagi (Plymouth, Memphis, Leon, Radom, Hebron, Perth, Mora, Port Royal); (4) ceviri toplu Macte: once EMRELIC dali esas.
