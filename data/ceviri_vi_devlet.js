@@ -272,7 +272,7 @@ Ceviri.ekle("vi","devlet",{
 "birlesik-iyon-adalari":["Hợp chúng quốc Quần đảo Ionia", "15ff2023"],
 "birom-plato":["Các dân tộc cao nguyên Jos (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Vương quốc Bithynia", "05b2b494"],
-"bizans":["Đế quốc Byzantine (Đông La Mã)", "9e364812"],
+"bizans":["Đế quốc La Mã (Byzantium)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Trấn khu Exarch Châu Phi của Byzantine", "0692ae13"],
 "bizans-katepanlik-italya":["Trấn khu Catepan Ý của Byzantine", "083429c8"],
 "bobastro":["Bobastro (Tiểu vương quốc của Ibn Hafsun)", "a5824f6f"],

@@ -272,7 +272,7 @@ Ceviri.ekle("nl","devlet",{
 "birlesik-iyon-adalari":["Verenigde Staat van de Ionische Eilanden", "15ff2023"],
 "birom-plato":["Volkeren van het Jos-plateau (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Koninkrijk Bithynië", "05b2b494"],
-"bizans":["Byzantijnse (Oost-Romeinse) Rijk", "9e364812"],
+"bizans":["Romeinse Rijk (Byzantium)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Byzantijns Exarchaat Afrika", "0692ae13"],
 "bizans-katepanlik-italya":["Byzantijns Katepanaat Italië", "083429c8"],
 "bobastro":["Bobastro (Emiraat van Ibn Hafsun)", "a5824f6f"],

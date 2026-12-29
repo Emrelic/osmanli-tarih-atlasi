@@ -1,6 +1,8 @@
 /* ÇEVİRİ az · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("az","olay",{
+"OLAYLAR_P0917DUNYA:1916-04-18:0":{"b": ["Trabzonun Rus işğalı", "5d166ea1"], "d": ["14 apreldə Karadərədəki müdafiə xəttini yaran və 16 apreldə Yomraya çatan Rus qoşunları, Türk əhalisinin şəhəri boşaltmasından sonra 18 apreldə Trabzona girdi. Rus işğalı 24 fevral 1918-ci ilədək davam etdi.", "311840b1"]},
+"OLAYLAR_P0917DUNYA:1916-07-16:0":{"b": ["Bayburt və Gümüşxanənin Rus işğalı", "a4229eff"], "d": ["Kop müdafiəsinin yarılması ilə Rus qoşunları 16 iyul 1916-cı ildə Bayburtu, 19 iyulda Gümüşxanəni, 22 iyulda Kelkiti işğal etdi; Ərzincan bunlardan sonra, 24 iyulda düşdü.", "04312d2b"]},
 "OLAYLAR_P0917DUNYA:1916-07-24:0":{"b": ["Ərzincanın Rus işğalı", "81c11c05"], "d": ["Rus qüvvələri 24 iyul 1916-cı ildə Ərzincanı işğal etdi. Şəhər 26 fevral 1918-ci ildə azad edildi.", "964bb144"]},
 "OLAYLAR_P0917DUNYA:1916-08-08:0":{"b": ["Bitlisin Rus işğalından azad edilməsi", "8294f009"], "d": ["1 mart 1916-cı ildə başlayan Rus işğalı, Rusların şəhərdən çəkilməsi ilə sona çatdı.", "d172c696"]},
 "OLAYLAR_P0917DUNYA:1916-09-17:0":{"b": ["Taifin Şərif Hüseyn qüvvələrinə keçməsi", "3924f74f"], "d": ["Birinci Dünya müharibəsi zamanı Osmanlı idarəçiliyinə qarşı üsyan qaldıran və ingilislər tərəfindən dəstəklənən Şərif Hüseynin qüvvələri Taifi ələ keçirdi. Mühasirə zamanı şəhər böyük ziyan gördü.", "77eb751d"]},

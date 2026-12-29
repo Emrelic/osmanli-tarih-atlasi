@@ -520,6 +520,9 @@ var _SG_GENEL = /(^| )(buyuk dukaligi|kralligi|krallik|imparatorlugu|hanligi|han
 function kunyeCekirdek(ad) {
   return sgNorm(String(ad || "").split(" (")[0]).replace(_SG_GENEL, " ").replace(/\s+/g, " ").trim();
 }
+// Adı parantezle biten ve metinlerde parantez içiyle anılan künye `cekirdek_ad` taşır
+// ("Roma İmparatorluğu (Bizans)" → "Bizans"; yoksa her "Roma" sözü eşleşirdi). Çeviride ad esastır.
+function _cekirdekKaynagi(k) { return k.ad_tr == null && k.cekirdek_ad ? k.cekirdek_ad : k.ad; }
 // Metinde çekirdek ad TAM KELİME olarak geçiyor mu? Özel ad Türkçede eki kesme
 // işaretiyle alır ("Rusya'ya"); metin normalleştirilmeden ÖNCE kesme işareti
 // BOŞLUĞA çevrilir (bkz. antlasmaTaraflari), yani ekli hâl de tam kelimedir.
@@ -557,7 +560,7 @@ function antlasmaTaraflari(metin, ekTaraflar, kunyeler) {
   var m = sgNorm(String(metin == null ? "" : metin).replace(/['‘’ʼ`]/g, " "));
   (kunyeler || []).forEach(function (k) {
     if (!k || !k.id || k.id === "osmanli") return;
-    if (_sgGeciyor(m, kunyeCekirdek(k.ad))) ekle(k.id);
+    if (_sgGeciyor(m, kunyeCekirdek(_cekirdekKaynagi(k)))) ekle(k.id);
   });
   return T;
 }
@@ -732,7 +735,7 @@ function sahipKimlikte(key, vK, ids, kunyeIx) {
     if (id === "osmanli" && (key === "osmanli" || key.indexOf("tabi:") === 0)) return true;
     if (key === "tabi:" + id || key === "s:" + id || (h && (key === "s:" + h || key === "tabi:" + h))) return true;
     if (key === "tabi:" && vK && kn) {
-      var c = kunyeCekirdek(kn.ad);
+      var c = kunyeCekirdek(_cekirdekKaynagi(kn));
       if (c && sgNorm(vK).indexOf(c) === 0) return true;
     }
   }

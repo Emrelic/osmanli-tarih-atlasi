@@ -272,7 +272,7 @@ Ceviri.ekle("zh","devlet",{
 "birlesik-iyon-adalari":["联合爱奥尼亚群岛国", "15ff2023"],
 "birom-plato":["乔斯高原诸民族（比罗姆·贾拉瓦）", "63b31c7f"],
 "bitinya":["比提尼亚王国", "05b2b494"],
-"bizans":["拜占庭（东罗马）帝国", "9e364812"],
+"bizans":["罗马帝国（拜占庭）", "3f6c0803"],
 "bizans-afrika-eksarhligi":["拜占庭非洲总督区", "0692ae13"],
 "bizans-katepanlik-italya":["拜占庭意大利卡特潘区", "083429c8"],
 "bobastro":["博瓦斯特罗（伊本·哈夫松酋长国）", "a5824f6f"],

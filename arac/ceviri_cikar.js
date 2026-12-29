@@ -61,6 +61,7 @@ function ekle(s) {
   if (!TR.test(s) && !/(^|[\s(“"'])[A-ZÇĞİÖŞÜ][a-zçğıöşüâîû]{2,}/.test(s)) return;
   if (!TR.test(s) && /^[\w\-.#\s,:%()]+$/.test(s) && /^(?:[a-z\-]+|\d)/.test(s)) return;
   if (/^[\w.#\-:\[\]="' >]+$/.test(s) && !/\s/.test(s) && !/[çğıöşüÇĞİÖŞÜ]/.test(s)) return;   // seçici/kimlik
+  if ((s.match(/\|/g) || []).length >= 3 && !/\s\|\s/.test(s)) return;   // düzenli ifade seçenek listesi ("gün|ay|yıl|…"), okura görünmez
   if (/^(https?:|data\/|js\/|css\/)/.test(s) || /[{};]\s*$/.test(s) || /function\s*\(|=>|\bvar\s/.test(s)) return;
   aday.add(s.replace(/\d+(?:[.,]\d+)*/g, "#"));   // rakam şablonu — js/ceviri.js sozlukBul ile aynı
 }

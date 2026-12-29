@@ -1,3 +1,3 @@
 // Otomatik üretildi — elle düzenlemeyin. Betik: arac/kodla.py dilim-yaz
 window.__DILIM=window.__DILIM||{};
-window.__DILIM["dg_2_2"]={sha:"45780ecc50903e81bb9391d92bb0a0e3c2df16619a860a38961e0305f8374d6c",b64:"AvDFAQJysO+gA5CQ3wMAoJwBoJwBkE4A0IYDsOoBAADwogSneLCcArgwoJkCoLIC3xKA8QQAAI9OsOoBAACQTsC4AgAAkE6w6gEA8JIBAJA12ATQKPgKkDWIDqAGkAP4PPgj2B3oOcAliA6QHPgK2JoB2ATwYNgdiCe4F4gn8BWykQPFARYB2AQApxTHlwGw2wYAoJwBkE6gnAGQTgCQTqCcAQAA39QDn5wBr+oBz4YDv7gCAJ+cAZ+cAY9OAJ+cAd/BAZ+cAd92AACfnAGv6gGPTo9On5wBn5wBAI9On5wBr70QoJwBj06fnAGfnAGPTgCfnAH/8AQAALDqAQA=",kayit:{"s":["0140-01-01","0179-01-01","roma-imp","bosluk","0201-01-01"],"r":[[13550,0,1,2,3,12556,[12621,12584]],[10,1,4,2,3,12281,[12345]],[29,1,4,2,3,12598,[12664]]]}};
+window.__DILIM["dg_2_2"]={sha:"2fbdcf2314df1eba8be248098ec9b75374d5089fed3ec83c6f865a5b68627998",b64:"AAAA",kayit:{"s":["0140-01-01","0179-01-01","roma-imp","bosluk"],"r":[[14261,0,1,2,3,13165,[13230,13192]]]}};

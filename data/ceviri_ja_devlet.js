@@ -272,7 +272,7 @@ Ceviri.ekle("ja","devlet",{
 "birlesik-iyon-adalari":["イオニア諸島合衆国", "15ff2023"],
 "birom-plato":["ジョス高原の諸民族（ビロム・ジャラワ）", "63b31c7f"],
 "bitinya":["ビテュニア王国", "05b2b494"],
-"bizans":["ビザンツ（東ローマ）帝国", "9e364812"],
+"bizans":["ローマ帝国（ビザンツ）", "3f6c0803"],
 "bizans-afrika-eksarhligi":["ビザンツのアフリカ総督領", "0692ae13"],
 "bizans-katepanlik-italya":["ビザンツのイタリア・カテパノ領", "083429c8"],
 "bobastro":["ボバストロ(イブン・ハフスーン首長国)", "a5824f6f"],

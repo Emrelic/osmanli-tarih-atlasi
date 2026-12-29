@@ -272,7 +272,7 @@ Ceviri.ekle("fa","devlet",{
 "birlesik-iyon-adalari":["دولت متحد جزایر ایونی", "15ff2023"],
 "birom-plato":["مردمان فلات جوس (Birom · Jarava)", "63b31c7f"],
 "bitinya":["پادشاهی بیتونیه", "05b2b494"],
-"bizans":["امپراتوری بیزانس (روم شرقی)", "9e364812"],
+"bizans":["امپراتوری روم (بیزانس)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["اگزارخ‌نشین آفریقای بیزانسی", "0692ae13"],
 "bizans-katepanlik-italya":["کاتپانات بیزانسی ایتالیا", "083429c8"],
 "bobastro":["بوباستر (امارت ابن حفصون)", "a5824f6f"],

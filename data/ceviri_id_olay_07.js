@@ -1,6 +1,8 @@
 /* ÇEVİRİ id · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("id","olay",{
+"OLAYLAR_T5_1000B:1192-01-01:0":{"b": ["Guy de Lusignan membeli Siprus, Nikosia menjadi ibu kota", "11017aea"], "d": ["Guy de Lusignan membeli pulau itu dari Templar dan menjadikan Nikosia ibu kota.", "b6494b99"]},
+"OLAYLAR_T5_1000B:1201-03-01:0":{"b": ["Kaloyan merebut Varna", "1237fe7f"], "d": ["Orang Bulgaria di bawah komando Tsar Kaloyan merebut Varna dari Bizantium pada Maret 1201; kota tetap berada dalam batas Negara Bulgaria pada abad ke-13 dan ke-14.", "b60444f8"]},
 "OLAYLAR_T5_1000B:1202-01-01:0":{"b": ["Nishapur digabungkan secara definitif ke Khwarazmshah", "fa4a6cd2"], "d": ["Alaeddin Muhammad b. Tekish menggabungkan kota secara definitif ke wilayah Khwarazmshah.", "58cb9059"]},
 "OLAYLAR_T5_1000B:1204-04-13:0":{"b": ["Semenanjung Gallipoli masuk ke pemerintahan Latin", "27308f59"], "d": ["Setelah Perang Salib Keempat, Gallipoli dan sekitarnya beralih ke pemerintahan Latin pada 1204.", "48b977ad"]},
 "OLAYLAR_T5_1000B:1204-04-13:1":{"b": ["Despotat Epirus didirikan — Ioannina menjadi pusat, Lepanto beralih ke despotat", "d7966877"], "d": ["Setelah Perang Salib Keempat, Mikael Angelos mendirikan Despotat Epirus; Ioannina dijadikan pusat despotat, dan Lepanto tetap berada dalam wilayah despotat.", "632eac4c"]},

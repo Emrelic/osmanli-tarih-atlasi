@@ -18,14 +18,15 @@
 window.YERLESIMLER_HINT_ADALAR = [
 
 { ad:"Saint-Paul (Réunion)", tur:"liman", lat:-21.0096, lon:55.2696, g:1, k:0, kur:"1665-01-01",
+  isg:[{f:"1810-07-09",t:"1815-04-06",d:"ingiltere",kaynak:"başlangıç: London Gazette no.16417, s.1686 (Rowley raporu): 8 Temmuz gecesi teslim isteği, maddeler ertesi sabah imzalandı; bitiş: Thomas, Essai de statistique de l'île Bourbon (Paris 1828), ekler s. 394-396, «Acte de remise de l'île Bourbon»: adanın İngiliz ve Fransız komiserlerin imzaladığı devir tutanağı, 6 Nisan 1815 saat 9, Saint-Denis (archive.org essaidestatisti00thomgoog, OCR metninden okundu). İki belge de adanın bütününü kapsar, Saint-Paul'ü ayrıca anmaz: günler Saint-Paul için ÇIKARIM (post-it #617)."}],
   s:[{f:"1665-01-01",t:"1792-09-22",d:"fransa",kesinlik:"yil",kaynak:"Île Bourbon'un (Réunion) kalıcı iskânı: 1665'te vali Étienne Regnault ilk kolonicilerle geldi; Saint-Paul ilk yerleşme bölgesidir. 1642 (Pronis) ve 1649 (Flacourt) sahiplenmeleri kalıcı iskân DEĞİL. Aday kaynak: Prosper Eve, «Le peuplement de l'île Bourbon», Cahiers d'histoire (Réunion üniv.) — AÇILMADI; web taraması hal.univ-reunion.fr özeti (yıl 1665). HINT-OKYANUSU 28 Ekim 2026."},
-     {f:"1792-09-22",t:"2000-12-31",d:"fransa-cumhuriyet",kaynak:"BEYANLI YAKLAŞIKLIK: Fransa künyesi geçişi (1792-09-22). 1810-1815 İngiliz işgali (Réunion Fransa'ya Paris 1814 ile döndü; ingiliz-mauritius künye maddesi 1814-05-30) bu kayıtta GÖSTERİLMEDİ — kısa işgal için ayrı künye yok; Emre kararı bekliyor."}],
+     {f:"1792-09-22",t:"2000-12-31",d:"fransa-cumhuriyet",kaynak:"BEYANLI YAKLAŞIKLIK: Fransa künyesi geçişi (1792-09-22). 1810-1815 İngiliz işgali isg alanındadır."}],
   kaynak:"koordinat: Saint-Paul belediye merkezi ≈ -21.01, 55.27 (GeoNames; açılmadı) — yaklaşık." },
 
 { ad:"Saint-Denis (Réunion)", tur:"sehir", lat:-20.8789, lon:55.4481, g:2, k:2, kur:"1669-01-01",
-  isg:[{f:"1810-07-09",t:"1815-04-06",d:"ingiltere",kaynak:"başlangıç: London Gazette no.16417, s.1686 (Rowley raporu): 8 Temmuz gecesi teslim isteği, maddeler ertesi sabah imzalandı; bitiş: Revue philanthrope (2012 sayısı, yayıncı notu): «Les autorités françaises sont installées le 6 avril 1815.» (leboucan.fr/images/Revuephilanthrope/2012) — TEK KAYNAK, derginin akademik ağırlığı sınanmadı"}],
+  isg:[{f:"1810-07-09",t:"1815-04-06",d:"ingiltere",kaynak:"başlangıç: London Gazette no.16417, s.1686 (Rowley raporu): 8 Temmuz gecesi teslim isteği, maddeler ertesi sabah imzalandı; bitiş: Thomas, Essai de statistique de l'île Bourbon (Paris 1828), ekler s. 394-396, «Acte de remise de l'île Bourbon»: adanın İngiliz ve Fransız komiserlerin imzaladığı devir tutanağı, 6 Nisan 1815 saat 9, Saint-Denis (archive.org essaidestatisti00thomgoog, OCR metninden okundu)"}],
   s:[{f:"1669-01-01",t:"1792-09-22",d:"fransa",kesinlik:"yil",kaynak:"Saint-Denis 1669'da kuruldu, 1738'de Bourbon'un idari merkezi oldu (adayı Mascarene idaresi: Compagnie des Indes). Aday kaynak: Eve (Réunion üniv.) — AÇILMADI; yıl hassasiyeti. HINT-OKYANUSU 28 Ekim 2026."},
-     {f:"1792-09-22",t:"2000-12-31",d:"fransa-cumhuriyet",kaynak:"BEYANLI YAKLAŞIKLIK: 1810-1815 İngiliz işgali gösterilmedi (bkz. Saint-Paul)."}],
+     {f:"1792-09-22",t:"2000-12-31",d:"fransa-cumhuriyet",kaynak:"BEYANLI YAKLAŞIKLIK: Fransa künyesi geçişi (1792-09-22). 1810-1815 İngiliz işgali isg alanındadır."}],
   kaynak:"koordinat: GeoNames Saint-Denis (-20.8789, 55.4481) — yaklaşık." },
 
 { ad:"Victoria (Mahé, Seyşeller)", tur:"liman", lat:-4.6200, lon:55.4540, g:2, k:1, kur:"1778-01-01",
