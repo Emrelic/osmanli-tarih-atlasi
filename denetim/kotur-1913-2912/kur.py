@@ -39,7 +39,7 @@ for ad, ps in (("Harchin'den", [kot, sero, bay, har, mir, cal, kam, zin]), ("Sit
 json.dump({"kotur": yaz(kotur), "bacirge": yaz(bac)}, open(D + "taslak.json", "w"))
 print(len(yaz(kotur)), yaz(kotur)); print(len(yaz(bac)), yaz(bac))
 from shapely import contains_xy
-H = {"IR": {"Haratil": (44.2952, 38.4948), "Cillik": (44.2461, 38.3983), "Panamerik": (44.2323, 38.3456), "Belecuk": (44.3398, 38.5335), "Razi": (44.3423, 38.4869), "Sero": (44.6427, 37.7275), "Sartak": (44.6304, 37.762), "Behik": (44.6631, 37.7128)}, "TR": {"Kevlik": (44.2397, 38.5083), "Hanik": (44.4398, 38.3188), "Bajirge": (44.6010, 37.7114)}}
+H = {"IR": {"Haratil": (44.2952, 38.4948), "Cillik": (44.2461, 38.3983), "Panamerik": (44.2323, 38.3456), "Belecuk": (44.3398, 38.5335), "Razi": (44.3423, 38.4869), "Sero": (44.6427, 37.7275), "Sartak": (44.6304, 37.762), "Behik": (44.6631, 37.7128)}, "TR": {"Kevlik": (44.2397, 38.5083), "Yamanyurt": (44.27275, 38.54474), "Satmanis": (44.16651, 38.47717), "Hanik": (44.4398, 38.3188), "Bajirge": (44.6010, 37.7114)}}
 def dogu(h, p):
     L_ = LineString(h); q = L_.interpolate(L_.project(Point(p))); d = L_.project(q); a = L_.interpolate(max(0, d - .004)); b = L_.interpolate(d + .004)
     return "IR" if (b.x - a.x) * (p[1] - a.y) - (b.y - a.y) * (p[0] - a.x) > 0 else "TR"
