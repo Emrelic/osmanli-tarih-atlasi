@@ -1831,3 +1831,11 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-TEYITAVR-1800 — Cisalpin’in yeniden kuruluşu: 4 ↔ 17 Haziran 1800
+
+Treccani DBI «Marescalchi»: 17 Haziran 1800 · İtalyan Devlet Arşivleri rehberi (CAI2300, yalnız arama özetinde görüldü, sayfa açılamadı): 4 Haziran. Atlas 4 Haziran (m-026689 ve yerleşim uçları) DEĞİŞMEDİ. Üçüncü kaynak okunmadı.
+
+## Ç-TEYITAVR-1814 — Lombardiya’nın Avusturya’ya geçişi: 16 ↔ 28 Nisan 1814 (KAPANDI: 28 Nisan)
+
+16 Nisan Schiarino-Rizzino mütarekesi Adige’yi sınır yaptı (DBI «Beauharnais»), Milano’ya Avusturya 28 Nisan’da girdi (DBI «Porta»; Treccani EI «Mantova»: Fransız devri 28 Nisan 1814’e dek).
