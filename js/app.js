@@ -157,14 +157,132 @@ function bosMetin(s) {
   var t = window.BOS_METIN;
   return (t && Object.prototype.hasOwnProperty.call(t, s)) ? t[s] : s;
 }
-function olayTarihYazi(o) { return o.gun || kesinlikliYazi(o.t, o.gi, o.kesinlik); }
+// GUN-ETIKETI-2912 — `gun:` alanı tarihin yanında çalışma notu da taşır ("1600 — yıl hassasiyeti ·
+// TDV … vermiyor (… ölçümü)"). Okur yalnız TARİHİ görür; veri ve çeviri özeti DEĞİŞMEZ.
+// Parça (parantez, "—", "·", ";") ancak bütün sözcükleri tarih sözcüğüyse kalır; kaynak, hassasiyet,
+// ölçüm, dosya kodu düşer. Geriye tarih kalmazsa "" döner, çağıran `kesinlikliYazi`ya iner.
+var _TARIH_SOZ = new RegExp("^(?:" + [
+  "(?:ocak|şubat|subat|mart|nisan|may[ıi]s|haziran|temmuz|a[ğg]ustos|eyl[üu]l|ekim|kas[ıi]m)(?:[ıiuü]|[ıi]n)?|aral[ıi][kğ](?:ı|ın)?",
+  "tašritu|arahsamnu|addaru|abu|ulûlu|adukanaiša|nisannu|geleneksel",
+  "muharrem|safer|reb[iî][uü]levvel|reb[iî][uü]l[aâ]h[iı]r|reb[iî][uü]ss[aâ]n[iî]|cem[aâ]ziyelevvel|cem[aâ]ziyel[aâ]h[iı]r|receb|recep|[şs][aâ]ban|ramazan|[şs]evv[aâ]l|zilkade|zilhicce",
+  "m[öos]|h|hicr[iîı]|m|mil[aâ]d[iî]|jülyen|gregoryen|rum[iîı]|takvim[ei]?|takvimiyle|takvimle|takviminde|takvimine|ingiliz|göre|eski|rus|rusya|e\\.?t|y\\.?t",
+  "yaklaşık|yak|civar[ıi]|dolay[ıi]|dolaylar[ıi]|c|ca|d|muhtemelen|kesin|değil|bilinmiyor|belirsiz|tartışmalı|olası|en|erken|geç|orta|nokta|nokta?sı|tarih|tarihi",
+  "aras[ıi]|ile|ve|veya|ya|da|de|kadar|önce|sonra|öncesi|sonrası|ilk|son|iki|ikinci|üçüncü|dördüncü|ertesi",
+  "doğru|itibaren|kısa|süre|hemen|daha|içinde|dönümü|aylar|mevsimi|sefer|hac|olasılıkla|yarisi|yüzyıllar|yıllarına|yıllarında|aralığı|aralığında|ce|cal",
+  "gün|günü|ay|ayı|yıl|yılı|yılları|yy|yüzyıl|yüzyılı|yüzyılın|binyıl|binyılın|çeyrek|çeyreği|yarı|yarısı|onyıl|başı|başları|başlangıcı|ortası|ortaları|sonu|sonları",
+  "ilkbahar[ıi]?|bahar[ıi]?|yaz[ıi]?|sonbahar[ıi]?|güz[üu]?|kış[ıi]?|gece|gecesi|akşamı|sabahı|öğle|pazartesi|salı|çarşamba|perşembe|cuma|cumartesi|pazar",
+  "[ivx]+|[ıvx]+|in|ın|un|ün|nin|nın|nun|nün|den|dan|ten|tan|te|ta|ler|lar|ye|ya|e|a|i|u|ü|yi|yı"
+].join("|") + ")$");
+var _TARIH_NOT = /hassas|teyit|kaynak|yalnız|yaln[iı]z|vermez|verir|verm|doğrulan/;
+// Ay+gün yazılı ama not "yalnız yıl/gün yok" diyorsa not düşerken belirsizlik düşmez.
+var _TARIH_SUPHE = /^(?:\[?yalnız (?:yıl|ay)|(?:kaynak |tdv )?(?:yalnız )?yıl (?:hassas|düzey|ver)|yıl(?:$|[;,)])|(?:gün|günü)(?:\/ay)? (?:kaynakta |tdv'de )?(?:teyitsiz|kesin değil|yok|bilinm|verme|verilme|belirsiz))/;
+var _HICRI_AY = /muharrem|safer|rebî|cemâz|receb|şâban|ramazan|şevv|zilk|zilh/i;
+var _HICRI_NOT = /(?:TDV:? '?|m[iî]lâdî gün verir \()((?:\d{1,2} )?(?:Muharrem|Safer|Rebî\S+|Cemâz\S+|Receb|Şâban|Ramazan|Şevvâ?a?l|Zilkade|Zilhicce) \d{1,4})(?=[';)\s]|$)/;
+var _tarihOnbellek = Object.create(null);
+// Çin/Kore/Japon saltanat devri yılı ("Qianhua 1", "Zhiyuan 13") hicrî karşılık gibi tarihtir; bibliyografya adı değildir.
+var _DONEM_ADI = /^(?!(?:January|May|August|December|Vostok|Stela|Xin Tangshu)\b)[A-Z][a-zü]{2,}(?: [A-Z][a-zü]+)? \d{1,2}(?:\. yıl)?(?: \d{1,2}\. ay(?: \d{1,2}\. gün)?)?$/;
+function _tarihMi(p) {
+  var k = p.toLocaleLowerCase("tr").replace(/i̇/g, "i");
+  if (_TARIH_NOT.test(k)) return false;
+  if (/[\u3400-\u9fff]/.test(k)) return !/[a-zçğıöşü]{3,}.*[a-zçğıöşü]{3,}.*[a-zçğıöşü]{3,}/.test(k) && /\d/.test(k);
+  var s = k.match(/[a-z\u00df-\u024f]+/g) || [];
+  if (!s.length) return /\d/.test(k);
+  if (!s.every(function (w) { return _TARIH_SOZ.test(w); })) return false;
+  // Tek başına "yıl", "gün" gibi birim adı hassasiyet etiketidir, tarih değildir.
+  return /\d|bilinmiyor|belirsiz|değil|tartışmalı|yaklaşık|civar|dolay|muhtemelen|olası|jülyen|gregoryen|takvim|binyıl|yüzyıl|bahar|yaz[ıi]?$|kış|orta nokta|gece|yy|sonu$|başı$|şubat|mart|nisan|haziran|temmuz|ekim|receb|safer|şevv|şâban|zil|rebî|cemâz|muharrem|ocak|may[ıi]s|a[ğg]ustos|eyl[üu]l|kas[ıi]m|aral[ıi]k|ramazan/.test(k);
+}
+function _tarihSuz(p) {   // parça içindeki ";" ve "," bölümlerinden tarih olanlar
+  if (_tarihMi(p)) return p.trim();
+  var r = [];
+  p.split(/\s*;\s*|\s+[—·|]\s+/).forEach(function (q) {
+    if (_tarihMi(q) || _DONEM_ADI.test(q)) r.push(q);
+    else q.split(/\s*[,:]\s*/).forEach(function (z, zi) { if ((!zi || !/\d/.test(z.replace(/^Jülyen .*/, "").replace(/^\d\d? [^\s\d]+$/, ""))) && _tarihMi(z) || _DONEM_ADI.test(z)) r.push(z); });
+  });
+  return r.join(", ").trim();
+}
+function _tarihYerli(p) {   // "Arabat: 29 Haziran 1771" — yer adı + tarih
+  var m = /^\s*([^\d:]{2,40}): (.+)$/.exec(p);
+  return !!m && !_TARIH_NOT.test(m[1].toLocaleLowerCase("tr")) && !/TDV|gün|yıl|takvim/.test(m[1]) && _tarihMi(m[2]);
+}
+function _tarihOlayli(p) {   // "3 Mayıs 1833 rıza · 6 Mayıs 1833 ferman" — iki tarihli olay
+  var m = /^\s*(\d{1,2} [^\s\d]+ \d{3,4}) ([^\d:]{3,24})$/.exec(p);
+  return !!m && _tarihMi(m[1]) && !/TDV|kaynak|gün|yıl/.test(m[2]);
+}
+function _tarihOnek(h) {   // "27 Kasım 1912 Fransız-İspanyol … antlaşması" → "27 Kasım 1912"; arkada rakam varsa dokunma
+  var w = h.trim().split(" "), n = w.length;
+  while (--n > 0) {
+    var o = w.slice(0, n).join(" ");
+    if (/\d/.test(o) && !/(?: =| [IVX]+\.| ilk| ya da| kısa| ve)$/.test(o) && _tarihMi(o.replace(/[()]/g, " "))) return /\d/.test(w.slice(n).join(" ")) ? "" : o;
+  }
+  return "";
+}
+function tarihEtiketi(gun) {
+  if (typeof gun !== "string") return gun ? String(gun) : "";
+  if (gun in _tarihOnbellek) return _tarihOnbellek[gun];
+  // baştaki etiket ("yalnız yıl:", "gün komşudan:") ve tırnak tarih değildir
+  var s = gun.replace(/\s+/g, " ").trim().replace("kaynak yıl aralığı verir: ", "")
+    .replace(/\(TDV: (\d+ \S+) — eski takvim\)/, "(eski takvim $1)").replace(/ — hicrî \d+ yılı .*$/, "").replace(/^(\d+ H\.) \(TDV: (\d{3,4})\)/, "$1 ($2)")
+    .replace(/\((?:Rus|Yunan) kayna\S+ (?:Jülyen )?(\d+ [^\s)]+)(?: Jülyen)?\)/, "(Jülyen $1)").replace(/^(?:yalnız yıl:? |yıl yaklaşık: |gün komşudan: |M&G: )/, "").replace(/\s*→ 01-01$/, "").replace(/,\s*güvenli uç [^()]*$/, "").replace(/^['"]([^'"]+)['"]$/, "$1"), atilan = [], ayrac = [], ana = "", d = 0, t = "", donem = false, yerli = false;
+  // "ALT SINIR; saltanat MÖ 1200–800" → en erken/en geç uç; aralığın kendisi okura daha açık.
+  s = s.replace(/\((?:ALT|ÜST) SINIR;[^()]*?((?:MÖ|MS)? ?\d+ ?[–-] ?(?:MÖ |MS )?\d+)\)/, "($1 arası)");
+  for (var i = 0; i < s.length; i++) {      // dengeli parantez ayır
+    var c = s[i];
+    if (c === "(" || c === "[") { if (!d++) { ana += "\u0001"; t = ""; continue; } }
+    else if ((c === ")" || c === "]") && d) { if (!--d) { ayrac.push(t); continue; } }
+    if (d) t += c; else ana += c;
+  }
+  if (d) ayrac.push(t);
+  ana = ana.replace(/(\d{3,4}|\u0001)\. [A-ZÇĞİÖŞÜ][^]*$/, function (z, a) { atilan.push(z.slice(a.length)); return a; });   // cümle
+  var bol = ana.split(/(\s*;\s*|\s+[—·|→]\s+|\s+[–-]\s+(?=[A-Za-zÇĞİÖŞÜçğıöşü]))/), ai = 0, cik = "";
+  for (var b = 0; b < bol.length; b += 2) {
+    var ham = bol[b], duz = ham.replace(/\u0001/g, " "), kal = b === 0 || _tarihMi(duz) || (yerli && (_tarihYerli(duz) || _tarihOlayli(duz)));
+    if (b === 0) yerli = kal && (/:/.test(duz) ? _tarihYerli(duz) : _tarihOlayli(duz) && bol.some(function (q, qi) { return qi > 1 && !(qi % 2) && _tarihOlayli(q.replace(/\u0001/g, " ")); }));
+    var n = 0;
+    ham = ham.replace(/\s*\u0001/g, function () {
+      var ic = ayrac[ai++] || "", x = _tarihSuz(ic); n++;
+      if (x !== ic.trim()) atilan.push(ic);
+      return x && duz.indexOf(x) < 0 ? " (" + x + ")" : "";
+    });
+    if (b === 0 && !_tarihMi(duz)) {        // baş parça: ilk virgüle/nota kadar olan tarih
+      var on = ham.split(/,\s+/), tut = [];
+      for (var j = 0; j < on.length && _tarihMi(on[j].replace(/[()]/g, " ")); j++) tut.push(on[j]);
+      if (tut.length) { if (tut.length < on.length) atilan.push(on.slice(tut.length).join(", ")); ham = tut.join(", "); }
+      else if (/(?:dönemi|devri|devirleri|saltanatı|saltanatının sonları|çağı)\s*$/.test(duz.trim()) && duz.length < 60) { donem = true; }
+      else if (yerli) { /* olduğu gibi */ }
+      else if (/TDV|RAH|kaynak|HAKEM|ADAY|hassas/.test(duz)) ham = "";   // kaynak cümlesi: tarih `t`den yazılır
+      else if (!/^['"]/.test(ham) && (on = _tarihOnek(ham))) { atilan.push(ham.slice(on.length)); ham = on; }
+      else if (!/\d/.test(duz)) { if (duz.trim()) atilan.push(duz); ham = ham.trim() !== duz.trim() ? ham.replace(duz.trim(), "") : ""; }
+    }
+    if (kal) cik += (cik && b ? (/;/.test(bol[b - 1]) ? "; " : bol[b - 1]) : "") + ham; else atilan.push(ham);
+  }
+  cik = cik.replace(/\s+/g, " ").replace(/\s+([,;)])/g, "$1").replace(/^[\s,;—·–]+|[\s,;:—·]+$/g, "").trim();
+  cik = cik.replace(/^\(([^()]*)\)$/, "$1");
+  if (!/\d|yüzyıl|binyıl|yy/.test(cik) && !donem) cik = "";
+  // Hicrî karşılık yalnız kaynak cümlesindeyse kurtar: "15 Ekim 961 (TDV: 2 Ramazan 350)".
+  var hic = cik && !_HICRI_AY.test(cik) && _HICRI_NOT.exec(atilan.join("; "));
+  if (hic) cik += " (" + hic[1] + ")";
+  else if (cik && !/\bH\b|h\./.test(cik) && (hic = /verir: ((?:H\. ?)?\d{1,4}(?:-\d+)?(?: H\.?)?)(?=\)|;|$)/.exec(atilan.join(";"))) && /H/.test(hic[1])) cik += " (" + hic[1] + ")";
+  // Hicrî/milâdî çift yalnız kaynak cümlesinin içindeyse kurtar: "1043 (Iranica 434/1043 verir)".
+  var cift = cik && !/\d\s*[\/(]|\bH\b|hicr|h\./i.test(cik) && /(?:^|[^\d\/])(\d{1,4}\/(\d{3,4})(?:-\d\d)?)(?![\d\/])/.exec(atilan.join("; "));
+  if (cift && !/MÖ/.test(cik) && Math.abs(parseInt(cift[1], 10) - cift[2]) > 2 && new RegExp("(?:^|\\D)" + cift[2] + "(?:\\D|$)").test(cik)) cik += " (" + cift[1] + ")";
+  var suphe = atilan.some(function (a) { return _TARIH_SUPHE.test(a.trim().toLocaleLowerCase("tr")); });
+  if (cik && suphe && !/bilinmiyor|değil|belirsiz|yaklaşık|civar/.test(cik) &&
+      (/^\d{1,2} [A-ZÇĞİÖŞÜ][a-zçğıöşü]+ /.test(cik) || /^-?\d{3,4}-\d\d-\d\d/.test(cik))) cik += " (gün kesin değil)";
+  return (_tarihOnbellek[gun] = cik);
+}
+// Etiketten tarih çıkmazsa: not "yalnız yıl" diyorsa yıl, yoksa kaydın hassasiyeti.
+function _tarihYedek(o) {
+  if (!o.kesinlik && o.t && /yıl (?:verir|hassas)|yalnız yıl|gün yok/i.test(o.gun || "")) return yilDizgi(o.t);
+  return kesinlikliYazi(o.t, o.gi != null ? o.gi : (o.t ? gunIdx(o.t) : o.gi), o.kesinlik);
+}
+function olayTarihYazi(o) { return tarihEtiketi(o.gun) || _tarihYedek(o); }
 // ZAMAN-GENİŞ-1008 — devlet kronolojisi listeleri tarihi HAM ISO basıyordu
 // ("1100-01-01"); 1281 öncesi maddelerin çoğu yıl hassasiyetli ve "-01-01"
 // onlarda 1 Ocak DEĞİL "gün bilinmiyor" demek. Kısa biçim KORUNUR (gün
 // biliniyorsa ISO aynen), yalnız sahte kesinlik düşer.
 function kisaTarihYazi(m) {
   if (!m) return "";
-  if (m.gun) return m.gun;
+  if (m.gun) return tarihEtiketi(m.gun) || _tarihYedek(m);
   // ZAMAN-ATLAMA-1021: .slice(0, 10) "-3099-01-01"i "-3099-01-0"a kesiyordu (MÖ'de 11 karakter)
   var ham = String(m.t || "").replace(/^([+-]?\d{1,6}(?:-\d{2}(?:-\d{2})?)?).*$/, "$1"), kb = kesinlikBirimi(m.kesinlik);
   if ((kb && kb !== "gun") || /-01-01$/.test(ham) || !/^[+-]?\d+-\d\d-\d\d$/.test(ham))
@@ -5663,7 +5781,7 @@ function sehirGuncelle(t) {
               // Aynı şehir birden çok maddede geçerse EN SON (en yakın) kazanır;
               // AYNI maddede birden çok alanda geçerse İLK alan kazanır.
               if (!(fetihTarihi[si] && fetihTarihi[si].gi === o.gi))
-                fetihTarihi[si] = { t: o.gun || idxYazi(o.gi),
+                fetihTarihi[si] = { t: o.gun ? olayTarihYazi(o) : idxYazi(o.gi),
                                     yon: yonler[yi][1], gi: o.gi };
               break;
             }
@@ -10837,7 +10955,7 @@ var detayIndex = -1;
 function detayAc(i) {
   detayIndex = i;
   var o = olaylar[i];
-  document.getElementById("detay-tarih").textContent = o.gun || idxYazi(o.gi);
+  document.getElementById("detay-tarih").textContent = o.gun ? olayTarihYazi(o) : idxYazi(o.gi);
   document.getElementById("detay-baslik").textContent = o.b;
   var meta = document.getElementById("detay-meta");
   meta.innerHTML = "";
@@ -13664,7 +13782,7 @@ function ayniGunSeridiGuncelle(o) {
 
 function obGoster(o) {
   obSonIndeks = olaylar.indexOf(o);   // panelde NE var: obTazele bununla karşılaştırır
-  document.getElementById("ob-tarih").textContent = o.gun || idxYazi(o.gi);
+  document.getElementById("ob-tarih").textContent = o.gun ? olayTarihYazi(o) : idxYazi(o.gi);
   document.getElementById("ob-baslik").textContent = o.b;
   document.getElementById("ob-baslik").style.borderLeft = "";   // çok devletli akıştan kalan devlet rengi şeridi
   document.getElementById("ob-baslik").style.paddingLeft = "";
