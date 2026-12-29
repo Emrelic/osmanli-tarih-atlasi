@@ -272,7 +272,7 @@ Ceviri.ekle("es","devlet",{
 "birlesik-iyon-adalari":["Estado Unido de las Islas Jónicas", "15ff2023"],
 "birom-plato":["Pueblos de la meseta de Jos (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Reino de Bitinia", "05b2b494"],
-"bizans":["Imperio bizantino (Imperio romano de Oriente)", "9e364812"],
+"bizans":["Imperio romano (Bizancio)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Exarcado bizantino de África", "0692ae13"],
 "bizans-katepanlik-italya":["Catepanado bizantino de Italia", "083429c8"],
 "bobastro":["Bobastro (emirato de Ibn Hafsun)", "a5824f6f"],

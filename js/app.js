@@ -220,7 +220,7 @@ function tarihEtiketi(gun) {
   if (typeof gun !== "string") return gun ? String(gun) : "";
   if (gun in _tarihOnbellek) return _tarihOnbellek[gun];
   // baştaki etiket ("yalnız yıl:", "gün komşudan:") ve tırnak tarih değildir
-  var s = gun.replace(/\s+/g, " ").trim().replace("kaynak yıl aralığı verir: ", "")
+  var s = gun.replace(/\s+/g, " ").trim().replace(/kaynak yıl aralığı verir: /, "")
     .replace(/\(TDV: (\d+ \S+) — eski takvim\)/, "(eski takvim $1)").replace(/ — hicrî \d+ yılı .*$/, "").replace(/^(\d+ H\.) \(TDV: (\d{3,4})\)/, "$1 ($2)")
     .replace(/\((?:Rus|Yunan) kayna\S+ (?:Jülyen )?(\d+ [^\s)]+)(?: Jülyen)?\)/, "(Jülyen $1)").replace(/^(?:yalnız yıl:? |yıl yaklaşık: |gün komşudan: |M&G: )/, "").replace(/\s*→ 01-01$/, "").replace(/,\s*güvenli uç [^()]*$/, "").replace(/^['"]([^'"]+)['"]$/, "$1"), atilan = [], ayrac = [], ana = "", d = 0, t = "", donem = false, yerli = false;
   // "ALT SINIR; saltanat MÖ 1200–800" → en erken/en geç uç; aralığın kendisi okura daha açık.

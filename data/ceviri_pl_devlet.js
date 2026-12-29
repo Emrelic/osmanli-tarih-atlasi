@@ -272,7 +272,7 @@ Ceviri.ekle("pl","devlet",{
 "birlesik-iyon-adalari":["Państwo Zjednoczonych Wysp Jońskich", "15ff2023"],
 "birom-plato":["Ludy Wyżyny Jos (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Królestwo Bitynii", "05b2b494"],
-"bizans":["Cesarstwo Bizantyńskie (Cesarstwo Wschodniorzymskie)", "9e364812"],
+"bizans":["Cesarstwo Rzymskie (Bizancjum)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Egzarchat Afryki (bizantyński)", "0692ae13"],
 "bizans-katepanlik-italya":["Katepanat Italii (bizantyński)", "083429c8"],
 "bobastro":["Bobastro (Emirat Ibn Hafsuna)", "a5824f6f"],

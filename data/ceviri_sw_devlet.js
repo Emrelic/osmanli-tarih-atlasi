@@ -272,7 +272,7 @@ Ceviri.ekle("sw","devlet",{
 "birlesik-iyon-adalari":["Dola ya Visiwa vya Ionia Vilivyoungana", "15ff2023"],
 "birom-plato":["Watu wa Uwanda wa Jos (Birom · Jarawa)", "63b31c7f"],
 "bitinya":["Ufalme wa Bithynia", "05b2b494"],
-"bizans":["Milki ya Bizanti (Roma ya Mashariki)", "9e364812"],
+"bizans":["Dola la Roma (Bizanti)", "3f6c0803"],
 "bizans-afrika-eksarhligi":["Uekzarki wa Afrika wa Bizanti", "0692ae13"],
 "bizans-katepanlik-italya":["Katepanate ya Bizanti ya Italia", "083429c8"],
 "bobastro":["Bobastro (Umirati wa Ibn Hafsun)", "a5824f6f"],
