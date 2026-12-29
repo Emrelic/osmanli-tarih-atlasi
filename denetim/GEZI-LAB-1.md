@@ -15,6 +15,10 @@ GitHub token'ı 401 verdiği için not AÇILMADI; aşağıdaki "Aday" satırlar�
 | Entekīre (Antequera) | nokta yok (m-009229 haritada karşılıksız) | granada 1281 → kastilya 1410 (yıl) → ispanya 1479-01-19 | Treccani EI «Antequera»: Eylül 1410 · TDV «Gırnata»: 1410 |
 | Écija (İsticce) | bit 1281 | kastilya 1281 → ispanya 1479-01-19 | Treccani EI «Ecija»: 1265 (kral adı çelişkili, beyanlı) |
 | Arjona (Arcûne) | bit 1281 | kastilya 1281 → ispanya 1479-01-19 | TDV «Kastilya», «Endülüs»: 1246 |
+| Talavera | bit 1281 | kastilya 1281 → ispanya 1479-01-19 | Treccani EI «Talavera de la Reina»: 1082 VI. Alfonso |
+| Jaca | bit 1281 | aragon 1281 → ispanya 1479-01-19 | Treccani EI «Jaca»: Aragon krallığının beşiği, 1141 Navarra kuşatması başarısız (BEYANLI YAKLAŞIKLIK) |
+
+Kontroller: beşinde de 3 km içinde canlı nokta yok (15 km'de de yok). Yeni kırılmalar 1410-01-01 (m-009229) ve 1479-01-19 (Toledo ve Girona ile aynı kırılma).
 
 ## Aday (not açılacak, kaynak okunacak)
 
@@ -27,6 +31,7 @@ GitHub token'ı 401 verdiği için not AÇILMADI; aşağıdaki "Aday" satırlar�
 | L5 | Tarifa (Tarîf) | 1292 | Nokta yok; m-007782 haritada karşılıksız | TDV «Nasrîler» olayı anar, gün yok |
 | L6 | Ronda | 1281-1485 | Kaynak yalnız Britannica 1911 (KISMİ DESTEK) | TDV'de «Runde» maddesi yok; RAH ya da hakemli kaynak gerekli |
 | L7 | Ainsa | 1400 | `__BOSLUK__` (Aragon içinde) | Okunmadı |
-| L8 | Endülüs'te kalan 21 bit-1281 kaydı | 1281+ | Aynı sınıf | Tek tek: yer o devirde var mı, sahibi kim |
+| L8 | Uclés, Sagunto, Santarém, Besalú, Albarracín, Ilipa (Alcalá del Río), Auch | 1281+ | bit 1281, kent 1281 sonrası da var | Treccani denendi: Uclés ve Santarém yanlış maddeye düştü; Sagunto 1281 sahibini vermiyor. Albarracín 1284'e dek Azagra senyörlüğü, ayrı künye ister. Auch Gaskonya, sahibi tartışmalı |
+| L9 | Bölge, harabe ve tarih öncesi bit-1281 kayıtları (Lusitania, Baetica, Gallaecia, Endülüs, İspanya, Emporion, Cangas, Numantia, Bobastro, Los Millares, El Argar) | - | Uzatılmaz | 1281 sonrası canlı yer değil |
 
 Mac'in GEZI-AVRUPA-1 listesindeki İtalya ve Sardinya maddeleri (m-008105, m-008113, m-008138, m-007746, m-009364, m-009438, m-009163, m-010487, m-010623, m-010126, m-013202) bu turda okunmadı; Mac'in düzelttikleri (Como, Benevento) yeniden açılmaz.
