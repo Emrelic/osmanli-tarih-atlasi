@@ -3010,3 +3010,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-KASA-2912-TEL (29.12.2026, KASA): Telangana düzeltmesi (Golkonda ~1365'e, Varangal 1424'e kadar nayaklar; m-632101, m-632102) postit-kasa-gece-2912'de; not AÇILAMADI (not.py ritim sınırı: KASA'da 5 not çözüm bekliyor). Sınır açılınca not açılacak (metin: scratchpad not_telangana.md; kaynak CHI c.III). AÇIK: Râcahmundry ve Masulipatnam 1347'den beri Behmenî görünüyor; CHI c.III 1470'lerde alındıklarını anlatıyor, DÜZELTİLMEDİ.
 - [ ] B-EMRELIC-1229-631 (29.12.2026): m-024818 (1492 Kaheti elçiliği) yalnız EB1911'e dayanıyor; akademik kaynak okunmadı.
 - [ ] B-EMRELIC-1229-TESALYA (29.12.2026): Tesalya 1311-1390 yerel yönetimleri (Neopatras Doukasları, Gavrielopoulos, Sırp/Simeon, Philanthropenos) için künye + boya yok — motor penceresi. Dömeke 1311-1388 Katalan kaldı (ABİ MERKEZ Kardiçe artık boşluk; İzdin'e bağlanmalı mı ölçülecek).
+
+## #636 — Kotur 1794-1849 (açık soru, HAVVA 29.12)
+
+- **B-HAVVA-1229-636** · Atlas Kotur’u 1794-1849 Kaçar gösteriyor. Derviş Paşa lâyihasına dayanan anlatıda (Uluerler 2015, `post-it #162` notu; Türk-Yiğit, ASEAD) yer 1824/5 ya da 1830-31’e kadar Van’a bağlı Mahmudî’nindir; bu Osmanlı tarafının iddiasıdır, İran tersini söyler. Geçiş yılı için tarafsız ikinci kaynak **denenmedi**. Ayrıca 1878-07-13 antlaşma günüdür; fiilî devir günü **bulunamadı** (1883 sonunda tamamlanmamıştı).
+
+## #627 — 1856-57 Kaçar işgali yazıldı, günler yaklaşık (HAVVA 29.12)
+
+- **B-HAVVA-1229-627b** · Giriş günü Iranica (Calmard) yalnız “Ekim 1856 sonu” diyor; boşaltma günü akademik kaynakta **bulunamadı** (Standish 1966 **okunmadı**). Bitiş 1857-05-02 antlaşma onayıdır. 1857-1863 Herat Emirliği dilimi motor penceresini bekliyor (değişmedi).
