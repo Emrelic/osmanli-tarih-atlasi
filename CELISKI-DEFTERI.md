@@ -1818,3 +1818,4 @@ Enciclopedia Italiana «Filippopoli»: 1208-1235 Latin, 1235'ten Bulgar, 1261 do
 ## Ç-1243-RESULAYN — Hârezmliler'in Re'sülayn yenilgisi: 5 / 6 Nisan 1241 / 1240 (#643, MAC 29.12.2026) — AÇIK
 
 Ünal 2025 s.739: 21 Ramazân 638 / 5 Nisan 1241. Paydaş-Narin 2022 s.48: 6 Nisan 1241. Gül, Belleten 257 (2006): 1240. Hicrî günü veren Ünal'ın günü yazıldı (Harran, Rakka, Akçakale, Suruç; ALT SINIR).
+- [ ] C-KASA-ANI (29.12.2026): Ani'nin Curmagun kuvvetlerince alınışı 1236 (Büyükçınar 2018, Mxit'ar Ayrivanetsi'ye dayanarak, dergipark 614787) · 1239 (Özmenli 2021, Dashdondog 2011 s.58'e dayanarak, dergipark 1984658). Atlas: 1239 (hakem araştırması yapılmadı).
