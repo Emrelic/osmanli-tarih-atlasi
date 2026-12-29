@@ -1,6 +1,6 @@
 // MADDE MADDE HARİTA GEZİSİ — kronolojiyi sırayla yürür (Emre, 27 Aralık 2026).
 //
-//   node arac/gezi_madde.js sirada <devlet> [10]   sıradaki maddeler: tarih, başlık, detay, sitede açan bağlantı
+//   node arac/gezi_madde.js sirada <devlet> [10] [baş gün] [bitiş gün]   sıradaki maddeler: tarih, başlık, detay, bağlantı
 //   node arac/gezi_madde.js bakti <devlet> <t#n>...   bu maddelerin HARİTASINA bakıldı (madde madde yazılır)
 //   node arac/gezi_madde.js bitti <devlet> <t#n>      o maddeye KADAR metin okundu; dilimin %80'i `bakti` ile yazılmış olmalı
 //   node arac/gezi_madde.js durum <devlet>
@@ -81,7 +81,8 @@ if (is === "tekrar") {
 } else if (is === "durum") {
   console.log(devlet + ": " + bas + "/" + l.length + " maddenin metni okundu, " + l.filter(m => bakilan.has(m.k)).length + " tanesinin haritasına bakıldı" + (son ? " · son " + son : ""));
 } else {   // Emre 29.12: haritasına bakılmamış bütün maddeler baştan, sırayla (metin ucu ayrı tutulur)
-  const kalan = l.filter(m => !bakilan.has(m.k));
+  // Ek 2 ve 3: aralık (YYYY-AA-GG YYYY-AA-GG). Makineler Osmanlı'yı bölüşür; defterler ayrı makinededir.
+  const kalan = l.filter(m => !bakilan.has(m.k) && (!ekler[1] || say(m.t) >= say(ekler[1])) && (!ekler[2] || say(m.t) < say(ekler[2])));
   if (!kalan.length) { console.log("madde kalmadı"); process.exit(3); }
   console.log(devlet + " · haritasına bakılmamış " + kalan.length + "/" + l.length);
   for (const m of kalan.slice(0, +ek || 10))
