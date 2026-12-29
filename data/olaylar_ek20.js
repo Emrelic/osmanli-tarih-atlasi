@@ -377,8 +377,8 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"25 Nisan 1804 Rus takvimi (Jülyen) sayıldı → 7 Mayıs 1804 Gregoryen; makaleler takvimi belirtmiyor (BEYANLI).",
   kaynak:"R1: DergiPark article-file/4890805, s.6 (Elaznauri Antlaşması 25.04.1804; Tsurtsumia 2018: 75 atfıyla) · R2: DergiPark article-file/184344, s.2 (25 Nisan 1804)" },
 
-// #604: 1337 Maraş/Elbistan/Göksun -> dulkadir kırılmasının maddesi (yalnız yıl)
-{ kimlik:"m-604001","toprak":true,  bolge:3, t:"1337-01-01",
+// #624: 1337 Maraş/Elbistan/Göksun -> dulkadir kırılmasının maddesi (yalnız yıl)
+{ kimlik:"m-624001","toprak":true,  bolge:3, t:"1337-01-01",
   b:"Zeyneddin Karaca Bey Elbistan ve Maraş merkezli Dulkadir Beyliği'ni kurdu",
   tur:"kurulus",
   onem:3, dunya:1, kapsam:"dis",
