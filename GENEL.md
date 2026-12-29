@@ -1,3 +1,6 @@
+## 29.12 TUR 3 HAZIR DALLAR: postit-emrelic-2912 77c126dbf (dondu, #626 #628 #629 mutabik) + postit-havva-2912 7ecf19825. Denetle kosmadi.
+EMRELIC siradaki: Dogu Anadolu-Kuzey Irak-Azerbaycan 1335-1514, sonra Suriye-Filistin 1250-1516.
+
 ## 29.12 KAPI TURU 2 DONDURULDU = origin/postit-birlesik2-2912 (3d225aa2fc)
 Tur 1 + kasa/havva/umit/emrelic/mac gece. On kapi 0, ceviri olay 0/0 (KASA olctu). Asagidaki 955b42ad11 GECERSIZ. #616 mutabik degil ama son hali icinde; itiraz gelirse duzeltme tur 3e. Mac Opus: tur 3 = postit-havva-2912 7ecf19825 + postit-emrelic-2912 (ucu EMRELIC yazacak).
 
