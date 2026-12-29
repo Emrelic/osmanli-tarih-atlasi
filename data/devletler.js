@@ -1354,7 +1354,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"kilikya-ermeni", ad:"Kilikya Ermeni Krallığı", tur:"krallik", bolge:"anadolu",
-  f:"1199-01-06", t:"1375-01-01", baskent:"Sis", harita:"kilikya-ermeni",
+  f:"1199-01-06", t:"1375-04-01", baskent:"Sis", harita:"kilikya-ermeni",
   ozet:"Osmanlı kuruluşundan önce Memlûklere yenilerek tarihe karıştı; Osmanlı ile doğrudan teması yok, coğrafi bağlam için anıldı. ⚠️ 10 Ağustos 2026: f: 1198-01-01 → 1199-01-06 düzeltildi — Bournoutian'ın akademik kaynağı taç giyme gününü (6 Ocak) net veriyor, yıl 1198/1199 arasında kaynaklar arası küçük fark var (takvim başı hesaplaması), Bournoutian ve olayın kendisi 1199'u destekliyor.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok (kili, sis alakasız konular), dayanak: George A. Bournoutian, 'A Concise History of the Armenian People', 5. bs. (Mazda Publishers, 2006)",
   kronoloji:[
@@ -1362,7 +1362,7 @@ window.DEVLETLER = [
     { kimlik:"m-023252", odak_yer:["Karakurum"], t:"1247-01-01", tur:"ittifak", b:"Kral Hetum I, kardeşi Sempad'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı ittifak kurdu — Moğol İmparatorluğu ile resmî ittifakın başlangıcı (Bournoutian 2006, s.45)" },
     { kimlik:"m-023317", odak_yer:["Sis"], t:"1266-01-01", tur:"toprak-kayip", b:"İlhanlı Moğolları Memlüklere yenilip Persia'ya çekilince, Memlükler Kilikya'ya saldırıp ülkeyi tahrip etti — Memlük saldırılarının fiilî başlangıcı (Bournoutian 2006, s.45)", ic_not:"HAKEM 17.12 (HAVVA): gün 1260-01-01 -> 1266-01-01. Kaynak: Der Nersessian, Setton A History of the Crusades II (1962) s.652-654; Dashdondog (2011). 1266 ilk büyük Memlük istilası (yalnız yıl)." },
     { kimlik:"m-023381", odak_yer:["Sis"], t:"1269-01-01", tur:"vassal", b:"Hetum I tahttan çekilip yerini oğlu II. Levon'a bıraktı; II. Levon büyük yıllık haraç ödemek zorunda kalıp krallık fiilen Memlük vassalı oldu (Bournoutian 2006, s.45)" },
-    { kimlik:"m-024090", odak_yer:["Sis"], t:"1375-01-01", tur:"son", b:"Memlûk fethiyle krallık sona erdi" }
+    { kimlik:"m-024090", odak_yer:["Sis"], t:"1375-04-01", tur:"son", b:"Memlûk fethiyle krallık sona erdi" }
   ]
 },
 { id:"sirvansah", ad:"Şirvanşahlar", tur:"devlet", bolge:"kafkasya",

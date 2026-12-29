@@ -1821,11 +1821,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yerli baronların yabancı (Latin) hanedana duyduğu güvensizlik yeniden patladı; II. Konstantin bir isyanda öldürüldü, yerine uzak akraba III. Konstantin geçti.",
   kaynak:"Bournoutian (2006); ikincil özetten derlendi", odak_kimlik:["kilikya-ermeni"], kapsam_genis:true },
 
-{ kimlik:"m-008719","toprak":true,  taraflar:["kilikya-ermeni"], t:"1375-01-01", gun:"1375 (776 H.; gün teyitsiz)", kesinlik:"yil", b:"Memlûk fethiyle krallık sona erdi", tur:"son",
+{ kimlik:"m-008719","toprak":true,  taraflar:["kilikya-ermeni"], t:"1375-04-01", gun:"Nisan 1375 (H. 776; gün kaynaklarda 12/13/16 Nisan diye ayrışır)", kesinlik:"ay", b:"Memlûk fethiyle krallık sona erdi", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["son", "Memluk", "Sis", "konu-siyasi"],
   yer:"Sis (Kozan), Kadirli", yer_id:"",
   d:"Memlûk Sultanlığı'nın son büyük seferi karşısında başkent Sis düştü ve son kral VI. Levon esir alındı; Kilikya Ermeni Krallığı 176 yıllık varlığının ardından tarihe karıştı. Kralın Kahire'deki esareti ve sonraki Avrupa'ya sürgünü bu çöküşün doğrudan sonucudur. Aynı tarihte elden çıkan diğer yerleşim: Kadirli.",
-  kaynak:"Bournoutian, A Concise History of the Armenian People (2006)", ic_not_d:"LAB19-2S-P2: Sis (Kozan) için TDV misis (yerleşim kaydındaki alıntı): «Memlükler 1375'te başşehir Sîs'i ele geçirip Kilikya Ermeni Krallığı'na son verdiler». Kadirli adıyla anılmaz; ABİ MERKEZ Sis (26 km), BEYANLI YAKLAŞIKLIK. #626: gün 14 Nisan -> yıl düzeyi. TDV memlukler yalnız 776 (1375) verir; 13/14 Nisan için ikinci akademik kaynak bulunamadı. H.776 = 12.06.1374 – 01.06.1375 ∩ 1375 -> 1375-01-01.", yer_kon:[37.4522,35.8283] },
+  kaynak:"F. Akkuş Yiğit, «Memlûk-Ermeni Münâsebetleri», Gazi Akademik Bakış 8/16 (2015) s.201 (13 Nisan 1375) · G. Grigoryan Savary, «Armenian Colophons on the Takeover of Sis (1375)», Revue des Études Arméniennes 40 (2021) s.85-95 (Nisan 1375; kolofonlarda 12 ve 16 Nisan) · Bournoutian, A Concise History of the Armenian People (2006)", ic_not_d:"LAB19-2S-P2: Sis (Kozan) için TDV misis (yerleşim kaydındaki alıntı): «Memlükler 1375'te başşehir Sîs'i ele geçirip Kilikya Ermeni Krallığı'na son verdiler». Kadirli adıyla anılmaz; ABİ MERKEZ Sis (26 km), BEYANLI YAKLAŞIKLIK. #626: TDV (memlukler, misis) yalnız yıl (776/1375) verir; iki bağımsız akademik makale ay olarak Nisan 1375'te birleşir, günde ayrışır: ay hassasiyeti, 1375-04-01. H.776 = 12.06.1374 – 01.06.1375.", yer_kon:[37.4522,35.8283] },
 
 { taraflar: ["kibris-krallik"], kimlik:"m-008720","toprak":false,  t:"1375-06-01", b:"Kilikya Ermenilerinin Kıbrıs'a göçü", tur:"sosyal",
   onem:3, dunya:1, kapsam:"dis", etiket:["göç", "Kıbrıs", "diaspora", "konu-sosyal", "konu-demografi"],
