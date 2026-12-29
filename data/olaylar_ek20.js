@@ -359,9 +359,9 @@ window.OLAYLAR_EK20 = [
   yer:"Konya, Ilgın",
   yer_id:"Konya",
   kisiler:"Alâeddin Eretna, Karamanoğlu Ahmed Bey",
-  d:"Karamanoğlu Ahmed Bey'in 1350'de ölümünün ardından Konya, Eretnalıların eline geçti. Şehir 1366-1367'de Karamanoğlu Alâeddin Bey tarafından geri alınacaktır.",
-  ic_not_d:"Kaynak yalnız yıl veriyor. Ilgın, Konya ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihte geçirilmiştir; kaynak Ilgın'ı anmaz.",
-  kaynak:"Yıldırım - Günler, Selçuklu Medeniyeti Araştırmaları Dergisi 9 (2024), s.4 (Yücel - Sevim 1989 s.350 ve Cahen s.352-353 atfıyla)" },
+  d:"Karamanoğlu Ahmed Bey'in ölümünün (750 H. / 1349) ardından Konya 1350'de Eretnalıların eline geçti. Şehir 1366-1367'de Karamanoğlu Alâeddin Bey tarafından geri alınacaktır.",
+  ic_not_d:"İHTİYAT: TDV eretnaogullari (K. Göde, c.11 s.295) 1350 alınışını «anlaşılmaktadır» diye kaydeder, kesin demez; TDV karamanogullari Ahmed Bey'in mezar taşındaki ölüm yılını 750 (1349) verir. Kaynak yalnız yıl veriyor. Ilgın, Konya ile birlikte hareket ettiği varsayımıyla (BEYANLI YAKLAŞIKLIK) aynı tarihte geçirilmiştir; kaynak Ilgın'ı anmaz.",
+  kaynak:"eretnaogullari (TDV) · karamanogullari (TDV) · Yıldırım - Günler, Selçuklu Medeniyeti Araştırmaları Dergisi 9 (2024), s.4 (Yücel - Sevim 1989 s.350 ve Cahen s.352-353 atfıyla)" },
 
 // #622: İmereti'nin Rus himayesine girmesi (Osmanlı tâbiliğinin sonu)
 { kimlik:"m-622001","toprak":true,  bolge:3, t:"1804-05-07", taraflar:["imereti","rusya"],
@@ -396,11 +396,11 @@ window.OLAYLAR_EK20 = [
   tur:"kurulus",
   onem:2, dunya:1, kapsam:"dis",
   etiket:["beylik","konu-siyasi","konu-hanedan"],
-  yer:"Adana, Tarsus",
+  yer:"Adana",
   yer_id:"Adana",
   kisiler:"Ramazan Bey",
   d:"İsyana katılan Karaca Bey Türkmen emirliğinden azledilince bu göreve Ramazan Bey getirildi; Ramazanoğulları Beyliği'nin başlangıcı sayılır. Ramazan Bey öldükten sonra 1354'te emirlik oğluna verildi.",
-  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana ve Tarsus'un bu günden gösterilmesi beyanlı yaklaşıklıktır.",
+  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana'nın bu günden gösterilmesi beyanlı yaklaşıklıktır.",
   kaynak:"ramazanogullari" },
 { kimlik:"m-624003","toprak":true,  bolge:3, t:"1321-01-01", gun:"1321 (yörenin anıldığı yıl)", kesinlik:"yil", taraflar:["teke","hamid"],
   b:"Antalya yöresi Hamîdoğullarının Teke kolunda",
@@ -412,5 +412,18 @@ window.OLAYLAR_EK20 = [
   d:"Hamîdoğullarının Antalya'yı alan kolu Tekeoğulları adıyla ayrı yönetildi. Kolun kesin başlangıç yılı bilinmiyor: Antalya'nın alınışı 1308 ile 1319 arasına konur, 1321'de yörede Hamîdoğlu Türkmenleri anılır.",
   ic_not_d:"TDV tekeogullari (S. Kofoğlu, c.40 s.348-350): başlık 1321-1423; 1321 Ebü'l-Fidâ'nın Antalya-Konya arasında Hamîdoğlu Türkmenlerini bildirdiği yıldır, kuruluş olayı değildir; zapt 1308-1319 (719, İstanoz kitabesi) arasında. Atlas geçişi 1321'de gösterir (BEYANLI YAKLAŞIKLIK). Finike, Kaş ve Elmalı TDV'nin bu bölümünde ayrıca tarihlenmez; Antalya ile aynı günde gösterilmeleri de beyanlı yaklaşıklıktır.",
   kaynak:"tekeogullari" },
+
+// #624: Tarsus'un Memlüklere geçişi (yalnız yıl)
+{ kimlik:"m-624004","toprak":true,  bolge:3, t:"1360-01-01", gun:"1360 (761 H.)", kesinlik:"yil", taraflar:["memluk","kilikya-ermeni"],
+  b:"Memlükler Tarsus'u aldı",
+  tur:"fetih",
+  onem:2, dunya:1, kapsam:"dis",
+  etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
+  yer:"Tarsus",
+  yer_id:"Tarsus",
+  kisiler:"Seyfeddin Begtemür el-Hârizmî",
+  d:"Memlüklerin Halep valisi Seyfeddin Begtemür el-Hârizmî Tarsus'u fethetti; Ermeni hâkimiyetindeki Çukurova'nın batı kapısı Memlüklere geçti.",
+  ic_not_d:"TDV tarsus yalnız yıl verir (761/1360).",
+  kaynak:"tarsus" },
 
 ];
