@@ -27,6 +27,8 @@ if (DEVLET !== "osmanli") {
   const VERI = join(dirname(fileURLToPath(import.meta.url)), "..", "data"), w = {}; w.window = w; vm.createContext(w);
   for (const ad of readdirSync(VERI).filter(a => /^(kronoloji|olaylar).*\.js$/.test(a)).sort()) vm.runInContext(readFileSync(join(VERI, ad), "utf8"), w);
   for (const dizi of Object.keys(w)) if (/^(KRONOLOJI|OLAYLAR)/.test(dizi) && Array.isArray(w[dizi])) for (const x of w[dizi]) if (x && x.t && x.b) depo.set(x.t + "|" + x.b, x);
+  vm.runInContext(readFileSync(join(VERI, "devletler.js"), "utf8"), w);
+  for (const x of w.DEVLETLER.find(y => y.id === DEVLET)?.kronoloji || []) if (x && x.t && x.b) depo.set(x.t + "|" + x.b, x);
 }
 const CHROME = [process.env.CHROME, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe"].find(x => x && existsSync(x));
