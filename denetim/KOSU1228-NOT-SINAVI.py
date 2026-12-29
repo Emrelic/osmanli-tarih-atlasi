@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Koşu 1228 inince 62 post-it notunun haritadaki karşılığını ölçer (yalnız okur).
+"""Koşu 1228 inince 77 post-it notunun haritadaki karşılığını ölçer (yalnız okur).
 
   python3 arac/kodla.py coz-c data <geçici>/dolgu.js dolgu        # B dolgusunu çöz (~190 MB)
   python3 denetim/KOSU1228-NOT-SINAVI.py <geçici>/dolgu.js --rapor <çıktı.md>
