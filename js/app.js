@@ -7061,7 +7061,10 @@ function isyanAtesGuncelle(t) {
   ISYAN_ATES.markerler = aktif.map(function (kimlik) {
     var el = document.createElement("div");
     el.className = "isyan-ates-isaret";
-    el.textContent = "🔥";
+    // Titreme iç öğede: dış öğenin transform'u MapLibre'nin konumudur; animasyon onu ezerse ateş (0,0)'a düşer.
+    var ic = document.createElement("span");
+    ic.textContent = "🔥";
+    el.appendChild(ic);
     el.title = (devletAdi(kimlik) || kimlik) + " isyanda";
     return new maplibregl.Marker({ element: el, anchor: "center" })
       .setLngLat(ISYAN_ATES_BASKENT[kimlik]).addTo(harita);
