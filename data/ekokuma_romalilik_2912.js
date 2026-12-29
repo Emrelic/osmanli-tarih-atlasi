@@ -134,7 +134,7 @@ window.EKOKUMA_ROMALILIK_2912 = [
   metin:"Anne Lester'in tanıttığı kitapta Filip Van Tricht, 1204'te kurulan Latin İmparatorluğu'nu Bizans tarihinden bir kopuş değil, onun bir parçası olarak okur. İlk Latin yöneticiler imparator unvanını, törenleri ve gelenekleri benimsedi; I. Baudouin ile I. Henri döneminde melez bir Bizans-Latin imparatorluk anlayışı gelişti. Yetki aynı zamanda Roma Kilisesi'ne bağlandı. Toprak yarı bağımsız parçalara ayrılsa da imparatorluk fikri simgesel ağırlığını korudu.",
   kesinlik:"tartismali",
   kaynak:"Anne E. Lester, Filip Van Tricht, «The Latin Renovatio of Byzantium: The Empire of Constantinople (1204-1228)» (Brill, 2011) kitabı üzerine inceleme, The Medieval Review 14.09.14, https://scholarworks.iu.edu/journals/index.php/tmr/article/view/18657",
-  yayin_adayi:false,
-  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). İnceleme yazısı, WebFetch aracının sayfadan çıkardığı özet ve kısa alıntılar üzerinden okundu; ham metin görülmedi, yayından önce sayfayla bir kez karşılaştırılmalı. Van Tricht'in kitabı okunmadı. «Romalıların imparatoru / Romania imparatoru» unvan biçimleri bu yazıdan doğrulanmadı, karta yazılmadı." }
+  yayin_adayi:true,
+  ic_not:"TEK CİDDİ KAYNAK (Emre kararı 22.12.2026). İnceleme yazısının ham sayfa metni açılıp okundu (29.12.2026); karttaki cümleler metinle karşılaştırıldı. Van Tricht'in kitabı okunmadı. «Romalıların imparatoru / Romania imparatoru» unvan biçimleri karta yazılmadı." }
 
 ];
