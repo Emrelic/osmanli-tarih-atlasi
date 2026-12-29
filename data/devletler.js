@@ -629,7 +629,7 @@ window.DEVLETLER = [
     { kimlik:"m-024430", odak_yer:["Ahvaz"], t:"1424-01-01", tur:"son", b:"Atabeglik sona erdi", ic_not_b:"eski b: Atabeglik sona erdi (TDV tarihi; sonun koşulları maddede ayrıntılı değil)", kaynak:"TDV: luristan — «Luristan’ın güneydoğusunda Lur-ı Büzürg (1155-1424)»" }
   ]
 },
-{ id:"lur-i-kucek", ad:"Lür-i Küçek Atabegliği", tur:"devlet", bolge:"iran", tabi:[{f:"1508-01-01", t:"1597-01-01", ust:"safevi"}], ic_not_tabi:"GEZI-IRAN-COZ-3012: atabeg Safevîlere tâbi, sonu Şah I. Abbas eliyle (TDV luristan 1184-1597; 1589-1603 Osmanlı tâbiliği yerleşim v: katmanında). f = atlasın önceki Safevî ucu, yaklaşık.",
+{ id:"lur-i-kucek", ad:"Lür-i Küçek Atabegliği", tur:"devlet", bolge:"iran", tabi:[{f:"1508-01-01", t:"1597-01-01", ust:"safevi"}], ic_not_tabi:"GEZI-IRAN-COZ-3012: atabeg Safevîlere tâbi, sonu Şah I. Abbas eliyle (TDV luristan 1184-1597, TDV okuması HAVVA 30.12.2026 (denetim/TDV-IRAN-3012.md, dal postit-havva-3012); Şah I. Abbas tam bağlaması 1603; valilik başlangıç yılı bulunamadı; 1589-1603 Osmanlı tâbiliği yerleşim v: katmanında). f = atlasın önceki Safevî ucu, yaklaşık.",
   f:"1184-01-01", t:"1597-01-01", baskent:"— (TDV'de belirtilmemiş)",
   ozet:"Lüristan'ın kuzey ve batısında, Lür-i Büzürg'den ayrı bir hanedanca yönetilen atabeglik; TDV `luristan` maddesinde yalnız kuruluş/bitiş tarihleriyle geçer, hanedan adı ve iç kronoloji maddede ayrıntılı değil. Safevî döneminin ortasına (1597) kadar sürmesi, iki atabegliğin ömürlerinin BİRBİRİNDEN 173 YIL FARKLI olduğunu gösterir — karıştırılmamalı. (kaynak: TDV, madde: luristan)",
   kaynak:"luristan",

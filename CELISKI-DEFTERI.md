@@ -1836,3 +1836,7 @@ TDV «Şîraz»: 1137 (1724) · M. Y. Akbulut, The Scramble for Iran (Boğaziçi
 
 ## Ç-KIRMAN-1722 — Kirman 1722-1729 Afgan elinde miydi (B-GEZI-IRAN-3012, 30.12.2026) — AÇIK
 A. Sadat (DergiPark 290564) ve DergiPark 3755432: Afganlar Kirman'ı elde tuttu · B-GEZIC-HOTAKI kaydındaki Iranica özeti: 1722'den sonra geri alınamadı (bu turda okunmadı, 403). Gün hiçbirinde yok; atlas safevi bıraktı.
+Ek (TDV «Kirman», TDV okuması HAVVA 30.12.2026 (denetim/TDV-IRAN-3012.md, dal postit-havva-3012)): Afganlar 1132’de (1720) ve tekrar 1134’te (1722) girdi; çıkış yılı yok.
+
+## Ç-TAHRAN-MIHMANDUST — Mihmândûst savaşı: 1141 (1728) ↔ 1729 (B-GEZI-IRAN-3012-15, 30.12.2026) — AÇIK
+TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapıp İsfahan'a döndü · A. Sadat (Vakanüvis 2017, DergiPark 290564) ve genel kronoloji: 1729. Atlas verisine gün yazılmadı.
