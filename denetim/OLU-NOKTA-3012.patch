@@ -1,0 +1,23 @@
+--- a/arac/uret_petek.py
++++ b/arac/uret_petek.py
+@@ -5885,6 +5885,12 @@
+ # İbrail'e giden toprağı tutuyordu. Bayrak açıkken `kur > gün` olan yerleşim sahibi
+ # yazılı olmasa da devredilir. Env değişkeni önbellek tuzuna girer.
+ MOTOR_KUR_DEVIR = os.environ.get("MOTOR_KUR_DEVIR") == "1"
++# OLU-NOKTA-3012: aynı kural `bit:` için. `bit <= gün` olup o gün sahibi yazılmamış nokta (Askalân bit:1270,
++# Birüssebi bit:1281) yalnız %90 KUŞATILMIŞSA devrediliyordu; komşu payı tutmayınca peteği delik kalıyordu.
++# Bayrak açıkken eşik aranmaz: hücre, yürüyüş bütçesi içindeki en yakın sahnedeki noktaya gider (bütçenin
++# ötesi yine boş kalır). `kasitli_bosluk:` istisnası durur. 1281 öncesi günlerde kural zaten budur
++# (`_mo_sahne_disi`). Env değişkeni önbellek tuzuna girer.
++MOTOR_BIT_DEVIR = os.environ.get("MOTOR_BIT_DEVIR") == "1"
+ # 📌 post-it #376 (Belgrad güneyi dama tahtası): devir penceresinde ölü grubun DIŞINDAKİ hücreyi
+ # en büyük indeksli komşuyla değil, ızgaranın o günkü gerçek sahibiyle etiketler.
+ MOTOR_DEVIR_ETIKET = os.environ.get("MOTOR_DEVIR_ETIKET") == "1"
+@@ -5907,6 +5913,7 @@
+     yazili = frozenset(
+         i for i, y in enumerate(YERLER)
+         if ((MOTOR_KUR_DEVIR and y.get("kur") and gn(y["kur"]) > gn(g))
++            or (MOTOR_BIT_DEVIR and y.get("bit") and gn(y["bit"]) <= gn(g) and not y.get("kasitli_bosluk"))
+             or (((y.get("kur") and gn(y["kur"]) > gn(g)) or (y.get("bit") and gn(y["bit"]) <= gn(g)))
+                 and _sahipli(y, g))))
+     v = yazili | _kusatilmis(g)
