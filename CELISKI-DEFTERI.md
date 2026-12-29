@@ -1781,3 +1781,9 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - AÇIK (28.12.2026, HAVVA, Muhammere): atlas 1812-1925 kacar; 1847 Erzurum Antlaşması İran egemenliğini 31.5.1847 günü tanıyor (parstimes.com/history/erzurum_treaty.html, arama özetinden; tam metin okunmadı; TDV abadan yalnız Abâdân için uzun süre Osmanlı der). 1847 öncesi fiilî idare (Benî Kâb) için hakemli kaynak okunmadı; veri DEĞİŞMEDİ. Abâdân atlasta 1546-1847 Osmanlı (1696-1701 hariç), TDV ile uyumlu.
 - AÇIK (29.12.2026, HAVVA, Mâzenderan): Safevî seferi Iranica 'Farhād Khan' 1005/1596 ↔ aynı maddede anılan Müneccim 1004, Maraşî 1003. Veri 1596 kaldı; hakem araştırması yapılmadı.
 - **Sonuç (29.12.2026):** TDV okundu (kaynak okuyucu). `balikesir` 1359 ⇒ Çanakkale, Kepez, Truva 1359-01-01'de Osmanlı; künye `karesi` t=1359. Edremit 1345'te bırakıldı (`karesiogullari` onu verilen yerler arasında sayar; iki makaleyle çelişir, AÇIK). Ayvalık, Behramkale, Lapseki kaynakta tek tek okunmadı, değişmedi. 1359 (TDV balikesir) ile 1360 (TDV canakkale, kayıttaki alıntı) çelişir: Boğaz'ı açıkça anan balikesir seçildi. Behramkale için makaleler 1357 sonrası der, AÇIK. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
+
+### Ç-SARUHAN-SON (post-it #624, 29.12.2026)
+
+| Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Araştırma durumu | Karar |
+|---|---|---|---|---|---|---|
+| 29.12.2026 | EMRELIC | Saruhanoğulları Manisa kolunun sonu | TDV saruhanogullari (F. Emecen - M. B. Tanman, c.36 s.170-173) · H. Acun, DergiPark article-file/1984026, s.1 · yerleşim kaydındaki beyanın andığı üç akademik kaynak (bu oturumda okunmadı) | TDV: 1411 sonrası, 1415 öncesi (814/1411 sikkesi) · Acun: 1410 | SÜRÜYOR — 1410'u veren ikinci bağımsız akademik kaynağın metni okunmalı | Veri değişmedi (harita 1410'da boşluğa geçiyor) |
