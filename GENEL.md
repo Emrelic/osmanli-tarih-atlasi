@@ -1,3 +1,7 @@
+# 30.12.2026 MOTOR PENCERESI EKI: OLU NOKTA
+Dal olu-nokta-3012, denetim/OLU-NOKTA-3012.md + .patch. uret_petek.py 5912 ve KUSATMA_ESIK 0.90: bit: gecmis noktanin petegi delik kaliyor. Yama MOTOR_BIT_DEVIR=1; Filistin kutusunda 29 -> 1 bos nokta. Onbellek tuzu degisir, tam insa ister: sonraki kosuya tek seferde. Ikinci kusur dolgu.py _koridor_kirp (kiyi = koridor agzi, Kudus-Gazze cebi). Koylere: kutular disinda etkisi olculmedi, kosudan once Avrupa/Afrika/Amerika kutusu denenmeli.
+Veri: 504 noktada bit:1281-01-01, bir bolumu yasayan yer; dal bit-yasayan-3012 ayikliyor.
+
 # 30.12.2026 MOTOR PENCERESI EKI (Opus)
 #350 #351 MOTOR_DOLGU_KBK=1; #601 amasya-emirligi #d87836; #637 sicilya-komunu 1282-03-30..08-30 #7094cc (renk_olc kosmadi); #641 kucuk yer farkli/bos sahipli merkeze baglanmasin; #379 hat taslagi postit-mac-2912c (Kotur kosesi, Bacirge yonu acik).
 Kapi listesine ek: postit-1243d-2912, gezi-d-3012, postit-opus-3012 (69e8742ab).
