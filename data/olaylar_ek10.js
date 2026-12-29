@@ -372,6 +372,22 @@ window.OLAYLAR_EK10 = [
   ic_not:"Gün: F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879) 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (2020, ATASE) 8 Temmuz. Bkz. CELISKI-DEFTERI Ç-GEZID-TIRNOVA.",
   kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.08,25.63] },
 
+{ taraflar: ["osmanli"], kimlik:"m-950104","toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-06-07", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
+  b:"Katîf'in Osmanlı kuvvetlerince alınması",
+  gun:"7 Haziran 1871 (en geç)", yer:"Katîf", yer_id:"Katîf",
+  kisiler:"Nâfiz Paşa, Midhat Paşa",
+  d:"Basra'dan yola çıkan sefer kuvveti körfez kıyısında karaya çıkarak Katîf, Demmam ve çevredeki kaleleri aldı. Nâfiz Paşa 7 Haziran'da Katîf kalesinin ele geçirildiğini Bağdat'a bildirdi.",
+  ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, telgrafın günüdür; kalenin alınış günü daha erken olabilir.",
+  kaynak:"lahsa", duygu:["🎉"], yer_kon:[26.56,50.0] },
+
+{ taraflar: ["osmanli"], kimlik:"m-950105","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-07-15", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
+  b:"Lahsâ'da Osmanlı hâkimiyetinin yeniden kurulması: Hüfûf",
+  gun:"15 Temmuz 1871 (en geç)", yer:"Hüfûf, Lahsâ", yer_id:"Lahsa",
+  kisiler:"Nâfiz Paşa, Midhat Paşa",
+  d:"Katîf'ten Haziran sonunda iç kesime yürüyen Osmanlı kuvvetleri, ciddi bir direnişle karşılaşmadan Lahsâ'nın merkezi Hüfûf'a ve bütün bölgeye hâkim oldu; Hüfûf camisinde cuma hutbesi padişah adına okundu.",
+  ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, Nâfiz Paşa'nın telgrafının günüdür.",
+  kaynak:"lahsa", duygu:["🎉"], yer_kon:[25.38,49.59] },
+
 { taraflar: ["osmanli"], kimlik:"m-950103","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1898-06-06", k:"kayip", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   b:"Teselya'nın tahliyesinin tamamlanması",
   gun:"6 Haziran 1898", yer:"Yenişehir (Larissa), Teselya", yer_id:"Yenişehir (Larissa)",
