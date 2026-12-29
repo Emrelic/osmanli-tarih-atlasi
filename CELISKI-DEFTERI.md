@@ -1861,3 +1861,16 @@ kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle
 ## Ç-ISFAHAN-1722 — İsfahan'ın Mahmud Hotakî'ye geçiş günü (gezi-c, 30.12.2026)
 
 Matthee, Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim teslim, 25 Ekim Mahmud şehre girdi (Floor) · Iranica «ISFAHAN vii»: 23 Ekim düştü (IOR G/29/15) · atlas künye notu: TDV «safeviler» 10 Kasım (bu oturumda 403, okunmadı). Seçilen: 25 Ekim (m-013337 ile aynı). 21/23 farkı olayın hangi aşaması olduğuna bağlı.
+
+## Ç-GILAN-1920 — Gîlân Sovyet Cumhuriyeti'nin ilanı: 4 / 5 / 9 Haziran 1920 (B-GEZI-IRAN-3012-14, 30.12.2026) — 5 Haziran
+DergiPark article-file/3141119 (Küçük Han biyografisi): 4 Haziran; aynı metin hükûmet beyannamesi için 8 Haziran der · K. A. Nejad, Slavic Review 82/2 (2023): 9 Haziran 1920. Künye ve harita 5 Haziran (künyenin Iranica atfı, bu turda okunmadı). Gün değiştirilmedi.
+
+## Ç-SIRAZ-1724 — Şiraz'ın Galzay eline geçişi: 1723 / 1724 (B-GEZI-IRAN-3012, 30.12.2026) — 1724 (TDV), AÇIK
+TDV «Şîraz»: 1137 (1724) · M. Y. Akbulut, The Scramble for Iran (Boğaziçi YL tezi, 2015) s.94: Nasrullah Han Şiraz'ı aldı ve Ağustos 1723'te orada öldü (aynı sayfa «early 1724 … defeat in Qazvin and Shiraz» de der). İki bağımsız akademik tanık çıkmadığı için TDV yılı yazıldı (hicrî kuralla 20.09.1724). Lockhart okunmadı.
+
+## Ç-KIRMAN-1722 — Kirman 1722-1729 Afgan elinde miydi (B-GEZI-IRAN-3012, 30.12.2026) — AÇIK
+A. Sadat (DergiPark 290564) ve DergiPark 3755432: Afganlar Kirman'ı elde tuttu · B-GEZIC-HOTAKI kaydındaki Iranica özeti: 1722'den sonra geri alınamadı (bu turda okunmadı, 403). Gün hiçbirinde yok; atlas safevi bıraktı.
+Ek (TDV «Kirman», TDV okuması HAVVA 30.12.2026 (denetim/TDV-IRAN-3012.md, dal postit-havva-3012)): Afganlar 1132’de (1720) ve tekrar 1134’te (1722) girdi; çıkış yılı yok.
+
+## Ç-TAHRAN-MIHMANDUST — Mihmândûst savaşı: 1141 (1728) ↔ 1729 (B-GEZI-IRAN-3012-15, 30.12.2026) — AÇIK
+TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapıp İsfahan'a döndü · A. Sadat (Vakanüvis 2017, DergiPark 290564) ve genel kronoloji: 1729. Atlas verisine gün yazılmadı.
