@@ -1791,3 +1791,8 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 Yıl 1858, birincil belge neşrine dayanır: AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (Baryatinski'den Harbiye Nazırı'na, 13.11.1858 (Jülyen), no. 71), s.380 — 1858 Haziran sonunda (Jülyen) Ingur Svaneti işgal edildi ve bütün Svaneti pristavın yönetimine verildi. Ayrı olaylar: TDV gurcistan'ın 1856'sı «birleşme»yi tarihler, prensliğin kaldırılmasını değil; 1857'de yalnız büyük kol Çubehevi üzerindeki haklarını yitirdi (AKAK XII no. 307, 9.11.1857; E. Gabliani 1927 de yalnız Çubehevi'yi anar; A. Urushadze, Journal of Caucasian Studies 3/5, 2017: 1857 yazında prenslik yönetimi sürüyordu).
 
 Gün yazılmadı (yıl düzeyi).
+
+## Ç-HAMA-SON — Hama Eyyûbî emirliğinin sonu: 1341 / 1342 (#628, EMRELIC 29.12.2026) — AÇIK
+
+TDV «eyyubiler» 1342 (yalnız yıl). Th. Bauer, Mamlūk Studies Review 12.1 (2008) s.26: el-Efdal 742 Rebîülâhir'de (14 Eylül – 12 Ekim 1341) azledildi.
+İkinci bağımsız akademik kaynak okunamadı; 1342 kaldı.
