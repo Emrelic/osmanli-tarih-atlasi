@@ -135,7 +135,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): BEYANLI YAKLAŞIKLIK: kaynak kesin yıl vermez, «tahmin edilmektedir» der; 1470 bir tahmin merkezidir. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Şehrin tekrar bir yerleşim merkezi olarak ortaya çıkmasının 1470 yıllarına rastladığı tahmin edilmektedir.» · dil: Türkçe · hassasiyet: YIL (tahmin)" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011194","toprak":true,  t:"1551-01-01",
+{ taraflar: ["osmanli"], kimlik:"m-011194","toprak":true,  t:"1551-08-15",
   kesinlik:"yil",
   k:"fetih",
   tur:"fetih",
@@ -150,7 +150,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_ham_gun:"1551 [yalnız yıl teyitli; gün teyitsiz]", gun:"1551 (yalnız yıl biliniyor)",
   yer:"Bingazi, Berka",
   d:"1551 Trablusgarp seferi sırasında Berka bölgesi Osmanlı hâkimiyetine girdi.",
-  ic_not_d:"LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
+  ic_not_d:"MAC-3012 (30.12.2026): t 1551-01-01 → 1551-08-15 [yalnız yıl teyitli; gün teyitsiz]. Madde sınıra bağlıdır (Bingazi, Derne, Merc 1551-08-15); gün komşudan: Trablus un fethi, TDV trablusgarp «12 Şâban 958/15 Ağustos 1551». ÇELİŞKİ: TDV berka, bölgenin Mısır ın Osmanlılar tarafından fethinden sonra o idareye bağlandığını yazar (CELISKI-DEFTERI) · LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578).» · dil: Türkçe · hassasiyet: YIL" },
 
 { taraflar: ["osmanli"], kimlik:"m-011641","toprak":true,  t:"1578-01-01",

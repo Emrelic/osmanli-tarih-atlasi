@@ -3067,3 +3067,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-3012-KAGOSHIMA: veri ve üretilmiş geometri Kagoşima'yı 1580-01-01 ve 1580-07-01'de `azuchi-momoyama` kapsıyor (nokta-poligon ölçümü); "boyasız" görünümün sebebi bulunamadı, tarayıcıda bakılmadı.
 - [ ] B-GEZI-3012-AD-TUZAGI: `adKonumBul` parantezli adı tam addan önce bulabiliyor: Memphis (Mısır maddeleri Chickasaw'a), León, Radom, Hebron, Perth, Mora, Port Royal. Plymouth maddeleri veriyle düzeltildi; ötekiler için js/app.js'te önce tam ad aranmalı (bir satır; app.js bu dalda değiştirilmedi).
 - [ ] B-GEZI-3012-CEVIRI: yeni 6 madde (olaylar_ek5.js) ve 2 yeni savaş adı çevrilmedi; `denetle`, `paketle`, damga, yayın kapısı koşturulmadı.
+
+## B-MAC-3012 — gezi bulguları (dal `postit-mac-3012`, 30.12.2026)
+
+- [ ] B-MAC-3012-1: TDV bir süre sonra 403 verdi (otomatik erişim reddi). Okunmadı: hadramut, tahiriler--yemen, budin,
+  memluk/mekke maddeleri; padişah cülûs günlerinden III. Mehmed (1595) ve sonrası doğrulanmadı, o satırlar AY
+  hassasiyetinde kaldı (`olum:`/`tahta:` alanlarında gün zaten yazılı).
+- [ ] B-MAC-3012-2: Memlûk künyesi 1517-04-13'te bitiyor; Mekke, Cidde 1517-07-06'ya, Zebîd 07-06'ya kadar `memluk`.
+  ÖNERİ (uygulanmadı): Mekke/Cidde 04-13→07-06 `mekke-serifligi`; Zebîd için Yemen'deki Memlûk emirlerine ardıl künye
+  ya da `v:` başlangıcının 04-13'e alınması. Önce TDV mekke/zebid ve akademik kaynak okunmalı.
+- [ ] B-MAC-3012-3: çeviri: m-010659 (b, d), m-025113 (b), m-025112 (b), toskana ozet. Floransa 1 Mayıs: m-010903 `d`
+  hâlâ «1 Mayıs'ta fiilen tahta çıktı» diyor (dayanağı okunmadı). Treccani DBI alıntısı bu turda açılamadı.
+- [ ] B-MAC-3012-4: `denetle`, paketle, damga, koşu yapılmadı; yerleşim dönem uçları (Floransa, Legnano, Hadramut)
+  üretilmiş haritaya koşudan sonra yansır.

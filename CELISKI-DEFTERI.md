@@ -86,6 +86,10 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-ROMA-1217-1 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Trasimenus savaşının günü (MÖ 217; kronoloji_cok_roma_savas_r1r2) | Livius.org «Lake Trasimene» (atlas kaydının dayanağı) / Ovidius, Fasti 6.763-768 (thelatinlibrary, theoi; okundu) | atlas 24 Haziran / Ovidius: ay sonundan 10. gün (yaklaşık 21-22 Haziran; Roma takvimi) | ARAŞTIRILMADI (hakemli modern kaynak okunmadı) | atlas günü değişmedi |
 | Ç-ROMA-1217-2 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Allia savaşının yılı (olaylar_antik_akdeniz) | Livius 6.1.11 (Varro düzeni) / Polybios 1.6.1-2 (okundu) | atlas MÖ 389 / Varro 390 / Polybios 387-386 | SÜRÜYOR (Varro yılı atlasın 753/509 düzeniyle uyumlu; düzeltme Emre onayında) | atlas değişmedi |
 | Ç-ROMA-1217-3 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Zenobia'nın Mısır'ı alışı | B. Nakamura, GRBS (kısmen okundu); Livius.org «Zenobia» / atlasın iki maddesi | 270 / 269 (atlasta ikisi de var) | SÜRÜYOR (269 diyen kaynak okunmadı) | atlas değişmedi |
+| Ç-MAC-3012-1 | 30.12 | MAC künye teyidi | Lehistan ikinci paylaşım antlaşmasının günü (m-026558) | atlas · encyclopedia.com (Gale) «Partitions of Poland» | atlas 23.01.1793 · Gale 4.01.1793 | SÜRÜYOR (üçüncü kaynak aranmadı) | gün değiştirilmedi |
+| Ç-MAC-3012-2 | 30.12 | MAC künye teyidi | İstanbul'un 1204'te düşüşü (m-022983, Venedik) | Treccani, Storia di Venezia «La Romània veneziana» · atlasta TDV bizans (13 Nisan, 9.12 notu) | 12.04.1204 · 13.04.1204 | SÜRÜYOR | gün değiştirilmedi |
+| Ç-MAC-3012-3 | 30.12 | MAC künye teyidi | Malta deniz savaşı günü (m-023543) | Treccani DBI «Ruggero di Lauria» (Ceneviz yıllıkları; Bartolomeo da Neocastro) | 5-6.07.1283 · 7-8.06.1283 (atlas 8.06) | SÜRÜYOR | gün değiştirilmedi |
+| Ç-MAC-3012-4 | 30.12 | MAC künye teyidi | Rodos'un 1522'de teslimi (m-025043) | Treccani EI «Malta, Ordine di» · atlas | 24.12.1522 (Noel arifesi) · 25.12.1522 | SÜRÜYOR | gün değiştirilmedi |
 
 | SEVR-BOLGE-1217 | 17.12 | MAC yan (himaye) | Sevr'deki Fransız/İtalyan nüfuz bölgelerini hangi metin verir, niteliği | Tripartite Agreement, AJIL 15 Suppl. 1921 s.153-159 · Y. Güçlü, Belleten 65/244 (2001) · M. Çelebi, Belleten 62/233 (1998) | Metin: ayrı Üçlü Anlaşma, yalnız özel çıkar, egemenlik devri yok. Güçlü: bölgeleri Sevr Antlaşması'nın verdiği biçiminde anlatıyor (alt ajan okuması) | HAKEM SONUCU VAR (birincil metin) | Antlaşma metni esas |
 | Ç-KASA-1223-1 | 23.12 | KASA (g9) | Fas'ın Muvahhidlerce alınışı (g9, m-005630 / m-005629) | TDV «Abdülmü'min el-Kûmî» (kayıttan) ↔ TDV «Fas» (şehir); CSIC bölümü (digital.csic.es, arama özeti; bot koruması, okunamadı) | 28 Nisan 1146 ↔ hicrî 541 (13 Haziran 1146'dan sonra başlar); CSIC özeti 540/1146 | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
@@ -1835,3 +1839,17 @@ C. Edens, "Finding Ottomans in the Great Mosque of Ṣanʿāʾ" (TTK), s.220: Sa
 ## Ç-CANBOLAT-AMCA — Canbolatoğlu Hüseyin Paşa'nın idamı: 1604 ↔ Eylül 1605 (MAC gezi, 30.12.2026)
 
 Atlas kartı `ekokuma_celali`: 1604 · A. Gül, "Kuyucu Murad Paşa" (Atatürk Ü. YL tezi, 2015): Eylül 1605. Üçüncü kaynak okunmadı. Durum: ARAŞTIRILMADI.
+
+## Ç-BIHAC-1527 — Bihaç 1527'de kısa süre Osmanlı mı? (MAC-3012, 30.12.2026)
+
+TDV «Bihaç»: «Mohaç Savaşı'nı (1526) izleyen yılda Yayça Kalesi'nin alınmasından sonra Bihaç kısa bir süre için yeniden
+Osmanlılar'ın idaresine geçti» · Hrvatska enciklopedija «Bihać» (enciklopedija.hr/clanak/bihac-grad): 1527'de Yayça
+banlığının düşüşünden sonra Bihać Osmanlılara karşı başlıca dayanak; 1528'den itibaren kendi kapetanları; Osmanlı yönetimi
+19 Haziran 1592'den başlar (ara bir Osmanlı dönemi anmaz). Üçüncü kaynak okunmadı. Atlas: madde m-010835 duruyor
+(TDV), yerleşimde dönem yok (bitiş günü hiçbir kaynakta yok). Durum: TEYİTSİZ, ARAŞTIRMA SÜRÜYOR.
+
+## Ç-BERKA-1517 — Berka 1517'den sonra Mısır idaresine bağlandı mı? (MAC-3012, 30.12.2026)
+
+TDV «Berka»: bölge Mısır'ın Osmanlılar tarafından fethinden sonra o idareye bağlandı · TDV «Bingazi»: Berka 1551
+Trablusgarp seferi sırasında Osmanlı hâkimiyetine girdi. Atlas 1551-08-15 (Bingazi, Derne, Merc boşluk). İkinci akademik
+kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle de sınanmalı. Durum: ARAŞTIRILMADI.
