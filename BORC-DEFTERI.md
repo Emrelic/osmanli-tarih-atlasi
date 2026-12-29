@@ -3081,3 +3081,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-KUZEY-3012-03: Edirne 1829 Rus işgali haritada yok (`Edirne.isg` yalnız 1913 ve 1920); 1829-08 günlü kronoloji maddesi de bulunamadı. Kaynak okunmadı.
 - [ ] B-GEZI-KUZEY-3012-04: m-014298 (1796-12-24 Gence işgali) yalnız ru.wikipedia ipucuna dayanıyor, haritada da yok. Akademik teyit yok; madde için teyit ya da geri alma gerekir.
 - [ ] B-GEZI-KUZEY-3012-05: m-024932 (`data/devletler.js`, Pskov) `kaynak:` alanında Vikipedi adresi var; gün m-038670'ten alındı, kaynak alanı temizlenmeli.
+- [ ] B-GEZI-KUZEY-3012-06 (veri boşluğu): Samogitya 1398-10-12'de Tarikat'a bırakıldı (madde), ama haritada hiç değişmiyor: çekirdek Samogitya'da (Raseiniai, Medininkai...) yerleşim noktası yok, Šiauliai 1569'a dek Litvanya. Yeni nokta ve dönem kaynağı ile koşu ister.
+- [ ] B-GEZI-KUZEY-3012-07 (çağdışı ad): 1806'dan sonra Salzburg ve aynı kalıptaki yerleşimler `d:"almanya"` (künye adı "Kutsal Roma 962-1806"), harita 1814'te "Almanya" yazıyor. Salzburg 1810-1816 Bavyera'ya ait olmalı (günü akademik kaynaktan okunmadı). En az 11 dönem satırı aynı kalıpta.
+- [ ] B-GEZI-KUZEY-3012-08 (küçük): Innviertel'de yerleşim noktası yok (Braunau, Ried, Schärding); 1779-05-13 maddesindeki el değişimi haritada seçilemiyor.
+- [ ] B-GEZI-KUZEY-3012-09 (tasarım): Lvov ve Yazlofça 1918-11-11 sonrası 1919-09-10'a dek `avusturya` (Saint-Germain toleransı); 1918-11-12'de Galiçya'da "Avusturya" yazıyor. Aynı tarihte Haliç'in sahibi beyanlı boşluk.
