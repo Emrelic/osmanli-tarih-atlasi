@@ -15051,7 +15051,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 24 Aralık 2026 — efsane/söylenti kartları (yayin_adayi:false; yayın KASA+Emre)
   "ekokuma_efsane_01", "ekokuma_efsane_02", "ekokuma_efsane_03",
   // 24 Aralık 2026 — kart demeti kapi-b2-kart-kasa-1224 (kişi: komutan/hanedan/ikinci/filozof/modern/antik/sanat · bilim-teknoloji)
-  "ekokuma_kisi_komutan_1223", "ekokuma_kisi_hanedan_1223", "ekokuma_kisi_ikinci_1223", "ekokuma_kisi_komutan_1224", "ekokuma_kisi_hanedan_1224", "ekokuma_kisi_ikinci_1224", "ekokuma_kisi_filozof_1223", "ekokuma_kisi_modern_1223", "ekokuma_kisi_antik_1223", "ekokuma_kisi_sanat_1223", "ekokuma_bilim_01", "ekokuma_bilim_02", "ekokuma_bilim_03", "ekokuma_bilim_04", "ekokuma_bilim_05", "ekokuma_bilim_06", "ekokuma_bilim_07"
+  "ekokuma_kisi_komutan_1223", "ekokuma_kisi_hanedan_1223", "ekokuma_kisi_ikinci_1223", "ekokuma_kisi_komutan_1224", "ekokuma_kisi_hanedan_1224", "ekokuma_kisi_ikinci_1224", "ekokuma_kisi_filozof_1223", "ekokuma_kisi_modern_1223", "ekokuma_kisi_antik_1223", "ekokuma_kisi_sanat_1223", "ekokuma_bilim_01", "ekokuma_bilim_02", "ekokuma_bilim_03", "ekokuma_bilim_04", "ekokuma_bilim_05", "ekokuma_bilim_06", "ekokuma_bilim_07",
+  // 29 Aralık 2026 — Romalılık kartları (Emre kararı: 395-1453 «Roma İmparatorluğu (Bizans)»).
+  "ekokuma_romalilik_2912",
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
