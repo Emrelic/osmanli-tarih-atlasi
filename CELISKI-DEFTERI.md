@@ -1810,3 +1810,11 @@ TDV «eyyubiler» 1342 (yalnız yıl). Th. Bauer, Mamlūk Studies Review 12.1 (2
 
 M. Kapanadze (Kutaisi 2005) s.3 · R. Metreveli, Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110 — krallığın bölünmesi 1490'da tanındı (antlaşmalar 1491-1492). Haritada Kartli 1484 ve Kaheti 1492 yerine üçü de 1490.
 Açık kalan: Kaheti'nin fiilî ayrılığını 1465-1466'ya koyan anlatı (Metreveli 2021 s.110; C. Toumanoff, Traditio 7, 1951, dn.102, kısmen okundu) — hukukî tanınma yılı esas alındı. Encyclopaedia Iranica «KARTLI» 1484 der (sayfa okunamadı, 403).
+
+## Ç-RUSYA-IMPARATOR-1721 — unvan günü: 20 ↔ 22 Ekim 1721 (Jülyen) (ülke adı 2912) — 22 Ekim
+
+Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi · S. Dixon, The Modernisation of Russia 1676-1825 (Cambridge UP): Imperator unvanı 22 Ekim şükran ayininde. Atlas 22 Ekim = 2 Kasım Gregoryen. Üçüncü akademik kaynak günüyle okunmadı.
+
+## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
+
+Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.

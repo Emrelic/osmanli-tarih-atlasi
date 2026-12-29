@@ -3021,3 +3021,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.
 
 - B-KASA-2912-GWL: Gvalyar (Gwalior) 1948-05-28 hindistan-cumhuriyeti diliminin kaynagi yasak listedeki Britannica (eski kayit; #630 onariminda oldugu gibi geri kondu). Akademik kaynakla degistirilecek.
+
+## B-ULKE-ADI-2912 — haritadaki ülke adları (dal `claude/ulke-adi-2912-eee8b8`, 29.12.2026)
+
+- [ ] B-ULKE-ADI-2912-1: İlk 150 kimlikte 88 «geçerli» hükmü kaynak okunmadan verildi (yargı; `denetim/ULKE-ADI-2912-KARAR.tsv`).
+- [ ] B-ULKE-ADI-2912-2: 151. sıradan sonrası yalnız yıl/yüzyıl/modern ad süzgecinden geçti, tek tek **taranmadı**.
+- [ ] B-ULKE-ADI-2912-3: Arjantin 1826-1862 resmî adları **okunmadı**; 8 Aborijin kaydında gövde künye ömrünü aşıyor (`OMUR_DISI`); sömürge gövdeleri ana devlet adını yazıyor (ayrı boya anahtarı ister).
+- [ ] B-ULKE-ADI-2912-4: Sırp Çarlığı 1346-1372 dilimi öneri (`sirbistan-nemanjic`, KASA dalı `postit-kasa-2912e` main'e girince).
+- [ ] B-ULKE-ADI-2912-5: `denetle`, `paketle`, `surum_damgala`, tarayıcı ve yayın kapısı koşturulmadı (harita koşusu sürüyordu); 86 yeni ad metni **çevrilmedi**.
