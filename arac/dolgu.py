@@ -201,6 +201,11 @@ CINSLER =("bosluk", "koridor", "enklav-bag", "paylasim")
 # olduğu için "koridor" sayılıp ağızlarından kırpılıyor ve bütünüyle siliniyordu. Bayrak açıkken böyle
 # parça `enklav-bag`dir, kırpılmaz. VARSAYILAN KAPALI (MOTOR_DOLGU_KOPRU=1 açar).
 KOPRU = os.environ.get("MOTOR_DOLGU_KOPRU") == "1"
+# B-587 (post-it #587): kapanış yayı çeyrek dairede 2 kenarla çiziliyor; 201,6 km yarıçapta her kenar
+# 2·r·sin(22,5°) = 154 km'ye varan DÜMDÜZ bir kiriştir ("cetvelle çizilmiş gibi"). MOTOR_DOLGU_YAY=8
+# kirişi en çok 40 km'ye indirir. VARSAYILAN 2 = eski sonuç bit bit. Açılınca bütün kapanışlar yeniden
+# hesaplanır (önbellek tuzu değişir). Düz köşe sayısını azaltır; kenarı sırta/nehre YASLAMAZ.
+YAY = int(os.environ.get("MOTOR_DOLGU_YAY", "2") or "2")
 # Hesap yolu: "devlet" (birim = tek devlet + 1 sıçrama, ÖNBELLEKLİ) ·
 # "butun" (eski tek parça hesap). İkincisi üretim için DEĞİL, bit bit
 # aynılık sınavının karşı tarafı içindir (M-4848 ②. şart).
@@ -288,6 +293,8 @@ _KURAL = {"yaricap_km": YARICAP_KM, "esik_km2": ESIK_KM2,
           "surtunme": SURTUNME, "delik": DELIK_KURALI}
 if KOPRU:
     _KURAL["kopru"] = 1
+if YAY != 2:
+    _KURAL["yay"] = YAY
 # ── TUZUN KAPSAMI = İŞİN OKUDUĞU KOD (DOLGU-YEREL-1127) ─────────────────────────────────────
 # Eskiden tuz BÜTÜN DOSYANIN özetiydi: dosyaya tek yorum satırı ya da bir ilerleme sayacı eklemek
 # bütün Ⓑ kayıtlarını çöpe atıyordu ⇒ "koşuyu durdur, küçük bir şeyi düzelt, kaldığı yerden sürdür"
@@ -551,8 +558,16 @@ def _talep(g, kara_hazir, kara, r_km):
 # artık kapanışlara dokunmaz. (Kaynak metni dosyadan `ast` ile, evrensel satır sonuyla alınır ⇒ satır
 # sonu biçiminden ve modülün nasıl yüklendiğinden bağımsız.) `_TALEP_ADLAR` ve `_TALEP_KAYNAK`
 # dosyanın başında, `_ONB_TUZ` ile birlikte kurulur.
+if YAY != 2:
+    # İki işlevin kaynak metni kapanış önbelleğinin tuzudur (yukarıda): `quad_segs` metinde değiştirilseydi
+    # bayrak KAPALIYKEN de bütün kapanışlar çöpe giderdi. Onun için yalnız bayrak açıkken yeniden derlenir.
+    for _ya in ("_deniz_kapanisi", "_talep"):
+        _yk = _KAYNAK_PARCA[os.path.abspath(__file__)][_ya]
+        if _yk.count("quad_segs=2") != 2:
+            raise RuntimeError("MOTOR_DOLGU_YAY: %s içinde 2 yay bekleniyordu" % _ya)
+        exec(compile(_yk.replace("quad_segs=2", "quad_segs=%d" % YAY), "dolgu:%s:yay" % _ya, "exec"), globals())
 _TALEP_TUZ = json.dumps({
-    "surum": "talep-1", "kaynak": _TALEP_KAYNAK,
+    "surum": "talep-1" if YAY == 2 else "talep-1-yay%d" % YAY, "kaynak": _TALEP_KAYNAK,
     "kural": {"deniz": DENIZ_KURALI, "deniz_esik_km2": DENIZ_ESIK_KM2, "deniz_yaricap_km": DENIZ_YARICAP_KM,
               "kaba_tol": KABA_TOL, "temas": TEMAS},
 }, sort_keys=True, ensure_ascii=False)
