@@ -1839,3 +1839,7 @@ Treccani DBI «Marescalchi»: 17 Haziran 1800 · İtalyan Devlet Arşivleri rehb
 ## Ç-TEYITAVR-1814 — Lombardiya’nın Avusturya’ya geçişi: 16 ↔ 28 Nisan 1814 (KAPANDI: 28 Nisan)
 
 16 Nisan Schiarino-Rizzino mütarekesi Adige’yi sınır yaptı (DBI «Beauharnais»), Milano’ya Avusturya 28 Nisan’da girdi (DBI «Porta»; Treccani EI «Mantova»: Fransız devri 28 Nisan 1814’e dek).
+
+## Ç-TEYITAVR-1946 — Macaristan cumhuriyet ilanı: Ocak ↔ 1 Şubat 1946
+
+Treccani Dizionario di Storia «Ungheria»: «genn. 1946». Atlas 1 Şubat 1946. İkinci kaynak okunmadı; atlas günü değişmedi.
