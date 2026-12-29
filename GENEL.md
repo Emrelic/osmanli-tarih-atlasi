@@ -1,4 +1,8 @@
-## 29.12 03:40 KAPI TURU 1 = origin/postit-birlesik-2912 (0869affdea, DONDURULDU; ceviri tamam; 8 dal, denetle 0, cakisma yok)
+## 29.12 KAPI TURU 2 = origin/postit-birlesik2-2912 (955b42ad11; tur 1 + kasa/havva/umit/emrelic/mac gece; ön kapı 0, çakışma yok)
+Donmadı: Antigravity cevapları bekleniyor.
+DÜZELTME: çeviri ölçümü ESKİ PAKETLE yapılmıştı; tur 1'in çevirisi "tamam" DEĞİL. KASA geçici paketle yenile ile yeniden ölçüp tamamlıyor. Kural: ceviri.py'den önce paketle yenile.
+
+## 29.12 03:40 KAPI TURU 1 = origin/postit-birlesik-2912 (0869affdea, DONDURULDU; ceviri yeniden olculuyor; 8 dal, denetle 0, cakisma yok)
 Kosu bitince ayri ayri dal DEGIL bu dal girer. renk_olc: cakisma 9, yakin 81 (tavan 72, uyari) -> Opus motor-pencere-2912.
 KAPI TURU 2 (olculmedi): postit-havva-gece-2912, postit-umit-gece-2912 (kaynak dogrulamasi suruyor), postit-emrelic-gece-2912, postit-mac-gece-2912.
 Antigravity kotasi 29.12 ~05:25'te yenilenir.
