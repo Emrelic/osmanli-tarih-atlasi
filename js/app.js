@@ -1729,6 +1729,17 @@ function etiketAdiTarihte(hid, fallback, t) {
   return en ? (_adDilimi(en, t) || en.ad) : fallback;
 }
 
+// 🔴 HARİTADA DİZİN NOTU YAZILMAZ (Emre, 29.12.2026, ülke adı): künye adındaki parantez dizin
+// içindir ("(Kalmar Birliği Öncesi ve Dönemi)", "(Habsburg)", "(I. Cumhuriyet)", "→" zinciri) ve
+// çoğu zaman o günden SONRASINI söyler. Yalnız harita etiketi yalınlaşır; dizin ve paneller
+// (`devletAdi`) tam adı gösterir. Çakışma ölçümü: `node arac/ulke_adi_olc.js --cakisma`.
+function _etiketYalin(ad) {
+  if (!ad) return ad;
+  var y = ad, o;
+  do { o = y; y = y.replace(/\s*\([^()]*\)/g, ""); } while (y !== o);
+  return y.trim() || ad;
+}
+
 function devletGuncelle(t) {
   if (!haritaHazir) return;
   var fs = [], et = [], imza = "";
@@ -1737,7 +1748,7 @@ function devletGuncelle(t) {
       var p = s.dnm[i];
       if (aktifAralik(p.fi, p.ti, t)) {
         // Post-it #521: `ad`ı ham kimlik olan gövdeye (ör. "chalandritsa-baronluk") künye adı yazılır.
-        var etAd = etiketAdiTarihte(s.id, s.ad === s.id ? devletAdi(s.id) : s.ad, t);
+        var etAd = _etiketYalin(etiketAdiTarihte(s.id, s.ad === s.id ? devletAdi(s.id) : s.ad, t));
         imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t) + ";" + taninmaYazisi(s.id, t) + ";" + etAd;
         // 🔴 21 Ağustos — KUSUR ③ (odak vurgusu) için: `p.ft` zaten "renk"
         // taşıyordu ama devletin KİMLİĞİNİ taşımıyordu (dolgu boyamak için
