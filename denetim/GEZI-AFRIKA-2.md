@@ -28,3 +28,9 @@ Atlas Gorée'yi 1677'den, Saint-Louis'yi 1659'dan beri kesintisiz Fransız göst
 Saint-Louis 1758-05-02..1779 · Gorée 1758..1763-09-14 ve 1779..1783 · Réunion 1810-07-09..1815-04-06. Haritaya bakılmadı, denetle koşmadı.
 Borçta: Saint-Louis 1809-1817 (Sene bitişi hem 1814 hem 1816 veriyor), Gorée 1800-1804 ve 1804-1817 (bitiş/başlangıç kaynağı yok).
 Kilwa (1512 sonrası sahip) ve Tolanaro (1674 sonrası sahip): OKUNMADI (Cairn, JHU, Gallica 403; yalnız arama özeti), veri değişmedi.
+
+## Ek 3 (29.12 gece): Senegal 1800-1817, Tolanaro, Mali, Madagaskar
+
+- İşlendi: Saint-Louis 1809-1817, Gorée 1800-1817 (isg); Tolanaro 1674-1897; Nioro, Bamako, Mopti (10.03.1861'de Fransız görünüyordu); Maroantsetra, Sambava, Ambositra (1817/1830'da Fransız görünüyordu). Maddeler m-572013..024.
+- Kaynaklar her dönemin `kaynak:` alanında; beyanlı boşluk ve yaklaşıklıklar BORC-DEFTERI.md'de.
+- Denetim (`denetle.py`) koşmadı, haritada bakılmadı.
