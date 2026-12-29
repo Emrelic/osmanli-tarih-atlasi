@@ -629,7 +629,7 @@ window.DEVLETLER = [
     { kimlik:"m-024430", odak_yer:["Ahvaz"], t:"1424-01-01", tur:"son", b:"Atabeglik sona erdi", ic_not_b:"eski b: Atabeglik sona erdi (TDV tarihi; sonun koşulları maddede ayrıntılı değil)", kaynak:"TDV: luristan — «Luristan’ın güneydoğusunda Lur-ı Büzürg (1155-1424)»" }
   ]
 },
-{ id:"lur-i-kucek", ad:"Lür-i Küçek Atabegliği", tur:"devlet", bolge:"iran",
+{ id:"lur-i-kucek", ad:"Lür-i Küçek Atabegliği", tur:"devlet", bolge:"iran", tabi:[{f:"1508-01-01", t:"1597-01-01", ust:"safevi"}], ic_not_tabi:"GEZI-IRAN-COZ-3012: atabeg Safevîlere tâbi, sonu Şah I. Abbas eliyle (TDV luristan 1184-1597; 1589-1603 Osmanlı tâbiliği yerleşim v: katmanında). f = atlasın önceki Safevî ucu, yaklaşık.",
   f:"1184-01-01", t:"1597-01-01", baskent:"— (TDV'de belirtilmemiş)",
   ozet:"Lüristan'ın kuzey ve batısında, Lür-i Büzürg'den ayrı bir hanedanca yönetilen atabeglik; TDV `luristan` maddesinde yalnız kuruluş/bitiş tarihleriyle geçer, hanedan adı ve iç kronoloji maddede ayrıntılı değil. Safevî döneminin ortasına (1597) kadar sürmesi, iki atabegliğin ömürlerinin BİRBİRİNDEN 173 YIL FARKLI olduğunu gösterir — karıştırılmamalı. (kaynak: TDV, madde: luristan)",
   kaynak:"luristan",
@@ -637,7 +637,7 @@ window.DEVLETLER = [
     { kimlik:"m-022822", odak_yer:["Nihâvend"], t:"1184-01-01", tur:"kurulus", b:"Atabeglik kuruldu", ic_not_b:"eski b: Atabeglik kuruldu (TDV tarihi; kurucunun adı maddede ayrıntılı değil)", kaynak:"TDV: luristan — «hâkimiyetini Lur-ı Kûçek hânedanı zamanına (1184-1597)»" },
     { kimlik:"m-024162", odak_yer:["Luristan","Burûcird"], t:"1386-02-02", tur:"savas", b:"Timur'un ordusu Luristan'ı harap etti; Burûcird yıkıldı, yerel reisler uçurumdan atıldı ve Horremâbâd kalesi yerle bir edildi (788 h./1386; hicrî yılın ilk günü alındı).", kaynak:"https://www.iranicaonline.org/articles/luristan-04-origin-nomadism/ (Encyclopaedia Iranica, Luristan iv)" },
     { kimlik:"m-024218", odak_yer:["Luristan"], t:"1393-01-01", tur:"savas", b:"Timur İran'a dönünce Luristan, halkın yağmacılığının intikamı olarak bölük bölük yeniden harap edildi (795 h./1393).", kaynak:"https://www.iranicaonline.org/articles/luristan-04-origin-nomadism/ (Encyclopaedia Iranica, Luristan iv)" },
-    { kimlik:"m-025430", odak_yer:["Luristan"], t:"1596-01-01", tur:"hukumdar", b:"Son atabegin yerine Safevîlerce Luristan'a vali atandı; göçebelerle başa çıkamayınca şah Selsele aşiretini Mâhidaşt'tan Luristan'a nakletti.", kaynak:"https://www.iranicaonline.org/articles/luristan-04-origin-nomadism/ (Encyclopaedia Iranica, Luristan iv)" },
+    { kimlik:"m-025430", odak_yer:["Luristan"], t:"1597-01-01", tur:"hukumdar", b:"Son atabegin yerine Safevîlerce Luristan'a vali atandı; göçebelerle başa çıkamayınca şah Selsele aşiretini Mâhidaşt'tan Luristan'a nakletti.", kaynak:"https://www.iranicaonline.org/articles/luristan-04-origin-nomadism/ (Encyclopaedia Iranica, Luristan iv)" },
     { kimlik:"m-025435", odak_yer:["Nihâvend"], t:"1597-01-01", tur:"son", b:"Atabeglik sona erdi", ic_not_b:"eski b: Atabeglik sona erdi (TDV tarihi; sonun koşulları maddede ayrıntılı değil — I. Abbas'ın merkezîleştirme dönemine denk gelir)", kaynak:"TDV: luristan — «hâkimiyetini Lur-ı Kûçek hânedanı zamanına (1184-1597)»" }
   ]
 },
