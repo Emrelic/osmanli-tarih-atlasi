@@ -10032,14 +10032,15 @@ window.DEVLETLER = [
     { kimlik:"m-028584", odak_yer:["Kuveyt"], t:"1899-01-23", tur:"vassal", b:"Kuveyt Şeyhi Mübârek es-Sabâh, İngiliz Yüzbaşı Mead ile gizli bir himaye antlaşması imzaladı", kaynak:"TDV: kuveyt — «Hindistan genel valisi Lord Curzon yüzbaşı Mead’i Küveyt’e göndererek Mübârek es-Sabâh ile gizli bir antlaşma yaptı (23 Ocak 1899).»" },
     { kimlik:"m-028882", odak_yer:["Kuveyt"], t:"1914-11-22", tur:"son", b:"I. Dünya Savaşı patlak verince İngiltere Kuveyt'i resmen 'bağımsız himaye altında bir şeyhlik' ilan etti, Osmanlı bağı tamamen kesildi", kaynak:"künyenin kendi f/t verisinden devralındı — gün ayrıca doğrulanmalı" }
   ] },
-{ id:"kumuk-samhalligi", ad:"Kumuk Şamhallığı (Tarki)", bolge:"kafkasya", f:"1578-11-01", t:"1726-01-01",
-  ozet:"Dağıstan'da Tarki merkezli Kumuk şamhallığı. Osmanlı-Safevî mücadelesi sırasında Osmanlı tâbiiyetini tanıdı; 1722'de Rus tâbiiyetine girdi, 1726'da şamhallık kaldırılarak Rus idaresine bağlandı.",
+{ id:"kumuk-samhalligi", ad:"Kumuk Şamhallığı (Tarki)", bolge:"kafkasya", f:"1578-11-01", t:"1813-10-24",
+  ozet:"Dağıstan'da Tarki merkezli Kumuk şamhallığı. Osmanlı-Safevî mücadelesi sırasında Osmanlı tâbiiyetini tanıdı; 1722'de Rus tâbiiyetine girdi, 1726'da Rusya şamhallığı kaldırdı; 1735'ten sonra şamhallık yeniden kuruldu. 18. yüzyılın ikinci yarısında varlığını sürdürdü, 1786'da Rus himayesine alındı.",
   kaynak:"TDV `kumuklar` — şamhallık ADIYLA anlatılıyor: «Ruslar şemhallerin bağımsız yönetimlerine son verdiler (1725)» ve «Kumuklar, 1586 yılından itibaren başlayan Rus saldırılarına…». 🔴 Osmanlı tâbiiyeti penceresi (1578-1607) için GÜN YOK; `f:`/`t:` VERİDEN DEVRALINDI, kaynaksız.",
   kronoloji:[
     { kimlik:"m-025399", odak_yer:["Tarki (Tarku)"], t:"1586-01-01", tur:"savas", b:"Rus saldırıları başladı; Kumuklar Osmanlı desteğiyle direndi.", kaynak:"TDV 'Kumuklar' https://islamansiklopedisi.org.tr/kumuklar" },
     { kimlik:"m-025484", odak_yer:["Tarki (Tarku)"], t:"1607-01-01", tur:"vassal", b:"Osmanlı tâbiiyeti penceresinin sonu (Şirvan'ın kaybı)", kaynak:"veriden devralındı (Şirvan'ın Safevîlere dönüşü, 1607-01-01) — TDV bu günü doğrudan vermiyor" },
     { kimlik:"m-026095", odak_yer:["Tarki (Tarku)"], t:"1722-08-24", tur:"vassal", b:"Şamhal Adil-Girey, Petro'yu Tarku'da ağırlayıp Rus tâbiiyetine girdi", kaynak:"Bukanova & Abdusalamov (Butkov: 13 Ağustos 1722 Jülyen = 24 Ağustos Gregoryen)" },
-    { kimlik:"m-026116", odak_yer:["Tarki (Tarku)"], t:"1726-01-01", tur:"son", b:"Şamhallık kaldırıldı, Tarku Rus idaresine geçti", kaynak:"Abdusalamov, Vestnik AGU 2011 (Mayıs 1726 tutuklama) · TDV kumuklar (1725) — YIL düzeyi" }
+    { kimlik:"m-026116", odak_yer:["Tarki (Tarku)"], t:"1726-01-01", tur:"vassal", b:"Şamhallık kaldırıldı, Tarku Rus idaresine geçti", kaynak:"Abdusalamov, Vestnik AGU 2011 (Mayıs 1726 tutuklama) · TDV kumuklar (1725) — YIL düzeyi" },
+    { kimlik:"m-990005", odak_yer:["Tarki (Tarku)"], t:"1786-01-01", kesinlik:"yil", tur:"vassal", b:"Şamhallık Rus himayesine alındı", kaynak:"Abdullaev & Halilova, Vestnik DGU 3, 2011 (cyberleninka) — yalnız yıl" }
   ] },
 { id:"kaheti-kralligi", ad:"Kaheti Krallığı", bolge:"kafkasya", f:"1490-01-01", t:"1762-01-01",
   ozet:"Doğu Gürcistan'da Bagratoğulları'nın üç krallığından biri. 1578 Osmanlı seferinden sonra ocaklık olarak eski hâkimine bırakıldı ve haraca bağlandı.",
