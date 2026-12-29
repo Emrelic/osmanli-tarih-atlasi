@@ -1896,3 +1896,11 @@ Atlas günü değiştirilmedi; hakem sonucu yok. Durum: TEYİTSİZ.
 ## Ç-BIT-XIAN-1643 — Li Zicheng'in Xi'an'ı alışı (30 Aralık 2026)
 
 Atlas kayıtları 1643-10-11 · Ming shi j.24: Chongzhen 16, 10. ay («冬十月…壬申，李自成陷西安»), Gregoryen Kasım 1643'e düşer. Kamerî tarih Gregoryen sanılmış olabilir. Takvim tablosu okunmadı; atlas günü değiştirilmedi.
+
+## Ç-ORKNEY-1158 — Rögnvald Kali'nin ölüm günü: 20 ↔ 25 Ağustos 1158 (m-039651, HAVVA 30.12.2026) — AÇIK
+- Orkneyinga Saga hesabı (Anderson neşri, 1873): 20 Ağustos. Store norske leksikon (snl.no): 25 Ağustos.
+- Hakem kaynak bulunmadı. Atlas: 1158-08-01 (yalnız ay teyitli). İkinci bağımsız akademik kaynak çıkarsa gün yazılır.
+
+## Ç-AGRA-1504 — Sikender Lûdî'nin başkenti Agra'ya taşıması: 1504 ↔ 1506 (m-038665, HAVVA 30.12.2026) — AÇIK
+- HCIP VI: 1504. Atlas: 1506 (atlasın kendi dayanağı bu satırda yeniden okunmadı).
+- İkinci bağımsız akademik kaynak aranmalı; çıkana kadar atlas değişmedi.
