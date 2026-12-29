@@ -1,3 +1,10 @@
+## 29.12 20:00 - Akşam düzeni (genel koordinatör)
+- HAVVA, UMIT: eczane nöbeti, atlas işi YOK; Emre yazmadan başlamaz (01:00-02:00 sonrası tenha olursa bakacak).
+- KASA: kapı boşken Osmanlı harita gezisi 1281den, en çok 10 yeni not; iniş/kapı işi öncelikli.
+- EMRELIC: yalnız sessiz arka plan (evde bilgisayar kullanılıyor); #360 süresi 32->70 sn, 1999 kilidi (#302); b9a626be9 KAPIYA HAZIR DEĞİL.
+- MAC yürütücü: #379 ve #617 kaynak araştırması. Koşu 1228 dolguda (20:00de ~%70), bitince iniş.
+- Sonraki motor penceresine eklendi: #637 Sicilya 30.3-30.8.1282 (Communitas Siciliae künyesi + renkler.py rengi; kaynak okunacak).
+
 ## GEZİ KARARI SON HÂLİ (Emre, 29.12): Osmanlı 1281'den başlar
 Haritasına bakılmamış bütün Osmanlı maddeleri baştan, sırayla gezilir (1657'den sürdürme kararının yerine). Mac, Koşu 1228 yayınlanınca başlar; araç dal gezi-dokum-2912'de (`gezi_madde.js sirada osmanli 10`).
 
