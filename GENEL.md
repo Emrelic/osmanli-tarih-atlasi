@@ -1,3 +1,11 @@
+## 29.12 14:30 — YENİ NOT AÇMA DURDU (Emre: var olan notları eritelim)
+Açık 131: 117 mutabık, 8 denetim bekliyor, 4 çözülmedi (#350 #601 #616 #621), 2 karar (#351 #469; içerik kararı koordinatörde: #469 kıyı düzelsin).
+- KASA: yalnız kapı. Tur 2 (3d225aa2fc) → tur 3 (birlesik3, ön kapıda) → tur 4. Onay KASA ekranında Emre'den.
+- EMRELIC: gezi yok; #635'i bitir, tur 4'ü kur (postit-birlesik4-2912: 2912b 2fe300376, 2912c, gezi-lab f0333522e, havva-2912b), #621.
+- UMIT: yalnız #617 ve Kordofan, sonra dur. HAVVA: #636 denetimi, #627 kalanı, dondur, dur.
+- LAB: atlas bitti (rapor koordinasyon/LAB.md). MAC: koşu + Opus not sınavı (postit-mac-2912c 5c9ae2eb3, KOSU1228-NOT-SINAVI).
+- İniş (gece yarısı civarı) sırasında kapı boş olacak.
+
 ## 29.12 14:15 — YENİ PLAN (Emre: nöbet gecesi, LAB yalnız EczAsist, kapı KASA'dan)
 | Makine | İş |
 |---|---|
