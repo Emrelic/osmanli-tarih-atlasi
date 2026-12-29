@@ -16867,6 +16867,21 @@ function maddeOdakKutusu(o) {
     }
     console.warn("[odak_kimlik] " + o.t + " " + ids.join(",") + " → " + n + " yerleşim; kutu kurulamadı (sessiz geçilmedi)");
   }
+  // GEZGIN-ODAK: odak_yer'i olmayan gezi maddesinde (durağın atlasta yerleşimi yok)
+  // kamera güzergâhın kendi kutusuna bakar; yoksa önceki maddenin yerinde kalıyordu.
+  if (o.tur === "kesif" && !o.yer_id) {
+    var gz = (window.SEFERLER_GEZGINLER || []).find(function (s) { return s.ad === o.b && s.f === o.t; });
+    if (gz && gz.yol && gz.yol.length) {
+      var boylamlar = gz.yol.map(function (p) { return p[0]; });
+      // 180. boylamı aşan yol (Büyük Okyanus): batı boylamları +360 ile aynı tarafa alınır.
+      if (Math.max.apply(null, boylamlar) - Math.min.apply(null, boylamlar) > 180)
+        boylamlar = boylamlar.map(function (x) { return x < 0 ? x + 360 : x; });
+      var enlemler = gz.yol.map(function (p) { return p[1]; });
+      return { kutu: [Math.min.apply(null, boylamlar) - 0.35, Math.min.apply(null, enlemler) - 0.35,
+                      Math.max.apply(null, boylamlar) + 0.35, Math.max.apply(null, enlemler) + 0.35],
+               anahtar: "odakg:" + gz.id, n: gz.yol.length, yer: true };
+    }
+  }
   return null;
 }
 // ═══════════════════════════════════════════════════════════════════════════
