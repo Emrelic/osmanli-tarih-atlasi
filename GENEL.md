@@ -1,3 +1,8 @@
+## 29.12 22:30 - İnişten sonraki kapı turu (güncel dal listesi)
+- gezi-dokum-2912 · postit-617-2912 · postit-gun-etiketi-2912 · postit-sabac-2912 (postit-kasa-2912e dahil) · postit-odak-2912 (kasa-2912e tabanlı) · postit-1243c-2912 (1243 ve 1243b dahil) · claude/ulke-adi-2912-eee8b8 (Roma İmparatorluğu (Bizans) adı) · ek-okuma-romalilik-2912 · postit-mac-2912c · postit-capraz-2912 (yalnız denetim).
+- Sonra: ek-okuma-romalilik-b-2912 (EMRELIC yazıyor). KAPIYA GİRMEZ: postit-emrelic-2912d.
+- Emre kararı 29.12: 395-1453 haritada "Roma İmparatorluğu (Bizans)"; ülke adları yılına göre. 86+ yeni ad çevrilmedi (çeviri borcu).
+
 ## 29.12 21:45 - Gece durumu (genel koordinatör)
 - Osmanlı gezisi: KASA 1281-1453-05-28 bitti, 455/455 maddenin görüntüsüne bakıldı. EMRELIC 1453-05-29dan ileri.
 - İnişten sonra kapıya girecek dallar: gezi-dokum-2912, postit-617-2912, postit-gun-etiketi-2912, postit-kasa-2912e, postit-1243-2912, claude/ulke-adi-2912-eee8b8 (2. tur sürüyor), postit-mac-2912c.
