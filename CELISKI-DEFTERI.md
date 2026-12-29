@@ -1856,3 +1856,4 @@ Atlas günü değiştirilmedi; hakem sonucu yok. Durum: TEYİTSİZ.
 - Bakü (m-026849): CyberLeninka «3 October 1806» (büyük olasılıkla eski takvim = 15 Ekim Gregoryen) · atlas 3 Ekim.
 - Alaş (m-028958): e-history.kz kurultay 5-12 Aralık (eski) = en geç 25 Aralık · atlas 26 Aralık (13 Aralık eski).
 - İkinci Paylaşım (m-026558): zpe.gov.pl 23 Ocak 1793 (atlasla aynı) · encyclopedia.com 4 Ocak 1793.
+- Kelbî emirliği başlangıcı (m-021418): TDV «Kelbîler» 335/947 · Treccani EI «Sicilia» 948; atlas 947 kaldı. TEYİTSİZ.

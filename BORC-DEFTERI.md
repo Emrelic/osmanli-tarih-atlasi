@@ -3079,3 +3079,6 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
   gerekli): m-025420 (Mạc'ın Thăng Long'dan çıkarılışı 1592), m-027468, m-027665 (Gulab Singh 1845/1857),
   m-027296 ve m-025206 (Wikipedia).
 - [ ] B-TEYITK-5: Lucca Cumhuriyeti t=1799-01-01; Treccani 4 Şubat 1799 veriyor. Gün yazılacaksa yerleşim uçlarıyla birlikte.
+- [ ] B-TEYITK-6 (2. tur, 30.12): B-TEYITK-4 ve -5 kapandı (yıl düzeyinde akademik kaynak bulundu; Lucca 1799-02-04 işlendi).
+  m-027665 (30 Haziran) ve m-025206 (23 Şubat) günleri hâlâ teyitsiz. Antik (hitit, 10 madde) yapılmadı: Bryce metnine
+  erişilemedi. m-021418: Treccani «Sicilia» 948, atlas 947 (TDV 335/947); gün değiştirilmedi.
