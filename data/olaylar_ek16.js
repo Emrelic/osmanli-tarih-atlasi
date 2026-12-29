@@ -93,7 +93,7 @@ window.OLAYLAR_EK16 = [
 
 { kimlik:"m-009245","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:3, t:"1411-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   kapsam:"dis", onem:3, b:"Bağdat'ın Karakoyunlu eline geçişi — Celayirli Sultan Ahmed'in yenilgisi",
-  gun:"814 (1411)", ic_not_gun:"TDV ay/gün vermez",
+  gun:"814 (1411)", ic_not_gun:"#606 açık kaydı, 29.12.2026: yıl 1411 (TDV karakoyunlular açıkça; TDV bagdat 1410'u dönem sınırı sayar). Gün adayı 29.04.1411 (5 Muharrem 814): Y. Delibalta, Ahbar 5 (2026) s.33 (el-Gıyâsî'ye dayanır) · E. Macit, USAD 11 (2019) s.29 dn.57 (Hâfız-ı Ebrû vd.). İkisi de Sümer'i anar, bağımsızlıkları sınanmadı: gün yazılmadı. · TDV ay/gün vermez",
   yer:"Bağdat, Basra, Musul, Kerkük, Hille, Kerbelâ, Necef, Erbil, Süleymaniye çevresi",
   yer_id:"Bağdat", kisiler:"Kara Yûsuf, Sultan Ahmed, Şah Mehmed",
   d:"TDV'nin Karakoyunlular maddesine göre Kara Yûsuf, 28 Rebîülâhir 813'te (30 Ağustos 1410) Tebriz yakınında Celayirli Sultan Ahmed'i ağır bir yenilgiye uğrattı; Sultan Ahmed'in ölümünün ardından 814'te (1411) oğlu Pîr Budak'ı Tebriz'de sultan ilân etti ve aynı yıl büyük oğlu Şah Mehmed Bağdat'ı fethetti. Böylece bir asra yakın Celayirli başkenti olan Bağdat, çevresindeki Basra-Musul-Kerkük hattıyla birlikte Karakoyunlu hâkimiyetine girdi.", ic_not_d:"⚠️ TDV ayın/günün tam tarihini vermiyor; şehir sonradan (1446'da Cihan Şah'ın altı aylık kuşatmasıyla) bir kez daha el değiştirecektir — o ikinci olay bu kırılmanın konusu değildir.",

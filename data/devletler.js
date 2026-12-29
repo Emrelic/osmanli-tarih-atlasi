@@ -579,7 +579,7 @@ window.DEVLETLER = [
     { kimlik:"m-024131", odak_yer:["Bağdat"], t:"1382-01-01", tur:"hukumdar", b:"Sultan Ahmed tahta çıktı; saltanatı Timur baskısı altında geçti" },
     { kimlik:"m-024217", odak_yer:["Bağdat"], t:"1393-01-01", tur:"toprak-kayip", b:"Timur Bağdat'ı aldı, Sultan Ahmed Memlûk topraklarına kaçtı" },
     { kimlik:"m-024330", odak_yer:["Bağdat"], t:"1405-01-01", tur:"toprak-kazanc", b:"Timur'un ölümünden sonra Sultan Ahmed Bağdat'ı geri aldı" },
-    { kimlik:"m-024358", odak_yer:["Bağdat"], t:"1410-01-01", tur:"toprak-kayip", b:"Karakoyunlu Kara Yûsuf, Sultan Ahmed'i yenip Bağdat'ı ele geçirdi" },
+    { kimlik:"m-024358", odak_yer:["Bağdat"], t:"1411-01-01", tur:"toprak-kayip", b:"Karakoyunlu Şehzadesi Şah Mehmed Bağdat'ı aldı" },
     { kimlik:"m-024473", odak_yer:["Bağdat"], t:"1431-01-01", tur:"son", b:"Karakoyunlu Şah Muhammed son Celâyirli hükümdarını ortadan kaldırdı" }
   ]
 },
@@ -1354,7 +1354,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"kilikya-ermeni", ad:"Kilikya Ermeni Krallığı", tur:"krallik", bolge:"anadolu",
-  f:"1199-01-06", t:"1375-04-14", baskent:"Sis", harita:"kilikya-ermeni",
+  f:"1199-01-06", t:"1375-04-01", baskent:"Sis", harita:"kilikya-ermeni",
   ozet:"Osmanlı kuruluşundan önce Memlûklere yenilerek tarihe karıştı; Osmanlı ile doğrudan teması yok, coğrafi bağlam için anıldı. ⚠️ 10 Ağustos 2026: f: 1198-01-01 → 1199-01-06 düzeltildi — Bournoutian'ın akademik kaynağı taç giyme gününü (6 Ocak) net veriyor, yıl 1198/1199 arasında kaynaklar arası küçük fark var (takvim başı hesaplaması), Bournoutian ve olayın kendisi 1199'u destekliyor.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok (kili, sis alakasız konular), dayanak: George A. Bournoutian, 'A Concise History of the Armenian People', 5. bs. (Mazda Publishers, 2006)",
   kronoloji:[
@@ -1362,7 +1362,7 @@ window.DEVLETLER = [
     { kimlik:"m-023252", odak_yer:["Karakurum"], t:"1247-01-01", tur:"ittifak", b:"Kral Hetum I, kardeşi Sempad'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı ittifak kurdu — Moğol İmparatorluğu ile resmî ittifakın başlangıcı (Bournoutian 2006, s.45)" },
     { kimlik:"m-023317", odak_yer:["Sis"], t:"1266-01-01", tur:"toprak-kayip", b:"İlhanlı Moğolları Memlüklere yenilip Persia'ya çekilince, Memlükler Kilikya'ya saldırıp ülkeyi tahrip etti — Memlük saldırılarının fiilî başlangıcı (Bournoutian 2006, s.45)", ic_not:"HAKEM 17.12 (HAVVA): gün 1260-01-01 -> 1266-01-01. Kaynak: Der Nersessian, Setton A History of the Crusades II (1962) s.652-654; Dashdondog (2011). 1266 ilk büyük Memlük istilası (yalnız yıl)." },
     { kimlik:"m-023381", odak_yer:["Sis"], t:"1269-01-01", tur:"vassal", b:"Hetum I tahttan çekilip yerini oğlu II. Levon'a bıraktı; II. Levon büyük yıllık haraç ödemek zorunda kalıp krallık fiilen Memlük vassalı oldu (Bournoutian 2006, s.45)" },
-    { kimlik:"m-024090", odak_yer:["Sis"], t:"1375-04-14", tur:"son", b:"Memlûk fethiyle krallık sona erdi" }
+    { kimlik:"m-024090", odak_yer:["Sis"], t:"1375-04-01", tur:"son", b:"Memlûk fethiyle krallık sona erdi" }
   ]
 },
 { id:"sirvansah", ad:"Şirvanşahlar", tur:"devlet", bolge:"kafkasya",
@@ -13605,7 +13605,7 @@ window.DEVLETLER = [
     { kimlik:"m-023321", odak_yer:["Meyyâfârikīn"], t:"1260-01-01", tur:"son", b:"Meyyâfârikîn Eyyûbî kolu sona erdi", kaynak:"TDV: meyyafarikin", gun:"658 (1260) — TDV yıl verir, gün yok" }
   ]
 },
-{ id:"eyyubi-hama", ad:"Hama Eyyûbîleri", tur:"beylik", bolge:"suriye-filistin",
+{ id:"eyyubi-hama", ad:"Hama Eyyûbîleri", tur:"beylik", bolge:"suriye-filistin", tabi:[{f:"1310-10-03", t:"1342-01-01", ust:"memluk"}],
   f:"1178-01-01", t:"1342-01-01", baskent:"Hama", boya_gerekli:true,
   ic_not_f:"TDV: hama (\"Hama 570’te (1174-75) Selâhaddîn-i Eyyûbî’nin eline geçti.\") + TDV: hama (\"Selâhaddin dört yıl sonra burayı yeğeni el-Melikü’l-Muzaffer Ömer’e bıraktı.\") ⇒ 570+4 = 574 (Haziran 1178-Mayıs 1179) TÜRETİLMİŞ yıl; TDV açık yıl vermez. Paralel Humus kolu açık yazılı: humus--suriye '574’te (1179)'. Yıl ±1 belirsiz; koordinatör kaynağı yetersiz sayarsa f'yi 1179 (Humus'la aynı tayin dalgası) seçebilir.",
   ic_not_t:"TDV: eyyubiler (\"Hama Eyyûbîleri bazı aralıklarla 1342 yılına kadar devam etti.\") ⚠️ hama maddesi: 698 (1298-99)'da doğrudan Memlük idaresine girdi, 710/1310'da Ebü'l-Fidâ nâib, 712/1312'de melik — yani 1299-1310 arası kesinti var. Kuşak dışı.",
@@ -13616,7 +13616,7 @@ window.DEVLETLER = [
     { kimlik:"m-023710", odak_yer:["Hama"], t:"1310-10-03", tur:"hukumdar", b:"Tarihçi Ebü'l-Fidâ Memlük sultanı tarafından Hama nâibi tayin edildi (8 Cemâziyelevvel 710).", kaynak:"TDV İslâm Ansiklopedisi, 'Hama' maddesi (3 Ekim 1310)" },
     { kimlik:"m-023722", odak_yer:["Hama"], t:"1312-08-30", tur:"hukumdar", b:"Ebü'l-Fidâ 'el-Melikü's-Sâlih' unvanıyla Hama meliki oldu (25 Rebîülâhir 712).", kaynak:"TDV İslâm Ansiklopedisi, 'Hama' maddesi (30 Ağustos 1312)" },
     { kimlik:"m-023752", odak_yer:["Hama"], t:"1320-02-28", tur:"hukumdar", b:"Ebü'l-Fidâ sultan unvanını aldı (17 Muharrem 720).", kaynak:"TDV İslâm Ansiklopedisi, 'Hama' maddesi (28 Şubat 1320)" },
-    { kimlik:"m-023805", odak_yer:["Hama"], t:"1331-01-01", tur:"hukumdar", b:"Ebü'l-Fidâ öldü (732/1331); Hama beyliği oğlu el-Efdal Muhammed'e geçti.", kaynak:"TDV İslâm Ansiklopedisi, 'Ebü'l-Fidâ' maddesi (ö. 732/1331)" },
+    { kimlik:"m-023805", odak_yer:["Hama"], t:"1331-10-26", tur:"hukumdar", b:"Ebü'l-Fidâ öldü (732/1331); Hama beyliği oğlu el-Efdal Muhammed'e geçti.", kaynak:"TDV İslâm Ansiklopedisi, 'Ebü'l-Fidâ' maddesi (26 Ekim 1331, 23 Muharrem 732)" },
     { kimlik:"m-023884", odak_yer:["Hama"], t:"1342-01-01", tur:"son", b:"Hama Eyyûbî beyliği sona erdi", kaynak:"TDV: eyyubiler", gun:"1342 (TDV yıl verir)", ic_not_t:"1281 sonrası — kuşak dışı, yalnız künye iskeleti" }
   ]
 },
@@ -18643,12 +18643,12 @@ window.DEVLETLER = [
     { kimlik:"m-029278", odak_yer:["Antalya"], t:"1921-04-17", tur:"toprak-kayip", b:"İtalyan birlikleri Milas çevresinden Güllük'e doğru çekilmeye başladı.", kaynak:"Belleten, https://belleten.gov.tr/tam-metin/2451/tur (Bölüm IX)" },
     { kimlik:"m-029282", odak_yer:["Antalya"], t:"1921-05-31", tur:"siyaset", b:"İtalyan komutan Antalya mutasarrıfına şehrin boşaltılacağını bildirdi.", kaynak:"Belleten, https://belleten.gov.tr/tam-metin/2451/tur (Bölüm IX)" }
   ] },
-{ id:"svaneti", ad:"Svaneti Prensliği", tur:"prenslik", bolge:"kafkasya", f:"1463-01-01", t:"1858-01-01", baskent:"Mestia", ozet:"Gürcü krallığının dağılmasıyla (1460'lar) doğan Gelovani/Dadeşkeliani prensliği; 1833 Rus himayesi; 1857 sefer, 1858'de kaldırıldı.", kaynak:"TDV İslâm Ansiklopedisi, «Gürcistan» md., islamansiklopedisi.org.tr/gurcistan — «Svanetiya (1856) Rusya ile birleşti. | Kırım Harbi’nden sonra Megreliya, Svanetiya ve Abhaz knezlikleri feshedildi.»", ic_not:"DUNYA-1102 2. geçiş B: teyit tek kaynak. Önceki kaynak (Wikipedia 'Principality of Svaneti' (1463), 'House of Dadeshkeliani', 'Free Svan) dayanak olamaz, değiştirildi. ÇELİŞKİ: TDV Svanetiya'nın 1856'da Rusya ile birleştiğini, Kırım Savaşı sonrası knezliklerin feshedildiğini söyler (atlas t=1858, Vikipedi kaynaklı; arama sonuçları 1857 Dadeşkeliani'nin devrilmesi ve 1858 kaldırmayı söyler ama açılan akademik kaynak yok). Üçüncü bağımsız akademik kaynak bulunamadı; iki görüş ic_not'a yazılır, karar verilmedi. f=1463 için TDV'de bilgi yok.", kronoloji:[
+{ id:"svaneti", ad:"Svaneti Prensliği", tur:"prenslik", bolge:"kafkasya", f:"1463-01-01", t:"1858-01-01", baskent:"Mestia", ozet:"Gürcü krallığının dağılmasıyla (1460'lar) doğan Gelovani/Dadeşkeliani prensliği; 1833 Rus himayesi; 1857 sefer, 1858'de kaldırıldı.", kaynak:"AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (13.11.1858 Jülyen), s.380-382 · TDV İslâm Ansiklopedisi, «Gürcistan» (birleşme 1856)", ic_not:"Yıl 1858: AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (13.11.1858 Jülyen), s.380-382 — 1858 Haziran sonunda (Jülyen) Ingur Svaneti işgal edildi, bütün Svaneti pristavın yönetimine verildi. Ayrı olaylar: TDV gurcistan'ın 1856'sı «birleşme»yi tarihler. Ekim 1857 olaylarından sonra büyük kolun toprağı (Çubehevi) askerî yönetimdeydi (no. 314); no. 307 (9.11.1857) pristavlık önerisidir, Çar no. 311 (3.12.1857) ile onayı ertelemiştir; 1833 beratlarının resmen kaldırılması no. 315'tir (3.08.1859 Jülyen). f=1463 için TDV'de bilgi yok.", kronoloji:[
     { kimlik:"m-026677", odak_yer:["Kutaisi"], t:"1800-01-01", tur:"hukumdar", b:"Nikolaoz (Tsiokh Bey) Dadeshkeliani prens oldu (1800-1841)", kaynak:"Royal Ark, Georgia/Svania https://royalark.net/Georgia/svania.htm" },
     { kimlik:"m-027310", odak_yer:["Kutaisi"], t:"1833-11-26", tur:"vassal", b:"Svaneti Rusya ile himaye antlaşması imzaladı", kaynak:"Royal Ark https://royalark.net/Georgia/svania.htm ; Wikipedia 'Principality of Svaneti' (ikincil)" },
     { kimlik:"m-027425", odak_yer:["Kutaisi"], t:"1841-01-01", tur:"hukumdar", b:"Konstantine Dadeshkeliani prens oldu (1841-1857; 1846'ya dek vasi Mikeli)", kaynak:"Royal Ark https://royalark.net/Georgia/svania.htm (Nikolaoz ölümü 1841-09, gün yok)" },
     { kimlik:"m-027668", odak_yer:["Kutaisi","Revan"], t:"1857-09-11", tur:"isgal", b:"Rus müdahalesiyle Prens Konstantine tahttan indirilip Erivan'a sürgüne gönderildi", kaynak:"Royal Ark https://royalark.net/Georgia/svania.htm ; Wikipedia 'Principality of Svaneti' (ikincil)" },
-    { kimlik:"m-027679", odak_yer:["Kutaisi"], t:"1858-01-01", tur:"son", b:"Prenslik kaldırıldı, Rus pristav idaresindeki ilçeye dönüştürüldü (özerklik sonu 1857/1858)", kaynak:"Wikipedia 'Principality of Svaneti' (ikincil; yıl kaynaklarda 1857/1858 değişir)" }
+    { kimlik:"m-027679", odak_yer:["Kutaisi"], t:"1858-01-01", tur:"son", b:"Prenslik kaldırıldı, Rus pristav idaresindeki ilçeye dönüştürüldü (1857 olayları, 1858 pristav yönetimi)", kaynak:"AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (Baryatinski'den Harbiye Nazırı'na, 13.11.1858 (Jülyen), no. 71), s.380" }
   ] },
 { id:"cenevre-cumhuriyeti", ad:"Cenevre Cumhuriyeti", tur:"sehir-cumhuriyeti", bolge:"orta-avrupa", f:"1536-05-21", t:"1798-04-26", baskent:"Cenevre", ozet:"Piskopos ve Savoya egemenliğinden kopup 21 Mayıs 1536'da Reformu kabul eden bağımsız cumhuriyet; 1798'de Fransa'ya ilhak (işgal 15 Nisan, Birleşme Antlaşması 26 Nisan).", kaynak:"Treccani Enciclopedia Italiana, 'Ginevra' — «la costituzione, il 21 maggio 1536, della Chiesa ginevrina riformata | Il 26 aprile 1798 G. era annessa alla Francia»", ic_not:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (HLS 'Genf (Kanton)' (hls-dhs-dss.ch/de/articles/007398) + Wikipedia 'Republic of) dayanak olamaz, değiştirildi. HLS 403; iki gün Treccani'de teyitli (f günü Kilise'nin kuruluşu; bağımsızlık ayrı olabilir).", kronoloji:[
     { kimlik:"m-025130", odak_yer:["Cenevre"], t:"1536-05-21", tur:"kurulus", b:"Genel Konsey Reformu kabul eder ve zorunlu eğitimi getirir; Cenevre piskopos ve Savoya egemenliğinden kopmuş cumhuriyettir.", kaynak:"Martine Piguet / Liliane Mottu-Weber, «Genf (Kanton)», Historisches Lexikon der Schweiz https://hls-dhs-dss.ch/de/articles/007398/2017-05-30/ — «Am 21. Mai 1536 bekräftigte das im Generalrat versammelte Volk feierlich seinen Willen» ; https://en.wikipedia.org/wiki/Timeline_of_Geneva ; https://en.wikipedia.org/wiki/Republic_of_Geneva" },

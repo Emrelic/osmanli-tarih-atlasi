@@ -1395,7 +1395,7 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-SINIR-1216-40 | 16.12 | EMRELIC 16 ARALIK (CShapes karşılaştırma) | Ayn el-Arab (Kobani) 1960-06-15 [atlas-yanlis] | atlas: turkiye-cumhuriyeti → önerilen: suriye (BAC) 1939-06-23 sonrasi (Hatay katilimindan itibaren de Suriye) | k1: Belleten, 'Turco-French Struggle for Mastery in Cilicia and the Ankara Agreement of 1921' (https://belleten.gov.tr/eng/full-text/8/eng): sinir Payas guneyi - Bagdat demiryolu - Nusaybin - Cizre ; k2: okunmadi | not: Aynisi. | hakem: MAC; veri DEĞİŞMEDİ (iki bağımsız kaynak yok) |
 | Ç-SINIR-1216-41 | 16.12 | EMRELIC 16 ARALIK (CShapes karşılaştırma) | Ayn el-Arab (Kobani) 1965..2000 [atlas-yanlis] | atlas: turkiye-cumhuriyeti → önerilen: suriye-arap-cumhuriyeti 1939-06-23 sonrasi | k1: Belleten, 'Turco-French Struggle for Mastery in Cilicia and the Ankara Agreement of 1921' (https://belleten.gov.tr/eng/full-text/8/eng): sinir Payas guneyi - Bagdat demiryolu - Nusaybin - Cizre ; k2: okunmadi | not: Aynisi. | hakem: MAC; veri DEĞİŞMEDİ (iki bağımsız kaynak yok) |
 | Ç-SINIR-1216-42 | 16.12 | EMRELIC 16 ARALIK (CShapes karşılaştırma) | Preah Vihear 1890..1905 [belirsiz] | atlas: fransiz-cinhindi | k1:  ; k2:  | not: Atlas Fransiz hakimiyetini 1863'ten veriyor; ICJ 1962 (worldcourts, sadece basligi okundu, 362K karakter, olgular okunmadi): 1904 anlasmasi hat havzayi izler. Dangrek bolgesi 1904-1907'e dek Siyam ola | hakem: MAC; veri DEĞİŞMEDİ (iki bağımsız kaynak yok) |
-| Ç-255-SVANETI | 18.12 | HAVVA post-it #255 | Svaneti'nin Rusya'ya bağlanışı | TDV «Gürcistan»; atlas künyesi «svaneti» (Royal Ark, Vikipedi kökenli) | TDV: 1856 · künye/madde: 1858 (1857 devrilme) | hakemli kaynak aranmadı | gece kararı: künye sonuna uyuldu (1858-01-01); açık |
+| Ç-255-SVANETI | 18.12 | HAVVA post-it #255 | Svaneti'nin Rusya'ya bağlanışı | TDV «Gürcistan»; atlas künyesi «svaneti» (Royal Ark, Vikipedi kökenli) | TDV: 1856 · künye/madde: 1858 (1857 devrilme) | AKAK XII no. 312 (birincil belge neşri) okundu | KAPANDI (#629, 29.12.2026): 1858, bkz. Ç-SVANETI-SON |
 | Ç-POSTIT260-1 | 18.12 | #260 post-it (oturum-2eac25) | Şuşa'nın Ermeni güçlerine geçiş günü (1992) | AGBU (8-9 Mayıs); HRW/Helsinki 1994 (yalnız ay: Mayıs); TDV (403, okunmadı) | 8 Mayıs ↔ 9 Mayıs | hakemli kaynak okunmadı (de Waal, Black Garden denenmedi) | gece kararı: künye maddesindeki 1992-05-08 korundu; açık |
 | Ç-EKOKUMA-1218-1 | 18.12 | MAC ek okuma gecesi | Mehmed Ali'ye irsî valilik (hıdivlik) fermanının günü, 1841 | D. Bay, TOBİDER 7/2 (2023) ↔ tartisma-misir-mehmed-ali-miras ic_not'undaki DİA aktarımı | 20 Mayıs 1841 ↔ 24 Mayıs 1841 | DİA maddesi bu turda okunmadı; üçüncü kaynak aranmadı | AÇIK (kartta 20 Mayıs, Bay'a atfen) |
 | Ç-POSTIT266-1218 | 18.12 | #266 | Żywiec toprağının Polonya'ya geçişi | atlas: 1456 | k1: zywiec.pl «Historia» (1456, Kazimierz satın aldı) | k2: Oświęcim Dükalığı satışı 1457 (en.wikipedia; Żywiec satış dışı) | not: ayrı işlem olabilir; hakemli kaynak okunmadı; gece kararı: 1456 |
@@ -1788,3 +1788,20 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 |---|---|---|---|---|---|---|
 | 29.12.2026 | EMRELIC | Saruhanoğulları Manisa kolunun sonu | TDV saruhanogullari (F. Emecen - M. B. Tanman, c.36 s.170-173) · H. Acun, DergiPark article-file/1984026, s.1 · yerleşim kaydındaki beyanın andığı üç akademik kaynak (bu oturumda okunmadı) | TDV: 1411 sonrası, 1415 öncesi (814/1411 sikkesi) · Acun: 1410 (Belleten XLIX, 1985; 1982 tarihli teze dayanır, 814/1411 sikkesinin 1986'daki yayımından öncedir) | SÜRÜYOR — 1410'u veren ikinci bağımsız akademik kaynağın metni okunmalı | Veri değişmedi (harita 1410'da boşluğa geçiyor) |
 - **Sonuç (29.12.2026):** TDV okundu (kaynak okuyucu). `balikesir` 1359 ⇒ Çanakkale, Kepez, Truva 1359-01-01'de Osmanlı; künye `karesi` t=1359. Edremit 1345'te bırakıldı (`karesiogullari` onu verilen yerler arasında sayar; iki makaleyle çelişir, AÇIK). Ayvalık, Behramkale, Lapseki kaynakta tek tek okunmadı, değişmedi. 1359 (TDV balikesir) ile 1360 (TDV canakkale, kayıttaki alıntı) çelişir: Boğaz'ı açıkça anan balikesir seçildi. Behramkale için makaleler 1357 sonrası der, AÇIK. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
+
+### Ç-BAGDAT-1411 (29.12.2026)
+
+| Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Araştırma durumu | Karar |
+|---|---|---|---|---|---|---|
+| 29.12.2026 | EMRELIC | Bağdat'ın Karakoyunlu'ya geçiş yılı | TDV karakoyunlular (Sümer, c.24 s.434-438) · TDV bagdat (c.4 s.425-433) · Delibalta, Ahbar 5 (2026) s.33 · Macit, USAD 11 (2019) s.29 | 1411 ↔ 1410 (TDV bagdat, dönem çerçevesi) ↔ 1412 (Iranica, HAVVA okuması) | İki akademik makale 814 Muharrem 5 (29.04.1411) der; ikisi de Sümer'i anar | KARAR: yıl 1411; devlet kaydı 1410 -> 1411. Gün yazılmadı |
+
+## Ç-SVANETI-SON — Svaneti Prensliği'nin sonu: 1856 / 1857 / 1858 (#629, EMRELIC 29.12.2026) — KARARA BAĞLANDI: 1858
+
+Yıl 1858: AKAK (Акты Кавказской археографической комиссии) XII, Tiflis 1904, no. 312 (13.11.1858 Jülyen), s.380-382 — 1858 Haziran sonunda (Jülyen) Ingur Svaneti işgal edildi, bütün Svaneti pristavın yönetimine verildi. Ayrı olaylar: TDV gurcistan'ın 1856'sı «birleşme»yi tarihler. Ekim 1857 olaylarından sonra büyük kolun toprağı (Çubehevi) askerî yönetimdeydi (no. 314); no. 307 (9.11.1857) pristavlık önerisidir, Çar no. 311 (3.12.1857) ile onayı ertelemiştir; 1833 beratlarının resmen kaldırılması no. 315'tir (3.08.1859 Jülyen).
+
+Gün yazılmadı (yıl düzeyi). Ç-255-SVANETI bu kayıtla kapandı.
+
+## Ç-HAMA-SON — Hama Eyyûbî emirliğinin sonu: 1341 / 1342 (#628, EMRELIC 29.12.2026) — AÇIK
+
+TDV «eyyubiler» 1342 (yalnız yıl). Th. Bauer, Mamlūk Studies Review 12.1 (2008) s.26: el-Efdal 742 Rebîülâhir'de (14 Eylül – 12 Ekim 1341) azledildi.
+İkinci bağımsız akademik kaynak okunamadı; 1342 kaldı.
