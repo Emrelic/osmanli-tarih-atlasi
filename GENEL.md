@@ -1,3 +1,12 @@
+## 29.12 ÖĞLEN 12:15 — durum
+**Koşu 1228:** motor 10:00'da bitti (çıkış 0), dolgu sürüyor (ısıtma 136/246, 1226'dan ~%30 yavaş). Tahmini bitiş gece 00:00-04:00. Bitince tur 1 → tur 2 → tur 3.
+**KASA ve EMRELIC** sabah ~3 saat boş kalmıştı (KASA 14:00'ü/#616'yı, EMRELIC not sınırını bekliyordu); 11:55'te yeniden başladılar. Kural: beklerken başka nota geçilir; kaynak ya da motor bekleyen not ritim sınırına sayılmaz.
+**KASA:** tur 2'yi yeniden kuruyor (ce47743037 dahil; #616 mutabık değilse tur 3).
+**EMRELIC:** #628 Hama çözüldü. #629 Svaneti (e850c6242) tur 3'e HAZIR DEĞİL: 1858'in okunmuş kaynağı yok; ikinci kaynak bulunmazsa 1857 (Gabliani; Urushadze uyumlu), dönem uçlarıyla birlikte.
+**HAVVA, UMIT:** eczane düzeni, 19:00'da tam çalışma (#617: Saint-Paul isg, 6 Nisan 1815 kaynağı).
+**LAB 29 ARALIK:** ekranında onay bekliyor, rapor vermedi.
+**Mac:** Antigravity kapalı (#307 #334 #336 bekliyor); kaynak okuyucu koşu bitene kadar durdu, istekler kuyrukta.
+
 ## 29.12 SABAH — sonraki motor penceresi ve tur 3
 **Motor dalı:** motor-pencere-2912b = 172ecb2c6 (içinde motor-pencere-2912 f4dea5a6f). origin'de (Emre onayladı, 29.12). main'e Koşu 1228 inmeden GİRMEZ. Baştan sona motor koşturulmadı, ölçümler Koşu 1226 kesitlerinde.
 | Bayrak (varsayılan kapalı) | Sonraki koşuda | Koşul |
