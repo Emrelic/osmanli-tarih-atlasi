@@ -1321,6 +1321,9 @@ MERKEZ_ISTISNA = os.environ.get("MOTOR_MERKEZ_ISTISNA", "1") != "0"
 # Eşit kademede seçim (Emre'ye soruluyor): "hepsi" (varsayılan) o kademedeki bütün noktalar · "tek" yalnız
 # girdi sırasındaki ilk nokta (öteki noktaların peteği en yakın sahne merkezine devredilir).
 MERKEZ_ESIT = os.environ.get("MOTOR_MERKEZ_ESIT", "hepsi")
+# MERKEZ-AYNI-SAHIP-3012 (post-it #641): sahibi yazılı küçük yer, peteği en yakın merkeze yalnız o merkez
+# AYNI sahibinse devredilir; merkez başkasınınsa ya da sahipsizse yer kendi peteğini tutar. Varsayılan kapalı.
+MERKEZ_AYNI_SAHIP = os.environ.get("MOTOR_MERKEZ_AYNI_SAHIP") == "1"
 if MERKEZ_ESIT not in ("hepsi", "tek"):
     raise SystemExit(f"MOTOR_MERKEZ_ESIT 'hepsi'|'tek' olmalı — gelen: {MERKEZ_ESIT!r}")
 MO_PUAN = os.environ.get("MOTOR_MO_PUAN_KAPISI", "0") == "1"      # 1: yoğunluk kapısı MÖ'de de açık
@@ -5880,11 +5883,70 @@ def _merkez_disi(g, sahne_disi=frozenset()):
     return out
 
 
+_MERKEZ_AYNI_SAYAC = {"gun": 0, "nokta_gun": 0, "tur": 0}
+_YER_BIRIM = None
+
+
+def _merkez_ayni_sahip(g, sahne_disi, md):
+    """MERKEZ-AYNI-SAHIP-3012 (post-it #641): `_merkez_disi`nin peteğini devrettiği küçük yerlerden, o gün
+    sahibi yazılı olup en yakın sahne noktası BAŞKA sahipli ya da sahipsiz olanları geri alır (kendi
+    peteklerini tutarlar). Vaka: 1071 öncesi/sonrası Anadolu'da Selçuklu küçük yeri, 1281 öncesi merkez
+    kuralıyla Bizans ya da sahipsiz merkezin rengine boyanıyordu.
+
+    Geri alınan yer sahneye çıkar ve komşusunun en yakın noktası olabilir; bu yüzden küme değişmeyene kadar
+    tekrarlanır (yalnız büyür ⇒ biter). "En yakın" burada kuş uçuşudur; devri motor yürüyüş ızgarasıyla
+    yapar ⇒ dağ/su engelinde ikisi ayrı komşu seçebilir (beyan). Sahip `_merkez_disi` ile aynı kuralla
+    okunur. `__BOSLUK__` sahip sayılmaz: sahipsiz küçük yer eskisi gibi devredilir."""
+    global _YER_BIRIM
+    if _YER_BIRIM is None:
+        lo = _np.radians([y["lon"] for y in YERLER])
+        la = _np.radians([y["lat"] for y in YERLER])
+        _YER_BIRIM = _np.stack([_np.cos(la) * _np.cos(lo), _np.cos(la) * _np.sin(lo), _np.sin(la)], 1)
+    n = gn(g)
+
+    def _sahip(y):
+        if any(gn(p["f"]) <= n < gn(p["t"]) for kat in ("d", "v") for p in y[kat]):
+            return "OSMANLI"
+        d = next((p["d"] for p in y["s"] if gn(p["f"]) <= n < gn(p["t"])), None)
+        return None if d == "__BOSLUK__" else d
+
+    kalan = set(md) - set(sahne_disi)
+    sahip = [None if i in sahne_disi else _sahip(y) for i, y in enumerate(YERLER)]
+    sahne = [i for i in range(len(YERLER)) if i not in sahne_disi and i not in kalan]
+    aday = _np.array(sorted(i for i in kalan if sahip[i] is not None), dtype=int)
+    if not len(aday) or not sahne:
+        return md
+    en_iyi = _np.full(len(aday), -2.0)
+    en_kim = _np.full(len(aday), -1, dtype=int)
+    yeni, geri = sahne, set()
+    while yeni and len(aday):
+        _MERKEZ_AYNI_SAYAC["tur"] += 1
+        yj = _np.array(yeni, dtype=int)
+        ic = _YER_BIRIM[aday] @ _YER_BIRIM[yj].T
+        j = ic.argmax(1)
+        d = ic[_np.arange(len(aday)), j]
+        iyi = d > en_iyi
+        en_iyi[iyi], en_kim[iyi] = d[iyi], yj[j[iyi]]
+        cik = _np.array([sahip[i] != sahip[k] for i, k in zip(aday, en_kim)], dtype=bool)
+        yeni = [int(i) for i in aday[cik]]
+        geri.update(yeni)
+        aday, en_iyi, en_kim = aday[~cik], en_iyi[~cik], en_kim[~cik]
+    _MERKEZ_AYNI_SAYAC["gun"] += 1
+    _MERKEZ_AYNI_SAYAC["nokta_gun"] += len(geri)
+    return set(md) - geri
+
+
 # 📌 post-it #51 (İbrail eksklavı): `kur:` ilk yazılı tanık olan ama 1445 öncesi SAHİPSİZ
 # yerleşim (Kalas) sahipli sayılmadığı için devre girmiyor, peteği sahipsiz canlı kalıp
 # İbrail'e giden toprağı tutuyordu. Bayrak açıkken `kur > gün` olan yerleşim sahibi
 # yazılı olmasa da devredilir. Env değişkeni önbellek tuzuna girer.
 MOTOR_KUR_DEVIR = os.environ.get("MOTOR_KUR_DEVIR") == "1"
+# OLU-NOKTA-3012: aynı kural `bit:` için. `bit <= gün` olup o gün sahibi yazılmamış nokta (Askalân bit:1270,
+# Birüssebi bit:1281) yalnız %90 KUŞATILMIŞSA devrediliyordu; komşu payı tutmayınca peteği delik kalıyordu.
+# Bayrak açıkken eşik aranmaz: hücre, yürüyüş bütçesi içindeki en yakın sahnedeki noktaya gider (bütçenin
+# ötesi yine boş kalır). `kasitli_bosluk:` istisnası durur. 1281 öncesi günlerde kural zaten budur
+# (`_mo_sahne_disi`). Env değişkeni önbellek tuzuna girer.
+MOTOR_BIT_DEVIR = os.environ.get("MOTOR_BIT_DEVIR") == "1"
 # 📌 post-it #376 (Belgrad güneyi dama tahtası): devir penceresinde ölü grubun DIŞINDAKİ hücreyi
 # en büyük indeksli komşuyla değil, ızgaranın o günkü gerçek sahibiyle etiketler.
 MOTOR_DEVIR_ETIKET = os.environ.get("MOTOR_DEVIR_ETIKET") == "1"
@@ -5907,6 +5969,7 @@ def devir_kumesi(g):
     yazili = frozenset(
         i for i, y in enumerate(YERLER)
         if ((MOTOR_KUR_DEVIR and y.get("kur") and gn(y["kur"]) > gn(g))
+            or (MOTOR_BIT_DEVIR and y.get("bit") and gn(y["bit"]) <= gn(g) and not y.get("kasitli_bosluk"))
             or (((y.get("kur") and gn(y["kur"]) > gn(g)) or (y.get("bit") and gn(y["bit"]) <= gn(g)))
                 and _sahipli(y, g))))
     v = yazili | _kusatilmis(g)
@@ -5915,6 +5978,8 @@ def devir_kumesi(g):
     if _mo_gunu(g):
         v = v | frozenset(_mo_sahne_disi(g))
     _md = _merkez_disi(g, v)
+    if MERKEZ_AYNI_SAHIP and _md:
+        _md = _merkez_ayni_sahip(g, v, _md)
     if _md:
         v = v | frozenset(_md)
     _DEVIR_EZBER[g] = v
@@ -9713,6 +9778,8 @@ print(f"  🧠 DÖNEM HÜCRESİ TEKİLLEŞTİRME: yeni {_TEKIL_SAYAC['yeni']:,} 
 print(f"  🏺 MERKEZ İSTİSNASI ({'AÇIK' if MERKEZ_ISTISNA else 'KAPALI'}): merkezsiz devletin en yüksek "
       f"kademesi merkez sayıldı · hesap {_MERKEZ_ISTISNA_SAYAC['gun']} gün · "
       f"{_MERKEZ_ISTISNA_SAYAC['devlet_gun']} devlet-gün · {_MERKEZ_ISTISNA_SAYAC['nokta_gun']} nokta-gün")
+print(f"  🏺 MERKEZ AYNI SAHİP ({'AÇIK' if MERKEZ_AYNI_SAHIP else 'KAPALI'}): geri alınan küçük yer "
+      f"{_MERKEZ_AYNI_SAYAC['nokta_gun']} nokta-gün · hesap {_MERKEZ_AYNI_SAYAC['gun']} gün · {_MERKEZ_AYNI_SAYAC['tur']} tur")
 if SINIR_KISIT:                        # 🆕 MOTOR-SINIR-KISIT-1015 — bilanço (rapor sayısı)
     print(f"  🧭 SINIR-KISIT: {_SK_SAYAC['hat_gun']} (gövde-dönem × hat) uygulandı · "
           f"kesilen ≈{_SK_SAYAC['kesilen_km2']:,.0f} km² · eklenen ≈{_SK_SAYAC['eklenen_km2']:,.0f} km² · "
