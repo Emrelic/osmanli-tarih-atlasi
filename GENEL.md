@@ -1,3 +1,6 @@
+## 29.12 KAPI TURU 2 DONDURULDU = origin/postit-birlesik2-2912 (3d225aa2fc)
+Tur 1 + kasa/havva/umit/emrelic/mac gece. On kapi 0, ceviri olay 0/0 (KASA olctu). Asagidaki 955b42ad11 GECERSIZ. #616 mutabik degil ama son hali icinde; itiraz gelirse duzeltme tur 3e. Mac Opus: tur 3 = postit-havva-2912 7ecf19825 + postit-emrelic-2912 (ucu EMRELIC yazacak).
+
 ## 29.12 ÖĞLEN 12:15 — durum
 **Koşu 1228:** motor 10:00'da bitti (çıkış 0), dolgu sürüyor (ısıtma 136/246, 1226'dan ~%30 yavaş). Tahmini bitiş gece 00:00-04:00. Bitince tur 1 → tur 2 → tur 3.
 **KASA ve EMRELIC** sabah ~3 saat boş kalmıştı (KASA 14:00'ü/#616'yı, EMRELIC not sınırını bekliyordu); 11:55'te yeniden başladılar. Kural: beklerken başka nota geçilir; kaynak ya da motor bekleyen not ritim sınırına sayılmaz.
