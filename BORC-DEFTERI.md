@@ -2975,3 +2975,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
   - Kaynak: A. Amanat, «Herat vi», Encyclopaedia Iranica XII/2; C. Nöelle-Karimi, «Kāmrān b. Shah Maḥmud», EIr XV/4 (1842); TDV İA «Dost Muhammed» (1863).
   - Yerleşimler: Herat. Ayrıca bugün `kur:1863` olan Herat çevresi (Gülran, Kale-i Nev, Bâlâ Murgab, Guzarah, Rabat-e Sangi, Qarah Bagh, Sang Atesh, Zindah Jan) için 1842/öncesi görünürlük ayrıca kaynak ister.
   - Aynı pencerede: 1856-57 Kaçar işgali (`isg:` alttaki sahip bu künyeye bağlı). Kuşatma, giriş ve boşaltma günleri OKUNMADI (Paris Antlaşması günü boşaltma günü değildir).
+
+## #636 — Kotur 1794-1849 (açık soru, HAVVA 29.12)
+
+- **B-HAVVA-1229-636** · Atlas Kotur’u 1794-1849 Kaçar gösteriyor. Derviş Paşa lâyihasına dayanan anlatıda (Uluerler 2015, `post-it #162` notu; Türk-Yiğit, ASEAD) yer 1824/5 ya da 1830-31’e kadar Van’a bağlı Mahmudî’nindir; bu Osmanlı tarafının iddiasıdır, İran tersini söyler. Geçiş yılı için tarafsız ikinci kaynak **denenmedi**. Ayrıca 1878-07-13 antlaşma günüdür; fiilî devir günü **bulunamadı** (1883 sonunda tamamlanmamıştı).
