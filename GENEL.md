@@ -1,3 +1,8 @@
+## 29.12 14:00 civari - TUR 3 KURULUYOR (KASA): postit-birlesik3-2912 = birlesik2 3d225aa2fc + emrelic 77c126dbf + havva 7ecf19825 + kasa-gece fb9e184246
+#616 #630 #632 Antigravity gormedi (KASA AGY 05:23ten beri duruyor); itiraz gelirse tur 4.
+TUR 4 adaylari: origin/gezi-lab-2912 10ba3f148 (Endulus, on kapi KASA; yeni nokta, sonraki kosuda gorunur), postit-emrelic-2912b (#631), 19:00 sonrasi HAVVA postit-havva-2912b ve UMIT.
+LAB: git itme calisiyor, not.py GitHub 401 (gh girisi Emre). UMIT 19:03te uyandirilacak.
+
 ## 29.12 TUR 3 HAZIR DALLAR: postit-emrelic-2912 77c126dbf (dondu, #626 #628 #629 mutabik) + postit-havva-2912 7ecf19825. Denetle kosmadi.
 EMRELIC siradaki: Dogu Anadolu-Kuzey Irak-Azerbaycan 1335-1514, sonra Suriye-Filistin 1250-1516.
 
