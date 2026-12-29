@@ -1,3 +1,5 @@
+## 29.12 - TUR 3+4 YAYINDA: origin/main = 3298aef4 (KASA; denetle 0, denetle_yayin 0). Kapi BOS; Kosu 1228 inisine kadar yeni tur yok.
+
 ## 29.12 16:20 - GEZI SAYIMI VE GORSEL BULGU
 Madde madde gezi: yalniz MAC osmanli 1215/2749 (son 1657-11-15). KASA, EMRELIC, UMIT: defter yok, haritada madde gezisi yok; HAVVA: tek bakis (Bagdat 1258). Bunlar VERI TARAMASI yapti. LAB cevap vermedi (kapali).
 Canlida bakildi: #298 temiz (arsivlendi); #360 ve #379 mutabik oldugu halde BOZUK, geri acildi; #302 olculemedi (Mac yavas). Ders: mutabik = veri dogru; arsivden once goruntu sart.
