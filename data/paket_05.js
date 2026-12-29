@@ -97,11 +97,13 @@ window.DEVLETLER = [
 
 // =========================== TIER 1 — BÜYÜK GÜÇLER ===========================
 
-{ id:"bizans", ad:"Bizans (Doğu Roma) İmparatorluğu", tur:"imparatorluk", bolge:"balkanlar",
+{ id:"bizans", ad:"Roma İmparatorluğu (Bizans)", tur:"imparatorluk", bolge:"balkanlar",
+  ad_donem:[{f:"0330-05-11", t:"0395-01-17", ad:"Roma İmparatorluğu", kaynak:"Adlandırma kararı (Emre, 29.12.2026): 395 öncesi tek imparatorluk"},{f:"0395-01-17", ad:"Roma İmparatorluğu (Bizans)", parantez_kalir:true, kaynak:"Adlandırma kararı (Emre, 29.12.2026): 395-1453 arasında devlet Roma adıyla yazılır, bilinen ad parantezde"}],
+  cekirdek_ad:"Bizans", arama_ad:["Bizans","Doğu Roma"],
   f:"0330-05-11", t:"1453-05-29", baskent:"Konstantinopolis", harita:"bizans",
   
   
-  ozet:"Osmanlı'nın doğduğu coğrafyanın asıl sahibi; 1204 sonrası küçülerek 1453'e kadar Osmanlı'nın ana rakibi oldu.",
+  ozet:"Devlet kendini Roma İmparatorluğu sayıyordu; «Bizans» adı sonradan yaygınlaştığı için parantez içinde verilir, «Doğu Roma» diye de anılır. Osmanlı'nın doğduğu coğrafyanın asıl sahibi; 1204 sonrası küçülerek 1453'e kadar Osmanlı'nın ana rakibi oldu.",
   kaynak:"bizans",
   kronoloji:[
     { kimlik:"m-022982", odak_yer:["İstanbul","Trabzon","İznik"], t:"1204-04-13", tur:"bolunme", b:"IV. Haçlı Seferi İstanbul'u yağmaladı; Latin İmparatorluğu kuruldu, Bizans İznik/Trabzon/Epir'e bölündü",  kaynak:"Encyclopaedia Britannica, 11. baskı (1911), madde: Constantinople, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople (19.12.2026 okundu). Kaynağın verdiği: 1204 (Latin İmparatorluğu kuruldu; gün verilmiyor) [yalnız yıl teyitli; gün teyitsiz]" },
@@ -226,6 +228,8 @@ window.DEVLETLER = [
 },
 
 { id:"altinorda", ad:"Altın Orda (Deşt-i Kıpçak Hanlığı)", tur:"hanlik", bolge:"sibirya-bozkir",
+  ad_donem:[{f:"1242-01-01", t:"1502-01-01", ad:"Altın Orda", kaynak:"TDV İslâm Ansiklopedisi «Altın Orda Hanlığı» (https://islamansiklopedisi.org.tr/altin-orda-hanligi): 1241-1502; yıl"}],
+  ad_donem_not:"Boya adı «Altın Orda ve ardılları» bütün yıllara yazılıyordu.",
   f:"1242-01-01", t:"1502-01-01",  baskent:"Saray", harita:"altinorda",
   ozet:"Moğol kökenli bozkır imparatorluğu (hanedan ömrü, Cuci ulusu); Batu Han'ın 1241'de İdil'de kurduğu merkezden doğdu, Şeyh Ahmed Han döneminde parçalanarak Kırım, Kazan, Nogay, Astarhan ve Sibir hanlıklarına bölündü, 1502'de fiilen sona erdi.",
   kaynak:"altin-orda-hanligi",
@@ -257,6 +261,8 @@ window.DEVLETLER = [
 },
 
 { id:"habsburg", ad:"Habsburg Avusturya", tur:"imparatorluk", bolge:"orta-avrupa",
+  ad_donem:[{f:"1804-08-11", t:"1867-01-01", ad:"Avusturya İmparatorluğu", kaynak:"Neue Deutsche Biographie, «Franz II.» (https://www.deutsche-biographie.de/sfz68336.html): «Dieses Kaisertum war am 11.8.1804 proklamiert worden» · TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): 1804-1867"},{f:"1867-01-01", t:"1918-11-12", ad:"Avusturya-Macaristan", kaynak:"TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): «1867-1918 arasında da Avusturya-Macaristan İmparatorluğu»; yalnız yıl (BEYANLI)"}],
+  ad_donem_not:"1804 öncesi genel ad (Habsburg Avusturya) kalır. 1867 günü okunmadı: yıl başı BEYANLI.",
   f:"1282-12-27",  t:"1918-11-12", baskent:"Viyana", harita:"avusturya",
   ozet:"Mohaç sonrası Macar tacını alan Habsburg hanedanı; üç asır boyunca Osmanlı'nın Orta Avrupa'daki ana rakibi, sonunda Avusturya-Macaristan olarak I. Dünya Savaşı'nda dağıldı.",
   kaynak:"avusturya",
@@ -341,6 +347,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"moskova", harita:"rusya", ad:"Moskova Büyük Knezliği", tur:"prenslik", bolge:"dogu-avrupa",
+  ad_donem:[{f:"1283-01-01", t:"1328-01-01", ad:"Moskova Knezliği", kaynak:"Treccani «Mosca, principato di (Dizionario di Storia)» (https://www.treccani.it/enciclopedia/principato-di-mosca_(Dizionario-di-Storia)/): «Granducato che dal 1328, con Ivan Kalita…» · TDV İslâm Ansiklopedisi «Rusya» (https://islamansiklopedisi.org.tr/rusya): I. İvan (1325-1341) «büyük knez» unvanı"},{f:"1328-01-01", t:"1547-01-16", ad:"Moskova Büyük Knezliği", kaynak:"Treccani «Mosca, principato di (Dizionario di Storia)» (https://www.treccani.it/enciclopedia/principato-di-mosca_(Dizionario-di-Storia)/): «Granducato che dal 1328, con Ivan Kalita…» · TDV İslâm Ansiklopedisi «Rusya» (https://islamansiklopedisi.org.tr/rusya): I. İvan (1325-1341) «büyük knez» unvanı"}],
+  ad_donem_not:"1328 yalnız yıl (BEYANLI).",
   f:"1283-01-01", t:"1547-01-16", baskent:"Moskova",
   ozet:"I. İvan Kalita'nın 'büyük knez' unvanını almasıyla Rus topraklarının siyasî merkezi hâline gelen knezlik; 1480'de Altın Orda hâkimiyetinden fiilen çıktı, IV. İvan'ın çar ilan edilmesiyle Rusya Çarlığı'na dönüştü (bkz. [[rusya]]). (kaynak: TDV, madde: rusya)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -359,6 +367,8 @@ window.DEVLETLER = [
 },
 
 { id:"rusya", ad:"Rusya Çarlığı / İmparatorluğu", tur:"imparatorluk", bolge:"dogu-avrupa",
+  ad_donem:[{f:"1547-01-16", t:"1721-11-02", ad:"Rus Çarlığı", kaynak:"Treccani «Ivan IV, detto il Terribile (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/ivan-iv-detto-il-terribile-granduca-di-mosca-e-zar-di-tutta-la-russia_(Enciclopedia-Italiana)/): 16 Ocak 1547 taç giyme, çar unvanı"},{f:"1721-11-02", t:"1917-03-15", ad:"Rusya İmparatorluğu", kaynak:"S. Dixon, The Modernisation of Russia 1676-1825 (Cambridge UP), «Modernisation theory and Russian history» (https://www.cambridge.org/core/books/abs/modernisation-of-russia-16761825/modernisation-theory-and-russian-history/E42ACB54483BF6DF4A55B9B269AB4045): Imperator unvanı 22 Ekim 1721 (Jülyen) = 2 Kasım Gregoryen"}],
+  ad_donem_not:"ÇELİŞKİ: unvan günü Treccani'de 20 Ekim (Jülyen), Dixon'da 22 Ekim (Jülyen). 22 Ekim alındı (olayı günüyle anlatan monografi) = 2 Kasım Gregoryen.",
   f:"1547-01-16", t:"1917-03-15", baskent:"Moskova → Sankt-Peterburg", harita:"rusya",
   ozet:"IV. İvan'la çarlığa, I. Petro'yla imparatorluğa dönüşen, 350 yılda Karadeniz kuzeyi ve Kafkasya'da Osmanlı'yı geriletti.",
   kaynak:"rusya",
@@ -827,6 +837,8 @@ window.DEVLETLER = [
 // Litvanya Büyük Dükalığı) — hangi noktanın hangisine ait olduğu (coğrafi
 // ayrım) KOORDİNATÖRÜN işi, bu oturum yalnız künyeleri hazırladı.
 { id:"polonya-erken", ad:"Polonya Krallığı (Birlik Öncesi)", tur:"krallik", bolge:"dogu-avrupa",
+  ad_donem:[{f:"0966-01-01", t:"1320-01-20", ad:"Polonya", kaynak:"TDV İslâm Ansiklopedisi «Polonya» (https://islamansiklopedisi.org.tr/polonya): 1138-1320 yerel prenslikler devri"},{f:"1320-01-20", t:"1569-07-01", ad:"Polonya Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Polonya» (https://islamansiklopedisi.org.tr/polonya): IV. Ladislav Lokietek'in taç giymesi (20 Ocak 1320)"}],
+  ad_donem_not:"1025 ve 1295-1296, 1300-1306 kısa krallık dönemleri ayrıca adlandırılmadı.",
   f:"0966-01-01", t:"1569-07-01",   baskent:"Krakov",
   ozet:"IV. Ladislav Lokietek'in taç giymesiyle fetret döneminin sona erip krallığın yeniden birleştiği dönem; devletleşme kökleri X. yüzyıla (963) uzanır. Litvanya Büyük Dükalığı ile 1386'da kişisel birlik, 1569'da Lublin Birliği ile tam birleşme (bkz. [[litvanya-buyuk-dukalik]], [[lehistan]]). (kaynak: TDV, madde: polonya)",
   kaynak:"polonya",
@@ -894,6 +906,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"napoli", ad:"Napoli Krallığı / İki Sicilya", tur:"krallik", bolge:"italya",
+  ad_donem:[{f:"1282-03-30", t:"1816-12-08", ad:"Napoli Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; Treccani, Enciclopedia Italiana «Sicilia» (https://www.treccani.it/enciclopedia/sicilia_(Enciclopedia-Italiana)/): «l'8 dicembre 1816 aboliva la costituzione e si denominava Ferdinando I re del regno delle Due Sicilie»"},{f:"1816-12-08", t:"1861-02-13", ad:"İki Sicilya Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; Treccani, Enciclopedia Italiana «Sicilia» (https://www.treccani.it/enciclopedia/sicilia_(Enciclopedia-Italiana)/): «l'8 dicembre 1816 aboliva la costituzione e si denominava Ferdinando I re del regno delle Due Sicilie»"}],
+  ad_donem_not:"Gün: Treccani iki gün verir (8 ve 22 Aralık 1816); unvan günü 8 Aralık seçildi (BEYANLI).",
   f:"1282-03-30", t:"1861-02-13", baskent:"Napoli", harita:"napoli",
   ozet:"Güney İtalya krallığı (ülke sürekliliği, birçok hanedan el değiştirdi: Anjou→Aragon→İspanya→Bourbon→Napolyon→Bourbon); Osmanlı'yla teması 1480 Otranto çıkarmasıyla sınırlı kaldı, 1861'de İtalyan birliğiyle ortadan kalktı. ⚠️ TDV `napoli` maddesi Osmanlı-Napoli diplomatik/ticarî temasına odaklanıyor; 1282 bölünmesi, 1734 Bourbon restorasyonu ve 1806-1815 Napolyon dönemi TDV'de YOK, standart akademik kaynaktan (Encyclopaedia Britannica) alındı.",
   kaynak:"napoli (TDV, 1480/1861) + standart akademik kaynak (1282/1734/1806/1815, TDV'de yok)",
@@ -983,6 +997,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"ingiltere", ad:"İngiltere / Büyük Britanya", tur:"krallik", bolge:"bati-avrupa",
+  ad_donem:[{f:"0927-01-01", t:"1707-05-12", ad:"İngiltere", kaynak:"Union with Scotland Act 1706 (6 Ann. c.11), md. I https://www.legislation.gov.uk/aep/Ann/6/11 : birleşme 1 Mayıs 1707 (Jülyen) = 12 Mayıs 1707 (Gregoryen)"}],
   f:"0927-01-01",   baskent:"Londra", harita:"ingiltere",
   ozet:"1581 Levant Company ile başlayan ticari ilişki, 19. yüzyılda Boğazlar ve Mısır siyasetinde belirleyici güce dönüştü. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"ingiltere",
@@ -1045,6 +1060,7 @@ window.DEVLETLER = [
 // ===================== TIER 4 — BALKAN DEVLET/PRENSLİKLERİ =====================
 
 { id:"sirbistan-nemanjic", ad:"Sırbistan Krallığı (Nemanjić Hanedanı)", tur:"krallik", bolge:"balkanlar",
+  ad_donem:[{f:"1372-01-01", t:"1402-01-01", ad:"Sırbistan", kaynak:"TDV sirbistan: Nemanjići hânedanı 1166-1371; yalnız yıl (BEYANLI)"}],
   f:"1166-01-01", t:"1402-01-01",  baskent:"Ras → Skopje → Serez (Duşan döneminde)", harita:"sirbistan",
   ozet:"Stefan Nemanja'nın kurduğu hanedanın krallığa, Stefan Duşan döneminde kısa süreliğine imparatorluğa dönüştüğü ortaçağ Sırp devleti; Duşan'ın ölümüyle parçalandı, Osmanlı karşısındaki yenilgilerle (Çirmen, Kosova) vasallığa düştü. Devam: bkz. [[sirp-despotlugu]]. (kaynak: TDV, madde: sirbistan)",
   kaynak:"sirbistan",
@@ -1235,6 +1251,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"rodos-sovalyeleri", ad:"Rodos (Saint Jean/Malta Şövalyeleri)", tur:"devlet", bolge:"balkanlar",
+  ad_donem:[{f:"1310-01-01", t:"1523-01-01", ad:"Rodos Şövalyeleri", kaynak:"TDV İslâm Ansiklopedisi «Rodos» (https://islamansiklopedisi.org.tr/rodos): 1309/1522 Saint Jean şövalyeleri"},{f:"1530-01-01", t:"1798-06-12", ad:"Malta Şövalyeleri", kaynak:"TDV İslâm Ansiklopedisi «Malta» (https://islamansiklopedisi.org.tr/malta): «Kanûnî … Rodos’tan çıkardığı (928/1522) Saint Jean şövalyelerini … Malta’ya yerleştirdi (1530)»"}],
+  ad_donem_not:"Yalnız yıl (BEYANLI).",
   f:"1310-01-01", t:"1798-06-12", baskent:"Rodos → (1522-1530 topraksız) → Birgu/Valletta (Malta)", harita:"sovalye",
   ozet:"Haçlı şövalye tarikatının Ege üssü; Kanunî'nin kuşatmasıyla adayı terk edip 1530'da Malta'ya yerleşti, Napolyon'un 1798'de adayı işgaliyle tarikat topraksız kaldı. 1522-1530 arası tarikat topraksızdı, haritada karşılığı yok.",
   kaynak:"rodos",
@@ -1862,7 +1880,7 @@ window.DEVLETLER = [
   f:"0962-02-02", t:"1945-06-05",  baskent:"— (seçimli) → Berlin", harita:"almanya",
   ozet:"Alman dünyasının çatı yapısı: 1806'ya dek Kutsal Roma İmparatorluğu, 1871'den sonra Prusya önderliğinde Alman İmparatorluğu; I. Dünya Savaşı'nda Osmanlı'nın müttefiki. (8 Mayıs 1945 koşulsuz teslim; 5 Haziran 1945'te Müttefikler yüce otoriteyi üstlendi — ardılı [[almanya-muttefik-isgali]]. 1933-1945 Nasyonal Sosyalist rejim bu künyenin içindedir.)",
   kaynak:"almanya — TDV İslâm Ansiklopedisi «Almanya» (https://islamansiklopedisi.org.tr/almanya) okundu: «Prusya Kralı I. Wilhelm … Alman imparatoru ilân edildi (18 Ocak 1871)»; «2 Ağustos 1914’te … gizli bir antlaşma ile Osmanlı Devleti savaşa girdi». Künye f 0962-02-02 için TDV 962 günü vermez («X. yüzyılın ortasında … (951)»): f gün kaynağı bulunamadı. Künyenin öteki alanları A11 turunda doğrulanmadı.",
-  ad_donem:[
+  ad_donem:[{f:"0962-02-02", t:"1806-08-06", ad:"Kutsal Roma-Cermen İmparatorluğu", kaynak:"TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): «Kutsal Roma-Cermen İmparatorluğu» adı; son: Neue Deutsche Biographie, «Franz II.», die römische Kaiserwürde erloschen 6.8.1806 (https://www.deutsche-biographie.de/sfz68336.html)"},
     { f:"1806-08-06", t:"1945-06-05", ad:"Almanya", kaynak:"Neue Deutsche Biographie, «Franz II.» («die römische Kaiserwürde für erloschen (6.8.1806)»), https://www.deutsche-biographie.de/sfz68336.html" }
   ], ad_donem_not:"Post-it #220 kuralı js/app.js'ten buraya taşındı. 1806 öncesi dilim yazılmadı: Emre kararı 14.10.2026 (bkz. ad_not) genel ad kalır.",
   kronoloji:[
@@ -1954,6 +1972,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"suud-ucuncu", ad:"III. Suûdî Devleti (Necid ve Hicaz Sultanlığı)", tur:"devlet", bolge:"arabistan",
+  ad_donem:[{f:"1902-01-15", t:"1921-01-01", ad:"Necid Emirliği", kaynak:"TDV İslâm Ansiklopedisi «Suudi Arabistan» (https://islamansiklopedisi.org.tr/suudi-arabistan): 15 Ocak 1902 Riyad; 1921'e dek sultan unvanı yok"},{f:"1921-01-01", t:"1926-01-01", ad:"Necid Sultanlığı", kaynak:"TDV İslâm Ansiklopedisi «Suudi Arabistan» (https://islamansiklopedisi.org.tr/suudi-arabistan): 1921 «Necid sultanı unvanını kullanmaya başladı»; yıl"},{f:"1926-01-01", t:"1932-09-18", ad:"Hicaz ve Necid Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Suudi Arabistan» (https://islamansiklopedisi.org.tr/suudi-arabistan): 1926 Hicaz kralı; yıl"}],
+  ad_donem_not:"1921 ve 1926 günleri okunmadı: yıl başı BEYANLI.",
   f:"1902-01-15", t:"1932-09-18", baskent:"Riyad", harita:"suud",
   ozet:"Abdülazîz bin Suûd'un Riyad'ı Reşîdîlerden geri almasıyla kurulan, sonradan Suûdî Arabistan Krallığı'na dönüşen devlet. Bkz. [[suud-ikinci]], [[sammar]]. 🔴 t: DÜZELTİLDİ (M-3555, 1.MURAT/Emre): künyenin KENDİ `ad:` ve bu ozet zaten 'Necid ve Hicaz Sultanlığı' unvanını taşıyor — bu unvan 1926-1932 arasının unvanıdır. t:'yi 1926'da (Hicaz Krallığı ilanı) bitirmek künyenin kendi adıyla ÇELİŞİRDİ; t: bu yüzden TAM BİRLEŞME'yi (Suûdî Arabistan Krallığı ilanı, 1932-09-18) esas alıyor.",
   kaynak:"abdulaziz-b-suud",
@@ -2111,6 +2131,8 @@ window.DEVLETLER = [
 //    atlasın sol kenarı Evfât'ın kuruluşundan önce. TDV o çağ için bir
 //    devlet adı vermiyor.
 { id:"adal", ad:"Adal Sultanlığı / Harar Emirliği", tur:"sultanlik", bolge:"dogu-afrika",
+  ad_donem:[{f:"1415-01-01", t:"1520-01-01", ad:"Adal Sultanlığı", kaynak:"TDV İslâm Ansiklopedisi «Harar» (https://islamansiklopedisi.org.tr/harar): Zeyla‘/Adel Emirliği; başşehir 926 (1520) Harar'a; yıl"},{f:"1520-01-01", t:"1887-01-06", ad:"Harar Emirliği", kaynak:"TDV İslâm Ansiklopedisi «Harar» (https://islamansiklopedisi.org.tr/harar): 1520'de Harar; 1647-1887 bağımsız emirlik; yıl"}],
+  ad_donem_not:"1577-1647 arası devlet merkezi Aussa'ya taşındı; gövde Harar adıyla bırakıldı (BEYANLI). «Sultanlık» adı: TDV «Valasma hânedanı sultanı».",
   f:"1415-01-01", t:"1887-01-06", baskent:"Zeyla → Harar", harita:"adal",
   ozet:"Osmanlı'dan top ve tüfek desteği alarak Habeşistan'ı istila eden sultanlık; ardılı Harar emirliği 1887'de Habeş'e katıldı.",
   kaynak:"harar",
@@ -2222,6 +2244,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"timurlu", ad:"Timurlu Devleti", tur:"devlet", bolge:"orta-asya",
+  ad_donem:[{f:"1370-04-09", t:"1507-05-24", ad:"Timurlu Devleti"}],
   f:"1370-04-09", t:"1507-05-24",  baskent:"Semerkant → Herat", harita:"timurlu",
   ozet:"Timur'un kurduğu bozkır imparatorluğu; 1402'de Ankara Savaşı'nda Yıldırım Bayezid'i esir alarak Osmanlı'yı Fetret Devri'ne soktu. (kaynak: TDV, madde: timurlular)",
   kaynak:"timur",
@@ -2607,6 +2630,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"toskana", ad:"Floransa / Toskana Büyük Dükalığı", tur:"dukalik", bolge:"italya",
+  ad_donem:[{f:"1532-05-01", t:"1569-01-01", ad:"Floransa Dükalığı", kaynak:"Treccani, Enciclopedia Italiana, «Toscana» (https://www.treccani.it/enciclopedia/toscana_(Enciclopedia-Italiana)/): 1532 anayasasıyla Alessandro «duca di Firenze»; gün künyeden"},{f:"1569-01-01", t:"1801-03-21", ad:"Toskana Büyük Dükalığı", kaynak:"Treccani, DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/): Floransa dükü; 1569'da Toskana büyük dükü; yıl"},{f:"1801-03-21", t:"1807-12-10", ad:"Etruria Krallığı", kaynak:"Treccani «Ludovico I re d'Etruria (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/ludovico-i-re-d-etruria_(Enciclopedia-Italiana)/): 21 Mart 1801 Etruria kralı unvanı · Treccani «Regno d'Etruria (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/regno-d-etruria_(Enciclopedia-Italiana)/): kraliyet ailesi 10 Aralık 1807'de Floransa'dan ayrıldı"},{f:"1814-09-01", t:"1860-03-22", ad:"Toskana Büyük Dükalığı", kaynak:"Treccani, Enciclopedia Italiana, «Toscana» (https://www.treccani.it/enciclopedia/toscana_(Enciclopedia-Italiana)/): III. Ferdinando Eylül 1814'te tahta döndü · Treccani «Granducato di Toscana» (https://www.treccani.it/enciclopedia/granducato-di-toscana/): 1860'ta plebisitle Sardinya Krallığı'na katıldı"}],
+  ad_donem_not:"1807-1814 Fransız ilhakı: genel ad. 1814 dönüşü ay hassasiyetinde (Eylül).",
   f:"1532-05-01", t:"1860-03-22", baskent:"Floransa", harita:"toskana",
   ozet:"Floransa Cumhuriyeti'nden Medici hanedanı eliyle 1 Mayıs 1532'de doğan dükalık; 1569'da Büyük Dükalık'a yükseldi, İtalya birliğinde halkoylamasıyla Sardinya-Piyemonte'ye katıldı.",
   kaynak:"Treccani, Granducato di Toscana (enciclopedia/granducato-di-toscana); DBI 'Alessandro de' Medici' (Giorgio Spini, 1960); DBI 'Machiavelli, Filippo' — «nel 1860 fu annesso, con un plebiscito, al Regno di Sardegna | il 27 apr. 1532 era stato nominato senatore a vita dal duca Alessandro de' Medici»", 
@@ -2622,6 +2647,8 @@ window.DEVLETLER = [
 // ÖNCESİNDE de kullanılıyordu; Savoya hanedanının kontluk/dükalık dönemi.
 // TDV'de `savoya` maddesi yok (302), §4 gereği standart akademik kaynak.
 { id:"savoya", harita:"sardinya", ad:"Savoya Kontluğu / Dükalığı", tur:"dukalik", bolge:"italya",
+  ad_donem:[{f:"1032-01-01", t:"1416-01-01", ad:"Savoya Kontluğu", kaynak:"Treccani, DBI «Amedeo VIII, duca di Savoia» (https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_(Dizionario-Biografico)/): 1416 dük unvanı; yıl"},{f:"1416-01-01", ad:"Savoya Dükalığı", kaynak:"Treccani, DBI «Amedeo VIII, duca di Savoia» (https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_(Dizionario-Biografico)/): 1416 dük unvanı; yıl"}],
+  ad_donem_not:"Yalnız yıl (BEYANLI).",
   f:"1032-01-01", t:"1720-08-02", baskent:"Chambéry → Torino",
   ozet:"Umberto I Biancamano'nun kurduğu, önce kontluk (1032-1416) sonra dükalık (1416-1720) unvanıyla Alp geçitlerini denetleyen hanedanlık; Sicilya'yı Avusturya'ya devredip Sardinya Krallığı unvanını almasıyla Sardinya-Piyemonte'ye dönüştü (bkz. [[sardinya-piyemonte]]). TDV'de ayrı maddesi yok; tarihler standart akademik kaynağa göredir.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -5183,6 +5210,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"yugoslavya", ad:"Sırp-Hırvat-Sloven Krallığı (SHS)", tur:"krallik", bolge:"balkanlar",
+  ad_donem:[{f:"1918-12-01", t:"1929-10-03", ad:"Sırp-Hırvat-Sloven Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Yugoslavya» (https://islamansiklopedisi.org.tr/yugoslavya): 1 Aralık 1918 (1918-1929)"},{f:"1929-10-03", t:"1945-11-29", ad:"Yugoslavya Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Yugoslavya» (https://islamansiklopedisi.org.tr/yugoslavya): «3 Ekim 1929’da devletin adı Krallık Yugoslavyası … şeklinde değiştirildi»"}],
   f:"1918-12-01", t:"1945-11-29",  baskent:"Belgrad", harita:"yugoslavya",
   ozet:"Sırbistan Krallığı ile Avusturya-Macaristan'ın güney Slav topraklarının birleşmesinden doğan krallık; 1929'da \"Yugoslavya\" adını aldı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"yugoslavya",
@@ -5406,6 +5434,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"macaristan-naiplik", ad:"Macaristan (1918 Sonrası: Cumhuriyet → Naiplik)", tur:"devlet", bolge:"orta-avrupa",
+  ad_donem:[{f:"1918-11-16", t:"1920-03-01", ad:"Macaristan Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Macaristan» (https://islamansiklopedisi.org.tr/macaristan): 31 Ekim 1918 devriminin ardından halk cumhuriyeti"},{f:"1920-03-01", t:"1946-02-01", ad:"Macaristan Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Macaristan» (https://islamansiklopedisi.org.tr/macaristan): «1 Mart 1920’de Horthy kral nâibliğine getirildi»"}],
+  ad_donem_not:"1919 Sovyet Cumhuriyeti (Mart-Ağustos) ayrıca adlandırılmadı.",
   
   f:"1918-11-16", t:"1946-02-01",  baskent:"Budapeşte", harita:"macaristan",
   ozet:"Avusturya-Macaristan'ın dağılmasıyla önce demokratik cumhuriyet, ardından kısa ömürlü bir Sovyet cumhuriyeti olarak kurulan, Romanya işgali sonrası kralsız bir krallığa (Horthy naipliği) dönüşen devlet (1923 sonrasında da sürdü, 1944'e dek). (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
@@ -5731,6 +5761,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"meysur", ad:"Meysûr Krallığı/Sultanlığı (Vodeyar 1610-1761; Haydar Ali / Tipu Sultan 1761-1799)", tur:"sultanlik", bolge:"guney-asya",
+  ad_donem:[{f:"1610-01-01", t:"1760-01-01", ad:"Meysûr Racalığı", kaynak:"TDV İslâm Ansiklopedisi «Meysûr» (https://islamansiklopedisi.org.tr/meysur): sultanlık 1760-1799; 1760'ta Haydar Ali hânedanı kontrolüne aldı"},{f:"1760-01-01", t:"1799-05-04", ad:"Meysûr Sultanlığı", kaynak:"TDV İslâm Ansiklopedisi «Meysûr» (https://islamansiklopedisi.org.tr/meysur): sultanlık 1760-1799; 1760'ta Haydar Ali hânedanı kontrolüne aldı"}],
+  ad_donem_not:"1760 yalnız yıl (BEYANLI).",
   f:"1610-01-01", t:"1799-05-04", baskent:"Seringapatam (Şrirangapatnam)", harita:"meysur",
   ozet:"Haydar Ali'nin Vodeyar hanedanından fiilen devraldığı, oğlu Tipu Sultan döneminde Osmanlı ve Fransa ile ittifak arayan, İngiliz Doğu Hindistan Şirketi'ne karşı dört savaş veren güney Hindistan devleti; Tipu'nun ölümüyle sona erdi. TDV'de ayrıntılı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -5853,6 +5885,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"qing-hanedani", ad:"Qing Hanedanı (Mançu)", tur:"hanedanlik", bolge:"dogu-asya",
+  ad_donem:[{f:"1616-01-01", t:"1636-05-14", ad:"Geç Jin (Mançu)", kaynak:"Hummel (ed.), Eminent Chinese of the Ch'ing Period (1943), «Abahai»: 14 Mayıs 1636'da hanedan adı Ch'ing oldu (https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Abahai)"},{f:"1636-05-14", t:"1912-02-12", ad:"Qing Hanedanı (Mançu)", kaynak:"Aynı madde"}],
   f:"1616-01-01", t:"1912-02-12", kesinlik:{ f:"yil", t:"gun" }, baskent:"Hetu Ala → Mukden (Şenyang) → Pekin", harita:"qing-hanedani",
   ozet:"Mançu Nurhaci'nin 1616'da kurduğu Sonraki Jin (Hou Jin) devletinin, oğlu Hong Taiji'nin 15 Mayıs 1636'da Qing adını almasıyla sürdüğü, Ming'in yıkılışından yararlanıp Çin'e hâkim olan son imparatorluk hanedanı; Afyon Savaşları ve Batı baskısıyla zayıflayıp 1911 Devrimi'yle sona erdi. [DENETIM-CIN-MOGOL 1028: künye aşımı sınıfı «aynı polity sürüyor ⇒ künyeyi GENİŞLET»; Mukden/Liaoyang/Lüşun 1621-1636 dilimleri Sonraki Jin dönemidir; f=1616 yıl hassasiyeti, gün doğrulanamadı.]",
   kaynak:"cin--ulke · The Cambridge History of China, cilt 9 (Cambridge UP): Nurhaci 1616'da han ilan etti, devlet adı Jin (Hou Jin); 1636'da Qing",
@@ -5905,6 +5938,7 @@ window.DEVLETLER = [
   
 },
 { id:"joseon", ad:"Joseon Hanedanı (Kore)", tur:"hanedanlik", bolge:"dogu-asya",
+  ad_donem:[{f:"1392-08-05", t:"1897-10-12", ad:"Joseon Hanedanı", kaynak:"International Journal of Korean History (https://ijkh.khistory.org/journal/view.php?viewtype=pubreader&number=542): 12 Ekim 1897'de Kojong imparator unvanını ilan etti"},{f:"1897-10-12", t:"1910-08-29", ad:"Kore İmparatorluğu", kaynak:"International Journal of Korean History (https://ijkh.khistory.org/journal/view.php?viewtype=pubreader&number=542): 12 Ekim 1897'de Kojong imparator unvanını ilan etti"}],
   f:"1392-08-05", t:"1910-08-29", baskent:"Hanseong (Seul)", harita:"joseon",
   ozet:"Yi Seong-gye'nin kurduğu, Konfüçyüsçülüğü devlet ilkesi yapan, Kral Sejong'un Han alfabesini (hangıl) icat ettirdiği uzun ömürlü hanedan; 1897'de kısa süreliğine \"Kore İmparatorluğu\" adını aldı, Japonya'nın ilhakıyla sona erdi.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -5958,6 +5992,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"meiji-japonya", ad:"Meiji ve Sonrası Japonya İmparatorluğu", tur:"imparatorluk", bolge:"dogu-asya",
+  ad_donem:[{f:"1868-01-03", t:"1947-05-03", ad:"Japonya İmparatorluğu", kaynak:"Ad aynı: künye adındaki «Meiji ve Sonrası» dizin notu etikette yazılmaz."}],
   f:"1868-01-03", t:"1947-05-03",  baskent:"Tokyo", harita:"meiji-japonya",
   ozet:"Şogunluğun yıkılıp imparatorluk otoritesinin \"restore\" edilmesiyle hızla sanayileşen, Çin ve Rusya'yı yenip büyük güç hâline gelen imparatorluk. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"japonya",
@@ -7646,6 +7681,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"nepal", ad:"Nepal (Malla Krallıkları → Gorkha/Şah Hânedanı)", tur:"krallik", bolge:"guney-asya",
+  ad_donem:[{f:"1000-01-01", t:"1769-01-01", ad:"Nepal", kaynak:"Treccani «Nepal (Dizionario di Storia)» (https://www.treccani.it/enciclopedia/nepal_(Dizionario-di-Storia)/): «Nel 1769 il principato di Gorkha… riunificò il N.», krallık 2008'e dek"},{f:"1769-01-01", ad:"Nepal Krallığı", kaynak:"Treccani «Nepal (Dizionario di Storia)» (https://www.treccani.it/enciclopedia/nepal_(Dizionario-di-Storia)/): «Nel 1769 il principato di Gorkha… riunificò il N.», krallık 2008'e dek"}],
+  ad_donem_not:"1769 yalnız yıl (BEYANLI).",
   f:"1000-01-01",   baskent:"Katmandu", harita:"nepal",
   ozet:"Katmandu vadisinin üç Malla krallığından Gorkha fethiyle tek krallığa dönüşen Himalaya devleti; hiç sömürgeleşmedi, 1923'ün ötesine geçti. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -7724,6 +7761,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"arakan", ad:"Arakan (Mrauk U) Krallığı", tur:"krallik", bolge:"guneydogu-asya",
+  ad_donem:[{f:"1281-01-01", t:"1433-01-01", ad:"Arakan Krallığı", kaynak:"Hall, A History of South-East Asia, 4. baskı (1981), Ek I: Mrauk U başkent olmadan önce; yalnız yıl (BEYANLI)"}],
   f:"1281-01-01",  t:"1785-01-02", baskent:"Mrauk U", harita:"arakan",
   ozet:"Bengal körfezinin doğu kıyısında Budist krallar altında müslüman unvan ve sikkelerin kullanıldığı melez devlet; Konbaung fethiyle Birmanya'ya katıldı (kaynak: TDV, madde: arakan).",
   kaynak:"arakan",
@@ -8142,6 +8180,7 @@ window.DEVLETLER = [
 }
 ,
 { id:"cin-cumhuriyeti", ad:"Çin Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-asya",
+  ad_donem:[{f:"1911-10-10", t:"1912-01-01", ad:"Çin", kaynak:"Encyclopedia.com «Sun Yat-sen» (https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/sun-yat-sen): 1 Ocak 1912'de Çin Cumhuriyeti ilan edildi"},{f:"1912-01-01", ad:"Çin Cumhuriyeti", kaynak:"Encyclopedia.com «Sun Yat-sen» (https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/sun-yat-sen): 1 Ocak 1912'de Çin Cumhuriyeti ilan edildi"}],
   f:"1911-10-10",  baskent:"Nanking → Pekin", harita:"cin-cumhuriyeti",
   ozet:"Wuchang ayaklanmasıyla Qing hanedanı devrildi ve Çin Cumhuriyeti kuruldu; atlasın ufkunda (1923) ülke merkezî otoritesi zayıf, savaş ağalarının bölüştüğü bir dönemdedir. TDV kapsamı dışında (Doğu Asya), standart akademik kaynağa göre yazıldı. ⚠️ `cin` slug'ı TDV'de CİNLER maddesidir, Çin ülkesi değil. (1945 ufkundan sonra da sürdü — t: pencere ucu. İşgal altı yapılar: [[mancukuo]] · [[nanjing-wang-jingwei]].)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -8825,6 +8864,8 @@ window.DEVLETLER = [
 // kaynak iddiası kaldırıldı ve `bulunamadı` yazıldı.
 // ===================================================================
 { id:"arjantin-cumhuriyeti", ad:"Arjantin Cumhuriyeti", tur:"cumhuriyet", bolge:"guney-amerika",
+  ad_donem:[{f:"1810-05-25", t:"1816-07-09", ad:"Río de la Plata", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"},{f:"1816-07-09", t:"1826-01-01", ad:"Río de la Plata Birleşik Eyaletleri", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"},{f:"1826-01-01", t:"1862-01-01", ad:"Arjantin", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"},{f:"1862-01-01", ad:"Arjantin Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Arjantin» (https://islamansiklopedisi.org.tr/arjantin): 9 Temmuz 1816 «Rio de la Plata birleşik eyaletleri»; 1862 «Arjantin Cumhuriyeti adıyla kurulan devlet»"}],
+  ad_donem_not:"1826-1862 arasının resmî adları (konfederasyon) için kaynak okunmadı: yalın «Arjantin» (BEYANLI).",
   f:"1810-05-25",  baskent:"Buenos Aires",
   ozet:"Mayıs Devrimi'nden (1810) doğan, 1816 Tucumán Kongresi'nde bağımsızlığını resmen ilan eden La Plata ardılı. Atlas künyesinin f: tarihi, bağlı veride bu kimliğin kullanıldığı en erken güne hizalandı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"Encyclopedia.com, 'Latin American Wars of Independence' (Gale/Scribner, Encyclopedia of Latin American History and Culture) — resmî bağımsızlık ilanı 9 Temmuz 1816'da Tucumán Kongresi'nde oldu, ama f: bağlı veride bu kimliğin kullanıldığı en erken tarihe (25 Mayıs 1810, Mayıs Devrimi — ilk özerk hükümet cuntası) HİZALANDI, aralık ölçülerek genişletildi.",
@@ -8982,6 +9023,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"kolombiya-cumhuriyeti", ad:"Kolombiya Cumhuriyeti (Yeni Granada soyu)", tur:"cumhuriyet", bolge:"guney-amerika",
+  ad_donem:[{f:"1831-01-01", t:"1858-01-01", ad:"Yeni Granada Cumhuriyeti", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"},{f:"1858-01-01", t:"1863-01-01", ad:"Granada Konfederasyonu", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"},{f:"1863-01-01", t:"1886-01-01", ad:"Kolombiya Birleşik Devletleri", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"},{f:"1886-01-01", ad:"Kolombiya Cumhuriyeti", kaynak:"Treccani, Enciclopedia Italiana «Colombia» (https://www.treccani.it/enciclopedia/colombia_(Enciclopedia-Italiana)/): Nuova Granata; 1858-61 Confederazione Granadina; 1863-1885 Estados Unidos de Colombia; sonra República de Colombia"}],
+  ad_donem_not:"Yalnız yıl (BEYANLI).",
   f:"1831-01-01",  baskent:"Bogotá",
   ozet:"Gran Kolombiya dağıldıktan sonra Yeni Granada soyunu sürdüren cumhuriyet; atlas boyunca Kolombiya kimliği bu künyeden okunur. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"Mevcut 'gran-kolombiya' künyesinin t: tarihiyle BİREBİR hizalandı. NOT: bu tek künye 1831-1858 'Yeni Granada', 1863-1886 'Kolombiya Birleşik Devletleri', 1886 sonrası 'Kolombiya Cumhuriyeti' adlarını taşıyan SÜREKLİ siyasî hat — ayrım istenirse söyle.",
@@ -9780,6 +9823,7 @@ window.DEVLETLER = [
     { kimlik:"m-031257", odak_yer:["Cayenne"], t:"1982-03-02", tur:"siyaset", b:"Ademi merkeziyet kanunuyla Guyana bölge (region) statüsü ve seçilmiş bölge meclisi kazandı.", kaynak:"bulunamadı (bağımsız kaynakla doğrulanmadı; teyit gerekli); 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" }
   ] },
 { id:"agadez-sultanligi", ad:"Agadez (Aïr) Sultanlığı — Tuareg", bolge:"bati-afrika", f:"1405-01-01", t:"1906-01-01", 
+  ad_donem:[{f:"1405-01-01", t:"1906-01-01", ad:"Agadez Sultanlığı", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   ozet:"1405'te yerel Tuareg boyları arasında arabuluculuk için kurulan Aïr Sultanlığı; 1500-1591 Songhay tâbiiyetinde kaldı, sonra yeniden bağımsızlaştı, 1906'da Fransız himayesine girdi (fiilî sömürge yönetimi ancak 1917'de, ayaklanmalar bastırıldıktan sonra).",
   kaynak:"TDV İslâm Ansiklopedisi, 'NİJER' (islamansiklopedisi.org.tr/nijer) — t için — «Fransızlar, Agâdes'i işgal edip halkın Osmanlı Devleti ile irtibata geçmesini engelledi (1906).»", 
   kronoloji:[
@@ -10388,6 +10432,7 @@ window.DEVLETLER = [
     { kimlik:"m-030618", odak_yer:["Mombasa"], t:"1963-12-12", tur:"son", b:"Kenya bağımsızlığını kazandı", kaynak:"TDV: kenya · IBS 071" }
   ] },
 { id:"ingiliz-guney-rodezya", harita:"ingiltere", ad:"Güney Rodezya (İngiliz Güney Afrika Şirketi → Özyönetimli Koloni)", bolge:"guney-afrika", f:"1890-01-01", t:"1980-04-18",
+  ad_donem:[{f:"1890-01-01", ad:"Güney Rodezya", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
   baskent:"Salisbury",
   ozet:"İngiliz Güney Afrika Şirketi'nin 1890'da işgal ettiği, 1898'de Güney Rodezya olarak tanımlanan topraklar; 1923'te şirket yönetimi bitti ve bölge Taç'a bağlı özyönetimli koloni oldu. 1965'te tek taraflı bağımsızlık ilan edildi, 18 Nisan 1980'de Zimbabve adıyla bağımsızlaştı.",
   kaynak:"f: TDV `zimbabve` (200, gövde okundu) — «Aldıkları imtiyazla 1890'dan itibaren bölgede gittikçe güçlenen İngiliz Güney Afrika Şirketi'nin silâhlı birlikleri … işgal etti» (YIL). t: TDV `zimbabve` — «18 Nisan 1980'de Rodezya, Zimbabve adını alarak bağımsız bir devlet oldu». 1898: IBS 117/118/148 — «On October 20, 1898, an Order in Council was passed, delimiting the entity of Southern Rhodesia». 1923: IBS 118 (YIL) · Southern Rhodesia Constitution Letters Patent 1923 (vLex metni): Annexation Order in Council 30 Temmuz 1923, Letters Patent 1 Eylül 1923. UDI: IBS 117/118 — 11 Kasım 1965.",
@@ -10539,6 +10584,8 @@ window.DEVLETLER = [
     { kimlik:"m-028356", odak_yer:["Lüksemburg"], t:"1890-11-23", tur:"hukumdar", b:"III. Willem öldü; Hollanda tahtı Wilhelmina'ya, Lüksemburg Nassau-Weilburg'lu Adolph'a geçti; şahsî birlik bitti.", kaynak:"https://luxembourg.public.lu/en/society-and-culture/history/renaissance-dun-pays.html ; https://en.wikipedia.org/wiki/Personal_union_of_the_Netherlands_and_Luxembourg" }
   ] },
 { id:"italya-napolyon", ad:"Cisalpin Cumhuriyeti → İtalya Cumhuriyeti → İtalya Krallığı (Napolyon)", tur:"devlet", bolge:"italya", f:"1797-07-09", t:"1814-04-16",
+  ad_donem:[{f:"1797-07-09", t:"1802-01-26", ad:"Cisalpin Cumhuriyeti", kaynak:"Treccani «Cisalpina, Repubblica (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/repubblica-cisalpina_(Enciclopedia-Italiana)/): 29 Haziran 1797 kuruluş, 9 Temmuz 1797 resmî açılış"},{f:"1802-01-26", t:"1805-03-17", ad:"İtalya Cumhuriyeti", kaynak:"Treccani «Italiana, Repubblica (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/repubblica-italiana_(Enciclopedia-Italiana)/): Lyon Consulta'sı 26 Ocak 1802'de ilan etti"},{f:"1805-03-17", t:"1814-04-16", ad:"İtalya Krallığı", kaynak:"Treccani «Italia, Regno di (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/regno-di-italia_(Enciclopedia-Italiana)/): İtalya Cumhuriyeti'nin yerini 17 Mart 1805'te aldı"}],
+  ad_donem_not:"Cisalpin maddesi Milano'daki açılışı 14 Şubat 1802 verir; ilan günü 26 Ocak alındı.",
   baskent:"Milano",
   ozet:"Napolyon'un Kuzey İtalya'da kurduğu yavru devlet: Cisalpin Cumhuriyeti olarak başladı, 1802'de İtalya Cumhuriyeti adını aldı, 1805'te Napolyon'un kral, Eugène'in genel vali olduğu İtalya Krallığı'na dönüştü; 1814'te Avusturya'ya geçti.",
   kaynak:"Treccani Enciclopedia Italiana 'Cisalpina, Repubblica' ve 'Italia, Regno di' — «solennemente inaugurato a Milano il 21 messidoro dell'anno V (9 luglio 1797) | Succede alla Repubblica Italiana il 17 marzo 1805»", 
@@ -10559,6 +10606,8 @@ window.DEVLETLER = [
   ] }
 ,
 { id:"bavyera", ad:"Bavyera (Dükalık → Elektörlük → Krallık)", tur:"devlet", bolge:"orta-avrupa", f:"1506-07-08", t:"1918-11-08",
+  ad_donem:[{f:"1506-07-08", t:"1623-02-25", ad:"Bavyera Dükalığı", kaynak:"Deutsche Biographie «Maximilian I.» (https://www.deutsche-biographie.de/sfz70660.html): «am 25.2.1623 auf Lebenszeit mit der pfälz. Kurwürde belehnt»"},{f:"1623-02-25", t:"1806-01-01", ad:"Bavyera Elektörlüğü", kaynak:"Deutsche Biographie «Maximilian I.» (https://www.deutsche-biographie.de/sfz70660.html): «am 25.2.1623 auf Lebenszeit mit der pfälz. Kurwürde belehnt»"},{f:"1806-01-01", ad:"Bavyera Krallığı", kaynak:"Deutsche Biographie «Maximilian I. Joseph» (https://www.deutsche-biographie.de/sfz59371.html): «Bayern am 1.1.1806 zum Königreich erklärt wurde»"}],
+  ad_donem_not:"Dilim günleri Deutsche Biographie metninden.",
   baskent:"Münih",
   ozet:"Wittelsbach hanedanının 1506 Primogenitur düzenlemesiyle birleşen Bavyera Dükalığı; 1623'te Maximilian I'e elektörlük verildi, 1 Ocak 1806'da krallık ilan edildi. 1871'de Alman İmparatorluğu'na ayrıcalıklarını koruyarak katıldı; monarşi 7/8 Kasım 1918 gecesi Bavyera Özgür Devleti'nin ilanıyla sona erdi.",
   kaynak:"f: Historisches Lexikon Bayerns (HLB), Gerhard Immler, 'Wittelsbachische Primogeniturordnung (1506)' — «Die Primogeniturordnung vom 8. Juli 1506». Elektörlük: NDB, Dieter Albrecht, 'Maximilian I.' (1990) — «am 25.2.1623 auf Lebenszeit mit der pfälz. Kurwürde belehnt»; ADB (Stieve, 1885) — «zu Regensburg am 25. Februar 1623». Krallık: HLB, Ferdinand Kramer, 'Königswürde (1806)' — «Am 1. Januar 1806 verkündete der bisherige pfalzbayerische Kurfürst Max IV. Joseph…». t: HLB, Bernhard Grau, 'Revolution, 1918/1919' — «in der Nacht vom 7. auf den 8. November … wurde der Freistaat Bayern proklamiert». TDV `bavyera` ÖLÜ (302).",
@@ -10698,6 +10747,7 @@ window.DEVLETLER = [
     { kimlik:"m-031238", odak_yer:["Belize Town"], t:"1981-09-21", tur:"son", b:"Belize bağımsızlığını kazandı", kaynak:"history.state.gov belize" }
   ] },
 { id:"ingiliz-kuzey-rodezya", harita:"ingiltere", ad:"Kuzey Rodezya (İngiliz Güney Afrika Şirketi İdaresi → İngiliz Protektorası)", bolge:"guney-afrika", f:"1890-01-01", t:"1964-10-24",
+  ad_donem:[{f:"1890-01-01", ad:"Kuzey Rodezya", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
   baskent:"Livingstone → Lusaka",
   ozet:"Zambezi'nin kuzeyinde 1890'da Lozi kralı Lewanika'nın Cecil Rhodes'un şirketinin himayesine girmesiyle başlayan, Kuzeybatı ve Kuzeydoğu Rodezya'nın 17 Ağustos 1911'de 'Kuzey Rodezya' adıyla birleştiği şirket idaresi; 1924'te İngiliz Sömürge Bakanlığı'na bağlı protektora oldu, 24 Ekim 1964'te Zambiya adıyla bağımsızlaştı.",
   kaynak:"Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")»", 
@@ -10747,6 +10797,7 @@ window.DEVLETLER = [
     { kimlik:"m-030488", odak_yer:["Freetown"], t:"1961-04-27", tur:"son", b:"Sierra Leone bağımsızlığını kazandı", kaynak:"TDV: sierra-leone · Worldmark" }
   ] },
 { id:"newfoundland-dominyonu", ad:"Newfoundland (Sorumlu Hükûmet → Dominyon)", tur:"devlet", bolge:"kuzey-amerika", f:"1855-01-01", t:"1934-02-16",
+  ad_donem:[{f:"1855-01-01", ad:"Newfoundland", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
   baskent:"St. John's",
   ozet:"1855'te sorumlu hükûmet kazanan, Kanada'ya katılmayan İngiliz kolonisi; 1920'lerde Britanya dominyonları arasında sayıldı (1926 Balfour Raporu), 1927'de Labrador'un mülkiyeti Privy Council'de onaylandı. 16 Şubat 1934'te Komisyon Hükûmeti yemin edince sorumlu hükûmet sona erdi; 31 Mart 1949'da Kanada'ya katıldı.",
   kaynak:"f: heritage.nf.ca (Memorial University of Newfoundland, 'Responsible Government, 1855-1933'): «Responsible government was instituted in Newfoundland in 1855, following a general election won by the Liberal (Reform) party». Government of Newfoundland and Labrador, Royal Commission on Renewing and Strengthening Our Place in Canada, 'History of Newfoundland and Labrador — Summary Chronology of Events' (gov.nl.ca PDF, metin katmanı okundu): «1855 Responsible Government established consisting of a bicameral legislature» · «1926 Following a meeting of an Imperial Conference in 1926, the Balfour Report declared that certain British Dominions, including Newfoundland, were equal autonomous communities within the British Empire» · «1927 British Privy Council confirmed Newfoundland's legal ownership of Labrador against a claim from Canada» · «1934 Commission of Government established». t: heritage.nf.ca ('The Commission of Government, 1934-1949'): «On 16 February 1934 the Commission of Government was sworn in, ending responsible government» · «Newfoundland remained a dominion in name». 1949: heritage.nf.ca «on 31 March 1949, Newfoundlanders became Canadian citizens».",
@@ -10898,6 +10949,7 @@ window.DEVLETLER = [
     { kimlik:"m-029063", odak_yer:["Kiev"], t:"1918-12-14", tur:"son", b:"Hetmanlık çöktü; Skoropadski çekildi, Direktuvar yönetimi devraldı.", kaynak:"Encyclopedia of Ukraine, 'Hetman government'; 'Directory of the Ukrainian National Republic'" }
   ] },
 { id:"epir-despotlugu", ad:"Epir (Yanya) Despotluğu — Tocco dönemi dâhil", tur:"prenslik", bolge:"balkanlar",
+  ad_donem:[{f:"1204-04-13", t:"1449-01-01", ad:"Epir Despotluğu", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
   f:"1204-04-13", t:"1449-01-01", boya_gerekli:true,
   ozet:"IV. Haçlı Seferi sonrası Epir'de kurulan Bizans ardılı despotluk; Sırp, Arnavut ve Tocco yönetimlerinden geçerek 1430'da Yanya'nın Osmanlı'ya teslimiyle sona erdi. Harita rengi verilmedi (Yanya haritada bizans boyasıyla — ayrı iş).",
   kaynak:"TDV, 'Yanya' maddesi — «1204'teki IV. Haçlı Seferi'nden sonra Despot I. Mikael Angelos (Komnenos) ... Yunan Epiros Despotluğu'nu kurdu / Yanya 1430'un Ekim ayında 'Türkler'in Beylerbeyi' Sinan Paşa'ya teslim oldu»", 
@@ -11079,6 +11131,8 @@ window.DEVLETLER = [
     { kimlik:"m-025389", odak_yer:["Haarlem"], t:"1581-07-26", tur:"isyan", b:"Terk Beyannamesi: Genel Devletler II. Felipe'ye bağlılıktan çekildi.", kaynak:"Nationaal Archief 'Plakkaat van Verlatinge 1581' (künye kaynağı) ; https://en.wikipedia.org/wiki/Act_of_Abjuration" }
   ] },
 { id:"batav-cumhuriyeti", ad:"Batav Cumhuriyeti / Holland Krallığı", tur:"cumhuriyet", bolge:"bati-avrupa",
+  ad_donem:[{f:"1795-01-19", t:"1806-01-01", ad:"Batav Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; yıl"},{f:"1806-01-01", t:"1810-07-09", ad:"Hollanda Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; yıl"}],
+  ad_donem_not:"1806 günü okunmadı (BEYANLI).",
   f:"1795-01-19", t:"1810-07-09",
   ozet:"Fransız himayesinde kurulan Batav Cumhuriyeti (1795), Haziran 1806'dan Louis Bonaparte'ın Holland Krallığı; 9 Temmuz 1810'da Fransa'ya ilhak edildi. hollanda künyesi (1581-1923) bu dönemi de taşır; bu künye yalnız kronoloji içindir, harita rengi verilmedi.",
   kaynak:"parlement.com 'Koninkrijk Holland 1806-1810' (Parlementair Documentatie Centrum, Leiden Univ.); Huygens Instituut, Bataafs-Franse tijd (resources.huygens.knaw.nl/bataafsfransetijd/Inleiding/Perioden_karakter) — «op 9 juli 1810 wordt bij het Decreet van Rambouillet Holland ingelijfd bij Frankrijk. | benoemt hij in 1806 zijn broer Lodewijk tot koning.»", 
@@ -11148,6 +11202,7 @@ window.DEVLETLER = [
     { kimlik:"m-027379", odak_yer:["San Salvador"], t:"1838-05-30", tur:"son", b:"Federal kongre eyaletleri kendi hükûmetlerini kurmakta serbest bırakır", kaynak:"G. Sanz y Tovar, Revista de Política Internacional (CEPC)" }
   ] },
 { id:"yeni-ispanya-ilk-donem", ad:"Yeni İspanya — Genel Valilik Öncesi (Cortés ve Audiencia, 1521-1535)", tur:"gecici-isgal", bolge:"orta-amerika",
+  ad_donem:[{f:"1521-08-13", t:"1535-04-17", ad:"Yeni İspanya", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
   f:"1521-08-13", t:"1535-04-17",
   ozet:"Tenochtitlan'ın düşüşünden genel valiliğin kuruluşuna kadar Yeni İspanya'nın İspanyol idaresi: Cortés'in valiliği (1522 atama) ve 1527'den Birinci Audiencia.",
   kaynak:"Cervantes Virtual, Cronología de Carlos I/V — «Carlos V nombra a Antonio de Mendoza y Pacheco como primer Virrey, gobernador, capitán general de Nueva España»", 
@@ -11612,6 +11667,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"kevkev", ad:"Kevkev (Gao) Krallığı — Songay Zâ Hânedanı", tur:"krallik", bolge:"bati-afrika",
+  ad_donem:[{f:"1000-01-01", t:"1324-01-01", ad:"Kevkev Krallığı", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   f:"1000-01-01", t:"1324-01-01", baskent:"Kukia → Gao (1009-10)", boya_gerekli:true,
   
   
@@ -12973,6 +13029,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"caulukya", ad:"Çaulukya (Solanki) Hanedanı — Gucerat", tur:"hanedanlik", bolge:"guney-asya",
+  ad_donem:[{f:"0942-01-01", t:"1297-01-01", ad:"Çaulukya Hanedanı", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   f:"0942-01-01", t:"1297-01-01", baskent:"Anahilapataka (Patan)", boya_gerekli:true,
   alinti_f:"By the 11th century they were using Gujarat as a base and attempting to annex neighboring portions of Rajasthan and Avanti.",
   alinti_t:"Ala al-Din (reigned 1296–1316) conquered Gujarat (c. 1297) and the principal fortified places in Rajasthan (1301–12)",
@@ -13555,7 +13612,7 @@ window.DEVLETLER = [
     { kimlik:"m-022861", odak_yer:["Trablusşam"], t:"1187-07-04", tur:"savas", b:"Hıttîn Muharebesi: Trablus Kontu III. Raymond Kudüs ordusunda yer aldı; ordunun yok oluşunun ardından Selâhaddîn Trablus Kontluğu topraklarının büyük kısmını aldı, Trablus şehri elde kaldı.", kaynak:"Belleten (belleten.gov.tr/tam-metin/2146/tur): 4 Temmuz 1187 ve sonrasında Trablus Kontluğu topraklarının çoğunun alınması; Britannica, 'Raymond III'" },
     { kimlik:"m-022954", odak_yer:["Trablusşam"], t:"1201-01-01", tur:"felaket", b:"İkinci büyük deprem Trablusşam'ı vurdu (597/1201).", kaynak:"TDV İslâm Ansiklopedisi, 'Trablusşam' maddesi (1157 ve 1201 depremleri)" },
     { kimlik:"m-023524", odak_yer:["Trablusşam"], t:"1281-01-01", tur:"antlasma", b:"Memlük Sultanı Kalavun, Merkab şövalyeleri, Trablus kontu, Tapınakçılar ve Akkâ ile on bir yıllık ateşkes yaptı.",  kaynak:"TDV İslâm Ansiklopedisi, 'Kalavun' maddesi" },
-    { kimlik:"m-023555", odak_yer:["Trablus"], t:"1285-01-01", tur:"toprak-kayip", b:"Kalavun Hospitalierlerin Merkab (Margat) kalesini alıp bu Haçlı kuvvetini ortadan kaldırdı; Trablus Kontluğu'nun yakın çevresindeki son büyük Haçlı müstahkemi düştü (684/1285).", kaynak:"TDV İslâm Ansiklopedisi, 'Kalavun' maddesi (684/1285 Merkab)" },
+    { kimlik:"m-023555", odak_yer:["Trablus"], t:"1285-05-25", tur:"toprak-kayip", b:"Kalavun Hospitalierlerin Merkab (Margat) kalesini alıp bu Haçlı kuvvetini ortadan kaldırdı; Trablus Kontluğu'nun yakın çevresindeki son büyük Haçlı müstahkemi düştü (684/1285).", kaynak:"Kázmér & Major, GSA Special Paper 471 (2010) (https://real.mtak.hu/5181/1/Kazmer_Major_2010_archaeoseis_al-Marqab.pdf): 'finally taken by the Sultan Qalawun on 25 May 1285' · TDV İslâm Ansiklopedisi, 'Kalavun' maddesi (684/1285 Merkab)" },
     { kimlik:"m-023565", odak_yer:["Trablusşam"], t:"1287-01-01", tur:"hukumdar", b:"Kont VII. Bohemond öldü; kız kardeşi Lucia ile Cenevizlilerin desteklediği şehir komünü arasındaki veraset çekişmesi kontluğu zayıflattı ve Kalavun'a fırsat verdi.", kaynak:"Oxford Reference: Dynasties of the World (Morby), «Antioch, Princedom of» https://www.oxfordreference.com/display/10.1093/acref/9780191780073.001.0001/acref-9780191780073-e-11 — «1275–1287 Bohemond VII (son) 1288–1289 Lucy (sister» ; Medievalists.net, 'The County of Tripoli: A Forgotten Past' (N. Mallat, 2024: Bohemond VII 1275-1287, Lucia 1287-1289); History of the County of Tripoli (Wikipedia, ikinci)" },
     { kimlik:"m-023575", odak_yer:["Trablusşam"], t:"1289-04-26", tur:"son", b:"Kalavun Trablusşam'ı fethetti; Trablus Kontluğu sona erdi", kaynak:"TDV: haclilar", taraflar:"['trablus-kontlugu', 'memluk']", gun:"26 Nisan 1289",  }
   ]
@@ -14000,6 +14057,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"gwynedd", ad:"Gwynedd Krallığı / Galler Prensliği", tur:"prenslik", bolge:"bati-avrupa",
+  ad_donem:[{f:"1000-01-01", t:"1283-10-03", ad:"Gwynedd", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   f:"1000-01-01", t:"1283-10-03", baskent:"Aberffraw / Garth Celyn", boya_gerekli:true,
   alinti_t:"Eventually he was brought to trial at Shrewsbury, and there, on 3 October 1283, David III, on account of his broken allegiance to England's king, suffered a traitor's death.",
   
@@ -14169,6 +14227,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"livonya-tarikati", ad:"Kılıç Kardeşleri / Livonya Tarikatı", tur:"tarikat-devleti", bolge:"dogu-avrupa",
+  ad_donem:[{f:"1202-01-01", t:"1561-11-28", ad:"Livonya Tarikatı", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
   f:"1202-01-01", t:"1561-11-28", baskent:"Riga / Wenden (Cēsis) — merkez bu turda kaynakla ölçülmedi", boya_gerekli:true,
   alinti_f:"I 1202 stiftede han Sværdridderordenen , ved hvis hjælp det meste af Livland i de efterfølgende årtier blev erobret.",
   alinti_t:"LO, kaip ir visa Livonija, nesugebėjo gintis nuo 1558 Livonijos karą pradėjusios Rusijos ir 1561 pasidavė Lietuvos Didžiajai Kunigaikštystei",
@@ -14499,6 +14558,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"saksonya", ad:"Saksonya (Wettin: Meissen Markgraflığı → Elektörlük → Krallık)", tur:"prenslik", bolge:"orta-avrupa",
+  ad_donem:[{f:"1123-01-01", t:"1423-01-06", ad:"Meissen Markgraflığı", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz53021.html): «Am 6.1.1423 belehnte ihn Sigmund … mit dem … Kurfürstentum»"},{f:"1423-01-06", t:"1806-12-11", ad:"Saksonya Elektörlüğü", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz53021.html): «Am 6.1.1423 belehnte ihn Sigmund … mit dem … Kurfürstentum»"},{f:"1806-12-11", ad:"Saksonya Krallığı", kaynak:"Deutsche Biographie «Friedrich August I.» (https://www.deutsche-biographie.de/sfz56990.html): «Durch den Frieden zu Posen vom 11. Decbr. 1806 … nahm den königlichen Titel an»"}],
   f:"1123-01-01", t:"1918-11-13", baskent:"Meissen → Wittenberg → Dresden", kesinlik:{ f:"yil" },
   
   
@@ -14538,6 +14598,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"hannover", ad:"Hannover (Elektörlük → Krallık, Welf)", tur:"prenslik", bolge:"orta-avrupa",
+  ad_donem:[{f:"1692-03-22", t:"1814-10-01", ad:"Hannover Elektörlüğü", kaynak:"Deutsche Biographie «Georg IV.» (https://www.deutsche-biographie.de/sfz49226.html): «Rangerhöhung zum Königreich im Oktober 1814»"},{f:"1814-10-01", ad:"Hannover Krallığı", kaynak:"Deutsche Biographie «Georg IV.» (https://www.deutsche-biographie.de/sfz49226.html): «Rangerhöhung zum Königreich im Oktober 1814»"}],
+  ad_donem_not:"Deutsche Biographie yalnız ay verir (Ekim 1814): ayın başı, BEYANLI.",
   f:"1692-03-22", t:"1866-10-01", baskent:"Hannover",
   
   
@@ -14560,6 +14622,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"baden", ad:"Baden (Markgraflık → Büyük Dükalık)", tur:"prenslik", bolge:"orta-avrupa",
+  ad_donem:[{f:"1112-01-01", t:"1803-01-01", ad:"Baden Markgraflığı", kaynak:"Deutsche Biographie «Karl Friedrich» (https://www.deutsche-biographie.de/sfz53394.html): «Markgraf (ab 1803 Kurfürst, ab 1806 Großherzog) von Baden»; yıl"},{f:"1803-01-01", t:"1806-01-01", ad:"Baden Elektörlüğü", kaynak:"Deutsche Biographie «Karl Friedrich» (https://www.deutsche-biographie.de/sfz53394.html): «Markgraf (ab 1803 Kurfürst, ab 1806 Großherzog) von Baden»; yıl"},{f:"1806-01-01", ad:"Baden Büyük Dükalığı", kaynak:"Deutsche Biographie «Karl Friedrich» (https://www.deutsche-biographie.de/sfz53394.html): «Markgraf (ab 1803 Kurfürst, ab 1806 Großherzog) von Baden»; yıl"}],
+  ad_donem_not:"Yalnız yıl (BEYANLI).",
   f:"1112-01-01", t:"1918-11-22", baskent:"Baden-Baden → Durlach → Karlsruhe", kesinlik:{ f:"yil" },
   
   
@@ -14577,6 +14641,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"wurttemberg", ad:"Württemberg (Dükalık → Krallık)", tur:"prenslik", bolge:"orta-avrupa",
+  ad_donem:[{f:"1495-07-21", t:"1803-01-01", ad:"Württemberg Dükalığı", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz56995.html): 1803 elektörlük; «den 1. Jan. 1806 die Königswürde feierlich annahm»"},{f:"1803-01-01", t:"1806-01-01", ad:"Württemberg Elektörlüğü", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz56995.html): 1803 elektörlük; «den 1. Jan. 1806 die Königswürde feierlich annahm»"},{f:"1806-01-01", ad:"Württemberg Krallığı", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz56995.html): 1803 elektörlük; «den 1. Jan. 1806 die Königswürde feierlich annahm»"}],
+  ad_donem_not:"1803 günü okunmadı (yıl başı; BEYANLI).",
   f:"1495-07-21", t:"1918-11-30", baskent:"Stuttgart",
   
   ozet:"1495 Worms Reichstag'ında dükalığa yükseltilen Württemberg; 1 Ocak 1806'da krallık oldu, 1918'de son kralın tahttan çekilmesiyle sona erdi.",
@@ -15114,7 +15180,9 @@ window.DEVLETLER = [
     { kimlik:"m-030317", odak_yer:["Süveyş"], t:"1956-10-29", tur:"savas", b:"İsrail Sina'ya saldırdı; İngiltere ve Fransa müdahaleye hazırlandı (Süveyş Krizi).", kaynak:"https://www.cvce.eu/content/publication/1999/6/9/2fd2ff88-6d31-4aa1-93fb-2bc8d91fce98/publishable_en.pdf" },
     { kimlik:"m-030326", odak_yer:["Kahire"], t:"1956-12-22", tur:"toprak-kazanc", b:"İngiliz, Fransız ve İsrail birlikleri Mısır topraklarından çekildi (Mısır topraklarını geri aldı).", kaynak:"https://www.cvce.eu/content/publication/1999/6/9/2fd2ff88-6d31-4aa1-93fb-2bc8d91fce98/publishable_en.pdf" }
   ] },
-{ id:"birlesik-arap-cumhuriyeti", ad:"Birleşik Arap Cumhuriyeti (Mısır-Suriye; Suriye 28.09.1961'de ayrıldı, Mısır adı 1971'e dek korudu)", tur:"birlik", bolge:"misir-sudan", f:"1958-02-22", t:"1971-09-11", baskent:"Kahire", ozet:"1 Şubat 1958'de ilan, 21 Şubat plebisitiyle onaylanıp 22 Şubat'ta yürürlüğe girdi; Suriye 28 Eylül 1961'de ayrıldı; Mısır 11 Eylül 1971 anayasasına dek adı korudu (TDV; 2 Eylül duyurusu Britannica). (ADAY f=1958-02-01 ilan günüydü; misir-cumhuriyeti ile çakışmasın diye 22 Şubat.)", kaynak:"TDV İslâm Ansiklopedisi, 'Mısır' — «1 Şubat 1958'de Mısır ve Suriye Birleşik Arap Cumhuriyeti adı altında birleşti.»",  kronoloji:[
+{ id:"birlesik-arap-cumhuriyeti",
+  ad_donem:[{f:"1958-02-22", ad:"Birleşik Arap Cumhuriyeti", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Birleşik Arap Cumhuriyeti (Mısır-Suriye; Suriye 28.09.1961'de ayrıldı, Mısır adı 1971'e dek korudu)", tur:"birlik", bolge:"misir-sudan", f:"1958-02-22", t:"1971-09-11", baskent:"Kahire", ozet:"1 Şubat 1958'de ilan, 21 Şubat plebisitiyle onaylanıp 22 Şubat'ta yürürlüğe girdi; Suriye 28 Eylül 1961'de ayrıldı; Mısır 11 Eylül 1971 anayasasına dek adı korudu (TDV; 2 Eylül duyurusu Britannica). (ADAY f=1958-02-01 ilan günüydü; misir-cumhuriyeti ile çakışmasın diye 22 Şubat.)", kaynak:"TDV İslâm Ansiklopedisi, 'Mısır' — «1 Şubat 1958'de Mısır ve Suriye Birleşik Arap Cumhuriyeti adı altında birleşti.»",  kronoloji:[
     { kimlik:"m-030359", odak_yer:["Kahire"], t:"1958-02-22", tur:"birlesme", b:"Mısır-Suriye birleşmesi plebisitle onaylanıp yürürlüğe girdi; BAC kuruldu.", kaynak:"https://www.britannica.com/print/article/615447 ; https://ebsco.com/research-starters/politics-and-government/syria-and-egypt-form-united-arab-republic" },
     { kimlik:"m-030508", odak_yer:["Kahire"], t:"1961-09-28", tur:"bolunme", b:"Suriyeli subaylar Şam'da darbe yaptı; Suriye birlikten ayrıldı.", kaynak:"https://www.britannica.com/print/article/615447 ; https://countrystudies.us/syria/14.htm" },
     { kimlik:"m-030817", odak_yer:["Kahire"], t:"1970-09-28", tur:"hukumdar", b:"Nasır öldü; yerine Enver Sedat geçti.", kaynak:"TDV İslâm Ansiklopedisi, «ENVER SEDAT» https://islamansiklopedisi.org.tr/enver-sedat — «Nâsır’ın ölümü üzerine (28 Eylül 1970) anayasa gereğince ülke yönetimini üstlenen Sedat» ; https://en.wikipedia.org/wiki/United_Arab_Republic ; https://fanack.com/egypt/history-of-egypt/sadats-egypt-1970-1981/" },
@@ -15317,7 +15385,9 @@ window.DEVLETLER = [
     { kimlik:"m-028516", odak_yer:["Mengo (Buganda)"], t:"1897-01-01", tur:"hukumdar", b:"Kabaka Mwanga tahttan indirilip yerine bebek Daudi Chwa geçirildi.", kaynak:"https://doha.mofa.go.ug/node/194 (yıl; gün bulunamadı)" },
     { kimlik:"m-028607", odak_yer:["Mengo (Buganda)"], t:"1900-01-01", tur:"antlasma", b:"1900 Buganda Antlaşması ile Buganda resmen İngiliz himayesine girdi.", kaynak:"https://www.britannica.com/place/Buganda (yıl; gün bulunamadı)" }
   ] },
-{ id:"uganda", ad:"Uganda (1967'ye dek krallıkların federal yapısı)", tur:"devlet", bolge:"dogu-afrika", f:"1962-10-09", baskent:"Kampala", ozet:"9 Ekim 1962 bağımsızlığı; Buganda vb. krallıkların federal yapısı 1967'ye dek.", kaynak:"https://omniatlas.com/maps/safrica/19621009/ ; HD Uganda", kronoloji:[
+{ id:"uganda",
+  ad_donem:[{f:"1962-10-09", ad:"Uganda", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Uganda (1967'ye dek krallıkların federal yapısı)", tur:"devlet", bolge:"dogu-afrika", f:"1962-10-09", baskent:"Kampala", ozet:"9 Ekim 1962 bağımsızlığı; Buganda vb. krallıkların federal yapısı 1967'ye dek.", kaynak:"https://omniatlas.com/maps/safrica/19621009/ ; HD Uganda", kronoloji:[
     { kimlik:"m-030699", odak_yer:["Masindi"], t:"1966-04-15", tur:"siyaset", b:"Obote askerle çevrili Parlamento'ya yeni anayasayı (Güvercin Yuvası Anayasası) kabul ettirir; krallıkların federal statüsü kalkar.", kaynak:"https://uganda-embassy.jp/uganda_polytics.html" },
     { kimlik:"m-030701", odak_yer:["Masindi"], t:"1966-05-24", tur:"ic-savas", b:"Ordu (Amin) Buganda Kabaka'sı Mutesa II'nin sarayına saldırır; Kabaka sürgüne kaçar.", kaynak:"https://www.globalsecurity.org/military/world/uganda/history.htm; https://en.wikipedia.org/wiki/Milton_Obote (ipucu)" },
     { kimlik:"m-030727", odak_yer:["Masindi"], t:"1967-01-01", kesinlik:"yil", tur:"siyaset", b:"Eylül 1967 anayasası Uganda'yı cumhuriyet ilan eder, geleneksel krallıkları kaldırır.",  kaynak:"https://www.globalsecurity.org/military/world/uganda/history.htm" },
@@ -15393,7 +15463,9 @@ window.DEVLETLER = [
     { kimlik:"m-029941", odak_yer:["Antananarivo"], t:"1947-03-29", tur:"isyan", b:"Fransız yönetimine karşı Malgaş ayaklanması patlak verdi; bastırma 1949'a kadar sürdü.", kaynak:"https://www.cheminsdememoire.gouv.fr/en/france-and-madagascar" },
     { kimlik:"m-030440", odak_yer:["Antananarivo"], t:"1960-06-26", tur:"son", b:"Madagaskar bağımsız oldu.", kaynak:"HD Madagascar; Brown, A History of Madagascar (Wikipedia kutusu 14 Ekim 1960 diyor, çelişki)" }
   ] },
-{ id:"fransiz-komorlari", ad:"Fransız Komorları (himaye → sömürge → TOM)", tur:"somurge", bolge:"dogu-afrika", f:"1886-01-01", t:"1975-07-06", baskent:"Dzaoudzi / Moroni", ozet:"1886'da Fransız himayesi; 1975'te tek taraflı bağımsızlık ilanı (Mayotte Fransa'da kaldı). (f yıl S, t günü S.)", kaynak:"HD Comoros; https://www.refworld.org/node/24667 (yıl: 1975)", kronoloji:[
+{ id:"fransiz-komorlari",
+  ad_donem:[{f:"1886-01-01", ad:"Fransız Komorları", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Fransız Komorları (himaye → sömürge → TOM)", tur:"somurge", bolge:"dogu-afrika", f:"1886-01-01", t:"1975-07-06", baskent:"Dzaoudzi / Moroni", ozet:"1886'da Fransız himayesi; 1975'te tek taraflı bağımsızlık ilanı (Mayotte Fransa'da kaldı). (f yıl S, t günü S.)", kaynak:"HD Comoros; https://www.refworld.org/node/24667 (yıl: 1975)", kronoloji:[
     { kimlik:"m-028256", odak_yer:["Dzaoudzi"], t:"1886-01-01", tur:"kurulus", b:"Fransa Komor adalarından Grande Comore, Mohéli ve Anjouan'ı himayesi altına aldı.", kaynak:"https://www.britannica.com/place/Comoros/History (gün bulunamadı, yıl)" },
     { kimlik:"m-028821", odak_yer:["Dzaoudzi"], t:"1912-07-25", tur:"siyaset", b:"Komorlar Fransa tarafından ilhak edilip Mayotte ve bağlıları adıyla koloni oldu (Madagaskar'a bağlı).", kaynak:"https://www.britannica.com/place/Comoros/History ; ikincil sayfa 25 Temmuz 1912 veriyor, 1914 onay tarihiyle çelişir" },
     { kimlik:"m-029847", odak_yer:["Dzaoudzi"], t:"1946-01-01", tur:"siyaset", b:"Komorlar Madagaskar'dan ayrılıp Fransız denizaşırı toprağı statüsüne geçti.", kaynak:"https://www.britannica.com/place/Comoros/History (Britannica 1947 veriyor, 1946 ile çelişir; gün bulunamadı)" },
@@ -15804,7 +15876,9 @@ window.DEVLETLER = [
     { kimlik:"m-031503", odak_yer:["Praia"], t:"1990-09-28", tur:"siyaset", b:"Tek parti rejimi kaldırıldı.", kaynak:"https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/cape-verde-1975-present" },
     { kimlik:"m-031522", odak_yer:["Praia"], t:"1991-01-01", kesinlik:"yil", tur:"siyaset", b:"İlk çok partili seçim (Ocak 1991); Pereira yenildi.", kaynak:"https://www.encyclopedia.com/doc/1G2-2873200056.html ; https://blackpast.org/global-african-history/aristides-pereira-1923-2011 (gün kaynakta yok)" }
   ] },
-{ id:"gine-bissau", ad:"Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)", tur:"devlet", bolge:"bati-afrika", f:"1973-09-24", baskent:"Bissau", ozet:"PAIGC'nin tek taraflı ilanı; Portekiz tanıması 1974.", kaynak:"Cambridge, International Legal Materials (PAIGC-Portekiz anlaşması dipnotu); LoC arama özeti — «The joint declaration was made public on August 26, 1974 ... On September 17, 1974, the U.N. General Assembly voted to admit Guinea-Bissau»",  kronoloji:[
+{ id:"gine-bissau",
+  ad_donem:[{f:"1973-09-24", ad:"Gine-Bissau", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)", tur:"devlet", bolge:"bati-afrika", f:"1973-09-24", baskent:"Bissau", ozet:"PAIGC'nin tek taraflı ilanı; Portekiz tanıması 1974.", kaynak:"Cambridge, International Legal Materials (PAIGC-Portekiz anlaşması dipnotu); LoC arama özeti — «The joint declaration was made public on August 26, 1974 ... On September 17, 1974, the U.N. General Assembly voted to admit Guinea-Bissau»",  kronoloji:[
     { kimlik:"m-030915", odak_yer:["Bissav (Bissau)"], t:"1973-09-24", tur:"kurulus", b:"PAIGC Ulusal Meclisi Madina do Boé'de bağımsızlığı tek taraflı ilan etti.", kaynak:"Britannica Guinea-Bissau, History (britannica.com/place/Guinea-Bissau)" },
     { kimlik:"m-031208", odak_yer:["Bissav (Bissau)"], t:"1980-11-14", tur:"siyaset", b:"João Bernardo Vieira darbeyle Luís Cabral'ı devirdi.", kaynak:"Britannica Guinea-Bissau, History" },
     { kimlik:"m-031782", odak_yer:["Bissav (Bissau)"], t:"1994-07-03", tur:"siyaset", b:"İlk çok partili cumhurbaşkanlığı ve meclis seçimleri yapıldı.", kaynak:"Britannica Guinea-Bissau, History" },
@@ -16105,7 +16179,9 @@ window.DEVLETLER = [
     { kimlik:"m-030832", odak_yer:["Naha"], t:"1971-06-17", tur:"antlasma", b:"Okinawa İade Anlaşması Tokyo ve Washington'da eşzamanlı imzalandı.", kaynak:"Japonya Kabine Sekreterliği, Okinawa Reversion (https://www.cas.go.jp/jp/ryodo_eg/taiou/senkaku/senkaku02-02.html)" },
     { kimlik:"m-030869", odak_yer:["Naha"], t:"1972-05-15", tur:"son", b:"Ryukyu Adaları'nın idaresi Japonya'ya devredildi.", kaynak:"Japonya Kabine Sekreterliği, Okinawa Reversion (https://www.cas.go.jp/jp/ryodo_eg/taiou/senkaku/senkaku02-02.html)",  }
   ] },
-{ id:"maldivler-sultanligi", ad:"Maldiv Sultanlığı (İngiliz himayesi 1887-1965)", tur:"sultanlik", bolge:"guney-asya", f:"1153-07-07", t:"1968-11-11", baskent:"Malé", ozet:"Gelenek 1153'te Dovemi'nin İslamlaşmasını başlangıç sayar (yalnız YIL, geleneksel); 26 Temmuz 1965 bağımsızlık; 11 Kasım 1968'de sultanlık kaldırıldı (1953'te kısa süreli cumhuriyet).", kaynak:"TDV İslâm Ansiklopedisi 'Maldivler' islamansiklopedisi.org.tr/maldivler — «12 Rebîülâhir 548 (7 Temmuz 1153) tarihinde müslüman olmuş | 1968 yılında yapılan referandumla cumhuriyet yeniden ilân edildi»",  kronoloji:[
+{ id:"maldivler-sultanligi",
+  ad_donem:[{f:"1153-07-07", ad:"Maldiv Sultanlığı", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Maldiv Sultanlığı (İngiliz himayesi 1887-1965)", tur:"sultanlik", bolge:"guney-asya", f:"1153-07-07", t:"1968-11-11", baskent:"Malé", ozet:"Gelenek 1153'te Dovemi'nin İslamlaşmasını başlangıç sayar (yalnız YIL, geleneksel); 26 Temmuz 1965 bağımsızlık; 11 Kasım 1968'de sultanlık kaldırıldı (1953'te kısa süreli cumhuriyet).", kaynak:"TDV İslâm Ansiklopedisi 'Maldivler' islamansiklopedisi.org.tr/maldivler — «12 Rebîülâhir 548 (7 Temmuz 1153) tarihinde müslüman olmuş | 1968 yılında yapılan referandumla cumhuriyet yeniden ilân edildi»",  kronoloji:[
     { kimlik:"m-022623", odak_yer:["Malé"], t:"1153-01-01", kesinlik:"yil", tur:"kurulus", b:"Gelenek, Dovemi'nin İslamlaşmasını sultanlığın başlangıcı sayar (geleneksel tarihleme).",  kaynak:"Maloney (1980); Britannica 'Maldives: History'" },
     { kimlik:"m-025265", odak_yer:["Malé"], t:"1558-01-01", kesinlik:"yil", tur:"isgal", b:"Portekizliler Maldivler'i işgal etti; adalar Portekiz kumandanının yönetimine verildi.",  kaynak:"Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/maldivler): 965-981 (1558-1573) Portekiz işgali. [gün teyitsiz]" },
     { kimlik:"m-025350", odak_yer:["Malé"], t:"1573-05-03", tur:"toprak-kazanc",  b:"Portekizliler adalardan çıkarıldı; Muhammed Takurufânu sultan ilân edildi.",  kaynak:"Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/maldivler). [yıl TDV; gün teyitsiz]" },
@@ -16121,7 +16197,9 @@ window.DEVLETLER = [
     { kimlik:"m-029875", odak_yer:["Bangkok"], t:"1946-04-24", tur:"son", b:"Fransızların Laos'u yeniden işgaliyle hükûmet dağıldı; Phetsarath ve bakanlar Bangkok'a kaçtı.", kaynak:"countrystudies.us/laos/15.htm; Britannica Phetsarath (not: bazı kaynaklar Fransız dönüşünü 15 Nisan 1946 verir)" },
     { kimlik:"m-030093", odak_yer:["Vientiane","Bangkok"], t:"1949-10-24", tur:"son", b:"Bangkok'taki sürgün hükûmeti kendini feshetti; üyelerinin çoğu af ile Vientiane'e döndü, Phetsarath Tayland'da kaldı.", kaynak:"https://countrystudies.us/laos/17.htm ; https://en.wikipedia.org/wiki/Lao_Issara" }
   ] },
-{ id:"laos-kralligi", ad:"Laos Krallığı (tam bağımsızlık 1953)", tur:"krallik", bolge:"guneydogu-asya", f:"1953-10-22", t:"1975-12-02", baskent:"Luang Prabang / Vientiane", ozet:"22 Ekim 1953 Fransız-Lao Dostluk ve Ortaklık Antlaşması ile tam egemenlik; 2 Aralık 1975'te kral tahttan çekildi.", kaynak:"Kingdom of Laos / Royal Lao Government maddeleri; Fransız-Lao Antlaşması kaydı (UW Madison dijital kütüphane)", kronoloji:[
+{ id:"laos-kralligi",
+  ad_donem:[{f:"1953-10-22", ad:"Laos Krallığı", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Laos Krallığı (tam bağımsızlık 1953)", tur:"krallik", bolge:"guneydogu-asya", f:"1953-10-22", t:"1975-12-02", baskent:"Luang Prabang / Vientiane", ozet:"22 Ekim 1953 Fransız-Lao Dostluk ve Ortaklık Antlaşması ile tam egemenlik; 2 Aralık 1975'te kral tahttan çekildi.", kaynak:"Kingdom of Laos / Royal Lao Government maddeleri; Fransız-Lao Antlaşması kaydı (UW Madison dijital kütüphane)", kronoloji:[
     { kimlik:"m-030457", odak_yer:["Luang Prabang"], t:"1960-08-09", tur:"siyaset", b:"Paraşüt kaptanı Kong Le darbeyle hükûmeti devirdi; tarafsızcı çizgi sonradan Pathet Lao'yla yakınlaşmaya vardı.",  kaynak:"https://www.britannica.com/biography/Kong-Le (darbe günü için Vikipedi '1960 Laotian coups' ile 9/10 farkı var)" },
     { kimlik:"m-030547", odak_yer:["Cenevre"], t:"1962-07-23", tur:"antlasma", b:"Cenevre'de Laos'un tarafsızlığına dair uluslararası anlaşma imzalandı.", kaynak:"https://treaties.un.org/doc/Publication/UNTS/Volume 456/volume-456-I-6564-English.pdf" },
     { kimlik:"m-030897", odak_yer:["Vientiane"], t:"1973-02-21", tur:"antlasma", b:"Vientiane Antlaşması: kraliyet hükûmeti ve Pathet Lao ateşkes ve yeni koalisyon üzerinde anlaştı.", kaynak:"https://cia.gov/readingroom/docs/197318_os.pdf ; https://beta.nationalarchives.gov.uk/catalogue/id/C17035375" },
@@ -16660,7 +16738,9 @@ window.DEVLETLER = [
     { kimlik:"m-031896", odak_yer:["Vukovar"], t:"1997-04-13", tur:"siyaset", b:"UNTAES gözetiminde bölgede Hırvat yerel ve ilçe meclisi seçimleri yapıldı.", kaynak:"https://peacekeeping.un.org/mission/past/untaes_b.htm" },
     { kimlik:"m-031923", odak_yer:["Vukovar"], t:"1998-01-15", tur:"son", b:"UNTAES görevi sona erdi; bölge Hırvatistan'a barışçıl devredildi.", kaynak:"https://peacekeeping.un.org/mission/past/untaes.htm",  }
   ] },
-{ id:"bosna-hersek", ad:"Bosna-Hersek Cumhuriyeti / Bosna-Hersek", tur:"cumhuriyet", bolge:"balkanlar", f:"1992-03-03", baskent:"Saraybosna", ozet:"29 Şubat-1 Mart 1992 referandumu, AT'nin 6 Nisan 1992'de tanıması; Dayton (1995) ile iki entite. f = bağımsızlık bildirisi günü.", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic (AT tanıması 6 Nis 1992 ve referandum teyitli) ; 3 Mart bildiri günü bu turda KAYNAKLA TEYİT EDİLEMEDİ — kaynakla kesin olan 1992-03-01 (referandum) ve 1992-04-06 (tanınma)", kronoloji:[
+{ id:"bosna-hersek",
+  ad_donem:[{f:"1992-03-03", ad:"Bosna-Hersek", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
+  ad:"Bosna-Hersek Cumhuriyeti / Bosna-Hersek", tur:"cumhuriyet", bolge:"balkanlar", f:"1992-03-03", baskent:"Saraybosna", ozet:"29 Şubat-1 Mart 1992 referandumu, AT'nin 6 Nisan 1992'de tanıması; Dayton (1995) ile iki entite. f = bağımsızlık bildirisi günü.", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic (AT tanıması 6 Nis 1992 ve referandum teyitli) ; 3 Mart bildiri günü bu turda KAYNAKLA TEYİT EDİLEMEDİ — kaynakla kesin olan 1992-03-01 (referandum) ve 1992-04-06 (tanınma)", kronoloji:[
     { kimlik:"m-031628", odak_yer:["Saraybosna"], t:"1992-03-01", tur:"siyaset", b:"Bağımsızlık referandumu (29 Şubat-1 Mart; Sırplar boykot etti)", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic" },
     { kimlik:"m-031644", odak_yer:["Saraybosna"], t:"1992-04-06", tur:"siyaset", b:"Avrupa Topluluğu Bosna-Hersek'in bağımsızlığını tanıdı (AT tanıması; ABD tanıması 7 Nisan, ayrı olay)", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic",  },
     { kimlik:"m-031849", odak_yer:["Saraybosna"], t:"1995-11-21", tur:"antlasma", b:"Dayton Antlaşması Wright-Patterson üssünde paraflandı", kaynak:"https://hrlibrary.umn.edu/peace/docs/daytonconclude.html" },
@@ -17266,14 +17346,18 @@ window.DEVLETLER = [
     { kimlik:"m-031094", odak_yer:["Balboa Heights"], t:"1978-06-16", tur:"antlasma", b:"Panama'da Carter ve Torrijos onay belgelerini değiş tokuş eder ve Değişim Protokolü'nü imzalar; antlaşma 1 Ekim 1979'da yürürlüğe girecektir.", kaynak:"https://history.state.gov/historicaldocuments/frus1977-80v29/d185 ; https://cdn.corprensa.com/la-prensa/uploads/2025/02/21/Panama Canal Treaty.pdf" },
     { kimlik:"m-031168", odak_yer:["Balboa Heights"], t:"1979-10-01", tur:"son", b:"1977 Torrijos–Carter antlaşmaları yürürlüğe girer, Kanal Bölgesi kaldırılır", kaynak:"künye; globalsecurity.org/military/world/centam/pa-history-4.htm (402 ile açılamadı, doğrulanamadı)" }
   ] },
-{ id:"guadeloupe", ad:"Guadeloupe (Fransız koloni → DOM 1946-03-19)", tur:"bagimlilik", bolge:"orta-amerika-karayip", f:"1635-01-01", baskent:"Basse-Terre", ozet:"Haziran 1635'te L'Olive ve Duplessis çıkarma yaptı (gün 26/27 Haziran kaynaklarda ayrışır); 19 Mart 1946, 46-451 sayılı yasayla denizaşırı département oldu. Aday f 1635-06-28 TEYİT EDİLEMEDİ, yıl 1635.", kaynak:"https://www.ghcaraibe.org/bul/ghc214/GHC214-p5536-42.pdf ; https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/26706-1946-2016-70-ans-de-departementalisation-ultra-marine", kronoloji:[
+{ id:"guadeloupe",
+  ad_donem:[{f:"1635-01-01", ad:"Guadeloupe", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Guadeloupe (Fransız koloni → DOM 1946-03-19)", tur:"bagimlilik", bolge:"orta-amerika-karayip", f:"1635-01-01", baskent:"Basse-Terre", ozet:"Haziran 1635'te L'Olive ve Duplessis çıkarma yaptı (gün 26/27 Haziran kaynaklarda ayrışır); 19 Mart 1946, 46-451 sayılı yasayla denizaşırı département oldu. Aday f 1635-06-28 TEYİT EDİLEMEDİ, yıl 1635.", kaynak:"https://www.ghcaraibe.org/bul/ghc214/GHC214-p5536-42.pdf ; https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/26706-1946-2016-70-ans-de-departementalisation-ultra-marine", kronoloji:[
     { kimlik:"m-025609", odak_yer:["Basse-Terre"], t:"1635-01-01", kesinlik:"yil", tur:"kurulus", b:"L'Olive ve Duplessis Guadeloupe'a çıkar; Fransız yerleşimi başlar (Haziran 1635, 27/28 gün çelişir)", kaynak:"https://www.ghcaraibe.org/bul/ghc214/GHC214-p5536-42.pdf ; globalsecurity.org gp-history" },
     { kimlik:"m-026562", odak_yer:["Basse-Terre"], t:"1794-01-01", tur:"siyaset", b:"Victor Hugues döneminde köleliğin ilk kaldırılışı (yıl düzeyi)", kaynak:"globalsecurity.org/military/world/caribbean/gp-history.htm" },
     { kimlik:"m-026716", odak_yer:["Basse-Terre"], t:"1802-01-01", tur:"siyaset", b:"Bonaparte köleliği yeniden kurar (yıl düzeyi)", kaynak:"globalsecurity.org gp-history ; websites.umass.edu Notes on Martinique" },
     { kimlik:"m-027532", odak_yer:["Basse-Terre"], t:"1848-04-27", tur:"siyaset", b:"Schoelcher'in hazırladığı kararname köleliği kaldırır",  kaynak:"websites.umass.edu/afroam597a-shabazz Notes on Martinique (kaynaklar çelişir)" },
     { kimlik:"m-029865", odak_yer:["Basse-Terre"], t:"1946-03-19", tur:"siyaset", b:"46-451 sayılı yasayla denizaşırı département olur", kaynak:"https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/26706-1946-2016-70-ans-de-departementalisation-ultra-marine" }
   ] },
-{ id:"martinik", ad:"Martinik (Fransız koloni → DOM 1946-03-19)", tur:"bagimlilik", bolge:"orta-amerika-karayip", f:"1635-01-01", baskent:"Fort-de-France", ozet:"1635'te d'Esnambuc adayı Louis XIII ve Compagnie des îles d'Amérique adına aldı; 19 Mart 1946'da département oldu. Aday f 1635-09-15 TEYİT EDİLEMEDİ.", kaynak:"https://ghcaraibe.org/hist/histfwi1.html ; https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/26706-1946-2016-70-ans-de-departementalisation-ultra-marine", kronoloji:[
+{ id:"martinik",
+  ad_donem:[{f:"1635-01-01", ad:"Martinik", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Martinik (Fransız koloni → DOM 1946-03-19)", tur:"bagimlilik", bolge:"orta-amerika-karayip", f:"1635-01-01", baskent:"Fort-de-France", ozet:"1635'te d'Esnambuc adayı Louis XIII ve Compagnie des îles d'Amérique adına aldı; 19 Mart 1946'da département oldu. Aday f 1635-09-15 TEYİT EDİLEMEDİ.", kaynak:"https://ghcaraibe.org/hist/histfwi1.html ; https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/26706-1946-2016-70-ans-de-departementalisation-ultra-marine", kronoloji:[
     { kimlik:"m-025610", odak_yer:["Saint-Pierre"], t:"1635-01-01", tur:"kurulus", b:"d'Esnambuc Martinik'e çıkar, Saint-Pierre'de Fransız yerleşimi",  kaynak:"https://ghcaraibe.org/hist/histfwi1.html ; globalsecurity.org/military/world/caribbean/mq-history.htm (gün tek kaynak)" },
     { kimlik:"m-027533", odak_yer:["Fort-de-France"], t:"1848-05-22", tur:"siyaset", b:"Le Prêcheur isyanı üzerine Vali Rostoland köleliği adada kaldırır", kaynak:"websites.umass.edu/afroam597a-shabazz Notes on Martinique" },
     { kimlik:"m-028659", odak_yer:["Fort-de-France","Saint-Pierre"], t:"1902-05-08", tur:"felaket", b:"Mont Pelée patlaması Saint-Pierre'i yok eder; başkent Fort-de-France'a taşınır", kaynak:"globalsecurity.org/military/world/caribbean/mq-history.htm" },
@@ -18018,7 +18102,9 @@ window.DEVLETLER = [
     { kimlik:"m-024398", odak_yer:["Arta"], t:"1416-01-01", tur:"toprak-kazanc", b:"I. Carlo Tocco Arta'yı fethetti.", kaynak:"TDV İslâm Ansiklopedisi, «KARLI-İLİ» https://islamansiklopedisi.org.tr/karli-ili — «Ekim 1416’da Carlo Yâkub’u öldürterek Yanya’dan İnebahtı’ya kadar … tek hâkimi oldu» ; https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos (dipnot 19)" },
     { kimlik:"m-024748", odak_yer:["Kefalonya"], t:"1479-01-01", tur:"toprak-kayip", b:"Tocco hanedanı Kefalonya'yı Osmanlı'ya kaybetti.", kaynak:"Britannica 'Zacynthus' (künyeden aktarıldı; doğrudan doğrulanamadı)" }
   ] },
-{ id:"euboea-negroponte", ad:"Negroponte (Eğriboz) — Venedik Krallığı", tur:"venedik-koloni-kralligi", bolge:"balkanlar", f:"1204-01-01", t:"1470-07-12", baskent:"Halkis", harita:"venedik",  ozet:"Britannica: Venedik c.1209'dan 1470'te Osmanlı fethine kadar Halkis'i Negropont Krallığı'nın başkenti yaptı. Adaydaki Lombard üç-lord (1205) kaynakta doğrulanmadı. t günü (12 Temmuz) [g?].", kaynak:"TDV İslâm Ansiklopedisi 'Eğriboz' (islamansiklopedisi.org.tr/egriboz) — «Eğriboz, Bizans İmparatorluğu’nun 1204’te bölünmesinden sonra Venedikliler’in kontrolü altına girdi.»",  kronoloji:[
+{ id:"euboea-negroponte",
+  ad_donem:[{f:"1204-01-01", t:"1470-07-12", ad:"Negroponte", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
+  ad:"Negroponte (Eğriboz) — Venedik Krallığı", tur:"venedik-koloni-kralligi", bolge:"balkanlar", f:"1204-01-01", t:"1470-07-12", baskent:"Halkis", harita:"venedik",  ozet:"Britannica: Venedik c.1209'dan 1470'te Osmanlı fethine kadar Halkis'i Negropont Krallığı'nın başkenti yaptı. Adaydaki Lombard üç-lord (1205) kaynakta doğrulanmadı. t günü (12 Temmuz) [g?].", kaynak:"TDV İslâm Ansiklopedisi 'Eğriboz' (islamansiklopedisi.org.tr/egriboz) — «Eğriboz, Bizans İmparatorluğu’nun 1204’te bölünmesinden sonra Venedikliler’in kontrolü altına girdi.»",  kronoloji:[
     { kimlik:"m-023679", odak_yer:["Eğriboz"], t:"1304-01-01", tur:"siyaset", b:"Venedikliler Eğriboz şehrini surlarla tahkim eder.", kaynak:"TDV İslâm Ansiklopedisi 'Eğriboz' (https://islamansiklopedisi.org.tr/egriboz)" },
     { kimlik:"m-023812", odak_yer:["Eğriboz"], t:"1333-01-01", tur:"savas", b:"Aydınoğlu Umur Bey'in Eğriboz'a ilk akınları başlar.", kaynak:"TDV İslâm Ansiklopedisi 'Eğriboz'" },
     { kimlik:"m-024638", odak_yer:["Venedik"], t:"1463-01-01", tur:"savas", b:"Osmanlı-Venedik savaşı (1463-1479) başlar.", kaynak:"TDV İslâm Ansiklopedisi 'Eğriboz'" },
@@ -18428,7 +18514,9 @@ window.DEVLETLER = [
     { kimlik:"m-026609", odak_yer:["Trento"], t:"1796-01-01", tur:"isgal", b:"Fransız birlikleri Trento'ya girer; Prens-piskopos Pietro Vigilio Thun Passau'ya kaçar.", kaynak:"Treccani Dizionario Biografico, 'THUN, Pietro Vigilio', https://www.treccani.it/enciclopedia/pietro-vigilio-thun_(Dizionario-Biografico)/" },
     { kimlik:"m-026699", odak_yer:["Trento"], t:"1801-02-09", tur:"antlasma", b:"Lunéville Antlaşması Trento'yu piskoposluk yönetiminden çıkarır; prens-piskoposluk fiilen sona erer.", kaynak:"Treccani Dizionario Biografico, 'THUN, Pietro Vigilio', https://www.treccani.it/enciclopedia/pietro-vigilio-thun_(Dizionario-Biografico)/" }
   ] },
-{ id:"venedik-1848", ad:"San Marco (Venedik) Cumhuriyeti 1848", tur:"devrim-cumhuriyeti", bolge:"italya", f:"1848-03-22", t:"1849-08-22", baskent:"Venedik", ozet:"Manin önderliğinde Avusturya yönetimine karşı kurulan; 22 Ağustos 1849'da Avusturya'ya teslim olan kısa ömürlü cumhuriyet.", kaynak:"Treccani, Dizionario Biografico degli Italiani, 'Manin, Daniele' (vol. 69, 2007) — «proclamò la Repubblica al grido di \"Viva S. Marco\" / firmata il 22 ag. 1849 dal generale K. Gorzkowski.»",  kronoloji:[
+{ id:"venedik-1848",
+  ad_donem:[{f:"1848-03-22", t:"1849-08-22", ad:"San Marco Cumhuriyeti", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
+  ad:"San Marco (Venedik) Cumhuriyeti 1848", tur:"devrim-cumhuriyeti", bolge:"italya", f:"1848-03-22", t:"1849-08-22", baskent:"Venedik", ozet:"Manin önderliğinde Avusturya yönetimine karşı kurulan; 22 Ağustos 1849'da Avusturya'ya teslim olan kısa ömürlü cumhuriyet.", kaynak:"Treccani, Dizionario Biografico degli Italiani, 'Manin, Daniele' (vol. 69, 2007) — «proclamò la Repubblica al grido di \"Viva S. Marco\" / firmata il 22 ag. 1849 dal generale K. Gorzkowski.»",  kronoloji:[
     { kimlik:"m-027522", odak_yer:["Venedik"], t:"1848-03-22", tur:"kurulus", b:"Daniele Manin Arsenal'i ele geçirdi; San Marco Cumhuriyeti ilan edildi, Manin başkan oldu.", kaynak:"iamnotmakingthisup.net/10018/march-22-yet-another-historic-day-in-venice/; Chastain, Encyclopedia of 1848 Revolutions (people.ohio.edu/chastain/rz/venrev.htm)" },
     { kimlik:"m-027527", odak_yer:["Venedik"], t:"1848-03-26", tur:"isgal", b:"Avusturya birlikleri Venedik'ten çekildi.", kaynak:"Chastain, Encyclopedia of 1848 Revolutions (people.ohio.edu/chastain/rz/venice.htm)" },
     { kimlik:"m-027537", odak_yer:["Venedik"], t:"1848-08-07",  tur:"siyaset", b:"Castelli başkanlığındaki geçici hükümet yetkisini Piyemonte komiserlerine devretti (Kuzey İtalya Krallığı ile birleşme).", kaynak:"Wikipedia 'Daniele Manin' ve 'Republic of San Marco' (ikincil)" },
@@ -18940,7 +19028,9 @@ window.DEVLETLER = [
     { kimlik:"m-030963", odak_yer:["Yuksom"], t:"1975-04-10", tur:"hukumdar", b:"Son Çogyal Palden Thondup Namgyal'ın saltanatı sona erdi (1963-1975)", kaynak:"Chogyal listesi (ikincil, Vikipedi türevi); gün doğrulanamadı" },
     { kimlik:"m-030969", odak_yer:["Yuksom"], t:"1975-05-16", tur:"son", b:"Halk oylaması (%97) sonrası 36. değişiklikle Sikkim Hindistan'ın 22. eyaleti oldu", kaynak:"Drishti IAS; Britannica 'Sikkim' künyede 16 Mayıs; bazı kaynaklar 15 Mayıs yazar" }
   ] },
-{ id:"bhutan", ad:"Bhutan (Drukyul, Şabdrung Devleti → Wangchuck Krallığı)", tur:"devlet", bolge:"guney-asya", f:"1616-01-01", t:"2026-01-01", baskent:"Punakha → Thimphu", ozet:"Şabdrung Ngawang Namgyal'ın 1616'da Tibet'ten gelişiyle birleşen devlet (çifte yönetim sistemi); 17 Aralık 1907'de Ugyen Wangchuck krallığı. Not: devam eden devlet; t=2026-01-01 mevcut tsv'deki sürüyor-işareti gibi (örn. iran 2026-) kullanıldı.", kaynak:"LoC FRD, Bhutan: A Country Study (countrystudies.us/bhutan/10.htm) — «Ugyen Wangchuck was elected its first hereditary Druk Gyalpo (Dragon King, reigned 1907-26).»",  kronoloji:[
+{ id:"bhutan",
+  ad_donem:[{f:"1616-01-01", ad:"Bhutan", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Bhutan (Drukyul, Şabdrung Devleti → Wangchuck Krallığı)", tur:"devlet", bolge:"guney-asya", f:"1616-01-01", t:"2026-01-01", baskent:"Punakha → Thimphu", ozet:"Şabdrung Ngawang Namgyal'ın 1616'da Tibet'ten gelişiyle birleşen devlet (çifte yönetim sistemi); 17 Aralık 1907'de Ugyen Wangchuck krallığı. Not: devam eden devlet; t=2026-01-01 mevcut tsv'deki sürüyor-işareti gibi (örn. iran 2026-) kullanıldı.", kaynak:"LoC FRD, Bhutan: A Country Study (countrystudies.us/bhutan/10.htm) — «Ugyen Wangchuck was elected its first hereditary Druk Gyalpo (Dragon King, reigned 1907-26).»",  kronoloji:[
     { kimlik:"m-025522", odak_yer:["Punakha"], t:"1616-01-01", tur:"kurulus", b:"Şabdrung Ngawang Namgyal Bhutan'ı birleştirdi, çifte (dinî-dünyevî) yönetim kuruldu", kaynak:"Bhutan Table of Contents, Country Studies (https://countrystudies.us/bhutan/10.htm); GlobalSecurity (https://www.globalsecurity.org/military/world/bhutan/history.htm)" },
     { kimlik:"m-025735", odak_yer:["Punakha"], t:"1651-01-01", tur:"hukumdar", b:"Şabdrung Ngawang Namgyal öldü, makam fiilen zayıfladı", kaynak:"GlobalSecurity Bhutan History (https://www.globalsecurity.org/military/world/bhutan/history.htm)" },
     { kimlik:"m-027834", odak_yer:["Punakha"], t:"1865-11-11", tur:"antlasma", b:"Sinchula Antlaşması: Duar bölgeleri İngilizlere bırakıldı, yıllık 50.000 rupi ödenek", kaynak:"Timeline of Bhutanese history (ikincil, gün); Country Studies (https://countrystudies.us/bhutan/10.htm)" },
@@ -19725,7 +19815,9 @@ window.DEVLETLER = [
     { kimlik:"m-026531", t:"1791-01-01", kesinlik:"yil", tur:"kesif", b:"HMS Chatham'dan William Broughton adaları Avrupa adına keşfetti ve King George III adına sahiplendi (Kasım sonu; gün verilmedi).", kaynak:"Te Ara 'Moriori' https://www.teara.govt.nz/en/moriori ; https://www.teara.govt.nz/en/moriori/4" },
     { kimlik:"m-027339", t:"1835-11-01", kesinlik:"ay", tur:"isgal",  b:"Taranaki kökenli Ngāti Mutunga ve Ngāti Tama, Rēkohu'ya (Chatham Adaları) çıktı.",  kaynak:"Te Ara 'Moriori' https://www.teara.govt.nz/en/moriori/4" }
   ] },
-{ id:"rarotonga", ad:"Rarotonga ve Cook Adaları Şeflikleri/Krallığı", tur:"seflikler", bolge:"okyanusya", f:"1250-01-01", t:"1888-01-01", baskent:"Avarua", ozet:"Sözlü gelenekte Tangi'ia (Tahiti) ve Karika (Samoa) ile ~1250 yerleşimi (CIA Factbook ~900'ü tahmin eder); Makea Takau 1888'de Britanya himayesi istedi (güney adalar 1888'de İngiliz himayesine girdi — Britannica «Cook Islands»; Te Ara, Pacific Islands and New Zealand ve PacLII Cook Islands legal history arama özetlerinde yalnız yıl; GÜN hiçbir kurumsal kaynakta bulunamadı, Vikipedi/turistik kaynaktaki Ekim 1888 günleri doğrulanamadı; t:1888-01-01 yıl işaretidir). Beş ariki yapısı, tek devlet değil. Zayıf kaynak.", kaynak:"Vikipedi 'Kingdom of Rarotonga', 'History of the Cook Islands'; CIA World Factbook 'Cook Islands' (Te Ara sayfası çekilemedi)", kronoloji:[
+{ id:"rarotonga",
+  ad_donem:[{f:"1250-01-01", t:"1888-01-01", ad:"Rarotonga ve Cook Adaları", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
+  ad:"Rarotonga ve Cook Adaları Şeflikleri/Krallığı", tur:"seflikler", bolge:"okyanusya", f:"1250-01-01", t:"1888-01-01", baskent:"Avarua", ozet:"Sözlü gelenekte Tangi'ia (Tahiti) ve Karika (Samoa) ile ~1250 yerleşimi (CIA Factbook ~900'ü tahmin eder); Makea Takau 1888'de Britanya himayesi istedi (güney adalar 1888'de İngiliz himayesine girdi — Britannica «Cook Islands»; Te Ara, Pacific Islands and New Zealand ve PacLII Cook Islands legal history arama özetlerinde yalnız yıl; GÜN hiçbir kurumsal kaynakta bulunamadı, Vikipedi/turistik kaynaktaki Ekim 1888 günleri doğrulanamadı; t:1888-01-01 yıl işaretidir). Beş ariki yapısı, tek devlet değil. Zayıf kaynak.", kaynak:"Vikipedi 'Kingdom of Rarotonga', 'History of the Cook Islands'; CIA World Factbook 'Cook Islands' (Te Ara sayfası çekilemedi)", kronoloji:[
     { kimlik:"m-026391", odak_yer:["Avarua"], t:"1773-09-23", tur:"siyaset", b:"Cook ikinci seferinde Manuae'yi (Hervey Adası) gördü ama karaya çıkmadı; güney Cook grubunun Avrupalılarca ilk kayda geçişidir.", kaynak:"https://cookislands.org.uk/MANUAE-Cook-Islands-deserted.html ; https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/164736" },
     { kimlik:"m-026516", odak_yer:["Avarua"], t:"1789-04-11", tur:"siyaset", b:"William Bligh, Bounty'de Aitutaki'yi gördü ve adada ariki ile temas kurdu.",  kaynak:"https://cookislands.org.uk/Aitutaki-discovered.html" },
     { kimlik:"m-026975", odak_yer:["Avarua"], t:"1814-01-01", tur:"siyaset", b:"Philip Goodenough ve William Wentworth'un Cumberland şunerinin Rarotonga'ya çıkışı, adadaki ilk kayıtlı Avrupalı karaya çıkışıdır; sandal ağacı arayışı ada halkıyla çatışmaya döndü.",  kaynak:"https://cookislandsnews.com/?p=257285 ; https://en.wikipedia.org/wiki/Rarotonga" },
@@ -22146,7 +22238,9 @@ window.DEVLETLER = [
     { kimlik:"m-030355", odak_yer:["Şam"], t:"1958-02-01", tur:"birlesme", b:"Mısır ve Suriye birleşmeyi ilân etti; ay sonuna doğru halk oylamalarıyla onaylanan Birleşik Arap Cumhuriyeti'nde Nasır başkan oldu.", kaynak:"Britannica, 'Arab integration' ve 'Gamal Abdel Nasser' (1 Şubat 1958 ilân); TDV, 'Suriye' maddesi (Şubat 1958)" },
     { kimlik:"m-030360", odak_yer:["Şam"], t:"1958-02-22", tur:"son", b:"Suriye ile Mısır Birleşik Arap Cumhuriyeti'ni kurdu; bağımsız Suriye Cumhuriyeti hukuken sona erdi (ABD 25 Şubat'ta tanıdı, Şam Büyükelçiliği başkonsolosluğa indirildi).", kaynak:"U.S. Office of the Historian, 'Formation and Recognition of the United Arab Republic, 1958' (history.state.gov/countries/syria)" }
   ] },
-{ id:"suriye-arap-cumhuriyeti", ad:"Suriye Arap Cumhuriyeti (1961'den)", tur:"cumhuriyet", bolge:"suriye-filistin", f:"1961-09-28", baskent:"Şam", ozet:"28 Eylül 1961 askerî ihtilâliyle BAC'den ayrılıp yeniden kurulan Suriye devleti; atlas ufku 2000'de sürüyor.", kaynak:"Office of the Historian https://history.state.gov/countries/syria (28.9.1961 ayrılık, 10.10.1961 tanıma) ; TDV İslâm Ans. 'Suriye' (Eylül 1961 ihtilâl)", kronoloji:[
+{ id:"suriye-arap-cumhuriyeti",
+  ad_donem:[{f:"1961-09-28", ad:"Suriye Arap Cumhuriyeti", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Suriye Arap Cumhuriyeti (1961'den)", tur:"cumhuriyet", bolge:"suriye-filistin", f:"1961-09-28", baskent:"Şam", ozet:"28 Eylül 1961 askerî ihtilâliyle BAC'den ayrılıp yeniden kurulan Suriye devleti; atlas ufku 2000'de sürüyor.", kaynak:"Office of the Historian https://history.state.gov/countries/syria (28.9.1961 ayrılık, 10.10.1961 tanıma) ; TDV İslâm Ans. 'Suriye' (Eylül 1961 ihtilâl)", kronoloji:[
     { kimlik:"m-030511", odak_yer:["Şam"], t:"1961-10-10", tur:"siyaset", b:"ABD yeniden bağımsız Suriye'yi tanır", kaynak:"Office of the Historian https://history.state.gov/countries/syria" },
     { kimlik:"m-030743", odak_yer:["Şam"], t:"1967-06-06", tur:"siyaset", b:"Suriye, Haziran 1967 savaşı sonrası ABD ile diplomatik ilişkileri keser", kaynak:"Office of the Historian https://history.state.gov/countries/syria" },
     { kimlik:"m-030933", odak_yer:["Şam"], t:"1974-06-16", tur:"siyaset", b:"Suriye-ABD diplomatik ilişkileri yeniden kurulur", kaynak:"Office of the Historian https://history.state.gov/countries/syria" },
@@ -22158,7 +22252,9 @@ window.DEVLETLER = [
     { "kimlik":"m-032318","odak_yer":["Şam"],"t":"2025-01-01","tur":"siyaset", "b":"Geçiş Halk Meclisi'nin 210 sandalyesinden 119'u için dolaylı seçim yapıldı.", "kaynak":"CRS-SYR26: 'The government held indirect elections in October for 119 of 210 seats in a transitional People's Assembly.'"},
     { "kimlik":"m-032324","odak_yer":["Rakka","Deyrizor","Haseke (Hasakah)"],"t":"2026-01-01", "kesinlik":"yil","tur":"toprak-kazanc", "b":"Hükümet doğu Suriye'de SDG denetimindeki alanlarda denetimi zorla yeniden kurdu; Ocak 2026 anlaşmalarıyla çatışma bitti.", "kaynak":"CRS-SYR26"}
   ] },
-{ id:"irak-cumhuriyeti", ad:"Irak Cumhuriyeti (14 Temmuz 1958'den)", tur:"cumhuriyet", bolge:"arabistan", harita:"irak-kralligi", f:"1958-07-14", baskent:"Bağdat", ozet:"14 Temmuz 1958'de Abdülkerim Kasım önderliğindeki ordu darbesiyle monarşinin devrilip cumhuriyetin ilanı; Kral II. Faysal ve Nuri Said öldürüldü, Irak Bağdat Paktı'ndan çıktı; geçici anayasa 27 Temmuz 1958. Atlas ufku 2000'de sürüyor.", kaynak:"TDV İslâm Ansiklopedisi, 'Irak' — «14 Temmuz 1958 günü bir grup subay tarafından iktidar ele geçirilerek Kral II. Faysal öldürüldü ve cumhuriyet ilân edildi.»",  kronoloji:[
+{ id:"irak-cumhuriyeti",
+  ad_donem:[{f:"1958-07-14", ad:"Irak Cumhuriyeti", kaynak:"Ad değişmedi: künye adındaki dizin notu (ileri tarihli bilgi taşıyor) harita etiketine yazılmaz."}],
+  ad:"Irak Cumhuriyeti (14 Temmuz 1958'den)", tur:"cumhuriyet", bolge:"arabistan", harita:"irak-kralligi", f:"1958-07-14", baskent:"Bağdat", ozet:"14 Temmuz 1958'de Abdülkerim Kasım önderliğindeki ordu darbesiyle monarşinin devrilip cumhuriyetin ilanı; Kral II. Faysal ve Nuri Said öldürüldü, Irak Bağdat Paktı'ndan çıktı; geçici anayasa 27 Temmuz 1958. Atlas ufku 2000'de sürüyor.", kaynak:"TDV İslâm Ansiklopedisi, 'Irak' — «14 Temmuz 1958 günü bir grup subay tarafından iktidar ele geçirilerek Kral II. Faysal öldürüldü ve cumhuriyet ilân edildi.»",  kronoloji:[
     { kimlik:"m-030373", odak_yer:["Bağdat"], t:"1958-07-14", tur:"kurulus", b:"Abdülkerim Kasım ve Abdüsselam Arif'in darbesiyle monarşi yıkılır, Irak cumhuriyet ilan edilir.", kaynak:"Britannica 'Faisal II' https://www.britannica.com/biography/Faisal-II ; ADST https://adst.org/2014/07/the-iraqi-revolution-of-1958/" },
     { kimlik:"m-030377", odak_yer:["Bağdat"], t:"1958-07-27", tur:"siyaset", b:"Geçici anayasa ilan edilir.", kaynak:"Office of the Historian https://history.state.gov/countries/iraq" },
     { kimlik:"m-030409", odak_yer:["Bağdat"], t:"1959-03-24", tur:"siyaset", b:"Kasım hükûmeti Irak'ın Bağdat Paktı'ndan çekildiğini duyurur.", kaynak:"Babylon Üniv. Dergisi https://journalofbabylon.com/index.php/JUBH/article/view/2731 ; ikincil: 1959 in Iraq zaman çizelgesi" },
@@ -25135,6 +25231,7 @@ window.DEVLETLER = [
   
   kronoloji:[{ kimlik:"m-021583", odak_yer:["Gvalyar"], t:"0977-01-01", kesinlik:"yil", tur:"kurulus", b:"Kachchhapaghata Hanedanı — Gwalior kolu kuruldu / ilk kaynaklı tanık",  kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Northern India during the 11th and 12th Centuries: The Kachchhapaghatas» (s. 56)" }, { kimlik:"m-022915", odak_yer:["Gvalyar"], t:"1196-01-01", kesinlik:"yil", tur:"son", b:"Kachchhapaghata Hanedanı — Gwalior kolu sona erdi",  kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Northern India during the 11th and 12th Centuries: The Kachchhapaghatas» (s. 56)" }] },
 { id:"kalacuri-ratnapura",
+  ad_donem:[{f:"1079-01-01", t:"1750-01-01", ad:"Kalachuri Hanedanı", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   ad:"Kalachuri Hanedanı — Ratnapura (Ratanpur)",
   tur:"hanedanlik",
   bolge:"guney-asya",
@@ -25149,6 +25246,7 @@ window.DEVLETLER = [
   kronoloji:[{ kimlik:"m-022379", odak_yer:["Ratanpur"], t:"1114-01-01", kesinlik:"yil", tur:"kurulus", b:"Kalachuri Hanedanı — Ratnapura (Ratanpur) kuruldu / ilk kaynaklı tanık",  kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur» (s. 64-65)" },
 { kimlik:"m-026232", odak_yer:["Raipur"], t:"1750-01-01", kesinlik:"yil", tur:"son", b:"Raipur kolunun Nagpur Bhonsle yönetimine geçmesiyle Kalachuri (Haihaya) devleti sona erdi (Ratanpur kolu 1741, son raca azli 1745)",  kaynak:"The Imperial Gazetteer of India, c.21 «Raipur District» s.51 (Oxford 1908; dsal.uchicago.edu); c.8 «Bilaspur District» s.223-224; c.10 «Central Provinces» s.15-17" }] },
 { id:"koch-bihar",
+  ad_donem:[{f:"1515-01-01", t:"1949-01-01", ad:"Koch Bihar", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   ad:"Koch Krallığı / Koch Bihar (Biswa Singha–Naranarayan hanedanı)",
   tur:"krallik",
   bolge:"guney-asya",
@@ -29655,6 +29753,7 @@ window.DEVLETLER = [
 },
 {
   id: "tilantongo-mixtek",
+  ad_donem:[{f:"0950-01-01", t:"1521-01-01", ad:"Mixtek Krallıkları", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
   ad: "Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo",
   tur: "krallik",
   bolge: "orta-amerika",
