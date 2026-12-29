@@ -49,12 +49,20 @@ for (let i = 0; i < L.length; i++) {
   const git = DEVLET === "osmanli"
     ? `const o=(window[${JSON.stringify(m.dizi)}]||[]).filter(x=>x&&x.t===${JSON.stringify(m.t)})[${m.n}];if(!o)return'MADDE YOK';
     const once=harita.getCenter().toArray()+'';olayaGit(o.gi==null?Object.assign({},o,{gi:gunIdx(o.t)}):o,false,true);`
-    : `ODAK_AYARLA(${JSON.stringify(DEVLET)});const o=ODAK_GEZINTI.liste().find(x=>x.m.t===${JSON.stringify(m.t)}&&x.m.b.startsWith(${JSON.stringify(m.b)}));if(!o)return'MADDE YOK';
-    const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(o);`;
-  const z = await js(`(async()=>{${git}await new Promise(r=>setTimeout(r,1500));
+    : `ODAK_AYARLA(${JSON.stringify(DEVLET)});const uy=x=>x.t===${JSON.stringify(m.t)}&&x.b.startsWith(${JSON.stringify(m.b)});
+    let o=ODAK_GEZINTI.liste().find(x=>uy(x.m));
+    if(!o){const d=window.DEVLETLER.find(x=>x.id===${JSON.stringify(DEVLET)}),k=(d.kronoloji||[]).find(uy)||(d.kronoloji||[]).find(x=>x.t===${JSON.stringify(m.t)});   // site aynı olayı başka başlıkla tutabilir
+    if(!k)return'MADDE YOK';o={gi:gunIdx(k.t),t:k.t,b:k.b,d:d,m:k};}   // panel süzgecinin elediği madde
+    // Odak her maddede o maddenin GÜNÜNDE yeniden kurulur: yeri olmayan devlet maddesinde site kamerayı oynatmaz.
+    // O gün kurulamazsa (devletin toprağı yok) kurulabilen ilk maddenin karesi kullanılır ve liste.txt'ye yazılır.
+    const dur=ms=>new Promise(r=>setTimeout(r,ms));
+    const odakla=async gi=>{ODAK_AYARLA('__sifirla__');tarihAyarla(gi);await dur(100);harita.jumpTo({center:[0,0],zoom:1});ODAK_AYARLA(${JSON.stringify(DEVLET)});await dur(1700);return Math.abs(harita.getCenter().lng)>0.5||Math.abs(harita.getCenter().lat)>0.5};
+    if(!await odakla(o.gi)){topraksiz=' · ODAK KAMERASI BU GÜNDE KURULAMADI (devletin toprağı yok olabilir)';for(const x of ODAK_GEZINTI.liste())if(await odakla(x.gi))break;}
+    const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
+  const z = await js(`(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
     document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
-    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':'');})()`);
+    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`);
   const g = await c("Page.captureScreenshot", { format: "jpeg", quality: 70, clip: { x: 0, y: 0, width: 780, height: 760, scale: 0.8 } });
   const ad = String(i + 1).padStart(3, "0") + ".jpg";
   if (g?.data) writeFileSync(join(cikti, ad), Buffer.from(g.data, "base64"));
