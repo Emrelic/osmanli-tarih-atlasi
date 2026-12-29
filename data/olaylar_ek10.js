@@ -420,6 +420,38 @@ window.OLAYLAR_EK10 = [
   d:"General Randon ile M’zab’ın yedi şehrinin cemaatleri arasında yapılan antlaşmayla konfederasyon yıllık vergi karşılığında iç işlerinde serbest bir Fransız himayesine girdi. Doğrudan ilhak 1882’de oldu.",
   kaynak:"Fransa–M’zab himaye antlaşması, 29 Nisan 1853 (Rouard de Card, Traités de la France avec les pays de l’Afrique du Nord, 1906, s. 94; mjp.univ-perp.fr/constit/dz1830.htm)", yer_kon:[32.49,3.673] },
 
+{ taraflar:["hamburg-sehri"], kimlik:"m-950115","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-08-06", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Kutsal Roma dağıldı — Hamburg egemen şehir oldu",
+  yer:"Hamburg", yer_id:"Hamburg",
+  d:"II. Franz’ın imparatorluk tacını bırakmasıyla Hamburg hiçbir üst egemeni olmayan bir şehir devleti hâline geldi; 1810’da Fransa’ya katılacaktır.",
+  kaynak:"6 Ağustos 1806 Kutsal Roma İmparatorluğu’nun sona ermesiyle Hamburg İmparatorluk şehrinden egemen şehre dönüştü (künye hamburg-sehri)", yer_kon:[53.55,10.0] },
+
+{ taraflar:["bavyera", "fransa-cumhuriyet"], kimlik:"m-950116","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1810-02-28", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Tirol bölündü — Lienz İlirya Eyaletleri’ne",
+  yer:"Lienz", yer_id:"Lienz",
+  d:"Fransa ile Bavyera arasındaki antlaşma Tirol’ü üçe ayırdı: kuzey ve orta kesim Bavyera’da kaldı, Lienz havzası Fransa’nın İlirya Eyaletleri’ne verildi.",
+  kaynak:"Tirol-Atlas (Universität Innsbruck), tirolatlas.uibk.ac.at/analog/docs/f10.pdf: Fransa-Bavyera antlaşması 28 Şubat 1810; Lienz havzası İlirya Eyaletleri’ne, Brixen Bavyera’da", yer_kon:[46.83,12.77] },
+
+{ taraflar:["bavyera", "fransa-cumhuriyet"], kimlik:"m-950117","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1810-09-19", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Salzburg Bavyera’ya geçti",
+  yer:"Salzburg", yer_id:"Salzburg",
+  d:"Frankfurt’ta imzalanan teslim protokolünün ardından Bavyera Salzburg ve Berchtesgaden’ı resmen devraldı.",
+  kaynak:"HLB, «Salzachkreis (1810-1816)»: 12 Eylül 1810 Frankfurt teslim protokolü, 19 Eylül 1810 mülk edinme beratı (historisches-lexikon-bayerns.de/Lexikon/Salzachkreis_(1810-1816))", yer_kon:[47.8,13.04] },
+
+{ taraflar:["fransa-cumhuriyet", "prusya"], kimlik:"m-950118","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-01-01", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Erfurt Napolyon’un elinde",
+  yer:"Erfurt", yer_id:"Erfurt",
+  d:"Prusya’nın yenilgisinin ardından Erfurt Fransız yönetimine girdi ve doğrudan Napolyon’a bağlı bir imparatorluk toprağı oldu.",
+  ic_not:"[yalnız yıl teyitli; gün teyitsiz] 1806.",
+  kaynak:"Treccani, Enciclopedia Italiana, «Erfurt»: RDHS ile Prusya’ya, «nel 1806 fu occupata da Napoleone», Napolyon’un düşüşünden sonra yine Prusya (1806 ve 1814 yıl hassasiyeti; gün okunmadı)", yer_kon:[50.98,11.03] },
+
+{ taraflar:["prusya", "fransa-cumhuriyet"], kimlik:"m-950119","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1814-01-01", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Erfurt yeniden Prusya’nın",
+  yer:"Erfurt", yer_id:"Erfurt",
+  d:"Napolyon’un çöküşüyle Erfurt yeniden Prusya’ya döndü.",
+  ic_not:"[yalnız yıl teyitli; gün teyitsiz] 1814.",
+  kaynak:"Treccani, Enciclopedia Italiana, «Erfurt»: RDHS ile Prusya’ya, «nel 1806 fu occupata da Napoleone», Napolyon’un düşüşünden sonra yine Prusya (1806 ve 1814 yıl hassasiyeti; gün okunmadı)", yer_kon:[50.98,11.03] },
+
 { taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Tırnova'nın Rus kuvvetlerince işgali",
   gun:"7 Temmuz 1877", yer:"Tırnova", yer_id:"Tırnova",
