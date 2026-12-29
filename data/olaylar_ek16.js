@@ -91,7 +91,7 @@ window.OLAYLAR_EK16 = [
   d:"Uzun Hasan Karakoyunlular'ı yenerek Erzincan'ı yeniden Akkoyunlu hâkimiyetine aldı. Şehir, 1473 Otlukbeli Savaşı'ndan sonra da Akkoyunlu sınırları içinde kaldı.",
   kaynak:"erzincan", duygu:["⚔️"] },
 
-{ kimlik:"m-009245","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:3, t:"1411-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ kimlik:"m-009245","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:3, t:"1411-01-01", ic_not_gun:"#606 açık kaydı, 29.12.2026: yıl 1411 (TDV karakoyunlular açıkça; TDV bagdat 1410'u dönem sınırı sayar). Gün adayı 29.04.1411 (5 Muharrem 814): Y. Delibalta, Ahbar 5 (2026) s.33 (el-Gıyâsî'ye dayanır) · E. Macit, USAD 11 (2019) s.29 dn.57 (Hâfız-ı Ebrû vd.). İkisi de Sümer'i anar, bağımsızlıkları sınanmadı: gün yazılmadı.", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   kapsam:"dis", onem:3, b:"Bağdat'ın Karakoyunlu eline geçişi — Celayirli Sultan Ahmed'in yenilgisi",
   gun:"814 (1411)", ic_not_gun:"TDV ay/gün vermez",
   yer:"Bağdat, Basra, Musul, Kerkük, Hille, Kerbelâ, Necef, Erbil, Süleymaniye çevresi",

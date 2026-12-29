@@ -1779,3 +1779,9 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 |---|---|---|---|---|---|---|
 | 29.12.2026 | EMRELIC | Saruhanoğulları Manisa kolunun sonu | TDV saruhanogullari (F. Emecen - M. B. Tanman, c.36 s.170-173) · H. Acun, DergiPark article-file/1984026, s.1 · yerleşim kaydındaki beyanın andığı üç akademik kaynak (bu oturumda okunmadı) | TDV: 1411 sonrası, 1415 öncesi (814/1411 sikkesi) · Acun: 1410 (Belleten XLIX, 1985; 1982 tarihli teze dayanır, 814/1411 sikkesinin 1986'daki yayımından öncedir) | SÜRÜYOR — 1410'u veren ikinci bağımsız akademik kaynağın metni okunmalı | Veri değişmedi (harita 1410'da boşluğa geçiyor) |
 - **Sonuç (29.12.2026):** TDV okundu (kaynak okuyucu). `balikesir` 1359 ⇒ Çanakkale, Kepez, Truva 1359-01-01'de Osmanlı; künye `karesi` t=1359. Edremit 1345'te bırakıldı (`karesiogullari` onu verilen yerler arasında sayar; iki makaleyle çelişir, AÇIK). Ayvalık, Behramkale, Lapseki kaynakta tek tek okunmadı, değişmedi. 1359 (TDV balikesir) ile 1360 (TDV canakkale, kayıttaki alıntı) çelişir: Boğaz'ı açıkça anan balikesir seçildi. Behramkale için makaleler 1357 sonrası der, AÇIK. 20.12 G2 hakem turundaki `Karesi 1345` kaydının devamıdır.
+
+### Ç-BAGDAT-1411 (29.12.2026)
+
+| Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Araştırma durumu | Karar |
+|---|---|---|---|---|---|---|
+| 29.12.2026 | EMRELIC | Bağdat'ın Karakoyunlu'ya geçiş yılı | TDV karakoyunlular (Sümer, c.24 s.434-438) · TDV bagdat (c.4 s.425-433) · Delibalta, Ahbar 5 (2026) s.33 · Macit, USAD 11 (2019) s.29 | 1411 ↔ 1410 (TDV bagdat, dönem çerçevesi) ↔ 1412 (Iranica, HAVVA okuması) | İki akademik makale 814 Muharrem 5 (29.04.1411) der; ikisi de Sümer'i anar | KARAR: yıl 1411; devlet kaydı 1410 -> 1411. Gün yazılmadı |
