@@ -1,3 +1,8 @@
+# 30.12.2026 01:20 KAPI ONCESI LISTE (Mac)
+Dallar: gezi-dokum-2912, postit-mac-3012, teyit-mac-3012, gezi-mac-3012, gezi-b-3012, gezi-c-3012, gezi-komsu-3012, donma-3012, atlama-hizi-3012, postit-opus-3012, postit-emrelic-3012, postit-kasa-3012, postit-havva-3012, postit-umit-3012, yayin-dali-hazirlik-2912 (yalniz paketleyici).
+Birlestirmeden once: (1) yeni kimlikler m-99xxxx dallar arasinda CAKISABILIR, yeniden numarala; (2) Anvers 1585-08-17 gunu yalniz arama ozetinden, kaynagi OKU; (3) js/app.js adKonumBul: parantezli ad tuzagi (Plymouth, Memphis, Leon, Radom, Hebron, Perth, Mora, Port Royal); (4) ceviri toplu Macte: once EMRELIC dali esas.
+Osmanli gezisi Mac dilimi 1517-1774 BITTI (goruntuyle). Donma: 1923-2000 arasi 9 gunun hepsinde canli site donuyor (js/d_katman.js), duzeltme donma-3012.
+
 # 30.12.2026 00:30 NOT TAVANI KALKTI (Emre, kendi sozu)
 Makine basina 20 not siniri YOK (eski 10 ve 50 sinirlari da). Gorulen her kusura not acilir; once mukerrer bak (not.py liste), ayni sebepli kusurlar tek notta toplanir, kanit (gun, yer, veri satiri) yazilir. Hemen kaynakla duzeltilen kusur icin not gerekmez. Acan cozer.
 
