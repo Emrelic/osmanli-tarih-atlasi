@@ -25,7 +25,7 @@ const api = new Function("gunIdx", "VERI_SONU", "window",
   kes("function aktifAralik(", "// ---------- Dönem verisi") +
   "var _DEVLET_ADI = null;\n" + kes("function devletAdi(", "function karsiTaraf(") +
   kes("var _KUNYE_DNM = null;", "function devletGuncelle(") +
-  "return {aktifAralik, devletAdi, etiketAdiTarihte, _ETIKET_TARIHLI};")(gunIdx, VERI_SONU, window);
+  "return {aktifAralik, devletAdi, etiketAdiTarihte, _etiketYalin, _ETIKET_TARIHLI};")(gunIdx, VERI_SONU, window);
 
 // künyeler boya anahtarına göre (id ya da harita:)
 const KUNYE = {};
@@ -67,14 +67,15 @@ function dilimler(s) {
   for (let i = 0; i < ks.length - 1; i++) {
     const a = ks[i], b = ks[i + 1];
     if (!araliklar.some(([x, y]) => x <= a && a < y)) continue;
-    const ad = api.etiketAdiTarihte(s.id, s.ad === s.id ? api.devletAdi(s.id) : s.ad, a);
+    const tam = api.etiketAdiTarihte(s.id, s.ad === s.id ? api.devletAdi(s.id) : s.ad, a);
+    const ad = api._etiketYalin(tam); // haritada yazan
     const canli = (KUNYE[s.id] || []).filter(d => api.aktifAralik(gunIdx(d.f), ti_(d.t), a));
     // etiketi veren kaynak: ad_donem dilimi mi, künye adı mı, boya adı mı
     let kaynakTur = "boya", kunye = null;
     for (const d of canli) {
-      const dl = (d.ad_donem || []).find(x => gunIdx(x.f) <= a && (x.t ? a < gunIdx(x.t) : true) && x.ad === ad);
+      const dl = (d.ad_donem || []).find(x => gunIdx(x.f) <= a && (x.t ? a < gunIdx(x.t) : true) && x.ad === tam);
       if (dl) { kaynakTur = "ad_donem"; kunye = d; break; }
-      if (d.ad === ad && kaynakTur === "boya") { kaynakTur = "kunye"; kunye = d; }
+      if (d.ad === tam && kaynakTur === "boya") { kaynakTur = "kunye"; kunye = d; }
     }
     const son = out[out.length - 1];
     const anahtar = ad + "|" + kaynakTur + "|" + canli.map(d => d.id).join(",");
@@ -102,7 +103,7 @@ function isaretler(r) {
   if (!kl.length) out.push("KUNYE_YOK");
   else if (r.bos > 365) out.push("OMUR_DISI:" + Math.round(r.bos / 365.2425) + "y");
   // yazılan ad bir künyenin adı ama o künyenin ömrünü aşıyor
-  const sahip = kl.filter(d => d.ad === r.ad);
+  const sahip = kl.filter(d => api._etiketYalin(d.ad) === r.ad);
   if (sahip.length) {
     const bas = Math.min(...sahip.map(d => gunIdx(d.f))), bit = Math.max(...sahip.map(d => ti_(d.t)));
     if (r.f < bas - 365) out.push("KURULUS_ONCESI:" + yil(bas));
@@ -116,6 +117,7 @@ function isaretler(r) {
 }
 
 const satirlar = [];
+const CAKISMA = process.argv.includes("--cakisma");
 const arg = process.argv.indexOf("--kimlik") >= 0 ? process.argv[process.argv.indexOf("--kimlik") + 1] : null;
 for (const s of window.DEVLET_HARITA) {
   if (arg && s.id !== arg) continue;
@@ -139,6 +141,13 @@ const tsv = [basliklar.join("\t")].concat(satirlar.map(r => {
     k, tumu.some(d => d.ad_donem) ? "evet" : "", aday(r) ? "ADAY" : "", r.is.join(",")].join("\t");
 })).join("\n") + "\n";
 if (arg) process.stdout.write(tsv);
+else if (CAKISMA) { // yalın ad yüzünden iki ayrı gövde aynı anda aynı adı mı taşıyor
+  const G = {};
+  satirlar.forEach(r => (G[r.x.ad] = G[r.x.ad] || []).push(r.x));
+  for (const [ad, L] of Object.entries(G))
+    for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++)
+      if (L[i].id !== L[j].id && L[i].f < L[j].t && L[j].f < L[i].t) console.log(ad, "|", L[i].id, "|", L[j].id);
+}
 else {
   fs.writeFileSync(path.join(KOK, "denetim/ULKE-ADI-2912.tsv"), tsv);
   const a = satirlar.filter(aday);

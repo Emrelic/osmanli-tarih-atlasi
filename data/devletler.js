@@ -326,6 +326,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"moskova", harita:"rusya", ad:"Moskova Büyük Knezliği", tur:"prenslik", bolge:"dogu-avrupa",
+  ad_donem:[{f:"1283-01-01", t:"1328-01-01", ad:"Moskova Knezliği", kaynak:"Treccani «Mosca, principato di (Dizionario di Storia)» (https://www.treccani.it/enciclopedia/principato-di-mosca_(Dizionario-di-Storia)/): «Granducato che dal 1328, con Ivan Kalita…» · TDV İslâm Ansiklopedisi «Rusya» (https://islamansiklopedisi.org.tr/rusya): I. İvan (1325-1341) «büyük knez» unvanı"},{f:"1328-01-01", t:"1547-01-16", ad:"Moskova Büyük Knezliği", kaynak:"Treccani «Mosca, principato di (Dizionario di Storia)» (https://www.treccani.it/enciclopedia/principato-di-mosca_(Dizionario-di-Storia)/): «Granducato che dal 1328, con Ivan Kalita…» · TDV İslâm Ansiklopedisi «Rusya» (https://islamansiklopedisi.org.tr/rusya): I. İvan (1325-1341) «büyük knez» unvanı"}],
+  ad_donem_not:"1328 yalnız yıl (BEYANLI).",
   f:"1283-01-01", t:"1547-01-16", baskent:"Moskova",
   ozet:"I. İvan Kalita'nın 'büyük knez' unvanını almasıyla Rus topraklarının siyasî merkezi hâline gelen knezlik; 1480'de Altın Orda hâkimiyetinden fiilen çıktı, IV. İvan'ın çar ilan edilmesiyle Rusya Çarlığı'na dönüştü (bkz. [[rusya]]). (kaynak: TDV, madde: rusya)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -344,6 +346,8 @@ window.DEVLETLER = [
 },
 
 { id:"rusya", ad:"Rusya Çarlığı / İmparatorluğu", tur:"imparatorluk", bolge:"dogu-avrupa",
+  ad_donem:[{f:"1547-01-16", t:"1721-10-31", ad:"Rus Çarlığı", kaynak:"Treccani «Ivan IV, detto il Terribile (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/ivan-iv-detto-il-terribile-granduca-di-mosca-e-zar-di-tutta-la-russia_(Enciclopedia-Italiana)/): 16 Ocak 1547 taç giyme, çar unvanı"},{f:"1721-10-31", t:"1917-03-15", ad:"Rusya İmparatorluğu", kaynak:"Treccani «Pietro I Alekseevič (Enciclopedia Italiana)» (https://www.treccani.it/enciclopedia/pietro-i-alekseevic-il-grande-imperatore-di-russia_(Enciclopedia-Italiana)/): «il 20 ottobre 1721 il senato insignì P. del titolo d'imperatore» (Jülyen = 31 Ekim 1721 Gregoryen)"}],
+  ad_donem_not:"ÇELİŞKİ: unvan günü Treccani'de 20 Ekim; yaygın 22 Ekim (Jülyen) = 2 Kasım — ikinci kaynak okunmadı. 20 Ekim + 11 gün = 31 Ekim (BEYANLI).",
   f:"1547-01-16", t:"1917-03-15", baskent:"Moskova → Sankt-Peterburg", harita:"rusya",
   ozet:"IV. İvan'la çarlığa, I. Petro'yla imparatorluğa dönüşen, 350 yılda Karadeniz kuzeyi ve Kafkasya'da Osmanlı'yı geriletti.",
   kaynak:"rusya",
@@ -881,7 +885,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"napoli", ad:"Napoli Krallığı / İki Sicilya", tur:"krallik", bolge:"italya",
-  ad_donem:[{f:"1282-03-30", t:"1816-12-08", ad:"Napoli Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; 8 Aralık 1816 unvan: Treccani Enciclopedia Italiana «Sicilia» (arama özeti)"},{f:"1816-12-08", t:"1861-02-13", ad:"İki Sicilya Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; 8 Aralık 1816 unvan: Treccani Enciclopedia Italiana «Sicilia» (arama özeti)"}],
+  ad_donem:[{f:"1282-03-30", t:"1816-12-08", ad:"Napoli Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; Treccani, Enciclopedia Italiana «Sicilia» (https://www.treccani.it/enciclopedia/sicilia_(Enciclopedia-Italiana)/): «l'8 dicembre 1816 aboliva la costituzione e si denominava Ferdinando I re del regno delle Due Sicilie»"},{f:"1816-12-08", t:"1861-02-13", ad:"İki Sicilya Krallığı", kaynak:"Treccani, Dizionario di Storia «Due Sicilie, regno delle» (kuruluş Aralık 1816; l. 22 dic. 1816) https://www.treccani.it/enciclopedia/due-sicilie-regno-delle_%28Dizionario-di-Storia%29/ ; Treccani, Enciclopedia Italiana «Sicilia» (https://www.treccani.it/enciclopedia/sicilia_(Enciclopedia-Italiana)/): «l'8 dicembre 1816 aboliva la costituzione e si denominava Ferdinando I re del regno delle Due Sicilie»"}],
   ad_donem_not:"Gün: Treccani iki gün verir (8 ve 22 Aralık 1816); unvan günü 8 Aralık seçildi (BEYANLI).",
   f:"1282-03-30", t:"1861-02-13", baskent:"Napoli", harita:"napoli",
   ozet:"Güney İtalya krallığı (ülke sürekliliği, birçok hanedan el değiştirdi: Anjou→Aragon→İspanya→Bourbon→Napolyon→Bourbon); Osmanlı'yla teması 1480 Otranto çıkarmasıyla sınırlı kaldı, 1861'de İtalyan birliğiyle ortadan kalktı. ⚠️ TDV `napoli` maddesi Osmanlı-Napoli diplomatik/ticarî temasına odaklanıyor; 1282 bölünmesi, 1734 Bourbon restorasyonu ve 1806-1815 Napolyon dönemi TDV'de YOK, standart akademik kaynaktan (Encyclopaedia Britannica) alındı.",
@@ -2600,6 +2604,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"toskana", ad:"Floransa / Toskana Büyük Dükalığı", tur:"dukalik", bolge:"italya",
+  ad_donem:[{f:"1532-05-01", t:"1569-01-01", ad:"Floransa Dükalığı", kaynak:"Treccani, DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/): Floransa dükü; 1569'da Toskana büyük dükü; yıl"},{f:"1569-01-01", t:"1801-01-01", ad:"Toskana Büyük Dükalığı", kaynak:"Treccani, DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/): Floransa dükü; 1569'da Toskana büyük dükü; yıl"},{f:"1814-01-01", t:"1860-03-22", ad:"Toskana Büyük Dükalığı", kaynak:"Treccani, DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/): Floransa dükü; 1569'da Toskana büyük dükü; yıl"}],
+  ad_donem_not:"1801-1807 (Etruria Krallığı) kaynak sayfası açılmadı: genel ad kalır. 1801 ve 1814 yıl başı BEYANLI.",
   f:"1532-05-01", t:"1860-03-22", baskent:"Floransa", harita:"toskana",
   ozet:"Floransa Cumhuriyeti'nden Medici hanedanı eliyle 1 Mayıs 1532'de doğan dükalık; 1569'da Büyük Dükalık'a yükseldi, İtalya birliğinde halkoylamasıyla Sardinya-Piyemonte'ye katıldı.",
   kaynak:"Treccani, Granducato di Toscana (enciclopedia/granducato-di-toscana); DBI 'Alessandro de' Medici' (Giorgio Spini, 1960); DBI 'Machiavelli, Filippo' — «nel 1860 fu annesso, con un plebiscito, al Regno di Sardegna | il 27 apr. 1532 era stato nominato senatore a vita dal duca Alessandro de' Medici»", ic_not:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (🟢 DÜZELTİLDİ (KITA 4'ün bulduğu gün, KITA 1 uyguladı) — eski değer 'toskana' slu) dayanak olamaz, değiştirildi. f gün 1 Mayıs Treccani'de YOK (DBI Alessandro yalnız 'Nel 1532'); DBI F. Machiavelli 27 Nisan 1532'de Alessandro'yu zaten 'duca' anar -> 1 Mayıs ile gerilim, atlas günü teyitsiz. Treccani 'Granducato' 1569'u verir. t: plebisit 11-12 Mart 1860 (Treccani, arama özeti); 22 Mart okunmadı.",
@@ -5729,6 +5735,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"meysur", ad:"Meysûr Krallığı/Sultanlığı (Vodeyar 1610-1761; Haydar Ali / Tipu Sultan 1761-1799)", tur:"sultanlik", bolge:"guney-asya",
+  ad_donem:[{f:"1610-01-01", t:"1760-01-01", ad:"Meysûr Racalığı", kaynak:"TDV İslâm Ansiklopedisi «Meysûr» (https://islamansiklopedisi.org.tr/meysur): sultanlık 1760-1799; 1760'ta Haydar Ali hânedanı kontrolüne aldı"},{f:"1760-01-01", t:"1799-05-04", ad:"Meysûr Sultanlığı", kaynak:"TDV İslâm Ansiklopedisi «Meysûr» (https://islamansiklopedisi.org.tr/meysur): sultanlık 1760-1799; 1760'ta Haydar Ali hânedanı kontrolüne aldı"}],
+  ad_donem_not:"1760 yalnız yıl (BEYANLI).",
   f:"1610-01-01", t:"1799-05-04", baskent:"Seringapatam (Şrirangapatnam)", harita:"meysur",
   ozet:"Haydar Ali'nin Vodeyar hanedanından fiilen devraldığı, oğlu Tipu Sultan döneminde Osmanlı ve Fransa ile ittifak arayan, İngiliz Doğu Hindistan Şirketi'ne karşı dört savaş veren güney Hindistan devleti; Tipu'nun ölümüyle sona erdi. TDV'de ayrıntılı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
@@ -5957,6 +5965,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"meiji-japonya", ad:"Meiji ve Sonrası Japonya İmparatorluğu", tur:"imparatorluk", bolge:"dogu-asya",
+  ad_donem:[{f:"1868-01-03", t:"1947-05-03", ad:"Japonya İmparatorluğu", kaynak:"Ad aynı: künye adındaki «Meiji ve Sonrası» dizin notu etikette yazılmaz."}],
   f:"1868-01-03", t:"1947-05-03", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — 1947 anayasası (OH milestones/1945-1952/japan-reconstruction: 'In 1947 ... new constitution' — YIL verir, gün yok)", baskent:"Tokyo", harita:"meiji-japonya",
   ozet:"Şogunluğun yıkılıp imparatorluk otoritesinin \"restore\" edilmesiyle hızla sanayileşen, Çin ve Rusya'yı yenip büyük güç hâline gelen imparatorluk. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"japonya",
@@ -10559,8 +10568,8 @@ window.DEVLETLER = [
   ] }
 ,
 { id:"bavyera", ad:"Bavyera (Dükalık → Elektörlük → Krallık)", tur:"devlet", bolge:"orta-avrupa", f:"1506-07-08", t:"1918-11-08",
-  ad_donem:[{f:"1506-07-08", t:"1623-02-25", ad:"Bavyera Dükalığı", kaynak:"Deutsche Biographie «Maximilian I.» (https://www.deutsche-biographie.de/sfz70660.html): 25 Şubat 1623 Regensburg (arama özeti)"},{f:"1623-02-25", t:"1806-01-01", ad:"Bavyera Elektörlüğü", kaynak:"Deutsche Biographie «Maximilian I.» (https://www.deutsche-biographie.de/sfz70660.html): 25 Şubat 1623 Regensburg (arama özeti)"},{f:"1806-01-01", ad:"Bavyera Krallığı", kaynak:"Deutsche Biographie «Maximilian I. Joseph» (https://www.deutsche-biographie.de/sfz59371.html): 1806'dan kral (arama özeti); yıl"}],
-  ad_donem_not:"1806 günü okunmadı (yıl başı; BEYANLI).",
+  ad_donem:[{f:"1506-07-08", t:"1623-02-25", ad:"Bavyera Dükalığı", kaynak:"Deutsche Biographie «Maximilian I.» (https://www.deutsche-biographie.de/sfz70660.html): «am 25.2.1623 auf Lebenszeit mit der pfälz. Kurwürde belehnt»"},{f:"1623-02-25", t:"1806-01-01", ad:"Bavyera Elektörlüğü", kaynak:"Deutsche Biographie «Maximilian I.» (https://www.deutsche-biographie.de/sfz70660.html): «am 25.2.1623 auf Lebenszeit mit der pfälz. Kurwürde belehnt»"},{f:"1806-01-01", ad:"Bavyera Krallığı", kaynak:"Deutsche Biographie «Maximilian I. Joseph» (https://www.deutsche-biographie.de/sfz59371.html): «Bayern am 1.1.1806 zum Königreich erklärt wurde»"}],
+  ad_donem_not:"Dilim günleri Deutsche Biographie metninden.",
   baskent:"Münih",
   ozet:"Wittelsbach hanedanının 1506 Primogenitur düzenlemesiyle birleşen Bavyera Dükalığı; 1623'te Maximilian I'e elektörlük verildi, 1 Ocak 1806'da krallık ilan edildi. 1871'de Alman İmparatorluğu'na ayrıcalıklarını koruyarak katıldı; monarşi 7/8 Kasım 1918 gecesi Bavyera Özgür Devleti'nin ilanıyla sona erdi.",
   kaynak:"f: Historisches Lexikon Bayerns (HLB), Gerhard Immler, 'Wittelsbachische Primogeniturordnung (1506)' — «Die Primogeniturordnung vom 8. Juli 1506». Elektörlük: NDB, Dieter Albrecht, 'Maximilian I.' (1990) — «am 25.2.1623 auf Lebenszeit mit der pfälz. Kurwürde belehnt»; ADB (Stieve, 1885) — «zu Regensburg am 25. Februar 1623». Krallık: HLB, Ferdinand Kramer, 'Königswürde (1806)' — «Am 1. Januar 1806 verkündete der bisherige pfalzbayerische Kurfürst Max IV. Joseph…». t: HLB, Bernhard Grau, 'Revolution, 1918/1919' — «in der Nacht vom 7. auf den 8. November … wurde der Freistaat Bayern proklamiert». TDV `bavyera` ÖLÜ (302).",
@@ -10902,6 +10911,7 @@ window.DEVLETLER = [
     { kimlik:"m-029063", odak_yer:["Kiev"], t:"1918-12-14", tur:"son", b:"Hetmanlık çöktü; Skoropadski çekildi, Direktuvar yönetimi devraldı.", kaynak:"Encyclopedia of Ukraine, 'Hetman government'; 'Directory of the Ukrainian National Republic'" }
   ] },
 { id:"epir-despotlugu", ad:"Epir (Yanya) Despotluğu — Tocco dönemi dâhil", tur:"prenslik", bolge:"balkanlar",
+  ad_donem:[{f:"1204-04-13", t:"1449-01-01", ad:"Epir Despotluğu", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
   f:"1204-04-13", t:"1449-01-01", boya_gerekli:true,
   ozet:"IV. Haçlı Seferi sonrası Epir'de kurulan Bizans ardılı despotluk; Sırp, Arnavut ve Tocco yönetimlerinden geçerek 1430'da Yanya'nın Osmanlı'ya teslimiyle sona erdi. Harita rengi verilmedi (Yanya haritada bizans boyasıyla — ayrı iş).",
   kaynak:"TDV, 'Yanya' maddesi — «1204'teki IV. Haçlı Seferi'nden sonra Despot I. Mikael Angelos (Komnenos) ... Yunan Epiros Despotluğu'nu kurdu / Yanya 1430'un Ekim ayında 'Türkler'in Beylerbeyi' Sinan Paşa'ya teslim oldu»", ic_not:"29.12.2026: t 1430-10-09'dan (Yanya'nın düşüşü) 1449'a çekildi: Tocco beyleri Arta'da 1449'a kadar sürdü (Treccani «Arta», yalnız yıl). · DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (TDV `yanya`: '1204'teki IV. Haçlı Seferi'nden sonra Despot I. Mikael Angelos (Ko) dayanak olamaz, değiştirildi. TDV t icin yalniz AY (Ekim 1430) verir, gun yok: 9 Ekim akademik sayfada teyitsiz. f: TDV yalniz 1204 yili; 13 Nisan 1204 gunu Konstantinopolis'in dususudur (TDV haclilar), Epir kurulus gunu degil. Gun hassasiyeti beyanli yaklasiklik.",
@@ -11083,6 +11093,8 @@ window.DEVLETLER = [
     { kimlik:"m-025389", odak_yer:["Haarlem"], t:"1581-07-26", tur:"isyan", b:"Terk Beyannamesi: Genel Devletler II. Felipe'ye bağlılıktan çekildi.", kaynak:"Nationaal Archief 'Plakkaat van Verlatinge 1581' (künye kaynağı) ; https://en.wikipedia.org/wiki/Act_of_Abjuration" }
   ] },
 { id:"batav-cumhuriyeti", ad:"Batav Cumhuriyeti / Holland Krallığı", tur:"cumhuriyet", bolge:"bati-avrupa",
+  ad_donem:[{f:"1795-01-19", t:"1806-01-01", ad:"Batav Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; yıl"},{f:"1806-01-01", t:"1810-07-09", ad:"Hollanda Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; yıl"}],
+  ad_donem_not:"1806 günü okunmadı (BEYANLI).",
   f:"1795-01-19", t:"1810-07-09",
   ozet:"Fransız himayesinde kurulan Batav Cumhuriyeti (1795), Haziran 1806'dan Louis Bonaparte'ın Holland Krallığı; 9 Temmuz 1810'da Fransa'ya ilhak edildi. hollanda künyesi (1581-1923) bu dönemi de taşır; bu künye yalnız kronoloji içindir, harita rengi verilmedi.",
   kaynak:"parlement.com 'Koninkrijk Holland 1806-1810' (Parlementair Documentatie Centrum, Leiden Univ.); Huygens Instituut, Bataafs-Franse tijd (resources.huygens.knaw.nl/bataafsfransetijd/Inleiding/Perioden_karakter) — «op 9 juli 1810 wordt bij het Decreet van Rambouillet Holland ingelijfd bij Frankrijk. | benoemt hij in 1806 zijn broer Lodewijk tot koning.»", ic_not:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (f: Canon van Nederland: 'Op 19 januari 1795 … wordt in patriottisch Amsterdam de) dayanak olamaz, değiştirildi. t 9 Temmuz 1810 (Rambouillet Kararnamesi) parlement.com ile okundu; Huygens 'Juli 1810' der. f 19 Ocak 1795 akademik sayfada OKUNMADI (Huygens yalnız 1795 Fransız istilası; Lahey Antlaşması 16 Mayıs 1795 okundu). Kaynak çelişkisi (19/20 Ocak) aynen kalır.",
@@ -11152,6 +11164,7 @@ window.DEVLETLER = [
     { kimlik:"m-027379", odak_yer:["San Salvador"], t:"1838-05-30", tur:"son", b:"Federal kongre eyaletleri kendi hükûmetlerini kurmakta serbest bırakır", kaynak:"G. Sanz y Tovar, Revista de Política Internacional (CEPC)" }
   ] },
 { id:"yeni-ispanya-ilk-donem", ad:"Yeni İspanya — Genel Valilik Öncesi (Cortés ve Audiencia, 1521-1535)", tur:"gecici-isgal", bolge:"orta-amerika",
+  ad_donem:[{f:"1521-08-13", t:"1535-04-17", ad:"Yeni İspanya", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
   f:"1521-08-13", t:"1535-04-17",
   ozet:"Tenochtitlan'ın düşüşünden genel valiliğin kuruluşuna kadar Yeni İspanya'nın İspanyol idaresi: Cortés'in valiliği (1522 atama) ve 1527'den Birinci Audiencia.",
   kaynak:"Cervantes Virtual, Cronología de Carlos I/V — «Carlos V nombra a Antonio de Mendoza y Pacheco como primer Virrey, gobernador, capitán general de Nueva España»", ic_not:"DUNYA-1102 h22-23: teyit tek kaynak. Önceki kaynak (f: Britannica 'Hernán Cortés': 'its capture was completed on August 13, 1521. … ) dayanak olamaz, değiştirildi. t=1535-04-17 = Mendoza'nın atanma günü (kronoloji girdisi). Fiilî göreve başlama 1535 sonlarında; künye t=atama/kuruluş kararı, fiilî devir ayrı. f=1521-08-13 Tenochtitlan düşüşü bu oturumda alıntılanmadı.",
@@ -14173,6 +14186,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"livonya-tarikati", ad:"Kılıç Kardeşleri / Livonya Tarikatı", tur:"tarikat-devleti", bolge:"dogu-avrupa",
+  ad_donem:[{f:"1202-01-01", t:"1561-11-28", ad:"Livonya Tarikatı", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
   f:"1202-01-01", t:"1561-11-28", baskent:"Riga / Wenden (Cēsis) — merkez bu turda kaynakla ölçülmedi", boya_gerekli:true,
   alinti_f:"I 1202 stiftede han Sværdridderordenen , ved hvis hjælp det meste af Livland i de efterfølgende årtier blev erobret.",
   alinti_t:"LO, kaip ir visa Livonija, nesugebėjo gintis nuo 1558 Livonijos karą pradėjusios Rusijos ir 1561 pasidavė Lietuvos Didžiajai Kunigaikštystei",
@@ -14503,7 +14517,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"saksonya", ad:"Saksonya (Wettin: Meissen Markgraflığı → Elektörlük → Krallık)", tur:"prenslik", bolge:"orta-avrupa",
-  ad_donem:[{f:"1123-01-01", t:"1423-01-06", ad:"Meissen Markgraflığı", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz53021.html): «Am 6.1.1423 belehnte ihn Sigmund» (arama özeti)"},{f:"1423-01-06", t:"1806-12-11", ad:"Saksonya Elektörlüğü", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz53021.html): «Am 6.1.1423 belehnte ihn Sigmund» (arama özeti)"},{f:"1806-12-11", ad:"Saksonya Krallığı", kaynak:"Deutsche Biographie «Friedrich August I.» (https://www.deutsche-biographie.de/sfz56990.html): Posen barışı 11 Aralık 1806, krallık unvanı (arama özeti)"}],
+  ad_donem:[{f:"1123-01-01", t:"1423-01-06", ad:"Meissen Markgraflığı", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz53021.html): «Am 6.1.1423 belehnte ihn Sigmund … mit dem … Kurfürstentum»"},{f:"1423-01-06", t:"1806-12-11", ad:"Saksonya Elektörlüğü", kaynak:"Deutsche Biographie «Friedrich I.» (https://www.deutsche-biographie.de/sfz53021.html): «Am 6.1.1423 belehnte ihn Sigmund … mit dem … Kurfürstentum»"},{f:"1806-12-11", ad:"Saksonya Krallığı", kaynak:"Deutsche Biographie «Friedrich August I.» (https://www.deutsche-biographie.de/sfz56990.html): «Durch den Frieden zu Posen vom 11. Decbr. 1806 … nahm den königlichen Titel an»"}],
   f:"1123-01-01", t:"1918-11-13", baskent:"Meissen → Wittenberg → Dresden", kesinlik:{ f:"yil" },
   ic_not_f:"ONCE1281-AVRUPA2 (18 Ekim 2026): f=1123 YIL hassasiyeti. Sächsische Biografie «Konrad I. von Meißen»: «Nach dem Tod Heinrichs II. von Eilenburg 1123 … gab [Lothar] die Mark Meißen an Konrad»; «In direkter Sohnesfolge regierten die Nachfahren Konrads – mit einer kurzen Unterbrechung 1195 bis 1198 – die Mark Meißen bis 1918» (kesintisiz Wettin soyu). Alternatif 1089 (Heinrich I. von Eilenburg, NDB 1089 / ADB 1088) o kol 1123'te söndüğü için seçilmedi; gün kaynakta yok. Meißen Mark'ının Wettin öncesi geçmişi ölçülmedi. Meissen markgraflığı ile elektörlük AYRI polity değil, aynı Wettin devleti (ardıl künye gerekmez). 1423 elektörlük yılı yalnız özette (P).",
   ic_not_t:"SäBi gün verir (V). 1806 krallık yılı bu turda doğrulanmadı.",
@@ -14543,8 +14557,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"hannover", ad:"Hannover (Elektörlük → Krallık, Welf)", tur:"prenslik", bolge:"orta-avrupa",
-  ad_donem:[{f:"1692-03-22", t:"1814-10-12", ad:"Hannover Elektörlüğü", kaynak:"Deutsche Biographie «Georg IV.» (https://www.deutsche-biographie.de/sfz49226.html): «Rangerhöhung zum Königreich im Oktober 1814»"},{f:"1814-10-12", ad:"Hannover Krallığı", kaynak:"Deutsche Biographie «Georg IV.» (https://www.deutsche-biographie.de/sfz49226.html): «Rangerhöhung zum Königreich im Oktober 1814»"}],
-  ad_donem_not:"Gün (12 Ekim) künye kronolojisinden; Deutsche Biographie ay verir (BEYANLI).",
+  ad_donem:[{f:"1692-03-22", t:"1814-10-01", ad:"Hannover Elektörlüğü", kaynak:"Deutsche Biographie «Georg IV.» (https://www.deutsche-biographie.de/sfz49226.html): «Rangerhöhung zum Königreich im Oktober 1814»"},{f:"1814-10-01", ad:"Hannover Krallığı", kaynak:"Deutsche Biographie «Georg IV.» (https://www.deutsche-biographie.de/sfz49226.html): «Rangerhöhung zum Königreich im Oktober 1814»"}],
+  ad_donem_not:"Deutsche Biographie yalnız ay verir (Ekim 1814): ayın başı, BEYANLI.",
   f:"1692-03-22", t:"1866-10-01", baskent:"Hannover",
   ic_not_f:"NDB gün verir: Kurtraktat imzası. Kurkolleg'e kabul 1708 (yalnız özet).",
   ic_not_t:"DHM gün verir: Prusya'ya fiilî katılış. İlhak yasası 20 Eylül 1866 yalnız niedersachsen.de özetinde (P) — ÇELİŞKİ değil, iki ayrı adım; açılan kaynağın günü esas alındı. KARAR VERİLDİ (hakemli, MACAIR 9 ARALIK 2026): t 1866-10-03 (IEG-Mainz HGISG Besitzergreifungspatent + Preußische Gesetz-Sammlung; LeMO 1.10.1866 karşıt); TAŞIMA BEKLİYOR (yerlesimler_avrupa.js:436 s: kırılması + gömülü madde birlikte, MAC koşu penceresi, Emre sabah kararı; Macaristan 1526 ile aynı paket). Künye t ve s: ŞİMDİ DEĞİŞMEDİ. (Künyede ayrı ic_not alanı yok; not ic_not_t'ye eklendi.)",
@@ -16683,7 +16697,9 @@ window.DEVLETLER = [
     { kimlik:"m-031896", odak_yer:["Vukovar"], t:"1997-04-13", tur:"siyaset", b:"UNTAES gözetiminde bölgede Hırvat yerel ve ilçe meclisi seçimleri yapıldı.", kaynak:"https://peacekeeping.un.org/mission/past/untaes_b.htm" },
     { kimlik:"m-031923", odak_yer:["Vukovar"], t:"1998-01-15", tur:"son", b:"UNTAES görevi sona erdi; bölge Hırvatistan'a barışçıl devredildi.", kaynak:"https://peacekeeping.un.org/mission/past/untaes.htm", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: k1 (peacekeeping.un.org UNTAES) + S/RES/1145 (1997) metni: UNTAES'in 15 Ocak 1998'de sona ereceği/sonlandığı ve S/RES/1079 (15 Kasım 1996) ile öngörüldüğü (okundu). Teyit edilen olay: UNTAES görev sonu (15 Ocak 1998); Hırvatistan egemenliğinin fiilen tam devri aynı gün. [k2: BM Güvenlik Konseyi, S/RES/1145 (1997), 3843. oturum, 19 Aralık 1997, par. 1 \"Notes the termination of UNTAES on 15 January 1998\", https://documents.un.org (S/RES/1145(1997))]" }
   ] },
-{ id:"bosna-hersek", ad:"Bosna-Hersek Cumhuriyeti / Bosna-Hersek", tur:"cumhuriyet", bolge:"balkanlar", f:"1992-03-03", baskent:"Saraybosna", ozet:"29 Şubat-1 Mart 1992 referandumu, AT'nin 6 Nisan 1992'de tanıması; Dayton (1995) ile iki entite. f = bağımsızlık bildirisi günü.", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic (AT tanıması 6 Nis 1992 ve referandum teyitli) ; 3 Mart bildiri günü bu turda KAYNAKLA TEYİT EDİLEMEDİ — kaynakla kesin olan 1992-03-01 (referandum) ve 1992-04-06 (tanınma)", kronoloji:[
+{ id:"bosna-hersek",
+  ad_donem:[{f:"1992-03-03", ad:"Bosna-Hersek", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
+  ad:"Bosna-Hersek Cumhuriyeti / Bosna-Hersek", tur:"cumhuriyet", bolge:"balkanlar", f:"1992-03-03", baskent:"Saraybosna", ozet:"29 Şubat-1 Mart 1992 referandumu, AT'nin 6 Nisan 1992'de tanıması; Dayton (1995) ile iki entite. f = bağımsızlık bildirisi günü.", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic (AT tanıması 6 Nis 1992 ve referandum teyitli) ; 3 Mart bildiri günü bu turda KAYNAKLA TEYİT EDİLEMEDİ — kaynakla kesin olan 1992-03-01 (referandum) ve 1992-04-06 (tanınma)", kronoloji:[
     { kimlik:"m-031628", odak_yer:["Saraybosna"], t:"1992-03-01", tur:"siyaset", b:"Bağımsızlık referandumu (29 Şubat-1 Mart; Sırplar boykot etti)", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic" },
     { kimlik:"m-031644", odak_yer:["Saraybosna"], t:"1992-04-06", tur:"siyaset", b:"Avrupa Topluluğu Bosna-Hersek'in bağımsızlığını tanıdı (AT tanıması; ABD tanıması 7 Nisan, ayrı olay)", kaynak:"https://casebook.icrc.org/case-study/icty-prosecutor-v-radovan-karadzic", ic_not:"GÜN TARİHLENEN OLAY: Avrupa Topluluğu'nun tanıma kararı/bildirisi (6 Nisan 1992, ICTY Karadžić belgesi). ABD'nin tanıması 7 Nisan 1992'dir (history.state.gov + Hansard 1994, okundu): ayrı olay, ayrı gün; atlas günü AT tanımasıdır. Çelişki: CELISKI-DEFTERI Ç-GUN-12." },
     { kimlik:"m-031849", odak_yer:["Saraybosna"], t:"1995-11-21", tur:"antlasma", b:"Dayton Antlaşması Wright-Patterson üssünde paraflandı", kaynak:"https://hrlibrary.umn.edu/peace/docs/daytonconclude.html" },
