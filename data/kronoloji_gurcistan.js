@@ -129,6 +129,7 @@ window.KRONOLOJI_GURCISTAN = [
 { kimlik:"m-010200","toprak":true,  odak_yer:["Tiflis","Kutaisi","Telavi"], t:"1490-01-01", b:"Krallığın Kartli, Kaheti ve İmereti'ye bölünmesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","bolunme","konu-siyasi"],
   yer_id:"", kapsam_genis:true,
+  ic_not_t:"#631: 1490 — M. Kapanadze, გაერთიანების ტენდენციები XVI-XVII სს. საქართველოში (Kutaisi 2005) s.3 · N. Megeneishvili, The Kartvelologist 28 (2019-2020) s.4 — krallığın bölünmesi 1490'da tanındı (antlaşmalar 1491-1492). Kakheti için 1466/1468 (Toumanoff, Columbia) anlatıları ayrı bir fiilî ayrılıktır; İmereti için ikinci kaynak bulunamadı.",
   d:"I. Alexandre'ın (1412-1442) ölümünden sonraki veraset kavgaları krallığı üçe böldü: Kartli, Kaheti ve İmereti. TDV bölünmeyi kesin bir güne bağlamıyor, genel olarak Alexandre sonrası dönemi işaret ediyor; 1490 standart akademik tarihyazımının kabul ettiği kesinleşme tarihidir.",
   kaynak:"gurcistan (TDV — 'Fakat daha sonra Gürcistan üç krallığa [Kartliya, Kahetya, İmeretiya] ve beş beyliğe ayrıldı') + devletler.js gurcistan/imereti künyeleri" },
 
