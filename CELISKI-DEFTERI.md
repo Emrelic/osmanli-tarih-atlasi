@@ -1819,3 +1819,10 @@ Enciclopedia Italiana «Filippopoli»: 1208-1235 Latin, 1235'ten Bulgar, 1261 do
 
 Ünal 2025 s.739: 21 Ramazân 638 / 5 Nisan 1241. Paydaş-Narin 2022 s.48: 6 Nisan 1241. Gül, Belleten 257 (2006): 1240. Hicrî günü veren Ünal'ın günü yazıldı (Harran, Rakka, Akçakale, Suruç; ALT SINIR).
 - [ ] C-KASA-ANI (29.12.2026): Ani'nin Curmagun kuvvetlerince alınışı 1236 (Büyükçınar 2018, Mxit'ar Ayrivanetsi'ye dayanarak, dergipark 614787) · 1239 (Özmenli 2021, Dashdondog 2011 s.58'e dayanarak, dergipark 1984658). Atlas: 1239 (hakem araştırması yapılmadı).
+## Ç-RUSYA-IMPARATOR-1721 — unvan günü: 20 ↔ 22 Ekim 1721 (Jülyen) (ülke adı 2912) — 22 Ekim
+
+Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi · S. Dixon, The Modernisation of Russia 1676-1825 (Cambridge UP): Imperator unvanı 22 Ekim şükran ayininde. Atlas 22 Ekim = 2 Kasım Gregoryen. Üçüncü akademik kaynak günüyle okunmadı.
+
+## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
+
+Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.

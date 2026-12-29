@@ -4,7 +4,7 @@ ispanya	İspanya	1479-01-19	2000-12-31	522	291	151887	boya	ispanya 1479..; ispan
 fransa	Fransa	1281-01-01	1793-08-23	513	152	77921	boya	fransa 0987..1792		ADAY	UZUN	gecerli	
 abd	Amerika Birleşik Devletleri	1776-07-04	2000-12-31	224	279	62633	kunye	abd 1776..; puerto-riko 1899..; amerikan-samoasi 1900..; amerikan-filipinleri 1901..1935; filipin-commonwealth 1935..1946; pasifik-adalari-vesayet-toprak 1947..1994		ADAY	COK_CAG,UZUN	gecerli	
 avusturya	Habsburg Avusturya	1282-12-27	1804-08-11	522	110	57378	kunye	habsburg 1282..1918	evet	ADAY	UZUN	duzeltildi	1804, 1867; 1918-19 parantez kalktı
-venedik	Venedik	1281-01-01	1797-10-17	517	111	57364	boya	venedik 0697..1797; euboea-negroponte 1204..1470		ADAY	UZUN	gecerli	
+venedik	Venedik	1281-01-01	1797-10-17	517	111	57364	boya	venedik 0697..1797; euboea-negroponte 1204..1470	evet	ADAY	UZUN	gecerli	
 habesistan	Habeşistan İmparatorluğu	1281-01-01	1974-09-12	694	81	56189	kunye	habesistan 1270..1974	evet	ADAY	COK_CAG,UZUN	gecerli	dönemli adı zaten vardı
 safevi	Safevî İran	1501-07-01	1736-03-08	235	238	55856	boya	safevi 1501..1736		ADAY	UZUN	gecerli	
 portekiz	Portekiz	1281-01-01	2000-12-31	720	69	49680	boya	portekiz 1097..; portekiz-mozambik 1505..1975; portekiz-hindistani-goa 1505..1961; portekiz-angola 1575..1975; portekiz-timor 1702..1975; portekiz-gine 1879..1974; makao-portekiz 1887..1999; portekiz-cumhuriyet 1910..1926		ADAY	UZUN	gecerli	
@@ -26,7 +26,6 @@ delhi-sultanligi	Delhi Sultanlığı	1281-01-01	1526-04-21	245	80	19624	kunye	de
 brezilya-cumhuriyeti	Brezilya Cumhuriyeti	1889-11-15	2000-12-31	111	173	19225	boya	brezilya-cumhuriyeti 1889..		ADAY	COK_CAG	gecerli	
 fas	Fas	1591-03-13	2000-12-31	410	45	18441	boya	fas 1549..; fas-fransiz-himayesi 1912..1956; fas-krallik 1956..		ADAY	UZUN	gecerli	
 hafsi	Hafsîler	1281-01-01	1574-09-12	294	62	18209	kunye	hafsi 1228..1574		ADAY	UZUN	duzeltildi	parantez kalktı
-cin-cumhuriyeti	Çin Cumhuriyeti	1911-10-10	2000-12-31	89	178	15883	kunye	cin-cumhuriyeti 1911..		ADAY	COK_CAG	kaynak-bulunamadi	10.10.1911'de başlıyor, cumhuriyet ilanı 1912: okunmadı
 lehistan	Lehistan-Litvanya	1569-07-01	1795-10-24	226	66	14937	boya	lehistan 1569..1795		ADAY	UZUN	gecerli	
 litvanya-buyuk-dukalik	Litvanya Büyük Dukalığı	1281-01-01	1569-07-01	288	50	14425	boya	litvanya-buyuk-dukalik 1236..1569		ADAY	COK_CAG,UZUN	gecerli	
 bati-col-aborijin	Batı Çölü Aborijin Toplulukları	1281-01-01	2000-12-31	720	20	14400	kunye+boya	bati-col-aborijin 1281..1901		ADAY	OMUR_DISI:100y,BITIS_SONRASI:1901,UZUN	gecerli	künye ömrü (1901) ile harita dönemi uyuşmuyor
@@ -35,12 +34,10 @@ portekiz-brezilyasi	Portekiz Brezilyası	1549-01-01	1822-09-07	274	52	14231	kuny
 racput	Racput Devletleri	1281-01-01	1948-04-18	667	21	14013	boya	racput 1000..1947		ADAY	UZUN	gecerli	
 portekiz-angola	Portekiz Angolası	1575-01-01	1975-11-11	401	33	13228	kunye	portekiz-angola 1575..1975		ADAY	UZUN	gecerli	
 merini	Merînîler	1281-01-01	1549-01-31	268	48	12868	boya	merini 1196..1549		ADAY	UZUN	duzeltildi	parantez kalktı
-joseon	Joseon Hanedanı	1392-08-05	1910-08-29	518	23	11915	kunye	joseon 1392..1910		ADAY	UZUN	kaynak-bulunamadi	1897-1910 Kore İmparatorluğu: okunmadı
 kanem-bornu	Kanem-Bornu İmparatorluğu	1281-01-01	1902-01-01	621	18	11178	kunye	kanem-bornu 0800..1905		ADAY	COK_CAG,UZUN	gecerli	
 kuzey-yuan	Kuzey Yuan	1368-09-14	1691-05-30	323	34	10972	kunye	kuzey-yuan 1368..1691		ADAY	UZUN	duzeltildi	parantez kalktı
 dene	Dene	1281-01-01	1899-06-21	618	17	10514	kunye	dene 1281..1899		ADAY	UZUN	duzeltildi	parantez kalktı
 umman	Umman	1624-01-01	2000-12-31	377	27	10179	boya	umman 1624..		ADAY	UZUN	gecerli	
-nepal	Nepal Krallığı	1281-01-01	2000-12-31	720	14	10080	boya	nepal 1000..		ADAY	UZUN	kaynak-bulunamadi	1768 öncesi Malla krallıkları: okunmadı
 malay-sultanliklari	Malay Sultanlıkları	1281-01-01	1909-03-10	628	16	10051	boya	malay-sultanliklari 1281..1909		ADAY	UZUN	gecerli	
 cenova	Cenova Cumhuriyeti	1281-01-01	1797-06-14	516	19	9813	kunye	cenova 1099..1797		ADAY	COK_CAG,UZUN	gecerli	
 zeyyani	Zeyyânîler	1281-01-01	1552-01-01	271	36	9756	kunye	zeyyani 1235..1553		ADAY	UZUN	duzeltildi	parantez kalktı
@@ -237,7 +234,6 @@ kaffa	Kaffa Krallığı	1390-01-01	1897-10-01	508	2	1015	kunye+boya	kaffa-kralli
 cad	Çad Cumhuriyeti	1960-08-11	2000-12-31	40	25	1010	kunye	cad 1960..		ADAY	COK_CAG		
 alutiiq	Alutiiq	1281-01-01	1784-08-14	504	2	1007	kunye	alutiiq 1281..1784		ADAY	UZUN		
 banjar-sultanligi	Bancar Sultanlığı	1526-01-01	1860-06-11	334	3	1003	boya	banjar-sultanligi 1526..1860		ADAY	UZUN		
-agadez-sultanligi	Agadez Sultanlığı — Tuareg	1405-01-01	1906-01-01	501	2	1002	kunye	agadez-sultanligi 1405..1906		ADAY	UZUN		
 monako	Monako Prensliği	1297-01-08	1793-01-03	496	2	992	kunye	monako 1297..		ADAY	UZUN		
 kuba-cumhuriyeti	Küba Cumhuriyeti	1902-05-20	2000-12-31	99	10	986	kunye	kuba-cumhuriyeti 1902..		ADAY	COK_CAG		
 dogu-sumatra-sultanliklari	Doğu Sumatra Sultanlıkları	1615-01-01	1858-01-01	243	4	972	kunye	dogu-sumatra-sultanliklari 1615..1858		ADAY	UZUN		
@@ -245,7 +241,6 @@ kalikut	Kalikut Zamorinliği	1281-01-01	1766-01-01	485	2	970	kunye	kalikut 1100.
 ovambo	Ovambo Krallıkları	1600-01-01	1917-02-06	317	3	951	kunye	ovambo 1600..1917		ADAY	UZUN		
 seylan-sinhala	Seylan Sinhala krallıkları	1281-01-01	1518-09-01	238	4	951	boya	seylan-sinhala 1070..1518		ADAY	UZUN		
 parma	Parma Dukalığı	1545-08-16	1860-03-18	315	3	944	boya	parma 1545..1860		ADAY	UZUN		
-kalacuri-ratnapura	Kalachuri Hanedanı — Ratnapura	1281-01-01	1750-01-01	469	2	938	kunye	kalacuri-ratnapura 1079..1750		ADAY	UZUN		
 sulu-sultanligi	Sulu Sultanlığı	1450-01-01	1915-03-22	465	2	930	kunye	sulu-sultanligi 1450..1915		ADAY	UZUN		
 hurmuz-sultanligi	Hürmüz Sultanlığı	1281-01-01	1510-12-02	230	4	920	kunye	hurmuz-sultanligi 1281..1515		ADAY	UZUN		
 mecklenburg-dukaligi	Mecklenburg Dükalığı	1358-12-01	1815-01-01	456	2	912	kunye	mecklenburg-dukaligi 1348..1815		ADAY	UZUN		
@@ -313,7 +308,6 @@ manica	Manica Krallığı	1281-01-01	1891-01-01	610	1	610	kunye	manica 1281..189
 lakota	Lakota	1281-01-01	1890-12-29	610	1	610	kunye	lakota 1281..1890		ADAY	UZUN		
 nauru-kabileleri	Nauru On İki Aşireti	1281-01-01	1888-10-01	608	1	608	kunye	nauru-kabileleri 1281..1888		ADAY	UZUN		
 rapa-nui	Rapa Nui Soyları	1281-01-01	1888-09-09	608	1	608	kunye	rapa-nui 1200..1888		ADAY	UZUN		
-rarotonga	Rarotonga ve Cook Adaları Şeflikleri/Krallığı	1281-01-01	1888-01-01	607	1	607	kunye	rarotonga 1250..1888		ADAY	COK_CAG,UZUN		
 orta-afrika-cumhuriyeti	Orta Afrika Cumhuriyeti	1960-08-13	2000-12-31	40	15	606	kunye	orta-afrika-cumhuriyeti 1960..		ADAY	COK_CAG		
 marshall-irojlari	Marshall Adaları İroj Toplulukları	1281-01-01	1885-10-15	605	1	605	boya	marshall-irojlari 1281..1885		ADAY	UZUN		
 luksemburg-hollanda-birligi	Lüksemburg Büyük Dükalığı	1815-06-09	1890-11-23	75	8	604	kunye	luksemburg-hollanda-birligi 1815..1890		ADAY	COK_CAG		
@@ -380,7 +374,6 @@ natchez	Natchez	1281-01-01	1731-01-01	450	1	450	boya	natchez 1250..1731		ADAY	UZ
 kilva-sultanligi	Kilve Sultanlığı	1281-01-01	1505-01-01	224	2	448	kunye	kilva-sultanligi 0975..1505		ADAY	UZUN		
 karagve	Karagve Krallığı	1450-01-01	1890-07-01	440	1	440	kunye	karagve 1450..1890		ADAY	UZUN		
 oyo-imparatorlugu	Oyo İmparatorluğu	1400-01-01	1836-01-01	436	1	436	kunye	oyo-imparatorlugu 1400..1836		ADAY	COK_CAG,UZUN		
-koch-bihar	Koch Krallığı / Koch Bihar	1515-01-01	1949-01-01	434	1	434	kunye	koch-bihar 1515..1949		ADAY	COK_CAG,UZUN		
 orange-prensligi	Orange Prensliği	1281-01-01	1713-04-11	432	1	432	kunye	orange-prensligi 1163..1713		ADAY	UZUN		
 lucca-cumhuriyeti	Lucca Cumhuriyeti	1369-01-01	1799-01-01	430	1	430	kunye	lucca-cumhuriyeti 1162..1799		ADAY	COK_CAG,UZUN		
 montferrat-markizligi	Montferrat Markizliği	1281-01-01	1708-01-01	427	1	427	kunye	montferrat-markizligi 1000..1708		ADAY	UZUN		
@@ -436,7 +429,6 @@ slovenya	Slovenya Cumhuriyeti	1991-06-25	2000-12-31	10	26	248	kunye	slovenya 199
 mazovya-dukaligi	Mazovya Dükalığı	1281-01-01	1526-03-10	245	1	245	kunye	mazovya-dukaligi 1138..1526		ADAY	UZUN		
 mutapa	Mutapa İmparatorluğu	1450-01-01	1695-01-01	245	1	245	boya	mutapa 1450..1695		ADAY	COK_CAG,UZUN		
 tututepec-krallik	Tututepec Krallığı	1281-01-01	1522-01-01	241	1	241	boya	tututepec-krallik 1281..1522		ADAY	UZUN		
-tilantongo-mixtek	Mixtek Krallıkları / Tilantongo	1281-01-01	1521-01-01	240	1	240	kunye	tilantongo-mixtek 0950..1521		ADAY	COK_CAG,UZUN		
 kolhapur	Kolhapur Devleti	1710-01-01	1949-03-01	239	1	239	kunye	kolhapur 1710..1949		ADAY	UZUN		
 lahic-sultanligi	Abdâlî Sultanlığı	1729-01-01	1967-11-30	239	1	239	kunye	lahic-sultanligi 1729..1967		ADAY	UZUN		
 burundi	Burundi Krallığı	1680-01-01	1916-06-06	236	1	236	kunye	burundi 1680..1916		ADAY	UZUN		
@@ -510,7 +502,6 @@ nauru-cumhuriyeti	Nauru Cumhuriyeti	1968-01-31	2000-12-31	33	1	33	kunye	nauru-cu
 salo-cumhuriyeti	İtalyan Sosyal Cumhuriyeti	1943-09-23	1945-04-28	2	20	32	kunye	salo-cumhuriyeti 1943..1945		ADAY	COK_CAG		
 zakafkasya-sfsc	Zakafkasya Sosyalist Federatif Sovyet Cumhuriyeti	1922-03-12	1936-12-05	15	2	29	kunye	zakafkasya-sfsc 1922..1936		ADAY	COK_CAG		
 buhara-halk-cumhuriyeti	Buhara Halk Sovyet Cumhuriyeti	1920-10-08	1924-10-27	4	7	28	kunye	buhara-halk-cumhuriyeti 1920..1924		ADAY	COK_CAG		
-toskana	Floransa / Toskana	1801-01-01	1807-12-10	7	4	28	boya	toskana 1532..1860	evet	ADAY	COK_CAG		
 sao-tome-ve-principe	São Tomé ve Príncipe Cumhuriyeti	1975-07-12	2000-12-31	25	1	25	kunye	sao-tome-ve-principe 1975..		ADAY	COK_CAG		
 azerbaycan-demokratik-cumhuriyeti	Azerbaycan Demokratik Cumhuriyeti	1918-05-28	1920-04-27	2	13	25	kunye	azerbaycan-demokratik-cumhuriyeti 1918..1920		ADAY	COK_CAG		
 seyseller	Seyşeller Cumhuriyeti	1976-06-29	2000-12-31	25	1	25	kunye	seyseller 1976..		ADAY	COK_CAG		
@@ -523,7 +514,6 @@ piza-ikinci-cumhuriyet	Pisa İkinci Cumhuriyeti	1494-11-09	1509-06-08	15	1	15	bo
 marshall-adalari	Marshall Adalari Cumhuriyeti	1986-10-21	2000-12-31	14	1	14	kunye	marshall-adalari 1986..		ADAY	COK_CAG		
 biafra	Biafra Cumhuriyeti	1967-05-30	1970-01-15	3	5	13	kunye	biafra 1967..1970		ADAY	COK_CAG		
 bosna-sirp-cumhuriyeti	Sırp Cumhuriyeti	1992-01-09	1995-12-14	4	3	12	kunye	bosna-sirp-cumhuriyeti 1992..1995		ADAY	COK_CAG		
-gwynedd	Gwynedd Krallığı / Galler Prensliği	1281-01-01	1283-10-03	3	3	8	kunye	gwynedd 1000..1283		ADAY	COK_CAG		
 ligurya-cumhuriyeti	Ligurya Cumhuriyeti	1797-06-14	1805-06-04	8	1	8	boya+kunye	ligurya-cumhuriyeti 1797..1805		ADAY	COK_CAG		
 rif-cumhuriyeti	Rif Cumhuriyeti	1924-11-15	1926-05-25	2	5	8	kunye	rif-cumhuriyeti 1921..1926		ADAY	COK_CAG		
 guney-rusya-beyaz	Güney Rusya Silahlı Kuvvetleri ve Hükûmeti	1919-06-25	1920-02-01	1	11	7	kunye	guney-rusya-beyaz 1919..1920		ADAY	COK_CAG		
@@ -540,7 +530,6 @@ moldova-demokratik-cum	Moldova Demokratik Cumhuriyeti	1917-12-15	1918-04-09	0	10
 cin-sovyet-cumhuriyeti	Çin Sovyet Cumhuriyeti	1931-11-07	1934-10-10	3	1	3	kunye	cin-sovyet-cumhuriyeti 1931..1937		ADAY	COK_CAG		
 formosa-cumhuriyeti	Formosa Cumhuriyeti	1895-05-23	1895-10-21	0	4	2	kunye	formosa-cumhuriyeti 1895..1895		ADAY	COK_CAG		
 orta-litvanya	Orta Litvanya Cumhuriyeti	1920-10-12	1922-03-24	1	1	1	kunye	orta-litvanya 1920..1922		ADAY	COK_CAG		
-venedik-1848	San Marco Cumhuriyeti 1848	1848-03-22	1849-08-22	1	1	1	kunye	venedik-1848 1848..1849		ADAY	COK_CAG		
 yugoslavya	Slovenler, Hırvatlar ve Sırplar Devleti	1918-10-29	1918-12-01	0	15	1	kunye	shs-devleti 1918..1918	evet	ADAY	COK_CAG		
 bati-ukrayna-halk-cumhuriyeti	Batı Ukrayna Halk Cumhuriyeti	1918-11-12	1919-07-01	1	2	1	kunye	bati-ukrayna-halk-cumhuriyeti 1918..1919		ADAY	COK_CAG		
 ukrayna-halk-cumhuriyeti	Ukrayna Halk Cumhuriyeti	1920-05-06	1920-06-12	0	9	1	kunye	ukrayna-halk-cumhuriyeti 1917..1920		ADAY	COK_CAG		
@@ -566,11 +555,11 @@ misir-kralligi	Mısır Cumhuriyeti	1953-06-18	1958-02-22	5	0	0	kunye	misir-cumhu
 misir-kralligi	Mısır Arap Cumhuriyeti	1971-09-11	2000-12-31	29	0	0	kunye	misir-arap-cumhuriyeti 1971..	evet	ADAY	COK_CAG		
 tbmm-turkiye	Türkiye Cumhuriyeti	1923-10-29	2000-12-31	77	0	0	kunye	turkiye-cumhuriyeti 1923..		ADAY	COK_CAG		
 salzburg-baspiskoposlugu	Salzburg Prens-Başpiskoposluğu	1281-01-01	1803-02-25	522	0	0	kunye	salzburg-prens-basepiskoposlugu 1000..1803		ADAY	UZUN		
-rusya	Rusya İmparatorluğu	1721-10-31	1917-03-15	195	584	114095	ad_donem	rusya 1547..1917; uryanhay-himayesi 1914..1921	evet		COK_CAG	duzeltildi	Rus Çarlığı 1547 / Rusya İmparatorluğu 1721
+rusya	Rusya İmparatorluğu	1721-11-02	1917-03-15	195	584	114092	ad_donem	rusya 1547..1917; uryanhay-himayesi 1914..1921	evet		COK_CAG	duzeltildi	Rus Çarlığı 1547 / Rusya İmparatorluğu 1721
 almanya	Kutsal Roma-Cermen İmparatorluğu	1281-01-01	1806-08-06	526	104	54661	ad_donem	almanya 0962..1945; nurnberg-imparatorluk-sehri 1219..1806; augsburg-imparatorluk-sehri 1276..1806; mainz-elektorlugu 1356..1803; koeln-elektorlugu 1356..1801	evet		COK_CAG,UZUN	duzeltildi	Kutsal Roma-Cermen
 fransa-cumhuriyet	Fransa Cumhuriyeti	1870-09-04	2000-12-31	130	363	47308	ad_donem	fransa-cumhuriyet 1792..; cezayir-fransiz 1830..1962; fransiz-bati-afrika 1895..1959; fransiz-ekvator-afrikasi 1910..1958; fransiz-kamerun-mandasi 1922..1960	evet		COK_CAG	gecerli	dönemli adı zaten vardı
 qing-hanedani	Qing Hanedanı	1636-05-14	1912-08-20	276	166	45860	ad_donem+boya	qing-hanedani 1616..1912; qing-halha-aymaklari 1691..1911	evet		UZUN	duzeltildi	1636 öncesi Geç Jin
-rusya	Rus Çarlığı	1547-01-16	1721-10-31	175	251	43872	ad_donem	rusya 1547..1917	evet			duzeltildi	Rus Çarlığı 1547 / Rusya İmparatorluğu 1721
+rusya	Rus Çarlığı	1547-01-16	1721-11-02	175	251	43874	ad_donem	rusya 1547..1917	evet			duzeltildi	Rus Çarlığı 1547 / Rusya İmparatorluğu 1721
 altinorda	Altın Orda	1281-01-01	1502-01-01	221	182	40221	ad_donem	altinorda 1242..1502	evet		UZUN	duzeltildi	
 sovyet-rusya	Sovyetler Birliği	1922-12-30	1991-12-26	69	582	40152	ad_donem	sovyet-rusya 1917..1991	evet		COK_CAG	gecerli	dönemli adı zaten vardı
 bizans	Bizans	1281-01-01	1453-05-29	172	209	36032	boya	bizans 0330..1453					
@@ -586,10 +575,12 @@ akkoyunlu	Akkoyunlular	1401-01-01	1508-01-01	107	182	19474	boya	akkoyunlu 1340..
 meksika	Meksika	1821-09-27	2000-12-31	179	104	18643	boya	meksika 1821..					
 moskova	Moskova Büyük Knezliği	1328-01-01	1547-01-16	219	80	17523	ad_donem	moskova 1283..1547	evet		COK_CAG,UZUN	duzeltildi	1328 büyük knezlik
 ilhanli	İlhanlı Devleti	1281-01-01	1353-01-01	72	241	17352	kunye	ilhanli 1256..1353					
+cin-cumhuriyeti	Çin Cumhuriyeti	1912-01-01	2000-12-31	89	178	15842	ad_donem	cin-cumhuriyeti 1911..	evet		COK_CAG	duzeltildi	1912-01-01 öncesi «Çin» (Encyclopedia.com)
 avustralya	Avustralya Milletler Topluluğu	1901-01-01	2000-12-31	100	150	15000	kunye	avustralya 1901..; nauru-vesayeti 1947..1968; papua-yeni-gine-avustralya 1949..1975					
 italya	İtalya	1861-02-13	1947-09-15	87	162	14027	boya	italya 1861..1946; oniki-ada-italyan 1912..1947; italyan-dogu-afrikasi 1936..1941; italya-cumhuriyeti 1946..					
 ingiliz-kuzey-amerika	İngiliz Kuzey Amerikası	1763-02-10	1873-07-01	110	125	13798	boya	ingiliz-kuzey-amerika 1763..1923					
 adal	Harar Emirliği	1520-01-01	1887-01-06	367	36	13213	ad_donem	adal 1415..1887	evet		UZUN	duzeltildi	
+joseon	Joseon Hanedanı	1392-08-05	1897-10-12	505	23	11619	ad_donem	joseon 1392..1910	evet		UZUN	duzeltildi	1897-10-12 Kore İmparatorluğu (IJKH)
 iran	İran	1925-10-31	2000-12-31	75	138	10373	boya	iran 1925..					
 afsar	Afşâr Devleti	1736-03-08	1796-01-01	60	162	9690	boya	afsar 1736..1796					
 yuan-hanedani	Yuan Hanedanı	1281-01-01	1368-09-14	88	109	9559	kunye	yuan-hanedani 1260..1368					
@@ -634,6 +625,7 @@ norvec	Norveç	1905-06-07	2000-12-31	96	36	3440	boya	norvec 1905..
 livonya-tarikati	Livonya Tarikatı	1281-01-01	1561-11-28	281	12	3371	ad_donem	livonya-tarikati 1202..1561	evet		UZUN	duzeltildi	
 savoya	Savoya Dükalığı	1416-01-01	1720-08-02	305	11	3350	ad_donem	savoya 1032..1720	evet		UZUN	duzeltildi	1416
 behmeni	Behmenî Sultanlığı	1347-08-03	1512-01-01	164	20	3288	kunye	behmeni 1347..1527					
+nepal	Nepal Krallığı	1769-01-01	2000-12-31	232	14	3248	ad_donem	nepal 1000..	evet		UZUN	duzeltildi	1769 öncesi «Nepal» (Treccani DdS)
 dulkadir	Dulkadiroğulları	1337-01-01	1515-06-13	178	18	3212	kunye	dulkadir 1337..1522					
 bicapur	Âdilşâhî Sultanlığı	1489-01-01	1687-09-21	199	16	3180	kunye+boya	bicapur 1489..1686					
 rodos-sovalyeleri	Rodos Şövalyeleri	1310-08-15	1523-01-01	212	14	2973	ad_donem	rodos-sovalyeleri 1310..1798	evet		UZUN	duzeltildi	Rodos / Malta Şövalyeleri
@@ -717,6 +709,7 @@ baden	Baden Markgraflığı	1281-01-01	1803-01-01	522	2	1044	ad_donem	baden 1112
 sammar	Şammar	1835-01-01	1921-11-02	87	12	1042	boya	sammar 1835..1921					
 napoli	İki Sicilya Krallığı	1816-12-08	1861-02-13	44	23	1016	ad_donem	napoli 1282..1861	evet			duzeltildi	1816
 sibir-hanligi	Sibir Hanlığı	1430-01-01	1598-08-20	169	6	1012	kunye	sibir-hanligi 1430..1598					
+agadez-sultanligi	Agadez Sultanlığı	1405-01-01	1906-01-01	501	2	1002	ad_donem	agadez-sultanligi 1405..1906	evet		UZUN		
 suud-ikinci	II. Suûdî Devleti	1824-06-01	1891-01-24	67	15	1000	kunye	suud-ikinci 1824..1891					
 bemba	Bemba Krallığı	1700-01-01	1899-01-01	199	5	995	kunye	bemba 1700..1899					
 luksemburg	Lüksemburg	1890-11-23	2000-12-31	110	9	991	boya	luksemburg 1890..					
@@ -724,7 +717,8 @@ sardinya	Sardinya-Piyemonte Krallığı	1720-08-02	1861-03-17	141	7	984	kunye	sa
 arjantin-cumhuriyeti	Arjantin	1826-01-01	1862-01-01	36	27	972	ad_donem	arjantin-cumhuriyeti 1810..	evet			duzeltildi	1816, 1862
 kamakura	Kamakura Şogunluğu	1281-01-01	1333-07-04	53	18	945	kunye	kamakura 1185..1333					
 moskova	Moskova Knezliği	1283-01-01	1328-01-01	45	21	945	ad_donem	moskova 1283..1547	evet			duzeltildi	1328 büyük knezlik
-toskana	Toskana Büyük Dükalığı	1569-01-01	1801-01-01	232	4	928	ad_donem	toskana 1532..1860	evet		COK_CAG,UZUN		
+kalacuri-ratnapura	Kalachuri Hanedanı	1281-01-01	1750-01-01	469	2	938	ad_donem	kalacuri-ratnapura 1079..1750	evet		UZUN		
+toskana	Toskana Büyük Dükalığı	1569-01-01	1801-03-21	232	4	929	ad_donem	toskana 1532..1860	evet		COK_CAG,UZUN		
 alman-dogu-afrikasi	Alman Doğu Afrikası	1890-01-01	1919-06-28	29	31	914	kunye	alman-dogu-afrikasi 1885..1919					
 ingiliz-seylan	İngiliz Seylanı	1796-02-15	1948-02-04	152	6	912	kunye	ingiliz-seylan 1796..1948					
 ukrayna	Ukrayna	1991-08-24	2000-12-31	9	96	898	kunye	ukrayna 1991..					
@@ -780,11 +774,11 @@ wurttemberg	Württemberg Dükalığı	1495-07-21	1803-01-01	307	2	615	ad_donem	w
 kuveyt	Kuveyt	1899-01-23	2000-12-31	102	6	612	kunye	kuveyt 1752..					
 kongo-kinsasa	Kongo	1960-06-30	1971-10-27	11	54	611	ad_donem	kongo-kinsasa 1960..	evet				
 cekoslovakya	Çekoslovakya	1918-10-28	1939-03-16	20	30	611	boya	cekoslovakya 1918..1992					
+rarotonga	Rarotonga ve Cook Adaları	1281-01-01	1888-01-01	607	1	607	ad_donem	rarotonga 1250..1888	evet		COK_CAG,UZUN		
 fas-ispanyol-himayesi	Fas İspanyol Himayesi	1912-11-27	1956-04-05	43	14	607	kunye	fas-ispanyol-himayesi 1912..1956					
 van-diemens-land	Van Diemen's Land Kolonisi	1825-12-03	1901-01-01	75	8	601	kunye	van-diemens-land 1825..1901					
 fransa-cumhuriyet	Fransa Cumhuriyeti	1848-02-24	1852-12-02	5	124	592	ad_donem	fransa-cumhuriyet 1792..; cezayir-fransiz 1830..1962	evet		COK_CAG	gecerli	dönemli adı zaten vardı
 zeta	Zeta Prensliği	1356-01-01	1421-01-01	65	9	585	kunye	zeta 1356..1514					
-italya-napolyon	İtalya Krallığı	1800-06-04	1814-04-16	14	42	582	boya	italya-napolyon 1797..1814					
 bengal-nevabligi	Bengal Nevablığı	1717-01-01	1757-06-23	40	14	567	kunye	bengal-nevabligi 1717..1757					
 laos-kralliklari	Laos krallıkları	1707-01-01	1893-10-03	187	3	560	boya	laos-kralliklari 1707..1893; luang-prabang-krallik 1707..1893; vientiane-krallik 1707..1828; champasak-krallik 1713..1778					
 karnatik	Karnatik Nevablığı	1690-01-01	1801-07-31	112	5	558	boya	karnatik 1690..1801					
@@ -803,6 +797,7 @@ amerikan-filipinleri	Amerikan Filipinleri	1901-07-04	1935-11-15	34	15	515	kunye	
 japon-tayvani	Japon Tayvanı	1895-04-17	1945-10-25	51	10	505	kunye	japon-tayvani 1895..1945					
 epir-despotlugu	Epir Despotluğu	1281-01-01	1407-01-01	126	4	504	ad_donem	epir-despotlugu 1204..1449	evet				
 hawaii-kralligi	Hawaii Krallığı	1795-01-01	1893-01-17	98	5	490	kunye	hawaii-kralligi 1795..1893					
+nepal	Nepal	1281-01-01	1769-01-01	488	1	488	ad_donem	nepal 1000..	evet		UZUN	duzeltildi	1769 öncesi «Nepal» (Treccani DdS)
 libya-cumhuriyet-cemahiriye	Libya Arap Cumhuriyeti	1969-09-01	1977-03-02	7	65	487	ad_donem	libya-cumhuriyet-cemahiriye 1969..	evet		COK_CAG		
 hollanda-guyanasi	Hollanda Guyanası	1816-01-01	1975-11-25	160	3	480	kunye	hollanda-guyanasi 1667..1975					
 misir-sultanligi	Mısır Sultanlığı	1914-12-18	1922-03-15	7	66	478	kunye	misir-sultanligi 1914..1922					
@@ -822,6 +817,7 @@ ahaya-prinkepsligi	Ahaya Prinkepsliği	1281-01-01	1430-01-01	149	3	447	kunye	aha
 meysur-racaligi	Meysûr Racalığı	1799-05-04	1947-08-15	148	3	445	kunye	meysur-racaligi 1799..1947					
 mazenderan-marasi	Mar'aşî	1507-05-01	1596-01-01	89	5	443	boya	mazenderan-marasi 1359..1596					
 birlesik-arap-emirlikleri	Birlesik Arap Emirlikleri	1971-12-02	2000-12-31	29	15	436	boya	birlesik-arap-emirlikleri 1971..					
+koch-bihar	Koch Bihar	1515-01-01	1949-01-01	434	1	434	ad_donem	koch-bihar 1515..1949	evet		UZUN		
 sanzan	Sanzan	1322-01-01	1429-01-01	107	4	428	boya	sanzan 1322..1429					
 nagpur-bhonsle	Nagpur Bhonsle Krallığı	1751-01-01	1853-12-11	103	4	412	kunye	nagpur-bhonsle 1730..1853					
 gran-kolombiya	Gran Kolombiya	1819-12-17	1831-01-01	11	37	409	boya	gran-kolombiya 1819..1831					
@@ -834,6 +830,7 @@ maldivler-sultanligi	Maldiv Sultanlığı	1573-05-03	1968-11-11	396	1	396	ad_don
 creek-konfederasyonu	Krik Konfederasyonu	1701-01-01	1832-03-24	131	3	394	boya	creek-konfederasyonu 1701..1907					
 guney-avustralya	Güney Avustralya Kolonisi	1836-12-28	1901-01-01	64	6	384	kunye	guney-avustralya 1836..1901					
 orkney-kontlugu	Orkney Kontluğu	1281-01-01	1472-02-20	191	2	382	kunye	orkney-kontlugu 1000..1472					
+italya-napolyon	İtalya Krallığı	1805-03-17	1814-04-16	9	42	381	ad_donem	italya-napolyon 1797..1814	evet				
 myanmar-birmanya	Myanmar	1989-06-18	2000-12-31	12	33	381	ad_donem	myanmar-birmanya 1948..	evet				
 chimu-krallik	Chimú Krallığı	1281-01-01	1470-01-01	189	2	378	boya	chimu-krallik 1000..1470					
 panama-kanali-bolgesi	Panama Kanalı Bölgesi	1904-02-26	1979-10-01	76	5	378	kunye	panama-kanali-bolgesi 1904..1979					
@@ -875,6 +872,7 @@ guney-sudan-ozerk-bolge	Güney Sudan Özerk Bölgesi	1972-02-27	1983-06-05	11	27
 suud-ucuncu	Necid Emirliği	1902-01-15	1921-01-01	19	16	303	ad_donem	suud-ucuncu 1902..1932	evet				
 futa-callon	Futa Callon İmamlığı	1747-01-01	1896-01-01	149	2	298	kunye	futa-callon 1747..1896					
 yao	Yao Sultanlıkları	1800-01-01	1899-01-01	99	3	297	kunye	yao 1800..1899					
+joseon	Kore İmparatorluğu	1897-10-12	1910-08-29	13	23	296	ad_donem	joseon 1392..1910	evet		COK_CAG	duzeltildi	1897-10-12 Kore İmparatorluğu (IJKH)
 kakatiya	Kâkatiya Hanedanı	1281-01-01	1323-01-01	42	7	294	boya	kakatiya 1163..1323					
 mozambik	Mozambik Halk Cumhuriyeti	1975-06-25	1990-11-30	15	19	293	ad_donem	mozambik 1975..	evet		COK_CAG		
 guney-vietnam	Vietnam Cumhuriyeti	1955-10-26	1975-04-30	20	15	293	ad_donem	guney-vietnam 1949..1975	evet		COK_CAG		
@@ -912,6 +910,7 @@ guyana	Guyana	1966-05-26	2000-12-31	35	7	242	ad_donem	guyana 1966..	evet
 haciemir	Hacıemîroğulları	1350-01-01	1398-06-01	48	5	242	boya	haciemir 1350..1427					
 nahcivan-hanligi	Nahçıvan Hanlığı	1747-06-20	1828-02-22	81	3	242	kunye	nahcivan-hanligi 1747..1828					
 suud-ucuncu	Hicaz ve Necid Krallığı	1926-01-01	1932-09-18	7	36	242	ad_donem	suud-ucuncu 1902..1932	evet		COK_CAG		
+tilantongo-mixtek	Mixtek Krallıkları	1281-01-01	1521-01-01	240	1	240	ad_donem	tilantongo-mixtek 0950..1521	evet		UZUN		
 pandya	Pândya Krallığı	1281-01-01	1311-01-01	30	8	240	boya	pandya 1190..1323					
 gine-bissau	Gine-Bissau	1974-09-10	2000-12-31	26	9	237	ad_donem	gine-bissau 1973..	evet				
 talis-hanligi	Talış Hanlığı	1747-06-20	1826-01-01	79	3	236	kunye	talis-hanligi 1736..1826					
@@ -955,7 +954,7 @@ fiji-kolonisi	Fiji Kolonisi	1874-10-10	1970-10-10	96	2	192	kunye	fiji-kolonisi 1
 mozambik	Mozambik Cumhuriyeti	1990-11-30	2000-12-31	10	19	192	ad_donem	mozambik 1975..	evet		COK_CAG		
 endonezya-dogu-timor	Doğu Timor	1975-12-07	1999-10-25	24	8	191	kunye	endonezya-dogu-timor 1975..1999					
 ryukyu-abd-idaresi	Ryukyu Adaları ABD İdaresi	1945-04-01	1972-05-15	27	7	190	kunye	ryukyu-abd-idaresi 1945..1972					
-euboea-negroponte	Negroponte — Venedik Krallığı	1281-01-01	1470-07-12	190	1	190	kunye	euboea-negroponte 1204..1470					
+euboea-negroponte	Negroponte	1281-01-01	1470-07-12	190	1	190	ad_donem	euboea-negroponte 1204..1470	evet				
 fransiz-togo	Fransız Togosu	1922-07-20	1960-04-27	38	5	189	kunye	fransiz-togo 1922..1960					
 urbino-dukaligi	Urbino Dükalığı	1443-04-25	1631-04-28	188	1	188	kunye	urbino-dukaligi 1443..1631					
 kong-vattara	Kong Devleti	1710-01-01	1897-05-01	187	1	187	kunye	kong-vattara 1710..1897					
@@ -1154,10 +1153,11 @@ benihalid	Benî Hâlid Emirliği	1818-09-09	1830-01-01	11	4	45	kunye	benihalid 1
 solomon-adalari	Solomon Adaları	1978-07-07	2000-12-31	22	2	45	kunye	solomon-adalari 1978..					
 federe-olmayan-malay-devletleri	Federe Olmayan Malay Devletleri	1923-10-29	1946-04-01	22	2	45	kunye	federe-olmayan-malay-devletleri 1909..1946					
 dominika	Dominika Milletler Topluluğu	1978-11-03	2000-12-31	22	2	44	kunye	dominika 1978..					
+italya-napolyon	İtalya Cumhuriyeti	1802-01-26	1805-03-17	3	14	44	ad_donem	italya-napolyon 1797..1814	evet		COK_CAG		
 carrara	Carrara Senyörlüğü	1345-01-01	1388-11-21	44	1	44	kunye	carrara 1345..1405					
 saint-lucia	Saint Lucia	1979-02-22	2000-12-31	22	2	44	kunye	saint-lucia 1979..					
 karnata-mithila	Karnata Hanedanı	1281-01-01	1324-01-01	43	1	43	kunye	karnata-mithila 1097..1324					
-kevkev	Kevkev Krallığı — Songay Zâ Hânedanı	1281-01-01	1324-01-01	43	1	43	kunye	kevkev 1000..1324					
+kevkev	Kevkev Krallığı	1281-01-01	1324-01-01	43	1	43	ad_donem	kevkev 1000..1324	evet				
 guney-osetya	Güney Osetya	1992-05-29	2000-12-31	9	5	43	kunye	guney-osetya 1992..					
 kudus-kralligi	Kudüs Haçlı Krallığı	1281-01-01	1291-07-14	11	4	42	kunye	kudus-kralligi 1099..1291					
 pervane	Pervâneoğulları	1281-01-01	1322-01-01	41	1	41	boya	pervane 1277..1322					
@@ -1172,7 +1172,7 @@ arnavutluk-iskenderbey	Arnavutluk	1443-01-01	1478-06-15	35	1	35	kunye	arnavutluk
 singapur	Singapur	1965-08-09	2000-12-31	35	1	35	ad_donem	singapur 1959..	evet				
 urgell	Urgell Kontluğu	1281-01-01	1314-01-01	33	1	33	kunye	urgell 0798..1314					
 lucca-dukaligi	Lucca Dükalığı	1815-06-09	1847-10-04	32	1	32	kunye	lucca-dukaligi 1815..1847					
-caulukya	Çaulukya Hanedanı — Gucerat	1281-01-01	1297-01-01	16	2	32	kunye	caulukya 0942..1297					
+caulukya	Çaulukya Hanedanı	1281-01-01	1297-01-01	16	2	32	ad_donem	caulukya 0942..1297	evet				
 sirvan-hanligi	Şirvan Hanlığı	1789-01-01	1820-08-31	32	1	32	kunye	sirvan-hanligi 1747..1820					
 krakow-serbest-sehri	Krakov Serbest Şehri	1815-05-03	1846-11-11	32	1	32	kunye	krakow-serbest-sehri 1815..1846					
 akkoyunlu	Akkoyunlular	1348-01-01	1379-01-01	31	1	31	boya	akkoyunlu 1340..1514					
@@ -1187,14 +1187,16 @@ fransa-cumhuriyet	Fransa İmparatorluğu	1815-03-20	1815-06-18	0	117	29	ad_donem
 vidin-carligi	Vidin Çarlığı	1369-01-01	1396-10-01	28	1	28	kunye	vidin-carligi 1360..1396					
 aydin	Aydınoğulları	1422-01-01	1425-06-01	3	8	27	kunye	aydin 1308..1425					
 fezzan	Fezzan Sultanlığı	1550-01-01	1577-03-20	27	1	27	kunye	fezzan 1550..1812					
+toskana	Etruria Krallığı	1801-03-21	1807-12-10	7	4	27	ad_donem	toskana 1532..1860	evet				
 metis	Métis Ulusu	1872-01-01	1885-05-12	13	2	27	kunye	metis 1816..1885					
 kibris-turk-federe-devleti	Kıbrıs Türk Federe Devleti	1975-02-13	1983-11-15	9	3	26	kunye	kibris-turk-federe-devleti 1975..1983					
 kamerun	Kamerun Cumhuriyeti	1960-01-01	1961-10-01	2	15	26	ad_donem	kamerun 1960..	evet		COK_CAG		
-italya-napolyon	İtalya Krallığı	1797-07-09	1799-04-27	2	14	25	boya	italya-napolyon 1797..1814					
+italya-napolyon	Cisalpin Cumhuriyeti	1797-07-09	1799-04-27	2	14	25	ad_donem	italya-napolyon 1797..1814	evet		COK_CAG		
 kutlughanli	Kutluğhanlılar	1281-01-01	1306-01-01	25	1	25	boya	kutlughanli 1222..1306					
 idrisi-asir	Idrisi Asir Emirliği	1918-10-30	1930-11-20	12	2	24	kunye	idrisi-asir 1908..1934					
 hollanda-brezilyasi	Hollanda Brezilyası	1630-02-16	1654-01-26	24	1	24	kunye	hollanda-brezilyasi 1630..1654					
 transkafkasya	Transkafkasya	1917-11-07	1918-05-28	1	43	24	boya	transkafkasya 1917..1918					
+italya-napolyon	Cisalpin Cumhuriyeti	1800-06-04	1802-01-26	2	14	23	ad_donem	italya-napolyon 1797..1814	evet		COK_CAG		
 tuvalu	Tuvalu	1978-10-01	2000-12-31	22	1	22	kunye	tuvalu 1978..					
 saruhan	Saruhanoğulları	1402-08-17	1410-01-01	7	3	22	kunye	saruhan 1313..1410					
 ebulhayr-ozbek-ulusu	Ebü'l-Hayr Hanlığı	1446-01-01	1468-01-01	22	1	22	boya	ebulhayr-ozbek-ulusu 1429..1468					
@@ -1251,6 +1253,7 @@ burundi-krallik	Burundi Krallığı	1962-07-01	1966-11-28	4	2	9	kunye	burundi-kr
 misir-suriye-idaresi	Mısır Kavalalı Suriye İdaresi	1832-05-27	1840-11-27	9	1	9	kunye	misir-suriye-idaresi 1832..1840					
 konfedere-devletler	Amerika Konfedere Devletleri	1861-02-08	1865-05-04	4	2	8	kunye	konfedere-devletler 1861..1865					
 italyan-libya	İtalyan Libya	1934-07-20	1943-01-01	8	1	8	kunye	italyan-libya 1911..1943					
+gwynedd	Gwynedd	1281-01-01	1283-10-03	3	3	8	ad_donem	gwynedd 1000..1283	evet				
 trablus-kontlugu	Trablus Haçlı Kontluğu	1281-01-01	1289-01-01	8	1	8	kunye	trablus-kontlugu 1109..1289					
 sirbistan-prensligi	Sırbistan Prensliği	1806-01-26	1813-10-05	8	1	8	kunye	sirbistan-prensligi 1804..1882					
 katar	Katar	1868-01-01	1871-09-20	4	2	7	boya	katar 1868..					
@@ -1291,7 +1294,9 @@ los-altos	Los Altos Devleti	1838-01-01	1840-01-01	2	1	2	kunye	los-altos 1838..18
 nguyen-hanedani	Nguyễn Beyleri	1801-06-15	1802-06-01	1	2	2	kunye	nguyen-beyligi 1558..1802					
 hollanda-guyanasi	Hollanda Guyanası	1802-03-27	1804-01-01	2	1	2	kunye	hollanda-guyanasi 1667..1975					
 angola-gecis-hukumeti	Angola Geçiş Hükümeti	1975-01-31	1975-11-11	1	2	2	kunye	angola-gecis-hukumeti 1975..1975					
+venedik-1848	San Marco Cumhuriyeti	1848-03-22	1849-08-22	1	1	1	ad_donem	venedik-1848 1848..1849	evet		COK_CAG		
 carnaro-naiplik	Carnaro İtalyan Naipliği	1919-09-12	1920-12-31	1	1	1	kunye	carnaro-naiplik 1919..1920					
+cin-cumhuriyeti	Çin	1911-10-10	1912-01-01	0	5	1	ad_donem	cin-cumhuriyeti 1911..	evet			duzeltildi	1912-01-01 öncesi «Çin» (Encyclopedia.com)
 cenub-i-garbi-kafkas	Cenûb-ı Garbî Kafkas Hükûmet-i Muvakkate-i Milliyesi	1918-11-05	1919-04-12	0	1	0	kunye	cenub-i-garbi-kafkas 1918..1919					
 yemen-zeydi	Yemen Zeydî İmamlığı	1905-04-01	1905-09-01	0	1	0	kunye	yemen-zeydi 0897..1962				gecerli	
 ingiliz-guney-rodezya	Güney Rodezya	1979-12-12	1980-04-18	0	1	0	ad_donem	ingiliz-guney-rodezya 1890..1980	evet				
