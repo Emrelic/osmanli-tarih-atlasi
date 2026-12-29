@@ -414,6 +414,12 @@ window.OLAYLAR_EK10 = [
   d:"Avusturya-Macaristan birlikleri Doğu Hersek’teki Trebinye’yi aldı; çevredeki Klobuk kalesi 28 Eylül’e kadar direndi.",
   kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[42.71,18.34] },
 
+{ taraflar:["fransa-cumhuriyet"], kimlik:"m-950114","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1853-04-29", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"M’zab konfederasyonu Fransız himayesine girdi",
+  yer:"Gardâye", yer_id:"Gardâye",
+  d:"General Randon ile M’zab’ın yedi şehrinin cemaatleri arasında yapılan antlaşmayla konfederasyon yıllık vergi karşılığında iç işlerinde serbest bir Fransız himayesine girdi. Doğrudan ilhak 1882’de oldu.",
+  kaynak:"Fransa–M’zab himaye antlaşması, 29 Nisan 1853 (Rouard de Card, Traités de la France avec les pays de l’Afrique du Nord, 1906, s. 94; mjp.univ-perp.fr/constit/dz1830.htm)", yer_kon:[32.49,3.673] },
+
 { taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Tırnova'nın Rus kuvvetlerince işgali",
   gun:"7 Temmuz 1877", yer:"Tırnova", yer_id:"Tırnova",
