@@ -3021,3 +3021,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.
 
 - B-KASA-2912-GWL: Gvalyar (Gwalior) 1948-05-28 hindistan-cumhuriyeti diliminin kaynagi yasak listedeki Britannica (eski kayit; #630 onariminda oldugu gibi geri kondu). Akademik kaynakla degistirilecek.
+
+- [ ] B-MAC-DRAGUTIN-KUNYE (29.12.2026, çapraz denetim T3; sonraki motor penceresi): Dragutin'in 1284-1316 Macar vasalı «Sirem krallığı» için ayrı künye ve renk (`renkler.py` tuz dosyasıdır). Şimdilik Böğürdelen (Šabac) ve Belgrad 1284-1319 `sirbistan-nemanjic`. Künye açılınca 1284-1316 yeni künyeye, 1316-1319 (Milutin) Sırbistan'a ayrılacak; Belgrad'ın 1290'larda Dragutin'de mi Macar kralında mı olduğu kesin değil (M. Ternovácz, HHR 14/1, 2025).
