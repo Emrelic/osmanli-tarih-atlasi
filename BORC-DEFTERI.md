@@ -3044,7 +3044,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 ## B-ROMALILIK-2912 — Romalılık ek okuma kartları (dal `ek-okuma-romalilik-2912`, 29.12.2026)
 
-- [ ] B-ROMALILIK-2912-1: Öteki iddialar kartı (Bulgar Simeon, Sırp Duşan 1346, Latin İmparatorluğu 1204) **yazılmadı**: açılıp okunan akademik kaynak yok (cris.unibo 403, Treccani/encyclopedia.com adresleri boş).
-- [ ] B-ROMALILIK-2912-2: «Rûm» sözcüğü ve Rum Selçukluları **okunmadı**; Kayser-i Rûm yalnız Gürcan 2021'e dayanıyor (TDV 403; Strootman 2013 PDF 500). Eksik konuları EMRELIC arayacak (koordinatör, 29.12).
-- [ ] B-ROMALILIK-2912-3: Hieronymus Wolf külliyatı için 1557 yılı ve Du Cange okunan metinde yok; karta yazılmadı.
-- [ ] B-ROMALILIK-2912-4: `denetle`, `paketle`, damga, yayın kapısı ve tarayıcı koşturulmadı (harita koşusu sürüyordu); 8 kart çevrilmedi.
+- [x] B-ROMALILIK-2912-1: Simeon (Marinow, Studia Ceranea 1), Duşan (Pirivatrić, ZRVI 44) ve 1204 Latin İmparatorluğu (Lester'in Van Tricht incelemesi, TMR) kartları yazıldı. Açık kalan: Latin kartı araç özeti üzerinden okundu, yayından önce sayfayla karşılaştırılacak; Latin imparatorlarının «Romalılar/Romania imparatoru» unvan biçimleri okunmadı (core.ac.uk 403).
+- [x] B-ROMALILIK-2912-2: Kayser-i Rûm kartı (Kıralp 2023 + Gürcan 2021) ve «Rûm» sözcüğü kartı (Mıynat 2018 inceleme, tek kaynak) yazıldı. Açık kalan: Rum Selçuklularının adlandırılışını doğrudan işleyen akademik metin okunmadı (ejournals.epublishing.ekt.gr 403; Heidelberg kitap sayfası bot koruması, aşılmadı).
+- [ ] B-ROMALILIK-2912-3: Hieronymus Wolf 1557 yılı **doğrulanamadı**, karta yazılmadı. 29.12'de denendi: Oxford ORA tezi (araç boyut sınırını aştı, okunmadı), Dumbarton Oaks «Early Printed Byzantine Texts» sayfası (boş döndü), arama sonuçlarında yalnız popüler siteler ve izinsiz kitap kopyaları (açılmadı). Du Cange de okunmadı.
+- [ ] B-ROMALILIK-2912-4: `denetle`, `paketle`, damga, yayın kapısı ve tarayıcı koşturulmadı (harita koşusu sürüyordu); 13 kart çevrilmedi.
