@@ -436,6 +436,7 @@ Ceviri.ekle("ja","arayuz",{
 "# yazı":["#年夏", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["#1年夏(#2年5月のコチヒサールの勝利の後、マルジュ・ダービクの前) — t は上限である", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["#年夏(日は史料にない; 城は#-#年に再び、ずっと強固に建設された)", "6a730849"],
+"# yazı (günü bilinmiyor)":["#年の夏（日付不明）", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["私は#歳以上であることを表明し、", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["#年頃（おおよそ。年のみ判明）", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# 年頃 [推定；年のみ；日は未確認]", "98459e99"],

@@ -456,6 +456,7 @@ Ceviri.ekle("ar","arayuz",{
 "# yazı":["صيف #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["صيف # (بعد انتصار كوتشحصار في مايو #، وقبل مرج دابق) — t حدّ أعلى", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["صيف # (اليوم غير مذكور في المصدر؛ أُعيد بناء القلعة في #-# وأقوى بكثير)", "6a730849"],
+"# yazı (günü bilinmiyor)":["صيف # (اليوم غير معروف)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["أُقرّ بأن عمري يزيد على # عامًا،", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["نحو سنة # (تقريباً؛ المعروف السنة فقط)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["نحو سنوات # [تقدير؛ السنة فقط؛ اليوم غير مؤكد]", "98459e99"],

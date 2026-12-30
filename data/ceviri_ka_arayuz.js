@@ -428,6 +428,7 @@ Ceviri.ekle("ka","arayuz",{
 "# yazı":["# ზაფხული", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# ზაფხული (მაისი # — კოჩჰისარის გამარჯვების შემდეგ, მარჯ-დაბიყამდე) — t ზედა ზღვარია", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# ზაფხული (დღე წყაროში არ არის; ციხე #-#-ში თავიდან და გაცილებით უფრო მტკიცედ აშენდა)", "6a730849"],
+"# yazı (günü bilinmiyor)":["# წლის ზაფხული (დღე უცნობია)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["ვადასტურებ, რომ # წელზე მეტის ვარ,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["# წლებისკენ (დაახლოებით; ცნობილია მხოლოდ წელი)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# წლებისკენ [ვარაუდი; მხოლოდ წელი; დღე დაუდასტურებელია]", "98459e99"],

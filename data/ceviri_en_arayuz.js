@@ -456,6 +456,7 @@ Ceviri.ekle("en","arayuz",{
 "# yazı":["summer of #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["summer of # (after the May # victory at Koçhisar, before Marj Dabiq) — t is an UPPER BOUND", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["summer of # (day not in the source; the fortress was rebuilt in #-#, much stronger than before)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Summer of # (day unknown)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["I declare that I am over # years of age,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["Towards # (approximate; only the year is known)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["towards # [estimate; year only; day unconfirmed]", "98459e99"],

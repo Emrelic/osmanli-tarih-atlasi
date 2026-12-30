@@ -435,6 +435,7 @@ Ceviri.ekle("el","arayuz",{
 "# yazı":["# καλοκαίρι", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# καλοκαίρι (μετά τη νίκη στο Koçhisar τον Μάιο #, πριν από το Μερτζ Νταμπίκ) — το t είναι ΑΝΩΤΑΤΟ ΟΡΙΟ", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# καλοκαίρι (η ημέρα δεν υπάρχει στην πηγή· το φρούριο ξαναχτίστηκε το #-# και πολύ ισχυρότερο)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Καλοκαίρι # (άγνωστη ημέρα)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["δηλώνω ότι είμαι άνω των # ετών,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["Γύρω στο # (κατά προσέγγιση· είναι γνωστό μόνο το έτος)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["γύρω στο έτος # [εκτίμηση· μόνο το έτος· η ημέρα δεν έχει επιβεβαιωθεί]", "98459e99"],

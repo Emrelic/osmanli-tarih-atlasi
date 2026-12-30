@@ -435,6 +435,7 @@ Ceviri.ekle("bn","arayuz",{
 "# yazı":["# গ্রীষ্ম", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# গ্রীষ্ম (মে # কোচহিসার বিজয়ের পরে, মার্জ দাবিক-এর আগে) — t ঊর্ধ্বসীমা", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# গ্রীষ্ম (দিন সূত্রে নেই; দুর্গ #-#-এ পুনরায় ও অনেক বেশি শক্তিশালী করে নির্মিত হয়)", "6a730849"],
+"# yazı (günü bilinmiyor)":["# সালের গ্রীষ্ম (দিন অজানা)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["আমি ঘোষণা করছি যে আমার বয়স # বছরের বেশি,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["# সালের দিকে (আনুমানিক; কেবল সাল জানা)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# সালের দিকে [অনুমান; শুধু বছর; দিন অনিশ্চিত]", "98459e99"],

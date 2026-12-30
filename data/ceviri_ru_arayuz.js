@@ -437,6 +437,7 @@ Ceviri.ekle("ru","arayuz",{
 "# yazı":["# лето", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# лето (после победы при Кочхисаре в мае #, до Мардж-Дабика) — t ВЕРХНЯЯ ГРАНИЦА", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# лето (день в источнике не указан; крепость вновь и гораздо крепче построена в #-#)", "6a730849"],
+"# yazı (günü bilinmiyor)":["лето # года (день неизвестен)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["подтверждаю, что мне больше # лет,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["около # года (приблизительно; известен только год)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["ближе к # годам [оценка; только год; день не подтверждён]", "98459e99"],

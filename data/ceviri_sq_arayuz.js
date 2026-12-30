@@ -428,6 +428,7 @@ Ceviri.ekle("sq","arayuz",{
 "# yazı":["vera e #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["vera e # (pas fitores së Koçhisarit në maj #, para Merxh Dabikut) — t ËSHTË KUFIRI I SIPËRM", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["vera e # (dita mungon te burimi; kalaja u rindërtua më #-# dhe shumë më e fortë)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Vera e vitit # (dita e panjohur)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["deklaroj se jam mbi # vjeç,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["drejt viteve # (përafërsisht; vetëm viti dihet)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["drejt viteve # [vlerësim; vetëm viti; dita e pakonfirmuar]", "98459e99"],

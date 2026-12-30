@@ -436,6 +436,7 @@ Ceviri.ekle("hi","arayuz",{
 "# yazı":["# की गर्मी", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# की गर्मी (मई # कोचहिसार की विजय के बाद, मर्ज दाबिक से पहले) — t ऊपरी सीमा है", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# की गर्मी (दिन स्रोत में नहीं; किला #-# में फिर से और कहीं अधिक मज़बूत बनाया गया)", "6a730849"],
+"# yazı (günü bilinmiyor)":["# की गर्मियाँ (दिन अज्ञात)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["घोषणा करता/करती हूँ कि मेरी आयु # वर्ष से अधिक है,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["# के आसपास (अनुमानित; केवल वर्ष ज्ञात है)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# के वर्षों के आसपास [अनुमान; केवल वर्ष; दिन अपुष्ट]", "98459e99"],

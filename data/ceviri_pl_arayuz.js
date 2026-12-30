@@ -435,6 +435,7 @@ Ceviri.ekle("pl","arayuz",{
 "# yazı":["lato #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["lato # (po zwycięstwie pod Koçhisarem w maju #, przed Mercidâbık) — t to GÓRNA GRANICA", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["lato # (dnia brak w źródle; twierdza odbudowana w #-# znacznie mocniejsza)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Lato # (dzień nieznany)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["oświadczam, że mam ukończone # lat,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["około roku # (w przybliżeniu; znany tylko rok)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["około roku # [szacunek; tylko rok; dzień niepotwierdzony]", "98459e99"],

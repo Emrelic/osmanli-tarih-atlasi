@@ -428,6 +428,7 @@ Ceviri.ekle("vi","arayuz",{
 "# yazı":["mùa hè năm #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["mùa hè năm # (sau chiến thắng Koçhisar tháng 5 năm #, trước trận Marj Dabiq) — t là GIỚI HẠN TRÊN", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["mùa hè năm # (nguồn không ghi ngày; pháo đài được xây lại năm #-# và kiên cố hơn nhiều)", "6a730849"],
+"# yazı (günü bilinmiyor)":["mùa hè năm # (không rõ ngày)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["Tôi xác nhận mình trên # tuổi,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["vào khoảng những năm # (xấp xỉ; chỉ biết năm)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["vào khoảng những năm # [ước đoán; chỉ có năm; ngày chưa được xác minh]", "98459e99"],

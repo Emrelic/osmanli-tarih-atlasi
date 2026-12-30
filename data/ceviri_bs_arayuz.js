@@ -428,6 +428,7 @@ Ceviri.ekle("bs","arayuz",{
 "# yazı":["#. ljeto", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["#. ljeto (nakon pobjede kod Koçhisara u maju #, prije Mardž Dabika) — t je GORNJA GRANICA", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["#. ljeto (dan nije naveden u izvoru; tvrđava je #-#. ponovo i mnogo čvršće izgrađena)", "6a730849"],
+"# yazı (günü bilinmiyor)":["ljeto #. (dan nepoznat)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["izjavljujem da sam stariji od # godina,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["oko # godine (približno; poznata samo godina)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["prema #. [procjena; samo godina; dan nepotvrđen]", "98459e99"],

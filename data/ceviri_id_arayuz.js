@@ -435,6 +435,7 @@ Ceviri.ekle("id","arayuz",{
 "# yazı":["musim panas #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# musim panas (setelah kemenangan Koçhisar pada Mei #, sebelum Mercidâbık) — t adalah BATAS ATAS", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# musim panas (hari tidak ada dalam sumber; benteng dibangun kembali pada #-# dan jauh lebih kuat)", "6a730849"],
+"# yazı (günü bilinmiyor)":["musim panas # (tanggal tidak diketahui)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["menyatakan bahwa saya berusia di atas # tahun,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["Sekitar tahun # (perkiraan; hanya tahun yang diketahui)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["sekitar tahun # [perkiraan; hanya tahun; hari belum dikonfirmasi]", "98459e99"],

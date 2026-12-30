@@ -435,6 +435,7 @@ Ceviri.ekle("sw","arayuz",{
 "# yazı":["Kiangazi cha #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["Kiangazi cha # (baada ya ushindi wa Koçhisar Mei #, kabla ya Mercidâbık) — t NI KIKOMO CHA JUU", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["Kiangazi cha # (siku haipo katika chanzo; ngome ilijengwa upya na kwa nguvu zaidi mwaka #-#)", "6a730849"],
+"# yazı (günü bilinmiyor)":["majira ya joto ya # (siku haijulikani)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["natamka kuwa nina umri wa zaidi ya miaka #,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["kuelekea miaka ya # (kwa makadirio; mwaka tu ndio unaojulikana)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["Kuelekea miaka ya # [makadirio; mwaka tu; siku haijathibitishwa]", "98459e99"],

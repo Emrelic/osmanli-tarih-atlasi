@@ -428,6 +428,7 @@ Ceviri.ekle("ku","arayuz",{
 "# yazı":["# havîn", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# havîn (piştî serkeftina Koçhisarê ya Gulan #, berî Merc Dabiq) — t SÎNORÊ JORÎN E", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# havîn (roj di çavkaniyê de tune ye; keleh di #-# de ji nû ve û gelek xurttir hat avakirin)", "6a730849"],
+"# yazı (günü bilinmiyor)":["havîna #an (roj nayê zanîn)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["Ez radigihînim ku temenê min ji # mezintir e,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["nêzîkî salên # (texmînî; tenê sal tê zanîn)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["nêzîkî salên # [texmîn; tenê sal; roj nepiştrastkirî ye]", "98459e99"],

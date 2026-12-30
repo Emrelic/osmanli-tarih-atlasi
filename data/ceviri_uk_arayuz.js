@@ -425,6 +425,7 @@ Ceviri.ekle("uk","arayuz",{
 "# yazı":["літо # р.", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["літо # р. (після перемоги при Кочхісарі в травні #, до битви на Мардж-Дабік) — t є ВЕРХНЬОЮ МЕЖЕЮ", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["літо # р. (день у джерелі відсутній; фортецю відбудували в #-# роках значно міцнішою)", "6a730849"],
+"# yazı (günü bilinmiyor)":["літо # року (день невідомий)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["заявляю, що мені понад # років,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["ближче до # року (приблизно; відомий лише рік)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["ближче до # р. [оцінка; лише рік; день не підтверджений]", "98459e99"],

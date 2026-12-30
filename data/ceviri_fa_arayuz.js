@@ -436,6 +436,7 @@ Ceviri.ekle("fa","arayuz",{
 "# yazı":["تابستان #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["تابستان # (پس از پیروزی قوچ‌حصار در مه #، پیش از مرج دابق) — t حد بالاست", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["تابستان # (روز در منبع نیست؛ قلعه در #-# دوباره و بسیار نیرومندتر ساخته شد)", "6a730849"],
+"# yazı (günü bilinmiyor)":["تابستان # (روز نامعلوم)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["اعلام می‌کنم که بیش از # سال سن دارم،", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["حدود سال‌های # (تقریبی؛ تنها سال معلوم است)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["حدود سال # [تخمین؛ فقط سال؛ روز تأیید نشده]", "98459e99"],

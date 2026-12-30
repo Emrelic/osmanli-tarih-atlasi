@@ -435,6 +435,7 @@ Ceviri.ekle("az","arayuz",{
 "# yazı":["# yayı", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# yayı (May # Koçhisar qələbəsindən sonra, Mərcidabıqdan əvvəl) — t ÜST HƏDDİR", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# yayı (gün mənbədə yoxdur; qala #-#-də yenidən və daha möhkəm tikildi)", "6a730849"],
+"# yazı (günü bilinmiyor)":["# yayı (günü məlum deyil)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["# yaşından böyük olduğumu bəyan edir,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["# illərinə doğru (təxmini; yalnız il məlumdur)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# illərində [təxmin; yalnız il; gün təsdiqsiz]", "98459e99"],

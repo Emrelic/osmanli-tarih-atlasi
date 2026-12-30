@@ -435,6 +435,7 @@ Ceviri.ekle("nl","arayuz",{
 "# yazı":["zomer #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["zomer # (na de overwinning bij Koçhisar in mei #, vóór Marj Dabiq) — t is de BOVENGRENS", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["zomer # (dag ontbreekt in de bron; het kasteel werd in #-# opnieuw en veel sterker gebouwd)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Zomer van # (dag onbekend)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["Ik verklaar dat ik ouder ben dan # jaar en dat ik", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["omstreeks # (bij benadering; alleen het jaar is bekend)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["rond # [schatting; alleen het jaar; dag onbevestigd]", "98459e99"],

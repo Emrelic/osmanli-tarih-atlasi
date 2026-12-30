@@ -435,6 +435,7 @@ Ceviri.ekle("it","arayuz",{
 "# yazı":["estate del #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["estate del # (maggio # dopo la vittoria di Koçhisar, prima di Marj Dabiq) — t è LIMITE SUPERIORE", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["estate del # (giorno assente nella fonte; la fortezza fu ricostruita nel #-# e molto più forte)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Estate # (giorno sconosciuto)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["dichiaro di avere più di # anni,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["Verso il # (data approssimativa; si conosce solo l'anno)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["verso gli anni # [stima; solo l'anno; giorno non confermato]", "98459e99"],

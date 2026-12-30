@@ -428,6 +428,7 @@ Ceviri.ekle("hy","arayuz",{
 "# yazı":["# ամառ", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# ամառ (# թ. մայիսի Կոչհիսարի հաղթանակից հետո, Մարջ Դաբիկից առաջ) — t-ն ՎԵՐԻՆ ՍԱՀՄԱՆ Է", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# ամառ (օրը աղբյուրում նշված չէ; բերդը #-#-ին վերակառուցվեց շատ ավելի ամուր)", "6a730849"],
+"# yazı (günü bilinmiyor)":["# թ. ամառ (օրն անհայտ է)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["# տարեկանից բարձր լինելս հայտարարում է,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["# թվականների կողմը (մոտավոր. հայտնի է միայն տարին)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# թվականների մոտ [ենթադրություն; միայն տարին; օրը հաստատված չէ]", "98459e99"],

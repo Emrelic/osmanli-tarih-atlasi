@@ -437,6 +437,7 @@ Ceviri.ekle("de","arayuz",{
 "# yazı":["Sommer #", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["Sommer # (nach dem Sieg bei Koçhisar im Mai #, vor Mardsch Dabiq) — t ist die OBERE GRENZE", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["Sommer # (Tag in der Quelle nicht angegeben; die Festung wurde #-# neu und weit stärker errichtet)", "6a730849"],
+"# yazı (günü bilinmiyor)":["Sommer # (Tag unbekannt)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["erkläre ich, älter als # Jahre zu sein,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["gegen # (ungefähr; nur das Jahr ist bekannt)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["gegen # [Schätzung; nur das Jahr; Tag unbestätigt]", "98459e99"],

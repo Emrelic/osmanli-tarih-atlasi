@@ -425,6 +425,7 @@ Ceviri.ekle("ko","arayuz",{
 "# yazı":["#년 여름", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["#년 여름 (5월 #일 코치히사르 승전 이후, 마르지 다비크 이전) — t는 상한", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["#년 여름 (날짜는 사료에 없음; 요새는 #-#년에 다시 훨씬 견고하게 지어짐)", "6a730849"],
+"# yazı (günü bilinmiyor)":["#년 여름(날짜 미상)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["본인은 만 #세 이상임을 확인하며,", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["# 년경 (대략; 연도만 알려져 있음)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["#년 무렵 [추정; 연도만; 날짜 미확인]", "98459e99"],

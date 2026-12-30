@@ -435,6 +435,7 @@ Ceviri.ekle("ur","arayuz",{
 "# yazı":["# گرمیاں", "d90bbba1"],
 "# yazı (Mayıs # Koçhisar zaferinden sonra, Mercidâbık'tan önce) — t ÜST SINIRDIR":["# گرمیاں (مئی # کی قوچ حصار فتح کے بعد، مرج دابق سے پہلے) — t بالائی حد ہے", "67759ba4"],
 "# yazı (gün kaynakta yok; kale #-#'de yeniden ve çok daha güçlü inşa edildi)":["# گرمیاں (دن ماخذ میں نہیں؛ قلعہ #-# میں دوبارہ اور کہیں زیادہ مضبوط تعمیر ہوا)", "6a730849"],
+"# yazı (günü bilinmiyor)":["موسمِ گرما # (دن نامعلوم)", "852f9fb9"],
 "# yaşından büyük olduğumu beyan eder,":["میں اعلان کرتا/کرتی ہوں کہ میری عمر # سال سے زیادہ ہے،", "36ac6f25"],
 "# yıllarına doğru (yaklaşık; yalnız yıl biliniyor)":["تقریباً # کے آس پاس (اندازاً؛ صرف سال معلوم ہے)", "f71bfdd4"],
 "# yıllarına doğru [tahmin; yalnız yıl; gün teyitsiz]":["# کے سالوں کے آس پاس [اندازہ؛ صرف سال؛ دن غیر مصدقہ]", "98459e99"],
