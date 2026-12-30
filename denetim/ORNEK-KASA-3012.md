@@ -342,3 +342,44 @@ Kalıplar:
 - Yanlış devlet kronolojisi: yeni 15 maddeden **2** (m-944130, m-944131; ikisi de Banten'de). m-944131'in kaynağı da yok (beyanlı).
 - Kaynaksız pencere günü 1828-11-01 komşudan: havuzda **2** dilim (Nakhon Phanom vientiane ve siyam).
 - İşgal/egemenlik: havuzda 9 `isg:` dilimi; #15 doğru. Aykırı: Ternate 1810-1817 savaş işgali `s:` ingiltere (havuzda 1; komşusu Ambon da `s:`).
+
+## Altıncı örneklem: gezi-afrika-3012 = 607ca78cb (tohum 30122026, 14 + 2 + Kumasi)
+
+Aralık f4288136a..607ca78cb. Değişen kayıt 89 (yalnız kamera ya da dilim sırası değişimi sayılmadı), önceki turlarda bakılan 15
+çıkınca **havuz 74**; mulberry32 + Fisher-Yates. Kaynaklar 30.12.2026'da indirilip metninden okundu
+(D:\atlas-gecici\kasa-3012\ornek7). TDV'ye istek yok, 401/403 dolanılmadı, veri düzeltilmedi.
+
+| # | Kayıt | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | m-945128 Ngaunder 28.6.1915 | Lucas, Empire at War IV, s.97-98 | **VAR.** |
+| 2 | Diouloulou | history.state.gov mali/senegal, MJP ml.htm | **BEYANLI.** 20.6 ve 20.8.1960 var; 1889 okunmadı. |
+| 3 | m-945121 Allada 1724 | UNESCO GHA V s.437; Dalzel 1793 (sayfa görüntüsü: «1724 and 1727»; OCR 1721 okuyor) | **VAR.** |
+| 4 | Begoro 8.2.1888 | bmarchives.org (yalnız boş uygulama kabuğu geldi) | **AÇILAMADI.** Kayıt belgelerin okunmadığını beyan ediyor. |
+| 5 | Victoria Falls | history.state.gov zimbabwe; HC Deb 11.11.1965; Zimbabwe Act s.1 | **BEYANLI** (Hwange zinciri). 1953 ve 1979 Hansard tartışmaları bulunup okunmadı. |
+| 6 | Marua isg 1914-12 | Lucas IV s.93 | **VAR.** |
+| 7 | Kamina | BM S/4557 par.79; FRUS XX d411; history.state.gov drc | **BEYANLI.** |
+| 8 | Nganda | 2 numara ile aynı | **BEYANLI.** |
+| 9 | Karoi | 5 numara ile aynı | **BEYANLI.** |
+| 10 | Mansa Konko | history.state.gov gambia | **BEYANLI.** 18.2.1965 var. |
+| 11 | Kakindu | history.state.gov tanzania; Byrnes metni (countrystudies.us/uganda/10.htm) | **BEYANLI.** 1.11.1978 var. |
+| 12 | Kwale | nairobi.go.ke/history; history.state.gov kenya | **BEYANLI.** |
+| 13 | m-945129 Kagera 1.11.1978 | Byrnes metni (aynı kopya); FRUS 1977-80 XVII/2 d157 | **VAR.** «1.800 km²» okunan sayfada yok. |
+| 14 | Kau-ur | history.state.gov gambia | **BEYANLI.** |
+
+Sayılar: VAR 4 · YANLIŞ 0 · BEYANLI 9 · BEYANSIZ 0 · AÇILAMADI 1.
+
+**Düzeltilen kalıp ve Kumasi.** Bignona ve Bounkiling: 1960-06-20..08-20 mali-federasyonu **VAR** (history.state.gov + MJP).
+Kumasi 20.1.1896: Lobban, Imperial Incarceration bölüm 7 (CUP açık PDF) **VAR** (17 Ocak Cuma giriş, 20 Ocak tutuklamalar;
+«Asante was not annexed in 1896»). Önceki BEYANSIZ kapandı.
+
+**Kalıp taraması** (betik, bütün data/yerlesimler*.js): `fransa-cumhuriyet` ile 1960-08-20 ya da 09-22'de biten dilim
+f4288136a'da 6, 607ca78cb'de **0**; dokuz Senegal noktasının dokuzunda federasyon dilimi var. Senegal/Mali'de bugüne uzanan
+46 noktanın 40'ında dilim tam; kalan 6'sı (Mali çölü 1-5, Taoudenni) 1960-09-22'de başlayan modern kapsama noktası, bu kalıp değil.
+
+**Notlar (yalnız okundu).** #728: 18.2.1965 var; 10.8.1889 antlaşması okunmadı (beyanlı). #729: 1724-1727, Mart 1727
+(Snelgrave «March 1726-7»), 14.4.1882, 3.12.1892 var; Abomey 1893'ün TDV dayanağı açılmadı. #730: 1.11.1978 var; bitiş
+Ocak 1979'un dayanağı («within two months», Byrnes s.203-204) **AÇILAMADI** (archive.org 401; LoC adresi 404).
+
+### Hüküm
+
+YANLIŞ+BEYANSIZ = **0** → **birleşebilir** (607ca78cb).
