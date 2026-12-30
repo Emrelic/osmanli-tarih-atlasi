@@ -2069,3 +2069,23 @@ TDV «Benin»: Fransız birlikleri 1893'te Abomey'e girdi. General Dodds'un bild
 ## Ç-KWAHU-1888 — Kwahu'nun İngiliz himayesine girişi (30 Aralık 2026, MAC, dal gezi-afrika-3012)
 
 Basel Mission Archives kataloğu: antlaşma D-01.49.IV.69 günü 8 Şubat 1888; koloniye kabul raporu D-01.49.V.85 günü 12 Mayıs 1888. Belgelerin kendisi okunmadı. Atlas antlaşma gününü kullanır (m-945124). AÇIK.
+
+## Ç-LABUAN-1841 — Labuan'ın İngiltere'ye geçişi (30 Aralık 2026, gezi-dogu-asya2, m-027427)
+
+TDV bruney: 1841 · D. G. E. Hall (1981) bl. 31: 1844 önerisi, 1846 antlaşması · IBS No. 45 s. 5: 1847. Hall ve IBS bağımsız; atlas 1847-01-01 seçti (noktanın kırılmasıyla aynı). KAPANDI.
+
+## Ç-AMIENS-1802 — Amiens Antlaşması 25 mi 27 Mart mı (30 Aralık 2026, gezi-dogu-asya2, m-026727)
+
+Okunan kaynaklar iki günü de veriyor (ön imza ve imza ayrımı olabilir); hakem sonucu yok, AÇIK.
+
+## Ç-AYUTTHAYA-1569 — Ayutthaya'nın düştüğü gün (30 Aralık 2026, gezi-dogu-asya2)
+
+W. A. R. Wood (1924): 30 Ağustos Pazar; takvimde 30 Ağustos 1569 Salı. Hall (1981): Ağustos 1569. Atlas ay düzeyinde 1569-08-01; hakem sonucu yok, AÇIK.
+
+## Ç-PESVA-1818 — Peşva II. Baji Rao'nun teslim günü (30 Aralık 2026, gezi-dogu-asya2)
+
+Cambridge History of India V: 18 Haziran 1818 · atlas (maratha künyesinin sonu): 3 Haziran 1818. Hakem sonucu yok, AÇIK.
+
+## Ç-CAVA-1811 — Cava kapitülasyonunun günü (30 Aralık 2026, gezi-dogu-asya2, m-944138)
+
+D. G. E. Hall (1981), s. 522: 17 Eylül 1811 · M. C. Ricklefs (2001): 18 Eylül. Atlas 17 Eylül; hakem sonucu yok, AÇIK.

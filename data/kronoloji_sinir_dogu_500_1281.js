@@ -9193,7 +9193,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Harvey 1555 yılı verir (gün yok)."
  },
  { "kimlik":"m-013649","toprak":true, 
-  "t": "1752-01-01",
+  "t": "1752-04-23",
   "devlet": "konbaung",
   "taraflar": [
    "konbaung",
