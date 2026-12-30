@@ -70,13 +70,15 @@ ANTLASMALAR = [
     {"ad": "Küçük Kaynarca Antlaşması", "t": "1774-07-21", "savas_basi": "1768-10-08",
      "alicilar": ["rusya"]},
     {"ad": "Yaş Antlaşması", "t": "1792-01-09", "savas_basi": "1787-08-17",
-     "alicilar": ["rusya", "avusturya"]},
+     # Avusturya Yaş'ta taraf değil (kendi barışı Ziştovi, 1791); listede olsa Unna/Orşova
+     # şeridi bu antlaşmaya yazılırdı (B-33).
+     "alicilar": ["rusya"]},
     {"ad": "Bükreş Antlaşması", "t": "1812-05-28", "savas_basi": "1806-12-22",
      "alicilar": ["rusya"]},
     {"ad": "Edirne Antlaşması", "t": "1829-09-14", "savas_basi": "1828-04-26",
      "alicilar": ["rusya", "yunanistan"]},
     {"ad": "Berlin Antlaşması", "t": "1878-07-13", "savas_basi": "1877-04-24",
-     "alicilar": ["rusya", "avusturya", "sirbistan", "romanya", "bulgaristan"]},
+     "alicilar": ["rusya", "avusturya", "sirbistan", "romanya", "bulgaristan", "karadag"]},
     # Libya, Balkan Harbi antlaşmalarında değil UŞİ'de gitti — ayrı savaş, ayrı
     # pencere. Aynı listeye konunca 593 bin km² Balkan kaybı gibi görünüyordu.
     {"ad": "Uşi (Ouchy) Antlaşması", "t": "1912-10-18", "savas_basi": "1911-09-29",
@@ -84,6 +86,16 @@ ANTLASMALAR = [
     {"ad": "Londra ve Bükreş antlaşmaları", "t": "1913-08-10", "savas_basi": "1912-10-08",
      "alicilar": ["yunanistan", "sirbistan", "bulgaristan", "karadag"]},
 ]
+
+# Alıcı kimliğinin haritada gövdesini taşıyabilecek kimlikler. Künyeler döneme göre
+# bölünmüş (Karlofça'nın Macaristan'ı `macaristan-habsburg`ta boyanır, `avusturya`da
+# değil); yalnız ana kimliğe bakınca alıcı sessizce düşüyordu (B-33).
+GOVDE_KIMLIKLERI = {
+    "avusturya": ["avusturya", "habsburg", "macaristan-habsburg"],
+    "sirbistan": ["sirbistan", "sirbistan-prensligi", "sirbistan-kralligi"],
+    "bulgaristan": ["bulgaristan", "bulgaristan-prensligi", "bulgaristan-kralligi"],
+    "iran": ["iran", "afsar"],
+}
 
 # yaklaşıklık toleransı (derece). Taralı gövde ince ayrıntı taşımak zorunda
 # değil; dosya boyutu daha önemli.
@@ -450,10 +462,12 @@ def main():
             continue
         alicilar = []
         for aid in a["alicilar"]:
-            sonra, dv = devlet_govdesi(aid, a["t"])
-            if sonra is None:
+            bulunan = [(g, v) for g, v in (devlet_govdesi(k, a["t"])
+                       for k in GOVDE_KIMLIKLERI.get(aid, [aid])) if g is not None]
+            if not bulunan:
                 print("     · %-24s %s: gövde yok, atlandı" % (a["ad"][:22], aid))
                 continue
+            sonra, dv = unary_union([g for g, _ in bulunan]), bulunan[0][1]
             kesisim = onceki.intersection(sonra)
             # 🔴 27 Ağustos 2026 — SESSİZ DÜŞÜRME KAPATILDI.
             # Bu iki dal hiçbir şey basmadan `continue` ediyordu. Ölçüldü
@@ -485,7 +499,8 @@ def main():
                 # Pasarofça'da Mora'yı KAYBETTİ, Avusturya Yaş'ta hiçbir şey almadı.
                 print("     · %-22s %-22s atlandı (%.0f km², eşik 2000)" % (a["ad"][:20], dv.get("ad", aid)[:20], km2))
                 continue
-            alicilar.append({"id": aid, "ad": dv.get("ad", aid),
+            alicilar.append({"id": aid,
+                             "ad": isgalci_adi(aid, a["t"]) if aid == "avusturya" else dv.get("ad", aid),
                              "renk": dv.get("renk", "#888"), "parca": parca})
             print("     · %-22s %-22s %6.0f bin km²  %d parça"
                   % (a["ad"][:20], dv.get("ad", aid)[:20], km2 / 1000, len(parca)))
