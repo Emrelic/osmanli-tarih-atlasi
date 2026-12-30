@@ -1,2 +1,5 @@
 1813-01-13#1	Lenkeran: madde canlida yok (kare baska maddeye ait)
 1813-01-23#1	Mekke geri alindi: veri Misir diyor, canli karede Mekke petegi soluk/boyasiz
+1291-06-18#1 aragon · Mayorka veride aragon (1285-11-19→1298), canli harita (kosu 1228) hala Mayorka Kralligi ciziyor
+1340-10-30#1 kastilya · kamera odagi degistirildi (Algeciras)
+1282-01-01#1 aragon · kamera odagi degistirildi (Palermo)

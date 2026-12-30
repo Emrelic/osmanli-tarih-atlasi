@@ -7060,7 +7060,7 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «İspanya» (https://islamansiklopedisi.org.tr/ispanya): «Navarra Krallığı’nın ikiye ayrılması ile Aragon ve Kastilya krallıkları meydana geldi (1035)»; Gran Enciclopèdia Catalana, «regne de Lleó»: «Amb Ferran III s’uniren definitivament els regnes de Lleó i Castella (1230)» (yıl; gün için bkz. León künyesi). · IBER-KRON-1028",
   kronoloji:[
     { kimlik:"m-023148", odak_yer:["Toledo"], t:"1230-09-24", tur:"birlesme", b:"III. Fernando, Kastilya ve León taçlarını kalıcı olarak birleştirdi" },
-    { kimlik:"m-023871", odak_yer:["Toledo"], t:"1340-10-30", tur:"savas", b:"Río Salado Savaşı'nda Merînî-Gırnata ittifakını yendi" },
+    { kimlik:"m-023871", odak_yer:["Cezîretülhadrâ (Algeciras)","Cebelitarık (Gibraltar)"], t:"1340-10-30", tur:"savas", b:"Río Salado Savaşı'nda Merînî-Gırnata ittifakını yendi" },
     { kimlik:"m-024687", odak_yer:["Toledo"], t:"1469-10-19", tur:"birlesme", b:"İsabel, Aragon veliaht prensi Fernando ile evlendi" },
     { kimlik:"m-024751", odak_yer:["Toledo"], t:"1479-01-19", tur:"son", ic_not_ham_b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti (bkz. [[aragon]], [[ispanya]])", b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
     { kimlik:"m-021863", odak_yer:["Toledo"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle I. Fernando Kastilya kralı unvanını aldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz]" }
@@ -7072,7 +7072,7 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «İspanya» (https://islamansiklopedisi.org.tr/ispanya): «Navarra Krallığı’nın ikiye ayrılması ile Aragon ve Kastilya krallıkları meydana geldi (1035)»; «Aragon önce Katalonya ile birleşti (1164)». Katalan Taçlarıyla birleşme: Gran Enciclopèdia Catalana, «corona catalanoaragonesa». · IBER-KRON-1028",
   kronoloji:[
     { kimlik:"m-022704", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"II. Alfonso, Aragon Krallığı ile Barselona Kontluğu'nu birleştirdi" },
-    { kimlik:"m-023525", odak_yer:["Zaragoza"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
+    { kimlik:"m-023525", odak_yer:["Palermo"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
     { kimlik:"m-024750", odak_yer:["Zaragoza"], t:"1479-01-19", tur:"son", b:"II. Fernando'nun Kastilya ile evliliği tacı fiilen birleştirdi", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
     { kimlik:"m-021860", odak_yer:["Zaragoza"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
