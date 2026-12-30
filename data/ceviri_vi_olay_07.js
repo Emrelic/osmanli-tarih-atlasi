@@ -1,6 +1,7 @@
 /* ÇEVİRİ vi · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("vi","olay",{
+"OLAYLAR_ORTACAG_IRAN_TURAN:1200-01-01:0":{"b": ["Tekiş mất; con trai Alâeddin Muhammed trở thành Khwarazmshah (1200–1220)", "0de3145a"], "d": ["Khi Tekiş mất năm 1200, con trai ông Alâeddin Muhammed kế vị; ông bước vào cuộc tranh đấu với các sultan Ghurid Shihabuddin Muizzuddin và Giyaseddin Shamseddin.", "3db15bf6"]},
 "OLAYLAR_ORTACAG_IRAN_TURAN:1204-01-01:0":{"b": ["Vùng Isparta bị chinh phục dưới thời Kılıcarslan III", "3e08afbf"], "d": ["Sau khi Süleyman Şah II mất năm 1204, vùng Isparta bị chinh phục trong thời trị vì bảy tám tháng của con trai ông Kılıcarslan III.", "6870c992"]},
 "OLAYLAR_ORTACAG_IRAN_TURAN:1204-01-01:1":{"b": ["Shihabuddin của Ghurid đến Khwarazm, đánh bại quân Khwarazm ở Karasu và vây Gurganj; rút lui khi quân Qara Khitai đến", "82766346"], "d": ["Shihabuddin cùng đạo quân lớn đến Khwarazm, đánh bại quân Khwarazm ở Karasu và vây kinh đô Gurganj; ông buộc phải rút lui khi quân Qara Khitai, mà Alâeddin đã cầu viện, kéo đến.", "b6ce5bcd"]},
 "OLAYLAR_ORTACAG_IRAN_TURAN:1204-01-01:2":{"b": ["Alâeddin Muhammed chiếm Nishapur, Merv và Sarakhs từ người Ghurid", "d33a0ee9"], "d": ["Người Ghurid, sau khi chiếm Merv và Tus, muốn lấy Khorasan; Alâeddin Muhammed chiếm Nishapur, Merv và Sarakhs (1204).", "95773b7a"]},
@@ -885,6 +886,5 @@ Ceviri.ekle("vi","olay",{
 "OLAYLAR_T5_1000A:1108-03-04:0":{"b": ["Sadaka của Mazyadid chết ở Nu'maniyya, Hilla thuộc về Seljuk", "e5ecea7c"], "d": ["Muhammed Tapar đánh bại Sadaka; con trai ông Dubays bị bắt làm tù binh và không được phép trở về Hilla.", "be1e2910"]},
 "OLAYLAR_T5_1000A:1111-01-01:0":{"b": ["İlarslan lấy lại Elbistan từ Tancred", "923962c2"], "d": ["İlarslan, atabeg của Tuğrul Arslan, melik Malatya, lấy lại Elbistan do Tancred, Thân vương Antioch, đã chiếm.", "ce0754bd"]},
 "OLAYLAR_T5_1000A:1112-01-01:0":{"b": ["Belek của Artuqid làm chủ Harput", "83425a6e"], "d": ["Belek b. Behrâm, cháu Artuk Bey, làm chủ Harput và lập ra beylik lấy Palu làm trung tâm.", "ff838897"]},
-"OLAYLAR_T5_1000A:1116-01-01:0":{"b": ["Niğde dưới quyền Nhà nước Seljuk Anatolia (Rum) — chứng cứ có niên đại trong nguồn", "dfb24c4b"], "d": ["Nguồn cho thấy thành phố Niğde vào thời điểm này nằm dưới sự cai quản của Nhà nước Seljuk Anatolia (Rum); chủ sở hữu trước đó không có niên đại trong nguồn (bản đồ hiển thị thời kỳ trước thời điểm này là khoảng trống).", "a887c210"]},
-"OLAYLAR_T5_1000A:1117-01-01:0":{"b": ["Dubays trở về Hilla", "9bc0e03a"], "d": ["Sau cái chết của Muhammed Tapar, Dubays đã có thể đến Hilla dưới thời Sultan Mahmud của Seljuk Iraq.", "d9aec87c"]}
+"OLAYLAR_T5_1000A:1116-01-01:0":{"b": ["Niğde dưới quyền Nhà nước Seljuk Anatolia (Rum) — chứng cứ có niên đại trong nguồn", "dfb24c4b"], "d": ["Nguồn cho thấy thành phố Niğde vào thời điểm này nằm dưới sự cai quản của Nhà nước Seljuk Anatolia (Rum); chủ sở hữu trước đó không có niên đại trong nguồn (bản đồ hiển thị thời kỳ trước thời điểm này là khoảng trống).", "a887c210"]}
 });

@@ -1,6 +1,7 @@
 /* ÇEVİRİ fr · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("fr","olay",{
+"OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1248-04-26:0":{"b": ["Ferdinand III prend Séville après un siège de dix-huit mois", "51d47adc"], "d": ["Après des années de guerre et un siège de dix-huit mois, le roi de Castille Ferdinand III s'empara de Séville (646/1248) ; environ 400 000 personnes durent quitter la région et la Grande Mosquée fut transformée en église.", "8b3923b7"]},
 "OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1248-04-26:1":{"b": ["Les Mérinides prennent Fès, Salé et Taza", "72873723"], "d": ["Les Mérinides prirent Fès, Salé et Taza aux Almohades en 646 (1248) ; entre 1250 et 1255, la plus grande partie du Maghreb extrême échappa aux Almohades.", "18b1696f"]},
 "OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1251-03-26:0":{"b": ["Les Mérinides prennent Rabat et Salé", "f30ab4c7"], "d": ["Le souverain mérinide Abû Yahyâ Abû Bakr b. Abdülhak s'empara de Rabat et de Salé en 649 (1251).", "5d34514a"]},
 "OLAYLAR_ORTACAG_BEKLEYEN_ACIK:1262-01-01:0":{"b": ["Byzance reprend le sud de la Morée : Monemvasie, Mistra, Maïna et Géraki", "38ca5412"], "d": ["Villehardouin, fait prisonnier à Pélagonia, céda à Byzance, pour être libéré, les forteresses de Monemvasie, Mistra, Maïna (Mani) et Géraki ; Byzance récupéra ainsi son premier territoire durable en Morée, et Mistra devait devenir plus tard le centre du despotat de Morée.", "73396d3a"]},

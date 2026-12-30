@@ -1,6 +1,7 @@
 /* ÇEVİRİ vi · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("vi","olay",{
+"OLAYLAR_T5_1000A:1117-01-01:0":{"b": ["Dubays trở về Hilla", "9bc0e03a"], "d": ["Sau cái chết của Muhammed Tapar, Dubays đã có thể đến Hilla dưới thời Sultan Mahmud của Seljuk Iraq.", "d9aec87c"]},
 "OLAYLAR_T5_1000A:1118-05-06:0":{"b": ["Mahmud được tuyên bố là sultan Seljuk Iraq ở Baghdad — Nhà nước Seljuk Iraq được thành lập", "18babf94"], "d": ["Sau cái chết của Muhammed Tapar, con trai ông Mahmud được caliph tuyên bố là sultan; Nhà nước Seljuk Iraq được lập ra. Baghdad cùng Mosul và Tikrit vẫn thuộc sultanate Seljuk Iraq, Azerbaijan (Maragha, Nakhchivan) cũng thuộc phần của Seljuk Iraq. Tikrit trong nguồn năm này được ghi là iqta của shahna Baghdad.", "cf36af86"]},
 "OLAYLAR_T5_1000A:1119-01-01:0":{"b": ["Ioannes II Komnenos lấy lại Denizli", "cb523c0f"], "d": ["Hoàng đế Byzantium Ioannes II Komnenos buộc chỉ huy Seljuk ở Laodikeia là Alp Kara phải rút lui; vùng đất Denizli lại chuyển về Byzantium (mục Byzantium cho niên đại 1120).", "7a7c6d25"]},
 "OLAYLAR_T5_1000A:1120-01-01:0":{"b": ["Aksungur el-Ahmedîlî được cử đến Maragha", "7a3d6deb"], "d": ["Sultan Mahmud cử Aksungur el-Ahmedîlî đến Maragha; atabegate Ahmedîlî định cư tại thành phố.", "3616b62c"]},
