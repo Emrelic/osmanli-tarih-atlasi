@@ -2372,7 +2372,7 @@ Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu otu
 | B-OSM-VERI-1223-4 | 23.12 | EMRELİC | **Çankırı 1413-1417 (m-009323)** | `d:` 1413'ten Osmanlı; madde 1417'de Kasım Bey'e verildiğini söylüyor. Aday: Y. Yücel 1964; okunmadı. | akademik kaynak | açık |
 | B-OSM-VERI-1223-5 | 23.12 | EMRELİC | **Yanova 1693 (m-012991)** | `d:` sonu 1693-01-01, madde 05-27. Gün veren akademik kaynak bulunamadı. | kaynak | açık |
 | B-OSM-VERI-1223-6 | 23.12 | EMRELİC | **Tilimsan 1552/1554 (m-011255)** | `d:` 1552-01-01, madde 1554 «kesin fetih». Akademik kaynak okunmadı. | kaynak | açık |
-| B-OSM-VERI-1223-7 | 23.12 | EMRELİC | **Meciboj 1686/1699 (m-012871)** | Madde 1686 tahliye; `d:` 1699-09-22 (Stolicki). Çelişki, kaynak okunmadı. | kaynak | açık |
+| B-OSM-VERI-1223-7 | 23.12 | EMRELİC | **Meciboj 1686/1699 (m-012871)** | Madde 1686 tahliye; `d:` 1699-09-22 (Stolicki). Çelişki, kaynak okunmadı. | kaynak | kapandı 30.12 (gezi-osmanli3: Zapadenko ve Leskiv 2022 okundu; `isg:` lehistan 1673-10-18..1678-09 ve 1686..1699-09-22) |
 | B-OSM-VERI-1223-8 | 23.12 | EMRELİC | **Lahsa 1838-1840 Mısır denetimi (m-015342)** | Zincirde modellenmemiş; madde günü 1841-10-01 kaynaksız. | Kelly/Winder | açık |
 | B-OSM-VERI-1223-9 | 23.12 | EMRELİC | **Tebriz 1054 (m-004585)** | Zincir 1054-01-01, madde 04-12 (1 Muharrem 446). Öneri: iki uç 04-12; TDV bu oturumda açılmadı. | teyit | açık |
 | B-OSM-VERI-1223-10 | 23.12 | EMRELİC | **Artvin/Tûs/Zerenc 1157 (m-005775)** | Üç ayrı gün: 01-01, 02-13, 04-26. | kaynak | açık |
@@ -3736,5 +3736,28 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Yerleşim kaydı yok: Suda, Spinalonga, Granbosa (1669-1715 Venedik üsleri), Galata-Pera (künye 1267-1453). Eklenirse zincir kaynakları hazır: denetim/DENIZ-KOMSU-3012.tsv.
 - Dubrovnik: künye 1808-01-31’e kadar sürer, dilim 1806-05-27’de Fransa’ya geçer (m-014520). 1806-1808 Fransız işgali olarak gösterilmesi önerilir; bu iki yıl için kaynak okunmadı.
 - Venedik künyesi 1797-05-12’de biter, İyon dilimleri 1797-10-17’ye (Campo Formio) kadar Venedik’tir; bu dalda değişmedi.
-- Yedi Ada: dilimler 1800-03-21, m-014392 1800-04-02 der. İkisi aynı günün Jülyen ve Gregoryen karşılığı olabilir; kaynakta sınanmadı.
+- Yedi Ada: KAPANDI (deniz-osmanli3-3012): dilimler ve işgal uçları 1800-04-02 oldu (Jülyen 21 Mart).
+- Künye borcu: Brienne/Zorzi (Ayamavra ile Vonitsa 1331-1362, haritada `napoli`) ve Boua Spata (İnebahtı 1378-1407, haritada `epir-despotlugu`) için ayrı künye yok.
+- Missolonghi’nin İnebahtı’ya bağlılığını gösteren kaynak yok (1281-1821 zinciri abi merkezden).
+- Setton, The Papacy and the Levant II: metin archive.org nüshasından okundu; denetçi nüshayı yasal açık kopya saymadı. Monemvasia 1460-1464 başka kaynakla teyit edilmeli.
 - Balyabadra 1715: dilim 1715-07-01; Mora Kastelli’nin düşüşü ağustos başı (Setton 1991). Kentin günü bulunamadı.
+
+## B-GEZI-OSMANLI3-3012 — Osmanlı gezisi, üçüncü tur (dal gezi-osmanli3-3012, 30.12.2026)
+
+- [ ] B-GEZI-OSMANLI3-3012-1: Yanova'nın (Ineu) 1693'te Habsburg'a geçiş günü için okunmuş kaynak yok; eski gün duruyor.
+- [ ] B-GEZI-OSMANLI3-3012-2: Salona'nın Fetret sonrası Osmanlı'ya dönüş günü bulunamadı (Miller yalnız sıra verir).
+- [ ] B-GEZI-OSMANLI3-3012-3: dogu-macar-kralligi künyesinde Osmanlı tâbiliği 1529-08-19'da başlar, yerleşimlerin `v:` dönemi 1526-11-10'da. Künye değişikliği ayrı karar ister.
+- [ ] B-GEZI-OSMANLI3-3012-4: 1788-1792'de Koburg'un kolordusu kuzeybatı Boğdan'daydı (Botoşani, Dorohoi, Roman). ESBE yer ve gün vermiyor; Avusturya işgali çizilmedi. Eflak'ın Bükreş, Krayova, Tırgu Jiu ve Turnu Severin dışındaki yerleri 1789-1791'de işgalsiz görünür.
+- [ ] B-GEZI-OSMANLI3-3012-5: Kiklad adalarının kendi isyan günleri arandı, bulunamadı (Gordon, Finlay I, Phillips okundu; yalnız Tinos 2 Mayıs 1821). Öteki 15 ada Mayıs 1821, ay düzeyi. Siros, İskiros, İskopelos, İskiatos ve Nikarya okunmadı, Osmanlı kaldı. Rusların 1770-1774'te Nakşa'yı üs edinmesi (Belleten 268) çizilmedi.
+- [ ] B-GEZI-OSMANLI3-3012-12: 1828-29 işgalinin tahliyesi. Günü okunan: Edirne 20.11.1829, Kars 26.06.1830, Silistre 11.09.1836. Üst sınır: Dobruca ve Varna 02.12.1830; Erzurum, Ardahan, Bayezid Kars'ın günüyle. Yaklaşık: Burgaz, Aydos, İslimye, Yanbolu Mayıs 1830.
+- [x] B-GEZI-OSMANLI3-3012-13: Kapandı (30.12.2026). Memleketeyn 1769-74 ve 1788-92 ile Floci 1806 işgallerinde ESBE dayanağı kaldırıldı; Kaşirin 2024, Iorga IV-V (1911-13), Engin–Keçeci 2026, Doğanay 2024 ve Epure 2025 okundu. Günü çıkmayıp ay düzeyine inen: Akkirman 1770, İbrail 1770, Krayova 1771 ve 1789, Yaş 1788, Kili 1790. Bulunamayan: Krayova'nın 1773'te kısa süre geri alınması, Kalas'ın 1769-70 kışındaki el değiştirme günleri (çizilmedi). Okunamadı: Fedakar, Akkirman 1768-74 (İSAM dosyası açılmadı).
+- [ ] B-GEZI-OSMANLI3-3012-14: Bayburt, Demotika, İpsala ve Enez'in 1829'daki kısa Rus işgali çizilmedi (Chesney, Moltke gün verir; Bayburt iki kez el değiştirdi).
+- [ ] B-GEZI-OSMANLI3-3012-6: Hunzah ve Tlyarata (Avar Hanlığı) beyanlı boşluktur; motor boşluğu 1578-1606'da Osmanlı, sonra komşu rengiyle dolduruyor. Künye ister (MOTOR LİSTESİ; kök borç postit-257).
+- [ ] B-GEZI-OSMANLI3-3012-7: Necid'in güneyi (Dilem, Havta, Leylâ) 1819-08-13'ten sonra beyanlı boşluktur, haritada düz Osmanlı rengiyle dolar. Motor dolgusu (MOTOR LİSTESİ).
+- [ ] B-GEZI-OSMANLI3-3012-8: Aynı gün başlayıp biten küçük kareler: her Chrome oturumunun ilk bir ya da iki karesi yanlış boyayla gelebiliyor (1813-10-05 ve 1814-03-01 kareleri 1915 boyasıyla geldi, yeniden çekildi).
+- [ ] B-GEZI-OSMANLI3-3012-9: Larnaka (Tuzla) 1570-07-02 çıkarmasında Venedik görünür, Limasol geçer; çıkarma yerinin günü ayrı okunmadı.
+- [ ] B-GEZI-OSMANLI3-3012-11: Karesi açılamayan 9 gün: 1403-06-01, 1478-06-15, 1481-01-01, 1500-08-09, 1515-09-15, 1552-08-01, 1658-09-02, 1687-09-29, 1696-07-19. Sekizinin günü veride değişti ya da madde yayındaki sitede henüz yok; koşu 1228'den sonraki ilk yayında bakılacak. 1700-01-01 – 1788-08-26 EMRELIC'te (dal gezi-osmanli4-3012).
+- [ ] B-GEZI-OSMANLI3-3012-15: Kosova'nın 1689-90 Avusturya işgali Priştine, Kosova Ovası ve Prizren'de çizildi. Yenipazar, Peç, İştip ve Kumanova'nın günü okunmadı, çizilmedi. Üsküp'te Piccolomini'nin raporu geri çekilme der, Iorga Ocak 1690'a dek asker yazar; çizilmedi.
+- [x] B-GEZI-OSMANLI3-3012-16: KAPANDI (deniz-osmanli3-3012): Benefşe (Monemvasia) 1690 kaybı 12 Ağustos 1690 (Cornaro’nun raporu, Setton 1991). Noktanın peteği koşudan sonra görünür.
+- [ ] B-GEZI-OSMANLI3-3012-17: 1624-1638 arasında Semâve, Kürne ve Vâsıt arasındaki bataklık haritada boş. Orada o yıllarda yaşayan yerleşim yok (Nâsıriye 1869, Ammâre 1700). Sahibini gösteren kaynak aranmadı (MOTOR LİSTESİ).
+- [ ] B-GEZI-OSMANLI3-3012-10: Zile 1393-98, Necran ve Harc boşlukları beyanlıdır; kaynak bulunmadı.
