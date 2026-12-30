@@ -12,7 +12,7 @@ Dal `paris1947-3112`. Bu dosyadaki eklemeler Koşu 1228'de yoktur; bu veriyi iç
 | Amasya emirliği | VAR | `amasya-emirligi` | 1381-1393 |
 | Mezrûî (Mombasa) | VAR, kendi rengi yeni | `mezrui-mombasa` | 1814-1837 |
 | Âiz (Asîr) | VAR | `aiz` | 1918-1920; öncesi kaynaksız, borçta |
-| Karenni | YENİ | `karenni` | Loikaw 29.01.1889-01.04.1937 (bitiş beyanlı) |
+| Karenni | YENİ | `karenni` | Loikaw 29.01.1889-04.01.1948 |
 | Etrurya | YENİ | `etrurya-kralligi` | Floransa, Pisa, Siena, Volterra 12.08.1801-10.12.1807 |
 | Ambrosian | YENİ | `ambrosian-cumhuriyeti` | Milano 14.08.1447-26.02.1450 |
 | Bulala | YENİ | `bulala` | Mao 1382-1580 |
@@ -24,7 +24,7 @@ Dal `paris1947-3112`. Bu dosyadaki eklemeler Koşu 1228'de yoktur; bu veriyi iç
 | Kunduz | YENİ | `katagan-mirligi` | Kunduz 1819-1859 |
 | Allada | YENİ | `allada-kralligi` | 1575-1724 |
 | Whydah | YENİ | `whydah-kralligi` | Ouidah 1671-1727; 1625-1671 boşluk |
-| Tokat | YENİ | `tokat-emirligi` | 09.02.1381-1385 (iki uç da yaklaşık) |
+| Tokat | YENİ | `tokat-emirligi` | Aralık 1381-1385 (iki uç da yaklaşık) |
 | Tırhala / Tesalya | YENİ | `tesalya-hakimligi` | 7 yer, 1359-1382 |
 | 1918 Sibirya hükûmeti | YENİ | `sibirya-gecici-hukumeti` | 18 yer, 31.05-18.11.1918 |
 | Ceneviz tonu | DEĞİŞTİ | `cenova` | Denize benzeyen mavi yerine `ceneviz` kahverengisi |
