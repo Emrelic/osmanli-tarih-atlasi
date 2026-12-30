@@ -1096,7 +1096,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"arnavutluk-iskenderbey", ad:"Arnavutluk (Kastriota Direnişi)", tur:"prenslik", bolge:"balkanlar",
-  f:"1443-01-01", t:"1479-01-25", baskent:"Krujë", harita:"arnavutluk",
+  f:"1443-11-28", t:"1479-01-25", baskent:"Krujë", harita:"arnavutluk",
   ozet:"Arnavut direniş birliğinin ömrü (ülke sürekliliği, tek hanedan değil); İskender Bey (Skanderbeg) 1443'te isyan başlattı, 17 Ocak 1468'de öldü — direniş Kruja (1478) ve İşkodra'nın (1479) düşmesine kadar sürdü.",
   kaynak:"iskender-bey",
   kronoloji:[
@@ -10967,8 +10967,8 @@ window.DEVLETLER = [
     { kimlik:"m-029063", odak_yer:["Kiev"], t:"1918-12-14", tur:"son", b:"Hetmanlık çöktü; Skoropadski çekildi, Direktuvar yönetimi devraldı.", kaynak:"Encyclopedia of Ukraine, 'Hetman government'; 'Directory of the Ukrainian National Republic'" }
   ] },
 { id:"epir-despotlugu", ad:"Epir (Yanya) Despotluğu — Tocco dönemi dâhil", tur:"prenslik", bolge:"balkanlar",
-  ad_donem:[{f:"1204-04-13", t:"1449-01-01", ad:"Epir Despotluğu", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
-  f:"1204-04-13", t:"1449-01-01", boya_gerekli:true,
+  ad_donem:[{f:"1204-04-13", t:"1449-03-24", ad:"Epir Despotluğu", kaynak:"Ad değişmedi: künye adındaki dizin notu / ikinci ad harita etiketine yazılmaz."}],
+  f:"1204-04-13", t:"1449-03-24", boya_gerekli:true,
   ozet:"IV. Haçlı Seferi sonrası Epir'de kurulan Bizans ardılı despotluk; Sırp, Arnavut ve Tocco yönetimlerinden geçerek 1430'da Yanya'nın Osmanlı'ya teslimiyle sona erdi. Harita rengi verilmedi (Yanya haritada bizans boyasıyla — ayrı iş).",
   kaynak:"TDV, 'Yanya' maddesi — «1204'teki IV. Haçlı Seferi'nden sonra Despot I. Mikael Angelos (Komnenos) ... Yunan Epiros Despotluğu'nu kurdu / Yanya 1430'un Ekim ayında 'Türkler'in Beylerbeyi' Sinan Paşa'ya teslim oldu»", ic_not:"29.12.2026: t 1430-10-09'dan (Yanya'nın düşüşü) 1449'a çekildi: Tocco beyleri Arta'da 1449'a kadar sürdü (Treccani «Arta», yalnız yıl). · DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (TDV `yanya`: '1204'teki IV. Haçlı Seferi'nden sonra Despot I. Mikael Angelos (Ko) dayanak olamaz, değiştirildi. TDV t icin yalniz AY (Ekim 1430) verir, gun yok: 9 Ekim akademik sayfada teyitsiz. f: TDV yalniz 1204 yili; 13 Nisan 1204 gunu Konstantinopolis'in dususudur (TDV haclilar), Epir kurulus gunu degil. Gun hassasiyeti beyanli yaklasiklik.",
   not:"30 Eylül 2026 KUNYE-UYGULA-0930. 🟡 TANIKLIK SINIRI: bu uç kuruluş/yıkılış günü DEĞİL, kaynağın devleti VAR gösterdiği en uç gündür (uydurma yok; gerçek ömür daha uzun). f: '1204'ten SONRA' — yıl kaynakta yok; f = IV. Haçlı'nın İstanbul'u alış günü (bizans künyesi 1204-04-13), kuruluşun ALT sınırı. t: AY hassasiyeti (Ekim 1430); çekirdekteki 1430-10-09 günü TDV'de yok. Britannica ana maddesi 1204-1337 der (1337 Bizans'a dönüş); bu künye Tocco dönemini de kapsar.",
