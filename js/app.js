@@ -14489,6 +14489,20 @@ function _farkOzeti(degisim) {
 // degisim: [{i, once, sonra}] · onceStr: "YYYY-MM-DD" · kirilma/sonIdx: gün indeksi
 // 🆕 `kademe` (DALGA-0074 H-0013) — verilirse üç kademe düğmeleri eklenir.
 // `aynı gün` kutusu bunu VERMEZ (o bir antlaşma değil): orada davranış birebir eski.
+// 30.12.2026 (İskoçya 1707-05-12) — POSTIT-150'nin deliği antlaşma OLMAYAN maddede de
+// vardı: o gün dönemi olmayan noktanın peteği haritada komşusunun rengindedir ama
+// yanıp sönmüyordu. Yalnız maddeye bağlı bir değişimle AYNI once→sonra çiftini alan
+// petek döner; çağıran kenarını çizmez (kendi başına bölge değil).
+// `onceStr` kırılmadan önceki gün → [{ i, once, sonra }]
+function _emilenDegisim(degisim, onceStr) {
+  var SG = window.SUZGEC, cift = {}, var_ = {};
+  if (!SG || !SG.emilenSahipsizler || !degisim.length) return [];
+  degisim.forEach(function (d) { cift[d.once + ">" + d.sonra] = 1; var_[d.i] = 1; });
+  return SG.emilenSahipsizler(window.YERLESIMLER || [], degisim.map(function (d) { return d.i; }),
+                              onceStr, onceStr, SG.gunKaydir(onceStr, 1), null)
+    .filter(function (e) { return !var_[e.i] && cift[e.k1 + ">" + e.k3]; })
+    .map(function (e) { return { i: e.i, once: e.k1, sonra: e.k3 }; });
+}
 function _farkKutusuCiz(o, kutuEl, yazi, degisim, anaMetin, onceStr, kirilma, sonIdx, kademe) {
   var Y = window.YERLESIMLER || [], liste = [];
   var x0 = 180, y0 = 90, x1 = -180, y1 = -90;
@@ -14527,20 +14541,11 @@ function _farkKutusuCiz(o, kutuEl, yazi, degisim, anaMetin, onceStr, kirilma, so
                  savasOncesi: _sahipRengi(e.k1), fiili: _sahipRengi(e.k2), antSonrasi: _sahipRengi(e.k3),
                  k1: e.k1, k3: e.k3 });
   });
-  // 30.12.2026 (İskoçya 1707-05-12): aynı delik antlaşma OLMAYAN maddede de vardı —
-  // o gün dönemi olmayan noktanın peteği komşusunun rengindedir ama yanıp sönmüyordu.
-  // Yalnız maddeye bağlı bir değişimle AYNI once→sonra çiftini alan petek eklenir;
-  // kenarı çizilmez (kendi başına bölge değil).
-  if (!kademe && window.SUZGEC && window.SUZGEC.emilenSahipsizler) {
-    var ciftler = {}, listede = {};
-    degisim.forEach(function (d) { ciftler[d.once + ">" + d.sonra] = 1; listede[d.i] = 1; });
-    var sonraStr = window.SUZGEC.gunKaydir(onceStr, 1);
-    window.SUZGEC.emilenSahipsizler(Y, degisim.map(function (d) { return d.i; }), onceStr, onceStr, sonraStr, null).forEach(function (e) {
-      if (listede[e.i] || !ciftler[e.k1 + ">" + e.k3]) return;
-      liste.push({ pi: ANT_FARK.petAd[Y[e.i].ad], once: _sahipRengi(e.k1), sonra: _sahipRengi(e.k3), ad: Y[e.i].ad, kenar: 0,
-                   savasOncesi: SAYDAM, fiili: _sahipRengi(e.k1), antSonrasi: _sahipRengi(e.k3), k1: "", k3: e.k3 });
-    });
-  }
+  // Dönemsiz noktaların petekleri (bkz. _emilenDegisim); antlaşmada bunu kademe yapar.
+  if (!kademe) _emilenDegisim(degisim, onceStr).forEach(function (e) {
+    liste.push({ pi: ANT_FARK.petAd[Y[e.i].ad], once: _sahipRengi(e.once), sonra: _sahipRengi(e.sonra), ad: Y[e.i].ad, kenar: 0,
+                 savasOncesi: SAYDAM, fiili: _sahipRengi(e.once), antSonrasi: _sahipRengi(e.sonra), k1: "", k3: e.sonra });
+  });
   var fsYerel = [];
   // Bölge geometrisi: PETEK_GOVDE[pi] → PETEK_GOVDE_PARCA poligonları (MultiPolygon).
   function ozellikleriKur() {
@@ -18673,15 +18678,16 @@ function maddeyeDarKirp(o) {
   function oynat() {
     var G = window.PETEK_GOVDE, P = window.PETEK_GOVDE_PARCA, fs = [];
     if (!G || !P) { if (tamGun) oncesiSonrasiKirp(o.gi); return; }
-    r.secilen.forEach(function (d) {
+    var emilen = _emilenDegisim(r.secilen, SG.gunKaydir(K.gun, -1));
+    r.secilen.concat(emilen).forEach(function (d, n) {
       var y = Y[d.i], ix = y ? G[ANT_FARK.petAd[y.ad]] : null;
       if (!ix || !ix.length) return;
       var once = _sahipRengi(d.once), sonra = _sahipRengi(d.sonra);
       fs.push({ type: "Feature",
                 // POSTIT-144: `koyu` burada kazananın tonuydu (antlaşma kutusu kaybedeninkini
                 // veriyordu) — iki yol aynı dili konuşsun.
-                properties: { once: once, sonra: sonra, koyu: koyuTon(once), koyuSonra: koyuTon(sonra), ad: y.ad, kenar: 1,
-                              savasOncesi: once, fiili: once },
+                properties: { once: once, sonra: sonra, koyu: koyuTon(once), koyuSonra: koyuTon(sonra), ad: y.ad,
+                              kenar: n < r.secilen.length ? 1 : 0, savasOncesi: once, fiili: once },
                 geometry: { type: "MultiPolygon", coordinates: ix.map(function (j) { return P[j]; }) } });
     });
     if (!fs.length) { if (tamGun) oncesiSonrasiKirp(o.gi); return; }
