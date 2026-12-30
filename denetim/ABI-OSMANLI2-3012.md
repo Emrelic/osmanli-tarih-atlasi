@@ -1,6 +1,15 @@
 # Abi merkez — 121 AÇILAMADI dönem, ikinci kaynak turu (30.12.2026, dal abi-osmanli2-3012)
 
-Sonuç: **doğrulandı 80 · değişti 1 (İşkodra zeta, ABI3'te bölündü) · kaldı 40** (toplam 121). Bu turda gün, sahip, madde değiştirilmedi; yalnız merkez dönemlerinin `kaynak` alanı yazıldı.
+Sonuç (etiket taramasından sonra): **tam doğrulanan 58 · kısmen 22 · değişti 1 (İşkodra zeta, ABI3'te bölündü) · kaldı 40** (toplam 121). Gün, sahip, madde değiştirilmedi; yalnız merkez dönemlerinin `kaynak` alanı yazıldı.
+
+## Etiket taraması (30.12.2026, denetçi: origin/ornek-arap-3012, GİRMEZ)
+
+Ölçüt: "tam" = sahip ve dilimin iki ucunun yılı aktarılan kaynak metninde var (1281 ve 2000 pencere uçları sayılmaz). Değilse etiket "KISMEN: kaynak şunu der: … KISMEN SEBEBİ: …".
+
+- Kısmen (22): İzmit 2 · Kütahya 1080, 1204 · İstanbul 395 · Şumnu 1281 · Avlonya 1281 · Temeşvar 1281, 1716 · Lugos 1332, 1716 · Haram 1281, 1716 · Ayasuluk 2 · Behisni 1000, 1084, 1186 · Cizre 1108, 1251 · Ahıska 26.05.1918, 04.06.1918.
+- Gün: Kütahya 1080, Behisni 1084, Cizre 1108 ve İzmit MÖ 75 günleri kaydın kendi TDV alıntısında açıkça yazılı olduğu için kaldı (TDV'ye yeni istek yapılmadı, kayıttaki alıntı okundu); çelişkiler Ç-YIL-3012. Yeni madde yok.
+- Ahıska 04.06-30.10.1918: sahip artık okunmuş kaynaklı (Mamedov-Adıbelli 2026: 4 Haziran antlaşmasıyla Osmanlı kontrolü; Çini Şimşek 2020: 10 Haziran'da alındı). 26.05-04.06 Gürcistan sahibi gösterilemedi (BEYANLI).
+- Aşağıdaki "Sınırlar" ve tablo tarama öncesi sayımdır.
 
 Sınırlar:
 - "Doğrulandı" çoğunlukla **yıl düzeyinde**; birçok kaynak ülke/bölge genelidir, yeri adıyla anmaz. Gün teyidi sınırlıdır.
