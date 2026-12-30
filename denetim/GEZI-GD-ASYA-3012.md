@@ -1,6 +1,6 @@
 # Gezi — Seylan, Nepal ve Güneydoğu Asya (30.12.2026, dal gezi-dogu-asya2-3012)
 
-**BİRLEŞMEYE HAZIR:** aşağıdaki "KASA düzeltmesi"ni ekleyen commit (eski işaret 5aee473df geçersiz). `denetle`, `paketle`, `push_kapisi` koşturulmadı.
+**BİRLEŞMEYE HAZIR:** dalın son commit'i; aşağıdaki "KASA düzeltmesi" ile (eski işaret 5aee473df geçersiz). `denetle`, `paketle`, `push_kapisi` koşturulmadı.
 
 Görüntüler koşu 1228 haritasıdır; hepsi tam boy, tek tek açıldı. Bu daldaki düzeltmeler koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür.
 
