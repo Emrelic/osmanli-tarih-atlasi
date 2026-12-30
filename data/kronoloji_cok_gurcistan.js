@@ -75,9 +75,9 @@ window.KRONOLOJI_COK_GURCISTAN = [
   kaynak:"TDV tiflis ('1521'de Gürcistan'a karşı sefer düzenleyen Şah İsmâil aynı yıl Tiflis'i ele geçirdi')" },
 
 { kimlik:"m-010953","toprak":true,  t:"1535-01-01", kesinlik:"yil", devlet:"guria-prensligi", devletler:["guria-prensligi","samtshe-atabegligi","imereti"], taraflar:["guria-prensligi","samtshe-atabegligi","imereti"],
-  b:"Güryel, Acara'yı Samtshe atabekliğinden geri aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
+  b:"Güryel, Acara ve Çaneti'yi Samtshe atabekliğinden geri aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Hulo (Acara)", yer:"Hulo (Acara)",
+  yer_id:"Hulo (Acara)", yer:"Hulo (Acara), Makhalak’auri, Hopa, Sarp", odak_yer:["Makhalak’auri","Hopa","Sarp"],
   d:"İmereti Kralı III. Bagrat, Ağustos 1535'te Ahılkelek yakınında Atabek Kvarkvare'yi yenip esir aldı. Kendisine yardım eden Güryel'e Acara ve Çaneti'yi bıraktı. Acara 1574'te Osmanlı sancağı olarak deftere yazıldı.",
   ic_not_d:"GEZI-BEYLIK-3012: madde «Acara Osmanlı'ya geçti» idi. ÇELİŞKİ (Ç-ACARA-1535): TDV acara 'Acara'nın fethi 1535'te gerçekleşti' der (kayıttaki alıntı, bugün açılmadı), TDV gurcistan 1479 verir. Harita Shashikadze'yi izler; savaşın günü 13 Ağustos 1535, geçiş günü verilmez.",
   kaynak:"Z. Shashikadze, Herald of Oriental Studies 6/2 (2023), s. 36 ve s. 48 dipnot 24 · TDV acara (karşı tanık)" },
