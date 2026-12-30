@@ -1,0 +1,93 @@
+# birlesik11-3112: ceviri isteyen maddeler, birlesik10 5df9172fd (son ceviri turu) ile metin karsilastirmasi; onceki dal listelerinin yerine gecer
+# kimlik	ne	t	dosya	baslik
+m-010820	d	1526-10-23	olaylar_avmac_b_1029.js	I. Ferdinand Bohemya kralı seçildi — Habsburg Bohemya tacını aldı
+m-010824	d	1526-12-17	olaylar_ek.js	I. Ferdinand Macar kralı ilân edildi — Batı ve Kuzey Macaristan Habsburg tacına
+m-011464	d	1566-09-07	kronoloji_macaristan.js	Sigetvár Kuşatması ve Kanuni'nin ölümü
+m-011527	gun	1571-08-01	kronoloji_cok_arnavut.js	Bar (Antivari) ve Ülgün (Dulcigno) Venedik'ten alındı — Arnavut kıyısında fetih tamamlandı
+m-011851	d	1594-01-01	kronoloji_sinir_avrupa_orta.js	Habsburg kuvvetleri Nógrád kalesini Osmanlı'dan geri aldı
+m-012374	gun	1638-08-06	kronoloji_cok_arnavut.js	Venedik donanması Avlonya'ya saldırdı — tazminatla kapanan kriz
+m-012471	d	1645-12-16	kronoloji_sinir_avrupa_orta.js	Linz Barışı: I. Rákóczi György yedi Macar kontluğunu aldı
+m-012696	d+yer	1667-02-09	olaylar_ek16.js	Andrusovo Mütarekesi — Kiev ve Sol Yaka Ukrayna Rusya'ya geçti
+m-012836	d	1683-10-27	kronoloji_sinir_avrupa_orta.js	Estergon, Parkan zaferinden sonra Jan Sobieski ve Habsburg müttefiklerince Osmanlı'dan alındı
+m-012877	d	1686-09-02	olaylar_ek3.js	Budin'in kaybı — 145 yıllık Macar başkenti
+m-013039	d	1697-10-30	kronoloji_sinir_avrupa_orta.js	Ryswick Barışı (İmparator–Fransa): Freiburg im Breisgau ve Breisach Avusturya'ya iade edildi
+m-013049	d	1699-01-26	olaylar.js	Karlofça Antlaşması — ilk büyük toprak kaybı
+m-013055	d	1699-01-26	kronoloji_sinir_lehistan_ukrayna_1028.js	Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü
+m-013278	d	1718-07-21	olaylar_ek5.js	Pasarofça Antlaşması — Mora kazanıldı, Belgrad ve Banat kaybedildi
+m-013536	d	1739-09-18	olaylar.js	Belgrad Antlaşması — Belgrad, Semendire ve kuzey Sırbistan'ın geri alınışı
+m-013615	d	1748-10-18	kronoloji_sinir_avrupa_bati.js	Aachen Antlaşması — Guastalla Parma ve Piacenza Dükalığı'na katıldı
+m-013926	d	1776-07-04	kronoloji_sinir_avrupa_orta.js	Bukovina sınır senedi imzalandı
+m-013969	d	1779-05-13	kronoloji_sinir_avrupa_orta.js	Teschen Barışı: Innviertel Avusturya'ya geçti
+m-014041	b	1784-05-11	kronoloji_macaristan.js	II. József'in Latince yerine Almancayı idare dili yapması
+m-015547	d	1853-07-03	olaylar_p0056.js	Rus ordusunun Prut'u geçip Memleketeyn'i (Eflak-Boğdan) işgale başlaması — Kırım Savaşı'na giden yol
+m-015558	b+d+gun	1854-06-03	kronoloji_habsburg.js	Avusturya, Rusya'dan Eflak ve Boğdan'ı boşaltmasını istedi
+m-015655	b+d	1859-01-01	kronoloji_dogu_afrika.js	Fransa'nın Obok'u yerel idarecisinden kiralaması
+m-015743	d	1861-06-13	olaylar_p0068.js	Çerkezlerin Soçi'de toplanıp Osmanlı, İngiltere ve Fransa'dan yardım istemesi
+m-015803	gun	1864-03-04	olaylar_p0917kosu13.js	Ruslar Tuapse'deki eski Velyaminovski kalesini yeniden aldı
+m-015930	gun	1869-04-20	olaylar_ek2.js	Mecelle'nin ilk kitabı yürürlükte
+m-015933	gun	1868-03-05	olaylar_ek7.js	Mecelle-i Ahkâm-ı Adliyye çalışmaları başladı
+m-016155	d	1878-06-04	olaylar_ek.js	Kıbrıs'ın İngiliz idaresine bırakılması
+m-016303	d+gun+yer	1884-07-14	olaylar_ek16.js	Britanya'nın kuzey Somali kıyısında himaye kurması — Somaliland'ın başlangıcı
+m-016389	b+d+gun	1889-06-02	olaylar_2s_0918.js	İtalya Keren'i aldı, ardından Asmara'yı işgal etti
+m-016424	d+gun+yer	1891-01-01	olaylar_ek16.js	Müleydâ Savaşı — İkinci Suud Devleti'nin sonu, Necid Râşidîler'e geçti
+m-016612	b+d+gun	1901-09-02	olaylar_2s_0919.js	İngilizler Yola'yı aldı — Adamava'nın batısı Kuzey Nijerya'ya katıldı
+m-016886	d+yer	1912-11-28	olaylar_2s_0920.js	Arnavutluk'un istiklâlinin ilânı — Avlonya'da İsmâil Kemali
+m-016903	d+yer	1913-04-23	olaylar_2s_0920.js	İşkodra'nın Karadağlılar tarafından işgali
+m-016905	d+yer	1913-05-14	olaylar_2s_0920.js	Karadağ İşkodra'yı boşalttı; büyük devletlerin uluslararası kolordusu şehre girdi
+m-016907	d	1913-05-30	olaylar.js	Londra Antlaşması — Rumeli'nin kaybı
+m-016909	d+yer	1913-05-30	kronoloji_sinir_avrupa_orta.js	Londra Antlaşması: Arnavutluk'un sınırları büyük devletlere bırakıldı
+m-016916	gun	1913-05-05	olaylar_2s_0920.js	İbn Suud Lahsa'yı aldı — Osmanlı'nın Körfez kıyısındaki hâkimiyetinin sonu
+m-016918	d+gun+yer	1913-07-22	olaylar_ek.js	Edirne'nin geri alınışı
+m-016927	d+yer	1913-08-10	kronoloji_sirbistan.js	Bükreş Antlaşması — İkinci Balkan Savaşı'nın sonu, toprak kazanımları kesinleşti
+m-016929	d+yer	1913-09-29	olaylar_ek5.js	İstanbul Antlaşması: Bulgaristan ile barış ve Edirne'nin tescili
+m-016935	b+d+yer	1913-11-14	olaylar_ek5.js	Atina Antlaşması: Yunanistan ile barış, Selanik ve Yanya'nın devrinin onayı
+m-016936	b	1913-11-14	kronoloji_balkan.js	Atina Antlaşması — Yunanistan'la barış; Selanik ve Yanya'nın devrinin onayı, Girit'ten feragatin teyidi
+m-025069	b	1526-10-23	devletler.js	I. Ferdinand Bohemya kralı seçildi (Bohemya tacı Habsburg'a geçti; Macar tacı 17 Aralık 1526)
+m-025901	b	1685-08-11	devletler.js	Morosini Koron'u aldı: Venedik'in Mora fethi başladı
+m-028841	b	1913-05-04	devletler.js	Abdülazîz bin Suûd Lahsâ'ya girdi; Osmanlı garnizonu Katar üzerinden Basra'ya çekildi.
+m-033887	d	1632-04-13	kronoloji_alman_1517_1648.js	Wallenstein'ın imparatorluk ordusunun başına yeniden getirilmesi
+m-038751	d	1576-10-12	kronoloji_habsburg_a.js	II. Maximilian öldü
+m-038864	d	1687-09-21	kronoloji_venedik_mora_1684_1718.js	Morosini Atina'yı kuşattı
+m-038869	d	1693-05-26	kronoloji_venedik_mora_1684_1718.js	Doge Morosini filonun başında Venedik'ten yeniden denize açıldı
+m-038902	d	1743-05-12	kronoloji_alman_habsburg_ek.js	Maria Theresia'nın Bohemya'da kraliyet gücünü sembolik olarak üstlenmesi (Prag taç töreni)
+m-038925	d	1786-03-06	kronoloji_venedik_son_yuzyil_1718_1797.js	Emo'nun Sfax'a 1786 bombardımanları başladı (6, 18, 22 Mart, 30 Nisan, 4 Mayıs)
+m-961001	YENI	1912-10-18	olaylar_ek10.js	Bulgar ordusu sınırı aştı: Mustafapaşa’nın işgali
+m-961002	YENI	1912-10-29	olaylar_ek10.js	Lüleburgaz Bulgarların eline geçti
+m-961003	YENI	1912-11-07	olaylar_ek10.js	Çorlu’nun Bulgar işgali
+m-961004	YENI	1912-11-13	olaylar_ek10.js	Tekirdağ’ın Bulgar işgali
+m-961005	YENI	1912-10-28	olaylar_ek10.js	Nevrokop’un Bulgar işgali
+m-961006	YENI	1912-11-06	olaylar_ek10.js	Serez ve Drama’nın Bulgar işgali
+m-961007	YENI	1912-11-05	olaylar_ek10.js	Petriç ve Doyran’da Bulgar idaresi
+m-961008	YENI	1912-11-19	olaylar_ek10.js	Dedeağaç’ın Bulgar işgali
+m-961009	YENI	1912-10-30	olaylar_ek10.js	Karadağ ordusu İpek ve Taşlıca’da
+m-961010	YENI	1912-11-28	olaylar_ek10.js	Sırplar Adriyatik’te: Draç ve Leş’in işgali
+m-961011	YENI	1913-03-14	olaylar_ek10.js	Yunan ordusu Güney Arnavutluk’ta: Ergiri ve Tepedelen
+m-961012	YENI	1913-04-30	olaylar_ek10.js	Sırp ordusu Arnavutluk kıyısından çekildi
+m-961013	YENI	1913-07-14	olaylar_ek10.js	Tekirdağ ve Çorlu geri alındı
+m-961014	YENI	1913-07-21	olaylar_ek10.js	Kırklareli, Lüleburgaz ve Vize geri alındı
+m-961015	YENI	1914-03-31	olaylar_ek10.js	Yunan ordusu Güney Arnavutluk’tan çekiliyor; Rumlar özerklik ilân etti
+m-961016	YENI	1913-07-22	olaylar_ek10.js	Osmanlı birlikleri Mustafapaşa’ya girdi
+m-961017	YENI	1912-10-31	olaylar_ek10.js	Yunan donanması İmroz’u işgal etti
+m-961018	YENI	1912-11-01	olaylar_ek10.js	Hımara Yunanistan’a katıldığını ilân etti
+m-963001	YENI	1848-07-01	kronoloji_sinir_avrupa_orta.js	Rus ordusu Boğdan'a girdi
+m-963002	YENI	1848-09-28	kronoloji_sinir_avrupa_orta.js	Rus ordusu Bükreş'e girdi
+m-963003	YENI	1851-05-01	kronoloji_sinir_avrupa_orta.js	Rus ve Osmanlı birlikleri Eflak ile Boğdan'dan çekildi
+m-963004	YENI	1853-10-15	kronoloji_sinir_avrupa_orta.js	Rus birlikleri Krayova'ya yerleşti
+m-963005	YENI	1854-05-15	kronoloji_sinir_avrupa_orta.js	Rus birlikleri Küçük Eflak'ı bıraktı
+m-963006	YENI	1854-08-01	kronoloji_sinir_avrupa_orta.js	Rus ordusu Bükreş'ten çekildi
+m-963007	YENI	1854-08-20	kronoloji_sinir_avrupa_orta.js	Avusturya ordusu Eflak'a girdi
+m-963008	YENI	1854-09-02	kronoloji_sinir_avrupa_orta.js	Ruslar Boğdan'ı boşalttı, yerlerini Avusturya birlikleri aldı
+m-963009	YENI	1857-03-23	kronoloji_sinir_avrupa_orta.js	Avusturya ordusu Eflak ve Boğdan'dan çekildi
+m-963010	YENI	1884-12-26	kronoloji_sinir_afrika.js	Kuzey Somali kabileleri İngiliz himayesini kabul etti
+m-963011	YENI	1886-01-27	kronoloji_sinir_afrika.js	Varsangeli kabilesi İngiliz himayesine girdi
+m-963012	YENI	1894-05-05	kronoloji_sinir_afrika.js	İngiltere ile İtalya Somali'deki nüfuz bölgelerini ayırdı
+m-963013	YENI	1854-03-24	kronoloji_sinir_avrupa_orta.js	Rus ordusu Tuna'yı geçip Kuzey Dobruca'yı işgal etti
+m-963014	YENI	1854-06-23	kronoloji_sinir_avrupa_orta.js	Ruslar Silistre kuşatmasını kaldırdı
+m-963015	YENI	1854-09-02	kronoloji_sinir_avrupa_orta.js	Ruslar Dobruca'yı boşalttı
+m-964001	YENI	1854-03-13	olaylar_ek10.js	Ruslar Kırım Savaşı’nda Soçi’deki Navaginsk kalesini boşalttı
+m-964002	YENI	1864-04-06	olaylar_ek10.js	Rus birlikleri Soçi’ye döndü ve Dahovski karakolunu kurdu
+m-964003	YENI	1888-12-09	olaylar_ek10.js	Avsa sultanı Danakil kıyısını İtalyan toprağı olarak tanıdı
+m-964004	YENI	1862-03-11	kronoloji_sinir_afrika.js	Fransa Danakil reislerinden Obok’u satın aldı
+m-964005	YENI	1878-07-12	olaylar_ek10.js	Kıbrıs’ın idaresi İngilizlere teslim edildi
+m-964006	YENI	1914-11-05	olaylar_ek10.js	İngiltere Kıbrıs’ı ilhak etti
+m-964007	YENI	1884-09-21	kronoloji_sinir_afrika.js	Tacûra sultanı ülkesini Fransa’ya bıraktı

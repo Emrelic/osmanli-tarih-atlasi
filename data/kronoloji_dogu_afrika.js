@@ -990,9 +990,9 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"İngiliz seyyahı Sir Richard Francis Burton 1854 Ekiminde geldiği Zeyla'da nahiye müdürü el-Hac Ali Şârmârkī tarafından karşılandı. Burton'un Harar yolculuğu, Avrupa'nın iç Somali'yi keşfinin başlangıcıdır.",
   kaynak:"TDV `zeyla`: \"İngiliz seyyahı Sir Richard Francis Burton 1854 Ekiminde geldiği Zeyla‘da nahiye müdürü el-Hac Ali Şârmârkī tarafından karşılandı\"" },
 
-{ kimlik:"m-015655","toprak":true,  taraflar:["somali"], t:"1859-01-01", b:"Fransa'nın Ubûk'u (Obock) sömürge ilân etmesi", tur:"toprak", onem:4, dunya:2, kapsam:"dis", yer_id:"Tacûra",
+{ kimlik:"m-015655","toprak":false,  taraflar:["somali"], t:"1859-01-01", b:"Fransa'nın Obok'u yerel idarecisinden kiralaması", tur:"siyaset", onem:3, dunya:1, kapsam:"dis", yer_id:"Obok",
   etiket:["toprak-kayip","konu-askeri"],
-  d:"Fransa 1859'da mahallî idarecisinden kiraladığı Somali'nin kuzey ucundaki Ubûk'u (Obock) sömürgesi ilân etti ve Osmanlıların bütün engelleme çabalarına rağmen burada Fransız Somalisi adıyla bir sömürge yönetimi kurdu. Bugünkü Cibuti'nin temeli budur.", ic_not_d:"Obock atlasta yerleşim olarak KAYITLI DEĞİL; en yakın kayıtlı nokta Tacûra kullanıldı.",
+  d:"Fransa 1859'da Somali'nin kuzey ucundaki Obok'u (Ubûk) yerel idarecisinden kiraladı. Yer 1862'de antlaşmayla Fransa'ya bırakıldı. Fransa, Osmanlıların engelleme çabalarına rağmen burada sonradan Fransız Somalisi adlı bir sömürge yönetimi kurdu.", ic_not_d:"Mülkiyet 11 Mart 1862 antlaşmasıyla geçti (m-964004); bu kart 1859 kirasını anlatır, harita değişmez. TDV somali kira ile sömürge ilanını tek cümlede verir · GEZI-OSMANLI10-3112",
   kaynak:"TDV `somali`: \"Fransa 1859'da mahallî idarecisinden kiraladığı Somali'nin kuzey ucundaki Ubûk'u (Obock) sömürgesi ilân edip Osmanlılar'ın bütün engelleme çabalarına rağmen burada Fransız Somalisi adıyla bir sömürge yönetimi kurdu\"" },
 
 { kimlik:"m-015800","toprak":true,  taraflar:["somali"], t:"1864-01-01", b:"Zeyla'da Osmanlı idaresinin yeniden kurulması ve Ebû Bekir Şüheymî'nin tayini", tur:"idari", onem:3, dunya:1, kapsam:"ic", yer_id:"Zeyla",

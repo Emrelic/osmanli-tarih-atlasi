@@ -147,6 +147,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-HAVVA-1223-MENELIK-OLUM | 23.12 | II. Menelik'in ölüm günü (m-016891) | UNESCO GHA VII (Aralık 1913, ay) ↔ atlas 1913-01-02; L. de Coppet 1930-31 + Bairu Tafla (bağımsız) | **1913-12-12**. İki bağımsız kaynak günü verir, GHA VII ayı teyit eder. Veri önerisi: kronoloji_dogu_afrika.js:738 → 1913-12-12 (uygulanmadı, veri işi) | HAVVA hakemi denetim/CELISKI-HAKEM-HAVVA-1223.md (kisi-kart-havva-1223-k3 f0ea541e2) |
 | Ç-HAVVA-1223-ATAHUALPA (+ Ç-TEYIT2-1216-1 ile aynı konu) | 23.12 | Atahualpa'nın idam günü (m-010920) | Prescott, *Conquest of Peru* (1847) + EB 1911: 29.08.1533 ↔ J. H. Rowe, *Histórica* 2/1 (PUCP 1978; Loredo 1958'e dayanır) + A. Kolata, *Ancient Inca* (Cambridge 2013) + Cook (ELAHC) + Hemming (1970): 26.07.1533 | **26.07.1533** (Jülyen). Prescott'un 29.08'i reddedildi. Beyan: Rowe ile Kolata'nın ortak soydan gelmesi olası (Kolata'nın dayanağı okunmadı). Atlas m-010920 zaten 26 Temmuz, veri değişikliği yok | HAVVA hakemi 23.12 (kisi-kart-havva-1223); defter-kasa-1223 |
 | Ç-UMIT-GUN-1913-11-01 | 21.12 | İmroz ve Bozcaada'nın 1913-11-01'de Osmanlı'ya «dönüşü» (atlas, m-016932 + yerlesimler.js d: 1913-11-01→1920-04-23) | Çapa 2017, Karadeniz İncelemeleri 22:91-108 · Belenli 2019, Atatürk Yolu 64:79-82 · Münüsoğlu 2020, ASOBİD 7:88-89 · Tağmat 2018 · TDV imroz · TDV bozcaada (altısı tam metin, hakem raporu Mac'te) ↔ Söylemezoğlu Hatıraları (ters diyor; birincil OKUNMADI, sayılmadı) | KALDIRILDI. Yunan işgali Ekim 1912; 14.02.1914 Büyük Devlet notası (adalar Türkiye'ye) uygulanmadı; adalar Lozan'a (24.07.1923, md.12) kadar fiilen Yunan elinde, Mart 1916'dan İngiliz üssü (beyanlı). Fiilî devir: Bozcaada 20.09.1923; İmroz 04.10.1923 (Yunan çekilişi 15.09.1923). 1913-11-01 = büyük olasılıkla 14.11.1913 (Jülyen 1.11) Atina Antlaşması'nın yanlış okunuşu — TAHMİN, kaynak yok. Veri: s:yunanistan t→1923-09-20 / 1923-10-04, ardından tbmm-turkiye→1923-10-29; m-016932 silindi, iki yeni madde (1923-09-20, 1923-10-04). | dal postit-323 |
+| Ç-UMIT-GUN-1913-11-01 (gösterim) | 30.12 | İmroz ve Bozcaada 30.05.1913-1923 gösterimi | ek karar; yeni kaynak yok | Genel koordinatör: hukuken Osmanlı (01.11.1922’den TBMM) + isg: Yunanistan, fiilî devre dek (20.09 ve 04.10.1923). 21.12 kararı yalnız «1913 dönüşü»nü kaldırmıştı; uçlar aynı | GEZI-OSMANLI8-3112 |
 | Ç2 | 19.11 | Maskat'tan Portekizlilerin çıkarılışı | TDV 'Maskat' (1630) ↔ Iranica (Cunha 2009) + EB 1911 'Muscat' (1650) | YIL 1650 (borç A8: EMRELİC 19, Emre'nin "üçüncü kaynaklara danış" emriyle). GÜN teyitsiz → borç C24 | BORC-DEFTERI A8 |
 | Ç15 | 09.12 | Hannover ilhak günü 1866 | LeMO 10-01 ↔ IEG-Mainz HGISG patent + Preuß. GS 10-03 | 1866-10-03 (MACAIR 9 ARALIK kararı; veri taşıması bekliyor) | denetim/ALMANYA-H5-1866-1209.md |
 | Ç16 | 09.12 | Macaristan–Habsburg geçişi 1526 | atlas 12-17 ↔ 12-16 | 16 Aralık (Emre kararı; taşıma bekliyor, borç C-KASA-1209a) | denetim/ALMANYA-A16-ON-OLCUM-1209.md |
@@ -1206,7 +1207,7 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 
 | No | Durum | Karar ve teyit edenler | Uygulama |
 |---|---|---|--- · main notu (teyit/P6): |---|---|---|---|---|---|--- |
-| Ç-UMIT-S78-1 | 16.12 | UMIT 16 ARALIK | Kıbrıs İngiliz idaresi fiili devir günü (1878) | Hertslet Map of Europe by Treaty IV (4 Haziran sözleşmesi, gün vermiyor); kaynak adayları 11 / 12 / 22-23 Temmuz 1878 | ARAŞTIRILMADI | Hill, History of Cyprus IV veya FO belgesi gerekir; atlas değeri kalır |
+| Ç-UMIT-S78-1 | 16.12 | UMIT 16 ARALIK | Kıbrıs İngiliz idaresi fiili devir günü (1878) | Hertslet Map of Europe by Treaty IV (4 Haziran sözleşmesi, gün vermiyor); kaynak adayları 11 / 12 / 22-23 Temmuz 1878 | KAPANDI 30.12.2026 (GEZI-OSMANLI10-3112) | 12 Temmuz 1878: C. W. J. Orr, Cyprus under British Rule (1918; archive.org cyprusunderbriti00orrc, okundu 30.12.2026) ve A Handbook of Cyprus (1907; archive.org handbookofcyprus00hutc, okundu 30.12.2026). 15 Temmuz padişah onayı, 22 Temmuz Wolseley’in göreve başlaması |
 | Ç-UMIT-S78-2 | 16.12 | UMIT 16 ARALIK | Angra Pequena (Alman himayesi) günü 1884 | Keltie 1895 ve atlas 7 Ağustos 1884 ↔ Hertslet Africa (kendi ? işaretiyle) 15-16 Ağustos 1884 | ARAŞTIRILMADI | Üçüncü akademik kaynak gerekir; atlas değeri kalır |
 | Ç-UMIT-S78-3 | 16.12 | UMIT 16 ARALIK | Berlin Genel Senedi günü 1885 | Hertslet Act metni Done at Berlin 26 Şubat 1885 ↔ Keltie 24 Şubat 1885 | HAKEM SONUCU VAR | 26 Şubat 1885 (birincil metin); Keltie anlatı kaynağı, tek başına yetmez |
 | Ç-UMIT-S78-4 | 16.12 | UMIT 16 ARALIK | Port Hamilton (Gömundo) İngiliz işgali 1885 | Royle 2016: 15 Nisan 1885 ↔ Hansard 1886: 12 Mayıs; Hansard 28 Nisan 1885 işgalin 12 Mayıs öncesi olduğunu gösterir | TEYİTSİZ KALDI | 15 Nisan 1885 lehine, atlas değeri kalır |
@@ -2795,3 +2796,55 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 - Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
 - Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.
 - Ç-BIRLESIK10-3112-2, Lofça 1877: TDV 5 Haziran, 15 Haziran, 23 Ağustos (takvim belirtmez) · Greene 1879 ve Maurice 1905: 17 Temmuz giriş, 26 Temmuz geri alış, 3 Eylül kesin alış (Gregoryen). Seçilen: Greene ve Maurice. KAPANDI.
+
+## Ç-KAYNAK-TEMIZLIK-3012-1 — Andrusovo Mütarekesi'nin günü, 1667 (30 Aralık 2026, kaynak-temizlik)
+
+Visuotinė lietuvių enciklopedija «Andrusovo paliaubos»: 30 Ocak 1667 (Jülyen; = 9 Şubat Gregoryen, atlas günü) · Treccani, Enciclopedia Italiana «Andrusovo»: 13 Ocak 1667. Gale ansiklopedisi (encyclopedia.com) de 30 Ocak der, dayanak sayılmadı. Atlas günü değiştirilmedi. İkinci bağımsız akademik kaynak aranmadı. SÜRÜYOR (m-012696; ikizler m-012691, m-012693, m-012694 ona birleşti).
+
+## Ç-KAYNAK-TEMIZLIK-3012-2 — Płock'un Alman idaresinden çıkışı, Ocak 1945 (30 Aralık 2026, kaynak-temizlik)
+
+Atlas: 17 Ocak 1945; bu Varşova'nın günüdür (m-018407), Płock'a beyanlı yaklaşıklıkla verilmişti · B. Jędrzejewski, «Ostatnie dni okupacji hitlerowskiej w Płocku», Notatki Płockie 15/1 (1970), s. 8-9: Sovyet birlikleri 21 Ocak 1945 sabahı girdi (tek tanık anlatısı). Karar (koordinatör): 17 Ocak kalır, beyan yazılır. İkinci akademik kaynak bulunursa yeniden açılır. AÇIK.
+## Ç-EDIRNE-1913 — Edirne'nin geri alındığı gün (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+TDV «edirne» ve İ. Alp (Karadeniz Araştırmaları XV/60, 2018): 21 Temmuz 1913 · Öztaş - Koçan (Humanitas 11, 2023, s. 292-294, Süer 1981'e dayanır): Bulgarlar 21/22 Temmuz gecesi boşalttı, Enver Bey'in telgrafı 22 Temmuz, saat 10.30. Bağımsız teyit (denetim sonrası, 30.12): Carnegie Report (1914, s. 69): «on the 22d, it recaptured Adrianople» · W. Miller, The Ottoman Empire and Its Successors (1923, s. 515): 22 Temmuz. KARAR: 22 Temmuz 1913; TDV’ye karşı üç ayrı soy (Süer 1981/telgraf, Carnegie, Miller). KAPALI. Kırklareli 21 Temmuz kalır (Öztaş - Koçan ve Carnegie); Miller onu da 22 Temmuz’a koyar.
+
+## Ç-TEKIRDAG-1912 — Tekirdağ'ın Bulgar işgali (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+Ashmead-Bartlett (1913, s. 240): 11 Kasım'dan iki gün sonra (13 Kasım) · Koltuk (Humanitas 12/24, 2024, s. 265): 10 Kasım'a kadar. Atlas 13 Kasım (10 Kasım akşamı şehirde olan tanık), AÇIK.
+
+## Ç-LAHSA-1913 — Lahsa'nın İbn Suûd'a geçişi (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+TDV «lahsa»: 8 Temmuz 1913 · TDV «suudi-arabistan»: 4 Mayıs · A Handbook of Arabia (Admiralty, I.D. 1128; tarama 1920 etiketli, s. 302-303): 5 Mayıs · Kurşun (Belleten 63/236, 1999): Mayıs 1913. KARAR: 5 Mayıs 1913.
+
+## Ç-MULEYDA-1891 — Müleydâ savaşı (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Philby’nin cümlesi savaşı değil Zâmil’in sefere çıkışını Ocak’a koyar. Atlas 1891-01-01 (ay düzeyi; 21 Ocak kaldırıldı), AÇIK. Bakılacak: Lorimer I/1, s. 1140 dolayı; Winder (1965).
+
+## Ç-LONDRA-1913 — Rumeli'de hukukî devir günü (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+Karar genel koordinatörün, denetim raporu DENETIM-BALKANHARBI-3112 üzerine: hukukî sahip Londra Antlaşması'nın imzasına (30 Mayıs 1913) dek Osmanlı, öncesi isg:. Metin: Miller (1923), s. 508-509, md. 2-5; Öztaş - Koçan (2023), s. 276.
+- Atina (14.11.1913) yerine Londra: Selanik, Yanya ve 16 yer. AYNAROZ taşınmadı: md. 5 yarımadayı Ege adalarıyla birlikte büyük devletlere bıraktı; KARAR: 14.11.1913 kalır, öncesi isg: Yunanistan.
+- İstanbul (29.09.1913) yerine Londra: Mustafapaşa, Malko Tırnova, Ahtapolu, Rezve, Kırcaali. Mustafapaşa'da Temmuz (ay düzeyi)-29.09.1913 Osmanlı işgali (Carnegie, s. 134; Öztaş - Koçan, s. 294).
+- Arnavutluk istiklâl ilânı (28.11.1912) yerine Londra: 13 yer; İşkodra ve Drivasto 14.05 yerine. İSTİSNA: Avlonya ve Kanina 28.11.1912 (geçici hükûmetin merkezi; Durham, s. 234 ve 309; Miller, s. 504 ve 508).
+- Önceki kayıt: BORC C-HARITA-1220-2 (20.12, "DOKUNULMADI, istenirse Londra'ya çekilir").
+- Ç-BIRLESIK10-3112-3, Van’ın Safevîlere geçişi: Karataş 2025 22 Eylül 1535 (künyesiz, açılamadı) · TDV irakeyn-seferi: Kanûnî’nin 23 Eylül 1535’te Ahlat’a varışından sonra, gün yok · TDV van: 1536 başı. Seçilen: 1535 sonbaharı, yıl düzeyi (madde ve dilim 1535-10-01, sıra işareti). AÇIK (gün veren ikinci kaynak yok).
+Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Atlas Ocak 1891 (21'ine konuldu, ay düzeyi), AÇIK.
+
+## Ç-BUKRES-1854 — Bükreş'in Ruslarca boşaltılması (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Bogdanoviç II: Ruslar 20 Temmuz Jülyen (1 Ağustos 1854) günü ayrıldı, Ömer Paşa 22 Ağustos'ta girdi · Birbudak (Belleten): Osmanlı birlikleri 6 Ağustos'ta şehri denetim altına aldı · The Annual Register 1854: Türkler 26 Temmuz'da girdi. KARAR: Rus çıkışı 1 Ağustos (Rus resmî tarihi, Birbudak'la uyumlu). Yergöğü çarpışması: Bogdanoviç 7 Temmuz, Annual Register 8 Temmuz; çekilme 7'yi 8'e bağlayan gece sayıldı.
+
+## Ç-AVUSTURYA-1857 — Avusturya'nın Memleketeyn'den çekilmesi (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Birbudak (Belleten; arşiv telgrafı, günü veren tek kaynak): 23 Mart 1857 · Revista de istorie LVC («Austria şi Unirea Principatelor Române»): 30 Mart 1857'ye kadar · Xenopol: Mart 1857. KARAR: 23 Mart.
+
+## Ç-KEREN-1889 — Keren ve Asmara'nın İtalyan işgali (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Treccani: Keren 2 Haziran 1889 (Baldissera), Asmara 3 Ağustos 1889 (Asmara) · Wylde, Modern Abyssinia (1901): ikisi de Aralık 1889. KARAR: Treccani günleri. Asmara'nın harita dilimi antlaşmanın imza gününde (2 Mayıs 1889) kaldı.
+
+## Ç-BABADAG-1854 — Babadağ'ın Ruslarca tutulması (30 Aralık 2026, GEZI-OSMANLI9-3112)
+Bogdanoviç II (1876): 18 Mart Jülyen (30 Mart 1854), Uşakov'un öncüsü · Kovalevski (1868): Kazaklar 15 Mart Jülyen (27 Mart 1854). KARAR: 30 Mart (resmî tarih; şehri tutan birlik); üçüncü kaynak aranmadı.
+
+## Ç-GEZI-OSMANLI10-3112-1 — Soçi’deki Rus kalesinin boşaltılması, 1854 (30 Aralık 2026)
+
+Очерки истории Большого Сочи, c. 1 (ed. V. E. Şçetnev, Soçi Devlet Turizm Üniversitesi, 2006; sochirvio.ru PDF, okundu 30.12.2026), PDF s. 114: Mart 1854 (Jülyen), Navaginsk adıyla · Сб. «История русской армии» (militera.lib.ru/h/sb_istoria_russkoy_armii/85.html, okundu 30.12.2026) ve ESBE «Черноморская береговая линия»: kıyı hattının tamamı Nisan 1854 sonunda. Seçilen: Mart 1854, ay düzeyi (yeri adıyla anan kaynak). AÇIK.

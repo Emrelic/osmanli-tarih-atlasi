@@ -127,6 +127,6 @@ window.KRONOLOJI_BOHEMYA_A = [
   etiket:["1848","prag","slav-kongresi"], yer_id:"Prag",
   d:"Prag'da toplanan Slav Kongresi'nin görüşmeleri, sokaklarda patlayan ciddi karışıklıklarla kesildi; ayaklanma ordu tarafından bastırıldı. Başarısızlık, Çeklerin Habsburg içinde özerklik umudunu geçici olarak kesti.",
   kaynak:"Jolanta Pekacz, «Congress of the Slavs in Prague (1848)», Encyclopedia of 1848 Revolutions (ed. James Chastain, Ohio University), https://people.ohio.edu/chastain/ac/congslav.htm : 12 Haziran'da öğleden sonra başlayan sokak çatışmaları kongreyi kesti",
-  ic_not:"Gregoryen. Çift teyit: encyclopedia.com «Prague Slav Congress» (Europe 1789-1914) de 12 Haziran der." },
+  ic_not:"Gregoryen. Gün tek kaynaklı (Pekacz)." },
 ];
 // Okunamayan/denenmeyen: Gutenberg Lützow 'Bohemia: An Historical Sketch' (gutendex aramasında bulunamadı, zaman aşımı); TDV 'Çekoslovakya/Bohemya' bu turda aranmadı (borç).

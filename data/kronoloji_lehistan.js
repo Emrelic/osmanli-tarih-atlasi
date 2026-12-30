@@ -314,11 +314,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Kral İsveç tahtı üzerindeki iddiasından vazgeçti, Livonya'nın kuzeyi İsveç'te kaldı. Ülke işgalden kurtuldu ama nüfusunun ve servetinin büyük bölümünü yitirmiş hâldeydi.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Olyvos taika» https://www.vle.lt/straipsnis/olyvos-taika/ — «1660 05 03 sutartis tarp Abiejų Tautų Respublikos (ATR) ir Švedijos» ; el-kitabi" },
 
-{ kimlik:"m-012694","toprak":true,  t:"1667-02-09", b:"Andrusovo Mütarekesi — Ukrayna Dinyeper'den ikiye bölündü", tur:"antlasma",
-  onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Smolensk, Çernigov ve Dinyeper'in sol yakası ile Kiev Moskova'ya bırakıldı. Polonya için bu, doğudaki üstünlüğün kesin olarak Rusya'ya geçtiği belgedir; Deulino'da çizilen sınır kalıcı biçimde geri alındı.",
-  kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Andrusovo paliaubos» https://www.vle.lt/straipsnis/andrusovo-paliaubos/ — «paliaubų su Rusija sutartis, sudaryta 1667 01 30» ; el-kitabi · gün: «Andrusovo, Truce of (1667)», Europe, 1450 to 1789: Encyclopedia of the Early Modern World: «the protocol signed on 30 January 1667», https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/andrusovo-truce-1667 (30.12.2026 metni okundu)", ic_not_takvim:"Kaynak günü 30 Ocak 1667 (Jülyen, Rus takvimi) = 9 Şubat 1667 (Gregoryen); atlas günü Gregoryen (CLAUDE.md takvim kuralı; olaylar m-012696 ile aynı). IEU 13 Ocak 1667 verir (CELISKI-DEFTERI Ç-VIKI-3012-1).", yer_kon:[54.2906,31.5092] },
 
 { kimlik:"m-012711","toprak":false,  t:"1668-09-16", b:"II. Jan Kazimierz tahttan çekildi — çöküş uyarısı", tur:"son",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
@@ -385,11 +380,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Son yerli ve muzaffer kralın ölümüyle taht yeniden açık artırmaya çıktı. Bundan sonraki seçimler komşu devletlerin parasıyla ve ordusuyla belirlenecekti.",
   kaynak:"TDV İslâm Ansiklopedisi, «Polonya» (Kemal Beydilli) https://islamansiklopedisi.org.tr/polonya — «Türk tehdidini bertaraf edememiş olarak öldü (17 Haziran 1696)» ; el-kitabi" },
 
-{ kimlik:"m-013051","toprak":true,  t:"1699-01-26", b:"Karlofça — Podolya, Kamaniçe ve Sağ Yaka Ukrayna geri alındı", tur:"antlasma",
-  onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"On bir maddelik antlaşmayla Osmanlı Devleti Podolya'yı boşalttı, Kamaniçe Kalesi'ni tahliye edip yıktırdı ve Ukrayna'daki Kazak hatmanlığını lağvetti (Braslav, Vinnitsa ve Uman'ın bulunduğu Sağ Yaka Ukrayna böylece Lehistan'a kaldı); karşılığında Boğdan'daki Suçeva, Roman, Nemçe, Soroka ve Kampulek kaleleri Osmanlı'ya döndü (24 Receb 1110). Polonya için Karlofça, 1672'de kaybedilenin geri alınmasıdır — ama zaferi kazanan artık cumhuriyet değil, ittifakın büyük ortaklarıydı.",
-  kaynak:"karlofca — Hatmanlık cümlesi: TDV karlofca (A. Özcan), gövdeden okundu · başlık/gövde düzeltmesi", yer_kon:[45.2019,19.9308] },
 
 // ═════════════ IV. SAKSON DÖNEMİ, ÇÖZÜLME ve TAKSİMLER (1697-1795) ═════════════
 { kimlik:"m-013025","toprak":false,  t:"1697-01-01", b:"Sakson elektörü II. August (Güçlü) taç giydi", tur:"hukumdar",
