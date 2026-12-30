@@ -18427,7 +18427,12 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
   var _oto = otoKameraBul(o, null), _otoKonum = !!(_oto && _oto.konum);
   if (_oto) yakinlik = _oto.zoom;
   if (_otoKonum) ofset = [(_oto.x - 0.5) * _kap.width, (_oto.y - 0.5) * _kap.height];
-  var _ortu = _lejantOlc(_kap), _kacis = _ortudenKacir(hedef, yakinlik, ofset, _ortu);   // KAMERA-LEJANT-3112
+  // KAMERA-LEJANT-3112: ölçüm hata verirse lejanttan kaçış atlanır, uçuş sürer.
+  var _ortu = null, _kacis = { ofset: ofset, acik: false };
+  try {
+    _ortu = _lejantOlc(_kap);
+    _kacis = _ortudenKacir(hedef, yakinlik, ofset, _ortu);
+  } catch (e) { console.error("[kamera-lejant]", e); }
   ofset = _kacis.ofset;
   // Aynı devlette art arda olaylarda küçük zoom farkı için kamera oynatılmaz; sınır ötesi karede ve
   // devlet değişince kare yeniden kurulur (yoksa yalnız Fransa beklenirken Osmanlı karede kalırdı).
