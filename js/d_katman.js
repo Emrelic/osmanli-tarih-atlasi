@@ -969,7 +969,7 @@ function _dSur(it) {
   while (!r.done) {
     if (!r.value) { r = it.next(); continue; }
     var v, hata = null;
-    try { v = _dIstekYap(r.value); } catch (e) { hata = e || new Error("?"); }
+    try { v = r.value.hepsi ? r.value.hepsi.map(_dSur) : _dIstekYap(r.value); } catch (e) { hata = e || new Error("?"); }
     r = hata ? it.throw(hata) : it.next(v);
   }
   return r.value;
@@ -979,6 +979,15 @@ function _dSur(it) {
 // yanıt vermiyordu. Üreteç artık kesimi kendisi yapmaz, İSTER: `yield {is, a}`.
 // Eşzamanlı sürücü (_dSur, denetim betikleri) isteği yerinde koşar; haritanın
 // sürücüsü (_dYaslaSur) Web Worker'a yollar. İki yol AYNI işlevi (_dIstekYap) koşar.
+// 🆕 YASLAMA-HIZ-3012: BAĞIMSIZ işler birlikte koşar: `yield {hepsi: [üreteç…]}` hepsi
+// bitince sonuçları VERİLİŞ SIRASIYLA döner. Eşzamanlı sürücü sırayla, harita ayrı
+// işçilerde koşar; birbirinin sonucunu okuyan iş aynı üretecin içinde kalır ⇒ sonuç aynıdır.
+function* _dHepsi(isler) { return isler.length ? yield { hepsi: isler } : []; }
+function _dGrupla(n, anahtar) {                // 0..n-1 → aynı anahtarlılar (sıra korunur)
+  var m = {}, l = [];
+  for (var i = 0; i < n; i++) { var a = "." + anahtar(i); if (!m[a]) l.push(m[a] = []); m[a].push(i); }
+  return l;
+}
 function* _dPcA(islem, girdiler) { return yield { is: "pc", a: [islem, girdiler] }; }
 function* _dSeritTekA(h, w) { return yield { is: "serit", a: [h, w] }; }
 function _dIstekYap(q) {
@@ -1152,9 +1161,13 @@ function _dDuzAlan(mp) {
 // yazılamazsa veren taraf kesilmiş, alan taraf eski kalır = haritada DELİK.
 function* _dPcDayanikli(islem, govde, parcalar) {
   var iz = islem + ":" + _dGovdeSayisi(govde) + ":" + parcalar.map(_dGovdeSayisi).join(",");
+  function kirintisiz(km2) { return [_dYuvarla(govde)].concat(_dKirintisiz(parcalar, km2).map(_dYuvarla)); }
+  // `sonda`: uzayan kesimin takılıp takılmadığını ölçen ikinci yol (bkz. _dIsciKos)
+  var asil = { is: "pc", a: [islem, [govde].concat(parcalar)],
+               sonda: function () { return { is: "pc", a: [islem, kirintisiz(_D_KIRINTI_KM2[0])] }; } };
   try {
     if (_dAsilanIz[iz]) throw new Error(_D_SURE_ILETI);     // geçen sefer asıldı: sınırı bir daha bekleme
-    return yield* _dPcA(islem, [govde].concat(parcalar));
+    return yield asil;
   } catch (e) {
     if (e && e.message === _D_SURE_ILETI) _dAsilanIz[iz] = 1;
     // Kırıntısız ikinci yol (30.12.2026): düşüren de sonsuza sokan da yamaların
@@ -1163,7 +1176,7 @@ function* _dPcDayanikli(islem, govde, parcalar) {
     // toplam alanın binde 2'sinden azı) atılınca 0,4 sn.
     for (var ki = 0; ki < _D_KIRINTI_KM2.length; ki++) {
       try {
-        var ks = yield* _dPcA(islem, [_dYuvarla(govde)].concat(_dKirintisiz(parcalar, _D_KIRINTI_KM2[ki]).map(_dYuvarla)));
+        var ks = ki === 0 && asil.sondaV ? asil.sondaV : yield* _dPcA(islem, kirintisiz(_D_KIRINTI_KM2[ki]));
         // Sağlama: kütüphane hata vermeden de bozuk halka döndürebilir. Sonucun alanı
         // gövde ± yama toplamının dışındaysa kullanılmaz.
         var A0 = _dDuzAlan(govde), P0 = parcalar.reduce(function (t, m) { return t + _dDuzAlan(m); }, 0), A1 = _dDuzAlan(ks), pay = 1 + A0 * 1e-4;
@@ -1282,11 +1295,20 @@ function* _dSeritlerKumeAdim(kayitlar) {
   if (_dKumeOnbellek[anahtar]) return _dKumeOnbellek[anahtar];
   var sonuc = {}, kapsanan = [], dusen = [];
   kayitlar.forEach(function (k) { sonuc[k.id] = { sol: [], sag: [] }; });
+  // Aynı kimliği taşıyan parçalar şerit önbelleğini paylaşır ⇒ aralarında sıralı kalırlar.
+  var gruplar = _dGrupla(kayitlar.length, function (i) { return kayitlar[i].id; });
   for (var wi = 0; wi < _D_SERIT_KM.length; wi++) {
-    var w = _D_SERIT_KM[wi];
+    var kapsamlar = yield* _dHepsi(gruplar.map(function (g) { return genislik(g, wi, _D_SERIT_KM[wi]); }));
+    // Aynı genişlikte iki hattın ikisi de aynı noktayı isteyebilir (iki hattan
+    // eşit uzaklık) — o nokta ikisine de verilir, gövde birleştirmesi
+    // (_dYaslaGuncelle §2) kaynak başına ilk alanı tutar.
+    kapsanan = kapsanan.concat([].concat.apply([], kapsamlar)
+      .sort(function (a, b) { return a.ki - b.ki; }));
+  }
+  function* genislik(grup, wi, w) {
     var buKapsam = [];
-    for (var ki = 0; ki < kayitlar.length; ki++) {
-      var k = kayitlar[ki];
+    for (var gi = 0; gi < grup.length; gi++) {
+      var ki = grup[gi], k = kayitlar[ki];
       if (wi > 0 && _D_SERIT_KM[wi - 1] >= _dSeritAzamiKm(k)) continue;   // C: hata payının ötesi
       try {
         var s = yield* _dSeritTekOnbellekliAdim(k, w);
@@ -1306,22 +1328,21 @@ function* _dSeritlerKumeAdim(kayitlar) {
         var yR = E ? (yield* _dPcA("difference", [s.sag, E])) : s.sag;
         if (yS.length) sonuc[k.id].sol.push(yS);
         if (yR.length) sonuc[k.id].sag.push(yR);
-        if (s.kapsam.length) buKapsam.push({ kt: kt, g: s.kapsam });
+        if (s.kapsam.length) buKapsam.push({ ki: ki, kt: kt, g: s.kapsam });
       } catch (e) { dusen.push(k.id + "@" + w); }
       yield;
     }
-    // Aynı genişlikte iki hattın ikisi de aynı noktayı isteyebilir (iki hattan
-    // eşit uzaklık) — o nokta ikisine de verilir, gövde birleştirmesi
-    // (_dYaslaGuncelle §2) kaynak başına ilk alanı tutar.
-    kapsanan = kapsanan.concat(buKapsam);
+    return buKapsam;
   }
   if (dusen.length) console.warn("D YASLAMA: şerit kurulamadı (atlandı): " + dusen.join(", "));
-  for (var ri = 0; ri < kayitlar.length; ri++) {
-    var r = sonuc[kayitlar[ri].id];
-    r.sol = r.sol.length ? (yield* _dPcA("union", r.sol)) : [];
-    r.sag = r.sag.length ? (yield* _dPcA("union", r.sag)) : [];
-    yield;
-  }
+  yield* _dHepsi(gruplar.map(function* (grup) {
+    for (var ri = 0; ri < grup.length; ri++) {
+      var r = sonuc[kayitlar[grup[ri]].id];
+      r.sol = r.sol.length ? (yield* _dPcA("union", r.sol)) : [];
+      r.sag = r.sag.length ? (yield* _dPcA("union", r.sag)) : [];
+      yield;
+    }
+  }));
   sonuc.anahtar = anahtar;
   _dKumeOnbellek[anahtar] = sonuc;
   return sonuc;
@@ -1421,51 +1442,88 @@ function _dYaslaGosterge(acik) {
 }
 function _dYaslaPlanla(gun) {
   if (typeof _atlama !== "undefined" && _atlama && _atlama.adim < 3) return;   // HIZ-3012: gövdeler henüz eski günün; kapı sonra planlar
-  var is = _dYaslaHazirla(gun);
-  if (!is) return;
+  var it = _dYaslaHazirla(gun);
+  if (!it) return;
+  var is = { hazir: [{ it: it }], kurulu: false };
   _dYaslaIsi = is;
+  _dIsciSira = [];                         // bırakılan işin bekleyen kesimleri koşmasın
   _dYaslaOlcu = { dilim: 0, dilimMax: 0, adimMax: 0, asilan: 0, basla: performance.now(), sure: 0 };
   _dYaslaGosterge(true);
   _dYaslaSur(is);
 }
-// `yanit`: işçinin son isteğe cevabı ({v} ya da {h: ileti}); ilk dilimde yoktur.
-function _dYaslaSur(is, yanit) {
+// `is.hazir`: koşmaya hazır kollar {it, yanit: {v | h}, bitti(yanit)}. Kol işçiye istek
+// verince ya da `hepsi` ile alt kol açınca listeden çıkar, cevabı gelince geri girer.
+// Kök kol (`bitti`siz) dönünce yaslama biter.
+function _dYaslaKur(is) {
+  if (is.kurulu || _dYaslaIsi !== is) return;
+  is.kurulu = true;
+  _dYaslaSonraki(function () { is.kurulu = false; _dYaslaSur(is); });
+}
+function _dYaslaSur(is) {
   if (_dYaslaIsi !== is) return;           // yerine yenisi geldi
-  var t0 = performance.now(), o = _dYaslaOlcu, bitti = false, istek = null;
-  try {
-    while (performance.now() - t0 < _D_YASLA_DILIM_MS) {
-      var a0 = performance.now(), y = yanit; yanit = null;
-      var r = !y ? is.next() : y.h ? is.throw(new Error(y.h)) : is.next(y.v);
-      var ad = performance.now() - a0;
-      if (ad > o.adimMax) o.adimMax = ad;
-      if (r.done) { bitti = true; break; }
-      if (r.value) { istek = r.value; break; }
+  var t0 = performance.now(), o = _dYaslaOlcu, bitti = false;
+  while (!bitti && is.hazir.length && performance.now() - t0 < _D_YASLA_DILIM_MS) {
+    var kol = is.hazir[is.hazir.length - 1], a0 = performance.now(), y = kol.yanit, r = null, hata = null;
+    kol.yanit = null;
+    try { r = !y ? kol.it.next() : y.h ? kol.it.throw(y.h) : kol.it.next(y.v); } catch (e) { hata = e || new Error("?"); }
+    var ad = performance.now() - a0;
+    if (ad > o.adimMax) o.adimMax = ad;
+    if (hata || r.done) {
+      is.hazir.pop();
+      if (kol.bitti) { kol.bitti(hata ? { h: hata } : { v: r.value }); continue; }
+      if (hata) console.warn("D YASLAMA: dilimli hesap düştü:", hata);
+      bitti = true;
+    } else if (r.value) {
+      is.hazir.pop();
+      if (r.value.hepsi) _dKollaraBol(is, kol, r.value.hepsi); else _dIsciIste(is, kol, r.value);
     }
-  } catch (e) {
-    if (_dYaslaIsi === is) { _dYaslaIsi = null; _dYaslaGosterge(false); }
-    console.warn("D YASLAMA: dilimli hesap düştü:", e);
-    return;
   }
-  if (istek) _dIsciyeVer(istek, function (y) { _dYaslaSur(is, y); });
   var d = performance.now() - t0;
   o.dilim++; if (d > o.dilimMax) o.dilimMax = d;
   if (bitti) {
     if (_dYaslaIsi === is) { _dYaslaIsi = null; _dYaslaGosterge(false); }
     o.sure = performance.now() - o.basla;
-    return;
+    clearTimeout(_dIsciBosZaman);
+    _dIsciBosZaman = setTimeout(_dIsciBosalt, 20000);
+  } else if (is.hazir.length) _dYaslaKur(is);
+}
+function _dKollaraBol(is, ust, isler) {
+  var kalan = isler.length, v = [], h = null;
+  for (var i = isler.length - 1; i >= 0; i--) ekle(i);        // yığın: ilk iş önce koşsun
+  function ekle(i) {
+    is.hazir.push({ it: isler[i], bitti: function (y) {
+      if (y.h) h = h || y.h; else v[i] = y.v;
+      if (--kalan) return;
+      ust.yanit = h ? { h: h } : { v: v };
+      is.hazir.push(ust);
+    } });
   }
-  if (!istek) _dYaslaSonraki(function () { _dYaslaSur(is); });
+}
+function _dIsciIste(is, kol, istek) {
+  _dIsciyeVer(istek, function (y) {
+    if (_dYaslaIsi !== is) return;
+    kol.yanit = y.h ? { h: new Error(y.h) } : { v: y.v };
+    is.hazir.push(kol);
+    _dYaslaKur(is);
+  }, is);
 }
 // ---- KESİM İŞÇİSİ (30 Aralık 2026) --------------------------------------
-// Aynı anda tek istek koşar, sonrakinden yalnız en yenisi bekler (tek yaslama
-// işi canlıdır). _D_ISCI_SINIR_MS'yi aşan istek işçiyle birlikte öldürülür ve
+// Havuz (YASLAMA-HIZ-3012): bağımsız kesimler ayrı işçilerde aynı anda koşar; ölçüldü,
+// tek işçide 2000 yılının ~16.000 kesimi art arda ~2 dk sürüyordu. İşçiler gerektikçe
+// kurulur, çekirdek sayısının ikisi sayfaya ve haritaya kalır. Bırakılmış yaslamanın
+// kuyruktaki istekleri koşmadan düşer. _D_ISCI_SINIR_MS'yi aşan istek işçiyle birlikte öldürülür ve
 // çağırana HATA döner ⇒ o kesim, kütüphane hata fırlatmış gibi atlanır (kendi
 // `catch`i), sayfa kilitlenmez; sayısı `_dYaslaOlcu.asilan`dadır.
 // İşçinin kodu bu dosyadaki işlevlerin KENDİ metnidir (ikinci kopya yok),
 // kütüphane index.html'in yüklediği aynı adresten gelir. İşçi kurulamazsa
 // renkler ham kalır: ana iş parçacığında kesmek donmayı geri getirirdi.
-var _D_ISCI_SINIR_MS = 10000;
-var _dIsci = null, _dIsciKosan = null, _dIsciSira = null, _dIsciNo = 0;
+var _D_ISCI_SINIR_MS = 10000, _D_SONDA_MS = 1000;
+var _D_ISCI_SAYISI = Math.max(1, Math.min(navigator.deviceMemory <= 4 ? 3 : 6, (navigator.hardwareConcurrency || 4) - 2));
+var _dIsciler = [], _dIsciSira = [], _dIsciNo = 0, _dIsciBosZaman = 0;   // işçi: {w, kosan}
+function _dIsciBosalt() {                      // boşta kalan işçiler belleği tutmasın (biri kalır)
+  if (_dYaslaIsi) return;
+  _dIsciler = _dIsciler.filter(function (i, n) { if (!n || i.kosan) return true; i.w.terminate(); return false; });
+}
 function _dIsciKur() {
   var et = document.querySelector('script[src*="polygon-clipping"]');
   // Kütüphane kısır döngüyü ancak 1.000.000 olayda fark edip fırlatıyor: birkaç yüz
@@ -1481,43 +1539,71 @@ function _dIsciKur() {
     "onmessage=function(e){var q=e.data,c={no:q.no};try{c.v=_dIstekYap(q);}catch(h){c.h=String(h&&h.message||h)||'?';}c.ms=q.ms;postMessage(c);};";
   var adres = URL.createObjectURL(new Blob([kod], { type: "application/javascript" }));
   var w = new Worker(adres);
-  w.onmessage = function (e) { URL.revokeObjectURL(adres); if (w === _dIsci) _dIsciBitti(e.data); };
-  w.onerror = function (e) { if (w === _dIsci) _dIsciBirak(e && e.message); };
-  return w;
+  var isci = { w: w, kosan: null };
+  w.onmessage = function (e) {
+    if (adres) { URL.revokeObjectURL(adres); adres = null; }
+    if (_dIsciler.indexOf(isci) >= 0) _dIsciBitti(e.data, isci);
+  };
+  w.onerror = function (e) { if (_dIsciler.indexOf(isci) >= 0) _dIsciBirak(e && e.message); };
+  _dIsciler.push(isci);
+  return isci;
 }
 function _dIsciBirak(neden) {
   console.warn("D YASLAMA: kesim işçisi kurulamadı, renkler ham kalıyor:", neden);
-  try { if (_dIsci) _dIsci.terminate(); } catch (e) { }
-  if (_dIsciKosan) clearTimeout(_dIsciKosan.zaman);
-  _dIsci = _dIsciKosan = _dIsciSira = _dYaslaIsi = null;
+  _dIsciler.forEach(function (i) { try { i.w.terminate(); } catch (e) { } if (i.kosan) clearTimeout(i.kosan.zaman); });
+  _dIsciler = []; _dIsciSira = []; _dYaslaIsi = null;
   _dYaslaGosterge(false);
 }
-function _dIsciyeVer(istek, geri) {
-  _dIsciSira = { istek: istek, geri: geri };
-  if (!_dIsciKosan) _dIsciYolla();
+function _dIsciyeVer(istek, geri, is) {
+  _dIsciSira.push({ istek: istek, geri: geri, is: is });
+  _dIsciYolla();
 }
 function _dIsciYolla() {
-  var k = _dIsciSira;
-  if (!k) return;
-  _dIsciSira = null;
-  try { if (!_dIsci) _dIsci = _dIsciKur(); } catch (e) { _dIsciBirak(e); return; }
-  _dIsciKosan = k; k.no = ++_dIsciNo;
-  k.zaman = setTimeout(function () {
-    if (_dIsciKosan !== k) return;
-    _dIsci.terminate(); _dIsci = null;
-    _dYaslaOlcu.asilan++;
-    console.warn("D YASLAMA: kesim " + _D_ISCI_SINIR_MS / 1000 + " sn'yi aştı, atlandı (" + k.istek.is + ")");
-    _dIsciBitti({ no: k.no, h: _D_SURE_ILETI, ms: _D_ISCI_SINIR_MS });
-  }, _D_ISCI_SINIR_MS);
-  _dIsci.postMessage({ no: k.no, is: k.istek.is, a: k.istek.a });
+  if (!_dYaslaIsi) _dIsciSira = [];        // iş bırakıldı (atlama kapısı), yenisi henüz yok
+  while (_dIsciSira.length) {
+    var isci = _dIsciler.find(function (i) { return !i.kosan; });
+    if (!isci) {
+      if (_dIsciler.length >= _D_ISCI_SAYISI) return;
+      try { isci = _dIsciKur(); } catch (e) { _dIsciBirak(e); return; }
+    }
+    _dIsciKos(isci, _dIsciSira.shift());
+  }
 }
-function _dIsciBitti(y) {
-  var k = _dIsciKosan;
+function _dIsciKos(isci, k) {
+  isci.kosan = k; k.no = ++_dIsciNo;
+  var t0 = performance.now(), sinir = _D_ISCI_SINIR_MS;
+  function as() {
+    if (isci.kosan !== k) return;
+    isci.w.terminate(); _dIsciler.splice(_dIsciler.indexOf(isci), 1);
+    _dYaslaOlcu.asilan++;
+    console.warn("D YASLAMA: kesim " + Math.round(sinir) / 1000 + " sn'yi aştı, atlandı (" + k.istek.is + ")");
+    _dIsciBitti({ no: k.no, h: _D_SURE_ILETI, ms: sinir }, isci);
+  }
+  k.zaman = setTimeout(as, sinir);
+  // SONDA: gövde kesimi _D_SONDA_MS'yi geçtiyse kırıntısız hâli başka işçide koşar. O aynı
+  // büyüklükte bir iştir ⇒ süresi BU makinenin hızını verir: asıl kesim onun 10 katını (en az
+  // 5 sn) geçerse kısır döngüdedir, 10 sn dolmadan bırakılır; sonuç zaten sondanınkidir.
+  if (k.istek.sonda && _D_ISCI_SAYISI > 1) setTimeout(function () {
+    if (isci.kosan !== k || k.is !== _dYaslaIsi) return;
+    _dIsciSira.unshift({ istek: k.istek.sonda(), is: k.is, geri: function (y) {
+      if (y.h) return;
+      k.istek.sondaV = y.v;
+      if (isci.kosan !== k) return;
+      sinir = Math.min(sinir, Math.max(5000, 10 * y.ms));
+      clearTimeout(k.zaman);
+      k.zaman = setTimeout(as, Math.max(0, sinir - (performance.now() - t0)));
+    } });
+    _dIsciYolla();
+  }, _D_SONDA_MS);
+  isci.w.postMessage({ no: k.no, is: k.istek.is, a: k.istek.a });
+}
+function _dIsciBitti(y, isci) {
+  var k = isci.kosan;
   if (!k || k.no !== y.no) return;
-  clearTimeout(k.zaman); _dIsciKosan = null;
+  clearTimeout(k.zaman); isci.kosan = null;
   k.istek.ms = y.ms || 0;
   k.geri(y);
-  if (!_dIsciKosan) _dIsciYolla();
+  _dIsciYolla();
 }
 // Ön hazırlık (ucuz, eşzamanlı): adaylar, gövdeler, imza, önbellek. Yapılacak
 // iş yoksa ya da sonuç önbellekten uygulandıysa null; varsa hesabın ÜRETECİNİ döner.
@@ -1654,15 +1740,26 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
   // 1) kayıt başına ham yamalar (gövde+hat+küme değişmedikçe önbellekten)
   var yamalar = [], govde = {}, yaslanan = {}, kumeler = {}, yamaAtlanan = [];
   var kk = _dKesinKomsu(isler), kesinler = kk.kesinler, komsu = kk.komsu;
-  for (var xi = 0; xi < isler.length; xi++) {
-    var x = isler[xi];
-    govde[x.gs.hk] = x.gs; govde[x.gr.hk] = x.gr;
+  isler.forEach(function (x) { govde[x.gs.hk] = x.gs; govde[x.gr.hk] = x.gr; });
+  // Bileşenler birbirinden bağımsızdır; bileşenin şeritleri kurulunca hatları da öyledir
+  // (aynı kimlikli parçalar hariç: önbelleği paylaşırlar, sırayla koşarlar).
+  yield* _dHepsi(_dGrupla(isler.length, function (i) { return isler[i].kumeAnahtar; }).map(function* (b) {
+    var ilk = isler[b[0]];
+    if (b.some(function (i) { return !_dYamaOnbellek[isler[i].anahtar]; })) {
+      try { kumeler[ilk.kumeAnahtar] = yield* _dSeritlerKumeAdim(ilk.kume); }
+      catch (e) { console.warn("D YASLAMA: şerit kümesi kurulamadı:", e); }   // hatları aşağıda "kesim hatası" olur
+    }
+    yield* _dHepsi(_dGrupla(b.length, function (j) { return isler[b[j]].kayit.id; }).map(function* (g) {
+      for (var gi = 0; gi < g.length; gi++) yield* yamaKur(isler[b[g[gi]]]);
+    }));
+  }));
+  function* yamaKur(x) {
     var ys = _dYamaOnbellek[x.anahtar];
     if (!ys) {
       ys = [];
       try {
         var kume = kumeler[x.kumeAnahtar];
-        if (!kume) kume = kumeler[x.kumeAnahtar] = yield* _dSeritlerKumeAdim(x.kume);
+        if (!kume) throw new Error("şerit kümesi yok");
         var s = kume[x.kayit.id];
         if (x.sinif === "C") {
           var isgal = yield* _dKabaIsgalAdim(x.kayit, x.solId, x.sagId, gun);
@@ -1745,6 +1842,9 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
       _dYamaOnbellek[x.anahtar] = ys;
       yield;
     }
+  }
+  for (var xi = 0; xi < isler.length; xi++) {
+    var x = isler[xi], ys = _dYamaOnbellek[x.anahtar];
     if (ys.atla) { atlanan.push(x.kayit.id + ": " + ys.atla); yamaAtlanan.push(x.kayit.id + ": " + ys.atla); continue; }
     yaslanan[x.kayit.id] = 1;
     yamalar = yamalar.concat(ys);
@@ -1752,21 +1852,24 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
   // 2) aynı kaynaktan iki hat aynı parçayı iki komşuya vermesin (üçlü nokta
   //    yakını): kaynak başına sıralı — önce alınan, sonrakinden düşülür.
   var alinan = {}, kazanilan = {};
-  for (var yi = 0; yi < yamalar.length; yi++) {
-    var y = yamalar[yi];
-    var g = y.g;
-    try { if (alinan[y.kimden]) g = (yield* _dPcA("difference", [g, alinan[y.kimden]])); } catch (e) { continue; }
-    if (!g.length) continue;
-    try { alinan[y.kimden] = alinan[y.kimden] ? (yield* _dPcA("union", [alinan[y.kimden], g])) : g; }
-    catch (e) { alinan[y.kimden] = alinan[y.kimden].concat(g); }
-    (kazanilan[y.kime] = kazanilan[y.kime] || []).push(g);
-    yield;
-  }
+  //    Kaynaklar birbirinin payını okumaz ⇒ birlikte koşar.
+  var pay = [];
+  yield* _dHepsi(_dGrupla(yamalar.length, function (i) { return yamalar[i].kimden; }).map(function* (grup) {
+    for (var gi = 0; gi < grup.length; gi++) {
+      var y = yamalar[grup[gi]], g = y.g;
+      try { if (alinan[y.kimden]) g = (yield* _dPcA("difference", [g, alinan[y.kimden]])); } catch (e) { continue; }
+      if (!g.length) continue;
+      try { alinan[y.kimden] = alinan[y.kimden] ? (yield* _dPcA("union", [alinan[y.kimden], g])) : g; }
+      catch (e) { alinan[y.kimden] = alinan[y.kimden].concat(g); }
+      pay[grup[gi]] = g;
+      yield;
+    }
+  }));
+  yamalar.forEach(function (y, i) { if (pay[i]) (kazanilan[y.kime] = kazanilan[y.kime] || []).push(pay[i]); });
   // 3) etkilenen gövdeler: (gövde − verilen) ∪ alınan
   var yeni = {}, n = 0, hkler = Object.keys(govde);
-  for (var hi = 0; hi < hkler.length; hi++) {
-    var hk = hkler[hi];
-    if (!alinan[hk] && !kazanilan[hk]) continue;
+  yield* _dHepsi(hkler.map(function* (hk) {
+    if (!alinan[hk] && !kazanilan[hk]) return;
     try {
       var gv = govde[hk].poli;
       if (alinan[hk]) { gv = yield* _dPcDayanikli("difference", gv, [alinan[hk]]); yield; }
@@ -1774,7 +1877,7 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
       yeni[hk] = gv; n++;
     } catch (e) { console.warn("D YASLAMA: " + hk + " gövdesi birleştirilemedi:", e); }
     yield;
-  }
+  }));
   var sonuc = { yeni: yeni, yaslanan: yaslanan, yamaAtlanan: yamaAtlanan,
                 sayac: { kayit: Object.keys(yaslanan).length, yama: yamalar.length, govde: n } };
   _dGovdeOnbellekKoy(sonucAnahtari, sonuc);
