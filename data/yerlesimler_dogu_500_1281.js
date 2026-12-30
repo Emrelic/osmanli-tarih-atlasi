@@ -546,11 +546,12 @@ window.YERLESIMLER_DOGU_500_1281 = [
    },
    {
     "f": "0832-01-01",
-    "t": "1297-01-01",
+    "t": "1281-01-01",
     "d": "__BOSLUK__",
     "kesinlik": "yil",
     "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Halin'in 832 sonrası sahibi — Hall (Bölüm 6): «Was this the end of the Pyu kingdom? It is the last we hear of it.» ve «Between 849 and the foundation of the Pagan kingship in 1044 by Anawrahta there is almost a complete blank so far as reliable historical sources are concerned.» · Coedès Halin'den 832 sonrası söz etmez · Abi merkez: Nanzhao (Üst Burma'ya hâkim, Coedès) 902'de biter; Pagan (Anawrahta'nın krallığı Bhamo'ya dek, 1077) Halin'i adıyla kapsamaz ‖ BOŞLUK BEYANI: arandı, bulunamadı: G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu), «Ava 1287–1555»: «sent his eldest son to receive investiture from the Emperor himself, not as king of Burma, for the kingdom had ceased to exist, but as prince of the Upper Burma state» (Pagan krallığı 1287 sonrası çöktü; Moğol/Myinsaing kardeşleri) — Halin’in (Shwebo bölgesi) 1281–1297 sahibi yer-özgü adlandırılmamış."
    },
+   {"f":"1281-01-01","t":"1297-01-01","d":"pagan","kaynak":"ABİ MERKEZ: Pagan · G. E. Harvey, History of Burma (1925; archive.org historyofburmafr00harv, okundu): Narapatisithu (1173-1210) Shwebo yöresindeki Mu kanallarını başlattı; 1297'de yöre Yukarı Burma prensliğine geçti · 1281 pencere başıdır · BEYANLI YAKLAŞIKLIK · gezi 30.12.2026","kesinlik":"yil"},
    {
     "f": "1297-01-01",
     "t": "1555-01-01",
@@ -560,20 +561,20 @@ window.YERLESIMLER_DOGU_500_1281 = [
    },
    {
     "f": "1555-01-01",
-    "t": "1752-01-01",
+    "t": "1752-04-23",
     "d": "toungoo",
     "kesinlik": "yil",
-    "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu): «In 1555 Bayinnaung advanced on Ava. … Ava fell at the first blow»; kronoloji: «Bayinnaung annexes Upper Burma and the Shan states»; Toungoo dönemi: «VI. THE TOUNGOO DYNASTY 1531–1752»"
+    "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu): «In 1555 Bayinnaung advanced on Ava. … Ava fell at the first blow»; kronoloji: «Bayinnaung annexes Upper Burma and the Shan states»; Toungoo dönemi: «VI. THE TOUNGOO DYNASTY 1531–1752» | UÇ BEYANI: 1752-04-23 ucu bu yer için okunmuş metinde ayrıca gösterilmedi; künye ya da komşu nokta kırılmasından alındı"
    },
    {
-    "f": "1752-01-01",
+    "f": "1752-04-23",
     "t": "1886-01-01",
     "d": "konbaung",
     "kesinlik": "yil",
-    "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu), «VII. THE ALAUNGPAYA DYNASTY 1752–1824»; Alaungpaya Halin çevresinde: «He went out and met those Talaings in the scrub jungle south of Halin in Shwebo district.»; son: D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Operations began on 14 November, and a fortnight later, after an almost bloodless campaign, Mandalay was occupied and Thibaw surrendered.»; «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions» | BEYANLI YAKLAŞIKLIK: 1752 yılı içinde gün bulunamadı."
+    "kaynak": "G. E. Harvey, History of Burma (1925; archive.org historyofburmafr00harv, okundu), s. 218: Ava Nisan 1752'de düştü (gün okunan metinde yok; 23 Nisan öteki Burma noktalarının günüdür) · BEYANLI YAKLAŞIKLIK · gezi 30.12.2026 | G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu), «VII. THE ALAUNGPAYA DYNASTY 1752–1824»; Alaungpaya Halin çevresinde: «He went out and met those Talaings in the scrub jungle south of Halin in Shwebo district.»; son: D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Operations began on 14 November, and a fortnight later, after an almost bloodless campaign, Mandalay was occupied and Thibaw surrendered.»; «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions» | BEYANLI YAKLAŞIKLIK: 1752 yılı içinde gün bulunamadı."
    },
    {"f":"1886-01-01", "t":"1937-04-01", "d":"ingiliz-hindistani", "kesinlik":{"f":"gun","t":"yil"}, "kaynak":"D. G. E. Hall, A History of South-East Asia (Macmillan 1968; önceki oturumda okundu): «Burma therefore was united as a province of British India» | #512 (27.12.2026): 1937-04-01 öncesi Burma, İngiliz Hindistanı'nın parçası olarak boyanır (Mandalay ve öteki Burma noktalarıyla tek kural; kırılma maddesi m-029541, Government of Burma Act 1935; 1 Nisan günü teyitsiz, yıl teyitli)"},
-     {"f":"1937-04-01", "t":"1948-01-04", "d":"ingiliz-burma",
+   {"f":"1937-04-01", "t":"1948-01-04", "d":"ingiliz-burma",
     "kesinlik": {"f":"yil","t":"gun"},
     "kaynak": "D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions»; «Burma therefore was united as a province of British India»"
    },
