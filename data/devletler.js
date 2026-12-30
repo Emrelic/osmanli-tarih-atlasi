@@ -8126,14 +8126,14 @@ window.DEVLETLER = [
   ]
 },
 { id:"tungning", ad:"Tungning Krallığı (Zheng / Koxinga)", tur:"krallik", bolge:"dogu-asya",
-  f:"1650-01-01", t:"1683-10-05", baskent:"Amoy (Xiamen) → Tainan", harita:"tungning",
+  f:"1650-01-01", t:"1683-10-19", baskent:"Amoy (Xiamen) → Tainan", harita:"tungning",
   ozet:"Zheng Chenggong'un Ming adına kurduğu, Hollandalıları Formosa'dan çıkarıp Tayvan'ı üs yapan deniz devleti; Qing donanmasına yenilerek teslim oldu. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
     { kimlik:"m-025729", odak_yer:["Amoy"], t:"1650-01-01", tur:"kurulus", b:"Zheng Chenggong (Koxinga) Amoy'u üs edinip Ming direnişini denizde sürdürdü" },
     { kimlik:"m-025787", odak_yer:["Amoy"], t:"1661-04-30", tur:"savas", b:"Tayvan seferi başladı, Hollanda Formosası kuşatıldı" },
     { kimlik:"m-025789", odak_yer:["Zeelandia Kalesi"], t:"1662-02-01", tur:"toprak-kazanc", b:"Hollandalılar Zeelandia Kalesi'ni teslim etti, ada krallığın merkezi oldu" },
-    { kimlik:"m-025897", odak_yer:["Penghu"], t:"1683-10-05", tur:"son", b:"Penghu yenilgisinin ardından krallık Qing'e teslim oldu" }
+    {"kimlik":"m-025897","odak_yer":["Penghu"],"t":"1683-10-19","tur":"son","b":"Penghu yenilgisinin ardından krallık Qing'e teslim oldu"}
   ]
 },
 

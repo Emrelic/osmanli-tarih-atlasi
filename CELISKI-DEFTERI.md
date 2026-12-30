@@ -2348,6 +2348,42 @@ Kütahya fethi: TDV kutahya «1080 yılına doğru» / Kolay 2022: 1075-1078. Be
 - Mısır ordusunun Konya'ya girişi: atlas 21 Kasım 1832 (Shaw) · S. Kış, SÜ Edebiyat Fakültesi Dergisi 23 (2010) s. 148-149, BOA HH 20145-D ve 19835: 18 Kasım; Shaw'ın günü orada gerekçesiyle reddedilir. Gencer (2016) da 18 Kasım der ama Kış'a dayanır. Seçilen 18 Kasım. KAPALI.
 - Berbera'nın İngiliz yönetimine geçişi: atlas 18 Temmuz 1884 (dayanaksız) · Hansard 17 Temmuz 1884: Mısır birlikleri hâlâ orada, ilhak yok · Cromer II s. 49-51: yönetim Ekim 1884'te İngiliz görevlisine geçti. Seçilen Ekim 1884; Zeyla ayrı, 24 Ağustos 1884. KAPALI.
 - San'a'nın Eyyûbîlere geçişi: TDV hemdaniler 569 H. (1174) · künye maddesi 1175. Seçilen 1174. KAPALI.
+## Ç-BALKAN2-3012 — Korçë ve Elbasan işgalleri (30 Aralık 2026, HAVVA, dal gezi-balkan2-3012)
+
+- Korçë'den Fransız çekilişi: KAPANDI — Guy (Durham tezi 2008, İngiliz FO belgeleri) 21 Haziran 1920 ve Treccani Haziran 1920; Begolli 24 Mayıs elendi. Atlasa 1920-06-21.
+- Korçë'den 1914 Yunan çekilişi: Begolli 1 Mart 1914; atlastaki mevcut kayıt (Ago-Venxha) Mart 1914, taahhüt 31 Mart. Mevcut kayıt değiştirilmedi; AÇIK.
+- Elbasan 1916 işgalcisi: KAPANDI — Avusturya resmî harp tarihi c.IV: Avusturya-Macaristan müfrezesi 13 Şubat 1916, Bulgarlar Nisan ortasında çekildi.
+- Korçë'ye Fransız girişi: Ago-Venxha 22 Ekim 1916 (bu turda açılamadı); Begolli Ekim 1916; Falls c.2 Ağustos 1916. Ay hassasiyeti yazıldı; AÇIK.
+
+## Ç-VASIT-1411-1423 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Vâsıt»: 1393 Timur; 826 (1423) Celâyirli hâkimiyeti. Atlas: Vâsıt 1411-01-01'den Karakoyunlu. İkinci bağımsız akademik kaynak aranmadı; veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM (tdv-uygula 30.12.2026): Vâsıt 1411'de Karakoyunlu'ya geçmedi. TDV «Vâsıt» (826/1423 Celâyirli) + Y. Delibalta, Ahbar 5 (2026) s.33-36 (tam metin okundu: Döndü Hatun 1416'ya dek, Sultan Üveys 1421, Sultan Muhammed 1423). Celâyirli 1340 – 9 Kasım 1431 (son uç ABİ MERKEZ Hille, BEYANLI), sonra Karakoyunlu. Veri değiştirildi.
+
+## Ç-BOLU-1402-1461 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Bolu»: Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok). Atlas: Bolu ve çevresi 1402-07-28..1461-06-01 `candar` (yalnız DEVRALMA beyanı). TDV «Candaroğulları» Bolu sancağının Osmanlılarca tevcih edildiğini de yazar. Yıl veren kaynak bulunmadan veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM (tdv-uygula 30.12.2026): Candar dönemi 1461'e sürmez. TDV «Bolu» (Çelebi Mehmed geri aldı) + Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 + S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050 (Ilgaz'a kadar) + M. Albayrak, SKAD 4/7 (2018) s.93-94 (1416-17), dördü de okundu (TDV KASA'da). Geri alış yılı hiçbirinde açık yok: 1417-01-01 EN GEÇ uç, BEYANLI (madde m-945201). Bolu, Mudurnu, Konurapa, Akçakoca, Kdz. Ereğli, Devrek. Bartın değişmedi (15. yy Bolu nahiye listesinde yok).
+
+## Ç-BOGDAN-1455-1456 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Boğdan»: Petru Aron 1455 Eylülünden itibaren yıllık haraç veriyor. Atlas ucu 1456-06-01; neyi tarihlediği ve kaynağı bu turda ölçülmedi. Veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM: konu 13.11.2026'da ÇELİŞKİ-1113 E1 ile karara bağlanmıştı (devletler.js bogdan `ic_not_tabi`): TDV'ye karşı iki bağımsız kaynak aynı günü vermiyor; atlas 1456-06-01 kalır (9 Haziran 1456 nişanıyla ay düzeyinde örtüşür), TDV 1455 Eylülü beyanlı alternatif. Veri değişmedi.
+
+## Ç-GIMRI-1832 (30.12.2026, tdv-uygula) — KAPALI
+
+m-027296, Gazi Muhammed'in ölümü. TDV «Şeyh Şâmil» 20 Kasım 1832, TDV «Müridizm» 29 Kasım 1832. J. F. Baddeley, The Russian Conquest of the Caucasus (1908) s.279-281 (archive.org tam metin okundu): Gimri 17 Ekim 1832 O.S. (= 29 Ekim), Velyaminov'un 21 Ekim 1832 raporuna atıfla. I. Arreguín-Toft (CUP 2005): Ekim 1832. HÜKÜM: atlas 1832-10-29 kalır; TDV günleri kendi içinde çelişik ve 21 Ekim raporuyla bağdaşmaz.
+
+## Ç-MALAKA-1511 (30.12.2026, tdv-uygula) — KAPALI (Ç-K6-T2M-1 ve Ç-HAVVA-2312-SV9 satırları)
+
+HÜKÜM: 16.12 HAKEM uygulandı. Şehrin düşüşü (sahiplik kırılması) 24 Ağustos 1511 (Cajani 2021; Tew Yen Hong vd. 2025); TDV'nin 10 Ağustos'u ikinci ve kesin saldırının günüdür (Dalboquerque Commentaries III ile uyumlu). Atlas içi 10/24 ikiliği kaldırıldı: yerleşim dilimleri, künyeler, m-010514, m-010515, m-024941, m-024942.
+
+## Ç-CELAYIR-1340 (30.12.2026, tdv-uygula) — KAPALI
+
+m-008294 «İlhanlı sonrası Azerbaycan» ↔ TDV «Celâyirliler» (1340 Bağdat; Azerbaycan ve Tebriz 1358). Madde Irak'a çevrildi; Revan, Urmiye ve Aras çevresi 14 yerleşim Tebriz zincirine (Çobanlı 1338 – Altın Orda 1357 – Celâyirli 1358) alındı; m-008514 1355 → 1357 (Iranica 'Chobanids'; TDV «İran» 758/1357).
 - Rabat ve Selâ'nın Fransızlarca işgali: atlas 19 Temmuz 1911 (TDV rabat) · Augustin Bernard, Le Maroc (3. bs., 1916), s. 349: General Moinier 9 Temmuz 1911'de Rabat'a döndü, yani Fransızlar bu tarihten önce oradaydı. İkinci bağımsız kaynak aranmadı, TDV günü kaldı (m-016799). AÇIK.
 
 ## Ç-VIKI2-3012-1 (30.12.2026) — Bocskai'nin Erdel prensliğine seçilmesi (m-038766) — Ç-K6-T2I-6 ile tek karşılaştırma, KAPANDI: 21 Şubat 1605

@@ -1,0 +1,33 @@
+# kimlik	ne	gun	dosya	baslik (6a66fe8f3 ile karsilastirma)
+m-953017	YENI	1954-10-10	kronoloji_sinir_asya.js	Viet Minh birlikleri Hanoi’ye girdi
+m-953005	YENI	1535-01-01	kronoloji_sinir_asya.js	Portekizliler Kodungallur’a (Cranganur) yerleşti
+m-953011	YENI	1662-01-15	kronoloji_sinir_asya.js	Hollandalılar Cranganur kalesini Portekizlilerden aldı
+m-953013	YENI	1789-01-01	kronoloji_sinir_asya.js	Travankur, Cranganur kalesini Hollandalılardan satın aldı
+m-953014	YENI	1792-03-18	kronoloji_sinir_asya.js	Meysur savaşı bitti; Malabar kıyısı İngiliz denetimine girdi
+m-953004	YENI	1392-01-01	kronoloji_sinir_asya.js	Dilâver Han Malva’yı Dhâr’dan yönetiyordu
+m-953007	YENI	1561-03-29	kronoloji_sinir_asya.js	Ekber’in ordusu Baz Bahadır’ı yendi, Malva’yı aldı
+m-953012	YENI	1732-01-01	kronoloji_sinir_asya.js	Mandu ile Dhâr Maratha Ponvar ailesinin eline geçti
+m-953015	YENI	1818-06-03	kronoloji_sinir_asya.js	Peşva teslim oldu; Dhâr İngiliz himayesine giriyor
+m-953016	YENI	1499-01-01	kronoloji_sinir_asya.js	Ahmed Nizam Şah Devletâbâd’ı aldı
+m-953009	YENI	1633-06-28	kronoloji_sinir_asya.js	Bâbürlüler Devletâbâd kalesini aldı
+m-953006	YENI	1526-04-21	kronoloji_sinir_asya.js	Delhi Sultanlığı yıkıldı; Bihar Afgan beylerinin elinde kaldı
+m-953008	YENI	1574-08-09	kronoloji_sinir_asya.js	Ekber Patna’yı aldı
+m-953019	YENI	1535-01-01	kronoloji_sinir_asya.js	Hümâyun, Gucerât sultanını Malva’dan çıkardı
+m-953101	YENI	1644-02-02	kronoloji_sinir_asya.js	Li Zicheng’in ordusu Gansu’yu ele geçirdi
+m-953102	YENI	1644-11-11	kronoloji_sinir_asya.js	Qing ordusu Taiyuan’ı aldı
+m-953105	YENI	1645-05-04	kronoloji_sinir_asya.js	Qing, Gansu ve Ningxia’ya vali atadı
+m-953106	YENI	1674-05-25	kronoloji_sinir_asya.js	Chaozhou garnizonu Qing’e başkaldırdı
+m-953107	YENI	1675-12-16	kronoloji_sinir_asya.js	Zheng Jing Zhangzhou’yu aldı
+m-953108	YENI	1676-11-21	kronoloji_sinir_asya.js	Geng Jingzhong teslim oldu, Qing Fuzhou’ya girdi
+m-953109	YENI	1677-03-23	kronoloji_sinir_asya.js	Qing, Quanzhou ve Zhangzhou’yu Zheng Jing’den aldı
+m-953110	YENI	1677-06-03	kronoloji_sinir_asya.js	Shang Zhixin teslim oldu, Kanton Qing’e döndü
+m-953112	YENI	1676-03-01	kronoloji_sinir_asya.js	Shang Zhixin Kanton’da Wu Sangui’ye katıldı
+m-953113	YENI	1644-12-31	kronoloji_sinir_asya.js	Qing, Sarı Nehir’in kuzeyindeki Henan’ı aldı
+m-953114	YENI	1644-01-30	kronoloji_sinir_asya.js	Li Zicheng’in ordusu Pingyang’ı aldı
+m-012813	d+gun	1681-12-07	kronoloji_sinir_asya.js	Qing orduları Kunming'e girdi — Üç Vasal İsyanı'nın son kalesi düştü
+m-953001	YENI	1284-01-01	kronoloji_sinir_avrupa_bati.js	Aragon kralı II. Pere Albarracín senyörlüğünü aldı
+m-953002	YENI	1320-01-01	kronoloji_sinir_avrupa_bati.js	Bizans valisi Asan, Karytaina ve Akova kalelerini satın aldı
+m-953018	YENI	1489-12-22	kronoloji_sinir_avrupa_bati.js	Almuñécar kıyısı Kastilya’ya teslim oldu
+m-012544	b+d	1652-02-14	kronoloji_sinir_avrupa_bati.js	Birlik Teklifi ilân edildi: İskoçya, İngiliz Commonwealth’ine bağlandı
+m-012826	d+gun	1683-10-19	kronoloji_sinir_nokta2.js	Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu
+# silinen kimlikler: m-940636, m-012833
