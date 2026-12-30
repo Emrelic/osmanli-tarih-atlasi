@@ -826,9 +826,9 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Fransız Devrim orduları önceki yıllarda Savoy ve Nice'i ilhak etmişti; şimdi de anakara Piyemonte doğrudan Fransız idaresine alındı, kraliyet hanedanı ada olan Sardinya'ya sığınmak zorunda kaldı — krallığın en küçüldüğü dönemdir.",
   kaynak:"archive.org tam metin arama (FTS), Dwyer, Napoleon: the path to power (2008) [id napoleonpathtopo0000dwye] — okunan: December 1798 Charles Emmanuel IV Piyemonte · 30.12.2026 gün teyidi: DBI «Carlo Emanuele IV», https://www.treccani.it/enciclopedia/carlo-emanuele-iv-di-savoia-re-di-sardegna_(Dizionario-Biografico)/ : kraliyet ailesi 9 Aralık 1798 akşamı Torino'dan ayrıldı", yer_id:"Torino" },
 
-{ kimlik:"m-014735","toprak":true,  devlet:"sardinya-piyemonte", t:"1814-05-20", b:"Viyana sonrası restorasyon — Cenova'nın eklenmesi", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"Torino",
+{ kimlik:"m-014735","toprak":true,  devlet:"sardinya-piyemonte", t:"1814-05-20", b:"Restorasyon — Savoya hanedanı Torino'ya döndü", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","diplomasi","konu-siyasi","konu-diplomasi"],
-  d:"Napolyon'un düşüşüyle Savoya hanedanı Torino'ya döndü; Viyana Kongresi krallığı yalnız eski sınırlarına iade etmekle kalmayıp eski Ceneviz Cumhuriyeti topraklarını da katarak genişletti — krallık böylece Kuzeybatı İtalya'nın en güçlü devleti hâline geldi.",
+  d:"Napolyon'un düşüşüyle Savoya hanedanı Torino'ya döndü. Viyana Kongresi 1815'te krallığa eski Ceneviz Cumhuriyeti topraklarını da kattı; krallık böylece Kuzeybatı İtalya'nın en güçlü devleti hâline geldi.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 9 Haziran 1815 (Viyana Nihai Senedi; Cenova'nın Sardunya Krallığı'na eklenmesi); Paris Antlaşması 12 Haziran 1814; madde 1814-05-20 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-014880","toprak":false,  devlet:"sardinya-piyemonte", t:"1821-03-10", b:"Piyemonte İsyanı — anayasa talebi", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Torino",
