@@ -878,13 +878,13 @@ window.YERLESIMLER_DOGU_500_1281 = [
    },
    {
     "f": "1347-08-03",
-    "t": "1489-01-01",
+    "t": "1490-01-01",
     "d": "behmeni",
     "kesinlik": "gun",
     "kaynak": "W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols), Bahmanî bölümü: “On August 3, 1347, he was acclaimed by the assembled nobles of the Deccan under the title of Abu‘l-Muzaffar ‘Ala-ud-din Bahman Shah” ; TDV İslâm Ansiklopedisi, «Behmenîler» (Enver Konukçu), https://islamansiklopedisi.org.tr/behmeniler: “Behmenîler 1347-1527 yılları arasında Hindistan’ın Dekken bölgesinde hüküm süren bir hânedan” | BEYANLI YAKLAŞIKLIK: Kalyani'nin adıyla Bahmanî'ye geçişini veren doğrudan tanık bulunamadı; Bahmanî çekirdek toprağı Gulbarga-Bîdar'dı ve IG8 Tuğluk Dekken eyaletine Bîdar'ı sayar ‖ ic not: Gün: CHI III (Haig) 3 Ağustos 1347; TDV yalnız yıl (748/1347)."
    },
    {
-    "f": "1489-01-01",
+    "f": "1490-01-01",
     "t": "1686-09-22",
     "d": "bicapur",
     "kesinlik": "yil",
