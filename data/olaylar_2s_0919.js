@@ -385,6 +385,11 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"TDV `gao` — AYNEN: \"Ancak Fransız işgalinden (1898) sonra burası yeniden büyüyerek bölgenin merkezi oldu.\" · hassasiyet: YIL · NOT: veride önceki sahip `fas`; 1898'de Fas sahipliğine dayanak görülmedi" },
 
 // ── 1903-07-27 ───────────────────────────────────────────────────────
+{ kimlik:"m-945113","toprak":true,  bolge:1, t:"1848-02-03", b:"Sir Harry Smith, Oranj Irmağı ile Vaal arasında Britanya egemenliğini ilan etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Oranj (Bur cumhuriyeti)", odak_yer:["Oranj (Bur cumhuriyeti)"], etiket:["guney-afrika"], taraflar:["ingiltere"], d:"Kap valisi Sir Harry Smith bir bildiriyle bölgeyi Britanya egemenliğine aldı; Britanya 1854 Bloemfontein Konvansiyonu ile çekildi.", kaynak:"Hansard, HC Deb 9 May 1854 «The Orange River Territory»: 3rd of February, 1848" },
+{ kimlik:"m-945103","toprak":true,  bolge:1, t:"1902-02-16", b:"İngiliz kuvvetleri Bauchi'ye girip garnizon bıraktı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Bauci (Bauchi)",
+  etiket:["askeri","toprak-kayip","konu-askeri"], taraflar:["sokoto","ingiltere"],
+  d:"Albay Morland komutasındaki Batı Afrika Sınır Kuvveti, Bornu seferi yolunda 16 Şubat 1902'de Bauchi'ye ulaştı ve direnişle karşılaşmadan garnizon yerleştirdi.",
+  kaynak:"The London Gazette, sayı 27546, 24 Nisan 1903, s. 2599 (Lugard raporu, 16 Ağustos 1902; thegazette.co.uk/London/issue/27546/page/2599): the force reached Bautshi on the 16th February (160 miles), and the garrison was located without opposition" },
 { kimlik:"m-016650","toprak":true,  bolge:1, t:"1903-07-27", b:"Burmi Savaşı — Sokoto Halifeliği'nin siyasî hâkimiyeti sona erdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Bauci (Bauchi)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"İngilizlerin Sokoto'yu işgalinden sonra kaçan Halife Muhammed Tâhir, İngilizlerle yaptığı yeni bir savaşta öldürüldü; yaklaşık bir asır süren Sokoto halifeliğinin siyasî hâkimiyeti sona erdi.",
