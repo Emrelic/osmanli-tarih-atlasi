@@ -2590,7 +2590,7 @@ Ceviri.ekle("nl","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Deze gebeurtenis heeft geen puntlocatie op de kaart — overgeschakeld naar de rijksweergave.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 De plaats van deze gebeurtenis is niet op de kaart aangegeven.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Deze gebeurtenis heeft geen enkele puntlocatie — er is ingezoomd op het betreffende gebied.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Nederzetting", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Plaatsing", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Meet afstand — klik met rechts voor de volgende halte (Esc: annuleren)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 door bronnen gestaafde steden + opvulling", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 geen enkel lichaam — de delen apart", "15cc186c"],

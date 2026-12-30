@@ -2590,7 +2590,7 @@ Ceviri.ekle("bn","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 এই ঘটনার মানচিত্রে বিন্দুস্থান নেই — সাম্রাজ্য দৃশ্যে যাওয়া হয়েছে।", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 এই ঘটনার মানচিত্রে স্থান চিহ্নিত নেই।", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 এই ঘটনার একক বিন্দুস্থান নেই — সংশ্লিষ্ট অঞ্চলে ফোকাস করা হয়েছে।", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② বসতি", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② স্থান নির্ধারণ", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 দূরত্ব মাপুন — পরের স্টপের জন্য ডান ক্লিক করুন (Esc: বাতিল)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 সূত্রভিত্তিক শহর + ভরাট", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 একক অংশ নেই — ভাগগুলো আলাদা আলাদা", "15cc186c"],

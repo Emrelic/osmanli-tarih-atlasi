@@ -2590,7 +2590,7 @@ Ceviri.ekle("sw","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Tukio hili halina nukta ya mahali kwenye ramani — ilibadilishwa kwenda mwonekano wa himaya.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Mahali pa tukio hili hapajawekwa alama kwenye ramani.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Tukio hili halina nukta moja ya mahali — ilizingatiwa kanda husika.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Makazi", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Uwekaji", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Pima umbali — bofya kulia kwa kituo kinachofuata (Esc: ghairi)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 miji iliyothibitishwa na vyanzo + ujazo", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 hakuna mwili mmoja — mgao tofauti tofauti", "15cc186c"],

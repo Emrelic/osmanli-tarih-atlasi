@@ -2590,7 +2590,7 @@ Ceviri.ekle("el","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Αυτό το γεγονός δεν έχει σημείο στον χάρτη — έγινε μετάβαση στην προβολή αυτοκρατορίας.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Η θέση αυτού του γεγονότος στον χάρτη δεν έχει σημειωθεί.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Αυτό το γεγονός δεν έχει ένα μόνο σημείο — έγινε εστίαση στη σχετική περιοχή.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Οικισμός", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Τοποθέτηση", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Μέτρηση απόστασης — για την επόμενη στάση κάντε δεξί κλικ (Esc: ακύρωση)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 πόλεις με πηγές + πλήρωση", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 δεν υπάρχει ενιαίο σώμα — τα μερίδια χωριστά", "15cc186c"],

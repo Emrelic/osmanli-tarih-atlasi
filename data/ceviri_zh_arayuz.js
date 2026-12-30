@@ -2596,7 +2596,7 @@ Ceviri.ekle("zh","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 此事件在地图上没有点位——已切换至帝国视图。", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 此事件在地图上的位置未标记。", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 此事件没有单一点位——已聚焦于相关地区。", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② 聚落", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② 位置安排", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 测量距离——下一站请右键点击（Esc：取消）", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 有史料依据的城市 + 填充", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 无单一主体——各份额分别计算", "15cc186c"],

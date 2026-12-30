@@ -2718,7 +2718,7 @@ Ceviri.ekle("en","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 This event has no point location on the map — switched to imperial view.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 This event's location is not marked on the map.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 This event has no single point location — focused on the relevant region.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Settlement", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Placement", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Measure distance — right-click for the next stop (Esc: cancel)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 source-attested cities + fill", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 no single body — shares separately", "15cc186c"],

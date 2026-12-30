@@ -2621,7 +2621,7 @@ Ceviri.ekle("de","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Dieses Ereignis hat auf der Karte keinen Punktort — es wurde zur Reichsansicht gewechselt.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Der Ort dieses Ereignisses ist auf der Karte nicht markiert.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Dieses Ereignis hat keinen einzelnen Punktort — es wurde auf die betreffende Region fokussiert.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Siedlung", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Platzierung", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Entfernung messen — für den nächsten Halt rechts klicken (Esc: abbrechen)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 quellenbelegte Städte + Füllung", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 kein einheitlicher Gebietskörper — Anteile einzeln", "15cc186c"],

@@ -2536,7 +2536,7 @@ Ceviri.ekle("ku","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Cihê xalê yê vê bûyerê li ser nexşeyê tune — derbasî xuyanga împeratoriyê bû.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Cihê vê bûyerê li ser nexşeyê nehatiye nîşankirin.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Cihê xalê yê yekane yê vê bûyerê tune — fokus li herêma têkildar hat kirin.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Bicihbûn", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Cihkirin", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Dûrahiyê bipîve — ji bo rawestgeha dahatû bi bişkoka rastê bikirtîne (Esc: betal)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 bajarên bi çavkanî + dagirtin", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 laşê yekane tune — par cuda cuda", "15cc186c"],

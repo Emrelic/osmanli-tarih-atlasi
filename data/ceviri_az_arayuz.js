@@ -2590,7 +2590,7 @@ Ceviri.ekle("az","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Bu hadisənin xəritədə nöqtə yeri yoxdur — imperiya görünüşünə keçildi.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Bu hadisənin xəritədə yeri işarələnməyib.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Bu hadisənin tək bir nöqtə yeri yoxdur — əlaqəli bölgəyə fokuslanıldı.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Yaşayış məntəqəsi", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Yerləşdirmə", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Məsafə ölç — növbəti dayanacaq üçün sağ klikləyin (Esc: ləğv)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 mənbəli şəhərlər + dolğu", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 tək gövdə yoxdur — paylar ayrı-ayrılıqda", "15cc186c"],

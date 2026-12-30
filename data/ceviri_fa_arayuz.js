@@ -2596,7 +2596,7 @@ Ceviri.ekle("fa","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 این رویداد جای نقطه‌ای روی نقشه ندارد — به نمای امپراتوری گذشت.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 جای این رویداد روی نقشه علامت نخورده است.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 این رویداد یک جای نقطه‌ای ندارد — بر ناحیهٔ مربوط تمرکز شد.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② سکونتگاه", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② جای‌گذاری", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 اندازه‌گیری فاصله — برای ایستگاه بعدی راست‌کلیک کنید (Esc: لغو)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 شهرهای مستندشده با منابع + پرکننده", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 پیکرهٔ واحد نیست — سهم‌ها جدا از هم‌اند", "15cc186c"],

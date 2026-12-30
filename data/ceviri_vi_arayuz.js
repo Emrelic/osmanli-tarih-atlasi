@@ -2536,7 +2536,7 @@ Ceviri.ekle("vi","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Sự kiện này không có điểm vị trí trên bản đồ — đã chuyển sang chế độ xem đế quốc.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Vị trí của sự kiện này chưa được đánh dấu trên bản đồ.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Sự kiện này không có một điểm vị trí duy nhất — đã lấy nét vào khu vực liên quan.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Vị trí", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Vị trí đặt", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Đo khoảng cách — nhấp chuột phải để chọn điểm tiếp theo (Esc: hủy)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 thành phố có nguồn + phần bù", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 không có khối thống nhất — các phần hiển thị riêng", "15cc186c"],

@@ -2718,7 +2718,7 @@ Ceviri.ekle("ar","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 لا موضع نقطي لهذا الحدث على الخريطة — انتُقل إلى عرض الإمبراطورية.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 موضع هذا الحدث غير معلَّم على الخريطة.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 لا موضع نقطي واحد لهذا الحدث — رُكّز على المنطقة المعنية.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② المستوطنة", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② الموضع", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 قِس المسافة — انقر بزر الفأرة الأيمن للمحطة التالية (Esc: إلغاء)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 المدن الموثّقة بالمصادر + التعبئة", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 لا جسم واحد — الحصص منفصلة", "15cc186c"],

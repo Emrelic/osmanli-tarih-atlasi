@@ -2536,7 +2536,7 @@ Ceviri.ekle("bs","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 Ovaj događaj nema tačkasto mjesto na karti — prešlo se na prikaz carstva.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Mjesto ovog događaja nije označeno na karti.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 Ovaj događaj nema jedno tačkasto mjesto — fokusirano je na odgovarajuću regiju.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Smještaj", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Smještaj na ekranu", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Izmjeri udaljenost — desni klik za sljedeće zaustavljanje (Esc: odustani)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 gradovi s izvorima + ispuna", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 nema jedinstvenog tijela — udjeli zasebno", "15cc186c"],

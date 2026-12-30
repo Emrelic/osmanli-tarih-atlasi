@@ -2621,7 +2621,7 @@ Ceviri.ekle("ru","arayuz",{
 "📍 Bu olayın haritada nokta yeri yok — imparatorluk görünümüne geçildi.":["📍 У этого события нет точки на карте — выполнен переход к виду империи.", "f5a8683e"],
 "📍 Bu olayın haritada yeri işaretlenmemiş.":["📍 Место этого события на карте не отмечено.", "f918ceaa"],
 "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.":["📍 У этого события нет единственной точки — выполнена фокусировка на соответствующей области.", "e2f1c1a8"],
-"📍 ② Yerleşim":["📍 ② Поселение", "799a6a85"],
+"📍 ② Yerleşim":["📍 ② Размещение", "799a6a85"],
 "📏 Mesafe ölç — bir sonraki durak için sağ tıklayın (Esc: iptal)":["📏 Измерить расстояние — щёлкните правой кнопкой для следующей остановки (Esc: отмена)", "63880c81"],
 "📐 kaynaklı şehirler + dolgu":["📐 города, засвидетельствованные источниками + заполнение", "0042b70e"],
 "📐 tek gövde yok — paylar ayrı ayrı":["📐 единого контура нет — доли по отдельности", "15cc186c"],
