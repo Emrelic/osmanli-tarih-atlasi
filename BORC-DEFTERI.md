@@ -3101,7 +3101,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [x] B-GEZI-KURULUS-3012-12 (kamera): Kolomb 1492-1493 ve Dias 1488 varış maddeleri (Guanahani, Hispaniola, Antiller, Navidad, Mossel Bay) Lizbon/Kadiz/İstanbul gösteriyor; toprak maddesi olmadıkları için odak yazılmadı.
   Kapandı 30.12: 89 keşif/sefer maddesine yer_kon (GeoNames/Natural Earth); konumu belirsiz 9 madde açık (B-13).
 - [ ] B-GEZI-KURULUS-3012-13: konumu belirsiz/tartışmalı olduğu için kamera yazılmayan 9 madde: 1246-04-04 ve 1253-08-05 İdil, 1253-12-27 Möngke ordugâhı, 1579-03-01 Ekvador kıyısı, 1579-06-17 Nova Albion, 1670-01-01 Mora, 1797-05-11 Dindikoo, 1844-04-24 Mojave Nehri, 1888-04-02 Fort Bodo.
+  KISMEN 30.12: m-011666, m-012726, m-015376 GeoNames ile odaklandı. KALAN 6: İdil ×2, Möngke ordugâhı, Nova Albion, Dindikoo, Fort Bodo (yer belirsiz).
 - [ ] B-GEZI-KURULUS-3012-14: 0966-01-01 Mieszko maddesinde harita boş (Polonya yerleşimlerinde o çağ zinciri yok).
+  Kapandı 30.12: Poznan polonya-erken 0966-01-01 den (BEYANLI). Gnezno ve çevresinin 966-1000 zinciri hâlâ yok.
 - [x] B-GEZI-KURULUS-3012-15: Berdiçev ve Fastiv 1569-07-01 e dek Litvanya görünüyor; Kiev voyvodalığı komşuları 1569-06-06 da Kraliyet e geçiyor (voyvodalık bağı kaynakla doğrulanacak, 24 günlük pencere).
   Kapandı 30.12: Berdiçev ve Fastiv 1569-06-06 (komşuyla aynı; voyvodalık bağı ayrıca kaynaklanmadı, BEYANLI).
 - [ ] B-GEZI-KURULUS-3012-16: yıl hassasiyetli Venedik maddeleri (1479-01-01 m-038638, 1500-01-01 m-038654) harita kırılmasından (1479-08-01, 1500-08-09) önce açıldığı için değişimi göstermiyor; aynı olayın günlü maddeleri (m-010073, m-010354) var.
@@ -3109,6 +3111,8 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-KURULUS-3012-17 (post-it açılamadı: hız freni, 30.12): 1516-01-23..1714 güney Alçak Ülkeler (Brüksel, Anvers, Gent, Namur) «ispanya», Amsterdam 1581 e dek «habsburg-hollandasi»; V. Karl döneminde (1516-1555) tek yapı olmalı mı, ispanya geçişi 1556 mı (akademik kaynakla karar; okunmadı).
   30.12: aynı bulgu EMRELIC notu #670 altına yazıldı (öneri: 1581-07-26 e dek habsburg-hollandasi); veri orada.
 - [ ] B-GEZI-KURULUS-3012-18 (30.12, post-it açılmadı: hız freni): Kasım 1918 Güney Slav toprakları tutarsız: Tuzla 1918-10-29da shs-devleti olurken Saraybosna, Mostar, Banaluka, Travnik, Foça, Bihaç 1918-11-11e dek avusturya, sonra sirbistan-kralligi; Split, Dubrovnik, Sinj, Ljubljana da 11-11e dek avusturya. 1918-11-05 haritasında Bosna yarı SHS yarı Avusturya-Macaristan. Toplu düzeltme ve akademik kaynak okuması gerek; okunmadı.
+  30.12 ikinci tur: Vis, Korçula, Mljet, Hvar, Krk, Pag, Vrana, Nadin SHS + İtalyan isg. KALAN: Rab, Dugi Otok, Kastav (işgal günü okunmadı); Vis/Korçula/Mljet/Pag boşaltma bölgesi (19 Nisan BEYANLI).
   Büyük ölçüde kapandı 30.12: Bosna/Dalmaçya/Slovenya 31 yerleşim 1918-10-29 shs-devleti. KALAN: de jure itilaf-emaneti zincirli adalar ve Krk, Rab, Pag, Dugi Otok, Hvar, Korçula, Vis, Mljet, Vrana, Nadin, Kastav (İtalyan işgali isg günleri okunmadı).
 - [x] B-GEZI-KURULUS-3012-19 (30.12): Lvov zincirinde Batı Ukrayna Halk Cumhuriyeti yok (1918-11-01..11-22; Haliç zincirinde 11-12 var); m-017376 (1918-11-09) haritasında Lviv Avusturya görünüyor. Zincir de jure + isg düzenine bağlı; karar ve kaynak gerek. İlgili: B-KASA-1223-7.
+  30.12: Przemyśl, Ternopil, İvano-Frankivsk eklendi (m-940801..06). KALAN (BEYANLI): Przemyśl 1944 günü komşudan; 1915 günleri 1914-1918-online arama özetinden; Lehçe PWN maddeleri okunamadı; Ternopil 1941 günü özetten.
   Kapandı 30.12: Lvov, Haliç, Bucaş, Yazlofça 1918-11-01 den bati-ukrayna (Encyclopedia of Ukraine). AÇIK: atlasta Przemyśl, Stanisławów, Ternopil yerleşimi yok (ekleme ayrı iş).
