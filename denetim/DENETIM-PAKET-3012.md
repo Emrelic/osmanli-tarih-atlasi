@@ -27,8 +27,8 @@ Okunan (kendim açtım):
 - Özgür Mert, «İşgalden Kurtuluşa Doğu Trakya», Atatürk Yolu 58 (2016), dergipark 624436 (PDF s. 37-41 = basılı 159-163)
 - Bülent Bakar, «Esaretten Kurtuluş», İLKE 23 (2009), dergipark 217265 (PDF s. 1-6 = basılı 13-18; PDF s. 34 vd.)
 - Hüseyin Arabacı, Tarih ve Günce 8 (2021), dergipark 1539151 (PDF s. 3)
-- TÜBA Millî Mücadele'nin Yerel Tarihi c. 10 (978-625-8352-72-6): ch01 Çetin, Edirne (basılı 59-62, 84-86 = PDF 61-64, 86-88) ·
-  ch02 Doğruöz, Kırklareli (basılı 144, 177-178 = PDF 40, 73-74, 81) · ch03 Çetin, Tekirdağ (basılı 237, 250-251 = PDF 37, 50-51) ·
+- TÜBA Millî Mücadele'nin Yerel Tarihi c. 10 (978-625-8352-72-6): ch01 Çetin, Edirne (basılı 57-58, 62, 84-86 = PDF 59-60, 64, 86-88) ·
+  ch02 Doğruöz, Kırklareli (basılı 144, 177, 185 = PDF 40, 73, 81) · ch03 Çetin, Tekirdağ (basılı 237, 250-251 = PDF 37, 50-51) ·
   ch04 Doğruöz, Gelibolu (basılı 285-287, 293, 304-305 = PDF 21-23, 29, 40-41)
 - TÜBA aynı dizi (978-625-8352-65-8): ch04, ch05, ch06 Sofuoğlu–Bilgin (ch06 §8.1 = PDF s. 41) · ch08 Sezer, Yalova (PDF s. 10-11)
 AÇILAMADI: yok. Okunmadı (istek atılmadı): TDV gelibolu, tekirdag, izmit (eski kayıtlardaki alıntılar; dalın birimi değil).
@@ -109,3 +109,89 @@ Tekirdağ 13, Malkara 14, Şarköy 17, Uzunköprü 18, İpsala 20, Enez 23, Edir
 (Tekirdağ 20, Lüleburgaz 22, Babaeski/Meriç 24, Uzunköprü 25, Edirne/Kırklareli/Lalapaşa 26, Vize/Demirköy/Şarköy/İpsala 27,
 Enez 28, Keşan 30 Temmuz, Gelibolu 4 Ağustos) · İzmit 26.04 ve 26.09.1920, 28.06.1921 · Yalova'nın üç işgali · Çanakkale 10.11.1918.
 Borç ve çelişki: BORÇ: aşama 2 (0a88e9329) denetlenmedi · ÇELİŞKİ (deftere yazılmamış): Vize, Çorlu, Malkara, İpsala 19/20 Kasım.
+
+---
+
+# B · viki-osmanli-3012 = 4de011d89a (yazan: KASA'nın Sonnet alt ajanları, KASA bildirimi)
+
+Evren: dalın kendi commit'leri `424e022f0`, `1d1a5f8c5`, `553e67008`, `fef0b8921`, `f6ba4bbfc` (yalnız rapor), `4de011d89`.
+Taban commit mesajlarından: `0d5d6f6e9` (celiski-3012 defter commit'i; 424e022f0'ın atası). Aradaki `ca4f3ffe1` birleştirmedir
+(origin/celiski-osmanli-3012), evrene girmez; bu yüzden iki aralık karşılaştırıldı: `0d5d6f6e9..fef0b8921` ve `f6ba4bbfc..4de011d89`.
+Birim sayımı betikle (8 veri dosyası vm ile yüklenip kimlik kimlik karşılaştırıldı): **37 birim** = 33 madde (5'inde gün değişti,
+1'i ikiz diye silindi), 2 kişi kaydı, 1 ek okuma kartı, 1 kardeş madde. Yazarın sayısı: 43 kayıttan 34'ü bağlandı (18 tam, 16 KISMEN);
+fark: denetçi düzeltme commit'inin (4de011d89) dokunduğu m-039172, m-008805 ve Bocskai kartı.
+Kapsam notu: evren adının aksine kayıtlar Macaristan, Erdel, Habsburg, Eflak, Venedik ve Arnavutluk maddeleridir; çekirdek
+Osmanlı toprak kırılması yok (toprak:true 4 madde: m-038767, m-038541, m-039074, m-039117).
+Çekiliş: sıralama anahtarı kimlik (kod birimi sırası); evren 21-200 ⇒ rastgele 20, eşik ≤ 1. Çekilen 21 (1 AÇILAMADI yerine y1).
+
+Okunan (kendim açtım): Erdély története (MEK 02109: 93, 196) · History of Transylvania (MEK 03407: 119, 254) · Juhász K.,
+Belvedere Meridionale 24/3 (2012) s. 6-16 · Köpeczi B., Szörényi-Festschrift (2007) · Puskár A. (EPA 02137, 2008) ·
+Deutsche Biographie: Andrássy (NDB + ADB), Otto I., Matthias Corvinus, Rudolf II. (ADB), Sigismund (ADB), Elisabeth ·
+Hrvatski biografski leksikon «Anžuvinci» · Treccani: Villa (DBI), Morosini (DBI), Valacchia, Lek Ducagin, Scanderbeg ·
+Hrvatska enciklopedija «Skenderbeg» · Nánási L., JAP 2017/2 · Korunk 2007/12 · Hengerer, Kaiser Ferdinand III. (2012) ·
+AOSR, 140 de ani de la unirea Dobrogei (2018).
+AÇILAMADI: real.mtak.hu ve real-eod.mtak.hu (Kárbin; Heka; Erdélyi Országgyűlési Emlékek VI): sunucu curl'e boş yanıt verdi,
+iki denemeden sonra bırakıldı. Okunmadı: EB1911 metinleri (sayılmayan kaynak, açmaya gerek görülmedi).
+
+## Rastgele (20 etkin)
+
+| # | Kayıt | Kaynak, cümle; cümle neyi tarihliyor | Kat. | Sınıf | Ağır? |
+|---|---|---|---|---|---|
+| 1 | m-025151 Varad antlaşması 1538-02-24 | Erdély története (MEK 02109/93): "A békét Nagyváradon, 1538. február 24-én írták alá" (imza). Alıntı aynen | 8 | VAR | hayır |
+| 2 | m-038766 Bocskai Erdel prensi 1605-04-05 → 02-21 | Juhász s. 9 (PDF 4): "Az 1605. február 21-i, nyárádszeredai országgyűlésen … Bocskai Istvánt Erdély fejedelmévé … választották" (seçim). MEK 03407/119: 16 Şubat beyannamesi, "Five days later … acclaimed their new prince"; aynı sayfa: "on 20 April 1605, a diet convened at Szerencs had acclaimed István Bocskai ruling prince of Hungary". Ayrım kaynakta var. Not: kapalı hakem kararı Ç-K6-T2I-6'yı (20 Nisan) değiştirir | 1 | VAR | hayır |
+| 3 | m-039172 Koalisyon-taç anlaşması ve Wekerle kabinesi 1906-04-08 | Kárbin AÇILAMADI. Korunk 2007/12 (kayıt kardeş maddeye atıfla anıyor): "kompromisszum árán – 1906. április 8-án kinevezte a koalíciós kormányt" (atama). Anlaşmanın günü için kayıt hâlâ EB1911'i gösteriyor | 17 | VAR | hayır |
+| 4 | m-039122 Andrássy'nin ayrılışı 1879-10-08 | NDB: "Am 8.10.1879 schied A. aus dem Staatsdienst aus" (hizmetten ayrılış). Başlık ve metin buna göre düzeltilmiş | 1 | VAR | hayır |
+| 5 | Kişi othon1 (1815-1867) | NDB: "* 1.6.1815 … † 26.7.1867"; "Im Oktober 1862 zwang eine erneute Militärrevolte O. … zur Rückkehr". 23 Ekim günü yok; kayıt bunu yazıp Britannica'yı gösteriyor | 18 | BEYANLI | hayır |
+| 6 | m-038872 Rákóczi prens seçildi 1704-07-06 | Köpeczi (2007): "II. Rákóczi Ferencet 1704. július 6-án választották meg a rendek Gyulafehérvárott erdélyi fejedelemnek" (Erdel prensi seçimi). Madde başlığı ve metni "Macar sınıflarınca / Macar zümreleri adına" diyor; yazar farkı `ic_not`a yazmış ama kullanıcıya görünen metni düzeltmemiş. İkinci kaynak (MEK 03407/254) diyetin 7 Temmuz'da toplandığını yazar; çelişki açık | 17 | **YANLIŞ** | hayır |
+| 7 | m-038626 III. Friedrich Macar kralı 1459-03-04 | NDB (Matthias): muhalifler "am 17.2.1459 … zum König" seçti (seçim). 4 Mart taç giyme günü yalnız EB1911'de; kayıt bunu yazıyor, Ç-VIKI2-3012-8 açık | 18 | BEYANLI | hayır |
+| 8 | m-039146 Medenî evlilik yasası 1894-06-21 | Heka (real.mtak.hu) | | AÇILAMADI | |
+| 9 | m-039091 Beust düştü, Andrássy bakan 1871-11-06 | ADB: "wurde am 13. November 1871 … zum gemeinsamen Minister der auswärtigen Angelegenheiten ernannt" (atama). 6 Kasım yalnız EB1911'de; kayıt yazıyor, çelişki açık | 17, 18 | BEYANLI | hayır |
+| 10 | m-038541 Zadar 1346-07-01 | HBL: "završila je Ludovikovim porazom pred Zadrom 1346" (yalnız yıl). Gün yalnız EB1911'de; kayıt yazıyor. `kesinlik` gün düzeyinde kalmış | 18 | BEYANLI | hayır |
+| 11 | m-038555 (silindi; m-008805'in ikizi) | HBL: "poslije njegove smrti (11. IX 1382)". Kalan madde aynı günü taşıyor; kayıp yok | 11 | VAR | hayır |
+| 12 | m-038768 Báthory Gábor 1608-11-11 → 03-07 | Erdély története (MEK 02109/196): "március 7-én pedig már Báthori Gábor volt Erdély fejedelme" (o gün prens). EOE VI AÇILAMADI; "Kolozsvár" yeri ondan | 1 | VAR | hayır |
+| 13 | m-025710 Kandiye kuşatması 1648 (yıl) | DBI «Villa»: "all'assedio di Candia (1648-69)" (yan cümle, yalnız yıl). `kesinlik: yil`; 1649 diyen kaynak Ç-VIKI2-3012-6'da | 18 | BEYANLI | hayır |
+| 14 | Kişi francesco-morosini (1619-1694) | DBI (Gullino): "Nacque a Venezia il 26 febbraio 1619"; "Morì a Nauplia il 6 gennaio 1694"; "patteggiò la resa il 6 settembre 1669". Görevden alınma cümlesi yalnız Britannica'da; kayıt yazıyor | 18 | BEYANLI | hayır |
+| 15 | m-038767 Lieben 1608-06-25 | ADB (Ritter): "Am 25. Juni 1608 mußte R. durch den Vertrag von Lieben Ungarn, Oesterreich und Mähren an Matthias abtreten" (antlaşma). Alıntı aynen | 8 | VAR | hayır |
+| 16 | m-038702 Tokaj diyeti 1526-10-14 | Puskár: "Szapolyai tokaji várába sietett, ahová október 14-re gyűlést hívott össze" (toplantının çağrıldığı gün) | 2 | VAR | hayır |
+| 17 | m-038765 Cesur Mihai 1601-08-19 | Enciclopedia Italiana «Valacchia»: "fu assassinato (19 agosto 1601)" (ölüm) | 4 | VAR | hayır |
+| 18 | m-024679 İskender Bey öldü, Lek Dukagjini 1468-01-17 | Treccani «Lek»: "Morto costui (1467), L. D. si sottomise alla signoria di Venezia" (yıl 1467). Kayıt "(1467 der)" diye yazıyor, günü kardeş maddeye bağlıyor; o maddenin kaynaklarından ikisini açtım: Treccani «Scanderbeg» "morì … il 17 gennaio 1468", Hrvatska enciklopedija "17. I. 1468" | 18 | BEYANLI | hayır |
+| 19 | m-008805 I. Lajos'un ölümü 1382-09-11 | HBL (yukarıda) · ADB «Sigismund»: "Als jedoch Ludwig am 11. September 1382 starb". Kayıttaki alıntı "jedoch"u atlamış | 1 | VAR | hayır |
+| 20 | Kart macaristan-bocskai-ayaklanmasi-1604-1606 (değişen cümleler) | 21 Şubat Nyárádszereda ve 20 Nisan Szerencs iki kaynakta da okundu (#2). Kartın gövdesi hâlâ EB1911'e dayanıyor ve metinde "Atlasta…" çalışma dili var; ikisi de daldan önce vardı | §3e | VAR (değişen kısım) | hayır |
+| y1 | m-029142 Béla Kun hükûmeti 1919-08-01 | Nánási (JAP 2017/2): "Tanácsköztársaság legtöbb vezetője 1919. augusztus 1-jén Ausztriába menekült. Ekkor … Peidl Gyula vezette kormány alakult meg" (kaçış ve yeni hükûmet). "İstifa etti" fiili kaynakta yok | 1 | VAR | hayır |
+
+## Hedefli
+
+| Kayıt | Kaynakta okunan | Sınıf | Ağır? |
+|---|---|---|---|
+| m-038802 Linz Barışı 1645-09-16 (çekilişte y2; örnekleme girmedi) | Hengerer (2012): "Linzer Vertrag vom 16. November 1645". Kayıt günü EB1911'den 16 Eylül bırakmış, akademik kaynağın başka gün verdiğini kendisi yazmış (Ç-VIKI2-3012-4 açık) | **YANLIŞ** | hayır (toprak değil) |
+| m-038602 Elisabeth 1443-12-13 → 1442-12-19 | NDB "† 19.12.1442 Raab"; ADB "† 19. Decbr. 1442" | VAR | hayır |
+| m-039173 Wekerle 1906-04-09 → 04-08 | Korunk 2007/12 (yukarıda); Kárbin AÇILAMADI | VAR | hayır |
+| m-039117 Dobruca 1878-11-26 (çekirdek toprak) | AOSR 2018: "Preluarea de facto a regiunii a început în ziua de 14/26 noiembrie 1878 la Brăila" (Rus idaresinden fiilî devralmanın başlangıcı). Gün tutuyor; maddenin "işgal etti" fiili kaynağın "devralma"sıyla uyuşmuyor (metin dalın değil) | VAR; fiil eski hata | hayır |
+| m-029090 Gürcistan seçimleri 1919-02-14 | Kayıt günü için açıkça `en.wikipedia.org` gösteriyor; akademik kaynak yalnız "February 1919" der | BEYANSIZ (Vikipedi tek dayanak; `CLAUDE.md`) | hayır |
+| KISMEN kayıtlar (betik: 37'de 13) | Günü ya da bir cümlesi hâlâ EB1911, Britannica ya da Vikipedi'de: m-038852, m-039091, m-038541, m-038556, m-038626, m-038802, m-039074, m-029090, othon1, morosini | BEYANLI; borç | hayır |
+
+Yapı: 8 dosyada `node --check` temiz. Silinen m-038555 üretilmiş `kronoloji_sira.json`da 1 kez kalmış. `denetle` ölçülmedi.
+
+Sayım (rastgele 20 etkin): VAR 13 · BEYANLI 6 · BEYANSIZ 0 · YANLIŞ 1 · AÇILAMADI 1 (21 çekilişte, %5) | AĞIR 0
+Hedeflide ayrıca: YANLIŞ 1 (Linz), BEYANSIZ 1 (m-029090).
+Sınıflama notu: #3'te kaydın `kaynak:` alanındaki akademik kaynak açılamadı; günü, kaydın andığı ikinci akademik kaynakta
+okuduğum için VAR yazdım. Bu birim AÇILAMADI sayılsaydı sıradaki yedek Linz olurdu ve rastgele sayım 2 YANLIŞ ile eşiği aşardı.
+Karar benimdir, gerekçesi budur; koordinatör katı okumayı seçerse hüküm GİRMEZ olur.
+
+## Hüküm B: GİRER, ŞARTLI
+
+Rastgele 20'de 1 hata; bu, işin tamamı için kanıt değil, ölçüdür. Ağır hata yok. Günü değişen beş maddenin beşi de okunan
+kaynakla tutuyor; alıntılar kaynakta geçiyor (iki yerde bir sözcük atlanmış, anlam aynı).
+
+Birleşmeden önce düzeltilecek (yazana döner):
+1. m-038872: başlık ve metin "Erdel zümreleri, Gyulafehérvár, Erdel prensi" olmalı (Köpeczi 2007).
+2. m-038802: gün ya okunan akademik kaynağa (16 Kasım 1645, Hengerer) ya da yıl düzeyine çekilmeli; EB1911 günü tek başına kalamaz.
+3. m-029090: Vikipedi atfı kalkmalı; gün ay düzeyine inmeli ya da akademik kaynak bulunmalı.
+Düzeltme önerileri (girişi durdurmaz):
+4. Günü yalnız EB1911'de kalan KISMEN kayıtlar (yukarıdaki liste) yıl düzeyine inmeli ya da borca "teyitsiz gün" yazılmalı.
+5. Bocskai kartı: gövde EB1911'e dayalı ve "Atlasta…" ifadesi kullanıcıya görünüyor; Emre'nin 25.12 Britannica kararına göre ayrı iş.
+6. m-039117 "işgal etti" → "devraldı"; m-029142 "istifa etti" kaynağın fiiliyle hizalanmalı; Juhász adının atıfta yazılması.
+7. Kapalı Ç-K6-T2I-6 kararının değiştiği koordinatöre ayrıca bildirilmeli (gerekçe kaynakta tutuyor).
+Doğrulananlar (yeniden yapılmasın): m-038766, m-038768, m-038602, m-038555/m-008805, m-039173, m-025151, m-038767, m-038702,
+m-038765, m-039122, m-029142, m-039117 günleri.
+Borç ve çelişki: BORÇ: real.mtak.hu açılamadı (Kárbin, Heka, EOE VI) · ÇELİŞKİ: yeni yok (yazarın açtıkları defterde).
