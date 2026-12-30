@@ -3408,3 +3408,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] GEZI-AMERIKA-3012-5: Haiti işgalinin son günü kaynakta yalnız "1934 Ağustos ortası"; 15'i beyanlı yaklaşıklık.
 - [ ] GEZI-AMERIKA-3012-6: #684 Nashville/Norfolk/Pensacola/Little Rock Birlik işgali günü okunmadı; #685 öteki imparatorluk şehirleri; #694 Acre kuruluş günü kaynağı. parliament.uk (403), loc.gov (403), inafed.gob.mx (DNS) açılamadı.
 - [ ] GEZI-AMERIKA-3012-7: ceviri bekleyen ek kimlikler m-942008, m-942009.
+- Girit Mısır idaresi (30.12, KASA): madde 1830-01-01 (yıl), yerleşim v: 1830-11-01; TDV «Girit» gün vermiyor, 11-01'in kaynağı gösterilmemiş. Akademik gün aranmadı. AÇIK.
+- Mısır 1914-12-18 sonrası (30.12, KASA): içeride İngiliz işgal taraması olmayan yeşil yamalar (canlı sitede 1915-02-01'de doğrulandı). Veride 65 noktanın hepsinde isg: var; tahmin: devredilen ölü/sahipsiz petekler taramayı almıyor (sınanmadı, #682 ile akraba). Not #696 açıldı; kod düzeltildi (f602d692df). devirler.js Mac'te yeniden üretilince sitede doğrulanacak. AÇIK.
