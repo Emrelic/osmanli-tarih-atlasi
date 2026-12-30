@@ -2061,3 +2061,11 @@ sehir_tarihce_onpr_r3a: 1482 "kurulus" (yalnız Britannica). Internet Encycloped
 
 ## Ç-VIKI-3012-11 (30.12.2026) — Hafâir anlaşması: 1910 ↔ 1909 sonu (m-028773) — AÇIK
 Atlas 1910 (yıl; yalnız Vikipedi: Ocak 1910 onaylı). Alamer, Nationalities Papers 2024 (doi:10.1017/nps.2024.57): Osmanlı elçisi Ekim 1909'da gönderildi, görüşme kaymakamlık anlaşmasıyla bitti. Marmara Üniv. açık erişim kaydı «Osmanlı belgelerine göre Asir bölgesinde Seyyid İdrisi isyanı» (yalnız özet okundu): ilk isyan 1909 sonlarında anlaşmayla bastırıldı. Onay tarihi (Ocak 1910) okunan akademik kaynakta yok; kayıt değiştirilmedi. Anne K. Bang 1996 okunmadı.
+
+## Ç-ABOMEY-1892 — Dahomey'in Fransızlara geçişi (30 Aralık 2026, MAC, dal gezi-afrika-3012, #729)
+
+TDV «Benin»: Fransız birlikleri 1893'te Abomey'e girdi. General Dodds'un bildirisi (Porto-Novo, 3 Aralık 1892; metin Digithèque MJP, Université de Perpignan, bj1841.htm, okundu): Béhanzin tahttan indirildi, krallık himayeye alındı, kıyı ilhak edildi. Kıyı noktaları (Allada, Ouidah) 1892-12-03; Abomey, ikinci bağımsız akademik kaynak okunmadığı için TDV'nin yılında (1893-01-01) bırakıldı. AÇIK.
+
+## Ç-KWAHU-1888 — Kwahu'nun İngiliz himayesine girişi (30 Aralık 2026, MAC, dal gezi-afrika-3012)
+
+Basel Mission Archives kataloğu: antlaşma D-01.49.IV.69 günü 8 Şubat 1888; koloniye kabul raporu D-01.49.V.85 günü 12 Mayıs 1888. Belgelerin kendisi okunmadı. Atlas antlaşma gününü kullanır (m-945124). AÇIK.
