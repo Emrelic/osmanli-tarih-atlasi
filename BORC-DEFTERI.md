@@ -3433,3 +3433,23 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-DOGU-ASYA-3012-1: daldaki yeni nokta ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. odak_yer ve madde günü değişiklikleri için birleştirmede `paketle.py yenile` + `surum_damgala.py` gerekir (bu dalda koşturulmadı); denetle koşturulmadı.
 - [ ] B-GEZI-DOGU-ASYA-3012-2: `kur:` tarihinden önce dönemi olmayan noktalar haritada delik açıyor (MOTOR_KUR_DEVIR kapalı; notlar #701, #703, #706). Motor kararı ya da zincirlerin geriye uzatılması gerekir.
 - [ ] B-GEZI-DOGU-ASYA-3012-3: kaynak bekleyen notlar #700, #702, #704, #705, #707, #708 (akademik kaynak okunmadı).
+- **B-HAVVA-1230-LUR** · Luristan 1597-1603: `s:` Safevî ile `v:` Osmanlı tâbiliği üst üste (gezi-balkan-havva-3012 e7dc49d20 dilimi böldü, beyan yazdı, **çakışma duruyor**). Kaldırmak renk ucunu (1603, Emre kararı 13.09) değiştirmeyi gerektirir: **Emre kararı bekliyor**; varsayılan: 1603 kalır. Yeni kaynak metni KASA okumasıdır (bu makinede okunmadı).
+
+## B-GEZI-BALKAN2-3012 — Balkan eksik işgalleri (dal gezi-balkan2-3012, 30.12.2026)
+
+- [ ] B-GEZI-BALKAN2-3012-1: yeni isg dönemleri ve m-940101..940115 maddeleri harita koşusu 1228'de yok; sonraki ilk tam koşuda ve paketle + surum_damgala sonrasında görünür. Bu dalda denetle / paketle / surum_damgala koşturulmadı.
+- [ ] B-GEZI-BALKAN2-3012-2: okunamayan kaynaklar: 1914-1918-online (bağlantı zaman aşımı; archive.org kopyası 429), Ago-Venxha makalesi (429), Cairn GMCC 213 (403), EKT ejournals (403), stelexi.army.gr (ad çözülmedi). TDV'ye istek yapılmadı.
+- [ ] B-GEZI-BALKAN2-3012-3: eklenmeyen kalanlar: Ćuprija (Morava'nın iki yakası), Leş/Kruja/Mat ve güney kıyısı dışındaki yerlerde 1918-20 İtalyan işgali (yer günü okunmadı), Korçë 1916 günü için ikinci kaynak yok (Popescu Cairn 403, Augris OpenEdition bot doğrulaması; geçilmedi).
+- [ ] B-GEZI-BALKAN2-3012-4: şehir günü okunamayan uçlar beyanlı ay ya da üst sınır olarak yazıldı (Sırbistan'ın çoğu noktası: başlangıç 1915-11-01 / 11-26, bitiş 1918-11-01; Draç bitişi 1918-10; güney Arnavutluk İtalyan bitişi 1920-08-03 protokol günü; Niş kurtuluşu Falls 10 Ekim, gün metinde dolaylı). Şehir monografisi ya da Sırp resmî harp tarihiyle daraltılmalı.
+- [ ] B-GEZI-BALKAN2-3012-5: Florina ve Kesriye günleri yalnız belediye sitelerine dayanıyor (Jülyen 7/11 Kasım = 20/24 Kasım 1912); akademik ikinci kaynak okunmadı.
+
+## tdv-uygula-3012 (30.12.2026) — açık kalanlar
+
+- Kars, Ardahan, Arpaçay, Digor, Sarıkamış, Gümrü, Kliçatak, Küçükperveli, Sakkız, Merîvan, Hemedan, Sultâniye: 1340'ta Celâyirli görünüyor; 1340-1358 sahibi okunmadı (TDV «Kars»: 1336'dan sonra mahallî hânedanlar). Veri değişmedi.
+- Basra ve Zübeyr çevresi 1411-1416/1423 Celâyirli miydi (Delibalta 2026 s.33-36): Vâsıt dışındakiler ölçülmedi.
+- Bolu yöresinin kesin geri alınış yılı bulunamadı (1417 en geç uç, beyanlı).
+- Çeviri bekliyor: m-008294, m-008514, m-945201, m-010515.
+- denetle koşturulmadı (yasak); push kapısında ölçülecek. Koşudan sonra görünür.
+
+- [ ] GEZI-AMERIKA-3012-8: 8 devletin gezisi (yeni-fransa, gran-kolombiya, kolombiya, peru, bolivya, sili, paraguay, uruguay) baslamadi: Dogu Asya ajaninin cekim kuyrugu (12 devlet) surerken tek Chrome kurali. Kuyruk bitince scratchpad/amerika/cek.sh ile cekilir.
+- GEZI-AMERIKA-3012-9: (8 devlet 166/166 gezildi, dal gezi-amerika2-3012.) Açık: #709 kuzeydoğu Misiones noktası; San Pedro de Atacama işgal günü okunmadı; Calama 1904 öncesi dönemsiz; Lima 1881-83 çıkış günü ve 1824 kralcı işgalin uçları gün olarak okunmadı; Quibdó zinciri komşudan (Cartago); güney Şili ve Chocó tek noktayla. denetle koşturulmadı; haritada koşu 1228 sonrası ilk tam koşuda görünür.

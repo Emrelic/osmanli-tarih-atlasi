@@ -206,11 +206,11 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Afonso de Albuquerque, Bicapur Sultanlığı'ndan Goa'yı ele geçirdi; şehir kısa sürede Portekiz'in Asya'daki bütün topraklarının (Estado da Índia) başkenti ve dört buçuk asır sürecek bir sömürge merkezi oldu. Goa'nın limanı ve tersanesi, Hint Okyanusu filolarının ana üssüne dönüştü.",
   kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"" },
 
-{ kimlik:"m-010514","toprak":true,  t:"1511-08-10", b:"Malaka'nın fethi — baharat yolunun boğazı ele geçirildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Malaka",
+{ kimlik:"m-010514","toprak":true,  t:"1511-08-24", b:"Malaka'nın fethi — baharat yolunun boğazı ele geçirildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Malaka",
   etiket:["askeri","toprak-kazanc","ticaret","konu-askeri","konu-ekonomi"],
   d:"Albuquerque, Malaka Boğazı'nı denetleyen zengin liman şehri Malaka'yı Malaka Sultanlığı'ndan aldı. Boğaz, Hint Okyanusu ile Güneydoğu Asya baharat adaları arasındaki tek deniz geçidiydi; onun ele geçirilmesi Portekiz'e baharat ticaretinin kaynağına doğrudan erişim sağladı.",
   kaynak:"TDV `portekiz`: \"1511: Malezya zaptedildi\" (Malaka Sultanlığı kastediliyor)",
-  ic_not:"UMIT-1115 maritim: gün 10 Ağustos 1511 — ÇİFT TEYİT: TDV malaka («10 Ağustos 1511 tarihinde Alfonso de Albuquerque tarafından ele geçirildi») ve TDV malezya (aynı gün) + Coedès, The Indianized States of Southeast Asia (1968, archive.org tam metin): «he seized it on August 10, 1511». Vikipedi'nin 15 Ağustos'u dayanak sayılmadı; Ricklefs (3. bs.) gün vermez ('Temmuz ve Ağustos başı çatışmalar')." },
+  ic_not:"UMIT-1115 maritim: gün 10 Ağustos 1511 — ÇİFT TEYİT: TDV malaka («10 Ağustos 1511 tarihinde Alfonso de Albuquerque tarafından ele geçirildi») ve TDV malezya (aynı gün) + Coedès, The Indianized States of Southeast Asia (1968, archive.org tam metin): «he seized it on August 10, 1511». Vikipedi'nin 15 Ağustos'u dayanak sayılmadı; Ricklefs (3. bs.) gün vermez ('Temmuz ve Ağustos başı çatışmalar'). · HAKEM Ç-K6-T2M-1 (16.12) uygulandı 30.12.2026: şehrin düşüşü 24 Ağustos 1511 (Cajani, Didactica Historica 7, 2021; Tew Yen Hong vd., J. of Al-Tamaddun 20/1, 2025). TDV «Malaka» 10 Ağustos verir (ikinci ve kesin saldırı)." },
 
 { kimlik:"m-010520","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","konu-islahat","konu-hukuk"],

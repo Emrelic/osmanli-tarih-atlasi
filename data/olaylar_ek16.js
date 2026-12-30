@@ -32,7 +32,7 @@ window.OLAYLAR_EK16 = [
   yer:"Konya, Niğde, Aksaray, Bartın, Eflani, Safranbolu",
   yer_id:"Konya", kisiler:"II. Gıyâseddin Mesud",
   d:"TDV'nin Mesud II maddesine göre uzun bir hastalığın ardından 708'de (1308) Kayseri'de ölen II. Gıyâseddin Mesud, genel kabul gören görüşe göre Anadolu Selçuklu Devleti'nin son hükümdarıdır — ölümünden sonra tahta çıkarılan adaylar ne iç makamların ne de İlhanlı'nın tanımasını görebildi. Bölge zaten Mesud'un saltanatı boyunca fiilen İlhanlı memurlarınca yönetiliyordu; onun ölümüyle bu doğrudan idare Konya, Niğde ve Aksaray gibi merkezlerde biçimsel örtüsünü de kaybetti.", ic_not_d:"⚠️ TDV, İlhanlı'nın doğrudan idaresinin tam olarak hangi güne başladığını yazmaz; harita bu belirsizliği devletin fiilen sona erdiği 1308 yılına bağlıyor.",
-  kaynak:"mesud-ii", duygu:["😔","👑"] },
+  kaynak:"mesud-ii", duygu:["😔","👑"], ic_not:"TDV teyit 30.12.2026 (KASA okudu): mesud-ii — 1308 (yıl)" },
 
 { kimlik:"m-007972","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", tur:"kurulus", kapsam:"dis", bolge:3, t:"1309-01-01", k:"kurulus", etiket:["toprak-kazanc","konu-askeri","konu-siyasi"],
   b:"Candaroğulları Beyliği'nin Kastamonu-Çankırı-Bartın-Safranbolu'ya yayılması",
@@ -60,12 +60,21 @@ window.OLAYLAR_EK16 = [
   kaynak:"eretnaogullari", duygu:["👑"] },
 
 { kimlik:"m-008294","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", tur:"kurulus", bolge:2, t:"1340-01-01", k:"kurulus", etiket:["toprak-kazanc","konu-askeri","konu-siyasi"],
-  kapsam:"dis", onem:3, b:"Celayirli Devleti'nin kuruluşu — İlhanlı sonrası Azerbaycan",
+  kapsam:"dis", onem:3, b:"Celayirli Devleti'nin kuruluşu — İlhanlı sonrası Irak",
   gun:"1340", ic_not_gun:"TDV yıl verir, gün vermez",
-  yer:"Tebriz, Merağa, Erdebil, Nahçıvan, Hoy, Urmiye, Selmâs (Dilman), Sultâniye, Şuşa, Culfa, Merend",
-  yer_id:"Tebriz", kisiler:"Hasan-ı Büzürg",
-  d:"TDV'nin Celâyirliler maddesine göre İlhanlı emîri Noyan'ın torunu Hasan-ı Büzürg, İlhanlı hükümdarı Ebû Said Bahadır Han'ın ölümüyle patlak veren taht kavgalarından yararlanarak 1340'ta Tebriz merkezli bağımsız bir devlet kurdu. Celayirliler böylece Azerbaycan ve çevresinde İlhanlı sonrası boşluğu dolduran ilk büyük hânedan oldu; halefi Üveys döneminde (1356-1374) toprakları Musul ve Diyarbekir'e kadar genişleyecektir.", ic_not_d:"Önceki notun 'Kemah erken Akkoyunlu' cümlesi silindi (Y1 kalemi): veri artık Kemah'ı 1335-1378 eretna · 1378-1401 mutahharten gösteriyor (TDV kemah, 0db86f2a) — not veriyle çelişiyordu. UYGULA-OLAYLAR-0930",
+  yer:"Bağdat, Kerkük, Musul, Erbil, Kerbelâ, Hille, Vâsıt, Hemedan, Kirmanşah, Sultâniye",
+  yer_id:"Bağdat", odak_yer:["Bağdat"], kisiler:"Hasan-ı Büzürg",
+  d:"TDV'nin Celâyirliler maddesine göre Hasan-ı Büzürg, İlhanlı hükümdarı Ebû Said Bahadır Han'ın ölümüyle patlak veren taht kavgalarının ardından 1340'ta Bağdat merkezli bağımsız bir devlet kurdu. Azerbaycan ve Tebriz o sırada Çobanlılar'ın elindeydi; Celayirliler buraları ancak Şeyh Üveys zamanında, 1358'de aldı.", ic_not_d:"TDV-UYGULA 30.12.2026: eski başlık 'İlhanlı sonrası Azerbaycan', merkez Tebriz idi; TDV «Celâyirliler» (KASA okudu) Azerbaycan ve Tebriz'i Üveys'in 1358'de aldığını söyler (bkz. m-588004, m-588005, m-008551). Eski ic_not: 'Kemah erken Akkoyunlu' cümlesi silinmişti (Y1 kalemi, UYGULA-OLAYLAR-0930).",
   kaynak:"celayirliler", duygu:["👑"] },
+
+// TDV-UYGULA-3012 · Bolu yöresi 1402-1461 candar yaklaşıklığı 1417'de kapatıldı (CELISKI-DEFTERI Ç-BOLU-1402-1461)
+{ kimlik:"m-945201","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", bolge:3, t:"1417-01-01", kesinlik:"yil", k:"fetih", etiket:["toprak-kazanc","konu-askeri","konu-siyasi"],
+  kapsam:"dis", onem:3, b:"Çelebi Mehmed Ilgaz'a kadar ilerledi — Bolu yöresi Osmanlı'da",
+  gun:"1416-17", ic_not_gun:"Albayrak 2018 s.94: 1416-17; gün yok. Bolu için EN GEÇ uç (BEYANLI)",
+  yer:"Bolu, Mudurnu, Konurapa (Düzce), Akçakoca, Karadeniz Ereğli, Devrek", yer_id:"Bolu", odak_yer:["Bolu"], taraflar:["osmanli","candar"], kisiler:"Çelebi Mehmed, İsfendiyar Bey, Kasım Bey",
+  d:"Fetret Devri'nde Candaroğulları'na geçen Bolu yöresi Çelebi Mehmed zamanında yeniden Osmanlı idaresine girdi. Mehmed 1416-17'de Candaroğlu topraklarını ikiye bölüp Ilgaz Dağları'na kadarını kendine bağladı. Bolu'nun hangi yıl geri alındığı kesin bilinmiyor; bu tarih en geç sınırdır.",
+  ic_not_d:"TDV «Bolu» (KASA okudu): yıl yok · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050 · M. Albayrak, SKAD 4/7 (2018) s.93-94 · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92",
+  kaynak:"S. Döğüş, Osmanlı-Candaroğulları İlişkileri, Gaziantep Ü. SBD 13/4 (2014); M. Albayrak, SKAD 4/7 (2018); TDV «Bolu»", duygu:["⚔️"] },
 
 // UYGULA-OLAYLAR-0930 · UYGULA-YERLESIM-0930'ın yatay bildirimi (M-5608 B): Erzincan/Kemah
 // s: kırılmaları 1422 · 1450 · 1457 veride vardı ve MADDESİZDİ (Değişmez 2s). Üçü de TDV'de YIL.
