@@ -64,6 +64,17 @@ Yazılmayan ve bulgular: 1774-07-21 Kabartay — Kazgerieva vd. (EpSBS 2019) Kü
 sorunlu, BULGU). 1380 Yalta/Aluşta (antlaşmalar 28.11.1380 / 23.2.1381 yalnız özetten). Drivasto 1396 (kaynak: daha önce Osmanlı'ya geçti). Cividale 1420
 (kaynak: 1419 sonu). 1385, 1402, 1403, 1406, 1413, 1723 → `denetim/TDV-GEREKEN-LAB2-3012.md`.
 
+## BIRLESIK-3012-TUR3 — 6 gün (dal aab770b75 ile birleştirildi)
+
+| Gün | Sonuç |
+|---|---|
+| 1421-03-01 → **1429-03-01** | Namur, Charleroi kaydırıldı (Piot, Biographie nationale de Belgique 10: satış 23.4.1421 usufruct saklı, ölüm 1.3.1429) + m-940651 |
+| 1519-01-01 → **1519-04-07** | Stuttgart, Hohenstaufen kaydırıldı (ADB 39 Schneider: Stuttgart 7.4.1519 işgal; NDB Haug-Moritz: 1520 satış, yalnız yıl) + m-940652 — Swabya Birliği künyesi yok, beyanlı |
+| 1690-01-01 Quibdó | madde gerekmez (kayıt başlangıcı) |
+| 1692-03-22 | m-025932 (NDB sfz52917) Hannover künye kronolojisinden evrene taşındı + yer |
+| 1717-05-27 | m-013268 (Burkholder & Johnson, OUP) evrene taşındı + yer |
+| 1836-10-28 | m-015227 (Klarén, OUP) evrene taşındı + yer |
+
 ## Borç (sürüyor / yazılmadı)
 
 - **Brest-Litovsk**: yalnız IPN takvimi (1 Ağustos 1920 Kızıl Ordu, 19 Ağustos 1920 Polonya); 1915 Alman alışı ve 1919 Polonya alışı
