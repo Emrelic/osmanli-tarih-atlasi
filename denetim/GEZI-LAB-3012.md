@@ -49,8 +49,39 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
 
 - **Namdalen (Trondheim-Mosjøen arası) 1989 öncesi noktasız**: Steinkjer, Grong, Røyrvik kayıtları dönemsiz/1989'dan; 1905-06-07
   görüntüsünde bölge birlik renginde kaldı. Kaynaklı nokta (Steinkjer/Namsos) gerekiyor — yazılmadı.
-- **Sınır şeridi deliği**: ≈64.5-65 K, 14 D (Gäddede-Røyrvik) Norveç-İsveç sınırında ince boyasız şerit 1814-1905 bütün görüntülerde.
+- **Sınır şeridi deliği**: ≈64.5-65 K, 14 D (Gäddede-Røyrvik) Norveç-İsveç sınırında boyasız alan (yakın plan 1850 ve 1950).
+  KÖK NEDEN (ölçüldü): `data/yerlesimler_once1281_yt_avrupa.js:643` «Norveç» bölge temsilcisi (64.239, 14.022; modern NE
+  ağırlık merkezi), `s:[]`, `bit:"1281-01-01"`. Ölü ve sahipsiz nokta; peteği iki devlet arasında olduğu için %90 kuşatma eşiğini
+  (`uret_petek.py` KUSATMA_ESIK) geçemiyor → delik. Bu, `origin/olu-nokta-3012` (OLU-NOKTA-3012.md) sınıfıdır; çözüm motor yaması
+  MOTOR_BIT_DEVIR=1 (sonraki koşu). Yeni not açılmadı (mükerrer). Gäddede/Røyrvik/Strömsund/Vilhelmina 1989'dan (görünme alt sınırı) — ilgisiz.
 - 1751 öncesi kuzeyde (≈16 D, 63.5-66 K) soluk şerit: Laponya ortak bölgesi kasıtlı boşluk olabilir — kontrol edilmeli.
+
+## Baltık işgalleri 1918-1920 — yazıldı (açık metin akademik kaynak, tam metin okundu)
+
+- **Narva** `isg:` sovyet-rusya 1918-11-28 → 1919-01-18 (A. Jürman, Eesti Sõjaajaloo Aastaraamat 12, 2022, s. 132-140); madde m-940604, m-940606.
+  Not: yaygın "19 Ocak" ertesi sabahtır; m-029049 (devletler.js, 1918-11-29) Komün ilanı günüdür, doğru.
+- **Daugavpils** `isg:` sovyet-rusya 1918-12-09 → 1920-01-03 (H. Soms, Acta humanitarica univ. Saulensis 27, 2020, s. 101, 104); m-940605, m-940607.
+- **Riga** `isg:` sovyet-rusya 1919-01-01 (AY, beyanlı) → 1919-05-22 (Šiliņš 2024 s. 42, 47; Jēkabsons 2016 s. 165). 3 Ocak günü akademik kaynakta bulunamadı.
+  Başlangıç kırılması için 1918-12-17 ve 1919-01-01 maddeleri (devletler.js) ±30 gün içinde.
+- **m-029074** «Ulmanis Riga'ya döndü» 1919-01-01 → **1919-07-01 (AY)**: maddenin kendi alıntısı "1919 07"; Šiliņš s. 40 (6 Temmuz 1919).
+  TEYIT-KARAR-1014'te yıla indirilmişti — **Emre onayına**.
+- Bulunamayan (yazılmadı): Rēzekne/Latgale Ocak-Şubat 1920 günü; Cēsis, Valmiera, Tartu, Valga, Jelgava, Liepāja 1919 Sovyet dönemi günleri;
+  Vilnius 1919. LU tezi (dspace.lu.lv) CAPTCHA, dspace.ut.ee ve core.ac.uk bu makineden açılmadı.
+
+## Finlandiya (17), Livonya Tarikatı (3/5), Töton (16/17), Kurland (11), Estonya (19), Letonya (15/16) — 30.12 06:00-06:30
+
+Toprak kusuru olarak (kaynakla yazılması gereken, yazılmadı):
+- **Narva 1918-11-29 → 1919-01 Kızıl Ordu işgali yok** (madde m-029049 «Kızıl Ordu Narva'yı aldı… Emekçi Komünü», kaynak VLE).
+  Zincir 1918-02-24'ten kesintisiz `estonya`, `isg:` yok. Geri alınış günü (Ocak 1919) okunmuş kaynakla `isg:` olarak yazılmalı.
+- **Letonya Sovyet işgali 1918-12 → 1919-05 yok**: maddeler 1918-12-17 (Valka'dan giriş), 1919-01-01 (Riga'ya giriş), 1919-05-22
+  (Freikorps Riga'yı aldı) var; Riga, Cēsis haritada hep `letonya`. Ayrıca 1919-01-01#3 «Ulmanis'in ikinci hükûmeti Riga'ya döndü»
+  günü şüpheli (Ulmanis Riga'ya Temmuz 1919'da döndü) — madde günü kaynakla teyit edilmeli.
+- **Latgale (Rēzekne, Daugavpils) 1918-11-18'den Letonya**: Daugavpils 1919-1920 kışına kadar Kızıl Ordu'da (Polonya-Letonya
+  ortak harekâtı Ocak 1920); zincir bunu göstermiyor. Kaynakla `isg:` gerekir.
+- 1525-04-08 (Krakov Barışı) karesi geçiş anı: Doğu Prusya'nın çoğu kısa süre Polonya renginde göründü; veri 04-08 ve 04-11'de
+  aynı (yalnız Königsberg + Memel `prusya-dukaligi`, öteki noktalar dönemsiz) — Doğu Prusya'da 1945 öncesi nokta azlığı ayrı borç.
+- Site: 1298 Turaida, 1435 Konfederasyon (livonya), 1454-02-04 (teuton), 1919-07-03 Strazdumuiža (letonya) odak listesinde yok (MADDE YOK).
+- 1884 görüntüsünde Tornio vadisi Fin tarafında «RUSYA İMPARATORLUĞU» etiketi — veri Finlandiya (Tornio, Rovaniemi); etiket/katman.
 
 ## Litvanya gezisi (51 madde)
 
