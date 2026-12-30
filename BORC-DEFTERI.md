@@ -4090,6 +4090,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-DUZELT-LEH-3112-11: m-010249 (1494 barışı) günü birlesik12-leh-3112'de yazıldı: 5 Şubat 1494 (Kolankowski 1936, s. 155, okundu); madde 1494-01-01'den taşındı.
 - [ ] B-DUZELT-LEH-3112-12: Kotur (KASA 136): veride 1878'den beri kacar, haritada çevresindeki şerit TBMM renginde. Kaydın m: alanı "Van"; şeridin petekten mi eski koşudan mı geldiği koşu çıktısında ölçülmedi.
 - [ ] B-DUZELT-LEH-3112-13: Kuşadası (KASA 056): isg: italya 1919-05-14 – 1922-04-29 veride ve kaynaklı; taramanın haritada neden görünmediği koşu çıktısında ölçülmedi. Nisan-Eylül 1922 Yunan işgalinin günü de hâlâ yok.
-- [ ] B-DUZELT-LEH-3112-14: Van çevresi 1915-1918: Van ve Erciş işlendi; Gevaş, Muradiye, Başkale, Özalp ve Hakkâri'nin işgal günleri yer yer okunmadı. Ağustos 1915'teki kısa Osmanlı dönüşünün bitiş günü okunmadı.
+- [ ] B-DUZELT-LEH-3112-14: Van çevresi 1915-1918: Van ve Erciş işlendi; Gevaş, Muradiye, Başkale, Özalp ve Hakkâri'nin işgal günleri yer yer okunmadı. Ağustos 1915'teki kısa Osmanlı dönüşü Van'da işlendi (4 Ağustos - ay sonu, Koç Çiftçi 2022); bitişin günü ve Erciş'in o ayki durumu okunmadı.
 - [ ] B-DUZELT-LEH-3112-15: Kardaş, «I. Dünya Savaşı Döneminde Van'ın İşgali ve Kurtuluşu» (ASOS 10, 2015) tam metni okunmadı (yalnız özet arama sonucunda görüldü, kaynak sayılmadı).
 - [ ] B-DUZELT-LEH-3112-16: Zittau'nun 1319-1346 Jauer rehni ve 1348 Sakson rehni akademik kaynaktan okunmadı; harita Bohemya'da gösterir.
+- [ ] B-DUZELT-LEH-3112-17: Nusaybin'in Mütareke'de işgal edilip edilmediği (Ç-NUSAYBIN-1918) için Eldem 2021'den bağımsız üçüncü akademik kaynak okunmadı; harita TDV'ye göre taralıdır, uçlar yaklaşıktır.
+- [ ] B-DUZELT-LEH-3112-18: Katowice'nin 1598'deki ilk anılışı bir dernek yayınına (SITG 2015) dayanır; 1598 kilise teftişi için akademik kaynak okunmadı.
+- [ ] B-DUZELT-LEH-3112-19: Gümrü'nün fiilî boşaltma günü (Nisan 1921) hakemli kaynaktan okunmadı; 23 Nisan, Karabekir'in bildirdiği gündür (Demirci 2015, s. 322).
