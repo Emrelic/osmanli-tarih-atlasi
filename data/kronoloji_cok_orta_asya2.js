@@ -54,12 +54,7 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   gun:"1382", ic_not_gun:"1382 (yıl; «1382'de bağımsız yönetmeye başladı» — gün bulunamadı)",
   ic_not_d:"Burhânpûr'un kuruluşu (haritada 1398-01-01, «—»→Fârûkî) YERLEŞİM KURULUŞUDUR (kur:1398); toprak devri değil, madde YAZILMADI. Kuruluş yılı 1398-1400 arası tartışmalı görünüyor — ölçülemedi." },
 
-{ kimlik:"m-010400","toprak":true,  t:"1503-06-01", b:"Şeybânî Muhammed Han Aksı'da Moğul Mahmud Han'ı yendi — Fergana ve Taşkent Özbek eline geçti", tur:"savas", onem:4, dunya:2, kapsam:"dis",
-  etiket:["savas","toprak-kazanc","konu-askeri","konu-siyasi","maveraunnehir"], yer_id:"Taşkent", taraflar:["buhara","mogulistan"],
-  d:"Semerkant'ı 1501'de alan Şeybânî Muhammed Han, Moğulistan hanı Mahmud Han'ı Fergana'daki Aksı yakınında yenerek hem Fergana'yı hem Taşkent'i ele geçirdi. Böylece Aşağı Sirderya-Fergana hattı Moğul hanlarının elinden çıktı ve Şeybânîler Mâverâünnehir'in kuzey-doğusunda kesin üstünlük kurdular. Bâbür Fergana'dan sürülen bu dönemin mağdurlarındandır.",
-  kaynak:"Britannica, «Muḥammad Shaybani» · Encyclopaedia of Islam², «Shībānids». Sayfa verilmedi (madde sayfaları açılmadı; web özeti okundu).",
-  gun:"Haziran 1503", ic_not_gun:"Haziran 1503 (web özeti (çoğunlukla Vikipedi); gün bulunamadı). Atlasın Taşkent 1503-01-01 kırılması yıl temsilîdir.",
-  ic_not_d:"Haritadaki Taşkent 1503-01-01 (timurlu→buhara) kaydında ESKİ sahip `timurlu` — oysa Taşkent bu tarihte Moğul Mahmud Han'ındı (timurlu değil): harita eski sahibi yanlış gösteriyor; YERLESIM-ONERI.md'ye yazıldı." },
+
 
 { kimlik:"m-010419","toprak":true,  t:"1505-01-01", b:"Şeybânî Muhammed Han Harezm'i Timurlu valilerinden aldı", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
   etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","harezm"], yer_id:"Köhne Ürgenç (Gürgenç)", taraflar:["buhara","timurlu"],

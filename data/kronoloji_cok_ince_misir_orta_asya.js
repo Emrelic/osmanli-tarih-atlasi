@@ -205,12 +205,7 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     taraflar:["sibir-hanligi"], etiket:["konu-siyasi"] },
 
   // ── CUNGAR HANLIĞI ──
-  { kimlik:"m-012814","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1682-01-01", yer_id:"Kaşgar", k:"askeri",tur:"askeri", b:"Cungar hükümdarı Galdan Han Kâşgar'ı ve ardından Moğolistan'ı fethetti",
-    gun:"(kaynak yıl verir)", yer:"Kâşgar", kisiler:"Galdan Han",
-    d:"Doğu Kalmuklarının (Cungar) hükümdarı Galdan Han Halhaları da egemenliği altına alarak Kâşgar'ı ve ardından bütün Moğolistan'ı fethetti; Doğu Türkistan'daki Yarkent hanları ve Hocalar bundan sonra Cungar tâbiiyetine girdi.",
-    kaynak:"TDV: kalmuklar (KALMUKLAR) — '…Galdan Han, Halhalar'ı da egemenliği altına alarak 1682'de Kâşgar'ı ve arkasından bütün Moğolistan'ı fethetti.'",
-    ic_not_t:"TDV yalnız yıl verir. 'Yarkent hanları Cungar tâbiiyetine girdi' cümlesi TDV kasgar'daki 1678 Âfâk Hoca'nın Kalmuk desteğiyle emîr olması bilgisine dayanan özettir.",
-    taraflar:["cungar","yarkent-hanligi"], etiket:["konu-siyasi"] },
+  
 
   // ── NOGAY ORDASI ──
   { kimlik:"m-012446","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1644-01-01", yer_id:"Kabartay (Nalçik)", k:"askeri",tur:"askeri", b:"Kalmuklar Nogayları geri çekmek için Kabarda'ya sefer yaptı",
