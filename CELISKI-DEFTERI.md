@@ -2010,3 +2010,16 @@ NPS Appomattox ("Surrender Events After Appomattox") ve Dickinson College House 
 ## Ç-AMDZ-3012-2 (30.12.2026, amerika-duzelt) — Mexico City'de Fransız işgalinin başı — KAPALI
 
 García Bahena (UNAM tezi, 2018): öncü birlik 5 Haziran, Forey'in girişi ve işgalin başı 10 Haziran 1863. UNAM IIH DJM018: Bazaine 7 Haziran, Forey iki gün sonra. Karar 1863-06-10: tez konunun özel çalışmasıdır ve m-015786 ile aynı gündür.
+
+## Ç-VIKI-BATI-3012-1 (30.12.2026, viki-bati) — Pomeranya dükü XIV. Bogislaw'ın ölüm günü (takvim) — AÇIK
+
+NDB 2 (1955) ve ADB 3 (1876) 10 Mart 1637 verir, takvimi belirtmez. Pomeranya o tarihte Jülyen kullandığından Gregoryen karşılığı 20 Mart 1637 olur (hesap; kaynakta okunmadı). Atlas (m-025630, künye sonu, yerleşim kırılmaları) 1637-03-10. Gün değiştirilmedi; takvimi açık yazan bir akademik kaynak bulunursa birlikte taşınır. Araştırma durumu: TEYİTSİZ KALDI.
+
+## Ç-VIKI-BATI-3012-2 (30.12.2026, viki-bati) — Nassau-Usingen dükü Friedrich August'un ölüm günü — AÇIK
+
+ADB 43 (1898), 'Wilhelm, Herzog zu Nassau': 23 Mart 1816. Atlas (m-027037) ve Vikipedi: 24 Mart 1816. İkinci bağımsız akademik kaynak okunmadı; gün ve kaynak değiştirilmedi. Araştırma durumu: SÜRÜYOR.
+
+## Ç-VIKI-BATI-3012-3 (30.12.2026, viki-bati) — Hainaut kontesi Jacqueline'in ölüm günü — AÇIK
+
+NDB 10 (1974): 9 Ekim 1436. Atlas (m-024496) ve Vikipedi: 8 Ekim 1436. İkinci bağımsız akademik kaynak okunmadı; gün ve kaynak değiştirilmedi. Araştırma durumu: SÜRÜYOR.
+
