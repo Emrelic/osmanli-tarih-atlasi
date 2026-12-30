@@ -2236,3 +2236,11 @@ Karataş 2025 (depodaki alıntı): Van 22 Eylül 1535 · TDV irakeyn-seferi: 153
 ## Ç-OSMANLI5-3012-4 — Doyran 1371-1395 Dejanović toprağı mıydı (30 Aralık 2026, gezi-osmanli5)
 
 Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili bu yüzden Dejanović'e değil Selanik zincirine bağlandı. AÇIK.
+
+## Ç-MAC-3012-ZAPOLYA — Szapolyai ne zaman Osmanlı'ya tâbi oldu: 1526 mı 1528 mi 1529 mu (30 Aralık 2026, MAC Opus)
+
+TDV suleyman-i (depodaki alıntı): Osmanlılar krallığı tâbi olması kaydıyla tanıdı; günsüz, anlatım sırası Budin'in 1527'de kaybından öncedir · S. L. Tóth (Acta Historica Szeged 86, s. 31-39): 1526 sonbaharından 1528 başına dek beklendi, 29 Şubat 1528 ahidnamesiyle statü tâbi ülke oldu, 18 Ağustos 1529 buluşması bunu onayladı · Bánlaky XIII: 27 Ocak 1528 huzura kabul; 1529 buluşmasını tartışır · eski künye 19 Ağustos 1529. Seçilen: 29 Şubat 1528. İki kaynak birbirinden tam bağımsız sayılmayabilir (ikisi de Łaski'nin raporuna dayanır); TDV gün vermediği için gün çelişkisi yoktur. Okunmadı: Barta, Papp, Fodor, Pálffy.
+
+## Ç-MAC-3012-BAC — Baç Osmanlı'ya 1529'da mı 1542-43'te mi geçti (30 Aralık 2026, MAC Opus)
+
+Pfeiffer 2017 aktarır: Reiszig, Szentkláray, Csorba, Zirojević 1529 (dayanak: 23 Ocak 1529'da gelen haber) · Vass 1541 · Szakály ve Hegyi 1542 sonbaharı - 1543 ilkbaharı (Osmanlı defterleri); 1529 tarihli casus raporu Baç'ı saymaz. Seçilen: 1543-01-01 (aralığın içinden, beyanlı); 1529 yalnız Ferdinand'ın kaybı olarak yazıldı.

@@ -3624,6 +3624,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f17295442: `denetim/MOTOR-PENCERE-3012.md` 9. bölüm, Ç-MAC-3012-MOHAC, Ç-MAC-3012-SIMONTORNA).
 
-- [ ] **B-MOH-3 — Baç ve Ösek `d: 1526-09-01`:** ikisi de kaynaksız. Hegyi Baç'taki ilk Osmanlı garnizonunu 1543 ilkbaharına koyar; Szakály Ösek tahkimatının 1530 ilkbaharında bittiğini yazar. Gün değiştirilmedi.
+- [x] **B-MOH-3 — Baç ve Ösek `d: 1526-09-01`:** KAPANDI (30.12.2026): Baç 1543-01-01, Ösek 1530-05-20 (ikisi de beyanlı). Mažuran 1960 (Turski Osijek) OKUNMADI: taranmış görüntü.
 - [ ] **B-MOH-4 — kesin gün yok:** Mohaç (1541 sonbaharı – 11.03.1542, belge günü yazıldı), Şimontorna (en geç 6.12.1545, ödeme dönemi), Şimontorna 1530 (il düzeyi), Segedin 1528 (ilkbahar). Okunmadı: Dávid 1982, Szakály 1969 ve 1995, Fóti 2023.
 - [ ] **B-MOH-5 — çeviri:** m-946220..225 yeni; m-010844 ve m-011113 metni değişti; 29 dilde çeviri yok ya da eski.
+- [ ] **B-MOH-6 — Zapolya 1526-41 iç dağılımı:** 27 yerde Szapolyai dilimi 1527-29 arasında kesintisiz sürüyor; oysa Szakály ve Tóth ülkenin çoğunun 1527-28'de Ferdinand'da olduğunu yazar. Erdel, Banat ve Partium için yer yer bakılmadı.
+- [ ] **B-MOH-7 — okunmadı:** Barta 1983 ve 1995, Papp (ahidname), Fodor, Pálffy, Hegyi 2002. TDV suleyman-i 30.12'de açılmadı, atlastaki alıntısı kullanıldı.
+- [ ] **B-MOH-8 — çeviri:** m-946226..230 yeni, m-010821 metni değişti; 29 dilde çeviri yok ya da eski.
