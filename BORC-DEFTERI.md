@@ -3453,3 +3453,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - [ ] GEZI-AMERIKA-3012-8: 8 devletin gezisi (yeni-fransa, gran-kolombiya, kolombiya, peru, bolivya, sili, paraguay, uruguay) baslamadi: Dogu Asya ajaninin cekim kuyrugu (12 devlet) surerken tek Chrome kurali. Kuyruk bitince scratchpad/amerika/cek.sh ile cekilir.
 - GEZI-AMERIKA-3012-9: (8 devlet 166/166 gezildi, dal gezi-amerika2-3012.) Açık: #709 kuzeydoğu Misiones noktası; San Pedro de Atacama işgal günü okunmadı; Calama 1904 öncesi dönemsiz; Lima 1881-83 çıkış günü ve 1824 kralcı işgalin uçları gün olarak okunmadı; Quibdó zinciri komşudan (Cartago); güney Şili ve Chocó tek noktayla. denetle koşturulmadı; haritada koşu 1228 sonrası ilk tam koşuda görünür.
+
+### AMERIKA-ASYA-DUZELT-3012 (30.12.2026, dal amerika-duzelt-3012)
+
+- [ ] AMDZ-3012-1: Mukden (Şenyang) hâlâ Ming 1368-09-14 ve Qing 1621-01-01 der. Ming shi j.134 Yuan komutanının Şenyang'ı elde tuttuğunu, j.22 düşüşü 乙卯 = 1621-05-04 verir. Kapsam dışıydı, dokunulmadı; çevresindeki öteki Liaodong noktaları da taranmadı.
+- [ ] AMDZ-3012-2: OKUNAMADI (bulunamadı değil): Quibdó (Credencial Historia 141, bot koruması), m-013938 (Maxwell 1973), Şuri 1972-05-15, Gaşun Gobi/Alaşa 1911-12-29 ve 1919-11-22 (LoC Mongolia 28 Aralık 1911 der), Patagonya'daki dört beyan noktasının 1879-05-24 günü, Nagazaki (Pacheco).
+- [ ] AMDZ-3012-3: Mexico City'nin imparatorluktan çıkışı 20-21 Haziran 1867, dilim künye sonu 1867-06-19'da bitiyor (beyanlı); künye ucu gözden geçirilmeli.
+- [ ] AMDZ-3012-4: m-029477 (Puyi imparator, 1934-01-01) hâlâ "BRIT Puyi — YIL verir" dayanaklı.
+- [ ] AMDZ-3012-5: denetle koşturulmadı (yasak). Koşu 1228'e yetişmedi; haritada 1228'den sonraki ilk tam koşuda görünür. Çevirisi yenilenecek: m-991016; yeni: m-991201..m-991213.
