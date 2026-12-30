@@ -23,6 +23,7 @@ Her satır ayrı bayraktır; verilmezse o satır eski hâlinde kalır.
 | #637 | Sicilya Komünü, 30.03 - 30.08.1282 | **Hazır:** `sicilya-komunu`. KASA'nın önerdiği renk #7094cc, dalda ölçülerek seçilen #24b42a; dalınki kalsın |
 | #639 | Suriye Hospitalierleri (Merkab, 1186-1285) | **Yazılmadı:** kimlik ve renk önerisi yok, önce künye araştırması gerekir |
 | #535 | Kolçak (Omsk) hükümeti, 1918-1919 | Yeni renk istenmemiş; künye ve renk zaten var. Eksik olan 86 yerin sahiplik kaynağı, motor işi değil |
+| AMDZ-3012-6 | Yeni Granada Birleşik Eyaletleri 1811-1816 künyesi ve rengi (yurtsever cunta dönemi; şimdilik yeni-granada-valiligi yazılı, beyanlı) | **Öneri, yazılmadı:** kimlik önerisi `yeni-granada-birlesik-eyaletleri`; renk seçilmedi |
 
 ## Kırıntı kuralıyla düzelmesi beklenenler (tek tek sınanmadı)
 
