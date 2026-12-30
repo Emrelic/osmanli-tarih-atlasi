@@ -32,16 +32,30 @@ Kare: ayrı profilli görünmez Chrome, 780×760 ölçeksiz, "renkler yaslanıyo
 | 126 | 1920-11-07 | Gümrü'nün alınışı | KESİN: Gümrü'de Türk denetimi/işgali veride yok (Ermenistan 1918-12-04..1920-12-02, birlesik9'da da), harita madde gününde değişim göstermiyor. Kotur: bkz. 136 |
 | 008 | 1918-11-10 | İtilaf kuvvetleri Çanakkale'yi işgal etti | ATLANDI: madde yayındaki sitede yok |
 
+## İkinci tur — Cihan Harbi cepheleri (19:37'den sonra)
+
+Seçim: 1914-10-29 – 1918-10-29 arasında madde yerinde Osmanlı toprağı el değiştiren 55 madde; liste numarasıyla.
+
+| No | Tarih | Madde | Sonuç |
+|---|---|---|---|
+| 204 | 1914-11-22 | Basra'nın düşüşü | ESKİ KOŞU: Semâve çevresi İngiliz taramalı (yayın verisinde `isg:` 1914-11-22; birlesik-3012'de kaldırılmış). Basra, Safwan sorun yok |
+| 221 | 1916-02-16 | Erzurum'un Rus işgali | sorun yok (Kotur şeridi: bkz. 136) |
+| 225 | 1916-04-18 | Trabzon'un Rus işgali | sorun yok (taramalar veriye uygun). ŞÜPHELİ (veri): Van/Eski Van'da 1915-1918 için hiç Rus `isg:` yok ve böyle bir madde görülmedi, harita Van'ı Osmanlı gösteriyor; kaynak okunmadı |
+| 247 | 1917-03-11 | Bağdat'ın kaybı | sorun yok (Bağdat taramalı). Güneydoğusundaki taramasız parçalar büyük olasılıkla ESKİ KOŞU (birlesik-3012'de Nîl eklenmiş); parça parça doğrulanmadı |
+
 ## Özet
 
-- **Bakılan / toplam: 22 / 305.** Atlanan (yayında madde yok): 1. Bakılmayan: 282.
-- Bulgu: **kesin 2** (112 madde günü/`isg:` günü farkı, 126 Gümrü) · **şüpheli 6** (004, 056, 113, 172, 193, 136) · **ESKİ KOŞU 5 karede** (009, 099, 112, 178, 180).
-- Sorun yok / yalnız eski koşu olan karelerde bilinmeyen: lejant kutusu karenin sol yarısını kapatıyor; altında kalan yerleşimler gözle doğrulanmadı.
+- **Bakılan / toplam: 26 / 305.** Atlanan (yayında madde yok): 1. Bakılmayan: 278.
+- Bulgu: **kesin 2** (112 madde günü/`isg:` günü farkı, 126 Gümrü) · **şüpheli 7** (004, 056, 113, 172, 193, 136, 225) · **ESKİ KOŞU 6 karede** (009, 099, 112, 178, 180, 204).
+- Lejant kutusu karenin sol yarısının bir bölümünü kapatıyor; altında kalan yerleşimler gözle doğrulanmadı.
 
 ## Nerede kaldı
 
-19:40'ta durduruldu. Sıradaki öncelikli maddeler (liste numarasıyla): 147, 137, 132, 189, 196, 35, 46, 93, 101, 111, 134, 175, 181, 44, 52, 125, 108, 121, 195, 197; sonra 1918-10-30 sonrası kalanlar, ardından Cihan Harbi cepheleri (1914-10-29 – 1918-10-30) **hiç bakılmadı**.
+20:12'de durduruldu.
+- Cihan Harbi (55 el değiştirme maddesinin 4'ü bakıldı). Sıradaki: 254, 262, 270, 292, 232, 252, 289, 296, 223, 226, 233, 278, 218, 214, sonra kalanlar tarih sırasıyla (`sira.json`).
+- 1918-10-30 sonrası, sıradaki: 147, 137, 132, 189, 196, 35, 46, 93, 101, 111, 134, 175, 181, 44, 52, 125, 108, 121, 195, 197, sonra kalanlar.
+- 1914-01-01 – 10-28 ve el değiştirmesiz cephe maddeleri bakılmadı.
 
-Yavaşlığın sebebi: makinede her yeni gün için "renkler yaslanıyor" hesabı 1-5 dk; kareler arasında boş RAM çoğu zaman 2,1-2,4 GB olduğundan 2,5 GB eşiği beklendi.
+Yavaşlığın sebebi: makinede her yeni gün için "renkler yaslanıyor" hesabı 1-8 dk; kareler arasında boş RAM çoğu zaman 2,0-2,4 GB olduğundan 2,5 GB eşiği beklendi.
 
 Betikler: `D:\atlas-gecici\kasa-3012\osm7\betik\` (`cek.mjs`, `veri.py`, `nokta.py`); kareler `...\osm7\kare\`.
