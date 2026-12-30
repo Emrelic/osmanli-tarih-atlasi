@@ -1991,7 +1991,8 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Cevf: TDV 1921 · Philby 1930 s. 287: 1922 yazından sonra. TDV yılı kaldı. AÇIK.
 - Tâif Antlaşması: atlas künyesi 14 Haziran 1934 · B.R. 527 s. 302: Mayıs 1934. UNTC kaydı 20 Mayıs 1934. Necran ve m-017923 20 Mayıs'a çekildi; künye 14 Haziran'da kaldı. AÇIK.
 - Tâif'in alınışı: TDV 8 Eylül 1924 · Survey 1925 5 Eylül. TDV günü kaldı. AÇIK.
-- Kasîm'de Mısır işgalinin sonu: Lorimer başlıkta 1842, gövdede 1843 baharından sonra; Necid'in kalanı Mayıs 1840. Seçilen: 1842. AÇIK.
+- Kasîm'de Mısır işgalinin sonu: Lorimer s. 1174: 1842 baharından sonra; Necid'in kalanı Mayıs 1840. Seçilen: 1842, 1 Haziran yaklaşık. KAPALI.
+- Mısır'ın Kasîm'den ilk çıkışı: Lorimer s. 1174 Mısır askerinin Necid'den çıkışını 1824'e koyar, Kasîm'i sonra büyük olasılıkla bağımsız sayar, Suûdî dönüşünü 1835 dolayına yazar · Philby 1930: Türkî 1827'de Kasîm'i aldı. Atlas Philby'yi izler (Mısır 1827'ye kadar, sonra Suûdî); veri değişmedi. AÇIK.
 ## Ç-YEMEN-UMMAN-FAS (30 Aralık 2026, gezi-arap4)
 - San'a'nın Osmanlı elinden çıkışı: atlas 1635 (TDV yemen, bütün eyalet) · B.R. 527 s. 255-256: 1629. Şehir için 1629, kıyı için 1635 yazıldı. KAPALI.
 - Maskat'ın Portekiz'den alınışı: TDV yıl düzeyinde ayrışır (1620/1650) · Lorimer I/1 s. 402: 23 Ocak 1650. Seçilen: 1650-01-23. KAPALI.
