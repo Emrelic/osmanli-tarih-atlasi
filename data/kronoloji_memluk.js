@@ -357,6 +357,5 @@ window.KRONOLOJI_MEMLUK = [
 
 { kimlik:"m-010655","toprak":false,  devlet:"memluk", t:"1517-03-30", b:"Tomanbay'ın yakalanması", tur:"siyaset", onem:4, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi"], yer_id:"Kahire", d:"Kahire'deki direnişin bastırılmasının ardından kaçan Tomanbay, bir ihanet sonucu 30 Mart 1517'de yakalanıp zincirlere vuruldu. Cesareti nedeniyle affedileceği beklenirken, yakalanışı Memlük direnişinin fiilen sona erdiği an oldu.", kaynak:"TDV İslâm Ansiklopedisi, «tomanbay» (islamansiklopedisi.org.tr/tomanbay)" },
 
-{ kimlik:"m-010657","toprak":true,  devlet:"memluk", t:"1517-04-13", b:"Tomanbay'ın idamı — Memlük Sultanlığı'nın sonu", tur:"hukumdar", onem:5, dunya:5, kapsam:"dis", etiket:["olum","hanedan-degisimi","toprak-kayip","konu-askeri","konu-kisiler","konu-hanedan"], yer_id:"Kahire", d:"21 Rebîülevvel 923'te (13 Nisan 1517) Tomanbay, yakalanışından yalnızca on dört gün sonra Kahire'de Bâbüzüveyle kapısında asılarak idam edildi. Bu infazla birlikte 1382'den beri süren Burcî Memlük Sultanlığı sona erdi; Mısır, Suriye ve Hicaz Osmanlı hakimiyetine girdi ve halifeliğin sembolik merkezi Kahire'den İstanbul'a taşındı.", kaynak:"TDV İslâm Ansiklopedisi, «tomanbay» (islamansiklopedisi.org.tr/tomanbay)" }
 
 ];

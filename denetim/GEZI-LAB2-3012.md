@@ -1,0 +1,76 @@
+# GEZİ LAB 2 — borç işi, metin okuma (30.12.2026, LAB)
+
+Dal `gezi-lab2-3012`, taban `origin/birlesik-3012` d81507b34. Önceki iş ve bulgular: `origin/gezi-lab-3012` denetim/GEZI-LAB-3012.md.
+Yalnız tam metni okunmuş akademik kaynak; günler Gregoryen.
+
+## Yazıldı (`data/yerlesimler_p0037.js`, `data/kronoloji_sinir_lehistan_ukrayna_1028.js`)
+
+- **Pinsk**: isg Ober Ost 1915-09-15 → 1919-01-25 · Sovyet 1919-01-25 → Polonya **1919-03-05** · isg Sovyet 1920-07-23 → 1920-09-27.
+  S. Isakau, «Пінск ва ўмовах польска-савецкай вайны 1919–1921 гг.» (rep.polessu.by) s. 66-67. ÇELİŞKİ: J. Przybylski, Słupskie Studia
+  Historyczne 5 (1997) s. 115 (24 Temmuz'da Polonya savunması sürüyor; 3 Eylül'den önce geri alış ima ediliyor).
+  Brest-Litovsk antlaşmasıyla UNR'ye bırakılış dilimi yazılmadı (1917-11-07 → 1919-01-25 eski kayıt `sovyet-rusya`, beyan).
+- **Grodno**: Polonya **1919-04-29** (W. B. Łach, Przegląd Wschodnioeuropejski 5/2, 2014, s. 63-64) · isg Sovyet 1920-07-20 → 1920-09-27
+  (T. Balkelis, Acta Poloniae Historica 121, 2020, s. 241, 245; IPN grafiği 19 Temmuz — ÇELİŞKİ). Litvanya'ya 1920 devri bulunamadı.
+  Şubat-Nisan 1919 Alman garnizonu/BHC/Litvanya Belarus alayı ara dönemi yazılmadı (beyan).
+- Maddeler m-940616 … m-940620 (dosya ortasına, m-017449'un arkasına — `gezi-lab-3012`'nin dosya sonu eklemesiyle çatışmasın diye).
+
+## BIRLESIK-3012-TUR2 «maddesi olmayan `s:` kırılması» — 28 gün (dal birlesik-3012 109efff15 ile birleştirildi)
+
+Ölçüm: denetle.py 2s YER kolunun sade kopyası (LAB scratchpad `kapanis.js`; taraf kolu ve eş-ad muafiyeti yok — resmî sayı Mac denetle'de).
+**16 kapandı · 4 madde gerekmez · 8 açık.**
+
+| Gün | Sonuç |
+|---|---|
+| 1314-03-14 | m-940639 Edinburgh Kalesi (DNB Henderson; Jülyen) |
+| 1370-04-09 | m-940638 Timur kurultayı (Forsyth/Bellew 1875 — ZAYIF, ±1-2 gün Jülyen) |
+| 1400-03-01 → **1400-04-01** | GÜN DÜZELTİLDİ (13 kayıt + künye tran t, ho f; Toàn thư q. 8, ay 2/28) + m-940628 |
+| 1527-06-15 → **1527-07-22** | GÜN DÜZELTİLDİ (8 kayıt + künye mac f; ay takvimi 6/15 Batı günü sanılmıştı; Toàn thư q. 15) + m-940629 |
+| 1536-10-30 | m-010986'ya `yer` (Frösön, Sveg) eklendi |
+| 1643-10-11 → **1643-11-22** | GÜN DÜZELTİLDİ (6 kayıt; Mingshi q. 24 壬申) + m-940632 · dashun künyesi 1644-01-01'de başlıyor (kayıtlar önce) — BORÇ |
+| 1644-09-09 | m-940633 Chengdu (Shubi) · VERİ: Zhang Xianzhong = Daxi, kayıtlar `dashun` — künye BORÇ |
+| 1645-06-08 | m-940634 Nanjing (Qingshi gao q. 4) |
+| 1650-09-13 | m-940640 Dunbar (HES BTL7) |
+| 1655-05-20 | m-940641 Jamaika (Venables, Camden 1900; Jülyen 10 Mayıs) |
+| 1680-02-01 → **1680-02-03** | GÜN DÜZELTİLDİ (3 kayıt; Qingshi gao q. 6 甲午) + m-940635 |
+| 1681-12-07 | m-940636 Kunming (Qingshi gao q. 6) |
+| 1786-07-21 | m-940630 Tây Sơn Thăng Long (Cương mục q. 46; AY — 21 Temmuz kaynakta yok) |
+| 1883-08-25 | m-940631 Harmand Antlaşması (metin, Digithèque MJP) |
+| 1932-03-09 | m-940637 Puyi (FRUS 1932 III d746) |
+| 1936-07-18/19 | sade ölçümde m-017970/971 ile kapalı görünüyor (Sevilla/Palma) — resmî listede YOK idi; Mac denetle'de bakılmalı |
+| 0804, 1661, 1902-08-06, 1902-11-20 | **madde gerekmez** — kayıt başlangıcı (`undefined` → sahip) |
+| 1296-01-01 | AÇIK: yıl yer tutucusu; Balliol'ün tahtı bırakışı 10 Temmuz 1296 J (= 17 Temmuz G) yalnız POMS arama özetinden |
+| 1540-05-17, 1555-07-23 | AÇIK: Kannauj günü bulunamadı; Humayun 23 Temmuz yalnız Malleson 1890 (zayıf). Rajagriha (Bihar) Delhi olayına bağlanamaz |
+| 1573-08-15 | AÇIK: Shinchō kōki 7/18 = 15 Ağustos J; ama Dazaifu (Kyūshū) 1573'te Oda'ya bağlı değildi — BIT-YASAYAN türetmesi şüpheli |
+| 1644-10-01 | AÇIK: Taiyuan'ın alınış kaydı 1644-11-11 (Qingshi gao q. 4); Gansu kentleri ayrı — kaydırılmadı |
+| 1652-02-14, 1660-06-08 | AÇIK: yalnız archontology (akademik değil). Bamburgh (Northumberland) 1281-1652 `__BOSLUK__` — İngiliz kraliyet kalesi; kaynak okunamadı (Historic England 403) |
+
+## main'den kalan maddesiz kırılmalar — Osmanlı ve komşuları
+
+Liste: LAB `acik_gunler.js` (sade 2s: YER kolu + başlıkta taraf adı; 1281-1923) → 754 açık gün, Osmanlı+komşu süzgeci 106, Amerika/Uzak
+Doğu/Hind çıkarılınca 73. Resmî sayı Mac denetle'de (TUR2: 684).
+
+**Parti 1 (evrene taşıma, 13 gün kapandı)** — evren dışında duran kaynaklı maddeler `data/kronoloji_sinir_komsu.js`'e taşındı, `yer` eklendi:
+1300-01-01 m-007872 (TDV germiyanogullari) · 1311-03-15 m-007998 (Setton) · 1375-04-01 m-008719 (Akkuş Yiğit 2015) · 1388-05-02 m-008886 (TDV atina) ·
+1390-01-01 m-008915 (Miller 1908) · 1453-05-29 m-009730 (TDV istanbul) · 1506-01-01 m-010431 (Britannica, EI²) · 1517-04-13 m-010657 (TDV tomanbay) ·
+1547-01-16 m-011139 (Madariaga 2005) · 1621-09-25 m-012202 (Roberts 1953) · 1762-01-01 m-013733 (TDV gurcistan) · 1864-06-02 m-015807 (Clogg 1992) ·
+1875-05-07 m-016073 (Rusya Cumhurbaşkanlığı Kütüphanesi). Kaynakları maddelerin kendi alanıdır; bu turda yeniden okunmadı.
+
+## Borç (sürüyor / yazılmadı)
+
+- **Brest-Litovsk**: yalnız IPN takvimi (1 Ağustos 1920 Kızıl Ordu, 19 Ağustos 1920 Polonya); 1915 Alman alışı ve 1919 Polonya alışı
+  akademik metinde bulunamadı → zincir yazılmadı (1917-11-07 → 1921-03-18 `sovyet-rusya` duruyor).
+- **Hetmanlık 1918 — kalan**: Sumı (yalnız «2 Nisan 1918'e kadar alındı», Slobodianiuk 2019), Kremençuk, Yelisavetgrad (20 Mart 1918 savaşı,
+  giriş günü yok), Hluhiv, Novgorod-Seversk, Lubnı, Baturin, Putivl, Novomirgorod, Zaporojye bozkırı — yazılmadı. resource.history.org.ua ve
+  vue.gov.ua bu makineden açılmadı; sonraki adım: Історія міст і сіл УРСР il ciltleri.
+
+## Yazıldı — sol yaka (ikinci parti)
+
+- **Poltava** (`yerlesimler.js`): UHC 1917-11-20 → Sovyet 1918-01-19 (Jülyen 6 Ocak, çeviri bizim) → UHC 1918-04-09 → Hetmanlık 1918-04-29 →
+  UHC **1918-11-28** → Sovyet 1919-01-19. Kaynak V. Ya. Revehuk, «Доба української революції», Полтава. Історичний нарис (tam metin).
+  ÇELİŞKİ 1918 Nisan: Slobodianiuk 2019 27/29 Mart.
+- **Çernigov** (`yerlesimler_ek17.js`): Sovyet → UHC 1918-03-12 → Hetmanlık 1918-04-29 → UHC 1918-12-14 → Sovyet 1919-01-12.
+  Kaynak Історія міст і сіл УРСР (Sovyet dizisi, İKİNCİL KOPYA — beyanlı); Hetmanlık için Malynovskyi 2025 (yalnız özet). Kasım 1917-Ocak 1918 Rada dönemi yazılmadı.
+- **Katerinoslav** (`yerlesimler_ok106.js`): Sovyet → UHC 1918-04-03 (Slobodianiuk 2019 s. 4) → Hetmanlık → UHC 1918-12-14 (BEYANLI, kent bölünmüştü) →
+  Sovyet 1919-01-26 (İMS). Rada dönemi ve Ocak 1918 Bolşevik girişi bulunamadı.
+- Maddeler m-940621 … m-940627. 1919-1991 `sovyet-rusya` dönemlerine (1941-43 Alman işgali vb.) dokunulmadı.
+- **Arap gezisi**: LAB'da açılamadı (boş RAM 0,4 GB), bkz. `origin/gezi-arap3-3012` denetim/GEZI-ARAP2-3012.md.
