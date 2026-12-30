@@ -13,15 +13,18 @@ KRONOLOJI_COK_ROMANYA:1462-01-01:0	1462-01-01	1462-01-01'de Eflak bağımsız ye
 KRONOLOJI_COK_BOSNA:1463-12-16:0	1463-12-16	Yayça'nın alındığı gün (1463-12-16) değişiklik yok.	birlesik11: Yayça Osmanlı 1463-06-01..1463-12-16, sonra macaristan; yayında Osmanlı dönemi yok.	eski koşu	data/yerlesimler.js:2908
 OLAYLAR_DUNYA_BOLGE_1109:1490-04-06:0	1490-04-06	Mátyás öldüğü gün (1490-04-06) Viyana Macar işgali taraması taşımıyor (kare 043, 118).	birlesik11: Viyana isg:macaristan (1485-1490; 116/120 maddeleri yayında yok).	eski koşu	data/yerlesimler.js:1148
 KRONOLOJI_MACARISTAN:1526-11-10:0	1526-11-10	Szapolyai seçildiği gün Erdel bağımsız yeşil, ova ise tâbi kırmızısı (kare 053, 128).	birlesik11: Erdel (Kaloşvar) da tâbi (v: dogu-macar-kralligi).	eski koşu	data/yerlesimler.js:569
-OLAYLAR_EK5:1304-01-01:1	1304-01-01	Sakız (ve 134/139+ karelerinde Korsika, Ligurya adaları) Ceneviz boyasında deniz rengine çok yakın; ada denizden güç ayrılıyor.	Sakız cenova 1304-01-01..1329-01-01; veri doğru, sorun boya seçimi (cenova).	kesin	arac/renkler.py
+OLAYLAR_EK5:1304-01-01:1	1304-01-01	Sakız (ve 134/139+ karelerinde Korsika, Ligurya) Ceneviz boyasında deniz rengine çok yakın; ada denizden güç ayrılıyor.	Sakız cenova 1304-01-01..1329-01-01; veri doğru, sorun boya seçimi (cenova).	kesin	arac/renkler.py
+KRONOLOJI_COK_ITALYA:1459-06-20:0	1459-06-20	19 Haziran 1459'da Ceneviz Amasrası görünmüyor: kıyıda deniz renginde küçük bir çentik, adı ve işareti yok (kare 157-159).	Amasra cenova 1281-01-01..1459-06-20; veri doğru, cenova boyası denizden ayrılmıyor.	kesin	arac/renkler.py
+KRONOLOJI_COK_CENEVIZ:1424-01-01:0	1424-01-01	Galata (Pera) hiçbir karede Ceneviz olarak boyanmıyor; Haliç'in kuzeyi Bizans rengi (kare 143, 149), 1453'te doğrudan Osmanlı (151-152).	Galata/Pera için yerleşim noktası yok; İstanbul peteğine emiliyor. Galata maddelerinin haritada karşılığı yok.	kesin	data/yerlesimler.js
 KRONOLOJI_COK_CENEVIZ:1414-01-01:0	1414-01-01	1414-01-01'de ve bir gün öncesinde İzmir Aydınoğulları sarısı; maddede anlatılan 'yeniden fetih' haritada yok (kare 023 de aynı gün).	İzmir aydin 1402-12-01..1414-03-23, Osmanlı 1414-03-23'ten. Madde günü (01-01) fetihten önce; 'Çelebi Mehmed'in İzmir'i alması' maddesi de 01-01.	kesin	data/yerlesimler.js:170
+KRONOLOJI_SINIR_ONCE1281_GERIYE:1352-01-01:0	1352-01-01	Kare Ligurya çerçevesinde; Kadıköy bu karede görülmedi.	Madde '1352'de Osmanlı hâkimiyetine girdi' diyor; veride Kadıköy 1329-06-01'den beri Osmanlı (1352'de kırılma yok).	şüpheli	data/yerlesimler_ms1_1281_yeni.js:321
 
 # ÖZET
 # Ölçüt: data/olaylar*.js + data/kronoloji*.js (arkeoloji hariç). Macaristan: 1281-1526, başlıkta Macar/Erdel/Hırvat/Slavonya/Budin/Belgrad/Semendire/Niğbolu/Varna/Mohaç/Yayça/Böğürdelen vb. ad, ayrıca dizi adı *MACAR*. Ceneviz: 1281-1566, başlıkta Ceneviz/Cenova/Kefe/Sakız/Galata/Amasra/Foça/Gattilusio/Azak/Suğdak/Korsika vb. ad, ayrıca dizi adı *CENOVA*/*CENEVIZ*.
 # Toplam 245 madde (Macaristan 128, Ceneviz 117).
 # Sıra: Macaristan (Osmanlı temaslı önce), sonra Ceneviz (Osmanlı temaslı önce).
-# Kare okunan: 146 madde (Macaristan 124/128, Ceneviz 22/117); yayında o gün maddesi olmadığı için atlanan 4: KRONOLOJI_SINIR_KOMSU:1403-01-01, KRONOLOJI_MACARISTAN_A:1442-12-19, KRONOLOJI_SINIR_AVRUPA_ORTA:1485-06-01, KRONOLOJI_SINIR_AVRUPA_ORTA:1490-08-01.
+# Kare okunan: 164 madde (Macaristan 124/128, Ceneviz 40/117); yayında o gün maddesi olmadığı için atlanan 6: KRONOLOJI_SINIR_KOMSU:1403-01-01, KRONOLOJI_MACARISTAN_A:1442-12-19, KRONOLOJI_SINIR_AVRUPA_ORTA:1485-06-01, KRONOLOJI_SINIR_AVRUPA_ORTA:1490-08-01, KRONOLOJI_SINIR_BEYLIK3012:1455-10-31, KRONOLOJI_SINIR_BEYLIK3012:1455-12-24.
 # Sınır olayları: 130. maddede CPU %74, 150. maddede CPU %62 (sınır %60; boş RAM >= 7,3 GB, yanıtsız Botanik 0); ikisinde de Chrome kapatıldı, yük düşünce sürdürüldü.
-# KALAN 95 madde (BAKILMADI, temiz sayılmaz), sıra 151-245.
-# Bulgu satırı: kesin 4, şüpheli 6, eski koşu 6. Aralık satırları (Eflak, Gyula adası, Livno) komşu karelerde de görünür; bir kez yazıldı.
+# KALAN 75 madde (BAKILMADI, temiz sayılmaz), sıra 171-245.
+# Bulgu satırı: kesin 6, şüpheli 7, eski koşu 6. Aralık satırları (Eflak, Gyula adası, Livno) komşu karelerde de görünür; bir kez yazıldı.
 # Yöntem: kronoatlas.com (koşu 1228), başsız tek Chrome; madde başı gün-1 ve gün karesi, sabit bölge çerçevesi (sitenin kendi kamerası değil), yaslama/atlama bittikten sonra. Kareler 2x2 küçültülmüş tabakalar hâlinde okundu. Veri karşılaştırması origin/birlesik11-3112 22fb424fe (arac/girdi.py yukle).
