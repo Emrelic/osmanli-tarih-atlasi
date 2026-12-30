@@ -3445,3 +3445,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] BIRLESIK-T2-6: Şiraz 1729-12-01 diliminin kaynağı 1503'ü anlatıyor; yılı ya da yeri uymayan 374 `kaynak:` adayı tek tek okunmadı.
 - [ ] BIRLESIK-T2-7: Tanis ve Feremâ'nın 1798-1801 kendi giriş/boşaltma günleri aranmadı (gün komşudan). Ternopil Rus işgali yalnız ay (Ağustos 1914).
 - [ ] BIRLESIK-T2-8: Çeviri bekleyen 135 madde (kimlikler raporda).
+- [ ] MOTOR-3012-1: Değişmez 8 körlük: `d1886-angola-almanya-swa` hattı `d419e2fad` ile -bati/-dogu diye ikiye bölündü; `denetim/DEGISMEZ-0086-kor-defter.json` eski adı tanıyor, iki yeni ad 1886-01-01'de "yeni kör" çıkıyor ve tam denetle 2 veriyor. Defter değiştirilmedi, karar koordinatörde.
+- [ ] MOTOR-3012-2: Hospitalier tarikatının 1113 tanıma günü (15 Şubat) akademik metinde okunmadı; künye başlangıcı yalnız yıl. Merkab'ın 1187 öncesi sahibi (Mazoir ailesi, Antakya prensliği) yazılmadı.
+- [ ] MOTOR-3012-3: Ladik, Merzifon, Osmancık, Çorum 1381'e dek Eretna görünüyor; Amasya emirliğine (1360) ne zaman geçtikleri aranmadı.
+- [ ] MOTOR-3012-4: #689 Paraguay tarafı: Chaco 61.279 km², Misiones 22.357 ve 4.190 km² boş; dokunulmadı (gezi-amerika2-3012).
