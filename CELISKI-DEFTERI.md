@@ -2042,3 +2042,15 @@ Atlasın önceki kaynakları: boylar 1554-1557’de tek tek bağlandı (1557 bü
 ## Ç-TEREK-1567 — Terek kalesinin kuruluşu (30 Aralık 2026, gezi-altinorda)
 
 Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıldı, 1578-1580 yeniden, 1589'da kalıcı · Baddeley 1908: 1588 · TDV (atlastaki madde): 1563 ve 1574. İlki seçildi: dört aşamayı ayrı ayrı tarihler, Baddeley yalnız sonuncuyu anlatır. TDV günlü iki madde (cerkez, 1563 ve 1574) yerinde kaldı. AÇIK.
+
+## Ç-TASKENT-1808 — Hokand'ın Taşkent'i alışı (30 Aralık 2026, gezi-orta-asya2)
+
+TDV (m-014566): 1808 · İvanov 1939 (ZIV VII, s.124): Âlim Han'ın ölümünden (1809 baharı) bir yıl önce, 1808 · UNESCO HCCA VI (2005): 1809. İki bağımsız kaynak 1808 der; 1808 seçildi. KAPANDI.
+
+## Ç-TURKISTAN-1816 — Hokand'ın Türkistan (Yesi) şehrini alışı (30 Aralık 2026, gezi-orta-asya2)
+
+Encyclopaedia Iranica özeti: 1816 · Nalivkin (Fr. 1889, s.134-135): 1235 H. baharı (1819) · UNESCO HCCA V s.76: yıl vermez, Ömer Han devri (1810-1822) · İvanov 1939 Nalivkin'in bu yıllardaki tarihlerine güvenmez. 1816 tutuldu; daldaki 1815 maddesinin kaynağı yoktu, silindi. Iranica'nın tam metni okunmadı. AÇIK.
+
+## Ç-HIVE-1645 — Ebülgazi'nin Hîve'yi alışı (30 Aralık 2026, gezi-orta-asya2)
+
+TDV ve Desmaisons çevirisi (s.343, 1055 H.): 1645 · Howorth II/2 s.901: 1644. 1645 tutuldu. KAPANDI.
