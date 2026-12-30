@@ -103,3 +103,10 @@ Merkez bazında hüküm (merkez dönemi sayısı; ">" sonrası yerine okunan kay
 - İşkodra zeta 1360-1396 ÇÖZÜLDÜ: iki kaynağın "1396 öncesi Osmanlı"sı yalnız 1390’lardaki zapt. Osmanlı 1393-01-01 → 1395-09-01 (Premović 2018; Hrv. enc. «Balšići»; TDV alıntısı 1393), Zeta geri alış, Venedik 14.04.1396. Drivasto da aynı. m-943220, m-943221.
 - 21 YANLIŞ betikle sınandı: 20’si gerçek; 1’i (İşkodra 1944-11-29) betik yanlış pozitifi (kaynak TDV; Britannica yalnız "kaldırıldı" notunda). Kalmış atıflar temizlendi: 3 merkez dönemi (Preslav 2, Britannica 1) + bağlı dilimler (11). Sınamada merkezde ve bağlı dilimde kalan 0.
 - "Düzeltildi" = geçersiz atıf dayanak olmaktan çıktı; 29.04.1991 ve 18.10.1991 günleri teyitsiz beyanlıdır.
+## Dördüncü tur (30.12.2026, abi4): Güney Dobruca ve küçük beyanlar
+
+- Takvim bulundu: Craiova antl. Ek B md.3 (Monitorul Oficial I/212, 12.09.1940; lege5.ro neşri): dört bölge, Romen boşaltması 20, 24, 27, 30.09; Bulgar girişi 21, 25, 28.09, 01.10. Balçık ve Tutrakan ilk girilenler (Dimitrov & Simeonova 2021). Köylerin ve Küçük Kaynarca’nın bölgesi okunmadı (L hatları ek haritada).
+- d: günleri fiilî devre TAŞINMADI: depodaki emsal (F8, Emre: d: = imza günü; Silistre, Hacıoğlupazarcığı ve üç merkez 07.09) uygulandı. 17 köy, 34 dilim 25.09 → 07.09. Fiilî devir beyan ve m-943240 (21.09, toprak:false) olarak yazıldı. Görev metnindeki "her yer kendi devir gününe" seçeneği bu yüzden uygulanmadı; aksi istenirse F8 kararı değişmeli.
+- Beyan: 34 köy dilimi ve 6 merkez dilimi (ülke geneli kaynak + fiilî devir); Hisarcık 1944 farkı 1 dilim; Dömeke 2 dilim.
+- Dömeke: Setton dışı kaynak Miller 1908 s.346 1388 sonunu doğrulamıyor, 1393’te Sırp vali elinde gösteriyor; veri değişmedi.
+- Okunamadı: legislatie.just.ro ve biblioteca-digitala.ro (403, bırakıldı). denetle, paketle, koşu yapılmadı.
