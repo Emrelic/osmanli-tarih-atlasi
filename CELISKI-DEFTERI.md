@@ -2010,3 +2010,18 @@ NPS Appomattox ("Surrender Events After Appomattox") ve Dickinson College House 
 ## Ç-AMDZ-3012-2 (30.12.2026, amerika-duzelt) — Mexico City'de Fransız işgalinin başı — KAPALI
 
 García Bahena (UNAM tezi, 2018): öncü birlik 5 Haziran, Forey'in girişi ve işgalin başı 10 Haziran 1863. UNAM IIH DJM018: Bazaine 7 Haziran, Forey iki gün sonra. Karar 1863-06-10: tez konunun özel çalışmasıdır ve m-015786 ile aynı gündür.
+
+## Ç-TUVA-1921 (30.12.2026, EMRELIC viki-dunya) — AÇIK DEĞİL: gün kaldı
+Tannu Tuva ilanı: hural protokolü (TİGİ) ve Averçenko 2011 → 14 Ağustos 1921 ↔ Treccani, Enciclopedia Italiana 1937 → 23 Eylül. Seçilen 14 Ağustos (iki bağımsız kaynak).
+
+## Ç-SERAMPORE-1801 (30.12.2026, EMRELIC viki-dunya) — gün teyitsiz
+Serampore'un İngilizlerce işgali (m-026703): olay Danimarka Ulusal Müzesi 2010 ve lex.dk ile teyitli (1801); 8 Mayıs günü akademik metinde bulunamadı. Gün yerinde, ic_not beyanlı.
+
+## Ç-TIMOR-1942 (30.12.2026, EMRELIC viki-dunya) — KAPALI
+Atlas 24 Şubat (Britannica, «en geç») ↔ ADB «Leggatt» ve AWM (Manera) 23 Şubat. m-029690 23 Şubat'a alındı.
+
+## Ç-TETUAN-1956 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR
+İspanyol Fas himayesinin sonu: atlas dilimleri 5 Nisan 1956 (UC103, KASA 5 Kasım: künye ile aynı commit'te 7'den 5'e) ↔ G. Montoro, ETF V/IV (1991) s.186 ve MJP Digithèque ortak bildiri metni: 7 Nisan; devletler.js m-030291..94 de 7 Nisan. Geniş kayıt kümesi ve künye ucu olduğu için gün değiştirilmedi.
+
+## Ç-AOI-1941 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR (tek kaynak)
+Italyan Doğu Afrikası dilim sonları (1941-04-01 / 02-25): okunan kaynakta Masavva 8 Nisan, Kerene 27 Mart, Cilib 22 Şubat, Berâve en geç 24 Şubat. İlgili kayıtların kaynak alanında beyanlı; gün değiştirilmedi.
