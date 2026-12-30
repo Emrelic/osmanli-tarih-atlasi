@@ -1968,3 +1968,7 @@ HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1
 ## Ç-EXMOUTH-TUNUS-1816 — Exmouth filosu 1816'da Tunus'u bombaladı mı (30 Aralık 2026, gezi-arap4, m-014794)
 
 TDV «huseyniler»: "1816 ve 1819'da Tunus şehirlerini bombaladı" (m-014794 buna dayanıyor). Aynı günlü m-014792 (Cezayir bombardımanı) ayrıca var. Karşı iddia (Tunus'ta 1816'da bombardımansız antlaşma) akademik kaynaktan OKUNMADI; yalnız şüphe. Metin değişmedi, AÇIK.
+
+## Ç-PENON-CEZAYIR — Peñón (Adakale) 1529 mu 1530 mu (30 Aralık 2026, gezi-arap4)
+
+m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronoloji_cok_cezayir) 1530, TDV «cezayir» ve «barbaros-hayreddin-pasa» (madde "1529 değil" notlu). Aynı olay iki madde. Bağımsız akademik kaynak OKUNMADI; veri değişmedi, AÇIK.

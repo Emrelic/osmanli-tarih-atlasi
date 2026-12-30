@@ -11,3 +11,17 @@ Araç: arac/gezi_goruntu.mjs (odak kurulamayan devlette her maddede bütün list
 - Gözlem: 1802-03-04 aynı olay iki madde (#1, #2); 1782-05-26 ve 1782-05-31 aynı halef geçişi iki madde. Silinmedi.
 - Kusur değil: "İşgal altında" lejantı görünüm dışındaki devletleri sayıyor (#658).
 - Ölçüldü: tunus-ocagi'de sitenin odak kamerası hiçbir günde kurulamıyor (58 kare); kamera ODAK_GEZINTI ile doğru yere gidiyor.
+
+## cezayir-ocagi — 45/45
+
+- AÇIK, post-it #716: 1830-07-05'te Şerşel, Medea, Miliana, Blida da Cezayir şehriyle aynı gün Fransa'ya geçiyor (komşu güne taşınmış).
+- AÇIK, post-it #717 (MOTOR LİSTESİ): tâbi ocak içinde boşluk dolgusu koyu "doğrudan Osmanlı" tonunda (dolgu-b-alan, #8e0b22).
+- AÇIK: m-010779 (1524) ve m-010804: metin kayıp diyor, Cezayir şehri 1524-1527 haritada Osmanlı (kayıtta ic_not_d ile zaten beyanlı; akademik kaynak okunmadı, veri değişmedi).
+- AÇIK (ÇELİŞKİ defteri): Peñón'un alınışı iki maddede iki yıl (m-025093 1529, m-010878 1530).
+- Gözlem: yıl hassasiyetli maddeler 01-01'de, harita 09-01/09-22'de değişiyor (1519, 1534); o karelerde değişim henüz görünmez.
+- 1805-01-01 karesi eski boyayla çekilmiş (yük); canlı sitede aynı gün doğru (ölçüldü).
+- Ölçüldü: cezayir-ocagi'de de odak kamerası hiçbir günde kurulamıyor.
+
+## MOTOR LİSTESİ
+
+- #717: dolgu-b-alan tâbiyet kademesini izlemiyor.
