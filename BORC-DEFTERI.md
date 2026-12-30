@@ -3747,3 +3747,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-MADDESIZ-3012-12: Ancona ve Marche'nin öteki yerleri 1814-04-16'dan beri Papalık görünüyor. Treccani «Ancona»: Murat 1813-1815 arası tuttu, sonra papaya döndü. Urbino düzeltildi (boşluk + isg: Napoli); ötekiler aynı güne göre sınanmalı.
 
 - [ ] B-BIRLESIK-3012-T7-DASHUN: `dashun` künyesinin bitişi (1647-01-01) ve m-025701 «Li Zicheng öldü» (1647) kaynaksız; Li Zicheng'in ölüm yılı Ming shi ve Qing shi gao'dan okunup düzeltilmeli. Çongqing, Yibin ve Luzhou'daki 1644-1647 `dashun` dilimleri Zhang Xianzhong'undur (`daxi-zhang`). Künye ile dilimler birlikte değişmeli. (30.12.2026, birlesik tur 7)
+
+## ISTANBUL-1922-3012 — Marmara güneyi ve Kocaeli isg: açıkları (30 Aralık 2026)
+
+- Karamürsel — OKUNDU, isg: yazılmadı: TÜBA 65-8 ch05 kısa girişler (11.07.1920 36 saat; 18.07.1920 üç gün) ve 23.10.1920 üçüncü giriş verir; uzun dönemin kesintisiz başlangıcı ve bitiş günü BULUNAMADI (ch05, ch06).
+- Gebze — OKUNDU, isg: yazılmadı: ch05 13.07.1920 (Yunan+İngiliz) ile 15.07.1920 (İngiliz taarruzu, kasaba millî kuvvetlerde) uyuşmuyor; bitiş günü BULUNAMADI.
+- İznik — 24.11.1920 ikinci Yunan işgali: bitiş günü BULUNAMADI (ch05 dipnotu yalnız başlangıcı verir; ch06).
+- Biga — OKUNDU, isg: yazılmadı: ch05 Temmuz 1920 çekilmesini ve 1921 başında İngiliz/Yunan işgal kumandanlarını anar; işgal ve kurtuluş günü BULUNAMADI.
+- Lapseki — başlangıç (Temmuz 1920, gün yok) ve bitiş BULUNAMADI (TÜBA c.10 ch04).
+- OKUNMADI: TÜBA 65-8 ch09 ve sonrası (indirme 302 verdi, bırakıldı); DergiPark’ta Biga, Lapseki, Gebze, Karamürsel monografileri ARANMADI; TDV’ye istek yapılmadı.
