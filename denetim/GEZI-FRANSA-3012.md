@@ -19,3 +19,9 @@ Bakılan: `fransa` 91 madde tek tek tam boy (koşu 1228 görüntüsü). Veri dü
 
 - Semave: data/yerlesimler.js isg 1914-11-22 ingiltere (Basra ile ayni gun); haritada Kasim 1914te taranmis. Sebep KASA #660 ile ayni (yere ozgu kaynaksiz isgal gunu).
 - m-017038 (Ibn Suud anlasmasi): t 1915-01-01, baslik "Aralik 1915" diyor; gun icin okunmus akademik kaynak yok.
+
+## Cumhuriyet 1899-1920 (33 madde, tam boy bakıldı)
+
+- Odak eklendi/düzeltildi: m-039191 (Marne), m-039215 (Meysalun), m-039216 (San Remo) küreye uçuyordu; m-017105 ve m-017478 (Kamerun) Paris'e odaklanıyordu.
+- DÜZELTİLMEDİ, mükerrer: m-039215 (t 1920-01-01, yıl) ile m-017572 (t 1920-07-24, TDV «Hâşimîler» alıntısı, kayıtta "doğrulanmadı") aynı olay. TDV bu gece açılmadı; m-039215 günü/silme kararı teyitten sonra. toprak:true olduğundan gün taşınırken kırılma ile birlikte ölçülmeli.
+- DÜZELTİLMEDİ, mükerrer: Birinci Marne üç maddede (m-016989, m-016990: 1914-09-05; m-039191: 1914-09-06).
