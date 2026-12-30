@@ -25,6 +25,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 N = importlib.import_module("not")  # "not" anahtar sözcük: olağan import satırı yazılamaz
 
 AYLAR = ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık").split()
+# Emre 30.12.2026: "en çok postit açma tavanı yapmayalım ne kadar görürse o kadar açsın".
+# Aşağıdaki sayı ve hız frenleri True iken uygulanmaz; mükerrer taraması ve kanıt şartı sürer.
+TAVAN_YOK = True
 TOPLAM_UST = 50   # FREN (Emre 27.12: "ortalık boğulmasın"): çözüm bekleyen bütün notlar; aşılınca kimse yeni gezi notu açmaz
 # RİTİM (Emre, 28.12.2026: "tıkanmayacakları, boğulmayacakları, belli bir ritimde çalışabilecekleri sayıda post-it"):
 # {makine: aynı anda çözüm bekleyen en çok yeni not}. Kendi notunu çözdükçe yer açılır; öteki makinelerin kuyruğu onu durdurmaz.
@@ -143,7 +146,9 @@ def main():
         p.error("metin boş")
     acik = N.notlar()
     etiket = "gezi:" + a.kim.lower()
-    if a.kim.upper() in RITIM:
+    if TAVAN_YOK:
+        pass
+    elif a.kim.upper() in RITIM:
         sebep = ritim(a.kim.upper(), acik)
         if sebep:
             print(sebep)

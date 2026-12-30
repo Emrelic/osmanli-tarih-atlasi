@@ -1950,3 +1950,9 @@ VLE «Daugpilis» ve «Naujinis»: 1281-1313 Litvanya, Jersika karşılığı. E
 ## Ç-BACIRGE-1932 — 1932'de Bacirge toprağının yönü: İran'a ↔ Türkiye'ye (#379, MAC 30.12.2026) — KARAR: Türkiye'den İran'a
 
 İran hükûmetinin 3 Behmen 1310 (23.1.1932) resmî duyurusu (historydocuments.ir, no 4250'de alıntı): Türkiye Bacirge'de toprağının bir kısmını İran'a verdi. IBS 28 (1964): İran lehine. Antlaşma md. 1 (TBMM metni: E. As, dergipark 20513; Meclis-i Şûrâ metni: rc.majlis.ir 92409): Alosan ve Mazbişo İran'a kalır. Karşı görüş yalnız Iranica'nın arama özetinde (site 403, okunmadı). Bacirge köyü iki hatta da Osmanlı/Türkiye tarafında.
+
+## KASA 30.12.2026 — Nusaybin 1918-1921 işgali (post-it #660)
+
+- TDV `nusaybin`: 'Mütareke döneminde önce İngiliz, ardından Fransız kuvvetleri tarafından işgal edilen şehir' (gün yok).
+- BELLEK Uluslararası Tarih ve Kültür Araştırmaları Dergisi 4/2 (2022), s.174 çevresi (PDF s.7): Nisan 1919'da İngiliz Mısır Başkomutanlığı Tel Abyad'ın doğusunu işgal edemeyeceğini bildirdi; 'Nusaybin'in işgal edilmemesi'. https://dergipark.org.tr/en/download/article-file/2624838 (yalnız ilgili bölümler okundu; yazar adı çıkarılmadı).
+- Atlas: isg fransa 1918-10-30..1921-10-20, kaynağı 'veriden devralındı — kaynaksız'. Veri DEĞİŞTİRİLMEDİ; gün veren akademik kaynak bulunamadı. AÇIK.

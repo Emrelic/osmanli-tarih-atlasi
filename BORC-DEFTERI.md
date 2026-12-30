@@ -3366,3 +3366,30 @@ ARANDI, BULUNAMADI (gün teyidi; okunmayanlar ayrı: B-UMIT3012-PARCA ve maddeni
 - [ ] B-MAC-3012-NIJERYA (30.12.2026, #333): 1914 birleşmesi yalnız yıl düzeyinde (Treccani); 1 Ocak günü için Bodleian kataloğu ve Riddick tezi açılmadı. `ingiliz-nijerya` künyesini artık hiçbir yerleşim kullanmıyor.
 - [ ] B-MAC-3012-MOTOR-LISTE: motor bekleyen notlar `denetim/MOTOR-LISTE-3012.md`; Emre onayı bekliyor.
 - [ ] B-MAC-3012-HAT (30.12.2026, dal postit-isgal-3012): Mısır-Sudan hattı 1925-12-06..1956 ve 1958-02-22..1971-09-11 arasında yok (#389). 1878-1908 Dalmaçya hatlarının bitişi (1908 ilhakı) için kaynak okunmadı. `data/d_sinirlar.js`te Kotur/Bacirge elle işlendi: üretici `denetim/ARAC-D1-URET-0916.py` yeniden koşarsa eski dört YOK kaydı döner; `data/sinir_sinif_dizini.js` ve paketler yenilenmeli (#379). Küçük Ağrı 1913 kesimi yok.
+
+## KASA-GEZI-3012 — Osmanlı 1905-1923 gezisinde açık kalanlar (KASA, 30.12.2026)
+
+Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
+
+- 1919-01-05 · KASA gezisi (30.12.2026): 'İşgal altında' lejantı 1918 sonu – 1921 arasında 17-20 satıra uzuyor ve haritanın sol yarısını, çoğu kez olayın geçtiği yeri kapatıyor. Gözlem 624 px genişlikte başsız tarayıcıda (ör. 1919-01-05 Vilnius; Batı Anadolu 1921 maddeleri). Geniş ekranda ölçülmedi. Öneri: lejant daraltılabilir/kaydırmalı olsun ya da yalnız görünen alandaki işgalcileri listelesin.
+- 1918-10-30 · KASA gezisi: Suriye–el-Cezîre'de Fransız işgali taraması kaynaksız/dayanaksız. ① Nusaybin isg fransa 1918-10-30..1921-10-20 — kaydın kendi kaynağı 'veriden devralındı — kaynaksız' (data/yerlesimler_ek25.js:50). ② Tedmür isg fransa 1918-10-01..1920-07-24 — dayanak 'Şam'ın kaybı' maddesi (TDV dimask); o gün Şam'ı alan Fransızlar değil, kaynak Tedmür'ü anmıyor (data/yerlesimler_seyrek.js:86). Kaynak okunup düzeltilecek; henüz okunmadı.
+- 1914-11-22 · KASA gezisi: Semâve, Basra'nın düştüğü gün (1914-11-22) İngiliz işgalinde görünüyor (data/yerlesimler.js:2135 isg). Dayanak Basra maddesi; TDV cümlesi Semâve'yi anmıyor. Nâsıriye'de aynı hata düzeltilmişti (1915-07-25, Moberly c. I). Semâve'nin günü için Moberly'nin sonraki cildi okunmalı; okunmadı.
+- 1918-12-24 · KASA gezisi: Artvin (1918-12-17) ve Batum (1918-12-24) İngiliz mütareke işgali egemenlik boyasıyla (s: ingiltere, 'BRİTANYA') görünüyor; kayıtların kendi kaynağı 'işgal' diyor (TDV artvin, TDV batum). F8 gereği isg: olmalı; o dönemde d:/s: sahibinin kim yazılacağı karar ister (data/yerlesimler_ek27.js:37, data/yerlesimler.js:1124).
+- 1912-10-08 · KASA gezisi: Alasonya savaşın ilk günlerinde Yunan işgalinde görünüyor: isg f:1912-10-01 ay hassasiyeti ayın 1'ine açılmış (data/yerlesimler_ek29.js:1114). TDV balkan-savasi: Yunanistan savaşa 14 Ekim'den sonra katıldı. Alasonya'nın alınış günü için akademik kaynak okunmalı; okunmadı.
+- 1921-03-23 · KASA gezisi: 23 Mart 1921 maddesinde Bilecik işgali haritada yok. TDV milli-mucadele: '23 Mart'ta Bilecik ve Afyon'u işgal ettiler' (Afyon veride var, Bilecik yok). TDV bilecik ayrıca 8 Ocak 1921 ve 13 Temmuz 1921 işgallerini anıyor; veride yalnız 1921-07-22 var (data/yerlesimler.js:151). Bitiş günleri TDV'de yok — onlar bulununca eklenecek.
+- 1916-09-17 · KASA gezisi: mükerrer maddeler. ① Tâif'in Şerif Hüseyin'e geçişi iki madde: m-017164 (olaylar_lab19_2s.js:800, ayrıntılı) ve m-017165 (olaylar_p0917dunya.js:29). ② 1920-04-23: m-017543 'TBMM'nin açılışı ve Sevr' ile m-017544 'TBMM'nin açılışı' aynı olay; Sevr (10.08.1920) ayrıca m-017582'de var. Öneri: m-017165 kaldırılsın, m-017543 kaldırılsın ya da yalnız Sevr'in Osmanlı kronolojisi maddesi olarak 1920-08-10'a taşınsın. Madde silme kararı gerektiriyor.
+- 1915-06-10 · Kemeran: isg günü ve yılı yalnız Britannica'ya dayanıyor (yasak kaynak). Akademik kaynak OKUNMADI (tek arama yapıldı, bulunamadı); TDV'de kamaran maddesi yok.
+
+## KASA 30.12.2026 — motor penceresini bekleyen devlet kimliği ve rengi
+
+- #637: yeni devlet 'Sicilya Komünü' (Communitas Siciliae), 1282-03-30..1282-08-30, başkent Palermo, önerilen renk #7094cc (G. Colomer Pérez, De Medio Aevo 14/2, 2025, s.295). devletler.js + renkler.py BOYALAR.
+- #639: Suriye Hospitalierleri için devlet künyesi ve rengi yok (Merkab/Margat, 1186-1285). Kimlik ve renk önerisi henüz yazılmadı.
+
+## KASA 30.12.2026 — #535 (aranmadı) ve #674 (okunmadı)
+
+- #535: 1919-07-01'de 58-120° D, 50° K üstünde hâlâ Sovyet görünen 86 yer var (postit-opus-3012 düzeltmeleri dahil). İlk 10: Güney Başkurt bozkırı, Başkurt toprakları (İdil-Ural), Orsk, Vaygaç, Zlatoust, Nijniy Tagil, Yekaterinburg, Verhoturye, Çelyabinsk, Troitsk. Bu yerleri Kolçak elindeki bir merkeze bağlayan kaynak ARANMADI; veri değiştirilmedi.
+- #674: Šiauliai/Marijampolė/Suwałki Alman işgalinin günü. Arama sonuçlarında gün veren hakemli kaynak çıkmadı; litvaksig, jewishgen, staff.washington.edu, journals.lka.lt sayfaları OKUNMADI. vle.lt 403, 1914-1918-online robot doğrulaması (yeniden gidilmeyecek). AÇIK.
+
+- #535 (30.12 devam, KASA): Zlatoust yazıldı (13.07.1919). Perm: bitiş 1 Temmuz 1919 bashenc «Восточный фронт»ta var, Kolçak başlangıcı (Aralık 1918) için okunan kaynak yok, yazılmadı. Yekaterinburg: arandı, hakemli/ansiklopedik gün bulunamadı (popüler dergi 14.07 diyor, alınmadı). cyberleninka 403, bigenc 401: yeniden gidilmeyecek. Öteki yerler ARANMADI.
+- #535 (30.12, KASA): Kurgan ve Petropavlovsk giriş günü arandı; çıkanlar yerel tarih/popüler site (history.kurgan.pro, ural-eurasia.ru), akademik kaynak bulunamadı. Veri değişmedi.
+- #682 (30.12, KASA): Beyrut kuzeyi delik; olası sebep yan yana ölü+sahipsiz noktalar (Gubla, Lübnan) motorun %90 kuşatma eşiğine takılıyor (koddan okundu, sınanmadı). Motor penceresi ya da Cübeyl zinciri bekliyor. AÇIK.

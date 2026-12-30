@@ -117,7 +117,7 @@ window.OLAYLAR_2S0920 = [
 
 // ── 1913 · Bükreş ────────────────────────────────────────────────────
 { kimlik:"m-016926","toprak":true,  tur:"antlasma", bolge:4, t:"1913-08-10", k:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Kavala",
-  b:"Bükreş Antlaşması — Batı Trakya ve Kavala havzası Bulgaristan'dan Yunanistan'a geçti",
+  b:"Bükreş Antlaşması — Kavala, Drama ve Serez havzası Bulgaristan'dan Yunanistan'a geçti",
   gun:"10 Ağustos 1913", yer:"Kavala, Drama, Serez, Praviște (Eleftheroupoli), Makedonya",
   kisiler:"Bulgaristan, Sırbistan, Yunanistan ve Karadağ murahhasları",
   etiket:["antlasma","toprak-kaybi","konu-siyasi"],
