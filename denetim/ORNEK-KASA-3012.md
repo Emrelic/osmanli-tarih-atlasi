@@ -188,3 +188,30 @@ okundu (kopyalar: D:\atlas-gecici\kasa-3012\ornek2). Veri düzeltilmedi.
 | 10 | m-026548 · 1792-08-10 Tuileries | Treccani «Rivoluzione francese» | **VAR.** |
 | 11 | m-038722 · 1544-05-23 Speyer | DBL «Christian 3.» | **VAR** (`ic_not`taki «Tek kaynak (EB1911)» bayat). |
 | 12 | m-026049 · 1714-03-07 Rastatt | Treccani «Rastatt» | **VAR.** |
+
+## Üçüncü örneklem: viki-dunya-3012 (tohum 30122026, 14 kayıt)
+
+Aralık: 19fe6877e0..e7a6d665f4, 3 commit (7b84518584, 1e449512cc, e7a6d665f4); yalnız `data/devletler.js`.
+Havuz: 112 kayıt (değişen satır = tekil `kimlik`). Örneklem `random.Random(30122026).sample(havuz, 14)`, diff sırasıyla.
+Dalın ucunda sonradan 667e7f6105 (Afrika yerleşim dilimleri) var; verilen uç e7a6d665f olduğu için havuza **girmedi, örneklenmedi.**
+Kaynaklar curl ile indirilip metninden okundu; London Gazette sayfa görüntüsünden de okundu
+(kopyalar: D:\atlas-gecici\kasa-3012\ornek3). TDV'ye istek atılmadı. Veri düzeltilmedi.
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | m-031910 · 1997-08-03 Anjuan ayrılma ilanı | Brocheton, Tsingy 22 | **VAR.** (`ic_not`taki «3 Ağustos günü okunamadı» bayat.) |
+| 2 | m-030982 · 1975-07-06 Komorlar bağımsızlık ilanı | LoC Country Study (countrystudies.us; ilk deneme zaman aşımı, ikincisinde açıldı) | **VAR.** |
+| 3 | m-029688 · 1942-02-15 Singapur teslimi | Australian War Memorial | **VAR** (gün, Percival, teslim). «yaklaşık 90.000» kaynakta yok (metin seferin tümü için 130.000 esir der); `ic_not_b` bayat. |
+| 4 | m-026812 · 1805-12-24 Holkar barışı | London Gazette 15931 s.795 | **VAR** (metin yer adını «Raipoor Ghaut» yazar). |
+| 5 | m-031320 · 1984-03-16 Nkomati | UNTS 1352 No. 22802 | **VAR.** |
+| 6 | m-028662 · 1902-05-31 Vereeniging | O'Malley Archives, antlaşma metni | **VAR.** |
+| 7 | m-030604 · 1963-09-16 Singapur Malezya'ya | NLB Singapore | **VAR.** |
+| 8 | m-030983 · 1975-07-06 (Mayotte Fransa'da) | LoC Country Study | **VAR.** |
+| 9 | m-031905 · 1997-07-01 Hong Kong devri | Treccani «Hong Kong» | **VAR.** |
+| 10 | m-029993 · 1948-03-18 Matsya Birliği | White Paper on Indian States, Part 5 | **VAR.** |
+| 11 | m-026320 · 1763-02-10 Paris Antlaşması | Avalon, antlaşma metni; US Office of the Historian | **YANLIŞ** (bir parçası). Gün ve Kanada'nın devri var; «Louisiana'yı İspanya'ya devretti» metinde yok. Doğrusu: Louisiana'nın İspanya'ya devri 3 Kasım 1762'de ayrı antlaşmayla (history.state.gov/milestones/1750-1775/treaty-of-paris); Paris 1763 Mississippi'nin doğusunu İngiltere'ye bırakır. `b` metni daldan önce de böyleydi; dal yalnız `kaynak:`ı değiştirdi. |
+| 12 | m-030034 · 1948-09-09 KDHC | AKS Encyclopedia of Korean Culture | **VAR.** |
+| 13 | m-031055 · 1976-12-04 Orta Afrika İmparatorluğu | International Crisis Group Africa Report 136 | **VAR** (kaynak düşünce kuruluşu raporu, hakemli yayın değil). |
+| 14 | m-030455 · 1960-08-05 Yukarı Volta | Digithèque MJP | **VAR.** |
+
+Sayılar: VAR 13 · YANLIŞ 1 · BEYANLI 0 · BEYANSIZ 0 · AÇILAMADI 0. YANLIŞ+BEYANSIZ = 1 → **birleşebilir** (e7a6d665f için).
