@@ -237,3 +237,87 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 056 1526-08-29#1 Mohaç'ta II. Layoş öldü, taht boşaldı — tam boy
 - 057 1526-11-10#1 Soylular János Szapolyai'yi kral seçti; Osmanlı onun krallığını tâbi olması kaydıyla tanıd — tam boy
 - 058 1527-01-01#1 Cetin Meclisi'nde Hırvat soylularının bir kısmı I. Ferdinand'ı kral seçti; Slavonya soylul — tam boy
+
+## macaristan-habsburg
+
+- 001 1526-12-17#1 I. Ferdinand, Habsburg hanedanından ilk Macar kralı olarak seçildi (rakip kral Szapolyai J — tam boy — Ferdinand/Szapolyai iki kral durumu gorunuyor
+- 002 1526-12-17#2 I. Ferdinand'ın da kral seçilmesi — iki kral dönemi — tam boy
+- 003 1541-08-29#1 Budin'in Osmanlı'ya düşmesiyle ülke üçe bölündü: Kraliyet Macaristanı, Osmanlı Budin Eyale — tam boy
+- 004 1541-08-29#2 Budin'in Osmanlı tarafından fethi — ülkenin üçe bölünmesi — tam boy
+- 005 1552-09-04#1 Eğri Kalesi'nin savunması — Dobó István'ın direnişi — tam boy
+- 006 1566-09-07#1 Sigetvár Kuşatması ve Kanuni'nin ölümü — tam boy
+- 007 1590-07-20#1 Vizsoly İncili'nin basımı — tam Macarca Kutsal Kitap — yetersiz: toprak disi (kitap basimi)
+- 008 1594-01-01#1 Habsburg kuvvetleri Nógrád kalesini Osmanlı'dan geri aldı — tam boy
+- 009 1604-10-15#1 Bocskai İstván ayaklanmasının başlaması — tam boy
+- 010 1606-06-23#1 Viyana Barışı — Bocskai'nin din ve anayasal haklarının tanınması — tam boy
+- 011 1606-11-11#1 Zitvatorok Antlaşması — tam boy
+- 012 1671-04-30#1 Wesselényi Tertibi'nin bastırılması ve Macar anayasasının askıya alınması — tam boy
+- 013 1678-09-13#1 Thököly İmre'nin Kuruc hareketinin başına geçmesi — tam boy
+- 014 1683-10-27#1 Estergon, Parkan zaferinden sonra Jan Sobieski ve Habsburg müttefiklerince Osmanlı'dan alı — tam boy
+- 015 1685-08-19#1 Nógrád kalesi Osmanlı'dan geri alındı; Çonka Bey barut kulesi patlayınca kaleyi boşalttı — tam boy
+- 016 1686-09-02#1 Kutsal İttifak ordusu Budin'i geri aldı — tam boy
+- 017 1686-09-02#2 Budin'in Habsburglar tarafından geri alınması — tam boy
+- 018 1687-08-12#1 İkinci Mohaç (Harsány) zaferi — tam boy
+- 019 1687-12-09#1 Pressburg Diyeti — Macar tacının Habsburg hanedanında kalıtsallaşması — tam boy
+- 020 1697-09-11#1 Zenta zaferi — tam boy
+- 021 1699-01-26#1 Karlofça Antlaşması ile Osmanlı, Macaristan'dan (Temeşvar hariç) kesin olarak çekildi — tam boy
+- 022 1699-01-26#2 Karlofça Antlaşması — Macaristan'ın Habsburg tacında bütünleşmesi — tam boy
+- 023 1703-06-07#1 II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması — yetersiz: yakin zum; Macaristan batisi cercevede yok
+- 024 1707-06-13#1 Ónod Diyeti — Habsburg hanedanının tahttan indirildiğinin ilanı — tam boy
+- 025 1708-08-03#1 Trencsén Muharebesi — Rákóczi'nin dönüm noktası bozgunu — tam boy
+- 026 1711-02-21#1 Rákóczi'nin sürgüne gitmesi — tam boy
+- 027 1711-04-29#1 Szatmár Barışı — tam boy
+- 028 1720-01-01#1 Bácska ve Bánát'a Alman (Schwaben) göçmenlerin iskânının başlaması — tam boy
+- 029 1723-06-19#1 Macar Diyeti'nin Pragmatik Yaptırım'ı onaylaması — tam boy
+- 030 1735-06-22#1 Selmecbánya Maden Akademisi'nin kurulması — yetersiz: toprak disi
+- 031 1738-01-01#1 Büyük veba salgınının Güney Macaristan'ı vurması — yetersiz: salgin; cografi iddia renkten okunmaz
+- 032 1741-06-25#1 Maria Theresia'nın Pressburg'da Macar tacıyla taç giymesi — tam boy
+- 033 1741-09-11#1 Macar Diyeti'nin 'Vitam et sanguinem' desteği — Maria Theresia'ya silahlı yemin — tam boy
+- 034 1777-08-22#1 Ratio Educationis'in yayımlanması — ilk modern eğitim reformu — tam boy
+- 035 1784-05-11#1 II. József'in Macarcayı idare dilinden kaldırıp Almancayı getirmesi — tam boy
+- 036 1790-01-28#1 II. József'in ölüm döşeğinde reformlarını geri alması — tam boy
+- 037 1795-05-20#1 Martinovics Ignác ve Macar Yakobenlerinin idamı — tam boy
+- 038 1811-01-01#1 Kazinczy Ferenc'in 'nyelvújítás' (dil yenileme) hareketinin doruğa çıkması — tam boy
+- 039 1825-11-11#1 Széchenyi István'ın Macar Bilimler Akademisi için bağışını duyurması — tam boy
+- 040 1830-01-01#1 Széchenyi'nin 'Hitel' (Kredi) adlı eserinin yayımlanması — tam boy
+- 041 1831-08-01#1 Doğu Slovakya kolera isyanı — tam boy
+- 042 1836-05-25#1 Macarcanın kısmen resmî dil olarak kabul edilmesi (1836 Dil Yasası) — tam boy
+- 043 1837-08-22#1 Pesti Nemzeti Színház'ın (Ulusal Tiyatro) açılışı — tam boy
+- 044 1844-07-02#1 'Himnusz'un (Macar millî marşı) bestelenmesi — tam boy
+- 045 1844-11-13#1 Macarcanın tam resmî devlet dili ilan edilmesi — tam boy
+- 046 1848-03-15#1 1848 Macar Devrimi başladı (1849'da Rus yardımıyla bastırıldı) — tam boy
+- 047 1848-03-15#2 Pest Devrimi — 12 Nokta ve basın özgürlüğü — tam boy
+- 048 1848-04-11#1 Nisan Yasaları'nın (April Laws) onaylanması — tam boy
+- 049 1848-09-29#1 Pákozd Muharebesi — Hırvat Ban'ı Jelačić'in bozgunu — tam boy
+- 050 1849-01-05#1 Habsburg ordusunun Pest-Budin'i işgali — tam boy
+- 051 1849-04-14#1 Debrecen'de Habsburg hanedanının hal'i ve bağımsızlığın ilanı — tam boy
+- 052 1849-08-13#1 Világos'ta teslim — ayaklanmanın Rus yardımıyla bastırılması — tam boy
+- 053 1849-10-06#1 Aradi Vértanúk — on üç Macar generalinin idamı — tam boy
+- 054 1850-01-01#1 Bach döneminin merkezîleştirici idaresinin kurulması — tam boy
+- 055 1854-03-02#1 Urbéri kárpótlás — serflik tazminatının yasal çerçevesinin tamamlanması — tam boy
+- 056 1859-06-24#1 Solferino bozgununun Bach sisteminin çöküşünü hızlandırması — yetersiz: muharebe yeri Solferino etiketsiz
+- 057 1861-04-02#1 Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi — tam boy
+- 058 1866-07-03#1 Königgrätz bozgununun Ausgleich'i kaçınılmaz kılması — tam boy
+- 059 1867-02-17#1 Andrássy Gyula'nın Macaristan başbakanı olması — tam boy — SUPHELI: 1867-02-17'de harita etiketi 'Avusturya-Macaristan' (Ausgleich maddesi 1867-05-29); adlandirma esigi olculmedi
+- 060 1867-05-29#1 Ausgleich (Uzlaşma): Macar Diyeti 1867:XII sayılı kanunu kabul etti, Avusturya-Macaristan  — tam boy
+- 061 1867-05-29#2 Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması — tam boy
+- 062 1867-06-08#1 I. Ferenc József'in Budin'de Macar kralı olarak taç giymesi — tam boy
+- 063 1867-12-14#1 1867 Yahudi Emansipasyon Yasası — tam boy
+- 064 1868-11-01#1 Magyar Államvasutak'ın (MÁV, Macar Devlet Demiryolları) kurulması — tam boy
+- 065 1868-11-17#1 Hırvat-Macar Uzlaşması (Nagodba) — tam boy
+- 066 1868-12-06#1 1868 Milliyetler Kanunu — tam boy
+- 067 1873-05-09#1 Viyana borsa çöküşünün Macar ekonomisine sıçraması — tam boy
+- 068 1873-11-17#1 Buda, Óbuda ve Pest'in birleşerek Budapeşte'yi oluşturması — tam boy
+- 069 1875-01-01#1 Tisza Kálmán'ın Liberal Parti'yi kurup on beş yıllık iktidarını başlatması — tam boy
+- 070 1875-11-14#1 Liszt Ferenc Zeneakademisi'nin (Müzik Akademisi) kurulması — tam boy
+- 071 1878-01-01#1 Avusturya-Macaristan Gümrük ve Ticaret Birliği'nin on yıllık yenilenmesi — tam boy
+- 072 1896-05-02#1 Kontinental Avrupa'nın ilk yeraltı metrosunun (Földalatti) Budapeşte'de açılışı — tam boy
+- 073 1896-05-02#2 Macar Millî Bin Yılı (Millennium) sergisinin açılışı — tam boy
+- 074 1904-01-01#1 Országház'ın (Macar Parlamento Binası) tamamlanması — tam boy
+- 075 1905-01-19#1 1905 seçim krizi — Ferenc József'in genel oy tehdidiyle Liberal Parti'ye baskısı — tam boy
+- 076 1908-01-01#1 'Nyugat' (Batı) edebiyat dergisinin çıkışı — Macar modernizminin başlangıcı — tam boy
+- 077 1914-07-28#1 Avusturya-Macaristan'ın Sırbistan'a savaş ilanı — tam boy
+- 078 1916-12-30#1 IV. Károly'ın (I. Karl) Budapeşte'de Macaristan Kralı olarak taç giymesi — tam boy
+- 079 1918-10-31#1 Aster Devrimi (Őszirózsás forradalom) — Károlyi Mihály'nın iktidara gelmesi — tam boy
+- 080 1918-11-13#1 Belgrad Mütarekesi — Macaristan ile savaşın son mütarekesi — tam boy
+- 081 1918-11-16#1 I. Dünya Savaşı sonrası cumhuriyet ilan edildi — tam boy — liste notu: odak kamerasi bu gunde kurulamadi; resim yine de Macaristan Cumhuriyeti'ni gosteriyor
