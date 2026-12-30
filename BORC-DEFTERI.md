@@ -3844,3 +3844,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BEYLIK-3012-24: Kadı Burhâneddin’in sultanlık ayı (Aralık 1381) Yücel 1970 ve Esterâbâdî’den doğrudan okunmadı, Kılınç 2017 üzerinden alındı; 783 tarihli sikke yayını bulunamadı.
 - [ ] B-GEZI-BEYLIK-3012-23: gezi 207 karede durdu (yayın denemesi, Chrome kapalı). Partiler hazır: Ramazanoğlu 12, Tâceddinoğulları 8, Trabzon Rum 38, Gürcistan 28, Sırbistan 5, Mora 45, Romanya 39 (175 kare). Erdel 39/39 bu makinedeki gezi kaydında zaten bakılmış.
 - [ ] B-GEZI-BEYLIK-3012-25: okunacak kaynaklar. ① Teke iç kesimi 1402-1423 (Ç-ANTALYA-1402): Tekindağ 1977, Flemming 1964 s. 111-133; Alıç 2024 ve Kofoğlu 2019 Karaman der, harita beyanla Teke. ② Kadı Burhâneddin’in 782 tarihli sikkesi: Artuk II s. 826-827, Tevhid s. 442. ③ Acara 1535 (Ç-ACARA-1535): Shashikadze 2023’e ikinci kaynak. ④ Tarsus ve Adana’nın 1417-1419, 1456-1457, 1467-1471 ve 1485-1491 el değiştirmeleri: F. Y. Ayaz, İstem 18 (2011) s. 210-213 ve Tekindağ, Belleten XXXI/123 (1967) bulundu, işlenmedi.
+### DENIZ-KOMSU-3012 (30 Aralık 2026, dal deniz-komsu-3012)
+
+- Bulunamadı: Eğriboz’un Yunanistan’a devir günü (TDV 1831, yalnız yıl); Modon’un 1715 teslim günü; Çuha’nın 1715 teslim günü; Ayamavra’nın 1716 ve 1810 alınış günleri; Butrint’in 1716 işgal günleri (dilim açılmadı); Semadirek 1656-57 için ayrı kaynak.
+- Okunmadı: Kıbrıs, Girne ve Larnaka 1192-1281 boşluğu için Cobham (Excerpta Cypria) ile Hackett; dolgu yapılmadı.
+- Yerleşim kaydı yok: Suda, Spinalonga, Granbosa (1669-1715 Venedik üsleri), Galata-Pera (künye 1267-1453). Eklenirse zincir kaynakları hazır: denetim/DENIZ-KOMSU-3012.tsv.
+- Dubrovnik: künye 1808-01-31’e kadar sürer, dilim 1806-05-27’de Fransa’ya geçer (m-014520). 1806-1808 Fransız işgali olarak gösterilmesi önerilir; bu iki yıl için kaynak okunmadı.
+- Venedik künyesi 1797-05-12’de biter, İyon dilimleri 1797-10-17’ye (Campo Formio) kadar Venedik’tir; bu dalda değişmedi.
+- Yedi Ada: dilimler 1800-03-21, m-014392 1800-04-02 der. İkisi aynı günün Jülyen ve Gregoryen karşılığı olabilir; kaynakta sınanmadı.
+- Balyabadra 1715: dilim 1715-07-01; Mora Kastelli’nin düşüşü ağustos başı (Setton 1991). Kentin günü bulunamadı.

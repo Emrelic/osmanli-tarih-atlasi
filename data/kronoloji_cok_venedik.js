@@ -23,11 +23,7 @@ window.KRONOLOJI_COK_VENEDIK = [
   d:"Epir, Sicilya (1259) ve Napoli (1267) arasında el değiştiren Korfu 1386'da Venedik'e bağlandı ve 1797'ye kadar Venedik'in elinde kaldı.",
   kaynak:"TDV `korfu`: \"Bazan Epir, bazan Sicilya (1259), Napoli (1267) hâkimiyetine giren Korfu daha sonra Venedik'e bağlandı (1386).\"" },
 
-{ kimlik:"m-009195","toprak":true,  t:"1407-01-01", b:"İnebahtı Venedik'in eline geçti", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"ic", etiket:["toprak-kazanc","konu-siyasi","konu-askeri"],
-  yer_id:"İnebahtı", devlet:"venedik", gun:"1407 (TDV yalnız yıl verir)",
-  d:"İnebahtı, 1294'te kısa bir süre Anjou Frenk Prensliği'nin eline geçtikten sonra Arnavut Shpata Prensliği'nin hâkimiyetinde kalmıştı; 1407'de Venedikliler burayı aldı. Kasaba, Osmanlı'nın 1499'daki fethine kadar bir asra yakın Venedik elinde kaldı ve bu sürede surlarla tahkim edildi.",
-  kaynak:"TDV `inebahti`: \"1294'te kısa bir süre Anjou Frenk Prensliği'nin eline geçtiyse de 1407'de Venedikliler tarafından alınmaya kadar Arnavut Shpata Prensliği'nin hâkimiyeti altında kaldı.\"" },
+
 
 { kimlik:"m-009882","toprak":false,  t:"1466-01-01", b:"Osmanlı-Venedik Savaşı'nda Venedikliler Osmanlı hâkimiyetindeki Atina'yı yağmaladı", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
