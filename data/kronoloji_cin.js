@@ -460,7 +460,7 @@ window.KRONOLOJI_CIN = [
   d:"Qing'e fetihte yardım eden üç Han Çinli senyör (Wu Sangui başta), Kangxi'nin senyörlükleri kaldırma kararına karşı ayaklandı. Sekiz yıl süren isyan Kunming merkezliydi ve bastırılması Qing'in güneyi tam denetime alışının kesin dönüm noktası oldu.",
   kaynak:"bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı); dayanak: The Cambridge History of China, cilt 9 (Cambridge UP); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
-{"kimlik":"m-012826","toprak":true,"taraflar":["qing-hanedani"],"t":"1683-10-03","b":"Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri","konu-hanedan"],"yer_id":"Tainan","d":"Amiral Shi Lang komutasındaki Qing donanması Zheng ailesinin Tayvan direnişini çökertti; ada ilk kez doğrudan Çin imparatorluğu idaresine girdi. Fetih, Kangxi'nin güney sınırlarını tamamen sağlama alan son büyük hamlesiydi.","kaynak":"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor","ic_not":"Eski gün 1 Ağustos 1683, ay-güneş takviminin 8. ayının Batı’nın Ağustos’u sanılmasındandı; 8. ay 21 Eylül 1683’te başlar. Qing shi gao, juan 260 (Shi Lang): «八月，瑯統兵入鹿耳門，至台灣» (zh.wikisource, 30.12.2026 okundu); Qing shi gao, juan 7 (Kangxi 22, 8. ay): «戊辰，施琅疏報師入台灣» (zh.wikisource, 30.12.2026 okundu) = 19 Ekim 1683 (rapor). Gün m-012833’ten. · AY-TAKVIMI2-3012"},
+
 
 { kimlik:"m-012857","toprak":false,  taraflar:["qing-hanedani"], t:"1685-01-01", b:"Dört gümrük limanı açıldı (Kanton · Xiamen · Ningbo · Şanghay)", tur:"ekonomi",
   onem:3, dunya:2, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
@@ -552,11 +552,7 @@ window.KRONOLOJI_CIN = [
   d:"Qianlong, Avrupalı tüccarların bütün deniz ticaretini yalnızca Kanton limanıyla ve tekelci hong tüccarları aracılığıyla sınırladı. Sistem, sekiz asır sürecek ve Batılı devletlerin serbest ticaret taleplerinin (Macartney'den Afyon Savaşı'na) odağı olacaktı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013704","toprak":true,  taraflar:["qing-hanedani"], t:"1759-01-01", b:"Doğu Türkistan (Altışehir) fethi tamamlandı", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Kaşgar",
-  d:"Cungarların çöküşünün ardından Qing orduları Tarım Havzası'ndaki müslüman Altışehir (Kaşgar başta) şehirlerini de ele geçirip bölgeyi \"Xinjiang\" (\"Yeni Sınır\") adıyla imparatorluğa kattı. Fetih, Qing'in tarihindeki en büyük tek toprak genişlemesiydi.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+{"kimlik":"m-013704","toprak":true,"taraflar":["qing-hanedani"],"t":"1759-01-01","b":"Doğu Türkistan (Altışehir) fethi tamamlandı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"yer_id":"Hotan","d":"Cungarların çöküşünün ardından Qing orduları Tarım Havzası'ndaki müslüman Altışehir (Kaşgar başta) şehirlerini de ele geçirip bölgeyi \"Xinjiang\" (\"Yeni Sınır\") adıyla imparatorluğa kattı. Fetih, Qing'in tarihindeki en büyük tek toprak genişlemesiydi.","kaynak":"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor","ic_not":"Yalnız yıl. Kaşgar ve Yarkent’in günü m-013709’dadır (23 Ağustos 1759) · AY-TAKVIMI2-3012"},
 
 { kimlik:"m-013705","toprak":false,  taraflar:["qing-hanedani"], t:"1759-01-01", b:"Flint Olayı — ticaret kısıtlamaları sıkılaştırıldı", tur:"ekonomi",
   onem:2, dunya:2, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
