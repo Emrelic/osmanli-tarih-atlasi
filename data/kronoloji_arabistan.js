@@ -290,11 +290,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"İmamet kuvvetleri, Basra körfezi girişindeki Culfâr'da İran birliklerine karşı başarılı bir operasyon düzenleyerek bölgedeki artan nüfuzunu bir kez daha kanıtladı.",
   kaynak:"TDV `yarubiler`: 'Nâsır’ın Culfâr’daki (Re’sülhayme) İran birliklerine karşı 1633’te Ali b. Ahmed komutasında gönderdiği ordu da başarılı oldu.'", yer_kon:[25.8,55.95] },
 
-{ taraflar: ["umman", "portekiz"], kimlik:"m-012535","toprak":true,  t:"1650-01-26", b:"Maskat, Portekiz'den geri alındı", tur:"toprak-kazanc",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
-  yer_id:"Maskat",
-  d: "Sultân b. Seyf komutasındaki Ya'rubî kuvvetleri Maskat'ı Portekiz'den geri aldı: kale 23 Ocak'ta, Portekizlilerin son mevzii olan ticaret evi 26 Ocak'ta teslim oldu. 143 yıllık Portekiz varlığı fiilen sona erdi.", ic_not_d: "26 Ocak son Portekiz mevziinin (ticaret evi) teslim günüdür; kale 23 Ocak'ta düştü (m-012532) ve harita o günü kullanır.",
-  kaynak: "Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 402: kale 23 Ocak 1650'de, ticaret evi (factory) üç gün sonra, 26 Ocak'ta teslim oldu (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `uman`: '1650, 26 Ocak: Maskat, Portekiz'den alındı.'" },
 
 { kimlik:"m-012799","toprak":false,  taraflar:["umman"], t:"1680-01-01", b:"I. Sultân b. Seyf'in ölümü, Bel'arab yönetimi devraldı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],

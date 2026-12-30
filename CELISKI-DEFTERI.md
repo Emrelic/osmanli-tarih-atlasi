@@ -2195,4 +2195,9 @@ Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kı
 - Montevideo'nun boşaltılması 1807: HMS Medusa defteri 8 Eylül · Roldán Oquendo'nun aktardığı bildirim 9 Eylül. 8 Eylül yazıldı.
 - Lleida 1707: Parnell (1888) şehir için 14-15 Ekim, iç kale için kasım · GEC şehir için 2 Kasım. 15 Ekim yazıldı.
 - Madrid 1706: Parnell giriş 27 Haziran, ilan 2 Temmuz · Morse Stephens 2 Temmuz. 2 Temmuz kaldı.
-- Cebelitarık 1462: 16 ya da 20 Ağustos; akademik gün okunmadı. AÇIK.
+- Cebelitarık 1462: 16 ya da 20 Ağustos · López Fernández 2009 ve Ortega Espinosa 2023: 20 Ağustos. 20 Ağustos yazıldı.
+- Cebelitarık 1333: Ortega Espinosa 17 Haziran (teslim anlaşması) · López Fernández 21 Haziran. 21 Haziran yazıldı.
+- Cebelitarık'ın Merînîlere bağlanması: López Fernández 1411 · Lane ve ötekiler ile Treccani 1410. 1411 yazıldı. Merînîlerin bırakması: 1374 · Gómez de Avellaneda 1375. 1374 kaldı.
+- Elvas'ın Portekiz'e geçişi: Stephens ve Treccani 1226 · Évora tezi 1229-1230 (yalnız içindekiler okundu). 1230 yazıldı.
+- Maskat 1650: TDV Nâsır b. Mürşid der, silinen iki ikiz Sultân b. Seyf diyordu. TDV kaldı.
+- Tortosa 1650: 3 ya da 5 Aralık. GEC'in günü (3) yazıldı.

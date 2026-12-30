@@ -116,12 +116,6 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     taraflar:["gucerat-sultanligi"], etiket:["konu-siyasi"] },
 
 // === ÂDİLŞÂHÎ / BÎCÂPÛR (bicapur) ==================================
-  { kimlik:"m-010493","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", t:"1510-01-01", k:"savas",tur:"savas", b:"Portekizliler Goa'yı Âdilşâhîlerden kesin olarak aldı",
-    gun:"Kasım 1510 (gün bilinmiyor)", yer:"Goa", yer_id:"Goa",
-    d:"Portekizlilerin işgal ettiği Goa limanını Âdilşâhîler 20 Mayıs 1510'da geri aldı; ancak Portekizliler aynı yılın kasım ayında limanı yeniden ele geçirdi. Goa Portekiz'in Asya'daki merkezi oldu, Âdilşâhîler kıyıdaki en önemli limanlarını yitirdi.",
-    kaynak:"TDV: adilsahiler (ÂDİLŞÂHÎLER)",
-    ic_not_t:"TDV 'kasım ayında' der, gün vermez → yılın 1'i. Literatürdeki 25 Kasım günü açılmış kaynağa dayanmadığı için yazılmadı",
-    taraflar:["bicapur","portekiz"], etiket:["konu-siyasi"] },
   { kimlik:"m-011338","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1558-01-01", k:"hukumdar",tur:"hukumdar", b:"Ali Âdilşah Bîcâpûr tahtına çıktı",
     gun:"(kaynak yıl verir)", yer:"Bîcâpûr", yer_id:"Bîcâpur (Bijapur)",
     kisiler:"I. Ali Âdilşah",

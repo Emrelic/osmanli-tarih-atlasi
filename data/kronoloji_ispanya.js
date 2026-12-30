@@ -475,10 +475,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"IV. Felipe'nin ölümüyle dört yaşındaki oğlu II. Carlos tahta çıktı; ağır fiziksel ve zihinsel sorunları olan kralın döneminde devlet fiilen naipler ve saray hizipleri tarafından yönetildi. Bu \"Büyülenmiş Kral\" (El Hechizado) dönemi, İspanya'nın Avrupa'daki güç kaybının en açık simgesiydi.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
-{ kimlik:"m-012703","toprak":true,  t:"1668-02-13", b:"Lizbon Antlaşması — Portekiz bağımsızlığı resmen tanındı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"İngiltere'nin arabuluculuğuyla imzalanan antlaşmayla İspanya, 1640'tan beri fiilen kaybettiği Portekiz'in bağımsızlığını yirmi sekiz yıl sonra resmen kabul etti. Bu, İberya Birliği'nin hukuki olarak da kapanışıydı.",
-  kaynak:"standart akademik kaynak (Kamen)" },
 
 { kimlik:"m-013076","toprak":false,  t:"1700-11-01", b:"II. Carlos'un ölümü — İspanya Habsburg hanedanı sona erdi", tur:"hanedan", onem:5, dunya:4, kapsam:"ic", yer_id:"Madrid",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -514,10 +510,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Veraset Savaşı'nı sona erdiren antlaşmalar dizisiyle V. Felipe'nin İspanya tahtı tanındı, ama Fransa ile taç birleşmesi kesin olarak yasaklandı; İspanya, Cebelitarık ve Menorca'yı İngiltere'ye, İtalyan ve Hollanda topraklarını Avusturya'ya bıraktı. Antlaşma, 18. yüzyıl Avrupa güçler dengesinin temel belgesi oldu ve sömürgeler arası ticaret imtiyazlarını (asiento) da düzenleyerek küresel etkili sayılır.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) — Avrupa dışı sömürge ticaretini de yeniden düzenleyen çok taraflı antlaşma" },
 
-{ kimlik:"m-013228","toprak":true,  t:"1714-09-11", b:"Barselona'nın düşüşü — Katalan direnişinin sonu", tur:"isyan", onem:5, dunya:3, kapsam:"ic", yer_id:"Barselona",
-  etiket:["isyan","toprak-kayip","askeri","konu-askeri","konu-isyan"],
-  d:"Utrecht'te müttefiklerince terk edilen Katalonya, Bourbon kuşatmasına karşı on dört ay tek başına direndi; Barselona'nın düşüşüyle direniş sona erdi. Bu tarih bugün Katalonya'nın millî günü (Diada) olarak anılır.",
-  kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans / Kamen)" },
 
 { kimlik:"m-013251","toprak":false,  t:"1716-01-16", b:"Katalonya için Nueva Planta Kararnamesi", tur:"reform", onem:5, dunya:2, kapsam:"ic", yer_id:"Barselona",
   etiket:["reform","idari","anayasa","konu-idari","konu-islahat","konu-hukuk"],

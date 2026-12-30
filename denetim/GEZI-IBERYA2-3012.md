@@ -36,10 +36,13 @@ Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 
 ## Açık kalanlar
 
 - Bakılmayan 339 madde (yukarıda).
-- Günü okunmuş kaynakta bulunamayan: Cebelitarık 1333, 1374 ve 1462 (16 ya da 20 Ağustos); Cezîretülhadrâ 1310-12, 1328, 1369; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der; m-010493 ile m-010502 ikiz); Luanda 1641 ve 1648.
-- Yazılmadı: Yarımada Savaşı'nda Málaga, Jaén, Almería, Salamanca, Valladolid, Bilbao, Santander, Toledo, Coimbra, Faro (işgalin iki ucu birden okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
-- Nokta eksik: Aşağı Navarra (Saint-Jean-Pied-de-Port), Olivenza, Alcácer do Sal, Silves, Elvas. Güney Peru kıyısı 1532'den sonra boyasız.
-- İkiz maddeler: 1143-01-01, 1147-10-24, 1297-09-12, 1348-04-01, 1383-04-02, 1387-02-02, 1498-08-05, 1543-09-07/12, 1580-01-31, 1650-01-26, 1663-06-08, 1928-03-25, 1928-04-27, 1932-07-05.
+- Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12, 1328, 1369; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641 ve 1648.
+- Yazılmadı: Yarımada Savaşı'nda Almería, Salamanca, Toledo, Coimbra, Faro (işgalin iki ucu birden okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
+- Nokta eksik: Aşağı Navarra (Saint-Jean-Pied-de-Port). Güney Peru kıyısı 1532'den sonra boyasız.
+- Bilerek bırakılan yakın maddeler: m-010304/m-010305 (Paria 1498, gezgin katmanı), m-012567/m-940641 (Jamaika 1655, ek okuma bağı), m-011691/m-011692 (Alcántara 1580, iki ayrı olay), m-012404/406/407 (1640), m-011107/m-011108 (Venlo 7 ve 12 Eylül 1543: biri barış, biri eyaletlerle yapılan anlaşma).
+- Ternate: madde 1606-01-01, yerleşimin kırılması 1606-04-01; günün kaynağı okunmadı.
+- Haiti: Port-au-Prince noktası 1749'da başlıyor, çevresi o güne dek boş.
+- Venezuela 1810-04-19 - 1821-06-24 Peru Genel Valiliği rengiyle görünüyor (on kadar nokta, önceki EVREN4 kararı); birinci ve ikinci cumhuriyet de yok. Caracas 1813-08-06 maddesi haritada karşılıksız. Amerika işi, burada değiştirilmedi.
 - Memlûk 1350-01-01'in ikinci maddesi yanlış sultanı anıyor. Sûr 14 Temmuz 1291 (Stevenson 19 Mayıs der).
 - Sayılan maddesi olmayan eski kırılmalar: Montevideo, Colonia ve Minas'ta 1814-06-20 ve 1822-09-07. Santarém 1147, Jaca 1035 ve Tanca 1940/1945 maddeleri vardır ama sayılmayan dosyalardadır.
 - Çelişkiler: CELISKI-DEFTERI "Ç-IBERYA2-3012"; borçlar: BORC-DEFTERI "gezi-iberya2".
@@ -64,12 +67,41 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 | m-014522 | m-952046 | Buenos Aires 1806-06-27 |
 | m-014810 | m-952050 | Montevideo 1817-01-20 |
 | m-029767 | m-029823 | Tanca 1945-10-11 (künye maddeleri, devletler.js) |
+| m-008205 | m-008207 | Cebelitarık 1333 |
+| m-005651, m-038415 | m-005652 | Lizbon 1147-10-24 |
+| m-005592 | m-038409 | Zamora 1143 |
+| m-038518 | m-007839 | Alcañices 1297-09-12 |
+| m-008426 | m-008425 | 1348-04-01 |
+| m-038557 | m-008815 | 1383-04-02 |
+| m-038562 | m-008872 | 1387-02-02 |
+| m-010493 | m-010502 | Goa 1510 |
+| m-038756 | m-038757 | 1580-01-31 |
+| m-012265 | m-012264 | aynı gün, aynı olay |
+| m-012534, m-012535 | m-012532 | Maskat 1650-01-26 |
+| m-038830 | m-038831 | Ameixial 1663-06-08 |
+| m-012703 | m-012704 | Lizbon Antlaşması 1668-02-13 |
+| m-017824 | m-039239 | 1928-03-25 |
+| m-017825 | m-039240 | 1928-04-27 |
+| m-017860 | m-017861 | aynı gün, aynı olay |
+| m-017879 | m-039241 | 1932-07-05 |
+| m-004818 | m-004816 | 1281 öncesi, aynı olay |
+| m-005496 | m-005499 | 1281 öncesi, aynı olay |
 
 ## Örneklem sonrası düzeltmeler (d46db51d7'den sonra)
 
 - Amiens alınışı 1597-03-01 yerine 1597-03-11: Carpi ve Ruiz Ibáñez 2004'ün özeti okundu, gövdesi okunmadı (beyanlı).
 - Tortosa Temmuz 1648 - 3 Aralık 1650 Fransız işgali (GEC «Tortosa»); maddeler m-952093, m-952094.
 - Tellülkebîr'in 1517-04-13 kırılması m-010657'nin odak yerlerine eklendi.
+- Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
+## İkinci tur (30.12.2026 öğleden sonra)
+
+- Cebelitarık zinciri: Kastilya 1309-09-12, Merînî 1333-06-21, Gırnata 1374, Merînî 1411, Gırnata 1414, Kastilya 1462-08-20 (López Fernández 2009, Ortega Espinosa 2023, Lane ve ötekiler 2016, García Fernández 2009; dördü okundu). 1374, 1411 ve 1414 yıl hassasiyetinde.
+- Yeni noktalar: Silves, Alcácer do Sal, Elvas, Olivenza. Kırılmaları 1158, 1189, 1191, 1217, 1230, 1249, 1657, 1668 ve 1801 maddeleriyle anlatılıyor.
+- Yarımada işgali: Santander, Málaga, Antequera, Jaén, Bilbao ve Valladolid (Oman I-VI ve Napier V okundu). Málaga ve Jaén'in boşaltılma günü ile Bilbao'nun 1813 ucu kaynakta gün olarak yok, yaklaşıklık beyan edildi.
+- Haiti'de Jaragua, Cap-Français ile aynı künyeye (saint-domingue) alındı; aynı sömürge iki renkti.
+- Sınır dosyasına taşınan eski maddeler: m-007980, m-008207, m-009838, m-038421, m-038438, m-038445, m-038466, m-007125, m-012704, m-005652, m-038874, m-013228, m-038831.
+- Yeni maddeler m-952093..m-952113. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
 - Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
 
 ## Kendi örneklemim

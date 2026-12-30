@@ -32,11 +32,6 @@ window.KRONOLOJI_PORTEKIZ_C = [
   kaynak:"1911 Encyclopaedia Britannica, «Portugal»: «D. Matheus d'Albuquerque defeated the Spaniards under the baron of Molingen at Montijo (May 26, 1644)» https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Portugal ; Stephens, Portugal (1908), XIV. bölüm: 'on May 26, 1642, the Portuguese under the command of Mathias de Alboquerque, defeated a Spanish army under the Baron de Molingen at Montijo ... of no great importance from a military point of view'. https://www.gutenberg.org/cache/epub/45581/pg45581.txt",
   ic_not:"ÇELİŞKİ (yıl): gün (26 Mayıs), komutanlar ve yer iki kaynakta aynı; yıl EB1911'de 1644, Stephens'ta 1642. ÜÇÜNCÜ BAĞIMSIZ KAYNAK OKUNAMADI (Gutenberg/archive.org Stephens aynı metindir; TDV «Portekiz» sayfasında Montijo yok; DBE/Britannica 403). Eşitlik ⇒ 1644 yazıldı (kesin gerekçe yok; yalnız bir kaynağın yılı seçildi, Stephens'ın 1642'si baskı hatası olabilir ama doğrulanmadı). Çelişki CELISKI-DEFTERI'ne işlenmeli; hakem kaynağı (Disney, Boxer, Mattoso) okunamadı. yer_id boş: kaynak savaş yerini (Montijo, Badajoz yakını) ilçe olarak vermiyor. portekiz_c." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038831","toprak":false,  t:"1663-06-08", b:"Ameixial Savaşı — Portekiz Avusturyalı Don Juan'ın İspanyol ordusunu yendi", tur:"savas", onem:4, dunya:1, kapsam:"ic",
-  etiket:["askeri","restorasyon","portekiz","ispanya"], yer_id:"Évora",
-  d:"Villa Flor Kontu, yanındaki Schomberg ile birlikte IV. Felipe'nin gayrimeşru oğlu Avusturyalı Don Juan'ı Ameixial'de bozguna uğrattı. Portekiz ordusu ardından Évora'yı geri aldı. Zafer, İspanya'nın Portekiz'i yeniden fethetme girişimini fiilen bitiren ardışık zaferlerin ilkiydi.",
-  kaynak:"Stephens, Portugal (1908), XV. «The English Alliance»: «On June 8, 1663, the Count of Villa Flor, with Schomberg by his side, utterly defeated Don John of Austria, an illegitimate son of Philip IV, at Ameixial, and afterwards retook Evora». https://www.gutenberg.org/cache/epub/45581/pg45581.txt",
-  ic_not:"Gün TEK KAYNAKTA (Stephens); EB1911 'Portugal' makalesi Ameixial'i anmaz (arandı, bulunamadı). Évora yer_id, yeniden alınan şehir olarak seçildi; savaş alanı Ameixial (Estremoz yakını) bu turda ayrıca okunmadı. portekiz_c." },
 
 { taraflar: ["portekiz"], kimlik:"m-038833", odak_yer:["Évora"],"toprak":false,  t:"1665-06-17", b:"Montes Claros Savaşı — Marialva ve Schomberg İspanyol ordusunu ezdi", tur:"savas", onem:4, dunya:1, kapsam:"ic",
   etiket:["askeri","restorasyon","portekiz","ispanya"], yer_id:"",
@@ -44,11 +39,6 @@ window.KRONOLOJI_PORTEKIZ_C = [
   kaynak:"Stephens, Portugal (1908), XV. «The English Alliance»: «on June 17, 1665, the Marquis of Marialva and Schomberg destroyed a Spanish army under the Marquis of Carracena, at the battle of Montes Claros; and Christovao de Brito Pereira followed up this victory with another at Villa Viciosa». https://www.gutenberg.org/cache/epub/45581/pg45581.txt",
   ic_not:"Gün TEK KAYNAKTA (Stephens); ikinci kaynak okunmadı. Aynı pasajda 7 Temmuz 1664 Ciudad Rodrigo zaferi de geçer (Pedro Jaques de Magalhães, Ossuna Dükü); ayrı madde yazılmadı. Vila Viçosa zaferinin günü kaynakta yok. portekiz_c." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038874","toprak":true,  t:"1706-07-02", b:"Galway ve Minas Markisi'nin Portekiz-İngiliz ordusu Madrid'e girdi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","ispanyol-veraset","portekiz","ispanya"], yer_id:"Madrid",
-  d:"İspanya Veraset Savaşı'nda Lord Galway ile Portekiz komutanı Minas Markisi Dom João de Sousa 1706 seferinde Alcántara, Coria, Trujillo, Plasencia, Ciudad Rodrigo ve Avila'yı art arda aldı, 2 Temmuz 1706'da Madrid'i işgal etti. İspanyollar V. Felipe adına ayaklanınca müttefik ordu Ağustos 1706'da geri çekildi.",
-  kaynak:"Stephens, Portugal (1908), «The death of Pedro II» bölümü: «Lord Galway and Dom Joao de Sousa, Marquis das Minas, advanced into Spain, and after taking Alcantara, Coria, Truxillo, Placencia, Ciudad Rodrigo, and Avila in rapid succession, occupied Madrid on July 2, 1706 ... in August, 1706, the allied army fell back». https://www.gutenberg.org/cache/epub/45581/pg45581.txt",
-  ic_not:"Gün TEK KAYNAKTA (Stephens); ikinci kaynak okunmadı. Madrid işgali süresi kısa; sınır/sahiplik değişimi doğurmadığından s: dilimi gerektirmez. portekiz_c." },
 
 { taraflar: ["portekiz"], kimlik:"m-038914","toprak":false,  t:"1763-02-10", b:"Portekiz-İspanya barışı — Yedi Yıl Savaşları'nda İspanya'nın Portekiz saldırısı sona erdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["diplomasi","yedi-yil-savaslari","portekiz","ispanya"], yer_id:"Lizbon",

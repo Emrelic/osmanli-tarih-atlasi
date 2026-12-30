@@ -444,12 +444,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Maaşsız İspanyol askerleri 4 Kasım 1576'da Anvers'i yağmaladı (yaklaşık 7-8 bin ölü); olay dört gün sonra Gent Uzlaşması'na yol açan birliğin en güçlü nedeniydi.",
   kaynak:"Britannica «Spanish Fury»; Wikipedia «Spanish Fury» · ikincil" },
 
-{ kimlik:"m-012265", odak_yer:["'s-Hertogenbosch"],"toprak":true, yer_id:"'s-Hertogenbosch",  t:"1629-09-14", b:"'s-Hertogenbosch Frederik Hendrik'e teslim oldu", tur:"kusatma",
-  onem:3, dunya:2, kapsam:"dis", etiket:["kusatma","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","ispanya"], yer_id:"",
-  gun:"14 Eylül 1629",
-  d:"Orange Prensi Frederik Hendrik'in kuşatması 14 Eylül 1629'da 's-Hertogenbosch'un teslimiyle bitti; Kuzey Brabant Birleşik Eyaletler'in Genel Toprakları oldu.",
-  kaynak:"Britannica «Frederick Henry»; Wikipedia «Siege of 's-Hertogenbosch (1629)» · ikincil" },
 
 { kimlik:"m-013124","toprak":true,  t:"1706-05-23", b:"Ramillies Muharebesi — Marlborough Güney Hollanda'yı aldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
