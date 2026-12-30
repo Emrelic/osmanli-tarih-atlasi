@@ -2645,3 +2645,26 @@ TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alınt
 ## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
 
 TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: muharebenin ardından ikisi de hemen boşaltıldı; 24 Temmuz günü yalnız Setton'dadır (s. 299, not 39). Atlasta Patras 24 Temmuz 1687, İnebahtı ile Missolonghi Temmuz 1687 (ay düzeyi; DENETIM-DENIZ-3012). KAPANDI.
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: 24 Temmuz muharebesinin ardından ikisi de hemen boşaltıldı. Atlasta İnebahtı Patras'tan önce düşüyordu; ikisi de 24 Temmuz 1687 oldu. KAPANDI.
+
+## Ç-OSMANLI5-3012-1 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli5; Ç-OSMANLI3-3012-4'ün devamı)
+
+TDV iran: Kars ve Bayazıt vilâyetleri ele geçirildi · Keçeci (LSE tezi, 2016), s. 173-176 işgal edilen yerleri tek tek sayar, Kars yoktur · Azap 2020 ve 2022: Kars'ın işgalinden söz etmez. Birbirinden bağımsız iki akademik kaynak TDV'nin özet cümlesine karşıdır; Kars haritada ve m-014869'da Osmanlı kaldı. KAPANDI.
+
+## Ç-OSMANLI5-3012-2 — Bağdat 1821'de işgal edildi mi (30 Aralık 2026, gezi-osmanli5)
+
+TDV iran: Süleymaniye ve Bağdat işgal edildi · TDV bagdat: işgali anmaz · Keçeci, s. 180-182: şehzade Bağdat'a yürüdü, Dâvud Paşa'yla anlaşıp çekildi. Bağdat işgal edilmedi; m-014870 düzeltildi. Keçeci şehzadenin ölümünü 22 Kasım 1822 yazar, olay sırası 1821'i gösterir. KAPANDI.
+
+## Ç-OSMANLI5-3012-3 — Erciş'in Safevîlere geçişi: 1535 mi 1547 mi (30 Aralık 2026, gezi-osmanli5)
+
+Karataş 2025 (depodaki alıntı): Van 22 Eylül 1535 · TDV irakeyn-seferi: 1535'te Erciş kuşatması kaldırıldı · Kaya 2017: Erciş 1547'de Bayezid'le birlikte geçti. 1547 seçildi (yıl düzeyi). Kaya Van'ı da 1547'de sayar; Van için TDV ve Karataş geçerli kaldı. KAPANDI.
+
+## Ç-OSMANLI5-3012-4 — Doyran 1371-1395 Dejanović toprağı mıydı (30 Aralık 2026, gezi-osmanli5)
+
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili Dejanović'e bağlanmadı; Selanik zinciri de kaynaksız kaldığı için geri alındı. AÇIK.
+
+## Ç-OSMANLI5-3012-5 — Lipova 1695: 7 mi 8 Eylül mü (30 Aralık 2026, gezi-osmanli5)
+
+- TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
+- Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
+- Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
