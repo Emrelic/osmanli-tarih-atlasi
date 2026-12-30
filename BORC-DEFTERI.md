@@ -3061,3 +3061,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-TEYITAVR-5 (30.12): data/yerlesimler_avrupa.js’te yasak/teyitsiz atıflı kalan dönemler (Britanya, İrlanda 1603 ve öncesi, Fransa, Alçak Ülkeler, İberya, İsviçre, Almanya, İskandinavya) TARANMADI; öncelik sırası: paylaşılan günler (Bretanya 1532-08-13, Belçika 1814/1830, Provence 1481-12-11).
 - [ ] B-TEYITAVR-6 (30.12): 2. turda atıfı akademik kaynağa çevrilip günü yalnız yıl düzeyinde kalan uçlar (atlas günü korundu): 1814 Belçika girişi, 1697 Rijswijk 20.9, 1709 Tournai, 1632/1673 Maastricht, 1353 Bern, 1798/1813 Cenevre, 1309/1374/1462 Cebelitarık, 1485 Ronda, 1479 Pau. Balkan/Avusturya/Macaristan/Lehistan yerleşimleri bu dosyada değil (yalnız Görz, Tarvis, Trieste) ve taranmadı.
 - [ ] B-TEYITAVR-7 (30.12): Balkan/Orta Avrupa turu: 290 işaretli kayıt (631 dönem); 82 kayıtta 154 döneme kaynak yazıldı. Gün okunmayan uçlar: 28.7.1402, 13.2.1410, 30.12.1947, 29.11.1945, 1.6.1973, 15.9.1946, 18.9.1739, 1.2.1946. Kalan büyük gruplar taranmadı (Romanya 1877, Yunan/Ege Latin dönemi, Eflak 1330-1462, Prusya/Silezya, Varşova, Polonya, 1526 Habsburg).
+
+## B-TEYITAVR-8..10 (30.12.2026, teyit-avrupa-3012, 4. tur)
+
+- B-TEYITAVR-8: Egina (Aegina) atlas `venedik` 1281-1537; Treccani (Enciclopedia Italiana «Egina») Venedik hâkimiyetini 1451’de başlatır (öncesi Dalle Carceri, sonra Katalan Coapena). Düzeltme yeni dönem + madde + devlet kimliği kararı ister; yapılmadı.
+- B-TEYITAVR-9: Santorini atlas `naksa-dukaligi` 1281-1537; Treccani «Santorino»: 1336’ya dek Barozzi ailesi, sonra Naksos dükalığı. Aile dönemi ayrı gösterilecek mi karar gerekir.
+- B-TEYITAVR-10: Günü akademik metinden okunmayanlar: 1772-08-05, 1795-10-24, 1335-08-24, 1526-12-05, 1877-05-21, 1878-07-13, 1918-11-11, 1939-10-06, Eflak/Boğdan 1330/1359-1462/1456 ve Ege adalarının gün/yıl uçları (şehir adlı kaynak aranmalı). Antivari: Treccani Venedik başlangıcı 1442, atlas 1443.
