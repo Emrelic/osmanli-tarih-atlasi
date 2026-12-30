@@ -2061,3 +2061,6 @@ sehir_tarihce_onpr_r3a: 1482 "kurulus" (yalnız Britannica). Internet Encycloped
 
 ## Ç-VIKI-3012-11 (30.12.2026) — Hafâir anlaşması: 1910 ↔ 1909 sonu (m-028773) — AÇIK
 Atlas 1910 (yıl; yalnız Vikipedi: Ocak 1910 onaylı). Alamer, Nationalities Papers 2024 (doi:10.1017/nps.2024.57): Osmanlı elçisi Ekim 1909'da gönderildi, görüşme kaymakamlık anlaşmasıyla bitti. Marmara Üniv. açık erişim kaydı «Osmanlı belgelerine göre Asir bölgesinde Seyyid İdrisi isyanı» (yalnız özet okundu): ilk isyan 1909 sonlarında anlaşmayla bastırıldı. Onay tarihi (Ocak 1910) okunan akademik kaynakta yok; kayıt değiştirilmedi. Anne K. Bang 1996 okunmadı.
+
+## Ç-ISKODRA-3012 (30.12.2026) — İşkodra/Drivast, Osmanlı ilk dönemi: 1392/1393 – 1395/1396 — HAKEM SONUCU VAR
+Hrvatska enciklopedija «Skadar»: Balšić 1361-1392, Osmanlı 1392-1396, Venedik 1396. TDV iskodra (depodaki alıntı): Osmanlı 1393-1396. Premović, Radovi HAZU Zadar 60 (2018) s.109-110: Osmanlı 1393-1395, geri alış Eylül / Ekim 1395 başı, Venedik 14.04.1396. Hrv. enc. «Balšići»: teslim 1392, geri alış 1395. Malaj, Studime Historike 2024/2 (özet): 1393-1395. Karar: 1393-01-01 → 1395-09-01 Osmanlı; 1396 öncesi Osmanlı, 1360-96'nın tamamı değil. Başlangıç TDV = Premović; bitişte iki bağımsız akademik kaynak (Premović, Hrv. enc. Balšići) 1395.
