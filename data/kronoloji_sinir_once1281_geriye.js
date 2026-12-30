@@ -427,5 +427,5 @@ window.KRONOLOJI_SINIR_ONCE1281_GERIYE = [
   onem:5, dunya:2, kapsam:"dis", etiket:["son","askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Hille",
   d:"II. Hüseyin, Karakoyunlu Şah Muhammed b. Kara Yûsuf'un saldırısına mâruz kalınca Hille Kalesi'ne kaçtı. Uzun bir kuşatmadan sonra Karakoyunlular kaleyi ele geçirip Hüseyin'i öldürdüler (1431) ve Celâyirliler hânedanı son buldu. İlhanlı mirasının en uzun ömürlü ardılı, doksan bir yıl sonra Türkmen bir devletin eliyle kapanmıştır.",
-  kaynak:"celayirliler" }
+  kaynak:"celayirliler", ic_not:"TDV teyit 30.12.2026 (KASA okudu): celayirliler — 1431 (yıl)" }
 ];

@@ -6077,9 +6077,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
     "t": "1402-07-28"
    },
    {
-    "f": "1461-06-01",
-    "t": "1920-04-23"
-   }
+    "f": "1417-01-01",
+    "t": "1920-04-23",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"}
   ],
   "s": [
    {
@@ -6094,9 +6093,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
    },
    {
     "f": "1402-07-28",
-    "t": "1461-06-01",
-    "d": "candar"
-   },
+    "t": "1417-01-01",
+    "d": "candar",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"},
    {
     "f": "1920-04-23",
     "t": "1923-10-29",
@@ -6112,9 +6110,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
     "t": "1402-07-28"
    },
    {
-    "f": "1461-06-01",
-    "t": "1920-04-23"
-   }
+    "f": "1417-01-01",
+    "t": "1920-04-23",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"}
   ],
   "s": [
    {
@@ -6129,9 +6126,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
    },
    {
     "f": "1402-07-28",
-    "t": "1461-06-01",
-    "d": "candar"
-   },
+    "t": "1417-01-01",
+    "d": "candar",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"},
    {
     "f": "1920-04-23",
     "t": "1923-10-29",
@@ -6147,9 +6143,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
     "t": "1402-07-28"
    },
    {
-    "f": "1461-06-01",
-    "t": "1920-04-23"
-   }
+    "f": "1417-01-01",
+    "t": "1920-04-23",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"}
   ],
   "s": [
    {
@@ -6164,9 +6159,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
    },
    {
     "f": "1402-07-28",
-    "t": "1461-06-01",
-    "d": "candar"
-   },
+    "t": "1417-01-01",
+    "d": "candar",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"},
    {
     "f": "1920-04-23",
     "t": "1923-10-29",
@@ -6182,9 +6176,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
     "t": "1402-07-28"
    },
    {
-    "f": "1461-06-01",
-    "t": "1920-04-23"
-   }
+    "f": "1417-01-01",
+    "t": "1920-04-23",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"}
   ],
   "s": [
    {
@@ -6199,9 +6192,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
    },
    {
     "f": "1402-07-28",
-    "t": "1461-06-01",
-    "d": "candar"
-   },
+    "t": "1417-01-01",
+    "d": "candar",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"},
    {
     "f": "1920-04-23",
     "t": "1923-10-29",
@@ -6217,9 +6209,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
     "t": "1402-07-28"
    },
    {
-    "f": "1461-06-01",
-    "t": "1920-04-23"
-   }
+    "f": "1417-01-01",
+    "t": "1920-04-23",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"}
   ],
   "s": [
    {
@@ -6234,9 +6225,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
    },
    {
     "f": "1402-07-28",
-    "t": "1461-06-01",
-    "d": "candar"
-   },
+    "t": "1417-01-01",
+    "d": "candar",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"},
    {
     "f": "1920-04-23",
     "t": "1923-10-29",
@@ -6252,9 +6242,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
     "t": "1402-07-28"
    },
    {
-    "f": "1461-06-01",
-    "t": "1920-04-23"
-   }
+    "f": "1417-01-01",
+    "t": "1920-04-23",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"}
   ],
   "s": [
    {
@@ -6269,9 +6258,8 @@ window.YER_YAMA_TBMM_1920_0905 = [
    },
    {
     "f": "1402-07-28",
-    "t": "1461-06-01",
-    "d": "candar"
-   },
+    "t": "1417-01-01",
+    "d": "candar",kaynak:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ (tdv-uygula 30.12.2026): TDV «Bolu» (KASA okudu): Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050: Mehmed Çelebi Ilgaz Dağları'na kadarını kendi topraklarına kattı · M. Albayrak, SKAD 4/7 (2018) s.93-94: 1416-17 seferi ve beyliğin bölünmesi · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · geri alış daha erken olabilir · ABİ MERKEZ: Bolu"},
    {
     "f": "1920-04-23",
     "t": "1923-10-29",

@@ -3442,3 +3442,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BALKAN2-3012-3: eklenmeyen kalanlar: Ćuprija (Morava'nın iki yakası), Leş/Kruja/Mat ve güney kıyısı dışındaki yerlerde 1918-20 İtalyan işgali (yer günü okunmadı), Korçë 1916 günü için ikinci kaynak yok (Popescu Cairn 403, Augris OpenEdition bot doğrulaması; geçilmedi).
 - [ ] B-GEZI-BALKAN2-3012-4: şehir günü okunamayan uçlar beyanlı ay ya da üst sınır olarak yazıldı (Sırbistan'ın çoğu noktası: başlangıç 1915-11-01 / 11-26, bitiş 1918-11-01; Draç bitişi 1918-10; güney Arnavutluk İtalyan bitişi 1920-08-03 protokol günü; Niş kurtuluşu Falls 10 Ekim, gün metinde dolaylı). Şehir monografisi ya da Sırp resmî harp tarihiyle daraltılmalı.
 - [ ] B-GEZI-BALKAN2-3012-5: Florina ve Kesriye günleri yalnız belediye sitelerine dayanıyor (Jülyen 7/11 Kasım = 20/24 Kasım 1912); akademik ikinci kaynak okunmadı.
+
+## tdv-uygula-3012 (30.12.2026) — açık kalanlar
+
+- Kars, Ardahan, Arpaçay, Digor, Sarıkamış, Gümrü, Kliçatak, Küçükperveli, Sakkız, Merîvan, Hemedan, Sultâniye: 1340'ta Celâyirli görünüyor; 1340-1358 sahibi okunmadı (TDV «Kars»: 1336'dan sonra mahallî hânedanlar). Veri değişmedi.
+- Basra ve Zübeyr çevresi 1411-1416/1423 Celâyirli miydi (Delibalta 2026 s.33-36): Vâsıt dışındakiler ölçülmedi.
+- Bolu yöresinin kesin geri alınış yılı bulunamadı (1417 en geç uç, beyanlı).
+- Çeviri bekliyor: m-008294, m-008514, m-945201, m-010515.
+- denetle koşturulmadı (yasak); push kapısında ölçülecek. Koşudan sonra görünür.
+
