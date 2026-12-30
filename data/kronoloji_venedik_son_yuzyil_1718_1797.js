@@ -58,7 +58,7 @@ window.KRONOLOJI_VENEDIK_SON_YUZYIL_1718_1797 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, Enciclopedia Italiana «Veronesi, Pasque» (treccani.it/enciclopedia/pasque-veronesi_(Enciclopedia-Italiana)/) — «la sommossa scoppiata a Verona nel pomeriggio del 17 aprile 1797 (lunedì di Pasqua) contro i Francesi»; «la lotta si prolungò sino al 23» · Treccani, Storia di Venezia «La fine della repubblica aristocratica» — «la sera del 17 aprile fece divampare l'incendio»",
   ic_not:"İki Treccani eseri (Enc. It. ve Storia di Venezia) 17 Nisan'ı verir; ikisi aynı kurumun yayını olduğundan bağımsızlık tam değildir. Bitiş günü kaynaklar arasında 23 / 24 Nisan olarak oynar (Storia di Venezia '17-24 aprile'); madde yalnız başlangıcı kaydeder." },
 
-{ kimlik:"m-038946", t:"1797-04-18", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg","venedik"], b:"Leoben ön barışı imzalandı (Fransa–Avusturya) — Venedik'in feda edilmesinin zemini", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
+{ kimlik:"m-038946", t:"1797-04-18", odak_yer: ["Graz"], devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg","venedik"], b:"Leoben ön barışı imzalandı (Fransa–Avusturya) — Venedik'in feda edilmesinin zemini", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"],
   d:"Bonaparte ile Avusturya 18 Nisan 1797'de Leoben yakınındaki Eckenwald şatosunda ön barışı imzaladı; Venedik toprakları sonradan Campo Formio'da Avusturya'ya tazminat olarak verilecekti.",
   kaynak:"AÇILDI/OKUNDU: napoleon.org (Fondation Napoléon), «Le traité de Campoformio, 17 octobre 1797» — «les préliminaires ... signés au château d'Eckenwal, près de Leoben en Styrie, le 18 avril 1797» · Treccani, Storia di Venezia «La fine della repubblica aristocratica» — «il 18 aprile, furono sottoscritti i preliminari di pace»",
@@ -70,7 +70,7 @@ window.KRONOLOJI_VENEDIK_SON_YUZYIL_1718_1797 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, Storia di Venezia «La fine della repubblica aristocratica» (c. Piero Del Negro; treccani.it/enciclopedia/la-fine-della-repubblica-aristocratica_(Storia-di-Venezia)/) — «Il 29 aprile le truppe francesi raggiunsero i bordi della laguna»",
   ic_not:"Tek kaynak. Yazar adı sayfadan okunmadığı için bölüm başlığıyla verildi." },
 
-{ kimlik:"m-038948","toprak":false,  t:"1797-05-01", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","venedik"], b:"Bonaparte Palmanova'dan Venedik'e savaş ilan etti (manifesto, 14 suçlama)", tur:"kriz", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-038948","toprak":false,  t:"1797-05-01", odak_yer: ["Udine"], devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","venedik"], b:"Bonaparte Palmanova'dan Venedik'e savaş ilan etti (manifesto, 14 suçlama)", tur:"kriz", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","kriz","konu-askeri","konu-diplomasi"],
   d:"Bonaparte 1 Mayıs 1797'de (12 floréal) Palmanova'da yayımladığı manifestoda, sonuncusu Laugier'nin 'katli' olan on dört suçlamayı sıralayıp Venedik'e savaş ilan etti; karar askerî sonuç doğurmadı.",
   kaynak:"AÇILDI/OKUNDU: Treccani, Storia di Venezia «La fine della repubblica aristocratica» — «Il 30 aprile informò i deputati, che lo avevano seguito a Palmanova ... Il giorno seguente il comandante dell'Armée d'Italie, dopo aver elencato quattordici capi d'accusa contro la Serenissima, ultimo dei quali l'«assassinio» di Laugier, le dichiarò guerra»; not 185: manifesto «datato Palma Nova 12 fiorile - 1° maggio»",

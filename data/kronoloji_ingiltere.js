@@ -896,7 +896,7 @@ window.KRONOLOJI_INGILTERE = [
   d:"Amiral Nelson komutasındaki İngiliz filosu, Napolyon'un Mısır Seferi'ni destekleyen Fransız donanmasını Ebûkīr Körfezi'nde neredeyse tamamen imha etti. Zafer, Napolyon'un ordusunu Mısır'da tecrit ederek Doğu Akdeniz'deki Fransız stratejik planlarını çökertti.",
   kaynak:"A Dictionary of World History (OUP), «Nile, Battle of the (1 August 1798)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-2621 — «Nile, Battle of the (1 August 1798) A naval battle fought at Aboukir Bay» ; el-kitabi" },
 
-{ kimlik:"m-014365","toprak":false,  t:"1799-01-05", antlasma_id:"ingiliz-ittifaki-1799", b:"Napolyon'un Mısır Seferi'ne karşı Osmanlı ile ittifak kuruldu", tur:"ittifak",
+{ kimlik:"m-014365","odak_yer":["İstanbul"],"toprak":false,  t:"1799-01-05", antlasma_id:"ingiliz-ittifaki-1799", b:"Napolyon'un Mısır Seferi'ne karşı Osmanlı ile ittifak kuruldu", tur:"ittifak",
   onem:4, dunya:3, kapsam:"dis", etiket:["ittifak","askeri","buyuk-britanya","konu-askeri","konu-diplomasi"],
   yer_id:"İstanbul",
   gun:"28 Receb 1213 / 5 Ocak 1799",
