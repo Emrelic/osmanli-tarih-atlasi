@@ -475,7 +475,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Avusturya Veraset Savaşı sırasında şehri işgal eden Avusturya kuvvetlerine karşı, Balilla lakaplı bir çocuğun attığı taşla başladığı söylenen halk ayaklanması, işgalcileri birkaç gün içinde kovdu — Cenova yurtseverlik anlatısının en çok tekrarlanan efsanesidir.",
   kaynak:"Treccani, Enciclopedia Italiana on line, balilla, https://www.treccani.it/enciclopedia/balilla/ — okunan: 5 dicembre 1746" },
 
-{ kimlik:"m-013795","toprak":true,  devlet:"cenova", t:"1768-05-15", b:"Korsika'nın Fransa'ya satılması", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013795","toprak":true,  devlet:"cenova", t:"1768-05-15", b:"Korsika'nın Fransa'ya satılması", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Bastia (Korsika)",
   etiket:["ceneviz","toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],
   d:"Korsikalı isyancılara (Pasquale Paoli önderliğinde) karşı adayı bir türlü tam denetim altına alamayan Cenova, Versailles Antlaşması'yla adanın egemenlik haklarını Fransa'ya devretti. Bir yıl sonra adada doğacak Napolyon Bonapart, bu yüzden Fransız vatandaşı olarak dünyaya gelecekti.",
   kaynak:"Treccani, Enciclopedia Italiana on line, corsica, https://www.treccani.it/enciclopedia/corsica/ — okunan: 1768 Versailles antlaşması [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_kon:[48.804,2.121] },
