@@ -13596,7 +13596,32 @@ function _kaySurukleBitti() {
     try { koridorGuncelle(suanki); } catch (e) { }
   } else if (_kayBorcu) { _kayBorcu = false; _kirpmaBorcu = true; }
 }
+// HIZ-3012: çubuğa TIKLAMA sürükleme değildir ⇒ basılıp kımıldatılmadan bırakılan değer `change`te
+// tek atlama olarak çizilir (atlama kapısından geçer). 4 px oynatınca ya da 250 ms basılı tutunca
+// sürüklemeye döner ve eski akış sürer.
+var _kayTik = null;              // { x, saat, bekleyen }
+function _kaySurukle() {
+  kaydirici.dispatchEvent(new Event("input", { bubbles: true }));
+}
+function _kayTikBirak() {
+  if (!_kayTik) return;
+  var bekleyen = _kayTik.bekleyen;
+  clearTimeout(_kayTik.saat);
+  _kayTik = null;
+  if (bekleyen) _kaySurukle();
+}
+kaydirici.addEventListener("pointerdown", function (e) {
+  if (e.button) return;
+  _kayTik = { x: e.clientX, saat: setTimeout(_kayTikBirak, 250), bekleyen: false };
+});
+kaydirici.addEventListener("pointermove", function (e) {
+  if (_kayTik && Math.abs(e.clientX - _kayTik.x) > 4) _kayTikBirak();
+});
+["pointerup", "pointercancel"].forEach(function (ad) {
+  kaydirici.addEventListener(ad, function () { setTimeout(_kayTikBirak, 0); });   // `change` önce koşar
+});
 kaydirici.addEventListener("input", function () {
+  if (_kayTik) { _kayTik.bekleyen = true; return; }
   _kaySurukleniyor = true;
   clearTimeout(_kaySessiz);
   _kaySessiz = setTimeout(_kaySurukleBitti, 300);   // bırakmadan duraklayınca da öder
@@ -13607,6 +13632,11 @@ kaydirici.addEventListener("input", function () {
   });
 });
 kaydirici.addEventListener("change", function () {   // fare bırakıldı: son değer + borç
+  if (_kayTik) {                                     // tıklama
+    clearTimeout(_kayTik.saat); _kayTik = null;
+    tarihAyarla(konumGun(parseFloat(kaydirici.value)));
+    return;
+  }
   if (_kayBekleyen) { cancelAnimationFrame(_kayBekleyen); _kayBekleyen = 0; tarihAyarla(konumGun(parseFloat(kaydirici.value))); }
   _kaySurukleBitti();
 });
