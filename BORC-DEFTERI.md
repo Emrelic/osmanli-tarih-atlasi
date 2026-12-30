@@ -3485,8 +3485,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## B-ABI3-OSMANLI-3012 — abi merkez üçüncü partiden kalanlar (30.12.2026, dal abi-osmanli3-3012; ayrıntı denetim/ABI-OSMANLI3-3012.md)
 - 352 dilimde bağ kaynağı bulunamadı (beyanlı). Tezler ve basılı tahrir neşirlerinin çoğu taranmadı.
-- Kaynağın başka merkez gösterdiği yerler, `m:` değişmedi: Versec ve Facset (Temeşvar), Világos (Lipova), Altınköprü (Erbil), Yeğegnadzor (Nahçıvan), Meğri (Kapan), Kırkağaç (Saruhan), Eleusis (Atina), Kladovo, Negotin, Milanovac, Majdanpek (Krajina/Negotin).
-- Mora, sahibi kaynakla çelişen dilimler (Miller 1908): Arkadia (Kyparissia) 1281-1460 büyük bölümünde Akhaia baronluğu, 14. yy sonunda Asan Zaccaria'nın (s. 343); Damala 1281-1349 De la Roche, sonra Zaccaria baronluğu. Atlas Bizans ve Mora Despotluğu yazıyor. Bitiş günleri aranmadı.
+- Kaynağın başka merkez gösterdiği yerler düzeltildi (Versec, Facset, Világos, Altınköprü, Yeğegnadzor, Meğri, Goris, Kapan, Kırkağaç, Eleusis, Krajina'nın dört yeri, Küçük Kaynarca'ya bağlı altı köy). Kalan: Goris'in Kapan livasındaki adı (yalnız Zengezur nahiyesi geçer); Osmanlı'nın Kapan'dan çıkış günü (Ç-KAPAN-1724-3012); Versec'in 1716 günü.
+- Arkadia ve Damala düzeltildi (Ahaya baronlukları). Kalan: Damala'nın Ahaya'dan çıktığı yıl ve kime geçtiği (1391 en geç sınır, beyanlı); Methana, Kranidi, Ermiyoni ve Hidra'nın 1281-1349 Bizans dilimleri sınanmadı. Kulluk (Salamis) hâlâ tek dilimdir, Eleusis gibi Atina'nın 1311-1402 değişimlerini izlemeli.
 - Argos: Osmanlı'nın 1463 güzünde geri alış günü bulunamadı. Ermiyoni: 1479 sınır komisyonunun ve Kastri'nin 1537'de düştüğü gün bulunamadı. Kranidi ve Hidra'nın 1479-1537 sahibi aranmalı. Kastri'nin (Ermiyoni) 1460-1479 sahibi okunan metinlerde yok; komşu Thermisi Venedik'teydi (Miller s. 451).
 - Blagay 1281: Mostar daha kurulmamıştı; merkez Blagay'ın kendisi, sahip Hum (Zahumlu) olarak incelenmeli (Jireček 1911).
 - Lori 1578-08-24: Tiflis'in günü; Lori kalesi 1583-84'te yapıldı (Özçelik, FSMIAD 18, 2021, s. 161).
@@ -3495,4 +3495,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Vranje ve Leskofça'nın 1941-1944 Bulgar işgali incelenmedi.
 - Belgrad Şehir Arşivi sayfası (Nediç, 29.08.1941) 404 verdi; gün teyitsiz kaldı.
 - m-018132'nin `ic_not_d`si "GÜN BULUNAMADI" diyor; Craiova imza günü artık iki kaynaklı (Basciani 2009 s. 161, Salkov 2023/4 s. 73). Not güncellenmedi.
-- Çeviri: m-954001, m-954002, m-954003 yeni; m-011058 yer alanı değişti.
+- Çeviri: m-954001 ile m-954008 arası yeni; m-011058 yer alanı değişti.
+- Güney Dobruca sınırındaki 16 köyün (Tutrakan, Rusçuk, Şumnu, Kaynarca çevresi) köy adıyla idarî bağı bulunamadı. Okunmadı: S. Draganova, Tuna Vilayeti'nin Köy Nüfusu (TTK 2006); T. Acaroğlu, Bulgaristan'da Türkçe Yer Adları Kılavuzu (2006). Eski ad eşlemeleri GeoNames'tendir, akademik teyidi yok.
+- Şam çevresinin (Kuneytra, Fîk, Mecdel Şems, Süveyde, Der'â) 1923-1946 manda dönemi idarî bağı için okunabilir akademik kaynak bulunamadı. Süveyde 1921'den sonra ayrı Cebel Dürzî devletindeydi; atlas bunu ayırmıyor.
+- Gavar ve Vardenis'in Revan bağı: YÖK Açık Bilim tezi (535823, Osmanlı hâkimiyetinde Revan) sunucu adı çözülemediği için okunmadı; Marmara tezi (Revan 1724-1746) bağlantısı düştü.
+- Ahicuk'un 1358-1360 Arran idaresi Çobanlı künyesiyle gösterildi (künye 1360'a uzatıldı); ayrı künye istenirse Emre karar verir.
