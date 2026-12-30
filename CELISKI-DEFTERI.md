@@ -2111,3 +2111,24 @@ HAKEM (Ç-3012 turu, dal celiski-osmanli-3012): iki ayrı olay. 1146/1733 Bağda
 
 ## Ç-YIL-3012 (30.12.2026) — TDV alıntısı ile ikinci kaynağın yılı — AÇIK
 Kütahya fethi: TDV kutahya «1080 yılına doğru» / Kolay 2022: 1075-1078. Behisni: TDV besni 1084 / Alican 2014: 477/1085. Cizre: TDV cizre 1108 / İbn Şeddâd (çev. Güneş): 501/1107. İzmit: TDV izmit MÖ 75 / Treccani «Bitinia»: MÖ 74. Her biri tek karşı kaynak: TDV günü kaldı, etiketler KISMEN.
+
+## Ç-VIKI2-3012-1 (30.12.2026) — Bocskai'nin Erdel prensliğine seçilmesi (m-038766) — Ç-K6-T2I-6 ile tek karşılaştırma, KAPANDI: 21 Şubat 1605
+Ç-K6-T2I-6 hakemi 20 Nisan 1605 (Szerencs) demişti. Yeni kaynaklar: Belvedere Meridionale 24/3 (2012) 6-16 ve History of Transylvania (MEK 03407/119): Erdel prensi seçimi 21 Şubat 1605 (Nyárádszereda); 20 Nisan Szerencs ilanı MACARİSTAN prensliğidir. Madde 21 Şubat'a taşındı. K6 kartı (ekokuma_macaristan) değiştirilmedi.
+
+## Ç-VIKI2-3012-2 (30.12.2026) — Báthory Gábor'un seçilmesi (m-038768) — KAPANDI: 7 Mart 1608
+EB1911: 11 Kasım 1608. Erdélyi Országgyűlési Emlékek VI ve Erdély története: 7 Mart 1608. Madde taşındı.
+
+## Ç-VIKI2-3012-3 (30.12.2026) — Kraliçe Elisabeth'in ölümü (m-038602) — KAPANDI: 19 Aralık 1442
+EB1911: 13 Aralık 1443. NDB 4 ve ADB 6 «Elisabeth»: 19 Aralık 1442. Madde taşındı.
+
+## Ç-VIKI2-3012-4 (30.12.2026) — Linz Barışı (m-038802) — AÇIK
+EB1911: 16.09.1645. Hengerer, Ferdinand III. (2012): «Linzer Vertrag vom 16. November 1645». FriVer+ pa000299-1974: 16.12.1645 ön güvence belgesinin onayı (noktalar Ağustos). Gün değiştirilmedi.
+
+## Ç-VIKI2-3012-5 (30.12.2026) — II. Rákóczi Ferenc'in Erdel prensi seçilmesi (m-038872) — AÇIK
+Köpeczi (2007): 6 Temmuz 1704. History of Transylvania (MEK 03407/254): diyet 7 Temmuz'da açıldı (seçim günü vermiyor). Keresztény Magvető 2004/3 (epa 02190/00199): diyet 7-12 Temmuz. Gün değiştirilmedi. Ayrıca madde «Macar sınıfları» der; seçen Erdel zümreleridir.
+
+## Ç-VIKI2-3012-6 (30.12.2026) — Kandiye kuşatmasının başlangıcı (m-025710) — AÇIK
+DBI «Villa, Ghiron Francesco»: kuşatma 1648-69. Treccani Dizionario di Storia «Candia, guerra di»: 1649'dan. Yıl değiştirilmedi.
+
+## Ç-VIKI2-3012-7 (30.12.2026) — Lekë Dukagjini'nin 1468 sonrası rolü (m-024679) — AÇIK
+Atlas/Vikipedi: direnişin önderliğini üstlendi. Enciclopedia Italiana «Lek, Ducagin»: İskender Bey'in ölümünden (1467 der) sonra Venedik'e tâbi oldu; önderlikten söz etmez. Metin değiştirilmedi.
