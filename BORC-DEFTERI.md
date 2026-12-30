@@ -3103,3 +3103,10 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] -5: Bizans: 1308 Aydınoğulları İzmir maddesi, veride İzmir 1329'a kadar Bizans. 1349 «Duşan Epir'in kalanını aldı» maddesi, veride Yanya Bizans. Ölçüldü, kaynakla sınanmadı.
 - [ ] -6: Sırbistan'ın Osmanlı tâbiliği 1389-1402: 1389-06-15 maddesi «Sırp Krallığı Osmanlı tâbiiyetine girdi» diyor, veride `sirbistan-nemanjic` yerleşimlerinde `v:` yok (harita bağımsız). Büyük veri değişikliği, kaynak okunmadı.
 - [ ] -7: Kurşunlu ve Prokuplje veride 1433'ten beri kesintisiz Osmanlı; 1444 Segedin iadesinde Niş/Alacahisar geri verilirken bu ikisi verilmiyor (1448 haritasında despotluk içinde kırmızı leke). Kaynakla sınanmadı.
+
+### B-GEZI-BALKAN-3012 ikinci tur (30.12.2026)
+- Çözüldü: -4 (Floci işgali), -6 (Sırbistan tâbiliği 1390-1402, Ivanović 2019; `tabi:` künyeye yazılmadı, Podgorica/Debre/Kumanova/Vranje dışarıda). -5: İzmir çelişki değil (m-007960 gövdesi "Müslüman kesim" diyor; liman 1329, DergiPark 406387); Yanya düzeltildi (Miller).
+- [ ] -1: Eflak tâbiliği 1396/1417/1462: akademik tam metin okunmadı (arama yalnız Vikipedi verdi). `denetim/EFLAK-BOGDAN-DENETIM-1113.md` E3 zaten «Emre kararı» bekliyor.
+- [ ] -2: Brâncoveanu idam günü: arandı, bulunamadı (CEEOL özet, Căprioară-Bejan ve Dinu makalelerinde gün yok; Cepraga 403). Sıralama düzeltilmedi.
+- [ ] -3: Küçük Kaynarca: takvim farkı değil (10 Temmuz J = 21 Temmuz G). Davison, Slavic Review 35/3 (1976) ilk sayfa: 21 Temmuz; ikinci bağımsız akademik tam metin okunmadı ⇒ TDV 26 Temmuz kaldı.
+- [ ] -7: Kurşunlu/Prokuplje 1444: arandı, bulunamadı.

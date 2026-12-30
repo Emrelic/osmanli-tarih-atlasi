@@ -1843,3 +1843,6 @@ TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapı
 
 ## Ç-ISFAHAN-1722-B — tek karar (gezi-iran2, 30.12.2026)
 İsfahan'ın Mahmud'a geçişi: TDV safeviler 10 Kasım (30 Muharrem 1135; m-013339) · CHI 7 25 Ekim (takvim belirsiz; okundu, 16.12) · Iranica 21/23/25 Ekim (403, okunmadı). KARAR: 16.12 hakem kararı geçerli, **1722-11-10** (TDV'ye karşı okunmuş ikinci bağımsız akademik kaynak yok). gezi-c-3012'deki `1722-10-25` galzay başlangıcı birleştirmede 1722-11-10'a çekilmeli; ikinci kaynak okunursa yeniden açılır.
+
+## Ç-KAYNARCA-1774 (gezi-balkan, 30.12.2026) — açık
+Küçük Kaynarca'nın imza günü: TDV `kucuk-kaynarca-antlasmasi` 26 Temmuz 1774 (m-013892) · Davison, Slavic Review 35/3 (1976), s. 463: 21 Temmuz (yalnız alıntı cümlesi okundu; atlasta m-013887, m-013890). Jülyen/Gregoryen farkı değil (10 J = 21 G). İkinci bağımsız akademik tam metin okunmadı; TDV günü kaldı.
