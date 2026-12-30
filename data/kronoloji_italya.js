@@ -755,7 +755,7 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-015831","toprak":false,  devlet:"italya", t:"1865-02-03", b:"Floransa'nın İtalya Krallığı'nın geçici başkenti olması", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","idari","konu-idari"],
-  d:"Napolyon III'ün Roma'daki Fransız garnizonunu koruma şartıyla imzalattığı Eylül Sözleşmesi uyarınca, yeni İtalya Krallığı'nın başkenti Torino'dan Floransa'ya taşındı; Floransa 1871'de Roma'nın alınmasına kadar altı yıl boyunca ülkenin başkenti oldu.",
+  d:"Napolyon III'ün Roma'daki Fransız garnizonunu koruma şartıyla imzalattığı Eylül Sözleşmesi uyarınca, yeni İtalya Krallığı'nın başkenti Torino'dan Floransa'ya taşındı; Floransa, 1870'te Roma'nın alınmasının ardından 1871'de başkent oraya taşınana kadar ülkenin başkenti oldu.",
   kaynak:"Enciclopedia Italiana, \"Parlamento\" https://www.treccani.it/enciclopedia/parlamento_(Enciclopedia-Italiana)/ ; Treccani \"Firenze\" https://www.treccani.it/enciclopedia/firenze/ ; DBI \"Poggi, Giuseppe\" https://www.treccani.it/enciclopedia/giuseppe-poggi_(Dizionario-Biografico)/ — okunan: 1865 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · 30.12.2026: kaynakta gösterilen Treccani/akademik sayfalar (Parlamento, Firenze, DBI Poggi) arandı, gün bulunamadı" },
 
 // ══════════════════════════════════════════════════════════════════
