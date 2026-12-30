@@ -8383,14 +8383,14 @@ window.DEVLETLER = [
   ]
 },
 { id:"dashun", ad:"Dashun (Li Zicheng)", tur:"isyan", bolge:"dogu-asya",
-  f:"1644-01-01", t:"1647-01-01", baskent:"Xi'an → Pekin (kısa süreli)",
+  f:"1644-01-01", t:"1645-07-26", baskent:"Xi'an → Pekin (kısa süreli)",
   ozet:"Köylü isyancısı Li Zicheng'in Ming'i devirip kurduğu, Pekin'i kısa süreliğine ele geçiren ama Qing-Wu Sangui ittifakına yenilen kısa ömürlü hanedan. İSYAN/KISA ÖMÜRLÜ DEVLET kimliğidir. TDV'de ayrı maddesi yok; tarihler standart akademik kaynağa göredir.",
-  kaynak:"bulunamadı — arandı, yok (canonik \"li-zicheng-dashun\" boş, \"cin--ulke\" genel maddesi 1644 Ming yıkılışını anıyor ama Li Zicheng/Dashun'u içermiyor); dayanak: standart akademik kaynak",
+  kaynak:"BİTİŞ: Qing shi gao, juan 4 (Shunzhi 2, artık 6. ay): «甲申，阿濟格敗李自成於鄧州，窮追至九江… 自成竄九宮山，自縊死，賊黨悉平» (zh.wikisource, 30.12.2026 okundu). Artık 6. ay 4. gün = 26 Temmuz 1645 Gregoryen, raporun yıllığa yazıldığı gün; Ming shi, juan 309 ölümü aynı yılın 9. ayına koyar (yıl iki kaynakta 1645) · SUPHELI3-3012 · BAŞLANGIÇ: bulunamadı — arandı, yok (canonik \"li-zicheng-dashun\" boş, \"cin--ulke\" genel maddesi 1644 Ming yıkılışını anıyor ama Li Zicheng/Dashun'u içermiyor); dayanak: standart akademik kaynak",
   kronoloji:[
     { kimlik:"m-025675", odak_yer:["Xi'an"], t:"1644-01-01", tur:"kurulus", b:"Li Zicheng, Xi'an'da Dashun hanedanını ilan etti" },
     { kimlik:"m-025678", odak_yer:["Pekin"], t:"1644-04-25", tur:"toprak-kazanc", b:"Pekin'i ele geçirdi, Ming hanedanı sona erdi" },
-    { kimlik:"m-025684", odak_yer:["Pekin"], t:"1645-01-01", tur:"savas", b:"Wu Sangui-Qing ittifakına yenilip Pekin'i terk etti" },
-    { kimlik:"m-025701", odak_yer:["Xi'an"], t:"1647-01-01", tur:"son", b:"Li Zicheng öldü, hareket dağıldı" }
+    {"kimlik":"m-025684","odak_yer":["Pekin (Hanbalık)"],"t":"1644-06-02","tur":"savas","b":"Wu Sangui-Qing ittifakına yenilip Pekin’i terk etti","kaynak":"Qing shi gao, juan 4 (Shunzhi 1, 4. ay): «乙酉，自成棄燕京西走» (zh.wikisource, 30.12.2026 okundu)","ic_not":"4. ay 28. gün (乙酉) = 2 Haziran 1644 Gregoryen · SUPHELI3-3012"},
+    {"kimlik":"m-025701","odak_yer":["Wuchang (Wuhan)"],"t":"1645-07-26","tur":"son","b":"Li Zicheng Jiugong Dağı’nda öldü, hareket dağıldı","kaynak":"Qing shi gao, juan 4 (Shunzhi 2, artık 6. ay): «甲申，阿濟格敗李自成於鄧州，窮追至九江… 自成竄九宮山，自縊死，賊黨悉平» (zh.wikisource, 30.12.2026 okundu) · Ming shi, juan 309: «竄於九宮山。秋九月…自縊死»","ic_not":"Gün raporun yıllığa yazıldığı gündür (artık 6. ay 4. gün); Ming shi 9. ay der. Jiugong Dağı atlasta yoktur, odak bölgenin merkezi Wuchang’dır · SUPHELI3-3012"}
   ]
 },
 { id:"yadava", ad:"Yadava Hanedanı (Devagiri)", tur:"hanedanlik", bolge:"guney-asya",
@@ -19322,9 +19322,9 @@ window.DEVLETLER = [
     { kimlik:"m-029550", odak_yer:["Pekin (Hanbalık)"], t:"1937-07-29", tur:"isyan", b:"Tongzhou isyanı: Doğu Hebei Ordusu Japonlara karşı ayaklandı, sonra bastırıldı.", kaynak:"https://en.wikipedia.org/wiki/Tongzhou_mutiny (ikincil)" },
     { kimlik:"m-029557", odak_yer:["Pekin"], t:"1938-02-01", tur:"birlesme", b:"Hükûmet feshedilip Pekin'deki Geçici Hükûmete (Wang Kemin) katıldı.", kaynak:"https://en.wikipedia.org/wiki/East_Hebei_Autonomous_Government (ikincil)" }
   ] },
-{ id:"daxi-zhang", ad:"Daxi (Zhang Xianzhong, Xi Hanedanı)", tur:"isyanci-devlet", bolge:"dogu-asya", f:"1644-09-09", t:"1647-01-02", baskent:"Chengdu (Xijing)", ozet:"Zhang Xianzhong 1644'te Chengdu'yu alıp Xijing adını verdi, kendini Büyük Batı (Xi) Kralı ilân etti; Qing kuvvetlerince Xichong'da öldürülünce (2 Ocak 1647) devlet çöktü.", kaynak:"Britannica, Zhang Xianzhong (ölüm 2 Ocak 1647); Wikipedia Zhang Xianzhong (Chengdu 9 Eylül 1644); Parsons, Peasant Rebellions of the Late Ming", kronoloji:[
-    { kimlik:"m-025681", odak_yer:["Çengdu"], t:"1644-09-09", tur:"toprak-kazanc", b:"Zhang Xianzhong Chengdu'yu aldı ve adını Xijing koydu.", kaynak:"https://en.wikipedia.org/wiki/Zhang_Xianzhong (ikincil)" },
-    { kimlik:"m-025683", odak_yer:["Çongqing"], t:"1645-01-01", tur:"toprak-kayip", b:"Ming sadıkları baharda Chongqing'i Zhang Xianzhong'dan geri aldı.", kaynak:"Parsons, The Culmination of a Chinese Peasant Rebellion: Chang Hsien-chung in Szechuan, Journal of Asian Studies 1957; https://en.wikipedia.org/wiki/Zhang_Xianzhong" },
+{ id:"daxi-zhang", ad:"Daxi (Zhang Xianzhong, Xi Hanedanı)", tur:"isyanci-devlet", bolge:"dogu-asya", f:"1644-07-23", t:"1647-01-02", baskent:"Chengdu (Xijing)", ozet:"Zhang Xianzhong 1644'te Chengdu'yu alıp Xijing adını verdi, kendini Büyük Batı (Xi) Kralı ilân etti; Qing kuvvetlerince Xichong'da öldürülünce (2 Ocak 1647) devlet çöktü.", kaynak:"Ming shi, juan 309 (Zhang Xianzhong) (zh.wikisource, 30.12.2026 okundu); Peng Zunsi, Shubi (蜀碧) (zh.wikisource, 30.12.2026 okundu); Qing shi gao, juan 4 (Shunzhi 3, 11. ay 己巳: Zhang öldürüldü) (zh.wikisource, 30.12.2026 okundu). Başlangıç Chongqing’in alınışıdır (23 Temmuz 1644); tahta çıkış 4 Aralık 1644 · SUPHELI3-3012; Parsons, Peasant Rebellions of the Late Ming", kronoloji:[
+    {"kimlik":"m-025681","odak_yer":["Çengdu (Chengdu)"],"t":"1644-09-09","tur":"toprak-kazanc","b":"Zhang Xianzhong Chengdu’yu aldı.","kaynak":"Peng Zunsi, Shubi (蜀碧) (zh.wikisource, 30.12.2026 okundu): «秋八月初九日，賊攻成都，陷之»"},
+    {"kimlik":"m-025683","odak_yer":["Çongqing (Chongqing)"],"t":"1645-03-28","tur":"toprak-kayip","b":"Ming komutanları baharda Chongqing’i Zhang Xianzhong’dan geri aldı.","kaynak":"Peng Zunsi, Shubi (蜀碧) (zh.wikisource, 30.12.2026 okundu): 1645, 3. ay «方破賊於重慶» (gün yok)","kesinlik":"ay"},
     { kimlik:"m-025685", odak_yer:["Çengdu"], t:"1645-01-01", kesinlik:"yil", tur:"siyaset", b:"Zhang Xianzhong Kasım 1645'te şüpheli direnişçilerin öldürülmesini emretti; Sichuan'daki Cizvitlerin çoğu öldürüldü.", kaynak:"Gabriel de Magalhaes anlatısı, aktaran Parsons 1957; Dai Yingcong, The Sichuan Frontier and Tibet (2009); https://en.wikipedia.org/wiki/Zhang_Xianzhong" },
     { kimlik:"m-025693", odak_yer:["Çengdu"], t:"1646-01-01", tur:"savas", b:"Hooge komutasındaki Qing ordusu Sichuan'a ilerledi.", kaynak:"Parsons 1957; Swope 2018; https://en.wikipedia.org/wiki/Zhang_Xianzhong" },
     { kimlik:"m-025694", odak_yer:["Çengdu"], t:"1646-01-01", kesinlik:"yil", tur:"toprak-kayip", b:"Zhang Xianzhong Chengdu'da katliamlar emredip Ekim 1646'da Sichuan'ı terk ederek Shaanxi yönüne yürüdü.", kaynak:"Parsons 1957; Dai 2009; https://en.wikipedia.org/wiki/Zhang_Xianzhong" },
