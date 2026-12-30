@@ -2212,3 +2212,7 @@ M. Can, TÜBA ch05: 25 Ekim (ilk subaylar), 29 Ekim (süvari), 1 Kasım (resmî 
 ## Ç-KILIS-1921 — Kilis’ten Fransız çekilişi (30.12.2026, KASA3-3012)
 
 M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turda okunmadı): 23 Aralık. İkinci bağımsız okunmuş kaynak yok; atlas günü KALDI (AÇIK).
+
+## Ç-IKARYA-1912 — Yunanistan’ın İkarya’yı ele geçirdiği gün (30.12.2026, KASA3-3012)
+
+Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle sıralaması belirsiz). Atlas 17.11.1912 (Nikarya’yı açıkça tarihleyen kaynak). AÇIK.

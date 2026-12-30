@@ -3598,3 +3598,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Biga — OKUNDU, isg: yazılmadı: ch05 Temmuz 1920 çekilmesini ve 1921 başında İngiliz/Yunan işgal kumandanlarını anar; işgal ve kurtuluş günü BULUNAMADI.
 - Lapseki — başlangıç (Temmuz 1920, gün yok) ve bitiş BULUNAMADI (TÜBA c.10 ch04).
 - OKUNMADI: TÜBA 65-8 ch09 ve sonrası (indirme 302 verdi, bırakıldı); DergiPark’ta Biga, Lapseki, Gebze, Karamürsel monografileri ARANMADI; TDV’ye istek yapılmadı.
+
+## KASA3-3012 (30.12.2026)
+
+- EMRE KARARI: İstanbul 1920-04-23’ten haritada «TBMM» renginde (bütün kayıtlarda d: o gün bitiyor). Atlas geneli model; değiştirilmedi.
+- Açık gezi bulguları ve eksik kaynaklar: `denetim/KASA3-3012.md`.
+- Çeviri borcu: m-017283, m-017455, m-017642 metni değişti; m-943410..413 yeni (7 dil, koşturulmadı).
