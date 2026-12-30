@@ -83,3 +83,14 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 - ÇELİŞKİ (dokunulmadı): Podgorica Meclisi günü atlas 26.11.1918, Treccani (Enciclopedia Italiana) 12.11.1918 (Jülyen/Gregoryen farkı olabilir; ikinci kaynak okunmadı).
 - 1916-1918 Avusturya-Macaristan işgali yalnız Cetinje'de isg; Podgorica, Bar ve ötekilerde yok, 1916-01-11/13 karelerinde Karadağ işgalsiz görünüyor. Gün kaynaktan okunup isg eklenmeli.
 - 1877-09-01 "Nikşiç, Podgorica, Bar alındı": savaş işgali haritada yok (değişim 1878-07-13'te).
+
+## Sırbistan Prensliği (1809-1882 kareleri)
+
+- DÜZELTİLDİ (sonraki ilk tam koşuda): Alacahisar (Kruševac) 1878'e dek doğrudan Osmanlı idi; 1833'ten itibaren özerk Sırbistan'a (v:) bağlandı. Treccani «Serbia»: 1833 büyümesi Timok havzası + Kruševac yöresi + güneybatıda bazı topraklar.
+- AÇIK: aynı 1833 büyümesinin Timok havzasında (Zaječar, Knjaževac, Negotin) 1882 öncesi Sırp kaydı yok; 1833-01-01 maddesinde o kesim haritada değişmiyor.
+- 1878-01-10 "Niş'i aldı": Sırp savaş işgali isg olarak yok.
+- Kamera: 1826-10-07 Akkerman (Ukrayna/Karadeniz), 1829-09-14 Edirne, 1878-07-13#1/#2 bütün Avrupa; Sırbistan görünmüyor ya da çok küçük.
+
+## Bosna işgal dönemi (14/14)
+
+- 1879-04-21 Yenipazar garnizonları: sancakta Avusturya-Macaristan varlığı haritada yok (Pljevlja ve çevresi taralı değil).
