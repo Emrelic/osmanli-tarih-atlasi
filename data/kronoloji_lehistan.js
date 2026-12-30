@@ -151,11 +151,6 @@ window.KRONOLOJI_LEHISTAN = [
 
 
 
-{ kimlik:"m-011506","toprak":true,  t:"1569-07-01", b:"Lublın birliği — Rzeczpospolita kuruldu", tur:"birlesme",
-  onem:5, dunya:4, kapsam:"ic", etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
-  yer_id:"",
-  d:"Polonya Krallığı ile Litvanya Büyük Düklüğü tek bir devlet, tek meclis ve ortak seçilmiş kral altında birleşti; Ukrayna toprakları Litvanya'dan Polonya tacına aktarıldı. Polonya anlatısında Lublin, Avrupa'nın en büyük ve en özgün siyasî yapılarından birinin — İki Ulusun Cumhuriyeti'nin — kuruluş belgesidir ve gönüllü birlik olması özellikle vurgulanır.",
-  kaynak:"AGAD, «Union of Lublin 1st July 1569» (Varşova 2018) s.4 (https://agad.gov.pl/MoW/unia2C_eng.pdf) — ««On 1 July 1569 the parties have exchanged acts and swore the related oaths»» (KASA SALI kuyruğu L2-203; KASA PAZAR 4 Kasım 2026) · önceki: el-kitabi", ic_not_kaynak:"(EMRELİC okuması, PDF)", yer_kon:[51.2465,22.5684] },
 
 { kimlik:"m-011555", t:"1572-07-07", b:"II. Zygmunt August öldü — Jagiellon hanedanı sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -442,11 +437,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Bar konfederasyonlarını takip eden Rus kuvvetlerinin sınırı geçmesi savaş sebeplerinden biri oldu. Osmanlı, Polonya'nın bağımsızlığını Rus yayılmasına karşı bir tampon olarak görüyordu.",
   kaynak:"polonya" },
 
-{ kimlik:"m-013857","toprak":true,  t:"1772-08-05", b:"Birinci taksim — Rusya, Prusya ve Avusturya toprak aldı", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"Üç komşu devlet, cumhuriyetin yaklaşık üçte birini ve nüfusunun üçte birini aralarında paylaştı; sejm baskı altında paylaşımı onaylamak zorunda kaldı. Polonya anlatısında birinci taksim, hem bir felaket hem de reform hareketini doğuran sarsıntıdır: kaybın ardından ülke kendini kurtarmak için köklü değişime girişti.",
-  kaynak:"D. Dukwicz röportajı, Dzieje.pl (PAP 2017) — ZAYIF kaynak — «sözleşme 5 Ağustos 1772 tarihli (geriye tarihlenmiş olabilir); 18 Eylül 1772 üç elçi Varşova'da bildiriyi sundu» (KASA SALI kuyruğu L2-278; KASA PAZAR 4 Kasım 2026) · önceki: el-kitabi", ic_not_kaynak:"(EMRELİC okuması)", yer_id:"St. Petersburg" },
 
 { kimlik:"m-013875","toprak":false,  t:"1773-10-14", b:"Millî Eğitim Komisyonu kuruldu", tur:"kurulus",
   onem:4, dunya:2, kapsam:"ic", etiket:["kultur","siyaset","konu-siyasi","konu-kultur"],
@@ -472,11 +462,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Anayasaya karşı çıkan büyük toprak sahipleri Rus desteğiyle konfederasyon ilan etti ve Rus ordusu ülkeye girdi. \"Targowica\" kelimesi Polonya dilinde ihanetin eş anlamlısı hâline geldi.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Targowicos konfederacija» https://www.vle.lt/straipsnis/targowicos-konfederacija/ — «1792 04 27 Sankt Peterburge pasirašytas manifestas 05 14 viešai paskelbtas Targowicoje» ; el-kitabi", yer_kon:[48.35,30.53] },
 
-{ kimlik:"m-014215","toprak":true,  t:"1793-01-23", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen; gün DEĞİŞMEDİ, iptal edilen 1e8b2db53'ün hedefiydi): Jülyen 1793-01-12 (II. Paylaşım; Jülyen günü ÇEVİRİYLE: Gregoryen − 11, Jülyen gün veren birincil kaynak okunamadı) = Gregoryen 1793-01-23", b:"İkinci taksim — Rusya ve Prusya yeniden böldü", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"3 Mayıs Anayasası iptal edildi ve ülkenin büyük bölümü Rusya ile Prusya arasında paylaşıldı; geriye küçük ve savunmasız bir kalıntı kaldı. Grodno'da toplanan sejm paylaşımı süngü altında onayladı.",
-  kaynak:"el-kitabi", yer_kon:[53.6778,23.8306] },
 
 { kimlik:"m-014233","toprak":false,  t:"1794-03-24", b:"KOŚCIUSZKO ayaklanması — Krakov'da ant içildi", tur:"isyan",
   onem:5, dunya:3, kapsam:"ic", etiket:["isyan","savas","konu-askeri","konu-isyan"],
@@ -496,11 +481,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Suvorov'un kuvvetleri Varşova'nın Vistül'ün sağ yakasındaki mahallesini ele geçirirken binlerce sivil öldürüldü; şehir iki gün sonra teslim oldu. Ayaklanma bastırıldı ve devletin son direnci kırıldı.",
   kaynak:"Encyklopedia PWN, «Praga» https://encyklopedia.pwn.pl/haslo/Praga;3961645.html (site 2026'da kapalı; Wayback kopyası 20240418) — «4 XI 1794 szturm wojsk ros. A. Suworowa na szańce» ; el-kitabi" },
 
-{ kimlik:"m-014270","toprak":true,  t:"1795-10-24", b:"Üçüncü taksim — Polonya devleti haritadan silindi", tur:"son",
-  onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kayip","antlasma","konu-askeri","konu-siyasi","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"Rusya, Prusya ve Avusturya geriye kalan toprakları da paylaştı ve Polonya-Litvanya Cumhuriyeti sona erdi; kral 25 Kasım'da tahttan çekildi. Devlet 123 yıl boyunca haritada yer almayacaktı. Polonya ulusal anlatısının en belirleyici tarihi budur: bundan sonraki her şey — ayaklanmalar, göç, edebiyat — bu kaybın etrafında kurulur. Osmanlı Devleti taksimi resmen tanımadı.",
-  kaynak:"el-kitabi", yer_id:"St. Petersburg" },
 
 // ═════════════ V. DEVLETSİZ YÜZYIL (1795-1918) — seyrek ═════════════
 { kimlik:"m-014304","toprak":false,  t:"1797-01-09", b:"Dąbrowski Lejyonları İtalya'da kuruldu", tur:"kurulus",

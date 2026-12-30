@@ -2842,3 +2842,20 @@ Treccani «Cipro»: 1373’te alındı, 1382’de kesin bırakıldı · Treccani
 
 ## Ç-MIDILLI-1462 — Midilli’nin teslim günü (30 Aralık 2026, DUZELT-MACAR-3112)
 TDV midilli: Eylül 1462 · eski harita günü 17 Eylül: Leonardus ve Miller s. 348’de halkın sultanın önünden geçirildiği gün, alınıştan sonraki ikinci gün. KARAR: 15 Eylül 1462 (hesapla, en geç 16). KAPANDI.
+## Ç-YURI-1340 — II. Yuri Boleslav'ın ölüm günü (30 Aralık 2026, DUZELT-LEH-3112)
+CIUS «Yurii II Boleslav» (okundu): 7 Nisan 1340 · EIU: 21 Mart 1340 (yalnız arama özeti, okunmadı). KARAR: okunan tek akademik metnin günü, 7 Nisan; m-008297, m-023868, m-038540 ve dokuz yerleşim aynı günde.
+
+## Ç-CHELM-1340 — Chełm'in 1340-1387 arasındaki sahibi (30 Aralık 2026, DUZELT-LEH-3112)
+CIUS «Kholm region» (okundu): Litvanya 1340-77, Macaristan 1377-87 · CIUS «Kholm»: Polonya 1387 · Kolankowski 1936, s. 10 (okundu): Chełm, Bełz ve Volodymyr III. Kazimierz'in Polonya'sına girdi (yıl vermez). KARAR: yıl veren CIUS; Volodymyr'in 1366-1370 Polonya dönemi okunmadı, AÇIK.
+
+## Ç-VEDROSA-1500 — Vedroşa Muharebesi'nin günü (30 Aralık 2026, DUZELT-LEH-3112)
+Atlas: 14 Temmuz 1500 · Kolankowski 1936, s. 173 (okundu): 15 Temmuz · Encyclopedia of Russian History «Ivan III» (m-038656 kaydındaki okuma): 14 Temmuz. Atlas günü 14 Temmuz kalır; ikinci bağımsız teyit yok, AÇIK.
+
+## Ç-PRUSYA-1525 — Krakov Antlaşması'nın günü (30 Aralık 2026, DUZELT-LEH-3112)
+NDB «Albrecht» (m-010798'deki alıntı) ve Treccani: 8 Nisan 1525 · Kolankowski 1936, s. 221 (okundu): imza 9 Nisan, biat 10 Nisan. KARAR: antlaşma 8 Nisan (iki bağımsız kaynak); biat 10 Nisan aynı maddede (m-010798) anlatılır.
+
+## Ç-NUSAYBIN-1918 — Nusaybin Mütareke'de işgal edildi mi (30 Aralık 2026, DUZELT-LEH-3112)
+TDV «Nusaybin» (depodaki önbellek): önce İngiliz, sonra Fransız işgali; gün yok · Eldem, UTAD 5/2 (2021), s. 259 ve özet (okundu; İngiliz arşivi): Nusaybin işgal edilmedi · Fedai, Vakanüvis 8/1 (2023), s. 463-479 (okundu): işgal ihtimali ve 11 Kasım 1919 protesto mitingi, işgal kaydı yok. KARAR: iki makale esas alındı, kaynaksız isg: dilimi kaldırıldı.
+
+## Ç-VAN-1918 — Van'ın geri alındığı gün (30 Aralık 2026, DUZELT-LEH-3112)
+TDV «Van» ve Koç Çiftçi 2022, s. 1154 (okundu): 2 Nisan 1918 · Selvi (TÜBA c. 9, s. 90, okundu): 2-6 Nisan arası, giriş için 6 Nisan. KARAR: 2 Nisan kalır. İşgalin başı: Günay-Çaykıran 2020 ve Koç Çiftçi 20 Mayıs 1915, Selvi 17 Mayıs (boşaltma günü); 20 Mayıs yazıldı.

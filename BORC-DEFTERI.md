@@ -4076,3 +4076,20 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-RUS-3112-19: Buhara `tabi:` "himaye" niteliği Schuyler'in antlaşma özetlerinde yok; 1868 ve 1873 metinlerinin tamamı ile Becker 1968 bu nitelik için okunmadı.
 - [x] B-DUZELT-RUS-3112-20: Tver 12 Eylül 1485: BSE «Mihail Borisoviç» ile teyit edildi (30.12.2026).
 - [ ] B-DUZELT-RUS-3112-21: Yekaterinburg 7 (18) Kasım 1723 tek kaynaklı (UrFU sayfası, bu kez 403); Korepanov «Pervıy vek» okunmadı.
+## DUZELT-LEH-3112 (30 Aralık 2026)
+- [ ] B-DUZELT-LEH-3112-1: Frost, Hrushevsky (cilt IV-V), Kołodziejczyk ve PSB okunmadı (açık, yasal tam metin aranmadı ya da bulunmadı); Lehistan günleri Kolankowski 1936, CIUS, ADB ve Grünhagen'e dayanır.
+- [ ] B-DUZELT-LEH-3112-2: Brno'nun 1469-1470'te Matthias'a geçiş günü okunmadı; harita 1479'a dek Bohemya gösterir. Yukarı Silezya (Oppeln, Gleiwitz, Opava, Jeseník, Karviná, Ostrava) 1469-1479 arasında el değiştirdi (Grünhagen s. 326 vd.), yer yer günler işlenmedi.
+- [ ] B-DUZELT-LEH-3112-3: Noktası olmayan yerler: Vyazma (m-010249), Inowrocław ve Brześć Kujawski (Kuyavya 1332-1343), Bełz. Olaylar haritada görünmez.
+- [ ] B-DUZELT-LEH-3112-4: Podlasie 5 Mart 1569'da geçti (m-033179); Białystok ve Brest-Litovsk dilimleri bu günde kırılmıyor, yer yer sınır okunmadı.
+- [ ] B-DUZELT-LEH-3112-5: İç Livonya 1621-1625 ve Pärnu 1617/1621: yer yer teslim günleri okunmadı.
+- [ ] B-DUZELT-LEH-3112-6: Büyük Polonya'nın 1295 krallığı ve Mavi Sular'ın yılı (1362/1363; m-008589 ve m-008602 ayrı yılda) okunmadı.
+- [ ] B-DUZELT-LEH-3112-7: Chełmno ve Grudziądz'ın 1454-1466 arasındaki yer yer fiilî sahibi okunmadı; harita ikisini 1466'ya dek Tarikat'ta gösterir. (Marienburg günleri 30.12.2026'da yazıldı.)
+- [x] B-DUZELT-LEH-3112-8: Mükerrer kümeler 30.12.2026'da birleşti (13 küme, 19 madde silindi; ic_not_birlesim). Kalanlar: Rusya dosyalarındaki ikizler duzelt-rus-3112'dedir (m-038542, m-038548, m-038558, m-038560, m-038572, m-038656, m-038676, m-038678, m-038699, m-038736, m-013856, m-014214, m-014269); devletler.js künye kartları bilerek kaldı.
+- [ ] B-DUZELT-LEH-3112-9: m-024160 (1386 evliliği) yıl düzeyinde kaldı: 18 Şubat günü okunan metinde görülmedi.
+- [ ] B-DUZELT-LEH-3112-10: Cecora'nın başlangıç günü (17 Eylül 1620) tek kaynaklıdır (ZPE).
+- [x] B-DUZELT-LEH-3112-11: m-010249 (1494 barışı) günü birlesik12-leh-3112'de yazıldı: 5 Şubat 1494 (Kolankowski 1936, s. 155, okundu); madde 1494-01-01'den taşındı.
+- [ ] B-DUZELT-LEH-3112-12: Kotur (KASA 136): veride 1878'den beri kacar, haritada çevresindeki şerit TBMM renginde. Kaydın m: alanı "Van"; şeridin petekten mi eski koşudan mı geldiği koşu çıktısında ölçülmedi.
+- [ ] B-DUZELT-LEH-3112-13: Kuşadası (KASA 056): isg: italya 1919-05-14 – 1922-04-29 veride ve kaynaklı; taramanın haritada neden görünmediği koşu çıktısında ölçülmedi. Nisan-Eylül 1922 Yunan işgalinin günü de hâlâ yok.
+- [ ] B-DUZELT-LEH-3112-14: Van çevresi 1915-1918: Van ve Erciş işlendi; Gevaş, Muradiye, Başkale, Özalp ve Hakkâri'nin işgal günleri yer yer okunmadı. Ağustos 1915'teki kısa Osmanlı dönüşünün bitiş günü okunmadı.
+- [ ] B-DUZELT-LEH-3112-15: Kardaş, «I. Dünya Savaşı Döneminde Van'ın İşgali ve Kurtuluşu» (ASOS 10, 2015) tam metni okunmadı (yalnız özet arama sonucunda görüldü, kaynak sayılmadı).
+- [ ] B-DUZELT-LEH-3112-16: Zittau'nun 1319-1346 Jauer rehni ve 1348 Sakson rehni akademik kaynaktan okunmadı; harita Bohemya'da gösterir.
