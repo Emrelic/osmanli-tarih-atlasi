@@ -137,3 +137,26 @@ Metnin kendi verdiği yıl dilimin ucuyla tutmuyor, yine de DOĞRULANDI yazılm�
 Yazar 1180/1182 Kütahya farkını DOĞRULANAMADI saymış; aynı ölçü bunlara da uygulanmalı.
 Öneri: Kütahya 1080, Behisni 1084 (2), Cizre 1108, İzmit -0074 etiketi "KISMEN: kaynak <yıl> der" olsun; Ahıska'nın iki dilimine
 "kaynak Gürcistan'ın kuruluşunu / tarihsiz Türk denetimini anlatır, Ahıska'nın o günkü sahibini göstermez" eklensin; doğrulanan sayısı düşürülsün.
+
+## Kapanış kontrolü: abi-osmanli2-3012, 900aecf9ed..195ea26bcc (30.12.2026)
+
+**HÜKÜM: GİRER** — 8 yeni kayıtta 1 kusur (ölçüt ≤1); işaretlenen dilimlerin hepsi düzeltilmiş. Kusur tek etikettir, birleşmeden düzeltilmesi önerilir.
+
+- Betik: gün/sahip değişen 0. Etiketler: DOĞRULANDI 56, KISMEN 22, DOĞRULANAMADI 39. Rapordaki "tam 58", bu turda etiketlenmeyen Temeşvar dönemlerini de sayar.
+- **İşaretlenen 7 dilim** (Kütahya 1080, Behisni 1000 ve 1084, Cizre 1108, İzmit MÖ 75, Ahıska 26.05 ve 04.06.1918): hepsi KISMEN; her birinde kaynağın verdiği yıl ve sebep yazılı.
+  Kaynağı açılanlar: Kolay, Alican, Treccani «Bitinia» (MÖ 74), Ahıska'nın üç makalesi. Cizre'nin kaynağı (İbn Şeddâd çevirisi) açılmadı.
+- **Ahıska 1918**: Mamedov-Adıbelli 2026, 4 Haziran 1918 antlaşmasıyla Ahıska ve Ahılkelek'in Osmanlı kontrolüne geçtiğini söylüyor; Çini Şimşek 2020, 26 Nisan başvurusunu ve 10 Haziran'da alındığını yazıyor.
+  Kayıt bunları aynen aktarıyor. 26.05-04.06 Gürcistan sahibi için "gösteren cümle yok, BEYANLI" yazılmış.
+
+| Dönem (DOĞRULANDI etiketli, 8 rastgele) | Kaynak | Sonuç |
+|---|---|---|
+| Kütahya 1233..1300 selcuklu | Kolay 2022: 1233 var. "Germiyan 1300 dolayı" metinde YOK: beyliğin kuruluşuna yıl vermiyor, 1300 yalnız kaynakçada bir kitap adında (Varlık, 1300-1429) geçiyor | AŞIYOR (son uç) |
+| Urfa 1098-03-10..1144-12-24 | 10 Mart 1098 ve 1144; 1234 Kroniği makalesi 24 Aralık | tutuyor |
+| Lugos 1947-12-30..1989-12-22 | Hrv. enc. «Rumunjska»: iki gün de var; ülke geneli yazılı | tutuyor |
+| Küçük Kaynarca 1990-11-15.. | snl: Kasım 1990, günün teyitsiz olduğu yazılı. "Ülke geneli" cümlesi bu dilimde yok, komşu 1946-1990 diliminde var | tutuyor |
+| Rusçuk 1990-11-15.. | aynı; ülke geneli yazılı | tutuyor |
+| İstanbul 1923-10-29.. | Hrv. enc. «Istanbul»: 1923'e dek Osmanlı başkenti | tutuyor (yıl) |
+| Tebriz 1736-03-08..1747-06-20 | İran Çalışmaları D. 8/1: 6 Mart 1736, 1747; 8 Mart'ın olmadığı yazılı. Bölgeyi önceki Iranica cümlesi veriyor | tutuyor (yıl) |
+| Haram 1920-06-04..1945-11-29 | Hrv. enc. «Jugoslavija»: Macaristan barışı 1920, 29.XI.1945; bölge geneli yazılı | tutuyor (yıl) |
+
+Öneri: Kütahya 1233-1300 etiketi "KISMEN: 1300 bu kaynakta yok" olsun, "Germiyan 1300 dolayı" cümlesi silinsin (tam 57, kısmen 23).
