@@ -2184,3 +2184,15 @@ TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanista
 ## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
 
 Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
+
+## Ç-IBERYA2-3012 — Memlûk ve İberya gezisinin çelişkileri (30 Aralık 2026, gezi-iberya2-3012)
+
+- Adana'nın Memlûk/Ramazanoğlu geçişi: atlas 1352-02-18 · Akkuş Yiğit 2015 fetih için 1360. Atlas değişmedi, AÇIK.
+- m-624004 (Misis 1360): kumandan adı Begtemür ile Baydemir arasında değişiyor. AÇIK.
+- Sûr'un düşüşü 1291: atlas 14 Temmuz · Stevenson 1907: 19 Mayıs. AÇIK.
+- Barselona 1652: GEC «guerra dels Segadors» nisan der · atlas ve öteki okunan anlatı 13 Ekim. 13 Ekim kaldı.
+- Girona 1809: 10 ya da 11 Aralık; Badajoz 1811: 10 ya da 11 Mart. Oman'ın günü (11) yazıldı.
+- Montevideo'nun boşaltılması 1807: HMS Medusa defteri 8 Eylül · Roldán Oquendo'nun aktardığı bildirim 9 Eylül. 8 Eylül yazıldı.
+- Lleida 1707: Parnell (1888) şehir için 14-15 Ekim, iç kale için kasım · GEC şehir için 2 Kasım. 15 Ekim yazıldı.
+- Madrid 1706: Parnell giriş 27 Haziran, ilan 2 Temmuz · Morse Stephens 2 Temmuz. 2 Temmuz kaldı.
+- Cebelitarık 1462: 16 ya da 20 Ağustos; akademik gün okunmadı. AÇIK.
