@@ -156,7 +156,7 @@ window.KRONOLOJI_BALKAN = [
 // bkz. dosya başındaki "Zeta→Karadağ boşluğu" notu.
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010847", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Imamović yalnız 1528.", odak_yer:["İşkodra","Cetinje"], taraflar:["karadag"], t:"1528-01-01", b:"İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu", tur:"bolunme",
+{ kimlik:"m-010847", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Imamović yalnız 1528. DergiPark arandı: İğci 2019 (8/1) yalnız '1528'e dek'.", odak_yer:["İşkodra","Cetinje"], taraflar:["karadag"], t:"1528-01-01", b:"İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu", tur:"bolunme",
   onem:4, dunya:1, kapsam:"ic", etiket:["idari","siyaset","konu-siyasi","konu-idari","konu-kisiler"], yer_id:"", kapsam_genis:true,
   d:"Karadağ Sancağı'nın ilk ve tek ayrı sancakbeyi İskender Bey'in ölümüyle sancak, ayrı bir Crnojević-soylu bey atanmadan İşkodra Sancağı'na bağlı, kendine özgü statüsü olan bir birim hâline geldi. TDV'nin tasvir ettiği yönetim biçimi ('idareciler mahallî işlere fazlaca müdahale etmediler', 'Cetinje vladikası tedricen en yüksek otorite hâline geldi') tam bu dönemden itibaren gelişti.",
   kaynak:"Mustafa Imamović, Historija Bošnjaka (1996), archive.org/details/1.-historija-bosnjaka-mustafa-imamovic (FTS): 'Od 1514. do 1528. godine postojao je i crnogorski sandžak' — okunan: 1528 (yıl; sancak sonu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -645,7 +645,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-008890","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1388-08-27", b:"Bileća Meydan Savaşı — Osmanlı akınının ilk büyük yenilgisi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
   d:"Osmanlı akıncı kuvvetleri Hersek bölgesine düzenlediği bir seferde, Vlatko Vuković komutasındaki Bosna kuvvetleri tarafından Bileća'da ağır bir yenilgiye uğratıldı — Osmanlı'nın Balkanlar'da aldığı ilk büyük meydan yenilgilerinden biri.",
-  kaynak:"veri (data/savaslar.js, t:'1388-08-27', taraf:['osmanli','bosna-kralligi'], galip:'bosna-kralligi') · standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV'de bu savaşa dair müstakil madde bulunamadı." },
+  kaynak:"Hasan Yılmazyaşar – Gültekin Teoman, «Karacahisar Kalesi'nde Bulunan Bir Sikkenin İzinde: Ramazan 790 Tarihli I. Murad Sikkeleri», Belleten 87/309 (2023), s. 489-525, https://belleten.gov.tr/tam-metin/3733/tur — Ragusa Kroniği'ne dayanarak Bileća bozgunu 27 Ağustos 1388 (tam metin okundu 30.12.2026). Atlas verisi dayanak değildir." },
 
 { kimlik:"m-008901", ic_not_umit_3012:"30.12.2026: gün teyidi YAPILAMADI — Serbian Orthodox Fundamentals (CEU Press 2003) için yalnız arama parçası görüldü, tam metin erişime kapalı; teyit sayılmaz.","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1389-06-15", b:"I. Kosova Savaşı'na katılım — Balkan ittifakının çöküşü", tur:"savas",
   onem:3, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
