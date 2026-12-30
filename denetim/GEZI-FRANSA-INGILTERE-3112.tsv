@@ -25,14 +25,16 @@ OLAYLAR_EK6:1854-12-02:0	1854-12-02	'Renkler belgeli (D) sınır hatlarına yasl
 OLAYLAR_FRANSA_KONTROL_1027:1861-02-02:0	1861-02-02	1861-02-02'de Menton devriyle birlikte Piyemonte batısında geniş boyasız (krem) alan beliriyor.	Saluzzo zinciri yayında __BOSLUK__ 1720..1861-03-17; birlesik12'de dolu.	eski koşu	data/yerlesimler_avrupa.js
 KRONOLOJI_COK_1DUNYA_B:1914-08-23:0	1914-08-23	1914-08-23'te Namur, Mons, Virton Alman işgali taraması gelmiyor (iki kare aynı).	birlesik12: isg:almanya 1914-08-23; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
 KRONOLOJI_INGILTERE_BIRLESIK:1450-08-12:0	1450-08-12	Guernsey (Saint Peter Port) adası boyasız; Jersey aynı zincirle boyalı (pembe).	İkisi de kanal-adalari 1204..2000 (yayın = birlesik12).	kesin	data/yerlesimler_avrupa.js
+KRONOLOJI_INGILTERE:1882-09-13:0	1882-09-13	1882, 1906 ve 1914 karelerinde de Osmanlı Filistin'inde (Gazze-Remle-Kudüs batısı) geniş boyasız alan sürüyor (Fransa 129 bulgusunun devamı).	Gazze, Remle, Hebron zinciri Osmanlı (d: 1516..1923); boyasızlığın karşılığı veride görülmedi, sebep ölçülmedi.	şüpheli	data/yerlesimler.js
+KRONOLOJI_INGILTERE:1914-12-18:0	1914-12-18	1914-12-18'de Nil deltası ve Sina'da İngiliz taraması olmayan yeşil yamalar kalıyor.	1914-12-18'de misir-sultanligi sahipli, isg'siz nokta yok (yayın ve birlesik12: 0); yamaların kaynağı ölçülmedi.	şüpheli	js/app.js
 
 # ÖZET
 # Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 183. Bakılmayan temiz sayılmaz.
 # Fransa bakılmayan gün sayısı: 0
 # Fransa: yayında yüklenmeyen 134 madde kare çekilmeden elendi (denetim/GEZI-FRANSA-YAYINDA-YOK-3112.tsv).
-# İngiltere/Britanya: değişimli ve maddeli gün 59; yayında maddesi olan 47; bakılan 24. Bakılmayan temiz sayılmaz.
-# İngiltere/Britanya bakılmayan gün sayısı: 23 (1453-10-19 ve sonrası)
+# İngiltere/Britanya: değişimli ve maddeli gün 59; yayında maddesi olan 47; bakılan 47. Bakılmayan temiz sayılmaz.
+# İngiltere/Britanya bakılmayan gün sayısı: 0
 # İngiltere/Britanya: yayında yüklenmeyen 22 madde kare çekilmeden elendi (denetim/GEZI-INGILTERE-YAYINDA-YOK-3112.tsv).
-# Bulgu satırı: kesin 4, şüpheli 10, eski koşu 12.
+# Bulgu satırı: kesin 4, şüpheli 12, eski koşu 12.
 # Daha önce bakılmış (arac/gezi_madde.js bakti kaydı) günler yeniden okunmadı: Fransa 46, İngiltere 7 gün. Değişim günü olup o güne yazılı maddesi bulunmayan: Fransa 63, İngiltere 17 gün (kare çekilmedi; +-30 gün taranmadı).
 # Yöntem: kronoatlas.com (koşu 1228), başsız tek Chrome; gün başı gün-1 ve gün karesi, değişen noktalara göre sabit çerçeve, yaslama bittikten sonra; 2x4 küçültülmüş tabakalar, yalnız şüpheli yer büyütüldü. Küçük ölçekte ince değişim kaçabilir. Karşılaştırma: origin/birlesik12-3112 (e48b0fb10).
