@@ -3902,3 +3902,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BALKANORTA-3012-8: Tesalya 1311-1335 ve 1356-1390 beyanlı boşluk; yerel beyler, Symeon Uroş ve Philanthropenos için künye yok. Golos ve Pharsalus dilimleri ayrıca sınanmadı.
 - [ ] B-GEZI-BALKANORTA-3012-9: okunmadı: Setton (ed.), A History of the Crusades VI (UW sunucusu yanıt vermedi); Maksimović, Sırplar ve «Uzun Sefer» (CEEOL, açılmadı); TDV (bu işte istek yasaktı).
 - [ ] B-GEZI-BALKANORTA-3012-10: çeviri bekleyen: m-944002, m-944003, m-024071, m-008184; yer adı Hodidjed, Žabljak Crnojevića.
+- [ ] B-NOT679-3012: 1772 için yere özgü teslim günleri yok (M. Bär 1909: 403, okunmadı); 5 Ağustos akademik metinde doğrudan okunmadı. 1309, 1331, 1343, 1939 (Kwidzyn/Grudziądz/Chojnice/Bydgoszcz), Grudziądz 1945-03-06, Malbork 1945-01-28 akademik kaynaksız, beyanlı.
+- [ ] B-NOT713-3012: 15.06.1800'de Piemonte'nin devrini anlatan akademik metin yok; 24 fructidor an X metni (Bulletin des lois) okunmadı; 1799 birleşme oylamasının günü yok; Torino ve Cuneo'nun öteki uçları bakılmadı.

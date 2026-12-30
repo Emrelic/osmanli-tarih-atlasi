@@ -2704,3 +2704,14 @@ TDV vidin (Kiel; alıntı depodan): 1371 Çirmen'den sonra · Jireček, Geschich
 ## Ç-BALKAN2-3012-2 — Hodidjed'in Osmanlı'ya geçişi (30 Aralık 2026, gezi-balkan)
 
 TDV saraybosna (m-009646): 852 (1448) · Hrvatska enciklopedija «Sarajevo»: 1451'de kesin olarak. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1448'de kaldı, AÇIK.
+## Ç-BYDGOSZCZ-1343 — Lehistan'a dönüş yılı (30 Aralık 2026, NOT679-3012)
+
+Atlas 1343 (akademik kaynağı yok) · OME-Lexikon «Bromberg/Bydgoszcz»: 1337. Tek tanık; atlas 1343, AÇIK.
+
+## Ç-PIYEMONTE-ILHAK — Fransa'ya ilhak günü (30 Aralık 2026, NOT679-3012)
+
+Cavicchioli 2002 ve Enciclopedia Italiana «Napoleone I»: 11 Eylül 1802 · DBI «Carlo Emanuele IV»: 12 Nisan 1801 («decretò l'annessione»). Atlas 11.09.1802.
+
+## Ç-MARENGO-1800 — Alessandria sözleşmesi günü (30 Aralık 2026, NOT679-3012)
+
+Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana «Napoleone I»: Melas 16 Haziran'da teslim oldu. Atlas 15.06, AÇIK.
