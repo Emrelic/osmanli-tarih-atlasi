@@ -19,9 +19,9 @@ Her satır ayrı bayraktır; verilmezse o satır eski hâlinde kalır.
 
 | Not | İstek | `motor-pencere-3012`deki durum |
 |---|---|---|
-| #678 | Hessen Büyük Dükalığı (Mainz) ve Hessen-Kassel Elektörlüğü (Kassel), 1815-1866/71 | **Hazır:** `hessen-darmstadt` (#0c5418; Mainz 12.07.1816'dan) ve `hessen-kassel` (#e4a8d8; 3.10.1866'ya dek). `gezi-orta-3012` aynı şehirlere üye devlet dönemi yazdı; birleştirirken iki yazım karşılaştırılmalı |
+| #678 | Hessen Büyük Dükalığı (Mainz) ve Hessen-Kassel (Kassel) | **Hazır, `birlesik-3012` ile birleştirildi (`272975c31`):** Mainz 9.06.1815 Almanya, 12.07.1816 `hessen-darmstadt` (#0c5418), 18.01.1871 Almanya. Kassel `hessen-kassel` (#e4a8d8) 31.03.1567-18.08.1807 ve 26.10.1813-3.10.1866; öteki dilimler `birlesik-3012`nin |
 | #637 | Sicilya Komünü, 30.03 - 30.08.1282 | **Hazır:** `sicilya-komunu`. KASA'nın önerdiği renk #7094cc, dalda ölçülerek seçilen #24b42a; dalınki kalsın |
-| #639 | Suriye Hospitalierleri (Merkab, 1186-1285) | **Yazılmadı:** kimlik ve renk önerisi yok, önce künye araştırması gerekir |
+| #639 | Suriye Hospitalierleri (Merkab, 1186-1285) | **Yazılmadı; öneri:** aynı tarikat olduğu için `rodos-sovalyeleri` künyesinin başlangıcı 1310'dan geriye alınır (`ad_donem` «Hospitalier Tarikatı»), renk değişmez (#bcbbfe). Kale: Şubat 1187 başı - 25.05.1285 (Kázmér ve Major 2010; okuyan `TAKILI-NOTLAR-3012.md`). Eksik: tarikatın 1285-1310 arası için kaynak; bulunmadan yazılmaz. `renkler.py` değişmez, yalnız künye ve yerleşim dilimi |
 | #535 | Kolçak (Omsk) hükümeti, 1918-1919 | Yeni renk istenmemiş; künye ve renk zaten var. Eksik olan 86 yerin sahiplik kaynağı, motor işi değil |
 
 ## Kırıntı kuralıyla düzelmesi beklenenler (tek tek sınanmadı)
@@ -43,6 +43,10 @@ Hepsi Koşu 1228 çıktısındaki, veride karşılığı olmayan küçük parça
 ## Çöl boşlukları
 
 #303, #390 (Rubülhali, Umman içi) ve #388 (Sudan kuzeyi), 1999-2000. Boşluğun çevresi tek devletse `MOTOR_DOLGU_KBK` doldurur; Rubülhali birkaç devletin arasında kaldığı için büyük olasılıkla dolmaz. Bu üç yer için ölçüm yapılmadı. Dolmazsa çare motor değil, belgeli sınıra göre kapsama noktasıdır.
+
+## Brezilya deliği (#689), ölçüldü
+
+São Paulo batısı, Paraná kuzeyi, Mato Grosso güneyi. Koşu 1228'in 1890-01-01 kesitinde tek parça, **288.430 km²**. `MOTOR_DOLGU_KBK` bunu **doldurmaz**: delik Paraguay'a da değiyor, kural tek komşu ister. Kutudaki 23 noktanın 12'sinin 15.11.1889'da dilimi yok (11'i daha sonra başlıyor, Ciudad Real del Guairá 1632'de bitiyor). Çare motorda değil veride: belgeli Brezilya-Paraguay sınırına dayanan kapsama noktaları. #342'nin Dourados ve Iguatemi noktaları 1912'den başlıyor. Sınır antlaşması bu turda aranmadı, nokta yazılmadı.
 
 ## Kodu yazılmamış olanlar
 

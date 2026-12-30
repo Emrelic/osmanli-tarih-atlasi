@@ -23,7 +23,7 @@ Dal `motor-pencere-3012` = `origin/motor-pencere-2912b` + `origin/main` (78250a7
 | `sicilya-komunu` | 30.03 → 30.08.1282 | 8 nokta boşluktan çıkar; Messina 28 Nisan'a dek Anjou (Napoli) | 25.609 km² |
 | `pomerelya-dukaligi` | 1227 (yıl) → 25.12.1294 | Gdańsk 1281-1294 Polonya'dan ayrılır | 18.463 km² |
 | `cenova-1814` (#649) | 26.04 → 26.12.1814 | Cenova Fransa'dan çıkar (Ceneviz rengi); 7.01.1815'e dek İngiliz, sonra Sardinya | doğrulandı |
-| `lucca-gecici-1814` (#649) | 17.03 → 11.05.1814 | Lucca Fransa'dan çıkar; 11.05.1814-9.06.1815 Avusturya | doğrulandı (Haziran: Avusturya) |
+| `lucca-gecici-1814` (#649) | 17.03 → 4.05.1814 | Lucca Fransa'dan çıkar; 4.05.1814-9.06.1815 Avusturya | doğrulandı (Haziran: Avusturya) |
 | `amasya-emirligi` (#601) | 2912b'de vardı | Amasya 1381-1393 | 5.579 km² (1385) |
 
 **Gezi önerisinden eklenenler** (`KUNYE-ONERI-GEZID-3012.md`; taslaktaki her gün okunan metinle sınandı):
