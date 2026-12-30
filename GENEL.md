@@ -1,3 +1,11 @@
+## 30.12.2026 10:50 - yayin adayi yenilendi (MACAIR 27 ARALIK-B)
+
+- **Yayin adayi:** birlesik-3012 39dc97a58 (tur 5; denetle 0, denetle_yayin 0, 29 dil borc 0, tarayici 6 gun hatasiz). Yedek aday 19fe6877e. Ayrinti denetim/BIRLESIK-3012-TUR5.md.
+- **Tur 6 bekleyenleri (KASA orneklemi sart):** gezi-afrika 607ca78cb, gezi-dogu-asya2 ce9f91dee, levant-3012 a3a37f0db (gezi-arap4 yerine; arap4'un yeni commit'leriyle birlestirilecek), viki-dunya yeni ucu. Suren: gezi-arap4 (Hicaz-Korfez), gezi-orta-asya, eritre-somali, gezi-karayip (EMRELIC).
+- **Olculen ders:** KASA orneklemi 3 dali geri cevirdi (Mali Federasyonu 1960, Ekim 1918 gunleri, 1920-21 Osmanli'ya donus, isgalin s:'e yazilmasi). Orneklemsiz dal birlesmez.
+- **Mac diski:** 110 bitmis worktree silindi, bos alan 17 -> 147 GB; liste ~/atlas-yedek/worktree-3012.
+- **Vikipedi/Britannica tek dayanak:** ~470 kayit okunmus kaynaga baglandi.
+
 ## 30.12.2026 09:35 — yayın adayı hazır (genel koordinatör MACAIR 27 ARALIK-B)
 
 - **Yayın adayı:** `birlesik-3012` 19fe6877e. Tam prova (push yok): denetle 0, denetle_yayin 0, 29 dilde çeviri borcu 0. Ayrıntı `denetim/BIRLESIK-3012-TUR4.md`. Kapı Perşembe 00:00 sonrası.
