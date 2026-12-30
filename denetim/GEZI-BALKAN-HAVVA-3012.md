@@ -105,3 +105,9 @@ Düzeltme yapılmadı; aşağıdakiler yazıldı.
 - Kamera: 1912-09-04 (#1) Anadolu'ya, 1913-07-29 Avrupa geneline bakıyor; Arnavutluk seçilemiyor.
 - 1913-05-30 ve 1913-10-18'de Florina/Kesriye koyu Osmanlı rengi (Kesriye veride 1913-11-14'e dek d:, isg yok; Yunanistan bölümündeki bulgu ile aynı).
 - Arnavutluk-Osmanlı maddelerinde "ODAK KAMERASI BU GÜNDE KURULAMADI" (devletin o gün toprağı yok): beklenen durum.
+
+## Son parça (Bosna eyaleti 2, Karadağ 2, Sırbistan krallığı 5 madde)
+
+- Bosna 1878-07-29 ve 1878-10-20: işgal tarama görünüyor; 07-29 karesi Avrupa geneline bakıyor (kamera).
+- 1918-11-26 Karadağ: koşu 1228 karesinde Karadağ yugoslavya renginde (bu dalda düzeltilen hayalet yugoslavya; sonraki koşuda görünür).
+- 1918-11: Saraybosna, Mostar, Bihaç 11-11 > 12-01 sirbistan-kralligi; Tuzla 10-29 > 12-01 shs-devleti. Bosna içinde iki ayrı hüküm; kaynak okunmadı, düzeltilmedi.
