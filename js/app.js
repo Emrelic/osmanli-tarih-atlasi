@@ -7271,7 +7271,7 @@ function isgalGorunur(ig, b) {
 // Taralı alan tek başına anlamsız; devirde olduğu gibi burada da kim işgal etti
 // yazmak şart. Ayrı kutu, çünkü ikisi aynı anda sahnede olabilir (1878: Berlin
 // devirleri + Bosna işgali aynı gün).
-function isgalLejanti(fs) {
+function isgalLejanti(fs, sinir) {
   var el = document.getElementById("isgal-lejant");
   if (!el) {
     el = document.createElement("div");
@@ -7289,7 +7289,7 @@ function isgalLejanti(fs) {
       }, 200);
     });
   }
-  var sinir = harita.getBounds();
+  sinir = sinir || harita.getBounds();
   fs = fs.filter(function (f) { return isgalGorunur(f.kayit, sinir); });
   if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
   el.style.display = "";
@@ -7655,7 +7655,7 @@ function sirtNotlariKur() {
   });
 }
 try { sirtNotlariKur(); } catch (eSn) { console.error("[sırt notu]", eSn); }
-function isyanLejanti(fs) {
+function isyanLejanti(fs, sinir) {
   var el = document.getElementById("isyan-lejant");
   if (!el) {
     el = document.createElement("div");
@@ -7664,7 +7664,7 @@ function isyanLejanti(fs) {
     document.getElementById("harita").appendChild(el);
   }
   // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
-  var sinir = harita.getBounds();
+  sinir = sinir || harita.getBounds();
   fs = fs.filter(function (f) {
     if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
     return isgalGorunur(f.kayit, sinir);
@@ -18416,6 +18416,7 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
   var _oto = otoKameraBul(o, null), _otoKonum = !!(_oto && _oto.konum);
   if (_oto) yakinlik = _oto.zoom;
   if (_otoKonum) ofset = [(_oto.x - 0.5) * _kap.width, (_oto.y - 0.5) * _kap.height];
+  ofset = _ortudenKacir(hedef, yakinlik, ofset, _kap);      // KAMERA-LEJANT-3112
   // Aynı devlette art arda olaylarda küçük zoom farkı için kamera oynatılmaz; sınır ötesi karede ve
   // devlet değişince kare yeniden kurulur (yoksa yalnız Fransa beklenirken Osmanlı karede kalırdı).
   var _otoYeni = _otoKonum && (!_otoSon || _otoSon.devlet !== _oto.devlet ||
@@ -18482,7 +18483,7 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
     _sahneBitince(_simgeVeAnlati);
   }
 
-  if (!_otoYeni && _ekrandaMi(hedef, _kap, _otoKonum) &&
+  if (!_otoYeni && _ekrandaMi(hedef, _kap, _otoKonum) && !_ortuAltinda(hedef) &&
       Math.abs(harita.getZoom() - yakinlik) < (_otoKonum ? 0.35 : 0.25)) {
     _varista();                         // kamera oynamıyor ⇒ varış ZATEN oldu
     return;
@@ -18696,6 +18697,61 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
       harita.flyTo(_ortak);
     }
   }
+}
+
+// KAMERA-LEJANT-3112 — olay yeri lejantın ya da haritaya binen yan panelin altında kalmasın.
+// Kutular ekrandaki GERÇEK boyuttan okunur. İşgal ve isyan lejantı görünen alana göre dolduğu için
+// `sinir` verilirse önce varış çerçevesine göre kurulup ölçülür, sonra eski hâline döner (aynı
+// adımda; ekrana çizilmez). Zoom ve uçuş süresi değişmez, yalnız varış ofseti kayar.
+var ORTU_PAY = 16;                       // olay işaretinin yarıçapı + biraz boşluk (px)
+function _ortuKutulari(sinir) {
+  var isgal = document.getElementById("isgal-lejant") ? _isgalGunluk : null;
+  function kur(b) {
+    if (isgal) isgalLejanti(isgal, b);
+    if (ISYAN.fs) isyanLejanti(ISYAN.fs, b);
+  }
+  if (sinir) kur(sinir);
+  var k = harita.getContainer().getBoundingClientRect(), L = [];
+  LEJANT_YIGIN.concat("yanpanel").forEach(function (id) {
+    var e = document.getElementById(id), r = e && e.getBoundingClientRect();
+    if (!r || !r.width || !r.height || (id === "yanpanel" && !yanpanelOrtusu())) return;
+    L.push([r.left - k.left - ORTU_PAY, r.top - k.top - ORTU_PAY,
+            r.right - k.left + ORTU_PAY, r.bottom - k.top + ORTU_PAY]);
+  });
+  if (sinir) kur();
+  return L;
+}
+function _kutuda(L, x, y) {
+  return L.some(function (r) { return x > r[0] && x < r[2] && y > r[1] && y < r[3]; });
+}
+function _ortuAltinda(hedef) {
+  try {
+    var p = harita.project([hedef.lon, hedef.lat]);
+    return _kutuda(_ortuKutulari(), p.x, p.y);
+  } catch (e) { return false; }
+}
+// Nokta örtülüyse onu açığa çıkaran EN KISA kayma; açık yer yoksa ofset olduğu gibi kalır.
+function _ortudenKacir(hedef, zoom, ofset, kap) {
+  try {
+    var W = kap.width, H = kap.height, yx = W / 2, yy = H / 2;
+    // Varış çerçevesi haritanın kendi dönüşümünün kopyasından: küre görünümünde alan Merkatör
+    // hesabından geniştir (ölçüldü, Tiflis 1921: batı kenarı 35,2 yerine 37,2 çıkıyordu).
+    var tr = harita.transform.clone();
+    tr.setZoom(zoom);
+    tr.setCenter(maplibregl.LngLat.convert(_ofsetiMerkezeKat(hedef.lon, hedef.lat, zoom, ofset)));
+    var L = _ortuKutulari(tr.getBounds());
+    var x = yx + ofset[0], y = yy + ofset[1], en = null;
+    if (!_kutuda(L, x, y)) return ofset;
+    L.forEach(function (r) {
+      [[r[0], y], [r[2], y], [x, r[1]], [x, r[3]]].forEach(function (q) {
+        var d = Math.abs(q[0] - x) + Math.abs(q[1] - y);
+        if (q[0] < W * 0.06 || q[0] > W * 0.94 || q[1] < H * 0.06 || q[1] > H * 0.94 ||
+            _kutuda(L, q[0], q[1]) || (en && en.d <= d)) return;
+        en = { d: d, o: [q[0] - yx, q[1] - yy] };
+      });
+    });
+    return en ? en.o : ofset;
+  } catch (e) { console.error("[kamera-lejant]", e); return ofset; }
 }
 
 // 🔴 OFSETİ MERKEZE KATAN DÖNÜŞÜM — uçuş salınımının çaresi.
