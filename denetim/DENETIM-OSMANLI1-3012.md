@@ -127,3 +127,118 @@ Düzeltme önerileri (hükmü bozmaz):
 2. "Zaslon ilk kez 1454" cümlesine kaynak yazılmalı ya da çıkarılmalı.
 3. Belgrad'ın 1316-1319 sahibi Ternovácz'a göre belirsiz; ayrı iş.
 Kapanış: ② commit'in kendisi main'de değil, içerik main'de (ölçüldü); ③ koşu sonrası haritaya bakılmadı (yalnız veri).
+
+---
+
+## Not #742 · İzmir çevresi 1344-1402 (yazan: Mac oturumu, Opus; `origin/gezi-beylik-3012` 32907c777)
+
+Soru: şövalyeler yalnız liman kalesini aldı; çevrenin tamamı neden şövalye renginde?
+Çözüm: İzmir noktası liman kalesi olarak kaldı; Kadifekale, Urla, Bornova, Menemen eklendi; madde m-949023.
+Okunan (hepsini kendim açtım): F. Adıtatar, Tarih Araştırmaları Dergisi 39/68 (2020), s. 175-205 (DergiPark 1143634) · K. R. Haykıran (DergiPark 1721381) · H. Arslan, İTOBİAD 5/2 (2016), s. 197-224 (DergiPark 206354) · V. Günay, Tarih İncelemeleri Dergisi 23/2 (2008) (isamveri) · R. Duran, Türk Kültüründe Menemen (1996) (isamveri).
+
+| İddia | Kaynakta okunan; cümle neyi tarihliyor | Katalog | Sınıf | Ağır? |
+|---|---|---|---|---|
+| Kadifekale 1317 Aydınoğulları | Adıtatar, basılı s. 183 (PDF s. 9): Mehmet Bey "İzmir'in Yukarı Kalesini 1317'de ele geçirmiştir"; dn. 32: 1310/1311 yerine 1317 üzerinde mutabakat. Alınışı tarihliyor. | 18 | VAR (yıl) | |
+| Yukarı kale 1344'ten sonra da Aydın'da | Haykıran, PDF s. 8-9: 1344'te Umur Bey "Aşağı İzmir'i yani liman bölgesini haçlılara bırakarak" çekildi; 1348'de "Aşağı İzmir Kale"yi kuşatırken öldü. | | VAR | |
+| Urla 1329 Aydınoğulları | Adıtatar, basılı s. 199 (PDF s. 25): "1329'da hem İzmir Liman Kalesi hem de Urla Yarımadası Aydınoğlu Beyliği topraklarına dahil olmuştur." | 18 | VAR (yıl) | |
+| Bornova 1329 Aydınoğulları | Günay, basılı s. 185 (PDF s. 1): "Gerek Aydınoğulları Beyliği gerekse Osmanlı Devleti idaresi altında Türklerle meskûn bir yerleşim birimi". Yıl yok. | 9 | BEYANLI (yıl komşudan, kayıtta yazılı) | |
+| Menemen Saruhanoğulları | Duran, PDF s. 4-5: kitabe "Saruhanoğlu İshak Çelebi zamanında … 759/1358". Yapım yılını tarihliyor; 1313 ve 1390 uçları Manisa'dan. | 9, 10 | BEYANLI | |
+| 1390 Osmanlı; 1402'de Aydın'a iade | Arslan, basılı s. 198 (PDF s. 2): "1390'da ise Aydın ili ve İzmir, Osmanlı idaresine girmiştir … Timur … Aydın ilini eski sahibine iade etmiştir." Konusu İzmir Yahudileri olan makalenin giriş cümlesi (anayasa §4a-3: en çok BEYANLI). | | BEYANLI (tavan) | |
+
+Ölçüm: 1329 maddesi m-008171 yalnız Liman Kalesi'ni anıyor, Urla ve Bornova'yı anmıyor (hafif). 1390 için m-008905, m-008912 var. Açık kalan (Torbalı; 1390-1425 uçları komşudan) `BORC-DEFTERI.md` B-GEZI-BEYLIK-3012-20'de yazılı. Harita: yalnız veri.
+
+### Hüküm: DOĞRU
+Düzeltme önerileri (hükmü bozmaz): 1390 için konu dışı makale yerine beylik tarihi kaynağı (Adıtatar'ın andığı Akın ya da Emecen) yazılmalı; Arslan aynı yerde İzmir'in Osmanlı'ya katılışını 1424 verir, kayıt 1425 (Çeşme zinciri): ayrı bakılmalı; 1329 maddesi Urla'yı da anmalı.
+
+---
+
+## Not #743 · Batum kıyısı 1490-1578 (yazan: Mac oturumu, Opus; 32907c777)
+
+Soru: 1490'dan sonra Batum, Hulo, Sohum neden hâlâ birleşik Gürcistan?
+Çözüm: Batum 1490 Güryel, 1564 Osmanlı, 1609-1617 ve 1660-1703 Güryel, 1703 Osmanlı; Hulo 1490 Samtshe, 1535 Güryel, 1574 Osmanlı; Sohum 1490 İmereti, 1555 Megrelya; Güryel künyesi 1490; maddeler m-949024..031.
+Okunan (kendim açtım): Z. Shashikadze, Herald of Oriental Studies 6/2 (2023), s. 36-43 ve dn. 24 (hos.openjournals.ge; PDF s. N = basılı N+31) · M. Kazdal, Düzce Ü. İlahiyat F. Dergisi 6/2 (2022), s. 215 (DergiPark 2804823).
+AÇILAMADI: Beradze-Topuria-Khorava (nplg.gov.ge deposu 410 verdi) · TDV gurcistan (kapalı, denenmedi). Açmadıklarım: Oreshkova 2015, Gümüş 2020, Yıldırım 2022 (çelişki defterindeki üçüncü kaynak turu).
+
+| İddia | Kaynakta okunan; cümle neyi tarihliyor | Katalog | Sınıf | Ağır? |
+|---|---|---|---|---|
+| Batum bölünmeden sonra Güryel'de | Shashikadze s. 36: "Following the dissolution of the unified Georgian kingdom, Batumi remained under Gurieli rule as part of the Imereti kingdom." Yıl yok; 1490 künyeden. | 18 | BEYANLI (yıl, kayıtta yazılı) | |
+| 1549 sancağı kâğıt üstünde, 1556'da sınır Çoruh | s. 39: "the boundary … extended along the Chorokhi River"; 3 Ekim 1556 kaydı: "Batumi remained outside the Ottoman Empire's jurisdiction." | | VAR | |
+| Batum 11.12.1564 Osmanlı | s. 39: "It wasn't until December 11, 1564, in a Diwan Chancellery document, that we find the mention of Batumi once again … In 1564, Batumi was temporarily captured by Rosto Gurieli but shortly returned to Ottoman control." Gün belgenin günü; geçişi tarihlemiyor, hatta 1564'ten önce Osmanlı elinde olduğunu ima ediyor. | 2 | BEYANLI (`kesinlik: yaklasik`, "gün belgenin günüdür") | |
+| 1609 Güryel; 1615'te Güryel; 1617-1648 Osmanlı | s. 40: "In 1609, Mamia II Gurieli … ousted the Ottomans from Adjara"; "Batumi remained under the rule of Gurieli … specifically in 1615"; "Between 1617 and 1648, Batumi remained part of the Ottoman Empire." | | VAR / BEYANLI ("en geç 1617") | |
+| 1660'lar Güryel; 1703 kesin Osmanlı | s. 41: "By the 1660s, Giorgi III Gurieli … regained control over the Batumi region"; s. 42: "In 1703 (or according to some accounts, 1704)". | 18 | BEYANLI | |
+| Acara 1535 Güryel, 1574 Osmanlı | s. 36: "Gurieli regained control of Chaneti and Adjara"; dn. 24 (s. 48): "extensive log of Liva of Adjara of 1574". | | VAR / BEYANLI (en geç uç) | |
+| Kazdal: "Batum 1546'da Güril'in yerleşimiydi" | Kazdal s. 215: "Osmanlı kuvvetlerinin Güril Melikliği'nin önemli yerleşim merkezlerinden olan Batum ve Gönye'ye yerleştiği ifade edilmektedir." Cümlenin yüklemi Osmanlı kuvvetlerinin yerleşmesidir; kayıt yalnız yan öbeği aktarmış. Çelişki defterinde (Ç-BATUM-1564) tam hâliyle yazılı. | 17 | BEYANLI (çelişki defterde); `kaynak:` metni eksik aktarım | hayır |
+| Sohum 1490 İmereti, 1555 Megrelya | kaynak açılamadı | | AÇILAMADI | |
+
+Ölçüm: Ç-BATUM-1564 ve Ç-SOHUM-1454 çelişki defterinde; tek kaynağa dayanan 1564-1703 zinciri B-GEZI-BEYLIK-3012-19'da açık borç. Harita: yalnız veri.
+
+### Hüküm: KAYNAK AÇILAMADI (Sohum); Batum ve Acara kısmı doğrulandı
+Doğrulananlar (yeniden yapılmasın): Batum ve Hulo'nun bütün uçları Shashikadze'de okundu, sayfalar doğru.
+Yazana dönen: Batum `kaynak:`ındaki Kazdal cümlesi tam aktarılmalı (1546'da Osmanlı kuvvetleri Batum'a yerleşti); 1564 hakem kararı iki bağımsız kaynakla (Oreshkova, Gümüş) kayda da yazılmalı.
+Borç: Beradze-Topuria-Khorava s. 10-11 (bulunamadı: depo 410).
+
+---
+
+## Not #651 · kronoloji_bosluk1219_b dört madde (yazan: HAVVA oturumu; commit 9f4c534e2, 6063cdc04, e66071a70; üçü de birlesik'te)
+
+Soru: dört maddede olgu kusuru (Trento 1369, Benin sayısı, Mecklenburg 1611, Sint-Truiden 1227).
+Okunan (kendim açtım): ADB 29, A. Huber, «Rudolf IV.» (de.wikisource) · ADB 1, Fromm, «Adolf Friedrich I.», s. 119-120 (deutsche-biographie.de) · A. Boisragon, The Benin Massacre, Londra 1897 (archive.org tam metin) · Archives de l'État en Belgique, Saint-Lambert kartları envanteri (agatha.arch.be PDF).
+Açmadığım: M. Lobban, Imperial Incarceration (denenmedi).
+
+| Madde | Kaynakta okunan; cümle neyi tarihliyor | Katalog | Sınıf | Ağır? |
+|---|---|---|---|---|
+| m-200083 Trento, 1363 | ADB 29 s. 546: Margaretha "am 2. September abdankte … Diese Gelegenheit benutzte R. auch dazu, um die Stellung Tirols zum Hochstift Trient zu ordnen … stellte dem … Bischofe Albrecht von Ortenburg … dasselbe zurück, aber unter so drückenden Bedingungen". İadeyi tarihliyor (1363, 2 Eylül dolayı). | 18 | VAR (yıl; madde yıl beyanlı) | |
+| m-039623 Benin, Phillips + 6 Avrupalı | Boisragon s. 66: on ad sayılıyor (Phillips, Crawford, Locke, Maling, Campbell, Elliot, Lyon "who accompanied us as far as Gwatto", Powis, Gordon, "myself"); böl. VII başı: "Being the only two left alive". 10 − 1 − 2 = 7 ölü. "124 Afrikalı" Lobban'dan; açmadım. | | VAR (Avrupalı sayısı) | |
+| m-200124 Mecklenburg, 1621 | ADB 1 s. 119: "Landestheilung 1621: ersterer erhielt Mecklenburg-Schwerin." Güstrow'un kardeşe kaldığı bu cümlede yazmıyor (aynı madde: 1610'dan beri Güstrow'da ortak yönetim). | 18 | VAR (yıl); "Güstrow" çıkarım | hayır |
+| m-200073 Sint-Truiden, Nisan 1227 | envanter, PDF s. 5, no 00060: "Lettres du Chapitre de Metz confirmant l'échange entre Jean, évêque de Metz et la Cathédrale de Liège, de la cour de Saint-Lambert à Maidières et des abbayes de Waulsort et Hastière contre Saint-Trond. Avril 1227." Onay mektubunu tarihliyor; no 00063 (Mayıs 1227) takasın tamamlanması için vekâlet. | 2 | BEYANLI (ay; "envanter özeti okundu" kayıtta yazılı) | |
+
+Ölçüm: açık kalan Britannica 1911 / Catholic Encyclopedia dayanaklı maddeler `BORC-DEFTERI.md`de (`#651` bir satır).
+
+### Hüküm: DOĞRU
+Düzeltme önerileri (hükmü bozmaz): m-200073 takas Nisan'da onaylanıp Mayıs'ta hâlâ tamamlanıyor; "Nisan-Mayıs 1227" daha doğru. m-200124'te Güstrow payı için ikinci cümle/kaynak. Kayıttaki alıntı «avoir échangé…» envanterin başka kaleminden; no 00060'ın metni yukarıdaki gibidir.
+
+---
+
+## Not #649 · Cenova ve Lucca 1814 (yazan: EMRELIC oturumu; dal gezi-orta-3012; içerik birlesik'te)
+
+Soru: Nisan 1814'ten sonra Cenova ve Lucca neden hâlâ Fransız renginde?
+Çözüm: Cenova 26.04.1814 → `cenova`, 07.01.1815 → `sardinya-piyemonte`; Lucca 04.05.1814 → `habsburg`, 09.06.1815 → `lucca-dukaligi`; maddeler m-930203..205.
+Dal: `origin/gezi-orta-3012` (d8c4d4389) birlesik'in atası değil (1 commit fazla); bu notun kayıtları 76507609a'da var, oradan okundu.
+Okunan (kendim açtım): Hansard, HC Deb 7 Nisan 1815, «Papers relating to Genoa», No. 4 (api.parliament.uk; birincil belge neşri) · Archivio Storico, Lucca envanteri (archivista.provincia.lucca.it/fonds/229).
+AÇILAMADI: Treccani DBI «Quartara» (sayfa gövdesiz döndü; adres tahmin edilmedi) · unito.it derlemesi (403) · francobampi.it Dalrymple bildirisi (bulunamadı). Yazan da bu turda kaynakları yeniden açmadığını yazmış.
+
+| İddia | Kaynakta okunan; cümle neyi tarihliyor | Katalog | Sınıf | Ağır? |
+|---|---|---|---|---|
+| Cenova 26.04.1814 cumhuriyet geri geldi | Hansard No. 4, Bentinck bildirisi: senatörler "are elected to form the Provisional Government of the Genoese state … Given in my head-quarters, Genoa, this 26th April, 1814." Bildirinin gününü tarihliyor. | | VAR (benim açtığım kaynakla; kayıttaki Treccani açılamadı, archontology.org akademik değil) | |
+| Cenova 07.01.1815 Sardinya'ya devir | Hansard'da yalnız Castlereagh'in 18.12.1814 talimatı ve 24.01.1815 Torino yazısı var; 7 Ocak günü yok. Kayıttaki dayanak kişisel site (francobampi.it). | | AÇILAMADI | |
+| Lucca 04.05.1814 Avusturya yönetimi | envanter: "l'Amministrazione superiore Provvisoria dello Stato di Lucca con a capo prima Antonio Starhemberg, dal 4 maggio 1814 al 1° marzo 1815". Aynı yerde: Mart 1814'te Elisa ayrıldı, geçici hükûmet 7 Nisan 1814'te prensliğin sonunu ilan etti. | | VAR (gün); Mart-Mayıs arası Fransız gösterimi yaklaşıklık | |
+| 4 Mayıs / 11 Mayıs (Treccani) çelişkisi | Treccani açılmadı. Çelişki kayıtta yazılı ama `CELISKI-DEFTERI.md`de `#649` yok (ölçüm, 76507609a). | | BEYANLI (kayıtta) | |
+
+Bayat metin (katalog 17): Cenova 1805-1814 diliminin `kaynak:`ı hâlâ "Nisan 1814 … restorasyonu ayrı yazılmadı; Sardinya'ya devir 9 Haziran 1815" diyor; Lucca 1799-1814 dilimi "1814-1817 geçici yönetim de gösterilmedi" diyor. İkisi de yeni dilimlerle çelişiyor. m-930205 `kaynak:`ı "Lucca Devlet Arşivi", kayıt "Archivio Storico del Comune di Lucca" diyor; adlar tutarsız. Harita: yalnız veri.
+
+### Hüküm: KAYNAK AÇILAMADI (Cenova 07.01.1815; Treccani)
+Doğrulananlar: 26.04.1814 (Hansard), 04.05.1814 (Lucca envanteri).
+Yazana dönen: 7 Ocak 1815 için akademik ya da birincil neşir (Gazzetta di Genova 7.1.1815 aranabilir); bayat `kaynak:` cümleleri; archontology.org ve francobampi.it kaynak satırından çıkmalı; Lucca çelişkisi deftere yazılmalı.
+
+---
+
+## Not #679 · Batı Prusya 1772 (yazan: EMRELIC oturumu; commit 08ef67a77, birlesik'te: evet)
+
+Soru: 1772 maddesi "Batı Prusya alındı" diyor, haritada iki Prusya parçası arasında Lehistan sürüyor.
+Çözüm: Malbork 12.09.1772, Chełmno 05.08.1772 Prusya; yeni noktalar Kwidzyn, Grudziądz, Chojnice (21.09.1772), Bydgoszcz (05.08.1772).
+Okunan (kendim açtım, örnek): urzad.malbork.pl/historia.html · miastochojnice.pl/historia-chojnic. Ötekiler açılmadı (aynı türden).
+
+| İddia | Kaynakta okunan | Katalog | Sınıf | Ağır? |
+|---|---|---|---|---|
+| Malbork 12.09.1772 | belediye sayfası: "12 września 1772 r. do Malborka weszły wojska pruskie." Birliklerin girişini tarihliyor. | | cümle var; kaynak sayılmaz | |
+| Chojnice 28.09.1466 ve 21.09.1772 | belediye sayfası: "28 września 1466 r. … wojska polskie zdobyły Chojnice"; "21 września 1772 r. do Chojnic wkroczyły wojska pruskie." | | cümle var; kaynak sayılmaz | |
+| Chełmno, Grudziądz, Bydgoszcz 05.08.1772 | kayıtta: antlaşma imza günü, fiilî devir okunmadı (beyanlı) | 8 | BEYANLI | |
+| Yeni ve değişen dilimlerin tamamı | `kaynak:` alanları: urzad.malbork.pl, kwidzyn.pl, zamek.kwidzyn.pl, muzhp.pl, grudziadz.pl, miastochojnice.pl, bydgoszcz.pl, turystyka.bydgoszcz.pl, dzieje.pl, zpe.gov.pl, dhm.de. Belediye, müze, haber ve eğitim portalı; hiçbiri akademik kaynak tanımına girmiyor (`CLAUDE.md` "Teyitsiz kaynaktan veri alınmaz"). | 20 | BEYANSIZ (tek dayanak sayılmayan kaynak) | evet (④: tek kökten 5 yer, 15'ten çok dilim) |
+
+Ölçüm: m-940671 (1772-09-13) Chojnice ve Malbork'u anıyor; 5 Ağustos maddeleri var. Harita: yalnız veri.
+
+### Hüküm: YANLIŞ: dayanakların tamamı belediye ve müze siteleri (olgu yanlışlanmadı)
+Yazana dönen:
+1. Her uç akademik kaynağa bağlanmalı (I. Paylaşım için antlaşma metni neşri; kentler için hakemli çalışma ya da yazarlı ansiklopedi). Bulunamazsa borca yazılmalı.
+2. 5 Ağustos 1772 imza günüdür; Malbork ve Chojnice'de fiilî giriş 12 ve 21 Eylül. Chełmno, Grudziądz, Bydgoszcz için de fiilî gün aranmalı.
+Doğrulananlar: açtığım iki sayfada alıntılar aynen var.
