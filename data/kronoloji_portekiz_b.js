@@ -23,7 +23,7 @@ window.KRONOLOJI_PORTEKIZ_B = [
   ic_not:"Gün kaynakta yok (yalnız yıl teyitli; gün teyitsiz). Gerçek imza günü bu turda okunmadı." },
 { taraflar: ["portekiz"], kimlik:"m-038829","toprak":true,  t:"1663-01-01", b:"Hollanda-Portekiz barışı — Altın Sahili kaleleri Hollanda'da, Angola Portekiz'de kaldı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
   etiket:["diplomasi","hollanda","angola"],
-  yer_id:"Lizbon",
+  yer_id:"", odak_yer:["Elmina (São Jorge da Mina)","Luanda"],
   d:"Boxer'a göre 1663'te imzalanan barışla Hollandalılar Altın Sahili'ndeki eski Portekiz kalelerini elinde tuttu; Portekiz Angola, Benguela, São Tomé ve Príncipe'yi korudu. Savaş Portekiz için bir tükenme barışıyla sonuçlandı.",
   kaynak:"Boxer, The Portuguese Seaborne Empire 1415-1825 (1977): \"When peace was signed in 1663 the Dutch were left in possession of the former Portuguese strongholds on the Gold Coast, but the Portuguese retained control of Angola, Benguela, São Tomé and Principe\".",
   ic_not:"ÇELİŞKİ (hakemli karar bekliyor): aynı kitabın ilerideki bölümü Hollanda ve İspanya ile barışı '(in 1668-9)' diye yazar; Hollanda barışının yıl kesinleştirmesi (Lahey 1661 antlaşması / 1663 onayı) bu turda ikinci bir kaynakta okunamadı. Burada kitabın bu cümlesindeki 1663 alındı; gün yok (yalnız yıl teyitli). Çift teyit yok." },

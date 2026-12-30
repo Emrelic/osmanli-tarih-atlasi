@@ -31,12 +31,12 @@ Toplam 660/796 kare; bakılmayan 136. Yayında olmayan maddeler bu dalda yeni ya
 - Tarihi düzelen eski maddeler: m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-010002, m-029767, m-038967.
 - Kamera: yirmi dört madde kendi yerine bakıyor (Loja maddesi Ekvador'daki Loja'yı, Maldiv maddeleri Lizbon'u, La Lys Londra'yı, 1961 Goa Lizbon'u gösteriyordu).
 - Silinen: m-009297 (Sebte 1415, m-009303'ün mükerreri).
-- Yeni maddeler: m-952001..m-952126 (`data/kronoloji_sinir_iberya3012.js`).
+- Yeni maddeler: m-952001..m-952130 (`data/kronoloji_sinir_iberya3012.js`).
 
 ## Açık kalanlar
 
 - Bakılmayan 136 madde (yukarıda).
-- Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12 ve 1328; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641 ve 1648.
+- Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12 ve 1328; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641.
 - Yazılmadı: Yarımada Savaşı'nda Almería ve Faro (işgalin iki ucu birden okunmadı: Faro ayaklanması 18 Haziran 1808 okundu, girişi okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
 - Nokta eksik: Aşağı Navarra (Saint-Jean-Pied-de-Port). Güney Peru kıyısı 1532'den sonra boyasız.
 - Bilerek bırakılan yakın maddeler: m-010304/m-010305 (Paria 1498, gezgin katmanı), m-012567/m-940641 (Jamaika 1655, ek okuma bağı), m-011691/m-011692 (Alcántara 1580, iki ayrı olay), m-012404/406/407 (1640), m-011107/m-011108 (Venlo 7 ve 12 Eylül 1543: biri barış, biri eyaletlerle yapılan anlaşma).
@@ -55,13 +55,23 @@ Koşunun çizmediği ya da geniş çizdiği yerler: Makao, Lifau, Malé (boyanm�
 
 Vattâsîler (Fas, 1471-1549) için ayrı künye ve renk yok; Merînî rengiyle, kendi adıyla gösteriliyor.
 
+Kannûr'un 1505 öncesi sahibi Kolathunad (Kolathiri hanedanı) için künye ve renk yok; harita boş gösterir.
+
+## Denetim sonrası düzeltmeler (DENETIM-IBERYA-3012, 75baa4ff6)
+
+- Özet ya da tanıtım sayfasına dayanan gün taraması (dalın eklediği satırlar): yalnız Luanda/Benguela 1648 çıktı, düzeldi. Yalnız özeti okunan iki makale kaldı ve kayıtta beyanlıdır: Amiens 11 Mart 1597 (gün makalenin başlığında), Kilve için Saad 1979 (madde metninde; veri kaydından çıktı).
+- İlgisiz maddeden devralınan Portekiz sahipliği taraması (komşu dönemler dahil) yedi yer verdi: Kannûr, Sofala, Kilve, Çaul, Porto Seguro, Olinda, Recife okunmuş kaynağa bağlandı. Sekizincisi İnhambane'nin 1534 başı için kaynak okunmadı, beyan edildi.
+- Kırılması taşınanlar: Kannûr 1505-10-18 (öncesi boşluk), Sofala 1505-09-01, Kilve 1505-07-24. Yeni maddeler: m-952127..m-952130.
+- m-038829'un kamerası Elmina ve Luanda'ya bakıyor; m-009965'te V. Afonso; m-015703'ün kaynağı ve çelişki notu yazıldı.
+- Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
 ## Çeviri isteyen maddeler
 
-m-952001..m-952126 (hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
+m-952001..m-952130 (hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
 
 ## Silinen ikiz maddeler
 
-Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kaynağı kalana eklendi.
+Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kaynağı ya da ayrıntısı kalanda yoksa ona taşındı. 30.12.2026 denetimi altı ikizde (m-038629, m-038636, m-011572, m-011337, m-025715, m-014410) bunun eksik kaldığını buldu; metin, kaynak ve notlar kalanlara taşındı.
 
 | Silinen | Kalan | Olay |
 |---|---|---|
@@ -116,7 +126,7 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 - Cezîretülhadrâ'da Kastilya dönemi 26 Mart 1344 - Temmuz 1369 sonu; m-008349 ve m-008653 bu günlere taşındı (harita 1 Ocak 1344'te şehri hâlâ Merînî gösteriyordu).
 - Yeni maddeler m-952093..m-952124. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
 - Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
-- Bulgu turunda yeni ya da metni değişen, çeviri isteyen: m-952125, m-952126, m-952099, m-009874, m-010391, m-010393, m-015703, m-038576, m-038705, m-038797, m-038806, m-038831; yeni ad «Vattâsîler».
+- Bulgu turunda yeni ya da metni değişen, çeviri isteyen: m-952125, m-952126, m-952099, m-009874, m-010391, m-010393, m-015703, m-038576, m-038705, m-038797, m-038806, m-038831, m-009964, m-009965, m-010020, m-011334, m-011571, m-952127..m-952130; yeni ad «Vattâsîler».
 
 ## Bulgu kararları (r/BULGU-IBERYA.tsv, Sonnet'in baktığı Portekiz 025-153 kareleri)
 
@@ -145,8 +155,8 @@ Kare numarası Portekiz çekimindedir. «ESKİ KOŞU»: yayındaki harita ya da 
 | 078 | Buru Portekiz renginde | ESKİ KOŞU | Kayeli (Ternate, 1575-1656) dalda var. |
 | 079 | Arzila 1577 | ESKİ KOŞU | Dalda 1577-1589 Portekiz. |
 | 086 | Luanda ve Benguela 1641 | ESKİ KOŞU | İşgal dalda var; başı ağustosa alındı (Boxer). |
-| 089 | Luanda'nın geri alınışı ocakta | GERÇEK, düzeltildi | m-038806 1648-08-24'e alındı; ikizi m-025715 silindi. Gün zayıf (EBSCO özeti). |
-| 098 | Évora 1663 işgali haritada yok | GERÇEK, düzeltildi | 22 Mayıs - 24 Haziran 1663 (López-Salazar Codes, 2014, s. 159); m-952126. |
+| 089 | Luanda'nın geri alınışı ocakta | GERÇEK, düzeltildi | m-038806 ve iki şehrin işgal sonu 18 Ağustos 1648 (Oliveira Pinto, África-USP 29-30); ikizi m-025715 silindi. İlk yazılan 24 Ağustos bir özet sayfasındandı, yanlıştı. |
+| 098 | Évora 1663 işgali haritada yok | GERÇEK, düzeltildi | 22 Mayıs - 24 Haziran 1663 (López-Salazar Codes, 2014, s. 160); m-952126. |
 | 102, 112, 113 | Madrid 1706, Lizbon 1808 işgalleri | ESKİ KOŞU | İkisi de dalda var. |
 | 132 | Timor'un doğusu 13 Ağustos 1860'ta boş | GERÇEK, düzeltildi | Kırılma 23 Ağustos'taydı, m-015703 ona hizalandı. Onay günü çelişkili (CELISKI-DEFTERI). 1769-1860 iç bölge boşluğu beyanlı. |
 | 135, 137, 153 | Makao ve Lifau komşu renginde | GERÇEK, motor listesi | Veride ikisi de Portekiz; koşu küçük dış toprağı çizmiyor. |

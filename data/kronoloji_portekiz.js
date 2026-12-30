@@ -116,8 +116,8 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-009965","toprak":true,  t:"1471-08-28", gun:"28 Ağustos 1471 (TDV); 24 Ağustos Arzila'nın alınışıdır", b:"Tanca'nın fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tanca",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"I. Afonso döneminde Portekiz, Cebelitarık Boğazı'nın kilit limanı Tanca'yı ele geçirdi; Ceuta ile birlikte boğazın Afrika yakasında iki kalıcı üs kuruldu. Fas kıyısındaki bu ağ, sonraki yüzyılda Sa'dî hanedanına karşı sürdürülecek uzun mücadelenin zeminini oluşturdu.",
-  kaynak:"TDV `tanca`: Portekizliler \"Tanca'yı 28 Ağustos 1471'de işgal ettiler\"" },
+  d:"V. Afonso döneminde Portekiz, Cebelitarık Boğazı'nın kilit limanı Tanca'yı ele geçirdi; Ceuta ile birlikte boğazın Afrika yakasında iki kalıcı üs kuruldu. Fas kıyısındaki bu ağ, sonraki yüzyılda Sa'dî hanedanına karşı sürdürülecek uzun mücadelenin zeminini oluşturdu.",
+  kaynak:"TDV `tanca`: Portekizliler \"Tanca'yı 28 Ağustos 1471'de işgal ettiler\" · TDV «Portekiz»: «'Afrikalı' lakaplı V. Alfons zamanında (1438-1481) Tanger (Tanca) zaptedildi (1471)» · H. Morse Stephens, Portugal (1891): 1471, üçüncü sefer", ic_not:"30.12.2026: metindeki «I. Afonso» V. Afonso olarak düzeltildi. Dias (Estratégica 5) Tanca için Eylül 1471 der; TDV günü kaldı (silinen m-038629 kaydından)." },
 
 { kimlik:"m-010121","toprak":true,  t:"1482-01-19", b:"São Jorge da Mina (Elmina) kalesi inşa edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Elmina (São Jorge da Mina)",
   etiket:["ekonomi","toprak-kazanc","konu-askeri","konu-ekonomi","konu-imar"],

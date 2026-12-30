@@ -2202,3 +2202,7 @@ Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kı
 - Elvas'ın Portekiz'e geçişi: Stephens ve Treccani 1226 · Évora tezi 1229-1230 (yalnız içindekiler okundu). 1230 yazıldı.
 - Maskat 1650: TDV Nâsır b. Mürşid der, silinen iki ikiz Sultân b. Seyf diyordu. TDV kaldı.
 - Tortosa 1650: 3 ya da 5 Aralık. GEC'in günü (3) yazıldı.
+- Luanda'nın geri alınışı 1648: Oliveira Pinto (África-USP 29-30) teslim 18 Ağustos · EBSCO özeti 24 Ağustos (varış cümlesi, dayanak sayılmadı) · LoC Country Study Mayıs 1648 · Boxer yalnız Ağustos. 18 Ağustos yazıldı.
+- Toro sonrası antlaşma: EB1911 ve Stephens Alcântara 1478 · atlas Alcáçovas 4 Eylül 1479 (EVE). 1479 kaldı; iki ayrı antlaşma olabilir. HAKEM BEKLİYOR.
+- V. Afonso'nun ikinci Fas seferi: EB1911 1461 · Stephens 1464. 1464 yalnız notta. AÇIK.
+- Tanca 1471: TDV 28 Ağustos · Dias (Estratégica 5) Eylül 1471. TDV kaldı.
