@@ -206,12 +206,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün birincil bildiri metniyle doğrulandı. Aynı kaynak Deputy-Commissioner Romilly'nin daha önceki yetkisiz ilanını anar (23 Ekim günü yalnız arama özetinde, sayfada gün okunmadı). 1888 koloni ve 1906 Papua devri bu sayfada okunmadı (yardımcı cümle)." },
 
-{ kimlik:"m-016379","toprak":true,  t:"1888-09-09", b:"Şili Rapa Nui'yi (Paskalya Adası) ilhak etti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","toprak-kazanc","rapa-nui"], yer_id:"", odak_yer:["Rapa Nui (Paskalya Adası)"], taraflar:["rapa-nui"],
-  d:"Şili Donanması'ndan Policarpo Toro, 9 Eylül 1888'de Rapa Nui ile Şili arasında 'ilhak anlaşması' imzaladı; adanın yerli yönetimi sona erdi, ada sonradan koyun çiftliği olarak kiralandı.",
-  kaynak:"Memoria Chilena (Şili Ulusal Kütüphanesi), «Incorporándola al territorio chileno» (memoriachilena.gob.cl/602/w3-article-94620.html) — sayfa AÇILDI: Policarpo Toro, Angamos korvetiyle adayı «9 de septiembre de 1888» devraldı; cesion actasını kral Atamu Tekena ve Şefler Konseyi imzaladı.",
-  ic_not_ham_gun:"9 Eylül 1888 (Memoria Chilena; ayrıca atlasın `rapa-nui` künyesiyle uyumlu)", gun:"9 Eylül 1888",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün doğrulandı. Hukukî tartışma: Revista de Marina makalesi (arama özeti, sayfa 403) imzacıların aile reisleri olduğunu, Atamu Tekena'nın kral sayılmasının yanlış olduğunu; başka çalışmalar sözleşmenin Şili tarafından onaylanmadığını öne sürer — bu iddialar açılmadığı için d'ye eklenmedi." },
 
 { kimlik:"m-016587","toprak":true,  t:"1899-12-02", b:"Üçlü Sözleşme Samoa'yı böldü: Almanya Upolu–Savaii'yi, ABD Tutuila ve doğu adaları aldı; Britanya Samoa iddialarından vazgeçti", tur:"antlasma", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","antlasma","diplomasi","almanya"], yer_id:"Apia", taraflar:["almanya","abd","ingiltere"],
@@ -278,26 +272,8 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Doğrulama 29 Ekim 2026: gün ABS yıllığıyla (arama özeti, PDF tam açılmadı) doğrulandı; MoAD yalnız 1911 yılını verir. Madde, 1901–1911 arası bölgenin hukuken Güney Avustralya eyaletinde kaldığını varsayar (ABS: 1911'de devredildi)." },
 
 // ── AVUSTRALYA-II: Pasifik zincir kırılmaları (Samoa · Tahiti · Yeni Zelanda · Vanuatu) ──
-{ kimlik:"m-015356","toprak":true,  t:"1842-09-09", b:"Kraliçe IV. Pomare Fransız himayesini kabul etti — Papeete Pomare krallığından Fransız idaresine geçti", tur:"antlasma", onem:3, dunya:1, kapsam:"ic",
-  etiket:["konu-siyasi","antlasma","toprak-kayip","fransa"], yer_id:"Papeete", taraflar:["tahiti","fransa-cumhuriyet"],
-  ic_not_ham_d:"Kraliçe IV. Pomare ve ileri gelen şefler 9 Eylül 1842'de Fransa'dan himaye istedi; Amiral Dupetit-Thouars bunu kabul etti. Antlaşmayla kraliçe iç denetimi korudu, dış ilişkiler ve savunma Fransa'ya geçti; atlasta himaye, koruyan devletin `s:` kaydıyla gösterilir.", d:"Kraliçe IV. Pomare ve ileri gelen şefler 9 Eylül 1842'de Fransa'dan himaye istedi; Amiral Dupetit-Thouars bunu kabul etti. Antlaşmayla kraliçe iç denetimi korudu, dış ilişkiler ve savunma Fransa'ya geçti.",
-  kaynak:"World Statesmen, French Polynesia (worldstatesmen.org/Fr_Polynesia.html) — sayfa AÇILDI: «9 Sep 1842 ... a French protectorate»; Britannica «Tahiti» (yıl). FranceArchives kaydı sayfası JS ile yüklendiği için açılamadı.",
-  gun:"9 Eylül 1842 (World Statesmen; aynı sayfanın bayrak başlığı 11 Eylül der)",
-  ic_not_d:"Doğrulama 29 Ekim 2026: gün World Statesmen ile doğrulandı (aynı sayfada 11 Eylül çelişkisi var, ana kronoloji 9 Eylül); hakemli kaynak (Cambridge/Journal of Pacific History) bulunamadı. «Kraliçe iç denetimi korudu» ifadesi arama özetinden gelir, tam metin sınanmadı." },
 
-{ kimlik:"m-016597","toprak":true,  t:"1900-03-01", b:"Almanya Apia'da bayrak çekti — Batı Samoa Alman Samoası oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","toprak-kazanc","almanya"], yer_id:"Apia", taraflar:["samoa-kralligi","almanya"],
-  d:"2 Aralık 1899 tarihli Üçlü Sözleşme'nin ardından Almanya, 1 Mart 1900'de Upolu'daki Mulinu'u Yarımadası'nda İmparatorluk bayrağını çekerek Batı Samoa'yı resmen devraldı; 1889 Berlin Senedi'nin tarafsızlık rejimi sona erdi.",
-  kaynak:"Te Papa Tongarewa (collections.tepapa.govt.nz/topic/10134): «hoisting of the imperial German flag at Mulinu'u Peninsula on the island of Upolu in Samoa on March 1, 1900» (yerleşim kaydındaki alıntı) · Te Papa, German-Pacific relations: the precolonial period — sayfa AÇILDI (1899 Üçlü Anlaşma Samoa'yı doğu-batı böldü).",
-  gun:"1 Mart 1900 (Te Papa)",
-  ic_not_d:"Doğrulama 29 Ekim 2026: Te Papa'nın kuruluş-günü sayfası (topic/10134) bu oturumda yeniden açılmadı, alıntı Apia kaydından devralındı; 2 Aralık 1899 Sözleşme günü ABD antlaşmalar derlemesinden (arama özeti)." },
 
-{ kimlik:"m-016600","toprak":true,  t:"1900-04-17", b:"Tutuila ve Aunu'u şefleri adaları ABD'ye devretti — Amerikan Samoası başladı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","toprak-kazanc","abd"], yer_id:"Pago Pago", taraflar:["samoa-kralligi","amerikan-samoasi"],
-  d:"Tutuila ve Aunu'u devir senedi Pago Pago'da 17 Nisan 1900'de, ABD bayrağı çekilmeden hemen önce imzalandı; Manuʻa adaları daha sonra, 1904'te katıldı.",
-  kaynak:"Library of Congress kaydı, «Historical sketch of the naval administration of the Government of American Samoa, April 17, 1900–July 1, 1951»; Tutuila ve Aunu'u devir senedi «on the 17th day of April, 1900, immediately prior to the raising of the United States Flag» (Pago Pago yerleşim kaydındaki alıntı). U.S. Department of the Interior OIA (doi.gov/oia/islands/american-samoa).",
-  ic_not_ham_gun:"17 Nisan 1900 (LOC kaydı)", gun:"17 Nisan 1900",
-  ic_not_d:"Doğrulama 29 Ekim 2026: LOC kaydı bu oturumda yeniden açılmadı, alıntı yerleşim kaydından devralındı. Manuʻa 1904 cümlesi `amerikan-samoasi` künyesinden." },
 
 { kimlik:"m-015309","toprak":true,  t:"1840-02-06", b:"Waitangi Antlaşması: Birleşik Kabileler Konfederasyonu dönemi sona erdi, Kuzey Maori İngiliz egemenliğini tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","antlasma","toprak-kayip","yeni-zelanda"], yer_id:"Waitangi (Bay of Islands)", taraflar:["yeni-zelanda-birlesik-kabileler","yeni-zelanda","ingiltere"],

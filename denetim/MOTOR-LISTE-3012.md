@@ -103,3 +103,40 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | `cungar` sonu | 1758 yerine 1759 ya da Tarım'da Hocalar arası | Kaşgar, Yarkent, Hotan ve komşuları 1759'a dek `cungar`, künye 1758'de bitiyor | Künye ya da veri kararı |
 | Geçici Sibirya Hükûmeti ve Ufa Direktuvarı | 1918-06 - 1918-11-18 | Omsk, Semipalatinsk, Petropavlovsk, Akmola ve çevresi beyanlı boşluk | Künye ve renk yok |
 | Afganistan'ın dönemli adı | 1973-07-17 cumhuriyet ve sonrası | Harita 1996'da da "Afganistan Emirliği" yazıyor | Künye adı değişikliği |
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+### Altın Orda gezisinin künye istekleri (30.12.2026)
+
+| İstek | Dönem | Bugünkü durum | Tür |
+|---|---|---|---|
+| Avar hanlığı (Hunzah) | 1813'e dek, ardından Rusya'ya bağlı 1843'e dek | 1813'e dek beyanlı boşluk, 1813-1843 Rus rengi (Baddeley 1908, s.130, 236, 253) | Künye ve renk yok |
+| Terek ağzındaki Tümen beyliği | 1502-1589 | Beyanlı boşluk (Trepavlov 2016, s.55, 111, 200, 328; Belokurov 1889) | Künye ve renk yok |
+| Akdağlı hocalar (Kaşgar, Yarkent, Hotan) | 1758-1759 | Beyanlı boşluk (UNESCO HCCA V, s.203-204) | Künye ve renk yok |
+| Hotan İslâm Emirliği | 1933-04 - 1934-07 | Beyanlı boşluk (Forbes 1986; UNESCO HCCA VI, s.384) | Künye ve renk yok |
+| Orenburg Kazak hükûmeti (Dutov) | 1918-07-07 - 1918-11-18 | Beyanlı boşluk (Ganin'in Dutov yayını) | Künye ve renk yok |
+| Aday boyu (Üstyurt, Beyneu) | 1847-1873 | Beyanlı boşluk (UNESCO HCCA VI, s.41) | Künye ve renk yok |
+| `kumuk-samhalligi` başlangıcı | 1578 yerine en geç 1555 (Belokurov 1889: şamhalın Moskova'ya elçisi) | Tarki 1501-1578 Safevî | Künye değişikliği |
+
+## Güneydoğu Asya'nın kalanı gezisi (gezi-gda3-3012)
+
+| Not / konu | Gereken değişiklik | Etki | Durum |
+|---|---|---|---|
+| Blambangan | Doğu Cava'da 1478 sonrası için künye (Hall 1981, s. 301-308) | Banyuwangi, Pasuruan beyanlı boşluk | Künye yok |
+| Batı Borneo sultanlıkları | Sambas, Sukadana, Landak için künye | 1405-1819 arası beyanlı boşluk | Künye yok |
+| Sumbawa krallıkları | Bima, Sumbawa için künye | Gowa'dan önce ve sonra beyanlı boşluk | Künye yok |
+| `filipin-commonwealth` boyası | `harita:"abd"` yerine kendi rengi ya da `amerikan-filipinleri` | 1935-1946 haritada "Amerika Birleşik Devletleri" yazıyor; 1934'te "Amerikan Filipinleri" yazıyor | Renk kararı |
+| Güney Vietnam Cumhuriyeti 1975-76 | Geçici Devrimci Hükûmet künyesi | Güney bu 14 ay `vietnam-dc` renginde | Künye yok |
+| Doğu Cava'da kırmızı parça | Yaklaşık 7,9 G, 114 D'de küçük yabancı renkli petek parçası | Yalnız görüntü | Motor çıktısı, sebep ölçülmedi |
+| `singapur-kolonisi` künyesi | `harita:"ingiliz-malaya"` kaldırılsın; kendi rengi `renkler.py`de var (#188a24) | 1957-08-31 - 1959-06-03 arasında bütün Malaya'nın üstünde "Singapur Kolonisi" yazıyor (aynı `harita:` anahtarını Malezya da kullanıyor) | Künye kararı |
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+### Orta Asya ikinci gezisinin künye istekleri (30.12.2026)
+
+| İstek | Dönem | Bugünkü durum | Tür |
+|---|---|---|---|
+| Duğlat beyliği (Mirza Ebûbekir; Kaşgar, Yarkent, Hotan) | 1480-1514 | Beyanlı boşluk (Tarikh-i-Rashidi; UNESCO HCCA V) | Künye ve renk yok |
+| `yarkent-hanligi` bağlılığı | 1680-1705 Cungar'a bağlı (UNESCO HCCA V, s.183, 194; son yıl 1696 da veriliyor) | `tabi:` yok | Künye değişikliği |
+| Hezâreler (Orta Afganistan) | 1819-1893 | Beyanlı boşluk (UNESCO HCCA V, s.299; VI, s.432) | Künye ve renk yok |
+| Künye maddesi m-024651 | 1465 | Dayanağı Vikipedi; Rashidi Yarkent'i yaklaşık 1468-69, Kaşgar'ı 1480 verir | Künye maddesi |
+| Künye maddesi m-025876 | 1680 Turfan | Harita 1679 (UNESCO HCCA V, s.149, 157) | Künye maddesi |
+<!-- GEZI-ORTAASYA2-3012-SON -->

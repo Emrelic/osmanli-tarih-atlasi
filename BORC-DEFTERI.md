@@ -3556,6 +3556,18 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-GDASYA-3012-11: komşudan alınan günlerin ölçümü (30.12.2026, 544 dilim): 346 uçta komşu, künye ya da madde kaynağı günü yazıyor; 104 uçta kaynak adı var ama metni günü yazmıyor; 6 uçta hiç kaynak yok (Shexian ve Longquan çevresi 1853-02-24, Ternate 1663-05-01, Kedah 1821-11-12, Padang 1795-08-18, Banda 1810-08-09). 110 ucun hepsi kayıtta beyan edildi, doğrulanmadı ("KOMŞU KAYNAK ÖLÇÜMÜ" ile aranır).
 - [ ] B-GEZI-GDASYA-3012-12: kendi örneklemi 12 kayıt (30.12.2026): VAR 2, BEYANLI 7, BEYANSIZ 1 (m-025480, düzeltildi), YANLIŞ 0, AÇILAMADI 2 (m-025288 ve m-025010: TDV'ye istek yasaktı). Ayrıca Yarlung'un kaynağı yalnız Lhasa kaydından izlendi. Ayrıntı: `denetim/GEZI-GD-ASYA-3012.md`.
 
+## B-GEZI-GDA3-3012 — Güneydoğu Asya'nın kalanı harita gezisi (dal `gezi-gda3-3012`, 30.12.2026)
+
+- [ ] B-GEZI-GDA3-3012-1: daldaki yeni noktalar ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [ ] B-GEZI-GDA3-3012-2: günü ya da sonu okunan metinde olmayan, beyanla duran kayıtlar: Tidore'nin gerçek sonu; Yogyakarta 5 Eylül 1945; Palawan, Butuan, Dagupan, Batangas'ta Japon işgalinin başı; Kuzey Borneo doğu kıyısında Sulu hâkimiyetinin başı; Lampung 1527-06-22 (komşudan); Nha Trang 1777 ve 1788-1802; Terengganu, Kedah ve Johor'un 1941-45 günleri; delta illerinin 1735/1749 sınırı. "UÇ BEYANI" ve "BEYANLI YAKLAŞIKLIK" ile aranır.
+- [ ] B-GEZI-GDA3-3012-3: dayanağı hâlâ zayıf maddeler (okunmuş kaynak bulunamadı): Brunei m-030729 (1967), m-031116 (1979), m-031318 (1984) Britannica; Brunei m-030420 Vikipedi; Surakarta m-029886 (1946) Vikipedi; m-029770 (Osmeña, 27 Şubat 1945) doğrulanmadı; m-028586 (Senato onayı, 6 Şubat 1899) günü teyitsiz; m-029897 ve m-029911 (Genel İlişkiler Antlaşması) hukuk sitesinden; Vietnam 1945 maddeleri m-029772, m-029809, m-029810 popüler sitelerden; m-023570, m-023572 (Bạch Đằng 1288) Hall ve LoC'de okunan bölümlerde günüyle yok.
+- [ ] B-GEZI-GDA3-3012-4: Kedah, Kelantan, Terengganu ve Perlis'in Ekim 1943-Eylül 1945 arasında Siyam idaresine verilmesi okunan metinlerde bulunamadı; işgal satırı baştan sona Japonya.
+- [ ] B-GEZI-GDA3-3012-5: Filipin Birinci Cumhuriyeti (1899) yalnız Malolos çevresinde; Luzon'un cumhuriyet elindeki öteki illeri için yer yer tarih okunmadı.
+- [ ] B-GEZI-GDA3-3012-6: güney Vietnam 1975-04-30 ile 1976-07-02 arasında `vietnam-dc`; dönemin Güney Vietnam Cumhuriyeti (Geçici Devrimci Hükûmet) için künye yok.
+- [ ] B-GEZI-GDA3-3012-7: 1945-03-09 - 08-25 Japon idaresi yalnız Cochinchina'da ve Hanoi çevresinde işaretli; Kuzey Annam, Tonkin'in öteki illeri ve Laos için yer yer gün okunmadı. Güney Annam'da (Nha Trang, Phan Rang, Quy Nhơn) `isg:` yok.
+- [ ] B-GEZI-GDA3-3012-8: Golok (post-it #703) 1912 öncesi sahipsiz; Yushu 1732-1912 Qing olarak yazıldı (Rockhill 1891), Golok bu düzenin dışında sayılıyor. Not #703 kapatılmadı. #704 (Baishan, 1949 öncesi) araştırılmadı.
+- [ ] B-GEZI-GDA3-3012-9: Malezya ve Singapur'un popüler ya da kurum sitesine dayanan maddeleri (m-029881, m-029982, m-030452, m-030585, m-030709, m-030749, m-030785, m-030824, m-030846, m-031232) için akademik kaynak okunmadı.
+- [ ] B-GEZI-GDA3-3012-10: akademik kaynağı bu oturumda okunmayan, teyitsiz duran eski maddeler: m-025910 (Klungkung 1686), m-025577 (Po Rome 1627), m-030729 (Brunei 1967), m-031116 (Brunei 1979), m-028817 (Mukden 1912, kaynaksız). Hall 1981'de Brunei 1967/1979 ve Klungkung geçmiyor.
 - **DEVAM NOTU (gezi-arap4-3012, 30 Aralık 2026):** Arap gezisinde 9 künye gezildi (252 madde); cezayir, Libya künyeleri, Fas, Maşrık, Arabistan, Sudan BAKILMADI. Ayrıntı ve doğrulanamayanlar (1329/1357 Tunus, 1550 Cerbe, 1551 Sûs-Kayrevan, XIV.-XVI. yy Fizan): denetim/GEZI-ARAP4-3012.md. #716 ve #717 açık.
 
 ## GEZI-ARAP4-3012 — Libya, Suriye, Lübnan, Irak, Filistin, Ürdün gezisinden kalanlar (30.12.2026, dal gezi-arap4-3012; ayrıntı denetim/GEZI-ARAP4-3012.md)
@@ -3625,3 +3637,130 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] **B-SV-2 — günü okunmayanlar:** Mérida, San Cristóbal, Guanare, Barinas ve Calabozo'nun 1812'de kralcılara geçişi (teslim günü yazıldı); Mérida ve San Cristóbal'ın 1814 düşüşü (Caracas'ın günü); Barinas ve Guanare 1814 başı (yıl). Carora ve Calabozo 1813-14'te İspanyol gösterilir, kimde olduğu okunmadı.
 - [ ] **B-SV-3 — Seâlibe:** Mercier, şeyhlerin Cezayir'e önce yalnız vergi yükümlülüğüyle hâkim olmasını olası sayar; 1439'dan beri kesintisiz yönettiklerini söyleyen kaynak okunmadı. Dellîs boş kaldı. A. Amara'nın «Alger, de la fondation ziride à la capitale régionale» makalesi okunamadı (bağlantı kurulamadı).
 - [ ] **B-SV-4 — renk:** `birlesik8-3012` verisiyle iki yeni çakışma çıkıyor (ammarogullari ile merini 4,9; ispanya ile yanomami-halklari 6,8). Son uç alınınca ayrılacak. İki künye ve on maddenin 29 dil çevirisi yok.
+- [ ] B-BIRLESIK-3012-T6-8: "ABİ MERKEZ" uzaklık taraması (350 km üstü, betikle). Bugünkü dalların getirdiği 98 dilimden yalnız Sarıkamış yanlıştı (Adana'ya bağlı 1832-1841 Mısır dilimi, 730 km) ve silindi; ötekiler aynı devletin başkenti ya da eyalet merkezi. Eski kayıtlarda bakılmamış 37 dilim var: Rabat, Velîlâ, Kasrülkebîr, Tanca, Melîle ve Tilimsan'ın Roma dönemi (merkez Şerşel, 370-868 km), Tibet'te Rutog, Gar, Saga, Nyima ve Ngamring (merkez Lhasa), Zhengding, Trablus, Herat, İstanköy, Hakata, Leknev, Fachi, Tobruk. Repton (merkez Derby) yanlış eşleşmedir, hata değildir.
+- **B-EMRELIC-3012-VD2** · viki-dunya2: ① Labuan 1946-04-01→1948-02-01 `malaya-birligi` ve sonraki `ingiliz-malaya` dilimi TEYİTSİZ/şüpheli (NLB Labuan'ı üye saymıyor; 1946-07-15 Kuzey Borneo Taç kolonisine katılım m-029900) — Straits Settlements (Repeal) Act 1946 okunup dilim düzeltilmeli. ② `devletler.js` moritanya, angola, meiji-japonya, danimarka-hindistani, fas-ispanyol-himayesi, fed-malay künye maddelerinde Vikipedi/Britannica/worldstatesmen dayanağı sürüyor (bu turun 4 commit'i dışı). ③ m-001846/1848/2416 birincil metni Wikisource aktarımından; eleştirel neşir görülmedi. ④ Malaya SI 1948/108 metni okunmadı.
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+## B-GEZI-ALTINORDA-3012 — Altın Orda ve ardılları harita gezisi (dal `gezi-altinorda-3012`, 30.12.2026)
+
+- [ ] B-GEZI-ALTINORDA-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [ ] B-GEZI-ALTINORDA-3012-2: Buzuluk 1736 yıl düzeyindedir; Rıçkov Kirilov'un dönüşünü anlatır, kuruluş günü okunmadı. İlek'te gün kuruluş izninindir (16 Şubat 1737), yerleşme günü okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-3: Uralsk'ta Kazak hükûmetinin başladığı gün (1918) okunmadı; 1918-11-18 ile 1919-01-21 arası Kolçak dönemi beyandır.
+- [ ] B-GEZI-ALTINORDA-3012-4: Üstyurt kuzeyi ve Beyneu 1847-1873 beyanlı boşluk (birlesik6-3012 ile aynı): Aday boyunun künyesi yok (MOTOR LİSTESİ).
+- [ ] B-GEZI-ALTINORDA-3012-5: Saraycık 1640'tan sonrası: kentin terk yılı ve sonraki sahibi için kaynak okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-6: Tambov ve Voronej çevresi 1441'den sonra haritada boş; bozkırın sahibi okunmadı. Zaural Başkurt ilinin Küçüm'e bağlılığı şüpheli (Miller, s.198), beyan yazıldı.
+- [ ] B-GEZI-ALTINORDA-3012-7: Kabartay ile Kuzey Osetya çevresinde boyasız şerit: eski yerleşim noktası yok (Alagir, Buron ve Kazbegi 1918-1921'de başlıyor).
+- [ ] B-GEZI-ALTINORDA-3012-8: Hunzah ile Tlyarata 1813-10-24'ten önce beyanlı boşluk, 1813-1843 Rusya'ya bağlı Avar hanlığı olarak Rus renginde (Baddeley, s.90, 130, 236, 253, 295-296): Avar hanlığının künyesi yok (MOTOR LİSTESİ). Gimry Aralık 1829'dan önce boşluk.
+- [ ] B-GEZI-ALTINORDA-3012-9: Tarki 1501-1578 hâlâ Safevî: şamhalın 1555 ve 1557'de Moskova'ya kendi elçisini yolladığı okundu (Belokurov, giriş); künye 1578'de başlıyor. 1607'den sonra İran şahına bağlılık derecesi okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-10: Hamzad 1834'te Hunzah'ı birkaç ay tuttu, öncesinde Avaristan'ın geri kalanını aldı (Baddeley, s.284-287); günleri okunmadı, harita o yıllarda Rus gösterir.
+- [ ] B-GEZI-ALTINORDA-3012-11: Karaçay 1828-11-03 günü teyit edilmedi. Terek kalesinin 1567, 1572 ve 1589 yılları atlasın kendi maddelerinden; kaynakları bu gezide yeniden açılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-12: Kabartay 1774, Maykop 1864, Taganrog 1739 ve Buryat 1631 KASA'nın uyumsuz-3012 dalında; bu gezide dokunulmadı.
+- [ ] B-GEZI-ALTINORDA-3012-13: "MADDE YOK" veren kareler (Gulca 1946-06-27, Kabartay 1557-07-01, Kumuk 1786, Kafkas İmamlığı 1832-10-29 ve 1840-03-08): görüntüsü alınamadı, bakılmış sayılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-14: Sarapul 1596, Birsk 1663 ve Kungur 1648 öncesinde boş: aşağı Belaya ile Kama kıvrımının sahibi okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-15: Kazan künyesinde yakın maddeler var, mükerrerlik kararı verilmedi: 1487-01-01 ile 1487-07-09/10 (vasallık), 1552-01-01 ile 1552-01-15 (Yâdigâr).
+
+## GEZI-ARAP5-3012 — Mısır, Fas, Merînî, Umman, Körfez gezisinden kalanlar (30.12.2026, dal gezi-arap5-3012; ayrıntı denetim/GEZI-ARAP5-3012.md)
+- **Fas'ta 1907-1912 işgalleri (yukarıdaki gezi-arap4 satırı): ÖDENDİ.** Vecde, Dârülbeyzâ, Fas, Miknâs, Rabat, Selâ, Arâiş, Kasrülkebîr için `isg:` yazıldı (Bernard, Le Maroc, 1916; okundu).
+- **Gwadar (yazılmadı):** 1792'den Umman'ın (Lorimer I/1 s. 601-603, okundu). 1958'de Pakistan'a devri açık akademik kaynakta okunamadı (QDL, Iranica, loc.gov 403). Mekran'da 1947 öncesi komşu nokta yok; tek nokta bütün kıyıyı boyar.
+- **Katye ve Feremâ:** 9 Haziran 1967 sonrası İsrail işgal dilimi yok. Kaynak aranmadı.
+- **Dâr Masalit, Kebkâbiye 1884 sonrası:** künye yok, komşu sahibin renginde.
+- **Mombasa 1814-1837 (Mezrûî valileri):** Umman'a vergiyi kesip direndiler (Miles II s. 329-338, okundu); künye yok, harita Umman-Zengibar gösteriyor. 1824-1826 İngiliz himayesi (Miles II s. 330-331) de yazılmadı.
+- **Merakeş 1374 sonrası ayrı Merînî kolu** ve Medea 1370-1372, Annaba 1357: Mercier II'de geçiyor, haritaya yazılmadı.
+- **İfrîkıye 1348:** 14 noktanın (Sfaks, Mehdiye, Benzert, Bâce ve ötekiler) Merînîlerden Hafsîlere geçiş günü Mercier II'de yok; Kayrevan ve Sûse'nin Temmuz 1348 ucu beyanla kullanıldı. İbn Haldûn çevirisi (de Slane) bu soru için okunmadı.
+- **Timbuktu ve Gao 1591:** haritadaki 13 Mart Tondibi savaşının günüdür. Timbuktu'nun alınışı ve Gao'nun boşaltılması sonradır; gün okunan metinlerde yok. Hunwick 2003 bu soru için okunmadı; uç taşınırsa Songay künyesinin bitişi de taşınmalı.
+- **Gābis, Tozer, Nefta 1347-1349:** şeyhleri Merînîlere bağlılık bildirdi (Mercier II s. 291), haritada Hafsî kaldı.
+- **Medea 1350:** Ebû Sâbit'in kısa süreli alışı ve Ebü'l-Hasan'ın geri dönüşü (Mercier II s. 302-303) yazılmadı.
+- **Sîva 1914-1916:** Wavell s. 36 vahayı Senûsîlerin kalesi sayar; harita Ekim 1916'ya kadar İngiliz işgali gösteriyor.
+- **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).
+
+- [ ] B-ABI-OSMANLI-3012 (30.12.2026): Osmanli cografyasi abi merkez turu kismi. 41 dilimde merkez adi eslesmedi, 13 dilime "merkez gunu kaynaksiz" beyani, 756 dilimin merkez kaynagi okunup sinanmadi. Ayrinti denetim/ABI-OSMANLI-3012.md.
+- [ ] B-ABI-OSMANLI-3012-2 (30.12.2026): 30 merkezde 121 merkez donemi ACILAMADI (cogu TDV; Iranica 403). KARAR: Iskodra zeta 1360-1396 (hrv. enc. ve TDV alintisi 1396 oncesi Osmanli der). Iskodra 29.04.1991 ve Nahcivan 18.10.1991 gunleri teyitsiz. Yanbolu ve Babaeski 1410 Musa arasi yok. Ayrinti denetim/ABI-OSMANLI-3012.md.
+- [ ] B-ABI-OSMANLI-3012-3 (30.12.2026): 121 merkez dönemi AÇILAMADI: DOĞRULANMIŞ SAYILMAZ (merkez: dönem sayısı — gösterilen kaynağın açılamama nedeni). Bu merkezlere bağlı abi dilimleri de sınanmamıştır. 30 merkez dışındaki merkezler hiç sınanmadı.
+  - Lugos (Lugoj): 11 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 8, LoC açılamadı 2, diğer (bu turlarda açılıp okunmadı) 1
+  - Behisni (Besni): 10 — TDV (istek atılmadı) 10
+  - Temeşvar: 8 (3 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 6, LoC açılamadı 2
+  - Tebriz: 7 — TDV (istek atılmadı) 5, Iranica 403 2
+  - Cizre: 7 — TDV (istek atılmadı) 7
+  - Urfa: 7 — TDV (istek atılmadı) 7
+  - Kütahya: 6 — TDV (istek atılmadı) 6
+  - Ahıska: 6 — TDV (istek atılmadı) 6
+  - Haram (Banatska Palanka): 6 — TDV (istek atılmadı) 5, diğer (bu turlarda açılıp okunmadı) 1
+  - Mora (Tripoliçe): 5 — TDV (istek atılmadı) 4, diğer (bu turlarda açılıp okunmadı) 1
+  - Avlonya: 5 — TDV (istek atılmadı) 4, diğer (bu turlarda açılıp okunmadı) 1
+  - Belgrad: 5 — TDV (istek atılmadı) 3, diğer (bu turlarda açılıp okunmadı) 2
+  - İznik: 4 (4 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 4
+  - Rudnik: 4 — TDV (istek atılmadı) 2, diğer (bu turlarda açılıp okunmadı) 2
+  - İstanbul: 4 — TDV (istek atılmadı) 4
+  - İşkodra: 4 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 3, diğer (bu turlarda açılıp okunmadı) 1
+  - Şumnu: 3 (1 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 1, LoC açılamadı 2
+  - Tırnova: 3 (1 dönemde yerine okunmuş kaynak eklendi) — LoC açılamadı 2, diğer (bu turlarda açılıp okunmadı) 1
+  - Hasköy (Haskovo): 3 — TDV (istek atılmadı) 2, LoC açılamadı 1
+  - Ayasuluk (Selçuk): 2 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 2
+  - Küçük Kaynarca: 2 (1 dönemde yerine okunmuş kaynak eklendi) — LoC açılamadı 2
+  - Rusçuk: 2 (1 dönemde yerine okunmuş kaynak eklendi) — LoC açılamadı 2
+  - İzmit: 2 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 2
+  - Şamahı: 2 — TDV (istek atılmadı) 2
+  - Tutrakan: 1 — LoC açılamadı 1
+  - Nahçıvan: 1 — TDV (istek atılmadı) 1
+  - Balçık (Balchik): 1 — LoC açılamadı 1
+  - İşkodra zeta 1360-1396 kararı KAPANDI (ABI3, Ç-ISKODRA-3012): Osmanlı 1393-1395 ayrıldı, m-943220/221. denetle koşulmadı.
+- [ ] B-ABI-OSMANLI-3012-4 (30.12.2026): İşkodra 29.04.1991 ve Nahçıvan 18.10.1991 günleri teyitsiz; Konstantin Balšić’in Danj’ı (1393-1395) atlasta nokta değil, işlenmedi; Sveti Srđ de öyle. E. Malaj (Studime Historike 2024/2) tam metni açılamadı (ih-revista.edu.al 526). Veri değişti: paketle yenile + denetle KASA’da (7e tavanı kaldırılmış, bloke etmez).
+- [ ] B-ABI-OSMANLI-3012-5 (30.12.2026): Güney Dobruca fiilî devir: 17 köy ve Küçük Kaynarca’nın hangi bölgede (21/25/28.09, 01.10.1940) kaldığı okunmadı (Craiova Ek B haritası / L1-L3). m-018131 metnindeki "fiilî devir günü doğrulanmadı" cümlesi eskidi (çeviri borcu doğurmasın diye değiştirilmedi); m-943240 çevirisi yok.
+- [ ] B-ABI-OSMANLI-3012-6 (30.12.2026): Dömeke 1311-1394: 1388 sonu ve 1388-1394 Bizans dilimi doğrulanmadı. Miller 1908 s.346: 1393’te Sırp vali Chlapen elindeyken Bayezid aldı (atlas d: 1394-01-01). s.224: 1310 dolayında Katalanlar Dömeke’yi aldı; s.247: Fadrique dönemi. Hakem gerek: TIB 1 (Koder-Hild) ya da Loenertz; okunmadı. ÇELİŞKİ defterine aktarılacak.
+- [ ] B-ABI-OSMANLI2-3012 (30.12.2026): 121 AÇILAMADI merkez döneminden 80 doğrulandı (çoğu yıl düzeyinde), 1 değişti, 40 KALDI. 9 açık çelişki CELISKI-DEFTERI.md Ç-*-3012 (öncelik Ç-SAMAHI: 1733/1734, m-013446). Ayrıntı denetim/ABI-OSMANLI2-3012.md.
+
+## BORÇ — gezi-arap6 (MAC, 30.12.2026, dal gezi-arap6-3012)
+- Akabe ve Hakl: 1892 öncesi Mısır idaresi için atlasta nokta zinciri yok; el-Vech 1891'e kadar Mısır'a bağlandı.
+- Midyan'ın 1811 başlangıcı ve Yenbu'yla bağı beyanlı; noktanın kendi tanığı aranmadı.
+- Cîcîga 1875-1885: Paulitschke Mısır gücünün Harar çevresinde ve Zeyla yolunda olduğunu yazar, yer adı vermez; dokunulmadı.
+- Seyûn 1700-1848: Yâfiî reislerin künyesi yok; Kesîrî beyanlı yaklaşıklıkla kaldı (motor listesi).
+
+## BORÇ — gezi-arap7 (MAC, 30.12.2026, dal gezi-arap7-3012)
+- Mısır işgalinde şehrin kendi günü bulunamayan uçlar (beyanlı): Karaman girişi, Akşehir, Ilgın, Karahisar ve İshaklı girişi (evrak günü), Konya yolunun boşalması (üst sınır 27 Mayıs 1833), Kütahya'dan çıkış (Mayıs 1833), Birecik ve Urfa girişi (rapor günü 29 Haziran 1839) ile çekilişi (üst sınır 19 Kasım 1840).
+- Isparta ve Burdur 1833: Gencer 2016 s. 650 ve 652 iki şehri Ocak 1833'ten sonra Mısır'ın denetiminde sayar, bitiş vermez; `isg:` yazılmadı, m-943831 toprak:false. Antalya, Manisa, Aydın ve Kayseri `isg:` yazıldı; İzmir (19 Şubat-11 Mart 1833) fiilî Mısır idaresi sayılmadı, m-943828 ve m-943829 toprak:false; Manisa ve Kayseri'nin giriş günü beyanlı.
+- Urfa 1833: Kutluoğlu (Osmanlı Araştırmaları XVII, 1997, s. 284) İbrâhim Paşa'nın çekilirken Urfa'da birlik bıraktığını yazar; bitiş günü yok, yazılmadı.
+- Post-it #738 Zemâr: 1174-1281 zinciri kaynaklı (nottaki yanıtta), 1281-1923 zinciri için kaynak okunmadı; nokta bu yüzden eklenmedi.
+- Post-it #740: Semâve ile Selman arasındaki çölün 1914 Osmanlı sahipliği için nokta zinciri yok; ilk tam koşudan sonra bakılacak.
+- Abi merkezi 350 km'den uzak 12 dilim (gezi-arap dalları, `ABİ MERKEZ` beyanlı): Kufra, Rebyâne, Tâzirbû, Serîr, Serîr Kalanşû 1943-1951 (Bingazi, 463-935 km), Serîr ve Serîr Kalanşû 1931-1943 (Kufra), Libya'da bağ idarîdir (Sirenayka yönetimi). Cezayir kıyısının 1372-1519 dilimleri kapandı: Cezayir, Blida ve Dellîs'te Zeyyânî 1439'da biter, Şerşel, Miliana, Medea ve Tenes kendi tanıklarına bağlandı. Dellîs 1360-1370 (Oran, 429 km) açık.
+- Cezayir ve Blida 1439-1516/1517: Seâlibe künyesi yok, beyanlı boşluk (MOTOR LİSTESİ). Dellîs 1439-1517 yöneticisi bulunamadı. Şerşel'in 1439-1516 bağı yalnız Miliana'dan beyanlı.
+- Cezayir kıyısında okunup günü bulunamayanlar: Merînîlerin 1393'teki kısa işgali (Mercier II s. 377), Şerşel ve Tenes'in 1518'deki kısa isyanı (Grammont s. 30). Haritaya yazılmadı.
+- Bakılmadı: Cicel'de Oruç Reis 1519'dan önce vardı (Mercier III s. 15-17), kayıt 1519'a dek Hafsî. Tîzî Vezzû 1281-1519 Zeyyânî kaydının kaynağı yok.
+- Katîf 1521: Castanheda V bl. 60 ve Barros III/6 bl. 5 kaleyi de Portekiz ve Hürmüz adına Reis Şeref'in teslim aldığını yazar; kayıt TDV'ye göre 1524'e dek Cebrî. Hakemli bakılmalı.
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+## B-GEZI-ORTAASYA2-3012 — Orta Asya ve Afganistan, ikinci gezi (dal `gezi-orta-asya2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-ORTAASYA2-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede paketle yenile, surum_damgala ve denetle KASA'da koşar.
+- [ ] B-GEZI-ORTAASYA2-3012-2: "MADDE YOK" veren kareler (site o günde maddeyi göstermedi, bakılmış sayılmadı): Hokand 1864-06-24, 1876-03-02 (iki madde); Yakub Bey 1871-07-04; Türkistan ÖSSC 1919-01-21, 1919-10-08, 1920-06-22; Alaş 1918-01-01.
+- [ ] B-GEZI-ORTAASYA2-3012-3: m-012456, Hîve'nin Buhara'ya geçişinde m-012457'nin mükerreri görünüyor; hangisinin kalacağına karar verilmedi.
+- [ ] B-GEZI-ORTAASYA2-3012-4: Aksu ve Üçturfan 1504'te Mirza Ebûbekir'ce yağmalandı (Tarikh-i-Rashidi); sonraki sahip okunmadı, Moğulistan kaldı.
+- [ ] B-GEZI-ORTAASYA2-3012-5: Türkistan'ın Hokand'a geçişi 1816 yazıldı; Iranica'nın tam metni okunmadı (Ç-TURKISTAN-1816).
+- [ ] B-GEZI-ORTAASYA2-3012-6: Kuça, Karaşar ve Turfan'ın Moğulistan'dan Yarkent Hanlığı'na geçiş yılı okunmadı; harita Muhammed Han'ın tahta çıkışını (1591) kullanır (UNESCO HCCA V, s.185).
+- [ ] B-GEZI-ORTAASYA2-3012-7: Çerçen ve Çarklık'ın 1514 ucu ile Yarkent Hanlığı'nın 1705 sonu için yere özgü kaynak okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-8: Hucend'in 1841-42 kışında kısa süre Hokand'a dönüşü gösterilmedi, iki ucu okunmadı. 1842-43'teki kesin dönüşün günü de okunmadı; Taşkent'le birlikte 1843-02-01 yazıldı (Nalivkine 1889).
+- [ ] B-GEZI-ORTAASYA2-3012-9: Dört dolgu noktası beyandır: Çatkal ve Kökşaal vadilerinde bağın kaynağı yok, Gur ile Hezâre dağlarında bağ UNESCO HCCA V'ten. Hezâre dağları 1819-1893 beyanlı boşluk: Kâbil'e bağlılık derecesi okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-10: canlı haritada Rusya-Kazak sınırı boyunca (Ural, Orsk, Troitsk) boyasız şerit görüldü. Önceki dallarda konan noktalar kapatıyor olmalı; ölçülmedi, sonraki koşudan sonra bakılacak.
+- [ ] B-GEZI-ORTAASYA2-3012-11: Kuça künyesinin m-027799 maddesi 1864-01-01, harita 1864-06-04 (m-015809). TDV yalnız yıl verir, 3-4 Haziran gecesi EBSCO özetindendir; akademik kaynakta gün okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-12: Kırgızistan 1991-10-12 karesinde Çin sınırı boyunca Sovyetler Birliği renginde ince şerit var; sebebi ölçülmedi, sonraki koşudan sonra bakılacak.
+- [ ] B-GEZI-ORTAASYA2-3012-13: Sayram ve Çimkent'in Özbeklere dönüşü için 1517 en geç yıldır. Taşkent 1512 ucu Semerkant günüdür; Özbekler Taşkent'i ondan sonra aldı, gün okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-14: Ura-tepe'yi (İstaravşan) emir 1841 güzünde aldı, kışın yitirdi (Howorth II/2, s.793); harita 1842-01-01 der. Aksu 1877-10-18 ile Hucend 1802-01-01 günlerinin, Ak-Meçit 1500 ucunun kaynağı okunmadı.
+<!-- GEZI-ORTAASYA2-3012-SON -->
+- [ ] B-BIRLESIK-3012-T6-3: Louisiana batı yakası: New Orleans, Natchitoches ve Spiro 1762-11-03, Ste. Genevieve 1763-02-10 yazıyor. Hangi günün esas olacağı kararlaştırılmadı.
+- [ ] B-BIRLESIK-3012-T6-4: Yemen'in kaybı maddesi (OLAYLAR_EK6, 1635) Kızıldeniz'in doğu kıyısının 1872'ye kadar imparatorluk dışında kaldığını yazıyor; Tihâme'ye 1849'da dönüldüğü öne sürüldü. Kaynakla sınanmadı, metin değişmedi.
+
+## Maddesiz kırılmalar, Avrupa ve Amerika (MAC alt ajan, dal maddesiz-3012, 30.12.2026)
+
+- [ ] B-MADDESIZ-3012-1: MOTOR LİSTESİ: Venezuela I./II. Cumhuriyeti 05.07.1811-25.07.1812, 1813-14. Künyesi ve rengi yok (venezuela-cumhuriyeti 1830'da başlıyor); harita o yıllarda İspanya'yı gösteriyor, dilimlerde beyanlı. Angostura 1817-1819 cumhuriyeti de aynı künyeyi bekler; 1817 günü okunan kaynakta yok.
+- [ ] B-MADDESIZ-3012-2: Quito, Loja ve Barbacoas KAPANDI (kırılma Aralık 1812'ye taşındı, m-kaydı yazıldı). Açık: 1810-1812 Quito cuntası ve 1820-1822 Guayaquil cuntası künyesiz; beyanlı duruyor (MOTOR LİSTESİ).
+- [ ] B-MADDESIZ-3012-3: KAPANANLAR: Mandan ve Hidatsa (12 Nisan 1870 emri; iki künyenin sonu uzatıldı), Camas Ovası (Fort Bridger metni okundu), Sandy Lake (9 Haziran 1910), Winisk (28 Temmuz 1930; Kri künyesinin sonu uzatıldı). Açık: 1868-07-03 Lemhi, Ruby Vadisi, Timbisha, Tukudeka; 1890-12-29 Devils Lake; 1876-08-23 Obedjiwan ve Pukatawagan. Crow Agency de 1851'de bırakılıyor; o antlaşma devir değildir, günü sınanmalı.
+- [ ] B-MADDESIZ-3012-4: Dayanağı bulunamayan kırılmalar: 1682-04-09 Spiro, 1646-10-01 Werowocomoco, 1699-04-08 Moundville, 1725-12-15 Odanak, 1733-06-09 Etowah, 1784-08-14 Katmai ve Chignik, 1880-09-01 Kangiva, 1519 Cempoala ve Cholula, 1532-11-16 Chan Chan ve Túcume, 1537-07-01 Ollantaytambo, 1530-02-14 Purépecha (okunan kaynakta yalnız yıl).
+- [ ] B-MADDESIZ-3012-5: KAPANANLAR: Tesalya (1318), Melun (17 Kasım 1420 ve 1430), Liepāja ve Ventspils, Edinburg ve Falkirk (12 Haziran 1334, 1341), Ponta Delgada (8 Mayıs 1444), Nin (1328, 9 Temmuz 1409). Açık: Karytaina 1281-1460; 1271-1318 Tesalya devletinin künyesi yok; Farsala Katalanların elindeydi (Miller), bitiş günü okunmadığı için boşlukta kaldı; Tesalya'nın 1349 Sırp dönemi haritada yok.
+- [ ] B-MADDESIZ-3012-6: Günü bulunanlar: m-011691, m-029579, m-016188, m-016260, m-012282 (2 Mart 1630), m-014810, m-951033, m-951034 (21 Ekim 1937). Açık: m-951032 (São Luís 1615) ve m-951031 (Port Louis 1764): gün veren akademik metin bulunamadı.
+- [ ] B-MADDESIZ-3012-7: m-012690 (Calchaquí 1667): dayanağı (Lockhart ve Schwartz) bu turda okunmadı; açık akademik metin bulunamadı. m-029481 (Newfoundland 1934): örneklemde heritage.nf.ca açılamadı.
+- [ ] B-MADDESIZ-3012-8: 1609 Guatemala kaptanlığı: Encyclopedia of Latin American History and Culture, «Guatemala, Audiencia of» ilk askerî başkanı 1611-1626 Conde de la Gómera olarak verir; künyedeki 1609 sınanmalı.
+- [ ] B-MADDESIZ-3012-9: 1861 İspanyol ilhakı: okunan kaynak 17 Mart der, yaygın gün 18 Mart; Dominik yerleşimleri iki gün arasında bölünmüş.
+- [ ] B-MADDESIZ-3012-10: İncelenmeyenler: yılı 1 Ocak olarak yazılmış Avrupa ve Amerika kırılmalarının çoğu (13:45 ölçümünde 101 gün, 242 yer) ve ilk kez beliren kuruluş kırılmaları.
+- [x] B-MADDESIZ-3012-11: KAPANDI 30.12.2026: Mérida ve Barinas 1 Ekim 1820, San Cristóbal 1820 (yıl), Caracas 29 Haziran 1821; Carora, Guanare, Calabozo, Caraballeda ve San Carlos de Río Negro için ayrı gün bulunamadı, abi merkez Caracas (beyanlı).
+- [ ] B-MADDESIZ-3012-12: Ancona ve Marche'nin öteki yerleri 1814-04-16'dan beri Papalık görünüyor. Treccani «Ancona»: Murat 1813-1815 arası tuttu, sonra papaya döndü. Urbino düzeltildi (boşluk + isg: Napoli); ötekiler aynı güne göre sınanmalı.
+
+- [ ] B-BIRLESIK-3012-T7-DASHUN: `dashun` künyesinin bitişi (1647-01-01) ve m-025701 «Li Zicheng öldü» (1647) kaynaksız; Li Zicheng'in ölüm yılı Ming shi ve Qing shi gao'dan okunup düzeltilmeli. Çongqing, Yibin ve Luzhou'daki 1644-1647 `dashun` dilimleri Zhang Xianzhong'undur (`daxi-zhang`). Künye ile dilimler birlikte değişmeli. (30.12.2026, birlesik tur 7)

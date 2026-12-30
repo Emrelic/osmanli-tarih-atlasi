@@ -247,13 +247,13 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-13 — Portekiz'in Bahreyn'i alışı
 // ---------------------------------------------------------------------------
-{ kimlik:"m-010711","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:2, t:"1521-01-01", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-010711","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:2, t:"1521-07-27", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", onem:4, b:"Portekiz'in Bahreyn'i alışı — Cebrî hâkimiyetinin sonu",
-  gun:"1521", ic_not_gun:"(TDV: \\\"Portekizliler, 1521'de Bahreyn'i ele geçirdiler\\\"; ay ve gün yok)",
+  gun:"27 Temmuz 1521", ic_not_gun:"Hakemli karar: Castanheda ve Barros 27 Temmuz'u çıkarma günü verir (o gün cumartesidir, hesapla doğrulandı). TDV cebriler aynı günü Mukrin'in ölümüne koyar; Barros ölümü savaştan dört beş gün sonra anlatır.",
   yer:"Bahreyn (Evâl adaları)",
   kisiler:"António Correia, Mukrin b. Zâmil (Cebrî hükümdarı)",
   d:"Cebrî hükümdarı Mukrin b. Zâmil'in Hürmüz'e vergi ödemeyi reddetmesi üzerine Portekiz donanması ile Portekiz'e tâbi Hürmüz Krallığı'nın kuvvetleri adaya çıktı; Mukrin savaşta yenildi ve Bahreyn 1521'de Portekiz idaresine girdi. Ada bundan sonra seksen yıl boyunca Hürmüz üzerinden, çoğunlukla Sünnî İranlı valiler eliyle yönetildi. Bahreyn'in incisi ve stratejik konumu, adayı körfezdeki Osmanlı-Portekiz çekişmesinin doğrudan hedefi hâline getirecekti.",
-  kaynak:"bahreyn", duygu:["😔"], yer_id:"Manama (Bahreyn)" },
+  kaynak:"F. L. de Castanheda, História da Índia V, bl. 59 ve J. de Barros, Ásia III/6, bl. 4-5 (ikisi de OKUNDU): Portekiz-Hürmüz donanması 27 Temmuz 1521 cumartesi sabahı karaya çıktı ve şehri o gün aldı; Emîr Mukrin birkaç gün sonra yarasından öldü · gezi-arap7 30.12.2026 · önceki: bahreyn", duygu:["😔"], yer_id:"Manama (Bahreyn)","ic_not_sahip":"SAHİP BEYANI: Castanheda V, bl. 60 ve Barros III/6, bl. 5 (ikisi de OKUNDU): ada Hürmüz şahının itaatine girdi, Hürmüz veziri Reis Şeref'e bırakıldı, vali Arap Bucar oldu; Hürmüz şahı Portekiz'e bağlıydı. Harita Hürmüz Adası, Kişm ve Bender Abbas'ı 1515'ten sonra Portekiz gösterir (Hürmüz künyesi 1515'te biter); Bahreyn de aynı emsale uyar"},
 
 // ---------------------------------------------------------------------------
 // A-14 — 1559 Osmanlı seferi   🔴 TDV ile BATI LİTERATÜRÜ ÇELİŞİYOR

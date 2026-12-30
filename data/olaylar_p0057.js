@@ -157,9 +157,9 @@ window.OLAYLAR_P0057 = [
 { taraflar: ["osmanli"], kimlik:"m-017645","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1921-06-28", k:"kazanc", etiket:["savas","kurtulus","konu-askeri"],
   b:"İzmit'in kurtuluşu — Adapazarı'nın ardından",
   gun:"28 Haziran 1921",
-  ic_not_gun:"İzmit TDV izmit (6 Temmuz 1920'de önce İngiliz, sonra Yunan işgali; İngiliz→Yunan devir günü TDV'de YOK). Adapazarı'nın geri alınışı 21 Haziran 1921 TDV adapazari. D147: ±30 günde 1921-07-11 Moğolistan kırılması (2s KAPSAM DIŞI) bu maddeyle eşleşir.",
+  ic_not_gun:"İzmit işgal günü ÇELİŞKİLİ (CELISKI-DEFTERI Ç-IZMIT-ISGAL): TDV izmit 6 Temmuz 1920 (atlas kaydındaki alıntı; 30.12.2026 turunda yeniden okunmadı) · Sofuoğlu–Bilgin, TÜBA 65-8 ch06 26 Nisan 1920 (okundu; m-943291 ve isg: bu güne göre). Adapazarı'nın geri alınışı 21 Haziran 1921 TDV adapazari. D147: ±30 günde 1921-07-11 Moğolistan kırılması (2s KAPSAM DIŞI) bu maddeyle eşleşir.",
   yer:"İzmit, Adapazarı", yer_id:"İzmit", kisiler:"",
-  d:"Mart 1921'de Yunan işgaline uğrayan Adapazarı, TDV'nin Adapazarı maddesine göre 21 Haziran'da geri alındı. TDV'nin İzmit maddesine göre 6 Temmuz 1920'de önce İngilizler, ardından Yunanlılar tarafından işgal edilen İzmit de 28 Haziran 1921'de kurtarıldı. Yunanlılar şehri terk ederken çarşı kesimini yaktı.",
+  d:"Mart 1921'de Yunan işgaline uğrayan Adapazarı, TDV'nin Adapazarı maddesine göre 21 Haziran'da geri alındı. İngilizlerin 1920 Nisan’ında resmen işgal edip aynı yılın Eylül’ünde Yunanlılara bıraktığı İzmit de 28 Haziran 1921'de kurtarıldı. Yunanlılar şehri terk ederken çarşı kesimini yaktı.",
   kaynak:"izmit · adapazari" },
 
 { taraflar: ["osmanli"], kimlik:"m-017646","toprak":true,  onem:2, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"ic", t:"1921-07-05", k:"kazanc", etiket:["kurtulus","isgal","konu-askeri"],
@@ -235,14 +235,6 @@ window.OLAYLAR_P0057 = [
   yer:"Bursa", yer_id:"Bursa", kisiler:"",
   d:"İzmir'in kurtuluşundan sonra Türk ordusu kuzeyde Marmara kıyılarına doğru ilerledi. TDV'nin Bursa maddesine göre 8 Temmuz 1920'den beri Yunan işgalinde bulunan şehir 10-11 Eylül 1922'de geri alındı. Ordunun buradan Çanakkale'ye yürümesi İngilizleri telaşlandırdı ve Mudanya görüşmelerinin yolunu açtı.",
   kaynak:"bursa · milli-mucadele" },
-
-{ taraflar: ["osmanli"], kimlik:"m-017719","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1922-11-10", k:"kazanc", etiket:["kurtulus","antlasma","konu-askeri"],
-  b:"Doğu Trakya'nın teslim alınması — Kırklareli ve Tekirdağ",
-  gun:"10-13 Kasım 1922",
-  ic_not_gun:"Kırklareli 10 Kasım 1922 TDV kirklareli; Tekirdağ 13 Kasım 1922 TDV tekirdag. Edirne'nin teslim günü TDV edirne'de yok (yalnız '1922').",
-  yer:"Kırklareli, Tekirdağ, Edirne", yer_id:"Kırklareli", odak_yer:["Kırklareli","Tekirdağ"], kisiler:"Refet Paşa",
-  d:"Mudanya Mütarekesi Doğu Trakya'nın Yunan ordusunca boşaltılıp Türkiye'ye teslimini öngörüyordu; Trakya'yı teslim almakla görevli Refet Paşa 19 Ekim'de İstanbul'a geldi. TDV'ye göre 26 Temmuz 1920'den beri işgal altındaki Kırklareli 10 Kasım 1922'de geri alındı, Tekirdağ da mütareke uyarınca 13 Kasım'da Türklere iade edildi. Böylece Doğu Trakya savaşılmadan Türk topraklarına katıldı.",
-  kaynak:"kirklareli · tekirdag · milli-mucadele" },
 
 { taraflar: ["osmanli"], kimlik:"m-017500","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1919-10-15", k:"isgal", etiket:["isgal","konu-askeri"],
   b:"Garbî Trakya'da Fransız askerî idaresinin başlaması",

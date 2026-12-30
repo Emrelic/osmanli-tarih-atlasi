@@ -4021,8 +4021,6 @@ BILINEN_AYRI = {
     # ister ⇒ birleştirilemez. Başlık DEĞİŞTİRİLMEDİ (ölçütü atlatmak sayacı kör eder).
     ('Gülek Boğazı düştü — İçil sahili (Mersin, Silifke) Mısır denetimine girdi',
      'Konya Ereğlisi Mısır işgalinde — Konya–Adana yolunun Toros ağzı'),
-    ('Maraş Mısır işgaline uğradı',
-     'Karahisâr-ı Sâhib (Afyon) Mısır işgaline uğradı — Konya–Kütahya yolu'),
     ("Kâzım Karabekir'in kış harekâtı: Erzurum ile birlikte Hasankale (Pasinler) geri alındı",
      "Erzurum'un kurtuluşu"),
     # ⭐ SUMER-2000 / KURULUŞ-BİTİŞ-DEVİR MADDELERİ (dalga 2) — 13 Ekim 2026.
@@ -4227,7 +4225,6 @@ BILINEN_AYRI = {
     #          "Rus işgali (1 Mart 1916 - 8 Ağustos 1916)") — bir dönemin İKİ UCU
     #   Yenbu 1916-07-27 ↔ Tâif 1916-09-17 — Arap isyanında AYRI şehirler (TDV taif)
     ("Bitlis'in Rus işgali", "Bitlis'in Rus işgalinden kurtarılması"),
-    ("Yenbu'nun Şerif Hüseyin kuvvetlerine kaybı", "Tâif'in Şerif Hüseyin kuvvetlerine geçmesi"),
     # ⭐ "AYNI YIL YUVARLAMASI, AYRI KARAKOL" SINIFI — 3 Eylül 2026.
     # `DUNYA-KAMERIKA-0903`un 11 maddesi inince ALTI şüpheli çift doğdu.
     # Altısı da yanlış pozitif ve sebebi tek: gün bilinmediği için `§4`e
@@ -4586,8 +4583,6 @@ BILINEN_AYRI = {
      'Mazara del Vallo, Taormina: sicilya krallığı (aragon/trinacria) hâkimiyeti başladı (öncesi kaynakta belirsiz)'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
-    ("Portekiz'in Bahreyn'i alışı — Cebrî hâkimiyetinin sonu",
-     "Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu"),  # no 102 AYRI: Bahreyn / Açe
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
      "Portekizliler Pasai'yi aldı, Samudra-Pasai Sultanlığı sona erdi"),  # no 103 AYRI: Açe / Pasai
     ('Ovambo krallıkları teşekkül etti',

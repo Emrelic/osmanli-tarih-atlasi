@@ -96,10 +96,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Prag Üniversitesi'nden ayrılan Alman öğrenci ve öğretim üyeleri (Kutná Hora Fermanı'nın Çek çoğunluğu ayrıcalıklı kılmasına tepkiyle) Leipzig'de yeni bir üniversite kurdu. Kurum kısa sürede Orta Almanya'nın önde gelen bilim merkezine dönüştü.",
   kaynak:"Whaley, Germany and the Holy Roman Empire I — 1409 Kutná Hora sonrası Prag'dan Leipzig'e göç ve üniversitenin 2 Aralık 1409 kuruluşu" },
 
-{ kimlik:"m-009301","toprak":true,  t:"1415-04-30", devlet:"brandenburg-prusya", b:"Hohenzollern hanedanının Brandenburg Elektörlüğü'nü alması", tur:"hanedan", onem:5, dunya:2, kapsam:"ic", yer_id:"",
-  etiket:["hanedan","siyaset","brandenburg-prusya","konu-siyasi","konu-hanedan"],
-  d:"İmparator Sigismund, Konstanz Konsili sırasında Nürnberg Burgraf'ı I. Friedrich von Hohenzollern'i Brandenburg Elektörü olarak yatırdı. Bu, sonraki beş asır Prusya ve nihayet birleşik Almanya'yı yönetecek hanedanın Kuzey Almanya'daki iktidarının başlangıcıydı.",
-  kaynak:"Clark, Iron Kingdom (2006) — Hohenzollern'in 1415 Brandenburg yatırımı, kitabın açılış anlatısı", yer_id:"Konstanz" },
+
 
 { kimlik:"m-009339","toprak":false,  t:"1419-02-12", devlet:"mecklenburg-dukaligi", b:"Rostock Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Rostock",
   etiket:["bilim","hansa","konu-bilim","konu-egitim"],
@@ -541,10 +538,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"Reichstag'ın kabul ettiği anayasa, imparatorluğu yirmi beş devletten oluşan federal bir yapı olarak tanımladı; evrensel erkek oyuyla seçilen Reichstag'ın yanında gerçek güç Prusya kralı-imparator ve onun atadığı şansölyede (Bismarck) toplandı. Bu \"yarı-anayasal\" denge, imparatorluğun 1918'e kadarki siyasî yapısını belirledi.",
   kaynak:"Blackbourn — İmparatorluk Anayasası'nın 16 Nisan 1871 kabulü" },
 
-{ kimlik:"m-015984","toprak":true,  t:"1871-05-10", odak_yer: ["Frankfurt"], devlet:"almanya", b:"Frankfurt Antlaşması — Alsace-Lorraine'in ilhakı", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Metz",
-  etiket:["toprak-kazanc","diplomasi","alman-imparatorlugu","konu-askeri","konu-diplomasi"],
-  d:"Fransa-Prusya Savaşı'nı resmen sona erdiren antlaşma, Almanya'ya Alsace ile Lorraine'in büyük kısmını (Metz dahil) ve beş milyar frank savaş tazminatı verdi. İlhak, Fransa'da kırk üç yıl sürecek bir \"revanş\" hissiyatının kaynağı oldu ve I. Dünya Savaşı'na giden gerginliklerden biri sayılır.",
-  kaynak:"Blackbourn — Frankfurt Antlaşması'nın 10 Mayıs 1871 imzası; Metz'in yerlesimler.js kaydında d:'almanya' geçişi bu tarihle örtüşüyor" },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. ALMAN İMPARATORLUĞU — BİSMARCK'TAN VAHDET'E (1871-1914)

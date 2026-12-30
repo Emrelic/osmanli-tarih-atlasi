@@ -304,11 +304,6 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Emîr Muhammed Abdüşşekûr, Oromoların desteğiyle 1856'da Harar'ı Nûr hânedanının son temsilcisinden aldı ve şehrin ticarî hayatını canlandırdı. Harar kahvesi ve kervan ticareti bu dönemde yeniden bölgesel önem kazandı.",
   kaynak:"TDV `harar`: \"Emîr Muhammed Abdüşşekûr, Oromolar'ın desteğiyle 1856'da Harar'ı Nûr hânedanının son temsilcisi olan Ahmed b. ... aldı\"" },
 
-{ kimlik:"m-016079","toprak":true,  taraflar:["adal"], t:"1875-10-11", b:"Harar'ın Mısır Hidivliği'ne teslimi ve emîrin öldürülmesi", tur:"toprak", onem:5, dunya:2, kapsam:"dis", yer_id:"Harar",
-  etiket:["askeri","idari","konu-askeri","konu-idari","konu-kisiler"],
-  d:"Mısır Hidivi İsmâil Paşa'nın ordusu Osmanlı güney siyasetinin yeni temsilcisi olarak Habeşistan'a ilerlerken Harar şehri halk tarafından Muhammed Raûf Paşa'ya teslim edildi. Servete düşkünlüğü yüzünden tebaasının bağlılığını kaybetmiş olan emîr, birkaç gün sonra Mısırlı bir asker tarafından namaz kılarken öldürüldü.",
-  kaynak:"TDV `harar`: \"Harar şehri halk tarafından Muhammed Raûf Paşa'ya teslim edildi (11 Ekim); emîr, birkaç gün sonra Mısırlı bir asker tarafından namaz kılarken öldürüldü\"" },
-
 { kimlik:"m-016328","toprak":true,  taraflar:["adal"], t:"1885-05-20", b:"Mısır kuvvetlerinin Harar'dan çekilmesi ve Emîr Abdullah'ın tayini", tur:"idari", onem:4, dunya:1, kapsam:"dis", yer_id:"Harar",
   etiket:["idari","konu-idari"],
   d:"Harar'da on yıl kalan Mısırlılar, buranın gelirinin giderini karşılamaması ve denize uzaklığı gibi sebeplerle 20 Mayıs 1885'te çekildiler; Emîr Muhammed'in oğlu Abdullah Ali Abdüşşekûr'ü emîr tayin edip ellerindeki silâhları ve bazı görevlileri ona devrettiler. Emirlik iki yıl daha bağımsız kalacaktır.",
@@ -1025,15 +1020,10 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"1877'de İngiltere ile Mısır arasında yapılan bir antlaşmaya göre Berberâ serbest liman hâline getirildi ve böylece İngiltere burada Osmanlıların hâkimiyet iddiasını kabul etmiş oldu. Bu tanıma yedi yıl sonra Mehdî isyanı bahane edilerek çiğnenecektir.",
   kaynak:"TDV `berbera`: \"1877'de İngiltere ile Mısır arasında yapılan bir antlaşmaya göre Berberâ serbest liman haline getirildi ve böylece İngiltere burada Osmanlılar'ın hâkimiyet iddiasını kabul etmiş oldu\"" },
 
-{ kimlik:"m-016264","toprak":true,  taraflar:["somali"], t:"1883-01-01", b:"Mısır birliklerinin Mehdî isyanı sebebiyle Somali'den çekilmesi", tur:"idari", onem:4, dunya:2, kapsam:"dis", yer_id:"Berbera",
+{ kimlik:"m-016264","toprak":true,  taraflar:["somali"], t:"1884-10-01", b:"Mısır birliklerinin Mehdî isyanı sebebiyle Somali'den çekilmesi", tur:"idari", onem:4, dunya:2, kapsam:"dis", yer_id:"Berbera",
   etiket:["askeri","idari","konu-askeri","konu-idari","konu-isyan"],
-  d:"Mısır birlikleri, Sudan'daki Muhammed Ahmed el-Mehdî isyanları sebebiyle 1883'te Somali'den çekildi. Kıyı bir yıl idaresiz kaldı ve doğan boşluğu İngiltere ile İtalya dolduracaktır.",
-  kaynak:"TDV `somali`: \"Mısır birlikleri Sudan'daki Muhammed Ahmed el-Mehdî isyanları sebebiyle 1883'te Somali'den çekildi\"" },
-
-{ kimlik:"m-016304","toprak":true,  taraflar:["somali"], t:"1884-07-18", b:"İngiltere'nin Zeyla' ve Berberâ'yı işgali — İngiliz Somalisi'nin başlangıcı", tur:"toprak", onem:5, dunya:3, kapsam:"dis", yer_id:"Berbera",
-  etiket:["toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],
-  d:"Mehdî hadisesini fırsat bilen İngiltere Zeyla' ile beraber Berberâ'yı da işgal etti ve buradaki kabilelerle anlaşmalar yaparak şehre yerleşti. Osmanlı'nın 1877'de tanınmış hakları fiilen ortadan kalktı; üç yıl sonra Berberâ merkez olmak üzere İngiliz Somalisi himaye idaresi kurulacaktır.",
-  kaynak:"TDV `berbera`: \"Fakat mehdî hadisesini fırsat bilen İngiltere Zeyla‘ ile beraber Berberâ'yı da işgal etti ve buradaki kabilelerle anlaşmalar yaparak şehre yerleşti (1884)\"", ic_not_kaynak:"gün olaylar_ek16.js 1884-07-18 kaydından alındı" },
+  d:"Sudan'daki Mehdî isyanı Mısır'ı Kızıldeniz'in güneyindeki kıyılardan vazgeçmeye zorladı. Mısır birlikleri 1884'te Somali kıyısından çekildi; Zeyla ağustosta, Berbera ekimde İngiliz yönetimine geçti.",
+  kaynak:"Earl of Cromer, Modern Egypt II (1908; OKUNDU), s. 49-51: Ekim 1884'te Berbera'nın yönetimi bir İngiliz görevlisine verildi · Hansard, Avam Kamarası, 17 Temmuz 1884: ilhak yoktu, Mısır birlikleri o gün hâlâ oradaydı ve çekilmek üzereydi. Yalnız ay · gezi-arap7 30.12.2026 · önceki: Yıl düzeltildi: Earl of Cromer, Modern Egypt II (1908; OKUNDU), s. 49: Berbera'da Mısır valisi 21 Nisan 1884'te hâlâ görevdeydi · Peace Handbooks no. 97, British Somaliland and Sokotra (Foreign Office, 1920; OKUNDU): Mısır idaresi 1884'e kadar sürdü. TDV'nin 1883'ü çelişki defterinde · gezi-arap6 30.12.2026 · önceki: TDV `somali`: \"Mısır birlikleri Sudan'daki Muhammed Ahmed el-Mehdî isyanları sebebiyle 1883'te Somali'den çekildi\"","kesinlik":"ay"},
 
 { kimlik:"m-016355","toprak":true,  taraflar:["somali"], t:"1887-01-02", b:"Berberâ merkezli İngiliz Somalisi himaye idaresinin kurulması", tur:"idari", onem:5, dunya:3, kapsam:"dis", yer_id:"Berbera",
   etiket:["idari","toprak-kayip","konu-askeri","konu-idari"],

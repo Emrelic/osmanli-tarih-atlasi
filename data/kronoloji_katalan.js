@@ -51,9 +51,6 @@ window.KRONOLOJI_KATALAN = [
   d:"Rakip bir paralı asker topluluğu olan Navarra Kumpanyası, Katalanlar'ın idarî merkezi Tebai'yi ele geçirdi. Katalan hâkimiyeti Atina ve birkaç kaleye sıkıştı. Bir paralı asker devletinin bir başka paralı asker şirketi tarafından yıkılması, bu devletin doğuşuyla simetrik bir sondur.",
   kaynak:"Setton, Catalan Domination of Athens 1311-1388 · gün bilinmiyor" },
 
-{ kimlik:"m-008887","toprak":true,  t:"1388-05-02", b:"Nerio Acciaiuoli'nin Akropolis'i alması — Katalan devrinin sonu", tur:"son", onem:5, dunya:2, kapsam:"dis", yer_id:"Atina",
-  etiket:["son","toprak-kayip","konu-askeri","konu-siyasi"],
-  d:"Floransalı Nerio Acciaiuoli uzun bir kuşatmanın ardından Akropolis'i teslim aldı ve Katalanlar'ın Atina'daki yetmiş yedi yıllık hâkimiyeti sona erdi. Neopatras kolu kuzeyde birkaç yıl daha sürdü. Aragon kralları unvanı korudular ama toprakla bağları kesildi.",
-  kaynak:"TDV 'atina' md.: \"1311-1387: Katalanlar hâkimiyeti\" · Setton, Catalan Domination of Athens 1311-1388 · `dunya:2` — atina-dukaligi dosyasındaki AYNI olayla BİREBİR aynı değer" },
+
 
 ];

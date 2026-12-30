@@ -1020,6 +1020,7 @@ Ceviri.ekle("sq","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["shtator # [i konfirmuar vetëm viti; dita e pakonfirmuar]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["mesi i shtatorit # (dita e pushtimit mungon te burimi; # shtator # urdhri për marshim drejt Revanit)", "e2eac0a0"],
 "Eylül # ortası":["mesi i shtatorit #", "b48bc5df"],
+"Eylül # sonu":["Fundi i shtatorit #", "8c193052"],
 "Eylül ortası #":["mesi i shtatorit #", "d547b2a3"],
 "Eğik atış":["Trajektore e pjerrët", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Fluturim me hark: ngrihu, përparo, ulu.", "7f675f45"],

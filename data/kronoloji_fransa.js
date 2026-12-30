@@ -649,10 +649,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon, askerî ve sivil hizmette üstün başarı gösterenleri ödüllendirmek için doğuma değil liyakate dayalı yeni bir onur nişanı kurdu. Kurum, İhtilâl'in eşitlikçi ilkeleriyle askerî-bürokratik hiyerarşiyi uzlaştırma girişiminin simgesi oldu ve bugün de yürürlüktedir.",
   kaynak:"Larousse, Encyclopédie, «Légion d'honneur» https://www.larousse.fr/encyclopedie/divers/L%C3%A9gion_dhonneur/129310 — «Chronologie 1802 Création de la Légion d'honneur (19 mai)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-014424","toprak":false,  t:"1802-03-25", b:"Amiens Barışı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Amiens",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Fransa ile İngiltere arasında imzalanan antlaşma, on yıllık savaşa geçici bir mola verdi; barış yalnız on dört ay sürdü ve 1803'te savaş yeniden başladı. Kısa süreli ateşkes, dönemin Avrupa devletler sisteminin ne denli kırılgan olduğunu gösterdi.",
-  kaynak:"Larousse, Encyclopédie, «paix d'Amiens» https://www.larousse.fr/encyclopedie/divers/paix_d_Amiens/105200 — «paix d'Amiens (25 mars 1802)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
+
 
 { kimlik:"m-014425","toprak":false,  t:"1802-05-01", b:"Lise (Lycée) sisteminin kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["reform","idari","bilim","konu-idari","konu-bilim","konu-islahat"],
@@ -864,10 +861,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Versay hükümetinin kuvvetleri, sokak sokak çarpışarak Komün'ü bir haftada bastırdı; binlerce Komünar yargısız infaz edildi. Bastırma, III. Cumhuriyet'in ilk yıllarını derin bir sınıfsal travma ve güvensizlikle damgaladı.",
   kaynak:"Larousse, Encyclopédie, «la Commune» https://www.larousse.fr/encyclopedie/divers/la_Commune/114248 — «avant de pénétrer dans Paris par la porte de Saint-Cloud le 21 mai» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-015983","toprak":true,  t:"1871-05-10", b:"Frankfurt Antlaşması — Alsace-Lorraine'in kaybı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Frankfurt",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Fransa-Prusya Savaşı'nı bitiren antlaşma, Fransa'yı Alsace ile Lorraine'in büyük bölümünü Almanya'ya bırakmaya ve ağır bir savaş tazminatı ödemeye mahkûm etti. Bu toprak kaybı, sonraki kırk üç yıl Fransız dış politikasının ('revanchisme') temel saplantısı hâline geldi ve I. Dünya Savaşı'nın uzak nedenlerinden biri oldu.",
-  kaynak:"Larousse, Encyclopédie, «traité de Francfort» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Francfort/120144 — «La paix, signée le 10 mai 1871, confirme les préliminaires» ; standart ders kitabı bilgisi — dunya:4, uzun vadeli Fransız-Alman geriliminin doğrudan kaynağı olması nedeniyle" },
+
 
 { kimlik:"m-016070","toprak":false,  t:"1875-02-25", b:"III. Cumhuriyet Anayasa Yasaları'nın kabulü", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Paris",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],

@@ -1038,6 +1038,7 @@ Ceviri.ekle("sw","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["Septemba # [mwaka tu umethibitishwa; siku haijathibitishwa]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["Katikati ya Septemba # (siku ya ushindi haipo katika chanzo; # Septemba # amri ya kuelekea Revan)", "e2eac0a0"],
 "Eylül # ortası":["Katikati ya Septemba #", "b48bc5df"],
+"Eylül # sonu":["Mwisho wa Septemba #", "8c193052"],
 "Eylül ortası #":["Katikati ya Septemba #", "d547b2a3"],
 "Eğik atış":["Mruko wa mshazari", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Mrusho wa upinde: panda, songa mbele, shuka.", "7f675f45"],

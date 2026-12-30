@@ -1038,6 +1038,7 @@ Ceviri.ekle("ur","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["ستمبر # [صرف سال کی تصدیق؛ دن غیر تصدیق شدہ]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["ستمبر # کے وسط (فتح کا دن ماخذ میں نہیں؛ # ستمبر # ایروان کی طرف کوچ کا حکم)", "e2eac0a0"],
 "Eylül # ortası":["ستمبر # کا وسط", "b48bc5df"],
+"Eylül # sonu":["ستمبر # کا آخر", "8c193052"],
 "Eylül ortası #":["ستمبر کا وسط #", "d547b2a3"],
 "Eğik atış":["ترچھی پرواز", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["ترچھی پرواز: اوپر اٹھو، آگے بڑھو، نیچے اترو۔", "7f675f45"],
