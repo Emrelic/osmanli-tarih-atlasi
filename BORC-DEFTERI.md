@@ -3599,7 +3599,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BEYLIK-3012-5: Kayseri 1436-1438 (Başkan s. 83-85) ile 1437 (TDV); Beyşehir bırakılışı 1414-06-01 ile 1415-03-01; Beyşehir barışı 1390 ile 1391; Tarsus 1405 ile 1413; Ayas 1337 ile 1338. Tek kaynaklı uçlar, değiştirilmedi.
 - [ ] B-GEZI-BEYLIK-3012-6: Kasım Bey'in 1471'de Konya'yı kısa süre geri alması haritada yok; dönüş günü okunmadı.
 - [ ] B-GEZI-BEYLIK-3012-7: Konya, Karaman ve Aksaray 1397-07-01'de geçiyor; m-009025'teki hicrî 800 yılı 1397-09-24'te başlar. Osmanlı künyesinin gezisine bırakıldı.
-- [ ] B-GEZI-BEYLIK-3012-9: Antep'in 1414 öncesi Dulkadir dönemleri, Kütahya'nın 1411-1414 Karaman idaresi, Karabiga ile Erdek'in 1297 sonrasındaki Bizans dönemi, Saruhan 1410-1415 beyanlı boşluğu: gün düzeyinde kaynak okunmadı.
+- [ ] B-GEZI-BEYLIK-3012-9: Antep'in 1414 öncesi Dulkadir dönemleri, Kütahya'nın 1411-1414 Karaman idaresi, Karabiga ile Erdek'in 1297 sonrasındaki Bizans dönemi: gün düzeyinde kaynak okunmadı.
 - [ ] B-GEZI-BEYLIK-3012-10: Birgi ve Tire Sasa Bey'e 1304'te geçmiş olabilir; Arıkan 1990 günü yalnız Ayasuluk için verir.
 - [ ] B-GEZI-BEYLIK-3012-11: Batum kıyısı 1490 sonrasında hâlâ birleşik Gürcistan; `guria-prensligi` künyesi var ama 1508'de başlar ve hiçbir yere bağlı değil. Osmanlı'ya geçiş için üç ayrı yıl: 1545 (Orhankazi, Karadeniz İncelemeleri 31, 2021), 1578 (atlas), "Trabzon'un fethini izleyen yıllar" (article-file/184344). Künye ömrü ve kıyı birlikte ele alınmalı.
 - [ ] B-GEZI-BEYLIK-3012-12: Mora'da Kranidi, Ermioni, Methana, Hydra ve Tripoliçe 1281'den Bizans; Miller bunu desteklemiyor, gün vermiyor. Vostitsa ve Kalavryta'nın sahibi eksik. Patras 1429 ile 1430.
@@ -3607,3 +3607,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BEYLIK-3012-14: Teselya 1311-1349 beyanlı boşluk sürüyor (yerel beyler; Miller s. 246-249, 273), 1355 sonrası Simeon Uroş'un ayrı hâkimiyetinin künyesi yok.
 - [ ] B-GEZI-BEYLIK-3012-15: Kuzey Erdel'in 1940 giriş ve 1944 çekiliş günleri şehir şehir okunmadı (Yad Vashem raporu 403 verdi, aşılmadı). Güney Besarabya'nın 1941 ve 1944 günleri Kişinev'den alındı.
 - [ ] B-GEZI-BEYLIK-3012-16: Giresun'un Trabzon'a dönüş günü kaynakta yok; 1427-06-01 beyliğin ilhak günüdür.
+- [ ] B-GEZI-BEYLIK-3012-17: İzmir'in bütün çevresi 1344-1402 şövalye görünür; şövalyeler yalnız liman kalesini tutuyordu, yukarı kale Aydınoğullarındaydı. Tek noktalı petek bunu ayıramaz; ayrı bir Kadifekale noktası ya da daha yakın köy noktaları gerekir.
+- [ ] B-GEZI-BEYLIK-3012-18: Eski ve Yeni Foça eklendi. Midilli'nin 1333-1336 Cattaneo dönemi yalnız başkenttir. İpsara'nın 1475-1566 arası (ıssız ada) Sakız'la bırakıldı.

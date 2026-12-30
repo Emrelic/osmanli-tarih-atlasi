@@ -2200,3 +2200,11 @@ Düstûrnâme: 1308 · Z. Arıkan, Belleten 54/209 (1990): şehirdeki kâtibin g
 ## Ç-SEVLI-1398 — Dulkadirli Sevli Bey'in ölümü (30 Aralık 2026, gezi-beylik)
 
 Atlas (m-008991): 1395 · Alıç 2020: Mayıs 1398 · A. Kılıç 2021 (dipnot): 1399. İki kaynak aynı günü vermiyor; madde değişmedi, AÇIK.
+
+## Ç-BODRUM-1408 — Şövalyelerin Bodrum'a yerleşmesi (30 Aralık 2026, gezi-beylik)
+
+Atlas haritası 1402-01-01, m-009205 ise 1408 idi · restorasyon makalesi (Türk Arkeoloji ve Etnografya Dergisi 82, 2021, Diler'den): 1402 · T. Karaduman 2019 ve TDV bodrum (kayıttaki alıntı): 1415, Çelebi Mehmed'in izniyle · Ş. Çeler 2024: İzmir'in kaybından sonra, Menteşe'ye rağmen. İzmir Aralık 1402'de düştüğü için 1402 başı olamaz. Harita maddeye uyduruldu (1408); Luttrell okunmadı, AÇIK.
+
+## Ç-SARUHAN-1410 — Saruhanoğulları'nın sonu ve Manisa'nın sahibi (30 Aralık 2026, gezi-beylik)
+
+TDV saruhanogullari: 1411'den sonra, 1415'ten önce · H. Acun (DergiPark 1984026, s. 479-480, okundu): 1410'da Çelebi Mehmed son verdi · Ceylan 2013 (künyedeki kayıt; bugün okunmadı): Hızır Şah 1402-1410. İki kaynak 1410 verdiği için Manisa, Akhisar ve Sart 1410'da Çelebi Mehmed'e geçti; 1410-1415 boşluğu kalktı. KAPANDI.
