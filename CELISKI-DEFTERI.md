@@ -1985,3 +1985,31 @@ Cambridge History of India V: 18 Haziran 1818 · atlas (maratha künyesinin sonu
 ## Ç-CAVA-1811 — Cava kapitülasyonunun günü (30 Aralık 2026, gezi-dogu-asya2, m-944138)
 
 D. G. E. Hall (1981), s. 522: 17 Eylül 1811 · M. C. Ricklefs (2001): 18 Eylül. Atlas 17 Eylül; hakem sonucu yok, AÇIK.
+
+## Ç-SARAWAK-1946 — Sarawak'ın Tâc'a devrinin günü (30 Aralık 2026, gezi-gda3)
+
+F. S. V. Donnison (HMSO 1956), bl. 10: 1 Haziran 1946 · künye ve eyalet sitesi: 1 Temmuz 1946. Atlas 1 Temmuz; hakem sonucu yok, AÇIK.
+
+## Ç-GOWA-ISLAM — Gowa-Tallo'nun İslâm'a girişi (30 Aralık 2026, gezi-gda3)
+
+TDV ve D. G. E. Hall (1981): 1603 · Andaya ve Noorduyn: 1605. Atlas TDV yılını korur; hakem sonucu yok, AÇIK.
+
+## Ç-DTIMOR-1976 — Doğu Timor'un 27. eyalet sayılması (30 Aralık 2026, gezi-gda3, m-031043)
+
+Indonesia: A Country Study (LoC 1993), bl. 1: 15 Temmuz 1976 · eski kayıt: 17 Temmuz (dayanağı okunmadı). Atlas ay düzeyinde bırakıldı; AÇIK.
+
+## Ç-COCHINCHINA-1867 — Üç batı eyaletinin alınışı (30 Aralık 2026, gezi-gda3, m-944523)
+
+Vietnam: A Country Study (LoC 1989), bl. 1: Haziran 1867 · D. G. E. Hall (1981), s. 694: Haziran 1866. Atlas Haziran 1867 (ay düzeyi); üçüncü kaynak okunmadı, AÇIK.
+
+## Ç-TRINH-NGUYEN — Trịnh-Nguyễn savaşının başı (30 Aralık 2026, gezi-gda3, m-025573, m-025576)
+
+D. G. E. Hall (1981), bl. 24: 1620-1674 · eski kayıt (Britannica): 1627-1673. Atlas günü değişmedi, çelişki maddede yazılı; AÇIK.
+
+## Ç-PHUYEN — Phú Yên'in Vietnam'a geçişi (30 Aralık 2026, gezi-gda3)
+
+D. G. E. Hall (1981), Çampa bölümü: 1471'de Varella Burnu'na kadar ilhak · atlas maddesi: 1611. Phú Yên için nokta yok, harita bu maddede değişmiyor; AÇIK.
+
+## Ç-BRUNEI-1962 — Brunei ayaklanmasının günü (30 Aralık 2026, gezi-gda3, m-030573)
+
+D. G. E. Hall (1981), s. 932: 7 Aralık 1962 · Avustralya Gazi İşleri sitesi: 8 Aralık 1962. Atlas 8 Aralık; AÇIK.
