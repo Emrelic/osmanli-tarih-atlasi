@@ -2736,7 +2736,7 @@ Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya d
 ## Ç-LONDRA-1913 — Rumeli'de hukukî devir günü (30 Aralık 2026, GEZI-OSMANLI8-3112)
 
 Karar genel koordinatörün, denetim raporu DENETIM-BALKANHARBI-3112 üzerine: hukukî sahip Londra Antlaşması'nın imzasına (30 Mayıs 1913) dek Osmanlı, öncesi isg:. Metin: Miller (1923), s. 508-509, md. 2-5; Öztaş - Koçan (2023), s. 276.
-- Atina (14.11.1913) yerine Londra: Selanik, Yanya ve 16 yer. AYNAROZ taşınmadı: md. 5 yarımadayı Ege adalarıyla birlikte büyük devletlere bıraktı, AÇIK.
+- Atina (14.11.1913) yerine Londra: Selanik, Yanya ve 16 yer. AYNAROZ taşınmadı: md. 5 yarımadayı Ege adalarıyla birlikte büyük devletlere bıraktı; KARAR: 14.11.1913 kalır, öncesi isg: Yunanistan.
 - İstanbul (29.09.1913) yerine Londra: Mustafapaşa, Malko Tırnova, Ahtapolu, Rezve, Kırcaali. Mustafapaşa'da 26.07-29.09.1913 Osmanlı işgali (Carnegie, s. 134; Öztaş - Koçan, s. 294).
 - Arnavutluk istiklâl ilânı (28.11.1912) yerine Londra: 13 yer; İşkodra ve Drivasto 14.05 yerine. İSTİSNA: Avlonya ve Kanina 28.11.1912 (geçici hükûmetin merkezi; Durham, s. 234 ve 309; Miller, s. 504 ve 508).
 - Önceki kayıt: BORC C-HARITA-1220-2 (20.12, "DOKUNULMADI, istenirse Londra'ya çekilir").

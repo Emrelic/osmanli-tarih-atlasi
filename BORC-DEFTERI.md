@@ -3916,10 +3916,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI8-3112-7: Bagirmi 1897 ve Uganda 1899 himaye etiketi (şüpheli, kapsam dışı komşu) ele alınmadı.
 - [ ] B-GEZI-OSMANLI8-3112-8: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI8-3112.txt.
 - [ ] B-GEZI-OSMANLI8-3112-9: «Saroz kuzey kıyısı» (40,65 K, 26,70 D): beyanlı yaklaşıklıkla isg: Bulgaristan yazıldı (Kasım 1912 - 14.07.1913). Ateşkes hattının tam yeri okunmadı: Süer 1981 (ATASE), s. 431-434 okununca kesinleşecek.
-- [ ] B-GEZI-OSMANLI8-3112-10: AYNAROZ: Londra md. 5 geleceğini büyük devletlere bıraktı, 14.11.1913 ucu eski kaldı; kendi devir günü için kaynak okunmadı.
+- [x] B-GEZI-OSMANLI8-3112-10: AYNAROZ: genel koordinatör kararıyla (30.12) 14.11.1913’te kalır, öncesi isg: Yunanistan; Londra md. 5 geleceğini büyük devletlere bırakmıştı.
 - [ ] B-GEZI-OSMANLI8-3112-11: 30.05-29.09.1913 arası fiilî durum okunmadı: Kırcaali (Bulgar ordusu Batı Trakya’dan 22-23 Temmuz’da çekildi, yer adı yok), Malko Tırnova (süvari gönderildi, varış yok), Ahtapolu, Rezve. Mustafapaşa’ya Osmanlı girişinin ve geri verilişinin günü de okunmadı.
 - [ ] B-GEZI-OSMANLI8-3112-12: 28.11.1912-30.05.1913 arası fiilî idare okunmadı: Akçahisar, Mat, Berat (işgalsiz Osmanlı gösteriliyor). İşkodra 14-30.05.1913 uluslararası kuvvet için renk yok.
 - [ ] B-GEZI-OSMANLI8-3112-13: Denetimin borç satırları: Özkan (Tarihin Peşinde 15), Leković (Acta Histriae 26/2), Istorija 20. veka 2017/2 (yalnız özet), Plovdiv metni (kayıtta adres yok), Lorimer, Ago - Venxha 2025, Erickson, Hall açılmadı; TDV edirne, lahsa, suudiler, ipek, kumanova yeniden bakılacak. İlbasan, Draç ve Leş’in Sırp işgali bitişi (30.04.1913) ile Taşlıca’nın günü bunlara bağlı.
-- [ ] B-GEZI-OSMANLI8-3112-14: KÜNYE: suud-ikinci künyesi ile m-028369 ve m-028370 hâlâ 1891-01-24 diyor; günün akademik kaynağı yok. Yerler ve m-016424 1891-01-01 (ay). Künye taşınınca birlikte düzeltilecek.
+- [x] B-GEZI-OSMANLI8-3112-14: suud-ikinci künyesi, m-028369 ve m-028370 1891-01-01’e indi (yıl). Motor künye gününü okumaz.
 - [ ] B-GEZI-OSMANLI8-3112-15: `kesinlik: ay` olup günü 01 olmayan kayıt taraması: 30.12.2026 ölçümü 607 uç, 353 yer; 61 uç bu dalın kayıtlarında. Dalın kayıtlarında gün, komşu ya da en geç/en erken olay günüdür ve beyanlıdır; eskiler incelenmedi.
 - [ ] B-GEZI-OSMANLI8-3112-16: Londra Antlaşması için eskiden kalma beş madde var (m-016907, 016908, 016910, 016911, 016912); mükerrer birleştirmesi yapılmadı.
