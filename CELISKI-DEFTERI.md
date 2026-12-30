@@ -2033,7 +2033,7 @@ UNESCO HCCA V: Haknazar Han Yayık'ın sol yakasına dek uzandı · Trepavlov 20
 
 ## Ç-BASKURT-1555 — Başkurt ilinin Rusya’ya geçişi (30 Aralık 2026, gezi-altinorda)
 
-Atlasın önceki kaynakları: boylar 1554-1557’de tek tek bağlandı (1557 büyük ölçüde itibarî) · Trepavlov 2016, s.329-330: Nogay çıkışını 1550’lere çekmek doğru değil, Nogaylar ili 1570’lerde bıraktı. Harita fiilî idareyi gösterdiği için 1574 seçildi. Tek kaynak, AÇIK.
+İki tarih iki ayrı olaydır. Bağlılık andı: Kuzeyev, Sovetskaya Etnografiya 1957/4, s.9-12 (batı boyları 1554-1555, Min 1555, güneydoğu 1555 ya da 1556 başı, beratlar 1556-1557) → m-946029, harita değişmez. Fiilî geçiş: Trepavlov 2016, s.329-330 (Nogaylar 1570’lerde çekildi, Rus garnizonu yerleşti) ve Vitevskiy 1897, s.127 (Ufa’nın temeli 1574) → m-946026, harita 1574. KAPANDI.
 
 ## Ç-KALMUK-1771 — Kalmuk göçünün günü (30 Aralık 2026, gezi-altinorda)
 

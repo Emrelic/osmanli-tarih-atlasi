@@ -96,7 +96,7 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 
 | İstek | Dönem | Bugünkü durum | Tür |
 |---|---|---|---|
-| Avar hanlığı (Hunzah) | 1813'e dek, ardından Rusya'ya bağlı 1843'e dek | Beyanlı boşluk (Baddeley 1908) | Künye ve renk yok |
+| Avar hanlığı (Hunzah) | 1813'e dek, ardından Rusya'ya bağlı 1843'e dek | 1813'e dek beyanlı boşluk, 1813-1843 Rus rengi (Baddeley 1908, s.130, 236, 253) | Künye ve renk yok |
 | Terek ağzındaki Tümen beyliği | 1502-1589 | Beyanlı boşluk (Trepavlov 2016, s.55, 111, 200, 328; Belokurov 1889) | Künye ve renk yok |
 | Akdağlı hocalar (Kaşgar, Yarkent, Hotan) | 1758-1759 | Beyanlı boşluk (UNESCO HCCA V, s.203-204) | Künye ve renk yok |
 | Hotan İslâm Emirliği | 1933-04 - 1934-07 | Beyanlı boşluk (Forbes 1986; UNESCO HCCA VI, s.384) | Künye ve renk yok |

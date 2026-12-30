@@ -17,8 +17,9 @@ Eksik kareler "MADDE YOK" verdi (site o günde maddeyi göstermedi): m-1946-06-2
 - **Kasım çevresi:** Murom ve Meşçera 1392'den Moskova.
 - **Kazan:** Sviyajsk 1551'den Kazan'ın sayılıyordu, kaleyi Ruslar kurdu. Çeboksarı, Buinsk ve Alatır (dağ yakası) da 1551-52'den Rus.
 - **Başkurt ili:** Ufa çevresi 1574’ten önce delikti. 1475-1574 Nogay oldu; öteki iki Başkurt noktasının 1555 sonu 1574’e geldi. Menzelinsk 1438-1552 Kazan.
-- **Kafkas İmamlığı:** haritada 1840'tan önce hiç yoktu, 1843-1859'da da Hunzah Rus görünüyordu. Gimry 1828-1832, Hunzah ve çevresi 1843-1859 İmamlık.
+- **Kafkas İmamlığı:** haritada 1840'tan önce hiç yoktu, 1843-1859'da da Hunzah Rus görünüyordu. Gimry 1829 sonu-1832, Hunzah ve çevresi 1843-1859 İmamlık. Başlangıç bağımsız örneklemden sonra 1828’den Aralık 1829’a alındı (Baddeley s.244); altı maddenin Vikipedi ve Britannica dayanağı Baddeley’nin sayfalarıyla değişti.
 - **İmamlık ve Don Kazak maddeleri:** imamlık maddelerinin kamerası Tarki ile Grozni’ye, sonuncusununki Volga’daki Stavropol’e gidiyordu; Gimry, Hunzah ve Veden oldu. Gamzat Bek’in seçimi öncülünün ölümünden önceye düşüyordu. Azak’ın 1637 ve 1642 günleri haritayla eşlendi.
+- **Avar hanlığı:** Hunzah ile Tlyarata 1813-1843 Rusya’ya bağlı hanlık olarak Rus renginde; dayanak Vikipedi’den Baddeley’ye geçti.
 - **Çerkes ili:** Kuban'ın güneybatısı (Abin) 1783-1864 Rus görünüyordu; Tuapse'nin dönemleri yazıldı.
 - **Kumuk:** Tarki ve Ağraham 1607-1722 Safevî görünüyordu, şamhallık oldu. Terek deltası 1502-1567 ve 1572-1589 beyanlı boşluk (Tümen beyliği).
 - **Ögedey ulusu:** Çöçek, Cungarya havzası ve Zaysan 1281-1309.
@@ -42,7 +43,9 @@ Eksik kareler "MADDE YOK" verdi (site o günde maddeyi göstermedi): m-1946-06-2
 - Örneklem: 159 kayıttan rastgele 12 (tohum 3012), kaynağın metni açılarak: VAR 7, BEYANLI 4, HATALI 1 (Ayuka’nın andı bir gün geçti: m-946008 1673-03-09 oldu), BEYANSIZ 0.
 - İkinci sınama, 12 kayıt: Ufa, Başkurt ve Menzelinsk partisinin 9 kaydının tümü ile Sviyajsk, Çeboksarı ve Alatır. Kaynağın sayfası açıldı: 9 temiz, 3 kusurlu. Ufa ile Menzelinsk’in Altın Orda dilimleri dayanaksız bir merkeze bağlıydı, bölge tanığına bağlandı; m-946025’te kürk vergisi fazla kesin yazılmıştı. İki Başkurt noktasının eski kaynaksız Altın Orda dilimi de aynı tanığa bağlandı.
 
+- Bağımsız örneklem (origin/ornek-arap-3012, 18 kayıt): VAR 4, BEYANLI 13, BEYANSIZ 1 (Hunzah 1813-1843), örneklem dışı YANLIŞ 1 (Gimry 1828). İkisi de düzeltildi; Kâbil 1738 ile Abin bağına kaynak yazıldı, Başkurt andı ayrı madde oldu (m-946029).
+
 ## Çeviri bekleyen
 
-- Yeni 28 madde: m-946001…m-946028.
-- Metni ya da günü değişen: m-017919, m-015988 (yalnız gün), m-011195, m-027280, m-025627, m-025664, m-024497 (yalnız gün).
+- Yeni 29 madde: m-946001…m-946029.
+- Metni ya da günü değişen: m-017919, m-015988 (yalnız gün), m-011195, m-027280, m-025627, m-025664, m-024497 (yalnız gün), m-027213, m-027324, m-027413, kafkas-imamligi özeti.
