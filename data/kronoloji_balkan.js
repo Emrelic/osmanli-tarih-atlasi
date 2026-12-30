@@ -95,12 +95,12 @@ window.KRONOLOJI_BALKAN = [
   d:"Balšić hanedanının son idarecisi (Balša III), vârissiz ölümü öncesinde Zeta'yı akrabası Sırp despotu Stefan Lazarević'e miras bıraktı. Bu, Balšić hâkimiyetinin sonu ve Crnojević ailesinin yükselişine kadar geçen ara dönemin başlangıcıdır.",
   kaynak:"TDV `karadag`: '1421'de Balšići ailesinin son idarecisi Zeta'yı miras olarak Sırp despotuna bıraktı.'" },
 
-{ kimlik:"m-009687","toprak":true,  taraflar:["zeta"], t:"1451-01-01", ic_not_t:"Hrvatska enciklopedija 'Crnojevići': 'Stefan Crnojević (spominje se 1451–65) postaje 1452. mlet. vazal, dobivši naslov vojvode Gornje Zete' — 1451 ilk anılış; unvan 1452. İkinci kaynak bekleniyor. (KASA SALI kuyruğu L2-15; KASA PAZAR 4 Kasım 2026)", b:"Crnojević ailesi Zeta'nın başına geçti", tur:"hukumdar",
+{ kimlik:"m-009687", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Hrvatska enciklopedija «Crnojevići» yalnız yıl (Stefan 1451-65 anılır).","toprak":true,  taraflar:["zeta"], t:"1451-01-01", ic_not_t:"Hrvatska enciklopedija 'Crnojevići': 'Stefan Crnojević (spominje se 1451–65) postaje 1452. mlet. vazal, dobivši naslov vojvode Gornje Zete' — 1451 ilk anılış; unvan 1452. İkinci kaynak bekleniyor. (KASA SALI kuyruğu L2-15; KASA PAZAR 4 Kasım 2026)", b:"Crnojević ailesi Zeta'nın başına geçti", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Sırp despotluğunun zayıflamasıyla yerel bir feodal aile olan Crnojevići, Stefan Crnojević önderliğinde Zeta'nın fiilî hâkimi hâline geldi; merkezleri başlangıçta Žabljak Crnojevića idi.",
   kaynak:"Elizabeth Roberts, Realm of the Black Mountain (2007), indeks 'Stefan Crnojevic (1451-65)' (archive.org/details/realmofblackmoun0000robe, FTS); Dragoje Živković, Istorija crnogorskog naroda (1989), archive.org/details/istorija_crnogorskog_naroda_1989-dragoje_zivkovic (tam metin okundu) — okunan: 1451 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-009873","toprak":false,  odak_yer:["Podgorica","Cetinje"], taraflar:["zeta"], t:"1465-01-01", b:"İvan Crnojević Zeta hükümdarı oldu", tur:"hukumdar",
+{ kimlik:"m-009873", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Hrvatska enciklopedija «Crnojevići» yalnız yıl (Ivan 1465-90).","toprak":false,  odak_yer:["Podgorica","Cetinje"], taraflar:["zeta"], t:"1465-01-01", b:"İvan Crnojević Zeta hükümdarı oldu", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Zeta'nın en tanınmış Crnojević hükümdarı İvan Crnojević, ağabeyi Stefan'ın yerine geçti; Osmanlı ve Venedik arasındaki dengeyi gözeten, sonunda merkezini dağlara taşıyan hükümdarlığı başladı.",
   kaynak:"Živković 1989 (tam metin): 'Ivan Crnojević (1465 -'; Roberts 2007; Srđa Pavlović, Myth and Reality among the South Slavs (Alberta 2003), archive.org/details/micro_IA41152704_0289: 'Ivan died in 1490' — okunan: 1465 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -130,7 +130,7 @@ window.KRONOLOJI_BALKAN = [
   d:"İvan Crnojević'in ölümüyle oğlu Đurađ Crnojević Zeta'nın başına geçti; kısa hükümdarlığı (1490-1496) kültürel açıdan en parlak dönemlerden biri oldu — matbaanın kuruluşu bu döneme rastlar.",
   kaynak:"Hrvatska enciklopedija, CRNOJEVIĆI (https://enciklopedija.hr/clanak/crnojevici) — «Njegov sin i nasljednik Đurađ (spominje se 1490–96) osnovao je 1493. tiskaru.» (KASA SALI kuyruğu L2-25; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV tarih vermiyor; dayanak: standart akademik kaynak." },
 
-{ kimlik:"m-010240","toprak":false,  taraflar:["zeta"], t:"1493-01-01", b:"Đurađ Crnojević, Balkanlar'ın ilk Kiril matbaasını Cetine'de kurdu", tur:"siyaset",
+{ kimlik:"m-010240", ic_not_umit_3012:"Matbaanın kuruluş günü arandı, bulunamadı (30.12.2026).","toprak":false,  taraflar:["zeta"], t:"1493-01-01", b:"Đurađ Crnojević, Balkanlar'ın ilk Kiril matbaasını Cetine'de kurdu", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["bilim","kultur","imar","islahat","konu-siyasi","konu-bilim","konu-kultur","konu-imar","konu-islahat"], yer_id:"Cetinje",
   d:"Crnojević Matbaası, Venedik'ten getirilen ustalarla Cetinje'de kuruldu; Balkanlar'daki ilk, Avrupa'daki ikinci Kiril harfli matbaaydı. Üç yıl çalışıp 1496'da Osmanlı baskısıyla kapandı.",
   kaynak:"Živković 1989 (tam metin): 'Nekoliko godina kasnije (1493), stavljanjem u pogon poznatog crnojevićkog štamparskog stroja ...'; 'do početka 1493' hazırlık; Enciklopedija likovnih umjetnosti: 'osnovao oko 1490' — okunan: 1493 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -156,7 +156,7 @@ window.KRONOLOJI_BALKAN = [
 // bkz. dosya başındaki "Zeta→Karadağ boşluğu" notu.
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010847", odak_yer:["İşkodra","Cetinje"], taraflar:["karadag"], t:"1528-01-01", b:"İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu", tur:"bolunme",
+{ kimlik:"m-010847", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Imamović yalnız 1528.", odak_yer:["İşkodra","Cetinje"], taraflar:["karadag"], t:"1528-01-01", b:"İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu", tur:"bolunme",
   onem:4, dunya:1, kapsam:"ic", etiket:["idari","siyaset","konu-siyasi","konu-idari","konu-kisiler"], yer_id:"", kapsam_genis:true,
   d:"Karadağ Sancağı'nın ilk ve tek ayrı sancakbeyi İskender Bey'in ölümüyle sancak, ayrı bir Crnojević-soylu bey atanmadan İşkodra Sancağı'na bağlı, kendine özgü statüsü olan bir birim hâline geldi. TDV'nin tasvir ettiği yönetim biçimi ('idareciler mahallî işlere fazlaca müdahale etmediler', 'Cetinje vladikası tedricen en yüksek otorite hâline geldi') tam bu dönemden itibaren gelişti.",
   kaynak:"Mustafa Imamović, Historija Bošnjaka (1996), archive.org/details/1.-historija-bosnjaka-mustafa-imamovic (FTS): 'Od 1514. do 1528. godine postojao je i crnogorski sandžak' — okunan: 1528 (yıl; sancak sonu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -231,7 +231,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Şair-vladika Petar II, geleneksel dinî unvanının yanına ilk kez laik bir hükümdarlık iddiası ekledi. Yirmi bir yıllık hükümdarlığı, Rus etkisinin kurumsallaştığı dönemdir.",
   kaynak:"TDV `karadag`: 'Rus etkisi hâkim hale geldi. Çar II. Petro (1830-1851) ilk defa olarak Karadağlılar'ın hükümdarı unvanını aldı.'" },
 
-{ kimlik:"m-015123","toprak":false,  taraflar:["karadag"], t:"1831-10-01", b:"Praviteljstvujušči Senat (Yönetici Meclis) kuruldu", tur:"siyaset",
+{ kimlik:"m-015123", ic_not_umit_3012:"Gün/ay arandı, bulunamadı (30.12.2026): 1911 EB «Montenegro» yalnız 1831.","toprak":false,  taraflar:["karadag"], t:"1831-10-01", b:"Praviteljstvujušči Senat (Yönetici Meclis) kuruldu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["idari","kanun","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
   d:"Petar II, on iki kabile reisinden oluşan ve vladikanın başkanlık ettiği bir yönetici-yargı meclisi kurdu; merkezî devlet yapısına doğru ilk somut adım.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1831 (seçilmiş senato; Petar II) [yalnız yıl teyitli; gün teyitsiz]" },
@@ -241,7 +241,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Hersek-Dalmaçya sınırı yakınındaki tartışmalı Grahova arazisi tarafsız bölge ilan edildi — ama düzenleme yirmi yıl sürmeyecek, 1858'de yeniden savaş sebebi olacaktı.",
   kaynak:"TDV `karadag`: '1838'de iki taraf arasında imzalanan antlaşmayla... Grahova arazisi tarafsız hale getirildi.'" },
 
-{ kimlik:"m-015417","toprak":false,  odak_yer:["Cetinje","Viyana"], taraflar:["karadag"], t:"1847-02-01", b:"Njegoš'un 'Dağlar Tacı' (Gorski vijenac) Viyana'da basıldı", tur:"siyaset",
+{ kimlik:"m-015417", ic_not_umit_3012:"Basım günü arandı, bulunamadı (30.12.2026).","toprak":false,  odak_yer:["Cetinje","Viyana"], taraflar:["karadag"], t:"1847-02-01", b:"Njegoš'un 'Dağlar Tacı' (Gorski vijenac) Viyana'da basıldı", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["kultur","konu-siyasi","konu-kultur"], yer_id:"", kapsam_genis:true,
   d:"Petar II'nin 1846'da Cetinje'de yazdığı dramatik şiiri, 1847 Şubat'ında Viyana'da basıldı. Karadağlıların Osmanlı'ya karşı direnişini konu alan eser, Güney Slav edebiyatının en etkili yapıtlarından biri sayılır ve Karadağ millî kimliğinin edebî temel taşı hâline geldi.",
   kaynak:"Branimir Anzulović, Heavenly Serbia (NYU Press 1999) https://archive.org/details/heavenlyserbiafr00anzu: 'Gorski vijenac ... first published in 1847'; Leopold Auburger, Hrvatski jezik i serbokroatizam (2009): 'najprije objavljen 1847. god. u Beču'; Miklošičev zbornik (1992): Njegoš Ekim 1846-Şubat 1847 Viyana — okunan: 1847 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -318,7 +318,7 @@ window.KRONOLOJI_BALKAN = [
   d:"1905 Rus Devrimi'nin dalgasıyla halkın baskısı sonucu Prens Nikola 222 maddelik ilk yazılı anayasayı ilan etti; Karadağ meşruti monarşiye dönüştü, Cetinje'de ilk parlamento açıldı.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 19 Aralık 1905 (yeni anayasa ilan edildi, 62 seçilmiş mebuslu Skupshtina)" },
 
-{ taraflar: ["karadag"], kimlik:"m-016776","toprak":true,  t:"1910-08-28", b:"I. Nikola kral ilan edildi — prenslik krallığa dönüştü", tur:"hukumdar",
+{ taraflar: ["karadag"], kimlik:"m-016776", ic_not_umit_3012:"30.12.2026 gün teyidi: 28 Ağustos 1910 — Enciclopedia Italiana «Montenegro» (treccani.it/enciclopedia/montenegro_%28Enciclopedia-Italiana%29/): 'il 28 agosto 1910 quello di re'; 1911 EB «Montenegro» (wikisource) aynı gün. Alttaki 'gün kaynakta okunmadı' notu bununla kapanmıştır.","toprak":true,  t:"1910-08-28", b:"I. Nikola kral ilan edildi — prenslik krallığa dönüştü", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","konu-hanedan"], yer_id:"Cetinje",
   d:"Hükümdarlığının 50. yılında Nikola I kendini kral ilan etti; Karadağ Prensliği Karadağ Krallığı'na dönüştü.",
   kaynak:"Darko Dukovski, Povijest srednje i jugoistočne Europe II: 'Godine 1910. Crna Gora je proglašena ustavnom monarhijom s kraljem Nikolom I.'; Istočni Jadran. Povijesni atlas (2017): 'proglasila se kraljevinom 1910'; Srkulj Pregled opće i hrvatske povijesti (1912): '1910. prozove se kraljem' — okunan: 1910 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
