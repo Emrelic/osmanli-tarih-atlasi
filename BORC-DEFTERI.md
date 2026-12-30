@@ -3429,6 +3429,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## B-GEZI-HINDISTAN-3012 — Hindistan alt kıtası harita gezisi (dal `gezi-dogu-asya2-3012`, 30.12.2026)
 
+- [ ] B-GEZI-HINDISTAN-3012-5: kandy, seylan-sinhala, nepal ve ingiliz-seylan kalan maddeleri DENENMEDİ (1 dk yük 12 üstü).
 - [ ] B-GEZI-HINDISTAN-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Madde günü/odak değişiklikleri için birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
 - [ ] B-GEZI-HINDISTAN-3012-2: kaynak bekleyen notlar #714 (Bihar), #715 (Adilşahi 1489/1490), #718 (1803 Delhi/Maratha günü), #721 (Las Bela boyasız), #722 (Afganistan ad dönemi).
 - [ ] B-GEZI-HINDISTAN-3012-3: Nepal dilimleri beyanlı yaklaşıklık: 1795 en geç yıl; 1816 Sugauli'nin etek arazisine geçici etkisi ve batı Terai'nin 1816 öncesi işlenmedi; Bhairawa hâlâ 1923 öncesi dilimsiz (kaynak okunmadı).
