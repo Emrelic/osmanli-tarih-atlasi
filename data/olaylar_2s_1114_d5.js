@@ -43,7 +43,7 @@ window.OLAYLAR_2S1114D5 = [
   gun:"2 Mart 1956",
   yer:"Selâ, Rabat",
   etiket:["bagimsizlik","konu-siyasi"],
-  d:"2 Mart 1956'da imzalanan bağımsızlık antlaşmasıyla 1912'den beri süren Fransız himayesi sona erdi; Selâ ve Rabat bağımsız Fas Krallığı'nın toprağı oldu. İspanya Fas'ın bağımsızlığını 5 Nisan 1956'da tanıdı.",
+  d:"2 Mart 1956'da imzalanan bağımsızlık antlaşmasıyla 1912'den beri süren Fransız himayesi sona erdi; Selâ ve Rabat bağımsız Fas Krallığı'nın toprağı oldu. İspanya Fas'ın bağımsızlığını 7 Nisan 1956'da Madrid'de imzalanan ortak bildiriyle tanıdı (UNTS No. 22464).",
   ic_not_d:"TDV metni antlaşmanın taraflarını adıyla vermez; 'Fransız himayesinin sonu' bağlamdan okunur. Ortak bildiri (Fransa-Fas) ifadesi TDV'de geçmez, uca.edu DADM atfı bu oturumda okunmadı.",
   kaynak:"TDV `fas` — \"2 Mart 1956 tarihinde bağımsızlık antlaşması imzalandı\" (okundu; maddenin son ~21 bin karakteri okunmadı) · hassasiyet: GÜN" },
 
