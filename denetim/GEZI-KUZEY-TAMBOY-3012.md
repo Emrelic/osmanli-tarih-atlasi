@@ -79,3 +79,77 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 072 1918-10-30#1 Polonyalılar Krakov'da yönetimi ele geçirdi — tam boy — ŞÜPHELİ: Krakov 30.10'da hâlâ A-M (polonya künyesi 1918-11-11'de başlar)
 - 073 1918-11-11#1 Avusturya-Macaristan İmparatorluğu dağıldı — tam boy
 - 074 1918-11-12#1 Haliç: habsburg avusturya hâkimiyeti sona erdi (devralan kaynakta belirsiz) — tam boy — EMİN: Lvov 'Avusturya' — düzeltildi
+
+## venedik
+
+- 001 1204-04-13#1 IV. Haçlı Seferi'nde Bizans'ı yağmalayarak Ege'de geniş koloni imparatorluğu kurdu — yetersiz: kamera İtalya'da, Ege kolonileri görünmüyor
+- 002 1311-01-01#1 Pag halkı Venedik Cumhuriyeti'nin hâkimiyetini gönüllü tanıdı — yetersiz: Pag adası bu ölçekte rengi zor seçiliyor
+- 003 1313-01-01#1 Pag'ın Venedik hâkimiyeti sona erdi, ada yeniden Macar-Hırvat krallığına döndü — yetersiz: Pag adası bu ölçekte rengi zor seçiliyor
+- 004 1331-01-01#1 Pula Venedik idaresine girdi — tam boy
+- 005 1345-01-01#1 Pag yeniden Venedik hâkimiyetini tanıdı — tam boy
+- 006 1355-06-01#1 Milano antlaşması: Venedik ve Cenova birbirine saldırmamayı taahhüt etti — tam boy
+- 007 1386-01-01#1 Korfu (Kerkyra) Venedik'e bağlandı — tam boy
+- 008 1392-01-01#1 Draç, Thopia hanedanından Venedik'e bırakıldı — tam boy
+- 009 1404-01-01#1 Belluno ve Feltre Venedik'e geçti — tam boy
+- 010 1404-03-22#1 Venedik'te Cenova ile ilk uzlaşma: Cenova zararları tazmin etmeyi taahhüt etti — yetersiz: diplomasi, toprak yok
+- 011 1405-11-17#1 Venedik Padova'yı aldı — Carrara senyörlüğünün sonu — tam boy
+- 012 1406-06-28#1 Cenova Barışı: karşılıklı tüccar tazminatı öngören uzlaşma — yetersiz: diplomasi, toprak yok
+- 013 1407-01-01#1 İnebahtı Venedik'in eline geçti — tam boy
+- 014 1463-01-01#1 Osmanlı ile ilk büyük savaş — Arnavutluk ve Mora çekişmesi (1479'a dek) — tam boy
+- 015 1466-01-01#1 Osmanlı-Venedik Savaşı'nda Venedikliler Osmanlı hâkimiyetindeki Atina'yı yağmaladı — tam boy — ŞÜPHELİ: Eğriboz 'Negroponte' ayrı renk (Venedik değil)
+- 016 1473-01-01#1 Venedik Gradisca'yı Osmanlı akınlarına karşı kale yaptı — tam boy
+- 017 1474-08-28#1 İşkodra kuşatması sonuçsuz kaldı — Osmanlı kuşatmayı kaldırdı — tam boy
+- 018 1479-01-25#1 İstanbul Antlaşması — Arnavutluk/İşkodra Osmanlı'da kaldı — tam boy
+- 019 1489-02-26#1 Kıbrıs Krallığı'nı devraldı (Lüzinyan hanedanının sonu) — tam boy
+- 020 1503-05-20#1 Doge Loredan 1502 antlaşmasını onayladı — Osmanlı-Venedik savaşı resmen bitti — tam boy
+- 021 1510-02-24#1 Papa II. Julius Venedik'i aforozdan çıkardı — Cambrai Ligi çözülmeye başladı — tam boy
+- 022 1517-01-17#1 Venedik birlikleri Verona'ya girdi — Cambrai savaşlarının toprak kaybı kapandı — tam boy
+- 023 1537-09-06#1 Korfu kuşatması kaldırıldı — ada Venedik'te kaldı — tam boy
+- 024 1538-01-01#1 Venedikliler Dalmaçya'da Ostrovica, Obrovac ve Scardona'yı aldı, Osmanlı da Nadin'i ele ge — tam boy
+- 025 1569-05-31#1 Marcantonio Bragadin Kıbrıs kaptanı seçildi — tam boy
+- 026 1571-01-01#1 Bar (Antivari) ve Ülgün (Dulcigno) Venedik'ten alındı — Arnavut kıyısında fetih tamamlandı — tam boy
+- 027 1571-08-01#1 Kıbrıs Osmanlı'ya düştü (İnebahtı zaferine rağmen) — tam boy
+- 028 1571-08-17#1 Marcantonio Bragadin'in idamı (Magosa) — tam boy
+- 029 1571-10-03#1 Magosa'nın teslimi ve Bragadin'in ölümü haberi Kutsal Lig donanmasına ulaştı — tam boy
+- 030 1592-01-01#1 Split'te Bosna ticaretine açık liman (scala) kuruldu — tam boy
+- 031 1638-01-01#1 Venedik donanması Avlonya'ya saldırdı — tazminatla kapanan kriz — tam boy
+- 032 1646-05-01#1 Tommaso Morosini savaşın ilk büyük deniz muharebesini kazandı — tam boy
+- 033 1651-07-10#1 Naksa-Paros açıklarında Venedik donanması Osmanlı ikmal filosunu karşıladı (Triò) — tam boy
+- 034 1654-05-13#1 Çanakkale Boğazı önünde Venedik-Osmanlı çatışması — Osmanlı takviyesini Kandiye'ye geçirme — tam boy
+- 035 1655-06-21#1 Boğaz önünde 17 saatlik deniz muharebesi — tam boy
+- 036 1657-05-03#1 Mocenigo Sakız kanalında Osmanlı donanmasına karşı ilk zaferini kazandı — tam boy
+- 037 1657-08-30#1 Francesco Morosini deniz başkomutanı seçildi — tam boy
+- 038 1660-07-01#1 Este dükü komutasında Fransız seferi Girit sularına geldi; Hanya'yı geri alma girişimi baş — tam boy
+- 039 1667-01-02#1 Morosini ikinci kez deniz başkomutanı atandı; Kandiye'yi savunmaya gitti — tam boy
+- 040 1668-03-08#1 Morosini Standia önünde Osmanlı gemilerine karşı zafer kazandı (8-9 Mart 1668 gecesi) — tam boy
+- 041 1669-08-27#1 Morosini savaş meclisine Kandiye'nin teslim edilmesi gerektiğini bildirdi — tam boy
+- 042 1669-09-27#1 Kandiye'nin düşüşüyle Girit kaybedildi — yetersiz: resim 'MADDE YOK' damgalı; venedik-ek2/001 de kıta ölçeğinde, boya yüklenirken
+- 043 1670-09-19#1 Morosini hakkında Kandiye'nin teslimi yüzünden dava açıldı — tam boy
+- 044 1671-05-08#1 Venedik sınır komiseri Battista Nani Spalato'da göreve başladı (ilk mektubu) — tam boy
+- 045 1671-10-25#1 Nani sınır tespitinin tamamlandığını Senato'ya bildirdi — 1671 Dalmaçya sınırı (Linea Nani — tam boy
+- 046 1684-01-01#1 Venedikliler Dalmaçya cephesinde pek çok kaleyi zaptetti — tam boy
+- 047 1684-03-11#1 Francesco Morosini Venedik'in kaptan-ı derya (capitano generale da Mar) seçildi — Mora sav — tam boy
+- 048 1685-08-11#1 Kutsal İttifak Savaşı'nda Mora'yı fethetti (1699'a dek) — yetersiz: kamera Venedik'te, Mora görünmüyor
+- 049 1686-06-07#1 Morosini eski Navarin kalesini (Paleokastro) aldı — tam boy — EMİN (veri boşluğu): Navarin noktası yok, 1686-07-10'a dek Osmanlı görünüyor
+- 050 1686-06-14#1 Venedik yeni Navarin kalesini de aldı — Navarin tümüyle Venedik'te — tam boy — EMİN (veri boşluğu): Navarin 'Venedik'te' deniyor, harita Osmanlı
+- 051 1687-07-01#1 İnebahtı, komşu kalelerle birlikte Venedik'e teslim oldu — tam boy
+- 052 1687-09-21#1 Morosini Atina'yı kuşattı — tam boy
+- 053 1688-04-03#1 Morosini oybirliğiyle Venedik dojluğuna seçildi — yetersiz: tören/seçim, toprak yok
+- 054 1690-01-11#1 Morosini Mora zaferlerinin ardından Venedik'e döndü, Lido'da bucintoro ile karşılandı — tam boy
+- 055 1693-05-26#1 Doge Morosini filonun başında Venedik'ten yeniden denize açıldı — tam boy
+- 056 1694-01-06#1 Francesco Morosini Nauplia'da öldü — tam boy
+- 057 1699-01-26#1 Karlofça ile Mora resmen Venedik'e bağlandı — tam boy
+- 058 1715-09-01#1 Ayamavra (Lefkada) yeniden Osmanlı hâkimiyetine geçti — tam boy
+- 059 1715-09-07#1 Osmanlı, Mora'yı geri aldı — tam boy
+- 060 1718-06-16#1 Pasarofça'da Osmanlı-Venedik ilk görüşmesi — Venedik tüm kayıplarının iadesini istedi — tam boy
+- 061 1779-01-14#1 Paolo Renier doge seçildi (119. doge) — tam boy
+- 062 1784-03-06#1 Angelo Emo Tunus'a gönderilen filonun olağanüstü kaptanı (capitano straordinario) atandı — tam boy
+- 063 1786-03-06#1 Emo'nun Sfax'a 1786 bombardımanları başladı (6, 18, 22 Mart, 30 Nisan, 4 Mayıs) — tam boy
+- 064 1789-02-14#1 Doge Paolo Renier öldü — tam boy — EMİN (arayüz): lejantta 1789'da 'Avusturya-Macaristan'
+- 065 1789-05-09#1 Ludovico Manin ilk oylamada doge seçildi — son doge (120.) — tam boy — EMİN (arayüz): lejantta 1789'da 'Avusturya-Macaristan'
+- 066 1792-03-01#1 Amiral Angelo Emo Malta'da öldü — yetersiz: kişi maddesi
+- 067 1797-04-17#1 Verona'da Fransızlara karşı ayaklanma (Verona Paskalyası, Pasque veronesi) — yetersiz: kıta ölçeği
+- 068 1797-04-29#1 Fransız birlikleri Venedik lagününün kıyısına ulaştı — tam boy
+- 069 1797-05-04#1 Büyük Konsey Bonaparte'ın Marghera şartlarını kabul etti (üç Devlet Engizisyoncusu ve Pizz — tam boy
+- 070 1797-05-12#1 Napolyon Cumhuriyet'e son verdi, Campo Formio ile Avusturya'ya bırakıldı — tam boy
+- 071 1797-05-16#1 Venedik–Fransa barış antlaşması (müzakereler Milano yakınında, 9-16 Mayıs) — tam boy
