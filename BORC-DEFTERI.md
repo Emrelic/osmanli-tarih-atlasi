@@ -3847,8 +3847,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-NOTDUZELT-3112-1: Laon (#680) 2 Eylül 1914 ve 13 Ekim 1918 günleri akademik kaynakta okunmadı, dilim ay düzeyinde. Bulundu, okunmadı: F. Pigeon, «1914-1918: les Allemands à Laon», Fédération des sociétés d'histoire et d'archéologie de l'Aisne, Mémoires 52 (2007), s. 209-236. Fransız resmî tarihinin archive.org metni bozuk.
 - [ ] B-NOTDUZELT-3112-2: Breda, Roermond ve 's-Hertogenbosch'a Mayıs 1940 fiilî giriş günleri okunmadı; dilim 15 Mayıs teslim gününden başlar. De Jong (NIOD) denenmedi.
 - [ ] B-NOTDUZELT-3112-3: San Pedro de Atacama (#712): ilk Şili işgalinin günü (Mart 1879 sonrası) ve Bolivyalıların geçici dönüşü okunmadı; işgal örtüsü Aralık 1879'dan başlar (Boletín de la Guerra del Pacífico denenmedi).
-- [ ] B-NOTDUZELT-3112-4: Acre (#694): isyancıların Xapuri'yi elde tuttuğu son gün ve Brezilya birliklerinin Puerto Alonso'ya varış günü okunmadı. HLS Uri (#695) sayfası bu makinede 403; gün denetçinin okumasına dayanır.
-- [ ] B-NOTDUZELT-3112-5: #683 dilimlerinin giriş günleri (Arlon, Bastogne, Neufchâteau, Virton, Brüj, Hasselt, Tongeren, Dinant, Charleroi, Leuven) hâlâ envanter, portal ya da belediye sayfasına dayanıyor; akademik teyit yok.
+- [ ] B-NOTDUZELT-3112-4: Acre (#694): isyancıların Xapuri'yi elde tuttuğu son gün ve Brezilya birliklerinin Puerto Alonso'ya varış günü okunmadı.
+- [ ] B-NOTDUZELT-3112-5: #683: Arlon, Bastogne, Neufchâteau, Virton, Hasselt, Tongeren ve Charleroi giriş günleri akademik kaynakta okunmadı, dilimler ay düzeyinde (Dinant, Leuven, Brüj günleri teyitli). Bulundu, okunmadı: S. House, The Battle of the Ardennes 22 August 1914 (doktora tezi, King's College London, 2012; kclpure 403). Horne-Kramer 2001 açık metin bulunamadı; Reichsarchiv denenmedi.
 - [ ] B-NOTDUZELT-3112-6: denetle/paketle koşturulmadı (yazma kipi). Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
-- [ ] B-NOTDUZELT-3112-7: Adigrat işgal örtüsü 1 Haziran 1936'dan başlıyor; aynı Treccani metni girişi 4 Ekim 1935 verir (#720 yan bulgusu). İstenmediği için değiştirilmedi.
+- [x] B-NOTDUZELT-3112-7: Adigrat işgal örtüsü 4 Ekim 1935'e alındı (Treccani, m-960006).
 - [ ] B-NOTDUZELT-3112-8: 1947 İtalya Barış Antlaşması md. 23 metni okunmadı (#732; denetimde 403).
