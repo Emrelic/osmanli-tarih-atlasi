@@ -7545,8 +7545,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"yogyakarta", ad:"Yogyakarta Sultanlığı", tur:"sultanlik", bolge:"guneydogu-asya",
-  f:"1755-02-13", t:"1923-10-29", baskent:"Yogyakarta",
-  ozet:"Giyanti Antlaşması ile Mataram Sultanlığı'nın ikiye bölünmesiyle doğan, Hamengkubuwono hanedanının yönettiği sultanlık; Surakarta ile aynı gün doğdu (bkz. [[surakarta]]), Hollanda himayesinde 20. yüzyıla dek sürdü (1923 sonrasında da sürdü). TDV'de `mataram` maddesi ölü (302); tarihler standart akademik kaynağa göredir.",
+  f:"1755-02-13", t:"1945-09-05", baskent:"Yogyakarta",
+  ozet:"Giyanti Antlaşması ile Mataram Sultanlığı'nın ikiye bölünmesiyle doğan, Hamengkubuwono hanedanının yönettiği sultanlık; Surakarta ile aynı gün doğdu (bkz. [[surakarta]]), Hollanda himayesinde 20. yüzyıla dek sürdü. TDV'de `mataram` maddesi ölü (302); tarihler standart akademik kaynağa göredir.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: Peter Carey, 'The Power of Prophecy: Prince Dipanagara and the End of an Old Order in Java, 1785-1855' (KITLV/Brill 2007) + Ricklefs",
   kronoloji:[
     { kimlik:"m-026259", odak_yer:["Yogyakarta"], t:"1755-02-13", tur:"kurulus", b:"Giyanti Antlaşması ile Mataram bölündü, I. Hamengkubuwono Yogyakarta sultanı ilan edildi", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 360: 1755", ic_not:"UÇ BEYANI: 13 Şubat günü okunan metinde yok, yıl 1755." },
@@ -7817,8 +7817,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"san-devletleri", ad:"Şan Beylikleri (Sawbwa'lıklar)", tur:"beylik", bolge:"guneydogu-asya",
-  tabi:[{f:"1888-04-01", t:"1923-10-29", ust:"ingiltere"}], ic_not_tabi:"Cambridge History of Southeast Asia II/1, ch.1 (Tarling), s.40: Shan hükümdarlarının bağlılığı özerklik karşılığı 'by April 1888' sağlandı — ilhak değil bağlılık; t 1923-10-29 pencere ucu kalır. [nisan 1888 teyitli, gün teyitsiz — BEYANLI] (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026)",
-  f:"1281-01-01", ic_not_f:"ONCE1281 (18 Ekim 2026): 1281 öncesi Şan beylikleri (Hsenwi kronikleri, Möng Mao) kronikçi/efsanevî; bağımsız akademik kaynak açılamadı (Daniels 2018, Scott 1967 görülmedi). f damgası korunur; 1281 öncesi bulunamadı.", t:"1923-10-29", baskent:"Kengtung · Hsipaw · Yawnghwe (çok merkezli)", harita:"san-devletleri",
+  tabi:[{f:"1888-04-01", t:"1937-04-01", ust:"ingiltere"}], ic_not_tabi:"Cambridge History of Southeast Asia II/1, ch.1 (Tarling), s.40: Shan hükümdarlarının bağlılığı özerklik karşılığı 'by April 1888' sağlandı — ilhak değil bağlılık; t 1923-10-29 pencere ucu kalır. [nisan 1888 teyitli, gün teyitsiz — BEYANLI] (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026)",
+  f:"1281-01-01", ic_not_f:"ONCE1281 (18 Ekim 2026): 1281 öncesi Şan beylikleri (Hsenwi kronikleri, Möng Mao) kronikçi/efsanevî; bağımsız akademik kaynak açılamadı (Daniels 2018, Scott 1967 görülmedi). f damgası korunur; 1281 öncesi bulunamadı.", t:"1937-04-01", ic_not_t:"30 Aralık 2026: Şan toprağı 1 Ocak 1886 ilhakıyla İngiliz Hindistanı’na geçer; t yalnız tâbi kalan Doğu Karenni yaklaşıklığı için (dilim 1937-04-01).", baskent:"Kengtung · Hsipaw · Yawnghwe (çok merkezli)", harita:"san-devletleri",
   ozet:"Birmanya'nın doğu yaylasında sawbwa denen kalıtsal beylerin yönettiği Tai devletçikleri; Birmanya, Çin ve Siyam arasında tâbiiyet değiştirerek 1923'ün ötesine geçtiler. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
@@ -7895,7 +7895,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"cohor-sultanligi", ad:"Cohor (Johor) Sultanlığı", tur:"sultanlik", bolge:"guneydogu-asya",
-  f:"1528-01-01", t:"1923-10-29", baskent:"Johor Lama → Johor Bahru", harita:"cohor-sultanligi",
+  f:"1528-01-01", t:"1914-01-01", baskent:"Johor Lama → Johor Bahru", harita:"cohor-sultanligi",
   ozet:"Malaka hânedanının sürgündeki kolunun kurduğu, Portekiz ve Açe ile üçlü mücadeleyi yürüten sultanlık; İngiliz himâyesinde 1923'ün ötesine geçti. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   ic_not_f:"UMIT-1115b-maritim HAKEM (1528 / ~1530): TDV Malezya (Johor): Sultan Mahmûd Şah 1528'de öldü, Alâeddin Riayet Şah 'iki yıl sonra' Pekan Tua'da Johor'u kurdu → dolaylı ~1530 (TDV açık yıl vermez). Karşı değer 1528: yalnız Vikipedi/fandom (dayanak olamaz). Bağımsız ≥2 akademik kaynak (Andaya, Winstedt, Borschberg…) okunamadı; hakem kuralı gereği TDV 'iki yıl sonra' ibaresi kesin yıl değildir ve karşı değer teyitsizdir → künye f 1528-01-01 DEĞİŞTİRİLMEDİ, çelişki beyan edilir (1528 ölüm yılı ile kuruluş yılı karışmış olabilir). Karar KASA/araştırma kuyruğunda: teyit çıkarsa f ~1530 ve 7 yerleşim penceresi birlikte kayar.",
