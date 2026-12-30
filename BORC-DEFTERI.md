@@ -3398,3 +3398,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **B-HAVVA-1230-665 devam** · Dole zinciri yazıldı (postit-665-havva f04160b70), not çözüldü/koşu bekliyor; Vesoul, Pontarlier, Salins noktası yok.
 
 - **B-HAVVA-1230-651** · #651'in dört maddesi işlendi; bosluk1219 dosyalarında Britannica 1911 / Catholic Encyclopedia dayanaklı öteki maddeler **taranıp düzeltilmedi**.
+
+## Gezi Amerika (30.12.2026, dal gezi-amerika-3012)
+
+- [ ] GEZI-AMERIKA-3012-1: veri düzeltmeleri (Fort Ross, Vincennes, Haiti/Dominik işgali, Florida maddeleri) koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. denetle koşturulmadı (yasaktı); kapıda Değişmez 2 sınanacak.
+- [ ] GEZI-AMERIKA-3012-2: çeviri bekleyen kimlikler: m-942001..m-942007, m-013938 (başlık).
+- [ ] GEZI-AMERIKA-3012-3: koşu/kod isteyen ya da çözülemeyen bulgular post-it #684-#694.
+- [ ] GEZI-AMERIKA-3012-4: Falkland 1982 işgali ve Río Negro 1879 için akademik kaynak okunamadı/okunmadı (nam.ac.uk 404, nationalarchives.gov.uk 403, gov.fk 404; Rock 1987 okunmadı).
+- [ ] GEZI-AMERIKA-3012-5: Haiti işgalinin son günü kaynakta yalnız "1934 Ağustos ortası"; 15'i beyanlı yaklaşıklık.

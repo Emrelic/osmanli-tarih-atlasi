@@ -52,6 +52,7 @@ window.YERLESIMLER_EK_KARAYIP_ADALAR = [
      {f:"1844-02-27",t:"1861-03-18",d:"dominik-cumhuriyeti"},
      {f:"1861-03-18",t:"1865-03-03",d:"ispanya"},
      {f:"1865-03-03",t:"2000-12-31",d:"dominik-cumhuriyeti"}],
+    isg:[{f:"1916-11-29",t:"1924-09-18",d:"abd",kaynak:"FRUS 1916 belge 265 (history.state.gov/historicaldocuments/frus1916/d265): askeri hukumet bildirisi 29 Kasim 1916; FRUS 1924 c.I belge 595 (.../frus1924v01/d595): 18 Eylul 1924 telgrafi, isgal kuvvetlerinin tamami ulkeden ayrildi."}],
   kaynak:"El Caribe (Santo Domingo gazetesi, İspanyolca; akademik değil): 'Primer Santiago de América', 1495 (Colón, Yaque del Norte kıyısında kale). [yalnız yıl teyitli; gün teyitsiz] Akademik teyit BULUNAMADI.",
   not:"Konum bugünkü şehirdir; 1495 kalesi ve 1504/1515 Jacagua'ya taşınması farklı yerdedir (kaynaklar taşınma yılında çelişir). 1562 depremi sonrası bugünkü yer. Kuruluş KONUM-YAKLAŞIK." },
 
