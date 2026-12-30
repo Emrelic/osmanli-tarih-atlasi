@@ -2041,3 +2041,7 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Mısır ordusunun Konya'ya girişi: atlas 21 Kasım 1832 (Shaw) · S. Kış, SÜ Edebiyat Fakültesi Dergisi 23 (2010) s. 148-149, BOA HH 20145-D ve 19835: 18 Kasım; Shaw'ın günü orada gerekçesiyle reddedilir. Gencer (2016) da 18 Kasım der ama Kış'a dayanır. Seçilen 18 Kasım. KAPALI.
 - Berbera'nın İngiliz yönetimine geçişi: atlas 18 Temmuz 1884 (dayanaksız) · Hansard 17 Temmuz 1884: Mısır birlikleri hâlâ orada, ilhak yok · Cromer II s. 49-51: yönetim Ekim 1884'te İngiliz görevlisine geçti. Seçilen Ekim 1884; Zeyla ayrı, 24 Ağustos 1884. KAPALI.
 - San'a'nın Eyyûbîlere geçişi: TDV hemdaniler 569 H. (1174) · künye maddesi 1175. Seçilen 1174. KAPALI.
+
+## Ç-ARRAN-1358-3012 ve Ç-ARGOS-1463-3012 (30 Aralık 2026, abi-osmanli3)
+- Ç-ARRAN-1358-3012, Arran (Gence, Berde): atlas Celâyirli 1358 (yıl) · E. Nesirov, SUTAD 42 (2017) s. 428: Çobanî emiri Ahicuk Arran'ı tutuyordu, Celâyirli ordusu 29 Ocak 1359'da yenildi. İkinci bağımsız kaynak yok; atlas değişmedi. AÇIK.
+- Ç-ARGOS-1463-3012, Argos'un Osmanlı'ya geçişi: atlas 1540-11-01 (Anabolu'nun günü) · Finlay 1856 s. 73, Miller 1908 s. 465-467, Romanin IV s. 314-316, Malipiero s. 12-17 ve TDV mehmed-ii (atlastaki alıntı): 1463. Seçilen 1463 (yıl). KAPALI.
