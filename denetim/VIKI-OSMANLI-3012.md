@@ -184,3 +184,8 @@ Doğrulanan 19 (kaynak değişti, gün aynı; ağırlıkla NDB/ADB/ÖBL): m-0385
 Doğrulanan 8: m-038667, 038921, 039039, 039109, 024069, 028318, 028679, 027537.
 Çelişen, kayıt değişmedi 3: m-039091, 038555, 039122 (CELISKI Ç-VIKI-3012-7/8/9).
 Bulunamadı (okunan kaynakta gün yok): m-038530, 038604, 039063, 038769, 038773, 038556, 038626, 039074, 023814, 029142, 029079, 029090, 029096.
+
+## İkinci tur, parti 3 (30.12.2026): şehir kayıtları (yıl hassasiyeti)
+Doğrulanan 6: Kremenchuk 1571, Okhtyrka 1641, Rivne 1282, Sumy 1652, Nikolayev 1784 (hepsi IEU), Skikda 1838 (Treccani).
+Çelişen 1: Berdychiv (Ç-VIKI-3012-10).
+Atlandı 1: Şuşa 1750 (ana tanık TDV; Vikipedi yalnız ikinci tanık olayında).

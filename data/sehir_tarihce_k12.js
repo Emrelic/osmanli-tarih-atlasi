@@ -18742,16 +18742,16 @@ window.SEHIR_TARIHCE_K12 = [
    "gun": "1784",
    "nicelik": "kurulus",
    "kesinlik": "yil",
-   "kaynak": "ЭСБЕ 'Николаев, город Херсонской губернии', https://ru.wikisource.org/wiki/ЭСБЕ/Николаев,_город_Херсонской_губернии (curl ile okundu)",
-   "tanik": "Основан, в виде укрепления, кн. Потемкиным в 1784 г.",
+   "kaynak": "Internet Encyclopedia of Ukraine, «Mykolaiv»: «until a fort (1784) and a shipbuilding wharf (1788) were built», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CY%5CMykolaiv.htm (30.12.2026 metni okundu)",
+   "tanik": "until a fort (1784) and a shipbuilding wharf (1788) were built",
    "ic_not": "ESBE: Potemkin 1784'te tahkimat olarak kurdu. ÇELİŞKİ: ikincil kaynaklar (Vikipedi-türü, kullanılamaz) tersane 1788, resmî ad 27 Ağustos 1789 verir. ESBE esas alındı; ikinci akademik tanık (Ukrayna Tarihi Ansiklopedisi, Rus Biyografi) BULUNAMADI. Antik Olbia ≤3 km değil (yaklaşık 40 km). Yer Bug-Ingul birleşimi (ESBE)."
   },
   "kur": {
    "t": "1784-01-01",
    "gun": "1784",
    "kesinlik": "yil",
-   "kaynak": "ЭСБЕ 'Николаев, город Херсонской губернии'",
-   "tanik": "Основан, в виде укрепления, кн. Потемкиным в 1784 г."
+   "kaynak": "Internet Encyclopedia of Ukraine, «Mykolaiv»: «until a fort (1784) and a shipbuilding wharf (1788) were built», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CY%5CMykolaiv.htm (30.12.2026 metni okundu)",
+   "tanik": "until a fort (1784) and a shipbuilding wharf (1788) were built"
   },
   "ark": null,
   "bit": null,
@@ -18763,7 +18763,7 @@ window.SEHIR_TARIHCE_K12 = [
     "k": "kurulus",
     "b": "Knez Potemkin Nikolayev'i tahkimat olarak kurar.",
     "kaynak": "https://ru.wikisource.org/wiki/ЭСБЕ/Николаев,_город_Херсонской_губернии",
-    "tanik": "Основан, в виде укрепления, кн. Потемкиным в 1784 г."
+    "tanik": "until a fort (1784) and a shipbuilding wharf (1788) were built"
    }
   ],
   "ic_not": "ZİNCİR YOK (şehir 1784'te kuruluyor; atlasın ilk günü 1784-01-01 'rusya', kur 1784 ile uyumlu). 1784 öncesi bölge sahipliği (Hacıbey/Özü Eyaleti Osmanlı, Kırım/Nogay) bu şehir için gerekmez; kuruluş yılı ikincil kaynaklarla 1788-89 arasında çelişir (bkz. ilk.ic_not) — atlasın 1784 başlangıcı ESBE'ye dayanır, Vikipedi/yerel kaynak 1788-89 diyor; ikinci akademik teyit gerekir. kat1900 değeri LISTE.tsv'de bulunmadı (3 tahmin)."
