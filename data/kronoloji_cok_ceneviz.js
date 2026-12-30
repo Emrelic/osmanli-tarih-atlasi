@@ -52,7 +52,7 @@ window.KRONOLOJI_COK_CENEVIZ = [
   d:"II. Murad İstanbul'u kuşattığında Peralılar Bizans'ı desteklemedi; sultanın Osmanlı amblemlerini taşıması şartıyla verdiği malzeme ve parayla bir kule yapmayı bile kabul ettiler. Galata Cenevizlileri'nin fiilî tutumu, 1453'e giden yolda Osmanlı'ya karşı savaşmamak üzerine kuruluydu.",
   kaynak:"TDV `ceneviz` (Aldo Gallotta): Peralılar \"sultanın Osmanlı amblemlerini taşıması şartı ile verdiği malzeme ve parayı kullanarak bir kule yapmayı bile kabul etmişlerdi (1424).\"" },
 
-{ kimlik:"m-009415","toprak":false,  odak_yer:["Sakız","Foça"], t:"1425-01-01", b:"Foça ve Sakız Cenevizlileri Aydınoğlu Cüneyd Bey'in sığındığı İpsili'yi denizden kuşattı", tur:"savas",
+{ kimlik:"m-009415","toprak":false,  odak_yer:["Sakız","Foça"], t:"1425-11-13", kesinlik:"yil", ic_not_t:"1425-01-01 → 1425-11-13: kuşatma İzmir’in alınışından (1425) sonradır ve Cüneyd’in teslimiyle (829) biter; TDV ceneviz’in 1425’i ile 829’un kesişiminin ilk günü. Gün değil, sıra işaretidir. Doukas, bölüm 28 (Bonn 1834, s. 192-196; okundu 30.12.2026): Halil Bey, Cüneyd’in oğlunu yendikten sonra Nif’e ve Ayasuluk’a girdi ve bölge kendisine verildi; Cüneyd İpsili’de sonra kuşatıldı · DUZELT-MACAR-3112", b:"Foça ve Sakız Cenevizlileri Aydınoğlu Cüneyd Bey'in sığındığı İpsili'yi denizden kuşattı", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"", devlet:"cenova", gun:"1425 (TDV yalnız yıl verir)",
   d:"Sultana baş kaldıran Aydınoğlu Cüneyd Bey'in sığındığı İpsili'yi (Doğanbey), Foça ve Sakız'daki Cenevizliler denizden kuşattı. Foça ve Sakız kolonileri bu olayda sultanın tarafında yer aldı.",

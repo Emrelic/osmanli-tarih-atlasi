@@ -2748,7 +2748,7 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 ## Ç-GUN-3112-3 — İzmir ve Aydın ili: 1414/1415 ve 1424-1426 (30 Aralık 2026, gun-beyan)
 
 - İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Bağımsız tanık Adak s. 257’dir (İzmir kuşatması, dn. 69: Neşrî, Danişmend, Zinkeisen, Kastritsis); s. 258’deki sancak cümlesi İnalcık’a dayanır (dn. 73), TDV mehmed-i ile aynı kök. Karar: 1414 (1414-03-23). KAPANDI.
-- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. TDV tire 1423, ayasuluk 1425, aydin 1426. Karar: Tire 1423, Aydın 1426 (kendi maddeleri); öteki altı yer 1425’te, yıl beyanlı. AÇIK.
+- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. TDV tire 1423, ayasuluk 1425, aydin 1426. Karar: Tire 1423, Aydın 1426 (kendi maddeleri); öteki altı yer 1425’te, yıl beyanlı. Ek (DUZELT-MACAR-3112): Adak 2022 s. 259 (okundu) 1425 yenilgisi, 1425-26 teslimi; Doukas (Bonn s. 192-196, okundu) Nif ve Ayasuluk’un İpsili kuşatmasından önce alındığını yazar. Karar: İzmir, Çeşme, Birgi, Ayasuluk, Kuşadası, Söke, Kadifekale, Urla, Bornova 1425 (tek zincir, yıl); Cüneyd’in sonu 829 / 1426-01-01. 1429 tarihli İzmir dilimi yoktur. KAPANDI.
 
 ## Ç-GUN-3112-4 — Suçava divanı 18 mi 21 Eylül 1538 mi (30 Aralık 2026, gun-beyan)
 
@@ -2836,3 +2836,9 @@ Harita 1 Haziran 1329 (POST-IT #198, Emre kararı; Pelekanon sonrası) · TDV us
 
 ## Ç-MAGOSA-1464 — Magosa’nın Cenevizlilerden alınışı (30 Aralık 2026, DUZELT-MACAR-3112)
 Eski gün 13 Ocak 1464 (kaynaksız) · Bustron s. 411-416 (okundu): 6 Ocak 1464 antlaşması, 20 Ocak’a dek yardım gelmezse teslim, sürenin sonunda teslim · Treccani «Famagosta»: 1481. KARAR: 20 Ocak 1464.
+
+## Ç-MAGOSA-1373 — Magosa’nın Cenevizlilerce alınışı (30 Aralık 2026, DUZELT-MACAR-3112)
+Treccani «Cipro»: 1373’te alındı, 1382’de kesin bırakıldı · Treccani «Famagosta»: 1371 · Miller 1921 s. 298: 1374 · Bustron (okundu): donanma 1 Ekim 1373’te Baf’ta, Magosa’ya giriş sonra, günü okunamadı. KARAR: 1373-10-01, en erken ve yıl düzeyi. AÇIK: giriş günü.
+
+## Ç-MIDILLI-1462 — Midilli’nin teslim günü (30 Aralık 2026, DUZELT-MACAR-3112)
+TDV midilli: Eylül 1462 · eski harita günü 17 Eylül: Leonardus ve Miller s. 348’de halkın sultanın önünden geçirildiği gün, alınıştan sonraki ikinci gün. KARAR: 15 Eylül 1462 (hesapla, en geç 16). KAPANDI.

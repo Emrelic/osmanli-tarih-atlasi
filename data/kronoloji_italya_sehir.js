@@ -203,7 +203,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Visconti valisinin kovulmasıyla cumhuriyet yeniden kuruldu ve Simone Boccanegra ikinci kez doge oldu. İkinci dogeliğinde soylu aileleri sistemin dışında tutan sert bir çizgi izledi. 1363'te bir ziyafette zehirlenerek öldü; Verdi'nin operası bu ölümü ölümsüzleştirmiştir.",
   kaynak:"Petti Balbi, Simon Boccanegra e la Genova del '300" },
 
-{ kimlik:"m-008703","toprak":true,  taraflar:["cenova"], t:"1373-10-01",
+{ kimlik:"m-008703","toprak":true,  taraflar:["cenova"], t:"1373-10-01", kesinlik:"yil", gun:"1373 (en erken 1 Ekim)", ic_not_t:"EN ERKEN, YIL düzeyi: 1 Ekim 1373 donanmanın Baf’a vardığı gündür, Magosa’nın alındığı gün değildir (Ç-MAGOSA-1373) · DUZELT-MACAR-3112",
   b:"Magosa'nın ele geçirilmesi — Kıbrıs'ın ticaret kapısının alınması",
   tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["koloni","askeri","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"],
@@ -421,13 +421,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Fâtih'in Semendire seferinden sonra aynı yıl Karadeniz'e yönelen kuvvetleri Amasra'yı teslim aldı; şehir savaşmadan verildi. Karadeniz'in güney kıyısındaki Ceneviz varlığı böylece bitti. Kefe artık ana karadan tamamen kopmuş, yalnız denizden beslenen bir adaya dönüşmüştü.",
   kaynak:"TDV 'mehmed-ii' (863/1459); TDV 'osmanlilar'; TDV 'ceneviz' ve 'karadeniz'", ic_not_t:"KUTU-H1-1015: eski t 1461-08-15 (TDV ceneviz 'Amasra ve Trabzon 1461’de' + Trabzon günü) idi; TDV mehmed-ii ve osmanlilar 1459 der — atlas haritası ve çekirdek madde 1459'a alındı, bu madde onlarla eşlendi. TDV iç çelişkisi beyanlı." },
 
-{ kimlik:"m-009847","toprak":true,  taraflar:["cenova"], t:"1462-09-17",
+{ kimlik:"m-009847","toprak":true,  taraflar:["cenova"], t:"1462-09-15",
   b:"Midilli'nin kaybedilmesi — Gattilusio beyliğinin sonu",
   tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Midilli",
   d:"Osmanlı donanması Midilli'yi kuşattı ve Cenevizli Gattilusio hânedanının son beyi teslim oldu. Kuzey Ege'de Ceneviz bayrağı taşıyan tek yer kalmadı. Sakız, Maona'nın haraç ödeme siyaseti sayesinde yüz yıl daha yaşayacaktı.",
-  kaynak:"TDV 'ceneviz'", ic_not:"15 → 17 Eylül: gün haritanın ve m-009848’in günüyle eşlendi; TDV midilli yalnız Eylül 1462 verir, gün teyitsizdir · DUZELT-MACAR-3112" },
+  kaynak:"TDV 'ceneviz' · Leonardus Chiensis, De Lesbo a Turcis capta (ed. C. Hopf, 1866; görgü tanığı; archive.org leonardichiensi00hopfgoog, okundu 30.12.2026), s. 12-13 · W. Miller, Essays on the Latin Orient (Cambridge UP, 1921), s. 345-348 (okundu 30.12.2026)", ic_not:"Gün hesaptır: halk, şehrin alınışından sonraki ikinci günde, 17 Eylül’de sultanın önünden geçirildi (Leonardus; Miller). Buna göre teslim 15 Eylül 1462’dir (Jülyen; en geç 16 Eylül); Hopf da teslim görüşmesini 15 Eylül’e koyar. Eski gün 17 Eylül teslimin değil, bu geçişin günüydü (m-009848 ve haritayla aynı) · DUZELT-MACAR-3112" },
 
 { kimlik:"m-009959","toprak":false,  taraflar:["cenova"], t:"1471-01-01",
   b:"Cenova'da yüksek öğretimin kurumsallaşması",
