@@ -1,0 +1,20 @@
+madde	gün	görünen	veride olan	hüküm	dosya:satır
+KRONOLOJI_INGILTERE:1558-01-07:0	1558-01-07	Calais 1558 ve öncesi: Boulogne kıyısı (Boulonnais) İspanya / Habsburg Hollandası boyasında (1477-1659 karelerinin genelinde Fransa sınırı Boulogne'un güneyinde).	Boulogne noktasının yalnız 1281 öncesi dönemi var (__BOSLUK__ ..1281-01-01); 1281 sonrası sahibi yok, toprağı komşu (İspanyol Artois) peteğine emiliyor.	kesin	data/yerlesimler_once1281_yt_avrupa.js:847
+OLAYLAR_FRANSA_KONTROL_1027:1360-10-24:0	1360-10-24	Brétigny günü İngiliz rengine yalnız Poitiers-La Rochelle-Limoges geçiyor; Périgueux ve Cahors 1360 sonrasında da Fransa.	Cahors ve Périgueux fransa 1281..1792 kesintisiz (yayın = birlesik12); antlaşmayla devredilen Quercy ve Périgord zincirde yok. Akademik kaynakla teyit edilmedi.	şüpheli	data/yerlesimler_avrupa.js
+KRONOLOJI_FRANSA:1347-08-03:0	1347-08-03	1347-08-03 karesinde Calais noktası boyasız (krem) bir yamada, İngiliz rengi yalnız güneybatısında bir kama.	Calais fransa>ingiltere 1347-08-03; 1384 karelerinde Calais turuncu daire olarak doğru. Olay günü geçiş vurgusu olabilir; ertesi gün karesi alınmadı.	şüpheli	js/app.js
+OLAYLAR_SENKRON_0930:1372-01-01:0	1372-01-01	1372-01-01'de Poitou İngiltere'den Fransa'ya dönüyor; o gün gösterilen (tek aday) madde ilgisiz (Bizans haraçgüzarlığı).	Poitiers ingiltere>fransa 1372-01-01; aynı güne yazılmış ilgili madde yok (+-30 gün ayrıca taranmadı).	şüpheli	data/yerlesimler_avrupa.js
+KRONOLOJI_COK_FRANSA:1384-01-01:0	1384-01-01	Louis de Male'in ölümü iki ayrı günde iki madde: 1384-01-01 (Flandre ve Artois) ve 1384-01-30 (Brugge, Gent, Ypres); 01-01 karesinde Flandre/Artois değişmiyor.	Arras, Lille, Gent zinciri 1384-01-30; 01-01'de yalnız Dole franche-comte>burgonya.	kesin	data
+KRONOLOJI_ANADOLU:1471-01-01:0	1471-01-01	1471-01-01 karesinde Amiens iki yanda da Burgonya (Fransa'ya dönüş görünmüyor).	birlesik12: Amiens fransa 1471-01-01'den; yayında burgonya ..1477-01-05.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_COK_ITALYA:1495-02-22:0	1495-02-22	Napoli'ye giriş gününde Fransız işgali (tarama) yok.	birlesik12: Napoli isg:fransa 1495-02-22..07-07; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_SINIR_AVRUPA_BATI:1500-04-14:0	1500-04-14	1500-04-14'te Milano'da Fransız işgali taraması yok (064, 1512 de aynı).	birlesik12: Milano isg:fransa 1500-04-14..1512-06-10; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_COK_INCE_AVRUPA_AMERIKA:1536-01-01:0	1536-01-01	1536-01-01'de Savoya/Piyemonte'de Fransız işgali taraması yok (074, 1559 de aynı).	birlesik12: Torino, Chambéry isg:fransa 1536-01-01..; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_SINIR_ALMANYA_1866:1654-01-01:0	1654-01-01	'Besançon İspanya'ya geçti' (1654-01-01): şehir çevresi iki karede de, 1556'dan beri, İspanya rengi.	Besançon almanya ..1654-01-01; boya Franche-Comté (ispanya 1556'dan) peteğinde. Önceki Fransa gezisinde de not edilmişti.	şüpheli	data/yerlesimler_avrupa.js
+
+# ÖZET
+# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 82. Bakılmayan temiz sayılmaz.
+# Fransa bakılmayan gün sayısı: 101 (1714-03-07 ve sonrası)
+# Fransa: yayında yüklenmeyen 134 madde kare çekilmeden elendi (denetim/GEZI-FRANSA-YAYINDA-YOK-3112.tsv).
+# İngiltere/Britanya: değişimli ve maddeli gün 59; yayında maddesi olan 0; bakılan 0. Bakılmayan temiz sayılmaz.
+# Bulgu satırı: kesin 2, şüpheli 4, eski koşu 4.
+# Daha önce bakılmış (arac/gezi_madde.js bakti kaydı) günler yeniden okunmadı: Fransa 46, İngiltere 7 gün. Değişim günü olup o güne yazılı maddesi bulunmayan: Fransa 63, İngiltere 17 gün (kare çekilmedi; +-30 gün taranmadı).
+# Yöntem: kronoatlas.com (koşu 1228), başsız tek Chrome; gün başı gün-1 ve gün karesi, değişen noktalara göre sabit çerçeve, yaslama bittikten sonra; 2x4 küçültülmüş tabakalar, yalnız şüpheli yer büyütüldü. Küçük ölçekte ince değişim kaçabilir. Karşılaştırma: origin/birlesik12-3112 (e48b0fb10).
