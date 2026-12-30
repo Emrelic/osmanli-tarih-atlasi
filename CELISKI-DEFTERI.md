@@ -2044,3 +2044,6 @@ Atlas 1879-10-08. ÖBL: istifa 22.9.1879, imparatorca 7.10.1879 ittifak imzasın
 
 ## Ç-VIKI-3012-10 (30.12.2026) — Berdychiv: 1482 kuruluş ↔ 1545 ilk anılış — AÇIK
 sehir_tarihce_onpr_r3a: 1482 "kurulus" (yalnız Britannica). Internet Encyclopedia of Ukraine «Berdychiv»: ilk belge kaydı 1545 (1482'den söz etmiyor). İkinci kaynak okunmadı; kayıt değiştirilmedi.
+
+## Ç-VIKI-3012-11 (30.12.2026) — Hafâir anlaşması: 1910 ↔ 1909 sonu (m-028773) — AÇIK
+Atlas 1910 (yıl; yalnız Vikipedi: Ocak 1910 onaylı). Alamer, Nationalities Papers 2024 (doi:10.1017/nps.2024.57): Osmanlı elçisi Ekim 1909'da gönderildi, görüşme kaymakamlık anlaşmasıyla bitti. Marmara Üniv. açık erişim kaydı «Osmanlı belgelerine göre Asir bölgesinde Seyyid İdrisi isyanı» (yalnız özet okundu): ilk isyan 1909 sonlarında anlaşmayla bastırıldı. Onay tarihi (Ocak 1910) okunan akademik kaynakta yok; kayıt değiştirilmedi. Anne K. Bang 1996 okunmadı.

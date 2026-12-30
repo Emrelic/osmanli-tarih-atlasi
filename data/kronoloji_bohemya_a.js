@@ -121,12 +121,12 @@ window.KRONOLOJI_BOHEMYA_A = [
 { taraflar: ["habsburg"], kimlik:"m-039037","toprak":false,  t:"1848-03-11", b:"Prag'da kitle toplantısı: Çek dilinin eşit hakkı ve zümre anayasası talebi", tur:"isyan", onem:3, dunya:2, kapsam:"ic", bolge:3,
   etiket:["1848","cek-ulusal-uyanisi","dilekce"], yer_id:"Prag",
   d:"Paris'teki Şubat devriminin haberi üzerine Prag'da büyük bir halk toplantısı, Viyana hükümetinden Çekçenin Almancayla eşit haklara sahip olmasını isteyen bir dilekçe sundu. Dilekçe, Çek ulusal hareketinin 1848 devrimine katılışının başlangıcıdır.",
-  kaynak:"EB1911 'Bohemia': \"On the 11th of March a vast public meeting voted a petition to the government of Vienna which demanded that the Bohemian language should enjoy equal rights with the German\"",
-  ic_not:"Tek kaynak (EB1911); Gregoryen. Dilekçenin diğer maddeleri (EB metninde kısaltılmış) ayrıca okunmadı." },
+  kaynak:"Gustav Otruba, «Die nationale Frage in Böhmen, Mähren und Schlesien im Spiegel Wiener Flugschriften des Jahres 1848», Bohemia (Collegium Carolinum), https://www.bohemia-online.de/index.php/bohemia/article/download/4845/7587/7581 : 'Die Revolution in Prag begann bereits am 11. März mit einer Bürgerversammlung im Wenzelsbad'",
+  ic_not:"Gregoryen. Makale 11 Mart toplantısını veriyor; dilekçenin maddeleri bu kaynaktan ayrıca okunmadı." },
 { taraflar: ["habsburg"], kimlik:"m-039040","toprak":false,  t:"1848-06-12", b:"Prag Haziran ayaklanması: sokak çatışmaları ve Slav Kongresi'nin dağıtılması", tur:"isyan", onem:4, dunya:3, kapsam:"ic", bolge:3,
   etiket:["1848","prag","slav-kongresi"], yer_id:"Prag",
   d:"Prag'da toplanan Slav Kongresi'nin görüşmeleri, sokaklarda patlayan ciddi karışıklıklarla kesildi; ayaklanma ordu tarafından bastırıldı. Başarısızlık, Çeklerin Habsburg içinde özerklik umudunu geçici olarak kesti.",
-  kaynak:"EB1911 'Bohemia': \"The deliberations were interrupted by the serious riots that broke out in the streets of Prague on the 12th of June. They were suppr[essed]\"",
-  ic_not:"Tek kaynak (EB1911); Gregoryen. 'Ordunun bastırdığı' EB'de cümle kesik okundu (\"suppr...\"); bastıranın kim olduğu ayrıca okunmadı (Windischgrätz yazılmadı)." },
+  kaynak:"Jolanta Pekacz, «Congress of the Slavs in Prague (1848)», Encyclopedia of 1848 Revolutions (ed. James Chastain, Ohio University), https://people.ohio.edu/chastain/ac/congslav.htm : 12 Haziran'da öğleden sonra başlayan sokak çatışmaları kongreyi kesti",
+  ic_not:"Gregoryen. Çift teyit: encyclopedia.com «Prague Slav Congress» (Europe 1789-1914) de 12 Haziran der." },
 ];
 // Okunamayan/denenmeyen: Gutenberg Lützow 'Bohemia: An Historical Sketch' (gutendex aramasında bulunamadı, zaman aşımı); TDV 'Çekoslovakya/Bohemya' bu turda aranmadı (borç).

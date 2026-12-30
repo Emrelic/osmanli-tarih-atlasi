@@ -195,3 +195,18 @@ Doğrulanan 2: kisiler franz2 (NDB), m-023915 (Wheelis 2002, yıl).
 Sınırlı taramada (Treccani/NDB/ÖBL) gün ya da yıl tanığı bulunamadı: m-038765, 038881, 039075, 039114, 039124, 008676, 011149, 013447, 013448, 038559, 038602, 038594, 038702, 038766, 038768, 038872, 039012, 039036, 039038, 039146, 039173, 038802, 028866, 025710; şehir: Tiraspol, Grozny, Zagazig, Zinder, Agadez.
 Denenmedi: m-038852, 039037, 039040, 039107, 039171, 029161, 028891, 028908, 028889, 027213, 026122, 028773, 029353; Birnin Kebbi, Dikva, Ndjamena, Batna, Sidi Bel Abbès; Vâdî Halfâ ve Zerenc (1923-10-29 kesim günü).
 İkinci tur toplamı: doğrulanan 35 (ikisi çelişki notlu), çelişen 6, bulunamadı 42, atlanan 1, kalan yaklaşık 27.
+
+## Üçüncü parti (30.12.2026): "Denenmedi" satırı
+Doğrulanan 8 (kaynak değişti, gün/yıl aynı): m-039037, 039040, 039107, 039171, 028891, 027213 (1828-1829), 029353, Ndjamena 1900.
+Çelişen 1, kayıt değişmedi: m-028773 (Ç-VIKI-3012-11).
+Bulunamadı (okunan kaynakta gün/yıl yok ya da kaynak ölçüte uymuyor):
+- m-038852 1673-03-03 (NDB yalnız 1673).
+- m-029161 1920-01-04 (imzasız Encyclopedia of World Biography aynı günü veriyor, sayılmadı; Rynkov'daki 4 Ocak emri Semyonov'a ilişkin).
+- m-028908 1916, m-028889 1915 (yalnız viki türevi sayfalar).
+- m-026122 1729 (akademik tanık yok; aramada görülen viki türevleri 1728 diyor).
+- Birnin Kebbi 1516/1700/1805 (SCIRP ve basın sayfaları sayılmadı, açılmadı).
+- Dikva 1902 (Weladji, Abbia 34-37, aynı yılı veriyor; hakemliliği doğrulanmadığı için sayılmadı) ve 1922.
+- Sidi Bel Abbès 1843 (Persée'de 1953 tarihli mimari plan notu 1840 diyor; tarih çalışması değil).
+- Vâdî Halfâ ve Zerenc 1923-10-29: atlasın kesim günü, olay günü değil; kaynak aranmadı (denenmedi).
+Okunmadı (engel dolanılmadı): Batna 1844/1848/1849 (OpenEdition robot denetimi, Cairn 403); Sidi Bel Abbès için Insaniyat (OpenEdition); Abdali için QDL 403; Idrisî için core.ac.uk 403; Andrássy için Columbia 403 (FRUS'tan doğrulandı); Kolçak için 1914-1918-online zaman aşımı.
+
