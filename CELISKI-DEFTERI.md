@@ -2405,3 +2405,15 @@ TDV ve Desmaisons çevirisi (s.343, 1055 H.): 1645 · Howorth II/2 s.901: 1644. 
 - Karar: harita ve madde değişmedi, çelişki m-012815'te yazılı. İkinci bağımsız akademik kaynak okunmadı.
 - Durum: AÇIK.
 <!-- GEZI-ORTAASYA2-3012-SON -->
+
+## Ç-IZMIT-1920 — İzmit bölgesinin İngilizlerden Yunanlara geçişi (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Eylül 1920 · aynı yazarlar ch05 §5.3: Ağustos 1920. Atlas 26.09.1920 (günü veren), AÇIK.
+
+## Ç-YALOVA-1920 — Yalova'da üçüncü Yunan işgalinin başlangıcı (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 §8.2: 23 Şubat 1921. Atlas 15.09.1920 (Yalova'ya özgü bölüm), AÇIK.
+
+## Ç-IZMIT-ISGAL — İzmit’te İngiliz işgalinin başlangıç günü (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen işgal) · aynı yazarlar ch04: 16 Mart 1920 (İstanbul ile birlikte fiilen) · TDV izmit (atlas kaydındaki alıntı, bu turda okunmadı): 6 Temmuz 1920 (ch05’e göre o gün İzmit’e yeni İngiliz kuvveti sevk edildi). Atlas isg: ve m-943291 26.04.1920; bağımsız ikinci akademik kaynak aranmadı. TEYİTSİZ KALDI (AÇIK).
