@@ -36,7 +36,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 // Gırnata 1492 · Navarra 1512 · Marignano 1515 · İsveç 1523 · Edinburgh-Northampton 1328 ·
 // Brétigny 1360 · Sebte 1415 · Troyes 1420 · Arras 1435 · Kalmar 1397.
 
-{ kimlik:"m-007778","toprak":false,  odak_yer:["Berlin"], t:"1291-08-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
+{ kimlik:"m-007778","toprak":false,  odak_yer:["Luzern"], t:"1291-08-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
   b:"Federal Belge — Uri, Schwyz ve Nidwalden'in birliği", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["konu-siyasi","isvicre","almanya"],
   d:"Uri, Schwyz ve Nidwalden birbirlerine yardım etmeyi ve anlaşmazlıklarını hakem yoluyla çözmeyi belgeyle taahhüt etti; İsviçre Konfederasyonu'nun başlangıcı sayılan bu birlik bir toprak değişikliği içermiyordu. Kaynak yalnız ayı veriyor (Ağustos 1291).", ic_not_d:"Uri, Schwyz ve Nidwalden birbirlerine yardım etmeyi ve anlaşmazlıklarını hakem yoluyla çözmeyi belgeyle taahhüt etti; İsviçre Konfederasyonu'nun başlangıcı sayılan bu birlik bir toprak değişikliği içermiyordu. Kaynak yalnız ayı veriyor (Ağustos 1291); gün isvicre künyesinden devralındı.",
