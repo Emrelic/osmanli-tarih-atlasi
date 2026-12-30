@@ -51,7 +51,7 @@ Toplam 660/796 kare; bakılmayan 136. Yayında olmayan maddeler bu dalda yeni ya
 
 Müslüman Menorka emirliği (1287'ye kadar), Lara Albarracín beyliği (1284'e kadar), Tapınak Şövalyeleri Tartus (1289-1291), Pallars Sobirà kontluğu (1281-1488), Habsburg davacısı III. Karl'ın İspanya krallığı (1705-1715; bugün Avusturya rengiyle).
 
-Koşunun çizmediği ya da geniş çizdiği yerler: Makao, Lifau, Malé (boyanmıyor); Diu, Samudra Pasai, Cülfâr (petek geniş); Afar ve Minas Gerais'te boş alan; Badajoz-Elvas sınırında kıymıklar.
+Koşunun çizmediği ya da geniş çizdiği yerler: Makao, Lifau, Malé (boyanmıyor); Samudra Pasai, Cülfâr (petek geniş); Afar ve Minas Gerais'te boş alan; Badajoz-Elvas sınırında kıymıklar.
 
 Vattâsîler (Fas, 1471-1549) için ayrı künye ve renk yok; Merînî rengiyle, kendi adıyla gösteriliyor.
 
@@ -135,7 +135,8 @@ Kare numarası Portekiz çekimindedir. «ESKİ KOŞU»: yayındaki harita ya da 
 | 052 | Kolam 1502'den Portekiz | GERÇEK, düzeltildi | 1503 (Nagam Aiya; Whiteway). |
 | 053 | Koçin maddesi ile kırılması ayrı günde | GERÇEK, düzeltildi | Madde 1503-09-01'e alındı; Britannica yerine EVE «Cochim» ve Whiteway. |
 | 055, 064, 075, 077, 109 | İkiz madde | GERÇEK, düzeltildi | Silinen: m-024906, m-010954 (Diu; kalan m-038707, 25 Ekim 1535), m-011337, m-011572, m-014410. |
-| 059, 066, 067, 070, 071 | Pasai, Diu, Cülfâr lekesi geniş | GERÇEK, motor listesi | Petek en yakın noktaya emiliyor; Diu ile Somnât arasında başka nokta yok. |
+| 059, 071 | Pasai ve Cülfâr lekesi geniş | GERÇEK, motor listesi | Petek en yakın noktaya emiliyor. |
+| 066, 067, 070 | Diu lekesi geniş | ESKİ KOŞU | Komşu nokta Una (Gucerât) koşuda yoktu, dalda var. |
 | 061 | Kilve 1530'da Portekiz | HATA DEĞİL | Garnizon 1512'de çekildi, ama hükümdar Portekiz'e bağlılığı kabul etti (Theal V, s. 491-493). Atlas haraçgüzar şehirleri (Malindi, Zengibar) Portekiz boyar. Boşaltma için m-952125 yazıldı. |
 | 062 | Martim Afonso «ilk kraliyet valisi» | GERÇEK, düzeltildi | Unvan Stephens'tan; başlık ve metin «kraliyet yetkilisi» oldu. |
 | 069, 119 | Afar ve Minas'ta boyasız alan | GERÇEK, motor listesi | Asâyita (Adal) ve Casa Branca koşu girdisinde de sahipliydi; boşluk veride değil. |
@@ -151,7 +152,7 @@ Kare numarası Portekiz çekimindedir. «ESKİ KOŞU»: yayındaki harita ya da 
 | 135, 137, 153 | Makao ve Lifau komşu renginde | GERÇEK, motor listesi | Veride ikisi de Portekiz; koşu küçük dış toprağı çizmiyor. |
 | 136, 138-141, 144, 145, 149, 151 | Badajoz sınırında kırmızı kıymıklar | GERÇEK, motor listesi | Dalda Elvas ve Olivenza noktaları eklendi; sonraki koşudan sonra yeniden bakılacak. |
 
-Sonnet isabeti, 74 bulgu: kesin 44 (15 gerçek ve düzeltildi, 4 gerçek ve motor listesinde, 25 eski koşu, 0 yanlış); şüpheli 30 (7 gerçek ve düzeltildi, 17 motor listesi, 4 eski koşu, 2 hata değil).
+Sonnet isabeti, 74 bulgu: kesin 44 (15 gerçek ve düzeltildi, 4 gerçek ve motor listesinde, 25 eski koşu, 0 yanlış); şüpheli 30 (7 gerçek ve düzeltildi, 14 motor listesi, 7 eski koşu, 2 hata değil).
 
 - `arac/gezi_goruntu.mjs`: yayında olmayan madde için artık kare çekilmiyor, listede "MADDE YOK" kalıyor.
 
