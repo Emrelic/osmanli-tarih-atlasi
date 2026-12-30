@@ -125,7 +125,7 @@ Beyanlı yaklaşıklık: Ermiyoni'nin iki ucu (sınır komisyonunun ve Kastri'ni
 
 ## Kaynağın başka merkez gösterdiği yerler
 
-Versec ve Facset → Temeşvar · Világos → Lipova · Altınköprü → Erbil · Yeğegnadzor → Nahçıvan · Meğri → Kapan · Kırkağaç → Saruhan sancağı (Soma'ya bağlı değil) · Eleusis → Atina · Kladovo, Negotin, Milanovac, Majdanpek → Krajina (Negotin). Merkez alanı değiştirilmedi, borca yazıldı.
+Versec ve Facset → Temeşvar · Világos → Lipova · Yeğegnadzor → Nahçıvan · Meğri → Kapan · Kırkağaç → Saruhan sancağı (Soma'ya bağlı değil) · Eleusis → Atina · Kladovo, Negotin, Milanovac, Majdanpek → Krajina (Negotin). İlk partide yalnız kaydedildi; ikinci turda (aşağıda) düzeltildi.
 
 ## Kendi örneklemi (12 dilim, rastgele, kaynak yeniden açıldı)
 
@@ -140,3 +140,20 @@ Lipova 1695, Eleusis 1821, Lori 1723, Kitanchevo 1913, Nahçıvan 1256 ve 1338, 
 - Harita değişiklikleri bu dalın birleşmesinden sonraki ilk tam koşuda görünür; koşu numarası bilinmiyor.
 - TDV ve Iranica'ya istek gitmedi. 403, 429 ya da robot doğrulaması veren sayfalar (DTIC, bir DergiPark belgesi, bir Kıbrıs sitesi) yeniden istenmedi.
 - İlk 105 dilim (Tebriz çevresi) abi-osmanli2 karşılaştırmasından önce yazıldı; son ölçümde iki dalın değiştirdiği dilimler arasında kesişim 0.
+
+## İkinci tur (koordinatör isteği, 30.12.2026)
+
+- **Merkez düzeltmesi:** Versec 1716 günü 16 Kasım'dan 13 Ekim'e (Temeşvar). Világos Lipova'ya bağlandı. Lipova'nın 1552 günü 27'den 30 Temmuz'a (Serdaroğlu s. 309). Yeğegnadzor 1724-1828 Nahçıvan. Kapan, Meğri ve Goris'e 1724-1735 Osmanlı dilimi (TD 911). Eleusis Atina zincirini izliyor. Facset, Kırkağaç ve Krajina'nın dört yerinde zincir aynı, yalnız merkez metni değişti.
+- **1340 kırılması:** Revan, Nahçıvan ve Gence'ye bağlı yedi yerde merkezle çelişen eski Celâyirli başlangıcı, İlhanlı 1338, Çobanlı 1357, Altın Orda 1358 zinciriyle değiştirildi.
+- **Mora:** Arkadia 1432'ye, Damala en geç 1391'e kadar Ahaya. Maddeler m-954005, m-954006, m-954007 (künye). Ahaya künyesi 1432'ye uzatıldı.
+- **Arran 1358:** üçüncü kaynak Wing 2016 s. 105-106. Gence, Berde ve İcevan 1360'a kadar Çobanlı (Ahicuk). Maddeler m-954004, m-954008 (künye). Çelişki satırı kapandı.
+- **Kısmen bağlar, beş merkez (27 köy):** Balçık 5/5 (dördü il düzeyinde), Küçük Kaynarca 3/6 (merkez Silistre'ye çevrildi), Şumnu 2/5, Tutrakan 0/6 (Nova Cherna kısmen), Rusçuk 0/5. Yeni okunan: Kocakaplan 2007, Akyıldız 2012, Hocaoğlu 2016, Gümüşçü 2016.
+- **Sınanmadı:** denetle, paketle, koşu. Zincirlerde çakışma, ters ve boşluk taraması yapıldı: 16 değişen kayıtta 0 bulgu.
+
+## Denetim D sonrası düzeltme (30.12.2026)
+
+- Yeğegnadzor 1747-1828: "1727 ve 1831 uçlarından çıkarım" beyanı yazıldı.
+- Kocakaplan 2007, Akyıldız 2012 ve Sahillioğlu 1990 atıflarına belge adresi eklendi. Üçü de düz curl ile yeniden istendi: 200, PDF.
+- **Yazar hatası bulundu:** Altınköprü-Erbil bağının dayanağı 16. yüzyıl listesi değil, 1849-50 devlet salnamesiymiş (Sahillioğlu s. 1251-1252). Altı dilimin notu düzeltildi, merkez Kerkük'te bırakıldı. Dilim günleri değişmedi.
+- Küçük Kaynarca'nın altı köyü: dayanak Kocakaplan s. 36 (artık açılabilir adresli). Grancharovo, Nova Kamena ve Okorsh çizelgede adıyla yok; bağ çıkarım olarak beyan edildi.
+- **Tarayıcı başlığı:** ec6021713 bu dalın commit'i değil (abi-osmanli-3012). Bu dalın istek kaydında tarayıcı başlığı yok. Bir istekte (Salkov 2023, elib.bsu.by) boş kimlik verilmişti; düz istemciyle yeniden istendi, aynı dosya geldi (sha1 aynı). Bu nedenle "okunmadı" sayılan kayıt yok.
