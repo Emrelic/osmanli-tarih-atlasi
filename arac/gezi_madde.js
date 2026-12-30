@@ -43,7 +43,7 @@ l.sort((a, c) => say(a.t) - say(c.t) || (a.b < c.b ? -1 : 1));
 const gunSayac = {};
 const anahtarla = m => { m.k = m.t + "#" + (gunSayac[m.t] = (gunSayac[m.t] ?? 0) + 1); };
 for (const m of l) anahtarla(m);
-// Devletin data/kronoloji*.js ve olaylar*.js maddeleri (`devlet` alanı, 1281-1923). Anahtarları künye maddelerinden SONRA
+// Devletin data/kronoloji*.js ve olaylar*.js maddeleri (`devlet` · `devletler` · `taraflar` alanı, 1281-1923). Anahtarları künye maddelerinden SONRA
 // numaralanır: eski .bakilan.txt defterlerindeki t#n anahtarları yerinde kalır.
 if (devlet !== "osmanli") {
   const imza = m => m.t + "|" + m.b, gorulen = new Set(l.map(imza)), ilave = [];
@@ -52,7 +52,7 @@ if (devlet !== "osmanli") {
   } catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
   for (const dizi of Object.keys(w).filter(k => /^(KRONOLOJI|OLAYLAR)/.test(k) && Array.isArray(w[k])))
     for (const m of w[dizi]) {
-      if (!m || !m.t || !m.b || ![].concat(m.devlet || []).includes(devlet) || say(m.t) < say("1281-01-01") || say(m.t) > say("1923-12-31") || gorulen.has(imza(m))) continue;
+      if (!m || !m.t || !m.b || ![].concat(m.devlet || [], m.devletler || [], m.taraflar || []).includes(devlet) || say(m.t) < say("1281-01-01") || say(m.t) > say("1923-12-31") || gorulen.has(imza(m))) continue;
       gorulen.add(imza(m));
       ilave.push({ t: m.t, b: m.b, d: m.d, bag: "?gun=" + m.t });
     }
