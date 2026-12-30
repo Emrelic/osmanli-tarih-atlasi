@@ -3095,17 +3095,17 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [x] B-GEZI-KUZEY-3012-17: Navarin noktası EKLENMEDİ: mükerrer yok (Pylos Ano Englianos harabesi ~14 km, boş zincir), ama Modon noktası ~11 km'de ve 1500-1828 sahipliği aynı; ayrı nokta haritayı değiştirmez. Günü Modon'dan ayrılan bir madde gösterilmek istenirse Neokastro (1573) kaynaklı zincirle açılır.
 - [ ] B-GEZI-KUZEY-3012-18 (arayüz, not #658): «İşgal altında» lejantı dünya geneli; yama önerisi `denetim/ISGAL-LEJANTI-3012.md`. Ayrıca `ISGALCI_AD` 1789'da «Avusturya-Macaristan» yazdırıyor.
 
-- [ ] B-GEZI-KUZEY-3012-19 (30.12, rusya turu): mukerrer maddeler: Kazan 1552 (m-011232/m-011233 10-15; CELISKI hakemi 2 Ekim), birinci taksim, Zaporojye, Semerkant, Aigun, Ayastefanos; Kucuk Kaynarca 07-21 / m-013892 07-26. Silme/birlestirme yapilmadi.
-- [ ] B-GEZI-KUZEY-3012-20: Rusya icinde boyasiz delikler (Kazak bozkiri 1854, Sibirya 1877/1879/1710, Amur kuzeyi 1858, Ussuri dogusu 1860-1905). Motor/kosu kapsami; kosu 1228 haritasinda olculdu.
-- [ ] B-GEZI-KUZEY-3012-21: yeri olmayan maddelerde kamera Moskova'ya dusuyor (174 Mazurya, 188 Romanya, 100 Alaska devri). yer_kon eklenmeli.
+- [ ] B-GEZI-KUZEY-3012-19 (30.12): mukerrerler birlestirildi (m-011232, 011233, 013859, 013913, 015645, 015909, 016149 silindi; kalanlarda ic_not_birlesim). Farkli gunlu Kucuk Kaynarca (07-21 / m-013892 07-26) acik kalir.
+- [ ] B-GEZI-KUZEY-3012-20 (olculdu, boya verisi): Sibirya 1879 orneginde 506 hucrenin 297'sinde petek yok (nokta seyrek / dolgu siniri), Kazak 1854 ve Amur 1893 de ayni tur. Nokta/dolgu karari motor tarafinda; nokta eklenmedi.
+- [x] B-GEZI-KUZEY-3012-21 (30.12): odak_yer yazildi (Mazurya Gizycko, Romanya Bukres, Alaska Sitka+Kodiak, Sipka Gabrovo); ekranda paketle yenile sonrasi sinanmali.
 - [ ] B-GEZI-KUZEY-3012-22: 1905 karesinde ABD yerlesim adlari yila uymuyor (Fort Orange, Mohawk, Norridgewock).
-- [ ] B-GEZI-KUZEY-3012-23: Almanya/Avusturya sinirina bitisik isgal alanlari (Czestochowa 1914-08-03, Lodz 1914-12-06, Kielce 1915-05-13, Lublin/Chelm 1915-08) ekranda tarali secilmiyor, ilhak gibi gorunuyor. Veri isg dogru; cizim olculmedi.
+- [ ] B-GEZI-KUZEY-3012-23 (neden bulundu): data/devirler.js ve paket_05 bayat (433 kayit, 1914-12-06 yok; yeniden uretimde 461). Yayin makinesinde uret_devirler.py + paketle.py yenile. Veri isg zaten dogru.
 - [ ] B-GEZI-KUZEY-3012-24: 1877 Romanya uzerinde uc ust uste etiket (Birlesik Prenslikler / Birlesik Prensler / Bogdan).
-- [ ] B-GEZI-KUZEY-3012-25: veri rusya/himaye dedigi halde kosu 1228 haritasinda boyasiz: Ilimsk 1630, Selenginsk 1665, Kizil 1914-04-17. Sonraki tam kosuda yeniden bakilmali.
+- [ ] B-GEZI-KUZEY-3012-25 (olculdu): Ilimsk ve Kizil motor girdisinde ama kosu 1228 peteklerinde yok; sonraki tam kosuda gorunur. Selenginsk ve Tomsk peteklerde var (kusur degil, geri alindi).
 - [ ] B-GEZI-KUZEY-3012-26: Kodiak zinciri 1792'de basliyor, madde 1784 (Uc Aziz). Kulca maddesi 1871-01-01, Gulca verisi 1871-07-04. Akademik gun olmadan degistirilmedi.
-- [ ] B-GEZI-KUZEY-3012-27: m 1915-08-26 'Bialystok, Brest, Grodno isgali': Bialystok'ta isg yok, Grodno isg 1915-09-03.
+- [x] B-GEZI-KUZEY-3012-27 (geri alindi): Bialystok'ta isg VAR (1915-08-01..1919-02-19); onceki olcum kirpik ciktidan yanlis okundu.
 - [ ] B-GEZI-KUZEY-3012-28: 'Uryanhay - Rus himayesi, Rusya Gecici Hukumeti'ne tabi' etiketi 1917-03'te Baltik uzerine ciziliyor (189, 190).
-- [ ] B-GEZI-KUZEY-3012-29: 'Isyan' lejanti da dunya geneli (Sibirya 1604 karesinde Erdel); isgal yamasi bunu kapsamiyor.
+- [x] B-GEZI-KUZEY-3012-29 (30.12): 'Isyan' lejanti gorunen alan suzgecini aldi (isgal-lejanti-3012 ebad5a574; Sibirya 1604 bos, Erdel 1604 dolu).
 - [ ] B-GEZI-KUZEY-3012-30: rusya turunda bakilmayan madde kaldi (toprak disi, dusuk onem): sayisi denetim/GEZI-KUZEY-TAMBOY-3012.md basinda.
 - [ ] B-MAC-3012-ABD-GOVDE (30.12.2026, motor penceresi): koşu 1226 inişinden (27.12) beri `abd` gövdesi 1999-12-10'da bozuk: aynı devletin poligonları birleştirilmemiş, 200 kenar iki poligonda ortak (inişten önce 0), poligon sayısı 509 → 529. Koşu 1228 verisinde sürüyor (site sayfasında ölçüldü).
   Asan yama: ABD–Meksika sınırında 5 köşeli, alanı ~0 kırıntı, [-115.3357, 32.6666]–[-115.316, 32.668] (Mexicali yöresi); gövdedeki 235. poligonun kenarına kıl payı oturuyor. Tek başına bu yama gövdeden çıkarılırken polygon-clipping 0.15.7 bitmiyor (75 sn'de kesildi). 819 yamanın 661'i 0,1 km²'den küçük (Meksika sınırı 476, Kanada 151, Alaska 34), toplam ~10,5 km².
