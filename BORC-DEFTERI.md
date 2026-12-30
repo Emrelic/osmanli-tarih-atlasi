@@ -4170,5 +4170,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-ISVEC-3112-8: Roermond 1632-1637 Hollanda dönemi yok; kaynak okunmadı, günler aranacak.
 - [ ] B-DUZELT-ISVEC-3112-9: Perugia 1849: günler Roma'dan devralındı (9 Şubat-3 Temmuz); kentin kendi Avusturya işgal günü okunmadı.
 - [ ] B-DUZELT-ISVEC-3112-10: Ypres ve Nieuwpoort 1581-1584 kesintisiz habsburg-hollandasi; Brüksel/Gent/Brugge ölçütüyle günleri okunup yazılacak.
-- [ ] B-DUZELT-ISVEC-3112-11: Charleroi 1693-1697, Namur 1692-1695 ve Mons 1691-1697 sahip dilimi olarak Fransa; 'işgal isg:, sahip antlaşmayla' kuralına göre üçü birlikte isg: olmalı mı, karar bekliyor (seçilen varsayılan: sahip dilimi). Charleroi'nın 1667 işgal günü ve Lille'in 1708-1713 Müttefik işgali yazılmadı.
-- [ ] B-DUZELT-ISVEC-3112-12: Tournai 25 Haziran 1667: gün yalnız müze katalog başlığından, sayfa açılmadı (Royal Collection 403, Met 429); akademik teyit aranacak.
+- [ ] B-DUZELT-ISVEC-3112-11: Charleroi'nın 1667 işgal günü ve Lille'in 1708-1713 Müttefik işgali yazılmadı. (Charleroi 1693, Namur 1692, Mons 1691: 30.12.2026 kararıyla isg:.)
+- [x] B-DUZELT-ISVEC-3112-12 (KAPANDI 30.12.2026): Tournai 25 Haziran 1667, XIV. Louis'nin Mémoires'ında okundu (Œuvres, II, 1806, s. 304).
