@@ -4401,7 +4401,8 @@ BILINEN_AYRI = {
     #    Barbaros'un Kuzey Ege seferi: İskiros ve Kuzey Sporadlar'ın   ↔  Barbaros'un Ege seferi: Venedik'in doğrudan yönettiği adalar
     # 🗑 SİLİNDİ 5 Eki 2026 (UMIT-W11-OLCUT-1006b) — ÖLÜ İSTİSNA, eski ölçütte de ölüydü:
     #    Kadızadeliler hareketinin Köprülü Mehmed Paşa tarafından bas  ↔  Köprülü Mehmed Paşa'nın şartlı kabulle sadrazamlığa atanması
-    ("Sofya'nın fethi", "Niş'in fethi"),
+    # 🗑 SİLİNDİ 31 Ara 2026 (birlesik10-3112) — ÖLÜ İSTİSNA: Sofya'nın günü 1385-09-01 → 1383-03-06 taşındı (GUN-BEYAN-3112):
+    #    Sofya'nın fethi  ↔  Niş'in fethi
     ("Kudüs'ün kaybı", "Şam'ın kaybı"),
 
     # ⭐ "AYNI OLGU, AYNI SÖZLER" SINIFI — 7 Eylül 2026, `SINAV-KOSU8-0907`.
