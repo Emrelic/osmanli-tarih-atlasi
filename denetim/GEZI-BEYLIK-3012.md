@@ -81,4 +81,4 @@ DENETIM-BEYLIK-3012 ve DENETIM-GURCISTAN-3012 (ikisi GİRMEZ) bulguları işlend
 - m-009826 günü ve kaynağı, Arhavi 1456-1461 tâbiliği, Tarsus kaynak metni düzeltildi.
 - Hopa ve Sarp Osmanlı'da en geç 15 Aralık 1549 (m-949046). Kaheti 12 Mart 1605 (m-949045). Tiflis, Gori, Lori ve Vanadzor 1603’te kaldı (Ç-TIFLIS-1603 AÇIK); Kartli künyesinin Safevî tâbiliği 1606.
 - Okunan: Küpeli 2015 s. 97-104, Soofizadeh 2018 s. 173, Shashikadze 2023 s. 38-40, Alıç 2024 s. 145, Kofoğlu 2019 s. 43. Tiflis için üçüncü bağımsız kaynak arandı, bulunamadı.
-- Metni değişen maddeler (çeviri): m-009119, m-011999 (başlık, metin ve yer; gün 1603 kaldı), m-949043, m-949044. m-011765, m-011655 ve m-025469 eski hâline döndü, çeviri gerekmez.
+- Metni değişen maddeler (çeviri): m-009119, m-011999 (başlık, metin ve yer; gün 1603 kaldı), m-949043, m-949818 (m-949044 buna katıldı). m-011765, m-011655 ve m-025469 eski hâline döndü, çeviri gerekmez.

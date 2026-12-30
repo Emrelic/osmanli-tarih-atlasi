@@ -209,7 +209,7 @@ window.OLAYLAR_P0049 = [
   gun:"1 Haziran 1921",
   ic_not_gun:"Gün TDV antalya (boşaltmanın başlangıcı). Yerleşim: yerlesimler.js Antalya isg:italya 1919-03-28 → 1921-07-05 (KASA3-3012; Çelebi, TÜBA ch04); harita 1 Haziran'da değil 5 Temmuz 1921'de değişir (m-943412).",
   yer:"Antalya", yer_id:"Antalya", kisiler:"",
-  d:"TDV'nin Antalya maddesine göre İtalyanlar 1 Haziran 1921'de şehri boşaltmaya başladı; boşaltma 5 Temmuz 1921'de tamamlandı. Antalya ve çevresi böylece Millî Mücadele'nin askerî sonucunu beklemeden işgalden kurtuldu.",
+  d:"TDV'nin Antalya maddesine göre İtalyanlar 1 Haziran 1921'de şehri boşaltmaya başladı; 5 Temmuz 1921'de küçük bir birlik dışında şehir boşaltıldı. Antalya ve çevresi böylece Millî Mücadele'nin askerî sonucunu beklemeden işgalden kurtuldu.",
   kaynak:"antalya · Mevlüt Çelebi, «Millî Mücadele Döneminde Antalya», Millî Mücadele’nin Yerel Tarihi (TÜBA), doi 10.53478/TUBA.978-625-8352-64-1.ch04 (OKUNDU)" },
 // =====================================================================
 // KUTU-A-1014 — Doğu grubu kutu maddeleri (14 Ekim 2026). Her madde bir
