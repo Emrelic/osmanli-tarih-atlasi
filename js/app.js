@@ -933,6 +933,7 @@ devletler2.forEach(function (s) {
 // yeniden kurma bedava sayılır, tembel HESAP yapmaya gerek yoktur (o yol
 // ölçülüp REDDEDİLDİ, kazancı 16 ms'ti).
 window.__govdeYenile = function () {
+  if (_atlamaErtele("__govdeYenile")) return true;
   var yeni = window.DEVLET_PARCALAR;
   if (!yeni || !yeni.length) return false;
   DEVLET_PARCALAR = yeni;
@@ -966,6 +967,7 @@ window.__govdeYenile = function () {
 //    (`di !== aktifDonem`); bu yüzden aktifDonem -1'e ("henüz çizilmedi")
 //    çekilir — 11055'teki rotus yolu aynı yöntemi kullanıyor.
 window.__donemYenile = function () {
+  if (_atlamaErtele("__donemYenile")) return true;
   var yeni = window.PARCALAR;
   if (!yeni || !yeni.length) return false;
   PARCALAR = yeni;
@@ -2113,7 +2115,8 @@ function _atlamaSar(ad) {
       karo.loadVectorData = function () { o.veri = arguments; };
     }
     a.ucan[ad] = (a.ucan[ad] || 0) + 1;
-    function bitti() { a.ucan[ad]--; }
+    var bas = a.bas;
+    function bitti() { a.ucan[ad]--; if (o.veri && a.bas === bas) a.geldi[ad] = 1; }
     var soz = yukle.apply(this, arguments);
     Promise.resolve(soz).then(bitti, bitti);
     return soz;
@@ -2129,13 +2132,14 @@ function atlamaBasla(once, simdi) {
   if (!(Math.abs(simdi - once) >= ATLAMA_YIL * 365)) return;
   ATLAMA_KAYNAK.concat(ATLAMA_CIZGI).forEach(_atlamaSar);
   if (!_atlama) {
-    _atlama = { karo: new Map(), ucan: {} };
+    _atlama = { karo: new Map(), ucan: {}, geldi: {}, borc: {} };
     _atlama.saat = setInterval(_atlamaBak, 30);
     harita.getContainer().classList.add("atlamada");
   }
   _atlama.bas = performance.now();
   _atlama.yil = idxTarih(simdi).y;
   _atlama.renkHazir = _atlama.parcaHazir = 0;
+  _atlama.geldi = {};
   // Çizgi birleşimi gecikirse kapı çizgisiz açılsın, eski çağın çizgisiyle değil.
   ATLAMA_CIZGI.forEach(function (ad) {
     var k = harita.getSource(ad);
@@ -2145,14 +2149,36 @@ function atlamaBasla(once, simdi) {
   if (hh) { _himayeImza = null; hh.setData(bosVeri()); }
   kenarIste();
 }
+// Kapı kapalıyken inen HER dilim bütün haritayı baştan kurdurmasın (soğuk yüklemede dilim başına
+// ~1 sn): yılın dilimleri tamamlanınca ya da süre dolunca bir kez kurulur.
+function _atlamaErtele(kanca) {
+  var a = _atlama;
+  if (!a) return false;
+  if (window.parcaHazirMi(a.yil) || performance.now() - a.bas >= ATLAMA_PARCA_MS) {
+    delete a.borc[kanca];
+    return false;
+  }
+  a.borc[kanca] = 1;
+  return true;
+}
 function _atlamaBak() {
-  var a = _atlama, t = performance.now();
-  function hazir(ad) { var k = harita.getSource(ad); return !k || (!a.ucan[ad] && k.loaded()); }
+  var a = _atlama, t = performance.now(), gec = t - a.bas >= ATLAMA_PARCA_MS;
+  // Süre dolunca kaynağın ilk yeni karosu yeter: ardı gelen yazımlar kapıyı kapalı tutmasın.
+  function hazir(ad) {
+    var k = harita.getSource(ad);
+    return !k || (!a.ucan[ad] && k.loaded()) || (gec && a.geldi[ad]);
+  }
   if (t - a.bas < ATLAMA_TAVAN_MS) {
     // Dilim inince kanca 30 ms sonra yeniden çizer: "indi"den sonra o çizim de beklenir.
     var indi = typeof window.parcaHazirMi !== "function" || window.parcaHazirMi(a.yil);
     if (!indi) a.parcaHazir = 0; else if (!a.parcaHazir) a.parcaHazir = t;
-    if (!(a.parcaHazir && t - a.parcaHazir > 60) && t - a.bas < ATLAMA_PARCA_MS) return;
+    var borc = Object.keys(a.borc);
+    if (borc.length && (indi || gec)) {
+      borc.forEach(function (kanca) { window[kanca](); });
+      a.parcaHazir = 0;
+      return;
+    }
+    if (!(a.parcaHazir && t - a.parcaHazir > 60) && !gec) return;
     if (!ATLAMA_KAYNAK.every(hazir)) { a.renkHazir = 0; return; }
     if (!a.renkHazir) a.renkHazir = t;
     if ((kenarZaman !== null || !ATLAMA_CIZGI.every(hazir)) && t - a.renkHazir < ATLAMA_KENAR_MS) return;
@@ -2163,6 +2189,7 @@ function _atlamaAc() {
   var a = _atlama;
   _atlama = null;
   clearInterval(a.saat);
+  Object.keys(a.borc).forEach(function (kanca) { window[kanca](); });
   harita.getContainer().classList.remove("atlamada");   // önce: karo takılırken hata çıksa da adlar geri gelir
   a.karo.forEach(function (o, karo) {
     delete karo.unloadVectorData; delete karo.loadVectorData;
