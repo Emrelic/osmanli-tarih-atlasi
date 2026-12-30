@@ -75,7 +75,7 @@ Kareler canlı siteden (Koşu 1228) tam boy açıldı. Bu daldaki veri düzeltme
 ### Açık kalanlar
 
 - #724: Suriye mandası 1923-46 Golan Filistin renginde, Ürdün üç parmak hâlinde Suriye'ye giriyor (1949-1958 karelerinde de sürüyor).
-- 1948-49 geçişinde Cebel Dürzî, Şam, Halep devletleri ve İskenderun Sancağı'nın künyesi ve rengi var, noktası yok: madde değişimi haritada görünmez. Nokta vermek belgeli hat çiftlerini de değiştirir → MOTOR/KARAR LİSTESİ.
+- Cebel Dürzî, Şam, Halep devletleri ve İskenderun Sancağı'nın künyesi ve rengi var, noktası yok: madde değişimi haritada görünmez. Nokta vermek belgeli hat çiftlerini de değiştirir → MOTOR/KARAR LİSTESİ.
 - Sirenayka Emirliği 1949-51 (künye ve renk var, nokta yok); 1919 Trablus Cumhuriyeti künyesi yok → MOTOR LİSTESİ.
 - Birleşik Arap Cumhuriyeti ↔ Ürdün (1958-61) belgeli hat çifti yok; Türkiye-Suriye hattı Kilis-Cerablus arasında basamaklı (1924-46); Lazkiye 1924-36 canlıda manda renginde, veri alevi-devleti-lazkiye (koşudan sonra bakılmalı).
 - 1941-44 Alman işgali Yunanistan'da yalnız Atina ve Selanik çevresinde; Dâmgan 1941 yazılmadı. Payas, Dörtyol 1918-10-30 ve Lazkiye 1918-10-08 günleri kaynaktan doğrulanmadı.
