@@ -1780,7 +1780,10 @@ function devletGuncelle(t) {
           // hatta yaslaninca (d_katman.js) yazi eski yerde, Italya'nin ustunde kaliyordu.
           et.push({ ad: etAd, id: s.id, alan: halkaAlan(dis),
                     c: s.id === "san-marino" ? [12.446, 43.86] : etiketNoktasi(dis),
-                    tb: [tabiYazisi(s.id, t), taninmaYazisi(s.id, t)].filter(Boolean).join(" · ") });
+                    // Post-it #675: gövde süzerenin ADIYLA yazılıyorsa "X · X'ya tâbi" yazılmaz.
+                    tb: [tabiYazisi(s.id, t), taninmaYazisi(s.id, t)].filter(function (y) {
+                      return y && y.indexOf(etAd + "'") !== 0;
+                    }).join(" · ") });
         }
         break;
       }
