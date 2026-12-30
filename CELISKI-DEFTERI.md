@@ -2695,3 +2695,12 @@ Atlas: Artvin ve Borçka 1551 (m-011190; TDV alıntısı) · Shashikadze 2023, s
 - Toro sonrası antlaşma: EB1911 ve Stephens Alcântara 1478 · atlas Alcáçovas 4 Eylül 1479 (EVE). 1479 kaldı; iki ayrı antlaşma olabilir. HAKEM BEKLİYOR.
 - V. Afonso'nun ikinci Fas seferi: EB1911 1461 · Stephens 1464. 1464 yalnız notta. AÇIK.
 - Tanca 1471: TDV 28 Ağustos · Dias (Estratégica 5) Eylül 1471. TDV kaldı.
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-BALKAN2-3012-1 — Vidin çarı Sracimir ne zaman Osmanlı tâbii oldu (30 Aralık 2026, gezi-balkan) — KAPANDI
+
+TDV vidin (Kiel; alıntı depodan): 1371 Çirmen'den sonra · Jireček, Geschichte der Bulgaren (1876) s. 342: 1388 seferinden sonra, «belki daha önce» · Treccani, Enciclopedia Italiana «Bulgaria»: 1388. İki kaynak 1388 verdiği için 1388 seçildi (yıl). Jireček'in kaydı daha erken bir tâbiliği dışlamaz.
+
+## Ç-BALKAN2-3012-2 — Hodidjed'in Osmanlı'ya geçişi (30 Aralık 2026, gezi-balkan)
+
+TDV saraybosna (m-009646): 852 (1448) · Hrvatska enciklopedija «Sarajevo»: 1451'de kesin olarak. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1448'de kaldı, AÇIK.

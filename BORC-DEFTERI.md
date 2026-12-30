@@ -3890,3 +3890,15 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Şam çevresinin (Kuneytra, Fîk, Mecdel Şems, Süveyde, Der'â) 1923-1946 manda dönemi idarî bağı için okunabilir akademik kaynak bulunamadı. Süveyde 1921'den sonra ayrı Cebel Dürzî devletindeydi; atlas bunu ayırmıyor.
 - Gavar ve Vardenis'in Revan bağı: YÖK Açık Bilim tezi (535823, Osmanlı hâkimiyetinde Revan) sunucu adı çözülemediği için okunmadı; Marmara tezi (Revan 1724-1746) bağlantısı düştü.
 - Ahicuk'un 1358-1360 Arran idaresi Çobanlı künyesiyle gösterildi (künye 1360'a uzatıldı); ayrı künye istenirse Emre karar verir.
+## B-GEZI-BALKANORTA-3012 — Balkan ortaçağ gezisi (dal gezi-balkan-3012, 30.12.2026)
+
+- [x] B-GEZI-BALKANORTA-3012-1: B4-B15 ve B17 araştırıldı (Opus turu, 30.12.2026); sonuç denetim/GEZI-BALKAN-3012.md. Kalanlar -4 … -10.
+- [ ] B-GEZI-BALKANORTA-3012-2: 9 madde yayındaki sitede olmadığı için görüntülenmedi.
+- [ ] B-GEZI-BALKANORTA-3012-3: çeviri bekleyen: yeni m-944001, metni değişen m-009772.
+- [ ] B-GEZI-BALKANORTA-3012-4: B14 Peç, Serez, Belgrad çevresindeki çerçeveli yama. Ölçülemedi: üretilmiş gövde açılmadı. Motor ya da çizim tarafında bakılmalı.
+- [ ] B-GEZI-BALKANORTA-3012-5: B11 aynı olayın iki-dört maddesi. Birleştirme silme ister; yapılmadı.
+- [ ] B-GEZI-BALKANORTA-3012-6: Köstendil'in Bulgarlardan Dejanovićlere geçiş yılı. Jireček 1911'de bulunamadı (1334'te Sırp sınırı Köstendil'in güneyinde bitiyor, 1371'de Dejanovićlerin elinde). Veride 1371'e dek Bulgar kaldı.
+- [ ] B-GEZI-BALKANORTA-3012-7: İstefe ve Livadya 1455-1458 tâbilik dilimi (Franco, Miller 1908 s. 436-437) yazılmadı; Sonnet düzeltmesinin satırlarıdır.
+- [ ] B-GEZI-BALKANORTA-3012-8: Tesalya 1311-1335 ve 1356-1390 beyanlı boşluk; yerel beyler, Symeon Uroş ve Philanthropenos için künye yok. Golos ve Pharsalus dilimleri ayrıca sınanmadı.
+- [ ] B-GEZI-BALKANORTA-3012-9: okunmadı: Setton (ed.), A History of the Crusades VI (UW sunucusu yanıt vermedi); Maksimović, Sırplar ve «Uzun Sefer» (CEEOL, açılmadı); TDV (bu işte istek yasaktı).
+- [ ] B-GEZI-BALKANORTA-3012-10: çeviri bekleyen: m-944002, m-944003, m-024071, m-008184; yer adı Hodidjed, Žabljak Crnojevića.
