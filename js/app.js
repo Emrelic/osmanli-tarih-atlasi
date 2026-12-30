@@ -7271,7 +7271,7 @@ function isgalGorunur(ig, b) {
 // Taralı alan tek başına anlamsız; devirde olduğu gibi burada da kim işgal etti
 // yazmak şart. Ayrı kutu, çünkü ikisi aynı anda sahnede olabilir (1878: Berlin
 // devirleri + Bosna işgali aynı gün).
-function isgalLejanti(fs, sinir) {
+function isgalLejanti(fs) {
   var el = document.getElementById("isgal-lejant");
   if (!el) {
     el = document.createElement("div");
@@ -7289,10 +7289,16 @@ function isgalLejanti(fs, sinir) {
       }, 200);
     });
   }
-  sinir = sinir || harita.getBounds();
+  var ic = _isgalIcerik(fs, harita.getBounds());
+  el.style.display = ic ? "" : "none";
+  if (ic) el.innerHTML = ic;
+  lejantYerlestir();
+}
+// KAMERA-LEJANT-3112: kutunun `sinir` çerçevesindeki içeriği ("" = kutu yok). Kamera, varış
+// çerçevesindeki kutuyu ekrandakine dokunmadan bununla ölçer.
+function _isgalIcerik(fs, sinir) {
   fs = fs.filter(function (f) { return isgalGorunur(f.kayit, sinir); });
-  if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
-  el.style.display = "";
+  if (!fs.length) return "";
   // 🔴 ORAN ÇEVRİLDİ (DALGA-0068 H-0001): işgalci rengi artık BASKIN (%62),
   // sahip (Osmanlı kırmızısı — bkz. isgalDesenleriKur'daki not, sahipRenk her
   // zaman #8e0b22 olmayabilir ama bu lejant şablonu şimdilik onu varsayıyor,
@@ -7303,7 +7309,7 @@ function isgalLejanti(fs, sinir) {
   // satır (Emre: "her devlete bir gösterim yeter"); ham slug
   // (`fransa-cumhuriyet`) yerine künye adı `devletAdi` ile yazılıyor.
   var gorulen = {};
-  el.innerHTML = "<b>İşgal altında</b>" + fs.filter(function (f) {
+  return "<b>İşgal altında</b>" + fs.filter(function (f) {
     var k = f.properties.isgalci;
     if (gorulen[k]) return false;
     gorulen[k] = 1;
@@ -7314,7 +7320,6 @@ function isgalLejanti(fs, sinir) {
            ' 66.7% 100%);background-size:9px 9px"></i> ' +   // H-0123: 6/9 = 2:1
            f.properties.isgalci + "</span>";
   }).join("");
-  lejantYerlestir();
 }
 
 // 🆕 EKLENDİ (DALGA-0067 H-0002, ISGAL-TARAMA, 18 Eylül 2026) — "⑥ Motor tanı
@@ -7655,7 +7660,26 @@ function sirtNotlariKur() {
   });
 }
 try { sirtNotlariKur(); } catch (eSn) { console.error("[sırt notu]", eSn); }
-function isyanLejanti(fs, sinir) {
+function _isyanIcerik(fs, sinir) {
+  // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
+  fs = fs.filter(function (f) {
+    if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
+    return isgalGorunur(f.kayit, sinir);
+  });
+  if (!fs.length) return "";
+  var LJ = (window.ISYAN_TARAMA && window.ISYAN_TARAMA.lejant) || {}, grup = {}, sira = [];
+  fs.forEach(function (f) {
+    var k = f.properties.tur;
+    if (!grup[k]) { grup[k] = {}; sira.push(k); }
+    grup[k][devletAdi(f.properties.kimlik).split(" (")[0]] = 1;
+  });
+  return "<b>İsyan</b>" + sira.map(function (tur) {
+    return '<span><i style="background:repeating-linear-gradient(45deg,' + _isyanRenk(tur) +
+           ' 0 2px,transparent 2px 6px),' + TABI_RENK + '"></i> ' + (LJ[tur] || tur) + " · " +
+           Object.keys(grup[tur]).join(", ") + "</span>";
+  }).join("");
+}
+function isyanLejanti(fs) {
   var el = document.getElementById("isyan-lejant");
   if (!el) {
     el = document.createElement("div");
@@ -7663,25 +7687,10 @@ function isyanLejanti(fs, sinir) {
     el.className = "devir-lejant isyan-lejant";
     document.getElementById("harita").appendChild(el);
   }
-  // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
-  sinir = sinir || harita.getBounds();
-  fs = fs.filter(function (f) {
-    if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
-    return isgalGorunur(f.kayit, sinir);
-  });
-  if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
-  var LJ = (window.ISYAN_TARAMA && window.ISYAN_TARAMA.lejant) || {}, grup = {}, sira = [];
-  fs.forEach(function (f) {
-    var k = f.properties.tur;
-    if (!grup[k]) { grup[k] = {}; sira.push(k); }
-    grup[k][devletAdi(f.properties.kimlik).split(" (")[0]] = 1;
-  });
-  el.style.display = "";
-  el.innerHTML = "<b>İsyan</b>" + sira.map(function (tur) {
-    return '<span><i style="background:repeating-linear-gradient(45deg,' + _isyanRenk(tur) +
-           ' 0 2px,transparent 2px 6px),' + TABI_RENK + '"></i> ' + (LJ[tur] || tur) + " · " +
-           Object.keys(grup[tur]).join(", ") + "</span>";
-  }).join("");
+  var ic = _isyanIcerik(fs, harita.getBounds());
+  el.style.display = ic ? "" : "none";
+  if (!ic) { lejantYerlestir(); return; }
+  el.innerHTML = ic;
   // 🔴 21 Eylül 2026 — DALGA-0074/H-0012'nin ikinci turu (1.MURAT sevki M-4897).
   // "N bölgenin peteği yok, çizilmedi" bizim VERİ BORCUMUZDUR; okura "petek"
   // diye bir iç terim ve eksik bir sayı göstermenin ona faydası yok. Teşhis
@@ -7748,12 +7757,14 @@ function isyanMaddeKutusu(o, ozelEl) {
 var LEJANT_YIGIN = ["devir-lejant", "isgal-lejant", "taninmayan-lejant", "isyan-lejant", "sefer-lejant"];   // PAKET-ISYAN: isyan-lejant
 function lejantYerlestir() {
   var alt = 34;
-  for (var i = 0; i < LEJANT_YIGIN.length; i++) {
-    var e = document.getElementById(LEJANT_YIGIN[i]);
-    if (!e || e.style.display === "none" || !e.innerHTML) continue;
-    e.style.bottom = alt + "px";
-    alt += e.offsetHeight + 8;
-  }
+  LEJANT_YIGIN.map(function (id) {                      // önce hepsini oku, sonra yaz: tek düzen hesabı
+    var e = document.getElementById(id);
+    return e && e.style.display !== "none" && e.innerHTML ? [e, e.offsetHeight] : null;
+  }).forEach(function (x) {
+    if (!x) return;
+    x[0].style.bottom = alt + "px";
+    alt += x[1] + 8;
+  });
 }
 
 // ⚠️ GENEL KURAL — HAREKET TİPOLOJİSİ (kullanıcı kararı, hatalar 10-11 sonrası):
@@ -18416,7 +18427,8 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
   var _oto = otoKameraBul(o, null), _otoKonum = !!(_oto && _oto.konum);
   if (_oto) yakinlik = _oto.zoom;
   if (_otoKonum) ofset = [(_oto.x - 0.5) * _kap.width, (_oto.y - 0.5) * _kap.height];
-  ofset = _ortudenKacir(hedef, yakinlik, ofset, _kap);      // KAMERA-LEJANT-3112
+  var _ortu = _lejantOlc(_kap), _kacis = _ortudenKacir(hedef, yakinlik, ofset, _ortu);   // KAMERA-LEJANT-3112
+  ofset = _kacis.ofset;
   // Aynı devlette art arda olaylarda küçük zoom farkı için kamera oynatılmaz; sınır ötesi karede ve
   // devlet değişince kare yeniden kurulur (yoksa yalnız Fransa beklenirken Osmanlı karede kalırdı).
   var _otoYeni = _otoKonum && (!_otoSon || _otoSon.devlet !== _oto.devlet ||
@@ -18483,7 +18495,8 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
     _sahneBitince(_simgeVeAnlati);
   }
 
-  if (!_otoYeni && _ekrandaMi(hedef, _kap, _otoKonum) && !_ortuAltinda(hedef) &&
+  if (!_otoYeni && _ekrandaMi(hedef, _kap, _otoKonum) &&
+      !(_kacis.acik && _ortuAltinda(hedef, _ortu)) &&      // kaçacak yer yoksa boşuna uçma
       Math.abs(harita.getZoom() - yakinlik) < (_otoKonum ? 0.35 : 0.25)) {
     _varista();                         // kamera oynamıyor ⇒ varış ZATEN oldu
     return;
@@ -18700,58 +18713,81 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
 }
 
 // KAMERA-LEJANT-3112 — olay yeri lejantın ya da haritaya binen yan panelin altında kalmasın.
-// Kutular ekrandaki GERÇEK boyuttan okunur. İşgal ve isyan lejantı görünen alana göre dolduğu için
-// `sinir` verilirse önce varış çerçevesine göre kurulup ölçülür, sonra eski hâline döner (aynı
-// adımda; ekrana çizilmez). Zoom ve uçuş süresi değişmez, yalnız varış ofseti kayar.
+// İşgal ve isyan lejantı görünen alana göre dolar: varış çerçevesindeki içerik gizli bir kutuda BİR KEZ
+// ölçülür ve boyu saklanır; ekrandaki lejanta dokunulmaz. Zoom ve uçuş süresi değişmez.
 var ORTU_PAY = 16;                       // olay işaretinin yarıçapı + biraz boşluk (px)
-function _ortuKutulari(sinir) {
-  var isgal = document.getElementById("isgal-lejant") ? _isgalGunluk : null;
-  function kur(b) {
-    if (isgal) isgalLejanti(isgal, b);
-    if (ISYAN.fs) isyanLejanti(ISYAN.fs, b);
-  }
-  if (sinir) kur(sinir);
-  var k = harita.getContainer().getBoundingClientRect(), L = [];
-  LEJANT_YIGIN.concat("yanpanel").forEach(function (id) {
-    var e = document.getElementById(id), r = e && e.getBoundingClientRect();
-    if (!r || !r.width || !r.height || (id === "yanpanel" && !yanpanelOrtusu())) return;
-    L.push([r.left - k.left - ORTU_PAY, r.top - k.top - ORTU_PAY,
-            r.right - k.left + ORTU_PAY, r.bottom - k.top + ORTU_PAY]);
+var _lejantBoy = { en: 0, n: 0, boy: {} };
+function _lejantOlc(kap) {               // madde başına bir kez: panel ve içeriği güne bağlı lejantlar
+  var k = harita.getContainer(), kr = k.getBoundingClientRect(), O = { W: kap.width, H: kap.height, kutu: {}, panel: null };
+  if (_lejantBoy.en !== k.clientWidth || _lejantBoy.n > 400) _lejantBoy = { en: k.clientWidth, n: 0, boy: {} };
+  LEJANT_YIGIN.forEach(function (id) {
+    var e = document.getElementById(id);
+    if (e && e.innerHTML && e.offsetHeight) O.kutu[id] = [e.offsetLeft, e.offsetWidth, e.offsetHeight];
   });
-  if (sinir) kur();
+  if (yanpanelOrtusu()) {
+    var r = document.getElementById("yanpanel").getBoundingClientRect();
+    O.panel = [r.left - kr.left, r.top - kr.top, r.right - kr.left, r.bottom - kr.top];
+  }
+  return O;
+}
+function _ortuKutulari(O, sinir) {
+  var ic = { "isgal-lejant": _isgalIcerik(_isgalGunluk || [], sinir), "isyan-lejant": _isyanIcerik(ISYAN.fs || [], sinir) };
+  var yeni = Object.keys(ic).filter(function (id) { return ic[id] && !_lejantBoy.boy[id + ic[id]]; }).map(function (id) {
+    var e = document.createElement("div");
+    e.className = "devir-lejant " + id; e.style.visibility = "hidden"; e.innerHTML = ic[id];
+    harita.getContainer().appendChild(e);
+    return [id + ic[id], e];
+  });
+  yeni.forEach(function (y) { _lejantBoy.boy[y[0]] = [y[1].offsetLeft, y[1].offsetWidth, y[1].offsetHeight]; _lejantBoy.n++; });
+  yeni.forEach(function (y) { y[1].remove(); });
+  var L = [], alt = 34;                   // yığın düzeni: `lejantYerlestir`
+  function ekle(a, b, c, d) { L.push([a - ORTU_PAY, b - ORTU_PAY, c + ORTU_PAY, d + ORTU_PAY]); }
+  LEJANT_YIGIN.forEach(function (id) {
+    var b = id in ic ? (ic[id] ? _lejantBoy.boy[id + ic[id]] : null) : O.kutu[id];
+    if (!b || !b[2]) return;
+    ekle(b[0], O.H - alt - b[2], b[0] + b[1], O.H - alt);
+    alt += b[2] + 8;
+  });
+  if (O.panel) ekle.apply(null, O.panel);
   return L;
 }
 function _kutuda(L, x, y) {
   return L.some(function (r) { return x > r[0] && x < r[2] && y > r[1] && y < r[3]; });
 }
-function _ortuAltinda(hedef) {
+function _ortuAltinda(hedef, O) {
   try {
     var p = harita.project([hedef.lon, hedef.lat]);
-    return _kutuda(_ortuKutulari(), p.x, p.y);
+    return _kutuda(_ortuKutulari(O, harita.getBounds()), p.x, p.y);
   } catch (e) { return false; }
 }
-// Nokta örtülüyse onu açığa çıkaran EN KISA kayma; açık yer yoksa ofset olduğu gibi kalır.
-function _ortudenKacir(hedef, zoom, ofset, kap) {
+// Nokta örtülüyse onu açığa çıkaran EN KISA kayma. Kayma çerçeveyi, çerçeve de lejantı değiştirir: yeni
+// yer kendi çerçevesinde yeniden sınanır. `acik:false` = kaçacak yer yok, ofset olduğu gibi kalır.
+function _ortudenKacir(hedef, zoom, ofset, O) {
   try {
-    var W = kap.width, H = kap.height, yx = W / 2, yy = H / 2;
+    var W = O.W, H = O.H, x = W / 2 + ofset[0], y = H / 2 + ofset[1], qx = x, qy = y, hepsi = [];
     // Varış çerçevesi haritanın kendi dönüşümünün kopyasından: küre görünümünde alan Merkatör
     // hesabından geniştir (ölçüldü, Tiflis 1921: batı kenarı 35,2 yerine 37,2 çıkıyordu).
     var tr = harita.transform.clone();
     tr.setZoom(zoom);
-    tr.setCenter(maplibregl.LngLat.convert(_ofsetiMerkezeKat(hedef.lon, hedef.lat, zoom, ofset)));
-    var L = _ortuKutulari(tr.getBounds());
-    var x = yx + ofset[0], y = yy + ofset[1], en = null;
-    if (!_kutuda(L, x, y)) return ofset;
-    L.forEach(function (r) {
-      [[r[0], y], [r[2], y], [x, r[1]], [x, r[3]]].forEach(function (q) {
-        var d = Math.abs(q[0] - x) + Math.abs(q[1] - y);
-        if (q[0] < W * 0.06 || q[0] > W * 0.94 || q[1] < H * 0.06 || q[1] > H * 0.94 ||
-            _kutuda(L, q[0], q[1]) || (en && en.d <= d)) return;
-        en = { d: d, o: [q[0] - yx, q[1] - yy] };
+    for (var n = 0; n < 4; n++) {
+      var o = n ? [qx - W / 2, qy - H / 2] : ofset;
+      tr.setCenter(maplibregl.LngLat.convert(_ofsetiMerkezeKat(hedef.lon, hedef.lat, zoom, o)));
+      var L = _ortuKutulari(O, tr.getBounds()), en = null;
+      if (!_kutuda(L, qx, qy)) return { ofset: o, acik: true };
+      hepsi = hepsi.concat(L);
+      hepsi.forEach(function (r) {
+        [[r[0], y], [r[2], y], [x, r[1]], [x, r[3]]].forEach(function (q) {
+          var d = Math.abs(q[0] - x) + Math.abs(q[1] - y);
+          if (q[0] < W * 0.06 || q[0] > W * 0.94 || q[1] < H * 0.06 || q[1] > H * 0.94 ||
+              _kutuda(hepsi, q[0], q[1]) || (en && en.d <= d)) return;
+          en = { d: d, x: q[0], y: q[1] };
+        });
       });
-    });
-    return en ? en.o : ofset;
-  } catch (e) { console.error("[kamera-lejant]", e); return ofset; }
+      if (!en) break;
+      qx = en.x; qy = en.y;
+    }
+  } catch (e) { console.error("[kamera-lejant]", e); }
+  return { ofset: ofset, acik: false };
 }
 
 // 🔴 OFSETİ MERKEZE KATAN DÖNÜŞÜM — uçuş salınımının çaresi.
