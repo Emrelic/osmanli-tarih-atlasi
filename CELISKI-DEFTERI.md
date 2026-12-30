@@ -2732,3 +2732,15 @@ TDV «lahsa»: 8 Temmuz 1913 · TDV «suudi-arabistan»: 4 Mayıs · A Handbook 
 ## Ç-MULEYDA-1891 — Müleydâ savaşı (30 Aralık 2026, GEZI-OSMANLI8-3112)
 
 Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Atlas Ocak 1891 (21'ine konuldu, ay düzeyi), AÇIK.
+
+## Ç-BUKRES-1854 — Bükreş'in Ruslarca boşaltılması (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Bogdanoviç II: Ruslar 20 Temmuz Jülyen (1 Ağustos 1854) günü ayrıldı, Ömer Paşa 22 Ağustos'ta girdi · Birbudak (Belleten): Osmanlı birlikleri 6 Ağustos'ta şehri denetim altına aldı · The Annual Register 1854: Türkler 26 Temmuz'da girdi. KARAR: Rus çıkışı 1 Ağustos (Rus resmî tarihi, Birbudak'la uyumlu).
+
+## Ç-AVUSTURYA-1857 — Avusturya'nın Memleketeyn'den çekilmesi (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Birbudak (Belleten; arşiv telgrafı): 23 Mart 1857 · Revista de istorie LVC («Austria şi Unirea Principatelor Române»): 30 Mart 1857'ye kadar · Xenopol: Mart 1857. KARAR: 23 Mart.
+
+## Ç-KEREN-1889 — Keren ve Asmara'nın İtalyan işgali (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Treccani: Keren 2 Haziran 1889 (Baldissera), Asmara 3 Ağustos 1889 (Asmara) · Wylde, Modern Abyssinia (1901): ikisi de Aralık 1889. KARAR: Treccani günleri. Asmara'nın harita dilimi antlaşmanın imza gününde (2 Mayıs 1889) kaldı.

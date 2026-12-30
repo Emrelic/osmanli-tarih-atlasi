@@ -3916,3 +3916,16 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI8-3112-7: Bagirmi 1897 ve Uganda 1899 himaye etiketi (şüpheli, kapsam dışı komşu) ele alınmadı.
 - [ ] B-GEZI-OSMANLI8-3112-8: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI8-3112.txt.
 - [ ] B-GEZI-OSMANLI8-3112-9: «Saroz kuzey kıyısı» (40,65 K, 26,70 D) 1912-13’te işgalsiz Osmanlı. Sınandı: Öztaş - Koçan (2023, s. 280-282) Bolayır Kolordusu’nun 13 Temmuz 1913’te ikinci ateşkes hattından çıktığını, 14 Temmuz hedefinin Evreşe-Turhan olduğunu yazar; nokta Bolayır’ın kuzeyindedir ve büyük olasılıkla hattın Bulgar tarafındadır. Hattın tam yeri okunmadı. Öneri: isg: Bulgaristan, Kasım 1912 - 14.07.1913 (beyanlı).
+
+## B-GEZI-OSMANLI9-3112 — Osmanlı 1850-1913, üçüncü kısım (dal gezi-osmanli9-3112, 30.12.2026)
+
+- [ ] B-GEZI-OSMANLI9-3112-1: Eflak-Boğdan işgalleri: Avusturya'nın Bükreş ve Yaş'a giriş günü, 1851 çekilmesinin son günü ve Bükreş/Yaş dışındaki yerlerin günleri okunmadı; beyanlı yazıldı. Kalafat'a 1853-54 Rus dilimi yazılmadı (şehir Osmanlı elindeydi). 1853 sonu-1854 Osmanlı köprübaşları (Oltenitsa, Kalafat) örtü olarak gösterilmiyor.
+- [ ] B-GEZI-OSMANLI9-3112-2: Somaliland: kabile antlaşmalarının yerlere dağılımı yaklaşık (Burao, Odveyne, Erigavo, Mayd, Ceel Afveyn, Hîs, Borama, Lâs Hore). Lasanod, Buhodle, Taleh 5 Mayıs 1894 nüfuz sınırına bağlandı; fiilî idare günü yok.
+- [ ] B-GEZI-OSMANLI9-3112-3: Herat (m-600020): madde 1 Ekim 1856 (ay), metin Ekim sonu diyor. Kaynak Iranica'ya istek yasağı var, başka akademik kaynak aranmadı.
+- [ ] B-GEZI-OSMANLI9-3112-4: Cenne (m-015722) yalnız 1861; Segu'nun düşüşünden (10 Mart 1861) önce duruyor. Gün taşıyan kaynak aranmadı.
+- [ ] B-GEZI-OSMANLI9-3112-5: Mopti 1862'de "Fransa İmparatorluğu" etiketi: veri artık 1862-1893 tekrur; koşudan sonra yeniden bakılacak.
+- [ ] B-GEZI-OSMANLI9-3112-6: Şıpka (m-016128): yer_kon doğru, geçitte yerleşim noktası yok; kameranın geniş kalması uygulama tarafında, dokunulmadı.
+- [ ] B-GEZI-OSMANLI9-3112-7: Gweru (m-016469): 1894 kuruluşu Britannica'dan, teyitsiz. Hensman, A History of Rhodesia (1900) yalnız 1896'daki varlığını gösteriyor. "Güney Rodezya" adının 1894 için erken olduğu da çözülmedi.
+- [ ] B-GEZI-OSMANLI9-3112-8: Semerkant (m-015908): kamera sabitlendi; savaş simgesinin Buhara ve Türkistan (Yesi) üstüne düşmesi uygulamanın ad eşlemesi, dokunulmadı.
+- [ ] B-GEZI-OSMANLI9-3112-9: Garua'nın Alman işgal günü için kaynak okunmadı (2 Eylül 1901 duruyor); Yola'nın günü oradan alındı.
+- [ ] B-GEZI-OSMANLI9-3112-10: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI9-3112.txt.

@@ -113,10 +113,10 @@ window.OLAYLAR_2S_0918 = [
   ic_not_t:"gün 14 Ekim 2026 Emre kararıyla IRD Modat notuna göre düzeltildi (eski: 1911-04-12, dayanaksız — eski kaynak 'GÜN KABA' diyordu); bağlı yerleşim kırılmaları (darul-kuti→fransa-cumhuriyet: Birao, Uanda-Calle, Ndele) birlikte kaydırıldı. Cordell 1985 okunamadı" },
 
 // ── 10. ERİTRE'NİN İTALYANLARA DÜŞÜŞÜ ─────────────────────────────────
-{ kimlik:"m-016389","toprak":true,  bolge:2, t:"1889-01-01", b:"İtalya, Asmara ve Keren dahil Eritre yaylasını ilhak etti", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Asmara",
+{ kimlik:"m-016389","toprak":true,  bolge:2, t:"1889-06-02", gun:"2 Haziran 1889", b:"İtalya Keren'i aldı, ardından Asmara'yı işgal etti", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Kerene", odak_yer:["Kerene","Asmara"],
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
-  d:"Habeşistan İmparatoru II. Yohannes'in 1889'da ölümüyle doğan güç boşluğundan yararlanan İtalya, Uccialli (Wuchale) Antlaşması'nın (2 Mayıs 1889) ardından Asmara ve Keren dahil Eritre yaylasını fiilen ilhak etti; 1 Ocak 1890'da resmen 'Eritre' adıyla koloni ilan edildi. Bu olayla Kerene İtalya idaresine geçti.",
-  kaynak:"Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): https://islamansiklopedisi.org.tr/eritre · önceki kaynak yasak listede, değiştirildi: standart akademik/ansiklopedik (Treaty of Wuchale 2 Mayıs 1889, Eritrea colony proclaimed 1 Ocak 1890 — Britannica 'Eritrea/History') — TDV kapsam dışı, GÜN KABA (veri 1889-01-01 taşıyor, gerçek ilhak" },
+  d:"Habeşistan İmparatoru IV. Yohannes'in 1889'da ölümüyle doğan güç boşluğundan yararlanan İtalya, Uccialli Antlaşması'nın (2 Mayıs 1889) ardından yaylaya ilerledi. General Baldissera'nın kuvveti 2 Haziran 1889'da Keren'i, 3 Ağustos'ta Asmara'yı aldı. Bölge 1 Ocak 1890'da Eritre adıyla koloni ilan edildi.",
+  kaynak:"Treccani, Dizionario Biografico, «Baldissera, Antonio» (okundu): Cheren 2 Haziran 1889'da alındı · Treccani, Enciclopedia Italiana, «Asmara» (okundu): Baldissera Asmara'yı 3 Ağustos 1889'da işgal etti · gezi-osmanli9-3112 · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): https://islamansiklopedisi.org.tr/eritre · önceki kaynak yasak listede, değiştirildi: standart akademik/ansiklopedik (Treaty of Wuchale 2 Mayıs 1889, Eritrea colony proclaimed 1 Ocak 1890 — Britannica 'Eritrea/History') — TDV kapsam dışı, GÜN KABA (veri 1889-01-01 taşıyor, gerçek ilhak" },
 
 // ── 11. HISNIKEYFÂ EYYÛBÎLERİ'NİN AKKOYUNLULARA DÜŞÜŞÜ ────────────────
 { taraflar: ["akkoyunlu", "eyyubi-hisnikeyfa"], kimlik:"m-009841","toprak":true,  bolge:4, t:"1462-01-01", b:"Akkoyunlu Uzun Hasan, Hısnıkeyfâ Eyyûbî kolunu ortadan kaldırdı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Hasankeyf",
