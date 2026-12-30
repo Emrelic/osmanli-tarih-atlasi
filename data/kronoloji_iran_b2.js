@@ -133,7 +133,7 @@ window.KRONOLOJI_IRAN_B2 = [
   ic_not:"Gün TDV'den: 15 Zilhicce 703 / 19 Temmuz 1304. Atlasta 1304-05-21 'Olcaytu tahta çıktı ve Şiîliği kabul etti' kaydı VAR; o gün TDV ile uyuşmuyor (tahta oturuş 19 Temmuz 1304; Şiî mezhebini benimseyiş TDV'de 709/1309-10). Çelişki denetçiye bildirilir; bu madde TDV gününü yazar. KAMERA ODAĞI (KASA 09.12): atlasta 'Ûcân' noktası yok; odak en yakın kayıtlı yer 'Tebriz'e verildi — BEYANLI YAKLAŞIKLIK." },
 { taraflar: ["ilhanli"], kimlik:"m-038524","toprak":false,  t:"1305-01-01", b:"Sultâniye'nin başkent olarak inşasına başlandı", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","mimari","konu-idari"], yer_id:"Sultâniye",
-  d:"Olcaytu, İlhanlı başkentini Sultâniye'ye taşımak üzere şehrin inşasını başlattı; çalışmalar 1313'e kadar sürdü. Sultâniye'deki Olcaytu Türbesi İlhanlı mimarisinin başlıca anıtı sayılır.",
+  d:"Olcaytu, İlhanlı başkentini Sultâniye'ye taşımak üzere şehrin inşasını başlattı; çalışmalar 1313'e kadar sürdü. Sultâniye'deki Olcaytu Türbesi İlhanlı mimarisinin başlıca anıtı sayılır. Devlet merkezi sonradan buraya taşındı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Olcaytu Han» md., https://islamansiklopedisi.org.tr/olcaytu-han — Sultâniye'nin inşası «(1305-1313)»; TDV «İlhanlılar» md. — «Olcaytu's tomb at Sultaniye»",
   ic_not:"yalnız yıl teyitli (inşa aralığı 1305-1313); başlangıç yılı YYYY-01-01. Atlasta 1313-01-01 'Olcaytu Türbesi yapıldı' kaydı ayrıdır." },
 { taraflar: ["ilhanli"], kimlik:"m-038525","toprak":true,  t:"1307-01-01", b:"Olcaytu Gîlân'ı zaptetti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
@@ -153,7 +153,7 @@ window.KRONOLOJI_IRAN_B2 = [
   ic_not:"Gün TDV'den: 17 Cemâziyelevvel 718 / 17 Temmuz 1318. Cenazenin Tebriz'de dolaştırılması bir TDV arama özetinden; Reşîdüddin md. sayfa metninde bu cümle okunmadı, yalnız özet aktarıldı — doğrulanmadı." },
 { taraflar: ["ilhanli"], kimlik:"m-038535","toprak":false,  t:"1327-01-01", b:"Emîr Çûbân, Ebû Saîd'in emriyle öldürüldü", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","olum","konu-kisiler","konu-siyasi"], yer_id:"Herat",
-  d:"Ebû Saîd'in güçlü emîri Çûbân, Herat emîri Gıyâseddin'e sığındıktan sonra Ebû Saîd'in emriyle idam edildi. Çûbân'ın ölümüyle genç İlhan, emîrlerin vesayetinden kurtuldu; ancak Çûbânîler hânedanı daha sonra İlhanlı sonrası siyasette yeniden belirdi.",
+  d:"Ebû Saîd'in güçlü emîri Çûbân, Herat emîri Gıyâseddin'e sığındıktan sonra Ebû Saîd'in emriyle idam edildi. Çûbân'ın ölümüyle genç İlhan, emîrlerin vesayetinden kurtuldu; ancak Çûbânîler hânedanı daha sonra İlhanlı sonrası siyasette yeniden belirdi. Oğlu Calav Han da aynı tasfiyede Herat’ta öldürüldü.",
   kaynak:"TDV İslâm Ansiklopedisi, «Ebû Said Bahadır Han» md., https://islamansiklopedisi.org.tr/ebu-said-bahadir-han — Çûbân «1327'de Ebû Said'in emriyle idam edildi» (Herat emîri Gıyâseddin'e sığınmasının ardından)",
   ic_not:"yalnız yıl teyitli (1327); gün yok → YYYY-01-01. TDV 'Emîr Çoban' yazımını kullanır. 'Vesayetten kurtuldu' ve 'Çûbânîler yeniden belirdi' cümleleri TDV'den doğrudan okunmadı; ilki atlasın mevcut Çûbânî künyesi bağlamı, ikincisi künye f'si (1335) ile uyumlu çıkarım. Çûbân'ın idam gününe atlasta rastlanmadı." },
 ];

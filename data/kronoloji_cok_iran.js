@@ -24,11 +24,5 @@ window.KRONOLOJI_COK_IRAN = [
   ic_not_d:"Aynı olay çekirdekte Osmanlı kronolojisi için olaylar_ek5.js 1386-01-01'de duruyor; Celâyirli künyesinin kendi kronolojisinde (kronoloji_iran_ardillari.js) 1386 Azerbaycan kaybı YOKTU. SENKRON-DEFTER grup #10: 30 yerleşim celayirli→timurlu 1386-01-01.",
   kaynak:"TDV `timur` (\"788'de (1386) buraya yürüdü. 'Üç yıllık sefer' diye anılan (1386-1388) bu harekât sırasında … Azerbaycan'a giderek Karabağ'a ulaştı\") · TDV `celayirliler` (Timur'un Kuzey İran ile Ermenistan'ı ele geçirmesinin Ahmed Celâyir'i Memlüklere sığınmaya mecbur ettiği)" },
 
-{ kimlik:"m-011822","toprak":true,  t:"1592-01-01", b:"Şah Abbas Gîlân'ı ilhak etti — Kârkiyâ hânedanı sona erdi", ic_not_ham_gun:"H. 1000 / 1592 — yıl hassasiyeti · TDV `gilan` ve `lahican` gün/ay vermiyor", gun:"H. 1000 / 1592 (yalnız yıl biliniyor)",
-  devlet:"safevi", devletler:["safevi","gilan-kiya"], tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","merkezilesme","konu-siyasi","konu-askeri"], yer_id:"Lâhîcan",
-  d:"XVI. yüzyıl başından beri Safevîlere tâbi olan Lâhîcan merkezli Kârkiyâ seyyidlerinin son emîri Ahmed Han, Osmanlı-Safevî savaşı sırasında Lâhîcan'ın Osmanlılara verilmesi yönünde faaliyet gösterince Şah I. Abbas'ın tepkisini çekti. 1590 barışından sonra saraya çağrıldığı hâlde gitmeyen Ahmed Han'a karşı Şah Abbas ordusuyla Gîlân'a girip bölgenin tamamını doğrudan Safevî idaresine aldı. Bu ilhak, Abbas'ın mahallî emirlikleri tasfiye ederek merkezî otoriteyi güçlendirme siyasetinin ilk halkalarındandır.",
-  ic_not_d:"SENKRON-DEFTER grup #40: Bender Enzeli ve Lâhîcan gilan-kiya→safevi 1592-01-01. Mevcut İran/Safevî kronolojilerinde 1592 Gîlân ilhakı YOKTU (kronoloji_iran.js yalnız ipek tekelinde Gîlân'ı anıyor).",
-  kaynak:"TDV `gilan` (\"Safevî Hükümdarı I. Şah Abbas 1592'de bölgeyi hâkimiyeti altına aldı\") · TDV `lahican` (seyyidlerin \"1000 (1592) yılına kadar\" yönetimi ve Ahmed Han'ın tutumu) · TDV `abbas-i` (Gîlân, Mâzenderan … mahallî emirliklere son verdiği)" }
 
 ];
