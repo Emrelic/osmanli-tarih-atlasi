@@ -16027,7 +16027,7 @@ window.DEVLETLER = [
     { kimlik:"m-030057", odak_yer:["Beyrut"], t:"1949-03-23", tur:"antlasma", b:"Lübnan-İsrail ateşkes anlaşması imzalandı.", kaynak:"BM Ateşkes Anlaşması metni, 23 Mart 1949 (un.org)" },
     { kimlik:"m-030376", odak_yer:["Beyrut"], t:"1958-07-15", tur:"isgal", b:"ABD deniz piyadeleri Beyrut'a çıktı.", kaynak:"Encyclopaedia Britannica 'Lebanon'" },
     { kimlik:"m-030964", odak_yer:["Beyrut"], t:"1975-04-13", tur:"ic-savas", b:"Lübnan İç Savaşı başladı.", kaynak:"Encyclopaedia Britannica 'Lebanese Civil War'" },
-    { kimlik:"m-031271", odak_yer:["Beyrut"], t:"1982-06-06", tur:"isgal", b:"İsrail Lübnan'ı işgal etti.", kaynak:"Encyclopaedia Britannica 'Lebanon'" },
+    { kimlik:"m-031271", odak_yer:["Beyrut"], t:"1982-06-06", tur:"isgal", b:"İsrail Lübnan'ı işgal etti.", kaynak:"BM Yıllığı 1982 (un.org/unispal auto-insert-205341, okundu 30.12.2026): İsrail kuvvetleri 6 Haziran'da Lübnan'a girdi" },
     { kimlik:"m-031455", odak_yer:["Beyrut"], t:"1989-10-22", tur:"antlasma", b:"Taif Anlaşması imzalandı.", kaynak:"Taif Anlaşması metni, 22 Ekim 1989 (un.org)" },
     { kimlik:"m-032030", odak_yer:["Beyrut"], t:"2000-05-24", ic_not:"GUN 26.12.2026 EMRELIC: 25 -> 24 Mayis 2000. BM A/54/890-S/2000/512 (Israil mektubu, s.1); S/2000/718; A. R. Norton, 'Hizrallah and the Israeli Withdrawal from Southern Lebanon', Warfare in the Middle East since 1945, Routledge 2008 (yalniz ozet okundu). 25 Mayis: Barak'in Knesset konusmasi.", tur:"siyaset", b:"İsrail güney Lübnan'dan çekildi.", kaynak:"Encyclopaedia Britannica 'Lebanon'" },
     { kimlik:"m-032146", odak_yer:["Beyrut"], t:"2005-04-26", tur:"siyaset", b:"Suriye askerlerinin Lübnan'dan çekilişi tamamlandı.", kaynak:"Encyclopaedia Britannica 'Lebanon'" }
