@@ -51,7 +51,7 @@ São Paulo batısı, Paraná kuzeyi, Mato Grosso güneyi. Koşu 1228'in 1890-01-
 - Itapura (-20.65, -51.51): 26.06.1858 kararnamesiyle askerî koloni.
 - Dourados ve Iguatemi çevresi: #342'nin noktaları 1912 yerine 26.03.1872'den başlıyor (Brezilya-Paraguay sınır antlaşması, art. 1).
 
-Aynı kesitte her noktaya 75 km yarıçap verilerek sınandı: noktalar Paraguay sınırını örtüyor, `MOTOR_DOLGU_KBK` kalan **253.356 km²**'yi Brezilya'ya boyuyor. Sınırda 2.156 km²'lik bir parça kalıyor. Bayrak verilmezse yalnız noktaların çevresi dolar. Paraguay tarafına dokunulmadı; orada kalan boşluklar: Chaco 61.279 km², Misiones 22.357 ve 4.190 km².
+Aynı kesitte her noktaya 75 km yarıçap verilerek sınandı: noktalar Paraguay sınırını örtüyor, `MOTOR_DOLGU_KBK` kalan **253.356 km²**'yi Brezilya'ya boyuyor. Sınırda 2.156 km²'lik bir parça kalıyor. Bayrak verilmezse yalnız noktaların çevresi dolar. **Koşu bayrağı: `MOTOR_DOLGU_KBK=1`.** Kural 1884-01-01'den başlar (`MOTOR_DOLGU_KBK_GUN`): 1872-1884 arasında delik yalnız noktaların çevresinde dolar. Bayrağın yan etkisi tam koşuda ölçülmedi; yalnız tek tek günlerin kesitinde bakıldı. Paraguay tarafına dokunulmadı; orada kalan boşluklar: Chaco 61.279 km², Misiones 22.357 ve 4.190 km².
 
 ## Kodu yazılmamış olanlar
 

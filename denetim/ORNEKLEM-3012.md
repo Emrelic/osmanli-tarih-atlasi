@@ -108,3 +108,41 @@ Ana sürümde Akkoyunlu'ya geçiş 95 yerde 1469. Bu iki dal **12 yerde 1470'e g
 | 12 | Neubrandenburg, Mecklenburg-Strelitz 17.06.1815 - 1871 (#678) | Var | ADB, Karl II: 17 Haziran 1815 |
 
 Lucca'nın 4 Mayıs kararı da okundu: Lucca belediye arşivi envanteri Starhemberg'i 4 Mayıs 1814'ten, Enciclopedia Italiana naipliği 11 Mayıs'tan başlatıyor. Karar kaynakla uyumlu.
+
+---
+
+# Dördüncü örneklem: gezi-orta2-3012 (uç 71a7b6e35)
+
+14 kayıt, sabit tohumla rastgele: 115 işgal diliminden 10, öteki 95 kayıttan 4.
+**Sonuç: 12 var, 1 hata, 1 sınanamadı. Eşik (2 hata) aşılmadı; Göttingen düzeltilsin.**
+
+| # | Kayıt | Sonuç | Dayanak |
+|---|---|---|---|
+| 1 | Heidelberg, ABD 30.03.1945 | Var | Heidelberg Üniversitesi sergi sayfası: 30 Mart (Karfreitag) |
+| 2 | Zwickau, Sovyet 1.07.1945 | Var | Kent kroniği: «Am 1. Juli wechselt die Besatzungsmacht». Kayıttaki adres eksik; doğrusu zwickau.de/de/tourismus/portraet/stadtgeschichte/stadtchronik/20.php |
+| 3, 5, 9 | Wolgast, Schwanewede, Bad Oldesloe: bölge dilimi 5.06.1945 | Var | HdG: eyaletleri kuran işgal gücü; DHM: 5 Haziran bölgelere ayırma. Kente özgü gün okunmadığı beyanlı |
+| 4 | Köln, ABD 6.03 - 21.06.1945 | Var | Köln belediyesi: sol yaka 6 Mart. Bitiş Düsseldorf kroniğinden: Kuzey Ren eyaleti 21 Haziran'da İngiliz bölgesine geçti |
+| 6 | Aachen, İngiltere 21.06.1945 | Var | Düsseldorf kroniği (Kuzey Ren eyaleti); beyanlı |
+| 7 | Kiel, İngiltere 5.05.1945 | Var | Kiel Şehir Arşivi: ilk İngiliz birlikleri 5 Mayıs öğleden önce |
+| 8 | Mainz, Fransa 9.07.1945 | Var | regionalgeschichte.net, «Das Ende des Zweiten Weltkriegs in Mainz»: 9 Temmuz |
+| 10 | Lübeck, İngiltere 2.05.1945 | Var | ABD Ordusu resmî tarihi, 19. bölüm |
+| 11 | Bydgoszcz, Prusya 1815 | Var | Belediye tarihi: 1815 Viyana Kongresi; gün (9 Haziran) kongre senedinden, sayfada yalnız yıl |
+| 12 | Hohenstaufen, Württemberg 13.05.1534 | Var | NDB: 1534 geri alma, yalnız yıl; günün yaklaşık olduğu bir önceki dilimde beyanlı |
+| 13 | Göttingen, Vestfalya 1.01.1810 | **Hata** | Kaydın kendi kaynağı (Marburg Arşivi, Bestand 75) Göttingen'i 18 Ağustos 1807 kuruluş toprakları arasında sayıyor; 1810 Hannover'in günüdür. Başlangıç 1807-08-18 olmalı (Kassel, Magdeburg, Osnabrück öyle) |
+| 14 | Bydgoszcz, Polonya III. Cumhuriyeti 31.12.1989 | Sınanamadı | Kaynak alanı yalnız «künye» diyor |
+
+**Ek gözlem:** 21 Haziran 1945 günü Düsseldorf kroniğinden yedi kente yazılmış. Kronik yalnız Kuzey Ren eyaletini anlatıyor; Hannover, Göttingen ve Dortmund o eyalette değil, dayanak onları kapsamıyor.
+
+---
+
+# Beşinci örneklem: gezi-balkan-havva-3012 (uç ff414246b)
+
+23 yeni ya da değişen kayıttan 8'i, sabit tohumla rastgele.
+**Sonuç: 6 var, 0 hata, 2 bu oturumda okunmadı. Bu örnekleme göre dal birleştirmeye uygun.**
+
+| # | Kayıt | Sonuç | Dayanak |
+|---|---|---|---|
+| 1, 4 | Luristan, Osmanlı'ya tâbi 1589-1597 ve 1597-1603 | Okunmadı | Dayanağı TDV; bu oturumda istek yapılmadı. KASA'nın TDV örneklemi (`ORNEKLEM-BALKAN-TDV-3012.md`, satır 7) 1590 antlaşmasını ve 1603'ü doğruluyor |
+| 2 | Çetine, Sırbistan 26.11 - 1.12.1918 | Var | Treccani «Montenegro»: Podgorica Meclisi Sırbistan ile birleşmeyi ilan etti; Treccani günü 12 Kasım, fark beyanlı |
+| 3, 5, 7, 8 | İslimye, Eski Zağra, Tatarpazarcığı, Elhova: Bulgaristan'a tâbi 18.09.1885 - 5.10.1908 | Var | Treccani «Bulgaria»: Eylül 1885 birleşme, iki ferman, 5 Ekim 1908 bağımsızlık. Kaynak 1885 için yalnız ay veriyor |
+| 6 | Alacahisar, Sırbistan 1833 | Var | Treccani «Serbia»: 1833'te Kruševac bölgesi; yalnız yıl olduğu beyanlı |
