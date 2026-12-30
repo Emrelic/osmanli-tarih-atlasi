@@ -1979,3 +1979,7 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - 1573: aynı SBF makalesi s. 22: 10 Ekim · Naki s. 129: 11 Ekim. Atlas 10 Ekim (TDV) kaldı; eşitlikte TDV.
 - 1574: SBF s. 35: 12 Eylül (25 Cemaziyelevvel 982) · Naki s. 129: 13 Eylül. Atlas 12 Eylül kaldı; eşitlikte TDV.
 - Fizan'ın Osmanlı'ya geçişi: atlas 1577 (TDV fizan/libya alıntıları) · S. Flynn, Bilkent yüksek lisans tezi (2015) s. 87: '1551 ile 1574 arasında bir zaman' (tahrir/vergi ve sancak beyi 1574'te var); Barkindo, UNESCO GHA V bl. 17: Bornu elçiliği yaklaşık 1574, cevap 5 Mayıs 1577. 1577 büyük olasılıkla geç uçtur; kesin yıl yok, veri değişmedi. AÇIK.
+
+## Ç-HALEP-1918 (30 Aralık 2026, gezi-arap4)
+- Halep: TDV halep 27 Ekim 1918 · Allenby raporu 31.10.1918 (London Gazette 31087, s. 15190, okundu): Arap müfrezesi 25-26 Ekim gecesi, süvari 26 Ekim sabahı · Demirel s. 73: 23 Ekim. m-029008 23 Ekim → 27 Ekim (TDV; karşı iki bağımsız kaynak aynı günü vermiyor). AÇIK.
+- Humus ve Hama: atlas 1 Ekim → 15 ve 20 Ekim 1918 (aynı rapor). TDV bu iki şehir için gün vermiyor. KAPALI.
