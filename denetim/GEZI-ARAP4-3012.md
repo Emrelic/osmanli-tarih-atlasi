@@ -36,3 +36,8 @@ Araç: arac/gezi_goruntu.mjs (odak kurulamayan devlette her maddede bütün list
 - DÜZELTİLDİ: Murzuk, Sebha, Ubârî, Tırgan, Zevîle 1550-01-01..1577-01-01 kanem-bornu yerine fezzan (el-Katrûn ile aynı); madde m-943177. 1550 yılı künye konvansiyonu, akademik metinde okunmadı; yerleşim adıyla tanık yok (beyanlı).
 - BEYAN: Sokna, Vaddân, Zilla (Cufre) ve beş Fizan yerinde XIV. yy sonrası Kanem boyası dayanaksız; Martin, JAH 10 (1969) yalnız yayıncı özeti okundu.
 - MOTOR LİSTESİ: XIV.-XVI. yy Fizan bağımsız devletlerinin künyesi yok.
+
+## hafsi 27/27
+- DÜZELTİLDİ: Mehdiye 1550 (15 Eylül en geç sınır) - 1554 ispanya, 1554'ten Osmanlı (Baskins 2017, okundu); m-011178 güne çekildi, yeni m-943178. Sonuç ilk tam koşuda görünür (1228 sonrası).
+- DOĞRULANAMADI (haritada hafsi kalıyor): 1329 Tunus'un Abdülvâdî işgali; 1357 Merînî hâkimiyeti; 1550 Cerbe işgali; 1551 Sûs/Manastır/Kayrevan'ın Trablusgarp'a bağlanması (m-011191).
+- 1534-1574 Kartaca/Tunus düzeltmesi canlıda henüz yok.
