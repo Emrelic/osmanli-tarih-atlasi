@@ -2820,3 +2820,9 @@ Bogdanoviç II (1876): 18 Mart Jülyen (30 Mart 1854), Uşakov'un öncüsü · K
 ## Ç-GEZI-OSMANLI10-3112-1 — Soçi’deki Rus kalesinin boşaltılması, 1854 (30 Aralık 2026)
 
 Очерки истории Большого Сочи, c. 1 (ed. V. E. Şçetnev, Soçi Devlet Turizm Üniversitesi, 2006; sochirvio.ru PDF, okundu 30.12.2026), PDF s. 114: Mart 1854 (Jülyen), Navaginsk adıyla · Сб. «История русской армии» (militera.lib.ru/h/sb_istoria_russkoy_armii/85.html, okundu 30.12.2026) ve ESBE «Черноморская береговая линия»: kıyı hattının tamamı Nisan 1854 sonunda. Seçilen: Mart 1854, ay düzeyi (yeri adıyla anan kaynak). AÇIK.
+
+## Ç-ORSOVA-1420 — Orşova'nın 1420'de alınışı (30 Aralık 2026, DUZELT-MORA-3112)
+TDV yergogu (m-009344'teki aktarım; bu turda açılmadı): Yergöğü ve Turnu ile birlikte 1420'de Orşova da ilhak edildi · Pesty, A szörényi bánság II-III (1878, okundu): 25 Temmuz 1420'de kale Losonczy Zsigmond'un kumandasında; 1427'de Zsigmond'un ordugâhı yanında; 1439'da kral Albert'in kaleleri arasında · Iorga, GOR I (1908, okundu): Zsigmond 16 Ağustos 1425'te Orsova'da · Fessler II (okundu): 1457'de Hunyadi ailesinin elindeki krallık kaleleri arasında. KARAR: harita 1524'e kadar Macaristan; Orşova 1420 maddesinden çıkarıldı. Kısa süreli bir 1420 işgali dışlanamaz, okunmadı.
+
+## Ç-GORDUS-1395 — Korint'in Theodoros'a geçişi (30 Aralık 2026, DUZELT-MORA-3112)
+TDV gordus: 1395 (yıl) · Nanetti, s. 99 n. 4 (m-032544'teki alıntı): Ağustos 1395 ile Mart 1396 arası · Miller 1908 s. 353: kuşatmadan kısa süre sonra. KARAR: kesişimin ilk günü 1 Ağustos 1395 (ay, beyanlı); Sikyon onu izler.

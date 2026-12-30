@@ -4025,3 +4025,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI10-3112-8: Kapsama eksikleri: Sayan-Altay’daki Kapsama 348 noktaları 1886’da başlıyor (veri setinin ilk yılı), öncesi boş (m-016192); Viktorya’nın doğu dağları 1851’den (m-015705); 72. enlemin kuzeyindeki Kanada adaları 1.9.1880’den (m-016210; Sverdrup adaları ayrı bakılmalı). Kaynaklı nokta gerekiyor.
 - [x] B-GEZI-OSMANLI10-3112-9: Tacûra 21 Eylül 1884’ten Fransa (Hertslet no. 184, metni okundu 30.12.2026; m-964007, birlesik11).
 - [ ] B-GEZI-OSMANLI10-3112-10: Afar reisliklerinin künyesi yok (Tacûra sultanlığı; ~1700’den sonra ayrı Raheyta sultanlığı: Soulé dn. 6, Hertslet no. 109). Obok 1577-1862 ve Tacûra 1577-1884 bu yüzden boşluktur. ~1700 sonrası Obok’un Tacûra’ya mı Raheyta’ya mı bağlı olduğu okunmadı.
+
+## DUZELT-MORA-3112 (30 Aralık 2026)
+- [ ] B-DUZELT-MORA-3112-1: Vostitsa'nın Franklardan Mora Despotluğu'na geçtiği yıl okunmadı (1391-1430 arası; 1430 üst sınır yazıldı). Bon (La Morée franque), Topping (HC III), Zakythinos (Le Despotat I) ve Setton okunmadı: açık ve yasal tam metin denenmedi.
+- [ ] B-DUZELT-MORA-3112-2: Kalavrita'nın 1400-1404'te şövalyelerce fiilen tutulup tutulmadığı okunmadı; 1459-1460'ta Thomas'ın adamlarının geri alışı (Miller s. 445, 450) haritada yok, gün okunmadı.
+- [ ] B-DUZELT-MORA-3112-3: Vostitsa 1463-1470 dolayında Venedik'teydi (Miller s. 465, 479); harita Osmanlı gösterir. Giriş-çıkış günü okunmadı.
+- [ ] B-DUZELT-MORA-3112-4: Glarentza (Killini) ve Muhli (Mouchli) noktaları yok; m-032557 ve m-032573 haritada görünmez.
+- [ ] B-DUZELT-MORA-3112-5: Argos verisi doğru (1388 despotluk, 1394 Venedik); 29 Aralık 14:03'te yazıldığı için Koşu 1228'e yetişmedi, sonraki tam koşuda bakılmalı.
+- [ ] B-DUZELT-MORA-3112-6: Yergöğü'nün 853 H (1449) günü haritada 1450-01-01 (G4-A6A-Y7 kararı); CLAUDE.md hicrî kuralı 1449-02-24 verir. İki dilim ve iki madde birlikte taşınmalı; önceki karar bozulmadı.
+- [ ] B-DUZELT-MORA-3112-7: 1458-1460'ta Patras, Vostitsa ve Kalavrita Osmanlı, bölge merkezi Mora (Tripoliçe) hâlâ despotluktur; bölge (kd:) sınırı ülke sınırını aşıyor olabilir, ölçülmedi.

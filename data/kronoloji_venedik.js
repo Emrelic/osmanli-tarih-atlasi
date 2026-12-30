@@ -266,10 +266,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Venedik donanması Mora açıklarında Osmanlı donanmasına yenildi; cumhuriyetin açık denizde bir Osmanlı filosuna kaybettiği ilk büyük muharebedir. Denizdeki dokunulmazlık efsanesi burada sona erdi.",
   kaynak:"TDV `venedik`: 1499-1502 savaş dönemi", ic_not_kaynak:"depo `data/savaslar.js` (1499-08-12)" },
 
-{ kimlik:"m-010355","toprak":true,  t:"1500-08-10", b:"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Mora'nın güneyindeki iki liman düştü. Venedikliler bu iki kaleye \"cumhuriyetin iki gözü\" derdi, çünkü Doğu'ya giden bütün gemiler oradan su alırdı; kayıpları Levant seferlerinin güvenliğini kalıcı olarak zayıflattı.",
-  kaynak:"TDV `modon` ve `koron` slugları CANLI (gövdeleri OKUNMADI) · Dikkat: GÜN DOĞRULANMADI" },
+{"kimlik":"m-010355","toprak":true,"t":"1500-08-10","b":"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"","tur":"toprak-kayip","onem":4,"dunya":2,"kapsam":"dis","yer_id":"Modon","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"Mora'nın güneyindeki iki liman beş gün arayla düştü: Modon 10 Ağustos'ta, Koron 15 Ağustos'ta. Venedikliler bu iki kaleye \"cumhuriyetin iki gözü\" derdi, çünkü Doğu'ya giden bütün gemiler oradan su alırdı; kayıpları Levant seferlerinin güvenliğini kalıcı olarak zayıflattı.","kaynak":"TDV `modon` ve `koron` slugları CANLI (gövdeleri OKUNMADI) · Dikkat: GÜN DOĞRULANMADI","gun":"Modon 10 Ağustos, Koron 15 Ağustos 1500","odak_yer":["Modon"],"ic_not":"Koron'un kendi günü m-038654'tedir (15 Ağustos); harita iki şehri kendi gününde değiştirir. Modon için 9 Ağustos diyen kaynaklar: Ç-LAB-1216-71; W. Miller, The Latins in the Levant (1908; archive.org cu31924028238297, okundu), s. 496 da 9 Ağustos Pazar der · duzelt-mora-3112"},
 
 { kimlik:"m-010387","toprak":true,  t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
