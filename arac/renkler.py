@@ -589,7 +589,7 @@ BOYALAR = {
     "karintiya-dukaligi": ("Karintiya Dükalığı", "#3e8b32"),
     "kilva-sultanligi": ("Kilve (Kilwa Kisiwani) Sultanlığı", "#9b749b"),
     "trablus-benihazrun": ("Benî Hazrun (Trablus) Emirliği", "#03c78a"),
-    "cenova": ("Cenova Cumhuriyeti", "#43a3f8"),
+    "cenova": ("Cenova Cumhuriyeti", "#633c0c"),
     "granada-ziriler": ("Zîrîler (Gırnata Taifası)", "#6c1e06"),
     "sevilla-abbadiler": ("Abbâdîler (Sevilla Taifası)", "#b85f79"),
     "utrecht-piskoposlugu": ("Utrecht Prens-Piskoposluğu (Nedersticht)", "#de72fc"),
@@ -784,7 +784,7 @@ BOYALAR = {
     "lombardiya-venedik": ("Lombardiya-Venedik Krallığı", "#f14a71"),
     "mecklenburg-schwerin": ("Mecklenburg-Schwerin (Büyük Dükalık)", "#fe953f"),
     "mecklenburg-strelitz": ("Mecklenburg-Strelitz (Büyük Dükalık)", "#246c8c"),
-    "saksonya-weimar": ("Saxe-Weimar-Eisenach (Büyük Dükalık)", "#80ec48"),
+    "saksonya-weimar": ("Saxe-Weimar-Eisenach (Büyük Dükalık)", "#664ed8"),
     "frankfurt-serbest-sehri": ("Frankfurt Serbest Şehri", "#5424d8"),
     "birlesik-iyon-adalari": ("Birleşik Iyon Adaları Devleti", "#067218"),
     "gambiya-kolonisi": ("İngiliz Gambiyası", "#e89cc0"),
@@ -3106,10 +3106,26 @@ BOYALAR = {
     # post-it #601: Hacı Şadgeldi ve oğlu Ahmed
     "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#d87836"),
     # KUNYE-3012 — renk_olc --oner (ikisi birlikte): en yakın engel ΔE 12,0 · 12,3
-    "kubadogullari": ("Kubadoğulları (Samsun)", "#66300c"),
+    "kubadogullari": ("Kubadoğulları (Samsun)", "#069006"),
     # MOTOR PENCERESİ 30.12.2026 — renk_olc --oner (üçü birlikte): en yakın engel ΔE 15,5 · 12,2 · 12,1
     "hessen-kassel": ("Hessen-Kassel (Landgraflık → Elektörlük)", "#e4a8d8"),   # KUNYE-ONERI-GEZID-3012
     "hessen-darmstadt": ("Hessen-Darmstadt (Landgraflık → Büyük Dükalık)", "#0c5418"),   # KUNYE-ONERI-GEZID-3012
+    "tesalya-hakimligi": ("Tesalya Hâkimliği (Tırhala)", "#181ede"),   # MOTOR LISTESI 31.12.2026
+    "sibirya-gecici-hukumeti": ("Geçici Sibirya Hükûmeti ve Direktuvar (Omsk)", "#5a24d8"),   # MOTOR LISTESI 31.12.2026
+    "darvaz-sahligi": ("Darvaz Şahlığı", "#24d878"),   # MOTOR LISTESI 31.12.2026
+    "karategin-beyligi": ("Karategin Beyliği", "#24d8ae"),   # MOTOR LISTESI 31.12.2026
+    "katagan-mirligi": ("Katagan (Kunduz) Mirliği", "#24c6d2"),   # MOTOR LISTESI 31.12.2026
+    "bedahsan-mirligi": ("Bedahşan Mirliği (Yârî hanedanı)", "#c024d2"),   # MOTOR LISTESI 31.12.2026
+    "taskent-beyligi": ("Taşkent Beyliği (Yunus Hoca)", "#24d2ba"),   # MOTOR LISTESI 31.12.2026
+    "avar-hanligi": ("Avar Hanlığı (Hunzah)", "#d26024"),   # MOTOR LISTESI 31.12.2026
+    "bulala": ("Bulala Hâkimiyeti (Kânim)", "#8ad82a"),   # MOTOR LISTESI 31.12.2026
+    "allada-kralligi": ("Allada (Ardra) Krallığı", "#78d22a"),   # MOTOR LISTESI 31.12.2026
+    "whydah-kralligi": ("Whydah (Ouidah) Krallığı", "#1e4ea8"),   # MOTOR LISTESI 31.12.2026
+    "etrurya-kralligi": ("Etrurya Krallığı", "#2ad29c"),   # MOTOR LISTESI 31.12.2026
+    "ambrosian-cumhuriyeti": ("Ambrosian Cumhuriyeti (Milano)", "#f0180c"),   # MOTOR LISTESI 31.12.2026
+    "karenni": ("Karenni Beylikleri", "#24d884"),   # MOTOR LISTESI 31.12.2026
+    "tokat-emirligi": ("Tokat Emirliği (Şeyh Necib)", "#e41e3c"),   # MOTOR LISTESI 31.12.2026
+    "mezrui-mombasa": ("Mombasa Mezrûî Beyliği", "#24de66"),   # MOTOR LISTESI 31.12.2026
     "sealibe": ("Seâlibe (Thaâliba) Şeyhliği", "#543c0c"),   # MOTOR LISTESI 30.12.2026
     "zevave": ("Zevâve (Büyük Kabiliye) birlikleri", "#6030d8"),   # KUNYE-ONERI-GEZID-3012
     "mzab-konfederasyonu": ("Mîzâb (M'zab) Konfederasyonu", "#0cfc6c"),   # KUNYE-ONERI-GEZID-3012
@@ -5061,6 +5077,9 @@ BOYALAR = {
 #   okumak gerekirdi ve motor bu dosyayı her koşuda yüklüyor, hafif kalmalı.
 #   O denetimin yeri `renk_olc.py` — veriyi zaten orada okuyor.
 PAYLASIM = {
+    # MOTOR LISTESI 31.12.2026: eski cenova tonu (#43a3f8) denizle karisiyordu
+    "#633c0c": ("ceneviz ve cenova ayni devletin iki anahtaridir (Cenova Cumhuriyeti); eski cenova tonu denizle karisiyordu",
+                ["ceneviz", "cenova"]),
     # hex: (gerekçe, [kimlikler])
     # 🟢 YENİ — RENK EKLEME, 12 Eylül 2026 (M-3552, KITA 7): `meysur-racaligi`
     #   `meysur`in hex'ini (#15421e) MİRAS ALDI — bu ötekilerden FARKLI bir
