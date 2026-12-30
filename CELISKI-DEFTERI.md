@@ -2417,3 +2417,20 @@ Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 �
 ## Ç-IZMIT-ISGAL — İzmit’te İngiliz işgalinin başlangıç günü (30 Aralık 2026, ISTANBUL-1922-3012)
 
 Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen işgal) · aynı yazarlar ch04: 16 Mart 1920 (İstanbul ile birlikte fiilen) · TDV izmit (atlas kaydındaki alıntı, bu turda okunmadı): 6 Temmuz 1920 (ch05’e göre o gün İzmit’e yeni İngiliz kuvveti sevk edildi). Atlas isg: ve m-943291 26.04.1920; bağımsız ikinci akademik kaynak aranmadı. TEYİTSİZ KALDI (AÇIK).
+
+## Ç-DENIZ-KOMSU-3012 — Osmanlı’nın deniz komşuları (30 Aralık 2026, dal deniz-komsu-3012)
+
+Kısaltmalar: Setton 1991 (Venice, Austria, and the Turks), Setton II (Papacy and the Levant II), Miller 1908 (Latins in the Levant), Miller 1921 (Essays), Finlay 1856. Hepsi okundu. TDV günleri atlas kaydındaki alıntıdan alındı, bu turda açılmadı.
+
+- Gördüs 1715: TDV Haziran · Finlay 25-28 Haziran kuşatma, ayın 3’ünde düşüş; Setton beş günlük bombardıman. Seçilen 3 Temmuz 1715. KAPALI.
+- Balyabadra 1687: TDV Ağustos · Setton 1991 ve Finlay 24 Temmuz. Seçilen 24 Temmuz 1687. KAPALI.
+- Limni 1656-57: TDV Temmuz 1656 ve Kasım 1657 · Setton 1991 20 Ağustos 1656 ve 12 Kasım 1657. Bitiş 12 Kasım (TDV ayıyla uyumlu); başlangıç TDV ayında kaldı, ikinci bağımsız kaynak yok. AÇIK.
+- Bozcaada 1656-57: TDV 13 Temmuz 1656, 25 Ağustos 1657 · Setton 1991 8 Temmuz 1656, 31 Ağustos 1657. TDV kaldı. AÇIK.
+- İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
+- Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
+- Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921 1463-1464, «uncertain». Belgeye dayanan 1462 en geç sınır olarak yazıldı. AÇIK.
+- Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
+- Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
+- Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
+- Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
+- Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
