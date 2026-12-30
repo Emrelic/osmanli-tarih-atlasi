@@ -7099,7 +7099,7 @@ window.DEVLETLER = [
     { kimlik:"m-022704", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"II. Alfonso, Aragon Krallığı ile Barselona Kontluğu'nu birleştirdi" },
     { kimlik:"m-023525", odak_yer:["Palermo"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
     { kimlik:"m-024750", odak_yer:["Zaragoza"], t:"1479-01-19", tur:"son", b:"II. Fernando'nun Kastilya ile evliliği tacı fiilen birleştirdi", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
-    { kimlik:"m-021860", odak_yer:["Zaragoza"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Aragonija» (yalnız 1035) arandı, gün bulunamadı · 30.12.2026: Hrvatska enciklopedija «Aragon», https://www.enciklopedija.hr/clanak/aragon — I. Ramiro 1035-63 [yıl teyitli]" }
+    { kimlik:"m-021860", odak_yer:["Jaca"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Aragonija» (yalnız 1035) arandı, gün bulunamadı · 30.12.2026: Hrvatska enciklopedija «Aragon», https://www.enciklopedija.hr/clanak/aragon — I. Ramiro 1035-63 [yıl teyitli]" }
   ]
 },
 { id:"navarra", ad:"Navarra Krallığı", tur:"krallik", bolge:"iberya",
