@@ -2909,7 +2909,7 @@ Papalık: Miller 1908, s. 47: 1207 · Vikipedi dipnotu: 1216. Başlangıç: Mill
 Voyennaya entsiklopediya (1911-1915): 22 Kasım (Jülyen) Tiflis'ten çıkış, 2 Aralık (Jülyen; 14 Aralık Gregoryen) kuşatma · Vikipedi: 22 Kasım (Gregoryen) kuşatma. Karar: 14 Aralık. Bournoutian 2017 okunmadı. AÇIK.
 
 ## Ç-VIKI-MADDE-3112-3 — Taif Antlaşması 1934 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
-Encyclopedia of the Modern Middle East and North Africa: Mayıs 1934'te imza · British Library dosyası (yalnız arama özeti): 20 Mayıs imza, 22 Haziran onay · önceki kayıt: 14 Haziran. Karar: 20 Mayıs. Belgenin kendisi açılamadı. AÇIK.
+Encyclopedia of the Modern Middle East and North Africa: Mayıs 1934'te imza · Bostancı 2024 (Karadeniz Araştırmaları Enstitüsü Dergisi 10/21), s. 67, okundu: başlıkta 20 Mayıs, metinde «6 Safer 1353/19 Mayıs 1934»; onay 12 ve 26 Haziran · önceki kayıt: 14 Haziran (akademik dayanağı bulunamadı). Karar: 20 Mayıs; 14 Haziran elendi. 19/20 Mayıs farkı için antlaşma metni ya da ikinci kaynak gerek. AÇIK (yalnız bir günlük fark).
 
 ## Ç-VIKI-MADDE-3112-4 — Duklja kralı Bodin'in ölümü (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
 Hrvatska enciklopedija «Bodin»: 1108 · Fine 1991 (Vikipedi atfıyla, okunmadı): 1101. Hakem kaynak bulunamadı; 1101 korundu, teyitsiz. AÇIK.
