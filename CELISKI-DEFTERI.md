@@ -2064,3 +2064,6 @@ Atlas 1910 (yıl; yalnız Vikipedi: Ocak 1910 onaylı). Alamer, Nationalities Pa
 
 ## Ç-ISKODRA-3012 (30.12.2026) — İşkodra/Drivast, Osmanlı ilk dönemi: 1392/1393 – 1395/1396 — HAKEM SONUCU VAR
 Hrvatska enciklopedija «Skadar»: Balšić 1361-1392, Osmanlı 1392-1396, Venedik 1396. TDV iskodra (depodaki alıntı): Osmanlı 1393-1396. Premović, Radovi HAZU Zadar 60 (2018) s.109-110: Osmanlı 1393-1395, geri alış Eylül / Ekim 1395 başı, Venedik 14.04.1396. Hrv. enc. «Balšići»: teslim 1392, geri alış 1395. Malaj, Studime Historike 2024/2 (özet): 1393-1395. Karar: 1393-01-01 → 1395-09-01 Osmanlı; 1396 öncesi Osmanlı, 1360-96'nın tamamı değil. Başlangıç TDV = Premović; bitişte iki bağımsız akademik kaynak (Premović, Hrv. enc. Balšići) 1395.
+
+## Ç-DOMEKE-3012 (30.12.2026) — Dömeke 1388-1394 sahibi — AÇIK
+Atlas: Katalan 1318 → 02.05.1388, sonra Bizans, Osmanlı 01.01.1394. W. Miller, The Latins in the Levant (1908), s.346: 1393’te Bayezid kaleyi Meteora «Kralı Joseph» adına vali olan Sırp Stephen Doukas Chlapen’den aldı. Hakemli araştırma: yapılmadı (B-ABI-OSMANLI-3012-6).
