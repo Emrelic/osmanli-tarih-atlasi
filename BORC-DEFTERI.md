@@ -3470,3 +3470,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Akabe ve Hakl: 1892 öncesi Mısır idaresi için atlasta nokta zinciri yok; el-Vech 1891'e kadar Mısır'a bağlandı.
 - Midyan'ın 1811 başlangıcı ve Yenbu'yla bağı beyanlı; noktanın kendi tanığı aranmadı.
 - Cîcîga 1875-1885: Paulitschke Mısır gücünün Harar çevresinde ve Zeyla yolunda olduğunu yazar, yer adı vermez; dokunulmadı.
+- Konya-Kütahya yolu 1833: Akşehir, Ilgın, İshaklı ve Ulukışla için Mısır işgali yazılı değil; elimizdeki metinlerde günleri bulunamadı.
+- Seyûn 1700-1848: Yâfiî reislerin künyesi yok; Kesîrî beyanlı yaklaşıklıkla kaldı (motor listesi).
+- Post-it #738 (Zemâr), #739 (Bahreyn doğusu ve Muharrak), #740 (Güney Irak 1914) gezi sahibini bekliyor.

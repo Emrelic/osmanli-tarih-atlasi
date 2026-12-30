@@ -2032,3 +2032,7 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Mısır'ın Lahsa'dan çekilişi: m-015342 1 Ekim 1841 (kaynaksız gün) · Lorimer I/1 s. 1103-1105 Mayıs 1840. KAPALI.
 - Hürmüz'ün Bahreyn'i alışı: künye m-023750 yaklaşık 1320 · Teixeira, Kings of Harmuz (1902) s. 173: Kutbeddin'in 1319'da tahta çıkışından on yıl sonra, yani 1329 dolayı. Üçüncü kaynak yok, yıl yaklaşık kaldı. AÇIK.
 - Mehdî devletinin sonu: künye 2 Eylül 1898 (Omdurman) · Gleichen (1905): Halîfe 24 Kasım 1899'da Kordofan'da öldürüldü, Ubeyyid 17 Aralık 1899'da işgal edildi. Künye ve Kordofan noktaları 24 Kasım 1899'a uzatıldı. KAPALI.
+- Ya'rubî imametinin kuruluşu: m-012187 1620 (kaynaksız) · TDV uman ve Miles I 1624 · Lorimer I/1 s. 400 1625. Seçilen 1624. KAPALI.
+- Cebrî hânedanının sonu: künye 1 Ocak 1524 · TDV cebriler 931 H. (29 Ekim 1524'te başlar). Hicrî yıl kuralıyla 29 Ekim 1524. KAPALI.
+- Portekiz'in Bahreyn'i alışı: atlas 1521 (yıl) · TDV cebriler Emîr Mukrin'in ölümünü 27 Temmuz 1521'e koyar ve Portekizlileri o sırada adada sayar. Adanın kendi günü okunmadı, yıl kaldı. AÇIK.
+- San'a'nın Eyyûbîlere geçişi: TDV hemdaniler 569 H. (1174) · künye maddesi 1175. Seçilen 1174. KAPALI.

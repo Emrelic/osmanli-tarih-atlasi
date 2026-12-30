@@ -1016,7 +1016,7 @@ window.KRONOLOJI_DOGU_AFRIKA = [
 
 { kimlik:"m-016264","toprak":true,  taraflar:["somali"], t:"1884-07-18", b:"Mısır birliklerinin Mehdî isyanı sebebiyle Somali'den çekilmesi", tur:"idari", onem:4, dunya:2, kapsam:"dis", yer_id:"Berbera",
   etiket:["askeri","idari","konu-askeri","konu-idari","konu-isyan"],
-  d:"Mısır birlikleri, Sudan'daki Muhammed Ahmed el-Mehdî isyanları sebebiyle 1883'te Somali'den çekildi. Kıyı bir yıl idaresiz kaldı ve doğan boşluğu İngiltere ile İtalya dolduracaktır.",
+  d:"Sudan'daki Mehdî isyanı Mısır'ı Kızıldeniz'in güneyindeki kıyılardan vazgeçmeye zorladı. Mısır birlikleri 1884'te Somali kıyısından çekildi; Berbera ve Bulhar aynı yıl İngiltere'nin eline geçti.",
   kaynak:"Yıl düzeltildi: Earl of Cromer, Modern Egypt II (1908; OKUNDU), s. 49: Berbera'da Mısır valisi 21 Nisan 1884'te hâlâ görevdeydi · Peace Handbooks no. 97, British Somaliland and Sokotra (Foreign Office, 1920; OKUNDU): Mısır idaresi 1884'e kadar sürdü. TDV'nin 1883'ü çelişki defterinde · gezi-arap6 30.12.2026 · önceki: TDV `somali`: \"Mısır birlikleri Sudan'daki Muhammed Ahmed el-Mehdî isyanları sebebiyle 1883'te Somali'den çekildi\"" },
 
 { kimlik:"m-016304","toprak":true,  taraflar:["somali"], t:"1884-07-18", b:"İngiltere'nin Zeyla' ve Berberâ'yı işgali — İngiliz Somalisi'nin başlangıcı", tur:"toprak", onem:5, dunya:3, kapsam:"dis", yer_id:"Berbera",
