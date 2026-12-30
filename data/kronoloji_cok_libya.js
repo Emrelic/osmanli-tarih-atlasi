@@ -354,12 +354,12 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"Ağustos 1914 (TDV gün vermez)",
   ic_not_d:"Harita 1912-10-18'den beri Fizan'ı italya gösteriyor — CAKISMA." },
 
-{ kimlik:"m-017039","toprak":true,  t:"1915-01-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+{ kimlik:"m-017039","toprak":true,  t:"1915-11-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Sellûm", taraflar:["senusi","ingiltere"],
   d:"Osmanlı ve Alman subaylarının ısrarıyla Ahmed Şerîf, Mısır'daki İngilizlere saldırı emri verdi; Nûri Bey Alman denizaltısıyla gelmişti. Başlangıçta başarılı olan Osmanlı-Senûsî kuvvetleri Kasım 1915'te sınırdaki Sellûm'u ele geçirdi. Hedef Süveyş'i tehdit ederek İngiliz ordusunu iki ateş arasında bırakmaktı.",
-  kaynak:"TDV `senusi-ahmed-serif`: \"Osmanlı-Senûsî kuvvetleri başlangıçta başarılı oldu, 1915 Kasımında Sellûm ele geçirildi\"",
+  kaynak:"A. P. Wavell, The Palestine Campaigns (1928), s. 36: çatışma Kasım 1915'te başladı, Sellûm boşaltıldı (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `senusi-ahmed-serif`: \"Osmanlı-Senûsî kuvvetleri başlangıçta başarılı oldu, 1915 Kasımında Sellûm ele geçirildi\"",
   gun:"Kasım 1915 (TDV gün vermez)",
-  ic_not_d:"Brif kuralı gereği t yıl başı; olay Kasım 1915 (1915-04-29 maddesinden SONRA). Harita Sellûm'u bu dönemde Senûsî göstermiyor — CAKISMA." },
+  ic_not_d:"Haritada Sellûm Senûsî işgali olarak yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür","kesinlik":"ay"},
 
 { kimlik:"m-017056","toprak":false,  t:"1915-04-29", b:"Sirt yönünde ilerleyen İtalyan ordusu ağır yenilgiye uğradı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Sirte", taraflar:["senusi","italya"],

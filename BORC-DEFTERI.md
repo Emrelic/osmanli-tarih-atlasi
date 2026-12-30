@@ -3609,3 +3609,17 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-ALTINORDA-3012-13: "MADDE YOK" veren kareler (Gulca 1946-06-27, Kabartay 1557-07-01, Kumuk 1786, Kafkas İmamlığı 1832-10-29 ve 1840-03-08): görüntüsü alınamadı, bakılmış sayılmadı.
 - [ ] B-GEZI-ALTINORDA-3012-14: Sarapul 1596, Birsk 1663 ve Kungur 1648 öncesinde boş: aşağı Belaya ile Kama kıvrımının sahibi okunmadı.
 - [ ] B-GEZI-ALTINORDA-3012-15: Kazan künyesinde yakın maddeler var, mükerrerlik kararı verilmedi: 1487-01-01 ile 1487-07-09/10 (vasallık), 1552-01-01 ile 1552-01-15 (Yâdigâr).
+
+## GEZI-ARAP5-3012 — Mısır, Fas, Merînî, Umman, Körfez gezisinden kalanlar (30.12.2026, dal gezi-arap5-3012; ayrıntı denetim/GEZI-ARAP5-3012.md)
+- **Fas'ta 1907-1912 işgalleri (yukarıdaki gezi-arap4 satırı): ÖDENDİ.** Vecde, Dârülbeyzâ, Fas, Miknâs, Rabat, Selâ, Arâiş, Kasrülkebîr için `isg:` yazıldı (Bernard, Le Maroc, 1916; okundu).
+- **Gwadar (yazılmadı):** 1792'den Umman'ın (Lorimer I/1 s. 601-603, okundu). 1958'de Pakistan'a devri açık akademik kaynakta okunamadı (QDL, Iranica, loc.gov 403). Mekran'da 1947 öncesi komşu nokta yok; tek nokta bütün kıyıyı boyar.
+- **Katye ve Feremâ:** 9 Haziran 1967 sonrası İsrail işgal dilimi yok. Kaynak aranmadı.
+- **Dâr Masalit, Kebkâbiye 1884 sonrası:** künye yok, komşu sahibin renginde.
+- **Mombasa 1814-1837 (Mezrûî valileri):** Umman'a vergiyi kesip direndiler (Miles II s. 329-338, okundu); künye yok, harita Umman-Zengibar gösteriyor. 1824-1826 İngiliz himayesi (Miles II s. 330-331) de yazılmadı.
+- **Merakeş 1374 sonrası ayrı Merînî kolu** ve Medea 1370-1372, Annaba 1357: Mercier II'de geçiyor, haritaya yazılmadı.
+- **İfrîkıye 1348:** 14 noktanın (Sfaks, Mehdiye, Benzert, Bâce ve ötekiler) Merînîlerden Hafsîlere geçiş günü Mercier II'de yok; Kayrevan ve Sûse'nin Temmuz 1348 ucu beyanla kullanıldı. İbn Haldûn çevirisi (de Slane) bu soru için okunmadı.
+- **Timbuktu ve Gao 1591:** haritadaki 13 Mart Tondibi savaşının günüdür. Timbuktu'nun alınışı ve Gao'nun boşaltılması sonradır; gün okunan metinlerde yok. Hunwick 2003 bu soru için okunmadı; uç taşınırsa Songay künyesinin bitişi de taşınmalı.
+- **Gābis, Tozer, Nefta 1347-1349:** şeyhleri Merînîlere bağlılık bildirdi (Mercier II s. 291), haritada Hafsî kaldı.
+- **Medea 1350:** Ebû Sâbit'in kısa süreli alışı ve Ebü'l-Hasan'ın geri dönüşü (Mercier II s. 302-303) yazılmadı.
+- **Sîva 1914-1916:** Wavell s. 36 vahayı Senûsîlerin kalesi sayar; harita Ekim 1916'ya kadar İngiliz işgali gösteriyor.
+- **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).

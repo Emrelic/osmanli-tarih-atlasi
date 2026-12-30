@@ -59,12 +59,12 @@ window.KRONOLOJI_COK_TUNUS = [
   gun:"729/1329 (TDV gün vermez)",
   ic_not_d:"Haritada 1329'da Tunus şehri için Abdülvâdî kırılması YOK; işgalin süresini TDV vermez. Kısa bir işgal olduğu için kırılma önerilmiyor, yalnız bilgi." },
 
-{ kimlik:"m-008537","toprak":true,  t:"1357-01-01", b:"Merînî Sultanı Ebû İnân Hafsî topraklarını yeniden hâkimiyeti altına aldı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-008537","toprak":true,  t:"1357-08-01", b:"Merînî Sultanı Ebû İnân Hafsî topraklarını yeniden hâkimiyeti altına aldı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Tunus", taraflar:["hafsi"],
   d:"1347'deki ilk Merînî işgalinin ardından toparlanan Hafsî toprakları, Ebû İnân'ın seferiyle ikinci kez Merînî hâkimiyetine girdi. Bu karışıklıklar sırasında Hafsî ülkesi Bicâye, Tunus ve Kosantîne olmak üzere üç ayrı emirliğe bölündü.",
-  kaynak:"TDV `hafsiler`: \"Fakat Merînî Sultanı Ebû İnân 1357’de Hafsî topraklarını tekrar Merînî hâkimiyeti altına aldı.\"",
-  gun:"1357 (TDV gün vermez)",
-  ic_not_d:"Haritada 1357 Merînî kırılması var mı ölçülmedi; korpus 1347 ve 1352 (Tilimsan) maddelerini taşıyor, 1357 yok." },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 316-317 (OKUNDU; İbn Haldûn'a dayanır): Merînî donanması ve ordusu Ağustos-Eylül 1357'de Tunus'u aldı; ordu dağılınca Hafsîler şehri geri aldı, Ebû İnân Kasım 1357'de Fas'a dönmüştü (bitiş: en geç gün) · gezi-arap5 30.12.2026 · önceki: TDV `hafsiler`: \"Fakat Merînî Sultanı Ebû İnân 1357’de Hafsî topraklarını tekrar Merînî hâkimiyeti altına aldı.\"",
+  gun:"Ağustos-Eylül 1357",
+  ic_not_d:"Haritada 1357 Merînî kırılması var mı ölçülmedi; korpus 1347 ve 1352 (Tilimsan) maddelerini taşıyor, 1357 yok.","kesinlik":"ay"},
 
 { kimlik:"m-008973","toprak":false,  t:"1394-01-01", b:"Ebû Fâris Abdülazîz Hafsî tahtına geçti — ikinci yükseliş", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","konu-hanedan"], yer_id:"Tunus", taraflar:["hafsi"],
