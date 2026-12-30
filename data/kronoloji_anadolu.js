@@ -1787,11 +1787,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Önceki Memlük akınlarında tahrip olan Ayas limanı krallık tarafından yeniden inşa edildi ve Memlük Sultanlığı tarafından ticaret limanı olarak tanındı; İtalyan tüccarlar (özellikle Cenevizliler) faaliyetlerine devam etti.",
   kaynak:"\"The Armenian Kingdom of Cilicia and the Mamluk Sultanate\", Orient dergisi (jstage.jst.go.jp) — hakemli akademik makale" },
 
-{ kimlik:"m-008261","toprak":true,  odak_yer:["Yumurtalık"], taraflar:["kilikya-ermeni"], t:"1337-01-01", b:"Ayas limanı Memlüklerin eline geçti", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["Ayas", "Memlük", "işgal", "konu-askeri"],
-  yer_id:"", odak_kimlik:["kilikya-ermeni"], kapsam_genis:true,
-  d:"Sultan Nâsır Muhammed'in ordusu Ayas'ı ele geçirdi; bir kadıyı öldürülmesi bahanesiyle şehirdeki Ermeni ve Frenk nüfusun neredeyse tamamı katledildi ya da esir alındı. Krallığın en önemli ticaret limanının kaybı ekonomik çöküşü hızlandırdı.",
-  kaynak:"\"The Armenian Kingdom of Cilicia and the Mamluk Sultanate\", Orient dergisi (jstage.jst.go.jp)" },
+// m-008261 (Ayas 1337) -> kronoloji_sinir_iberya3012.js (30.12.2026)
 
 { kimlik:"m-008326","toprak":false,  taraflar:["kilikya-ermeni"], t:"1341-08-28", b:"IV. Levon kendi baronları tarafından öldürüldü", tur:"isyan",
   onem:5, dunya:1, kapsam:"ic", etiket:["suikast","baronlar","Hetumid sonu","darbe-siyasi","konu-kisiler","konu-isyan","konu-darbe"],
