@@ -29,3 +29,8 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 - 1915-09-06 ve 10-14 karelerinde Dimetoka Osmanlı görünüyor; veride 1915-09-06'dan Bulgar (bayatlık olabilir, sonraki koşuda bakılmalı).
 - "Balkan Savaşları'na giriş" maddeleri 1912-10-08 (iki kayıt) ve 10-18'de; Bulgaristan'ın savaşa girişi 17-18 Ekim — 10-08 kayıtları gün/mükerrer adayı.
 - Mükerrer adayları: 1908-10-05 (5 madde), 1913-05-30 (3), 1913-08-10 (5), 1918-10-03 (2).
+
+## Karadağ
+
+- 1795/1796'da Brda kabilelerinin (Bjelopavlići, Piperi) katılımı haritada görünmüyor: o bölgede yerleşim noktası yok.
+- 1516-1696 maddelerinde Karadağ'ın kendi boyası yok (Osmanlı kırmızısı; Cetinje 1697'den), kamera kurulamıyor; 1683 maddesinin kamerası Orta Avrupa.
