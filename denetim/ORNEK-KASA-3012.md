@@ -124,3 +124,67 @@ GÜN YOK satırlarının çoğunda yerleşim adı da metinde yoktur; satırda ay
 
 Not: 1, 11 ve 12'deki YANLIŞ hükmü makalenin tamamına değil yayıncı özetine dayanır (kaydın okuduğunu söylediği de budur).
 Veri düzeltilmedi.
+
+## İkinci örneklem: gezi-orta2 · amdz2 · viki-bati (tohum 30122026, 36 kayıt)
+
+Havuz: dalın kendi commit'lerinde yeni ya da içeriği değişen veri kaydı (dönem, madde, künye, nokta); silinenler
+ve ortak tabandan gelenler yok. Her daldan `random.Random(30122026).sample` ile 12 kayıt; yedek konmadı.
+TDV'ye istek atılmadı. HLS (hls-dhs-dss.ch) 403 verdi, dolanılmadı. Kaynaklar curl ile indirilip metninden
+okundu (kopyalar: D:\atlas-gecici\kasa-3012\ornek2). Veri düzeltilmedi.
+
+| Dal (SHA) | Aralık | Havuz | VAR | YANLIŞ | BEYANLI | BEYANSIZ | AÇILAMADI | Hüküm |
+|---|---|---|---|---|---|---|---|---|
+| gezi-orta2-3012 (756b3911c) | 8d014329a..756b3911c, 7 commit | 360 | 4 | 0 | 7 | 0 | 1 | birleşebilir |
+| amdz2-3012 (d390cab15) | 03081194e~1..d390cab15, 6 commit | 102 | 6 | 0 | 6 | 0 | 0 | birleşebilir |
+| viki-bati-3012 (5bd7b8c5b) | 2e9dbb77d~1..5bd7b8c5b, 5 commit | 101 (kaynak ya da gün değişen; tümü de 101) | 11 | 0 | 0 | 1 | 0 | birleşebilir |
+
+### gezi-orta2-3012
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Thonon isg 1536-01-16 – 1567-08-01 isvicre | Treccani DBI «Lullin»; HLS 403 | **AÇILAMADI** (bitiş). Başlangıç var: «16 genn. 1536 … il Chiablese». Ağustos 1567 yalnız HLS'e dayanıyor. |
+| 2 | Sirakuza 1713-10-10 – 1720-02-01 savoya | DBI «Palagonia», «Pallavicino» | **BEYANLI** (abi merkez Palermo). Merkezin iki günü kaynakta var. |
+| 3 | m-991019 · 1734-09-02 Montemar Palermo'ya girdi | DBI «Cattolica» | **VAR.** |
+| 4 | Brindisi 1860-10-21 – 1861-03-17 | Treccani Diz. di Storia «Regno di Napoli» | **VAR** (krallık düzeyi: 21.10.1860 halk oylaması, Mart 1861). |
+| 5 | Parma 1749-03-08 – 1802-10-09 parma | DBI «Filippo di Borbone», «Ferdinando di Borbone» | **BEYANLI.** Başlangıç var; bitiş (dükün ölümü) yaklaşıklık olarak komşu dilimde beyanlı. |
+| 6 | Gela 1860-10-21 – 1861-03-17 | DBI «Piraino»; Diz. di Storia | **BEYANLI** (abi merkez). Ada için 21.10.1860 var. |
+| 7 | Avellino 1282-03-30 – 1799-01-23 napoli | Diz. di Storia «Regno di Napoli» | **BEYANLI** (zincir devralındı). Kaynakta yalnız yıllar (1282, 1799). |
+| 8 | Messina 1860-10-21 – 1861-03-17 | DBI «Piraino» | **VAR.** |
+| 9 | m-991028 · 1738 Novara Sardinya'ya | Treccani EI «Novara» | **VAR** (yıl). |
+| 10 | Akragas 1720-02-01 – 1734-09-02 avusturya | DBI «Pallavicino», «Cattolica» | **BEYANLI** (abi merkez). |
+| 11 | Gela 1734-09-02 – 1816-12-01 sicilya-aragon | DBI «Cattolica» | **BEYANLI** (abi merkez). |
+| 12 | Domodossola 1535-11-01 – 1714-03-07 ispanya | Treccani EI «Domodossola» | **BEYANLI** (zincir Milano). Milano'ya aidiyet ve sonrasında Avusturya var; gün yok. |
+
+### amdz2-3012
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | m-991234 · 1820-06-20 Mompox | Restrepo t. III (archive.org) | **VAR.** «arribó á Mompox el 20 de junio», bir gün önce boşaltılmış. |
+| 2 | m-991231 · 1819-09 Chocó | Restrepo t. II s. 544 | **BEYANLI** (ay; 30 Ağustos sonrası, gün yok). |
+| 3 | yeni-granada-valiligi t=1819-08-10 | Restrepo t. II | **VAR.** 10 Ağustos akşamı Santafé'ye giriş. |
+| 4 | m-013307 · 1720-09-24 Lhasa | Petech s. 68 | **VAR.** «23/VIII = September 24th». |
+| 5 | m-991211 · 1371 (ay) Liu Yi | Ming shi juan 2, 41 (wikisource) | **VAR.** |
+| 6 | Nemuro 1000 – 1799 boşluk | kotobank «根室», «商場» | **BEYANLI** (gerekçeli boşluk; 元禄 gelişme ve 1799 doğrudan toprak var). |
+| 7 | Quibdó 1819-09-01 – 1831 gran-kolombiya | Restrepo t. II | **BEYANLI** (gün komşu dilimde beyanlı). |
+| 8 | m-991230 · 1819-08-10 Bogotá | Restrepo t. II | **VAR.** |
+| 9 | Beyan G40.5 B62.5 · 1879-05-24 | Gorla 1973 (SEDICI PDF) | **BEYANLI.** Gün kaynakta var; noktanın kendi günü olmadığı yazılı. |
+| 10 | künye maddesi m-991236 · 1819-08-10 | Restrepo t. II | **VAR.** |
+| 11 | Mukden 1387-07-14 – 1621-05-04 ming | Ming shi juan 22, 41; Qing shi gao juan 1 | **BEYANLI** (başlangıç beyanlı; bitiş var). |
+| 12 | San Martín (Meta) 1717-05-27 – 1819-08-10 | Ruigómez 2017 (redalyc PDF); Restrepo | **BEYANLI** (bitiş merkezden; 27.05.1717 var). |
+
+### viki-bati-3012 (akademik kaynak günü ve olguyu taşıyor mu)
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | m-025619 · 1635-05-30 Prag Barışı | NDB «Johann Georg I.» | **VAR.** |
+| 2 | m-024592 · 1454-02-04 Prusya Konfederasyonu | NDB «Ludwig von Erlichshausen» | **VAR.** |
+| 3 | m-025717 · 1648-10-24 Westphalia | Treccani «Vestfalia»; MJP | **VAR.** |
+| 4 | m-023879 · 1341-04-30 III. Jean'ın ölümü | Graham-Goering tezi (York PDF) | **VAR.** |
+| 5 | m-023795 · 1329-08-04 Pavia | NDB/ADB «Ludwig IV.» | **VAR.** |
+| 6 | m-038708 · 1536-07-29 Kopenhag | lex.dk «Grevens Fejde» | **VAR** (DBL 29.6 verir, `ic_not`ta beyanlı; `ic_not`taki «Tek kaynak (EB1911)» bayat). |
+| 7 | m-028005 · 1872-10-01 opsiyon süresi | MJP Frankfurt antlaşması md. 2 | **VAR.** |
+| 8 | m-023924 · 1346-08-26 Louis de Nevers Crécy'de ölür | Treccani «Crécy-en-Ponthieu», «Fiandra» | **BEYANSIZ.** Crécy maddesi yalnız savaşın gününü, Fiandra yalnız «Luigi di Nevers (1322-1346)»yı veriyor; kontun Crécy'de öldüğü ikisinde de yok. |
+| 9 | m-010296 · 1498-04-07 VIII. Charles öldü | Treccani «Carlo VIII» | **VAR** (gün ve ölüm; XII. Louis'nin tahta çıkışı maddede geçmiyor). |
+| 10 | m-026548 · 1792-08-10 Tuileries | Treccani «Rivoluzione francese» | **VAR.** |
+| 11 | m-038722 · 1544-05-23 Speyer | DBL «Christian 3.» | **VAR** (`ic_not`taki «Tek kaynak (EB1911)» bayat). |
+| 12 | m-026049 · 1714-03-07 Rastatt | Treccani «Rastatt» | **VAR.** |
