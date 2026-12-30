@@ -2473,3 +2473,27 @@ M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turd
 ## Ç-IKARYA-1912 — Yunanistan’ın İkarya’yı ele geçirdiği gün (30.12.2026, KASA3-3012)
 
 Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle s. 72’den 73’e sürer; Nikarya’yı açıkça 31 Ekim’e bağlar). Atlas 17.11.1912 (Turan). AÇIK.
+
+## Ç-OSMANLI3-3012-1 — Azak'ın kaybı, 1696 (30 Aralık 2026, gezi-osmanli3)
+
+TDV (depodaki alıntı): 7 Muharrem 1108 = 6 Ağustos 1696 · Rus anlatısı: 18-19 Temmuz Jülyen = 28-29 Temmuz Gregoryen · Kurtaran, Belleten: 26 Temmuz · bir DergiPark makalesi: 19 Temmuz · bir Balıkesir Üniversitesi makalesi: 6 Ağustos. Son üçü yalnız arama özetinde görüldü, okunmadı. Atlasın dört ayrı günü TDV gününde birleşti (1696-08-06), AÇIK.
+
+## Ç-OSMANLI3-3012-2 — Alacahisar (Kruševac) 1444-1458 (30 Aralık 2026, gezi-osmanli3)
+
+TDV alacahisar ile TDV leskofca birbirini tutmuyor (depodaki alıntılar): biri Segedin'den sonra Sırp Despotluğu'na dönüş, öteki Alacahisar, Dubočica ve Toplice'yi Ağustos 1445, Ekim 1446 ve Mart 1447'de Osmanlı tahririnde gösterir. Veri değişmedi, AÇIK.
+
+## Ç-OSMANLI3-3012-3 — Böğürdelen'in (Šabac) Kara Yorgi'ye teslimi (30 Aralık 2026, gezi-osmanli3)
+
+TDV bogurdelen: 26 Ocak 1806 · Ranke, History of Servia (1848 çevirisi), IX. bölüm: Şubat 1807, Belgrad'dan sonra; Ağustos 1806 Mişar savaşında kale hâlâ Türklerdeydi. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1806-01-26'da kaldı, AÇIK. İkinci kaynak adayı: Tošković, O padu Beograda i Šapca (1930), okunmadı.
+
+## Ç-OSMANLI3-3012-4 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli3)
+
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Azap 2022, s. 217 (okundu) İran'ın Eylül 1820'den itibaren Osmanlı topraklarına «Bayezid ile Kars üzerinden» saldırdığını da yazar; Kars'ın işgalinden söz etmez. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-5 — Kars'ın Ruslara teslim günü, 1828 (30 Aralık 2026, gezi-osmanli3)
+
+Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05), AÇIK.
+
+## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
+
+Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonraki baskılarla Yunan devletinin parçası oldu · Gordon (1832), s. 350 ve 371: 1822'de donanmaya direnmeye hazırlandı, Yunan idaresinin valisi vardı · Finlay: Türk esirler adada öldürüldü. Harita fiilî idareyi izler: 1821 Mayıs'tan Yunanistan. AÇIK. Okunamayan: Kousouris ve Gekas, Historein (site bot denetimi koydu).

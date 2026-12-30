@@ -783,7 +783,7 @@ window.YERLESIMLER_AVRUPA = [
 // 0077/H-0049 — Subotica (Szabadka): Hrvatska enciklopedija «Subotica». TDV'de maddesi yok (subotica/szabadka/
 // sobotka/sabadka arandı). Segedin/Temeşvar emsali. 1541/1542 ve 1686 yılları kaynakta YIL düzeyinde.
 { ad:"Subotica (Szabadka)", tur:"sehir", lat:46.100, lon:19.667, g:1, k:0, kaynak:"koordinat: genel coğrafya · KUTU-F1-1014",
-  v:[{f:"1526-11-10",t:"1541-08-29",k:"Macaristan (Zapolya vasal krallığı)",kaynak:"Temeşvar emsali · 1526-27 Jovan Nenad'ın Szabadka merkezli kısa hâkimiyeti künyesiz — yazılmadı"}],
+  v:[{"f":"1526-11-10","t":"1541-08-29","k":"Macaristan (Zapolya vasal krallığı)","kaynak":"Temeşvar emsali · 1526-27 Jovan Nenad'ın Szabadka merkezli kısa hâkimiyeti künyesiz — yazılmadı · tâbi kimliği dogu-macar-kralligi: aynı kralın ülkesi iki ayrı renk ve adla çiziliyordu · GEZI-OSMANLI3-3012","kid":"dogu-macar-kralligi","statu":"vassal"}],
   d:[{f:"1541-08-29",t:"1686-10-23",kaynak:"HE «Subotica»: 1541'de Osmanlılar aldı, Segedin sancağına ve Budin eyaletine bağlandı (YIL; gün komşudan: Budin 29 Ağustos 1541, TDV) · ⚠️ Macar yazını 1542 der · bitiş HE: 1686 Habsburg birlikleri (YIL; gün komşudan: Segedin 1686-10-23)"}],
   isg:[{f:"1918-11-13",t:"1918-12-01",d:"sirbistan-kralligi",kaynak:"Domonkos L., Trianoni Szemle 2018/3-4: Sırp birlikleri 13 Kasım 1918 akşamı Szabadka'ya girdi · F8 (Emre 23.12.2026 teyit): d: antlaşma günü; fiilî gün isg:"},
        {f:"1918-12-01",t:"1920-06-04",d:"yugoslavya",kaynak:"SHS askerî işgali, künye geçişi (Temeşvar emsali) · F8 (Emre 23.12.2026 teyit): d: antlaşma günü; fiilî gün isg:"},

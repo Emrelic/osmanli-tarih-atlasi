@@ -250,7 +250,7 @@ window.OLAYLAR_EK8 = [
   "b": "Londra Protokolü — Yunanistan'ın bağımsızlığının tanınması",
   "gun": "3 Şubat 1830",
   "yer": "Londra",
-  "yer_id": "Andros",
+  "yer_id": "İskiros (Skyros)",
   "kisiler": "II. Mahmud, Reşid Mehmed Paşa",
   "d": "İngiltere, Fransa ve Rusya'nın Londra'da imzaladığı protokol, Edirne Antlaşması'nın öngördüğü özerkliği aşarak Yunanistan'ı BAĞIMSIZ bir devlet olarak tanıdı. Hükümler: Mora yarımadası, Attika ve Eğriboz ile Kiklad adaları yeni devlete bırakıldı; sınır Arta-Volos hattında çizildi; Osmanlı Devleti'ne tazminat ödenmesi kararlaştırıldı; devletin yönetim biçimi 'bağımsız monarşi' olarak belirlendi. Bu, imparatorluktan kopan İLK bağımsız devlettir ve sonraki Balkan bağımsızlıklarının hukukî örneğini kurmuştur. Londra Protokolü'yle bağımsızlığı tanınan Yunanistan'a Kiklad adaları (Nakşa, İstendil, Santorini, Paros, Değirmenlik, Sire, Mikonos vd.) dahil oldu.",
   "kaynak": "yunanistan · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Yunanistan', https://islamansiklopedisi.org.tr/yunanistan",

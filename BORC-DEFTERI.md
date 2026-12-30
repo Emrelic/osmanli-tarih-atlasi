@@ -2372,7 +2372,7 @@ Gün ve kaynak savaş kaydından aktarıldı (`data/savaslar_roma_*.js`); bu otu
 | B-OSM-VERI-1223-4 | 23.12 | EMRELİC | **Çankırı 1413-1417 (m-009323)** | `d:` 1413'ten Osmanlı; madde 1417'de Kasım Bey'e verildiğini söylüyor. Aday: Y. Yücel 1964; okunmadı. | akademik kaynak | açık |
 | B-OSM-VERI-1223-5 | 23.12 | EMRELİC | **Yanova 1693 (m-012991)** | `d:` sonu 1693-01-01, madde 05-27. Gün veren akademik kaynak bulunamadı. | kaynak | açık |
 | B-OSM-VERI-1223-6 | 23.12 | EMRELİC | **Tilimsan 1552/1554 (m-011255)** | `d:` 1552-01-01, madde 1554 «kesin fetih». Akademik kaynak okunmadı. | kaynak | açık |
-| B-OSM-VERI-1223-7 | 23.12 | EMRELİC | **Meciboj 1686/1699 (m-012871)** | Madde 1686 tahliye; `d:` 1699-09-22 (Stolicki). Çelişki, kaynak okunmadı. | kaynak | açık |
+| B-OSM-VERI-1223-7 | 23.12 | EMRELİC | **Meciboj 1686/1699 (m-012871)** | Madde 1686 tahliye; `d:` 1699-09-22 (Stolicki). Çelişki, kaynak okunmadı. | kaynak | kapandı 30.12 (gezi-osmanli3: Zapadenko ve Leskiv 2022 okundu; `isg:` lehistan 1673-10-18..1678-09 ve 1686..1699-09-22) |
 | B-OSM-VERI-1223-8 | 23.12 | EMRELİC | **Lahsa 1838-1840 Mısır denetimi (m-015342)** | Zincirde modellenmemiş; madde günü 1841-10-01 kaynaksız. | Kelly/Winder | açık |
 | B-OSM-VERI-1223-9 | 23.12 | EMRELİC | **Tebriz 1054 (m-004585)** | Zincir 1054-01-01, madde 04-12 (1 Muharrem 446). Öneri: iki uç 04-12; TDV bu oturumda açılmadı. | teyit | açık |
 | B-OSM-VERI-1223-10 | 23.12 | EMRELİC | **Artvin/Tûs/Zerenc 1157 (m-005775)** | Üç ayrı gün: 01-01, 02-13, 04-26. | kaynak | açık |
@@ -3763,3 +3763,20 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Açık gezi bulguları ve eksik kaynaklar: `denetim/KASA3-3012.md`.
 - Çeviri borcu: m-017283, m-017455, m-017642 metni değişti; m-943410..413 yeni (7 dil, koşturulmadı).
 - [ ] B-KASA3-3012-HAWAII (30.12): Kauai ve Niihau'da yerleşim noktası yok; Waimea + Niihau noktası ve `hawaii-seflikleri` künyesi 1795→1810 gerekir (NPS Greene tam okunmadan yazılmaz). Ayrıntı: denetim/KASA3-3012.md ⑤.
+
+## B-GEZI-OSMANLI3-3012 — Osmanlı gezisi, üçüncü tur (dal gezi-osmanli3-3012, 30.12.2026)
+
+- [ ] B-GEZI-OSMANLI3-3012-1: Yanova'nın (Ineu) 1693'te Habsburg'a geçiş günü için okunmuş kaynak yok; eski gün duruyor.
+- [ ] B-GEZI-OSMANLI3-3012-2: Salona'nın Fetret sonrası Osmanlı'ya dönüş günü bulunamadı (Miller yalnız sıra verir).
+- [ ] B-GEZI-OSMANLI3-3012-3: dogu-macar-kralligi künyesinde Osmanlı tâbiliği 1529-08-19'da başlar, yerleşimlerin `v:` dönemi 1526-11-10'da. Künye değişikliği ayrı karar ister.
+- [ ] B-GEZI-OSMANLI3-3012-4: 1788-1792'de Koburg'un kolordusu kuzeybatı Boğdan'daydı (Botoşani, Dorohoi, Roman). ESBE yer ve gün vermiyor; Avusturya işgali çizilmedi. Eflak'ın Bükreş, Krayova, Tırgu Jiu ve Turnu Severin dışındaki yerleri 1789-1791'de işgalsiz görünür.
+- [ ] B-GEZI-OSMANLI3-3012-5: Kiklad adalarının kendi isyan günleri arandı, bulunamadı (Gordon, Finlay I, Phillips okundu; yalnız Tinos 2 Mayıs 1821). Öteki 15 ada Mayıs 1821, ay düzeyi. Siros, İskiros, İskopelos, İskiatos ve Nikarya okunmadı, Osmanlı kaldı. Rusların 1770-1774'te Nakşa'yı üs edinmesi (Belleten 268) çizilmedi.
+- [ ] B-GEZI-OSMANLI3-3012-12: 1828-29 işgalinin tahliyesi. Günü okunan: Edirne 20.11.1829, Kars 26.06.1830, Silistre 11.09.1836. Üst sınır: Dobruca ve Varna 02.12.1830; Erzurum, Ardahan, Bayezid Kars'ın günüyle. Yaklaşık: Burgaz, Aydos, İslimye, Yanbolu Mayıs 1830.
+- [ ] B-GEZI-OSMANLI3-3012-13: Yalnız ESBE'ye (eski genel ansiklopedi) dayanan Rus savaşı günleri akademik teyit bekliyor: Memleketeyn 1769-1774 ve 1788-1792, İbrail 1770, Kahul 1770, Floci 1806.
+- [ ] B-GEZI-OSMANLI3-3012-14: Bayburt, Demotika, İpsala ve Enez'in 1829'daki kısa Rus işgali çizilmedi (Chesney, Moltke gün verir; Bayburt iki kez el değiştirdi).
+- [ ] B-GEZI-OSMANLI3-3012-6: Hunzah ve Tlyarata (Avar Hanlığı) beyanlı boşluktur; motor boşluğu 1578-1606'da Osmanlı, sonra komşu rengiyle dolduruyor. Künye ister (MOTOR LİSTESİ; kök borç postit-257).
+- [ ] B-GEZI-OSMANLI3-3012-7: Necid'in güneyi (Dilem, Havta, Leylâ) 1819-08-13'ten sonra beyanlı boşluktur, haritada düz Osmanlı rengiyle dolar. Motor dolgusu (MOTOR LİSTESİ).
+- [ ] B-GEZI-OSMANLI3-3012-8: Aynı gün başlayıp biten küçük kareler: her Chrome oturumunun ilk bir ya da iki karesi yanlış boyayla gelebiliyor (1813-10-05 ve 1814-03-01 kareleri 1915 boyasıyla geldi, yeniden çekildi).
+- [ ] B-GEZI-OSMANLI3-3012-9: Larnaka (Tuzla) 1570-07-02 çıkarmasında Venedik görünür, Limasol geçer; çıkarma yerinin günü ayrı okunmadı.
+- [ ] B-GEZI-OSMANLI3-3012-11: Kareleri açılmamış günler: 1389-07-01, 1403-06-01, 1419-01-01, 1455-06-01, 1470-07-12, 1478-06-15, 1481-01-01, 1500-08-09, 1512-01-01, 1515-09-15, 1518-01-01, 1534-11-28, 1544-09-01, 1552-08-01, 1556-03-12, 1574-08-25, 1801-01-01, 1813-01-23, 1813-10-05, 1814-03-01, 1822-12-12; ayrıca 1595-10-23 – 1699-12-31 ve 1832-01-01 – 1849-05-01. 1700-01-01 – 1788-08-26 EMRELIC'te (dal gezi-osmanli4-3012).
+- [ ] B-GEZI-OSMANLI3-3012-10: Zile 1393-98, Necran ve Harc boşlukları beyanlıdır; kaynak bulunmadı.
