@@ -2067,18 +2067,23 @@ Hrvatska enciklopedija «Skadar»: Balšić 1361-1392, Osmanlı 1392-1396, Vened
 
 ## Ç-DOMEKE-3012 (30.12.2026) — Dömeke 1388-1394 sahibi — AÇIK
 Atlas: Katalan 1318 → 02.05.1388, sonra Bizans, Osmanlı 01.01.1394. W. Miller, The Latins in the Levant (1908), s.346: 1393’te Bayezid kaleyi Meteora «Kralı Joseph» adına vali olan Sırp Stephen Doukas Chlapen’den aldı. Hakemli araştırma: yapılmadı (B-ABI-OSMANLI-3012-6).
+Ç-3012 turu: ikinci kaynak okunamadı. Okunmayan: Oxford tezi «Thessaly 1266-1393» (ora.ox.ac.uk, 403), TIB 1, Loenertz. Kayıt kaldı.
 
 ## Ç-TEBRIZ-3012 (30.12.2026) — Tebriz 1747-1763 sahibi — AÇIK
 Atlas: Afşar. dergipark article-file/3645251: 1750 sonundan Azad Han Afgan, 1757-1759 Kaçar Muhammed Hasan Han, 1763 Kerim Han. İkinci bağımsız kaynak okunmadı.
+Ç-3012 turu: ikinci bağımsız akademik kaynak okunamadı. Okunan: Bakihanov text5 (yalnız genel: Azerbaycan Muhammed Hasan Han'a geçti, gün/yıl Tebriz için yok). Okunmayan: Perry 1979 (ücretli), Ghasemi 2021 (hsow.journal.araku.ac.ir), article-file/3645251 (bu turda 429). Kayıt kaldı.
 
-## Ç-BEHISNI-3012 (30.12.2026) — Behisni 1155-1186 — AÇIK
+## Ç-BEHISNI-3012 (30.12.2026) — Behisni 1155-1186 — AÇIK (veri uygulanmadı)
 Atlas: Zengî 1155-1173, boşluk 1173-1186. M. Alican, MKÜ SBE 11/27 (2014): 1156 Selçuklu geri aldı, 1157-1166 el değiştirdi, Nûreddîn 1172-73'te kalıcı aldı, sonra Eyyûbî. İkinci kaynak okunmadı.
+Ç-3012 turu: Çağatay Gençtürk, GTTAD 1/1 (2019) (article-file/630034, okundu): Nûreddîn Behisni'yi aldı, Kılıç Arslan 1165'ten sonra geri aldı, Nûreddîn 1173 te yeniden aldı. M. Alican'ın (önceki turda okunan) 1172-73 kalıcı Zengî alışıyla birlikte 1173-1186 boşluğunun başı sınanmalı; 1174 sonrasının sahibini gösteren ikinci kaynak okunmadı. Kayıt başka turda düzeltmede olduğu için veriye dokunulmadı.
 
 ## Ç-KUTAHYA-3012 (30.12.2026) — Kütahya 1180/1182 ve 1182-1204 — AÇIK
 Atlas: Selçuklu 28.05.1180-1182, boşluk 1182-1204. A. Kolay, DPÜ SBD 73 (2022): Selçuklu fethi 1182, 1196'ya dek; sonra Bizans. İkinci kaynak okunmadı.
+Ç-3012 turu: ikinci kaynak okunamadı. F. İnce 2019 (article-file/854375) açıldı, 1180-1196 için Kütahya bilgisi yok; article-file/543384 ve 4193225 429 verdi. Kayıt kaldı.
 
-## Ç-CIZRE-3012 (30.12.2026) — Cizre 1085-1108 sahibi — AÇIK
+## Ç-CIZRE-3012 (30.12.2026) — Cizre 1085-1108 sahibi — AÇIK (1085 için karar hazır, veri uygulanmadı)
 Atlas: boşluk. İbn Şeddâd (çev. H. Güneş, 2011): 1085-1092 Selçuklu, 1092-1094 Mervânî, 1094-1107 Çökermiş. İkinci bağımsız kaynak okunmadı.
+Ç-3012 turu: 1085 Selçuklu alışı iki bağımsız okunmuş kaynakta: A. Yaz 2021 (dergipark article-file/1609299: kuşatma sonunda Âmid, Meyyâfârikîn, Cizre düştü) ve S. Sâbân, çev. H. Güneş (article-file/116882: Melikşah zamanında 1085). Aynı Yaz: 1093'te son Mervânî Mansûr Cizre'ye döndü, ölümüne (486 ya da 489) dek orada kaldı; Çökürmüş'ün alış yılı ikinci kaynakta okunmadı. ÖNERİ: 1085-01-01 → en az 1092 buyuk-selcuklu. Kayıt başka turda düzeltmede olduğu için veriye dokunulmadı.
 
 ## Ç-URFA-3012 (30.12.2026) — Urfa 1095-1098 ve 1250-1260 — KAPANDI
 Atlas: büyük Selçuklu 1087-1098; Eyyûbî 1182-30.04.1250, boşluk 1250-1260. Kültür Araştırmaları D. 12 (2022): 1095-1098 Ermeni Thoros. İbn Şeddâd (çev. Güneş): 1251 sıralarında Ruha Halep Eyyûbîsinde. İkinci bağımsız kaynak okunmadı.
@@ -2086,12 +2091,15 @@ HAKEM (dal celiski-osmanli-3012). ① 1095-02-26 → 1098-03-10 urfa-toros-beyli
 
 ## Ç-AHISKA-3012 (30.12.2026) — Ahıska, Gürcü işgali günü — AÇIK
 Atlas: boşluk 30.10.1918-13.04.1919. S. Kurt, Karadeniz Araştırmaları 58 (2018): 05.12.1918. İkinci kaynak okunmadı.
+Ç-3012 turu: Gürcü işgali günü için ikinci kaynak aranmadı (Ahıska kayıtları aynı gün başka turda düzeltiliyordu). Kayıt kaldı.
 
-## Ç-AVLONYA-3012 (30.12.2026) — Avlonya 1282-1417 — AÇIK
+## Ç-AVLONYA-3012 (30.12.2026) — Avlonya 1282-1417 — KISMEN: 1417 atlas kalır; 1284 AÇIK
 Atlas: Napoli 1282-1284, Bizans 1284-1345, Sırp 1345-1378, Zeta 1378-1417. Treccani «Valona»: 1314 Bizans, 1337 Sırp, 1414 Osmanlı. Hrv. enc. «Vlora»: 1414 Osmanlı. Cahiers balkaniques ceb/3520: 1273-1297 Angevin, 1297-1345 Bizans, Temmuz 1417 Osmanlı. 1417/1414 ucu dahil hakem yapılmadı; değiştirilmedi.
+HAKEM (dal celiski-osmanli-3012): 1417: TDV avlonya + Cahiers balkaniques ceb/3520 (yeniden okundu, Temmuz 1417) ↔ Treccani + Hrv. enc. 1414: ikiye iki, TDV yılı kalır. 1345: ceb Sırp dönemini 1345'ten başlatır, kayıttaki TIB ile aynı; Treccani 1337 tek. AÇIK: Bizans dönüşü atlas 1284 (TDV kruya) ↔ ceb 1297 ↔ Treccani 1314: iki karşı kaynak aynı yılı vermiyor, atlas kalır. Okunmayan: Ducellier; Kiesewetter 2015 (yalnız kayıttaki alıntı). Veri değişmedi.
 
-## Ç-MORA-3012 (30.12.2026) — Mora despotluğunun başı — AÇIK
+## Ç-MORA-3012 (30.12.2026) — Mora despotluğunun başı — KAPANDI: 1349 (atlas kalır)
 Atlas 1349. Treccani «Mistra»: 1348. Tek kaynak.
+HAKEM (dal celiski-osmanli-3012): TDV mora 1349 (kayıttaki alıntı) + École française d'Athènes, «Architecture et pouvoir» (books.openedition.org/efa/15052, okundu): Manuel Mistra'ya 1349'da yerleşti, despotluk yılları 1349-1355 diye sayılır. Treccani 1348 tek kaldı. Veri değişmedi.
 
 ## Ç-SAMAHI-3012 (30.12.2026) — Nâdir'in Şemâhî'yi alışı — KAPANDI: 17.08.1734
 Atlas ve TDV sirvan alıntısı: 17.08.1733 (m-013446). dergipark article-file/235371: 24.08.1734. article-file/2565971: 1734 (gün yok). Yıl için iki kaynak 1734; gün tek kaynakta. Değiştirilmedi.
