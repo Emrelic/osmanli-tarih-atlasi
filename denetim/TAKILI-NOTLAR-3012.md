@@ -63,3 +63,32 @@ Sayılar: -=1, a=1, b=6, c=4, d=45 · toplam 57
 | #678 | - | - | d | görev dışı (başka makine/oturum) |
 | #679 | - | - | d | görev dışı (başka makine/oturum) |
 | #680 | - | - | a | bu turda Lille, Köln, Mainz yazıldı; Laon, Mons, Namur açık |
+
+## Ek tur (30.12.2026)
+
+- #680: EMRELIC'in notu; veri ve m-941001..005 geri alındı (7d97d72aa). Tablodaki "a" satırı geçersiz.
+- #525: ertelenen p525-fr-mrt hattı geri eklendi (1a012b63d).
+- #644, #646: veri değişikliği yok (bkz. BORC-DEFTERI B-TAKILI-3012).
+
+## `not:cozuldu` ama mutabık olmayan 16 not: yalnız okuma kontrolü
+
+Ölçüm: origin dalları (git fetch sonrası), commit varlığı ve kayıt / diff taraması. Haritada ve kaynak metinde doğrulama YAPILMADI; denetle koşmadı. Nota yazılmadı.
+
+| Not | Nerede | Düzeltme orada mı |
+|---|---|---|
+| #630 | main (bfbdb24211, 1699efd467) | evet, m-630001. Yorum "main'de değil" diyor, artık main'de |
+| #632 | main (267f601e7a, 1699efd467) | evet, Çunâr g:0 k:4, m-632001 |
+| #638 | postit-kasa-2912e 58537cbcda | evet, Böğürdelen 1281-1284-1319-1471 |
+| #649 | gezi-orta-3012 | evet, Cenova ve Lucca zinciri, m-930203..205 (yorumda hash yok) |
+| #651 | postit-havva-3012 | evet, m-200083 1363; 9f4c534e2, 6063cdc04, e66071a70 var |
+| #655 | postit-kasa-3012 c86ef8fca1 | evet, Alasonya işgali 22.10.1912 |
+| #656 | postit-kasa-3012 9dfcdf40cb | evet, Bilecik 23.03-01.04.1921 |
+| #659 | postit-kasa-3012 3ec2aa4b7a, 593fea1cd2 | evet, Sarp isg: |
+| #664 | postit-664-havva ve site-kodu-3012, 5705ba64c | evet, js/app.js diff'i var |
+| #665 | postit-665-havva f04160b70 | evet, Dole zinciri ve isg, 7 madde, index.html satırı |
+| #666 | main (506ddf9dd, 0c37d914c) | veri main'de; yorum "bayat koşu" diyor |
+| #672 | postit-kasa-3012 74c7616029 | evet, Romen işgali 04.08-15.11.1919 |
+| #673 | postit-kasa-3012 6e17e45d4c | evet, 16 odak_yer satırı |
+| #675 | postit-kasa-3012 d38874ac4d | evet, js/app.js diff'i var (tarayıcıda sınanmadı) |
+| #676 | gezi-orta-3012 | isg kayıtları var (Haarlem, Stavoren, Lahey, Hulst, Udenhout 26.10.1944 görüldü); 20 ucun tümü tek tek sayılmadı |
+| #677 | postit-havva-3012 | evet, m-012567 1655-05-20, Port Royal kur 1655-05-20 |

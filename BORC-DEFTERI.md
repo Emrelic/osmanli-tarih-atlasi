@@ -3215,3 +3215,9 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - #680: Koblenz (12.12.1918 ABD, Schlemmer/LVR okundu; devir ve bitiş günü okunmadı), Aachen (Belçika/Fransa, gün çelişik), Trier, Bonn yazılmadı.
 - #680: Köln bitişi 26.01.1926 (LVR Zeittafel okundu); 31.01.1926 yalnız arama özetinde görüldü, okunmadı.
 - #644, #646: kalan yerler bu turda denenmedi.
+
+## B-TAKILI-3012 (30.12.2026, ek tur)
+- #644 Süveyş: M. Abd el-Raziq, J. Marchand, C. Somaglino (MOM Éditions, books.openedition.org/momeditions/16361) okundu: el-Kulzum 11. yy'da geriledi, Eyyûbî seramiği var. 1243 sahibini söyleyen cümle yok; veri değişmedi.
+- #644 Feremâ: Treccani (Pelusio) Arap fethinden sonra tam terk diyor; arama özetleri 9.-12. yy arasında çelişiyor (okunmadı). Yerin 1243'te varlığı belirsiz; veri değişmedi.
+- #646 Kruja, Silistre, Tutrakan, Hırsova, Maçin, Lofça, Semendire, Ćuprija: arandı, 1243 sahibini veren okunmuş akademik metin bulunamadı. Treccani Silistra, Kruja, Lovec sayfaları metin vermedi (okunmadı). Semendire/Ćuprija yöresinde 1240'ların sahibi arama özetine göre tartışmalı (Madgearu, The Asanids; okunmadı).
+- #525: p525-fr-mrt geri eklendi; denetle koşmadı, kapıda ölçülecek.
