@@ -181,7 +181,7 @@ window.KRONOLOJI_COK_RUSYA = [
   yer_id:"Samarovo", gun:"1637 (kaynak yıl verir)",
   d:"İrtiş'in Ob'a kavuştuğu yerde posta ve menzil durağı (yam) olarak Samarovo kuruldu.",
   kaynak:"Bolşaya Rossiyskaya Entsiklopediya (BRE), \"Hantı-Mansiysk\" old.bigenc.ru/geography/text/4729366 — sayfa açılamadı (401/403), arama özetinden okundu [özet]" },
-{ kimlik:"m-012373","toprak":true,  t:"1638-01-01", b:"Verhoyansk kurulduğu yıl — Yana ırmağında Rus karakolu", tur:"kurulus", onem:1, dunya:1, kapsam:"ic",
+{ kimlik:"m-012373","toprak":true,  t:"1638-01-01", b:"Verhoyansk kuruldu — Yana ırmağında Rus karakolu", tur:"kurulus", onem:1, dunya:1, kapsam:"ic",
   devlet:"rusya", etiket:["kurulus", "sibirya", "genisleme", "konu-askeri", "konu-idari"],
   yer_id:"Verhoyansk", gun:"1638 (kaynak yıl verir)",
   d:"Postnik İvanov'un seferiyle Yana ırmağı boyunda Verhoyansk kurulmaya başlandı; Yana ve İndigirka havzasına uzanan kürk vergisi ağının parçası oldu.",

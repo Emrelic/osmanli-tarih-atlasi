@@ -400,7 +400,7 @@ window.KRONOLOJI_JAPONYA = [
 { taraflar: ["meiji-japonya", "rusya"], kimlik:"m-016690", t:"1905-09-05", b:"Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"",
-  d:"[Meiji dönemi] ABD Başkanı Theodore Roosevelt'in arabuluculuğuyla New Hampshire'da imzalanan antlaşmayla Rusya, Kore'deki Japon nüfuzunu tanıdı, Güney Sahalin'i ve Liaodong kirasını (Port Arthur dahil) Japonya'ya bıraktı; savaş tazminatı alınamaması Japon kamuoyunda hayal kırıklığı yaratıp Hibiya Ayaklanması'nı tetiklese de, antlaşma Japonya'nın büyük güç statüsünü uluslararası hukukla tescillemiş oldu. (Portsmouth, ABD'de — proje kapsamı dışı.)",
+  d:"ABD Başkanı Theodore Roosevelt'in arabuluculuğuyla New Hampshire'da imzalanan antlaşmayla Rusya, Kore'deki Japon nüfuzunu tanıdı, Güney Sahalin'i ve Liaodong kirasını (Port Arthur dahil) Japonya'ya bıraktı; savaş tazminatı alınamaması Japon kamuoyunda hayal kırıklığı yaratıp Hibiya Ayaklanması'nı tetiklese de, antlaşma Japonya'nın büyük güç statüsünü uluslararası hukukla tescillemiş oldu.",
   kaynak:"National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html (19.12.2026 okundu). Kaynağın verdiği: 5 Eylül 1905", yer_kon:[43.08,-70.76] },
 { taraflar: ["japon-kore", "meiji-japonya", "joseon"], kimlik:"m-016778","toprak":true,  t:"1910-08-29", b:"Japonya Kore'yi ilhak etti", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","toprak-kazanc","konu-askeri"],
