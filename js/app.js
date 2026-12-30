@@ -2135,6 +2135,11 @@ function atlamaBasla(once, simdi) {
   a.bas = performance.now(); a.yil = idxTarih(simdi).y; a.adim = 0; a.cizildi = false;
   a.renkHazir = a.parcaHazir = 0; a.yavas = false; a.gizli = {}; a.borc = {};
   ATLAMA_RENK.concat(ATLAMA_CIZGI).forEach(function (ad) { a.gizli[ad] = 1; });
+  // Eski günün süren yaslaması, renkler yazıldıktan sonra bitip yeni günün gövdelerine yazmasın.
+  if (typeof _dYaslaIsi !== "undefined") {
+    if (_dYaslaIsi) { _dYaslaIsi = null; _dYaslaGosterge(false); }
+    _dYaslaImza = null;
+  }
   harita.getContainer().classList.add("atlamada");
   harita.triggerRepaint();
   requestAnimationFrame(function () { setTimeout(function () { a.cizildi = true; _atlamaBak(); }, 0); });
@@ -3182,11 +3187,6 @@ var ISARETCI_KUTUK = [];
     return _remove.call(this);
   };
 })();
-
-// HIZ-3012: MapLibre 5 Safari dışında TEK işçi açar (ölçüldü: 10 çekirdekte 1) ⇒ devlet · dolgu ·
-// kenar · tâbi kaynaklarının karoları tek sırada kesiliyordu. Safari'deki kendi ölçüsü (≤3) uygulanır.
-maplibregl.setWorkerCount(Math.max(maplibregl.getWorkerCount(),
-  Math.min(3, Math.floor((navigator.hardwareConcurrency || 2) / 2))));
 
 var harita = new maplibregl.Map({
   container: "harita",
