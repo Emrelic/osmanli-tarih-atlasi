@@ -642,7 +642,7 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Maria Theresia'nın imzaladığı bu ferman, Macaristan'da eğitim sistemini ilk kez merkezî bir çerçeveyle düzenledi ve devlet denetimine aldı; Nagyszombat Üniversitesi'nin tıp fakültesiyle birlikte Buda'ya taşınması da aynı reform dalgasının parçasıydı.",
   kaynak:"akademik: Evans (2006), s. 204-206", yer_id:"Viyana" },
 
-{ kimlik:"m-014041","toprak":false,  t:"1784-05-11", devlet:"macaristan-habsburg", b:"II. József'in Macarcayı idare dilinden kaldırıp Almancayı getirmesi", tur:"reform", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-014041","toprak":false,  t:"1784-05-11", devlet:"macaristan-habsburg", b:"II. József'in Latince yerine Almancayı idare dili yapması", tur:"reform", onem:4, dunya:2, kapsam:"ic",
   etiket:["reform","kriz","idari","konu-siyasi","konu-idari","konu-islahat"],
   yer_id:"", kapsam_genis:true,
   d:"II. József, imparatorluk çapında idareyi tekleştirmek amacıyla Almancayı resmî idare dili ilan etti ve aynı yıl Kutsal Taç'ı sembolik olarak Budin'den Viyana'ya taşıttı; bu iki adım Macar soylularında derin bir tepki uyandırdı ve 1790'da reformların geri alınmasına giden yolu açtı.",

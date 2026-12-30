@@ -43,3 +43,10 @@ Açık: 002/003 ve 005/006 mükerrer · 002 Aralık 1526 boyası, 004 Zápolya i
 Düzeltildi: 019 okura görünen iç not · 015 Linz günü Habsburg 025 ile aynılandı (16.12.1645).
 Açık: 021/022, 026/027 ve iki Linz kartı mükerrer · 016 Nógrád yalnız yıl · 019/020 kamera geniş · 028, 029 metin (şüpheli).
 
+## Macaristan-Habsburg 039-042 (bakılan 42/42)
+Düzeltildi: 041 başlık (kaldırılan idare dili Latinceydi).
+Açık: 042 reformların geri alınması bir kartta 28, ötekinde 30 Ocak 1790.
+
+## Toplam
+Bakılan 164/164 kare tam boy, kolaj yok (Venedik 62, Habsburg 60, Macaristan-Habsburg 42). Koordinatörün verdiği sayılar (122, 224) madde toplamıdır; burada 1526-1791 arasındaki kareler çekildi.
+
