@@ -3088,3 +3088,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-IRAN2-3012-8 (ŞÜPHELİ, karar): m-009425 «Kıbrıs 1426'dan vasal» diyor; haritada Kıbrıs 1426-1489 düz `kibris-krallik` (tâbi/himaye işareti yok). Himaye kuralı (CLAUDE.md) `v:` gerektirir; akademik kaynakla yazılmalı.
 - [ ] B-GEZI-IRAN2-3012-9 (EMİN): «Cürcân» bölge noktası (37.1, 56.3) 1281 sonrası dönemsiz; 1911/1921 görünümünde Gürgân doğusunda boyasız küçük kare (delik). Lübnan (-2) ile aynı sınıf.
 - [ ] B-GEZI-IRAN2-3012-10 (EMİN, veri eksik): İran'da 1914-18 işgal katmanı yok; Tebriz/Urmiye/Kirmanşah `isg`lerinde yalnız 1827 ve 1941. «1918-09-02 Osmanlı kuvvetleri Tebriz'e girdi» ve «1917 Kirmanşah boşaltıldı» maddelerinde haritada işgal görünmüyor. Kaynaklı `isg` dilimleri gerek.
+### B-GEZI-IRAN2-3012 ikinci tur (30.12.2026)
+- Çözüldü: -2 (Lübnan, Abila), -4 (Hille), -7 (Remle/Şeyzer), -8 (Kıbrıs `tabi:`), -10 (Osmanlı tarafı), -1 (üretici; `devirler.js` sonraki üretimde). -9 Cürcân origin/bit-yasayan-3012'de çözülmüş.
+- [ ] -11: 1914-18 İran'da Rus ve İngiliz `isg:` dilimleri ile 1915 Tebriz/Urmiye Osmanlı girişi (Ocak 1915; kaynaklar 12 vs 17 Ocak) yazılmadı. `isg d:"osmanli"` boyaması motorda ölçülmedi.
+- [ ] -12: «1918-09-02 Tebriz'e girdi» maddesi Budak'la çelişiyor (8 Haziran giriş, 23 Ağustos 11. Fırka); madde değiştirilmedi.
+- [ ] -13: Diyarbakır 1353/1364, Musul 1366 (Wing, The Jalayirids; OAPEN indirmesi hata verdi, okunmadı), Tiflis 1521 (araştırılmadı). Tebbes 1353-81 `kert` dilimi dayanaksız: `kaynak:` Meyyâfârikîn boşluk notunu taşıyor.
+- [ ] -14: Vâsıt/Basra 1411-1416 Döndü Hatun (Celâyirli) idaresinde (Delibalta 2026); veride 1411'den Karakoyunlu. Hille 1421-23 ara dönemi Karakoyunlu bırakıldı.

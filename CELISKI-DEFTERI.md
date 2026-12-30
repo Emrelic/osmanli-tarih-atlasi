@@ -1840,3 +1840,6 @@ Ek (TDV «Kirman», TDV okuması HAVVA 30.12.2026 (denetim/TDV-IRAN-3012.md, dal
 
 ## Ç-TAHRAN-MIHMANDUST — Mihmândûst savaşı: 1141 (1728) ↔ 1729 (B-GEZI-IRAN-3012-15, 30.12.2026) — AÇIK
 TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapıp İsfahan'a döndü · A. Sadat (Vakanüvis 2017, DergiPark 290564) ve genel kronoloji: 1729. Atlas verisine gün yazılmadı.
+
+## Ç-ISFAHAN-1722-B — tek karar (gezi-iran2, 30.12.2026)
+İsfahan'ın Mahmud'a geçişi: TDV safeviler 10 Kasım (30 Muharrem 1135; m-013339) · CHI 7 25 Ekim (takvim belirsiz; okundu, 16.12) · Iranica 21/23/25 Ekim (403, okunmadı). KARAR: 16.12 hakem kararı geçerli, **1722-11-10** (TDV'ye karşı okunmuş ikinci bağımsız akademik kaynak yok). gezi-c-3012'deki `1722-10-25` galzay başlangıcı birleştirmede 1722-11-10'a çekilmeli; ikinci kaynak okunursa yeniden açılır.

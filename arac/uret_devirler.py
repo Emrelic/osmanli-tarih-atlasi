@@ -293,6 +293,16 @@ def olu_nokta_payi(Y, adlar, f, g, osm, petek_g):
     return unary_union([g, alinan.buffer(0.002)])
 
 
+def isgalci_adi(kimlik, f):
+    """`avusturya` işgalcisinin adı dönemine göre (anakronizm yok; gezi-iran2 30.12.2026)."""
+    if kimlik == "avusturya":
+        if f < "1804-08-11":
+            return "Habsburg Avusturya"
+        if f < "1867-05-29":
+            return "Avusturya İmparatorluğu"
+    return ISGALCI_AD.get(kimlik, kimlik)
+
+
 def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
     """`isg:` dönemlerinden `window.ISGALLER` kayıtlarını kurar.
 
@@ -366,7 +376,7 @@ def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
 
         renk = (BOYALAR.get(isgalci) or ("?", "#888888"))[1]
         cikti.append({
-            "id": isgalci, "ad": ISGALCI_AD.get(isgalci, isgalci),
+            "id": isgalci, "ad": isgalci_adi(isgalci, f),
             "renk": renk, "sahipRenk": sahip,
             "f": f, "t": t, "parca": yuvarla(g),
         })

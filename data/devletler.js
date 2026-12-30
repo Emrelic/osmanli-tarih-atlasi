@@ -581,7 +581,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"celayirli", ad:"Celâyirliler", tur:"devlet", bolge:"iran",
-  f:"1340-01-01", t:"1431-01-01", baskent:"Bağdat → Tebriz", harita:"celayirli",
+  f:"1340-01-01", t:"1431-11-09", baskent:"Bağdat → Tebriz", harita:"celayirli",
   ozet:"İlhanlı çöküşünün ardından Irak ve batı İran'da kurulan Moğol asıllı hânedan; Bağdat'ı 1410'da Karakoyunlu Kara Yûsuf'a kaptırdıktan sonra Basra-Hille hattında sürünerek 1431'de tasfiye edildi. (kaynak: TDV, madde: celayirliler)",
   kaynak:"celayirliler",
   kronoloji:[
@@ -1249,6 +1249,8 @@ window.DEVLETLER = [
 },
 { id:"kibris-krallik", ad:"Kıbrıs Krallığı (Lüzinyan)", tur:"krallik", bolge:"anadolu",
   f:"1192-01-01", t:"1489-02-26", baskent:"Lefkoşa", harita:"lusignan",
+  // tabi: R. Yiğit, «Esaretin Bedeli», Tarih ve Gelecek 9/3 (2023), s.625-639, DOI 10.21551/jhf.1352013: 1424-1426 seferleri sonunda ada Memlûklerin haraçgüzârı oldu. Başı Haziran 1426 (ay, m-009425); bitiş künye sonu.
+  tabi:[{f:"1426-06-01", t:"1489-02-26", ust:"memluk"}],
   ozet:"Haçlı kökenli Lüzinyan hanedanının krallığı (hanedan ömrü); 1192'de kuruldu, son kraliçe Katerina Cornaro'nun 26 Şubat 1489'da feragatiyle Venedik'e devredildi — Osmanlı fethi (1571) bundan 82 yıl sonradır.",
   kaynak:"kibris",
   kronoloji:[

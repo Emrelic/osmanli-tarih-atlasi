@@ -710,11 +710,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Sultan Ahmed Celâyir'in torunu olan Hüseyin, 827 (1424) yılında son hükümdar olarak tahta geçti ve bazı yerleri geri almayı başardı. Doksan yıllık hânedanın son toparlanma denemesidir ve yedi yıl sürecektir.",
   kaynak:"celayirliler" },
 
-{ taraflar: ["celayirli", "karakoyunlu"], kimlik:"m-009481","toprak":true,  t:"1431-01-01", b:"Hille Kalesi düştü — Celâyirli hânedanı son buldu", gun:"1431", ic_not_gun:"1431 — yıl hassasiyeti · TDV `celayirliler`, `ilhanlilar`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["son","askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
-  yer_id:"Hille",
-  d:"II. Hüseyin, Karakoyunlu Şah Muhammed b. Kara Yûsuf'un saldırısına mâruz kalınca Hille Kalesi'ne kaçtı. Uzun bir kuşatmadan sonra Karakoyunlular kaleyi ele geçirip Hüseyin'i öldürdüler (1431) ve Celâyirliler hânedanı son buldu. İlhanlı mirasının en uzun ömürlü ardılı, doksan bir yıl sonra Türkmen bir devletin eliyle kapanmıştır.",
-  kaynak:"celayirliler" },
+
 
 { kimlik:"m-008667","toprak":false,  taraflar:["celayirli"], t:"1370-01-01", b:"Celâyirli döneminde Irak'ta Türkçe ikinci dil hâline geldi", gun:"1370", ic_not_gun:"1370 — yıl hassasiyeti · TDV `celayirliler`, `ilhanlilar`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kultur",
   onem:3, dunya:2, kapsam:"ic", etiket:["kultur","dil","demografi","goc","konu-kultur","konu-demografi"],
