@@ -92,7 +92,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Deutsche Biographie / NDB 'Philipp der Großmütige' (deutsche-biographie.de/pnd11859382X.html, okundu): '† 31.3.1567 Kassel'; «in seinem letzten Testament (1562) die Aufteilung des Landes unter seine Söhne verfügte» · Philipps-Universität Marburg, 'Landgraf Philipp' (uni-marburg.de/de/universitaet/profil/geschichte/landgraf-philipp, okundu): «Philipps Testament zog die Teilung Hessens unter die vier Söhne … nach sich» · hassasiyet: GÜN" },
 
 // ---------------- A · Schwerin (Mecklenburg Dükalığı) ----------------
-{ taraflar: ["mecklenburg-dukaligi"], kimlik:"m-008561","toprak":true,  t:"1358-12-01", k:"antlasma", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["mecklenburg-dukaligi"], kimlik:"m-008561", "ic_not_birlesim":"MUKERRER-3012-T2 (30.12.2026), silinen: m-200122 1358-12-01 «Albrecht II Schwerin kontluğunu satın aldı» (kronoloji_bosluk1219_b.js); kaynağı: NDB 16 (1990), 'Mecklenburg', deutsche-biographie.de/sfz59704.html (AÇILDI) — «1358 kaufte Albrecht II. die Grafschaft Schwerin» · ic_not: Yalnız yıl [gün teyitli] TARİH (30.12.2026 HAVVA): ADB 1 'Albrecht II.' (deutsche-biographie.de/sfz56550.html): 1 Aralik 1358 antlasmasi (satis/rehin) Tek kaynak.","toprak":true,  t:"1358-12-01", k:"antlasma", onem:3, dunya:1, kapsam:"dis",
   yer_id:"Schwerin",
   b:"Schwerin Kontluğu anlaşmayla Mecklenburg Dükü II. Albrecht'in eline geçti",
   gun:"1 Aralık 1358",
