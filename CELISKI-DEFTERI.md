@@ -2474,4 +2474,8 @@ TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar
 
 ## Ç-KAYNAK-TEMIZLIK-3012-1 — Andrusovo Mütarekesi'nin günü, 1667 (30 Aralık 2026, kaynak-temizlik)
 
-Visuotinė lietuvių enciklopedija «Andrusovo paliaubos»: 30 Ocak 1667 (Jülyen; = 9 Şubat Gregoryen, atlas günü) · Treccani, Enciclopedia Italiana «Andrusovo»: 13 Ocak 1667. Gale ansiklopedisi (encyclopedia.com) de 30 Ocak der, dayanak sayılmadı. Atlas günü değiştirilmedi. İkinci bağımsız akademik kaynak aranmadı. SÜRÜYOR (m-012693, m-012694).
+Visuotinė lietuvių enciklopedija «Andrusovo paliaubos»: 30 Ocak 1667 (Jülyen; = 9 Şubat Gregoryen, atlas günü) · Treccani, Enciclopedia Italiana «Andrusovo»: 13 Ocak 1667. Gale ansiklopedisi (encyclopedia.com) de 30 Ocak der, dayanak sayılmadı. Atlas günü değiştirilmedi. İkinci bağımsız akademik kaynak aranmadı. SÜRÜYOR (m-012696; ikizler m-012691, m-012693, m-012694 ona birleşti).
+
+## Ç-KAYNAK-TEMIZLIK-3012-2 — Płock'un Alman idaresinden çıkışı, Ocak 1945 (30 Aralık 2026, kaynak-temizlik)
+
+Atlas: 17 Ocak 1945; bu Varşova'nın günüdür (m-018407), Płock'a beyanlı yaklaşıklıkla verilmişti · B. Jędrzejewski, «Ostatnie dni okupacji hitlerowskiej w Płocku», Notatki Płockie 15/1 (1970), s. 8-9: Sovyet birlikleri 21 Ocak 1945 sabahı girdi (tek tanık anlatısı). Karar (koordinatör): 17 Ocak kalır, beyan yazılır. İkinci akademik kaynak bulunursa yeniden açılır. AÇIK.

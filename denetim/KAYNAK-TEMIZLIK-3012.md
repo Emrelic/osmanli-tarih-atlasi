@@ -17,4 +17,4 @@
 ## 3. Ek (30 Aralık 2026 akşam)
 - TDV/Iranica’ya dayanan kayıtlar: denetim/TDV-YENIDEN-OKU-3112.tsv (siteye istek atılmadı; ajan kaydı, commit ve atıf eşlendi).
 - Płock ve Waimea atıfları: denetim/KAYNAK-TEMIZLIK-BIRLESIK9-3012.patch (taban origin/birlesik9-3012, `git apply`; yalnız kaynak/ic_not).
-- Andrusovo: m-025806 ve m-012691 1667-02-09’a taşındı.
+- Andrusovo: m-025806 1667-02-09’a taşındı; m-012691, m-012693, m-012694 silindi, bilgileri m-012696’ya geçti (ic_not_birlesim). m-012697 ayrı kaldı.
