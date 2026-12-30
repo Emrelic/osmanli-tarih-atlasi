@@ -90,3 +90,4 @@ m-964003	YENI	1888-12-09	olaylar_ek10.js	Avsa sultanı Danakil kıyısını İta
 m-964004	YENI	1862-03-11	kronoloji_sinir_afrika.js	Fransa Danakil reislerinden Obok’u satın aldı
 m-964005	YENI	1878-07-12	olaylar_ek10.js	Kıbrıs’ın idaresi İngilizlere teslim edildi
 m-964006	YENI	1914-11-05	olaylar_ek10.js	İngiltere Kıbrıs’ı ilhak etti
+m-964007	YENI	1884-09-21	kronoloji_sinir_afrika.js	Tacûra sultanı ülkesini Fransa’ya bıraktı

@@ -4023,4 +4023,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-GEZI-OSMANLI10-3112-6: Kıbrıs: Osmanlı 05.11.1914’e dek, 12.07.1878’den İngiliz idaresi (`isg:`), Bosna kalıbı; genel koordinatör kararı. 10 yer; Athienu ve Avgoru 1960’ta başladığı için değişmedi (m-964005, m-964006).
 - [ ] B-GEZI-OSMANLI10-3112-7: Morogoro, Kilosa ve Mpvapva 1281-1890 kaynaksız `nyamvezi`; Nyamvezi yurdu Tabora çevresidir. Doğru sahip okunmadı (m-015627).
 - [ ] B-GEZI-OSMANLI10-3112-8: Kapsama eksikleri: Sayan-Altay’daki Kapsama 348 noktaları 1886’da başlıyor (veri setinin ilk yılı), öncesi boş (m-016192); Viktorya’nın doğu dağları 1851’den (m-015705); 72. enlemin kuzeyindeki Kanada adaları 1.9.1880’den (m-016210; Sverdrup adaları ayrı bakılmalı). Kaynaklı nokta gerekiyor.
-- [ ] B-GEZI-OSMANLI10-3112-9: Tacûra’nın Fransa’ya geçişi kayıtta 1884-01-01; Hertslet no. 184 antlaşmayı 21 Eylül 1884’e koyar (metni okunmadı).
+- [x] B-GEZI-OSMANLI10-3112-9: Tacûra 21 Eylül 1884’ten Fransa (Hertslet no. 184, metni okundu 30.12.2026; m-964007, birlesik11).
+- [ ] B-GEZI-OSMANLI10-3112-10: Afar reisliklerinin künyesi yok (Tacûra sultanlığı; ~1700’den sonra ayrı Raheyta sultanlığı: Soulé dn. 6, Hertslet no. 109). Obok 1577-1862 ve Tacûra 1577-1884 bu yüzden boşluktur. ~1700 sonrası Obok’un Tacûra’ya mı Raheyta’ya mı bağlı olduğu okunmadı.
