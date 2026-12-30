@@ -13,3 +13,10 @@
 - AÇIK: Girit maddesi 1830-01-01, harita 1830-11-01'de değişiyor; TDV «Girit» tevcih günü vermiyor (BORÇ).
 - Gözlem: 1831-10-31'de aynı olay iki madde (#1 detaysız "Birinci Mısır Krizi", #2 "İbrâhim Paşa'nın Suriye'ye girmesi"); silinmedi.
 - Bakılan kareler: 002, 010-012, 016, 018 dahil 20 kare. Halîl boşluğu (#682) sürüyor.
+
+## misir-kavalali 41-60 (1832-07-08 .. 1840-11-03)
+
+- DÜZELTİLDİ (0767bfacc0): 1832-33 Mısır ordusu işgali Konya, Karaman, Ereğli, Kütahya, Afyon'da `v:` (tâbi) yazılmıştı; `isg:` oldu (d: zaten kesintisiz).
+- Bakılmalı: Silifke ve Mersin'deki "İçil mütesellimi" `v:` bırakıldı (idarî atama).
+- İlk çekimde bütün kareler `ODAK_AYARLA is not defined` verdi (sayfa tam yüklenmeden); ikinci çekim temiz.
+- Halîl boşluğu (#682) sürüyor.
