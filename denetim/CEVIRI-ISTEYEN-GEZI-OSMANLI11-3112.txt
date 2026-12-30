@@ -1,0 +1,4 @@
+m-965001	YENI	1879-04-21	olaylar_ek10.js
+m-016928	d	1913-08-31	olaylar_ek12.js
+m-028851	b	1913-08-31	devletler.js (künye)
+garbi-trakya	ad_donem		devletler.js (yeni dönem adı: Garbî Trakya Hükûmet-i Muvakkatesi)
