@@ -1956,3 +1956,11 @@ VLE «Daugpilis» ve «Naujinis»: 1281-1313 Litvanya, Jersika karşılığı. E
 - TDV `nusaybin`: 'Mütareke döneminde önce İngiliz, ardından Fransız kuvvetleri tarafından işgal edilen şehir' (gün yok).
 - BELLEK Uluslararası Tarih ve Kültür Araştırmaları Dergisi 4/2 (2022), s.174 çevresi (PDF s.7): Nisan 1919'da İngiliz Mısır Başkomutanlığı Tel Abyad'ın doğusunu işgal edemeyeceğini bildirdi; 'Nusaybin'in işgal edilmemesi'. https://dergipark.org.tr/en/download/article-file/2624838 (yalnız ilgili bölümler okundu; yazar adı çıkarılmadı).
 - Atlas: isg fransa 1918-10-30..1921-10-20, kaynağı 'veriden devralındı — kaynaksız'. Veri DEĞİŞTİRİLMEDİ; gün veren akademik kaynak bulunamadı. AÇIK.
+
+## Ç-AGRA-BASKENT — Delhi Sultanlığı başkentinin Agra'ya taşınma yılı (30 Aralık 2026, HAVVA, #653)
+
+HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1502 seferi dönüşü · TDV delhi-sultanligi: 1506 · Encyclopaedia Iranica «Agra» (Antigravity açtı): yeni kalenin temeli 911/1505. Atlas 1506 (m-038665) korundu; hakem sonucu yok, AÇIK.
+
+## Ç-FRANSKONTE-1556 — Franş-Konte'nin İspanyol koluna geçiş yılı (30 Aralık 2026, HAVVA, #665)
+
+1555/1556/1558 adayları; atlas 1556 (m-980668: Universalis «Franche-Comté», M. Weis). Kaynakların hangisinin hangi yılı verdiği m-980668 kaynağı dışında kayda geçmedi; hakem sonucu yok, AÇIK.

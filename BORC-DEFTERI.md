@@ -3393,3 +3393,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - #535 (30.12 devam, KASA): Zlatoust yazıldı (13.07.1919). Perm: bitiş 1 Temmuz 1919 bashenc «Восточный фронт»ta var, Kolçak başlangıcı (Aralık 1918) için okunan kaynak yok, yazılmadı. Yekaterinburg: arandı, hakemli/ansiklopedik gün bulunamadı (popüler dergi 14.07 diyor, alınmadı). cyberleninka 403, bigenc 401: yeniden gidilmeyecek. Öteki yerler ARANMADI.
 - #535 (30.12, KASA): Kurgan ve Petropavlovsk giriş günü arandı; çıkanlar yerel tarih/popüler site (history.kurgan.pro, ural-eurasia.ru), akademik kaynak bulunamadı. Veri değişmedi.
 - #682 (30.12, KASA): Beyrut kuzeyi delik; olası sebep yan yana ölü+sahipsiz noktalar (Gubla, Lübnan) motorun %90 kuşatma eşiğine takılıyor (koddan okundu, sınanmadı). Motor penceresi ya da Cübeyl zinciri bekliyor. AÇIK.
+
+- **B-HAVVA-1230-654** · Rethel noktası eklendi (postit-654-havva c8dc9d635), `fransa` beyanlı yaklaşıklık: 1420-35 fiilî tabiiyet **okunamadı** (HathiTrust 403, FranceArchives boş); Mézières eklenmedi; Laon'un 1420-29 `fransa` oluşu bakılmalı. Not #654 araştırılıyor.
+- **B-HAVVA-1230-665 devam** · Dole zinciri yazıldı (postit-665-havva f04160b70), not çözüldü/koşu bekliyor; Vesoul, Pontarlier, Salins noktası yok.
+
+- **B-HAVVA-1230-651** · #651'in dört maddesi işlendi; bosluk1219 dosyalarında Britannica 1911 / Catholic Encyclopedia dayanaklı öteki maddeler **taranıp düzeltilmedi**.

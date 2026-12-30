@@ -1149,14 +1149,15 @@ window.YERLESIMLER_AMERIKA = [
 // k gerekçesi: Porto Riko'nun idari başkenti (1521'den) — k:1
 
 { ad:"Spanish Town (Villa de la Vega)", tur:"sehir", lat:17.9911, lon:-76.9574, g:0, k:1, kur:"1534-01-01",
-  s:[{f:"1534-01-01",t:"1655-05-10",d:"ispanya"},
-     {f:"1655-05-10",t:"1962-08-06",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Jamaika, Birleşik Krallık'tan bağımsız oldu; Kingston, Spanish Town ve Port Royal bağımsız devlete geçti.» (1962-08-06, yer kolu) kaynağı — Jamaica Independence Act 1962 (UK); Library of Congress Country Studies, Jamaica · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1962-08-06",t:"2000-12-31",d:"jamaika",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
+  s:[{f:"1534-01-01",t:"1655-05-20",d:"ispanya"},
+     {f:"1655-05-20",t:"1962-08-06",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Jamaika, Birleşik Krallık'tan bağımsız oldu; Kingston, Spanish Town ve Port Royal bağımsız devlete geçti.» (1962-08-06, yer kolu) kaynağı — Jamaica Independence Act 1962 (UK); Library of Congress Country Studies, Jamaica · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1962-08-06",t:"2000-12-31",d:"jamaika",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
 // kaynak: Jamaica National Heritage Trust; Clinton V. Black, "History of Jamaica" (1958) —
 //         1534-1872 arası Jamaika'nın başkenti.
 // k gerekçesi: Jamaika'nın idari başkenti (1872'ye kadar) — k:1
 
-{ ad:"Port Royal", tur:"liman", lat:17.9370, lon:-76.8318, g:0, k:2, kur:"1655-01-01",
-  s:[{f:"1655-01-01",t:"1962-08-06",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Jamaika, Birleşik Krallık'tan bağımsız oldu; Kingston, Spanish Town ve Port Royal bağımsız devlete geçti.» (1962-08-06, yer kolu) kaynağı — Jamaica Independence Act 1962 (UK); Library of Congress Country Studies, Jamaica · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1962-08-06",t:"2000-12-31",d:"jamaika",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
+// #677: İngiliz dönemi çıkarma günü 20 Mayıs 1655 (Gregoryen; Jülyen 10 Mayıs). Kaynak: C. H. Firth (ed.), The Narrative of General Venables, Camden New Series 60 (1900), editör girişi ve dipnotu: «the landing at Jamaica was on May 10» (archive.org/details/narrativeofgener00venarich; Jülyen = Gregoryen 20 Mayıs) · Julian de Castilla anlatısı, Camden Third Series 34: «from May 20 of the year 1655, when the English laid seige to it» (makale başlığı, cambridge.org)
+{ ad:"Port Royal", tur:"liman", lat:17.9370, lon:-76.8318, g:0, k:2, kur:"1655-05-20",
+  s:[{f:"1655-05-20",t:"1962-08-06",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Jamaika, Birleşik Krallık'tan bağımsız oldu; Kingston, Spanish Town ve Port Royal bağımsız devlete geçti.» (1962-08-06, yer kolu) kaynağı — Jamaica Independence Act 1962 (UK); Library of Congress Country Studies, Jamaica · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1962-08-06",t:"2000-12-31",d:"jamaika",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
 // kaynak: Black (1958) — ana deniz/korsan üssü. 1692 depremi (7 Haziran) kentin 2/3'ünü yıktı
 //         ama egemenlik değişmedi.
 // k gerekçesi: deniz/korsan üssü — k:2
