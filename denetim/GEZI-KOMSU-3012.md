@@ -50,3 +50,6 @@ Açık: 042 reformların geri alınması bir kartta 28, ötekinde 30 Ocak 1790.
 ## Toplam
 Bakılan 164/164 kare tam boy, kolaj yok (Venedik 62, Habsburg 60, Macaristan-Habsburg 42). Koordinatörün verdiği sayılar (122, 224) madde toplamıdır; burada 1526-1791 arasındaki kareler çekildi.
 
+## Mükerrer birleştirme (koordinatör kararı)
+Silinen -> kalan: m-010818, m-010819 -> m-010820; m-010825 -> m-010824; m-011076, m-011077 -> m-011075; m-012878, m-012879 -> m-012877; m-013050, m-013053, m-013059 -> m-013049; m-013051 -> m-013055; m-013279, m-013283, m-013284 -> m-013278; m-013537, m-013540, m-013541 -> m-013536; m-038802 -> m-012471; m-038921 -> m-013969.
+Devlet künyesi kartları (devletler.js) ayrı devlet gözüyle yazıldığı için kaldı.

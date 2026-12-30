@@ -396,11 +396,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Mohaç'tan sonra Erdel voyvodası Szapolyai János, ulusal bir soylu meclisi tarafından kral seçildi; aynı yıl içinde bir başka meclis de Habsburglu Ferdinand'ı seçecek ve ülke iki rakip kralın hükümranlık iddiasıyla bölünecekti.",
   kaynak:"akademik: Engel (2001), s. 360-362" },
 
-{ kimlik:"m-010825","toprak":false,  t:"1526-12-17", devlet:"macaristan-habsburg", ic_not_ham_gun:"16-17 Aralık 1526, Pozsony — seçim günü kaynaklarda 16 (Wien Geschichte Wiki) ya da 17 (diyetin bitişi; `macaristan-habsburg` künyesi) Aralık", gun:"16-17 Aralık 1526 (gün kesin değil)", b:"I. Ferdinand'ın da kral seçilmesi — iki kral dönemi", tur:"bolunme", onem:5, dunya:2, kapsam:"dis",
-  etiket:["hukumdar","bolunme","hanedan","konu-siyasi","konu-hanedan"],
-  yer_id:"İstolni Belgrad",
-  d:"II. Lajos'un kız kardeşiyle evli olan Habsburglu Ferdinand, Batı ve Kuzey Macaristan'ın büyük kısmının desteğiyle kral ilan edildi; on üç yıl sürecek bir iç savaşta iki kral (Szapolyai ve Ferdinand) ülke üzerinde birbiriyle çatıştı, her ikisi de zaman zaman Osmanlı'dan destek aradı.",
-  kaynak:"akademik: Engel (2001), s. 362-364 · gün: Magyar Katolikus Lexikon, 'pozsonyi királyválasztó országgyűlés' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1526. nov. 30.-dec. 17.: Habsburg Ferdinánd … magyar királlyá … választó gyűlés\" · Düzeltme: önceki gün 1527-01-01 idi; aynı sözlük o günü Hırvat soylularının Cetin'de Ferdinand'ı seçtiği gün olarak veriyor (\"A horvátok Czetinben 1527. I. 1: választották kir-lyá Ferdinándot\") — iki seçim karışmıştı; Cetin seçimi ayrı madde: kronoloji_cok_macaristan.js" },
 
 { kimlik:"m-011015","toprak":true,  t:"1538-02-24", devletler:["macaristan-habsburg","dogu-macar-kralligi"], b:"Nagyvárad Antlaşması — Zápolya-Ferdinand paylaşımı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
   etiket:["antlasma","bolunme","konu-siyasi","konu-diplomasi"],
@@ -414,11 +409,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Zápolya'nın ölümünden birkaç gün önce doğan oğlu János Zsigmond, henüz beşikteyken kral ilan edildi; annesi Isabella'nın naipliği ve Osmanlı'nın himayesi, Nagyvárad Antlaşması'nın Ferdinand lehine öngördüğü devri fiilen imkânsız kıldı.",
   kaynak:"akademik: Engel (2001), s. 366", yer_kon:[45.9589,23.5686] },
 
-{ odak_yer:["Aquincum-Óbuda-Pest"], kimlik:"m-011077","toprak":true,  t:"1541-08-29", devlet:"macaristan-habsburg", b:"Budin'in Osmanlı tarafından fethi — ülkenin üçe bölünmesi", tur:"bolunme", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","bolunme","konu-askeri","konu-siyasi"],
-  yer_id:"Aquincum-Óbuda-Pest",
-  d:"Kanuni Sultan Süleyman, Budin'i kuşatma bahanesiyle ele geçirip doğrudan Osmanlı eyaleti hâline getirdi; ülke bundan böyle üç ayrı siyasî varlığa bölündü — merkezde Osmanlı Budin Eyaleti, batı ve kuzeyde Habsburg'a bağlı Kraliyet Macaristanı, doğuda Osmanlı vasalı Erdel Prensliği. Bu bölünme 1699'a kadar 158 yıl sürecekti ve Macar tarihinde en derin travmalardan biri sayılır.",
-  kaynak:"TDV `budin`: Budin'in 1541'de Osmanlı eyaleti hâline getirildiği, Macaristan'ın bu tarihten sonra üç kesime ayrıldığı anlatılır" },
 
 { kimlik:"m-011229","toprak":false,  t:"1552-09-04", devlet:"macaristan-habsburg", b:"Eğri Kalesi'nin savunması — Dobó István'ın direnişi", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -532,11 +522,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Serdar Melek İbrahim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa, yardıma gelen Thököly'yi yakalattı. Habsburg karşı taarruzu aynı sonbaharda Kassa'yı da aldı; Thököly 2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı ortadan kalkmıştı. Kuruc geleneği sonraki kuşakta II. Rákóczi Ferenc'e miras kaldı.",
   kaynak:"TDV `tokoli-imre` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"15 Ekim 1685'te Serdar Melek İbrâhim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa kendisine yardım için gelen İmre Tököli'yi yakalattı\" · \"2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı artık ortadan kalkmıştı\" · akademik: Kontler (2002), s. 166 · Düzeltme: başlık 15 Ekim'i Kassa'nın kaybına bağlıyordu; TDV o günü tutuklanmaya veriyor, Kassa'nın teslim günü bulunamadı" },
 
-{ kimlik:"m-012879","toprak":true,  t:"1686-09-02", devlet:"macaristan-habsburg", b:"Budin'in Habsburglar tarafından geri alınması", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Aquincum-Óbuda-Pest",
-  d:"Kutsal İttifak ordusu, 145 yıllık Osmanlı hâkimiyetindeki Budin'i geri aldı; Macar millî hafızasında bu, 'ülkenin Osmanlı boyunduruğundan kurtuluşunun' başlangıcı olarak anılır, ancak kurtuluş yeni bir Habsburg merkezîleşmesiyle sonuçlanacaktı.",
-  kaynak:"TDV `budin`: Budin'in 1686'da Kutsal İttifak ordusunca geri alındığı anlatılır" },
 
 { kimlik:"m-012898","toprak":false,  t:"1687-08-12", devlet:"macaristan-habsburg", b:"İkinci Mohaç (Harsány) zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
@@ -560,11 +545,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Prens Eugen komutasındaki Habsburg ordusu, Osmanlı ordusunu Tisza Nehri geçişi sırasında ağır biçimde yendi; zafer Karlofça müzakerelerinde Habsburg'un elini güçlendirdi ve Osmanlı'nın Macaristan'daki nihaî çekilişini kesinleştirdi.",
   kaynak:"akademik: Kontler (2002), s. 167", yer_kon:[45.93,20.09] },
 
-{ kimlik:"m-013053","toprak":true,  t:"1699-01-26", devlet:"macaristan-habsburg", b:"Karlofça Antlaşması — Macaristan'ın Habsburg tacında bütünleşmesi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
-  etiket:["antlasma","toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Antlaşmayla Temeşvar hariç tüm Macaristan ve Erdel Habsburg'a bırakıldı; 158 yıl süren üçlü bölünme resmen sona erdi ve ülke -Erdel'in ayrı bir idarî statüsü korunmakla birlikte- ilk kez tek bir hanedanın tacı altında bütünleşti. Macar tarihyazımında bu, hem 'Osmanlı'dan kurtuluşun' hem de 'tam Habsburg denetiminin' başlangıcı olarak çift anlamlıdır.",
-  kaynak:"TDV `karlofca`: antlaşmayla Osmanlı'nın Macaristan'dan (Temeşvar hariç) kesin olarak çekildiği anlatılır", yer_id:"Varadin (Petrovaradin)" },
 
 { kimlik:"m-013105","toprak":false,  t:"1703-06-07", devlet:"macaristan-habsburg", b:"II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması", tur:"isyan", onem:5, dunya:2, kapsam:"ic",
   etiket:["isyan","hukumdar","konu-isyan","konu-hanedan"],
