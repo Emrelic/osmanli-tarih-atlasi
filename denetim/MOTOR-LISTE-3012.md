@@ -53,6 +53,7 @@ Hepsi Koşu 1228 çıktısındaki, veride karşılığı olmayan küçük parça
 | borç ABD-GOVDE | Aynı devletin komşu parçaları gövde yazılırken birleşsin | Site bunu çizimde dolanıyor |
 | #663 | Menorka künyesi ve rengi | EMRELİC yazıyor |
 | borç DRAGUTIN | Sirem krallığı künyesi ve rengi | Künye yazılmadı |
+| levant-3012 | `bingazi-emirligi` (Sirenayka Emirliği, 1949-1951) rengi | `renkler.py` BOYALAR'da yok; Bingazi, Derne ve Berka noktaları 1.3.1949-24.12.1951 için dilim bekliyor |
 
 ## Kapalı kalması önerilen
 

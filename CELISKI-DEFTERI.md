@@ -2089,3 +2089,34 @@ Cambridge History of India V: 18 Haziran 1818 · atlas (maratha künyesinin sonu
 ## Ç-CAVA-1811 — Cava kapitülasyonunun günü (30 Aralık 2026, gezi-dogu-asya2, m-944138)
 
 D. G. E. Hall (1981), s. 522: 17 Eylül 1811 · M. C. Ricklefs (2001): 18 Eylül. Atlas 17 Eylül; hakem sonucu yok, AÇIK.
+
+## Ç-EXMOUTH-TUNUS-1816 — Exmouth filosu 1816'da Tunus'u bombaladı mı (30 Aralık 2026, gezi-arap4, m-014794)
+
+TDV «huseyniler»: "1816 ve 1819'da Tunus şehirlerini bombaladı" (m-014794 buna dayanıyor). Aynı günlü m-014792 (Cezayir bombardımanı) ayrıca var. Karşı iddia (Tunus'ta 1816'da bombardımansız antlaşma) akademik kaynaktan OKUNMADI; yalnız şüphe. Metin değişmedi, AÇIK.
+
+## Ç-PENON-CEZAYIR — Peñón (Adakale) 1529 mu 1530 mu (30 Aralık 2026, gezi-arap4)
+
+m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronoloji_cok_cezayir) 1530, TDV «cezayir» ve «barbaros-hayreddin-pasa» (madde "1529 değil" notlu). Aynı olay iki madde. Bağımsız akademik kaynak OKUNMADI; veri değişmedi, AÇIK.
+
+## Ç-TUNUS-1569 / 1573 / 1574 ve Ç-FIZAN-1577 (30 Aralık 2026, gezi-arap4)
+
+- 1569: «Tunus Savaşı (1574)», Siyasal Bilgiler Fak. Dergisi I/1 (2016) s. 8, 19: 1569 (aynı makale s. 39: Kâtip Çelebi Mart 1570 der) · Naki, OTAM 40 (2016) s. 133: Ocak 1570. Atlas 1569 (yıl) kaldı. AÇIK.
+- 1573: aynı SBF makalesi s. 22: 10 Ekim · Naki s. 129: 11 Ekim. Atlas 10 Ekim (TDV) kaldı; eşitlikte TDV.
+- 1574: SBF s. 35: 12 Eylül (25 Cemaziyelevvel 982) · Naki s. 129: 13 Eylül. Atlas 12 Eylül kaldı; eşitlikte TDV.
+- Fizan'ın Osmanlı'ya geçişi: atlas 1577 (TDV fizan/libya alıntıları) · S. Flynn, Bilkent yüksek lisans tezi (2015) s. 87: '1551 ile 1574 arasında bir zaman' (tahrir/vergi ve sancak beyi 1574'te var); Barkindo, UNESCO GHA V bl. 17: Bornu elçiliği yaklaşık 1574, cevap 5 Mayıs 1577. 1577 büyük olasılıkla geç uçtur; kesin yıl yok, veri değişmedi. AÇIK.
+
+## Ç-HALEP-1918 (30 Aralık 2026, gezi-arap4)
+- Halep: TDV halep 27 Ekim 1918 · Allenby raporu 31.10.1918 (London Gazette 31087, s. 15190, okundu): Arap müfrezesi 25-26 Ekim gecesi, süvari 26 Ekim sabahı · Demirel s. 73: 23 Ekim. m-029008 23 Ekim → 27 Ekim (TDV; karşı iki bağımsız kaynak aynı günü vermiyor). AÇIK.
+- Humus ve Hama: atlas 1 Ekim → 15 ve 20 Ekim 1918 (aynı rapor). TDV bu iki şehir için gün vermiyor. KAPALI.
+
+## Ç-OETA-1918 — işgal topraklarının üç bölgeye ayrıldığı gün (30 Aralık 2026, levant-3012)
+TDV «Suriye»: 23 Ekim 1918 · Allenby raporu 28.6.1919, London Gazette 31498 s. 10191 (okundu): 22 Ekim 1918. İkinci bağımsız kaynak bulunamadı; TDV günü tutuldu, Levant'taki bütün 23 Ekim uçlarına beyan yazıldı. AÇIK.
+
+## Ç-URDUN-1921 — Abdullah'ın Şerîa ötesinde yönetime geçişi (30 Aralık 2026, levant-3012)
+TDV urdun: Şubat 1921 (gün yok; künye 1921-02-01) · Samuel ara raporu, Milletler Cemiyeti 30.7.1921, bl. X (okundu): Kasım 1920'de Maan, 2 Mart 1921'de Amman; Mart 1921 Kudüs görüşmesinden sonra yüksek komisere bağlı idare. Künye günü değişmedi. AÇIK.
+
+## Ç-CEBELDURZI-1922 — Cebel Dürzî'nin ayrı birim oluşu (30 Aralık 2026, levant-3012)
+Demirel s. 77: 5 Nisan 1922 (Süveyde'de ilan; künye) · Archontology (BOAAHC'ye dayanır): 24 Ekim 1922 örgütlenme · Statesman's Year-Book 1922 (okundu) saymaz, 1923 baskısı s. 932 (okundu) beşinci birim sayar. 5 Nisan tutuldu. AÇIK.
+
+## Ç-HALEP-1918'e ek (30 Aralık 2026, levant-3012)
+G. Antonius, The Arab Awakening (1938; okundu): Arap kuvvetleri 25 Ekim öğleden sonra girdi, İngiliz süvarisi ve Arap nizamî birlikleri 26 Ekim sabahı. Allenby raporuyla aynı gün; ama Antonius'un rapora dayanıp dayanmadığı belli değil, bağımsızlık gösterilemedi. 27 Ekim (TDV) kaldı. Aday: 26 Ekim. AÇIK.
