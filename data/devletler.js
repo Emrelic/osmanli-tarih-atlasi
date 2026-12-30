@@ -2283,6 +2283,17 @@ window.DEVLETLER = [
     { kimlik:"m-601002", toprak:true, odak_yer:["Amasya"], t:"1393-06-01", kesinlik:"yil", tur:"son", b:"Yıldırım Bayezid Amasya'yı Osmanlı topraklarına kattı; emirlik sona erdi.", kaynak:"İ. Şahin – F. Emecen, «Amasya», TDV İslâm Ansiklopedisi, c. 3, s. 1-4 (https://islamansiklopedisi.org.tr/amasya)", ic_not:"Gün bilinmiyor (06-01 işarettir). Bu kaynak yılı 1398 verir; m-008959 1393 der. Çelişki açık." }
   ]
 },
+{ id:"kubadogullari", harita:"kubadogullari", ad:"Kubadoğulları (Samsun)", tur:"beylik", bolge:"anadolu",
+  f:"1350-01-01", t:"1417-01-01", baskent:"Samsun",
+  ozet:"Selçuklu sultanı II. İzzeddin Keykâvus'un soyundan gelen, Ladik, Kavak ve Samsun'da hüküm süren Canik beyliği. 1398'de Samsun'u Bayezid'e bıraktı, Ankara Savaşı'ndan sonra geri aldı, 1414'te Osmanlı'ya bağlandı. Cüneyd Bey'i Tâceddinoğulları öldürünce topraklarını Candaroğulları ile Tâceddinoğulları paylaştı.",
+  kaynak:"T. Karakök, «Canik Beyleri/Beylikleri», İslam Tarihi ve Medeniyeti 11: Anadolu Beylikleri (Siyer, 2018), s. 193-197, 211, 213 (https://isamveri.org/pdfdrg/D271785/2018/2018_KARAKOKT.pdf) · TDV İslâm Ansiklopedisi, «Samsun» (alıntı denetim/DIZIN-BOSLUK-SINIF-1004.md'den; madde bugün açılmadı)",
+  ic_not:"KUNYE-3012, B-GEZI-BEYLIK-3012-25 ⑤. f: kaynak kurucu Altunbaş'ın ölümünü «1340-1350?» diye verir, en geç yıl yazıldı. t: Cüneyd'in ölümü «tahminen 1417-1418» (TDV 820-822 / 1417-1419); gün Candar zaptıyla aynı. Harita Samsun ve Ladik'i gösterir; Kavak ayrı nokta değildir. 1398-1402 arasında beyliğin elinde kaynaklı yer yok.",
+  kronoloji:[
+    { kimlik:"m-946265", odak_yer:["Ladik (Amasya)"], t:"1350-01-01", kesinlik:"yaklasik", tur:"kurulus", b:"Altunbaş'ın ölümüyle Ladik ve Kavak yöresi oğlu Keykubad'a kaldı.", kaynak:"T. Karakök, «Canik Beyleri/Beylikleri», İslam Tarihi ve Medeniyeti 11: Anadolu Beylikleri (Siyer, 2018), s. 193-194 (https://isamveri.org/pdfdrg/D271785/2018/2018_KARAKOKT.pdf)" },
+    { kimlik:"m-946266", odak_yer:["Samsun"], t:"1398-07-01", kesinlik:"yaklasik", tur:"toprak-kayip", b:"Yıldırım Bayezid Samsun'u Kubadoğlu Cüneyd Bey'den aldı.", kaynak:"T. Karakök, «Canik Beyleri/Beylikleri», İslam Tarihi ve Medeniyeti 11: Anadolu Beylikleri (Siyer, 2018), s. 195, 211 (https://isamveri.org/pdfdrg/D271785/2018/2018_KARAKOKT.pdf)" },
+    { kimlik:"m-946267", odak_yer:["Samsun"], t:"1417-01-01", kesinlik:"yaklasik", tur:"son", b:"Tâceddinoğlu Hasan Bey Cüneyd Bey'i öldürdü; Samsun Candaroğulları'na geçti.", kaynak:"T. Karakök, «Canik Beyleri/Beylikleri», İslam Tarihi ve Medeniyeti 11: Anadolu Beylikleri (Siyer, 2018), s. 196, 213 (https://isamveri.org/pdfdrg/D271785/2018/2018_KARAKOKT.pdf)" }
+  ]
+},
 { id:"burhaneddin", ad:"Kadı Burhâneddin Devleti (Sivas)", tur:"devlet", bolge:"anadolu",
   f:"1381-02-09", ic_not_lab2_1381:"Ç-LAB-3012-1 SON KARAR (30.12.2026, koordinatör; bağımsız örneklem): 1381-02-09, sultanlık. Z. G. Öden, Belleten (2000), s. 860: «14 Zilkâde 782 / 9 Şubat 1381’de sultanlığını ilân etti»; İ. H. Uzunçarşılı, Belleten XXXII/126 (1968), s. 198: hükümdarlık ilanı Zilkade 782; M. Çayırdağ, Belleten, s. 452 dn. 36: adına 782 tarihli sikkeler (782 yılı 27 Mart 1381’de biter). BEYAN: sikke okuması ikinci eldendir, Artuk II s. 826-827 ve Tevhid s. 442 açılmadı. ÇELİŞKİ: TDV 783/1381; E. Kılınç, Hacettepe tezi (2017), s. 48 ve 60, 9 Şubat’a nâiblik, Aralık 1381’e hutbe, sikke ve sultanlık der.", ic_not_f:"UMIT 19 KASIM · 19 Kas 2026 (EMRELİC 19 onayı): f 1381-01-01 → 1381-03-28 (eretna t ile aynı gün; TDV KÂDÎ BURHÂNEDDİN: «Sivas’ta hükümdarlığını ilân etti (783/1381)»; hicrî 783 ilk günü 1381-03-28, yıl hassasiyeti, BEYANLI).", t:"1398-07-15", baskent:"Sivas", harita:"burhaneddin",
   ozet:"Eretna beyliğinin vezirinin kurduğu, Karamanoğulları-Akkoyunlu-Osmanlı arasında sıkışan kısa ömürlü devlet; kurucusunun savaş meydanında ölümüyle çöktü. (kaynak: TDV, madde: kadi-burhaneddin)",
@@ -7769,6 +7780,15 @@ window.DEVLETLER = [
     { kimlik:"m-025883", odak_yer:["Leh"], t:"1681-01-01", tur:"savas", b:"Tibet-Ladakh-Moğol savaşı başladı, krallık Bâbürlü yardımıyla ayakta kaldı" },
     { kimlik:"m-025900", odak_yer:["Lhasa"], t:"1684-01-01", tur:"antlasma", b:"Savaş, Tingmosgang (Temisgam) Antlaşması ile sona erdi: sınır Demchok'a çekildi, Ladakh'a pashmina tekeli verildi, karşılığında Lhasa'ya üç yılda bir haraç ve Tibet Budizmi'ni koruma yükümlülüğü getirildi", ic_not_b:"eski b: Savaş, Tingmosgang (Temisgam) Antlaşması ile sona erdi: sınır Demchok'a çekildi, Ladakh'a pashmina tekeli verildi, karşılığında Lhasa'ya üç yılda bir haraç ve Tibet Budizmi'ni koruma yükümlülüğü getirildi (Petech 1977; Ahmad 1968, 'New Light on the Tibet-Ladakh-Mughal War of 1679-84'; gün yok)" },
     { kimlik:"m-027314", odak_yer:["Leh"], t:"1834-01-01", tur:"son", b:"Zorâver Singh'in Dogra seferi krallığı sona erdirdi" }
+  ]
+},
+{ id:"kolathunad", harita:"kolathunad", ad:"Kolathunad (Kannûr) Krallığı", tur:"krallik", bolge:"guney-asya",
+  f:"1101-01-01", t:"1800-01-01", baskent:"Baliapatanam",
+  ozet:"Malabar kıyısının kuzeyinde, Kalikut ile Kanara arasında hüküm süren Kolathiri hanedanının krallığı. Marco Polo ve İbn Battûta anar. XV. yüzyılın ikinci yarısından beri baş limanı Kannûr'du. Portekiz 1505'te orada kale kurdu; hanedan İngiliz idaresine dek sürdü.",
+  kaynak:"J. B. Mailaparambil, The Ali Rajas of Cannanore, Leiden Üniversitesi doktora tezi (2007), s. 1-2, 10-11 (https://hdl.handle.net/1887/12488)",
+  ic_not:"KUNYE-3012, B-IBERYA2-8. f: kaynak «XII. yüzyıla gelindiğinde» der, yalnız yüzyıl (hanedanın kökü VIII. yüzyıla iner). t: «XVIII. yüzyılın sonunda İngiliz işgaline kadar», yalnız yüzyıl. Harita krallığı yalnız Kannûr'da ve 1505'e dek gösterir; sonrasında liman Portekiz ve Hollanda kalesinin rengindedir. Başkent XIV-XVI. yüzyıldaki oturma yeridir, önceki merkez Ezhimala.",
+  kronoloji:[
+    { kimlik:"m-946268", odak_yer:["Kannûr (Cannanore)"], t:"1505-10-18", kesinlik:"yaklasik", tur:"siyaset", b:"Portekiz, Kolathiri'nin limanı Kannûr'da kale kurdu.", kaynak:"R. S. Whiteway, The Rise of Portuguese Power in India (Londra, 1899)" }
   ]
 },
 { id:"kalikut", ad:"Kalikut Zamorinliği", tur:"krallik", bolge:"guney-asya",

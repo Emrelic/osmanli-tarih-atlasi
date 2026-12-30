@@ -3105,6 +3105,8 @@ BOYALAR = {
     "burhaneddin":("Kadı Burhâneddin Devleti","#155412"),
     # post-it #601: Hacı Şadgeldi ve oğlu Ahmed
     "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#d87836"),
+    # KUNYE-3012 — renk_olc --oner (ikisi birlikte): en yakın engel ΔE 12,0 · 12,3
+    "kubadogullari": ("Kubadoğulları (Samsun)", "#66300c"),
     # MOTOR PENCERESİ 30.12.2026 — renk_olc --oner (üçü birlikte): en yakın engel ΔE 15,5 · 12,2 · 12,1
     "hessen-kassel": ("Hessen-Kassel (Landgraflık → Elektörlük)", "#e4a8d8"),   # KUNYE-ONERI-GEZID-3012
     "hessen-darmstadt": ("Hessen-Darmstadt (Landgraflık → Büyük Dükalık)", "#0c5418"),   # KUNYE-ONERI-GEZID-3012
@@ -3915,6 +3917,7 @@ BOYALAR = {
     # ÖLÇÜM: ton kayması 0,6° · pay 12,7 · S 0,43
     "berar":                   ("İmâdşâhî Sultanlığı (Berâr)",       "#70f010"),
     "kalikut":                 ("Kalikut Zamorinliği",               "#428a36"),
+    "kolathunad":              ("Kolathunad (Kannûr) Krallığı",      "#5a12ea"),
     "travankur":               ("Travankur Krallığı",                "#1860fc"),
     # kandy  #a23cc6 → #600f3c  (toplu tur)
     "kandy": ("Kandy Krallığı (Seylan)", "#600f3c"),
