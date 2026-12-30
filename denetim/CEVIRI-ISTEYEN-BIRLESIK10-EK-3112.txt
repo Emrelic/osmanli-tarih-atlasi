@@ -8,7 +8,10 @@ m-009423	yer	1426-01-01	olaylar_ek11.js	Cüneyd Bey ve ailesinin idamı — Ayd�
 m-010679	d+gun	1520-01-01	kronoloji_cok_cezayir.js	Kostantîne Hasan Ağa tarafından zaptedildi
 m-010693	d+gun	1519-11-03	olaylar_ek5.js	Cezayir'in Osmanlı Devleti'ne bağlanması
 m-010943	yer	1534-09-22	olaylar_ek5.js	Barbaros'un Tunus'u fethi
+m-010969	b+d	1535-09-22	olaylar_ek6.js	Şah Tahmasb Van’ı geri aldı
 m-011023	gun	1538-09-21	olaylar_ek5.js	Boğdan Seferi ve Bucak (Bender) bölgesinin ilhakı
+m-013833	d	1770-08-30	olaylar_p0917kosu13.js	Kili Kalesi'nin Repnin'e teslimi
+m-013835	d	1770-09-27	olaylar_ek6.js	Bender'in Ruslara kaybı
 m-014258	b+d+gun	1795-04-01	olaylar_ek6.js	Kuveyt’te Sabah ailesinin Osmanlı kaymakamlığı
 m-015965	d+gun	1871-08-14	olaylar_ek5.js	Asîr'in doğrudan idareye alınması
 m-016011	d+gun	1872-04-25	olaylar_ek5.js	San'a'nın alınışı: Yemen'de Osmanlı otoritesinin yeniden kurulması
