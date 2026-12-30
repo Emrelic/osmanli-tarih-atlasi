@@ -1062,8 +1062,8 @@ window.YERLESIMLER_A78_AMERIKA = [
   lat:-10.6516,
   lon:-68.4969,
   g:0,
-  kur:"1904-08-22",
-  s:[{f:"1904-08-22",t:"2000-12-31",d:"brezilya-cumhuriyeti"}],
+  kur:"1902-08-06",
+  s:[{f:"1902-08-06",t:"1903-11-17",d:"bolivya-cumhuriyeti",kaynak:"L. A. Moniz Bandeira, O Barao de Rothschild e a questao do Acre, Revista Brasileira de Politica Internacional (scielo.br/j/rbpi/a/W4wF5fP8TNg8kmZ6JVFv9tf): 1867 Ayacucho ile Bolivya egemenligi; Ocak 1899 Puerto Alonso; 6 Agustos 1902 Xapuri de Bolivya garnizonu; Petropolis 17 Kasim 1903."},{f:"1903-11-17",t:"2000-12-31",d:"brezilya-cumhuriyeti"}],
   kaynak:"IBGE Biblioteca, Histórico/Formação Administrativa (https://servicodados.ibge.gov.br/api/v1/biblioteca?aspas=3&codmun=120070): \"Elevado à categoria de vila com a denominação de Xapuri ex-Mariscal Sucre, pelo Decreto do Prefeito n.º 3, de 22-08-1904\"",
   neden:"1923'te Acre Federal Territórioʼsunun Xapuri belediyesi merkezi (1913'te sede municipal). IBGE: yerleşim 1883'te doğdu; 1904 kaydı eski adını 'Mariscal Sucre' diye verir. (En yakın mevcut atlas noktası: Beyan G10.5 B68.5, 17 km.) · kur Brezilya idaresinin başladığı gün (Território do Acre); 1883 yerleşimi ve Bolivya ('Mariscal Sucre') dönemi kaynaksız — yazılmadı" },
 { ad:"Carauari",
@@ -2036,5 +2036,8 @@ window.YERLESIMLER_A78_AMERIKA = [
   kaynak:"INAH bulteni, Museo Arqueologico de la Costa Grande (inah.gob.mx): 17.-18. yuzyilda Manila galeonu yolunda liman. Baslangic yili BEYANLI YAKLASIKLIK (daha eski tarih okunmadi). Koordinat yaklasik." },
 { ad:"Posadas (Trinchera de San José)", tur:"sehir", lat:-27.367, lon:-55.896, g:0, kur:"1870-11-08",
   s:[{f:"1870-11-08",t:"2000-12-31",d:"arjantin-cumhuriyeti"}],
-  kaynak:"Posadas belediyesi (posadas.gob.ar/ciudad): 8 Kasim 1870 Corrientes yasasi Candelaria dairesini kurdu, merkez Trinchera de San Jose. Koordinat yaklasik." }
+  kaynak:"Posadas belediyesi (posadas.gob.ar/ciudad): 8 Kasim 1870 Corrientes yasasi Candelaria dairesini kurdu, merkez Trinchera de San Jose. Koordinat yaklasik." },
+{ ad:"Puerto Alonso (Porto Acre)", tur:"sehir", lat:-9.588, lon:-67.533, g:0, kur:"1899-01-01",
+  s:[{f:"1899-01-01",t:"1903-11-17",d:"bolivya-cumhuriyeti"},{f:"1903-11-17",t:"2000-12-31",d:"brezilya-cumhuriyeti"}],
+  kaynak:"L. A. Moniz Bandeira, O Barao de Rothschild e a questao do Acre, Revista Brasileira de Politica Internacional (scielo.br/j/rbpi/a/W4wF5fP8TNg8kmZ6JVFv9tf): 1867 Ayacucho ile Bolivya egemenligi; Ocak 1899 Puerto Alonso; 6 Agustos 1902 Xapuri de Bolivya garnizonu; Petropolis 17 Kasim 1903. Ocak 1899 ay hassasiyeti; koordinat yaklasik." }
 ];

@@ -985,7 +985,9 @@ window.YERLESIMLER_AMERIKA = [
   s:[{f:"1698-11-17",t:"1763-02-10",d:"ispanya"},
      {f:"1763-02-10",t:"1781-05-08",d:"ingiltere"},
      {f:"1781-05-08",t:"1821-07-17",d:"ispanya"},
-     {f:"1821-07-17",t:"1861-02-08",d:"abd"},{f:"1861-02-08",t:"1865-05-04",d:"konfedere-devletler",kaynak:"NPS Kennesaw Mountain, War Declared (nps.gov/kemo/learn/historyculture/wardeclared.htm): FL ayrilis 10 Ocak 1861. Baslangic kunye f 1861-02-08 den once olamaz (BEYAN). Bitis 1865-05-04 Konfedere hukumetin dagilmasi."},{f:"1865-05-04",t:"2000-12-31",d:"abd"}] },
+     {f:"1821-07-17",t:"1861-02-08",d:"abd"},{f:"1861-02-08",t:"1865-05-04",d:"konfedere-devletler",kaynak:"NPS Kennesaw Mountain, War Declared (nps.gov/kemo/learn/historyculture/wardeclared.htm): FL ayrilis 10 Ocak 1861. Baslangic kunye f 1861-02-08 den once olamaz (BEYAN). Bitis 1865-05-04 Konfedere hukumetin dagilmasi."},{f:"1865-05-04",t:"2000-12-31",d:"abd"}],
+    isg:[{f:"1862-05-09",t:"1865-05-04",d:"abd",kaynak:"NPS Florida Battles (nps.gov/civilwar/florida.htm): 9-12 Mayis 1862 Konfedere bosaltmasi ve Birlik isgali (araligin ilk gunu, BEYANLI)."}]
+  },
 // kaynak: Weber (1992) — Presidio Santa María de Galve, 17 Kasım 1698. 1781-05-08: Gálvez'in
 //         Pensacola Kuşatması. 1821-07-17: Batı Florida'nın devir töreni (St. Augustine'den 1 hafta sonra).
 // k gerekçesi: Batı Florida'nın idari merkezi — k:1

@@ -1254,7 +1254,9 @@ window.YERLESIMLER_KAMERIKA = [
   { ad:"Norfolk (Virginia)", tur:"sehir", lat:36.851, lon:-76.286, g:0,
     kur:"1682-01-01",
     s:[{f:"1682-01-01",t:"1776-07-04",d:"ingiltere"},{f:"1776-07-04",t:"1861-04-17",d:"abd",kaynak:"EMRELİC 5 Kasım kuralı (rakip hükûmet + Draç emsali; abd_13koloni.json, KASA PAZAR 6 Kasım 2026) [ONERI]: s: abd 1776-07-04 bağımsızlık ilan eden hükûmetin fiilen yönettiği yerlerde; Paris 1783-09-03 tanınmadır, ucu tarihlemez (ic_not)"},{f:"1861-04-17",t:"1865-05-04",d:"konfedere-devletler",kaynak:"NPS Kennesaw Mountain, War Declared (nps.gov/kemo/learn/historyculture/wardeclared.htm): VA ayrilis 17 Nisan 1861. Baslangic kunye f 1861-02-08 den once olamaz (BEYAN). Bitis 1865-05-04 Konfedere hukumetin dagilmasi."},{f:"1865-05-04",t:"2000-12-31",d:"abd"}],
-    kaynak:"bulunamadı", not:"dayanak: HNAI c.15 Northeast (Smithsonian)" },
+    kaynak:"bulunamadı", not:"dayanak: HNAI c.15 Northeast (Smithsonian)",
+    isg:[{f:"1862-05-09",t:"1865-05-04",d:"abd",kaynak:"NPS Richmond, Drewry's Bluff (nps.gov/rich/learn/historyculture/drewrys-bluff.htm): 9 Mayis 1862 Norfolk dustu."}]
+  },
   { ad:"Ponca köyleri (Salt Fork)", tur:"sehir", lat:36.7, lon:-97.08, g:0,
     s:[{f:"1281-01-01",t:"1858-01-01",d:"ponka"},{f:"1858-01-01",t:"2000-12-31",d:"abd"}],
     kaynak:"bulunamadı", not:"dayanak: HNAI c.13 Plains (Smithsonian)" },
@@ -1276,7 +1278,9 @@ window.YERLESIMLER_KAMERIKA = [
   { ad:"French Lick (Nashville)", tur:"sehir", lat:36.163, lon:-86.781, g:0,
     kur:"1779-01-01",
     s:[{f:"1779-01-01",t:"1861-06-08",d:"abd"},{f:"1861-06-08",t:"1865-05-04",d:"konfedere-devletler",kaynak:"NPS Kennesaw Mountain, War Declared (nps.gov/kemo/learn/historyculture/wardeclared.htm): TN ayrilis 8 Haziran 1861. Baslangic kunye f 1861-02-08 den once olamaz (BEYAN). Bitis 1865-05-04 Konfedere hukumetin dagilmasi."},{f:"1865-05-04",t:"2000-12-31",d:"abd"}],
-    kaynak:"bulunamadı", not:"dayanak: HNAI c.14 Southeast (Smithsonian)" },
+    kaynak:"bulunamadı", not:"dayanak: HNAI c.14 Southeast (Smithsonian)",
+    isg:[{f:"1862-02-25",t:"1865-05-04",d:"abd",kaynak:"NPS Camp Nelson, Highest Praise (nps.gov/cane/highest-praise-the-army-of-the-ohio-at-shiloh.htm): 25 Subat 1862 Nashville teslim oldu."}]
+  },
   { ad:"Tsegi (Canyon de Chelly)", tur:"sehir", lat:36.15, lon:-109.47, g:0,
     s:[{f:"1281-01-01",t:"1868-06-01",d:"navaho"},{f:"1868-06-01",t:"2000-12-31",d:"abd"}],
     kaynak:"bulunamadı", not:"dayanak: HNAI c.10 Southwest (Smithsonian)" },
@@ -1322,7 +1326,9 @@ window.YERLESIMLER_KAMERIKA = [
   { ad:"Little Rock (Arkansas Post havzası)", tur:"kale", lat:34.746, lon:-92.29, g:0,
     kur:"1820-01-01",
     s:[{f:"1820-01-01",t:"1861-05-06",d:"abd"},{f:"1861-05-06",t:"1865-05-04",d:"konfedere-devletler",kaynak:"NPS Kennesaw Mountain, War Declared (nps.gov/kemo/learn/historyculture/wardeclared.htm): AR ayrilis 6 Mayis 1861. Baslangic kunye f 1861-02-08 den once olamaz (BEYAN). Bitis 1865-05-04 Konfedere hukumetin dagilmasi."},{f:"1865-05-04",t:"2000-12-31",d:"abd"}],
-    kaynak:"bulunamadı", not:"dayanak: HNAI c.14 Southeast (Smithsonian)" },
+    kaynak:"bulunamadı", not:"dayanak: HNAI c.14 Southeast (Smithsonian)",
+    isg:[{f:"1863-09-10",t:"1865-05-04",d:"abd",kaynak:"NPS Arkansas Civil War (nps.gov/civilwar/arkansas.htm): 10 Eylul, Bayou Fourche ve Little Rock alinisi (1863)."}]
+  },
   { ad:"Fort Sill (Wiçita Dağları)", tur:"kale", lat:34.663, lon:-98.4, g:0,
     kur:"1869-01-01",
     s:[{f:"1869-01-01",t:"2000-12-31",d:"abd"}],
