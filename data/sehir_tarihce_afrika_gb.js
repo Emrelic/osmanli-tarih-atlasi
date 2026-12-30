@@ -3448,8 +3448,8 @@ window.SEHIR_TARIHCE_AFRIKA_GB = [
    "gun": "1900",
    "nicelik": "kurulus",
    "kesinlik": "yil",
-   "kaynak": "Encyclopaedia Britannica, «N’Djamena» (Britannica editörleri), https://www.britannica.com/place/NDjamena (tarayıcı sayfa okuma, 17 Kasım 2026)",
-   "tanik": "The city was founded in 1900 across the Chari River from Fort-Fureau"
+   "kaynak": "«Villes inconnues d'Afrique», L'Information Géographique 18/1 (1954), s.31, doi:10.3406/ingeo.1954.1347 (Persée, 30.12.2026 okundu)",
+   "tanik": "Dès 1900, époque de sa fondation"
   },
   "kur": null,
   "ark": null,
@@ -3462,8 +3462,8 @@ window.SEHIR_TARIHCE_AFRIKA_GB = [
     "k": "diger",
     "b": "Şehir (Fort-Lamy) Fransız sömürge birliklerinin Rābiḥ'i yendiği yerin karşısında kuruldu",
     "kesinlik": "yil",
-    "kaynak": "Encyclopaedia Britannica, «N’Djamena» (Britannica editörleri), https://www.britannica.com/place/NDjamena (tarayıcı sayfa okuma, 17 Kasım 2026)",
-    "tanik": "The city was founded in 1900 across the Chari River from Fort-Fureau"
+    "kaynak": "«Villes inconnues d'Afrique», L'Information Géographique 18/1 (1954), s.31, doi:10.3406/ingeo.1954.1347 (Persée, 30.12.2026 okundu)",
+    "tanik": "Dès 1900, époque de sa fondation"
    }
   ],
   "ic_not": "ÇİFT TEYİT (LAB, 17 Kasım 2026; Britannica/ilk kaynaktan bağımsız ikinci kaynak): The Columbia Encyclopedia 6th ed., «Ndjamena», encyclopedia.com/reference/…/ndjamena; includes() 17 Kas 2026 | tanık 2: \"The city was founded as Fort-Lamy by the French in 1900\" | 1900 aynı || İLK KAYNAK (Britannica); çift teyit yok (TDV sitesi 17 Kasım 2026'da 503 verdi, okunamadı). Gün yok, yıl hassasiyeti. Sahip: Fransız sömürge birlikleri adına Fort-Lamy adıyla kuruldu; Fransız egemenliğinin sonu Britannica'da 'Chad'in 1960 bağımsızlığı' (aynı maddede 'it remained a small Kotoko settlement until after Chad’s independence in 1960'). Atlas başlangıç günü zincir sonu (dikiş); olay.t atlas gününe eşitlendi.",

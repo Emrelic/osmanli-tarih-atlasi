@@ -2,7 +2,7 @@ gun	ay_takvimi_sayilsaydi	yeni_gun	sonuc	kayit	kaynak_not
 1645-01-18	1645-02-14	1645-02-14	DUZELTILDI-AY-GUNU	Yan'an; Xianyang; Fengxiang; Xingping	Qing shi gao 4: 壬寅 (1/18) 多鐸師至西安
 1645-01-18	1645-02-14	1645-02-14	BIRLESTIRICIDE	Xi'an	koordinator: birlestirici duzeltiyor; bu dalda dokunulmadi
 1645-01-18	1645-02-14	1645-02-08	DUZELTILDI-AY-GUNU	Tongguan	Qing shi gao 4: 丙申 馬世堯降
-1645-01-18	1645-02-14	1645-01-11	DUZELTILDI-AY-GUNU	Luoyang	Qing shi gao 4: 戊辰 多鐸軍至孟津 (beyanli)
+1645-01-18	1645-02-14	1645-03-21	BIRLESTIRMEDE-SECILDI	Luoyang	Qing shi gao 4: 丁丑 多鐸師至河南，賊將劉忠降 (m-949812); bizim 1645-01-11 (孟津 nehir gecisi) birakildi
 1645-01-18	1645-02-14	1645-04-03	DUZELTILDI-AY-GUNU	Kaifeng; Zhengzhou; Xinzheng	Qing shi gao 4: 庚寅 河南悉平
 1645-01-18	1645-02-14	1644-12-31	DUZELTILDI-AY-GUNU	Qi Ilcesi (Zhaoge)	Qing shi gao 4: 丁巳 葉臣 (beyanli)
 1644-10-01	1644-10-30	1644-11-11	DUZELTILDI-AY-ADI	Taiyuan; Pingyao	Qing shi gao 4: 10. ay 丁卯 葉臣等克太原 (kayit gunu)
@@ -75,3 +75,10 @@ gun	ay_takvimi_sayilsaydi	yeni_gun	sonuc	kayit	kaynak_not
 1911-10-10	1911-11-30		AY-GUNUNDE-BASKA-OLAY	m-016809 Wuchang Ayaklanması — Xinhai Devrimi başladı	[qsg25 10月] 甲辰，孫寶琦罷獨立，自劾待罪。詔原之，褒獎山東官商不附和者。發帑犒張勛軍。賞梁鼎芬三品京堂，會李
 1911-10-22	1911-12-12		AY-GUNUNDE-BASKA-OLAY	Hengyang (Hengzhou) qing-hanedani	[qsg25 10月] 丙辰，開黑龍江省太平山察漢敖拉煤礦。
 1911-12-01	1912-01-19		AY-GUNUNDE-BASKA-OLAY	m-200183 Tuva'da Qing yönetimine karşı ayaklanma başladı	[qsg25 12月] 甲午朔，賞張懷芝巡撫銜。
+birlestirme		1644-12-31	BIRLESTIRMEDE-SECILDI	Qi Ilcesi (Zhaoge)	birlesikte 1645-04-03 idi; nehrin kuzeyi 丁巳 葉臣 cumlesiyle alindi, madde m-953113; m-949813 listesinden cikarildi
+birlestirme		1645-02-08; 1645-02-14; 1645-04-03	IKIZ-TEKE-INDI	m-953103, m-953104	birlesigin m-949810, m-949811, m-949813 maddeleri kaldi
+birlestirme		1674-04-21	IKIZ-TEKE-INDI	m-953111	m-945302 kaldi; Zhangzhou listeden cikarildi (1675 Araligina dek Qing)
+birlestirme		1328-01-01	IKIZ-TEKE-INDI	Nin; m-953003	m-951045 kaldi; LZMK 1329, Treccani 1328, Jackson 1327'nin ertesi yili
+birlestirme		1821-06-01	BIRLESTIRMEDE-SECILDI	Karytaina	birlesigin Finlay s. 194, 204 okumasi, bizim 1821-10-05 (Tripolice bagi) birakildi
+birlestirme		1652-02-14	IKIZ-TEKE-INDI	m-012544	iki dosyada vardi; kronoloji_sinir_avrupa_bati.js'te kaldi (Firth kaynagi)
+birlestirme		1574-08-09	BIRLESTIRMEDE-SECILDI	Patna; Gaya; Rajagriha	1574-08-09 (CHI IV s. 113) kaldi; 1394-1495 Cavnpur dilimi birlesikten

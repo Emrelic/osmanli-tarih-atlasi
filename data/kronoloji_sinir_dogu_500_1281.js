@@ -9047,9 +9047,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "t": "1767-04-07",
   "devlet": "ayutthaya",
   "taraflar": [
-   "ayutthaya"
+   "ayutthaya",
+   "konbaung"
   ],
-  "ic_not_ham_b":"Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Nakhon Pathom", "b": "Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz — Nakhon Pathom",
+  "ic_not_ham_b":"Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Nakhon Pathom", "b": "Ayutthaya düştü; çevresi Ekim 1767'ye dek Birmanya (Konbaung) işgalinde kaldı — Nakhon Pathom",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -9061,8 +9062,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Nakhon Pathom: Ayutthaya Krallığı (Siyam) yönetiminden sonra yerin kime bağlı olduğu belirsiz; harita bu dönemi boş gösterir.",
-  "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi): «P’ya Taksin … by October of the same year … he felt strong enough to attack the Burmese. … speedily took T’anaburi (Bangkok), where he executed Nai T’ong In, a renegade Siamese who had been set up by the Burmese as Governor»; «This event marks the liberation of Siam from the Burmese, only six months after the capture and destruction of the capital.» — Burma garnizonu / dağınık yerel beyler; Nakhon Pathom’un bu aylardaki fiilî sahibi belirtilmemiş (Konbaung egemenliği yazılmadı).",
+  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Birmanya Thonburi'ye bir vali atadı ve Ayutthaya yakınında ordugâh kurdu; Taksin ikisini de Ekim 1767'de yendi.",
+  "kaynak": "W. A. R. Wood, A History of Siam (1924, okundu): 7 Nisan 1767; D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 480-481: Birmanya işgali",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "Ayutthaya’nın düşüşü: Salı 7 Nisan 1767 (Wood)."
@@ -9092,7 +9093,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Wood: Taksin Ekim 1767’de Bangkok’u aldı, Burma kampı altı ay sonra (Ekim–Kasım); gün verilmez → ay hassasiyeti (ayın 1’i işaret)."
  },
  { "kimlik":"m-014004","toprak":true, 
-  "t": "1782-04-20",
+  "t": "1782-04-06",
   "devlet": "siyam-chakri",
   "taraflar": [
    "siyam-chakri",
@@ -9192,7 +9193,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Harvey 1555 yılı verir (gün yok)."
  },
  { "kimlik":"m-013649","toprak":true, 
-  "t": "1752-01-01",
+  "t": "1752-04-23",
   "devlet": "konbaung",
   "taraflar": [
    "konbaung",
@@ -9589,7 +9590,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün: CHI III (Haig) 3 Ağustos 1347; TDV yalnız yıl (748/1347)."
  },
  { "kimlik":"m-010183","toprak":true, 
-  "t": "1489-01-01",
+  "t": "1490-01-01",
   "devlet": "bicapur",
   "taraflar": [
    "bicapur",
@@ -9612,7 +9613,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “together with Naldrug and Kalyani, was usually held by Bijapur, though the Ahmadnagar kings claimed it” ; TDV İslâm Ansiklopedisi, «Behmenîler» (Enver Konukçu), https://islamansiklopedisi.org.tr/behmeniler: “Bîcâpûr’da Âdilşâhîler (1489-1686), Ahmednagar’da Nizamşâhîler (1490-1633) ... ve Bîder’de de Berîdşâhîler (1487-1619) Behmenîler’in halefleri olarak ortaya çıktılar” ; W. Haig & R. Burn (eds.), The Cambridge History of India, vol. IV: The Mughul Period, Cambridge 1937 (archive.org cambridgehistory04raps): 1636 barışında Bîcâpûr “was allowed to retain possession of Naldrug and eastern Kalyani” | BEYANLI YAKLAŞIKLIK: IG8 'usually' (çoğunlukla) der; Ahmednagar ve Bîdar (Berîdşâhî) arasında el değişimi gün/yıl olarak sayılamadı",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Kalyani 10 Ağustos 1657'de Evrengzib'e teslim oldu (CHI IV: “did not surrender until 10 August”) ama CHI IV Evrengzib'in 1657'de “relinquished his conquests” ve Agra'ya yürüdüğünü yazar; bu kısa işgal ayrı dilim yapılmadı. Bicapur künyesi t=1686-09-22."
+  "ic_not": "HAKEMLİ KARAR (#715, 30.12.2026): TDV 1489; Cambridge History of India III (Haig 1928) s. 425-426 «In 1490 … independent sovereigns»; R. M. Eaton, Sufis of Bijapur (1978): Bîcâpûr Krallığı 1490-1686; H. K. Sherwani, The Bahmanis of the Deccan: «Reputed Independence of Governors 1490». Üç bağımsız akademik kaynak TDV'ye karşı ⇒ 1490 (yalnız yıl) | Kalyani 10 Ağustos 1657'de Evrengzib'e teslim oldu (CHI IV: “did not surrender until 10 August”) ama CHI IV Evrengzib'in 1657'de “relinquished his conquests” ve Agra'ya yürüdüğünü yazar; bu kısa işgal ayrı dilim yapılmadı. Bicapur künyesi t=1686-09-22."
  },
  { "kimlik":"m-012881","toprak":true, 
   "t": "1686-09-22",

@@ -49,12 +49,6 @@ window.KRONOLOJI_COK_VENEDIK = [
   kaynak:"Hrvatska enciklopedija (LZMK) «Pag»: «dobrovoljno priznali vlast Mletačke Republike (1311–13., 1345–58)»; 1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada» · yalnız yıl teyitli; gün teyitsiz; tek kaynak",
   ic_not:"LAB21 22 Kasım 2026: Pag yerleşim penceresindeki venedik→macaristan kırılması (1313-01-01) için Değişmez 2 maddesi; 1313-1345 sahibi çıkarımdır (BEYANLI)." },
 
-{ kimlik:"m-008366","toprak":true,  t:"1345-01-01", kesinlik:"yil", b:"Pag yeniden Venedik hâkimiyetini tanıdı", tur:"toprak-kazanc",
-  onem:2, dunya:1, kapsam:"dis", etiket:["konu-siyasi"],
-  yer_id:"Pag (Pago)", devlet:"venedik", gun:"1345 (Hrvatska enciklopedija yalnız yıl verir)",
-  d:"Pag 1345'te ikinci kez Venedik Cumhuriyeti'nin hâkimiyetini tanıdı; bu dönem 1358'de Zadar Barışı ile sona erdi.",
-  kaynak:"Hrvatska enciklopedija (LZMK) «Pag»: «dobrovoljno priznali vlast Mletačke Republike (1311–13., 1345–58)»; 1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada» · yalnız yıl teyitli; gün teyitsiz; tek kaynak",
-  ic_not:"LAB21 22 Kasım 2026: Pag yerleşim penceresindeki macaristan→venedik kırılması (1345-01-01) için Değişmez 2 maddesi." },
 
 { kimlik:"m-011009","toprak":true,  t:"1538-01-01", b:"Venedikliler Dalmaçya'da Ostrovica, Obrovac ve Scardona'yı aldı, Osmanlı da Nadin'i ele geçirdi", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri","konu-siyasi"],

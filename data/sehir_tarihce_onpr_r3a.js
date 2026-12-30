@@ -291,21 +291,21 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
   "adlar": [
    "Kremenchuk"
   ],
-  "ad_kaynak": "Britannica Kremenchuk",
+  "ad_kaynak": "Internet Encyclopedia of Ukraine, «Kremenchuk», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CR%5CKremenchuk.htm (30.12.2026 metni okundu)",
   "ilk": {
    "t": "1571-01-01",
    "gun": "1571",
    "nicelik": "kurulus",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Kremenchuk' maddesi (britannica.com/place/Kremenchuk-Ukraine)",
-   "tanik": "Founded in 1571 as a fortress, Kremenchuk acquired city status in 1765."
+   "kaynak": "Internet Encyclopedia of Ukraine, «Kremenchuk», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CR%5CKremenchuk.htm (30.12.2026 metni okundu)",
+   "tanik": "Kremenchuk was founded in 1571."
   },
   "kur": {
    "t": "1571-01-01",
    "gun": "1571",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Kremenchuk' maddesi (britannica.com/place/Kremenchuk-Ukraine)",
-   "tanik": "Founded in 1571 as a fortress, Kremenchuk acquired city status in 1765."
+   "kaynak": "Internet Encyclopedia of Ukraine, «Kremenchuk», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CR%5CKremenchuk.htm (30.12.2026 metni okundu)",
+   "tanik": "Kremenchuk was founded in 1571."
   },
   "ark": null,
   "bit": null,
@@ -315,7 +315,7 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "t": "1900-01-01",
     "d": "__BOSLUK__",
     "kesinlik": "yil",
-    "kaynak": "Britannica, 'Kremenchuk' maddesi (britannica.com/place/Kremenchuk-Ukraine) (sahiplik cümlesi yok; beyanlı boşluk)",
+    "kaynak": "Internet Encyclopedia of Ukraine, «Kremenchuk», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CR%5CKremenchuk.htm (30.12.2026 metni okundu) (sahiplik cümlesi yok; beyanlı boşluk)",
     "ic_not": "Kaynak sahiplik cümlesi vermiyor; atlas başlangıcına/1900e kadar sahibi bilinmiyor (BEYANLI BOŞLUK, uydurma zincir yok)."
    }
   ],
@@ -325,10 +325,10 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "gun": "1571",
     "k": "kurulus",
     "b": "Kale olarak kuruldu",
-    "kaynak": "Britannica, 'Kremenchuk' maddesi (britannica.com/place/Kremenchuk-Ukraine)"
+    "kaynak": "Internet Encyclopedia of Ukraine, «Kremenchuk», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CR%5CKremenchuk.htm (30.12.2026 metni okundu)"
    }
   ],
-  "ic_not": "TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE'de boştu: bilinen değer, GeoNames sayfasından doğrulanmadı. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir."
+  "ic_not": "30.12.2026: Britannica yerine Internet Encyclopedia of Ukraine okundu (yıl aynı). Eski not: TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE'de boştu: bilinen değer, GeoNames sayfasından doğrulanmadı. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir."
  },
  {
   "id": "okhtyrka",
@@ -340,21 +340,21 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
   "adlar": [
    "Okhtyrka"
   ],
-  "ad_kaynak": "Britannica Okhtyrka",
+  "ad_kaynak": "Internet Encyclopedia of Ukraine, «Okhtyrka», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CK%5COkhtyrka.htm (30.12.2026 metni okundu)",
   "ilk": {
    "t": "1641-01-01",
    "gun": "1641",
    "nicelik": "kurulus",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Okhtyrka' maddesi (britannica.com/place/Okhtyrka-Ukraine)",
-   "tanik": "It was founded in 1641 as a fortress protecting the southern frontiers of Muscovy"
+   "kaynak": "Internet Encyclopedia of Ukraine, «Okhtyrka», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CK%5COkhtyrka.htm (30.12.2026 metni okundu)",
+   "tanik": "The city was founded in 1641"
   },
   "kur": {
    "t": "1641-01-01",
    "gun": "1641",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Okhtyrka' maddesi (britannica.com/place/Okhtyrka-Ukraine)",
-   "tanik": "It was founded in 1641 as a fortress protecting the southern frontiers of Muscovy"
+   "kaynak": "Internet Encyclopedia of Ukraine, «Okhtyrka», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CK%5COkhtyrka.htm (30.12.2026 metni okundu)",
+   "tanik": "The city was founded in 1641"
   },
   "ark": null,
   "bit": null,
@@ -364,7 +364,7 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "t": "1900-01-01",
     "d": "__BOSLUK__",
     "kesinlik": "yil",
-    "kaynak": "Britannica, 'Okhtyrka' maddesi (britannica.com/place/Okhtyrka-Ukraine) (sahiplik cümlesi yok; beyanlı boşluk)",
+    "kaynak": "Internet Encyclopedia of Ukraine, «Okhtyrka», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CK%5COkhtyrka.htm (30.12.2026 metni okundu) (sahiplik cümlesi yok; beyanlı boşluk)",
     "ic_not": "Kaynak sahiplik cümlesi vermiyor; atlas başlangıcına/1900e kadar sahibi bilinmiyor (BEYANLI BOŞLUK, uydurma zincir yok)."
    }
   ],
@@ -374,10 +374,10 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "gun": "1641",
     "k": "kurulus",
     "b": "Kale olarak kuruldu",
-    "kaynak": "Britannica, 'Okhtyrka' maddesi (britannica.com/place/Okhtyrka-Ukraine)"
+    "kaynak": "Internet Encyclopedia of Ukraine, «Okhtyrka», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CK%5COkhtyrka.htm (30.12.2026 metni okundu)"
    }
   ],
-  "ic_not": "TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE'de boştu: bilinen değer, GeoNames sayfasından doğrulanmadı. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir."
+  "ic_not": "30.12.2026: Britannica yerine Internet Encyclopedia of Ukraine okundu (yıl aynı). Eski not: TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE'de boştu: bilinen değer, GeoNames sayfasından doğrulanmadı. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir."
  },
  {
   "id": "orsha",
@@ -476,14 +476,14 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
   "adlar": [
    "Rivne"
   ],
-  "ad_kaynak": "Britannica Rivne",
+  "ad_kaynak": "Internet Encyclopedia of Ukraine, «Rivne», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CI%5CRivne.htm (30.12.2026 metni okundu)",
   "ilk": {
    "t": "1282-01-01",
    "gun": "1282",
    "nicelik": "ilk_anilis",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Rivne' maddesi (britannica.com/place/Rivne-Ukraine)",
-   "tanik": "First mentioned in 1282, Rivne was long a minor Polish settlement."
+   "kaynak": "Internet Encyclopedia of Ukraine, «Rivne», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CI%5CRivne.htm (30.12.2026 metni okundu)",
+   "tanik": "It is first mentioned in historical documents in 1282"
   },
   "kur": null,
   "ark": null,
@@ -495,10 +495,10 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "gun": "1282",
     "k": "diger",
     "b": "İlk kez anıldı",
-    "kaynak": "Britannica, 'Rivne' maddesi (britannica.com/place/Rivne-Ukraine)"
+    "kaynak": "Internet Encyclopedia of Ukraine, «Rivne», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CI%5CRivne.htm (30.12.2026 metni okundu)"
    }
   ],
-  "ic_not": "TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir. ILK ANILIŞ: yerleşimin varlığı bu tarihten önce olabilir."
+  "ic_not": "30.12.2026: Britannica yerine Internet Encyclopedia of Ukraine okundu (yıl aynı). Eski not: TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir. ILK ANILIŞ: yerleşimin varlığı bu tarihten önce olabilir."
  },
  {
   "id": "shlisselburg",
@@ -559,21 +559,21 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
   "adlar": [
    "Sumy"
   ],
-  "ad_kaynak": "Britannica Sumy",
+  "ad_kaynak": "Internet Encyclopedia of Ukraine, «Sumy», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSumy.htm (30.12.2026 metni okundu)",
   "ilk": {
    "t": "1652-01-01",
    "gun": "1652",
    "nicelik": "kurulus",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Sumy' maddesi (britannica.com/place/Sumy-Ukraine)",
-   "tanik": "Sumy was founded as a fortress in 1652 and as a town in 1780."
+   "kaynak": "Internet Encyclopedia of Ukraine, «Sumy», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSumy.htm (30.12.2026 metni okundu)",
+   "tanik": "It was founded in 1652"
   },
   "kur": {
    "t": "1652-01-01",
    "gun": "1652",
    "kesinlik": "yil",
-   "kaynak": "Britannica, 'Sumy' maddesi (britannica.com/place/Sumy-Ukraine)",
-   "tanik": "Sumy was founded as a fortress in 1652 and as a town in 1780."
+   "kaynak": "Internet Encyclopedia of Ukraine, «Sumy», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSumy.htm (30.12.2026 metni okundu)",
+   "tanik": "It was founded in 1652"
   },
   "ark": null,
   "bit": null,
@@ -583,7 +583,7 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "t": "1900-01-01",
     "d": "__BOSLUK__",
     "kesinlik": "yil",
-    "kaynak": "Britannica, 'Sumy' maddesi (britannica.com/place/Sumy-Ukraine) (sahiplik cümlesi yok; beyanlı boşluk)",
+    "kaynak": "Internet Encyclopedia of Ukraine, «Sumy», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSumy.htm (30.12.2026 metni okundu) (sahiplik cümlesi yok; beyanlı boşluk)",
     "ic_not": "Kaynak sahiplik cümlesi vermiyor; atlas başlangıcına/1900e kadar sahibi bilinmiyor (BEYANLI BOŞLUK, uydurma zincir yok)."
    }
   ],
@@ -593,10 +593,10 @@ window.SEHIR_TARIHCE_ONPR_R3A = [
     "gun": "1652",
     "k": "kurulus",
     "b": "Kale olarak kuruldu",
-    "kaynak": "Britannica, 'Sumy' maddesi (britannica.com/place/Sumy-Ukraine)"
+    "kaynak": "Internet Encyclopedia of Ukraine, «Sumy», https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CU%5CSumy.htm (30.12.2026 metni okundu)"
    }
   ],
-  "ic_not": "TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE'de boştu: bilinen değer, GeoNames sayfasından doğrulanmadı. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir."
+  "ic_not": "30.12.2026: Britannica yerine Internet Encyclopedia of Ukraine okundu (yıl aynı). Eski not: TEK KAYNAK: Britannica (ÖN TARAMA yöntemi LAB, 17 Kas 2026: görünür makale gövdesi, FAQ/YZ bloğu dışı p öğeleri; cümle elle seçildi). Sahiplik zinciri kaynakta yazılı değil: kuruluştan 1900-01-01'e __BOSLUK__ beyanlı (uydurma zincir yok). Koordinat LISTE'de boştu: bilinen değer, GeoNames sayfasından doğrulanmadı. Takvim: kaynak yalnız yıl; Jülyen/Gregoryen çevrimi gerekmedi. Tanık: sayfa gövdesinden birebir."
  },
  {
   "id": "tiraspol",

@@ -405,7 +405,7 @@ window.KRONOLOJI_CIN = [
   d:"Nurhaci'nin oğlu Hong Taiji, Moğol ve Han Çinli tebaayı da kapsayan genişlemiş devletine \"Qing\" (\"Berrak\") adını verdi. İlan, Mançu devletinin bölgesel bir hanlıktan Çin'i hedefleyen bir imparatorluğa dönüştüğünü gösteriyordu.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-012427","toprak":false,  taraflar:["ming-hanedani"], t:"1642-09-01", b:"Kaifeng sedleri bilerek yıkıldı — Sarı Nehir felaketi", tur:"savas",
+{ kimlik:"m-012427","toprak":false,  taraflar:["ming-hanedani"], ic_not:"GEZI AY-TAKVIMI 30.12.2026: atlas 1642-09-01 (ay takvimi 9. ayı Eylül sanılmıştı) idi. Mingshi q. 24: «九月壬午，賊決河灌開封» = 8 Ekim 1642 Gregoryen.", t:"1642-10-08", b:"Kaifeng sedleri bilerek yıkıldı — Sarı Nehir felaketi", tur:"savas",
   onem:3, dunya:1, kapsam:"ic", etiket:["askeri","salgin","konu-askeri","afet","afet-salgin","afet-sel"],
   yer_id:"Kaifeng",
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
@@ -510,11 +510,11 @@ window.KRONOLOJI_CIN = [
   d:"Kırk yedi bin küsur karakteri kapsayan Kangxi Zidian, imparatorun emriyle derlenip Çin sözlükçülüğünün standart referansı hâline geldi. Sözlüğün karakter sıralaması, yirminci yüzyıla dek Çince sözlüklerin temel çatısı olarak kullanıldı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013307","toprak":true,  taraflar:["qing-hanedani"], t:"1720-09-01", b:"Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı", tur:"toprak-kazanc",
+{ kimlik:"m-013307","toprak":true,  taraflar:["qing-hanedani"], t:"1720-09-24", ic_not:"AMDZ2-3012: gun 09-01 idi; Petech s.68: 23/VIII = 24 Eylul 1720 (okundu). Mukerrer: m-013309.", b:"Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Lhasa",
   d:"Cungarların Tibet'i işgaline karşılık Kangxi'nin gönderdiği ordu Lhasa'ya girip Cungarları kovdu. Qing bu tarihten sonra Tibet'te kalıcı bir himaye (amban valiliği) sistemi kurdu.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+  kaynak:"L. Petech, China and Tibet in the Early XVIIIth Century (2. bs., Brill 1972), s.68 (archive.org tam metin)" },
 
 { kimlik:"m-013340","toprak":false,  taraflar:["qing-hanedani"], t:"1722-12-20", b:"Kangxi öldü, Yongzheng tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],

@@ -4050,8 +4050,6 @@ BILINEN_AYRI = {
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
     ("Letonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Riga, Daugavpils, Cēsis, Rēzekne)",
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
-    ("İngiliz kuvvetleri Mogadişu'yu aldı; Güney Somali (Mogadişu, Merka, Baydoa vd.) İngiliz askerî idaresine girdi",
-     "İngiliz ilerleyişi İtalyan Somalisi'nin kuzey ve orta kesimlerini (Obbiya, Galkayo, Bosaso, Kısmayu, Dusa Mareb vd.) askerî idareye kattı"),
     ("Japonya Kore'deki teslim belgesini imzaladı; güney Kore (Seul, Pusan, Incheon) ABD Ordu Askerî Hükümeti idaresine geçti",
      "Kore'de Japon teslimiyeti: 38. paralelin kuzeyi (Pyongyang, Kaesong, Hamhung) Sovyet idaresinde"),
     ("Malaya Birligi kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birlige katildi",
@@ -4604,8 +4602,6 @@ BILINEN_AYRI = {
      "Evliya Bahçesaray'da kışladı, Azak fethine katıldı, İstanbul'a döndü"),  # no 113 AYRI: Evliya 1641 iki aşama
     ('Karlofça Antlaşması — ilk büyük toprak kaybı',
      "Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü"),  # no 115 PARCA: Karlofça (parça: Lehistan)
-    ('Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz — Nakhon Pathom',
-     'Thonburi Krallığı (Siyam) egemenliğine geçti — Nakhon Pathom'),  # no 118 AYRI: Ayutthaya sonu / Thonburi (177 gün)
     ("Endeavour, Venüs geçişini gözlemek için Plymouth'tan ayrılıyor",
      "Tahiti'de Venüs geçişi gözlemleniyor"),  # no 119 AYRI: Endeavour çıkış / Tahiti gözlemi
     ('Habeş yaylası (Masavva – Adua – Aksum)',

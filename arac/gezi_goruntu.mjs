@@ -79,10 +79,13 @@ for (let i = 0; i < L.length; i++) {
     const odakla=async gi=>{ODAK_AYARLA('__sifirla__');tarihAyarla(gi);await dur(100);harita.jumpTo({center:[0,0],zoom:1});ODAK_AYARLA(${JSON.stringify(DEVLET)});await dur(1700);return Math.abs(harita.getCenter().lng)>0.5||Math.abs(harita.getCenter().lat)>0.5};
     if(!await odakla(o.gi)){topraksiz=' · ODAK KAMERASI BU GÜNDE KURULAMADI (devletin toprağı yok olabilir)';if(!window.__gzBos){let b=false;for(const x of ODAK_GEZINTI.liste().slice(0,6))if(await odakla(x.gi)){b=true;break;}if(!b)window.__gzBos=true;}}
     const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
-  const z = await js(`(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
+  const ifade = `(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
     document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
-    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`);
+    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`;
+  // Yeni Chrome'un ilk karesi açılıştaki boyayla çıkıyordu (30.12.2026): madde bir kez kurulur, başka güne gidilip geri dönülür.
+  if (i % TAZELE === 0) { await js(ifade); await js("(async()=>{tarihAyarla(gunIdx('1700-01-01'));await new Promise(r=>setTimeout(r,3500));return 1})()"); }
+  const z = await js(ifade);
   // Madde bulunamazsa ekranda önceki karenin başlığı kalır: resim yanlış maddeye ait sanılmasın.
   if (!/^-?\d/.test(z || "")) await js(`document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + z + " (görüntü bu maddeye ait DEĞİL)")}`);
   const g = await c("Page.captureScreenshot", { format: "jpeg", quality: 70, clip: { x: 0, y: 0, width: 780, height: 760, scale: 0.8 } });

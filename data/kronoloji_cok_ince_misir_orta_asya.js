@@ -159,12 +159,7 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     kaynak:"TDV: hive-hanligi — 'Nitekim ertesi yıl İran'a dönen Nâdir Şah kanlı bir muharebeden sonra Hîve'yi işgal etti ve İlbars Han ile ileri gelen beylerini idam ettirdi.'",
     ic_not_t:"TDV 'ertesi yıl' der (1739'un ertesi = 1740); gün bilinmiyor.",
     taraflar:["hive","afsar"], etiket:["konu-siyasi"] },
-  { kimlik:"m-013609","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1747-01-01", yer_id:"Hîve", k:"siyasi",tur:"siyasi", b:"Nâdir Şah'ın ölümüyle Gāib Han Hîve'nin istiklâlini ilan etti",
-    gun:"(kaynak yıl verir)", yer:"Hîve", kisiler:"Gāib Han",
-    d:"Nâdir Şah'ın öldürülmesinden sonra Kazak liderlerinden Gāib (1747-1757) hanlığını ve Hîve'nin istiklâlini ilan etti.",
-    kaynak:"TDV: hive-hanligi — 'Nâdir Şah'ın öldürülmesinden sonra eski Kazak liderlerinden Gāib (1747-1757) kendisinin hanlığını ve Hîve'nin istiklâlini ilân etti.'",
-    ic_not_t:"TDV yalnız yıl verir.",
-    taraflar:["hive"], etiket:["konu-siyasi"] },
+  {"kimlik":"m-013609","toprak":true,"onem":3,"dunya":1,"bolge_onem":2,"puan_s":"v2","t":"1747-06-20","yer_id":"Hîve","k":"siyasi","tur":"siyasi","b":"Nâdir Şah'ın ölümüyle Gāib Han Hîve'nin istiklâlini ilan etti","gun":"(kaynak yıl verir)","yer":"Hîve","kisiler":"Gāib Han","d":"Nâdir Şah'ın öldürülmesinden sonra Kazak liderlerinden Gāib (1747-1757) hanlığını ve Hîve'nin istiklâlini ilan etti.","kaynak":"TDV: hive-hanligi — 'Nâdir Şah'ın öldürülmesinden sonra eski Kazak liderlerinden Gāib (1747-1757) kendisinin hanlığını ve Hîve'nin istiklâlini ilân etti.'","ic_not_t":"TDV yalnız yıl verir; gün Nâdir Şah’ın öldürülüşünün atlastaki günü (Hîve’nin harita dönemi o gün başlar), Gāib Han’ın ilan günü değil. · GEZI-ORTAASYA2-3012","taraflar":["hive"],"etiket":["konu-siyasi"]},
   { kimlik:"m-015295","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"1839-12-05", yer_id:"Üstyurt kuzeyi", k:"askeri",tur:"askeri", b:"Perovsky'nin Hîve seferi Üstyurt'ta başarısız oldu",
     gun:"5 Aralık 1839", yer:"Beş-Tumak (Üstyurt, Mangışlak)", kisiler:"General Perovsky · Allahkulı Han",
     d:"Ruslar General Perovsky kumandasında 13.000 kişilik bir kuvveti Hîve üzerine gönderdi (14 Kasım 1839); ordu Mangışlak'ın Üstyurt bölgesindeki Beş-Tumak vahasındaki savaşı kaybedip Orenburg'a çekildi.",
@@ -210,12 +205,7 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     taraflar:["sibir-hanligi"], etiket:["konu-siyasi"] },
 
   // ── CUNGAR HANLIĞI ──
-  { kimlik:"m-012814","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1682-01-01", yer_id:"Kaşgar", k:"askeri",tur:"askeri", b:"Cungar hükümdarı Galdan Han Kâşgar'ı ve ardından Moğolistan'ı fethetti",
-    gun:"(kaynak yıl verir)", yer:"Kâşgar", kisiler:"Galdan Han",
-    d:"Doğu Kalmuklarının (Cungar) hükümdarı Galdan Han Halhaları da egemenliği altına alarak Kâşgar'ı ve ardından bütün Moğolistan'ı fethetti; Doğu Türkistan'daki Yarkent hanları ve Hocalar bundan sonra Cungar tâbiiyetine girdi.",
-    kaynak:"TDV: kalmuklar (KALMUKLAR) — '…Galdan Han, Halhalar'ı da egemenliği altına alarak 1682'de Kâşgar'ı ve arkasından bütün Moğolistan'ı fethetti.'",
-    ic_not_t:"TDV yalnız yıl verir. 'Yarkent hanları Cungar tâbiiyetine girdi' cümlesi TDV kasgar'daki 1678 Âfâk Hoca'nın Kalmuk desteğiyle emîr olması bilgisine dayanan özettir.",
-    taraflar:["cungar","yarkent-hanligi"], etiket:["konu-siyasi"] },
+  
 
   // ── NOGAY ORDASI ──
   { kimlik:"m-012446","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1644-01-01", yer_id:"Kabartay (Nalçik)", k:"askeri",tur:"askeri", b:"Kalmuklar Nogayları geri çekmek için Kabarda'ya sefer yaptı",

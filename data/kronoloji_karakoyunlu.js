@@ -230,11 +230,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"Receb 807 (Ocak 1405) ayında Kara Yûsuf Şam'daki hapisten serbest bırakıldı. Aynı yıl Timur'un ölmesiyle Azerbaycan'daki güç boşluğu doğacak ve serbest kalan Kara Yûsuf bu boşluğu dolduran isim olacaktır.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009174","toprak":false,  odak_yer:["Tebriz"], t:"1405-02-18", b:"Timur'un ölümü — Karakoyunlu'nun önündeki engel kalktı", tur:"siyaset",
-  onem:5, dunya:2, kapsam:"dis", etiket:["olum","siyaset","timur","konu-siyasi","konu-kisiler"],
-  yer_id:"",
-  d:"Timur'un ölümü, on sekiz yıldır Karakoyunlu'yu topraklarından süren baskıyı ortadan kaldırdı. Kara Yûsuf'un bir yıl içinde Azerbaycan'a dönüp iki büyük zafer kazanması doğrudan bu ölümün açtığı boşlukla mümkün olmuştur.", ic_not_d:"⚠️ `dunya:2` değeri var olan kronoloji dosyalarından DEVRALINDI.",
-  kaynak:"TDV İslâm Ansiklopedisi, «timur» (islamansiklopedisi.org.tr/timur)" },
 
 { kimlik:"m-009177","toprak":false,  odak_yer:["Tebriz"], t:"1405-07-01", b:"Kara Yûsuf dönüş yoluna çıktı", ic_not_ham_gun:"Muharrem 808 / Temmuz 1405 — ay hassasiyeti · ay TDV'de var, gün yok (`karakoyunlular`, `cihan-sah`, `akkoyunlular`)", gun:"Muharrem 808 / Temmuz 1405 (günü bilinmiyor)", tur:"siyaset",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","askeri","konu-askeri","konu-siyasi"],

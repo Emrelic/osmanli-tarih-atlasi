@@ -7688,7 +7688,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1266 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007648","toprak":false,  "odak_yer":["Pekin"], 
+ { "kimlik":"m-007648","toprak":false,  "odak_yer":["Vijaya (Quy Nhơn)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -9874,7 +9874,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 78 aritmetik sivil takvimle 697-03-30…698-03-19 (±2 gün); miladî 697 ile kesişimin ilk günü alındı. Majumdar sefer yılını Haccâc'ın valiliğinin (695) hemen sonrası verir.",
   "ic_not_takvim": "hicrî 78 = 697-03-30…698-03-19 (aritmetik, ±2 gün); kesişimin ilk günü 0697-03-30"
  },
- { "kimlik":"m-002397","toprak":true,  "odak_yer":["Haydarâbâd"], 
+ { "kimlik":"m-002397","toprak":true,  "odak_yer":["Haydarâbâd (Sind)"], 
   "t": "0700-01-01",
   "b": "Dahar tüm Sind'in tek hükümdarı oldu (c.700)",
   "tur": "hukumdar",
@@ -12185,7 +12185,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere dışı (1281 sonrası) ama Karnata künyesi t=1324'ü destekler."
  },
- { "kimlik":"m-008469","toprak":true,  "odak_yer":["Haydarâbâd"], 
+ { "kimlik":"m-008469","toprak":true,  "odak_yer":["Haydarâbâd (Sind)"], 
   "t": "1351-01-01",
   "b": "Sind Hindu Semmî (Samma) kabilesince zaptedildi; Sumra egemenliği bitti",
   "tur": "son",

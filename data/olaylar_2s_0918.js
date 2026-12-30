@@ -72,7 +72,7 @@ window.OLAYLAR_2S_0918 = [
 // ── 3. AHSÂ (LAHSA) BÖLGESİNİN MISIR İŞGALİNDEN ÇIKIŞI ────────────────
 { taraflar: ["osmanli"], kimlik:"m-015342","toprak":true,  t:"1840-05-01", b:"Mısır kuvvetleri Ahsâ (Lahsa) bölgesinden çekildi", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Lahsa",
   etiket:["askeri","toprak-kayip","konu-siyasi"],
-  d:"Mehmed Ali Paşa'nın Mısır kuvvetleri 1836'da Necid ve doğu Arabistan'ı (Ahsâ, Katîf, Ukayr, Cübeyl dahil) işgal etmişti; 1840 Londra Boğazlar Sözleşmesi'nin Mısır'ı Arap yarımadasındaki fetihlerinden vazgeçirmesiyle kuvvetler 1841'de bölgeden çekildi, idare yeniden yerel güçlere (Suûdî/Âl-i Halîfe nüfuzu) döndü.",
+  d:"Mehmed Ali Paşa'nın Mısır kuvvetleri 1830'ların sonunda Necid ve doğu Arabistan'ı (Ahsâ, Katîf, Ukayr, Cübeyl dahil) işgal etmişti. Hurşid Paşa'nın birlikleri Mayıs 1840'ta Necid'i ve Lahsa'yı bıraktı; idare yeniden yerel güçlere (Suûdî/Âl-i Halîfe nüfuzu) döndü.",
   kaynak:"Lorimer, Gazetteer of the Persian Gulf I/1 (1915; OKUNDU), s. 1103-1105: Hurşid Paşa'nın kuvvetleri Necid'i ve Lahsa'yı 1840 Mayıs'ında bıraktı (m-943305 ile aynı çekiliş). Eski 1841-10-01 gününün kaynağı yoktu · gezi-arap6 30.12.2026 · önceki: standart akademik/ansiklopedik (Egyptian withdrawal from Najd/Hasa after 1840 London Straits Convention; J.B. Kelly, Britain and the Persian Gulf) — TDV kapsam dışı; kaynak yalnız YIL veriyor (1841), AY/GÜN kaynaksız — veri kaydının kendi günü (1841-10-01) devralındı, yeni hassasiyet üretilmedi" },
 
 // ── 4. ROMANYA KRALLIĞI'NIN İLANI ─────────────────────────────────────
@@ -125,9 +125,9 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"TDV `eyyubiler` — AYNEN: \"Hısnıkeyfâ kolu ise 1462'de Akkoyunlular'dan Uzun Hasan tarafından ortadan kaldırıldı.\" — D-KUNYE'nin round-1 çalışmasıyla (eyyubi-hisnikeyfa künyesi) tutarlı, GÜN YOK ⇒ YYYY-01-01" },
 
 // ── 12. BUNYORO'NUN İNGİLİZLERE DÜŞÜŞÜ ────────────────────────────────
-{ kimlik:"m-016581","toprak":true,  bolge:1, t:"1899-04-09", b:"Bunyoro Kralı Kabalega esir alındı, krallık İngiliz Uganda Protektorası'na bağlandı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Hoima (Bunyoro)",
+{ kimlik:"m-016581","toprak":false,  bolge:1, t:"1899-04-09", b:"Bunyoro Kralı Kabalega esir alındı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Hoima (Bunyoro)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"1894'ten beri İngiliz kuvvetlerine direnen Bunyoro Kralı Kabalega, 9 Nisan 1899'da Lango bölgesinde (Dokolo yakını) yakalanıp Seyşeller'e sürgüne gönderildi; başşehir Hoima ve Masindi dahil krallık toprakları İngiliz Uganda Protektorası'na katıldı.",
+  d:"1894'ten beri İngiliz kuvvetlerine direnen Bunyoro Kralı Kabalega, 9 Nisan 1899'da Lango bölgesinde (Dokolo yakını) yakalanıp Seyşeller'e sürgüne gönderildi; krallık toprakları 30 Haziran 1896'dan beri Uganda Himayesi sınırları içindeydi.",
   kaynak:"standart akademik/ansiklopedik (Kabalega's capture, 9 Nisan 1899 — Britannica 'Kabarega', Uzoigwe, Britain and the Conquest of Africa) — TDV kapsam dışı; veri 1899-04-09 taşıyor, kaynakla BİREBİR örtüşüyor" },
 
 // ── 13. AHAGGAR TUAREGİ'NİN FRANSIZLARA DÜŞÜŞÜ ────────────────────────
@@ -143,7 +143,7 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"standart akademik/ansiklopedik (Kara Yusuf'un Timurlu-sonrası doğu Anadolu seferleri, 1406-1410 — Woods, The Aqquyunlu; Roemer, The Türkmen Dynasties) — TDV kapsam dışı bu ayrıntı için, GÜN KABA, kesinlik düşük" },
 
 // ── 15. TORO KRALLIĞI'NIN İNGİLİZLERE BAĞLANMASI ──────────────────────
-{ kimlik:"m-016606","toprak":true,  bolge:1, t:"1900-06-26", b:"Toro Antlaşması — Toro Krallığı İngiliz Uganda Protektorası'nın özerk bir parçası oldu", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Fort Portal (Toro)",
+{ kimlik:"m-016606","toprak":false,  bolge:1, t:"1900-06-26", b:"Toro Antlaşması — Toro Krallığı İngiliz Uganda Protektorası'nın özerk bir parçası oldu", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Fort Portal (Toro)",
   etiket:["antlasma","konu-siyasi"],
   d:"Bunyoro'nun 1899'da düşüşünün ardından komşu Toro Krallığı, 1896'dan beri süren İngiliz himayesini 1900 Uganda Antlaşması çerçevesinde resmîleştirdi; başşehir Fort Portal dahil krallık, İngiliz Uganda Protektorası içinde özerk bir yerel idare statüsü kazandı.",
   kaynak:"standart akademik/ansiklopedik (1900 Uganda Agreement ve Toro'nun protektora içi statüsü — Britannica 'Uganda/History', Low, Buganda in Modern History) — TDV kapsam dışı; veri 1900-06-26 taşıyor, gün ayrıca doğrulanmadı (Uganda Antlaşması'nın genel çerçevesiyle uyumlu)" },
@@ -155,9 +155,9 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"standart akademik/ansiklopedik (Royal Niger Company'nin İlorin seferi, Şubat 1897 — Britannica 'Ilorin', Flint, Sir George Goldie and the Making of Nigeria) — TDV kapsam dışı, GÜN KABA (veri 1897-02-16 taşıyor, ay/yıl kaynakla uyumlu)" },
 
 // ── 17. AK-MEÇİT'İN RUSYA'YA DÜŞÜŞÜ ───────────────────────────────────
-{ kimlik:"m-015549","toprak":true,  bolge:1, t:"1853-07-28", b:"Ak-Meçit Kalesi Rus kuvvetlerince alındı — Hokand Hanlığı'nın Sirderya hattı çöktü", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Ak-Meçit (Perovsk)",
+{ kimlik:"m-015549","toprak":true,  bolge:1, t:"1853-08-09", ic_not_t:"Takvim: 28 Temmuz 1853 Jülyen = 9 Ağustos 1853. İkinci kaynak: V. P. Nalivkin, Kratkaya istoriya Kokandskogo hanstva (Kazan 1886): «28 iyulya 1853 goda Ak-Meçet’ bıla vzyata Perovskim». GEZI-ORTAASYA-3012", b:"Ak-Meçit Kalesi Rus kuvvetlerince alındı — Hokand Hanlığı'nın Sirderya hattı çöktü", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Ak-Meçit (Perovsk)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"General Vasili Perovski komutasındaki Rus kuvvetleri, Hokand Hanlığı'na ait Sirderya kıyısındaki Ak-Meçit Kalesi'ni Temmuz 1853'te uzun bir kuşatmanın ardından ele geçirdi; kale sonradan Perovsk adıyla Rus Türkistanı'nın ileri karakolu oldu.",
+  d:"General Vasili Perovski komutasındaki Rus kuvvetleri, Hokand Hanlığı'na ait Sirderya kıyısındaki Ak-Meçit Kalesi'ni 9 Ağustos 1853'te (Jülyen 28 Temmuz) uzun bir kuşatmanın ardından ele geçirdi; kale sonradan Perovsk adıyla Rus Türkistanı'nın ileri karakolu oldu.",
   kaynak:"e-history.kz (Kazakistan devlet tarih portalı) — Ak-Mechet 28 Temmuz 1853 — «on July 28, 1853 Orenburg Governor-General V. Perovsky with Russian troops»", ic_not_d:"DUNYA-1102 hücre 12 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (standart akademik/ansiklopedik (Fall of Ak-Mechet/Perovsk, Temmuz 1853 — Britann) dayanak olamaz, değiştirildi. Tarih kaynakta var ama takvim (Jülyen mi Gregoryen mi) belirtilmemiş; Rus kaynakları Jülyen kullanır, öyleyse Gregoryen karşılığı 9 Ağustos 1853 olur. Takvim çözülmeden günü değiştirme." },
 
 // ── 18. DUBROVNIK'İN MACARİSTAN'A BAĞLANMASI ──────────────────────────
@@ -250,11 +250,7 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"Giovanni Stelli, «Breve storia di Fiume» (Società di Studi Fiumani, fiume-rijeka.it/wp-content/uploads/2023/01/Giovanni-Stelli-BREVE-STORIA-DI-FIUME.pdf, 2022; okundu 14.11.2026, pdftotext): «nel 1813, con la sconfitta di Napoleone ... la città quarnerina ritornò all'Impero d'Austria» · Hrvatska enciklopedija (LZMK) «Rijeka» (enciklopedija.hr/clanak/rijeka; okundu 14.11.2026, WebFetch): 1809-1813 İlirya, 1814'ten Trieste Gubernium",
   ic_not_d:"RIJEKA-1114g (UMIT, KASA kararı): yıl çift; gün teyitsiz ⇒ 1813-01-01 [yalnız yıl teyitli; gün teyitsiz]. Stelli General Nugent'in girişini «alla fine di agosto 1813» verir (tek kaynak, gün yok): fiilî dönüş yıl içinde sonra. Bu madde yalnız Fiume'nin taraf kolunu evrene taşır; Zadar kökenli 1813-01-01 maddesi kendi yerinde kalır." },
 
-{ kimlik:"m-014918","toprak":true,  bolge:2, t:"1822-10-15", b:"Fiume, Macar Krallığı'na iade edildi", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"Fiume (Rijeka)",
-  etiket:["toprak-kayip","konu-siyasi"],
-  d:"I. Franz'ın 5 Temmuz 1822 kararının ardından Macar hükümeti adına Kont György Majláth 15 Ekim 1822'de şehri teslim aldı; Fiume Macar Krallığı'na döndü.",
-  kaynak:"Giovanni Stelli, «Breve storia di Fiume» (Società di Studi Fiumani, fiume-rijeka.it/wp-content/uploads/2023/01/Giovanni-Stelli-BREVE-STORIA-DI-FIUME.pdf, 2022; okundu 14.11.2026, pdftotext): «il 15 ottobre 1822 il conte György Majláth giunto in città per prenderla in consegna in nome del Governo ungherese» · Hrvatska enciklopedija (LZMK) «Rijeka» (enciklopedija.hr/clanak/rijeka; okundu 14.11.2026, WebFetch): 1822 «vraćena civilnoj Hrvatskoj»",
-  ic_not_d:"RIJEKA-1114g (UMIT, KASA kararı): yıl çift (HE 1822 ⟂ Stelli 1822); gün tek kaynak (Stelli teslim günü; karar günü 5.VII.1822 ayrı). HE «Hırvatistan'a», Stelli «Macaristan'a» der: atlas Zagreb'de Hırvat/Macar tacı tek kimliktir (macaristan-habsburg), kimlik iki okumada aynı." },
+{"kimlik":"m-014918","toprak":true,"bolge":2,"t":"1822-10-15","b":"Fiume, Macar Krallığı'na iade edildi","tur":"toprak-kayip","onem":2,"dunya":1,"kapsam":"dis","yer_id":"Fiume (Rijeka)","etiket":["toprak-kayip","konu-siyasi"],"d":"I. Franz'ın 5 Temmuz 1822 kararının ardından Macar hükümeti adına Kont György Majláth 15 Ekim 1822'de şehri teslim aldı; Fiume Macar Krallığı'na döndü.","kaynak":"Giovanni Stelli, «Breve storia di Fiume» (Società di Studi Fiumani, fiume-rijeka.it/wp-content/uploads/2023/01/Giovanni-Stelli-BREVE-STORIA-DI-FIUME.pdf, 2022; okundu 14.11.2026, pdftotext): «il 15 ottobre 1822 il conte György Majláth giunto in città per prenderla in consegna in nome del Governo ungherese» · Hrvatska enciklopedija (LZMK) «Rijeka» (enciklopedija.hr/clanak/rijeka; okundu 14.11.2026, WebFetch): 1822 «vraćena civilnoj Hrvatskoj» · Hrvatska enciklopedija, «Kraljevica»: 1822'ye dek İlirya Krallığı, sonra Rijeka'daki Macar yönetimi; «Bakar»: 1822 · MADDESIZ 30.12.2026","ic_not_d":"RIJEKA-1114g (UMIT, KASA kararı): yıl çift (HE 1822 ⟂ Stelli 1822); gün tek kaynak (Stelli teslim günü; karar günü 5.VII.1822 ayrı). HE «Hırvatistan'a», Stelli «Macaristan'a» der: atlas Zagreb'de Hırvat/Macar tacı tek kimliktir (macaristan-habsburg), kimlik iki okumada aynı.","yer":"Fiume (Rijeka), Bakar (Buccari), Kraljevica (Portorè), Sušak (Rijeka doğu yakası)"},
 
 { taraflar: ["macaristan", "sirbistan-nemanjic"], kimlik:"m-007703","toprak":true,  bolge:2, t:"1284-01-01", kesinlik:"yil", b:"Belgrad ve Mačva, Macar kralınca Dragutin'e verildi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Belgrad",
   etiket:["toprak-kazanc","konu-siyasi"],

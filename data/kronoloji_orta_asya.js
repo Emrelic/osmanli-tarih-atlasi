@@ -252,12 +252,6 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kazan'daki iktidar zümresi, barışın korunması için çocuk han Ütemiş Giray ile annesi Süyünbike'yi Moskova'ya teslim etmek zorunda kaldı. Bir hanedanın kendi hanını rehin vermesi, hanlığın siyasî iradesinin fiilen bittiğinin işaretidir; Kazan Tatar hâfızasında Süyünbike bu teslimle millî bir sembol hâline gelmiştir.",
   kaynak:"kazan-hanligi (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: Atlas kaydı 1551-01-01 (yıl hassasiyeti); Kurat gün veriyor: 11 Ağustos 1551. TDV yılı (1551) ile çelişmez, günü eklemek hassasiyet iyileştirmesi. Tek akademik kaynak okundu; TDV günü yok. 16 Ağustos 1551'de Şah Ali tekrar Kazan'a girdi (Kurat). Konvansiyon: 1551 < 1582, kaynak günü. [k2: A. N. Kurat, DTCF Dergisi s.~236 ('11 Ağustos (1551) günü Süyüm-Bike ve oğlu Ruslara teslim edildiler') https://dergipark.org.tr/tr/download/article-file/2152582] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1551-01-01 -> 1551-08-11 (Kurat, tek kaynak; ikinci kaynak bulunursa 'çift teyit' yazılır); gun alanı '11 Ağustos 1551'. Aynı kaynakta çelişen adaylar yok." },
 
-{ kimlik:"m-011195","toprak":true,  taraflar:["kazan"], t:"1551-06-01", b:"Sviyajsk kalesi kuruldu — Kazan'ın karşı yakasına Rus üssü", tur:"idari", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","idari","toprak-kayip","konu-askeri","konu-idari"],
-  yer_id:"Sviyajsk",
-  d:"IV. İvan, Kazan'ın batısında İdil ile Sviyaga'nın birleştiği noktada bir kale kurdurarak seferin lojistik üssünü hanlığın kapısına yerleştirdi. Kalenin kurulmasıyla Kazan'ın dağ tarafı (yani sağ yaka) merkezden koptu ve ertesi yılki kuşatma bu üsten beslendi. Kale bugün de aynı adla ayakta olan bir ada yerleşimidir.",
-  kaynak:"bulunamadı — TDV kazan-hanligi maddesi Sviyajsk'ı adıyla anmıyor; dayanak standart akademik kaynak (Kurat, Türkiye ve İdil Boyu), ay YAKLAŞIK; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: AY ÇELİŞKİSİ: atlas 1551-06-01 (ay yaklaşık, dayanak olarak Kurat gösterilmiş) ama Kurat 'ilk bahar' der, Haziran demez ('kısa bir zamanda bitirildi'). Okunan metinde ay yok; Haziran 1 uydurma sayılır. Rus kaynaklarında inşa başlangıcı Mayıs'tır (arama özeti, okunmadı). [k2: A. N. Kurat, DTCF Dergisi s.~236 ('1551 ilk baharında inşasına başlanılan bu kale kısa bir zamanda bitirildi'; kale Sura/İdil kavşağı, Kazan'dan 60 km yukarı) https://dergipark.org.tr/tr/download/article-file/2152582] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1551-06-01 -> 1551-04-01 ('ilk bahar' kaynak sözü; ay uydurma riski) VEYA hassasiyeti yıl yap (1551-01-01) ve ic_not'a 'ilkbahar' yaz; karar Emre'ye." },
-
 { kimlik:"m-011218","toprak":false,  taraflar:["kazan"], t:"1552-01-15", b:"Yâdigâr Han Kazan tahtına davet edildi — son direniş", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["hanedan","hukumdar","isyan","konu-isyan","konu-hanedan"],
   yer_id:"Kazan",
@@ -920,11 +914,11 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Nisan 1917'de Orenburg'da toplanan ilk umumi Kazak kurultayı resmen siyasî otonomi, idarede ve okullarda Kazak Türkçesinin resmî dil olması taleplerini gündeme getirdi. Birkaç ay sonraki ikinci ve üçüncü kurultaylarda ordu kurma, anayasa hazırlama ve seçim yapma kararı alındı; Alaş Partisi ve ardından Alaş Orda hükümeti bu kararlardan doğdu.",
   kaynak:"kazaklar + kazakistan (TDV)" },
 
-{ taraflar: ["alas-ozerkligi"], kimlik:"m-017256","toprak":true,  t:"1917-12-13", b:"Alaş Orda — Kazakistan muhtariyetini ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["alas-ozerkligi"], kimlik:"m-017256","toprak":true,  t:"1917-12-26", b:"Alaş Orda — Kazakistan muhtariyetini ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["siyaset","kurulus","idari","konu-siyasi","konu-idari"],
   yer_id:"Orenburg",
   d:"Rusya'da iç savaş sürerken Aralık 1917'de Kazakistan muhtariyetini ilân etti; kurulan hükümetin adı Alaş Orda oldu. Bu, Kenasarı'nın 1847'deki ölümünden bu yana Kazakların kendi adına kurduğu ilk siyasî otoritedir ve iki yıl yaşayacaktır.",
-  kaynak:"kazakistan (TDV) — gün YAKLAŞIK, kaynak 'Aralık 1917' diyor" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Kazakistan» (Aralık 1917) ; History of Civilizations of Central Asia, Vol. VI (UNESCO, Paris 2005), s.161, 249: İkinci Bütün Kazak Kurultayı 5-13 Aralık 1917’de toplandı, özerklik orada ilan edildi", ic_not:"GEZI-ORTAASYA-3012: gün 1917-12-13 (Jülyen) idi, 1917-12-26 (Gregoryen) yapıldı. Kaynak kurultayın son gününü verir, ilan gününü ayrıca yazmaz." },
 
 { taraflar: ["sovyet-rusya", "alas-ozerkligi"], kimlik:"m-017431","toprak":true,  t:"1919-01-01", b:"Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı", tur:"son", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","isgal","siyaset","konu-askeri","konu-siyasi"],
@@ -1010,11 +1004,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"1416'da Timur'un torunu Uluğ Bey, Emîrek Ahmed'in idaresindeki Kâşgar'a da hâkim oldu ve aynı yıl Duğlatlar Tarım havzasından tamamen uzaklaştırıldı. Ancak Duğlatlar geri döndü ve Kâşgar'ı tekrar ele geçirerek 1499 veya 1514'e kadar hüküm sürdü.",
   kaynak:"kasgar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV kasgar + Barthold; [yalnız yıl teyitli; gün teyitsiz] — Barthold olayı 1416'nın Mart-Nisan seferi sonrasına yerleştirir, yani 1416-01-01 gerçek olaydan öncedir; sınıra bağlı değilse t:1416-01-01 konvansiyonu (yıl bilinen madde) uygundur. Duğlatların Tarım'dan uzaklaştırılması kısmı Barthold'da ayrıca okunmadı. [k2: V. V. Barthold, Four Studies II: Ulugh-Beg (Brill 1958), §39 ve Ek B: «1416. Ulugh-beg on the Sir-Darya against the Uzbeks (March-April). He annexes Kashghar. Embassy from Moghulistan»; Ahmad'ın Herat'a bahar 1416'da dönüşü, Kâşgar'da vali bırakılması — https://archive.org/details/barthold-1963-four-studies-history-central-asia-v-2]" },
 
-{ kimlik:"m-010556","toprak":true,  taraflar:["mogulistan","yarkent-hanligi"], t:"1514-01-02", b:"Sultan Said Han Yarkent (Sa'îdiyye) Hanlığı'nı kurdu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
-  etiket:["kurulus","hanedan","siyaset","konu-siyasi","konu-hanedan"],
-  yer_id:"Yarkent (Şaçe)",
-  d:"Sultan Said Han, Moğulistan mirası üzerinde Kâşgar ve Yarkent'i alarak Tarım havzasında bir Çağatay hanlığı kurdu. Başşehri Yarkent olan bu devlet, kaynaklarda Sa'îdiyye Hanlığı diye de anılır ve 1705'e kadar sürecektir.", ic_not_d:"⚠️ TDV'nin kasgar maddesi Yarkent'i ayrı bir siyasî varlık olarak ele almaz, yalnız geçerken anar; hanlığın kendi kuruluş/son tarihleri standart akademik kaynağa dayanır.",
-  kaynak:"kasgar (TDV, kısmî) + devletler.js yarkent-hanligi künyesi — künye kendi kaynak alanında 'yetersiz' damgası taşıyor, gizlenmiyor", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V 'the Kashghar khanate (Yarkand) was founded in 1514 by Abū Sa'īd Khan (usually called Sa'īd Khan) ... In 1514 Sa'īd carved out an independent principality ... by overthrowing Mīrzā Abū Bakr' (ayrıca 'Sa'īd Khan (1514–33)'). Gün yok (01-02 yıl-hassasiyeti). [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
+
 
 { kimlik:"m-012043","toprak":true,  taraflar:["mogulistan"], t:"1606-01-01", b:"Emîr İsmâil Kâşgar'ın idaresini ele aldı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","hukumdar","konu-hanedan"],
@@ -1028,11 +1018,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Halk üzerinde büyük nüfuzu bulunan Âfâk (Appak, Abak) Hoca, Kalmukların yardımıyla 1678'de Kâşgar'ın emîri oldu. Böylece başlayan Hocalar dönemi XIX. yüzyıla kadar devam etti. Dinî bir liderliğin yabancı bir göçebe gücün süngüsüyle siyasî iktidara dönüşmesi, Tarım havzasının iki yüz yıllık kaderini belirledi.",
   kaynak:"kasgar (TDV)" },
 
-{ kimlik:"m-012815","toprak":true,  taraflar:["yarkent-hanligi"], t:"1682-01-01", b:"Galdan Han Kâşgar'ı ve bütün Moğolistan'ı fethetti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","isgal","konu-askeri"],
-  yer_id:"Kaşgar",
-  d:"Cungar Hanlığı adıyla tanınan Doğu Kalmuklarının önemli hükümdarlarından Galdan Han, Halhaları da egemenliği altına alarak 1682'de Kâşgar'ı ve arkasından bütün Moğolistan'ı fethetti. Tarım havzasının hanlıkları böylece Cungar tâbiiyetine girdi.",
-  kaynak:"kalmuklar (TDV, madde: kalmuklar — içerik okundu, 2026-08-22)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: UNESCO V (Tarım havzası bölümü) 'Galdan invaded the Chaghatayid khanate and took Ismā'īl Khan prisoner in 1680'; dipnot 39: 'The date for Galdan's expedition is variously given, ranging from 1678 to 1683. The year 1680 seems to have been accepted by most authorities, though Zlatkin suggests 1679.' 1682 yalnız Yarkent'te isyan ve Abdurreşid'in İli'ye kaçışı için verilmiş. Atlas 1682-01-01 'Kaşgar'ı ve bütün Moğolistan'ı fethetti'. Yıl çelişkili, kaynak aralığı beyan ediyor. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1682 -> 1680 (UNESCO V; çoğunluk görüşü) — uygulamadan önce Zlatkin 1964 / Barthold ile hakem; ic_not'ta 1678-1683 aralığı beyan edilmeli." },
+{"kimlik":"m-012815","toprak":true,"taraflar":["cungar","yarkent-hanligi"],"t":"1682-01-01","b":"Galdan Han Kâşgar'ı ve bütün Moğolistan'ı fethetti","tur":"toprak-kazanc","onem":4,"dunya":3,"kapsam":"dis","etiket":["askeri","toprak-kazanc","isgal","konu-askeri"],"yer_id":"Kaşgar","d":"Cungar Hanlığı adıyla tanınan Doğu Kalmuklarının önemli hükümdarlarından Galdan Han, Halhaları da egemenliği altına alarak 1682'de Kâşgar'ı ve arkasından bütün Moğolistan'ı fethetti. Tarım havzasının hanlıkları böylece Cungar tâbiiyetine girdi.","kaynak":"kalmuklar (TDV, madde: kalmuklar — içerik okundu, 2026-08-22)","ic_not":"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: UNESCO V (Tarım havzası bölümü) 'Galdan invaded the Chaghatayid khanate and took Ismā'īl Khan prisoner in 1680'; dipnot 39: 'The date for Galdan's expedition is variously given, ranging from 1678 to 1683. The year 1680 seems to have been accepted by most authorities, though Zlatkin suggests 1679.' 1682 yalnız Yarkent'te isyan ve Abdurreşid'in İli'ye kaçışı için verilmiş. Atlas 1682-01-01 'Kaşgar'ı ve bütün Moğolistan'ı fethetti'. Yıl çelişkili, kaynak aralığı beyan ediyor. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1682 -> 1680 (UNESCO V; çoğunluk görüşü) — uygulamadan önce Zlatkin 1964 / Barthold ile hakem; ic_not'ta 1678-1683 aralığı beyan edilmeli. · ÇELİŞKİ: UNESCO, HCCA V, s.193 dipnot 39: seferin yılı 1678-1683 arasında verilir, çoğu kaynak 1680 der. TDV günü (1682) şimdilik kaldı; defterde. · GEZI-ORTAASYA2-3012"},
 
 { taraflar: ["yarkent-hanligi", "cungar"], kimlik:"m-013120","toprak":true,  t:"1705-01-01", b:"Yarkent Hanlığı fiilen sona erdi", tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["siyaset","son","toprak-kayip","konu-askeri","konu-siyasi"],
@@ -1065,12 +1051,6 @@ window.KRONOLOJI_ORTA_ASYA = [
   yer_id:"Ürümçi (Dihua)",
   d:"Doğu Türkistan'daki müstakil hanlıkları kendi yönetimi altında birleştirmek isteyen Yâkub Beg, Çinliler ve Dunganlarla (Tungan) mücadeleye girişti ve onları 1870'te Urumçi'den uzaklaştırdı. Bir yıl sonra, Rusların işgal ettiği Kulca dışında bütün Doğu Türkistan onun egemenliğine girecekti.",
   kaynak:"yakub-beg (TDV)" },
-
-{ kimlik:"m-015988","toprak":true,  taraflar:["yakub-beg"], t:"1871-06-01", b:"Ruslar Kulca'yı işgal etti — Yâkub Beg dışında kalan tek bölge", tur:"isgal", onem:3, dunya:3, kapsam:"dis",
-  etiket:["askeri","isgal","toprak-kayip","konu-askeri"],
-  yer_id:"Gulca (Yining)",
-  d:"1871'de Ruslar Kulca'yı (İli) işgal etti; Yâkub Beg bu bölge dışında bütün Doğu Türkistan'ı egemenliği altına aldı. Kulca meselesi bundan sonra on yıl boyunca Rusya ile Çin arasında bir sınır anlaşmazlığı olarak sürecektir.",
-  kaynak:"yakub-beg (TDV) — ay YAKLAŞIK" },
 
 { taraflar: ["yakub-beg", "osmanli"], kimlik:"m-016006","toprak":false,  t:"1872-01-01", b:"Kâşgar elçilik heyeti İstanbul'a geldi — Abdülaziz'e biat", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","din","siyaset","konu-siyasi","konu-diplomasi","konu-din"],
@@ -1310,11 +1290,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Türkmen boyları, Hîve ile Buhara ile İran arasındaki boşlukta hareket serbestliği bulmuşlardı; 1873'te Rusların Hîve Hanlığı'nı egemenlikleri altına alması bu dengeyi bozdu. Bundan sonra Türkmenlerin karşısında bölgesel hanlıklar değil doğrudan bir imparatorluk ordusu vardı.",
   kaynak:"turkmenler (TDV) — gün YAKLAŞIK; Hîve'nin düşüşü Rus/Özbek dosyalarının konusudur", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + UNESCO c.V; [yalnız yıl teyitli; gün teyitsiz] — 10 Haziran 1873 günü okunan kaynaklarda yok. Not: UNESCO «savaşmadan» der; Hîve'nin teslimi (Haziran 1873) literatürde yaygın ama bu iki kaynakta gün yok; MacGahan/Schuyler (Hîve Seferi) okunmadı. [k2: History of Civilizations of Central Asia, V (UNESCO 2003): «Finally in 1873 Russia subjugated Khiva without a blow being struck» — https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): Sınıra bağlı değilse t:1873-06-10 → 1873-01-01; bağlıysa «[yalnız yıl teyitli; gün teyitsiz]» notuyla kalır." },
 
-{ taraflar: ["rusya", "turkmen"], kimlik:"m-016195","toprak":false, yer_id:"Göktepe (Gökdepe / Geok Tepe)",  t:"1879-09-01", b:"Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","savas","konu-askeri"],
-  yer_id:"",
-  d:"Türkmenlerin çarın hâkimiyetini kabul etme teklifini şiddetle reddetmesi üzerine 1879'da harekete geçen Ruslar, Göktepe'de ağır bir yenilgiye uğradı (Eylül 1879). Bu, XIX. yüzyılda bir Rus ordusunun Orta Asya'da aldığı en ağır yenilgidir.", ic_not_d:"⚠️ Göktepe için proje yerleşim kümesinde nokta YOK; yer_id boş bırakıldı, uydurulmadı.",
-  kaynak:"turkmenler (TDV) — gün YAKLAŞIK, kaynak 'Eylül 1879' diyor" },
+{"taraflar":["rusya","turkmen"],"kimlik":"m-016195","toprak":false,"yer_id":"","t":"1879-09-01","b":"Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı","tur":"savas","onem":5,"dunya":3,"kapsam":"dis","etiket":["askeri","savas","konu-askeri"],"d":"Türkmenlerin çarın hâkimiyetini kabul etme teklifini şiddetle reddetmesi üzerine 1879'da harekete geçen Ruslar, Göktepe'de ağır bir yenilgiye uğradı (Eylül 1879). Bu, XIX. yüzyılda bir Rus ordusunun Orta Asya'da aldığı en ağır yenilgidir.","ic_not_d":"⚠️ Göktepe için proje yerleşim kümesinde nokta YOK; yer_id boş bırakıldı, uydurulmadı.","kaynak":"turkmenler (TDV) — gün YAKLAŞIK, kaynak 'Eylül 1879' diyor","odak_yer":["Göktepe (Gökdepe / Geok Tepe)"]},
 
 { kimlik:"m-016216","toprak":true,  taraflar:["turkmen"], t:"1881-01-01", b:"Ruslar Türkmen elini imparatorluklarına kattı", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","toprak-kayip","konu-askeri","konu-siyasi"],
