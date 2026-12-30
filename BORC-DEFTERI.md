@@ -4042,3 +4042,16 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-DUZELT-MORA-3112-6: Yergöğü 853 H (1449): iki dilim ucu, m-009658 ve m-009680 1449-02-24'e taşındı (30.12.2026). G4-A6A-Y7'nin 1450-01-01 seçimi hicrî yılın içinde ama kaynağın mîlâdî yılının dışındaydı.
 - [ ] B-DUZELT-MORA-3112-7: 1458-1460'ta Patras, Vostitsa ve Kalavrita Osmanlı, bölge merkezi Mora (Tripoliçe) hâlâ despotluktur; bölge (kd:) sınırı ülke sınırını aşıyor olabilir, ölçülmedi.
 - [ ] B-DUZELT-MORA-3112-8: TDV yergogu'nun 1420'de alındığını yazdığı sağ kıyıdaki Orşova, Fethülislâm (Kladovo) olabilir; Kladovo'nun 1420 dolayındaki sahibi bu kaynakla sınanmadı.
+
+## DUZELT-LEH-3112 (30 Aralık 2026)
+- [ ] B-DUZELT-LEH-3112-1: Frost, Hrushevsky (cilt IV-V), Kołodziejczyk ve PSB okunmadı (açık, yasal tam metin aranmadı ya da bulunmadı); Lehistan günleri Kolankowski 1936, CIUS, ADB ve Grünhagen'e dayanır.
+- [ ] B-DUZELT-LEH-3112-2: Brno'nun 1469-1470'te Matthias'a geçiş günü okunmadı; harita 1479'a dek Bohemya gösterir. Yukarı Silezya (Oppeln, Gleiwitz, Opava, Jeseník, Karviná, Ostrava) 1469-1479 arasında el değiştirdi (Grünhagen s. 326 vd.), yer yer günler işlenmedi.
+- [ ] B-DUZELT-LEH-3112-3: Noktası olmayan yerler: Vyazma (m-010249), Inowrocław ve Brześć Kujawski (Kuyavya 1332-1343), Bełz. Olaylar haritada görünmez.
+- [ ] B-DUZELT-LEH-3112-4: Podlasie 5 Mart 1569'da geçti (m-033179); Białystok ve Brest-Litovsk dilimleri bu günde kırılmıyor, yer yer sınır okunmadı.
+- [ ] B-DUZELT-LEH-3112-5: İç Livonya 1621-1625 ve Pärnu 1617/1621: yer yer teslim günleri okunmadı.
+- [ ] B-DUZELT-LEH-3112-6: Büyük Polonya'nın 1295 krallığı, Mavi Sular'ın yılı (1362/1363; m-008589 ve m-008602 ayrı yılda) ve Visegrád'ın ayı (m-008237, Kasım 1335) okunmadı.
+- [ ] B-DUZELT-LEH-3112-7: Chełmno, Grudziądz ve Marienburg'un 1454-1466 arasındaki yer yer fiilî sahibi okunmadı (Marienburg kalesi 1457, şehri 1460); harita Chełmno ile Grudziądz'ı 1466'ya dek Tarikat'ta gösterir.
+- [ ] B-DUZELT-LEH-3112-8: Mükerrer madde kümeleri (silme yetkisi yok): 1569 Lublin ×4, 1795 ×3, 1793 ×3, 1772 ×3, Karlofça ×3, Krewo ×3, Horodło ×2, Grunwald ×3, 1320 ×2, 1333 ×2, 1335/1348 ×3, 1340 ×4, 1349 ×2, 1362-63 ×3, 1370 ×2, 1386 ×4, 1466 ×3, Vedroşa ×2, Orşa ×2, Smolensk ×4, 1522 ×2, 1543 ×2, Gediminas ×2, 1301 ×2.
+- [ ] B-DUZELT-LEH-3112-9: m-024160 (1386 evliliği) yıl düzeyinde kaldı: 18 Şubat günü okunan metinde görülmedi.
+- [ ] B-DUZELT-LEH-3112-10: Cecora'nın başlangıç günü (17 Eylül 1620) tek kaynaklıdır (ZPE).
+- [ ] B-DUZELT-LEH-3112-11: m-010249 (1494 barışı) duzelt-rus-3112'de değişti, burada dokunulmadı. Birleşince günü yazılmalı: Kolankowski 1936, s. 155 (okundu): barış 5 Şubat 1494; madde 1494-01-01'de duruyor.

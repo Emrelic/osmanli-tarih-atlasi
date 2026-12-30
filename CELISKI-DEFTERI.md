@@ -2830,3 +2830,15 @@ TDV gordus: 1395 (yıl) · Nanetti, s. 99 n. 4 (m-032544'teki alıntı): Ağusto
 
 ## Ç-MODON-1500 — Modon'un düştüğü gün (30 Aralık 2026, DUZELT-MORA-3112; Ç-LAB-1216-71'in eki)
 TDV «Modon» (Kiel; depo önbelleği, okundu): 14 Muharrem 906 = 10 Ağustos 1500 · Miller 1908 s. 496 (okundu): «Sunday, 9th August 1500» · TDV «II. Bayezid» ve DBI: 9 Ağustos (Ç-LAB-1216-71'deki aktarım). KARAR: 10 Ağustos kalır (koordinatör şartı); 9 Ağustos diyen kaynakların birbirinden bağımsızlığı ölçülmedi, hakemlik açık.
+
+## Ç-YURI-1340 — II. Yuri Boleslav'ın ölüm günü (30 Aralık 2026, DUZELT-LEH-3112)
+CIUS «Yurii II Boleslav» (okundu): 7 Nisan 1340 · EIU: 21 Mart 1340 (yalnız arama özeti, okunmadı). KARAR: okunan tek akademik metnin günü, 7 Nisan; m-008297, m-023868, m-038540 ve dokuz yerleşim aynı günde.
+
+## Ç-CHELM-1340 — Chełm'in 1340-1387 arasındaki sahibi (30 Aralık 2026, DUZELT-LEH-3112)
+CIUS «Kholm region» (okundu): Litvanya 1340-77, Macaristan 1377-87 · CIUS «Kholm»: Polonya 1387 · Kolankowski 1936, s. 10 (okundu): Chełm, Bełz ve Volodymyr III. Kazimierz'in Polonya'sına girdi (yıl vermez). KARAR: yıl veren CIUS; Volodymyr'in 1366-1370 Polonya dönemi okunmadı, AÇIK.
+
+## Ç-VEDROSA-1500 — Vedroşa Muharebesi'nin günü (30 Aralık 2026, DUZELT-LEH-3112)
+Atlas: 14 Temmuz 1500 · Kolankowski 1936, s. 173 (okundu): 15 Temmuz. Üçüncü kaynak okunmadı; atlas günü değişmedi, AÇIK.
+
+## Ç-PRUSYA-1525 — Krakov Antlaşması'nın günü (30 Aralık 2026, DUZELT-LEH-3112)
+NDB «Albrecht» (m-010798'deki alıntı) ve Treccani: 8 Nisan 1525 · Kolankowski 1936, s. 221 (okundu): imza 9 Nisan, biat 10 Nisan. KARAR: antlaşma 8 Nisan (iki bağımsız kaynak), biat maddesi 10 Nisan.
