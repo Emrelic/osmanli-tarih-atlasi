@@ -3619,3 +3619,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI5-3012-5: Segedin ve Estergon 1527-1530 hâlâ beyanlı boşluk; Kalocsa ve Şimontorna Budin zincirine bağlandı.
 - [ ] B-GEZI-OSMANLI5-3012-6: Hrádek 1594 başkent halkası: veride sebep yok, işaret koduna bakılmalı. Öteki motor işleri `denetim/GEZI-OSMANLI5-3012.md` MOTOR LİSTESİ bölümünde.
 - [ ] B-GEZI-OSMANLI5-3012-7: Değişen 9 ve yeni 8 maddenin çevirisi bekliyor (liste aynı belgede).
+
+## MOHAC-3012 — Mohaç, Şimontorna, Kalocsa, Segedin 1526-45 (30.12.2026, MAC Opus)
+
+Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f17295442: `denetim/MOTOR-PENCERE-3012.md` 9. bölüm, Ç-MAC-3012-MOHAC, Ç-MAC-3012-SIMONTORNA).
+
+- [ ] **B-MOH-3 — Baç ve Ösek `d: 1526-09-01`:** ikisi de kaynaksız. Hegyi Baç'taki ilk Osmanlı garnizonunu 1543 ilkbaharına koyar; Szakály Ösek tahkimatının 1530 ilkbaharında bittiğini yazar. Gün değiştirilmedi.
+- [ ] **B-MOH-4 — kesin gün yok:** Mohaç (1541 sonbaharı – 11.03.1542, belge günü yazıldı), Şimontorna (en geç 6.12.1545, ödeme dönemi), Şimontorna 1530 (il düzeyi), Segedin 1528 (ilkbahar). Okunmadı: Dávid 1982, Szakály 1969 ve 1995, Fóti 2023.
+- [ ] **B-MOH-5 — çeviri:** m-946220..225 yeni; m-010844 ve m-011113 metni değişti; 29 dilde çeviri yok ya da eski.
