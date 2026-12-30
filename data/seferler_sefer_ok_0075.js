@@ -29,14 +29,14 @@
 window.SEFERLER_SEFER_OK_0075 = [
 
 { id:"p0075-misir-mora-girit-tahliye-1828",
-  ad:"Mısır kuvvetlerinin Mora'dan Girit'e çekilişi (1828)",
+  ad:"Mısır kuvvetlerinin Mora'dan Mısır'a dönüşü (1828)",
   tur:"tahliye", sonuc:"belirsiz", devlet:"misir-kavalali",
-  f:"1828-10-01", t:"1828-10-05",
-  tarih_hassasiyet:"AY — atlas kronolojisi 'Ekim 1828' (data/olaylar_ek4.js:156, madde günü 1828-10-05); TDV mora: 'sonbaharında' — gün kaynakta YOK",
-  kaynak:"TDV ibrahim-pasa-kavalali: \"İbrâhim Paşa'ya Mora'nın tahliyesi için emir gönderdi\" (6 Ağustos 1828'den sonra) · TDV mora: \"1828'in sonbaharında İbrâhim Paşa Mora'dan çekildi\"",
-  kesinlik:"İSTASYON yalnız iki uç: Mora (Modon — atlasın 'Mora çıkarması (1825)' kaydındaki çıkış limanı) ve Girit (Kandiye — Mora'dan Girit'e doğru çekiliş). TDV ne limanı ne varış yerini söylüyor (bulunamadı); ok çekilişin YÖNÜNÜ temsil eder. `rota` kıyıyı dolanan ÇİZİM ara noktalarıdır (Tenaron/Matapan burnunun ve Kithira'nın güneyi), iddia değil.",
-  yol:[[21.7,36.82],[25.13,35.34]],
-  rota:[[21.7,36.82],[22.945,36.045],[25.135,35.415],[25.13,35.34]] },
+  f:"1828-09-16", t:"1828-10-05",
+  tarih_hassasiyet:"GÜN: ilk kol 16 Eylül, İbrahim Paşa son kolla 5 Ekim 1828 (Finlay); Phillips 3 Ekim der",
+  kaynak:"G. Finlay, History of the Greek Revolution (1861), c. 2 (okundu) s. 192: ilk kol 16 Eylül'de Navarin'den yelken açtı, İbrahim Paşa 5 Ekim'de ayrıldı · W. A. Phillips, The War of Greek Independence (1897), s. 301-307 (okundu): nakliye gemileri İbrahim'i İskenderiye'ye götürmek için geldi",
+  kesinlik:"İki uç kaynaklı: Navarin ve İskenderiye. `rota` Girit'in batısından ve güneyinden geçen ÇİZİM ara noktalarıdır, iddia değil. Eski ok Girit'te bitiyordu; dayanağı yoktu (30.12.2026).",
+  yol:[[21.65,36.88],[29.88,31.2]],
+  rota:[[21.65,36.88],[22.6,35.3],[24.0,34.3],[29.88,31.2]] },
 
 { id:"p0075-rus-silistre-tahliye-1836",
   ad:"Rusların Silistre'yi boşaltması (1836)",

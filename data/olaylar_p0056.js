@@ -89,16 +89,7 @@ window.OLAYLAR_P0056 = [
   kaynak:"akkirman (TDV): '30 Kasım 1806 tarihinde Rus Prensi Kantakuzino tarafından ele geçirilmesi üzerine'",
   duygu:["😔"] },
 
-{ taraflar: ["osmanli"], kimlik:"m-014537","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1806-12-25", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen, Jülyen gün çevrildi): Jülyen 1806-12-13 (Miloradoviç'in Bükreş'e girişi; ESBE «Турецкие войны России» '13 декабря', eski takvim) = Gregoryen 1806-12-25", k:"kayip", kapsam:"ic", etiket:["savas","toprak-kayip","konu-askeri"],
-  b:"Miloradoviç'in Bükreş'e girmesi — Eflak'ın Rus işgali",
-  gun:"25 Aralık 1806 (Jülyen 13 Aralık)", ic_not_b:"KUTU-H6-1015: t 1806-12-25 (Gregoryen karşılık) → 1806-12-13, kaynağın Jülyen günü (m.28); Eflak'taki 15 işgal kaydı birlikte. Aşağıdaki ic_not_gun ESKİ çeviri gerekçesidir — TAKVİM-1015 (Emre #10) ile bu dönüş geri alındı, ic_not_gun'daki çeviri yeniden GEÇERLİ.",
-  yer:"Bükreş, Eflak",
-  yer_id:"Bükreş",
-  kisiler:"General Miloradoviç, Rusçuk muhafızı Mustafa Paşa",
-  d:"Rus ordusu Boğdan'a girdiğinde Rusçuk muhafızı Mustafa Paşa Bükreş'e bir kuvvet gönderdi ve bu kuvvet şehri tuttu. General Miloradoviç'in müfrezesi onları şehirden çıkardı; Osmanlı kuvveti Yergöğü'ne çekildi. Bükreş bu tarihten 1812 Bükreş Antlaşması'na kadar Rus işgalinde kaldı.",
-  ic_not_gun:"ESBE-TV '13 декабря были вытеснены отрядом генерала Милорадовича' — Jülyen, +12 gün ⇒ 25 Aralık 1806 G. Veri Bükreş isg:rusya'yı 1806-11-30'dan başlatıyor; kaynak o tarihte şehri Rusçuk kuvvetinin tuttuğunu söylüyor (PAKET-RUS RUS-1806-BUK önerisi f:1806-12-25 — bu madde onun kırılmasını karşılar).",
-  kaynak:"ESBE «Турецкие войны России» (ru.wikisource): 'рущукский комендант Мустафа-паша выслал отряд войск к Букаресту' · '13 декабря были вытеснены'",
-  duygu:["😔"] },
+{"taraflar":["osmanli"],"kimlik":"m-014537","toprak":true,"onem":3,"dunya":1,"bolge_onem":3,"puan_s":"v2","t":"1806-12-25","ic_not_takvim":"Jülyen 13 Aralık = Gregoryen 25 Aralık 1806 (+12 gün); GEZI-OSMANLI3-3012: gün Epure 2025, s. 123","k":"kayip","kapsam":"ic","etiket":["savas","toprak-kayip","konu-askeri"],"b":"Miloradoviç'in Bükreş'e girmesi — Eflak'ın Rus işgali","gun":"25 Aralık 1806 (Jülyen 13 Aralık)","ic_not_b":"KUTU-H6-1015: t 1806-12-25 (Gregoryen karşılık) → 1806-12-13, kaynağın Jülyen günü (m.28); Eflak'taki 15 işgal kaydı birlikte. Aşağıdaki ic_not_gun ESKİ çeviri gerekçesidir — TAKVİM-1015 (Emre #10) ile bu dönüş geri alındı, ic_not_gun'daki çeviri yeniden GEÇERLİ.","yer":"Bükreş, Eflak","yer_id":"Bükreş","kisiler":"General Miloradoviç, Rusçuk muhafızı Mustafa Paşa","d":"Rus ordusu Boğdan'a girdiğinde Rusçuk muhafızı Mustafa Paşa Bükreş'e bir kuvvet gönderdi ve bu kuvvet şehri tuttu. General Miloradoviç'in müfrezesi onları şehirden çıkardı; Osmanlı kuvveti Yergöğü'ne çekildi. Bükreş bu tarihten 1812 Bükreş Antlaşması'na kadar Rus işgalinde kaldı.","ic_not_gun":"GEZI-OSMANLI3-3012: ESBE dayanağı kaldırıldı; aynı günü Langeron'dan aktaran Epure 2025 okundu.","kaynak":"V.-A. Epure, Terra Sebus 2025 (DOI 10.63578/terrasebus.2025.06, okundu), s. 123: Langeron'a göre Miloradoviç 13/25 Aralık 1806'da Bükreş önüne vardı · N. Iorga, Geschichte des Osmanischen Reiches V (Gotha 1913; archive.org geschichtedesosm05iorguoft, okundu)","duygu":["😔"]},
 
 // ── 1810 · Silistre ──────────────────────────────────────────────────
 { taraflar: ["osmanli"], kimlik:"m-014620","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1810-06-10", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen, Jülyen gün çevrildi): Jülyen 1810-05-29 (Silistre'nin teslimi; ESBE «Силистрия» '29-го мая', eski takvim) = Gregoryen 1810-06-10", k:"kayip", kapsam:"ic", etiket:["savas","toprak-kayip","konu-askeri"],
@@ -164,15 +155,7 @@ window.OLAYLAR_P0056 = [
   duygu:["😔"] },
 
 // ── 1836 · Silistre boşaltıldı ───────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-015221","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1836-09-11", k:"siyaset", kapsam:"ic", etiket:["toprak-kazanc","konu-diplomasi"],
-  b:"Rusların Silistre'yi boşaltması",
-  gun:"11 Eylül 1836",
-  yer:"Silistre",
-  yer_id:"Silistre",
-  d:"1829 Edirne Antlaşması'ndan sonra Ruslar Silistre'yi boşaltmadı ve savaş tazminatının ödenmesini bekledi. Son taksitin ardından kale 11 Eylül 1836'da boşaltıldı. Rus askerlerinin çekilmesinden sonra vali Selim Paşa yarısı yıkılmış şehrin ortasına büyük, tek kubbeli bir cami yaptırdı.",
-  ic_not_gun:"GEZI-OSMANLI3-3012: gün Cem Düzen, Karadeniz Araştırmaları XXIII/91 (2026), s. 1683 (BOA, HAT 1600/83), okundu. ÖNCEKİ NOT: TDV silistre yalnız yıl verir ('Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular'); gün bulunamadı, §4 gereği 1836-01-01 + kesinlik:'yil'. Tahliyenin antlaşmadaki tazminat şartına bağlanması bu oturumca okunan kaynakta YOK — yazılmadı.",
-  kaynak:"Cem Düzen, «Aşağı Tuna'da Osmanlı-Rus Mücadelesi: 1828-1829 Savaşı'nda Silistre'nin Tahkimi, Muhasarası, İşgali ve Tahliyesi», Karadeniz Araştırmaları XXIII/91 (2026), s. 1683 (https://dergipark.org.tr/tr/download/article-file/6206540) · TDV silistre: 'Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular' · 'Rus askerlerinin şehri boşaltmasının ardından Vali Selim Paşa'",
-  duygu:["📌"] },
+{"taraflar":["osmanli"],"kimlik":"m-015221","toprak":true,"onem":2,"dunya":1,"bolge_onem":2,"puan_s":"v2","t":"1836-09-11","k":"siyaset","kapsam":"ic","etiket":["toprak-kazanc","konu-diplomasi"],"b":"Rusların Silistre'yi boşaltması","gun":"11 Eylül 1836","yer":"Silistre","yer_id":"Silistre","d":"1829 Edirne Antlaşması'ndan sonra Ruslar Silistre'yi boşaltmadı ve savaş tazminatının ödenmesini bekledi. Son taksitin ardından kale 11 Eylül 1836'da boşaltıldı. Rus askerlerinin çekilmesinden sonra vali Selim Paşa yarısı yıkılmış şehrin ortasına büyük, tek kubbeli bir cami yaptırdı.","ic_not_gun":"GEZI-OSMANLI3-3012: gün Cem Düzen, Karadeniz Araştırmaları XXIII/91 (2026), s. 1683 (BOA, HAT 1600/83), okundu; tahliyenin tazminata bağlanması da aynı makaledendir.","kaynak":"Cem Düzen, «Aşağı Tuna'da Osmanlı-Rus Mücadelesi: 1828-1829 Savaşı'nda Silistre'nin Tahkimi, Muhasarası, İşgali ve Tahliyesi», Karadeniz Araştırmaları XXIII/91 (2026), s. 1683 (https://dergipark.org.tr/tr/download/article-file/6206540) · TDV silistre: 'Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular' · 'Rus askerlerinin şehri boşaltmasının ardından Vali Selim Paşa'","duygu":["📌"]},
 
 // ── 1853 · Prut geçişi ───────────────────────────────────────────────
 // KUTU-G2-1014 (0035/H-0090): savaş ilanından (1853-10-04) üç ay önce, ilansız işgal.

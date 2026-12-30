@@ -2499,7 +2499,7 @@ m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazin
 
 ## Ç-OSMANLI3-3012-5 — Kars'ın Ruslara teslim günü, 1828 (30 Aralık 2026, gezi-osmanli3)
 
-Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05), AÇIK.
+Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05). Saygılı'nın bütün dizisi iki gün kayıktır; ayrı bir tanık sayılmaz. KAPANDI: 5 Temmuz 1828.
 
 ## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
 
@@ -2611,3 +2611,49 @@ Malkara: Mert 2016 24 Temmuz 1920 (Malkara-Keşan hattı) · Çetin (Tekirdağ, 
 ## Ç-NADIR-1736 — Nâdir Şah'ın taç giyişi, Tebriz'in Afşar dilimi (30 Aralık 2026)
 
 Atlas 8 Mart 1736 · DergiPark 3645251 (denetçi okudu): 22 Şevval 1148 = 6 Mart 1736, Mugan kurultayı. Gün değiştirilmedi. AÇIK.
+## Ç-OSMANLI3-3012-7 — Kili'nin Ruslara düşüşü, 1770 (30 Aralık 2026, gezi-osmanli3)
+
+Iorga, GOR IV (1911), s. 497: 30 Ağustos · Sytin askerî ansiklopedisi «Килия»: 21 Ağustos Jülyen = 1 Eylül. Akademik monografinin günü seçildi (1770-08-30); üçüncü kaynak okunmadı, AÇIK.
+
+## Ç-OSMANLI3-3012-8 — Vidin'in Avusturya'ya düşüşü, Ekim 1689 (30 Aralık 2026, gezi-osmanli3)
+
+TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alıntı): varoş 15, iç kale 19 Ekim · Iorga, GOR IV (1911), s. 246: 29 Ekim, çetin bir savaştan sonra. Üçü de Ekim der; veri ay düzeyinde (1689-10-01) bırakıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
+
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: 24 Temmuz muharebesinin ardından ikisi de hemen boşaltıldı. Atlasta İnebahtı Patras'tan önce düşüyordu; ikisi de 24 Temmuz 1687 oldu. KAPANDI.
+
+## Ç-OSMANLI5-3012-1 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli5; Ç-OSMANLI3-3012-4'ün devamı)
+
+TDV iran: Kars ve Bayazıt vilâyetleri ele geçirildi · Keçeci (LSE tezi, 2016), s. 173-176 işgal edilen yerleri tek tek sayar, Kars yoktur · Azap 2020 ve 2022: Kars'ın işgalinden söz etmez. Birbirinden bağımsız iki akademik kaynak TDV'nin özet cümlesine karşıdır; Kars haritada ve m-014869'da Osmanlı kaldı. KAPANDI.
+
+## Ç-OSMANLI5-3012-2 — Bağdat 1821'de işgal edildi mi (30 Aralık 2026, gezi-osmanli5)
+
+TDV iran: Süleymaniye ve Bağdat işgal edildi · TDV bagdat: işgali anmaz · Keçeci, s. 180-182: şehzade Bağdat'a yürüdü, Dâvud Paşa'yla anlaşıp çekildi. Bağdat işgal edilmedi; m-014870 düzeltildi. Keçeci şehzadenin ölümünü 22 Kasım 1822 yazar, olay sırası 1821'i gösterir. KAPANDI.
+
+## Ç-OSMANLI5-3012-3 — Erciş'in Safevîlere geçişi: 1535 mi 1547 mi (30 Aralık 2026, gezi-osmanli5)
+
+Karataş 2025 (depodaki alıntı): Van 22 Eylül 1535 · TDV irakeyn-seferi: 1535'te Erciş kuşatması kaldırıldı · Kaya 2017: Erciş 1547'de Bayezid'le birlikte geçti. 1547 seçildi (yıl düzeyi). Kaya Van'ı da 1547'de sayar; Van için TDV ve Karataş geçerli kaldı. KAPANDI.
+
+## Ç-OSMANLI5-3012-4 — Doyran 1371-1395 Dejanović toprağı mıydı (30 Aralık 2026, gezi-osmanli5)
+
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili bu yüzden Dejanović'e değil Selanik zincirine bağlandı. AÇIK.
+
+## Ç-MAC-3012-ZAPOLYA — Szapolyai ne zaman Osmanlı'ya tâbi oldu: 1526 mı 1528 mi 1529 mu (30 Aralık 2026, MAC Opus)
+
+TDV suleyman-i (depodaki alıntı): Osmanlılar krallığı tâbi olması kaydıyla tanıdı; günsüz, anlatım sırası Budin'in 1527'de kaybından öncedir · S. L. Tóth (Acta Historica Szeged 86, s. 31-39): 1526 sonbaharından 1528 başına dek beklendi, 29 Şubat 1528 ahidnamesiyle statü tâbi ülke oldu, 18 Ağustos 1529 buluşması bunu onayladı · Bánlaky XIII: 27 Ocak 1528 huzura kabul; 1529 buluşmasını tartışır · eski künye 19 Ağustos 1529. Seçilen: 29 Şubat 1528. ÇİFT TEYİT YOK: gün ve metin Łaski'nin elçilik raporundan gelir (L. Szalay, Adalékok, 1857, s. 124); Tóth, Bánlaky ve History of Transylvania I (s. 596-597) aynı köke dayanır. AÇIK: TDV gün vermez, ama anlatım sırası tanımayı 1527'den önceye koyar; TDV metni 30.12'de açılmadı. Okunmadı: Barta, Papp, Fodor, Pálffy.
+
+## Ç-MAC-3012-BAC — Baç Osmanlı'ya 1529'da mı 1542-43'te mi geçti (30 Aralık 2026, MAC Opus)
+
+Pfeiffer 2017 aktarır: Reiszig, Szentkláray, Csorba, Zirojević 1529 (dayanak: 23 Ocak 1529'da gelen haber) · Vass 1541 · Szakály ve Hegyi 1542 sonbaharı - 1543 ilkbaharı (Osmanlı defterleri); 1529 tarihli casus raporu Baç'ı saymaz. Seçilen: 1543-01-01 (aralığın içinden, beyanlı); 1529 yalnız Ferdinand'ın kaybı olarak yazıldı.
+
+## Ç-MAC-3012-OSEK — Ösek ne zaman kalıcı Osmanlı oldu: 1526, 1529, 1530, 1532 (30 Aralık 2026, MAC Opus)
+
+Evliya 1526 (H. 932; Dávid güvenmez) · Pfeiffer 2017: 1526'da garnizon bırakılmadı, 1527 ilkbaharında boş · Peçevî H. 936 (5 Eylül 1529 - 24 Ağustos 1530) · Szakály: tahkimat 1530 ilkbaharında bitti (20 Mayıs 1530'dan önceki mektup) · Hegyi 1999: «1529'da ya da 1532'de». Seçilen: 1530-05-20 (en geç gün, beyanlı); Peçevî ile mektup birbirinden bağımsızdır, 1532 için gerekçe okunmadı.
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili Dejanović'e bağlanmadı; Selanik zinciri de kaynaksız kaldığı için geri alındı. AÇIK.
+
+## Ç-OSMANLI5-3012-5 — Lipova 1695: 7 mi 8 Eylül mü (30 Aralık 2026, gezi-osmanli5)
+
+- TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
+- Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
+- Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
