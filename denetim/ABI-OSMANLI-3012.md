@@ -97,3 +97,9 @@ Merkez bazında hüküm (merkez dönemi sayısı; ">" sonrası yerine okunan kay
 | İşkodra | AÇILAMADI>BEYANLI 2, AÇILAMADI>YANLIŞ-ADAYI 1, AÇILAMADI 1, YANLIŞ 4 |
 | Haram (Banatska Palanka) | AÇILAMADI 6, YANLIŞ 2 |
 | Şamahı | AÇILAMADI 2 |
+
+## Üçüncü tur (30.12.2026, abi3)
+
+- İşkodra zeta 1360-1396 ÇÖZÜLDÜ: iki kaynağın "1396 öncesi Osmanlı"sı yalnız 1390’lardaki zapt. Osmanlı 1393-01-01 → 1395-09-01 (Premović 2018; Hrv. enc. «Balšići»; TDV alıntısı 1393), Zeta geri alış, Venedik 14.04.1396. Drivasto da aynı. m-943220, m-943221.
+- 21 YANLIŞ betikle sınandı: 20’si gerçek; 1’i (İşkodra 1944-11-29) betik yanlış pozitifi (kaynak TDV; Britannica yalnız "kaldırıldı" notunda). Kalmış atıflar temizlendi: 3 merkez dönemi (Preslav 2, Britannica 1) + bağlı dilimler (11). Sınamada merkezde ve bağlı dilimde kalan 0.
+- "Düzeltildi" = geçersiz atıf dayanak olmaktan çıktı; 29.04.1991 ve 18.10.1991 günleri teyitsiz beyanlıdır.
