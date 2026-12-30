@@ -2276,4 +2276,4 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 
 - Konstantin: Taş 2020 s. 253 (Derradj tezinden) 1522; TDV kostantine, E. Mercier’den 1519 ya da 1520, Vayssettes’ten 1517 teşebbüsü. İkinci bağımsız kaynak okunmadı.
 - Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
-- Karar: ikisi de 1522, yıl düzeyi. TDV yılı aktarma olduğu için seçilmedi. AÇIK.
+- Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.

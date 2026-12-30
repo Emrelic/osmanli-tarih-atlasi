@@ -45,8 +45,8 @@ Kök neden: toplu gün verirken kaynağın komşu sayfası ve yerlerin kendi TDV
 | Yer | Eski | Yeni | Dayanak |
 |---|---|---|---|
 | Kolo | 1519-11-03 | 1521 | Taş 2020 s. 253 |
-| Konstantin | 1519-11-03 | 1522 | Taş 2020 s. 253 (Ç-GUN-3112-6) |
-| Annaba | 1534-09-22 | 1522 | Taş 2020 s. 253 (Ç-GUN-3112-6) |
+| Konstantin | 1519-11-03 | 1520 | TDV kostantine; Taş 2020 1522 der (Ç-GUN-3112-6) |
+| Annaba | 1534-09-22 | 1522 | Taş 2020 s. 253, tek kaynak (Ç-GUN-3112-6) |
 | Tîzî Vezzû, Akbû | 1519-11-03 | 1534 | TDV kabiliye |
 | Tire | 1425-06-01 | 1423 | TDV tire |
 | Aydın | 1425-06-01 | 1426 | TDV aydin, aydinogullari |
