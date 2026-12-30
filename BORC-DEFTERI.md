@@ -3464,3 +3464,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Medea 1350:** Ebû Sâbit'in kısa süreli alışı ve Ebü'l-Hasan'ın geri dönüşü (Mercier II s. 302-303) yazılmadı.
 - **Sîva 1914-1916:** Wavell s. 36 vahayı Senûsîlerin kalesi sayar; harita Ekim 1916'ya kadar İngiliz işgali gösteriyor.
 - **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).
+
+## BORÇ — gezi-arap6 (MAC, 30.12.2026, dal gezi-arap6-3012)
+- Urfa, Birecik ve Nizip 1839-1840: Correspondence, Levant III (1841) Ekim 1840'ta Urfa'da 12-15.000 Mısır askeri, Kasım 1840'ta çekiliş yazar; başlangıç günü bulunamadı, `isg:` yazılmadı. Maraş ve Elbistan yazıldı.
+- Akabe ve Hakl: 1892 öncesi Mısır idaresi için atlasta nokta zinciri yok; el-Vech 1891'e kadar Mısır'a bağlandı.
+- Midyan'ın 1811 başlangıcı ve Yenbu'yla bağı beyanlı; noktanın kendi tanığı aranmadı.
+- Cîcîga 1875-1885: Paulitschke Mısır gücünün Harar çevresinde ve Zeyla yolunda olduğunu yazar, yer adı vermez; dokunulmadı.

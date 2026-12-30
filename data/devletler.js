@@ -2957,9 +2957,9 @@ window.DEVLETLER = [
   ]
 },
 { id:"mehdi", ad:"Mehdî Devleti (Sudan)", tur:"devlet", bolge:"misir-sudan",
-  f:"1881-03-01", t:"1898-09-02", baskent:"Ubeyyid (Kordofan) → Ömdürman", harita:"mehdi",
-  ozet:"Muhammed Ahmed el-Mehdî'nin Sudan'da başlattığı dinî-siyasî hareketin kurduğu devlet; Hartum'u alıp General Gordon'u öldürdü, halefi Halife Abdullah döneminde Kitchener'in Ömdürman zaferiyle yıkıldı. (kaynak: TDV, madde: mehdiler--sudan)",
-  kaynak:"sudan",
+  f:"1881-03-01", t:"1899-11-24", baskent:"Ubeyyid (Kordofan) → Ömdürman", harita:"mehdi",
+  ozet:"Muhammed Ahmed el-Mehdî'nin Sudan'da başlattığı dinî-siyasî hareketin kurduğu devlet; Hartum'u alıp General Gordon'u öldürdü, halefi Halife Abdullah döneminde Kitchener'in Ömdürman zaferiyle başkentini yitirdi, halifenin 24 Kasım 1899'da Kordofan'da öldürülmesiyle sona erdi. (kaynak: TDV, madde: mehdiler--sudan)",
+  kaynak:"sudan · bitiş: Gleichen (ed.), The Anglo-Egyptian Sudan I (1905; OKUNDU): Um Debreikat, 24 Kasım 1899 · gezi-arap6 30.12.2026",
   kronoloji:[
     { kimlik:"m-028156", odak_yer:["Kordofan"], t:"1881-03-01", tur:"kurulus", b:"Muhammed Ahmed, kendini Mehdî ilan etti" },
     { kimlik:"m-028177", odak_yer:["Kordofan"], t:"1882-09-08", kesinlik:"gun", tur:"savas", kaynak:"F. R. Wingate, Mahdiism and the Egyptian Sudan (London 1891), s. 22-23: 8 Eylül 1882 saldırısı püskürtüldü, şehir kuşatıldı (OKUNDU); teslim Ocak 1883 · gezi-arap4 30.12.2026", b:"Kordofan'ın merkezi Ubeyyid'e saldırdı, geri püskürtüldü ve şehri kuşattı" },
@@ -5361,7 +5361,7 @@ window.DEVLETLER = [
   ozet:"Utûb kabilesinden Âl Halîfe ailesinin 1783'te ele geçirdiği ada şeyhliği; statüsü Osmanlı ile İngiltere arasında uzun süre tartışmalı kaldı, 1913'te Osmanlı iddiasından vazgeçti. (kaynak: TDV, madde: bahreyn) (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"bahreyn",
   kronoloji:[
-    { kimlik:"m-026460", odak_yer:["Manama"], t:"1783-01-01", tur:"kurulus", b:"Utûb kabilesinden Âl Halîfe ailesi Bahreyn'e egemen oldu" },
+    { kimlik:"m-026460", odak_yer:["Manama"], t:"1783-07-28", tur:"kurulus", b:"Utûb kabilesinden Âl Halîfe ailesi Bahreyn'e egemen oldu","kaynak":"Lorimer, Gazetteer of the Persian Gulf I/1 (1915; OKUNDU), s. 839-840: İran garnizonu 28 Temmuz 1783'te teslim oldu (harita da bu gün döner) · gezi-arap6 30.12.2026"},
     { kimlik:"m-027750", odak_yer:["Manama"], t:"1861-05-21", tur:"antlasma", b:"İngiltere ile köle ticaretinin yasaklanması antlaşması imzalandı" },
     { kimlik:"m-027947", odak_yer:["Bağdat"], t:"1870-01-01", tur:"antlasma", b:"Bağdat valisi Bahreyn'i Osmanlı toprağı ilan etti, iddia tartışmalı kaldı" },
     { kimlik:"m-028848", odak_yer:["Manama"], t:"1913-07-29", tur:"antlasma", b:"Osmanlı, Hakkı Paşa-Grey antlaşmasıyla Bahreyn iddiasından vazgeçti" },
@@ -5377,7 +5377,7 @@ window.DEVLETLER = [
   ozet:"Benî Temîm'in bir kolu olan Âl Sânî ailesinin 1868'den itibaren öne çıktığı şeyhlik; Osmanlı 1871'de Necid vilayetine bağlı bir kaza olarak idareye dahil etti, 1916'da İngiliz himayesine geçti. (kaynak: TDV, madde: katar) (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"katar",
   kronoloji:[
-    { kimlik:"m-027898", odak_yer:["Doha"], t:"1868-01-01", tur:"kurulus", b:"Âl Sânî ailesi (Muhammed b. Sânî) İngiltere tarafından yerel yönetici tanındı" },
+    { kimlik:"m-027898", odak_yer:["Doha"], t:"1868-09-12", tur:"kurulus", b:"Âl Sânî ailesi (Muhammed b. Sânî) İngiltere tarafından yerel yönetici tanındı","kaynak":"Lorimer, Gazetteer of the Persian Gulf I/1 (1915; OKUNDU), s. 800-801: Muhammed b. Sânî İngiltere ile anlaşmayı 12 Eylül 1868'de imzaladı (harita da bu gün döner) · gezi-arap6 30.12.2026"},
     { kimlik:"m-027966", odak_yer:["Doha"], t:"1871-01-01", tur:"antlasma", b:"Osmanlı askerî seferle Katar'ı Necid vilayetine bağlı kazaya dönüştürdü, Kāsım b. Muhammed fahri kaymakam oldu" },
     { kimlik:"m-028400", odak_yer:["Doha"], t:"1893-01-01", tur:"savas", b:"Osmanlı'nın seferi başarısız oldu, Kāsım fiilî özerklik kazandı" },
     { kimlik:"m-028925", odak_yer:["Doha"], t:"1916-11-03", tur:"antlasma", b:"İngiltere ile himaye antlaşması imzalandı" },

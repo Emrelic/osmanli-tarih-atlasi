@@ -70,10 +70,10 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"künyenin kendi kaynak alanı (TDV hurmuz--iran/uman) — D-KUNYE'nin round-1 çalışmasıyla tutarlı; standart akademik kaynakla (Boxer, The Portuguese Seaborne Empire) çapraz doğrulandı" },
 
 // ── 3. AHSÂ (LAHSA) BÖLGESİNİN MISIR İŞGALİNDEN ÇIKIŞI ────────────────
-{ taraflar: ["osmanli"], kimlik:"m-015342","toprak":true,  t:"1841-10-01", b:"Mısır kuvvetleri Ahsâ (Lahsa) bölgesinden çekildi", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Lahsa",
+{ taraflar: ["osmanli"], kimlik:"m-015342","toprak":true,  t:"1840-05-01", b:"Mısır kuvvetleri Ahsâ (Lahsa) bölgesinden çekildi", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Lahsa",
   etiket:["askeri","toprak-kayip","konu-siyasi"],
   d:"Mehmed Ali Paşa'nın Mısır kuvvetleri 1836'da Necid ve doğu Arabistan'ı (Ahsâ, Katîf, Ukayr, Cübeyl dahil) işgal etmişti; 1840 Londra Boğazlar Sözleşmesi'nin Mısır'ı Arap yarımadasındaki fetihlerinden vazgeçirmesiyle kuvvetler 1841'de bölgeden çekildi, idare yeniden yerel güçlere (Suûdî/Âl-i Halîfe nüfuzu) döndü.",
-  kaynak:"standart akademik/ansiklopedik (Egyptian withdrawal from Najd/Hasa after 1840 London Straits Convention; J.B. Kelly, Britain and the Persian Gulf) — TDV kapsam dışı; kaynak yalnız YIL veriyor (1841), AY/GÜN kaynaksız — veri kaydının kendi günü (1841-10-01) devralındı, yeni hassasiyet üretilmedi" },
+  kaynak:"Lorimer, Gazetteer of the Persian Gulf I/1 (1915; OKUNDU), s. 1103-1105: Hurşid Paşa'nın kuvvetleri Necid'i ve Lahsa'yı 1840 Mayıs'ında bıraktı (m-943305 ile aynı çekiliş). Eski 1841-10-01 gününün kaynağı yoktu · gezi-arap6 30.12.2026 · önceki: standart akademik/ansiklopedik (Egyptian withdrawal from Najd/Hasa after 1840 London Straits Convention; J.B. Kelly, Britain and the Persian Gulf) — TDV kapsam dışı; kaynak yalnız YIL veriyor (1841), AY/GÜN kaynaksız — veri kaydının kendi günü (1841-10-01) devralındı, yeni hassasiyet üretilmedi" },
 
 // ── 4. ROMANYA KRALLIĞI'NIN İLANI ─────────────────────────────────────
 { kimlik:"m-016220","toprak":true,  bolge:3, t:"1881-03-26", b:"Romanya Krallığı ilan edildi — Prenslik Krallığa dönüştü", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Bükreş", odak_yer:["Bükreş","Tulça (Tulcea)"],
