@@ -3433,3 +3433,14 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-DOGU-ASYA-3012-1: daldaki yeni nokta ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. odak_yer ve madde günü değişiklikleri için birleştirmede `paketle.py yenile` + `surum_damgala.py` gerekir (bu dalda koşturulmadı); denetle koşturulmadı.
 - [ ] B-GEZI-DOGU-ASYA-3012-2: `kur:` tarihinden önce dönemi olmayan noktalar haritada delik açıyor (MOTOR_KUR_DEVIR kapalı; notlar #701, #703, #706). Motor kararı ya da zincirlerin geriye uzatılması gerekir.
 - [ ] B-GEZI-DOGU-ASYA-3012-3: kaynak bekleyen notlar #700, #702, #704, #705, #707, #708 (akademik kaynak okunmadı).
+
+## B-GEZI-AFRIKA-3012-D — Afrika gezisi, dördüncü kısım (30.12.2026, dal gezi-afrika-3012)
+
+- [ ] B-GEZI-AFRIKA-3012-D1: daldaki yeni noktalar ve dönemler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. denetle, paketle ve surum_damgala koşturulmadı.
+- [ ] B-GEZI-AFRIKA-3012-D2 (#730): Kagera'dan Uganda çekilişinin günü okunmadı; bitiş ay düzeyinde (1979-01). Roberts 2014 (JEAS) tam metni alınamadı (PRIO dosyası giriş sayfası döndürdü).
+- [ ] B-GEZI-AFRIKA-3012-D3: Kamina, Sandoa, Musumba, Bunkeya ve Pweto'nun 1960-1963 Katanga dönemi yer adıyla tanıklı değil (BEYANLI). Kalemie, Moba, Pepa'nın 1960-1963 denetimi ölçülmedi, Kongo olarak kaldı.
+- [ ] B-GEZI-AFRIKA-3012-D4: zimbabve-rodezya başlangıcı 1979-06-01 için metin okunmadı. Umtali 1979-12-12 diliminde ingiliz-guney-rodezya, öteki Zimbabve noktaları ingiltere taşıyor (eski tutarsızlık, dokunulmadı).
+- [ ] B-GEZI-AFRIKA-3012-D5: Tibati, Banyo ve Rey Buba'nın 1915 işgal günleri okunmadı; 1916-02-18 kaldı. Ho, Hohoe ve Kpando 1884-07-05'te Togo görünüyor, oysa ilk antlaşma yalnız kıyıyı kapsar.
+- [ ] B-GEZI-AFRIKA-3012-D6: Allada, Whydah, Porto-Novo, Bulala (Kânim 1382-1580) ve Kwahu'nun künyesi/boyası yok; beyanlı boşluk olarak duruyor. Künye eklemek renkler.py (motor dondurması) ister.
+- [ ] B-GEZI-AFRIKA-3012-D7: Cenne 1591-03-13..1596-01-01 arası dönemsiz (eski kayıt; kaynak okunmadı). Kwale, Kenya kıyı şeridi (Zengibar sultanının 10 millik şeridi) ayrımını taşımıyor.
+- [ ] B-GEZI-AFRIKA-3012-D8: çeviri bekleyen: m-016408, m-016510, m-028174, m-028900 (metin değişti), m-945119..m-945130 (yeni).

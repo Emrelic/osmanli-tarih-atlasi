@@ -275,3 +275,17 @@ Bulgu: Zumbo, Livingstone ve Limpopo taşmaları için Guruve, Karoi, Rufunsa, V
 - Gambiya 1956-1963: veri doğru, ortası Senegal renginde (not #728).
 - Allada ve Whydah künyesi/boyası yok (not #729).
 - İngiliz Nijeryası iki renk anahtarına bölünmüş.
+
+## DÖRDÜNCÜ KISIM — KASA örneklemi, notlar ve notsuz açıklar (30.12.2026)
+
+**KASA ① Mali Federasyonu.** Bütün Senegal ve Mali/Sudan noktaları tarandı: 9 noktada 1960-06-20..08-20 dilimi eksikti (Velingara, Tambacounda, Sedhiou, Bignona, Nioro du Rip, Koungheul, Kolda, Médina-Yorofoula, Bounkiling); 9'u düzeltildi, kalan eksik 0. Günler history.state.gov ve Digithèque MJP'de okundu.
+
+**KASA ② Kumasi.** 20 Ocak 1896 günü Lobban, Imperial Incarceration (CUP 2021) bölüm 7'de okundu; Hansard artık gün dayanağı değil. Resmî ilhak 1901 olarak beyan edildi (m-016510).
+
+**KASA ③ 31 kapsama noktası.** Zincirler aynı ülkedeki komşularla künye künye karşılaştırıldı: 29'u aynı, 2'si (Mpanda, Ushirombo) yalnız daha geç başlıyor. 29'un 3'ü hatalı kalıbı taşıyordu (Kolda, Médina-Yorofoula, Bounkiling; ①'de düzeldi), 1'i Katanga dilimini kaçırıyordu (Pweto; düzeldi). Kamerun/Togo manda toprağında kalan nokta 0. Altı Zimbabve noktasında 18 dilimin kaynağı yazıldı, 12 dilimden kopyalanmış iç not silindi.
+
+**Notlar.** #728: Farafenni, Mansa Konko, Kau-ur, Kuntaur; taşmayı önlemek için Nganda, Diouloulou, Malèm Niani, Ndorna. En yakın nokta benzetiminde Gambiya'nın doğru boyanan payı %73'ten %90'a çıktı, güney Senegal'e taşma %9'da kaldı. #729: Allada, Ouidah, Porto-Novo; 1650'de Dahomey'in kıyı payı %83'ten %9'a indi. #730: Kagera'nın iki yakasına 7, Uganda'ya 2 nokta; 1978-11-01..1979-01 Uganda işgali kuzeydeki 4 noktada. #719: Mao 1382-1580 beyanlı boşluk (Bulala).
+
+**Notsuz açıklar.** Volta batısı: 1884'te Togo payı %69'dan %7'ye indi (Donkorkrom, Begoro). Garua 1915-06-10, Ngaunder 1915-06-28, Marua Aralık 1914 işgali. Katanga'ya Kamina, Sandoa, Musumba, Bunkeya, Pweto; eyalet kutusunda payı %15'ten %66'ya çıktı. Helgoland-Zanzibar maddeleri 1 Temmuz 1890'a taşındı. Valata ve Cenne'de gerçek çakışma yok: dönemler dizide sırasızdı, sıralandı.
+
+Benzetim kaba ızgaradır; motorun sürtünme ve belgeli sınır katmanı yoktur. Sonuç ancak 1228'den sonraki ilk tam koşuda görülür.
