@@ -198,7 +198,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ar_olay_01.js",
-    "1b8ea0e9"
+    "8a0a0fd3"
    ],
    [
     "ceviri_ar_olay_02.js",
@@ -210,7 +210,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ar_olay_04.js",
-    "9cd8de1c"
+    "aabcc6cc"
    ],
    [
     "ceviri_ar_olay_05.js",
@@ -218,19 +218,19 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ar_olay_06.js",
-    "a3cab844"
+    "c89e7d6e"
    ],
    [
     "ceviri_ar_olay_07.js",
-    "3f597723"
+    "c0aa70a3"
    ],
    [
     "ceviri_ar_olay_08.js",
-    "aec8c545"
+    "b9c09478"
    ],
    [
     "ceviri_ar_olay_09.js",
-    "299064bf"
+    "a1690b32"
    ]
   ],
   "es": [
@@ -366,7 +366,7 @@ window.CEVIRI_DIZIN = {
   "zh": [
    [
     "ceviri_zh_arayuz.js",
-    "edab0bef"
+    "3c584c78"
    ],
    [
     "ceviri_zh_devlet.js",
@@ -558,7 +558,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ja_olay_03.js",
-    "d73a11d9"
+    "7946b420"
    ],
    [
     "ceviri_ja_olay_04.js",
@@ -566,7 +566,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ja_olay_05.js",
-    "ccb6a781"
+    "4ae025b2"
    ],
    [
     "ceviri_ja_olay_06.js",
@@ -592,7 +592,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_fa_olay_01.js",
-    "a43e6717"
+    "7fd35a96"
    ],
    [
     "ceviri_fa_olay_02.js",
@@ -620,11 +620,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_fa_olay_08.js",
-    "28da31a4"
+    "da2aac90"
    ],
    [
     "ceviri_fa_olay_09.js",
-    "18a587b9"
+    "523f72bc"
    ]
   ],
   "it": [
@@ -894,7 +894,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bn_olay_02.js",
-    "2149dcec"
+    "fae7f011"
    ],
    [
     "ceviri_bn_olay_03.js",
@@ -918,11 +918,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bn_olay_08.js",
-    "4a73314f"
+    "fa93117b"
    ],
    [
     "ceviri_bn_olay_09.js",
-    "d86abe50"
+    "b77546f2"
    ],
    [
     "ceviri_bn_olay_10.js",
@@ -1048,7 +1048,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_az_olay_03.js",
-    "71515012"
+    "e1746dda"
    ],
    [
     "ceviri_az_olay_04.js",
