@@ -238,8 +238,10 @@ Bağımsız örneklem dalı geçirmedi. Her kayıtta kaynak yeniden açıldı.
 Kendi örneklemim (tohum 41221, düzeltilenlerin dışından 12 + yedek 1): VAR 6 (Uneyze ve Büreyde 1827, Doha 1868, m-943331, Katye 1799, Hartum 1898) · BEYANLI 3 (Tonc, Tinmel, m-943321) · AÇILAMADI 1 (m-943313, B.R. 527 elde yok) · YANLIŞ 3, düzeltildi:
 
 - Tarûdant ve Tîznît 1536-06-19, antlaşmaya yol açan savaştan önceydi → 1536-07-28; aynı günü taşıyan yedi kayıt ve m-010979 birlikte.
-- Uneyze'de Mısır işgali 1840-05'te bitiyordu; Lorimer s. 1174 Kasîm'i 1842'ye kadar verir → 1842 (Uneyze, Büreyde, m-943394). Lorimer'in gövdesi 1843 der, çelişki defterinde.
+- Uneyze'de Mısır işgali 1840-05'te bitiyordu; Lorimer s. 1174 Kasîm'i 1842'ye kadar verir → 1842 (Uneyze, Büreyde, m-943394).
 
 Yanlış çıktığı için ikinci örneklem (tohum 90317, 14 kayıt): VAR 7 (m-016263, m-943360, m-943334, m-943343, m-943376, Medine 1925, Manama 1783) · BEYANLI 5 (Şakrâ 1755, Tokar 1865, Derûdeb iki dilim, Nühûd) · AÇILAMADI 2 (Necid içi ve Fas 1250, dayanakları TDV) · YANLIŞ 0. Tokar'ın 20 Şubat 1884 sonu (Royle) yeniden açılmadı.
 
 MOTOR LİSTESİ (ek 3): Debdû emîrliği (XV.-XVI. yy) künyesi ve rengi yok; nokta 1549-1550'de beyanlı boşluk.
+
+İkinci bağımsız örneklem sonrası (YANLIŞ 0, BEYANSIZ 1): Türkçe Bilmez'in Tihâme dönemi Playfair'den (1859, s. 141-144) yazıldı: Hudeyde 1832-09-25, Zebîd 1832-10-21, Moha en geç 1832-11-13; Osmanlı'ya bağlı (`v:`). Mısır'ın başlangıcı üç yerde 1833-01-01 → 1833-12-31 (en geç gün), çünkü Moha 16 Mart 1833'te hâlâ onundu. Yeni m-943395, m-943396; m-943306'nın günü ve metni değişti. Mengin (Playfair'in kaynağı) archive.org aramasında bulunamadı.
