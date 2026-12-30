@@ -61,7 +61,7 @@ Kannûr'un 1505 öncesi sahibi Kolathunad (Kolathiri hanedanı) için künye ve 
 
 - Özet ya da tanıtım sayfasına dayanan gün taraması (dalın eklediği satırlar): yalnız Luanda/Benguela 1648 çıktı, düzeldi. Yalnız özeti okunan iki makale kaldı ve kayıtta beyanlıdır: Amiens 11 Mart 1597 (gün makalenin başlığında), Kilve için Saad 1979 (madde metninde; veri kaydından çıktı).
 - İlgisiz maddeden devralınan Portekiz sahipliği taraması (komşu dönemler dahil) yedi yer verdi: Kannûr, Sofala, Kilve, Çaul, Porto Seguro, Olinda, Recife okunmuş kaynağa bağlandı. Sekizincisi İnhambane'nin 1534 başı için kaynak okunmadı, beyan edildi.
-- Kırılması taşınanlar: Kannûr 1505-10-18 (öncesi boşluk), Sofala 1505-09-01, Kilve 1505-07-24. Yeni maddeler: m-952127..m-952130.
+- Kırılması taşınanlar: Kannûr 1505-10-18 (öncesi boşluk), Sofala 1505-09-04, Kilve 1505-07-24. Yeni maddeler: m-952127..m-952130.
 - m-038829'un kamerası Elmina ve Luanda'ya bakıyor; m-009965'te V. Afonso; m-015703'ün kaynağı ve çelişki notu yazıldı.
 - Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
 
