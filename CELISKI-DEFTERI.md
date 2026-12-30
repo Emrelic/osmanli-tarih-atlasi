@@ -2199,4 +2199,12 @@ TDV bogurdelen: 26 Ocak 1806 · Ranke, History of Servia (1848 çevirisi), IX. b
 
 ## Ç-OSMANLI3-3012-4 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli3)
 
-m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Azap 2022, s. 217 (okundu) İran'ın Eylül 1820'den itibaren Osmanlı topraklarına «Bayezid ile Kars üzerinden» saldırdığını da yazar; Kars'ın işgalinden söz etmez. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-5 — Kars'ın Ruslara teslim günü, 1828 (30 Aralık 2026, gezi-osmanli3)
+
+Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05), AÇIK.
+
+## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
+
+Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonraki baskılarla Yunan devletinin parçası oldu · Gordon (1832), s. 350 ve 371: 1822'de donanmaya direnmeye hazırlandı, Yunan idaresinin valisi vardı · Finlay: Türk esirler adada öldürüldü. Harita fiilî idareyi izler: 1821 Mayıs'tan Yunanistan. AÇIK. Okunamayan: Kousouris ve Gekas, Historein (site bot denetimi koydu).

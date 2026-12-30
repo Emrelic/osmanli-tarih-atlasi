@@ -164,14 +164,14 @@ window.OLAYLAR_P0056 = [
   duygu:["😔"] },
 
 // ── 1836 · Silistre boşaltıldı ───────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-015221","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1836-01-01", k:"siyaset", kapsam:"ic", etiket:["toprak-kazanc","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-015221","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1836-09-11", k:"siyaset", kapsam:"ic", etiket:["toprak-kazanc","konu-diplomasi"],
   b:"Rusların Silistre'yi boşaltması",
-  gun:"1836", kesinlik:"yil",
+  gun:"11 Eylül 1836",
   yer:"Silistre",
   yer_id:"Silistre",
-  d:"1829 Edirne Antlaşması'ndan sonra Ruslar Silistre'yi boşaltmadı ve kaleyi 1836'ya kadar elde tuttu. Rus askerlerinin çekilmesinden sonra vali Selim Paşa yarısı yıkılmış şehrin ortasına büyük, tek kubbeli bir cami yaptırdı.",
-  ic_not_gun:"TDV silistre yalnız yıl verir ('Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular'); gün bulunamadı, §4 gereği 1836-01-01 + kesinlik:'yil'. Tahliyenin antlaşmadaki tazminat şartına bağlanması bu oturumca okunan kaynakta YOK — yazılmadı.",
-  kaynak:"TDV silistre: 'Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular' · 'Rus askerlerinin şehri boşaltmasının ardından Vali Selim Paşa'",
+  d:"1829 Edirne Antlaşması'ndan sonra Ruslar Silistre'yi boşaltmadı ve savaş tazminatının ödenmesini bekledi. Son taksitin ardından kale 11 Eylül 1836'da boşaltıldı. Rus askerlerinin çekilmesinden sonra vali Selim Paşa yarısı yıkılmış şehrin ortasına büyük, tek kubbeli bir cami yaptırdı.",
+  ic_not_gun:"GEZI-OSMANLI3-3012: gün Cem Düzen, Karadeniz Araştırmaları XXIII/91 (2026), s. 1683 (BOA, HAT 1600/83), okundu. ÖNCEKİ NOT: TDV silistre yalnız yıl verir ('Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular'); gün bulunamadı, §4 gereği 1836-01-01 + kesinlik:'yil'. Tahliyenin antlaşmadaki tazminat şartına bağlanması bu oturumca okunan kaynakta YOK — yazılmadı.",
+  kaynak:"Cem Düzen, «Aşağı Tuna'da Osmanlı-Rus Mücadelesi: 1828-1829 Savaşı'nda Silistre'nin Tahkimi, Muhasarası, İşgali ve Tahliyesi», Karadeniz Araştırmaları XXIII/91 (2026), s. 1683 (https://dergipark.org.tr/tr/download/article-file/6206540) · TDV silistre: 'Ruslar 1836'ya kadar Silistre'yi ellerinde tuttular' · 'Rus askerlerinin şehri boşaltmasının ardından Vali Selim Paşa'",
   duygu:["📌"] },
 
 // ── 1853 · Prut geçişi ───────────────────────────────────────────────
