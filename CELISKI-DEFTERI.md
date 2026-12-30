@@ -1983,3 +1983,15 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 ## Ç-HALEP-1918 (30 Aralık 2026, gezi-arap4)
 - Halep: TDV halep 27 Ekim 1918 · Allenby raporu 31.10.1918 (London Gazette 31087, s. 15190, okundu): Arap müfrezesi 25-26 Ekim gecesi, süvari 26 Ekim sabahı · Demirel s. 73: 23 Ekim. m-029008 23 Ekim → 27 Ekim (TDV; karşı iki bağımsız kaynak aynı günü vermiyor). AÇIK.
 - Humus ve Hama: atlas 1 Ekim → 15 ve 20 Ekim 1918 (aynı rapor). TDV bu iki şehir için gün vermiyor. KAPALI.
+
+## Ç-OETA-1918 — işgal topraklarının üç bölgeye ayrıldığı gün (30 Aralık 2026, levant-3012)
+TDV «Suriye»: 23 Ekim 1918 · Allenby raporu 28.6.1919, London Gazette 31498 s. 10191 (okundu): 22 Ekim 1918. İkinci bağımsız kaynak bulunamadı; TDV günü tutuldu, Levant'taki bütün 23 Ekim uçlarına beyan yazıldı. AÇIK.
+
+## Ç-URDUN-1921 — Abdullah'ın Şerîa ötesinde yönetime geçişi (30 Aralık 2026, levant-3012)
+TDV urdun: Şubat 1921 (gün yok; künye 1921-02-01) · Samuel ara raporu, Milletler Cemiyeti 30.7.1921, bl. X (okundu): Kasım 1920'de Maan, 2 Mart 1921'de Amman; Mart 1921 Kudüs görüşmesinden sonra yüksek komisere bağlı idare. Künye günü değişmedi. AÇIK.
+
+## Ç-CEBELDURZI-1922 — Cebel Dürzî'nin ayrı birim oluşu (30 Aralık 2026, levant-3012)
+Demirel s. 77: 5 Nisan 1922 (Süveyde'de ilan; künye) · Archontology (BOAAHC'ye dayanır): 24 Ekim 1922 örgütlenme · Statesman's Year-Book 1922 (okundu) saymaz, 1923 baskısı s. 932 (okundu) beşinci birim sayar. 5 Nisan tutuldu. AÇIK.
+
+## Ç-HALEP-1918'e ek (30 Aralık 2026, levant-3012)
+G. Antonius, The Arab Awakening (1938; okundu): Arap kuvvetleri 25 Ekim öğleden sonra girdi, İngiliz süvarisi ve Arap nizamî birlikleri 26 Ekim sabahı. Allenby raporuyla aynı gün; ama Antonius'un rapora dayanıp dayanmadığı belli değil, bağımsızlık gösterilemedi. 27 Ekim (TDV) kaldı. Aday: 26 Ekim. AÇIK.
