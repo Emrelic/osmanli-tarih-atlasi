@@ -1679,7 +1679,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"oniki-ada-italyan", ad:"İtalya'nın Oniki Ada İşgali", tur:"gecici-isgal", bolge:"balkanlar", harita:"italya",
-  f:"1912-05-04", t:"1947-09-15", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — 10 Şubat 1947 Paris Barış Antlaşması ile Yunanistan'a devredildi (TDV oniki-ada, özet). Lozan'dan (24 Temmuz 1923) sonra işgal İTALYAN EGEMENLİĞİNE dönüştü — künye 'aynı yönetim sürüyor' sınıfıdır (② GENİŞLET)", baskent:"Rodos",
+  f:"1912-05-04", t:"1947-02-10", ic_not_t:"PARIS1947-3112: imza günü (md. 14 «hereby cedes»), yürürlük 15.09.1947. Önceki not: pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — 10 Şubat 1947 Paris Barış Antlaşması ile Yunanistan'a devredildi (TDV oniki-ada, özet). Lozan'dan (24 Temmuz 1923) sonra işgal İTALYAN EGEMENLİĞİNE dönüştü — künye 'aynı yönetim sürüyor' sınıfıdır (② GENİŞLET)", baskent:"Rodos",
   ozet:"Trablusgarp Savaşı sırasında baskı unsuru olarak işgal edilen adalar; Lozan'a dek resmen tartışmalı statüde kaldı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"oniki-ada",
   kronoloji:[
@@ -1688,7 +1688,7 @@ window.DEVLETLER = [
     { kimlik:"m-029363", odak_yer:["Rodos"], t:"1923-07-24", tur:"antlasma", b:"Lozan Antlaşması'nın 15. maddesi hiç değişikliğe uğramadan imzalandı: Rodos, Oniki Ada ve bağlı adacıklar ile Meis İtalya'ya bırakıldı", kaynak:"TDV: oniki-ada — 24 Temmuz 1923'te imzalanan Lozan Barış Antlaşması'nın 15. maddesinde hiçbir değişiklik yapılmadan Rodos, Oniki Ada ve bağlı adacıklarla Meis adasının İtalya'ya verileceği hükme bağlandı. ⚠️ Künyenin `t:` (1923-10-29) İLE KARIŞTIRILMASIN — o atlasın kendi pencere kapağı, BU olayın kendi günü 1923-07-24." },
     { kimlik:"m-029934", odak_yer:["Paris"], t:"1947-02-10", tur:"antlasma", b:"Paris Barış Antlaşması imzalandı: İtalya Oniki Ada'yı Yunanistan'a bıraktı", kaynak:"https://api.parliament.uk/uk-treaties/treaties/496" },
     { kimlik:"m-029942", odak_yer:["Rodos"], t:"1947-03-31", tur:"toprak-kayip", b:"Adalar İngiliz askerî idaresinden Yunan idaresine devredildi (tören)", kaynak:"https://www.greekherald.com.au/culture/history/on-day-unification-dodecanese-islands-with-greece/" },
-    { kimlik:"m-029957", odak_yer:["Rodos"], t:"1947-09-15", tur:"son", b:"Barış Antlaşması yürürlüğe girdi, İtalya'nın Oniki Ada üzerindeki hâkimiyeti hukuken sona erdi", kaynak:"https://api.parliament.uk/uk-treaties/treaties/496" }
+    { kimlik:"m-029957", odak_yer:["Rodos"], t:"1947-02-10", tur:"son", b:"Barış Antlaşması imzalandı; İtalya Oniki Ada'yı Yunanistan'a bıraktı", kaynak:"https://api.parliament.uk/uk-treaties/treaties/496" }
   ]
 },
 { id:"cezayir-fransiz", harita:"fransa-cumhuriyet", ad:"Fransız Cezayir İşgali", tur:"gecici-isgal", bolge:"kuzey-afrika",

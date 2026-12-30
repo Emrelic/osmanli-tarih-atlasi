@@ -712,7 +712,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-018537","toprak":true,  t:"1947-09-15", devlet:"yugoslavya-federal", devletler:["yugoslavya-federal","italya-cumhuriyeti"], sinir_id:"",
   b:"Pula Yugoslavya'ya devredildi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Pula (Pola)",
   etiket:["konu-siyasi","yugoslavya-federal","italya-cumhuriyeti"],
-  d:"10 Şubat 1947 Paris Barışı İstria'yı Yugoslavya'ya bıraktı; 1945'ten beri Müttefik askerî idaresindeki Pula'yı 15 Eylül 1947'de Yugoslav (Hırvat) makamları devraldı. Şehrin İtalyan nüfusunun büyük kısmı devirden önce göç etti. Bu antlaşmayla Fiume (Rijeka) Yugoslavya'ya geçti.",
+  d:"10 Şubat 1947 Paris Barışı İstria'yı Yugoslavya'ya bıraktı; 1945'ten beri Müttefik askerî idaresindeki Pula'yı 15 Eylül 1947'de Yugoslav (Hırvat) makamları devraldı. Şehrin İtalyan nüfusunun büyük kısmı devirden önce göç etti. Toprak hukuken imza gününde, 10 Şubat'ta bırakılmıştı.",
   kaynak:"Istrapedia «Pula» · Hrvatska enciklopedija «Pula» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Hrvatska enciklopedija 'Rijeka' (enciklopedija.hr/clanak/rijeka)" },
 
 { kimlik:"m-017390","toprak":true,  t:"1918-11-13", devlet:"sirbistan-kralligi", devletler:["sirbistan-kralligi","macaristan-naiplik","yugoslavya"], sinir_id:"",
