@@ -2684,3 +2684,14 @@ Atlas: Artvin ve Borçka 1551 (m-011190; TDV alıntısı) · Shashikadze 2023, s
 - Ç-ARGOS-1463-3012, Argos'un Osmanlı'ya geçişi: atlas 1540-11-01 (Anabolu'nun günü) · İlk işgal: Miller 1908 (s. 465 dolayı) Kasım 1462'deki İnebahtı akınıyla birlikte, Malipiero s. 12-13 kenar yılı 1462, Finlay 1856 s. 73 1463 · Ağustos 1463 Venedik geri aldı, güz 1463 Osmanlı yeniden aldı (Romanin IV s. 314-316). Seçilen: 1463 (yıl, kalıcı kayıp); ilk işgal m-954001'de anlatılır. KAPALI.
 - Ç-DAMALA-1281-3012, Damala (Troizen) ve Arkadia (Kyparissia) 1281-1460: atlas Bizans, sonra Mora Despotluğu · Miller 1908 (s. 147-164, 269-270, 343-344, 391-392), Rodd 1907 (II s. 121, 160, 253, 262-263) ve Finlay 1851 (s. 277, 288): Ahaya'ya bağlı Frank baronlukları. Seçilen: Arkadia 1432'ye, Damala en geç 1391'e kadar Ahaya (m-954005, m-954006). TDV mora 1430'u Patras ve ana toprak için geçerli kaldı; Ahaya künyesi 1432'ye uzatıldı. Damala'nın bitiş yılı yaklaşık. KAPALI.
 - Ç-KAPAN-1724-3012, Kapan livası (Kapan, Meğri, Zengezur) 1724-1735: atlas Safevî, not "Davit Bek direnişi" (kaynaksız) · Bilgili 2016 s. 120 ve Özgüdenli 2003 s. 88: Mayıs 1724'te alındı, 1728'de Osmanlı livası olarak yazıldı (TD 911, 12 nahiye, 282 köy). Seçilen: Osmanlı 1724-05-06 ile 1735-06-19 (bitiş Nahçıvan'dan). Direnişin süresi ve Osmanlı'nın Kapan'dan çıkış günü akademik kaynakta aranmalı. AÇIK.
+- Cebelitarık 1462: 16 ya da 20 Ağustos · López Fernández 2009 ve Ortega Espinosa 2023: 20 Ağustos. 20 Ağustos yazıldı.
+- Cebelitarık 1333: Ortega Espinosa 17 Haziran (teslim anlaşması) · López Fernández 21 Haziran. 21 Haziran yazıldı.
+- Cebelitarık'ın Merînîlere bağlanması: López Fernández 1411 · Lane ve ötekiler ile Treccani 1410. 1411 yazıldı. Merînîlerin bırakması: 1374 · Gómez de Avellaneda 1375. 1374 kaldı.
+- Timor antlaşmasının (20 Nisan 1859) onay değişimi: Deeley (IBRU) 13 Ağustos 1860 · Marques dos Santos (Lizbon Üniversitesi, Galvão Teles'ten) 23 Ağustos 1860 · 1914 hakem kararı yalnız «1860 yazı». Haritadaki kırılma 23 Ağustos'taydı, m-015703 ona hizalandı. HAKEM BEKLİYOR.
+- Elvas'ın Portekiz'e geçişi: Stephens ve Treccani 1226 · Évora tezi 1229-1230 (yalnız içindekiler okundu). 1230 yazıldı.
+- Maskat 1650: TDV Nâsır b. Mürşid der, silinen iki ikiz Sultân b. Seyf diyordu. TDV kaldı.
+- Tortosa 1650: 3 ya da 5 Aralık. GEC'in günü (3) yazıldı.
+- Luanda'nın geri alınışı 1648: Oliveira Pinto (África-USP 29-30) teslim 18 Ağustos · EBSCO özeti 24 Ağustos (varış cümlesi, dayanak sayılmadı) · LoC Country Study Mayıs 1648 · Boxer yalnız Ağustos. 18 Ağustos yazıldı.
+- Toro sonrası antlaşma: EB1911 ve Stephens Alcântara 1478 · atlas Alcáçovas 4 Eylül 1479 (EVE). 1479 kaldı; iki ayrı antlaşma olabilir. HAKEM BEKLİYOR.
+- V. Afonso'nun ikinci Fas seferi: EB1911 1461 · Stephens 1464. 1464 yalnız notta. AÇIK.
+- Tanca 1471: TDV 28 Ağustos · Dias (Estratégica 5) Eylül 1471. TDV kaldı.

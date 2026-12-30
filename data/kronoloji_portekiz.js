@@ -116,8 +116,8 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-009965","toprak":true,  t:"1471-08-28", gun:"28 Ağustos 1471 (TDV); 24 Ağustos Arzila'nın alınışıdır", b:"Tanca'nın fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tanca",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"I. Afonso döneminde Portekiz, Cebelitarık Boğazı'nın kilit limanı Tanca'yı ele geçirdi; Ceuta ile birlikte boğazın Afrika yakasında iki kalıcı üs kuruldu. Fas kıyısındaki bu ağ, sonraki yüzyılda Sa'dî hanedanına karşı sürdürülecek uzun mücadelenin zeminini oluşturdu.",
-  kaynak:"TDV `tanca`: Portekizliler \"Tanca'yı 28 Ağustos 1471'de işgal ettiler\"" },
+  d:"V. Afonso döneminde Portekiz, Cebelitarık Boğazı'nın kilit limanı Tanca'yı ele geçirdi; Ceuta ile birlikte boğazın Afrika yakasında iki kalıcı üs kuruldu. Fas kıyısındaki bu ağ, sonraki yüzyılda Sa'dî hanedanına karşı sürdürülecek uzun mücadelenin zeminini oluşturdu.",
+  kaynak:"TDV `tanca`: Portekizliler \"Tanca'yı 28 Ağustos 1471'de işgal ettiler\" · TDV «Portekiz»: «'Afrikalı' lakaplı V. Alfons zamanında (1438-1481) Tanger (Tanca) zaptedildi (1471)» · H. Morse Stephens, Portugal (1891): 1471, üçüncü sefer", ic_not:"30.12.2026: metindeki «I. Afonso» V. Afonso olarak düzeltildi. Dias (Estratégica 5) Tanca için Eylül 1471 der; TDV günü kaldı (silinen m-038629 kaydından)." },
 
 { kimlik:"m-010121","toprak":true,  t:"1482-01-19", b:"São Jorge da Mina (Elmina) kalesi inşa edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Elmina (São Jorge da Mina)",
   etiket:["ekonomi","toprak-kazanc","konu-askeri","konu-ekonomi","konu-imar"],
@@ -368,10 +368,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Marquês de Marialva komutasındaki Portekiz-İngiliz birleşik ordusu, Vila Viçosa yakınında İspanyol ordusunu ağır bir yenilgiye uğrattı; bu, Restorasyon Savaşı'nın en büyük ve son büyük muharebesiydi. Zafer, İspanya'nın Portekiz'i yeniden ilhak etme umudunu fiilen bitirdi ve üç yıl sonraki Lizbon Antlaşması'nın yolunu açtı.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Battle of Montes Claros, 17 Haziran 1665)" },
 
-{ kimlik:"m-012704","toprak":false,  t:"1668-02-13", b:"Lizbon Antlaşması — İspanya bağımsızlığı resmen tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"İngiltere'nin arabuluculuğuyla imzalanan Lizbon Antlaşması ile İspanya, yirmi sekiz yıllık savaşın ardından Bragança hanedanının egemenliğini ve Portekiz'in bağımsızlığını resmen tanıdı; Ceuta hariç bütün sömürgeler Portekiz'e bırakıldı. Bu antlaşma, Portekiz'in modern çağa kadar sürecek bağımsız devlet statüsünü hukuken kesinleştirdi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Treaty of Lisbon, 13 Şubat 1668) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): İspanya’ya kabul ettirme İngiltere yardımıyla sağlandı (1668)" },
 
 { kimlik:"m-012987","toprak":false,  t:"1693-01-01", b:"Minas Gerais'te altın bulundu — Brezilya altın çağı başladı", tur:"ekonomi", onem:5, dunya:3, kapsam:"dis", yer_id:"", odak_yer:"Ouro Preto",
   etiket:["ekonomi","konu-ekonomi"],

@@ -44,11 +44,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 
 {"kimlik":"m-940639","toprak":true,"t":"1314-03-14","devlet":"iskocya","taraflar":["iskocya","ingiltere"],"b":"Thomas Randolph Edinburgh Kalesi'ni İngilizlerden aldı","tur":"toprak-kazanc","onem":3,"dunya":1,"kapsam":"dis","etiket":["sinir","konu-siyasi"],"yer_id":"Edinburg","yer":"Edinburg","d":"Randolph'un en dikkat çekici başarılarından biri 14 Mart 1314'te Edinburgh Kalesi'ni ele geçirmesiydi; İngiliz garnizonlarının İskoçya'dan sökülmesi Bannockburn'e giden yolda tamamlanıyordu.","ic_not_t":"Gün Jülyen (1582 öncesi; Gregoryen 22 Mart 1314). Falkirk ve Dunkeld listeden çıkarıldı: ikisi de bu dönemde kesintisiz İskoçya’dır · AY-TAKVIMI2-3012","kaynak":"T. F. Henderson, Dictionary of National Biography (1885-1900), «Randolph, Thomas (d.1332)» (en.wikisource.org) — «One of the most remarkable feats of Randolph was the capture, on 14 March 1313–1314, of the castle of Edinburgh» · GEZİ LAB2 30.12.2026"},
 {"kimlik":"m-940640","toprak":true,"t":"1650-09-13","devlet":"ingiltere","taraflar":["ingiltere","iskocya"],"b":"Dunbar Muharebesi: Cromwell'in zaferi güney İskoçya'yı açtı","tur":"savas","onem":3,"dunya":1,"kapsam":"dis","etiket":["sinir","konu-siyasi"],"yer_id":"Edinburg","yer":"Edinburg","d":"Dunbar'daki İngiliz Parlamento zaferi güney İskoçya'yı Cromwell'e açtı; Cromwell karşı konulmadan Edinburgh'a yürüdü ve kenti Aralık 1650'ye kadar aldı.","ic_not_t":"Gün: Dunbar 3 Eylül 1650 Jülyen = 13 Eylül Gregoryen. Edinburgh'un düştüğü gün kaynakta yok (yalnız 'Aralık 1650'e kadar'); Falkirk’in geçişi 14 Şubat 1652 maddesindedir (m-012544) · AY-TAKVIMI2-3012","kaynak":"Historic Environment Scotland, Inventory of Historic Battlefields BTL7 «Battle of Dunbar II» (portal.historicenvironment.scot/designation/BTL7) — «Victory for the English Parliamentarians at Dunbar left southern Scotland open to Cromwell.» · «He marched unopposed to Edinburgh and captured the city by December 1650.» · GEZİ LAB2 30.12.2026"},
-{ kimlik:"m-007839","toprak":true,  odak_yer:["Lizbon"], t:"1297-09-12", devlet:"portekiz", devletler:["portekiz","kastilya"], sinir_id:"",
+{ kimlik:"m-007839","toprak":true,  odak_yer:["Olivenza (Olivença)"], t:"1297-09-12", devlet:"portekiz", devletler:["portekiz","kastilya"], sinir_id:"",
   b:"Alcañices Antlaşması — Portekiz–Kastilya sınırının temeli", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","portekiz","kastilya","ispanya"],
   d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi; bu dönemin sınır hattının koordinatı haritada yoktur.",
-  kaynak:"M. V. Magro, Porto Üniversitesi yüksek lisans tezi (2011)" },
+  kaynak:"M. V. Magro, Porto Üniversitesi yüksek lisans tezi (2011) · F. J. Pizarro Gómez, Quintana 9 (2010), s. 75-101 (okundu)" },
 
 { kimlik:"m-009290","toprak":true,  odak_yer:["Berlin"], t:"1415-01-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
   b:"İsviçrelilerin Aargau'yu fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
@@ -130,7 +130,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   ic_not_d:"KRON-ISKANDINAVYA 29 Ekim 2026: aynı barışla Gotland (Visby) ve Ösel de İsveç'e geçti; Halland yalnız 30 yıllığına (rehin/gümrük güvencesi) İsveç'e bırakıldı, kalıcı devir Roskilde'de (1658) oldu — Halmstad zinciri 1645'ten İsveç gösterir (rehin dilimi beyanlıdır). TAKVİM: kaynak günü 13 Ağustos 1645 Jülyendir; madde ve kırılmalar Gregoryen 23 Ağustos 1645'tedir.",
   kaynak:"Den Store Danske (lex.dk) 'Brömsebro' · Store norske leksikon 'riksgrensen' · Store norske leksikon «Brömsebro» https://snl.no/Br%C3%B6msebro ; «Härjedalen» https://snl.no/H%C3%A4rjedalen ; Lex, «Torstenssonfejden» https://lex.dk/Torstenssonfejden" },
 
-{ kimlik:"m-012629","toprak":false,  odak_yer:["Paris"], t:"1660-11-12", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"d1923-fr-es-llivia",
+{ kimlik:"m-012629","toprak":false,  odak_yer:["Puigcerda"], t:"1660-11-12", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"d1923-fr-es-llivia",
   b:"Llívia sözleşmesi — Llívia'nın Cerdanya'da İspanyol anklavı olarak kalması", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","fransa","ispanya"],
   d:"Pireneler Antlaşması Cerdanya'nın köylerini Fransa'ya bırakmıştı. Llívia'da imzalanan sözleşme Llívia'yı bu devrin dışında tuttu; Llívia o günden beri Fransız toprağıyla çevrili bir İspanyol anklavıdır. Çevresi 1866 Bayonne Antlaşması'yla ayrıntılı olarak tarif edildi.",
@@ -192,11 +192,6 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 
 {"kimlik":"m-014399","toprak":true,"odak_yer":["Paris"],"t":"1801-02-09","devlet":"fransa-cumhuriyet","devletler":["fransa-cumhuriyet","almanya"],"sinir_id":"dg5-fr-de-2","b":"Lunéville Antlaşması: Almanya İmparatorluğu Ren'in sol yakasını Fransa'ya bıraktı","tur":"antlasma","onem":5,"dunya":4,"kapsam":"dis","yer_id":"","etiket":["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","almanya","habsburg"],"d":"Fransa ile Kutsal Roma İmparatorluğu arasındaki Lunéville Antlaşması, Ren'in sol yakasını Fransa'ya bıraktı ve Fransa–Almanya sınırını Ren nehrine taşıdı. Bu hat 1814'e kadar sürdü; bugünkü sınırın yalnız Alsas kesimindeki Ren parçası onunla çakışır, geri kalanının koordinatı haritada yoktur. Bu antlaşmayla Ren'in sol yakası (Köln, Aachen, Koblenz, Trier) Fransa'ya geçti.","kaynak":"Lunéville Antlaşması metni (Digithèque MJP, 1801luneville) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Traité de Lunéville, 9 février 1801, md. VI — Digithèque MJP (mjp.univ-perp.fr/traites/1801luneville.htm)"},
 
-{ kimlik:"m-014410","toprak":true,  odak_yer:["Badajoz","İspanya"], t:"1801-06-06", devlet:"ispanya", devletler:["ispanya","portekiz"], sinir_id:"d1923-es-pt-olivenza",
-  b:"Badajoz Antlaşması — Olivenza İspanya'ya geçti, Guadiana fiilî sınır oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["sinir","antlasma","konu-siyasi","ispanya","portekiz"],
-  d:"Badajoz Antlaşması'yla Olivenza İspanya'ya bırakıldı. Guadiana nehri bu kesimde iki ülke arasındaki sınır oldu. Portekiz bu hattı hiçbir zaman antlaşmayla kabul etmedi; Caia ile Cuncos arasındaki kesim bugün de sınırlandırılmamış, Olivenza anlaşmazlığı sürüyor.",
-  kaynak:"Diputación de Badajoz, Olivenza tarihçesi · Santos Sánchez, BAGE 104 (2025)" },
 
 { kimlik:"m-014431","toprak":true,  odak_yer:["Paris"], t:"1802-09-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","sardinya-piyemonte"], sinir_id:"dg5-it-ch-3",
   b:"Piyemonte'nin Fransa'ya ilhakı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",

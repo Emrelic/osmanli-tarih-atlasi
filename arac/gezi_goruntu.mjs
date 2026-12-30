@@ -86,6 +86,8 @@ for (let i = 0; i < L.length; i++) {
   // Yeni Chrome'un ilk karesi açılıştaki boyayla çıkıyordu (30.12.2026): madde bir kez kurulur, başka güne gidilip geri dönülür.
   if (i % TAZELE === 0) { await js(ifade); await js("(async()=>{tarihAyarla(gunIdx('1700-01-01'));await new Promise(r=>setTimeout(r,3500));return 1})()"); }
   const z = await js(ifade);
+  // Yayında olmayan madde için kare çekilmez; listede "KARE YOK" diye kalır (bakılmadı sayılır, yeni yayından sonra çekilir).
+  if (z === "MADDE YOK") { satir.push(`— | ${m.k} | MADDE YOK (yayında değil, kare çekilmedi) | ${m.b} | `); writeFileSync(join(cikti, "liste.txt"), satir.join("\n") + "\n"); continue; }
   // Madde bulunamazsa ekranda önceki karenin başlığı kalır: resim yanlış maddeye ait sanılmasın.
   if (!/^-?\d/.test(z || "")) await js(`document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + z + " (görüntü bu maddeye ait DEĞİL)")}`);
   const g = await c("Page.captureScreenshot", { format: "jpeg", quality: 70, clip: { x: 0, y: 0, width: 780, height: 760, scale: 0.8 } });

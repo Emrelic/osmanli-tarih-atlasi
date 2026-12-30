@@ -5097,12 +5097,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Sultan Ali 965/1558'de Portekizlilerle çarpışmada öldürüldü; adalar Portekiz kumandanının yönetimine verildi.",
+  "d": "Sultan Ali b. Abdurrahman 965/1558'de Portekizlilerle çarpışmada öldürüldü ve 'eş-Şehîd' diye anıldı; adalar Portekiz kumandanı Adiri Adiri'nin yönetimine verildi. Müslüman halk Muhammed Takurufânu ve kardeşlerinin önderliğinde direndi.",
   "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"Maldivler 965-981 (1558-1573) yılları arasında Portekiz işgali altında kaldı\"",
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "965/1558",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, ±2 gün) ile 1558'in kesişiminin ilk günü 1558-01-01."
  },
  { "kimlik":"m-011571","toprak":true, 
   "t": "1573-05-03",
@@ -5123,12 +5123,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "981/1573'te Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi.",
+  "d": "981/1573'te Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu 'el-Kebîr' unvanıyla sultan ilân edildi. Saltanatı (1573-1585) Maldivlerin en huzurlu dönemlerinden biri sayılır.",
   "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"981’de (1573) Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi\"",
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "981/1573",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Gün: hicrî 981'in ilk günü."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Gün: hicrî 981'in ilk günü (1573-05-03 … 1574-04-22 Jülyen, aritmetik takvim, ±2 gün)."
  },
  { "kimlik":"m-001741","toprak":true, 
   "t": "0552-02-10",

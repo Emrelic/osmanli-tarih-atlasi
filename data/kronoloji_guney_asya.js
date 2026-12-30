@@ -534,10 +534,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Travankur — Venâd] Pândya taht kavgasından yararlanan Venâd kralı Madurai'yi ve ardından Kançipuram'ı aldı; kendini bütün Güney Hindistan'ın hükümdarı ilân etti. Zafer kalıcı olmadı — birkaç yıl içinde Delhi Sultanlığı'nın Dekken seferleri bölgenin bütün dengelerini alt üst etti.", ic_not_d:"yer_id boş: Kançipuram atlasın yerleşim kayıtlarında yok.",
   kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part III-IV (Ravi Varma Kulasekhara, sayfa kaydedilmedi): '46 yaşında, yani 1312 veya 1313'te, Vegavati kıyısında Kançipuram'da taç giydi'" },
 
-{ kimlik:"m-010393","toprak":false,  taraflar:["travankur"], t:"1503-01-01", b:"Portekizliler Kolam'da ticaret merkezi kurdu", tur:"ekonomi", onem:4, dunya:3, kapsam:"dis",
-  etiket:["ticaret","somurge","baharat","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
-  d:"[Travankur — Venâd] Karabiber ticaretinin merkezlerinden Kolam'da açılan Portekiz acentesi, Avrupa'nın Malabar sahiline ilk kalıcı yerleşmesidir. Venâd, komşu Koçin ve Kalikut arasındaki Portekiz rekabetinde denge siyaseti yürütmeyi tercih etti.",
-  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Kollam (Quilon) kasaba maddesi (sayfa kaydedilmedi): '1503'te Portekizliler fabrika ve kale kurdu; 150 yıl sonra Hollandalılar aldı'" },
 
 { kimlik:"m-012633","toprak":true,  taraflar:["travankur"], t:"1661-01-01", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["deniz","somurge","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",

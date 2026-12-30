@@ -3796,11 +3796,13 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## gezi-iberya2 (30 Aralık 2026, dal gezi-iberya2-3012)
 
-- [ ] B-IBERYA2-1: 339 maddenin haritasına bakılmadı: ispanya 1567-04'ten sonrası (121), portekiz 152, granada 42, navarra 24. Sebep: yayın denemesi için Chrome durduruldu. Veri taraması yapıldı.
-- [ ] B-IBERYA2-2: Yarımada Savaşı'nda on yerin (Málaga, Jaén, Almería, Salamanca, Valladolid, Bilbao, Santander, Toledo, Coimbra, Faro) işgal uçları okunmadı; harita İspanyol/Portekiz gösterir.
-- [ ] B-IBERYA2-3: Nokta eksik: Saint-Jean-Pied-de-Port (Aşağı Navarra), Olivenza, Alcácer do Sal, Silves, Elvas.
-- [ ] B-IBERYA2-4: m-952001..m-952092 ile metni değişen on bir eski madde çeviri bekliyor.
+- [ ] B-IBERYA2-1: 136 maddenin haritasına bakılmadı (portekiz, ispanya'da yayında olmayan 85, granada 8, navarra 24 ve küçük artıklar; döküm denetim/GEZI-IBERYA2-3012.md). Sebep: bakış Sonnet koluna geçti; yayında olmayan maddelerin karesi yeni yayından sonra çekilir. Veri taraması yapıldı.
+- [ ] B-IBERYA2-2: Yarımada Savaşı'nda iki yerin (Almería, Faro) işgal uçları okunmadı; harita İspanyol/Portekiz gösterir.
+- [ ] B-IBERYA2-3: Nokta eksik: Saint-Jean-Pied-de-Port (Aşağı Navarra). Venezuela 1810-1821 Peru Genel Valiliği rengiyle görünüyor, birinci ve ikinci cumhuriyet yok.
+- [ ] B-IBERYA2-4: m-952001..m-952130 ile metni değişen ya da taşınan eski maddeler (liste denetim/GEZI-IBERYA2-3012.md) çeviri bekliyor.
 - [ ] B-IBERYA2-5: Denenip açılamayan kaynaklar: pares.mcu.es, dialnet, enciclopedia-aragonesa.com, academica-e.unavarra.es, revistes.iec.cat (bağlantı yok), dbe.rah.es (boş sayfa), anpuh.org.br (403). Okunmadı, "yok" değildir.
+- [ ] B-IBERYA2-7: Motor listesi: Makao, Lifau, Malé boyanmıyor; Samudra Pasai, Cülfâr petekleri geniş; Afar ve Minas Gerais'te boş alan. Timor antlaşmasının onay günü (13 ya da 23 Ağustos 1860) hakem bekliyor.
+- [ ] B-IBERYA2-8: İnhambane'nin 1534, Porto Seguro'nun 27 Mayıs 1534 ve Recife'nin 1537 başlangıcının kaynağı okunmadı. Kolathunad (Kannûr, 1505 öncesi) için künye ve renk yok; harita boş gösterir.
 - [ ] B-IBERYA2-6: Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşudan sonra yeniden bakılacak.
 
 ## BIRLESIK9-3012 (30 Aralık 2026, birleştirme tur 9)
