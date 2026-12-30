@@ -2723,3 +2723,10 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 - Nikarya 1912: Turan (Belleten 1965) ve Özlü (ÇTTAD 2012, s. 21) 17 Kasım · Özcan (CTAD 20/40, 2024, s. 72-73) Ekim sonu. İki kaynakla 17 Kasım seçildi (bkz. Ç-IKARYA-1912, birlesik9). KAPALI.
 - Rus tahliyesi, son birlik: Hansard 8 Ağustos 1879 «14th of August» basar; oturumdan sonraya düştüğü için 4 Ağustos okundu. Tek kaynak, tashihli okuma; Ayrapetov (2025) son günü vermez, tanık sayılmadı. AÇIK.
 - Kafkasya'da dokuz yer: Ayastefanos (3 Mart 1878) · Berlin (13 Temmuz 1878). Emre kararı #12 ile Berlin seçildi. KAPALI.
+
+## Ç-NOTDUZELT-3112 — Not denetimi düzeltmelerinde çıkan çelişkiler (30 Aralık 2026)
+
+- Petrópolis Antlaşması (#694): Decreto 5.161 (10.3.1904) 17 Kasım 1903 · Moniz Bandeira (RBPI) 18 Kasım 1903. Seçilen 17 Kasım (resmî metin). KAPANDI.
+- Namur 1914 (#680): 21 Ağustos (OpenEdition Septentrion) bombardımanın başıdır; 23 Ağustos kentin düşüşüdür (Edmonds 1914 I s. 35-36; Belçika Genelkurmayı bl. IV). Seçilen 23 Ağustos. KAPANDI.
+- 's-Hertogenbosch 1944 (#676): Stacey s. 390 giriş 24 Ekim, MacDonald (Siegfried Line) taarruzdan iki gün sonra · belediye 27 Ekim (temizliğin sonu). Seçilen 24 Ekim. KAPANDI.
+- Brezno 1945 (#507): Rýzner 1955 ve Duţu 1998 31 Ocak · Vojenské rozhledy 1955/2'deki iki başka yazı 30 Ocak. 31 Ocak kaldı. Üçüncü bağımsız kaynak aranmadı. AÇIK.
