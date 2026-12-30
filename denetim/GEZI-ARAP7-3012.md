@@ -20,6 +20,8 @@ Dal `gezi-arap7-3012`, taban f17beb38d. Koşu 1228'e yetişmedi; 1228'den sonrak
 | Manama | Hürmüz 1331, Portekiz 27.07.1521 | Potts, Teixeira; Castanheda, Barros |
 | Muharrak | yeni nokta, 1783'ten | Lorimer I/1; koordinat GeoNames |
 
+Ordu yolu dışında, atanan mütesellim ve küçük birlikle yönetilen şehirler de `isg:` yazıldı (ölçüt fiilî idare; koordinatörün 30.12 kararı): Antalya 05.02-14.05.1833, Manisa 19.02-14.05.1833, Aydın 23.02-14.05.1833, İzmir 19.02-11.03.1833, Kayseri 01.02-25.05.1833. Isparta ve Burdur'un bitişi bulunamadı, haritaya yazılmadı. Çevre yerlere devredilmedi.
+
 Adana'nın 1832-1840 dilimi emsal gereği değişmedi. Malatya ve Diyarbekir'e işgal yazılmadı: metinlere göre ordu oraya gitmedi. Muhambal'ın bitişi Halep'e bağlandı (8 Aralık 1840); kimliği yazılmamış Kavalalı dilimlerine `kid` eklendi; Ramallah'a abi merkez beyanı girdi.
 
 ## İkizler
@@ -27,3 +29,5 @@ m-011007 silindi, kaynağı m-011032'ye taşındı (kırılmayı sayılan madde 
 
 ## Kendi örneklemim
 Tohum 3112, 12 kayıt, 12'si geçti. Kış, Gencer, Uzunçarşılı, Lorimer, Cromer, Castanheda, Barros, Ainsworth ve Levant I-III metinleri bu turda yeniden açıldı; Hansard yeniden açılmadı.
+
+İkinci tur (tohum 1833, 8 kayıt): Dinç, Uzunçarşılı ve Gencer metinleri açılarak bakıldı, 8 kaydın 8'i geçti; Aydın ve Kayseri kayıtlarında sayfa numarası düzeltildi (s. 652).

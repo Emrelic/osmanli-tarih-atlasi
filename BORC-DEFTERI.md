@@ -3473,7 +3473,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## BORÇ — gezi-arap7 (MAC, 30.12.2026, dal gezi-arap7-3012)
 - Mısır işgalinde şehrin kendi günü bulunamayan uçlar (beyanlı): Karaman girişi, Akşehir, Ilgın, Karahisar ve İshaklı girişi (evrak günü), Konya yolunun boşalması (üst sınır 27 Mayıs 1833), Kütahya'dan çıkış (Mayıs 1833), Birecik ve Urfa girişi (rapor günü 29 Haziran 1839) ile çekilişi (üst sınır 19 Kasım 1840).
-- Mısır ordusunun yolu dışında kalan, metinde Mısır yönetimi geçen yerler yazılmadı; karar ister: Antalya (Dinç, Belleten 80/289, 2016: Şubat-Mayıs 1833), Manisa-Aydın ve İzmir (Uzunçarşılı, Belleten 47/185, 1983; Gencer 2016: Şubat-Mayıs 1833), Isparta-Burdur, Kayseri. Buralarda ordu değil Mısır adına mütesellim ve küçük birlik vardı.
+- Isparta ve Burdur 1833: Gencer 2016 s. 650 ve 652 iki şehri Ocak 1833'ten sonra Mısır'ın denetiminde sayar, bitiş vermez; `isg:` yazılmadı, m-943831 toprak:false. Antalya, Manisa, Aydın, İzmir ve Kayseri `isg:` yazıldı; Manisa ve Kayseri'nin giriş günü beyanlı.
 - Urfa 1833: Kutluoğlu (Osmanlı Araştırmaları XVII, 1997, s. 284) İbrâhim Paşa'nın çekilirken Urfa'da birlik bıraktığını yazar; bitiş günü yok, yazılmadı.
 - Post-it #738 Zemâr: 1174-1281 zinciri kaynaklı (nottaki yanıtta), 1281-1923 zinciri için kaynak okunmadı; nokta bu yüzden eklenmedi.
 - Post-it #740: Semâve ile Selman arasındaki çölün 1914 Osmanlı sahipliği için nokta zinciri yok; ilk tam koşudan sonra bakılacak.
