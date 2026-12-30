@@ -457,3 +457,38 @@ The Abyssinian Campaigns, TIAS 1648, A/2188, FRUS 1950 V d910.
 gün komşudan; Bulo Burte: «Left from» günü) · YANLIŞ 0 · BEYANSIZ 0 · AÇILAMADI 0.
 Üç uç **VAR**: 15.9.1947 yürürlük (TIAS), 15.9.1952 yetki devri (A/2188 par.766-769), 1.4.1950 (FRUS d910). 15.9.1947 öncesi
 `s:` askerî idare kalmadı. **Hüküm: birleşebilir** (0).
+
+## gezi-orta-asya-3012 = 1cb964325
+
+Aralık: 25bb672087..1cb964325 (8 commit; ce9f91dee dalın atası değil, ortak taban alındı). Havuz **1017** (963 dilim, 48 madde, 6 diğer).
+Tohum 30122026, tabakalı 18: Jülyen 5 · abi merkez 6 · madde 4 · öteki dilim 3. Okunan: Schuyler I-II (archive.org), UNESCO HCCA V-VI
+(archive.org metin katmanı; unesdoc PDF vermedi), Sargent 2004 (files.ethz.ch), Tarikh-i-Rashidi (archive.org). TDV'ye istek yok.
+
+| # | Kayıt | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | m-015810 Türkistan 1864-06-24 | Schuyler I (yalnız Haziran) | BEYANLI (gün teyitsiz; 12+12 hesabı doğru) |
+| 2 | İstaravşan rusya 1866-10-14 | Schuyler I | VAR (= 2 Ekim Jülyen) |
+| 3 | devletler hokand t 1876-03-02 | Schuyler II | VAR (= 19 Şubat) |
+| 4 | m-945038 Kızılkum 1873-08-24 | Schuyler II; HCCA VI s.46, 125 | VAR (= 12 Ağustos) |
+| 5 | kart Hokand olay anahtarı 03-02 | Schuyler II | VAR |
+| 6 | Spin Boldak durrani 1747-1773 (abi Kandehar, zincir Nâdirâbâd) | HCCA V (merkez) | BEYANLI; bağ kaynaksız |
+| 7 | Stepnogorsk sovyet 1917-11..1918-06 (abi Kökçetav) | merkez dönemi kaynaksız | BEYANSIZ |
+| 8 | Vanç hokand 1839-1845 (abi Darvaz) | HCCA V s.232 (Vanç Darvaz şahında) | BEYANLI |
+| 9 | Gülran buhara 1507-1510 (abi Herat) | merkez: olay kaynağı (TDV, açılmadı) | BEYANLI; bağ kaynaksız |
+| 10 | Zâbol safevi 1510-1736 (abi Zerenc) | merkez dönemi kaynaksız | BEYANSIZ |
+| 11 | Navoiy cagatay 1281-1370 (abi Buhara) | merkez: TDV bölge cümlesi | BEYANLI; bağ kaynaksız |
+| 12 | m-945037 Darvaz-Karategin 1878 | HCCA V s.232 | BEYANSIZ: sayfada yalnız 1877-78 kışı Darvaz; «Karategin'i kattı» ve «son şah Buhara'ya götürüldü» yok |
+| 13 | m-945035 Narın 1867 | Bartol'd, Kirgizy (rusneb 403) | AÇILAMADI |
+| 14 | m-945019 Herat 1750 | HCCA V | VAR |
+| 15 | m-945039 Bayramali 1918-08-12 | Sargent s.11-12 | VAR |
+| 16 | Kökçetav kazak 1468-1500 | Rashidi (870/1465-66); HCCA V | BEYANLI |
+| 17 | Aralsk sovyet → 1918-04-30 | HCCA VI (30 Nisan 1918) | VAR (değişen uç) |
+| 18 | Hîve hive 1539-1593 | HCCA V | VAR (kayıtta kaynak alanı yok) |
+
+Sayılar: VAR 8 · YANLIŞ 0 · BEYANLI 6 · BEYANSIZ 3 · AÇILAMADI 1.
+(a) Jülyen: örneklemdeki çevrimlerin hesabı doğru; iki gün ic_not / gun alanında yazılı; eski günde kalan kırılma görülmedi.
+(b) Kalıp (betik, `ABİ MERKEZ:` yazılı 564 dilim): bağı gösteren kaynak atfı olmayan **475** (desenle sayım, yaklaşık) ·
+merkezin örtüşen dönemi **kaynak alansız 149** (7 ve 10 bu sınıfta) · merkez dönemi de devralma (**zincirleme**) **30** ·
+merkezde aynı sahipli dönem eşleşmeyen 88 (bir kısmı Nâdirâbâd gibi zincirin başka kayıttan alınması; ayrıca incelenmedi).
+**Hüküm: birleşemez** (YANLIŞ+BEYANSIZ 3 > 1). Gereken: m-945037'nin iki iddiası kaynaklansın ya da çıkarılsın; 149 dilimde
+merkez dönemi kaynaklansın ya da «merkez dönemi kaynaksız» beyan edilsin; 30 zincirleme devralma çözülsün; bağ cümlelerine kaynak.
