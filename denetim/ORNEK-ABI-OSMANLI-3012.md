@@ -72,3 +72,25 @@ söylüyor görünüyor; öyleyse 1388 sonu geç kalır. Yalnız arama özetinde
 Okundu (düz curl, 30.12.2026): Hrvatska enciklopedija «Bugarska», «Jugoslavija», «Balšići», «Skadar»; Treccani «Nicea» (iki madde), «Efeso», «Dobrugia», «Atene»;
 Kılıç 2013; Premović 2018; Malltezi (Studia Albanica); Ayensa 2016 (ilgili sayfalar).
 Okunamadı: Iranica «Chobanids» (403), Setton (sunucu yanıt vermedi). TDV yasak gereği denenmedi.
+
+## Kapanış kontrolü: 8268759fe8..fa76f69ba9 (30.12.2026)
+
+**HÜKÜM: GİRER.** Yukarıdaki BİRLEŞEMEZ kararının tek engeli kalktı.
+
+- **Craiova Ek B md.3** (lege5.ro neşri okundu): dört bölge; Romen çekilmesi 20, 24, 27, 30.09; Bulgar girişi 21, 25, 28.09 ve 01.10. m-943240 ve beyanlar aynısını yazıyor.
+  Dimitrov & Simeonova 2021 (okundu) ilk girilen yerler olarak Balçık ve Tutrakan'ı anar; aynı metin devri "üç aşama" sayar, antlaşma dört der (engel değil).
+- **34 dilim** merkezle aynı günde (1940-09-07); yerleşimlerde 1940-09-25 ucu kalmadı. Ülke geneli ve fiilî devir beyanı 34 köy + 6 merkez diliminin 40'ında da var.
+  Köylerin hangi bölgede kaldığının okunmadığı hem kayıtta hem borçta (B-ABI-OSMANLI-3012-5).
+- **Hisarcık**: 14 günlük Belgrad farkı kayda yazıldı. **Dömeke 1388**: borçta (B-ABI-OSMANLI-3012-6), çelişki defterinde (Ç-DOMEKE-3012, açık) ve iki dilimin beyanında. Miller 1908 burada yeniden açılmadı.
+- **8 yeni rastgele kayıt** (aynı tohum, yeni havuz, ilk örneklemdekiler dışarıda, ilk 8): BEYANLI 7, AÇILAMADI 1, YANLIŞ 0, BEYANSIZ 0.
+
+| Yer, dönem | Kaynak | Hüküm |
+|---|---|---|
+| Ziştovi 1946-09-15..1990-11-15 | Hrv. enc. «Bugarska»: 15.9.1946; 1990 sonunun olmadığı yazılı | BEYANLI |
+| Sinj 1945-11-29..1991-06-25 | Hrv. enc. «Jugoslavija»: iki gün de var | BEYANLI |
+| Csákóvár 1989-12-22..2000 | Hrv. enc. «Rumunjska»: 22.12.1989 | BEYANLI |
+| Krumovo 1913-08-10..1946-09-15 | Treccani «Bulgaria»: 1908, 1946 (yıl); 1913 başı sınır çapası, kaydın kendisinde açıklı | BEYANLI |
+| Mihaliç 1204-04-13..1261-07-25 | Treccani «Nicea»: 1204, Ağustos 1261; gün vermediği yazılı | BEYANLI |
+| Belgrad 1945-11-29..1992-04-27 | Hrv. enc. «Jugoslavija»: iki gün de var | BEYANLI |
+| Aydın MÖ 27..395 | Treccani «Efeso»: MÖ 129 Asia; eyalet eşlemesi beyanlı | BEYANLI |
+| Eçmiyadzin 1338-07-16..1357 | Iranica 403 | AÇILAMADI |
