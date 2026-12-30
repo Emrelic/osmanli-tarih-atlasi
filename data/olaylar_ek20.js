@@ -539,13 +539,13 @@ window.OLAYLAR_EK20 = [
   kaynak:"Atsuko Ohashi, \"The Genesis of Local Dutch East Indian Administration\", Forum of International Development Studies 50-1 (2019), pdf s.3: 1677 antlaşmasıyla Batı ve Orta Priangan VOC toprağı; Mataram'ın bağlı hanedanı Cirebon 1681'de VOC himayesine girdi; 1705 antlaşmasıyla bütün Priangan VOC'a" },
 
 // abi-osmanli3-3012 (30.12.2026): Argos 1463, Kastri 1479 ve 1537
-{ kimlik:"m-954001","toprak":true, bolge:3, t:"1463-01-01", gun:"1463 (en geç ilkbahar)", kesinlik:"yil", taraflar:["osmanli","venedik"],
+{ kimlik:"m-954001","toprak":true, bolge:3, t:"1463-01-01", gun:"1463 (ilk işgal Kasım 1462 dolayı, kalıcı kayıp güz 1463)", kesinlik:"yil", taraflar:["osmanli","venedik"],
   tur:"fetih", onem:3, dunya:2, kapsam:"dis",
   etiket:["konu-siyasi","konu-askeri"],
   yer:"Argos", yer_id:"Argos",
   b:"Osmanlılar Argos'u Venedik'ten aldı",
-  d:"Mora sancak beyi İsa Bey, bir Rum papazının yardımıyla Venedik'in elindeki Argos'u savaşmadan ele geçirdi. Venedik 28 Temmuz 1463'te savaş kararı aldı ve 12 Ağustos'ta gönderdiği birliklerle şehri geri aldı. Aynı yılın güzünde Osmanlı ordusu Korint kıstağındaki surları aşıp Argos'u yeniden aldı, kenti yıktı ve halkını İstanbul'a gönderdi. 1479 barışında Argos artık Venedik'in değildi.",
-  ic_not_d:"Yıl teyitli, gün yok: Malipiero sefer hazırlığını 28 Mayıs'ta başlatır, kayıp bundan öncedir. Miller olayı Kasım 1462'deki İnebahtı akınından sonra anar. Malipiero'nun sayfa kenarı 1462 yazar, savaş 1463'tedir (Romanin, TDV mehmed-ii). Geri alınma 12 Ağustos (Malipiero s. 14: birliklerin gönderildiği gün), yeniden kayıp güz 1463 (gün bulunamadı); bu birkaç ay haritada ayrı dilim değildir. Jülyen.",
+  d:"Kasım 1462 dolayında Mora sancak beyi İsa Bey, bir Rum papazının yardımıyla Venedik'in elindeki Argos'u savaşmadan ele geçirdi. Venedik 28 Temmuz 1463'te savaş kararı aldı ve 12 Ağustos'ta gönderdiği birliklerle şehri geri aldı. Aynı yılın güzünde Osmanlı ordusu Korint kıstağındaki surları aşıp Argos'u yeniden aldı, kenti yıktı ve halkını İstanbul'a gönderdi. 1479 barışında Argos artık Venedik'in değildi.",
+  ic_not_d:"Yıl teyitli, gün yok: Malipiero sefer hazırlığını 28 Mayıs'ta başlatır, kayıp bundan öncedir. Miller ilk işgali Kasım 1462'deki İnebahtı akınıyla aynı cümlede anlatır, Malipiero'nun sayfa kenarı da 1462'dir; Finlay 1463 yazar. Savaş ve kalıcı kayıp 1463'tedir (Romanin); t bu kalıcı kaybın yılıdır. Geri alınma 12 Ağustos (Malipiero s. 14: birliklerin gönderildiği gün), yeniden kayıp güz 1463 (gün bulunamadı); bu birkaç ay haritada ayrı dilim değildir. Jülyen.",
   kaynak:"G. Finlay, The History of Greece under Othoman and Venetian Domination (1856; archive.org, okundu) s. 73 · W. Miller, The Latins in the Levant (1908; archive.org, okundu) s. 465-467, 481 · S. Romanin, Storia documentata di Venezia IV (1855; archive.org, okundu) s. 314-316 · D. Malipiero, Annali veneti (Archivio Storico Italiano VII, 1843; archive.org, okundu) s. 12-17 (ABI3-OSMANLI3-3012)" },
 
 { kimlik:"m-954002","toprak":true, bolge:3, t:"1479-01-25", gun:"1479 (barış 25 Ocak; sınır komisyonu sonra)", kesinlik:"yil", taraflar:["osmanli","venedik"],

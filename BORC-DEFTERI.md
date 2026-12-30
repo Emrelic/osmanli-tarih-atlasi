@@ -3487,7 +3487,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - 352 dilimde bağ kaynağı bulunamadı (beyanlı). Tezler ve basılı tahrir neşirlerinin çoğu taranmadı.
 - Kaynağın başka merkez gösterdiği yerler, `m:` değişmedi: Versec ve Facset (Temeşvar), Világos (Lipova), Altınköprü (Erbil), Yeğegnadzor (Nahçıvan), Meğri (Kapan), Kırkağaç (Saruhan), Eleusis (Atina), Kladovo, Negotin, Milanovac, Majdanpek (Krajina/Negotin).
 - Mora, sahibi kaynakla çelişen dilimler (Miller 1908): Arkadia (Kyparissia) 1281-1460 büyük bölümünde Akhaia baronluğu, 14. yy sonunda Asan Zaccaria'nın (s. 343); Damala 1281-1349 De la Roche, sonra Zaccaria baronluğu. Atlas Bizans ve Mora Despotluğu yazıyor. Bitiş günleri aranmadı.
-- Argos: Osmanlı'nın 1463 güzünde geri alış günü bulunamadı. Ermiyoni: 1479 sınır komisyonunun ve Kastri'nin 1537'de düştüğü gün bulunamadı. Kranidi ve Hidra'nın 1479-1537 sahibi aranmalı.
+- Argos: Osmanlı'nın 1463 güzünde geri alış günü bulunamadı. Ermiyoni: 1479 sınır komisyonunun ve Kastri'nin 1537'de düştüğü gün bulunamadı. Kranidi ve Hidra'nın 1479-1537 sahibi aranmalı. Kastri'nin (Ermiyoni) 1460-1479 sahibi okunan metinlerde yok; komşu Thermisi Venedik'teydi (Miller s. 451).
 - Blagay 1281: Mostar daha kurulmamıştı; merkez Blagay'ın kendisi, sahip Hum (Zahumlu) olarak incelenmeli (Jireček 1911).
 - Lori 1578-08-24: Tiflis'in günü; Lori kalesi 1583-84'te yapıldı (Özçelik, FSMIAD 18, 2021, s. 161).
 - Thasos'un Gattilusio'ya geçişi: atlas 1429 · Miller 1921 s. 330: 1414 ile 1420 arasında ya da 1434'ten önce.
