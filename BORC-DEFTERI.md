@@ -3123,3 +3123,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] GEZI-AMERIKA-3012-5: Haiti işgalinin son günü kaynakta yalnız "1934 Ağustos ortası"; 15'i beyanlı yaklaşıklık.
 - [ ] GEZI-AMERIKA-3012-6: #684 Nashville/Norfolk/Pensacola/Little Rock Birlik işgali günü okunmadı; #685 öteki imparatorluk şehirleri; #694 Acre kuruluş günü kaynağı. parliament.uk (403), loc.gov (403), inafed.gob.mx (DNS) açılamadı.
 - [ ] GEZI-AMERIKA-3012-7: ceviri bekleyen ek kimlikler m-942008, m-942009.
+- [ ] GEZI-AMERIKA-3012-8: 8 devletin gezisi (yeni-fransa, gran-kolombiya, kolombiya, peru, bolivya, sili, paraguay, uruguay) baslamadi: Dogu Asya ajaninin cekim kuyrugu (12 devlet) surerken tek Chrome kurali. Kuyruk bitince scratchpad/amerika/cek.sh ile cekilir.

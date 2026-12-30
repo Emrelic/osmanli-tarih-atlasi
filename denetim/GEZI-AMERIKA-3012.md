@@ -60,3 +60,18 @@ Toplam görüntü: 246 (ortak maddeler iki devlette sayılır).
 - Çözüldü, koşu bekliyor: #684 #686 #688 #690 #691 #692 #693 (commit 80064a36b).
 - Açık: #685 (yalnız Meksiko ve Puebla), #687, #689, #694.
 - Yeni madde kimlikleri: m-942008, m-942009 (çeviri bekler).
+
+## Üçüncü tur
+
+### Kanada — bakıldı 22/22
+
+1867-07-01#1, 1867-07-01#2, 1870-05-12#1, 1870-07-15#1, 1870-07-15#2, 1870-07-15#3, 1871-07-20#1, 1871-07-20#2, 1873-07-01#1, 1880-09-01#1, 1880-09-01#2, 1882-01-01#1, 1885-05-12#1, 1885-11-07#1, 1896-08-16#1, 1898-06-13#1, 1903-10-20#1, 1905-09-01#1, 1914-08-04#1, 1917-04-09#1, 1982-04-17#1, 1999-04-01#1
+
+- Kamera: m-027957, m-027987, m-028140, m-031967 odak_yer düzeltildi (ekranda doğrulanmadı).
+- Arktik boyasız adalar ve üçgen çizim artığı: not (motor).
+- Nashville/Norfolk/Pensacola/Little Rock işgali ve Acre 1903 öncesi Bolivya eklendi (#694 çözüldü).
+
+### Sırada (Chrome sırası bekliyor)
+
+yeni-fransa, gran-kolombiya, kolombiya-cumhuriyeti, peru-cumhuriyeti, bolivya-cumhuriyeti, sili-cumhuriyeti, paraguay-cumhuriyeti, uruguay-cumhuriyeti.
+Ön ölçüm (görüntüsüz, sınanacak): Lima noktasında 1881-1883 Şili işgali (isg) görünmüyor; Asunción 1869-1876 işgali de denetlenmeli.
