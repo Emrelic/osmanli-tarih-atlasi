@@ -2775,3 +2775,7 @@ Visuotinė lietuvių enciklopedija «Andrusovo paliaubos»: 30 Ocak 1667 (Jülye
 ## Ç-KAYNAK-TEMIZLIK-3012-2 — Płock'un Alman idaresinden çıkışı, Ocak 1945 (30 Aralık 2026, kaynak-temizlik)
 
 Atlas: 17 Ocak 1945; bu Varşova'nın günüdür (m-018407), Płock'a beyanlı yaklaşıklıkla verilmişti · B. Jędrzejewski, «Ostatnie dni okupacji hitlerowskiej w Płocku», Notatki Płockie 15/1 (1970), s. 8-9: Sovyet birlikleri 21 Ocak 1945 sabahı girdi (tek tanık anlatısı). Karar (koordinatör): 17 Ocak kalır, beyan yazılır. İkinci akademik kaynak bulunursa yeniden açılır. AÇIK.
+
+## Ç-GEZI-OSMANLI10-3112-1 — Soçi’deki Rus kalesinin boşaltılması, 1854 (30 Aralık 2026)
+
+Очерки истории Большого Сочи, c. 1 (ed. V. E. Şçetnev, Soçi Devlet Turizm Üniversitesi, 2006; sochirvio.ru PDF, okundu 30.12.2026), PDF s. 114: Mart 1854 (Jülyen), Navaginsk adıyla · Сб. «История русской армии» (militera.lib.ru/h/sb_istoria_russkoy_armii/85.html, okundu 30.12.2026) ve ESBE «Черноморская береговая линия»: kıyı hattının tamamı Nisan 1854 sonunda. Seçilen: Mart 1854, ay düzeyi (yeri adıyla anan kaynak). AÇIK.

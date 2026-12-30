@@ -3976,3 +3976,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-KOMSU-3012-1: II. József'in reformlarını geri alması bir kartta 28 Ocak 1790, ötekinde 30 Ocak 1790. Gün okunmadı.
 - [ ] B-GEZI-KOMSU-3012-2: Guastalla'nın Parma'ya geçiş günü: atlas 18.10.1748 (Aachen antlaşmasının günü) yazıldı; fiilî devrin günü okunmadı.
 - [ ] B-GEZI-KOMSU-3012-3: Ülgün (Bar ile birlikte) 1571'de Temmuz mu Ağustos mu: kaynaklar ayrışıyor; ayrıntı denetim/GEZI-KOMSU-3012.md.
+
+## B-GEZI-OSMANLI10-3112 — 1859-1882 gezisinden açık kalanlar (dal gezi-osmanli10-3112, 30.12.2026)
+
+- [ ] B-GEZI-OSMANLI10-3112-1: Tacûra ve Obok 1577-1884 beyanlı boşluktur, ama B dolgu katmanı (arac/dolgu.py) bu deliği komşu rengiyle dolduruyor: 1882’de İtalyan rengi Tacûra’ya iniyor. Beyanlı boşluğun dolgudan muaf tutulması motor işidir; bu dalda dokunulmadı.
+- [ ] B-GEZI-OSMANLI10-3112-2: Obok 11 Mart 1862’de antlaşmayla Fransa’ya bırakıldı (Hertslet no. 181); kayıtta Fransa 1884’te başlıyor. Hukukî sahipliğin 1862’ye alınması karar bekliyor.
+- [ ] B-GEZI-OSMANLI10-3112-3: Adı numarayla biten 26 bölge noktası (hepsi data/yerlesimler_okyanusya.js: Büyük Kum Çölü 2-7, Büyük Victoria Çölü 2-7, Gibson Çölü 2-4, Simpson Çölü 2-3, Küçük Kum Çölü 2, Cape York Yarımadası 2, Murchison-Gascoyne iç kesimi 2, Yeni Gine Merkezî Yaylaları 2-5, Yeni Gine Batı 2, Aru-Tanimbar adaları 2) haritada yer adı gibi çıkıyor. Gizleyen kural js/app.js teknikNoktaMi yalnız «Beyan» ve «Kapsama» adlarını tanıyor.
+- [ ] B-GEZI-OSMANLI10-3112-4: Kamera konumu olmayan beş gezi maddesi: m-007087, m-007201, m-007202, m-011668, m-014311 (yer_kon, yer_id, odak_yer yok).
+- [ ] B-GEZI-OSMANLI10-3112-5: Soçi 1838 başlangıcı yıl düzeyinde kaldı; Aleksandriya kalesi 5 Mayıs 1838’de kuruldu (tek kaynak), ama ortak madde m-015254 Tuapse’yi de anlatıyor. Tuapse’ye Rus dönüşü için gün var: 23 Şubat 1864 Jülyen = 6 Mart 1864 (militera, tek kaynak); kayıt ay düzeyinde.
