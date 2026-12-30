@@ -1,7 +1,7 @@
 # Gezi: Memlûk ve İberya künyeleri, ikinci kol (MAC, 30.12.2026)
 
 Dal gezi-iberya2-3012, taban origin/birlesik-3012. Kareler canlı siteden (Koşu 1228) tam boy açıldı. Bu daldaki düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
-Görüntü çekimi yayın denemesi yüzünden İspanya'nın 83. satırında durduruldu. Kalan maddelerin haritasına BAKILMADI; yalnız günü, yeri ve o gündeki sahibi betikle listelenip okundu ("veri taraması").
+Çekim öğleden sonra yeniden açıldı ve kaldığı yerden sürdü. "Haritası yok" sütunu, sitede henüz olmayan (bu dalda eklenen ya da tarihi değişen) maddelerdir; yalnız verisi okundu.
 
 ## Bakılan (tam boy açılan kare / künyenin 2000'e kadarki maddesi)
 
@@ -10,9 +10,9 @@ Görüntü çekimi yayın denemesi yüzünden İspanya'nın 83. satırında durd
 | memluk | 194/195 | 1 | 0 |
 | kastilya | 60/63 | 3 | 0 |
 | aragon | 43/45 | 2 | 0 |
-| ispanya | 77/204 | 6 | 121 |
+| ispanya | 185/270 | 85 | 0 |
 | portekiz | 0/152 | 0 | 152 |
-| granada | 0/42 | 0 | 42 |
+| granada | 38/46 | 8 | 0 |
 | navarra | 0/24 | 0 | 24 |
 
 Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 1567-04'ten sonrası, portekiz, granada, navarra'nın tamamı.
@@ -36,8 +36,8 @@ Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 
 ## Açık kalanlar
 
 - Bakılmayan 339 madde (yukarıda).
-- Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12, 1328, 1369; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641 ve 1648.
-- Yazılmadı: Yarımada Savaşı'nda Almería, Salamanca, Toledo, Coimbra, Faro (işgalin iki ucu birden okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
+- Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12 ve 1328; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641 ve 1648.
+- Yazılmadı: Yarımada Savaşı'nda Almería, Toledo, Coimbra, Faro (işgalin iki ucu birden okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
 - Nokta eksik: Aşağı Navarra (Saint-Jean-Pied-de-Port). Güney Peru kıyısı 1532'den sonra boyasız.
 - Bilerek bırakılan yakın maddeler: m-010304/m-010305 (Paria 1498, gezgin katmanı), m-012567/m-940641 (Jamaika 1655, ek okuma bağı), m-011691/m-011692 (Alcántara 1580, iki ayrı olay), m-012404/406/407 (1640), m-011107/m-011108 (Venlo 7 ve 12 Eylül 1543: biri barış, biri eyaletlerle yapılan anlaşma).
 - Ternate: madde 1606-01-01, yerleşimin kırılması 1606-04-01; günün kaynağı okunmadı.
@@ -98,10 +98,11 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 
 - Cebelitarık zinciri: Kastilya 1309-09-12, Merînî 1333-06-21, Gırnata 1374, Merînî 1411, Gırnata 1414, Kastilya 1462-08-20 (López Fernández 2009, Ortega Espinosa 2023, Lane ve ötekiler 2016, García Fernández 2009; dördü okundu). 1374, 1411 ve 1414 yıl hassasiyetinde.
 - Yeni noktalar: Silves, Alcácer do Sal, Elvas, Olivenza. Kırılmaları 1158, 1189, 1191, 1217, 1230, 1249, 1657, 1668 ve 1801 maddeleriyle anlatılıyor.
-- Yarımada işgali: Santander, Málaga, Antequera, Jaén, Bilbao ve Valladolid (Oman I-VI ve Napier V okundu). Málaga ve Jaén'in boşaltılma günü ile Bilbao'nun 1813 ucu kaynakta gün olarak yok, yaklaşıklık beyan edildi.
+- Yarımada işgali: Santander, Málaga, Antequera, Jaén, Bilbao, Valladolid ve Salamanca (Oman I-VI ve Napier V okundu). Málaga ve Jaén'in boşaltılma günü ile Bilbao'nun 1813 ucu kaynakta gün olarak yok, yaklaşıklık beyan edildi.
 - Haiti'de Jaragua, Cap-Français ile aynı künyeye (saint-domingue) alındı; aynı sömürge iki renkti.
 - Sınır dosyasına taşınan eski maddeler: m-007980, m-008207, m-009838, m-038421, m-038438, m-038445, m-038466, m-007125, m-012704, m-005652, m-038874, m-013228, m-038831.
-- Yeni maddeler m-952093..m-952113. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
+- Cezîretülhadrâ'da Kastilya dönemi 26 Mart 1344 - Temmuz 1369 sonu; m-008349 ve m-008653 bu günlere taşındı (harita 1 Ocak 1344'te şehri hâlâ Merînî gösteriyordu).
+- Yeni maddeler m-952093..m-952119. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
 - Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
 
 ## Kendi örneklemim
