@@ -42,11 +42,11 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `oruc-reis`: \"Don Diego kumandasında 140 parça gemiden oluşan bir donanma 15.000 kişilik kuvvetle Cezayir’e gönderildi (922/1516)\"",
   gun:"922/1516 (TDV gün vermez)" },
 
-{ kimlik:"m-010635","toprak":true,  t:"1517-01-01", b:"Tenes'in zaptı", tur:"fetih", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-010635","toprak":true,  t:"1517-06-01", b:"Tenes'in zaptı", tur:"fetih", onem:3, dunya:1, kapsam:"ic",
   etiket:["askeri","konu-askeri"], yer_id:"Tenes", taraflar:["cezayir-ocagi"],
   d:"İspanyollarla iş birliği yapan yerli kabileler cezalandırıldıktan sonra Cezayir'in batısındaki Tenes, Hızır Reis'in de katıldığı harekâtla alındı. Böylece Cezayir ile Tilimsân arasındaki kıyı şeridi Barbarosların eline geçti.",
-  kaynak:"TDV `oruc-reis`: \"Hızır Reis’in katılımıyla Cezayir yakınlarındaki Tenes zaptedildi (1517)\"",
-  gun:"1517 (TDV gün vermez)" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale III (1891; OKUNDU), s. 18: Oruç Reis Haziran-Temmuz 1517'de Metîce'yi geçip Tenes'e girdi, Hızır Reis'in gemileri Dellîs'i aldı, ova ve ilk dağlar boyun eğip vergi verdi · H.-D. de Grammont, Histoire d'Alger sous la domination turque (1887; OKUNDU), s. 24: önce Medea ve Milyâne'yi aldı, savaş Blida yakınında Oued Djer'de oldu. Ay düzeyi (BEYANLI) · gezi-arap7 30.12.2026 · önceki: TDV `oruc-reis`: \"Hızır Reis’in katılımıyla Cezayir yakınlarındaki Tenes zaptedildi (1517)\"",
+  gun:"Haziran-Temmuz 1517","kesinlik":"ay"},
 
 { kimlik:"m-010675","toprak":false,  t:"1518-01-01", b:"Oruç Reis Tilimsân'dan çıkışta şehid düştü", tur:"olum", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri","konu-hanedan"], yer_id:"Tilimsan", taraflar:["cezayir-ocagi"],

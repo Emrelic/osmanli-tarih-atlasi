@@ -187,7 +187,7 @@ window.OLAYLAR_P0049 = [
 // yerleşim kırılmasını (d:/v:) kronolojiye bağlar (Değişmez 2) ve kaynağı
 // TDV'dir; kaynak dışı ayrıntı yazılmadı.
 // =====================================================================
-{ taraflar: ["osmanli"], kimlik:"m-011032","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1538-11-27", k:"vassal", etiket:["toprak-kazanc"],
+{ taraflar: ["osmanli","kesiri-sultanligi"], kimlik:"m-011032","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1538-11-27", k:"vassal", etiket:["toprak-kazanc"],
   b:"Hadramut ve Şihr hâkimi Osmanlı hâkimiyetini tanıdı — Hadım Süleyman Paşa'nın Hint seferi dönüşü",
   gun:"27 Kasım 1538",
   ic_not_gun:"TDV suleyman-pasa-hadim: '27 Kasım 1538'de Şihr Limanı'na uğradı' — itaatin kendi günü yok, gün Şihr'e uğramanındır (en erken sınır). Yerleşim: Seyûn v:'Kesîrî reisleri (tâbi)' 1538-11-27 (eski 1538-01-01 seferin çıkışından önceydi). KUTU-A-1014 (0088/H-0048).",

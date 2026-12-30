@@ -2031,6 +2031,9 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Zeyla'nın İngiliz idaresine geçişi: atlas 1 Ocak 1884 (dayanağı ilgisizdi) · Cromer II s. 53-54: 24 Ağustos 1884. KAPALI.
 - Mısır'ın Lahsa'dan çekilişi: m-015342 1 Ekim 1841 (kaynaksız gün) · Lorimer I/1 s. 1103-1105 Mayıs 1840. KAPALI.
 - Hürmüz'ün Bahreyn'i alışı: Iranica (hormuz ii) yaklaşık 1320 · Teixeira, Kings of Harmuz (1902) s. 173: 1319'dan on yıl sonra, 1329 dolayı · Potts, A Companion to the Achaemenid Persian Empire I (2021), Persian Gulf bölümü: 1331/2. İki kaynak 1320'ye karşı birleşiyor; seçilen 1331 (yalnız yıl). KAPALI.
+- Cezayir şehrinin Zeyyânî elinden çıkışı: Mercier II s. 400 giriş Ocak, ölüm Aralık 1438 · Tenesî (Bargès çev. 1852, s. 131-132) 19 Receb ve 2 Şevval 842, yani 5 Ocak ve 18 Mart 1439. Mercier Tenesî'ye dayanır; birincil kaynağın hicrî günü seçildi. KAPALI.
+- İbrâhim Paşa'nın Kütahya'dan ayrılışı: Gencer (2016) s. 655 Mayıs 1833 başı · Uzunçarşılı (1983) mayıs ortası, 14 Mayıs'ta Aydın mütesellimi hâlâ Kütahya'ya çağrılıyor. Seçilen mayıs ortası (ay düzeyi). KAPALI.
+- İzmir, 19 Şubat-11 Mart 1833: Uzunçarşılı ve Auriant Mısır idaresi sayar · Tahir Bey'in kendi yazısı şehirden çıkmadığını söyler. Haritaya işgal yazılmadı, iki madde toprak:false. KAPALI.
 - Mehdî devletinin sonu: künye 2 Eylül 1898 (Omdurman) · Gleichen (1905): Halîfe 24 Kasım 1899'da Kordofan'da öldürüldü, Ubeyyid 17 Aralık 1899'da işgal edildi. Künye ve Kordofan noktaları 24 Kasım 1899'a uzatıldı. KAPALI.
 - Ya'rubî imametinin kuruluşu: m-012187 1620 (kaynaksız) · TDV uman ve Miles I 1624 · Lorimer I/1 s. 400 1625. Seçilen 1624. KAPALI.
 - Cebrî hânedanının sonu: künye 1 Ocak 1524 · TDV cebriler 931 H. (29 Ekim 1524'te başlar). Hicrî yıl kuralıyla 29 Ekim 1524. KAPALI.

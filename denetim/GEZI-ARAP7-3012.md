@@ -31,3 +31,25 @@ m-011007 silindi, kaynağı m-011032'ye taşındı (kırılmayı sayılan madde 
 Tohum 3112, 12 kayıt, 12'si geçti. Kış, Gencer, Uzunçarşılı, Lorimer, Cromer, Castanheda, Barros, Ainsworth ve Levant I-III metinleri bu turda yeniden açıldı; Hansard yeniden açılmadı.
 
 İkinci tur (tohum 1833, 8 kayıt): Dinç, Uzunçarşılı ve Gencer metinleri açılarak bakıldı, 8 kaydın 8'i geçti; Aydın ve Kayseri kayıtlarında sayfa numarası düzeltildi (s. 652).
+
+## Kapanış düzeltmeleri (ORNEK-ARAP7-3012 sonrası)
+
+- m-011032 `taraflar`a kesiri-sultanligi girdi. Sânî emirliği 1871 ve 1893 maddelerine (m-015994, m-016456 ve künyedeki m-027966, m-028400) `taraflar` ile bağlandı.
+- İzmir 1833 maddelerine Uzunçarşılı'nın karşı tanıklığı, Kütahya çıkışına iki kaynağın farkı, Manisa girişine 19 Şubat öncesi olasılığı yazıldı.
+- Berbera ikizi: m-943821 silindi, eski m-016304 kaldı ve sayılan dosyaya (kronoloji_sinir_ortadogu.js) taşındı.
+- Bahreyn 1521: `portekiz` kaldı. Şehir Hürmüz şahı adına alındı, ama haritada Hürmüz Adası, Kişm ve Bender Abbas da 1515'ten sonra Portekiz görünür; beyan yazıldı.
+- Cezayir kıyısı:
+
+| Yer | Zeyyânî bitişi | Sonra |
+|---|---|---|
+| Cezayir | 18.03.1439 (Tenesî, 2 Şevval 842) | beyanlı boşluk (Seâlibe) · 1516 Oruç Reis |
+| Blida | 18.03.1439 (Cezayir'den) | beyanlı boşluk · Haziran 1517 Oruç Reis |
+| Dellîs | 18.03.1439 (Cezayir'den) | beyanlı boşluk · Haziran 1517 Hızır Reis |
+| Şerşel | 1516 (yalnız yıl) | Oruç Reis; Seâlibe'ye bağlayan kaynak yok, abi merkez Miliana |
+| Miliana, Medea, Tenes | Haziran 1517 (ay) | Oruç Reis |
+
+1516-1519 dilimleri `cezayir-ocagi` künyesiyle, 1 Eylül 1519'daki Osmanlı zincirine bitişik. Yeni maddeler: m-943833 (1439), m-943834 (1510, toprak:false), m-943835 (1516), m-943836 (1517); m-010635 Haziran 1517'ye alındı.
+
+## MOTOR LİSTESİ (künye ya da renk yok)
+
+Seâlibe (Thaâliba) şeyhliği: Cezayir ve Metîce, 1439-1516; son şeyh Sâlim et-Tûmî (Mercier II s. 388-389 ve 425-426, Grammont s. 21-23).
