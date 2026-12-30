@@ -79,7 +79,11 @@ window.YERLESIMLER_EK28 = [
   // kaynak: dergipark "Cebel-i Bereket Sancağının İdari Yapısı"
   // ⚠️ İşgal/tahliye için Yumurtalık'a ÖZEL tarih bulunamadı — bölgesel
   // Çukurova çerçevesi (Mersin/Payas ile aynı) kullanıldı, bkz. yukarı not.
-  s:[{f:"1281-01-01",t:"1516-08-24",d:"memluk"},{f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Türkiye Büyük Millet Meclisi'nin açılışı» (1920-04-23, taraf kolu) kaynağı — TDV İslâm Ansiklopedisi: turkiye-buyuk-millet-meclisi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
+  s:[
+     {f:"1281-01-01",t:"1337-05-11",d:"kilikya-ermeni",kesinlik:"ay",kaynak:"F. Akkuş Yiğit, «Ramazanoğulları Beyliği’nin Kuruluşu», Akademik Bakış 7/13 (2013), s.212: 26 Nisan 1337’de Halep’te toplanan Memlük ordusu Ayas’ı sekiz günlük kuşatmayla aldı",ic_not:"Makale günü “11 Mayıs 1338” basmış; seferin öteki günü ve m-008261 1337 verir, yıl dizgi yanlışı sayıldı (ay düzeyi) · GEZI-BEYLIK-3012"},
+     {f:"1337-05-11",t:"1516-08-24",d:"memluk"},
+     {f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Türkiye Büyük Millet Meclisi'nin açılışı» (1920-04-23, taraf kolu) kaynağı — TDV İslâm Ansiklopedisi: turkiye-buyuk-millet-meclisi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
+     {f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
   d:[{f:"1516-08-24",t:"1920-04-23"}], v:[] },
 
 // ───────── ⑥ DOĞU SINIRI · Gürcistan hattının BATI (Karadeniz kıyısı) ucu ─────────
