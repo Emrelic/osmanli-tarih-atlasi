@@ -109,5 +109,9 @@ window.KRONOLOJI_SINIR_AFRIKA = [
 { kimlik:"m-945108","toprak":true, taraflar:["habesistan","italya"], t:"1936-04-15", b:"İtalyan kuvvetleri Dese'yi işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Dese",
   etiket:["askeri","konu-askeri"],
   d:"Eritre kolordusu 15 Nisan 1936'da Dese'yi aldı; Addis Ababa üzerine son yürüyüş buradan başladı.",
-  kaynak:"Treccani, Enciclopedia Italiana, «Italo-etiopica, guerra» (treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/)" }
+  kaynak:"Treccani, Enciclopedia Italiana, «Italo-etiopica, guerra» (treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/)" },
+{ kimlik:"m-010889","toprak":true,  odak_yer:["Ankober","Addis"], taraflar:["adal"], t:"1531-01-01", b:"Davâro ve Şüve eyaletlerinin fethi", tur:"toprak", onem:5, dunya:2, kapsam:"dis", yer_id:"",
+  etiket:["askeri","toprak","konu-askeri","konu-idari"],
+  d:"Ahmed el-Mücâhid 1531'de Davâro ve Şüve (Shoa) eyaletlerini aldı. Bu iki eyalet Habeş krallığının güney kanadını oluşturuyordu; kaybı, kralın başkentini savunmasız bıraktı.",
+  kaynak:"TDV `ahmed-el-mucahid`: \"1531'de Davâro ve Şüve (Shoa) eyaletlerini\"", odak_kimlik:["adal"], kapsam_genis:true }
 ];
