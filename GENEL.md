@@ -1,3 +1,14 @@
+## 30.12.2026 17:15 - gece paketi hazir (MACAIR 27 ARALIK-B)
+
+- **Duzen (Emre 30.12):** Sonnet gezer, Opus arastirip duzeltir, Fable denetler. Kosu ve main kapisi Persembe 00:00'a dek beklemede.
+- **GECE YAYIN ADAYI: birlesik9-3012 639175233 (origin'de).** denetle 0, denetle_yayin 0, tarayici 0 hata, ceviri borcu 0; Fable: yayini durduracak bulgu yok (yerel 2e696cfd1). Iniste: once petek_govde coz-c, sonra devirler; paketle "yenile" kosulur, "topla" KOSULMAZ; kronoloji_sira, paket ve damga demette uretilir. birlesik-3012 76507609a eskidir, yayinlanmaz.
+- **Asama 5 (birlesik10-3112, yerel, birlesiyor):** osmanli4 8cf0666fc, deniz-osmanli3 43336c5d7, osmanli5 4b6ac32d6, beylik a76b23a1b, abi-osmanli3, iberya2 fe6123281, balkan 9033fb1188, not679 8a3dd1c92. Hepsi Fable'dan gecti. Ceviri ve prova yok.
+- **Denetimde / duzeltiliyor:** osmanli6 aa7af2d0d, gun-beyan-3112 8f4071162, mohac 65644e234 (son iki sart), postit-kasa3 7914daa82c (KASA), not-duzelt-3112.
+- **Motor girdisi:** motor-pencere-3012 Opus oturumunda; sira: birlesik9, mohac + osmanli5, Worms/Kolathunad/Kubadogullari, en son paris1947-3112. Itme izni ve kosu onayi Emre'de.
+- **Notlar:** 45 not denetlendi: 32 DOGRU, 8 YANLIS (duzeltiliyor), 5 KAYNAK ACILAMADI. Hukumler notlara henuz yazilmadi (not.py denetci-hukum yayinla gelir). Ayrinti DENETIM-KUYRUK.md.
+- **Gezi:** Osmanli 1850-1913 Mac (cekim suruyor), 1914-1923 KASA, Venedik/Habsburg EMRELIC. HAVVA 19:00 sonrasi.
+- **Emre'de:** denetim raporu dallarini itme izni; motor dali itme izni; gece kosu onayi.
+
 ## 30.12.2026 14:50 - asama 2 provada, asama 3 birlesiyor (MACAIR 27 ARALIK-B)
 
 - **Asama 2** (birlesik7-3012, yerel): alti uc birlesti, ceviri bitti; denetle ve denetle_yayin suruyor. Temizse birlesik-3012 ff.
