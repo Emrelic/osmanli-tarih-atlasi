@@ -5682,7 +5682,7 @@ window.DEVLETLER = [
     { kimlik:"m-025255", odak_yer:["Delhi"], t:"1556-01-01", tur:"hukumdar", b:"Ekber tahta çıktı, imparatorluğu Hindistan'ın büyük bölümüne yaydı" },
     { kimlik:"m-025763", odak_yer:["Delhi"], t:"1658-01-01", tur:"hukumdar", b:"Evrengzîb tahta çıktı, imparatorluk en geniş sınırlarına ulaştı", kaynak:"TDV çelişkisi (15 Kasım 2026, okundu): «Bâbürlüler» maddesi «Muhyiddin I. Âlemgîr unvanıyla 21 Temmuz 1658’de Agra’da tahta çıktı»; «Evrengzîb» maddesi «Delhi’de tahtı ele geçiren (31 Temmuz 1658)», ikinci cülus kutlaması 5 Haziran 1659. Aynı yıl (1658) iki TDV maddesinde teyitli; gün iki TDV maddesinde çelişir ve üçüncü akademik kaynak okunmadığı için gün SEÇİLMEDİ, yıl hassasiyeti kaldı [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Aurangzeb», https://www.enciklopedija.hr/clanak/aurangzeb — 1658'de tahtı aldı [yıl teyitli]" },
     { kimlik:"m-026172", odak_yer:["Delhi"], t:"1739-01-01", tur:"savas", b:"İran'dan Nadir Şah Delhi'yi yağmaladı, imparatorluk fiilen zayıfladı" },
-    { kimlik:"m-026751", odak_yer:["Delhi"], t:"1803-01-01", tur:"toprak-kayip", b:"İngiliz Doğu Hindistan Şirketi Delhi'yi ele geçirdi, imparator adı bir sembole indirgendi" },
+    { kimlik:"m-026751", odak_yer:["Delhi"], t:"1803-09-11", tur:"toprak-kayip", b:"İngiliz Doğu Hindistan Şirketi Delhi'yi ele geçirdi, imparator adı bir sembole indirgendi" },
     { kimlik:"m-027669", odak_yer:["Delhi"], t:"1857-09-21", tur:"son", b:"1857 Büyük Ayaklanması bastırılırken son imparator II. Bahadır Şah İngilizlere teslim oldu; Delhi'de Bâbürlü hükümdarlığı sona erdi", ic_not:"celiski-hakem3-1210 aday 1: 21 Eylül 1857 teslim günüdür; yargılama ve sürgün sonradır (TDV'nin 1858'i bunu tarihler), metin buna göre daraltıldı. Bu güncellemeyi yazan oturum kaynakları yeniden açmadı.", kaynak:"TDV, «Bahadır Şah II» maddesi (islamansiklopedisi.org.tr/bahadir-sah-ii), okundu 15 Kasım 2026: «20 Eylül’de Hümâyun’un türbesine sığınan II. Bahadır Şah» (alıntı doğrulandı); teslim günü 21 Eylül TDV okumasında yalnız özette var, cümle birebir doğrulanmadı · T. R. E. Holmes, A History of the Indian Mutiny (1898 baskısı), s.384-385, https://archive.org/details/historyofindian00holm (hakem ajanı okudu, celiski-hakem3-1210): kenar notu «Sept. 21.» · «the last king of the house of Timour gave up his arms to an English subaltern» — 21 Eylül bununla ikinci kaynaktan teyitli; Aralık 1858’de yargılanıp Rangun’a sürüldü; 6 Kasım 1862’de öldü (13 Cemâziyelevvel 1279)" }
   ]
 },
@@ -5691,7 +5691,7 @@ window.DEVLETLER = [
   ozet:"Delhi Sultanlığı'na isyanla Dekken'de kurulan, güney Hindistan'ın ilk büyük İslâm devleti olan sultanlık; iç çekişmelerle beşe bölündü (Bicapur, Ahmednagar, Golkonda, Berar, Bidar — her biri ayrı kayıt açılmadı, burada özetlendi). (kaynak: TDV, madde: behmeniler)",
   kaynak:"behmeniler",
   kronoloji:[
-    { kimlik:"m-023925", odak_yer:["Delhi"], t:"1347-01-01", tur:"kurulus", b:"Alâeddin Hasan Behmen Şah, Delhi'ye isyan edip Dekken'de sultanlığını kurdu" },
+    { kimlik:"m-023925", odak_yer:["Gülberge (Gulbarga)"], t:"1347-08-03", tur:"kurulus", b:"Alâeddin Hasan Behmen Şah, Delhi'ye isyan edip Dekken'de sultanlığını kurdu", kaynak:"W. Haig (ed.), The Cambridge History of India, vol. III, Cambridge 1928, Bahmanî bölümü: 3 Ağustos 1347 (yerleşim zincirleriyle aynı gün)" },
     { kimlik:"m-024434", odak_yer:["Bîdar"], t:"1425-01-01", tur:"hukumdar", b:"Başkent Gulbarga'dan Bidar'a taşındı" },
     { kimlik:"m-024760", odak_yer:["Bîdar"], t:"1481-01-01", tur:"hukumdar", b:"Vezir Mahmud Gâvân idam edildi, merkezi otorite çözülmeye başladı" },
     { kimlik:"m-025076", odak_yer:["Ahmednagar","Golkonda"], t:"1527-01-01", tur:"bolunme", b:"Sultanlık Bicapur, Ahmednagar, Golkonda, Berar ve Bidar olmak üzere beş devlete bölündü" }
@@ -7404,6 +7404,7 @@ window.DEVLETLER = [
   ozet:"Behmenî'nin dağılmasıyla Yûsuf Âdil Han'ın Bîcâpûr'da kurduğu, Dekken'in en uzun ömürlü sultanlığı; Evrengzîb'in bir yılı aşan kuşatmasıyla düştü (kaynak: TDV, madde: adilsahiler).",
   kaynak:"bicapur",
   kronoloji:[
+    { kimlik:"m-944102", odak_yer:["Bangalor"], t:"1644-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"Âdilşâhîler Bangalore bölgesini aldı ve Şahji'ye caygir olarak verdi", kaynak:"Imperial Gazetteer of India, 1908, c. VI, Bangalore District (archive.org imperialgazettee06greauoft)" },
     { kimlik:"m-024801", odak_yer:["Bîcâpur"], t:"1489-01-01", tur:"kurulus", b:"Yûsuf Âdil Han hutbeyi kendi adına okutup Bîcâpûr'da bağımsızlığını ilân etti" },
     { kimlik:"m-025292", odak_yer:["Vijayanagara"], t:"1565-01-05", tur:"savas", b:"Talikota'da öteki Dekken sultanlıklarıyla ittifak kurup Vijayanagara'yı yendi", kaynak:"TDV «Hüseyin Nizamşah» (islamansiklopedisi.org.tr/huseyin-nizamsah): «kalabalık Hindu kuvvetleri bozguna uğradı (5 Ocak 1565)»; Cambridge History of India III (Haig, ch. XVII) s.449: «January 5, 1565»; çelişki: Sewell 23 Ocak (UMIT TOP100-1103 73-vijayanagara.md, KASA 4 Kasım 2026)" },
     { kimlik:"m-025373", odak_yer:["Bîcâpur"], t:"1579-01-01", tur:"hukumdar", b:"II. İbrâhim'in tahta çıkışıyla sultanlığın kültür bakımından en parlak dönemi başladı" },
