@@ -990,6 +990,7 @@ function _dSur(it) {
   var r = it.next();
   while (!r.done) {
     if (!r.value) { r = it.next(); continue; }
+    if (r.value.bekle) { r = it.next("gec"); continue; }   // eşzamanlı yolda beklenmez
     var v, hata = null;
     try { v = r.value.hepsi ? r.value.hepsi.map(_dSur) : _dIstekYap(r.value); } catch (e) { hata = e || new Error("?"); }
     r = hata ? it.throw(hata) : it.next(v);
@@ -1545,7 +1546,8 @@ function _dYaslaSur(is) {
       bitti = true;
     } else if (r.value) {
       is.hazir.pop();
-      if (r.value.hepsi) _dKollaraBol(is, kol, r.value.hepsi); else _dIsciIste(is, kol, r.value);
+      if (r.value.hepsi) _dKollaraBol(is, kol, r.value.hepsi);
+      else if (r.value.bekle) _dKolBeklet(is, kol, r.value.bekle); else _dIsciIste(is, kol, r.value);
     }
   }
   var d = performance.now() - t0;
@@ -1556,6 +1558,9 @@ function _dYaslaSur(is) {
     clearTimeout(_dIsciBosZaman);
     _dIsciBosZaman = setTimeout(_dIsciBosalt, 20000);
   } else if (is.hazir.length) _dYaslaKur(is);
+}
+function _dKolBeklet(is, kol, ms) {
+  setTimeout(function () { is.hazir.push(kol); _dYaslaKur(is); }, ms);
 }
 function _dKollaraBol(is, ust, isler) {
   var kalan = isler.length, v = [], h = null;
@@ -1587,7 +1592,7 @@ function _dIsciIste(is, kol, istek) {
 // İşçinin kodu bu dosyadaki işlevlerin KENDİ metnidir (ikinci kopya yok),
 // kütüphane index.html'in yüklediği aynı adresten gelir. İşçi kurulamazsa
 // renkler ham kalır: ana iş parçacığında kesmek donmayı geri getirirdi.
-var _D_ISCI_SINIR_MS = 10000, _D_SONDA_MS = 1000;
+var _D_ISCI_SINIR_MS = 10000, _D_SONDA_MS = 1000, _D_CAKISMA_BEKLE_MS = 20000;
 var _D_ISCI_SAYISI = Math.max(1, Math.min(navigator.deviceMemory <= 4 ? 3 : 6, (navigator.hardwareConcurrency || 4) - 2));
 var _dIsciler = [], _dIsciSira = [], _dIsciNo = 0, _dIsciBosZaman = 0;   // işçi: {w, kosan}
 function _dIsciBosalt() {                      // boşta kalan işçiler belleği tutmasın (biri kalır)
@@ -1919,6 +1924,11 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
     yaslanan[x.kayit.id] = 1;
     yamalar = yamalar.concat(ys);
   }
+  // Çakışma işçisi hâlâ bu günün gövdelerini düzeltiyorsa beklenir: bitince gövdeler yazılır ve
+  // yaslama yeniden planlanır; yukarıdaki şerit ve yamaların gövdesi değişmeyenleri önbellekten
+  // gelir, ama aşağısı baştan hesaplanırdı (ölçüldü 2000: bütün iş iki kez yapılıyordu).
+  for (var bk = performance.now(); typeof cakismaSurer === "function" && cakismaSurer() &&
+       performance.now() - bk < _D_CAKISMA_BEKLE_MS;) if ((yield { bekle: 100 }) === "gec") break;
   // 2) aynı kaynaktan iki hat aynı parçayı iki komşuya vermesin (üçlü nokta
   //    yakını): kaynak başına sıralı — önce alınan, sonrakinden düşülür.
   var alinan = {}, kazanilan = {}, kabul = [];
