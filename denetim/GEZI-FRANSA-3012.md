@@ -25,3 +25,9 @@ Bakılan: `fransa` 91 madde tek tek tam boy (koşu 1228 görüntüsü). Veri dü
 - Odak eklendi/düzeltildi: m-039191 (Marne), m-039215 (Meysalun), m-039216 (San Remo) küreye uçuyordu; m-017105 ve m-017478 (Kamerun) Paris'e odaklanıyordu.
 - DÜZELTİLMEDİ, mükerrer: m-039215 (t 1920-01-01, yıl) ile m-017572 (t 1920-07-24, TDV «Hâşimîler» alıntısı, kayıtta "doğrulanmadı") aynı olay. TDV bu gece açılmadı; m-039215 günü/silme kararı teyitten sonra. toprak:true olduğundan gün taşınırken kırılma ile birlikte ölçülmeli.
 - DÜZELTİLMEDİ, mükerrer: Birinci Marne üç maddede (m-016989, m-016990: 1914-09-05; m-039191: 1914-09-06).
+
+## İngiltere 1914-1920 (26 madde, tam boy bakıldı; canlı site)
+
+- Düzeltildi: m-017178 (Kûtülamâre) 1917-01-01 → 1917-02-01 (ay); m-017515 (Batum boşaltma) 1920-01-01 → 1920-07-07 (haritadaki kırılma günü).
+- DÜZELTİLMEDİ, kamera: m-017048, m-017051, m-017079 (Çanakkale) yayındaki veride odak_yer taşıdığı hâlde görüntüde kamera Avrupa genelinde (z3.7-3.8). Ortadoğu maddeleri (m-017236, m-017337, m-017244, m-017342, m-017353) da z3.4-3.5. Sebep ölçülmedi (js/app.js tarafı).
+- Kût el-Amâre yerleşiminin 1917-03-11 işgal ucu kaynaksız (Bağdat günü); TDV «Şubat 1917».
