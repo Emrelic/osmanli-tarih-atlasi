@@ -213,12 +213,12 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"Heka László, «Az elfelejtett hédervári államférfi», 2023, https://real.mtak.hu/195387/1/JAP_2023_04_heka_laszlo.pdf: Főrendek Háza 58. ülésén (1894. június 21-én) polgári házasság ve devlet nüfus kaydı yasalarını kabul etti (128:124) (30.12.2026 okundu)",
   ic_not:"VIKI2-3012: gün aynı; EB1911 yerine hakemli dergi. Karma evlilik çocuklarının dini yasası bu cümlede sınanmadı. || ONCEKI: Tek kaynak; gün açık ('adopted' kabul günü; kraliyet onay/yürürlük günü okunmadı). EB'ye göre 25 Aralık 1894'te Wekerle istifa etti (ayrı madde yazılmadı)." },
 
-{ taraflar: ["macaristan-habsburg"], kimlik:"m-039173","toprak":false,  t:"1906-04-09", b:"Koalisyon kabinesi (Wekerle) Macaristan'da göreve başladı", tur:"idari", onem:3, dunya:2, kapsam:"ic",
+{ taraflar: ["macaristan-habsburg"], kimlik:"m-039173","toprak":false,  t:"1906-04-08", b:"Koalisyon kabinesi (Wekerle) Macaristan'da göreve başladı", tur:"idari", onem:3, dunya:2, kapsam:"ic",
   etiket:["koalisyon","kriz","1906"],
   yer_id:"Peşte",
   d:"Meclis 19 Şubat 1906'da zorla dağıtıldıktan sonra gizli görüşmelerle kral-imparator muhalefet koalisyonuyla anlaştı; Dr. Sándor Wekerle başkanlığında Koalisyon kabinesi kuruldu ve dünya kamuoyu bu haberle şaşırdı.",
-  kaynak:"EB1911 (en.wikisource), 'Hungary' (History): \"when, on the 9th of April, the appointment of a Coalition cabinet under Dr Sandór Wekerle was announced, the world was taken completely by surprise\"",
-  ic_not:"Tek kaynak; gün açık ('appointment announced'). Atlasta 1906-02-19 (meclisin dağıtılması) var; kabine kuruluşu eksikti." },
+  kaynak:"Kárbin Ákos, «A második Wekerle-kormány megalakulása», https://real.mtak.hu/210494/1/Karbin_Akos_A_masodik_Wekerle_kormany_megalakulasa.pdf: «Ferenc József 1906. április 8-án kinevezte Wekerle Sándort» ve aynı gün ilk bakanlar kurulu · Korunk 2007/12, https://epa.oszk.hu/00400/00458/00132/szarkal.html: «1906. április 8-án kinevezte a koalíciós kormányt» (30.12.2026 okundu)",
+  ic_not:"VIKI2-3012: gün 1906-04-09 (yalnız EB1911, atamanın duyurulduğu gün) → 1906-04-08 (atama ve ilk toplantı; iki akademik kaynak). || ONCEKI: Tek kaynak; gün açık ('appointment announced'). Atlasta 1906-02-19 (meclisin dağıtılması) var; kabine kuruluşu eksikti." },
 
 ];
 

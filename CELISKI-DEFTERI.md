@@ -2141,3 +2141,9 @@ EB1911: 22 Mayıs 1866 yemin; anayasa 11 Temmuz'da oybirliğiyle. Enciclopedia I
 
 ## Ç-VIKI2-3012-10 (30.12.2026) — I. Lajos'un ölümü (m-038555) — Ç-VIKI-3012-8 KAPANDI: 11 Eylül 1382
 10 Eylül: EB1911, Magyar Életrajzi Lexikon. 11 Eylül: Hrvatski biografski leksikon «Anžuvinci», NDB 24 «Sigismund», Engel 2001 (m-008805). Madde 11 Eylül'e taşındı. m-038555 ile m-008805 aynı olaydır (mükerrer).
+
+## Ç-VIKI2-3012-11 (30.12.2026) — Wekerle koalisyon hükûmeti (m-039173) — KAPANDI: 8 Nisan 1906
+EB1911: 9 Nisan (atama duyurusu). Kárbin Ákos, «A második Wekerle-kormány megalakulása» ve Korunk 2007/12: atama 8 Nisan. Madde 8 Nisan'a taşındı.
+
+## Ç-VIKI2-3012-12 (30.12.2026) — Beust / Andrássy (m-039091, Ç-VIKI-3012-7'ye ek) — AÇIK
+Beust'un düşüşü: EB1911 6.11.1871; ADB «Beust»: 8.11.1871; NDB 2 «Beust»: Reichskanzler 6.10.1871'e dek. Andrássy'nin atanması: ADB ve ÖBL 13.11.1871. Gün değiştirilmedi.
