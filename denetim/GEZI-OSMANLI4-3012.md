@@ -30,3 +30,6 @@ Cezayir'de 1732 Oran görünmüyor · Suda/Spinalonga hiç Venedik değil (1715)
 
 ## Ölçülemeyen
 Olgu hükümlerinin çoğu görüntü okuyanın genel bilgisine dayanır; düzeltilenler dışındakiler kaynaktan sınanmadı.
+
+## Kare boyutu (denetim anayasası 3c)
+TAM BOY tek tek açılan: 247 kare (çekim boyu 624x608, her biri ayrı ayrı). Küçük resim / kolaj: 0. Bazı karelerde ayrıca kırpıp büyütme yapıldı. Dört okuyucu paralel çalıştı; süre bu yüzden kısadır.
