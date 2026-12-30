@@ -60,3 +60,19 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 - Yayça: veride 1463-06-01'den macaristan; Osmanlı dilimi yok. Fetih ile Macar geri alışı (1463 sonu) arasındaki dilim kaynaktan okunup eklenmeli; 1463-06-01 karelerinde Yayça Macar görünüyor.
 - 1390-06-01 "Dalmaçya kıyı şehirlerinin alınışı": haritada değişim yok (Split, Şibenik Macar kalıyor).
 - 1459-01-01 karesinde "Saraybosna" adı (kuruluşundan önceki ad beklenirdi); ad zamanlaması bakılmalı.
+
+## Bosna eyaleti ve işgal dönemi
+
+- Kamera: bosna-eyaleti ve bosna-isgal maddelerinde devletin kendi toprağı olmadığından odak kurulmuyor; 1580-03-18#1 Anadolu-Kıbrıs'ı, 1878-07-13#1 Berlin'i gösteriyor. Bu maddelere odak_yer (Saraybosna / Banaluka) gerek.
+
+## Karadağ (1838-1876 kareleri)
+
+- 1859-01-01 "Grahova'nın Karadağ'a bırakılması": haritada değişim yok (Grahovo noktası yok). 1838-1876 boyunca Karadağ gövdesi hiç değişmiyor.
+- 1860-08-13 lejantında 1860'ta "İspanya (Kastilya-Aragon)" adı (künye adı; çağa göre bayat).
+
+## Arnavutluk, İskender Bey (24/24)
+
+- Aynı olay ikişer madde: 1444-03-01, 1448-10-04, 1451-03-26, 1455-07-26, 1463-04-27, 1463-08-20 (ve 1466/1467 çiftleri). Birleştirme adayı.
+- 1478-01-01 maddesi Akçahisar, Drivasto, Leş'in alınışını anlatıyor; harita o gün değişmiyor (Kruje 1478-06-16). Yıl yer tutucusu.
+- 1460 ve 1463 "vergiyi kabul etti / barış" maddelerinde tâbilik haritada yok.
+- Kamera: 1444-03-01#1, 1463-04-27#1, 1463-08-20#1 bütün Avrupa ölçeğinde.
