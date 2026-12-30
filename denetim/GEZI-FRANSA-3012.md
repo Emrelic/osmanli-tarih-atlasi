@@ -1,0 +1,16 @@
+# Gezi — Fransa (HAVVA, 30.12.2026)
+
+Bakılan: `fransa` 91 madde tek tek tam boy (koşu 1228 görüntüsü). Veri düzeltmeleri haritaya sonraki tam koşuda yansır.
+
+## Düzeltilen
+- Natashquan 1281 Fransız başlangıcı → 1661 (beyanlı); m-038531 odağı (Amerika'daki Vincennes → Paris)
+- Menorka 1756-01-01 → 06-29 (London Gazette 9602); m-011920 Vervins odağı (İspanya → Calais)
+
+## Açılan not
+- #654 Reims yanında turuncu sivri dil (1429) · #661 Westphalia 1648: Alsace'ta toprak değişmiyor
+
+## Aday (not freni doldu, açılmadı)
+- 1789/1791 «İşgal altında» lejantında «Avusturya-Macaristan» (1867 öncesi, çağdışı); kaynağı ölçülmedi.
+- Besançon 1522-1678 haritada «İspanya», veride 1654'e kadar İmparatorluk (almanya); koşu bayatlığı olabilir, ölçülmedi.
+- 1756 Menorka görüntüde İngiliz rengi (veri o gün Fransız): koşudan sonra yeniden bakılmalı.
+- 1532-08-01 Bretanya birleşmesi maddesinde harita henüz değişmemiş (kırılma 08-13; madde ay hassasiyetli).
