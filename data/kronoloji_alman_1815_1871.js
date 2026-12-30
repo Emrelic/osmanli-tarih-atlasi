@@ -126,7 +126,7 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1863» (dhm.de/lemo/jahreschronik/1863) — «23. Mai 1863: ADAV, Leipzig, Ferdinand Lassalle»",
   ic_not:"Künye yok notu: 1863'te 'almanya' künyesi (Kaiserreich) henüz mevcut devlet değildir; alan Alman Konfederasyonu'na bağlıdır, ama olayın ulusal-Alman niteliği nedeniyle 'almanya' yazıldı (yaklaşıklık)." },
 
-{ kimlik:"m-034201","toprak":true,  t:"1865-08-14", devlet:"prusya", b:"Gastein Sözleşmesi: Schleswig Prusya'ya, Holstein Avusturya'ya; Lauenburg Prusya ile kişisel birlik", tur:"antlasma", onem:4, dunya:3, kapsam:"ic", yer_id:"", yer_kon:[47.1153,13.1347],
+{ kimlik:"m-034201","toprak":true,  t:"1865-08-14", devlet:"prusya", b:"Gastein Sözleşmesi: Schleswig Prusya'ya, Holstein Avusturya'ya; Lauenburg Prusya ile kişisel birlik", tur:"antlasma", onem:4, dunya:3, kapsam:"ic", yer_id:"", yer_kon:[47.1153,13.1347], odak_yer:["Flensburg","Kiel"],
   etiket:["antlasma","diplomasi","konu-siyasi"],
   d:"Prusya ile Avusturya, Danimarka'dan alınan dukalıkların ortak yönetimini bölüştürdü: Schleswig Prusya idaresine, Holstein Avusturya idaresine verildi; Lauenburg Avusturya'ya tazminat ödenerek Prusya ile kişisel birlikle bağlandı.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1865» (dhm.de/lemo/jahreschronik/1865) — «Gasteiner Konvention: 14. August 1865 … Schleswig/Holstein … Lauenburg Personalunion gegen Entschädigung»",

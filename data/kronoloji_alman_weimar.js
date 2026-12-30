@@ -135,11 +135,6 @@ window.KRONOLOJI_ALMAN_WEIMAR = [
   kaynak:"AÇILDI/OKUNDU: LeMO Jahreschronik 1930 (dhm.de/lemo/jahreschronik/1930) — «27.3.: Rücktritt der Reichsregierung unter Reichskanzler Hermann Müller (SPD)»; «29.3.: Reichspräsident Hindenburg beauftragt Heinrich Brüning (Zentrum) mit der Kabinettsbildung»; «31.3.: Brüning stellt sein neues Kabinett vor»; bpb IZPB Zeittafel: Mart 1930 Brüning şansölye",
   ic_not:"Gün çelişkisi: LeMO Jahreschronik 29 Mart (görevlendirme) / 31 Mart (kabine tanıtımı); arama özetinde LeMO 'Präsidialkabinette' sayfası 29 Mart 'atama', GHDI 'Das Kabinett Brüning, 30 Mart 1930' (bu iki sayfa AÇILMADI). Madde Jahreschronik'in açılmış günlerini izler (29 Mart)." },
 
-{ kimlik:"m-034423","toprak":true,  t:"1930-06-30", devlet:"almanya", b:"Son Fransız askerleri Ren bölgesinden ayrıldı (Rheinland tahliyesi)", tur:"askeri", onem:4, dunya:3, kapsam:"ic", yer_id:"Köln",
-  etiket:["askeri","diplomasi","weimar-cumhuriyeti","konu-askeri"],
-  d:"Versay'ın öngördüğünden beş yıl önce, 30 Haziran 1930'da son Fransız birlikleri Ren bölgesini terk etti. Tahliye, 1929 Ağustos'undaki Lahey Konferansı'nda 30 Haziran 1930'a kadar tamamlanması vaadiyle kararlaştırılmıştı.",
-  kaynak:"AÇILDI/OKUNDU: LeMO Jahreschronik 1930 (dhm.de/lemo/jahreschronik/1930) — «30.6.: Die letzten französischen Truppen verlassen das Rheinland»; LeMO Jahreschronik 1929 (dhm.de/lemo/jahreschronik/1929): «30.8.: … Räumung des gesamten Rheinlandes bis zum 30. Juni 1930 … fünf Jahre früher»",
-  ic_not:"" },
 
 { kimlik:"m-034424","toprak":false,  t:"1930-09-14", devlet:"almanya", b:"Reichstag seçimi: NSDAP 12'den 107 sandalyeye çıkarak ikinci parti oldu (% 18,3)", tur:"siyaset", onem:5, dunya:4, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","secim","weimar-cumhuriyeti","konu-siyasi"],

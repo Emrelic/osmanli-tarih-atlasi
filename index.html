@@ -85,7 +85,7 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r22112";</script>
+<script>window.SURUM="r22117";</script>
 <script>/* NEHIR-GECIT-1223 (PROTOTİP, varsayılan KAPALI): yalnız ?nehirgecit=1 ile geçiş noktası katmanı yüklenir; kapalıyken ek istek yok. */
 if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.search)) addEventListener("load", function () {
   ["data/nehir_gecit_pilot.js", "js/nehir_gecit.js"].reduce(function (p, d) { return p.then(function () { return new Promise(function (ok) {
@@ -321,6 +321,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/yerlesimler_postit_487_524.js?v=r2380310">
 <link rel="preload" as="script" href="data/yerlesimler_postit_402.js?v=r148006133">
 <link rel="preload" as="script" href="data/yerlesimler_postit_496_507.js?v=r195370136">
+<link rel="preload" as="script" href="data/yerlesimler_postit_661.js?v=r1">
 <link rel="preload" as="script" href="data/yerlesimler_postit_446.js?v=r198270003">
 <link rel="preload" as="script" href="data/yerlesimler_postit_412.js?v=r252468833">
 <link rel="preload" as="script" href="data/yerlesimler_postit_417.js?v=r50781899">
@@ -342,6 +343,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/olaylar_postit_500.js?v=r1450082">
 <link rel="preload" as="script" href="data/olaylar_postit_589.js?v=r65863197">
 <link rel="preload" as="script" href="data/olaylar_postit_596.js?v=r59123246">
+<link rel="preload" as="script" href="data/olaylar_postit_661.js?v=r1">
 <link rel="preload" as="script" href="data/olaylar_postit_595.js?v=r106045982">
 <link rel="preload" as="script" href="data/yerlesimler_postit_249.js?v=r261182787">
 <link rel="preload" as="script" href="data/d_sinirlar_postit479.js?v=r254659632">
@@ -569,9 +571,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/rotus.js?v=r156039978">
 <link rel="preload" as="script" href="data/yol_ustu_duraklari.js?v=r247422073">
 <link rel="preload" as="script" href="js/rotus.js?v=r61604785">
-<link rel="preload" as="script" href="js/d_katman.js?v=r57720456">
+<link rel="preload" as="script" href="js/d_katman.js?v=r102365322">
 <link rel="preload" as="script" href="js/gezinme.js?v=r56179771">
-<link rel="preload" as="script" href="js/cakisma_hizli.js?v=r82856146">
+<link rel="preload" as="script" href="js/cakisma_hizli.js?v=r240517286">
 <link rel="preload" as="script" href="js/antlasma_harita.js?v=r11232728">
 <link rel="preload" as="script" href="data/antlasma_madde_sevr.js?v=r200030601">
 <link rel="preload" as="script" href="data/antlasma_madde_lozan.js?v=r101530067">
@@ -2807,6 +2809,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/yerlesimler_postit_487_524.js?v=r2380310"></script>
 <script src="data/yerlesimler_postit_402.js?v=r148006133"></script>
 <script src="data/yerlesimler_postit_496_507.js?v=r195370136"></script>
+<script src="data/yerlesimler_postit_661.js?v=r1"></script>
 <script src="data/yerlesimler_postit_446.js?v=r198270003"></script>
 <script src="data/yerlesimler_postit_412.js?v=r252468833"></script>
 <script src="data/yerlesimler_postit_417.js?v=r50781899"></script>
@@ -2828,7 +2831,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/olaylar_postit_500.js?v=r1450082"></script>
 <script src="data/olaylar_postit_589.js?v=r65863197"></script>
 <script src="data/olaylar_postit_596.js?v=r59123246"></script>
+<script src="data/olaylar_postit_661.js?v=r1"></script>
 <script src="data/olaylar_postit_595.js?v=r106045982"></script>
+<script src="data/olaylar_postit_665.js"></script>
 <script src="data/yerlesimler_postit_249.js?v=r261182787"></script>
 <script src="data/d_sinirlar_postit479.js?v=r254659632"></script>
 <script src="data/d_sinirlar_postit392.js?v=r85382916"></script>
@@ -3263,6 +3268,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/kronoloji_sinir_almanya_1919_1949.js?v=r67663619"></script>
 <script src="data/kronoloji_sinir_lublin_1569.js?v=r96142818"></script>
 <script src="data/kronoloji_sinir_postit187.js?v=r259885099"></script>
+<script src="data/kronoloji_sinir_bit3012.js"></script>
 <script src="data/savaslar_alman.js?v=r169012009"></script>
 <!-- VENEDİK KAMPANYASI kronolojileri (9.12, KASA kapısı; UMIT dalları V1-V18): KRONOLOJI_* deseniyle app.js okur -->
 <script src="data/kronoloji_venedik_erken_1000_1450.js?v=r79905147"></script>
@@ -3427,9 +3433,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/yol_ustu_duraklari.js?v=r247422073"></script>
   <!-- YOL ÜSTÜ DURAKLARI — henüz okuyan yok, şartname YOL-USTU-DURAKLARI.md (#56) -->
 <script src="js/rotus.js?v=r61604785"></script>
-<script src="js/d_katman.js?v=r57720456"></script>
+<script src="js/d_katman.js?v=r102365322"></script>
 <script src="js/gezinme.js?v=r56179771"></script>  <!-- GEZİNME-TARIH-SEHIR-1201: tarihe git + şehre git birlikte (kurallar: denetim/GEZINME-TARIH-SEHIR-1201/KURALLAR.md) — app.js SONRASI -->
-<script src="js/cakisma_hizli.js?v=r82856146"></script>  <!-- ÇAKIŞMA GİDERİMİ Web Worker'da (tarihe git 5,5 sn donma) — cakismaGider'i sarar, app.js SONRASI -->
+<script src="js/cakisma_hizli.js?v=r240517286"></script>  <!-- ÇAKIŞMA GİDERİMİ Web Worker'da (tarihe git 5,5 sn donma) — cakismaGider'i sarar, app.js SONRASI -->
 <script src="js/antlasma_harita.js?v=r11232728"></script>
 <script src="data/antlasma_madde_sevr.js?v=r200030601"></script>
   <!-- SEVR md.1-433 aralıklı adımlar (oynatıcı verisi) -->

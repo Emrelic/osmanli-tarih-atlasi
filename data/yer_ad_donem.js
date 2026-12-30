@@ -4,6 +4,11 @@
 //   etiket "" ise yer o günden sonra haritada işaretlenmez (terk edilmiş yerleşim; toprağı kalır).
 // Okuyan: js/app.js yerAdiTarihte(). Yeni satır akademik ya da resmî kaynakla yazılır.
 window.YER_AD_DONEM = {
+  // Osmanlı adı: TDV İslâm Ansiklopedisi «Budin» maddesi (islamansiklopedisi.org.tr/budin; yerleşim kaydının
+  // `kaynak:` alanı). Başlangıç günü kronoloji m-010817 (1526 teslim), 1686 ucu yerleşimin `d:` ucu.
+  // 1873 Buda-Pest-Óbuda birleşmesi: Judit Bodnar, "Budapest", Encyclopedia of Modern Europe: Europe 1789-1914
+  // (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/budapest-0; araç özetiyle okundu). Yalnız yıl.
+  "Aquincum-Óbuda-Pest": [["1526-09-01", "Budin"], ["1686-09-02", "Buda"], ["1873-01-01", "Budapeşte"]],
   // NYC Municipal Archives, "New Amsterdam Records" rehberi, s. 1-2: "surrendered to the English on September 8,
   // 1664. It was renamed New York City." Gregoryen gün (Jülyen 29 Ağustos). Ad için ayrı karar günü bulunamadı.
   // nyc.gov/assets/records/pdf/featured-collections/new-amsterdam-records.pdf
@@ -41,5 +46,8 @@ window.YER_AD_DONEM = {
   // başkenti sayar (resmî adın ilk tanığı; 1821'de iki ad birlikte kullanılıyordu, ad değiştiren ayrı karar bulunamadı);
   // 10 Ekim 1872, 4 numaralı kararname, 6. madde: ad "Oaxaca de Juárez" oldu.
   // congresooaxaca.gob.mx/docs65.congresooaxaca.gob.mx/efemerides/efemerides_abr2024/Efe_Ciudad_abr.pdf
-  "Antequera (Oaxaca)": [["1823-07-28", "Oaxaca"], ["1872-10-10", "Oaxaca de Juárez"]]
+  "Antequera (Oaxaca)": [["1823-07-28", "Oaxaca"], ["1872-10-10", "Oaxaca de Juárez"]],
+  // gezi-b 30.12.2026: "Girit (Resmo)" anahtar ad (kronoloji, kaynakça, bölge etiketi); harita etiketi yalnız
+  // şehrin Türkçe adını (Resmo) yazar, ada adıyla karışmasın. Ad değişikliği değil, gösterim.
+  "Girit (Resmo)": [["-0065-01-01", "Resmo"]]
 };

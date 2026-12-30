@@ -92,7 +92,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Deutsche Biographie / NDB 'Philipp der Großmütige' (deutsche-biographie.de/pnd11859382X.html, okundu): '† 31.3.1567 Kassel'; «in seinem letzten Testament (1562) die Aufteilung des Landes unter seine Söhne verfügte» · Philipps-Universität Marburg, 'Landgraf Philipp' (uni-marburg.de/de/universitaet/profil/geschichte/landgraf-philipp, okundu): «Philipps Testament zog die Teilung Hessens unter die vier Söhne … nach sich» · hassasiyet: GÜN" },
 
 // ---------------- A · Schwerin (Mecklenburg Dükalığı) ----------------
-{ taraflar: ["mecklenburg-dukaligi"], kimlik:"m-008561","toprak":true,  t:"1358-12-01", k:"antlasma", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["mecklenburg-dukaligi"], kimlik:"m-008561", "ic_not_birlesim":"MUKERRER-3012-T2 (30.12.2026), silinen: m-200122 1358-12-01 «Albrecht II Schwerin kontluğunu satın aldı» (kronoloji_bosluk1219_b.js); kaynağı: NDB 16 (1990), 'Mecklenburg', deutsche-biographie.de/sfz59704.html (AÇILDI) — «1358 kaufte Albrecht II. die Grafschaft Schwerin» · ic_not: Yalnız yıl [gün teyitli] TARİH (30.12.2026 HAVVA): ADB 1 'Albrecht II.' (deutsche-biographie.de/sfz56550.html): 1 Aralik 1358 antlasmasi (satis/rehin) Tek kaynak.","toprak":true,  t:"1358-12-01", k:"antlasma", onem:3, dunya:1, kapsam:"dis",
   yer_id:"Schwerin",
   b:"Schwerin Kontluğu anlaşmayla Mecklenburg Dükü II. Albrecht'in eline geçti",
   gun:"1 Aralık 1358",
@@ -102,15 +102,6 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Schwerin'in 1161'de Aslan Heinrich'çe kurulduğu ve kont merkezi olduğu Treccani'den (okundu). Kontluk döneminde atlas sahibi 'almanya' (Kutsal Roma) yazıldı; kaynakta Schwerin kontunun HRE tâbiliği ayrıca adlandırılmıyor.",
   kaynak:"ADB 'Albrecht II.' (Deutsche Biographie, deutsche-biographie.de/sfz56550.html, okundu): Albrecht «gelangte durch Vertrag vom 1. Dec. 1358, gegen Zahlung einer Summe von 10000 Mark löth. Silb. an den Grafen Nicolaus, in den Besitz derselben» · Treccani 'Schwerin' (okundu): «Capoluogo di contea … passò al Meclemburgo nel 1358» · hassasiyet: GÜN" },
 
-{ taraflar: ["mecklenburg-dukaligi"], kimlik:"m-014760", t:"1815-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
-  yer_id:"Schwerin",
-  b:"Mecklenburg-Schwerin dükalığı büyük dükalık unvanını aldı",
-  gun:"1815",
-  yer:"Schwerin",
-  etiket:["siyaset"],
-  ic_not_ham_d:"Mecklenburg-Schwerin Dükü Friedrich Franz I 1815'te büyük dükalık ('großherzogliche Würde') unvanını aldı; Mecklenburg dükalığı (1348-1815) künyesi bu noktada sona erer, ülke Alman Konfederasyonu içinde büyük dükalık olarak sürer.", d:"Mecklenburg-Schwerin Dükü Friedrich Franz I 1815'te büyük dükalık ('großherzogliche Würde') unvanını aldı; Mecklenburg dükalığı (1348-1815) bu noktada sona erer, ülke Alman Konfederasyonu içinde büyük dükalık olarak sürer.",
-  ic_not_d:"YALNIZ YIL teyitli; gün (Viyana Kongresi Nihai Senedi 9 Haziran 1815 çevresi) kaynakta okunmadı → YYYY-01-01 + yıl hassasiyeti. Künye mecklenburg-dukaligi t = 1815-01-01 ile aynı.",
-  kaynak:"Deutsche Biographie, 'Mecklenburg' (deutsche-biographie.de/sfz59704.html, okundu): «1815 nahm er die großherzogl. Würde an»; Schwerin 'erst im 16. Jh. zur festen Residenz' · hassasiyet: YIL" },
 
 // ---------------- A · Stettin (Pomeranya Dükalığı) ----------------
 { taraflar: ["pomeranya-dukaligi"], kimlik:"m-012364", t:"1637-03-10", k:"hukumdar", onem:3, dunya:1, kapsam:"dis",

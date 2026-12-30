@@ -364,11 +364,11 @@ window.OLAYLAR_EK10 = [
   d:"Savaşın başlamasıyla Romanya topraklarına giren ve bu prensliği kendi tarafına çeken Ruslar, biri Dobruca diğeri Bükreş istikametinde olmak üzere iki koldan ilerledi. Tuna, Rusçuk ile Niğbolu arasından geçildi ve 27 Haziran'da Ziştovi ele geçirildi. Tahliyesi emredildiği halde bu hususa itina gösterilmediği için Niğbolu da bir müddet direndikten sonra teslim oldu. Birinci savunma hattının bir hafta içinde yarılması İstanbul'da büyük paniğe yol açtı; saltanat merkezinin Bursa'ya nakledileceğine dair haberler bile yayıldı ve savaşın idaresi başşehirde kurulan bir askerî meclise devredildi.",
   kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.62,25.35] },
 
-{ taraflar:["mecklenburg-dukaligi"], kimlik:"m-950106","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1348-07-08", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+{ taraflar:["mecklenburg-dukaligi", "almanya"], kimlik:"m-950106", "ic_not_birlesim":"MUKERRER-3012-T2 (30.12.2026), silinen: m-613023 1348-01-01 «Mecklenburg dükalık oldu» (kronoloji_sinir_almanya_1866.js); kaynağı: Deutsche Biographie, «Mecklenburg» (https://www.deutsche-biographie.de/sfz59704.html) · Treccani, Enciclopedia Italiana, «Rostock» (https://www.treccani.it/enciclopedia/rostock_(Enciclopedia-Italiana)/) · ic_not: GEZI-AVRUPA-1 (29.12.2026). || MUKERRER-3012-T2 (30.12.2026), silinen: m-200121 1348-07-08 «IV. Karl Mecklenburg'u dükalığa yükseltti» (kronoloji_bosluk1219_b.js); kaynağı: NDB 16 (1990), H. Bei der Wieden, 'Mecklenburg', deutsche-biographie.de/sfz59704.html (AÇILDI) — «1348 erhob Karl IV. ihn und seinen Bruder Johann I.»; Encyclopaedia Britannica 11th ed. (1911), 'Mecklenburg' (AÇILDI) — «In 1348 the emperor Charles IV. had raised Mecklenburg to the rank of a duchy» · ic_not: Yıl çift teyit; gün yok [gün teyitli] TARİH (30.12.2026 HAVVA): ADB 1 'Albrecht II.' (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 Prag","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1348-07-08", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Mecklenburg imparatorluk dükalığı oldu — Stargard toprağı dahil",
   yer:"Neubrandenburg", yer_id:"Neubrandenburg",
   d:"IV. Karl, Prag’da II. Albrecht ile I. Johann’ı dük ve imparatorluk prensi yaptı; Neubrandenburg’un bulunduğu Stargard toprağı 1352 bölüşümünde Johann’ın payı oldu.",
-  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 dükalık · HLB «Neugliederung des Reiches»: 17 Haziran 1815 büyük dükalık", yer_kon:[53.557,13.261] },
+  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): «am 8. Juli 1348 zu Herzogen erhob»; Stargard 25 Kasım 1352 bölüşümüyle Johann’a", yer_kon:[53.557,13.261] },
 
 { taraflar:["wurttemberg", "baden"], kimlik:"m-950107","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-07-12", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Biberach Baden’den Württemberg’e geçti (Rheinbund Senedi)",
@@ -381,20 +381,20 @@ window.OLAYLAR_EK10 = [
   yer:"Ulm", yer_id:"Ulm",
   d:"İki krallık sınırlarını yeniden çizdi: Ulm (Tuna’nın güney yakası Bavyera’da kaldı) ve Ravensburg Württemberg’e geçti.",
   ic_not:"Antlaşma günü; fiilî devir Kasım 1810, günü okunmadı.",
-  kaynak:"Bayern-Württemberg sınır antlaşması, 18 Mayıs 1810 (Kletke, Die Staats-Verträge des Königreichs Bayern 1806-1858; de.wikisource.org/wiki/Grenzvertrag_zwischen_Bayern_und_Württemberg_von_1810)", yer_kon:[48.401,9.987] },
+  kaynak:"Bayern-Württemberg sınır antlaşması, 18 Mayıs 1810 (Kletke, Die Staats-Verträge des Königreichs Bayern 1806-1858; de.wikisource.org/wiki/Grenzvertrag_zwischen_Bayern_und_Württemberg_von_1810); Beschreibung des Oberamts Ulm, Kapitel A 7 (1810’da Württemberg’e)", yer_kon:[48.401,9.987] },
 
-{ taraflar:["mecklenburg-schwerin", "mecklenburg-strelitz"], kimlik:"m-950109","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-06-17", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+{ taraflar:["mecklenburg-schwerin", "mecklenburg-strelitz"], kimlik:"m-950109", "ic_not_birlesim":"MUKERRER-3012-T2 (30.12.2026), silinen: m-039614 1815-06-17 «Mecklenburg-Schwerin ve Mecklenburg-Strelitz büyük dükalık oldu» (kronoloji_bosluk1219_b.js); kaynağı: NDB 16, 'Mecklenburg' (AÇILDI) — «1815 nahm er die großherzogl. Würde an»; Encyclopaedia Britannica 11th ed. (1911), 'Mecklenburg' (AÇILDI) — 1815 · ic_not: Yıl çift teyit [gün teyitli] TARİH (30.12.2026 HAVVA): ADB 7 'Friedrich Franz I.' (deutsche-biographie.de/sfz56970.html): 17 Haziran 1815","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-06-17", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Mecklenburg dükleri büyük dük unvanını aldı",
   yer:"Schwerin", yer_id:"Schwerin",
   d:"Viyana Kongresi düzeni içinde Mecklenburg-Schwerin ve Mecklenburg-Strelitz hükümdarları büyük dük oldu.",
-  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): 8 Temmuz 1348 dükalık · HLB «Neugliederung des Reiches»: 17 Haziran 1815 büyük dükalık", yer_kon:[53.629,11.415] },
+  kaynak:"Deutsche Biographie «Friedrich Franz I.» (deutsche-biographie.de/sfz56970.html): «Am 17. Juni erhielten beide mecklenburgische Fürsten die großherzogliche Würde» (1815) · Deutsche Biographie «Mecklenburg» (deutsche-biographie.de/sfz59704.html): «1815 nahm er die großherzogl. Würde an» · yıl hassasiyetli kopya m-014760 (1815-01-01) birleşik-3012'de kaldırıldı", yer_kon:[53.629,11.415] },
 
 { taraflar:["prusya", "isvec"], kimlik:"m-950110","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-10-23", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"İsveç Pomeranyası Prusya’ya teslim edildi — Stralsund’da bayrak değişti",
   yer:"Stralsund", yer_id:"Stralsund",
   d:"Stralsund komutanlık binasında İsveç bayrağı indirilip Prusya bayrağı çekildi; Stralsund, Greifswald ve Wolgast Prusya’ya geçti, İsveç’in Pomeranya’daki yaklaşık iki yüzyıllık egemenliği sona erdi.",
   ic_not:"Devrin antlaşma temeli: Prusya-İsveç, 7 Haziran 1815.",
-  kaynak:"Historische Kommission für Pommern, 2015 konferans duyurusu (hiko-pommern.de/wp-content/uploads/2015/08/Tagungsflyer-final.pdf): «am 23. Oktober 1815 … die schwedische Fahne eingeholt und die preußische gehisst»", yer_kon:[54.309,13.082] },
+  kaynak:"M. Ressel, «Swedish Pomeranian Shipping in the Revolutionary Age (1776–1815)», Forum Navale 68 (2012), s. 65-103 (sjohistoriskasamfundet.se/wp-content/uploads/2017/08/fn68_a02.pdf): «On 23 October 1815, Sweden lost its last remaining conquest of the Thirty Years War»", yer_kon:[54.309,13.082] },
 
 { taraflar:["osmanli","avusturya"], kimlik:"m-950111","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-08-05", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Avusturya-Macaristan Mostar’a girdi",
@@ -420,13 +420,19 @@ window.OLAYLAR_EK10 = [
   d:"General Randon ile M’zab’ın yedi şehrinin cemaatleri arasında yapılan antlaşmayla konfederasyon yıllık vergi karşılığında iç işlerinde serbest bir Fransız himayesine girdi. Doğrudan ilhak 1882’de oldu.",
   kaynak:"Fransa–M’zab himaye antlaşması, 29 Nisan 1853 (Rouard de Card, Traités de la France avec les pays de l’Afrique du Nord, 1906, s. 94; mjp.univ-perp.fr/constit/dz1830.htm)", yer_kon:[32.49,3.673] },
 
+{ taraflar:["bavyera", "fransa-cumhuriyet"], kimlik:"m-950117","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1810-09-19", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
+  b:"Salzburg Bavyera’ya geçti",
+  yer:"Salzburg", yer_id:"Salzburg",
+  d:"Frankfurt’ta imzalanan teslim protokolünün ardından Bavyera Salzburg ve Berchtesgaden’ı resmen devraldı.",
+  kaynak:"HLB, «Salzachkreis (1810-1816)»: 12 Eylül 1810 Frankfurt teslim protokolü, 19 Eylül 1810 mülk edinme beratı (historisches-lexikon-bayerns.de/Lexikon/Salzachkreis_(1810-1816))", yer_kon:[47.8,13.04] },
+
 { taraflar: ["osmanli"], kimlik:"m-950101","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1877-07-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Tırnova'nın Rus kuvvetlerince işgali",
   gun:"7 Temmuz 1877", yer:"Tırnova", yer_id:"Tırnova",
   kisiler:"General Gurko",
   d:"Tuna'yı geçen Rus ordusunun General Gurko komutasındaki öncü kolu, Balkan geçitlerine giden yol üzerindeki eski Bulgar başşehri Tırnova'yı kısa bir çarpışmanın ardından ele geçirdi. Şehir Berlin Antlaşması'na kadar Rus askerî idaresi altında kaldı; hukuken Osmanlı toprağı sayıldığı için harita bu dönemi işgal taramasıyla gösterir.",
   ic_not:"Gün: F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879) 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (2020, ATASE) 8 Temmuz. Bkz. CELISKI-DEFTERI Ç-GEZID-TIRNOVA.",
-  kaynak:"doksanuc-harbi", duygu:["😔"], yer_kon:[43.08,25.63] },
+  kaynak:"F. V. Greene, Report on the Russian Army and its Campaigns in Turkey in 1877-1878 (1879): 7 Temmuz 1877; A. Taşdemir, Harp Tarihi Dergisi 1 (ATASE, 2020): 8 Temmuz", duygu:["😔"], yer_kon:[43.08,25.63] },
 
 { taraflar: ["osmanli"], kimlik:"m-950104","toprak":true,  onem:2, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-06-07", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Katîf'in Osmanlı kuvvetlerince alınması",
@@ -434,7 +440,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Nâfiz Paşa, Midhat Paşa",
   d:"Basra'dan yola çıkan sefer kuvveti körfez kıyısında karaya çıkarak Katîf, Demmam ve çevredeki kaleleri aldı. Nâfiz Paşa 7 Haziran'da Katîf kalesinin ele geçirildiğini Bağdat'a bildirdi.",
   ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, telgrafın günüdür; kalenin alınış günü daha erken olabilir.",
-  kaynak:"lahsa", duygu:["🎉"], yer_kon:[26.56,50.0] },
+  kaynak:"Z. Kurşun, «Basra Körfezi’nde Bir Arap Aşireti: Acman Urbanı (1820-1913)», Belleten 63/236 (1999), s. 135-137 (belleten.gov.tr/tam-metin-pdf/2498/tur)", duygu:["🎉"], yer_kon:[26.56,50.0] },
 
 { taraflar: ["osmanli"], kimlik:"m-950105","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1871-07-15", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Lahsâ'da Osmanlı hâkimiyetinin yeniden kurulması: Hüfûf",
@@ -442,7 +448,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Nâfiz Paşa, Midhat Paşa",
   d:"Katîf'ten Haziran sonunda iç kesime yürüyen Osmanlı kuvvetleri, ciddi bir direnişle karşılaşmadan Lahsâ'nın merkezi Hüfûf'a ve bütün bölgeye hâkim oldu; Hüfûf camisinde cuma hutbesi padişah adına okundu.",
   ic_not:"Z. Kurşun, Belleten 63/236 (1999). Gün, Nâfiz Paşa'nın telgrafının günüdür.",
-  kaynak:"lahsa", duygu:["🎉"], yer_kon:[25.38,49.59] },
+  kaynak:"Z. Kurşun, «Basra Körfezi’nde Bir Arap Aşireti: Acman Urbanı (1820-1913)», Belleten 63/236 (1999), s. 135-137 (belleten.gov.tr/tam-metin-pdf/2498/tur)", duygu:["🎉"], yer_kon:[25.38,49.59] },
 
 { taraflar: ["osmanli"], kimlik:"m-950103","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1898-06-06", k:"kayip", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   b:"Teselya'nın tahliyesinin tamamlanması",
@@ -450,7 +456,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"II. Abdülhamid, Edhem Paşa",
   d:"1897 savaşında ele geçirilen Teselya, barış antlaşmasıyla büyük devletlerin baskısı altında Yunanistan'a bırakıldı. Osmanlı ordusu tazminat taksitlerine bağlanan tahliyeye 7 Mayıs 1898'de başladı; Bâbıâli 6 Haziran'da büyükelçilere boşaltmanın tamamlandığını bildirdi.",
   ic_not:"Z. Bay, «Hristiyan Toprağı Müslümanlara Terk Edilemez: 1897-1898 Teselya Meselesi», Kafkas Üniversitesi İlahiyat Fakültesi Dergisi (2025). Şehir şehir boşaltma günleri okunmadı; bütün Teselya kayıtları bu günü kullanır.",
-  duygu:["😔"], yer_kon:[39.64,22.42] },
+  duygu:["😔"], kaynak:"Z. Bay, «Hristiyan Toprağı Müslümanlara Terk Edilemez: 1897-1898 Teselya Meselesi», Kafkas Üniversitesi İlahiyat Fakültesi Dergisi (2025)", yer_kon:[39.64,22.42] },
 
 { taraflar: ["osmanli"], kimlik:"m-950102","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1879-03-08", k:"kazanc", etiket:["toprak-kazanc","konu-askeri","konu-diplomasi"],
   b:"Rus ordusunun Edirne'yi boşaltması",
@@ -458,7 +464,7 @@ window.OLAYLAR_EK10 = [
   kisiler:"Rauf Paşa, General Skobelev",
   d:"Berlin Antlaşması Rus askerinin Şarkî Rumeli ve Bulgaristan dışındaki Osmanlı topraklarından çekilmesini gerektiriyordu. Ocak 1878'den beri işgal altında bulunan Edirne, yeni vali Rauf Paşa'nın gelişinin ardından boşaltıldı ve şehrin idaresi yeniden Osmanlı makamlarına geçti.",
   ic_not:"Gün: H. Mevsim, «Bir Bulgar'ın Tanıklığıyla Rus İşgalindeki Edirne (1878-1879)», Tarih Araştırmaları Dergisi 39/67 (2020) s. 373-384 (P. Karapetrov'un hatıratı; Rumî/Jülyen ayrımı makalede belirtilmiyor).",
-  kaynak:"edirne", duygu:["🙂"], yer_kon:[41.68,26.56] },
+  kaynak:"H. Mevsim, «Bir Bulgar’ın Tanıklığıyla Rus İşgalindeki Edirne (1878-1879)», Tarih Araştırmaları Dergisi 39/67 (2020), s. 373-384", duygu:["🙂"], yer_kon:[41.68,26.56] },
 
 { taraflar: ["osmanli"], kimlik:"m-016128","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1877-07-19", k:"kayip", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Şıpka Geçidi'nin tahliyesi — Balkan hattının yarılması",
@@ -486,10 +492,10 @@ window.OLAYLAR_EK10 = [
   kaynak:"balkan-savasi", duygu:["⚔️"], yer_id:"Yenipazar (Novi Pazar)" },
 
 { taraflar: ["osmanli"], kimlik:"m-016858","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1912-10-23", k:"kayip", etiket:["savas","toprak-kayip","konu-askeri"],
-  b:"Şark Ordusu'nun bozgunu ve Çatalca hattına çekiliş — Kumanova ve Selânik'in kaybı", odak_yer:["Çatalca","Selanik"],
+  b:"Şark Ordusu'nun bozgunu ve Çatalca hattına çekiliş — Kumanova yenilgisi", odak_yer:["Çatalca","Selanik"],
   gun:"23 Ekim 1912", yer:"Doğu Trakya (Çatalca hattı), Kumanova, Selânik",
   kisiler:"Tahsin Paşa, Gazi Ahmed Muhtar Paşa, Kâmil Paşa",
-  d:"Osmanlı Şark Ordusu 23 Ekim 1912'de kendisinden üç kat kalabalık Bulgar ordusuna yenilerek İstanbul'un otuz kilometre batısındaki Çatalca hattına kadar çekildi; başşehir savaşın ilk ayında doğrudan tehdit altına girdi. Aynı günlerde Garp Ordusu 23-24 Ekim'de Kumanova'da Sırplar'a yenildi ve Tahsin Paşa 35.000 kişilik ordusuyla Selânik'te Yunanlılar'a teslim oldu. Bu bozgunlar üzerine 29 Ekim'de Gazi Ahmed Muhtar Paşa kabinesi istifa etti; Selânik'te sürgün hayatı süren II. Abdülhamid 1 Kasım'da İstanbul'a nakledildi. Çatalca hattı savaşın sonuna kadar tutuldu — Rumeli'nin beş yüz yıllık Osmanlı coğrafyası birkaç hafta içinde bu dar şeride indi.",
+  d:"Osmanlı Şark Ordusu 23 Ekim 1912'de kendisinden üç kat kalabalık Bulgar ordusuna yenilerek İstanbul'un otuz kilometre batısındaki Çatalca hattına kadar çekildi; başşehir savaşın ilk ayında doğrudan tehdit altına girdi. Aynı günlerde Garp Ordusu 23-24 Ekim'de Kumanova'da Sırplar'a yenildi Tahsin Paşa da 8 Kasım'da 35.000 kişilik ordusuyla Selânik'te Yunanlılar'a teslim oldu. Bu bozgunlar üzerine 29 Ekim'de Gazi Ahmed Muhtar Paşa kabinesi istifa etti; Selânik'te sürgün hayatı süren II. Abdülhamid 1 Kasım'da İstanbul'a nakledildi. Çatalca hattı savaşın sonuna kadar tutuldu — Rumeli'nin beş yüz yıllık Osmanlı coğrafyası birkaç hafta içinde bu dar şeride indi.",
   kaynak:"balkan-savasi", duygu:["😔"], kapsam_genis:true },
 // --- KUTU-H6-1015 · 0076/H-0151 — I. Balkan Savaşı: şehirlerin tek tek çıkışı (ilk 12 hafta) ---
 // Emre kararı (KARARLAR-1014 m.26): ilk 12 hafta, kaynaklı gün tablosu. Her madde yalnız KAYNAKLI

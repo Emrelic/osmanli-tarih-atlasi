@@ -301,7 +301,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   ic_not_ham_d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi; atlasta ayrı künyesi yoktur.", d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi.",
   kaynak:"Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak" },
 
-{ kimlik:"m-014240","toprak":true,  t:"1794-06-26", b:"Fleurus Muharebesi — Fransa Belçika'yı Avusturya'dan aldı", tur:"savas",
+{ kimlik:"m-014240","toprak":true,  t:"1794-06-26", odak_yer: ["Namur"], b:"Fleurus Muharebesi — Fransa Belçika'yı Avusturya'dan aldı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","avusturya-hollandasi"], yer_id:"",
   gun:"26 Haziran 1794",

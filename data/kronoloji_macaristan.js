@@ -327,11 +327,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Beatrice'in beraberinde getirdiği İtalyan sanatçı, mimar ve bilgin çevresi, Budin sarayını Alpler'in kuzeyindeki ilk büyük Rönesans merkezlerinden birine dönüştürdü; saray mimarîsi, bahçeler ve kütüphane bu evlilikten sonra hızla genişledi.",
   kaynak:"akademik: Engel (2001), s. 320-322" },
 
-{ kimlik:"m-010154","toprak":true,  t:"1485-06-01", devlet:"macaristan", b:"Mátyás'ın Viyana'yı ele geçirmesi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Viyana",
-  d:"Habsburglu III. Frederick'e karşı yürüttüğü seferde Mátyás, Fekete Ordu'suyla Viyana'yı kuşatıp ele geçirdi ve ölümüne kadar (1490) burayı fiilî ikinci başkenti olarak kullandı; Avusturya'nın büyük bölümü de bu dönemde Macar denetimine girdi. Bu, bir Macar kralının Habsburg başşehrini işgal ettiği tek dönemdi.",
-  kaynak:"akademik: Engel (2001), s. 325-328" },
 
 { kimlik:"m-010181","toprak":false,  t:"1489-01-01", devlet:"macaristan", b:"Bibliotheca Corviniana'nın Avrupa'nın önde gelen Rönesans kütüphanelerinden biri hâline gelmesi", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["kultur","bilim","konu-bilim","konu-kultur"],

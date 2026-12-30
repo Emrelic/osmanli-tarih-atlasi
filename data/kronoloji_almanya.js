@@ -526,7 +526,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"İspanya tahtı meselesi ve Bismarck'ın kışkırtıcı biçimde düzenlediği Ems Telgrafı krizinin ardından Fransa, Prusya'ya savaş ilan etti. Bismarck'ın beklediği gibi Güney Alman devletleri de Prusya'nın yanında savaşa girdi — bu ortak seferberlik, birleşmenin son adımını hazırladı.",
   kaynak:"Blackbourn — Fransa'nın 19 Temmuz 1870 savaş ilanı", yer_id:"Paris" },
 
-{ kimlik:"m-015958","toprak":false,  t:"1870-09-02", devlet:"prusya", b:"Sedan Muharebesi — III. Napolyon'un esir alınması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015958","toprak":false,  t:"1870-09-02", odak_yer: ["Reims"], devlet:"prusya", b:"Sedan Muharebesi — III. Napolyon'un esir alınması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","brandenburg-prusya","konu-askeri"],
   d:"Prusya ve müttefik Alman ordularının Sedan'da kuşattığı Fransız ordusu teslim oldu; İmparator III. Napolyon bizzat esir düştü. Yenilgi, Fransa'da İkinci İmparatorluğu devirdi ve Alman ordularının Paris'e ilerleyişinin önünü açtı.",
   kaynak:"Blackbourn — Sedan Muharebesi'nin 2 Eylül 1870 teslimiyeti", yer_kon:[49.7016,4.9438] },
@@ -541,7 +541,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Reichstag'ın kabul ettiği anayasa, imparatorluğu yirmi beş devletten oluşan federal bir yapı olarak tanımladı; evrensel erkek oyuyla seçilen Reichstag'ın yanında gerçek güç Prusya kralı-imparator ve onun atadığı şansölyede (Bismarck) toplandı. Bu \"yarı-anayasal\" denge, imparatorluğun 1918'e kadarki siyasî yapısını belirledi.",
   kaynak:"Blackbourn — İmparatorluk Anayasası'nın 16 Nisan 1871 kabulü" },
 
-{ kimlik:"m-015984","toprak":true,  t:"1871-05-10", devlet:"almanya", b:"Frankfurt Antlaşması — Alsace-Lorraine'in ilhakı", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Metz",
+{ kimlik:"m-015984","toprak":true,  t:"1871-05-10", odak_yer: ["Frankfurt"], devlet:"almanya", b:"Frankfurt Antlaşması — Alsace-Lorraine'in ilhakı", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Metz",
   etiket:["toprak-kazanc","diplomasi","alman-imparatorlugu","konu-askeri","konu-diplomasi"],
   d:"Fransa-Prusya Savaşı'nı resmen sona erdiren antlaşma, Almanya'ya Alsace ile Lorraine'in büyük kısmını (Metz dahil) ve beş milyar frank savaş tazminatı verdi. İlhak, Fransa'da kırk üç yıl sürecek bir \"revanş\" hissiyatının kaynağı oldu ve I. Dünya Savaşı'na giden gerginliklerden biri sayılır.",
   kaynak:"Blackbourn — Frankfurt Antlaşması'nın 10 Mayıs 1871 imzası; Metz'in yerlesimler.js kaydında d:'almanya' geçişi bu tarihle örtüşüyor" },

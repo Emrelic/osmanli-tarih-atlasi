@@ -1,0 +1,617 @@
+# GEZİ KUZEY — TAM BOY BAKIŞ (30.12.2026)
+
+Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler yazılıdır. `gezi_madde.js bakti` çalıştırılmadı.
+"tam boy" = resim açıldı, görünen ad/renk/boşluk maddeyle karşılaştırıldı; küçük ölçekte seçilemeyen ayrıntı teyit edilmiş sayılmaz.
+
+## habsburg
+
+- 001 1282-12-27#1 Augsburg Reichstag'inda Kral Rudolf, oglu Albrecht ve II. Rudolf'u Avusturya ve Steiermark — tam boy — ŞÜPHELİ: Třeboň (veride 1526'ya dek bohemya) Habsburg renginde görünüyor
+- 002 1282-12-27#2 Augsburg'da Rudolf oğullarını Avusturya ve Steiermark dükü yaptı — Habsburg'un Avusturya'd — tam boy
+- 003 1363-01-26#1 Margarete Maultasch Tirol'ü Habsburglara devretti — tam boy
+- 004 1500-01-01#1 Görz kontları hanedanı söndü — Görz Habsburglara geçti — tam boy
+- 005 1511-01-01#1 I. Maximilian Gradisca'yı ve Ampezzo vadisini (Cortina) Venedik'ten aldı — yetersiz: Cortina d'Ampezzo bu ölçekte seçilmiyor
+- 006 1515-07-17#1 Viyana Prensler Toplantısı — Habsburg-Jagiello çifte nişanı ve karşılıklı veraset — tam boy
+- 007 1521-04-21#1 Worms Paylaşım Antlaşması — Avusturya ülkeleri Ferdinand'a geçti — tam boy
+- 008 1526-10-23#1 I. Ferdinand Bohemya kralı seçildi (Bohemya tacı Habsburg'a geçti; Macar tacı 1526-12-17) — tam boy
+- 009 1526-10-23#2 I. Ferdinand Bohemya kralı seçildi — Bohemya tacı Habsburg'a geçti — tam boy
+- 010 1529-09-27#1 I. Viyana Kuşatması — tam boy
+- 011 1541-08-29#1 Budin'in fethiyle Macaristan üçe bölündü (Osmanlı, Habsburg, Erdel) — tam boy
+- 012 1593-06-22#1 Sisak (Kulpa) bozgunu — Bosna beylerbeyi Hasan Paşa öldü — tam boy
+- 013 1606-11-11#1 Zitvatorok Antlaşması — protokolde eşitlik tanındı — tam boy
+- 014 1626-04-25#1 Dessau: Mansfeld'in yenilgisi — tam boy
+- 015 1629-03-06#1 II. Ferdinand'ın Restitüsyon Fermanı (Restitutionsedikt) — tam boy
+- 016 1630-01-01#1 Regensburg Kurfürstentag'ı: Wallenstein'ın görevden alınması — tam boy
+- 017 1632-04-13#1 Wallenstein'ın imparatorluk ordusunun başına yeniden getirilmesi — tam boy
+- 018 1683-09-12#1 II. Viyana Kuşatması'nın bozgunu, dönüm noktası — tam boy
+- 019 1691-12-04#1 Diploma Leopoldinum — Erdel'in Habsburg monarşisi içindeki statüsü — yetersiz: Erdel çerçeve dışında (kamera Viyana'da)
+- 020 1697-10-24#1 Prens Eugène Saraybosna'yı yakıp yıktı — tam boy
+- 021 1697-10-30#1 Ryswick Barışı (İmparator–Fransa): Freiburg im Breisgau ve Breisach Avusturya'ya iade edil — yetersiz: Freiburg/Breisach adı yazılı değil
+- 022 1699-01-26#1 Karlofça ile Macaristan Habsburg'a geçti — tam boy
+- 023 1707-01-01#1 Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti — tam boy
+- 024 1718-07-21#1 Pasarofça — Belgrad ve Sırbistan Habsburg'a geçti — tam boy — ŞÜPHELİ: Habsburg Sırbistanı veride macaristan-habsburg boyalı
+- 025 1739-09-18#1 Belgrad Antlaşması — Belgrad Osmanlı'ya geri döndü — tam boy
+- 026 1743-05-12#1 Maria Theresia'nın Bohemya'da kraliyet gücünü sembolik olarak üstlenmesi (Prag taç töreni) — tam boy
+- 027 1746-09-04#1 Gonzaga'ların sönmesiyle Guastalla Dükalığı Avusturya'ya geçti — tam boy
+- 028 1759-01-01#1 Maria Theresia Bamberg'in Karintiya'daki topraklarını satın aldı — Villach ve Tarvis Avust — tam boy
+- 029 1772-08-05#1 Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı  — tam boy
+- 030 1776-07-04#1 Bukovina sınır senedi imzalandı — tam boy
+- 031 1779-05-13#1 Teschen Barışı: Innviertel Avusturya'ya geçti — yetersiz: Innviertel'de nokta yok (B-GEZI-KUZEY-3012-08)
+- 032 1804-08-11#1 II. Franz, Kutsal Roma'dan ayrı Avusturya İmparatorluğu'nu ilan etti — tam boy
+- 033 1809-10-14#1 Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya — tam boy
+- 034 1814-06-03#1 Paris antlaşması: Tirol Avusturya'ya döndü — tam boy — EMİN, borçta: Salzburg 'Almanya' (B-3012-07)
+- 035 1816-04-14#1 Münih Antlaşması: Salzburg Avusturya'ya döndü — tam boy
+- 036 1844-01-30#1 Avusturya-Bavyera Tirol-Vorarlberg sınır antlaşması — tam boy
+- 037 1846-11-11#1 Avusturya Kraków Serbest Şehri'ni ilhak etti — tam boy
+- 038 1848-03-05#1 Avusturya-Saksonya sınır antlaşması: Rumburg bölgeleri — tam boy
+- 039 1849-03-04#1 Oktroyierte Märzverfassung (Stadion Anayasası) ilan edildi — tam boy
+- 040 1854-04-24#1 Franz Joseph ile Elisabeth'in evliliği — tam boy
+- 041 1860-10-20#1 Oktoberdiplom'un çıkarılması — tam boy
+- 042 1861-02-26#1 Februarpatent'in (Şubat Patenti) çıkarılması — tam boy
+- 043 1867-05-29#1 Ausgleich (Uzlaşma) — Macar Diyeti 1867:XII sayılı kanunu kabul etti; Avusturya-Macaristan — tam boy
+- 044 1873-10-22#1 Drei-Kaiser-Abkommen: Wilhelm I'in katılımı — yetersiz: diplomasi, toprak yok
+- 045 1878-07-13#1 Berlin Kongresi — Bosna-Hersek'i işgal/idare etti — tam boy
+- 046 1881-06-18#1 Drei-Kaiser-Bündnis (üç yıl süreli gizli ittifak) — yetersiz: diplomasi, toprak yok
+- 047 1908-10-06#1 Bosna-Hersek'i ilhak etti — tam boy
+- 048 1908-10-07#1 Avusturya-Macaristan Bosna-Hersek'i ilhak etti — tam boy
+- 049 1909-01-01#1 Bosna Müslümanlarına din, vakıf ve maarif özerkliği statüsü — tam boy
+- 050 1909-02-26#1 Osmanlı-Avusturya protokolü — ilhak tazminat karşılığı tanındı — tam boy
+- 051 1910-01-01#1 Bosna-Hersek anayasası ve meclisi (Sabor) — tam boy
+- 052 1914-07-23#1 Avusturya-Macaristan Sırbistan'a ültimatom verdi — tam boy
+- 053 1914-07-28#1 Sırbistan'a savaş ilanı — I. Dünya Savaşı başladı — tam boy
+- 054 1914-08-12#1 Piłsudski'nin strzelcy birlikleri Kielce'ye girdi — tam boy
+- 055 1914-08-19#1 Polonya birlikleri Kielce'ye yeniden girdi — tam boy
+- 056 1914-11-06#1 Avusturya-Macaristan'ın Sırbistan'a üçüncü taarruzu başladı — tam boy
+- 057 1915-05-23#1 İtalya Avusturya-Macaristan'a savaş ilan etti — tam boy
+- 058 1915-07-01#1 Radom Avusturya birliklerince işgal edildi (Temmuz 1915) — tam boy
+- 059 1915-08-01#1 Lublin Avusturya-Macaristan Askerî Genel Valiliği (MGG Lublin) idaresine geçti — tam boy
+- 060 1915-08-01#2 Ruslar çekildi, Avusturya birlikleri Chełm'e girdi (Ağustos 1915) — tam boy
+- 061 1915-09-01#1 Zamość bölgesi Avusturya işgal idaresine geçti (Eylül 1915) — tam boy
+- 062 1915-10-01#1 Kielce Avusturya-Macaristan Genel Valiliği idaresine geçti — tam boy
+- 063 1916-01-13#1 Avusturya-Macaristan kuvvetleri Cetinje'ye girdi — tam boy
+- 064 1916-08-27#1 Romanya Avusturya-Macaristan'a savaş ilan etti — tam boy
+- 065 1916-10-21#1 Başbakan Stürgkh'ün Friedrich Adler tarafından öldürülmesi — tam boy
+- 066 1916-11-21#1 I. Karl'ın tahta çıkışı: Avusturya İmparatoru ve Macaristan Kralı — tam boy
+- 067 1917-03-24#1 Karl'ın Sixtus'a yazdığı ilk mektup — tam boy
+- 068 1917-10-24#1 Caporetto yarması — on ikinci Isonzo Muharebesi — tam boy
+- 069 1918-04-12#1 Karl'ın 24 Mart 1917 tarihli mektubunun yayımlanması (Sixtus Olayı) — tam boy
+- 070 1918-10-16#1 Karl'ın 'Völkermanifest' (halklara manifesto) yayımlaması — tam boy
+- 071 1918-10-24#1 Vittorio Veneto Muharebesi başladı — tam boy
+- 072 1918-10-30#1 Polonyalılar Krakov'da yönetimi ele geçirdi — tam boy — ŞÜPHELİ: Krakov 30.10'da hâlâ A-M (polonya künyesi 1918-11-11'de başlar)
+- 073 1918-11-11#1 Avusturya-Macaristan İmparatorluğu dağıldı — tam boy
+- 074 1918-11-12#1 Haliç: habsburg avusturya hâkimiyeti sona erdi (devralan kaynakta belirsiz) — tam boy — EMİN: Lvov 'Avusturya' — düzeltildi
+
+## venedik
+
+- 001 1204-04-13#1 IV. Haçlı Seferi'nde Bizans'ı yağmalayarak Ege'de geniş koloni imparatorluğu kurdu — yetersiz: kamera İtalya'da, Ege kolonileri görünmüyor
+- 002 1311-01-01#1 Pag halkı Venedik Cumhuriyeti'nin hâkimiyetini gönüllü tanıdı — yetersiz: Pag adası bu ölçekte rengi zor seçiliyor
+- 003 1313-01-01#1 Pag'ın Venedik hâkimiyeti sona erdi, ada yeniden Macar-Hırvat krallığına döndü — yetersiz: Pag adası bu ölçekte rengi zor seçiliyor
+- 004 1331-01-01#1 Pula Venedik idaresine girdi — tam boy
+- 005 1345-01-01#1 Pag yeniden Venedik hâkimiyetini tanıdı — tam boy
+- 006 1355-06-01#1 Milano antlaşması: Venedik ve Cenova birbirine saldırmamayı taahhüt etti — tam boy
+- 007 1386-01-01#1 Korfu (Kerkyra) Venedik'e bağlandı — tam boy
+- 008 1392-01-01#1 Draç, Thopia hanedanından Venedik'e bırakıldı — tam boy
+- 009 1404-01-01#1 Belluno ve Feltre Venedik'e geçti — tam boy
+- 010 1404-03-22#1 Venedik'te Cenova ile ilk uzlaşma: Cenova zararları tazmin etmeyi taahhüt etti — yetersiz: diplomasi, toprak yok
+- 011 1405-11-17#1 Venedik Padova'yı aldı — Carrara senyörlüğünün sonu — tam boy
+- 012 1406-06-28#1 Cenova Barışı: karşılıklı tüccar tazminatı öngören uzlaşma — yetersiz: diplomasi, toprak yok
+- 013 1407-01-01#1 İnebahtı Venedik'in eline geçti — tam boy
+- 014 1463-01-01#1 Osmanlı ile ilk büyük savaş — Arnavutluk ve Mora çekişmesi (1479'a dek) — tam boy
+- 015 1466-01-01#1 Osmanlı-Venedik Savaşı'nda Venedikliler Osmanlı hâkimiyetindeki Atina'yı yağmaladı — tam boy — ŞÜPHELİ: Eğriboz 'Negroponte' ayrı renk (Venedik değil)
+- 016 1473-01-01#1 Venedik Gradisca'yı Osmanlı akınlarına karşı kale yaptı — tam boy
+- 017 1474-08-28#1 İşkodra kuşatması sonuçsuz kaldı — Osmanlı kuşatmayı kaldırdı — tam boy
+- 018 1479-01-25#1 İstanbul Antlaşması — Arnavutluk/İşkodra Osmanlı'da kaldı — tam boy
+- 019 1489-02-26#1 Kıbrıs Krallığı'nı devraldı (Lüzinyan hanedanının sonu) — tam boy
+- 020 1503-05-20#1 Doge Loredan 1502 antlaşmasını onayladı — Osmanlı-Venedik savaşı resmen bitti — tam boy
+- 021 1510-02-24#1 Papa II. Julius Venedik'i aforozdan çıkardı — Cambrai Ligi çözülmeye başladı — tam boy
+- 022 1517-01-17#1 Venedik birlikleri Verona'ya girdi — Cambrai savaşlarının toprak kaybı kapandı — tam boy
+- 023 1537-09-06#1 Korfu kuşatması kaldırıldı — ada Venedik'te kaldı — tam boy
+- 024 1538-01-01#1 Venedikliler Dalmaçya'da Ostrovica, Obrovac ve Scardona'yı aldı, Osmanlı da Nadin'i ele ge — tam boy
+- 025 1569-05-31#1 Marcantonio Bragadin Kıbrıs kaptanı seçildi — tam boy
+- 026 1571-01-01#1 Bar (Antivari) ve Ülgün (Dulcigno) Venedik'ten alındı — Arnavut kıyısında fetih tamamlandı — tam boy
+- 027 1571-08-01#1 Kıbrıs Osmanlı'ya düştü (İnebahtı zaferine rağmen) — tam boy
+- 028 1571-08-17#1 Marcantonio Bragadin'in idamı (Magosa) — tam boy
+- 029 1571-10-03#1 Magosa'nın teslimi ve Bragadin'in ölümü haberi Kutsal Lig donanmasına ulaştı — tam boy
+- 030 1592-01-01#1 Split'te Bosna ticaretine açık liman (scala) kuruldu — tam boy
+- 031 1638-01-01#1 Venedik donanması Avlonya'ya saldırdı — tazminatla kapanan kriz — tam boy
+- 032 1646-05-01#1 Tommaso Morosini savaşın ilk büyük deniz muharebesini kazandı — tam boy
+- 033 1651-07-10#1 Naksa-Paros açıklarında Venedik donanması Osmanlı ikmal filosunu karşıladı (Triò) — tam boy
+- 034 1654-05-13#1 Çanakkale Boğazı önünde Venedik-Osmanlı çatışması — Osmanlı takviyesini Kandiye'ye geçirme — tam boy
+- 035 1655-06-21#1 Boğaz önünde 17 saatlik deniz muharebesi — tam boy
+- 036 1657-05-03#1 Mocenigo Sakız kanalında Osmanlı donanmasına karşı ilk zaferini kazandı — tam boy
+- 037 1657-08-30#1 Francesco Morosini deniz başkomutanı seçildi — tam boy
+- 038 1660-07-01#1 Este dükü komutasında Fransız seferi Girit sularına geldi; Hanya'yı geri alma girişimi baş — tam boy
+- 039 1667-01-02#1 Morosini ikinci kez deniz başkomutanı atandı; Kandiye'yi savunmaya gitti — tam boy
+- 040 1668-03-08#1 Morosini Standia önünde Osmanlı gemilerine karşı zafer kazandı (8-9 Mart 1668 gecesi) — tam boy
+- 041 1669-08-27#1 Morosini savaş meclisine Kandiye'nin teslim edilmesi gerektiğini bildirdi — tam boy
+- 042 1669-09-27#1 Kandiye'nin düşüşüyle Girit kaybedildi — yetersiz: resim 'MADDE YOK' damgalı; venedik-ek2/001 de kıta ölçeğinde, boya yüklenirken
+- 043 1670-09-19#1 Morosini hakkında Kandiye'nin teslimi yüzünden dava açıldı — tam boy
+- 044 1671-05-08#1 Venedik sınır komiseri Battista Nani Spalato'da göreve başladı (ilk mektubu) — tam boy
+- 045 1671-10-25#1 Nani sınır tespitinin tamamlandığını Senato'ya bildirdi — 1671 Dalmaçya sınırı (Linea Nani — tam boy
+- 046 1684-01-01#1 Venedikliler Dalmaçya cephesinde pek çok kaleyi zaptetti — tam boy
+- 047 1684-03-11#1 Francesco Morosini Venedik'in kaptan-ı derya (capitano generale da Mar) seçildi — Mora sav — tam boy
+- 048 1685-08-11#1 Kutsal İttifak Savaşı'nda Mora'yı fethetti (1699'a dek) — yetersiz: kamera Venedik'te, Mora görünmüyor
+- 049 1686-06-07#1 Morosini eski Navarin kalesini (Paleokastro) aldı — tam boy — EMİN (veri boşluğu): Navarin noktası yok, 1686-07-10'a dek Osmanlı görünüyor
+- 050 1686-06-14#1 Venedik yeni Navarin kalesini de aldı — Navarin tümüyle Venedik'te — tam boy — EMİN (veri boşluğu): Navarin 'Venedik'te' deniyor, harita Osmanlı
+- 051 1687-07-01#1 İnebahtı, komşu kalelerle birlikte Venedik'e teslim oldu — tam boy
+- 052 1687-09-21#1 Morosini Atina'yı kuşattı — tam boy
+- 053 1688-04-03#1 Morosini oybirliğiyle Venedik dojluğuna seçildi — yetersiz: tören/seçim, toprak yok
+- 054 1690-01-11#1 Morosini Mora zaferlerinin ardından Venedik'e döndü, Lido'da bucintoro ile karşılandı — tam boy
+- 055 1693-05-26#1 Doge Morosini filonun başında Venedik'ten yeniden denize açıldı — tam boy
+- 056 1694-01-06#1 Francesco Morosini Nauplia'da öldü — tam boy
+- 057 1699-01-26#1 Karlofça ile Mora resmen Venedik'e bağlandı — tam boy
+- 058 1715-09-01#1 Ayamavra (Lefkada) yeniden Osmanlı hâkimiyetine geçti — tam boy
+- 059 1715-09-07#1 Osmanlı, Mora'yı geri aldı — tam boy
+- 060 1718-06-16#1 Pasarofça'da Osmanlı-Venedik ilk görüşmesi — Venedik tüm kayıplarının iadesini istedi — tam boy
+- 061 1779-01-14#1 Paolo Renier doge seçildi (119. doge) — tam boy
+- 062 1784-03-06#1 Angelo Emo Tunus'a gönderilen filonun olağanüstü kaptanı (capitano straordinario) atandı — tam boy
+- 063 1786-03-06#1 Emo'nun Sfax'a 1786 bombardımanları başladı (6, 18, 22 Mart, 30 Nisan, 4 Mayıs) — tam boy
+- 064 1789-02-14#1 Doge Paolo Renier öldü — tam boy — EMİN (arayüz): lejantta 1789'da 'Avusturya-Macaristan'
+- 065 1789-05-09#1 Ludovico Manin ilk oylamada doge seçildi — son doge (120.) — tam boy — EMİN (arayüz): lejantta 1789'da 'Avusturya-Macaristan'
+- 066 1792-03-01#1 Amiral Angelo Emo Malta'da öldü — yetersiz: kişi maddesi
+- 067 1797-04-17#1 Verona'da Fransızlara karşı ayaklanma (Verona Paskalyası, Pasque veronesi) — yetersiz: kıta ölçeği
+- 068 1797-04-29#1 Fransız birlikleri Venedik lagününün kıyısına ulaştı — tam boy
+- 069 1797-05-04#1 Büyük Konsey Bonaparte'ın Marghera şartlarını kabul etti (üç Devlet Engizisyoncusu ve Pizz — tam boy
+- 070 1797-05-12#1 Napolyon Cumhuriyet'e son verdi, Campo Formio ile Avusturya'ya bırakıldı — tam boy
+- 071 1797-05-16#1 Venedik–Fransa barış antlaşması (müzakereler Milano yakınında, 9-16 Mayıs) — tam boy
+
+## lehistan
+
+- 001 1569-07-01#1 Lublin Birliği ile Polonya-Litvanya birleşti — tam boy
+- 002 1569-07-01#2 Haliç: Polonya Krallığı (Birlik Öncesi) → Lehistan-Litvanya Birliği — tam boy
+- 003 1573-05-12#1 Seçim sejmi, seçilecek kralı bağlayan Henrik Maddeleri'ni kabul etti — yetersiz: resim 'MADDE YOK' damgalı
+- 004 1579-08-30#1 Lehistan-Litvanya Polotsk'u geri aldı — yetersiz: resim 'MADDE YOK' damgalı
+- 005 1620-09-01#1 Osmanlı ile Hotin/Ţuţora savaşları başladı — yetersiz: Ţuţora/Hotin savaşı haritada işaretsiz
+- 006 1655-07-21#1 İsveç istilası ("Tûfan"/Potop) ülkeyi harabeye çevirdi — tam boy
+- 007 1667-02-09#1 Andrusovo: Sağ Yaka Lehistan'a döndü (Bila Tserkva, Fastov, Kaniv, Çerkasi, Uman, Vinnitsa — tam boy
+- 008 1672-10-18#1 Bucaş Antlaşması — Podolya Osmanlı'ya geçti — tam boy
+- 009 1683-09-12#1 Jan Sobieski, II. Viyana kuşatmasını kırdı — yetersiz: resim 'MADDE YOK' damgalı
+- 010 1686-05-16#1 Ebedî Barış: Polonya Kiev'i ve sol yaka Ukrayna'yı Rusya'ya bıraktı — yetersiz: kamera Moskova'da, Kiev görünmüyor
+- 011 1699-01-26#1 Karlofça — Podolya geri alındı — tam boy — Kamaniçe Osmanlı: veride teslim 1699-09-22 (kaynaklı), kusur değil
+- 012 1699-01-26#2 Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü — tam boy
+- 013 1733-09-12#1 Stanisław Leszczyński Varşova'da ikinci kez kral seçildi (II. August'ın ölümünden sonra) — tam boy
+- 014 1733-10-05#1 III. August azınlık seçmenle kral seçildi (Lehistan Veraset Savaşı) — tam boy
+- 015 1764-09-07#1 Stanisław August Poniatowski son kral seçildi — yetersiz: resim 'MADDE YOK' damgalı
+- 016 1772-08-05#1 Birinci Paylaşım — Rusya, Prusya ve Avusturya toprak aldı — tam boy
+- 017 1773-09-30#1 Polonya meclisi birinci paylaşmayı onayladı — tam boy
+- 018 1791-05-03#1 3 Mayıs Anayasası ilan edildi — Avrupa'nın ilk yazılı anayasası — yetersiz: resim 'MADDE YOK' damgalı
+- 019 1793-01-23#1 İkinci Paylaşım ile ülke küçüldü — tam boy
+- 020 1795-10-24#1 Üçüncü Paylaşım ile devlet ortadan kalktı — tam boy
+
+## macaristan
+
+- 001 1000-01-01#1 I. István (İstván), Roma'dan taç giyerek Hıristiyan krallığı kurdu — tam boy — 1000 yılı: Macaristan dışı geniş boyasız alan (1281 öncesi kapsam)
+- 002 1290-07-10#1 IV. (Kun) László'nın kendi Kuman muhafızları tarafından öldürülmesi — yetersiz: kişi ölümü, toprak yok
+- 003 1301-01-14#1 III. András'ın ölümüyle Árpád hanedanı sona erdi, seçimli krallık dönemi başladı — tam boy
+- 004 1301-01-14#2 III. András'ın ölümü ve Árpád hanedanının sona ermesi — tam boy
+- 005 1308-11-27#1 Károly Róbert'in (I. Károly, Anjou hanedanı) genel kabulle kral ilan edilmesi — tam boy
+- 006 1312-06-15#1 Rozgony Muharebesi — Csák Máté'nin gücünün kırılması — yetersiz: muharebe, toprak yok
+- 007 1335-11-19#1 Visegrád Kongresi — Macaristan, Bohemya ve Lehistan krallarının buluşması — tam boy
+- 008 1342-07-16#1 I. (Büyük) Lajos'un tahta çıkışı — tam boy
+- 009 1351-12-11#1 I. Lajos'un büyük yasası — soylu ayrıcalıklarının genelleştirilmesi ve 'aviticitas' — tam boy
+- 010 1367-01-01#1 Pécs Üniversitesi'nin kurulması — Macaristan'ın ilk yükseköğretim kurumu — yetersiz: kurum maddesi
+- 011 1370-02-17#1 Lajos'un Lehistan tacını da alması — kişisel birlik — tam boy
+- 012 1382-09-11#1 I. (Büyük) Lajos'un ölümü — tam boy
+- 013 1387-03-31#1 Luxemburglu Zsigmond (Sigismund) tahta çıktı — tam boy
+- 014 1387-03-31#2 Luxemburglu Zsigmond'un kral seçilmesi — tam boy
+- 015 1396-09-25#1 Niğbolu Haçlı Seferi'ne öncülük etti — tam boy
+- 016 1396-09-25#2 Niğbolu Savaşı — Haçlı ordusunun bozgunu — tam boy
+- 017 1404-04-06#1 Placetum regium — kraliyet onayı olmadan papalık fermanlarının yürürlüğe girmemesi — yetersiz: yasa maddesi
+- 018 1408-12-12#1 Ejderha Nişanı'nın (Societas Draconistarum) kurulması — tam boy
+- 019 1410-09-20#1 Zsigmond'un Kutsal Roma Kralı seçilmesi — tam boy
+- 020 1414-11-05#1 Konstanz Konsili'nin açılması — Zsigmond'un Büyük Skizma'ya son verme girişimi — tam boy
+- 021 1433-05-31#1 Zsigmond'un Roma'da Kutsal Roma İmparatoru taç giymesi — tam boy
+- 022 1437-07-06#1 Bobâlna Köylü Ayaklanması ve Erdel'de Üç Millet İttifakı'nın (Unio Trium Nationum) kurulma — tam boy
+- 023 1437-12-09#1 Zsigmond'un ölümü — tam boy
+- 024 1441-01-01#1 Hunyadi János'un Erdel voyvodalığına ve Güney sınırı kumandanlığına atanması — tam boy
+- 025 1443-01-01#1 Uzun Sefer'in (Long Campaign) başlaması — tam boy
+- 026 1443-12-12#1 Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi — tam boy
+- 027 1444-11-10#1 Varna Savaşı — Macar-Leh Kralı I. Ulászló'nun ölümü — tam boy
+- 028 1446-06-05#1 Hunyadi János'un Macaristan naibi (kormányzó) seçilmesi — tam boy
+- 029 1448-10-17#1 İkinci Kosova Savaşı — tam boy
+- 030 1456-07-22#1 Belgrad'ı savunarak II. Mehmed'i geri püskürttü — tam boy
+- 031 1456-07-22#2 Nándorfehérvár (Belgrad) Kuşatmasının püskürtülmesi — tam boy
+- 032 1456-08-11#1 Hunyadi János'un veba salgınında ölümü — tam boy
+- 033 1457-03-16#1 László Hunyadi'nin idamı — V. László'nun tertibi — tam boy
+- 034 1458-01-24#1 Hunyadi Mátyás (Corvinus) tahta çıktı, altın çağ başladı — tam boy
+- 035 1458-01-24#2 Hunyadi Mátyás'ın (Mátyás Corvinus) kral seçilmesi — tam boy
+- 036 1463-12-16#1 Macar Kralı Mátyás Yayça'yı aldı — kuzey Bosna'da Macar banlığı — tam boy
+- 037 1464-03-29#1 Mátyás'ın Székesfehérvár'da (İstolni Belgrad) taç giymesi — tam boy
+- 038 1465-06-01#1 Pozsony Üniversitesi'nin (Academia Istropolitana) kurulması — yetersiz: kurum maddesi
+- 039 1467-01-01#1 Mátyás'ın vergi reformu — 'kapu adı' (hane) vergisinin genelleştirilmesi — tam boy
+- 040 1471-01-01#1 Fekete Ordu'nun (Fekete Sereg) daimi ücretli ordu olarak kurumsallaşması — tam boy
+- 041 1473-06-05#1 Macaristan'ın ilk matbaası — Hess András'ın Buda'da 'Chronica Hungarorum'u basması — yetersiz: kurum maddesi
+- 042 1476-12-15#1 Mátyás'ın Nápoli Prensesi Beatrice ile evlenmesi ve saraya İtalyan Rönesansı'nın girişi — tam boy
+- 043 1479-01-01#1 Olmütz antlaşmaları: Moravya, Silezya ve Lusatya Matthias Corvinus'a — tam boy — ŞÜPHELİ: Moravya/Silezya 1479'da 'Matthias'a' deniyor, harita Bohemya boyuyor
+- 044 1485-06-01#1 Mátyás'ın Viyana'yı ele geçirmesi — tam boy — EMİN: Viyana Habsburg görünüyor, veriye isg eklendi (koşudan sonra görünür)
+- 045 1489-01-01#1 Bibliotheca Corviniana'nın Avrupa'nın önde gelen Rönesans kütüphanelerinden biri hâline ge — yetersiz: kurum maddesi
+- 046 1490-04-06#1 Mátyás'ın ölümüyle Jagiellon hanedanı tahta geçti, merkezi otorite zayıfladı — tam boy
+- 047 1490-04-06#2 Mátyás Corvinus'un ölümü — tam boy
+- 048 1490-07-15#1 II. Ulászló'nun (Jagiellon) kral seçilmesi — tam boy
+- 049 1514-05-01#1 Dózsa György köylü ayaklanmasının başlaması — tam boy
+- 050 1514-07-15#1 Dózsa György köylü isyanı bastırıldı, feodal baskı ve askerî zaaf arttı — tam boy
+- 051 1514-07-20#1 Dózsa György'nin idamı — tam boy
+- 052 1516-03-13#1 II. Lajos'un on yaşında tahta çıkışı — tam boy
+- 053 1517-01-01#1 Werbőczy István'ın 'Tripartitum'unun yayımlanması — tam boy
+- 054 1521-08-29#1 Kanunî, Belgrad'ı fethetti — güney savunma hattı çöktü — tam boy
+- 055 1521-08-29#2 Nándorfehérvár'ın (Belgrad) Osmanlı'ya düşmesi — tam boy
+- 056 1526-08-29#1 Mohaç'ta II. Layoş öldü, taht boşaldı — tam boy
+- 057 1526-11-10#1 Soylular János Szapolyai'yi kral seçti; Osmanlı onun krallığını tâbi olması kaydıyla tanıd — tam boy
+- 058 1527-01-01#1 Cetin Meclisi'nde Hırvat soylularının bir kısmı I. Ferdinand'ı kral seçti; Slavonya soylul — tam boy
+
+## macaristan-habsburg
+
+- 001 1526-12-17#1 I. Ferdinand, Habsburg hanedanından ilk Macar kralı olarak seçildi (rakip kral Szapolyai J — tam boy — Ferdinand/Szapolyai iki kral durumu gorunuyor
+- 002 1526-12-17#2 I. Ferdinand'ın da kral seçilmesi — iki kral dönemi — tam boy
+- 003 1541-08-29#1 Budin'in Osmanlı'ya düşmesiyle ülke üçe bölündü: Kraliyet Macaristanı, Osmanlı Budin Eyale — tam boy
+- 004 1541-08-29#2 Budin'in Osmanlı tarafından fethi — ülkenin üçe bölünmesi — tam boy
+- 005 1552-09-04#1 Eğri Kalesi'nin savunması — Dobó István'ın direnişi — tam boy
+- 006 1566-09-07#1 Sigetvár Kuşatması ve Kanuni'nin ölümü — tam boy
+- 007 1590-07-20#1 Vizsoly İncili'nin basımı — tam Macarca Kutsal Kitap — yetersiz: toprak disi (kitap basimi)
+- 008 1594-01-01#1 Habsburg kuvvetleri Nógrád kalesini Osmanlı'dan geri aldı — tam boy
+- 009 1604-10-15#1 Bocskai İstván ayaklanmasının başlaması — tam boy
+- 010 1606-06-23#1 Viyana Barışı — Bocskai'nin din ve anayasal haklarının tanınması — tam boy
+- 011 1606-11-11#1 Zitvatorok Antlaşması — tam boy
+- 012 1671-04-30#1 Wesselényi Tertibi'nin bastırılması ve Macar anayasasının askıya alınması — tam boy
+- 013 1678-09-13#1 Thököly İmre'nin Kuruc hareketinin başına geçmesi — tam boy
+- 014 1683-10-27#1 Estergon, Parkan zaferinden sonra Jan Sobieski ve Habsburg müttefiklerince Osmanlı'dan alı — tam boy
+- 015 1685-08-19#1 Nógrád kalesi Osmanlı'dan geri alındı; Çonka Bey barut kulesi patlayınca kaleyi boşalttı — tam boy
+- 016 1686-09-02#1 Kutsal İttifak ordusu Budin'i geri aldı — tam boy
+- 017 1686-09-02#2 Budin'in Habsburglar tarafından geri alınması — tam boy
+- 018 1687-08-12#1 İkinci Mohaç (Harsány) zaferi — tam boy
+- 019 1687-12-09#1 Pressburg Diyeti — Macar tacının Habsburg hanedanında kalıtsallaşması — tam boy
+- 020 1697-09-11#1 Zenta zaferi — tam boy
+- 021 1699-01-26#1 Karlofça Antlaşması ile Osmanlı, Macaristan'dan (Temeşvar hariç) kesin olarak çekildi — tam boy
+- 022 1699-01-26#2 Karlofça Antlaşması — Macaristan'ın Habsburg tacında bütünleşmesi — tam boy
+- 023 1703-06-07#1 II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması — yetersiz: yakin zum; Macaristan batisi cercevede yok
+- 024 1707-06-13#1 Ónod Diyeti — Habsburg hanedanının tahttan indirildiğinin ilanı — tam boy
+- 025 1708-08-03#1 Trencsén Muharebesi — Rákóczi'nin dönüm noktası bozgunu — tam boy
+- 026 1711-02-21#1 Rákóczi'nin sürgüne gitmesi — tam boy
+- 027 1711-04-29#1 Szatmár Barışı — tam boy
+- 028 1720-01-01#1 Bácska ve Bánát'a Alman (Schwaben) göçmenlerin iskânının başlaması — tam boy
+- 029 1723-06-19#1 Macar Diyeti'nin Pragmatik Yaptırım'ı onaylaması — tam boy
+- 030 1735-06-22#1 Selmecbánya Maden Akademisi'nin kurulması — yetersiz: toprak disi
+- 031 1738-01-01#1 Büyük veba salgınının Güney Macaristan'ı vurması — yetersiz: salgin; cografi iddia renkten okunmaz
+- 032 1741-06-25#1 Maria Theresia'nın Pressburg'da Macar tacıyla taç giymesi — tam boy
+- 033 1741-09-11#1 Macar Diyeti'nin 'Vitam et sanguinem' desteği — Maria Theresia'ya silahlı yemin — tam boy
+- 034 1777-08-22#1 Ratio Educationis'in yayımlanması — ilk modern eğitim reformu — tam boy
+- 035 1784-05-11#1 II. József'in Macarcayı idare dilinden kaldırıp Almancayı getirmesi — tam boy
+- 036 1790-01-28#1 II. József'in ölüm döşeğinde reformlarını geri alması — tam boy
+- 037 1795-05-20#1 Martinovics Ignác ve Macar Yakobenlerinin idamı — tam boy
+- 038 1811-01-01#1 Kazinczy Ferenc'in 'nyelvújítás' (dil yenileme) hareketinin doruğa çıkması — tam boy
+- 039 1825-11-11#1 Széchenyi István'ın Macar Bilimler Akademisi için bağışını duyurması — tam boy
+- 040 1830-01-01#1 Széchenyi'nin 'Hitel' (Kredi) adlı eserinin yayımlanması — tam boy
+- 041 1831-08-01#1 Doğu Slovakya kolera isyanı — tam boy
+- 042 1836-05-25#1 Macarcanın kısmen resmî dil olarak kabul edilmesi (1836 Dil Yasası) — tam boy
+- 043 1837-08-22#1 Pesti Nemzeti Színház'ın (Ulusal Tiyatro) açılışı — tam boy
+- 044 1844-07-02#1 'Himnusz'un (Macar millî marşı) bestelenmesi — tam boy
+- 045 1844-11-13#1 Macarcanın tam resmî devlet dili ilan edilmesi — tam boy
+- 046 1848-03-15#1 1848 Macar Devrimi başladı (1849'da Rus yardımıyla bastırıldı) — tam boy
+- 047 1848-03-15#2 Pest Devrimi — 12 Nokta ve basın özgürlüğü — tam boy
+- 048 1848-04-11#1 Nisan Yasaları'nın (April Laws) onaylanması — tam boy
+- 049 1848-09-29#1 Pákozd Muharebesi — Hırvat Ban'ı Jelačić'in bozgunu — tam boy
+- 050 1849-01-05#1 Habsburg ordusunun Pest-Budin'i işgali — tam boy
+- 051 1849-04-14#1 Debrecen'de Habsburg hanedanının hal'i ve bağımsızlığın ilanı — tam boy
+- 052 1849-08-13#1 Világos'ta teslim — ayaklanmanın Rus yardımıyla bastırılması — tam boy
+- 053 1849-10-06#1 Aradi Vértanúk — on üç Macar generalinin idamı — tam boy
+- 054 1850-01-01#1 Bach döneminin merkezîleştirici idaresinin kurulması — tam boy
+- 055 1854-03-02#1 Urbéri kárpótlás — serflik tazminatının yasal çerçevesinin tamamlanması — tam boy
+- 056 1859-06-24#1 Solferino bozgununun Bach sisteminin çöküşünü hızlandırması — yetersiz: muharebe yeri Solferino etiketsiz
+- 057 1861-04-02#1 Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi — tam boy
+- 058 1866-07-03#1 Königgrätz bozgununun Ausgleich'i kaçınılmaz kılması — tam boy
+- 059 1867-02-17#1 Andrássy Gyula'nın Macaristan başbakanı olması — tam boy — SUPHELI: 1867-02-17'de harita etiketi 'Avusturya-Macaristan' (Ausgleich maddesi 1867-05-29); adlandirma esigi olculmedi
+- 060 1867-05-29#1 Ausgleich (Uzlaşma): Macar Diyeti 1867:XII sayılı kanunu kabul etti, Avusturya-Macaristan  — tam boy
+- 061 1867-05-29#2 Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması — tam boy
+- 062 1867-06-08#1 I. Ferenc József'in Budin'de Macar kralı olarak taç giymesi — tam boy
+- 063 1867-12-14#1 1867 Yahudi Emansipasyon Yasası — tam boy
+- 064 1868-11-01#1 Magyar Államvasutak'ın (MÁV, Macar Devlet Demiryolları) kurulması — tam boy
+- 065 1868-11-17#1 Hırvat-Macar Uzlaşması (Nagodba) — tam boy
+- 066 1868-12-06#1 1868 Milliyetler Kanunu — tam boy
+- 067 1873-05-09#1 Viyana borsa çöküşünün Macar ekonomisine sıçraması — tam boy
+- 068 1873-11-17#1 Buda, Óbuda ve Pest'in birleşerek Budapeşte'yi oluşturması — tam boy
+- 069 1875-01-01#1 Tisza Kálmán'ın Liberal Parti'yi kurup on beş yıllık iktidarını başlatması — tam boy
+- 070 1875-11-14#1 Liszt Ferenc Zeneakademisi'nin (Müzik Akademisi) kurulması — tam boy
+- 071 1878-01-01#1 Avusturya-Macaristan Gümrük ve Ticaret Birliği'nin on yıllık yenilenmesi — tam boy
+- 072 1896-05-02#1 Kontinental Avrupa'nın ilk yeraltı metrosunun (Földalatti) Budapeşte'de açılışı — tam boy
+- 073 1896-05-02#2 Macar Millî Bin Yılı (Millennium) sergisinin açılışı — tam boy
+- 074 1904-01-01#1 Országház'ın (Macar Parlamento Binası) tamamlanması — tam boy
+- 075 1905-01-19#1 1905 seçim krizi — Ferenc József'in genel oy tehdidiyle Liberal Parti'ye baskısı — tam boy
+- 076 1908-01-01#1 'Nyugat' (Batı) edebiyat dergisinin çıkışı — Macar modernizminin başlangıcı — tam boy
+- 077 1914-07-28#1 Avusturya-Macaristan'ın Sırbistan'a savaş ilanı — tam boy
+- 078 1916-12-30#1 IV. Károly'ın (I. Karl) Budapeşte'de Macaristan Kralı olarak taç giymesi — tam boy
+- 079 1918-10-31#1 Aster Devrimi (Őszirózsás forradalom) — Károlyi Mihály'nın iktidara gelmesi — tam boy
+- 080 1918-11-13#1 Belgrad Mütarekesi — Macaristan ile savaşın son mütarekesi — tam boy
+- 081 1918-11-16#1 I. Dünya Savaşı sonrası cumhuriyet ilan edildi — tam boy — liste notu: odak kamerasi bu gunde kurulamadi; resim yine de Macaristan Cumhuriyeti'ni gosteriyor
+
+## rusya
+
+- 002 1556-01-01#1 Astrahan Hanlığı ilhak edildi — tam boy
+- 003 1563-01-01#1 Rus ordusu Polotsk'u aldı — tam boy — madde 1563-01-01 (yil), veri 1563-02-15: haritada Polotsk henuz Litvanya; yil hassasiyeti
+- 004 1569-01-01#1 Osmanlı ile ilk çatışma — Astrahan seferi — tam boy
+- 039 1681-01-01#1 Kāsım Hanlığı tarihe karıştı — tam boy
+- 041 1696-07-18#1 I. Petro Azak'ı aldı — tam boy
+- 047 1711-01-01#1 Antsiferov-Kozyrevsky seferiyle Şumşu ve Paramuşir'deki Ainu toplulukları Rus Kazak haraç  — tam boy
+- 048 1711-07-21#1 Prut'ta Osmanlı'ya yenildi, Azak geri verildi — tam boy
+- 061 1743-08-18#1 Åbo Antlaşması — Lappeenranta ve Kymi nehri doğusu Rusya'ya geçti — tam boy
+- 063 1764-11-21#1 Hetman makamı kaldırıldı: Çernigov, Baturin, Poltava, Lubnı, Novgorod-Seversk Rus idaresin — tam boy
+- 065 1774-07-21#1 Küçük Kaynarca — Kırım bağımsız, Karadeniz'de donanma hakkı kazanıldı — tam boy
+- 066 1775-06-16#1 Rus ordusu Zaporog Seç'ini yıktı: Zaporojye Seçi, Hortiça, Bazavluk, Mıkıtın Rog (Nikopol) — tam boy
+- 067 1783-04-19#1 Kırım'ı ilhak etti — tam boy
+- 069 1793-01-23#1 İkinci Taksim: Rusya Rivne, Minsk, Kamaniçe, Bar, Vinnitsa, Braslav, Bila Tserkva'yı; Prus — tam boy
+- 070 1795-10-24#1 Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, — tam boy
+- 072 1796-05-21#1 Zubov seferi: Rus kuvvetleri Derbend'i işgal etti — tam boy
+- 073 1796-06-26#1 Zubov seferi: Rus kuvvetleri Bakü ve Kuba'ya girdi — tam boy — Kuba 06-26'da taranmamis (isg 06-27; madde 06-26) — bir gunluk fark
+- 074 1796-10-18#1 Zubov Yeni Şemâhî'ye ulaştı — Şirvan Rus işgaline girdi — tam boy
+- 075 1796-12-24#1 Rimski-Korsakov Gence'yi işgal etti — tam boy
+- 076 1797-01-26#1 Üçüncü paylaşmanın kesin düzenlemesi — tam boy
+- 077 1797-02-16#1 Rus kuvvetleri Zakafkasya'dan çekildi — 1796 işgali sona erdi — tam boy
+- 078 1803-01-01#1 Megrelya (Dadyan beyliği) Rusya ile birleşti — tam boy
+- 079 1803-01-07#1 Georgievsk Antlaşması: Talış Hanlığı tamamen Rus himayesine girdi — tam boy
+- 080 1805-05-26#1 Kürekçay Antlaşması: Karabağ Hanlığı Rus tâbiliğine girdi — tam boy
+- 081 1805-06-02#1 Şeki Hanı Selim Han Rus hükümranlığını kabul etti — tam boy
+- 082 1806-01-06#1 Şirvanlı Mustafa Han Rus tâbiliğini kabul etti — tam boy
+- 083 1806-07-01#1 Gudoviç Derbend'i aldı — Derbend Rusya'ya katıldı — tam boy
+- 084 1806-10-15#1 Rus kuvvetleri Bakü'yü aldı — Bakü Hanlığı ilga edildi — tam boy
+- 085 1810-02-17#1 Rusya Abhazya'nın kendisine bağlandığını ilan etti — tam boy
+- 086 1812-05-28#1 Bükreş Antlaşması ile Besarabya alındı — tam boy — SUPHELI: 1812-05-28 resminde Besarabya hala Bogdan renginde; veri o gunden rusya
+- 087 1819-01-01#1 Şeki Hanlığı Rusya'ya ilhak edildi — tam boy
+- 088 1820-08-31#1 Ermolov'un baskısıyla Şirvan Hanı Mustafa Han İran'a kaçtı; Şirvan Hanlığı ilga edildi — tam boy
+- 089 1822-01-01#1 Karabağ Hanlığı çar fermanıyla lağvedildi — tam boy
+- 090 1825-02-28#1 İngiliz–Rus Sözleşmesi — Rus Amerikası ile İngiliz toprakları arasında 141. meridyen — yetersiz: kamera Avrupa'da; Alaska siniri gorunmuyor
+- 091 1826-01-01#1 Talış Hanlığı ilga edildi — tam boy
+- 092 1827-01-23#1 Balkar beyleri Rus uyrukluğuna girdi — tam boy
+- 093 1827-07-08#1 Paskeviç Nahçıvan'a girdi — Nahçıvan Rus işgaline girdi — tam boy
+- 094 1827-10-01#1 Rus kuvvetleri Tebriz'e girdi; Hoy da Rus saldırısına uğradı — tam boy — SUPHELI: Tebriz 10-01'de taranmamis (madde ay hassasiyeti, isg 10-25)
+- 095 1827-10-13#1 Paskeviç Revan Kalesi'ni aldı — tam boy
+- 096 1828-02-01#1 Ruslar Erdebil'i işgal etti — tam boy
+- 097 1828-04-02#1 Revan ve Nahçıvan hanlıkları kaldırıldı — Ermeni vilayeti kuruldu — tam boy
+- 098 1828-11-03#1 Karaçay, Hasavka yenilgisinden sonra Rus uyrukluğuna girdi — tam boy
+- 099 1829-09-14#1 Edirne Antlaşması — Osmanlı-Rus savaşı sonu — tam boy — EMIN: Edirne'de Rus isgali yok (borc B-GEZI-KUZEY-3012-03)
+- 107 1853-10-04#1 Kırım Savaşı'nda yenildi (1856'ya dek) — yetersiz: savas ilani
+- 108 1854-05-01#1 Kırım Savaşı — Osmanlı birlikleri Sohum'a girdi — tam boy — EMIN: Sohum 1854 Osmanli isgali yok (borc 02)
+- 110 1856-07-10#1 Ruslar Sohum'u yeniden işgal etti — tam boy
+- 111 1857-04-11#1 Kişinev nihai senedi: Güney Besarabya sınırı işaretlendi — tam boy
+- 112 1857-10-08#1 Megrelya geçici Rus idaresine alındı — tam boy
+- 114 1858-01-01#2 Svaneti Prensliği kaldırıldı, bölge Rus idaresine bağlandı — tam boy
+- 116 1864-01-01#1 Abhaz knezliği feshedildi — Sohum doğrudan Rus idaresine bağlandı — tam boy
+- 119 1864-06-16#1 Rus ordusu Evliya-Ata'yı hücumla aldı — kale Hokand Hanlığı'ndan çıktı — yetersiz: Evliya-Ata etiketsiz
+- 120 1867-01-16#1 Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdi — tam boy
+- 122 1877-05-02#1 93 Harbi — Osmanlı donanması Sohum'u bombaladı, Abhazya kıyısına asker çıktı — tam boy — EMIN: Sohum 1877 Osmanli isgali yok (borc 02)
+- 123 1877-08-12#1 Osmanlı kuvvetleri Sohum'u boşalttı — tam boy
+- 124 1878-08-03#1 Berlin Antlaşması yürürlüğe girdi: Güney Besarabya Rusya'ya döndü — tam boy — SUPHELI: Ismail cevresi Romanya renginde gorunuyor, veri 1878-07-13'ten rusya; olcek kucuk
+- 129 1893-01-01#1 Pamir Postu kuruldu — Rusya Pamir'e yerleşti — yetersiz: Pamir Postu etiketsiz
+- 131 1914-08-13#1 Ruslar Kielce'yi geri aldı — tam boy
+- 132 1914-09-11#1 Kazaklar Kielce'ye girdi — Rus idaresi döndü — tam boy
+- 134 1914-11-02#1 Merkezî Devletler Kielce'den çekildi; Rus valisi 9 Kasım'da döndü — tam boy
+- 137 1915-01-04#1 Sarıkamış'ta Rus Kafkas Ordusu'nun zaferi — Osmanlı taarruzu çöktü — tam boy
+- 138 1916-02-16#1 Rus ordusu Erzurum'a girdi — tam boy
+- 139 1916-02-18#1 Rus kuvvetleri Muş'u işgal etti — tam boy
+- 140 1916-03-01#1 Rus kuvvetleri Bitlis'i işgal etti — tam boy
+- 141 1916-04-18#1 Rus ordusu Trabzon'a girdi — tam boy
+- 143 1916-07-24#1 Rus ordusu Erzincan'ı işgal etti — tam boy
+- 144 1916-07-26#1 Muş Rus işgalinden geri alındı — tam boy — Mus 07-26'da hala tarali: veri 08-07 (beyanli celiski)
+- 145 1916-08-08#1 Rus kuvvetleri Bitlis'ten çekildi — tam boy
+
+## polonya-erken
+
+- 003 1138-10-28#1 III. Boleslaw'ın ölümü ve vasiyeti üzerine ülke oğulları arasında bölündü; yaklaşık iki yü — tam boy
+- 004 1241-04-09#1 Legnica (Liegnitz) Muharebesi'nde Moğollar Silezya Dükü II. Henryk'in ordusunu yendi. — tam boy
+- 009 1308-01-01#1 Töton Şövalyeleri Gdańsk'ı aldı — Pomerelya'nın kaybı — tam boy
+- 010 1314-01-01#1 Büyük Polonya (Poznań–Gniezno) Dükalığı Władysław Łokietek'çe birleştirildi: Poznań Polony — tam boy
+- 016 1335-01-01#1 Visegrád kongresi — Silezya'dan vazgeçiş pazarlığı — tam boy
+- 018 1343-01-01#1 Kalisz Antlaşması — Töton Şövalyeleri ile barış — tam boy
+- 019 1348-01-01#1 Namysłów barışı: Polonya Silezya'daki Çek egemenliğini tanıdı — tam boy
+- 020 1349-01-01#1 III. Kazimierz Lvov'u aldı: Lvov ve Haliç Polonya'da — tam boy
+- 030 1404-05-23#1 Raciąż antlaşması: Samogitya yine Tarikat'ta kaldı — yetersiz: kamera Polonya'da; Samogitya gorunmuyor (borc 06)
+- 031 1409-01-01#1 Töton Şövalyeleri savaş ilan etti — Büyük Savaş başladı — tam boy
+- 032 1410-07-15#1 Grunwald Muharebesi'nde Polonya-Litvanya orduları Cermen Şövalyeleri'ni yendi. — yetersiz: muharebe yeri cercevede yok
+- 034 1411-02-01#1 Birinci Toruń Barışı — tam boy
+- 037 1430-01-01#2 Kamaniçe ve Podolya'da Polonya hâkimiyeti (Jagiełło–Švitrigaila çekişmesi) — tam boy
+- 042 1444-11-10#1 Varna Muharebesi — Kral III. Władysław savaş alanında öldü — tam boy
+- 045 1454-01-01#2 Prusya'nın krallığa katılma fermanı — On Üç Yıl Savaşı başladı — tam boy
+- 047 1466-10-19#1 İkinci Torun Barışı ile Cermen Şövalyeleri Batı Prusya'yı (Pomeranya) Polonya'ya bıraktı. — tam boy
+- 053 1484-07-14#1 Kili'nin Osmanlılarca alınması — tam boy
+- 054 1484-08-03#1 Akkirman'ın Osmanlılarca alınması — Karadeniz kapısı kapandı — yetersiz: Akkirman'in kendi rengi bu olcekte secilmiyor
+- 059 1497-01-01#1 Bukovina seferi ve Kozmin bozgunu — tam boy
+- 064 1525-01-01#1 Prusya biatı — Töton Devleti dünyevî düklüğe dönüştü — yetersiz: Prusya cercevede yok
+- 065 1526-03-10#1 Mazovya Piast hanedanı sona erdi: Mazovya (Varşova) Polonya tacına birleşti — tam boy
+- 073 1569-07-01#1 Lublin Birliği ile Litvanya'yla tam birleşerek Lehistan-Litvanya Birliği'ni oluşturdu — tam boy
+
+## rusya (30.12, ikinci tur; canli site, kosu 1228)
+
+Acilan: 190 / 190 (132 ilk parti + 58 ikinci parti, asagida). `bakti` yazilmadi (Emre karari).
+
+- 001 1547-01-16#2 IV. İvan çar olarak taç giyer: Moskova Büyük Knezliği Rusya Çarlığı olur — tam boy
+- 002 1552-08-23#1 IV. İvan'ın ordusu Kazan'ı kuşattı — tam boy
+- 003 1552-10-02#1 Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti — mukerrer Kazan maddesi (B-19)
+- 004 1552-10-15#1 Kazan Hanlığı'nın düşüşü: IV. İvan Kazan'ı alır, Rusya Orta İdil'e yerleşir — mukerrer Kazan maddesi (B-19)
+- 005 1552-10-15#2 Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti — mukerrer Kazan maddesi (B-19)
+- 007 1557-01-01#1 Hac yolu kapandı — Orta Asya müslümanları İstanbul'a elçi gönderdi — tam boy
+- 012 1579-08-30#1 Lehistan-Litvanya Polotsk'u geri aldı — yetersiz: Polotsk cercevede yok
+- 015 1586-01-01#1 Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu — tam boy
+- 016 1598-08-20#1 Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi — tam boy
+- 017 1604-01-01#2 Tomsk kalesi kuruldu — Sibirya lejantinda Erdel isyani (B-29)
+- 018 1618-12-11#1 Deulino Mütarekesi — Smolensk, Çernigov ve Novgorod-Seversk Lehistan'a bırakıldı — tam boy
+- 019 1630-01-01#2 İlimsk kışlağı kuruldu — Yenisey'den Lena'ya geçiş yolunda — SUPHELI: Ilimsk boyasiz, veri 1630 rusya (B-25)
+- 021 1665-01-01#2 Selenginsk ostrogu kuruldu — Moğol sınırına doğru — SUPHELI: Selenginsk boyasiz, veri 1665 rusya (B-25)
+- 022 1667-02-09#1 Andrusovo: Sağ Yaka Lehistan'a döndü (Bila Tserkva, Fastov, Kaniv, Çerkasi, Uman, Vinnitsa — tam boy
+- 023 1682-05-07#1 III. Fyodor öldü, I. Petro çar ilan edildi — yetersiz: genel Moskova karesi
+- 024 1685-06-01#1 Albazin kalesi ilk Mançu kuşatmasından sonra Haziran 1685'te yanıp yıkıldı — tam boy
+- 025 1686-05-16#1 Ebedî Barış: Polonya Kiev'i ve sol yaka Ukrayna'yı Rusya'ya bıraktı — yetersiz: Kiev gorunmuyor
+- 026 1689-09-06#1 Nerçinsk Antlaşması — ilk Rus–Mançu sınırı — tam boy
+- 028 1709-06-29#1 Bi ve Katun'un birleştiği yerde ilk Bikatun ostrogu (sonraki Biysk) inşa edildi — tam boy
+- 029 1710-01-01#1 Zungar müfrezesi zaysan Duhar komutasında ilk Bikatun ostrogunu yaktı — yetersiz: kure gorunumu; Sibirya delikleri (B-20)
+- 030 1711-07-11#1 Prut kıyısında Rus ordusu Osmanlı kuvvetlerince çevrildi (Stănileşti) — tam boy
+- 031 1718-01-01#2 Semipalatinsk kalesi kuruldu — İrtiş hattı Cungar sınırına ilerledi — tam boy
+- 032 1720-01-01#2 İrtiş hattı: Koryakovsk forpostu (Pavlodar) ve Ust-Kamenogorsk kalesi kuruldu — tam boy
+- 033 1721-09-10#1 Nystad Antlaşması — Büyük Kuzey Savaşı sona erdi, Baltık kıyıları Rusya'ya geçti — tam boy
+- 034 1721-11-02#2 Rusya İmparatorluğu ilan edildi — I. Petro İmparator unvanını aldı — tam boy
+- 036 1723-09-23#1 Petersburg Antlaşması: Derbend, Bakü ve Hazar'ın güney kıyıları Rusya'ya bırakıldı — tam boy
+- 038 1727-10-12#1 Bur Antlaşması ve protokolleri — Moğolistan'ın kuzeyinde Rus–Çin sınırı çizildi — tam boy
+- 039 1732-01-01#1 Reşt Antlaşması: Rusya Hazar kıyısındaki toprakların bir kısmını İran'a iade etti — tam boy
+- 040 1735-01-01#1 Gence Antlaşması: Rusya Hazar kıyısından çekildi — aday: madde yil gunlu (1735-01-01), Gence Ant. Mart 1735; degistirilmedi
+- 043 1762-07-09#1 II. Katerina darbeyle tahta çıktı — III. Petro devrildi — tam boy
+- 044 1770-01-01#1 Ubaşi göçü — 300.000 Kalmuk yola çıktı, 70.000'i vardı — tam boy
+- 045 1772-08-05#1 Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı  — mukerrer birinci taksim (B-19)
+- 046 1772-08-05#2 Lehistan'ın Birinci Paylaşımı: Prusya, Rusya ve Avusturya Lehistan-Litvanya'dan toprak alı — mukerrer birinci taksim (B-19)
+- 047 1773-09-28#1 Yemelyan Pugaçov Yayık Kazakları'nı ayaklandırdı — Pugaçov İsyanı başladı — tam boy
+- 048 1773-09-30#1 Polonya meclisi birinci paylaşmayı onayladı — tam boy
+- 050 1774-07-21#2 Küçük Kaynarca: Kırım Hanlığı Osmanlı'dan bağımsız sayıldı (Aluşta, Arabat, Anapa, Taman); — yetersiz: Kerc secilmiyor; madde 07-21, m-013892 07-26 (mukerrer, B-19)
+- 051 1774-07-26#1 Küçük Kaynarca Antlaşması: Kırım Hanlığı bağımsız olur, Kerç ve Yenikale Rusya'ya bırakılı — tam boy
+- 052 1775-06-15#1 Zaporojye Seçi Rus ordusunca dağıtıldı — Zaporojye Kazak ordusunun sonu — mukerrer Zaporojye (B-19)
+- 053 1775-06-15#2 Zaporojye Siçi Rus ordusunca dağıtılır: Zaporojye Kazak Hetmanlığı sona erer — mukerrer Zaporojye (B-19)
+- 055 1783-07-01#1 Suvarov kıyımı — Nogay direnişi ezildi — tam boy
+- 056 1784-01-01#1 Şelihov, Kodiak'ta Üç Aziz Körfezi yerleşimini kurdu — Alaska'da ilk kalıcı Rus yerleşimi — Kodiak boyasiz; veri 1792'de basliyor, madde 1784 (B-26)
+- 057 1793-01-23#2 İkinci Taksim: Rusya Rivne, Minsk, Kamaniçe, Bar, Vinnitsa, Braslav, Bila Tserkva'yı; Prus — tam boy
+- 058 1795-10-24#2 Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, — tam boy
+- 061 1801-09-12#1 Kartli-Kaheti (Gürcistan) krallığı Rusya'ya ilhak edilir — DUZELTILDI: m-014414 1801-09-24
+- 063 1804-01-15#1 Gence Hanlığı'nın sonu: Ruslar Gence'yi aldı, Cevad Han şehid düştü — tam boy
+- 064 1804-05-07#1 İmereti Krallığı Rus himayesine girdi — Osmanlı tâbiliği sona erdi — tam boy
+- 066 1809-10-14#1 Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya — yetersiz: Tarnopol secilmiyor
+- 067 1811-12-23#1 Eski Finlandiya (Viipuri ili) Finlandiya Büyük Dükalığı'na bağlandı — tam boy
+- 068 1812-05-28#2 Bükreş Antlaşması: Prut-Dinyester arası (Besarabya) Rusya'ya bırakılır — SUPHELI: Besarabya Bogdan renginde (B-13)
+- 069 1812-08-21#1 İran ordusu Lenkeran'ı aldı — tam boy
+- 070 1813-01-01#1 Ruslar Lenkeran'ı aldı: Talış Hanlığı'nın merkezi Rus eline geçti — tam boy
+- 071 1813-10-24#1 Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı — tam boy
+- 072 1815-09-26#1 Kutsal İttifak — Rusya, Avusturya ve Prusya hükümdarları Paris'te birleşti — tam boy
+- 079 1824-01-01#1 Karkaralı ve Kökçetav dış okrugları açıldı — Orta Cüz'de hanlık kalktı — tam boy
+- 081 1828-02-22#1 Türkmençay Antlaşması: Revan ve Nahçıvan Rusya'ya, Aras sınır oldu — tam boy
+- 082 1829-09-14#2 Edirne Antlaşması: Anapa ve Poti Rusya'ya bırakılır, Çerkez kıyısında Osmanlı hâkimiyeti s — tam boy
+- 084 1846-11-11#1 Avusturya Kraków Serbest Şehri'ni ilhak etti — tam boy
+- 085 1850-01-01#2 Revan (Erivan) guberniyası Kafkasya Genel Valiliği'ne katıldı — tam boy
+- 086 1854-03-28#1 Britanya Rusya'ya savaş ilân etti — Kırım Savaşı'na Osmanlı'nın yanında girdi — yetersiz: kure gorunumu
+- 087 1854-06-22#1 I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı — bozkirda boyasiz delikler (B-20)
+- 088 1855-02-07#1 Şimoda Antlaşması — Kuriller'de sınır Etorofu-Uruppu arasından geçti, Sahalin bölünmedi — tam boy
+- 090 1856-01-01#2 Çokan Velihanoğlu Manas destanı'nın bir varyantını derledi — tam boy
+- 091 1858-05-28#1 Aigun Antlaşması — Amur Rus–Çin sınırı oldu — mukerrer Aigun; Amur kuzeyinde boyasiz alan (B-20)
+- 092 1858-05-28#2 Aigun Antlaşması — Qing, Amur'un sol kıyısını Rusya'ya bıraktı — mukerrer Aigun; boyasiz alan (B-20)
+- 093 1860-11-14#1 Pekin Ek Antlaşması — Ussuri'nin doğusu Rusya'ya geçti — Ussuri dogusunda boyasiz alan (B-20)
+- 094 1864-01-01#4 Kırgızlar Rus hâkimiyetine girdi — tam boy
+- 095 1864-06-12#1 Türkistan (Yesi) şehri Rus kuvvetlerince alındı — tam boy
+- 096 1864-10-04#1 Çimkent Rus ordusunca alındı — Hokand'ın sınır kaleleri düştü — tam boy
+- 097 1864-10-07#1 Tarbagatay (Çuguçak) Protokolü — Orta Asya'da Rus–Çin sınırı çizildi — tam boy
+- 098 1865-01-01#1 Kitlesel göç sona erdi — Nogaylar Anadolu'ya iskân edildi — tam boy
+- 099 1866-06-05#1 Hucend fırtınayla alındı — Hokand'ın son büyük kalesi — tam boy
+- 100 1867-10-18#1 Alaska ABD'ye devredildi — 141. meridyen ABD'nin sınırı oldu — yetersiz: kamera Moskova'da, Alaska yok (B-21)
+- 101 1867-10-18#2 Rusya Alaska'yı Sitka'da ABD'ye teslim etti — Rus Amerikası sona erdi — tam boy
+- 102 1868-01-01#1 1867-1868 nizamnameleri — toprak devlet malı ilân edildi — tam boy
+- 104 1868-05-14#1 Rus ordusu Semerkant'ı zaptetti — şehir Buhara Emirliği'nden Türkistan genel valiliğine ge — mukerrer Semerkant (B-19)
+- 105 1868-05-14#2 Rusya Semerkant'ı Buhara Emirliği'nden alır — mukerrer Semerkant (B-19)
+- 106 1869-01-01#1 Krasnovodsk kuruldu — Rusya Hazar'ın doğu kıyısına çıktı — tam boy
+- 109 1871-01-01#1 Rusya İli (Kulca) bölgesini işgal etti — harita Kulca'yi Cin gosteriyor: madde 1871-01-01, veri 07-04 (B-26)
+- 110 1873-01-31#1 İngiliz–Rus anlaşması — Amuderya Afganistan'ın kuzey sınırı sayıldı — tam boy
+- 113 1873-06-04#1 Ruslar Hazarasp'ı savaşsız aldı; Hîve Hanı Seyyid Muhammed Rahim mektup gönderdi — tam boy
+- 114 1873-06-14#1 Hîve Hanı Seyyid Muhammed Rahim Rus karargâhına gelip teslim oldu — tam boy
+- 117 1875-05-07#1 St. Petersburg Antlaşması — Sahalin'in tamamı Rusya'ya, Kuriller Japonya'ya — tam boy
+- 118 1875-08-03#1 Hudayâr Han ordusunun dağılması üzerine Rus elçilerine sığınıp Hokand'dan ayrıldı — tam boy
+- 119 1875-09-10#1 Kaufmann'ın ordusu Hokand şehrinin kapılarını ve surlarını savaşsız işgal etti — tam boy
+- 121 1876-01-20#1 Skobelev'in birlikleri Andican'ı fırtınayla aldı — tam boy
+- 123 1876-02-19#1 Hokand Hanlığı ilhak edildi — tam boy
+- 124 1876-03-02#1 Çar II. Aleksandr Hokand'ın Rusya'ya ilhakı emrini imzaladı; Fergana vilayeti kuruldu — tam boy
+- 125 1877-04-16#1 Rusya ile Romanya arasında Rus ordusunun geçişini düzenleyen gizli sözleşme imzalandı — Romanya uzerinde ust uste uc etiket (B-24)
+- 126 1877-04-24#2 93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti — tam boy
+- 127 1877-07-16#1 Ruslar Niğbolu'yu ağır bombardımanla ele geçirdi (93 Harbi) — tam boy
+- 128 1877-08-21#1 Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu — yetersiz: Sipka/Balkanlar cercevede yok; bozkir-Sibirya delikleri (B-20)
+- 129 1877-12-10#1 Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu — tam boy
+- 130 1878-01-04#1 Sofya Rus kuvvetlerince işgal edildi — tam boy
+- 131 1878-03-03#1 Ayastefanos Antlaşması — 'Büyük Bulgaristan' kısa ömürlü ilan edildi — mukerrer Ayastefanos (B-19)
+- 132 1878-03-03#2 Ayastefanos Antlaşması: Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya bırakılır — mukerrer Ayastefanos (B-19)
+- 135 1879-09-01#1 Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı — yetersiz: kure; Goktepe secilmiyor
+- 137 1881-06-18#1 Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma — tam boy
+- 138 1881-08-19#1 İli (St. Petersburg) Antlaşması onaylandı — Rus–Çin sınırı Tekes'ten Kara İrtiş'e yeniden  — tam boy
+- 139 1881-12-21#1 Ahal-Horasan Sözleşmesi: Rus-İran sınırı Babadurmaz'a kadar çizildi — tam boy
+- 140 1884-05-22#1 Novi-Margelan protokolü — Kaşgar kesiminde Rus–Çin sınırı ayrıntılandı — tam boy
+- 142 1885-03-30#1 Kuşka (Penjdeh) çatışması: General Komarov'un Rus birlikleri Afganları yendi — tam boy
+- 146 1885-09-10#1 Londra protokolü — Afgan–Rus sınırı Zülfikar'dan doğuya tarif edildi — tam boy
+- 151 1888-01-26#1 Kham Ab son protokolü — Afgan–Rus sınırının batı kesimi tamamlandı — tam boy
+- 152 1888-05-27#1 Transhazar demiryolunun Semerkant'a ulaşması törenle kutlandı — tam boy
+- 157 1893-12-20#1 Barlık protokolü — Tarbagatay kesiminde Rus–Çin sınırı düzeltildi — tam boy
+- 158 1894-01-04#1 Fransız-Rus İttifakı resmîleşti — tam boy
+- 161 1895-03-11#2 İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı — tam boy
+- 162 1898-03-27#1 Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı — tam boy
+- 164 1905-09-05#1 Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi — kamera imza yeri Portsmouth (ABD); 1905'te eski yerlesim adlari (B-22)
+- 165 1905-09-05#2 Portsmouth Antlaşması — Sahalin 50. paralelden bölündü — Primorye'de boyasiz alan (B-20)
+- 168 1914-04-17#1 II. Nikolay Uryanhay'ın (Tuva) Rus himayesine alınmasını onayladı — Tuva boyasiz; veri 1914-04-17 himaye (B-25)
+- 170 1914-08-01#1 Almanya Rusya'ya savaş ilan etti — tam boy
+- 171 1914-08-03#1 Alman birlikleri Częstochowa'ya girdi — SUPHELI: Czestochowa isgali tarali degil (B-23)
+- 172 1914-08-12#1 Piłsudski'nin strzelcy birlikleri Kielce'ye girdi — tam boy
+- 173 1914-08-19#1 Polonya birlikleri Kielce'ye yeniden girdi — tam boy
+- 174 1914-09-07#1 Birinci Mazurya Gölleri Muharebesi — yetersiz: kamera Moskova'da, Dogu Prusya yok (B-21)
+- 175 1914-09-30#1 Alman ordusu Kielce'yi aldı — tam boy
+- 176 1914-12-06#1 Alman ordusu Łódź'u aldı — SUPHELI: Lodz isgali tarali degil, ilhak gibi (B-23)
+- 177 1915-05-02#1 Gorlice-Tarnów yarması — Rus ordusu Galiçya'dan çekildi — tam boy
+- 178 1915-05-13#1 Ruslar Kielce'yi tahliye etti, Alman ordusu şehre girdi — SUPHELI: Kielce isgali tarali degil (B-23)
+- 179 1915-06-12#1 Horgos nehri boyunca Rus–Çin sınırlandırma protokolü — tam boy
+- 180 1915-07-01#1 Mackensen'in birlikleri Zamość'u aldı — tam boy
+- 181 1915-07-01#2 Radom Avusturya birliklerince işgal edildi (Temmuz 1915) — tam boy
+- 182 1915-08-01#1 Lublin Avusturya-Macaristan Askerî Genel Valiliği (MGG Lublin) idaresine geçti — SUPHELI: isgal tarali degil (B-23)
+- 183 1915-08-01#2 Ruslar çekildi, Avusturya birlikleri Chełm'e girdi (Ağustos 1915) — SUPHELI: isgal tarali degil (B-23)
+- 184 1915-08-05#1 Alman ordusu Varşova'ya girdi — tam boy
+- 185 1915-08-26#1 Almanya Białystok, Brest-Litovsk ve Grodno'yu işgal etti — tarali degil; Bialystok'ta isg VAR (ilk okuma yanlisti), sebep B-23
+- 186 1916-06-25#1 II. Nikola'nın fermanı Kırgız ayaklanmasını başlattı — tam boy
+- 187 1916-07-01#1 1916 ayaklanması — seferberlik fermanı bozkırı ateşe verdi — tam boy
+- 188 1916-08-17#1 Romanya ile İtilâf devletleri arasında siyasî ve askerî sözleşme imzalandı — yetersiz: kamera Moskova'da (B-21)
+- 189 1917-03-15#2 II. Nikolay tahttan çekildi, Rusya yönetimi Geçici Hükümet'e geçti (Mitau, Goldingen, Ani, — 'Uryanhay - Rus himayesi' etiketi Baltik'ta (B-28)
+- 190 1917-03-15#3 Rusya'da Şubat Devrimi: II. Nikolay tahttan çekilir, Rusya Geçici Hükümeti kurulur — 'Uryanhay' etiketi Baltik'ta (B-28)
+
+### Ikinci parti: 58 madde
+
+Lejant kusuru, kutu acik olan oteki goruntulerde de var; satirlarda yalniz ilk ornekleri yazildi.
+
+- 006 1557-07-12#1 Aziz Nikola Korfezi – Kholmogory – Ustyug – Vologda – Moskova (Jenkinson, 1557) — tam boy
+- 008 1569-04-01#1 Don-Volga kanalı projesi arazide çöktü — tam boy
+- 009 1578-01-01#1 III. Murad'ın Rus çarı nezdindeki teşebbüsleri sonuç vermedi — tam boy
+- 010 1579-08-30#1 Lehistan-Litvanya Polotsk'u geri aldı — tam boy
+- 011 1580-08-01#1 Turinsk – Tümen – Tobolsk – İsker/Sibir (Yermak seferi, Cochrane özeti) — tam boy; guzergahin ucu (Isker/Tobolsk) kadraj disi
+- 013 1586-01-01#1 Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu — tam boy
+- 014 1598-08-20#1 Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi — tam boy
+- 020 1667-02-09#1 Andrusovo: Sağ Yaka Lehistan'a döndü (Bila Tserkva, Fastov, Kaniv, Çerkasi, Uman, Vinnitsa, Braslav), Kiev Rusya'ya — Sibirya kadrajinda 'Isyan: Eflak, Erdel' kutusu (dalda cozuk)
+- 027 1710-01-01#1 Zungar müfrezesi zaysan Duhar komutasında ilk Bikatun ostrogunu yaktı — tam boy
+- 035 1723-11-18#1 Yekaterinburg demir fabrikası-kalesi kuruldu — Ural'ın maden bölgesinin merkezi — tam boy
+- 037 1732-01-01#1 Reşt Antlaşması: Rusya Hazar kıyısındaki toprakların bir kısmını İran'a iade etti — tam boy
+- 041 1762-07-09#1 II. Katerina darbeyle tahta çıktı — III. Petro devrildi — tam boy
+- 042 1770-01-01#1 Ubaşi göçü — 300.000 Kalmuk yola çıktı, 70.000'i vardı — tam boy
+- 049 1775-06-15#1 Zaporojye Seçi Rus ordusunca dağıtıldı — Zaporojye Kazak ordusunun sonu — lejant gorunmeyen isgali listeliyor (isgal-lejanti-3012 dalinda cozuk)
+- 054 1795-10-24#2 Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, Częstochowa, Varşova, Krakov, Lublin paylaşıldı) — tam boy
+- 059 1804-01-15#1 Gence Hanlığı'nın sonu: Ruslar Gence'yi aldı, Cevad Han şehid düştü — tam boy
+- 060 1804-05-07#1 İmereti Krallığı Rus himayesine girdi — Osmanlı tâbiliği sona erdi — tam boy
+- 062 1809-10-14#1 Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya — guzergah icin butun kure (odak yetersiz)
+- 065 1812-08-21#1 İran ordusu Lenkeran'ı aldı — tam boy
+- 073 1820-10-31#1 Yakutsk – Srednekolimsk – Nijnekolimsk (Cochrane, Kolıma yolu) — tam boy
+- 074 1821-01-01#1 Nijnekolimsk – Srednekolimsk – Ohotsk (Cochrane, Kolıma-Ohotsk kış/bahar yolu) — tam boy
+- 075 1824-01-01#1 Karkaralı ve Kökçetav dış okrugları açıldı — Orta Cüz'de hanlık kalktı — tam boy
+- 076 1825-12-01#1 I. Nikolay imparator oldu — Dekabrist ayaklanmasının arifesi — tam boy
+- 077 1828-02-22#1 Türkmençay Antlaşması: Revan ve Nahçıvan Rusya'ya, Aras sınır oldu — tam boy
+- 078 1829-09-14#2 Edirne Antlaşması: Anapa ve Poti Rusya'ya bırakılır, Çerkez kıyısında Osmanlı hâkimiyeti sona erer — tam boy
+- 080 1846-11-11#1 Avusturya Kraków Serbest Şehri'ni ilhak etti — lejant gorunmeyen isgali listeliyor (isgal-lejanti-3012 dalinda cozuk)
+- 083 1854-06-22#1 I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı — tam boy
+- 089 1864-01-01#4 Kırgızlar Rus hâkimiyetine girdi — tam boy
+- 103 1871-01-01#1 Rusya İli (Kulca) bölgesini işgal etti — tam boy
+- 107 1873-06-04#1 Ruslar Hazarasp'ı savaşsız aldı; Hîve Hanı Seyyid Muhammed Rahim mektup gönderdi — tam boy
+- 108 1873-06-14#1 Hîve Hanı Seyyid Muhammed Rahim Rus karargâhına gelip teslim oldu — tam boy
+- 111 1875-05-07#1 St. Petersburg Antlaşması — Sahalin'in tamamı Rusya'ya, Kuriller Japonya'ya — tam boy
+- 112 1875-08-03#1 Hudayâr Han ordusunun dağılması üzerine Rus elçilerine sığınıp Hokand'dan ayrıldı — tam boy
+- 115 1876-01-20#1 Skobelev'in birlikleri Andican'ı fırtınayla aldı — tam boy
+- 116 1876-02-05#1 Abdurrahman Aftobaçı Skobelev'e kayıtsız şartsız teslim oldu — tam boy
+- 120 1877-04-24#2 93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti — tam boy
+- 122 1877-08-21#1 Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu — odak_yer eklenmeden onceki goruntu (B-21)
+- 133 1884-05-22#1 Novi-Margelan protokolü — Kaşgar kesiminde Rus–Çin sınırı ayrıntılandı — genis (kure) kadraj, Rusya altigen parcali gorundu; yukleme ani olabilir, DOGRULANMADI
+- 134 1885-01-01#1 Radloff Manas derlemelerini Petersburg'da yayımladı — genis (kure) kadraj, Rusya altigen parcali gorundu; yukleme ani olabilir, DOGRULANMADI
+- 136 1885-06-11#1 Perm – Yekaterinburg – Tümen (Kennan, Urallar'dan Sibirya'ya giriş) — genis (kure) kadraj, Rusya altigen parcali gorundu; yukleme ani olabilir, DOGRULANMADI
+- 141 1885-10-24#1 Çita – Nerçinsk – Stretensk (Kennan, Kara hapishanelerine giden Ingoda-Şilka yolu) — tam boy
+- 143 1886-07-14#1 Transhazar demiryolu Merv'e ulaştı — ust uste Romanya etiketleri (B-24)
+- 144 1888-01-26#1 Kham Ab son protokolü — Afgan–Rus sınırının batı kesimi tamamlandı — tam boy
+- 145 1888-05-27#1 Transhazar demiryolunun Semerkant'a ulaşması törenle kutlandı — tam boy
+- 147 1890-01-01#1 Sart Kalmuklar İslâm'a girip Isık Göl civarına yerleşti — tam boy
+- 148 1891-01-01#1 1891 nizamnamesi — Rus idaresinin son çerçevesi — tam boy
+- 149 1893-06-08#1 Tahran Sözleşmesi: Rus-İran sınırı Afgan üçlü noktasına uzatıldı, Abbasabad köprübaşı İran'a döndü — tam boy
+- 150 1893-12-20#1 Barlık protokolü — Tarbagatay kesiminde Rus–Çin sınırı düzeltildi — tam boy
+- 153 1895-03-11#1 Pamir'de Rus–Çin sınırı antlaşmasız kaldı — tam boy
+- 154 1895-03-11#2 İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı — tam boy
+- 155 1898-03-27#1 Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı — Shandong'da Almanya boyasi kiralik bolgeden (Jiaozhou) cok genis (B-31)
+- 156 1900-01-01#2 İran Rusya'dan ilk büyük borcu aldı (1900; ikincisi 1902) — tam boy
+- 159 1905-11-01#1 1905 Rus devrimi Kazak siyasî hayatını açtı — tam boy
+- 160 1911-01-01#1 İlk Kırgızca kitaplar basıldı — tam boy
+- 163 1914-08-01#1 Almanya Rusya'ya savaş ilan etti — tam boy
+- 166 1914-08-19#1 Polonya birlikleri Kielce'ye yeniden girdi — tam boy
+- 167 1914-09-07#1 Birinci Mazurya Gölleri Muharebesi — tam boy
+- 169 1914-12-06#1 Alman ordusu Łódź'u aldı — Lodz tarali degil (B-23)

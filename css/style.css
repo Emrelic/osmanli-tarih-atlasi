@@ -2643,6 +2643,14 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
    ⚠️ VE GÖRSEL OLARAK SINANMADI: bu ortamda tarayıcı paneli gizli,
    MapLibre hiç başlamıyor. Ölçüm Emre'nin ekranında yapılacak. */
 .harita-ucusta .maplibregl-marker { display: none !important; }
+/* HIZ-3012: uzak yıla atlanırken eski çağın adları hemen kalkar, yenileri renklerle aynı karede gelir;
+   arada haritanın üstünde ince bir ilerleme çizgisi akar (metinsiz). */
+.atlamada .maplibregl-marker { opacity: 0 !important; transition: none !important; }
+.atlamada::after {
+  content: ""; position: absolute; left: 0; top: 0; width: 30%; height: 4px; z-index: 5;
+  background: #c1121f; pointer-events: none; animation: atlama-akis 1s linear infinite;
+}
+@keyframes atlama-akis { from { transform: translateX(-100%); } to { transform: translateX(334%); } }
 
 .ayar-olcum.olcum-iyi  { color: #1c6b2e; border-color: #9ccfa8; background: #f2fbf4; }
 .ayar-olcum.olcum-kotu { color: #9a2b1e; border-color: #e2a79c; background: #fdf3f1; }
@@ -3429,6 +3437,9 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
   line-height: 1;
   pointer-events: none;
   filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff);
+}
+.isyan-ates-isaret > span {
+  display: inline-block;
   animation: isyan-ates-titre 1.4s ease-in-out infinite;
 }
 @keyframes isyan-ates-titre {

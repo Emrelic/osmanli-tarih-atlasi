@@ -39,3 +39,18 @@ bu taslaklar koşu öncesi motor penceresinde birlikte işlenmelidir. TDV bu tur
   Atlas şu an 1853'ten itibaren `fransa-cumhuriyet` gösteriyor (himaye beyanıyla).
 - Laghouat, Cilfe, Vargla, Sûf için ayrı künye önerilmiyor (beyanlı boşluk kalsın ya da Tuggurt'a bağlanması
   akademik kaynakla sınansın).
+
+## 5. 1806-1871 arasında hâlâ `almanya` görünen, künyesi olmayan dönemler
+
+| Nokta | Dilim | Öneri künye |
+|---|---|---|
+| Frankfurt | 1806-08-06 → 1815-07-09 | `frankfurt-buyuk-dukaligi` (Dalberg; 1806-1810 Primatlık, 1810-1813 Büyük Dükalık) |
+| Regensburg | 1806-08-06 → 1810-01-01 | `regensburg-primatlik` (Dalberg prensliği); ya da üstteki künyeyle tek kimlik |
+| Würzburg | 1806-08-06 → 1814-06-03 | `wurzburg-buyuk-dukaligi` (Toskana'lı Ferdinand; günleri okunmadı) |
+| Dortmund | 1806-08-06 → 1808-01-01 | künye gerekmeyebilir: Oranien-Nassau / Fransız geçici idaresi; kaynak okunmadı |
+| Düsseldorf | 1813-11-15 → 1815-06-09 | Berg Genel Valiliği (müttefik geçici idaresi); Prusya'ya bağlanacaksa kaynak gerekir |
+| Mainz | 1815 → 1871 | `hessen-darmstadt` (bölüm 2) |
+| Kassel | 1813-10-26 → 1866-10-03 | `hessen-kassel` (bölüm 1) |
+
+Ren Konfederasyonu (`ren-konfederasyonu`) bir birlik künyesidir; üye devletin yerine sahip olarak yazılmadı.
+

@@ -152,7 +152,7 @@ window.YERLESIMLER_NOKTA_AMERIKA_0917 = [
   kaynak:"University of Missouri Libraries, Columbia Missourian 'Columbia and Boone County Guide' (library.missouri.edu/missourian/columbiabeat/facts/) — 'Renamed Columbia, it became the Boone County seat on April 7, 1821.'",
   neden:"1821-04-07'de Boone County merkezi oldu (ABD Missouri idaresi); Missouri ortasında nokta boşluğunu doldurur." },
 { ad:"Morganton", tur:"sehir", lat:35.7454, lon:-81.6848, g:0, k:3, kur:"1784-01-01",
-  s:[{f:"1784-01-01",t:"2000-12-31",d:"abd"}],
+  s:[{f:"1784-01-01",t:"1861-05-20",d:"abd"},{f:"1861-05-20",t:"1865-05-04",d:"konfedere-devletler",kaynak:"NPS Kennesaw Mountain, War Declared (nps.gov/kemo/learn/historyculture/wardeclared.htm): NC ayrilis 20 Mayis 1861. Baslangic kunye f 1861-02-08 den once olamaz (BEYAN). Bitis 1865-05-04 Konfedere hukumetin dagilmasi."},{f:"1865-05-04",t:"2000-12-31",d:"abd"}],
   d:[],
   kaynak:"NCpedia (State Library of North Carolina), 'Burke County' (ncpedia.org/geography/burke) — 'Morganton, the county seat and largest city, was incorporated in 1784' (yıl).",
   neden:"1784'te Kuzey Karolina meclisi kasabayı Burke County merkezi olarak kurdu (ABD eyalet idaresi); Batı Kuzey Karolina'daki ilk kasaba." },
