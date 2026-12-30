@@ -70,13 +70,15 @@ ANTLASMALAR = [
     {"ad": "Küçük Kaynarca Antlaşması", "t": "1774-07-21", "savas_basi": "1768-10-08",
      "alicilar": ["rusya"]},
     {"ad": "Yaş Antlaşması", "t": "1792-01-09", "savas_basi": "1787-08-17",
-     "alicilar": ["rusya", "avusturya"]},
+     # Avusturya Yaş'ta taraf değil (kendi barışı Ziştovi, 1791); listede olsa Unna/Orşova
+     # şeridi bu antlaşmaya yazılırdı (B-33).
+     "alicilar": ["rusya"]},
     {"ad": "Bükreş Antlaşması", "t": "1812-05-28", "savas_basi": "1806-12-22",
      "alicilar": ["rusya"]},
     {"ad": "Edirne Antlaşması", "t": "1829-09-14", "savas_basi": "1828-04-26",
      "alicilar": ["rusya", "yunanistan"]},
     {"ad": "Berlin Antlaşması", "t": "1878-07-13", "savas_basi": "1877-04-24",
-     "alicilar": ["rusya", "avusturya", "sirbistan", "romanya", "bulgaristan"]},
+     "alicilar": ["rusya", "avusturya", "sirbistan", "romanya", "bulgaristan", "karadag"]},
     # Libya, Balkan Harbi antlaşmalarında değil UŞİ'de gitti — ayrı savaş, ayrı
     # pencere. Aynı listeye konunca 593 bin km² Balkan kaybı gibi görünüyordu.
     {"ad": "Uşi (Ouchy) Antlaşması", "t": "1912-10-18", "savas_basi": "1911-09-29",
@@ -84,6 +86,16 @@ ANTLASMALAR = [
     {"ad": "Londra ve Bükreş antlaşmaları", "t": "1913-08-10", "savas_basi": "1912-10-08",
      "alicilar": ["yunanistan", "sirbistan", "bulgaristan", "karadag"]},
 ]
+
+# Alıcı kimliğinin haritada gövdesini taşıyabilecek kimlikler. Künyeler döneme göre
+# bölünmüş (Karlofça'nın Macaristan'ı `macaristan-habsburg`ta boyanır, `avusturya`da
+# değil); yalnız ana kimliğe bakınca alıcı sessizce düşüyordu (B-33).
+GOVDE_KIMLIKLERI = {
+    "avusturya": ["avusturya", "habsburg", "macaristan-habsburg"],
+    "sirbistan": ["sirbistan", "sirbistan-prensligi", "sirbistan-kralligi"],
+    "bulgaristan": ["bulgaristan", "bulgaristan-prensligi", "bulgaristan-kralligi"],
+    "iran": ["iran", "afsar"],
+}
 
 # yaklaşıklık toleransı (derece). Taralı gövde ince ayrıntı taşımak zorunda
 # değil; dosya boyutu daha önemli.
@@ -123,7 +135,11 @@ TABI_TON = "#a53c4e"        # v: dolgusunun tonu = acikTon("#8e0b22")
 DOGRUDAN_TON = "#8e0b22"    # d: dolgusu — app.js'in varsayılanıyla aynı
 
 # İşgalci kimliğin adı ve rengi. `renkler.py`den okunur, KOPYALANMAZ.
-ISGALCI_AD = {"ingiltere": "İngiltere", "avusturya": "Avusturya-Macaristan"}
+ISGALCI_AD = {"ingiltere": "İngiltere", "avusturya": "Avusturya-Macaristan",
+              "osmanli": "Osmanlı Devleti"}
+# `BOYALAR`da olmayan işgalci: Osmanlı `isg:`te işgalci de olabilir (Teselya 1897,
+# İran 1916-18); rengi doğrudan idare tonudur (BIRLESIK-3012).
+ISGALCI_RENK = {"osmanli": DOGRUDAN_TON}
 
 
 def oku_pencere(yol, degisken):
@@ -303,6 +319,19 @@ def isgalci_adi(kimlik, f):
     return ISGALCI_AD.get(kimlik, kimlik)
 
 
+def sahip_rengi(y, f, boyalar):
+    """İşgal günü alttaki de jure sahibin rengi: `d:` Osmanlı doğrudan, `v:` tâbi,
+    yoksa `s:` sahibinin `BOYALAR` rengi. Eski hâl `s:` sahibini hiç okumuyor, yabancı
+    toprağın ince şeridine Osmanlı tâbi tonu basıyordu (BIRLESIK-3012)."""
+    for kat, ton in (("d", DOGRUDAN_TON), ("v", TABI_TON)):
+        if any(q["f"] <= f < q["t"] for q in (y.get(kat) or [])):
+            return ton
+    for q in y.get("s") or []:
+        if q["f"] <= f < q["t"]:
+            return (boyalar.get(q.get("d")) or ("?", "#888888"))[1]
+    return "#888888"
+
+
 def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
     """`isg:` dönemlerinden `window.ISGALLER` kayıtlarını kurar.
 
@@ -318,32 +347,17 @@ def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
     Y = girdi.yukle(sessiz=True)
     ad_ix = {p["a"]: i for i, p in enumerate(PETEKLER_ADLARI)}
 
-    # (işgalci, f, t) → yerleşim adları
+    # (işgalci, f, t, alttaki sahibin rengi) → yerleşim adları. Sahip rengi anahtarda:
+    # tek örtü altında iki ayrı sahip varsa (ör. Osmanlı tâbisi + yabancı devlet) her biri
+    # kendi ince şeridiyle ayrı kayıt olur.
     bolum = collections.defaultdict(list)
     for y in Y:
         for p in y.get("isg") or []:
-            bolum[(p.get("d"), p["f"], p["t"])].append(y["ad"])
+            bolum[(p.get("d"), p["f"], p["t"], sahip_rengi(y, p["f"], BOYALAR))].append(y["ad"])
 
     onbellek = {}
     cikti = []
-    for (isgalci, f, t), adlar in sorted(bolum.items(), key=lambda x: x[0][1]):
-        # de jure taban: bu bölümün yerleşimleri o gün `v:` mi `d:` mi
-        taban = collections.Counter()
-        for ad in adlar:
-            y = next((x for x in Y if x["ad"] == ad), None)
-            if not y:
-                continue
-            for kat in ("d", "v"):
-                if any(q["f"] <= f < q["t"] for q in (y.get(kat) or [])):
-                    taban[kat] += 1
-                    break
-        if len(taban) > 1:
-            # Türdeş olmayan bölüm: aynı örtü altında hem doğrudan hem tâbi
-            # toprak var. Tek `sahipRenk` ikisini birden anlatamaz.
-            print("  ⚠️ %s %s: taban KARIŞIK %r — tek sahipRenk yanlış olur, "
-                  "bölüm ikiye ayrılmalı" % (isgalci, f, dict(taban)))
-        sahip = TABI_TON if taban.get("v", 0) >= taban.get("d", 0) else DOGRUDAN_TON
-
+    for (isgalci, f, t, sahip), adlar in sorted(bolum.items(), key=lambda x: (x[0][1], str(x[0]))):
         pl = []
         eksik = []
         for ad in adlar:
@@ -374,7 +388,7 @@ def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
                 print("     + ölü nokta payı ~%.0f km²"
                       % ((g.area - once) * 111.3 ** 2 * math.cos(math.radians(g.centroid.y))))
 
-        renk = (BOYALAR.get(isgalci) or ("?", "#888888"))[1]
+        renk = ISGALCI_RENK.get(isgalci) or (BOYALAR.get(isgalci) or ("?", "#888888"))[1]
         cikti.append({
             "id": isgalci, "ad": isgalci_adi(isgalci, f),
             "renk": renk, "sahipRenk": sahip,
@@ -382,7 +396,7 @@ def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
         })
         print("  ✓ %-12s %s → %s   %3d yerleşim   taban %s"
               % (isgalci, f, t, len(adlar),
-                 "tâbi" if sahip == TABI_TON else "doğrudan"))
+                 {TABI_TON: "tâbi", DOGRUDAN_TON: "doğrudan"}.get(sahip, sahip)))
     return cikti
 
 
@@ -448,10 +462,12 @@ def main():
             continue
         alicilar = []
         for aid in a["alicilar"]:
-            sonra, dv = devlet_govdesi(aid, a["t"])
-            if sonra is None:
+            bulunan = [(g, v) for g, v in (devlet_govdesi(k, a["t"])
+                       for k in GOVDE_KIMLIKLERI.get(aid, [aid])) if g is not None]
+            if not bulunan:
                 print("     · %-24s %s: gövde yok, atlandı" % (a["ad"][:22], aid))
                 continue
+            sonra, dv = unary_union([g for g, _ in bulunan]), bulunan[0][1]
             kesisim = onceki.intersection(sonra)
             # 🔴 27 Ağustos 2026 — SESSİZ DÜŞÜRME KAPATILDI.
             # Bu iki dal hiçbir şey basmadan `continue` ediyordu. Ölçüldü
@@ -483,7 +499,8 @@ def main():
                 # Pasarofça'da Mora'yı KAYBETTİ, Avusturya Yaş'ta hiçbir şey almadı.
                 print("     · %-22s %-22s atlandı (%.0f km², eşik 2000)" % (a["ad"][:20], dv.get("ad", aid)[:20], km2))
                 continue
-            alicilar.append({"id": aid, "ad": dv.get("ad", aid),
+            alicilar.append({"id": aid,
+                             "ad": isgalci_adi(aid, a["t"]) if aid == "avusturya" else dv.get("ad", aid),
                              "renk": dv.get("renk", "#888"), "parca": parca})
             print("     · %-22s %-22s %6.0f bin km²  %d parça"
                   % (a["ad"][:20], dv.get("ad", aid)[:20], km2 / 1000, len(parca)))
