@@ -2877,7 +2877,12 @@ function statuYazi(s) {
   return { yazi: k, bilinen: false };
 }
 
+// Küre açıkken yeni kurulan işaretçiler de arka yüz süzgecinden geçer (küre kapalıysa iş yapmaz)
 function etiketleriYerlestir() {
+  etiketleriYerlestirIc();
+  if (KURE_ACIK) kureArkaYuzUygula();
+}
+function etiketleriYerlestirIc() {
   devletEtiketleri.forEach(function (m) { m.remove(); });
   devletEtiketleri = [];
   bolgeEtiketleri.forEach(function (m) { m.remove(); });
