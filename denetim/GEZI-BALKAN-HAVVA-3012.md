@@ -17,7 +17,7 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 
 ## Bulgaristan Prensliği
 
-- DÜZELTİLDİ (harita 1228'den sonraki ilk tam koşuda): Doğu Rumeli'nin 11 yerleşimi 1885-1908'de ve Preslav 1878-1908'de s: (egemen, koyu yeşil) idi; prensliğin kalanı v: (Osmanlı'ya tâbi). Hepsi v: yapıldı. Kaynak: Treccani, Enciclopedia Italiana, «Bulgaria» (okundu).
+- DÜZELTİLDİ (harita 1228'den sonraki ilk tam koşuda): Doğu Rumeli'nin 10 yerleşimi 1885-1908'de ve Preslav 1878-1908'de s: (egemen, koyu yeşil) idi; prensliğin kalanı v: (Osmanlı'ya tâbi). Hepsi v: yapıldı. Kaynak: Treccani, Enciclopedia Italiana, «Bulgaria» (okundu).
 - Kule (Turnu Măgurele) peteği (Romanya) Tuna'nın güneyine taşıyor (1878-1908 bütün karelerde Niğbolu-Ziştovi arasında); petek/nehir kırpması, veri hatası değil.
 - 1870-03-11 (Eksarhlık) ve 1878-07-13#1 (yer bağsız) kameraları Bulgaristan'ı ortalamıyor.
 - bulgar-carligi: ilk çekimde site ODAK_AYARLA hatası verdi (16 kare geçersiz); yeniden çekildi.
@@ -42,3 +42,14 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 ## Bulgar Çarlığı, Bulgaristan Krallığı kalan kareler
 
 - Bulgar Çarlığı 16/16 ve Bulgaristan Krallığı 49/50 bakıldı; yeni ayrı hata yok (1920-01-01 tarihli iki madde yıl yer tutucusu).
+
+## Sırbistan Prensliği (ilk 5 kare) ve Krallığı (40 kare)
+
+- Timok vadisi (Zaječar, Knjaževac) haritada Bulgaristan/Osmanlı gövdesinde (1882-1889, 1908 kareleri): 43.90/22.28 çevresinde 45 km içinde hiç yerleşim yok, alan Vidin peteğine emiliyor. Zaječar (ve Knjaževac) noktası gerek; Sırbistan'a geçiş günü akademik kaynaktan okunmalı (eklenmedi).
+- Kesriye (Kastoria) ve Florina: d: 1913-11-14'e dek, isg yok; 1913-08..10 karelerinde Yunan işgali çevrede taralıyken ikisi düz Osmanlı. Yunan işgal günleri kaynaktan okunup isg eklenmeli.
+- Üsküp: madde 1912-10-23 "Üsküp'ü işgal eder" diyor, veride isg f=1912-10-26; o gün haritada işgal görünmüyor. Gün çelişkisi, kaynak okunmadı.
+- 1915-11-26, 1916-08-17, 1918-10-12: Sırbistan'ın 1915-18 işgali yok (yukarıdaki maddeyle aynı). 1914-12-03 karesinde Belgrad'ın Aralık 1914 Avusturya-Macaristan işgali de yok.
+- Kamera: 1914-07-23, 07-28, 11-06 ve 1915-10-06 maddelerinde odak Macaristan'da (45.9K), Sırbistan alt kenarda kesik.
+- m- 1915-01-01 tarihli madde metni "Ekim 1915 taarruzu"nu anlatıyor; yıl yer tutucusu yüzünden 1915 başına düşüyor.
+- 1804-1813: isyancı denetimi yalnız Şabac'ta (1806-01-26) gösteriliyor, Belgrad/Semendire Osmanlı; "Belgrad'ın ele geçirilmesi" maddesinde harita değişmiyor. 1806-01-01 tarihli bu madde Mişar'dan (1806-08-13) önce sıralanıyor.
+- 1908-10-06 karesinde Şabac sarı Sırp gövdesinin dışında görünüyor; veride 1878'den beri Sırp. Sonraki tam koşuda bakılmalı.
