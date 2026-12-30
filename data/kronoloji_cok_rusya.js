@@ -51,7 +51,7 @@ window.KRONOLOJI_COK_RUSYA = [
   devlet:"moskova", tasindi:"kronoloji_rusya.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
 { kimlik:"m-010282","toprak":false,  t:"1497-01-01", b:"İlk Sudebnik (Kanunname) yayımlandı", tur:"kanun", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"III. İvan'ın çıkardığı ilk merkezî hukuk kodeksi, birleşen Rus topraklarında tek tip bir hukuk düzeni kurmayı amaçladı ve köylülerin toprak sahibini değiştirme hakkını Yuri Günü (26 Kasım) çevresindeki dar bir pencereyle sınırlayarak serflik sürecinin ilk yasal adımını attı.",
   kaynak:"Cambridge History of Russia, c.1", yer_id:"Moskova",

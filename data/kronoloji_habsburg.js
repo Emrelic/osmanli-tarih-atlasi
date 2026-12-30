@@ -115,7 +115,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Kanûnî'nin ikinci Viyana harekâtı Güns kalesinin direnişiyle yavaşladı ve ordu Viyana'ya varmadan geri döndü. Habsburg tarafı bunu, başkenti kurtaran bir savunma başarısı olarak anar.",
   kaynak:"TDV İslâm Ansiklopedisi, «macaristan» (islamansiklopedisi.org.tr/macaristan): 1532'deki harekâtta Kanûnî Köszeg'e kadar gitti [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[47.39,16.54] },
 
-{ kimlik:"m-011014","toprak":true,  t:"1538-02-24", gun:"24 Şubat 1538 — gün komşudan (Macaristan kronolojisi · Engel)", b:"Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011014","toprak":true,  t:"1538-02-24", gun:"24 Şubat 1538 — gün komşudan (Macaristan kronolojisi · Engel)", b:"Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Ferdinand ile Zápolya János arasında yapılan anlaşma, Macaristan'ı iki kral arasında paylaştırdı ve Zápolya'nın ölümünden sonra tacın Habsburglara geçmesini öngördü. Anlaşma tutmadı; Zápolya'nın oğlunun doğması Budin'in Osmanlı eline geçmesine giden krizi başlattı.",
   kaynak:"gün komşudan: kronoloji_macaristan.js · akademik: Engel (2001), s. 364-365 (Nagyvárad Antlaşması, 24 Şubat 1538) — TDV bu anlaşmayı müstakil maddede işlemiyor; önceki yıl damgası (1538-01-01) KRONO-ORTA-AVRUPA-0929 ile komşu günüyle değiştirildi", yer_id:"Varad (Oradea)" },
@@ -132,7 +132,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Eğri kalesi Osmanlı kuşatmasına dayandı ve savunma, Macar-Habsburg tarafında bir kahramanlık anlatısına dönüştü. Kale 1596'ya kadar Habsburg elinde kaldı.",
   kaynak:"depo savaslar.js (1552-09-04)" },
 
-{ kimlik:"m-011286","toprak":false,  t:"1555-09-25", b:"Augsburg Din Barışı — Ferdinand'ın uzlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"ic", yer_id:"",
+{ kimlik:"m-011286","toprak":false,  t:"1555-09-25", b:"Augsburg Din Barışı — Ferdinand'ın uzlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"ic", 
   etiket:["din","diplomasi","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"Ferdinand'ın imparatorluk meclisiyle müzakere ettiği barış, Protestanlara mülklerini ve serbest ibadeti güvence altına aldı. Ağabeyi Şarlken'in uzlaşmaz çizgisinin aksine Ferdinand pragmatik davrandı; bu tercih Habsburg topraklarında mezhep savaşını yarım yüzyıl erteledi.",
   kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer der österreichischen Monarchie der Habsburger': Ferdinand 1555'te Augsburg barışını müzakere etti, Protestanlara mülk ve serbest ibadet güvencesi · Dikkat: gün DOĞRULANMADI", yer_id:"Augsburg" },
@@ -324,12 +324,12 @@ window.KRONOLOJI_HABSBURG = [
   d:"Türk hâkimiyetinden yeni kurtulmuş Macaristan'ı Viyana'ya sıkı sıkıya bağlamak isteyen mutlakiyetçi yeniden düzenlemeye karşı, Rákóczi önderliğinde bir bağımsızlık savaşı patlak verdi. Ayaklanma 1704'te Viyana'yı doğrudan tehdit etti ve şehirde Linienwall savunma duvarının yapımına yol açtı.",
   kaynak:"Wien Geschichte Wiki, 'Friede von Szatmár' ve 'Kuruzzeneinfall': 1703'te patlak veren Macar isyanı; 1704'te Viyana tehdidi ve Linienwall · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
 
-{ kimlik:"m-013186","toprak":false,  t:"1711-04-29", gun:"29 Nisan 1711 (Nagykároly'da imza); onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı — Macaristan'la uzlaşma", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-013186","toprak":false,  t:"1711-04-29", gun:"29 Nisan 1711 (Nagykároly'da imza); onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı — Macaristan'la uzlaşma", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", 
   etiket:["antlasma","isyan","anayasa","konu-diplomasi","konu-isyan","konu-islahat","konu-hukuk"],
   d:"VI. Karl, ödünler vererek Rákóczi ayaklanmasını sona erdirdi ve Macaristan'ı hanedana daha sıkı bağladı. Habsburg, Macaristan'ı bastırarak değil uzlaşarak tuttuğu ilk büyük denemeyi burada yaptı; 1867'nin uzlaşma modeli bu geleneğe dayanır.",
   kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (A hét dokumentuma; sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · Düzeltme: önceki gün 29 Kasım 1711 Wien Geschichte Wiki'den alınmıştı; o sayfa gerçekten '29. November 1711' diyor ama Mayıs'ta onaylanmış bir barışla bağdaşmaz, ulusal arşivin günü esas alındı", yer_id:"Szatmár (Satu Mare)" },
 
-{ kimlik:"m-013210","toprak":false,  t:"1713-04-19", b:"Pragmatik Yaptırım — monarşinin ilk temel yasası", tur:"reform", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013210","toprak":false,  t:"1713-04-19", b:"Pragmatik Yaptırım — monarşinin ilk temel yasası", tur:"reform", onem:5, dunya:4, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","hanedan","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"İmparator VI. Karl, bütün Habsburg ülkelerinin bölünmezliğini ve doğrudan hatta veraseti ilan etti; kızları, babasının ve kardeşinin kızlarından önce mirasçı sayıldı. \"Bölünmez ve ayrılmaz\" (indivisibiliter ac inseparabiliter) formülü monarşinin anayasal temeli oldu ve 1918'e kadar yürürlükte kaldı.",
   kaynak:"Die Welt der Habsburger, 'Pragmatische Sanktion 1713' (sayfa doğrudan okundu): \"19. Apr 1713\" · \"Erklärung über die Unteilbarkeit aller habsburgischen Länder und die Erbfolge in direkter Linie\" · monarşinin sonuna (1918) kadar anayasal temel", yer_id:"Viyana" },
@@ -383,7 +383,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Prusya Kralı II. Friedrich Silezya'ya girdi; bu, Avusturya Veraset Savaşı'nın başlangıç işareti oldu. Silezya monarşinin en zengin ve en sanayileşmiş eyaletiydi ve kaybı, Avusturya'nın bir asır sürecek Prusya rekabetinin başlangıcıdır.",
   kaynak:"Die Welt der Habsburger, 'Der Österreichische Erbfolgekrieg': \"1740 fiel der preußische König Friedrich der Große in Schlesien ein – der Startschuss für den Österreichischen Erbfolgekrieg\" · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
 
-{ kimlik:"m-013598","toprak":false,  t:"1745-09-13", b:"Franz Stephan'ın imparator seçilmesi — Habsburg-Lothringen hanedanı", tur:"hanedan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-013598","toprak":false,  t:"1745-09-13", b:"Franz Stephan'ın imparator seçilmesi — Habsburg-Lothringen hanedanı", tur:"hanedan", onem:4, dunya:2, kapsam:"ic", 
   etiket:["hanedan","konu-hanedan"],
   d:"Maria Theresia'nın eşi Franz Stephan imparator seçildi ve hanedan resmen Habsburg-Lothringen adını aldı. Taç imparatorda, iktidar ise Maria Theresia'daydı.",
   kaynak:"Wien Geschichte Wiki, 'Franz Stephan von Lothringen', https://www.geschichtewiki.wien.gv.at/Franz_Stephan_von_Lothringen — imparator seçimi 13 Ağustos 1745, taç giyme 4 Ekim 1745", yer_id:"Frankfurt" },
@@ -393,7 +393,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Barış, Maria Theresia'yı monarşinin hükümdarı olarak uluslararası düzeyde tanıdı ve Pragmatik Yaptırım genel kabul gördü. Bedeli ağırdı: Silezya ile Parma ve Piacenza kaybedildi.",
   kaynak:"Die Welt der Habsburger, 'Der Österreichische Erbfolgekrieg': \"Die internationale Bestätigung Maria Theresias… erfolgt im Oktober 1748 im Frieden von Aachen\"; kayıplar Silezya, Parma, Piacenza · Dikkat: ayın günü DOĞRULANMADI (kaynak yalnız 'Ekim 1748' diyor)" },
 
-{ kimlik:"m-013621","toprak":false,  t:"1749-01-01", b:"Haugwitz reformları — merkezî idarenin kurulması", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013621","toprak":false,  t:"1749-01-01", b:"Haugwitz reformları — merkezî idarenin kurulması", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","ekonomi","askeri","konu-askeri","konu-ekonomi","konu-islahat"],
   d:"Silezya'nın kaybı, devletin yeniden kurulması gerektiğini gösterdi: maliye ve idare eyalet meclislerinden alınıp merkezî dairelerde birleştirildi, sürekli ordu için düzenli vergi bağlandı. Maria Theresia dönemi reformları modern Avusturya devletinin doğduğu an sayılır.",
   kaynak:"Die Welt der Habsburger, 'Die maria-theresianischen Reformen' (başlık ve konu doğrulandı) · Dikkat: gün DOĞRULANMADI, reform dizisi yıllara yayılıdır", yer_id:"Viyana" },
@@ -418,7 +418,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Galiçya ve Lodomerya, Lehistan'ın birinci paylaşımıyla Habsburg monarşisine katıldı. Yapay biçimde kurulmuş bu krallık, imparatorluğun en kalabalık ve en yoksul eyaletlerinden biri olacak ve 1918'e kadar Leh-Rutenya meselesinin merkezinde duracaktı.",
   kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Am Rande des Reiches: Galizien und Bukowina': \"Nach der 'Ersten Polnischen Teilung' kamen Galizien und Lodomerien 1772 zur Habsburgermonarchie\" · Dikkat: gün DOĞRULANMADI" },
 
-{ kimlik:"m-013877","toprak":false,  t:"1774-01-01", b:"Allgemeine Schulordnung — zorunlu ilköğretim", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013877","toprak":false,  t:"1774-01-01", b:"Allgemeine Schulordnung — zorunlu ilköğretim", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","kultur","konu-kultur","konu-islahat"],
   d:"Genel okul nizamnâmesi ile altı-on iki yaş arası çocuklar için ilköğretim zorunlu kılındı ve devlet eliyle bir okul ağı kuruldu. Avusturya kamu belleğinde Maria Theresia'nın en çok anılan icraatlarından biridir.",
   kaynak:"Wien Geschichte Wiki, 'Allgemeine Schulordnung (1774)', https://www.geschichtewiki.wien.gv.at/Allgemeine_Schulordnung_(1774) — patent 6 Aralık 1774; okul zorunluluğu 6-12 yaş", yer_id:"Viyana" },
@@ -428,22 +428,22 @@ window.KRONOLOJI_HABSBURG = [
   d:"Kırk yıllık saltanatın ardından Maria Theresia öldü; on yıldır ortak hükümdar olan oğlu II. Joseph tek başına iktidara geldi. Bundan sonraki on yıl, aydınlanmış mutlakiyetin Avrupa'daki en radikal denemesidir.",
   kaynak:"Wien Geschichte Wiki, 'Maria Theresia', https://www.geschichtewiki.wien.gv.at/Maria_Theresia — ölüm 29 Kasım 1780; 'Joseph II.' maddesi: Erbländer hükümdarı 1780-1790 (https://www.geschichtewiki.wien.gv.at/Joseph_II.)" },
 
-{ kimlik:"m-013991","toprak":false,  t:"1781-10-13", b:"Hoşgörü Fermanı (Toleranzpatent)", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013991","toprak":false,  t:"1781-10-13", b:"Hoşgörü Fermanı (Toleranzpatent)", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","din","konu-din","konu-islahat"],
   d:"II. Joseph, Augsburg ve Helvetik mezheplerine bağlı Protestanlarla Ortodokslara serbest ibadet hakkı tanıdı; sınırlama yalnız kilise mimarisindeydi — kule, çan ve sokağa açılan kapı yasaktı. Ferman, Beyaz Dağ'dan beri süren tek-mezhep düzenini sona erdirdi.",
   kaynak:"Wien Geschichte Wiki, 'Toleranzpatent': \"von Kaiser Joseph II. am 13. Oktober 1781 für die Anhänger der Augsburger und Helvetischen Konfession sowie die nicht unierten (orthodoxen) Griechen erlassen\"; kilise inşasındaki sınırlamalar", yer_id:"Viyana" },
 
-{ kimlik:"m-013993","toprak":false,  t:"1781-11-01", b:"Serfliğin (Leibeigenschaft) kaldırılması", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013993","toprak":false,  t:"1781-11-01", b:"Serfliğin (Leibeigenschaft) kaldırılması", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","ekonomi","konu-ekonomi","konu-islahat"],
   d:"Kişisel bağımlılığı kaldıran ferman, köylülerin çiftliği terk edip başka yerde çalışabilmesinin önünü açtı. Toprak yükümlülükleri sürdü, ama hukukî statü değişti; Avusturya sosyal tarihinde 1848'e kadarki en büyük adımdır.",
   kaynak:"Wien Geschichte Wiki, 'Josephinismus' ve Die Welt der Habsburger, 'Patent zur Aufhebung der Leibeigenschaft 1781': kişisel özgürlük kaldırıldı, köylüler çiftlikten ayrılabildi · Dikkat: ayın günü DOĞRULANMADI (kaynaklar yalnız 1781 diyor)", yer_id:"Viyana" },
 
-{ kimlik:"m-014000","toprak":false,  t:"1782-01-12", b:"Manastırların kapatılması", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-014000","toprak":false,  t:"1782-01-12", b:"Manastırların kapatılması", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","din","konu-din","konu-islahat"],
   d:"Hastabakıcılık ya da öğretim yapmayan bütün tefekkür manastırlarının kaldırılması emredildi; yalnız Viyana'da on bir erkek ve yedi kadın manastırı kapandı, düzenli rahiplerin sayısı 946'dan 347'ye düştü. Elde edilen mallar bir din fonuna aktarıldı.",
   kaynak:"Wien Geschichte Wiki, 'Klosteraufhebungen': \"Am 12. Jänner 1782 wurde das erste große Klosteraufhebungsdekret erlassen\"; Viyana'da 11 erkek + 7 kadın manastırı, 946 → 347", yer_id:"Viyana" },
 
-{ kimlik:"m-014033","toprak":false,  t:"1784-01-01", b:"Almancanın idare dili yapılması", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-014033","toprak":false,  t:"1784-01-01", b:"Almancanın idare dili yapılması", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","milliyetcilik","konu-siyasi","konu-islahat"],
   d:"II. Joseph, Latince yerine Almancayı monarşinin tek idare dili ilan etti. Verimlilik amacı taşıyan bu adım, Macaristan ve Bohemya'da güçlü bir tepki doğurdu ve 19. yüzyıl milliyetçiliklerinin ilk kıvılcımlarından biri sayılır.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hungary (19.12.2026 okundu). Kaynağın verdiği: 1784 (Dil Fermanı); gün kaynakta yok [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Viyana" },
@@ -452,7 +452,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"II. Joseph'in kurduğu Genel Hastane ile tıbbî bakım, yoksul bakımından kurumsal olarak ayrıldı. Hastane Avrupa'nın en büyük tıp kurumlarından biri oldu ve Viyana Tıp Okulu'nun yükselişinin altyapısını kurdu; devletin sağlığı bir kamu görevi sayması bu tarihten başlar.",
   kaynak:"Wien Geschichte Wiki, 'Spital': \"Unter Kaiser Joseph II. bedeutete 1784 die Gründung des Allgemeinen Krankenhauses eine Trennung von medizinischer und Armenfürsorge\" · Dikkat: GÜN DOĞRULANMADI (kaynak yalnız 1784 diyor; açılış günü yaygın literatürde 16 Ağustos)" },
 
-{ kimlik:"m-014075","toprak":false,  t:"1788-02-09", b:"Son Osmanlı-Habsburg savaşının başlaması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014075","toprak":false,  t:"1788-02-09", b:"Son Osmanlı-Habsburg savaşının başlaması", tur:"savas", onem:3, dunya:2, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"II. Joseph, Rusya'nın müttefiki olarak Osmanlı'ya savaş açtı. Savaş beklenen sonucu vermedi ve imparatorun iç reformlarına duyulan tepkiyle birleşerek saltanatının sonunu gölgeledi.",
   kaynak:"TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (savas_basi 1788-02-09)", yer_id:"İstanbul" },
@@ -506,7 +506,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Metternich, imparatorun kızını Napolyon'la evlendirerek Avusturya'ya nefes aldıracak bir yakınlık kurdu. Hanedan evliliğinin bir devlet aracı olarak kullanılışının en bilinen örneğidir.",
   kaynak:"Wien Geschichte Wiki, 'Marie Louise von Österreich', https://www.geschichtewiki.wien.gv.at/Marie_Louise_von_%C3%96sterreich — 1810 vekâletle nikâh Viyana'da, 1 Nisan 1810 Saint-Cloud'da medenî nikâh; habsburger.net (https://www.habsburger.net/de/kapitel/napoleon-und-marie-louise-brautwerbung-und-hochzeit-wien): Viyana töreni 11 Mart 1810" },
 
-{ kimlik:"m-014645","toprak":false,  t:"1811-06-01", b:"Abgb — Genel Medenî Kanun", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-014645","toprak":false,  t:"1811-06-01", b:"Abgb — Genel Medenî Kanun", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","anayasa","konu-islahat","konu-hukuk"],
   d:"Aydınlanma hukukçuluğunun ürünü olan Genel Medenî Kanun yürürlüğe girdi ve monarşinin Alman-Slav topraklarında ortak bir özel hukuk kurdu. Kanun bugün hâlâ Avusturya hukukunun omurgasıdır.",
   kaynak:"Wien Geschichte Wiki, 'Stadtverfassung (Rechtsgrundlagen)', https://www.geschichtewiki.wien.gv.at/Stadtverfassung_(Rechtsgrundlagen) — ABGB 1 Haziran 1811'de ilan edildi (verlautbart); yürürlük 1812 (Franz II. (I.) maddesi)", yer_id:"Viyana" },
@@ -565,7 +565,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Haziran'dan itibaren Rus desteğiyle yürütülen harekât 13 Ağustos'ta Macar ordusunun teslimiyle sonuçlandı; Macaristan anayasasını yitirdi ve 1850 yazına kadar Haynau'nun askerî idaresi altında çok sayıda idam yapıldı. Viyana'nın kendi tebaasını bastırmak için Rusya'ya muhtaç kalması, imparatorluğun zayıflığının açık kanıtı sayıldı.",
   kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki: \"militärisch bis 13. August 1849 unterworfen (ab Juni mit russischer Unterstützung) und verlor seine Verfassung (Militärherrschaft unter Haynau bis Sommer 1850 mit zahlreichen Hinrichtungen)\"", yer_kon:[46.2578,21.6217] },
 
-{ kimlik:"m-015525","toprak":false,  t:"1851-12-31", b:"Silvester Patenti — neo-mutlakiyetin kurulması", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-015525","toprak":false,  t:"1851-12-31", b:"Silvester Patenti — neo-mutlakiyetin kurulması", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","reform","konu-islahat","konu-hukuk","konu-kesif"],
   d:"1849 anayasası yürürlükten kaldırıldı ve imparator doğrudan idareyi yeniden kurdu. Bach sisteminin on yılı, merkezîleşme ve modern bürokrasi ile birlikte sıkı bir polis rejimi anlamına geliyordu.",
   kaynak:"Wien Geschichte Wiki, 'Silvesterpatent', https://www.geschichtewiki.wien.gv.at/Silvesterpatent — Franz Joseph'in 31 Aralık 1851 tarihli patenti 1849 anayasasını kaldırdı", yer_id:"Viyana" },
@@ -611,12 +611,12 @@ window.KRONOLOJI_HABSBURG = [
 // VIII. İKİLİ MONARŞİ VE ÇÖKÜŞ (1867-1918)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-015874","toprak":true,  t:"1867-05-29", b:"Ausgleich — Avusturya-Macaristan ikili monarşisi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-015874","toprak":true,  t:"1867-05-29", b:"Ausgleich — Avusturya-Macaristan ikili monarşisi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","milliyetcilik","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Uzlaşma, Habsburg monarşisini iki egemen devletin birliğine dönüştürdü: her iki yarı kendi anayasası, hükûmeti ve meclisiyle donatıldı; ortak kalan yalnız hükümdar, ordu ve dış siyasetti. Königgrätz'in iç siyasî faturası budur ve 1918'e kadar imparatorluğun anayasal çerçevesi olarak kaldı.",
   kaynak:"Die Welt der Habsburger / Der Erste Weltkrieg, 'Die Doppelmonarchie': \"Der Österreichisch-Ungarische Ausgleich 1867 verwandelte die Habsburgermonarchie in eine Verbindung zweier souveräner Staaten\"; her yarı kendi anayasası, hükûmeti ve halk temsiliyle · Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu; kaynak yalnız 1867 diyor)", yer_id:"Viyana" },
 
-{ kimlik:"m-015894","toprak":false,  t:"1867-12-21", b:"Aralık Anayasası — temel haklar ve hukuk devleti", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-015894","toprak":false,  t:"1867-12-21", b:"Aralık Anayasası — temel haklar ve hukuk devleti", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
   d:"Avusturya yarısında temel hakları, bağımsız yargıyı ve din özgürlüğünü güvenceye alan anayasa kabul edildi. Metinlerin bir bölümü Avusturya Cumhuriyeti'nde bugün de yürürlüktedir.",
   kaynak:"Wien Geschichte Wiki, 'Dezemberverfassung', https://www.geschichtewiki.wien.gv.at/Dezemberverfassung — beş Staatsgrundgesetz 21 Aralık 1867'de onaylandı", yer_id:"Viyana" },

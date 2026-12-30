@@ -155,7 +155,7 @@ def onar(s):
         # sondan başa: baştaki konumlar bozulmasın; nesne başına tek değişiklik
         is_, dokunulan = [], []
         for snf, ad, q, p, oz, bas in bul(s):
-            if snf == "ELLE" or _yorumlu(s[q[1]:p[3]]):
+            if snf == "ELLE" or _yorumlu(s[q[1]:q[3]]) or _yorumlu(s[p[2]:p[3]]):
                 continue
             if any(not (oz[-1][3] <= x or bas >= y) for x, y in dokunulan):
                 continue
@@ -207,6 +207,8 @@ def sina():
     bekle("onarım sonrası yalnız ELLE", [x[0] for x in bul(y)] == ["ELLE", "ELLE"])
     u, _ = onar('[{kaynak:"a",kaynak:"b",kaynak:"c"}]')
     bekle("üçlü", u == '[{kaynak:"a · b · c"}]')
+    w, _ = onar('[{kaynak:"a",\n// arada, yorum: x\nt:1,kaynak:"b"}]')
+    bekle("yorumlu ara", "// arada, yorum: x" in w and '"a · b"' in w)
     for b in ['[{a:1]', '[{a:1}']:
         try:
             ayristir(b)

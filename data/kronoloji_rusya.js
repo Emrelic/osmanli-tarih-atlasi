@@ -86,7 +86,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Cambridge History of Russia, c.1" },
 { kimlik:"m-011172","toprak":false,  t:"1550-01-01", b:"İkinci Sudebnik yayımlandı", tur:"kanun", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"IV. İvan'ın gözden geçirilmiş kanunnamesi, merkezî idareyi ve mahkeme sistemini güçlendirdi, yerel valilerin (namestnik) keyfî uygulamalarını sınırladı.",
   kaynak:"Cambridge History of Russia, c.1", yer_id:"Moskova" },
@@ -142,7 +142,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 { kimlik:"m-011902","toprak":false,  t:"1597-12-04", gun:"4 Aralık 1597 (Jülyen 24 Kasım)", ic_not_gun:"TAKVİM-PARTİSİ-1114: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 24 Kasım 1597 Jülyen = 4 Aralık 1597 Gregoryen (+10). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619780) «24 ноября (4 декабря) 1597 г. вышел Указ царя Фёдора Иоанновича об «урочных летах»» (sayfa bu turda doğrudan okundu). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1597-11-24 Jülyen günüydü.", b:"\"Yasak Yıllar\" kararnamesi — köylü kaçışının yasaklanması", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-islahat"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"Boris Godunov'un naipliğinde çıkarılan kararname, köylülerin toprak sahiplerinden beş yıl içinde kaçtıklarında geri getirilmelerini öngördü; bu, serfliğin hukuki olarak katılaşmasında 1649 Ulojenie'ye giden yolun önemli bir basamağıydı.",
   kaynak:"Cambridge History of Russia, c.1", yer_id:"Moskova" },
@@ -196,7 +196,7 @@ window.KRONOLOJI_RUSYA = [
   ic_not:"Önceki kayıt 1645-07-13 çevrilmemiş Jülyen gündü (1582 sonrası atlas günü Gregoryen; 17. yy. farkı 10 gün). Mihail'in ölümü ve Aleksey'in cülusu aynı gün sayıldı: 13 Temmuz O.S. = 23 Temmuz G (BRE ana madde + Britannica; BRE'nin ayrı kısa maddesi ve orthodoxwiki/dynastology 12 Temmuz O.S. = 22 Temmuz verir; ESBE Aleksey saltanatını 14 Temmuz'dan başlatır). Çelişki: 12/13/14 Temmuz O.S. Seçilen: 13(23) — BRE ana madde+liste ve Britannica uyumlu; bağımsız ikinci akademik kaynak okunmadı, hakem eksik, gün ±1 belirsiz." },
 { kimlik:"m-012517","toprak":false,  t:"1649-02-08", gun:"8 Şubat 1649 (Jülyen 29 Ocak)", ic_not_gun:"TAKVİM-PARTİSİ-1114: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 29 Ocak 1649 Jülyen = 8 Şubat 1649 Gregoryen (+10). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619014) «29 января (8 февраля) 1649 г. Земский собор принял новый свод законов … Соборное уложение» (cümle TAKVİM-1104 teslimindeki (TK-RUS-012) alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1649-01-29 Jülyen günüydü.", b:"Sobornoye Ulojenie — serfliğin hukuki olarak kalıcılaşması", tur:"kanun", onem:4, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"I. Aleksey'in çıkardığı kapsamlı kanun kodeksi, köylülerin toprağa süresiz bağlılığını (kaçma süre sınırının kaldırılması) yasalaştırarak serfliği kurumsallaştırdı ve bu düzen 1861'e kadar iki buçuk yüzyıl sürdü. Rus tarihyazımında toplumsal yapının en uzun ömürlü ve en tartışmalı temellerinden biri olarak, 1861 emancipasyonunun \"neden ile sonuç\" ekseninin başlangıcı sayılır.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"Moskova" },
@@ -302,7 +302,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia · Britannica ilgili hükümdar maddesi ve Riasanovsky & Steinberg, A History of Russia (OUP, 8. bs. 2010) — kitap, sayfa açılmadı [bilgi; teyit bekler]", ic_not_kaynak:"devletler.js:292'den taşındı, doğrulandı" },
 { kimlik:"m-013329","toprak":false,  t:"1722-02-04", gun:"4 Şubat 1722 (Jülyen 24 Ocak)", ic_not_gun:"TAKVİM-PARTİSİ-1114: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 24 Ocak 1722 Jülyen = 4 Şubat 1722 Gregoryen (+11). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619004) «24 января (4 февраля) 1722 г. … был утверждён закон … «Табель о рангах»» (cümle TAKVİM-1104 teslimindeki (TK-RUS-040) alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1722-01-24 Jülyen günüydü.", b:"Rütbeler Cetveli (Tabel o Rangah) yayımlandı", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["reform","idari","konu-idari","konu-islahat"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"I. Petro, askerî, sivil ve saray hizmetlerinde 14 kademeli yeni bir hiyerarşi kurdu; belirli bir rütbeye ulaşan sıradan biri kalıtsal soyluluk kazanabiliyordu. Bu reform, doğuma dayalı eski boyar aristokrasisini devlete hizmete dayalı yeni bir soylular sınıfıyla değiştirdi ve imparatorluğun idari omurgasını iki yüzyıl boyunca biçimlendirdi.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
@@ -419,7 +419,7 @@ window.KRONOLOJI_RUSYA = [
 // === H) I. PAVEL VE I. ALEKSANDR (1796-1825) ================================
 { kimlik:"m-014309","toprak":false,  t:"1797-04-16", gun:"16 Nisan 1797 (Jülyen 5 Nisan)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 5 Nisan 1797 Jülyen = 16 Nisan 1797 Gregoryen (+11). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619170) «5 (16) апреля 1797 г., в день своего коронования, император Павел I обнародовал Акт о престолонаследии» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1797-04-05 Jülyen günüydü.", b:"Pavel, veraset kanununu değiştirdi", tur:"kanun", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"I. Pavel, annesinin dönemindeki keyfî veraset belirsizliğine son vermek için erkek soyundan geçen kesin bir ardıllık kuralı koydu; bu kanun 1917'ye kadar Romanov veraset düzenini belirledi.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"Moskova" },
@@ -542,19 +542,19 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"kirim-savasi (TDV, doğrulanmış)" },
 { kimlik:"m-015730","toprak":false,  t:"1861-03-03", gun:"3 Mart 1861 (Jülyen 19 Şubat)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 19 Şubat 1861 Jülyen = 3 Mart 1861 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619069) «19 февраля (3 марта) 1861 г. в Петербурге император Александр II подписал манифест» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Gün imza günüdür (kamuoyuna ilan 5 (17) Mart 1861). Eski atlas günü 1861-02-19 Jülyen günüydü.", b:"Serfliğin kaldırılması", tur:"reform", onem:5, dunya:1, kapsam:"ic",
   etiket:["reform","ekonomi","konu-ekonomi","konu-islahat"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"II. Aleksandr'ın fermanıyla 23 milyondan fazla serf kişisel özgürlüğüne kavuştu; toprak sahiplerine \"kurtuluş ödemeleri\" karşılığında toprak tahsis edildi. Rus tarihyazımında bu, 1649 Ulojenie'den beri 212 yıl süren serflik düzeninin sonu ve modern Rusya'nın toplumsal temelinin atıldığı en önemli tek reform olarak kabul edilir — Kulikovo, 1613 ve 1917 ile aynı kategoride anılır.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
 { kimlik:"m-015790","toprak":false,  t:"1864-01-01", b:"Zemstvo (yerel özyönetim) reformu", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["reform","idari","konu-idari","konu-islahat"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"Vilayet ve ilçe düzeyinde seçilmiş yerel meclisler (zemstvo) kuruldu; bunlar eğitim, sağlık ve altyapı hizmetlerinde önemli rol üstlendi ve Rusya'da temsilî özyönetimin ilk ciddi deneyimini oluşturdu.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
 { kimlik:"m-015820","toprak":false,  t:"1864-12-02", gun:"2 Aralık 1864 (Jülyen 20 Kasım)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 20 Kasım 1864 Jülyen = 2 Aralık 1864 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619774) «20 ноября (2 декабря) 1864 г. император Александр II ввёл в действие одновременно четыре новых законодательных акта» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1864-11-20 Jülyen günüydü.", b:"Adlî reform — bağımsız mahkemeler kuruldu", tur:"reform", onem:3, dunya:1, kapsam:"ic",
   etiket:["reform","idari","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"Batı tarzı bağımsız yargı, jüri sistemi ve açık duruşmalar getiren kapsamlı adlî reform, Büyük Reformlar paketinin en tutarlı ve kalıcı parçalarından biri sayılır.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
@@ -587,7 +587,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_kon:[41.38,60.36] },
 { kimlik:"m-016049","toprak":false,  t:"1874-01-13", b:"Genel askerlik yükümlülüğü kanunu", tur:"reform", onem:3, dunya:1, kapsam:"ic",
   etiket:["reform","askeri","konu-askeri","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"Askerlik yalnız köylülerin (ve serflerin) yükü olmaktan çıkarılıp bütün sosyal sınıflar için evrensel bir yükümlülük hâline getirildi; Kırım Savaşı'nın ortaya koyduğu askerî geri kalmışlığa cevap veren reform paketinin son büyük halkasıydı.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
@@ -621,13 +621,13 @@ window.KRONOLOJI_RUSYA = [
 // === K) III. ALEKSANDR (1881-1894) ===========================================
 { kimlik:"m-016233","toprak":false,  t:"1881-08-27", b:"\"Karşı-reformlar\" dönemi başladı", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","siyaset","islahat","konu-siyasi","konu-idari","konu-islahat"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"III. Aleksandr, babasının suikastinin ardından zemstvo yetkilerini kısıtlayan, basını sıkılaştıran ve \"toprak kaptanları\" (zemski naçalnik) aracılığıyla köylüler üzerindeki soylu denetimini yeniden güçlendiren bir dizi gerici reformu yürürlüğe koydu.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
 { kimlik:"m-016224","toprak":false,  t:"1881-05-15", b:"Yahudi karşıtı \"Mayıs Kanunları\"", tur:"idari", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","konu-idari","konu-hukuk"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"II. Aleksandr suikastinin ardından patlak veren pogromların (Yahudi karşıtı şiddet dalgaları) ardından, Yahudilerin yerleşim ve mülkiyet haklarını sınırlayan kanunlar çıkarıldı; bu dönem, sonraki büyük Yahudi göç dalgalarının (ABD'ye) başlıca itici gücü oldu.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
@@ -638,7 +638,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 { kimlik:"m-016470","toprak":false,  t:"1894-01-04", b:"Fransa ile ittifak resmileşti", tur:"diplomasi", onem:3, dunya:4, kapsam:"dis",
   etiket:["diplomasi","ittifak","konu-diplomasi"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"Otokratik Rusya ile cumhuriyetçi Fransa arasındaki askerî ittifak resmen yürürlüğe girdi; Bismarck'ın kurduğu Alman-merkezli denge sistemini bozan bu ittifak, 1914'e kadar sürecek Avrupa blok siyasetinin temel taşlarından biri oldu.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
@@ -691,7 +691,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 { kimlik:"m-016712","toprak":false,  t:"1906-11-22", gun:"22 Kasım 1906 (Jülyen 9 Kasım)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 9 Kasım 1906 Jülyen = 22 Kasım 1906 Gregoryen (+13). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619744) «9 (22) ноября 1906 г. … был издан указ о порядке выхода крестьян из общины» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1906-11-09 Jülyen günüydü.", b:"Stolıpin toprak reformu başladı", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["reform","ekonomi","konu-ekonomi","konu-islahat"],
-  yer_id:"",
+  
   kapsam_genis:true,
   d:"Başbakan Pyotr Stolıpin, köylülerin geleneksel köy cemaati (mir/obşçina) bağını gevşetip bireysel toprak mülkiyetine geçişi teşvik eden köklü bir reform başlattı; amaç, Stolıpin'in ünlü ifadesiyle \"güçlü ve ayık bireysel çiftçiler\" yaratarak hem tarımsal verimliliği artırmak hem de köylü devrimciliğinin toplumsal tabanını zayıflatmaktı.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
@@ -759,7 +759,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 { kimlik:"m-013221","toprak":false,  t:"1714-01-28", b:"Soylulara zorunlu eğitim kararnamesi", tur:"reform", onem:2, dunya:1, kapsam:"ic",
   etiket:["reform","kultur","konu-kultur","konu-islahat"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"I. Petro, soylu ailelerin çocuklarının matematik ve geometri öğrenmeden evlenme veya devlet hizmetine girme hakkını kaybedeceğini buyurdu. Zorlayıcı ve sevilmeyen bir reform olsa da, Rusya'da laik ve teknik eğitimin devlet eliyle dayatılmasının ilk sistematik örneğiydi.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
 { kimlik:"m-013215","toprak":false,  t:"1714-01-01", b:"Kunstkamera — ilk Rus müzesi kuruldu", tur:"bilim", onem:2, dunya:1, kapsam:"ic",
@@ -804,7 +804,7 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 { kimlik:"m-014049","toprak":false,  t:"1785-05-02", gun:"2 Mayıs 1785 (Jülyen 21 Nisan)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 21 Nisan 1785 Jülyen = 2 Mayıs 1785 Gregoryen (+11). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619213) «21 апреля (2 мая) 1785 г. Екатерина II подписала два законодательных акта» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Eski atlas günü 1785-04-21 Jülyen günüydü.", b:"Soylulara ve Şehirlere Beratlar", tur:"kanun", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"II. Katerina aynı gün iki ayrı ferman yayımladı: Soylulara Berat, soyluların vergi muafiyetini, bedensel cezadan bağışıklığını ve kendi kendini yönetme haklarını hukuki güvenceye bağladı; Şehirlere Berat ise kentli tüccar ve zanaatkârlara sınırlı bir öz yönetim ve loncalaşma hakkı tanıdı. İkisi birlikte imparatorluğun toplumsal sınıf yapısını hukuken kodifiye etti.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia", yer_id:"St. Petersburg" },
 { kimlik:"m-014132","toprak":false,  t:"1790-05-22", b:"Radişçev'in \"Petersburg'dan Moskova'ya Yolculuk\" yayımlandı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",

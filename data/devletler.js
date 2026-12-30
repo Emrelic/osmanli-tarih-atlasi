@@ -5196,8 +5196,8 @@ window.DEVLETLER = [
     { kimlik:"m-029835", odak_yer:["Belgrad"], t:"1945-11-11", tur:"siyaset", b:"Kurucu Meclis seçimi yapıldı; yalnız Halk Cephesi listesi girdi, muhalefet boykot etti.", kaynak:"https://www.universalis.fr/encyclopedie/yougoslavie/2-la-republique-populairefederative-de-yougoslavie/" }
   ]
 },
-{ id:"letonya", ic_not_t:"t 1940-08-06 → 1940-08-05 (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026): Nacionālā enciklopēdija (Letonya) 'Latvijas Republikas proklamēšana' (J. Šiliņš) — '1918. gada 18. novembrī' (f teyitli) · 'padomju okupācija Latvijā, 1940.–1941. gads' (D. Bleiere) — 'Latvijas “iestāšanās” PSRS sastāvā 05.08.1940' (t 1940-08-06 → 1940-08-05)", ad:"Letonya Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-avrupa",
-  f:"1918-11-18", t:"1940-08-05", ic_not_t:"ARALIĞIN ÜST UCU: USHMM-KD 'August 3–6' — Letonya'nın kendi günü (5 Ağustos) yalnız LOC arama özetinde", baskent:"Riga", harita:"letonya",
+{ id:"letonya",  ad:"Letonya Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-avrupa",
+  f:"1918-11-18", t:"1940-08-05", ic_not_t:"t 1940-08-06 → 1940-08-05 (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026): Nacionālā enciklopēdija (Letonya) 'Latvijas Republikas proklamēšana' (J. Šiliņš) — '1918. gada 18. novembrī' (f teyitli) · 'padomju okupācija Latvijā, 1940.–1941. gads' (D. Bleiere) — 'Latvijas “iestāšanās” PSRS sastāvā 05.08.1940' (t 1940-08-06 → 1940-08-05) · ARALIĞIN ÜST UCU: USHMM-KD 'August 3–6' — Letonya'nın kendi günü (5 Ağustos) yalnız LOC arama özetinde", baskent:"Riga", harita:"letonya",
   ozet:"Rusya İmparatorluğu'nun dağılmasıyla bağımsızlığını ilan eden Baltık devleti; Bağımsızlık Savaşı'nda hem Sovyet hem Alman kuvvetlerine karşı direndi. (Ağustos 1940'ta SSCB'ye ilhak edildi — USHMM.)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
@@ -9212,9 +9212,9 @@ window.DEVLETLER = [
   ]
 },
 // HAYALET-KUNYE-1008-K · f 1281 → 1501: künyenin KENDİ kaynağı (Encyclopedia Virginia) «Şef Powhatan 1500'lerin sonunda küçük oymakları birleştirdi»; «atlas ufku 1281'e hizalandı» cümlesi kaynak değil. 1501 = yüzyıl ALT SINIRI (gerçek kuruluş yüzyılın sonu).
-{ id:"powhatan", ic_not_t:"t 1646-10-01 → 1646-10-05 (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026): ⑧ antlaşma neşri — Kappler, Indian Affairs: Laws and Treaties II, OSU Tribal Treaties Database (treaties.okstate.edu/treaties/powhatan-treaty-1646): 'October 5, 1646' — Virginia Meclisi kararı, kendisi yürürlük günü (t 1646-10-01 → 1646-10-05)", ad:"Powhatan Konfederasyonu (Tsenacomoco)", tur:"devlet", bolge:"kuzey-amerika",
+{ id:"powhatan",  ad:"Powhatan Konfederasyonu (Tsenacomoco)", tur:"devlet", bolge:"kuzey-amerika",
   f:"1501-01-01", t:"1646-10-05", kesinlik:{f:"yuzyil"}, baskent:"—",
-  ic_not_t:"t 1646-10-01 KORUNDU, SINIFLANDIRMA yapıldı (29 Ekim 2026, AMERIKALAR; §3.5 sınıf 1: devlet öldü → uzatma YOK). OKUNDU (sayfalar açıldı): Encyclopedia Virginia, «Treaty Ending the Third Anglo-Powhatan War (1646)» — tarih yalnız «October 1646» (GÜN YOK; 1646-10-01 ay işaretidir, gün ölçümü değil); Madde 1: Necotowance krallığını İngiltere Kralı'ndan tuttuğunu kabul eder, yıllık 20 kunduz postu haraç öder. Encyclopedia Virginia, «Tsenacomoco (Powhatan Paramount Chiefdom)» — «The paramount chiefdom ceased to exist» (Opechancanough 1646'da İngiliz esaretinde öldürüldü, ay/gün yok). Rountree'nin kitabı (Powhatan Indians of Virginia) bu oturumda AÇILMADI. Sonuç: konfederasyon 1646'da egemen polity olmaktan çıktı, kabileler (Pamunkey, Mattaponi vb.) haraççı olarak sürdü — ardıl künye YOK, ayrı künye için toprak/sınır verisi gerekir (bulunamadı).",
+  ic_not_t:"t 1646-10-01 → 1646-10-05 (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026): ⑧ antlaşma neşri — Kappler, Indian Affairs: Laws and Treaties II, OSU Tribal Treaties Database (treaties.okstate.edu/treaties/powhatan-treaty-1646): 'October 5, 1646' — Virginia Meclisi kararı, kendisi yürürlük günü (t 1646-10-01 → 1646-10-05) · t 1646-10-01 KORUNDU, SINIFLANDIRMA yapıldı (29 Ekim 2026, AMERIKALAR; §3.5 sınıf 1: devlet öldü → uzatma YOK). OKUNDU (sayfalar açıldı): Encyclopedia Virginia, «Treaty Ending the Third Anglo-Powhatan War (1646)» — tarih yalnız «October 1646» (GÜN YOK; 1646-10-01 ay işaretidir, gün ölçümü değil); Madde 1: Necotowance krallığını İngiltere Kralı'ndan tuttuğunu kabul eder, yıllık 20 kunduz postu haraç öder. Encyclopedia Virginia, «Tsenacomoco (Powhatan Paramount Chiefdom)» — «The paramount chiefdom ceased to exist» (Opechancanough 1646'da İngiliz esaretinde öldürüldü, ay/gün yok). Rountree'nin kitabı (Powhatan Indians of Virginia) bu oturumda AÇILMADI. Sonuç: konfederasyon 1646'da egemen polity olmaktan çıktı, kabileler (Pamunkey, Mattaponi vb.) haraççı olarak sürdü — ardıl künye YOK, ayrı künye için toprak/sınır verisi gerekir (bulunamadı).",
   ozet:"Chesapeake körfezi çevresinde otuzdan fazla kasabayı bir başkanlık altında toplayan Tsenacomoco birliği; İngiliz Virginia kolonisiyle savaşları sonunda dağıldı.",
   kaynak:"Encyclopedia Virginia, 'Tsenacomoco (Powhatan Paramount Chiefdom)' — Şef Powhatan 1500'lerin sonunda küçük oymakları birleştirdi, 1607'de 28-32 oymağı kapsıyordu; atlas ufku 1281'e hizalandı. Bitiş tarihi nokta verisinde var ama BEN DOĞRULAYAMADIM (tam kaynak bulunamadı).",
   kronoloji:[
@@ -26184,7 +26184,7 @@ window.DEVLETLER = [
   kronoloji:[{ kimlik:"m-022533", odak_yer:["Poznan"], t:"1138-01-01", kesinlik:"yil", tur:"kurulus", b:"Büyük Polonya Dükalığı (Poznań–Gniezno) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Polonia», https://www.treccani.it/enciclopedia/polonia_(Enciclopedia-Italiana)/" }, { kimlik:"m-023728", odak_yer:["Poznan"], t:"1314-01-01", kesinlik:"yil", tur:"son", b:"Büyük Polonya Dükalığı (Poznań–Gniezno) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Polonia», https://www.treccani.it/enciclopedia/polonia_(Enciclopedia-Italiana)/" }] },
 // ==== DOGU-500-1281 KÜNYE BLOĞU BAŞI ====
 {
-  id: "yarlung-krallik", boya_gerekli:true,
+  id: "yarlung-krallik", 
   ad: "Yarlung Krallığı (Tibet, imparatorluk öncesi)",
   tur: "krallik",
   bolge: "dogu-asya",
@@ -26472,7 +26472,7 @@ window.DEVLETLER = [
 },
 {
   id: "gaya-konfederasyonu",
-  boya_gerekli: true,
+  
   ad: "Gaya Konfederasyonu",
   tur: "federasyon",
   bolge: "dogu-asya",
@@ -26761,7 +26761,7 @@ window.DEVLETLER = [
 },
 {
   id: "kedah-kadaram",
-  boya_gerekli: true,
+  
   ad: "Kedah (Kataha / Kadaram)",
   tur: "krallik",
   bolge: "guneydogu-asya",
@@ -27261,7 +27261,7 @@ window.DEVLETLER = [
 },
 {
   id: "thaton-mon",
-  boya_gerekli: true,
+  
   ad: "Thaton (Ramannadesa / Mon)",
   tur: "krallik",
   bolge: "guneydogu-asya",
@@ -27604,7 +27604,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "kadamba-banavasi", boya_gerekli:true,
+  id: "kadamba-banavasi", 
   ad: "Kadamba (Banavasi) Hanedanı",
   tur: "hanedanlik",
   bolge: "guney-asya",
@@ -27670,7 +27670,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "alkhon", boya_gerekli:true,
+  id: "alkhon", 
   ad: "Alkhon (Hint Hunları — Toramana / Mihirakula)",
   tur: "krallik",
   bolge: "guney-asya",
@@ -27736,7 +27736,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "guhila-mevar", boya_gerekli:true,
+  id: "guhila-mevar", 
   ad: "Guhila Hanedanı (Mevar)",
   tur: "hanedanlik",
   bolge: "guney-asya",
@@ -28023,7 +28023,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "maldivler-budist", boya_gerekli:true,
+  id: "maldivler-budist", 
   ad: "Maldiv Budist Krallıkları (İslâm öncesi)",
   tur: "krallik",
   bolge: "guney-asya",
@@ -28241,7 +28241,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "kuca", boya_gerekli:true,
+  id: "kuca", 
   ad: "Kuça (Qiuci) Krallığı",
   tur: "krallik",
   bolge: "orta-asya",
@@ -28277,7 +28277,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "khotan", boya_gerekli:true,
+  id: "khotan", 
   ad: "Hotan (Yutian) Krallığı",
   tur: "krallik",
   bolge: "orta-asya",
@@ -28312,7 +28312,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "kasgar-shule", boya_gerekli:true,
+  id: "kasgar-shule", 
   ad: "Kâşgar (Shule) Krallığı",
   tur: "krallik",
   bolge: "orta-asya",
@@ -28348,7 +28348,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "fergana-dayuan", boya_gerekli:true,
+  id: "fergana-dayuan", 
   ad: "Fergana (Dayuan) Krallığı",
   tur: "krallik",
   bolge: "orta-asya",
@@ -28418,7 +28418,7 @@ window.DEVLETLER = [
   ]
 },
 {
-  id: "buhara-hudat", boya_gerekli:true,
+  id: "buhara-hudat", 
   ad: "Buhara Hudâtları (Buhar-hudât)",
   tur: "sehir-devleti",
   bolge: "orta-asya",

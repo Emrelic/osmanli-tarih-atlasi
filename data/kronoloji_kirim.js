@@ -62,7 +62,7 @@ window.KRONOLOJI_KIRIM = [
 // === A) KURULUŞ VE ALTIN ORDA'DAN AYRILIŞ (1441-1502) =======================
 { kimlik:"m-009577","toprak":true,  t:"1441-01-01", b:"Hacı Giray, Altın Orda'dan bağımsızlığını ilan etti — Kırım Hanlığı'nın kuruluşu", tur:"kurulus", onem:5, dunya:3, kapsam:"dis",
   etiket:["kurulus","siyaset","konu-siyasi"],
-  yer_id:"",
+  
   d:"Cengiz soyundan Hacı Giray, Kırkyer'de (bugünkü Çufut Kale) kendini bağımsız han ilan ederek Altın Orda'nın parçalanan otoritesinden koptu; en eski parası bu tarihi taşır. Kırkyer o dönem hanlığın merkeziydi.", ic_not_d:"haritada ayrı bir yerleşim noktası olmadığı için yer_id boş bırakıldı.",
   kaynak:"giray, kirim (TDV, İnalcık — içerik okundu, 2026-08-21)", yer_id:"Eski Kırım (Solhat)" },
 { kimlik:"m-009596","toprak":false,  t:"1443-01-01", b:"Hacı Giray Kırkyer'de yeniden sikke bastırdı", tur:"idari", onem:2, dunya:1, kapsam:"ic",
@@ -82,7 +82,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"giray, kirim (TDV)" },
 { kimlik:"m-009881","toprak":false,  t:"1466-01-01", b:"Hacı Giray öldü, oğulları arasında taht kavgaları başladı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"Kurucu hanın ölümü, hanlığın ilk on yıllarını belirleyecek bir veraset krizini başlattı; taht birkaç kez el değiştirdi.",
   kaynak:"kirim (TDV)", yer_id:"Bahçesaray" },
 { kimlik:"m-009910","toprak":false,  t:"1468-01-01", b:"Mengli Giray Kırım tahtını ele geçirdi", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
@@ -97,7 +97,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"giray, kirim (TDV)" },
 { kimlik:"m-010011","toprak":true,  t:"1475-07-01", b:"Mengli Giray Osmanlı hâkimiyetini resmen tanıdı — Kırım Hanlığı Osmanlı'ya tâbi oldu", tur:"vassal", onem:5, dunya:4, kapsam:"dis",
   etiket:["siyaset","tabiiyet","konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Kefe'nin fethinden hemen sonra Mengli Giray Osmanlı padişahının üstünlüğünü resmen kabul etti; bu tarih Kırım Hanlığı'nın Osmanlı'ya bağlı bir tâbi devlet (Osmanlı'nın en uzun süreli vasalı) olarak yaşayacağı 300 yılın başlangıcıdır. Tâbiiyet ilhak değildir — hanlık kendi hanedanı, kendi iç yönetimi ve büyük ölçüde kendi dış siyasetiyle varlığını sürdürdü.",
   kaynak:"giray (TDV)", ic_not_kaynak:"data/devletler.js:182 kayıtlı tarihle birebir", yer_id:"Kefe" },
 { kimlik:"m-010014","toprak":false,  odak_yer:["Eski Kırım (Solhat)","Kefe"], t:"1476-01-01", b:"Altın Orda Hanı Seyyid Ahmed Kırım'ı istila etti", tur:"savas", onem:3, dunya:2, kapsam:"dis",
@@ -117,12 +117,12 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim (TDV)", yer_kon:[44.736,33.919] },
 { kimlik:"m-010140","toprak":true,  t:"1484-01-01", b:"Mengli Giray, II. Bayezid'in Akkirman seferine katıldı", tur:"ittifak", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kırım kuvvetleri, Osmanlı'nın Boğdan kıyısındaki Akkirman ve Kili kalelerini fethettiği sefere katılarak tâbiiyet ilişkisinin askerî yükümlülüğünü ilk büyük ölçekte yerine getirdi.",
   kaynak:"kirim (TDV)", yer_id:"Akkirman" },
 { kimlik:"m-010374","toprak":true,  t:"1502-01-01", b:"Mengli Giray, Saray şehrini tahrip ederek Büyük Orda'ya son darbeyi vurdu", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi","konu-darbe","konu-imar"],
-  yer_id:"",
+  
   d:"Altın Orda'nın son kalıntısı olan Büyük Orda, Mengli Giray'ın başkentleri Saray'ı yakıp yıkmasıyla tarihe karıştı; Kırım Hanlığı böylece Deşt-i Kıpçak bozkırındaki eski Moğol mirasının tek meşru vârisi konumuna yükseldi.",
   kaynak:"kirim (TDV)", yer_id:"Saray (Selitrennoye)" },
 
@@ -134,7 +134,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim (TDV)", kapsam_genis:true },
 { kimlik:"m-010547","toprak":false,  t:"1514-01-01", b:"Mengli Giray öldü, yerine I. Mehmed Giray han oldu", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"Kırım'ın ilk uzun ve istikrarlı hanlığını yürüten Mengli Giray'ın ölümüyle oğlu I. Mehmed Giray tahta çıktı ve Moskova Knezliği'ne karşı akınlarını yoğunlaştırdı.",
   kaynak:"giray, kirim (TDV)", yer_id:"Bahçesaray" },
 { kimlik:"m-010698","toprak":false,  odak_yer:["Eski Kırım (Solhat)","Vilnius","Krakov"], t:"1520-01-01", b:"Yagellonlar'la ittifak yenilendi", tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
@@ -222,7 +222,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"devlet-giray (TDV)" },
 { kimlik:"m-011625","toprak":false,  t:"1577-05-01", b:"Devlet Giray öldü", tur:"diger", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi","konu-kisiler"],
-  yer_id:"",
+  
   d:"Kırım'ın en saldırgan Rusya siyasetini yürüten han, Safer 985 (Mayıs 1577) tarihinde vefat etti.",
   kaynak:"devlet-giray (TDV)", yer_id:"Bahçesaray" },
 { kimlik:"m-011633","toprak":false,  t:"1578-01-01", b:"Kalgay Âdil Giray, Osmanlı-Safevî savaşlarına ilk kez katıldı", tur:"ittifak", onem:3, dunya:2, kapsam:"dis",
@@ -259,7 +259,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"gazi-giray-ii (TDV)", ic_not_kaynak:"tarih data/kronoloji_habsburg.js:173 ile birebir", yer_kon:[47.82,20.72] },
 { kimlik:"m-011980","toprak":false,  t:"1602-01-01", b:"II. Gazi Giray, Peçuy'da kışlarken şiirler yazdı ve Peçuylu İbrahim'e hat sanatını öğretti", tur:"kultur", onem:2, dunya:1, kapsam:"ic",
   etiket:["edebiyat","kultur","konu-kultur"],
-  yer_id:"",
+  
   d:"Osmanlı ordusuyla birlikte Macaristan cephesinde kışı geçiren şair-han Gazi Giray, bu dönemde şiirler kaleme aldı ve sonradan tarihçi olacak Peçuylu İbrahim'e hat sanatını öğretti — hanedanın yalnız askerî değil edebî bir yüzü olduğunun somut örneği.",
   kaynak:"gazi-giray-ii (TDV)", yer_id:"Peçuy" },
 { kimlik:"m-012054","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması ile Avusturya'yla barış sağlandı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis",
@@ -294,7 +294,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim (TDV)", yer_kon:[41.1152,29.0564] },
 { kimlik:"m-012359","toprak":false,  t:"1637-01-01", b:"IV. Murad, isyan gerekçesiyle İnâyet Giray Han'ı idam ettirdi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-isyan","konu-hanedan"],
-  yer_id:"",
+  
   d:"Osmanlı'ya karşı bağımsız hareket etmeye çalışan İnâyet Giray, IV. Murad'ın emriyle idam edildi; Osmanlı'nın gerektiğinde bir hanı fiilen ortadan kaldırabilecek gücünün açık göstergesi.",
   kaynak:"giray (TDV)", yer_id:"İstanbul" },
 { kimlik:"m-012368","toprak":true,  t:"1637-06-18", b:"Don Kazakları Azak Kalesi'ni ele geçirdi", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis",
@@ -321,7 +321,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim (TDV)", kapsam_genis:true },
 { kimlik:"m-012662","toprak":false,  t:"1665-01-01", b:"Çoban Giraylar kolundan Âdil Giray han oldu", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-hanedan"],
-  yer_id:"",
+  
   d:"Hanedanın daha az bilinen bir kolundan (Çoban Giraylar) Âdil Giray, 1670'e kadar sürecek hanlığına başladı.",
   kaynak:"giray (TDV)", yer_id:"Bahçesaray" },
 { kimlik:"m-012743","toprak":false,  t:"1672-08-27", b:"Kırım kuvvetleri, Osmanlı'nın Lehistan'a karşı Kamaniçe seferine katıldı", tur:"ittifak", onem:3, dunya:3, kapsam:"dis",
@@ -343,7 +343,7 @@ window.KRONOLOJI_KIRIM = [
 // === F) VİYANA'DAN PRUT'A (1683-1711) ========================================
 { kimlik:"m-012831","toprak":false,  t:"1683-09-12", b:"Murad Giray komutasındaki Kırım kuvvetleri II. Viyana Kuşatması'na katıldı", tur:"savas", onem:3, dunya:5, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
-  yer_id:"",
+  
   d:"Kırım kuvvetleri, Osmanlı ordusunun bir parçası olarak II. Viyana Kuşatması'na katıldı. Kuşatmanın Kahlenberg'de bozgunla sonuçlanması sırasında Murad Giray'ın kuvvetlerinin çatışmada yeterince aktif rol almadığı yönündeki suçlamalar, hanın kısa süre sonra görevden alınmasına zemin hazırladı.",
   kaynak:"kirim (TDV, genel anlatım)", ic_not_kaynak:"tarih ve dunya puanı data/kronoloji_habsburg.js:271 ile birebir eşleştirildi", yer_id:"Viyana" },
 { kimlik:"m-012887","toprak":false,  t:"1687-01-01", b:"Rus Kumandan Golitsyn'in ilk Kırım seferi, bozkırın yakılması taktiğiyle püskürtüldü", tur:"savas", onem:4, dunya:2, kapsam:"dis",
@@ -359,7 +359,7 @@ window.KRONOLOJI_KIRIM = [
 {"kimlik":"m-013022","toprak":true,"t":"1696-08-06","b":"I. Petro Azak Kalesi'ni zaptetti","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","etiket":["askeri","toprak-kayip","konu-askeri"],"yer_id":"Azak","d":"Genç Çar I. Petro'nun bizzat yönettiği ikinci Azak seferi başarıyla sonuçlandı ve kale İstanbul Antlaşması ile Rusya'nın elinde kaldı — Kırım'ın kuzeydoğu sınırındaki en önemli kale ilk kez kalıcı olarak kaybedildi (1711'de geri alınacaktır).","kaynak":"kirim (TDV)","ic_not_kaynak":"data/yerlesimler.js:524 ile tarih birebir örtüşüyor","gun":"7 Muharrem 1108 / 6 Ağustos 1696","ic_not":"gün → 6 Ağustos 1696: TDV mustafa-ii ve azak 7 Muharrem 1108 (depodaki alıntı, bugün açılmadı); haritanın günü budur. 18-19 Temmuz Rus kaynaklarının çevrilmemiş Jülyen günüdür (Gregoryen 28-29 Temmuz). Çelişki açık: Ç-OSMANLI3-3012-1 · GEZI-OSMANLI3-3012"},
 { kimlik:"m-013189","toprak":false,  t:"1711-07-08", b:"II. Devlet Giray, Prut Seferi'nde Osmanlı ordusuna katıldı", tur:"ittifak", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kırım kuvvetleri, Baltacı Mehmed Paşa komutasındaki Osmanlı ordusunun I. Petro'yu Prut Nehri kıyısında kuşattığı seferde yer aldı. Kırım hanı, sadrazamın çarı tamamen ezme fırsatını kullanmadan barışa razı olmasını sonradan eleştirecektir.",
   kaynak:"kirim (TDV)", yer_id:"Yaş" },
 
@@ -402,7 +402,7 @@ window.KRONOLOJI_KIRIM = [
 // === H) SON OSMANLI-RUS SAVAŞI VE BAĞIMSIZLIK (1768-1774) ===================
 { kimlik:"m-013802","toprak":false,  t:"1768-10-06", b:"Osmanlı Devleti Rusya'ya savaş ilan etti — savaş Kırım için felaketle sonuçlanacaktı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"1768'de başlayan Osmanlı-Rus Savaşı, TDV'nin kendi ifadesiyle \"Kırım için felâketle neticelenmiştir\" — altı yıl sürecek savaşın sonunda hanlık 1441'den beri ilk kez Osmanlı'dan siyaseten koparılacaktır.",
   kaynak:"kirim (TDV)", ic_not_kaynak:"tarih ve dunya puanı data/kronoloji_rusya.js:356 ile birebir", yer_id:"İstanbul" },
 { kimlik:"m-013821","toprak":true,  odak_yer:["Akkirman","Bender","İsmail","Kili"], t:"1770-01-01", b:"Rus orduları Bucak bölgesini işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
@@ -436,7 +436,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"Dubrovin N. F., Присоединение Крыма к России T.1 (SPb 1885) №183 ('не доходя Карасубазара версты двѣ, расположились лагеремъ'), №177 ('12-го апрѣля 1777 г. При Карасубазарѣ') · kirim (TDV: Ruslar Kefe'yi ve öteki Kırım limanlarını işgal ettiler, 1777 kışı)" },
 { kimlik:"m-013919","toprak":false,  t:"1776-01-01", b:"Şâhin Giray, Rus desteğiyle rakibi Devlet Giray'ı mağlup etti", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  yer_id:"",
+  
   d:"Osmanlı'nın desteklediği Devlet Giray ile Rusya'nın desteklediği Şâhin Giray arasındaki taht mücadelesi, Rus askerî yardımıyla Şâhin Giray lehine sonuçlandı.",
   kaynak:"kirim (TDV)", yer_id:"Bahçesaray" },
 { kimlik:"m-013932","toprak":false,  t:"1777-01-01", b:"Şâhin Giray, Tatar boyları ve Nogaylar tarafından resmen han olarak tanındı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
@@ -446,17 +446,17 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"sahin-giray (TDV)" },
 { kimlik:"m-013956","toprak":false,  t:"1779-01-01", b:"Aynalıkavak Tenkihnâmesi ile Şâhin Giray'ın hanlığı Osmanlı tarafından da resmen tanındı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"İstanbul yakınlarındaki Aynalıkavak'ta imzalanan tenkihnâme (açıklayıcı sözleşme) ile Osmanlı Devleti, Rusya'nın desteklediği Şâhin Giray'ın hanlığını da resmen tanımak zorunda kaldı — Küçük Kaynarca'nın Kırım hükümlerinin son teyidiydi.",
   kaynak:"sahin-giray, kirim (TDV)", yer_id:"İstanbul" },
 { kimlik:"m-013988","toprak":false,  t:"1781-04-01", b:"Şâhin Giray'ın merkeziyetçi reformlarına karşı Nogay isyanı patlak verdi", tur:"isyan", onem:4, dunya:1, kapsam:"ic",
   etiket:["isyan","islahat","konu-isyan","konu-islahat"],
-  yer_id:"",
+  
   d:"Şâhin Giray'ın Rus modeline dayalı merkezileştirme ve vergi reformları, Nogaylar başta olmak üzere geniş bir muhalefeti ayaklandırdı; hanın konumu bu isyanla birlikte hızla sarsıldı.",
   kaynak:"sahin-giray (TDV)", yer_id:"Kuban Nogay bozkırı" },
 { kimlik:"m-014007","toprak":true,  t:"1782-05-14", b:"Şâhin Giray Ruslara sığındı, Kırım'daki kontrolünü kaybetti", tur:"kriz", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],
-  yer_id:"",
+  
   d:"Nogay isyanı karşısında tutunamayan Şâhin Giray, 14 Mayıs 1782'de Rus kuvvetlerine sığındı; hanlık fiilen başsız kaldı.",
   kaynak:"sahin-giray (TDV)", yer_id:"Kerç" },
 { kimlik:"m-014011","toprak":true,  odak_yer:["Bahçesaray","Kefe","Akmescid"], t:"1782-10-01", b:"General Potemkin, Kırım'ın fiilî Rus işgalini başlattı", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
@@ -476,7 +476,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim, sahin-giray (TDV)", ic_not_kaynak:"devletler.js:195 kayıtlı kırım kronolojisinden doğrulanarak taşındı" },
 { kimlik:"m-014039","toprak":true,  t:"1784-01-08", b:"İstanbul'da imzalanan antlaşmayla Osmanlı, Kırım'ın Rusya'ya ilhakını resmen tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Kırım Hanlığı'nın son kapanış işareti: İstanbul'da imzalanan antlaşmayla Osmanlı Devleti, Kırım, Taman ve Kuban'ın Rusya'ya ilhakını resmen kabul etti. Bu madde 1783 sonrasına düştüğü için dosyanın 1441-1783 kapsamının dışındadır, ilhakın hukuki kapanışı olduğu için epilog olarak eklendi.", ic_not_d:"(bkz. data/kronoloji_rusya.js'nin 1917 Ekim Devrimi'ni aynı gerekçeyle \\\"kapanış işareti\\\" olarak eklemesi)",
   kaynak:"kirim (TDV)", yer_id:"İstanbul" },
 { kimlik:"m-014064","toprak":false,  t:"1787-08-01", b:"Son han Şâhin Giray, Rodos'ta idam edildi", tur:"son", onem:5, dunya:1, kapsam:"ic",
@@ -528,7 +528,7 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim (TDV)" },
 { kimlik:"m-012678","toprak":false,  t:"1666-01-01", b:"Evliya Çelebi Kırım'ı gezdi; esir emeğine dayalı tarım düzenini gözlemledi", tur:"sosyal", onem:2, dunya:1, kapsam:"ic",
   etiket:["sosyal","esir-ticareti","konu-ekonomi","konu-sosyal","konu-sanayi"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Seyahatnâme'sinin Kırım bölümünde Evliya Çelebi, mirzaların topraklarını çoğunlukla hıristiyan esirlere ektirdiğini ve bu esirlerin sayısının o dönemde yüz binlere ulaştığını aktarır; Kırım'dan Osmanlı ülkesine ve Mısır'a esir, kürk, deri, balık ürünleri, balmumu ve tuz sevkiyatı yapıldığını da belirtir.", ic_not_d:"(Yıl yaklaşıktır — Evliya Çelebi'nin Kırım seyahati Seyahatnâme'nin 7. cildinde 1666-1667 olarak tarihlenir; TDV maddesi gözlemi aktarır ama kesin gün vermez.)",
   kaynak:"kirim (TDV, Evliya Çelebi'den aktarım)", yer_id:"Bahçesaray" },
 

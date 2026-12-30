@@ -269,7 +269,7 @@ window.OLAYLAR_ARKEOLOJI_PILOT = [
   },
   "ic_not_d": "ARALIK→ORTA NOKTA: MÖ 4489–4266 (kaynağın verdiği uçlar); orta nokta MÖ 4377 = astronomik -4376. Harita bu tek günü gösterir, aralık kullanıcıya «~» ile açılır. Yarım yıl çıktı (4377,5) → daha geç yıla yuvarlandı. TEYİT 20 Ekim 2026: Tablo 1 değerleri (Badarian başlangıç 4489–4266, %95) PMC3780825 tam metninden (Dee vd. 2013, Proc. R. Soc. A 469, Tablo 1) doğrudan okundu; birincil makale okundu."
  },
- { kimlik:"m-000120","toprak":true,  onem:5, dunya:3, bolge_onem:4, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1,  "odak_yer":["Mısır"], 
+ { kimlik:"m-000120","toprak":true,  onem:5, dunya:3, bolge_onem:4, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1,   
   "t": "-3125-01-01",
   "k": "kurulus",
   "etiket": [
@@ -292,5 +292,5 @@ window.OLAYLAR_ARKEOLOJI_PILOT = [
   "odak_yer": [
    "Mısır"
   ]
- }
+ ,"ic_not":"ÇİFT ANAHTAR (cift_anahtar.py): eski `odak_yer` ['Mısır']; geçerli olan sonraki yazımdır"}
 ];

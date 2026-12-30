@@ -159,8 +159,8 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"Muzeum Historii Polski, 'Rozejm w Jamie Zapolskim', muzhp.pl/kalendarium/rozejm-w-jamie-zapolskim — «Traktat podpisano 15 stycznia 1582 r. | Moskwa zrzekła się pretensji do Inflant»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Muzeum Historii Polski, 'Rozejm w Jamie Zapolskim', https://muzhp.pl/kalendarium) dayanak olamaz, değiştirildi. Tarih ateşkesin imzasını tarihler (Kiwerowa Horka). Akademik monografi ikinci kaynak olarak aranmadı." },
 
 // ── 1589-07-02 ───────────────────────────────────────────────────────
-{ kimlik:"m-011792", bolge:2, t:"1589-07-02", etiket:["sehir-kronolojisi"], b:"Tsaritsyn kalesi ilk kez belgede anıldı", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Tsaritsyn",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
+{ kimlik:"m-011792", bolge:2, t:"1589-07-02",  b:"Tsaritsyn kalesi ilk kez belgede anıldı", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Tsaritsyn",
+  etiket:["askeri","toprak-kazanc","konu-askeri"],"ic_not":"ÇİFT ANAHTAR (cift_anahtar.py): eski `etiket` ['sehir-kronolojisi']; geçerli olan sonraki yazımdır",
   d:"Çar Fyodor İvanoviç'in 2 Temmuz 1589 tarihli fermanı, Volga'nın güney sınırını korumak için kurulan Tsaritsyn kalesini anar; bu tarih şehrin kuruluş günü kabul edilir.",
   kaynak:"Volgograd Bölge Tarih Müzesi (ВОКМ), https://vokm134.ru/muzej-onlajn/osnovanie-goroda-caricyna.html — AYNEN: \"грамота царя Федора Иоанновича от 2 июля 1589 г.\" · hassasiyet: GÜN (Jülyen; Miladî 12 Temmuz) — veriyle birebir" },
 

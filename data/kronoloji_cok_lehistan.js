@@ -88,7 +88,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
 { kimlik:"m-008707","toprak":false,  t:"1374-01-01", b:"Koszyce imtiyazı — soyluluğun vergiden muafiyeti", tur:"siyaset",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-ekonomi"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Lajos, kızının tahta geçmesini kabul ettirmek için szlachta'ya toplu vergi muafiyeti verdi. Polonya tarihyazımında soylu cumhuriyetinin hukukî temeli buradan başlatılır: taç, soylulara ödün vererek varlığını sürdürmeye başladı.",
   kaynak:"Treccani, Enciclopedia Italiana (1932), «EDVIGE, regina di Polonia e granduchessa di Lituania» https://www.treccani.it/enciclopedia/regina-di-polonia-e-granduchessa-di-lituania-edvige_(Enciclopedia-Italiana)/ — «patto concluso da Lodovico con gli stati generali a Košice (Kaschau) nel 1374» ; el-kitabi", yer_id:"Kassa (Košice)",
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)", ic_not_t:"gün yalnız güvensiz kaynakta: 1374-09-17; güvenilir kaynağın tarihi: 1374; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
@@ -152,7 +152,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
 { kimlik:"m-009610","toprak":false,  t:"1444-08-04", b:"Segedin barışı bozuldu — haçlı seferi ilanı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","diplomasi","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kardinal Cesarini'nin etkisiyle kral, Osmanlılarla yapılan barışı bozarak savaş ilan etti. Yeminin bozulması meselesi, Polonya ve Macar tarihyazımında Varna felaketinin ahlâkî tartışması olarak yüzyıllarca sürdü.",
   kaynak:"varna-muharebesi", yer_id:"Segedin (Szeged)",
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
@@ -179,7 +179,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
 {"kimlik":"m-010145","toprak":true,"t":"1484-08-04","b":"Akkirman'ın Osmanlılarca alınması — Karadeniz kapısı kapandı","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","etiket":["savas","toprak-kayip","konu-askeri"],"yer_id":"Akkirman","d":"Dinyester ağzındaki Akkirman'ın düşmesiyle Polonya'nın Karadeniz'e çıkan ticaret yolu fiilen kapandı. Lviv üzerinden akan doğu ticareti sarsıldı ve krallık dikkatini Baltık'a çevirdi.","kaynak":"akkirman","devlet":"polonya-erken","tasindi":"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)","ic_not":"Harita kırılması, m-010146 ve m-010147 ile aynı güne alındı; eski gün 3 Ağustos bir gün önceydi · duzelt-leh-3112"},
 { kimlik:"m-010191","toprak":false,  t:"1489-03-22", b:"İlk Osmanlı-Lehistan barış antlaşması", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Mikolay Firley'in imzaladığı iki yıllık antlaşma, iki devlet arasında yapılan ilk barış belgesi olması sebebiyle tarihî önem taşır. Kısa süreli olmasına rağmen Osmanlı ile diplomatik ilişkinin resmen kurulduğu tarih budur.",
   kaynak:"polonya", yer_id:"İstanbul",
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
@@ -200,7 +200,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
 {"kimlik":"m-010552","toprak":false,"t":"1514-09-08","b":"Orşa Muharebesi — Moskova'ya karşı zafer","tur":"savas","onem":3,"dunya":2,"kapsam":"dis","etiket":["savas","konu-askeri"],"yer_id":"","d":"Ostrogski kumandasındaki Litvanya-Polonya ordusu sayıca üstün Moskova kuvvetlerini bozguna uğrattı. Zafer Avrupa'da propaganda konusu yapıldı ama Smolensk geri alınamadı.","kaynak":"Treccani, Enciclopedia Italiana (1936), «SIGISMONDO I Jagellone, re di Polonia e granduca di Lituania» https://www.treccani.it/enciclopedia/sigismondo-i-jagellone-re-di-polonia-e-granduca-di-lituania_(Enciclopedia-Italiana)/ — «a onta della vittoria presso Orsza nel 1514» ; el-kitabi","yer_kon":[54.5081,30.4172],"devletler":["polonya-erken","litvanya-buyuk-dukalik"],"tasindi":"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)","ic_not_t":"gün yalnız güvensiz kaynakta: 1514-09-08; güvenilir kaynağın tarihi: 1514; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)","gun":"8 Eylül 1514","ic_not":"L. Kolankowski, Polska Jagiellonów (Lwów 1936; archive.org kolankowski-polska-jagiellonow-1936, okundu), s. 203: «walną bitwą z 8 września 1514 r. na polach orszańskich» (Jülyen) · duzelt-leh-3112"},
 { kimlik:"m-010912","toprak":false,  t:"1533-01-01", b:"Osmanlı ile 'ebedî barış'", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"İki hükümdarın ömrü boyunca geçerli olacak barış antlaşması yapıldı. Bu belge, Polonya'nın on altıncı yüzyıl boyunca Osmanlı ile savaşmadan yaşamasını sağlayan çerçeveyi kurdu ve Habsburg baskısına karşı elini güçlendirdi.",
   kaynak:"polonya", yer_id:"İstanbul",
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },

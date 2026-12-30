@@ -203,7 +203,7 @@ window.KRONOLOJI_LEHISTAN = [
 
 { kimlik:"m-011882","toprak":false,  t:"1596-01-01", b:"Brest Birliği — Rutenya Ortodoksları Roma'ya bağlandı", tur:"siyaset",
   onem:4, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
-  yer_id:"",
+  
   d:"Doğu ayinini koruyan ama papaya bağlanan Uniat (Grek Katolik) kilisesi kuruldu. Karar Ukrayna topraklarında derin bir bölünme yarattı ve elli yıl sonra Kazak ayaklanmasının en güçlü gerekçelerinden biri oldu.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Brastos bažnytinė unija» https://www.vle.lt/straipsnis/brastos-baznytine-unija/ — «Paskelbta 1596 10 06 Brastos (dabar Brestas) bažnytiniame susirinkime» ; el-kitabi", yer_id:"Brest" },
 
@@ -485,7 +485,7 @@ window.KRONOLOJI_LEHISTAN = [
 // ═════════════ V. DEVLETSİZ YÜZYIL (1795-1918) — seyrek ═════════════
 { kimlik:"m-014304","toprak":false,  t:"1797-01-09", b:"Dąbrowski Lejyonları İtalya'da kuruldu", tur:"kurulus",
   onem:4, dunya:1, kapsam:"dis", etiket:["siyaset","konu-siyasi"],
-  yer_id:"",
+  
   d:"Fransa hizmetinde kurulan Polonyalı birlikler, devleti olmayan bir milletin ordusu olarak silah altına girdi. Lejyonlar için yazılan marş bugün Polonya millî marşıdır ve ilk dizesi \"Polonya henüz ölmedi\" der.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «lenkų legionai» https://www.vle.lt/straipsnis/lenku-legionai/ — «1797 01 09 susitarimu su Lombardija Italijoje suorganizavo J. Dąbrowskis» ; el-kitabi", yer_id:"Milano" },
 

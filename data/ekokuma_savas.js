@@ -370,7 +370,7 @@ window.EKOKUMA_SAVAS = [
 
 {
   "id": "savas-prut-1711",
-  "ic_not": "HAKEM (MAC 16.12, Ç-LAB-1216-13): ilk çatışma 18 Temmuz 1711, asıl muharebe/kuşatma 19-21 Temmuz; ayrı aşamalardır (M. Karakulak, TAD 35/59, 2016, 255-269, Kurat'a atıfla). Olay 07-19 kalır.",
+  
   "tur": "savas-hikayesi",
   "baslik": "Prut Savaşı (19-21 Temmuz 1711)",
   "kisa": "Prut kıyısında Tatar süvarisi ile sadrazamın ordusu arasında sıkışan Çar I. Petro teslimin eşiğine geldi; ama ordusu silahlarıyla serbest bırakıldı ve bu karar o günden beri tartışılıyor.",
@@ -401,7 +401,7 @@ window.EKOKUMA_SAVAS = [
   "kaynak": "TDV: prut-antlasmasi · TDV: baltaci-mehmed-pasa", "ic_not_kaynak": "eski kaynak: TDV: prut-antlasmasi (gövde okundu, HTTP 200) · TDV: baltaci-mehmed-pasa (gövde okundu, HTTP 200) · ölü: prut-seferi, prut, prut-savasi (302) · iki ordunun toplam kuvveti: bulunamadı",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"
-, "ic_not": "16.12 TEYİT2 [cift]: Uyumlu: Baltacı Mehmed Paşa komutasındaki Osmanlı ordusu Petro'yu Prut'ta kuşattı, Azak iade, Taganrog ve Dinyeper kaleleri bırakıldı, XII. Karl'a geçiş, Rus ordusu çekildi. Gün: kuşatma 21 Temmuz (Rus. Encyc.), teslim 20 Temmuz, antlaşma 23 Temmuz (EBSCO), 12 Temmuz Jülyen (Encyc.com) - kartın 19-21 Temmuz ve imza 21 Temmuz günü 23 Temmuz ile ayrışabilir; ayrıntı için bkz. sebep-sonuc-prut-1711. [k1: EBSCO Research Starters, Ottoman Wars with Russia, Venice, and Austria; EBSCO Ahmed III] [k2: Encyclopedia.com, Pruth River, Campaign and Treaty of; Encyclopedia.com, Russo-Ottoman Wars (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/russo-ottoman-wars-1710-1711-1736-1739-1768-1774-1787)]"},
+, "ic_not":"HAKEM (MAC 16.12, Ç-LAB-1216-13): ilk çatışma 18 Temmuz 1711, asıl muharebe/kuşatma 19-21 Temmuz; ayrı aşamalardır (M. Karakulak, TAD 35/59, 2016, 255-269, Kurat'a atıfla). Olay 07-19 kalır. · 16.12 TEYİT2 [cift]: Uyumlu: Baltacı Mehmed Paşa komutasındaki Osmanlı ordusu Petro'yu Prut'ta kuşattı, Azak iade, Taganrog ve Dinyeper kaleleri bırakıldı, XII. Karl'a geçiş, Rus ordusu çekildi. Gün: kuşatma 21 Temmuz (Rus. Encyc.), teslim 20 Temmuz, antlaşma 23 Temmuz (EBSCO), 12 Temmuz Jülyen (Encyc.com) - kartın 19-21 Temmuz ve imza 21 Temmuz günü 23 Temmuz ile ayrışabilir; ayrıntı için bkz. sebep-sonuc-prut-1711. [k1: EBSCO Research Starters, Ottoman Wars with Russia, Venice, and Austria; EBSCO Ahmed III] [k2: Encyclopedia.com, Pruth River, Campaign and Treaty of; Encyclopedia.com, Russo-Ottoman Wars (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/russo-ottoman-wars-1710-1711-1736-1739-1768-1774-1787)]"},
 
 {
   "id": "savas-cesme-1770",

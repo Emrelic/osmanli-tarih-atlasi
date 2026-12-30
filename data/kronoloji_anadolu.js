@@ -228,7 +228,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-008320","toprak":false,  taraflar:["karaman"], t:"1341-01-01", b:"İbrâhim Bey'in Kahire'ye giden elçisi Memlük hil'at ve sikke kalıplarıyla döndü", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["idari","antlasma","konu-idari","konu-diplomasi","konu-ekonomi"],
-  yer_id:"",
+  
   d:"İbrâhim Bey'in Memlük sarayına gönderdiği elçi, sultanın hil'atı ve sikke kalıplarıyla Lârende'ye döndü; bu, beyliğin Memlük Sultanlığı'yla kurduğu sembolik bağlılık ilişkisinin bir göstergesidir.",
   kaynak:"karamanogullari", yer_id:"Karaman" },
 
@@ -312,7 +312,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-009367","toprak":false,  taraflar:["karaman"], t:"1421-01-01", b:"Memlük sultanının ölümüyle Mehmed Bey serbest kalıp döndü", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"dis", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"824 (1421) yılında Memlük Sultanı el-Melikü'n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve beyliğine döndü.",
   kaynak:"karamanogullari", yer_id:"Kahire" },
 
@@ -398,7 +398,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["memluk"], kimlik:"m-010163","toprak":true,  t:"1487-01-01", b:"Mahmud Bey Halep'e kaçtı; Karamanoğulları tarihe karıştı", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son","toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"",
+  
   d:"892 (1487) yılında Mahmud Bey'in Memlük yanlısı tutumu üzerine gelen Osmanlı askerî harekâtı karşısında Halep'e kaçmasıyla Karamanoğulları'nın son kalıntısı da ortadan kalktı; iki asrı aşkın süren beylik tarihe karıştı.",
   kaynak:"karamanogullari", yer_id:"Halep" },
 
@@ -1124,7 +1124,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-006706","toprak":false,  taraflar:["artuklu"], t:"1222-01-01", b:"Melik Mesud Hasankeyf-Âmid tahtına çıktı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Hasankeyf", "Mesud", "konu-hanedan"],
-  yer_id:"",
+  
   d:"Nâsırüddin Mahmud'un ölümü üzerine Hasankeyf-Âmid Artuklu tahtına oğlu Melik Mesud geçti. Onun saltanatı, kolun 1232'deki Eyyûbî ilhakıyla sona erecek son dönemdi.",
   kaynak:"hasankeyf", yer_id:"Diyarbakır" },
 
@@ -1490,7 +1490,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-008238","toprak":true,  taraflar:["aydin"], t:"1335-01-01", b:"Umur Bey'in Mora seferi ve Alaşehir'in fethi", tur:"toprak-kazanc",
   onem:3, dunya:1, kapsam:"dis", etiket:["Mora", "Alaşehir", "Saruhanoğulları", "sefer", "konu-askeri"],
-  yer_id:"",
+  
   d:"Umur Bey, Saruhanoğulları ile birlikte Yunanistan ve Mora'ya seferler düzenledi; aynı dönemde Alaşehir'i ele geçirdi. Bu seferler beyliğin hem Anadolu'daki hem Ege'nin karşı kıyısındaki etkisini genişletti.",
   kaynak:"aydinogullari", yer_id:"Alaşehir" },
 
@@ -1667,7 +1667,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["kilikya-ermeni", "mogol-imparatorlugu"], kimlik:"m-007098","toprak":false,  t:"1247-01-01", b:"Kral Hetum I, Karakurum'a elçi gönderip Moğollarla ilk temas kurdu", tur:"ittifak",
   onem:3, dunya:2, kapsam:"dis", etiket:["Moğol", "ittifak", "Sempat", "konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kral Hetum I, kardeşi Sparapet Sempat'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı bir ittifak zemini aradı — krallığın sonraki on yıllarına damgasını vuracak Moğol ittifakı siyasetinin ilk adımıydı. Hetum'un 1254'teki bizzat ziyareti bu temasın devamıdır (Bournoutian 2006, s.45).",
   kaynak:"Bournoutian, A Concise History of the Armenian People (2006)", yer_id:"Karakurum" },
 
@@ -1679,7 +1679,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-007214","toprak":false,  taraflar:["kilikya-ermeni"], t:"1254-09-13", b:"Hetum I bizzat Karakurum'da Möngke Han'ın huzurunda", tur:"ittifak",
   onem:4, dunya:2, kapsam:"dis", etiket:["Moğol", "Karakurum", "Möngke Han", "konu-diplomasi"],
-  yer_id:"",
+  
   d:"Hetum I bizzat Orta Asya'yı geçerek Moğol başkenti Karakurum'a ulaştı ve 13 Eylül 1254'te Möngke Han'ın huzuruna çıktı; ittifakı bizzat yeniledi, Ermeni kilisesi ve halkı için ayrıcalıklar içeren fermanlar aldı. Yolculuk maiyetindeki tarihçi Kirakos Gandzaketsi tarafından kayda geçirildi.",
   kaynak:"Bournoutian (2006); Ghazarian (2000); ikincil özetten derlendi", yer_id:"Karakurum" },
 
@@ -1733,7 +1733,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-007857","toprak":false,  taraflar:["kilikya-ermeni"], t:"1299-01-01", b:"II. Hetum yeniden tahtta, Gazan Han'ın Suriye seferine katıldı", tur:"ittifak",
   onem:3, dunya:2, kapsam:"dis", etiket:["Gazan Han", "Moğol", "sefer", "konu-askeri", "konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kısmen iyileşen II. Hetum tahta üçüncü kez döndü ve İlhanlı hükümdarı Gazan Han'ın Suriye seferine katıldı; ortak kuvvetler Vadi el-Hazandar'da (Humus yakını) Memlükleri yendi.",
   kaynak:"Stewart (2001); ikincil özetten derlendi", yer_id:"Humus" },
 

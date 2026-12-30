@@ -625,7 +625,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV selman-reis + Yasemin Barlak, Pamukkale Üniversitesi İlahiyat Fakültesi Dergisi 8/1 (2021) s. 336-359: Memlûk donanması 1516 başında Cidde ve Kamarân'a geldi, Zebid'e girdi, Aden'e ulaştı ve Aden alınamadı (s. 343-344)." },
 
 // ── 30 · 1532 Alman Seferi ve Güns ──────────────────────────────────────
-{ id:"savas-alman-seferi-guns-1532", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-40): 5 Ağustos ordunun Güns önüne gelişi, 9 Ağustos kuşatma emri, 28 Ağustos teslim (M. A. Erdoğru, TİD XXIX/1, 2014, ruznâme). Olay gününü 9 Ağustos'a taşımak tek kaynağa dayandığından yapılmadı.", tur:"savas-hikayesi",
+{ id:"savas-alman-seferi-guns-1532",  tur:"savas-hikayesi",
   baslik:"Alman Seferi ve Güns (Kőszeg) kuşatması (1532)",
   kisa:"Kanûnî bu kez Viyana'yı değil imparatorun kendisini aradı: Güns önünde V. Karl'ın gelmesini bekledi, gelen olmadı.",
   tarih_metin:"25 Nisan 1532 (İstanbul'dan çıkış) · Ağustos 1532 (Güns) · Eylül 1532 (Gratz'a yöneliş) · 22 Kasım 1532 (İstanbul'a dönüş şenlikleri)",
@@ -642,7 +642,7 @@ window.EKOKUMA_SAVAS3 = [
   olay:["1532-08-05|Güns"],
   kaynak:"TDV: suleyman-i (seferin sebebi ve hedefi, güzergâh, Güns, Gratz, dönüş) · TDV: ibrahim-pasa-makbul (Alman seferi ve 1533 barışı)",
   gorsel:null, gorsel_kaynak:"aranmadı",
-  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1532-08-05. Teyit edenler: István Bariska, A Contribution to the History of the Turkish Campaign of 1532, ISES Szombathely-Kőszeg 2007 (Türk öncüleri 5 Ağustos'ta Kőszeg önüne geldi ve kuşatmaya başladı; Jurisics'in 6 Ağustos mektubu: bugün bütün gün kuşatıldım); Barcza Leander 1932, Kőszeg hősi védelme 1532. aug. 5-30 (Bariska kaynakçasından, başlık). Karşı/okunmayan: Erdoğru, Tarih İncelemeleri Dergisi 29/1 (2014), ruznâme: 9 Ağustos kuşatma emri, 10 Ağustos padişah Köseg önünde / Barcza 1932 kitabı açılmadı (yalnız başlık). Gerekçe: İki tarih ayrı aşamalar: 5 Ağustos öncü kuvvetlerin gelişi ve çevirme, 10 Ağustos padişahın ordugâhı ve tam abluka (Bariska Celâlzâde'den 10 Ağustos'u da aktarır); kartın 5 Ağustos günü Macar arşiv belgeleriyle teyitli, değişiklik gerekmez" },
+  ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-40): 5 Ağustos ordunun Güns önüne gelişi, 9 Ağustos kuşatma emri, 28 Ağustos teslim (M. A. Erdoğru, TİD XXIX/1, 2014, ruznâme). Olay gününü 9 Ağustos'a taşımak tek kaynağa dayandığından yapılmadı. · HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1532-08-05. Teyit edenler: István Bariska, A Contribution to the History of the Turkish Campaign of 1532, ISES Szombathely-Kőszeg 2007 (Türk öncüleri 5 Ağustos'ta Kőszeg önüne geldi ve kuşatmaya başladı; Jurisics'in 6 Ağustos mektubu: bugün bütün gün kuşatıldım); Barcza Leander 1932, Kőszeg hősi védelme 1532. aug. 5-30 (Bariska kaynakçasından, başlık). Karşı/okunmayan: Erdoğru, Tarih İncelemeleri Dergisi 29/1 (2014), ruznâme: 9 Ağustos kuşatma emri, 10 Ağustos padişah Köseg önünde / Barcza 1932 kitabı açılmadı (yalnız başlık). Gerekçe: İki tarih ayrı aşamalar: 5 Ağustos öncü kuvvetlerin gelişi ve çevirme, 10 Ağustos padişahın ordugâhı ve tam abluka (Bariska Celâlzâde'den 10 Ağustos'u da aktarır); kartın 5 Ağustos günü Macar arşiv belgeleriyle teyitli, değişiklik gerekmez"},
 
 // ── 31 · 1537 Korfu ──────────────────────────────────────────────────────
 { id:"savas-korfu-1537", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 25 Ağustos 1537 çıkarma, 6 Eylül saldırıların sonu): TDV korfu + M. Otman, \"The Crescent, the Lion and the Eagle\", Bilkent doktora tezi 2018. Venedik kaynağı Gullino 26 Ağustos/15 Eylül verir (bkz. venedik-savas-korfu-1537, Gullino okunmadı).", tur:"savas-hikayesi",
@@ -724,7 +724,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Osman Paşa (Özdemiroğlu) + Erzincan Üniv. SBE Dergisi 18/2 (2025) (Meşaleler savaşında 8-11 Mayıs 1583'te Osman Paşa Safevileri ağır yenilgiye uğrattı)." },
 
 // ── 35 · 1594-1595 Cesur Mihai ve Eflak seferi ──────────────────────────
-{ id:"savas-eflak-mihai-1594-1595", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-34): Bükreş ayaklanması 13 Kasım 1594 Jülyen = 23 Kasım 1594 Gregoryen — Y. Heper & A. Tertecel, Crisia (2024) + GTTAD 5/10 (2023) 631-648. UYGULANACAK: atlas maddesi + kart olayı 1594-11-01→1594-11-23 birlikte (olay maddeye bağlı, tek başına değiştirilmedi).", tur:"savas-hikayesi",
+{ id:"savas-eflak-mihai-1594-1595",  tur:"savas-hikayesi",
   baslik:"Cesur Mihai'nin isyanı ve Koca Sinan Paşa'nın Eflak seferi (1594-1595)",
   kisa:"Eflak voyvodası vergiyi reddedip Tuna kalelerini yaktı; üstüne yürüyen sadrazam Kalugeran'da baskına uğradı ve sefer başarısızlıkla bitti.",
   tarih_metin:"1594 sonu (isyan) · Mart 1595 (İbrâil) · 1595 ilkbaharı (Silistre) · 23 Ağustos 1595 (Kalugeran) · Ekim 1595 (Yergöğü baskını)",
@@ -741,7 +741,7 @@ window.EKOKUMA_SAVAS3 = [
   olay:["1594-11-01|Bükreş","1595-01-01|Mihail","1595-08-23|Kalûgerân"],
   kaynak:"TDV: eflak (Mihai'nin isyanı, Kalugeran, sonrası) · TDV: bogdan (1594 ittifakı, Bükreş ve Yaş) · TDV: ibrail (Mart 1595) · TDV: silistre (1595 yağması) · TDV: yergogu (Ekim 1595) · TDV: koca-sinan-pasa · TDV: mehmed-iii",
   gorsel:null, gorsel_kaynak:"aranmadı",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Eflak ve TDV Koca Sinan Paşa + Alkan, Akademik Bakış 7/13 (2013) (1595'te Eflak Voyvodası Mihal'in isyanında Sinan Paşa yenildi, Yergöğü köprüsü olayı)." },
+  ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-34): Bükreş ayaklanması 13 Kasım 1594 Jülyen = 23 Kasım 1594 Gregoryen — Y. Heper & A. Tertecel, Crisia (2024) + GTTAD 5/10 (2023) 631-648. UYGULANACAK: atlas maddesi + kart olayı 1594-11-01→1594-11-23 birlikte (olay maddeye bağlı, tek başına değiştirilmedi). · ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Eflak ve TDV Koca Sinan Paşa + Alkan, Akademik Bakış 7/13 (2013) (1595'te Eflak Voyvodası Mihal'in isyanında Sinan Paşa yenildi, Yergöğü köprüsü olayı)."},
 
 // ── 36 · 1684 Budin savunması ────────────────────────────────────────────
 { id:"savas-budin-savunmasi-1684", tur:"savas-hikayesi",
@@ -910,7 +910,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyi Aralık 1402): TDV Timur/İzmir/İsa Çelebi + Roman Kryvokhyzha, Politychni prychyny ta naslidky oblohy Smirny emirom Tymurom v 1402 rotsi, Aktualni pytannia humanitarnykh nauk 92/1 (2025), s. 64 (Timur İbn Arabşah'a göre 1402 Aralık'ında Smirna surları önüne geldi). Gün düzeyi YOK." },
 
 // ── 44 · 1406-1408 Aras ve Serdrûd ───────────────────────────────────────
-{ id:"savas-aras-serdrud-1406-1408", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-56): Serdrûd 21 Nisan 1408 (24 Zilkade 810) — M. Şahin, Iğdır Üniv. SBD 23 (2020) + Tarih Araştırmaları Dergisi 40/70 (2021) 129-147 (Kazvînî); 13 Nisan (16 Zilkade) tek dayanak. UYGULANACAK: m-009206, m-009207 ve yerleşim kırılmaları 1408-04-13→1408-04-21 birlikte.", tur:"savas-hikayesi",
+{ id:"savas-aras-serdrud-1406-1408",  tur:"savas-hikayesi",
   baslik:"Kara Yûsuf'un Aras ve Serdrûd zaferleri (1406, 1408)",
   kisa:"Timur ölünce Mısır zindanından çıkan Karakoyunlu beyi, Timur'un torununu iki savaşta yenip Azerbaycan'ı Türkmenlere kazandırdı.",
   tarih_metin:"2 Cemâziyelevvel 809 · 15 Ekim 1406 (Aras) · 16 Zilkade 810 · 13 Nisan 1408 (Serdrûd)",
@@ -927,10 +927,10 @@ window.EKOKUMA_SAVAS3 = [
   olay:["1406-10-15|Aras","1408-04-13|Serdrûd"],
   kaynak:"TDV: karakoyunlular (Aras ve Serdrûd tarihleri, Azerbaycan, Bistam Bey) · TDV: ahmed-celayir (hapis ve serbest kalış, 1410 savaşı)",
   gorsel:null, gorsel_kaynak:"aranmadı",
-  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1408-04-13 (16 Zilkade 810, TDV). Teyit edenler: TDV Karakoyunlular: 16 Zilkade 810 = 13 Nisan 1408 (tablo hesabı Cuma, uyumlu); Roemer, CHI VI (1986, archive.org okundu): 810/1408 Serdrûd, gün vermez. Karşı/okunmayan: M. Şahin, Iğdır Üniv. SBD 23 (2020): 24 Zilkade 810 = 21 Nisan 1408 (İbn Arabşah ve Tâcü s-Selmânî ye atıfla) / İbn Arabşah neşri ve Tâcü s-Selmânî (TTK 1988) (okunmadı); TDV Kara Yûsuf maddesi (403); Sümer, Kara Koyunlular (okunmadı); dergipark 2861107 (429). Gerekçe: TDV ye karşı yalnız bir akademik kaynak (Şahin) 21 Nisan verir; atıf yaptığı birincil neşirler okunmadı, sayılmadı; Roemer gün vermez; ikinci bağımsız teyit yok, TDV günü kalır, ic_not ta 24 Zilkade varyantı beyan edilmeli" },
+  ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-56): Serdrûd 21 Nisan 1408 (24 Zilkade 810) — M. Şahin, Iğdır Üniv. SBD 23 (2020) + Tarih Araştırmaları Dergisi 40/70 (2021) 129-147 (Kazvînî); 13 Nisan (16 Zilkade) tek dayanak. UYGULANACAK: m-009206, m-009207 ve yerleşim kırılmaları 1408-04-13→1408-04-21 birlikte. · HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1408-04-13 (16 Zilkade 810, TDV). Teyit edenler: TDV Karakoyunlular: 16 Zilkade 810 = 13 Nisan 1408 (tablo hesabı Cuma, uyumlu); Roemer, CHI VI (1986, archive.org okundu): 810/1408 Serdrûd, gün vermez. Karşı/okunmayan: M. Şahin, Iğdır Üniv. SBD 23 (2020): 24 Zilkade 810 = 21 Nisan 1408 (İbn Arabşah ve Tâcü s-Selmânî ye atıfla) / İbn Arabşah neşri ve Tâcü s-Selmânî (TTK 1988) (okunmadı); TDV Kara Yûsuf maddesi (403); Sümer, Kara Koyunlular (okunmadı); dergipark 2861107 (429). Gerekçe: TDV ye karşı yalnız bir akademik kaynak (Şahin) 21 Nisan verir; atıf yaptığı birincil neşirler okunmadı, sayılmadı; Roemer gün vermez; ikinci bağımsız teyit yok, TDV günü kalır, ic_not ta 24 Zilkade varyantı beyan edilmeli"},
 
 // ── 45 · 1414-1418 Dulkadırlı-Memlük çekişmesi ──────────────────────────
-{ id:"savas-dulkadir-memluk-1414-1418", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-55): çelişki yok — 1417 Memlük seferi (Darende, Besni, Harput) ile 1418 Dulkadır karşı hamlesi farklı olaylardır (A. Kılıç, Avrasya 9/27, 2021; İbn Tağrîberdî çevirisi, TİD XXVII/2, 2012). 1418 geri alışı bu iki kaynakta teyit edilmedi.", tur:"savas-hikayesi",
+{ id:"savas-dulkadir-memluk-1414-1418",  tur:"savas-hikayesi",
   baslik:"Antep, Darende ve Besni: Dulkadırlılar ile Memlükler (1414-1418)",
   kisa:"Kızını Çelebi Mehmed'e veren Dulkadır beyi Kahire'yi kuşkulandırdı; Memlük sultanı verdiği şehirleri geri aldı, dört yıl sonra Dulkadırlılar fazlasıyla geri kazandı.",
   tarih_metin:"1414 (Memlük seferi) · 1418 (Dulkadırlıların karşı hamlesi) — günleri kaynakta yok",
@@ -947,7 +947,7 @@ window.EKOKUMA_SAVAS3 = [
   olay:["1414-01-01|Antep","1418-01-01|Darende"],
   kaynak:"TDV: dulkadirogullari (Antep valiliği, Osmanlı dostluğu, 1414 ve 1418, Karaman seferi, Kayseri)", teyit: "TDV dulkadirogullari tam metin okundu (Chrome, 16.12): UYUSUR - Sultan Seyh 1414'te Antep ve Darende'yi Dulkadirlilar'dan geri aldi; Mehmed Bey 1418'de Darende'yi tekrar alip Besni'yi ekledi. Okunmadi: kizini Celebi Mehmed'e verme ayrintisi.",
   gorsel:null, gorsel_kaynak:"aranmadı",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV dulkadirogullari + Ayegül Kılıç, Avrasya Uluslararası Araştırmalar Dergisi 9/27 (2021) s. 438-460: Sultan Şeyh 1414'te Antep ve Darende'yi Dulkadirli'den aldı; Mehmed Bey Darende'yi geri alsa da 1417'de Darende, Besni ve Harput Dulkadirlilerden alındı." },
+  ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-55): çelişki yok — 1417 Memlük seferi (Darende, Besni, Harput) ile 1418 Dulkadır karşı hamlesi farklı olaylardır (A. Kılıç, Avrasya 9/27, 2021; İbn Tağrîberdî çevirisi, TİD XXVII/2, 2012). 1418 geri alışı bu iki kaynakta teyit edilmedi. · ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV dulkadirogullari + Ayegül Kılıç, Avrasya Uluslararası Araştırmalar Dergisi 9/27 (2021) s. 438-460: Sultan Şeyh 1414'te Antep ve Darende'yi Dulkadirli'den aldı; Mehmed Bey Darende'yi geri alsa da 1417'de Darende, Besni ve Harput Dulkadirlilerden alındı."},
 
 // ── 46 · 1467-1469 Karakoyunlu Devleti'nin sonu ─────────────────────────
 { id:"savas-karakoyunlu-sonu-1467-1469", tur:"savas-hikayesi",
@@ -970,7 +970,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Karakoyunlular + Baykal, Belleten (Uzun Hasan Cihanşah'ı 1467'de meydan muharebesiyle yok etti, devlet merkezi Tebriz'e geçti)." },
 
 // ── 47 · 1510 Merv ───────────────────────────────────────────────────────
-{ id:"savas-merv-1510", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-43): TDV seybani-han 29 Şâban 916 (≈1 Aralık 1510) ↔ Cambridge History of Iran bölümü 2 Aralık; tek karşı kaynak, hicrî çeviri ±1 gün; TEYİTSİZ, olay değişmedi.", tur:"savas-hikayesi",
+{ id:"savas-merv-1510",  tur:"savas-hikayesi",
   baslik:"Merv Savaşı: Şah İsmâil'e karşı Şeybânî Han (Aralık 1510)",
   kisa:"Kaleye kapanan Özbek hanı bir meydan okuma mektubuyla dışarı çıktı; Murgāb kıyısındaki yenilgiden sonra kafatası Kahire'ye, saman doldurulmuş derisi İstanbul'a gönderildi.",
   tarih_metin:"916 (1510) · Şeybânî Han'ın ölümü 29 Şâban 916 · 1 Aralık 1510",
@@ -987,7 +987,7 @@ window.EKOKUMA_SAVAS3 = [
   olay:["1510-12-02|Merv"],
   kaynak:"TDV: seybani-han (Merv kuşatması, mektuplar, kuvvetler, ölüm, kafatası ve deri) · TDV: sah-ismail (1512 Ubeydullah Han) · TDV: safeviler (Horasan'ın durumu, Merv ve Herat)", teyit: "TDV seybani-han tam metin okundu (Chrome, 16.12): UYUSUR - Merv Kalesi'ne cekilme, Sah Ismail'in kusatmasi, Seybani Han'in basinin kesilmesi, kafatasinin Memluk sultani Kansu Gavri'ye, doldurulmus derisinin II. Bayezid'e gonderilmesi. Okunmadi: meydan okuma mektubu ve Murgab ayrintisi, sah-ismail ve safeviler maddeleri.",
   gorsel:null, gorsel_kaynak:"aranmadı",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV seybani-han + Abdulkadir Macit, Eskişehir Osmangazi Üniversitesi İlahiyat Fakültesi Dergisi 11/2 (2024) s. 666-688 ve Remziye Çelik, Türk Dünyası Araştırmaları 130/257 (2022) s. 287-308: Merv Savaşı 1510 (H. 916), Şeybânî Han savaşta öldürüldü." },
+  ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-43): TDV seybani-han 29 Şâban 916 (≈1 Aralık 1510) ↔ Cambridge History of Iran bölümü 2 Aralık; tek karşı kaynak, hicrî çeviri ±1 gün; TEYİTSİZ, olay değişmedi. · ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV seybani-han + Abdulkadir Macit, Eskişehir Osmangazi Üniversitesi İlahiyat Fakültesi Dergisi 11/2 (2024) s. 666-688 ve Remziye Çelik, Türk Dünyası Araştırmaları 130/257 (2022) s. 287-308: Merv Savaşı 1510 (H. 916), Şeybânî Han savaşta öldürüldü."},
 
 // ── 48 · 1519 Centla (KUTU-VERI-1015, 0045/H-0007) ─────────────────────────
 { id:"savas-centla-1519", tur:"savas-hikayesi",

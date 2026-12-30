@@ -94,7 +94,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Büyük Konsey üyeliği, belirlenmiş patrisyen ailelerin yirmi beş yaşını dolduran erkeklerine bağlandı. Yaygın kanaat bunu halkı dışlayan bir darbe sayar; ölçülen etki ise yönetici sınıfın genişletilmesi ve hizip kavgalarının yatıştırılmasıydı. Venedik'in beş yüz yıl sürecek anayasal düzeni bu kararla kuruldu.",
   kaynak:"Treccani, 'Serrata del maggior consiglio': \"un ampliamento della classe dirigente, attuato per moderare le lotte di fazione\"; üyelik 25 yaşını dolduran patrisyenlere ayrıldı · Dikkat: GÜN DOĞRULANMADI" },
 
-{ kimlik:"m-007847","toprak":false,  t:"1298-09-08", b:"Curzola deniz bozgunu — Ceneviz rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007847","toprak":false,  t:"1298-09-08", b:"Curzola deniz bozgunu — Ceneviz rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"Dalmaçya açıklarında Ceneviz donanmasına yenilen Venedik ağır kayıp verdi; esirler arasında Marco Polo da vardı ve seyahatnâmesini Cenova zindanında yazdırdı. İki cumhuriyetin bir asır sürecek mücadelesi bu dönemde keskinleşti.",
   kaynak:"Treccani, Enciclopedia Italiana, 'Curzola' — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; EI cümlesi birebir): https://www.treccani.it/enciclopedia/curzola_(Enciclopedia-Italiana)/ — «Presso Curzola si combatté l'8 settembre 1298 un'importante battaglia navale» · Treccani DBI 'DANDOLO, Andrea' — https://www.treccani.it/enciclopedia/andrea-dandolo_res-cd42714e-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/ — «lo scontro decisivo ebbe inizio al mattino dell'8 settembre» (Venedik filosu önceki akşam 7 Eylül'de geldi) · atlas günü 8 Eylül ile örtüşür",
@@ -268,7 +268,7 @@ window.KRONOLOJI_VENEDIK = [
 
 {"kimlik":"m-010355","toprak":true,"t":"1500-08-10","b":"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"","tur":"toprak-kayip","onem":4,"dunya":2,"kapsam":"dis","yer_id":"Modon","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"Mora'nın güneyindeki iki liman beş gün arayla düştü: Modon 10 Ağustos'ta, Koron 15 Ağustos'ta. Venedikliler bu iki kaleye \"cumhuriyetin iki gözü\" derdi, çünkü Doğu'ya giden bütün gemiler oradan su alırdı; kayıpları Levant seferlerinin güvenliğini kalıcı olarak zayıflattı.","kaynak":"TDV «Modon» (depo önbelleği KRONO-ITALYA-0929, okundu): «14 Muharrem 906'da (10 Ağustos 1500) … Modon'u ele geçirdi» · Koron günü: m-038654 (TDV «II. Bayezid», 15 Ağustos) · W. Miller, The Latins in the Levant (1908; archive.org cu31924028238297, okundu), s. 496-497","gun":"Modon 10 Ağustos, Koron 15 Ağustos 1500","odak_yer":["Modon"],"ic_not":"Koron'un kendi günü m-038654'tedir (15 Ağustos); harita iki şehri kendi gününde değiştirir. Modon için 9 Ağustos diyen kaynaklar: Ç-LAB-1216-71; W. Miller, The Latins in the Levant (1908; archive.org cu31924028238297, okundu), s. 496 da 9 Ağustos Pazar der · duzelt-mora-3112 · Çelişki: Ç-MODON-1500"},
 
-{ kimlik:"m-010387","toprak":true,  t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010387","toprak":true,  t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Barış Mora'daki kayıpları tescil etti ve Venedik'in Osmanlı karşısındaki geri çekilişinin ikinci halkası oldu. Ticaret imtiyazları yine korundu.",
   kaynak:"TDV `venedik`: 1499-1502 savaş dönemi · Dikkat: hem GÜN hem YIL kesinliği DOĞRULANMADI (TDV 1502, yaygın adlandırma 1503)", yer_id:"İstanbul" },
@@ -325,7 +325,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Andrea Doria komutasındaki Haçlı donanması Preveze'de Barbaros Hayreddin Paşa karşısında bozguna uğradı. Yenilgi, Akdeniz'in doğu yarısında üstünlüğün Osmanlı'ya geçtiği an olarak okunur ve Venedik'i iki yıl içinde tek başına barışa zorladı.",
   kaynak:"Dikkat: TDV `preveze` slug'ı ÖLÜ (302)", ic_not_kaynak:"depo `data/savaslar.js` (1538-09-28) | ölçüldü, CLAUDE.md §4'te de kayıtlı" },
 
-{ kimlik:"m-011055","toprak":true,  t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011055","toprak":true,  t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Venedik tek başına barış yaparak Nauplia ve Malvasia ile Ege'deki son mevzilerinden bazılarını bıraktı ve tazminat ödedi. Müttefiklerinden ayrı barış yapması, ticaret çıkarını ittifak dayanışmasının önünde tutmasının açık örneğidir.",
   kaynak:"TDV `venedik`: 1537-1540 çatışma dönemi · Dikkat: GÜN DOĞRULANMADI", yer_id:"İstanbul" },
@@ -481,7 +481,7 @@ window.KRONOLOJI_VENEDIK = [
 // VII. SON SAVAŞ VE CUMHURİYETİN SONU (1700-1797)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-013232","toprak":false,  t:"1714-12-08", b:"Son Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013232","toprak":false,  t:"1714-12-08", b:"Son Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"Osmanlı Devleti Mora'yı geri almak için savaş ilan etti. Venedik bu savaşa yalnız girdi; Karlofça'nın kazancını koruyacak ne donanması ne müttefiki vardı.",
   kaynak:"TDV `venedik`: 1714-1718 son çatışma dönemi", ic_not_kaynak:"depo `data/savaslar.js` (savas_basi 1714-12-08)", yer_id:"İstanbul" },

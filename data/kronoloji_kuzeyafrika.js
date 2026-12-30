@@ -54,12 +54,12 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Abdülhak, henüz Muvahhid hizmetindeyken Zenâte Berberî boyu Merînîlerin beyliğini kurdu; hanedanın kuruluşu olarak kabul edilir. Bağımsızlaşma bir asrı bulacak bir sürece yayıldı.",
   kaynak:"TDV `meriniler`: 592/1196'da Abdülhak tahta geçti, hanedanın kurucusu olarak kabul edildi" },
 
-{ kimlik:"m-006604","toprak":false,  taraflar:["merini"], t:"1216-01-01", b:"Tâze'de Muvahhid ordusuna zafer", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-006604","toprak":false,  taraflar:["merini"], t:"1216-01-01", b:"Tâze'de Muvahhid ordusuna zafer", tur:"savas", onem:3, dunya:1, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"Merînîler 20.000 kişilik bir Muvahhid ordusunu Tâze'de yenilgiye uğrattı; bağımsızlaşma sürecinin ilk büyük askerî başarısı.",
   kaynak:"TDV `meriniler`: \"613 (1216) yılında üzerlerine gönderilen 20.000 kişilik Muvahhid ordusunu yenip Tâze’yi (Tâzâ) ele geçirdiler.\"", yer_id:"Tâze (Taza)" },
 
-{ kimlik:"m-007224","toprak":false,  taraflar:["merini"], t:"1255-01-01", b:"Fas yakınlarında ikinci büyük Muvahhid zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007224","toprak":false,  taraflar:["merini"], t:"1255-01-01", b:"Fas yakınlarında ikinci büyük Muvahhid zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"80.000 kişilik bir Muvahhid ordusu Fas yakınlarında mağlûp edildi; Merînîlerin kuzey Fas'taki üstünlüğü perçinlendi.",
   kaynak:"TDV `meriniler`: \"653 (1255) yılında 80.000 kişilik Muvahhid ordusunu Fas yakınlarında mağlûp etti.\"", yer_id:"Fas (Fez)" },
@@ -146,7 +146,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Fas'ta çıkan ayaklanmada son Merînî sultanı Abdülhak öldürüldü ve hanedan sona erdi. Şehri altı yıl kadar şerif Muhammed b. İmrân yönetti; sonra iktidar eski Merînî vezirleri Vattâsîlere geçti.",
   kaynak:"TDV `meriniler`: \"869/1465'te Merînî Sultanı Abdülhak öldürülerek Merînîler Devleti sona erdi\" · M. García-Arenal, «The revolution of Fās in 869/1465 and the death of Sultan 'Abd al-ḥaqq al-Marīnī», BSOAS 41 (1978), dipnotlar (Cambridge sayfasında okundu; gövde okunmadı)", ic_not:"[yalnız yıl teyitli; gün teyitsiz] Aynı TDV maddesi Tanca'nın işgalini de 1465'e koyar; Tanca 28 Ağustos 1471'de geçti (m-009965), bu cümle 30.12.2026'da maddeden çıkarıldı." },
 
-{ kimlik:"m-007860", taraflar:["merini"], t:"1299-01-01", b:"Mansûre şehri kuruldu (Tilimsan kuşatması karargâhı)", tur:"kultur", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007860", taraflar:["merini"], t:"1299-01-01", b:"Mansûre şehri kuruldu (Tilimsan kuşatması karargâhı)", tur:"kultur", onem:2, dunya:1, kapsam:"dis", 
   etiket:["mimari","kurum","imar","konu-burokrasi","konu-kultur","konu-imar"],
   d:"Sekiz yıl süren Tilimsan kuşatması sırasında ordugâh olarak Mansûre şehri kuruldu; köşkler, resmî binalar ve hamamlar inşa edildi — bir kuşatma karargâhının kalıcı şehre dönüşümü.",
   kaynak:"TDV `meriniler`: 698/1299'da Mansûre şehri kuruldu; bu sırada köşkler, binalar, hamamlar yapıldı", yer_id:"Tilimsan" },
@@ -195,7 +195,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"1554'te Osmanlıları Fas'tan çıkaran Muhammed eş-Şeyh, üç yıl sonra bir Osmanlı harekâtı sırasında öldürüldü; yerine oğlu Abdullah (Gālib-Billâh) geçti. Osmanlı-Sâdî çekişmesi bir kuşak daha sürecekti.", ic_not_d:"⚠️ Kaynağın verdiği yer adı ('Derna dağları') Trablusgarp'taki Derne ile KARIŞTIRILMASIN — Fas içinde bir yerdir, atlasın Derne noktasıyla eşleştirilmedi.",
   kaynak:"TDV `sadiler`: 964/1557'de Muhammed eş-Şeyh'in Osmanlı ordusu tarafından Derna dağlarında öldürülmesi · \"964/1557'de Abdullah (Gālib-Billâh) tahta geçişi\"" },
 
-{ kimlik:"m-011421","toprak":true,  taraflar:["sadi"], t:"1564-01-01", b:"İspanyollar Bâdis'i ele geçirdi", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011421","toprak":true,  taraflar:["sadi"], t:"1564-01-01", b:"İspanyollar Bâdis'i ele geçirdi", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", 
   etiket:["toprak-kayip","konu-askeri"],
   d:"İspanya, Akdeniz kıyısındaki Bâdis adasını ele geçirdi.", ic_not_d:"(Bâdis'in TDV'de müstakil maddesi yok; bilgi `sadiler` maddesinden alındı.)",
   kaynak:"TDV `sadiler`: 1564'te İspanyolların Bâdis adasını ele geçirmesi", yer_id:"Bâdis (Peñón de Vélez)" },
