@@ -64,7 +64,7 @@ window.OLAYLAR_EK16 = [
   gun:"1340", ic_not_gun:"TDV yıl verir, gün vermez",
   yer:"Bağdat, Kerkük, Musul, Erbil, Kerbelâ, Hille, Vâsıt, Hemedan, Kirmanşah, Sultâniye",
   yer_id:"Bağdat", odak_yer:["Bağdat"], kisiler:"Hasan-ı Büzürg",
-  d:"TDV'nin Celâyirliler maddesine göre Hasan-ı Büzürg, İlhanlı hükümdarı Ebû Said Bahadır Han'ın ölümüyle patlak veren taht kavgalarının ardından 1340'ta Bağdat merkezli bağımsız bir devlet kurdu. Azerbaycan ve Tebriz o sırada Çobanlılar'ın elindeydi; Celayirliler buraları ancak Şeyh Üveys zamanında, 1358'de aldı.", ic_not_d:"TDV-UYGULA 30.12.2026: eski başlık 'İlhanlı sonrası Azerbaycan', merkez Tebriz idi; TDV «Celâyirliler» (KASA okudu) Azerbaycan ve Tebriz'i Üveys'in 1358'de aldığını söyler (bkz. m-588004, m-588005, m-008551). Eski ic_not: 'Kemah erken Akkoyunlu' cümlesi silinmişti (Y1 kalemi, UYGULA-OLAYLAR-0930).",
+  d:"TDV'nin Celâyirliler maddesine göre Hasan-ı Büzürg, İlhanlı hükümdarı Ebû Said Bahadır Han'ın ölümüyle patlak veren taht kavgalarının ardından 1340'ta Bağdat merkezli bağımsız bir devlet kurdu. Azerbaycan ve Tebriz o sırada Çobanlılar'ın elindeydi; Celayirliler buraları ancak Şeyh Üveys zamanında, 1358'de aldı.", ic_not_d:"TDV-UYGULA 30.12.2026: eski başlık 'İlhanlı sonrası Azerbaycan', merkez Tebriz idi; TDV «Celâyirliler» (KASA okudu) Azerbaycan ve Tebriz'i Üveys'in 1358'de aldığını söyler (bkz. m-588004, m-588005, m-588006). Eski ic_not: 'Kemah erken Akkoyunlu' cümlesi silinmişti (Y1 kalemi, UYGULA-OLAYLAR-0930).",
   kaynak:"celayirliler", duygu:["👑"] },
 
 // TDV-UYGULA-3012 · Bolu yöresi 1402-1461 candar yaklaşıklığı 1417'de kapatıldı (CELISKI-DEFTERI Ç-BOLU-1402-1461)

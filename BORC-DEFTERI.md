@@ -3249,7 +3249,7 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - [ ] B-BIT-14: Yenipazar'ın 1941-44 işgali kendi kaydında yok (Ras zinciri kaldırıldığı için soru oraya taşındı); kaynak aranmadı.
 - [ ] B-BIT-15: Patna/Gayâ/Râcgîr 1526-40 boşluk: Lohânî emirleri ile Şîr Han'ın Bihar'ı için künye yok. Mungîr ve Bhâgalpûr 1497-1538 Bengal kaldı; 1495 antlaşmasının sınırı okunan kaynakta tarif edilmiyor.
 - [ ] B-BIT-16: Falkirk/Dunkeld/Glasgow/Perth 1660-06-08 ve Samsat/Kâhta 1402-07-28 kırılmalarının çekirdek maddesi yok (eski, bu dalın öncesinden). Çelişkiler: Devletâbâd 1499 (Ferişte) / 1526 (Imperial Gazetteer XI); Merakeş 1519-20 (Mercier) / 1524 (TDV); Nin 1329 (LZMK) / 1328 (Jackson).
-- [ ] B-BIT-17: yeni 19 madde (m-953001 … m-953019) ve Sparti kaydı çeviri bekliyor. Harita: Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Okunamadı: MUSE 2376 (bot denetimi), DergiPark 1167822/1635622/1834274/781190 (429).
+- [ ] B-BIT-17: yeni 17 madde (m-953002 … m-953019; m-953001 ve m-953018 birleştirmede m-952007 ve m-952017 ile teke indi) ve Sparti kaydı çeviri bekliyor. Harita: Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Okunamadı: MUSE 2376 (bot denetimi), DergiPark 1167822/1635622/1834274/781190 (429).
 
 - [ ] B-TEYITAVR-1 (30.12): Adige batısı dışındaki şehirlerin (Modena, Bologna, Ferrara, Verona, Veneto) 1814 Avusturya giriş günleri ve 1799-1800 şehir günleri (Ferrara/Bologna 1799 düşüşü, Marengo sonrası kimin elinde) taranmadı; cumhuriyet/krallık geneli günü duruyor.
 - [ ] B-TEYITAVR-2 (30.12): günü akademik kaynakta teyit edilemeyen: Cispadana 27.12.1796 (Modena; Treccani yalnız yıl), Pisa teslimi 8.6.1509 (Treccani yalnız yıl, atlas EB1911), Mantova teslimi 2.2.1797, Siena/Pisa 10.12.1807 (DBI yalnız yıl), Malta 21.9.1964 (Britannica), Catania 1.12.1816 (Ç-IKI-SICILYA 8 Aralık diyor; sicilya-aragon t ile birlikte taşınmalı).
@@ -3762,7 +3762,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - EMRE KARARI: İstanbul 1920-04-23’ten haritada «TBMM» renginde (bütün kayıtlarda d: o gün bitiyor). Atlas geneli model; değiştirilmedi.
 - Açık gezi bulguları ve eksik kaynaklar: `denetim/KASA3-3012.md`.
 - Çeviri borcu: m-017283, m-017455, m-017642 metni değişti; m-943410..413 yeni (7 dil, koşturulmadı).
-- [ ] B-KASA3-3012-HAWAII (30.12): Kauai ve Niihau'da yerleşim noktası yok; Waimea + Niihau noktası ve `hawaii-seflikleri` künyesi 1795→1810 gerekir (NPS Greene tam okunmadan yazılmaz). Ayrıntı: denetim/KASA3-3012.md ⑤.
+- [x] B-KASA3-3012-HAWAII (30.12): Kauai ve Niihau'da yerleşim noktası yok; Waimea + Niihau noktası ve `hawaii-seflikleri` künyesi 1795→1810 gerekir (NPS Greene tam okunmadan yazılmaz). Ayrıntı: denetim/KASA3-3012.md ⑤. KAPANDI 30.12.2026: Waimea noktası ve künye 1810 yazıldı (e7e22e3fb); Niihau için ayrı nokta yok.
 
 ## B-GEZI-OSMANLI3-3012 — Osmanlı gezisi, üçüncü tur (dal gezi-osmanli3-3012, 30.12.2026)
 
@@ -3789,3 +3789,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-IBERYA2-4: m-952001..m-952092 ile metni değişen on bir eski madde çeviri bekliyor.
 - [ ] B-IBERYA2-5: Denenip açılamayan kaynaklar: pares.mcu.es, dialnet, enciclopedia-aragonesa.com, academica-e.unavarra.es, revistes.iec.cat (bağlantı yok), dbe.rah.es (boş sayfa), anpuh.org.br (403). Okunmadı, "yok" değildir.
 - [ ] B-IBERYA2-6: Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşudan sonra yeniden bakılacak.
+
+## BIRLESIK9-3012 (30 Aralık 2026, birleştirme tur 9)
+
+- [ ] B-BIRLESIK9-3012-1: m-949816 (Krayova 1773-07-12) ile bu işgal ucunun tek dayanağı ESBE'dir (eski genel ansiklopedi); m-949815'in (İbrail 1770) ayı da oradan. Web araması yapıldı (30.12.2026), akademik kaynak bulunamadı. Bağlı borç: B-GEZI-OSMANLI3-3012-13.
+- [ ] B-BIRLESIK9-3012-2: Sparta (harabe, 1281'de biter) ile Sparti (1834'te başlar) 0,95 km arayla iki noktadır; ikiz beyanı yok, dönemleri kesişmez.
+- Bu dalın düzeltmeleri Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.

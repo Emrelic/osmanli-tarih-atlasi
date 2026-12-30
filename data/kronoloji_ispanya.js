@@ -506,10 +506,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Veraset Savaşı'nı sona erdiren antlaşmalar dizisiyle V. Felipe'nin İspanya tahtı tanındı, ama Fransa ile taç birleşmesi kesin olarak yasaklandı; İspanya, Cebelitarık ve Menorca'yı İngiltere'ye, İtalyan ve Hollanda topraklarını Avusturya'ya bıraktı. Antlaşma, 18. yüzyıl Avrupa güçler dengesinin temel belgesi oldu ve sömürgeler arası ticaret imtiyazlarını (asiento) da düzenleyerek küresel etkili sayılır.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) — Avrupa dışı sömürge ticaretini de yeniden düzenleyen çok taraflı antlaşma" },
 
-{ kimlik:"m-013228","toprak":true,  t:"1714-09-11", b:"Barselona'nın düşüşü — Katalan direnişinin sonu", tur:"isyan", onem:5, dunya:3, kapsam:"ic", yer_id:"Barselona",
-  etiket:["isyan","toprak-kayip","askeri","konu-askeri","konu-isyan"],
-  d:"Utrecht'te müttefiklerince terk edilen Katalonya, Bourbon kuşatmasına karşı on dört ay tek başına direndi; Barselona'nın düşüşüyle direniş sona erdi. Bu tarih bugün Katalonya'nın millî günü (Diada) olarak anılır.",
-  kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans / Kamen)" },
 
 { kimlik:"m-013251","toprak":false,  t:"1716-01-16", b:"Katalonya için Nueva Planta Kararnamesi", tur:"reform", onem:5, dunya:2, kapsam:"ic", yer_id:"Barselona",
   etiket:["reform","idari","anayasa","konu-idari","konu-islahat","konu-hukuk"],
