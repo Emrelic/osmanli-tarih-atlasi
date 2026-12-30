@@ -2020,11 +2020,12 @@ Serampore'un İngilizlerce işgali (m-026703): olay Danimarka Ulusal Müzesi 201
 ## Ç-TIMOR-1942 (30.12.2026, EMRELIC viki-dunya) — KAPALI
 Atlas 24 Şubat (Britannica, «en geç») ↔ ADB «Leggatt» ve AWM (Manera) 23 Şubat. m-029690 23 Şubat'a alındı.
 
-## Ç-TETUAN-1956 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR
+## Ç-TETUAN-1956 (30.12.2026, EMRELIC viki-dunya) — KAPALI: 7 Nisan (UNTS 22464; Kovács) — aşağıdaki eski gerekçe geçersiz
 İspanyol Fas himayesinin sonu: atlas dilimleri 5 Nisan 1956 (UC103, KASA 5 Kasım: künye ile aynı commit'te 7'den 5'e) ↔ G. Montoro, ETF V/IV (1991) s.186 ve MJP Digithèque ortak bildiri metni: 7 Nisan; devletler.js m-030291..94 de 7 Nisan. Geniş kayıt kümesi ve künye ucu olduğu için gün değiştirilmedi.
 
-## Ç-AOI-1941 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR (tek kaynak)
+## Ç-AOI-1941 (30.12.2026, EMRELIC viki-dunya) — KAPALI: Masavva 8.04, Kerene 27.03, Cilib 22.02 (Playfair + LG 37645); Berâve tek kaynak, gün kaldı
 Italyan Doğu Afrikası dilim sonları (1941-04-01 / 02-25): okunan kaynakta Masavva 8 Nisan, Kerene 27 Mart, Cilib 22 Şubat, Berâve en geç 24 Şubat. İlgili kayıtların kaynak alanında beyanlı; gün değiştirilmedi.
 
-## Ç-VIKI2-3012 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR (tek kaynak, gün değiştirilmedi)
+## Ç-VIKI2-3012 (30.12.2026, EMRELIC viki-dunya) — KISMEN KAPALI
 Federation of Malaya Order in Council 1948: appointed day 1 Şubat ↔ atlas 31 Ocak 1948 (11 nokta). Huda (UII): Surakarta yönetimi 15 Temmuz 1946 ↔ atlas 16 Haziran. HuTime/Kotobank: Fujiwara no Mototsune ölümü 24 Şubat 891 ↔ atlas 25 (m-003235). 1923-10-29 başlangıçlı dilimler (Yogyakarta, Tidore, Asâyita) dayanaksız, veri artığı görünüyor. Bhopâl 1956-11-01 yasa metninden okunamadı.
+Sonuç (30.12): Malaya 1 Şubat 1948 (SI 1948/108; Sopiee 1973) — düzeltildi. Surakarta 15 Temmuz 1946 (Huda, UII; Maryanto vd. 2025; kararın aslı görülmedi) — düzeltildi. Mototsune 24 Şubat: iki bağımsız Batı tarihi yok — 25'te kaldı. 1923-10-29 artıkları listelendi, dokunulmadı.
