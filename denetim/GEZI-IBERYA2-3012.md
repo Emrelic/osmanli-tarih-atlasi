@@ -52,6 +52,26 @@ Müslüman Menorka emirliği (1287'ye kadar), Lara Albarracín beyliği (1284'e 
 
 m-952001..m-952092 (m-952027 dahil hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
 
+## Silinen ikiz maddeler
+
+Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kaynağı kalana eklendi.
+
+| Silinen | Kalan | Olay |
+|---|---|---|
+| m-009297 | m-009303 | Sebte 1415-08-21 |
+| m-010002 | m-952016 | Perpignan 1475-03-10 |
+| m-008105 | m-952045 | Sassari 1323-07-04 |
+| m-014522 | m-952046 | Buenos Aires 1806-06-27 |
+| m-014810 | m-952050 | Montevideo 1817-01-20 |
+| m-029767 | m-029823 | Tanca 1945-10-11 (künye maddeleri, devletler.js) |
+
+## Örneklem sonrası düzeltmeler (d46db51d7'den sonra)
+
+- Amiens alınışı 1597-03-01 yerine 1597-03-11: Carpi ve Ruiz Ibáñez 2004'ün özeti okundu, gövdesi okunmadı (beyanlı).
+- Tortosa Temmuz 1648 - 3 Aralık 1650 Fransız işgali (GEC «Tortosa»); maddeler m-952093, m-952094.
+- Tellülkebîr'in 1517-04-13 kırılması m-010657'nin odak yerlerine eklendi.
+- Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
 ## Kendi örneklemim
 
 İki tur 12'lik rastgele örneklem (tohum 3012 ve 777); Oman I-IV ve VI, Napier VI, Parnell, GEC, Gökhan, del Estal, Mayurqa, SCRIPTA, HMS Medusa defteri ve UAB kronolojisi yeniden açıldı.
