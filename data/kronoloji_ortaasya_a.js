@@ -84,12 +84,6 @@ window.KRONOLOJI_ORTAASYA_A = [
   d:"Andican'ın alınışından sonra Fergana'daki ayaklanmanın başlıca önderi Abdurrahman Aftobaçı 1 Şubat'ta görüşme önerdi, 5 Şubat'ta yapılan görüşmede Batır Tura ve diğer reislerle birlikte kayıtsız şartsız teslim oldu. Bunun ardından bütün ülke Rus insafına kaldı.",
   kaynak:"Eugene Schuyler, Turkistan, cilt II (1876): \"on February 1 Abdurrahman made proposals for a conference, which was held on the 5th, and he surrendered unconditionally, together with Batyr Tiura, Isfendyar, and other chiefs\"",
   ic_not:"Schuyler anlatı günü (Batı takvimi). Teslim gününün 5 Şubat olup olmadığı: 'konferans 5'inde yapıldı ve teslim oldu' cümlesinden alındı." },
-{ taraflar: ["rusya"], kimlik:"m-039111","toprak":true,  t:"1876-03-02", b:"Çar II. Aleksandr Hokand'ın Rusya'ya ilhakı emrini imzaladı; Fergana vilayeti kuruldu", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
-  etiket:["siyaset","hokand","ilhak"],
-  yer_id:"Hokand",
-  d:"Çar'ın tahta çıkış yıldönümünde imzaladığı emirle Hokand Hanlığı topyekûn ilhak edildi; General Kolpakovski halka duyurdu, ülke Fergana vilayeti adıyla Skobelev'in yönetimine verildi. Hudayâr'ın hanlığı böylece fiilen sona erdi.",
-  kaynak:"Eugene Schuyler, Turkistan, cilt II (1876): \"On the anniversary of his accession (March 2) the Emperor signed an order for the annexation of Khokand ... the district of Ferghana (its ancient name). It was placed under the rule of General Scobelef.\"; EB1911 'Khokand': \"in February 1876, by the capture of Andijan and Khokand and the annexation of the Khokand khanate to Russia\"",
-  ic_not:"TAKVİM/ÇELİŞKİ: atlasın devletler.js hokand künyesi ve kronoloji_ozbek/kronoloji_rusya maddeleri 1876-02-19 yazar; 19 Şubat 1876 Jülyen = 2 Mart 1876 Gregoryen, Schuyler'in Batı takvimi 2 Mart'ı ile birebir örtüşür. Yani atlasın 1876-02-19'u Jülyen günüdür ve CLAUDE.md'ye göre (1582 sonrası atlas günü Gregoryendir) 1876-03-02'ye çevrilmelidir; künye t'si ve ilgili kırılma maddesi sahibi tarafından taşınmalı. Bu madde o düzeltmeyi taşır; kırılma tarihi künyeyle birlikte kaydırılmadığı sürece Değişmez 2 komşuluğuna dikkat." },
 
 // === C) TRANSHAZAR / TRANSKASPİ DEMİRYOLU ve Ahal-Merv (Curzon, "Russia in Central Asia in 1889") ======
 { taraflar: ["rusya", "afganistan"], kimlik:"m-039130","toprak":false,  t:"1885-03-30", b:"Kuşka (Penjdeh) çatışması: General Komarov'un Rus birlikleri Afganları yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
