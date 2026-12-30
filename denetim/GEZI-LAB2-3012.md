@@ -55,6 +55,15 @@ Doğu/Hind çıkarılınca 73. Resmî sayı Mac denetle'de (TUR2: 684).
 1547-01-16 m-011139 (Madariaga 2005) · 1621-09-25 m-012202 (Roberts 1953) · 1762-01-01 m-013733 (TDV gurcistan) · 1864-06-02 m-015807 (Clogg 1992) ·
 1875-05-07 m-016073 (Rusya Cumhurbaşkanlığı Kütüphanesi). Kaynakları maddelerin kendi alanıdır; bu turda yeniden okunmadı.
 
+**Parti 2 (yeni madde, 9 gün kapandı)** — `data/kronoloji_sinir_komsu.js` m-940642 … m-940650:
+1381-03-28 Kadı Burhâneddin (TDV künye alıntısı; ÇELİŞKİ Öden/Belleten 9.2.1381; 13 kayıt 1381-01-01 → künye günü 1381-03-28) ·
+1396-04-14 İşkodra (Premović 2018; kayıt 1396-01-01 → 04-14) · 1469-01-01 Akkoyunlu (Kılıç 2003, yıl; gün koordinatör kararı) ·
+1387-01-01 Timur (Keleş; Bostancı 2025, yıl) · 1420-06-06 Udine (Zannini, gazete — zayıf) · 1420-01-01 Korčula (Schmitt, yıl) ·
+1814-04-16 Schiarino-Rizzino (Martini, 19. yy — zayıf) · 1867-06-20 Erdel (History of Transylvania III) · 1715-07-01 Mora (Sarıkaya-Göger 2018, ay).
+Yazılmayan ve bulgular: 1774-07-21 Kabartay — Kazgerieva vd. (EpSBS 2019) Küçük Kaynarca'nın Kabartay'ın statüsünü BELİRLEMEDİĞİNİ yazar (atlas devri
+sorunlu, BULGU). 1380 Yalta/Aluşta (antlaşmalar 28.11.1380 / 23.2.1381 yalnız özetten). Drivasto 1396 (kaynak: daha önce Osmanlı'ya geçti). Cividale 1420
+(kaynak: 1419 sonu). 1385, 1402, 1403, 1406, 1413, 1723 → `denetim/TDV-GEREKEN-LAB2-3012.md`.
+
 ## Borç (sürüyor / yazılmadı)
 
 - **Brest-Litovsk**: yalnız IPN takvimi (1 Ağustos 1920 Kızıl Ordu, 19 Ağustos 1920 Polonya); 1915 Alman alışı ve 1919 Polonya alışı
