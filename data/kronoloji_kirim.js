@@ -60,11 +60,7 @@
 window.KRONOLOJI_KIRIM = [
 
 // === A) KURULUŞ VE ALTIN ORDA'DAN AYRILIŞ (1441-1502) =======================
-{ kimlik:"m-009577","toprak":true,  t:"1441-01-01", b:"Hacı Giray, Altın Orda'dan bağımsızlığını ilan etti — Kırım Hanlığı'nın kuruluşu", tur:"kurulus", onem:5, dunya:3, kapsam:"dis",
-  etiket:["kurulus","siyaset","konu-siyasi"],
-  
-  d:"Cengiz soyundan Hacı Giray, Kırkyer'de (bugünkü Çufut Kale) kendini bağımsız han ilan ederek Altın Orda'nın parçalanan otoritesinden koptu; en eski parası bu tarihi taşır. Kırkyer o dönem hanlığın merkeziydi.", ic_not_d:"haritada ayrı bir yerleşim noktası olmadığı için yer_id boş bırakıldı.",
-  kaynak:"giray, kirim (TDV, İnalcık — içerik okundu, 2026-08-21)", yer_id:"Eski Kırım (Solhat)" },
+{"kimlik":"m-009577","toprak":true,"t":"1441-01-01","b":"Hacı Giray, Altın Orda'dan bağımsızlığını ilan etti — Kırım Hanlığı'nın kuruluşu","tur":"kurulus","onem":5,"dunya":3,"kapsam":"dis","etiket":["kurulus","siyaset","konu-siyasi"],"d":"Cengiz soyundan Hacı Giray, Kırkyer'de (bugünkü Çufut Kale) kendini bağımsız han ilan ederek Altın Orda'nın parçalanan otoritesinden koptu; en eski parası bu tarihi taşır. Kırkyer o dönem hanlığın merkeziydi.","ic_not_d":"haritada ayrı bir yerleşim noktası olmadığı için yer_id boş bırakıldı.","kaynak":"giray, kirim (TDV, İnalcık — içerik okundu, 2026-08-21)","yer_id":"Eski Kırım (Solhat)","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-024510 1441-01-01 «Hacı Giray, Altın Orda'dan bağımsızlığını ilan etti» (devletler.js)"},
 { kimlik:"m-009596","toprak":false,  t:"1443-01-01", b:"Hacı Giray Kırkyer'de yeniden sikke bastırdı", tur:"idari", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","para","konu-idari","konu-ekonomi"],
   yer_id:"",
@@ -120,11 +116,7 @@ window.KRONOLOJI_KIRIM = [
   
   d:"Kırım kuvvetleri, Osmanlı'nın Boğdan kıyısındaki Akkirman ve Kili kalelerini fethettiği sefere katılarak tâbiiyet ilişkisinin askerî yükümlülüğünü ilk büyük ölçekte yerine getirdi.",
   kaynak:"kirim (TDV)", yer_id:"Akkirman" },
-{ kimlik:"m-010374","toprak":true,  t:"1502-01-01", b:"Mengli Giray, Saray şehrini tahrip ederek Büyük Orda'ya son darbeyi vurdu", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","siyaset","konu-askeri","konu-siyasi","konu-darbe","konu-imar"],
-  
-  d:"Altın Orda'nın son kalıntısı olan Büyük Orda, Mengli Giray'ın başkentleri Saray'ı yakıp yıkmasıyla tarihe karıştı; Kırım Hanlığı böylece Deşt-i Kıpçak bozkırındaki eski Moğol mirasının tek meşru vârisi konumuna yükseldi.",
-  kaynak:"kirim (TDV)", yer_id:"Saray (Selitrennoye)" },
+{"kimlik":"m-010374","toprak":true,"t":"1502-06-01","b":"Mengli Giray, Saray şehrini tahrip ederek Büyük Orda'ya son darbeyi vurdu","tur":"savas","onem":5,"dunya":4,"kapsam":"dis","etiket":["askeri","siyaset","konu-askeri","konu-siyasi","konu-darbe","konu-imar"],"d":"Altın Orda'nın son kalıntısı olan Büyük Orda, Mengli Giray'ın başkentleri Saray'ı yakıp yıkmasıyla tarihe karıştı; Kırım Hanlığı böylece Deşt-i Kıpçak bozkırındaki eski Moğol mirasının tek meşru vârisi konumuna yükseldi.","kaynak":"kirim (TDV) · V. S. Bityukov, Золотоордынское обозрение 13/1 (2025), s.183-195 (s.186-187 okundu): Nikon Vakayinamesi yenilgiyi Haziran 1502’ye koyar; A. A. Gorski de Haziran der, V. V. Trepavlov 15 Haziran 1502 (aktarım); yer Sula ırmağı","yer_id":"Saray (Selitrennoye)","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-024877 1502-01-01 «Büyük Orda'yı ortadan kaldırdı» (devletler.js)","kesinlik":"ay","ic_not_gezi":"KIRIM-3112 (30.12.2026)","gun":"Haziran 1502","ic_not_gun":"Ay kaynaklı, gün 1 Haziran ay işaretidir. İ. Vásáry (Tarih İncelemeleri Dergisi XXIX/1, 2014, s.337) Saray’ın 1502’de tahrip edildiğini kabul etmez; TDV tahribi yazar (Ç-DUZELT-KIRIM-3112-2) · KIRIM-3112 (30.12.2026)"},
 
 // === B) OSMANLI TÂBİİYETİ VE İLK YÜKSELİŞ (1511-1551) =======================
 { kimlik:"m-010508","toprak":false,  odak_yer:["Eski Kırım (Solhat)","Vilnius","Krakov","Moskova"], t:"1511-01-01", b:"Moskova Knezliği'ne karşı Yagellonlar'la (Lehistan-Litvanya) sıkı ittifak siyaseti benimsendi", tur:"ittifak", onem:3, dunya:2, kapsam:"dis",

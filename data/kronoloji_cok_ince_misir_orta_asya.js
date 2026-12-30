@@ -166,47 +166,14 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     d:"Kazan kuvvetleri Suzdal yakınındaki meydan savaşında Moskova ordusunu yeniden yendi. Knez Vasili 200.000 ruble fidye ödemek ve Uluğ Muhammed'in oğlu Kāsım'a Oka üzerindeki Hankirman (Kasımov) merkezli Kāsım Hanlığı'nı kurma izni vermek zorunda kaldı. TDV'ye göre hanlık 1445'ten itibaren bağımsız bir devlet statüsüne kavuştu.",
     kaynak:"TDV: kazan-hanligi (KAZAN HANLIĞI) — '7 Temmuz 1445'te Kazan kuvvetleriyle Moskova ordusu arasında Suzdal şehri civarında vuku bulan meydan savaşında Ruslar yeniden mağlûp oldular.'",
     taraflar:["kazan","kasim"], etiket:["konu-siyasi"] },
-  { kimlik:"m-010436","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1506-05-22", yer_id:"Kazan", k:"askeri",tur:"askeri", b:"Muhammed Emin Han'ın Kazan'ı Rus ordularını yendi (22 Mayıs ve 22 Haziran 1506)",
-    gun:"22 Mayıs 1506", yer:"Kazan", kisiler:"Muhammed Emin Han",
-    d:"1502'de üçüncü kez Kazan tahtına getirilen Muhammed Emin 1505'te beklenmedik biçimde Moskova'ya karşı sefer açtı; 22 Mayıs ve 22 Haziran 1506'da Rus orduları yenildi ve 1487'den beri süren Moskova vesayeti sarsıldı.",
-    kaynak:"TDV: kazan-hanligi — '22 Mayıs ve 22 Haziran 1506'da Rus orduları mağlûp edildi.'",
-    ic_not_t:"İki ayrı savaş; madde ilkinin gününe konuldu.",
-    taraflar:["kazan"], etiket:["konu-siyasi"] },
-  { kimlik:"m-010723","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1521-01-01", yer_id:"Kazan", k:"siyasi",tur:"siyasi", b:"Kırımlı Sâhib Giray Kazan tahtına geçti; Moskova adayı Şah Ali düştü",
-    gun:"(kaynak yıl verir)", yer:"Kazan", kisiler:"Sâhib Giray · Şah Ali",
-    d:"Muhammed Emin'in ölümünden sonra Moskova'nın adayı Şah Ali tahta çıkarılmıştı (1519). Aleyhtarları Kırım hanını yardıma çağırınca Sâhib Giray Kazan tahtına geçti ve Moskova'ya karşı sefer açtı; Kazan tahtı Giray hanedanına geçti.",
-    kaynak:"TDV: kazan-hanligi — '…Sâhib Giray Han Kazan tahtına geçti (1521) ve Moskova'ya karşı sefer açtı.'",
-    ic_not_t:"TDV yalnız yıl verir.",
-    taraflar:["kazan","kirim"], etiket:["konu-siyasi"] },
-  { kimlik:"m-011226", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1552-08-23", yer_id:"Kazan", k:"askeri",tur:"askeri", b:"IV. İvan'ın ordusu Kazan'ı kuşattı",
-    gun:"23 Ağustos 1552", yer:"Kazan", kisiler:"IV. İvan · Yâdigâr Han",
-    d:"Astarhanlı Yâdigâr'ın Kazan tahtına davet edilmesinin ardından IV. İvan 150.000 asker ve 150 topla Kazan üzerine yürüdü; Rus ordusu 20 Ağustos 1552'de şehre ulaştı ve 23 Ağustos'ta kuşatmaya başladı.",
-    kaynak:"TDV: kazan-hanligi — 'Rus ordusu 20 Ağustos 1552'de Kazan'a ulaşarak 23 Ağustos'ta şehri kuşattı.'",
-    taraflar:["kazan","rusya"], etiket:["konu-siyasi"] },
+  {"kimlik":"m-010723","toprak":true,"onem":4,"dunya":2,"bolge_onem":4,"puan_s":"v2","t":"1521-01-01","yer_id":"Kazan","k":"siyasi","tur":"siyasi","b":"Kırımlı Sâhib Giray Kazan tahtına geçti; Moskova adayı Şah Ali düştü","gun":"(kaynak yıl verir)","yer":"Kazan","kisiler":"Sâhib Giray · Şah Ali","d":"Muhammed Emin'in ölümünden sonra Moskova'nın adayı Şah Ali tahta çıkarılmıştı (1519). Aleyhtarları Kırım hanını yardıma çağırınca Sâhib Giray Kazan tahtına geçti ve Moskova'ya karşı sefer açtı; Kazan tahtı Giray hanedanına geçti.","kaynak":"TDV: kazan-hanligi — '…Sâhib Giray Han Kazan tahtına geçti (1521) ve Moskova'ya karşı sefer açtı.'","ic_not_t":"TDV yalnız yıl verir.","taraflar":["kazan","kirim"],"etiket":["konu-siyasi"],"ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-025023 1521-01-01 «Şah Ali'nin muhalifleri Kırım hanını çağırır; Sâhib Giray Kazan tahtına geçer ve Moskova'ya karşı sefer açar.» (devletler.js); kaynağı: https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)","kesinlik":"yil"},
+  {"kimlik":"m-011226","onem":4,"dunya":2,"bolge_onem":4,"puan_s":"v2","t":"1552-08-23","yer_id":"Kazan","k":"askeri","tur":"askeri","b":"IV. İvan'ın ordusu Kazan'ı kuşattı","gun":"23 Ağustos 1552","yer":"Kazan","kisiler":"IV. İvan · Yâdigâr Han","d":"Astarhanlı Yâdigâr'ın Kazan tahtına davet edilmesinin ardından IV. İvan 150.000 asker ve 150 topla Kazan üzerine yürüdü; Rus ordusu 20 Ağustos 1552'de şehre ulaştı ve 23 Ağustos'ta kuşatmaya başladı.","kaynak":"TDV: kazan-hanligi — 'Rus ordusu 20 Ağustos 1552'de Kazan'a ulaşarak 23 Ağustos'ta şehri kuşattı.'","taraflar":["kazan","rusya"],"etiket":["konu-siyasi"],"ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-025232 1552-08-23 «IV. İvan'ın ordusu Kazan'a ulaştıktan (20 Ağustos) üç gün sonra şehir kuşatılır.» (devletler.js); kaynağı: https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)"},
 
   // ── SİBİR HANLIĞI ──
-  { kimlik:"m-010238", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1493-01-01", yer_id:"Tümen (Çimgi-Tura)", k:"siyasi",tur:"siyasi", b:"İbak Han öldürüldü; Tümen/Sibir tahtı Şeybânîlerden Tayboğa soyuna geçti",
-    gun:"(kaynak yıl verir)", yer:"Tümen", kisiler:"İbak Han · Muhammed Tayboğa",
-    d:"Büyük Orda hanı Ahmed'le mücadele eden (1481) ve Moskova ile ittifak kuran (1483) İbak Han, Muhammed Tayboğa tarafından öldürüldü; hanlık tahtı Şeybânî soyundan Tayboğa soyuna geçti.",
-    kaynak:"TDV: sibir-hanligi (SİBİR HANLIĞI) — 'Ancak 1493'te Muhammed Tayboğa tarafından öldürüldü, böylece Tümen Hanlığı tahtı Şeybânîler'den Tayboğa soyuna mensup hanların eline geçti.'",
-    ic_not_t:"TDV yalnız yıl verir.",
-    taraflar:["sibir-hanligi"], etiket:["konu-siyasi"] },
-  { kimlik:"m-011213","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"1552-01-01", yer_id:"Tobolsk (İsker)", k:"siyasi",tur:"siyasi", b:"Ediger Han Moskova'ya elçi gönderip Rus çarının hâkimiyetini tanımak istedi",
-    gun:"(kaynak yıl verir)", yer:"Sibir (İsker)", kisiler:"Ediger (Yâdigâr) Han · IV. İvan",
-    d:"Tayboğa soyundan Ediger Han, yaklaşan Rus tehlikesini azaltmak ve Şeybânîlerin baskısına karşı koyabilmek için Moskova'ya elçi gönderip çarın hâkimiyetine girmek istediğini bildirdi; IV. İvan'ın yarlığında vergiye tâbi nüfus 40.000 olarak yazıldı.",
-    kaynak:"TDV: sibir-hanligi — 'Daha 1552'de Ediger (Yâdigâr) Han … Moskova'ya elçi gönderip Rus çarının hâkimiyetine girmek istediğini bildirdi.'",
-    ic_not_t:"TDV yalnız yıl verir.",
-    taraflar:["sibir-hanligi"], etiket:["konu-siyasi"] },
 
   // ── CUNGAR HANLIĞI ──
   
 
   // ── NOGAY ORDASI ──
-  { kimlik:"m-012446","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1644-01-01", yer_id:"Kabartay (Nalçik)", k:"askeri",tur:"askeri", b:"Kalmuklar Nogayları geri çekmek için Kabarda'ya sefer yaptı",
-    gun:"(kaynak yıl verir)", yer:"Kabarda", kisiler:"—",
-    d:"İdil'e yerleşen Kalmuklar, Nogayları kendi yanlarına çekmek ve onları eski topraklarına döndürmek için Kabarda bölgesine sefer düzenledi; Nogay yurdu İdil ile Kuban arasında Kalmuk baskısı altına girdi.",
-    kaynak:"TDV: nogaylar (NOGAYLAR) — '1644'te Kalmuklar, Nogaylar'ı kendi yanlarına çekmek ve onları eski topraklarına döndürmek için Kabarda bölgesine sefer yaptılar.'",
-    ic_not_t:"TDV yalnız yıl verir. İdil Kalmuklarının ayrı künyesi devletler.js'te bulunamadı (id taraması: kalmuk/oyrat yok) — taraf yalnız nogay.",
-    taraflar:["nogay"], etiket:["konu-siyasi"] },
 
 ];
