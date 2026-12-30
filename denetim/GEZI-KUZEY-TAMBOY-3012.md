@@ -153,3 +153,26 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 069 1797-05-04#1 Büyük Konsey Bonaparte'ın Marghera şartlarını kabul etti (üç Devlet Engizisyoncusu ve Pizz — tam boy
 - 070 1797-05-12#1 Napolyon Cumhuriyet'e son verdi, Campo Formio ile Avusturya'ya bırakıldı — tam boy
 - 071 1797-05-16#1 Venedik–Fransa barış antlaşması (müzakereler Milano yakınında, 9-16 Mayıs) — tam boy
+
+## lehistan
+
+- 001 1569-07-01#1 Lublin Birliği ile Polonya-Litvanya birleşti — tam boy
+- 002 1569-07-01#2 Haliç: Polonya Krallığı (Birlik Öncesi) → Lehistan-Litvanya Birliği — tam boy
+- 003 1573-05-12#1 Seçim sejmi, seçilecek kralı bağlayan Henrik Maddeleri'ni kabul etti — yetersiz: resim 'MADDE YOK' damgalı
+- 004 1579-08-30#1 Lehistan-Litvanya Polotsk'u geri aldı — yetersiz: resim 'MADDE YOK' damgalı
+- 005 1620-09-01#1 Osmanlı ile Hotin/Ţuţora savaşları başladı — yetersiz: Ţuţora/Hotin savaşı haritada işaretsiz
+- 006 1655-07-21#1 İsveç istilası ("Tûfan"/Potop) ülkeyi harabeye çevirdi — tam boy
+- 007 1667-02-09#1 Andrusovo: Sağ Yaka Lehistan'a döndü (Bila Tserkva, Fastov, Kaniv, Çerkasi, Uman, Vinnitsa — tam boy
+- 008 1672-10-18#1 Bucaş Antlaşması — Podolya Osmanlı'ya geçti — tam boy
+- 009 1683-09-12#1 Jan Sobieski, II. Viyana kuşatmasını kırdı — yetersiz: resim 'MADDE YOK' damgalı
+- 010 1686-05-16#1 Ebedî Barış: Polonya Kiev'i ve sol yaka Ukrayna'yı Rusya'ya bıraktı — yetersiz: kamera Moskova'da, Kiev görünmüyor
+- 011 1699-01-26#1 Karlofça — Podolya geri alındı — tam boy — Kamaniçe Osmanlı: veride teslim 1699-09-22 (kaynaklı), kusur değil
+- 012 1699-01-26#2 Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü — tam boy
+- 013 1733-09-12#1 Stanisław Leszczyński Varşova'da ikinci kez kral seçildi (II. August'ın ölümünden sonra) — tam boy
+- 014 1733-10-05#1 III. August azınlık seçmenle kral seçildi (Lehistan Veraset Savaşı) — tam boy
+- 015 1764-09-07#1 Stanisław August Poniatowski son kral seçildi — yetersiz: resim 'MADDE YOK' damgalı
+- 016 1772-08-05#1 Birinci Paylaşım — Rusya, Prusya ve Avusturya toprak aldı — tam boy
+- 017 1773-09-30#1 Polonya meclisi birinci paylaşmayı onayladı — tam boy
+- 018 1791-05-03#1 3 Mayıs Anayasası ilan edildi — Avrupa'nın ilk yazılı anayasası — yetersiz: resim 'MADDE YOK' damgalı
+- 019 1793-01-23#1 İkinci Paylaşım ile ülke küçüldü — tam boy
+- 020 1795-10-24#1 Üçüncü Paylaşım ile devlet ortadan kalktı — tam boy
