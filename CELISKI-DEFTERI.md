@@ -1981,3 +1981,27 @@ W. A. R. Wood (1924): 30 Ağustos Pazar; takvimde 30 Ağustos 1569 Salı. Hall (
 ## Ç-PESVA-1818 — Peşva II. Baji Rao'nun teslim günü (30 Aralık 2026, gezi-dogu-asya2)
 
 Cambridge History of India V: 18 Haziran 1818 · atlas (maratha künyesinin sonu): 3 Haziran 1818. Hakem sonucu yok, AÇIK.
+
+## Ç-HAREZM-1511 — Safevî garnizonlarının Hârizm'den çıkışı ve Arabşahîler (30 Aralık 2026, gezi-orta-asya)
+
+UNESCO HCCA V, s. 65-66: 1511 · atlas (hive künyesi, TDV'ye dayanır): 1512. Hakem sonucu yok, atlas 1512'de kaldı, AÇIK.
+
+## Ç-SEMERKANT-1511 — Babür'ün Semerkant'a son girişi (30 Aralık 2026, gezi-orta-asya)
+
+Mirza Haydar, Tarikh-i-Rashidi, s. 246: Receb 917 ortası (8 Ekim 1511) · UNESCO HCCA V, s. 40: 1512. Çağdaş tanık seçildi (1511-10-08). İkinci bağımsız kaynak bu gezide okunmadı, AÇIK.
+
+## Ç-TASKENT-1809 — Hokand'ın Taşkent'i alışı (30 Aralık 2026, gezi-orta-asya)
+
+Çehoviç: 1808 · UNESCO HCCA VI: 1809 · Bartol'd: 1810'dan az önce. Atlas 1809'da kaldı, AÇIK.
+
+## Ç-TURKISTAN-OSSC-1924 — Türkistan ÖSSC'nin sonu (30 Aralık 2026, gezi-orta-asya)
+
+TDV «Türkistan»: 16 Eylül 1924 (karar) · UNESCO HCCA VI, s. 176, 313: onay 14 ve 27 Ekim 1924. Atlas TDV gününde kaldı, AÇIK.
+
+## Ç-DURRANI-1747 — Ahmed Şah'ın tahta çıkışı (30 Aralık 2026, gezi-orta-asya)
+
+Atlas künyesi (TDV'ye dayanır): Ekim 1747 · UNESCO HCCA V, s. 289: Temmuz 1747. Atlas değişmedi, AÇIK.
+
+## Ç-ALAS-1917 — Alaş özerkliğinin ilan günü (30 Aralık 2026, gezi-orta-asya)
+
+UNESCO HCCA VI, s. 161, 249: kurultay 5-13 Aralık 1917 (eski takvim) · e-history.kz: 5-12 Aralık. İki madde de 26 Aralık 1917'de (13 Aralık eski takvim), ilanın kendi günü iki kaynakta da yok, AÇIK.
