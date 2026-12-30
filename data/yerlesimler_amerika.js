@@ -898,9 +898,13 @@ window.YERLESIMLER_AMERIKA = [
 // k gerekçesi: konfederasyonun köken/kutsal merkezi — k:2
 
 { ad:"Quebec", tur:"sehir", lat:46.8219, lon:-71.2187, g:2, k:2, kur:"1608-07-03",
-  s:[{f:"1608-07-03",t:"1763-02-10",d:"fransa"},{f:"1763-02-10",t:"1867-07-01",d:"ingiliz-kuzey-amerika"},{f:"1867-07-01",t:"2000-12-31",d:"kanada"}] },
+  s:[{f:"1608-07-03",t:"1763-02-10",d:"fransa"},{f:"1763-02-10",t:"1867-07-01",d:"ingiliz-kuzey-amerika"},{f:"1867-07-01",t:"2000-12-31",d:"kanada"}],
+    isg:[{f:"1759-09-18",t:"1763-02-10",d:"ingiltere",kaynak:"Dictionary of Canadian Biography (University of Toronto / Universite Laval), biographi.ca: ramezay_jean_baptiste_nicolas_roch_de_4E: 18 Eylul 1759 teslim."}]
+  },
 { ad:"Montreal (Ville-Marie)", tur:"sehir", lat:45.5019, lon:-73.5674, g:2, k:1, kur:"1642-05-17",
-  s:[{f:"1642-05-17",t:"1763-02-10",d:"fransa"},{f:"1763-02-10",t:"1867-07-01",d:"ingiliz-kuzey-amerika"},{f:"1867-07-01",t:"2000-12-31",d:"kanada"}] },
+  s:[{f:"1642-05-17",t:"1763-02-10",d:"fransa"},{f:"1763-02-10",t:"1867-07-01",d:"ingiliz-kuzey-amerika"},{f:"1867-07-01",t:"2000-12-31",d:"kanada"}],
+    isg:[{f:"1760-09-08",t:"1763-02-10",d:"ingiltere",kaynak:"Dictionary of Canadian Biography (University of Toronto / Universite Laval), biographi.ca: rigaud_de_vaudreuil_de_cavagnial_pierre_de_4E: 8 Eylul 1760 Ingilizler Montreal e girdi."}]
+  },
 // kaynak: W.J. Eccles, "The French in North America, 1500-1783" (rev. ed. 1998) — Champlain'in
 //         Quebec'i (3 Temmuz 1608) ve Maisonneuve'ün Ville-Marie'yi (17 Mayıs 1642) kuruluşu.
 // k gerekçesi: Yeni Fransa'nın başkenti k:2, Montreal büyük merkez k:1
