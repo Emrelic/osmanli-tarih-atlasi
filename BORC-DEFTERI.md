@@ -3061,3 +3061,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - **B-HAVVA-1230-665 devam** · Dole zinciri yazıldı (postit-665-havva f04160b70), not çözüldü/koşu bekliyor; Vesoul, Pontarlier, Salins noktası yok.
 
 - **B-HAVVA-1230-651** · #651'in dört maddesi işlendi; bosluk1219 dosyalarında Britannica 1911 / Catholic Encyclopedia dayanaklı öteki maddeler **taranıp düzeltilmedi**.
+- **B-HAVVA-1230-LUR** · Luristan 1597-1603: `s:` Safevî ile `v:` Osmanlı tâbiliği üst üste (gezi-balkan-havva-3012 e7dc49d20 dilimi böldü, beyan yazdı, **çakışma duruyor**). Kaldırmak renk ucunu (1603, Emre kararı 13.09) değiştirmeyi gerektirir: **Emre kararı bekliyor**; varsayılan: 1603 kalır. Yeni kaynak metni KASA okumasıdır (bu makinede okunmadı).
