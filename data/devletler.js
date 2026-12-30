@@ -1842,7 +1842,7 @@ window.DEVLETLER = [
   ozet:"Terra Portucalensis kontluğundan (Henri ve Teresa, 1097) doğan, I. Alfons döneminde Zamora Antlaşması'yla (1143) krallık olarak tanınan ve Lizbon'u 1147'de alarak merkez yapan İber krallığı; III. Alfons döneminde (1245-1279) bugünkü sınırlarına ulaştı, 1581-1640 arası İspanya ile şahsî birlik içinde kaldı. Hint Okyanusu'nda Osmanlı'nın 16. yüzyıl rakibi: Kızıldeniz, Basra Körfezi ve Umman kıyılarında donanmalar çarpıştı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"TDV İslâm Ansiklopedisi, «Portekiz» (https://islamansiklopedisi.org.tr/portekiz): «Portekiz’in müstakil bir devlet haline gelişi 1095’ten itibaren başladı», 1143 Zamora, «Üşbûne ... 1147’de zaptedilince yeni krallığın merkezi oldu», «Müslümanlar III. Alfons devrinde (1245-1279) güneye doğru geri çekilmeye zorlandı», «1640 yılına kadar devam edecek şahsî bir birlik»; Gran Enciclopèdia Catalana, «Alfons I de Portugal» (1139 sonrası kral unvanı, 1143 Zamora). · IBER-KRON-1028",
   kronoloji:[
-    { kimlik:"m-024906", odak_yer:["Lizbon"], t:"1507-01-01", tur:"toprak-kazanc", b:"Hürmüz ve Umman kıyılarını aldı" },
+    { kimlik:"m-024906", odak_yer:["Maskat","Hürmüz Adası"], t:"1507-01-01", tur:"toprak-kazanc", b:"Hürmüz ve Umman kıyılarını aldı" },
     { kimlik:"m-025154", t:"1538-08-04", tur:"savas", b:"Hadım Süleyman Paşa'nın Diu kuşatması — Osmanlı-Portekiz savaşlarının zirvesi" },
     { kimlik:"m-025228", t:"1552-01-01", tur:"savas", b:"Pîrî Reis'in Hürmüz seferi" },
     { kimlik:"m-025734", odak_yer:["Maskat"], t:"1650-01-26", tur:"toprak-kayip", b:"Umman, Maskat'ı geri aldı" },
