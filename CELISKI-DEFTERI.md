@@ -2417,3 +2417,15 @@ Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 �
 ## Ç-IZMIT-ISGAL — İzmit’te İngiliz işgalinin başlangıç günü (30 Aralık 2026, ISTANBUL-1922-3012)
 
 Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen işgal) · aynı yazarlar ch04: 16 Mart 1920 (İstanbul ile birlikte fiilen) · TDV izmit (atlas kaydındaki alıntı, bu turda okunmadı): 6 Temmuz 1920 (ch05’e göre o gün İzmit’e yeni İngiliz kuvveti sevk edildi). Atlas isg: ve m-943291 26.04.1920; bağımsız ikinci akademik kaynak aranmadı. TEYİTSİZ KALDI (AÇIK).
+
+## Ç-BYDGOSZCZ-1343 — Lehistan'a dönüş yılı (30 Aralık 2026, NOT679-3012)
+
+Atlas 1343 (akademik kaynağı yok) · OME-Lexikon «Bromberg/Bydgoszcz»: 1337. Tek tanık; atlas 1343, AÇIK.
+
+## Ç-PIYEMONTE-ILHAK — Fransa'ya ilhak günü (30 Aralık 2026, NOT679-3012)
+
+Cavicchioli 2002 ve Enciclopedia Italiana «Napoleone I»: 11 Eylül 1802 · DBI «Carlo Emanuele IV»: 12 Nisan 1801 («decretò l'annessione»). Atlas 11.09.1802.
+
+## Ç-MARENGO-1800 — Alessandria sözleşmesi günü (30 Aralık 2026, NOT679-3012)
+
+Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana «Napoleone I»: Melas 16 Haziran'da teslim oldu. Atlas 15.06, AÇIK.
