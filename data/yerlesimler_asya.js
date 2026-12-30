@@ -1992,6 +1992,57 @@ window.YERLESIMLER_ASYA = [
      {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Qing Hanedanı (Mançu) egemenliğine geçti — Leshou» (1644-06-06, taraf kolu) kaynağı — Takvim: Qing shi gao 順治元年五月己丑 → Gregoryen 1644-06-06 | Qing shi gao j.4 «Shizu 1» (zh.wikisource.org/wiki/清史稿/卷4; açıldı, okundu): «己丑，大軍抵燕京，故明文武諸臣士庶郊迎五里外。睿親王多爾袞入居武英殿。»; «八月丙辰朔…戊辰，免景州、河間、阜城、青縣本年額賦。» (Hejian Shunzhi 1/8’de Qing idaresinde) | BEYANLI YAKLAŞIKLIK: Hejian’ın Qing’e geçiş günü bulunamadı (6 Haziran–Eylül 1644 arası); Qing’in Pekin’e giriş günü işaret. · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Çin Cumhuriyeti egemenliğine geçti — Leshou» (1912-02-12, taraf kolu) kaynağı — Qing hanedanı fermanı, «清帝遜位詔書» (zh.wikisource.org/wiki/清帝退位詔書; açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali (Geçici Hükûmet / Kuzey Çin yönetimleri) ve 1945–49 iç savaş (Hebei’nin fiilî denetimi) hanedan/cumhuriyet düzeyinde izlenmedi; Çin Cumhuriyeti adı yazıldı. · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1949-10-01",t:"2000-12-31",d:"cin-halk-cumhuriyeti",kaynak:"ilan 1949-10-01, tsv kunye"}] },
 
+// MUKERRER TARANDI (30.12.2026). Jiaozhou korfezi cevresi: kiralik bolge yalniz korfez agzinin
+// iki yakasidir, 50 km'lik kusakta Cin egemenligi saklidir (6 Mart 1898 sozlesmesi md. I-III).
+// Bu noktalar yokken Qingdao petegi ~19.000 km2 boyaniyordu (B-GEZI-KUZEY-3012-31).
+{ ad:"Jiaozhou (Kiaochow)", tur:"sehir", lat:36.3000, lon:120.0073, g:0, k:4, m:"Jinan", d:[],
+  kaynak:"VARLIK: CHGIS (Harvard-Fudan China Historical GIS) hvd_1044, yillar 1820 (hvd_86012: 1904-1911 zhili zhou); koordinat oradan. 1898 SOZLESMESI (GHDI belge 785, germanhistorydocs.org, okundu): kiralik alan korfez agzinin iki yakasi ve adalar; bu kent kiralik alanda sayilmaz. ZINCIR Jinan'dan devralindi (Shandong eyalet merkezi; gunlerin kaynagi Jinan kaydinda). BEYANLI YAKLASIKLIK: kente ozgu gecis gunu aranmadi; 1914-1922 ve 1937-1945 Japon isgali yazilmadi.",
+  s:[{f:"1281-01-01", t:"1368-09-14", d:"yuan-hanedani"},
+     {f:"1368-09-14", t:"1644-06-06", d:"ming-hanedani"},
+     {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani"},
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti"},
+     {f:"1949-10-01", t:"2000-12-31", d:"cin-halk-cumhuriyeti"}] },
+
+{ ad:"Jimo", tur:"sehir", lat:36.3821, lon:120.4504, g:0, k:4, m:"Jinan", d:[],
+  kaynak:"VARLIK: CHGIS (Harvard-Fudan China Historical GIS) hvd_85461, yillar 1352-1911; koordinat oradan. 1898 SOZLESMESI (GHDI belge 785, germanhistorydocs.org, okundu): kiralik alan korfez agzinin iki yakasi ve adalar; bu kent kiralik alanda sayilmaz. ZINCIR Jinan'dan devralindi (Shandong eyalet merkezi; gunlerin kaynagi Jinan kaydinda). BEYANLI YAKLASIKLIK: kente ozgu gecis gunu aranmadi; 1914-1922 ve 1937-1945 Japon isgali yazilmadi. CHGIS'te 1264-1352 araligi icin kayit yok (hvd_85460: 596-1264); bu dilimde yerin idari statusu BEYANLI YAKLASIKLIK.",
+  s:[{f:"1281-01-01", t:"1368-09-14", d:"yuan-hanedani"},
+     {f:"1368-09-14", t:"1644-06-06", d:"ming-hanedani"},
+     {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani"},
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti"},
+     {f:"1949-10-01", t:"2000-12-31", d:"cin-halk-cumhuriyeti"}] },
+
+{ ad:"Gaomi", tur:"sehir", lat:36.3854, lon:119.7526, g:0, k:4, m:"Jinan", d:[],
+  kaynak:"VARLIK: CHGIS (Harvard-Fudan China Historical GIS) hvd_85499, yillar 623-1911; koordinat oradan. 1898 SOZLESMESI (GHDI belge 785, germanhistorydocs.org, okundu): kiralik alan korfez agzinin iki yakasi ve adalar; bu kent kiralik alanda sayilmaz. ZINCIR Jinan'dan devralindi (Shandong eyalet merkezi; gunlerin kaynagi Jinan kaydinda). BEYANLI YAKLASIKLIK: kente ozgu gecis gunu aranmadi; 1914-1922 ve 1937-1945 Japon isgali yazilmadi.",
+  s:[{f:"1281-01-01", t:"1368-09-14", d:"yuan-hanedani"},
+     {f:"1368-09-14", t:"1644-06-06", d:"ming-hanedani"},
+     {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani"},
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti"},
+     {f:"1949-10-01", t:"2000-12-31", d:"cin-halk-cumhuriyeti"}] },
+
+{ ad:"Zhucheng", tur:"sehir", lat:35.9935, lon:119.4040, g:0, k:4, m:"Jinan", d:[],
+  kaynak:"VARLIK: CHGIS (Harvard-Fudan China Historical GIS) hvd_85368, yillar 598-1911; koordinat oradan. 1898 SOZLESMESI (GHDI belge 785, germanhistorydocs.org, okundu): kiralik alan korfez agzinin iki yakasi ve adalar; bu kent kiralik alanda sayilmaz. ZINCIR Jinan'dan devralindi (Shandong eyalet merkezi; gunlerin kaynagi Jinan kaydinda). BEYANLI YAKLASIKLIK: kente ozgu gecis gunu aranmadi; 1914-1922 ve 1937-1945 Japon isgali yazilmadi.",
+  s:[{f:"1281-01-01", t:"1368-09-14", d:"yuan-hanedani"},
+     {f:"1368-09-14", t:"1644-06-06", d:"ming-hanedani"},
+     {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani"},
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti"},
+     {f:"1949-10-01", t:"2000-12-31", d:"cin-halk-cumhuriyeti"}] },
+
+{ ad:"Laiyang", tur:"sehir", lat:36.9712, lon:120.7058, g:0, k:4, m:"Jinan", d:[],
+  kaynak:"VARLIK: CHGIS (Harvard-Fudan China Historical GIS) hvd_85384, yillar 923-1911; koordinat oradan. 1898 SOZLESMESI (GHDI belge 785, germanhistorydocs.org, okundu): kiralik alan korfez agzinin iki yakasi ve adalar; bu kent kiralik alanda sayilmaz. ZINCIR Jinan'dan devralindi (Shandong eyalet merkezi; gunlerin kaynagi Jinan kaydinda). BEYANLI YAKLASIKLIK: kente ozgu gecis gunu aranmadi; 1914-1922 ve 1937-1945 Japon isgali yazilmadi.",
+  s:[{f:"1281-01-01", t:"1368-09-14", d:"yuan-hanedani"},
+     {f:"1368-09-14", t:"1644-06-06", d:"ming-hanedani"},
+     {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani"},
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti"},
+     {f:"1949-10-01", t:"2000-12-31", d:"cin-halk-cumhuriyeti"}] },
+
+{ ad:"Rizhao", tur:"sehir", lat:35.4280, lon:119.4547, g:0, k:4, m:"Jinan", d:[],
+  kaynak:"VARLIK: CHGIS (Harvard-Fudan China Historical GIS) hvd_1069, yillar 0-1911 (hvd_85651); koordinat oradan. 1898 SOZLESMESI (GHDI belge 785, germanhistorydocs.org, okundu): kiralik alan korfez agzinin iki yakasi ve adalar; bu kent kiralik alanda sayilmaz. ZINCIR Jinan'dan devralindi (Shandong eyalet merkezi; gunlerin kaynagi Jinan kaydinda). BEYANLI YAKLASIKLIK: kente ozgu gecis gunu aranmadi; 1914-1922 ve 1937-1945 Japon isgali yazilmadi.",
+  s:[{f:"1281-01-01", t:"1368-09-14", d:"yuan-hanedani"},
+     {f:"1368-09-14", t:"1644-06-06", d:"ming-hanedani"},
+     {f:"1644-06-06", t:"1912-02-12", d:"qing-hanedani"},
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti"},
+     {f:"1949-10-01", t:"2000-12-31", d:"cin-halk-cumhuriyeti"}] },
+
 // Qingdao — Almanya 6 Mart 1898'de 99 yıllığına kiraladı ve şehri kurdu
 // (kur:). Japonya 7 Kasım 1914'te aldı, 10 Aralık 1922'de Çin'e iade etti.
 // Bu, dosyadaki tek ALMANYA penceresidir ve renkler.py'de tanımlıdır.
