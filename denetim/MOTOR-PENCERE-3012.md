@@ -142,3 +142,30 @@ Ortadoğu'da bayrağın doldurduğu alan azaldı, ama bayraktan sonra kalan boş
 - Altı renk ayrıldı: komşu çakışması 5 → 0, aynı hex 1 → 0.
 
 **Açık kalan:** İtalya ve Hessen kutularında boşluk önceki ölçümden büyük (1282'de 77.985, 1600'de 5.915 km²). Baktığım parçaların bir bölümü Steyr ve Worms gibi BIT-YASAYAN boşluklarına düşüyor; bunları `bit-yasayan2-3012` dolduruyor. O dal birleşince yeniden ölçülmeli; bugünkü uçta yedi `yerlesimler_*` dosyasında çatışıyor.
+
+## 7. `birlesik-3012`nin son ucu (76507609a) ile yinelenen ölçüm (30.12.2026, akşam)
+
+Beş veri dosyasındaki çatışmada birleşik esas alındı; İznik, Tuggurt, Merkab ve el-Vâdî dilimleri korundu. Kutular `eff8cddf3` verisiyle koşuldu (sonraki commit yalnız beş kronoloji maddesi ekler). **Tam koşu ve tam `denetle` yapılmadı.**
+
+| Kutu | Gün | Bayrakla dolan boşluk, km² (6. bölüm) |
+|---|---|---|
+| Ortadoğu, `MOTOR_BIT_DEVIR` | 1300 · 1600 · 1850 · 1914 | 161.774 (161.599) · 192.879 (192.626) · 115.273 (115.361) · 110.014 (110.094) |
+| Kuzey Afrika, aynı | 1450 · 1600 · 1835 · 1850 | 8.585 (yeni gün) · 21.458 · 22.029 · 22.029 (değişmedi) |
+| Güney Amerika, aynı | 1750 · 1812, 1814, 1818 · 1850 · 1914 | 38.382 (38.342) · 26.628 (yeni günler) · 5.607 (5.606) · 59.577 (59.473) |
+| Orta Amerika, aynı | 1300 · 1600 · 1850 | 191.922 · 223.676 · 13.731 (değişmedi) |
+| Kuzey Amerika, aynı | 1300 · 1750 · 1850 | 0 · 0 · 0: bayrak bu günlerde hiçbir şeyi değiştirmiyor |
+| Anadolu, `MOTOR_MERKEZ_AYNI_SAHIP` | 1080 · 1210 · 1228 | 88.000 · 73.514 · 77.058 (değişmedi) |
+| Ortadoğu, aynı | 1228 | 137.067 (değişmedi) |
+
+Güney Amerika kutusunun kuzey kenarı 8°K'den 12°K'ye alındı (Venezuela için); toplam boşluğu 6. bölümle karşılaştırılamaz.
+
+- **Venezuela:** 1812'de Caracas, Valencia, Mérida, Barinas, Guanare, Carora cumhuriyette, Angostura İspanya'da; Ocak 1814'te Caracas, Valencia, Mérida; 1818'de yalnız Angostura. Haritada `venezuela-cumhuriyeti` çizim adıyla görünür.
+- **Seâlibe:** 1450'de 3.419 km².
+- **İtalya kutusu:** 1282 boşluğu 77.985 → 71.619, 1814 boşluğu 31.462 → 23.591 km². **Hessen kutusu değişmedi** (1600: 5.915); Worms hâlâ beyanlı boşluk (`bit-yasayan3-3012`).
+- **Herat:** 1850'de 132.596 → 131.604 km².
+
+**Kapalı boşluk (`MOTOR_DOLGU_KBK`):** yedi yapay sınama geçti; Koşu 1228 kesitlerinde 1850 · 1890 · 1914 · 1960 için 0 · 62 · 67 · 72 parça, dolu toprakla çakışma 0. Kudüs-Gazze parçası (11.820 km²) sürüyor.
+
+**Kırıntı (`MOTOR_KIRINTI`):** dokuz yapay sınama geçti; 1453, 1657, 1850, 1914 ve 2000 kesitlerinde toprağını yitiren yerleşim 0, boş kalan en çok 0,2 km². Kesitler Koşu 1228'indir; motorun içinde koşulmadı.
+
+**Dolgu yayı (`MOTOR_DOLGU_YAY=8`):** bu ucun kutu gövdeleriyle, izgara ve duvar olmadan. 80 km'den uzun düz serbest kenar Anadolu 1080'de 4 → 0, Ortadoğu 1600'de 13 → 0 (en uzunu 198 → 63 km). Dolgu alanı Anadolu'da 271.974 → 274.208, Ortadoğu'da 140.479 → 138.531 km². 40-80 km arası kenar sayısı artar (Ortadoğu 8 → 58), çünkü uzun kirişler bölünür.
