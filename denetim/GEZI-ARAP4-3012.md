@@ -114,13 +114,13 @@ Kaynaklar (tam metin indirildi, OKUNDU): Toynbee, Survey of International Affair
 Düzeltilenler:
 
 - Türabe, Hurma 1916-1919: künyede olmayan `hicaz` kimliği → hicaz-kralligi.
-- Tâif'in Suûdîlere geçişi 1925-12-19 → 1924-09-05. Râbiğ 1925-12-19 ve Kunfüze 1924-01-01 → 1924-10-16 (Mekke'nin günü, beyanlı). Medine → 1925-12-05. Yenbu ve Bedir → 1925-12-21. Hayber 1925-12-19 ve Teymâ 1921-11-02 → 1922-06-21 (yaz 1922, beyanlı).
+- Tâif'in Suûdîlere geçişi 1925-12-19 → 1924-09-08 (TDV). Râbiğ 1925-12-19 ve Kunfüze 1924-01-01 → 1924-10-16 (Mekke'nin günü, beyanlı). Medine → 1925-12-05. Yenbu ve Bedir → 1925-12-21. Hayber 1925-12-19 ve Teymâ 1921-11-02 → 1922-06-21 (yaz 1922, beyanlı).
 - el-Vech 1918-01-01 → 1917-01-01 (ay). Yenbu'daki 1803-1805 çift sahip çakışması giderildi.
 - Ebhâ: İdrîsî 1919-1922 dilimi kaldırıldı; Âiz 1918-10-30..1920-06-21, sonra Suûdî. aiz künyesinin bitişi ve m-017439, m-017681, m-029088 buna göre düzeltildi; m-029309 (aynı olayın 1922 günlü eşi) silindi.
 - Hudeyde: 1918-10-30..1921-01-31 İngiliz işgali (hukuken Osmanlı), 1921-01-31..1925-03-27 İdrîsî, sonra Yemen. Eskiden 1918'de doğrudan Yemen oluyordu.
 - Hudeyde, Moha, Zebîd: 1833-1840 Mısır, 1840-1849 Ebû Arîş Şerifliği (tâbi) eklendi.
 - Necid: Hurşid Paşa'nın 1837-1840 (Lahsâ kıyısı 1839-1840) idaresi eklendi. Kasîm 1744 → 1770, Şakrâ ve Necid içi 1744 → 1755. Kasîm'in Mısır'dan Türkî'ye geçişi 1824 → 1827. Reşîdî'den Suûdî'ye: Şakrâ 1902 → 1903, Uneyze → 1904-03, Büreyde → 1904-06.
-- Necran 1934-05'ten sonra boşluk → Suudi Arabistan (Tâif Antlaşması).
+- Necran 1934-05-20'den sonra boşluk → Suudi Arabistan (Tâif Antlaşması).
 - m-017038 (İngiltere-İbn Suûd anlaşması) 1915-01-01 → 1915-12 (metni zaten Aralık diyordu). m-027974 1871-01-01 → 1871-07-15.
 
 Kendi örneklemim (KASA kalıbı; tohum 30122026, 118 kayıttan 10): VAR 4 (Yenbu 1925, Büreyde 1827, Uneyze 1837 ve 1904) · BEYANLI 5 (Necid içi 1840, Lahsâ ve Ukayr 1839, Zebîd 1635, Şakrâ 1824) · AÇILAMADI 1 (Menfûha, dayanağı TDV) · YANLIŞ 0. Örneklemden önce 12 değişmiş dilim kaynaksızdı; hepsine kaynak ya da beyan yazıldı.
@@ -159,7 +159,7 @@ Yemen:
 
 Fas:
 
-- Merakeş 1549 → 1524; Sûs ve Dra 1549 → 1536-06-19; Tâfilelt 1539 Sa'dî, 1659 → 1641 Alevî.
+- Merakeş 1549 → 1524; Sûs ve Dra 1549 → 1536-07-28; Tâfilelt 1537 Sa'dî, 1659 → 1641 Alevî.
 - Fas, Tâze, Sefrû: 1554 Sâlih Reis seferi `v:` olarak eklendi (Vattâsî Ebû Hassûn, bitiş 23 Eylül 1554, TDV).
 - Bâdis: 1508 İspanya, 1522 Vattâsî, 1554-05..1564 Osmanlı garnizonu (`d:`).
 
@@ -189,13 +189,13 @@ MOTOR LİSTESİ (ek 2): Tanca Uluslararası Bölgesi (1923-1956) künyesi yok; h
 ### Karelerden çıkan son düzeltmeler
 
 - Ifni 1934-04-06..1969-05-13 İspanya (García Pimentel 2025; BOE 134/1969).
-- Şendî, Dâmer, Kabûşiyye 1821-03-27, Şereyk 1821-03-05 (English 1822): Berber'den iki ay önce Mısır'a geçmiş görünüyorlardı.
+- Şendî, Dâmer, Kabûşiyye 1821-03-28, Şereyk 1821-03-05 (English 1822): Berber'den iki ay önce Mısır'a geçmiş görünüyorlardı.
 - Katye ve Feremâ Fransız işgali 1798-07-10 → 1799-02-04, en geç gün (Berthier 1800 s. 45-47).
 - Nühûd 1885-01-26 → 1883-01-19 Mehdî (abi merkez Ubeyyid). Kesela 1940-07-04..1941-01-18 İtalyan işgali (London Gazette 37609, 37645).
 - Tellülkebîr ve Îmbâbe'de İngiliz işgali 1923-10-29 → 1922-02-28, öteki Mısır noktalarıyla aynı.
 - Yeni nokta Aynussafrâ (1845 Lalla Mağniye, md. 5): Fîgîg'in toprağı Cezayir içine taşıyordu.
 - Aousserd 1976-02-26..1979-08-10 Moritanya payı (UNTS 1035 No. 15406).
-- Fas 1549-01-01 → 1549-01-31 (25 kayıt, merini künyesinin sonu dahil): iki nokta bir ay geç değişiyordu.
+- Fas 1549-01-01 → 1549-01-31. Aynı gün toplu olarak 25 kayda yazılmıştı; bu yanlıştı, aşağıdaki düzeltme turunda yer yer ayrıldı.
 - Madde günleri: m-027119 1821-06-14, m-028211 1884-02-18, m-028212 ve m-016286 1884-05-20, m-016263 1883-12, m-028177 1882-09-08 (saldırı püskürtüldü, "ele geçirdi" değil), m-029621 1940-07-04, m-029653 1941-01-18, m-031524 1991-02-26.
 - Kamera: Tarfaya, Ifni, Yeşil Yürüyüş, Madrid, 1976 ve 1979 maddeleri Rabat ya da Madrid yerine olay yerine bakar.
 
@@ -208,3 +208,38 @@ Bakılmadı (kare açılmadı, verisi kaynakla kısmen düzeltildi): eyyubi-yeme
 Yarım yüklenen kareler (sınır değerlendirmesinde kullanılmadı): guney-yemen 1967-11-30, yemen-cumhuriyeti 1990-05-22 (öteki iki takımda tam görüldü), cezayir 1962-07-05. 1962-07-05 yeniden çekildi, doğru. 1967-11-30 ikinci çekimde de yarım kaldı (kamera Aden yerine Kemeran'da, dolgu eski devirden); veride odak Aden'dir, kare değerlendirilmedi. Site Koşu 1228'dedir; bu daldaki yeni maddeler "MADDE YOK" verir.
 
 Haritada görünen ama veride kapalı boşluklar (koşu bekliyor): Kudüs güneyi (Birüssebi, Masada), Kordofan 1786-1821, Kuveyt 1990 işgali.
+
+### Düzeltme turu (bağımsız örneklem ORNEK-ARAP-3012 sonrası)
+
+Bağımsız örneklem dalı geçirmedi. Her kayıtta kaynak yeniden açıldı.
+
+- Şendî, Dâmer, Kabûşiyye ve m-943386: 1821-03-28 (English s. 117, 23 Cemâziyelâhir; önceki okuma 22 idi).
+- 1549 Fas grubu tek tek (kaynak: Castries, Espagne I; el-Ufrânî):
+
+| Yer | Gün | Dayanak |
+|---|---|---|
+| Benî Mellâl | 1545-09-01 | Vâdidernâ savaşı |
+| Miknâs | 1547-08-20 | en geç gün |
+| Selâ, el-Arâiş, Kasrülkebîr, Şefşâven, Tıtvân | 1547-11-04 | en geç gün |
+| Rabat, Mamûra, Tamesna, Dârülbeyzâ, Vezzân | 1547-11-04 | abi merkez, beyanlı |
+| Sefrû, Hunayfire | 1549-01-11 | en geç gün |
+| Fas, Fîgîg, Beşşâr | 1549-01-31 | Fas okundu; öteki ikisi beyanlı |
+| Tâze, Vecde | 1549-03-01 | ay; Vecde'de 1548-04-19'dan Zeyyânî |
+| Bâdis, el-Hüseyme | 1549-04-17 | Hüseyme beyanlı |
+| Debdû | 1550-07-12 | 1549'dan beri beyanlı boşluk (yerel emirlik) |
+| Tinğîr, Sicilmâse | 1537-01-01 | yıl |
+
+- 1554 Vattâsî dönüşü: Fas ve Sefrû 9 Ocak 1554, Tâze 16 Aralık 1553.
+- Tuvât, Gûrâre, Tîdîkelt, Reggân, Benî Abbâs: Sa'dî fethi 1581-02-05 (el-Ufrânî, hicrî yılın ilk günü); öncesi 1501'den beyanlı boşluk.
+- Vav, Deym Zübeyr, Meşra er-Rek, Rumbek, Tonc: Fransa `s:` yerine `isg:`; Mehdî sonrası ara beyanlı boşluk.
+- Berber (m-016286, m-016296): 20 Mayıs 1884, Gleichen s. 249.
+- İkizler: m-943316, 943318, 943320, 943323, 943361 geri alındı, kaynakları eski maddelere taşındı. Yeni m-943389..943394.
+
+Kendi örneklemim (tohum 41221, düzeltilenlerin dışından 12 + yedek 1): VAR 6 (Uneyze ve Büreyde 1827, Doha 1868, m-943331, Katye 1799, Hartum 1898) · BEYANLI 3 (Tonc, Tinmel, m-943321) · AÇILAMADI 1 (m-943313, B.R. 527 elde yok) · YANLIŞ 3, düzeltildi:
+
+- Tarûdant ve Tîznît 1536-06-19, antlaşmaya yol açan savaştan önceydi → 1536-07-28; aynı günü taşıyan yedi kayıt ve m-010979 birlikte.
+- Uneyze'de Mısır işgali 1840-05'te bitiyordu; Lorimer s. 1174 Kasîm'i 1842'ye kadar verir → 1842 (Uneyze, Büreyde, m-943394). Lorimer'in gövdesi 1843 der, çelişki defterinde.
+
+Yanlış çıktığı için ikinci örneklem (tohum 90317, 14 kayıt): VAR 7 (m-016263, m-943360, m-943334, m-943343, m-943376, Medine 1925, Manama 1783) · BEYANLI 5 (Şakrâ 1755, Tokar 1865, Derûdeb iki dilim, Nühûd) · AÇILAMADI 2 (Necid içi ve Fas 1250, dayanakları TDV) · YANLIŞ 0. Tokar'ın 20 Şubat 1884 sonu (Royle) yeniden açılmadı.
+
+MOTOR LİSTESİ (ek 3): Debdû emîrliği (XV.-XVI. yy) künyesi ve rengi yok; nokta 1549-1550'de beyanlı boşluk.

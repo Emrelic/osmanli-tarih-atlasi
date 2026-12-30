@@ -1463,7 +1463,7 @@ window.DEVLETLER = [
   kaynak:"sadiler — f: TDV başlık «Fas’ta hüküm süren bir İslâm hânedanı (1511-1659)», gövde «Sûs bölgesinin cihad emîri olarak biat aldı (916/1511)» · «1541’de Agādîr’i ele geçirdi» — YIL. Eski f 1549 = Fas şehrine giriş, hanedanın doğumu değil (§3.5 sınıf ②: aynı polity sürüyor → künye genişletildi) · KUNYE-DORT 19 Eyl 2026",
   kronoloji:[
     { kimlik:"m-024937", odak_yer:["Fas"], t:"1511-01-01", tur:"kurulus", b:"Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)", kaynak:"yıl künyeden: TDV «Sa'dîler»: 916/1511 [yalnız yıl teyitli; gün teyitsiz]" },
-    { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-31", tur:"toprak-kazanc", kaynak:"TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549 · gezi-arap4 30.12.2026", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
+    { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-31", tur:"toprak-kazanc", kaynak:"TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 (OKUNDU) · gezi-arap4 30.12.2026", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
     { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-03-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." },
     { kimlik:"m-025772", odak_yer:["Fas"], t:"1659-01-01", tur:"son", b:"İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)", kaynak:"yıl künyeden: TDV «Sa'dîler» (1511-1659) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
@@ -5327,8 +5327,8 @@ window.DEVLETLER = [
 // ================================================================================
 
 { id:"merini", ad:"Merînî ve Vattâsî Fas Krallığı", tur:"krallik", bolge:"kuzey-afrika",
-  ic_not_t:"29 Ekim 2026 (DENETIM-MAGRIB, kaynak taraması; değer DEĞİŞTİRİLMEDİ — ölçülemedi/karar bekliyor): t=1549 Vattâsî dönemi sonudur (Sâdîlerin Fas'ı alışı). TDV MERÎNÎLER başlığı '(1196-1465)' ve 'son buldu (869/1465)' der; TDV Vattâsîler 1471-1554, Britannica 1548 verir. Birleşik künye adı iki hanedanı kapsar; ad/kapsam bölünmesi (Vattâsîleri ayrı künye yapmak) renkler.py BOYALAR gerektirir. Sâdî f=1511 ile 1511-1549 örtüşmesi gerçektir (Sâdîler Sûs/Merakeş, Vattâsîler Fes).",
-  f:"1196-01-01", t:"1549-01-31", baskent:"Fas (Fez)", harita:"merini",
+  ic_not_t:"30 Aralık 2026 (gezi-arap4): t 1549-01-31 → 1549-04-17: Fas 31 Ocak 1549'da düştü, Ebû Hassûn Bâdis'te 17 Nisan 1549'a kadar tutundu (Castries, Espagne I, s. 143, 236); yalnız Bâdis ve el-Hüseyme bu son dilimi taşır. · 29 Ekim 2026 (DENETIM-MAGRIB, kaynak taraması; değer DEĞİŞTİRİLMEDİ — ölçülemedi/karar bekliyor): t=1549 Vattâsî dönemi sonudur (Sâdîlerin Fas'ı alışı). TDV MERÎNÎLER başlığı '(1196-1465)' ve 'son buldu (869/1465)' der; TDV Vattâsîler 1471-1554, Britannica 1548 verir. Birleşik künye adı iki hanedanı kapsar; ad/kapsam bölünmesi (Vattâsîleri ayrı künye yapmak) renkler.py BOYALAR gerektirir. Sâdî f=1511 ile 1511-1549 örtüşmesi gerçektir (Sâdîler Sûs/Merakeş, Vattâsîler Fes).",
+  f:"1196-01-01", t:"1549-04-17", baskent:"Fas (Fez)", harita:"merini",
   ozet:"Muvahhidler'in Zenâte kökenli vezirliğinden bağımsızlaşan, Fas'ı başkent yapan Berberî hanedan; Endülüs Nasrî Krallığı'na destek verdi, Portekiz'in kıyı şehirlerini almasıyla zayıflayıp Vattâsî vezirlerine, sonra Sâdîlere devretti (bkz. [[fas]]). (kaynak: TDV, madde: meriniler)",
   kaynak:"meriniler",
   kronoloji:[
@@ -5337,7 +5337,7 @@ window.DEVLETLER = [
     { kimlik:"m-023866", odak_yer:["Fas"], t:"1340-01-01", tur:"savas", b:"Rio Salado'da Kastilya-Portekiz ittifakına yenilip Endülüs'e müdahalesi zayıfladı" },
     { kimlik:"m-024393", odak_yer:["Fas"], t:"1415-01-01", tur:"toprak-kayip", b:"Portekiz Septe'yi (Ceuta) aldı, kıyı şehirleri kaybı başladı" },
     { kimlik:"m-024698", odak_yer:["Fas"], t:"1471-01-01", tur:"bolunme", b:"Vattâsî ailesi (eski Merînî vezirleri) fiilî iktidarı ele geçirdi" },
-    { kimlik:"m-025213", odak_yer:["Fas"], t:"1549-01-31", tur:"son", kaynak:"TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549 · gezi-arap4 30.12.2026", b:"Sâdîler Fas'ı alarak hanedana son verdi", ic_not_b:"eski b: Sâdîler Fas'ı alarak hanedana son verdi (bkz. [[fas]])" }
+    { kimlik:"m-025213", odak_yer:["Fas"], t:"1549-01-31", tur:"son", kaynak:"TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 (OKUNDU) · gezi-arap4 30.12.2026", b:"Sâdîler Fas'ı alarak hanedana son verdi", ic_not_b:"eski b: Sâdîler Fas'ı alarak hanedana son verdi (bkz. [[fas]])" }
   ]
 },
 { id:"kuveyt", ad:"Kuveyt (Sabah Şeyhliği)", tur:"devlet", bolge:"arabistan",
