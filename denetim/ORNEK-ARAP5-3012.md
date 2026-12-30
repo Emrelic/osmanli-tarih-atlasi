@@ -64,3 +64,40 @@ Mart 1728 alınışı doğru (Miles I s. 249). Miles "yaklaşık üç yıl" der 
 ## Sınırlar
 
 Mercier, Cour, Nozhet, Miles, Lorimer, Bernard, Wavell, Guillain ve Meakin metinleri diskteki OCR kopyalarından okundu; yazarın kopyalarıdır, okuma ayrıdır. FRUS ve Kanada sayfaları yeniden indirildi. TDV'ye istek gönderilmedi. `denetle`, `paketle`, `push_kapisi` koşturulmadı.
+
+## Yeniden örneklem: dade675f4 (30.12.2026)
+
+Evren 411698875..dade675f4. Tohum 30122027, 14 yeni kayıt (ilk örneklemdeki yerler ve düzeltilen altılı dışarıda) + düzeltilenlerden 6.
+
+**Karar: GİRER.** VAR 7 · BEYANLI 12 · AÇILAMADI 1 · BEYANSIZ 0 · YANLIŞ 0 (toplam 20).
+
+| Kayıt | Hüküm | Okunan |
+|---|---|---|
+| Mâtir hafsi 1348-07 | BEYANLI | Mercier II s. 294-296; şehrin kendi günü yok, Kayrevan ve Sûse'den |
+| Verzâzât fas 1659 | BEYANLI | Cour böl. 10 / Nozhet böl. 78; çelişki artık kayıtta ve defterde |
+| Bicâye merini 1347-09-15..1348-06 | BEYANLI | Mercier II s. 296: Haziran-Temmuz 1348 |
+| m-016799 Rabat ve Selâ 1911-07-19 | AÇILAMADI | tek kaynak TDV, istek gönderilmedi (aşağıdaki not) |
+| m-943735 Oran 1349-07 | VAR | Mercier II s. 300: Temmuz-Ağustos |
+| Batna merini 1357-07..1360-07 | BEYANLI | Mercier II s. 315, 327 (Kostantîne) |
+| Azemmûr fas 1668-07-01 | BEYANLI | Mercier III s. 271 (Merakeş) |
+| m-943712 vahalar 1916-02 | VAR | Wavell s. 38 |
+| Nuveybi isg israil 1956-11-05..1957-03-08 | BEYANLI | FRUS XVI belge 472; Kanada UNEF I |
+| Îfnî fas 1670 | BEYANLI | Mercier III s. 271-272 |
+| Sebte granada 1384-04..1387-02 | VAR | Mercier II s. 362, 366 |
+| Benî Abbâs fas 1641 | BEYANLI | Cour böl. 9 |
+| Setif hafsi 1360-07 | BEYANLI | Mercier II s. 327: Temmuz-Ağustos |
+| Tâka resuli 1281..1396 | VAR | Miles II s. 506-509 |
+| Kayrevan 1348-07 | BEYANLI | Mercier II s. 294-296 |
+| Kafsa 1349-10 | BEYANLI | Mercier II s. 300-301: yaz sonu ile yıl sonu arası |
+| Tilimsan 1348-09 | VAR | Mercier II s. 298: Eylül sonu |
+| Milyâne 1351 (grup) | VAR | Mercier II s. 305-306 |
+| Merakeş 1668-07-01 | BEYANLI | Mercier III s. 271; ay metinde yok |
+| Bahriye isg ..1916-02-01 | VAR | Wavell s. 38 |
+
+İlk turdaki üç kusur kapandı: 1348-04-10 ucu değişen hiçbir noktada kalmadı; Milyâne, Şerşel, Medea, Tenes ve Şelif'in kaynağı 1351'i anlatıyor; beş vahada bitiş kaynağı yazılı.
+
+Engel olmayan notlar:
+- **Rabat 1911:** Bernard (1916), Moinier'nin 9 Temmuz 1911'de Rabat'a "döndüğünü" yazar; Fransızlar 19 Temmuz'dan önce de orada görünüyor. TDV günüyle çelişebilir, çelişki defterine yazılmalı.
+- **m-943717 ve m-943725'in silinmesi:** kalan m-023750 ve m-024939 `devletler.js`tedir. `denetle.py` Değişmez 2 maddelerini yalnız `olaylar*.js` ve `kronoloji_sinir*.js`ten okur (`olaylari_yukle`); Manama 1320 ve Sokotra 1511 kırılmaları denetimde maddesiz görünebilir. Ölçülmedi.
+- 1320 yılı için m-023750'ye eklenen Miles yalnız Hürmüz sahipliğini gösterir, yılı vermez; yıl hâlâ Iranica'ya dayanıyor.
+- Örtüşen dilim yok. 16 dizi hâlâ tarih sırasında değil (Mısır, Sina ve Körfez).
