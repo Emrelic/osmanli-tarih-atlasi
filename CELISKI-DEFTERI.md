@@ -1990,3 +1990,9 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Medine: Survey 1925 I s. 306 ve TDV 5 Aralık 1925 · Chronology eki 6 Aralık. Seçilen: 5 Aralık. KAPALI.
 - Cevf: TDV 1921 · Philby 1930 s. 287: 1922 yazından sonra. TDV yılı kaldı. AÇIK.
 - Tâif Antlaşması: atlas künyesi 14 Haziran 1934 · B.R. 527 s. 302: Mayıs 1934. Necran için Mayıs 1934 (ay) yazıldı. AÇIK.
+## Ç-YEMEN-UMMAN-FAS (30 Aralık 2026, gezi-arap4)
+- San'a'nın Osmanlı elinden çıkışı: atlas 1635 (TDV yemen, bütün eyalet) · B.R. 527 s. 255-256: 1629. Şehir için 1629, kıyı için 1635 yazıldı. KAPALI.
+- Maskat'ın Portekiz'den alınışı: TDV yıl düzeyinde ayrışır (1620/1650) · Lorimer I/1 s. 402: 23 Ocak 1650. Seçilen: 1650-01-23. KAPALI.
+- Zebîd'in Memlüklere geçişi: TDV Tâhirîler Şevval 922 (Kasım 1516) · m-010605 hakemliği 20 Haziran 1516. Künye maddesi m-024977 hakemli güne çekildi. KAPALI.
+- Fas'ın Sa'dîlerce geri alınışı: TDV aynı yıl (1554) · Grammont s. 82: Bicâye seferi (1555) sürerken. 1555-01-01 üst sınır yazıldı. AÇIK.
+- Bahreyn'in Umman'ca alınışı: Lorimer 1717 · öteki anlatılar 1718. Veri yazılmadı. AÇIK.

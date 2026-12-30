@@ -132,3 +132,53 @@ Dokunulmadı:
 - Akabe'nin 1946 öncesi yok. Survey 1925 s. 342: Hicaz elinde tuttu, İngiltere 1925 Haziran'ından sonra Şarkî Ürdün'e bağladı. Ürdün hatları başka ajanda olduğu için yazılmadı.
 - Ebhâ 1281-1871'de Zeydî Yemen görünüyor; 1830'lardan sonra Âiz ailesi yönetiyordu (künye 1918'de başlıyor) → KÜNYE LİSTESİ.
 - 1848'de Osmanlı kaymakamlığını kabul eden II. Suûdî devleti haritada bağımsız; tâbilik kararı ayrıca verilmeli.
+## Sekizinci kol: Sudan, Umman, Körfez, Yemen'in kalanı, Fas
+
+Kaynaklar (tam metin, OKUNDU): Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905); Lorimer, Gazetteer of the Persian Gulf I/1 (1915); B.R. 527 Western Arabia and the Red Sea (1946); Meakin, The Moorish Empire (1899); Grammont, Histoire d'Alger sous la domination turque (1887). Düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
+Sudan:
+
+- Mehdî'ye geçiş tek gündeydi (1885-01-26), şehir şehir ayrıldı: Sennar 1885-08-19, Kesela 1885-07-30, Kadârif 1884-04-01, Berber 1884-05-20, Dongola hattı 1885-06-15.
+- 1896-1898 yeniden alınış `isg: ingiltere` olarak yazıldı (Dongola hattı 1896, Berber 1897, Hartum 1898); hukukî sahip 19 Ocak 1899'da değişir. Kesela 1894-07-17..1897-12-25 İtalyan işgali.
+- Sevâkin kıyısı 1865'te Mısır'a bırakıldı (`d:` → `v:`); 1884'ten sonra İngiliz işgali.
+- Yukarı Nil ve Bahrülgazâl boştu: Fâşoda 1865, Sobat, Nâsir, Şembe, Bor 1874 sonu, Rumbek 1878-09, Vav 1878-12-05, Deym Zübeyr 1879-05-04 Mısır idaresi; Bahrülgazâl 1884-04-21 Mehdî, 1897-1899 Fransız; Fâşoda 1898-07-10..12-11 Fransız işgali.
+- Yeni nokta: Cîzân (Ebû Arîş kıyısı).
+
+Umman ve Körfez:
+
+- Suhâr 1643-11-07, Sûr 1648-10-31, Maskat 1650-01-23; Maskat 1738-1744 Afşar işgali. Buraymî'nin Suûdî ve Umman dilimleri 1800-1869. Zufâr 1804-1829 ve 1875-1879 beyanlı boşluk.
+- Re'sülhayme 1744-1820 beyanlı boşluk (Kāsimî künyesi yok). Abu Dabi, Şârika: `ingiltere` → trucial-states 1820-1971.
+- Manama 1783-07-28, 1810-11 Suûdî işgali. Doha 1825-1868 Bahreyn, 1868-09-12 Katar.
+
+Yemen:
+
+- Moha, Kemeran, Hudeyde 1281-1538'de Zeydî görünüyordu → Resûlî, 1454 Tâhirî, 1516 Memlük, 1517 Osmanlı adına Memlük beyleri (Zebîd zinciri, beyanlı).
+- San'a 1635 → 1629. Aden 1729-1839 Lahic, 1937-1963 Aden Kolonisi.
+- Lahic 1915-07-05..1918-10-30 Osmanlı işgali eklendi (B.R. 527 s. 290-291, 304). Haritada hiç yoktu.
+- Aden himayesinin içi boştu: Şebve yöresi 1904, Mehre içi 1886'dan sonra İngiliz himayesi.
+
+Fas:
+
+- Merakeş 1549 → 1524; Sûs ve Dra 1549 → 1536-06-19; Tâfilelt 1539 Sa'dî, 1659 → 1641 Alevî.
+- Fas, Tâze, Sefrû: 1554 Sâlih Reis seferi `v:` olarak eklendi (Vattâsî Ebû Hassûn, bitiş 1555 üst sınır, beyanlı).
+- Bâdis: 1508 İspanya, 1522 Vattâsî, 1554-05..1564 Osmanlı garnizonu (`d:`).
+
+Kendi örneklemim (kaynağın o sayfası açıldı, kesim başına 10 kayıt):
+
+| Kesim | VAR | BEYANLI | AÇILAMADI | YANLIŞ |
+|---|---|---|---|---|
+| Sudan ve Kızıldeniz | 3 | 6 | 1 (Arkîko, TDV) | 0 |
+| Umman, Körfez, Aden | 5 | 5 | 0 | 0 |
+| Fas | 5 | 3 | 2 (Bâdis 1549 ve Merakeş 1269, eski TDV kayıtları) | 0 |
+| Yukarı Nil | 7 | 3 | 0 | 0 |
+
+Örneklem dışında bulunan yanlış sayfa: Berber'in düşüşü Gleichen s. 250 değil s. 249; düzeltildi.
+
+Yapılmadı:
+
+- Kordofan'da Mehdî direnişi 24 Kasım 1899'a kadar sürdü; mehdi künyesi 1898-09-02'de biter (künye kararı).
+- fas künyesi 1659 sınırının bilerek tek günde tutulduğunu yazar. Meakin s. 135-138: Tâze 1664, Fas 1664-66, Merakeş 1668. Kademe Emre kararına bırakıldı.
+- Kemeran 1967'den sonra Güney Yemen; 1972'de Kuzey Yemen'e geçiş için okunmuş kaynak yok.
+- Yemen'in kuzeydoğu çölündeki küçük boşluk (1967-2000) açık not #303'ün alanında; yeni not açılmadı.
+
+MOTOR LİSTESİ (ek): Kāsimî (Re'sülhayme) şeyhliği, Zufâr yerel reislikleri, Şilluk krallığı künyeleri; "Yemen Zeydî İmamlığı" adı 1920'den sonra "Mütevekkilî Yemen Krallığı" olmalı (yılına göre ad); Abdülmelik'in 1576-1578 Osmanlı tâbiliği (Grammont s. 117-118) için sadi künyesinde `tabi`.
