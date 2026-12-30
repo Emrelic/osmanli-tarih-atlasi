@@ -41,3 +41,53 @@ VAR · YANLIŞ · BEYANLI · BEYANSIZ · AÇILAMADI. Kaynaklar indirilip ilgili 
 - F8: günler ayrılma kararı günleri; örneklemde imza günüyle fiilî gün karışıklığı görülmedi.
 - Tutarsızlık: 1821-09-15..1823-07-01 Antigua ve Nojpetén'de `guatemala`, Ciudad de Guatemala ve Jutiapa'da `__BOSLUK__`. Aynı ülke için tek karar gerekir.
 - Kapsam: San José, Puntarenas ve Limón 1823'te başlıyor, Cartago 1609'da. Kosta Rika'nın üç noktası 1823 öncesi boş.
+
+---
+
+# İkinci parça: gezi-karayip-3012 = 2024161a0 (tohum 30122031, 14 kayıt)
+
+Aralık b914d8e29..2024161a0. Evren: 13 yerleşim (11 Venezuela, 2 Guatemala), 14 madde (13'ünde ada odağı ya da metni, 1'i Barbados), künye `venezuela-genel-kaptanligi` t 1810-04-19 → 1821-06-24.
+Maddelerin çoğunda yalnız `odak_yer` değişti; gün ve metin önceden vardı. Karşılaştırma: maddesiz-3012 = c1ec243fe.
+
+## Örneklem
+
+| # | Kayıt | Okunan | Sonuç |
+|---|---|---|---|
+| 1-6 | Calabozo, Guanare, Caracas, Mérida, Carora, Angostura: 1777..1821-06-24 `venezuela-genel-kaptanligi` | Lombardi Boscán 2012: Cajigal 1813 sonrası, Morales son Capitán General; kralcı unvan sürüyor. LoC Venezuela 4.htm: 5 Temmuz 1811 bağımsızlık, 25 Temmuz 1812 teslim, 1813-14 İkinci, 1819 Angostura'da Üçüncü Cumhuriyet. Yurtsever dönemler «modellenmedi» diye beyanlı. Quintero-Almarza'yı bulamadım | BEYANLI |
+| 7 | Maracaibo, aynı dilim | Beyan kopya: 1811-14 cumhuriyeti Maracaibo için gösterilmiyor (Lombardi: vali Miyares 1811'de kralcı yetkili). Aynı makale cumhuriyetçilerin şehri **Ocak 1821**'de aldığını yazıyor; dilim 24.06.1821'e dek | BEYANLI (metin düzeltilmeli) |
+| 8 | Jutiapa 1821-09-15..1823-07-01 `guatemala` | Meksika dönemi beyanlı; ilk parçadaki tutarsızlık giderildi | BEYANLI |
+| 9 | m-030367, 1958-04-22 federal parlamento | Encyclopedia.com (yazarlı madde): Prenses Margaret, Port of Spain, 22 Nisan 1958 | VAR |
+| 10 | m-030904, 1973-07-04 Chaguaramas | CARICOM: dört hükûmet başkanı 4 Temmuz 1973. Atlasta `Chaguaramas` noktası var; odak orası olmalıydı | VAR |
+| 11 | m-029546, 1937-06-19 Fyzabad | National Trust: 19 Haziran 1937 | VAR |
+| 12 | m-039740, 1876 Barbados | EB 1911: «The proposed confederation of the Windward Islands in 1876»; Rüzgârüstü düzeltmesi doğru. Coulon tezi açılamadı, 17 Nisan bu turda doğrulanmadı | VAR (düzeltme) |
+| 13 | m-030809, 1970-04-22 asker isyanı | uca.edu 404; öteki kaynağı (Searchlight) isyanı olağanüstü hâl günüyle, 21 Nisan'la anlatıyor. Gün tartışmalı | AÇILAMADI |
+| 14 | m-030310, 1956-09-24 seçim | Tek kaynağı Britannica; kural gereği kaynak değil, beyan yok. Dal yalnız odağı değiştirdi | BEYANSIZ (eski) |
+
+**Sayı: VAR 4, BEYANLI 8, AÇILAMADI 1, BEYANSIZ 1, YANLIŞ 0. Örneklem eşiği geçer; hedefli Venezuela denetimi geçmez. Bu hâliyle GİRMEZ.**
+
+## Venezuela 1810-1821: koordinatör kararı iki dalda da yok
+
+| Dönem | Karar | karayip | maddesiz |
+|---|---|---|---|
+| 1810-04-19..1811-07-05 | İspanya | Genel Kaptanlık | İspanya |
+| 1811-07-05..1812-07-25 | cumhuriyet | Genel Kaptanlık | İspanya |
+| 1812-07..1813-08 | İspanya | Genel Kaptanlık | İspanya |
+| 1813-08-06..1814 | cumhuriyet | Genel Kaptanlık | İspanya |
+| Angostura 1817'den | cumhuriyet | Genel Kaptanlık, 1821-06-24'e dek | İspanya, 1819-12-17'den Büyük Kolombiya |
+
+- **Aynı yerin iki dalda farklı dilimi: 11 yer.** San Carlos de Río Negro, Carora, San Cristóbal, Caracas, Mérida, Maracaibo, Valencia, Barinas, Guanare, Calabozo: karayip `venezuela-genel-kaptanligi` 1821'e dek,
+  maddesiz 1810-04-19..1821-06-24 `ispanya`. Angostura: maddesiz ayrıca 1819-12-17'de Büyük Kolombiya'ya geçiriyor. Tabanda hepsi `ispanyol-peru` idi.
+- **karayip kendi içinde de çelişiyor:** Nuestra Señora de Caraballeda (Caracas'ın kıyısı) 1810-1821 `ispanya` kaldı, çevresi Genel Kaptanlık.
+  Künye 1821'e uzadı, ama künyedeki m-026910 «1810-04-19 … Genel Kaptanlık sona erdi» diyor.
+- **karayip seçilirse** 1810-04-19 kırılması yalnız Caraballeda'da kalır; maddesiz'in sınıra taşıdığı m-014617 (19 Nisan 1810) ve m-014843 (Angostura 1819) dayanaksızlaşır.
+- **Eksik künye:** `venezuela-cumhuriyeti` 1830-01-13'te başlıyor. Karar için 1811-1819 cumhuriyetlerine künye ya da ömür kararı gerekir.
+- **Günler:** 5 Temmuz 1811 ve 25 Temmuz 1812 LoC'de okundu. 6 Ağustos 1813 atlasta m-038979 (kaynağını bu turda açmadım). 1814'ün sonu için LoC «by September 1814» diyor, gün yok. Angostura 1817 için gün okuyamadım.
+  Cumhuriyet bütün noktalara yayılamaz: Maracaibo kralcı kaldı.
+- **Öneri:** Venezuela'yı tek dalda, maddesiz'in `ispanya` dilimleri üstüne cumhuriyet dönemleri eklenerek çözün; karayip'in 11 dilimi ve künye uzatması geri alınsın.
+
+## Birleştirme
+
+- `git merge-tree` çatışması dört dosyada: `devletler.js` 2, `yerlesimler_a78_amerika.js` 3, `yerlesimler_amerika.js` 3, `yerlesimler_nokta_amerika_0917.js` 3 blok.
+- **Aynı madde, iki gün:** m-027368 (Kosta Rika) maddesiz'de sınıra **1838-01-01** ile taşınmış, karayip'te 1838-11-14. Dachner'e göre doğrusu 1838-11-14; öbürü yeni kırılmayı karşılamaz.
+- İlk parçada yazılan m-027379 (1838-05-30) sorunu sürüyor.
+- Guatemala'nın iki düzeltmesi, Port of Spain odakları, Pelée ve Barbados metni sorunsuz; Venezuela ayrılırsa bunlar girebilir.
