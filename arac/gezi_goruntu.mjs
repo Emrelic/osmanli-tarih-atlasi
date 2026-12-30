@@ -45,14 +45,13 @@ const ac = async () => {
   const s = new WebSocket(ws); await new Promise(r => s.onopen = r);
   let id = 0; const bek = new Map();
   s.onmessage = m => { const d = JSON.parse(m.data); if (d.id) { bek.get(d.id)?.(d.result ?? d.error); bek.delete(d.id); } };
-  c = (method, params = {}) => new Promise(r => { const n = ++id, z = setTimeout(() => { bek.delete(n); r({ zamanAsimi: true }); }, 90000); bek.set(n, v => { clearTimeout(z); r(v); }); s.send(JSON.stringify({ id: n, method, params })); });
+  c = (method, params = {}) => new Promise(r => { const n = ++id; bek.set(n, r); s.send(JSON.stringify({ id: n, method, params })); });
   js = async e => { const r = await c("Runtime.evaluate", { expression: e, returnByValue: true, awaitPromise: true }); return r?.exceptionDetails ? "HATA " + (r.exceptionDetails.exception?.description || "").slice(0, 160) : r?.result?.value; };
   await c("Page.enable"); await c("Runtime.enable");
   await c("Emulation.setDeviceMetricsOverride", { width: 1200, height: 760, deviceScaleFactor: 1, mobile: false });
   await c("Page.navigate", { url: SITE });
-  for (const bas0 = Date.now(); Date.now() - bas0 < 90000;) { await bekle(1000); if (await js("typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA") === true) break; }
+  for (let i = 0; i < 90; i++) { await bekle(1000); if (await js("typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA") === true) break; }
   await bekle(6000);
-  if (await js("typeof olayaGit==='function'&&!!window.KOSU_DAMGA") !== true) { console.error("ÖLÇÜLEMEDİ: site yüklenmedi"); await bitir(2); }
   if (nesil === 1) console.log("koşu", await js("KOSU_DAMGA.no"), "· madde", L.length);
   await js(`(()=>{const e=document.createElement('div');e.id='gz-yazi';e.style.cssText='position:fixed;left:0;top:0;z-index:2147483647;background:#fff;color:#000;font:bold 15px sans-serif;padding:3px 6px;max-width:760px';document.body.appendChild(e);})()`);
 };
@@ -67,19 +66,17 @@ for (let i = 0; i < L.length; i++) {
     : `ODAK_AYARLA(${JSON.stringify(DEVLET)});const uy=x=>x.t===${JSON.stringify(m.t)}&&x.b.startsWith(${JSON.stringify(m.b)});
     let o=ODAK_GEZINTI.liste().find(x=>uy(x.m));
     if(!o){const d=window.DEVLETLER.find(x=>x.id===${JSON.stringify(DEVLET)}),k=(d.kronoloji||[]).find(uy)||(d.kronoloji||[]).find(x=>x.t===${JSON.stringify(m.t)});   // site aynı olayı başka başlıkla tutabilir
-    if(!k)return'MADDE YOK';o={gi:gunIdx(k.t),t:k.t,b:k.b,d:d,m:k};}   // panel süzgecinin elediği madde
+    // Künyeye inmeyen kronoloji*.js maddesi: dizinin kendisinden (yer_id · yer_kon onunla gelir).
+    const h=k||Object.keys(window).filter(x=>/^(KRONOLOJI|OLAYLAR)/.test(x)&&Array.isArray(window[x])).flatMap(x=>window[x]).find(x=>x&&x.t===${JSON.stringify(m.t)}&&String(x.b).startsWith(${JSON.stringify(m.b)}));
+    if(!h)return'MADDE YOK';o={gi:gunIdx(h.t),t:h.t,b:h.b,d:d,m:h};}   // panel süzgecinin elediği ya da sitede künyeye inmeyen madde
     // Odak her maddede o maddenin GÜNÜNDE yeniden kurulur: yeri olmayan devlet maddesinde site kamerayı oynatmaz.
     // O gün kurulamazsa (devletin toprağı yok) kurulabilen ilk maddenin karesi kullanılır ve liste.txt'ye yazılır.
     const dur=ms=>new Promise(r=>setTimeout(r,ms));
     const odakla=async gi=>{ODAK_AYARLA('__sifirla__');tarihAyarla(gi);await dur(100);harita.jumpTo({center:[0,0],zoom:1});ODAK_AYARLA(${JSON.stringify(DEVLET)});await dur(1700);return Math.abs(harita.getCenter().lng)>0.5||Math.abs(harita.getCenter().lat)>0.5};
     if(!await odakla(o.gi)){topraksiz=' · ODAK KAMERASI BU GÜNDE KURULAMADI (devletin toprağı yok olabilir)';for(const x of ODAK_GEZINTI.liste())if(await odakla(x.gi))break;}
     const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
-  const z = await js(`(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}
-    // Sefer maddelerinde site kamerayı harita sakinleşince (2-5 sn sonra) oynatır: merkez+zoom 1,5 sn sabit kalmadan
-    // çekilmez; kamera hiç oynamadıysa en az 5 sn beklenir. 30 sn tavan.
-    const konum=()=>harita.getCenter().toArray()+','+harita.getZoom(),t0=Date.now(),ilk=konum();let son=ilk,sabit=t0,oynadi=harita.getCenter().toArray()+''!==once;
-    for(;;){await new Promise(r=>setTimeout(r,200));const s=konum(),an=Date.now();if(s!==son){son=s;sabit=an;}if(s!==ilk)oynadi=true;
-      if(an-t0>30000)break;if((oynadi||an-t0>=5000)&&an-sabit>=1500&&!harita.isMoving()&&(harita.areTilesLoaded()||an-t0>9000))break;}
+  const z = await js(`(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
+    for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
     document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
     const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`);
   // Madde bulunamazsa ekranda önceki karenin başlığı kalır: resim yanlış maddeye ait sanılmasın.

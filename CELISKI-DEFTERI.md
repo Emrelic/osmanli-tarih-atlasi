@@ -1860,7 +1860,7 @@ kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle
 
 ## Ç-ISFAHAN-1722 — İsfahan'ın Mahmud Hotakî'ye geçiş günü (gezi-c, 30.12.2026)
 
-Matthee, Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim teslim, 25 Ekim Mahmud şehre girdi (Floor) · Iranica «ISFAHAN vii»: 23 Ekim düştü (IOR G/29/15) · atlas künye notu: TDV «safeviler» 10 Kasım (bu oturumda 403, okunmadı). Seçilen: 25 Ekim (m-013337 ile aynı). 21/23 farkı olayın hangi aşaması olduğuna bağlı.
+Matthee, Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim teslim, 25 Ekim Mahmud şehre girdi (Floor) · Iranica «ISFAHAN vii»: 23 Ekim düştü (IOR G/29/15) · atlas künye notu: TDV «safeviler» 10 Kasım (bu oturumda 403, okunmadı). Seçilen: 25 Ekim (m-013337 ile aynı). 21/23 farkı olayın hangi aşaması olduğuna bağlı. **Yerini Ç-ISFAHAN-1722-B aldı: 1722-11-10.**
 
 ## Ç-GILAN-1920 — Gîlân Sovyet Cumhuriyeti'nin ilanı: 4 / 5 / 9 Haziran 1920 (B-GEZI-IRAN-3012-14, 30.12.2026) — 5 Haziran
 DergiPark article-file/3141119 (Küçük Han biyografisi): 4 Haziran; aynı metin hükûmet beyannamesi için 8 Haziran der · K. A. Nejad, Slavic Review 82/2 (2023): 9 Haziran 1920. Künye ve harita 5 Haziran (künyenin Iranica atfı, bu turda okunmadı). Gün değiştirilmedi.
@@ -1925,3 +1925,6 @@ Treccani Dizionario di Storia «Ungheria»: «genn. 1946». Atlas 1 Şubat 1946.
 
 Bohemya: atlas 23.10.1526 (Habsburger.net atıflı); NDB «Ferdinand I.» 22.10.1526; Treccani «Boemia» 29.10.1526. İkinci akademik teyit okunmadı; atlas günü değişmedi.
 Macaristan: atlas 17.12.1526; NDB ve Pálffy Géza, Turul 84/1 (2011) (https://real-j.mtak.hu/20284/1/turul_2011_84_1_.pdf) 16.12.1526. Karar zaten verilmiş (devletler.js `macaristan-habsburg` ic_not, MACAIR 9.12.2026: 16 Aralık; TAŞIMA BEKLİYOR); bu turda taşınmadı.
+
+## Ç-ISFAHAN-1722-B — tek karar (gezi-iran2, 30.12.2026)
+İsfahan'ın Mahmud'a geçişi: TDV safeviler 10 Kasım (30 Muharrem 1135; m-013339) · CHI 7 25 Ekim (takvim belirsiz; okundu, 16.12) · Iranica 21/23/25 Ekim (403, okunmadı). KARAR: 16.12 hakem kararı geçerli, **1722-11-10** (TDV'ye karşı okunmuş ikinci bağımsız akademik kaynak yok). gezi-c-3012'deki `1722-10-25` galzay başlangıcı birleştirmede 1722-11-10'a çekilmeli; ikinci kaynak okunursa yeniden açılır.

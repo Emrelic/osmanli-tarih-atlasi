@@ -581,7 +581,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"celayirli", ad:"Celâyirliler", tur:"devlet", bolge:"iran",
-  f:"1340-01-01", t:"1431-01-01", baskent:"Bağdat → Tebriz", harita:"celayirli",
+  f:"1340-01-01", t:"1431-11-09", baskent:"Bağdat → Tebriz", harita:"celayirli",
   ozet:"İlhanlı çöküşünün ardından Irak ve batı İran'da kurulan Moğol asıllı hânedan; Bağdat'ı 1410'da Karakoyunlu Kara Yûsuf'a kaptırdıktan sonra Basra-Hille hattında sürünerek 1431'de tasfiye edildi. (kaynak: TDV, madde: celayirliler)",
   kaynak:"celayirliler",
   kronoloji:[
@@ -1249,6 +1249,8 @@ window.DEVLETLER = [
 },
 { id:"kibris-krallik", ad:"Kıbrıs Krallığı (Lüzinyan)", tur:"krallik", bolge:"anadolu",
   f:"1192-01-01", t:"1489-02-26", baskent:"Lefkoşa", harita:"lusignan",
+  // tabi: R. Yiğit, «Esaretin Bedeli», Tarih ve Gelecek 9/3 (2023), s.625-639, DOI 10.21551/jhf.1352013: 1424-1426 seferleri sonunda ada Memlûklerin haraçgüzârı oldu. Başı Haziran 1426 (ay, m-009425); bitiş künye sonu.
+  tabi:[{f:"1426-06-01", t:"1489-02-26", ust:"memluk"}],
   ozet:"Haçlı kökenli Lüzinyan hanedanının krallığı (hanedan ömrü); 1192'de kuruldu, son kraliçe Katerina Cornaro'nun 26 Şubat 1489'da feragatiyle Venedik'e devredildi — Osmanlı fethi (1571) bundan 82 yıl sonradır.",
   kaynak:"kibris",
   kronoloji:[
@@ -2733,7 +2735,7 @@ window.DEVLETLER = [
     { kimlik:"m-026053", odak_yer:["Kandehar"], t:"1715-01-01", tur:"hukumdar", b:"Mîr Veys (Mirveys) Hotek ölür, kardeşi Abdülaziz Kandehar'da yerine geçer.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yıl hassasiyeti; gün kaynakta yok)", kaynak:"Encyclopaedia Iranica, ḠILZĪ (1128/1715) https://www.iranicaonline.org/articles/gilzi-/" },
     { kimlik:"m-026060", odak_yer:["Kandehar"], t:"1717-01-01", tur:"hukumdar", b:"Mîr Veys'in oğlu Mahmud Hotek amcası Abdülaziz'i öldürüp Kandehar'da başa geçer.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yıl hassasiyeti)", kaynak:"Encyclopaedia Iranica, ḠILZĪ (1130/1717) https://www.iranicaonline.org/articles/gilzi-/" },
     { kimlik:"m-026091", odak_yer:["Kandehar"], t:"1722-03-08", tur:"savas", b:"Mahmud'un Galzay ordusu Gülnâbâd'da çok daha kalabalık Safevî ordusunu yener; İsfahan yolu açılır ve şehrin altı aylık kuşatması başlar.", kaynak:"Encyclopaedia Iranica, ISFAHAN vii. Safavid Period https://www.iranicaonline.org/articles/isfahan-vii-safavid-period/" },
-    { kimlik:"m-026096", odak_yer:["Kandehar"], t:"1722-10-25", tur:"toprak-kazanc", b:"Mahmud Hotakî, Gülnâbâd Muharebesi'ndeki zaferin ardından İsfahan'ı kuşatıp aldı, Safevî başkentini ele geçirdi", kaynak:"R. Matthee, Encyclopaedia Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim 1722 teslim, 25 Ekim Mahmud şehre girdi · Iranica «ISFAHAN vii»: şehir 23 Ekim 1722'de düştü (CELISKI-DEFTERI Ç-ISFAHAN-1722)" },
+    { kimlik:"m-026096", odak_yer:["Kandehar"], t:"1722-11-10", tur:"toprak-kazanc", b:"Mahmud Hotakî, Gülnâbâd Muharebesi'ndeki zaferin ardından İsfahan'ı kuşatıp aldı, Safevî başkentini ele geçirdi", kaynak:"TDV «safeviler»: 10 Kasım 1722 (30 Muharrem 1135) · farklı: R. Matthee, Encyclopaedia Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim 1722 teslim, 25 Ekim Mahmud şehre girdi · Iranica «ISFAHAN vii»: şehir 23 Ekim 1722'de düştü (CELISKI-DEFTERI Ç-ISFAHAN-1722-B)" },
     { kimlik:"m-026111", odak_yer:["Kandehar"], t:"1725-04-26", tur:"hukumdar", b:"Mahmud'un devrilmesinin ardından amcazadesi Eşref (Abdülaziz'in oğlu) tahta çıkar (12 Şaban 1137).", kaynak:"Encyclopaedia Iranica, AŠRAF ḠILZAY https://www.iranicaonline.org/articles/asraf-gilzay-the-afghan-chief-who-ruled-as-shah-over-part-of-iran-from-1137-1725-to-1142-1729/" },
     { kimlik:"m-026125", odak_yer:["Kandehar"], t:"1729-09-29", tur:"savas", b:"Nâdir (Tahmasb adına) Eşref'i Mehmandost (Dâmgân) yakınında yener; Galzay İran hâkimiyeti çözülmeye başlar (6 Rebîülevvel 1142).", kaynak:"Encyclopaedia Iranica, AŠRAF ḠILZAY https://www.iranicaonline.org/articles/asraf-gilzay-the-afghan-chief-who-ruled-as-shah-over-part-of-iran-from-1137-1725-to-1142-1729/" },
     { kimlik:"m-026126", odak_yer:["Kandehar"], t:"1729-11-13", tur:"toprak-kayip", b:"Eşref İsfahan'ı terk eder; Nâdir üç gün sonra şehre girer, Galzaylar İran içlerindeki egemenliği kaybeder (21 Rebîülâhir 1142).", kaynak:"Encyclopaedia Iranica, AŠRAF ḠILZAY https://www.iranicaonline.org/articles/asraf-gilzay-the-afghan-chief-who-ruled-as-shah-over-part-of-iran-from-1137-1725-to-1142-1729/" },

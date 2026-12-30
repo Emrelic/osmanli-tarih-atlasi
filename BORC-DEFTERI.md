@@ -3187,3 +3187,22 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - B-TEYITAVR-8: Egina (Aegina) atlas `venedik` 1281-1537; Treccani (Enciclopedia Italiana «Egina») Venedik hâkimiyetini 1451’de başlatır (öncesi Dalle Carceri, sonra Katalan Coapena). Düzeltme yeni dönem + madde + devlet kimliği kararı ister; yapılmadı.
 - B-TEYITAVR-9: Santorini atlas `naksa-dukaligi` 1281-1537; Treccani «Santorino»: 1336’ya dek Barozzi ailesi, sonra Naksos dükalığı. Aile dönemi ayrı gösterilecek mi karar gerekir.
 - B-TEYITAVR-10: Günü akademik metinden okunmayanlar: 1772-08-05, 1795-10-24, 1335-08-24, 1526-12-05, 1877-05-21, 1878-07-13, 1918-11-11, 1939-10-06, Eflak/Boğdan 1330/1359-1462/1456 ve Ege adalarının gün/yıl uçları (şehir adlı kaynak aranmalı). Antivari: Treccani Venedik başlangıcı 1442, atlas 1443.
+
+## B-GEZI-IRAN2-3012 — İran ve Memlûk genel kronoloji gezisi (dal `gezi-iran2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-IRAN2-3012-1 (EMİN, üretim): `data/devirler.js` 1788-09-01 > 1792-01-09 işgal kaydının adı «Avusturya-Macaristan» (çağdışı; lejantta görünür). Kaynağı devir üreticisinde; yıla göre ad verilmeli. Üretilmiş dosyaya dokunulmadı.
+- [ ] B-GEZI-IRAN2-3012-2 (EMİN, veri): «Lübnan» bölge noktası (33.92, 35.88) `s:[]`, `bit` 1281-01-01; Beyrut-Ba'lebek arasında boyasız kama (memluk maddeleri boyunca). `gezi-b-3012` f097af7a4 aynı sınıfı (Filistin/Hebron) düzeltti, Lübnan boş kaldı. Abi merkez zinciri kaynakla yazılmalı. Aynı taramada Abila (33.63, 36.11) de dönemsiz (haritada bakılmadı).
+- [ ] B-GEZI-IRAN2-3012-3 (mükerrer madde, silinmedi): m-008491 ve m-008497 (1353-01-01 Muzafferîler Şîraz) kaynaklı m-345015'i (1353-11-01) yineliyor; 1592-01-01 ve 1592-07-15 Gîlân; 1735-01-01 m-013458 ve 1735-03-21 m-013463 Gence; memluk 1291-05-18 iki Akkâ, 1348-04-01 iki Şam vebası maddesi.
+- [ ] B-GEZI-IRAN2-3012-4 (ŞÜPHELİ): m-009481 «1431 Hille düştü, Celâyirli sonu»; veride Hille/Vâsıt 1411'den beri `karakoyunlu`, 1431'de değişim yok. TDV sorusu `denetim/TDV-GEREKEN-IRAN-3012.md`.
+- [ ] B-GEZI-IRAN2-3012-5 (ŞÜPHELİ): Diyarbakır 1353'ten `celayirli`, madde «1364 Musul ve Diyarbekir alındı»; madde 1366 «Musul'u geri aldı» haritada değişimsiz. 1307 «Olcaytu Gîlân'ı zaptetti» (Gîlân zaten `ilhanli`), 1521 «Tiflis'i ele geçirdi» (değişim yok). 1353-1381 Tebbes uzak `kert` adacığı (kaynağına bakılmadı).
+- [ ] B-GEZI-IRAN2-3012-6: `gezi-iran2-3012` paketle/damga/denetle/push_kapisi koşturulmadı; m-008492, m-008493 (yeni metin) ve m-007753 (gün) paket yenilemesi ister; iki yeni başlık çeviri bekliyor.
+- [ ] B-GEZI-IRAN2-3012-7 (EMİN, gün kaynağı gerek): Remle ve Şeyzer 1516-01-01'de Osmanlı'ya geçiyor (yalnız yıl; m-010594), Mercidâbık'tan (1516-08-24) 8 ay önce; komşular Lazkiye 09-21, Kudüs 10-01, Gazze 12-21. Akademik gün bulunmadan değiştirilmedi.
+- [ ] B-GEZI-IRAN2-3012-8 (ŞÜPHELİ, karar): m-009425 «Kıbrıs 1426'dan vasal» diyor; haritada Kıbrıs 1426-1489 düz `kibris-krallik` (tâbi/himaye işareti yok). Himaye kuralı (CLAUDE.md) `v:` gerektirir; akademik kaynakla yazılmalı.
+- [ ] B-GEZI-IRAN2-3012-9 (EMİN): «Cürcân» bölge noktası (37.1, 56.3) 1281 sonrası dönemsiz; 1911/1921 görünümünde Gürgân doğusunda boyasız küçük kare (delik). Lübnan (-2) ile aynı sınıf.
+- [ ] B-GEZI-IRAN2-3012-10 (EMİN, veri eksik): İran'da 1914-18 işgal katmanı yok; Tebriz/Urmiye/Kirmanşah `isg`lerinde yalnız 1827 ve 1941. «1918-09-02 Osmanlı kuvvetleri Tebriz'e girdi» ve «1917 Kirmanşah boşaltıldı» maddelerinde haritada işgal görünmüyor. Kaynaklı `isg` dilimleri gerek.
+### B-GEZI-IRAN2-3012 ikinci tur (30.12.2026)
+- Çözüldü: -2 (Lübnan, Abila), -4 (Hille), -7 (Remle/Şeyzer), -8 (Kıbrıs `tabi:`), -10 (Osmanlı tarafı), -1 (üretici; `devirler.js` sonraki üretimde). -9 Cürcân origin/bit-yasayan-3012'de çözülmüş.
+- [ ] -11: 1914-18 İran'da Rus ve İngiliz `isg:` dilimleri ile 1915 Tebriz/Urmiye Osmanlı girişi (Ocak 1915; kaynaklar 12 vs 17 Ocak) yazılmadı. `isg d:"osmanli"` boyaması motorda ölçülmedi.
+- [ ] -12: «1918-09-02 Tebriz'e girdi» maddesi Budak'la çelişiyor (8 Haziran giriş, 23 Ağustos 11. Fırka); madde değiştirilmedi.
+- [ ] -13: Diyarbakır 1353/1364, Musul 1366 (Wing, The Jalayirids; OAPEN indirmesi hata verdi, okunmadı), Tiflis 1521 (araştırılmadı). Tebbes 1353-81 `kert` dilimi dayanaksız: `kaynak:` Meyyâfârikîn boşluk notunu taşıyor.
+- [ ] -14: Vâsıt/Basra 1411-1416 Döndü Hatun (Celâyirli) idaresinde (Delibalta 2026); veride 1411'den Karakoyunlu. Hille 1421-23 ara dönemi Karakoyunlu bırakıldı.
