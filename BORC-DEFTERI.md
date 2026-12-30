@@ -3674,10 +3674,19 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-ABI-OSMANLI2-3012 (30.12.2026): 121 AÇILAMADI merkez döneminden 80 doğrulandı (çoğu yıl düzeyinde), 1 değişti, 40 KALDI. 9 açık çelişki CELISKI-DEFTERI.md Ç-*-3012 (öncelik Ç-SAMAHI: 1733/1734, m-013446). Ayrıntı denetim/ABI-OSMANLI2-3012.md.
 
 ## BORÇ — gezi-arap6 (MAC, 30.12.2026, dal gezi-arap6-3012)
-- Urfa, Birecik ve Nizip 1839-1840: Correspondence, Levant III (1841) Ekim 1840'ta Urfa'da 12-15.000 Mısır askeri, Kasım 1840'ta çekiliş yazar; başlangıç günü bulunamadı, `isg:` yazılmadı. Maraş ve Elbistan yazıldı.
 - Akabe ve Hakl: 1892 öncesi Mısır idaresi için atlasta nokta zinciri yok; el-Vech 1891'e kadar Mısır'a bağlandı.
 - Midyan'ın 1811 başlangıcı ve Yenbu'yla bağı beyanlı; noktanın kendi tanığı aranmadı.
 - Cîcîga 1875-1885: Paulitschke Mısır gücünün Harar çevresinde ve Zeyla yolunda olduğunu yazar, yer adı vermez; dokunulmadı.
-- Konya-Kütahya yolu 1833: Akşehir, Ilgın, İshaklı ve Ulukışla için Mısır işgali yazılı değil; elimizdeki metinlerde günleri bulunamadı.
 - Seyûn 1700-1848: Yâfiî reislerin künyesi yok; Kesîrî beyanlı yaklaşıklıkla kaldı (motor listesi).
-- Post-it #738 (Zemâr), #739 (Bahreyn doğusu ve Muharrak), #740 (Güney Irak 1914) gezi sahibini bekliyor.
+
+## BORÇ — gezi-arap7 (MAC, 30.12.2026, dal gezi-arap7-3012)
+- Mısır işgalinde şehrin kendi günü bulunamayan uçlar (beyanlı): Karaman girişi, Akşehir, Ilgın, Karahisar ve İshaklı girişi (evrak günü), Konya yolunun boşalması (üst sınır 27 Mayıs 1833), Kütahya'dan çıkış (Mayıs 1833), Birecik ve Urfa girişi (rapor günü 29 Haziran 1839) ile çekilişi (üst sınır 19 Kasım 1840).
+- Isparta ve Burdur 1833: Gencer 2016 s. 650 ve 652 iki şehri Ocak 1833'ten sonra Mısır'ın denetiminde sayar, bitiş vermez; `isg:` yazılmadı, m-943831 toprak:false. Antalya, Manisa, Aydın ve Kayseri `isg:` yazıldı; İzmir (19 Şubat-11 Mart 1833) fiilî Mısır idaresi sayılmadı, m-943828 ve m-943829 toprak:false; Manisa ve Kayseri'nin giriş günü beyanlı.
+- Urfa 1833: Kutluoğlu (Osmanlı Araştırmaları XVII, 1997, s. 284) İbrâhim Paşa'nın çekilirken Urfa'da birlik bıraktığını yazar; bitiş günü yok, yazılmadı.
+- Post-it #738 Zemâr: 1174-1281 zinciri kaynaklı (nottaki yanıtta), 1281-1923 zinciri için kaynak okunmadı; nokta bu yüzden eklenmedi.
+- Post-it #740: Semâve ile Selman arasındaki çölün 1914 Osmanlı sahipliği için nokta zinciri yok; ilk tam koşudan sonra bakılacak.
+- Abi merkezi 350 km'den uzak 12 dilim (gezi-arap dalları, `ABİ MERKEZ` beyanlı): Kufra, Rebyâne, Tâzirbû, Serîr, Serîr Kalanşû 1943-1951 (Bingazi, 463-935 km), Serîr ve Serîr Kalanşû 1931-1943 (Kufra), Libya'da bağ idarîdir (Sirenayka yönetimi). Cezayir kıyısının 1372-1519 dilimleri kapandı: Cezayir, Blida ve Dellîs'te Zeyyânî 1439'da biter, Şerşel, Miliana, Medea ve Tenes kendi tanıklarına bağlandı. Dellîs 1360-1370 (Oran, 429 km) açık.
+- Cezayir ve Blida 1439-1516/1517: Seâlibe künyesi yok, beyanlı boşluk (MOTOR LİSTESİ). Dellîs 1439-1517 yöneticisi bulunamadı. Şerşel'in 1439-1516 bağı yalnız Miliana'dan beyanlı.
+- Cezayir kıyısında okunup günü bulunamayanlar: Merînîlerin 1393'teki kısa işgali (Mercier II s. 377), Şerşel ve Tenes'in 1518'deki kısa isyanı (Grammont s. 30). Haritaya yazılmadı.
+- Bakılmadı: Cicel'de Oruç Reis 1519'dan önce vardı (Mercier III s. 15-17), kayıt 1519'a dek Hafsî. Tîzî Vezzû 1281-1519 Zeyyânî kaydının kaynağı yok.
+- Katîf 1521: Castanheda V bl. 60 ve Barros III/6 bl. 5 kaleyi de Portekiz ve Hürmüz adına Reis Şeref'in teslim aldığını yazar; kayıt TDV'ye göre 1524'e dek Cebrî. Hakemli bakılmalı.

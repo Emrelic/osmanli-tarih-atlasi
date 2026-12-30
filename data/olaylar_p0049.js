@@ -187,13 +187,13 @@ window.OLAYLAR_P0049 = [
 // yerleşim kırılmasını (d:/v:) kronolojiye bağlar (Değişmez 2) ve kaynağı
 // TDV'dir; kaynak dışı ayrıntı yazılmadı.
 // =====================================================================
-{ taraflar: ["osmanli"], kimlik:"m-011032","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1538-11-27", k:"vassal", etiket:["toprak-kazanc"],
+{ taraflar: ["osmanli","kesiri-sultanligi"], kimlik:"m-011032","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1538-11-27", k:"vassal", etiket:["toprak-kazanc"],
   b:"Hadramut ve Şihr hâkimi Osmanlı hâkimiyetini tanıdı — Hadım Süleyman Paşa'nın Hint seferi dönüşü",
   gun:"27 Kasım 1538",
   ic_not_gun:"TDV suleyman-pasa-hadim: '27 Kasım 1538'de Şihr Limanı'na uğradı' — itaatin kendi günü yok, gün Şihr'e uğramanındır (en erken sınır). Yerleşim: Seyûn v:'Kesîrî reisleri (tâbi)' 1538-11-27 (eski 1538-01-01 seferin çıkışından önceydi). KUTU-A-1014 (0088/H-0048).",
   yer:"Şihr, Hadramut, Seyûn", yer_id:"Seyûn (Sayvan)", kisiler:"Hadım Süleyman Paşa",
   d:"Diu kuşatmasından dönen Hadım Süleyman Paşa 27 Kasım 1538'de Şihr Limanı'na uğradı; Hadramut ve Şihr hâkimi Osmanlı hâkimiyetini kabul edince Aden'e geçti. Hadramut Yemen'e bağlı bir sancak olarak teşkilâtlandırıldı, ama bölgede idareyi Kesîrî kabilesinin reisleri elinde tutmayı sürdürdü. Bu tâbilik, Osmanlıların 1635'te Yemen'den çekilmesine kadar sürdü.",
-  kaynak:"suleyman-pasa-hadim" },
+  kaynak:"m-011007 ile birleşti: TDV hadramut «Hadramut Yemen'e bağlı bir sancak olarak teşkilâtlandırıldı … idareyi ellerinde bulunduranlar Kesîrî kabilesi reisleri idi» · gezi-arap7 30.12.2026 · önceki: suleyman-pasa-hadim" },
 { taraflar: ["osmanli"], kimlik:"m-011999","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1603-01-01", k:"kayip", etiket:["toprak-kayip"],
   b:"Şah Abbas Tiflis'i geri aldı — Kartli ve Kaheti'de Osmanlı idaresinin sonu",
   gun:"1603",
