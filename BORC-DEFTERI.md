@@ -3421,3 +3421,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] BIRLESIK-T2-7: Tanis ve Feremâ'nın 1798-1801 kendi giriş/boşaltma günleri aranmadı (gün komşudan). Ternopil Rus işgali yalnız ay (Ağustos 1914).
 - [ ] BIRLESIK-T2-8: Çeviri bekleyen 135 madde (kimlikler raporda).
 - [ ] GEZI-AMERIKA-3012-8: 8 devletin gezisi (yeni-fransa, gran-kolombiya, kolombiya, peru, bolivya, sili, paraguay, uruguay) baslamadi: Dogu Asya ajaninin cekim kuyrugu (12 devlet) surerken tek Chrome kurali. Kuyruk bitince scratchpad/amerika/cek.sh ile cekilir.
+- GEZI-AMERIKA-3012-9: (8 numara KAPANDI: 8 devlet 166/166 gezildi, dal gezi-amerika2-3012.) Kalan: notlar #709-#712; Lima 1823/1824 kralcı işgallerinin bitiş günü okunmadı; Lima 1883 çıkış günü okunmadı; scielo.cl 403, PUCP Histórica erişimi kapalı; veri değişiklikleri denetle ile ölçülmedi, haritada koşu 1228 sonrası ilk tam koşuda görünür.

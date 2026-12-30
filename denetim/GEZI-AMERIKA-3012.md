@@ -54,6 +54,7 @@ Toplam görüntü: 246 (ortak maddeler iki devlette sayılır).
 
 - #689 São Paulo batısı / Paraná kuzeyi 1889 deliği: çevresi tek devletle kapalı boşluk boyanmalı (motor).
 - #687 180. meridyen kamera kutusu (js/app.js, motor değil kod): negatif boylama 360 ekleme önerisi.
+- #699 (motor payı): 1880 sonrası çevresi tek devletle kapalı sahipsiz Arktik adaları boyanmıyor; 1871-07-20 ve 1999-04-01 karelerinde üçgen çizim kalıntısı. Motor değişikliği koşu kuralına tabi.
 
 ## Notların durumu (ikinci tur)
 
@@ -75,3 +76,26 @@ Toplam görüntü: 246 (ortak maddeler iki devlette sayılır).
 
 yeni-fransa, gran-kolombiya, kolombiya-cumhuriyeti, peru-cumhuriyeti, bolivya-cumhuriyeti, sili-cumhuriyeti, paraguay-cumhuriyeti, uruguay-cumhuriyeti.
 Ön ölçüm (görüntüsüz, sınanacak): Lima noktasında 1881-1883 Şili işgali (isg) görünmüyor; Asunción 1869-1876 işgali de denetlenmeli.
+
+## Dördüncü tur (30.12.2026, dal gezi-amerika2-3012) — 8 devlet 166/166
+
+Liste sırasıyla her resim tam boy açıldı (görüntüler koşu 1228, düzeltmelerden önce): Yeni Fransa 8, Gran Kolombiya 22,
+Kolombiya 12, Peru 32, Bolivya 24, Şili 35, Paraguay 16, Uruguay 17.
+
+Veriyle çözülen:
+- Yeni Fransa: İngiliz işgali (Louisbourg 1758-07-26, Quebec 1759-09-18, Montréal/Trois-Rivières 1760-09-08 → 1763-02-10; DCB). m-026320 odağı Paris → Quebec.
+- Lima: Şili işgali 1881-01-17..1883-10 (Memoria Chilena; son gün okunmadı, beyanlı). Lima 1821-07-28'den Peru (madde m-014890 vardı, kırılma yoktu; SciELO México).
+- Iquique/Tarapacá: 1879-11-02'deki sahip değişimi "isg"ye çevrildi, sahiplik 1883-10-20 Ancón (BCN Chile).
+- Asunción: Brezilya işgali 1869..1876 (Senado Notícias, FFLCH-USP; yıl hassasiyeti).
+- Kamera odakları: m-014944, m-027264, m-030379, m-029321, m-028698 ve Pasifik Savaşı maddeleri (devletler.js 8897-8901).
+
+Not açılan: #709 Misiones Paraguay rengi · #710 güney Şili fiyortları Arjantin rengi · #711 Chocó boş · #712 Atacama 1879-1888 ölçütü.
+
+Çözülmeyen, not açılmayan küçük bulgular:
+- Lima'nın kralcı yeniden işgalleri (18.06.1823; Şubat-Aralık 1824): bitiş günü okunmadı, isg yazılmadı.
+- Peru kıyısında (Chimbote çevresi, Lima güneyi/Nazca) ve Rio Grande do Sul güneyi ile Uruguay kuzeyinde kalıcı boşluk.
+- Peru-Bolivya Konfederasyonu (1836-1839) haritada ayrı boyanmıyor.
+- 1825-01-01 ve 1828-01-01 yıl hassasiyetli maddeleri olaydan önceki haritayı gösteriyor.
+- 1888-07-12 maddesi kırılmadan (07-13) bir gün önce.
+- 1998-10-26 Brasília antlaşması odağı sınırda değil Peru ortasında; 1884-10-31, 1899, 1902 Şili karelerinde kamera küreye açılıyor.
+
