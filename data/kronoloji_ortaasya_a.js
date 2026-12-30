@@ -86,7 +86,7 @@ window.KRONOLOJI_ORTAASYA_A = [
   ic_not:"Schuyler anlatı günü (Batı takvimi). Teslim gününün 5 Şubat olup olmadığı: 'konferans 5'inde yapıldı ve teslim oldu' cümlesinden alındı." },
 
 // === C) TRANSHAZAR / TRANSKASPİ DEMİRYOLU ve Ahal-Merv (Curzon, "Russia in Central Asia in 1889") ======
-{ taraflar: ["rusya", "afganistan"], kimlik:"m-039130","toprak":false,  t:"1885-03-30", b:"Kuşka (Penjdeh) çatışması: General Komarov'un Rus birlikleri Afganları yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya", "afganistan"], kimlik:"m-039130", "odak_yer":["Serhetabat (Kuşka)"],"toprak":false,  t:"1885-03-30", b:"Kuşka (Penjdeh) çatışması: General Komarov'un Rus birlikleri Afganları yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","turkmen","rus-ilerleyisi","buyuk-oyun"],
   yer_id:"Merv",
   d:"Merv'in 1884'te Rusya'ya katılmasından sonra Rus birlikleri Afgan sınırındaki Penjdeh'e ilerledi; 30 Mart 1885'te Kuşka nehri kıyısında General Komarov'un birlikleriyle Afgan kuvvetleri çarpıştı. Olay İngiltere'de büyük heyecan yarattı ve iki devleti savaşın eşiğine getirdi; Transhazar demiryolunun niteliğini askerî bir tehdit olarak yeniden tanımlattı.",
