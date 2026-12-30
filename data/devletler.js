@@ -6571,12 +6571,12 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «Zengibar» (islamansiklopedisi.org.tr/zengibar) — 12 Ocak 1964 ihtilâli, Zengibar Halk Cumhuriyeti'nin ilânı",
   ic_not:"KUNYE-AFRIKA-1110: t günü (1964-01-12) TDV «Zengibar» maddesinde okunarak teyit edildi. f=1698 ÇELİŞKİLİ: TDV 1698'de yalnız Portekiz işgalinin bittiğini söyler; Said b. Sultan 1837'de Mombasa'yı alıp 1840'ta başkenti Zengibar'a taşıdı, Umman'dan ayrılış 1861 (1862 İngiliz-Fransız bildirisi). Künye 1698-1861 birlikte ve 1861 sonrası ayrı ele alınmalı (künye sahibine bildirildi, f/t değişmedi). TEK KAYNAK.",
   kronoloji:[
-    { kimlik:"m-025959", odak_yer:["Maskat"], t:"1698-01-01", tur:"kurulus", b:"Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı", ic_not_b:"eski b: Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı (bkz. [[svahili-sehirleri]])", kaynak:"yıl künyeden: TDV «Zengibar»: Portekiz işgalinin sonu 1698 [yalnız yıl teyitli; gün teyitsiz]" },
-    { kimlik:"m-027279", odak_yer:["Maskat"], t:"1832-01-01", tur:"hukumdar", b:"Said bin Sultan başkentini Zengibar'a taşıdı" },
-    { kimlik:"m-027661", odak_yer:["Maskat"], t:"1856-10-19", tur:"bolunme", b:"Said bin Sultan'ın ölümüyle Umman ve Zengibar iki ayrı sultanlığa bölündü" },
-    { kimlik:"m-028353", odak_yer:["Maskat"], t:"1890-11-04", tur:"antlasma", b:"Zengibar, İngiliz himaye antlaşmasını imzaladı" },
-    { kimlik:"m-030616", odak_yer:["Maskat"], t:"1963-12-10", tur:"siyaset", b:"Zengibar İngiliz himayesinden çıkıp Sultan Cemşid bin Abdullah altında anayasal monarşi olarak bağımsız oldu.", kaynak:"https://www.blackpast.org/global-african-history/events-global-african-history/the-zanzibar-revolution-of-1964/" },
-    { kimlik:"m-030635", odak_yer:["Umma"], t:"1964-01-12", tur:"son", b:"Zengibar Devrimi (John Okello ve ASP/Umma) Sultan Cemşid'i devirdi; sultanlık sona erdi, Abeid Karume cumhurbaşkanı oldu.", kaynak:"https://www.blackpast.org/global-african-history/events-global-african-history/the-zanzibar-revolution-of-1964/" }
+    { kimlik:"m-025959", odak_yer:["Mombasa","Zanzibar (Zengibar)"], t:"1698-01-01", tur:"kurulus", b:"Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı", ic_not_b:"eski b: Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı (bkz. [[svahili-sehirleri]])", kaynak:"yıl künyeden: TDV «Zengibar»: Portekiz işgalinin sonu 1698 [yalnız yıl teyitli; gün teyitsiz]" },
+    { kimlik:"m-027279", odak_yer:["Zanzibar (Zengibar)"], t:"1832-01-01", tur:"hukumdar", b:"Said bin Sultan başkentini Zengibar'a taşıdı" },
+    { kimlik:"m-027661", odak_yer:["Zanzibar (Zengibar)"], t:"1856-10-19", tur:"bolunme", b:"Said bin Sultan'ın ölümüyle Umman ve Zengibar iki ayrı sultanlığa bölündü" },
+    { kimlik:"m-028353", odak_yer:["Zanzibar (Zengibar)"], t:"1890-11-04", tur:"antlasma", b:"Zengibar, İngiliz himaye antlaşmasını imzaladı" },
+    { kimlik:"m-030616", odak_yer:["Zanzibar (Zengibar)"], t:"1963-12-10", tur:"siyaset", b:"Zengibar İngiliz himayesinden çıkıp Sultan Cemşid bin Abdullah altında anayasal monarşi olarak bağımsız oldu.", kaynak:"https://www.blackpast.org/global-african-history/events-global-african-history/the-zanzibar-revolution-of-1964/" },
+    { kimlik:"m-030635", odak_yer:["Zanzibar (Zengibar)"], t:"1964-01-12", tur:"son", b:"Zengibar Devrimi (John Okello ve ASP/Umma) Sultan Cemşid'i devirdi; sultanlık sona erdi, Abeid Karume cumhurbaşkanı oldu.", kaynak:"https://www.blackpast.org/global-african-history/events-global-african-history/the-zanzibar-revolution-of-1964/" }
   ]
 },
 
