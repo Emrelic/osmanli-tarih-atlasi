@@ -5823,7 +5823,10 @@ function yerBagliya(o, metin, liste) {
 // eşlemesine EKLENİR. Ölçüldü (5526 madde): 1368 maddede bağlı yerin adı başlıkta geçmediği için
 // işareti yanmıyordu (m-007667: "Lyon birliği" Lyon'u yakıyor, olayın yeri Roma sönük).
 // `odak_yer` olayın yeri değil kameranın baktığı yerdir ⇒ yalnız oradan gelen işaret `L.odak`tadır
-// ve savaş simgesi almaz. İşareti olmayan bölge kaydı (Yemen, Mısır…) eklenmez.
+// ve savaş simgesi almaz. İşareti olmayan bölge kaydı (Yemen, Mısır…) eklenmez; dolgu/arazi adlı bölge
+// kaydı da ("Katar Yarımadası (iç, dolgu)", "Gibson Çölü") yer adı değildir. `tur:"bolge"` tek başına
+// yetmez: Lahsa, Nalçik, Skálholt da öyle kayıtlıdır.
+var YER_DOLGU = /dolgu|(?: bozkırı| havzası| [Çç]ölü| içi)$/;
 // Yalın hâli başka bir Türkçe sözcük olan adlar: "Aralık 886" aydır, "Bulgar ordusu" kavimdir. Metinde
 // yalnız tam adıyla ("Bulgar (Bolgar)") tanınır; madde oraya bağlıysa işaret `yerBagliEkle`den gelir.
 var YER_SOZCUK = { "Aralık": true, "Bulgar": true };
@@ -5836,7 +5839,7 @@ function yerBagliEkle(o, liste) {
   [["yer_id", false], ["odak_yer", true]].forEach(function (a) {
     [].concat(o[a[0]] || []).forEach(function (ad) {
       var p = adKonumBul(ad, o), i = p ? _yerIsaretIx.get(p.y) : undefined;
-      if (i === undefined || liste.indexOf(i) >= 0) return;
+      if (i === undefined || liste.indexOf(i) >= 0 || (p.bolge && YER_DOLGU.test(p.ad))) return;
       liste.push(i);
       if (a[1]) (liste.odak = liste.odak || {})[i] = true;
     });
