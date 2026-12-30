@@ -2429,7 +2429,7 @@ Kısaltmalar: Setton 1991 (Venice, Austria, and the Turks), Setton II (Papacy an
 - İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
 - Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
 - Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921, s. 239 1463-1464, «The actual date is uncertain»; Senato kararı 21 Eylül 1464. Atlasa 1464 (yıl) yazıldı: Setton II’nin yasal açık kopyasını denetçi bulamadı. AÇIK.
-- Monemvasia 1821: Gordon 3 Ağustos · Prokesch-Osten I (1867), s. 100 3 Ağustos · isyancı bildirisi 22 Temmuz Jülyen (Pouqueville III) · Finlay 1861, s. 260-261 5 Ağustos · Jervis ağustos sonu. Seçilen 3 Ağustos 1821. KAPALI.
+- Monemvasia 1821: Gordon 3 Ağustos · Prokesch-Osten I (1867), s. 100 3 Ağustos · isyancı bildirisi 22 Temmuz Jülyen (Pouqueville III) · Finlay 1861, s. 260-261 5 Ağustos · Jervis ağustos sonu. Seçilen 3 Ağustos 1821. Prokesch-Osten’in Gordon’dan bağımsızlığı gösterilemedi; çift teyit sayılmaz. KAPALI.
 - Monemvasia 1540: antlaşma 3 Ekim · fiilî devir Kasım (Miller 1908, böl. XIV). Dilim Kasım, ortak madde m-011058 antlaşma günü. KAPALI.
 - Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
 - Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
