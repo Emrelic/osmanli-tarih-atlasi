@@ -15972,13 +15972,13 @@ window.DEVLETLER = [
     { f:"1997-05-17", ad:"Kongo Demokratik Cumhuriyeti", kaynak:"J.-P. Maury (haz.), Digithèque MJP, Université de Perpignan, (17 mai 1997), https://mjp.univ-perp.fr/constit/cd.htm ; UN Treaty Collection, Historical Information, https://treaties.un.org/Pages/HistoricalInfo.aspx («Zaire» until 16 May 1997)" }
   ], ad_donem_not:"Çift teyit (MJP, BM). 1960-71 arasındaki resmî ad değişikliği (Kongo Cumhuriyeti / Demokratik Cumhuriyeti) günü okunan kaynakta yok; künyenin adı kaldı.",
   kronoloji:[
-    { kimlik:"m-030443", odak_yer:["Lusambo"], t:"1960-06-30", tur:"kurulus", b:"Kongo Belçika'dan bağımsız olur; Kasa-Vubu başkan, Lumumba başbakan", kaynak:"BBC Democratic Republic of Congo timeline (bbc.in/3T0WRzt); PKSOI MONUSCO timeline" },
-    { kimlik:"m-030449", odak_yer:["Lusambo"], t:"1960-07-11", tur:"bolunme", b:"Katanga ayrılığını ilan eder", kaynak:"PKSOI MONUSCO timeline (pksoi.armywarcollege.edu/?p=1654)" },
-    { kimlik:"m-030470", odak_yer:["Lusambo"], t:"1960-09-14", tur:"isyan", b:"Albay Mobutu Lumumba'yı devirir", ic_not_b:"(gün kaynaklar arasında değişir)", kaynak:"PKSOI MONUSCO timeline; Spokesman-Review 1997 chronology" },
+    { kimlik:"m-030443", odak_yer:["Kinşasa (Léopoldville)"], t:"1960-06-30", tur:"kurulus", b:"Kongo Belçika'dan bağımsız olur; Kasa-Vubu başkan, Lumumba başbakan", kaynak:"BBC Democratic Republic of Congo timeline (bbc.in/3T0WRzt); PKSOI MONUSCO timeline" },
+    { kimlik:"m-030449", odak_yer:["Elisabethville","Kolvezi"], t:"1960-07-11", tur:"bolunme", b:"Katanga ayrılığını ilan eder", kaynak:"PKSOI MONUSCO timeline (pksoi.armywarcollege.edu/?p=1654)" },
+    { kimlik:"m-030470", odak_yer:["Kinşasa (Léopoldville)"], t:"1960-09-14", tur:"isyan", b:"Albay Mobutu Lumumba'yı devirir", ic_not_b:"(gün kaynaklar arasında değişir)", kaynak:"PKSOI MONUSCO timeline; Spokesman-Review 1997 chronology" },
     { kimlik:"m-030480", odak_yer:["Elisabethville"], t:"1961-01-17", tur:"felaket", b:"Lumumba Elisabethville'de idam edilir", kaynak:"PKSOI MONUSCO timeline" },
-    { kimlik:"m-030687", odak_yer:["Lusambo"], t:"1965-11-24", tur:"isyan", b:"Mobutu ikinci darbeyle tüm yürütme yetkisini alır", kaynak:"BBC DRC timeline; Spokesman-Review 1997 chronology" },
-    { kimlik:"m-030845", odak_yer:["Lusambo"], t:"1971-10-27", tur:"siyaset", b:"Devlet adı Zaire Cumhuriyeti olur", kaynak:"PKSOI MONUSCO timeline" },
-    { kimlik:"m-031898", odak_yer:["Lusambo"], t:"1997-05-17", tur:"isyan", b:"Laurent Kabila Kinşasa'ya girer, kendini başkan ilan eder; ad KDC olur", kaynak:"BBC DRC timeline; Spokesman-Review chronology" },
+    { kimlik:"m-030687", odak_yer:["Kinşasa (Léopoldville)"], t:"1965-11-24", tur:"isyan", b:"Mobutu ikinci darbeyle tüm yürütme yetkisini alır", kaynak:"BBC DRC timeline; Spokesman-Review 1997 chronology" },
+    { kimlik:"m-030845", odak_yer:["Kinşasa (Léopoldville)"], t:"1971-10-27", tur:"siyaset", b:"Devlet adı Zaire Cumhuriyeti olur", kaynak:"PKSOI MONUSCO timeline" },
+    { kimlik:"m-031898", odak_yer:["Kinşasa (Léopoldville)"], t:"1997-05-17", tur:"isyan", b:"Laurent Kabila Kinşasa'ya girer, kendini başkan ilan eder; ad KDC olur", kaynak:"BBC DRC timeline; Spokesman-Review chronology" },
     { kimlik:"m-031915", odak_yer:["Lusambo"], t:"1997-09-07", tur:"hukumdar", b:"Mobutu Fas'ta sürgünde ölür", kaynak:"PKSOI MONUSCO timeline" },
     { kimlik:"m-031942", odak_yer:["Lusambo"], t:"1998-08-02", tur:"ic-savas", b:"Doğu Kongo'da savaş başlar; Ruanda ve Uganda müdahale eder", kaynak:"PKSOI MONUSCO timeline; BBC DRC timeline" }
   ] },

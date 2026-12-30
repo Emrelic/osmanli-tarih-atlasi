@@ -159,9 +159,119 @@ Bulgu: Renk iki anahtara bölünmüş (Fransa / AEF); 1910 kuruluş maddesi Avru
 1920-12-17#1 · 1920-12-17#2 · 1920-12-17#3 · 1966-08-26#1 · 1966-10-27#1 · 1968-06-12#1 · 1971-06-21#1 · 1978-09-29#1 · 1988-08-05#1 · 1988-12-22#1 · 1989-04-01#1 · 1989-11-07#1
 Bulgu: 1920 birinci maddenin kamerası küre; Bechuanaland sınırında tarak artefaktı (motor).
 
+# Üçüncü kısım (30.12) — 195/217 madde, 24 künye
+
+"MADDE YOK" satırları (22) görüntü vermedi, bakılmış sayılmadı. Görüntüler koşu 1228'dir; "giderildi" veride demektir, haritada bir sonraki tam koşuda sınanacak. denetle ve koşu yapılmadı.
+
+Kapsama noktaları (31): sahip zinciri komşu noktadan devralındı ve her dönemde BEYANLI YAKLAŞIKLIK yazılı; o yer için ayrı kaynak okunmadı, `kur` kuruluş değil görünme alt sınırıdır.
+
+Açık kusurlardan çözülenler: Uganda 1896-06-30 (m-945114), Madagaskar 1895-10-01 ve 1896-08-06 (m-945115, m-945116), Rodezya 1890-09-12 (m-945117). #719 açık: Bulala için okunabilir akademik metin ve künye yok. Transvaal/Potchefstroom dayanağı 1884 Londra Sözleşmesi md. XV olarak düzeltildi.
+
+Açılmayan kaynaklar (erişim reddi ya da robot doğrulaması; aşılmadı): UNESDOC GHA IV, OpenEdition, SHD, Univ-Réunion, Stellenbosch.
+
+## Benin (benin-kralligi) — bakıldı 5/9
+1440-01-01#1 · 1481-01-01#1 · 1485-01-01#1 · 1553-01-01#1 · 1897-02-18#1
+Bulgu: Haritada kusur yok; dört modern satır MADDE YOK.
+
+## Dahomey (dahomey) — bakıldı 10/10
+1625-01-01#1 · 1727-01-01#1 · 1772-02-01#1 · 1818-01-01#1 · 1851-01-01#1 · 1858-01-01#1 · 1868-01-01#1 · 1882-01-01#1 · 1893-01-01#1 · 1894-01-01#1
+Bulgu: Kıyıya 1625'te ulaşıyor; Allada ve Whydah künyesi/noktası yok, Abomey 1892 günü okunamadı (not #729).
+
+## Aşanti (asanti) — bakıldı 12/12
+1701-01-01#1 · 1723-01-01#1 · 1817-04-26#1 · 1824-01-01#1 · 1826-01-01#1 · 1874-01-01#1 · 1874-02-04#1 · 1896-01-01#1 · 1896-01-20#1 · 1900-01-01#1 · 1901-01-01#1 · 1902-01-01#1
+Bulgu: Kumasi 1896-01-20 düzeltildi; Volta doğusu Donkorkrom ve Begoro 1890-07-01 (m-945118).
+
+## Futa Calon (futa-callon) — bakıldı 7/8
+1747-01-01#1 · 1751-01-01#1 · 1881-01-01#1 · 1881-01-01#2 · 1888-01-01#1 · 1890-01-01#1 · 1896-01-01#1
+Bulgu: Futa-Solima sınırında parmak biçimli taşma (motor).
+
+## Futa Toro (futa-toro) — bakıldı 4/4
+1776-01-01#1 · 1786-01-01#1 · 1807-04-04#1 · 1881-01-01#1
+Bulgu: Kusur yok.
+
+## Oyo (oyo-imparatorlugu) — bakıldı 5/5
+1400-01-01#1 · 1730-01-01#1 · 1817-01-01#1 · 1825-11-29#1 · 1836-01-01#1
+Bulgu: Kusur yok.
+
+## Rozvi (rozvi) — bakıldı 6/6
+1684-01-01#1 · 1684-01-01#2 · 1684-01-01#3 · 1693-01-01#1 · 1834-01-01#1 · 1840-01-01#1
+Bulgu: Kusur yok.
+
+## Merina (merina) — bakıldı 11/15
+1787-01-01#1 · 1810-01-01#1 · 1817-01-01#1 · 1823-01-01#1 · 1825-03-01#1 · 1828-01-01#1 · 1861-01-01#1 · 1885-01-01#1 · 1890-01-01#1 · 1897-02-28#1 · 1897-02-28#2
+Bulgu: Himaye 1895-10-01, koloni 1896-08-06 düzeltildi. 1823-28 kuzeyi ve 1885 Ambositra: var olan #620 ve #668.
+
+## Umman-Zengibar (umman-zengibar) — bakıldı 17/17
+1698-01-01#1 · 1698-12-13#1 · 1832-01-01#1 · 1840-01-01#1 · 1856-01-01#1 · 1856-10-19#1 · 1857-06-27#1 · 1862-01-01#1 · 1866-03-24#1 · 1873-02-02#1 · 1874-11-17#1 · 1883-02-01#1 · 1890-01-01#1 · 1890-11-04#1 · 1896-08-27#1 · 1963-12-10#1 · 1964-01-12#1
+Bulgu: Altı madde Maskat'a bakıyordu, kamera düzeltildi. Helgoland maddesi yıl günlü (1890-01-01).
+
+## Liberya (liberya) — bakıldı 11/13
+1822-04-25#1 · 1847-07-26#1 · 1848-01-03#1 · 1885-11-11#1 · 1892-12-08#1 · 1917-05-08#1 · 1917-08-04#1 · 1923-10-29#1 · 1980-04-12#1 · 2003-08-18#1 · 2006-01-16#1
+Bulgu: 1885 Mano sınırı maddesi Londra'ya bakıyordu (düzeltildi). 1892 maddesi görüntüde Paris'te, veride zaten Harper. Harper doğusunda ve Nzerekore çevresinde sınır çizgisi kırıntıları (motor).
+
+## Sierra Leone (siyera-leon) — bakıldı 7/7
+1967-03-21#1 · 1971-04-19#1 · 1985-11-28#1 · 1991-03-23#1 · 1992-04-29#1 · 1997-05-25#1 · 1999-07-07#1
+Bulgu: Kusur yok.
+
+## Gambiya (gambiya) — bakıldı 6/6
+1970-04-24#1 · 1981-07-30#1 · 1982-02-01#1 · 1989-09-30#1 · 1994-07-22#1 · 1996-09-26#1
+Bulgu: Kazamans'taki sahte ada Kolda, Médina-Yorofoula, Bounkiling ile giderildi. 1956-1963 ortası Senegal renginde, veri doğru (not #728).
+
+## Alman Togo (alman-togo) — bakıldı 10/11
+1884-07-05#1 · 1884-07-05#2 · 1897-01-01#1 · 1899-11-14#1 · 1904-01-01#1 · 1905-01-01#1 · 1914-08-07#1 · 1914-08-26#1 · 1914-08-26#2 · 1919-06-28#1
+Bulgu: Volta batısındaki çıkıntı 1890'dan sonra giderildi; 1884-1890 açık.
+
+## Alman Kamerun (alman-kamerun) — bakıldı 6/9
+1884-07-01#1 · 1884-07-12#1 · 1884-07-12#2 · 1884-07-14#1 · 1915-06-11#1 · 1919-06-28#1
+Bulgu: Duala veride zaten beyanlı boşluk (#623). Garua işgali 1916-02-18'de başlıyor, teslim 1915-06; kaynak okunmadı, açık.
+
+## Alman Doğu Afrikası (alman-dogu-afrikasi) — bakıldı 5/9
+1889-06-17#1 · 1905-01-01#1 · 1919-06-28#1 · 1919-06-28#2 · 1919-06-28#3
+Bulgu: Rovuma güneyine taşma Mecula ve Marrupa ile giderildi.
+
+## Portekiz Ginesi / Yeşil Burun (portekiz-gine) — bakıldı 9/9
+1879-01-01#1 · 1886-01-01#1 · 1915-01-01#1 · 1956-09-19#1 · 1959-08-03#1 · 1963-01-23#1 · 1973-01-20#1 · 1973-09-24#1 · 1974-04-25#1
+Bulgu: Mindelo ve Espargos 1494-1975 boyasızdı (Tordesillas, Avalon).
+
+## Gine-Bissau (gine-bissau) — bakıldı 5/5
+1973-09-24#1 · 1980-11-14#1 · 1994-07-03#1 · 1998-06-07#1 · 1999-05-07#1
+Bulgu: Kusur yok.
+
+## São Tomé ve Príncipe (sao-tome-ve-principe) — bakıldı 1/1
+1975-07-12#1
+Bulgu: Kusur yok.
+
+## Nijerya (nijerya) — bakıldı 13/13
+1960-10-01#1 · 1963-10-01#1 · 1966-01-15#1 · 1966-07-29#1 · 1967-05-30#1 · 1970-01-15#1 · 1975-07-29#1 · 1979-10-01#1 · 1983-12-31#1 · 1985-08-27#1 · 1991-12-12#1 · 1993-11-17#1 · 1999-05-29#1
+Bulgu: Kebbi'deki Nijer yaması Birnin Kebbi, Zuru, Yelwa ile giderildi.
+
+## Kongo-Kinşasa (kongo-kinsasa) — bakıldı 9/9
+1960-06-30#1 · 1960-07-11#1 · 1960-09-14#1 · 1961-01-17#1 · 1965-11-24#1 · 1971-10-27#1 · 1997-05-17#1 · 1997-09-07#1 · 1998-08-02#1
+Bulgu: Moba, Pepa, Pweto, Kinşasa, Mbanza-Ngungu noktaları; Kolvezi 1960-07-11..1963-01-14 Katanga. Katanga üç noktayla sınırlı, geri kalanı açık.
+
+## Tanzanya (tanzanya) — bakıldı 12/13
+1964-04-26#1 · 1967-02-05#1 · 1967-02-06#1 · 1977-02-05#1 · 1978-11-01#1 · 1979-04-11#1 · 1985-11-05#1 · 1992-01-01#1 · 1995-10-29#1 · 1995-11-23#1 · 1998-08-07#1 · 1999-10-14#1
+Bulgu: Mpanda, Ushirombo boşlukları ve Kenya içindeki Voi, Kwale yamaları giderildi. Kagera 1978 işgali yok (not #730).
+
+## Angola (angola) — bakıldı 6/6
+1977-05-27#1 · 1988-12-22#1 · 1991-05-31#1 · 1994-11-20#1 · 2002-02-22#1 · 2002-04-04#1
+Bulgu: Kongo içindeki Angola adacığı Mbanza-Ngungu ve Kinşasa ile giderildi.
+
+## Mozambik (mozambik) — bakıldı 9/9
+1977-05-30#1 · 1984-03-16#1 · 1986-10-19#1 · 1986-11-06#1 · 1990-11-30#1 · 1992-10-04#1 · 1994-10-27#1 · 2017-10-05#1 · 2019-08-06#1
+Bulgu: Tete kuzeyindeki Zambiya yaması Fingoè ve Furancungo ile giderildi; kameralar düzeltildi.
+
+## Zimbabve (zimbabve) — bakıldı 9/11
+1980-04-18#1 · 1983-01-01#1 · 1987-12-22#1 · 1987-12-31#1 · 2000-02-13#1 · 2005-05-19#1 · 2009-02-11#1 · 2017-11-21#1 · 2017-11-24#1
+Bulgu: Zumbo, Livingstone ve Limpopo taşmaları için Guruve, Karoi, Rufunsa, Victoria Falls, Kasane, Pandamatenga, Bobonong, Beitbridge, Rutenga, Chiredzi eklendi.
+
 ## MOTOR LİSTESİ
 
 - 1908-1950 karelerinde Afar/Cibuti çevresinde Habeşistan renginde kopuk küçük parçalar ve kırmızı hat kırıntıları (belgeli sınır D katmanı ile petek uyuşmuyor).
 - 1913 karelerinde Tana Gölü çevresine kırmızı sınır çiziliyor.
 - Bulala künyesi/boyası yok (not #719).
 - Ortak: sömürge federasyonları (AOF, AEF, Nijerya) iki renk anahtarına bölünmüş; 20° D Güneybatı Afrika–Bechuanaland sınırında tarak artefaktı; Gana batı sınırında çıkıntı.
+- Futa Calon-Solima sınırında parmak biçimli taşma; Harper doğusunda ve Nzerekore çevresinde sınır çizgisi kırıntıları.
+- Gambiya 1956-1963: veri doğru, ortası Senegal renginde (not #728).
+- Allada ve Whydah künyesi/boyası yok (not #729).
+- İngiliz Nijeryası iki renk anahtarına bölünmüş.
