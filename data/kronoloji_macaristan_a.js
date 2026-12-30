@@ -143,12 +143,12 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"Erdélyi Országgyűlési Emlékek VI (1608-1614), MTA, https://real-eod.mtak.hu/2891/1/3_MHHC_OrszaggyulesiEmlekek_Comitialia_B_Er_06_1608-1614.pdf: Rákóczi Zsigmond 7 Mart'ta ayrıldı, aynı gün seçime başlandı · Erdély története (Köpeczi, ed.), https://mek.oszk.hu/02100/02109/html/196.html: «március 7-én pedig már Báthori Gábor volt Erdély fejedelme» (ikisi de 30.12.2026 okundu)",
   ic_not:"VIKI2-3012: gün 1608-11-11 (yalnız EB1911) → 1608-03-07 (birincil belge neşri + akademik tarih). Kasım 1608 Porte onayının gelişiyle karışmış olabilir (çıkarım). || ONCEKI: Tek kaynak; gün açık. Aynı sayfada Matthias'ın 16 Kasım 1608 seçimi atlasta var." },
 
-{ taraflar: ["erdel", "habsburg"], kimlik:"m-038802","toprak":false,  t:"1645-11-16", b:"Linz Barışı — I. György Rákóczi Macar Protestanlarının haklarını teyit ettirdi", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
+{ taraflar: ["erdel", "habsburg"], kimlik:"m-038802","toprak":false,  t:"1645-12-16", b:"Linz Barışı — I. György Rákóczi Macar Protestanlarının haklarını teyit ettirdi", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
   etiket:["erdel","rakoczi","protestan"],
   yer_id:"",
   d:"Erdel Prensi I. György Rákóczi, otuz yıl savaşları sırasında Habsburg'a karşı kazandığı üstünlükle imparatoru Macar Protestanlarının tüm haklarını bir kez daha onaylamaya zorladı. Linz Barışı, Macar Protestanlığının son büyük siyasî zaferi olarak anılır.",
-  kaynak:"M. Hengerer, Kaiser Ferdinand III. (1608-1657), Böhlau 2012 (açık erişim https://e-book.fwf.ac.at/api/object/o:426/download) Linz antlaşmasını (Rákóczi'ye yedi komitat, mezhep hükümleri) anlatır: «Linzer Vertrag vom 16. November 1645» der",
-  ic_not:"Gün 16 Eylül'den 16 Kasım'a alındı (Hengerer; 30.12.2026 okundu). Bir arşiv kaydı 16 Aralık 1645'i de verir: çelişki defteri Ç-VIKI2-3012-4." },
+  kaynak:"Hámori Nagy Zs., Világtörténet 2012/1-2, s. 3, https://tti.abtk.hu/images/kiadvanyok/folyoiratok/vil%C3%A1gt%C3%B6rt%C3%A9net/vt_2012_1-2/001-014_hamori-nagy.pdf: III. Ferdinand barışı 16 Aralık 1645'te Linz'de imzaladı (30.12.2026 okundu) · M. Hengerer, Kaiser Ferdinand III. (1608-1657), Böhlau 2012 (açık erişim https://e-book.fwf.ac.at/api/object/o:426/download) Linz antlaşmasını (Rákóczi'ye yedi komitat, mezhep hükümleri) anlatır: «Linzer Vertrag vom 16. November 1645» der",
+  ic_not:"HAKEMLİ KARAR (30.12.2026): 16 Aralık 1645; Hámori Nagy ve FriVer+ arşiv kaydı aynı günü verir, Hengerer'in 16 Kasım'ı tek kalır (Ç-VIKI2-3012-4)." },
 
 { taraflar: ["macaristan-habsburg"], kimlik:"m-038872","toprak":false,  t:"1704-07-06", b:"II. Rákóczi Ferenc Erdel prensi seçildi", tur:"isyan", onem:4, dunya:3, kapsam:"ic",
   etiket:["rakoczi","bagimsizlik","kuruc"],

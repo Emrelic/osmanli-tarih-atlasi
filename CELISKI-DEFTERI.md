@@ -2395,8 +2395,8 @@ EB1911: 11 Kasım 1608. Erdélyi Országgyűlési Emlékek VI ve Erdély törté
 ## Ç-VIKI2-3012-3 (30.12.2026) — Kraliçe Elisabeth'in ölümü (m-038602) — KAPANDI: 19 Aralık 1442
 EB1911: 13 Aralık 1443. NDB 4 ve ADB 6 «Elisabeth»: 19 Aralık 1442. Madde taşındı.
 
-## Ç-VIKI2-3012-4 (30.12.2026) — Linz Barışı (m-038802) — AÇIK
-EB1911: 16.09.1645. Hengerer, Ferdinand III. (2012): «Linzer Vertrag vom 16. November 1645». FriVer+ pa000299-1974: 16.12.1645 ön güvence belgesinin onayı (noktalar Ağustos). KARAR (30.12.2026, koordinatör): 16.11.1645, Hengerer; EB1911 kaynak sayılmaz.
+## Ç-VIKI2-3012-4 (30.12.2026) — Linz Barışı (m-038802) — KAPANDI
+EB1911: 16.09.1645. Hengerer, Ferdinand III. (2012): «Linzer Vertrag vom 16. November 1645». FriVer+ pa000299-1974: 16.12.1645 ön güvence belgesinin onayı (noktalar Ağustos). Hámori Nagy, Világtörténet 2012/1-2, s. 3: 16.12.1645. HAKEMLİ KARAR (30.12.2026, koordinatör): 16.12.1645; Hengerer'in günü tek kalır, EB1911 kaynak sayılmaz. KAPANDI.
 
 ## Ç-VIKI2-3012-5 (30.12.2026) — II. Rákóczi Ferenc'in Erdel prensi seçilmesi (m-038872) — AÇIK
 Köpeczi (2007): 6 Temmuz 1704. History of Transylvania (MEK 03407/254): diyet 7 Temmuz'da açıldı (seçim günü vermiyor). Keresztény Magvető 2004/3 (epa 02190/00199): diyet 7-12 Temmuz. Gün değiştirilmedi. Ayrıca madde «Macar sınıfları» der; seçen Erdel zümreleridir.
