@@ -81,3 +81,61 @@ kabul YANLIŞ+BEYANSIZ ≤ 1. Ölçüm MAC'te, `git show 6cc5dd7cf` üzerinden, 
 
 **BİRLEŞEMEZ** (3 > 1). Üçü de küçük metin ve dilim işidir: Johor ve Muar'ın `kaynak:` günü, m-028217 ile m-028218'in gün beyanı, Klang'ın Malaka dönemi.
 Örnek dışı öneriler: Butuan başlangıcı Mayıs 1942, iki ikiz madde, Blambangan çelişkisi.
+
+---
+
+# Yeniden örneklem: gezi-gda3-3012 = 903a1be7a (tohum 30122028, 14 yeni + 5 düzeltme grubu)
+
+Evren `git diff 2f24d55d5..903a1be7a` (yalnız gda3'ün kendi değişiklikleri): 92 yerleşim, 153 madde. Önce örneklenen yerler ve yazarın kendi
+örneklemi çıkarıldı; havuz 344 birim. Ölçüt aynı. Ölçüm MAC'te, 30.12.2026. Veri düzeltilmedi.
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Terengganu isg 1941-12-30..1945-09-17 | Donnison: Kelantan'a 17 Eylül; Terengganu için gün yok | BEYANLI |
+| 2 | Selat Panjang s 1858..1945-09-02 hollanda-dogu-hint | Hall: 1858 Siak antlaşması | BEYANLI (abi merkez Siak) |
+| 3 | Thanh Hoa s 1281..1400-03-23 tran-hanedani | LoC Vietnam: Trần 1225-1400 | BEYANLI (gün) |
+| 4 | m-028771 1909-03-10 İngiliz-Siyam antlaşması | Hall bl. 33: 1909 | BEYANLI (gün) |
+| 5 | Singapur isg 1942-02-15..1945-09-05 | LoC Singapur: 15 Şubat; 5 Eylül | VAR |
+| 6 | m-029771 1945-03-09 Japon darbesi | LoC Vietnam: 9 Mart 1945 | VAR |
+| 7 | m-023890 1343 Bali | Hall: fetih 1331'de başladı, anlaşılan 1343'te tamamlandı | VAR (yıl) |
+| 8 | m-038134 1976-07-02 | LoC Vietnam, künye bölümü ve çizelge | VAR |
+| 9 | Pasuruan s 1527..1616 boşluk | Hall: eski hanedan burada tutundu, Mataram sonra aldı | BEYANLI |
+| 10 | Batam s 1400..1477 malay-sultanliklari | Hall: Bintan Mansur Şah devrinde Malaka'da; Batam adı yok | BEYANLI |
+| 11 | Naga isg 1941-12-18..1945-04-28 | Morton: 18 Aralık; Smith: 28 Nisan | VAR |
+| 12 | Moc Hoa s 1954-07-21..1975-04-30 guney-vietnam | LoC Vietnam, çizelge ve metin | VAR |
+| 13 | Banyuwangi s 1697..1767-03-29 bali-kralliklari | Margana: 1697 Buleleng, 1726 Mengwi | VAR (yıl; bitiş günü beyanlı) |
+| 14 | m-030414 1959-05-30 Singapur seçimi | LoC Singapur: Mayıs 1959, 51 üyeli meclis | BEYANLI (gün, 43 sandalye) |
+| D1 | Johor ve Muar, 1511-08-24 (dört dilim) | `kaynak:` günü 24 Ağustos, Ç-K6-T2M-1 anılıyor | BEYANLI, kapandı |
+| D2 | Klang, Perak, Seremban 1477..1511-08-24 malaka-sultanligi | Hall bl. 19: Klang ve Perak adıyla; Seremban beyanlı | VAR, kapandı |
+| D3 | Huế, Hội An, Đà Nẵng, Quang Tri, Quang Ngai: 1786-07-01 | Hall s. 452: Hué Temmuz 1786'da alındı | VAR (ay; ötekiler abi merkez Hué ile beyanlı) |
+| D4 | Butuan isg 1942-05-01 | Morton: Macajalar'a 3 Mayıs; Smith: Nisan 1945'te Butuan Körfezi'nde Japon birliği | BEYANLI, kapandı |
+| D5 | m-028217 / m-028218 | LoC Vietnam: Haziran 1884; `kesinlik:"ay"` ve gün beyanı var | VAR (ay), kapandı |
+
+**Sayım (19): VAR 10 · BEYANLI 9 · BEYANSIZ 0 · YANLIŞ 0 · AÇILAMADI 0.** YANLIŞ+BEYANSIZ = **0**.
+
+## İlk kusurlar ve örnek dışı bulgular
+
+- Üç BEYANSIZ kapandı (D1, D2, D5). Palawan (12 Mayıs 1942) ve Dagupan (22 Aralık 1941) işgal başları da düzeltilmiş.
+- İkizler kapandı: m-944501 ve m-944533 yok, m-023890 ve m-039302 duruyor. Blambangan çelişkisi defterde (Ç-BLAMBANGAN-1639).
+- m-024703 yok (istisna uygulanmış). m-028586 bu kez birlesik6'nın günü veren LoC kaynağını taşıyor; o sayfa burada açılmadı.
+
+## Düşme denetimi (betik; değişen 9 veri dosyası, 2f24d55d5 ↔ 903a1be7a, ortak taban ce9f91dee)
+
+- **birlesik6'nın getirdiği dilimlerden kaybolan yok.** 40 dilim aynı gün ve sahiple duruyor, `kaynak:`ına ekleme yapılmış.
+  Dört dilim (Hội An, Đà Nẵng, Quy Nhơn, Quang Ngai; le 1471-03-22..1558) Mạc dönemi için bilerek üçe bölünmüş, 22 Mart günü korunmuş.
+- **birlesik6'nın değiştirdiği madde ve künye alanlarından, kaynaklarından kaybolan yok.** Eski metin duruyor, yanına ekleme yapılmış.
+- 2f24d55d5'te olup burada olmayan tek madde m-029493 (1935, kaynağı «OH philippines — YIL»). Silen gda3'ün kendisi (6cc5dd7cf'de de yok);
+  olay m-029501'de 15 Kasım 1935 günüyle duruyor.
+- Eski kayıtlardaki kayıplar da gda3'ün kendi değişikliği: Tidore'nin üç diliminde Britannica yerine LoC Endonezya; on iki Filipin noktasında
+  1898-08-13..12-10 ABD `isg:` satırının kaldırılması (Manila dışı).
+- Değişen dosyaların dışı 2f24d55d5 ile birebir aynıdır (git diff).
+
+## Tarama
+
+- Örtüşen, ters, ara boşluklu dilim, bilinmeyen künye ve `isg:` devleti `s:` sahibiyle aynı olan kayıt yok. İlk turdaki ay takvimi ve Malaka günü aşımları kapandı.
+- Künye ömrünü aşan 10 dilim kaldı (Hanoi 1954-10-10; yedi yerde linyi-champa 1000-01-01; Malaka 1825-03-01; Vigan 1572). Onu da 2f24d55d5'te vardı.
+- `denetle`, `paketle`, `push_kapisi` koşturulmadı.
+
+## Hüküm
+
+**GİRER** (0 ≤ 1).
