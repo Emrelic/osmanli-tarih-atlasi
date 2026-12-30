@@ -2001,3 +2001,11 @@ HÜKÜM: 16.12 HAKEM uygulandı. Şehrin düşüşü (sahiplik kırılması) 24 
 ## Ç-CELAYIR-1340 (30.12.2026, tdv-uygula) — KAPALI
 
 m-008294 «İlhanlı sonrası Azerbaycan» ↔ TDV «Celâyirliler» (1340 Bağdat; Azerbaycan ve Tebriz 1358). Madde Irak'a çevrildi; Revan, Urmiye ve Aras çevresi 14 yerleşim Tebriz zincirine (Çobanlı 1338 – Altın Orda 1357 – Celâyirli 1358) alındı; m-008514 1355 → 1357 (Iranica 'Chobanids'; TDV «İran» 758/1357).
+
+## Ç-AMDZ-3012-1 (30.12.2026, amerika-duzelt) — Konfedere hükümetin sonu — KAPALI
+
+NPS Appomattox ("Surrender Events After Appomattox") ve Dickinson College House Divided (node/43983): 5 Mayıs 1865. New Georgia Encyclopedia ("Capture of Jefferson Davis"): Davis 3 Mayıs'ta vardı, son toplantı ertesi gün (4 Mayıs). Karar 1865-05-05: iki kaynak ve künye sonu aynı günü verir. Bütün dilimler ve m-015832 bu güne alındı.
+
+## Ç-AMDZ-3012-2 (30.12.2026, amerika-duzelt) — Mexico City'de Fransız işgalinin başı — KAPALI
+
+García Bahena (UNAM tezi, 2018): öncü birlik 5 Haziran, Forey'in girişi ve işgalin başı 10 Haziran 1863. UNAM IIH DJM018: Bazaine 7 Haziran, Forey iki gün sonra. Karar 1863-06-10: tez konunun özel çalışmasıdır ve m-015786 ile aynı gündür.
