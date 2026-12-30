@@ -24,7 +24,7 @@ m-961012	YENI	1913-04-30	olaylar_ek10.js	Sırp ordusu Arnavutluk kıyısından �
 m-961013	YENI	1913-07-14	olaylar_ek10.js	Tekirdağ ve Çorlu geri alındı
 m-961014	YENI	1913-07-21	olaylar_ek10.js	Kırklareli, Lüleburgaz ve Vize geri alındı
 m-961015	YENI	1914-03-31	olaylar_ek10.js	Yunan ordusu Güney Arnavutluk’tan çekiliyor; Rumlar özerklik ilân etti
-m-961016	YENI	1913-07-26	olaylar_ek10.js	Osmanlı birlikleri Mustafapaşa’ya girdi
+m-961016	YENI	1913-07-22	olaylar_ek10.js	Osmanlı birlikleri Mustafapaşa’ya girdi
 m-961017	YENI	1912-10-31	olaylar_ek10.js	Yunan donanması İmroz’u işgal etti
 m-961018	YENI	1912-11-01	olaylar_ek10.js	Hımara Yunanistan’a katıldığını ilân etti
 m-016424	d+gun	1891-01-01	olaylar_ek16.js	Müleydâ Savaşı — İkinci Suud Devleti'nin sonu, Necid Râşidîler'e geçti
