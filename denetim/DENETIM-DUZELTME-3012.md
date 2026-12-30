@@ -67,3 +67,70 @@ Yazana dönen:
 Doğrulananlar (yeniden yapılmasın): Bilecik 24 Mart ve 1 Nisan; 8-9 Ocak ve 15-16 Temmuz cümleleri; Batum 14.04.1918, 24.12.1918, 07.07.1920; Artvin 28.03.1918; Ağustos 1918 ilhakı; Alasonya 19 Ekim (Cassavetti) ve Schurman'ın gün vermediği; m-949816'nın silindiği; 8 Kafkas yerinde kalıp.
 Emre kararına not (B-BIRLESIK9-3012-4): komşular üç ayrı kalıpta: Ardahan, Posof, Hanak `d:` Osmanlı 1919-04-20'ye kadar; Ahıska `__BOSLUK__` 1918-10-30..1919-04-13; Batum grubu Osmanlı `d:` 23.04.1920'den sonra da sürüyor (Anadolu'da o gün TBMM'ye geçiliyor).
 Borç ve çelişki: BORÇ: TDV artvin (17.12.1918, Nisan 1920) ikinci kaynak · Afyon Mart 1921 günü · Krayova 1769 başı maddesiz · Ford 1915 okunmadı. ÇELİŞKİ: Alasonya 18/19 Ekim 1912 (Ford / Cassavetti), deftere yazılmamış.
+
+---
+
+# Ek denetim: paket denetimi düzeltmeleri = 578bc426d..33fe48933 (30.12.2026, denetçi DENETÇİ-5, model Fable 5.2; yazan birleştirme ajanı, model Opus 5.6)
+
+Evren: `git log 578bc426d..33fe48933` = 2 commit (f1cc9dfcd, 33fe48933), 10 dosya; `git diff --word-diff`. Koordinatörün saydığı birimlerin hepsine bakıldı (çekiliş yok): Havsa, Malkara, Tekirdağ, Çorlu, Lüleburgaz dilimleri + m-949823 · Bilecik Ocak 1921 `isg` + m-949822 · m-038802 Linz · m-038872 · m-029090. Bakılmadı (listede yok): "Kosmidion → İstanbul önündeki savaş (Kılıç)" metin değişikliği (çok sayıda dilim), Mora künyesinden Britannica atfının silinmesi, Ç-NADIR-1736.
+Okunan (kendim açtım, kendi kopyam):
+- N. Çetin, «Millî Mücadele Döneminde Tekirdağ», Millî Mücadele'nin Yerel Tarihi c. 10, TÜBA 2022 (tuba.gov.tr `TUBA-978-625-8352-72-6_ch03.pdf`, 63 s.; PDF s. 37 = basılı s. 237).
+- Ö. Mert, «İşgalden Kurtuluşa Doğu Trakya», Atatürk Yolu 58 (2016), DergiPark dosya 624436 (54 s.; PDF s. 37 = basılı s. 159).
+- Sofuoğlu-Bilgin (yukarıdaki kopya), s. 363-369.
+- M. Hengerer, *Kaiser Ferdinand III.* (Böhlau 2012), e-book.fwf.ac.at o:426 (580 s.; PDF s. 270 = basılı s. 251).
+- Zs. Hámori Nagy, Világtörténet 2012/1-2, s. 1-14 (tti.abtk.hu PDF; s. 3). Yazarın göstermediği, denetçinin bulduğu kaynak.
+- B. Köpeczi, «Rákóczi fejedelmi címének európai elismerése», Szörényi-Festschrift (MTA 2007), iti.abtk.hu PDF s. 2.
+- M. Matsaberidze, Journal of Constitutional Law 2021/1-2 (constcourt.ge PDF, s. 2 dn. 3).
+AÇILAMADI (denenmedi, brif): TDV bilecik, tekirdag. Okunmadı: FriVer+ pa000299-1974, MEK 03407/254, Doğruöz (Gelibolu, Kırklareli bölümleri), Mert s. 161-163 (bitiş günleri; yalnız s. 159 ve 161'in 1 Kasım cümlesi okundu).
+Yapılmayan: `denetle`, koşu, tarayıcı; veri düzeltilmedi.
+
+## Hedefli (hepsi)
+
+| Kayıt | Kaynakta okunan; cümle neyi tarihliyor | Sınıf | Ağır? |
+|---|---|---|---|
+| Havsa `isg f:1920-07-25` | Çetin s. 237: "25 Temmuz'da Uzunköprü, Pınarhisar, Havsa, 26 Temmuz'da Malkara, Kırkkilise, Lalapaşa, Edirne işgal edildi." Yerin işgalini tarihliyor. | VAR | |
+| Malkara `isg f:1920-07-26` | aynı cümle. Mert s. 141 (PDF 19): Yunan sol grubu "24 Temmuz günü Malkara ve Keşan hattına kadar gelip ve bu iki kasabayı işgal ederken". Mert de "işgal" der; kayıt bunu "hattına kadar gelindiğini yazar" diye yumuşatmış. Çelişki Ç-TRAKYA-1920'de AÇIK, üçüncü kaynak aranmamış, Çetin'in seçilme gerekçesi yazılmamış. | BEYANLI (çelişki açık) | |
+| Tekirdağ `isg` Yunan→İtilaf 1922-10-16 | Mert s. 159: "16 Ekim 1922 tarihinden itibaren … Tekirdağ'da aynı gün İngiliz birlikleri tarafından işgal edildi." Şehrin İngilizlerce işgalini tarihliyor. | VAR | |
+| Lüleburgaz 1922-10-17 | Mert s. 159: "Fransızlar ise ancak 17 Ekim günü Lüleburgaz'ı işgal etmeye başlamışlardı." İşgalin başını tarihliyor. | VAR | |
+| Çorlu `isg` Yunan→İtilaf 1922-10-16 | Mert s. 159: "16 Ekim 1922 tarihinden itibaren İtalyan tahliye komisyonu Sinekli'den itibaren Çerkezköy ve Çorlu havalisine vararak aynı gün akşam 21.00 itibaren son Yunan askeri birliklerinin Çerkezköy istasyonundan hareket etmesini sağlarken". Komisyonun yöreye varışını ve Çerkezköy istasyonundan ayrılışı tarihliyor; Çorlu'nun boşaltılmasını ya da devrini değil. Dilimde "BEYANLI YAKLAŞIKLIK" yazılı. | BEYANLI | |
+| m-949823 başlık: "İtilaf birlikleri Tekirdağ, Çorlu ve Lüleburgaz'ı Yunan ordusundan devraldı" | Çorlu için kaynakta birlik de devir de yok (yukarıdaki cümle: komisyon, havali). Gövde doğru aktarıyor, `ic_not` beyanlı; başlık Çorlu'yu Tekirdağ'la aynı kesinlikte söylüyor. | BEYANSIZ (başlık) | evet (① çekirdek toprak maddesi) |
+| olaylar.js m-943280 notu: "İtilaf taburları 14 Ekim'de geldi, Yunan tahliyesi 1 Kasım'da bitti" | Mert s. 159: "Müttefik piyade taburları 14 Ekim 1922 akşamı … mıntıkalara varmışlardı"; s. 161 (PDF 39): "1 Kasım 1922'de Yunanlıların Doğu Trakya'dan tahliye edilmiş". | VAR | |
+| Bilecik `isg` 1921-01-08..01-11, m-949822 | Sofuoğlu-Bilgin s. 367: "8-9 Ocak günü … Pazarcık-Karaköy-Bilecik-Söğüt mıntıkalarının tamamını işgal etmiş" (mıntıka) · s. 369 (PDF 13): İsmet Bey'in emrinde Yunanlıların "10-11 Ocak gecesi kuzeybatıya doğru çekildiği" (İnönü önünden çekilme). Başlangıç 8 Ocak TDV bilecik'ten (açılmadı); bitiş beyanlı. Maddedeki "Bursa'dan üç koldan" ifadesi eserde bulunamadı (arandı: "üç kol"; eser 6 Ocak'ta Yenişehir, İnegöl, Dumlupınar yönlerini sayar). | BEYANLI | |
+| m-038802 Linz `t:1645-11-16` | Hengerer s. 251: "…die in den Linzer Vertrag vom 16. November 1645 gemündet hatten". Kayıttaki alıntı kaynakta var. Ama Hámori Nagy, Világtörténet 2012/1-2, s. 3: "a fejedelem és a császár augusztusi békekötésére, amelyet III. Ferdinánd 1645. december 16-án írt alá Linzben" (Ağustos barışını Ferdinand'ın Linz'de imzaladığı gün). Çelişki defterindeki FriVer+ kaydı da 16.12.1645. 16 Aralık'ı iki bağımsız kaynak veriyor, 16 Kasım'ı yalnız Hengerer; "KARAR: 16.11.1645" tek kaynakla verilmiş (`CLAUDE.md` "Hakemli karar": iki bağımsız akademik kaynak). | YANLIŞ (hakem kuralına göre gün 16.12.1645) · katalog 8 | evet (② antlaşma, `onem:4`) |
+| m-038872 "Erdel prensi", 6 Temmuz 1704, Gyulafehérvár | Köpeczi s. 2 (basılı sayfa PDF'te görünmüyor): "II. Rákóczi Ferencet 1704. július 6-án választották meg a rendek Gyulafehérvárott erdélyi fejedelemnek." Seçimi tarihliyor. 7 Temmuz (diyetin açılışı) çelişkisi kayıtta yazılı. | VAR | |
+| m-029090 `t:1919-02-01`, `kesinlik:"ay"` | Matsaberidze s. 2 dn. 3: "As a result of the elections of February 1919, 109 out of the 130 members of the Constituent Assembly were Social Democrats." Ayı ve çoğunluğu taşır, gün yok; kayıt öyle beyanlı, Vikipedi atfı kaldırılmış. | BEYANLI | |
+
+## Kırılma ± 30 gün madde (33fe48933, bütün `olaylar*.js` + `kronoloji*.js`)
+
+| Kırılma | Madde |
+|---|---|
+| Havsa 1920-07-25 | YOK: yeri anan madde yok (yalnız 1920-07-20 "Yunan ordusunun Doğu Trakya'yı işgali — Edirne ve Kırklareli"; Havsa'yı anmaz) |
+| Malkara 1920-07-26 | YOK: aynı durum |
+| Tekirdağ, Çorlu 1922-10-16 · Lüleburgaz 1922-10-17 | m-949823 (aynı gün / −1 g), üçünü de anar |
+| Çorlu 1922-10-30 | m-943280, aynı gün |
+| Bilecik 1921-01-08 / 01-11 | m-949822 (aynı gün / −3 g; çekilmeyi de anlatır) |
+
+Yapı: `node --check` 6 dosyada temiz (commit'ten çıkarılan kopya). Çorlu: Yunan `isg` 1922-10-16'da biter, İtilaf `isg` 10-16..10-30, `s:` TBMM 10-30'dan; bitişik. `denetle` ölçülmedi.
+Sayım (11 birim): VAR 5 · BEYANLI 4 · BEYANSIZ 1 · YANLIŞ 1 · AÇILAMADI 0 | AĞIR 2.
+Eski hatalar (bu iki commit'in değil): Havsa ve Malkara 1920 işgal başı maddesiz.
+
+## Hüküm: GİRMEZ (iki madde düzelene kadar; ötekiler tutuyor)
+
+Başlık başlık:
+- Havsa 25.07.1920, Malkara 26.07.1920 (Çetin s. 237): **DOĞRU** (Malkara çelişkisi açık, beyanlı).
+- Tekirdağ 16.10 / Lüleburgaz 17.10.1922 (Mert s. 159): **DOĞRU**.
+- Çorlu 16.10.1922: dilim **BEYANLI** (yazanın dediği gibi çıkarım; kaynak boşaltma demiyor); m-949823 **başlığı YANLIŞ/BEYANSIZ**: Çorlu'yu "devraldı" diye söylüyor.
+- Bilecik Ocak 1921: **DOĞRU** (beyanlı; "üç koldan" kaynakta bulunamadı).
+- Linz 16.11.1645 (Hengerer): **YANLIŞ**: Hengerer öyle yazıyor, ama iki bağımsız kaynak 16.12.1645 veriyor.
+- m-038872 (Köpeczi): **DOĞRU**. m-029090 (Şubat 1919, ay): **DOĞRU**.
+
+Girmesi için:
+1. m-038802: gün 16.12.1645 (Hámori Nagy 2012 s. 3 + FriVer+ pa000299-1974; FriVer+ yazan ya da hakem tarafından açılmalı, ben açmadım); Hengerer'in 16 Kasım'ı `ic_not`a çelişki olarak; Ç-VIKI2-3012-4'teki "KARAR 16.11" geri alınmalı. Madde `d:` metni Ağustos anlaşması ile Aralık onayını ayırmalı.
+2. m-949823 başlığı Çorlu'yu devralınmış gibi söylememeli (ör. "İtilaf birlikleri Tekirdağ ve Lüleburgaz'a girdi; tahliye komisyonu Çorlu yöresinde").
+Düzeltme önerileri (girişi durdurmaz):
+3. Malkara `kaynak:`ında Mert'in cümlesi aslına uygun aktarılmalı ("bu iki kasabayı işgal ederken"); Ç-TRAKYA-1920'ye seçim gerekçesi ya da üçüncü kaynak.
+4. m-949822 "Bursa'dan üç koldan" ifadesi kaynağa bağlanmalı ya da çıkarılmalı.
+5. Havsa ve Malkara'nın 1920 işgal başına yeri anan madde (ya da 20 Temmuz maddesine adları).
+Doğrulananlar (yeniden yapılmasın): Çetin s. 237 günleri; Mert s. 159'un 14, 16, 17 Ekim cümleleri ve s. 161'in 1 Kasım cümlesi; Sofuoğlu-Bilgin s. 367 ve 369; Hengerer s. 251 alıntısı; Köpeczi cümlesi; Matsaberidze cümlesi.
+Not: B-BIRLESIK9-3012-4'ten "KARAR: Emre" kaldırılmış, hukukî sahip kararı Ç-ELVIYE-1918'de koordinatör kararı olarak yazılmış; defter metni "açık hüküm veren kaynak okunmadı" diyor. İçerik hükmüm değişmedi (BEYANLI); kararın Emre'ye sorulup sorulmayacağı koordinatörün işidir.
+Borç ve çelişki: BORÇ: FriVer+ ve MEK 03407/254 denetçi tarafından okunmadı · Havsa/Malkara 1920 maddesiz. ÇELİŞKİ: Linz 16.11 / 16.12.1645 (Hengerer / Hámori Nagy + FriVer+): defterdeki karar kuralla çelişiyor.
