@@ -88,10 +88,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"João'nun (I. João) komutasındaki Portekiz ordusu, İngiliz okçularının da desteğiyle, sayıca çok daha kalabalık bir Kastilya ordusunu Aljubarrota'da ağır bir yenilgiye uğrattı. Zafer Aviz hanedanının tahtını kesinleştirdi ve Portekiz'in iki asır sürecek bağımsızlığını güvenceye aldı; İngiltere ile ittifak (1386 Windsor Antlaşması) bu zaferin doğrudan mirasıdır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama: Britannica 'Battle of Aljubarrota' (14 Ağustos 1385)" },
 
-{ kimlik:"m-009303","toprak":true,  t:"1415-08-21", b:"Ceuta'nın fethi — sömürge çağının açılışı", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Sebte (Ceuta)",
-  etiket:["askeri","toprak-kazanc","din","konu-askeri","konu-din"],
-  d:"I. João komutasındaki bir Portekiz donanması, Cebelitarık Boğazı'nın Afrika yakasındaki Ceuta'yı Merînî hâkimiyetinden aldı. Bu, bir Avrupa devletinin Afrika kıtasında kurduğu ilk kalıcı üstü ve Portekiz'in yüzyıllar sürecek denizaşırı genişlemesinin başlangıç noktasıdır; seferde genç şehzade Henrique de yer aldı.",
-  kaynak:"TDV `portekiz`: 1415: Ceuta fethi sömürge dönemini açtı" },
+/* m-009303 -> kronoloji_sinir_iberya3012.js (30.12.2026) */
 
 // ══════════════════════════════════════════════════════════════════
 // II. KEŞİFLER ÇAĞI — AFRİKA KIYISI VE OKYANUS YOLU (1419-1497)

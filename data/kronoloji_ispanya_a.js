@@ -136,12 +136,7 @@ window.KRONOLOJI_ISPANYA_A = [
   d:"1478'deki papalık bulasından iki yıl sonra krallar iki Dominikan keşişi engizitör, iki din adamını da yardımcı (assessor ve procurator fiscal) olarak atadı; Sevilla'ya gidip göreve başlamaları emredildi ve şehir yetkilileri onlara her türlü yardımı vermekle yükümlü kılındı.",
   kaynak:"W. H. Prescott, Ferdinand and Isabella, c. I (Gutenberg #6918), bölüm 'Inquisition': «the nomination, on the 17th of September, 1480, of two Dominican monks as inquisitors, with two other ecclesiastics ... with instructions to proceed at once to Seville»",
   ic_not:"Tek kaynak; gün cümlede okundu. Atlasta 1478-11-01 (bula) var; ilk atama günü eksikti. Prescott aynı bölümde Sevilla'da ilk fermanın 2 Ocak 1481'de yayımlandığını da yazar (ayrı madde yapılmadı, tek kaynak)." },
-{ taraflar: ["ispanya", "fransa"], kimlik:"m-038643","toprak":true,  t:"1493-01-19", b:"Barselona Antlaşması: Fransa'nın Rusiyon ve Cerdanya'yı iade etmesi öngörüldü", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","toprak","aragon","fransa"],
-  yer_id:"Barselona",
-  d:"VIII. Charles İtalya seferinin arkasını güvenceye almak için Rusiyon ve Cerdanya'nın iadesini kabul etti; Charles Tours'ta, Fernando ve İsabella Barselona'da aynı gün imzaladı. Antlaşma ayrıca karşılıklı yardım ve birbirinin düşmanına yardım etmeme hükümleri taşıyordu.",
-  kaynak:"W. H. Prescott, Ferdinand and Isabella, c. II (Gutenberg #6967): «signed by Charles at Tours, and by Ferdinand and Isabella at Barcelona, January 19th, 1493»; «This treaty, which involved the restoration of Roussillon and Cerdagne, was of great importance to the crown of Aragon» (c. II, bölüm Barcelona antlaşması).",
-  ic_not:"Tek kaynak. Atlas yerlesimler_avrupa.js'te Perpignan 1493-01-19 ucu kronoloji maddesiz kalmıştı (Değişmez 2). Fiilî devir tarihi ve teslim şekli (Rusiyon'un 1493'te alınışı) okunmadı; madde yalnız antlaşma günüdür. Atlasta 1475-01-01 'Perpignan Fransızlara teslim' maddesi vardır." },
+/* m-038643 -> kronoloji_sinir_iberya3012.js (30.12.2026) */
 { taraflar: ["papalik", "ispanya"], kimlik:"m-038644","toprak":true,  t:"1493-05-03", b:"Papa VI. Alexander bulasıyla keşfedilen toprakları Katolik Krallar'a onayladı", tur:"din", onem:4, dunya:5, kapsam:"dis",
   etiket:["din","diplomasi","kesif","kastilya"],
   yer_id:"Roma",
