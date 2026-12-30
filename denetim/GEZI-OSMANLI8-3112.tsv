@@ -1,0 +1,20 @@
+# Osmanlı 1850-1913 ikinci kısım (BULGU.tsv 52-108) + Rumeli taraması (199 yer). Haritaya bakılmadı; düzeltmeler 1228’den sonraki ilk tam koşuda görünür.
+gün	yer	bulgu	hüküm	yapılan
+1912-1913	Doğu Trakya (23 yer)	işgal yok ya da 26.03.1913’te başlıyor	kesin	isg 1912 sonbaharından 13-22.07.1913’e; m-961001…004, 013, 014
+1912-1913	Serez, Drama, Kavala, Pravişte, Nevrokop, Petriç	işgal yok	kesin	Bulgar isg; m-961005…007
+1912-1913	İskeçe, Dedeağaç, Ferecik, Sofulu, Dimetoka, Távri, Kumçiftliği, Stérna, Çirmen	işgal yok	kesin	Bulgar isg; m-961008
+1912-10-24	Kumanova	düz Sırbistan	kesin	Osmanlı + Sırp isg, 30.05.1913’e dek
+1912-10-26	Gevgili, Doyran	Köprülü’den önce	kesin	Kasım 1912 başı; Doyran Bulgar
+1912-11	İpek, Taşlıca	işgal yok	ek bulgu	Karadağ isg; m-961009
+1912-11-28	İlbasan, Draç, Leş	Sırp işgali yok	kesin	isg, Nisan 1913’e dek; m-961010, 012
+1913-03	Ergiri, Delvine, Tepedelen, Ayasaranda, Butrint, Hımara	Yunan işgali yok	ek bulgu	isg; m-961011, 015
+1913-04-23	İşkodra, Drivasto	düz Karadağ	kesin	isg 23.04-14.05.1913
+1912	Bozcaada, İmroz	düz Yunan; Bozcaada savaştan önce	ek bulgu	isg, 30.05.1913’e dek; sonrası Emre’ye soru
+1913-07-21	Edirne	gün	hakemli	22.07.1913
+1912-10-31	Vodina	kamera	kesin	odak_yer yalnız Vodina
+1912-11-29	Ohri, Debre	ikiz şüphesi	ikiz değil	not
+1891-01-01	Kasîm, Riyad ve güney	savaştan önce	kesin	12 yer Ocak 1891’de tek gün
+1913-07-08	Lahsa, Katîf, Ukayr, Cübeyl	gün	hakemli	05.05.1913
+1878-03-03	m-016147	kamera Doğu Anadolu	kesin	yer_id Ayastefanos, odak Balkanlar
+1859, 1861	m-015658, m-015742	kamera geniş	şüpheli	odak_yer Portsaid / Cebel-i Lübnan
+1906-10-01	Akabe	petek taşması	kesin	nokta listesi (borç -1)

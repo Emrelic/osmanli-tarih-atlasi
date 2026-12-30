@@ -87,20 +87,10 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `arnavutluk` — AYNEN: \"28 Kasım 1912'de İsmâil Kemali, Avlonya'da Arnavutluk'un istiklâlini ilân etti\" · hassasiyet: GÜN" },
 
 // ── 1912 · Ohri ve Debre ─────────────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-016887","toprak":true,  t:"1912-11-29", k:"kayip", onem:3, dunya:2, kapsam:"ic", yer_id:"Ohri",
-  b:"Ohri ve Debre'de Osmanlı hâkimiyetinin sona ermesi",
-  gun:"29 Kasım 1912", yer:"Ohri, Debre (Dibra)", kisiler:"Sırp ordusu",
-  etiket:["askeri","toprak-kaybi","konu-askeri"],
-  d:"Manastır'ın düşüşünden on bir gün sonra Sırp ordusu batı Makedonya'nın göller bölgesine girdi; Ohri'de beş asırlık Osmanlı hâkimiyeti sona erdi ve kuzeydeki Debre de aynı harekât içinde elden çıktı.",
-  kaynak:"TDV `ohri` — AYNEN: \"Ohri'deki Osmanlı hâkimiyeti 29 Kasım 1912'de tamamen sona erdi ve şehir Sırp ordusunun eline geçti.\" · hassasiyet: GÜN · NOT: Debre için TDV bu maddede ayrı gün vermez; aynı harekâtın parçası olarak anıldı" },
+{"taraflar":["osmanli"],"kimlik":"m-016887","toprak":true,"t":"1912-11-29","k":"kayip","onem":3,"dunya":2,"kapsam":"ic","yer_id":"Ohri","b":"Ohri ve Debre'de Osmanlı hâkimiyetinin sona ermesi","gun":"29 Kasım 1912","yer":"Ohri, Debre (Dibra)","kisiler":"Sırp ordusu","etiket":["askeri","toprak-kaybi","konu-askeri"],"d":"Manastır'ın düşüşünden on bir gün sonra Sırp ordusu batı Makedonya'nın göller bölgesine girdi; Ohri'de beş asırlık Osmanlı hâkimiyeti sona erdi ve kuzeydeki Debre de aynı harekât içinde elden çıktı.","kaynak":"TDV `ohri` — AYNEN: \"Ohri'deki Osmanlı hâkimiyeti 29 Kasım 1912'de tamamen sona erdi ve şehir Sırp ordusunun eline geçti.\" · hassasiyet: GÜN · NOT: Debre için TDV bu maddede ayrı gün vermez; aynı harekâtın parçası olarak anıldı","ic_not":"m-016885 (28 Kasım) Debre’yi, bu madde Ohri’yi anlatır; ikiz değildir · GEZI-OSMANLI8-3112"},
 
 // ── 1913 · İşkodra ───────────────────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-016903","toprak":true,  t:"1913-04-23", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"İşkodra",
-  b:"İşkodra'nın Karadağlılar tarafından işgali",
-  gun:"23 Nisan 1913", yer:"İşkodra (Shkodër)", kisiler:"Hasan Rıza Paşa, Esad Paşa (Toptanî), Karadağ ordusu",
-  etiket:["askeri","toprak-kaybi","konu-askeri"],
-  d:"Birinci Balkan Savaşı'nın en uzun kuşatmalarından biri İşkodra'da yaşandı; aylarca süren direnişin ardından şehir Karadağ kuvvetlerine bırakıldı. İşkodra, savaşın sonuna kadar dayanan son Osmanlı kalelerindendi.",
-  kaynak:"TDV `balkan-savasi` — AYNEN: \"Karadağlılar da 23 Nisan'da İşkodra'yı işgal ettiler\" · hassasiyet: GÜN" },
+{"taraflar":["osmanli"],"kimlik":"m-016903","toprak":true,"t":"1913-04-23","k":"kayip","onem":3,"dunya":3,"kapsam":"ic","yer_id":"İşkodra","b":"İşkodra'nın Karadağlılar tarafından işgali","gun":"23 Nisan 1913","yer":"İşkodra (Shkodër)","kisiler":"Hasan Rıza Paşa, Esad Paşa (Toptanî), Karadağ ordusu","etiket":["askeri","toprak-kaybi","konu-askeri"],"d":"Birinci Balkan Savaşı'nın en uzun kuşatmalarından biri İşkodra'da yaşandı; aylarca süren direnişin ardından şehir Karadağ kuvvetlerine bırakıldı. İşkodra, savaşın sonuna kadar dayanan son Osmanlı kalelerindendi. Karadağ şehri üç hafta sonra büyük devletlere bırakmak zorunda kaldı; harita bu süreyi işgal taramasıyla gösterir.","kaynak":"TDV `balkan-savasi` — AYNEN: \"Karadağlılar da 23 Nisan'da İşkodra'yı işgal ettiler\" · hassasiyet: GÜN","ic_not":"Karadağ dönemi `s:` yerine `isg:` yazıldı · GEZI-OSMANLI8-3112"},
 { kimlik:"m-016905","toprak":true,  t:"1913-05-14", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"İşkodra",
   b:"Karadağ İşkodra'yı boşalttı; büyük devletlerin uluslararası kolordusu şehre girdi",
   gun:"14 Mayıs 1913", yer:"İşkodra (Shkodër)", kisiler:"Karadağ ordusu, uluslararası kolordu",
@@ -124,13 +114,7 @@ window.OLAYLAR_2S0920 = [
 // =====================================================================
 
 // ── 1913 · Lahsa ─────────────────────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-016916","toprak":true,  t:"1913-07-08", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Lahsa",
-  b:"İbn Suud Lahsa'yı aldı — Osmanlı'nın Körfez kıyısındaki hâkimiyetinin sonu",
-  gun:"8 Temmuz 1913", yer:"Lahsa, Hüfûf, Katîf, Ukayr (Uceyr), Cübeyl",
-  kisiler:"Abdülazîz b. Suûd (İbn Suud)",
-  etiket:["askeri","toprak-kaybi","konu-askeri"],
-  d:"Necid emîri Abdülazîz b. Suûd, Osmanlı garnizonunu çıkararak Lahsa bölgesini ele geçirdi ve merkezi Hüfûf'a yerleşti. Katîf ve Ukayr iskeleleriyle birlikte Körfez'in batı kıyısı Suud idaresine geçti; Osmanlı Devleti'nin bölgedeki elli yıllık idaresi sona erdi.",
-  kaynak:"TDV `lahsa` — AYNEN: \"merkezi Hüfûf'a yerleşti (8 Temmuz 1913)\" · hassasiyet: GÜN" },
+{"taraflar":["osmanli"],"kimlik":"m-016916","toprak":true,"t":"1913-05-05","k":"kayip","onem":3,"dunya":3,"kapsam":"ic","yer_id":"Lahsa","b":"İbn Suud Lahsa'yı aldı — Osmanlı'nın Körfez kıyısındaki hâkimiyetinin sonu","gun":"5 Mayıs 1913","yer":"Lahsa, Hüfûf, Katîf, Ukayr (Uceyr), Cübeyl","kisiler":"Abdülazîz b. Suûd (İbn Suud)","etiket":["askeri","toprak-kaybi","konu-askeri"],"d":"Necid emîri Abdülazîz b. Suûd, Osmanlı garnizonunu çıkararak Lahsa bölgesini ele geçirdi ve merkezi Hüfûf'a yerleşti. Katîf ve Ukayr iskeleleriyle birlikte Körfez'in batı kıyısı Suud idaresine geçti; Osmanlı Devleti'nin bölgedeki elli yıllık idaresi sona erdi.","kaynak":"A Handbook of Arabia, c. I (Admiralty, 1916; okundu 30.12.2026), s. 302-303: İbn Suûd «on May 5th seized Hofuf without much fighting, and soon afterwards took Qatif»; Osmanlı garnizonu önce Katar’a, sonra Basra’ya çekildi · Z. Kurşun, Belleten 63/236 (1999), https://belleten.gov.tr/tam-metin/2498/tur (okundu 30.12.2026): İbn Suûd «1913 Mayıs’ında» Ahsa’nın kontrolünü ele geçirdi · TDV `lahsa` — AYNEN: \"merkezi Hüfûf'a yerleşti (8 Temmuz 1913)\" · hassasiyet: GÜN","ic_not":"HAKEMLİ KARAR: TDV lahsa 8 Temmuz 1913 der; iki bağımsız kaynak Mayıs 1913’ü verir, gün Handbook’tandır (TDV suudi-arabistan da 4 Mayıs der). Eski gün 1913-07-08 (çelişki defterinde) · GEZI-OSMANLI8-3112"},
 
 // ── 1914 · Basra ─────────────────────────────────────────────────────
 { taraflar: ["osmanli"], kimlik:"m-017022","toprak":true,  tur:"isgal", t:"1914-11-22", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Basra",

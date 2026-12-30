@@ -2715,3 +2715,19 @@ Cavicchioli 2002 ve Enciclopedia Italiana «Napoleone I»: 11 Eylül 1802 · DBI
 ## Ç-MARENGO-1800 — Alessandria sözleşmesi günü (30 Aralık 2026, NOT679-3012)
 
 Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana «Napoleone I»: Melas 16 Haziran'da teslim oldu. Atlas 15.06, AÇIK.
+
+## Ç-EDIRNE-1913 — Edirne'nin geri alındığı gün (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+TDV «edirne» ve İ. Alp (Karadeniz Araştırmaları XV/60, 2018): 21 Temmuz 1913 · Öztaş - Koçan (Humanitas 11, 2023, s. 292-294, Süer 1981'e dayanır): Bulgarlar 21/22 Temmuz gecesi boşalttı, Enver Bey'in telgrafı 22 Temmuz, saat 10.30. KARAR: 22 Temmuz (olay gününün telgrafı). Kırklareli 21 Temmuz kalır (iki kaynak aynı).
+
+## Ç-TEKIRDAG-1912 — Tekirdağ'ın Bulgar işgali (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+Ashmead-Bartlett (1913, s. 240): 11 Kasım'dan iki gün sonra (13 Kasım) · Koltuk (Humanitas 12/24, 2024, s. 265): 10 Kasım'a kadar. Atlas 13 Kasım (10 Kasım akşamı şehirde olan tanık), AÇIK.
+
+## Ç-LAHSA-1913 — Lahsa'nın İbn Suûd'a geçişi (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+TDV «lahsa»: 8 Temmuz 1913 · TDV «suudi-arabistan»: 4 Mayıs · A Handbook of Arabia (Admiralty, 1916, s. 302-303): 5 Mayıs · Kurşun (Belleten 63/236, 1999): Mayıs 1913. KARAR: 5 Mayıs 1913.
+
+## Ç-MULEYDA-1891 — Müleydâ savaşı (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Atlas Ocak 1891 (21'ine konuldu, ay düzeyi), AÇIK.

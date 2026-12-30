@@ -1,0 +1,22 @@
+# kimlik	ne	gun	dosya	baslik (56d8f57154 ile karsilastirma)
+m-028841	b	1913-05-04	devletler.js	Abdülazîz bin Suûd Lahsâ'ya girdi; Osmanlı garnizonu Katar üzerinden Basra'ya çekildi.
+m-016903	d	1913-04-23	olaylar_2s_0920.js	İşkodra'nın Karadağlılar tarafından işgali
+m-016916	gun	1913-05-05	olaylar_2s_0920.js	İbn Suud Lahsa'yı aldı — Osmanlı'nın Körfez kıyısındaki hâkimiyetinin sonu
+m-016918	d+gun	1913-07-22	olaylar_ek.js	Edirne'nin geri alınışı
+m-961001	YENI	1912-10-18	olaylar_ek10.js	Bulgar ordusu sınırı aştı: Mustafapaşa’nın işgali
+m-961002	YENI	1912-10-29	olaylar_ek10.js	Lüleburgaz Bulgarların eline geçti
+m-961003	YENI	1912-11-07	olaylar_ek10.js	Çorlu’nun Bulgar işgali
+m-961004	YENI	1912-11-13	olaylar_ek10.js	Tekirdağ’ın Bulgar işgali
+m-961005	YENI	1912-10-28	olaylar_ek10.js	Nevrokop’un Bulgar işgali
+m-961006	YENI	1912-11-06	olaylar_ek10.js	Serez ve Drama’nın Bulgar işgali
+m-961007	YENI	1912-11-05	olaylar_ek10.js	Petriç ve Doyran’da Bulgar idaresi
+m-961008	YENI	1912-11-19	olaylar_ek10.js	Dedeağaç’ın Bulgar işgali
+m-961009	YENI	1912-11-01	olaylar_ek10.js	Karadağ ordusu İpek ve Taşlıca’da
+m-961010	YENI	1912-11-29	olaylar_ek10.js	Sırplar Adriyatik’te: Draç ve Leş’in işgali
+m-961011	YENI	1913-03-14	olaylar_ek10.js	Yunan ordusu Güney Arnavutluk’ta: Ergiri ve Tepedelen
+m-961012	YENI	1913-04-30	olaylar_ek10.js	Sırp ordusu Arnavutluk kıyısından çekildi
+m-961013	YENI	1913-07-14	olaylar_ek10.js	Tekirdağ ve Çorlu geri alındı
+m-961014	YENI	1913-07-21	olaylar_ek10.js	Kırklareli, Lüleburgaz ve Vize geri alındı
+m-961015	YENI	1914-03-31	olaylar_ek10.js	Yunan ordusu Güney Arnavutluk’tan çekiliyor; Rumlar özerklik ilân etti
+m-016424	d+gun	1891-01-21	olaylar_ek16.js	Müleydâ Savaşı — İkinci Suud Devleti'nin sonu, Necid Râşidîler'e geçti
+# silinen kimlikler: 

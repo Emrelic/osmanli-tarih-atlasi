@@ -3904,3 +3904,14 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BALKANORTA-3012-10: çeviri bekleyen: m-944002, m-944003, m-024071, m-008184; yer adı Hodidjed, Žabljak Crnojevića.
 - [ ] B-NOT679-3012: 1772 için yere özgü teslim günleri yok (M. Bär 1909: 403, okunmadı); 5 Ağustos akademik metinde doğrudan okunmadı. 1309, 1331, 1343, 1939 (Kwidzyn/Grudziądz/Chojnice/Bydgoszcz), Grudziądz 1945-03-06, Malbork 1945-01-28 akademik kaynaksız, beyanlı.
 - [ ] B-NOT713-3012: 15.06.1800'de Piemonte'nin devrini anlatan akademik metin yok; 24 fructidor an X metni (Bulletin des lois) okunmadı; 1799 birleşme oylamasının günü yok; Torino ve Cuneo'nun öteki uçları bakılmadı.
+
+## B-GEZI-OSMANLI8-3112 — Osmanlı 1850-1913, ikinci kısım (dal gezi-osmanli8-3112, 30.12.2026)
+
+- [ ] B-GEZI-OSMANLI8-3112-1: NOKTA/MOTOR: Akabe noktası var ama 1946'da başlıyor; 1906 karesinde Taba'nın peteği doğu yakasına taşıyor (m-016711). 1906-1946 sahip zinciri (Osmanlı, Hicaz, Ürdün mandası) kaynağı okununca geriye uzatılacak.
+- [ ] B-GEZI-OSMANLI8-3112-2: SORU (Emre): Bozcaada ve İmroz 30.05.1913-1923 arası düz Yunan (21.12.2026 hakem kararı). Limni, Midilli ve Sakız aynı dönemde Osmanlı + işgal taralı. Öneri: üçü gibi yazılsın. Varsayılan: karar korundu, yalnız 1912-30.05.1913 işgal yapıldı.
+- [ ] B-GEZI-OSMANLI8-3112-3: 1912 işgal günü okunmayan, beyanlı yazılan yerler: Mustafapaşa, Kavala, Pravişte, İskeçe, Nevrokop, Petriç, Doyran, Gevgili, Ferecik, Sofulu, Dimetoka, Távri, İpek, Taşlıca, Draç, Leş, Vize, Uzunköprü, Keşan, Malkara, Şarköy, İpsala, Enez ve sınır köyleri. Okunmadı: Erickson, Defeat in Detail; Hall; ATASE Balkan Harbi ciltleri. DergiPark 429, dlib.si (Leković 2018) ve army.gr açılmadı.
+- [ ] B-GEZI-OSMANLI8-3112-4: Akçahisar ve Mat'ın 1912-13 Sırp işgali için yer adı geçen metin bulunamadı; yazılmadı. Sırp çekilmesi (Nisan 1913) yalnız makale özetinden.
+- [ ] B-GEZI-OSMANLI8-3112-5: KÜNYE: Kuzey Epir özerk yönetimi (Şubat-Ekim 1914) için künye ve renk yok; harita Arnavutluk gösterir.
+- [ ] B-GEZI-OSMANLI8-3112-6: Doğu Trakya'nın batısında hukukî sahip: Edirne ve Kırklareli 30.05-21/22.07.1913 arası Osmanlı + işgal, Dimetoka ile Kumçiftliği aynı aralıkta Bulgar toprağı. Eski kalıp korundu (Edirne İstanbul Antlaşması'yla Osmanlı'da kaldı).
+- [ ] B-GEZI-OSMANLI8-3112-7: Bagirmi 1897 ve Uganda 1899 himaye etiketi (şüpheli, kapsam dışı komşu) ele alınmadı.
+- [ ] B-GEZI-OSMANLI8-3112-8: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI8-3112.txt.
