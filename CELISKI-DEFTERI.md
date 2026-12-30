@@ -2184,3 +2184,19 @@ TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanista
 ## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
 
 Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
+
+## Ç-OSMANLI3-3012-1 — Azak'ın kaybı, 1696 (30 Aralık 2026, gezi-osmanli3)
+
+TDV (depodaki alıntı): 7 Muharrem 1108 = 6 Ağustos 1696 · Rus anlatısı: 18-19 Temmuz Jülyen = 28-29 Temmuz Gregoryen · Kurtaran, Belleten: 26 Temmuz · bir DergiPark makalesi: 19 Temmuz · bir Balıkesir Üniversitesi makalesi: 6 Ağustos. Son üçü yalnız arama özetinde görüldü, okunmadı. Atlasın dört ayrı günü TDV gününde birleşti (1696-08-06), AÇIK.
+
+## Ç-OSMANLI3-3012-2 — Alacahisar (Kruševac) 1444-1458 (30 Aralık 2026, gezi-osmanli3)
+
+TDV alacahisar ile TDV leskofca birbirini tutmuyor (depodaki alıntılar): biri Segedin'den sonra Sırp Despotluğu'na dönüş, öteki Alacahisar, Dubočica ve Toplice'yi Ağustos 1445, Ekim 1446 ve Mart 1447'de Osmanlı tahririnde gösterir. Veri değişmedi, AÇIK.
+
+## Ç-OSMANLI3-3012-3 — Böğürdelen'in (Šabac) Kara Yorgi'ye teslimi (30 Aralık 2026, gezi-osmanli3)
+
+TDV bogurdelen: 26 Ocak 1806 · Ranke, History of Servia (1848 çevirisi), IX. bölüm: Şubat 1807, Belgrad'dan sonra; Ağustos 1806 Mişar savaşında kale hâlâ Türklerdeydi. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1806-01-26'da kaldı, AÇIK. İkinci kaynak adayı: Tošković, O padu Beograda i Šapca (1930), okunmadı.
+
+## Ç-OSMANLI3-3012-4 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli3)
+
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
