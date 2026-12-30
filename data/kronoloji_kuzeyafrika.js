@@ -104,10 +104,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   ic_not_ham_d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti (bkz. [[zeyyani]]).", d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti.",
   kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi" },
 
-{ kimlik:"m-008396","toprak":true,  taraflar:["merini"], t:"1347-01-01", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-008396","toprak":true,  taraflar:["merini"], t:"1347-09-15", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Ebü'l-Hasan Ali'nin ordusu Tunus'a girerek Hafsîlerin topraklarını (Tunus, Bicâye, Kostantîne) ele geçirdi; Merînî gücü kısa süreliğine bütün Mağrib'e yayıldı.",
-  kaynak:"TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 291-292 (OKUNDU; İbn Haldûn'a dayanır): Ebü'l-Hasan yazın Bicâye ve Kostantîne'yi aldı, 15 Eylül 1347'de Tunus'a girdi; Biskra ve Cerîd şeyhleri de bağlılık bildirdi. İki şehrin alınış günü metinde yok, Tunus'un günüyle yazıldı · gezi-arap5 30.12.2026 · önceki: TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı","gun":"15 Eylül 1347","kesinlik":"gun"},
 
 { kimlik:"m-008419","toprak":true,  taraflar:["merini"], t:"1348-01-01", b:"Merînîler on yıllık Tilimsan hâkimiyetini kaybetti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],
