@@ -281,11 +281,11 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"862 (1458) yılında Uzun Hasan ilk Gürcistan seferine çıktı; Tiflis'i yağmaladı ve altı kale ele geçirdi. Kafkasya'ya yönelen dört seferin ilkidir ve Akkoyunlu'nun artık kendi çekirdek bölgesinin dışına taşan bir güç olduğunu gösterir.",
   kaynak:"uzun-hasan" },
 
-{ kimlik:"m-009826","toprak":true,  t:"1461-08-15", b:"Uzun Hasan Trabzon’un fethini engelleyemedi", gun:"H. 865 / 1461", ic_not_gun:"H. 865 / 1461 — yıl hassasiyeti · TDV `uzun-hasan`, `akkoyunlular`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"siyaset",
+{ kimlik:"m-009826","toprak":true,  t:"1461-08-15", b:"Uzun Hasan Trabzon’un fethini engelleyemedi", kesinlik:"gun", gun:"15 Ağustos 1461", ic_not_gun:"Gün Y. Yücel, Belleten 49/194 (1985): «çoktan Trabzon’a sahip olmuştu (15 Ağustos 1461)». TDV `uzun-hasan` ve `akkoyunlular` yalnız H. 865 / 1461 verir (GEZI-BEYLIK-3012)", tur:"siyaset",
   onem:4, dunya:3, kapsam:"dis", etiket:["siyaset","osmanli","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Trabzon",
   d:"865 (1461) yılında Fâtih Sultan Mehmed Trabzon'u fethetti ve Uzun Hasan buna engel olamadı. Uzun Hasan daha önce Trabzon Komnenos hanedanından Despina Hatun ile evlenerek imparatorluk ailesiyle bağ kurmuştu. Bir asır önce Akkoyunlu'nun akın düzenlediği devletin Osmanlı eliyle ortadan kaldırılması, iki devletin Doğu Anadolu'da karşı karşıya geldiği ilk andır — Otlukbeli'ne giden sürecin başlangıcıdır.",
-  kaynak:"uzun-hasan · akkoyunlular" },
+  kaynak:"uzun-hasan · akkoyunlular · Y. Yücel, «Fatih’in Trabzon’u Fethi Öncesinde Osmanlı-Trabzon-Akkoyunlu İlişkileri», Belleten 49/194 (1985), https://belleten.gov.tr/tam-metin/1862/tur" },
 
 { kimlik:"m-009839","toprak":true,  t:"1462-01-01", b:"Hasankeyf alındı, Eyyûbî kalıntısı sona erdi; Bayburt katıldı", gun:"H. 866 / 1462", ic_not_gun:"H. 866 / 1462 — yıl hassasiyeti · TDV `uzun-hasan`, `akkoyunlular`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:4, dunya:1, kapsam:"dis", etiket:["askeri","toprak","fetih","konu-askeri"],
