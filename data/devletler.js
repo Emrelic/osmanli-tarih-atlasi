@@ -7843,7 +7843,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"mac-hanedani", ad:"Mạc Hanedanı (Đại Việt)", tur:"hanedanlik", bolge:"guneydogu-asya",
-  f:"1527-06-15", t:"1677-01-01", baskent:"Thăng Long → Cao Bằng", harita:"mac-hanedani",
+  f:"1527-07-22", ic_not_f_lab2:"GEZİ LAB2 30.12.2026: 1527-06-15 ay takvimi günüydü (6. ay 15. gün), Batı günü sanılarak yazılmıştı → 22 Temmuz 1527 Gregoryen (12 Temmuz Jülyen). Đại Việt sử ký toàn thư, Bản kỷ q. 15 (zh.wikisource) «六月，莫登庸自古齋入京，逼帝禪位…十五日，百官班定». Madde m-940629.", t:"1677-01-01", baskent:"Thăng Long → Cao Bằng", harita:"mac-hanedani",
   ozet:"Lê tahtını gasbedip Kuzey Vietnam'ı elli yıl yöneten, sonra Cao Bằng'a çekilip Ming himâyesinde bir asır daha süren hânedan (bkz. [[le-hanedani]]). TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"Britannica, ‘Mac family’ (Mạc ailesi Tonkin’i 1527–1592 yönetti; 1592’de topraklarının çoğunu Trịnh’e kaybetti), https://www.britannica.com/topic/Mac-family ; Cambridge University Press, Ming China and Vietnam (2014/2016, excerpt: Mạc 1592’de Đông Kinh’den çıkarıldı), https://assets.cambridge.org/97811075/76285/excerpt/9781107576285_excerpt.pdf . TDV’de müstakil madde yok (bakıldı).",
   ic_not:"GDA-OKYANUSYA 1 Kasım 2026: 1527 (kuruluş yılı) ve 1592 (Thăng Long’un kaybı) Britannica ile yıl düzeyinde uyumlu; 1527-06-15 günü ve 1677 sonu (Cao Bằng) bu turda ikinci akademik kaynakla teyit EDİLEMEDİ — gün/bitiş tek tanıklı.",
@@ -8494,7 +8494,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"ho-hanedani", ad:"Hồ Hanedanı (Vietnam)", tur:"hanedanlik", bolge:"guneydogu-asya",
-  f:"1400-03-01", t:"1407-06-17", baskent:"Tây Đô (Thanh Hóa)",
+  f:"1400-04-01", ic_not_f_lab2:"GEZİ LAB2 30.12.2026: 1400-03-01 → 1400-04-01 (bkz. tran-hanedani ic_not_t_lab2; madde m-940628).", t:"1407-06-17", baskent:"Tây Đô (Thanh Hóa)",
   ozet:"Hồ Quý Ly'nin Trần hanedanını devirip kurduğu, çok kısa ömürlü hanedan; Ming Çin'inin istilasıyla sona erdi. HANEDAN ÖMRÜ kimliğidir — yedi yıllık en kısa ömürlü Vietnam hanedanlarından. TDV'de ayrı maddesi yok; tarihler standart akademik kaynağa göredir.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
@@ -8530,7 +8530,7 @@ window.DEVLETLER = [
   ic_not:"DOGU-500-1281 künye genişletme (kaynaklı dilimlere uyum; t: 1782-04-06 → 1782-04-20, f: 1767-12-28 → 1767-10-01; örnek: Nakhon Pathom (Phra Pathom) 1767-10-01→1782-04-20 (erken 88 gün, geç 14 gün))"
 },
 { id:"tran-hanedani", ad:"Trần Hanedanı (Vietnam)", tur:"hanedanlik", bolge:"guneydogu-asya",
-  f:"1225-01-01", t:"1400-03-01", baskent:"Thăng Long (Hanoi)",
+  f:"1225-01-01", t:"1400-04-01", ic_not_t_lab2:"GEZİ LAB2 30.12.2026: 1400-03-01 → 1400-04-01. Đại Việt sử ký toàn thư, Bản kỷ q. 8 (zh.wikisource) «二月二十八日，黎季犛逼帝禪位» — ay takvimi 2/28 = 23 Mart 1400 Jülyen = 1 Nisan 1400 Gregoryen (Çin takvim tablosu, Yuk Tung Liu; Vietnam takvimi bir gün ayrılabilir). Madde m-940628.", baskent:"Thăng Long (Hanoi)",
   ozet:"Lý hanedanının yerini alan, üç Moğol istilasını (1258, 1285, 1288) püskürten güçlü Vietnam hanedanı; Hồ Quý Ly'nin (bkz. [[ho-hanedani]]) tahtı gaspetmesiyle sona erdi. HANEDAN ÖMRÜ kimliğidir. TDV'de ayrı maddesi yok; tarihler standart akademik kaynağa göredir.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
