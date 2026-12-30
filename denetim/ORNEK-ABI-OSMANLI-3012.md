@@ -94,3 +94,46 @@ Okunamadı: Iranica «Chobanids» (403), Setton (sunucu yanıt vermedi). TDV yas
 | Belgrad 1945-11-29..1992-04-27 | Hrv. enc. «Jugoslavija»: iki gün de var | BEYANLI |
 | Aydın MÖ 27..395 | Treccani «Efeso»: MÖ 129 Asia; eyalet eşlemesi beyanlı | BEYANLI |
 | Eçmiyadzin 1338-07-16..1357 | Iranica 403 | AÇILAMADI |
+
+---
+
+# İkinci dal: abi-osmanli2-3012, 900aecf9ed (30.12.2026)
+
+Evren `fa76f69ba9..900aecf9ed`: 116 dilimin yalnız `kaynak` metni değişmiş (betik: gün/sahip değişen 0, eski metin hepsinde korunmuş).
+77'si DOĞRULANDI, 39'u DOĞRULANAMADI etiketli; yazarın 80'inin öteki 3'ü (Temeşvar) yeniden açılmadığını raporda söylüyor.
+Örneklem: 77'den tohum 30122026, yer başına 1, 16 dönem. TDV isteği yok, başlık değiştirilmedi.
+
+**HÜKÜM: GİRMEZ** — YANLIŞ 1 + BEYANSIZ 1 = 2 (ölçüt ≤1). Gün ya da sahip değişikliği gerekmez; sorun "DOĞRULANDI" etiketinde.
+
+| # | Dönem | Kaynak ne taşıyor | Hüküm |
+|---|---|---|---|
+| 1 | Tebriz 1357..1358 altinorda | Trakya SBD 22/1: Tebriz adıyla; 758 (1356-57) Canı Beg, Temmuz 1358 Üveys. Ahi Cuk arası metinde yazılı | VAR (yıl) |
+| 2 | Tırnova 1946-09-15..1990-11-15 | snl: Kasım 1990 (gün yok); Hrv. enc.: 15.9.1946. Ülke geneli yazılı | BEYANLI |
+| 3 | Lugos 1989-12-22..2000 | Hrv. enc. «Rumunjska»: 22.12.1989. Ülke geneli yazılı | BEYANLI |
+| 4 | Belgrad 1688-09-06..1690-10-08 | Hrv. enc. «Beograd»: şehir adıyla, 1688 Avusturya, 1690 Osmanlı | VAR (yıl) |
+| 5 | Haram 1716-11-16..1918-11-16 | Hrv. enc. «Banat»: 1718 ve savaş sonrası; Haram yok, bölge geneli yazılı. Günler kaydın eski kaynağına dayanıyor | BEYANLI |
+| 6 | Rusçuk 1946..1990 | 2 ile aynı | BEYANLI |
+| 7 | Ahıska 1918-05-26..1918-06-04 Gürcistan | Çini Şimşek: 26.5.1918 Gürcistan'ın kuruluşu, genel. Ahıska'nın o dokuz günde Gürcistan'da olduğunu söylemiyor; Kurt da tarihsiz "Türk kuvvetlerinin eline geçti" diyor. Sahip gösterilmemiş, yeni metinde beyan yok | BEYANSIZ |
+| 8 | Rudnik 1444-08-15..1459-06-20 | Hrv. enc. «Branković, Đurađ»: 1444 Segedin; «Srbija»: 1459. Bölge geneli ve yıl düzeyi yazılı | BEYANLI |
+| 9 | Kütahya 1080..1097 | Kolay 2022: fetih 1075-1078 (yazar "kaynaklarda açık bilgi yok, kuvvetle muhtemel" diyor); 1097 tutuyor. Kayıt 1080 | YANLIŞ (baş) |
+| 10 | İstanbul 1204..1261 latin | Hrv. enc. «Istanbul»: 1204, 1261 | VAR (yıl) |
+| 11 | Küçük Kaynarca 1946..1990 | 2 ile aynı; ülke geneli beyanı aynı kaydın önceki cümlesinde | BEYANLI |
+| 12 | Ayasuluk MÖ 129..27 | Treccani «Efeso»: MÖ 129 Asia başkenti; son uç künyeden | VAR (baş) |
+| 13 | İznik 1204..1261 | Treccani «Nicea»: 1204, Ağustos 1261 | VAR (yıl) |
+| 14 | Behisni 1150..1155 | Alican 2014: 545/1150 Mesud, 550/1155 Nûreddin | VAR (yıl) |
+| 15 | Tutrakan 1990-11-15..2000 | snl: Kasım 1990. Ülke geneli yazılı | BEYANLI |
+| 16 | Temeşvar 1920-06-04..1947-12-30 | Treccani «Banato» Timişoara'yı Romanya payında adıyla anar, Trianon 1920; 1947 ülke düzeyinde | VAR (baş) |
+
+VAR 7 · BEYANLI 7 · YANLIŞ 1 · BEYANSIZ 1 · AÇILAMADI 0.
+
+## Aynı kusur örneklem dışında (77 yeni metin okundu, kaynakları yeniden açılmadı; Behisni hariç)
+
+Metnin kendi verdiği yıl dilimin ucuyla tutmuyor, yine de DOĞRULANDI yazılmış:
+- Behisni 1000..1084 bizans ve 1084..1097 selcuklu: Alican 477/1085 der (açıldı, doğru aktarılmış).
+- Cizre 1108..1127: metin 501/1107 der.
+- İzmit MÖ 75 (`-0074`)..MÖ 27: metin MÖ 74 (`-0073`) der. 395 ucu için gösterilen «Vlora» maddesi İzmit'i anlatmaz.
+- Ahıska d 1918-06-04..10-30: 7 numarayla aynı metin; Türk eline geçiş var, günü yok.
+
+Yazar 1180/1182 Kütahya farkını DOĞRULANAMADI saymış; aynı ölçü bunlara da uygulanmalı.
+Öneri: Kütahya 1080, Behisni 1084 (2), Cizre 1108, İzmit -0074 etiketi "KISMEN: kaynak <yıl> der" olsun; Ahıska'nın iki dilimine
+"kaynak Gürcistan'ın kuruluşunu / tarihsiz Türk denetimini anlatır, Ahıska'nın o günkü sahibini göstermez" eklensin; doğrulanan sayısı düşürülsün.
