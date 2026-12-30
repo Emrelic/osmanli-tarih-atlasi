@@ -64,6 +64,11 @@ Yazılmayan ve bulgular: 1774-07-21 Kabartay — Kazgerieva vd. (EpSBS 2019) Kü
 sorunlu, BULGU). 1380 Yalta/Aluşta (antlaşmalar 28.11.1380 / 23.2.1381 yalnız özetten). Drivasto 1396 (kaynak: daha önce Osmanlı'ya geçti). Cividale 1420
 (kaynak: 1419 sonu). 1385, 1402, 1403, 1406, 1413, 1723 → `denetim/TDV-GEREKEN-LAB2-3012.md`.
 
+**Parti 3 (evrene taşıma, 8 gün kapandı)** — m-008778 Maraş 1381 (TDV kahramanmaras) · m-009174 Muş 1405-02-18 (TDV timur) ·
+m-010644 Ridâniye 1517-01-22 → Feremâ 01-11 ve Ebû Ramâd 01-22 (TDV dulkadirogullari) · m-013195 Prut 1711-07-21 → Taganrog (TDV prut) ·
+m-017695 Katowice (Gerlich & Stawarz; madde 1922-06-20, kayıt 06-03 — gün farkı BORÇ) · m-012356 Tambov 1636 (BRE) · m-008708 Cebelitarık 1374 (TDV).
+Yazılmayan: Kabartay 1774 (kaynak devri desteklemiyor), Mantova 1707 / Piombino 1548 / Stuttgart 1534 / Barnaul 1730 (adayların kaynağı Vikipedi ya da doğrulanmamış).
+
 ## BIRLESIK-3012-TUR3 — 6 gün (dal aab770b75 ile birleştirildi)
 
 | Gün | Sonuç |
