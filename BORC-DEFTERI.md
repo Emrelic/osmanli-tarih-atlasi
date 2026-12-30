@@ -3094,3 +3094,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] -12: «1918-09-02 Tebriz'e girdi» maddesi Budak'la çelişiyor (8 Haziran giriş, 23 Ağustos 11. Fırka); madde değiştirilmedi.
 - [ ] -13: Diyarbakır 1353/1364, Musul 1366 (Wing, The Jalayirids; OAPEN indirmesi hata verdi, okunmadı), Tiflis 1521 (araştırılmadı). Tebbes 1353-81 `kert` dilimi dayanaksız: `kaynak:` Meyyâfârikîn boşluk notunu taşıyor.
 - [ ] -14: Vâsıt/Basra 1411-1416 Döndü Hatun (Celâyirli) idaresinde (Delibalta 2026); veride 1411'den Karakoyunlu. Hille 1421-23 ara dönemi Karakoyunlu bırakıldı.
+- Girit Mısır idaresi (30.12, KASA): madde 1830-01-01 (yıl), yerleşim v: 1830-11-01; TDV «Girit» gün vermiyor, 11-01'in kaynağı gösterilmemiş. Akademik gün aranmadı. AÇIK.
