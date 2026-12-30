@@ -321,3 +321,72 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 079 1918-10-31#1 Aster Devrimi (Őszirózsás forradalom) — Károlyi Mihály'nın iktidara gelmesi — tam boy
 - 080 1918-11-13#1 Belgrad Mütarekesi — Macaristan ile savaşın son mütarekesi — tam boy
 - 081 1918-11-16#1 I. Dünya Savaşı sonrası cumhuriyet ilan edildi — tam boy — liste notu: odak kamerasi bu gunde kurulamadi; resim yine de Macaristan Cumhuriyeti'ni gosteriyor
+
+## rusya
+
+- 002 1556-01-01#1 Astrahan Hanlığı ilhak edildi — tam boy
+- 003 1563-01-01#1 Rus ordusu Polotsk'u aldı — tam boy — madde 1563-01-01 (yil), veri 1563-02-15: haritada Polotsk henuz Litvanya; yil hassasiyeti
+- 004 1569-01-01#1 Osmanlı ile ilk çatışma — Astrahan seferi — tam boy
+- 039 1681-01-01#1 Kāsım Hanlığı tarihe karıştı — tam boy
+- 041 1696-07-18#1 I. Petro Azak'ı aldı — tam boy
+- 047 1711-01-01#1 Antsiferov-Kozyrevsky seferiyle Şumşu ve Paramuşir'deki Ainu toplulukları Rus Kazak haraç  — tam boy
+- 048 1711-07-21#1 Prut'ta Osmanlı'ya yenildi, Azak geri verildi — tam boy
+- 061 1743-08-18#1 Åbo Antlaşması — Lappeenranta ve Kymi nehri doğusu Rusya'ya geçti — tam boy
+- 063 1764-11-21#1 Hetman makamı kaldırıldı: Çernigov, Baturin, Poltava, Lubnı, Novgorod-Seversk Rus idaresin — tam boy
+- 065 1774-07-21#1 Küçük Kaynarca — Kırım bağımsız, Karadeniz'de donanma hakkı kazanıldı — tam boy
+- 066 1775-06-16#1 Rus ordusu Zaporog Seç'ini yıktı: Zaporojye Seçi, Hortiça, Bazavluk, Mıkıtın Rog (Nikopol) — tam boy
+- 067 1783-04-19#1 Kırım'ı ilhak etti — tam boy
+- 069 1793-01-23#1 İkinci Taksim: Rusya Rivne, Minsk, Kamaniçe, Bar, Vinnitsa, Braslav, Bila Tserkva'yı; Prus — tam boy
+- 070 1795-10-24#1 Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, — tam boy
+- 072 1796-05-21#1 Zubov seferi: Rus kuvvetleri Derbend'i işgal etti — tam boy
+- 073 1796-06-26#1 Zubov seferi: Rus kuvvetleri Bakü ve Kuba'ya girdi — tam boy — Kuba 06-26'da taranmamis (isg 06-27; madde 06-26) — bir gunluk fark
+- 074 1796-10-18#1 Zubov Yeni Şemâhî'ye ulaştı — Şirvan Rus işgaline girdi — tam boy
+- 075 1796-12-24#1 Rimski-Korsakov Gence'yi işgal etti — tam boy
+- 076 1797-01-26#1 Üçüncü paylaşmanın kesin düzenlemesi — tam boy
+- 077 1797-02-16#1 Rus kuvvetleri Zakafkasya'dan çekildi — 1796 işgali sona erdi — tam boy
+- 078 1803-01-01#1 Megrelya (Dadyan beyliği) Rusya ile birleşti — tam boy
+- 079 1803-01-07#1 Georgievsk Antlaşması: Talış Hanlığı tamamen Rus himayesine girdi — tam boy
+- 080 1805-05-26#1 Kürekçay Antlaşması: Karabağ Hanlığı Rus tâbiliğine girdi — tam boy
+- 081 1805-06-02#1 Şeki Hanı Selim Han Rus hükümranlığını kabul etti — tam boy
+- 082 1806-01-06#1 Şirvanlı Mustafa Han Rus tâbiliğini kabul etti — tam boy
+- 083 1806-07-01#1 Gudoviç Derbend'i aldı — Derbend Rusya'ya katıldı — tam boy
+- 084 1806-10-15#1 Rus kuvvetleri Bakü'yü aldı — Bakü Hanlığı ilga edildi — tam boy
+- 085 1810-02-17#1 Rusya Abhazya'nın kendisine bağlandığını ilan etti — tam boy
+- 086 1812-05-28#1 Bükreş Antlaşması ile Besarabya alındı — tam boy — SUPHELI: 1812-05-28 resminde Besarabya hala Bogdan renginde; veri o gunden rusya
+- 087 1819-01-01#1 Şeki Hanlığı Rusya'ya ilhak edildi — tam boy
+- 088 1820-08-31#1 Ermolov'un baskısıyla Şirvan Hanı Mustafa Han İran'a kaçtı; Şirvan Hanlığı ilga edildi — tam boy
+- 089 1822-01-01#1 Karabağ Hanlığı çar fermanıyla lağvedildi — tam boy
+- 090 1825-02-28#1 İngiliz–Rus Sözleşmesi — Rus Amerikası ile İngiliz toprakları arasında 141. meridyen — yetersiz: kamera Avrupa'da; Alaska siniri gorunmuyor
+- 091 1826-01-01#1 Talış Hanlığı ilga edildi — tam boy
+- 092 1827-01-23#1 Balkar beyleri Rus uyrukluğuna girdi — tam boy
+- 093 1827-07-08#1 Paskeviç Nahçıvan'a girdi — Nahçıvan Rus işgaline girdi — tam boy
+- 094 1827-10-01#1 Rus kuvvetleri Tebriz'e girdi; Hoy da Rus saldırısına uğradı — tam boy — SUPHELI: Tebriz 10-01'de taranmamis (madde ay hassasiyeti, isg 10-25)
+- 095 1827-10-13#1 Paskeviç Revan Kalesi'ni aldı — tam boy
+- 096 1828-02-01#1 Ruslar Erdebil'i işgal etti — tam boy
+- 097 1828-04-02#1 Revan ve Nahçıvan hanlıkları kaldırıldı — Ermeni vilayeti kuruldu — tam boy
+- 098 1828-11-03#1 Karaçay, Hasavka yenilgisinden sonra Rus uyrukluğuna girdi — tam boy
+- 099 1829-09-14#1 Edirne Antlaşması — Osmanlı-Rus savaşı sonu — tam boy — EMIN: Edirne'de Rus isgali yok (borc B-GEZI-KUZEY-3012-03)
+- 107 1853-10-04#1 Kırım Savaşı'nda yenildi (1856'ya dek) — yetersiz: savas ilani
+- 108 1854-05-01#1 Kırım Savaşı — Osmanlı birlikleri Sohum'a girdi — tam boy — EMIN: Sohum 1854 Osmanli isgali yok (borc 02)
+- 110 1856-07-10#1 Ruslar Sohum'u yeniden işgal etti — tam boy
+- 111 1857-04-11#1 Kişinev nihai senedi: Güney Besarabya sınırı işaretlendi — tam boy
+- 112 1857-10-08#1 Megrelya geçici Rus idaresine alındı — tam boy
+- 114 1858-01-01#2 Svaneti Prensliği kaldırıldı, bölge Rus idaresine bağlandı — tam boy
+- 116 1864-01-01#1 Abhaz knezliği feshedildi — Sohum doğrudan Rus idaresine bağlandı — tam boy
+- 119 1864-06-16#1 Rus ordusu Evliya-Ata'yı hücumla aldı — kale Hokand Hanlığı'ndan çıktı — yetersiz: Evliya-Ata etiketsiz
+- 120 1867-01-16#1 Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdi — tam boy
+- 122 1877-05-02#1 93 Harbi — Osmanlı donanması Sohum'u bombaladı, Abhazya kıyısına asker çıktı — tam boy — EMIN: Sohum 1877 Osmanli isgali yok (borc 02)
+- 123 1877-08-12#1 Osmanlı kuvvetleri Sohum'u boşalttı — tam boy
+- 124 1878-08-03#1 Berlin Antlaşması yürürlüğe girdi: Güney Besarabya Rusya'ya döndü — tam boy — SUPHELI: Ismail cevresi Romanya renginde gorunuyor, veri 1878-07-13'ten rusya; olcek kucuk
+- 129 1893-01-01#1 Pamir Postu kuruldu — Rusya Pamir'e yerleşti — yetersiz: Pamir Postu etiketsiz
+- 131 1914-08-13#1 Ruslar Kielce'yi geri aldı — tam boy
+- 132 1914-09-11#1 Kazaklar Kielce'ye girdi — Rus idaresi döndü — tam boy
+- 134 1914-11-02#1 Merkezî Devletler Kielce'den çekildi; Rus valisi 9 Kasım'da döndü — tam boy
+- 137 1915-01-04#1 Sarıkamış'ta Rus Kafkas Ordusu'nun zaferi — Osmanlı taarruzu çöktü — tam boy
+- 138 1916-02-16#1 Rus ordusu Erzurum'a girdi — tam boy
+- 139 1916-02-18#1 Rus kuvvetleri Muş'u işgal etti — tam boy
+- 140 1916-03-01#1 Rus kuvvetleri Bitlis'i işgal etti — tam boy
+- 141 1916-04-18#1 Rus ordusu Trabzon'a girdi — tam boy
+- 143 1916-07-24#1 Rus ordusu Erzincan'ı işgal etti — tam boy
+- 144 1916-07-26#1 Muş Rus işgalinden geri alındı — tam boy — Mus 07-26'da hala tarali: veri 08-07 (beyanli celiski)
+- 145 1916-08-08#1 Rus kuvvetleri Bitlis'ten çekildi — tam boy
