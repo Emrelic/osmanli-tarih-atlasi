@@ -3502,3 +3502,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-AFRIKA-3012-D6: Allada, Whydah, Porto-Novo, Bulala (Kânim 1382-1580) ve Kwahu'nun künyesi/boyası yok; beyanlı boşluk olarak duruyor. Künye eklemek renkler.py (motor dondurması) ister.
 - [ ] B-GEZI-AFRIKA-3012-D7: Cenne 1591-03-13..1596-01-01 arası dönemsiz (eski kayıt; kaynak okunmadı). Kwale, Kenya kıyı şeridi (Zengibar sultanının 10 millik şeridi) ayrımını taşımıyor.
 - [ ] B-GEZI-AFRIKA-3012-D8: çeviri bekleyen: m-016408, m-016510, m-028174, m-028900 (metin değişti), m-945119..m-945130 (yeni).
+
+## B-ERITRE-SOMALI-3012 — İngiliz askerî idaresi `s:`ten `isg:`e (30.12.2026, dal eritre-somali-3012)
+
+- [ ] B-ERITRE-SOMALI-3012-1: Eritre 16 ve Somali 31 nokta düzeltildi. Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. denetle, paketle ve surum_damgala koşturulmadı.
+- [ ] B-ERITRE-SOMALI-3012-2 (Ogaden ve Haud, DOKUNULMADI): Dagahbûr, Kebrî Dehar, Verder, Gode, Kelâfo, İmi ve Cîcîga'nın sahibi Etiyopya, doğru; ama İngiliz idaresi `isg:` olarak yazılı değil ve İtalyan işgalinin bitişi (1941-11-30) geç. Ölçülen: Gabredarre 7.3.1941, Dagahbûr 10.3.1941, Cîcîga 17.3.1941 (The Abyssinian Campaigns s. 91 çizelgesi, okundu; birliğin ayrıldığı gün, giriş en geç o gün). Ogaden Mogadişu'daki idareye bağlandı; 31.1.1942 Askerî Sözleşmesi md. 5 bunu imparatorun rızasıyla sürdürdü, «Reserved Areas» ayrı rejimdi (Rodd s. 194-195, okundu). Okunmadı: 19.12.1944 anlaşması metni, 1948 Ogaden devrinin günü (LoC yalnız «1948» der), 29.11.1954 anlaşması (WorldLII ve FCDO 403; Hansard 403). Hangi noktanın 1955'e kadar kaldığı haritayla ölçülmeden yazılmamalı.
+- [ ] B-ERITRE-SOMALI-3012-3: 23 noktada işgal günü en yakın kaynaklı komşudan (kayıtta «GÜN KOMŞUDAN»). Nakfa, Ceel Dheere, Hudur ve Ceel Buur komşusuna uzaktır.
+- [ ] B-ERITRE-SOMALI-3012-4: 14 kuzey Somali noktasında İtalyan Doğu Afrikası dilimi (1936-06-01) eksikti, eklendi. Aynı noktaların 1927-01-01 başlangıcı Britannica'ya dayanıyor, okunmadı.
+- [ ] B-ERITRE-SOMALI-3012-5: Eritre'nin Fransız Somalisi ve Etiyopya D hatları artık 1947-09-15'te başlıyor; 1941-1947 İtalya hattı (Libya'daki gibi) yazılmadı. Tigray'ın 1.8.1941'e kadar Eritre idaresinde kalması da (Rodd) işlenmedi.
+- [ ] B-ERITRE-SOMALI-3012-6: çeviri bekleyen: m-018151, m-018152, m-018160, m-018217, m-018600, m-030175, künye özetleri eritre-ingiliz-askeri-idaresi ve somali-ingiliz-askeri-idaresi (metin değişti); m-978501..m-978504 (yeni). m-945129'un metni değişmedi: 1.800 km² Byrnes 1992 s. 203'te okundu.
