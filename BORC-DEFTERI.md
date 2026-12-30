@@ -3101,3 +3101,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] -3: m-013892 Küçük Kaynarca 26 Temmuz (TDV gövdesi), kardeş maddeler 21 Temmuz. `ic_not_t`de beyanlı; değiştirilmedi.
 - [ ] -4: Floci (Târgu de Floci) 1828-34 Rus işgal dilimi yazılmadı (kayıt çok satırlı; kasabanın o tarihte varlığı sınanmadı).
 - [ ] -5: Bizans: 1308 Aydınoğulları İzmir maddesi, veride İzmir 1329'a kadar Bizans. 1349 «Duşan Epir'in kalanını aldı» maddesi, veride Yanya Bizans. Ölçüldü, kaynakla sınanmadı.
+- [ ] -6: Sırbistan'ın Osmanlı tâbiliği 1389-1402: 1389-06-15 maddesi «Sırp Krallığı Osmanlı tâbiiyetine girdi» diyor, veride `sirbistan-nemanjic` yerleşimlerinde `v:` yok (harita bağımsız). Büyük veri değişikliği, kaynak okunmadı.
+- [ ] -7: Kurşunlu ve Prokuplje veride 1433'ten beri kesintisiz Osmanlı; 1444 Segedin iadesinde Niş/Alacahisar geri verilirken bu ikisi verilmiyor (1448 haritasında despotluk içinde kırmızı leke). Kaynakla sınanmadı.
