@@ -1904,3 +1904,24 @@ Atlas kayıtları 1643-10-11 · Ming shi j.24: Chongzhen 16, 10. ay («冬十月
 ## Ç-AGRA-1504 — Sikender Lûdî'nin başkenti Agra'ya taşıması: 1504 ↔ 1506 (m-038665, HAVVA 30.12.2026) — AÇIK
 - HCIP VI: 1504. Atlas: 1506 (atlasın kendi dayanağı bu satırda yeniden okunmadı).
 - İkinci bağımsız akademik kaynak aranmalı; çıkana kadar atlas değişmedi.
+
+## Ç-TEYITAVR-1800 — Cisalpin’in yeniden kuruluşu: 4 ↔ 17 Haziran 1800
+
+Treccani DBI «Marescalchi»: 17 Haziran 1800 · İtalyan Devlet Arşivleri rehberi (CAI2300, yalnız arama özetinde görüldü, sayfa açılamadı): 4 Haziran. Atlas 4 Haziran (m-026689 ve yerleşim uçları) DEĞİŞMEDİ. Üçüncü kaynak okunmadı.
+
+## Ç-TEYITAVR-1814 — Lombardiya’nın Avusturya’ya geçişi: 16 ↔ 28 Nisan 1814 (KAPANDI: 28 Nisan)
+
+16 Nisan Schiarino-Rizzino mütarekesi Adige’yi sınır yaptı (DBI «Beauharnais»), Milano’ya Avusturya 28 Nisan’da girdi (DBI «Porta»; Treccani EI «Mantova»: Fransız devri 28 Nisan 1814’e dek).
+
+## Ç-TEYITAVR-1946 — Macaristan cumhuriyet ilanı: Ocak ↔ 1 Şubat 1946
+
+Treccani Dizionario di Storia «Ungheria»: «genn. 1946». Atlas 1 Şubat 1946. İkinci kaynak okunmadı; atlas günü değişmedi.
+
+## Ç-TEYITAVR-1946 — KAPANDI (30.12.2026): 1 Şubat 1946 kalır
+
+1946. évi I. törvénycikk metni «Kelt Budapesten ... január hó harmincegyedik napján» (31 Ocak 1946; https://jogkodex.hu/jsz/1946_1_torveny_6662628) ve Nemzetgyűlés’te ilanla yürürlüğe girer (19. §); Országos Törvénytár’da 20 Şubat 1946’da basıldı, ilk cumhurbaşkanının yemini 1 Şubat 1946 (Magyar Közlöny 1946/22; http://www.rev.hu/sulinet45/szerviz/dokument/torvenycikk1.htm dipnotları). Horváth Attila, Acta Humana 2017/1: ülke 1 Şubat 1946’dan itibaren cumhuriyet. Atlas günü doğru; Treccani «genn. 1946» metin tarihini yansıtır.
+
+## Ç-TEYITAVR-1526 — Ferdinand’ın Bohemya ve Macar seçim günleri
+
+Bohemya: atlas 23.10.1526 (Habsburger.net atıflı); NDB «Ferdinand I.» 22.10.1526; Treccani «Boemia» 29.10.1526. İkinci akademik teyit okunmadı; atlas günü değişmedi.
+Macaristan: atlas 17.12.1526; NDB ve Pálffy Géza, Turul 84/1 (2011) (https://real-j.mtak.hu/20284/1/turul_2011_84_1_.pdf) 16.12.1526. Karar zaten verilmiş (devletler.js `macaristan-habsburg` ic_not, MACAIR 9.12.2026: 16 Aralık; TAŞIMA BEKLİYOR); bu turda taşınmadı.
