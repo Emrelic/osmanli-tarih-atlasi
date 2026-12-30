@@ -240,7 +240,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-011461","toprak":false, yer_id:"Steenvoorde",  t:"1566-08-10", b:"İkon kırma (Beeldenstorm) Steenvoorde'de başladı", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","konu-siyasi","benelux"],
-  devlet:"habsburg-hollandasi", devletler:["habsburg-hollandasi","ispanya"], yer_id:"",
+  devlet:"habsburg-hollandasi", devletler:["habsburg-hollandasi","ispanya"], 
   gun:"10 Ağustos 1566",
   d:"10 Ağustos 1566'da Steenvoorde yakınlarında Kalvinist kalabalıklar kilise ve manastırları basıp heykel ve resimleri kırdı; hareket birkaç haftada Flandre, Brabant ve Hollanda eyaletlerine yayıldı. İspanyol hükûmetinin sert tepkisi (Alba'nın gönderilmesi) isyanı doğurdu.",
   kaynak:"Britannica «Dutch Revolt»; Parker, The Dutch Revolt (1977), 2. bölüm · ikincil kaynak; Steenvoorde yerleşim listesinde YOK — yer_id boş" },
@@ -254,7 +254,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-011593", odak_yer:["Leiden"],"toprak":false, yer_id:"Leiden",  t:"1574-10-03", b:"Leiden kuşatması kaldırıldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","ispanya"], yer_id:"",
+  devlet:"hollanda", devletler:["hollanda","ispanya"], 
   gun:"3 Ekim 1574",
   d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı (8 Şubat 1575 maddesine bkz.).",
   kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş" },
@@ -268,7 +268,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-011957","toprak":false, yer_id:"Nieuwpoort",  t:"1600-07-02", b:"Nieuwpoort Muharebesi", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","habsburg-hollandasi"], yer_id:"",
+  devlet:"hollanda", devletler:["hollanda","habsburg-hollandasi"], 
   gun:"2 Temmuz 1600",
   d:"Maurits van Nassau'nun Flandre kıyısında Nieuwpoort'ta Arşidük Albert'in İspanyol-Güney Hollanda ordusunu yenmesi; Hollanda ordusunun Maurits reformlarının ilk büyük açık meydan zaferi ama güney Flandre'ın fethine yol açmadı.",
   kaynak:"Britannica «Maurice of Nassau, prince of Orange»; Wikipedia «Battle of Nieuwpoort (1600)» · ikincil kaynak" },
@@ -289,7 +289,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { odak_yer:["Brüksel"], kimlik:"m-014114",yer_id:"Hoogstraten",  t:"1789-10-24", b:"Brabant Devrimi başladı — Avusturya Hollandası'nda ayaklanma", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","konu-siyasi","benelux"],
-  devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi","habsburg"], yer_id:"",
+  devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi","habsburg"], 
   gun:"24 Ekim 1789",
   d:"II. Joseph'in merkezîleştirici ve kilise karşıtı reformlarına karşı Van der Noot ve Vonck önderliğinde Brabant halkı 24 Ekim 1789'da Hoogstraten'de yayımlanan Brabant Halkı Manifestosu'yla ayaklandı (27 Ekim'de Turnhout alındı); Aralık'a dek Avusturya garnizonları şehirlerden atıldı ve Ocak 1790'da Belçika Birleşik Eyaletleri kuruldu.",
   kaynak:"nl.wikipedia «Brabantse Omwenteling» (Manifest van het Brabantse Volk 24 Ekim 1789 Hoogstraten; Turnhout 27 Ekim 1789); Britannica «Brabant Revolution» · ikincil kaynak, akademik teyit bekler" },
@@ -359,7 +359,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-018461","toprak":false, yer_id:"Wageningen",  t:"1945-05-05", b:"Hollanda'daki Alman kuvvetleri Wageningen'de teslim oldu", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","almanya"], yer_id:"",
+  devlet:"hollanda", devletler:["hollanda","almanya"], 
   gun:"5 Mayıs 1945",
   d:"5 Mayıs 1945'te Wageningen'de Alman komutan Blaskowitz Kanadalı General Foulkes'a Hollanda'daki Alman birliklerinin teslimini kabul ettirdi (yazılı teslim 6 Mayıs); Hollanda'nın beş yıllık işgali sona erdi.",
   kaynak:"Britannica «Netherlands — World War II»; Wikipedia «German surrender in the Netherlands» · ikincil kaynak" },
@@ -403,7 +403,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-002975","toprak":false, yer_id:"Dorestad (Wijk bij Duurstede)",  t:"0834-01-01", b:"Vikinglerin Dorestad baskınları başladı", tur:"isgal",
   onem:3, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
-  devlet:"frank", devletler:["frank"], yer_id:"",
+  devlet:"frank", devletler:["frank"], 
   gun:"834 (yıl)",
   kesinlik:"yil",
   d:"834'te Vikingler Frizya'nın en büyük ticaret limanı Dorestad'ı (Wijk bij Duurstede) bastı; baskınlar 837'ye dek yinelendi ve limanın çöküşünü başlattı.",
