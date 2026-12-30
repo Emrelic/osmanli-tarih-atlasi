@@ -81,3 +81,30 @@ Not: [U12], [U14], [U16], [U17] zh.wikisource'taki birincil metin kopyalarıdır
 
 - Konfedere künyesi `t: 1865-05-05`, dilimler ve m-015832 `1865-05-04`: atlas kendi içinde iki gün taşıyor.
 - #8, #10, #11, #13 adresleri kayıtta tam URL olarak değil, kimlik/başlık olarak yazılı (#10, #11, #13 arama ile bulundu).
+
+## İkinci örneklem: `amerika-duzelt-3012` (e938f6434)
+
+**Sonuç: 14 kayıtta 10 VAR · 0 HATA · 4 AÇILAMADI. Toplam HATA 0: birleşebilir** (yalnız bu örneklem ölçüsünde).
+
+Seçim: kayıt listesi `denetim/AMERIKA-ASYA-DUZELT-3012.tsv` (449 satır). Önceki 22 örnekle eşleşen 26 satır çıkarıldı. Tohum `ORNEK-MAC-3012-T2`, `sha256(tohum|satır)` sırası, ilk 7. "Düzeltildi" havuzu `islem=degisti` (177), "VAR" havuzu `sinif=VAR` ve `islem=ayni` (213). Gün ve olgu daldaki güncel veriden okundu. Kural: ufuk (1281/2000) dışındaki her uç bir kaynakta bulunduysa VAR; ortak uçta komşu dilimin gösterdiği kaynak sayıldı; bir uç için hiç kaynak gösterilmemişse AÇILAMADI. TDV'ye istek yapılmadı.
+
+| # | Kayıt (daldaki hâli) | Küme | Hüküm | Metinde ne var |
+|---|---|---|---|---|
+| 23 | Los Adaes, 1865-05-05.., ABD | düzeltildi | VAR | "May 5, 1865 ... the group dissolves" [U2] (komşu dilimin kaynağı) |
+| 24 | Cochabamba, 1836-10-28..1839-01-20 | düzeltildi | VAR | 28 Ekim 1836 kararnamesi, 20 Ocak 1839 Yungay [U3][U4]; ülke düzeyi, beyanlı |
+| 25 | Fort Smith, 1861-05-06..1865-05-05, Konfedere | düzeltildi | VAR | "Arkansas - May 6, 1861" [U1]; 5 Mayıs [U2] |
+| 26 | Nacogdoches, 1861-02-08..1865-05-05 | düzeltildi | VAR | "Texas - February 1, 1861" [U1] (02-08 kırpması beyanlı); [U2] |
+| 27 | Taovaya, 1865-05-05.., ABD | düzeltildi | VAR | [U2] (komşu dilimin kaynağı) |
+| 28 | Moundville, 1861-02-08..1865-05-05 | düzeltildi | VAR | "Alabama - January 11, 1861" [U1] (kırpma beyanlı); [U2] |
+| 29 | Ica, 1836-10-28..1839-01-20 | düzeltildi | VAR | [U3][U4]; ülke düzeyi, beyanlı |
+| 30 | Big Lick, 1776-07-04..1861-04-17, ABD | VAR | AÇILAMADI | 1861-04-17 komşu kaynakta doğru [U1]; 1776-07-04 için kaynak gösterilmemiş |
+| 31 | Port-au-Prince (işgal), 1915-07-28..1934-08-15 | VAR | VAR | "landed in Port-au-Prince on July 28"; "departed in mid-August" [U18] (15 günü beyanlı) |
+| 32 | Santa María de Ucayali, 1839-01-20.., Peru | VAR | VAR | 20 Ocak 1839 Yungay [U3][U4] (komşu kaynağı) |
+| 33 | Vincennes, 1763-02-10..1778-08-01, İngiltere | VAR | AÇILAMADI | "In August 1778, Captain Leonard Helm ... claimed it" [U19] (ay; 1'i beyanlı); 1763-02-10 için kaynak gösterilmemiş |
+| 34 | Loreto (Mojos), 1825-08-06..1836-10-28, Bolivya | VAR | AÇILAMADI | 28 Ekim 1836 doğru [U3]; 1825-08-06 için kaynak gösterilmemiş |
+| 35 | Kituwa, 1791-07-02..1861-05-20, ABD | VAR | AÇILAMADI | "North Carolina - May 20, 1861" [U1]; 1791-07-02 için kaynak gösterilmemiş |
+| 36 | Cusco, 1839-01-20.., Peru | VAR | VAR | 20 Ocak 1839 [U3][U4] (komşu kaynağı) |
+
+Ek adresler: U18 https://countrystudies.us/haiti/14.htm ve /15.htm · U19 https://www.nps.gov/places/fort-sackville.htm
+
+Not: TSV'de "VAR" denen ve `kaynak` alanı olmayan dilimlerde yalnız komşuyla ortak uç doğrulanabiliyor; TSV notu da "eski uç bu turda okunmadı" diyor. Birinci örneklemdeki doğu Asya ve Iquique bulguları bu bölümde yeniden sınanmadı.
