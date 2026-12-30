@@ -29,17 +29,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"TDV «Üşbûne»: «Muvahhid Hükümdarı Yûsuf b. Abdülmü'min 1183'te Üşbûne'yi kuşattıysa da ağır şekilde yaralanması üzerine kuşatma kaldırıldı.»",
   ic_not:"[yalnız yıl teyitli; gün teyitsiz] Tek kaynak (TDV); EB1911 'Portugal' bu kuşatmayı anmaz. portekiz_a. · 30.12.2026: Treccani «Portogallo», «Sancio I» arandı, 1183 kuşatmasını içermiyor; gün bulunamadı. TDV okunmadı." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038438","toprak":true,  t:"1189-01-01", b:"I. Sancho Algarve'in başkenti Silves'i aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
-  etiket:["askeri","toprak","reconquista"], yer_id:"Lizbon",
-  d:"I. Sancho Moorlarla savaşa devam etti ve 1189'da o sırada Algarve'in başkenti olan Silves'i aldı. Stephens, fethin Londralılar dahil Kutsal Topraklar yolundaki haçlıların yardımıyla olduğunu yazar.",
-  kaynak:"EB1911 «Portugal»: «In 1189 he won Silves, then the capital of Algarve; in 1192 he lost not only Algarve but the greater part of Alemtejo, including Alcacer do Sal.»; Stephens, Portugal (1908): 'took Silves, the capital of the distant emirate of the Alfaghar or Algarves' (haçlı yardımıyla).",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Atlasta Faro 1031-1249 __BOSLUK__ çukurunun öncülü; Silves bir yerleşim olarak bu turda ölçülmedi. Yıl EB1911'de; Stephens yıl vermez. portekiz_a. · 30.12.2026: Treccani «Sancio I re di Portogallo» ve «Portogallo» 1189 yılını verir (yıl teyidi); 3 Eylül yalnız blog/arama özetlerinde görüldü, akademik metin okunmadı; gün bulunamadı." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038445","toprak":true,  t:"1192-01-01", b:"Muvahhidler Silves ve Alentejo'yu geri aldı — Algarve Portekiz'in elinden çıktı", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"ic",
-  etiket:["askeri","toprak","muvahhid"], yer_id:"Lizbon",
-  d:"1192'de I. Sancho yalnız Algarve'i değil Alcácer do Sal dahil Alentejo'nun büyük bölümünü de yitirdi. Stephens'a göre Muvahhid orduları Silves'i ve Algarve'i kolayca geri alıp Beja, Alcácer do Sal, Palmela ve Almada'yı sırayla düşürdü; barış yapıldı.",
-  kaynak:"EB1911 «Portugal»: «in 1192 he lost not only Algarve but the greater part of Alemtejo, including Alcacer do Sal. A peace was then arranged»; Stephens, Portugal (1908): 'they easily reconquered Silves and the Algarves, and then swept across the Alemtejo, taking in rapid succession Beja, Alcacer do Sal ... Palmella and Almada'.",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Yıl yalnız EB1911'de; Stephens yıl vermez. portekiz_a. · 30.12.2026: Treccani «Portogallo», «Sancio I» arandı; 1192 için gün bulunamadı." },
 
 { taraflar: ["portekiz"], kimlik:"m-038464","toprak":false,  t:"1223-03-25", b:"II. Afonso öldü", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","portekiz"], yer_id:"Coimbra",
@@ -47,17 +37,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"Stephens, Portugal (1908): 'he was still under the interdict of the Church when he died on the 25th of March, 1223.'",
   ic_not:"Gün tek kaynakta (Stephens). Halef (II. Sancho) bu pasajda anılmadığı için başlıkta yazılmadı; EB1911 'Portugal' yalnız 1227'de Sancho'nun yönetimi devraldığını söyler (1223-1227 arası ayrı doğrulanmadı). portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038466","toprak":true,  t:"1226-01-01", b:"Elvas Müslümanlardan alındı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["askeri","toprak","reconquista"], yer_id:"Évora",
-  d:"Portekiz, Leon Kralı IX. Alfonso ile ittifak kurdu: Portekizliler Elvas'a, Leonlular Badajoz'a saldıracaktı. Elvas 1226'da Müslümanlardan alındı, ertesi yıl Sancho yönetimi fiilen devraldı.",
-  kaynak:"EB1911 «Portugal»: «Elvas was taken from the Moors in 1226, and in 1227 Sancho assumed control of the kingdom.»",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Tek kaynak (EB1911); Stephens içindekilerde 'capture of Elvas' başlık düzeyinde. Atlasta Elvas yerleşimi bu turda ölçülmedi. portekiz_a. · 30.12.2026: Treccani «Portogallo», «Elvas» arandı; 1226 Elvas günü bulunamadı." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038518","toprak":true,  t:"1297-09-12", b:"Alcañices Antlaşması — Portekiz-Kastilya ittifakı ve evlilikler", tur:"antlasma", onem:4, dunya:1, kapsam:"ic",
-  etiket:["diplomasi","sinir","portekiz"], yer_id:"Lizbon",
-  d:"Portekiz ile birleşik Leon-Kastilya arasındaki düşmanlık 1297'de bir ittifak antlaşmasıyla bitti. IV. Fernando, Kral Dinis'in kızı Constança ile; Dinis'in oğlu Afonso ise Kastilya'lı Beatriz ile evlendi.",
-  kaynak:"EB1911 «Diniz» (c.22 s.155, Wikisource): «Hostilities between Portugal and the reunited kingdoms of Leon and Castile were terminated in 1297 by a treaty of alliance, in accordance with which Ferdinand IV. of Leon and Castile married Constance, daughter of Diniz, while Alphonso, son of Diniz, married Beatrice of Castile».",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Maddenin adı (Alcañices) metinde geçmez; EB1911 yalnız 'treaty of alliance' der. Gün (12 Eylül 1297) ve sınır çizgisi hiçbir okunan kaynakta yok; arama özetlerinde Britannica 'Algarve'in Portekiz'e doğrulanması' der, sayfa 403 verdi, OKUNMADI. Uyarı: Algarve'in kesin bağlanışı (1249/1267) ayrı madde gerektirir; kaynak bulunamadı. portekiz_a. · 30.12.2026: Gün 12 Eylül 1297: Hermínia Vasconcelos Vilar, «Território e poder em espaços de fronteira» (https://medievalistas.es/wp-content/uploads/attachments/00753.pdf): «A 12 de Setembro de 1297 Dinis de Portugal e Fernando IV de Castela estabeleciam, na localidade de Alcanizes, um acordo sobre as fronteiras»; aynı gün NOVA FCSH DHLab yayını (projetos.dhlab.fcsh.unl.pt)." },
 
 { taraflar: ["portekiz"], kimlik:"m-038543","toprak":false,  t:"1352-07-25", b:"III. Edward İngiliz tebaasına Portekizlilere zarar vermeme emri verdi", tur:"ekonomi", onem:2, dunya:1, kapsam:"dis",
   etiket:["diplomasi","ticaret","ingiltere"], yer_id:"Porto",
@@ -71,17 +51,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"Stephens, Portugal (1908): 'On April 24, 1361, either to show his undying affection for her, or to confirm the story of his marriage and legitimate his children by her, he had her body disinterred at Co[imbra]'.",
   ic_not:"Gün tek kaynakta (Stephens), pasaj kısmen kırpık okundu; halk anlatısıyla karışık bir olay (taç giydirme töreni) — yalnız cümlede okunan kısım yazıldı. Hakemli ikinci kaynak okunmadı. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038557","toprak":false,  t:"1383-04-02", b:"Salvaterra Antlaşması — Kastilya Kralı I. Juan, Beatriz ile evlenecekti", tur:"antlasma", onem:4, dunya:1, kapsam:"ic",
-  etiket:["diplomasi","veraset","portekiz"], yer_id:"Lizbon",
-  d:"Kral Fernando, Kastilya ile 2 Nisan 1383'te Salvaterra'da barış yaptı: I. Juan, on bir yaşındaki Beatriz ile evlenecekti. Bu evlilik antlaşması Portekiz tahtının Kastilya'ya geçme olasılığını doğurdu ve 1383-1385 bunalımının öncülü oldu.",
-  kaynak:"Stephens, Portugal (1908): 'he made peace with John I. of Castile at Salvaterra. By this treaty, which was signed on April 2, 1383, ... it was arranged that John I. should marry Donna Beatrice, who was but eleven years old'.",
-  ic_not:"Gün tek kaynakta (Stephens). Fernando I'in ölüm günü (22/23 Ekim 1383) çelişkisine DOKUNULMADI (hakem bekliyor); bu madde ondan bağımsızdır. Atlasın mevcut 1383-12-06 'bunalım başladı' maddesinden önce gelir. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038562","toprak":false,  t:"1387-02-02", b:"Porto'da I. João ile Lancaster'lı Philippa'nın evliliği — Portekiz-İngiliz ittifakı mühürlendi", tur:"antlasma", onem:3, dunya:1, kapsam:"dis",
-  etiket:["diplomasi","ittifak","ingiltere"], yer_id:"Porto",
-  d:"John of Gaunt 1386'da Galiçya'ya çıktı; Porto'da 2 Şubat 1387'de Kral João, Gaunt'un kızı Philippa ile evlendi ve Portekiz-İngiliz ittifakı mühürlendi. Windsor Antlaşması 9 Mayıs 1386'da imzalanmıştı (atlasta mevcut madde).",
-  kaynak:"Stephens, Portugal (1908): 'at Oporto on February 2, 1387, the Anglo-Portuguese Alliance was sealed by the marriage of King John to Philippa, the daughter of John of Gaunt'.",
-  ic_not:"Gün tek kaynakta (Stephens). portekiz_a." },
 
 { taraflar: ["portekiz"], kimlik:"m-038564","toprak":false,  t:"1394-03-04", b:"Denizci Henrique Porto'da doğdu", tur:"hukumdar", onem:2, dunya:2, kapsam:"ic",
   etiket:["kisi","kesif","portekiz"], yer_id:"Porto",
@@ -89,11 +59,6 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"EB1911 «Henry the Navigator»: «born at Oporto on the 4th of March 1394. He was the third (or, counting children who died in infancy, the fifth) [son]»; «When Ceuta ... was taken in 1415, Prince Henry performed the most distinguished service of any Portuguese leader ... created duke of Viseu».",
   ic_not:"Gün tek kaynakta (EB1911, eski genel ansiklopedi). Atlasta 1419 'Sagres kadrosu' ve 1460 ölüm maddeleri mevcut. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038576","toprak":true,  t:"1420-01-01", b:"Madeira adası keşfedildi — Portekiz iskânı başladı", tur:"kesif", onem:3, dunya:3, kapsam:"dis",
-  etiket:["kesif","atlantik","portekiz"], yer_id:"Funchal (Madeira)",
-  d:"João Gonçalves Zarco Porto Santo'yu 1418'de fırtınayla sürüklenerek, Madeira'yı ise 1420'de buldu; adalar o sırada ıssızdı. Prens Henrique hemen iskâna başladı ve Mesih Tarikatı şövalyeleri ona yardım etti. EB1911'e göre 1424-1425'te Kanarya Adaları'nı satın almaya çalıştı.",
-  kaynak:"EB1911 «Madeira»: «Madeira itself was discovered in 1420 ... When Zarco visited Madeira in 1420 the islands were uninhabited, but Prince Henry the Navigator at once began their colonization»; EB1911 «Henry the Navigator»: «in 1418 Henry's captain, João Gonçalvez Zarco rediscovered Porto Santo, and in 1420 Madeira».",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] İki EB1911 maddesi aynı yıl. Atlas Funchal s:-ünde Portekiz 1419-07-02'de başlıyor (mevcut künyenin gününün kaynağı bu turda okunmadı; EB1911 1420 der). Çelişki: 1419-07-02 ↔ 1420 keşif yılı; ikinci bağımsız akademik kaynak okunmadı; HAKEM BEKLİYOR (CELISKI-DEFTERI). Azorlar: EB1911 «Azores» ilk keşfi 1432 (Gonçalo Velho Cabral), EB1911 «Henry» Diogo de Silves 1427 ve Cabral 1431 der; üç yıl çeliştiğinden Azorlar maddesi YAZILMADI. portekiz_a. · 30.12.2026: Treccani «Portogallo»: Porto Santo ve Madeira 1418-1419'da yeniden bulundu, 1420'de iskân edildi; gün bulunamadı." },
 
 { taraflar: ["portekiz"], kimlik:"m-038589","toprak":false,  t:"1433-08-14", b:"I. João öldü, I. Duarte tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","portekiz"], yer_id:"Lizbon",
@@ -101,17 +66,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"Stephens, Portugal (1908): 'John I., rightly surnamed \"the Great,\" died at his palace at Lisbon on August 14, 1433, having survived his wife Philippa of Lancaster nearly twenty years. ... the reign of King Edward was but short'; hükümdar tablosu (s. xlvii): 1385 João I, 1433 Edward.",
   ic_not:"Gün tek kaynakta (Stephens). Aynı gün 14 Ağustos Aljubarrota yıldönümüdür (1385); tesadüf, kaynakta iki ayrı olay olarak yer alır. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038629","toprak":true,  t:"1471-08-24", b:"V. Afonso Arzila ve Tanca'yı aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","fas"], yer_id:"Tanca",
-  d:"V. Afonso 1471'deki üçüncü Fas seferinde (öncekiler 1458 ve 1464) Anafe, Tanca ve Arzila'yı aldı. Bu seferler Portekiz'in gücünü tüketti ama kıyı üssü zincirini genişletti.",
-  kaynak:"TDV «Portekiz»: «'Afrikalı' lakaplı V. Alfons zamanında (1438-1481) Tanger (Tanca) zaptedildi (1471)»; EB1911 «Portugal»: «three expeditions (1458, 1461, 1471) were sent to Morocco; in 1471 Arzila (Asila) and Tangier were captured from the Moors»; Stephens, Portugal (1908): 'in the third, in 1471, he took Anafe, Tangier, and Arzila'.",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Üç kaynak yılda birleşir. İkinci sefer yılı çelişir (EB1911 1461, Stephens 1464): maddeye girmedi. Atlas Tanca s:-ü Portekiz 1471'de başlıyor — künye ucuyla uyumlu; gün (Tanca/Arzila farklı günlerde alınmış olabilir) kaynakta yok. portekiz_a. · 30.12.2026: Gün 24 Ağustos 1471 (Arzila): Paulo M. Dias (IEM, NOVA FCSH), «O assalto anfíbio a Arzila (1471)», Estratégica 5 (https://www.journal-estrategica.com/pdf/numero-5/o-assalto-anfibio-a-arzila-1471-teoria-e-pratica.pdf). Tanca birkaç gün sonra boşaltılmış hâlde alındı (Dias: Eylül 1471; CELISKI-DEFTERI.md, atlas Tanca kırılması 28.08)." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038636","toprak":false,  t:"1476-01-01", b:"Toro Savaşı — V. Afonso Katolik Krallara yenildi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","veraset","kastilya"], yer_id:"Lizbon",
-  d:"V. Afonso, yeğeni Juana'yla evlenip Kastilya tahtını onun adına talep etti; 1476'da Toro'da Ferdinand ve Isabella'ya yenildi. Stephens bu yenilgiyi Aljubarrota'nın (1385) tersine bir sonuç olarak anlatır. Afonso Fransa'dan yardım istedi, sonuç alamadı.",
-  kaynak:"EB1911 «Portugal»: «At the battle of Toro, in 1476, he was defeated by Ferdinand and Isabella, and in 1478 he was compelled to sign the treaty of Alcantara»; Stephens, Portugal (1908): 'The Castilians ... as utterly defeated the Portuguese at Toro in 1476 as the Portuguese had defeated them at Aljubarrota in 1385.'",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Çelişki: antlaşma yılı — EB1911 ve Stephens 'Alcântara 1478' der; atlasta Alcáçovas 1479-09-04 (+ onaylar) mevcut ve aynı yıl farklı kaynaklı; iki antlaşma farklı olabilir (Alcántara 1478 Juana'nın manastıra çekilmesi / Alcáçovas 1479) ama hakemli kaynak okunmadı → CELISKI-DEFTERI adayı. portekiz_a. · 30.12.2026: Treccani «Portogallo» (Mart 1476, Toro-Zamora arası) ve En la España Medieval makalesi (ELEM 88023, Mart 1476) ay teyidi; 1 Mart yalnız arama özetinde, metinde okunmadı; gün bulunamadı." },
 
 { taraflar: ["portekiz"], kimlik:"m-038645", t:"1493-05-04", b:"Papa VI. Alexander iki bulla ile Yeni Dünya'daki paylaşımı belirledi", tur:"din", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","kesif","tordesillas"], yer_id:"Lizbon",
@@ -132,7 +87,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   ic_not:"Gün tek kaynakta (TDV). Atlasın 1538-08-04 Osmanlı Diu kuşatması maddesi bu olayın sonrasıdır. portekiz_a." },
 
 { taraflar: ["portekiz"], kimlik:"m-038717","toprak":false,  t:"1542-01-01", b:"Üç Portekizli tüccar tesadüfen Japonya'ya ulaştı", tur:"kesif", onem:3, dunya:3, kapsam:"dis",
-  etiket:["kesif","ticaret","japonya"], yer_id:"Goa",
+  etiket:["kesif","ticaret","japonya"], yer_id:"", odak_yer:["Kagoşima"],
   d:"Japonya 1542'de üç Portekizli tüccar tarafından tesadüfen keşfedildi ve kısa sürede çok sayıda tüccar ile misyoneri çekti. Çin'de Portekizlilerin 1557'de Makao'da yerleşmesine izin verilmişti.",
   kaynak:"EB1911 «Portugal»: «Japan, accidentally discovered by three Portuguese traders in 1542, soon attracted large numbers of merchants and missionaries».",
   ic_not:"[yalnız yıl teyitli; gün teyitsiz] Tek kaynak (EB1911, eski). Atlasta 1549-08-15 Xavier Japonya maddesi mevcuttur. Portekiz'in Japonya'ya ilk ulaşma yılı 1543 diyen modern kaynaklar var; okunmadı → CELISKI-DEFTERI adayı. portekiz_a. · 30.12.2026: 1542 yılı yalnız EB1911'de (yasak kaynak). Atlasta aynı olayın maddesi m-011109 (23 Eylül 1543, NAOJ çevirisi); NDL arama kayıtları 1542/1543 tartışmasını bildirir (CELISKI-DEFTERI.md). Mükerrer adayı." },

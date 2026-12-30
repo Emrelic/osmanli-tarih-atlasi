@@ -183,24 +183,7 @@ window.OLAYLAR_EK8 = [
    "😔"
   ]
  },
- { "taraflar": ["osmanli"], kimlik:"m-012595","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
-  "t": "1657-11-15",
-  "k": "fetih",
-  "etiket": [
-   "toprak-kazanc",
-   "savas",
-   "konu-askeri"
-  ],
-  "b": "Limni ve Semadirek'in geri alınışı",
-  "gun": "Kasım 1657",
-  "yer": "Limni, Semadirek (kuzey Ege)",
-  "yer_id": "Limni",
-  "kisiler": "Köprülü Mehmed Paşa, IV. Mehmed",
-  "d": "Bozcaada'nın 31 Ağustos 1657'de kurtarılmasından sonra Köprülü Mehmed Paşa donanmayı kuzeye yönlendirdi ve Venedik'in on altı aydır elinde tuttuğu Limni ile Semadirek'i geri aldı. TDV İslâm Ansiklopedisi'nin Limni maddesine göre ada Temmuz 1656'da Venedik'in eline geçmiş, Kasım 1657'de geri alınmıştı. Böylece Çanakkale Boğazı'nın ağzındaki Venedik ablukası tamamen kırıldı ve İstanbul'un tahıl yolu yeniden güvene alındı; sadrazamın olağanüstü yetkilerle geldiği ilk yılın en somut kazancı budur.",
-  "kaynak": "limni",
-  "duygu": [
-   "🎉"
-  ], "ic_not_d": "[Mükerrer birleştirme 19 Kasım 2026 — silinen kayıt «Limni'nin Venedik'ten geri alınışı» (olaylar_ek5.js); d: Temmuz 1656'da Venedik'in aldığı Limni, Kasım 1657'de Osmanlı'ya geri döndü. · ic_not: Gün TDV limni'de yok (yalnız Kasım 1657); 15. gün atlas kaydından, kaynaksız. Düzeltme: gün kaynağı bulunursa hem dönem hem madde güncellenmeli.]" },
+ {"taraflar":["osmanli"],"kimlik":"m-012595","toprak":true,"onem":3,"dunya":1,"bolge_onem":3,"puan_s":"v2","kapsam":"ic","t":"1657-11-12","k":"fetih","etiket":["toprak-kazanc","savas","konu-askeri"],"b":"Limni ve Semadirek'in geri alınışı","gun":"12 Kasım 1657","yer":"Limni, Semadirek (kuzey Ege)","yer_id":"Limni","kisiler":"Köprülü Mehmed Paşa, IV. Mehmed","d":"Bozcaada'nın 31 Ağustos 1657'de kurtarılmasından sonra Köprülü Mehmed Paşa donanmayı kuzeye yönlendirdi ve Venedik'in on altı aydır elinde tuttuğu Limni ile Semadirek'i geri aldı. TDV İslâm Ansiklopedisi'nin Limni maddesine göre ada Temmuz 1656'da Venedik'in eline geçmiş, Kasım 1657'de geri alınmıştı. Böylece Çanakkale Boğazı'nın ağzındaki Venedik ablukası tamamen kırıldı ve İstanbul'un tahıl yolu yeniden güvene alındı; sadrazamın olağanüstü yetkilerle geldiği ilk yılın en somut kazancı budur.","kaynak":"limni · K. M. Setton, Venice, Austria, and the Turks in the Seventeenth Century (1991) (OKUNDU 30.12.2026): «Lemnos on 12 November»","duygu":["🎉"],"ic_not_d":"[Mükerrer birleştirme 19 Kasım 2026 — silinen kayıt «Limni'nin Venedik'ten geri alınışı» (olaylar_ek5.js); d: Temmuz 1656'da Venedik'in aldığı Limni, Kasım 1657'de Osmanlı'ya geri döndü. · ic_not: Gün TDV limni'de yok (yalnız Kasım 1657); 15. gün atlas kaydından, kaynaksız. Düzeltme: gün kaynağı bulunursa hem dönem hem madde güncellenmeli.]"},
  { "taraflar": ["osmanli"], "kimlik":"m-012922","toprak":true, 
   "t": "1688-09-11",
   "b": "Knin'in Venedik'e kaybı — 166 yıllık Dalmaçya sınır kalesi düştü",
@@ -219,24 +202,7 @@ window.OLAYLAR_EK8 = [
   "d": "1683 Viyana bozgunundan sonra çok cepheli açılan savaşta Venedik kuvvetleri Dalmaçya içlerine ilerledi. Dalmaçya generali Girolamo Cornaro'nun kuşattığı Knin, on iki günlük bir muhasaradan sonra beylerbeyi Mehmed Paşa tarafından teslim edildi. Knin, 1522'de Gazi Hüsrev Bey'in fethettiği ve 166 yıl Osmanlı elinde kalan Dalmaçya sınır hattının kilit kalesiydi; kaybı bölgeyi büyük ölçüde Venedik'e açtı.", "ic_not_d": "TDV dönemin genel kayıp listesinde 'Bosna'daki Knin ve civarındaki kaleler ise Venedikliler'in eline geçmişti' diye anar ama gün vermez.",
   "kaynak": "suleyman-ii (TDV, genel bağlam — gün vermiyor) + Ive Mažuran, Hrvati i Osmansko Carstvo, Zagreb 1998, s.262-263 (kesin tarih; TDV bu taneciği kapsamıyor)"
  },
- { "taraflar": ["osmanli"], kimlik:"m-013967","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
-  "t": "1779-04-01",
-  "k": "fetih",
-  "etiket": [
-   "toprak-kazanc",
-   "konu-askeri"
-  ],
-  "b": "Basra'nın İran işgalinden geri alınışı",
-  "gun": "1779",
-  "yer": "Basra, Şattülarab",
-  "kisiler": "Kerim Han Zend, Süleyman Ağa (Büyük Süleyman Paşa)",
-  "d": "Kerim Han Zend'in kardeşi Sâdık Han'ın 1776'da ele geçirdiği Basra, Kerim Han'ın 2 Mart 1779'daki ölümünden sonra İran'da taht kavgası başlayınca boşaltıldı; Sâdık Han saltanat iddiasıyla İran'a döndü. Şehir kısa bir süre Müntefik aşiretinin elinde kaldıktan sonra yeniden Osmanlı idaresine girdi. Şiraz'dan dönen eski mütesellim Süleyman Ağa, Basra valiliğini istedi ve Büyük Süleyman Paşa adıyla Basra, Bağdat ve Şehrizor'un valisi oldu. Körfez ticareti Osmanlı denetimine döndü; işgal yıllarında ticaretin bir bölümü Kuveyt'e kaymış ve 1778'den itibaren çöl postası da Kuveyt'ten çıkarılmıştı.",
-  "kaynak": "basra",
-  "duygu": [
-   "🎉"
-  ],
-  "yer_id": "Basra"
- },
+ {"taraflar":["osmanli"],"kimlik":"m-013967","toprak":true,"onem":3,"dunya":1,"bolge_onem":3,"puan_s":"v2","kapsam":"ic","t":"1779-04-01","k":"fetih","etiket":["toprak-kazanc","konu-askeri"],"b":"Basra'nın İran işgalinden geri alınışı","gun":"1779","yer":"Basra, Şattülarab","kisiler":"Kerim Han Zend, Süleyman Ağa (Büyük Süleyman Paşa)","d":"Kerim Han Zend'in kardeşi Sâdık Han'ın 1776'da ele geçirdiği Basra, Kerim Han'ın 2 Mart 1779'daki ölümünden sonra İran'da taht kavgası başlayınca boşaltıldı; Sâdık Han saltanat iddiasıyla İran'a döndü. Şehir kısa bir süre Müntefik aşiretinin elinde kaldıktan sonra yeniden Osmanlı idaresine girdi. Şiraz'dan dönen eski mütesellim Süleyman Ağa, Basra valiliğini istedi ve Büyük Süleyman Paşa adıyla Basra, Bağdat ve Şehrizor'un valisi oldu. Körfez ticareti Osmanlı denetimine döndü; işgal yıllarında ticaretin bir bölümü Kuveyt'e kaymış ve 1778'den itibaren çöl postası da Kuveyt'ten çıkarılmıştı.","kaynak":"basra","duygu":["🎉"],"yer_id":"Basra","kesinlik":"yil","ic_not_gun":"Şehir Kerim Han’ın Mart 1779’daki ölümünden sonra boşaltıldı; gün okunmadı. 1 Nisan gün değil, sıra işaretidir. · GUN-BEYAN-3112"},
  { "taraflar": ["osmanli"], kimlik:"m-015079","toprak":true,  onem:5, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma","kapsam": "ic", 
   "t": "1830-02-03",
   "k": "antlasma",

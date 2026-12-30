@@ -49,11 +49,6 @@ window.KRONOLOJI_COK_FAS = [
   ic_not_ham_gun:"648 (1250) — TDV fas--fas; gün yok (648 H = 1250-04-05..1251-03-25 Jülyen ∩ 1250)", gun:"648 (1250) (yalnız yıl biliniyor)",
   ic_not_d:"Miknâs'ın yılı TDV'de tutarsız: `fas` 1244 der, `miknas` 634/1237'de alındığını, 1245-46'da Muvahhidler'in geri aldığını, iki yıl sonra tekrar Merînîler'e geçtiğini söyler. Madde yalnız Fas şehrini tarihler. TDV iç çelişkisi: `fas` 1248, `fas--fas` (şehir maddesi) 648/1250 — şehir maddesi esas." },
 
-{ kimlik:"m-008205","toprak":true,  t:"1333-01-01", b:"Merînî desteğiyle Cebelitârık Kastilya'dan geri alındı", tur:"toprak-kazanc", onem:3, dunya:3, kapsam:"dis",
-  etiket:["toprak-kazanc","ittifak","konu-askeri","konu-diplomasi"], yer_id:"Cebelitarık (Gibraltar)", taraflar:["merini"],
-  d:"Ebü'l-Hasan Ali, Gırnata Nasrî sultanı IV. Muhammed ile ittifak kurup ona kuvvet gönderdi. Bu destekle 1309-10'dan beri Kastilya elindeki Cebelitârık müslümanlara döndü; Merînîler'in Endülüs'teki son büyük müdahale dönemi böyle açıldı.",
-  kaynak:"TDV `meriniler`: \"Ebü’l-Hasan’ın gönderdiği kuvvetlerin desteğiyle IV. Muhammed, 709 (1309-10) yılından beri Kastilyalılar’ın istilâsı altında bulunan Cebelitârık’ı geri aldı (733/1333).\"",
-  gun:"733/1333 (TDV gün vermez)" },
 
 { kimlik:"m-009912","toprak":false,  t:"1468-01-01", b:"Portekiz donanması Enfâ'yı (Dârülbeyzâ) yağmalayıp yıktı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","toprak-kayip","konu-askeri"], yer_id:"Dârülbeyzâ (Anfa)", taraflar:["merini"],

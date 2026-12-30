@@ -31,7 +31,7 @@ Görüntüler koşu 1228 haritasıdır; tam boy, tek tek açıldı. Düzeltmeler
 - **Kısa delikler:** Haseke, Bozra, Feremâ, Tanis, Samsat, Ras ve Pella'daki sahipsiz aralıklar kapandı. Adı yazılmamış 38 tâbilik dönemi komşusunun hanedan adını aldı.
 - **Kosova 1689-1690:** Avusturya işgali haritada yoktu. Priştine ve Prizren işgali ile dört madde eklendi (Priştine, Üsküp'ün yakılması, Prizren, Kaçanik zaferi).
 - **Benefşe (Monemvasia):** 1281'den sonra haritada yoktu; Mora 1687'de bütünüyle Venedik görünüyordu. Kale 1690'a dek Osmanlı'dır. 1147-2000 zinciri ve üç madde yazıldı.
-- **Patras ve İnebahtı 1687:** İnebahtı Patras'tan önce düşüyordu; ikisi de 24 Temmuz 1687.
+- **Patras ve İnebahtı 1687:** İnebahtı Patras'tan önce düşüyordu; Patras 24 Temmuz 1687, İnebahtı Temmuz 1687 (ay düzeyi).
 - **San'a:** m-012334 ve m-012347 metni 1635 diyordu, 1629 oldu.
 - **m-015079:** kamerası artık o gün el değiştirmeyen Andros'a gidiyordu, İskiros oldu.
 

@@ -90,6 +90,11 @@ window.KRONOLOJI_ATINA_DUKALIGI = [
   d:"Akropolis'teki son direniş sona erdi ve dukalık ortadan kalktı; son duka Francesco II bir süre Tebai'de tutuldu. 1205'te Otto de la Roche ile başlayan 253 yıllık Latin Atina böylece bitti. Partenon kısa süre sonra camiye çevrildi ve mimarîsi 1687'ye kadar bozulmadan kaldı.",
   kaynak:"TDV 'atina' md.: Katolik başpiskoposun şehri terki ve \"Parthenon Katedrali camiye çevrildi\" · Setton, The Papacy and the Levant, c. II", ic_not_kaynak:"devletler.js künyesi `t:1458-06-04`" },
 
+{ kimlik:"m-944001","toprak":true,  t:"1460-01-01", kesinlik:"yil", b:"Franco Acciaiuoli öldürüldü; İstefe (Tebai) ve Livadya doğrudan Osmanlı idaresine geçti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"İstefe (Tebai)",
+  etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
+  d:"Atina'yı teslim ettikten sonra Osmanlıya tâbi İstefe beyi olarak kalan Franco Acciaiuoli, 1460'ta II. Mehmed'in emriyle Zağanos Paşa'ya öldürtüldü; Atina dukalığının son parçası da ortadan kalktı.",
+  kaynak:"William Miller, The Latins in the Levant, London 1908, s. 456-457 (archive.org, okundu)", ic_not:"Gün kaynakta yok; yalnız yıl." },
+
 { kimlik:"m-009800","toprak":false,  t:"1458-08-01", b:"Fâtih'in Atina'yı ziyareti ve şehre imtiyaz vermesi", tur:"idari", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["idari","kultur","konu-idari","konu-kultur"],
   d:"Fâtih, Mora harekâtı sırasında Atina'ya uğradı, antik yapıları gezdi ve halka bazı vergi imtiyazları bağışladı. Klasik Atina'ya duyduğu ilgi çağdaş kaynaklarca kaydedilmiştir. Bu ziyaret, dukalık dosyasının kapanış maddesidir: şehir artık bir Latin beyliğinin değil, bir imparatorluğun kasabasıdır.",

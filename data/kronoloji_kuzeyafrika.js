@@ -141,10 +141,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Portekiz kıyı işgallerini sürdürerek Kasrüssagīr'i ele geçirdi.",
   kaynak:"TDV `meriniler`: \"Kasrüssagīr (Kasrımasmûde) şehri (862/1458) ve Tanca (869/1465) Portekizliler’in eline geçti.\"", yer_kon:[35.8494,-5.5667] },
 
-{ kimlik:"m-009874","toprak":true,  taraflar:["merini"], t:"1465-01-01", b:"Tanca Portekiz'e düştü, son Merînî sultanı öldürülerek hanedan sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
+{ kimlik:"m-009874","toprak":true,  taraflar:["merini"], t:"1465-01-01", b:"Son Merînî sultanı Abdülhak öldürüldü, hanedan sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["toprak-kayip","hanedan","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"Tanca'nın da Portekiz'in eline geçmesiyle aynı yıl son Merînî sultanı Abdülhak öldürüldü ve iki buçuk asırlık hanedan sona erdi; iktidar fiilen eski Merînî vezirleri Vattâsîlere geçti.",
-  kaynak:"TDV `meriniler`: 869/1465'te Tanca Portekizliler tarafından işgal edildi · \"869/1465'te Merînî Sultanı Abdülhak öldürülerek Merînîler Devleti sona erdi\"" },
+  d:"Fas'ta çıkan ayaklanmada son Merînî sultanı Abdülhak öldürüldü ve hanedan sona erdi. Şehri altı yıl kadar şerif Muhammed b. İmrân yönetti; sonra iktidar eski Merînî vezirleri Vattâsîlere geçti.",
+  kaynak:"TDV `meriniler`: \"869/1465'te Merînî Sultanı Abdülhak öldürülerek Merînîler Devleti sona erdi\" · M. García-Arenal, «The revolution of Fās in 869/1465 and the death of Sultan 'Abd al-ḥaqq al-Marīnī», BSOAS 41 (1978), dipnotlar (Cambridge sayfasında okundu; gövde okunmadı)", ic_not:"[yalnız yıl teyitli; gün teyitsiz] Aynı TDV maddesi Tanca'nın işgalini de 1465'e koyar; Tanca 28 Ağustos 1471'de geçti (m-009965), bu cümle 30.12.2026'da maddeden çıkarıldı." },
 
 { kimlik:"m-007860", taraflar:["merini"], t:"1299-01-01", b:"Mansûre şehri kuruldu (Tilimsan kuşatması karargâhı)", tur:"kultur", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["mimari","kurum","imar","konu-burokrasi","konu-kultur","konu-imar"],

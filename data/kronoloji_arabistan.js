@@ -206,11 +206,7 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Osmanlı, 214 yıl aradan sonra Yemen'e döndü ve kıyı şeridini (Hudeyde dahil) yeniden ele geçirdi; ama TDV'nin kendi ifadesiyle San'a'yı ele geçirme çabası bu ilk yılda başarısız oldu — iç yayla imametin elinde kalmaya devam etti, tam fetih ancak 1872'de tamamlanacaktı.", ic_not_d:"Tarih yerlesimler.js'teki Hudeyde kaydıyla (1849-01-01) birebir örtüşüyor.",
   kaynak:"TDV `yemen`: 1849: San'a ele geçirme çabası başarısız oldu. — data/yerlesimler.js Hudeyde kaydıyla (1281-1849 'yemen', sonra kayıt yok) çapraz doğrulandı." },
 
-{ kimlik:"m-016012","toprak":true,  taraflar:["yemen-zeydi"], t:"1872-04-01", b:"Ahmed Muhtar Paşa San'a'yı aldı — Yemen vilâyeti kuruldu", tur:"toprak-kayip",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","savas","idari","konu-askeri","konu-idari"],
-  yer_id:"Sana",
-  d:"Ahmed Muhtar Paşa'nın seferiyle San'a bu kez kesin olarak Osmanlı'nın eline geçti ve 1864 Tanzimat vilâyet düzenine göre bir Yemen vilâyeti kuruldu — imamet, 1918'e kadar sürecek 46 yıllık ikinci ve son doğrudan Osmanlı hâkimiyeti dönemine girdi.", ic_not_d:"Tarih yerlesimler.js'teki San'a kaydıyla (1872-04-01) birebir örtüşüyor.",
-  kaynak:"TDV `yemen`: 1871: Ahmed Muhtar Paşa San'a'yı aldı, vilâyet düzeni kurdu. — data/yerlesimler.js Sana kaydıyla (1872-04-01) çapraz doğrulandı; bir yıllık fark TDV'nin sefer başlangıcı/şehrin düşüşü ayrımından kaynaklanıyor olabilir, ÇÖZÜLMEDİ." },
+{"kimlik":"m-016012","toprak":true,"taraflar":["yemen-zeydi"],"t":"1872-04-25","b":"Ahmed Muhtar Paşa San'a'yı aldı — Yemen vilâyeti kuruldu","tur":"toprak-kayip","onem":5,"dunya":3,"kapsam":"dis","etiket":["toprak-kayip","savas","idari","konu-askeri","konu-idari"],"yer_id":"Sana","d":"Ahmed Muhtar Paşa'nın seferiyle San'a bu kez kesin olarak Osmanlı'nın eline geçti ve 1864 Tanzimat vilâyet düzenine göre bir Yemen vilâyeti kuruldu — imamet, 1918'e kadar sürecek 46 yıllık ikinci ve son doğrudan Osmanlı hâkimiyeti dönemine girdi.","ic_not_d":"Gün yerlesimler.js’teki San’a kaydıyla aynı (1872-04-25).","kaynak":"TDV `yemen`: 1871: Ahmed Muhtar Paşa San'a'yı aldı, vilâyet düzeni kurdu. — data/yerlesimler.js Sana kaydıyla (1872-04-01) çapraz doğrulandı; bir yıllık fark TDV'nin sefer başlangıcı/şehrin düşüşü ayrımından kaynaklanıyor olabilir, ÇÖZÜLMEDİ.","kesinlik":"ay","ic_not_gun":"San’a’nın alındığı 25 Nisan 1872’de bildirildi (Akgül, Sabancı Üniversitesi tezi 2014, s. 67, okundu). 8 Nisan tarihli rapor, 24 Mart gecesi yola çıkan taburun Münfak Kalesi’ni aldığını ve şehre 8 saat kaldığını anlatır (Akalın ve Şimşek, ÇTTAD XVII/34, 2017, s. 29, okundu); 8 Nisan haberin günüdür. Giriş Münfak’tan sonradır, 25 Nisan en geç uçtur · GUN-BEYAN-3112"},
 
 { kimlik:"m-016386","toprak":false,  odak_yer:["Sana","Sa'de"], taraflar:["yemen-zeydi"], t:"1889-01-01", b:"Zeydîler isyan etti", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["isyan","konu-isyan"],
@@ -372,11 +368,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Saîd b. Sultân, fildişi ve köle ticaretinin merkezi olan Zengibar'ın stratejik önemini fark ederek burada uzun süreli ikamete başladı — hanedanın ağırlık merkezinin Arap yarımadasından Doğu Afrika'ya kaymasının başlangıcı.",
   kaynak:"TDV `said-b-sultan`: 1828 - Zengibar'a taşındı, fildişi ve köle ticareti için önemli bir merkez olarak tanıdı.", yer_id:"Zanzibar (Zengibar)" },
 
-{ kimlik:"m-015230","toprak":true,  taraflar:["umman"], t:"1837-01-01", b:"Mombasa, Mazrui hanedanından alındı", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri","konu-hanedan"],
-  yer_id:"",
-  d:"Yıllar süren çatışmanın ardından Saîd b. Sultân, Doğu Afrika kıyısındaki önemli liman kenti Mombasa'yı rakip Mazruî hanedanından aldı — Uman'ın Afrika kıyısındaki hâkimiyetinin doruk noktalarından biri.",
-  kaynak:"TDV `said-b-sultan`: 1837 - Mazruî hanedanını yenerek Mombasa'yı fethetti.", yer_id:"Mombasa" },
 
 { kimlik:"m-015303","toprak":false,  taraflar:["umman"], t:"1840-01-01", b:"Zengibar resmen başkent ilan edildi", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"dis", etiket:["idari","siyaset","konu-siyasi","konu-idari","konu-hanedan"],

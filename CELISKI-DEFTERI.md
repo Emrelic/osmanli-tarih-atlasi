@@ -1763,7 +1763,7 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 ## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
 - m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.
-| Ç-TIFLIS-1603 | 27.12 | postit-yurutucu-mac5 (#582) | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | İki makale cümlesi okundu; TDV bu turda okunmadı (atlastaki alıntı) | 1603 tutuldu; m-012038 yalnız Gence'ye çekildi; fark iki maddenin ic_not'unda |
+| Ç-TIFLIS-1603 | 27.12, 30.12 | postit-yurutucu-mac5 (#582); gezi-beylik | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | Bilgili, Küpeli ve Soofizadeh (OTAM 43, 2018, s.173) okundu; Soofizadeh Tiflis'e yıl vermez, 1606'sı Kartli kralı II. Luarsab'ın Safevî hâkimiyetine geçişidir. TDV açılmadı (atlastaki alıntı). Aday: Kütükoğlu 1993, okunmadı | **AÇIK**; harita 1603 (koordinatör, 30.12.2026). Kartli künyesinde Safevî tâbiliği 1606, beyanlı. Kaheti ayrı: 12 Mart 1605 (Soofizadeh s.173, tek kaynak) |
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti).
 - KAPANDI (Drama, Nevrokop, Köstendil; 27.12, postit-opus-mac4): TDV `drama` Eylül 1383 der, Drama 1374'ten 1383-09-19'a taşındı. TDV `nevrekop` 1374-1383 aralığı verir, aralığın başı kaldı. Köstendil 1374 maddesinden çıkarıldı (kaydı 1371/1395). AÇIK: Petriç (kaynak okunmadı); Kavala: TDV `drama` 1383, atlas 1387-04-09.
 | Ç-KARDLA-1941 | 27.12 | HAVVA 27 ARALIK (post-it #496) | Almanların Kärdla'yı aldığı gün | Estonya Savaş Müzesi (esm.ee, sõjasuvi 1941, Hiiumaa) ↔ mil.hiiumaa.ee (iki yazı; biri 1943 takvim kitabına dayanıyor) | 16.10.1941 ↔ 18.10.1941 | Yalnız bu kaynaklar okundu (alt ajan, özet okuma); hakemli yayın aranmadı/okunmadı | 16.10 (kurumsal müze); veri böyle yazıldı |
@@ -2481,6 +2481,20 @@ M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turd
 
 Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle s. 72’den 73’e sürer; Nikarya’yı açıkça 31 Ekim’e bağlar). Atlas 17.11.1912 (Turan). AÇIK.
 
+- Gördüs 1715: TDV Haziran · Finlay s. 265-267: 25 Haziran kıstak, 28 Haziran siper, «3d August» sabahı düşüş (ay adı dizgi hatası; dipnotta Brue «July 4») · Setton 1991, s. 428: beş günlük bombardıman, gün yok. Seçilen 3 Temmuz 1715; günü taşıyan tek kaynak Finlay’dir. AÇIK (ikinci gün kaynağı aranabilir).
+- Balyabadra 1687: TDV Ağustos · Setton 1991, s. 299, not 39: muharebe 24 Temmuz, kent hemen ardından alındı · Finlay s. 219-220: yalnız «22 Temmuz gecesi» ve hemen boşaltma, 24 Temmuz’u vermez. Seçilen 24 Temmuz 1687 (gün yalnız Setton’da; Finlay ayı doğrular). KAPALI.
+- Limni 1656-57: TDV Temmuz 1656 ve Kasım 1657 · Setton 1991 20 Ağustos 1656 ve 12 Kasım 1657. Bitiş 12 Kasım (TDV ayıyla uyumlu); başlangıç TDV ayında kaldı, ikinci bağımsız kaynak yok. AÇIK.
+- Bozcaada 1656-57: TDV 13 Temmuz 1656, 25 Ağustos 1657 · Setton 1991 8 Temmuz 1656, 31 Ağustos 1657. TDV kaldı. AÇIK.
+- İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
+- Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
+- Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921, s. 239 1463-1464, «The actual date is uncertain»; Senato kararı 21 Eylül 1464. Atlasa 1464 (yıl) yazıldı: Setton II’nin yasal açık kopyasını denetçi bulamadı. AÇIK.
+- Monemvasia 1821: Gordon 3 Ağustos · Prokesch-Osten I (1867), s. 100 3 Ağustos · isyancı bildirisi 22 Temmuz Jülyen (Pouqueville III) · Finlay 1861, s. 260-261 5 Ağustos · Jervis ağustos sonu. Seçilen 3 Ağustos 1821. Prokesch-Osten’in Gordon’dan bağımsızlığı gösterilemedi; çift teyit sayılmaz. KAPALI.
+- Monemvasia 1540: antlaşma 3 Ekim · fiilî devir Kasım (Miller 1908, böl. XIV). Dilim Kasım, ortak madde m-011058 antlaşma günü. KAPALI.
+- Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
+- Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
+- Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
+- Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
+- Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
 ## Ç-OSMANLI3-3012-1 — Azak'ın kaybı, 1696 (30 Aralık 2026, gezi-osmanli3)
 
 TDV (depodaki alıntı): 7 Muharrem 1108 = 6 Ağustos 1696 · Rus anlatısı: 18-19 Temmuz Jülyen = 28-29 Temmuz Gregoryen · Kurtaran, Belleten: 26 Temmuz · bir DergiPark makalesi: 19 Temmuz · bir Balıkesir Üniversitesi makalesi: 6 Ağustos. Son üçü yalnız arama özetinde görüldü, okunmadı. Atlasın dört ayrı günü TDV gününde birleşti (1696-08-06), AÇIK.
@@ -2536,6 +2550,7 @@ TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kurul
 Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. Şehir için karar geçerli.
 
 İç kesim (Elmalı, Finike, Kaş, İstanos) AÇIK: Alıç 2024 s. 146 «Antalya ve Alâiye dışında kalan bütün Teke-ili» Karaman der (Tekindağ 1974’ten); Kofoğlu, SEMA 4 (2019) s. 43 güney kıyısını 1402-1415 arasında Karamanoğlu’na verir; Başkan 2007 s. 35 «sıhhatli bilgi veren bir kaynak mevcut değildir», yalnız nüfuz sahası der, Osman Bey’i Korkuteli’de hüküm sürer gösterir. Koordinatör kararı: Teke kalır, beyanla. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133. Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Ocak 1423 kuşatmanın başlangıcıdır; Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
+İç kesim (Elmalı, Finike, Kaş; atlasta İstanos noktası yok): 1402-09-15 - 1423-02-09 Karaman, beyanla (KARAR: koordinatör, 30.12.2026, bağımsız denetimden sonra). Dayanak: Kofoğlu 2019 s. 43 (1402-1415), Alıç 2024 s. 145 (Timur’un tevcihi). 1415 sonrası için okunan kaynak yok, zincir sürdürüldü. Karşı: Başkan 2007 s. 35 yalnız nüfuz sahası der. Alıç s. 146’daki «bütün Teke-ili» cümlesi Tekindağ 1974’e atıftır; Erdoğru 1995 s. 92 de Tekindağ’a dayanır, dayanak sayılmadı. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133, Turan (Tarihî Takvimler). Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
 
 ## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
 
@@ -2611,6 +2626,22 @@ Malkara: Mert 2016 24 Temmuz 1920 (Malkara-Keşan hattı) · Çetin (Tekirdağ, 
 ## Ç-NADIR-1736 — Nâdir Şah'ın taç giyişi, Tebriz'in Afşar dilimi (30 Aralık 2026)
 
 Atlas 8 Mart 1736 · DergiPark 3645251 (denetçi okudu): 22 Şevval 1148 = 6 Mart 1736, Mugan kurultayı. Gün değiştirilmedi. AÇIK.
+## Ç-DENIZ-KOMSU-3012 — Osmanlı’nın deniz komşuları (30 Aralık 2026, dal deniz-komsu-3012)
+
+Kısaltmalar: Setton 1991 (Venice, Austria, and the Turks), Setton II (Papacy and the Levant II), Miller 1908 (Latins in the Levant), Miller 1921 (Essays), Finlay 1856. Hepsi okundu. TDV günleri atlas kaydındaki alıntıdan alındı, bu turda açılmadı.
+
+- Gördüs 1715: TDV Haziran · Finlay 25-28 Haziran kuşatma, ayın 3’ünde düşüş; Setton beş günlük bombardıman. Seçilen 3 Temmuz 1715. KAPALI.
+- Balyabadra 1687: TDV Ağustos · Setton 1991 ve Finlay 24 Temmuz. Seçilen 24 Temmuz 1687. KAPALI.
+- Limni 1656-57: TDV Temmuz 1656 ve Kasım 1657 · Setton 1991 20 Ağustos 1656 ve 12 Kasım 1657. Bitiş 12 Kasım (TDV ayıyla uyumlu); başlangıç TDV ayında kaldı, ikinci bağımsız kaynak yok. AÇIK.
+- Bozcaada 1656-57: TDV 13 Temmuz 1656, 25 Ağustos 1657 · Setton 1991 8 Temmuz 1656, 31 Ağustos 1657. TDV kaldı. AÇIK.
+- İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
+- Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
+- Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921 1463-1464, «uncertain». Belgeye dayanan 1462 en geç sınır olarak yazıldı. AÇIK.
+- Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
+- Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
+- Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
+- Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
+- Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
 ## Ç-OSMANLI3-3012-7 — Kili'nin Ruslara düşüşü, 1770 (30 Aralık 2026, gezi-osmanli3)
 
 Iorga, GOR IV (1911), s. 497: 30 Ağustos · Sytin askerî ansiklopedisi «Килия»: 21 Ağustos Jülyen = 1 Eylül. Akademik monografinin günü seçildi (1770-08-30); üçüncü kaynak okunmadı, AÇIK.
@@ -2621,6 +2652,7 @@ TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alınt
 
 ## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
 
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: muharebenin ardından ikisi de hemen boşaltıldı; 24 Temmuz günü yalnız Setton'dadır (s. 299, not 39). Atlasta Patras 24 Temmuz 1687, İnebahtı ile Missolonghi Temmuz 1687 (ay düzeyi; DENETIM-DENIZ-3012). KAPANDI.
 TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: 24 Temmuz muharebesinin ardından ikisi de hemen boşaltıldı. Atlasta İnebahtı Patras'tan önce düşüyordu; ikisi de 24 Temmuz 1687 oldu. KAPANDI.
 
 ## Ç-OSMANLI5-3012-1 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli5; Ç-OSMANLI3-3012-4'ün devamı)
@@ -2665,3 +2697,101 @@ J. Bánlaky, A magyar nemzet hadtörténelme XIII (https://mek.oszk.hu/09400/094
 ## Ç-MAC-3012-KUBAD — Kubadoğulları ne zaman kuruldu ve bitti (30 Aralık 2026, MAC Opus)
 
 T. Karakök 2018 kendi içinde ayrılır: s. 177 «1395-1422» · s. 179: 1419'da ortadan kaldırıldı · s. 193: 1318 dolayında kuruldu · s. 194: 1340-1350 dolayında ikiye bölündü · s. 196: Cüneyd Bey 1417-1418'de öldürüldü. Atlas 1350-1417 yazar (harita dilimleri s. 194-196'ya dayanır). Açık: ikinci bağımsız kaynak okunmadı.
+## Ç-TARSUS-1488 — Tarsus ve Adana'nın ikinci Osmanlı arası (30 Aralık 2026, gezi-beylik)
+
+TDV tarsus (kayıttaki alıntı; bugün açılmadı): 1487-1491 · Tekindağ, Belleten XXXI/123 (1967), s. 362-366: Nisan 1488 - Zilhicce 893 (Kasım 1488). Harita Tekindağ'ı izler, AÇIK.
+
+## Ç-ARTVIN-1536 — Artvin ve Livane'nin Osmanlı'ya geçişi (30 Aralık 2026, gezi-beylik)
+
+Atlas: Artvin ve Borçka 1551 (m-011190; TDV alıntısı) · Shashikadze 2023, s. 36-37: Erzurum beylerbeyi 4 Temmuz 1536'da Livane vadisini aldı, bazı araştırmacılar Osmanlı idaresini buradan başlatır; III. Bagrat yöreyi bir süre geri aldı. Harita değişmedi, AÇIK.
+
+## Ç-SINOP-1214 — Sinop'un fethi günü (30 Aralık 2026, denetim bulgusu)
+
+İbn Bîbî: 26 Cemâziyelâhir 611 (2 Kasım 1214) · kitabe: 1 Kasım 1214 (ikisi M. Demir, Belleten 90/318, 2026'dan; denetçi okudu). Atlas 2 Kasım, AÇIK.
+- Ç-ARRAN-1358-3012, Arran (Gence, Berde): atlas Celâyirli 1358 (yıl) · E. Nesirov, SUTAD 42 (2017) s. 428: Çobanlı emiri Ahicuk Arran'ı tutuyordu, Celâyirli ordusu 29 Ocak 1359'da yenildi · üçüncü kaynak P. Wing, The Jalayirids (2016, açık erişim) s. 105-106: Üveys Ağustos 1358'de Tebriz'e girdi, Karabağ kuvvetleri Ahicuk'a katıldı, yenilgi 28 Ocak 1359, kesin alış 761/1360. Seçilen: Arran 1358-1360 Çobanlı (Ahicuk), 1360'tan Celâyirli (m-954004); çobanlı künyesi 1360'a uzatıldı. Tebriz 1358 değişmedi. KAPALI.
+- Ç-ARGOS-1463-3012, Argos'un Osmanlı'ya geçişi: atlas 1540-11-01 (Anabolu'nun günü) · İlk işgal: Miller 1908 (s. 465 dolayı) Kasım 1462'deki İnebahtı akınıyla birlikte, Malipiero s. 12-13 kenar yılı 1462, Finlay 1856 s. 73 1463 · Ağustos 1463 Venedik geri aldı, güz 1463 Osmanlı yeniden aldı (Romanin IV s. 314-316). Seçilen: 1463 (yıl, kalıcı kayıp); ilk işgal m-954001'de anlatılır. KAPALI.
+- Ç-DAMALA-1281-3012, Damala (Troizen) ve Arkadia (Kyparissia) 1281-1460: atlas Bizans, sonra Mora Despotluğu · Miller 1908 (s. 147-164, 269-270, 343-344, 391-392), Rodd 1907 (II s. 121, 160, 253, 262-263) ve Finlay 1851 (s. 277, 288): Ahaya'ya bağlı Frank baronlukları. Seçilen: Arkadia 1432'ye, Damala en geç 1391'e kadar Ahaya (m-949005, m-954006). TDV mora 1430'u Patras ve ana toprak için geçerli kaldı; Ahaya künyesi 1432'ye uzatıldı. Damala'nın bitiş yılı yaklaşık. KAPALI.
+- Ç-KAPAN-1724-3012, Kapan livası (Kapan, Meğri, Zengezur) 1724-1735: atlas Safevî, not "Davit Bek direnişi" (kaynaksız) · Bilgili 2016 s. 120 ve Özgüdenli 2003 s. 88: Mayıs 1724'te alındı, 1728'de Osmanlı livası olarak yazıldı (TD 911, 12 nahiye, 282 köy). Seçilen: Osmanlı 1724-05-06 ile 1735-06-19 (bitiş Nahçıvan'dan). Direnişin süresi ve Osmanlı'nın Kapan'dan çıkış günü akademik kaynakta aranmalı. AÇIK.
+- Cebelitarık 1462: 16 ya da 20 Ağustos · López Fernández 2009 ve Ortega Espinosa 2023: 20 Ağustos. 20 Ağustos yazıldı.
+- Cebelitarık 1333: Ortega Espinosa 17 Haziran (teslim anlaşması) · López Fernández 21 Haziran. 21 Haziran yazıldı.
+- Cebelitarık'ın Merînîlere bağlanması: López Fernández 1411 · Lane ve ötekiler ile Treccani 1410. 1411 yazıldı. Merînîlerin bırakması: 1374 · Gómez de Avellaneda 1375. 1374 kaldı.
+- Timor antlaşmasının (20 Nisan 1859) onay değişimi: Deeley (IBRU) 13 Ağustos 1860 · Marques dos Santos (Lizbon Üniversitesi, Galvão Teles'ten) 23 Ağustos 1860 · 1914 hakem kararı yalnız «1860 yazı». Haritadaki kırılma 23 Ağustos'taydı, m-015703 ona hizalandı. HAKEM BEKLİYOR.
+- Elvas'ın Portekiz'e geçişi: Stephens ve Treccani 1226 · Évora tezi 1229-1230 (yalnız içindekiler okundu). 1230 yazıldı.
+- Maskat 1650: TDV Nâsır b. Mürşid der, silinen iki ikiz Sultân b. Seyf diyordu. TDV kaldı.
+- Tortosa 1650: 3 ya da 5 Aralık. GEC'in günü (3) yazıldı.
+- Luanda'nın geri alınışı 1648: Oliveira Pinto (África-USP 29-30) teslim 18 Ağustos · EBSCO özeti 24 Ağustos (varış cümlesi, dayanak sayılmadı) · LoC Country Study Mayıs 1648 · Boxer yalnız Ağustos. 18 Ağustos yazıldı.
+- Toro sonrası antlaşma: EB1911 ve Stephens Alcântara 1478 · atlas Alcáçovas 4 Eylül 1479 (EVE). 1479 kaldı; iki ayrı antlaşma olabilir. HAKEM BEKLİYOR.
+- V. Afonso'nun ikinci Fas seferi: EB1911 1461 · Stephens 1464. 1464 yalnız notta. AÇIK.
+- Tanca 1471: TDV 28 Ağustos · Dias (Estratégica 5) Eylül 1471. TDV kaldı.
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-BALKAN2-3012-1 — Vidin çarı Sracimir ne zaman Osmanlı tâbii oldu (30 Aralık 2026, gezi-balkan) — KAPANDI
+
+TDV vidin (Kiel; alıntı depodan): 1371 Çirmen'den sonra · Jireček, Geschichte der Bulgaren (1876) s. 342: 1388 seferinden sonra, «belki daha önce» · Treccani, Enciclopedia Italiana «Bulgaria»: 1388. İki kaynak 1388 verdiği için 1388 seçildi (yıl). Jireček'in kaydı daha erken bir tâbiliği dışlamaz.
+
+## Ç-BALKAN2-3012-2 — Hodidjed'in Osmanlı'ya geçişi (30 Aralık 2026, gezi-balkan)
+
+TDV saraybosna (m-009646): 852 (1448) · Hrvatska enciklopedija «Sarajevo»: 1451'de kesin olarak. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1448'de kaldı, AÇIK.
+## Ç-BYDGOSZCZ-1343 — Lehistan'a dönüş yılı (30 Aralık 2026, NOT679-3012)
+
+Atlas 1343 (akademik kaynağı yok) · OME-Lexikon «Bromberg/Bydgoszcz»: 1337. Tek tanık; atlas 1343, AÇIK.
+
+## Ç-PIYEMONTE-ILHAK — Fransa'ya ilhak günü (30 Aralık 2026, NOT679-3012)
+
+Cavicchioli 2002 ve Enciclopedia Italiana «Napoleone I»: 11 Eylül 1802 · DBI «Carlo Emanuele IV»: 12 Nisan 1801 («decretò l'annessione»). Atlas 11.09.1802.
+
+## Ç-MARENGO-1800 — Alessandria sözleşmesi günü (30 Aralık 2026, NOT679-3012)
+
+Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana «Napoleone I»: Melas 16 Haziran'da teslim oldu. Atlas 15.06, AÇIK.
+
+## Ç-GEZI-OSMANLI6-3012 (30 Aralık 2026, gezi-osmanli6)
+
+- Sofya 1878: TDV 3 Ocak · Greene 1879, s. 336 4 Ocak. Dilim ve madde 4 Ocak'ta kaldı. AÇIK (iki kaynak, eşit).
+- Sellûm 1882-1911: atlas Mısır (`v:`) sayar · Osmanlılar sınırı 27°54′ doğuda görüyordu, Mısır 25°12′ istiyordu; Mısır kuvveti Kasım 1911'de geldi (Peace Handbooks no. 127, s. 1-2). İngiliz işgali 1911-11'e alındı, sahiplik AÇIK.
+- Nikarya 1912: Turan (Belleten 1965) ve Özlü (ÇTTAD 2012, s. 21) 17 Kasım · Özcan (CTAD 20/40, 2024, s. 72-73) Ekim sonu. İki kaynakla 17 Kasım seçildi (bkz. Ç-IKARYA-1912, birlesik9). KAPALI.
+- Rus tahliyesi, son birlik: Hansard 8 Ağustos 1879 «14th of August» basar; oturumdan sonraya düştüğü için 4 Ağustos okundu. Tek kaynak, tashihli okuma; Ayrapetov (2025) son günü vermez, tanık sayılmadı. AÇIK.
+- Kafkasya'da dokuz yer: Ayastefanos (3 Mart 1878) · Berlin (13 Temmuz 1878). Emre kararı #12 ile Berlin seçildi. KAPALI.
+
+## Ç-NOTDUZELT-3112 — Not denetimi düzeltmelerinde çıkan çelişkiler (30 Aralık 2026)
+
+- Petrópolis Antlaşması (#694): Decreto 5.161 (10.3.1904) 17 Kasım 1903 · Moniz Bandeira (RBPI) 18 Kasım 1903. Seçilen 17 Kasım (resmî metin). KAPANDI.
+- Namur 1914 (#680): 21 Ağustos (OpenEdition Septentrion) bombardımanın başıdır; 23 Ağustos kentin düşüşüdür (Edmonds 1914 I s. 35-36; Belçika Genelkurmayı bl. IV). Seçilen 23 Ağustos. KAPANDI.
+- 's-Hertogenbosch 1944 (#676): Stacey s. 390 giriş 24 Ekim, MacDonald (Siegfried Line) taarruzdan iki gün sonra · belediye 27 Ekim (temizliğin sonu). Seçilen 24 Ekim. KAPANDI.
+- Brezno 1945 (#507): Rýzner 1955 ve Duţu 1998 31 Ocak · Vojenské rozhledy 1955/2'deki iki başka yazı 30 Ocak. 31 Ocak kaldı. Üçüncü bağımsız kaynak aranmadı. AÇIK.
+- Ç-BIRLESIK10-3112-1, Tesalya’nın Sırplarca alınışı: Miller 1908 (s. 280) 1349 · Fine 1987 (s. 320) ve Jireček 1911 (s. 394-395) Kasım 1348. HAKEMLİ KARAR (31.12.2026, Fable; denetim/DENETIM-BIRLESIK10-3112.md): 1348, yıl düzeyi. Devamı: 1356 Epir, 1359 Simeon Uroş, 1373 yerel beyler, 1382 Bizans metbûluğu, 1394 Osmanlı. KAPANDI.
+
+## Ç-GUN-3112-1 — Sofya 1383 mü 1385 mi (30 Aralık 2026, gun-beyan)
+
+- TDV sofya: 785 (1383), «ileri sürülür» kaydıyla. TDV murad-i: 1383. İkisi depodaki önbellekten okundu.
+- Atlas 1385 diyordu; dayandığı kaynak bulunamadı. 1382 ve 1385 diyen akademik eser okunmadı.
+- Karar: TDV yılı seçildi (1383-03-06, hicrî 785'in ilk günü). AÇIK.
+
+## Ç-GUN-3112-2 — Gelibolu'nun iadesi 1376 mı 1377 mi (30 Aralık 2026, gun-beyan)
+
+- TDV gelibolu: 1376. TDV murad-i: 779 (1377). İkisi önbellekten okundu.
+- Karar: atlas günü (1376-09-01) kaldı, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-3 — İzmir ve Aydın ili: 1414/1415 ve 1424-1426 (30 Aralık 2026, gun-beyan)
+
+- İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Bağımsız tanık Adak s. 257’dir (İzmir kuşatması, dn. 69: Neşrî, Danişmend, Zinkeisen, Kastritsis); s. 258’deki sancak cümlesi İnalcık’a dayanır (dn. 73), TDV mehmed-i ile aynı kök. Karar: 1414 (1414-03-23). KAPANDI.
+- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. TDV tire 1423, ayasuluk 1425, aydin 1426. Karar: Tire 1423, Aydın 1426 (kendi maddeleri); öteki altı yer 1425’te, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-4 — Suçava divanı 18 mi 21 Eylül 1538 mi (30 Aralık 2026, gun-beyan)
+
+- Sefer günlüğü (Erdoğru, Tarih İncelemeleri Dergisi 29/2, 2014): divan 27 Rebîülâhir 945 (21 Eylül), dönüş 22 Eylül. Aynı makalenin anlatı bölümü ayrılışı 16 Eylül'e koyar.
+- Guboğlu (Belleten): Romen tarihçilerine göre 18 Eylül.
+- Karar: günlüğün günü (1538-09-21), ay düzeyinde. AÇIK.
+
+## Ç-GUN-3112-5 — Kılkış 1371 sonrası: Bogdan mı, Bizans mı (30 Aralık 2026, gun-beyan)
+
+- Halkokondiles (Maps of Power kaydından okundu): Serez-Vardar arasının beyi Bogdan savaştan sonra I. Murad’a tâbi oldu.
+- Tanıtım siteleri: Manuel Palaiologos 1371’de Gynaikokastron’u Bizans’a aldı, Evrenos 1373-74’te ele geçirdi. Akademik kaynağı görülmedi, sayılmadı (kazı raporları açılmadı: grissh.gr 502).
+- Aleksić (tez, 2012) s. 155: Bogdan Selanik ile Serez arasındaki dağlıkta tutundu, 15. yüzyıl başında siyasette öne çıktı. Bitiş 1383’ten geç olabilir.
+- Karar: Bogdan’ın tâbi beyliği 1383’e dek; bitiş Serez’in gününden, yıl düzeyinde. AÇIK.
+
+## Ç-GUN-3112-6 — Konstantin ve Annaba’nın alınışı (30 Aralık 2026, gun-beyan)
+
+- Konstantin: Taş 2020 s. 253 (Derradj tezinden) 1522; TDV kostantine, E. Mercier’den 1519 ya da 1520, Vayssettes’ten 1517 teşebbüsü. İkinci bağımsız kaynak okunmadı.
+- Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
+- Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.
+- Ç-BIRLESIK10-3112-2, Lofça 1877: TDV 5 Haziran, 15 Haziran, 23 Ağustos (takvim belirtmez) · Greene 1879 ve Maurice 1905: 17 Temmuz giriş, 26 Temmuz geri alış, 3 Eylül kesin alış (Gregoryen). Seçilen: Greene ve Maurice. KAPANDI.
