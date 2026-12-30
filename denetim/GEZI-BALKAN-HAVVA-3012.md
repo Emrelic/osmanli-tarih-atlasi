@@ -94,3 +94,14 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 ## Bosna işgal dönemi (14/14)
 
 - 1879-04-21 Yenipazar garnizonları: sancakta Avusturya-Macaristan varlığı haritada yok (Pljevlja ve çevresi taralı değil).
+
+## Arnavutluk (Osmanlı devri 17 + bağımsız 19 madde; hepsine tam boy bakıldı)
+
+Düzeltme yapılmadı; aşağıdakiler yazıldı.
+
+- Mükerrer görünen madde çiftleri: 1878-06-10 ve 1878-06-13 (Prizren Cemiyeti/Birliği; günler de farklı), 1881-01-01 (iki "Prizren dağıtıldı"), 1908-01-01 (Firzovik iki kez), 1912-09-04 (özerklik iki kez), 1912-11-28 (bağımsızlık iki kez), 1914-03-31 (Korçë'den çekiliş iki kez). Birleştirme yapılmadı.
+- 1916-10-22 "Fransız Doğu Ordusu Korçë'ye girdi; Yunan işgali sona erdi": haritada hiçbir değişim yok. Veride Görice (Korçë) için yalnız isg 1912-12-20 > 1914-03-31 yunanistan var; 1914-16 ikinci Yunan işgali ve 1916-20 Fransız işgali yok. Kaynak okunmadı.
+- 1916-18 Avusturya-Macaristan işgali İşkodra ve Draç'ta yok (haritada Arnavutluk düz renk). Kaynak okunmadı.
+- Kamera: 1912-09-04 (#1) Anadolu'ya, 1913-07-29 Avrupa geneline bakıyor; Arnavutluk seçilemiyor.
+- 1913-05-30 ve 1913-10-18'de Florina/Kesriye koyu Osmanlı rengi (Kesriye veride 1913-11-14'e dek d:, isg yok; Yunanistan bölümündeki bulgu ile aynı).
+- Arnavutluk-Osmanlı maddelerinde "ODAK KAMERASI BU GÜNDE KURULAMADI" (devletin o gün toprağı yok): beklenen durum.
