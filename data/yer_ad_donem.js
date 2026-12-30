@@ -6,8 +6,8 @@
 window.YER_AD_DONEM = {
   // Osmanlı adı: TDV İslâm Ansiklopedisi «Budin» maddesi (islamansiklopedisi.org.tr/budin; yerleşim kaydının
   // `kaynak:` alanı). Başlangıç günü kronoloji m-010817 (1526 teslim), 1686 ucu yerleşimin `d:` ucu.
-  // 1873 Buda-Pest-Óbuda birleşmesi: Judit Bodnar, "Budapest", Encyclopedia of Modern Europe: Europe 1789-1914
-  // (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/budapest-0; araç özetiyle okundu). Yalnız yıl.
+  // 1873 Buda-Pest-Óbuda birleşmesi: Treccani, Enciclopedia Italiana «Budapest»: birleşme Kasım 1873
+  // (düz istemciyle okundu 30.12.2026). Hrvatska enciklopedija 1872 der. Yalnız yıl.
   "Aquincum-Óbuda-Pest": [["1526-09-01", "Budin"], ["1686-09-02", "Buda"], ["1873-01-01", "Budapeşte"]],
   // NYC Municipal Archives, "New Amsterdam Records" rehberi, s. 1-2: "surrendered to the English on September 8,
   // 1664. It was renamed New York City." Gregoryen gün (Jülyen 29 Ağustos). Ad için ayrı karar günü bulunamadı.

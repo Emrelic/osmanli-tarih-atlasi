@@ -2471,3 +2471,7 @@ TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alınt
 ## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
 
 TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: muharebenin ardından ikisi de hemen boşaltıldı; 24 Temmuz günü yalnız Setton'dadır (s. 299, not 39). Atlasta Patras 24 Temmuz 1687, İnebahtı ile Missolonghi Temmuz 1687 (ay düzeyi; DENETIM-DENIZ-3012). KAPANDI.
+
+## Ç-KAYNAK-TEMIZLIK-3012-1 — Andrusovo Mütarekesi'nin günü, 1667 (30 Aralık 2026, kaynak-temizlik)
+
+Visuotinė lietuvių enciklopedija «Andrusovo paliaubos»: 30 Ocak 1667 (Jülyen; = 9 Şubat Gregoryen, atlas günü) · Treccani, Enciclopedia Italiana «Andrusovo»: 13 Ocak 1667. Gale ansiklopedisi (encyclopedia.com) de 30 Ocak der, dayanak sayılmadı. Atlas günü değiştirilmedi. İkinci bağımsız akademik kaynak aranmadı. SÜRÜYOR (m-012693, m-012694).
