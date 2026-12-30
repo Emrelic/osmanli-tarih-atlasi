@@ -3628,10 +3628,15 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GUN-BEYAN-3112-1: Marmaracık 1302: yılı veren kaynak bulunamadı (TDV iznik adını anmaz).
 - [ ] B-GUN-BEYAN-3112-2: Sivrihisar'ın 1356 öncesi sahibi: atlas Germiyan, TDV Karamanoğulları der, başlangıç yılı yok. Dilim değiştirilmedi.
 - [ ] B-GUN-BEYAN-3112-3: Çankırı: I. Murad dönemindeki kısa Osmanlı idaresinin yılı yok, çizilmedi. 1413 dönüşü de şüpheli (TDV şehri Çelebi Mehmed'in Kasım Bey'e verdiğini yazar, yılı okunmadı).
-- [ ] B-GUN-BEYAN-3112-4: Cezayir çevresindeki 21 yerin kendi bağlanma günü okunmadı; hepsi şehrin mektup gününe bağlandı.
-- [ ] B-GUN-BEYAN-3112-5: Sa'de, Şehâre, Kevkebân 1872: Osmanlı'ya geçtiklerini yazan kaynak bulunamadı; San'a ile birlikte gösterildi. İlk ikisinde sürekli Osmanlı idaresi ayrıca sınanmalı.
+- [ ] B-GUN-BEYAN-3112-4: Cezayir çevresi: 5 yer Oruç Reis’in 1514-1518 fetihleri, 12 yerin adı Taş 2020’nin geçiş anlatısında (s. 251-255) geçmez; 17’si de şehrin mektubuyla birlikte gösterildi. Kolo 1521, Annaba ve Konstantin 1522, Tîzî Vezzû ve Akbû 1534 oldu. Derradj tezi (Marmara 2006) okunmadı.
+- [ ] B-GUN-BEYAN-3112-5: Yemen 1872: Sa’de’nin 1872-1918 Osmanlı dilimi kaldırıldı (Akgül s. 71); 1873 sonrası ve 1538-1629 Osmanlı dönemi okunmalı. Şehâre’nin kaynağı yok. Kevkebân 1872’de yedi aylık kuşatmayla alındı (TDV), günü yok. Necran’ın 1872-1918 dilimi Sa’de’ye yaslanıyor; Akgül seferin Yam kabilesine de uzanmadığını yazar, dilim sınanmalı.
 - [ ] B-GUN-BEYAN-3112-6: Kuveyt 1795 dayanaksız. TDV'ye göre bölge 1545'ten sonra Osmanlı'ydı; Benî Hâlid dilimi (1716-1795) yeniden okunmalı.
 - [ ] B-GUN-BEYAN-3112-7: Altın Orda'nın 1502 sonu: 1 Mart büyük olasılıkla erken; Haziran 1502 günü yalnız Vikipedi'de görüldü, kullanılmadı.
-- [ ] B-GUN-BEYAN-3112-8: Özi, Hacıbey, Kılburun ve İbrail 1538: kendi günleri ve ilk üçünün kaynağı yok.
+- [ ] B-GUN-BEYAN-3112-8: Hacıbey, Kılburun 1538: kendi günleri ve kaynağı yok. Özi (TDV ozu: 945/1538) ve İbrail (1538-1540) yalnız yıl düzeyinde.
 - [ ] B-GUN-BEYAN-3112-9: Kuzey Sporadlar 1538, Basra 1779, Bosna 1463, Vidin 1396, Samsun 1398: gün okunmadı, yıl beyanıyla duruyor. Lorimer'in Basra sayfası açılamadı.
 - [ ] B-GUN-BEYAN-3112-10: Değişen ve yeni maddelerin çevirisi bekliyor (liste aynı belgede).
+- [ ] B-GUN-BEYAN-3112-11: Cezayir şehrinin 1520’lerdeki kesintisi çizilmedi: Hayreddin Cicel’e çekildi, kaynaklar yılda ayrışır (Taş 2020 s. 253: 1520 sonrası – 1524-25; TDV cezayir, kabiliye: 1524 – üç yıl sonra; TDV garp-ocaklari: 1525). Şehri o sırada tutan Ahmed b. Kādî’nin (Kūkū) künyesi yok. Madde m-010779 duruyor.
+- [ ] B-GUN-BEYAN-3112-12: Cezayir yöresinin 1519 öncesi sahibi `zeyyani`: Taş s. 252’ye göre şehir 1516’dan beri Oruç Reis’teydi; TDV kabiliye bölgeyi Hafsîlerde, sonra Kūkū ve Benî Abbâs emirliklerinde gösterir. Künye ve boya yok.
+- [ ] B-GUN-BEYAN-3112-13: Taiz 1892-93: TDV taiz’e göre 1892’de imamların eline geçti, 1893’te geri alındı; gün yok, atlasta 1872-1918 kesintisiz.
+- [ ] B-GUN-BEYAN-3112-14: Ankara 1362: TDV murad-i, Orhan ölünce Bahtiyar Bey’in Ankara’yı aldığını yazar; geri alınış yılı yok, çizilmedi.
+- [ ] B-GUN-BEYAN-3112-15: Yalnız önbellekteki TDV maddesine dayanan birimler TDV açılınca yeniden okunacak (Sofya, Sivrihisar, Çankırı, Kuveyt, Tire, Aydın, Kabiliye, Kevkebân; TDV bune ve garp-ocaklari önbellekte yok).

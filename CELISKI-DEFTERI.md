@@ -2256,8 +2256,8 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 
 ## Ç-GUN-3112-3 — İzmir ve Aydın ili: 1414/1415 ve 1424-1426 (30 Aralık 2026, gun-beyan)
 
-- İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Karar: 1414 (1414-03-23). KAPANDI.
-- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. Karar: 1425 kaldı, yıl beyanlı. AÇIK.
+- İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Bağımsız tanık Adak s. 257’dir (İzmir kuşatması, dn. 69: Neşrî, Danişmend, Zinkeisen, Kastritsis); s. 258’deki sancak cümlesi İnalcık’a dayanır (dn. 73), TDV mehmed-i ile aynı kök. Karar: 1414 (1414-03-23). KAPANDI.
+- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. TDV tire 1423, ayasuluk 1425, aydin 1426. Karar: Tire 1423, Aydın 1426 (kendi maddeleri); öteki altı yer 1425’te, yıl beyanlı. AÇIK.
 
 ## Ç-GUN-3112-4 — Suçava divanı 18 mi 21 Eylül 1538 mi (30 Aralık 2026, gun-beyan)
 
@@ -2269,4 +2269,11 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 
 - Halkokondiles (Maps of Power kaydından okundu): Serez-Vardar arasının beyi Bogdan savaştan sonra I. Murad’a tâbi oldu.
 - Tanıtım siteleri: Manuel Palaiologos 1371’de Gynaikokastron’u Bizans’a aldı, Evrenos 1373-74’te ele geçirdi. Akademik kaynağı görülmedi, sayılmadı (kazı raporları açılmadı: grissh.gr 502).
-- Karar: Bogdan’ın tâbi beyliği 1383’e dek. AÇIK.
+- Aleksić (tez, 2012) s. 155: Bogdan Selanik ile Serez arasındaki dağlıkta tutundu, 15. yüzyıl başında siyasette öne çıktı. Bitiş 1383’ten geç olabilir.
+- Karar: Bogdan’ın tâbi beyliği 1383’e dek; bitiş Serez’in gününden, yıl düzeyinde. AÇIK.
+
+## Ç-GUN-3112-6 — Konstantin ve Annaba’nın alınışı (30 Aralık 2026, gun-beyan)
+
+- Konstantin: Taş 2020 s. 253 (Derradj tezinden) 1522; TDV kostantine, E. Mercier’den 1519 ya da 1520, Vayssettes’ten 1517 teşebbüsü. İkinci bağımsız kaynak okunmadı.
+- Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
+- Karar: ikisi de 1522, yıl düzeyi. TDV yılı aktarma olduğu için seçilmedi. AÇIK.
