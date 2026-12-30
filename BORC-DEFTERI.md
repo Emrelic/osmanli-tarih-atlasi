@@ -3482,3 +3482,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] AMDZ-3012-8: kendi günü bulunamayan yerler (Valledupar, Riohacha, Montería, Simití: abi merkez; Tunja, Chocontá, Honda, San Martín, Arauca, Portobelo: merkezden) beyanlı.
 - [ ] AMDZ-3012-9: ÖNERİ, Emre/genel koordinatör: Yeni Granada Birleşik Eyaletleri 1811-1816 künyesi ve rengi açılsın mı (denetim/MOTOR-LISTE-3012.md).
 - [ ] AMDZ-3012-5: denetle koşturulmadı (yasak); iki dal (amerika-duzelt-3012, amdz2-3012) Koşu 1228 e yetişmedi, 1228 den sonraki ilk tam koşuda görünür. Çeviri: m-991016 yenilenecek; yeni m-991201..m-991213, m-991220..m-991223. Açık gün: Lima Şili işgali bitişi (yalnız Ekim 1883).
+- [ ] B-GEZI-DOGU-ASYA-3012-4: #703 Amdo/Golog 1912 öncesi ve #704 Baishan için okunmuş kaynak yok; #708 ilanın günü okunmadı. denetle koşturulmadı.
+
+## B-GEZI-HINDISTAN-3012 — Hindistan alt kıtası harita gezisi (dal `gezi-dogu-asya2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-HINDISTAN-3012-5: kandy, seylan-sinhala, nepal ve ingiliz-seylan kalan maddeleri DENENMEDİ (1 dk yük 12 üstü).
+- [ ] B-GEZI-HINDISTAN-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Madde günü/odak değişiklikleri için birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [x] B-GEZI-HINDISTAN-3012-2: #714, #715, #718, #721, #722 dalda çözüldü (30.12.2026). KALAN: Bihar 1526-1540 künyesiz (MOTOR LİSTESİ); Las Bela'nın katılım günü okunmuş akademik metinde yok (Mart 1948, ay); Afganistan adının 1987, 1992 ve 1996 dönümleri okunmadı.
+- [ ] B-GEZI-HINDISTAN-3012-3: Nepal dilimleri beyanlı yaklaşıklık: 1795 en geç yıl; 1816 Sugauli'nin etek arazisine geçici etkisi ve batı Terai'nin 1816 öncesi işlenmedi; Bhairawa hâlâ 1923 öncesi dilimsiz (kaynak okunmadı).
+- [ ] B-GEZI-HINDISTAN-3012-4 (küçük, düzeltilmedi): Bangalore 1686-1687 Bîcâpur (Bîcâpur'un düşüşünden sonra) · Ecmîr 1818-06-25'e dek Maratha (konfederasyon sonu 06-03) · 1947-08-14 «Pakistan ayrıldı» maddesinde harita 08-15'e dek Britanya Hindistanı gösteriyor.
