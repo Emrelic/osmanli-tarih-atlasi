@@ -7688,7 +7688,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1266 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007648","toprak":false,  "odak_yer":["Pekin"], 
+ { "kimlik":"m-007648","toprak":false,  "odak_yer":["Vijaya (Quy Nhơn)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
