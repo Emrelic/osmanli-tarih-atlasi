@@ -3091,14 +3091,12 @@ window.YER_YAMA_ONCE1281_Z6 = [
    },
    {
     "f": "1340-01-01",
-    "t": "1411-01-01",
-    "d": "celayirli"
-   },
+    "t": "1431-11-09",
+    "d": "celayirli",kaynak:"TDV «Vâsıt»: 826 (1423) Celâyirli hâkimiyeti · Y. Delibalta, Ahbar 5 (2026) s.33-36: Döndü Hatun Vâsıt'ta 1416'ya, ardından Sultan Üveys (1421) ve Sultan Muhammed (1423) · son Celâyirli Sultan Hüseyin 9 Kasım 1431'de Hille'de düştü (ABİ MERKEZ: Hille) · BEYANLI YAKLAŞIKLIK: Vâsıt'ın el değiştirme günü bilinmiyor"},
    {
-    "f": "1411-01-01",
+    "f": "1431-11-09",
     "t": "1469-01-01",
-    "d": "karakoyunlu"
-   },
+    "d": "karakoyunlu",kaynak:"TDV «Vâsıt»: 826 (1423) Celâyirli hâkimiyeti · Y. Delibalta, Ahbar 5 (2026) s.33-36: Döndü Hatun Vâsıt'ta 1416'ya, ardından Sultan Üveys (1421) ve Sultan Muhammed (1423) · son Celâyirli Sultan Hüseyin 9 Kasım 1431'de Hille'de düştü (ABİ MERKEZ: Hille) · BEYANLI YAKLAŞIKLIK: Vâsıt'ın el değiştirme günü bilinmiyor"},
    {
     "f": "1469-01-01",
     "t": "1508-01-01",
