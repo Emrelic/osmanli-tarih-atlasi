@@ -2396,7 +2396,7 @@ EB1911: 11 Kasım 1608. Erdélyi Országgyűlési Emlékek VI ve Erdély törté
 EB1911: 13 Aralık 1443. NDB 4 ve ADB 6 «Elisabeth»: 19 Aralık 1442. Madde taşındı.
 
 ## Ç-VIKI2-3012-4 (30.12.2026) — Linz Barışı (m-038802) — AÇIK
-EB1911: 16.09.1645. Hengerer, Ferdinand III. (2012): «Linzer Vertrag vom 16. November 1645». FriVer+ pa000299-1974: 16.12.1645 ön güvence belgesinin onayı (noktalar Ağustos). Gün değiştirilmedi.
+EB1911: 16.09.1645. Hengerer, Ferdinand III. (2012): «Linzer Vertrag vom 16. November 1645». FriVer+ pa000299-1974: 16.12.1645 ön güvence belgesinin onayı (noktalar Ağustos). KARAR (30.12.2026, koordinatör): 16.11.1645, Hengerer; EB1911 kaynak sayılmaz.
 
 ## Ç-VIKI2-3012-5 (30.12.2026) — II. Rákóczi Ferenc'in Erdel prensi seçilmesi (m-038872) — AÇIK
 Köpeczi (2007): 6 Temmuz 1704. History of Transylvania (MEK 03407/254): diyet 7 Temmuz'da açıldı (seçim günü vermiyor). Keresztény Magvető 2004/3 (epa 02190/00199): diyet 7-12 Temmuz. Gün değiştirilmedi. Ayrıca madde «Macar sınıfları» der; seçen Erdel zümreleridir.
@@ -2588,3 +2588,19 @@ SON KARAR (30.12.2026, koordinatör, bağımsız örneklem bulgusu): Aralık kar
 ## Ç-ACARA-1535 — Acara’nın 1535’teki sahibi (30 Aralık 2026, gezi-beylik)
 
 TDV acara (kayıttaki alıntı; bugün açılmadı): fetih 1535, Osmanlı · TDV gurcistan: 1479 · Z. Shashikadze, Herald of Oriental Studies 6/2 (2023), s. 36: Ağustos 1535 zaferinden sonra Güryel’e; s. 48 dn. 24: 1574 tarihli Osmanlı defteri. Harita ve m-010953 Shashikadze’yi izler; ikinci bağımsız kaynak okunmadı. AÇIK.
+
+## Ç-ELVIYE-1918 — Artvin, Şavşat, Borçka, Batum, Hulo, Makhalak'auri, Murvaneti, Sarp'ın 1918-1920 hukukî sahibi (30 Aralık 2026)
+
+Fiilî durum: İngiliz işgali (Aralık 1918 - Nisan/Temmuz 1920), haritada `isg:`. Hukukî sahip için açık hüküm veren kaynak okunmadı; M. Sarı (TÜBA 2022) 1918 ilhakını anlatır. KARAR (koordinatör): 1918 ilhakı İngiliz devrine dek sürüyor sayıldı, sahip Osmanlı (beyanlı yaklaşıklık). Mütareke işgali egemenlik değildir.
+
+## Ç-BILECIK-1921 — Bilecik'in üçüncü Yunan işgali (30 Aralık 2026)
+
+TDV bilecik (kayıttaki alıntı): 22 Temmuz 1921 · Sofuoğlu-Bilgin, TÜBA 2022, s. 383: 15-16 Temmuz 1921 gecesi. Harita 22 Temmuz'da; üçüncü kaynak aranmadı. AÇIK.
+
+## Ç-TRAKYA-1920 — Doğu Trakya işgal ve devir günleri (30 Aralık 2026)
+
+Malkara: Mert 2016 24 Temmuz 1920 (Malkara-Keşan hattı) · Çetin (Tekirdağ, TÜBA 2022, s. 237) 26 Temmuz: Çetin seçildi. Vize 1922: Mert 30 Ekim · Çetin s. 250 2 Kasım (seçilen). Çorlu 1922: Mert 30 Ekim (seçilen) · Çetin s. 250 31 Ekim. Üçüncü kaynak aranmadı. AÇIK.
+
+## Ç-NADIR-1736 — Nâdir Şah'ın taç giyişi, Tebriz'in Afşar dilimi (30 Aralık 2026)
+
+Atlas 8 Mart 1736 · DergiPark 3645251 (denetçi okudu): 22 Şevval 1148 = 6 Mart 1736, Mugan kurultayı. Gün değiştirilmedi. AÇIK.
