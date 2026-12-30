@@ -3619,3 +3619,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI5-3012-5: Segedin ve Estergon 1527-1530 hâlâ beyanlı boşluk; Kalocsa ve Şimontorna Budin zincirine bağlandı.
 - [ ] B-GEZI-OSMANLI5-3012-6: Hrádek 1594 başkent halkası: veride sebep yok, işaret koduna bakılmalı. Öteki motor işleri `denetim/GEZI-OSMANLI5-3012.md` MOTOR LİSTESİ bölümünde.
 - [ ] B-GEZI-OSMANLI5-3012-7: Değişen 9 ve yeni 8 maddenin çevirisi bekliyor (liste aynı belgede).
+- [ ] B-GEZI-OSMANLI5-3012-8: Lipova, Lugos ve Karánşebeş'in 1690 geri alınış günü yok (Kasım 1690 yaklaşık); Lugos ve Karánşebeş'in 1691 dönüşü 5 Kasım alt sınır. Arad ve Világos'un ara dönemi bakılmadı.
+- [ ] B-GEZI-OSMANLI5-3012-9: Günü 01 olup kaynağı yıl veren beyansız 122 Osmanlı kırılması (26 madde) kaynaktan okunup beyan edilecek; "ilk kez" geçen 81 Osmanlı dışı madde taranmadı. Liste `denetim/GEZI-OSMANLI5-3012.md` TARAMA A ve B.

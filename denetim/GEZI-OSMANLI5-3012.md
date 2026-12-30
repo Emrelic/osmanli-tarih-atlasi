@@ -56,3 +56,77 @@ m-008690, m-010617, m-010710, m-010969, m-011131, m-014707, m-014869, m-014870, 
 ## Çekim (1850-01-01 – 1923-10-29)
 
 Koşu 1228 yayınından, 626 madde, 582 gün. Yayında olmayan 35 madde atlandı. Liste oturumun scratchpad klasöründe: `osmanli5/LISTE.tsv`. Commit anında sürüyordu.
+
+## EK: denetçinin üç bulgusu (30.12.2026, ikinci commit)
+
+- Bakü 1583 (m-011731): "ilk ve tek kez Hazar'a kıyı" çıkarıldı; Derbend 1578'den Osmanlı. Gün yıl düzeyine indi.
+- Lipova, Lugos, Karánşebeş: 1688-06 → 1690-11 Habsburg, 1690-11 → 1691 Osmanlı, sonra 1695'e kadar Habsburg. Lipova'nın 1691 dönüşü 12 Eylül (Iorga, Bánlaky). Lugos ve Karánşebeş için 5 Kasım 1691 alt sınır. Kasım 1690 da yaklaşık. Yeni maddeler m-957009, m-957010; m-012964 1691-01-01'den 1691-11-05'e taşındı. Lugos'un 1689-91 beyanlı boşluğu kapandı.
+- Dobruca ve Varna 1393: `kesinlik` yıl, 1 Eylül'ün sıra işareti olduğu maddelerde, Osmanlı dönemlerinde ve künyede beyanlı. Gün taşınmadı: 1 Ocak'a çekilse Tırnova'nın düşüşünden (17 Haziran) önceye düşer.
+
+## TARAMA A: toprak maddelerinde "ilk kez / ilk defa"
+
+Osmanlı taraflı 26 madde veriyle karşılaştırıldı. Uyuşmayan üçü düzeltildi:
+
+- m-008905 (1390): İzmir limanı şövalyelerdeyken "Ege kıyıları tek elde" diyordu.
+- m-013021 (1696): Azak'ta "kalıcı" diyordu, kale 1711'de geri alındı.
+- m-014625 (1810): Poti'yi Osmanlı'da sayıyordu, veride 1809'dan beri Rusya'da.
+
+Osmanlı tarafı olmayan 81 maddeye bakılmadı.
+
+## TARAMA B: günü 01 olan, kaynağı yalnız yıl veren, beyansız Osmanlı kırılmaları
+
+Ölçüt: `d:` ya da `v:` başlangıcı ayın 1'i (1 Ocak dışında), dönemde ve maddesinde kesinlik ya da beyan yok, maddenin `gun` alanı gün ve ay vermiyor. Sonuç **122 dönem, 26 madde**. Ayrıca 15 kırılmada aynı güne yazılmış Osmanlı maddesi yok. Bunlar aday listesidir; kaynakları açılıp tek tek okunmadı, veri değiştirilmedi. İlk 30:
+
+| Gün | Yer | Madde | Maddedeki tarih |
+|---|---|---|---|
+| 1302-08-01 | Marmaracık | m-007902 | 1303 dolayı |
+| 1352-03-01 | Çimpe | m-008488 | 1352 (Gelibolu'nun fethi 1354) |
+| 1354-08-01 | Ankara | m-008511 | 1354 |
+| 1354-08-01 | Sivrihisar | m-008511 | 1354 |
+| 1354-08-01 | Çankırı | m-008511 | 1354 |
+| 1376-09-01 | Gelibolu | m-008727 | 1376-1377 |
+| 1376-09-01 | Çimpe | m-008727 | 1376-1377 |
+| 1376-09-01 | Bolayır | m-008727 | 1376-1377 |
+| 1376-09-01 | Maydos (Eceabat) | m-008727 | 1376-1377 |
+| 1376-09-01 | Gelibolu yarımadası güneyi (Kilitbahir yöresi) | m-008727 | 1376-1377 |
+| 1385-09-01 | Sofya | m-008843 | 1385 |
+| 1396-10-01 | Vidin | m-009017 | (boş) |
+| 1397-07-01 | Konya | m-009025 | 1397 |
+| 1397-07-01 | Karaman | m-009025 | 1397 |
+| 1397-07-01 | Ermenek | m-009025 | 1397 |
+| 1397-07-01 | Aksaray | m-009025 | 1397 |
+| 1397-07-01 | Ilgın | m-009025 | 1397 |
+| 1397-07-01 | Karapınar | m-009025 | 1397 |
+| 1398-06-01 | Ordu (Bayramlı) | m-009031 | 800 (1398) baharı (günü bilinmiyor) |
+| 1398-06-01 | Ünye | m-009031 | 800 (1398) baharı (günü bilinmiyor) |
+| 1398-06-01 | Mesudiye (Milas) | m-009031 | 800 (1398) baharı (günü bilinmiyor) |
+| 1398-06-01 | Gölköy (Habsamana) | m-009031 | 800 (1398) baharı (günü bilinmiyor) |
+| 1398-06-01 | Reşadiye (İskefsir) | m-009031 | 800 (1398) baharı (günü bilinmiyor) |
+| 1398-07-01 | Samsun | m-009033 | 1398 yazı |
+| 1401-02-01 | Erzincan | m-009085 | 1400-1401 kışı |
+| 1401-02-01 | Kemah | m-009085 | 1400-1401 kışı |
+| 1401-02-01 | Kelkit | m-009085 | 1400-1401 kışı |
+| 1401-02-01 | Refahiye | m-009085 | 1400-1401 kışı |
+| 1415-06-01 | Kuşadası | m-009302 | 1415 |
+| 1415-06-01 | Söke | m-009302 | 1415 |
+
+Kalanlar, maddeye göre:
+
+- m-009302 (1415-06-01): İzmir, Çeşme, Aydın, Birgi, Tire, Ayasuluk (Selçuk)
+- m-009419 (1425-06-01): Kuşadası, Söke, İzmir, Çeşme, Aydın, Birgi, Tire, Ayasuluk (Selçuk)
+- m-009435 (1427-06-01): Ordu (Bayramlı), Ünye, Mesudiye (Milas), Gölköy (Habsamana), Reşadiye (İskefsir)
+- m-009759 (1455-06-01): Priştine, Yenipazar (Novi Pazar), Kosova Ovası (Kosovo Polje)
+- m-009771 (1456-06-01): Yaş, Akkirman, Suçava (Suceava), Çernovitz (Çernivtsi), Roman, Birlad (Bârlad), Kalas (Galatz), Hotin, Bender, İsmail, Soroka (Soroca), Orhei, Kişinev (Chișinău), Bălți, Botoşani, Dorohoi, Kahul (Cahul)
+- m-009854 (1463-06-01): Travnik
+- m-009855 (1463-06-01): Koniçe (Konjic), Vişegrad
+- m-010381 (1502-03-01): Kuban (Yekaterinodar), Balta, Yediçkul bozkırı, Camboyluk bozkırı, Zaporojye Seçi, Don bozkırı (Sal), Yedisan bozkırı, Kuban Nogay bozkırı, Stavropol–Kuma bozkırı, Kuban deltası bozkırı
+- m-010623 (1516-10-01): Deyrülkamer (Dayr al-Kamer)
+- m-010693 (1519-09-01): Cezayir, Konstantin, Şerşel (Cherchell), Medea (Titteri), Setif, Blida, Miliana, Dellîs, Tenes, Şelif, Cicel, Kolo, Mîle, Kalme (Guelma), Tebesse, Batna, Berc Bû Areric, Mesîle, Tîzî Vezzû (Kabiliye), Akbû (Benî Abbâs), Cilfe (Djelfa), Aynı Beydâ
+- m-011018 (1538-08-01): İskiros (Skyros), İskopelos, İskiathos, Alonisos
+- m-011023 (1538-09-01): İbrail, Özi, Hacıbey (Odessa), Bender, İsmail
+- m-011537 (1571-08-01): Magosa
+- m-013967 (1779-04-01): Basra
+- m-014258 (1795-04-01): Kuveyt
+- m-016011 (1872-04-01): Sana, Taiz, Sa'de, Şehâre, Kevkebân
+
+Çevirisi yenilenecek ekler: m-008905, m-008966, m-008967, m-011731, m-012919, m-012964, m-013021, m-014625, m-957009, m-957010.
