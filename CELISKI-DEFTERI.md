@@ -2767,3 +2767,4 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 - Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
 - Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.
 - Ç-BIRLESIK10-3112-2, Lofça 1877: TDV 5 Haziran, 15 Haziran, 23 Ağustos (takvim belirtmez) · Greene 1879 ve Maurice 1905: 17 Temmuz giriş, 26 Temmuz geri alış, 3 Eylül kesin alış (Gregoryen). Seçilen: Greene ve Maurice. KAPANDI.
+- Ç-BIRLESIK10-3112-3, Van’ın Safevîlere geçişi: Karataş 2025 22 Eylül 1535 (künyesiz, açılamadı) · TDV irakeyn-seferi: Kanûnî’nin 23 Eylül 1535’te Ahlat’a varışından sonra, gün yok · TDV van: 1536 başı. Seçilen: 1535 sonbaharı, yıl düzeyi (madde ve dilim 1535-10-01, sıra işareti). AÇIK (gün veren ikinci kaynak yok).
