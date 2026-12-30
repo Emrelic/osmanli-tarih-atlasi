@@ -1480,9 +1480,9 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["aydin", "bizans"], kimlik:"m-008171","toprak":true,  t:"1329-01-01", b:"İzmir Liman Kalesi'nin (Aşağı Kale) fethi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["İzmir", "liman", "Martino Zaccaria", "Ceneviz", "konu-askeri", "konu-ulastirma"],
-  yer_id:"İzmir",
-  d:"Mehmed Bey, İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) hâlâ Bizans elinde kaldı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
-  kaynak:"aydinogullari" },
+  yer:"İzmir, Urla", yer_id:"İzmir",
+  d:"Aydınoğulları, Umur Bey'in kuşatmasıyla İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) 1317'den beri Aydınoğulları'ndaydı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
+  kaynak:"aydinogullari · H. Arslan, İnsan ve Toplum Bilimleri Araştırmaları Dergisi 5/2 (2016) · F. Adıtatar, Tarih Araştırmaları Dergisi 39/68 (2020), s. 183 ve 199" },
 
 { kimlik:"m-008228","toprak":false,  taraflar:["aydin"], t:"1334-01-01", b:"Mehmed Bey'in ölümü, Umur Bey'in cülûsu", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["Umur Bey", "cülus", "hükümdar", "konu-kisiler", "konu-hanedan"],
