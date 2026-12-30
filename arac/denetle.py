@@ -4612,8 +4612,6 @@ BILINEN_AYRI = {
      'Habeş yaylası (Aksum – Gondar)'),  # no 120 AYRI: Habeş yaylası iki güzergâh parçası
     ("İngilizler Wilmington'ı (Kuzey Karolina) işgal etti",
      "İngilizler Wilmington'ı tahliye etti"),  # no 121 AYRI: Wilmington işgal / tahliye
-    ('Verdun: Fransa Krallığı → Prusya Krallığı',
-     'Verdun: Prusya Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)'),  # no 123 AYRI: Verdun iki ayrı el değiştirme
     ("Osmanlı-Rus Savunma İttifakı — Fransa'ya karşı ortak savunma",
      "Osmanlı-İki Sicilya (Napoli) Savunma İttifakı — Fransa'ya karşı ortak dava"),  # no 124 AYRI: Rus ittifakı / Napoli ittifakı
     ('Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu',
