@@ -3463,3 +3463,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] AMDZ-3012-3: Mexico City'nin imparatorluktan çıkışı 20-21 Haziran 1867, dilim künye sonu 1867-06-19'da bitiyor (beyanlı); künye ucu gözden geçirilmeli.
 - [ ] AMDZ-3012-4: m-029477 (Puyi imparator, 1934-01-01) hâlâ "BRIT Puyi — YIL verir" dayanaklı.
 - [ ] AMDZ-3012-5: denetle koşturulmadı (yasak). Koşu 1228'e yetişmedi; haritada 1228'den sonraki ilk tam koşuda görünür. Çevirisi yenilenecek: m-991016; yeni: m-991201..m-991213.
+
+## AY-TAKVIMI-3012 (30.12.2026, ay-gunes takvimi taramasi) — liste denetim/AY-TAKVIMI-3012.tsv
+
+- SUPHELI (duzeltilmedi): 1676-03-01 Kanton/Chaozhou; 1676-10-01 Quanzhou/Fuzhou/Zhangzhou (ay 10. ayi = Kasim olmali, gun yok); 1683-08-01 m-012826; 1644-10-01 Taiyuan; 1356-09-17, 1358-06-19, 1358-11-01 kaynaksiz Yuan dilimleri.
+- Thanh Hoa kaydi (yerlesimler_gdasya.js) gezi-dogu-asya2-3012 degistirdigi icin DOKUNULMADI: 1400-04-01/1400-03-01 -> 1400-03-23, 1527-07-22 -> 1527-07-12, 1802-06-20 -> 1802-07-20 dallar birlesince uygulanacak.
+- 1802-07-20 ve 1674-04-21 maddeleri yazildi (m-945301, m-945302). Hala acik: 1471-03-22 kirilmasinin (campa -> le) Degismez 2 evreninde gunlu maddesi yok (yalniz yil maddesi m-009960; onceden de yoktu).
+- m-024702 ve m-024703 (campa) artik ayni gun (1471-03-22): mukerrer olabilir.
+- Tarama ay-gun metni/gan-zhi isaretine ve baslik okumasina dayanir; ISARET-YOK satirlari kaynakla tek tek sinanmadi. Ay hassasiyetli (gun=01) maddelerde ayni kusur icin ayri tur gerekir.
+- ICU Cin takvimi 1645 oncesinde 1 gun sapabiliyor (1527 ornegi): yeni cevirilerde Sillok gan-zhi ile sagla.

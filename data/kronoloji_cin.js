@@ -405,7 +405,7 @@ window.KRONOLOJI_CIN = [
   d:"Nurhaci'nin oğlu Hong Taiji, Moğol ve Han Çinli tebaayı da kapsayan genişlemiş devletine \"Qing\" (\"Berrak\") adını verdi. İlan, Mançu devletinin bölgesel bir hanlıktan Çin'i hedefleyen bir imparatorluğa dönüştüğünü gösteriyordu.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-012427","toprak":false,  taraflar:["ming-hanedani"], t:"1642-09-01", b:"Kaifeng sedleri bilerek yıkıldı — Sarı Nehir felaketi", tur:"savas",
+{ kimlik:"m-012427","toprak":false,  taraflar:["ming-hanedani"], ic_not:"GEZI AY-TAKVIMI 30.12.2026: atlas 1642-09-01 (ay takvimi 9. ayı Eylül sanılmıştı) idi. Mingshi q. 24: «九月壬午，賊決河灌開封» = 8 Ekim 1642 Gregoryen.", t:"1642-10-08", b:"Kaifeng sedleri bilerek yıkıldı — Sarı Nehir felaketi", tur:"savas",
   onem:3, dunya:1, kapsam:"ic", etiket:["askeri","salgin","konu-askeri","afet","afet-salgin","afet-sel"],
   yer_id:"Kaifeng",
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
