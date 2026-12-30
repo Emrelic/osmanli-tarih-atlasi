@@ -3726,3 +3726,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-MADDESIZ-3012-10: İncelenmeyenler: yılı 1 Ocak olarak yazılmış Avrupa ve Amerika kırılmalarının çoğu (13:45 ölçümünde 101 gün, 242 yer) ve ilk kez beliren kuruluş kırılmaları.
 - [x] B-MADDESIZ-3012-11: KAPANDI 30.12.2026: Mérida ve Barinas 1 Ekim 1820, San Cristóbal 1820 (yıl), Caracas 29 Haziran 1821; Carora, Guanare, Calabozo, Caraballeda ve San Carlos de Río Negro için ayrı gün bulunamadı, abi merkez Caracas (beyanlı).
 - [ ] B-MADDESIZ-3012-12: Ancona ve Marche'nin öteki yerleri 1814-04-16'dan beri Papalık görünüyor. Treccani «Ancona»: Murat 1813-1815 arası tuttu, sonra papaya döndü. Urbino düzeltildi (boşluk + isg: Napoli); ötekiler aynı güne göre sınanmalı.
+
+- [ ] B-BIRLESIK-3012-T7-DASHUN: `dashun` künyesinin bitişi (1647-01-01) ve m-025701 «Li Zicheng öldü» (1647) kaynaksız; Li Zicheng'in ölüm yılı Ming shi ve Qing shi gao'dan okunup düzeltilmeli. Çongqing, Yibin ve Luzhou'daki 1644-1647 `dashun` dilimleri Zhang Xianzhong'undur (`daxi-zhang`). Künye ile dilimler birlikte değişmeli. (30.12.2026, birlesik tur 7)
