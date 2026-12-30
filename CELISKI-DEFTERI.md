@@ -1972,3 +1972,10 @@ TDV «huseyniler»: "1816 ve 1819'da Tunus şehirlerini bombaladı" (m-014794 bu
 ## Ç-PENON-CEZAYIR — Peñón (Adakale) 1529 mu 1530 mu (30 Aralık 2026, gezi-arap4)
 
 m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronoloji_cok_cezayir) 1530, TDV «cezayir» ve «barbaros-hayreddin-pasa» (madde "1529 değil" notlu). Aynı olay iki madde. Bağımsız akademik kaynak OKUNMADI; veri değişmedi, AÇIK.
+
+## Ç-TUNUS-1569 / 1573 / 1574 ve Ç-FIZAN-1577 (30 Aralık 2026, gezi-arap4)
+
+- 1569: «Tunus Savaşı (1574)», Siyasal Bilgiler Fak. Dergisi I/1 (2016) s. 8, 19: 1569 (aynı makale s. 39: Kâtip Çelebi Mart 1570 der) · Naki, OTAM 40 (2016) s. 133: Ocak 1570. Atlas 1569 (yıl) kaldı. AÇIK.
+- 1573: aynı SBF makalesi s. 22: 10 Ekim · Naki s. 129: 11 Ekim. Atlas 10 Ekim (TDV) kaldı; eşitlikte TDV.
+- 1574: SBF s. 35: 12 Eylül (25 Cemaziyelevvel 982) · Naki s. 129: 13 Eylül. Atlas 12 Eylül kaldı; eşitlikte TDV.
+- Fizan'ın Osmanlı'ya geçişi: atlas 1577 (TDV fizan/libya alıntıları) · S. Flynn, Bilkent yüksek lisans tezi (2015) s. 87: '1551 ile 1574 arasında bir zaman' (tahrir/vergi ve sancak beyi 1574'te var); Barkindo, UNESCO GHA V bl. 17: Bornu elçiliği yaklaşık 1574, cevap 5 Mayıs 1577. 1577 büyük olasılıkla geç uçtur; kesin yıl yok, veri değişmedi. AÇIK.

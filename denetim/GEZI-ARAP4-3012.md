@@ -47,3 +47,11 @@ Harita-metin uyuşuyor. GPRA 1962-08-02 maddesi canlıda yok ("MADDE YOK"). 1962
 
 ## Kalanlar (bu turda bakılmadı)
 cezayir 7 (kareler yükleme ekranı, HATA ODAK_AYARLA; yeniden çekilmeli), italyan-libya, libya-* (çekim yükte takıldı), Fas, Suriye, Lübnan, Irak, Ürdün, Filistin/İsrail, Hicaz, Necid/Suudi, Yemen, Umman, Kuveyt, Körfez, Sudan.
+
+## Beşinci kol (30.12.2026, aynı dal): KASA örneklemi düzeltmeleri
+
+- Fizan (Murzuk, Sebha, Ubârî, Tırgan, Zevîle, el-Katrûn, Sokna, Vaddân, Zilla, Gât): Kanem 1281-1550/1577 yerine Kanem 1281-1350 (UNESCO GHA IV s. 251-252 OKUNDU: İbn Saîd, el-Ömerî) + 1350'den beyanlı __BOSLUK__. Câlû ve Merâde: Kanem tümüyle kalktı, 1281-1577 __BOSLUK__ (el-Ömerî Kanem'i Zella'dan başlatır). Yeni madde m-943179 (1350, yaklaşık yıl). KASA'nın "YANLIŞ" hükmü Zilla/Vaddân için 1350'ye kadar geçerli değil (metin Zella ve Vaddân'ı anıyor).
+- 1550 (Evlâd-ı Muhammed) hiçbir okunmuş akademik metinde bulunamadı; m-943177 bunu açıkça beyan ediyor. UNESCO GHA V bl. 9 yalnız "Fasîler" yerli hanedanını anıyor, yıl vermiyor.
+- Tunus `d:` dilimlerine kaynak yazıldı (Naki 2016, SBF Dergisi 2016, Uzunçarşılı 1954; üçü de okundu). 21 Temmuz 1535 ve 12 Temmuz 1705 günleri bu metinlerde yok (yıl var), beyan edildi. Gün farkları CELISKI-DEFTERI'nde.
+- m-943178 yıl düzeyinde kaldı.
+- MOTOR LİSTESİ: 1350-1550 Fizan bağımsız devletleri (Benî Nasr / Traghen vb.) için künye ve renk yok.
