@@ -3807,7 +3807,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## BIRLESIK9-3012 (30 Aralık 2026, birleştirme tur 9)
 
-- [ ] B-BIRLESIK9-3012-1: TEYİTSİZ ADAY, atlastan çıkarıldı (30.12.2026): Osmanlı birliği Krayova'yı Temmuz 1773 başında geri aldı; İbrail Kasım 1770'te düştü. İkisi de yalnız ESBE'de (kaynak sayılmaz). m-949816 silindi, Krayova işgal ucu komşularıyla aynı güne (1774-07-21) döndü; m-949815 ve İbrail ucu yıl düzeyine indi. Akademik kaynak web aramasında bulunamadı. Memleketeyn'in 1769-1774 işgalinin 29 dilimi hâlâ ESBE'ye dayanıyor: B-GEZI-OSMANLI3-3012-13.
+- [ ] B-BIRLESIK9-3012-1: TEYİTSİZ ADAY, atlastan çıkarıldı (30.12.2026): Osmanlı birliği Krayova'yı Temmuz 1773 başında geri aldı; İbrail Kasım 1770'te düştü. İkisi de yalnız ESBE'de (kaynak sayılmaz). m-949816 silindi, Krayova işgal ucu komşularıyla aynı güne (1774-07-21) döndü; m-949815 ve İbrail ucu yıl düzeyine indi (31.12.2026: İbrail Iorga IV s. 497 ile Kasım 1770 ay düzeyinde teyitli, İbrail kalemi kapandı). Akademik kaynak web aramasında bulunamadı. Memleketeyn'in 1769-1774 işgalinin 29 dilimi hâlâ ESBE'ye dayanıyor: B-GEZI-OSMANLI3-3012-13.
 - [ ] B-BIRLESIK9-3012-3 (#656): Bilecik'in 8-11 Ocak 1921 işgali yazıldı (m-949822); şehrin boşaltıldığı gün okunmadı. Söğüt, Bozüyük ve Pazarcık'ın Ocak ve Mart 1921 işgalleri haritada yok. Temmuz 1921 günü çelişkili: Ç-BILECIK-1921.
 - [ ] B-BIRLESIK9-3012-4 (#659): Artvin'in 17.12.1918 ve Nisan 1920 günleri yalnız TDV'de; ikinci kaynak bulunamadı (Sarı 2022'de arandı). Hukukî sahip kararı: Ç-ELVIYE-1918 (koordinatör, 30.12.2026).
 - [ ] B-BIRLESIK9-3012-5: Afyon'un Mart 1921 işgal günü (harita: 23 Mart, taarruzun ilk günü, beyanlı) için akademik kaynak aranmadı.
