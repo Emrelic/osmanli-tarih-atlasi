@@ -69,3 +69,75 @@ sayfasına düştü (içerik araması yapılmadıysa öteki maddeler OKUNMADI). 
 | 11 Me'rib | marib | 1200 sonrasına ait tarih süzgeçte çıkmadı | TDV'DE YOK |
 | 12 Riyad, Harc | riyad, yemame, harc | Riyad: 1688'den Ebû Zer'a ailesi; Yemâme merkezi Hacr (1332, İbn Battûta); Harc maddesi yok | Riyad 1281-1688 sahibi TDV'DE YOK; Harc madde YOK |
 | 13 Xi'an | - | TDV işi değil (takvim tablosu) | DENENMEDİ |
+
+## TDV-GEREKEN-AVRUPA-3012
+
+| no / soru | madde | TDV'de yazılan | sonuç |
+|---|---|---|---|
+| 1 Musa'nın Rumeli'de iktidarı | musa-celebi | 8 Şevval 812 (13 Şubat 1410) Yanbolu'da Süleyman'a tâbi beylerbeyine karşı büyük başarı; Süleyman 17 Şubat 1411'de öldürüldü | DOĞRULANDI (13 Şubat 1410 Yanbolu başarısı) |
+| 2 Ankara Savaşı | ankara-savasi | Büyük ihtimalle 28 Temmuz 1402 | DOĞRULANDI (TDV ihtimal kaydıyla) |
+| 3 Bosna Hersek 1878-1913 | bosna-hersek | İşgal 29 Temmuz - 20 Ekim 1878; ilhak ilânı 7 Ekim 1908 | DOĞRULANDI (günler TDV'de var) |
+| 3 Sırbistan, Arnavutluk | sirbistan, arnavutluk | Sırbistan 1878 bağımsız, 1882 krallık; Arnavutluk: 13 Haziran 1878 Prizren cemiyeti, 4 Eylül 1912, 28 Kasım 1912 istiklâl, 29 Temmuz 1913 Londra | DOĞRULANDI |
+| 4 Eflak 1462-06-01 | eflak | Vlad 1456-1462, Radu 1462'den; gün yok | yıl DOĞRULANDI; gün TDV'DE YOK |
+| 4 Boğdan 1456-06-01 | bogdan | Petru Aron 1455 Eylülünden itibaren haraç veriyor | ÇELİŞKİ olabilir (atlas ucu neyi tarihliyor ölçülmedi); CELISKI-DEFTERI'ne yazıldı |
+| 5 Nakşa | naksa | 1205 Sanudo, 1383 Crispi, 974 (1566) dukalık Yasef Nasi'ye; Giacomo Kasım 1566'da kaçtı; 1579 Nasi öldü | yıl DOĞRULANDI (1566) |
+| 5 Mora | mora | Osmanlı devri 1460-1829; 1715 yazı yeniden Osmanlı | DOĞRULANDI (yıl) |
+| 5 Sakız | sakiz-adasi | 1304 Zaccaria, 1329 Bizans, 15-21 Haziran 1346 Ceneviz işgali | DOĞRULANDI |
+
+## TDV-GEREKEN-IRAN-3012
+
+| soru | madde | TDV'de yazılan | sonuç |
+|---|---|---|---|
+| m-009481 Hille Kalesi | celayirliler, hille | Karakoyunlular uzun kuşatmadan sonra kaleyi alıp Hüseyin'i öldürdü (1431); hille maddesinde süzgeçte ilgili cümle yok | DOĞRULANDI (yıl 1431; kayıt günü 9 Kasım 1431 TDV dışı kaynaktan) |
+| Vâsıt | vasit | 1393 Timur; 826'da (1423) Celâyirli hâkimiyeti; 1440'larda Müşa'şa | ÇELİŞKİ (atlas 1411'den Karakoyunlu); veri DEĞİŞMEDİ, deftere yazıldı |
+| Basra | basra | 1383 Timurlular, 1410 Karakoyunlular, 1470 Akkoyunlular, 1508 Safevî | 1411-1431 arasında Celâyirli eli TDV'DE YOK |
+| Şüşter, Dizfûl | - | Ayrı maddeleri açılmadı | OKUNMADI |
+
+## TDV-GEREKEN-KURULUS-3012
+
+| no | madde | TDV'de yazılan | sonuç |
+|---|---|---|---|
+| 1 Ulubat / Kite (m-007906) | orhan, bursa (ulubat maddesi yok) | 1303'te sınır Ulubat köprüsü; Ulubat'ı Orhan Karesi seferinde emanla aldı (cümlede yıl yok) | DOĞRULANDI (1303 değil; kayıtta HAKEM notu zaten var) |
+| 2 İzmir | izmir, aydinogullari | Yukarı Kale 1310 veya 1317; liman kalesi 1328 veya 1329 | DOĞRULANDI (atlas 1329 uyumlu; 1308 görülmedi) |
+| 3 Bolu 1402-1461 | bolu, candarogullari | Fetret'te Candaroğulları'na geçti, Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok) | ÇELİŞKİ (atlas 1461'e dek candar); yıl olmadığı için veri DEĞİŞMEDİ, deftere yazıldı |
+| 3 Mudurnu | mudurnu | Madde yok | TDV'DE madde YOK |
+| 4 Berat / Avlonya | berat, avlonya | Berat maddesi slug'ı yok; Avlonya: Bizans ve Sırplar, 1378'den sonra Balşa (Sırp alışının yılı yok) | yıl TDV'DE YOK |
+| 5 Celâyirliler 1340 | celayirliler | 1340'ta bağımsız devlet; Azerbaycan ve Tebriz'i Üveys 1358'de aldı | DÜZELTME ADAYI: m. 1340-01-01#1 başlığı TDV ile uyuşmuyor; madde metni bu oturumda açılmadı, veri DEĞİŞMEDİ |
+
+## TDV-GEREKEN-KUZEY-3012
+
+| soru | madde | TDV'de yazılan | sonuç |
+|---|---|---|---|
+| Edirne 1829 | edirne | 22 Ağustos 1829 Rus ordusu girdi; çıkış günü süzgeçte yok | giriş DOĞRULANDI; çıkış TDV'DE YOK |
+| Sohum | sohum | Mayıs 1854 Osmanlı birlikleri girdi; 10 Temmuz 1856 Rus yeniden işgal; 1864 doğrudan Rusya | 1854 ay, 1856 gün DOĞRULANDI |
+
+## TDV-GEREKEN-TAKILI-3012
+
+| not / yer | madde | TDV'de yazılan | sonuç |
+|---|---|---|---|
+| #644 Süveyş, Feremâ (1243) | suveys, ferema | Süveyş: 1243 sahibine dair cümle yok; Feremâ maddesi yok | TDV'DE YOK |
+| #645 Berka (1243) | berka | Süzgeçte 12xx-13xx tarihi ve Eyyûbî/Hafsî anması yok | TDV'DE YOK (süzgeçle) |
+| #646 Kruya/Akçahisar | akcahisar | Madde metni boş döndü (yönlendirme olabilir); iskender-bey yalnız 15. yy | OKUNAMADI |
+| #646 Silistre, Lofça | silistre, lofca | 1243 sahibini veren cümle yok; Lofça 1187 sonrası İkinci Bulgar Çarlığı bağlamı | 1243 için doğrudan tarih TDV'DE YOK |
+| #646 Tutrakan, Hırsova, Maçin, Çuprija | aynı adlar | Madde yok | TDV'DE madde YOK |
+| #646 Semendire (1243) | semendire | 1430-1459 Sırp başşehri; 1243 yok | TDV'DE YOK |
+| #601 Amasya | amasya | Yıldırım Bayezid 1398'de Osmanlı topraklarına kattı | TDV 1398 |
+
+## TDV-GEREKEN-UMIT-3012
+
+| kimlik | madde | TDV'de yazılan | sonuç |
+|---|---|---|---|
+| m-010620 1516-09-26 | hama, trablussam | Hama 19 Eylül 1516; Trablusşam yalnız 1516 | Hama DOĞRULANDI (yerleşim zaten 19 Eylül); madde ic_not'una yazıldı |
+| m-013110 | hasan-pasa-eyyublu (slug yok) | Arama isteğinde Cloudflare doğrulaması çıktı | OKUNAMADI |
+| m-010671 | erzurum | Zaptı 1518-1519'da sanılıyor | DOĞRULANDI (kayıt zaten böyle) |
+| m-009879 | trebinye, mostar | Trebinye 1466; Mostar 1466-1468 arasında Blagaj'dan az önce | DOĞRULANDI (yıl) |
+| m-015122 1831-09-14 | davud-pasa-kolemen | Eylül 1831'de Bağdat'a girildi | ay DOĞRULANDI; gün TDV'DE YOK |
+| m-011458 1566-04-15 | naksa | 974 (1566); 15 Nisan yok | yıl DOĞRULANDI; gün TDV'DE YOK |
+| m-010013 Mankup | gedik-ahmed-pasa (mankub slug'ı yok) | Haziran 1475 Kefe, ardından Mangub kuşatması; düşüş ayı yok | yıl DOĞRULANDI; Aralık TDV'DE YOK (gedik) |
+| m-007961 1308 | mesud-ii | II. Mesud 708'de (1308) Kayseri'de öldü | yıl DOĞRULANDI (selcuklular maddesi okunmadı) |
+| m-016424 Müleydâ | residiler, suudiler | Süzgeçte "Müleydâ" geçmedi; Riyad 1891-1902 Reşîdî | savaş TDV'DE YOK; yıl 1891 bağlamı uyumlu |
+
+## Durma noktası
+
+"Eyüplü Hasan Paşa" aramasında Cloudflare güvenlik doğrulaması çıktı; aşılmadı, sekme kapatıldı, başka istek
+gönderilmedi. Kalan: m-013110 (Hasan Paşa), m-024431 (II. İbrâhim tahta çıkışı).

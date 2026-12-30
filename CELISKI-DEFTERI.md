@@ -1964,3 +1964,15 @@ HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1
 ## Ç-FRANSKONTE-1556 — Franş-Konte'nin İspanyol koluna geçiş yılı (30 Aralık 2026, HAVVA, #665)
 
 1555/1556/1558 adayları; atlas 1556 (m-980668: Universalis «Franche-Comté», M. Weis). Kaynakların hangisinin hangi yılı verdiği m-980668 kaynağı dışında kayda geçmedi; hakem sonucu yok, AÇIK.
+
+## Ç-VASIT-1411-1423 (KASA 30.12.2026, TDV okuması) — AÇIK
+
+TDV «Vâsıt»: 1393 Timur; 826 (1423) Celâyirli hâkimiyeti. Atlas: Vâsıt 1411-01-01'den Karakoyunlu. İkinci bağımsız akademik kaynak aranmadı; veri DEĞİŞTİRİLMEDİ.
+
+## Ç-BOLU-1402-1461 (KASA 30.12.2026, TDV okuması) — AÇIK
+
+TDV «Bolu»: Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok). Atlas: Bolu ve çevresi 1402-07-28..1461-06-01 `candar` (yalnız DEVRALMA beyanı). TDV «Candaroğulları» Bolu sancağının Osmanlılarca tevcih edildiğini de yazar. Yıl veren kaynak bulunmadan veri DEĞİŞTİRİLMEDİ.
+
+## Ç-BOGDAN-1455-1456 (KASA 30.12.2026, TDV okuması) — AÇIK
+
+TDV «Boğdan»: Petru Aron 1455 Eylülünden itibaren yıllık haraç veriyor. Atlas ucu 1456-06-01; neyi tarihlediği ve kaynağı bu turda ölçülmedi. Veri DEĞİŞTİRİLMEDİ.
