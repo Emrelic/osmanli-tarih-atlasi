@@ -1827,3 +1827,7 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 ## Ç-IKI-SICILYA-1816 — unvan günü: 8 ↔ 22 Aralık 1816 (ülke adı 2912) — 8 Aralık
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
+
+## Ç-AGRA-BASKENT — Delhi Sultanlığı başkentinin Agra'ya taşınma yılı (30 Aralık 2026, HAVVA, #653)
+
+HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1502 seferi dönüşü · TDV delhi-sultanligi: 1506 · Encyclopaedia Iranica «Agra» (Antigravity açtı): yeni kalenin temeli 911/1505. Atlas 1506 (m-038665) korundu; hakem sonucu yok, AÇIK.
