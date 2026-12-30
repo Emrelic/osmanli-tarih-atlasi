@@ -1,15 +1,17 @@
-# LAB raporu — 30.12.2026 — LAB oturumu (/devir makine LAB, genel: MACAIR 27 ARALIK-B)
+# LAB raporu — 30.12.2026 — LAB oturumu (/devir makine LAB, genel: MACAIR 27 ARALIK-B) — EMEKLİ
 ## Yapılan (dal + commit)
-- origin/gezi-lab-3012 (taban origin/gezi-kuzey2-3012 c5c95d8ce): 0e4ab1e51 · b87fce23f · 94850d66b. main'e itilmedi, kapı/koşu yok.
-- Gezi, her resim tam boy: isvec-birlik-oncesi 24/24, isvec 50/50, danimarka 61/61, litvanya-buyuk-dukalik 51/51 (186 madde).
-- Düzeltme (kaynaklı): Frösön (Jämtland) + Sveg (Härjedalen) 1281-1645 Norveç/Dan-Norveç (SNL); Åland bölge tanığı 1281-2000 (lex.dk);
-  Saaremaa (Ösel) 1559-1917 + m-940601, m-940602 (DBL, NDB, Seresse, HSE); Riga/Pärnu/Cēsis 1621-09-15 Jülyen → 09-25; 2 kamera yer_id.
-- arac/gezi_goruntu.mjs: başka devlette ODAK_AYARLA beklenir (LAB'da yavaş yükte bütün maddeler HATA veriyordu).
+- origin/gezi-lab-3012 44e71687d (birlesik-3012'ye alındı): gezi İsveç, Danimarka, Litvanya, Norveç, Finlandiya, Baltık, Ukrayna/Belarus (~380 madde tam boy);
+  Jämtland/Härjedalen, Åland, Saaremaa, Samogitya, Gomel, Baltık 1918-20 işgalleri, Volhynia, Minsk.
+- origin/gezi-arap3-3012 af5d3e144: Arap gezisi LAB'da açılamadı (boş RAM 0,4 GB) — kayıt.
+- origin/gezi-lab2-3012 c7b96e509 (taban birlesik aab770b75): Pinsk, Grodno, Poltava, Çernigov, Katerinoslav; TUR2 28 gün (16 kapandı, 4 gerekmez),
+  TUR3 6 gün (hepsi sonuçlandı); main maddesiz kırılmalar Osmanlı+komşu çekirdek 73 → 17; m-940616..671; ay takvimi/Jülyen gün düzeltmeleri
+  (1400, 1527, 1643, 1680, 1380, 1426, 1429 Namur, 1519 Stuttgart, 1703 Koporye, 1707 Mantova, 1396 İşkodra); Ç-LAB-3012-1 KAPANDI (1381-02-09).
 ## Yapılmakta / yarım
-- Yok. Bulgular ve açıklar: denetim/GEZI-LAB-3012.md.
-## Yapılacak (kaynak okunabilen makinede)
-- Samogitya 1398-10-12 → 1411-02-01 Töton (VLE 403, PWN kapalı); Gomel 1503-1537 Moskova; Orşa 1514 günü; Ösel 1710 teslim günü (Estonca kaynak).
+- Yok.
+## Yapılacak (başka makine)
+- denetim/TDV-GEREKEN-LAB2-3012.md (KASA, TDV okuması). Kalan 17 gün ve bulgular: denetim/GEZI-LAB2-3012.md.
+- Kızıl Finlandiya künyesi + BOYALAR (motor penceresi).
 ## Emre'den beklenen
-- LAB GitHub token (not_ac.py 401): NOT AÇILACAK listesi denetim dosyasında (Mecklenburg/Yeni Pomeranya "almanya" 1806-1871).
+- LAB GitHub token (not.py 401).
 ## Ölçülemeyen
-- denetle LAB'da koşmadı (genel koordinatör: bellek yetmez, Mac koşturacak). Oturum adı/Remote Control araçları bu oturumda yok, teyit edilemedi.
+- denetle LAB'da koşmadı (bellek); kapanış sayıları sade 2s kopyasıyla.
