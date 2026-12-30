@@ -3592,7 +3592,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## gezi-iberya2 (30 Aralık 2026, dal gezi-iberya2-3012)
 
-- [ ] B-IBERYA2-1: 339 maddenin haritasına bakılmadı: ispanya 1567-04'ten sonrası (121), portekiz 152, granada 42, navarra 24. Sebep: yayın denemesi için Chrome durduruldu. Veri taraması yapıldı.
+- [ ] B-IBERYA2-1: 238 maddenin haritasına bakılmadı (portekiz, ispanya'da yayında olmayan 85, granada 8, navarra 24 ve küçük artıklar; döküm denetim/GEZI-IBERYA2-3012.md). Sebep: bakış Sonnet koluna geçti; yayında olmayan maddelerin karesi yeni yayından sonra çekilir. Veri taraması yapıldı.
 - [ ] B-IBERYA2-2: Yarımada Savaşı'nda iki yerin (Almería, Faro) işgal uçları okunmadı; harita İspanyol/Portekiz gösterir.
 - [ ] B-IBERYA2-3: Nokta eksik: Saint-Jean-Pied-de-Port (Aşağı Navarra). Venezuela 1810-1821 Peru Genel Valiliği rengiyle görünüyor, birinci ve ikinci cumhuriyet yok.
 - [ ] B-IBERYA2-4: m-952001..m-952124 ile metni değişen ya da taşınan yirmi altı eski madde çeviri bekliyor.

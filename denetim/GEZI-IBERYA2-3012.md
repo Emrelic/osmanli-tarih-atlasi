@@ -5,17 +5,17 @@ Dal gezi-iberya2-3012, taban origin/birlesik-3012. Kareler canlı siteden (Koşu
 
 ## Bakılan (tam boy açılan kare / künyenin 2000'e kadarki maddesi)
 
-| Künye | Tam boy bakılan | Haritası yok, verisi okundu | Bakılmadı (veri taraması yapıldı) |
-|---|---|---|---|
-| memluk | 194/195 | 1 | 0 |
-| kastilya | 60/63 | 3 | 0 |
-| aragon | 43/45 | 2 | 0 |
-| ispanya | 185/270 | 85 | 0 |
-| portekiz | 0/152 | 0 | 152 |
-| granada | 38/46 | 8 | 0 |
-| navarra | 0/24 | 0 | 24 |
+| Künye | Tam boy bakılan | Bu kol | Sonnet kolu | Bakılmadı | Bakılmayanın yayında olmayanı |
+|---|---|---|---|---|---|
+| memluk | 194/195 | 194 | 0 | 1 | 1 |
+| kastilya | 60/63 | 60 | 0 | 3 | 3 |
+| aragon | 43/45 | 43 | 0 | 2 | 2 |
+| ispanya | 185/270 | 185 | 0 | 85 | 85 |
+| portekiz | 38/153 | 24 | 14 | 115 | 13 |
+| granada | 38/46 | 38 | 0 | 8 | 8 |
+| navarra | 0/24 | 0 | 0 | 24 | 0 |
 
-Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 1567-04'ten sonrası, portekiz, granada, navarra'nın tamamı.
+Toplam 558/796 kare; bakılmayan 238. Yayında olmayan maddeler bu dalda yeni ya da tarihi taşınmış olanlardır; haritaları yeni yayından sonra çekilecek. Navarra çekilmedi. İspanya'nın ikinci yarısı, Granada ve Portekiz karelerinin bakıldığı «gezi_madde bakti» defterine yazılmadı (yazma izni verilmedi).
 
 ## Düzeltilenler
 
@@ -31,11 +31,11 @@ Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 
 - Tarihi düzelen eski maddeler: m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-010002, m-029767, m-038967.
 - Kamera: yirmi dört madde kendi yerine bakıyor (Loja maddesi Ekvador'daki Loja'yı, Maldiv maddeleri Lizbon'u, La Lys Londra'yı, 1961 Goa Lizbon'u gösteriyordu).
 - Silinen: m-009297 (Sebte 1415, m-009303'ün mükerreri).
-- Yeni maddeler: m-952001..m-952092 (`data/kronoloji_sinir_iberya3012.js`).
+- Yeni maddeler: m-952001..m-952124 (`data/kronoloji_sinir_iberya3012.js`).
 
 ## Açık kalanlar
 
-- Bakılmayan 339 madde (yukarıda).
+- Bakılmayan 238 madde (yukarıda).
 - Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12 ve 1328; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641 ve 1648.
 - Yazılmadı: Yarımada Savaşı'nda Almería ve Faro (işgalin iki ucu birden okunmadı: Faro ayaklanması 18 Haziran 1808 okundu, girişi okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
 - Nokta eksik: Aşağı Navarra (Saint-Jean-Pied-de-Port). Güney Peru kıyısı 1532'den sonra boyasız.
@@ -55,7 +55,7 @@ Vattâsîler (Fas, 1471-1549) için ayrı künye ve renk yok; Merînî rengiyle,
 
 ## Çeviri isteyen maddeler
 
-m-952001..m-952092 (m-952027 dahil hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
+m-952001..m-952124 (hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
 
 ## Silinen ikiz maddeler
 
@@ -108,6 +108,7 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 - Cezîretülhadrâ'da Kastilya dönemi 26 Mart 1344 - Temmuz 1369 sonu; m-008349 ve m-008653 bu günlere taşındı (harita 1 Ocak 1344'te şehri hâlâ Merînî gösteriyordu).
 - Yeni maddeler m-952093..m-952124. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
 - Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+- Bulgu turunda metni değişen, çeviri isteyen: m-009874 ve m-038576; yeni ad «Vattâsîler».
 
 ## Bulgu kararları (r/BULGU-IBERYA.tsv, Sonnet'in baktığı Portekiz kareleri)
 
@@ -124,6 +125,7 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 
 ## Kendi örneklemim
 
+Üçüncü tur (tohum 4321): m-952009, 010, 026, 027, 032, 041, 076, 082, 088, 090, 110 ve m-012704 kaynaktan yeniden açıldı; 12/12 tuttu.
 İki tur 12'lik rastgele örneklem (tohum 3012 ve 777); Oman I-IV ve VI, Napier VI, Parnell, GEC, Gökhan, del Estal, Mayurqa, SCRIPTA, HMS Medusa defteri ve UAB kronolojisi yeniden açıldı.
 Bir kusur çıktı ve düzeltildi: m-952042 (Barselona 1814) GEC'e «Mayıs sonu» sözünü yüklüyordu; kaynakta yoktu. Ferrer'in tanık günlüğü 28 Mayıs 1814 der; dönem ve madde ona taşındı. Napier kaynak adları açık yazıldı.
 
