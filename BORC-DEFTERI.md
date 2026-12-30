@@ -3495,5 +3495,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-ORTAASYA2-3012-8: Hucend'in 1842-43'te Buhara'dan Hokand'a dönüş günü okunmadı; Taşkent'le birlikte 1843-02-01 yazıldı (Nalivkine 1889).
 - [ ] B-GEZI-ORTAASYA2-3012-9: Dört dolgu noktası beyandır: Çatkal ve Kökşaal vadilerinde bağın kaynağı yok, Gur ile Hezâre dağlarında bağ UNESCO HCCA V'ten. Hezâre dağları 1819-1893 beyanlı boşluk: Kâbil'e bağlılık derecesi okunmadı.
 - [ ] B-GEZI-ORTAASYA2-3012-10: canlı haritada Rusya-Kazak sınırı boyunca (Ural, Orsk, Troitsk) boyasız şerit görüldü. Önceki dallarda konan noktalar kapatıyor olmalı; ölçülmedi, sonraki koşudan sonra bakılacak.
-- [ ] B-GEZI-ORTAASYA2-3012-11: arac/gezi_goruntu.mjs her Chrome oturumunun ilk karesini açılıştaki eski boyayla çekiyor. Bu gezide ısındırmalı kopya kullanıldı, araç değiştirilmedi.
+- [ ] B-GEZI-ORTAASYA2-3012-11: Kuça künyesinin m-027799 maddesi 1864-01-01, harita 1864-06-04 (m-015809). TDV yalnız yıl verir, 3-4 Haziran gecesi EBSCO özetindendir; akademik kaynakta gün okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-12: Kırgızistan 1991-10-12 karesinde Çin sınırı boyunca Sovyetler Birliği renginde ince şerit var; sebebi ölçülmedi, sonraki koşudan sonra bakılacak.
+- [ ] B-GEZI-ORTAASYA2-3012-13: Sayram ve Çimkent'in Özbeklere dönüşü için 1517 en geç yıldır. Taşkent 1512 ucu Semerkant günüdür; Özbekler Taşkent'i ondan sonra aldı, gün okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-14: arac/gezi_goruntu.mjs her Chrome oturumunun ilk karesini açılıştaki eski boyayla çekiyor. Bu gezide ısındırmalı kopya kullanıldı, araç değiştirilmedi.
 <!-- GEZI-ORTAASYA2-3012-SON -->
