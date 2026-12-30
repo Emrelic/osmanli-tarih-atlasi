@@ -3095,3 +3095,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] -13: Diyarbakır 1353/1364, Musul 1366 (Wing, The Jalayirids; OAPEN indirmesi hata verdi, okunmadı), Tiflis 1521 (araştırılmadı). Tebbes 1353-81 `kert` dilimi dayanaksız: `kaynak:` Meyyâfârikîn boşluk notunu taşıyor.
 - [ ] -14: Vâsıt/Basra 1411-1416 Döndü Hatun (Celâyirli) idaresinde (Delibalta 2026); veride 1411'den Karakoyunlu. Hille 1421-23 ara dönemi Karakoyunlu bırakıldı.
 - Girit Mısır idaresi (30.12, KASA): madde 1830-01-01 (yıl), yerleşim v: 1830-11-01; TDV «Girit» gün vermiyor, 11-01'in kaynağı gösterilmemiş. Akademik gün aranmadı. AÇIK.
+- Mısır 1914-12-18 sonrası (30.12, KASA): içeride İngiliz işgal taraması olmayan yeşil yamalar (canlı sitede 1915-02-01'de doğrulandı). Veride 65 noktanın hepsinde isg: var; tahmin: devredilen ölü/sahipsiz petekler taramayı almıyor (sınanmadı, #682 ile akraba). Not açılamadı (KASA'da 16 bekleyen, sınır 5). AÇIK.
