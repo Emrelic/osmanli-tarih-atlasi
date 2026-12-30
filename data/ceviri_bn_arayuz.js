@@ -1580,6 +1580,7 @@ Ceviri.ekle("bn","arayuz",{
 "Nisan # (gün kaynakta yok)":["এপ্রিল # (দিন সূত্রে নেই)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["এপ্রিল # (দিন অজানা)", "17cf367f"],
 "Nisan # başları":["এপ্রিল # এর শুরু", "a6750a3c"],
+"Nisan # başı":["# সালের এপ্রিলের শুরু", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["এপ্রিল # এর শেষ দিকে — TDV দিন দেয় না", "01f1dd48"],
 "Nisan-# Eylül #":["এপ্রিল-# সেপ্টেম্বর #", "7a5ce054"],
 "Nisan-Ekim #":["এপ্রিল-অক্টোবর #", "3eb11d0a"],

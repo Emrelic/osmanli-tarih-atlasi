@@ -1554,6 +1554,7 @@ Ceviri.ekle("sq","arayuz",{
 "Nisan # (gün kaynakta yok)":["prill # (dita mungon te burimi)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["Prill # (dita e panjohur)", "17cf367f"],
 "Nisan # başları":["fillimi i prillit #", "a6750a3c"],
+"Nisan # başı":["Fillim prilli #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["fundi i prillit # — TDV nuk jep ditën", "01f1dd48"],
 "Nisan-# Eylül #":["prill-# shtator #", "7a5ce054"],
 "Nisan-Ekim #":["prill-tetor #", "3eb11d0a"],

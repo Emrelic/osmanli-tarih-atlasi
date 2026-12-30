@@ -1554,6 +1554,7 @@ Ceviri.ekle("hy","arayuz",{
 "Nisan # (gün kaynakta yok)":["Ապրիլ # (օրը աղբյուրում նշված չէ)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["Ապրիլ # (օրն անհայտ է)", "17cf367f"],
 "Nisan # başları":["Ապրիլի # սկիզբ", "a6750a3c"],
+"Nisan # başı":["ապրիլի սկիզբ #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["Ապրիլի վերջ # — TDV-ն օր չի նշում", "01f1dd48"],
 "Nisan-# Eylül #":["Ապրիլ-# սեպտեմբերի #", "7a5ce054"],
 "Nisan-Ekim #":["Ապրիլ-հոկտեմբեր #", "3eb11d0a"],

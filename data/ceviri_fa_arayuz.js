@@ -1582,6 +1582,7 @@ Ceviri.ekle("fa","arayuz",{
 "Nisan # (gün kaynakta yok)":["آوریل # (روز در منبع نیست)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["آوریل # (روز نامعلوم)", "17cf367f"],
 "Nisan # başları":["اوایل آوریل #", "a6750a3c"],
+"Nisan # başı":["اوایل آوریل #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["اواخر آوریل # — TDV روز نمی‌دهد", "01f1dd48"],
 "Nisan-# Eylül #":["آوریل-# سپتامبر #", "7a5ce054"],
 "Nisan-Ekim #":["آوریل-اکتبر #", "3eb11d0a"],

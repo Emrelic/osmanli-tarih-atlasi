@@ -1654,6 +1654,7 @@ Ceviri.ekle("en","arayuz",{
 "Nisan # (gün kaynakta yok)":["April # (day not in the source)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["April # (day unknown)", "17cf367f"],
 "Nisan # başları":["early April #", "a6750a3c"],
+"Nisan # başı":["Early April #", "7475835b"],
 "Nisan MÖ #":["April # BC", "dae6a311"],
 "Nisan sonları # — TDV gün vermiyor":["late April # — TDV gives no day", "01f1dd48"],
 "Nisan-# Eylül #":["April-# September #", "7a5ce054"],

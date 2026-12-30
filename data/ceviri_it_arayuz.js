@@ -1580,6 +1580,7 @@ Ceviri.ekle("it","arayuz",{
 "Nisan # (gün kaynakta yok)":["aprile # (giorno assente nella fonte)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["aprile # (giorno sconosciuto)", "17cf367f"],
 "Nisan # başları":["inizio di aprile #", "a6750a3c"],
+"Nisan # başı":["Inizio aprile #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["fine di aprile # — il TDV non dà il giorno", "01f1dd48"],
 "Nisan-# Eylül #":["aprile-# settembre #", "7a5ce054"],
 "Nisan-Ekim #":["aprile-ottobre #", "3eb11d0a"],

@@ -1554,6 +1554,7 @@ Ceviri.ekle("ku","arayuz",{
 "Nisan # (gün kaynakta yok)":["Nîsan # (roj di çavkaniyê de tune ye)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["Nîsan # (roj nayê zanîn)", "17cf367f"],
 "Nisan # başları":["Destpêka Nîsan #", "a6750a3c"],
+"Nisan # başı":["destpêka Nîsana #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["Dawiya Nîsan # — TDV rojê nade", "01f1dd48"],
 "Nisan-# Eylül #":["Nîsan-# Îlon #", "7a5ce054"],
 "Nisan-Ekim #":["Nîsan-Cotmeh #", "3eb11d0a"],

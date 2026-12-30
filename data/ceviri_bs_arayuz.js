@@ -1554,6 +1554,7 @@ Ceviri.ekle("bs","arayuz",{
 "Nisan # (gün kaynakta yok)":["April #. (dan nije naveden u izvoru)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["April # (dan nepoznat)", "17cf367f"],
 "Nisan # başları":["Početkom aprila #.", "a6750a3c"],
+"Nisan # başı":["početak aprila #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["Krajem aprila #. — TDV ne navodi dan", "01f1dd48"],
 "Nisan-# Eylül #":["April-#. septembar #.", "7a5ce054"],
 "Nisan-Ekim #":["April-oktobar #.", "3eb11d0a"],

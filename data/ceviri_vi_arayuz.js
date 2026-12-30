@@ -1554,6 +1554,7 @@ Ceviri.ekle("vi","arayuz",{
 "Nisan # (gün kaynakta yok)":["Tháng 4 năm # (nguồn không ghi ngày)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["Tháng 4 # (không rõ ngày)", "17cf367f"],
 "Nisan # başları":["đầu tháng 4 năm #", "a6750a3c"],
+"Nisan # başı":["Đầu tháng 4 năm #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["cuối tháng 4 năm # — TDV không cho biết ngày", "01f1dd48"],
 "Nisan-# Eylül #":["Tháng 4-# tháng 9 năm #", "7a5ce054"],
 "Nisan-Ekim #":["Tháng 4-tháng 10 năm #", "3eb11d0a"],

@@ -1580,6 +1580,7 @@ Ceviri.ekle("sw","arayuz",{
 "Nisan # (gün kaynakta yok)":["Aprili # (siku haipo katika chanzo)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["Aprili # (siku haijulikani)", "17cf367f"],
 "Nisan # başları":["Mwanzoni mwa Aprili #", "a6750a3c"],
+"Nisan # başı":["Mwanzoni mwa Aprili #", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["Mwishoni mwa Aprili # — TDV haitoi siku", "01f1dd48"],
 "Nisan-# Eylül #":["Aprili-# Septemba #", "7a5ce054"],
 "Nisan-Ekim #":["Aprili-Oktoba #", "3eb11d0a"],

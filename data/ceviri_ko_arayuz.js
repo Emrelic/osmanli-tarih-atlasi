@@ -1551,6 +1551,7 @@ Ceviri.ekle("ko","arayuz",{
 "Nisan # (gün kaynakta yok)":["#년 4월 (날짜는 사료에 없음)", "372d28ab"],
 "Nisan # (günü bilinmiyor)":["#년 4월 (날짜 미상)", "17cf367f"],
 "Nisan # başları":["#년 4월 초", "a6750a3c"],
+"Nisan # başı":["#년 4월 초", "7475835b"],
 "Nisan sonları # — TDV gün vermiyor":["#년 4월 말 — TDV에 날짜 없음", "01f1dd48"],
 "Nisan-# Eylül #":["4월-9월 #일, #년", "7a5ce054"],
 "Nisan-Ekim #":["#년 4-10월", "3eb11d0a"],
