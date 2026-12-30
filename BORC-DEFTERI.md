@@ -3609,3 +3609,13 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI3-3012-16: Benefşe (Monemvasia) 1690 kaybının günü okunmadı, yıl düzeyinde. Noktanın peteği koşudan sonra görünür.
 - [ ] B-GEZI-OSMANLI3-3012-17: 1624-1638 arasında Semâve, Kürne ve Vâsıt arasındaki bataklık haritada boş. Orada o yıllarda yaşayan yerleşim yok (Nâsıriye 1869, Ammâre 1700). Sahibini gösteren kaynak aranmadı (MOTOR LİSTESİ).
 - [ ] B-GEZI-OSMANLI3-3012-10: Zile 1393-98, Necran ve Harc boşlukları beyanlıdır; kaynak bulunmadı.
+
+## B-GEZI-OSMANLI5-3012 — hakem listesi (dal gezi-osmanli5-3012, 30.12.2026)
+
+- [ ] B-GEZI-OSMANLI5-3012-1: Livadya ve İstefe 1822 ve 1823 yazlarında kısa süre Osmanlı elindeydi (Dramalı; Berkofçalı Yusuf Paşa). Bitiş günleri yok, çizilmedi. Ekim 1828 kaybının günü de bulunamadı.
+- [ ] B-GEZI-OSMANLI5-3012-2: 1821-23 İran işgalinde yerlerin kendi tahliye günleri yok; hepsi Erzurum Antlaşması gününde biter. Mendeli (Eylül 1822 - Mayıs 1823) atlasta nokta değil. Malazgirt, Hınıs, Eleşkirt ve Adilcevaz ayrıca bakılmadı.
+- [ ] B-GEZI-OSMANLI5-3012-3: Gümrü 1804: Rus garnizonunun günü yok (alt sınır 1804-07-01). Gülistan metninde Şuragel doğrudan okunmadı.
+- [ ] B-GEZI-OSMANLI5-3012-4: Gevgili ve Kılkış 1371-83: yerin adını veren kaynak yok, Selanik ve Serez zincirinden devralındı.
+- [ ] B-GEZI-OSMANLI5-3012-5: Segedin ve Estergon 1527-1530 hâlâ beyanlı boşluk; Kalocsa ve Şimontorna Budin zincirine bağlandı.
+- [ ] B-GEZI-OSMANLI5-3012-6: Hrádek 1594 başkent halkası: veride sebep yok, işaret koduna bakılmalı. Öteki motor işleri `denetim/GEZI-OSMANLI5-3012.md` MOTOR LİSTESİ bölümünde.
+- [ ] B-GEZI-OSMANLI5-3012-7: Değişen 9 ve yeni 8 maddenin çevirisi bekliyor (liste aynı belgede).
