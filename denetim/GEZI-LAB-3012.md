@@ -38,6 +38,20 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
    BEYANLI BOŞLUK: 1281-1559 (Ösel-Wiek piskoposluğu künyesi yok) ve 1917-1920; Hiiumaa yazılmadı (1563 İsveç yalnız yıl).
    1710 teslim günü Estonca kaynakta teyit edilmeli (ESBL/EE LAB'dan açılmadı).
 
+6. **Samogitya 1398-10-12 → 1411-02-01 Töton** (ikinci tur, açık metin): `data/yerlesimler_ek7.js` **Samogitya (Žemaitija)** bölge tanığı.
+   Kaynak Pósán 2012 (Ordines Militares XVII), Szweda 2014 (ZN UJ Prace Hist. 141/2), Kiaupienė 2010 (Lituanus 56/3).
+   Raciążek 1404 günü çelişkili (m-009156 23 Mayıs; Jakštas 14 Mayıs; Kubon yalnız Mayıs) — beyan, değiştirilmedi.
+7. **Gomel 1503-04-02 → 1535-07-16 Moskova** (`data/yerlesimler_ek29.js`), yeni madde **m-940603** (1535-07-16, Radziwiłł Gomel'i aldı),
+   m-010992 1537-01-01 → **1537-02-18**. Kaynak V. N. Temushev, Гомельская земля… (2009) s. 6, 7, 131, 138-139.
+   BEYAN: 1500-1503 fiilî Moskova dönemi günü okunmadı, ateşkes gününe bağlandı.
+
+## Norveç gezisi (36 madde: norvec-kralligi 7, norvec-1814 9, norvec-isvec-birligi 9, norvec 11 — bakılan 31; kalan 5 pencere dışı)
+
+- **Namdalen (Trondheim-Mosjøen arası) 1989 öncesi noktasız**: Steinkjer, Grong, Røyrvik kayıtları dönemsiz/1989'dan; 1905-06-07
+  görüntüsünde bölge birlik renginde kaldı. Kaynaklı nokta (Steinkjer/Namsos) gerekiyor — yazılmadı.
+- **Sınır şeridi deliği**: ≈64.5-65 K, 14 D (Gäddede-Røyrvik) Norveç-İsveç sınırında ince boyasız şerit 1814-1905 bütün görüntülerde.
+- 1751 öncesi kuzeyde (≈16 D, 63.5-66 K) soluk şerit: Laponya ortak bölgesi kasıtlı boşluk olabilir — kontrol edilmeli.
+
 ## Litvanya gezisi (51 madde)
 
 - **Samogitya 1398-10-12 → 1411-02-01 Töton'e geçmiyor** (m-009035 Salynas, m-009156 Raciąż, m-009250 Toruń maddeleri var,
