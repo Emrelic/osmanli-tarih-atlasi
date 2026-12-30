@@ -1,4 +1,6 @@
 # kimlik	ne	gun	dosya	baslik (b7fcce32e ile karsilastirma)
+m-015655	b+d	1859-01-01	kronoloji_dogu_afrika.js	Fransa'nın Obok'u yerel idarecisinden kiralaması
+m-964004	YENI	1862-03-11	kronoloji_sinir_afrika.js	Fransa Danakil reislerinden Obok’u satın aldı
 m-964001	YENI	1854-03-13	olaylar_ek10.js	Ruslar Kırım Savaşı’nda Soçi’deki Navaginsk kalesini boşalttı
 m-964002	YENI	1864-04-06	olaylar_ek10.js	Rus birlikleri Soçi’ye döndü ve Dahovski karakolunu kurdu
 m-964003	YENI	1888-12-09	olaylar_ek10.js	Avsa sultanı Danakil kıyısını İtalyan toprağı olarak tanıdı

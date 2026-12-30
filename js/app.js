@@ -5373,10 +5373,13 @@ function tekVeri(geo) { return { type: "FeatureCollection",
 var EPOK_DAMGASI = "1281-01-01";   // gerçek bir el değiştirme değil, atlasın başlangıcı
 // Post-it #516: "Beyan G51.5 B69.5" / "Kapsama 388 · …" yalnız boya kapsaması için konmuş teknik
 // noktalardır, yer adı değildir ⇒ işaret ve etiket almaz. Boya ve kamera (AD_KONUM) etkilenmez.
-function teknikNoktaMi(ad) { return /^(?:Beyan [KG]\d|Kapsama \d)/.test(ad || ""); }
+// Bölge noktalarının sayılı kopyaları ("Gibson Çölü 2" … " 9") da yer adı değildir; `tur` verilmezse yalnız eski kural.
+function teknikNoktaMi(ad, tur) {
+  return /^(?:Beyan [KG]\d|Kapsama \d)/.test(ad || "") || (tur === "bolge" && / [2-9]$/.test(ad || ""));
+}
 var ISARET_KAYNAK = (window.YERLESIMLER && window.YERLESIMLER.length)
   ? window.YERLESIMLER.filter(function (y) {
-        if (teknikNoktaMi(y.ad)) return false;
+        if (teknikNoktaMi(y.ad, y.tur)) return false;
         return (y.d && y.d.length) || (y.v && y.v.length) || (y.s && y.s.length);
       })
       .map(function (y) {
@@ -5450,7 +5453,7 @@ var AD_KONUM = (function () {
   });
   var n = 0;
   (window.YERLESIMLER || []).forEach(function (y) {
-    if (!teknikNoktaMi(y.ad) &&
+    if (!teknikNoktaMi(y.ad, y.tur) &&
         ((y.d && y.d.length) || (y.v && y.v.length) || (y.s && y.s.length))) return;  // zaten yukarıda
     if (typeof y.lat !== "number" || typeof y.lon !== "number" || !y.ad) return;
     havuz.push({ ad: y.ad, lat: y.lat, lon: y.lon, bolge: y.tur === "bolge", y: y });

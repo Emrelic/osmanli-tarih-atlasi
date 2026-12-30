@@ -242,8 +242,8 @@ window.DEVLETLER = [
 },
 
 { id:"habsburg", ad:"Habsburg Avusturya", tur:"imparatorluk", bolge:"orta-avrupa",
-  ad_donem:[{f:"1804-08-11", t:"1867-01-01", ad:"Avusturya İmparatorluğu", kaynak:"Neue Deutsche Biographie, «Franz II.» (https://www.deutsche-biographie.de/sfz68336.html): «Dieses Kaisertum war am 11.8.1804 proklamiert worden» · TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): 1804-1867"},{f:"1867-01-01", t:"1918-11-12", ad:"Avusturya-Macaristan", kaynak:"TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): «1867-1918 arasında da Avusturya-Macaristan İmparatorluğu»; yalnız yıl (BEYANLI)"}],
-  ad_donem_not:"1804 öncesi genel ad (Habsburg Avusturya) kalır. 1867 günü okunmadı: yıl başı BEYANLI.",
+  ad_donem:[{f:"1804-08-11", t:"1867-05-29", ad:"Avusturya İmparatorluğu", kaynak:"Neue Deutsche Biographie, «Franz II.» (https://www.deutsche-biographie.de/sfz68336.html): «Dieses Kaisertum war am 11.8.1804 proklamiert worden» · TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): 1804-1867"},{f:"1867-05-29", t:"1918-11-12", ad:"Avusturya-Macaristan", kaynak:"TDV İslâm Ansiklopedisi «Avusturya» (https://islamansiklopedisi.org.tr/avusturya): «1867-1918 arasında da Avusturya-Macaristan İmparatorluğu»; yalnız yıl (BEYANLI)"}],
+  ad_donem_not:"1804 öncesi genel ad (Habsburg Avusturya) kalır. 1867 günü okunmadı; ad, atlasın Uzlaşma maddesinin günüyle (29 Mayıs 1867, m-015874) değişir, yoksa Şubat 1867’de Uzlaşma’dan önce görünüyordu (BEYANLI) · GEZI-OSMANLI10-3112",
   f:"1282-12-27", ic_not_f:"AVUSTURYA-MACAR-1027: Augsburg Reichstag 1282-12-27 (atlas kronolojisi kronoloji_sinir_nokta3; habsburger.net: Albrecht+II. Rudolf Avusturya ve Steiermark ile lehenlendirildi; Rudolf II maddesi 27 Aralik, bir Almanca kaynak 17 Aralik der - 1282 yili kesin). Onceki f 1282-01-01 yil basi yuvarlamasiydi.", t:"1918-11-12", baskent:"Viyana", harita:"avusturya",
   ozet:"Mohaç sonrası Macar tacını alan Habsburg hanedanı; üç asır boyunca Osmanlı'nın Orta Avrupa'daki ana rakibi, sonunda Avusturya-Macaristan olarak I. Dünya Savaşı'nda dağıldı.",
   kaynak:"avusturya",
