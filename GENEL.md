@@ -1,3 +1,12 @@
+## 30.12.2026 13:50 - yayin adayi 2f8fad3f5 (MACAIR 27 ARALIK-B)
+
+- **Yayin adayi:** birlesik-3012 2f8fad3f5 (tur 6 asama 1: Afrika, Eritre-Somali, GD Asya, Levant, Arap 4, uyumsuz, Orta Asya). denetle 0, denetle_yayin 0, ceviri 0. Yedek 39dc97a58.
+- **8k korluk defteri 462 -> 539:** 75 satir kosu bekliyor (hat gunu bu turda degisti, govde eski kosudan), 2 satir yapisal (d1923-fi-lb, d1923-sy-jo-1920). Olcut ve tavan sabitleri ayni. Kosudan sonra YENIDEN OLCULECEK.
+- **Asama 2 (suruyor):** viki-dunya2 7c079588c, altinorda e8805062a, arap5 dade675f4, gda3 903a1be7a, abi-osmanli2 195ea26bc; hepsi bagimsiz orneklemden gecti.
+- **Asama 3 adaylari (orneklem sart):** arap6 f17beb38d, orta-asya2, karayip, maddesiz, celiski-osmanli 0d5d6f6e98, arap7.
+- **Karar (F8, Emre 5.10.2026):** antlasmayla geciste d: = imza gunu. 1947 Paris antlasmasi atlasta yururluk gunuyle duruyor; borcta, toplu karar.
+- **Erisim kurali:** tarayici basligi taklidi yok, telifli kitabin resmi olmayan taramasi denenmez; 403 veren site birakilir.
+
 ## 30.12.2026 10:50 - yayin adayi yenilendi (MACAIR 27 ARALIK-B)
 
 - **Yayin adayi:** birlesik-3012 39dc97a58 (tur 5; denetle 0, denetle_yayin 0, 29 dil borc 0, tarayici 6 gun hatasiz). Yedek aday 19fe6877e. Ayrinti denetim/BIRLESIK-3012-TUR5.md.
