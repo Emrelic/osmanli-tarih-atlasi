@@ -1,3 +1,13 @@
+## 30.12.2026 14:50 - asama 2 provada, asama 3 birlesiyor (MACAIR 27 ARALIK-B)
+
+- **Asama 2** (birlesik7-3012, yerel): alti uc birlesti, ceviri bitti; denetle ve denetle_yayin suruyor. Temizse birlesik-3012 ff.
+- **Asama 3** (birlesik8-3012): arap7 acb3f2d9b, viki-osmanli 4de011d89a, gezi-kasa2 011791484e, orta-asya2 930643f44, artik1923 89c3764fb, silme-kasa 558725bb48, maddesiz eb058ae13 (karayip icinde). Hepsi bagimsiz orneklemden gecti.
+- **Orneklemde:** istanbul-1922-3012 827797698c. Karar: Istanbul 04.11.1922'ye, Trakya 01.11.1922'ye dek Osmanli + isg; Anadolu 23.04.1920.
+- **Geri donen:** bit-yasayan2-3012 500891580 (abi merkez baglari kaynaksiz); duzeltme dali bit-yasayan3-3012.
+- **Suren:** yaslama-hiz-3012 (cizim-3012 icinde), gezi-osmanli3, gezi-beylik, gezi-iberya2 (Memluk + Iberya), gezi-iran2 (EMRELIC).
+- **Motor penceresi:** motor-pencere-3012 97d637b41, Opus birlesik ucunu aliyor. Kosu ve motor onayi Emre'den Persembe 00:00 sonrasi.
+- **Notlar:** 32 not arsivlendi, acik 198. Antigravity kotasi 03.01.2027 11:53'e dek dolu; denetimi kim yapacak sorusu Emre'de.
+
 ## 30.12.2026 13:50 - yayin adayi 2f8fad3f5 (MACAIR 27 ARALIK-B)
 
 - **Yayin adayi:** birlesik-3012 2f8fad3f5 (tur 6 asama 1: Afrika, Eritre-Somali, GD Asya, Levant, Arap 4, uyumsuz, Orta Asya). denetle 0, denetle_yayin 0, ceviri 0. Yedek 39dc97a58.
