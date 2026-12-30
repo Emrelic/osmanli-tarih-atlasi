@@ -1,3 +1,13 @@
+## 30.12.2026 18:55 - gece yayini birlesik10 (MACAIR 27 ARALIK-B)
+
+- **Duzen (Emre 30.12):** Sonnet gezer, Opus arastirip duzeltir, Fable denetler. Kosu ve main kapisi Persembe 00:00'a dek beklemede.
+- **GECE YAYIN ADAYI: birlesik10-3112 5df9172fd (origin'de; birlesik9'u icerir).** denetle 0, denetle_yayin 0, tarayici ve oynatma 0 hata, ceviri borcu 0; Fable: duzeltmeler ve 20 ceviri ornegi temiz. Yayin demeti yayin-3112 dalinda hazirlaniyor (petek_govde coz-c -> devirler -> kronoloji_sira -> paketle yenile -> damga; topla KOSULMAZ). Yedek: birlesik9-3012 639175233.
+- **Asama 6 (birlesik11-3112):** kaynak-temizlik, gezi-komsu, Balkan Harbi (osmanli8), Eflak-Bogdan-Dobruca 1848-57 (osmanli9) girdi, hepsi Fable'dan gecti; tam denetle kosuyor. Son dal gezi-osmanli10-3112 (Soci, Assab, Obok, Mecelle, numarali adlar): Fable denetimi YAPILMADI. Ceviri yok.
+- **Motor girdisi:** paris1947-3112 37d2e407d (yerel, itilmedi; birlesik10 ustunde, denetle 2: D8 korluk 18 hat, kosudan sonra olculur). birlesik11 gelince ustune alinacak. Itme izni ve kosu onayi Emre'de.
+- **Notlar:** 45 not denetlendi, 8 yanlis duzeldi; hukumler notlara henuz yazilmadi (not.py denetci-hukum yayinla gelir). Ayrinti DENETIM-KUYRUK.md.
+- **Gezi:** Osmanli 1850-1913 Mac (son kareler cekiliyor), 1914-1923 KASA, Venedik/Habsburg bitti, Lehistan EMRELIC (yalniz bulgu; duzeltme Mac'te Opus). Mora ve Romanya sirada (LAB bellek yetersiz, baslamadi).
+- **Emre'de:** denetim raporu dallarini itme izni; motor dali itme izni; gece kosu onayi.
+
 ## 30.12.2026 17:15 - gece paketi hazir (MACAIR 27 ARALIK-B)
 
 - **Duzen (Emre 30.12):** Sonnet gezer, Opus arastirip duzeltir, Fable denetler. Kosu ve main kapisi Persembe 00:00'a dek beklemede.
