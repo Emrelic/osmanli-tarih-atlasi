@@ -3065,7 +3065,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 ## B-UMIT3012-BULUNAMADI (30.12.2026, dal postit-umit-3012)
 
-ARANDI, BULUNAMADI (gün teyidi; okunmayanlar ayrı: B-UMIT3012-PARCA ve maddenin ic_not'u). Bir maddenin notunda hem bulunamayan hem okunmayan kaynak olabilir.
+ARANDI, BULUNAMADI (gün teyidi; okunmayanlar ayrı: B-UMIT3012-PARCA ve maddenin ic_not'u). Bir maddenin notunda hem bulunamayan hem okunmayan kaynak olabilir. Liste, not metninde «bulunamad» geçen satırlardan çıkarıldı: bazı maddelerde gün sonradan bulunmuş ya da kaynak eklenmiş olabilir, maddenin ic_not alanı esastır.
 
 - [ ] data/kronoloji_balkan.js (11): m-009687, m-009873, m-010240, m-010847, m-015123, m-015417, m-006903, m-007597, m-008717, m-009151, m-014924
 - [ ] data/kronoloji_rusya_knez.js (12): m-038479, m-038486, m-038487, m-038488, m-038521, m-038537, m-038542, m-038548, m-038619, m-038622, m-038640, m-038695
