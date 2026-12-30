@@ -920,11 +920,11 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Nisan 1917'de Orenburg'da toplanan ilk umumi Kazak kurultayı resmen siyasî otonomi, idarede ve okullarda Kazak Türkçesinin resmî dil olması taleplerini gündeme getirdi. Birkaç ay sonraki ikinci ve üçüncü kurultaylarda ordu kurma, anayasa hazırlama ve seçim yapma kararı alındı; Alaş Partisi ve ardından Alaş Orda hükümeti bu kararlardan doğdu.",
   kaynak:"kazaklar + kazakistan (TDV)" },
 
-{ taraflar: ["alas-ozerkligi"], kimlik:"m-017256","toprak":true,  t:"1917-12-13", b:"Alaş Orda — Kazakistan muhtariyetini ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["alas-ozerkligi"], kimlik:"m-017256","toprak":true,  t:"1917-12-26", b:"Alaş Orda — Kazakistan muhtariyetini ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["siyaset","kurulus","idari","konu-siyasi","konu-idari"],
   yer_id:"Orenburg",
   d:"Rusya'da iç savaş sürerken Aralık 1917'de Kazakistan muhtariyetini ilân etti; kurulan hükümetin adı Alaş Orda oldu. Bu, Kenasarı'nın 1847'deki ölümünden bu yana Kazakların kendi adına kurduğu ilk siyasî otoritedir ve iki yıl yaşayacaktır.",
-  kaynak:"kazakistan (TDV) — gün YAKLAŞIK, kaynak 'Aralık 1917' diyor" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Kazakistan» (Aralık 1917) ; History of Civilizations of Central Asia, Vol. VI (UNESCO, Paris 2005), s.161, 249: İkinci Bütün Kazak Kurultayı 5-13 Aralık 1917’de toplandı, özerklik orada ilan edildi", ic_not:"GEZI-ORTAASYA-3012: gün 1917-12-13 (Jülyen) idi, 1917-12-26 (Gregoryen) yapıldı. Kaynak kurultayın son gününü verir, ilan gününü ayrıca yazmaz." },
 
 { taraflar: ["sovyet-rusya", "alas-ozerkligi"], kimlik:"m-017431","toprak":true,  t:"1919-01-01", b:"Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı", tur:"son", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","isgal","siyaset","konu-askeri","konu-siyasi"],
