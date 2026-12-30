@@ -3082,10 +3082,12 @@ Bağlam dolduğu için durdu; kalan iş temiz bir oturuma. Koşu 1228 sürerken 
 ## Motor penceresi 30.12.2026 (Mac Opus, dal `motor-pencere-3012`; ayrıntı `denetim/MOTOR-PENCERE-3012.md`)
 
 - [ ] **B-MP3012-1** Emre onayı bekliyor: tuz (`uret_petek.py`, `renkler.py`) ve sonraki koşuda `MOTOR_BIT_DEVIR=1 MOTOR_MERKEZ_AYNI_SAHIP=1 MOTOR_DOLGU_KBK=1`. Varsayılan: üçü de kapalı.
-- [ ] **B-MP3012-2** Yeni 5 künye ve 15 maddenin 29 dil çevirisi yok; `paketle`/`surum_damgala`/tam `denetle` koşturulmadı.
+- [ ] **B-MP3012-2** Yeni 9 künye, `touggourt` metni ve yeni maddelerin (m-3012xx, m-1567xx, m-1857xx, m-1854xx, m-1882xx, m-627xxx, m-1282xx, m-1294xx, m-649xxx) 29 dil çevirisi yok; `paketle`/`surum_damgala`/tam `denetle` koşturulmadı.
 - [ ] **B-MP3012-3** #649 Piombino 14.03.1814-9.06.1815: yöneten **bulunamadı**. Carrara 2015 (Toskana Bölge Konseyi PDF, yönlendirme) **okunmadı**.
 - [ ] **B-MP3012-4** Teyitsiz günler: Lucca 11 Mayıs 1814 (tek kaynak; arşiv özeti 4 Mayıs, sayfa okunamadı); Pomerelya sonu 25.12.1294 (tek kaynak, ADB; Enciclopedia Italiana 1295; Śliwiński 2016 okunmadı); Herat'ın 1863'teki günü.
-- [ ] **B-MP3012-5** Kaynak istenen sahiplikler: Concepción del Bermejo ve Ciudad Real del Guairá (1632 sonrası Chaco/Guairá), San Lorenzo Tenochtitlán 1300-1453, Snaketown 1848-1853; 1228'de Milas, Birgi, Bergama, Karadeniz Ereğli `bizans` yazıyor (İznik beklenir).
+- [ ] **B-MP3012-5** İznik dönemi 11 şehirde yazıldı (bölge düzeyinde tanık). 1228'de hâlâ `bizans` yazan **51 nokta** var (çoğu Balkan: Serez, Üsküp, Manastır, Ohri, Patras, Korint, Rodos, Midilli, Çorlu, Mudanya, Kuşadası…); o yıl Latin, Epir, Bulgar ya da İznik toprağı beklenir, sınanmadı. Kaynak aranıp sonuç çıkmayanlar: Muğla, Datça, Fethiye, Silivri, Enez, Ferecik (tanık **bulunamadı**); Edremit 1204-1224; Bursa 1204 sonu (Ayönü ↔ EHW). Villehardouin, Akropolites, Ahrweiler **okunmadı**, TDV 403.
+- [ ] **B-MP3012-7** 1814-1816 Mainz (Avusturya-Prusya idaresi) künyesiz; büyük dükalık günü (Ağustos 1806) ve Akbû 1830-1857 **okunmadı**; Kabiliye/Mîzâb için Encyclopédie berbère ve TDV «Mîzâb» **okunmadı** (engelli); Féraud (Ben-Djellab) **bulunamadı**. Tuggurt m-027458 (1844) hâlâ yalnız Geneawiki kaynaklı.
+- [ ] **B-MP3012-8** 2912b'den gelen Jolbon, Tonghua (1932-03-09) kırılmasının ±30 gününde `toprak` maddesi bulunmadı (dar ölçüm); tam `denetle` ile bakılmalı.
 - [ ] **B-MP3012-6** ADAY: Köln, Mainz, Koblenz, Trier, Aachen, Maastricht, Lüksemburg 9.06.1815'e dek Fransa görünüyor; 1814 başındaki Müttefik işgali yazılmadı, kaynak okunmadı.
 ## B-GEZID — 1850-1905 harita gezisi düzeltmeleri (dal `gezi-d-3012`, 30.12.2026)
 

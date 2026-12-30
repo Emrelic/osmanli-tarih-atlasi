@@ -1,6 +1,6 @@
 # MOTOR PENCERESİ 30.12.2026 — bir sonraki tam koşunun dalı
 
-Dal `motor-pencere-3012` = `origin/motor-pencere-2912b` + `origin/main` (78250a77f) + `origin/postit-opus-3012` (f575883e7) + aşağıdakiler.
+Dal `motor-pencere-3012` = `origin/motor-pencere-2912b` + `origin/main` (78250a77f) + `origin/postit-opus-3012` (f575883e7) + `origin/gezi-d-3012` (8d54c1134) + aşağıdakiler.
 `uret_petek.py` ve `renkler.py` değişti: **tam yeniden inşa** gerekir, push `--tuz-onay` ister. Üç kural bayrakla gelir ve **varsayılanı kapalıdır.**
 
 **Ölçülmeyenler:** tam koşu, tam `denetle`, dolgu + sınır kısıtı ile birlikte sonuç, küçük kutuların dışındaki dünya. Alanlar kutu ölçümüdür (1,5° kenar şeridi hariç), tam koşuda farklı çıkabilir.
@@ -26,42 +26,57 @@ Dal `motor-pencere-3012` = `origin/motor-pencere-2912b` + `origin/main` (78250a7
 | `lucca-gecici-1814` (#649) | 17.03 → 11.05.1814 | Lucca Fransa'dan çıkar; 11.05.1814-9.06.1815 Avusturya | doğrulandı (Haziran: Avusturya) |
 | `amasya-emirligi` (#601) | 2912b'de vardı | Amasya 1381-1393 | 5.579 km² (1385) |
 
+**Gezi önerisinden eklenenler** (`KUNYE-ONERI-GEZID-3012.md`; taslaktaki her gün okunan metinle sınandı):
+
+| Künye | Ömür | Haritada ne değişir | Kutuda alan |
+|---|---|---|---|
+| `hessen-kassel` | 31.03.1567 → 3.10.1866 | Kassel, Westfalya dönemi (1807-1813) dışında kendi rengini alır | 15.376 km² |
+| `hessen-darmstadt` | 31.03.1567 → 9.11.1918 | Darmstadt noktası **yeni eklendi**; Mainz 12.07.1816'da katılır; 18.01.1871'den sonra Almanya | 2.027, 1816'dan sonra 4.912 km² |
+| `zevave` | 5.07.1830 → 11.07.1857 | Tîzî Vezzû boşluktan çıkar | 4.041 km² |
+| `mzab-konfederasyonu` | 1013 (yıl) → 30.11.1882 | Gardâye 1830'dan 1882'ye dek ayrı; 1853'ten itibaren Fransa'ya tâbi | 52.769 km² |
+| `touggourt` | 1414 (yıl, tartışmalı) → 5.12.1854 | Künye vardı ama kaynağı Vikipedi'ydi; kaynaklandı, Tuggurt 1830-1854 bağlandı | 27.781 km² |
+
+- Akbû (Benî Abbâs) boş bırakıldı: Mukrânî çevresindendi, 1830-1857 sahibi için gün okunmadı. El-Vâdî'nin Fransız girişi 2 → 16 Aralık 1854.
+- **İznik dönemi:** Milas, Birgi, Bergama, Bursa, İzmir, Ayasuluk, Balat, Aydın ve Akhisar 13.04.1204 - 25.07.1261 arasında `iznik-imparatorlugu` (Manisa kaydıyla aynı biçim); Edremit 1224'ten; Karadeniz Ereğli 1204-1214 Trabzon Rum, sonra İznik. Dayanak bölge düzeyinde (EHW: 1224 barışı), kayıtlarda BEYANLI YAKLAŞIKLIK yazılı.
+
 - **Piombino'ya künye açılmadı:** 14 Mart 1814 - 9 Haziran 1815 arasında kimin yönettiği akademik kaynakta bulunamadı; Fransa görünmeye devam eder.
 - Kaynaklar künyelerin `kaynak:`/`ic_not:` alanındadır. Lucca günleri ve Pomerelya bitiş günü **tek kaynaklıdır**.
 - **Renk:** `renk_olc.py` komşu çakışması **8 → 0**. Yeni üç renk + düzeltilen sekiz: Vizigot, Hayda, Amalfi, Mecklenburg Dükalığı, Çobânîler, Empúries, Kolçak, Bern. Mecklenburg ve Bern'de 1.500 km çevredeki her renkten ΔE 12 uzak aday yok; yalnız bitişik komşular için ≥ 25 sağlandı (en yakın uzak renk 10,7 ve 9,6). Değmeyen yakın renk çifti 78 → 70 (tavan 72).
 - **Risk:** yeni künye ve 15 maddenin 29 dilde çevirisi yok; kapıdan önce `/ceviri-yenile` ister. `paketle yenile` ve `surum_damgala` koşturulmadı.
 - **Geri alma:** dilimler tek tek geri çevrilebilir; renk satırı kalsa da zararsızdır.
 
+- **İkinci renk ölçümü** (gezi künyeleri eklendikten sonra): çakışma 0, değmeyen yakın çift 74 (tavan 72; rapor, çıkışı etkilemez).
+
 ## 2. Ölü nokta: `MOTOR_BIT_DEVIR`
 
-**Ne değişir:** `bit:` günü geçmiş ve sahibi yazılmamış noktanın toprağı, %90 kuşatılma aranmadan en yakın sahnedeki noktaya geçer (40 saatlik yürüyüş sınırı içinde).
+**Ne değişir:** `bit:` günü geçmiş ve sahibi yazılmamış bitişik noktalar birlikte sınanır. Kara sınırlarının en az **%80'i tek bir devlete** değiyorsa toprakları en yakın sahnedeki noktaya geçer (40 saatlik yürüyüş sınırı içinde). Sahipsiz canlı komşu paydada kalır. Eşik: `MOTOR_BIT_DEVIR_PAY` (varsayılan 0,8).
 
-Dolan boşluk, km² (yamasız → yamalı):
+İlk biçim eşiksizdi ve kuşkulu yerleri de boyuyordu; koordinatörün isteğiyle daraltıldı. Eşik ölçüyle seçildi:
 
-| Kutu | 1300 | 1453 | 1600 | 1750 | 1850 | 1914 |
-|---|---|---|---|---|---|---|
-| Ortadoğu | 206.108 | 217.897 | 237.386 | 221.605 | 180.890 | 175.887 |
-| Avrupa | 0 | 0 | 0 | 0 | 0 | 0 |
-| Kuzey Afrika | 32.513 | 40.995 | 40.995 | 40.995 | 41.565 | 40.995 |
-| Kuzey Amerika | 36.737 | 40.585 | 53.885 | 143.962 | 103.197 | 96.065 |
-| Orta Amerika | 246.975 | 260.435 | 241.803 | 31.859 | 18.947 | 18.946 |
-| Güney Amerika | 28.309 | 34.952 | 77.842 | 102.804 | 128.556 | 132.142 |
-
-- Birüssebi, Askalân ve Hebron 1300'de Memlûk, 1600 ve 1914'te Osmanlı oluyor (önce üçü de boş).
-- Dolu toprağın el değiştirmesi en çok 319 km² (Ortadoğu 1750). Kenar yumuşatması yüzünden yer yer küçük boşluk da açılıyor (Güney Amerika 1300-1453: ~4.300 km², ötekiler ≤ 1.457).
-
-**Yanlış ya da kuşkulu devir (haritaya bakılırken görülecek):**
-
-| Nokta | Gün | Verilen | Sorun |
+| Nokta | Gün | Tek sahibin payı | Sonuç |
 |---|---|---|---|
-| Concepción del Bermejo (Chaco) | 1750, 1850 | İspanya 15.162 · Arjantin 32.033 | 1632'de terk edilmiş yer; çevresinin 1884 öncesi fiilen kimde olduğu kaynakla sınanmalı |
-| Ciudad Real del Guairá | 1850 | Paraguay 8.747 | Aynı sınıf (1632'de terk) |
-| San Lorenzo Tenochtitlán | 1300, 1453 | Zapotek 12.558 | Körfez kıyısı; Zapotek sahipliği kuşkulu |
-| Snaketown (Arizona) | 1850 | Meksika 15.063 | 1848 sonrası Gila kuzeyi ABD olmalı |
-| Libya, Garama | 1300-1453 | Kanem-Bornu ~22.800 | Çöl; yürüyüş sınırı içinde, sahiplik belgesi aranmadı |
-| Al-Kharj (Yemâme) | 1850, 1914 | Suud 19.963 | Doğru görünüyor |
+| Kudüs-Gazze (Askalân, Birüssebi, Hebron…) | 1300 · 1600 · 1850 · 1914 | 1,00 | **dolar** (Memlûk, Osmanlı) |
+| Concepción del Bermejo (Chaco) | 1750 · 1850 | 0,71 · 0,79 | boş kalır |
+| San Lorenzo Tenochtitlán | 1300 | 0,71 | boş kalır (1600 Yeni İspanya, 1850 Meksika: 1,00) |
+| Snaketown | 1300 · 1750 · 1850 | 0,65 · 0,65 · 0,39 | boş kalır |
+| Libya çölü noktası | 1600-1850 | 0,36 | boş kalır |
+| Ciudad Real del Guairá | 1750 · 1850 | — | boş kalır; 1914 Brezilya (0,82) |
+| Garama (Fizan) | 1600 · 1850 | 0,85 · 1,00 | Osmanlı'ya geçer, ~13.000 km² |
+| Gobero (Tenere) | 1600 · 1850 | 0,89 | Agadez'e geçer, 8.584 km² |
 
-Tek yere çare: noktaya kaynaklı `kasitli_bosluk:true` (kural onu atlar) ya da kaynaklı `s:` zinciri. Motor değişmez.
+Dolan boşluk, km² (son biçim):
+
+| Kutu | 1300 | 1600 | 1750 | 1850 | 1914 |
+|---|---|---|---|---|---|
+| Ortadoğu | 228.392 | 251.400 | ölçülmedi | 205.426 | 175.887 |
+| Kuzey Afrika | ölçülmedi | 21.458 | ölçülmedi | 22.029 | ölçülmedi |
+| Kuzey Amerika | 0 | ölçülmedi | 0 | 0 | ölçülmedi |
+| Orta Amerika | 191.922 | 223.598 | ölçülmedi | 13.658 | ölçülmedi |
+| Güney Amerika | ölçülmedi | ölçülmedi | 38.342 | 5.606 | 59.473 |
+
+Avrupa'da eşiksiz biçim bile hiçbir şey değiştirmemişti; dar biçim yeniden koşturulmadı.
+
+**Risk:** 1600'de Fırat üzerindeki Dura-Europos ve Mari (pay 0,55) boş kalır. 1914'te Chaco'nun 32.951 km²'si Arjantin olur; 1884 sonrası fetih kaynağı okunmadı. Orta Amerika'daki 160.000 km²'lik Maya dolgusu tek tek incelenmedi.
 **Geri alma:** bayrağı verme.
 
 ## 3. Küçük yer kuralı: `MOTOR_MERKEZ_AYNI_SAHIP` (#641)
@@ -76,7 +91,8 @@ Tek yere çare: noktaya kaynaklı `kasitli_bosluk:true` (kural onu atlar) ya da 
 | Kuzey Afrika | 800 · 1080 · 1228 | 0 · 0 · 7.691 | 0 · 0 · 12.592 |
 
 - **Giresun 1228:** boş → **Trabzon Rum**. 1080: Danişmendli → Bizans.
-- **Risk:** kural verideki yanlış sahibi de görünür kılar. 1228'de Milas, Birgi, Bergama ve Karadeniz Ereğli hâlâ `bizans` yazıyor (o yıl İznik beklenir). 1080 ve 1228 dışında gün ölçülmedi.
+- İznik düzeltmesiyle birlikte 1228'de Milas, Bergama ve Karadeniz Ereğli boşluktan İznik'e geçer (İznik 59.256 → 86.691 km²).
+- **Risk:** kural verideki yanlış sahibi de görünür kılar. 1204-1261 arasında hâlâ `bizans` yazan 51 nokta var, çoğu Balkan (borç B-MP3012-5).
 - "En yakın" kuş uçuşudur, toprağı motor yürüyüşle böler; dağ ya da su engelinde ikisi ayrı komşu seçebilir.
 - Kural girince Şebinkarahisar 1228 sonrası Selçuklu yazılabilir (Houtsma, EÜSBED 14/1, 2021); yazılmadı.
 - **Geri alma:** bayrağı verme.
