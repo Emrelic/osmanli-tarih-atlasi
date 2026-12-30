@@ -174,3 +174,5 @@ Tekil JPG'ler tam boy, tek tek; yeniden çekim yok. Liste: toprak:true ya da one
 - Tam boy ikinci bakış (30.12): küçük resim listesinin ilk 33 maddesi tamam, yeni kesin kusur yok. Kamerası başka yerde kalan gezgin kareleri #673 düzeltmesinden önceki çekim.
 
 - Tam boy ikinci bakış (30.12): küçük resim listesinin ilk 53 maddesi tamam, yeni kesin kusur yok. Kamerası başka yerde kalan gezgin kareleri #673 düzeltmesinden önceki çekim.
+
+- Tam boy ikinci bakış (30.12): küçük resim listesinin 133 maddesinin tamamı bakıldı; yeni kusur: Beyrut kuzeyinde boyanmamış kama (#682). Açık sitede tam boyama 30-60 sn sürebiliyor. Kamerası başka yerde kalan gezgin kareleri #673 düzeltmesinden önceki çekim.
