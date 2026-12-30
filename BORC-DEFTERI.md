@@ -3473,10 +3473,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-ALTINORDA-3012-5: Saraycık 1640'tan sonrası: kentin terk yılı ve sonraki sahibi için kaynak okunmadı.
 - [ ] B-GEZI-ALTINORDA-3012-6: Tambov ve Voronej çevresi 1441'den sonra haritada boş; bozkırın sahibi okunmadı. Zaural Başkurt ilinin Küçüm'e bağlılığı şüpheli (Miller, s.198), beyan yazıldı.
 - [ ] B-GEZI-ALTINORDA-3012-7: Kabartay ile Kuzey Osetya çevresinde boyasız şerit: eski yerleşim noktası yok (Alagir, Buron ve Kazbegi 1918-1921'de başlıyor).
-- [ ] B-GEZI-ALTINORDA-3012-8: Hunzah, Tlyarata ve Gimry'nin 1828/1843'ten önceki dönemi boşluk: Avar hanlığının künyesi yok (MOTOR LİSTESİ).
+- [ ] B-GEZI-ALTINORDA-3012-8: Hunzah ile Tlyarata 1813-10-24'ten önce beyanlı boşluk, 1813-1843 Rusya'ya bağlı Avar hanlığı olarak Rus renginde (Baddeley, s.90, 130, 236, 253, 295-296): Avar hanlığının künyesi yok (MOTOR LİSTESİ). Gimry Aralık 1829'dan önce boşluk.
 - [ ] B-GEZI-ALTINORDA-3012-9: Tarki 1501-1578 hâlâ Safevî: şamhalın 1555 ve 1557'de Moskova'ya kendi elçisini yolladığı okundu (Belokurov, giriş); künye 1578'de başlıyor. 1607'den sonra İran şahına bağlılık derecesi okunmadı.
-- [ ] B-GEZI-ALTINORDA-3012-10: Hamzad 1832-1834'te Hunzah dışındaki Avaristan'ı tuttu (Baddeley, s.284-286); günleri okunmadı, harita o yıllarda Rus gösterir.
-- [ ] B-GEZI-ALTINORDA-3012-11: Karaçay 1828-11-03 günü teyit edilmedi. Kâbil'in 1738 günü kaynaksız. Terek kalesinin 1567, 1572 ve 1589 yılları atlasın kendi maddelerinden; kaynakları bu gezide yeniden açılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-10: Hamzad 1834'te Hunzah'ı birkaç ay tuttu, öncesinde Avaristan'ın geri kalanını aldı (Baddeley, s.284-287); günleri okunmadı, harita o yıllarda Rus gösterir.
+- [ ] B-GEZI-ALTINORDA-3012-11: Karaçay 1828-11-03 günü teyit edilmedi. Terek kalesinin 1567, 1572 ve 1589 yılları atlasın kendi maddelerinden; kaynakları bu gezide yeniden açılmadı.
 - [ ] B-GEZI-ALTINORDA-3012-12: Kabartay 1774, Maykop 1864, Taganrog 1739 ve Buryat 1631 KASA'nın uyumsuz-3012 dalında; bu gezide dokunulmadı.
 - [ ] B-GEZI-ALTINORDA-3012-13: "MADDE YOK" veren kareler (Gulca 1946-06-27, Kabartay 1557-07-01, Kumuk 1786, Kafkas İmamlığı 1832-10-29 ve 1840-03-08): görüntüsü alınamadı, bakılmış sayılmadı.
 - [ ] B-GEZI-ALTINORDA-3012-14: Sarapul 1596, Birsk 1663 ve Kungur 1648 öncesinde boş: aşağı Belaya ile Kama kıvrımının sahibi okunmadı.
