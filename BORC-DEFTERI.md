@@ -4041,4 +4041,14 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-MORA-3112-5: Argos verisi doğru (1388 despotluk, 1394 Venedik); 29 Aralık 14:03'te yazıldığı için Koşu 1228'e yetişmedi, sonraki tam koşuda bakılmalı.
 - [x] B-DUZELT-MORA-3112-6: Yergöğü 853 H (1449): iki dilim ucu, m-009658 ve m-009680 1449-02-24'e taşındı (30.12.2026). G4-A6A-Y7'nin 1450-01-01 seçimi hicrî yılın içinde ama kaynağın mîlâdî yılının dışındaydı.
 - [ ] B-DUZELT-MORA-3112-7: 1458-1460'ta Patras, Vostitsa ve Kalavrita Osmanlı, bölge merkezi Mora (Tripoliçe) hâlâ despotluktur; bölge (kd:) sınırı ülke sınırını aşıyor olabilir, ölçülmedi.
-- [ ] B-DUZELT-MORA-3112-8: TDV yergogu'nun 1420'de alındığını yazdığı sağ kıyıdaki Orşova, Fethülislâm (Kladovo) olabilir; Kladovo'nun 1420 dolayındaki sahibi bu kaynakla sınanmadı.
+- [x] (30.12, DUZELT-MACAR-3112: G. Simić, Saopštenja XVIII (1986), okundu: Fethülislâm kalesini Balı Bey 1524’te yaptı, ad 1524 öncesi yer için sonradan konmadır. Kladovo’nun 1420’deki sahibi okunmadı, noktası 1882’de başlar, geriye uzatılmadı) B-DUZELT-MORA-3112-8: TDV yergogu'nun 1420'de alındığını yazdığı sağ kıyıdaki Orşova, Fethülislâm (Kladovo) olabilir; Kladovo'nun 1420 dolayındaki sahibi bu kaynakla sınanmadı.
+
+## DUZELT-MACAR-3112 (30 Aralık 2026)
+- [ ] B-DUZELT-MACAR-3112-1 (MOTOR/RENK): `cenova` boyası (#43a3f8) deniz renginden ayrılmıyor: Sakız, Amasra, Kefe, Kerç, Korsika, Ligurya. `arac/renkler.py` önbellek tuzudur; değişiklik koşu dışında ve `renk_olc` ile yapılmalı.
+- [ ] B-DUZELT-MACAR-3112-2 (MOTOR/NOKTA): Galata (Pera) için yerleşim noktası yok, İstanbul peteğine katılıyor; Ceneviz dönemi (…-1453) haritada hiç görünmez. Haliç’in kuzeyine nokta ve küçük enklav gerekir.
+- [ ] B-DUZELT-MACAR-3112-3 (MOTOR): Şibenik’in güneydoğusunda içeri giren ince Venedik kaması (1322-1357); Trogir peteği olup olmadığı yeni koşuda bakılmalı.
+- [ ] B-DUZELT-MACAR-3112-4 (ARAYÜZ): uzun zaman atlamasından sonra eski Osmanlı sınır çizgisi ekranda kaldı (1526 → 1290, tek gözlem); Belgrad kuşatma işareti 22 Temmuz 1456’dan sonra aylarca duruyor. İkisi de yeniden üretilmedi.
+- [ ] B-DUZELT-MACAR-3112-5: Kefe’nin 1307-08’de Cenevizlilerce boşaltılması (m-007967) haritada yok; boşaltma ve dönüş günü okunmadı (Balard açık metin bulunamadı).
+- [ ] B-DUZELT-MACAR-3112-6: Cenova’nın Fransız ve Milano egemenliğinde geçen yılları haritada işlenmemiş; tâbi mi işgal mi, karar ve kaynak gerekir, yıllar taranmadı.
+- [ ] B-DUZELT-MACAR-3112-7: Sırbistan’daki Ostrovica için nokta yok (1454 maddesi görünmez). Livno 1463-1469 beyanlı boşluğu ve Göle’nin 1526-1530 Habsburg adası kaynaklıdır, değiştirilmedi.
+- [ ] B-DUZELT-MACAR-3112-8: Okunmadı: Krekić, Setton, Fügedi, Engel, Balard (açık ve yasal tam metin bulunamadı); Cambridge/Wisconsin ve Cairn metinleri istemciyi reddetti (aşılmadı).

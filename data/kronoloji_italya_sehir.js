@@ -209,7 +209,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["koloni","askeri","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"Magosa",
   d:"Kıbrıs kralının taç töreninde Cenevizli ve Venedikli tüccarlar arasında çıkan kavga bahane edildi; Cenova bir donanma gönderip adayı çiğnedi ve Doğu Akdeniz'in en zengin limanı Magosa'yı aldı. Şehir 1464'e kadar Ceneviz elinde kaldı. Lusignan Kıbrıs'ı bu darbeden sonra bir daha toparlanamadı ve yavaşça Venedik'in kucağına düştü.",
-  kaynak:"Balard, La Romanie génoise; Epstein, Genoa and the Genoese" },
+  kaynak:"F. Bustron, Chronique de l’île de Chypre (ed. R. de Mas Latrie, Paris 1886; archive.org chroniquedelle00bustuoft, okundu 30.12.2026): donanma 1 Ekim 1373’te Baf önünde; Magosa’ya giriş günü metinden okunamadı (yıl düzeyi) · Balard, La Romanie génoise; Epstein, Genoa and the Genoese (bu turda okunmadı)" },
 
 { kimlik:"m-008725","toprak":false,  taraflar:["cenova"], t:"1376-01-01",
   b:"Andronikos'un Ceneviz yardımıyla tahta çıkarılması",
@@ -421,21 +421,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Fâtih'in Semendire seferinden sonra aynı yıl Karadeniz'e yönelen kuvvetleri Amasra'yı teslim aldı; şehir savaşmadan verildi. Karadeniz'in güney kıyısındaki Ceneviz varlığı böylece bitti. Kefe artık ana karadan tamamen kopmuş, yalnız denizden beslenen bir adaya dönüşmüştü.",
   kaynak:"TDV 'mehmed-ii' (863/1459); TDV 'osmanlilar'; TDV 'ceneviz' ve 'karadeniz'", ic_not_t:"KUTU-H1-1015: eski t 1461-08-15 (TDV ceneviz 'Amasra ve Trabzon 1461’de' + Trabzon günü) idi; TDV mehmed-ii ve osmanlilar 1459 der — atlas haritası ve çekirdek madde 1459'a alındı, bu madde onlarla eşlendi. TDV iç çelişkisi beyanlı." },
 
-{ kimlik:"m-009847","toprak":true,  taraflar:["cenova"], t:"1462-09-15",
+{ kimlik:"m-009847","toprak":true,  taraflar:["cenova"], t:"1462-09-17",
   b:"Midilli'nin kaybedilmesi — Gattilusio beyliğinin sonu",
   tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Midilli",
   d:"Osmanlı donanması Midilli'yi kuşattı ve Cenevizli Gattilusio hânedanının son beyi teslim oldu. Kuzey Ege'de Ceneviz bayrağı taşıyan tek yer kalmadı. Sakız, Maona'nın haraç ödeme siyaseti sayesinde yüz yıl daha yaşayacaktı.",
-  kaynak:"TDV 'ceneviz'" },
-
-{ kimlik:"m-009863","toprak":true,  taraflar:["cenova"], t:"1464-01-13",
-  b:"Magosa'nın Kıbrıs'a iadesi ve şehrin Milano'ya teslimi",
-  tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
-  etiket:["koloni","siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"Magosa",
-  d:"Kıbrıs Kralı II. Yakup Magosa'yı Cenevizlilerden geri aldı; aynı yıl Cenova kendini Milano dükü Francesco Sforza'ya teslim etti. Doğu Akdeniz'deki son büyük ticaret üssü ile bağımsızlık aynı yıl kaybedildi. Cumhuriyet artık bir deniz imparatorluğu değil, bir liman şehridir.",
-  kaynak:"Epstein, Genoa and the Genoese; Balard, La Romanie génoise" },
+  kaynak:"TDV 'ceneviz'", ic_not:"15 → 17 Eylül: gün haritanın ve m-009848’in günüyle eşlendi; TDV midilli yalnız Eylül 1462 verir, gün teyitsizdir · DUZELT-MACAR-3112" },
 
 { kimlik:"m-009959","toprak":false,  taraflar:["cenova"], t:"1471-01-01",
   b:"Cenova'da yüksek öğretimin kurumsallaşması",

@@ -40,7 +40,7 @@ window.KRONOLOJI_COK_CENEVIZ = [
   d:"Yıldırım Bayezid Anadolu'da meşgulken Mareşal Boucicaut yönetimindeki ortak Fransız-Ceneviz donanması Türk kuşatmasını yararak İstanbul'a ulaştı ve şehre yardım götürdü. Venedik harekâtta resmen yer almış, gizlice sultanla anlaşmaya çalışmıştı.",
   kaynak:"TDV `ceneviz` (Aldo Gallotta): \"1399'da Mareşal Boucicaut yönetiminde bir Fransız-Ceneviz ortak donanması … Türk kuşatmasını aşıp İstanbul'a ulaşmayı ve yardım götürmeyi başarmıştı.\"" },
 
-{ kimlik:"m-009279","toprak":true,  t:"1414-01-01", b:"İzmir'in yeniden fethinde Foça, Sakız ve Midilli Cenevizlileri Osmanlı donanmasında yer aldı", tur:"savas",
+{ kimlik:"m-009279","toprak":true,  t:"1414-03-23", kesinlik:"yil", ic_not_t:"1 Ocak → 23 Mart: m-009302 ve haritayla aynı gün (yıl düzeyi) · DUZELT-MACAR-3112", b:"İzmir'in yeniden fethinde Foça, Sakız ve Midilli Cenevizlileri Osmanlı donanmasında yer aldı", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"İzmir", devlet:"cenova", gun:"1414 (TDV yalnız yıl verir)",
   d:"Çelebi Mehmed'in toparlanma döneminde ordunun ve donanmanın yeniden teşkilâtında Cenevizliler önemli rol oynadı. İzmir'in 1414'teki yeniden fethinde donanmada Rodos şövalyeleriyle birlikte Foça, Sakız ve Midilli Cenevizlileri de bulunuyordu. Ege'deki Ceneviz kolonileri bu dönemde Osmanlı'ya karşı değil, onunla işbirliği içinde hareket ediyordu.",

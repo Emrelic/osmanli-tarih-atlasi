@@ -323,7 +323,7 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     ic_not_t:"TDV yıl verir, gün yok.",
     yer_id:"Dubrovnik",
     taraflar:["dubrovnik"], etiket:["konu-siyasi"] },
-  { kimlik:"m-008550","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1358-01-01", k:"siyasi",tur:"siyasi", b:"Dubrovnik üzerindeki Venedik hâkimiyeti sona erdi",
+  { kimlik:"m-008550","toprak":false,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1358-01-01", k:"siyasi",tur:"siyasi", b:"Dubrovnik üzerindeki Venedik hâkimiyeti sona erdi",
     gun:"1358 (kaynak yıl verir)", yer:"Dubrovnik",
     d:"1204 paylaşımıyla Bizans'ın Balkan topraklarını ele geçiren Venedik'in Dubrovnik üzerindeki hâkimiyeti daha da artarak 1358'e kadar sürdü; bu tarihte şehir Venedik bağından kurtuldu.",
     kaynak:"TDV: dubrovnik — gövdede: «Dubrovnik üzerindeki hâkimiyeti daha da artarak 1358'e kadar sürdü»",

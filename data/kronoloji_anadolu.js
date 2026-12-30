@@ -1596,7 +1596,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"II. Umur'un ölümünün ardından Fâtih İbrâhim Bey'in oğlu Cüneyd Bey, Alaşehir, Salihli ve Nif gibi yerleri de ele geçirerek beylik topraklarının tek hâkimi konumuna geldi. Cüneyd Bey'in yönetimi, Osmanlı şehzadeleriyle kurduğu değişken ittifaklarla belirlenecekti.",
   kaynak:"cuneyd-bey" },
 
-{ kimlik:"m-009281","toprak":true,  taraflar:["aydin"], t:"1414-01-01", b:"Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü", tur:"toprak-kayip",
+{ kimlik:"m-009281","toprak":true,  taraflar:["aydin"], t:"1414-03-23", kesinlik:"yil", ic_not_t:"1 Ocak → 23 Mart: hicrî 817 ile 1414’ün kesişiminin ilk günü, m-009302 ve haritayla aynı (yıl düzeyi) · DUZELT-MACAR-3112", b:"Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"ic", etiket:["Çelebi Mehmed", "İzmir", "sürgün", "Niğbolu", "konu-askeri", "konu-demografi"],
   yer_id:"İzmir",
   d:"Osmanlı tahtını yeniden birleştiren I. Mehmed (Çelebi Mehmed), Cüneyd Bey üzerindeki baskısını artırarak İzmir'i ele geçirdi. Cüneyd Bey, Niğbolu sancakbeyliğine atanarak Anadolu'dan uzaklaştırıldı (817/1414-15).",

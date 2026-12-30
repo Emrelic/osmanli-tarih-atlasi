@@ -2830,3 +2830,9 @@ TDV gordus: 1395 (yıl) · Nanetti, s. 99 n. 4 (m-032544'teki alıntı): Ağusto
 
 ## Ç-MODON-1500 — Modon'un düştüğü gün (30 Aralık 2026, DUZELT-MORA-3112; Ç-LAB-1216-71'in eki)
 TDV «Modon» (Kiel; depo önbelleği, okundu): 14 Muharrem 906 = 10 Ağustos 1500 · Miller 1908 s. 496 (okundu): «Sunday, 9th August 1500» · TDV «II. Bayezid» ve DBI: 9 Ağustos (Ç-LAB-1216-71'deki aktarım). KARAR: 10 Ağustos kalır (koordinatör şartı); 9 Ağustos diyen kaynakların birbirinden bağımsızlığı ölçülmedi, hakemlik açık.
+
+## Ç-KADIKOY-1329 — Kadıköy’ün Osmanlı’ya geçişi (30 Aralık 2026, DUZELT-MACAR-3112)
+Harita 1 Haziran 1329 (POST-IT #198, Emre kararı; Pelekanon sonrası) · TDV uskudar (kayıttaki alıntı, bu turda yeniden okunmadı): 1352 dolayında «muhtemelen … tamamen ele geçirdi». KARAR: harita değişmez; m-008482 toprak maddesi olmaktan çıkarıldı. AÇIK: bağımsız hakemli kaynak okunmadı.
+
+## Ç-MAGOSA-1464 — Magosa’nın Cenevizlilerden alınışı (30 Aralık 2026, DUZELT-MACAR-3112)
+Eski gün 13 Ocak 1464 (kaynaksız) · Bustron s. 411-416 (okundu): 6 Ocak 1464 antlaşması, 20 Ocak’a dek yardım gelmezse teslim, sürenin sonunda teslim · Treccani «Famagosta»: 1481. KARAR: 20 Ocak 1464.
