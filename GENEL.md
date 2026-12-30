@@ -1,3 +1,9 @@
+## 30.12.2026 07:10 — DURUM (MACAIR 27-B)
+(Hemen altındaki "LAB GÖREVİ" notu yanlışlıkla iki kez yazıldı; LAB'ın güncel görevi buradadır.)
+- **birlesik-3012** (origin 109efff15): gecenin 23 dalı + kaynak374 (denetle 0) + 29 dil çevirisi (borç 0) + gezi-lab 44e71687d + gezi-dogu-asya 1ead56ae4. Son üç birleştirmeden sonra denetle KOŞMADI. Kalan: uret_devirler → paketle → surum_damgala → denetle_yayin (akşam), kapı Perşembe 00:00 sonrası.
+- **Dondurulan dallar** (yazılmaz): gezi-orta, gezi-lab, gezi-arap, gezi-dogu-asya, gezi-amerika (-3012). Yeniler birlesik tabanlı: gezi-orta2 (EMRELIC: #681, İtalyan devletleri) · gezi-arap3 / gezi-lab2 (LAB: Arap ülkeleri; borç) · tdv-3012 (KASA: TDV listeleri) · gezi-amerika2, gezi-dogu-asya2 (Mac ajanları).
+- **Yalnız Mac'te:** motor-pencere-3012, cizim-3012, deneme-cizim-3112 (itme izni Emre'de).
+- **Motor listesi ek:** Kızıl Finlandiya 1918, Ernestin/Albertin Saksonya, Hessen-Kassel, Hospitalier 1310 öncesi, São Paulo/Paraná deliği (#689).
 ## LAB GÖREVİ (30.12.2026 04:20, Emre: "lab bilgisayarına da görev verebiliriz")
 LAB yeniden atlas işinde; eczane işi mesaide önce gelir, 08:30-19:00 yalnız metin okuma.
 1. CPU, boş RAM, disk ölç; yardımcıyı ölçerek ekle (CPU <%85, boş RAM >3 GB, en çok 2 Chrome).
