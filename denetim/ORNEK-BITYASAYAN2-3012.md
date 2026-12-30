@@ -11,8 +11,8 @@ Açılmayan: UNESCO 96 (Stari Ras) ve Iranica «Gorgan» 403. Tablodaki öteki s
 
 1. **Bağ yazılı mı:** 38 yerin yalnız birinde (Worms) bağı gösteren kaynak var. Çoğunda birkaç kelimelik coğrafî gerekçe ("Yukarı Avusturya", "Perthshire", "Likya kıyısı") yazılı. On birinde yalnız kilometre var, bağ hiç yazılmamış:
    Horinger, Tamesna, Samsat, Falkirk, Pella, Nin (Zadar), Gampola, Kodungallur, İzeh, Necran, Ağmât.
-2. **Merkezin zinciri kaynaklı mı:** zincirleme yok (hiçbir merkez dilimi `ABİ MERKEZ` ya da `TEK DEVLETLE` taşımıyor). Ama eşleşen 135 merkez diliminin 29'unda `kaynak:` boş, 34'ü `DEVRALMA` (olay kaynağı, yer tanıklığı değil).
-   Hiç kaynağı olmayanlar: Mandu 1370-1601 (5/5), Kandy 1281-1815, Rabat, Kâhta, Tokat 1393-98, Râmhürmüz 1503-08, Hakata; Koçin'in ilk üç dilimi, Kaş'ın ilk dilimlerinin üçü. "Günler merkezin kendi kaynaklarına dayanır" cümlesi buralarda doğru değil.
+2. **Merkezin zinciri kaynaklı mı:** hayır, iki zincirleme var: **Samsat 1400-1402 ← Kâhta ← Malatya** (Kâhta kaydı "bu noktanın kendi kaynağı YOK" der) ve Tirol Kalesi 1859-1918 ← Brixen ← "Innsbruck emsali". Ayrıca eşleşen 135 merkez diliminin 28'inde `kaynak:` boş, 34'ü `DEVRALMA` (olay kaynağı, yer tanıklığı değil).
+   Hiç kaynağı olmayanlar: Mandu 1370-1601 (5/5), Kandy 1281-1815, Rabat, Kâhta 1418-1517, Tokat 1393-98, Râmhürmüz 1503-08, Hakata; Koçin'in ilk üç dilimi, Kaş'ın ilk dilimlerinin üçü. "Günler merkezin kendi kaynaklarına dayanır" cümlesi buralarda doğru değil.
 3. **350 km:** betikle hepsi ölçüldü, aşan yok. En uzak Lubnı-Pereyaslav 107 km, Varşova-Płock 97 km. Yazılan kilometreler ölçümle aynı. Yeni zincirler merkezin zinciriyle yıl yıl tutuyor.
 4. **O devirde var mıydı:** hiçbir kayıtta sınanmamış. TGN Patara ve Ras'ı "deserted settlements" sayıyor, Cürcân "bölge temsilcisi, yer bilinmiyor" diye işaretli. **Sparta'da cevap olumsuz:** Treccani'ye göre halk 1249'dan sonra Mistra'ya taşındı, bugünkü şehir 1834'te kuruldu; 1281-1834 dilimleri kuralın 4. basamağına aykırı.
 
@@ -51,7 +51,7 @@ Sayım (16): BEYANLI 12, YANLIŞ 2, BEYANSIZ 2. **Eşik aşıldı (4 > 1).** Tin
 | Albarracín 1938-02-22 | maddesiz, doğru |
 | Kodungallur 1795-10-20 | maddesiz, doğru (ama gün yanlış; madde yazılmamalı) |
 | Dhâr 1732-01-01 | maddesiz, doğru |
-| Samsat 1400-01-01 | maddesiz sayılır; en yakını m-009055 (Malatya, aynı gün), Kâhta ya da Samsat'ı anmaz |
+| Samsat 1400-01-01 | maddesiz sayılır; en yakını m-009055 (Malatya, aynı gün, `toprak:true`) Kâhta ya da Samsat'ı anmaz, ama Kâhta'nın günü zaten Malatya'dan alınmıştır |
 | Nin 1806-02-01 | **maddesi var:** m-014516, aynı gün, `toprak:true`, `yer_id` Zadar |
 
 Listenin tamamında aynı gün `toprak:true` maddesi olan yedi satır daha var: Nin 1409 (m-009224), Nin 1797 (m-014323), Płock 1815 (m-014784), Sparta ve Karytaina 1821 (m-930200), Haseke ve Bozra 1923 (Lozan, m-017740).
@@ -70,6 +70,7 @@ maddesiz-3012'nin dayanağı Newcastle ve Dunstanburgh kalesidir; ikisi de başk
 2. Kodungallur zinciri geri alınsın ya da kendi kaynağıyla yazılsın; Koçin bağlanmasın.
 3. Ras 1941-44 ve Necran 1547-1635 boşluğa dönsün ya da kaynakla yazılsın.
 4. Sparta 1281-1834 kırpılsın (yer yaşamıyordu); Patara, Ras ve Cürcân'da varlık sınansın.
-5. Yalnız kilometre yazan on bir yerde bağ kaynağı eklensin; merkezi kaynaksız dilimlerde "merkezin kendi kaynaklarına dayanır" cümlesi "merkez de kaynaksız" diye düzelsin.
+5. Samsat 1400-1402 zincirleme olduğu için kaldırılsın ya da Samsat'ın kendi kaynağıyla yazılsın.
+6. Yalnız kilometre yazan on bir yerde bağ kaynağı eklensin; merkezi kaynaksız dilimlerde "merkezin kendi kaynaklarına dayanır" cümlesi "merkez de kaynaksız" diye düzelsin.
 
 Bamburgh ayrı alınabilir: tek başına GİRER.
