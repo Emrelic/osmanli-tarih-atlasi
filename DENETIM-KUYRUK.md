@@ -1,6 +1,6 @@
 # Denetim kuyruğu
 
-Tutan: genel koordinatör (MACAIR 27 ARALIK-B). Kural: `DENETIM-ANAYASASI.md` (yürürlük 30.12.2026; dal
+Tutan: genel koordinatör (MACAIR 27 ARALIK-B). Kural: `DENETIM-ANAYASASI.md` (yürürlük 30.12.2026; main 89914205a; eski dal
 `claude/denetim-anayasasi-3012-a3107c`, 1c8ae5d22; `main`e girince oradan okunur).
 Denetçi kendiliğinden iş seçmez; satıra adı yazılmayan işi almaz. Son ölçüm 30.12.2026 16:15: açık not 202,
 yazanı bitirmiş ama denetlenmemiş 61, eski denetçinin "mutabık" dediği 69 (kanıt sayılmaz).
