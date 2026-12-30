@@ -3064,3 +3064,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
   (5) İşgal kaydı (`isg:`) eksik, kaynak aranmadı: Çin 1937-45 Şanghay, Hangzhou, Suzhou, Jinan, Qingdao, Xuzhou (#532); Malaya-Borneo 1942-45 Perak, Pahang, Seremban, Klang, Sibu, Bintulu, Sandakan, Kudat (#537); Vietnam 1945 Vinh, Thanh Hoa, Nam Định (#533); İran 1941-46 ara merkezler (#520).
   (6) Nijerya 1914 iki kimlik: 24 merkez `ingiltere`, İfe `ingiliz-nijerya` (#333).
   Ölçülmeyen: `denetle`, yayın kapısı, telefonda hız. 1281-1913 günlerine bu düzeltmeyle bakılmadı.
+- [ ] B-MP-MENORKA (30.12.2026, motor penceresi listesi, koordinatör iletti): Menorka Müslüman emirliği künyesi (1281 öncesi → 1287-01-17, sonra Aragon; `tabi: aragon`). Kaynaklı künye, dönem ve renk önerisi not #663'te (EMRELIC yazıyor); burada kaynak okunmadı. Yeni renk motor tuzunu değiştirir: Emre onayıyla, Perşembe sonrası pencerede.
