@@ -3059,3 +3059,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 - **B-HAVVA-1230-654** · Rethel noktası eklendi (postit-654-havva c8dc9d635), `fransa` beyanlı yaklaşıklık: 1420-35 fiilî tabiiyet **okunamadı** (HathiTrust 403, FranceArchives boş); Mézières eklenmedi; Laon'un 1420-29 `fransa` oluşu bakılmalı. Not #654 araştırılıyor.
 - **B-HAVVA-1230-665 devam** · Dole zinciri yazıldı (postit-665-havva f04160b70), not çözüldü/koşu bekliyor; Vesoul, Pontarlier, Salins noktası yok.
+
+- **B-HAVVA-1230-651** · #651'in dört maddesi işlendi; bosluk1219 dosyalarında Britannica 1911 / Catholic Encyclopedia dayanaklı öteki maddeler **taranıp düzeltilmedi**.
