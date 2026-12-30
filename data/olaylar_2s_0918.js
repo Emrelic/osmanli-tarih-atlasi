@@ -125,9 +125,9 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"TDV `eyyubiler` — AYNEN: \"Hısnıkeyfâ kolu ise 1462'de Akkoyunlular'dan Uzun Hasan tarafından ortadan kaldırıldı.\" — D-KUNYE'nin round-1 çalışmasıyla (eyyubi-hisnikeyfa künyesi) tutarlı, GÜN YOK ⇒ YYYY-01-01" },
 
 // ── 12. BUNYORO'NUN İNGİLİZLERE DÜŞÜŞÜ ────────────────────────────────
-{ kimlik:"m-016581","toprak":true,  bolge:1, t:"1899-04-09", b:"Bunyoro Kralı Kabalega esir alındı, krallık İngiliz Uganda Protektorası'na bağlandı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Hoima (Bunyoro)",
+{ kimlik:"m-016581","toprak":false,  bolge:1, t:"1899-04-09", b:"Bunyoro Kralı Kabalega esir alındı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Hoima (Bunyoro)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"1894'ten beri İngiliz kuvvetlerine direnen Bunyoro Kralı Kabalega, 9 Nisan 1899'da Lango bölgesinde (Dokolo yakını) yakalanıp Seyşeller'e sürgüne gönderildi; başşehir Hoima ve Masindi dahil krallık toprakları İngiliz Uganda Protektorası'na katıldı.",
+  d:"1894'ten beri İngiliz kuvvetlerine direnen Bunyoro Kralı Kabalega, 9 Nisan 1899'da Lango bölgesinde (Dokolo yakını) yakalanıp Seyşeller'e sürgüne gönderildi; krallık toprakları 30 Haziran 1896'dan beri Uganda Himayesi sınırları içindeydi.",
   kaynak:"standart akademik/ansiklopedik (Kabalega's capture, 9 Nisan 1899 — Britannica 'Kabarega', Uzoigwe, Britain and the Conquest of Africa) — TDV kapsam dışı; veri 1899-04-09 taşıyor, kaynakla BİREBİR örtüşüyor" },
 
 // ── 13. AHAGGAR TUAREGİ'NİN FRANSIZLARA DÜŞÜŞÜ ────────────────────────
@@ -143,7 +143,7 @@ window.OLAYLAR_2S_0918 = [
   kaynak:"standart akademik/ansiklopedik (Kara Yusuf'un Timurlu-sonrası doğu Anadolu seferleri, 1406-1410 — Woods, The Aqquyunlu; Roemer, The Türkmen Dynasties) — TDV kapsam dışı bu ayrıntı için, GÜN KABA, kesinlik düşük" },
 
 // ── 15. TORO KRALLIĞI'NIN İNGİLİZLERE BAĞLANMASI ──────────────────────
-{ kimlik:"m-016606","toprak":true,  bolge:1, t:"1900-06-26", b:"Toro Antlaşması — Toro Krallığı İngiliz Uganda Protektorası'nın özerk bir parçası oldu", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Fort Portal (Toro)",
+{ kimlik:"m-016606","toprak":false,  bolge:1, t:"1900-06-26", b:"Toro Antlaşması — Toro Krallığı İngiliz Uganda Protektorası'nın özerk bir parçası oldu", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Fort Portal (Toro)",
   etiket:["antlasma","konu-siyasi"],
   d:"Bunyoro'nun 1899'da düşüşünün ardından komşu Toro Krallığı, 1896'dan beri süren İngiliz himayesini 1900 Uganda Antlaşması çerçevesinde resmîleştirdi; başşehir Fort Portal dahil krallık, İngiliz Uganda Protektorası içinde özerk bir yerel idare statüsü kazandı.",
   kaynak:"standart akademik/ansiklopedik (1900 Uganda Agreement ve Toro'nun protektora içi statüsü — Britannica 'Uganda/History', Low, Buganda in Modern History) — TDV kapsam dışı; veri 1900-06-26 taşıyor, gün ayrıca doğrulanmadı (Uganda Antlaşması'nın genel çerçevesiyle uyumlu)" },
