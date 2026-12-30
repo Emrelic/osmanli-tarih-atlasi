@@ -1,5 +1,8 @@
 # kimlik	ne	gun	dosya	baslik (8bed13538 ile karsilastirma)
+m-008242	YENI	1335-11-19	kronoloji_cok_lehistan.js	Visegrád Kongresi — Macaristan, Bohemya ve Polonya krallarının buluşması
 m-008298	b+d+t	1340-04-07	kronoloji_cok_lehistan.js	Haliç-Rus (Kızıl Rutenya) topraklarına yönelme
+m-009240	b+d	1410-07-15	kronoloji_cok_lehistan.js	Grunwald (Tannenberg) Muharebesi — Töton Tarikatı'nın yenilgisi
+m-009267	gun+t	1413-10-02	kronoloji_cok_lehistan.js	Horodło Birliği — Litvanya boyarlarına Polonya soyluluk armaları
 m-009384	gun+t	1422-09-27	kronoloji_cok_lehistan.js	Melno Antlaşması — Litvanya-Töton sınırı sabitlendi
 m-009745	gun+t	1454-03-06	kronoloji_cok_lehistan.js	Prusya'nın krallığa katılma fermanı — On Üç Yıl Savaşı başladı
 m-010001	gun+t	1475-06-06	kronoloji_cok_lehistan.js	Kırım Hanlığı Osmanlı himayesine girdi — kuzey dengesi değişti
@@ -7,16 +10,15 @@ m-010145	t	1484-08-04	kronoloji_cok_lehistan.js	Akkirman'ın Osmanlılarca alın
 m-010216	gun+t	1492-06-07	kronoloji_cok_lehistan.js	IV. Kazimierz öldü — Jagiellon mirası bölündü
 m-010418	b	1505-01-01	kronoloji_cok_lehistan.js	Nihil novi — kral tek başına kanun koyamaz
 m-010552	gun+t	1514-09-08	kronoloji_cok_lehistan.js	Orşa Muharebesi — Moskova'ya karşı zafer
-m-010792	gun+t	1525-04-10	kronoloji_cok_lehistan.js	Prusya biatı — Töton Devleti dünyevî düklüğe dönüştü
+m-011102	d+gun	1543-05-24	kronoloji_cok_lehistan.js	Kopernik öldü — Güneş merkezli evren modeli yayımlandı
 m-011149	d	1548-04-01	kronoloji_cok_lehistan.js	II. Zygmunt August babasının ölümüyle tek hükümdar oldu
-m-010561	gun+t	1514-07-31	kronoloji_cok_senkron_0930.js	Moskova Smolensk'i Litvanya Büyük Dükalığı'ndan alır
 m-038676	gun+t	1514-09-08	kronoloji_rusya_knez.js	Orşa Savaşı — Litvanya Moskova ordusunu yendi
 m-038699	t	1522-09-14	kronoloji_rusya_knez.js	Litvanya ile ateşkes — Smolensk Moskova'da kaldı
 m-038736	d	1569-07-01	kronoloji_rusya_knez.js	Lublin Birliği — Litvanya ve Lehistan tek devlet, Kiev ve Volhinya Lehistan'a
 m-008408	d	1348-01-01	kronoloji_sinir_avrupa_orta.js	Namysłów barışı: Polonya Silezya'daki Çek egemenliğini tanıdı
 m-009203	d+gun+t	1408-09-01	kronoloji_sinir_avrupa_orta.js	Ugra barışı: Litvanya-Moskova sınırı Ugra ırmağı oldu
 m-009524	d	1435-12-31	kronoloji_sinir_avrupa_orta.js	Brześć Kujawski barışı
-m-010061	gun+t	1479-07-01	kronoloji_sinir_avrupa_orta.js	Olmütz antlaşmaları: Moravya, Silezya ve Lusatya Matthias Corvinus'a
+m-010061	d+gun+t	1479-07-21	kronoloji_sinir_avrupa_orta.js	Olmütz antlaşmaları: Moravya, Silezya ve Lusatya Matthias Corvinus'a
 m-011660	d	1579-08-30	kronoloji_sinir_avrupa_orta.js	Lehistan-Litvanya Polotsk'u geri aldı
 m-013873	d	1773-09-30	kronoloji_sinir_avrupa_orta.js	Polonya meclisi birinci paylaşmayı onayladı
 m-008602	d	1363-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Mavi Sular Savaşı: Algirdas orta Podolya'yı aldı (Kamaniçe, Bar, Meciboj)
@@ -25,8 +27,9 @@ m-010808	d	1526-03-10	kronoloji_sinir_lehistan_ukrayna_1028.js	Mazovya Piast han
 m-008589	d	1362-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Kiev Litvanya'ya geçti: Gediminoğulları'nın Kiev Knezliği (Volodymyr Olgerdoviç)
 m-009956	d	1471-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Kiev Knezliği kaldırıldı, Kiev Voyvodalığı kuruldu
 m-013055	d	1699-01-26	kronoloji_sinir_lehistan_ukrayna_1028.js	Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü
+m-013858	d	1772-08-05	kronoloji_sinir_lehistan_ukrayna_1028.js	Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Elbląg), Rusya Beyaz Rusya'yı aldı
+m-014271	d	1795-10-24	kronoloji_sinir_lehistan_ukrayna_1028.js	Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, Częstochowa, Varşova, Krakov, Lublin paylaşıldı)
 m-008024	d	1314-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Büyük Polonya (Poznań–Gniezno) Dükalığı Władysław Łokietek'çe birleştirildi: Poznań Polonya Krallığı'nda
-m-009889	d	1466-10-19	kronoloji_sinir_lehistan_ukrayna_1028.js	II. Toruń Barışı: Batı Prusya (Gdańsk, Toruń, Elbląg) Polonya'ya bırakıldı
 m-008297	b+d+gun+t	1340-04-07	kronoloji_sinir_lehistan_ukrayna_1028.js	Galiçya-Volhinya Knezliği sona erdi: Lvov, Haliç, Chełm, Kovel, Lutsk, Volodymyr ve Rivne Litvanya yönetiminde
 m-008436	d	1349-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	III. Kazimierz Lvov'u aldı: Lvov ve Haliç Polonya'da
 m-039466	d	1456-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Polonya Kralı IV. Kazimierz Żywiec toprağını satın aldı
@@ -36,6 +39,17 @@ m-967003	YENI	1387-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Jadwiga Galiç
 m-967004	YENI	1490-04-06	kronoloji_sinir_lehistan_ukrayna_1028.js	Matthias Corvinus'un ölümüyle Moravya, Silezya ve Lusatya Bohemya tacına döndü
 m-967005	YENI	1469-05-31	kronoloji_sinir_lehistan_ukrayna_1028.js	Breslau, Matthias Corvinus'a biat etti; Silezya ve Lusatya Macar kralının yanında
 m-967006	YENI	1455-03-23	kronoloji_sinir_lehistan_ukrayna_1028.js	Königsberg ayaklanarak Töton Tarikatı'na döndü
-m-967007	YENI	1460-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Polonya Marienburg (Malbork) şehrini kesin olarak aldı
-m-011507	b+d	1569-07-01	kronoloji_sinir_once1281_geriye.js	Lublin Birliği: Haliç Lehistan-Litvanya Birliği'nin parçası oldu
-m-010560	t	1514-07-31	olaylar_ek16.js	Smolensk Moskova'ya teslim oldu — III. Vasili şehre girdi
+m-967007	YENI	1460-08-06	kronoloji_sinir_lehistan_ukrayna_1028.js	Marienburg (Malbork) şehri üç yıllık direnişten sonra Polonya'ya teslim oldu
+m-967011	YENI	1457-06-07	kronoloji_sinir_lehistan_ukrayna_1028.js	Töton Tarikatı'nın merkezi Marienburg (Malbork) kalesi Polonya kralına geçti
+m-011506	YENI	1569-07-01	olaylar_2s_0918.js	Lublin Birliği — Polonya ile Litvanya tek devlette birleşti (Rzeczpospolita)
+m-010205	YENI	1490-04-06	olaylar_dunya_bolge_1109.js	Mátyás Corvinus'un ölümü
+m-008841	YENI	1385-08-14	olaylar_dunya_bolge_1109.js	Krewo akdi — Polonya-Litvanya birliğine giden adım
+m-014216	YENI	1793-01-23	olaylar_ek16.js	İkinci Taksim: Rusya Minsk, Kamaniçe ve Sağ Yaka Ukrayna'yı, Prusya Gdańsk, Toruń ve Poznań'ı aldı
+m-009888	b+d+yer	1466-10-19	olaylar_ek16.js	İkinci Toruń (Thorn) Barışı — Gdańsk, Toruń ve Batı Prusya Polonya'ya bırakıldı
+m-010548	YENI	1514-07-31	olaylar_ek16.js	Smolensk Moskova'ya teslim oldu — III. Vasili şehre girdi
+m-010352	d+gun+yer	1500-07-14	olaylar_ek16.js	Vedroşa Muharebesi — Moskova, Litvanya ordusunu yendi; Bryansk ve Seversk toprakları Moskova'da kaldı
+m-967009	YENI	1921-04-22	olaylar_p0049.js	Türk ordusu Gümrü'yü boşalttı, Kızıl Ordu şehre girdi
+m-017571	b+d+gun+yer	1920-07-20	olaylar_p0057.js	Yunan ordusu Doğu Trakya'ya çıktı — Tekirdağ ve Çorlu işgal edildi
+m-967008	YENI	1920-07-26	olaylar_p0057.js	Yunan ordusu Edirne ve Kırklareli'yi işgal etti
+m-967010	YENI	1915-05-20	olaylar_p0057.js	Rus ordusu Van'ı işgal etti
+m-010798	b+d+gun	1525-04-08	olaylar_sessiz_borc_0919.js	Krakov Antlaşması ve Prusya biatı — Töton Tarikatı devleti Prusya Dükalığı'na dönüştü

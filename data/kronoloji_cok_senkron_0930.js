@@ -96,7 +96,6 @@ window.KRONOLOJI_COK_SENKRON_0930 = [
     kaynak:"Christopher Clark, Iron Kingdom: The Rise and Downfall of Prussia 1600–1947 (London 2006)",
     taraflar:["prusya","almanya"], yer_id:"Berlin", etiket:["konu-siyasi"],
     ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
-  {"kimlik":"m-014272","toprak":true,"onem":5,"dunya":3,"bolge_onem":5,"puan_s":"v2","t":"1795-10-24","k":"siyasi","b":"Lehistan'ın Üçüncü Paylaşımı: Lehistan-Litvanya Prusya, Rusya ve Avusturya arasında bölünür","gun":"24 Ekim 1795","yer":"St. Petersburg","kisiler":"II. Katerina","d":"Kościuszko ayaklanmasının bastırılmasının ardından imzalanan paylaşım antlaşmasıyla Lehistan-Litvanya Birliği haritadan silindi: Varşova dahil batı toprakları Prusya'ya, Litvanya ve Volinya Rusya'ya, Krakov ve Lublin çevresi Avusturya'ya geçti.","kaynak":"Norman Davies, God's Playground: A History of Poland, I (Oxford 1981)","taraflar":["lehistan","prusya","rusya"],"yer_id":"Varşova","etiket":["konu-antlasma"],"ic_not_k":"Künyeyle anıldı; sayfa açılmadı.","odak_yer":["Varşova","Krakov","Brest-Litovsk","Vilnius"]},
   // ── PARTİ 3 — odak alanı baştan (M-5660) ──
   { kimlik:"m-014414","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1801-09-24", ic_not_t:"gezi-kuzey2 30.12: 12 Eylül 1801 Jülyen emir günü = 24 Eylül Gregoryen (1582 sonrası atlas günü Gregoryen; veri ve künye 09-24)", k:"siyasi", b:"Kartli-Kaheti (Gürcistan) krallığı Rusya'ya ilhak edilir",
     gun:"24 Eylül 1801", yer:"Tiflis", kisiler:"I. Aleksandr",
@@ -246,7 +245,6 @@ window.KRONOLOJI_COK_SENKRON_0930 = [
     kaynak:"Murray Last, The Sokoto Caliphate (London 1967)",
     taraflar:["sokoto","ingiltere"], yer_id:"Kano", etiket:["konu-savas"],
     ic_not_t:"Veri 15 Ocak 1903; Kano'nun alınışı 3 Şubat 1903 (19 gün).", ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
-  {"kimlik":"m-010561","toprak":true,"onem":3,"dunya":2,"bolge_onem":3,"puan_s":"v2","t":"1514-07-31","k":"siyasi","b":"Moskova Smolensk'i Litvanya Büyük Dükalığı'ndan alır","gun":"31 Temmuz 1514","yer":"Smolensk","kisiler":"III. Vasiliy","d":"III. Vasiliy'nin üçüncü kuşatmasında Smolensk teslim oldu; şehir ve çevresi Litvanya Büyük Dükalığı'ndan Moskova'ya geçti.","kaynak":"Janet Martin, Medieval Russia 980–1584 (Cambridge 1995)","taraflar":["litvanya-buyuk-dukalik","moskova"],"yer_id":"Smolensk","etiket":["konu-savas"],"ic_not_k":"Künyeyle anıldı; sayfa açılmadı.","ic_not":"Karamzin VII/2 (m-038678, okundu): kale 31 Temmuz 1514 şafağında devredildi, III. Vasili 1 Ağustos'ta törenle girdi · duzelt-leh-3112"},
   { kimlik:"m-009696","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", odak_yer:["Bordo"], t:"1451-06-30", k:"siyasi", b:"Bordeaux Fransa'ya teslim olur: İngiltere Gaskonya'yı kaybeder",
     gun:"30 Haziran 1451", yer:"Bordeaux", kisiler:"VII. Charles",
     d:"Yüz Yıl Savaşı'nın son evresinde Fransız ordusu Gaskonya'ya girdi; Bordeaux teslim oldu ve üç asırlık İngiliz hâkimiyeti (1452-1453 kısa dönüşüne kadar) sona erdi.",
@@ -302,10 +300,4 @@ window.KRONOLOJI_COK_SENKRON_0930 = [
     kaynak:"Richard Vaughan, Valois Burgundy (London 1975)",
     taraflar:["burgonya","almanya"], yer_id:"Arlon", etiket:["konu-siyasi"],
     ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
-  { kimlik:"m-010353", onem:3, dunya:2, bolge_onem:4, puan_s:"v2", t:"1500-07-14", k:"siyasi", b:"Vedroşa Savaşı: Moskova Litvanya Büyük Dükalığı'nı yener",
-    gun:"14 Temmuz 1500", yer:"Vedroşa (Dorogobuj yakını)", kisiler:"III. İvan",
-    d:"Moskova-Litvanya savaşında Vedroşa'da Litvanya ordusu ağır bir yenilgiye uğradı; Çernigov-Seversk bölgesindeki şehirler Moskova'ya geçti ve 1503 ateşkesiyle Moskova'da kaldı.",
-    kaynak:"Janet Martin, Medieval Russia 980–1584 (Cambridge 1995)",
-    taraflar:["litvanya-buyuk-dukalik","moskova"], yer_id:"Bryansk", etiket:["konu-savas"],
-    ic_not_t:"Veri 1 Ağustos 1500; savaş 14 Temmuz (18 gün). Kesin devir 1503 ateşkesiyle.", ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
 ];

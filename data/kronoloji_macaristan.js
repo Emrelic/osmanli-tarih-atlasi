@@ -135,11 +135,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Kuzey Macaristan'da yarı bağımsız bir 'küçük kral' gibi hüküm süren oligark Csák Máté'nin kuvvetleri, kraliyet ordusu ve müttefik şehirler karşısında yenildi. Zafer Károly Róbert'in merkezîleştirme siyasetinin dönüm noktalarından biriydi; Csák'ın gücü 1321'deki ölümüne dek kırılmaya devam etti.",
   kaynak:"akademik: Engel (2001), s. 129-131", yer_kon:[48.7447,21.3361] },
 
-{ kimlik:"m-008242","toprak":false,  t:"1335-11-19", devlet:"macaristan", b:"Visegrád Kongresi — Macaristan, Bohemya ve Lehistan krallarının buluşması", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",
-  etiket:["diplomasi","ittifak","ekonomi","konu-diplomasi","konu-ekonomi","konu-kesif"],
-  yer_id:"",
-  d:"Károly Róbert, Bohemya Kralı Jan ve Lehistan Kralı Kazimierz, Viyana'nın Orta Avrupa ticaretindeki tekelci gümrük uygulamalarına karşı ortak bir alternatif ticaret yolu üzerinde anlaştılar; toplantı aynı zamanda üç hanedan arasındaki veraset anlaşmazlıklarını da çözdü. Visegrád bu yüzden modern Orta Avrupa diplomasisinin sembolik başlangıcı sayılır (V4 grubunun adı da buradan gelir).",
-  kaynak:"akademik: Engel (2001), s. 149-153; Kontler (2002), s. 88-89", yer_kon:[47.7833,18.9667] },
 
 { kimlik:"m-008335","toprak":false,  t:"1342-07-16", devlet:"macaristan", b:"I. (Büyük) Lajos'un tahta çıkışı", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["hukumdar","hanedan","konu-hanedan"],
@@ -334,11 +329,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Mátyás'ın İtalyan ve Bizanslı hattat-nakkaşlar istihdam ederek büyüttüğü kütüphane, ölümüne dek yaklaşık 2000-2500 elyazması cilde ulaştı; Floransa Medici kütüphanesiyle boy ölçüşen koleksiyon, Mátyás'ın ölümünden sonra dağıldı ve bugün UNESCO Dünya Belleği listesindedir.",
   kaynak:"akademik: Kontler (2002), s. 106-107" },
 
-{ kimlik:"m-010205","toprak":false,  t:"1490-04-06", devlet:"macaristan", b:"Mátyás Corvinus'un ölümü", tur:"olum", onem:5, dunya:3, kapsam:"ic",
-  etiket:["hukumdar","hanedan","konu-kisiler","konu-hanedan"],
-  yer_id:"",
-  d:"Meşru varis bırakmadan ölen Mátyás'ın ardından merkezîleşme siyaseti çöktü; Fekete Ordu dağıtıldı, soylular güçlerini geri kazandı ve taht zayıf bir Jagiellon kralına, II. Ulászló'ya geçti. Çağdaşları bu ölümü Macaristan'ın 'altın çağının' sonu olarak andı.",
-  kaynak:"akademik: Engel (2001), s. 345-347", yer_id:"Viyana" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. JAGELLON ÇÖKÜŞÜ VE MOHAÇ (1490-1526)
