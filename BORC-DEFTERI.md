@@ -3603,3 +3603,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI3-3012-9: Larnaka (Tuzla) 1570-07-02 çıkarmasında Venedik görünür, Limasol geçer; çıkarma yerinin günü ayrı okunmadı.
 - [ ] B-GEZI-OSMANLI3-3012-11: Kareleri açılmamış günler: 1389-07-01, 1403-06-01, 1419-01-01, 1455-06-01, 1470-07-12, 1478-06-15, 1481-01-01, 1500-08-09, 1512-01-01, 1515-09-15, 1518-01-01, 1534-11-28, 1544-09-01, 1552-08-01, 1556-03-12, 1574-08-25, 1801-01-01, 1813-01-23, 1813-10-05, 1814-03-01, 1822-12-12; ayrıca 1595-10-23 – 1788-08-26 (181 gün) ve 1832-01-01 – 1849-05-01 (23 gün).
 - [ ] B-GEZI-OSMANLI3-3012-10: Zile 1393-98, Necran ve Harc boşlukları beyanlıdır; kaynak bulunmadı.
+
+## B-GEZI-KOMSU-3012 — komşu gezisinden açık kalanlar (dal gezi-komsu-3012, 30.12.2026)
+
+- [ ] B-GEZI-KOMSU-3012-1: II. József'in reformlarını geri alması bir kartta 28 Ocak 1790, ötekinde 30 Ocak 1790. Gün okunmadı.
+- [ ] B-GEZI-KOMSU-3012-2: Guastalla'nın Parma'ya geçiş günü: atlas 18.10.1748 (Aachen antlaşmasının günü) yazıldı; fiilî devrin günü okunmadı.
+- [ ] B-GEZI-KOMSU-3012-3: Ülgün (Bar ile birlikte) 1571'de Temmuz mu Ağustos mu: kaynaklar ayrışıyor; ayrıntı denetim/GEZI-KOMSU-3012.md.

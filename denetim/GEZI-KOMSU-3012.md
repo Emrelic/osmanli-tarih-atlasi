@@ -1,6 +1,6 @@
 # Komşu gezisi (Venedik, Habsburg, Macaristan-Habsburg 1526-1791) — 30.12.2026 EMRELİC
 
-Kareyi Sonnet alt ajanı tam boy, tek tek açtı; bulguyu Opus kaynaktan baktı. Kolaj yok.
+Kareyi Sonnet alt ajanı tam boy, tek tek açtı; bulguyu koordinatör oturumu (Sonnet 5.6) kaynaktan baktı. Kolaj yok.
 
 ## Venedik 001-034 (bakılan 34)
 Düzeltildi:
