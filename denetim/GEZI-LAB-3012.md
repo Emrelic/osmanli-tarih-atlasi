@@ -12,6 +12,7 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
 | isvec-birlik-oncesi | 24 | 24 |
 | isvec | 50 | 50 |
 | danimarka | 61 | 61 |
+| litvanya-buyuk-dukalik | 51 | 51 |
 
 ## Düzeltilen (bu dalda, kaynaklı)
 
@@ -29,10 +30,30 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
 4. **Kamera:** m-038688 Bogesund (1520-01-19) ve m-038689 Balundsäs (1520-03-19) `yer_id:"Stokholm"` idi.
    Borås ve Västerås'a bağlandı (BEYANLI YAKLAŞIKLIK, `ic_not_yer`).
 
-## Açık kalan (kaynak işi gerekiyor)
+5. **Saaremaa (Ösel) 1281-1920 noktasız, ada boyasızdı.** Eklendi `data/yerlesimler_ek11.js` **Saaremaa (Ösel)** bölge tanığı:
+   1559-09-26 danimarka → 1645-08-23 isvec → 1710-08-25 rusya → 1917-03-15. Yeni maddeler
+   `data/kronoloji_sinir_iskandinavya.js` **m-940601** (1559-09-26, Ösel Danimarka'ya) ve **m-940602** (1710-08-25, Arensburg Rusya'ya).
+   Kaynak: DBL «Frederik 2.» (26.9.1559), ADB 20 Hausmann, NDB Stasiewski, Seresse 2003 (Residenzenforschung 15.I),
+   lex.dk/Gyldendal «Torstenssonfejden», HSE Itinera Petri 14.08.1710 (Jülyen → Gregoryen 25.08), Sytin Askerî Ans., SNL «Saaremaa».
+   BEYANLI BOŞLUK: 1281-1559 (Ösel-Wiek piskoposluğu künyesi yok) ve 1917-1920; Hiiumaa yazılmadı (1563 İsveç yalnız yıl).
+   1710 teslim günü Estonca kaynakta teyit edilmeli (ESBL/EE LAB'dan açılmadı).
 
-- **Saaremaa/Hiiumaa (Ösel) 1281-1920 noktasız** — ada bütün dönemde boyasız. Zincir: Ösel-Wiek piskoposluğu
-  (künyesi yok) → Danimarka (1559/60-1645) → İsveç (1645-1710/21) → Rusya (1721-1917). Kuressaare kaydı 1920'den başlıyor.
+## Litvanya gezisi (51 madde)
+
+- **Samogitya 1398-10-12 → 1411-02-01 Töton'e geçmiyor** (m-009035 Salynas, m-009156 Raciąż, m-009250 Toruń maddeleri var,
+  harita değişmiyor). Samogitya'da tek nokta Šiauliai (zincir 1281-1569 kesintisiz litvanya). Önerilen: Samogitya bölge tanığı
+  (≈55.75 K, 22.4 D) 1398-10-12 teuton-devleti → 1411-02-01. **Yazılmadı:** VLE (Cloudflare 403) ve Encyklopedia PWN
+  ("Serwis Nieaktywny") bu makineden okunamadı; madde kaynağı yalnız VLE adı + günler. Kaynak okunabilen makinede yapılmalı.
+- **Gomel 1503-1537 Moskova dönemi yok:** m-010992 (1537) "Gomel Litvanya'ya döndü" diyor, Gomel zinciri 1281-1569
+  kesintisiz litvanya; 1503 görüntüsünde Gomel mavi. Kaynak (VLE) okunamadı — yazılmadı.
+- m-? 1503-01-01 «Moskova Çernigov, Seversk ve Bryansk'ı aldı» (yıl) ile 1503-04-02 (gün) aynı olay: yıl maddesinde harita değişmiyor.
+- Orşa Muharebesi iki madde 1514-01-01 (yıl) — Smolensk'in düşüşünden (31.07.1514) ÖNCE sıralanıyor; savaş sonradır
+  (Eylül 1514). Gün kaynağı okunmalı.
+- 1563-02-15 Polotsk (m-011403): zincir doğru (1563-1579 rusya), site odak gezintisinde madde bulunamıyor (MADDE YOK).
+- 1569-07-01 Lublin: Litvanya künyesi haritadan tümüyle kalkıyor (bütün zincirler `lehistan`) — tasarım; odak kamerası kurulamadı.
+- Görüntü 001 (1316, Chrome'un ilk karesi) Daugavpils'i mavi, aynı günün 002'si sarı gösterdi: oturumun ilk karesi eski hâli yakalayabiliyor.
+
+## Açık kalan (kaynak işi gerekiyor)
 - **Pärnu 1617'de İsveç'e geçti** (ek11 yorumunda yazılı, kaynakta beyansız); Riga gününe yaklaşık bağlı.
 - m-038689 başlığındaki «Dalarna» kaynakta yok (başlık çeviri anahtarı, değiştirilmedi).
 - m-010719 (1521 Dalarna ayaklanması) kamerası bütün Avrupa'yı gösteriyor (`kapsam_genis`).
