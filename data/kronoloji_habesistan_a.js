@@ -86,7 +86,7 @@ window.KRONOLOJI_HABESISTAN_A = [
   etiket:["toprak","misir","bogos"],
   yer_id:"Kerene",
   d:"Mısır Mehdî isyanı yüzünden Sudan'dan çekilince Bogos bölgesi, 12 Eylül 1884'te Habeşistan tarafından işgal edildi. Bu, aynı yıl 3 Haziran'daki Hewett Antlaşması'nın bırakmasının fiilî sonucudur.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Eritrea' (en.wikisource.org): \"Bogos being occupied by Abyssinia on the 12th of September of that year [1884]\"",
+  kaynak:"Earl of Cromer, Modern Egypt II (1908; OKUNDU), s. 48: Bogos vilâyeti 12 Eylül 1884'te Habeşistan'a teslim edildi · gezi-arap6 30.12.2026 · önceki: 1911 Encyclopaedia Britannica, 'Eritrea' (en.wikisource.org): \"Bogos being occupied by Abyssinia on the 12th of September of that year [1884]\"",
   ic_not:"Gün tek kaynakta (EB1911). Atlasta 1884-06-03 Hewett Antlaşması var; fiilî işgal günü yoktu. Kerene yerleşiminin dönemleri 1872'de bitiyor (kd:), gösterim Habeşistan'ı yansıtmayabilir." },
 { taraflar: ["habesistan"], kimlik:"m-039137","toprak":false,  t:"1887-01-26", b:"Dogali Savaşı — Habeşler İtalyan kuvvetini yok etti", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","italya","ras-alula"],

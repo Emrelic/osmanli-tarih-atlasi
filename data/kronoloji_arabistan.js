@@ -268,15 +268,15 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["portekiz", "nebhani-umman"], kimlik:"m-010446","toprak":true,  t:"1507-01-01", b:"Portekiz, Uman kıyı şehirlerini işgale başladı", tur:"isgal",
   onem:3, dunya:2, kapsam:"dis", etiket:["isgal","savas","konu-askeri"],
-  yer_id:"",
+  yer_id:"Maskat",
   d:"Afonso de Albuquerque komutasındaki Portekiz donanması, Hint Okyanusu ticaret yolunu denetlemek amacıyla Uman'ın kıyı şehirlerini (Maskat dahil) ele geçirmeye başladı; yerli Nebhânî hâkimiyeti bu baskı altında sarsıldı ve bir asırdan uzun sürecek Portekiz varlığının önü açıldı.",
   kaynak:"TDV `uman`: 1507: Portekizli general Portekiz baskısı başladı. (madde metninde Portekiz kıyı işgalinin başlangıcı olarak 1507 veriliyor)", kapsam_genis:true },
 
-{ taraflar: ["nebhani-umman"], kimlik:"m-012187","toprak":true,  t:"1620-01-01", b:"Nâsır b. Mürşid'e biat edildi — Ya'rubî imameti kuruldu", tur:"kurulus",
+{ taraflar: ["nebhani-umman"], kimlik:"m-012187","toprak":true,  t:"1624-01-01", b:"Nâsır b. Mürşid'e biat edildi — Ya'rubî imameti kuruldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","din","konu-siyasi","konu-din"],
-  yer_id:"",
+  yer_id:"Nizva",
   d:"İç karışıklıklar arasında bölge ileri gelenlerinin ortak biatıyla Nâsır b. Mürşid imam seçildi ve İbâdî Ya'rubî hanedanını kurdu. İmamet kısa sürede Portekiz'e karşı örgütlü direnişin merkezi oldu.", ic_not_d:"Kuruluş için TDV'nin `yarubiler` maddesi 1615, `uman` maddesi ve devletler.js künyesi 1624 tarihini kullanıyor (iki yıl gün farkı, 1034/1024 hicri karışıklığından kaynaklanabilir — devletler.js'in f: alanı (1624) korunuyor, çelişki not düşüldü).",
-  kaynak:"TDV `yarubiler`: 1615 - Ya'rubîler hanedanı kuruldu... Alternatif kuruluş tarihi 1624 (1034 hicrî). · TDV `uman`: '1624: Nâsır b. Mürşid... Ya'rubî hânedanını kurdu.'", yer_kon:[23.39,57.42] },
+  kaynak:"S. B. Miles, The Countries and Tribes of the Persian Gulf I (1919; OKUNDU), Ya'rubî bölümü: Nâsır b. Mürşid 1624'te imam seçildi; TDV uman da 1624. Harita ve künye bu yılda döner; önceki 1620 kaynaksızdı · gezi-arap6 30.12.2026 · önceki: TDV `yarubiler`: 1615 - Ya'rubîler hanedanı kuruldu... Alternatif kuruluş tarihi 1624 (1034 hicrî). · TDV `uman`: '1624: Nâsır b. Mürşid... Ya'rubî hânedanını kurdu.'", yer_kon:[23.39,57.42] },
 
 { kimlik:"m-012276","toprak":false,  taraflar:["umman"], t:"1630-01-01", b:"Portekiz ile barış antlaşması", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],

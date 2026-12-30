@@ -2275,10 +2275,10 @@ Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıld�
 - Dârülbeyzâ işgali: TDV 30 Temmuz 1907 · Bernard (1916) s. 336: 30 Temmuz cinayetin günü, çıkarma 5 Ağustos. Seçilen 5 Ağustos. KAPALI.
 - Sellûm'un geri alınışı: TDV 24 Mart 1916 · Wavell (1928) 14 Mart 1916. AÇIK.
 - Süveyş'ten İngiliz çekilmesi: CVCE metni 18 Haziran 1955 · Bar-On Haziran 1956. Kanal bölgesindeki İngiliz üssü haritada gösterilmiyor; veri yazılmadı. AÇIK.
-- Sokotra'nın boşaltılması: Mahra künyesi 1511 · Miles I 1512'ye kadar uzayabilir. AÇIK.
+- Sokotra'nın boşaltılması: Mahra künyesi 1511 · Miles I 1512'ye kadar uzayabilir. KARAR (gezi-arap6): Commentaries of Dalboquerque III s. 28-29, yıkım birliği Goa'nın alınışından sonra, Malaka seferinden önce gönderildi; 1511 (yıl) kaldı. KAPALI.
 - Buraymî'nin boşaltılması: 25 Ekim 1955 anlatısı · FRUS 1955-57 XIII belge 183: 26 Ekim. Seçilen 26 Ekim. KAPALI.
 - Tilimsan'dan Merînî çekilişi: 1359 · 1360 (Mercier II). AÇIK.
-- Maskat'ın İranlılarca alınışı (m-943342, gezi-arap4 kaydı): Lorimer I/1 s. 406 1737-38 · Miles I s. 257-259: ilk sefer 1737'de döndü, Maskat ancak 1743'te (Ocak-Mayıs) düştü (Otter'in günlüğüne dayanır). Veri değiştirilmedi. AÇIK.
+- Maskat'ın İranlılarca alınışı (m-943342, gezi-arap4 kaydı): Lorimer I/1 s. 406 1737-38 · Miles I s. 257-259: ilk sefer 1737'de döndü, Maskat ancak 1743'te (Ocak-Mayıs) düştü (Otter'in günlüğüne dayanır). KARAR (gezi-arap6): iki ayrı sefer. 1737 seferi Maskat'ı almadı (m-943813), şehir 1743'te düştü (m-943342, `isg:` 1743-1744). Lorimer'in kendi metninde imamın 1741'de donanması duruyor. KAPALI.
 - Mombasa'dan son Portekiz çekilişi: Boxer-Azevedo başlığı 1729 · Miles I s. 249-252 1731-32. Yazılan 1729 (yıl). AÇIK (Boxer metni okunmadı).
 
 ## Ç-ISKODRA-3012 (30.12.2026) — İşkodra/Drivast, Osmanlı ilk dönemi: 1392/1393 – 1395/1396 — HAKEM SONUCU VAR
@@ -2316,3 +2316,16 @@ Atlas ve TDV sirvan alıntısı: 17.08.1733 (m-013446). dergipark article-file/2
 
 ## Ç-YIL-3012 (30.12.2026) — TDV alıntısı ile ikinci kaynağın yılı — AÇIK
 Kütahya fethi: TDV kutahya «1080 yılına doğru» / Kolay 2022: 1075-1078. Behisni: TDV besni 1084 / Alican 2014: 477/1085. Cizre: TDV cizre 1108 / İbn Şeddâd (çev. Güneş): 501/1107. İzmit: TDV izmit MÖ 75 / Treccani «Bitinia»: MÖ 74. Her biri tek karşı kaynak: TDV günü kaldı, etiketler KISMEN.
+
+## Ç-KAVALALI-KORFEZ (30 Aralık 2026, gezi-arap6; sayfalar maddelerin `kaynak` alanında)
+- Mısır'ın Suriye'den çekilişi: TDV «Şubat 1841» · Correspondence, Levant III (1841) ve Napier (1842) şehir şehir gün verir: Trablus 18 Ekim, Kudüs 8 Kasım, Şam 29 Aralık 1840, Gazze 19 Şubat 1841. TDV günü son birliğin çıkışıyla uyuşur; şehirler kendi gününde. KAPALI.
+- Mısır'ın Somali kıyısından çekilişi: TDV somali 1883 · Cromer II s. 49, Swayne (1903) ve Peace Handbook no. 97 1884. Üç kaynak uyuşuyor: 1884. KAPALI.
+- Harar'ın Mısır'a geçişi: TDV harar 11 Ekim 1875 ve Paulitschke (1888) güz 1875 · Cromer II s. 51 emirin ölümünü 1874'e koyar. Seçilen 1875. KAPALI.
+- Zeyla'nın İngiliz idaresine geçişi: atlas 1 Ocak 1884 (dayanağı ilgisizdi) · Cromer II s. 53-54: 24 Ağustos 1884. KAPALI.
+- Mısır'ın Lahsa'dan çekilişi: m-015342 1 Ekim 1841 (kaynaksız gün) · Lorimer I/1 s. 1103-1105 Mayıs 1840. KAPALI.
+- Hürmüz'ün Bahreyn'i alışı: künye m-023750 yaklaşık 1320 · Teixeira, Kings of Harmuz (1902) s. 173: Kutbeddin'in 1319'da tahta çıkışından on yıl sonra, yani 1329 dolayı. Üçüncü kaynak yok, yıl yaklaşık kaldı. AÇIK.
+- Mehdî devletinin sonu: künye 2 Eylül 1898 (Omdurman) · Gleichen (1905): Halîfe 24 Kasım 1899'da Kordofan'da öldürüldü, Ubeyyid 17 Aralık 1899'da işgal edildi. Künye ve Kordofan noktaları 24 Kasım 1899'a uzatıldı. KAPALI.
+- Ya'rubî imametinin kuruluşu: m-012187 1620 (kaynaksız) · TDV uman ve Miles I 1624 · Lorimer I/1 s. 400 1625. Seçilen 1624. KAPALI.
+- Cebrî hânedanının sonu: künye 1 Ocak 1524 · TDV cebriler 931 H. (29 Ekim 1524'te başlar). Hicrî yıl kuralıyla 29 Ekim 1524. KAPALI.
+- Portekiz'in Bahreyn'i alışı: atlas 1521 (yıl) · TDV cebriler Emîr Mukrin'in ölümünü 27 Temmuz 1521'e koyar ve Portekizlileri o sırada adada sayar. Adanın kendi günü okunmadı, yıl kaldı. AÇIK.
+- San'a'nın Eyyûbîlere geçişi: TDV hemdaniler 569 H. (1174) · künye maddesi 1175. Seçilen 1174. KAPALI.

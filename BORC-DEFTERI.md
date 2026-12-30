@@ -3671,3 +3671,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-ABI-OSMANLI-3012-5 (30.12.2026): Güney Dobruca fiilî devir: 17 köy ve Küçük Kaynarca’nın hangi bölgede (21/25/28.09, 01.10.1940) kaldığı okunmadı (Craiova Ek B haritası / L1-L3). m-018131 metnindeki "fiilî devir günü doğrulanmadı" cümlesi eskidi (çeviri borcu doğurmasın diye değiştirilmedi); m-943240 çevirisi yok.
 - [ ] B-ABI-OSMANLI-3012-6 (30.12.2026): Dömeke 1311-1394: 1388 sonu ve 1388-1394 Bizans dilimi doğrulanmadı. Miller 1908 s.346: 1393’te Sırp vali Chlapen elindeyken Bayezid aldı (atlas d: 1394-01-01). s.224: 1310 dolayında Katalanlar Dömeke’yi aldı; s.247: Fadrique dönemi. Hakem gerek: TIB 1 (Koder-Hild) ya da Loenertz; okunmadı. ÇELİŞKİ defterine aktarılacak.
 - [ ] B-ABI-OSMANLI2-3012 (30.12.2026): 121 AÇILAMADI merkez döneminden 80 doğrulandı (çoğu yıl düzeyinde), 1 değişti, 40 KALDI. 9 açık çelişki CELISKI-DEFTERI.md Ç-*-3012 (öncelik Ç-SAMAHI: 1733/1734, m-013446). Ayrıntı denetim/ABI-OSMANLI2-3012.md.
+
+## BORÇ — gezi-arap6 (MAC, 30.12.2026, dal gezi-arap6-3012)
+- Urfa, Birecik ve Nizip 1839-1840: Correspondence, Levant III (1841) Ekim 1840'ta Urfa'da 12-15.000 Mısır askeri, Kasım 1840'ta çekiliş yazar; başlangıç günü bulunamadı, `isg:` yazılmadı. Maraş ve Elbistan yazıldı.
+- Akabe ve Hakl: 1892 öncesi Mısır idaresi için atlasta nokta zinciri yok; el-Vech 1891'e kadar Mısır'a bağlandı.
+- Midyan'ın 1811 başlangıcı ve Yenbu'yla bağı beyanlı; noktanın kendi tanığı aranmadı.
+- Cîcîga 1875-1885: Paulitschke Mısır gücünün Harar çevresinde ve Zeyla yolunda olduğunu yazar, yer adı vermez; dokunulmadı.
+- Konya-Kütahya yolu 1833: Akşehir, Ilgın, İshaklı ve Ulukışla için Mısır işgali yazılı değil; elimizdeki metinlerde günleri bulunamadı.
+- Seyûn 1700-1848: Yâfiî reislerin künyesi yok; Kesîrî beyanlı yaklaşıklıkla kaldı (motor listesi).
+- Post-it #738 (Zemâr), #739 (Bahreyn doğusu ve Muharrak), #740 (Güney Irak 1914) gezi sahibini bekliyor.
