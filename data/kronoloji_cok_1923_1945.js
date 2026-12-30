@@ -1770,7 +1770,6 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Tanggu'da imzalanan Çin-Japon Mütareke Antlaşması Rehe savaşını bitirdi. Doğu Hebei'de Büyük Sur'un güneyinde askerden arındırılmış bir bölge kuruldu; Mançukuo sınırı fiilen Sur hattına oturdu.",
   kaynak:"FRUS 1936 c. IV d. 177 (3 Haziran 1936 tarihli belge) https://history.state.gov/historicaldocuments/frus1936v04/d177 : 31 Mayıs 1933'te Tangku'da imzalanan Çin-Japon Mütareke Antlaşması (özet)",
   ic_not_d:"Askerden arındırılmış bölgenin 'Doğu Hebei, Sur'un güneyi' konumu FRUS belgesinin bağlamından ve arama özetinden; sınırların ayrıntısı ölçülmedi." },
-
 { kimlik:"m-017901","toprak":true,  t:"1933-06-23",
   b:"Milletler Cemiyeti komisyonu Leticia'nın yönetimini devraldı",
   tur:"diplomasi",
@@ -1785,6 +1784,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kolombiya-Peru anlaşması uyarınca Perulu kuvvetler çekildi ve Leticia bir yıllığına Milletler Cemiyeti komisyonunun idaresine bırakıldı. Komisyon 19 Haziran'da ilk genel toplantısıyla kuruldu, 23 Haziran'da yönetimi fiilen devraldı; Cemiyet'in Batı Yarımküre'de bir toprağı doğrudan yönettiği ilk durumdu.",
   kaynak:"FRUS 1933 v04, belge 589 (Maslahatgüzar Dawson, Bogotá, 23 Haziran 1933) https://history.state.gov/historicaldocuments/frus1933v04/d589 (özet) · FRUS 1934 v04, belge 405 (Elçi Whitehouse, 19 Şubat 1934) https://history.state.gov/historicaldocuments/frus1934v04/d405 (özet)",
   ic_not_d:"Haritada: Leticia bu tarihten 19 Haziran 1934'e dek ne Peru ne Kolombiya — Cemiyet idaresi. Künye listesinde MC idaresi yok; kodlama koordinatörün kararı." },
+
 
 { kimlik:"m-017902","toprak":false,  t:"1933-07-14",
   b:"Yeni Parti Kurulmasını Yasaklama Kanunu: Almanya tek partili devlet oldu",
@@ -2107,7 +2107,6 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[38.9, -77.04],
   d:"Washington'da imzalanan İlişkiler Antlaşması, ABD'ye Küba'ya müdahale hakkı veren 22 Mayıs 1903 antlaşmasını yürürlükten kaldırdı; Küba'nın yarı-himaye statüsü sona erdi. Guantánamo deniz üssüne ilişkin kira hükümleri ise yürürlükte kaldı — haritada Guantánamo ABD üssü olarak sürer.",
   kaynak:"Avalon Project 'Treaty Between the United States of America and Cuba; May 29, 1934' https://avalon.law.yale.edu/20th_century/dip_cuba001.asp : md. I 1903 antlaşması kaldırıldı, md. III Guantánamo sürer (özet) · OH Good Neighbor https://history.state.gov/milestones/1921-1936/good-neighbor (özet)" },
-
 { kimlik:"m-017926","toprak":true,  t:"1934-06-19",
   b:"Leticia, Milletler Cemiyeti'nden Kolombiya'ya teslim edildi",
   tur:"toprak-kazanc",
@@ -2121,6 +2120,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[-4.21, -69.94],
   d:"Bir yıllık yetkisinin dolmasıyla Milletler Cemiyeti komisyonu Leticia toprağını Kolombiya makamlarına devretti. Teslim günü, Cemiyet'in görüşüyle komisyonun ilk toplantısının yıldönümü olan 19 Haziran olarak belirlendi; Leticia o tarihten beri Kolombiya'dadır.",
   kaynak:"Encyclopedia.com — 'Leticia Dispute' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/leticia-dispute (özet) · FRUS 1934 v04, belge 405 https://history.state.gov/historicaldocuments/frus1934v04/d405 (özet)" },
+
 
 { kimlik:"m-017927","toprak":false,  t:"1934-06-30",
   b:"Röhm tasfiyesi (Uzun Bıçaklar Gecesi): SA önderliği öldürüldü",

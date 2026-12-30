@@ -631,12 +631,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Oliver Cromwell'in ölümüyle yerine geçen oğlu Richard, ne orduyu ne siyasî kesimleri bir arada tutabildi; Protektörlük hızla çöktü. Çöküş, 1660'taki monarşinin restorasyonunun yolunu açtı.",
   kaynak:"Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Scribner/Gale), I. Gentles, «Cromwell, Oliver», encyclopedia.com https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/oliver-cromwell — «By the time he died (3 September 1658)» ; el-kitabi" },
 
-{ kimlik:"m-012625","toprak":true,  t:"1660-06-08", b:"Restorasyon — II. Charles Londra'ya döndü", tur:"hukumdar",
-  onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","hanedan","ingiltere","konu-siyasi","konu-hanedan"],
-  yer_id:"Londra",
-  ic_not_ham_gun:"GREGORYEN 8 Haziran 1660 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 29 Mayıs 1660 Jülyen/eski üslup · eski not: 29 Mayıs 1660 JÜLYEN (İngiliz eski takvimi; Gregoryen 8 Haziran 1660)", gun:"8 Haziran 1660 (Jülyen takvimiyle 29 Mayıs 1660)",
-  d:"On bir yıllık cumhuriyet deneyiminin ardından General Monck'un öncülüğüyle Parlamento, sürgündeki II. Charles'ı geri çağırdı; kral, otuzuncu doğum gününde büyük bir coşkuyla Londra'ya girdi. Restorasyon, monarşiyi ve Anglikan Kilisesi'ni yeniden kurumsal düzenin merkezine oturttu.",
-  kaynak:"Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Scribner/Gale), R. Hutton, «Charles II (England)», encyclopedia.com https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/charles-ii-england — «on his thirtieth birthday, 29 May 1660, when he entered London» ; el-kitabi" },
 
 { kimlik:"m-012630","toprak":false,  t:"1660-12-08", b:"Kraliyet Cemiyeti kuruldu", tur:"bilim",
   onem:5, dunya:3, kapsam:"ic", etiket:["bilim","ingiltere","konu-bilim"],
@@ -1967,18 +1961,6 @@ window.KRONOLOJI_INGILTERE = [
   onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","iskocya","ingiltere","konu-askeri"],
   yer_id:"",
   d:"İkinci Bağımsızlık Savaşı'nda III. Edward'ın kuvvetleri Edinburgh Kalesi'ni yeniden işgal edip tahkim etti.",
-  kaynak:"Wikipedia 'Edinburgh Castle' (1335) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" },
-
-{ kimlik:"m-008317","toprak":true,  t:"1341-01-01", b:"William Douglas Edinburgh Kalesi'ni İngilizlerden geri aldı", tur:"toprak-kazanc",
-  onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","iskocya","konu-askeri"],
-  yer_id:"",
-  d:"Liddesdale Lordu William Douglas, Edinburgh Kalesi'ni İngilizlerden geri aldı; İngiliz işgali altındaki İskoçya'nın merkezi yeniden İskoç eline geçti.",
-  kaynak:"Wikipedia 'Edinburgh Castle' (1341) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" },
-
-{ kimlik:"m-012544","toprak":true,  t:"1652-02-14", ic_not_takvim:"GREGORYEN 14 Şubat 1652 (Jülyen 4 Şubat; archontology.org 'Scotland and the Commonwealth': 'proclaimed ... at the Mercat Cross in Edinburgh on 4/14 Feb 1652'; CLAUDE.md Takvim; KASA SALI kuyruğu L2-227, KASA PAZAR 4 Kasım 2026)", b:"Birlik Teklifi (Tender of Union) Edinburgh'da ilan edildi — İskoçya Cromwell'in Commonwealth'ine katıldı", tur:"siyaset",
-  onem:3, dunya:1, kapsam:"dis", etiket:["siyaset","iskocya","ingiltere","konu-siyaset"],
-  yer_id:"",
-  d:"Dunbar ve Worcester'den sonra İskoçya askerî olarak boyun eğdi; Tender of Union Edinburgh mercat cross'ta ilan edildi. Birleşme ordonansı 12 Nisan 1654'te çıktı, 1660'a dek İskoçya İngiliz Commonwealth'inin parçası sayıldı.",
-  kaynak:"Wikipedia 'Scotland under the Commonwealth' https://en.wikipedia.org/wiki/Scotland_under_the_Commonwealth — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189] }
+  kaynak:"Wikipedia 'Edinburgh Castle' (1335) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" }
 
 ];

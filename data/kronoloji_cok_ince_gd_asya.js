@@ -277,7 +277,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 { kimlik:"m-016457","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1893-01-17", k:"siyasi",tur:"siyasi", b:"Kraliçe Liliuokalani devrildi — Hawaii Krallığı sona erdi",
   gun:"17 Ocak 1893", yer:"Honolulu", yer_id:"Honolulu", kisiler:"Liliuokalani, Sanford Dole",
   ic_not_ham_d:"Amerikalı iş adamlarından oluşan Emniyet Komitesi ve Amerikan denizcilerinin desteğiyle Kraliçe Liliuokalani tahttan indirildi; geçici hükûmet kuruldu ve Amerika ile ilhak için müzakere etti. Hawaii 1894'te Cumhuriyet, 1898'de Amerikan ilhakıyla (künye bitişi) Birleşik Devletler toprağı oldu.", d:"Amerikalı iş adamlarından oluşan Emniyet Komitesi ve Amerikan denizcilerinin desteğiyle Kraliçe Liliuokalani tahttan indirildi; geçici hükûmet kuruldu ve Amerika ile ilhak için müzakere etti. Hawaii 1894'te Cumhuriyet, 1898'de Amerikan ilhakıyla Birleşik Devletler toprağı oldu.",
-  kaynak:"Noenoe K. Silva, Aloha Betrayed: Native Hawaiian Resistance to American Colonialism (Duke UP, 2004) · Lilikalā Kameʻeleihiwa. Sayfa verilmedi.",
+  kaynak:"Noenoe K. Silva, Aloha Betrayed: Native Hawaiian Resistance to American Colonialism (Duke UP, 2004) · Lilikalā Kameʻeleihiwa. Sayfa verilmedi. · Public Law 103-150, 23 Kasım 1993, 107 Stat. 1510 (govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf) — «on the afternoon of January 17, 1893, a Committee of Safety … deposed the Hawaiian monarchy and proclaimed the establishment of a Provisional Government» [EŞ MADDE m-028408]",
   taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
 // ── RYUKYU KRALLIĞI ────────────────────────────────────────────────
