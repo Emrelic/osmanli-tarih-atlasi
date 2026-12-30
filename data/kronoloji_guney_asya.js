@@ -328,10 +328,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Racput — Çevhân] Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu.", ic_not_d:"yer_id boş: Ranthambor atlasın yerleşim kayıtlarında yok.",
   kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\"" },
 
-{ kimlik:"m-007916","toprak":true,  taraflar:["racput"], t:"1303-08-26", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 703/1303 — yıl teyitli; gün sınıra bağlı (yerleşim kırılması) olduğu için korunur (KASA SALI kuyruğu, KASA 4 Kasım 2026)", b:"Çitor Kalesi Alâeddin Halacî'nin eline geçti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","kusatma","toprak-kayip","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
-  d:"[Racput — Guhila/Mevâr] Racputana'nın en güçlü kalesi, aylarca süren kuşatmanın sonunda düştü ve sultan kaleyi oğlu Hızır Han'a verdi. Çitor'un ilk düşüşü, Mevâr'ın siyasî merkezini kaybettiği ve yeniden kuruluşunu dağlarda arayacağı uzun bir dönemi başlattı.",
-  kaynak:"V. A. Smith, The Oxford History of India (1919), https://archive.org/details/oxfordhistoryofi00smituoft · J. Tod, Annals and Antiquities of Rajasthan, c. I (ed. W. Crooke, 1920), https://archive.org/details/annalsantiquitie01todj (19.12.2026 okundu). Kaynağın verdiği: 1303 [yalnız yıl teyitli; gün teyitsiz]", ic_not_kaynak:"(`citor` 302)" },
 
 { kimlik:"m-007994","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1311-01-01", b:"Calor'un düşmesiyle Racputana'nın batı direnişi kırıldı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"",
@@ -668,10 +664,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Manipûr — Ningthouca] Manipûr'un doğusundaki verimli vadi, İngiliz hakemliğiyle Burma'ya devredildi ve karşılığında krallığa yıllık ödeme bağlandı. Sınır çizen tarafın kendisi olmadığı bir kararla toprak kaybetmek, tâbi devlet olmanın bedeliydi.", ic_not_d:"yer_id boş: Kabav vadisi atlasın kayıtlarında yok.",
   kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Cession of Kabaw Valley, 1834': Grant ve Pemberton 9 Ocak 1834'te Kabaw'i Ava'ya devretti" },
 
-{ kimlik:"m-016434","toprak":false,  taraflar:["manipur"], t:"1891-03-24", b:"Saray darbesi İngiliz müdahalesini tetikledi", tur:"kriz", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-016434","toprak":false,  taraflar:["manipur"], t:"1891-03-24", b:"İngiliz birliklerinin İmphâl baskını Manipûr Savaşı'nı başlattı", tur:"kriz", onem:4, dunya:2, kapsam:"ic",
   etiket:["darbe","kriz","darbe-siyasi","konu-siyasi","konu-darbe","konu-imar"], yer_id:"İmphâl (Manipûr)",
-  d:"[Manipûr — Ningthouca] Tikendracît Singh'in kardeşi Surçandra'yı tahttan indirmesi üzerine İngiliz mukimi duruma el koymak istedi; görüşme çatışmaya döndü ve baş komiser dahil beş İngiliz görevlisi öldürüldü. Küçük bir saray meselesi, bir savaşa dönüştü.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Manipur», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Manipur (19.12.2026 okundu). Kaynağın verdiği: Mart 1891: Quinton Manipur'a yürüdü, Quinton ve dört görevli öldürüldü; saray darbesi 1890 [yalnız yıl ve ay teyitli; gün teyitsiz]" },
+  d:"[Manipûr — Ningthouca] Eylül 1890'daki saray darbesinde Mihrace Surçandra tahtını bırakıp ülkeden ayrıldı, kardeşi Kulaçandra tahta geçti. İngilizler darbenin güçlü adamı veliaht Tikendracît Singh'i tutuklayıp sürmek istedi ve 24 Mart 1891 sabahı evini bastı. Gün boyu süren çatışmanın ardından Assam Baş Komiseri Quinton ve yanındaki İngiliz görevliler sarayda öldürüldü.",
+  kaynak:"Jyotirmoy Roy, History of Manipur (Calcutta: Firma K. L. Mukhopadhyay, 1958), s.120-121 (Eylül 1890 darbesi), s.134-138 (24 Mart 1891 baskını ve idamlar)" },
 
 { kimlik:"m-016435","toprak":true,  taraflar:["manipur"], t:"1891-04-23", b:"Khongcom Muharebesi: Manipûr direnişi kırıldı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"İmphâl (Manipûr)",
