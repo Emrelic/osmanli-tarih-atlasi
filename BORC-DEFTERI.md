@@ -3971,3 +3971,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-KAYNAK-TEMIZLIK-3012-11 (30.12.2026): m-013938 gezi-gda3-3012 dalında kronoloji_cok_guney_amerika.js içinde de encyclopedia.com'a dayanıyor; buradaki değişikliğin aynısı (Souza Torres 2003, 1 Ekim 1777) orada yapılmadı.
 - [ ] B-KAYNAK-TEMIZLIK-3012-12 (30.12.2026): Andrusovo 30 Ocak’ın Jülyen olduğunu iki günüyle veren kaynak okunmadı.
 - [x] B-KAYNAK-TEMIZLIK-3012-13 (30.12.2026): Andrusovo ikizleri birleşti: m-012691, m-012693, m-012694 → m-012696; m-012697 (Sağ Yaka) ayrı kaldı. kronoloji_sira.json ve paketler birleştirmede yeniden üretilmeli; m-012696 metni değişti, çeviri bekler.
+## B-GEZI-KOMSU-3012 — komşu gezisinden açık kalanlar (dal gezi-komsu-3012, 30.12.2026)
+
+- [ ] B-GEZI-KOMSU-3012-1: II. József'in reformlarını geri alması bir kartta 28 Ocak 1790, ötekinde 30 Ocak 1790. Gün okunmadı.
+- [ ] B-GEZI-KOMSU-3012-2: Guastalla'nın Parma'ya geçiş günü: atlas 18.10.1748 (Aachen antlaşmasının günü) yazıldı; fiilî devrin günü okunmadı.
+- [ ] B-GEZI-KOMSU-3012-3: Ülgün (Bar ile birlikte) 1571'de Temmuz mu Ağustos mu: kaynaklar ayrışıyor; ayrıntı denetim/GEZI-KOMSU-3012.md.

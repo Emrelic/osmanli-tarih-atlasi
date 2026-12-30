@@ -287,7 +287,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"15 Kasım 1715'te Anvers'te imzalanan Üçüncü Bariyer Antlaşması, Avusturya Hollandası'ndaki Namur, Tournai, Ypres, Menen, Veurne, Warneton ve Dendermonde'de Hollanda garnizonlarını güvenceye aldı ve masrafını Avusturya Hollandası'na yükledi.",
   kaynak:"Britannica «Barrier Treaty»; Wikipedia «Barrier Treaties» · ikincil kaynak" },
 
-{ kimlik:"m-014114",yer_id:"Hoogstraten",  t:"1789-10-24", b:"Brabant Devrimi başladı — Avusturya Hollandası'nda ayaklanma", tur:"isyan",
+{ odak_yer:["Brüksel"], kimlik:"m-014114",yer_id:"Hoogstraten",  t:"1789-10-24", b:"Brabant Devrimi başladı — Avusturya Hollandası'nda ayaklanma", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","konu-siyasi","benelux"],
   devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi","habsburg"], yer_id:"",
   gun:"24 Ekim 1789",

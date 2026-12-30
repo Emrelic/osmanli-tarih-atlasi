@@ -41,7 +41,7 @@ window.KRONOLOJI_VENEDIK_MORA_1684_1718 = [
 
 { kimlik:"m-038864","toprak":false,  t:"1687-09-21", devlet:"venedik", devletler:["venedik","osmanli"], b:"Morosini Atina'yı kuşattı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","konu-askeri"],
-  d:"21 Eylül 1687'de Francesco Morosini komutasındaki Venedik kuvvetleri Atina'yı kuşattı; kuşatma sırasında Akropolis'teki Parthenon'da barut deposu patladı (26 Eylül, atlasta kayıtlı).",
+  d:"21 Eylül 1687'de Francesco Morosini komutasındaki Venedik kuvvetleri Atina'yı kuşattı; kuşatma sırasında Akropolis'teki Parthenon'da barut deposu patladı (26 Eylül).",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Atina» (islamansiklopedisi.org.tr/atina) — «21 Eylül 1687’de Francesco Morosini idaresindeki Venedikliler Atina’yı kuşattıklarında»",
   ic_not:"Tek akademik kaynak (TDV). Gregoryen. Atlasta Parthenon patlaması 1687-09-26 (m-012901/-02) ve Atina'nın 1688-04-08 bırakılışı (m-012916) kayıtlıdır; bu madde kuşatmanın başlangıcıdır." },
 
@@ -59,7 +59,7 @@ window.KRONOLOJI_VENEDIK_MORA_1684_1718 = [
 
 { kimlik:"m-038869","toprak":false,  t:"1693-05-26", devlet:"venedik", devletler:["venedik","osmanli"], b:"Doge Morosini filonun başında Venedik'ten yeniden denize açıldı", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","konu-askeri"],
-  d:"25 Kasım 1692'de dördüncü kez kaptan-ı derya seçilen Morosini 26 Mayıs 1693'te Venedik'ten denize açıldı (DBI hedefi bu cümlede belirtmez).",
+  d:"25 Kasım 1692'de dördüncü kez kaptan-ı derya seçilen Morosini 26 Mayıs 1693'te Venedik'ten denize açıldı.",
   kaynak:"AÇILDI/OKUNDU: Treccani, DBI «Morosini, Francesco» — «Era il 25 novembre 1692, salpò da Venezia il 26 maggio 1693»",
   ic_not:"Tek kaynak (DBI). Gregoryen. 25 Kasım 1692 seçim günü ayrı madde yazılmadı (aynı cümlede; yalnız bağlam)." },
 

@@ -815,10 +815,10 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   ic_not:"KAYNAK-1223 (hakem): eski gün 1746-01-01 (yıl yer tutucusu). 1746-04-03 askerî işgal, 1746-09-04 devir (madde devri anlatır). Ölüm günü: DBI 15 Ağustos, Affò ve EI 16 Ağustos; İmparatorluk Konseyi teslim alışı haksız bulmuştur (Affò s. 93). BAĞIMSIZLIK BEYANI: EI maddesi büyük olasılıkla Affò geleneğine dayanır (gösterilemedi); 4 Eylül için Affò'dan bütünüyle bağımsız ikinci tanık bulunamadı.",
   kaynak:"I. Affò, Istoria della città e ducato di Guastalla, c. IV (1787), s. 92-93, https://archive.org/details/istoriadellacitt04affi · Enciclopedia Italiana (1933) «Guastalla» (Cottafavi, Boselli, Longhena), https://www.treccani.it/enciclopedia/guastalla_(Enciclopedia-Italiana)/ · R. Tamalio, DBI 57 (2001) «Gonzaga, Giuseppe Maria» (3 Nisan işgali)" },
 
-{ kimlik:"m-013615","toprak":true,  t:"1748-01-01", kesinlik:"yil", devlet:"parma", devletler:["parma","habsburg"], sinir_id:"",
+{ kimlik:"m-013615","toprak":true,  t:"1748-10-18", ic_not_t:"1748: Aachen antlaşması 18 Ekim 1748 (duc de Broglie, «Paix d’Aix-la-Chapelle», fr.wikisource).", kesinlik:"yil", devlet:"parma", devletler:["parma","habsburg"], sinir_id:"",
   b:"Aachen Antlaşması — Guastalla Parma ve Piacenza Dükalığı'na katıldı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Guastalla",
   etiket:["konu-siyasi","parma","avusturya"],
-  d:"Avusturya Veraset Savaşı'nı bitiren 1748 Aachen Antlaşması Guastalla'yı Bourbon Felipe'ye verilen Parma ve Piacenza Dükalığı'na kattı. Guastalla 8 Ocak 1848'de Modena Dükü'ne devredilene kadar Parma'da kaldı. Kaynak yılı veriyor.",
+  d:"Avusturya Veraset Savaşı'nı bitiren 1748 Aachen Antlaşması Guastalla'yı Bourbon Felipe'ye verilen Parma ve Piacenza Dükalığı'na kattı. Guastalla 8 Ocak 1848'de Modena Dükü'ne devredilene kadar Parma'da kaldı.",
   kaynak:"Treccani «Guastalla»" },
 
 { kimlik:"m-015432","toprak":true,  t:"1848-01-08", devlet:"ferrara", devletler:["ferrara","parma"], sinir_id:"",

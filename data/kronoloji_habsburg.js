@@ -120,10 +120,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Ferdinand ile Zápolya János arasında yapılan anlaşma, Macaristan'ı iki kral arasında paylaştırdı ve Zápolya'nın ölümünden sonra tacın Habsburglara geçmesini öngördü. Anlaşma tutmadı; Zápolya'nın oğlunun doğması Budin'in Osmanlı eline geçmesine giden krizi başlattı.",
   kaynak:"gün komşudan: kronoloji_macaristan.js · akademik: Engel (2001), s. 364-365 (Nagyvárad Antlaşması, 24 Şubat 1538) — TDV bu anlaşmayı müstakil maddede işlemiyor; önceki yıl damgası (1538-01-01) KRONO-ORTA-AVRUPA-0929 ile komşu günüyle değiştirildi", yer_id:"Varad (Oradea)" },
 
-{ kimlik:"m-011076","toprak":true,  t:"1541-08-29", b:"Budin'in fethi — Macaristan üçe bölündü", tur:"bolunme", onem:4, dunya:3, kapsam:"dis", yer_id:"Aquincum-Óbuda-Pest",
-  etiket:["askeri","toprak-kayip","konu-askeri","konu-siyasi"],
-  d:"Budin'in Osmanlı idaresine geçmesiyle Macaristan üç parçaya ayrıldı: Osmanlı Macaristanı, kuzey-batıda Habsburg Kraliyet Macaristanı ve tâbi Erdel. Bu bölünme 1699'a kadar sürdü ve Habsburg siyasetinin merkezine Macaristan'ı geri alma hedefini yerleştirdi.", ic_not_d:"eski kaynak: devletler.js `habsburg` künyesinden devralındı · ⚠️ GÜN DOĞRULANMADI (mevcut künyenin tarihidir, bu oturumda bağımsız kaynakla sınanmadı)",
-  kaynak:"TDV suleyman-i: ordu 26 Ağustos 1541'de Budin önüne vardı, padişah 2 Eylül'de şehre girdi · budin: eyalet 948/1541 — 29 Ağustos günü bu iki maddede YOK" },
 
 { kimlik:"m-011133","toprak":false,  t:"1547-01-01", gun:"Haziran 1547 (TDV ay verir, gün vermez)", b:"İstanbul Mütarekesi — Habsburg'un vergi karşılığı barışı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"İstanbul",
   etiket:["diplomasi","konu-diplomasi","konu-ekonomi"],
@@ -292,10 +288,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Papalığın aracılığıyla Habsburg, Lehistan ve Venedik Osmanlı'ya karşı ittifak kurdu; Rusya 1686'da katıldı. Habsburg ilk kez Osmanlı'ya karşı çok cepheli ve sürekli bir koalisyonun içindeydi.",
   kaynak:"Wien Geschichte Wiki, 'Johann Sobieski', https://www.geschichtewiki.wien.gv.at/Johann_Sobieski — Kutsal Lig Sobieski, Leopold I, Papa XI. Innocentius ve Venedik arasında 27 Mart 1684'te kuruldu", yer_kon:[48.3069,14.2858] },
 
-{ kimlik:"m-012878","toprak":true,  t:"1686-09-02", b:"Budin'in geri alınışı", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Aquincum-Óbuda-Pest",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Yüz kırk beş yıllık Osmanlı idaresinden sonra Budin imparatorluk ordusunun eline geçti. Avusturya ve Macar anlatılarında bu, Macaristan'ın geri alınışının simgesel anıdır; 1541'de açılan defterin kapanışıdır.",
-  kaynak:"TDV `budin` (gövdesi okundu): \"1686'da muazzam bir ordu kalenin muhasarasına başlayıp şiddetli savaşlardan sonra 2 Eylül'de yapılan genel hücum sonunda Budin zaptedildi ve Osmanlı hâkimiyeti sona erdi\" — GÜN DOĞRULANDI · TDV `avusturya`" },
 
 { kimlik:"m-012897","toprak":false,  t:"1687-08-12", b:"İkinci Mohaç (Harşan) zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Mohaç",
   etiket:["askeri","konu-askeri"],
@@ -317,10 +309,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Savoyalı Prens Eugen, Tisa'yı geçmekte olan Osmanlı ordusunu Zenta'da imha etti. TDV bu yenilginin Osmanlı'yı barışa mecbur ettiğini yazar; Avusturya anlatısında ise Eugen'in efsanesi ve imparatorluğun büyük güç hâline gelişi buradan başlar.",
   kaynak:"TDV `avusturya`: \"Osmanlı ordusunun Zenta'daki mağlûbiyeti (1697), nihayet Türkler'i kayıplarını sineye çekecek bir barışa mecbur\" etti · TDV `zenta` slug CANLI", ic_not_kaynak:"depo savaslar.js (1697-09-11)", yer_kon:[45.93,20.09] },
 
-{ kimlik:"m-013050","toprak":true,  t:"1699-01-26", b:"Karlofça Antlaşması — Macaristan'ın Habsburg'a geçişi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
-  d:"Antlaşmayla Macaristan ve Erdel Habsburg'a bırakıldı; iki yüz yıllık savaşın toprak hesabı kesin biçimde kapandı. TDV bunu Osmanlı-Avrupa ilişkilerinde bir dönüm noktası, gücün Avusturya ve Rusya'ya devri diye anlatır. Habsburg açısından ise imparatorluk, Tuna havzasında büyük bir toprak devleti hâline geldi.",
-  kaynak:"TDV `avusturya`: \"bu antlaşmayla gerileyen Osmanlı gücü yerini Avusturya ve Rusya'ya bırakmıştır\" · TDV `karlofca` slug CANLI", ic_not_kaynak:"depo savaslar.js (1699-01-26)", yer_id:"Varadin (Petrovaradin)" },
 
 // ══════════════════════════════════════════════════════════════════
 // IV. BÜYÜK GÜÇ VE VERASET MESELESİ (1700-1740)
@@ -360,10 +348,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Prens Eugen Belgrad'ı aldı; kale, Habsburg için Tuna'nın güneyine açılan kapıydı. Avusturya halk belleğinde bu sefer, Eugen'i konu alan türküler ve baskılarla uzun süre yaşadı.",
   kaynak:"TDV `avusturya`: \"Belgrad tekrar Avusturya'nın eline geçmiştir\" · TDV `belgrad` slug CANLI", ic_not_kaynak:"depo savaslar.js (1717-08-18)" },
 
-{ kimlik:"m-013279","toprak":true,  t:"1718-07-21", b:"Pasarofça Antlaşması — imparatorluğun en geniş sınırı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Tımışvar, Belgrad, kuzey Sırbistan ve Küçük Eflak Habsburg'a bırakıldı. İmparatorluğun güneydoğudaki sınırı tarihindeki en uzak noktaya ulaştı; bu genişleme yirmi bir yıl sürecekti.",
-  kaynak:"TDV `avusturya`: \"Tımışvar ve Belgrad Avusturya'ya bırakılmakta\" · TDV `pasarofca-antlasmasi` slug CANLI · TDV `temesvar` slug CANLI", ic_not_kaynak:"depo savaslar.js (1718-07-21)", yer_kon:[44.62,21.19] },
 
 { kimlik:"m-013292","toprak":false,  odak_yer:["Viyana","Prag","Bratislava"], t:"1720-01-01", b:"Pragmatik Yaptırım'ın eyalet meclislerince kabulü", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["anayasa","diplomasi","konu-idari","konu-diplomasi","konu-islahat","konu-hukuk"],
@@ -384,10 +368,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Belgrad'ın hemen güneydoğusundaki bozgun, kalenin savunulamayacağını gösterdi ve barış görüşmelerini kaçınılmaz kıldı.",
   kaynak:"depo savaslar.js (1739-07-22)", yer_kon:[44.67,20.72], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-79) KISMEN, tek kaynak, çift teyit YOK: 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; \"22\" açıkça görülmedi); Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
-{ kimlik:"m-013537","toprak":true,  t:"1739-09-18", b:"Belgrad Antlaşması — Pasarofça kazançlarının kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Avusturya, Pasarofça'da kazandığı yerleri ve Belgrad'ı geri verdi. Tuna'nın güneyindeki Habsburg genişlemesi burada durdu ve bir daha kalıcı biçimde aşılamadı.",
-  kaynak:"TDV `avusturya`: Avusturya \"Pasarofça'da kazandığı yerleri…ve Belgrad'ı geri vermiştir\"", ic_not_kaynak:"depo savaslar.js (1739-09-18)" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. MARIA THERESIA VE II. JOSEPH (1740-1790)
