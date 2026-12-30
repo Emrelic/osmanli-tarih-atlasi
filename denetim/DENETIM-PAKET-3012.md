@@ -290,3 +290,92 @@ Düzeltme önerileri (girişi durdurmaz):
 3. Drivasto 1396-04-14: antlaşma metni Drivast'ı saymıyor (Premović s. 110); gün yıl düzeyine inebilir.
 4. m-943240 kaynakları ve Urfa "1251" yılı ikinci bir gözle okunmalı (bu turda ölçülmedi).
 Borç: TDV ve Iranica'ya dayalı birimler (Ereğli, Beri, Goris, Şamahı) bu denetimde açılmadı; AÇILAMADI, yok değil.
+
+
+# D · abi-osmanli3-3012 = 350e7ed3a (yazan: Opus, KASA bildirimi)
+
+Aralık: b463ff054..350e7ed3a (2 commit: a22f27018, 350e7ed3a; birleştirme yok). **Ölçüm: bu dal `origin/birlesik-3012`
+76507609a içinde DEĞİL** (`merge-base --is-ancestor` olumsuz); hüküm dalın kendisi içindir.
+Evren: **164 birim** = 156 dönem dilimi (98 yalnız kaynak/not, 24 yeni dilim ya da sahip, 22 gün, 4 yeni `d:`, 4 `d:` günü,
+4 `d:` kaynağı; 49 yer) + 6 madde (m-954004, -005, -006, -007, -008, m-024467) + 2 künye ucu (Ahaya 1432, Çobanlı 1360).
+21-200: rastgele 20, eşik ≤1. Tohum 30122026; çekiliş kaynak açılmadan önce yapıldı. `denetle` koşturulmadı.
+
+Okunan kaynaklar (curl, başlıksız, 200): P. Wing, The Jalayirids (2016; OAPEN kopyasının archive.org düz metni,
+oapen-20.500.12657-30061) · Nesirov, SUTAD 42 (dergipark 402523) · Bıyık (106327) · Serdaroğlu, Vakanüvis 3 (555430) ·
+Bilgili, Ermeni Araştırmaları 53 (638569) · Bilge, Vakanüvis 2 (368079) · Özgüdenli 2003 (782523) · Məmmədova 2024 (4309242) ·
+Hocaoğlu, Cihannüma II/1 (265577) · Miller 1908 (archive.org düz metni) · Office of the Historian (Yugoslavya) · C'de okunan
+HE «Bugarska».
+Açılmayan: Kocakaplan 2007 ve Akyıldız 2012 (notta yalnız "katalog.marmara.edu.tr", adres eksik; aranmadı) · Sahillioğlu,
+Belleten 1990 (adres yok) · Basciani 2009, Kanitz 1904, Rodd 1907, LoC (bu turda denenmedi) · Jireček 1891 (archive.org metni
+açıldı, Fraktur OCR'ı bozuk; s. 134 cetveli doğrulanamadı) · OAPEN ve DOAB arama uçları 403 (aşılmadı). TDV/Iranica'ya istek yok.
+
+## Rastgele (20 etkin; 23 çekildi)
+
+| # | Birim | Kaynakta ne var | Sınıf |
+|---|---|---|---|
+| 1, 3, 5, 9 | Yuper, Oreshene, Zvŭnartsi, Zavet 1990-11-15 | Dal "köy adıyla bağ arandı, bulunamadı; 15.11.1990 okunan metinlerde yok" beyanını ekledi. Jireček cetveli doğrulanamadı (OCR) | BEYANLI |
+| 2, 14, 16 | Meğri, Gavar, Kapan 1281 → 1338-07-16 ilhanli [gün] | Wing s. 85-86: "at Aladagh on 27 Dhū al-Hijja 738/16 July 1338, Shaykh Hasan Jalayir retreated, and his forces were defeated". Yer adıyla yok (beyan var) | BEYANLI |
+| 4, 10 | İcevan, Goris 1357 altinorda [yeni] | Wing: "Jochid invasion of Azarbayjan in 758/1357"; Nesirov: "57'de Tebriz'i zaptedip Melik Eşref'i öldürmüştü". Yer adıyla yok (beyan var). Not: Wing'e göre Birdi Beg kısa sürede ayrıldı ve boşluğu Ahi Cuk doldurdu; 1357-58'in tamamı Altın Orda değil | BEYANLI |
+| 6 | Yeğegnadzor `d:` 1583 | Bilge: "97 köy ve 3 mezradan meydana gelen Dereleyez" Nahçıvan'ın nahiyeleri arasında; merkez Revan bırakıldı (beyan var) | BEYANLI |
+| 7, 17 | Gradnitsa, Zheglartsi (Küçük Kaynarca → Silistre) | Bağ kaynağı Kocakaplan/Akyıldız açılamadı (adres eksik) | AÇILAMADI |
+| 8 | Eleusis 1388-05-02 atina-dukaligi | Miller'da Eleusis Atina ülkesinde anılır (metinde var); günler C'de Treccani'den doğrulandı | BEYANLI |
+| 11 | m-954004 Arran 1360 | Wing s. 105-106: Şaban 759/Ağustos 1358 savaşı ve Üveys'in Tebriz'e girişi; "'Ali Piltan was routed … on 27 Safar 760/28 January 1359"; bahar 1359 Muzafferî; "Akhi Jūq was captured and executed … Thus, by 761/1360, the Jalayirids … had united Azarbayjan and Iraq". Nesirov: 29 Ocak 1359 (fark `ic_not_d`'de) | VAR |
+| 12, 20 | Samuilovo, Prilep 1990 | Hocaoğlu: "Çukurova Прилеп (Prilep)", "Самуилово (Samuilovo)" metinde var; gün beyanı aynı | BEYANLI |
+| 13 | Ahaya künyesi 1430 → 1432 | Miller s. 391-392: "reserving for himself nothing except the family barony of Kyparissia and the title of prince. The wedding took place … January 1430 … Two years later the last Prince of Achaia died"; "Thus, in 1432 … the whole peninsula was Greek" | VAR |
+| 15, 19 | Negotin, Majdanpek 1945-11-29 | Office of the Historian: "In 1946, Yugoslavia became a socialist federation of six republics"; 29.11.1945 yok (beyan var). Kanitz açılmadı; not zaten "yanlış merkez" beyanı | BEYANLI |
+| 18 | Altınköprü `d:` 1534 (Kerkük → Erbil) | Sahillioğlu, Belleten 1990 açılamadı (adres yok) | AÇILAMADI |
+| y1, y3 | Donji Milanovac, Kladovo 1918-12-01 | Office of the Historian: "Kingdom of Serbs, Croats, and Slovenes in December 1918" (ay; beyan var) | BEYANLI |
+| y2 | Vazovo 1913 | "bağ arandı, bulunamadı" beyanı; 10.08.1913 HE Bugarska'da var | BEYANLI |
+
+Sayım (20 etkin): VAR 2 · BEYANLI 18 · BEYANSIZ 0 · YANLIŞ 0 · AĞIR 0 · AÇILAMADI 3/23 (%13).
+
+## Hedefli (koordinatörün zorunlu listesi)
+
+- **Versec / Temeşvar 13.10.1716:** Bıyık: "Temeşvar Sancağı'na bağlı Pançova, Çakova, Vireşçe … kazaları" aynen var; merkez
+  düzeltmesi tutuyor. 13 Ekim Temeşvar'ın teslim günü (m-013258), Versec'in kendi günü yok: beyanlı. BEYANLI.
+  Ek: Lippa 27 → 30 Temmuz 1552: Serdaroğlu s. 309 "27 Temmuz 1552 tarihinde Tımışvar Kalesi, ardından 30 Temmuz'da Lipova
+  Kalesi Osmanlı idaresine girmiştir" aynen. VAR.
+- **Kapan-Meğri-Goris 1724-35:** Bilgili s. 120: "Mayıs 1724'de ele geçirilen Hoy, Karadağ ve Kapan livalarının mufassal
+  defteridir", nahiyeler arasında "Macirî … ve Zengezûr"; Özgüdenli: Kapan livası "Nahiye: 12 … 282" (TD 911). Başlangıç
+  ayı kaynakta (gün 6 Mayıs m-013367'den, bu turda sınanmadı); **bitiş 1735-06-19 Nahçıvan'dan çıkarım**, notta "KOMŞUDAN"
+  ve Ç-KAPAN-1724-3012 ile beyanlı. Goris adıyla yok (KISMEN beyanı var). BEYANLI.
+- **Yeğegnadzor 1724-1828:** Bilgili: "Sisyan ve Dere Alakes nahiyeleri" Nahçıvan livasında (1727); Məmmədova: "Keşişkənd
+  kəndi Dərələyəz nahiyəsinin mərkəzi", Nahçıvan hanlığı Rus işgalinden sonra Nahçıvan eyaleti (1831). 1724-35 dilimi
+  BEYANLI. **1747-1828 nahcivan-hanligi dilimi iki uçtan çıkarımdır** (1727 Osmanlı livası ve 1831 Rus eyaleti); hanlık
+  dönemini doğrudan gösteren cümle okunan iki kaynakta yok ve notta "BEYANLI YAKLAŞIKLIK" ibaresi bu dilimde yazılmamış.
+  Sınıf: BEYANSIZ (hafif; çıkarım kaynaklı ama adı konmamış). Örneklem dışı.
+- **Gence / Berde / İcevan 1358-60 Ahicuk:** Wing ve Nesirov alıntıları tutuyor (yukarıda #11). Nesirov: "Çobanîler'den Emîr
+  Ahicuk Arran ve Yukarı Karabağ'ı zaptederek". İki ince nokta: (a) Wing Ahi Cuk'u hanedan üyesi değil, "a former amir of
+  Malik Ashraf who had entered the service of Jani Beg" diye tanıtır; (b) Wing'de 1359 kışı sonunda "returned to power in
+  Azarbayjan", yani Tebriz dahil; atlas dönemi yalnız Arran'da gösteriyor (künye notunda beyanlı). BEYANLI.
+- **Çobanlı künyesi 1357 → 1360:** Wing: "by 761/1360 … eliminated … Akhi Jūq and the supporters of Malik Ashraf Chūbānī";
+  ayrıca Melik Eşref'in oğlu Timurtaş'ın 761/1360'ta idamı "marked the end of any Chubanid revival". Uzatma kaynaklı. VAR.
+  Künyenin `ozet`i hâlâ "1357'ye dek" diyor ve Iranica notunu taşıyor: metin uçla çelişir (düzeltilmeli).
+- **Ahaya künyesi 1432:** VAR (#13). m-024467 kaynağında "Britannica" atfı duruyor (dal maddenin `b`'sini değiştirdi, atfı
+  bıraktı); Emre'nin 25.12 kararına göre kalkmalı. Damala 1391 (m-954006): Miller 1391 listesi "the barons of Arkadia and
+  Chalandritza; and the Archbishop of Patras" aynen; yıl "en geç" sınırı ve sahip çıkarımı beyanlı. BEYANLI. Rodd açılmadı.
+- **Küçük Kaynarca'nın 6 köyü → Silistre** (Enevo, Gradnitsa, Grancharovo, Nova Kamena, Okorsh, Zheglartsi): dayanak
+  Kocakaplan 2007; **AÇILAMADI** (notta yalnız alan adı var, belge adresi yok). Not kendi beyanıyla "dilim günleri iki
+  merkezde aynıdır": harita ve gün değişmiyor; "eski ad-yeni ad eşlemesi GeoNames'ten, akademik teyidi yok" beyanı var.
+- **Yapı:** değişen 11 `data/*.js` uç durumunda `node --check` temiz; Ç-ARRAN-1358-3012 ve Ç-KAPAN-1724-3012 defterde.
+
+## Hüküm D: GİRER, ŞARTLI
+
+Rastgele örneklemde YANLIŞ/BEYANSIZ 0 (eşik ≤1), AĞIR yok, AÇILAMADI %13. Zorunlu hedeflerin beşi kaynakta tutuyor; şart
+hedefli bulgulardan doğuyor.
+Birleşmeden önce düzeltilecek (yazana döner):
+1. Yeğegnadzor 1747-1828 nahcivan-hanligi: nota "BEYANLI YAKLAŞIKLIK: 1727 ve 1831 uçlarından çıkarım" yazılmalı ya da
+   hanlık dönemini gösteren kaynak eklenmeli.
+2. Çobanlı künyesinin `ozet`i yeni uçla (1360) hizalanmalı; m-024467'den Britannica atfı kalkmalı.
+3. Kocakaplan 2007, Akyıldız 2012 ve Sahillioğlu 1990 atıflarına açılabilir adres ya da tam künye yazılmalı (bugün
+   denetlenemiyor).
+Öneri (girişi durdurmaz): Altın Orda 1357-58 dilimi ile Ahi Cuk'un 1357-58 Tebriz hâkimiyeti (Wing s. 104-105) arasındaki
+fark CELISKI-DEFTERI'ne not edilmeli; Jireček s. 134 ve Basciani s. 161, 167 ikinci gözle okunmalı.
+Borç: D'de açılmayan kaynaklar yukarıda; "denenmedi" ile "açılamadı" ayrı yazıldı.
+
+# Genel notlar (DENETÇİ-2)
+
+- Önceki örneklem raporlarına (denetim/ORNEKLEM-3012.md, ORNEKLEM-BALKAN-TDV-3012.md) en sonda yalnız başlık düzeyinde
+  bakıldı; hükümler onlardan bağımsız verildi, karşılaştırma yapılmadı.
+- Dört evrende AĞIR bulgu yok. Hükümler: A GİRER, ŞARTLI · B GİRER, ŞARTLI · C GİRER · D GİRER, ŞARTLI.
+- Hiçbir veri, not, defter değiştirilmedi; dal itilmedi; tarayıcı açılmadı; alt ajan kullanılmadı.
