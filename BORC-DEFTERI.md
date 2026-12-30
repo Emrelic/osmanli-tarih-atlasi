@@ -3621,4 +3621,17 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI5-3012-6: Hrádek 1594 başkent halkası: veride sebep yok, işaret koduna bakılmalı. Öteki motor işleri `denetim/GEZI-OSMANLI5-3012.md` MOTOR LİSTESİ bölümünde.
 - [ ] B-GEZI-OSMANLI5-3012-7: Değişen 9 ve yeni 8 maddenin çevirisi bekliyor (liste aynı belgede).
 - [ ] B-GEZI-OSMANLI5-3012-8: Lipova, Lugos ve Karánşebeş'in 1690 geri alınış günü yok (Kasım 1690 yaklaşık); Lugos ve Karánşebeş'in 1691 dönüşü 5 Kasım alt sınır. Arad ve Világos'un ara dönemi bakılmadı.
-- [ ] B-GEZI-OSMANLI5-3012-9: Günü 01 olup kaynağı yıl veren beyansız 122 Osmanlı kırılması (26 madde) kaynaktan okunup beyan edilecek; "ilk kez" geçen 81 Osmanlı dışı madde taranmadı. Liste `denetim/GEZI-OSMANLI5-3012.md` TARAMA A ve B.
+- [ ] B-GEZI-OSMANLI5-3012-9: Günü 01 olup kaynağı yıl veren beyansız 122 Osmanlı kırılması (26 madde) beyan edildi (`denetim/GUN-BEYAN-3112.md`). Kalan: "ilk kez" geçen 81 Osmanlı dışı madde taranmadı. Liste `denetim/GEZI-OSMANLI5-3012.md` TARAMA A ve B.
+
+## B-GUN-BEYAN-3112 — beyansız gün işaretleri (dal gun-beyan-3112, 30.12.2026)
+
+- [ ] B-GUN-BEYAN-3112-1: Marmaracık 1302: yılı veren kaynak bulunamadı (TDV iznik adını anmaz).
+- [ ] B-GUN-BEYAN-3112-2: Sivrihisar'ın 1356 öncesi sahibi: atlas Germiyan, TDV Karamanoğulları der, başlangıç yılı yok. Dilim değiştirilmedi.
+- [ ] B-GUN-BEYAN-3112-3: Çankırı: I. Murad dönemindeki kısa Osmanlı idaresinin yılı yok, çizilmedi. 1413 dönüşü de şüpheli (TDV şehri Çelebi Mehmed'in Kasım Bey'e verdiğini yazar, yılı okunmadı).
+- [ ] B-GUN-BEYAN-3112-4: Cezayir çevresindeki 21 yerin kendi bağlanma günü okunmadı; hepsi şehrin mektup gününe bağlandı.
+- [ ] B-GUN-BEYAN-3112-5: Sa'de, Şehâre, Kevkebân 1872: Osmanlı'ya geçtiklerini yazan kaynak bulunamadı; San'a ile birlikte gösterildi. İlk ikisinde sürekli Osmanlı idaresi ayrıca sınanmalı.
+- [ ] B-GUN-BEYAN-3112-6: Kuveyt 1795 dayanaksız. TDV'ye göre bölge 1545'ten sonra Osmanlı'ydı; Benî Hâlid dilimi (1716-1795) yeniden okunmalı.
+- [ ] B-GUN-BEYAN-3112-7: Altın Orda'nın 1502 sonu: 1 Mart büyük olasılıkla erken; Haziran 1502 günü yalnız Vikipedi'de görüldü, kullanılmadı.
+- [ ] B-GUN-BEYAN-3112-8: Özi, Hacıbey, Kılburun ve İbrail 1538: kendi günleri ve ilk üçünün kaynağı yok.
+- [ ] B-GUN-BEYAN-3112-9: Kuzey Sporadlar 1538, Basra 1779, Bosna 1463, Vidin 1396, Samsun 1398: gün okunmadı, yıl beyanıyla duruyor. Lorimer'in Basra sayfası açılamadı.
+- [ ] B-GUN-BEYAN-3112-10: Değişen ve yeni maddelerin çevirisi bekliyor (liste aynı belgede).

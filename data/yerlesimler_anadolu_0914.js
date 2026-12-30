@@ -51,8 +51,8 @@ window.YERLESIMLER_ANADOLU_0914 = [
   s:[{f:"1281-01-01",t:"1350-01-01",d:"trabzon-rum"},
      {f:"1350-01-01",t:"1427-06-01",d:"haciemir",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Hacıemîroğulları Beyliği'nin ilhakı — Ordu ve Ünye» (1427-06-01, taraf kolu) kaynağı — TDV İslâm Ansiklopedisi: ordu--sehir · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye"},{f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
-  d:[{f:"1427-06-01",t:"1920-04-23"}],
-  v:[{f:"1398-06-01",t:"1402-07-28",k:"Hacıemîroğulları Beyliği (Osmanlı tâbii)",statu:"vassal",kid:"haciemir"}] },
+  d:[{"f":"1427-06-01","t":"1920-04-23","kesinlik":{"f":"yil"},"kaynak":"Başlangıç: TDV «ordu--sehir» (depodaki önbellekten okundu): beylik 1427’de ilhak edildi. 1 Haziran gün değil, sıra işaretidir · GUN-BEYAN-3112"}],
+  v:[{"f":"1398-06-01","t":"1402-07-28","k":"Hacıemîroğulları Beyliği (Osmanlı tâbii)","statu":"vassal","kid":"haciemir","kesinlik":{"f":"yil"},"kaynak":"Başlangıç: TDV «ordu--sehir» (depodaki önbellekten okundu): 800 (1398) baharında. Mevsim kaynaklı; 1 Haziran gün değil, sıra işaretidir. Mesudiye, Gölköy ve Reşadiye kaynakta adıyla geçmez, beyliğin kaleleri sayıldı · GUN-BEYAN-3112"}] },
 
 { ad:"Gölköy (Habsamana)", tur:"kale", lat:40.6878, lon:37.6178, g:0, k:4,
   neden:"0030/H-0004 · Ordu peteğinin sivri ucunun ikinci ayağı: Ordu'nun 37 km güney-güneybatısında, Ordu ile Niksar (57 km) arasındaki boşlukta. Habsamana TDV'de Hacıemîroğulları vilâyetinin Rum kalelerinden biri ve 1455'te ayrı nahiye.",
@@ -61,8 +61,8 @@ window.YERLESIMLER_ANADOLU_0914 = [
   s:[{f:"1281-01-01",t:"1350-01-01",d:"trabzon-rum"},
      {f:"1350-01-01",t:"1427-06-01",d:"haciemir",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Hacıemîroğulları Beyliği'nin ilhakı — Ordu ve Ünye» (1427-06-01, taraf kolu) kaynağı — TDV İslâm Ansiklopedisi: ordu--sehir · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye"},{f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
-  d:[{f:"1427-06-01",t:"1920-04-23"}],
-  v:[{f:"1398-06-01",t:"1402-07-28",k:"Hacıemîroğulları Beyliği (Osmanlı tâbii)",statu:"vassal",kid:"haciemir"}] },
+  d:[{"f":"1427-06-01","t":"1920-04-23","kesinlik":{"f":"yil"},"kaynak":"Başlangıç: TDV «ordu--sehir» (depodaki önbellekten okundu): beylik 1427’de ilhak edildi. 1 Haziran gün değil, sıra işaretidir · GUN-BEYAN-3112"}],
+  v:[{"f":"1398-06-01","t":"1402-07-28","k":"Hacıemîroğulları Beyliği (Osmanlı tâbii)","statu":"vassal","kid":"haciemir","kesinlik":{"f":"yil"},"kaynak":"Başlangıç: TDV «ordu--sehir» (depodaki önbellekten okundu): 800 (1398) baharında. Mevsim kaynaklı; 1 Haziran gün değil, sıra işaretidir. Mesudiye, Gölköy ve Reşadiye kaynakta adıyla geçmez, beyliğin kaleleri sayıldı · GUN-BEYAN-3112"}] },
 
 { ad:"Göksun", tur:"kale", lat:38.0210, lon:36.4973, g:0, k:4,
   neden:"0017/H-0001 · 0016/H-0002 · Kayseri–Elbistan–Maraş arasındaki kama. ÖLÇÜLDÜ (1340-01-01, kutu 37,9-38,4K / 36,2-37,0D): en büyük boşluk 80,2 km (38,0K 36,2D, en yakın Maraş); bu noktayla 45,7 km. Geniş şikâyet kutusunda (37,78-39,23K / 35,29-37,56D, 1337-09-09) en büyük boşluk 100,6 → 82,6 km.",
@@ -109,7 +109,7 @@ window.YERLESIMLER_ANADOLU_0914 = [
   s:[{f:"1281-01-01",t:"1350-01-01",d:"trabzon-rum"},
      {f:"1350-01-01",t:"1427-06-01",d:"haciemir",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Hacıemîroğulları Beyliği'nin ilhakı — Ordu ve Ünye» (1427-06-01, taraf kolu) kaynağı — TDV İslâm Ansiklopedisi: ordu--sehir · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye"},{f:"1923-10-29",t:"2000-12-31",d:"turkiye-cumhuriyeti",kaynak:"TDV Islam Ansiklopedisi 'Turkiye Cumhuriyeti'; Cumhuriyet ilani 1923-10-29"}],
-  d:[{f:"1427-06-01",t:"1920-04-23"}],
-  v:[{f:"1398-06-01",t:"1402-07-28",k:"Hacıemîroğulları Beyliği (Osmanlı tâbii)",statu:"vassal",kid:"haciemir"}] }
+  d:[{"f":"1427-06-01","t":"1920-04-23","kesinlik":{"f":"yil"},"kaynak":"Başlangıç: TDV «ordu--sehir» (depodaki önbellekten okundu): beylik 1427’de ilhak edildi. 1 Haziran gün değil, sıra işaretidir · GUN-BEYAN-3112"}],
+  v:[{"f":"1398-06-01","t":"1402-07-28","k":"Hacıemîroğulları Beyliği (Osmanlı tâbii)","statu":"vassal","kid":"haciemir","kesinlik":{"f":"yil"},"kaynak":"Başlangıç: TDV «ordu--sehir» (depodaki önbellekten okundu): 800 (1398) baharında. Mevsim kaynaklı; 1 Haziran gün değil, sıra işaretidir. Mesudiye, Gölköy ve Reşadiye kaynakta adıyla geçmez, beyliğin kaleleri sayıldı · GUN-BEYAN-3112"}] }
 
 ];

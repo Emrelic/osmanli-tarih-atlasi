@@ -2242,3 +2242,25 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 - TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
 - Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
 - Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
+
+## Ç-GUN-3112-1 — Sofya 1383 mü 1385 mi (30 Aralık 2026, gun-beyan)
+
+- TDV sofya: 785 (1383), «ileri sürülür» kaydıyla. TDV murad-i: 1383. İkisi depodaki önbellekten okundu.
+- Atlas 1385 diyordu; dayandığı kaynak bulunamadı. 1382 ve 1385 diyen akademik eser okunmadı.
+- Karar: TDV yılı seçildi (1383-03-06, hicrî 785'in ilk günü). AÇIK.
+
+## Ç-GUN-3112-2 — Gelibolu'nun iadesi 1376 mı 1377 mi (30 Aralık 2026, gun-beyan)
+
+- TDV gelibolu: 1376. TDV murad-i: 779 (1377). İkisi önbellekten okundu.
+- Karar: atlas günü (1376-09-01) kaldı, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-3 — İzmir ve Aydın ili: 1414/1415 ve 1424-1426 (30 Aralık 2026, gun-beyan)
+
+- İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Karar: 1414 (1414-03-23). KAPANDI.
+- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. Karar: 1425 kaldı, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-4 — Suçava divanı 18 mi 21 Eylül 1538 mi (30 Aralık 2026, gun-beyan)
+
+- Sefer günlüğü (Erdoğru, Tarih İncelemeleri Dergisi 29/2, 2014): divan 27 Rebîülâhir 945 (21 Eylül), dönüş 22 Eylül. Aynı makalenin anlatı bölümü ayrılışı 16 Eylül'e koyar.
+- Guboğlu (Belleten): Romen tarihçilerine göre 18 Eylül.
+- Karar: günlüğün günü (1538-09-21), ay düzeyinde. AÇIK.
