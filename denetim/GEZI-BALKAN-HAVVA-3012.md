@@ -53,3 +53,10 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 - m- 1915-01-01 tarihli madde metni "Ekim 1915 taarruzu"nu anlatıyor; yıl yer tutucusu yüzünden 1915 başına düşüyor.
 - 1804-1813: isyancı denetimi yalnız Şabac'ta (1806-01-26) gösteriliyor, Belgrad/Semendire Osmanlı; "Belgrad'ın ele geçirilmesi" maddesinde harita değişmiyor. 1806-01-01 tarihli bu madde Mişar'dan (1806-08-13) önce sıralanıyor.
 - 1908-10-06 karesinde Şabac sarı Sırp gövdesinin dışında görünüyor; veride 1878'den beri Sırp. Sonraki tam koşuda bakılmalı.
+
+## Bosna Krallığı (28/28 kare)
+
+- Visoko d: 1448-01-01'den: dayanak "Saray ovasının ilhakı" maddesi (yer tanıklığı değil). 1448-1462 karelerinde krallığın içinde Visoko çevresi kopuk Osmanlı adası. Krallık merkezlerinden Visoko'nun akıbeti kaynaktan okunmalı.
+- Yayça: veride 1463-06-01'den macaristan; Osmanlı dilimi yok. Fetih ile Macar geri alışı (1463 sonu) arasındaki dilim kaynaktan okunup eklenmeli; 1463-06-01 karelerinde Yayça Macar görünüyor.
+- 1390-06-01 "Dalmaçya kıyı şehirlerinin alınışı": haritada değişim yok (Split, Şibenik Macar kalıyor).
+- 1459-01-01 karesinde "Saraybosna" adı (kuruluşundan önceki ad beklenirdi); ad zamanlaması bakılmalı.
