@@ -2094,10 +2094,12 @@ HAKEM (dal celiski-osmanli-3012). ① 1095-02-26 → 1098-03-10 urfa-toros-beyli
 ## Ç-AHISKA-3012 (30.12.2026) — Ahıska, Gürcü işgali günü — AÇIK
 Atlas: boşluk 30.10.1918-13.04.1919. S. Kurt, Karadeniz Araştırmaları 58 (2018): 05.12.1918. İkinci kaynak okunmadı.
 Ç-3012 turu: Gürcü işgali günü için ikinci kaynak aranmadı (Ahıska kayıtları aynı gün başka turda düzeltiliyordu). Kayıt kaldı.
+TÜBA kitap bölümü (TUBA-978-625-8352-71-9_ch04, okundu): Türk birlikleri 4 Aralık 1918'de çekildi, ardından Gürcüler Ahıska'yı işgal etti (Kurt'un 05.12.1918 günüyle uyumlu, ama günü ayrıca yazmıyor). Aynı bölüm: 2 Şubat 1919'da Müslümanlar geri aldı, 2 Mart işgal, Mart ortası geri alış, 7 Nisan işgal (tek kaynak). Veri değişmedi; işgal dilimleri için ikinci bağımsız kaynak gerekli.
 
-## Ç-AVLONYA-3012 (30.12.2026) — Avlonya 1282-1417 — KISMEN: 1417 atlas kalır; 1284 AÇIK
+## Ç-AVLONYA-3012 (30.12.2026) — Avlonya 1282-1417 — 1284 AÇIK (atlas TDV yılında)
 Atlas: Napoli 1282-1284, Bizans 1284-1345, Sırp 1345-1378, Zeta 1378-1417. Treccani «Valona»: 1314 Bizans, 1337 Sırp, 1414 Osmanlı. Hrv. enc. «Vlora»: 1414 Osmanlı. Cahiers balkaniques ceb/3520: 1273-1297 Angevin, 1297-1345 Bizans, Temmuz 1417 Osmanlı. 1417/1414 ucu dahil hakem yapılmadı; değiştirilmedi.
 HAKEM (dal celiski-osmanli-3012): 1417: TDV avlonya + Cahiers balkaniques ceb/3520 (yeniden okundu, Temmuz 1417) ↔ Treccani + Hrv. enc. 1414: ikiye iki, TDV yılı kalır. 1345: ceb Sırp dönemini 1345'ten başlatır, kayıttaki TIB ile aynı; Treccani 1337 tek. AÇIK: Bizans dönüşü atlas 1284 (TDV kruya) ↔ ceb 1297 ↔ Treccani 1314: iki karşı kaynak aynı yılı vermiyor, atlas kalır. Okunmayan: Ducellier; Kiesewetter 2015 (yalnız kayıttaki alıntı). Veri değişmedi.
+Kiesewetter 2015 bu kez tam metinden okundu (ese-journals.unisalento.it, s.294): Draç, Avlonya ve Kanina «büyük olasılıkla 1285 başında» Bizans'a geçti. ceb 1297 ve Treccani 1314 ile birlikte üç karşı kaynak üç ayrı yıl veriyor; TDV 1284 kaldı.
 
 ## Ç-MORA-3012 (30.12.2026) — Mora despotluğunun başı — KAPANDI: 1349 (atlas kalır)
 Atlas 1349. Treccani «Mistra»: 1348. Tek kaynak.
