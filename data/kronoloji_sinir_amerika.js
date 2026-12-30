@@ -92,7 +92,7 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"Bir kraliyet bildirisiyle Kanada Dominyonu 1 Temmuz 1867'de kuruldu. Yeni devlet başlangıçta Nova Scotia, New Brunswick, Quebec ve Ontario'dan oluşuyordu. Bu yüzden ABD ile yalnız Atlantik'ten Lake of the Woods'a uzanan kesimi devraldı. Hat değişmedi; 49. paralel ile Pasifik kıyısı henüz İngiliz Kuzey Amerikası'nın öteki topraklarına aitti.",
   kaynak:"The Canadian Encyclopedia, Confederation timeline ('A royal proclamation declared that the Dominion of Canada would come into existence on July 1') · Canadian Heritage, Historical boundaries of Canada" },
 
-{ kimlik:"m-015889","toprak":true,  odak_yer:["Moskova"], t:"1867-10-18", devlet:"abd", devletler:["abd","rusya"], sinir_id:"g4-bna-us-141",
+{ kimlik:"m-015889","toprak":true,  odak_yer:["Novoarkhangelsk (Sitka)","Kodiak (Pavlovskaya Gavan)"], t:"1867-10-18", devlet:"abd", devletler:["abd","rusya"], sinir_id:"g4-bna-us-141",
   b:"Alaska ABD'ye devredildi — 141. meridyen ABD'nin sınırı oldu", tur:"toprak-kazanc", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","abd","rusya","ingiliz-kuzey-amerika"],
   d:"30 Mart 1867'de satın alma antlaşması imzalandı ve ABD Senatosu onu 9 Nisan'da onayladı. Alaska 18 Ekim 1867'de resmen ABD'ye devredildi. 1825'ten beri Rus Amerikası ile İngiliz toprakları arasında olan 141. meridyen böylece ABD ile İngiliz Kuzey Amerikası arasındaki sınır oldu. Hattın kendisi değişmedi.",

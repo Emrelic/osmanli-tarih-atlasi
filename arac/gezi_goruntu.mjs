@@ -8,7 +8,8 @@
 // Görüntüye BAKAN okuyucudur; bu betik `bakti` yazmaz. Kendi Chrome'unu açar (her 40 maddede yenisini) ve yalnız onu kapatır.
 // Çıkış: 0 tamam · 1 yanlış kullanım · 2 ölçülemedi · 3 madde kalmadı.
 import { spawn, spawnSync } from "node:child_process";
-import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync, existsSync, rmSync, readdirSync, readFileSync } from "node:fs";
+import vm from "node:vm";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -20,6 +21,15 @@ if (r.status) { console.error(r.stdout + r.stderr); process.exit(r.status); }
 const L = [...r.stdout.matchAll(/^(\S+#\d+) · (.*)\n  (.*)\n  \S*\?(?:madde=([A-Z0-9_]+):(\S+?):(\d+)&)?gun=/gm)].map(m => ({ k: m[1], b: m[2], d: m[3], dizi: m[4], t: m[5] ?? m[1].split("#")[0], n: +m[6] }));
 if (!L.length) { console.error("ÖLÇÜLEMEDİ: liste okunamadı"); process.exit(2); }
 mkdirSync(cikti, { recursive: true });
+// Sitede dizisi bulunamayan madde (paket geç yüklenir ya da depo yayından ilerde) depodaki kayıtla açılır.
+const depo = new Map();
+if (DEVLET !== "osmanli") {
+  const VERI = join(dirname(fileURLToPath(import.meta.url)), "..", "data"), w = {}; w.window = w; vm.createContext(w);
+  for (const ad of readdirSync(VERI).filter(a => /^(kronoloji|olaylar).*\.js$/.test(a)).sort()) vm.runInContext(readFileSync(join(VERI, ad), "utf8"), w);
+  for (const dizi of Object.keys(w)) if (/^(KRONOLOJI|OLAYLAR)/.test(dizi) && Array.isArray(w[dizi])) for (const x of w[dizi]) if (x && x.t && x.b) depo.set(x.t + "|" + x.b, x);
+  vm.runInContext(readFileSync(join(VERI, "devletler.js"), "utf8"), w);
+  for (const x of w.DEVLETLER.find(y => y.id === DEVLET)?.kronoloji || []) if (x && x.t && x.b) depo.set(x.t + "|" + x.b, x);
+}
 const CHROME = [process.env.CHROME, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe"].find(x => x && existsSync(x));
 if (!CHROME) { console.error("ÖLÇÜLEMEDİ: Chrome yok"); process.exit(2); }
@@ -67,7 +77,7 @@ for (let i = 0; i < L.length; i++) {
     let o=ODAK_GEZINTI.liste().find(x=>uy(x.m));
     if(!o){const d=window.DEVLETLER.find(x=>x.id===${JSON.stringify(DEVLET)}),k=(d.kronoloji||[]).find(uy)||(d.kronoloji||[]).find(x=>x.t===${JSON.stringify(m.t)});   // site aynı olayı başka başlıkla tutabilir
     // Künyeye inmeyen kronoloji*.js maddesi: dizinin kendisinden (yer_id · yer_kon onunla gelir).
-    const h=k||Object.keys(window).filter(x=>/^(KRONOLOJI|OLAYLAR)/.test(x)&&Array.isArray(window[x])).flatMap(x=>window[x]).find(x=>x&&x.t===${JSON.stringify(m.t)}&&String(x.b).startsWith(${JSON.stringify(m.b)}));
+    const h=k||Object.keys(window).filter(x=>/^(KRONOLOJI|OLAYLAR)/.test(x)&&Array.isArray(window[x])).flatMap(x=>window[x]).find(x=>x&&x.t===${JSON.stringify(m.t)}&&String(x.b).startsWith(${JSON.stringify(m.b)}))||${JSON.stringify(depo.get(m.t + "|" + m.b) || null)};
     if(!h)return'MADDE YOK';o={gi:gunIdx(h.t),t:h.t,b:h.b,d:d,m:h};}   // panel süzgecinin elediği ya da sitede künyeye inmeyen madde
     // Odak her maddede o maddenin GÜNÜNDE yeniden kurulur: yeri olmayan devlet maddesinde site kamerayı oynatmaz.
     // O gün kurulamazsa (devletin toprağı yok) kurulabilen ilk maddenin karesi kullanılır ve liste.txt'ye yazılır.

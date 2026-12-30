@@ -460,7 +460,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Nisan İsyanı'nın bastırılışının yarattığı Avrupa tepkisi ve İstanbul Konferansı'nın (Aralık 1876) sonuçsuz kalması üzerine Rusya Osmanlı Devleti'ne savaş açtı; savaş Tuna'yı geçen Rus ordularının Bulgar gönüllüleriyle birlikte ilerlemesiyle doğrudan Bulgar topraklarında yürütüldü ve bu topraklarda '500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı' bir dönemin başlangıcı oldu.",
   kaynak:"TDV `bulgaristan`: '1877-1878 Osmanlı-Rus Savaşı ... 500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı bilinmektedir.' Savaş ilanı gün: akademik (Crampton, 2005)." },
 
-{ taraflar: ["rusya", "osmanli"], kimlik:"m-016131","toprak":false,  t:"1877-08-21", b:"Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu", tur:"savas",
+{ taraflar: ["rusya", "osmanli"], kimlik:"m-016131", "odak_yer":["Gabrovo"],"toprak":false,  t:"1877-08-21", b:"Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Süleyman Paşa komutasındaki Osmanlı kuvvetleri Balkan sıradağlarının stratejik Şıpka Geçidi'ni geri almak için beş gün süren yoğun saldırılar düzenledi; geçidi savunan Rus birlikleri ve Bulgar gönüllü milisleri direnişi sürdürdü ve geçit elde tutuldu. 'Şıpka Destanı' modern Bulgar millî hafızasında Osmanlı'dan kurtuluşun simge sahnelerinden biridir.",
