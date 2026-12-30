@@ -3099,7 +3099,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 
 ## B-GEZIC-3012 — gezi bulguları (dal `gezi-c-3012`, 30.12.2026)
 
-TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damga, yayın kapısı, tarayıcı koşturulmadı. Yeni/değişen madde metinleri çevrilmedi (m-990002..m-990006, m-012901).
+TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damga, yayın kapısı, tarayıcı koşturulmadı. Yeni/değişen madde metinleri çevrilmedi (m-991002..m-991006, m-012901).
 
 - [ ] B-GEZIC-RIYAD: Riyad 1744-1773 haritada boşluk (Dehhâm b. Devvâs emirliği; künye/boya yok, abi merkez bulunamadı). Açık: künye + `renkler.py` boyası (motor dondurma). 1773 yılı yalnız atlasta kayıtlı TDV alıntısından.
 - [ ] B-GEZIC-BILOXI: Biloxi 1780-03-14 ucu Mobile'dan (abi merkez); 1803-12-20'de ABD'ye geçiş SINANMADI (körfez kıyısı 1810-1813'e dek İspanya'da olabilir; Mississippi Encyclopedia 403). Mobile'ın 1813 günü: EoA 13 Nisan (15 Nisan diyen akademik olmayan kaynaklar var).
@@ -3172,4 +3172,4 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - [ ] B-BIT-5: Necran: M. Bostancı (KAREN) yalnız 1934 öncesi İbn Suud'a bağlılığı veriyor; 1281-1933 sahibi kaynaklanmadı, yazılmadı.
 - [ ] B-BIT-6 (okunmadı/erişilemedi): TDV ve Iranica 403; British History Online 403; Treccani'de birçok madde boş gövde (Oderzo, Chiusi, Potenza, Bojano, Ostia, İngiliz ve Fransız kasabaları); DergiPark 389867 / 796021 / 782613 taranmış ya da sıkıştırılmış PDF (Zile, Samsat, Ergani) okunmadı.
 - [ ] B-BIT-7: merkez zinciri 1281'den sonra başlayan noktalarda erken dönem delik kalır (Riyad, Harc ve test çıktısındakiler); Vienne 1450 ilhak günü yalnız yıl teyitli.
-- [ ] B-BIT-8: d:/v: maddesiz kırılma 0. Gevşek s: ölçüsünde 1281+ 20 kırılma maddesiz; hiçbiri yeni açık gün değil (707 = 707). Sıkı 2s (yer/taraf şartı, tavanı kaldırılmış, bilgi satırı) ise yeni yer adları anılmadığı için yaklaşık +60 gün artar. m-980101/102 çevirileri yok.
+- [ ] B-BIT-8: d:/v: maddesiz kırılma 0. Gevşek s: ölçüsünde 1281+ 20 kırılma maddesiz; hiçbiri yeni açık gün değil (707 = 707). Sıkı 2s (yer/taraf şartı, tavanı kaldırılmış, bilgi satırı) ise yeni yer adları anılmadığı için yaklaşık +60 gün artar. m-980101 çevirisi yok (m-980102 birleştirmede kaldırıldı: m-017971 ile aynı olay).

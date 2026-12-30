@@ -10040,7 +10040,7 @@ window.DEVLETLER = [
     { kimlik:"m-025484", odak_yer:["Tarki (Tarku)"], t:"1607-01-01", tur:"vassal", b:"Osmanlı tâbiiyeti penceresinin sonu (Şirvan'ın kaybı)", kaynak:"veriden devralındı (Şirvan'ın Safevîlere dönüşü, 1607-01-01) — TDV bu günü doğrudan vermiyor" },
     { kimlik:"m-026095", odak_yer:["Tarki (Tarku)"], t:"1722-08-24", tur:"vassal", b:"Şamhal Adil-Girey, Petro'yu Tarku'da ağırlayıp Rus tâbiiyetine girdi", kaynak:"Bukanova & Abdusalamov (Butkov: 13 Ağustos 1722 Jülyen = 24 Ağustos Gregoryen)" },
     { kimlik:"m-026116", odak_yer:["Tarki (Tarku)"], t:"1726-01-01", tur:"vassal", b:"Şamhallık kaldırıldı, Tarku Rus idaresine geçti", kaynak:"Abdusalamov, Vestnik AGU 2011 (Mayıs 1726 tutuklama) · TDV kumuklar (1725) — YIL düzeyi" },
-    { kimlik:"m-990005", odak_yer:["Tarki (Tarku)"], t:"1786-01-01", kesinlik:"yil", tur:"vassal", b:"Şamhallık Rus himayesine alındı", kaynak:"Abdullaev & Halilova, Vestnik DGU 3, 2011 (cyberleninka) — yalnız yıl" }
+    { kimlik:"m-991005", odak_yer:["Tarki (Tarku)"], t:"1786-01-01", kesinlik:"yil", tur:"vassal", b:"Şamhallık Rus himayesine alındı", kaynak:"Abdullaev & Halilova, Vestnik DGU 3, 2011 (cyberleninka) — yalnız yıl" }
   ] },
 { id:"kaheti-kralligi", ad:"Kaheti Krallığı", bolge:"kafkasya", f:"1490-01-01", t:"1762-01-01",
   ozet:"Doğu Gürcistan'da Bagratoğulları'nın üç krallığından biri. 1578 Osmanlı seferinden sonra ocaklık olarak eski hâkimine bırakıldı ve haraca bağlandı.",
