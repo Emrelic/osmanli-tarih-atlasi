@@ -2203,11 +2203,11 @@ Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch05 s. 332 metni: 30 Eylül 1920 ·
 
 ## Ç-ADANA-1918 — Adana’nın Fransız işgali günü (30.12.2026, KASA3-3012)
 
-N. Günay, TÜBA Yerel Tarih ch09 (10.53478/TUBA.978-625-8352-66-5.ch09): 21 Aralık 1918 · atlas (TDV `adana` diye kayıtlı, bu turda okunmadı): 24 Aralık. İkinci bağımsız okunmuş kaynak yok; atlas günü KALDI (AÇIK).
+N. Günay, TÜBA Yerel Tarih ch09: 21 Aralık 1918 · İ. Bozkurt, Atatürk Üni. SBE Dergisi 22/1 (2018): 21 Aralık · T. İdem, ATAM Dergisi S. 102 (2020): girişte 19, ileride 21 Aralık · atlasın eski günü (TDV adana diye kayıtlı, bu turda okunmadı): 24 Aralık. KAPANDI: hakem 21.12.1918 (iki bağımsız akademik kaynak); atlas isg: ve m-943420 bu günde.
 
 ## Ç-ANTEP-1919 — Antep’te Fransız devralma günü (30.12.2026, KASA3-3012)
 
-M. Can, TÜBA ch05: 25 Ekim (ilk subaylar), 29 Ekim (süvari), 1 Kasım (resmî devir) · DergiPark article-file 3795574, 4316440, 4531606: 5 Kasım 1919. Atlas 05.11.1919 KALDI. (AÇIK)
+M. Can, TÜBA ch05: 25 Ekim (ilk subaylar), 27 ve 29 Ekim (birlikler), 1 Kasım (resmî devir) · C. Pekdoğan (2024), M. Çabuk (2024), Atatürk Yolu 76 (2025): 5 Kasım 1919. KAPANDI: 05.11.1919 kalır (geliş 29 Ekim’e dek, resmî devir 5 Kasım).
 
 ## Ç-KILIS-1921 — Kilis’ten Fransız çekilişi (30.12.2026, KASA3-3012)
 
@@ -2215,4 +2215,4 @@ M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turd
 
 ## Ç-IKARYA-1912 — Yunanistan’ın İkarya’yı ele geçirdiği gün (30.12.2026, KASA3-3012)
 
-Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle sıralaması belirsiz). Atlas 17.11.1912 (Nikarya’yı açıkça tarihleyen kaynak). AÇIK.
+Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle s. 72’den 73’e sürer; Nikarya’yı açıkça 31 Ekim’e bağlar). Atlas 17.11.1912 (Turan). AÇIK.
