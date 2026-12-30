@@ -238,11 +238,13 @@ window.YERLESIMLER_A78_ASYA = [
      {f:"1991-09-09",t:"2000-12-31",d:"tacikistan",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye tacikistan f ucunun kaynağı — https://www.vkd.tj/1032-declaration-of-state-independence.html ; https://tnu.tj/?p=56501 · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Library of Congress Country Studies / Britannica ilgili ulke maddesi; bagimsizlik ilani gunu devletler dizini f degeri"}] },
 
 { ad:"Taşkurgan (Sarıkol)", tur:"sehir", lat:37.775, lon:75.228, g:0, k:0,
-  s:[{f:"1281-01-01", t:"1759-01-01", d:"__BOSLUK__", kaynak:"Iranica 'CHINESE TURKESTAN vi' — Sarıkol yerel beyleri; Yarkent'e haraç kaydı var ama başlangıç/pencere BULUNAMADI, yarkent-hanligi/cungar'a itilmedi"},
-     {f:"1759-01-01", t:"1865-01-01", d:"qing-hanedani", kesinlik:"yil", kaynak:"Iranica 'CHINESE TURKESTAN vi': General Fu-de'nin müfrezesi, halk 'direnişsiz boyun eğdi' (1759 raporu)"},
+  s:[
+     {f:"1281-01-01",t:"1759-10-13",d:"__BOSLUK__",kaynak:"Iranica 'CHINESE TURKESTAN vi' — Sarıkol yerel beyleri; Yarkent'e haraç kaydı var ama başlangıç/pencere BULUNAMADI, yarkent-hanligi/cungar'a itilmedi"},
+     {f:"1759-10-13",t:"1865-01-01",d:"qing-hanedani",kesinlik:"yil",kaynak:"Iranica 'CHINESE TURKESTAN vi': General Fu-de'nin müfrezesi, halk 'direnişsiz boyun eğdi' (1759 raporu) · Qing shi gao, juan 12 (Qianlong 24, 8. ay): «庚子，富德奏兵至葉什勒庫勒諾爾，霍集占竄巴達克山» (zh.wikisource, 30.12.2026 okundu) · SUPHELI3-3012",ic_not:"İki gün: ay-güneş takvimi 8. ay 23. gün (庚子) = 13 Ekim 1759 Gregoryen; Fude’nin Yeşilköl’e vardığını bildiren raporun yıllığa yazıldığı gün. Kaynak Sarıkol’un adını vermez: Fude Kaşgar’dan Pamir’e bu yöreden geçti. BEYANLI YAKLAŞIKLIK; yıl (1759) kayıttaki Iranica alıntısıyla uyumludur · SUPHELI3-3012"},
      {f:"1865-01-01", t:"1878-01-01", d:"__BOSLUK__", kesinlik:"yil", kaynak:"Iranica: Yakub Bey emirliği (Yettişar) 1282/1865, künye yok; 1877 sonunda Qing Tarım'ı geri aldı"},
      {f:"1878-01-01", t:"1912-02-12", d:"qing-hanedani", kesinlik:"yil", kaynak:"Iranica 'CHINESE TURKESTAN vi'; bitiş Qing künye günü"},
-     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti", kaynak:"Iranica: 1911 sonrası 'Pu-li' ilçesi"},{f:"1949-10-01",t:"2000-12-31",d:"cin-halk-cumhuriyeti",kaynak:"ilan 1949-10-01, tsv kunye"}],
+     {f:"1912-02-12", t:"1949-10-01", d:"cin-cumhuriyeti", kaynak:"Iranica: 1911 sonrası 'Pu-li' ilçesi"},
+     {f:"1949-10-01",t:"2000-12-31",d:"cin-halk-cumhuriyeti",kaynak:"ilan 1949-10-01, tsv kunye"}],
   not:"1879 başı Hâkim Han Töre Taşkurgan'ı aldı, Liu Jintang çıkardı (Iranica) — günler bulunamadı." },
 
 { ad:"Feyzâbâd (Bedahşan)", tur:"sehir", lat:37.117, lon:70.58, g:0, k:0, kur:"1680-01-01", kesinlik:"yil",

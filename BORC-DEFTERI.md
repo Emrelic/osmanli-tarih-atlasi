@@ -3809,3 +3809,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Belgrad Şehir Arşivi sayfası (Nediç, 29.08.1941) 404 verdi; gün teyitsiz kaldı.
 - m-018132'nin `ic_not_d`si "GÜN BULUNAMADI" diyor; Craiova imza günü artık iki kaynaklı (Basciani 2009 s. 161, Salkov 2023/4 s. 73). Not güncellenmedi.
 - Çeviri: m-948002, m-954002, m-954003 yeni; m-011058 yer alanı değişti.
+- [x] B-BIRLESIK-3012-T7-DASHUN: KAPANDI 30.12.2026 (SUPHELI3-3012; bitiş 1645-07-26, dilimler daxi-zhang ve guney-ming). Eski kayıt: `dashun` künyesinin bitişi (1647-01-01) ve m-025701 «Li Zicheng öldü» (1647) kaynaksız; Li Zicheng'in ölüm yılı Ming shi ve Qing shi gao'dan okunup düzeltilmeli. Çongqing, Yibin ve Luzhou'daki 1644-1647 `dashun` dilimleri Zhang Xianzhong'undur (`daxi-zhang`). Künye ile dilimler birlikte değişmeli. (30.12.2026, birlesik tur 7)
+- [ ] B-SUPHELI3-3012-1: Bulunamadı (zh.wikisource metinlerinde): Luzhou’nun Qing’e geçiş yılı; Chongqing ve Xuzhou’nun 1652’de Liu Wenxiu’ye, Chongqing’in 1646 sonunda Sun Kewang’a geçiş günleri; Keriya’nın 1759’da geri alınışı; Çerçen ve Çarklık’ın teslimi (Keriya’ya bağlandı); Fude’nin Sarıkol’a giriş günü.
+- [ ] B-SUPHELI3-3012-2: Denenmedi: Uçturfan için Qing shi gao 12 gün verir (壬子 = 30 Ekim 1758), kayıt 1758-01-01 (yıl) kaldı; Kuça ve Aksu’nun günü aranıp m-946016 ile birlikte taşınmalı.
+- [ ] B-SUPHELI3-3012-3: Ming künyesi 25 Nisan 1644’te biter, Siçuan’daki dört şehir 1644 yazına kadar Ming görünür (eski durum); Güney Ming’e çekilip çekilmeyeceğine karar gerekir.
+- [ ] B-SUPHELI3-3012-4: ay-takvimi2-3012 dalı birleşince m-013704 (1759-01-01, yalnız yıl) hiçbir kırılmayı taşımaz; Hotan’a bağlanan yer_id gözden geçirilmeli.

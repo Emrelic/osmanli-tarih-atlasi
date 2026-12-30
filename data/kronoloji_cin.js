@@ -492,7 +492,7 @@ window.KRONOLOJI_CIN = [
   d:"Cizvitlerin Konfüçyüsçü ata kültü ve Konfüçyüs ayinlerine hoşgörülü tutumu, Dominikan ve Fransisken misyonerlerle Roma'yı karşı karşıya getirdi. Kangxi tartışmaya doğrudan müdahil oldu ve Papa'nın nihai kararını (1715 Ex Illa Die) Hıristiyanlığa karşı bir hakaret saydı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013139","toprak":false,  odak_yer:["Pekin (Hanbalık)","Kanton (Guangzhou)","Mukden (Şenyang)","Chengdu"], taraflar:["qing-hanedani"], t:"1708-01-01", b:"Kangxi Atlası için Cizvit haritalama seferi başladı", tur:"bilim",
+{ kimlik:"m-013139","toprak":false,  odak_yer:["Pekin (Hanbalık)","Kanton (Guangzhou)","Mukden (Şenyang)","Çengdu (Chengdu)"], taraflar:["qing-hanedani"], t:"1708-01-01", b:"Kangxi Atlası için Cizvit haritalama seferi başladı", tur:"bilim",
   onem:4, dunya:2, kapsam:"ic", etiket:["bilim","konu-bilim"],
   yer_id:"", odak_kimlik:["qing-hanedani"],
   d:"Kangxi, Cizvit bilginlere (Jean-Baptiste Régis başta) enlem-boylam ölçümüyle bütün imparatorluğu haritalama görevi verdi. On yıl süren çalışma, dönemin en hassas Çin haritası olan Huangyu Quanlan Tu'yu (Kangxi Atlası) doğurdu.",
