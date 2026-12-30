@@ -2009,10 +2009,12 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 
 ## Ç-FAS-MISIR-KORFEZ (30 Aralık 2026, gezi-arap5; sayfalar maddelerin `kaynak` alanında)
 - Fas şehrinin Alevîlere geçişi: TDV ve Nozhet-Elhâdi 1666 · Cour ve Mercier III 1667. Seçilen: TDV günü 6 Haziran 1666. KAPALI.
-- Merakeş'in Alevîlere geçişi: TDV 1669 · Nozhet, Mercier III ve Meakin 1668. Üç kaynak TDV'ye karşı; birbirinden bağımsız oldukları ölçülmedi (Mercier Nozhet'i kullanır). TDV yılı kaldı. AÇIK.
+- Merakeş'in Alevîlere geçişi: TDV 1080/1669 · Mercier III s. 270-271 ve Meakin s. 138 1668 · Nozhet 1079 H. (11.06.1668-31.05.1669), Dilâ'nın alınışından hemen sonra. Karar (koordinatör, 30.12.2026): 1668. Gün ve ay bulunamadı; yazılan 1668-07-01 Dilâ'nın teslimini (24 Haziran, Mercier) izleyen ilk ay başıdır, beyanlı. Karşı kayıt: Mercier Nozhet'i kullanır, bağımsızlıkları tam değildir. KAPALI.
+- Der'a (Zâgûre, Verzâzât) 1659 sonrası: Nozhet böl. 78 ve onu kullanan Mercier III s. 246 Filâlîlerde · Cour (1904) böl. 10: Reşîd Fas'ı aldığında Sûs ile Der'a Ebû Hassûn'daydı. Üçüncü bağımsız kaynak okunmadı. Filâlî sahipliği kaldı, kayıtta beyanlı. AÇIK.
+- Dilâ zâviyesinin düşüşü: TDV ve Cour 18 Haziran 1668 (savaş günü) · Mercier III s. 270: 24 Haziran teslim. Madde savaş gününde kaldı; çevredeki dört noktada beyanlı. KAPALI.
 - Tâze: Cour ve Meakin 1664 · Mercier III Nisan 1666. AÇIK (seçim yerleşim kaydında beyanlı).
 - Vecde'nin Fas'a dönüşü: TDV 1797 · Cour ve Mercier 1795. TDV yılı kaldı. AÇIK.
-- Arzila'nın Alevîlere geçişi: TDV 1691 · Cour ve Mercier 1669/1673. Yazılan 1669, beyanlı. AÇIK.
+- Arzila'nın Alevîlere geçişi: TDV 1691 · Cour ve Mercier Merakeş seferinden sonra/1673. Yazılan 1668-07-01 (Merakeş seferinin ucu), beyanlı. AÇIK.
 - Dârülbeyzâ işgali: TDV 30 Temmuz 1907 · Bernard (1916) s. 336: 30 Temmuz cinayetin günü, çıkarma 5 Ağustos. Seçilen 5 Ağustos. KAPALI.
 - Sellûm'un geri alınışı: TDV 24 Mart 1916 · Wavell (1928) 14 Mart 1916. AÇIK.
 - Süveyş'ten İngiliz çekilmesi: CVCE metni 18 Haziran 1955 · Bar-On Haziran 1956. Kanal bölgesindeki İngiliz üssü haritada gösterilmiyor; veri yazılmadı. AÇIK.

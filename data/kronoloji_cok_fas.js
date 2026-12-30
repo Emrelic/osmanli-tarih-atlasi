@@ -131,11 +131,11 @@ window.KRONOLOJI_COK_FAS = [
   kaynak:"TDV `mevlay-resid`: \"Batnürrummân yakınında Şeyh Muhammed el-Hâcc’ı mağlûp ederek zâviyesini dağıttı (8 Muharrem 1079 / 18 Haziran 1668)\"",
   gun:"18 Haziran 1668" },
 
-{ kimlik:"m-012713","toprak":true,  t:"1669-01-01", b:"Mevlây Reşîd Merakeş'i Şebbâne kabilesinden aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-012713","toprak":true,  t:"1668-07-01", b:"Mevlây Reşîd Merakeş'i Şebbâne kabilesinden aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
   etiket:["toprak-kazanc","konu-askeri"], yer_id:"Merakeş", taraflar:["fas"],
   d:"Son Sâdî sultanını 1659'da öldürüp Merakeş'e yerleşen Şebbâne kabilesinin yönetimine Reşîd son verdi. Güneyin başşehri de alınınca Fas ile Merakeş, Sâdîler'in bölünmesinden beri ilk kez aynı hükümdarın eline geçti.",
-  kaynak:"TDV `mevlay-resid`: \"1080’de (1669) Şebbâne kabilesinin yönetimindeki Merakeş üzerine giderek bu önemli şehri de ele geçirdi\"",
-  gun:"1080/1669 (TDV gün vermez)" },
+  kaynak:"KARAR (koordinatör, 30.12.2026; hakemli karar): 1668. E. Mercier, Histoire de l'Afrique septentrionale III (Paris, 1891), s. 270-271: Reşîd Dilâ'yı aldıktan sonra (24 Haziran 1668) Merakeş'e yürüdü, şehre savaşsız girdi, Fas'a dönüp yıl sonunda yeniden sefere çıktı; Meakin, The Moorish Empire (Londra, 1899), s. 138: 1668; el-İfrânî, Nozhet-Elhâdi (çev. Houdas, 1889), böl. 75 ve 79: 1079 H. (11.06.1668-31.05.1669), Dilâ'dan hemen sonra (OKUNDU). Gün ve ay metinlerde yok: Temmuz 1668, Dilâ'dan sonraki ilk ay başıdır (BEYANLI). TDV 1080/1669 verir (CELISKI-DEFTERI) · gezi-arap5 30.12.2026 · önceki: TDV `mevlay-resid`: \"1080’de (1669) Şebbâne kabilesinin yönetimindeki Merakeş üzerine giderek bu önemli şehri de ele geçirdi\"",
+  gun:"1668 (Haziran sonundan sonra; gün ve ay bilinmiyor)","kesinlik":"yil","ic_not":"Çelişki: TDV 1080/1669; Mercier III s. 271, Meakin s. 138 ve Nozhet (1079 H.) 1668. Karar 1668. Üç kaynağın birbirinden bağımsızlığı tam değil: Mercier Nozhet'i kullanır."},
 
 { kimlik:"m-012723","toprak":true,  odak_yer:["Tarûdant","Merakeş"], t:"1670-01-01", b:"Sûs'un alınmasıyla bütün Mağrib-i Aksâ Mevlây Reşîd'in elinde birleşti", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["birlesme","toprak-kazanc","konu-siyasi"], yer_id:"", odak_kimlik:"fas", taraflar:["fas"],

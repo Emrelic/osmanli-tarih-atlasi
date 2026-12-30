@@ -3458,4 +3458,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Dâr Masalit, Kebkâbiye 1884 sonrası:** künye yok, komşu sahibin renginde.
 - **Mombasa 1814-1837 (Mezrûî valileri):** Umman'a vergiyi kesip direndiler (Miles II s. 329-338, okundu); künye yok, harita Umman-Zengibar gösteriyor. 1824-1826 İngiliz himayesi (Miles II s. 330-331) de yazılmadı.
 - **Merakeş 1374 sonrası ayrı Merînî kolu** ve Medea 1370-1372, Annaba 1357: Mercier II'de geçiyor, haritaya yazılmadı.
+- **İfrîkıye 1348:** 14 noktanın (Sfaks, Mehdiye, Benzert, Bâce ve ötekiler) Merînîlerden Hafsîlere geçiş günü Mercier II'de yok; Kayrevan ve Sûse'nin Temmuz 1348 ucu beyanla kullanıldı. İbn Haldûn çevirisi (de Slane) bu soru için okunmadı.
+- **Timbuktu ve Gao 1591:** haritadaki 13 Mart Tondibi savaşının günüdür. Timbuktu'nun alınışı ve Gao'nun boşaltılması sonradır; gün okunan metinlerde yok. Hunwick 2003 bu soru için okunmadı; uç taşınırsa Songay künyesinin bitişi de taşınmalı.
+- **Gābis, Tozer, Nefta 1347-1349:** şeyhleri Merînîlere bağlılık bildirdi (Mercier II s. 291), haritada Hafsî kaldı.
+- **Medea 1350:** Ebû Sâbit'in kısa süreli alışı ve Ebü'l-Hasan'ın geri dönüşü (Mercier II s. 302-303) yazılmadı.
+- **Sîva 1914-1916:** Wavell s. 36 vahayı Senûsîlerin kalesi sayar; harita Ekim 1916'ya kadar İngiliz işgali gösteriyor.
 - **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).

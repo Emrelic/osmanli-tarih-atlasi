@@ -36,10 +36,10 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"TDV `umur-bey` — AYNEN: \"İki buçuk yıl süren kuşatmanın ardından kalenin Cenovalı idarecisi Martino Zaccaria burayı teslim edip Sakız'a gitti (1329 başı).\" · hassasiyet: YIL (\"1329 başı\") · TDV `aydinogullari` \"(1328 veya 1329)\" der · NOT: veride önceki sahip `bizans`, kaynağa göre liman kalesi Ceneviz (Zaccaria) elindeydi" },
 
 // ── 1348 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-008421","toprak":true,  bolge:1, t:"1348-01-01", b:"Abdülvâdîler (Zeyyânîler) Tilimsan'da Merînî hâkimiyetinden kurtuldu", tur:"toprak-kazanc", onem:2, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008421","toprak":true,  bolge:1, t:"1348-09-01", b:"Abdülvâdîler (Zeyyânîler) Tilimsan'da Merînî hâkimiyetinden kurtuldu", tur:"toprak-kazanc", onem:2, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-siyasi"],
   d:"Tilimsan'daki Abdülvâdîler, II. Osman ve kardeşi Ebû Sâbit önderliğinde Merînîlerin hâkimiyetinden kurtuldu. Bu bağımsızlık kısa sürdü.",
-  kaynak:"TDV `abdulvadiler` (`zeyyaniler` buraya yönlenir) — AYNEN: \"Abdülvâdîler II. Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348); ancak bu bağımsızlık çok kısa sürdü.\" · hassasiyet: YIL" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · gezi-arap5 30.12.2026 · önceki: TDV `abdulvadiler` (`zeyyaniler` buraya yönlenir) — AYNEN: \"Abdülvâdîler II. Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348); ancak bu bağımsızlık çok kısa sürdü.\" · hassasiyet: YIL","kesinlik":"ay","gun":"Eylül 1348 sonu"},
 
 // ── 1351 ─────────────────────────────────────────────────────────────
 { taraflar: ["karakoyunlu"], kimlik:"m-008474","toprak":true,  bolge:3, t:"1351-01-01", b:"Bayram Hoca bağımsızlığını kazandı — Karakoyunlu Beyliği'nin doğuşu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Erciş",
