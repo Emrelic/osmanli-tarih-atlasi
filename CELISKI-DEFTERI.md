@@ -2604,3 +2604,10 @@ Malkara: Mert 2016 24 Temmuz 1920 (Malkara-Keşan hattı) · Çetin (Tekirdağ, 
 ## Ç-NADIR-1736 — Nâdir Şah'ın taç giyişi, Tebriz'in Afşar dilimi (30 Aralık 2026)
 
 Atlas 8 Mart 1736 · DergiPark 3645251 (denetçi okudu): 22 Şevval 1148 = 6 Mart 1736, Mugan kurultayı. Gün değiştirilmedi. AÇIK.
+
+## Ç-NOTDUZELT-3112 — Not denetimi düzeltmelerinde çıkan çelişkiler (30 Aralık 2026)
+
+- Petrópolis Antlaşması (#694): Decreto 5.161 (10.3.1904) 17 Kasım 1903 · Moniz Bandeira (RBPI) 18 Kasım 1903. Seçilen 17 Kasım (resmî metin). KAPANDI.
+- Namur 1914 (#680): 21 Ağustos (OpenEdition Septentrion) bombardımanın başıdır; 23 Ağustos kentin düşüşüdür (Edmonds 1914 I s. 35-36; Belçika Genelkurmayı bl. IV). Seçilen 23 Ağustos. KAPANDI.
+- 's-Hertogenbosch 1944 (#676): Stacey s. 390 giriş 24 Ekim, MacDonald (Siegfried Line) taarruzdan iki gün sonra · belediye 27 Ekim (temizliğin sonu). Seçilen 24 Ekim. KAPANDI.
+- Brezno 1945 (#507): Rýzner 1955 ve Duţu 1998 31 Ocak · Vojenské rozhledy 1955/2'deki iki başka yazı 30 Ocak. 31 Ocak kaldı. Üçüncü bağımsız kaynak aranmadı. AÇIK.
