@@ -2247,4 +2247,6 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 
 - Sofya 1878: TDV 3 Ocak · Greene 1879, s. 336 4 Ocak. Dilim ve madde 4 Ocak'ta kaldı. AÇIK (iki kaynak, eşit).
 - Sellûm 1882-1911: atlas Mısır (`v:`) sayar · Osmanlılar sınırı 27°54′ doğuda görüyordu, Mısır 25°12′ istiyordu; Mısır kuvveti Kasım 1911'de geldi (Peace Handbooks no. 127, s. 1-2). İngiliz işgali 1911-11'e alındı, sahiplik AÇIK.
+- Nikarya 1912: Turan (Belleten 1965) ve Özlü (ÇTTAD 2012, s. 21) 17 Kasım · Özcan (CTAD 20/40, 2024, s. 72-73) Ekim sonu. İki kaynakla 17 Kasım seçildi (bkz. Ç-IKARYA-1912, birlesik9). KAPALI.
+- Rus tahliyesi, son birlik: Hansard 8 Ağustos 1879 «14th of August» basar; oturumdan sonraya düştüğü için 4 Ağustos okundu · Ayrapetov (2025): çekilme Haziran-Temmuz, karargâh 21 Temmuz'da Odesa'da. KAPALI.
 - Kafkasya'da dokuz yer: Ayastefanos (3 Mart 1878) · Berlin (13 Temmuz 1878). Emre kararı #12 ile Berlin seçildi. KAPALI.

@@ -1,9 +1,20 @@
 # kimlik	ne	gun	dosya	baslik (37e9ce789 ile karsilastirma)
+m-016132	d	1877-08-23	olaylar_ek10.js	Lofça Rus ordusunca işgal edildi
+m-950101	d	1877-07-07	olaylar_ek10.js	Tırnova'nın Rus kuvvetlerince işgali
 m-958001	YENI	1878-01-11	olaylar_ek10.js	Niş’in Sırp ordusuna teslimi
 m-958002	YENI	1877-12-28	olaylar_ek10.js	Şehirköy (Pirot), Leskofça ve Ürküp Sırpların eline geçti
 m-958003	YENI	1877-07-18	olaylar_ek10.js	Kuzey Dobruca’nın Rus işgali
 m-958004	YENI	1878-02-20	olaylar_ek10.js	Rusçuk’un Ruslara bırakılması
 m-958005	YENI	1911-11-01	olaylar_ek10.js	Mısır hükûmeti Sellûm’u işgal etti
+m-958006	YENI	1912-11-17	olaylar_ek10.js	Yunanistan Nikarya’yı aldı
+m-958007	YENI	1878-02-24	olaylar_ek10.js	Vidin’in Romen ordusuna teslimi
+m-958008	YENI	1878-04-01	olaylar_ek10.js	Vidin’de Romenlerin yerini Ruslar aldı
+m-958009	YENI	1878-01-16	olaylar_ek10.js	İslimye ve Yanbolu’nun Rus işgali
+m-958010	YENI	1878-02-06	olaylar_ek10.js	Burgaz’ın Rus işgali
+m-958011	YENI	1879-07-28	olaylar_ek10.js	Rus ordusu Şarkî Rumeli’den çekildi
+m-958012	YENI	1879-08-04	olaylar_ek10.js	Son Rus birliği Bulgaristan’dan ayrıldı
 m-016141	gun	1878-01-04	olaylar_ek5.js	Sofya'nın Rus kuvvetlerince işgali
+m-015965	d+gun	1871-08-14	olaylar_ek5.js	Asîr'in doğrudan idareye alınması
 m-016159	d	1878-07-13	olaylar_ek5.js	Kars, Ardahan ve Batum Rusya'ya bırakıldı — elviye-i selâse
+m-016836	d	1912-07-17	olaylar_ek6.js	Nikarya'nın bağımsızlık ilanı
 # silinen kimlikler: 

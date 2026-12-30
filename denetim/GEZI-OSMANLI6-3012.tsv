@@ -3,7 +3,7 @@ gün	yer	bulgu	hüküm	yapılan
 1856-1878	Güney Besarabya	etiket açıklama notunun tamamı	ESKİ KOŞU	Kili, İsmail, Kahul ve Bolgrad kısa etiketli (bu dalda ve birlesik9’da)
 1877-12-10	Plevne, Niğbolu	işgal yerine Rusya toprağı	GERÇEK	isg: 1877-12-10 ve 1877-07-16’dan Berlin’e dek; aynı kusur Niş (Sırp) ve Kafkasya’daki 9 yerde (Ayastefanos günü) düzeltildi
 1911-10	Tobruk	Mısır’daki İngiliz taraması taşıyor	GERÇEK, VERİ	Sellûm’da İngiliz işgali 1911-11-01’den başlar; motor işi değil. 1911-11 sonrası taşma için Bardiye noktası gerekir
-1912-07-17	Nikarya	Yunan işgali erken	BAŞKASINDA	bu dalda dokunulmadı (koordinatör: başkası düzeltiyor)
+1912-07-17	Nikarya	Yunan işgali erken	GERÇEK	Yunan işgali 1912-11-17’den başlar (Turan 1965, Özlü 2012; Fornoz ile birlikte), m-958006; 17 Temmuz ayaklanmadır (m-016836), serbest devletin künyesi borçta
 1867-04-18	Eflak-Boğdan	üç ayrı etiket	GERÇEK	Fokşani etiketi «Birleşik Prenslikler (Romanya)» oldu; Besarabya notu eski koşu
 1870-09-28, 1870-10-29	Strazburg, Metz	«Almanya» adı erken	GERÇEK	Metz, Strazburg, Colmar, Mulhouse: 1871-01-18’e dek işgalci prusya
 1872-04-01	Şehâre, Sa’de	doğrudan Osmanlı	GERÇEK (Şehâre), ölçülemedi (Sa’de)	yazılmadı: Western Arabia and the Red Sea (1946), s. 288 Şehâre’yi 1911’de imamın kalesi sayar; başlangıç günü yok. Borç
@@ -13,3 +13,4 @@ gün	yer	bulgu	hüküm	yapılan
 1905-04-01	San’a	tek parça ada	GERÇEK (eksik veri)	yazılmadı: imamın elindeki yaylanın yer yer günü kaynakta yok. Borç
 # Veriye eklenen eksik işgaller: Ürküp 18.12.1877, Leskofça 23.12, Kurşunlu 24.12-11.01 ve 19.01.1878, Şehirköy 28.12, İvranye 31.01.1878 (Kanitz); Kuzey Dobruca (6 yer) 18.07.1877, Gabrovo 13.07, Eski Zağra 22-31.07, Tatarpazarcığı 14.01.1878, Rusçuk 20.02, Silistre ve Hacıoğlupazarcığı Şubat 1878 (Greene).
 # Yeni madde: m-958001 - m-958005.
+# İkinci commit: Rus işgali tahliyeye kadar (Şarkî Rumeli 28.07.1879, Bulgaristan 04.08.1879; 12 eski + 5 yeni yer); Vidin 24.02.1878, İslimye 16.01, Yanbolu 17.01, Burgaz ve Aydos 06.02.1878; Ebha ve Necran 1871-08-14 (en geç); m-958006 - m-958012.
