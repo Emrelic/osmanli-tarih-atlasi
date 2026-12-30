@@ -92,3 +92,14 @@ Sayılar: -=1, a=1, b=6, c=4, d=45 · toplam 57
 | #675 | postit-kasa-3012 d38874ac4d | evet, js/app.js diff'i var (tarayıcıda sınanmadı) |
 | #676 | gezi-orta-3012 | isg kayıtları var (Haarlem, Stavoren, Lahey, Hulst, Udenhout 26.10.1944 görüldü); 20 ucun tümü tek tek sayılmadı |
 | #677 | postit-havva-3012 | evet, m-012567 1655-05-20, Port Royal kur 1655-05-20 |
+
+## Motor listesi (30.12.2026)
+
+| Not | İş | Künye durumu | Kaynaklı ömür |
+|---|---|---|---|
+| #639 | Merkab (Margat) kalesi 1281-25.05.1285 Hospitalier Tarikatı | `rodos-sovalyeleri` var (renk BOYALAR'da) ama f=1310-01-01; o günü kapsamıyor. Uygun başka künye yok. Seçenek: aynı tarikat olduğundan künyeyi geriye genişletmek (ad_donem «Hospitalier Tarikatı») ya da ayrı Suriye künyesi | Kale: Şubat 1187 başı (Mazoir ailesinden devir) - 25.05.1285, Kázmér & Major 2010, https://real.mtak.hu/5181/1/Kazmer_Major_2010_archaeoseis_al-Marqab.pdf (okundu). Nottaki 1186 (Treccani) bu turda okunmadı. Tarikatın 1285-1310 arası ömrü ayrıca kaynak ister |
+
+## KASA örneklemi (ORNEKLEM-BALKAN-TDV-3012)
+
+- Yergöğü "raya": `yerlesimler_ek29.js` kaynak cümleleri düzeltildi (Turan, 1829 Edirne Andlaşması s. 138). "Raya" statüsü ve Turnu bu makalede okunmadı; sahiplik zinciri değişmedi.
+- 1390: doğrulandı, M. Ivanović, Hungarian Historical Review 8/2 (2019) s. 390-391: Lazar'ın ardılları Osmanlı üstünlüğünü 1390 ortasından önce kabul etti (vasallik tarihi; Niş ya da Prokuplje'ye özgü değil). `gezi-balkan-3012` bu kaynağı v: döneminde zaten kullanıyor; veri değişmedi.
