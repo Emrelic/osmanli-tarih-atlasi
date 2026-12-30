@@ -4519,12 +4519,12 @@ window.DEVLETLER = [
   ], ad_donem_not:"1867 yasası ülkeye 'Canada' adını verir, 'Dominion' statü sözüdür; tek günlük bir ad değiştirme yasası yok. Kesim günü olarak anayasanın Kanada'ya devri (1982-04-17) SEÇİLDİ. Kanada Adalet Bakanlığı metni ve Canadian Encyclopedia OKUNMADI (403).",
   kronoloji:[
     { kimlik:"m-027886", odak_yer:["Bytown"], t:"1867-07-01", tur:"kurulus", b:"British North America Act yürürlüğe girdi; Kanada Dominyonu kuruldu" },
-    { kimlik:"m-027957", odak_yer:["Bytown"], t:"1870-07-15", tur:"toprak-kazanc", b:"Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi" },
-    { kimlik:"m-027987", odak_yer:["Bytown"], t:"1871-07-20", tur:"toprak-kazanc", b:"Britanya Kolumbiyası birliğe katıldı" },
-    { kimlik:"m-028140", odak_yer:["Bytown"], t:"1880-09-01", tur:"toprak-kazanc", b:"Britanya, Arktik Takımadalar üzerindeki haklarını Kanada'ya devretti" },
+    { kimlik:"m-027957", odak_yer:["York Factory","Fort Garry (Kızıl Irmak Kolonisi)","Iqaluktuuttiaq (Cambridge Bay)"], t:"1870-07-15", tur:"toprak-kazanc", b:"Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi" },
+    { kimlik:"m-027987", odak_yer:["Victoria (Fort Victoria)","Fort Langley"], t:"1871-07-20", tur:"toprak-kazanc", b:"Britanya Kolumbiyası birliğe katıldı" },
+    { kimlik:"m-028140", odak_yer:["Iglulik","Iqaluktuuttiaq (Cambridge Bay)","Qikiqtarjuaq (Broughton Adası)"], t:"1880-09-01", tur:"toprak-kazanc", b:"Britanya, Arktik Takımadalar üzerindeki haklarını Kanada'ya devretti" },
     { kimlik:"m-028244", odak_yer:["Batoche"], t:"1885-05-12", tur:"isyan", b:"Batoche düştü; Kuzeybatı Ayaklanması bastırıldı" },
     { kimlik:"m-031264", odak_yer:["Bytown"], t:"1982-04-17", tur:"siyaset", b:"Kraliçe II. Elizabeth Ottawa'da 1982 Anayasa Yasası'nı ilan etti; anayasa Kanada'ya devredildi, Haklar ve Özgürlükler Şartı yürürlüğe girdi.", kaynak:"https://www.thecanadianencyclopedia.ca/en/article/constitution-act-1982-plain-language-summary" },
-    { kimlik:"m-031967", odak_yer:["Bytown"], t:"1999-04-01", tur:"bolunme", b:"Nunavut, Kuzeybatı Toprakları'ndan ayrılarak Inuit'lere yönetim alanı olarak kuruldu.", kaynak:"https://statcan.gc.ca/o1/en/plus/5957-nunavut-newfoundland-and-labrador-marking-milestones" }
+    { kimlik:"m-031967", odak_yer:["Iqaluit (Frobisher Körfezi)","Iqaluktuuttiaq (Cambridge Bay)"], t:"1999-04-01", tur:"bolunme", b:"Nunavut, Kuzeybatı Toprakları'ndan ayrılarak Inuit'lere yönetim alanı olarak kuruldu.", kaynak:"https://statcan.gc.ca/o1/en/plus/5957-nunavut-newfoundland-and-labrador-marking-milestones" }
   ]
 },
 { id:"inuit", ad:"İnuit", tur:"devlet", bolge:"kuzey-amerika",
