@@ -2239,7 +2239,7 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 
 ## Ç-MAC-3012-ZAPOLYA — Szapolyai ne zaman Osmanlı'ya tâbi oldu: 1526 mı 1528 mi 1529 mu (30 Aralık 2026, MAC Opus)
 
-TDV suleyman-i (depodaki alıntı): Osmanlılar krallığı tâbi olması kaydıyla tanıdı; günsüz, anlatım sırası Budin'in 1527'de kaybından öncedir · S. L. Tóth (Acta Historica Szeged 86, s. 31-39): 1526 sonbaharından 1528 başına dek beklendi, 29 Şubat 1528 ahidnamesiyle statü tâbi ülke oldu, 18 Ağustos 1529 buluşması bunu onayladı · Bánlaky XIII: 27 Ocak 1528 huzura kabul; 1529 buluşmasını tartışır · eski künye 19 Ağustos 1529. Seçilen: 29 Şubat 1528. İki kaynak birbirinden tam bağımsız sayılmayabilir (ikisi de Łaski'nin raporuna dayanır); TDV gün vermediği için gün çelişkisi yoktur. Okunmadı: Barta, Papp, Fodor, Pálffy.
+TDV suleyman-i (depodaki alıntı): Osmanlılar krallığı tâbi olması kaydıyla tanıdı; günsüz, anlatım sırası Budin'in 1527'de kaybından öncedir · S. L. Tóth (Acta Historica Szeged 86, s. 31-39): 1526 sonbaharından 1528 başına dek beklendi, 29 Şubat 1528 ahidnamesiyle statü tâbi ülke oldu, 18 Ağustos 1529 buluşması bunu onayladı · Bánlaky XIII: 27 Ocak 1528 huzura kabul; 1529 buluşmasını tartışır · eski künye 19 Ağustos 1529. Seçilen: 29 Şubat 1528. ÇİFT TEYİT YOK: gün ve metin Łaski'nin elçilik raporundan gelir (L. Szalay, Adalékok, 1857, s. 124); Tóth, Bánlaky ve History of Transylvania I (s. 596-597) aynı köke dayanır. AÇIK: TDV gün vermez, ama anlatım sırası tanımayı 1527'den önceye koyar; TDV metni 30.12'de açılmadı. Okunmadı: Barta, Papp, Fodor, Pálffy.
 
 ## Ç-MAC-3012-BAC — Baç Osmanlı'ya 1529'da mı 1542-43'te mi geçti (30 Aralık 2026, MAC Opus)
 
