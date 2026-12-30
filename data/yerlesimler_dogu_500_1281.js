@@ -56,7 +56,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
     "f": "1720-09-24",
     "t": "1912-02-12",
     "d": "qing-hanedani",
-    "kaynak": "gün komşudan: Lhasa zinciri (ABİ MERKEZ: Lhasa; 2026-12-30 gezi) · BEYANLI YAKLAŞIKLIK · L. Petech, China and Tibet in the Early 18th Century (Brill, 1950), s.68"
+    "kaynak": "gün komşudan: Lhasa zinciri (ABİ MERKEZ: Lhasa; 2026-12-30 gezi) · BEYANLI YAKLAŞIKLIK · L. Petech, China and Tibet in the Early 18th Century (Brill, 1950), s.68 (yalnız 1720 başlangıcı) | UÇ BEYANI: 1912-02-12 ucu bu yer için okunmuş metinde ayrıca gösterilmedi; künyeden alındı"
    },
    {
     "f": "1912-02-12",

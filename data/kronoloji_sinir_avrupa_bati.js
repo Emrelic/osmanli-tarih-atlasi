@@ -112,11 +112,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Fransa ile İspanya Vervins'te barış imzaladı. II. Felipe Pikardiya'daki bir dizi kaleyi Fransa'ya geri verdi ve antlaşma Cateau-Cambrésis düzenini teyit etti. Geri verilen kalelerin adları okunabilir bir kaynakta bulunamadı.",
   kaynak:"BnF katalog kaydı cb11978828t · Larousse Encyclopédie 'traité de Vervins'" },
 
-{ kimlik:"m-011973","toprak":true,  odak_yer:["Lyon"], t:"1601-01-17", devlet:"fransa", devletler:["fransa","savoya"], sinir_id:"dg5-fr-ch-jura-1",
-  b:"Lyon Antlaşması — Bresse, Bugey ve Gex Fransa'ya geçti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011973","toprak":true,  odak_yer:["Bourg-en-Bresse"], t:"1601-01-17", devlet:"fransa", devletler:["fransa","savoya"], taraflar:["savoya","fransa"], sinir_id:"dg5-fr-ch-jura-1",
+  b:"Lyon Antlaşması — Bresse, Bugey ve Gex Fransa'ya geçti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Bourg-en-Bresse",
   etiket:["antlasma","konu-siyasi","fransa","savoya","isvicre"],
-  d:"Savoy, Lyon Antlaşması'yla Bresse, Bugey ve Gex'i Fransa'ya bıraktı. Böylece Gex bölgesi Fransa'nın oldu; bugünkü Fransa–İsviçre sınırının Cenevre'nin kuzeybatısındaki kesimi bu bölgenin sınırıdır. Savoy'un karşılığında ne aldığı okunabilir bir kaynakta doğrulanamadı.",
-  kaynak:"BnF katalog kaydı cb13750190w" },
+  d:"Savoya, Lyon Antlaşması'yla Bresse, Bugey ve Gex'i Fransa'ya bıraktı. Böylece Gex bölgesi Fransa'nın oldu; bugünkü Fransa–İsviçre sınırının Cenevre'nin kuzeybatısındaki kesimi bu bölgenin sınırıdır. Karşılığında Fransa, Saluzzo üzerindeki hak iddiasından vazgeçti ve Saluzzo Savoya'da kaldı.",
+  kaynak:"Historisches Lexikon der Schweiz, https://hls-dhs-dss.ch/fr/articles/017192/ ve https://hls-dhs-dss.ch/fr/articles/007035/ ; BnF katalog kaydı cb13750190w", ic_not_birlesim:"MUKERRER-3012-T5 (30.12.2026), silinen: m-991031 1601-01-17 «Lyon antlaşması: Bresse, Bugey ve Gex Fransa'ya, Saluzzo Savoya'ya»" },
 
 // ── G5-G7 (1606-11-11 → 1815-06-09) ─────────────────────────────────
 // Başka dosyada ZATEN bulunan maddeler yazılmadı: 1609 On İki Yıl Ateşkesi · Vestfalya 1648 ·

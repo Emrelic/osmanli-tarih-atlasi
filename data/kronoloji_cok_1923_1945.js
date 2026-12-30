@@ -2602,7 +2602,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Addis Ababa",
   yer_kon:[9.03, 38.74],
   d:"Mareşal Badoglio komutasındaki İtalyan kuvvetleri Habeş başkentine girdi. Bu işgal, birkaç gün sonra ilân edilecek ilhakın askerî ön adımıdır.",
-  kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: İtalyan kuvvetleri 5 Mayıs'ta Addis Ababa'ya girdi) · OH 'Ethiopia' https://history.state.gov/countries/ethiopia : \"The Italians invaded Ethiopia and occupied Addis Ababa on May 6, 1936.\"",
+  kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: İtalyan kuvvetleri 5 Mayıs'ta Addis Ababa'ya girdi) · OH 'Ethiopia' https://history.state.gov/countries/ethiopia : \"The Italians invaded Ethiopia and occupied Addis Ababa on May 6, 1936.\" ; Treccani, Enciclopedia Italiana, «Italo-etiopica, guerra» (treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/): 5 Mayıs 1936",
+  ic_not_birlesim:"MUKERRER-3012-T5 (30.12.2026), silinen: m-945109 1936-05-05 «İtalyan kuvvetleri Addis Ababa'ya girdi»",
   ic_not_d:"ÇELİŞKİ: LoC 5 Mayıs, OH 6 Mayıs. LoC'nin günü seçildi. 1936-05-09 ilhak maddesi künyede MEVCUT; bu madde ayrı olay (başkentin işgali). 'Badoglio komutası' LoC'de 'had commanded the Italian forces in the war' olarak geçer." },
 
 { kimlik:"m-017962","toprak":true,  t:"1936-05-06",
@@ -4733,7 +4734,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Addis Ababa",
   yer_kon:[9.03, 38.74],
   d:"Güneyden ilerleyen İngiliz İmparatorluk kuvvetleri Habeş başkentine girdi. İtalyan Doğu Afrikası'nın merkezi düştü; imparator bir ay sonra başkente döndü.",
-  kaynak:"Andrew Stewart, 'Forgotten Fights: The Battle of Amba Alagi 1941', The National WWII Museum https://www.nationalww2museum.org/war/articles/battle-amba-alagi-1941 (özet: 6 Nisan'da Addis Ababa kurtarılmıştı)",
+  kaynak:"Andrew Stewart, 'Forgotten Fights: The Battle of Amba Alagi 1941', The National WWII Museum https://www.nationalww2museum.org/war/articles/battle-amba-alagi-1941 (özet: 6 Nisan'da Addis Ababa kurtarılmıştı) ; I.S.O. Playfair, The Mediterranean and Middle East, c.1 (HMSO 1954), b.22 (ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-22.html): 6 Nisan 1941",
+  ic_not_birlesim:"MUKERRER-3012-T5 (30.12.2026), silinen: m-945102 1941-04-06 «İngiliz Milletler Topluluğu kuvvetleri Addis Ababa'ya girdi»",
   ic_not_d:"İmparatorun 5 Mayıs 1941 dönüşü künyede MEVCUT; bu madde ayrı olay (başkentin düşüşü)." },
 
 { kimlik:"m-018165","toprak":true,  t:"1941-04-09",

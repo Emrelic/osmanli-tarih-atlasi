@@ -55,7 +55,7 @@ window.YERLESIMLER_4FF22B = [
     //   bildirdim. Bu yuzden noktam ile kunye 32 gun AYRISIK duruyor ve
     //   bu AYRISMA BILINCLI, kayitli, ve tek satirlik bir kararla kapanir.
     kur: "1625-01-01",
-  v:[{f:"1895-10-01",t:"1896-08-06",k:"Fransa (himaye)",statu:"vassal",kid:"fransa-cumhuriyet",kaynak:"Le traité de Tananarive, Annales de Géographie 5/20 (1896), persee.fr/doc/geo_0003-4010_1896_num_5_20_5933; tam metin FRUS 1896 d90 (history.state.gov/historicaldocuments/frus1896/d90): signed October 1, 1895, md. 1 himayenin kabulü · bitiş: Loi du 6 août 1896"}],
+  v:[],
     s: [
       { f: "1625-01-01", t: "1787-01-01", d: "merina-oncesi", kesinlik: { f: "yil" }, kaynak: "ABİ/ÇERÇEVE: İmerina krallıkları (merina-oncesi künyesi, TDV madagaskar: Merina XVIII. yy’da birleşti). Kuruluş: encyclopedia.com «Antananarivo» — «Founded in c. 1625» (c.; Vikipedi 1610-1625 aralığı verir, tek dayanak değil); 2. tur 29 Ekim 2026. ⚠️ Şehir 1792-94’te Andrianampoinimerina’ca alındı (encyclopedia.com: «became the residence for Imerina rulers in 1794») — merina künyesinin f=1787’si Ambohimanga’daki taç giymedir; aradaki 5-7 yıl BEYANLI YAKLAŞIKLIK" },
       { f: "1787-01-01", t: "1896-08-06", d: "merina" ,kaynak:"Bitiş: Loi du 6 août 1896 (metin: Digithèque MJP, Université de Perpignan, mjp.univ-perp.fr/constit/mg1896.htm, okundu 30.12.2026): Est déclarée colonie française l'île de Madagascar avec les îles qui en dépendent; aynı gün FRUS 1896 d107 (history.state.gov/historicaldocuments/frus1896/d107): promulgated on the 6th instant · UÇ BEYANI (30.12.2026): başlangıç 1787-01-01 önceki kayıttan devralındı, bu turda yeniden okunmadı."},
