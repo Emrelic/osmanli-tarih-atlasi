@@ -205,6 +205,6 @@ hicaz-kralligi 18/18 · mekke-serifligi 6/6 · suud-birinci 12/13 · suud-ikinci
 
 Bakılmadı (kare açılmadı, verisi kaynakla kısmen düzeltildi): eyyubi-yemen, kesiri, kuayti, usfuri, misir-kavalali, fransiz-misir-seferi, misir-sultanligi, misir-kralligi, misir-cumhuriyeti, misir-arap-cumhuriyeti, misir-gazze-idaresi, darfur, sudan-cumhuriyeti, merini, fas (Alevî), umman, umman-zengibar, umman-ic-imamlik, nebhani-umman, sabah-emirligi, katar, sani-emirligi, bahreyn, trucial-states, birlesik-arap-emirlikleri; sadi 1577 sonrası, misir-eyaleti 1799 sonrası.
 
-Yarım yüklenen kareler (sınır değerlendirmesinde kullanılmadı): guney-yemen 1967-11-30, yemen-cumhuriyeti 1990-05-22 (öteki iki takımda tam görüldü), cezayir 1962-07-05. 1967-11-30 ve 1962-07-05 yeniden çekilmedi. Site Koşu 1228'dedir; bu daldaki yeni maddeler "MADDE YOK" verir.
+Yarım yüklenen kareler (sınır değerlendirmesinde kullanılmadı): guney-yemen 1967-11-30, yemen-cumhuriyeti 1990-05-22 (öteki iki takımda tam görüldü), cezayir 1962-07-05. 1962-07-05 yeniden çekildi, doğru. 1967-11-30 ikinci çekimde de yarım kaldı (kamera Aden yerine Kemeran'da, dolgu eski devirden); veride odak Aden'dir, kare değerlendirilmedi. Site Koşu 1228'dedir; bu daldaki yeni maddeler "MADDE YOK" verir.
 
 Haritada görünen ama veride kapalı boşluklar (koşu bekliyor): Kudüs güneyi (Birüssebi, Masada), Kordofan 1786-1821, Kuveyt 1990 işgali.
