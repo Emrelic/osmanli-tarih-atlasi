@@ -47,7 +47,7 @@ window.KRONOLOJI_PORTEKIZ_B = [
   d:"Şubat 1777'de Kral I. José'nin ölümüyle Marquês de Pombal iktidardan düştü. Lizbon ve çevresindeki hapishanelerden yaklaşık 800 kişi serbest bırakıldı; kızı I. Maria tahta çıkıp Pombal'ı sürgüne gönderdi, onun şirketlerini ve cizvit-karşıtı önlemlerinin bir kısmını gevşetti.",
   kaynak:"Boxer, The Portuguese Seaborne Empire 1415-1825 (1977): \"some 800 individuals were released from the prisons of Lisbon ... when King Joseph died and Pombal fell from power in February 1777\"; Solsten (ed.), Portugal: A Country Study (LoC 1994): \"Jose I died in 1777 ... Maria I (r. 1777-92), who dismissed Pombal and banished him to the village of Pombal.\"",
   ic_not:"Ay (Şubat) teyitli, gün yok; YYYY-01-01 yazıldı (yalnız yıl/ay teyitli)." },
-{ taraflar: ["portekiz"], kimlik:"m-038967","toprak":true,  t:"1809-01-01", b:"Soult Portekiz'i ikinci kez işgal etti (Mart 1809) — Chaves ve Porto'ya yürüdü", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+{ taraflar: ["portekiz"], kimlik:"m-038967","toprak":true,  t:"1809-03-09", ic_not_gezi:"Gün: Oman, Peninsular War II (okundu): öncü 9 Mart 1809'da sınırı geçti; eski gün 1809-01-01 · gezi-iberya2-3012", b:"Soult Portekiz'i ikinci kez işgal etti (Mart 1809) — Chaves ve Porto'ya yürüdü", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","napolyon","iberya"],
   yer_id:"Porto",
   d:"Mart 1809'da Mareşal Soult Galiçya'dan Portekiz'e girerek Chaves'i işgal etti ve Porto'ya yürüdü. Arthur Wellesley komutasındaki birleşik Portekiz-İngiliz ordusu onu Galiçya'ya geri itti. Ocak 1809'da naip prens William Carr Beresford'u Portekiz ordusunun komutanı olarak atamıştı.",
