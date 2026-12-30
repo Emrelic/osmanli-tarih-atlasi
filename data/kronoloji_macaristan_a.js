@@ -52,13 +52,6 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"KISMEN: «ANŽUVINCI», Hrvatski biografski leksikon, https://hbl.lzmk.hr/clanak/787: «Borba za Zadar 1345–1346. završila je Ludovikovim porazom pred Zadrom 1346» (30.12.2026 okundu); yılı taşır · 1 Temmuz için önceki atıf: EB1911, 'Louis I. of Hungary'",
   ic_not:"VIKI2-3012: 1 Temmuz günü okunan akademik kaynakta yok. || ONCEKI: Tek kaynak, gün açık. Atlasta 1358-02-18 Zadar Antlaşması var; bu madde öncül kayıp." },
 
-{ taraflar: ["macaristan"], kimlik:"m-038555","toprak":false,  t:"1382-09-11", b:"I. (Büyük) Lajos öldü — Anjou erkek hattı sona erdi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
-  etiket:["hukumdar","anjou","veraset"],
-  yer_id:"",
-  d:"I. Lajos Nagyszombat'ta ansızın öldü; geride Maria ve Jadwiga adlı iki kız bıraktı. Hanedanın erkek soyu tükendiği için Macaristan ve Polonya tacı kadın vâris etrafında uzun bir iktidar mücadelesine girdi.",
-  kaynak:"«ANŽUVINCI», Hrvatski biografski leksikon, https://hbl.lzmk.hr/clanak/787: «poslije njegove smrti (11. IX 1382)» · «Sigismund», NDB 24: 11 Eylül 1382 (30.12.2026 okundu) · kardeş madde m-008805: Engel (2001) s.195-197",
-  ic_not:"VIKI2-3012: gün 1382-09-10 (yalnız EB1911; MÉL de 10 Eylül der) → 1382-09-11 (HBL + NDB; atlasın m-008805 maddesiyle aynı). Bu iki madde aynı olaydır (mükerrer; silinmedi). || ONCEKI: Tek kaynak (EB1911), gün açık. Atlasta 1342-07-16 (tahta çıkış) ve 1370-11-17 (Polonya tacı) kayıtları var; ölüm günü eksikti." },
-
 { taraflar: ["macaristan"], kimlik:"m-038556","toprak":false,  t:"1382-09-17", b:"Maria Macaristan kraliçesi olarak taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["hukumdar","anjou","veraset"],
   yer_id:"",
