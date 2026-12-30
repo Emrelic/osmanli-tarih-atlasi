@@ -8,7 +8,7 @@ Dal `birlesik-3012`; birinci turun ucu 6d1ef9c51, karşılaştırma tabanı `ori
 - B) gezi-iberya-3012 0ecb7c594 · gezi-kuzey2-3012 82d2fe5c4 · gezi-kurulus-3012 cb0ce74bf · gezi-balkan-3012 b57cfdb56 · postit-umit-3012 c1131ff04 · takili-notlar-3012 676eea4aa · postit-isgal-3012 1670e2113 (postit-opus-3012 f575883e7 bunun içinde)
 - C) postit-kasa-3012 6a32ea1ef · postit-havva-3012 c02b3c976 · postit-661-havva 4a768873c · postit-664-havva 5705ba64c · postit-665-havva f04160b70 · postit-654-havva c8dc9d635 · teyit-fransa-havva-3012 708fbaa9e · gezi-fransa-3012 c1ccf7c04 · gezi-lab-3012 b4cac632e · gezi-amerika-3012 4dcdc24e1 · gezi-orta-3012 741bf5e74 · gezi-arap-3012 fe7f9fb15
 
-teyit-fransa-havva ve postit-664 zaten içerideydi. gezi-amerika, gezi-orta, gezi-lab ve postit-isgal iki kez alındı; yukarıdaki SHA son uçtur.
+teyit-fransa-havva ve postit-664 zaten içerideydi. gezi-amerika, gezi-orta, gezi-lab ve postit-isgal iki kez alındı; yukarıdaki SHA alınan uçtur. gezi-amerika bundan sonra ce4158a13 ile ilerledi (yalnız devletler.js, 4 madde kamera odağı); alınmadı.
 
 Alınmayan: gezi-balkan-havva, gezi-dogu-asya, cizim, motor-pencere, postit-emrelic-2912d.
 
