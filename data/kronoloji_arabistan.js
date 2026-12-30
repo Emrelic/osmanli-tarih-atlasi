@@ -456,7 +456,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["benihalid"], kimlik:"m-015075","toprak":true, yer_id:"Lahsa",  t:"1830-01-01", b:"Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["olum","son","konu-siyasi","konu-kisiler"],
-  yer_id:"",
+  
   d:"Mâcid el-Ureyyir'in Aklâ savaşında ölmesiyle Lahsa, II. Suûdî Devleti'nin (Necid Emirliği) denetimine geçti ve Benî Hâlid emirliği 160 yıllık varlığının ardından kesin olarak sona erdi.",
   kaynak:"devletler.js `benihalid` künyesi: '1830: Mâcid el-Ureyyir Aklâ savaşında öldü; Lahsa Suûd ailesinin denetimine geçti, emirlik kesin olarak sona erdi.'" }
 

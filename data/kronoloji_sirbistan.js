@@ -129,13 +129,13 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["osmanli", "sirbistan-nemanjic"], kimlik:"m-008902","toprak":true, yer_id:"Kosova Ovası (Kosovo Polje)",  t:"1389-06-15", b:"I. Kosova Savaşı — Sırp Krallığı Osmanlı tâbiiyetine girdi", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi.", ic_not_d:"Yenilgiyle Sırp Krallığı Osmanlı'ya haraca bağlandı ve bu tarih Sırp millî hafızasında (Kosova destanı, Vidovdan/Aziz Vitus günü anması) merkezi bir yer tutar. dunya puanı kronoloji_bizans.js'teki aynı olayla eşleştirildi.",
   kaynak:"TDV `kosova`: 'Osmanlılar Balkanlar'da daha kalıcı olarak yerleşmiş ve Sırp Krallığı Osmanlı tâbiiyetine girmişti.'" },
 
 // ───────────────────────── SIRP DESPOTLUĞU (1402-1459)
 
-{ taraflar: ["sirp-despotlugu"], kimlik:"m-009092","toprak":true, yer_id:"Belgrad",  t:"1402-01-01", b:"Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)", tur:"kurulus",
+{ taraflar: ["sirp-despotlugu"], kimlik:"m-009092","toprak":true, t:"1402-01-01", b:"Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)", tur:"kurulus",
   onem:4, dunya:2, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
   yer_id:"",
   d:"Ankara Savaşı'nda (1402) Osmanlı yenilgisinin doğurduğu Fetret Devri'nden yararlanan Stefan Lazareviç, Bizans'tan 'despot' unvanını aldı ve Sırp Despotluğu'nu kurdu; başkent önce Belgrad oldu. Bu, Nemanjiç krallığının Osmanlı vasallığı altında dönüşmüş devamıdır.", ic_not_d:"(devletler.js `sirp-despotlugu` künyesi)",
@@ -202,7 +202,7 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["sirbistan-prensligi", "osmanli"], kimlik:"m-014466","toprak":false, yer_id:"Orašac (Aranđelovac)",  t:"1804-02-14", b:"Birinci Sırp Ayaklanması başladı (Kara Yorgi)", tur:"isyan",
   onem:5, dunya:3, kapsam:"dis", etiket:["isyan","kurulus","konu-siyasi","konu-isyan"],
-  yer_id:"",
+  
   d:"Belgrad sancağındaki yeniçeri (dahi) zorbalığına ve 'knezlerin katliamı'na (Seča knezova, Ocak 1804) tepki olarak Georgije Petrović (Kara Yorgi/Karadjordje) önderliğinde Orašac meclisinde ayaklanma ilan edildi.", ic_not_d:"Bu tarih devletler.js `sirbistan-prensligi` künyesinin f: tarihidir ve modern Sırp devlet sürekliliğinin başlangıcı sayılır.",
   kaynak:"TDV `sirbistan`: '1804'te Karadjordje (Djordje Petkoviç) liderliğinde Sırp isyanı patlak verdi.' Gün: devletler.js künyesi + akademik (B. Jelavich, History of the Balkans, 1983)." },
 
@@ -216,7 +216,7 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["sirbistan-prensligi", "osmanli"], kimlik:"m-014770","toprak":false, yer_id:"Takova (Takovo)",  t:"1815-04-23", b:"İkinci Sırp Ayaklanması (Miloš Obrenović)", tur:"isyan",
   onem:5, dunya:3, kapsam:"dis", etiket:["isyan","konu-isyan"],
-  yer_id:"",
+  
   d:"Knez Miloš Obrenović önderliğinde Takovo meclisinde ikinci ayaklanma ilan edildi. Birincinin aksine Miloš, tam bağımsızlık yerine müzakere yoluyla özerklik hedefledi; bu pragmatik çizgi 1830 fermanına giden yolu açtı ve Obrenović hanedanının temelini attı.",
   kaynak:"TDV `sirbistan`: 'İkinci Sırp isyanı Miloş Obrenoviç isimli bir Sırp knezinin önderliğinde 1815 yılında patlak verdi.' Gün: devletler.js künyesi + akademik (Jelavich)." },
 

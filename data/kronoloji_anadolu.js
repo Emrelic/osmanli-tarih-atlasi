@@ -1808,7 +1808,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["memluk"], kimlik:"m-008806","toprak":false, yer_id:"Kahire",  t:"1382-10-01", b:"VI. Levon Kahire esaretinden fidyeyle kurtuldu", tur:"sosyal",
   onem:3, dunya:2, kapsam:"dis", etiket:["esaret", "fidye", "Kastilya", "konu-kisiler", "konu-sosyal"],
-  yer_id:"", kapsam_genis:true,
+  kapsam_genis:true,
   d:"Krallığın son kralı VI. Levon, Sis'in düşüşünden sonra ailesiyle Kahire'de yedi yıl esir tutuldu; Kastilya Kralı I. Juan'ın ödediği fidyeyle 1382'de serbest bırakıldı ve Fransa'ya sığınarak ömrünün geri kalanını Avrupa saraylarında Haçlı seferi çağrısı yaparak geçirdi; 1393'te Paris'te öldü, Saint-Denis yakınındaki Célestins kilisesine gömüldü.",
   kaynak:"Bournoutian (2006); genel Lusignan hanedanı literatürü — ikincil özetten derlendi, doğrudan doğrulama önerilir" },
 
