@@ -113,5 +113,5 @@ window.KRONOLOJI_SINIR_AFRIKA = [
 { kimlik:"m-010889","toprak":true,  odak_yer:["Ankober","Addis"], taraflar:["adal"], t:"1531-01-01", b:"Davâro ve Şüve eyaletlerinin fethi", tur:"toprak", onem:5, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak","konu-askeri","konu-idari"],
   d:"Ahmed el-Mücâhid 1531'de Davâro ve Şüve (Shoa) eyaletlerini aldı. Bu iki eyalet Habeş krallığının güney kanadını oluşturuyordu; kaybı, kralın başkentini savunmasız bıraktı.",
-  kaynak:"TDV `ahmed-el-mucahid`: \"1531'de Davâro ve Şüve (Shoa) eyaletlerini\"", odak_kimlik:["adal"], kapsam_genis:true }
+  kaynak:"TDV `ahmed-el-mucahid`: \"1531'de Davâro ve Şüve (Shoa) eyaletlerini\" · A. Chekroun, Le Futūḥ al-Ḥabaša : écriture de l’histoire, guerre et société dans le Bar Sa’ad ad-dīn (doktora tezi, Paris 1, 2013; theses.hal.science/tel-01134623), PDF s.79 (1531 dizini: Dawāro seferi, Haziran-Temmuz 1531 «Conquête du Šawā») ve s.413 (okundu); A. Chekroun & B. Hirsch, Muslim-Christian Wars and the Oromo Expansion (Brill 2020, önbaskı halshs-02505427v1), PDF s.6 (okundu): fetih 1531’de Däwaro’ya saldırıyla başladı", odak_kimlik:["adal"], kapsam_genis:true }
 ];
