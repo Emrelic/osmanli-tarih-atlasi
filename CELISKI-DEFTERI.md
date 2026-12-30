@@ -2844,7 +2844,7 @@ Atlas: 14 Temmuz 1500 · Kolankowski 1936, s. 173 (okundu): 15 Temmuz · Encyclo
 NDB «Albrecht» (m-010798'deki alıntı) ve Treccani: 8 Nisan 1525 · Kolankowski 1936, s. 221 (okundu): imza 9 Nisan, biat 10 Nisan. KARAR: antlaşma 8 Nisan (iki bağımsız kaynak); biat 10 Nisan aynı maddede (m-010798) anlatılır.
 
 ## Ç-NUSAYBIN-1918 — Nusaybin Mütareke'de işgal edildi mi (30 Aralık 2026, DUZELT-LEH-3112)
-TDV «Nusaybin» (depodaki önbellek): önce İngiliz, sonra Fransız işgali; gün yok · Eldem, UTAD 5/2 (2021), s. 259 ve özet (okundu; İngiliz arşivi): Nusaybin işgal edilmedi · Fedai, Vakanüvis 8/1 (2023), s. 463-479 (okundu): işgal ihtimali ve 11 Kasım 1919 protesto mitingi, işgal kaydı yok. KARAR: iki makale esas alındı, kaynaksız isg: dilimi kaldırıldı.
+TDV «Nusaybin» (depodaki önbellek): önce İngiliz, sonra Fransız işgali; gün yok · Eldem, UTAD 5/2 (2021), s. 259 ve özet (okundu; İngiliz arşivi): Nusaybin işgal edilmedi · Fedai, Vakanüvis 8/1 (2023), s. 463-479 (okundu): işgal ihtimali ve 11 Kasım 1919 protesto mitingi, işgal kaydı yok. DURUM: AÇIK. Fedai, Eldem'i kullanır; iki bağımsız kaynak koşulu sağlanmadığı için TDV kalır. isg: TDV'nin dediği kadar, beyanlı yaklaşıklıkla geri yazıldı (önce İngiliz, sonra Fransız). Üçüncü bağımsız kaynak borçta: B-DUZELT-LEH-3112-17.
 
 ## Ç-VAN-1918 — Van'ın geri alındığı gün (30 Aralık 2026, DUZELT-LEH-3112)
 TDV «Van» ve Koç Çiftçi 2022, s. 1154 (okundu): 2 Nisan 1918 · Selvi (TÜBA c. 9, s. 90, okundu): 2-6 Nisan arası, giriş için 6 Nisan. KARAR: 2 Nisan kalır. İşgalin başı: Günay-Çaykıran 2020 ve Koç Çiftçi 20 Mayıs 1915, Selvi 17 Mayıs (boşaltma günü); 20 Mayıs yazıldı.
