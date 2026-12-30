@@ -15,12 +15,17 @@ OLAYLAR_FRANSA_KONTROL_1027:1793-01-03:0	1793-01-03	Saluzzo çevresi 1720-1860 a
 KRONOLOJI_COK_ITALYA:1796-05-15:0	1796-05-15	1796-05-15'te yalnız Milano peteği Fransız oluyor; Legnano çevresi Milano Dükalığı renginde kalıyor.	birlesik12: Legnano avusturya/fransa-cumhuriyet zinciri; yayında milano-dukaligi 1395..1859.	eski koşu	data/yerlesimler_avrupa.js
 OLAYLAR_P0055:1799-12-28:0	1799-12-28	1798-1801 karelerinde Osmanlı Filistin'inde Gazze-Remle-Kudüs batısı geniş boyasız (krem) alan (126, 129, 134).	Gazze, Remle, Hebron zinciri Osmanlı (d: 1516..1923); boyasızlığın karşılığı veride görülmedi, sebep ölçülmedi.	şüpheli	data/yerlesimler.js
 OLAYLAR_MISIR1801:1801-08-31:0	1801-08-31	1801-08-31'de İskenderiye Fransız taraması kalkıyor, İngiliz işgali taraması gelmiyor.	birlesik12: İskenderiye isg:ingiltere 1801-08-31..1803-03-14; yayında yok.	eski koşu	data/yerlesimler.js
+OLAYLAR_EK2:1808-11-16:0	1808-11-16	1808-1812 İberya Fransız işgali hiç taranmıyor (155, 161, 177, 191, 222 kareleri iki yanda aynı).	birlesik12: Santander, Porto, Coimbra, Valladolid, Girona isg:fransa-cumhuriyet; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_COK_INCE_DG_AFRIKA:1810-01-01:0	1810-01-01	1810-01-01'de İyon adalarında İngiliz işgali taraması yok.	birlesik12: Lefkada isg:ingiltere 1810-01-01..1815-11-05; yayında yok.	eski koşu	data/yerlesimler.js
+KRONOLOJI_SINIR_AVRUPA_BATI:1813-12-01:0	1813-12-01	1813-12-01'den sonra Valais (Sion, Martigny) boyasız krem delik.	Sion, Martigny __BOSLUK__ 1813-12-01..1815-08-04 (yayın = birlesik12); İsviçre içinde görünür delik.	şüpheli	data/yerlesimler_avrupa.js
+KRONOLOJI_SINIR_BENELUX:1813-12-10:0	1813-12-10	Fransızların boşalttığı Breda (ve 1814-01-27 's-Hertogenbosch) 'İşgal altında: Hollanda' diye taralı.	Breda isg:hollanda 1813-12-10..1814-05-30; kendi ülkesinin kurtardığı şehir işgal olarak gösteriliyor.	şüpheli	data/yerlesimler_avrupa.js
+KRONOLOJI_SINIR_AVRUPA_BATI:1814-02-02:0	1814-02-02	1814-02-02'de Belçika'nın tamamı (Brugge-Namur) 'HOLLANDA' oluyor; maddede yalnız Terneuzen anlatılıyor.	Gent vb. hollanda 1814-02-02..1830 (yayın = birlesik12); o tarihte müttefik geçici idaresi beklenirdi. Akademik kaynakla teyit edilmedi.	şüpheli	data/yerlesimler_avrupa.js
 
 # ÖZET
-# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 122. Bakılmayan temiz sayılmaz.
-# Fransa bakılmayan gün sayısı: 61 (1808-11-16 ve sonrası)
+# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 146. Bakılmayan temiz sayılmaz.
+# Fransa bakılmayan gün sayısı: 37 (1815-06-09 ve sonrası)
 # Fransa: yayında yüklenmeyen 134 madde kare çekilmeden elendi (denetim/GEZI-FRANSA-YAYINDA-YOK-3112.tsv).
 # İngiltere/Britanya: değişimli ve maddeli gün 59; yayında maddesi olan 0; bakılan 0. Bakılmayan temiz sayılmaz.
-# Bulgu satırı: kesin 2, şüpheli 6, eski koşu 8.
+# Bulgu satırı: kesin 2, şüpheli 9, eski koşu 10.
 # Daha önce bakılmış (arac/gezi_madde.js bakti kaydı) günler yeniden okunmadı: Fransa 46, İngiltere 7 gün. Değişim günü olup o güne yazılı maddesi bulunmayan: Fransa 63, İngiltere 17 gün (kare çekilmedi; +-30 gün taranmadı).
 # Yöntem: kronoatlas.com (koşu 1228), başsız tek Chrome; gün başı gün-1 ve gün karesi, değişen noktalara göre sabit çerçeve, yaslama bittikten sonra; 2x4 küçültülmüş tabakalar, yalnız şüpheli yer büyütüldü. Küçük ölçekte ince değişim kaçabilir. Karşılaştırma: origin/birlesik12-3112 (e48b0fb10).
