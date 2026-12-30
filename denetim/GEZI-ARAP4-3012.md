@@ -55,3 +55,28 @@ cezayir 7 (kareler yükleme ekranı, HATA ODAK_AYARLA; yeniden çekilmeli), ital
 - Tunus `d:` dilimlerine kaynak yazıldı (Naki 2016, SBF Dergisi 2016, Uzunçarşılı 1954; üçü de okundu). 21 Temmuz 1535 ve 12 Temmuz 1705 günleri bu metinlerde yok (yıl var), beyan edildi. Gün farkları CELISKI-DEFTERI'nde.
 - m-943178 yıl düzeyinde kaldı.
 - MOTOR LİSTESİ: 1350-1550 Fizan bağımsız devletleri (Benî Nasr / Traghen vb.) için künye ve renk yok.
+
+## Altıncı kol (30.12.2026, aynı dal): Libya, Suriye, Lübnan, Irak, Filistin, Ürdün
+
+Kareler canlı siteden (Koşu 1228) tam boy açıldı. Bu daldaki veri düzeltmeleri Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
+### Düzeltilenler
+
+- Libya 1930-1951 işgal bölgeleri; Suriye 1831/32-1840/41 Mısır idaresi 22 noktada (`v:`), Tiberya zinciri.
+- 1917-1923 işgal günleri: Akkâ, Tiberya, Yafa, Birüssebi, Remle, Askalân, Betar, Gibea, Masada, Beyrut, Sûr, Deyrülkamer, Sayda, Trablusşam, Lübnan, Gubla, Krak, Tartus, İskenderun, Antakya, Baalbek, Akrabâ, Havran, Banyas, Katna, Mısyâf, Bâlis, Azez, Humus, Hama, Muhambal, Tedmür, Amman, Kerak, Dibon. Kaynak: Allenby raporları, London Gazette 30492, 31087, 31498 (OKUNDU).
+- Irak: Semâve 1914-11-22 → 1917-12-01, Kûfe ve Dîvâniye 1917-03-11 → 1917-12-01, Ramâdi → 1917-09-29, Fellûce → 1917-03-19; Nîl'e Hille'nin dilimi. Kaynak: Moberly, Campaign in Mesopotamia III-IV (OKUNDU). Aralık başı ay düzeyidir (beyanlı).
+- Koordinatörün dokuz yeri (Tartus, Mısyâf, Havran, Katna, Krak, Bâlis, Köysancak, Thasos, Pella) ve aynı kusurlu başkaları: Erbil, Hayraw, Şehrizor, Halepçe, Taşoz, Praviște, Yenice-i Vardar, Kılkış, Lanzaka, Sint-Truiden, Tongeren, Dinant, Mohaç, Birgi, Sart, Havsa, Vize, Demirköy, İğneada, Lastovo, Ferahâbâd, Sultâniye ("gün komşudan").
+- #716: Şerşel → 1840-03-15, Medea → 1840-05-17, Miliana → 1840-06-08, Blida → 1837-05-30 (Montrond II, 1847, OKUNDU); m-943180, m-943181, m-943182.
+- Hasekke 1920-2000 boşluk → Suriye zinciri; Halep 1918-10-23 → 1918-10-27 (m-029008, çelişki defterinde).
+- 1948 sonrası: Birüssebi ve Askalân 1949-02-24'ten, Masada 1949-04-03'ten israil-devleti (önce Filistin renginde kalıyordu); Betar, Gibea ve Banyas'a eksik işgal dilimleri; Bozra 1923-2000 boşluk → Ürdün. Kaynak: 1949 ateşkes anlaşmaları (Yale Avalon). Şehirlerin Ekim-Kasım 1948 alınış günü okunan metinde yok, beyanlı.
+- Yeni nokta: Hayfa, Nâsıra (Nazareth); abi merkez Akkâ. 1949-1967'de kuzey İsrail Ürdün/Filistin rengindeydi, çünkü canlı nokta yoktu.
+- Kamera: m-025531 (1618) Toskana'yı gösteriyordu → Ba'lebek.
+
+### Açık kalanlar
+
+- #724: Suriye mandası 1923-46 Golan Filistin renginde, Ürdün üç parmak hâlinde Suriye'ye giriyor (1949-1958 karelerinde de sürüyor).
+- 1948-49 geçişinde Cebel Dürzî, Şam, Halep devletleri ve İskenderun Sancağı'nın künyesi ve rengi var, noktası yok: madde değişimi haritada görünmez. Nokta vermek belgeli hat çiftlerini de değiştirir → MOTOR/KARAR LİSTESİ.
+- Sirenayka Emirliği 1949-51 (künye ve renk var, nokta yok); 1919 Trablus Cumhuriyeti künyesi yok → MOTOR LİSTESİ.
+- Birleşik Arap Cumhuriyeti ↔ Ürdün (1958-61) belgeli hat çifti yok; Türkiye-Suriye hattı Kilis-Cerablus arasında basamaklı (1924-46); Lazkiye 1924-36 canlıda manda renginde, veri alevi-devleti-lazkiye (koşudan sonra bakılmalı).
+- 1941-44 Alman işgali Yunanistan'da yalnız Atina ve Selanik çevresinde; Dâmgan 1941 yazılmadı. Payas, Dörtyol 1918-10-30 ve Lazkiye 1918-10-08 günleri kaynaktan doğrulanmadı.
+- Tarama: Şehrizor, Halepçe (`s` 1508-1554 / `d` 1535-1550), İğneada, Vize (`s`/`v` 1424-1453), Praviște, Lanzaka (`s`/`v` 1372-1387) çakışmaları bu turdan ÖNCE vardı, dokunulmadı.
