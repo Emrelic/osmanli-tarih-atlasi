@@ -2054,3 +2054,11 @@ Encyclopaedia Iranica özeti: 1816 · Nalivkin (Fr. 1889, s.134-135): 1235 H. ba
 ## Ç-HIVE-1645 — Ebülgazi'nin Hîve'yi alışı (30 Aralık 2026, gezi-orta-asya2)
 
 TDV ve Desmaisons çevirisi (s.343, 1055 H.): 1645 · Howorth II/2 s.901: 1644. 1645 tutuldu. KAPANDI.
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+## Ç-KASGAR-1680 — Galdan'ın Kaşgar ve Yarkent'i bağlaması (30 Aralık 2026, gezi-orta-asya2)
+
+- UNESCO HCCA V, s.157 ve 193: 1680; s.193 dn.39 tarihlerin 1678 ile 1683 arasında değiştiğini, çoğunluğun 1680'i kabul ettiğini söyler. TDV'ye dayanan m-012815: 1682.
+- Karar: harita ve madde değişmedi, çelişki m-012815'te yazılı. İkinci bağımsız akademik kaynak okunmadı.
+- Durum: AÇIK.
+<!-- GEZI-ORTAASYA2-3012-SON -->

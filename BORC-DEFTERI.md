@@ -3481,3 +3481,19 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-ALTINORDA-3012-13: "MADDE YOK" veren kareler (Gulca 1946-06-27, Kabartay 1557-07-01, Kumuk 1786, Kafkas İmamlığı 1832-10-29 ve 1840-03-08): görüntüsü alınamadı, bakılmış sayılmadı.
 - [ ] B-GEZI-ALTINORDA-3012-14: Sarapul 1596, Birsk 1663 ve Kungur 1648 öncesinde boş: aşağı Belaya ile Kama kıvrımının sahibi okunmadı.
 - [ ] B-GEZI-ALTINORDA-3012-15: Kazan künyesinde yakın maddeler var, mükerrerlik kararı verilmedi: 1487-01-01 ile 1487-07-09/10 (vasallık), 1552-01-01 ile 1552-01-15 (Yâdigâr).
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+## B-GEZI-ORTAASYA2-3012 — Orta Asya ve Afganistan, ikinci gezi (dal `gezi-orta-asya2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-ORTAASYA2-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede paketle yenile, surum_damgala ve denetle KASA'da koşar.
+- [ ] B-GEZI-ORTAASYA2-3012-2: "MADDE YOK" veren kareler (site o günde maddeyi göstermedi, bakılmış sayılmadı): Hokand 1864-06-24, 1876-03-02 (iki madde); Yakub Bey 1871-07-04; Türkistan ÖSSC 1919-01-21, 1919-10-08, 1920-06-22; Alaş 1918-01-01.
+- [ ] B-GEZI-ORTAASYA2-3012-3: m-012456, Hîve'nin Buhara'ya geçişinde m-012457'nin mükerreri görünüyor; hangisinin kalacağına karar verilmedi.
+- [ ] B-GEZI-ORTAASYA2-3012-4: Aksu ve Üçturfan 1504'te Mirza Ebûbekir'ce yağmalandı (Tarikh-i-Rashidi); sonraki sahip okunmadı, Moğulistan kaldı.
+- [ ] B-GEZI-ORTAASYA2-3012-5: Türkistan'ın Hokand'a geçişi 1816 yazıldı; Iranica'nın tam metni okunmadı (Ç-TURKISTAN-1816).
+- [ ] B-GEZI-ORTAASYA2-3012-6: Kuça, Karaşar ve Turfan'ın Moğulistan'dan Yarkent Hanlığı'na geçiş yılı okunmadı; harita Muhammed Han'ın tahta çıkışını (1591) kullanır (UNESCO HCCA V, s.185).
+- [ ] B-GEZI-ORTAASYA2-3012-7: Çerçen ve Çarklık'ın 1514 ucu ile Yarkent Hanlığı'nın 1705 sonu için yere özgü kaynak okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-8: Hucend'in 1842-43'te Buhara'dan Hokand'a dönüş günü okunmadı; Taşkent'le birlikte 1843-02-01 yazıldı (Nalivkine 1889).
+- [ ] B-GEZI-ORTAASYA2-3012-9: Dört dolgu noktası beyandır: Çatkal ve Kökşaal vadilerinde bağın kaynağı yok, Gur ile Hezâre dağlarında bağ UNESCO HCCA V'ten. Hezâre dağları 1819-1893 beyanlı boşluk: Kâbil'e bağlılık derecesi okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-10: canlı haritada Rusya-Kazak sınırı boyunca (Ural, Orsk, Troitsk) boyasız şerit görüldü. Önceki dallarda konan noktalar kapatıyor olmalı; ölçülmedi, sonraki koşudan sonra bakılacak.
+- [ ] B-GEZI-ORTAASYA2-3012-11: arac/gezi_goruntu.mjs her Chrome oturumunun ilk karesini açılıştaki eski boyayla çekiyor. Bu gezide ısındırmalı kopya kullanıldı, araç değiştirilmedi.
+<!-- GEZI-ORTAASYA2-3012-SON -->

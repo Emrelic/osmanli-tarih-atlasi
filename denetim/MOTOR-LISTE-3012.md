@@ -103,3 +103,15 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | Orenburg Kazak hükûmeti (Dutov) | 1918-07-07 - 1918-11-18 | Beyanlı boşluk (Ganin'in Dutov yayını) | Künye ve renk yok |
 | Aday boyu (Üstyurt, Beyneu) | 1847-1873 | Beyanlı boşluk (UNESCO HCCA VI, s.41) | Künye ve renk yok |
 | `kumuk-samhalligi` başlangıcı | 1578 yerine en geç 1555 (Belokurov 1889: şamhalın Moskova'ya elçisi) | Tarki 1501-1578 Safevî | Künye değişikliği |
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+### Orta Asya ikinci gezisinin künye istekleri (30.12.2026)
+
+| İstek | Dönem | Bugünkü durum | Tür |
+|---|---|---|---|
+| Duğlat beyliği (Mirza Ebûbekir; Kaşgar, Yarkent, Hotan) | 1480-1514 | Beyanlı boşluk (Tarikh-i-Rashidi; UNESCO HCCA V) | Künye ve renk yok |
+| `yarkent-hanligi` bağlılığı | 1680-1705 Cungar'a bağlı (UNESCO HCCA V, s.183, 194; son yıl 1696 da veriliyor) | `tabi:` yok | Künye değişikliği |
+| Hezâreler (Orta Afganistan) | 1819-1893 | Beyanlı boşluk (UNESCO HCCA V, s.299; VI, s.432) | Künye ve renk yok |
+| Künye maddesi m-024651 | 1465 | Dayanağı Vikipedi; Rashidi Yarkent'i yaklaşık 1468-69, Kaşgar'ı 1480 verir | Künye maddesi |
+| Künye maddesi m-025876 | 1680 Turfan | Harita 1679 (UNESCO HCCA V, s.149, 157) | Künye maddesi |
+<!-- GEZI-ORTAASYA2-3012-SON -->
