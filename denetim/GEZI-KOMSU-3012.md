@@ -39,3 +39,7 @@ Açık: 054/055 Galiçya'da Tarnów, Rzeszów için yerleşim noktası yok (veri
 Düzeltildi: 008 kuşatma süresi · 011 okura görünen iç cümle · 005/006/009 kamera.
 Açık: 002/003 ve 005/006 mükerrer · 002 Aralık 1526 boyası, 004 Zápolya iki renk, 007 Eğri günü (şüpheli).
 
+## Macaristan-Habsburg 013-038
+Düzeltildi: 019 okura görünen iç not · 015 Linz günü Habsburg 025 ile aynılandı (16.12.1645).
+Açık: 021/022, 026/027 ve iki Linz kartı mükerrer · 016 Nógrád yalnız yıl · 019/020 kamera geniş · 028, 029 metin (şüpheli).
+
