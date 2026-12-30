@@ -2,6 +2,8 @@
 
 Bakılan madde: 641
 
+Bakış biçimi (alt ajan beyanı): 641 maddenin 508'i tam boy, 133'ü yalnız küçük resim. Bulgular veride tek tek doğrulanmış sayılmaz; '1921-03-23 Afyon/Adapazarı işgali yok' bulgusu yanlış alarm (isg kaydı var, Adapazarı 03-25'te başlar).
+
 ## Bulgular (DOĞRULANMAMIŞ, alt ajan)
 
 # Harita gezisi 1850-1923 bulguları (yayın koşu 1228)
