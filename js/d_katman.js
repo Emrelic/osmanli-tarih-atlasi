@@ -1126,7 +1126,7 @@ function _dPc(islem, girdiler) {
     catch (e2) { return pc[islem].apply(null, girdiler.map(_dYuvarla5)); }
   }
 }
-var _D_SURE_ILETI = "süre sınırı", _dAsilanIz = {};
+var _D_SURE_ILETI = "sure-siniri", _dAsilanIz = {};
 var _D_KIRINTI_KM2 = [0.1, 1];
 function _dKirintisiz(parcalar, km2) {
   return parcalar.map(function (mp) {
