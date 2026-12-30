@@ -3113,3 +3113,11 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-MAC-3012-ABD-GOVDE (30.12.2026, motor penceresi): koşu 1226 inişinden (27.12) beri `abd` gövdesi 1999-12-10'da bozuk: aynı devletin poligonları birleştirilmemiş, 200 kenar iki poligonda ortak (inişten önce 0), poligon sayısı 509 → 529. Koşu 1228 verisinde sürüyor (site sayfasında ölçüldü).
   Asan yama: ABD–Meksika sınırında 5 köşeli, alanı ~0 kırıntı, [-115.3357, 32.6666]–[-115.316, 32.668] (Mexicali yöresi); gövdedeki 235. poligonun kenarına kıl payı oturuyor. Tek başına bu yama gövdeden çıkarılırken polygon-clipping 0.15.7 bitmiyor (75 sn'de kesildi). 819 yamanın 661'i 0,1 km²'den küçük (Meksika sınırı 476, Kanada 151, Alaska 34), toplam ~10,5 km².
   Kökten çare (yapılmadı): motorda devlet gövdesi yazılırken aynı kimlikli komşu parçalar birleştirilsin; ortak kenarı kalan öteki gövdeler taranmadı. Sitede js/d_katman.js kırıntıları atarak ve kesimi işçide sınırlayarak dolanıyor (dal donma-3012).
+
+## Gezi Amerika (30.12.2026, dal gezi-amerika-3012)
+
+- [ ] GEZI-AMERIKA-3012-1: veri düzeltmeleri (Fort Ross, Vincennes, Haiti/Dominik işgali, Florida maddeleri) koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. denetle koşturulmadı (yasaktı); kapıda Değişmez 2 sınanacak.
+- [ ] GEZI-AMERIKA-3012-2: çeviri bekleyen kimlikler: m-942001..m-942007, m-013938 (başlık).
+- [ ] GEZI-AMERIKA-3012-3: koşu/kod isteyen ya da çözülemeyen bulgular post-it #684-#694.
+- [ ] GEZI-AMERIKA-3012-4: Falkland 1982 işgali ve Río Negro 1879 için akademik kaynak okunamadı/okunmadı (nam.ac.uk 404, nationalarchives.gov.uk 403, gov.fk 404; Rock 1987 okunmadı).
+- [ ] GEZI-AMERIKA-3012-5: Haiti işgalinin son günü kaynakta yalnız "1934 Ağustos ortası"; 15'i beyanlı yaklaşıklık.
