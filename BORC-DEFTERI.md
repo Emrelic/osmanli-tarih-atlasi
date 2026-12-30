@@ -3599,3 +3599,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-MADDESIZ-3012-8: 1609 Guatemala kaptanlığı: Encyclopedia of Latin American History and Culture, «Guatemala, Audiencia of» ilk askerî başkanı 1611-1626 Conde de la Gómera olarak verir; künyedeki 1609 sınanmalı.
 - [ ] B-MADDESIZ-3012-9: 1861 İspanyol ilhakı: okunan kaynak 17 Mart der, yaygın gün 18 Mart; Dominik yerleşimleri iki gün arasında bölünmüş.
 - [ ] B-MADDESIZ-3012-10: İncelenmeyenler: yılı 1 Ocak olarak yazılmış Avrupa ve Amerika kırılmalarının çoğu (13:45 ölçümünde 101 gün, 242 yer) ve ilk kez beliren kuruluş kırılmaları.
+- [ ] B-MADDESIZ-3012-11: 1821-06-24 (Carabobo) gününde Büyük Kolombiya'ya geçen sekiz yer maddesiz kaldı: Barinas, Calabozo, Carora, Guanare, Mérida, Caraballeda, San Carlos de Río Negro, San Cristóbal. Savaş Caracas'ı kurtardı; bu yerlerin kendi geçiş günleri okunmadı.
