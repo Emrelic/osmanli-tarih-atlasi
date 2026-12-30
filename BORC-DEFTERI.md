@@ -3066,3 +3066,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - 1921-03-23 · KASA gezisi: 23 Mart 1921 maddesinde Bilecik işgali haritada yok. TDV milli-mucadele: '23 Mart'ta Bilecik ve Afyon'u işgal ettiler' (Afyon veride var, Bilecik yok). TDV bilecik ayrıca 8 Ocak 1921 ve 13 Temmuz 1921 işgallerini anıyor; veride yalnız 1921-07-22 var (data/yerlesimler.js:151). Bitiş günleri TDV'de yok — onlar bulununca eklenecek.
 - 1916-09-17 · KASA gezisi: mükerrer maddeler. ① Tâif'in Şerif Hüseyin'e geçişi iki madde: m-017164 (olaylar_lab19_2s.js:800, ayrıntılı) ve m-017165 (olaylar_p0917dunya.js:29). ② 1920-04-23: m-017543 'TBMM'nin açılışı ve Sevr' ile m-017544 'TBMM'nin açılışı' aynı olay; Sevr (10.08.1920) ayrıca m-017582'de var. Öneri: m-017165 kaldırılsın, m-017543 kaldırılsın ya da yalnız Sevr'in Osmanlı kronolojisi maddesi olarak 1920-08-10'a taşınsın. Madde silme kararı gerektiriyor.
 - 1915-06-10 · Kemeran: isg günü ve yılı yalnız Britannica'ya dayanıyor (yasak kaynak). Akademik kaynak OKUNMADI (tek arama yapıldı, bulunamadı); TDV'de kamaran maddesi yok.
+
+## KASA 30.12.2026 — motor penceresini bekleyen devlet kimliği ve rengi
+
+- #637: yeni devlet 'Sicilya Komünü' (Communitas Siciliae), 1282-03-30..1282-08-30, başkent Palermo, önerilen renk #7094cc (G. Colomer Pérez, De Medio Aevo 14/2, 2025, s.295). devletler.js + renkler.py BOYALAR.
+- #639: Suriye Hospitalierleri için devlet künyesi ve rengi yok (Merkab/Margat, 1186-1285). Kimlik ve renk önerisi henüz yazılmadı.
