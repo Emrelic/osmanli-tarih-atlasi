@@ -3450,3 +3450,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Fas'ta 1907-1912 işgalleri (gezi-arap4):** Vecde (Mart 1907), Dârülbeyzâ (1907), Fes (1911), Arâiş ve Kasrülkebîr (1911) için `isg:` dilimi yok. Okunan tek metin Morel 1912, polemik eser; akademik kaynak bulunana kadar yazılmadı.
 - **Ifni'nin fiilî devir günü (gezi-arap4):** atlas maddesi 30 Haziran 1969 der (m-030789, web kaynağı); okunan BOE metni yalnız 13 Mayıs 1969 yürürlüğünü verir. Harita 13 Mayıs'ı kullanır.
 - **Yalnız yıl düzeyinde kalan maddeler (gezi-arap4):** Güney Yemen 1969 ve 1986, İspanyol Fas'ı 1936 ayaklanması (Temmuz), Kuveyt anayasası 1962, Irak-Kuveyt tutanağı 1963. Kaynak aranmadı.
+
+## GEZI-ARAP5-3012 — Mısır, Fas, Merînî, Umman, Körfez gezisinden kalanlar (30.12.2026, dal gezi-arap5-3012; ayrıntı denetim/GEZI-ARAP5-3012.md)
+- **Fas'ta 1907-1912 işgalleri (yukarıdaki gezi-arap4 satırı): ÖDENDİ.** Vecde, Dârülbeyzâ, Fas, Miknâs, Rabat, Selâ, Arâiş, Kasrülkebîr için `isg:` yazıldı (Bernard, Le Maroc, 1916; okundu).
+- **Gwadar (yazılmadı):** 1792'den Umman'ın (Lorimer I/1 s. 601-603, okundu). 1958'de Pakistan'a devri açık akademik kaynakta okunamadı (QDL, Iranica, loc.gov 403). Mekran'da 1947 öncesi komşu nokta yok; tek nokta bütün kıyıyı boyar.
+- **Katye ve Feremâ:** 9 Haziran 1967 sonrası İsrail işgal dilimi yok. Kaynak aranmadı.
+- **Dâr Masalit, Kebkâbiye 1884 sonrası:** künye yok, komşu sahibin renginde.
+- **Mombasa 1746-1837 (Mezrûî valileri):** fiilen bağımsızlar (Miles II, Guillain I; okundu); künye yok, harita Umman-Zengibar gösteriyor. 1824-1826 İngiliz himayesi (Miles II s. 330-331) de yazılmadı.
+- **Merakeş 1374 sonrası ayrı Merînî kolu** ve Medea 1370-1372, Annaba 1357: Mercier II'de geçiyor, haritaya yazılmadı.
+- **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).

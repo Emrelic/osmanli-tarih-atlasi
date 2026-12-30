@@ -2005,3 +2005,18 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Berber'in Mehdîlere geçişi: Gleichen 1905 s. 249 ve Wingate 1891 bir yerde 20 Mayıs 1884 · Gleichen'in Berber maddesi ve Wingate'in tanık anlatısı 26 Mayıs. Atlas 20 Mayıs'ta kaldı. AÇIK.
 - Ubeyyid'in teslimi: TDV 19 Ocak 1883 · Gleichen s. 246-247: 17 Ocak. TDV günü kaldı. AÇIK.
 - Bahreyn'in Umman'ca alınışı: Lorimer 1717 · öteki anlatılar 1718. Veri yazılmadı. AÇIK.
+
+## Ç-FAS-MISIR-KORFEZ (30 Aralık 2026, gezi-arap5; sayfalar maddelerin `kaynak` alanında)
+- Fas şehrinin Alevîlere geçişi: TDV ve Nozhet-Elhâdi 1666 · Cour ve Mercier III 1667. Seçilen: TDV günü 6 Haziran 1666. KAPALI.
+- Merakeş'in Alevîlere geçişi: TDV 1669 · Nozhet, Mercier III ve Meakin 1668. Üç kaynak TDV'ye karşı; birbirinden bağımsız oldukları ölçülmedi (Mercier Nozhet'i kullanır). TDV yılı kaldı. AÇIK.
+- Tâze: Cour ve Meakin 1664 · Mercier III Nisan 1666. AÇIK (seçim yerleşim kaydında beyanlı).
+- Vecde'nin Fas'a dönüşü: TDV 1797 · Cour ve Mercier 1795. TDV yılı kaldı. AÇIK.
+- Arzila'nın Alevîlere geçişi: TDV 1691 · Cour ve Mercier 1669/1673. Yazılan 1669, beyanlı. AÇIK.
+- Dârülbeyzâ işgali: TDV 30 Temmuz 1907 · Bernard (1916) s. 336: 30 Temmuz cinayetin günü, çıkarma 5 Ağustos. Seçilen 5 Ağustos. KAPALI.
+- Sellûm'un geri alınışı: TDV 24 Mart 1916 · Wavell (1928) 14 Mart 1916. AÇIK.
+- Süveyş'ten İngiliz çekilmesi: CVCE metni 18 Haziran 1955 · Bar-On Haziran 1956. Kanal bölgesindeki İngiliz üssü haritada gösterilmiyor; veri yazılmadı. AÇIK.
+- Sokotra'nın boşaltılması: Mahra künyesi 1511 · Miles I 1512'ye kadar uzayabilir. AÇIK.
+- Buraymî'nin boşaltılması: 25 Ekim 1955 anlatısı · FRUS 1955-57 XIII belge 183: 26 Ekim. Seçilen 26 Ekim. KAPALI.
+- Tilimsan'dan Merînî çekilişi: 1359 · 1360 (Mercier II). AÇIK.
+- Maskat'ın İranlılarca alınışı (m-943342, gezi-arap4 kaydı): Lorimer I/1 s. 406 1737-38 · Miles I s. 257-259: ilk sefer 1737'de döndü, Maskat ancak 1743'te (Ocak-Mayıs) düştü (Otter'in günlüğüne dayanır). Veri değiştirilmedi. AÇIK.
+- Mombasa'dan son Portekiz çekilişi: Boxer-Azevedo başlığı 1729 · Miles I s. 249-252 1731-32. Yazılan 1729 (yıl). AÇIK (Boxer metni okunmadı).
