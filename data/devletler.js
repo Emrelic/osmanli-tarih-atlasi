@@ -6715,7 +6715,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"gran-kolombiya", ad:"Büyük Kolombiya (Gran Colombia)", tur:"cumhuriyet", bolge:"guney-amerika",
-  f:"1819-12-17", t:"1831-01-01", baskent:"Bogotá",
+  f:"1819-08-10", t:"1831-01-01", baskent:"Bogotá",
+  ic_not_f:"AMDZ-3012-6 (30.12.2026): f 1819-12-17 (Angostura ilani) -> 1819-08-10. BEYANLI: 10.08-17.12.1819 arasinda kurtarilan Yeni Granada topraklari ayni cumhuriyet hattina yazildi.",
   ozet:"Simón Bolívar'ın İspanya'ya karşı zaferinin ardından kurduğu, bugünkü Venezuela, Kolombiya, Ekvador ve Panama'yı kapsayan büyük cumhuriyet; iç bölgesel çekişmelerle üçe (dört) ayrı devlete bölündü (Venezuela, Kolombiya, Ekvador — her biri ayrı kayıt açılmadı).",
   kaynak:"kolombiya",
   kronoloji:[
@@ -11054,17 +11055,18 @@ window.DEVLETLER = [
     { kimlik:"m-024992", odak_yer:["Aden"], t:"1517-04-15", tur:"son", b:"Son hükümdar II. Âmir San'a yakınında öldürüldü, hânedan sona erdi (23 Rebîülevvel 923)", kaynak:"TDV, 'Tâhirîler' (Yemen) — https://islamansiklopedisi.org.tr/tahiriler--yemen" }
   ] },
 { id:"yeni-granada-valiligi", ad:"Yeni Granada Genel Valiliği", tur:"gecici-isgal", bolge:"guney-amerika",
-  f:"1717-05-27", t:"1810-07-20",
-  ozet:"Bogotá merkezli İspanyol genel valiliği (bugünkü Kolombiya, Ekvador, Panama ve 1777'ye dek Venezuela); 1723'te kaldırılıp 1739'da yeniden kuruldu; 1810 bağımsızlık hareketleriyle dağıldı.",
-  kaynak:"encyclopedia.com 'New Granada, Viceroyalty of' — «Following a failed start (1717–1723), the Viceroyalty of New Granada ... was reestablished in 1739»", ic_not:"DUNYA-1102 2. geçiş F: teyit beyanli yaklasiklik. Önceki kaynak (Diccionario de Historia de Venezuela (Fundación Empresas Polar) 'Nueva Granada, ) dayanak olamaz, değiştirildi. Yalniz yillar teyit (1717, 1723, 1739). 27 Mayis 1717 gunu acilan akademik sayfada okunmadi (Redalyc/UAB PDF'leri okunamadi; EcuRed 12 Ekim 1717 verir, ikincil). 1723-1739 kesintisi kunyede beyan edilmeli. t=1810 okunmadi.",
-  not:"30 Eylül 2026 KUNYE-UYGULA-0930. 🟡 1723-11-05 → 1739-08-20 arası valilik YOKTU (Yeni Granada Peru'ya bağlı audiencia) — künye tek pencere, ara boşluk BEYANLI. t: 1810 dağılma; valilik 1816'da yeniden kuruldu, Boyacá (1819) sonrası sona erdi — o dönem bu künyenin DIŞINDA.",
+  f:"1717-05-27", t:"1819-08-10",
+  ozet:"Bogotá merkezli İspanyol genel valiliği (bugünkü Kolombiya, Ekvador, Panama ve 1777'ye dek Venezuela); 1723'te kaldırılıp 1739'da yeniden kuruldu; 1810 bağımsızlık hareketleriyle sarsıldı, 1816’da yeniden kuruldu ve Ağustos 1819’da Bogotá’nın kaybıyla sona erdi.",
+  kaynak:"encyclopedia.com 'New Granada, Viceroyalty of' — «Following a failed start (1717–1723), the Viceroyalty of New Granada ... was reestablished in 1739»", ic_not:"DUNYA-1102 2. geçiş F: teyit beyanli yaklasiklik. Önceki kaynak (Diccionario de Historia de Venezuela (Fundación Empresas Polar) 'Nueva Granada, ) dayanak olamaz, değiştirildi. Yalniz yillar teyit (1717, 1723, 1739). 27 Mayis 1717 gunu acilan akademik sayfada okunmadi (Redalyc/UAB PDF'leri okunamadi; EcuRed 12 Ekim 1717 verir, ikincil). 1723-1739 kesintisi kunyede beyan edilmeli. t=1810 okunmadi. AMDZ-3012-6 (30.12.2026): t 1810-07-20 -> 1819-08-10 (hukuki devamlilik; J. M. Restrepo, t. II s. 540-541: Samano 9 Agustos kacti, Bolivar 10 Agustos Santafe ye girdi). 1810-1816 yurtsever donem beyani: ayri kunye yok. 1819-1821 Ispanyol elinde kalan yerler yerlesim zincirinde ispanya.",
+  not:"30 Eylül 2026 KUNYE-UYGULA-0930. 🟡 1723-11-05 → 1739-08-20 arası valilik YOKTU (Yeni Granada Peru'ya bağlı audiencia) — künye tek pencere, ara boşluk BEYANLI. t: 10 Ağustos 1819 (Bolívar’ın Santafé’ye girişi). 1810-1816’da merkez yönetimi fiilen cuntalardaydı — BEYANLI.",
   kronoloji:[
     { kimlik:"m-026063", odak_yer:["Bacatá (Bogotá)"], t:"1717-05-27", tur:"kurulus", b:"V. Felipe'nin kraliyet fermanıyla Yeni Granada Genel Valiliği kuruldu.", kaynak:"Diccionario de Historia de Venezuela (Fundación Empresas Polar) 'Nueva Granada, Virreinato de'" },
     { kimlik:"m-026100", odak_yer:["Bacatá (Bogotá)"], t:"1723-11-05", tur:"siyaset", b:"Valiliğin kaldırılması emri verildi (kraliyet fermanı).", kaynak:"Diccionario de Historia de Venezuela 'Nueva Granada, Virreinato de'" },
     { kimlik:"m-026175", odak_yer:["Bacatá (Bogotá)"], t:"1739-08-20", tur:"kurulus", b:"Valilik kraliyet fermanıyla yeniden kuruldu.", kaynak:"Diccionario de Historia de Venezuela 'Nueva Granada, Virreinato de'" },
     { kimlik:"m-026425", odak_yer:["Mérida"], t:"1777-09-08", tur:"toprak-kayip", b:"Venezuela eyaletleri Venezuela Genel Kaptanlığı'nda idari ve askeri olarak ayrıldı.", kaynak:"Diccionario de Historia de Venezuela 'Capitanía General'" },
     { kimlik:"m-026449", odak_yer:["Hunza (Tunja)","Bacatá (Bogotá)"], t:"1781-03-16", tur:"isyan", b:"Socorro'da Comuneros ayaklanması başladı.", kaynak:"Britannica 'Comuneros' revolt (gün teyit edilmedi)" },
-    { kimlik:"m-026915", odak_yer:["Bacatá"], t:"1810-07-20", tur:"son", b:"Bogotá'da bağımsızlık hareketiyle valilik dağılma sürecine girdi.", kaynak:"Diccionario de Historia de Venezuela 'Nueva Granada, Virreinato de'; Britannica 'Viceroyalty of New Granada'" }
+    { kimlik:"m-026915", odak_yer:["Bacatá"], t:"1810-07-20", tur:"siyaset", b:"Bogotá'da bağımsızlık hareketiyle valilik dağılma sürecine girdi.", kaynak:"Diccionario de Historia de Venezuela 'Nueva Granada, Virreinato de'; Britannica 'Viceroyalty of New Granada'" },
+    { kimlik:"m-991236", odak_yer:["Bacatá (Bogotá)"], t:"1819-08-10", tur:"son", b:"Bolívar Santafé de Bogotá’ya girdi; valiliğin merkez yönetimi sona erdi.", kaynak:"J. M. Restrepo, Historia de la revolución de la República de Colombia, t. II s. 540-541" }
   ] },
 { id:"rio-de-la-plata-valiligi", ad:"Río de la Plata Genel Valiliği", tur:"gecici-isgal", bolge:"guney-amerika",
   f:"1776-01-01", t:"1810-05-25",
