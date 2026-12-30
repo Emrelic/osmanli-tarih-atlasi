@@ -2217,8 +2217,20 @@ S. Eğilmez vd. (Tarih İncelemeleri Dergisi 36/2, 2021, özet): önce Simisso, 
 
 ## Ç-BATUM-1564 — Batum’un Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik, not #743)
 
-TDV gurcistan: Acaristan 1479 · Kazdal 2022 (s. 215): 1546’da Osmanlı kuvvetleri Güril’in şehri Batum’a yerleşti · Shashikadze 2023 (s. 36-43): 1547 çıkarması püskürtüldü, 1549 sancağı kâğıt üstünde, 1556’da sınır Çoruh, 1564 belgesinde Osmanlı, 1609 ve 1660’larda yine Güryel, kesin alınış 1703 · atlas: 1578 idi. Harita Shashikadze’ye göre düzeldi. D. Aydın 1998 okunmadı, AÇIK.
+TDV gurcistan: Acaristan 1479 · Kazdal 2022 (s. 215): 1546’da Osmanlı kuvvetleri Güril’in şehri Batum’a yerleşti · Shashikadze 2023 (s. 36-43): 1547 çıkarması püskürtüldü, 1549 sancağı kâğıt üstünde, 1556’da sınır Çoruh, 1564 belgesinde Osmanlı, 1609 ve 1660’larda yine Güryel, kesin alınış 1703 · atlas: 1578 idi. Harita Shashikadze’ye göre düzeldi.
+
+Üçüncü kaynak turu (30.12.2026): S. Oreshkova, Review of Armenian Studies 32 (2015), s. 211: Batum 1555’ten sonra alındı ve Trabzon’a bağlandı · N. Gümüş, AKADEMİK-US 4/1 (2020), s. 2: Gönye 1556’da Batum sancağına bağlı; Batum 1568-1574’te Erzurum’un sancağı, Acara ayrı sancak · karşı: N. Yıldırım, ATAD 7 (2022), s. 153: 1545’te alındı ve bir daha çıkmadı (Bilge ve Aydın 1998’e dayanarak).
+
+Karar: 1564-12-11 kalır, BEYANLI YAKLAŞIKLIK (iki bağımsız kaynak 1555 sonrası ile 1568 arasını gösterir). 1479 ve 1545 kalıcı idare sayılmadı. KAPANDI. 1609-1617 ve 1660-1703 Güryel dönemleri tek kaynaklıdır, borçta.
 
 ## Ç-SOHUM-1454 — Sohum’un ilk Osmanlı dönemi (30 Aralık 2026, gezi-beylik)
 
-C. Fedakar (Vakanüvis 2, 2017, s. 166): Haziran 1454’te donanma aldı · Beradze vd.: XV. ve XVI. yüzyılda Odişi (Megrelya) içinde · atlas: 1578. Kalıcı idare kaynağı olmadığı için 1454 haritaya yazılmadı, AÇIK.
+C. Fedakar (Vakanüvis 2, 2017, s. 166): Haziran 1454’te donanma aldı · Beradze vd.: XV. ve XVI. yüzyılda Odişi (Megrelya) içinde · atlas: 1578. Üçüncü kaynak turu (30.12.2026): S. Oreshkova, Review of Armenian Studies 32 (2015), s. 211: donanma 1454’te yalnız uğradı, 1578 sonrasında da kıyı kalelerinde sürekli garnizon yoktu · R. Agrba, Abkhazia and the Sublime Porte, I. bölüm (İngilizce çeviri, PDF s. 7-8): şehir Haziran 1454’te yakıldı, Abhazlar Kasım 1454’te geri aldı.
+
+Karar: 1454 bir baskındır, haritaya dönem yazılmaz; m-009753 («donanma Sohum’u vurdu») doğru. KAPANDI.
+
+Yan çelişki, AÇIK: 1555-1578 sahibi. Beradze vd. Odişi (Megrelya) der; Agrba 1454’te Şervaşidze (Abhaz) elinde gösterir; H. Şogan’ın 1566 tarihli mühimme kaydı Abhazları Dadyan ülkesinin ötesine koyar. Harita Megrelya’da kaldı.
+
+## Ç-LAB-3012-1 için yeni tanık (30 Aralık 2026, gezi-beylik; karar değiştirilmedi)
+
+Kapanan karar sultanlık ilanını 1381-02-09’a koyuyor (Öden; Uzunçarşılı, Eretna makalesi). Aynı ciltteki öteki makale başka söylüyor: İ. H. Uzunçarşılı, «Sivas ve Kayseri Hükümdarı Kadı Burhaneddin Ahmed», Belleten XXXII/126 (1968), s. 199: Şadgeldi Ramazan 783 / Kasım 1381’de yenildi, hutbe ve sikke bu zaferden sonra. E. Kılınç, Hacettepe tezi (2017), s. 60: ilan Aralık 1381 (Esterâbâdî s. 243-248, Yücel s. 84-87). TDV’nin 783’ü ile de uyuşur. 9 Şubat 1381 nâiblik olabilir. Koordinatör yeniden bakılmasını isterse 14 kayıt etkilenir.

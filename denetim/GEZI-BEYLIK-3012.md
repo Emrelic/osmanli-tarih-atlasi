@@ -10,7 +10,7 @@ Görüntüler koşu 1228 haritasıdır; hepsi tam boy, tek tek açıldı. Düzel
 
 Eretna'da 2, Candar'da 3 madde yayındaki haritada henüz yok (yeni madde); kareleri açılmadı. Burhâneddin 002 de maddesiz çekilmiştir, haritası açıldı.
 
-**Bakılmadı:** Ramazanoğlu, Tâceddinoğulları (Canik), Trabzon Rum, Erdel, Mora Despotluğu, Sırbistan (Nemanjić), Gürcistan, TBMM, Romanya. Yayın denemesi yüzünden Chrome kapatıldı; gezi Ramazanoğlu'ndan sürer. Bu künyelerin bazı yerleri başka karelerde görülüp düzeltildi (aşağıda).
+**Bakılmadı:** Ramazanoğlu, Tâceddinoğulları (Canik), Trabzon Rum, Erdel, Mora Despotluğu, Sırbistan (Nemanjić), Gürcistan, TBMM, Romanya. Yayın denemesi yüzünden Chrome kapatıldı; gezi Ramazanoğlu'ndan sürer. Erdel 39/39 bu makinedeki gezi kaydında zaten bakılmış görünüyor; ben bakmadım. Bu künyelerin bazı yerleri başka karelerde görülüp düzeltildi (aşağıda).
 
 ## Düzeltildi
 
@@ -34,10 +34,11 @@ Eretna'da 2, Candar'da 3 madde yayındaki haritada henüz yok (yeni madde); kare
 - **İzmir çevresi (#742):** Kadifekale, Urla, Bornova ve Menemen noktaları eklendi; İzmir noktası şövalyelerin liman kalesi olarak kaldı.
 - **Batum kıyısı (#743):** Batum ve Acara Güryel ile Osmanlı arasında beş kez el değiştiriyor; Sohum 1490 İmereti, 1555 Megrelya. Güryel künyesi 1490'da başlıyor.
 - **Eflani 1292:** Candaroğulları; künye 1309 yerine 1292'de başlıyor.
+- **Kırşehir 1381-1389 (#744):** Kadı Burhâneddin yerine Osmanlı; ona geçiş Kosova savaşından sonra, 1389.
 
 ## Görüldü, düzeltilmedi
 
-`BORC-DEFTERI.md` B-GEZI-BEYLIK-3012 bölümündedir. Açılan notlar: #741, #742 ve #743 cevaplandı (çözüldü, koşu bekliyor). #744 açık: Kırşehir ve Tokat Kadı Burhâneddin'e 1381'de değil sonra geçti. Amasya emirliği var olan #601'dedir ve künye ile renk ister (MOTOR LİSTESİ). Çelişkiler `CELISKI-DEFTERI.md`dedir (Antalya 1402, Alaşehir 1391, Ayasuluk 1304, Sevli 1398, Bodrum 1408, Saruhan 1410, Samsun 1420, Batum 1564, Sohum 1454).
+`BORC-DEFTERI.md` B-GEZI-BEYLIK-3012 bölümündedir. Açılan notlar: #741, #742 ve #743 cevaplandı (çözüldü, koşu bekliyor). #744: Kırşehir düzeldi; Tokat (Şeyh Necib) ve Kayseri (Ömeroğlu Cüneyd) künye ve renk ister (MOTOR LİSTESİ). Amasya emirliği var olan #601'dedir ve künye ile renk ister (MOTOR LİSTESİ). Çelişkiler `CELISKI-DEFTERI.md`dedir (Antalya 1402, Alaşehir 1391, Ayasuluk 1304, Sevli 1398, Bodrum 1408, Saruhan 1410, Samsun 1420, Batum 1564, Sohum 1454).
 
 ## Kaynak ve beyan
 
@@ -58,4 +59,4 @@ Dört tur, her biri rastgele 12 kayıt; kaynak metni yeniden açıldı.
 
 ## Çeviri bekleyen maddeler
 
-Yeni: m-949001 ile m-949031 arası (31 madde). Metni değişen: m-624004, m-007452, m-024196, m-009298, m-023836, m-024280, m-009392; candar ve guria-prensligi künye özetleri. Yalnız gün ya da kaynak: m-009763, m-008778, m-009021, m-009335, m-024255, m-009040, m-023582, m-010063.
+Yeni: m-949001 ile m-949032 arası (32 madde). Metni değişen: m-624004, m-007452, m-024196, m-009298, m-023836, m-024280, m-009392; candar ve guria-prensligi künye özetleri. Yalnız gün ya da kaynak: m-009763, m-008778, m-009021, m-009335, m-024255, m-009040, m-023582, m-010063, m-024186; m-940642 (yer listesinden Kırşehir çıktı).
