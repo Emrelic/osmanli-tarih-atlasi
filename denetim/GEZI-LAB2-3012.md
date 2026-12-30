@@ -79,6 +79,13 @@ Yazılmayan: Kabartay 1774 (kaynak devri desteklemiyor), Mantova 1707 / Piombino
   1406-10-21 Gence (Şahin, OAD 6/1: Aras savaşı 14 Ekim 1406, Gence anılmaz) · 1375 Ürgüp (Uzunçarşılı: Kayseri 777 H, Ürgüp anılmaz; hicrî kesişim kuralı) ·
   1399-09-01 Samsat (Osmanlı alımı, Samsat anılmaz) · 1515-09-19 Haseke (Bacqué-Grammont: Âmid 10-19.9.1515, son Safevî birlikleri Mayıs-Haziran 1516 — BULGU).
 
+**Parti 5 (C araştırması; 6 gün kapandı)** — m-940658 Yalta/Aluşta 1380-01-01 → **1380-11-28** (Talakh 2021, Jülyen; kayıtlar kaydırıldı) ·
+m-940659 Trieste 1382-09-30 (Joppi) · m-940660 Verona 1405-06-22 (Mallett, Storia di Venezia) · m-940661 Brescia 1426-01-01 → **1426-03-17** (DBI; kayıt kaydırıldı) ·
+m-940662 Chojnice 1466-09-28 (Szybkowski 2010) · m-940663 Mistra 1687 (Setton 1991: Patras 24.7.1687 sonrası boşaltıldı; Karytaina beyanlı).
+**Okunmuş kaynak yok**: 1325 Moskova (çerçeve şüpheli: knezlikler Orda bağımlısıydı, toprağı değil) · 1382-01-01 Derbend (Iranica 403) ·
+1421-01-01 Bar (Papović 2021: Balša III 28.4.1421 öldü, Despot Ağustos sonu Zeta'ya geldi — 1 Ocak erken, BULGU; devralanın günü yok) ·
+1828-10-05 Sparta/Karytaina (BULGU: iç Mora 1821'den beri Yunan elinde; 1828 Fransız seferi kıyı kalelerini aldı — çerçeve şüpheli).
+
 ## BIRLESIK-3012-TUR3 — 6 gün (dal aab770b75 ile birleştirildi)
 
 | Gün | Sonuç |
