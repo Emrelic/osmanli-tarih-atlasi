@@ -76,3 +76,10 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 - 1478-01-01 maddesi Akçahisar, Drivasto, Leş'in alınışını anlatıyor; harita o gün değişmiyor (Kruje 1478-06-16). Yıl yer tutucusu.
 - 1460 ve 1463 "vergiyi kabul etti / barış" maddelerinde tâbilik haritada yok.
 - Kamera: 1444-03-01#1, 1463-04-27#1, 1463-08-20#1 bütün Avrupa ölçeğinde.
+
+## Karadağ (1877-1918 kareleri)
+
+- DÜZELTİLDİ (sonraki ilk tam koşuda): Cetinje, Podgorica, Bar (Antivari), Pljevlja 1918-11-26'da doğrudan `yugoslavya` (künye f 1918-12-01, henüz yok) oluyordu; 11-26 - 12-01 arası `sirbistan-kralligi` yapıldı (Peç zaten böyleydi). Treccani «Montenegro» birleşmeyi Sırbistan'la verir.
+- ÇELİŞKİ (dokunulmadı): Podgorica Meclisi günü atlas 26.11.1918, Treccani (Enciclopedia Italiana) 12.11.1918 (Jülyen/Gregoryen farkı olabilir; ikinci kaynak okunmadı).
+- 1916-1918 Avusturya-Macaristan işgali yalnız Cetinje'de isg; Podgorica, Bar ve ötekilerde yok, 1916-01-11/13 karelerinde Karadağ işgalsiz görünüyor. Gün kaynaktan okunup isg eklenmeli.
+- 1877-09-01 "Nikşiç, Podgorica, Bar alındı": savaş işgali haritada yok (değişim 1878-07-13'te).
