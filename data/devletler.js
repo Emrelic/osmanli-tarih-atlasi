@@ -5529,14 +5529,14 @@ window.DEVLETLER = [
   ]
 },
 { id:"hokand", ad:"Hokand Hanlığı", tur:"hanlik", bolge:"orta-asya",
-  f:"1710-01-01", t:"1876-02-19", baskent:"Hokand",
+  f:"1710-01-01", t:"1876-03-02", baskent:"Hokand",
   ozet:"Fergana'da Ming boyundan Şahruh'un kurduğu hanlık; Âlim Han ve Muhammed Ali Han dönemlerinde genişledi, Rus istilasıyla Fergana vilayetine dönüştürüldü. (kaynak: TDV, madde: hokand-hanligi)",
   kaynak:"hokand-hanligi",
   kronoloji:[
     { kimlik:"m-026020", odak_yer:["Hokand"], t:"1710-01-01", tur:"kurulus", b:"Ming boyundan Şahruh, Hokand'ı başkent yaparak hanlığını kurdu" },
     { kimlik:"m-026867", odak_yer:["Taşkent"], t:"1808-01-01", tur:"toprak-kazanc", b:"Âlim Han, Taşkent'i alarak hanlığı genişletti" },
     { kimlik:"m-027902", odak_yer:["Hokand"], t:"1868-01-01", tur:"antlasma", b:"Hudayâr Han, Rusya ile antlaşma imzalayıp toprak kaybetti" },
-    { kimlik:"m-028074", odak_yer:["Hokand"], t:"1876-02-19", tur:"son", b:"Rusya hanlığı tamamen ilhak edip Fergana vilayeti yaptı" }
+    { kimlik:"m-028074", odak_yer:["Hokand"], t:"1876-03-02", tur:"son", b:"Rusya hanlığı tamamen ilhak edip Fergana vilayeti yaptı", ic_not:"Takvim: eski gün 19 Şubat 1876 Jülyendi; Gregoryen karşılığı 2 Mart 1876 (E. Schuyler, Turkistan, c. II, London 1876: ilhak 2 Mart 1876). GEZI-ORTAASYA-3012." }
   ]
 },
 { id:"kazak-hanligi", ad:"Kazak Hanlığı", tur:"hanlik", bolge:"orta-asya",
