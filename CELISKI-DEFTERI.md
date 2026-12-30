@@ -2200,3 +2200,11 @@ TDV bogurdelen: 26 Ocak 1806 · Ranke, History of Servia (1848 çevirisi), IX. b
 ## Ç-OSMANLI3-3012-4 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli3)
 
 m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-BALKAN2-3012-1 — Vidin çarı Sracimir ne zaman Osmanlı tâbii oldu (30 Aralık 2026, gezi-balkan) — KAPANDI
+
+TDV vidin (Kiel; alıntı depodan): 1371 Çirmen'den sonra · Jireček, Geschichte der Bulgaren (1876) s. 342: 1388 seferinden sonra, «belki daha önce» · Treccani, Enciclopedia Italiana «Bulgaria»: 1388. İki kaynak 1388 verdiği için 1388 seçildi (yıl). Jireček'in kaydı daha erken bir tâbiliği dışlamaz.
+
+## Ç-BALKAN2-3012-2 — Hodidjed'in Osmanlı'ya geçişi (30 Aralık 2026, gezi-balkan)
+
+TDV saraybosna (m-009646): 852 (1448) · Hrvatska enciklopedija «Sarajevo»: 1451'de kesin olarak. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1448'de kaldı, AÇIK.

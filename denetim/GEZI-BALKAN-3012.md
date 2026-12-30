@@ -6,27 +6,27 @@ Görüntüler koşu 1228 haritasıdır (kronoatlas.com), tam boy, tek tek açıl
 ## Sayım
 
 - Madde karesi: 154; bakılan: 145; bakılamayan (sitede yok): 9.
-- Bulgu: 17. Kaynakla/veriyle gerçek çıkan: 8; çıkmayan: 2; sınanmayan: 7.
+- Bulgu: 17. Gerçek çıkan: 12 (B1-B7, B9-B11, B13, B17); çıkmayan: 4 (B8, B12, B15, B16); açık: 1 (B14). Gerçek çıkanların 11'i düzeltildi (3 Sonnet, 8 Opus); B11 düzeltilmedi.
 
 ## Bulgular
 
 - **B1** · kesin · gerçek (kaynak) · Yayça 1463 Haziran - Aralık Osmanlı dilimi yoktu (kare değil, HAVVA gezisinin açık maddesi). SONNET DÜZELTMESİ, commit dda7b312ff: data/yerlesimler.js «Yayça (Jajce)».
 - **B2** · kesin · gerçek (kaynak: Miller 1908) · İstefe (Tebai) ve Livadya 1456-06-04 günü doğrudan Osmanlı idi; Miller'e göre 1458'de Franco'ya verildi, 1460'a dek onda kaldı. SONNET DÜZELTMESİ, commit 6edcf1cd83: yerlesimler.js «İstefe (Tebai)», «Livadya»; yeni madde m-944001; m-009772 metni.
 - **B3** · kesin · gerçek (veri) · m-024206 kamerası ABD'ye gidiyordu (odak_yer «Helena» kişi adı). SONNET DÜZELTMESİ, commit 56bbf037ff: devletler.js m-024206.
-- **B4** · şüpheli · sınanmadı · 1451-1482 arasında Crnojević ülkesi haritada yok, Zeta Osmanlı görünüyor. Veride Cetinje 1482'de başlıyor, Podgorica 1457'den Osmanlı, Žabljak noktası yok. Akademik kaynak okunmadı.
-- **B5** · kesin · gerçek (veri): madde ile harita uyuşmuyor · Vidin 1371 maddesi «Sracimir Osmanlı vasalı oldu» diyor, veride Vidin'de v: yok. Hangisinin doğru olduğu sınanmadı.
-- **B6** · kesin · gerçek (veri): madde ile harita uyuşmuyor · 1330-07-28 maddesi «Köstendil çevresi Sırp hâkimiyetine geçti» diyor, veride Köstendil 1371'e dek Bulgar. Maddenin gövdesi ihtiyat beyanı taşıyor; başlık kesin konuşuyor.
-- **B7** · şüpheli · sınanmadı · Visoko 1448-1463 Bosna içinde kopuk Osmanlı adası (HAVVA bulgusu, yine görüldü).
-- **B8** · şüpheli · sınanmadı · 1444 sonrası Kurşunlu / Prokuplje çevresi despotluk içinde Osmanlı lekesi (B-GEZI-BALKAN-3012 -7, yine görüldü).
-- **B9** · kesin · gerçek (kaynak: Miller 1908) · Atina 1455-1458: Franco dukalığı sultandan aldı, haritada ve veride tâbilik (v:) yok. DÜZELTİLMEDİ.
-- **B10** · kesin · gerçek (veri): kamera koordinatı · Kamera maddenin yerine gitmiyor: 1482-01-01 Crnojević (Venedik), 1357-01-01 Tocco (İtalya), 1393-06-01 Dukagin (Avrupa geneli), 1394-01-01 Atina (Doğu Akdeniz geneli).
-- **B11** · kesin · gerçek (veri): aynı gün, aynı olay · Aynı olay iki-dört ayrı maddede (mükerrer adayı); karelerde B11 ile işaretli. Birleştirme yapılmadı.
+- **B4** · kesin · gerçek (kaynak) · Crnojević ülkesinin 1451-1479 arasında noktası yoktu. OPUS DÜZELTMESİ: yerlesimler.js «Žabljak Crnojevića» eklendi (zeta 1451-1479, sonra Osmanlı). Miller 1896 s. 367-371; Hrvatska enciklopedija «Crnojevići», «Crna Gora». Podgorica 1457 (TDV) değişmedi.
+- **B5** · kesin · gerçek (kaynak) · Vidin tâbiliği veride yoktu, maddenin günü de tartışmalıydı. OPUS DÜZELTMESİ: Vidin v: 1388-1396; m-024071 1371 → 1388. Jireček 1876 s. 342 ve Treccani «Bulgaria» 1388, TDV 1371 (Ç-BALKAN2-3012-1).
+- **B6** · kesin · gerçek (kaynak) · Başlık yanlıştı, harita değil: Jireček 1876 s. 295-296 ve 1911 s. 362-363 savaş sonrası ilhak olmadığını yazar. OPUS DÜZELTMESİ: m-008184 başlığı ve metni. Köstendil'in Dejanovićlere geçiş yılı borçta.
+- **B7** · kesin · gerçek (kaynak) · Hrvatska enciklopedija «Visoko»: 1463'te barış yoluyla Osmanlı oldu. OPUS DÜZELTMESİ: Visoko 1463-06-01; Saray ovasındaki 1448-1458 Osmanlı ucu yeni «Hodidjed» noktasına taşındı.
+- **B8** · şüpheli · çıkmadı · m-009491'deki TDV leskofca alıntısı: 1445-1447 tahriri Toplice'yi Osmanlı sipahilerine timar gösterir; 1444 iadesi bu yöreyi kapsamamış. TDV bu turda açılmadı, alıntı depodan okundu. Veri değişmedi.
+- **B9** · kesin · gerçek (kaynak: Miller 1908 s. 436-437) · OPUS DÜZELTMESİ: Atina, Kulluk (Salamis), Eleusis v: 1455-01-01 - 1456-06-04. Sonnet'in B2 düzeltmesindeki İstefe ve Livadya 1455-1458 arasında hâlâ bağımsız görünüyor; o commit'e dokunulmadı, borçta.
+- **B10** · kesin · gerçek (veri) · OPUS DÜZELTMESİ: m-024767 Cetinje, m-024005 Kefalonya, m-024224 Leş, m-024232 Atina.
+- **B11** · kesin · gerçek (veri), DÜZELTİLMEDİ · Birleştirme madde silmeyi gerektirir; bu işte kayıt silme yasaktı. Borçta.
 - **B12** · şüpheli · çıkmadı (bayat boya) · Arta ve 1356 sonrası Yanya Bizans grisinde. Veride epir-despotlugu; koşu 1228 eski veriyle boyanmış. Sonraki tam koşuda bakılmalı.
-- **B13** · şüpheli · sınanmadı · Tesalya 1311-1390 Katalan Dukalığı renginde; veride __BOSLUK__. Bayat boya mı motor dolgusu mu ölçülmedi.
-- **B14** · şüpheli · sınanmadı · Peç, Serez, Belgrad çevresinde koyu çerçeveli, ikinci etiketli ayrı yama.
-- **B15** · şüpheli · sınanmadı · İslimiye çevresinde Bulgar gövdesine sivri Osmanlı dişi (1369-1371); petek biçimi.
+- **B13** · kesin · gerçek (kaynak) · Bayat boya değil: __BOSLUK__ 29.10.2026'dan beri var, boşluğu Katalan rengi dolduruyor. OPUS DÜZELTMESİ: Yenişehir (Larissa), Tırhala, Kalabaka, Kardiçe, Alasonya 1335-1348 Bizans, 1348-1356 Sırbistan; m-944002, m-944003. Miller 1908 s. 272-281; Jireček 1911 s. 394-395. 1311-1335 ve 1356-1390 beyanlı boşluk kaldı.
+- **B14** · şüpheli · AÇIK, ölçülemedi · Yama Peç ve Serez noktalarının peteğine oturuyor; veride ikisinin de s: dilimi o tarihte komşularıyla aynı. Üretilmiş gövde açılmadığı için sebebin motor mu çizim mi olduğu bilinmiyor.
+- **B15** · şüpheli · çıkmadı (petek biçimi) · Elhova 1369, İslimiye 1370, Yanbolu 1373 kendi TDV dayanaklarını taşıyor; diş bu üç yıl farkından doğuyor.
 - **B16** · şüpheli · çıkmadı (kasıtlı) · Kesriye 1378 beyaz alan: veride beyanlı __BOSLUK__ (1374-1385).
-- **B17** · şüpheli · sınanmadı · 1444-03-02 Niş / Pirot Macar işgali taralı; veride isg 1443-11-04 - 1444-08-15. Macar ordusunun çekiliş günü okunmadı.
+- **B17** · kesin · gerçek (kaynak) · Ordu Ocak 1444'te çekildi. OPUS DÜZELTMESİ: Şehirköy (Pirot) isg bitişi 1444-08-15 → 1444-01-05 (Held, Ungarn-Jahrbuch 16, 1988, s. 15-17; Jireček 1876 s. 365). Gün üst sınırdır.
 
 ## Kare kare
 
