@@ -3472,3 +3472,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - m-024702 ve m-024703 (campa) artik ayni gun (1471-03-22): mukerrer olabilir.
 - Tarama ay-gun metni/gan-zhi isaretine ve baslik okumasina dayanir; ISARET-YOK satirlari kaynakla tek tek sinanmadi. Ay hassasiyetli (gun=01) maddelerde ayni kusur icin ayri tur gerekir.
 - ICU Cin takvimi 1645 oncesinde 1 gun sapabiliyor (1527 ornegi): yeni cevirilerde Sillok gan-zhi ile sagla.
+- **B-HAVVA2-1230-520** · #520: Azerbaycan'daki 16 noktaya Sovyet, Abâdân'a İngiliz `isg` yazıldı (postit-havva2-3012). Dayanak FRUS 1941 c. III d446 tasarı metni: fiilî işgal hattı ve şehre giriş günü **okunmadı** (beyanlı). C. Buckley, Five Ventures PDF'i bu turda **okunamadı** (403). İsfahan, Şiraz ve güneyin kalanı için işgal tanığı **bulunamadı**; Takht-e Soleymān, Sultâniye, Ferahâbâd hattın yanında, yazılmadı.
