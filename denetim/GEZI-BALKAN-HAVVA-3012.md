@@ -34,3 +34,11 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 
 - 1795/1796'da Brda kabilelerinin (Bjelopavlići, Piperi) katılımı haritada görünmüyor: o bölgede yerleşim noktası yok.
 - 1516-1696 maddelerinde Karadağ'ın kendi boyası yok (Osmanlı kırmızısı; Cetinje 1697'den), kamera kurulamıyor; 1683 maddesinin kamerası Orta Avrupa.
+
+## Açılamayan gezi notu (not_ac ritim sınırı: HAVVA'nın 11 yeni notu bekliyor, üst sınır 6)
+
+- Sırbistan 1915-1918 işgali ve 1897-1898 Tesalya işgali isg olarak yok (yukarıda). Not açılabildiğinde tek notta toplanmalı: gün 1915-11-26, 44.0 / 21.0, yarıçap 150 km.
+
+## Bulgar Çarlığı, Bulgaristan Krallığı kalan kareler
+
+- Bulgar Çarlığı 16/16 ve Bulgaristan Krallığı 49/50 bakıldı; yeni ayrı hata yok (1920-01-01 tarihli iki madde yıl yer tutucusu).
