@@ -1,5 +1,7 @@
 # Bağımsız kaynak örneklemi: gezi-afrika-3012 ve gezi-arap4-3012 (30.12.2026)
 
+# Ortak taban örneklemi
+
 ## Ölçülen uçlar ve yöntem
 
 - `origin/gezi-afrika-3012` = `c236d083cf` (koordinatörün gördüğü `d6b5db178`'den bir commit ileride).
@@ -15,7 +17,7 @@
 
 Havuz: afrika 2905, arap4 2816 kayıt; **2790'ı ortak** (iki dal `d81507b34b`'yi paylaşıyor, bu commit `main`de yok).
 Yalnız afrika'da 115, yalnız arap4'te 26 kayıt var. Çekilen 24 kaydın **hiçbiri** bu dala özgü kümeden gelmedi.
-Bu sonuç gezi turlarının kendi işi hakkında hüküm vermez; o iş için `d81507b34b` tabanlı ayrı örneklem gerekir.
+Bu bölüm gezi turlarının kendi işi hakkında hüküm vermez; o iş aşağıdaki "Dala özgü örneklem" bölümündedir.
 
 ## Ölçüt
 
@@ -72,3 +74,53 @@ VAR: gün + sahip + yer okunan metinde var. YANLIŞ: kaynak başka gün veriyor.
 - "Gün komşudan / zincir merkez kaydından" kayıtlarında gösterilen kaynak günü taşımıyor (Bâlis, Linzi, Daming,
   Mission San Luis, Belfort).
 - Veri düzeltilmedi.
+
+# Dala özgü örneklem
+
+Taban `d81507b34b`. Uçlar: afrika `ff486e0a50` (birinci örneklemden sonra bir commit ilerledi), arap4 `bdfb4629a6`.
+Havuz: afrika 117, arap4 24 kayıt; iki havuzda ortak kayıt yok. Aynı tohum (30122026), dal başına 12, aynı ölçüt.
+TDV'ye istek atılmadı.
+
+| Dal | VAR | YANLIŞ | GÜN YOK | YER YOK | AÇILAMADI |
+|---|---|---|---|---|---|
+| gezi-afrika-3012 | 1 | 0 | 9 | 0 | 2 |
+| gezi-arap4-3012 | 0 | 3 | 2 | 0 | 7 |
+
+GÜN YOK satırlarının çoğunda yerleşim adı da metinde yoktur; satırda ayrıca yazıldı.
+
+## gezi-afrika-3012 (dala özgü)
+
+| # | Kayıt · iddia | Kaynak (okunan) | Sonuç |
+|---|---|---|---|
+| 1 | Fenghuangcheng · 1116-06-12 – 1215-10-24 · jin | "zincir Liaoyang'dan"; Jin shi juan 2 ve 14, zh.wikisource.org/wiki/金史/卷2 , /卷14 | **GÜN YOK.** Kaynak ay veriyor (Shouguo 2 5. ay; Zhenyou 3 10. ay); atlas ayın ilk gününü yazmış (kayıt beyan ediyor). Fengcheng adı yok. |
+| 2 | Nemuro · 1000-01-01 – 1799-01-01 · boşluk | "BOŞLUK BEYANI (kaynak: bulunamadi)" | **AÇILAMADI.** Kayıt kaynak göstermiyor. |
+| 3 | Oranj · 1848-02-03 – 1854-04-07 · ingiltere | Hansard, api.parliament.uk/historic-hansard/commons/1854/may/09/the-orange-river-territory | **GÜN YOK** (bitiş). 3 Şubat 1848 bildirisi var; 7 Nisan 1854 yok (kayıt künye günü olduğunu beyan ediyor). |
+| 4 | m-945112 · 1941-03-26 · Harar alındı | Playfair c.I b.22, ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-22.html | **VAR.** 26 Mart sabahı şehir açık ilan edildi, aynı sabah zırhlı araçlar Harar'a sürüldü. |
+| 5 | Kısmâyû · 1941-02-14 – 1950-04-01 · İngiliz askerî idaresi | TDV «Somali» | **AÇILAMADI** (TDV bugün kapalı). Commit başlığı 1941-02-14 için Playfair diyor; kaydın `kaynak:` alanında Playfair yok. |
+| 6 | Dese · isg 1936-04-15 – 1941-11-30 · italya | Treccani, treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/ | **GÜN YOK** (bitiş). "Il giorno 15 aprile" ile Dessiè işgali var; 1941 çıkışı yok. |
+| 7 | Mekdelâ · isg 1533-01-01 – 1543-02-21 · adal | Satarov tezi s.46, disser.spbu.ru/files/2024/disser_en_satarov_andrei.pdf | **GÜN YOK.** Amhara 1533 (yıl) var; Mekdelâ ve 21 Şubat 1543 yok (kayıt beyan ediyor). |
+| 8 | Fenghuangcheng · 1621-01-01 – 1912-02-12 · qing | "zincir Liaoyang'dan"; zh.wikisource.org/wiki/清帝退位詔書 | **GÜN YOK** (başlangıç). 12 Şubat 1912 var; 1621 için Liaoyang kaydında kaynak metni yok, yer adı yok. |
+| 9 | Yarlung · 1720-09-24 – 1912-02-12 · qing | "gün komşudan: Lhasa"; Petech 1972 s.68, archive.org tam metni | **GÜN YOK** (bitiş). Lhasa'ya giriş 24 Eylül (1720) var; 1912 ve Yarlung yok. |
+| 10 | Rivne · 1918-04-29 – 1918-12-14 · ukrayna-devleti-1918 | Skalskyi, PVIUR 18 (2024), istvolyn.info/storage/uploads/Tbee708hqllcZpBuLQkH0V8NPlF6G1XPlaopOqpw.pdf ; ESU esu.com.ua/article-27564 | **GÜN YOK** (iki uç). 8 Eylül 1918 listesinde Rivne starostası var (sahip ve yer doğrulanıyor); 29 Nisan ve 14 Aralık yok. Kayıtta makalenin tam adresi yok, arama ile bulundu. |
+| 11 | Bauci (Bauchi) · 1809-01-01 – 1902-02-16 · sokoto | London Gazette 27546 s.2599, thegazette.co.uk/London/issue/27546/page/2599/data.pdf | **GÜN YOK** (başlangıç). 16 Şubat (1902 raporu) Bautshi'ye varış var; 1809 yok (kayıt "teyit edilmedi" diyor). |
+| 12 | Ankober · isg 1531-01-01 – 1543-02-21 · adal | Satarov (7 numaradaki) | **GÜN YOK.** Satarov 1531 için Dawaro ve Tigre'yi sayıyor, Şüve'yi değil (kayıt beyan ediyor): bu yerin 1531'de Adal'da olduğu da bu metinden çıkmıyor. Ankober yok. |
+
+## gezi-arap4-3012 (dala özgü)
+
+| # | Kayıt · iddia | Kaynak (okunan) | Sonuç |
+|---|---|---|---|
+| 1 | Tırgan · 1281-01-01 – 1550-01-01 · kanem-bornu | B. G. Martin, JAH 10 (1969), yayıncı özeti (Crossref, doi.org/10.1017/s0021853700009257); TDV «fizan» | **YANLIŞ.** Özet: 13. yüzyıldan sonra Fizan'da bağımsız devletler doğdu. Kayıt bunu "dayanaksız yaklaşıklık" diye beyan ediyor. |
+| 2 | Tırgan · 1550-01-01 – 1577-01-01 · fezzan | TDV «Libya»; yıl künyeden | **AÇILAMADI** (TDV bugün kapalı). |
+| 3 | m-943177 · 1550 · Evlâd-ı Muhammed sultanlığı | Martin, yayıncı özeti (yukarıdaki) | **GÜN YOK.** Özette ne 1550 ne Evlâd-ı Muhammed var (yıl künyeden, kayıt söylüyor). |
+| 4 | Kartaca · d 1574-09-12 – 1705-07-12 | "gün komşudan: Tunus" | **AÇILAMADI.** Tunus kaydının bu `d:` diliminde `kaynak:` alanı yok. |
+| 5 | m-943178 · 1554 · Mehdiye Osmanlılara bırakıldı | Baskins, Il Capitale Culturale Suppl. 06 (2017), rivisteopen.unimc.it/index.php/cap-cult/article/download/1691/1232/9714 | **GÜN YOK.** Yıl, yer ve olay doğrulanıyor (1554 yıkım, Osmanlılara terk); gün yok, madde yıl diye beyan ediyor. |
+| 6 | Kartaca · d 1569-01-01 – 1573-10-10 | "gün komşudan: Tunus" | **AÇILAMADI** (4 numaradaki gibi). |
+| 7 | Kartaca · d 1534-09-22 – 1535-07-21 | "gün komşudan: Tunus" | **AÇILAMADI** (4 numaradaki gibi). |
+| 8 | Sebha · 1550-01-01 – 1577-01-01 · fezzan | TDV «Libya»; yıl künyeden | **AÇILAMADI** (TDV bugün kapalı). |
+| 9 | Murzuk · 1550-01-01 – 1577-01-01 · fezzan | TDV «Libya»; yıl künyeden | **AÇILAMADI** (TDV bugün kapalı). |
+| 10 | Kartaca · 1229-12-01 – 1573-10-10 · hafsi | TDV «Hafsîler», «Muvahhidler», «Tunus» | **AÇILAMADI** (TDV bugün kapalı). |
+| 11 | Zilla · 1281-01-01 – 1577-01-01 · kanem-bornu | 1 numaradaki | **YANLIŞ** (1 numaradaki gerekçe). |
+| 12 | Sokna · 1281-01-01 – 1577-01-01 · kanem-bornu | 1 numaradaki | **YANLIŞ** (1 numaradaki gerekçe). |
+
+Not: 1, 11 ve 12'deki YANLIŞ hükmü makalenin tamamına değil yayıncı özetine dayanır (kaydın okuduğunu söylediği de budur).
+Veri düzeltilmedi.
