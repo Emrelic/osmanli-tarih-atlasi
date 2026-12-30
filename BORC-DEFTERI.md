@@ -3919,7 +3919,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## B-GEZI-OSMANLI9-3112 — Osmanlı 1850-1913, üçüncü kısım (dal gezi-osmanli9-3112, 30.12.2026)
 
-- [ ] B-GEZI-OSMANLI9-3112-1: Eflak-Boğdan işgalleri: Avusturya'nın Bükreş ve Yaş'a giriş günü, 1851 çekilmesinin son günü ve Bükreş/Yaş dışındaki yerlerin günleri okunmadı; beyanlı yazıldı. Kalafat'a 1853-54 Rus dilimi yazılmadı (şehir Osmanlı elindeydi). 1853 sonu-1854 Osmanlı köprübaşları (Oltenitsa, Kalafat) örtü olarak gösterilmiyor.
+- [ ] B-GEZI-OSMANLI9-3112-1: Eflak-Boğdan işgalleri: Avusturya'nın Bükreş ve Yaş'a giriş günü, 1851 çekilmesinin son günü ve Bükreş/Yaş dışındaki yerlerin günleri okunmadı; beyanlı yazıldı. Slatina ile Turnu'nun boşaltılması yalnız Haziran 1854 (Slatina 28 Mayıs'tan, Turnu Mayıs ortasından sonra), Buzău alt sınır (17 Ağustos çarpışması), Fokşani ve Rimnik-i Sârat Eylül başı; Zimnicea, Roșiori, Piteşti, Kımpulung, Tırgovişte 1 Ağustos'tan önce boşalmış olabilir. Kalafat'a 1853-54 Rus dilimi yazılmadı (şehir Osmanlı elindeydi). 1853 sonu-1854 Osmanlı köprübaşları (Oltenitsa, Kalafat) örtü olarak gösterilmiyor.
 - [ ] B-GEZI-OSMANLI9-3112-2: Somaliland: kabile antlaşmalarının yerlere dağılımı yaklaşık (Burao, Odveyne, Erigavo, Mayd, Ceel Afveyn, Hîs, Borama, Lâs Hore). Lasanod, Buhodle, Taleh 5 Mayıs 1894 nüfuz sınırına bağlandı; fiilî idare günü yok.
 - [ ] B-GEZI-OSMANLI9-3112-3: Herat (m-600020): madde 1 Ekim 1856 (ay), metin Ekim sonu diyor. Kaynak Iranica'ya istek yasağı var, başka akademik kaynak aranmadı.
 - [ ] B-GEZI-OSMANLI9-3112-4: Cenne (m-015722) yalnız 1861; Segu'nun düşüşünden (10 Mart 1861) önce duruyor. Gün taşıyan kaynak aranmadı.
@@ -3928,4 +3928,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI9-3112-7: Gweru (m-016469): 1894 kuruluşu Britannica'dan, teyitsiz. Hensman, A History of Rhodesia (1900) yalnız 1896'daki varlığını gösteriyor. "Güney Rodezya" adının 1894 için erken olduğu da çözülmedi.
 - [ ] B-GEZI-OSMANLI9-3112-8: Semerkant (m-015908): kamera sabitlendi; savaş simgesinin Buhara ve Türkistan (Yesi) üstüne düşmesi uygulamanın ad eşlemesi, dokunulmadı.
 - [ ] B-GEZI-OSMANLI9-3112-9: Garua'nın Alman işgal günü için kaynak okunmadı (2 Eylül 1901 duruyor); Yola'nın günü oradan alındı.
+- [ ] B-GEZI-OSMANLI9-3112-11: Dobruca'nın 1854 Rus işgali (bahar-Ağustos sonu, Bogdanoviç II) isg: olarak yazılmadı; bu dalın kapsamı dışı.
+- [ ] B-GEZI-OSMANLI9-3112-12: Tuapse kalesinin alınış günü akademik kaynakta okunmadı; Thamokova yalnız yöreyi ve "Şubat sonu"nu verir. Duhovskiy (Voyennıy sbornik 1864) aranmalı.
 - [ ] B-GEZI-OSMANLI9-3112-10: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI9-3112.txt.
