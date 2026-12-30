@@ -135,9 +135,9 @@ window.OLAYLAR_P0057 = [
 { taraflar: ["osmanli"], kimlik:"m-017634","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1921-03-23", k:"savas", etiket:["savas","isgal","konu-askeri"],
   b:"Yunan ordusunun ikinci taarruzu — Bilecik, Afyon ve Adapazarı'nın işgali",
   gun:"23-25 Mart 1921",
-  ic_not_gun:"23 Mart TDV milli-mucadele (taarruzun başı, Afyon); Bilecik 24 Mart 1921 (Sofuoğlu-Bilgin s.375); Adapazarı 25 Mart 1921 TDV adapazari. 🔴 TDV bilecik bu Mart işgalini SAYMIYOR (8 Ocak · 13 Temmuz · 22 Temmuz 1921) — iki madde ayrışıyor; Mart işgali yerleşimde vardır (post-it #656), 8-11 Ocak işgali ayrı maddedir (m-949822).",
+  ic_not_gun:"23 Mart TDV milli-mucadele (taarruzun başı; Afyon'un kendi işgal günü okunan kaynakta yok); Bilecik 24 Mart 1921 (Sofuoğlu-Bilgin s.375); Adapazarı 25 Mart 1921 TDV adapazari. 🔴 TDV bilecik bu Mart işgalini SAYMIYOR (8 Ocak · 13 Temmuz · 22 Temmuz 1921) — iki madde ayrışıyor; Mart işgali yerleşimde vardır (post-it #656), 8-11 Ocak işgali ayrı maddedir (m-949822).",
   yer:"Bilecik, Afyon, Adapazarı", yer_id:"Karahisâr-ı Sâhib (Afyon)", kisiler:"",
-  d:"Birinci İnönü yenilgisinden sonra İzmir'e yeni kuvvetler çıkaran Yunan ordusu, Londra Konferansı'nın tanıdığı süre dolmadan yeniden taarruza geçti. TDV'nin Millî Mücadele maddesine göre Yunanlılar 23 Mart'ta harekete geçti; Afyon o gün, Bilecik ertesi gün, 24 Mart'ta işgal edildi. Kuzeyde Adapazarı da 25 Mart'ta Yunan işgaline uğradı.",
+  d:"Birinci İnönü yenilgisinden sonra İzmir'e yeni kuvvetler çıkaran Yunan ordusu, Londra Konferansı'nın tanıdığı süre dolmadan yeniden taarruza geçti. TDV'nin Millî Mücadele maddesine göre taarruz 23 Mart'ta başladı ve Afyon bu taarruzda işgal edildi. Bilecik 24 Mart'ta düştü. Kuzeyde Adapazarı da 25 Mart'ta Yunan işgaline uğradı.",
   kaynak:"milli-mucadele · adapazari · A. Sofuoğlu, T. Bilgin, «Yunan Taarruzu ve Güney Marmara», TÜBA 2022 (doi 10.53478/TUBA.978-625-8352-65-8.ch06), s.375-376" },
 
 { taraflar: ["osmanli"], kimlik:"m-017635","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1921-03-28", k:"siyaset", etiket:["diplomasi","konu-askeri","konu-diplomasi"],
