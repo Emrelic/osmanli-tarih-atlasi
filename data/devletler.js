@@ -11078,9 +11078,9 @@ window.DEVLETLER = [
     { kimlik:"m-026912", odak_yer:["Buenos Aires"], t:"1810-05-25", tur:"son", b:"Mayıs Devrimi: Buenos Aires'te geçici cunta kuruldu, son vali görevden uzaklaştırıldı.", kaynak:"Britannica 'Viceroyalty of the Río de la Plata' (gün komşudan: arjantin-cumhuriyeti f 1810-05-25)" }
   ] },
 { id:"venezuela-genel-kaptanligi", ad:"Venezuela Genel Kaptanlığı", tur:"gecici-isgal", bolge:"guney-amerika",
-  f:"1777-09-08", t:"1810-04-19",
-  ozet:"Caracas merkezli Bourbon idari birliği; Venezuela eyaletleri Yeni Granada valiliğinden idarî ve askerî bakımdan ayrıldı; 19 Nisan 1810 Caracas cuntasıyla sona erdi.",
-  kaynak:"Diccionario de Historia de Venezuela (Fundación Empresas Polar) 'Capitanía General': 'Del 8 de septiembre de 1777 al 19 de abril de 1810 : el jefe de la provincia de Venezuela (o Caracas) seguirá siendo gobernador en su provincia y capitán general en la suya y en las demás'. Öneren: KRONO-AMERIKA-G-0929.",
+  f:"1777-09-08", t:"1821-06-24",
+  ozet:"Caracas merkezli Bourbon idari birliği; Venezuela eyaletleri Yeni Granada valiliğinden idarî ve askerî bakımdan ayrıldı; 19 Nisan 1810 Caracas cuntasından sonra kralcı yönetimde 1821’e kadar sürdü.",
+  kaynak:"Diccionario de Historia de Venezuela (Fundación Empresas Polar) 'Capitanía General': 'Del 8 de septiembre de 1777 al 19 de abril de 1810 : el jefe de la provincia de Venezuela (o Caracas) seguirá siendo gobernador en su provincia y capitán general en la suya y en las demás'. Öneren: KRONO-AMERIKA-G-0929. · t GENİŞLETİLDİ (30 Aralık 2026): I. Quintero & A. Almarza, Revista de Indias 68/242 (2008): Miyares (1810) ve Monteverde (1812) Capitán General de Venezuela · Lombardi Boscán, «Fin de la presencia realista en Venezuela (1810-1823)» (2012): Cajigal ve Morales Capitán General.",
   kronoloji:[
     { kimlik:"m-026424", odak_yer:["Caracas"], t:"1777-09-08", tur:"kurulus", b:"Venezuela eyaletleri birleştirilerek Caracas merkezli Genel Kaptanlık kuruldu.", kaynak:"Diccionario de Historia de Venezuela (Fundación Empresas Polar) 'Capitanía General'" },
     { kimlik:"m-026586", odak_yer:["Willemstad"], t:"1795-05-10", tur:"isyan", b:"Coro'da José Leonardo Chirino önderliğinde köle ve zenci ayaklanması başladı.", kaynak:"Britannica 'Venezuela: History' (gün teyit edilmedi)" },
