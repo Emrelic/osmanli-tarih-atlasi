@@ -34,7 +34,7 @@ Bu ikinci grupta metnin seçimi yazarındır; tam bağımsız sayılmaz. Açılm
 | 14 | Nizip isg 1839-06-24..1840-11-19 | Levant I: 24 Haziran'da Osmanlı ordugâhı düştü, Mısır ordusu orada kaldı | VAR (giriş) · çıkış BEYANLI (Antep'ten) |
 | 15 | Birecik 1839-06-29..1840-11-19 | Levant I: Birecik'e ve Urfa'ya mütesellim gönderildi, temmuzda Birecik'te bir alay; Ainsworth II s.102: Ocak 1840'ta Mehmed Ali'nin askeri orada | BEYANLI (rapor günü) |
 | 16 | Urfa 1839-06-29..1840-11-19 | Aynı raporlar; Ainsworth II s.103: 12 Ocak 1840'ta üç piyade alayı; Levant III, Wood 19 Kasım 1840: Antep, Urfa ve Maraş'tan çekildiler | BEYANLI (iki tanık günü) |
-| 17-18 | Suruç, Harran aynı günler | Ainsworth II s.103: Suruç ovasının ürünü garnizona gitti; Harran ovası metinde yalnız coğrafya olarak geçiyor | BEYANLI (abi merkez Urfa) |
+| 17-18 | Suruç, Harran aynı günler | Ainsworth II s.103: Nizip sonrası Mısırlılar Suruç ve Harran ovalarının pirinç hasadına yetişti; şehirlerin kendi günü yok | BEYANLI (abi merkez Urfa) |
 | 19 | Antep v ..1840-11-19 | Wood 19 Kasım 1840, adıyla | VAR (üst sınır, beyanlı) |
 | 20 | Manama 1521-07-27 | Barros III/6 ve Castanheda V bl.59: çıkarma ve zafer 27 Temmuz; Castanheda "cumartesi" der, Jülyen hesap da cumartesi verir | VAR (gün); sahip notu aşağıda |
 | 21 | Manama 1331 hurmuz | Potts 2021: 1331/2; Teixeira s.173: 1319-20'den sonra on yıl barış, ardından Kays ve Bahreyn'in alınışı | VAR (yıl, iki kaynak) |
