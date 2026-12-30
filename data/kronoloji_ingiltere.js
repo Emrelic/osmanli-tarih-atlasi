@@ -1193,7 +1193,7 @@ window.KRONOLOJI_INGILTERE = [
   d:"Disraeli hükümetinin çıkardığı yasayla Kraliçe Victoria'ya Hindistan İmparatoriçesi unvanı verildi; unvan resmen 1 Ocak 1877'de Delhi'de düzenlenen büyük bir törenle ilan edildi. Unvan, Britanya'nın Hindistan üzerindeki hâkimiyetini sembolik olarak da pekiştirdi.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-016156","toprak":true,  t:"1878-06-04", antlasma_id:"kibris-1878", b:"Kıbrıs Sözleşmesi — adanın idaresi Britanya'ya devredildi", tur:"toprak-kazanc",
+{ kimlik:"m-016156","toprak":false,  t:"1878-06-04", antlasma_id:"kibris-1878", b:"Kıbrıs Sözleşmesi — adanın idaresi Britanya'ya devredildi", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","toprak-kazanc","birlesik-krallik","konu-askeri","konu-diplomasi"],
   yer_id:"Lefkoşa",
   d:"Berlin Kongresi öncesinde imzalanan gizli sözleşmeyle Osmanlı Devleti, Rusya'ya karşı Britanya desteği karşılığında Kıbrıs'ın idaresini (egemenlik Osmanlı'da kalmak üzere) Britanya'ya devretti. Ada, 1914'te Osmanlı'nın Almanya yanında savaşa girmesiyle resmen ilhak edilecekti.",
