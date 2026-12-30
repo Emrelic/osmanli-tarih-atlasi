@@ -3596,7 +3596,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI3-3012-2: Salona'nın Fetret sonrası Osmanlı'ya dönüş günü bulunamadı (Miller yalnız sıra verir).
 - [ ] B-GEZI-OSMANLI3-3012-3: dogu-macar-kralligi künyesinde Osmanlı tâbiliği 1529-08-19'da başlar, yerleşimlerin `v:` dönemi 1526-11-10'da. Künye değişikliği ayrı karar ister.
 - [ ] B-GEZI-OSMANLI3-3012-4: 1788-1792'de Koburg'un kolordusu kuzeybatı Boğdan'daydı (Botoşani, Dorohoi, Roman). ESBE yer ve gün vermiyor; Avusturya işgali çizilmedi. Eflak'ın Bükreş, Krayova, Tırgu Jiu ve Turnu Severin dışındaki yerleri 1789-1791'de işgalsiz görünür.
-- [ ] B-GEZI-OSMANLI3-3012-5: Kiklad adaları 1821-1830'da Osmanlı görünür; isyana katıldılar ama Phillips (1897) gün vermiyor. Gordon ya da Finlay okunmalı.
+- [ ] B-GEZI-OSMANLI3-3012-5: Kiklad adaları Gordon (1832) okunarak 1821-05-02'de Yunan idaresine geçti (Tinos günü kesin, ötekiler yaklaşık). Siros (Katolikler Osmanlı'ya bağlı kalmak istedi), İskiros, İskopelos, İskiatos ve Nikarya'nın 1821-1830 durumu okunmadı, Osmanlı kaldı. 1828-29 Rus işgalinin fiilî tahliye günleri de okunmadı; bitiş antlaşma günüdür.
 - [ ] B-GEZI-OSMANLI3-3012-6: Hunzah ve Tlyarata (Avar Hanlığı) beyanlı boşluktur; motor boşluğu 1578-1606'da Osmanlı, sonra komşu rengiyle dolduruyor. Künye ister (MOTOR LİSTESİ; kök borç postit-257).
 - [ ] B-GEZI-OSMANLI3-3012-7: Necid'in güneyi (Dilem, Havta, Leylâ) 1819-08-13'ten sonra beyanlı boşluktur, haritada düz Osmanlı rengiyle dolar. Motor dolgusu (MOTOR LİSTESİ).
 - [ ] B-GEZI-OSMANLI3-3012-8: Aynı gün başlayıp biten küçük kareler: her Chrome oturumunun ilk bir ya da iki karesi yanlış boyayla gelebiliyor (1813-10-05 ve 1814-03-01 kareleri 1915 boyasıyla geldi, yeniden çekildi).
