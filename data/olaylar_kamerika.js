@@ -82,28 +82,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "İspanya kralı V. Karl, fethedilen Meksika topraklarını doğrudan kraliyet idaresine bağlayarak Yeni İspanya Genel Valiliği'ni kurdu ve ilk genel valiliğe Antonio de Mendoza'yı atadı. Bu düzenleme, fâtihlerin şahsî tasarrufuna dayanan düzeni sona erdirdi. Merkezi Meksika'da olan genel valiliğin sınırları Meksika, Yucatan yarımadası ve Guatemala bölgelerini kapsıyordu."
   },
 
-  { kimlik:"m-013740","toprak":true,  onem:4, bolge_onem:4, puan_s:"v2", tur:"antlasma","bolge": 1, 
-    "t": "1762-11-03",
-    "k": "antlasma",
-    "etiket": [
-      "antlasma",
-      "toprak-kayip",
-      "konu-askeri",
-      "konu-diplomasi"
-    ],
-    "b": "Fontainebleau Antlaşması — Luizyana İspanya'ya bırakıldı",
-    "gun": "3 Kasım 1762",
-    "yer": "Fontainebleau",
-    "yer_id": "New Orleans",
-    "kisiler": "XV. Louis, III. Carlos",
-    "kapsam": "dis",
-    "dunya": 2,
-    "duygu": [
-      "📌"
-    ],
-    "kaynak": "Elizabeth Clark Neidenbach, 'Treaty of Fontainebleau', 64 Parishes (Louisiana Endowment for the Humanities), https://64parishes.org/entry/the-treaty-of-fontainebleau — 'In the Treaty of Fontainebleau, signed November 3, 1762, France ceded Louisiana to Spain'; 'France ceded all the territory of colonial Louisiana west of the Mississippi River, along with New Orleans, to Spain.' Okuma 24.11.2026. Antlaşma 1764'e kadar gizli kaldı, İspanya fiilen 1769'da devraldı (arama özeti; sayfadan alıntılanmadı).",
-    "d": "Yedi Yıl Savaşı'nın sonuna doğru Fransa, Mississippi'nin batısındaki Luizyana'yı ve New Orleans'ı gizli bir antlaşmayla İspanya'ya bıraktı. Böylece Fransa'nın Kuzey Amerika'daki varlığı fiilen sona erdi: ertesi yıl Paris Antlaşması ırmağın doğusunu Britanya'ya verecekti.", "ic_not_d": "Atlasta bu ayrım önemlidir — Luizyana İspanya'ya, İllinois ülkesi Britanya'ya gitti ve iki bölge o günden sonra farklı kimlikler taşır. TDV bu coğrafyayı kapsamamaktadır."
-  },
+  {"kimlik":"m-013740","toprak":true,"onem":4,"bolge_onem":4,"puan_s":"v2","tur":"antlasma","bolge":1,"t":"1762-11-03","k":"antlasma","etiket":["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],"b":"Fontainebleau Antlaşması — Fransa Luizyana'yı İspanya'ya bıraktı, bölge Yeni İspanya'ya bağlandı","gun":"3 Kasım 1762","yer":"Fontainebleau","yer_id":"New Orleans","kisiler":"XV. Louis, III. Carlos","kapsam":"dis","dunya":2,"duygu":["📌"],"kaynak":"Elizabeth Clark Neidenbach, 'Treaty of Fontainebleau', 64 Parishes (Louisiana Endowment for the Humanities), https://64parishes.org/entry/the-treaty-of-fontainebleau — 'In the Treaty of Fontainebleau, signed November 3, 1762, France ceded Louisiana to Spain'; 'France ceded all the territory of colonial Louisiana west of the Mississippi River, along with New Orleans, to Spain.' Okuma 24.11.2026. Antlaşma 1764'e kadar gizli kaldı, İspanya fiilen 1769'da devraldı (arama özeti; sayfadan alıntılanmadı).","d":"Yedi Yıl Savaşı'nın sonuna doğru Fransa, Mississippi'nin batısındaki Luizyana'yı ve New Orleans'ı gizli bir antlaşmayla İspanya'ya bıraktı. Böylece Fransa'nın Kuzey Amerika'daki varlığı fiilen sona erdi: ertesi yıl Paris Antlaşması ırmağın doğusunu Britanya'ya verecekti.","ic_not_d":"Atlasta bu ayrım önemlidir — Luizyana İspanya'ya, İllinois ülkesi Britanya'ya gitti ve iki bölge o günden sonra farklı kimlikler taşır. TDV bu coğrafyayı kapsamamaktadır."},
 
   { kimlik:"m-015520","toprak":true,  onem:3, bolge_onem:2, puan_s:"v2", tur:"antlasma","bolge": 1, 
     "t": "1851-09-17",

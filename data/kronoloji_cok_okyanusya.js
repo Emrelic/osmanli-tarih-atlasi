@@ -272,12 +272,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Doğrulama 29 Ekim 2026: gün ABS yıllığıyla (arama özeti, PDF tam açılmadı) doğrulandı; MoAD yalnız 1911 yılını verir. Madde, 1901–1911 arası bölgenin hukuken Güney Avustralya eyaletinde kaldığını varsayar (ABS: 1911'de devredildi)." },
 
 // ── AVUSTRALYA-II: Pasifik zincir kırılmaları (Samoa · Tahiti · Yeni Zelanda · Vanuatu) ──
-{ kimlik:"m-015356","toprak":true,  t:"1842-09-09", b:"Kraliçe IV. Pomare Fransız himayesini kabul etti — Papeete Pomare krallığından Fransız idaresine geçti", tur:"antlasma", onem:3, dunya:1, kapsam:"ic",
-  etiket:["konu-siyasi","antlasma","toprak-kayip","fransa"], yer_id:"Papeete", taraflar:["tahiti","fransa-cumhuriyet"],
-  ic_not_ham_d:"Kraliçe IV. Pomare ve ileri gelen şefler 9 Eylül 1842'de Fransa'dan himaye istedi; Amiral Dupetit-Thouars bunu kabul etti. Antlaşmayla kraliçe iç denetimi korudu, dış ilişkiler ve savunma Fransa'ya geçti; atlasta himaye, koruyan devletin `s:` kaydıyla gösterilir.", d:"Kraliçe IV. Pomare ve ileri gelen şefler 9 Eylül 1842'de Fransa'dan himaye istedi; Amiral Dupetit-Thouars bunu kabul etti. Antlaşmayla kraliçe iç denetimi korudu, dış ilişkiler ve savunma Fransa'ya geçti.",
-  kaynak:"World Statesmen, French Polynesia (worldstatesmen.org/Fr_Polynesia.html) — sayfa AÇILDI: «9 Sep 1842 ... a French protectorate»; Britannica «Tahiti» (yıl). FranceArchives kaydı sayfası JS ile yüklendiği için açılamadı.",
-  gun:"9 Eylül 1842 (World Statesmen; aynı sayfanın bayrak başlığı 11 Eylül der)",
-  ic_not_d:"Doğrulama 29 Ekim 2026: gün World Statesmen ile doğrulandı (aynı sayfada 11 Eylül çelişkisi var, ana kronoloji 9 Eylül); hakemli kaynak (Cambridge/Journal of Pacific History) bulunamadı. «Kraliçe iç denetimi korudu» ifadesi arama özetinden gelir, tam metin sınanmadı." },
 
 
 
