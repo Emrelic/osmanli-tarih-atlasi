@@ -278,7 +278,7 @@ window.SEHIRLER = [
   yapilar:"Saat Kulesi (1566-1573), Fâtih Sultan Mehmed'e atfedilen Taş Köprü.",
   kaynak:"uskup" },
 { ad:"Sofya",      tur:"sehir", lat:42.698, lon:23.322,
-  k:[{f:"1385-09-01",t:"1878-01-04",d:1,y:"kusatma"}],
+  k:[{f:"1383-03-06",t:"1878-01-04",d:1,y:"kusatma"}],
   koken:"İlk sakinleri Serdi kavminden 'Serdnopolis', Roma'da 'Serdica'/'Ulpia Serdica', Bizans'ta 'Triadica', Bulgarcada 'Sredec'; 14. yüzyılda Aziz Sofya Kilisesi'nden 'Sofya' adını aldı.",
   onem:"İstanbul'dan Orta Avrupa'ya uzanan doğu-batı yolu ile Vidin-Selanik arasındaki kuzey-güney yolunun kesiştiği, kervan ve ordu seferlerinin vazgeçilmez konak noktasıydı.",
   tarihce:"1385 civarında I. Murad'ın Rumeli seferleriyle Osmanlı'ya geçti; 15. yüzyıl ortasından 18. yüzyıl sonuna dek Rumeli Eyaleti'nin merkezi oldu (sonra Manastır'a taşındı).",

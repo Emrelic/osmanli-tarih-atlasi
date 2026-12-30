@@ -60,12 +60,7 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `barbaros-hayreddin-pasa`: \"seksen gemiden oluşan bir filonun 1519 Ağustosunda Harras bölgesine yaptığı çıkartma Hızır Reis tarafından püskürtüldü\"",
   gun:"Ağustos 1519 (TDV gün vermez)" },
 
-{ kimlik:"m-010679","toprak":true,  t:"1519-01-01", b:"Kostantîne Hasan Ağa tarafından zaptedildi", tur:"fetih", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","konu-askeri"], yer_id:"Konstantin", taraflar:["cezayir-ocagi"],
-  d:"Barbaros Hayreddin'in adamlarından Hasan Ağa doğu Cezayir'in iç kesimindeki Kostantîne'yi Hafsîlerden aldı. Şehir sonraki on beş yılda el değiştirdi; kalıcı Osmanlı hâkimiyeti ancak 1533-34'te kuruldu.",
-  kaynak:"TDV `kostantine`: \"Kostantîne, 1519 veya 1520 yılında Osmanlılar’ın Cezayir beyi Barbaros Hayreddin Paşa’nın adamlarından Hasan Ağa tarafından zaptedildi\"",
-  gun:"1519 veya 1520 (TDV, E. Mercier'e atfen; gün vermez)",
-  ic_not_d:"Harita Konstantin'i 1519-09-01'den 1830'a kesintisiz Osmanlı çiziyor; TDV 1526 Hafsî geri alışını ve 1533-34 garnizonunu ayrıca veriyor (aşağıdaki iki madde)." },
+{"kimlik":"m-010679","toprak":true,"t":"1520-01-01","b":"Kostantîne Hasan Ağa tarafından zaptedildi","tur":"fetih","onem":3,"dunya":2,"kapsam":"dis","etiket":["askeri","konu-askeri"],"yer_id":"Konstantin","taraflar":["cezayir-ocagi"],"d":"Barbaros Hayreddin’in adamlarından Hasan Ağa, doğu Cezayir’in iç kesimindeki Kostantîne’yi Hafsîlerden aldı. Yeni bir çalışma alınışı 1522’ye, Hayreddin’in Cicel’de oturduğu yıllara koyar. Şehir sonraki yıllarda el değiştirdi; kalıcı Osmanlı hâkimiyeti ancak 1533-34’te kuruldu.","kaynak":"TDV `kostantine`: \"Kostantîne, 1519 veya 1520 yılında Osmanlılar’ın Cezayir beyi Barbaros Hayreddin Paşa’nın adamlarından Hasan Ağa tarafından zaptedildi\" · A. E. Taş, İslam Medeniyeti Araştırmaları Dergisi 5/2 (2020), s. 253 (okundu; 1522)","gun":"1519 ya da 1520 (TDV, E. Mercier’den); Taş 2020’ye göre 1522","ic_not_d":"Yıl TDV’nin (1519 ya da 1520); şehir mektubundan (1519 sonu) sonraya, 1520’ye yazıldı. Taş 2020 s. 253 (okundu, Derradj tezinden aktarır) 1522 der; tek kaynak olduğu için TDV yılı kaldı (Ç-GUN-3112-6) · GUN-BEYAN-3112","kesinlik":"yil"},
 
 { kimlik:"m-010779","toprak":true,  t:"1524-01-01", b:"Barbaros Hayreddin Cezayir'i bırakıp Cicelli'ye çekildi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
@@ -75,12 +70,7 @@ window.KRONOLOJI_COK_CEZAYIR = [
   celiski:"TDV `garp-ocaklari`: \"1525’te Cezayir’in kesin olarak zaptından sonra Cezayir ve Cicelli sultanı ilân edilen Hızır Reis’in\" || `cezayir` ve `kabiliye` dönüşü 1524'ten 'üç yıl sonra' verir; `garp-ocaklari` kesin zaptı 1525'e koyar.",
   ic_not_d:"Harita 1524-1527 arasında Cezayir şehrini Osmanlı gösteriyor; TDV bu aralıkta şehrin Ahmed b. Kādî'de olduğunu söyler (yıl kesin değil)." },
 
-{ kimlik:"m-010804","toprak":true,  t:"1526-01-01", b:"Hafsîler Kostantîne'yi geri aldı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis",
-  etiket:["askeri","konu-askeri"], yer_id:"Konstantin", taraflar:["cezayir-ocagi"],
-  d:"Hasan Ağa'nın aldığı Kostantîne Hafsîlerce geri alındı. Şehir bir yıl sonra yeniden Türklerin eline geçti ama bu kez de kalıcı bir garnizon kurulmadı.",
-  kaynak:"TDV `kostantine`: \"Hafsîler’in 1526’da geri aldığı şehir bir yıl sonra tekrar Osmanlılar’ın eline geçtiyse de\"",
-  gun:"1526 (TDV gün vermez)",
-  ic_not_d:"Harita bu kaybı göstermiyor (Konstantin 1519-09-01'den beri kesintisiz OSMANLI)." },
+{"kimlik":"m-010804","toprak":true,"t":"1526-01-01","b":"Hafsîler Kostantîne'yi geri aldı","tur":"toprak-kayip","onem":2,"dunya":1,"kapsam":"dis","etiket":["askeri","konu-askeri"],"yer_id":"Konstantin","taraflar":["cezayir-ocagi"],"d":"Hasan Ağa'nın aldığı Kostantîne Hafsîlerce geri alındı. Şehir bir yıl sonra yeniden Türklerin eline geçti ama bu kez de kalıcı bir garnizon kurulmadı.","kaynak":"TDV `kostantine`: \"Hafsîler’in 1526’da geri aldığı şehir bir yıl sonra tekrar Osmanlılar’ın eline geçtiyse de\"","gun":"1526 (TDV gün vermez)","ic_not_d":"Harita 1526-27 arasını Hafsî gösterir · GUN-BEYAN-3112"},
 
 { kimlik:"m-010878","toprak":true,  t:"1530-01-01", b:"Penyon (Adakale) İspanyollardan alındı, Cezayir limanı kuruldu", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],

@@ -3873,7 +3873,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI5-3012-1: Livadya ve İstefe 1822 ve 1823 yazlarında kısa süre Osmanlı elindeydi (Dramalı; Berkofçalı Yusuf Paşa). Bitiş günleri yok, çizilmedi. Ekim 1828 kaybının günü de bulunamadı. Ekim 1821 – Haziran 1826 arasındaki Osmanlı garnizonunun giriş günü de yok (Finlay ima eder).
 - [ ] B-GEZI-OSMANLI5-3012-2: 1821-23 İran işgalinde yerlerin kendi tahliye günleri yok; hepsi Erzurum Antlaşması gününde biter. Mendeli (Eylül 1822 - Mayıs 1823) atlasta nokta değil. Malazgirt, Hınıs, Eleşkirt ve Adilcevaz ayrıca bakılmadı. Düzeltme: antlaşma günü ALT sınırdır (Azap 2022); Muş ve Bitlis 5-8 Kasım 1821 ile sınırlandı.
 - [ ] B-GEZI-OSMANLI5-3012-3: Gümrü 1804: Rus garnizonunun günü yok (alt sınır 1804-07-01). Gülistan metninde Şuragel doğrudan okunmadı.
-- [ ] B-GEZI-OSMANLI5-3012-4: Gevgili ve Kılkış 1371-83: Bizans gösterimi geri alındı (Fable denetimi: kaynağın saydığı alan Struma’nın doğusudur). Eski hâl (1383’e dek Nemanjić) duruyor ama o devlet 1371 sonunda bitti; yeri adıyla anan kaynak aranacak.
+- [ ] B-GEZI-OSMANLI5-3012-4: Gevgili 1371-83: Vardar’ın batı kıyısındadır, bulunan kaynaklar (Bogdan’ın alanı) Vardar’da biter; atlasta 1371’de sona eren Nemanjić devleti 1383’e dek duruyor. TIB 11 ve Ćirković 2003 okunmadı. Kılkış çözüldü (Bogdan’ın tâbi beyliği, m-957015).
 - [ ] B-GEZI-OSMANLI5-3012-10: Nikarya 1521/1522: 1522 geri alındı; tek dayanak bölge yönetimi sitesi. İki akademik arama yapıldı, bu geçişi tarihleyen makale bulunamadı; Stamatiadis 1893 ve Melas 1998 okunmadı.
 - [ ] B-GEZI-OSMANLI5-3012-5: Segedin ve Estergon 1527-1530 hâlâ beyanlı boşluk; Kalocsa ve Şimontorna Budin zincirine bağlandı.
 - [ ] B-GEZI-OSMANLI5-3012-6: Hrádek 1594 başkent halkası: veride sebep yok, işaret koduna bakılmalı. Öteki motor işleri `denetim/GEZI-OSMANLI5-3012.md` MOTOR LİSTESİ bölümünde.
@@ -3939,3 +3939,22 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-BIRLESIK10-3112-1 (31.12.2026): Damala 1300 kırılması kaynaktan değil `veligosti-damala-baronluk` künyesinin sonundan gelir; Miller 1908 s. 269-270 baronluğu Zaccaria ile 1340’lara sürdürür. Künye ucu ve kırılma birlikte düzeltilecek.
 - [ ] B-BIRLESIK10-3112-2 (31.12.2026): MOTOR LİSTESİ: Tesalya/Tırhala hâkimiyeti (Simeon ve Yuannis Uroş 1359-1373, Filantropinoslar 1373-1394) için künye + boya yok; şimdilik Sırp rengi ve beyanlı boşluk (bkz. B-EMRELIC-1229-TESALYA). `mezrui-mombasa` künyesi var, `renkler.py` BOYALAR’da yok.
 - [ ] B-BIRLESIK10-3112-3 (31.12.2026): Facset ve Haram 1552-07-27’de duruyor; Versec’i Ağustos başına koyan cümle (Bánlaky 0013/1005) onları da sayar. Hakem yalnız Versec’e hüküm verdi.
+- [ ] B-GEZI-OSMANLI5-3012-9: Günü 01 olup kaynağı yıl veren beyansız 122 Osmanlı kırılması (26 madde) beyan edildi (`denetim/GUN-BEYAN-3112.md`). Kalan: "ilk kez" geçen 81 Osmanlı dışı madde taranmadı. Liste `denetim/GEZI-OSMANLI5-3012.md` TARAMA A ve B.
+
+## B-GUN-BEYAN-3112 — beyansız gün işaretleri (dal gun-beyan-3112, 30.12.2026)
+
+- [ ] B-GUN-BEYAN-3112-1: Marmaracık 1302: yılı veren kaynak bulunamadı (TDV iznik adını anmaz).
+- [ ] B-GUN-BEYAN-3112-2: Sivrihisar'ın 1356 öncesi sahibi: atlas Germiyan, TDV Karamanoğulları der, başlangıç yılı yok. Dilim değiştirilmedi.
+- [ ] B-GUN-BEYAN-3112-3: Çankırı: I. Murad dönemindeki kısa Osmanlı idaresinin yılı yok, çizilmedi. 1413 dönüşü de şüpheli (TDV şehri Çelebi Mehmed'in Kasım Bey'e verdiğini yazar, yılı okunmadı).
+- [ ] B-GUN-BEYAN-3112-4: Cezayir çevresi: 5 yer Oruç Reis’in 1514-1518 fetihleri, 12 yerin adı Taş 2020’nin geçiş anlatısında (s. 251-255) geçmez; 17’si de şehrin mektubuyla birlikte gösterildi. Konstantin 1520, Kolo 1521, Annaba 1522, Tîzî Vezzû ve Akbû 1534 oldu. Derradj tezi (Marmara 2006) okunmadı.
+- [ ] B-GUN-BEYAN-3112-5: Yemen 1872: Sa’de’nin 1872-1918 Osmanlı dilimi kaldırıldı (Akgül s. 71); 1873-1918 için iki yönde de kaynak bulunamadı, kesin değil; 1538-1629 Osmanlı dönemi de okunmalı. Şehâre’nin kaynağı yok. Kevkebân 1872’de yedi aylık kuşatmayla alındı (TDV), günü yok. Necran’ın 1872-1918 dilimi Sa’de’ye yaslanıyor; Akgül seferin Yam kabilesine de uzanmadığını yazar; 1873-1918 için iki yönde de kaynak bulunamadı, kesin değil.
+- [ ] B-GUN-BEYAN-3112-6: Kuveyt 1795 dayanaksız. TDV'ye göre bölge 1545'ten sonra Osmanlı'ydı; Benî Hâlid dilimi (1716-1795) yeniden okunmalı.
+- [ ] B-GUN-BEYAN-3112-7: Altın Orda'nın 1502 sonu: 1 Mart büyük olasılıkla erken; Haziran 1502 günü yalnız Vikipedi'de görüldü, kullanılmadı.
+- [ ] B-GUN-BEYAN-3112-8: Hacıbey, Kılburun 1538: kendi günleri ve kaynağı yok. Özi (TDV ozu: 945/1538) ve İbrail (1538-1540) yalnız yıl düzeyinde.
+- [ ] B-GUN-BEYAN-3112-9: Kuzey Sporadlar 1538, Basra 1779, Bosna 1463, Vidin 1396, Samsun 1398: gün okunmadı, yıl beyanıyla duruyor. Lorimer'in Basra sayfası açılamadı.
+- [ ] B-GUN-BEYAN-3112-10: Değişen ve yeni maddelerin çevirisi bekliyor (liste aynı belgede).
+- [ ] B-GUN-BEYAN-3112-11: Cezayir şehrinin 1520’lerdeki kesintisi çizilmedi: Hayreddin Cicel’e çekildi, kaynaklar yılda ayrışır (Taş 2020 s. 253: 1520 sonrası – 1524-25; TDV cezayir, kabiliye: 1524 – üç yıl sonra; TDV garp-ocaklari: 1525). Şehri o sırada tutan Ahmed b. Kādî’nin (Kūkū) künyesi yok. Madde m-010779 duruyor.
+- [ ] B-GUN-BEYAN-3112-12: Cezayir yöresinin 1519 öncesi sahibi `zeyyani`: Taş s. 252’ye göre şehir 1516’dan beri Oruç Reis’teydi; TDV kabiliye bölgeyi Hafsîlerde, sonra Kūkū ve Benî Abbâs emirliklerinde gösterir. Künye ve boya yok.
+- [ ] B-GUN-BEYAN-3112-13: Taiz 1892-93: TDV taiz’e göre 1892’de imamların eline geçti, 1893’te geri alındı; gün yok, atlasta 1872-1918 kesintisiz.
+- [ ] B-GUN-BEYAN-3112-14: Ankara 1362: TDV murad-i, Orhan ölünce Bahtiyar Bey’in Ankara’yı aldığını yazar; geri alınış yılı yok, çizilmedi.
+- [ ] B-GUN-BEYAN-3112-15: Yalnız önbellekteki TDV maddesine dayanan birimler TDV açılınca yeniden okunacak (Sofya, Sivrihisar, Çankırı, Kuveyt, Tire, Aydın, Kabiliye, Kevkebân; TDV bune ve garp-ocaklari önbellekte yok).

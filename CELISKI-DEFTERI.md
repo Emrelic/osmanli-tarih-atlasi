@@ -2731,3 +2731,38 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 - 's-Hertogenbosch 1944 (#676): Stacey s. 390 giriş 24 Ekim, MacDonald (Siegfried Line) taarruzdan iki gün sonra · belediye 27 Ekim (temizliğin sonu). Seçilen 24 Ekim. KAPANDI.
 - Brezno 1945 (#507): Rýzner 1955 ve Duţu 1998 31 Ocak · Vojenské rozhledy 1955/2'deki iki başka yazı 30 Ocak. 31 Ocak kaldı. Üçüncü bağımsız kaynak aranmadı. AÇIK.
 - Ç-BIRLESIK10-3112-1, Tesalya’nın Sırplarca alınışı: Miller 1908 (s. 280) 1349 · Fine 1987 (s. 320) ve Jireček 1911 (s. 394-395) Kasım 1348. HAKEMLİ KARAR (31.12.2026, Fable; denetim/DENETIM-BIRLESIK10-3112.md): 1348, yıl düzeyi. Devamı: 1356 Epir, 1359 Simeon Uroş, 1373 yerel beyler, 1382 Bizans metbûluğu, 1394 Osmanlı. KAPANDI.
+
+## Ç-GUN-3112-1 — Sofya 1383 mü 1385 mi (30 Aralık 2026, gun-beyan)
+
+- TDV sofya: 785 (1383), «ileri sürülür» kaydıyla. TDV murad-i: 1383. İkisi depodaki önbellekten okundu.
+- Atlas 1385 diyordu; dayandığı kaynak bulunamadı. 1382 ve 1385 diyen akademik eser okunmadı.
+- Karar: TDV yılı seçildi (1383-03-06, hicrî 785'in ilk günü). AÇIK.
+
+## Ç-GUN-3112-2 — Gelibolu'nun iadesi 1376 mı 1377 mi (30 Aralık 2026, gun-beyan)
+
+- TDV gelibolu: 1376. TDV murad-i: 779 (1377). İkisi önbellekten okundu.
+- Karar: atlas günü (1376-09-01) kaldı, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-3 — İzmir ve Aydın ili: 1414/1415 ve 1424-1426 (30 Aralık 2026, gun-beyan)
+
+- İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Bağımsız tanık Adak s. 257’dir (İzmir kuşatması, dn. 69: Neşrî, Danişmend, Zinkeisen, Kastritsis); s. 258’deki sancak cümlesi İnalcık’a dayanır (dn. 73), TDV mehmed-i ile aynı kök. Karar: 1414 (1414-03-23). KAPANDI.
+- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. TDV tire 1423, ayasuluk 1425, aydin 1426. Karar: Tire 1423, Aydın 1426 (kendi maddeleri); öteki altı yer 1425’te, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-4 — Suçava divanı 18 mi 21 Eylül 1538 mi (30 Aralık 2026, gun-beyan)
+
+- Sefer günlüğü (Erdoğru, Tarih İncelemeleri Dergisi 29/2, 2014): divan 27 Rebîülâhir 945 (21 Eylül), dönüş 22 Eylül. Aynı makalenin anlatı bölümü ayrılışı 16 Eylül'e koyar.
+- Guboğlu (Belleten): Romen tarihçilerine göre 18 Eylül.
+- Karar: günlüğün günü (1538-09-21), ay düzeyinde. AÇIK.
+
+## Ç-GUN-3112-5 — Kılkış 1371 sonrası: Bogdan mı, Bizans mı (30 Aralık 2026, gun-beyan)
+
+- Halkokondiles (Maps of Power kaydından okundu): Serez-Vardar arasının beyi Bogdan savaştan sonra I. Murad’a tâbi oldu.
+- Tanıtım siteleri: Manuel Palaiologos 1371’de Gynaikokastron’u Bizans’a aldı, Evrenos 1373-74’te ele geçirdi. Akademik kaynağı görülmedi, sayılmadı (kazı raporları açılmadı: grissh.gr 502).
+- Aleksić (tez, 2012) s. 155: Bogdan Selanik ile Serez arasındaki dağlıkta tutundu, 15. yüzyıl başında siyasette öne çıktı. Bitiş 1383’ten geç olabilir.
+- Karar: Bogdan’ın tâbi beyliği 1383’e dek; bitiş Serez’in gününden, yıl düzeyinde. AÇIK.
+
+## Ç-GUN-3112-6 — Konstantin ve Annaba’nın alınışı (30 Aralık 2026, gun-beyan)
+
+- Konstantin: Taş 2020 s. 253 (Derradj tezinden) 1522; TDV kostantine, E. Mercier’den 1519 ya da 1520, Vayssettes’ten 1517 teşebbüsü. İkinci bağımsız kaynak okunmadı.
+- Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
+- Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.
