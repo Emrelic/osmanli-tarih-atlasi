@@ -3612,10 +3612,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## B-GEZI-OSMANLI5-3012 — hakem listesi (dal gezi-osmanli5-3012, 30.12.2026)
 
-- [ ] B-GEZI-OSMANLI5-3012-1: Livadya ve İstefe 1822 ve 1823 yazlarında kısa süre Osmanlı elindeydi (Dramalı; Berkofçalı Yusuf Paşa). Bitiş günleri yok, çizilmedi. Ekim 1828 kaybının günü de bulunamadı.
-- [ ] B-GEZI-OSMANLI5-3012-2: 1821-23 İran işgalinde yerlerin kendi tahliye günleri yok; hepsi Erzurum Antlaşması gününde biter. Mendeli (Eylül 1822 - Mayıs 1823) atlasta nokta değil. Malazgirt, Hınıs, Eleşkirt ve Adilcevaz ayrıca bakılmadı.
+- [ ] B-GEZI-OSMANLI5-3012-1: Livadya ve İstefe 1822 ve 1823 yazlarında kısa süre Osmanlı elindeydi (Dramalı; Berkofçalı Yusuf Paşa). Bitiş günleri yok, çizilmedi. Ekim 1828 kaybının günü de bulunamadı. Ekim 1821 – Haziran 1826 arasındaki Osmanlı garnizonunun giriş günü de yok (Finlay ima eder).
+- [ ] B-GEZI-OSMANLI5-3012-2: 1821-23 İran işgalinde yerlerin kendi tahliye günleri yok; hepsi Erzurum Antlaşması gününde biter. Mendeli (Eylül 1822 - Mayıs 1823) atlasta nokta değil. Malazgirt, Hınıs, Eleşkirt ve Adilcevaz ayrıca bakılmadı. Düzeltme: antlaşma günü ALT sınırdır (Azap 2022); Muş ve Bitlis 5-8 Kasım 1821 ile sınırlandı.
 - [ ] B-GEZI-OSMANLI5-3012-3: Gümrü 1804: Rus garnizonunun günü yok (alt sınır 1804-07-01). Gülistan metninde Şuragel doğrudan okunmadı.
-- [ ] B-GEZI-OSMANLI5-3012-4: Gevgili ve Kılkış 1371-83: yerin adını veren kaynak yok, Selanik ve Serez zincirinden devralındı.
+- [ ] B-GEZI-OSMANLI5-3012-4: Gevgili ve Kılkış 1371-83: Bizans gösterimi geri alındı (Fable denetimi: kaynağın saydığı alan Struma’nın doğusudur). Eski hâl (1383’e dek Nemanjić) duruyor ama o devlet 1371 sonunda bitti; yeri adıyla anan kaynak aranacak.
+- [ ] B-GEZI-OSMANLI5-3012-10: Nikarya 1521/1522: 1522 geri alındı; tek dayanak bölge yönetimi sitesi. İki akademik arama yapıldı, bu geçişi tarihleyen makale bulunamadı; Stamatiadis 1893 ve Melas 1998 okunmadı.
 - [ ] B-GEZI-OSMANLI5-3012-5: Segedin ve Estergon 1527-1530 hâlâ beyanlı boşluk; Kalocsa ve Şimontorna Budin zincirine bağlandı.
 - [ ] B-GEZI-OSMANLI5-3012-6: Hrádek 1594 başkent halkası: veride sebep yok, işaret koduna bakılmalı. Öteki motor işleri `denetim/GEZI-OSMANLI5-3012.md` MOTOR LİSTESİ bölümünde.
 - [ ] B-GEZI-OSMANLI5-3012-7: Değişen 9 ve yeni 8 maddenin çevirisi bekliyor (liste aynı belgede).
@@ -3631,3 +3632,5 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] **B-MOH-9 — kuzeyin 1526-41 dağılımı:** Estergon, Győr, Komárom, Eğri, Tokaj, İstolni Belgrad ve Kassa yazıldı (MOHAC-3012-D). Açık kalan: Tokaj 1528-1537 (Bánlaky ile History of Transylvania ayrılır) · Eğri, Kassa, Győr ve Komárom'un 1529'daki kısa el değiştirmesinin başlangıcı · Pozsony (Bánlaky: Temmuz 1527'de Ferdinand'a teslim; öncesinde kimin garnizonu olduğu belirsiz) · Trencsén (Szapolyai'nin kendi kalesi miydi, ne zaman düştü: okunmadı) · Nitra, Léva, Fülek, Novigrad, Ungvár, Munkács, Eperjes, Gyula, Kanije, Zigetvar, Barcs, Uyvar, Žilina, Vasvár ve batı sınırı: şehre özgü tanık bu taramada BULUNAMADI, 1526-12-17 Habsburg başlangıcı kaldı.
 - [ ] **B-MOH-7 — okunmadı:** Barta 1983 ve 1995, Papp (ahidname), Fodor, Pálffy, Hegyi 2002. TDV suleyman-i 30.12'de açılmadı, atlastaki alıntısı kullanıldı.
 - [ ] **B-MOH-8 — çeviri:** m-946226..243 yeni; m-010824, m-010873, m-010821 metni değişti; 29 dilde çeviri yok ya da eski.
+- [ ] B-GEZI-OSMANLI5-3012-8: Lipova, Lugos ve Karánşebeş'in 1690 geri alınış günü yok (Kasım 1690 yaklaşık); Lugos ve Karánşebeş'in 1691 dönüşü 5 Kasım alt sınır. Arad ve Világos'un ara dönemi bakılmadı.
+- [ ] B-GEZI-OSMANLI5-3012-9: Günü 01 olup kaynağı yıl veren beyansız 122 Osmanlı kırılması (26 madde) kaynaktan okunup beyan edilecek; "ilk kez" geçen 81 Osmanlı dışı madde taranmadı. Liste `denetim/GEZI-OSMANLI5-3012.md` TARAMA A ve B.

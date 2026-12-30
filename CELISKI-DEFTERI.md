@@ -2248,3 +2248,10 @@ Pfeiffer 2017 aktarır: Reiszig, Szentkláray, Csorba, Zirojević 1529 (dayanak:
 ## Ç-MAC-3012-OSEK — Ösek ne zaman kalıcı Osmanlı oldu: 1526, 1529, 1530, 1532 (30 Aralık 2026, MAC Opus)
 
 Evliya 1526 (H. 932; Dávid güvenmez) · Pfeiffer 2017: 1526'da garnizon bırakılmadı, 1527 ilkbaharında boş · Peçevî H. 936 (5 Eylül 1529 - 24 Ağustos 1530) · Szakály: tahkimat 1530 ilkbaharında bitti (20 Mayıs 1530'dan önceki mektup) · Hegyi 1999: «1529'da ya da 1532'de». Seçilen: 1530-05-20 (en geç gün, beyanlı); Peçevî ile mektup birbirinden bağımsızdır, 1532 için gerekçe okunmadı.
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili Dejanović'e bağlanmadı; Selanik zinciri de kaynaksız kaldığı için geri alındı. AÇIK.
+
+## Ç-OSMANLI5-3012-5 — Lipova 1695: 7 mi 8 Eylül mü (30 Aralık 2026, gezi-osmanli5)
+
+- TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
+- Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
+- Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
