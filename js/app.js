@@ -2292,9 +2292,9 @@ var dolguImza = null;
 // Dolgu kaydı yalnız "OSMANLI" der; doğrudan mı tâbi mi olduğunu taşımaz. Kademe, parçanın
 // köşelerine en yakın Osmanlı noktasının o günkü dilimidir (d: doğrudan, v: tâbi; çoğunluk).
 var _dolguOsm = null;                         // [lon, lat, fi, ti, tâbi mi]
+var _dolguKir = null;                         // Osmanlı noktalarının bütün kırılma günleri (sıralı, tekil)
+var _dolguDilimNo = -1, _dolguEtkin = [];     // son zaman dilimi ve o dilimde etkin noktalar
 function _dolguTabiMi(r, t) {
-  var o = r.tb;
-  if (o && o.fi <= t && t < o.ti) return o.tabi;
   if (!_dolguOsm) {
     _dolguOsm = [];
     (window.YERLESIMLER || []).forEach(function (y) {
@@ -2305,12 +2305,24 @@ function _dolguTabiMi(r, t) {
         });
       });
     });
+    var kum = new Set([VERI_SONU]);
+    _dolguOsm.forEach(function (p) { kum.add(p[2]); kum.add(p[3]); });
+    _dolguKir = Array.from(kum).sort(function (a, b) { return a - b; });
+  }
+  // Önbellek anahtarı zaman dilimidir: iki kırılma arasında etkin nokta kümesi değişmez.
+  // (En yakın noktaların kendi aralığı yetmez: o aralıkta daha yakın yeni bir nokta girebilir.)
+  var no = 0, son = _dolguKir.length;
+  while (no < son) { var orta = (no + son) >> 1; if (_dolguKir[orta] <= t) no = orta + 1; else son = orta; }
+  if (r.tb && r.tb.no === no) return r.tb.tabi;
+  if (_dolguDilimNo !== no) {
+    _dolguDilimNo = no;
+    _dolguEtkin = _dolguOsm.filter(function (p) { return aktifAralik(p[2], p[3], t); });
   }
   var ft = _dolguFt(r), c = ft && ft.geometry && ft.geometry.coordinates, h = c && c[0] && c[0][0];
   if (!h || !h.length) return false;
-  var L = _dolguOsm.filter(function (p) { return aktifAralik(p[2], p[3], t); });
+  var L = _dolguEtkin;
   if (!L.length) return false;
-  var adim = Math.max(1, Math.floor(h.length / 12)), oy = 0, n = 0, fi = -Infinity, ti = Infinity;
+  var adim = Math.max(1, Math.floor(h.length / 12)), oy = 0, n = 0;
   for (var i = 0; i < h.length; i += adim) {
     var kx = Math.cos(h[i][1] * Math.PI / 180), en = null, enD = Infinity;
     for (var j = 0; j < L.length; j++) {
@@ -2319,9 +2331,8 @@ function _dolguTabiMi(r, t) {
     }
     n++;
     if (en[4]) oy++;
-    fi = Math.max(fi, en[2]); ti = Math.min(ti, en[3]);
   }
-  r.tb = { fi: fi, ti: ti, tabi: oy * 2 > n };
+  r.tb = { no: no, tabi: oy * 2 > n };
   return r.tb.tabi;
 }
 // DOLGU-TABI-3012 SON

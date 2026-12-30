@@ -3610,6 +3610,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - [ ] B-POSTIT-KASA3-3012-1: #737 Gwadar noktası eklenmedi. 1792 başlangıcı okundu (Lorimer I/1 s. 601-603); 1958'de Pakistan'a devrin günü okunamadı: UK Treaties kaydı 6739 (HTTP 500), QDL ve ScienceOpen'daki Azhar Ahmad makalesi (403). Bulunursa Gwadar 1778 Kalat, 1792 Umman, 1958 Pakistan yazılacak; o güne dek liman Kalat renginde görünür.
 - [ ] B-POSTIT-KASA3-3012-2: #736 Mezrûî beyliği svahili-sehirleri boyasını kullanıyor; kendi rengi motor listesi (renkler.py) ister. Pemba'nın 1822'ye dek Mombasa'ya bağlılığı haritada ayrılmadı. 1824-1826 İngiliz himayesi yalnız maddede.
-- [ ] B-POSTIT-KASA3-3012-3: #717 dolgu tonu tarayıcıda gözle sınanmadı; hesap gerçek dolgu verisiyle Node'da sınandı.
+- [x] B-POSTIT-KASA3-3012-3: #717 dolgu tonu ve önbelleği tarayıcıda sınandı (30.12, görünmez Chrome, gerçek dolgu verisi): önbellek zaman dilimine bağlandı.
 - [ ] B-POSTIT-KASA3-3012-4: #716 Abdülkadir'in Şerşel, Medea, Miliana ve Blida'ya fiilî giriş günleri okunmadı.
 - [ ] B-POSTIT-KASA3-3012-5: çeviri bekleyen: m-944004, m-944005, m-944007, künye mezrui-mombasa.
+- [ ] B-POSTIT-KASA3-3012-6: Arta ve Yanya, 1360'lar-1380'ler: atlas ikisini de 1356'dan sonra `epir-despotlugu` gösteriyor (Arta 1449'a, Yanya 1430'a dek). Denetçi bulgusu: W. Miller, The Latins in the Levant (1908), s. 331: Arta Spata'nın, Yanya Preljubović'in elinde. Sayfa bu oturumda okunmadı; başlangıç ve bitiş günleri aranmadı. Veri değişmedi. İlgili: B-GEZI-1229-3 (Arta, Spata beyleri).
+- [ ] B-POSTIT-KASA3-3012-7: 1458-06-04 (Atina Dukalığı'nın sonu; devletler.js `t` ve m-024615, m-009798, kimlikler.js) günü kaynakta yok: 4 Haziran, alt şehrin 1456'daki alınış günüdür (Miller); Akropolis'in teslimi için gün verilmiyor. Hakem sonucu Ç-K6-T2P-1 (1458-01-01, yıl hassasiyeti) uygulanmadı. Veri değişmedi.
+- [ ] B-POSTIT-KASA3-3012-8: Kalat: 15.08.1947 bağımsızlık ilanı (m-029949), Mekran/Las Bela/Haran'ın katılma günü (1948-03-18, m-029992) ve 27.03.1948 belgesi akademik metinde günüyle bulunamadı; Mart 1948 ayı Cambridge 2017 bölüm özetinde teyitli. Bölümün tam metni okunmadı.
