@@ -99,13 +99,42 @@ window.OLAYLAR_P0049 = [
 //   için 1919-1921 işgal/Ermeni dönemini taşımıyor — madde kaynaklı, eksik
 //   olan yerleşim tarafı (B, YAMA-A3-0913.json).
 
-{ taraflar: ["osmanli"], kimlik:"m-017455","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1919-04-29", k:"kayip", etiket:["isgal","toprak-kayip","konu-askeri"],
-  b:"Antalya'nın İtalyan işgali",
-  gun:"29 Nisan 1919",
-  ic_not_gun:"Gün TDV antalya. Atlas Antalya'yı 1920-04-23'e kadar OSMANLI gösteriyor, İtalyan işgal dönemi yok — yerleşim tarafı B.",
+{ taraflar: ["osmanli"], kimlik:"m-943420","toprak":true,  onem:3, dunya:1, bolge_onem:2, kapsam:"ic", t:"1918-12-21", k:"kayip", etiket:["isgal","toprak-kayip","konu-askeri"],
+  b:"Adana'nın Fransız işgali",
+  gun:"21 Aralık 1918",
+  ic_not_gun:"KASA3-3012: çift teyit (Günay, TÜBA ch09; Bozkurt 2018). T. İdem, Atatürk Araştırma Merkezi Dergisi S. 102 (2020) kendi içinde iki gün verir: girişte 19 Aralık, ileride 21 Aralık.",
+  yer:"Adana", yer_id:"Adana", kisiler:"",
+  d:"Mondros Mütarekesi'nin ardından Fransız komutasındaki birlikler, Ermeni lejyon taburlarıyla birlikte 21 Aralık 1918'de Adana'ya girdi.",
+  kaynak:"N. Günay, «Adana’nın İşgali ve Kurtuluşu», Millî Mücadele’nin Yerel Tarihi (TÜBA), doi 10.53478/TUBA.978-625-8352-66-5.ch09 (OKUNDU) · İ. Bozkurt, «İşgal Yıllarında Mersin (1918-1922)», Atatürk Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 22/1 (2018), s. 407-435 (dergipark article-file/456082, OKUNDU)" },
+
+{ taraflar: ["osmanli"], kimlik:"m-943410","toprak":true,  onem:3, dunya:1, bolge_onem:2, kapsam:"ic", t:"1919-03-24", k:"kayip", etiket:["isgal","konu-askeri"],
+  b:"Urfa'nın İngiliz işgali",
+  gun:"24 Mart 1919",
+  yer:"Urfa", yer_id:"Urfa", kisiler:"",
+  d:"İngiliz kuvvetleri 24 Mart 1919'da Urfa'yı işgal etti.",
+  kaynak:"Mustafa Can, «Urfa’nın İşgali ve Kurtuluşu», Millî Mücadele’nin Yerel Tarihi (TÜBA), c.4 ch03, doi 10.53478/TUBA.978-625-8352-66-5.ch03 (OKUNDU)" },
+
+{ taraflar: ["osmanli"], kimlik:"m-943411","toprak":true,  onem:3, dunya:1, bolge_onem:2, kapsam:"ic", t:"1919-10-30", k:"kayip", etiket:["isgal","konu-askeri"],
+  b:"Urfa'da İngilizlerin yerini Fransız işgali aldı",
+  gun:"30 Ekim 1919",
+  yer:"Urfa", yer_id:"Urfa", kisiler:"",
+  d:"15 Eylül 1919 tarihli Suriye İtilâfnamesi uyarınca İngilizler Urfa'dan çekildi; Fransız birlikleri 30 Ekim 1919'da şehri işgal etti.",
+  kaynak:"Mustafa Can, «Urfa’nın İşgali ve Kurtuluşu», Millî Mücadele’nin Yerel Tarihi (TÜBA), c.4 ch03, doi 10.53478/TUBA.978-625-8352-66-5.ch03 (OKUNDU)" },
+
+{ taraflar: ["osmanli"], kimlik:"m-943412","toprak":true,  onem:3, dunya:1, bolge_onem:2, kapsam:"ic", t:"1921-07-05", k:"siyaset", etiket:["kurtulus","konu-askeri"],
+  b:"İtalyanlar Antalya'yı boşalttı",
+  gun:"5 Temmuz 1921",
   yer:"Antalya", yer_id:"Antalya", kisiler:"",
-  d:"Mondros Mütarekesi'nin ardından İtilaf devletleri Anadolu'da işgal bölgelerine yerleşirken İtalya güneybatı Anadolu'ya yöneldi. TDV'nin Antalya maddesine göre şehir ve çevresi, mütareke hükümlerine dayanılarak 29 Nisan 1919'da İtalyanlar tarafından işgal edildi. İşgal yaklaşık iki yıl sürecekti.",
-  kaynak:"antalya" },
+  d:"İtalyan kuvvetleri 5 Temmuz 1921'de geride küçük bir birlik bırakarak Antalya'dan ayrıldı.",
+  kaynak:"Mevlüt Çelebi, «Millî Mücadele Döneminde Antalya», Millî Mücadele’nin Yerel Tarihi (TÜBA), doi 10.53478/TUBA.978-625-8352-64-1.ch04 (OKUNDU)" },
+
+{ taraflar: ["osmanli"], kimlik:"m-017455","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1919-03-28", k:"kayip", etiket:["isgal","toprak-kayip","konu-askeri"],
+  b:"Antalya'nın İtalyan işgali",
+  gun:"28 Mart 1919",
+  ic_not_gun:"KASA3-3012: 1919-04-29 → 1919-03-28 (hakemli karar: Çelebi, Belleten 62/233 ve TÜBA ch04; TDV antalya 29.04 der). Aynı olayın kronoloji_italya maddesi m-017454 ile mükerrer adayı, silinmedi. Eski not: Gün TDV antalya. Atlas Antalya'yı 1920-04-23'e kadar OSMANLI gösteriyor, İtalyan işgal dönemi yok — yerleşim tarafı B.",
+  yer:"Antalya", yer_id:"Antalya", kisiler:"",
+  d:"Mondros Mütarekesi'nin ardından İtilaf devletleri Anadolu'da işgal bölgelerine yerleşirken İtalya güneybatı Anadolu'ya yöneldi. İtalyanlar 28 Mart 1919'da Antalya'ya asker çıkarıp şehri işgal etti. İşgal yaklaşık iki yıl sürecekti.",
+  kaynak:"antalya · Mevlüt Çelebi, «Millî Mücadele Döneminde Antalya», Millî Mücadele’nin Yerel Tarihi (TÜBA), doi 10.53478/TUBA.978-625-8352-64-1.ch04 (OKUNDU)" },
 
 { taraflar: ["osmanli"], kimlik:"m-017534","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1920-02-11", k:"savas", etiket:["savas","kurtulus","toprak-kazanc","konu-askeri"],
   b:"Maraş'ın kurtuluşu — Fransızlar şehri boşalttı",
@@ -117,7 +146,7 @@ window.OLAYLAR_P0049 = [
 { taraflar: ["osmanli"], kimlik:"m-017542","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1920-04-11", k:"savas", etiket:["savas","kurtulus","toprak-kazanc","konu-askeri"],
   b:"Urfa'nın kurtuluşu — Fransız garnizonu şehri terk etti",
   gun:"11 Nisan 1920 (anlaşma 10 Nisan)",
-  ic_not_gun:"TDV sanliurfa: Fransızlar 10 Nisan 1920'de anlaşmayla boşaltmayı kabul etti, ertesi gün şehri terk etti. Atlasın isg dönemi 1920-04-10'da bitiyor ve kendi notu 'TÜRETİLDİ — doğrulanmadı' diyor; TDV'ye göre çıkış 11 Nisan — yerleşim tarafı B.",
+  ic_not_gun:"TDV sanliurfa: Fransızlar 10 Nisan 1920'de anlaşmayla boşaltmayı kabul etti, ertesi gün şehri terk etti. Atlasın Urfa Fransız isg dönemi 1920-04-11'de biter (KASA3-3012; M. Can, TÜBA ch03).",
   yer:"Urfa", yer_id:"Urfa", kisiler:"",
   d:"Mart 1919'da İngilizlerin, yedi ay kadar sonra da Fransızların işgal ettiği Urfa'da halk 7 Şubat 1920'de işgal kuvvetlerine karşı ayaklandı. TDV'nin Şanlıurfa maddesine göre iki ay süren çarpışmaların ardından Fransızlar 10 Nisan 1920'de anlaşma şartlarıyla Urfa'yı boşaltmayı kabul etti ve ertesi gün şehirden çıktı.",
   kaynak:"sanliurfa" },
@@ -178,10 +207,10 @@ window.OLAYLAR_P0049 = [
 { taraflar: ["osmanli"], kimlik:"m-017642","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1921-06-01", k:"siyaset", etiket:["kurtulus","toprak-kazanc","konu-askeri","konu-siyasi"],
   b:"İtalyanlar Antalya'yı boşaltmaya başladı",
   gun:"1 Haziran 1921",
-  ic_not_gun:"Gün TDV antalya. Yerleşim tarafı yazıldı: yerlesimler.js Antalya isg:italya {1919-04-29→1921-06-01} (TDV antalya, GEMINI-DOGRULA 0919) — harita bu gün kıpırdar; 2t isg havuzu bu maddeyi kapatır (KIRILMASIZ-9, 19 Eyl 2026).",
+  ic_not_gun:"Gün TDV antalya (boşaltmanın başlangıcı). Yerleşim: yerlesimler.js Antalya isg:italya 1919-03-28 → 1921-07-05 (KASA3-3012; Çelebi, TÜBA ch04); harita 1 Haziran'da değil 5 Temmuz 1921'de değişir (m-943412).",
   yer:"Antalya", yer_id:"Antalya", kisiler:"",
-  d:"TDV'nin Antalya maddesine göre 29 Nisan 1919'dan beri süren İtalyan işgali, İtalyanların 1 Haziran 1921'de şehri boşaltmaya başlamasıyla sona erdi. Antalya ve çevresi böylece Millî Mücadele'nin askerî sonucunu beklemeden işgalden kurtuldu.",
-  kaynak:"antalya" },
+  d:"TDV'nin Antalya maddesine göre İtalyanlar 1 Haziran 1921'de şehri boşaltmaya başladı; boşaltma 5 Temmuz 1921'de tamamlandı. Antalya ve çevresi böylece Millî Mücadele'nin askerî sonucunu beklemeden işgalden kurtuldu.",
+  kaynak:"antalya · Mevlüt Çelebi, «Millî Mücadele Döneminde Antalya», Millî Mücadele’nin Yerel Tarihi (TÜBA), doi 10.53478/TUBA.978-625-8352-64-1.ch04 (OKUNDU)" },
 // =====================================================================
 // KUTU-A-1014 — Doğu grubu kutu maddeleri (14 Ekim 2026). Her madde bir
 // yerleşim kırılmasını (d:/v:) kronolojiye bağlar (Değişmez 2) ve kaynağı
