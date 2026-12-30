@@ -2894,4 +2894,10 @@ Pirenne VI: Prusya öncüsü 1 Şubat 1814 · haritada 2 Şubat (bütün Belçik
 Blumenson: öncüler 2 Eylül gecesi, kesin denetim 3 Eylül sabahı · Belçika Savunma Bakanlığı yayını ve CegeSoma: 2 Eylül akşamı. KARAR: 3 Eylül (denetimin kesinleştiği gün; ilk giriş kayıtta yazılı). KAPANDI.
 
 ## Ç-VIKI-3112-6 — Gorizia'nın Avusturya'ya dönüşü (31 Aralık 2026, DUZELT-VIKI-3112)
-«Gorizia nell'Ottocento» (Regione Storia FVG): 1813 · Enciclopedia Italiana «Gorizia»: Fransız dönemi 1809-1814, Avusturya 1815'ten. KARAR: fiilî dönüş 1813 kaldı, gün yer tutucu. KAPANDI.
+Enciclopedia Italiana «Gorizia»: Fransız dönemi 1809-1814, Avusturya 1815'ten · Czoernig 1873, s. 799: Avusturya birlikleri 6 Ekim 1813'te girdi · Cecotti, Qualestoria 2012/1: 1809-1813 · «Gorizia nell'Ottocento» (Regione Storia FVG): 1813. HAKEMLİ KARAR: Görz 6 Ekim 1813 (m-977004; günü yalnız Czoernig verir, komşu Trieste 13 Ekim ile uyumlu). Tarvisio 1813, yalnız yıl ve bölge düzeyi. KAPANDI.
+
+## Ç-VIKI-3112-7 — Gent'in kurtuluşu 1918 (31 Aralık 2026, DUZELT-VIKI-3112)
+Belçika Temsilciler Meclisi Kütüphanesi yayını iki gün taşır: «Op 11 november 1918 hadden de geallieerde legers Gent en Bergen bereikt» · «Gent was op 13 november de eerste stad die na de wapenstilstand, in aanwezigheid van de koning, werd bevrijd». Edmonds 1918 V: Belçika ordusu ateşkeste Gent kanalındaydı (şehre girişi yazmaz). Akademik hakem kaynak bulunamadı. 11 Kasım korundu, gün teyitsiz. AÇIK.
+
+## Ç-VIKI-3112-8 — Kelkit'in Rus işgali 1916 (31 Aralık 2026, DUZELT-VIKI-3112)
+Aşkın 2016, s. 115 (San 1987'den): 9 Temmuz 1916 · Eşki 2021, s. 101 (Belen'den) ve Türkman 2020, s. 150 (Çakmak'tan): 22 Temmuz 1916. 9 Temmuz'un Jülyen olduğuna makalede kanıt yok; aynı makalede Gümüşhane ve Torul 19 Temmuz'dur. HAKEMLİ KARAR: 22 Temmuz. KAPANDI.
