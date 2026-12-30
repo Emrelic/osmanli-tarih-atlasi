@@ -2643,6 +2643,8 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
    ⚠️ VE GÖRSEL OLARAK SINANMADI: bu ortamda tarayıcı paneli gizli,
    MapLibre hiç başlamıyor. Ölçüm Emre'nin ekranında yapılacak. */
 .harita-ucusta .maplibregl-marker { display: none !important; }
+/* HIZ-3012: uzak yıla atlanırken eski çağın adları hemen kalkar, yenileri sınırlarla aynı karede gelir. */
+.atlamada .maplibregl-marker { opacity: 0 !important; transition: none !important; }
 
 .ayar-olcum.olcum-iyi  { color: #1c6b2e; border-color: #9ccfa8; background: #f2fbf4; }
 .ayar-olcum.olcum-kotu { color: #9a2b1e; border-color: #e2a79c; background: #fdf3f1; }

@@ -946,10 +946,11 @@ window.__govdeYenile = function () {
   // eksik halkalar sonradan gelirse `devletGuncelle` "değişmedi" sayıp ÇİZMEZDİ
   // (zaman dilimli parça kipinde her yeni tarihte olur). Sıfırla ⇒ yeniden çiz.
   devletImza = null;
+  _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __govdeYenile: guncelle() attı:", e);
     return false;
-  }
+  } finally { _yalnizGovde = false; }
   _farkKirpYenile();                       // POSTIT-481
   window.__GOVDE_YENILENDI = true;
   return true;
@@ -978,10 +979,11 @@ window.__donemYenile = function () {
     });
   });
   if (typeof aktifDonem !== "undefined" && aktifDonem >= 0) aktifDonem = -1;
+  _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __donemYenile: guncelle() attı:", e);
     return false;
-  }
+  } finally { _yalnizGovde = false; }
   _farkKirpYenile();                       // POSTIT-481
   window.__DONEM_YENILENDI = true;
   return true;
@@ -2079,6 +2081,96 @@ function kenarHesapla() {
     if (ad === "devlet") himayeHatGuncelle(v);
   }
 }
+// ═══════════════════════════════════════════════════════════════════════
+// ATLAMA KAPISI (HIZ-3012) — uzak bir yıla atlanınca bütün sınır katmanları TEK KAREDE değişir
+// ═══════════════════════════════════════════════════════════════════════
+// Her kaynağın karosu işçiden ayrı anda döner: yeni renk eski çağın çizgisi ve deliğiyle 1-3 sn
+// birlikte duruyordu (çizgi, `kenarHesapla` birleşimi bitince en son gelir). Kapı açılana kadar
+// gelen karolar TUTULUR (ekranda eski harita bütün kalır, yalnız adları gizlenir), sonra hepsi
+// birlikte takılır. Küçük adım, oynatma, sürükleme ve göz kırpma kapıdan GEÇMEZ.
+var ATLAMA_YIL = 5;             // bundan kısa adımda kapı yok
+var ATLAMA_KENAR_MS = 600;      // renkler hazırken çizginin birleşimi en çok bu kadar beklenir
+var ATLAMA_PARCA_MS = 2500;     // inmemiş gövde dilimi en çok bu kadar beklenir (sonrası geldikçe çizilir)
+var ATLAMA_TAVAN_MS = 8000;     // ne olursa olsun açılır
+var ATLAMA_KAYNAK = ["devlet", "osmanli", "vassal", "himaye", "imparatorluk", "serbest", "bolge",
+  "dolgu", "himaye-hat", "paylasim-hat", "vassal-ic", "isgal", "isyan", "devir", "d-sinir-hat",
+  "hukuki-sinir-dolgu", "hukuki-sinir-hat", "hukuki-sinir-nokta", "rotus", "rotus-cizim",
+  "seferler", "koridor-yol", "koridor-kenar", "koridor-dugum"];
+var ATLAMA_CIZGI = ["devlet-kenar", "osmanli-kenar", "imparatorluk-kenar"];
+var _atlama = null;             // { bas, yil, karo: Map(karo → tutulan), ucan: { kaynak: sayı }, renkHazir }
+function _atlamaSar(ad) {
+  var k = harita.getSource(ad);
+  if (!k || k._atlamaSarili || !k.loadTile || !k.unloadTile) return;
+  k._atlamaSarili = true;
+  var yukle = k.loadTile, birak = k.unloadTile;
+  k.loadTile = function (karo) {
+    var a = _atlama;
+    if (!a) return yukle.apply(this, arguments);
+    var o = a.karo.get(karo);
+    if (!o) {
+      a.karo.set(karo, o = { bosalt: false, veri: null });
+      karo.unloadVectorData = function () { o.bosalt = true; };
+      karo.loadVectorData = function () { o.veri = arguments; };
+    }
+    a.ucan[ad] = (a.ucan[ad] || 0) + 1;
+    function bitti() { a.ucan[ad]--; }
+    var soz = yukle.apply(this, arguments);
+    Promise.resolve(soz).then(bitti, bitti);
+    return soz;
+  };
+  k.unloadTile = function (karo) {
+    var o = _atlama && _atlama.karo.get(karo);
+    if (o) { _atlama.karo.delete(karo); delete karo.unloadVectorData; delete karo.loadVectorData; }
+    return birak.apply(this, arguments);
+  };
+}
+function atlamaBasla(once, simdi) {
+  if (!haritaHazir || _kirpmaKilitli || _kaySurukleniyor || zamanlayici || document.hidden) return;
+  if (!(Math.abs(simdi - once) >= ATLAMA_YIL * 365)) return;
+  ATLAMA_KAYNAK.concat(ATLAMA_CIZGI).forEach(_atlamaSar);
+  if (!_atlama) {
+    _atlama = { karo: new Map(), ucan: {} };
+    _atlama.saat = setInterval(_atlamaBak, 30);
+    harita.getContainer().classList.add("atlamada");
+  }
+  _atlama.bas = performance.now();
+  _atlama.yil = idxTarih(simdi).y;
+  _atlama.renkHazir = _atlama.parcaHazir = 0;
+  // Çizgi birleşimi gecikirse kapı çizgisiz açılsın, eski çağın çizgisiyle değil.
+  ATLAMA_CIZGI.forEach(function (ad) {
+    var k = harita.getSource(ad);
+    if (k) { k._kenarImza = null; k.setData(bosVeri()); }
+  });
+  kenarIste();
+}
+function _atlamaBak() {
+  var a = _atlama, t = performance.now();
+  function hazir(ad) { var k = harita.getSource(ad); return !k || (!a.ucan[ad] && k.loaded()); }
+  if (t - a.bas < ATLAMA_TAVAN_MS) {
+    // Dilim inince kanca 30 ms sonra yeniden çizer: "indi"den sonra o çizim de beklenir.
+    var indi = typeof window.parcaHazirMi !== "function" || window.parcaHazirMi(a.yil);
+    if (!indi) a.parcaHazir = 0; else if (!a.parcaHazir) a.parcaHazir = t;
+    if (!(a.parcaHazir && t - a.parcaHazir > 60) && t - a.bas < ATLAMA_PARCA_MS) return;
+    if (!ATLAMA_KAYNAK.every(hazir)) { a.renkHazir = 0; return; }
+    if (!a.renkHazir) a.renkHazir = t;
+    if ((kenarZaman !== null || !ATLAMA_CIZGI.every(hazir)) && t - a.renkHazir < ATLAMA_KENAR_MS) return;
+  }
+  _atlamaAc();
+}
+function _atlamaAc() {
+  var a = _atlama;
+  _atlama = null;
+  clearInterval(a.saat);
+  a.karo.forEach(function (o, karo) {
+    delete karo.unloadVectorData; delete karo.loadVectorData;
+    if (o.bosalt) karo.unloadVectorData();
+    if (o.veri) karo.loadVectorData.apply(karo, o.veri);
+  });
+  harita.getContainer().classList.remove("atlamada");
+  harita.fire("data", { dataType: "source" });      // karo listesi yenilensin
+  harita.redraw();                                  // adlarla aynı karede
+}
+
 // Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
 function kenarGorunurlukIzle() {
   if (!harita.getLayer("dolgu-b-alan")) return;
@@ -3047,6 +3139,11 @@ var ISARETCI_KUTUK = [];
     return _remove.call(this);
   };
 })();
+
+// HIZ-3012: MapLibre 5 Safari dışında TEK işçi açar (ölçüldü: 10 çekirdekte 1) ⇒ devlet · dolgu ·
+// kenar · tâbi kaynaklarının karoları tek sırada kesiliyordu. Safari'deki kendi ölçüsü (≤3) uygulanır.
+maplibregl.setWorkerCount(Math.max(maplibregl.getWorkerCount(),
+  Math.min(3, Math.floor((navigator.hardwareConcurrency || 2) / 2))));
 
 var harita = new maplibregl.Map({
   container: "harita",
@@ -12934,6 +13031,7 @@ function kapsamSeridiGuncelle(t) {
   }
 }
 
+var _yalnizGovde = false, _isaretGun = null;
 function guncelle() {
   if (window.halefOdakDenetle) window.halefOdakDenetle(suanki);
   // ZAMAN DİLİMLİ PARÇA (P1 ②) — o yılın gövde parçalarını iste (js/geo_coz.js).
@@ -13109,7 +13207,11 @@ function guncelle() {
     // akmaya devam eder; şehir/savaş/sefer/koridor işaretleri sürükleme DURUNCA
     // (`_kaySurukleBitti`) bir kez çizilir.
     _kayBorcu = true;
+  } else if (!_kirpmaKilitli && _yalnizGovde && _isaretGun === suanki) {
+    // HIZ-3012: inen gövde dilimi yalnız geometriyi değiştirir; bu günün işaretleri zaten çizili
+    // (yılın her dilimi 0,3-1,2 sn'lik işaret kurulumunu yineliyordu).
   } else if (!_kirpmaKilitli) {
+    _isaretGun = suanki;
     agirOlc("sehirGuncelle", function () { sehirGuncelle(suanki); });
     agirOlc("savasGuncelle", function () { savasGuncelle(suanki); });
     agirOlc("seferGuncelle", function () { seferGuncelle(suanki); });
@@ -13257,7 +13359,9 @@ function tarihAyarla(t) {
   // Göz kırpma sürerken BAŞKA bir güne gidiliyorsa kırpma iptal edilir (geri dönmeden):
   // yoksa bekleyen zamanlayıcılar kullanıcıyı eski maddenin gününe döndürürdü.
   if (_kirpmaGun != null && !_kirpmaAdimi && Math.max(BASLANGIC, Math.min(BITIS, t)) !== _kirpmaGun) kirpmayiIptal();
+  var _onceki = suanki;
   suanki = Math.max(BASLANGIC, Math.min(BITIS, t));
+  atlamaBasla(_onceki, suanki);            // HIZ-3012: uzak atlamada katmanlar tek karede değişir
   // 🔴 Kırpma sırasında ZAMAN ÇUBUĞU da oynamaz. Kullanıcı bir gün geri
   // gitmedi — harita geçici olarak önceki hâli gösteriyor. Çubuğun
   // titremesi, olmayan bir zaman yolculuğunu varmış gibi gösterirdi.
