@@ -256,6 +256,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 | No | Tarih | Makine | İş | Bekleyen koşul | Durum |
 |---|---|---|---|---|---|
+| B-HAVVA-1230-665 | 30.12 | HAVVA | **Franş-Konte zinciri yok (#665).** Besançon 1654'e kadar imparatorluk şehri yapılınca, ilk tam koşuda kontluğun tamamı (Vesoul, Pontarlier) o peteğe uyup imparatorluk renginde görünecek; Dole noktası `bit:1281`, dönemsiz. Oysa kontluk 1556'da İspanya koluna geçti, 1678'de Fransa'ya (HLS «Spanien», R. Bolzern; HLS «Freigrafschaft Burgund», A. Radeff; Treccani «Franca Contea»; HLS «Dole», A. Wildermann: 1384, 1493, 1668). Dole (+ gerekirse Vesoul, Pontarlier, Salins) 1281'den zincirlenmeli. | kaynaklı zincir işi (yazma oturumu) | BAŞLAMADI |
+| B-HAVVA-1230-669 | 30.12 | HAVVA | **Sundgau'da İsviçre gövdesinde iğne (#669):** Koşu 1228 ham gövdesinde 7.141,47.537 → 7.194,47.705 (1815-11-20 ölçüldü); motor/geometri. | ilk tam koşudan sonra yeniden bak; sürerse motor tarafı | AÇIK |
 | C4 | 19.11 | KASA | **BAYAT_TAZE_GUN'u 2.0'a GERİ AL** (ayrı commit; iniş `main`e girdikten sonra) | koşu 40 inişi | BORÇ — unutulmasın |
 | C6 | 19.11 | UMIT | 4 yerleşim kırılması commit'siz (İnebahtı 1829-04-30, Missolonghi 1829-05-14, Altınköprü 1918-10-31, Kerkük 1918-10-25) | mesai sonrası tam denetle 0 + commit + uç KASA'ya | MESAİ SONRASI |
 | C7 | 19.11 | LAB | LAB maddeleri: İnebahtı 04-30, Missolonghi 05-14, Altınköprü 10-31, Kerkük 10-25; Zencan 0997-01-14 madde t'si | UMIT ucunu itince | BEKLİYOR |
