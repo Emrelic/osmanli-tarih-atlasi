@@ -1,6 +1,6 @@
 # DENETİM ANAYASASI
 
-> **TASLAK, Emre onayı bekliyor** (30.12.2026). Onaylanana dek hiçbir denetçi oturumu bu belgeyle hüküm yayımlamaz.
+> **Yürürlükte** (Emre onayı, 30.12.2026: eşik, denetçinin nota yazma yolu ve denetçinin sınanması dahil). Değişikliği yalnız Emre onaylar.
 > Üst kural `CLAUDE.md`dir; bu belge onu yinelemez, atıf yapar. İkisi çelişirse `CLAUDE.md` geçerlidir ve çelişki Emre'ye bildirilir.
 
 ## 1 · Amaç ve yetki
@@ -147,7 +147,7 @@ Her kayıtta sor. Vakalar gerçek denetimlerdendir (`denetim/ORNEK-*-3012.md`, n
   Birim = değişen dilim (gün, sahip ya da `kaynak:` değişmiş), yeni/değişen/silinen madde, künye ucu. Üretilmiş dosyalar (`paket_*.js`, çeviriler) evrene girmez. Evren sayısını yaz; yazarın sayısıyla farkı varsa farkı açıkla.
 - **Rastgele + hedefli:** rastgele çekiliş dalın genel hata oranını ölçer; hedefli liste en riskli kayıtları (§3b madde 4) yakalar. İkisi ayrı sayılır; eşik **rastgele** sayımdan okunur, AĞIR ikisinden de.
 - **Tekrarlanabilirlik:** tohum (varsayılan `GGAAYYYY`), üreteç (mulberry32 + Fisher-Yates), evreni kuran komut ve sıralama anahtarı rapora yazılır. Çekiliş kaynak açılmadan **önce** yapılır; yeniden çekildiyse nedeni yazılır. Yer başına en çok 1 birim.
-- **Büyüklük ve eşik** (öneri; gerekçe aşağıda):
+- **Büyüklük ve eşik** (Emre onayı 30.12.2026; gerekçe aşağıda):
 
   | Evren | Rastgele | Eşik (YANLIŞ+BEYANSIZ) |
   |---|---|---|
@@ -179,7 +179,7 @@ Her kayıtta sor. Vakalar gerçek denetimlerdendir (`denetim/ORNEK-*-3012.md`, n
 - **Kuyruk:** işi genel koordinatör verir; denetçi kendiliğinden iş seçmez. İş bitince yeni iş ister; verilecek iş yoksa emekli olur.
 - **Aynı işi iki denetçi almaz:** iş alınmadan önce koordinatörün kuyruk dosyasına (`koordinasyon/DENETIM-KUYRUK.md`, koordinatör tutar) denetçi adı yazdırılır. Denetçi GitHub etiketini kendisi değiştirmez. Çapraz denetim (§7) bilerek yapılır ve öyle yazılır.
 - **Not etiketleri** (`arac/not.py`): `not:cozuldu` / `not:dogru-bulundu` = yazan bitirdi, **denetlenmedi** · `mutabik` = eski denetçi kabul etti (kanıt değil, yeniden açılabilir) · `kosu-bekliyor` · `karar:emre` · `oturum:<id>` sahip · `son:claude|emre` sıra. Denetlenecek evren: `cozuldu` ya da `dogru-bulundu` olup denetçi hükmü taşımayan notlar.
-- **Hükmün yeri:** `denetim/DENETIM-<KONU>-<GGAA>.md`, denetçinin kendi dalında (`denetim-<ad>-<GGAA>`), dosya adıyla commit. Koordinatöre tek mesaj. Nota yazma yolu Emre kararını bekliyor (rapora bakınız); karar çıkana dek nota **yazılmaz**.
+- **Hükmün yeri:** `denetim/DENETIM-<KONU>-<GGAA>.md`, denetçinin kendi dalında (`denetim-<ad>-<GGAA>`), dosya adıyla commit. Koordinatöre tek mesaj. Nota yazma (Emre kararı 30.12.2026): `arac/not.py`ye ayrı bir denetçi komutu eklenecek; o komut gelene dek hüküm yalnız dosyaya yazılır, nota **yazılmaz**, Antigravity'nin komutları (`agy-*`) kullanılmaz.
 - **Rapor ≤ 6 satır:** ① iş ve commit ② evren, örneklem, tohum ③ sayım (VAR/BEYANLI/BEYANSIZ/YANLIŞ/AÇILAMADI, AĞIR) ④ hüküm ⑤ girmesi için / yazana dönen ⑥ açılamayan kaynak ve borç. Ayrıntı dosyadadır.
 - **Token:** alt ajan yok (gerekirse en çok 1, başka model olmaz ise yazarla aynı model olamaz); dosyanın yalnız ilgili satırını oku; betikle sayılabileni betikle say; aynı kaynağı iki kez indirme (indirilen dosya repo dışında, her biri kendi boş klasöründe; `CLAUDE.md` "PDF/kaynak indirme"); PDF'i metne çevirip yalnız ilgili sayfayı oku; `denetle`, `paketle`, koşu yok. Haftalık tavan ölçülmeden büyük iş başlamaz.
 - **Bağlam %80:** yarım işi bitir ya da yarımı yaz; devir notu (`CLAUDE.md` "Bağlam dolunca hemen devir"); yeni denetçi bu belgeyi baştan okur. Açılış tarihi başlığa yazılır; iş bitince oturum arşivlenir.
