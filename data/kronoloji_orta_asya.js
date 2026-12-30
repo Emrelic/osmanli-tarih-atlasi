@@ -268,7 +268,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { taraflar: ["rusya"], kimlik:"m-011234", t:"1552-10-16", b:"Kazan direnişi şehrin düşüşünden sonra da sürdü", tur:"isyan", onem:3, dunya:2, kapsam:"ic",
   etiket:["askeri","isyan","sosyal","konu-askeri","konu-isyan","konu-sosyal"],
   yer_id:"Kazan",
-  d:"Kaynak açıkça kaydeder: Kazan 1552'de işgal edildiği hâlde ülkenin fiiliyatta ele geçirilmesi ve kitle hâlindeki millî hareketin bastırılması XVI. yüzyılın sonuna kadar sürmüştür. Yani bir başşehrin düşüşü ile bir ülkenin fethi arasında kırk yılı aşan bir fark vardır.",
+  d:"Kazan 1552'de işgal edildiği hâlde ülkenin fiiliyatta ele geçirilmesi ve kitle hâlindeki millî hareketin bastırılması XVI. yüzyılın sonuna kadar sürmüştür. Yani bir başşehrin düşüşü ile bir ülkenin fethi arasında kırk yılı aşan bir fark vardır.",
   kaynak:"kazan-hanligi (TDV)" },
 
 // === B) ASTARHAN (EJDERHAN) HANLIĞI (1466-1556) ============================
@@ -378,7 +378,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { taraflar: ["rusya", "nogay"], kimlik:"m-011758","toprak":true,  t:"1586-01-01", b:"Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu", tur:"idari", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","idari","toprak-kayip","konu-askeri","konu-idari"],
   yer_id:"Samara",
-  d:"İdil dolaylarında güvenliği sağlamak ve Büyük Nogayları etkisiz hâle getirmek için Moskova Çarlığı 1586'da Sâmerrâ (Samara) ve Ufa şehirlerini kurdu. Şehir kurmak, bozkır konfederasyonlarına karşı Rusya'nın bulduğu asıl silâhtı: her yeni kale bir otlak yolunu kesiyordu.",
+  d:"İdil dolaylarında güvenliği sağlamak ve Büyük Nogayları etkisiz hâle getirmek için Moskova Çarlığı 1586'da Samara ve Ufa şehirlerini kurdu. Şehir kurmak, bozkır konfederasyonlarına karşı Rusya'nın bulduğu asıl silâhtı: her yeni kale bir otlak yolunu kesiyordu.",
   kaynak:"nogaylar (TDV)" },
 
 { kimlik:"m-011786","toprak":true,  taraflar:["nogay"], t:"1589-01-01", b:"Tsaritsyn kalesi kuruldu", tur:"idari", onem:3, dunya:1, kapsam:"dis",
@@ -558,7 +558,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"İrtiş'in yukarısında, Küçüm'e daha yakın bir noktada Tara şehrini kuran Ruslar, 17 Mart 1595'te Baraba çölüne asker göndererek hana tâbi o bölgedeki toprakları da işgal ettiler. Hanlığın hareket sahası artık İrtiş'in yukarı kollarıyla sınırlıydı.",
   kaynak:"kucum-han (TDV)" },
 
-{ taraflar: ["sibir-hanligi", "rusya"], kimlik:"m-011924","toprak":true,  t:"1598-08-20", b:"Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["sibir-hanligi", "rusya"], kimlik:"m-011924","toprak":true,  t:"1598-08-20", b:"Küçüm Han'ın son savaşı — Sibir Hanlığı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","son","konu-askeri","konu-siyasi"],
   yer_id:"Baraba bozkırı",
   d:"4 Ağustos 1598'de Tara'dan başlayan harekâtla Küçüm, bugünkü Novosibirsk yakınlarında kuşatıldı; 20 Ağustos'taki son savaşta yenildi ve oğlu Gali ile birkaç taraftarı yanında kaçmayı başardı. Ölenler arasında oğlu Kanay ile iki torunu vardı, esirlerin bir kısmı kurşuna dizildi, kalanları asıldı. Hanın ailesi Moskova'ya gönderildi ve Sibir Hanlığı siyasî bir varlık olarak bitti.",
@@ -866,7 +866,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kenasarı'nın ölümüyle millî mücadele ruhu zayıfladı. Kardeşi Sultan Sâdık, kendisine bağlı 20.000 aile ile Türkistan ve Karatav bölgelerine yerleşip Hokand Hanlığı'nın hâkimiyetine girdi ve Hokand ordusunda pansad unvanıyla hanlığın kuzey sınırını Ruslara karşı savundu. Kazak direnişi böylece başka bir devletin ordusuna taşındı.",
   kaynak:"kazakistan (TDV) — yıl YAKLAŞIK" },
 
-{ taraflar: ["rusya"], kimlik:"m-015571","toprak":true,  t:"1854-06-22", b:"I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-015571", odak_yer:["Akmola (Akmolinsk)","Uralsk (Yayık)","Petropavlovsk (Kızılcar)"],"toprak":true,  t:"1854-06-22", b:"I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["idari","kanun","toprak-kayip","konu-askeri","konu-siyasi","konu-idari","konu-hukuk"],
   yer_id:"Orenburg",
   d:"Rus Çarı I. Nikola, 22 Haziran 1854'te bir ferman çıkararak bütün Kazak topraklarının Rusya hâkimiyeti altına geçtiğini ve Kazakların Rus kanunlarına tâbi olduğunu ilân etti. Buna karşılık bazı boy beyleri Rus hâkimiyetini reddederek mücadeleyi sürdürdü; bozkırın hukukî ilhakı ile fiilî teslimi arasındaki fark yıllarca sürdü.",
@@ -890,7 +890,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"XIX. yüzyılın ikinci yarısından itibaren İslâm, Kazaklar arasında önemli bir sosyal ve moral dinamik hâline geldi; Orenburg gibi merkezlerde dinî okullar açıldı ve dinî eğitim yaygınlaştı. Rusların İslâmiyet'i hâkimiyetlerine engel sayıp karşı koymalarına rağmen pek çok Kazak topluluğu sosyal ve hukukî düzenlemelerini İslâmî esaslara dayandırmaya başladı.",
   kaynak:"kazaklar (TDV) — yıl YAKLAŞIK, kaynak 'XIX. yüzyılın ikinci yarısından itibaren' diyor" },
 
-{ taraflar: ["rusya"], kimlik:"m-016430","toprak":false,  t:"1891-01-01", b:"1891 nizamnamesi — Rus idaresinin son çerçevesi", tur:"reform", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-016430","toprak":false,  t:"1891-01-01", b:"Kazak bozkırında 1891 nizamnamesi — Rus idaresinin son çerçevesi", tur:"reform", onem:3, dunya:1, kapsam:"dis",
   etiket:["reform","kanun","idari","konu-idari","konu-islahat","konu-hukuk"],
   yer_id:"Orenburg",
   d:"1891 düzenlemesi, 1917'ye kadar sürecek Rus yönetiminin son hukukî çerçevesini kurdu. Aynı dönemde geleneksel Kazak aristokrasisinin yerini iki kollu yeni bir aydın grubu aldı: Orenburg, Omsk ve Semipalatinsk'teki devlet okullarından yetişen seküler kadrolar ve Cedîdciliği benimseyen muhafazakârlar. Her ikisinin ortak noktası Rus politikalarına karşı olmaktı.",
@@ -1191,7 +1191,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { taraflar: ["rusya"], kimlik:"m-013882","toprak":false,  t:"1774-01-01", b:"Geride kalan Kalmuklar Pugaçev ayaklanmasına katıldı", tur:"isyan", onem:3, dunya:1, kapsam:"dis",
   etiket:["isyan","askeri","sosyal","konu-askeri","konu-isyan","konu-sosyal"],
   yer_id:"Kalmuk bozkırı",
-  d:"Ubaşi'nin göçünden sonra geride kalan Kalmuklar Pugaçev ayaklanmasına (1773-1774) katıldılar. Ayaklanmanın bastırılmasının ardından sayıları 50.000 civarına düşen Kalmukların yerleşim merkezlerine 10 kilometreden fazla yaklaşmaları yasaklandı.",
+  d:"Ubaşi'nin göçünden sonra geride kalan Kalmuklar Pugaçev ayaklanmasına (1773-1774) katıldılar. Ayaklanmanın bastırılmasının ardından sayıları 50.000 civarına düşen Kalmukların yerleşim merkezlerine 10 kilometreden daha yakına gelmeleri yasaklandı.",
   kaynak:"kalmuklar (TDV)" },
 
 { taraflar: ["rusya"], kimlik:"m-016412","toprak":false,  t:"1890-01-01", b:"Sart Kalmuklar İslâm'a girip Isık Göl civarına yerleşti", tur:"din", onem:2, dunya:1, kapsam:"ic",
