@@ -11,4 +11,5 @@ TDV'ye istek atılmadı. Aşağıdakilerde gün/ay için TDV maddesine bakılmal
 | data/olaylar_ek5.js | m-015122 | Bağdat'ta Kölemen idaresine son verilmesi (14 Eylül 1831) | «Dâvud Paşa, Kölemen» (maddedeki nota göre yalnız ay) |
 | data/olaylar_ek5.js | m-011458 | Nakşa Dukalığı'nın sonu (15 Nisan 1566) | «Nakşa» |
 | data/kronoloji_sinir_lehistan_ukrayna_1028.js | m-010013 | Mankup'un düşüşü (Aralık 1475) | «Mankub», «Gedik Ahmed Paşa» |
+| data/olaylar_ek16.js | m-007961 | Anadolu Selçuklu Devleti'nin sona ermesi (1308) | «Mesud II», «Selçuklular» |
 | data/olaylar_ek16.js | m-016424 | Müleydâ Savaşı | «Reşîdîler», «Suûdîler» (maddedeki nota göre yalnız yıl) |
