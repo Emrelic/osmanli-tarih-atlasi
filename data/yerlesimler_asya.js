@@ -4341,6 +4341,7 @@ window.YERLESIMLER_ASYA = [
 // Kayeli — Buru adasının noktası. Noktasız ada Ambon peteğine emiliyor ve 1576-1605
 // arasında Portekiz boyanıyordu; kaynaklar Buru'yu Ternate'ye bağlar (MAC gezi, 30 Aralık 2026).
 { ad:"Kayeli", tur:"liman", lat:-3.3800, lon:127.1000, g:0, k:4, m:"Ambon", kur:"1575-01-01", d:[],
+  kaynak:"T. Mostert, 'Scramble for the spices', Clulow–Mostert (ed.), The Dutch and English East India Companies (Amsterdam UP, 2018), s.34; Atlas of Mutual Heritage, 'Fort Defensie' (atlasofmutualheritage.nl/page/6896)",
   neden:"kur: kaynaklı ilk tanık alt sınırı (Ternate'nin 1575 sonrası vasalları arasında Buru) — kuruluş değil. Koordinat yaklaşık.",
   s:[{f:"1575-01-01", t:"1656-01-01", d:"ternate-sultanligi", kaynak:"T. Mostert, 'Scramble for the spices', Clulow–Mostert (ed.), The Dutch and English East India Companies (Amsterdam UP, 2018), s.34 (oxis.org/m-z/mostert-2018.pdf): 16. yy sonunda Buru'da Ternate kimelahası"},
      {f:"1656-01-01", t:"1810-02-19", d:"hollanda-dogu-hint", kesinlik:{f:"yil"}, olay_id:"m-990007", kaynak:"Atlas of Mutual Heritage (Nationaal Archief · Rijksdienst voor het Cultureel Erfgoed · Rijksmuseum · KB), 'Fort Defensie' (atlasofmutualheritage.nl/page/6896): 'In 1656 governor Arnold de Vlaming van Outshoorn brought the remote Ambonese island of Buru under control of the VOC'; Ternate sultanı adanın resmî hükümdarıydı"},
