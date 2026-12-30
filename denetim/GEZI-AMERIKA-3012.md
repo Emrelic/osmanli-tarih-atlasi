@@ -49,3 +49,14 @@ Toplam görüntü: 246 (ortak maddeler iki devlette sayılır).
 
 - İşgal lejantında 1788'de "Avusturya-Macaristan" etiketi (anakronik ad).
 - İlk anda çekilen bazı karelerde (ör. 1822-09-07#1 imparatorluk) boya yüklenmeden görüntü alınmış; sonraki kare doğru.
+
+## MOTOR LİSTESİ
+
+- #689 São Paulo batısı / Paraná kuzeyi 1889 deliği: çevresi tek devletle kapalı boşluk boyanmalı (motor).
+- #687 180. meridyen kamera kutusu (js/app.js, motor değil kod): negatif boylama 360 ekleme önerisi.
+
+## Notların durumu (ikinci tur)
+
+- Çözüldü, koşu bekliyor: #684 #686 #688 #690 #691 #692 #693 (commit 80064a36b).
+- Açık: #685 (yalnız Meksiko ve Puebla), #687, #689, #694.
+- Yeni madde kimlikleri: m-942008, m-942009 (çeviri bekler).

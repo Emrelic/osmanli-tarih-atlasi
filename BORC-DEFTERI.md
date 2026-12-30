@@ -3121,3 +3121,5 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] GEZI-AMERIKA-3012-3: koşu/kod isteyen ya da çözülemeyen bulgular post-it #684-#694.
 - [ ] GEZI-AMERIKA-3012-4: Falkland 1982 işgali ve Río Negro 1879 için akademik kaynak okunamadı/okunmadı (nam.ac.uk 404, nationalarchives.gov.uk 403, gov.fk 404; Rock 1987 okunmadı).
 - [ ] GEZI-AMERIKA-3012-5: Haiti işgalinin son günü kaynakta yalnız "1934 Ağustos ortası"; 15'i beyanlı yaklaşıklık.
+- [ ] GEZI-AMERIKA-3012-6: #684 Nashville/Norfolk/Pensacola/Little Rock Birlik işgali günü okunmadı; #685 öteki imparatorluk şehirleri; #694 Acre kuruluş günü kaynağı. parliament.uk (403), loc.gov (403), inafed.gob.mx (DNS) açılamadı.
+- [ ] GEZI-AMERIKA-3012-7: ceviri bekleyen ek kimlikler m-942008, m-942009.
