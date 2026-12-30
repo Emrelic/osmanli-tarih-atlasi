@@ -2132,3 +2132,9 @@ DBI «Villa, Ghiron Francesco»: kuşatma 1648-69. Treccani Dizionario di Storia
 
 ## Ç-VIKI2-3012-7 (30.12.2026) — Lekë Dukagjini'nin 1468 sonrası rolü (m-024679) — AÇIK
 Atlas/Vikipedi: direnişin önderliğini üstlendi. Enciclopedia Italiana «Lek, Ducagin»: İskender Bey'in ölümünden (1467 der) sonra Venedik'e tâbi oldu; önderlikten söz etmez. Metin değiştirilmedi.
+
+## Ç-VIKI2-3012-8 (30.12.2026) — III. Friedrich'in Macar kralı ilanı (m-038626) — AÇIK
+EB1911: 4 Mart 1459 Wiener Neustadt'ta taç giydirildi. NDB «Matthias I. Corvinus»: 17.2.1459'da seçildi (4 Mart'tan söz etmez). Gün değiştirilmedi.
+
+## Ç-VIKI2-3012-9 (30.12.2026) — Carol I'in yemini ve anayasa (m-039074, m-039075) — AÇIK
+EB1911: 22 Mayıs 1866 yemin; anayasa 11 Temmuz'da oybirliğiyle. Enciclopedia Italiana «Carlo I re di Romania»: 22 Mayıs giriş; «12 giugno» anayasayı ilan etti ve ona yemin etti. Gün değiştirilmedi.
