@@ -51,6 +51,8 @@ Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 
 
 Müslüman Menorka emirliği (1287'ye kadar), Lara Albarracín beyliği (1284'e kadar), Tapınak Şövalyeleri Tartus (1289-1291), Pallars Sobirà kontluğu (1281-1488), Habsburg davacısı III. Karl'ın İspanya krallığı (1705-1715; bugün Avusturya rengiyle).
 
+- MOTOR LİSTESİ: Vattâsîler (Fas, 1465 sonrası) için ayrı künye ve renk yok; Merînî künyesiyle gösteriliyor.
+
 ## Çeviri isteyen maddeler
 
 m-952001..m-952092 (m-952027 dahil hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
@@ -86,6 +88,8 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 | m-017879 | m-039241 | 1932-07-05 |
 | m-004818 | m-004816 | 1281 öncesi, aynı olay |
 | m-005496 | m-005499 | 1281 öncesi, aynı olay |
+| m-038629 | m-009964, m-009965 | Arzila 1471-08-24, Tanca 1471-08-28 |
+| m-038636 | m-010020 | Toro 1476-03-01 (silinen günsüzdü: 1476-01-01) |
 
 ## Örneklem sonrası düzeltmeler (d46db51d7'den sonra)
 
@@ -104,6 +108,19 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 - Cezîretülhadrâ'da Kastilya dönemi 26 Mart 1344 - Temmuz 1369 sonu; m-008349 ve m-008653 bu günlere taşındı (harita 1 Ocak 1344'te şehri hâlâ Merînî gösteriyordu).
 - Yeni maddeler m-952093..m-952124. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
 - Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
+## Bulgu kararları (r/BULGU-IBERYA.tsv, Sonnet'in baktığı Portekiz kareleri)
+
+| Grup | Karar | Dayanak ve iş |
+|---|---|---|
+| A Antequera Gırnata renginde (1471, 1479) | ESKİ KOŞU | Dalda 1410-09-24'ten beri Kastilya; madde m-009229 aynı gün. |
+| B Porto Santo boyasız | GERÇEK, düzeltildi | Adanın noktası yoktu. «Porto Santo (Vila Baleira)» eklendi: 1420'ye dek boş, sonra Portekiz (Treccani «Madera», «Portogallo»). m-038576 sınır dosyasına taşındı, metni ve kaynağı yenilendi. |
+| C Tanca 1471-08-24'te Portekiz değil | HATA DEĞİL (harita), madde GERÇEK | Tanca 28 Ağustos'ta geçti (m-009965), Arzila 24 Ağustos'ta (m-009964). İki şehri tek güne yazan m-038629 silindi. |
+| D kamera: Toro, Mossel Bay, Büyük Balık | ESKİ YAYIN | m-010020'nin odağı Zamora; m-010176 ve m-010177'ye konum 3205352a7 ile girmiş. |
+| E Toro iki maddede | GERÇEK, düzeltildi | m-038636 silindi, m-010020 kaldı. |
+| F 1465 sonrası Merînîler adı | ESKİ YAYIN | Künyenin adı dalda «Merînî ve Vattâsî Fas Krallığı». Ayrı Vattâsî künyesi yok (MOTOR LİSTESİ). |
+
+- `arac/gezi_goruntu.mjs`: yayında olmayan madde için artık kare çekilmiyor, listede "MADDE YOK" kalıyor.
 
 ## Kendi örneklemim
 

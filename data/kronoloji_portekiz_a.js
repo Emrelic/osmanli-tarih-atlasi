@@ -59,11 +59,6 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"EB1911 «Henry the Navigator»: «born at Oporto on the 4th of March 1394. He was the third (or, counting children who died in infancy, the fifth) [son]»; «When Ceuta ... was taken in 1415, Prince Henry performed the most distinguished service of any Portuguese leader ... created duke of Viseu».",
   ic_not:"Gün tek kaynakta (EB1911, eski genel ansiklopedi). Atlasta 1419 'Sagres kadrosu' ve 1460 ölüm maddeleri mevcut. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038576","toprak":true,  t:"1420-01-01", b:"Madeira adası keşfedildi — Portekiz iskânı başladı", tur:"kesif", onem:3, dunya:3, kapsam:"dis",
-  etiket:["kesif","atlantik","portekiz"], yer_id:"Funchal (Madeira)",
-  d:"João Gonçalves Zarco Porto Santo'yu 1418'de fırtınayla sürüklenerek, Madeira'yı ise 1420'de buldu; adalar o sırada ıssızdı. Prens Henrique hemen iskâna başladı ve Mesih Tarikatı şövalyeleri ona yardım etti. EB1911'e göre 1424-1425'te Kanarya Adaları'nı satın almaya çalıştı.",
-  kaynak:"EB1911 «Madeira»: «Madeira itself was discovered in 1420 ... When Zarco visited Madeira in 1420 the islands were uninhabited, but Prince Henry the Navigator at once began their colonization»; EB1911 «Henry the Navigator»: «in 1418 Henry's captain, João Gonçalvez Zarco rediscovered Porto Santo, and in 1420 Madeira».",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] İki EB1911 maddesi aynı yıl. Atlas Funchal s:-ünde Portekiz 1419-07-02'de başlıyor (mevcut künyenin gününün kaynağı bu turda okunmadı; EB1911 1420 der). Çelişki: 1419-07-02 ↔ 1420 keşif yılı; ikinci bağımsız akademik kaynak okunmadı; HAKEM BEKLİYOR (CELISKI-DEFTERI). Azorlar: EB1911 «Azores» ilk keşfi 1432 (Gonçalo Velho Cabral), EB1911 «Henry» Diogo de Silves 1427 ve Cabral 1431 der; üç yıl çeliştiğinden Azorlar maddesi YAZILMADI. portekiz_a. · 30.12.2026: Treccani «Portogallo»: Porto Santo ve Madeira 1418-1419'da yeniden bulundu, 1420'de iskân edildi; gün bulunamadı." },
 
 { taraflar: ["portekiz"], kimlik:"m-038589","toprak":false,  t:"1433-08-14", b:"I. João öldü, I. Duarte tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","portekiz"], yer_id:"Lizbon",
@@ -71,17 +66,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   kaynak:"Stephens, Portugal (1908): 'John I., rightly surnamed \"the Great,\" died at his palace at Lisbon on August 14, 1433, having survived his wife Philippa of Lancaster nearly twenty years. ... the reign of King Edward was but short'; hükümdar tablosu (s. xlvii): 1385 João I, 1433 Edward.",
   ic_not:"Gün tek kaynakta (Stephens). Aynı gün 14 Ağustos Aljubarrota yıldönümüdür (1385); tesadüf, kaynakta iki ayrı olay olarak yer alır. portekiz_a." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038629","toprak":true,  t:"1471-08-24", b:"V. Afonso Arzila ve Tanca'yı aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","fas"], yer_id:"Tanca",
-  d:"V. Afonso 1471'deki üçüncü Fas seferinde (öncekiler 1458 ve 1464) Anafe, Tanca ve Arzila'yı aldı. Bu seferler Portekiz'in gücünü tüketti ama kıyı üssü zincirini genişletti.",
-  kaynak:"TDV «Portekiz»: «'Afrikalı' lakaplı V. Alfons zamanında (1438-1481) Tanger (Tanca) zaptedildi (1471)»; EB1911 «Portugal»: «three expeditions (1458, 1461, 1471) were sent to Morocco; in 1471 Arzila (Asila) and Tangier were captured from the Moors»; Stephens, Portugal (1908): 'in the third, in 1471, he took Anafe, Tangier, and Arzila'.",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Üç kaynak yılda birleşir. İkinci sefer yılı çelişir (EB1911 1461, Stephens 1464): maddeye girmedi. Atlas Tanca s:-ü Portekiz 1471'de başlıyor — künye ucuyla uyumlu; gün (Tanca/Arzila farklı günlerde alınmış olabilir) kaynakta yok. portekiz_a. · 30.12.2026: Gün 24 Ağustos 1471 (Arzila): Paulo M. Dias (IEM, NOVA FCSH), «O assalto anfíbio a Arzila (1471)», Estratégica 5 (https://www.journal-estrategica.com/pdf/numero-5/o-assalto-anfibio-a-arzila-1471-teoria-e-pratica.pdf). Tanca birkaç gün sonra boşaltılmış hâlde alındı (Dias: Eylül 1471; CELISKI-DEFTERI.md, atlas Tanca kırılması 28.08)." },
 
-{ taraflar: ["portekiz"], kimlik:"m-038636","toprak":false,  t:"1476-01-01", b:"Toro Savaşı — V. Afonso Katolik Krallara yenildi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","veraset","kastilya"], yer_id:"Lizbon",
-  d:"V. Afonso, yeğeni Juana'yla evlenip Kastilya tahtını onun adına talep etti; 1476'da Toro'da Ferdinand ve Isabella'ya yenildi. Stephens bu yenilgiyi Aljubarrota'nın (1385) tersine bir sonuç olarak anlatır. Afonso Fransa'dan yardım istedi, sonuç alamadı.",
-  kaynak:"EB1911 «Portugal»: «At the battle of Toro, in 1476, he was defeated by Ferdinand and Isabella, and in 1478 he was compelled to sign the treaty of Alcantara»; Stephens, Portugal (1908): 'The Castilians ... as utterly defeated the Portuguese at Toro in 1476 as the Portuguese had defeated them at Aljubarrota in 1385.'",
-  ic_not:"[yalnız yıl teyitli; gün teyitsiz] Çelişki: antlaşma yılı — EB1911 ve Stephens 'Alcântara 1478' der; atlasta Alcáçovas 1479-09-04 (+ onaylar) mevcut ve aynı yıl farklı kaynaklı; iki antlaşma farklı olabilir (Alcántara 1478 Juana'nın manastıra çekilmesi / Alcáçovas 1479) ama hakemli kaynak okunmadı → CELISKI-DEFTERI adayı. portekiz_a. · 30.12.2026: Treccani «Portogallo» (Mart 1476, Toro-Zamora arası) ve En la España Medieval makalesi (ELEM 88023, Mart 1476) ay teyidi; 1 Mart yalnız arama özetinde, metinde okunmadı; gün bulunamadı." },
 
 { taraflar: ["portekiz"], kimlik:"m-038645", t:"1493-05-04", b:"Papa VI. Alexander iki bulla ile Yeni Dünya'daki paylaşımı belirledi", tur:"din", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","kesif","tordesillas"], yer_id:"Lizbon",

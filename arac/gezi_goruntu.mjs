@@ -81,6 +81,8 @@ for (let i = 0; i < L.length; i++) {
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
     document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
     const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`);
+  // Yayında olmayan madde için kare çekilmez; listede "KARE YOK" diye kalır (bakılmadı sayılır, yeni yayından sonra çekilir).
+  if (z === "MADDE YOK") { satir.push(`— | ${m.k} | MADDE YOK (yayında değil, kare çekilmedi) | ${m.b} | `); writeFileSync(join(cikti, "liste.txt"), satir.join("\n") + "\n"); continue; }
   // Madde bulunamazsa ekranda önceki karenin başlığı kalır: resim yanlış maddeye ait sanılmasın.
   if (!/^-?\d/.test(z || "")) await js(`document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + z + " (görüntü bu maddeye ait DEĞİL)")}`);
   const g = await c("Page.captureScreenshot", { format: "jpeg", quality: 70, clip: { x: 0, y: 0, width: 780, height: 760, scale: 0.8 } });
