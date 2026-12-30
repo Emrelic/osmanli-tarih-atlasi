@@ -2017,3 +2017,28 @@ TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanista
 ## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
 
 Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+## Ç-ASTRAHAN-1466 — Astarhan Hanlığı'nın başlangıcı (30 Aralık 2026, gezi-altinorda)
+
+Atlas (TDV): 1466 · İ. V. Zaytsev ve Trepavlov 2016: ayrı bir hanlık ancak Büyük Orda'nın 1502'de dağılmasından sonra. Künye TDV'de kaldı; hanlığın kuzeye uzantısı 1502'ye dek Altın Orda yazıldı. AÇIK.
+
+## Ç-TUMEN-1586 — Tümen kalesinin kuruluş günü (30 Aralık 2026, gezi-altinorda)
+
+TDV (atlastaki m-011761): 29 Temmuz 1586 · G. F. Miller, İstoriya Sibiri I, bölüm 3, §3: voyvodalar 29 Haziran 7094’te (1586) geldi. TDV günü kaldı. AÇIK.
+
+## Ç-YAYIK-HAKNAZAR — Yayık'ın sol yakası, 1550-1580 (30 Aralık 2026, gezi-altinorda)
+
+UNESCO HCCA V: Haknazar Han Yayık'ın sol yakasına dek uzandı · Trepavlov 2016: aynı yıllarda bozkır Nogay Ordası'nındı. Kaynağı belgeye dayanan Trepavlov izlendi, harita Nogay. AÇIK.
+
+## Ç-BASKURT-1555 — Başkurt ilinin Rusya’ya geçişi (30 Aralık 2026, gezi-altinorda)
+
+Atlasın önceki kaynakları: boylar 1554-1557’de tek tek bağlandı (1557 büyük ölçüde itibarî) · Trepavlov 2016, s.329-330: Nogay çıkışını 1550’lere çekmek doğru değil, Nogaylar ili 1570’lerde bıraktı. Harita fiilî idareyi gösterdiği için 1574 seçildi. Tek kaynak, AÇIK.
+
+## Ç-KALMUK-1771 — Kalmuk göçünün günü (30 Aralık 2026, gezi-altinorda)
+
+5 Ocak 1771 Jülyen = 16 Ocak 1771 Gregoryen. Çelişki takvim farkıdır; atlas günü 1771-01-16. KAPANDI.
+
+## Ç-TEREK-1567 — Terek kalesinin kuruluşu (30 Aralık 2026, gezi-altinorda)
+
+Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıldı, 1578-1580 yeniden, 1589'da kalıcı · Baddeley 1908: 1588 · TDV (atlastaki madde): 1563 ve 1574. İlki seçildi: dört aşamayı ayrı ayrı tarihler, Baddeley yalnız sonuncuyu anlatır. TDV günlü iki madde (cerkez, 1563 ve 1574) yerinde kaldı. AÇIK.

@@ -3462,3 +3462,22 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-ORTAASYA-3012-12: bu dalın dokunmadığı eski kayıtlar: 2.509 "ABİ MERKEZ" dilimi var; 1.136'sında hiçbir bağ kaynağı yazmıyor, 196'sının merkez dönemi `kaynak` alanı boş, 591'inin merkezi de devralma (zincir), 334'ünde merkez adı kayıtla eşleşmiyor (ölçüm 30.12.2026, metin taraması; örtüşen dilimler vardır).
 - [ ] B-GEZI-ORTAASYA-3012-13: Hisar ve Külâb 1514-1920 kesintisiz Buhara görünür; kaynaklar kesintili olduğunu söyler (Hisar 1757'de katıldı, Külâb 1834'te Hokand'da; ikisini emîr 1869-1870'te kesin aldı: Bartol'd 1927, s. 229; UNESCO HCCA V, s. 58, 76, 232). Ara dönemlerin sahibi (yerel beyler) künyesiz; beyan yazıldı, dönem bölünmedi. Bohtar bu zinciri izler.
 - [x] B-GEZI-ORTAASYA-3012-14: KASA düzeltmesi sonrası rastgele örneklem (14 dilim, tohum 301226, kaynağın sayfası açılarak): VAR 4, BEYANLI 10, BEYANSIZ 0. Ayrıca yeni yazılan bütün UNESCO sayfa atıfları sayfa metninde arandı: 12 atıfın sayfa numarası bir-iki sayfa kaymıştı, düzeltildi.
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+## B-GEZI-ALTINORDA-3012 — Altın Orda ve ardılları harita gezisi (dal `gezi-altinorda-3012`, 30.12.2026)
+
+- [ ] B-GEZI-ALTINORDA-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [ ] B-GEZI-ALTINORDA-3012-2: Buzuluk 1736 ve İlek 1737 kırılmalarının maddesi yok: kuruluşlarının akademik kaynağı okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-3: Uralsk'ta Kazak hükûmetinin başladığı gün (1918) okunmadı; 1918-11-18 ile 1919-01-21 arası Kolçak dönemi beyandır.
+- [ ] B-GEZI-ALTINORDA-3012-4: Üstyurt kuzeyi ve Beyneu 1731-1873 `kazak-hanligi`: künye 1847'de bitiyor, 26 yıllık aşım. Uç gezi-orta-asya-3012'nin kararıdır; künye ya da veri kararı bekliyor (MOTOR LİSTESİ: Aday boyu).
+- [ ] B-GEZI-ALTINORDA-3012-5: Saraycık 1640'tan sonrası: kentin terk yılı ve sonraki sahibi için kaynak okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-6: Tambov ve Voronej çevresi 1441'den sonra haritada boş; bozkırın sahibi okunmadı. Zaural Başkurt ilinin Küçüm'e bağlılığı şüpheli (Miller, s.198), beyan yazıldı.
+- [ ] B-GEZI-ALTINORDA-3012-7: Kabartay ile Kuzey Osetya çevresinde boyasız şerit: eski yerleşim noktası yok (Alagir, Buron ve Kazbegi 1918-1921'de başlıyor).
+- [ ] B-GEZI-ALTINORDA-3012-8: Hunzah, Tlyarata ve Gimry'nin 1828/1843'ten önceki dönemi boşluk: Avar hanlığının künyesi yok (MOTOR LİSTESİ).
+- [ ] B-GEZI-ALTINORDA-3012-9: Tarki 1501-1578 hâlâ Safevî: şamhalın 1555 ve 1557'de Moskova'ya kendi elçisini yolladığı okundu (Belokurov, giriş); künye 1578'de başlıyor. 1607'den sonra İran şahına bağlılık derecesi okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-10: Hamzad 1832-1834'te Hunzah dışındaki Avaristan'ı tuttu (Baddeley, s.284-286); günleri okunmadı, harita o yıllarda Rus gösterir.
+- [ ] B-GEZI-ALTINORDA-3012-11: Karaçay 1828-11-03 günü teyit edilmedi. Kâbil'in 1738 günü kaynaksız. Terek kalesinin 1567, 1572 ve 1589 yılları atlasın kendi maddelerinden; kaynakları bu gezide yeniden açılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-12: Kabartay 1774, Maykop 1864, Taganrog 1739 ve Buryat 1631 KASA'nın uyumsuz-3012 dalında; bu gezide dokunulmadı.
+- [ ] B-GEZI-ALTINORDA-3012-13: "MADDE YOK" veren kareler (Gulca 1946-06-27, Kabartay 1557-07-01, Kumuk 1786, Kafkas İmamlığı 1832-10-29 ve 1840-03-08): görüntüsü alınamadı, bakılmış sayılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-14: Sarapul 1596, Birsk 1663 ve Kungur 1648 öncesinde boş: aşağı Belaya ile Kama kıvrımının sahibi okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-15: Kazan künyesinde yakın maddeler var, mükerrerlik kararı verilmedi: 1487-01-01 ile 1487-07-09/10 (vasallık), 1552-01-01 ile 1552-01-15 (Yâdigâr).
