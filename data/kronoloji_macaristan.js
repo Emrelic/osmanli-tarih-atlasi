@@ -414,7 +414,7 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Zápolya'nın ölümünden birkaç gün önce doğan oğlu János Zsigmond, henüz beşikteyken kral ilan edildi; annesi Isabella'nın naipliği ve Osmanlı'nın himayesi, Nagyvárad Antlaşması'nın Ferdinand lehine öngördüğü devri fiilen imkânsız kıldı.",
   kaynak:"akademik: Engel (2001), s. 366", yer_kon:[45.9589,23.5686] },
 
-{ kimlik:"m-011077","toprak":true,  t:"1541-08-29", devlet:"macaristan-habsburg", b:"Budin'in Osmanlı tarafından fethi — ülkenin üçe bölünmesi", tur:"bolunme", onem:5, dunya:3, kapsam:"dis",
+{ odak_yer:["Aquincum-Óbuda-Pest"], kimlik:"m-011077","toprak":true,  t:"1541-08-29", devlet:"macaristan-habsburg", b:"Budin'in Osmanlı tarafından fethi — ülkenin üçe bölünmesi", tur:"bolunme", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","toprak-kayip","bolunme","konu-askeri","konu-siyasi"],
   yer_id:"Aquincum-Óbuda-Pest",
   d:"Kanuni Sultan Süleyman, Budin'i kuşatma bahanesiyle ele geçirip doğrudan Osmanlı eyaleti hâline getirdi; ülke bundan böyle üç ayrı siyasî varlığa bölündü — merkezde Osmanlı Budin Eyaleti, batı ve kuzeyde Habsburg'a bağlı Kraliyet Macaristanı, doğuda Osmanlı vasalı Erdel Prensliği. Bu bölünme 1699'a kadar 158 yıl sürecekti ve Macar tarihinde en derin travmalardan biri sayılır.",
@@ -429,7 +429,7 @@ window.KRONOLOJI_MACARISTAN = [
 { kimlik:"m-011464","toprak":false,  t:"1566-09-07", devlet:"macaristan-habsburg", gun:"Kanunî 6-7 Eylül 1566 gecesi öldü (TDV); kalenin düşüşünün günü TDV'de yok", b:"Sigetvár Kuşatması ve Kanuni'nin ölümü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kusatma","olum","konu-askeri","konu-kisiler","konu-hukuk"],
   yer_id:"",
-  d:"Zrínyi Miklós komutasındaki küçük garnizon, aylar süren kuşatmaya direndikten sonra son bir çıkışla neredeyse tamamen yok oldu; kale düşmeden hemen önce Kanuni Sultan Süleyman ordugâhında yaşlılıktan öldü, ölümü savaş bitene dek gizli tutuldu. Zrínyi'nin direnişi Macar-Hırvat millî hafızasında Eğri'ninkine benzer bir kahramanlık efsanesine dönüştü.",
+  d:"Zrínyi Miklós komutasındaki küçük garnizon, bir ayı aşan kuşatmaya direndikten sonra son bir çıkışla neredeyse tamamen yok oldu; kale düşmeden hemen önce Kanuni Sultan Süleyman ordugâhında yaşlılıktan öldü, ölümü savaş bitene dek gizli tutuldu. Zrínyi'nin direnişi Macar-Hırvat millî hafızasında Eğri'ninkine benzer bir kahramanlık efsanesine dönüştü.",
   kaynak:"TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK", ic_not_kaynak:"çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
 
 { kimlik:"m-011539","toprak":false,  t:"1571-08-16", devlet:"erdel", b:"Torda Edikti — Erdel'de din özgürlüğünün yasalaşması", tur:"kanun", onem:4, dunya:1, kapsam:"ic",

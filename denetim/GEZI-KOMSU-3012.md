@@ -35,3 +35,7 @@ Düzeltildi: 049, 056 okura görünen kaynak notu · 038, 059 kamera Brüksel.
 Gerçek çıkmadı: 047-049 Rumburk/Hrádek verisi Avusturya (boya eski koşudan; koşuda bakılacak).
 Açık: 054/055 Galiçya'da Tarnów, Rzeszów için yerleşim noktası yok (veri işi), Zamość dilimi 1795'te başlıyor (aşağıda) · mükerrer: 034/035, 040/041, 044-046, 057/058 (birleştirme kararı) · 052 Aachen yer tutucu gün · 036, 039, 047 şüpheli.
 
+## Macaristan-Habsburg 001-012
+Düzeltildi: 008 kuşatma süresi · 011 okura görünen iç cümle · 005/006/009 kamera.
+Açık: 002/003 ve 005/006 mükerrer · 002 Aralık 1526 boyası, 004 Zápolya iki renk, 007 Eğri günü (şüpheli).
+
