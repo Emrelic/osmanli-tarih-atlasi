@@ -418,7 +418,7 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 
 ## rusya (30.12, ikinci tur; canli site, kosu 1228)
 
-Acilan: 132 / kalan 190. Kalan 58 madde (toprak disi, dusuk onem) BAKILMADI. `bakti` yazilmadi.
+Acilan: 190 / 190 (132 ilk parti + 58 ikinci parti, asagida). `bakti` yazilmadi (Emre karari).
 
 - 001 1547-01-16#2 IV. İvan çar olarak taç giyer: Moskova Büyük Knezliği Rusya Çarlığı olur — tam boy
 - 002 1552-08-23#1 IV. İvan'ın ordusu Kazan'ı kuşattı — tam boy
@@ -546,9 +546,72 @@ Acilan: 132 / kalan 190. Kalan 58 madde (toprak disi, dusuk onem) BAKILMADI. `ba
 - 182 1915-08-01#1 Lublin Avusturya-Macaristan Askerî Genel Valiliği (MGG Lublin) idaresine geçti — SUPHELI: isgal tarali degil (B-23)
 - 183 1915-08-01#2 Ruslar çekildi, Avusturya birlikleri Chełm'e girdi (Ağustos 1915) — SUPHELI: isgal tarali degil (B-23)
 - 184 1915-08-05#1 Alman ordusu Varşova'ya girdi — tam boy
-- 185 1915-08-26#1 Almanya Białystok, Brest-Litovsk ve Grodno'yu işgal etti — SUPHELI: Bialystok'ta isg yok, madde isgal diyor (B-27)
+- 185 1915-08-26#1 Almanya Białystok, Brest-Litovsk ve Grodno'yu işgal etti — tarali degil; Bialystok'ta isg VAR (ilk okuma yanlisti), sebep B-23
 - 186 1916-06-25#1 II. Nikola'nın fermanı Kırgız ayaklanmasını başlattı — tam boy
 - 187 1916-07-01#1 1916 ayaklanması — seferberlik fermanı bozkırı ateşe verdi — tam boy
 - 188 1916-08-17#1 Romanya ile İtilâf devletleri arasında siyasî ve askerî sözleşme imzalandı — yetersiz: kamera Moskova'da (B-21)
 - 189 1917-03-15#2 II. Nikolay tahttan çekildi, Rusya yönetimi Geçici Hükümet'e geçti (Mitau, Goldingen, Ani, — 'Uryanhay - Rus himayesi' etiketi Baltik'ta (B-28)
 - 190 1917-03-15#3 Rusya'da Şubat Devrimi: II. Nikolay tahttan çekilir, Rusya Geçici Hükümeti kurulur — 'Uryanhay' etiketi Baltik'ta (B-28)
+
+### Ikinci parti: 58 madde
+
+Lejant kusuru, kutu acik olan oteki goruntulerde de var; satirlarda yalniz ilk ornekleri yazildi.
+
+- 006 1557-07-12#1 Aziz Nikola Korfezi – Kholmogory – Ustyug – Vologda – Moskova (Jenkinson, 1557) — tam boy
+- 008 1569-04-01#1 Don-Volga kanalı projesi arazide çöktü — tam boy
+- 009 1578-01-01#1 III. Murad'ın Rus çarı nezdindeki teşebbüsleri sonuç vermedi — tam boy
+- 010 1579-08-30#1 Lehistan-Litvanya Polotsk'u geri aldı — tam boy
+- 011 1580-08-01#1 Turinsk – Tümen – Tobolsk – İsker/Sibir (Yermak seferi, Cochrane özeti) — tam boy; guzergahin ucu (Isker/Tobolsk) kadraj disi
+- 013 1586-01-01#1 Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu — tam boy
+- 014 1598-08-20#1 Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi — tam boy
+- 020 1667-02-09#1 Andrusovo: Sağ Yaka Lehistan'a döndü (Bila Tserkva, Fastov, Kaniv, Çerkasi, Uman, Vinnitsa, Braslav), Kiev Rusya'ya — Sibirya kadrajinda 'Isyan: Eflak, Erdel' kutusu (dalda cozuk)
+- 027 1710-01-01#1 Zungar müfrezesi zaysan Duhar komutasında ilk Bikatun ostrogunu yaktı — tam boy
+- 035 1723-11-18#1 Yekaterinburg demir fabrikası-kalesi kuruldu — Ural'ın maden bölgesinin merkezi — tam boy
+- 037 1732-01-01#1 Reşt Antlaşması: Rusya Hazar kıyısındaki toprakların bir kısmını İran'a iade etti — tam boy
+- 041 1762-07-09#1 II. Katerina darbeyle tahta çıktı — III. Petro devrildi — tam boy
+- 042 1770-01-01#1 Ubaşi göçü — 300.000 Kalmuk yola çıktı, 70.000'i vardı — tam boy
+- 049 1775-06-15#1 Zaporojye Seçi Rus ordusunca dağıtıldı — Zaporojye Kazak ordusunun sonu — lejant gorunmeyen isgali listeliyor (isgal-lejanti-3012 dalinda cozuk)
+- 054 1795-10-24#2 Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, Częstochowa, Varşova, Krakov, Lublin paylaşıldı) — tam boy
+- 059 1804-01-15#1 Gence Hanlığı'nın sonu: Ruslar Gence'yi aldı, Cevad Han şehid düştü — tam boy
+- 060 1804-05-07#1 İmereti Krallığı Rus himayesine girdi — Osmanlı tâbiliği sona erdi — tam boy
+- 062 1809-10-14#1 Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya — guzergah icin butun kure (odak yetersiz)
+- 065 1812-08-21#1 İran ordusu Lenkeran'ı aldı — tam boy
+- 073 1820-10-31#1 Yakutsk – Srednekolimsk – Nijnekolimsk (Cochrane, Kolıma yolu) — tam boy
+- 074 1821-01-01#1 Nijnekolimsk – Srednekolimsk – Ohotsk (Cochrane, Kolıma-Ohotsk kış/bahar yolu) — tam boy
+- 075 1824-01-01#1 Karkaralı ve Kökçetav dış okrugları açıldı — Orta Cüz'de hanlık kalktı — tam boy
+- 076 1825-12-01#1 I. Nikolay imparator oldu — Dekabrist ayaklanmasının arifesi — tam boy
+- 077 1828-02-22#1 Türkmençay Antlaşması: Revan ve Nahçıvan Rusya'ya, Aras sınır oldu — tam boy
+- 078 1829-09-14#2 Edirne Antlaşması: Anapa ve Poti Rusya'ya bırakılır, Çerkez kıyısında Osmanlı hâkimiyeti sona erer — tam boy
+- 080 1846-11-11#1 Avusturya Kraków Serbest Şehri'ni ilhak etti — lejant gorunmeyen isgali listeliyor (isgal-lejanti-3012 dalinda cozuk)
+- 083 1854-06-22#1 I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı — tam boy
+- 089 1864-01-01#4 Kırgızlar Rus hâkimiyetine girdi — tam boy
+- 103 1871-01-01#1 Rusya İli (Kulca) bölgesini işgal etti — tam boy
+- 107 1873-06-04#1 Ruslar Hazarasp'ı savaşsız aldı; Hîve Hanı Seyyid Muhammed Rahim mektup gönderdi — tam boy
+- 108 1873-06-14#1 Hîve Hanı Seyyid Muhammed Rahim Rus karargâhına gelip teslim oldu — tam boy
+- 111 1875-05-07#1 St. Petersburg Antlaşması — Sahalin'in tamamı Rusya'ya, Kuriller Japonya'ya — tam boy
+- 112 1875-08-03#1 Hudayâr Han ordusunun dağılması üzerine Rus elçilerine sığınıp Hokand'dan ayrıldı — tam boy
+- 115 1876-01-20#1 Skobelev'in birlikleri Andican'ı fırtınayla aldı — tam boy
+- 116 1876-02-05#1 Abdurrahman Aftobaçı Skobelev'e kayıtsız şartsız teslim oldu — tam boy
+- 120 1877-04-24#2 93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti — tam boy
+- 122 1877-08-21#1 Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu — odak_yer eklenmeden onceki goruntu (B-21)
+- 133 1884-05-22#1 Novi-Margelan protokolü — Kaşgar kesiminde Rus–Çin sınırı ayrıntılandı — genis (kure) kadraj, Rusya altigen parcali gorundu; yukleme ani olabilir, DOGRULANMADI
+- 134 1885-01-01#1 Radloff Manas derlemelerini Petersburg'da yayımladı — genis (kure) kadraj, Rusya altigen parcali gorundu; yukleme ani olabilir, DOGRULANMADI
+- 136 1885-06-11#1 Perm – Yekaterinburg – Tümen (Kennan, Urallar'dan Sibirya'ya giriş) — genis (kure) kadraj, Rusya altigen parcali gorundu; yukleme ani olabilir, DOGRULANMADI
+- 141 1885-10-24#1 Çita – Nerçinsk – Stretensk (Kennan, Kara hapishanelerine giden Ingoda-Şilka yolu) — tam boy
+- 143 1886-07-14#1 Transhazar demiryolu Merv'e ulaştı — ust uste Romanya etiketleri (B-24)
+- 144 1888-01-26#1 Kham Ab son protokolü — Afgan–Rus sınırının batı kesimi tamamlandı — tam boy
+- 145 1888-05-27#1 Transhazar demiryolunun Semerkant'a ulaşması törenle kutlandı — tam boy
+- 147 1890-01-01#1 Sart Kalmuklar İslâm'a girip Isık Göl civarına yerleşti — tam boy
+- 148 1891-01-01#1 1891 nizamnamesi — Rus idaresinin son çerçevesi — tam boy
+- 149 1893-06-08#1 Tahran Sözleşmesi: Rus-İran sınırı Afgan üçlü noktasına uzatıldı, Abbasabad köprübaşı İran'a döndü — tam boy
+- 150 1893-12-20#1 Barlık protokolü — Tarbagatay kesiminde Rus–Çin sınırı düzeltildi — tam boy
+- 153 1895-03-11#1 Pamir'de Rus–Çin sınırı antlaşmasız kaldı — tam boy
+- 154 1895-03-11#2 İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı — tam boy
+- 155 1898-03-27#1 Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı — Shandong'da Almanya boyasi kiralik bolgeden (Jiaozhou) cok genis (B-31)
+- 156 1900-01-01#2 İran Rusya'dan ilk büyük borcu aldı (1900; ikincisi 1902) — tam boy
+- 159 1905-11-01#1 1905 Rus devrimi Kazak siyasî hayatını açtı — tam boy
+- 160 1911-01-01#1 İlk Kırgızca kitaplar basıldı — tam boy
+- 163 1914-08-01#1 Almanya Rusya'ya savaş ilan etti — tam boy
+- 166 1914-08-19#1 Polonya birlikleri Kielce'ye yeniden girdi — tam boy
+- 167 1914-09-07#1 Birinci Mazurya Gölleri Muharebesi — tam boy
+- 169 1914-12-06#1 Alman ordusu Łódź'u aldı — Lodz tarali degil (B-23)

@@ -3106,7 +3106,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [x] B-GEZI-KUZEY-3012-27 (geri alindi): Bialystok'ta isg VAR (1915-08-01..1919-02-19); onceki olcum kirpik ciktidan yanlis okundu.
 - [ ] B-GEZI-KUZEY-3012-28: 'Uryanhay - Rus himayesi, Rusya Gecici Hukumeti'ne tabi' etiketi 1917-03'te Baltik uzerine ciziliyor (189, 190).
 - [x] B-GEZI-KUZEY-3012-29 (30.12): 'Isyan' lejanti gorunen alan suzgecini aldi (isgal-lejanti-3012 ebad5a574; Sibirya 1604 bos, Erdel 1604 dolu).
-- [ ] B-GEZI-KUZEY-3012-30: rusya turunda bakilmayan madde kaldi (toprak disi, dusuk onem): sayisi denetim/GEZI-KUZEY-TAMBOY-3012.md basinda.
+- [x] B-GEZI-KUZEY-3012-30: rusya turunda 190/190 madde goruntuye bakildi (30.12). Kalan: `bakti` yazimi Emre kararinda (onceki yardimcida izin siniflandiricisi reddetmisti).
+- [ ] B-GEZI-KUZEY-3012-31: 1898-03-27 goruntusunde Shandong'un genis kesimi 'Almanya'; kiralik Jiaozhou bolgesi cok daha kucuk. Olasi petek tasmasi (yakin Cin noktasi yok); OLCULMEDI.
+- [ ] B-GEZI-KUZEY-3012-32: 1885-1891 kure kadrajli uc goruntude Rusya altigen parcali; yukleme ani mi cizim kusuru mu, DOGRULANMADI.
 - [ ] B-MAC-3012-ABD-GOVDE (30.12.2026, motor penceresi): koşu 1226 inişinden (27.12) beri `abd` gövdesi 1999-12-10'da bozuk: aynı devletin poligonları birleştirilmemiş, 200 kenar iki poligonda ortak (inişten önce 0), poligon sayısı 509 → 529. Koşu 1228 verisinde sürüyor (site sayfasında ölçüldü).
   Asan yama: ABD–Meksika sınırında 5 köşeli, alanı ~0 kırıntı, [-115.3357, 32.6666]–[-115.316, 32.668] (Mexicali yöresi); gövdedeki 235. poligonun kenarına kıl payı oturuyor. Tek başına bu yama gövdeden çıkarılırken polygon-clipping 0.15.7 bitmiyor (75 sn'de kesildi). 819 yamanın 661'i 0,1 km²'den küçük (Meksika sınırı 476, Kanada 151, Alaska 34), toplam ~10,5 km².
   Kökten çare (yapılmadı): motorda devlet gövdesi yazılırken aynı kimlikli komşu parçalar birleştirilsin; ortak kenarı kalan öteki gövdeler taranmadı. Sitede js/d_katman.js kırıntıları atarak ve kesimi işçide sınırlayarak dolanıyor (dal donma-3012).
