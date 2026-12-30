@@ -3084,3 +3084,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-IRAN2-3012-4 (ŞÜPHELİ): m-009481 «1431 Hille düştü, Celâyirli sonu»; veride Hille/Vâsıt 1411'den beri `karakoyunlu`, 1431'de değişim yok. TDV sorusu `denetim/TDV-GEREKEN-IRAN-3012.md`.
 - [ ] B-GEZI-IRAN2-3012-5 (ŞÜPHELİ): Diyarbakır 1353'ten `celayirli`, madde «1364 Musul ve Diyarbekir alındı»; madde 1366 «Musul'u geri aldı» haritada değişimsiz. 1307 «Olcaytu Gîlân'ı zaptetti» (Gîlân zaten `ilhanli`), 1521 «Tiflis'i ele geçirdi» (değişim yok). 1353-1381 Tebbes uzak `kert` adacığı (kaynağına bakılmadı).
 - [ ] B-GEZI-IRAN2-3012-6: `gezi-iran2-3012` paketle/damga/denetle/push_kapisi koşturulmadı; m-008492, m-008493 (yeni metin) ve m-007753 (gün) paket yenilemesi ister; iki yeni başlık çeviri bekliyor.
+
+## B-GEZI-KURULUS-3012 — Osmanlı 1281-1774 harita gezisi (dal `gezi-kurulus-3012`, 30.12.2026)
+
+- [ ] B-GEZI-KURULUS-3012-1 (EMİN, veri): 1343-01-01 ve 1344-01-01 maddeleri Berat'ı Sırp gösteriyor, veride 1345'e kadar `bizans`. Hakem araştırması yapılmadı (Ç-KASA-1223-14).
+- [ ] B-GEZI-KURULUS-3012-2 (ŞÜPHELİ): 1345-01-01 Serez maddesi ↔ veri 1345-09-25 (kaynak alanı boş); akademik teyit aranmadı.
+- [ ] B-GEZI-KURULUS-3012-3 (>30 gün): 1412-01-01 Şibenik maddesi ↔ veri 1412-10-30; 1358-02-18 Dubrovnik ↔ veri 1358-05-27; 1369-01-01 Yanbolu ↔ veri 1373 (kayıtta beyanlı); 1475-01-01 Çerkez kıyısı ↔ veri 1475-06-06.
+- [ ] B-GEZI-KURULUS-3012-4 (ŞÜPHELİ, madde/veri): 1355-12-20 «Belgrad Macaristan'a döndü» ama veri 1319-1403 kesintisiz macar · 1375 ↔ 1379 Feldkirch maddeleri çelişiyor · 1456-01-01 Şehirköy «Curac Branković'in ölümü üzerine» (ölümün 1456 sonu olduğu doğrulanmadı) · 1282-04-11 Selçuklu paylaşımı kamerası Azerbaycan'da · 1335-05-01 Ljubljana bir gün kayık.
+- [ ] B-GEZI-KURULUS-3012-5 (EMİN, veri): 1515-01-01 «Agadez Songhay'a bağlandı» (m-010574, tur vassal) — veride Agadez'de `v:` yok, haritada Songhay bağı görünmüyor.
+- [ ] B-GEZI-KURULUS-3012-6 (ŞÜPHELİ): Bolu/Mudurnu çevresi 1402-1461 `candar`, dayanağı yalnız «DEVRALMA» beyanı (`denetim/TDV-GEREKEN-KURULUS-3012.md` §3).
+- [ ] B-GEZI-KURULUS-3012-7 (koşudan sonra yeniden bak): 1516-1553 yayında Kudüs'ün batısında (Han Yunus-Yafa arası) boyasız krem yama, veride hepsi Osmanlı · 1554-09-28 Gujarat iç kesimi geniş «Portekiz Hindistanı» (muhtemelen Diu peteği taşıyor) · 1344 sonrası Aydın çevresi «Rodos Şövalyeleri» boyalı.
+- [ ] B-GEZI-KURULUS-3012-8 (ŞÜPHELİ, kamera): sefer maddelerinde (`sefer_id` var, `odak_yer`/`yer_kon` yok: Kolomb, Gama, Cabral, Pizarro, Legazpi 1498-1564; Dejnev, Tasman, Cook) kamera oynamıyor, harita ilgisiz bölgeyi gösteriyor; `origin/birlesik-3012`de 1498-1564 örnekleri hâlâ odaksız. Plymouth→Montserrat tuzağı orada giderilmiş (91cc1198a).
+- [ ] B-GEZI-KURULUS-3012-9: 1597-01-01 (Lur-i Küçek), 1724-09-20, 1729-12-01 maddeleri yayında yok; haritalarına bakılamadı. 1336-07-01, 1344-03-26, 1402-12-20, 1458-01-01#2, 1458-12-01 görüntüsü yetersiz.
+- [ ] B-GEZI-KURULUS-3012-10: m-008784 yeni başlık ve metin çeviri bekliyor; dalda paketle/damga/denetle/push_kapisi koşturulmadı.
