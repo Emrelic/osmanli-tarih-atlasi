@@ -145,3 +145,13 @@ Toplam görüntü: 276 (ortak maddeler iki devlette sayılır).
 - m-011564 (1573-01-01) ile 1573-08-15 Yoshiaki sürgünü mükerrer adayı.
 - İşgal lejantında o tarihte anlamsız devlet adları görülüyor (ör. Paraguay 1934, Peru 1924; dünya geneli).
 - Yeni açılan tarayıcının ilk karelerinde yarım boyama (ör. Moğolistan 1911/1924 ilk kare): aynı günün sonraki karesi tam; veri hatası sayılmadı.
+
+## Notların çözümü (ikinci tur, dal gezi-dogu-asya2-3012)
+
+- #700: 37 Japon noktasına isg: 1945-09-02..1952-04-28 (abd). Ryukyu ve Ogasawara zaten s: ile 1972 / 1968.
+- #701, #704: kur öncesi zincirler ABİ MERKEZ ile uzatıldı (CHGIS, AKS); Shexian (Huizhou) eklendi. Baishan uzatılmadı (kaynak yok).
+- #702: Yibin, Luzhou, Leshan. #703: Madoi, Maqên 1912 yılına uzatıldı; 1912 öncesi Amdo açık.
+- #705: Hirara, Ishigaki (1500), Naha, Nago zincirleri; Naze (Amami) noktası; m-944101.
+- #706: birlesik-3012 tabanında zaten çözülmüş (kur ve isg yazılı).
+- #707: m-025677 1644-06-19. #708: m-028813 1913 (yalnız yıl).
+- Not altlarına GitHub yorumu yazılmadı.

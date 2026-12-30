@@ -6039,7 +6039,7 @@ window.DEVLETLER = [
     { kimlik:"m-025657", odak_yer:["Lhasa"], t:"1642-01-01", tur:"kurulus", b:"5. Dalai Lama, Güşi Han'ın askerî desteğiyle Tibet'in tek hâkimi oldu" },
     { kimlik:"m-026074", odak_yer:["Lhasa"], t:"1720-09-24", tur:"antlasma", b:"Qing orduları Cungarları kovup Tibet'i himayesine aldı" },
     { kimlik:"m-028687", odak_yer:["Lhasa"], t:"1904-01-01", tur:"isgal", b:"İngiliz Younghusband seferi Lhasa'ya girdi" },
-    { kimlik:"m-028813", odak_yer:["Lhasa"], t:"1912-01-01", tur:"bolunme", b:"Qing'in yıkılışıyla 13. Dalai Lama bağımsızlığını ilan etti" },
+    { kimlik:"m-028813", odak_yer:["Lhasa"], t:"1913-01-01", tur:"bolunme", b:"Qing'in yıkılışıyla 13. Dalai Lama bağımsızlığını ilan etti", kaynak:"Jagou, The Thirteenth Dalai Lama and the Water-Rat Year Chinese War (1912), Revue d'Etudes Tibétaines 78 (2025): Lhasa'ya dönüş Ocak 1913; karşılıklı bağımsızlık tanıma 1913", ic_not:"Yalnız yıl; ilanın günü okunan kaynakta yok." },
     { kimlik:"m-030280", odak_yer:["Lhasa"], t:"1956-01-01", tur:"siyaset", b:"Dalai Lama başkanlığında Tibet Özerk Bölgesi Hazırlık Komitesi kuruldu (yıl; gün bulunamadı).", kaynak:"https://www.marxists.org/reference/archive/strong-anna-louise/1959/tibetan-interviews/ch07.htm" },
     { kimlik:"m-030410", odak_yer:["Lhasa"], t:"1959-03-28", tur:"son", b:"Başbakan Zhou Enlai'nin Devlet Konseyi emriyle eski Tibet yerel hükûmeti (Kashag) feshedildi, yetkiler Hazırlık Komitesi'ne devredildi.", kaynak:"https://www.marxists.org/reference/archive/strong-anna-louise/1959/tibetan-interviews/ch07.htm ; Concerning the question of Tibet, FLP Peking 1959" },
     { kimlik:"m-030412", odak_yer:["Lhasa"], t:"1959-04-18", tur:"siyaset", b:"Hindistan'a ulaşan Dalai Lama On Yedi Madde Anlaşması'nı reddetti.", kaynak:"https://tibet.net/?p=2390" },
@@ -8060,7 +8060,7 @@ window.DEVLETLER = [
   ozet:"Pekin düştükten sonra Ming hânedanının güneyde birbirini izleyen saraylarla sürdürdüğü direniş; Qing ilerledikçe başkent güneybatıya kaydı ve son imparator Birmanya'ya sığındı. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
-    { kimlik:"m-025677", odak_yer:["Nanking","Pekin"], t:"1644-04-25", tur:"kurulus", b:"Pekin düşüp Chongzhen canına kıyınca Nanking'de Hongguang sarayı kuruldu" },
+    { kimlik:"m-025677", odak_yer:["Nanking","Pekin"], t:"1644-06-19", tur:"kurulus", b:"Pekin düşüp Chongzhen canına kıyınca Nanking'de Hongguang sarayı kuruldu", kaynak:"Hummel (ed.), Eminent Chinese of the Ch'ing Period (1943), Chu Yu-sung: 7 Haziran 監國, 19 Haziran 1644 imparator unvanı" },
     { kimlik:"m-025690", odak_yer:["Nanking"], t:"1645-06-08", tur:"toprak-kayip", b:"Qing kuvvetleri Nanking'i aldı, direniş güneye çekildi" },
     { kimlik:"m-025776", odak_yer:["Nanking"], t:"1659-01-07", tur:"toprak-kayip", b:"Yongli imparatoru Yunnan'ı bırakıp Birmanya'ya sığındı" },
     { kimlik:"m-025788", odak_yer:["Nanking"], t:"1662-01-01", tur:"son", b:"Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti" }
@@ -22651,6 +22651,7 @@ window.DEVLETLER = [
     { kimlik:"m-029944", odak_yer:["Osaka"], t:"1947-05-24", tur:"hukumdar", b:"Sosyalist Katayama Tetsu yeni anayasa altındaki ilk sosyalist başbakan olarak göreve başladı.", kaynak:"https://www.britannica.com/biography/Katayama-Tetsu" },
     { kimlik:"m-030120", odak_yer:["Osaka"], t:"1950-08-10", tur:"siyaset", b:"Kore Savaşı'nın ardından ABD talimatıyla yaklaşık 75.000 kişilik hafif silahlı Ulusal Polis Yedeği kuruldu.", kaynak:"https://history.state.gov/milestones/1945-1952/japan-reconstruction" },
     { kimlik:"m-030146", odak_yer:["San Francisco"], t:"1951-09-08", tur:"antlasma", b:"San Francisco Barış Antlaşması imzalandı.", kaynak:"https://www.thecollector.com/treaty-of-san-francisco-restored-japanese-sovereignty-after-wwii/" },
+    { kimlik:"m-944101", odak_yer:["Naze (Amami Ōshima)"], t:"1953-12-25", tur:"antlasma", b:"ABD, Amami Adaları'nın yönetimini Japonya'ya iade etti", kaynak:"FRUS 1952-54 c.XIV/2 belge 721 (yürürlük 25 Aralık) ve 724 (24 Aralık imzası)" },
     { kimlik:"m-030169", odak_yer:["Osaka"], t:"1952-04-28", tur:"antlasma", b:"Antlaşma yürürlüğe girdi, işgal sona erdi, Japonya egemenliğini geri aldı (Ryukyu hariç).", kaynak:"https://www.judiciary.senate.gov/imo/media/doc/Agawa%20Testimony%20062503.pdf" },
     { kimlik:"m-030218", odak_yer:["Osaka"], t:"1954-07-01", tur:"siyaset", b:"Kara, Deniz ve Hava Öz Savunma Kuvvetleri kuruldu.", kaynak:"https://www.britannica.com/place/Japan" },
     { kimlik:"m-030269", odak_yer:["Osaka"], t:"1955-11-15", tur:"birlesme", b:"Liberal ve Demokrat partilerin birleşmesiyle Liberal Demokrat Parti kuruldu; parti sonraki 38 yıl iktidarda kaldı.", kaynak:"https://www.britannica.com/topic/Liberal-Democratic-Party-political-party-Japan" },

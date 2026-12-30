@@ -60,3 +60,9 @@ Hepsi Koşu 1228 çıktısındaki, veride karşılığı olmayan küçük parça
 ## Emre'ye sorulacak tek soru
 
 Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI_SAHIP`, `MOTOR_DOLGU_KBK`, `MOTOR_BIT_DEVIR`, `MOTOR_KIRINTI`, `MOTOR_DOLGU_YAY=8`?
+
+## Doğu Asya gezisi (gezi-dogu-asya2-3012)
+
+| Not | Gereken değişiklik | Etki | Durum |
+|---|---|---|---|
+| #701, #703, #704 | `MOTOR_KUR_DEVIR=1`: kur: öncesi peteği komşuya devreder | Kur öncesi dönemi olmayan öteki noktaların delikleri kapanır; bu notlardaki noktalar veriyle uzatıldı | Ölçülmedi |

@@ -3425,3 +3425,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-DOGU-ASYA-3012-1: daldaki yeni nokta ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. odak_yer ve madde günü değişiklikleri için birleştirmede `paketle.py yenile` + `surum_damgala.py` gerekir (bu dalda koşturulmadı); denetle koşturulmadı.
 - [ ] B-GEZI-DOGU-ASYA-3012-2: `kur:` tarihinden önce dönemi olmayan noktalar haritada delik açıyor (MOTOR_KUR_DEVIR kapalı; notlar #701, #703, #706). Motor kararı ya da zincirlerin geriye uzatılması gerekir.
 - [ ] B-GEZI-DOGU-ASYA-3012-3: kaynak bekleyen notlar #700, #702, #704, #705, #707, #708 (akademik kaynak okunmadı).
+- [ ] B-GEZI-DOGU-ASYA-3012-4: #703 Amdo/Golog 1912 öncesi ve #704 Baishan için okunmuş kaynak yok; #708 ilanın günü okunmadı. denetle koşturulmadı.
