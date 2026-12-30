@@ -2766,3 +2766,4 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 - Konstantin: Taş 2020 s. 253 (Derradj tezinden) 1522; TDV kostantine, E. Mercier’den 1519 ya da 1520, Vayssettes’ten 1517 teşebbüsü. İkinci bağımsız kaynak okunmadı.
 - Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
 - Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.
+- Ç-BIRLESIK10-3112-2, Lofça 1877: TDV 5 Haziran, 15 Haziran, 23 Ağustos (takvim belirtmez) · Greene 1879 ve Maurice 1905: 17 Temmuz giriş, 26 Temmuz geri alış, 3 Eylül kesin alış (Gregoryen). Seçilen: Greene ve Maurice. KAPANDI.

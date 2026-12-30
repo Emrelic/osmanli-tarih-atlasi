@@ -12,7 +12,7 @@ m-011023	gun	1538-09-21	olaylar_ek5.js	Boğdan Seferi ve Bucak (Bender) bölgesi
 m-014258	b+d+gun	1795-04-01	olaylar_ek6.js	Kuveyt’te Sabah ailesinin Osmanlı kaymakamlığı
 m-015965	d+gun	1871-08-14	olaylar_ek5.js	Asîr'in doğrudan idareye alınması
 m-016011	d+gun	1872-04-25	olaylar_ek5.js	San'a'nın alınışı: Yemen'de Osmanlı otoritesinin yeniden kurulması
-m-016132	d	1877-08-23	olaylar_ek10.js	Lofça Rus ordusunca işgal edildi
+m-016132	d+gun	1877-09-03	olaylar_ek10.js	Lofça Rus ordusunca işgal edildi
 m-016141	gun	1878-01-04	olaylar_ek5.js	Sofya'nın Rus kuvvetlerince işgali
 m-016147	yer	1878-03-03	olaylar_ek5.js	Ayastefanos Antlaşması: Büyük Bulgaristan tasarısı
 m-016159	d+yer	1878-07-13	olaylar_ek5.js	Kars, Ardahan ve Batum Rusya'ya bırakıldı — elviye-i selâse
@@ -30,6 +30,7 @@ m-944011	YENI	1359-01-01	kronoloji_sinir_komsu.js	Simeon Uroş Tırhala’da imp
 m-944012	YENI	1373-01-01	kronoloji_sinir_komsu.js	Yuannis Uroş keşiş oldu; Tesalya Aleksios Angelos’a kaldı
 m-944013	YENI	1382-01-01	kronoloji_sinir_komsu.js	Tesalya beyi Bizans’ın üstünlüğünü tanıdı
 m-944014	YENI	1458-06-04	olaylar_ek5.js	Atina’yı bırakan Franco Acciaiuoli’ye İstefe ve Livadya verildi
+m-944015	YENI	1877-07-17	olaylar_ek10.js	Ruslar Lofça’ya ilk kez girdi
 m-949815	d+gun	1770-11-01	kronoloji_sinir_maddesiz3012.js	Ruslar İbrail'i aldı
 m-949830	YENI	1769-11-16	kronoloji_sinir_maddesiz3012.js	Ruslar Bükreş'i bastı
 m-949831	YENI	1770-11-25	kronoloji_sinir_maddesiz3012.js	Ruslar Bükreş'e yeniden girdi
