@@ -406,11 +406,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 
 // ───────────────────────── OLCAYTU (1304-1316)
 
-{ kimlik:"m-007930","toprak":false,  taraflar:["ilhanli"], t:"1304-05-21", b:"Olcaytu tahta çıktı ve Şiîliği kabul etti", tur:"din",
-  onem:4, dunya:1, kapsam:"ic", etiket:["din","hukumdar","konu-hanedan","konu-din"],
-  yer_id:"Tebriz",
-  d:"Gāzân Han'ın ölümüyle yerini kardeşi Olcaytu (Muhammed Hudâbende) aldı. Ağabeyi gibi muktedir bir kişiliğe sahip olmamakla birlikte onun kurduğu sistem ve siyasetleri takip ettiği için ülkedeki huzur ve güvenin sürmesini sağladı. Saltanatı sırasında Şiîliği kabul etti ve bu mezhep devletin âdeta resmî mezhebi hâline geldi — İran'ın Şiîleşme tarihinde Safevîler'den iki yüzyıl önce gelen ilk devlet eliyle deneme budur.",
-  kaynak:"ilhanlilar" },
 
 
 { kimlik:"m-008021","toprak":false,  taraflar:["ilhanli"], t:"1313-01-01", b:"Olcaytu Türbesi (Sultâniye Kümbeti) yapıldı", gun:"1313", ic_not_gun:"1313 — yıl hassasiyeti · TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"mimari",
@@ -492,11 +487,11 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Ebû Said Bahadır Han döneminde Şîraz'ı ve hemen hemen bütün Fars'ı hâkimiyeti altına almış olan İncûlu Şerefeddin Mahmud Şah, yeni ilhan Arpa Han tarafından öldürtüldü (736/1336). Fars'ta dört oğlu arasında başlayan iktidar mücadelesi, İran'ın güneyindeki fetretin başlangıcıdır.",
   kaynak:"inculular" },
 
-{ taraflar: ["ilhanli"], kimlik:"m-008251","toprak":false,  t:"1336-01-01", b:"Aladağ Savaşı — Hasan-ı Büzürg, Uyrat Ali Pâdişah'ı yendi", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-07-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"savas",
+{ taraflar: ["ilhanli"], kimlik:"m-008251","toprak":false,  t:"1336-07-24", b:"Aladağ Savaşı — Hasan-ı Büzürg, Uyrat Ali Pâdişah'ı yendi", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-07-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"savas",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","ic-savas","siyaset","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"Erciş",
   d:"Ebû Said'in ölümü üzerine Moğol kabilelerinden Celâyir, Suldus, Uyrat ve Sutaylar arasında başlayan mücadelede Hasan-ı Büzürg, şehzadelerden Muhammed'i destekleyip ilhan ilân etti ve Şehzade Mûsâ adına saltanat iddiasında bulunan Uyratlar'dan Ali Pâdişah'ın üzerine yürüdü. Van gölünün kuzeyindeki Aladağ yakınlarında meydana gelen savaşta Ali Pâdişah hem savaşı hem hayatını kaybetti (1336).", ic_not_d:"⚠️ YER HAKKINDA: Aladağ veride kayıtlı değildir; madde Van gölünün kuzeyindeki en yakın kayıtlı yerleşim olan Erciş'e bağlandı.",
-  kaynak:"hasan-i-buzurg" },
+  kaynak:"hasan-i-buzurg", ic_not_gun_kaynak:"P. Wing, The Jalayirids (2016), s.83: 14 Zilhicce 736 / 24 Temmuz 1336." },
 
 { taraflar: ["ilhanli"], kimlik:"m-008252","toprak":false,  t:"1336-01-01", b:"Hasan-ı Büzürg Tebriz'i pâyitaht yaptı — beş emîr onu metbû tanıdı", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-09-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"siyaset",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","idari","toprak","konu-askeri","konu-siyasi","konu-idari"],

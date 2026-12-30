@@ -55,3 +55,17 @@ Kamera: 1589 Meşhed, 1603 Tebriz/Revan, 1738 Maskat, 1746 Kerden, 1847 Şattül
 
 ## Ölçülemeyen
 29 "madde yok" karesi (özellikle Kaçar 1916-1921). Tiflis'in Şah İsmail'ce alınış günü bulunamadı (1522'de elde: Khabelova, Minbar 18/2, 2025, s. 266; TDV 1521 okunmadı).
+
+## İkinci adım (koordinatör emri: birleştir, veride sına)
+
+Birleştirilen (silinen → kalan): m-007936→m-038524 · m-008146→m-038535 · m-008551→m-588006 · m-039222→m-017627 · m-011822→m-600014 · m-013552→m-013549 · m-007930→m-038523.
+Silinen kimlikler çeviri/puan temizliği içindir. Yukarıdaki listedeki öteki "çiftler" bir devletin künye maddesi ile genel maddedir ya da iki tarafın gözünden anlatımdır: ölçüte göre çift sayılmadı.
+İstanbul Protokolü'nün üç kartı ayrı sınır kimliklerine bağlı: bırakıldı.
+
+Gün düzeltmeleri (kaynaklar kartta): m-038912 (1758 Mart, ölüm cümlesi çıkarıldı) · m-026564 ve m-026561 (1794-10-24) · m-023610 (1295-10-19) · m-023680 (1304-07-19) · m-008251 (1336-07-24).
+
+Veride sınandı:
+- Eski koşu (veri doğru): Hille 1430 Celâyirli; Ahlat 1489 sonrası boşluk; yukarıdaki boya maddeleri.
+- Gerçek uyuşmazlık, kaynaksız düzeltilmedi: Musul ve Diyarbekir veride 1356'dan beri Celâyirli, m-008610 (1364) ve m-008627 (1366) kartları değişim anlatıyor; Zande 1894/95 bölünmesi (Obo, Zemio 1896'da hâlâ zende).
+- Eksik madde: Timur'un 1401 Bağdat yağması (Wheeler 2008, s.464: Kurban bayramı; 22 Temmuz 1401 çevrimi bizim). Veride o gün kırılma yok.
+

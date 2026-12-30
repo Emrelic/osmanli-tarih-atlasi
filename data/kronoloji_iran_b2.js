@@ -128,7 +128,7 @@ window.KRONOLOJI_IRAN_B2 = [
   ic_not:"yalnız yıl teyitli (697/1298); gün yok → YYYY-01-01. 'Gāzân'ın reformlarının yürütücüsü' ifadesi TDV Gāzân Han maddesindeki reform listesinden (iktâ, vergi, posta) türeyen çerçevedir; Reşîdüddin'in payı Reşîdüddin maddesinde bu oturumda sayfa özetinde yoktu." },
 { taraflar: ["ilhanli"], kimlik:"m-038523","toprak":false,  t:"1304-07-19", b:"Olcaytu İlhanlı tahtına oturdu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"], yer_id:"Tebriz",
-  d:"Gāzân Han'ın 17 Mayıs 1304'teki ölümünün ardından kardeşi Olcaytu Horasan'dan Ûcân'a gelerek İlhanlı tahtına oturdu. Olcaytu Gāzân'ın düzenini sürdürdü, Sultâniye'yi başkent olarak kurdurdu.",
+  d:"Gāzân Han'ın 17 Mayıs 1304'teki ölümünün ardından kardeşi Olcaytu Horasan'dan Ûcân'a gelerek İlhanlı tahtına oturdu. Olcaytu Gāzân'ın düzenini sürdürdü, Sultâniye'yi başkent olarak kurdurdu. Cülûs 19 Temmuz 1304’tedir (15 Zilhicce 703).",
   kaynak:"TDV İslâm Ansiklopedisi, «Olcaytu Han» md., https://islamansiklopedisi.org.tr/olcaytu-han — «Olcaytu Horasan'dan Ûcân'a gelerek İlhanlı tahtına oturdu (15 Zilhicce 703 / 19 Temmuz 1304)»",
   ic_not:"Gün TDV'den: 15 Zilhicce 703 / 19 Temmuz 1304. Atlasta 1304-05-21 'Olcaytu tahta çıktı ve Şiîliği kabul etti' kaydı VAR; o gün TDV ile uyuşmuyor (tahta oturuş 19 Temmuz 1304; Şiî mezhebini benimseyiş TDV'de 709/1309-10). Çelişki denetçiye bildirilir; bu madde TDV gününü yazar. KAMERA ODAĞI (KASA 09.12): atlasta 'Ûcân' noktası yok; odak en yakın kayıtlı yer 'Tebriz'e verildi — BEYANLI YAKLAŞIKLIK." },
 { taraflar: ["ilhanli"], kimlik:"m-038524","toprak":false,  t:"1305-01-01", b:"Sultâniye'nin başkent olarak inşasına başlandı", tur:"idari", onem:3, dunya:1, kapsam:"ic",
