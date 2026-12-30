@@ -211,11 +211,7 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"Belgrad sancağındaki yeniçeri (dahi) zorbalığına ve 'knezlerin katliamı'na (Seča knezova, Ocak 1804) tepki olarak Georgije Petrović (Kara Yorgi/Karadjordje) önderliğinde Orašac meclisinde ayaklanma ilan edildi.", ic_not_d:"Bu tarih devletler.js `sirbistan-prensligi` künyesinin f: tarihidir ve modern Sırp devlet sürekliliğinin başlangıcı sayılır.",
   kaynak:"TDV `sirbistan`: '1804'te Karadjordje (Djordje Petkoviç) liderliğinde Sırp isyanı patlak verdi.' Gün: devletler.js künyesi + akademik (B. Jelavich, History of the Balkans, 1983)." },
 
-{ kimlik:"m-014513","toprak":true,  taraflar:["sirbistan-prensligi"], t:"1806-01-01", b:"Belgrad'ın Sırp isyancılarca ele geçirilmesi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri","konu-isyan"],
-  yer_id:"Belgrad",
-  d:"Kara Yorgi'nin kuvvetleri Belgrad kalesini ele geçirdi; TDV maddesi şehirdeki Müslüman halka yönelik büyük bir katliama girişildiğini belirtiyor. Belgrad'ın alınışı isyanın zirvesini oluşturdu, ama Osmanlı-Rus savaşının (1806-1812) gölgesinde kaldı.", ic_not_d:"Gün kesin doğrulanamadı, YYYY-01-01.",
-  kaynak:"TDV `sirbistan`: 'Belgrad'ı ele geçiren Sırp birlikleri şehirdeki müslümanlara karşı büyük katliama girişti.'" },
+{"kimlik":"m-014513","toprak":true,"taraflar":["sirbistan-prensligi"],"t":"1807-01-01","b":"Belgrad'ın Sırp isyancılarca ele geçirilmesi","tur":"savas","onem":4,"dunya":2,"kapsam":"dis","etiket":["savas","toprak-kazanc","konu-askeri","konu-isyan"],"yer_id":"Belgrad","d":"Kara Yorgi'nin kuvvetleri Belgrad kalesini ele geçirdi; TDV maddesi şehirdeki Müslüman halka yönelik büyük bir katliama girişildiğini belirtiyor. Belgrad'ın alınışı isyanın zirvesini oluşturdu, ama Osmanlı-Rus savaşının (1806-1812) gölgesinde kaldı.","ic_not_d":"Eski 1806-01-01 kaynaksız yıl temsiliydi; Aslantaş «Ocak 1807», Ranke şehir 12 Aralık 1806 (m-948004) · GEZI-OSMANLI3-3012","kaynak":"TDV `sirbistan`: 'Belgrad'ı ele geçiren Sırp birlikleri şehirdeki müslümanlara karşı büyük katliama girişti.'"},
 
 { kimlik:"m-014686","toprak":true,  taraflar:["sirbistan-prensligi"], t:"1813-01-01", b:"Ayaklanmanın bastırılması, Belgrad'ın geri alınışı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri","konu-isyan"],
