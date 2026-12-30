@@ -1,3 +1,12 @@
+## 30.12.2026 09:35 — yayın adayı hazır (genel koordinatör MACAIR 27 ARALIK-B)
+
+- **Yayın adayı:** `birlesik-3012` 19fe6877e. Tam prova (push yok): denetle 0, denetle_yayin 0, 29 dilde çeviri borcu 0. Ayrıntı `denetim/BIRLESIK-3012-TUR4.md`. Kapı Perşembe 00:00 sonrası.
+- **İnişte atlanmayacak adım:** `kodla.py coz-c data data/petek_govde.js govde`, `uret_devirler.py`den ÖNCE (yoksa işgal örtüsü üretilmez, betik yine 0 verir). `paketle.py topla` bu yayında koşulmaz.
+- **Beşinci tura giren dallar:** amdz2-3012 (d390cab15), gezi-orta2-3012 (1b4c406b8 ve sonrası), gezi-dogu-asya2, gezi-arap4 (Fizan düzeltilmeden girmez), gezi-afrika (yeniden örneklem şart), kilic-belleten-3012, viki-bati-3012.
+- **Yalnız Mac'te, itme izni Emre'de:** bit-yasayan2-3012 (c4577c3f6), cizim-3012, motor-pencere-3012.
+- **Vikipedi/Britannica tek dayanaklı 3148 kaynak alanı** (kilic-belleten-3012 denetim/VIKI-TEK-KAYNAK-3012.md): KASA Osmanlı ve komşuları, Mac Batı Avrupa; kalanı borç.
+- **Makineler:** LAB emekli · HAVVA 19:00'a kadar eczanede · KASA kaynak değişimi · EMRELIC #723 · UMIT nöbette, iş yok.
+
 ## 30.12.2026 07:10 — DURUM (MACAIR 27-B)
 (Hemen altındaki "LAB GÖREVİ" notu yanlışlıkla iki kez yazıldı; LAB'ın güncel görevi buradadır.)
 - **birlesik-3012** (origin 109efff15): gecenin 23 dalı + kaynak374 (denetle 0) + 29 dil çevirisi (borç 0) + gezi-lab 44e71687d + gezi-dogu-asya 1ead56ae4. Son üç birleştirmeden sonra denetle KOŞMADI. Kalan: uret_devirler → paketle → surum_damgala → denetle_yayin (akşam), kapı Perşembe 00:00 sonrası.
