@@ -2111,7 +2111,7 @@ m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronolo
 - Fizan'ın Osmanlı'ya geçişi: atlas 1577 (TDV fizan/libya alıntıları) · S. Flynn, Bilkent yüksek lisans tezi (2015) s. 87: '1551 ile 1574 arasında bir zaman' (tahrir/vergi ve sancak beyi 1574'te var); Barkindo, UNESCO GHA V bl. 17: Bornu elçiliği yaklaşık 1574, cevap 5 Mayıs 1577. 1577 büyük olasılıkla geç uçtur; kesin yıl yok, veri değişmedi. AÇIK.
 
 ## Ç-HALEP-1918 (30 Aralık 2026, gezi-arap4)
-- Halep: TDV halep 27 Ekim 1918 · Allenby raporu 31.10.1918 (London Gazette 31087, s. 15190, okundu): Arap müfrezesi 25-26 Ekim gecesi, süvari 26 Ekim sabahı · Demirel s. 73: 23 Ekim. m-029008 23 Ekim → 27 Ekim (TDV; karşı iki bağımsız kaynak aynı günü vermiyor). AÇIK.
+- Halep: TDV halep 27 Ekim 1918 · Allenby raporu 31.10.1918 (London Gazette 31087, s. 15190, okundu): Arap müfrezesi 25-26 Ekim gecesi, süvari 26 Ekim sabahı · Demirel s. 73: 23 Ekim. m-029008 23 Ekim → 27 Ekim (TDV) → 26 Ekim (birleşik tur 6, KASA notu). Gerekçe: TDV'nin iki bölümü birbirini tutmuyor (23 ve 27 Ekim), harekât komutanının raporu birincil belge. Halep, Bâlis, Muhambal ile m-017353, m-017354, m-029008 aynı günde. İkinci bağımsız kaynak okunmadı.
 - Humus ve Hama: atlas 1 Ekim → 15 ve 20 Ekim 1918 (aynı rapor). TDV bu iki şehir için gün vermiyor. KAPALI.
 
 ## Ç-OETA-1918 — işgal topraklarının üç bölgeye ayrıldığı gün (30 Aralık 2026, levant-3012)

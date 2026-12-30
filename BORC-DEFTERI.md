@@ -3579,3 +3579,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-ORTAASYA-3012-12: bu dalın dokunmadığı eski kayıtlar: 2.509 "ABİ MERKEZ" dilimi var; 1.136'sında hiçbir bağ kaynağı yazmıyor, 196'sının merkez dönemi `kaynak` alanı boş, 591'inin merkezi de devralma (zincir), 334'ünde merkez adı kayıtla eşleşmiyor (ölçüm 30.12.2026, metin taraması; örtüşen dilimler vardır).
 - [ ] B-GEZI-ORTAASYA-3012-13: Hisar ve Külâb 1514-1920 kesintisiz Buhara görünür; kaynaklar kesintili olduğunu söyler (Hisar 1757'de katıldı, Külâb 1834'te Hokand'da; ikisini emîr 1869-1870'te kesin aldı: Bartol'd 1927, s. 229; UNESCO HCCA V, s. 58, 76, 232). Ara dönemlerin sahibi (yerel beyler) künyesiz; beyan yazıldı, dönem bölünmedi. Bohtar bu zinciri izler.
 - [x] B-GEZI-ORTAASYA-3012-14: KASA düzeltmesi sonrası rastgele örneklem (14 dilim, tohum 301226, kaynağın sayfası açılarak): VAR 4, BEYANLI 10, BEYANSIZ 0. Ayrıca yeni yazılan bütün UNESCO sayfa atıfları sayfa metninde arandı: 12 atıfın sayfa numarası bir-iki sayfa kaymıştı, düzeltildi.
+
+## B-BIRLESIK-3012-T6 — birleştirme turlarından kalanlar (30.12.2026, dal birlesik6-3012)
+
+- [ ] B-BIRLESIK-3012-T6-1: Mangışlak, Aktau, Janaozen, Şetpe ve batı Üstyurt'un Rusya'ya geçişi 1881'den 1873-08-24'e alındı (UNESCO HCCA VI s. 41 ve 46 okundu). Kaynak 1873'ü alt sınır olarak verir, denetimin 1870'lerin sonu ile 1880'lerin başında tamamlandığını da söyler; yere özgü gün bulunamadı.
+- [ ] B-BIRLESIK-3012-T6-2: Üstyurt kuzeyi ve Beyneu 1847-1873 beyanlı boşluk. Kazak Hanlığı künyesi 1847'de bitiyor; Aday boyunun ayrı künyesi yok.
+- [ ] B-BIRLESIK-3012-T6-3: Louisiana batı yakası: New Orleans, Natchitoches ve Spiro 1762-11-03, Ste. Genevieve 1763-02-10 yazıyor. Hangi günün esas olacağı kararlaştırılmadı.
+- [ ] B-BIRLESIK-3012-T6-4: Yemen'in kaybı maddesi (OLAYLAR_EK6, 1635) Kızıldeniz'in doğu kıyısının 1872'ye kadar imparatorluk dışında kaldığını yazıyor; Tihâme'ye 1849'da dönüldüğü öne sürüldü. Kaynakla sınanmadı, metin değişmedi.
