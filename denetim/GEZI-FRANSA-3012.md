@@ -14,3 +14,8 @@ Bakılan: `fransa` 91 madde tek tek tam boy (koşu 1228 görüntüsü). Veri dü
 - Besançon 1522-1678 haritada «İspanya», veride 1654'e kadar İmparatorluk (almanya); koşu bayatlığı olabilir, ölçülmedi.
 - 1756 Menorka görüntüde İngiliz rengi (veri o gün Fransız): koşudan sonra yeniden bakılmalı.
 - 1532-08-01 Bretanya birleşmesi maddesinde harita henüz değişmemiş (kırılma 08-13; madde ay hassasiyetli).
+
+## Ingiltere gezisi (30.12.2026, ikinci parti; duzeltilmedi)
+
+- Semave: data/yerlesimler.js isg 1914-11-22 ingiltere (Basra ile ayni gun); haritada Kasim 1914te taranmis. Sebep KASA #660 ile ayni (yere ozgu kaynaksiz isgal gunu).
+- m-017038 (Ibn Suud anlasmasi): t 1915-01-01, baslik "Aralik 1915" diyor; gun icin okunmus akademik kaynak yok.
