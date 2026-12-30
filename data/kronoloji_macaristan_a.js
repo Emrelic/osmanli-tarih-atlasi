@@ -126,8 +126,8 @@ window.KRONOLOJI_MACARISTAN_A = [
   etiket:["hukumdar","jagiello"],
   yer_id:"",
   d:"1506'da erken doğan Lajos, daha iki yaşındayken babası II. Ulászló'nun sağlığında Macar kralı olarak taç giydi (Bohemya tacı 11 Mayıs 1509). 1516'da babası ölünce naipler konseyi ülkeyi yönetti ve devlet Mohaç'a doğru çöktü.",
-  kaynak:"EB1911 (en.wikisource), 'Louis II. of Hungary': \"He was crowned king of Hungary on the 4th of June 1508, and king of Bohemia on the 11th of May 1509\"",
-  ic_not:"Tek kaynak; gün açık. Aynı makaleye göre Lajos 1 Temmuz 1506'da doğdu ve 13 Ocak 1522'de Maria ile evlendi (ayrı madde yazılmadı). LoC Lajos'un hüküm yıllarını '1516-26' verir; EB'nin '11 Aralık 1521 reşit ilanı' ayrıntısı atlasta kullanılmadı." },
+  kaynak:"G. Heiß, «Ludwig II.», NDB 15 (1987), s.381-382: «zum ungar. (4.6.1508) und böhm. König (11.3.1509) gekrönt», https://www.deutsche-biographie.de/sfz57504.html (30.12.2026 metni okundu)",
+  ic_not:"Gün kaynakta aynen var. Jülyen." },
 
 { taraflar: ["macaristan"], kimlik:"m-038702","toprak":false,  t:"1526-10-14", b:"Tokaj Diyeti — Szapolyai János kral seçilmeye hazırlandı", tur:"idari", onem:3, dunya:2, kapsam:"ic",
   etiket:["zapolya","diyet","mohac-sonrasi"],
@@ -196,8 +196,8 @@ window.KRONOLOJI_MACARISTAN_A = [
   etiket:["deak","1867","olum"],
   yer_id:"Peşte",
   d:"1867 Uzlaşması'nın baş mimarı Deák Ferenc öldü; son büyük konuşmasını 28 Haziran 1873'te yapmıştı. Ölümüyle Macar siyasetinde Kálmán Tisza'nın Liberal Parti dönemi tam anlamıyla başladı.",
-  kaynak:"EB1911 (en.wikisource), 'Hungary' (History): \"His last great speech was delivered on the 28th of June 1873, and he died on the 29th of January 1876\"",
-  ic_not:"Tek kaynak; gün açık. Atlasta 1867-02-17/05-29/06-08 (Uzlaşma) kayıtları var; Deák'ın ölümü eksikti. Yer ataması Peşte yaklaşıklıktır (EB cümlesinde ölüm yeri yok)." },
+  kaynak:"Österreichisches Biographisches Lexikon 1815-1950, «Deák Franz von»: «† Budapest, 29. 1. 1876», https://www.biographien.ac.at/oebl/oebl_D/Deak_Franz_1803_1876.xml (30.12.2026 metni okundu)",
+  ic_not:"Gün kaynakta aynen var." },
 
 { taraflar: ["macaristan-habsburg"], kimlik:"m-039145","toprak":false,  t:"1894-03-20", b:"Kossuth Lajos Torino'da öldü", tur:"hukumdar", onem:3, dunya:3, kapsam:"dis",
   etiket:["kossuth","surgun","olum"],

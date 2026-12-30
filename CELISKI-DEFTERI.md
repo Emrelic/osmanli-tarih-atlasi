@@ -2030,3 +2030,12 @@ Atlas 1516-12-04 (yalnız Britannica). Treccani, Enciclopedia Italiana «Massimi
 
 ## Ç-VIKI-3012-6 (30.12.2026) — Karl Albrecht'in Prag töreni (m-038900) — AÇIK
 Atlas 1741-12-17 "Bohemya kralı olarak taç giydi" (yalnız Britannica). NDB 11 «Karl VII.»: 19.12.1741 Prag'da Bohemya kralı olarak biat (Huldigung) edildi; taç giymeden söz etmiyor. İkinci kaynak yok; gün ve metin değiştirilmedi.
+
+## Ç-VIKI-3012-7 (30.12.2026) — Andrássy'nin Dışişleri Bakanlığı (m-039091) — AÇIK
+Atlas 1871-11-06 (Beust'un düşüşü ve ardılı tek maddede). ÖBL «Andrassy»: 13.11.1871 (Beust'tan sonra bakan). ÖBL 6 Kasım'ı vermiyor; ikinci kaynak okunmadı. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-8 (30.12.2026) — I. Lajos'un ölümü (m-038555) — AÇIK
+Atlas 1382-09-10. NDB 24 «Sigismund»: 11 Eylül 1382. İkinci kaynak okunmadı; gün değiştirilmedi.
+
+## Ç-VIKI-3012-9 (30.12.2026) — Andrássy'nin istifası (m-039122) — AÇIK
+Atlas 1879-10-08. ÖBL: istifa 22.9.1879, imparatorca 7.10.1879 ittifak imzasından sonra kabul. 8 Ekim kaynakta yok. Gün değiştirilmedi.

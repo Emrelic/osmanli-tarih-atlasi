@@ -179,3 +179,8 @@ Günü teyit edilemeyen 10 (kayıt değişmedi):
 ## İkinci tur, parti 1 (30.12.2026): Habsburg maddeleri
 Doğrulanan 19 (kaynak değişti, gün aynı; ağırlıkla NDB/ADB/ÖBL): m-038517, 038520, 038526, 038561, 038595, 038597, 038598, 038601, 038620, 038624, 038648, 038687, 038693, 038751, 038772, 038782, 038858, 039080, 039168 (son ikisi ikinci kaynakla çelişkili, CELISKI Ç-VIKI-3012-3/4).
 Çelişen, kayıt değişmedi 2: m-038682 (Ç-VIKI-3012-5), m-038900 (Ç-VIKI-3012-6).
+
+## İkinci tur, parti 2 (30.12.2026)
+Doğrulanan 8: m-038667, 038921, 039039, 039109, 024069, 028318, 028679, 027537.
+Çelişen, kayıt değişmedi 3: m-039091, 038555, 039122 (CELISKI Ç-VIKI-3012-7/8/9).
+Bulunamadı (okunan kaynakta gün yok): m-038530, 038604, 039063, 038769, 038773, 038556, 038626, 039074, 023814, 029142, 029079, 029090, 029096.
