@@ -68,3 +68,16 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | #701, #703, #704 | `MOTOR_KUR_DEVIR=1`: kur: öncesi peteği komşuya devreder | Kur öncesi dönemi olmayan öteki noktaların delikleri kapanır; bu notlardaki noktalar veriyle uzatıldı | Ölçülmedi |
 | #714 | Yeni künye ve renk: Bihar Lohânî hükümdarlığı (Bihar, 1526 - 1530'lar; ardından Şîr Han) | Patna, Gayâ ve Râcgîr 1526-1540 beyanlı boşluktan çıkar (Cambridge History of India IV, Şîr Şah bölümü) | Künye yok |
 | #721 | Yeni künye ve renk (isteğe bağlı): Las Bela Câmlığı, 1742-1948 | Bela şimdilik metbûu Kalat Hanlığı rengindedir | Künye yok |
+
+## Güneydoğu Asya gezisi (gezi-dogu-asya2-3012)
+
+| Not / konu | Gereken değişiklik | Etki | Durum |
+|---|---|---|---|
+| Lan Na 1727-1764 | `lan-na` künyesine ikinci dönem ya da ayrı "Chiang Mai Beyliği" künyesi | Chiang Mai yöresi bu yıllarda Toungoo/Konbaung rengindedir | Künye yok |
+| Siyam'ın parçalanması 1767-1770 | Nakhon Si Thammarat (Ligor, 1767-1769) ile Phitsanulok ve Fang (1767-1770) künyeleri | Bu yerler `tonburi` ya da beyanlı boşluk | Künye yok |
+| Surapati soyu | Malang/Pasuruan 1743-1771 | Malang beyanlı boşluk (Carey 2007, s. 161-162) | Künye yok |
+| Pajang | yaklaşık 1568-1586 | Orta Cava 1546-1587 arası `demak` görünür (Hall 1981, s. 303-304) | Künye yok |
+| Surabaya | 1587-1625 kıyı beyliği | Surabaya, Pasuruan, Mojokerto, Madura beyanlı boşluk (Hall 1981, s. 305-308) | Künye yok |
+| `hanthawaddy` sonu | 1539 yerine Martaban'ın düştüğü 1541 (Harvey 1925) | Moulmein ve Thaton 1539-1541 | Künye değişikliği |
+| `banten-sultanligi` sonu | 1813 yerine 1808 (Hall 1981, bl. 28: Daendels ülkeyi kralın mülkü ilan etti) | Harita düzeltildi, künye 1813'te bitiyor | Künye değişikliği |
+| `malaka-sultanligi` sonu | 1511-08-10 yerine 1528, ya da `cohor-sultanligi` başı 1511 (Hall 1981, s. 365: Sultan Mahmud 1511'de Johor'a, 1521'de Bintan'a çekildi, 1526'da Bintan yıkıldı, 1528'de öldü) | Johor, Muar, Bintan, Siak, Jambi ve Indragiri 1511-1528 şimdilik Malay Sultanlıkları rengindedir | Künye değişikliği |

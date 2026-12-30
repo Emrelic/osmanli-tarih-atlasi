@@ -1965,3 +1965,19 @@ HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1
 ## Ç-FRANSKONTE-1556 — Franş-Konte'nin İspanyol koluna geçiş yılı (30 Aralık 2026, HAVVA, #665)
 
 1555/1556/1558 adayları; atlas 1556 (m-980668: Universalis «Franche-Comté», M. Weis). Kaynakların hangisinin hangi yılı verdiği m-980668 kaynağı dışında kayda geçmedi; hakem sonucu yok, AÇIK.
+
+## Ç-LABUAN-1841 — Labuan'ın İngiltere'ye geçişi (30 Aralık 2026, gezi-dogu-asya2, m-027427)
+
+TDV bruney: 1841 · D. G. E. Hall (1981) bl. 31: 1844 önerisi, 1846 antlaşması · IBS No. 45 s. 5: 1847. Hall ve IBS bağımsız; atlas 1847-01-01 seçti (noktanın kırılmasıyla aynı). KAPANDI.
+
+## Ç-AMIENS-1802 — Amiens Antlaşması 25 mi 27 Mart mı (30 Aralık 2026, gezi-dogu-asya2, m-026727)
+
+Okunan kaynaklar iki günü de veriyor (ön imza ve imza ayrımı olabilir); hakem sonucu yok, AÇIK.
+
+## Ç-AYUTTHAYA-1569 — Ayutthaya'nın düştüğü gün (30 Aralık 2026, gezi-dogu-asya2)
+
+W. A. R. Wood (1924): 30 Ağustos Pazar; takvimde 30 Ağustos 1569 Salı. Hall (1981): Ağustos 1569. Atlas ay düzeyinde 1569-08-01; hakem sonucu yok, AÇIK.
+
+## Ç-PESVA-1818 — Peşva II. Baji Rao'nun teslim günü (30 Aralık 2026, gezi-dogu-asya2)
+
+Cambridge History of India V: 18 Haziran 1818 · atlas (maratha künyesinin sonu): 3 Haziran 1818. Hakem sonucu yok, AÇIK.

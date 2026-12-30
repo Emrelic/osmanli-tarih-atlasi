@@ -3434,3 +3434,14 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-GEZI-HINDISTAN-3012-2: #714, #715, #718, #721, #722 dalda çözüldü (30.12.2026). KALAN: Bihar 1526-1540 künyesiz (MOTOR LİSTESİ); Las Bela'nın katılım günü okunmuş akademik metinde yok (Mart 1948, ay); Afganistan adının 1987, 1992 ve 1996 dönümleri okunmadı.
 - [ ] B-GEZI-HINDISTAN-3012-3: Nepal dilimleri beyanlı yaklaşıklık: 1795 en geç yıl; 1816 Sugauli'nin etek arazisine geçici etkisi ve batı Terai'nin 1816 öncesi işlenmedi; Bhairawa hâlâ 1923 öncesi dilimsiz (kaynak okunmadı).
 - [ ] B-GEZI-HINDISTAN-3012-4 (küçük, düzeltilmedi): Bangalore 1686-1687 Bîcâpur (Bîcâpur'un düşüşünden sonra) · Ecmîr 1818-06-25'e dek Maratha (konfederasyon sonu 06-03) · 1947-08-14 «Pakistan ayrıldı» maddesinde harita 08-15'e dek Britanya Hindistanı gösteriyor.
+
+## B-GEZI-GDASYA-3012 — Güneydoğu Asya harita gezisi (dal `gezi-dogu-asya2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-GDASYA-3012-1: daldaki yeni noktalar ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [ ] B-GEZI-GDASYA-3012-2: kaynağı olmadığı BEYAN EDİLEN, ama doğrulanmayan uçlar duruyor (tarama sırasında 273 dilim + sonrakiler, "UÇ BEYANI" ile aranır). Beyan, doğrulama değildir.
+- [ ] B-GEZI-GDASYA-3012-3: okunmuş kaynakta günü bulunamayanlar: 1752-04-23, 1767-12-28, 1770-08-19, 1782-04-06, Malaka 1641-01-14, Banten 1808-11-22, Ambon 1810-02-19 ve 1817-03-25, Insein 1949-05-22, Las Bela 1948 katılımı.
+- [ ] B-GEZI-GDASYA-3012-4: sahibi kaynakla sınanmadı: Nakhon Ratchasima, Loei ve Roi Et (1281-1438, 1767-68) · Angkor 1941 · Yafna 1468 ve 1619 · Makassar'ın 1810'lardaki İngiliz dönemi (Hall yalnız "Cava dışındaki yerler düştü" der) · Perak, Pahang ve Kedah'ın Açe'ye bağlılığı (Hall: 1575, 1618-1620).
+- [ ] B-GEZI-GDASYA-3012-5: Vikipedi ya da popüler kaynağa dayanan modern maddeler sürüyor: Kampuçya 1971-1976 ve 1985-1993 (Chenla II, Lon Nol 1972, Pol Pot 1976, Hun Sen 1985, adın 1989'da değişmesi), Laos 1975-12-08 ve 1998, Filipinler 1899-02-06, 1902, 1916, 1935, 1948; Brunei 1959-1984; Malezya 1963-1981 ve 2018. Okunan LoC kitaplarında karşılığı bulunmadı ya da aranmadı.
+- [ ] B-GEZI-GDASYA-3012-6: EMRELIC'in ipucu (Yushan başlangıcı; Luzhou 1644 Dashun mu Zhang Xianzhong mu) DENENMEDİ.
+- [ ] B-GEZI-GDASYA-3012-7: çeviri bekleyen yeni maddeler m-944101…m-944135 ve metni değişen maddeler (liste: `denetim/GEZI-GD-ASYA-3012.md`).
+- [ ] B-GEZI-GDASYA-3012-8: Kaynak siteleri 403: iranicaonline.org, qdl.qa, countrystudies.us. Bir daha denenmedi; aynı LoC kitapları DTIC/archive.org baskısından okundu.
