@@ -71,3 +71,10 @@ oturumların kayıtlarındaki beyandır. TDV ve iranicaonline'a istek yapılmad�
   https://www.agda.ae/en/catalogue/tna/fo/371/132792 (FO 371/132792 katalog kaydı);
   https://www.qdl.qa/en/archive/81055/vdc_100059912626.0x000084 (File 8/78, Gwadar'ın Kalat'a iadesi dosyası).
 - 1958 ucunda arama özetlerinde iki gün geçiyor: 08.09.1958 (antlaşma kaydı) ve 08.12.1958 (basın, fiilî devralma). Basın ve Vikipedi dayanak sayılmaz.
+
+## HÜKÜM (Opus, 30.12.2026)
+
+- #717 OPUS DÜZELTMESİ: js/app.js `_dolguTabiMi`; Osmanlı dolgusu en yakın Osmanlı noktalarının kademesini alır. 1700-01-01'de bildirilen parça (33,5 K 0,7 D) artık tâbi tonunda; o gün 35 parçanın 9'u tâbi, 26'sı doğrudan.
+- #736 OPUS DÜZELTMESİ: Mombasa 1814-01-01 - 1837-02-01 mezrui-mombasa. m-944005, m-944007; m-015230 günü 1837-02-01 oldu ve kronoloji_sinir_afrika.js'e taşındı.
+- #737 KISMÎ: yukarıdaki "Turbat, Pencgur yok" ölçümü yanlış; Turbat, Tump ve Panjgur 1947-08-15'ten beri görünüyordu (yerlesimler_postit_393.js). Başlangıçları 1778 Kalat'a çekildi (m-944004). Gwadar açık.
+- #741, #742, #743: düzeltmeler gezi-beylik-3012 dalında duruyor; veri değişmedi. #716 (5a6c95ddaf), #658 (987fabef6d), #657 (558725bb48) önceki commit'lerle çözüldü.

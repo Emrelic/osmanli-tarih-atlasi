@@ -3605,3 +3605,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Açık gezi bulguları ve eksik kaynaklar: `denetim/KASA3-3012.md`.
 - Çeviri borcu: m-017283, m-017455, m-017642 metni değişti; m-943410..413 yeni (7 dil, koşturulmadı).
 - [ ] B-KASA3-3012-HAWAII (30.12): Kauai ve Niihau'da yerleşim noktası yok; Waimea + Niihau noktası ve `hawaii-seflikleri` künyesi 1795→1810 gerekir (NPS Greene tam okunmadan yazılmaz). Ayrıntı: denetim/KASA3-3012.md ⑤.
+
+## B-POSTIT-KASA3-3012 (30 Aralık 2026; post-it #716, #717, #736, #737)
+
+- [ ] B-POSTIT-KASA3-3012-1: #737 Gwadar noktası eklenmedi. 1792 başlangıcı okundu (Lorimer I/1 s. 601-603); 1958'de Pakistan'a devrin günü okunamadı: UK Treaties kaydı 6739 (HTTP 500), QDL ve ScienceOpen'daki Azhar Ahmad makalesi (403). Bulunursa Gwadar 1778 Kalat, 1792 Umman, 1958 Pakistan yazılacak; o güne dek liman Kalat renginde görünür.
+- [ ] B-POSTIT-KASA3-3012-2: #736 Mezrûî beyliği svahili-sehirleri boyasını kullanıyor; kendi rengi motor listesi (renkler.py) ister. Pemba'nın 1822'ye dek Mombasa'ya bağlılığı haritada ayrılmadı. 1824-1826 İngiliz himayesi yalnız maddede.
+- [ ] B-POSTIT-KASA3-3012-3: #717 dolgu tonu tarayıcıda gözle sınanmadı; hesap gerçek dolgu verisiyle Node'da sınandı.
+- [ ] B-POSTIT-KASA3-3012-4: #716 Abdülkadir'in Şerşel, Medea, Miliana ve Blida'ya fiilî giriş günleri okunmadı.
+- [ ] B-POSTIT-KASA3-3012-5: çeviri bekleyen: m-944004, m-944005, m-944007, künye mezrui-mombasa.

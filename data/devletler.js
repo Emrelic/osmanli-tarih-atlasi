@@ -6587,6 +6587,13 @@ window.DEVLETLER = [
     { kimlik:"m-025101", odak_yer:["Mombasa"], t:"1530-01-01", tur:"savas", b:"Portekizli Rui Lourenço Ravasco, Zengibar'ı abluka altına alıp bombaladı", kaynak:"TDV: zengibar (okundu, birebir alıntı: '1530 yılında Rui Lourenço Ravasco adayı abluka altına alarak bombalayınca')." }
   ]
 },
+{ id:"mezrui-mombasa", ad:"Mombasa Mezrûî Beyliği", tur:"beylik", bolge:"dogu-afrika", f:"1814-01-01", t:"1837-02-01", baskent:"Mombasa", harita:"svahili-sehirleri",
+  ozet:"Umman'ın Mombasa'ya atadığı Mezrûî valileri 1814'te vergiyi kesip bağımsız davrandı. 1824-1826 arasında İngiliz subayları şehirde onaylanmamış bir himaye kurdu. Saîd b. Sultân 1829 ve 1833 saldırılarında püskürtüldü; Şubat 1837'de şehri anlaşmayla aldı.",
+  kaynak:"S. B. Miles, The Countries and Tribes of the Persian Gulf II (1919), s. 329-340 (archive.org countriestribeso02mileuoft, okundu) · J.-L. Miège, «L'Oman et l'Afrique orientale au XIXe siècle», La péninsule arabique aujourd'hui II (1982) (https://books.openedition.org/iremam/2347, okundu), § 5-6 ve n. 10",
+  ic_not:"#736. Boya: kendi rengi yok, svahili-sehirleri boyasını kullanır (o künye 1698'de biter, çakışma yok). f yıl, t ay hassasiyetinde. Pemba 1822'ye dek Mombasa'ya bağlıydı (Miles s. 330); haritada ayrılmadı.",
+  kronoloji:[
+    { kimlik:"m-944007", odak_yer:["Mombasa"], t:"1824-02-07", tur:"siyaset", b:"Kaptan Owen Mombasa'yı İngiliz himayesine aldı; Londra 1826'da bunu tanımadı", kaynak:"S. B. Miles, The Countries and Tribes of the Persian Gulf II (1919), s. 331 (okundu)" }
+  ] },
 { id:"umman-zengibar", tabi:[{f:"1890-07-01", t:"1963-12-10", ust:"ingiltere", tur:"himaye", yazi:"İngiltere himayesinde", kaynak:"Helgoland-Zanzibar Antlaşması, 1 Temmuz 1890 (Almanya'nın Britanya himayesini tanıması; antlaşma metni) · t: künye kronolojisi, 10 Aralık 1963 bağımsızlık"}], ic_not_tabi:"TEYİT: f = Alman tanıması; fiilî ilan Kasım 1890 (künye kronolojisi 4 Kasım, kaynaksız) — gün teyitsiz, hukukî ilk güne indirildi.", ad:"Umman-Zengibar Sultanlığı", tur:"sultanlik", bolge:"dogu-afrika",
   f:"1698-01-01", t:"1964-01-12", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — sultanlığın sonu 1964 (TDV zengibar — ajan özetinde 12 Ocak 1964, kelimesi kelimesine teyit EDİLEMEDİ)", baskent:"Maskat → Zengibar (Stone Town)",
   ozet:"Umman'ın Doğu Afrika kıyısını Portekiz'den alıp kurduğu deniz-ticaret imparatorluğu; Said bin Sultan'ın ölümüyle Umman ve Zengibar iki ayrı sultanlığa bölündü, Zengibar İngiliz himayesine girdi. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
