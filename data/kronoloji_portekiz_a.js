@@ -87,7 +87,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
   ic_not:"Gün tek kaynakta (TDV). Atlasın 1538-08-04 Osmanlı Diu kuşatması maddesi bu olayın sonrasıdır. portekiz_a." },
 
 { taraflar: ["portekiz"], kimlik:"m-038717","toprak":false,  t:"1542-01-01", b:"Üç Portekizli tüccar tesadüfen Japonya'ya ulaştı", tur:"kesif", onem:3, dunya:3, kapsam:"dis",
-  etiket:["kesif","ticaret","japonya"], yer_id:"Goa",
+  etiket:["kesif","ticaret","japonya"], yer_id:"", odak_yer:["Kagoşima"],
   d:"Japonya 1542'de üç Portekizli tüccar tarafından tesadüfen keşfedildi ve kısa sürede çok sayıda tüccar ile misyoneri çekti. Çin'de Portekizlilerin 1557'de Makao'da yerleşmesine izin verilmişti.",
   kaynak:"EB1911 «Portugal»: «Japan, accidentally discovered by three Portuguese traders in 1542, soon attracted large numbers of merchants and missionaries».",
   ic_not:"[yalnız yıl teyitli; gün teyitsiz] Tek kaynak (EB1911, eski). Atlasta 1549-08-15 Xavier Japonya maddesi mevcuttur. Portekiz'in Japonya'ya ilk ulaşma yılı 1543 diyen modern kaynaklar var; okunmadı → CELISKI-DEFTERI adayı. portekiz_a. · 30.12.2026: 1542 yılı yalnız EB1911'de (yasak kaynak). Atlasta aynı olayın maddesi m-011109 (23 Eylül 1543, NAOJ çevirisi); NDL arama kayıtları 1542/1543 tartışmasını bildirir (CELISKI-DEFTERI.md). Mükerrer adayı." },

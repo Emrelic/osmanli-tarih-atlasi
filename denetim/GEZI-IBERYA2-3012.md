@@ -11,11 +11,11 @@ Dal gezi-iberya2-3012, taban origin/birlesik-3012. Kareler canlı siteden (Koşu
 | kastilya | 60/63 | 60 | 0 | 3 | 3 |
 | aragon | 43/45 | 43 | 0 | 2 | 2 |
 | ispanya | 185/270 | 185 | 0 | 85 | 85 |
-| portekiz | 38/153 | 24 | 14 | 115 | 13 |
+| portekiz | 140/153 | 24 | 116 | 13 | 13 |
 | granada | 38/46 | 38 | 0 | 8 | 8 |
 | navarra | 0/24 | 0 | 0 | 24 | 0 |
 
-Toplam 558/796 kare; bakılmayan 238. Yayında olmayan maddeler bu dalda yeni ya da tarihi taşınmış olanlardır; haritaları yeni yayından sonra çekilecek. Navarra çekilmedi. İspanya'nın ikinci yarısı, Granada ve Portekiz karelerinin bakıldığı «gezi_madde bakti» defterine yazılmadı (yazma izni verilmedi).
+Toplam 660/796 kare; bakılmayan 136. Yayında olmayan maddeler bu dalda yeni ya da tarihi taşınmış olanlardır; haritaları yeni yayından sonra çekilecek. Navarra çekilmedi. İspanya'nın ikinci yarısı, Granada ve Portekiz karelerinin bakıldığı «gezi_madde bakti» defterine yazılmadı (yazma izni verilmedi).
 
 ## Düzeltilenler
 
@@ -31,11 +31,11 @@ Toplam 558/796 kare; bakılmayan 238. Yayında olmayan maddeler bu dalda yeni ya
 - Tarihi düzelen eski maddeler: m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-010002, m-029767, m-038967.
 - Kamera: yirmi dört madde kendi yerine bakıyor (Loja maddesi Ekvador'daki Loja'yı, Maldiv maddeleri Lizbon'u, La Lys Londra'yı, 1961 Goa Lizbon'u gösteriyordu).
 - Silinen: m-009297 (Sebte 1415, m-009303'ün mükerreri).
-- Yeni maddeler: m-952001..m-952124 (`data/kronoloji_sinir_iberya3012.js`).
+- Yeni maddeler: m-952001..m-952126 (`data/kronoloji_sinir_iberya3012.js`).
 
 ## Açık kalanlar
 
-- Bakılmayan 238 madde (yukarıda).
+- Bakılmayan 136 madde (yukarıda).
 - Günü okunmuş kaynakta bulunamayan: Cezîretülhadrâ 1310-12 ve 1328; Ronda ve Marbella 1327; Perpignan Temmuz 1344; Puigcerdà Kasım 1344; Alghero 1353-54; Goa 1510 (TDV ve Treccani yalnız Kasım der); Luanda 1641 ve 1648.
 - Yazılmadı: Yarımada Savaşı'nda Almería ve Faro (işgalin iki ucu birden okunmadı: Faro ayaklanması 18 Haziran 1808 okundu, girişi okunmadı); Vic (Segadors ve Veraset); Aran 1719-21 ve 1794-96; Halep 1400, Şam 1401 Timur işgali; Çukurova 1485-91 Osmanlı işgali.
 - Nokta eksik: Aşağı Navarra (Saint-Jean-Pied-de-Port). Güney Peru kıyısı 1532'den sonra boyasız.
@@ -51,11 +51,13 @@ Toplam 558/796 kare; bakılmayan 238. Yayında olmayan maddeler bu dalda yeni ya
 
 Müslüman Menorka emirliği (1287'ye kadar), Lara Albarracín beyliği (1284'e kadar), Tapınak Şövalyeleri Tartus (1289-1291), Pallars Sobirà kontluğu (1281-1488), Habsburg davacısı III. Karl'ın İspanya krallığı (1705-1715; bugün Avusturya rengiyle).
 
+Koşunun çizmediği ya da geniş çizdiği yerler: Makao, Lifau, Malé (boyanmıyor); Diu, Samudra Pasai, Cülfâr (petek geniş); Afar ve Minas Gerais'te boş alan; Badajoz-Elvas sınırında kıymıklar.
+
 Vattâsîler (Fas, 1471-1549) için ayrı künye ve renk yok; Merînî rengiyle, kendi adıyla gösteriliyor.
 
 ## Çeviri isteyen maddeler
 
-m-952001..m-952124 (hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
+m-952001..m-952126 (hepsi yeni) ve metni ya da başlığı değişen m-008261, m-007744, m-007822, m-007782, m-007946, m-009229, m-009303, m-007931, m-008348, m-038643, m-624004.
 
 ## Silinen ikiz maddeler
 
@@ -90,6 +92,12 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 | m-005496 | m-005499 | 1281 öncesi, aynı olay |
 | m-038629 | m-009964, m-009965 | Arzila 1471-08-24, Tanca 1471-08-28 |
 | m-038636 | m-010020 | Toro 1476-03-01 (silinen günsüzdü: 1476-01-01) |
+| m-010954 | m-038707 | Diu kalesi izni 1535 |
+| m-011337 | m-011334 | Maldivler 1558 |
+| m-011572 | m-011571 | Maldivler 1573-05-03 |
+| m-024906 | m-010446 | Umman kıyısı 1507 (künye maddesi, devletler.js) |
+| m-025715 | m-038806 | Luanda 1648 (künye maddesi, devletler.js) |
+| m-014410 | m-952099 | Badajoz Antlaşması 1801-06-06 |
 
 ## Örneklem sonrası düzeltmeler (d46db51d7'den sonra)
 
@@ -108,18 +116,42 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 - Cezîretülhadrâ'da Kastilya dönemi 26 Mart 1344 - Temmuz 1369 sonu; m-008349 ve m-008653 bu günlere taşındı (harita 1 Ocak 1344'te şehri hâlâ Merînî gösteriyordu).
 - Yeni maddeler m-952093..m-952124. Çeviri isteyenlere bunlar ile yukarıda taşınan on üç madde, m-013003, m-016577, m-952016 ve m-952052 eklendi.
 - Bu düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
-- Bulgu turunda metni değişen, çeviri isteyen: m-009874 ve m-038576; yeni ad «Vattâsîler».
+- Bulgu turunda yeni ya da metni değişen, çeviri isteyen: m-952125, m-952126, m-952099, m-009874, m-010391, m-010393, m-015703, m-038576, m-038705, m-038797, m-038806, m-038831; yeni ad «Vattâsîler».
 
-## Bulgu kararları (r/BULGU-IBERYA.tsv, Sonnet'in baktığı Portekiz kareleri)
+## Bulgu kararları (r/BULGU-IBERYA.tsv, Sonnet'in baktığı Portekiz 025-153 kareleri)
 
-| Grup | Karar | Dayanak ve iş |
-|---|---|---|
-| A Antequera Gırnata renginde (1471, 1479) | ESKİ KOŞU | Dalda 1410-09-24'ten beri Kastilya; madde m-009229 aynı gün. |
-| B Porto Santo boyasız | GERÇEK, düzeltildi | Adanın noktası yoktu. «Porto Santo (Vila Baleira)» eklendi: 1420'ye dek boş, sonra Portekiz (Treccani «Madera», «Portogallo»). m-038576 sınır dosyasına taşındı, metni ve kaynağı yenilendi. |
-| C Tanca 1471-08-24'te Portekiz değil | HATA DEĞİL (harita), madde GERÇEK | Tanca 28 Ağustos'ta geçti (m-009965), Arzila 24 Ağustos'ta (m-009964). İki şehri tek güne yazan m-038629 silindi. |
-| D kamera: Toro, Mossel Bay, Büyük Balık | ESKİ YAYIN | m-010020'nin odağı Zamora; m-010176 ve m-010177'ye konum 3205352a7 ile girmiş. |
-| E Toro iki maddede | GERÇEK, düzeltildi | m-038636 silindi, m-010020 kaldı. |
-| F 1465 sonrası Merînîler adı | GERÇEK, düzeltildi | Etiket renkler.py'deki «Merînîler (Fas)» adından geliyordu. Künyeye `ad_donem` eklendi: 1465-1471 genel ad, 1471-1549 «Vattâsîler» (García-Arenal, BSOAS 1978: yalnız dipnotları okundu; Treccani). Koşu gerekmez, yayınla görünür. m-009874 Tanca'nın alınışını 1465'e koyuyordu, çıkarıldı. |
+Kare numarası Portekiz çekimindedir. «ESKİ KOŞU»: yayındaki harita ya da madde eski, veri dalda doğru. Yerlerin sahibi, koşu girdisi (28.12.2026) ile dal arasında betikle karşılaştırıldı.
+
+| Kare | Bulgu | Karar | Dayanak ve iş |
+|---|---|---|---|
+| 027, 030, 033 | Antequera Gırnata renginde | ESKİ KOŞU | Nokta koşuda yoktu; dalda 1410-09-24'ten beri Kastilya. |
+| 028 | Porto Santo boyasız | GERÇEK, düzeltildi | «Porto Santo (Vila Baleira)» eklendi: 1420'ye dek boş, sonra Portekiz (Treccani «Madera», «Portogallo»); m-038576 yenilendi. |
+| 030 | Tanca 1471-08-24'te Portekiz değil | GERÇEK (madde), düzeltildi | Harita doğru: Tanca 28 Ağustos'ta geçti. İki şehri tek güne yazan m-038629 silindi. |
+| 031 | Toro iki maddede, kamera Lizbon'da | GERÇEK, düzeltildi; kamera ESKİ KOŞU | m-038636 silindi, m-010020 kaldı (odak Zamora). |
+| 035, 036, 042, 044 (046-050'de de) | 1465'ten sonra Merînîler adı | GERÇEK, düzeltildi | `ad_donem`: 1465-1471 genel ad, 1471-1549 «Vattâsîler» (García-Arenal, BSOAS 1978: yalnız dipnotları okundu; Treccani). m-009874'ten yanlış Tanca cümlesi çıktı. |
+| 035, 036, 042, 044, 046, 047, 049, 050, 054, 062, 072, 075, 077, 082, 088, 099, 126, 148 | Kamera başka yerde | ESKİ KOŞU | Odak alanı dalda var. |
+| 051 | Porto Seguro 1500'de boyasız | HATA DEĞİL | Karaya çıkış sahiplik değil; Portekiz yerleşimi 1534'te başlıyor. |
+| 052, 055, 068, 150 | Kamera başka yerde | GERÇEK, düzeltildi | m-010373 Kahire, m-010446 Maskat, m-038717 Kagoşima, m-031001 Luanda. |
+| 052 | Kolam 1502'den Portekiz | GERÇEK, düzeltildi | 1503 (Nagam Aiya; Whiteway). |
+| 053 | Koçin maddesi ile kırılması ayrı günde | GERÇEK, düzeltildi | Madde 1503-09-01'e alındı; Britannica yerine EVE «Cochim» ve Whiteway. |
+| 055, 064, 075, 077, 109 | İkiz madde | GERÇEK, düzeltildi | Silinen: m-024906, m-010954 (Diu; kalan m-038707, 25 Ekim 1535), m-011337, m-011572, m-014410. |
+| 059, 066, 067, 070, 071 | Pasai, Diu, Cülfâr lekesi geniş | GERÇEK, motor listesi | Petek en yakın noktaya emiliyor; Diu ile Somnât arasında başka nokta yok. |
+| 061 | Kilve 1530'da Portekiz | HATA DEĞİL | Garnizon 1512'de çekildi, ama hükümdar Portekiz'e bağlılığı kabul etti (Theal V, s. 491-493). Atlas haraçgüzar şehirleri (Malindi, Zengibar) Portekiz boyar. Boşaltma için m-952125 yazıldı. |
+| 062 | Martim Afonso «ilk kraliyet valisi» | GERÇEK, düzeltildi | Unvan Stephens'tan; başlık ve metin «kraliyet yetkilisi» oldu. |
+| 069, 119 | Afar ve Minas'ta boyasız alan | GERÇEK, motor listesi | Asâyita (Adal) ve Casa Branca koşu girdisinde de sahipliydi; boşluk veride değil. |
+| 071 | Bender Abbas 1552'de Portekiz değil | ESKİ KOŞU | Dalda 1515-1614 Portekiz. |
+| 074, 076 | Maldivler boyasız | GERÇEK, motor listesi | Malé veride 1558-1573 Portekiz; adalar boyanmıyor. |
+| 078 | Buru Portekiz renginde | ESKİ KOŞU | Kayeli (Ternate, 1575-1656) dalda var. |
+| 079 | Arzila 1577 | ESKİ KOŞU | Dalda 1577-1589 Portekiz. |
+| 086 | Luanda ve Benguela 1641 | ESKİ KOŞU | İşgal dalda var; başı ağustosa alındı (Boxer). |
+| 089 | Luanda'nın geri alınışı ocakta | GERÇEK, düzeltildi | m-038806 1648-08-24'e alındı; ikizi m-025715 silindi. Gün zayıf (EBSCO özeti). |
+| 098 | Évora 1663 işgali haritada yok | GERÇEK, düzeltildi | 22 Mayıs - 24 Haziran 1663 (López-Salazar Codes, 2014, s. 159); m-952126. |
+| 102, 112, 113 | Madrid 1706, Lizbon 1808 işgalleri | ESKİ KOŞU | İkisi de dalda var. |
+| 132 | Timor'un doğusu 13 Ağustos 1860'ta boş | GERÇEK, düzeltildi | Kırılma 23 Ağustos'taydı, m-015703 ona hizalandı. Onay günü çelişkili (CELISKI-DEFTERI). 1769-1860 iç bölge boşluğu beyanlı. |
+| 135, 137, 153 | Makao ve Lifau komşu renginde | GERÇEK, motor listesi | Veride ikisi de Portekiz; koşu küçük dış toprağı çizmiyor. |
+| 136, 138-141, 144, 145, 149, 151 | Badajoz sınırında kırmızı kıymıklar | GERÇEK, motor listesi | Dalda Elvas ve Olivenza noktaları eklendi; sonraki koşudan sonra yeniden bakılacak. |
+
+Sonnet isabeti, 74 bulgu: kesin 44 (15 gerçek ve düzeltildi, 4 gerçek ve motor listesinde, 25 eski koşu, 0 yanlış); şüpheli 30 (7 gerçek ve düzeltildi, 17 motor listesi, 4 eski koşu, 2 hata değil).
 
 - `arac/gezi_goruntu.mjs`: yayında olmayan madde için artık kare çekilmiyor, listede "MADDE YOK" kalıyor.
 

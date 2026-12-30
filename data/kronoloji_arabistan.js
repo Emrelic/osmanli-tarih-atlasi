@@ -268,7 +268,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["portekiz", "nebhani-umman"], kimlik:"m-010446","toprak":true,  t:"1507-01-01", b:"Portekiz, Uman kıyı şehirlerini işgale başladı", tur:"isgal",
   onem:3, dunya:2, kapsam:"dis", etiket:["isgal","savas","konu-askeri"],
-  yer_id:"",
+  yer_id:"Maskat",
   d:"Afonso de Albuquerque komutasındaki Portekiz donanması, Hint Okyanusu ticaret yolunu denetlemek amacıyla Uman'ın kıyı şehirlerini (Maskat dahil) ele geçirmeye başladı; yerli Nebhânî hâkimiyeti bu baskı altında sarsıldı ve bir asırdan uzun sürecek Portekiz varlığının önü açıldı.",
   kaynak:"TDV `uman`: 1507: Portekizli general Portekiz baskısı başladı. (madde metninde Portekiz kıyı işgalinin başlangıcı olarak 1507 veriliyor)", kapsam_genis:true },
 

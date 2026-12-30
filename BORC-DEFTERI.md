@@ -3592,9 +3592,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 ## gezi-iberya2 (30 Aralık 2026, dal gezi-iberya2-3012)
 
-- [ ] B-IBERYA2-1: 238 maddenin haritasına bakılmadı (portekiz, ispanya'da yayında olmayan 85, granada 8, navarra 24 ve küçük artıklar; döküm denetim/GEZI-IBERYA2-3012.md). Sebep: bakış Sonnet koluna geçti; yayında olmayan maddelerin karesi yeni yayından sonra çekilir. Veri taraması yapıldı.
+- [ ] B-IBERYA2-1: 136 maddenin haritasına bakılmadı (portekiz, ispanya'da yayında olmayan 85, granada 8, navarra 24 ve küçük artıklar; döküm denetim/GEZI-IBERYA2-3012.md). Sebep: bakış Sonnet koluna geçti; yayında olmayan maddelerin karesi yeni yayından sonra çekilir. Veri taraması yapıldı.
 - [ ] B-IBERYA2-2: Yarımada Savaşı'nda iki yerin (Almería, Faro) işgal uçları okunmadı; harita İspanyol/Portekiz gösterir.
 - [ ] B-IBERYA2-3: Nokta eksik: Saint-Jean-Pied-de-Port (Aşağı Navarra). Venezuela 1810-1821 Peru Genel Valiliği rengiyle görünüyor, birinci ve ikinci cumhuriyet yok.
-- [ ] B-IBERYA2-4: m-952001..m-952124 ile metni değişen ya da taşınan yirmi altı eski madde çeviri bekliyor.
+- [ ] B-IBERYA2-4: m-952001..m-952126 ile metni değişen ya da taşınan eski maddeler (liste denetim/GEZI-IBERYA2-3012.md) çeviri bekliyor.
 - [ ] B-IBERYA2-5: Denenip açılamayan kaynaklar: pares.mcu.es, dialnet, enciclopedia-aragonesa.com, academica-e.unavarra.es, revistes.iec.cat (bağlantı yok), dbe.rah.es (boş sayfa), anpuh.org.br (403). Okunmadı, "yok" değildir.
+- [ ] B-IBERYA2-7: Motor listesi: Makao, Lifau, Malé boyanmıyor; Diu, Samudra Pasai, Cülfâr petekleri geniş; Afar ve Minas Gerais'te boş alan. Timor antlaşmasının onay günü (13 ya da 23 Ağustos 1860) hakem bekliyor; Luanda 24 Ağustos 1648 yalnız EBSCO özetinde.
 - [ ] B-IBERYA2-6: Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşudan sonra yeniden bakılacak.

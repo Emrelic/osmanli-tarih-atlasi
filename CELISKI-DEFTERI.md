@@ -2198,6 +2198,7 @@ Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kı
 - Cebelitarık 1462: 16 ya da 20 Ağustos · López Fernández 2009 ve Ortega Espinosa 2023: 20 Ağustos. 20 Ağustos yazıldı.
 - Cebelitarık 1333: Ortega Espinosa 17 Haziran (teslim anlaşması) · López Fernández 21 Haziran. 21 Haziran yazıldı.
 - Cebelitarık'ın Merînîlere bağlanması: López Fernández 1411 · Lane ve ötekiler ile Treccani 1410. 1411 yazıldı. Merînîlerin bırakması: 1374 · Gómez de Avellaneda 1375. 1374 kaldı.
+- Timor antlaşmasının (20 Nisan 1859) onay değişimi: Deeley (IBRU) 13 Ağustos 1860 · Marques dos Santos (Lizbon Üniversitesi, Galvão Teles'ten) 23 Ağustos 1860 · 1914 hakem kararı yalnız «1860 yazı». Haritadaki kırılma 23 Ağustos'taydı, m-015703 ona hizalandı. HAKEM BEKLİYOR.
 - Elvas'ın Portekiz'e geçişi: Stephens ve Treccani 1226 · Évora tezi 1229-1230 (yalnız içindekiler okundu). 1230 yazıldı.
 - Maskat 1650: TDV Nâsır b. Mürşid der, silinen iki ikiz Sultân b. Seyf diyordu. TDV kaldı.
 - Tortosa 1650: 3 ya da 5 Aralık. GEC'in günü (3) yazıldı.
