@@ -5713,10 +5713,11 @@ window.DEVLETLER = [
   ozet:"Şivâcî'nin Bicapur ve Bâbürlülere karşı kurduğu Hindu krallığından doğan, sonradan Peşvalar önderliğinde gevşek bir konfederasyona dönüşen güç; üç Anglo-Maratha Savaşı sonunda İngiliz Doğu Hindistan Şirketi'ne yenildi. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
+    { kimlik:"m-944103", odak_yer:["Burhânpûr","Asîrgarh"], t:"1760-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"Nimar (Burhanpur ve Asirgarh) antlaşmalarla Nizam'dan Peşva'ya geçti", ic_not_b:"(kaynak 1740-1760 aralığını verir; aralığın sonu)", kaynak:"Imperial Gazetteer of India, 1908, c. XIX, Nimar District" },
     { kimlik:"m-025852", odak_yer:["Pûne"], t:"1674-06-06", tur:"kurulus", b:"Şivâcî, Reygad'da kral olarak taç giydi" },
     { kimlik:"m-026005", odak_yer:["Pûne"], t:"1707-01-01", tur:"birlesme", b:"Evrengzîb'in ölümünden sonra Maratha gücü Peşvalar önderliğinde bir konfederasyona dönüştü" },
     { kimlik:"m-026295", odak_yer:["Pûne"], t:"1761-01-14", tur:"savas", b:"Üçüncü Panipat Savaşı'nda Afgan Ahmed Şah Dürrânî'ye ağır yenilgi aldı" },
-    { kimlik:"m-026749", odak_yer:["Pûne"], t:"1803-01-01", tur:"savas", b:"İkinci Anglo-Maratha Savaşı'nda toprak kaybetti" },
+    { kimlik:"m-026749", odak_yer:["Pûne"], t:"1803-12-30", tur:"savas", b:"İkinci Anglo-Maratha Savaşı'nda toprak kaybetti", ic_not:"gün: Surji-Anjangaon Antlaşması (m-026772) ile aynı" },
     { kimlik:"m-027078", odak_yer:["Pûne"], t:"1818-06-03", tur:"son", b:"Üçüncü Anglo-Maratha Savaşı'nda Peşva II. Baci Rao teslim oldu, konfederasyon dağıldı" }
   ]
 },
@@ -5764,6 +5765,7 @@ window.DEVLETLER = [
   ozet:"Plasi Savaşı'yla Bengal'de başlayan, 1858'de Şirket'ten Taç'a geçen, alt kıtanın büyük bölümünü doğrudan veya prenslikler aracılığıyla yöneten sömürge idaresi (1923 sonrasında da sürdü, 1947'de bağımsızlığa dek).",
   kaynak:"hindistan",
   kronoloji:[
+    { kimlik:"m-944104", odak_yer:["Asîrgarh"], t:"1819-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"İngilizler Asirgarh kalesini kuşatarak aldı", kaynak:"Imperial Gazetteer of India, 1908, c. VI, Asirgarh" },
     { kimlik:"m-026274", odak_yer:["Kalküta"], t:"1757-06-23", tur:"kurulus", b:"Plasi Savaşı'nda İngiliz Doğu Hindistan Şirketi Bengal Nevvâbı'nı yenip bölgeye hâkim oldu" },
     { kimlik:"m-027691", odak_yer:["Kalküta"], t:"1858-08-02", tur:"bolunme", b:"1857 Ayaklanması sonrası Şirket idaresi kaldırıldı, Hindistan doğrudan İngiliz Tacı'na bağlandı" },
     { kimlik:"m-028078", odak_yer:["Kalküta"], t:"1877-01-01", tur:"hukumdar", b:"Kraliçe Victoria \"Hindistan İmparatoriçesi\" unvanını aldı" },
