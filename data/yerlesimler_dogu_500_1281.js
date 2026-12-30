@@ -1277,6 +1277,8 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "g": 1,
   "k": 2,
   "kesinlik": "yil",
+  "d": [{"f":"1534-09-22","t":"1535-07-21","y":"savas"},{"f":"1569-01-01","t":"1573-10-10","y":"fetih"},{"f":"1574-09-12","t":"1705-07-12","y":"savas"}],
+  "v": [{"f":"1705-07-12","t":"1881-05-12","statu":"vassal","k":"Tunus Ocaklığı (Hüseynîler)","kid":"tunus-ocagi","kaynak":"ABİ MERKEZ: Tunus — Kartaca, Tunus şehrinin 15 km yanındaki körfez kıyısıdır; akıbeti Tunus kaydının akıbetine bağlandı (BEYANLI YAKLAŞIKLIK)."}],
   "s": [
    {"f": "-0145-01-01", "t": "-0026-01-16", "d": "roma-cumhuriyeti", "kesinlik": {"f": "yil", "t": "gun"}, "kaynak": "ROMA-KUZEY-AFRIKA-1113 (EMRELIC, 13 Kasım 2026) · ABİ MERKEZ: Kartaca — bağ: Africa eyaletinin merkezi (Appian Punica 135: Utica ilk yönetim yeri, Kartaca arazisi Uticalılar'a verildi; Kartaca TDV «Tunus»: Romalılar yeniden imar etti); zincir eyalet düzeyinde künye sınırlarından devralındı, şehre özgü kayıt yok ⇒ BEYANLI YAKLAŞIKLIK · Appian, Punica 135 (Horace White çev.; Livius.org aracılığıyla; ikinci akademik kaynak aranıyor): «It was decreed that a praetor should be sent from Rome yearly to govern the country.» · TDV İslâm Ansiklopedisi «Afrika» (islamansiklopedisi.org.tr/afrika, 13.11.2026 okundu): Kartaca'nın III. Pön Savaşı yenilgisinin ardından Kuzey Afrika kıyıları Romalılar'ın eline geçti ve bölge «imparatorluğun en önemli eyaletlerinden biri» hâline getirildi (TDV yıl vermez) · MÖ 146 = astronomik -0145 [yalnız yıl teyitli; gün teyitsiz]. BEYAN: eyalet statüsünün tam 146'da kurulduğu tartışmalıdır (arama özeti bir hakemli makaleyi işaret etti, metin okunamadı); fossa regia batısı bu yerleşim için Africa Nova (-0045) sayılmadı · varlık tanığı Pleiades 314921 «Carthago» (pleiades.stoa.org/places/314921, 0.1 km, Roma dönemi tanıklı; 13.11.2026 toplu CSV). BEYAN: Kartaca sahası MÖ 146 yıkımından sonra Roma toprağıdır; yeniden imar tarihi (TDV «Tunus»: «Romalılar … Kartaca'yı yeniden imar ederek») okunmadı"},
    {"f": "-0026-01-16", "t": "0395-01-17", "d": "roma-imp", "kesinlik": {"f": "gun", "t": "gun"}, "kaynak": "ROMA-KUZEY-AFRIKA-1113 (EMRELIC, 13 Kasım 2026) · ABİ MERKEZ: Kartaca — bağ: Africa eyaletinin merkezi (Appian Punica 135: Utica ilk yönetim yeri, Kartaca arazisi Uticalılar'a verildi; Kartaca TDV «Tunus»: Romalılar yeniden imar etti); zincir eyalet düzeyinde künye sınırlarından devralındı, şehre özgü kayıt yok ⇒ BEYANLI YAKLAŞIKLIK · künye roma-imp (f -0026-01-16, t 0395-01-17): Augustus 16 Ocak MÖ 27 (Gran Enciclopedia Catalana «August», enciclopedia.cat) · eyaletin senatus/imparator statüsü okunmadı; künye geçişi esas"},
@@ -1361,18 +1363,12 @@ window.YERLESIMLER_DOGU_500_1281 = [
    },
    {
     "f": "1229-12-01",
-    "t": "1574-09-12",
+    "t": "1573-10-10",
     "d": "hafsi",
     "kesinlik": "ay",
     "kaynak": "TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler (açıldı 22.10.2026): «Ebû Zekeriyyâ, 627 yılı başında (Aralık 1229) İdrîs el-Me’mûn’un inançlarının Ehl-i sünnet’e ters düştüğünü ileri sürerek Muvahhidler’le irtibatını koparıp onlar adına hutbe okunmasına son verdi ve “emîr” unvanıyla bağımsızlığını ilân ederek Hafsî hânedanının gerçek kurucusu oldu»; TDV İslâm Ansiklopedisi «Muvahhidler», https://islamansiklopedisi.org.tr/muvahhidler: «24 Receb 625 (29 Haziran 1228) tarihinde ele geçirdiği Tunus’u Muvahhidler adına yöneten…» | BEYANLI YAKLAŞIKLIK: 1534–1574 arası el değişimleri (Hayreddin Paşa 1534; V. Karl, Temmuz 1535, Hafsî sultanı Mevlây Hasan’ı yeniden tahta oturttu; 1569 Osmanlı; 1573 İspanyol, Hafsî VI. Muhammed — TDV «Tunus») tarihleri günsüz olduğundan ayrı dilim açılmadı, Hafsî çizgisinde bırakıldı; ABİ MERKEZ: Tunus ‖ ic not: Takvim: hicrî 627 = 1229-11-20…1230-11-08 (tabular, Jülyen) ∩ Aralık 1229 → ilk gün 1229-12-01; ay hassasiyeti. TDV «Hafsîler» ayrıca Tunus’a giriş: 24 Receb 625 (29 Haziran 1228). ‖ ic not takvim: Takvim: hicrî 627 = 1229-11-20…1230-11-08 (tabular, Jülyen) ∩ Aralık 1229 → ilk gün 1229-12-01; ay hassasiyeti. TDV «Hafsîler» ayrıca Tunus’a giriş: 24 Receb 625 (29 Haziran 1228)."
    },
-   {
-    "f": "1574-09-12",
-    "t": "1881-05-12",
-    "d": "tunus-ocagi",
-    "kesinlik": "gun",
-    "kaynak": "[DENETIM-MAGRIB 28 Ekim 2026: sahip künyesi BOYALAR'a eklendi ⇒ eski BOŞLUK BEYANI 'tunus-ocagi' geri yazıldı] BOŞLUK BEYANI: sahip tunus-ocagi (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"tunus-ocagi\" geri yazılır) · TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus ‖ ic not: ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir."
-   },
+   {"f": "1573-10-10", "t": "1574-09-12", "d": "ispanya", "kesinlik": "gun", "kaynak": "ABİ MERKEZ: Tunus — Kartaca, Tunus şehrinin 15 km yanındaki körfez kıyısıdır; akıbeti Tunus kaydının akıbetine bağlandı (BEYANLI YAKLAŞIKLIK). Gün: «Tunus» kaydının İspanya dönemi."},
    {
     "f": "1881-05-12",
     "t": "1956-03-20",
