@@ -171,7 +171,7 @@ window.DEVLETLER = [
   kaynak:"kacarlar (t: için — YALNIZ YIL veriyor) · riza-sah-pehlevi (ÇELİŞEN 31 Ocak 1924 iddiası için, ayrıntı ozet'te) — ikisi de ayrı ayrı okunmalı, bkz. ozet",
   kronoloji:[
     { kimlik:"m-026515", odak_yer:["Tahran"], t:"1786-03-12", tur:"hukumdar", b:"Ağa Muhammed Han Kaçar tahta çıktı, Tahran'ı başkent yaptı", ic_not:"POSTIT-595 (28.12.2026): gün 1789-03-21'den 1786-03-12'ye (TDV aga-muhammed-sah; Cambridge 1786); 1789-03-21 hiçbir kaynakta yok. Çelişki beyanı 9 Aralık 2026: atlas 1789-03-21; TDV aga-muhammed-sah: 11 Cemâziyelevvel 1200 (12 Mart 1786) Tahran'da şahlık tahtına oturdu; Cambridge (Iran under the Qajars): 'took power in 1786, establishing his capital in Tehran'. Resmî taç giyme 1796 (TDV Kacarlar), 1786 rivayeti TDV'de teyitsiz; 1789 hiçbir okunan kaynakta yok. LAB kısmen dediği için tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
-    { kimlik:"m-026561", odak_yer:["Tahran"], t:"1794-01-01", tur:"birlesme", b:"Zend hanedanına son verildi, İran yeniden birleşti" },
+    { kimlik:"m-026561", odak_yer:["Tahran"], t:"1794-10-24", tur:"birlesme", b:"Zend hanedanına son verildi, İran yeniden birleşti", ic_not_gun_kaynak:"Gün Kirman’ın düşüşü (m-600013); Zend künye t ile aynı." },
     { kimlik:"m-027120", odak_yer:["Tahran"], t:"1821-01-01", tur:"savas", b:"Osmanlı-İran son savaşı (1823'e dek)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1821-01-01; makale (dergipark.org.tr/en/download/article-file/4194755, BOA'ya dayalı): savaş hâli 1820 Eylül'ünde başladı, 28 Temmuz 1823 barış; TDV iran: 1821 sonbaharında büyük harekât. Gün verilmiyor; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-027157", odak_yer:["Erzurum"], t:"1823-07-28", tur:"antlasma", b:"Erzurum Antlaşması — sınır düzenlemesi" },
     { kimlik:"m-027497", odak_yer:["Erzurum"], t:"1847-05-31", tur:"antlasma", b:"II. Erzurum Antlaşması — Şattülarap sınır anlaşmazlığı çözüldü" },
@@ -2216,8 +2216,8 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-023291", odak_yer:["Tebriz"], t:"1256-01-01", tur:"kurulus", b:"Hülâgû Han tarafından kuruldu" },
     { kimlik:"m-023305", odak_yer:["Bağdat"], t:"1258-02-13", tur:"toprak-kazanc", b:"Bağdat'ın fethiyle Abbasî hilafetine son verildi" },
-    { kimlik:"m-023610", odak_yer:["Tebriz"], t:"1295-01-01", tur:"hukumdar", b:"Gazan Han tahta çıktı, İslam'ı resmî din ilan etti" },
-    { kimlik:"m-023680", odak_yer:["Tebriz"], t:"1304-01-01", tur:"hukumdar", b:"Olcaytu tahta çıktı" },
+    { kimlik:"m-023610", odak_yer:["Tebriz"], t:"1295-10-19", tur:"hukumdar", b:"Gazan Han tahta çıktı, İslam'ı resmî din ilan etti", ic_not_gun_kaynak:"M. Hope, JRAS 35 (2025), s.117: 19 Ekim 1295, Tebriz. U. Ersınadım (AÜ tezi 2009, s.78) 14 Ekim verir." },
+    { kimlik:"m-023680", odak_yer:["Tebriz"], t:"1304-07-19", tur:"hukumdar", b:"Olcaytu tahta çıktı", ic_not_gun_kaynak:"Özgüdenli-Umanç, Tarih Araştırmaları Dergisi 42/73 (2023), s.76-77: 15 Zilhicce 703." },
     { kimlik:"m-023683", odak_yer:["Sultâniye"], t:"1305-01-01", tur:"baskent", b:"Olcaytu Sultâniye'yi büyütüp başkent yaptı", kaynak:"EI¹ 'Sultaniya' (Olcaytu 705 H'de büyüttü ve başkent yaptı); başkent zinciri Merâga → Tebriz → Sultâniye (EI¹ + Grousset) — UMIT TOP100-1103 EK-cift-teyit §2a B13", ic_not:"Eski madde 1304'te tahta çıkış ile başkent yapılışını birleştiriyordu; başkent 1305'e ayrıldı (KASA 4 Kasım 2026). 705 H = 1305-07-24/1306-07-13; kaynak mîlâdî 1305 dediği için yıl hassasiyeti, yerleşim f ucuyla aynı." },
     { kimlik:"m-023738", odak_yer:["Tebriz"], t:"1317-01-01", tur:"hukumdar", b:"Ebû Saîd Bahadır Han tahta çıktı" },
     { kimlik:"m-023829", odak_yer:["Tebriz"], t:"1335-01-01", tur:"bolunme", b:"Ebû Saîd'in vârissiz ölümüyle devlet parçalanmaya başladı" },
@@ -2714,7 +2714,7 @@ window.DEVLETLER = [
     { kimlik:"m-026240", odak_yer:["Şiraz"], t:"1751-01-01", tur:"kurulus", b:"Kerim Han Zend, Nadir Şah sonrası kargaşada İran'ın büyük bölümünü ele geçirdi", kaynak:"yıl künyeden: R. Kurtuluş, TDV «Zendler»: 1751'in ilk ayları [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-026330", odak_yer:["Basra","Şiraz"], t:"1765-01-01", tur:"hukumdar", b:"Şiraz'ı başkent yaparak imar etti, Basra ile ticareti geliştirdi" },
     { kimlik:"m-026436", odak_yer:["Şiraz"], t:"1779-01-01", tur:"hukumdar", b:"Kerim Han öldü, halefleri arasında taht kavgaları başladı" },
-    { kimlik:"m-026564", odak_yer:["Kirman"], t:"1794-01-01", tur:"son", b:"Ağa Muhammed Han Kaçar, son hükümdar Lütfali Han'ı Kirman'da yenip idam etti" }
+    { kimlik:"m-026564", odak_yer:["Kirman"], t:"1794-10-24", tur:"son", b:"Kirman düştü; Lutf Ali Han sonradan yakalanıp Tahran’da idam edildi", ic_not_gun_kaynak:"Tarih Kirman’ın düşüş günü (m-600013); idam günü okunamadı. Tahran: Karadeniz İncelemeleri 16 (2014), s.45." }
   ]
 },
 // VERİ DEVLET (7 Ağustos 2026) — koordinatörün Kandehar kalemi. TDV `kandehar`
