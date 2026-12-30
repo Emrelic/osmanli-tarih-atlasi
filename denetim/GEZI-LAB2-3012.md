@@ -86,6 +86,15 @@ m-940662 Chojnice 1466-09-28 (Szybkowski 2010) · m-940663 Mistra 1687 (Setton 1
 1421-01-01 Bar (Papović 2021: Balša III 28.4.1421 öldü, Despot Ağustos sonu Zeta'ya geldi — 1 Ocak erken, BULGU; devralanın günü yok) ·
 1828-10-05 Sparta/Karytaina (BULGU: iç Mora 1821'den beri Yunan elinde; 1828 Fransız seferi kıyı kalelerini aldı — çerçeve şüpheli).
 
+**Parti 6 (D araştırması; 9 gün kapandı)** — m-940664 Lauffen 1534-05-13 (ADB 39) · m-940665 Konstanz 1548 (HLS Maurer, yıl) · m-940666 Jitomir 1320 (IEU, yıl) ·
+m-940667 Sığnak 1446 (KazNU 2016, yıl) · m-940668 Nyenskans 1703-05-12 (Itinera Petri) · m-940669 Koporye/Yam **1703-05-25** (Koporye kaydı 05-14 Jülyen idi → kaydırıldı) ·
+m-940670 Mantova **1707-03-13** (DBI Benzoni, EI; kayıt 1707-04-02'den kaydırıldı) · m-940671 Prusya devri 13-23.9.1772 → Malbork, Chojnice (Groth 2006).
+**BULGULAR (yazılmadı)**: Elba 1548 — kaynak 1546 ve yalnız Portoferraio · Sığnak'ın önceki sahibi Mustafa Han (atlas altinorda) · Maykop — Rus kalesi 1857/58'den (ESBE), 1864 uymuyor ·
+Buryat 1631 — Bratsk ostrog Angara'da (ESBE), Selenge değil · Taganrog 1739 — Belgrad Ant. md. 3 kale yıkık kalır, sahip değişimi değil (Kurtaran 2014; antlaşma günü kaynakta 8 Eylül/14 Haziran çelişkili) · Kandahar 1709 okunmuş kaynak yok.
+
+**Kapanış ölçümü (sade 2s)**: 1281-1923 açık gün 754 → **708**; Osmanlı+komşu süzgeci 106 → **61**; çekirdek liste 73 → **17** (hepsi "okunmuş kaynak yok" ya da BULGU:
+1325, 1375, 1382 Derbend, 1385, 1396 Drivasto, 1399, 1402, 1403, 1406, 1421 Bar, 1515, 1631, 1709, 1739, 1774, 1828, 1864).
+
 ## BIRLESIK-3012-TUR3 — 6 gün (dal aab770b75 ile birleştirildi)
 
 | Gün | Sonuç |
