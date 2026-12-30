@@ -592,10 +592,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Botanikçi José Celestino Mutis öncülüğünde, bugünkü Kolombiya topraklarında geniş çaplı bir bitki örnekleme ve sınıflandırma seferi başlatıldı; sefer otuz yılı aşkın sürdü ve Aydınlanma çağı İspanyol biliminin en büyük doğa tarihi projelerinden biri oldu.",
   kaynak:"standart akademik kaynak (genel bilim tarihi)", kapsam_genis:true, ic_not:"16.12 EMRELIC K5-KALAN [teyit]: İki kaynak yıl olarak 1783'ü teyit eder (gün yok; atlas 1783-01-01 yıl hassasiyeti). Arama özetlerinde 23/29 Nis, 1 Kas, 21 Kas 1783 gibi çelişen günler var; 'başlama' tanımı belirsiz, yıl düzeyinde tutarlı. [k2: encyclopedia.com (Mutis girişi, okundu): sefer 1783 sonlarında başladı]" },
 
-{ kimlik:"m-014030","toprak":true,  t:"1783-09-03", b:"Paris/Versailles Antlaşması — Amerikan Bağımsızlık Savaşı sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Amerikan Bağımsızlık Savaşı'nı sona erdiren antlaşmalar dizisiyle İspanya, Fransa'nın yanında savaşmasının karşılığında Florida'yı (1763'te kaybettiği) ve Menorca'yı geri kazandı; buna karşılık Cebelitarık'ı geri alma hedefine bu kez de ulaşamadı.",
-  kaynak:"standart akademik kaynak (Kamen)", yer_kon:[48.8049,2.1204] },
 
 { kimlik:"m-014087","toprak":false,  t:"1788-12-14", b:"III. Carlos'un ölümü", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Madrid",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
