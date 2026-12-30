@@ -3426,3 +3426,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-DOGU-ASYA-3012-2: `kur:` tarihinden önce dönemi olmayan noktalar haritada delik açıyor (MOTOR_KUR_DEVIR kapalı; notlar #701, #703, #706). Motor kararı ya da zincirlerin geriye uzatılması gerekir.
 - [ ] B-GEZI-DOGU-ASYA-3012-3: kaynak bekleyen notlar #700, #702, #704, #705, #707, #708 (akademik kaynak okunmadı).
 - [ ] B-GEZI-DOGU-ASYA-3012-4: #703 Amdo/Golog 1912 öncesi ve #704 Baishan için okunmuş kaynak yok; #708 ilanın günü okunmadı. denetle koşturulmadı.
+
+## B-GEZI-HINDISTAN-3012 — Hindistan alt kıtası harita gezisi (dal `gezi-dogu-asya2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-HINDISTAN-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Madde günü/odak değişiklikleri için birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [ ] B-GEZI-HINDISTAN-3012-2: kaynak bekleyen notlar #714 (Bihar), #715 (Adilşahi 1489/1490), #718 (1803 Delhi/Maratha günü), #721 (Las Bela boyasız), #722 (Afganistan ad dönemi).
+- [ ] B-GEZI-HINDISTAN-3012-3: Nepal dilimleri beyanlı yaklaşıklık: 1795 en geç yıl; 1816 Sugauli'nin etek arazisine geçici etkisi ve batı Terai'nin 1816 öncesi işlenmedi; Bhairawa hâlâ 1923 öncesi dilimsiz (kaynak okunmadı).
+- [ ] B-GEZI-HINDISTAN-3012-4 (küçük, düzeltilmedi): Bangalore 1686-1687 Bîcâpur (Bîcâpur'un düşüşünden sonra) · Ecmîr 1818-06-25'e dek Maratha (konfederasyon sonu 06-03) · 1947-08-14 «Pakistan ayrıldı» maddesinde harita 08-15'e dek Britanya Hindistanı gösteriyor.
