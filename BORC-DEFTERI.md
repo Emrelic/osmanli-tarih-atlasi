@@ -3420,3 +3420,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] BIRLESIK-T2-6: Şiraz 1729-12-01 diliminin kaynağı 1503'ü anlatıyor; yılı ya da yeri uymayan 374 `kaynak:` adayı tek tek okunmadı.
 - [ ] BIRLESIK-T2-7: Tanis ve Feremâ'nın 1798-1801 kendi giriş/boşaltma günleri aranmadı (gün komşudan). Ternopil Rus işgali yalnız ay (Ağustos 1914).
 - [ ] BIRLESIK-T2-8: Çeviri bekleyen 135 madde (kimlikler raporda).
+- [ ] GEZI-AMERIKA-3012-8: 8 devletin gezisi (yeni-fransa, gran-kolombiya, kolombiya, peru, bolivya, sili, paraguay, uruguay) baslamadi: Dogu Asya ajaninin cekim kuyrugu (12 devlet) surerken tek Chrome kurali. Kuyruk bitince scratchpad/amerika/cek.sh ile cekilir.
