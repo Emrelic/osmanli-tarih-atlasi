@@ -7831,8 +7831,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"san-devletleri", ad:"Şan Beylikleri (Sawbwa'lıklar)", tur:"beylik", bolge:"guneydogu-asya",
-  tabi:[{f:"1888-04-01", t:"1923-10-29", ust:"ingiltere"}], ic_not_tabi:"Cambridge History of Southeast Asia II/1, ch.1 (Tarling), s.40: Shan hükümdarlarının bağlılığı özerklik karşılığı 'by April 1888' sağlandı — ilhak değil bağlılık; t 1923-10-29 pencere ucu kalır. [nisan 1888 teyitli, gün teyitsiz — BEYANLI] (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026)",
-  f:"1281-01-01", ic_not_f:"ONCE1281 (18 Ekim 2026): 1281 öncesi Şan beylikleri (Hsenwi kronikleri, Möng Mao) kronikçi/efsanevî; bağımsız akademik kaynak açılamadı (Daniels 2018, Scott 1967 görülmedi). f damgası korunur; 1281 öncesi bulunamadı.", t:"1923-10-29", baskent:"Kengtung · Hsipaw · Yawnghwe (çok merkezli)", harita:"san-devletleri",
+  tabi:[{f:"1888-04-01", t:"1937-04-01", ust:"ingiltere"}], ic_not_tabi:"Cambridge History of Southeast Asia II/1, ch.1 (Tarling), s.40: Shan hükümdarlarının bağlılığı özerklik karşılığı 'by April 1888' sağlandı — ilhak değil bağlılık; t 1923-10-29 pencere ucu kalır. [nisan 1888 teyitli, gün teyitsiz — BEYANLI] (LAB KUNYE-1104, EMRELİC onaylı, KASA 4 Kasım 2026)",
+  f:"1281-01-01", ic_not_f:"ONCE1281 (18 Ekim 2026): 1281 öncesi Şan beylikleri (Hsenwi kronikleri, Möng Mao) kronikçi/efsanevî; bağımsız akademik kaynak açılamadı (Daniels 2018, Scott 1967 görülmedi). f damgası korunur; 1281 öncesi bulunamadı.", t:"1937-04-01", ic_not_t:"30 Aralık 2026: Şan toprağı 1 Ocak 1886 ilhakıyla İngiliz Hindistanı’na geçer; t yalnız tâbi kalan Doğu Karenni yaklaşıklığı için (dilim 1937-04-01).", baskent:"Kengtung · Hsipaw · Yawnghwe (çok merkezli)", harita:"san-devletleri",
   ozet:"Birmanya'nın doğu yaylasında sawbwa denen kalıtsal beylerin yönettiği Tai devletçikleri; Birmanya, Çin ve Siyam arasında tâbiiyet değiştirerek 1923'ün ötesine geçtiler. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
