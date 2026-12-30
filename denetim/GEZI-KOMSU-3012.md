@@ -30,3 +30,8 @@ Açık: 002-005 ve m-025069/025070/010818/010819/010820 aynı olay (1526-10-23),
 Düzeltildi: 024 okura görünen kaynak notu · 025 Linz Barışı 16.09 -> 16.12.1645 · 031 kamera Erdel.
 Açık: 030 Erdel 9 Mayıs 1688'de haritada hâlâ Osmanlı'ya tabi (veri kararı).
 
+## Habsburg 034-060 (bakılan 60/60)
+Düzeltildi: 049, 056 okura görünen kaynak notu · 038, 059 kamera Brüksel.
+Gerçek çıkmadı: 047-049 Rumburk/Hrádek verisi Avusturya (boya eski koşudan; koşuda bakılacak).
+Açık: 054/055 Galiçya'da Tarnów, Rzeszów için yerleşim noktası yok (veri işi), Zamość dilimi 1795'te başlıyor (aşağıda) · mükerrer: 034/035, 040/041, 044-046, 057/058 (birleştirme kararı) · 052 Aachen yer tutucu gün · 036, 039, 047 şüpheli.
+

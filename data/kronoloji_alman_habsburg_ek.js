@@ -30,7 +30,7 @@ window.KRONOLOJI_ALMAN_HABSBURG_EK = [
 
 { kimlik:"m-038902","toprak":false,  t:"1743-05-12", devlet:"habsburg", b:"Maria Theresia'nın Bohemya'da kraliyet gücünü sembolik olarak üstlenmesi (Prag taç töreni)", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Prag",
   etiket:["siyaset","konu-siyasi"],
-  d:"12 Mayıs 1743'te Maria Theresia Bohemya'da sembolik olarak kraliyet gücünü üstlendi; kaynak, Bohemya tahtına çıkan ilk kadın olduğunu belirtir.",
+  d:"12 Mayıs 1743'te Maria Theresia Bohemya'da sembolik olarak kraliyet gücünü üstlendi; Bohemya tahtına çıkan ilk kadındı.",
   kaynak:"AÇILDI/OKUNDU: Benedek M. Varga, 'Making Maria Theresia \"King of Hungary\"', The Historical Journal 64/2 (2021) (cambridge.org/core/product/35CFFEAFC1B912F569A04CB1EECA29A5/core-reader) — 'On 12 May 1743, she symbolically assumed royal power in Bohemia, where she was the first woman to ascend the throne'",
   ic_not:"Makale 'taç' sözcüğünü değil 'symbolically assumed royal power' ifadesini kullanır; başlıkta 'taç töreni' bu yüzden parantez içindedir ve Maur'un makale başlığına (Zeitschrift Bohemia, '12. 5. 1743 ... Korunovace') dayanır. Maur'un metni okunamadı (PDF sıkıştırılmış). Tek okunan kaynak Varga." },
 
