@@ -2244,3 +2244,7 @@ TDV suleyman-i (depodaki alıntı): Osmanlılar krallığı tâbi olması kaydı
 ## Ç-MAC-3012-BAC — Baç Osmanlı'ya 1529'da mı 1542-43'te mi geçti (30 Aralık 2026, MAC Opus)
 
 Pfeiffer 2017 aktarır: Reiszig, Szentkláray, Csorba, Zirojević 1529 (dayanak: 23 Ocak 1529'da gelen haber) · Vass 1541 · Szakály ve Hegyi 1542 sonbaharı - 1543 ilkbaharı (Osmanlı defterleri); 1529 tarihli casus raporu Baç'ı saymaz. Seçilen: 1543-01-01 (aralığın içinden, beyanlı); 1529 yalnız Ferdinand'ın kaybı olarak yazıldı.
+
+## Ç-MAC-3012-OSEK — Ösek ne zaman kalıcı Osmanlı oldu: 1526, 1529, 1530, 1532 (30 Aralık 2026, MAC Opus)
+
+Evliya 1526 (H. 932; Dávid güvenmez) · Pfeiffer 2017: 1526'da garnizon bırakılmadı, 1527 ilkbaharında boş · Peçevî H. 936 (5 Eylül 1529 - 24 Ağustos 1530) · Szakály: tahkimat 1530 ilkbaharında bitti (20 Mayıs 1530'dan önceki mektup) · Hegyi 1999: «1529'da ya da 1532'de». Seçilen: 1530-05-20 (en geç gün, beyanlı); Peçevî ile mektup birbirinden bağımsızdır, 1532 için gerekçe okunmadı.
