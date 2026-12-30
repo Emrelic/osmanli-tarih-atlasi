@@ -18713,37 +18713,70 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
 }
 
 // KAMERA-LEJANT-3112 — olay yeri lejantın ya da haritaya binen yan panelin altında kalmasın.
-// İşgal ve isyan lejantı görünen alana göre dolar: varış çerçevesindeki içerik gizli bir kutuda BİR KEZ
-// ölçülür ve boyu saklanır; ekrandaki lejanta dokunulmaz. Zoom ve uçuş süresi değişmez.
+// İşgal ve isyan lejantı görünen alana göre dolar. Günün bütün SATIRLARI madde başına tek düzen
+// hesabında ölçülüp saklanır; bir çerçevedeki kutunun boyu satırlardan toplanır, ekrandaki lejanta
+// dokunulmaz. Zoom ve uçuş süresi değişmez.
 var ORTU_PAY = 16;                       // olay işaretinin yarıçapı + biraz boşluk (px)
-var _lejantBoy = { en: 0, n: 0, boy: {} };
-function _lejantOlc(kap) {               // madde başına bir kez: panel ve içeriği güne bağlı lejantlar
-  var k = harita.getContainer(), kr = k.getBoundingClientRect(), O = { W: kap.width, H: kap.height, kutu: {}, panel: null };
-  if (_lejantBoy.en !== k.clientWidth || _lejantBoy.n > 400) _lejantBoy = { en: k.clientWidth, n: 0, boy: {} };
-  LEJANT_YIGIN.forEach(function (id) {
-    var e = document.getElementById(id);
-    if (e && e.innerHTML && e.offsetHeight) O.kutu[id] = [e.offsetLeft, e.offsetWidth, e.offsetHeight];
+var _satirBoy = { en: 0, n: 0, boy: {} };
+function _lejantIcerik(sinir) {
+  return { "isgal-lejant": _isgalIcerik(_isgalGunluk || [], sinir), "isyan-lejant": _isyanIcerik(ISYAN.fs || [], sinir) };
+}
+// Kutunun ölçülecek parçaları: yalnız başlık, sonra başlık + tek satır (satırın payı = fark).
+function _lejantParca(id, html) {
+  var b = html.indexOf("</b>") + 4, bas = html.slice(0, b);
+  return !html ? [] : [bas].concat(html.slice(b).split("</span>").filter(Boolean).map(function (x) {
+    return bas + x + "</span>";
+  })).map(function (x) { return { id: id, ic: x, ad: id + x }; });
+}
+function _satirOlc(parcalar, oku) {      // eksik satırlar + `oku` aynı düzen hesabında
+  var kap = harita.getContainer(), yeni = {};
+  parcalar.forEach(function (p) {
+    if (_satirBoy.boy[p.ad] || yeni[p.ad]) return;
+    var e = yeni[p.ad] = document.createElement("div");
+    e.className = "devir-lejant " + p.id; e.style.visibility = "hidden"; e.innerHTML = p.ic;
+    kap.appendChild(e);
   });
-  if (yanpanelOrtusu()) {
-    var r = document.getElementById("yanpanel").getBoundingClientRect();
+  Object.keys(yeni).forEach(function (ad) {
+    var e = yeni[ad], r = e.getBoundingClientRect();
+    _satirBoy.boy[ad] = [e.offsetLeft, r.width, r.height]; _satirBoy.n++;
+  });
+  if (oku) oku();
+  Object.keys(yeni).forEach(function (ad) { yeni[ad].remove(); });
+}
+function _lejantOlc(kap) {
+  var k = harita.getContainer(), O = { W: kap.width, H: kap.height, kutu: {}, panel: null };
+  if (_satirBoy.en !== kap.width || _satirBoy.n > 2000) _satirBoy = { en: kap.width, n: 0, boy: {} };
+  var hepsi = _lejantIcerik({ getWest: function () { return -540; }, getEast: function () { return 540; },
+                              getSouth: function () { return -90; }, getNorth: function () { return 90; } });
+  var P = [];
+  Object.keys(hepsi).forEach(function (id) { P = P.concat(_lejantParca(id, hepsi[id])); });
+  _satirOlc(P, function () {
+    LEJANT_YIGIN.forEach(function (id) {
+      var e = id in hepsi ? null : document.getElementById(id);
+      if (e && e.innerHTML && e.offsetHeight) O.kutu[id] = [e.offsetLeft, e.offsetWidth, e.offsetHeight];
+    });
+    if (!yanpanelOrtusu()) return;
+    var r = document.getElementById("yanpanel").getBoundingClientRect(), kr = k.getBoundingClientRect();
     O.panel = [r.left - kr.left, r.top - kr.top, r.right - kr.left, r.bottom - kr.top];
-  }
+  });
   return O;
 }
 function _ortuKutulari(O, sinir) {
-  var ic = { "isgal-lejant": _isgalIcerik(_isgalGunluk || [], sinir), "isyan-lejant": _isyanIcerik(ISYAN.fs || [], sinir) };
-  var yeni = Object.keys(ic).filter(function (id) { return ic[id] && !_lejantBoy.boy[id + ic[id]]; }).map(function (id) {
-    var e = document.createElement("div");
-    e.className = "devir-lejant " + id; e.style.visibility = "hidden"; e.innerHTML = ic[id];
-    harita.getContainer().appendChild(e);
-    return [id + ic[id], e];
-  });
-  yeni.forEach(function (y) { _lejantBoy.boy[y[0]] = [y[1].offsetLeft, y[1].offsetWidth, y[1].offsetHeight]; _lejantBoy.n++; });
-  yeni.forEach(function (y) { y[1].remove(); });
-  var L = [], alt = 34;                   // yığın düzeni: `lejantYerlestir`
+  var ic = _lejantIcerik(sinir), L = [], alt = 34;       // yığın düzeni: `lejantYerlestir`
   function ekle(a, b, c, d) { L.push([a - ORTU_PAY, b - ORTU_PAY, c + ORTU_PAY, d + ORTU_PAY]); }
   LEJANT_YIGIN.forEach(function (id) {
-    var b = id in ic ? (ic[id] ? _lejantBoy.boy[id + ic[id]] : null) : O.kutu[id];
+    var b = O.kutu[id];
+    if (id in ic) {
+      var P = _lejantParca(id, ic[id]);
+      if (!P.length) return;
+      _satirOlc(P);                                       // olağan durumda hepsi saklıdır
+      var bas = _satirBoy.boy[P[0].ad];
+      b = [bas[0], bas[1], bas[2]];
+      P.slice(1).forEach(function (p) {
+        var q = _satirBoy.boy[p.ad];
+        b[1] = Math.max(b[1], q[1]); b[2] += q[2] - bas[2];
+      });
+    }
     if (!b || !b[2]) return;
     ekle(b[0], O.H - alt - b[2], b[0] + b[1], O.H - alt);
     alt += b[2] + 8;
