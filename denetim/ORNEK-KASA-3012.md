@@ -215,3 +215,53 @@ Kaynaklar curl ile indirilip metninden okundu; London Gazette sayfa görüntüs�
 | 14 | m-030455 · 1960-08-05 Yukarı Volta | Digithèque MJP | **VAR.** |
 
 Sayılar: VAR 13 · YANLIŞ 1 · BEYANLI 0 · BEYANSIZ 0 · AÇILAMADI 0. YANLIŞ+BEYANSIZ = 1 → **birleşebilir** (e7a6d665f için).
+
+## Dördüncü örneklem: gezi-afrika-3012 yeni aralığı (tohum 30122026, 14 + 4 kayıt)
+
+Aralık: f4288136a..d3a807b3b (Bölüm 1) ve 886ce9d68 (Bölüm 2). Havuz: **35 kayıt** (yeni ya da sahiplik/kaynak/madde metni
+değişen; yalnız kamera değişimi sayılmadı): komşudan devralmalı yeni nokta 29, öteki 6 (m-945118, Kolvezi, Mindelo,
+Espargos, Donkorkrom, Begoro; defterdeki «31 kapsama noktası» = 29 + Donkorkrom, Begoro). Tabakalı, oransal:
+12 devralmalı + 2 öteki (mulberry32 + Fisher-Yates). Kaynaklar 30.12.2026'da indirilip metninden okundu
+(D:\atlas-gecici\kasa-3012\ornek4). TDV'ye istek yok, 403 dolanılmadı, veri düzeltilmedi.
+
+### Bölüm 1 (14 kayıt)
+
+| # | Kayıt · devralınan komşu | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Yelwa (Yauri) · Sokoto | history.state.gov/countries/nigeria | **BEYANLI.** 1.10.1960 var; 15.3.1903 yalnız Sokoto'nun TDV dayanağı (açılmadı). |
+| 2 | Chiredzi · Gvanda | Hansard HL 17.12.1963; history.state.gov/countries/zimbabwe; Zimbabwe Act 1979 s.1 | **BEYANLI.** 31.12.1963 ve 18.4.1980 var. |
+| 3 | Beitbridge · Gvanda | aynı | **BEYANLI.** |
+| 4 | Pweto · Kalemie | history.state.gov (cfs, drc) | **BEYANLI.** 15.11.1908, 30.6.1960 var. Katanga ayrılığı (1960-63) yok ve beyan edilmemiş; o yıllarda Pweto'nun kimde olduğu **ölçülmedi**. |
+| 5 | Kinşasa · Kalemie | aynı | **BEYANLI.** Komşu ~1500 km; «abi merkez» bağı değil, ama devlet ve günler doğru. |
+| 6 | Rutenga · Gvanda | 2 numara ile aynı | **BEYANLI.** |
+| 7 | Mecula · Mvembe (Mataka) | history.state.gov/countries/mozambique | **BEYANLI.** 25.6.1975 var; 20.9.1974 kaynakları açılmadı (frelimo PDF bozuk yönlendirme, uca.edu 404). |
+| 8 | Kolda · Sedhiou/Velingara | history.state.gov/countries/mali, senegal | **YANLIŞ.** Kayıt 20.8.1960'a dek fransa-cumhuriyet; Mali Federasyonu (Senegal dahil) Fransa'dan **20.6.1960**'ta bağımsız, Senegal 20.8.1960'ta federasyondan ayrıldı. Doğrusu: 1960-06-20 – 1960-08-20 mali-federasyonu (atlasın Dakar kaydı böyle). |
+| 9 | Mbanza-Ngungu · Kalemie | history.state.gov (cfs, drc) | **BEYANLI** (5 numara gibi). |
+| 10 | Furancungo · Tete | history.state.gov/countries/mozambique | **BEYANLI.** Komşunun 1531-1974 diliminde kaynak hiç yok (kayıt söylüyor); 11.6.1891 komşudan gelmiyor, okunmadı. |
+| 11 | Bounkiling · Sedhiou/Velingara | 8 numara | **YANLIŞ** (aynı). |
+| 12 | Médina-Yorofoula · Sedhiou/Velingara | 8 numara | **YANLIŞ** (aynı). |
+| 13 | Kolvezi (Katanga 1960-63) | FRUS 1961-63 XX d411, d413; history.state.gov drc | **VAR.** 30.6.1960 ve 14.1.1963 var; 11.7.1960 künyeden devralma, beyanlı. |
+| 14 | Espargos (Sal) | Avalon, Tordesillas | **BEYANLI.** 7.6.1494 ve hat var; ada adı yok. |
+
+Sayılar: VAR 1 · YANLIŞ 3 · BEYANLI 10 · BEYANSIZ 0 · AÇILAMADI 0.
+
+### Bölüm 2 (886ce9d68, 4 kayıt)
+
+| # | Kayıt | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Uganda 1896-06-30 (m-945114) | London Gazette 26755 s.3853 (PDF) | **VAR.** Toro/Nkore adı geçmez (`ic_not` beyanlı). |
+| 2 | Madagaskar 1895-10-01 / 1896-08-06 (m-945115, m-945116) | FRUS 1896 d90, d107; Digithèque MJP; Persée (OCR) | **VAR.** `d`deki «28 Şubat 1897 kaldırıldı» cümlesi gösterilen kaynaklarda okunmadı. |
+| 3 | Salisbury 1890-09-12 (m-945117) | Mataga tezi (UCT), Figure 3 ve s.57-58 | **VAR.** |
+| 4 | Kumasi 1896-01-20 (yerleşim dilimi) | HC Deb 19.6.1896 cc1440-1; HC Deb 28.1.1897 cc678-9 | **BEYANSIZ.** Alıntılanan 20 Ocak cümlesi savaş şefinin Ansah'ların cezalandırılmasını istemesini ve valinin cevabını tarihliyor; işgali/boyun eğmeyi değil (kayıttaki «...» bunu gizliyor). 1897 metninde gün yok. Gün büyük olasılıkla doğru (m-016510: 17 Ocak giriş, 20 Ocak boyun eğme), ama gösterilen kaynak taşımıyor. |
+
+Sayılar: VAR 3 · YANLIŞ 0 · BEYANLI 0 · BEYANSIZ 1 · AÇILAMADI 0.
+
+### Hüküm
+
+YANLIŞ+BEYANSIZ = 4 (3 + 1) → **birleşemez** (d3a807b3b için). Üç YANLIŞ tek kökten: Sedhiou/Velingara zincirinde
+1960-06-20 – 08-20 dilimi eksik; dalda aynı kalıp `t:1960-08-20, fransa-cumhuriyet` 9 yerde (6'sı `main`de de var).
+Bu dilim üç yeni noktaya ve komşularına eklenince Bölüm 1'de YANLIŞ kalmaz.
+
+Ek: Chiredzi/Beitbridge/Rutenga `kaynak:`ı komşunun iç notunu («YANLIŞ SAHİP ... [ONERI] ... TDV ... id ingiltere →
+ingiliz-guney-rodezya») aynen kopyalamış; 1965-1979 dilimlerinin komşuda dayanağı Britannica (yasak kaynak), kopyada
+«ansiklopedi düzeyinde» diye yazılmış (zincirleme devralma).
