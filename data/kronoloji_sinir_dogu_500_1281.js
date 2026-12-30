@@ -1008,7 +1008,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  { "kimlik":"m-003970","toprak":true, 
-  "t": "0982-01-01", "kaynak": "Song shi juan 485 (Wikisource metin kopyası) (https://zh.wikisource.org/wiki/宋史/卷485) — «繼捧立，以太平興國七年率族人入朝 | NOT: Taiping xingguo 7 = 982; Zhonghua 1977 künyesi doğrulanamadı» (KASA SALI kuyruğu 6; KASA PAZAR 4 Kasım 2026)",
+  "t": "0982-01-01", 
   "devlet": "xiazhou-dangxiang",
   "taraflar": [
    "song",
@@ -1027,7 +1027,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "ic_not_ham_d":"Dangxiang yöneticisi Li Jipeng akrabalarıyla Song başkentine gelip Yin–Xia bölgesindeki yönetimi bıraktı; Song Xiazhou’ya doğrudan vali (zhi Xiazhou) atadı. Li Jiqian ayaklanmaya başladı. (Xiazhou (Tongwancheng) sahibi xiazhou-dangxiang → song)", "d": "Dangxiang yöneticisi Li Jipeng akrabalarıyla Song başkentine gelip Yin–Xia bölgesindeki yönetimi bıraktı; Song Xiazhou’ya doğrudan vali (zhi Xiazhou) atadı. Li Jiqian ayaklanmaya başladı. (Xiazhou (Tongwancheng) sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → song)",
-  "kaynak": "Song shi, juan 485 (zh.wikisource.org/wiki/宋史/卷485; okundu): «繼捧立，以太平興國七年率族人入朝。…遂曲赦銀、夏管內。»; «太平興國八年，知夏州尹憲與都巡檢曹光實偵知，夜襲破之»",
+  "kaynak":"Song shi juan 485 (Wikisource metin kopyası) (https://zh.wikisource.org/wiki/宋史/卷485) — «繼捧立，以太平興國七年率族人入朝 | NOT: Taiping xingguo 7 = 982; Zhonghua 1977 künyesi doğrulanamadı» (KASA SALI kuyruğu 6; KASA PAZAR 4 Kasım 2026) · Song shi, juan 485 (zh.wikisource.org/wiki/宋史/卷485; okundu): «繼捧立，以太平興國七年率族人入朝。…遂曲赦銀、夏管內。»; «太平興國八年，知夏州尹憲與都巡檢曹光實偵知，夜襲破之»",
   "gun": "982 (Taiping Xingguo 7) — ay/gün yok",
   "kesinlik": "yil",
   "ic_not": "Taiping Xingguo 7 = 982; ay/gün yok.",
@@ -2147,7 +2147,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: Samguk sagi Hyoso 3 (694) 'Songak ve Ugeum kalelerini inşa etti' der; mülkiyeti açıkça 'ilhak' diye yazmaz. Silla'nın 676-694 arası fiilî denetimi kaynakta yok. Gün yok: yıl."
  },
  { "kimlik":"m-001670","toprak":true, 
-  "t": "0532-01-01", "kaynak": "Samguk sagi, Silla bongi (Beopheung 19), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권04) — «十九年，金官國主金仇亥，與妃及三子…以國帑寶物來降 | NOT: sayfa başlığı 19년(532년); Shultz çevirisi künyesi doğrulanmadı» (KASA SALI kuyruğu 7; KASA PAZAR 4 Kasım 2026)",
+  "t": "0532-01-01", 
   "devlet": "silla",
   "taraflar": [
    "silla",
@@ -2166,7 +2166,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "Gimhae Gaya Konfederasyonu'dan Silla'e geçti. Geumgwan Gaya kralı Gu-hyeong Silla'ya teslim oldu; Gimhae Gaya'dan Silla'ya geçti.",
-  "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «十九年，金官國主金仇亥，與妃及三子，長曰奴宗，仲曰武德，季曰武力，以國帑寶物來降。王禮待之，授位上等，以本國爲食邑。» · Goryeosa (Jeong Inji vd.) 卷五十七 (zh.wikisource.org/wiki/高麗史/卷五十七, okundu): «新羅法興王，旣受降，待以客禮，以其國爲食邑，號金官郡。»",
+  "kaynak":"Samguk sagi, Silla bongi (Beopheung 19), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권04) — «十九年，金官國主金仇亥，與妃及三子…以國帑寶物來降 | NOT: sayfa başlığı 19년(532년); Shultz çevirisi künyesi doğrulanmadı» (KASA SALI kuyruğu 7; KASA PAZAR 4 Kasım 2026) · Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «十九年，金官國主金仇亥，與妃及三子，長曰奴宗，仲曰武德，季曰武力，以國帑寶物來降。王禮待之，授位上等，以本國爲食邑。» · Goryeosa (Jeong Inji vd.) 卷五十七 (zh.wikisource.org/wiki/高麗史/卷五十七, okundu): «新羅法興王，旣受降，待以客禮，以其國爲食邑，號金官郡。»",
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -2223,7 +2223,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil"
  },
  { "kimlik":"m-001705","toprak":true, 
-  "t": "0538-01-01", "kaynak": "Samguk sagi, Baekje bongi (Seong 16), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권26/성왕) — «十六年 春 移都於泗沘 一名所夫里 國號南扶餘 | NOT: sayfa başlığı 16년(538년); Best 2007 sayfası doğrulanmadı» (KASA SALI kuyruğu 9; KASA PAZAR 4 Kasım 2026)",
+  "t": "0538-01-01", 
   "devlet": "baekje",
   "taraflar": [
    "baekje"
@@ -2241,7 +2241,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "Sabi (Buyeo) Baekje hâkimiyetine girdi. Kral Seong başkenti Ungjin'den Sabi'ye taşıdı, ülke adını Nambuyeo yaptı.",
-  "kaynak": "Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «十六年，春，移都於泗沘，國號南扶餘。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «百濟聖王，自熊川，來都之，號南扶餘。»",
+  "kaynak":"Samguk sagi, Baekje bongi (Seong 16), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권26/성왕) — «十六年 春 移都於泗沘 一名所夫里 國號南扶餘 | NOT: sayfa başlığı 16년(538년); Best 2007 sayfası doğrulanmadı» (KASA SALI kuyruğu 9; KASA PAZAR 4 Kasım 2026) · Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «十六年，春，移都於泗沘，國號南扶餘。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «百濟聖王，自熊川，來都之，號南扶餘。»",
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -2354,7 +2354,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙辰 -> Jülyen 1273-07-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-07-28"
  },
  { "kimlik":"m-007496","toprak":true, 
-  "t": "1270-09-05", "kaynak": "Jeong Inji vd., Goryeosa juan 26 (Wonjong 11. yıl) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); karşılaştırma: Encyclopedia of Korean Culture (encykorea.aks.ac.kr) 'Sambyeolcho hangjaeng' (https://zh.wikisource.org/wiki/高麗史/卷二十六) — «「丙戌，三別抄入據珍島，侵掠州郡。」 ; ay başı: 「八月戊辰朔」» (KASA SALI kuyruğu 56; KASA PAZAR 4 Kasım 2026)",
+  "t": "1270-09-05", 
   "devlet": "sambyeolcho-rejimi",
   "taraflar": [
    "sambyeolcho-rejimi",
@@ -2373,7 +2373,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "Samseongbyeolcho Jindo adasına yerleşti.",
-  "kaynak": "Goryeosa j.26 Wonjong 11 — zh.wikisource.org/wiki/高麗史/卷二十六 (okundu): «八月戊辰朔，…丙戌，三別抄入據珍島，侵掠州郡。»",
+  "kaynak":"Jeong Inji vd., Goryeosa juan 26 (Wonjong 11. yıl) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); karşılaştırma: Encyclopedia of Korean Culture (encykorea.aks.ac.kr) 'Sambyeolcho hangjaeng' (https://zh.wikisource.org/wiki/高麗史/卷二十六) — «「丙戌，三別抄入據珍島，侵掠州郡。」 ; ay başı: 「八月戊辰朔」» (KASA SALI kuyruğu 56; KASA PAZAR 4 Kasım 2026) · Goryeosa j.26 Wonjong 11 — zh.wikisource.org/wiki/高麗史/卷二十六 (okundu): «八月戊辰朔，…丙戌，三別抄入據珍島，侵掠州郡。»",
   "gun": "Wonjong 11. yıl 8. ay 丙戌",
   "kesinlik": "gun",
   "sinir_id": [],

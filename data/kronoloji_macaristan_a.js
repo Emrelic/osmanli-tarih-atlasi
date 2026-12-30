@@ -45,12 +45,12 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"EB1911 (en.wikisource), 'Bela IV.': \"Bela died on the 3rd of May 1270 in his sixty-fourth year\"",
   ic_not:"Tek kaynak (EB1911), günü açıkça veriyor. Doğum yılı çıkarımı yazılmadı; 'sixty-fourth year' EB ifadesidir. Atlasta LoC'nin verdiği hüküm yılları (1235-79) ile EB ölüm yılı 1270 çelişir: LoC 'Bela IV (1235-79)' yazar ama bu yazım hatalı olabilir; EB 1270 der — hakem aşamasında ikinci kaynak okunmadı, EB'nin açık günü esas alındı." },
 
-{ taraflar: ["macaristan"], kimlik:"m-038541","toprak":true,  t:"1346-07-01", b:"Zadar Muharebesi — I. Lajos Venedik'e yenildi, şehir kaybedildi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+{ taraflar: ["macaristan"], kimlik:"m-038541","toprak":false,  t:"1346-07-01", b:"Zadar önünde bastida muharebesi — I. Lajos Venedik’e yenildi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["dalmacya","venedik","anjou"],
-  yer_id:"",
-  d:"Zadar şehri Macaristan'ın himayesine girince Venedikliler kuşattı. I. Lajos şehir surları dibinde savaştı ama yenildi ve şehri Cumhuriyet'e bırakmak zorunda kaldı. Dalmaçya mücadelesi 1358 Zadar Antlaşması'na kadar sürdü.",
-  kaynak:"KISMEN: «ANŽUVINCI», Hrvatski biografski leksikon, https://hbl.lzmk.hr/clanak/787: «Borba za Zadar 1345–1346. završila je Ludovikovim porazom pred Zadrom 1346» (30.12.2026 okundu); yılı taşır · 1 Temmuz için önceki atıf: EB1911, 'Louis I. of Hungary'",
-  ic_not:"VIKI2-3012: 1 Temmuz günü okunan akademik kaynakta yok. || ONCEKI: Tek kaynak, gün açık. Atlasta 1358-02-18 Zadar Antlaşması var; bu madde öncül kayıp." },
+  yer_id:"Zadar (Zara)",
+  d:"Venedik’e karşı ayaklanan Zadar Ağustos 1345’ten beri kuşatma altındaydı. Macar Kralı I. Lajos Haziran 1346’da ordusuyla yardıma geldi ve Zadarlılarla birlikte Venediklilerin şehir önündeki büyük kalesine (bastida) saldırdı. 1 Temmuz 1346’daki saldırı başarısız oldu. Şehir 21 Aralık’a kadar direndi.",
+  kaynak:"S. Begonja, «Srednjovjekovno djelo Obsidio Iadrensis…», Povijesni prilozi 47 (2014) 81-141 (hrcak.srce.hr/file/193838, okundu 30.12.2026), s. 104: 1 Temmuz 1346 muharebesi · «ANŽUVINCI», Hrvatski biografski leksikon (hbl.lzmk.hr/clanak/787): «Ludovikovim porazom pred Zadrom 1346» (yıl)",
+  ic_not:"1 Temmuz günü artık hakemli kaynaktadır (eski not «akademik kaynakta yok» diyordu). «Şehir kaybedildi» ifadesi kaldırıldı: teslim 21 Aralık 1346’dır (m-969002) · DUZELT-MACAR-3112" },
 
 { taraflar: ["macaristan"], kimlik:"m-038556","toprak":false,  t:"1382-09-17", b:"Maria Macaristan kraliçesi olarak taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["hukumdar","anjou","veraset"],

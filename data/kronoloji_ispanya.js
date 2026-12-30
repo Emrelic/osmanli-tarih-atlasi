@@ -119,10 +119,10 @@ window.KRONOLOJI_ISPANYA = [
   d:"Papa IV. Sixtus'un fermanıyla, Kastilya tacına bağlı ama doğrudan krallık denetiminde çalışan Engizisyon kuruldu; ilk mahkeme 1480'de Sevilla'da göreve başladı. Kurum, sonraki üç asır boyunca dinî birlik ve siyasî denetimin başlıca aracı oldu ve 1834'e dek (ara kesintilerle) yürürlükte kaldı.",
   kaynak:"standart akademik kaynak (Kamen, The Spanish Inquisition: A Historical Revision)" },
 
-{ kimlik:"m-010064", odak_yer:["Toledo","Zaragoza","Barselona"], t:"1479-01-19", b:"Kastilya ile Aragon tacları fiilen birleşti", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"",
+{ kimlik:"m-010064", "gun":"19 Ocak 1479 (II. Juan'ın ölümü)", "toprak":true, "taraflar":["aragon","kastilya","ispanya"], "ic_not_birlesim":"IBERYA-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-010069 1479-01-19 «II. Fernando Aragon tahtına çıkar: Kastilya ile Aragon'un birleşmesiyle İspanya» (kronoloji_cok_senkron_0930.js); metni: «Aragon Kralı II. Juan'ın ölümüyle oğlu Fernando Aragon tahtına geçti. Eşi I. Isabel'in Kastilya kraliçesi olmasıyla iki taç aynı hükümdar çiftinde birleşti; birleşik İspanya monarşisinin başlangıcı bu tarih sayılır.»; kaynağı: J. H. Elliott, Imperial Spain 1469–1716 (London 1963)", odak_yer:["Toledo","Zaragoza","Barselona"], t:"1479-01-19", b:"Kastilya ile Aragon tacları fiilen birleşti", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"Barselona",
   etiket:["hanedan","antlasma","konu-siyasi","konu-diplomasi","konu-hanedan"],
-  d:"Fernando'nun babası II. Juan'ın ölümüyle Aragon tahtına çıkması, İsabel'in zaten hüküm sürdüğü Kastilya ile tacı aynı çiftin elinde birleştirdi. İki krallık ayrı kurumlarını (Cortes, para birimi, hukuk) korudu; birlik kişisel/hanedan temelliydi, tam idari birleşme 18. yüzyıl Nueva Planta kararnamelerini bekleyecekti.",
-  kaynak:"gün: DBE (Real Academia de la Historia), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» (https://dbe.rah.es/biografias/10845/juan-ii-de-aragon-y-de-navarra); Gran Enciclopèdia Catalana aynı · standart akademik kaynak (Elliott)",
+  d:"Fernando'nun babası II. Juan'ın ölümüyle Aragon tahtına çıkması, İsabel'in zaten hüküm sürdüğü Kastilya ile tacı aynı çiftin elinde birleştirdi. İki krallık ayrı kurumlarını (Cortes, para birimi, hukuk) korudu; birlik kişisel/hanedan temelliydi, tam idari birleşme 18. yüzyıl Nueva Planta kararnamelerini bekleyecekti. Birleşik İspanya monarşisinin başlangıcı bu tarih sayılır.",
+  kaynak:"gün: DBE (Real Academia de la Historia), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» (https://dbe.rah.es/biografias/10845/juan-ii-de-aragon-y-de-navarra); Gran Enciclopèdia Catalana aynı · standart akademik kaynak (Elliott) · J. H. Elliott, Imperial Spain 1469–1716 (London 1963)",
   ic_not_t:"gün 14 Ekim 2026 Emre kararıyla DBE'ye göre düzeltildi (eski: 1479-01-20, künyelerden devralınmıştı; o gün yalnız Vikipedi'de)", kapsam_genis:true },
 
 { kimlik:"m-010220","toprak":true,  t:"1492-01-02", b:"Gırnata'nın düşüşü — Endülüs'te sekiz asırlık İslâm hâkimiyeti sona erdi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Granada",
@@ -150,7 +150,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Colón'un filosu bugünkü Bahamalar'da bir adaya (San Salvador) ayak bastı; Avrupa ile Amerika kıtası arasında kalıcı bir temas ilk kez kuruldu. Bu olay, sonraki üç asırda İspanyol dünya imparatorluğunun ve küresel gümüş/kölelik ekonomisinin başlangıç noktası oldu.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New) — dünya tarihinin dönüm noktalarından, `dunya:5` ölçütü \"çağ açan\" tanımına birebir uyuyor", yer_kon:[24.0125,-74.4759] },
 
-{ kimlik:"m-010215","toprak":false,  t:"1492-01-01", b:"Nebrija'nın Kastilya Dilbilgisi'nin yayımlanması", tur:"bilim", onem:3, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-010215","toprak":false,  t:"1492-01-01", b:"Nebrija'nın Kastilya Dilbilgisi'nin yayımlanması", tur:"bilim", onem:3, dunya:3, kapsam:"ic", 
   etiket:["bilim","kultur","konu-bilim","konu-kultur"],
   d:"Antonio de Nebrija'nın *Gramática de la lengua castellana*'sı, modern bir Avrupa halk dilinin ilk sistemli dilbilgisi kitabı olarak Gırnata'nın düşüşüyle aynı yıl basıldı. Nebrija, kraliçeye sunumunda dilin \"imparatorluğun arkadaşı\" olduğunu yazdı — Kastilyanca'nın yeni fethedilen topraklarda idarî dil olacağının ilk işaretiydi.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, kültür bölümü)", yer_id:"Salamanca" },
@@ -185,7 +185,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"İsabel'in ölümü Kastilya'da bir veraset krizine yol açtı; kızı Juana (\"la Loca\") akıl sağlığı tartışmalı olduğundan tahtın fiilî denetimi önce kocası Felipe'ye, onun 1506'da ölümüyle babası Fernando'ya geçti. Bu geçiş dönemi, 1516'da torunları Şarlken'in her iki tacı da devralmasının zeminini hazırladı.",
   kaynak:"standart akademik kaynak (Kamen)", yer_kon:[41.3081,-4.9152] },
 
-{ kimlik:"m-010529","toprak":true,  t:"1512-07-25", b:"Navarra'nın güney (İber) kısmı İspanya'ya ilhak edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010529","toprak":true,  t:"1512-07-25", b:"Navarra'nın güney (İber) kısmı İspanya'ya ilhak edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", 
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Fernando, Papa'nın aforoz tehdidini gerekçe göstererek Navarra Krallığı'nın güney (bugünkü İspanyol) kısmını işgal edip Kastilya'ya kattı; kuzeydeki Béarn/Fransız kolu 1620'ye dek ayrı sürdü.", ic_not_d:"`data/devletler.js`teki `navarra` künyesinin `t:` alanı zaten bu tarihi taşıyordu.",
   kaynak:"Mª Isabel Ostolaza Elizondo, 'La expedición de documentos reales en Navarra tras la conquista e incorporación a Castilla' (Huarte de San Juan. Geografía e Historia, Univ. Pública de Navarra), https://revista-hsj-historia.unavarra.es/article/download/3267/3763/8548 (19.12.2026 okundu). Kaynağın verdiği: 25 Temmuz 1512 (Pamplona'nın teslimi)", yer_id:"Pamplona" },
@@ -204,7 +204,7 @@ window.KRONOLOJI_ISPANYA = [
 // II. ŞARLKEN (I. CARLOS) DÖNEMİ — İMPARATORLUK VE FETİH (1516-1556)
 // ───────────────────────────────────────────────────────────────────
 
-{ kimlik:"m-010688","toprak":false,  t:"1519-06-28", b:"Şarlken, Kutsal Roma İmparatoru seçildi", tur:"hanedan", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010688","toprak":false,  t:"1519-06-28", b:"Şarlken, Kutsal Roma İmparatoru seçildi", tur:"hanedan", onem:5, dunya:4, kapsam:"dis", 
   etiket:["hanedan","diplomasi","konu-diplomasi","konu-hanedan"],
   d:"Frankfurt'taki seçmenler kurulu, Fransa kralı I. François'ya karşı İspanya kralı Şarlken'i imparator seçti; böylece İspanya, Almanya, Hollanda, Burgonya ve İtalya'nın büyük kısmını kapsayan bir kişisel birliğin merkezi oldu. Seçim, Şarlken'in İspanya'dan uzun süre uzak kalmasına ve ağır vergi taleplerine yol açarak Comuneros isyanını tetikledi.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_id:"Frankfurt" },
@@ -249,7 +249,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Şarlken'in halası Margaret ile François'nın annesi Louise arasında müzakere edilen antlaşma, İtalyan Savaşları'nın bu safhasını geçici olarak durdurdu ve Şarlken'in İtalya'daki üstünlüğünü tanıdı. Antlaşma Şarlken'e 1530'da Bologna'da imparator tacını giyme fırsatı verdi.",
   kaynak:"standart akademik kaynak (Kamen)", yer_kon:[50.1763,3.2351] },
 
-{ kimlik:"m-010908","toprak":false,  t:"1532-11-16", b:"Atahualpa'nın Cajamarca'da esir alınması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010908","toprak":false,  t:"1532-11-16", b:"Atahualpa'nın Cajamarca'da esir alınması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", 
   etiket:["askeri","toprak-kazanc","kesif","konu-askeri","konu-kesif"],
   d:"Francisco Pizarro'nun küçük müfrezesi, İnka İmparatoru Atahualpa'yı bir tuzakla Cajamarca'da yakaladı; on binlerce koruma yanındayken imparatorun ele geçirilmesi İnka devlet aygıtını felç etti. Fidye olarak muazzam miktarda altın-gümüş toplanmasına rağmen Atahualpa dokuz ay sonra idam edildi.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_id:"Cajamarca" },
@@ -260,10 +260,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Osmanlı donanmasının komutanı Barbaros Hayreddin Paşa, Hafsî hükümdarını tahttan indirip Tunus'u ele geçirdi; bu, Şarlken için İspanya'nın Kuzey Afrika kıyısındaki nüfuz alanına doğrudan bir tehditti. TDV'nin kaydına göre sefer İtalyan kıyılarını vurarak Ağustos 1534'te İstanbul'dan yola çıkmıştı.",
   kaynak:"TDV `barbaros-hayreddin-pasa`: \"1534 Ağustosunda seksen gemiyle İstanbul'dan ayrıldı... ele geçirdi (22 Eylül)\" (gövdesi OKUNDU)" },
 
-{ kimlik:"m-010967","toprak":true,  t:"1535-07-21", b:"Şarlken Tunus Seferi — şehir geri alındı, İspanyol garnizonu kuruldu", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Şarlken bizzat komuta ettiği büyük bir donanmayla Tunus'u geri aldı, eski Hafsî hükümdarı Mevlây Hasan'ı vasal olarak tahta oturttu ve limanı koruyan Halkulvâdî (La Goletta) kalesine İspanyol garnizonu yerleştirdi. Zafer Avrupa'da büyük yankı uyandırdı ama Osmanlı'nın Akdeniz'deki ağırlığını kalıcı olarak kıramadı.",
-  kaynak:"TDV `barbaros-hayreddin-pasa` (dolaylı, Tunus'un kaybı bağlamında)", ic_not_kaynak:"`data/devletler.js` `ispanya` künyesi (tarih korunuyor)" },
 
 { kimlik:"m-011027","toprak":false,  t:"1538-09-28", b:"Preveze Deniz Savaşı — Osmanlı'nın Akdeniz'de üstünlüğü", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -280,7 +276,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Bartolomé de las Casas'ın baskısıyla çıkarılan Yeni Kanunlar, encomienda sistemini kademeli olarak kaldırmayı ve yerli kölelemesini yasaklamayı hedefliyordu; Peru'daki İspanyol yerleşimcilerin şiddetli direnişiyle karşılaştı ve kısmen geri çekildi. Yine de yerli haklarını koruma girişiminin en kapsamlı erken modern örneğiydi.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)" },
 
-{ kimlik:"m-011115","toprak":false,  t:"1545-01-01", b:"Potosí gümüş madenlerinin keşfi", tur:"ekonomi", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011115","toprak":false,  t:"1545-01-01", b:"Potosí gümüş madenlerinin keşfi", tur:"ekonomi", onem:5, dunya:5, kapsam:"dis", 
   etiket:["ekonomi","kesif","konu-ekonomi","konu-sanayi","konu-kesif"],
   d:"Bugünkü Bolivya'da bulunan Potosí, kısa sürede dünyanın en büyük gümüş kaynağı hâline geldi; buradan çıkarılan gümüş, 16-17. yüzyıl Avrupa'sında \\\"Fiyat Devrimi\\\" olarak bilinen büyük enflasyonu tetikledi.", ic_not_d:"Potosí için yerleşim veritabanında eşleşen bir kayıt bulunamadı.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New, ekonomi bölümü) — dünya ekonomisini kalıcı biçimde değiştiren keşif", yer_id:"Potosí" },
@@ -358,12 +354,12 @@ window.KRONOLOJI_ISPANYA = [
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
 
-{ kimlik:"m-011702","toprak":true,  t:"1581-04-15", b:"Tomar Kortesleri — II. Felipe Portekiz kralı ilan edildi", tur:"birlesme", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011702","toprak":false,  t:"1581-04-15", b:"Tomar Kortesleri — II. Felipe Portekiz kralı ilan edildi", tur:"birlesme", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["hanedan","antlasma","konu-siyasi","konu-diplomasi","konu-hanedan"],
   d:"Portekiz Kortesleri, II. Felipe'yi (Portekiz'de I. Filipe unvanıyla) kral olarak tanıdı; Portekiz kendi kurumlarını, parasını ve sömürge imparatorluğunu koruyarak kişisel birlik hâlinde İspanya tacına bağlandı. Birlik, 1640'taki Braganza ayaklanmasına dek sürecekti.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain)", yer_kon:[39.6033,-8.4177] },
 
-{ kimlik:"m-011688","toprak":false,  t:"1580-06-01", b:"Osmanlı ile fiilî ateşkes", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011688","toprak":false,  t:"1580-06-01", b:"Osmanlı ile fiilî ateşkes", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", 
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Uzun süredir aralıklarla savaşan İspanya ve Osmanlı, İtalyan diplomat Giovanni Margliani'nin arabuluculuğuyla fiilî bir ateşkese vardı; bu, iki gücün Akdeniz'deki doğrudan çatışmasının fiilen sonu oldu ve her ikisinin de dikkatini başka cephelere (İspanya'nın Atlantik'e, Osmanlı'nın İran'a) çevirmesine imkân verdi.", ic_not_d:"`data/devletler.js` `ispanya` künyesi bu tarihi zaten taşıyordu.",
   kaynak:"Emrah Naki, '1574 Tunus Seferi Sonrası İspanya-Osmanlı İlişkileri ve Osmanlı Sarayındaki Gayri Resmi Müzakereci Jaime de Losada', Avrasya İncelemeleri Dergisi 7(1) (2018), s.53-90, https://dergipark.org.tr/en/download/article-file/498439 (19.12.2026 okundu). Kaynağın verdiği: 7 Şubat 1578 (İspanya-Osmanlı ateşkes antlaşması) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]", yer_id:"İstanbul" },
@@ -378,7 +374,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"İngiltere'yi işgal etmek üzere yola çıkan 130 gemilik Armada, Gravelines açıklarında İngiliz donanmasınca dağıtıldı ve dönüş yolunda fırtınalarla büyük kayıplar verdi. Yenilgi, İspanya'nın deniz üstünlüğü efsanesini kırdı ve İngiltere ile Hollanda'nın yükselişine kapı araladı — İspanya'nın 17. yüzyıl gerilemesinin sembolik başlangıcı sayılır.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_kon:[50.987,2.0958] },
 
-{ kimlik:"m-011890","toprak":false,  t:"1596-06-30", b:"İngiliz filosu Cádiz'i yağmaladı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011890","toprak":false,  t:"1596-06-30", b:"İngiliz filosu Cádiz'i yağmaladı", tur:"savas", onem:3, dunya:2, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"Essex Kontu komutasındaki İngiliz-Hollanda filosu Cádiz limanına baskın düzenledi, şehri yağmaladı ve limandaki İspanyol donanmasının büyük bölümünü yaktı. Baskın, Armada bozgunundan sonra İspanya'nın kendi kıyılarını bile koruyamadığının bir başka göstergesiydi.", ic_not_d:"Cádiz için yerleşim kaydı bulunamadı.",
   kaynak:"standart akademik kaynak (Kamen)", yer_id:"Cádiz" },
@@ -437,7 +433,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Barselona'da Corpus Christi bayramında kraliyet askerlerine karşı patlak veren şiddet, hızla Katalonya genelinde bir isyana dönüştü; Katalanlar geçici olarak Fransa'nın himayesine girdi. İsyan, on iki yıl sürecek ve 1652'de ancak İspanya'nın Katalan özerk kurumlarını (Generalitat) tanımasıyla sona erecekti.",
   kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-84) BULUNDU, tek kaynak, çift teyit YOK: 7 Haziran 1640; \"El dia 7 de juny, a les 8 del matí\"; Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang" },
 
-{ kimlik:"m-012406","toprak":true,  t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
+{ kimlik:"m-012406","toprak":false,  t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
   etiket:["isyan","toprak-kayip","hanedan","konu-askeri","konu-isyan","konu-hanedan"],
   d:"Portekizli soylular Lizbon'da saraya baskın düzenleyip İspanyol valiyi devirdi ve Braganza Dükü'nü IV. João unvanıyla kral ilan etti. Altmış yıllık İberya Birliği böylece fiilen sona erdi; İspanya bağımsızlığı ancak 1668'de resmen tanıyacaktı.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
@@ -513,7 +509,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"1713'te bir grup aydının girişimiyle toplanan akademi, V. Felipe'nin fermanıyla resmen kuruldu; \"temizler, düzenler ve parlaklık verir\" (limpia, fija y da esplendor) sloganıyla İspanyolca'nın standart sözlüğünü ve dilbilgisini hazırlamayı üstlendi.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
-{ kimlik:"m-013262","toprak":false,  t:"1717-01-01", b:"Casa de Contratación Cádiz'e taşındı", tur:"ekonomi", onem:3, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-013262","toprak":false,  t:"1717-01-01", b:"Casa de Contratación Cádiz'e taşındı", tur:"ekonomi", onem:3, dunya:2, kapsam:"ic", 
   etiket:["ekonomi","idari","konu-idari","konu-ekonomi"],
   d:"Sevilla'daki nehir limanının Amerika ticareti için artan gemi boyutlarına elverişsiz hâle gelmesi üzerine, iki asırlık ticaret tekeli kurumu Cádiz'e nakledildi; bu, 18. yüzyıl İspanyol ticaret coğrafyasının yeniden şekillenmesinin ilk adımıydı.", ic_not_d:"Cádiz için yerleşim kaydı bulunamadı.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, ekonomi bölümü)", yer_id:"Cádiz" },
@@ -543,12 +539,12 @@ window.KRONOLOJI_ISPANYA = [
   d:"Napoli kralı olarak yönettiği yıllarda reformcu bir yönetici ünü kazanan Carlos, üvey kardeşi VI. Fernando'nun çocuksuz ölümü üzerine İspanya tahtına çıktı. Otuz yıla yakın sürecek saltanatı, İspanyol \"aydın despotizmi\"nin (Bourbon reformları) doruk noktası sayılır.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714 / genel Bourbon tarihi)" },
 
-{ kimlik:"m-013727","toprak":false,  t:"1761-08-15", b:"Üçüncü Aile Sözleşmesi — Bourbon ittifakı", tur:"ittifak", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013727","toprak":false,  t:"1761-08-15", b:"Üçüncü Aile Sözleşmesi — Bourbon ittifakı", tur:"ittifak", onem:3, dunya:2, kapsam:"dis", 
   etiket:["ittifak","diplomasi","konu-diplomasi"],
   d:"İspanya ve Fransa Bourbon hanedanları, İngiltere'ye karşı karşılıklı askerî destek taahhüt eden bir ittifak imzaladı; bu antlaşma İspanya'yı Yedi Yıl Savaşları'na (1762) sürükleyecekti.",
   kaynak:"Gran Enciclopèdia Catalana, «pactes de Família» https://www.enciclopedia.cat/gran-enciclopedia-catalana/pactes-de-familia — «tercer pacte, 15 d’agost de 1761» ; standart akademik kaynak", yer_id:"Paris" },
 
-{ kimlik:"m-013749","toprak":true,  t:"1763-02-10", b:"1763 Paris Antlaşması — Florida karşılığı Louisiana", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013749","toprak":true,  t:"1763-02-10", b:"1763 Paris Antlaşması — Florida karşılığı Louisiana", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Yedi Yıl Savaşları'nı sona erdiren antlaşmayla İspanya, Havana'yı geri almak karşılığında Florida'yı İngiltere'ye bıraktı; buna karşılık müttefiki Fransa'dan Louisiana'yı devraldı. Kuzey Amerika'daki sömürge sınırlarının bu yeniden çizimi kıtasal dengeleri kalıcı biçimde değiştirdi.",
   kaynak:"standart akademik kaynak (Kamen)", yer_id:"Paris" },
@@ -585,12 +581,12 @@ window.KRONOLOJI_ISPANYA = [
   d:"Aydınlanma çağı reformlarının en etkili İspanyol hükümdarı sayılan III. Carlos'un ölümü, yerine geçen zayıf ve kararsız IV. Carlos döneminde reform sürecinin yavaşlamasına ve devrimci Fransa karşısında savrulan bir dış politikaya yol açtı.",
   kaynak:"standart akademik kaynak (Kamen)" },
 
-{ kimlik:"m-014208","toprak":false,  t:"1793-01-01", b:"Devrimci Fransa'ya savaş ilanı — Pireneler Savaşı başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014208","toprak":false,  t:"1793-01-01", b:"Devrimci Fransa'ya savaş ilanı — Pireneler Savaşı başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
   d:"İspanya, XVI. Louis'nin idamına tepki olarak Birinci Koalisyon'a katılıp devrimci Fransa'ya savaş açtı; savaş İspanya için beklenenin aksine kötü geçti ve Katalonya ile Bask bölgesinden Fransız işgaline uğradı.",
   kaynak:"Gran Enciclopèdia Catalana, «Carles IV d’Espanya» https://www.enciclopedia.cat/gran-enciclopedia-catalana/carles-iv-despanya — «executat Lluís XVI (gener del 1793), Carles IV declarà la guerra a la República» ; standart akademik kaynak", yer_id:"Madrid", ic_not_t:"gün yalnız güvensiz kaynakta: 1793-03-23; güvenilir kaynağın tarihi: 1793; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-014261","toprak":true,  t:"1795-07-22", b:"Basel Barışı — Fransa ile savaş sona erdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014261","toprak":true,  t:"1795-07-22", b:"Basel Barışı — Fransa ile savaş sona erdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Savaşın kötü gitmesi üzerine İspanya, Fransa ile ayrı bir barış yaparak Santo Domingo'nun (bugünkü Dominik Cumhuriyeti) İspanyol yarısını Fransa'ya bıraktı; barışı müzakere eden Manuel Godoy, \"Barış Prensi\" unvanını bu antlaşmadan aldı.",
   kaynak:"Gran Enciclopèdia Catalana, «pau de Basilea» https://www.enciclopedia.cat/gran-enciclopedia-catalana/pau-de-basilea — «Pel segon (22 de juliol de 1795), França es retirava de la zona fronterera» ; standart akademik kaynak", yer_id:"Basel" },
@@ -610,7 +606,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Napolyon'un baskısıyla İspanya, 1763'te devraldığı Louisiana'yı gizli bir antlaşmayla Fransa'ya iade etti; toprak üç yıl sonra Fransa tarafından ABD'ye satılacaktı (Louisiana Satın Alımı).",
   kaynak:"Gran Enciclopèdia Catalana, «Louisiana» https://www.enciclopedia.cat/gran-enciclopedia-catalana/louisiana-0 — «França la recuperà el 1800, i el 1803 la vengué als EUA» ; standart akademik kaynak", yer_kon:[40.8975,-4.0075], ic_not_t:"gün yalnız güvensiz kaynakta: 1800-10-01; güvenilir kaynağın tarihi: 1800; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-014454","toprak":false,  t:"1803-11-30", b:"Balmis Aşı Seferi'nin yola çıkışı", tur:"bilim", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014454","toprak":false,  t:"1803-11-30", b:"Balmis Aşı Seferi'nin yola çıkışı", tur:"bilim", onem:4, dunya:4, kapsam:"dis", 
   etiket:["bilim","teknoloji","sosyal","konu-bilim","konu-sosyal","afet","afet-salgin"],
   d:"Doktor Francisco Javier de Balmis komutasındaki \"Kraliyet Hayırsever Aşı Seferi\", canlı çiçek aşısını yirmi iki yetim çocuğun kollarında zincirleme taşıyarak İspanya'nın bütün Amerika kolonilerine ve Filipinler'e ulaştırdı. Tarihteki ilk uluslararası kamu sağlığı seferi sayılır ve on binlerce kişiyi çiçek hastalığından korudu.",
   kaynak:"standart akademik kaynak (genel tıp tarihi)", yer_id:"A Coruña", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-86) BULUNDU, tek kaynak, çift teyit YOK: 30 Kasım 1803; \"El 30 de noviembre de 1803 la expedición de la vacuna\"; BNE blog, https://www.bne.es/es/blog/blog-bne/la-expedicion-de-la-vacuna-de-balmis-en-la-prensa-de-la-epoca" },
@@ -645,12 +641,12 @@ window.KRONOLOJI_ISPANYA = [
   kaynak:"Encyclopaedia Britannica, 'Battle of Bailén': 19 Temmuz 1808; teslim antlaşması 22 Temmuz · C. J. Esdaile, The Peninsular War (2002)", yer_kon:[38.0956,-3.7789] },
 
 
-{ kimlik:"m-014629","toprak":false,  t:"1810-09-24", b:"Cádiz Kortesleri'nin toplanması", tur:"reform", onem:5, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-014629","toprak":false,  t:"1810-09-24", b:"Cádiz Kortesleri'nin toplanması", tur:"reform", onem:5, dunya:3, kapsam:"ic", 
   etiket:["reform","anayasa","konu-islahat","konu-hukuk"],
   d:"Fransız kuşatması altındaki Cádiz'de toplanan ulusal meclis, İspanya tarihinde ilk kez halk egemenliği ilkesine dayalı bir anayasa hazırlamaya başladı; hem yarımadalı hem Amerika kolonilerinden temsilcileri bir araya getiren meclis, liberal İspanyol siyasetinin doğum yeri sayılır.", ic_not_d:"Cádiz için yerleşim kaydı bulunamadı.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_id:"Cádiz" },
 
-{ kimlik:"m-014664","toprak":false,  t:"1812-03-19", b:"Cádiz Anayasası'nın ilanı", tur:"reform", onem:5, dunya:4, kapsam:"ic", yer_id:"",
+{ kimlik:"m-014664","toprak":false,  t:"1812-03-19", b:"Cádiz Anayasası'nın ilanı", tur:"reform", onem:5, dunya:4, kapsam:"ic", 
   etiket:["reform","anayasa","milliyetcilik","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"\"La Pepa\" diye anılan anayasa, egemenliği monarktan millete devreden, güçler ayrılığı ve sınırlı oy hakkı öngören İspanya'nın ilk yazılı anayasasıydı. Metin kısa ömürlü olsa da (1814'te Ferdinand VII tarafından iptal edildi) 19. yüzyıl İspanyol ve Latin Amerika liberalizminin temel referans belgesi oldu.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_id:"Cádiz" },
@@ -705,7 +701,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"General Espartero ile Karlist komutan Maroto arasında imzalanan sözleşme, Bask ve Navarra bölgesel imtiyazlarının (fueros) korunması karşılığında Karlist ordusunun teslim olmasını sağladı; savaş resmen bitse de Karlist hareket 19. yüzyıl boyunca iki kez daha (1846-49, 1872-76) ayaklanacaktı.",
   kaynak:"standart akademik kaynak (Payne)", yer_kon:[43.1167,-2.4167] },
 
-{ kimlik:"m-015917","toprak":false,  t:"1868-09-19", b:"Şanlı Devrim (\"La Gloriosa\") — İsabel II tahttan indirildi", tur:"isyan", onem:5, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-015917","toprak":false,  t:"1868-09-19", b:"Şanlı Devrim (\"La Gloriosa\") — İsabel II tahttan indirildi", tur:"isyan", onem:5, dunya:2, kapsam:"ic", 
   etiket:["isyan","hanedan","kriz","darbe-askeri","konu-siyasi","konu-isyan","konu-darbe","konu-hanedan"],
   d:"Amiral Topete'nin Cádiz'de başlattığı ayaklanma, kısa sürede genel bir devrime dönüştü; İsabel II ülkeyi terk etmek zorunda kaldı. Devrim, İspanya'yı altı yıl sürecek bir siyasî istikrarsızlık dönemine (yeni hanedan arayışı, kısa ömürlü Amadeo I saltanatı, Cumhuriyet) sürükledi.",
   kaynak:"standart akademik kaynak (Payne)", yer_id:"Cádiz" },
@@ -740,7 +736,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Fas'taki Rif Savaşı için asker sevkine tepki gösteren Barselona işçi sınıfı, kilise ve manastırları hedef alan şiddetli bir ayaklanma başlattı; hükümetin sert bastırması ve anarşist eğitimci Francisco Ferrer'in idamı Avrupa kamuoyunda büyük tepki yarattı.",
   kaynak:"standart akademik kaynak (Payne)" },
 
-{ kimlik:"m-016884","toprak":true,  t:"1912-11-27", gun:"27 Kasım 1912 Fransız-İspanyol Madrid antlaşması (30 Mart 1912 Fas-Fransa Fes antlaşmasıdır)", b:"Fas Protektorası'nın kurulması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016884","toprak":true,  t:"1912-11-27", gun:"27 Kasım 1912 Fransız-İspanyol Madrid antlaşması (30 Mart 1912 Fas-Fransa Fes antlaşmasıdır)", b:"Fas Protektorası'nın kurulması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", 
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Fransa ile imzalanan antlaşmayla İspanya, Fas'ın kuzey (Rif) ve güney (İfni-Tarfaya) bölgelerinde bir himaye yönetimi kurdu; bu, İspanya'nın 1898 sonrası tek ciddi sömürge genişlemesiydi ve on yıl içinde ağır bir askerî bataklığa (Rif Savaşı) dönüşecekti.",
   kaynak:"Encyclopaedia Britannica, 'Morocco — the protectorate': İspanyol bölgesi 27 Kasım 1912 Fransız-İspanyol antlaşmasıyla · S. G. Payne, Politics and the Military in Modern Spain (1967)", yer_id:"Fas (Fez)" },
@@ -776,12 +772,12 @@ window.KRONOLOJI_ISPANYA = [
   d:"İspanyol din adamları ve akademisyenleri, Rotterdamlı Erasmus'un öğretilerinin ortodoksluğunu tartışmak üzere Valladolid'de toplandı; toplantı kesin bir mahkûmiyet kararı vermeden dağıldı ve Şarlken'in korumasındaki İspanyol Erasmusçuluğu bir süre daha serbestçe gelişti.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
-{ kimlik:"m-011030","toprak":false,  t:"1538-10-28", b:"Santo Domingo Üniversitesi kuruldu — Amerika'nın ilk üniversitesi", tur:"bilim", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011030","toprak":false,  t:"1538-10-28", b:"Santo Domingo Üniversitesi kuruldu — Amerika'nın ilk üniversitesi", tur:"bilim", onem:3, dunya:3, kapsam:"dis", 
   etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-egitim"],
   d:"Papa III. Paulus'un fermanıyla Santo Domingo'da kurulan üniversite, Amerika kıtasındaki ilk yükseköğretim kurumu oldu; İspanya'nın sömürge idaresini yalnız askerî-ekonomik değil kurumsal-eğitimsel bir proje olarak da kurduğunun erken kanıtıdır.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_id:"Santo Domingo" },
 
-{ kimlik:"m-011125","toprak":false,  t:"1545-12-13", b:"Trent Konsili açıldı — İspanyol teologların öncü rolü", tur:"din", onem:3, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011125","toprak":false,  t:"1545-12-13", b:"Trent Konsili açıldı — İspanyol teologların öncü rolü", tur:"din", onem:3, dunya:4, kapsam:"dis", 
   etiket:["din","felsefe","konu-din"],
   d:"Katolik Kilisesi'nin Reform'a karşı kendini yeniden tanımladığı konsile İspanyol teologlar (Domingo de Soto başta olmak üzere) doktrin tartışmalarında belirleyici katkılar sundu; II. Felipe konsil kararlarını İspanya'da harfiyen uygulatarak Karşı-Reform'un en sıkı takipçisi kimliğini pekiştirdi.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_id:"Trento" },
@@ -791,17 +787,17 @@ window.KRONOLOJI_ISPANYA = [
   d:"Kral tarafından toplanan bir bilgin kurulu önünde, misyoner Bartolomé de las Casas ile filozof Juan Ginés de Sepúlveda, Amerika yerlilerinin \"doğal köle\" sayılıp sayılamayacağını tartıştı. Bu, bir imparatorluğun fetih hakkını felsefî/hukukî zeminde açıkça sorguladığı, erken modern dönemin benzersiz örneklerinden biridir.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)" },
 
-{ kimlik:"m-011296","toprak":false,  t:"1556-01-01", b:"Azpilcueta'nın parasal miktar teorisini ortaya koyması", tur:"bilim", onem:3, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-011296","toprak":false,  t:"1556-01-01", b:"Azpilcueta'nın parasal miktar teorisini ortaya koyması", tur:"bilim", onem:3, dunya:3, kapsam:"ic", 
   etiket:["bilim","ekonomi","konu-bilim","konu-ekonomi"],
   d:"Salamanca Okulu'nun teologu Martín de Azpilcueta, Amerika'dan gelen gümüşün fiyatları neden yükselttiğini açıklarken para arzı ile fiyat düzeyi arasındaki ilişkiyi ilk kez sistemli biçimde formüle etti; bu, modern iktisadın \"miktar teorisi\"nin öncüllerinden sayılır.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, iktisat bölümü)", yer_id:"Salamanca" },
 
-{ kimlik:"m-011693","toprak":false,  t:"1580-09-19", b:"Cervantes'in Cezayir esaretinden kurtarılması", tur:"kultur", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011693","toprak":false,  t:"1580-09-19", b:"Cervantes'in Cezayir esaretinden kurtarılması", tur:"kultur", onem:2, dunya:1, kapsam:"dis", 
   etiket:["kultur","din","konu-din","konu-kultur"],
   d:"Beş yıl önce bir deniz baskınında esir düşüp Cezayir'de tutulan yazar Miguel de Cervantes, Trinitarian tarikatının topladığı fidyeyle serbest bırakıldı; esaret yılları sonraki eserlerinde (Don Kişot içindeki \"Esir'in Hikâyesi\" dahil) doğrudan iz bıraktı.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)", yer_id:"Cezayir" },
 
-{ kimlik:"m-012208","toprak":false,  t:"1622-01-01", b:"Dörtlü kanonizasyon — Ávilalı Teresa ve üç İspanyol azizin törenle azizleştirilmesi", tur:"din", onem:2, dunya:1, kapsam:"ic", yer_id:"",
+{ kimlik:"m-012208","toprak":false,  t:"1622-01-01", b:"Dörtlü kanonizasyon — Ávilalı Teresa ve üç İspanyol azizin törenle azizleştirilmesi", tur:"din", onem:2, dunya:1, kapsam:"ic", 
   etiket:["din","kultur","konu-din","konu-kultur"],
   d:"Papa XV. Gregorius, aynı törende İspanyol Karşı-Reform'unun dört büyük ismini (Ávilalı Teresa, Loyolalı Ignatius, Xavierli Francis, Madridli Isidore) azizleştirdi; tören, İspanyol Katolikliğinin döneme damga vuran dinî özgüveninin bir göstergesiydi.",
   kaynak:"Gran Enciclopèdia Catalana, «Teresa de Jesús» https://www.enciclopedia.cat/gran-enciclopedia-catalana/teresa-de-jesus — «El 1622 fou canonitzada» ; standart akademik kaynak", yer_id:"Roma", ic_not_t:"gün yalnız güvensiz kaynakta: 1622-03-12; güvenilir kaynağın tarihi: 1622; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
@@ -816,7 +812,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"1647'de Valencia'dan başlayıp yayılan veba, 1649'da Sevilla'yı vurarak şehir nüfusunun yaklaşık yarısını (bazı tahminlere göre 150.000 kişiden fazlasını) öldürdü. Salgın, Sevilla'nın Amerika ticaretindeki tekel gücünün Cádiz lehine gerilemesinde de rol oynayan demografik darbelerden biri oldu.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
-{ kimlik:"m-012979","toprak":false,  t:"1692-01-01", b:"Sor Juana Inés de la Cruz'un Primero sueño'yu yayımlaması (Yeni İspanya)", tur:"kultur", onem:2, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012979","toprak":false,  t:"1692-01-01", b:"Sor Juana Inés de la Cruz'un Primero sueño'yu yayımlaması (Yeni İspanya)", tur:"kultur", onem:2, dunya:2, kapsam:"dis", 
   etiket:["kultur","felsefe","konu-din","konu-kultur"],
   d:"Meksika'daki (Yeni İspanya) manastırında yaşayan şair-bilgin Sor Juana, dönemin en özgün felsefî şiirlerinden birini yayımladı; İspanyol dilindeki Barok edebiyatının sömürge coğrafyasındaki en yüksek noktalarından biri sayılır.",
   kaynak:"standart akademik kaynak (genel edebiyat tarihi)", yer_id:"Tenochtitlan (Mexico City)", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: İlk basım 1692, Sevilla (Segundo volumen): iki kaynak uyumlu. Kartın d metni Meksika'da yayımlandığı izlenimi verebilir; baskı yeri Sevilla. [k2: F. Ruiz, '¿El Sueño o Primero Sueño?', Anales de Literatura Hispanoamericana 49, 2020, s. 309-319 (özet), https://revistas.ucm.es/index.php/ALHI/en/article/view/73133]" },
@@ -836,7 +832,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Francisco de Goya, kraliyet gobelin fabrikası için yaptığı kartonlarla dikkat çektikten sonra saray ressamlığına atandı; bu görev, onu hem III. Carlos hem IV. Carlos döneminin resmî portrelerini yapan, hem de Napolyon işgalinin dehşetini kaydeden bir sanatçıya dönüştürecek kariyerin başlangıcıydı.",
   kaynak:"Gran Enciclopèdia Catalana, «Francisco Goya y Lucientes» https://www.enciclopedia.cat/gran-enciclopedia-catalana/francisco-goya-y-lucientes — «l’any següent ja era pintor fix del rei Carles III» ; standart akademik kaynak" },
 
-{ kimlik:"m-014107","toprak":false,  t:"1789-07-30", b:"Malaspina Seferi'nin yola çıkışı — bilimsel dünya turu", tur:"bilim", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014107","toprak":false,  t:"1789-07-30", b:"Malaspina Seferi'nin yola çıkışı — bilimsel dünya turu", tur:"bilim", onem:3, dunya:3, kapsam:"dis", 
   etiket:["bilim","kesif","konu-bilim","konu-kesif"],
   d:"İtalyan asıllı İspanyol denizci Alessandro Malaspina komutasındaki iki fırkateyn, beş yıl sürecek bir bilimsel-siyasî keşif seferiyle Amerika, Pasifik ve Filipinler kıyılarını haritalandırıp doğa örnekleri topladı. Sefer, Bourbon aydınlanmacılığının Cook ve La Pérouse seferleriyle yarışan en büyük bilimsel girişimiydi.",
   kaynak:"standart akademik kaynak (genel bilim tarihi)", yer_id:"Cádiz", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-92) BULUNDU, tek kaynak, çift teyit YOK: 30 Temmuz 1789; \"lasciò Cadice il 30 luglio 1789\"; DBI Alessandro Malaspina, T alessandro-malaspina_(Dizionario-Biografico)/" },
@@ -856,7 +852,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Matbaacı Pablo Iglesias öncülüğünde Madrid'de kurulan parti, İspanya'nın ilk kalıcı işçi sınıfı siyasî örgütü oldu ve 20. yüzyıl İspanyol siyasetinin ana damarlarından birinin başlangıcını oluşturdu.",
   kaynak:"standart akademik kaynak (Payne)" },
 
-{ kimlik:"m-016377","toprak":false,  t:"1888-08-12", b:"Genel İşçi Sendikası'nın (UGT) kuruluşu", tur:"kurulus", onem:2, dunya:1, kapsam:"ic", yer_id:"",
+{ kimlik:"m-016377","toprak":false,  t:"1888-08-12", b:"Genel İşçi Sendikası'nın (UGT) kuruluşu", tur:"kurulus", onem:2, dunya:1, kapsam:"ic", 
   etiket:["sosyal","kurulus","konu-siyasi","konu-sosyal"],
   d:"Barselona'da toplanan bir kongrede kurulan UGT, PSOE'ye yakın sosyalist sendikal hareketin çatı örgütü oldu ve 20. yüzyıl boyunca İspanyol işçi hareketinin en büyük iki kanadından (öteki anarko-sendikalist CNT) biri olarak kaldı.",
   kaynak:"standart akademik kaynak (Payne)", yer_id:"Barselona" },

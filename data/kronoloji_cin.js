@@ -91,13 +91,13 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-007641","toprak":false,  taraflar:["yuan-hanedani"], t:"1281-01-01", b:"Guo Shoujing'in Shoushi takvimi kabul edildi", tur:"bilim",
   onem:3, dunya:2, kapsam:"ic", etiket:["bilim","islahat","konu-bilim","konu-islahat"],
-  yer_id:"",
+  
   d:"Astronom Guo Shoujing'in geliştirdiği Shoushi (\"Mevsim Verme\") takvimi, güneş yılını 365,2425 güne kadar hassaslaştırdı — Gregoryen takviminden üç asır önce, ona neredeyse özdeş bir doğrulukta. Yuan sarayı bu iş için İslâm astronomi biriminden (Huihui Sitiantai) de yararlandı.",
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Pekin (Hanbalık)" },
 
 { kimlik:"m-007764","toprak":false,  taraflar:["yuan-hanedani"], t:"1291-01-01", b:"Marco Polo, İlhanlı prensesini götürmek üzere Çin'den ayrıldı", tur:"kultur",
   onem:2, dunya:2, kapsam:"dis", etiket:["kultur","ticaret","konu-ekonomi","konu-kultur"],
-  yer_id:"",
+  
   d:"Venedikli gezgin Marco Polo, Kubilay'ın sarayında yıllarca kaldıktan sonra, İlhanlı hükümdarı Argun Han'a eş olarak gönderilen prenses Kökeçin'i deniz yoluyla Hürmüz'e ulaştırma görevini üstlenip Çin'den ayrıldı. Seyahati, Moğol barışının (Pax Mongolica) Çin'i Avrupa ve İslâm dünyasına bağlayan koridoruna dair en zengin tanıklıktır.",
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Zeytun (Quanzhou)" },
 
@@ -175,7 +175,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-008947","toprak":true,  taraflar:["ming-hanedani"], t:"1392-08-05", b:"Goryeo çöktü, Joseon Kore kuruldu — Ming'e tâbi", tur:"siyaset",
   onem:2, dunya:2, kapsam:"dis", etiket:["diplomasi","konu-siyasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kore'de General Yi Seong-gye, Goryeo hanedanını devirip Joseon'u kurdu ve Ming'e haraç ilişkisiyle bağlandı. İlişki, Doğu Asya'nın Sinosentrik haraç düzeninin (tributary system) çekirdek örneklerinden biri oldu.",
   kaynak:"The Cambridge History of China, cilt 7 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Kaesong" },
 
@@ -322,7 +322,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-011525","toprak":true,  taraflar:["ming-hanedani"], t:"1571-01-01", b:"Manila galyon ticareti başladı — Amerika gümüşü Çin'e aktı", tur:"ekonomi",
   onem:4, dunya:3, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
-  yer_id:"",
+  
   d:"İspanyolların Manila'yı kurmasıyla Meksika gümüşü, ipek ve porselen karşılığında düzenli olarak Çin'e akmaya başladı. Gümüş girişi, Ming'in vergi sistemini gümüş temelli tek para birimine (Single Whip) geçirecek malî dönüşümün itici gücüydü.",
   kaynak:"The Cambridge History of China, cilt 8 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Manila" },
 
@@ -359,7 +359,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-011884","toprak":false,  taraflar:["ming-hanedani"], t:"1596-01-01", b:"Li Shizhen'in Bencao Gangmu'su yayımlandı", tur:"bilim",
   onem:4, dunya:2, kapsam:"ic", etiket:["bilim","tip","konu-bilim"],
-  yer_id:"",
+  
   d:"Tabip Li Shizhen'in ölümünden sonra basılan Bencao Gangmu, 1.800'den fazla ilacı ve 11.000'i aşkın reçeteyi sistematik olarak sınıflandıran devasa bir farmakoloji ansiklopedisiydi. Eser, sonraki asırlarda Doğu Asya tıbbının başvuru kaynağı oldu.",
   kaynak:"The Cambridge History of China, cilt 8 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Nanking (Nanjing)" },
 
@@ -470,7 +470,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-012939","toprak":true,  taraflar:["qing-hanedani"], t:"1689-09-06", ic_not_takvim:"Jülyen 27 Ağustos 1689 (Rus kaynakları; en.wikipedia Treaty of Nerchinsk, prlib.ru) = Gregoryen 6 Eylül 1689 (+10 gün); ÇELİŞKİ BEYANI: Çince kaynaklar (康熙二十八年七月二十四日 = 7 Eylül 1689; 163.com, udn blog — akademik değil) 7 Eylül verir; Rus Jülyen 27 Ağustos+10 = 6 Eylül. 1 günlük fark çözülemedi; yerleşim s: sınırlarıyla (09-06) birleştirildi, Çin akademik teyidi (Qing Shilu/Zhongguo Dang'an) aranacak", b:"Nerçinsk Antlaşması — Rusya ile sınır çizildi", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Qing ve Rus İmparatorluğu, Cizvit tercümanların arabuluculuğuyla Amur havzasındaki sınırı belirleyen Nerçinsk Antlaşması'nı imzaladı. Antlaşma, Çin'in Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk modern andlaşmaydı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", ic_not_kaynak:"WebSearch ile tarih doğrulandı", yer_id:"Nerçinsk" },
 
@@ -574,7 +574,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-014146","toprak":false,  taraflar:["qing-hanedani"], t:"1791-01-01", b:"Kızıl Konak Rüyası (Hongloumeng) ilk kez basıldı", tur:"kultur",
   onem:4, dunya:2, kapsam:"ic", etiket:["edebiyat","konu-kultur"],
-  yer_id:"",
+  
   d:"Cao Xueqin'in yıllar önce ölürken yarım bıraktığı Hongloumeng, tamamlanmış hâliyle ilk kez basılıp hızla yaygınlaştı. Roman, aristokrat bir ailenin çöküşünü işleyen psikolojik derinliğiyle Çin edebiyatının en büyük klasiği sayılır.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Pekin (Hanbalık)" },
 
@@ -586,7 +586,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-014227","toprak":false,  taraflar:["qing-hanedani"], t:"1793-09-14", b:"Makartney Elçiliği Qianlong huzuruna kabul edildi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["diplomasi","ticaret","konu-diplomasi","konu-ekonomi"],
-  yer_id:"",
+  
   d:"İngiliz elçi Lord Macartney, Jehol'daki (Chengde) yazlık sarayda Qianlong'un huzuruna çıkıp serbest ticaret ve daimî elçilik talep etti. Qianlong, İngiltere'ye \"her şeyimiz zaten var, sizin ürünlerinize ihtiyacımız yok\" cevabıyla talebi reddetti — ret, yarım asır sonra Afyon Savaşı'na uzanan gerilimin ilk büyük diplomatik kırılma noktası oldu.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (Chengde/Jehol)", yer_id:"Cehol (Chengde)" },
 
@@ -742,13 +742,13 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-015967","toprak":true,  taraflar:["qing-hanedani"], t:"1871-01-01", b:"İli Krizi — Rusya bölgeyi işgal etti", tur:"toprak-kayip",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
+  
   d:"Doğu Türkistan'daki Yakup Bey isyanının doğurduğu istikrarsızlıktan yararlanan Rusya, İli vadisini \"düzeni korumak\" bahanesiyle işgal etti. On yıl sürecek diplomatik kriz, 1881 St. Petersburg Antlaşması'yla bölgenin büyük kısmının Qing'e iadesiyle çözülecekti.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Gulca (Yining)" },
 
 { kimlik:"m-016001","toprak":false,  taraflar:["qing-hanedani"], t:"1872-01-01", b:"İlk Çinli öğrenci grubu Amerika'ya gönderildi", tur:"bilim",
   onem:2, dunya:1, kapsam:"dis", etiket:["egitim","bilim","konu-bilim","konu-egitim"],
-  yer_id:"",
+  
   d:"Yung Wing'in öncülüğündeki Çin Eğitim Misyonu kapsamında ilk otuz Çinli öğrenci Batı bilimini öğrenmek üzere Amerika'ya gönderildi. Program 1881'de siyasî kaygılarla erken geri çağrılacak ama Çin'in modern mühendis kadrosunun çekirdeğini oluşturacaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Şanghay" },
 
@@ -808,7 +808,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-016551","toprak":true,  taraflar:["qing-hanedani"], t:"1898-03-06", b:"Almanya Jiaozhou Körfezi'ni (Qingdao) 99 yıllığına kiraladı", tur:"toprak-kayip",
   onem:3, dunya:3, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"",
+  
   d:"Bir misyonerin öldürülmesini bahane eden Almanya, Şantung'daki Jiaozhou Körfezi'ni doksan dokuz yıllığına kiraladı. Anlaşma, büyük güçlerin Çin kıyısını nüfuz bölgelerine bölüştüğü \"imtiyazlar hücumu\"nun (scramble for concessions) fitilini ateşledi.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor; birincil: 膠澳租借條約 (zh.wikisource.org/wiki/膠澳租借條約; açıldı, okundu): «大清光緒二十四年二月十四日» = «大德一千八百九十八年三月初六日» = 1898-03-06 (Gregoryen, 1582 sonrası); 1. kısım 2. madde «先以九十九年爲限»", yer_id:"Qingdao (Tsingtau)" },
 
@@ -872,7 +872,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-016795","toprak":false,  taraflar:["qing-hanedani"], t:"1911-05-09", b:"Demiryolları millîleştirme kararı isyanı ateşledi", tur:"isyan",
   onem:3, dunya:2, kapsam:"ic", etiket:["ekonomi","isyan","islahat","konu-isyan","konu-ekonomi","konu-islahat"],
-  yer_id:"",
+  
   d:"Qing hükümetinin yerel yatırımcıların elindeki demiryolu hatlarını yabancı kredili merkezî bir projeye devretme kararı, Sichuan'da geniş bir protesto dalgası (Baolu Yundong) başlattı. Protesto, beş ay sonra Wuchang'daki askerî isyanın dolaylı fitili olacaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Çengdu (Chengdu)" },
 

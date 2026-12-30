@@ -1,0 +1,11 @@
+# kimlik	ne	gun	dosya	baslik (22fb424fe ile karsilastirma)
+m-010143	gun+t	1484-07-15	kronoloji_cok_lehistan.js	Kili'nin Osmanlılarca alınması
+m-032577	gun+t	1460-05-30	kronoloji_cok_roma_r5_mora.js	Menekşe teslim olmayı reddedip Osmanlı idaresi dışında kaldı
+m-032578	t	1460-09-01	kronoloji_cok_roma_r5_mora.js	II. Mehmed Mora'dan ayrılırken yarımadaya askerî vali bıraktı
+m-009658	t	1449-02-24	kronoloji_cok_romanya.js	Yergöğü yeniden ve kalıcı olarak Osmanlı denetimine girdi
+m-966001	YENI	1430-01-01	kronoloji_sinir_balkan2_3012.js	Vostitsa Mora Despotluğu’nun elinde
+m-010355	d+gun	1500-08-10	kronoloji_venedik.js	Modon ve Koron'un kaybı — "cumhuriyetin iki gözü"
+m-008984	d	1394-10-10	olaylar_ek.js	Rovine Savaşı — Eflak seferi
+m-009344	b+d+yer	1420-01-01	olaylar_ek10.js	Aşağı Tuna'nın kapanması — Yergöğü ve Turnu'nun ilhakı
+m-008986	gun+t	1395-08-01	olaylar_ek6.js	Gördüs (Korint) Mora Despotluğu'na geçti
+m-009680	b+d+gun+t	1449-02-24	olaylar_p0917kosu13.js	Yergöğü'nün yeniden Osmanlı kontrolüne girişi (853/1449)

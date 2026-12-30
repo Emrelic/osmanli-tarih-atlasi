@@ -2082,7 +2082,7 @@ window.OLAY_TARAF = {
  "1541-02-12|Santiago del Nuevo Extremo kuruldu — Şili'nin fethi başladı": ["ispanya","sili-kaptanligi"],
  "1541-03-12|Agadir'in düşüşü — Sa'dîler'in Portekiz'i Fas'tan söküşü başlıyor": ["portekiz","sadi"],
  "1541-10-01|Safi ve Azemmûr'un boşaltılması — Portekiz Atlas kıyısından çekiliyor": ["portekiz","sadi"],
- "1544-01-01|Cenevizliler Tabarka adasına yerleşti": ["cenova","hafsi","ispanya"],
+ "1542-01-01|Cenevizliler Tabarka adasına yerleşti": ["cenova","hafsi","ispanya"],
  "1545-01-01|Sotuta'daki Cocom beyliği İspanyol hâkimiyetine girdi": ["ispanya","maya-sehir-devletleri"],
  "1549-01-01|Arzila'nın boşaltılması — Portekiz kuzey kıyısını daraltıyor": ["portekiz","sadi"],
  "1550-06-12|İsveç Kralı Gustav Vasa Helsinki'yi kurdu": ["isvec"],

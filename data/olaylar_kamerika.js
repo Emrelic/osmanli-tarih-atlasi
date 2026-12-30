@@ -157,7 +157,7 @@ window.OLAYLAR_KAMERIKA = [
   },
 
   { kimlik:"m-014438","toprak":true,  onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
-    "t": "1803-01-01", "kaynak": "The Canadian Encyclopedia, 'Fort William' (https://www.thecanadianencyclopedia.ca/en/article/fort-william) — «In 1803 the North West Company (NWC) constructed a new fort at its Lake Superior headquarters, replacing Grand Portage» (KASA SALI kuyruğu 58; KASA PAZAR 4 Kasım 2026)",
+    "t": "1803-01-01", 
     "k": "kurulus",
     "etiket": [
       "ekonomi",
@@ -174,7 +174,7 @@ window.OLAYLAR_KAMERIKA = [
     "duygu": [
       "📌"
     ],
-    "kaynak": "[yalnız yıl teyitli; gün teyitsiz] Jean Morrison, 'Fort William', The Canadian Encyclopedia (Historica Canada), https://www.thecanadianencyclopedia.ca/en/article/fort-william — 'In 1803 the North West Company (NWC) constructed a new fort at its Lake Superior headquarters, replacing Grand Portage'; okuma 24.11.2026.",
+    "kaynak":"The Canadian Encyclopedia, 'Fort William' (https://www.thecanadianencyclopedia.ca/en/article/fort-william) — «In 1803 the North West Company (NWC) constructed a new fort at its Lake Superior headquarters, replacing Grand Portage» (KASA SALI kuyruğu 58; KASA PAZAR 4 Kasım 2026) · [yalnız yıl teyitli; gün teyitsiz] Jean Morrison, 'Fort William', The Canadian Encyclopedia (Historica Canada), https://www.thecanadianencyclopedia.ca/en/article/fort-william — 'In 1803 the North West Company (NWC) constructed a new fort at its Lake Superior headquarters, replacing Grand Portage'; okuma 24.11.2026.",
     "d": "Kuzeybatı Şirketi, Grand Portage'ın ABD toprağında kalması üzerine iç merkezini Superior Gölü'nün kuzeyine taşıdı ve Fort William'ı kurdu. Karakol, Montreal'den gelen kanolarla iç bölgeden gelen kürklerin buluştuğu yıllık toplantı yeriydi ve şirketin kıta ölçeğindeki ağının kalbi oldu.", "ic_not_d": "Kaynak yıl verir, gün vermez; §4 gereği YYYY-01-01.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: Yıl 1803 iki kaynakta (Canadian Encyclopedia + Lakehead/NPS) tutarlı: karar Temmuz 1802, inşa/yerleşim 1803. Uyarı: tesis 1807'ye kadar 'Fort Kaministiquia' adını taşıdı, 'Fort William' adı 1807'de William McGillivray'dan; kayıt başlığı anakronik. Akademik ikincil kaynak okunmadı (müze/ansiklopedi düzeyi). [k2: U.S. National Park Service, Grand Portage tarih bölümü https://www.nps.gov/parkhistory/online_books/grpo/history/chap6.htm: ortaklar Temmuz 1802'de taşınma kararı aldı; Lakehead University, Fort William tanıtımı (1803 kuruluş)] ÖNERİ (uygulanmadı, karar KASA/Emre): b: 'Fort William kuruldu' → 'Fort Kaministiquia (sonradan Fort William) kuruldu', neden: ad 1807'de verildi."
   },
 

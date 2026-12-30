@@ -91,7 +91,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Atlas penceresi açıldığında Papalık Devleti, Ravenna'dan Roma çevresine uzanan bir toprak şeridine sahip dünyevi bir hükümdarlıktır (756'da Frank kralı Pepin'in bağışıyla doğmuştu). Ama papaların çoğu bu dönemde Roma soylularının çekişmeleriyle boğuşur ve sık sık Orvieto, Viterbo ya da Perugia'da ikamet eder — kurumun kendi başkentinde güvende olmadığı bir çağdır.",
   kaynak:"Treccani Enciclopedia dei Papi «Martino IV», https://www.treccani.it/enciclopedia/martino-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 1281 (Martin IV Orvieto'da kutsandı, 23 Mart 1281; hiç Roma'ya yerleşmedi; papalar Orvieto/Perugia/Viterbo'yu tercih etti) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: kaynakta gösterilen Treccani/akademik sayfa (Martino IV) tarandı; madde bir güne değil döneme ait, gün bulunamadı" },
 
-{ kimlik:"m-007803","toprak":false,  devlet:"papalik", t:"1294-12-13", b:"Celestine V'in istifası — tarihte ilk gönüllü papalık istifası", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-007803","toprak":false,  devlet:"papalik", t:"1294-12-13", b:"Celestine V'in istifası — tarihte ilk gönüllü papalık istifası", tur:"olum", onem:4, dunya:2, kapsam:"ic", 
   etiket:["papalik","kriz","konu-siyasi","konu-kisiler"],
   d:"Sekiz aylık bir papalıktan sonra keşiş Pietro da Morrone (Celestine V), makamın idarî yükünü taşıyamayacağını söyleyip istifa etti — Benedict XVI'nın 2013'teki istifasına kadar tek örnek olarak kaldı. Yerine seçilen VIII. Boniface, halefinin dönüşünü engellemek için onu hapse attırdı; Celestine hapiste öldü.",
   kaynak:"Cambridge Medieval History vol. VII (Decline of Empire and Papacy), Cambridge UP 1932; archive.org in.ernet.dli.2015.179600, ch. I; Treccani Bonifacio VIII (Enciclopedia dei Papi) — okunan: 1294 (yıl; Celestinus V Temmuz-Aralık 1294, Bonifacio 23 Aralık 1294'te seçildi) · 30.12.2026 gün teyidi: DBI «Celestino V», https://www.treccani.it/enciclopedia/papa-celestino-v_(Dizionario-Biografico)/ : 13 Aralık 1294 feragat", yer_id:"Napoli" },
@@ -106,12 +106,12 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"IV. Philip'in adamları Guillaume de Nogaret önderliğinde Anagni'deki papalık sarayını bastı, VIII. Boniface'i üç gün tutsak tuttu. Papa kısa süre sonra öldü; olay, ortaçağ papalığının Fransa krallığı karşısındaki gücünün sonunu simgeler ve altı yıl içinde papalığın Avignon'a taşınmasının zeminini hazırlar.",
   kaynak:"Cambridge Medieval History vol. VII (Decline of Empire and Papacy), Cambridge UP 1932; archive.org in.ernet.dli.2015.179600 ch. I s.16; Treccani Enciclopedia dei Papi 'Bonifacio VIII' — okunan: 7 Eylül 1303", yer_kon:[41.735,13.152] },
 
-{ kimlik:"m-007977","toprak":false,  devlet:"papalik", t:"1309-03-09", b:"Avignon Papalığı'nın başlaması", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007977","toprak":false,  devlet:"papalik", t:"1309-03-09", b:"Avignon Papalığı'nın başlaması", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", 
   etiket:["papalik","kriz","konu-siyasi"],
   d:"V. Clement, papalık dairesini Roma'dan Fransa'nın güneyindeki Avignon'a taşıdı; papalar burada yaklaşık yetmiş yıl (\"Babil sürgünü\" olarak anılan dönem) Fransız krallarının etkisi altında yaşadı. Roma'nın dinî ve siyasî ağırlığı bu süre boyunca ciddi biçimde zayıfladı.",
   kaynak:"Encyclopaedia Britannica, 'Clement V': \"He arrived there on March 9, 1309\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_id:"Avignon" },
 
-{ kimlik:"m-008409","toprak":false,  devlet:"papalik", t:"1348-01-01", b:"Kara Ölüm Avignon'u vurur", tur:"salgin", onem:3, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-008409","toprak":false,  devlet:"papalik", t:"1348-01-01", b:"Kara Ölüm Avignon'u vurur", tur:"salgin", onem:3, dunya:3, kapsam:"ic", 
   etiket:["papalik","kriz","konu-siyasi","afet","afet-salgin"],
   d:"Veba Avignon'daki papalık sarayına ulaştı; Papa VI. Clement, salgının Yahudilere atfedilmesini kınayan ve onları koruyan bir ferman yayımladı — dönemin yaygın komplo teorisine karşı nadir bir resmî tavırdır. Şehir nüfusunun büyük bölümü öldü.",
   kaynak:"archive.org tam metin arama (FTS), Campbell, The Black Death and the men of learning (1931) [id blackdeathmenofl0000camp] — okunan: Guy de Chauliac: veba Avignon'da Ocak 1348'de göründü (yıl-ay) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · 30.12.2026: DBI/Enc. dei Papi «Clemente VI», Treccani «peste» arandı, gün bulunamadı", yer_id:"Avignon" },
@@ -131,7 +131,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Fondi'de toplanan on üç kardinal, VI. Urban'ın seçimini geçersiz ilan edip Cenevreli Robert'i VII. Clement adıyla papa seçti; Clement kısa süre sonra Avignon'a yerleşti. Katolik Avrupa artık iki papaya bölünmüştü — İngiltere ve Kutsal Roma-Cermen İmparatorluğu Roma'yı, Fransa ve müttefikleri Avignon'u tanıyordu.",
   kaynak:"Treccani, Dizionario Biografico degli Italiani, 'CLEMENTE VII, antipapa': \"il 20 sett. 1378, nella cappella del castello dei Caetani, elessero all'unanimità papa Roberto di Ginevra\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_kon:[41.356,13.427] },
 
-{ kimlik:"m-009324","toprak":false,  devlet:"papalik", t:"1417-11-11", b:"Martin V'in seçilmesi — Batı Skizması'nın sona ermesi", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009324","toprak":false,  devlet:"papalik", t:"1417-11-11", b:"Martin V'in seçilmesi — Batı Skizması'nın sona ermesi", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", 
   etiket:["papalik","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Konstanz Konsili, üç rakip papa iddiasını da geçersiz kılıp Oddone Colonna'yı Martin V adıyla tek papa seçti. Otuz dokuz yıllık bölünme sona erdi; Martin V birkaç yıl içinde papalık dairesini kesin olarak Roma'ya taşıyacaktı.",
   kaynak:"Treccani, Enciclopedia dei Papi, 'Martino V': \"Dopo la proclamazione della sede vacante, il 30 maggio 1417, Oddone fu eletto papa l'11 novembre 1417, all'ora decima\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_id:"Konstanz" },
@@ -171,12 +171,12 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"İmparator V. Karl'ın maaşı ödenmemiş İspanyol-Alman paralı askerleri Roma'ya girip şehri günlerce yağmaladı, binlerce kişiyi öldürdü; Papa VII. Clement Castel Sant'Angelo'ya sığınmak zorunda kaldı. Olay, Rönesans Roma'sının ihtişamının fiilen sona erdiği tarih olarak anılır ve papalığın İtalyan Savaşları'ndaki bağımsız siyasetinin sonunu getirdi.",
   kaynak:"Treccani, Dizionario di Storia, 'Sacco di Roma': \"L'attacco alla città, che mise a rischio la vita del pontefice, il quale si salvò rifugiandosi in Castel Sant'Angelo, iniziò il 6 maggio 1527\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)" },
 
-{ kimlik:"m-011124","toprak":false,  devlet:"papalik", t:"1545-12-13", b:"Trent Konsili'nin açılması", tur:"din", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011124","toprak":false,  devlet:"papalik", t:"1545-12-13", b:"Trent Konsili'nin açılması", tur:"din", onem:5, dunya:5, kapsam:"dis", 
   etiket:["papalik","din","reform","konu-din","konu-islahat"],
   d:"Katolik kilisesi, Reform karşısındaki doktriner ve kurumsal cevabını on sekiz yıl sürecek bu konsille şekillendirmeye başladı — Kutsal Kitap'ın yorum tekeli, ayin biçimi, ruhban eğitimi ve endülüjans uygulamaları burada yeniden tanımlandı. Konsil, Katolik Avrupa'nın sonraki üç yüzyıllık dinî çerçevesini kurdu.",
   kaynak:"Encyclopaedia Britannica, 'Council of Trent': \"opened on December 13, 1545, and closed on December 4, 1563, after twenty-five formal sessions\"; Treccani 'dicembre 1545' ay/yılını doğrudan fetch ile doğruladı", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_id:"Trento" },
 
-{ kimlik:"m-011415","toprak":false,  devlet:"papalik", t:"1563-12-04", b:"Trent Konsili'nin kapanması", tur:"din", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011415","toprak":false,  devlet:"papalik", t:"1563-12-04", b:"Trent Konsili'nin kapanması", tur:"din", onem:4, dunya:4, kapsam:"dis", 
   etiket:["papalik","din","reform","konu-din","konu-islahat"],
   d:"Konsilin son oturumu Papa IV. Pius döneminde tamamlandı; kararları sonraki papalarca resmî kilise doktrini olarak onaylandı ve Karşı-Reform'un temel metni hâline geldi.",
   kaynak:"Treccani, 'Concilio di Trento': kapanışın \"4 dicembre 1563\" tarihinde \"proclamata\" edildiği belirtiliyor", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_id:"Trento" },
@@ -301,7 +301,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Avrupa'nın en kalabalık şehirlerinden biri olan Napoli'de patlak veren veba salgını, nüfusun önemli bir bölümünü yok etti; şehrin demografik ve iktisadî ağırlığı yüzyıl sonuna kadar toparlanamadı.",
   kaynak:"Enciclopedia Italiana, \"Napoli\", Treccani https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/ — okunan: 1656" },
 
-{ kimlik:"m-013206","toprak":true,  devlet:"napoli", t:"1713-04-11", b:"Utrecht Antlaşması — Napoli'nin Avusturya'ya geçmesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013206","toprak":true,  devlet:"napoli", t:"1713-04-11", b:"Utrecht Antlaşması — Napoli'nin Avusturya'ya geçmesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", 
   etiket:["napoli","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"İspanyol Veraset Savaşı'nı sonlandıran antlaşmalar zinciri, Napoli Krallığı'nı İspanyol Habsburglarından Avusturya Habsburglarına devretti; İspanyol vicekrallığı dönemi burada sona erdi.",
   kaynak:"Treccani, Enciclopedia Italiana on line, Utrecht, https://www.treccani.it/enciclopedia/utrecht/ — okunan: 11 aprile 1713 (Fransa; Savoy, İngiltere vb. ile)", yer_id:"Utrecht" },
@@ -405,17 +405,17 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Cenova donanması, rakip deniz cumhuriyeti Pisa'yı Meloria açıklarında ağır bir yenilgiye uğrattı; binlerce Pisalı esir alındı. Savaş, Pisa'nın Akdeniz'deki deniz gücü olma iddiasını fiilen bitirdi ve Cenova'yı Batı Akdeniz'in tartışmasız hâkimi yaptı.",
   kaynak:"Treccani, Enciclopedia Italiana on line, meloria, https://www.treccani.it/enciclopedia/meloria/ — okunan: 1284 · 30.12.2026 gün teyidi: Enc. Italiana «Meloria», https://www.treccani.it/enciclopedia/meloria_(Enciclopedia-Italiana)/ : savaş 6 Ağustos (1284)", yer_kon:[43.545,10.22] },
 
-{ kimlik:"m-007848","toprak":false,  devlet:"cenova", t:"1298-09-08", b:"Curzola deniz zaferi — Venedik rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007848","toprak":false,  devlet:"cenova", t:"1298-09-08", b:"Curzola deniz zaferi — Venedik rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", 
   etiket:["ceneviz","askeri","konu-askeri"],
   d:"Dalmaçya açıklarında Venedik donanmasını ağır yenilgiye uğratan Cenova, esirler arasında yakaladığı Marco Polo'yu Cenova zindanına attı — Polo seyahatnâmesini burada bir hücre arkadaşına dikte ettirdi. İki cumhuriyetin bir asrı aşan deniz rekabeti bu zaferle zirveye çıktı.",
   kaynak:"Enciclopedia Italiana (Treccani) «Curzola», https://www.treccani.it/enciclopedia/curzola_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 8 Eylül 1298", yer_id:"Korçula (Kurzola)" },
 
-{ kimlik:"m-008374","toprak":true,  devlet:"cenova", t:"1266-01-01", b:"Kefe kolonisinin kurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-008374","toprak":true,  devlet:"cenova", t:"1266-01-01", b:"Kefe kolonisinin kurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", 
   etiket:["ceneviz","ekonomi","toprak-kazanc","konu-askeri","konu-ekonomi"],
   d:"Cenova, Kırım'ın güney kıyısında Kefe (Caffa) kolonisini kurdu; koloni bir buçuk asır boyunca cumhuriyetin Karadeniz-İpek Yolu ticaretindeki en kârlı üssü ve Doğu Avrupa köle ticaretinin ana limanı olacaktı.",
   kaynak:"A. T. Özcan, «Altın Orda Hanlığı Zamanında Karadeniz'in Kafkasya Sahillerinde Cenovalı Tüccarlar», Marmara Türkiyat Araştırmaları Dergisi VII/1 (2020), s. 91-105, doi:10.16985/mtad.752865, https://dergipark.org.tr/en/download/article-file/1151076 (19.12.2026 okundu; hakemli): yerleşme izni 1266 ile 1268 arasında · TDV «Kefe»: 1266 civarı (önceki oturumda okundu) · Enciclopedia Italiana (1930) «Caffa», https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Theodosia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theodosia (19.12.2026 okundu). Kaynağın verdiği: 1266'dan kısa süre sonra [yalnız yıl düzeyinde, yaklaşık; gün teyitsiz] · 30.12.2026: kaynakta gösterilen Treccani/akademik sayfalar (DergiPark mtad.752865, Enc. Italiana «Caffa») arandı, gün bulunamadı", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): Ölçüt yeniden bakıldı: hakemli güncel kaynak Özcan 2020 izni 1266-1268 arasına koyar, kesin yıl tartışmalıdır; 1266 alt sınırdır. 1346-01-01 → 1266-01-01. TDV, Enciclopedia Italiana ve EB1911 1266 civarını verir; harita da Kefe'yi 1266'dan Ceneviz gösterir.", yer_id:"Kefe" },
 
-{ kimlik:"m-008390","toprak":false,  devlet:"cenova", t:"1347-01-01", b:"Kefe kuşatması ve Kara Ölüm'ün Avrupa'ya taşınması", tur:"salgin", onem:3, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kara Ölüm 1346 Altın Orda maddesinde 5; aynı salgının tekrarları 4", kapsam:"dis", yer_id:"",
+{ kimlik:"m-008390","toprak":false,  devlet:"cenova", t:"1347-01-01", b:"Kefe kuşatması ve Kara Ölüm'ün Avrupa'ya taşınması", tur:"salgin", onem:3, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kara Ölüm 1346 Altın Orda maddesinde 5; aynı salgının tekrarları 4", kapsam:"dis", 
   etiket:["ceneviz","kriz","salgin","konu-siyasi","afet","afet-salgin"],
   d:"Altın Orda kuvvetlerinin Kefe'yi kuşatması sırasında, kuşatmacıların vebadan ölen cesetleri mancınıkla surların içine atmasıyla salgının kente sıçradığı anlatılır; kaçan Cenevizli tüccar gemileri hastalığı 1347 sonunda Sicilya'ya, oradan bütün Avrupa'ya taşıdı. Kara Ölüm'ün Avrupa'ya girişinin en çok anılan öyküsü, tek bir Ceneviz kolonisinden başlar ve kıtanın nüfusunun üçte birini silecek bir felakete dönüşür.",
   kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), Black Death bolumu ; Enc.Italiana \"Caffa\" https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ — okunan: 1346-1348 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · 30.12.2026: Enc. Italiana «Caffa» arandı, gün bulunamadı", yer_id:"Kefe" },
@@ -425,28 +425,28 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Macaristan ve Padova ile ittifak hâlindeki Cenova donanması Chioggia'yı ele geçirip Venedik lagününün içine kadar girdi — cumhuriyet tarihinin Venedik'e en yaklaştığı andır. Ama Venedik'in çaresizlik içinde topladığı yeni donanma bir yıl içinde dengeyi tersine çevirecekti.",
   kaynak:"Storia di Venezia (Treccani) «La lotta contro Genova», https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ (19.12.2026 okundu). Kaynağın verdiği: 16 Ağustos 1379", yer_kon:[45.219,12.279] },
 
-{ kimlik:"m-008788","toprak":false,  devlet:"cenova", t:"1381-08-08", b:"Torino Barışı — Chioggia Savaşı'nın sona ermesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-008788","toprak":false,  devlet:"cenova", t:"1381-08-08", b:"Torino Barışı — Chioggia Savaşı'nın sona ermesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
   etiket:["ceneviz","antlasma","konu-diplomasi"],
   d:"Savoya Kontu'nun arabuluculuğuyla imzalanan barış, Cenova'nın lagüne girmesine rağmen savaşı kesin bir zaferle bitiremediğini tescil etti; iki cumhuriyet arasındaki üstünlük mücadelesi bundan sonra giderek Venedik lehine dönecekti.",
   kaynak:"Treccani Enciclopedia Italiana «Chioggia», https://www.treccani.it/enciclopedia/chioggia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1381 (Torino antlaşması ile sona erdi; gün verilmiyor) · 30.12.2026 gün teyidi: Enc. Italiana «Torino», https://www.treccani.it/enciclopedia/torino_(Enciclopedia-Italiana)/ : barış 8 Ağustos 1381", yer_id:"Torino" },
 
-{ kimlik:"m-009727","toprak":true,  devlet:"cenova", t:"1453-06-01", gun:"Haziran 1453 başı (857 Cemaziyelevvel sonu); gün TDV ifadesi", b:"İstanbul'un fethi — Galata'nın (Pera) Osmanlı'ya bağlanması", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009727","toprak":true,  devlet:"cenova", t:"1453-06-01", gun:"Haziran 1453 başı (857 Cemaziyelevvel sonu); gün TDV ifadesi", b:"İstanbul'un fethi — Galata'nın (Pera) Osmanlı'ya bağlanması", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", 
   ic_not_gun:"HAKEM (LAB 15.12.2026, Ç-LAB-1215-5 kapandı): 29 Mayıs fetih günüdür, Galata'nın bağlanma günü değil. TDV GALATA (İ. Ortaylı, c.13 s.303-307) ahidnâme '857 Cemâziyelevveli sonlarında (1453 Haziran başları)'; Cemâziyelevvel 857 = 12 Mayıs–10 Haziran 1453 (tablo) ∩ Haziran → 1453-06-01; İnalcık, Ottoman Galata 1453-1553 (2010) özeti 'ahd-name of June 1, 1453'. Karar 1453-06-01; t taşıma (çeviri anahtarı + kırılma ±30 gün) yazıcı işi, borç.",
   etiket:["ceneviz","toprak-kayip","kriz","konu-askeri","konu-siyasi"],
   d:"II. Mehmed'in İstanbul'u fethiyle, Haliç karşısındaki Ceneviz kolonisi Galata (Pera) tarafsızlığını koruyamayıp teslim oldu; Osmanlı yönetimi kolonizasyon ayrıcalıklarının çoğunu tanısa da, cumhuriyetin Boğaz'daki bağımsız siyasî varlığı fiilen sona erdi. Bu, Cenova'nın Doğu Akdeniz koloni ağının çözülüşünün ilk büyük halkasıdır.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Galata' (Fatih ahidnâmesi, 857 Cemâziyelevvel sonu = 1453 Haziran başı)", ic_not_kaynak:"`dunya` hizalaması 5 korundu", ic_not_t:"UMIT 15.12.2026 (koordinatör görevi, A1): t 1453-05-29 → 1453-06-01. Eski gün İstanbul'un fetih gününün (29 Mayıs) devralınmasıydı; Galata teslimi ayrı olay: TDV 'Galata' maddesi Fatih ahidnâmesini 857 Cemâziyelevvel sonu (Haziran başı) verir. 1 Haziran = 'Haziran başı' için ayın ilk günü (tam gün TDV'de yok, hicrî sonu 7-8 Haziran'a düşebilir; yaklaşıklık beyanlı). Ikinci bağımsız akademik kaynak okunmadı. Ikiz kayıtlar DOKUNULMADI: m-009731 (kronoloji_italya_sehir.js, anahtarların teslimi 1453-05-29, TDV 'Ceneviz' 29 Mayıs okuması) ve m-024586 (devletler.js galata-pera künye, 1453-05-29): bu ikisi teslim günü, m-009727 ise ahidnâme/bağlanma. Künye t (devletler.js galata-pera 1453-05-29) ve ceviri_*: KRONOLOJI_ITALYA:1453-05-29 anahtarı yok (grep 0), çeviri dizini değişikliği gerekmiyor; kapı ölçer.", yer_id:"İstanbul" },
 
-{ kimlik:"m-009757", devlet:"cenova", t:"1346-06-15", b:"Sakız Adası'nın Maona şirketi idaresine geçmesi", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-009757", devlet:"cenova", t:"1346-06-15", b:"Sakız Adası'nın Maona şirketi idaresine geçmesi", tur:"idari", onem:3, dunya:2, kapsam:"ic", 
   etiket:["ceneviz","ekonomi","konu-idari","konu-ekonomi"],
   d:"Cenova'nın Ege'deki en değerli kolonisi Sakız (Chios), doğrudan devlet yönetimi yerine Giustiniani ailesinin başını çektiği bir hissedarlar şirketi olan Maona'nın idaresine bırakıldı — ortaçağ Avrupa'sının erken bir özel-sermaye sömürgecilik modelidir.",
   kaynak:"Frankika (École française d'Athènes) «Occupation de Chios (1346-1566)», https://frankika.efa.gr/en/node/14709 (19.12.2026 okundu; Argenti 1958'in Ceneviz arşiv belgeleri) · TDV «Sakız Adası» (A. F. Örenç, c. 36, s. 6-10): 15-21 Haziran 1346 (önceki oturumda okundu) · Encyclopaedia Britannica 11. baskı (1911) «Chios», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chios · Enciclopedia Italiana (1933) «Genova», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 1346", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): Ölçüt yeniden bakıldı: 1346 yılı güncel akademik kaynakta (École française d'Athènes) teyitli; 15 Haziran günü yalnız TDV'dendir. 1455-01-01 → 1346-06-15. TDV günü, EB1911 ve Enciclopedia Italiana yılı verir; 1455 için dayanak bulunamadı; harita da 1346-06-15 gösterir.", yer_id:"Sakız" },
 
-{ kimlik:"m-009810","toprak":true,  devlet:"cenova", t:"1459-06-20", b:"Amasra kolonisinin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009810","toprak":true,  devlet:"cenova", t:"1459-06-20", b:"Amasra kolonisinin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", 
   etiket:["ceneviz","toprak-kayip","konu-askeri"],
   d:"Fatih Sultan Mehmed'in Karadeniz seferi sırasında Cenova'nın Anadolu kıyısındaki kolonisi Amasra, direnmeden Osmanlı'ya teslim oldu; Karadeniz kıyısındaki Ceneviz varlığının tasfiyesinin ilk adımlarından biriydi.",
   kaynak:"Kenan İnan, 'Trabzon’un Osmanlılar Tarafından Fethi' (KTÜ; DergiPark), https://dergipark.org.tr/tr/download/article-file/219243 (19.12.2026 okundu). Kaynağın verdiği: 1459 (yalnız yıl; 20 Haziran görülmedi) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: DergiPark 219243, Treccani arama (Amasra/Amastri), TDV (403, okunamadı) arandı, gün bulunamadı", yer_id:"Amasra" },
 
-{ kimlik:"m-010007","toprak":true,  devlet:"cenova", t:"1475-06-06", b:"Kefe'nin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010007","toprak":true,  devlet:"cenova", t:"1475-06-06", b:"Kefe'nin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", 
   etiket:["ceneviz","toprak-kayip","askeri","konu-askeri"],
   d:"Gedik Ahmed Paşa komutasındaki Osmanlı donanması Kefe'yi kuşatıp birkaç gün içinde teslim aldı; cumhuriyetin bir buçuk asırlık Kırım koloni ağının kalbi kayboldu. Kefe'nin düşüşü, Cenova'nın Karadeniz'deki ekonomik varlığının fiilen sonu anlamına geliyordu.",
   kaynak:"TDV İslâm Ansiklopedisi, «kefe» (islamansiklopedisi.org.tr/kefe) · 30.12.2026 gün teyidi: Enc. Italiana «Caffa», https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ : şehrin teslimi 6 Haziran 1475", yer_id:"Kefe" },
@@ -456,7 +456,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Amiral Andrea Doria, Fransız nüfuzundan koparıp İmparator V. Karl'la ittifaka giren cumhuriyette aristokratik bir anayasa reformu yaptı; iki yılda bir seçilen doge sistemiyle iç hizip çatışmalarını dizginleyen bu düzen, cumhuriyetin 1797'ye kadar sürecek son siyasî çerçevesi oldu.",
   kaynak:"Dizionario Biografico degli Italiani, 'Doria, Andrea' (Treccani), https://www.treccani.it/enciclopedia/andrea-doria_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1528 (anayasa reformu yılı; 12 Eylül görülmedi) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: DBI «Doria, Andrea», Enc. Italiana «Doria» ve «Genova» (yalnız Doria'nın 9/13 Eylül 1528 girişi) arandı, gün bulunamadı", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-51) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi; \"il 9 settembre 1528\"; EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/ ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
-{ kimlik:"m-011456","toprak":true,  devlet:"cenova", t:"1566-04-14", b:"Sakız Adası'nın Osmanlı'ya ilhakı — son Ege kolonisinin kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011456","toprak":true,  devlet:"cenova", t:"1566-04-14", b:"Sakız Adası'nın Osmanlı'ya ilhakı — son Ege kolonisinin kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", 
   etiket:["ceneviz","toprak-kayip","konu-askeri"],
   d:"Kaptan-ı Derya Piyale Paşa'nın donanması Sakız'ı işgal edip Giustiniani ailesinin iki asırlık Maona idaresine son verdi; Cenova'nın Doğu Akdeniz'deki son kolonisi de böylece kayboldu ve cumhuriyet artık yalnızca Ligurya kıyısı ve Korsika'ya sıkışmış bir güç hâline geldi.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Sakız Adası': \"Kaptanıderyâ Piyâle Paşa tarafından çatışma olmaksızın zaptedildi. Cenevizliler İstanbul'a gönderildi (24 Ramazan 973 / 14 Nisan 1566) ... Bu fetihle Sakız'da 220 yıl süren Maona hâkimiyeti son buldu\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu, slug `sakiz-adasi` canlı) | data/devletler.js `cenova` embedded kronolojisiyle birebir uyumlu", yer_id:"Sakız" },
@@ -566,7 +566,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Otuz Yıl Savaşları sırasında Alp geçitlerinden bulaşan veba, Lombardiya'yı vurdu; şehir nüfusunun önemli bir bölümü öldü. Salgın, on yedinci yüzyıl İtalyan edebiyatının en tanınmış romanı Alessandro Manzoni'nin \"Nişanlılar\"ında (I Promessi Sposi) ölümsüzleştirilecekti.",
   kaynak:"Enciclopedia Italiana, \"Milano\", Treccani https://www.treccani.it/enciclopedia/milano_(Enciclopedia-Italiana)/ — okunan: 1630" },
 
-{ kimlik:"m-013125","toprak":true,  devlet:"milano-dukaligi", t:"1706-09-07", b:"Torino Savaşı — Fransızların Milano'dan çıkarılması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013125","toprak":true,  devlet:"milano-dukaligi", t:"1706-09-07", b:"Torino Savaşı — Fransızların Milano'dan çıkarılması", tur:"savas", onem:4, dunya:3, kapsam:"dis", 
   etiket:["milano","askeri","konu-askeri"],
   d:"İspanyol Veraset Savaşı sırasında Savoya-Avusturya ittifakı Fransız kuşatma ordusunu Torino'da yenilgiye uğrattı; bu zafer, Fransa'nın Kuzey İtalya'daki nüfuzunu kırıp Milano'nun Avusturya Habsburglarına geçmesinin yolunu açtı.",
   kaynak:"Enciclopedia Italiana, \"Torino\", Treccani https://www.treccani.it/enciclopedia/torino_(Enciclopedia-Italiana)/ — okunan: 1706-09-07", yer_id:"Torino" },
@@ -597,7 +597,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Magenta zaferinin ardından II. Vittorio Emanuele ve III. Napolyon, coşkuyla karşılandıkları Milano'ya birlikte girdi; Avusturya'nın kırk dört yıllık Lombardiya yönetimi burada fiilen sona erdi.",
   kaynak:"Treccani, \"Risorgimento\" https://www.treccani.it/enciclopedia/risorgimento/ — okunan: 1859-06-08" },
 
-{ kimlik:"m-015678","toprak":true,  devlet:"milano-dukaligi", t:"1859-11-10", b:"Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015678","toprak":true,  devlet:"milano-dukaligi", t:"1859-11-10", b:"Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", 
   etiket:["milano","antlasma","son","konu-siyasi","konu-diplomasi"],
   d:"II. Bağımsızlık Savaşı'nı resmen sonlandıran antlaşma, Avusturya'nın Lombardiya'dan (Venedik hariç) çekilmesini ve bölgenin Sardinya-Piyemonte'ye katılmasını tescil etti; Milano Dükalığı'nın bağımsız-taşra tarihi burada son buldu, şehir birleşecek İtalya'nın en büyük sanayi merkezi olacaktı.",
   kaynak:"Dizionario Biografico degli Italiani, 'Paglia, Enrico' (Treccani), https://www.treccani.it/enciclopedia/enrico-paglia_(Dizionario-Biografico)/ · Dizionario di Storia (2010), 'Lombardo-Veneto, regno' (Treccani), https://www.treccani.it/enciclopedia/regno-lombardo-veneto_(Dizionario-di-Storia)/ (19.12.2026 okundu). Kaynağın verdiği: 10 Kasım 1859", yer_id:"Zürih", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-56) BULUNDU, tek kaynak, çift teyit YOK: 10 Kasım 1859; \"Le 10 novembre fut signée à Zurich la paix\"; HLS Autriche, https://hls-dhs-dss.ch/fr/articles/046995/" },
@@ -751,33 +751,33 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Ghibelline (İmparator yanlısı) Siena, sürgündeki Floransalı Ghibellinelerin ve Napoli Kralı Manfred'in desteğiyle Guelph (Papa yanlısı) Floransa ordusunu Montaperti'de ağır bir yenilgiye uğrattı— Dante bu savaşın kanla kızaran Arbia nehrini \\\"İlahi Komedya\\\"da anacaktı. Zafer kısa sürdü: dokuz yıl sonra Floransa aynı ittifak dengesiyle intikamını alacaktı.", ic_not_d:"(Bu olay `data/devletler.js`de zaten kayıtlı; pencere öncesi (1260) olduğu için açılış madde olarak, sonraki dönemin arka planını vermek üzere alındı.)",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911), «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 4 Eylül 1260", yer_kon:[43.32,11.451], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-60) BULUNDU, tek kaynak, çift teyit YOK: 4 Eylül 1260; \"Il 4 settembre 1260 a Montaperti\"; DBI Provenzano Salvani, T provenzano-salvani_(Dizionario-Biografico)/" },
 
-{ kimlik:"m-008411","toprak":false,  devlet:"siena", t:"1348-01-01", b:"Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki", tur:"salgin", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-008411","toprak":false,  devlet:"siena", t:"1348-01-01", b:"Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki", tur:"salgin", onem:4, dunya:2, kapsam:"ic", 
   etiket:["siena","kriz","mimari","konu-siyasi","konu-imar","afet","afet-salgin"],
   d:"Veba, Siena nüfusunun büyük bir bölümünü öldürdü; şehrin o dönemde Hristiyanlığın en büyük katedrali olmayı hedefleyen devasa genişletme projesi (bugün yalnız yarım kalan duvarlarıyla görülür) işçi ve kaynak kıtlığı yüzünden terk edildi. Salgın öncesi zenginliğinin zirvesindeki cumhuriyet, bu tarihten sonra bir daha eski gücüne kavuşamadı.",
   kaynak:"Treccani \"Siena\" https://www.treccani.it/enciclopedia/siena/ ; Enciclopedia Italiana \"Siena\" https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ — okunan: 1348 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · 30.12.2026: kaynakta gösterilen Treccani/akademik sayfalar (Siena) arandı, gün bulunamadı", yer_id:"Siena" },
 
 
-{ kimlik:"m-006983","toprak":true,  devlet:"ferrara", t:"1240-01-01", b:"Este ailesinin Ferrara'da beyliğini kurması", tur:"kurulus", onem:4, dunya:1, kapsam:"ic", yer_id:"",
+{ kimlik:"m-006983","toprak":true,  devlet:"ferrara", t:"1240-01-01", b:"Este ailesinin Ferrara'da beyliğini kurması", tur:"kurulus", onem:4, dunya:1, kapsam:"ic", 
   etiket:["ferrara","este","kurulus","konu-siyasi"],
   d:"Kuzey İtalya'nın en eski hanedanlarından biri olan Este ailesi, Po nehri deltasındaki Ferrara'da kalıcı bir senyörlük kurdu; hanedan sonraki altı asır boyunca Rönesans İtalya'sının en uzun ömürlü küçük saraylarından birini yönetecekti.",
   kaynak:"Dizionario Biografico degli Italiani, 'Salinguerra Torelli' (Treccani), https://www.treccani.it/enciclopedia/salinguerra-torelli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Haziran 1240 [yalnız yıl ve ay teyitli; gün teyitsiz] · 30.12.2026: DBI «Salinguerra Torelli», Enc. Italiana «Ferrara» (yalnız yıl/ay) arandı, gün bulunamadı", yer_id:"Ferrara", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-62) BULUNDU, tek kaynak, çift teyit YOK: (yıl); Haziran 1240; \"nel giugno del 1240 ... il plurisecolare dominio estense\"; DBI Salinguerra Torelli, T salinguerra-torelli_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
-{ kimlik:"m-009955", devlet:"ferrara", t:"1471-04-14", b:"Papalık'ın 'Ferrara Dükü' unvanını tanıması", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", yer_id:"",
+{ kimlik:"m-009955", devlet:"ferrara", t:"1471-04-14", b:"Papalık'ın 'Ferrara Dükü' unvanını tanıması", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", 
   etiket:["ferrara","este","hanedan","konu-siyasi","konu-hanedan"],
   d:"Papa, Este hanedanının beyliğini resmen dükalık statüsüne yükseltti; Ferrara sarayı bu dönemde İtalya'nın en zengin edebiyat ve müzik merkezlerinden birine dönüşecekti.",
   kaynak:"Dizionario Biografico degli Italiani, 'Borso d'Este' (Treccani), https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Nisan 1471 (Roma, yatırım töreni) · 30.12.2026 gün teyidi: DBI «Borso d'Este», https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/ : yatırım töreni 14 Nisan 1471", yer_id:"Roma", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-63) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 14 Nisan 1471 (yatırım töreni); \"a Roma il 14 apr. 1471\"; DBI Borso d'Este, T borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/" },
 
-{ kimlik:"m-010592","toprak":false,  devlet:"ferrara", t:"1516-01-01", b:"Ariosto'nun 'Çılgın Orlando'yu yayımlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-010592","toprak":false,  devlet:"ferrara", t:"1516-01-01", b:"Ariosto'nun 'Çılgın Orlando'yu yayımlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", 
   etiket:["ferrara","este","kultur","kultur","konu-kultur"],
   d:"Este sarayının şairi Ludovico Ariosto, şövalyelik destanı geleneğini ironiyle harmanlayan \"Orlando Furioso\"nun ilk baskısını Ferrara'da yayımladı; eser, İtalyan edebiyatının en etkili şiir yapıtlarından biri olarak sonraki yüzyılların Avrupa edebiyatını (Spenser, Cervantes) doğrudan etkileyecekti.",
   kaynak:"Treccani, DBI, Ludovico Ariosto, https://www.treccani.it/enciclopedia/ludovico-ariosto_(Dizionario-Biografico)/ — okunan: Orlando furioso ilk baskı Ferrara 1516 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · 30.12.2026: DBI «Ariosto» (yalnız 1516) arandı, gün bulunamadı", yer_id:"Ferrara" },
 
-{ kimlik:"m-011906","toprak":true,  devlet:"ferrara", t:"1598-01-12", b:"Ferrara'nın Papalık Devleti'ne ilhakı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011906","toprak":true,  devlet:"ferrara", t:"1598-01-12", b:"Ferrara'nın Papalık Devleti'ne ilhakı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", 
   etiket:["ferrara","este","toprak-kayip","konu-askeri"],
   d:"Meşru (evlilik-içi) bir varis bırakmadan ölen dük Alfonso II'nin ardından Papa VIII. Clement, feodal hukuku gerekçe göstererek Ferrara'yı doğrudan Papalık Devleti'ne kattı; Este hanedanı payitahtını kuzeydeki Modena'ya taşımak zorunda kaldı.",
   kaynak:"Dizionario Biografico degli Italiani, 'Clemente VIII, papa' (Treccani), https://www.treccani.it/enciclopedia/papa-clemente-viii_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 12 Ocak 1598 (Cesare d'Este'nin feragati) · 30.12.2026 gün teyidi: DBI «Clemente VIII», https://www.treccani.it/enciclopedia/papa-clemente-viii_(Dizionario-Biografico)/ : feragat 12 Ocak 1598", yer_id:"Ferrara", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-64) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1598; \"La devoluzione del ducato alla Chiesa (1598)\"; T ferrara/" },
 
-{ "taraflar": ["ferrara","sardinya-piyemonte"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: ferrara, sardinya-piyemonte (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-015653","toprak":true,  devlet:"ferrara", t:"1860-03-18", b:"Modena'nın Sardinya-Piyemonte'ye katılması", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
+{ "taraflar": ["ferrara","sardinya-piyemonte"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: ferrara, sardinya-piyemonte (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-015653","toprak":true,  devlet:"ferrara", t:"1860-03-18", b:"Modena'nın Sardinya-Piyemonte'ye katılması", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", 
   etiket:["ferrara","este","milliyetcilik","son","konu-siyasi"],
   d:"II. Bağımsızlık Savaşı'nın yarattığı devrimci dalgada Modena'daki Este dükü tahtından indirildi ve bölge halkoylamasıyla Sardinya-Piyemonte'ye katıldı; altı asırlık Este hanedanlığı böylece son buldu.",
   kaynak:"Dizionario Biografico degli Italiani, «Farini, Luigi Carlo», https://www.treccani.it/enciclopedia/luigi-carlo-farini_(Dizionario-Biografico)/: plebisit 11-12 Mart 1860, sonuç 18 Mart'ta krala sunuldu · Treccani, Modena (yerleşim zinciri, 1860-03-18) · 30.12.2026 gün teyidi: DBI «Farini, Luigi Carlo», https://www.treccani.it/enciclopedia/luigi-carlo-farini_(Dizionario-Biografico)/ : Emilia oylaması 11-12 Mart, sonuçların Torino'da krala sunuluşu 18 Mart 1860", yer_id:"Modena", ic_not:"17.12 P6: eski 1859-01-01 → 1860-03-18 (eski Ferrara künye ucundan devralınmıştı; plebisit Mart 1860; Modena yerleşim kırılması zaten 1860-03-18). || 16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-65) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); Sardinya'ya katılım plebisitle Mart 1860 (1859: dük ayrıldı, Farini diktatörlüğü); \"per il plebiscito del marzo 1860\"; EI Modena, T modena_(Enciclopedia-Italiana)/ ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
@@ -786,7 +786,7 @@ window.KRONOLOJI_COK_ITALYA = [
 // VII. SAVOYA → SARDİNYA-PİYEMONTE KRALLIĞI → İTALYA KRALLIĞI (Torino → Roma)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-009312", devlet:"savoya", t:"1416-02-19", b:"Savoya'nın dükalığa yükseltilmesi", tur:"kurulus", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-009312", devlet:"savoya", t:"1416-02-19", b:"Savoya'nın dükalığa yükseltilmesi", tur:"kurulus", onem:4, dunya:2, kapsam:"ic", 
   etiket:["piyemonte","savoya","hanedan","konu-siyasi","konu-hanedan"],
   d:"İmparator Sigismund, VIII. Amedeo'yu Alp geçitlerini denetleyen kadim Savoya kontluğunun dükü ilan etti; hanedan bu unvanla üç asır boyunca Fransa ile İtalya arasındaki jeopolitik menteşe konumunu koruyacaktı.",
   kaynak:"Dizionario Biografico degli Italiani, 'Amedeo VIII, duca di Savoia' (Treccani), https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1416 (yalnız yıl; 19 Şubat okunmuş kaynakta yok) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: ÇELİŞKİ: Enc. Italiana «Amedeo VIII» dükalık 9 Şubat 1416 (DBI yalnız 1416); 19 Şubat okunan metinde yok; gün değiştirilmedi arandı, gün bulunamadı", yer_id:"Chambéry", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-66) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1416; 19 Şubat görülmedi; \"Due anni dopo (1416) ... Sigismondo concesse\"; DBI Amedeo VIII, T amedeo-viii-duca-di-savoia_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
@@ -801,7 +801,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"II. Vittorio Amedeo, kısa süre önce elde ettiği Sicilya tacını Avusturya ile takas ederek Sardinya Krallığı unvanını aldı; Savoya hanedanı böylece \"dük\"lükten \"kral\"lığa yükseldi — bu unvan bir buçuk asır sonra birleşik İtalya'nın kraliyet çatısı olacaktı.",
   kaynak:"Dizionario Biografico degli Italiani, 'Vittorio Amedeo II di Savoia' (Treccani), https://www.treccani.it/enciclopedia/vittorio-amedeo-ii-di-savoia_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1720 (Sicilya-Sardinya takası kabulü 18 Mart 1720; 2 Ağustos görülmedi) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: DBI ve Enc. Italiana «Vittorio Amedeo II», Enc. Italiana «Sardegna» (adaya yerleşme 2 Eylül 1720) arandı, gün bulunamadı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-67) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1720 teslim (18 Mart 1720 Dörtlü İttifak'a katılım); 2 Ağustos görülmedi; DBI ve EI Vittorio Amedeo II, T vittorio-amedeo-ii-di-savoia_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
-{ kimlik:"m-014356","toprak":true,  devlet:"sardinya-piyemonte", t:"1798-12-09", b:"Savoya kralı Piyemonte'den çekildi: Fransız işgali altında geçici hükümet", tur:"isgal", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014356","toprak":true,  devlet:"sardinya-piyemonte", t:"1798-12-09", b:"Savoya kralı Piyemonte'den çekildi: Fransız işgali altında geçici hükümet", tur:"isgal", onem:4, dunya:2, kapsam:"dis", 
   etiket:["piyemonte","isgal","konu-askeri"],
   d:"IV. Carlo Emanuele tahttan feragate zorlanıp Sardinya'ya çekildi; Torino'da General Joubert geçici bir Piyemonte hükûmeti kurdu. Fransa'ya kesin ilhak 11 Eylül 1802'dedir.",
   kaynak:"archive.org tam metin arama (FTS), Dwyer, Napoleon: the path to power (2008) [id napoleonpathtopo0000dwye] — okunan: December 1798 Charles Emmanuel IV Piyemonte · 30.12.2026 gün teyidi: DBI «Carlo Emanuele IV», https://www.treccani.it/enciclopedia/carlo-emanuele-iv-di-savoia-re-di-sardegna_(Dizionario-Biografico)/ : kraliyet ailesi 9 Aralık 1798 akşamı Torino'dan ayrıldı · Treccani DBI «Baudisson, Innocenzo Maurizio» (Locorotondo): geçici hükûmet 09.12.1798", yer_id:"Torino" },
@@ -821,7 +821,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Kral Carlo Alberto, 1848 devrim dalgasının baskısıyla anayasal bir monarşi kuran Statuto Albertino'yu ilan etti; belge yalnız Piyemonte'de değil, 1861'de bütün birleşik İtalya Krallığı'nın (ve 1946'ya kadar) temel anayasası olarak kalacaktı — İtalya siyasî tarihinin en uzun ömürlü anayasal metnidir.",
   kaynak:"Treccani, Dizionario Biografico degli Italiani (DBI), Carlo Alberto (aynı madde) — okunan: Statuto 4 Mart'ta imzalandı, 5 mart 1848 yayımlandı · 30.12.2026 gün teyidi: DBI «Carlo Alberto», https://www.treccani.it/enciclopedia/carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/ : Statuto 4 Mart 1848 imzalandı (yayımı 5 Mart)" },
 
-{ kimlik:"m-015443","toprak":false,  devlet:"sardinya-piyemonte", t:"1848-03-23", b:"I. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015443","toprak":false,  devlet:"sardinya-piyemonte", t:"1848-03-23", b:"I. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", 
   etiket:["piyemonte","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Milano'nun Avusturya'ya karşı ayaklanmasından cesaret alan Carlo Alberto, Lombardiya'yı \"kurtarma\" gerekçesiyle Avusturya'ya savaş açtı; savaş bir yıl sonra Piyemonte'nin Novara'da ağır yenilgisiyle sonuçlanacak olsa da, İtalyan milliyetçi hareketinin ilk düzenli ordu-devlet girişimiydi.",
   kaynak:"Enciclopedia Italiana (1933), «Italia», Treccani, https://www.treccani.it/enciclopedia/italia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 23 Mart 1848", yer_id:"Torino", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-68) BULUNDU, tek kaynak, çift teyit YOK: 23 Mart 1848 (savaş kararı); \"il 23 marzo ... decideva l'entrata in guerra\"; DBI Carlo Alberto, T carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/" },
@@ -846,7 +846,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Cavour, Fransa İmparatoru III. Napolyon ile gizlice buluşup Avusturya'ya karşı ortak bir savaş ve savaş sonrası toprak paylaşımı (Piyemonte Lombardiya-Venedik'i alacak, Fransa karşılığında Savoy ve Nice'i alacak) üzerinde anlaştı; bu gizli pazarlık, bir yıl sonraki II. Bağımsızlık Savaşı'nın diplomatik zeminini kurdu.",
   kaynak:"W. R. Thayer, The Life and Times of Cavour, c. I (Boston 1914), archive.org lifetimescavour01thayuoft, s.528: 'It was Wednesday, July 21, 1858. At eleven o'clock Cavour was shown ... into the Emperor's cabinet' (Cavour 20 Temmuz akşamı Plombières'e ulaştı)", yer_kon:[47.965,6.458] },
 
-{ kimlik:"m-015661","toprak":false,  devlet:"sardinya-piyemonte", t:"1859-04-29", b:"II. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015661","toprak":false,  devlet:"sardinya-piyemonte", t:"1859-04-29", b:"II. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", 
   etiket:["piyemonte","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Avusturya, Piyemonte'nin seferberliğini durdurmasını isteyen bir ültimatom verip reddedilince savaş ilan etti — tam olarak Cavour'un Plombières'te tasarladığı senaryoydu. Fransız-Piyemonte ordusu birkaç ay içinde Lombardiya'yı ele geçirecekti.",
   kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Austrian ultimatum bölümü: 'At last, on the 29th, the vanguard and three army corps crossed the Ticino at Gravellone and two other corps at Bereguardo' (Gyulai, 29 Nisan 1859)", yer_id:"Torino" },
@@ -891,7 +891,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Garibaldi, hükümetin onayı olmadan Roma'yı Papalık'tan almak için gönüllü topladı; kral II. Vittorio Emanuele, Fransa'yı kızdırmaktan çekinerek düzenli orduyu Garibaldi'nin üstüne gönderdi ve Aspromonte'de kısa bir çatışmada Garibaldi yaralanıp esir alındı — birleşme hareketinin kendi içindeki devlet-gönüllü gerilimini açığa çıkaran olaydır.",
   kaynak:"G. Basile, Storia della ferita del generale Garibaldi toccata il 29 agosto 1862 in Aspromonte (1863; archive.org b22333538, başlık ve giriş alıntısı) (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı); ayrıca Bolton King (1899) s.244 okundu", yer_kon:[38.17,15.9] },
 
-{ kimlik:"m-015849","toprak":false,  devlet:"italya", t:"1866-06-20", b:"III. Bağımsızlık Savaşı'nın ilanı", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015849","toprak":false,  devlet:"italya", t:"1866-06-20", b:"III. Bağımsızlık Savaşı'nın ilanı", tur:"savas", onem:4, dunya:4, kapsam:"dis", 
   etiket:["italya-birlik","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"İtalya, Prusya ile ittifak kurup Avusturya'ya savaş açtı; amaç, Avusturya Prusya'ya karşı savaşırken Venedik'i almaktı. İtalyan ordusu Custoza'da karada, donanması Lissa'da denizde yenilse de, Prusya'nın Königgrätz'de kazandığı zafer İtalya'yı savaşın galip tarafına taşıdı.",
   kaynak:"TDV İslâm Ansiklopedisi, «italya» (islamansiklopedisi.org.tr/italya): Venedik 1866'da İtalya topraklarına katıldı · 30.12.2026 gün teyidi: Treccani «Risorgimento», https://www.treccani.it/enciclopedia/risorgimento/ ve Dizionario di Storia «Italia», https://www.treccani.it/enciclopedia/italia_(Dizionario-di-Storia)/ : savaş ilanı 20 Haziran 1866", yer_id:"Floransa" },
@@ -911,12 +911,12 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Roma'nın önceki yıl alınmasının ardından kral II. Vittorio Emanuele şehre resmî girişini yaptı ve başkent Floransa'dan Roma'ya taşındı; İtalya Krallığı'nın toprak ve idari birleşmesi böylece fiilen tamamlandı.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Victor Emmanuel II.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Victor_Emmanuel_II. (19.12.2026 okundu). Kaynağın verdiği: 2 Temmuz 1871 (EB Victor Emmanuel II); aynı ansiklopedinin «Italy» maddesi Temmuz 1872 yazıyor (iç tutarsızlık)" },
 
-{ kimlik:"m-016249","toprak":false,  devlet:"italya", t:"1882-05-20", b:"Üçlü İttifak'ın imzalanması", tur:"ittifak", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016249","toprak":false,  devlet:"italya", t:"1882-05-20", b:"Üçlü İttifak'ın imzalanması", tur:"ittifak", onem:5, dunya:5, kapsam:"dis", 
   etiket:["italya-birlik","ittifak","diplomasi","konu-diplomasi"],
   d:"İtalya, Fransa ile Tunus üzerine yaşadığı sömürge rekabetinin ardından Almanya ve Avusturya-Macaristan ile savunma amaçlı bir ittifak imzaladı — ironik biçimde, Avusturya'ya karşı üç bağımsızlık savaşı vermiş bir devlet, şimdi o devletle aynı ittifak masasındaydı. Bu ittifak sistemi, otuz iki yıl sonra I. Dünya Savaşı'nın patlak vermesindeki blok yapısının kurucu taşlarından biri olacaktı.",
   kaynak:"A. F. Pribram, The Secret Treaties of Austria-Hungary 1879-1914, c. I (Harvard UP 1920), s.64 ve sonrası: 'The Triple Alliance of 1882 ... Vienna, May 20, 1882'; ayrıca The Background of the War (1918) 'signed at Vienna, May 20, 1882, by Count Kalnoky ... and Count Robilant'", yer_id:"Viyana" },
 
-{ kimlik:"m-016512","toprak":false,  devlet:"italya", t:"1896-03-01", b:"Adwa Savaşı yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016512","toprak":false,  devlet:"italya", t:"1896-03-01", b:"Adwa Savaşı yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalya'nın Habeşistan'ı sömürgeleştirme girişimi, İmparator II. Menelik'in ordusuna Adwa'da ağır bir yenilgiyle sonuçlandı — bir Afrika devletinin bir Avrupa sömürgeci gücünü açık savaşta yenip bağımsızlığını koruduğu, dönemin nadir örneklerinden biri. Yenilgi İtalya'da hükümetin düşmesine yol açtı ve sömürge hırslarını on beş yıl geciktirdi.",
   kaynak:"TDV İslâm Ansiklopedisi, 'İtalya' maddesi (islamansiklopedisi.org.tr/italya): 'İtalya, Adova'da utanç verici bir hezimet yaşamış (1 Mart 1896)'", yer_id:"Adua" },
@@ -931,22 +931,22 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Sicilya-Kalabriya boğazını vuran 7,1 büyüklüğündeki deprem ve ardından gelen tsunami, Messina şehrinin neredeyse tamamını yıktı; tahmini yüz binin üzerinde can kaybıyla Avrupa tarihinin en yıkıcı doğal afetlerinden biri oldu.",
   kaynak:"Proceedings of the American Philosophical Society 48 (1909): 'disaster that overwhelmed Messina, Reggio and vicinity on December 28, 1908'; ayrıca Historical Seismograms and Earthquakes of the World (1988) 'December 28, 1908, Messina earthquake' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
-{ kimlik:"m-016803","toprak":false,  devlet:"italya", t:"1911-09-29", b:"Trablusgarp Savaşı'nın ilanı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016803","toprak":false,  devlet:"italya", t:"1911-09-29", b:"Trablusgarp Savaşı'nın ilanı", tur:"savas", onem:5, dunya:4, kapsam:"dis", 
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalya, Osmanlı Devleti'ne son Kuzey Afrika vilayeti Trablusgarp'ı devretmesi için ültimatom verip reddedilince savaş ilan etti; bu, İtalya'nın birleşmesinden sonraki ilk büyük sömürgeci savaşıydı ve tarihte uçağın askerî amaçla ilk kez kullanıldığı çatışma olarak da anılır.",
   kaynak:"TDV `trablusgarp-savasi`, gövde AYNEN: \"29 Eylül'de ilân edilen savaş\" · hassasiyet: GÜN. Daha önce kaydedilen \"1 Eylül 1911\" çelişkisi YANLIŞ SLUG'dan doğmuştu (`trablusgarp` = yer maddesi, savaşın maddesi değil); doğru maddenin gövdesi atlasla ÇELİŞMİYOR, çelişki KAPANDI", yer_id:"Roma" },
 
-{ kimlik:"m-016805","toprak":true,  devlet:"italya", t:"1911-10-05", b:"Trablus'un işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016805","toprak":true,  devlet:"italya", t:"1911-10-05", b:"Trablus'un işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalyan donanmasının bombardımanının ardından deniz piyadeleri Trablus şehrine çıkarma yaptı; kısa sürede kıyı şeridi ele geçirilse de iç bölgelerdeki (Osmanlı destekli, Mustafa Kemal'in de gönüllü katıldığı) direniş yıllarca sürecekti.",
   kaynak:"Treccani Enciclopedia Italiana «Tripoli», https://www.treccani.it/enciclopedia/tripoli_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 5 Ekim 1911 (Trablus şehri İtalyanlarca işgal edildi)", yer_id:"Trablus" },
 
-{ kimlik:"m-016833","toprak":true,  devlet:"italya", t:"1912-05-04", b:"Rodos ve Oniki Ada'nın işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016833","toprak":true,  devlet:"italya", t:"1912-05-04", b:"Rodos ve Oniki Ada'nın işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalya, Osmanlı'yı barışa zorlamak için Trablusgarp cephesinin dışında Ege'de bir ikinci cephe açıp Rodos ve çevresindeki on iki adayı işgal etti; adaların \"geçici\" olduğu antlaşmayla belirtilse de fiiliyatta otuz yıldan uzun süre İtalyan idaresinde kalacaktı.",
   kaynak:"TDV İslâm Ansiklopedisi, «oniki-ada» (islamansiklopedisi.org.tr/oniki-ada): İtalya 28 Nisan - 20 Mayıs 1912 arasında Rodos dahil adaları işgal etti [dönem teyitli; 4 Mayıs günü TDV'de yok]", yer_id:"Rodos" },
 
-{ kimlik:"m-016852","toprak":true,  devlet:"italya", t:"1912-10-18", b:"Uşi (Ouchy/Lozan) Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016852","toprak":true,  devlet:"italya", t:"1912-10-18", b:"Uşi (Ouchy/Lozan) Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","antlasma","kolonyalizm","konu-siyasi","konu-diplomasi"],
   d:"Osmanlı Devleti, Balkan Savaşı'nın patlak vermesiyle iki cepheli savaşı sürdüremeyeceğini görüp İsviçre'nin Uşi şehrinde imzalanan antlaşmayla Trablusgarp ve Bingazi'yi İtalya'ya bıraktı; Kuzey Afrika'daki son Osmanlı toprağı böylece kaybedildi.",
   kaynak:"TDV `trablusgarp` (gövdesi okundu): \"1912'de İsviçre'nin Uşi (Ouchy/Lozan) şehrinde yapılan antlaşma ile Osmanlı Devleti, Afrika'daki bu son vilâyetini İtalya'ya terkettiğini kabul etti\" — WebFetch ile doğrulandı", ic_not_kaynak:"tarih data/devletler.js `italya` ve `oniki-ada-italyan` embedded kronolojisiyle birebir uyumlu", yer_id:"Lozan" },
@@ -956,7 +956,7 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"I. Dünya Savaşı patlak verince İtalya, Üçlü İttifak'ın yalnız savunma savaşlarında geçerli olduğunu ileri sürerek (Avusturya-Macaristan'ın Sırbistan'a saldırısı saldırgan bir hareketti) tarafsızlığını ilan etti; hükümet aslında hangi tarafa katılırsa daha çok toprak kazanacağını hesaplayan gizli pazarlıklara girmişti.",
   kaynak:"Treccani Dizionario Biografico «Antonio Salandra», https://www.treccani.it/enciclopedia/antonio-salandra_(Dizionario-Biografico)/ · Treccani Enciclopedia Italiana «Guerra mondiale», https://www.treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 3 Ağustos 1914 (DBI Salandra); EI «Guerra mondiale» 2 Ağustos 1914 yazıyor" },
 
-{ kimlik:"m-017055", devlet:"italya", t:"1915-04-26", b:"Londra Gizli Antlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-017055", devlet:"italya", t:"1915-04-26", b:"Londra Gizli Antlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", 
   etiket:["italya-birlik","antlasma","diplomasi","konu-diplomasi"],
   d:"İtalya, İtilaf Devletleri ile gizlice imzaladığı antlaşmada Trentino, Güney Tirol, Trieste, İstria ve Dalmaçya'nın büyük kısmını vaat edilmesi karşılığında bir ay içinde İtilaf saflarında savaşa girmeyi kabul etti; bu vaatlerin savaş sonunda ancak kısmen tutulması, faşizmin yükselişini besleyecek \"sakatlanmış zafer\" söyleminin temelini atacaktı.",
   kaynak:"Treccani, Dizionario Biografico, 'Sonnino, Sidney Costantino, barone': \"portò l'Italia in guerra a fianco dell'Intesa con la firma del Patto di Londra (26 apr. 1915)\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_id:"Londra" },
@@ -976,12 +976,12 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Caporetto'nun tam bir yıl dönümünde başlatılan büyük İtalyan taarruzu, çökmekte olan Avusturya-Macaristan ordusunu kesin biçimde dağıttı; zafer, İtalya'nın savaştan galip çıkmasını sağladı ve Caporetto'nun utancını simgesel olarak sildi.",
   kaynak:"John Buchan, A History of the Great War, c. IV (London 1922), archive.org historyofgreatwa0004john_y6r0, Piave bölümü: 'Meantime, on Thursday, the 24th, the Grappa battle had begun'; Piave geçişi 26 Ekim civarı", yer_kon:[45.977,12.302] },
 
-{ kimlik:"m-017370", devlet:"italya", t:"1918-11-03", b:"Villa Giusti Mütarekesi — Avusturya-Macaristan'ın teslimi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-017370", devlet:"italya", t:"1918-11-03", b:"Villa Giusti Mütarekesi — Avusturya-Macaristan'ın teslimi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", 
   etiket:["italya-birlik","antlasma","son","konu-siyasi","konu-diplomasi"],
   d:"Vittorio Veneto zaferinin ardından Avusturya-Macaristan, İtalya ile ateşkes imzalayıp savaştan çekildi; mütareke, çok uluslu imparatorluğun dağılma sürecini de hızlandırdı. Trentino ve Trieste böylece fiilen İtalyan kontrolüne geçti.",
   kaynak:"John Buchan, A History of the Great War, c. IV (London 1922), archive.org historyofgreatwa0004john_y6r0, ekler, s.450: 'Terms of Armistice with Austria-Hungary (Signed on November 3, 1918)'", yer_id:"Padova" },
 
-{ kimlik:"m-017454","toprak":true,  devlet:"italya", t:"1919-03-28", b:"Antalya ve çevresinin işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-017454","toprak":true,  devlet:"italya", t:"1919-03-28", b:"Antalya ve çevresinin işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","isgal","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"Londra Antlaşması'nda vaat edilen ama Paris Barış Konferansı'nda tam karşılığını bulamayan İtalya, Yunan çıkarmasından önce davranıp Antalya ve Güneybatı Anadolu'yu tek taraflı işgal etti; işgal, Millî Mücadele'nin güney-batı cephelerinden birini oluşturdu ve 1921'de İtalyan-Türk anlaşmasıyla sona erecekti.",
   kaynak:"Çeltikci, O., İstiklal Harbinde Antalya ve Havalisinde Kurulan Müdafaa-i Hukuk Cemiyeti ve Faaliyetleri (DergiPark), https://dergipark.org.tr/en/download/article-file/90164 (19.12.2026 okundu): 28 Mart 1919 · Önceki: Mevlüt Çelebi, 'Atatürk Dönemi ve Sonrasında Türkiye-İtalya İlişkilerini Etkileyen Faktörler' (Bahar 2015), https://dergipark.org.tr/en/download/article-file/675385 (19.12.2026 okundu). Kaynağın verdiği: 28 Mart 1919 (Regina Elena'dan çıkarma)", ic_not: "Hakemli karar 19.12.2026 (HAVVA, #193): 1919-04-28 → 1919-03-28. Iki akademik kaynak (Çelebi 2015, Çeltikci) 28 Mart 1919 verir; künye ve harita da bu gündedir.", yer_id:"Antalya" },

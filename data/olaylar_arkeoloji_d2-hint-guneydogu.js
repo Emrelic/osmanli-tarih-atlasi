@@ -1,7 +1,7 @@
 // ARKEOLOJİ KATMANI — Hint alt kıtası, Sri Lanka, Nepal, Güneydoğu Asya (MÖ 8000-MÖ 200) - 2. dalga (d2-hint-guneydogu) · ARKEOLOJI-KATMANI-SARTNAME-1018 · üretici denetim/arkeoloji_uret_1020.py · 20 Ekim 2026
 // Girdi: denetim/arastirma/d2-hint-guneydogu.json. Her tarih kaynaktan; orta nokta/alt sınır/tek değer beyanı ic_not_d'de. Üretilmiştir: elle düzenleme, JSON'u düzelt.
 window.OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU = [
- { kimlik:"m-000637","toprak":false,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1,  "odak_yer":["Anuradhapura"], 
+ { kimlik:"m-000637","toprak":false,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1,   
   "t": "-0399-01-01",
   "k": "ilk_anilis",
   "b": "Anuradhapura - en erken tarihli Brahmi yazısı: Brahmi yazılı çanak çömleğin en erken tarihleri",
@@ -21,7 +21,7 @@ window.OLAYLAR_ARKEOLOJI_D2_HINT_GUNEYDOGU = [
    "La Venta",
    "Ceibal"
   ]
- },
+ ,"ic_not":"ÇİFT ANAHTAR (cift_anahtar.py): eski `odak_yer` ['Anuradhapura']; geçerli olan sonraki yazımdır"},
  { kimlik:"m-000381","toprak":false,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Ban Chiang"],
   "t": "-0999-01-01",
   "k": "gelisme",

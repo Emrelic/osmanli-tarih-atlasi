@@ -449,12 +449,6 @@ window.KRONOLOJI_BALKAN = [
 
 
 
-{ kimlik:"m-016119","toprak":false,  taraflar:["rusya"], t:"1877-04-24", b:"93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti", tur:"savas",
-  onem:5, dunya:5, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
-  odak_yer:["Bender","Bükreş","Rusçuk"],   // PAKET-0083-D (H-0001·H-0011)
-  d:"Nisan İsyanı'nın bastırılışının yarattığı Avrupa tepkisi ve İstanbul Konferansı'nın (Aralık 1876) sonuçsuz kalması üzerine Rusya Osmanlı Devleti'ne savaş açtı; savaş Tuna'yı geçen Rus ordularının Bulgar gönüllüleriyle birlikte ilerlemesiyle doğrudan Bulgar topraklarında yürütüldü ve bu topraklarda '500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı' bir dönemin başlangıcı oldu.",
-  kaynak:"TDV `bulgaristan`: '1877-1878 Osmanlı-Rus Savaşı ... 500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı bilinmektedir.' Savaş ilanı gün: akademik (Crampton, 2005)." },
 
 { taraflar: ["rusya", "osmanli"], kimlik:"m-016131", "odak_yer":["Gabrovo"], ic_not_umit_3012:"30.12.2026 gün teyidi: 21 Ağustos 1877 — 1911 EB «Russo-Turkish Wars» (en.wikisource.org): Süleyman Paşa'nın Şıpka hücumu bu gün başladı.","toprak":false,  t:"1877-08-21", b:"Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -771,10 +765,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Osmanlı hükümetinin Londra Protokolü'nü reddetmesi üzerine İngiliz, Fransız ve Rus donanmalarından oluşan müttefik filo, Navarin limanındaki Osmanlı-Mısır donanmasına resmî bir savaş hâli olmaksızın âni bir baskın düzenledi.", ic_not_d:"Elli iki gemi ve 6000 denizci kaybedildi; bu olay Yunan bağımsızlığını fiilen güvence altına aldı. dunya değeri kronoloji_ingiltere.js/kronoloji_misir.js ile eşleşiyor (dunya:4); kronoloji_fransa.js aynı olayı dunya:3 yazmış — çelişki, koordinatöre bildirilir.",
   kaynak:"TDV `navarin` (İdris Bostan, 2006): '29 Rebîülevvel 1243'te (20 Ekim 1827) İngiliz, Fransız ve Rus donanmalarından oluşan müttefiklerin limanda bulunan Osmanlı-Mısır donanmasına karşı düzenledikleri âni baskın... elli iki gemi ve 6000 denizci' + TDV `yunanistan`." },
 
-{ kimlik:"m-015064", taraflar:["yunanistan"], t:"1829-09-14", b:"Edirne Antlaşması", tur:"antlasma",
-  onem:3, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Edirne",
-  d:"1827-1829 Osmanlı-Rus Savaşı, Rus ordularının Edirne'ye kadar ilerlemesiyle sona erdi. İmzalanan antlaşmayla Osmanlı Devleti, Yunan bağımsızlığını öngören Londra düzenlemelerini fiilen kabul etmek zorunda kaldı.",
-  kaynak:"TDV `yunanistan`: 'Rusya, Osmanlı Devleti'ne karşı savaş açtı ve 1827-1829 savaşında Rus orduları Edirne'ye kadar ilerleyerek bu şehri ele geçirdi.' Antlaşmanın tam tarihi TDV'de yok; dayanak: standart akademik kaynak (Britannica, 'Treaty of Adrianople')." },
 
 { kimlik:"m-015080","toprak":true,  taraflar:["yunanistan"], t:"1830-02-03", b:"Bağımsızlığın Londra Protokolü ile tanınması", tur:"kurulus",
   onem:5, dunya:5, kapsam:"dis", etiket:["diplomasi","kurulus","konu-siyasi","konu-diplomasi"], yer_id:"", kapsam_genis:true,

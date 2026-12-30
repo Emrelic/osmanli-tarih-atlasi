@@ -125,7 +125,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-007971","toprak":false,  t:"1308-11-27", devlet:"macaristan", b:"Károly Róbert'in (I. Károly, Anjou hanedanı) genel kabulle kral ilan edilmesi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["hanedan","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"",
+  
   d:"Rákos mecliste soyluların çoğunluğu Anjoulu Károly Róbert'i tanıdı; taç giyme töreni asıl kutsal taçla ancak 1310'da tamamlanabildi çünkü taç bir süre rakip beylerin elindeydi. Anjou hanedanı merkezî otoriteyi yeniden kurmaya girişti.",
   kaynak:"akademik: Engel (2001), s. 124-131; D2c'de bu maddenin gününe çekilmişti; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1308-06-15 yazılıydı, kaynaksızdı", yer_id:"Peşte" },
 
@@ -135,11 +135,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Kuzey Macaristan'da yarı bağımsız bir 'küçük kral' gibi hüküm süren oligark Csák Máté'nin kuvvetleri, kraliyet ordusu ve müttefik şehirler karşısında yenildi. Zafer Károly Róbert'in merkezîleştirme siyasetinin dönüm noktalarından biriydi; Csák'ın gücü 1321'deki ölümüne dek kırılmaya devam etti.",
   kaynak:"akademik: Engel (2001), s. 129-131", yer_kon:[48.7447,21.3361] },
 
-{ kimlik:"m-008242","toprak":false,  t:"1335-11-19", devlet:"macaristan", b:"Visegrád Kongresi — Macaristan, Bohemya ve Lehistan krallarının buluşması", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",
-  etiket:["diplomasi","ittifak","ekonomi","konu-diplomasi","konu-ekonomi","konu-kesif"],
-  yer_id:"",
-  d:"Károly Róbert, Bohemya Kralı Jan ve Lehistan Kralı Kazimierz, Viyana'nın Orta Avrupa ticaretindeki tekelci gümrük uygulamalarına karşı ortak bir alternatif ticaret yolu üzerinde anlaştılar; toplantı aynı zamanda üç hanedan arasındaki veraset anlaşmazlıklarını da çözdü. Visegrád bu yüzden modern Orta Avrupa diplomasisinin sembolik başlangıcı sayılır (V4 grubunun adı da buradan gelir).",
-  kaynak:"akademik: Engel (2001), s. 149-153; Kontler (2002), s. 88-89", yer_kon:[47.7833,18.9667] },
 
 { kimlik:"m-008335","toprak":false,  t:"1342-07-16", devlet:"macaristan", b:"I. (Büyük) Lajos'un tahta çıkışı", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["hukumdar","hanedan","konu-hanedan"],
@@ -155,13 +150,13 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-008631","toprak":false,  t:"1367-01-01", devlet:"macaristan", b:"Pécs Üniversitesi'nin kurulması — Macaristan'ın ilk yükseköğretim kurumu", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["bilim","egitim","konu-siyasi","konu-bilim","konu-egitim"],
-  yer_id:"",
+  
   d:"I. Lajos, Papa V. Urban'ın onayıyla Pécs'te bir stüdyum genel (üniversite) kurdurdu; hukuk ve serbest sanatlar okutulan kurum, malî ve akademik personel sıkıntısı yüzünden 15. yüzyıl başında etkinliğini yitirdi. Yine de Orta Avrupa'nın en erken üniversite girişimlerinden biriydi.",
   kaynak:"akademik: Kontler (2002), s. 91", yer_id:"Peçuy" },
 
 { kimlik:"m-008672", t:"1370-02-17", devlet:"macaristan", b:"Lajos'un Lehistan tacını da alması — kişisel birlik", tur:"birlesme", onem:4, dunya:2, kapsam:"dis",
   etiket:["hanedan","diplomasi","konu-siyasi","konu-diplomasi","konu-hanedan"],
-  yer_id:"",
+  
   d:"Dayısı Kazimierz Wielki'nin erkek varissiz ölümüyle Lajos, Macaristan-Lehistan kişisel birliğinin başına geçti; iki krallık aynı hükümdarı paylaşmakla birlikte ayrı idarelerini korudu. Birlik Lajos'un 1382'deki ölümüyle sona erdi.",
   kaynak:"akademik: Engel (2001), s. 167-168", yer_id:"Krakov" },
 
@@ -183,7 +178,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-009011","toprak":false,  t:"1396-09-25", devlet:"macaristan", b:"Niğbolu Savaşı — Haçlı ordusunun bozgunu", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
+  
   d:"Zsigmond'un çağrısıyla toplanan Avrupa haçlı ordusu, Yıldırım Bayezid karşısında Niğbolu'da ağır bir yenilgiye uğradı; Zsigmond kendisi güçlükle kaçabildi. Bozgun, Osmanlı'nın Tuna sınırındaki ilerleyişini artık hiçbir koalisyonun tek seferde durduramayacağını gösterdi ve Macaristan'ı sürekli bir sınır savaşı devletine dönüştürdü.",
   kaynak:"TDV `nigbolu`: Niğbolu Savaşı'nın Haçlı ordusunun bozgunuyla sonuçlandığı ve Zsigmond'un canını güçlükle kurtardığı anlatılır", yer_id:"Niğbolu" },
 
@@ -195,25 +190,25 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-009210","toprak":false,  t:"1408-12-12", devlet:"macaristan", b:"Ejderha Nişanı'nın (Societas Draconistarum) kurulması", tur:"kurulus", onem:2, dunya:1, kapsam:"ic",
   etiket:["kultur","kurum","konu-siyasi","konu-burokrasi","konu-kultur"],
-  yer_id:"",
+  
   d:"Zsigmond, kraliyete sadık soyluları ve müttefik hükümdarları bir araya getiren şövalye nişanını kurdu; Eflak Voyvodası II. Vlad de üyeleri arasındaydı ve oğlu III. Vlad'a (Kazıklı Voyvoda) 'Dracula' lakabını miras bırakacaktı. Nişan, Zsigmond'un Orta Avrupa'daki hanedanlar arası ittifak ağının bir aracıydı.",
   kaynak:"akademik: Engel (2001), s. 233", yer_id:"Aquincum-Óbuda-Pest" },
 
 { kimlik:"m-009243","toprak":false,  t:"1410-09-20", devlet:"macaristan", b:"Zsigmond'un Kutsal Roma Kralı seçilmesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis",
   etiket:["hukumdar","diplomasi","konu-diplomasi","konu-hanedan"],
-  yer_id:"",
+  
   d:"Macar kralı aynı zamanda Kutsal Roma İmparatorluğu'nun başına seçildi; bu çifte taç Macaristan'ı bir süreliğine Orta Avrupa diplomasisinin merkezine taşıdı ama Zsigmond'un dikkatini de imparatorluk meseleleriyle böldü.",
   kaynak:"akademik: Engel (2001), s. 221-222 · UMIT-1115 ALMANYA ÇİFT TEYİT (gün 1410-09-20): NDB «Sigismund» (deutsche-biographie.de/sfz56308.html, okundu): «Am 20.9.1410 einigten sich zwei Kurfürsten auf S. als neuen röm.dt. König» (rakip seçim 1 Ekim 1410 Jost); ADB «Sigmund (Kaiser)» (de.wikisource.org/wiki/ADB:Sigmund_(Kaiser), okundu): «erkoren am 20. September Pfalz, Trier und Friedrich S. zum Könige» (yeniden seçim 21 Temmuz 1411).", yer_id:"Frankfurt" },
 
 { kimlik:"m-009286","toprak":false,  t:"1414-11-05", devlet:"macaristan", b:"Konstanz Konsili'nin açılması — Zsigmond'un Büyük Skizma'ya son verme girişimi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis",
   etiket:["din","diplomasi","konu-diplomasi","konu-din"],
-  yer_id:"",
+  
   d:"Zsigmond, Katolik kilisesindeki üç papalık iddiasını sona erdirmek için topladığı konsile bizzat başkanlık etti; konsil 1417'de tek bir papa (V. Martin) seçerek Büyük Skizma'yı kapattı. Bu, bir Macar kralının Avrupa çapında oynadığı en büyük diplomatik roldü.",
   kaynak:"akademik: Engel (2001), s. 223-226", yer_id:"Konstanz" },
 
 { kimlik:"m-009499","toprak":false,  t:"1433-05-31", devlet:"macaristan", b:"Zsigmond'un Roma'da Kutsal Roma İmparatoru taç giymesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis",
   etiket:["hukumdar","konu-hanedan"],
-  yer_id:"",
+  
   d:"Elli yıllık saltanatının sonuna doğru Zsigmond, Papa IV. Eugenius tarafından imparator ilan edildi; böylece Macaristan, Bohemya ve Kutsal Roma İmparatorluğu taçlarını aynı anda taşıyan tek hükümdar oldu.",
   kaynak:"akademik: Engel (2001), s. 233-234", yer_id:"Roma" },
 
@@ -235,13 +230,13 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-009578","toprak":false,  t:"1441-01-01", devlet:"macaristan", b:"Hunyadi János'un Erdel voyvodalığına ve Güney sınırı kumandanlığına atanması", tur:"idari", onem:5, dunya:2, kapsam:"ic",
   etiket:["askeri","idari","konu-askeri","konu-idari"],
-  yer_id:"",
+  
   d:"Alt tabakadan bir soylu ailesinden gelen Hunyadi János, askerî yeteneği sayesinde Erdel voyvodası ve güney serhaddin başkumandanı oldu; bundan sonraki on yedi yıl Macaristan'ın Osmanlı karşısındaki savunmasının fiilî yürütücüsü olacaktı.",
   kaynak:"akademik: Engel (2001), s. 279-283 — TDV'de Hunyadi için müstakil madde yok, anlatısı `kosova`, `izladi`, `varna` maddelerine dağılmış", yer_id:"Aquincum-Óbuda-Pest" },
 
 { kimlik:"m-009597","toprak":false,  t:"1443-01-01", devlet:"macaristan", b:"Uzun Sefer'in (Long Campaign) başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
-  yer_id:"",
+  
   d:"Hunyadi János'un komutasındaki Macar-Leh ordusu, Osmanlı'nın Balkan topraklarına derin bir kışlık sefer düzenledi; İzladi Geçidi'nde ağır kayıp verse de sefer Osmanlı'yı 1444 Edirne-Segedin barışına razı etti.",
   kaynak:"TDV `izladi`: İzladi Geçidi Muharebesi'nin Hunyadi'nin Uzun Sefer'i sırasında yaşandığı anlatılır", yer_id:"Belgrad" },
 
@@ -253,7 +248,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-009633","toprak":false,  t:"1446-06-05", devlet:"macaristan", b:"Hunyadi János'un Macaristan naibi (kormányzó) seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["idari","hukumdar","konu-idari","konu-hanedan"],
-  yer_id:"",
+  
   d:"Varna bozgunundan sonra kralsız kalan ülkede soylu meclisi, küçük yaştaki V. László adına Hunyadi'yi naip seçti; Hunyadi bu makamda 1453'e kadar fiilî devlet başkanı olarak kaldı.",
   kaynak:"akademik: Engel (2001), s. 293-295", yer_id:"Peşte" },
 
@@ -271,13 +266,13 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-009777","toprak":false,  t:"1456-08-11", devlet:"macaristan", b:"Hunyadi János'un veba salgınında ölümü", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","salgin","konu-kisiler","konu-hanedan","afet","afet-salgin"],
-  yer_id:"",
+  
   d:"Belgrad zaferinden üç hafta sonra, kuşatma sırasında ordugâhta yayılan vebaya Hunyadi da yakalanarak öldü. Ölümü, Macaristan'ı hem askerî hem siyasî bir liderlik boşluğuna soktu ve oğulları László ile Mátyás'ı iktidar mücadelesinin merkezine taşıdı.",
   kaynak:"akademik: Engel (2001), s. 297-298", yer_kon:[44.8433,20.4004], yer_id:"Belgrad" },
 
 { kimlik:"m-009784","toprak":false,  t:"1457-03-16", devlet:"macaristan", b:"László Hunyadi'nin idamı — V. László'nun tertibi", tur:"darbe", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","darbe","darbe-siyasi","konu-kisiler","konu-darbe","konu-hanedan"],
-  yer_id:"",
+  
   d:"Genç Kral V. László, kendisine karşı gördüğü Hunyadi ailesinin gücünü kırmak için büyük oğul László Hunyadi'yi tuzağa düşürüp idam ettirdi; küçük kardeş Mátyás da tutuklandı. Bu şiddet, bir yıl sonra Mátyás'ın kral seçilmesinin zeminini hazırlayan halk desteğini doğurdu.",
   kaynak:"akademik: Engel (2001), s. 298-300", yer_id:"Aquincum-Óbuda-Pest" },
 
@@ -305,7 +300,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-009893","toprak":false,  t:"1467-01-01", devlet:"macaristan", b:"Mátyás'ın vergi reformu — 'kapu adı' (hane) vergisinin genelleştirilmesi", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["mali","reform","konu-ekonomi","konu-islahat"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Mátyás, dağınık ve düzensiz feodal vergileri tek bir hane vergisi (kapuadó) altında topladı; reform kraliyet hazinesinin gelirini önemli ölçüde artırdı ve daimi bir ücretli ordunun (Fekete Ordu) finansmanını mümkün kıldı. Soylu muafiyetleri korunduğu için yük esas olarak köylülüğe bindi.",
   kaynak:"akademik: Engel (2001), s. 308-311", yer_id:"Aquincum-Óbuda-Pest" },
 
@@ -334,11 +329,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Mátyás'ın İtalyan ve Bizanslı hattat-nakkaşlar istihdam ederek büyüttüğü kütüphane, ölümüne dek yaklaşık 2000-2500 elyazması cilde ulaştı; Floransa Medici kütüphanesiyle boy ölçüşen koleksiyon, Mátyás'ın ölümünden sonra dağıldı ve bugün UNESCO Dünya Belleği listesindedir.",
   kaynak:"akademik: Kontler (2002), s. 106-107" },
 
-{ kimlik:"m-010205","toprak":false,  t:"1490-04-06", devlet:"macaristan", b:"Mátyás Corvinus'un ölümü", tur:"olum", onem:5, dunya:3, kapsam:"ic",
-  etiket:["hukumdar","hanedan","konu-kisiler","konu-hanedan"],
-  yer_id:"",
-  d:"Meşru varis bırakmadan ölen Mátyás'ın ardından merkezîleşme siyaseti çöktü; Fekete Ordu dağıtıldı, soylular güçlerini geri kazandı ve taht zayıf bir Jagiellon kralına, II. Ulászló'ya geçti. Çağdaşları bu ölümü Macaristan'ın 'altın çağının' sonu olarak andı.",
-  kaynak:"akademik: Engel (2001), s. 345-347", yer_id:"Viyana" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. JAGELLON ÇÖKÜŞÜ VE MOHAÇ (1490-1526)
@@ -352,19 +342,19 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-010558","toprak":false,  t:"1514-05-01", devlet:"macaristan", b:"Dózsa György köylü ayaklanmasının başlaması", tur:"isyan", onem:5, dunya:2, kapsam:"ic",
   etiket:["isyan","sosyal","konu-isyan","konu-sosyal"],
-  yer_id:"",
+  
   d:"Osmanlı'ya karşı ilan edilen bir haçlı seferi için toplanan köylü ordusu, komutanı Dózsa György önderliğinde toprak beylerine karşı ayaklanmaya dönüştü; isyan kısa sürede ülke genelinde binlerce can kaybına yol açan bir sınıf savaşına dönüştü ve Temmuz'da soylu kuvvetlerince kanlı biçimde bastırıldı.",
   kaynak:"akademik: Engel (2001), s. 355-357; Kontler (2002), s. 116-117", yer_id:"Peşte" },
 
 { kimlik:"m-010559","toprak":false,  t:"1514-07-20", devlet:"macaristan", b:"Dózsa György'nin idamı", tur:"olum", onem:4, dunya:1, kapsam:"ic",
   etiket:["darbe","isyan","konu-kisiler","konu-isyan","konu-darbe"],
-  yer_id:"",
+  
   d:"Yakalanan Dózsa, kızgın demir taçla 'taçlandırılıp' işkenceyle öldürüldü; isyanın bastırılması köylülüğe karşı ağır bir misilleme dalgası ve yasal statüde geriye gidiş başlattı.",
   kaynak:"akademik: Engel (2001), s. 357", yer_id:"Temeşvar" },
 
 { kimlik:"m-010631","toprak":false,  t:"1517-01-01", devlet:"macaristan", b:"Werbőczy István'ın 'Tripartitum'unun yayımlanması", tur:"kanun", onem:5, dunya:1, kapsam:"ic",
   etiket:["kanun","idari","konu-idari","konu-hukuk"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Dózsa isyanının hemen ardından hazırlanan bu hukuk derlemesi, soylu ayrıcalıklarını pekiştirdi ve köylülüğü toprağa bağlı, kişisel özgürlüğü olmayan bir 'gerçek kölelik' (örökös jobbágyság) statüsüne soktu. Resmî yasa olarak onaylanmasa da üç yüzyıl boyunca Macar hukukunun fiilî temel metni olarak kullanıldı.",
   kaynak:"akademik: Engel (2001), s. 358; Kontler (2002), s. 117", yer_id:"Viyana" },
 
@@ -399,7 +389,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-011015","toprak":true,  t:"1538-02-24", devletler:["macaristan-habsburg","dogu-macar-kralligi"], b:"Nagyvárad Antlaşması — Zápolya-Ferdinand paylaşımı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
   etiket:["antlasma","bolunme","konu-siyasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"İki rakip kral, Zápolya'nın ölümünden sonra ülkenin tamamının Ferdinand'a geçmesini öngören gizli bir barışa vardı; ancak Zápolya'nın 1540'ta bir erkek varis (János Zsigmond) bırakarak ölmesi antlaşmayı geçersiz kıldı ve savaşı yeniden alevlendirdi.",
   kaynak:"akademik: Engel (2001), s. 364-365", yer_id:"Varad (Oradea)" },
 
@@ -418,7 +408,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-011464","toprak":false,  t:"1566-09-07", devlet:"macaristan-habsburg", gun:"Kanunî 6-7 Eylül 1566 gecesi öldü (TDV); kalenin düşüşünün günü TDV'de yok", b:"Sigetvár Kuşatması ve Kanuni'nin ölümü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kusatma","olum","konu-askeri","konu-kisiler","konu-hukuk"],
-  yer_id:"",
+  
   d:"Zrínyi Miklós komutasındaki küçük garnizon, bir ayı aşan kuşatmaya direndikten sonra son bir çıkışla neredeyse tamamen yok oldu; kale düşmeden hemen önce Kanuni Sultan Süleyman ordugâhında yaşlılıktan öldü, ölümü savaş bitene dek gizli tutuldu. Zrínyi'nin direnişi Macar-Hırvat millî hafızasında Eğri'ninkine benzer bir kahramanlık efsanesine dönüştü.",
   kaynak:"TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK", ic_not_kaynak:"çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
 
@@ -464,7 +454,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-012184","toprak":false,  t:"1619-08-26", devlet:"erdel", b:"Bethlen Gábor'un Bohemya seferi — Otuz Yıl Savaşları'na katılım", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Bethlen, Bohemyalı Protestan isyancılarla ittifak kurarak Habsburg topraklarına saldırdı ve kısa süreliğine Macaristan Kralı unvanını da aldı; sefer Erdel'i Otuz Yıl Savaşları'nın Protestan cephesinin doğu kanadı hâline getirdi.",
   kaynak:"akademik: Kontler (2002), s. 158", yer_id:"Erdel (Kaloşvar)" },
 
@@ -494,7 +484,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-012628","toprak":true,  t:"1660-08-27", devlet:"erdel", b:"Nagyvárad'ın Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
+  
   d:"Rákóczi'nin Lehistan felaketinin ardından Osmanlı, Erdel'in en önemli batı kalesi Nagyvárad'ı doğrudan ilhak etti; kayıp, Erdel'in özerkliğinin fiilen sona erme sürecinin bir başka aşamasıydı.",
   kaynak:"akademik: Kontler (2002), s. 161", yer_id:"Varad (Oradea)" },
 
@@ -566,13 +556,13 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-013144","toprak":false,  t:"1708-08-03", devlet:"macaristan-habsburg", b:"Trencsén Muharebesi — Rákóczi'nin dönüm noktası bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
-  yer_id:"",
+  
   d:"Rákóczi'nin ordusu Habsburg kuvvetleri karşısında ağır bir yenilgiye uğradı; bozgun, savaşın askerî dengesini kesin biçimde Habsburg lehine çevirdi ve izleyen üç yılda Kuruc direnişi giderek geriledi.",
   kaynak:"akademik: Kontler (2002), s. 172", yer_id:"Trencsén (Trenčín)" },
 
 { kimlik:"m-013187","toprak":false,  t:"1711-04-29", devlet:"macaristan-habsburg", gun:"29 Nisan 1711 (Nagykároly'da imza); Majtény ovasında silah bırakma 1 Mayıs; onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı", tur:"antlasma", onem:5, dunya:2, kapsam:"ic",
   etiket:["antlasma","isyan","konu-diplomasi","konu-isyan"],
-  yer_id:"",
+  
   d:"Rákóczi'nin yokluğunda general Károlyi Sándor'un imzaladığı barış, Kuruc askerlerine genel af ve Macar anayasal ayrıcalıklarının (soylu vergi muafiyeti, Diyet'in yasama hakkı) tanınmasını sağladı; buna karşılık Habsburg hanedanının kalıtsal egemenliği kesinleşti. Barış, Habsburg-Macar ilişkilerini bir asır boyunca nispeten istikrarlı bir uzlaşmaya oturttu.",
   kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · akademik: Kontler (2002), s. 172-173 · Düzeltme: önceki gün 30 Nisan idi (Kontler'e dayandırılmış, sayfa okunmadı); kronoloji_habsburg.js aynı olayı 29 Kasım'da tutuyordu — ikisi de ulusal arşivin gününe hizalandı", yer_id:"Szatmár (Satu Mare)" },
 
@@ -618,25 +608,25 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-013935","toprak":false,  t:"1777-08-22", devlet:"macaristan-habsburg", b:"Ratio Educationis'in yayımlanması — ilk modern eğitim reformu", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["reform","egitim","bilim","konu-bilim","konu-egitim","konu-islahat"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Maria Theresia'nın imzaladığı bu ferman, Macaristan'da eğitim sistemini ilk kez merkezî bir çerçeveyle düzenledi ve devlet denetimine aldı; Nagyszombat Üniversitesi'nin tıp fakültesiyle birlikte Buda'ya taşınması da aynı reform dalgasının parçasıydı.",
   kaynak:"akademik: Evans (2006), s. 204-206", yer_id:"Viyana" },
 
 { kimlik:"m-014041","toprak":false,  t:"1784-05-11", devlet:"macaristan-habsburg", b:"II. József'in Latince yerine Almancayı idare dili yapması", tur:"reform", onem:4, dunya:2, kapsam:"ic",
   etiket:["reform","kriz","idari","konu-siyasi","konu-idari","konu-islahat"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"II. József, imparatorluk çapında idareyi tekleştirmek amacıyla Almancayı resmî idare dili ilan etti ve aynı yıl Kutsal Taç'ı sembolik olarak Budin'den Viyana'ya taşıttı; bu iki adım Macar soylularında derin bir tepki uyandırdı ve 1790'da reformların geri alınmasına giden yolu açtı.",
   kaynak:"akademik: Evans (2006), s. 220-222", yer_id:"Viyana" },
 
 { kimlik:"m-014126","toprak":false,  t:"1790-01-28", devlet:"macaristan-habsburg", b:"II. József'in ölüm döşeğinde reformlarını geri alması", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["reform","kriz","konu-siyasi","konu-islahat"],
-  yer_id:"", kapsam_genis:true,
+   kapsam_genis:true,
   d:"Ölümünden kısa süre önce József, Toleranzpatent ve serfliğin kaldırılması dışındaki bütün reformlarını iptal etti; Kutsal Taç Budin'e iade edildi. Bu geri çekiliş, Macar anayasal muhalefetinin geçici bir zaferi oldu ama merkezîleşme-özerklik gerilimini çözmedi.",
   kaynak:"akademik: Evans (2006), s. 224-225", yer_id:"Viyana" },
 
 { kimlik:"m-014260","toprak":false,  t:"1795-05-20", devlet:"macaristan-habsburg", b:"Martinovics Ignác ve Macar Yakobenlerinin idamı", tur:"darbe", onem:3, dunya:1, kapsam:"ic",
   etiket:["darbe","siyaset","isyan","konu-siyasi","konu-kisiler","konu-isyan","konu-darbe"],
-  yer_id:"",
+  
   d:"Fransız Devrimi'nden etkilenen küçük bir cumhuriyetçi-radikal çevrenin komplosu keşfedilince, önderleri Budin yakınlarında idam edildi; bastırma, izleyen otuz yılda Habsburg sansürünün sertleşmesine yol açtı ve Macar milliyetçi hareketinin daha ihtiyatlı, kültürel bir çizgide (dil reformu) yeniden doğmasına neden oldu.",
   kaynak:"akademik: Kontler (2002), s. 198-199", yer_kon:[47.5026,19.0263], yer_id:"Aquincum-Óbuda-Pest" },
 
@@ -658,7 +648,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-015070","toprak":false,  t:"1830-01-01", devlet:"macaristan-habsburg", b:"Széchenyi'nin 'Hitel' (Kredi) adlı eserinin yayımlanması", tur:"kultur", onem:4, dunya:1, kapsam:"ic",
   etiket:["kultur","ekonomi","konu-ekonomi","konu-kultur"],
-  yer_id:"",
+  
   d:"Széchenyi, kitabında Macar tarım ekonomisinin geri kalmışlığını soylu vergi muafiyetine ve modern kredi sisteminin yokluğuna bağladı; eser, Reform Çağı'nın ekonomik modernleşme gündemini belirleyen temel metinlerden biri oldu.",
   kaynak:"akademik: Kontler (2002), s. 214-215", yer_kon:[47.4979,19.0402], yer_id:"Peşte" },
 
@@ -758,7 +748,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-015736","toprak":false,  t:"1861-04-02", devlet:"macaristan-habsburg", b:"Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Deák, 1848 Nisan Yasaları'nın hukuki sürekliliğini talep ederken tam bağımsızlıktan vazgeçen ve ortak dışişleri-savunma alanlarını kabul eden bir uzlaşma formülü önerdi; bu ılımlı çizgi, altı yıl sonraki Ausgleich'ın fikrî temelini oluşturdu.",
   kaynak:"akademik: Kontler (2002), s. 237-238", yer_kon:[47.4979,19.0402], yer_id:"Peşte" },
 
@@ -776,7 +766,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-015875","toprak":true,  t:"1867-05-29", devlet:"macaristan-habsburg", b:"Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
   etiket:["bolunme","reform","kanun","konu-siyasi","konu-islahat","konu-hukuk"],
-  yer_id:"",
+  
   d:"Deák'ın formülü üzerine kurulan uzlaşma, Macaristan'ı ortak hükümdar, ortak dışişleri-savunma-maliye altında ama kendi meclisi, hükümeti ve iç idaresiyle Avusturya'nın tam eşit ortağı yaptı; on sekiz yıllık mutlakiyetçi ilhaktan sonra Macaristan tarihinin en köklü dönüşümlerinden biri gerçekleşti.",
   kaynak:"akademik: Kontler (2002), s. 240-241", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:2 (BİREBİR aynı)", yer_id:"Viyana" },
 
@@ -792,7 +782,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-015920", t:"1868-11-17", devlet:"macaristan-habsburg", b:"Hırvat-Macar Uzlaşması (Nagodba)", tur:"antlasma", onem:3, dunya:2, kapsam:"ic",
   etiket:["antlasma","idari","konu-idari","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Ausgleich'ın küçük bir yansıması olarak Macaristan, Hırvatistan'a geniş bir iç özerklik (kendi meclisi, dili, adalet sistemi) tanıyan ayrı bir uzlaşma imzaladı; düzenleme çok-etnikli krallığın idarî yapısının bir parçası hâline geldi.",
   kaynak:"akademik: Kontler (2002), s. 245-246", yer_id:"Viyana" },
 
@@ -816,7 +806,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-016032","toprak":false,  t:"1873-05-09", devlet:"macaristan-habsburg", b:"Viyana borsa çöküşünün Macar ekonomisine sıçraması", tur:"kriz", onem:4, dunya:3, kapsam:"dis",
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
-  yer_id:"",
+  
   d:"Viyana'daki spekülatif çöküş kısa sürede Peşte borsasına ve genç Macar bankacılık sektörüne de yayıldı; kriz, yeni birleşen Budapeşte'nin ilk büyük malî sınavı oldu ve daha ihtiyatlı bir sermaye piyasası düzenlemesine yol açtı.",
   kaynak:"akademik: Kontler (2002), s. 249", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:3 (BİREBİR aynı)", yer_id:"Viyana" },
 
@@ -876,7 +866,7 @@ window.KRONOLOJI_MACARISTAN = [
 
 { kimlik:"m-016951","toprak":false,  t:"1914-07-28", devlet:"macaristan-habsburg", b:"Avusturya-Macaristan'ın Sırbistan'a savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  yer_id:"",
+  
   d:"Macar Başbakanı Tisza István, hükümet toplantılarında savaşa en son razı olan isim olsa da nihayetinde savaş kararını destekledi; Macaristan, ortak ordu içindeki geniş askere alma katkısıyla Birinci Dünya Savaşı'na tam olarak girdi.",
   kaynak:"akademik: Kontler (2002), s. 265-266", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:5 (BİREBİR aynı)", yer_kon:[47.7113,13.6221], yer_id:"Viyana" },
 

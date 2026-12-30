@@ -2877,7 +2877,12 @@ function statuYazi(s) {
   return { yazi: k, bilinen: false };
 }
 
+// Küre açıkken yeni kurulan işaretçiler de arka yüz süzgecinden geçer (küre kapalıysa iş yapmaz)
 function etiketleriYerlestir() {
+  etiketleriYerlestirIc();
+  if (KURE_ACIK) kureArkaYuzUygula();
+}
+function etiketleriYerlestirIc() {
   devletEtiketleri.forEach(function (m) { m.remove(); });
   devletEtiketleri = [];
   bolgeEtiketleri.forEach(function (m) { m.remove(); });
@@ -5775,6 +5780,45 @@ function kisaAdKalibi(ad) {
   var esc = ad.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp("(^|[^" + HARF_SINIF + "])" + esc + "(?![" + HARF_SINIF + "])");
 }
+// 🔴 "ERZİNCAN" ERZİN'İ YAKIYORDU (osmanli6 karesi, duzelt-osmanli14-3112): uzun adlarda
+// sağ sınır yoktu, "Karadeniz" Kara'yı, "Romanya" Roma'yı da vurguluyordu.
+// Sınır değil EK sınanır: addan sonra kesmesiz harf kalıyorsa Türkçe çekim/yapım eki olmalı
+// ("Edirneye", "Vidinliler" geçer; "Erzin+can", "İtalya+n", "Ahlat+şah" geçmez: millet ve hanedan adı yer değildir).
+// İki istisna: "Trablusgarp" Libya'daki `Trablus` noktasının kendisidir; iyelikli bileşik adda
+// kaynaştırma n'si gelir ("Kazak bozkırı+nı").
+var YER_EK = /^(?:l[ıiuü]|n?[ıiuü]n|y?[aeıiuü]|[dt][ae]n?|s[ıiuü]|l[ae]r|n[dt][ae]n?|c[ae]|k[iı]|yl[ae])*$|^(?:h|g|hos)(?![a-zçğıöşü])/;   // son dal: Edinburg/h, Pekin/g, Korint/hos
+var YER_KALAN = /^[A-Za-zÇĞİıÖŞÜçğöşüâîûÂÎÛ]+/;
+var YER_ES_KALAN = { "Trablus": /^gar[pb]/ };
+function yerAdiBiter(metin, j, ad) {
+  var son = j + ad.length, kalan = metin.slice(son, son + 40).match(YER_KALAN);
+  if (!kalan) return true;
+  var k = YER_ES_KALAN[ad] ? kalan[0].replace(YER_ES_KALAN[ad], "") : kalan[0];
+  if (/ .*[ıiuü]$/.test(ad)) k = k.replace(/^n(?=[ıiuüae]$)/, "");
+  return YER_EK.test(k);
+}
+// Aynı konumda daha uzun bir ad tutuyorsa kısa olan yalnız kendi başına sözcükse kalır.
+function yerAdiUygun(metin, j, ad, enUzun) {
+  var boy = ad.length;
+  if (boy < enUzun && YER_KALAN.test(metin.slice(j + boy, j + boy + 1))) return false;
+  return yerAdiBiter(metin, j, ad);
+}
+// Yalın ad iki ayrı şehri anlatabilir: "Trablus" Libya'daki noktadır, Haçlı maddelerinde ise
+// Trablusşam'dır. Madde `yer_id`/`odak_yer` ile uzun adlı noktaya bağlıysa vurgu ona geçer.
+var YER_BAGLI = { "Trablus": "Trablusşam" };
+function yerBagliya(o, metin, liste) {
+  var bagli = [].concat(o.yer_id || [], o.odak_yer || []);
+  if (!bagli.length) return liste;
+  var out = [];
+  liste.forEach(function (i) {
+    var hedef = YER_BAGLI[sehirler[i].s.ad];
+    if (hedef && bagli.indexOf(hedef) >= 0 && bagli.indexOf(sehirler[i].s.ad) < 0 && !/Trablusgar[pb]/.test(metin)) {
+      i = sehirler.findIndex(function (m) { return m.s.ad === hedef; });
+      if (i < 0) return;
+    }
+    if (out.indexOf(i) < 0) out.push(i);
+  });
+  return out;
+}
 function olayYeriKur() {
   // Kalıplar bir kez kurulur: 958 madde × 33 kısa ad = her koşuda 31.614 regex
   // derlemesi olurdu.
@@ -5800,9 +5844,13 @@ function olayYeriKur() {
     for (var j = 0; j + 4 <= metin.length; j++) {
       var aday = onek.get(metin.substr(j, 4));
       if (!aday) continue;
+      var enUzun = 0;                                     // "Karaman" varken "Kara" + "man" aranmaz
+      for (var u = 0; u < aday.length; u++) {
+        if (aday[u][1].length > enUzun && metin.startsWith(aday[u][1], j)) enUzun = aday[u][1].length;
+      }
       for (var c = 0; c < aday.length; c++) {
         var i = aday[c][0];
-        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && !yeKisiGecisi(metin, j, aday[c][1])) {
+        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && yerAdiUygun(metin, j, aday[c][1], enUzun) && !yeKisiGecisi(metin, j, aday[c][1])) {
           bulunan[i] = true; liste.push(i);
         }
       }
@@ -5813,6 +5861,7 @@ function olayYeriKur() {
         if (!yeKisiGecisi(metin, es.index + es[1].length, kad)) { liste.push(kisa[q]); break; }
       }
     }
+    liste = yerBagliya(o, metin, liste);
     return yeAyniAdlilar(o, metin, liste).sort(function (x, y) { return x - y; });
   });
 }

@@ -53,10 +53,10 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   kapsam:"dis",
   etiket:["konu-siyasi"],
   yer_id:"Kirensk", odak_yer:["Kirensk"],
-  ic_not_ham_b:"Kirenski ostrog kuruldu: Tunguzları ясак altına almak için Rus kazak ostrogu", b:"Kirenski ostrog kuruldu: Tunguzları haraca (yasak) bağlamak için Rus kazak ostrogu",
+  ic_not_ham_b:"Kirensk ostrogu kuruldu: Tunguzları ясак altına almak için Rus kazak ostrogu", b:"Kirensk ostrogu kuruldu: Tunguzları haraca (yasak) bağlamak için Rus kazak ostrogu",
   ic_not_ham_gun:"1630 [yalnız yıl teyitli; gün teyitsiz]", gun:"1630 (yalnız yıl biliniyor)",
   yer:"Kirensk",
-  d:"Rus kazakları Lena kıyısında 1630'da Kirenski ostrogu kurdu (Ilimski ile aynı yıl, Bratski 1631); ostrog Tunguzların itaat altına alınması için kuruldu.",
+  d:"Rus kazakları Lena kıyısında 1630'da Kirensk ostrogunu kurdu (İlimsk ile aynı yıl, Bratsk 1631); ostrog Tunguzların itaat altına alınması için kuruldu.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Dameşek yıl verir («Илимского (1630), Киренского (1630), Братского (1631)»); gün yok. Kuran kişi bu makalede anılmıyor, yazılmadı. Tek makale, ikinci kaynak aranmadı.",
   kaynak:"Л. М. Дамешек, «Опорный край державы. К 75-летию образования Иркутской области», Известия Иркутского государственного университета, Серия «История» 2012, № 1 (2), s. 9–26 (https://izvestiahist.isu.ru/en/article/file?id=139; PDF metni 19.11.2026 okundu): «в ходе строительства Илимского (1630), Киренского (1630), Братского (1631)…» ‖ «Для подчинения тунгусов был основан Киренский острог» · dil: Rusça · hassasiyet: YIL" },
 
