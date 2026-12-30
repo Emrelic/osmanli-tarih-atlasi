@@ -228,11 +228,7 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"Sırbistan, savaş öncesi sınırlarına ve statüsüne dönen bir barış imzaladı; toprak kaybetmedi ama hiçbir şey de kazanamadı. Barış on ay sürdü: Rusya Osmanlı'ya savaş açınca Sırbistan Aralık 1877'de yeniden savaşa girecektir.",
   kaynak:"M. B. Petrovich, A History of Modern Serbia (1976)." },
 
-{ kimlik:"m-016143","toprak":true,  t:"1878-01-10", b:"Sırp ordusu yedi haftalık kuşatmadan sonra Niş'i aldı", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","kusatma","konu-askeri"],
-  yer_id:"Niş", devlet:"sirbistan-prensligi", gun:"10 Ocak 1878 (gün: Petrovich; TDV 'Ocak 1878')",
-  d:"Osmanlı kuvvetlerinin büyük bölümü Plevne'de bağlıyken Sırplar Niş'i kuşatıp ele geçirdi. Şehir Berlin Kongresi'yle Sırbistan'a bırakıldı; TDV'nin aktardığı İngiliz konsolos raporuna göre Müslüman nüfus birkaç ay içinde 8300'den 300'e indi.",
-  kaynak:"TDV `nis`: '1878 yılının Ocak ayında … yedi hafta süren kuşatmanın ardından Niş'i ele geçirdiler.' Gün: M. B. Petrovich (1976)." },
+{"kimlik":"m-016143","toprak":false,"t":"1878-01-10","b":"Sırp ordusu yedi haftalık kuşatmadan sonra Niş'i aldı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["toprak-kazanc","kusatma","konu-askeri"],"yer_id":"Niş","devlet":"sirbistan-prensligi","gun":"10 Ocak 1878 (gün: Petrovich; TDV 'Ocak 1878')","d":"Osmanlı kuvvetlerinin büyük bölümü Plevne'de bağlıyken Sırplar Niş'i kuşatıp ele geçirdi. Şehir Berlin Kongresi'yle Sırbistan'a bırakıldı; TDV'nin aktardığı İngiliz konsolos raporuna göre Müslüman nüfus birkaç ay içinde 8300'den 300'e indi.","kaynak":"TDV `nis`: '1878 yılının Ocak ayında … yedi hafta süren kuşatmanın ardından Niş'i ele geçirdiler.' Gün: M. B. Petrovich (1976).","ic_not":"toprak:false: haritadaki kırılma 11 Ocak 1878’dir (m-958001, kalenin devri); bu madde kapitülasyon gününü anlatır · GEZI-OSMANLI6-3012"},
 
 // ───────────────────────── SIRBİSTAN KRALLIĞI
 

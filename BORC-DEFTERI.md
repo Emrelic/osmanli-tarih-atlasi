@@ -3904,3 +3904,15 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BALKANORTA-3012-10: çeviri bekleyen: m-944002, m-944003, m-024071, m-008184; yer adı Hodidjed, Žabljak Crnojevića.
 - [ ] B-NOT679-3012: 1772 için yere özgü teslim günleri yok (M. Bär 1909: 403, okunmadı); 5 Ağustos akademik metinde doğrudan okunmadı. 1309, 1331, 1343, 1939 (Kwidzyn/Grudziądz/Chojnice/Bydgoszcz), Grudziądz 1945-03-06, Malbork 1945-01-28 akademik kaynaksız, beyanlı.
 - [ ] B-NOT713-3012: 15.06.1800'de Piemonte'nin devrini anlatan akademik metin yok; 24 fructidor an X metni (Bulletin des lois) okunmadı; 1799 birleşme oylamasının günü yok; Torino ve Cuneo'nun öteki uçları bakılmadı.
+
+## B-GEZI-OSMANLI6-3012 (30 Aralık 2026, gezi-osmanli6)
+
+- [ ] Şehâre ve Sa'de 1872-1918 bütünüyle Osmanlı çiziliyor. Şehâre 1911'de imamın kalesiydi (Western Arabia and the Red Sea, 1946, s. 288); el değiştirme günleri okunmadı.
+- [ ] San'a 1905: imamın elindeki öteki Yemen yerlerinin günü okunmadı; şehir haritada tek başına ada.
+- [ ] MOTOR: Negev 1882'de boyasız (Gazze ile Sina arası). Osmanlı ile tâbi Mısır arasında kalan boşluk için dolgu kuralı.
+- [ ] Bardiye (31,76 K, 25,10 D; Handbook of Libya, 1920, s. 180 «Port Bardia») atlasta yok; Sellûm'un peteği bu yüzden Tobruk'a uzanıyor. Zinciri kaynaklanınca eklenecek.
+- [ ] KÜNYE: Nikarya «serbest devleti» (17 Temmuz - 17 Kasım 1912) için künye ve renk yok; o dönem Osmanlı çiziliyor. 17 Temmuz'un takvimi belirsiz (Jülyense 30 Temmuz); Cartledge 2025 tam metni okunmadı (403).
+- [ ] KÜNYE: Asîr'deki Âiz emirliği 1871'den önce de vardı (Bang 1996, s. 20-30); `aiz` künyesi 1918'de başlıyor, Ebha 1871'e dek yemen-zeydi görünüyor. Ebha'nın alındığı gün okunmadı (en geç 14 Ağustos 1871); el-Kulzum 3 (2020) 403 verdi, iki Irak dergisi açılmadı.
+- [ ] Rus tahliyesi 1879: Şarkî Rumeli 28 Temmuz, Bulgaristan 4 Ağustos bütün yerlere «en geç» olarak yazıldı; yerlerin kendi günü yok. Varna, Şumnu ve öteki noktaların 1878-79 Rus işgali çizilmedi. Vidin'de Romen-Rus devri yalnız Madgearu'nun özetinden (ay). Bulgaristan günü tek kaynaklı (Hansard, tashihli okuma). Burgaz ve Aydos işgali Şubat 1878 ay düzeyi: Albay Lermontov'un raporunun neşri okunmadı (müze sayfası 6 Şubat der, dayanak sayılmadı).
+- [ ] 93 Harbi: İhtiman, Köstendil, Doğubayazıt ve Eski Zağra'nın ikinci işgalinin günü okunmadı (Greene, Maurice, Cardinal von Widdern III, Springer, Grzesicki, Văcărescu tarandı ya da ilgili bölümü okundu); Artvin, Borçka, Hanak, Posof, Şavşat, Saylıca, Hulo, Makhalak'auri ve Sarp için Berlin öncesi Rus işgali kaynaklanmadı.
+- [ ] Silistre ve Hacıoğlupazarcığı Şubat 1878 ay düzeyi; Kuzey Dobruca'da altı yerin kendi günü yok (en geç 18 Temmuz 1877).
