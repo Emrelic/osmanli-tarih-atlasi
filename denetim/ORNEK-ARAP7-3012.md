@@ -80,3 +80,13 @@ Betik taraması: 37bfb0fde'de bütün yerleşimler, ca24a2855'te `yerlesimler.js
 ## Hüküm
 
 **GİRER**, tek şart: m-011032 `taraflar`ına `kesiri-sultanligi` eklensin. Cezayir'in 1439-1519 dilimi aynı dalda düzelmeli ya da yukarıdaki kaynakla deftere "aksi kanıtlı" diye yazılmalı.
+
+## Kapanış kontrolü: ca24a2855..acb3f2d9b (30.12.2026)
+
+- **Gün:** 2 Şevval 842 = 18 Mart 1439, 19 Receb 842 = 5 Ocak 1439 (kendi hesabım, Jülyen). Cezayir, Blida ve Dellîs'te `zeyyani` bu gün biter, sonra beyanlı boşluk.
+- **Dilimler:** Cezayir ve Şerşel 1516-01-01 (yıl, beyanlı); Blida, Dellîs, Miliana, Medea, Tenes 1517-06-01 (ay). Mercier III s.18 haziran-temmuz 1517'yi ve Dellîs'i, Grammont s.24 Medea, Miliana ve Tenes'i doğrular. Blida için metin yalnız ova halkının boyun eğmesidir.
+- **Bitişiklik:** yedisinde de `cezayir-ocagi` 1519-09-01'de biter, Osmanlı `d` dilimi aynı gün başlar; delik ya da çakışma yok. Künye (1516-1830) ve boya var.
+- **Şart kapandı:** m-011032 `taraflar`ında `kesiri-sultanligi` var. Berbera ikizi m-943821 silindi.
+- **İkiz:** m-943833 ve m-943834'ün ikizini görmedim. m-943835, künyedeki m-024972'nin (kuruluş, 1516) harita karşılığı. m-943836 Tenes'te m-010635 ile kısmen örtüşür (aynı gün, aynı kaynak); öteki dört yer yalnız onda. Engel değil, metninden Tenes çıkarılabilir.
+
+Hüküm: **GİRER**, şartsız. `denetle` koşturulmadı.
