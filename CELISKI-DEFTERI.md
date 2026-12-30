@@ -2264,3 +2264,9 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 - Sefer günlüğü (Erdoğru, Tarih İncelemeleri Dergisi 29/2, 2014): divan 27 Rebîülâhir 945 (21 Eylül), dönüş 22 Eylül. Aynı makalenin anlatı bölümü ayrılışı 16 Eylül'e koyar.
 - Guboğlu (Belleten): Romen tarihçilerine göre 18 Eylül.
 - Karar: günlüğün günü (1538-09-21), ay düzeyinde. AÇIK.
+
+## Ç-GUN-3112-5 — Kılkış 1371 sonrası: Bogdan mı, Bizans mı (30 Aralık 2026, gun-beyan)
+
+- Halkokondiles (Maps of Power kaydından okundu): Serez-Vardar arasının beyi Bogdan savaştan sonra I. Murad’a tâbi oldu.
+- Tanıtım siteleri: Manuel Palaiologos 1371’de Gynaikokastron’u Bizans’a aldı, Evrenos 1373-74’te ele geçirdi. Akademik kaynağı görülmedi, sayılmadı (kazı raporları açılmadı: grissh.gr 502).
+- Karar: Bogdan’ın tâbi beyliği 1383’e dek. AÇIK.

@@ -32,3 +32,8 @@ Atıf sayfaları: Azap 2022 s. 234 (233 yanlıştı). Keçeci'de Poti s. 51-52, 
 
 Yeni: m-957011, m-957012, m-957013, m-957014.
 Metni ya da görünen günü değişen: m-008511, m-008843, m-009302, m-010693, m-011023, m-014258, m-016011.
+
+## Kılkış ve Gevgili 1371-1383
+
+Kılkış: 1371-09-26 – 1383-09-19 Bogdan’ın Osmanlı’ya tâbi beyliği (m-957015, çevirisi yenilenecek). Ayrı künyesi yok; tâbi dilimi `kid` olmadan yazıldı.
+Gevgili: yerel sahibi bulunamadı, borçta.
