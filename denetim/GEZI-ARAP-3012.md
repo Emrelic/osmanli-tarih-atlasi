@@ -29,3 +29,10 @@
 
 - AÇIK (not açılamadı, KASA not sınırı dolu; BORC-DEFTERI'nde): 1914-12-18 sonrası Mısır içinde işgal taramasız yamalar (canlı sitede doğrulandı; veride 65 noktanın hepsinde isg: var).
 - Gözlem: 1899-01-19 Kondominyum iki ayrı maddeyle yazılmış (#1, #2); 1914-12-18 himaye de iki madde. Silinmedi.
+
+## Koordinatör maddeleri (30.12)
+
+- 1832-33 işgali `v:`→`isg:`: Konya, Karaman, Ereğli, Kütahya, Afyon, Silifke, Mersin (yedisi de Anadolu'da boşaltılan yer). Suriye, Filistin, Adana, Girit `v:` kaldı.
+- #696: sebep `uret_devirler.olu_nokta_payi` yalnız Osmanlı gövdesine bakıyordu; düzeltildi (f602d692df), gerçek veride koşturulmadı.
+- origin/birlesik-3012'de Misir sultanlığına yeni dört nokta isg:'siz: Tanis (Cane), Feremâ, Eski Kahire (Babilon Kalesi), Talmis (o dala dokunulmadı).
+- Kalan Arap künyeleri: mısır-kavalali dışındakiler (sıra: tunus-ocagi, cezayir-ocagi, trablusgarp-ocagi, misir-eyaleti, cezayir-fransiz, yemen-zeydi, tunus-beyligi-fransiz ...).
