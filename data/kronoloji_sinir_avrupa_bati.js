@@ -615,11 +615,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Philips van Hohenlohe'nin birlikleri 6 Kasım 1583'te Terneuzen'e çıkarma yaptı; kasaba İspanyol Flandre'ından koparak Birleşik Eyaletler'in eline geçti ve 1596-1598'de tahkim edildi. Zeeuws-Vlaanderen'in Hollanda'ya ait kıyı şeridi (Staats-Vlaanderen) bu fetihlerle oluştu.",
   kaynak:"Encyclopedie van Zeeland «Terneuzen» (encyclopedievanzeeland.nl/Terneuzen)" },
 
-{ kimlik:"m-011810","toprak":true,  t:"1591-01-01", kesinlik:"yil", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
+{ kimlik:"m-011810","toprak":true,  t:"1591-09-24", kesinlik:"gun", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
   b:"Maurits Hulst'u İspanyollardan aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Hulst",
   etiket:["konu-siyasi","hollanda","ispanya"],
-  d:"Nassau'lu Maurits 1591 seferinde Flandre'ın kuzey ucundaki Hulst kalesini aldı. Kaynak yalnız yılı veriyor; şehir beş yıl sonra yeniden İspanyolların eline geçti.",
-  kaynak:"Encyclopedie van Zeeland «Hulst»" },
+  d:"Nassau'lu Maurits Eylül 1591'de Flandre'ın kuzey ucundaki Hulst kalesini aldı. Şehir beş yıl sonra yeniden İspanyolların eline geçti.",
+  kaynak:"Encyclopedie van Zeeland «Hulst» (yıl) · A. de Kraker, BMGN (dbnl.org): Eylül 1591 · Bogaert, Museum Hulst sergi kitapçığı s. 8-9: gün (hakemsiz)", ic_not:"1591-01-01 → 1591-09-24, yerleşim kırılmasıyla (Hulst, HAVVA teyidi 30.12.2026) birlikte; ay hakemli, gün hakemsiz kaynaktan (birleşik-3012)." },
 
 { kimlik:"m-011891","toprak":true,  t:"1596-08-18", devlet:"ispanya", devletler:["ispanya","hollanda"], sinir_id:"",
   b:"Arşidük Albert Hulst'u geri aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Hulst",
