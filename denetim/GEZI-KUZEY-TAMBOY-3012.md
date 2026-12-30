@@ -1,0 +1,81 @@
+# GEZİ KUZEY — TAM BOY BAKIŞ (30.12.2026)
+
+Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler yazılıdır. `gezi_madde.js bakti` çalıştırılmadı.
+"tam boy" = resim açıldı, görünen ad/renk/boşluk maddeyle karşılaştırıldı; küçük ölçekte seçilemeyen ayrıntı teyit edilmiş sayılmaz.
+
+## habsburg
+
+- 001 1282-12-27#1 Augsburg Reichstag'inda Kral Rudolf, oglu Albrecht ve II. Rudolf'u Avusturya ve Steiermark — tam boy — ŞÜPHELİ: Třeboň (veride 1526'ya dek bohemya) Habsburg renginde görünüyor
+- 002 1282-12-27#2 Augsburg'da Rudolf oğullarını Avusturya ve Steiermark dükü yaptı — Habsburg'un Avusturya'd — tam boy
+- 003 1363-01-26#1 Margarete Maultasch Tirol'ü Habsburglara devretti — tam boy
+- 004 1500-01-01#1 Görz kontları hanedanı söndü — Görz Habsburglara geçti — tam boy
+- 005 1511-01-01#1 I. Maximilian Gradisca'yı ve Ampezzo vadisini (Cortina) Venedik'ten aldı — yetersiz: Cortina d'Ampezzo bu ölçekte seçilmiyor
+- 006 1515-07-17#1 Viyana Prensler Toplantısı — Habsburg-Jagiello çifte nişanı ve karşılıklı veraset — tam boy
+- 007 1521-04-21#1 Worms Paylaşım Antlaşması — Avusturya ülkeleri Ferdinand'a geçti — tam boy
+- 008 1526-10-23#1 I. Ferdinand Bohemya kralı seçildi (Bohemya tacı Habsburg'a geçti; Macar tacı 1526-12-17) — tam boy
+- 009 1526-10-23#2 I. Ferdinand Bohemya kralı seçildi — Bohemya tacı Habsburg'a geçti — tam boy
+- 010 1529-09-27#1 I. Viyana Kuşatması — tam boy
+- 011 1541-08-29#1 Budin'in fethiyle Macaristan üçe bölündü (Osmanlı, Habsburg, Erdel) — tam boy
+- 012 1593-06-22#1 Sisak (Kulpa) bozgunu — Bosna beylerbeyi Hasan Paşa öldü — tam boy
+- 013 1606-11-11#1 Zitvatorok Antlaşması — protokolde eşitlik tanındı — tam boy
+- 014 1626-04-25#1 Dessau: Mansfeld'in yenilgisi — tam boy
+- 015 1629-03-06#1 II. Ferdinand'ın Restitüsyon Fermanı (Restitutionsedikt) — tam boy
+- 016 1630-01-01#1 Regensburg Kurfürstentag'ı: Wallenstein'ın görevden alınması — tam boy
+- 017 1632-04-13#1 Wallenstein'ın imparatorluk ordusunun başına yeniden getirilmesi — tam boy
+- 018 1683-09-12#1 II. Viyana Kuşatması'nın bozgunu, dönüm noktası — tam boy
+- 019 1691-12-04#1 Diploma Leopoldinum — Erdel'in Habsburg monarşisi içindeki statüsü — yetersiz: Erdel çerçeve dışında (kamera Viyana'da)
+- 020 1697-10-24#1 Prens Eugène Saraybosna'yı yakıp yıktı — tam boy
+- 021 1697-10-30#1 Ryswick Barışı (İmparator–Fransa): Freiburg im Breisgau ve Breisach Avusturya'ya iade edil — yetersiz: Freiburg/Breisach adı yazılı değil
+- 022 1699-01-26#1 Karlofça ile Macaristan Habsburg'a geçti — tam boy
+- 023 1707-01-01#1 Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti — tam boy
+- 024 1718-07-21#1 Pasarofça — Belgrad ve Sırbistan Habsburg'a geçti — tam boy — ŞÜPHELİ: Habsburg Sırbistanı veride macaristan-habsburg boyalı
+- 025 1739-09-18#1 Belgrad Antlaşması — Belgrad Osmanlı'ya geri döndü — tam boy
+- 026 1743-05-12#1 Maria Theresia'nın Bohemya'da kraliyet gücünü sembolik olarak üstlenmesi (Prag taç töreni) — tam boy
+- 027 1746-09-04#1 Gonzaga'ların sönmesiyle Guastalla Dükalığı Avusturya'ya geçti — tam boy
+- 028 1759-01-01#1 Maria Theresia Bamberg'in Karintiya'daki topraklarını satın aldı — Villach ve Tarvis Avust — tam boy
+- 029 1772-08-05#1 Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı  — tam boy
+- 030 1776-07-04#1 Bukovina sınır senedi imzalandı — tam boy
+- 031 1779-05-13#1 Teschen Barışı: Innviertel Avusturya'ya geçti — yetersiz: Innviertel'de nokta yok (B-GEZI-KUZEY-3012-08)
+- 032 1804-08-11#1 II. Franz, Kutsal Roma'dan ayrı Avusturya İmparatorluğu'nu ilan etti — tam boy
+- 033 1809-10-14#1 Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya — tam boy
+- 034 1814-06-03#1 Paris antlaşması: Tirol Avusturya'ya döndü — tam boy — EMİN, borçta: Salzburg 'Almanya' (B-3012-07)
+- 035 1816-04-14#1 Münih Antlaşması: Salzburg Avusturya'ya döndü — tam boy
+- 036 1844-01-30#1 Avusturya-Bavyera Tirol-Vorarlberg sınır antlaşması — tam boy
+- 037 1846-11-11#1 Avusturya Kraków Serbest Şehri'ni ilhak etti — tam boy
+- 038 1848-03-05#1 Avusturya-Saksonya sınır antlaşması: Rumburg bölgeleri — tam boy
+- 039 1849-03-04#1 Oktroyierte Märzverfassung (Stadion Anayasası) ilan edildi — tam boy
+- 040 1854-04-24#1 Franz Joseph ile Elisabeth'in evliliği — tam boy
+- 041 1860-10-20#1 Oktoberdiplom'un çıkarılması — tam boy
+- 042 1861-02-26#1 Februarpatent'in (Şubat Patenti) çıkarılması — tam boy
+- 043 1867-05-29#1 Ausgleich (Uzlaşma) — Macar Diyeti 1867:XII sayılı kanunu kabul etti; Avusturya-Macaristan — tam boy
+- 044 1873-10-22#1 Drei-Kaiser-Abkommen: Wilhelm I'in katılımı — yetersiz: diplomasi, toprak yok
+- 045 1878-07-13#1 Berlin Kongresi — Bosna-Hersek'i işgal/idare etti — tam boy
+- 046 1881-06-18#1 Drei-Kaiser-Bündnis (üç yıl süreli gizli ittifak) — yetersiz: diplomasi, toprak yok
+- 047 1908-10-06#1 Bosna-Hersek'i ilhak etti — tam boy
+- 048 1908-10-07#1 Avusturya-Macaristan Bosna-Hersek'i ilhak etti — tam boy
+- 049 1909-01-01#1 Bosna Müslümanlarına din, vakıf ve maarif özerkliği statüsü — tam boy
+- 050 1909-02-26#1 Osmanlı-Avusturya protokolü — ilhak tazminat karşılığı tanındı — tam boy
+- 051 1910-01-01#1 Bosna-Hersek anayasası ve meclisi (Sabor) — tam boy
+- 052 1914-07-23#1 Avusturya-Macaristan Sırbistan'a ültimatom verdi — tam boy
+- 053 1914-07-28#1 Sırbistan'a savaş ilanı — I. Dünya Savaşı başladı — tam boy
+- 054 1914-08-12#1 Piłsudski'nin strzelcy birlikleri Kielce'ye girdi — tam boy
+- 055 1914-08-19#1 Polonya birlikleri Kielce'ye yeniden girdi — tam boy
+- 056 1914-11-06#1 Avusturya-Macaristan'ın Sırbistan'a üçüncü taarruzu başladı — tam boy
+- 057 1915-05-23#1 İtalya Avusturya-Macaristan'a savaş ilan etti — tam boy
+- 058 1915-07-01#1 Radom Avusturya birliklerince işgal edildi (Temmuz 1915) — tam boy
+- 059 1915-08-01#1 Lublin Avusturya-Macaristan Askerî Genel Valiliği (MGG Lublin) idaresine geçti — tam boy
+- 060 1915-08-01#2 Ruslar çekildi, Avusturya birlikleri Chełm'e girdi (Ağustos 1915) — tam boy
+- 061 1915-09-01#1 Zamość bölgesi Avusturya işgal idaresine geçti (Eylül 1915) — tam boy
+- 062 1915-10-01#1 Kielce Avusturya-Macaristan Genel Valiliği idaresine geçti — tam boy
+- 063 1916-01-13#1 Avusturya-Macaristan kuvvetleri Cetinje'ye girdi — tam boy
+- 064 1916-08-27#1 Romanya Avusturya-Macaristan'a savaş ilan etti — tam boy
+- 065 1916-10-21#1 Başbakan Stürgkh'ün Friedrich Adler tarafından öldürülmesi — tam boy
+- 066 1916-11-21#1 I. Karl'ın tahta çıkışı: Avusturya İmparatoru ve Macaristan Kralı — tam boy
+- 067 1917-03-24#1 Karl'ın Sixtus'a yazdığı ilk mektup — tam boy
+- 068 1917-10-24#1 Caporetto yarması — on ikinci Isonzo Muharebesi — tam boy
+- 069 1918-04-12#1 Karl'ın 24 Mart 1917 tarihli mektubunun yayımlanması (Sixtus Olayı) — tam boy
+- 070 1918-10-16#1 Karl'ın 'Völkermanifest' (halklara manifesto) yayımlaması — tam boy
+- 071 1918-10-24#1 Vittorio Veneto Muharebesi başladı — tam boy
+- 072 1918-10-30#1 Polonyalılar Krakov'da yönetimi ele geçirdi — tam boy — ŞÜPHELİ: Krakov 30.10'da hâlâ A-M (polonya künyesi 1918-11-11'de başlar)
+- 073 1918-11-11#1 Avusturya-Macaristan İmparatorluğu dağıldı — tam boy
+- 074 1918-11-12#1 Haliç: habsburg avusturya hâkimiyeti sona erdi (devralan kaynakta belirsiz) — tam boy — EMİN: Lvov 'Avusturya' — düzeltildi
