@@ -1338,10 +1338,19 @@ function* _dSiraylaDusAdim(g, engel) {
   }
   return g;
 }
+var _dKumeYarim = {};       // küme (sıralı kimlikler) → { "hat sırası@genişlik": {sol, sag} }
 function _dSeritlerKume(kayitlar) { return _dSur(_dSeritlerKumeAdim(kayitlar)); }
 function* _dSeritlerKumeAdim(kayitlar) {
   var anahtar = kayitlar.map(function (k) { return k.id; }).sort().join(",");
   if (_dKumeOnbellek[anahtar]) return _dKumeOnbellek[anahtar];
+  // Yarıda bırakılan kümenin biten kesimleri saklanır: küme gövdeye bağlı değildir, aynı gün
+  // çakışma düzeltmesiyle yeniden planlanınca kaldığı yerden sürer (YASLAMA-HIZ-3012).
+  var sira = kayitlar.map(function (k) { return k.id; }).join(",");
+  if (!_dKumeYarim[sira]) {
+    if (Object.keys(_dKumeYarim).length > 200) _dKumeYarim = {};
+    _dKumeYarim[sira] = {};
+  }
+  var yarim = _dKumeYarim[sira];
   var sonuc = {}, kapsanan = [], dusen = [];
   kayitlar.forEach(function (k) { sonuc[k.id] = { sol: [], sag: [] }; });
   // Aynı kimliği taşıyan parçalar şerit önbelleğini paylaşır ⇒ aralarında sıralı kalırlar.
@@ -1371,20 +1380,23 @@ function* _dSeritlerKumeAdim(kayitlar) {
         // birleşimi kullanılıyordu: Avrupa aileleri eklenince (85 aday)
         // 1923-09-01 yaslaması 275 sn sürdü (ölçüldü, 24 Eylül 2026).
         var kt = _dKutu(s.kapsam);
-        // Kutusu değen kapsamın da yalnız kutuya değen poligonları (D-KATMAN-HIZ-1218):
-        // ötekiler şeritle kesişmez, birleşimi boşuna büyütürdü.
-        var engel = kapsanan.filter(function (c) { return _dKutuDeger(c.kt, kt); })
-                            .map(function (c) { return _dKutudakiler(c.g, kt); })
-                            .filter(function (g) { return g.length; });
-        var yS, yR;
-        try {
-          var E = engel.length > 1 ? (yield* _dPcA("union", engel)) : engel[0];
-          yield;
-          yS = E ? (yield* _dPcA("difference", [s.sol, E])) : s.sol;
-          yR = E ? (yield* _dPcA("difference", [s.sag, E])) : s.sag;
-        } catch (e1) {                         // birleşim düştü: engeller tek tek düşülür (sonuç aynıdır)
-          yS = yield* _dSiraylaDusAdim(s.sol, engel);
-          yR = yield* _dSiraylaDusAdim(s.sag, engel);
+        var biten = yarim[ki + "@" + w], yS = biten && biten.sol, yR = biten && biten.sag;
+        if (!biten) {
+          // Kutusu değen kapsamın da yalnız kutuya değen poligonları (D-KATMAN-HIZ-1218):
+          // ötekiler şeritle kesişmez, birleşimi boşuna büyütürdü.
+          var engel = kapsanan.filter(function (c) { return _dKutuDeger(c.kt, kt); })
+                              .map(function (c) { return _dKutudakiler(c.g, kt); })
+                              .filter(function (g) { return g.length; });
+          try {
+            var E = engel.length > 1 ? (yield* _dPcA("union", engel)) : engel[0];
+            yield;
+            yS = E ? (yield* _dPcA("difference", [s.sol, E])) : s.sol;
+            yR = E ? (yield* _dPcA("difference", [s.sag, E])) : s.sag;
+          } catch (e1) {                         // birleşim düştü: engeller tek tek düşülür (sonuç aynıdır)
+            yS = yield* _dSiraylaDusAdim(s.sol, engel);
+            yR = yield* _dSiraylaDusAdim(s.sag, engel);
+          }
+          yarim[ki + "@" + w] = { sol: yS, sag: yR };
         }
         if (yS.length) sonuc[k.id].sol.push(yS);
         if (yR.length) sonuc[k.id].sag.push(yR);
@@ -1405,6 +1417,7 @@ function* _dSeritlerKumeAdim(kayitlar) {
   }));
   sonuc.anahtar = anahtar;
   _dKumeOnbellek[anahtar] = sonuc;
+  delete _dKumeYarim[sira];
   return sonuc;
 }
 
