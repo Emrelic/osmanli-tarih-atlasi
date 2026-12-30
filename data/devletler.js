@@ -1463,7 +1463,7 @@ window.DEVLETLER = [
   kaynak:"sadiler — f: TDV başlık «Fas’ta hüküm süren bir İslâm hânedanı (1511-1659)», gövde «Sûs bölgesinin cihad emîri olarak biat aldı (916/1511)» · «1541’de Agādîr’i ele geçirdi» — YIL. Eski f 1549 = Fas şehrine giriş, hanedanın doğumu değil (§3.5 sınıf ②: aynı polity sürüyor → künye genişletildi) · KUNYE-DORT 19 Eyl 2026",
   kronoloji:[
     { kimlik:"m-024937", odak_yer:["Fas"], t:"1511-01-01", tur:"kurulus", b:"Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)", kaynak:"yıl künyeden: TDV «Sa'dîler»: 916/1511 [yalnız yıl teyitli; gün teyitsiz]" },
-    { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-01", tur:"toprak-kazanc", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
+    { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-31", tur:"toprak-kazanc", kaynak:"TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549 · gezi-arap4 30.12.2026", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
     { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-03-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." },
     { kimlik:"m-025772", odak_yer:["Fas"], t:"1659-01-01", tur:"son", b:"İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)", kaynak:"yıl künyeden: TDV «Sa'dîler» (1511-1659) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
@@ -5328,7 +5328,7 @@ window.DEVLETLER = [
 
 { id:"merini", ad:"Merînî ve Vattâsî Fas Krallığı", tur:"krallik", bolge:"kuzey-afrika",
   ic_not_t:"29 Ekim 2026 (DENETIM-MAGRIB, kaynak taraması; değer DEĞİŞTİRİLMEDİ — ölçülemedi/karar bekliyor): t=1549 Vattâsî dönemi sonudur (Sâdîlerin Fas'ı alışı). TDV MERÎNÎLER başlığı '(1196-1465)' ve 'son buldu (869/1465)' der; TDV Vattâsîler 1471-1554, Britannica 1548 verir. Birleşik künye adı iki hanedanı kapsar; ad/kapsam bölünmesi (Vattâsîleri ayrı künye yapmak) renkler.py BOYALAR gerektirir. Sâdî f=1511 ile 1511-1549 örtüşmesi gerçektir (Sâdîler Sûs/Merakeş, Vattâsîler Fes).",
-  f:"1196-01-01", t:"1549-01-01", baskent:"Fas (Fez)", harita:"merini",
+  f:"1196-01-01", t:"1549-01-31", baskent:"Fas (Fez)", harita:"merini",
   ozet:"Muvahhidler'in Zenâte kökenli vezirliğinden bağımsızlaşan, Fas'ı başkent yapan Berberî hanedan; Endülüs Nasrî Krallığı'na destek verdi, Portekiz'in kıyı şehirlerini almasıyla zayıflayıp Vattâsî vezirlerine, sonra Sâdîlere devretti (bkz. [[fas]]). (kaynak: TDV, madde: meriniler)",
   kaynak:"meriniler",
   kronoloji:[
@@ -5337,7 +5337,7 @@ window.DEVLETLER = [
     { kimlik:"m-023866", odak_yer:["Fas"], t:"1340-01-01", tur:"savas", b:"Rio Salado'da Kastilya-Portekiz ittifakına yenilip Endülüs'e müdahalesi zayıfladı" },
     { kimlik:"m-024393", odak_yer:["Fas"], t:"1415-01-01", tur:"toprak-kayip", b:"Portekiz Septe'yi (Ceuta) aldı, kıyı şehirleri kaybı başladı" },
     { kimlik:"m-024698", odak_yer:["Fas"], t:"1471-01-01", tur:"bolunme", b:"Vattâsî ailesi (eski Merînî vezirleri) fiilî iktidarı ele geçirdi" },
-    { kimlik:"m-025213", odak_yer:["Fas"], t:"1549-01-01", tur:"son", b:"Sâdîler Fas'ı alarak hanedana son verdi", ic_not_b:"eski b: Sâdîler Fas'ı alarak hanedana son verdi (bkz. [[fas]])" }
+    { kimlik:"m-025213", odak_yer:["Fas"], t:"1549-01-31", tur:"son", kaynak:"TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549 · gezi-arap4 30.12.2026", b:"Sâdîler Fas'ı alarak hanedana son verdi", ic_not_b:"eski b: Sâdîler Fas'ı alarak hanedana son verdi (bkz. [[fas]])" }
   ]
 },
 { id:"kuveyt", ad:"Kuveyt (Sabah Şeyhliği)", tur:"devlet", bolge:"arabistan",
@@ -5353,7 +5353,7 @@ window.DEVLETLER = [
     { kimlik:"m-030528", odak_yer:["Kuveyt"], t:"1962-01-01", tur:"siyaset", b:"Kuveyt anayasası kabul edildi.", ic_not_b:"(gün bulunamadı, yıl kaynakta)", kaynak:"https://www.servat.unibe.ch/icl/ku__indx.html" },
     { kimlik:"m-030581", odak_yer:["Kuveyt"], t:"1963-01-01", tur:"antlasma", b:"Irak, 'Agreed Minutes' ile Kuveyt'in egemenliğini kabul etti (gün bulunamadı).", kaynak:"https://history.state.gov/countries/kuwait" },
     { kimlik:"m-031496", odak_yer:["Kuveyt"], t:"1990-08-02", tur:"isgal", b:"Irak Kuveyt'i işgal etti; 28 Ağustos'ta 19. vilayet ilan edildi.", kaynak:"TDV İslâm Ansiklopedisi, «Küveyt» https://islamansiklopedisi.org.tr/kuveyt — «Küveyt’i işgal ederek (2 Ağustos 1990) Küveyt’in Irak’ın on dokuzuncu vilâyeti olduğunu açıkladı» ; https://www.globalsecurity.org/military/world/gulf/kuwait-history.htm" },
-    { kimlik:"m-031524", odak_yer:["Kuveyt"], t:"1991-01-01", kesinlik:"yil", tur:"savas", b:"ABD öncülüğündeki BM koalisyonu 23 Şubat'ta başlayan kara harekâtıyla Kuveyt'i kurtardı.", ic_not_b:"(kurtuluş günü kaynakta kesin değil)", kaynak:"https://www.globalsecurity.org/military/world/gulf/kuwait-history.htm" }
+    { kimlik:"m-031524", odak_yer:["Kuveyt"], t:"1991-02-26", kesinlik:"gun", tur:"savas", b:"ABD öncülüğündeki BM koalisyonu 23 Şubat'ta başlayan kara harekâtıyla Kuveyt'i kurtardı.", ic_not_b:"(kurtuluş günü kaynakta kesin değil)", kaynak:"BM E/CN.4/1992/26 (W. Kälin), §22 ve §30: Irak işgali 26 Şubat 1991'de bitti (OKUNDU) · gezi-arap4 30.12.2026 · https://www.globalsecurity.org/military/world/gulf/kuwait-history.htm" }
   ]
 },
 { id:"bahreyn", tabi:[{f:"1892-03-13", t:"1971-08-15", ust:"ingiltere", tur:"himaye", yazi:"İngiltere himayesinde", kaynak:"Aitchison, A Collection of Treaties, Engagements and Sanads vol. XI (Persian Gulf): Bahreyn Hâkimi'nin Münhasırlık Anlaşması, 13 Mart 1892 (Qatar Digital Library arşiv transkripsiyonu; ayrı bir cilt 14 Mart yazar, Hindistan Genel Valisi onayı 12 Mayıs 1892) · t: TDV bahreyn 15 Ağustos 1971"}], ic_not_tabi:"TEYİT: dış ilişki ve toprak devri yalnız İngiltere'ye bağlandı (Aitchison XI). 1861 Daimî Barış (Perpetual Truce) ve 1880 ilk münhasırlık ayrıca vardır ama himaye başlangıcı olarak 1892 alındı (dış ilişkilerin tam devri). Osmanlı iddiası (1913'e dek) hukukî iddia olarak kaldı; fiilî Osmanlı idaresi teyit edilmedi.", ad:"Bahreyn (Âl Halîfe Şeyhliği)", tur:"devlet", bolge:"arabistan",
@@ -18999,7 +18999,7 @@ window.DEVLETLER = [
     { kimlik:"m-028190", odak_yer:["Kordofan"], t:"1883-01-19", tur:"toprak-kayip", b:"Mehdî Ubeyyid'i alıp idare merkezi yaptı; Kordofan Mısır idaresinden çıktı.", kaynak:"TDV İslâm Ansiklopedisi, Mehdîler https://islamansiklopedisi.org.tr/mehdiler--sudan" },
     { kimlik:"m-028196", odak_yer:["Hartum"], t:"1883-11-05", tur:"savas", b:"Şeykan'da General Hicks komutasındaki Mısır ordusu Mehdî kuvvetlerince imha edildi.", kaynak:"TDV İslâm Ansiklopedisi, Muhammed Ahmed el-Mehdî ve Mehdîler https://islamansiklopedisi.org.tr/muhammed-ahmed-el-mehdi" },
     { kimlik:"m-028211", odak_yer:["Hartum"], t:"1884-02-18", kesinlik:"gun", tur:"siyaset", b:"Şubat 1884'te Gordon hükümeti yönetmek üzere Hartum'a geldi.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (gün kaynakta yok)", kaynak:"F. R. Wingate, Mahdiism and the Egyptian Sudan (London 1891), s. 108-109: Gordon 18 Şubat'ta Hartum'da karşılandı (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV İslâm Ansiklopedisi, Muhammed Ahmed el-Mehdî https://islamansiklopedisi.org.tr/muhammed-ahmed-el-mehdi" },
-    { kimlik:"m-028212", odak_yer:["Berber"], t:"1884-05-20", kesinlik:"gun", tur:"toprak-kayip", b:"Mayıs 1884'te Berber Mehdî kuvvetlerinin eline geçti.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (gün kaynakta yok)", kaynak:"Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); ÇELİŞKİ: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der · gezi-arap4 30.12.2026 · önceki: TDV İslâm Ansiklopedisi, Mehdîler https://islamansiklopedisi.org.tr/mehdiler--sudan" },
+    { kimlik:"m-028212", odak_yer:["Berber"], t:"1884-05-20", kesinlik:"gun", tur:"toprak-kayip", b:"Mayıs 1884'te Berber Mehdî kuvvetlerinin eline geçti.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (gün kaynakta yok)", kaynak:"Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 248-249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); ÇELİŞKİ: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der · gezi-arap4 30.12.2026 · önceki: TDV İslâm Ansiklopedisi, Mehdîler https://islamansiklopedisi.org.tr/mehdiler--sudan" },
     { kimlik:"m-028214", odak_yer:["Hartum"], t:"1884-03-13", tur:"isgal", b:"Mehdî kuvvetleri Gordon'un savunduğu Hartum'u kuşatmaya başlar", kaynak:"Britannica 'Charles George Gordon' (https://www.britannica.com/biography/Charles-George-Gordon); 'Khartoum'" },
     { kimlik:"m-028240", odak_yer:["Hartum"], t:"1885-01-26", tur:"son", b:"Mehdî kuvvetleri Hartum'u alır, Gordon öldürülür; Türk-Mısır idaresi sona erer", kaynak:"Britannica 'Khartoum' (https://www.britannica.com/place/Khartoum); 'Charles George Gordon'" }
   ] },

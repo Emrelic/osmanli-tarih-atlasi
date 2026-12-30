@@ -160,7 +160,7 @@ Yemen:
 Fas:
 
 - Merakeş 1549 → 1524; Sûs ve Dra 1549 → 1536-06-19; Tâfilelt 1539 Sa'dî, 1659 → 1641 Alevî.
-- Fas, Tâze, Sefrû: 1554 Sâlih Reis seferi `v:` olarak eklendi (Vattâsî Ebû Hassûn, bitiş 1555 üst sınır, beyanlı).
+- Fas, Tâze, Sefrû: 1554 Sâlih Reis seferi `v:` olarak eklendi (Vattâsî Ebû Hassûn, bitiş 23 Eylül 1554, TDV).
 - Bâdis: 1508 İspanya, 1522 Vattâsî, 1554-05..1564 Osmanlı garnizonu (`d:`).
 
 Kendi örneklemim (kaynağın o sayfası açıldı, her satır 10 kayıt):
@@ -170,6 +170,8 @@ Kendi örneklemim (kaynağın o sayfası açıldı, her satır 10 kayıt):
 | Sudan ve Kızıldeniz | 3 | 6 | 1 (Arkîko, TDV) | 0 |
 | Umman, Körfez, Aden | 5 | 5 | 0 | 0 |
 | Fas, Yukarı Nil, Yemen (tohum 777, 109 kayıttan) | 6 | 4 | 0 | 0 |
+
+Son partinin örneklemi (tohum 888, 26 kayıttan 10): VAR 4 (Şendî, m-028211, m-029653, Ifni) · BEYANLI 3 (Aousserd, m-027119, Feremâ) · AÇILAMADI 3 (Fas, Tâze, Sefrû 1554: TDV'ye istek yasak, alıntı atlas maddesinden) · YANLIŞ 0. 1549 Fas grubunun (25 kayıt) günü de aynı TDV alıntısına dayanır, sayfa yeniden açılmadı.
 
 Örneklem sırasında bulunup düzeltilen: Berber'in düşüşü Gleichen s. 250 değil s. 249; beş yeni maddenin metninde kaynakta geçmeyen cümle vardı (m-943357..360, m-943380), çıkarıldı.
 
@@ -181,3 +183,28 @@ Yapılmadı:
 - Yemen'in kuzeydoğu çölündeki küçük boşluk (1967-2000) açık not #303'ün alanında; yeni not açılmadı.
 
 MOTOR LİSTESİ (ek): Kāsimî (Re'sülhayme) şeyhliği, Zufâr yerel reislikleri, Şilluk krallığı künyeleri; "Yemen Zeydî İmamlığı" adı 1920'den sonra "Mütevekkilî Yemen Krallığı" olmalı (yılına göre ad); Abdülmelik'in 1576-1578 Osmanlı tâbiliği (Grammont s. 117-118) için sadi künyesinde `tabi`.
+
+MOTOR LİSTESİ (ek 2): Tanca Uluslararası Bölgesi (1923-1956) künyesi yok; harita Fransız himayesi gösterir, 1940-1945 İspanyol işgali yazılamaz.
+
+### Karelerden çıkan son düzeltmeler
+
+- Ifni 1934-04-06..1969-05-13 İspanya (García Pimentel 2025; BOE 134/1969).
+- Şendî, Dâmer, Kabûşiyye 1821-03-27, Şereyk 1821-03-05 (English 1822): Berber'den iki ay önce Mısır'a geçmiş görünüyorlardı.
+- Katye ve Feremâ Fransız işgali 1798-07-10 → 1799-02-04, en geç gün (Berthier 1800 s. 45-47).
+- Nühûd 1885-01-26 → 1883-01-19 Mehdî (abi merkez Ubeyyid). Kesela 1940-07-04..1941-01-18 İtalyan işgali (London Gazette 37609, 37645).
+- Tellülkebîr ve Îmbâbe'de İngiliz işgali 1923-10-29 → 1922-02-28, öteki Mısır noktalarıyla aynı.
+- Yeni nokta Aynussafrâ (1845 Lalla Mağniye, md. 5): Fîgîg'in toprağı Cezayir içine taşıyordu.
+- Aousserd 1976-02-26..1979-08-10 Moritanya payı (UNTS 1035 No. 15406).
+- Fas 1549-01-01 → 1549-01-31 (25 kayıt, merini künyesinin sonu dahil): iki nokta bir ay geç değişiyordu.
+- Madde günleri: m-027119 1821-06-14, m-028211 1884-02-18, m-028212 ve m-016286 1884-05-20, m-016263 1883-12, m-028177 1882-09-08 (saldırı püskürtüldü, "ele geçirdi" değil), m-029621 1940-07-04, m-029653 1941-01-18, m-031524 1991-02-26.
+- Kamera: Tarfaya, Ifni, Yeşil Yürüyüş, Madrid, 1976 ve 1979 maddeleri Rabat ya da Madrid yerine olay yerine bakar.
+
+### Bakılan kareler (açılan / 2000'e kadarki madde)
+
+hicaz-kralligi 18/18 · mekke-serifligi 6/6 · suud-birinci 12/13 · suud-ikinci 8/8 · suud-ucuncu 14/14 · suudi-arabistan 7/7 · benihalid 14/14 · idrisi-asir 6/10 · sammar 9/12 · yemen-zeydi 31/33 · tahiri 9/9 · aden-kolonisi 5/5 · yemen-arap-cumhuriyeti 9/9 · guney-yemen 9/9 · yemen-cumhuriyeti 10/10 · birlesik-arap-devletleri 3/3 · misir-eyaleti 25/32 · funj 13/13 · turk-misir-sudani 12/12 · mehdi 12/14 · ingiliz-sudani 19/19 · fas-fransiz-himayesi 7/7 · fas-ispanyol-himayesi 9/9 · fas-krallik 10/11 · cezayir 7/7 · kuveyt 9/10 · sadi 18/35. Toplam 311 dolayında.
+
+Bakılmadı (kare açılmadı, verisi kaynakla kısmen düzeltildi): eyyubi-yemen, kesiri, kuayti, usfuri, misir-kavalali, fransiz-misir-seferi, misir-sultanligi, misir-kralligi, misir-cumhuriyeti, misir-arap-cumhuriyeti, misir-gazze-idaresi, darfur, sudan-cumhuriyeti, merini, fas (Alevî), umman, umman-zengibar, umman-ic-imamlik, nebhani-umman, sabah-emirligi, katar, sani-emirligi, bahreyn, trucial-states, birlesik-arap-emirlikleri; sadi 1577 sonrası, misir-eyaleti 1799 sonrası.
+
+Yarım yüklenen kareler (sınır değerlendirmesinde kullanılmadı): guney-yemen 1967-11-30, yemen-cumhuriyeti 1990-05-22 (öteki iki takımda tam görüldü), cezayir 1962-07-05. 1967-11-30 ve 1962-07-05 yeniden çekilmedi. Site Koşu 1228'dedir; bu daldaki yeni maddeler "MADDE YOK" verir.
+
+Haritada görünen ama veride kapalı boşluklar (koşu bekliyor): Kudüs güneyi (Birüssebi, Masada), Kordofan 1786-1821, Kuveyt 1990 işgali.

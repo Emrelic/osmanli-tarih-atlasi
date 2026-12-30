@@ -99,7 +99,7 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
   { kimlik:"m-016286","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1884-05-20", kesinlik:"gun", yer_id:"Berber", k:"askeri",tur:"askeri", b:"Berber ensar eline geçti; Hartum'un Mısır yolu kesildi",
     gun:"Mayıs 1884 (gün bilinmiyor)", yer:"Berber", kisiler:"Osman Dikne · Gordon Paşa",
     d:"Osman Dikne'nin kuvvetleri Nil'i Kızıldeniz'e bağlayan yolu tuttu; Nil kıyısındaki Berber'in Mayıs 1884'te Mehdî'ye bağlı kuvvetlerce alınmasıyla Hartum'un Nil boyunca kuzeye, Mısır'a giden ana yolu da kesildi.",
-    kaynak:"Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); ÇELİŞKİ: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der · gezi-arap4 30.12.2026 · önceki: TDV: muhammed-ahmed-el-mehdi — '…Berber'in Mayıs 1884'te ensar tarafından ele geçirilmesiyle Nil'in Mısır yönü de kesilmişti.' · TDV: mehdiler--sudan",
+    kaynak:"Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 248-249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); ÇELİŞKİ: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der · gezi-arap4 30.12.2026 · önceki: TDV: muhammed-ahmed-el-mehdi — '…Berber'in Mayıs 1884'te ensar tarafından ele geçirilmesiyle Nil'in Mısır yönü de kesilmişti.' · TDV: mehdiler--sudan",
     ic_not_t:"Gün Gleichen 1905'ten; önceki: yıl başı.",
     taraflar:["mehdi"], etiket:["konu-siyasi"] },
   { kimlik:"m-016403","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1889-08-03", yer_id:"İbrim", k:"askeri",tur:"askeri", b:"Tuşkî: Teâyişî'nin Mısır'a yolladığı ordu Vâdîhalfâ kuzeyinde yok edildi",
