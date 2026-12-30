@@ -176,3 +176,64 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 018 1791-05-03#1 3 Mayıs Anayasası ilan edildi — Avrupa'nın ilk yazılı anayasası — yetersiz: resim 'MADDE YOK' damgalı
 - 019 1793-01-23#1 İkinci Paylaşım ile ülke küçüldü — tam boy
 - 020 1795-10-24#1 Üçüncü Paylaşım ile devlet ortadan kalktı — tam boy
+
+## macaristan
+
+- 001 1000-01-01#1 I. István (İstván), Roma'dan taç giyerek Hıristiyan krallığı kurdu — tam boy — 1000 yılı: Macaristan dışı geniş boyasız alan (1281 öncesi kapsam)
+- 002 1290-07-10#1 IV. (Kun) László'nın kendi Kuman muhafızları tarafından öldürülmesi — yetersiz: kişi ölümü, toprak yok
+- 003 1301-01-14#1 III. András'ın ölümüyle Árpád hanedanı sona erdi, seçimli krallık dönemi başladı — tam boy
+- 004 1301-01-14#2 III. András'ın ölümü ve Árpád hanedanının sona ermesi — tam boy
+- 005 1308-11-27#1 Károly Róbert'in (I. Károly, Anjou hanedanı) genel kabulle kral ilan edilmesi — tam boy
+- 006 1312-06-15#1 Rozgony Muharebesi — Csák Máté'nin gücünün kırılması — yetersiz: muharebe, toprak yok
+- 007 1335-11-19#1 Visegrád Kongresi — Macaristan, Bohemya ve Lehistan krallarının buluşması — tam boy
+- 008 1342-07-16#1 I. (Büyük) Lajos'un tahta çıkışı — tam boy
+- 009 1351-12-11#1 I. Lajos'un büyük yasası — soylu ayrıcalıklarının genelleştirilmesi ve 'aviticitas' — tam boy
+- 010 1367-01-01#1 Pécs Üniversitesi'nin kurulması — Macaristan'ın ilk yükseköğretim kurumu — yetersiz: kurum maddesi
+- 011 1370-02-17#1 Lajos'un Lehistan tacını da alması — kişisel birlik — tam boy
+- 012 1382-09-11#1 I. (Büyük) Lajos'un ölümü — tam boy
+- 013 1387-03-31#1 Luxemburglu Zsigmond (Sigismund) tahta çıktı — tam boy
+- 014 1387-03-31#2 Luxemburglu Zsigmond'un kral seçilmesi — tam boy
+- 015 1396-09-25#1 Niğbolu Haçlı Seferi'ne öncülük etti — tam boy
+- 016 1396-09-25#2 Niğbolu Savaşı — Haçlı ordusunun bozgunu — tam boy
+- 017 1404-04-06#1 Placetum regium — kraliyet onayı olmadan papalık fermanlarının yürürlüğe girmemesi — yetersiz: yasa maddesi
+- 018 1408-12-12#1 Ejderha Nişanı'nın (Societas Draconistarum) kurulması — tam boy
+- 019 1410-09-20#1 Zsigmond'un Kutsal Roma Kralı seçilmesi — tam boy
+- 020 1414-11-05#1 Konstanz Konsili'nin açılması — Zsigmond'un Büyük Skizma'ya son verme girişimi — tam boy
+- 021 1433-05-31#1 Zsigmond'un Roma'da Kutsal Roma İmparatoru taç giymesi — tam boy
+- 022 1437-07-06#1 Bobâlna Köylü Ayaklanması ve Erdel'de Üç Millet İttifakı'nın (Unio Trium Nationum) kurulma — tam boy
+- 023 1437-12-09#1 Zsigmond'un ölümü — tam boy
+- 024 1441-01-01#1 Hunyadi János'un Erdel voyvodalığına ve Güney sınırı kumandanlığına atanması — tam boy
+- 025 1443-01-01#1 Uzun Sefer'in (Long Campaign) başlaması — tam boy
+- 026 1443-12-12#1 Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi — tam boy
+- 027 1444-11-10#1 Varna Savaşı — Macar-Leh Kralı I. Ulászló'nun ölümü — tam boy
+- 028 1446-06-05#1 Hunyadi János'un Macaristan naibi (kormányzó) seçilmesi — tam boy
+- 029 1448-10-17#1 İkinci Kosova Savaşı — tam boy
+- 030 1456-07-22#1 Belgrad'ı savunarak II. Mehmed'i geri püskürttü — tam boy
+- 031 1456-07-22#2 Nándorfehérvár (Belgrad) Kuşatmasının püskürtülmesi — tam boy
+- 032 1456-08-11#1 Hunyadi János'un veba salgınında ölümü — tam boy
+- 033 1457-03-16#1 László Hunyadi'nin idamı — V. László'nun tertibi — tam boy
+- 034 1458-01-24#1 Hunyadi Mátyás (Corvinus) tahta çıktı, altın çağ başladı — tam boy
+- 035 1458-01-24#2 Hunyadi Mátyás'ın (Mátyás Corvinus) kral seçilmesi — tam boy
+- 036 1463-12-16#1 Macar Kralı Mátyás Yayça'yı aldı — kuzey Bosna'da Macar banlığı — tam boy
+- 037 1464-03-29#1 Mátyás'ın Székesfehérvár'da (İstolni Belgrad) taç giymesi — tam boy
+- 038 1465-06-01#1 Pozsony Üniversitesi'nin (Academia Istropolitana) kurulması — yetersiz: kurum maddesi
+- 039 1467-01-01#1 Mátyás'ın vergi reformu — 'kapu adı' (hane) vergisinin genelleştirilmesi — tam boy
+- 040 1471-01-01#1 Fekete Ordu'nun (Fekete Sereg) daimi ücretli ordu olarak kurumsallaşması — tam boy
+- 041 1473-06-05#1 Macaristan'ın ilk matbaası — Hess András'ın Buda'da 'Chronica Hungarorum'u basması — yetersiz: kurum maddesi
+- 042 1476-12-15#1 Mátyás'ın Nápoli Prensesi Beatrice ile evlenmesi ve saraya İtalyan Rönesansı'nın girişi — tam boy
+- 043 1479-01-01#1 Olmütz antlaşmaları: Moravya, Silezya ve Lusatya Matthias Corvinus'a — tam boy — ŞÜPHELİ: Moravya/Silezya 1479'da 'Matthias'a' deniyor, harita Bohemya boyuyor
+- 044 1485-06-01#1 Mátyás'ın Viyana'yı ele geçirmesi — tam boy — EMİN: Viyana Habsburg görünüyor, veriye isg eklendi (koşudan sonra görünür)
+- 045 1489-01-01#1 Bibliotheca Corviniana'nın Avrupa'nın önde gelen Rönesans kütüphanelerinden biri hâline ge — yetersiz: kurum maddesi
+- 046 1490-04-06#1 Mátyás'ın ölümüyle Jagiellon hanedanı tahta geçti, merkezi otorite zayıfladı — tam boy
+- 047 1490-04-06#2 Mátyás Corvinus'un ölümü — tam boy
+- 048 1490-07-15#1 II. Ulászló'nun (Jagiellon) kral seçilmesi — tam boy
+- 049 1514-05-01#1 Dózsa György köylü ayaklanmasının başlaması — tam boy
+- 050 1514-07-15#1 Dózsa György köylü isyanı bastırıldı, feodal baskı ve askerî zaaf arttı — tam boy
+- 051 1514-07-20#1 Dózsa György'nin idamı — tam boy
+- 052 1516-03-13#1 II. Lajos'un on yaşında tahta çıkışı — tam boy
+- 053 1517-01-01#1 Werbőczy István'ın 'Tripartitum'unun yayımlanması — tam boy
+- 054 1521-08-29#1 Kanunî, Belgrad'ı fethetti — güney savunma hattı çöktü — tam boy
+- 055 1521-08-29#2 Nándorfehérvár'ın (Belgrad) Osmanlı'ya düşmesi — tam boy
+- 056 1526-08-29#1 Mohaç'ta II. Layoş öldü, taht boşaldı — tam boy
+- 057 1526-11-10#1 Soylular János Szapolyai'yi kral seçti; Osmanlı onun krallığını tâbi olması kaydıyla tanıd — tam boy
+- 058 1527-01-01#1 Cetin Meclisi'nde Hırvat soylularının bir kısmı I. Ferdinand'ı kral seçti; Slavonya soylul — tam boy
