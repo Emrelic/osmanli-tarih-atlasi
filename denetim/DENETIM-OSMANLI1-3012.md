@@ -242,3 +242,11 @@ Yazana dönen:
 1. Her uç akademik kaynağa bağlanmalı (I. Paylaşım için antlaşma metni neşri; kentler için hakemli çalışma ya da yazarlı ansiklopedi). Bulunamazsa borca yazılmalı.
 2. 5 Ağustos 1772 imza günüdür; Malbork ve Chojnice'de fiilî giriş 12 ve 21 Eylül. Chełmno, Grudziądz, Bydgoszcz için de fiilî gün aranmalı.
 Doğrulananlar: açtığım iki sayfada alıntılar aynen var.
+
+---
+
+## Ek iş (ayrı hüküm) · `origin/gezi-osmanli4-3012` fb03291b0..301ff6814 (yazan EMRELIC; evren 7 değişiklik, hepsine bakıldı; önceki rapor ORNEK-OSMANLI4-3012.md en son okundu)
+
+1. Kendim açtım: Terki Hassaine, Insaniyat 23-24 (2004) (insaniyat.crasc.dz): "le 20 janvier 1708, Oran tomba entre les mains du bey de l'Ouest … Mers-el-Kébir résista jusqu'au 3 avril" · Martínez Acosta ve Martínez López, Trocadero 36 (2024), s. 199 (PDF s. 14): "el 20 de enero de 1708 cayó la plaza" (dn. 49: Sánchez Doncel 1991, s. 248). İkisi de şehrin düşüşünü tarihliyor; Trocadero Hassaine'i anmıyor, Hassaine cümlesi dipnotsuz: görünür ortak kaynak yok, bağımsız sayılabilir. Oran 20.01.1708 VAR. Gezer, Belleten 88/311 (belleten.gov.tr/tam-metin/3754): "7 Ekim'de İstanbul'dan ayrıldığında" VAR; makale "ilham verdi" görüşünü eleştiriyor, atfın cümleden çıkması doğru. m-013269'dan "Karlofça'dan sonra" çıkmış, doğru. Kili/Bender sırası atlasın kendi maddeleriyle (m-013833 1 Eylül, Bender 27 Eylül, Akkirman 9 Ekim) tutarlı; Sytin ve ESBE'yi açmadım. Dir'iye 1744/1745 beyanı kayıtta var; TDV kapalı: AÇILAMADI.
+2. YANLIŞ, AĞIR (① çekirdek toprak kırılması): yeni kart m-991237 ve Mersa'l-Kebîr `v f` hâlâ 1708-04-04; kartın `gun`ı "Nisan 1708", `kesinlik` yok, `kaynak:` "nisan başına dek dayandı". Kaynak 3 Nisan diyor. 4 Nisan eski, kaynaksız günün kalıntısıdır (katalog 17, 18).
+3. Hüküm: GİRMEZ (tek şart). Girmesi için: Mersalkebîr günü 1708-04-03 yazılmalı (ya da ay hassasiyeti `kesinlik` ile beyan edilmeli), kart ile `v f` birlikte taşınmalı. Sayım (7): VAR 5 · AÇILAMADI 1 · YANLIŞ 1 | AĞIR 1. `denetle` ve harita: yapılmadı.
