@@ -390,3 +390,28 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 143 1916-07-24#1 Rus ordusu Erzincan'ı işgal etti — tam boy
 - 144 1916-07-26#1 Muş Rus işgalinden geri alındı — tam boy — Mus 07-26'da hala tarali: veri 08-07 (beyanli celiski)
 - 145 1916-08-08#1 Rus kuvvetleri Bitlis'ten çekildi — tam boy
+
+## polonya-erken
+
+- 003 1138-10-28#1 III. Boleslaw'ın ölümü ve vasiyeti üzerine ülke oğulları arasında bölündü; yaklaşık iki yü — tam boy
+- 004 1241-04-09#1 Legnica (Liegnitz) Muharebesi'nde Moğollar Silezya Dükü II. Henryk'in ordusunu yendi. — tam boy
+- 009 1308-01-01#1 Töton Şövalyeleri Gdańsk'ı aldı — Pomerelya'nın kaybı — tam boy
+- 010 1314-01-01#1 Büyük Polonya (Poznań–Gniezno) Dükalığı Władysław Łokietek'çe birleştirildi: Poznań Polony — tam boy
+- 016 1335-01-01#1 Visegrád kongresi — Silezya'dan vazgeçiş pazarlığı — tam boy
+- 018 1343-01-01#1 Kalisz Antlaşması — Töton Şövalyeleri ile barış — tam boy
+- 019 1348-01-01#1 Namysłów barışı: Polonya Silezya'daki Çek egemenliğini tanıdı — tam boy
+- 020 1349-01-01#1 III. Kazimierz Lvov'u aldı: Lvov ve Haliç Polonya'da — tam boy
+- 030 1404-05-23#1 Raciąż antlaşması: Samogitya yine Tarikat'ta kaldı — yetersiz: kamera Polonya'da; Samogitya gorunmuyor (borc 06)
+- 031 1409-01-01#1 Töton Şövalyeleri savaş ilan etti — Büyük Savaş başladı — tam boy
+- 032 1410-07-15#1 Grunwald Muharebesi'nde Polonya-Litvanya orduları Cermen Şövalyeleri'ni yendi. — yetersiz: muharebe yeri cercevede yok
+- 034 1411-02-01#1 Birinci Toruń Barışı — tam boy
+- 037 1430-01-01#2 Kamaniçe ve Podolya'da Polonya hâkimiyeti (Jagiełło–Švitrigaila çekişmesi) — tam boy
+- 042 1444-11-10#1 Varna Muharebesi — Kral III. Władysław savaş alanında öldü — tam boy
+- 045 1454-01-01#2 Prusya'nın krallığa katılma fermanı — On Üç Yıl Savaşı başladı — tam boy
+- 047 1466-10-19#1 İkinci Torun Barışı ile Cermen Şövalyeleri Batı Prusya'yı (Pomeranya) Polonya'ya bıraktı. — tam boy
+- 053 1484-07-14#1 Kili'nin Osmanlılarca alınması — tam boy
+- 054 1484-08-03#1 Akkirman'ın Osmanlılarca alınması — Karadeniz kapısı kapandı — yetersiz: Akkirman'in kendi rengi bu olcekte secilmiyor
+- 059 1497-01-01#1 Bukovina seferi ve Kozmin bozgunu — tam boy
+- 064 1525-01-01#1 Prusya biatı — Töton Devleti dünyevî düklüğe dönüştü — yetersiz: Prusya cercevede yok
+- 065 1526-03-10#1 Mazovya Piast hanedanı sona erdi: Mazovya (Varşova) Polonya tacına birleşti — tam boy
+- 073 1569-07-01#1 Lublin Birliği ile Litvanya'yla tam birleşerek Lehistan-Litvanya Birliği'ni oluşturdu — tam boy
