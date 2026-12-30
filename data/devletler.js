@@ -7487,11 +7487,11 @@ window.DEVLETLER = [
   ]
 },
 { id:"yarkent-hanligi", ad:"Yarkent (Sa'îdiyye) Hanlığı", tur:"hanlik", bolge:"orta-asya",
-  f:"1514-01-01", t:"1705-01-01", baskent:"Yarkent", harita:"yarkent-hanligi",
+  f:"1514-08-22", t:"1705-01-01", baskent:"Yarkent", harita:"yarkent-hanligi",
   ozet:"Sultan Said Han'ın Moğulistan mirası üzerinde Tarım havzasında kurduğu Çağatay hanlığı; Hocaların nüfuzu altında bölünüp Cungar Kalmuklarının eline geçti (kaynak: TDV, madde: kasgar — kısmî).",
   kaynak:"yetersiz — kaşgar maddesi okundu, Yarkent'i ayrı bir siyasi varlık olarak ele almıyor, yalnız geçerken anıyor (\"Timur'un torunu 1399'da Kâşgar ile birlikte Yarkent ve Aksu'yu fethetti\" gibi tek bir cümle); hanlığın kendi kuruluş/bölünme/son tarihini (1514-1705) karşılamıyor; dayanak: standart akademik kaynak",
   kronoloji:[
-    { kimlik:"m-024956", odak_yer:["Yarkent"], t:"1514-01-01", tur:"kurulus", b:"Sultan Said Han, Kâşgar ve Yarkent'i alıp hanlığı kurdu" },
+    { kimlik:"m-024956", odak_yer:["Yarkent"], t:"1514-08-22", tur:"kurulus", b:"Sultan Said Han, Kâşgar ve Yarkent'i alıp hanlığı kurdu" },
     { kimlik:"m-025479", odak_yer:["Yarkent"], t:"1606-01-01", tur:"hukumdar", b:"Çağatay hânedanından Emîr İsmâil Kâşgar'ın idaresini eline aldı" },
     { kimlik:"m-025863", odak_yer:["Yarkent"], t:"1678-01-01", tur:"isgal", b:"Âfâk Hoca, Kalmuk desteğiyle şehrin emîri oldu; Hocalar dönemi başladı" },
     { kimlik:"m-025999", odak_yer:["Yarkent"], t:"1705-01-01", tur:"son", b:"Cungar hâkimiyetinin pekişmesiyle hanlık fiilen sona erdi" }
@@ -7577,7 +7577,7 @@ window.DEVLETLER = [
     { kimlik:"m-023927", odak_yer:["Almalık"], t:"1347-01-01", tur:"bolunme", b:"Tuğluk Timur, Çağatay ulusunun doğu kanadında han ilân edildi", kaynak:"yıl künyeden: Encyclopaedia Iranica «Central Asia v»: 747-48/1347 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024451", odak_yer:["Almalık"], t:"1428-01-01", tur:"hukumdar", b:"Veys Han öldü.", kaynak:"TDV İslâm Ansiklopedisi, Çağatay Hanlığı maddesi, https://islamansiklopedisi.org.tr/cagatay-hanligi" },
     { kimlik:"m-024796", odak_yer:["Almalık"], t:"1487-01-01", tur:"hukumdar", b:"Yûnus Han öldü.", kaynak:"TDV İslâm Ansiklopedisi, Çağatay Hanlığı maddesi, https://islamansiklopedisi.org.tr/cagatay-hanligi" },
-    { kimlik:"m-024961", odak_yer:["Yarkent"], t:"1514-01-01", tur:"bolunme", b:"Sultan Said Han batı ucunda Yarkent Hanlığı'nı kurdu", ic_not_b:"eski b: Sultan Said Han batı ucunda Yarkent Hanlığı'nı kurdu (bkz. [[yarkent-hanligi]])" },
+    { kimlik:"m-024961", odak_yer:["Yarkent"], t:"1514-08-22", tur:"bolunme", b:"Sultan Said Han batı ucunda Yarkent Hanlığı'nı kurdu", ic_not_b:"eski b: Sultan Said Han batı ucunda Yarkent Hanlığı'nı kurdu (bkz. [[yarkent-hanligi]])" },
     { kimlik:"m-025876", odak_yer:["Turfan"], t:"1680-01-01", tur:"son", b:"Cungar Hanlığı Turfan kolunu da yutunca Moğul hânedanı sona erdi" }
   ]
 },

@@ -12,10 +12,10 @@ Eksik 20 kare "MADDE YOK" verdi: 12'si önceki dallarda yazılan ve henüz yayı
 
 ## Düzeltildi
 
-- **Hisar, Külâb, Bohtar, Termez:** Özbeklere geçiş 1500 değil 1504 (Hisar kuşatması); Kunduz öbeği aynı güne geldi.
+- **Hisar, Külâb, Bohtar, Termez:** Özbeklere geçiş 1500 değil Ağustos 1504 (Hisar kuşatması, Rebîülevvel 910); Kunduz öbeği aynı güne geldi.
 - **Belh ve Kunduz 1646-1647:** Bâbürlü işgali haritada yoktu, yazıldı.
 - **Hîve 1642-1645:** Buhara dönemi yazıldı, bitişi Ebülgazi'nin dönüşüdür.
-- **Hokand 1842:** Buhara üç ay Fergana'yı, on ay Taşkent ile Hucend'i tuttu; harita hiç göstermiyordu.
+- **Hokand 1842:** Buhara Hokand'a 27 Nisan 1842'de girdi; Fergana'yı iki buçuk ay, Taşkent'i dokuz ay tuttu. Hucend 20 Ekim 1841'den beri emirindi. Harita bunların hiçbirini göstermiyordu.
 - **Taşkent 1808, Türkistan 1816:** Hokand'a geçiş günleri düzeldi, iki mükerrer madde silindi.
 - **Taşkent ve Sayram 1503-1517:** Şeybânî fethi Haziran 1503; 1511-1512 Bâbür, Sayram ve Çimkent 1513'ten 1517'ye dek Kazak. Çimkent, on kilometre ötedeki Sayram'la aynı zincire bağlandı.
 - **Fergana 1514:** Said Han'ın çekilişi Ocak değil Nisan sonu (Rebîülevvel 920). Hisar'ın alınışı ayrı madde oldu.
@@ -41,6 +41,10 @@ Canlı haritada görülen öteki kusurlar (Issık Göl'ün doğusu, Türkistan �
 - Birinci 12: 8 temiz, 4 kusurlu. Turfan notu başlangıca "bitiş" diyordu; Çatkal 1991 yasak listedeki bir kaynağı devralmıştı; Şardara 1512 ve 1843 dilimleri başlangıcının kaynağını yazmıyordu. Aynı türden kusur öteki kayıtlarda da arandı, 16 dilim düzeltildi.
 - İkinci 12: desteksiz kayıt çıkmadı. Nalivkine, Rashidi ve UNESCO tanıkları metinde açıldı. Yarısından çoğu beyanlı yaklaşıklıktır.
 
+## Bağımsız örneklem ve düzeltmesi
+
+`ornek-oa2-3012` dalı (dec04b9e6): 2 var, 14 beyanlı, 1 beyansız, 1 yanlış. Yanlış olan Hokand günüydü. Hokand, Hucend, Hisar ve Yarkent uçları kaynak yeniden açılarak taşındı. Kunduz öbeğindeki on günlük artık dilim kalktı, 14 dilime merkezin kaynağı, 18 kaynaksız dilime kaynak yazıldı. Aksu ile Herat'ın maddeleri eklendi. Öteki hicrî ve Jülyen çevrimler yeniden hesaplandı, başka yanlış çıkmadı.
+
 ## Çeviri bekleyen maddeler
 
-Yeni: m-947001 ile m-947013 arası (13 madde). Metni değişen: m-010400, m-010556, m-012457, m-014566, m-015347, m-945009, m-945010. Silinen: m-945005, m-945022, m-945023, m-012814.
+Yeni: m-947001 ile m-947016 arası (16 madde). Metni değişen: m-010400, m-010556, m-012457, m-014566, m-015347, m-945009, m-945010. Silinen: m-945005, m-945022, m-945023, m-012814.
