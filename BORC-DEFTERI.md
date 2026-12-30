@@ -3297,3 +3297,20 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - [x] B-GEZI-KURULUS-3012-19 (30.12): Lvov zincirinde Batı Ukrayna Halk Cumhuriyeti yok (1918-11-01..11-22; Haliç zincirinde 11-12 var); m-017376 (1918-11-09) haritasında Lviv Avusturya görünüyor. Zincir de jure + isg düzenine bağlı; karar ve kaynak gerek. İlgili: B-KASA-1223-7.
   30.12: Przemyśl, Ternopil, İvano-Frankivsk eklendi (m-940801..06). KALAN (BEYANLI): Przemyśl 1915 ve 1944 günleri okunan kaynağa bağlandı; Lehçe PWN maddeleri okunamadı; Ternopil 1941 ay hassasiyetinde.
   Kapandı 30.12: Lvov, Haliç, Bucaş, Yazlofça 1918-11-01 den bati-ukrayna (Encyclopedia of Ukraine). AÇIK: atlasta Przemyśl, Stanisławów, Ternopil yerleşimi yok (ekleme ayrı iş).
+
+## B-GEZI-BALKAN-3012 — Bizans, Kırım, Eflak, Boğdan gezisi (dal `gezi-balkan-3012`, 30.12.2026)
+- [ ] -1: Eflak vasallığı: m-009012 (1396) ve 1417 maddesi vasallık diyor, veride Eflak `v:` 1462-06-01'den başlıyor. TDV eflak 403 (30.12), okunmadı.
+- [ ] -2: m-013217 (Brâncoveanu idamı, yalnız yıl) tahttan indirilme m-038881'den (1714-04-04) önce sıralanıyor. İdam günü için akademik kaynak bulunamadı (DOAJ 403; Căprioară-Bejan makalesinde gün yok).
+- [ ] -3: m-013892 Küçük Kaynarca 26 Temmuz (TDV gövdesi), kardeş maddeler 21 Temmuz. `ic_not_t`de beyanlı; değiştirilmedi.
+- [ ] -4: Floci (Târgu de Floci) 1828-34 Rus işgal dilimi yazılmadı (kayıt çok satırlı; kasabanın o tarihte varlığı sınanmadı).
+- [ ] -5: Bizans: 1308 Aydınoğulları İzmir maddesi, veride İzmir 1329'a kadar Bizans. 1349 «Duşan Epir'in kalanını aldı» maddesi, veride Yanya Bizans. Ölçüldü, kaynakla sınanmadı.
+- [ ] -6: Sırbistan'ın Osmanlı tâbiliği 1389-1402: 1389-06-15 maddesi «Sırp Krallığı Osmanlı tâbiiyetine girdi» diyor, veride `sirbistan-nemanjic` yerleşimlerinde `v:` yok (harita bağımsız). Büyük veri değişikliği, kaynak okunmadı.
+- [ ] -7: Kurşunlu ve Prokuplje veride 1433'ten beri kesintisiz Osmanlı; 1444 Segedin iadesinde Niş/Alacahisar geri verilirken bu ikisi verilmiyor (1448 haritasında despotluk içinde kırmızı leke). Kaynakla sınanmadı.
+
+### B-GEZI-BALKAN-3012 ikinci tur (30.12.2026)
+- Çözüldü: -4 (Floci işgali), -6 (Sırbistan tâbiliği 1390-1402, Ivanović 2019; `tabi:` künyeye yazılmadı, Podgorica/Debre/Kumanova/Vranje dışarıda). -5: İzmir çelişki değil (m-007960 gövdesi "Müslüman kesim" diyor; liman 1329, DergiPark 406387); Yanya düzeltildi (Miller).
+- [ ] -1: Eflak tâbiliği 1396/1417/1462: akademik tam metin okunmadı (arama yalnız Vikipedi verdi). `denetim/EFLAK-BOGDAN-DENETIM-1113.md` E3 zaten «Emre kararı» bekliyor.
+- [ ] -2: Brâncoveanu idam günü: arandı, bulunamadı (CEEOL özet, Căprioară-Bejan ve Dinu makalelerinde gün yok; Cepraga 403). Sıralama düzeltilmedi.
+- [ ] -3: Küçük Kaynarca: takvim farkı değil (10 Temmuz J = 21 Temmuz G). Davison, Slavic Review 35/3 (1976) ilk sayfa: 21 Temmuz; ikinci bağımsız akademik tam metin okunmadı ⇒ TDV 26 Temmuz kaldı.
+- [ ] -7: Kurşunlu/Prokuplje 1444: arandı, bulunamadı.
+- Üçüncü tur: -1 ve -3 KAPANDI (KASA TDV okuması). Eflak `v:` 1396-09-25..1402-07-28 ve 1417'den kesintisiz (31 yerleşim, m-940504). [ ] 1417-1462 arasında bağlılığın koptuğu yıllar (ör. Vlad Tepeş 1459-62) kaynakta ölçülmedi.

@@ -1931,3 +1931,6 @@ Macaristan: atlas 17.12.1526; NDB ve Pálffy Géza, Turul 84/1 (2011) (https://r
 
 ## Ç-YANBOLU-1369 — Yanbolu'nun alınışı: 1368 / 1369 / 1373 (gezi-kurulus-3012, 30.12.2026) — AÇIK
 TDV «Murad I» / «Timurtaş Paşa»: 1369 (madde) · Trakya Üniv. yayını (DergiPark 2275470, okundu): 1373 «muhtemel»; veri 1373'ü beyanlı taşıyor · Kiel (Belleten): yaklaşık 1368 (yalnız arama özeti; OKUNMADI). Değişiklik yapılmadı.
+
+## Ç-KAYNARCA-1774 (gezi-balkan, 30.12.2026) — KAPANDI
+KARAR: 21 Temmuz 1774. TDV `kucuk-kaynarca-antlasmasi` gövdesi 12 Cemâziyelevvel 1188 = 21 Temmuz (yalnız ilk cümle 26 der; KASA okudu) · Davison, Slavic Review 35/3 (1976), s. 463: 21 Temmuz. m-013892 taşındı (etkilenen kayıt 1; `s:`/`v:` kırılması yok).
