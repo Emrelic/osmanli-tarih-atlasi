@@ -308,11 +308,6 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Emîr Muhammed Abdüşşekûr, Oromoların desteğiyle 1856'da Harar'ı Nûr hânedanının son temsilcisinden aldı ve şehrin ticarî hayatını canlandırdı. Harar kahvesi ve kervan ticareti bu dönemde yeniden bölgesel önem kazandı.",
   kaynak:"TDV `harar`: \"Emîr Muhammed Abdüşşekûr, Oromolar'ın desteğiyle 1856'da Harar'ı Nûr hânedanının son temsilcisi olan Ahmed b. ... aldı\"" },
 
-{ kimlik:"m-016079","toprak":true,  taraflar:["adal"], t:"1875-10-11", b:"Harar'ın Mısır Hidivliği'ne teslimi ve emîrin öldürülmesi", tur:"toprak", onem:5, dunya:2, kapsam:"dis", yer_id:"Harar",
-  etiket:["askeri","idari","konu-askeri","konu-idari","konu-kisiler"],
-  d:"Mısır Hidivi İsmâil Paşa'nın ordusu Osmanlı güney siyasetinin yeni temsilcisi olarak Habeşistan'a ilerlerken Harar şehri halk tarafından Muhammed Raûf Paşa'ya teslim edildi. Servete düşkünlüğü yüzünden tebaasının bağlılığını kaybetmiş olan emîr, birkaç gün sonra Mısırlı bir asker tarafından namaz kılarken öldürüldü.",
-  kaynak:"TDV `harar`: \"Harar şehri halk tarafından Muhammed Raûf Paşa'ya teslim edildi (11 Ekim); emîr, birkaç gün sonra Mısırlı bir asker tarafından namaz kılarken öldürüldü\"" },
-
 { kimlik:"m-016328","toprak":true,  taraflar:["adal"], t:"1885-05-20", b:"Mısır kuvvetlerinin Harar'dan çekilmesi ve Emîr Abdullah'ın tayini", tur:"idari", onem:4, dunya:1, kapsam:"dis", yer_id:"Harar",
   etiket:["idari","konu-idari"],
   d:"Harar'da on yıl kalan Mısırlılar, buranın gelirinin giderini karşılamaması ve denize uzaklığı gibi sebeplerle 20 Mayıs 1885'te çekildiler; Emîr Muhammed'in oğlu Abdullah Ali Abdüşşekûr'ü emîr tayin edip ellerindeki silâhları ve bazı görevlileri ona devrettiler. Emirlik iki yıl daha bağımsız kalacaktır.",
