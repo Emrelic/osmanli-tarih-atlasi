@@ -1,6 +1,6 @@
 # Gezi — Seylan, Nepal ve Güneydoğu Asya (30.12.2026, dal gezi-dogu-asya2-3012)
 
-**BİRLEŞMEYE HAZIR: `5aee473df`** (son veri commit'i; ardından yalnız belge). `denetle`, `paketle`, `push_kapisi` koşturulmadı.
+**BİRLEŞMEYE HAZIR:** aşağıdaki "KASA düzeltmesi"ni ekleyen commit (eski işaret 5aee473df geçersiz). `denetle`, `paketle`, `push_kapisi` koşturulmadı.
 
 Görüntüler koşu 1228 haritasıdır; hepsi tam boy, tek tek açıldı. Bu daldaki düzeltmeler koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür.
 
@@ -45,6 +45,34 @@ endonezya-cumhuriyeti, majapahit, surakarta, yogyakarta, gova, ternate, tidore, 
 
 ## Çeviri bekleyen
 
-- Yeni 38 madde: m-944101…m-944137, m-991005.
-- Metni değişen 25 madde: m-023865 m-023953 m-023979 m-024381 m-024532 m-024560 m-024735 m-024930 m-024932 m-025112 m-025113 m-025421 m-025525 m-025756 m-026311 m-026727 m-026749 m-026889 m-026984 m-027427 m-027674 m-028813 m-030801 m-030954 m-031120.
+- Yeni 42 madde: m-944101…m-944141, m-991005.
+- Metni değişen 28 madde: m-025480 m-025649 m-029998 m-023865 m-023953 m-023979 m-024381 m-024532 m-024560 m-024735 m-024930 m-024932 m-025112 m-025113 m-025421 m-025525 m-025756 m-026311 m-026727 m-026749 m-026889 m-026984 m-027427 m-027674 m-028813 m-030801 m-030954 m-031120.
 - Afganistan'ın dönemli adları.
+
+## KASA düzeltmesi (30.12.2026, altıncı örneklemden sonra)
+
+- m-944130 ve m-944131 Banten'den Hollanda Doğu Hint kronolojisine taşındı. Öteki yeni maddeler tarandı: bir karışık madde bulundu (m-944124, Aijal Burma'da değil Britanya Hindistanı'nda); ikiye ayrıldı (m-944141).
+- İngiliz işgali 23 yerleşimde `isg:`e alındı, sahip Hollanda kaldı: Cava, Ambon, Ternate, Kayeli, Banda, Malaka 1795-1818, Padang 1795-1819. Saray illerinde (Yogyakarta, Surakarta, Malang, Madiun, Blitar, Ponorogo, Purwokerto) sahip saraydır, işgal yazılmadı.
+- Antlaşmayla devir `s:`te kaldı: Bojonegoro ve Mojokerto 1812-08-01 (Carey), m-944140. Burma 1885-86 işgali zaten `isg:`deydi.
+- Cava işgalinin günleri: Batavia 26 Ağustos 1811 (Ricklefs), öteki yerler 17 Eylül 1811 (Hall; Ricklefs 18 Eylül). Kaynaksız 18 Ağustos kalktı.
+- Vientiane 1828-11-01 yıl düzeyine indi: Vientiane, Savannakhet, Nakhon Phanom, künye ve m-027221.
+- Komşudan alınan günler ölçüldü: 346 uçta başka bir kaydın kaynağı günü yazıyor, 104 uçta kaynak adı var ama gün aynen yok, 6 uçta hiç kaynak yok. Son iki öbek kayıtta beyan edildi.
+
+### Kendi örneklemi (tohum 31122026, 12 kayıt; KASA'nın 16 kaydı dışarıda)
+
+| Kayıt | Açılan metin | Sonuç |
+|---|---|---|
+| Malaka `isg` 1795-1818 İngiltere | Hall s. 581, bl. 28 | VAR |
+| Mergui 1351-1373 Ayutthaya | Wood s. 64, 144 | VAR |
+| Tegal 1811-1816 Hollanda | Hall s. 522, 581 | BEYANLI |
+| Pasuruan `isg` 1811-1816 İngiltere | Hall s. 522, 581 | BEYANLI |
+| Kayeli 1810-1817 Hollanda | Hall bl. 28 | BEYANLI (günler) |
+| Nakhon Si Thammarat 1769-1782 Tonburi | Wood s. 267-268 | BEYANLI; asıl kaynak eklendi |
+| Blitar 1816-1830 Surakarta | Carey, Hall s. 586 | BEYANLI |
+| Yarlung 1912-1951 Tibet | Lhasa kaydı (atlas) | BEYANLI; metin açılmadı |
+| Patna 1281-1394 Delhi | Cambridge History of India III | BEYANLI |
+| m-025480 Malaka 1606 | Hall bl. 17, 19 | BEYANSIZ: Cape Rachado kaynakta yok; düzeltildi |
+| m-025288 Açe 1565 | TDV (istek yasak) | AÇILAMADI |
+| m-025010 Açe 1521 | TDV (istek yasak) | AÇILAMADI |
+
+Sayılar: VAR 2 · BEYANLI 7 · BEYANSIZ 1 · YANLIŞ 0 · AÇILAMADI 2. Aynı kusur (metinde kaynakta geçmeyen özel ad) bütün maddelerde betikle tarandı; m-025649 ve m-029998 de düzeltildi.
