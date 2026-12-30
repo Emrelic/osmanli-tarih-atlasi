@@ -293,6 +293,20 @@ def olu_nokta_payi(Y, adlar, f, g, osm, petek_g):
     return unary_union([g, alinan.buffer(0.002)])
 
 
+def isgal_zemini(Y, adlar, f, osm, devlet):
+    """Ölü petek payının aranacağı toprak (post-it #696): Osmanlı gövdesi + işgal
+    edilen yerlerin o günkü devletlerinin (`s:`) gövdeleri. Yalnız Osmanlı gövdesi
+    alınınca 1914-12-18'de başlayan Mısır dilimi paysız kalıyordu (Mısır Sultanlığı).
+    devlet(kimlik, gün) -> (gövde ya da None, kayıt)."""
+    if devlet is None:
+        return osm
+    kimlikler = {q["d"] for y in Y if y["ad"] in adlar for q in (y.get("s") or [])
+                 if q["f"] <= f < q["t"]}
+    parcalar = [osm] + [devlet(k, f)[0] for k in sorted(kimlikler)]
+    parcalar = [x for x in parcalar if x is not None and not x.is_empty]
+    return unary_union(parcalar) if parcalar else None
+
+
 def isgalci_adi(kimlik, f):
     """`avusturya` işgalcisinin adı dönemine göre (anakronizm yok; gezi-iran2 30.12.2026)."""
     if kimlik == "avusturya":
@@ -303,7 +317,7 @@ def isgalci_adi(kimlik, f):
     return ISGALCI_AD.get(kimlik, kimlik)
 
 
-def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
+def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None, devlet=None):
     """`isg:` dönemlerinden `window.ISGALLER` kayıtlarını kurar.
 
     PETEK_GOVDE: petek indeksi → PARCALAR indeks listesi. Motorun çıktısında
@@ -369,7 +383,7 @@ def isgalleri_uret(PETEK_GOVDE, PAR, osmanli=None):
                     onbellek[i] = govde(coz(PETEK_GOVDE[i], PAR))
                 return onbellek[i]
             once = g.area
-            g = olu_nokta_payi(Y, adlar, f, g, osmanli(f), petek_g)
+            g = olu_nokta_payi(Y, adlar, f, g, isgal_zemini(Y, adlar, f, osmanli(f), devlet), petek_g)
             if g.area - once > 0.01:
                 print("     + ölü nokta payı ~%.0f km²"
                       % ((g.area - once) * 111.3 ** 2 * math.cos(math.radians(g.centroid.y))))
@@ -527,7 +541,7 @@ def main():
         # ⇒ İki havuzun aynı indeks uzayını paylaşmaması tesadüf; paylaşsaydı
         # bu hata hiç yakalanmazdı. Yakalanmasının tek sebebi, çıktıya
         # güvenmeyip indeks aralığını ÖLÇMEM oldu.
-        isgaller = isgalleri_uret(PETEK_GOVDE, GOVDE_PARCA, osmanli_govdesi)
+        isgaller = isgalleri_uret(PETEK_GOVDE, GOVDE_PARCA, osmanli_govdesi, devlet_govdesi)
 
     yol = os.path.join(DATA, "devirler.js")
     with io.open(yol, "w", encoding="utf-8") as f:
