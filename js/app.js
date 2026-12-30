@@ -1115,6 +1115,7 @@ function _dolguKayitAl() {                 // inen dilimlerin kayıtları (biçi
 window.__dolguYenile = function () {
   _dolguKayitAl();
   try { dolguGuncelle(suanki); } catch (e) { /* stil hazır değil: sonraki guncelle() çizer */ }
+  try { if (typeof _dYaslaPlanla === "function") _dYaslaPlanla(suanki); } catch (e) { /* D kapalı ya da hazır değil */ }
 };
 // Halkaları henüz inmemiş kayıt ÇİZİLMEZ ve önbelleğe ALINMAZ (dış halkası eksik bir
 // poligonda delik, gövde diye boyanırdı); halkanın dilimi inince kanca yeniden çizer.
@@ -2144,6 +2145,7 @@ function bVeriKapisi() {
 }
 
 var dolguImza = null;
+var dolguHam = {};              // o günün kesilmemiş dolgusu: d_katman hattı aşan parçaları bundan keser
 function dolguGuncelle(t) {
   if (!dolgular.length) return;
   var acik = true;
@@ -2171,7 +2173,7 @@ function dolguGuncelle(t) {
   }
   if (imza === dolguImza) return;
   dolguImza = imza;
-  kenarB = kb;
+  kenarB = dolguHam = kb;
   kenarIste();
   try {
     harita.getSource("dolgu").setData({ type: "FeatureCollection", features: fs });
@@ -3569,8 +3571,9 @@ harita.on("load", function () {
   harita.addSource("devlet", agirKaynak());
   harita.addSource("devlet-kenar", agirKaynak());     // DOLGU-KENAR-1211: çizgiler A ∪ dolgu kenarından
   kenarBagla("devlet");
+  // Kenar yumuşatması kapalı: gövde ile dolgu dikişinde ülke içi ince çizgi yapıyordu; kenarı zaten "devlet-cizgi" örter.
   harita.addLayer({ id: "devlet-dolgu", type: "fill", source: "devlet",
-    paint: { "fill-color": ["get", "renk"], "fill-opacity": 1 } });
+    paint: { "fill-color": ["get", "renk"], "fill-antialias": false, "fill-opacity": 1 } });
 
   harita.addLayer({ id: "devlet-cizgi", type: "line", source: "devlet-kenar",
     paint: { "line-color": ["get", "renk"], "line-width": 1.5, "line-opacity": 0.85 } });
@@ -3811,6 +3814,7 @@ harita.on("load", function () {
   harita.addLayer({ id: "dolgu-b-alan", type: "fill", source: "dolgu",
     layout: { visibility: "visible" },
     paint: { "fill-color": ["coalesce", ["get", "renk"], "#8e0b22"],
+             "fill-antialias": false,        // yoksa A ile dikişte ülkenin içinde ince çizgi görünür (#295, #388)
              "fill-opacity": 1 } }, harita.getLayer("devlet-cizgi") ? "devlet-cizgi" : undefined);
 
   // 🆕 C ÇİZİM KATMANI (11 Eylül 2026, SEMA-C-0911.md §8) — window.HUKUKI_
