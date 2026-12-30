@@ -1967,6 +1967,7 @@ HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1
 
 ## Ç-BALKAN2-3012 — Korçë ve Elbasan işgalleri (30 Aralık 2026, HAVVA, dal gezi-balkan2-3012)
 
-- Korçë'den Fransız çekilişi: Begolli (AJIS 7/1, 2018) 24 Mayıs 1920; Treccani «Albania» Haziran 1920. Atlasa 1920-05-24 yazıldı; hakem sonucu yok, AÇIK.
+- Korçë'den Fransız çekilişi: KAPANDI — Guy (Durham tezi 2008, İngiliz FO belgeleri) 21 Haziran 1920 ve Treccani Haziran 1920; Begolli 24 Mayıs elendi. Atlasa 1920-06-21.
 - Korçë'den 1914 Yunan çekilişi: Begolli 1 Mart 1914; atlastaki mevcut kayıt (Ago-Venxha) Mart 1914, taahhüt 31 Mart. Mevcut kayıt değiştirilmedi; AÇIK.
-- Elbasan 1916 işgalcisi: Treccani «Albania» 1916 başında Bulgarlar; Kadria (2018) Mart 1916'da Avusturya-Macaristan komutanlığı. Atlasa 1916-03'ten Avusturya-Macaristan yazıldı; AÇIK.
+- Elbasan 1916 işgalcisi: KAPANDI — Avusturya resmî harp tarihi c.IV: Avusturya-Macaristan müfrezesi 13 Şubat 1916, Bulgarlar Nisan ortasında çekildi.
+- Korçë'ye Fransız girişi: Ago-Venxha 22 Ekim 1916 (bu turda açılamadı); Begolli Ekim 1916; Falls c.2 Ağustos 1916. Ay hassasiyeti yazıldı; AÇIK.
