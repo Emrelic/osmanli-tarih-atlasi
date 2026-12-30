@@ -20,3 +20,7 @@
 - Bakılmalı: Silifke ve Mersin'deki "İçil mütesellimi" `v:` bırakıldı (idarî atama).
 - İlk çekimde bütün kareler `ODAK_AYARLA is not defined` verdi (sayfa tam yüklenmeden); ikinci çekim temiz.
 - Halîl boşluğu (#682) sürüyor.
+
+## misir-kavalali 61-80 (1840-11-27 .. 1872-01-01)
+
+- Yeni kusur görülmedi; Halîl boşluğu (#682) sürüyor.
