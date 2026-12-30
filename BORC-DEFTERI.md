@@ -3516,3 +3516,13 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - [ ] GEZI-AMERIKA-3012-8: 8 devletin gezisi (yeni-fransa, gran-kolombiya, kolombiya, peru, bolivya, sili, paraguay, uruguay) baslamadi: Dogu Asya ajaninin cekim kuyrugu (12 devlet) surerken tek Chrome kurali. Kuyruk bitince scratchpad/amerika/cek.sh ile cekilir.
 - GEZI-AMERIKA-3012-9: (8 devlet 166/166 gezildi, dal gezi-amerika2-3012.) Açık: #709 kuzeydoğu Misiones noktası; San Pedro de Atacama işgal günü okunmadı; Calama 1904 öncesi dönemsiz; Lima 1881-83 çıkış günü ve 1824 kralcı işgalin uçları gün olarak okunmadı; Quibdó zinciri komşudan (Cartago); güney Şili ve Chocó tek noktayla. denetle koşturulmadı; haritada koşu 1228 sonrası ilk tam koşuda görünür.
+
+## AY-TAKVIMI2-3012 (30.12.2026, ay-güneş günü ikinci tarama) — liste denetim/AY-TAKVIMI2-3012.tsv
+
+- [ ] B-AY2-1: Yöntem: 1582-1912 arası, önceki taramada "işaret yok" kalan 357 günün ay takvimi karşılığı Qing shi gao 4-25 ve Ming shi 20-24 yıllıklarında arandı. Kore, Japonya ve Vietnam olayları bu yıllıklarda çoğu zaman yoktur; onlar için Sillok, Đại Nam thực lục ve Japon yıllıkları okunmadı.
+- [ ] B-AY2-2: Chongqing 1644-07-01 (Ming→dashun): Ming shi 309 şehri Zhang Xianzhong’un aldığını yazar; sahip daxi-zhang olmalı, gün okunmadı. Künyede Ming yanlılarının 1645 baharında geri alışı var (m-025683), dönemde yok. Aynı sorun Chengdu 1644-09-09 → 12-04 (dashun).
+- [ ] B-AY2-3: Çengdu (Chengdu) ile Chengdu (yerlesimler_odak_yedek_1023) aynı şehir, 10 km arayla iki yaşayan kayıt; biri kapatılmalı.
+- [ ] B-AY2-4: Kanton 1676-03-01: yalnız 1676 baharı okundu; ay takviminin 2. ayı mı Batı Mart’ı mı belirsiz.
+- [ ] B-AY2-5: Quanzhou’ya Zheng Jing’in girdiği gün okunmadı (atlas 1676-11-21, beyanlı); 1646-10-06 (Fuzhou, Quanzhou, Zhangzhou) ve 1650-11-24 (Kanton, Chaozhou) kırılmaları sınır kronolojisinde maddesiz, önceden beri.
+- [ ] B-AY2-6: Birleştirme notu: Fuzhou, Quanzhou ve Zhangzhou satırlarında aytakvimi-3012 (1674-04-21) ile çakışma çıkar; bu dalın hâli onun düzeltmesini içerir. Zhangzhou 1674’te Qing’de kalır.
+- Koşu 1228’e yetişmedi; 1228’den sonraki ilk tam koşuda görünür. denetle koşturulmadı.

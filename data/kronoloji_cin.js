@@ -460,11 +460,7 @@ window.KRONOLOJI_CIN = [
   d:"Qing'e fetihte yardım eden üç Han Çinli senyör (Wu Sangui başta), Kangxi'nin senyörlükleri kaldırma kararına karşı ayaklandı. Sekiz yıl süren isyan Kunming merkezliydi ve bastırılması Qing'in güneyi tam denetime alışının kesin dönüm noktası oldu.",
   kaynak:"bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı); dayanak: The Cambridge History of China, cilt 9 (Cambridge UP); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
-{ kimlik:"m-012826","toprak":true,  taraflar:["qing-hanedani"], t:"1683-08-01", b:"Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri","konu-hanedan"],
-  yer_id:"Tainan",
-  d:"Amiral Shi Lang komutasındaki Qing donanması Zheng ailesinin Tayvan direnişini çökertti; ada ilk kez doğrudan Çin imparatorluğu idaresine girdi. Fetih, Kangxi'nin güney sınırlarını tamamen sağlama alan son büyük hamlesiydi.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+{"kimlik":"m-012826","toprak":true,"taraflar":["qing-hanedani"],"t":"1683-10-03","b":"Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri","konu-hanedan"],"yer_id":"Tainan","d":"Amiral Shi Lang komutasındaki Qing donanması Zheng ailesinin Tayvan direnişini çökertti; ada ilk kez doğrudan Çin imparatorluğu idaresine girdi. Fetih, Kangxi'nin güney sınırlarını tamamen sağlama alan son büyük hamlesiydi.","kaynak":"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor","ic_not":"Eski gün 1 Ağustos 1683, ay-güneş takviminin 8. ayının Batı’nın Ağustos’u sanılmasındandı; 8. ay 21 Eylül 1683’te başlar. Qing shi gao, juan 260 (Shi Lang): «八月，瑯統兵入鹿耳門，至台灣» (zh.wikisource, 30.12.2026 okundu); Qing shi gao, juan 7 (Kangxi 22, 8. ay): «戊辰，施琅疏報師入台灣» (zh.wikisource, 30.12.2026 okundu) = 19 Ekim 1683 (rapor). Gün m-012833’ten. · AY-TAKVIMI2-3012"},
 
 { kimlik:"m-012857","toprak":false,  taraflar:["qing-hanedani"], t:"1685-01-01", b:"Dört gümrük limanı açıldı (Kanton · Xiamen · Ningbo · Şanghay)", tur:"ekonomi",
   onem:3, dunya:2, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
