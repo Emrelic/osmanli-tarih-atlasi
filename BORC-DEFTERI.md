@@ -3795,3 +3795,17 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-BIRLESIK9-3012-1: m-949816 (Krayova 1773-07-12) ile bu işgal ucunun tek dayanağı ESBE'dir (eski genel ansiklopedi); m-949815'in (İbrail 1770) ayı da oradan. Web araması yapıldı (30.12.2026), akademik kaynak bulunamadı. Bağlı borç: B-GEZI-OSMANLI3-3012-13.
 - [ ] B-BIRLESIK9-3012-2: Sparta (harabe, 1281'de biter) ile Sparti (1834'te başlar) 0,95 km arayla iki noktadır; ikiz beyanı yok, dönemleri kesişmez.
 - Bu dalın düzeltmeleri Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
+## B-ABI3-OSMANLI-3012 — abi merkez üçüncü partiden kalanlar (30.12.2026, dal abi-osmanli3-3012; ayrıntı denetim/ABI-OSMANLI3-3012.md)
+- 352 dilimde bağ kaynağı bulunamadı (beyanlı). Tezler ve basılı tahrir neşirlerinin çoğu taranmadı.
+- Kaynağın başka merkez gösterdiği yerler, `m:` değişmedi: Versec ve Facset (Temeşvar), Világos (Lipova), Altınköprü (Erbil), Yeğegnadzor (Nahçıvan), Meğri (Kapan), Kırkağaç (Saruhan), Eleusis (Atina), Kladovo, Negotin, Milanovac, Majdanpek (Krajina/Negotin).
+- Mora, sahibi kaynakla çelişen dilimler (Miller 1908): Arkadia (Kyparissia) 1281-1460 büyük bölümünde Akhaia baronluğu, 14. yy sonunda Asan Zaccaria'nın (s. 343); Damala 1281-1349 De la Roche, sonra Zaccaria baronluğu. Atlas Bizans ve Mora Despotluğu yazıyor. Bitiş günleri aranmadı.
+- Argos: Osmanlı'nın 1463 güzünde geri alış günü bulunamadı. Ermiyoni: 1479 sınır komisyonunun ve Kastri'nin 1537'de düştüğü gün bulunamadı. Kranidi ve Hidra'nın 1479-1537 sahibi aranmalı. Kastri'nin (Ermiyoni) 1460-1479 sahibi okunan metinlerde yok; komşu Thermisi Venedik'teydi (Miller s. 451).
+- Blagay 1281: Mostar daha kurulmamıştı; merkez Blagay'ın kendisi, sahip Hum (Zahumlu) olarak incelenmeli (Jireček 1911).
+- Lori 1578-08-24: Tiflis'in günü; Lori kalesi 1583-84'te yapıldı (Özçelik, FSMIAD 18, 2021, s. 161).
+- Thasos'un Gattilusio'ya geçişi: atlas 1429 · Miller 1921 s. 330: 1414 ile 1420 arasında ya da 1434'ten önce.
+- Kal'atü Salih 1794 başlangıcı şüpheli: Handbook of Mesopotamia II s. 74 kasabayı yeni kuruluş sayar. Ebûkemâl 1870 de sınanmalı.
+- Vranje ve Leskofça'nın 1941-1944 Bulgar işgali incelenmedi.
+- Belgrad Şehir Arşivi sayfası (Nediç, 29.08.1941) 404 verdi; gün teyitsiz kaldı.
+- m-018132'nin `ic_not_d`si "GÜN BULUNAMADI" diyor; Craiova imza günü artık iki kaynaklı (Basciani 2009 s. 161, Salkov 2023/4 s. 73). Not güncellenmedi.
+- Çeviri: m-948002, m-954002, m-954003 yeni; m-011058 yer alanı değişti.

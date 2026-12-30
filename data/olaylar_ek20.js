@@ -528,4 +528,24 @@ window.OLAYLAR_EK20 = [
   yer:"Tasikmalaya", yer_id:"Tasikmalaya",
   d:"1705 antlaşmasıyla Mataram, doğu kesimi de dahil bütün Priangan yaylasını Hollanda Doğu Hint Kumpanyası'na bıraktı.",
   kaynak:"Atsuko Ohashi, \"The Genesis of Local Dutch East Indian Administration\", Forum of International Development Studies 50-1 (2019), pdf s.3: 1677 antlaşmasıyla Batı ve Orta Priangan VOC toprağı; Mataram'ın bağlı hanedanı Cirebon 1681'de VOC himayesine girdi; 1705 antlaşmasıyla bütün Priangan VOC'a" },
+
+// abi-osmanli3-3012 (30.12.2026): Argos 1463, Kastri 1479 ve 1537
+
+{ kimlik:"m-954002","toprak":true, bolge:3, t:"1479-01-25", gun:"1479 (barış 25 Ocak; sınır komisyonu sonra)", kesinlik:"yil", taraflar:["osmanli","venedik"],
+  tur:"antlasma", onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Kastri (Ermiyoni), Thermisi", yer_id:"Ermiyoni (Hermione)",
+  b:"Kastri ve Thermisi Venedik'in Anabolu ülkesine bırakıldı",
+  d:"On altı yıllık savaşı bitiren barıştan sonra Mora'daki sınırı bir komisyon çizdi. Uzun görüşmelerin ardından Hidra adasının karşısındaki Thermisi kalesi ve tuzlası, yanındaki Kastri (bugünkü Ermiyoni) ve Kiveri, Venedik'in Anabolu ülkesinde kaldı.",
+  ic_not_d:"Komisyonun günü kaynakta yok; t barışın imza günüdür. Barış maddeleri: m-010070, m-010071 (ayrı olay: bu madde Argolis sınırını anlatır).",
+  kaynak:"W. Miller, The Latins in the Levant (1908; archive.org, okundu) s. 465-467, 481 (Miklosich-Müller, Acta III 293-309'a dayanır): 1479 barışından sonra sınır komisyonu, Hidra'nın karşısındaki Thermisi ile yanındaki Kastri'yi Venedik'in Anabolu ülkesine bıraktı. W. M. Leake, Travels in the Morea II (1830; okundu) s. 460-462: Hermione'nin yeri \"Kastri\" adını taşır (ABI3-OSMANLI3-3012)" },
+
+{ kimlik:"m-954003","toprak":true, bolge:3, t:"1537-09-14", gun:"Eylül 1537 ve sonrası", kesinlik:"ay", taraflar:["osmanli","venedik"],
+  tur:"fetih", onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Kastri (Ermiyoni), Thermisi", yer_id:"Ermiyoni (Hermione)",
+  b:"Kasım Paşa Kastri ve Thermisi kalelerini aldı",
+  d:"Osmanlı birlikleri 14 Eylül 1537'de Venedik'in Mora'daki merkezi Anabolu'nun önünde harekâta başladı. Şehir dayandı, ama dıştaki iki kale düştü: Kastri alındı ve kalenin sahibi dört Palaiologos Argos'ta idam edildi, ardından Thermisi teslim oldu. Anabolu 1540'taki barışa kadar Venedik'te kaldı.",
+  ic_not_d:"Kalelerin düştüğü gün kaynakta yok; t Anabolu önündeki harekâtın başlangıcıdır. Jülyen.",
+  kaynak:"Miller 1908 s. 508: Anabolu önündeki harekât 14 Eylül 1537'de başladı; Kasım Paşa Kastri'yi aldı, ardından Thermisi teslim oldu (ABI3-OSMANLI3-3012)" },
 ];

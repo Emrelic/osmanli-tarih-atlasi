@@ -2509,3 +2509,8 @@ Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonra
 - Lleida 1707: Parnell (1888) şehir için 14-15 Ekim, iç kale için kasım · GEC şehir için 2 Kasım. 15 Ekim yazıldı.
 - Madrid 1706: Parnell giriş 27 Haziran, ilan 2 Temmuz · Morse Stephens 2 Temmuz. 2 Temmuz kaldı.
 - Cebelitarık 1462: 16 ya da 20 Ağustos; akademik gün okunmadı. AÇIK.
+
+## Ç-ARRAN-1358-3012 ve Ç-ARGOS-1463-3012 (30 Aralık 2026, abi-osmanli3)
+- Ç-ARRAN-1358-3012, Arran (Gence, Berde): atlas Celâyirli 1358 (yıl) · E. Nesirov, SUTAD 42 (2017) s. 428: Çobanî emiri Ahicuk Arran'ı tutuyordu, Celâyirli ordusu 29 Ocak 1359'da yenildi. İkinci bağımsız kaynak yok; atlas değişmedi. AÇIK.
+- Ç-ARGOS-1463-3012, Argos'un Osmanlı'ya geçişi: atlas 1540-11-01 (Anabolu'nun günü) · İlk işgal: Miller 1908 (s. 465 dolayı) Kasım 1462'deki İnebahtı akınıyla birlikte, Malipiero s. 12-13 kenar yılı 1462, Finlay 1856 s. 73 1463 · Ağustos 1463 Venedik geri aldı, güz 1463 Osmanlı yeniden aldı (Romanin IV s. 314-316). Seçilen: 1463 (yıl, kalıcı kayıp); ilk işgal m-948002'de anlatılır. KAPALI.
+- Ç-DAMALA-1281-3012, Damala (Troizen) 1281-1460 ve Arkadia (Kyparissia) 1281-1460: atlas Bizans, sonra Mora Despotluğu · Miller 1908 (s. 147-164, 269-270, 343, 391-392), Rodd 1907 (II s. 121, 160, 253, 262-263) ve Finlay 1851 (s. 288): Ahaya'ya bağlı Frank baronlukları (Damala: De la Roche, sonra Zaccaria; Arkadia: d'Aunoy, Lenoir, Zaccaria). Düzeltme ayrı commit'te. AÇIK.
