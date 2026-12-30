@@ -866,7 +866,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kenasarı'nın ölümüyle millî mücadele ruhu zayıfladı. Kardeşi Sultan Sâdık, kendisine bağlı 20.000 aile ile Türkistan ve Karatav bölgelerine yerleşip Hokand Hanlığı'nın hâkimiyetine girdi ve Hokand ordusunda pansad unvanıyla hanlığın kuzey sınırını Ruslara karşı savundu. Kazak direnişi böylece başka bir devletin ordusuna taşındı.",
   kaynak:"kazakistan (TDV) — yıl YAKLAŞIK" },
 
-{ taraflar: ["rusya"], kimlik:"m-015571","toprak":true,  t:"1854-06-22", b:"I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-015571", odak_yer:["Akmola (Akmolinsk)","Uralsk (Yayık)","Petropavlovsk (Kızılcar)"],"toprak":true,  t:"1854-06-22", b:"I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["idari","kanun","toprak-kayip","konu-askeri","konu-siyasi","konu-idari","konu-hukuk"],
   yer_id:"Orenburg",
   d:"Rus Çarı I. Nikola, 22 Haziran 1854'te bir ferman çıkararak bütün Kazak topraklarının Rusya hâkimiyeti altına geçtiğini ve Kazakların Rus kanunlarına tâbi olduğunu ilân etti. Buna karşılık bazı boy beyleri Rus hâkimiyetini reddederek mücadeleyi sürdürdü; bozkırın hukukî ilhakı ile fiilî teslimi arasındaki fark yıllarca sürdü.",
