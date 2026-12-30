@@ -6035,7 +6035,7 @@ window.DEVLETLER = [
   kaynak:"tibet",
   kronoloji:[
     { kimlik:"m-025657", odak_yer:["Lhasa"], t:"1642-01-01", tur:"kurulus", b:"5. Dalai Lama, Güşi Han'ın askerî desteğiyle Tibet'in tek hâkimi oldu" },
-    { kimlik:"m-026074", odak_yer:["Lhasa"], t:"1720-01-01", tur:"antlasma", b:"Qing orduları Cungarları kovup Tibet'i himayesine aldı" },
+    { kimlik:"m-026074", odak_yer:["Lhasa"], t:"1720-09-24", tur:"antlasma", b:"Qing orduları Cungarları kovup Tibet'i himayesine aldı" },
     { kimlik:"m-028687", odak_yer:["Lhasa"], t:"1904-01-01", tur:"isgal", b:"İngiliz Younghusband seferi Lhasa'ya girdi" },
     { kimlik:"m-028813", odak_yer:["Lhasa"], t:"1912-01-01", tur:"bolunme", b:"Qing'in yıkılışıyla 13. Dalai Lama bağımsızlığını ilan etti" },
     { kimlik:"m-030280", odak_yer:["Lhasa"], t:"1956-01-01", tur:"siyaset", b:"Dalai Lama başkanlığında Tibet Özerk Bölgesi Hazırlık Komitesi kuruldu (yıl; gün bulunamadı).", kaynak:"https://www.marxists.org/reference/archive/strong-anna-louise/1959/tibetan-interviews/ch07.htm" },

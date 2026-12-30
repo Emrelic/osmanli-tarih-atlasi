@@ -47,10 +47,22 @@ window.YERLESIMLER_DOGU_500_1281 = [
    },
    {
     "f": "1642-01-01",
-    "t": "1951-05-23",
+    "t": "1720-09-24",
     "d": "tibet-ganden-phodrang",
     "kesinlik": "yil",
     "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): kronoloji: «1642 Gu-shri Khan, leader of Qogot Mongols, defeats Karma bs Tan-skyong and sets up Vth Dalai Lama as ruler of Tibet.» | BEYANLI YAKLAŞIKLIK: Qing amban/himaye dönemi (1720–1912) ve 1912–50 fiilî bağımsızlık atlas künyesi tibet-ganden-phodrang içinde sayıldı."
+   },
+   {
+    "f": "1720-09-24",
+    "t": "1912-02-12",
+    "d": "qing-hanedani",
+    "kaynak": "gün komşudan: Lhasa zinciri (ABİ MERKEZ: Lhasa; 2026-12-30 gezi) · BEYANLI YAKLAŞIKLIK"
+   },
+   {
+    "f": "1912-02-12",
+    "t": "1951-05-23",
+    "d": "tibet-ganden-phodrang",
+    "kaynak": "gün komşudan: Lhasa zinciri (ABİ MERKEZ: Lhasa; 2026-12-30 gezi) · BEYANLI YAKLAŞIKLIK"
    },
    {
     "f": "1951-05-23",
