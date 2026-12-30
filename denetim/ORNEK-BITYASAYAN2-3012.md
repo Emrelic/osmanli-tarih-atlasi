@@ -74,3 +74,72 @@ maddesiz-3012'nin dayanağı Newcastle ve Dunstanburgh kalesidir; ikisi de başk
 6. Yalnız kilometre yazan on bir yerde bağ kaynağı eklensin; merkezi kaynaksız dilimlerde "merkezin kendi kaynaklarına dayanır" cümlesi "merkez de kaynaksız" diye düzelsin.
 
 Bamburgh ayrı alınabilir: tek başına GİRER.
+
+---
+
+# İkinci bölüm: bit-yasayan3-3012 = ebf21cabc (yeniden örneklem, 30.12.2026)
+
+Evren `acb3f2d9b..ebf21cabc`: gününün, sahibinin ya da maddesinin değiştiği **922** dilim/madde (1281 sonrası). Bunun 784'ü birleştirilen birlesik-3012'den, yalnız 138'i bu daldan gelir.
+14'lük çekiliş verilen evrenin tamamından yapıldı (tohum 30122026, mulberry32 + Fisher-Yates, kaynak açılmadan önce); dalın kendi işi hedefli denetlendi. Ölçüt: YANLIŞ+BEYANSIZ ≤ 1.
+Veri düzeltilmedi, TDV'ye istek yok, `denetle` koşturulmadı.
+
+**Metinlerin kökeni:** Miller, Ferişte (Briggs), Cambridge History III-IV, Cochin State Manual, Imperial Gazetteer XI/XVII, Le Strange, Leake, Petrie, Cuinet, Segura Graíño, Akçadağ, Treccani, LZMK, GEC, Pinkas ve Cenevre metni
+yazarın indirdiği dosyalardan okundu; atıf yapılan yerleri kendim aradım. Kendim indirdiklerim: Qing shi gao 4 (zh.wikisource), Alvarado Luna (SciELO), bpb 135940.
+
+## Önceki kusurlar
+
+| Önceki şart | Durum |
+|---|---|
+| Ağmât, Tinmel, Merakeş 1524 `sadi` | **Kapandı.** Üçü de 1524-01-01; Mercier 1519/20 çelişkisi kayıtta |
+| Kodungallur | **Kapandı.** Koçin zinciri kalktı, kendi kaynağıyla yazıldı |
+| Ras 1941-44, Necran 1547-1635 | **Kapandı.** Ras `bit:`, Necran boşluk |
+| Sparta; Patara, Ras, Cürcân'da varlık | **Kapandı.** Dördü `bit:`; 1834'te kurulan Sparti ayrı kayıt |
+| Samsat zincirlemesi | **Kapandı.** Doğrudan Malatya; bağ OTAM 52 s. 22'de gerçekten yazılı |
+| Bağsız on bir yer, "merkezin kendi kaynakları" cümlesi | **Kapandı.** Bağı olan kaynakla yazıldı, olmayan "bulunamadı" ve gerekirse "merkez de kaynaksız" diye beyanlı |
+
+## Hedefli denetim
+
+| Kayıt | Kaynakta | Sonuç |
+|---|---|---|
+| Karytaina 1320 | Miller: Asan (valiliği 1316'dan sonra altı yıl) kaleyi kumandanlardan satın aldı; satış yılı yok. 1460'ta kapılarını açtı | olay VAR, yıl BEYANLI |
+| Almuñécar 1489-12-22 | Segura: Almería'dan "az sonra" kıyı Almuñécar'a dek teslim oldu | olay VAR, gün BEYANLI |
+| Devletâbâd 1499 | Ferişte 905 H. / 1499 ve kronoloji cetveli aynı; Imperial Gazetteer 1526 der, çelişki kayıtta | VAR |
+| Patna, Gayâ 1497-1574 | 1495 dolayında Bihar'ı Delhi aldı; Bengal dilimi doğru kaldırılmış. Patna 9 Ağustos 1574 gecesi boşaltıldı | VAR |
+| Ağmât 1524 | Merakeş ile aynı; bağ yalnız gerekçeli | BEYANLI |
+| Kodungallur 1535, 1662, 1789 | Kule 1535; kuşatma 3 Ocak, hücum ve teslim 15 Ocak 1662; satış 1789, 1792 sonrası Koçin racası | VAR |
+| Sekiz `bit:` | Sekizinde de 1281 sonrası dilim yok. Terk Treccani (Feremâ, Sparta), Leake (Pella), Le Strange (Cürcân), Cuinet (Patara) ve TGN'de (Ras) yazılı. Tanis'te Petrie höyüğü anlatır, Ortaçağ için kesin söz yok; Horinger "okunmadı" beyanlı | 6 VAR, 2 BEYANLI |
+| Beş madde: m-953005, 953008, 953009, 953011, 953016 | Günler ve anlatı kaynakla aynı (Devletâbâd 28 Haziran 1633 dahil) | VAR |
+| Sekiz gerekçeli beyan: Bac Ninh, Zile, Rochester, Oswestry, Dazaifu, İzeh, Płock 1945, Albarracín 1936 | Hepsinde gerekçe, "bağ kaynağı bulunamadı" ve gerekiyorsa merkezin kaynaksızlığı yazılı | BEYANLI |
+
+Değişen 40 yerde dönemler bitişik, ters ya da örtüşen dilim yok.
+
+## Rastgele 14
+
+| Dilim / madde | Bulgu | Sonuç |
+|---|---|---|
+| **Xi'an 1643-11-22..1645-01-18 `dashun`** | Bitiş ay takvimidir. Qing shi gao 4: Dodo Xi'an'a birinci ay 壬寅 günü vardı = 18. gün = **14 Şubat 1645** Gregoryen. Atlas "1/18"i Ocak 18 yazmış. Aynı kaydın başı bu evrende aynı hatadan düzeltilmiş, sonu atlanmış; `kaynak:` da boş | **YANLIŞ** |
+| Almuñécar 1489 | Yukarıda | BEYANLI |
+| Nin 1806-1809 `italya-napolyon` | LZMK 1806-13 Fransız idaresi | VAR (ay beyanlı) |
+| Lima 18.06-16.07.1823 `isg:` | Alvarado Luna iki günü de verir | VAR |
+| Breslau `isg:` 06.05.1945 | bpb: kale 6 Mayıs'ta teslim oldu | VAR |
+| Köln `isg:` 06.03.1945 | Şehrin sayfası açılamadı | AÇILAMADI |
+| Vranje 1915-18, Çaçak 1915-18 `isg:` | Gün yok, üst sınır diye yazılı; kaynak açılmadı | BEYANLI (2) |
+| Konurapa 1417, m-945201 | "En geç uç" diye yazılı; kaynak açılmadı | BEYANLI (2) |
+| Torgau 1815 | Magdeburg zinciri; dayanak EB1911, yani kaynak sayılmayan Britannica | BEYANLI, kaynak zayıf |
+| Bar 1918-12-01 | Ülke çapında kuruluş günü | BEYANLI |
+| Lübben 1281-1368 | Boşluk | BEYANLI |
+| Fenghuangcheng 1932-45 | Liaoyang zinciri, yer kaydında beyanlı | BEYANLI |
+
+Sayım (14): VAR 3, BEYANLI 9, YANLIŞ 1, BEYANSIZ 0, AÇILAMADI 1. **Eşik tuttu (1 ≤ 1).** Yanlış olan kayıt bu dalın değil, birleştirilen gezi-lab2'nin işidir.
+
+## Düzeltilmesi istenenler
+
+1. **1645-01-18 → 1645-02-14**: Xi'an'da kesin. Aynı günü taşıyan öteki Shun kayıtları (Luoyang, Kaifeng, Zhengzhou, Tongguan, Yan'an) aynı kökten gelir, birlikte bakılmalı; Xi'an'ın el değiştirmesinin maddesi de yok.
+2. **m-953004**: "1401'de bağımsızlığını ilân etti" cümlesi, gösterilen kaynakta yok. Cambridge History III s. 349 Dilâver Han'ın hükümdarlık unvanı almadığını yazar; 1401'i Imperial Gazetteer XVII verir. Kaynağa o eklenmeli, çelişki `ic_not`a yazılmalı.
+3. Samsat 1516-21: gösterilen OTAM sayfası, bölgenin 1521'e dek Osmanlı'ya bağlı Dulkadirli Ali Bey'e bırakıldığını yazar. Kayıt doğrudan Osmanlı der; en azından beyan edilmeli.
+4. m-953010 (İskoçya 1652) m-012544 ile aynı olaydır; kayıtta beyanlı ama kullanıcı iki madde görür.
+5. Bac Ninh (ve Hanoi) 10.10.1954'e dek `fransiz-cinhindi`, künye 21.07.1954'te biter: 81 gün künye dışı.
+
+## Hüküm
+
+**GİRER.** Önceki altı şart kapandı. Madde 1 yayından önce düzeltilmeli; 2-5 girişi durdurmaz.
