@@ -63,4 +63,22 @@ Dört tur, her biri rastgele 12 kayıt; kaynak metni yeniden açıldı.
 
 ## Çeviri bekleyen maddeler
 
-Yeni: m-949001 ile m-949032 arası, m-949025 hariç (31 madde). Metni değişen: m-624004, m-007452, m-024196, m-009298, m-023836, m-024280, m-009392; candar, guria-prensligi ve teke künye özetleri. Yalnız gün ya da kaynak: m-009763, m-008778, m-009021, m-009335, m-024255, m-009040, m-023582, m-010063, m-024186, m-024122, m-024124, m-024126, m-008777, m-024426. Metni ayrıca değişen: m-940642, m-008781, m-009395, m-949029, m-008171, m-010953.
+Yeni: m-949001 ile m-949046 arası, m-949025 hariç (45 madde). Metni değişen: m-624004, m-007452, m-024196, m-009298, m-023836, m-024280, m-009392; candar, guria-prensligi ve teke künye özetleri. Yalnız gün ya da kaynak: m-009763, m-008778, m-009021, m-009335, m-024255, m-009040, m-023582, m-010063, m-024186, m-024122, m-024124, m-024126, m-008777, m-024426. Metni ayrıca değişen: m-940642, m-008781, m-009395, m-949029, m-008171, m-010953.
+
+## Ek: ikinci bölüm (43da29e06 ve sonrası)
+
+- Bakılan kareler: ilk 207'ye ek olarak Ramazanoğlu, Tâceddinoğulları, Trabzon Rum ve Gürcistan 19/28. Toplam 282. Mora (45) ve Romanya (39) çekilmedi.
+- Gürcistan: 1490'dan sonra tek renk kalan Hopa, Sarp, Borçka ve Makhalak’auri Samtshe ile Güryel'e ayrıldı; Kartli ve Kaheti künyelerine Safevî tâbiliği yazıldı. Duşeti’ye yazılan 1588-1603 tâbiliği kaynak bulunamadığı için geri alındı.
+- Canik: Niksar 1386-1398 ve Tâceddinoğulları tâbiliği işlendi (c661ce7e0); Kubadoğulları (Samsun) künye ve renk ister (MOTOR LİSTESİ, B-25).
+- Bu bölüm için 12'lik kendi örneklemim YAPILMADI. Gürcistan kayıtlarının dayandığı Shashikadze 2023, s. 34-38 yazarken yeniden okundu; Kartli ve Kaheti tâbiliği depodaki TDV ve Iranica alıntılarına dayanıyor, kaynak açılmadı.
+- Metni değişen öteki maddeler (çeviri): m-940642, m-008781, m-009395, m-949029, m-008171, m-010953, m-024302, m-023056, m-009826, m-009392; taceddin ve kartli-kralligi künye özetleri.
+
+## Ek: bağımsız denetim düzeltmeleri
+
+DENETIM-BEYLIK-3012 ve DENETIM-GURCISTAN-3012 (ikisi GİRMEZ) bulguları işlendi.
+
+- Teke iç kesimi: Karaman kaldı, dayanak Kofoğlu 2019 ve Alıç 2024; evkaf defteri dayanaktan çıktı; m-009119 metni haritaya uydu.
+- m-009826 günü ve kaynağı, Arhavi 1456-1461 tâbiliği, Tarsus kaynak metni düzeltildi.
+- Hopa ve Sarp Osmanlı'da en geç 15 Aralık 1549 (m-949046). Kaheti 12 Mart 1605 (m-949045). Tiflis, Gori, Lori ve Vanadzor 1603’te kaldı (Ç-TIFLIS-1603 AÇIK); Kartli künyesinin Safevî tâbiliği 1606.
+- Okunan: Küpeli 2015 s. 97-104, Soofizadeh 2018 s. 173, Shashikadze 2023 s. 38-40, Alıç 2024 s. 145, Kofoğlu 2019 s. 43. Tiflis için üçüncü bağımsız kaynak arandı, bulunamadı.
+- Metni değişen maddeler (çeviri): m-009119, m-011999 (başlık, metin ve yer; gün 1603 kaldı), m-949043, m-949044. m-011765, m-011655 ve m-025469 eski hâline döndü, çeviri gerekmez.

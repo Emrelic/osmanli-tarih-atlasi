@@ -1763,7 +1763,7 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 ## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
 - m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.
-| Ç-TIFLIS-1603 | 27.12 | postit-yurutucu-mac5 (#582) | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | İki makale cümlesi okundu; TDV bu turda okunmadı (atlastaki alıntı) | 1603 tutuldu; m-012038 yalnız Gence'ye çekildi; fark iki maddenin ic_not'unda |
+| Ç-TIFLIS-1603 | 27.12, 30.12 | postit-yurutucu-mac5 (#582); gezi-beylik | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | Bilgili, Küpeli ve Soofizadeh (OTAM 43, 2018, s.173) okundu; Soofizadeh Tiflis'e yıl vermez, 1606'sı Kartli kralı II. Luarsab'ın Safevî hâkimiyetine geçişidir. TDV açılmadı (atlastaki alıntı). Aday: Kütükoğlu 1993, okunmadı | **AÇIK**; harita 1603 (koordinatör, 30.12.2026). Kartli künyesinde Safevî tâbiliği 1606, beyanlı. Kaheti ayrı: 12 Mart 1605 (Soofizadeh s.173, tek kaynak) |
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti).
 - KAPANDI (Drama, Nevrokop, Köstendil; 27.12, postit-opus-mac4): TDV `drama` Eylül 1383 der, Drama 1374'ten 1383-09-19'a taşındı. TDV `nevrekop` 1374-1383 aralığı verir, aralığın başı kaldı. Köstendil 1374 maddesinden çıkarıldı (kaydı 1371/1395). AÇIK: Petriç (kaynak okunmadı); Kavala: TDV `drama` 1383, atlas 1387-04-09.
 | Ç-KARDLA-1941 | 27.12 | HAVVA 27 ARALIK (post-it #496) | Almanların Kärdla'yı aldığı gün | Estonya Savaş Müzesi (esm.ee, sõjasuvi 1941, Hiiumaa) ↔ mil.hiiumaa.ee (iki yazı; biri 1943 takvim kitabına dayanıyor) | 16.10.1941 ↔ 18.10.1941 | Yalnız bu kaynaklar okundu (alt ajan, özet okuma); hakemli yayın aranmadı/okunmadı | 16.10 (kurumsal müze); veri böyle yazıldı |
@@ -2543,6 +2543,7 @@ TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kurul
 Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. Şehir için karar geçerli.
 
 İç kesim (Elmalı, Finike, Kaş, İstanos) AÇIK: Alıç 2024 s. 146 «Antalya ve Alâiye dışında kalan bütün Teke-ili» Karaman der (Tekindağ 1974’ten); Kofoğlu, SEMA 4 (2019) s. 43 güney kıyısını 1402-1415 arasında Karamanoğlu’na verir; Başkan 2007 s. 35 «sıhhatli bilgi veren bir kaynak mevcut değildir», yalnız nüfuz sahası der, Osman Bey’i Korkuteli’de hüküm sürer gösterir. Koordinatör kararı: Teke kalır, beyanla. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133. Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Ocak 1423 kuşatmanın başlangıcıdır; Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
+İç kesim (Elmalı, Finike, Kaş; atlasta İstanos noktası yok): 1402-09-15 - 1423-02-09 Karaman, beyanla (KARAR: koordinatör, 30.12.2026, bağımsız denetimden sonra). Dayanak: Kofoğlu 2019 s. 43 (1402-1415), Alıç 2024 s. 145 (Timur’un tevcihi). 1415 sonrası için okunan kaynak yok, zincir sürdürüldü. Karşı: Başkan 2007 s. 35 yalnız nüfuz sahası der. Alıç s. 146’daki «bütün Teke-ili» cümlesi Tekindağ 1974’e atıftır; Erdoğru 1995 s. 92 de Tekindağ’a dayanır, dayanak sayılmadı. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133, Turan (Tarihî Takvimler). Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
 
 ## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
 
@@ -2668,3 +2669,14 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 - TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
 - Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
 - Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
+## Ç-TARSUS-1488 — Tarsus ve Adana'nın ikinci Osmanlı arası (30 Aralık 2026, gezi-beylik)
+
+TDV tarsus (kayıttaki alıntı; bugün açılmadı): 1487-1491 · Tekindağ, Belleten XXXI/123 (1967), s. 362-366: Nisan 1488 - Zilhicce 893 (Kasım 1488). Harita Tekindağ'ı izler, AÇIK.
+
+## Ç-ARTVIN-1536 — Artvin ve Livane'nin Osmanlı'ya geçişi (30 Aralık 2026, gezi-beylik)
+
+Atlas: Artvin ve Borçka 1551 (m-011190; TDV alıntısı) · Shashikadze 2023, s. 36-37: Erzurum beylerbeyi 4 Temmuz 1536'da Livane vadisini aldı, bazı araştırmacılar Osmanlı idaresini buradan başlatır; III. Bagrat yöreyi bir süre geri aldı. Harita değişmedi, AÇIK.
+
+## Ç-SINOP-1214 — Sinop'un fethi günü (30 Aralık 2026, denetim bulgusu)
+
+İbn Bîbî: 26 Cemâziyelâhir 611 (2 Kasım 1214) · kitabe: 1 Kasım 1214 (ikisi M. Demir, Belleten 90/318, 2026'dan; denetçi okudu). Atlas 2 Kasım, AÇIK.

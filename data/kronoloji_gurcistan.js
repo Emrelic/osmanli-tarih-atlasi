@@ -135,7 +135,7 @@ window.KRONOLOJI_GURCISTAN = [
 
 { kimlik:"m-010201","toprak":true,  t:"1490-01-01", b:"Samçhe (Meskheti) Atabekliği'nin tam bağımsızlaşması", tur:"bolunme", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","bolunme","konu-siyasi"],
-  yer_id:"Ahıska",
+  yer_id:"Ahıska", yer:"Ahıska, Ahılkelek, Artvin, Borçka, Hanak, Hopa, Makhalak’auri, Posof, Sarp, Şavşat", odak_yer:["Artvin","Borçka","Hopa","Sarp","Makhalak’auri"],
   d:"1268'den beri yarı özerk statüde olan Samçhe (Meskheti) Atabekliği, krallığın üçe bölünmesiyle aynı süreçte tam bağımsız bir siyasi birim hâline geldi. Merkezi Ahıska olan bu atabeklik, bir asır sonra Osmanlı'nın Çıldır Eyaleti'nin çekirdeğini oluşturacaktı.",
   kaynak:"ahiska (TDV — atabegler 1268-1578 arası yarı özerk statüde) + gurcistan (TDV)" },
 
