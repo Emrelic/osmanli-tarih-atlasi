@@ -37,3 +37,23 @@ Sınanan altı «kapandı» satırının commit'i de dalın geçmişinde.
 
 **GİRER.** 14 sınamada yanlış yok. Öneri: m-016858'in `odak_yer`inden Selanik çıkarılsın; Grodno taraması «kusur değil» yerine «açık, tarayıcıda ölçüm» satırına alınsın
 (aynı günlerin Litvanya taraması zaten orada).
+
+## istanbul-1922-3012 `0a88e9329c` (evren `0f8f70614e..0a88e9329c`): Mudanya, Gemlik, Erdek, İznik
+
+Kaynak: Sofuoğlu–Bilgin, TÜBA 65-8, ch05 ve ch06 PDF'leri açıldı, ilgili sayfalar okundu. Tek çalışma; bağımsız ikinci kaynak aranmadı. TDV'ye istek yapılmadı.
+
+| Kayıt | Kaynakta okunan | Sonuç |
+|---|---|---|
+| Erdek, 2.7.1920 Yunan (m-943300) | s. 299: 1 Temmuz'da Limni'den hareket, 2 Temmuz sabahı Erdek ve Bandırma plajına çıkarma | VAR |
+| Mudanya ve Gemlik, 6.7.1920 İngiliz (m-943308) | s. 300: 6 Temmuz sabahı ikinci çıkarma, bombardıman; aynı gün Gemlik'e de. s. 299'daki 2 Temmuz girişimi geri çekilmiş, kayıtta beyanlı | VAR |
+| İznik, 12.7.1920 Yunan (m-943309) | s. 306: 12 Temmuz günü işgal | VAR |
+| Mudanya ve Gemlik, 18.7.1920 İngiliz → Yunan (m-943314) | s. 306: İngiliz birlikleri yerini Yunan birliklerine bıraktı | VAR |
+| İznik, 30.9.1920 bitiş (m-943316) | s. 332: metin 30 Eylül, dipnot 305 başka eserden 6 Ekim; 24 Kasım'da ikinci işgal | VAR; çelişki ve eksik ikinci işgal BEYANLI |
+| Mudanya ve Gemlik, 12.9.1922 (m-943318) | s. 405: ikisine de 12 Eylül'de girildi; s. 407: Mudanya 12 Eylül | VAR |
+| Erdek, 18.9.1922 (m-943319) | s. 407-408: 18 Eylül'de ulaşıldı, Yunan birlikleri gemilere biniyordu | VAR |
+
+- İkiz madde: yok (bütün kronoloji, olay ve künye dosyalarında 1919-1922 tarandı); yedi kimlik de tek.
+- Bitişiklik: İngiliz dilimi 18.7.1920'de biter, Yunan dilimi aynı gün başlar; çakışma, boşluk ve sıfır uzunluk yok. Künye ömürleri günleri kapsar. Komşu Bursa (8.7.1920–11.9.1922) ile Karacabey ve M.Kemalpaşa (2.7.1920–14.9.1922) uyumlu.
+- Bilgi: İznik haritada 30.9.1920'den sonra işgalsiz görünür; 24 Kasım işgalinin bitiş günü bulununca eklenmeli (borçta yazılı).
+
+**Hüküm: GİRER** — YANLIŞ 0, BEYANSIZ 0 (7 madde, 4 yerleşimin 6 `isg:` dilimi). `denetle` koşturulmadı.
