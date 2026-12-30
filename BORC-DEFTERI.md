@@ -4063,3 +4063,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-LEH-3112-17: Nusaybin'in Mütareke'de işgal edilip edilmediği (Ç-NUSAYBIN-1918) için Eldem 2021'den bağımsız üçüncü akademik kaynak okunmadı; harita TDV'ye göre taralıdır, uçlar yaklaşıktır.
 - [ ] B-DUZELT-LEH-3112-18: Katowice'nin 1598'deki ilk anılışı bir dernek yayınına (SITG 2015) dayanır; 1598 kilise teftişi için akademik kaynak okunmadı.
 - [ ] B-DUZELT-LEH-3112-19: Gümrü'nün fiilî boşaltma günü (Nisan 1921) hakemli kaynaktan okunmadı; 23 Nisan, Karabekir'in bildirdiği gündür (Demirci 2015, s. 322).
+- [ ] B-DUZELT-OSMANLI14-3112-1: Hayber'in 1910-1919'daki idaresi ve 1916'dan sonraki fiilî sahibi için kendi kaynağı okunmadı; Medine'nin zinciri izlenir (beyanlı).
+- [ ] B-DUZELT-OSMANLI14-3112-2: Šiauliai'ın 1915'te kesin alınış günü akademik kaynaktan okunmadı (Hoffmann yalnız «17 Temmuz'u izleyen günler, Ponjewiez 29 Temmuz» der); nisan-haziran arasındaki ilk giriş ve 1918 sonundaki Alman çekilişinin günü de okunmadı. vle.lt 403 verdi, denenmedi.
+- [ ] B-DUZELT-OSMANLI14-3112-3: Marijampolė'nin 1915'teki alınış günü okunmadı; Kaunas'ın günü (18 Ağustos) kullanıldı, gerçek gün büyük olasılıkla daha erkendir.
+- [ ] B-DUZELT-OSMANLI14-3112-4: Krayova ve Corabia'nın Alman işgal taraması Tuna'nın güneyine taşıyordu: işgal boyası petek sınırıyla çizilir, ülke sınırıyla kırpılmaz (motor, dokunulmadı). Rahova noktası eklendi; İvraca, Lom ve Berkofça noktaları hâlâ yok. Sonuç tam koşudan sonra haritada ölçülmeli.
+- [ ] B-DUZELT-OSMANLI14-3112-5: Rahova'nın kendi fetih günü (1390'lar), 1810-1811 Rus işgali ve 1877'de alındığı gün ile alan kuvvet (Rus mu Romen mi) okunmadı; Niğbolu ve Plevne günleri kullanıldı (beyanlı).
+- [ ] B-DUZELT-OSMANLI14-3112-6: Hasankale'nin (Pasinler) geri alındığı gün (m-017287, 12 Mart 1918) Erzurum'dan devralınmıştır; akademik kaynakta kendi günü bulunamadı (DergiPark 3812452, 838687, 5402392 okundu).
+- [ ] B-DUZELT-OSMANLI14-3112-7: Nâsıriye-Ammâre arasındaki boyasız kama (m-017014 karesi): iki kent, Kürne, Vâsıt ve Qal'at Salih kayıtlarının işgal dönemleri eksiksiz; veri nedeni bulunamadı. Yeni koşunun petek çıktısında bakılmalı (bataklık, motor).
+- [ ] B-DUZELT-OSMANLI14-3112-8: js/app.js yer eşlemesi değişti (22.162 maddede yaklaşık 2.500 yanlış vurgu düştü); surum_damgala koşulmadı, tarayıcıda gözle bakılmadı.

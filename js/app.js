@@ -5780,6 +5780,21 @@ function kisaAdKalibi(ad) {
   var esc = ad.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp("(^|[^" + HARF_SINIF + "])" + esc + "(?![" + HARF_SINIF + "])");
 }
+// 🔴 "ERZİNCAN" ERZİN'İ YAKIYORDU (osmanli6 karesi, duzelt-osmanli14-3112): uzun adlarda
+// sağ sınır yoktu, "Trablusgarp" Trablus'u, "Karadeniz" Kara'yı da vurguluyordu.
+// Sınır değil EK sınanır: addan sonra kesmesiz harf kalıyorsa Türkçe çekim/yapım eki olmalı
+// ("Edirneye", "Vidinliler" geçer; "Erzin+can", "Trablus+garp" geçmez).
+var YER_EK = /^(?:l[ıiuü]|n?[ıiuü]n|y?[aeıiuü]|[dt][ae]n?|s[ıiuü]|l[ae]r|n[dt][ae]n?|c[ae]|k[iı]|yl[ae])*$|^(?:h|g|hos)(?![a-zçğıöşü])/;   // son dal: Edinburg/h, Pekin/g, Korint/hos
+var YER_KALAN = /^[A-Za-zÇĞİıÖŞÜçğöşüâîûÂÎÛ]+/;
+function yerAdiBiter(metin, son) {
+  var kalan = metin.slice(son, son + 40).match(YER_KALAN);
+  return !kalan || YER_EK.test(kalan[0]);
+}
+// Aynı konumda daha uzun bir ad tutuyorsa kısa olan yalnız kendi başına sözcükse kalır.
+function yerAdiUygun(metin, j, boy, enUzun) {
+  if (boy < enUzun && YER_KALAN.test(metin.slice(j + boy, j + boy + 1))) return false;
+  return yerAdiBiter(metin, j + boy);
+}
 function olayYeriKur() {
   // Kalıplar bir kez kurulur: 958 madde × 33 kısa ad = her koşuda 31.614 regex
   // derlemesi olurdu.
@@ -5805,9 +5820,13 @@ function olayYeriKur() {
     for (var j = 0; j + 4 <= metin.length; j++) {
       var aday = onek.get(metin.substr(j, 4));
       if (!aday) continue;
+      var enUzun = 0;                                     // "Karaman" varken "Kara" + "man" aranmaz
+      for (var u = 0; u < aday.length; u++) {
+        if (aday[u][1].length > enUzun && metin.startsWith(aday[u][1], j)) enUzun = aday[u][1].length;
+      }
       for (var c = 0; c < aday.length; c++) {
         var i = aday[c][0];
-        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && !yeKisiGecisi(metin, j, aday[c][1])) {
+        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && yerAdiUygun(metin, j, aday[c][1].length, enUzun) && !yeKisiGecisi(metin, j, aday[c][1])) {
           bulunan[i] = true; liste.push(i);
         }
       }
