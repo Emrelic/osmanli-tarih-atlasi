@@ -4063,4 +4063,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-RUS-3112-17: Motor/görünüm: 1741 sonrası kaybolan Baltık etiketleri, eski Hetmanlık sınır çizgileri, Omsk-Pavlodar leke delikleri, kara savaşında "deniz harekâtı" lejantı, anakronik lejant adları (Kastilya-Aragon 1860), 1829 ve 1878 Trakya işgal taraması. Veriyle çözülmez ya da ölçülmedi.
 - [ ] B-DUZELT-RUS-3112-18: `py arac/isg_cakisma.py` birlesik12-3112 (6f306b800) ucunda 1 eski bulgu verdi: Amsterdam kaydında `isg:` anahtarı iki kez yazılı (içerik aynı, 1940-05-15..1945-05-05; harita etkilenmez), biri silinecek. Çakışan dilim 0.
 - [ ] B-DUZELT-RUS-3112-19: Buhara `tabi:` "himaye" niteliği Schuyler'in antlaşma özetlerinde yok; 1868 ve 1873 metinlerinin tamamı ile Becker 1968 bu nitelik için okunmadı.
-- [ ] B-DUZELT-RUS-3112-20: Tver'in 12 Eylül 1485 teslim günü yalnız tver.ru'dan (açılamadı); m-010156 ve künye bu günde duruyor, akademik teyit aranacak.
+- [x] B-DUZELT-RUS-3112-20: Tver 12 Eylül 1485: BSE «Mihail Borisoviç» ile teyit edildi (30.12.2026).
+- [ ] B-DUZELT-RUS-3112-21: Yekaterinburg 7 (18) Kasım 1723 tek kaynaklı (UrFU sayfası, bu kez 403); Korepanov «Pervıy vek» okunmadı.
