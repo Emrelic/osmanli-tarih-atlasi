@@ -308,3 +308,37 @@ Kalıpların havuzdaki sayısı (betik):
 İşgal/egemenlik kalıbı: örneklenen 1917-1923 dilimleri `isg:`de, bitiş 24.7.1923 imza günü. Aykırı: askerî idare `s:`ye
 yazılmış (libya-ingiliz-askeri-idaresi vb.; havuzda `s:` askerî idare dilimi **10**; örnekte #2, #4). Mevcut atlas
 konvansiyonu (Bingazi) izlenmiş; 10.2.1947 Paris Antlaşması'na kadar egemenlik İtalya'dadır. Veri düzeltilmedi.
+
+## Altıncı örneklem: gezi-dogu-asya2-3012 (Güneydoğu Asya, 2420355ee..25bb67208, tohum 30122026, 16 kayıt)
+
+Havuz: **224 kayıt** (102 yerleşim dilimi + 122 madde, 15'i yeni; 6 veri dosyası; yalnız kamera sayılmadı). Devralınan 10.
+Tabakalar: 5 devralınan + 4 madde + 7 kalan (mulberry32). Kaynaklar 30.12.2026'da indirilip metninden okundu:
+D:\atlas-gecici\kasa-3012\ornek6 (Hall 1981, Harvey 1925, Savada 1995, Indian Independence Act, NAM). DTIC PDF 403
+verdi, dolanılmadı; aynı belge archive.org'un açık DTIC_ADA301929 metninden okundu. TDV'ye istek yok, veri düzeltilmedi.
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Siak s 1400-1477 Malay Sultanlıkları (abi merkez Kampar, Bengkalis) | Hall s.227 | **BEYANLI.** Kampar, Bengkalis listede; Siak adı listede yok. |
+| 2 | Pagan s 1544-1555 toungoo (abi merkez Myingyan) | Harvey s.158 | **BEYANLI.** Myingyan'a dek kalıcı alındı; Pagan'da taç giydi. |
+| 3 | Aijal s 1947-08-15 Hindistan (gün komşudan Assam) | Act 1947 | **VAR.** |
+| 4 | Trowulan s 1587-1615 boşluk (abi merkez Surabaya) | Hall s.305-308 | **BEYANLI.** 1615 Virasaba (Mojokerto çevresi) metinde var. |
+| 5 | Nakhon Phanom s 1707-1828-11-01 vientiane (gün Vientiane'dan) | Savada bl.1; komşu kayıt ve m-027221 | **BEYANLI** (sahip, yıl). Aykırılık: komşunun 1 Kasım günü kaynaksız («atlas penceresi»); zincirleme devralma, yeni kayıt bunu söylemiyor. |
+| 6 | m-030266 26.10.1955 Vietnam Cumhuriyeti | Hall bl.50 | **VAR.** |
+| 7 | m-944136 1459 Malaka, Kampar ve Indragiri | Hall s.227 | **BEYANLI.** |
+| 8 | m-031434 26.3.1989 Laos seçimi | Savada | **VAR.** |
+| 9 | m-025462 1602 Banten İngiliz ticarethanesi | Hall | **VAR.** |
+| 10 | Halin s 1281-1297 pagan (abi merkez Pagan) | Harvey | **BEYANLI.** |
+| 11 | m-944130 19.2.1810 İngiltere Ambon ve Ternate'yi aldı | Hall bl.28 | **YANLIŞ** (devlet). Madde **Banten Sultanlığı** kronolojisinde, «toprak-kayip» olarak; kaybeden Hollanda'dır (hollanda-dogu-hint). Yıl doğru, gün atlastan (beyanlı). |
+| 12 | m-944127 1616 Mataram Pasuruan'ı aldı | Hall s.306 | **BEYANLI.** |
+| 13 | Myitkyina s 23.4.1752-1886 konbaung | Harvey s.218-222 | **BEYANLI.** Gün metinde yok; 1752'de Mogaung direnişi ayrı merkezdi, sonra Alaungpaya'ya katıldı. |
+| 14 | m-025966 1699 Johor hanedan değişikliği | Hall bl.19 | **VAR.** |
+| 15 | Pakokku isg 28.11.1885-1.1.1886 ingiltere | Hall bl.34; NAM (Mandalay'ın kaynağı) | **BEYANLI.** |
+| 16 | Xieng Khouang s 1707-1831 Laos krallıkları | Hall s.473-475; Savada | **BEYANLI.** 1831 ilhakı Savada'da var. |
+
+Sayılar: VAR 5 · YANLIŞ 1 · BEYANLI 10 · BEYANSIZ 0 · AÇILAMADI 0. YANLIŞ+BEYANSIZ = 1 → **birleşebilir** (sınırda).
+#5 BEYANSIZ sayılırsa 2 olur; birleşmeden önce aşağıdaki ilk iki kalıbın düzeltilmesi önerilir.
+
+Kalıplar:
+- Yanlış devlet kronolojisi: yeni 15 maddeden **2** (m-944130, m-944131; ikisi de Banten'de). m-944131'in kaynağı da yok (beyanlı).
+- Kaynaksız pencere günü 1828-11-01 komşudan: havuzda **2** dilim (Nakhon Phanom vientiane ve siyam).
+- İşgal/egemenlik: havuzda 9 `isg:` dilimi; #15 doğru. Aykırı: Ternate 1810-1817 savaş işgali `s:` ingiltere (havuzda 1; komşusu Ambon da `s:`).
