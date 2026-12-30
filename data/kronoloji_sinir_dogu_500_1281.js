@@ -9047,9 +9047,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "t": "1767-04-07",
   "devlet": "ayutthaya",
   "taraflar": [
-   "ayutthaya"
+   "ayutthaya",
+   "konbaung"
   ],
-  "ic_not_ham_b":"Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Nakhon Pathom", "b": "Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz — Nakhon Pathom",
+  "ic_not_ham_b":"Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Nakhon Pathom", "b": "Ayutthaya düştü; çevresi Ekim 1767'ye dek Birmanya (Konbaung) işgalinde kaldı — Nakhon Pathom",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -9061,8 +9062,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Nakhon Pathom: Ayutthaya Krallığı (Siyam) yönetiminden sonra yerin kime bağlı olduğu belirsiz; harita bu dönemi boş gösterir.",
-  "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi): «P’ya Taksin … by October of the same year … he felt strong enough to attack the Burmese. … speedily took T’anaburi (Bangkok), where he executed Nai T’ong In, a renegade Siamese who had been set up by the Burmese as Governor»; «This event marks the liberation of Siam from the Burmese, only six months after the capture and destruction of the capital.» — Burma garnizonu / dağınık yerel beyler; Nakhon Pathom’un bu aylardaki fiilî sahibi belirtilmemiş (Konbaung egemenliği yazılmadı).",
+  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Birmanya Thonburi'ye bir vali atadı ve Ayutthaya yakınında ordugâh kurdu; Taksin ikisini de Ekim 1767'de yendi.",
+  "kaynak": "W. A. R. Wood, A History of Siam (1924, okundu): 7 Nisan 1767; D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 480-481: Birmanya işgali",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "Ayutthaya’nın düşüşü: Salı 7 Nisan 1767 (Wood)."
@@ -9092,7 +9093,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Wood: Taksin Ekim 1767’de Bangkok’u aldı, Burma kampı altı ay sonra (Ekim–Kasım); gün verilmez → ay hassasiyeti (ayın 1’i işaret)."
  },
  { "kimlik":"m-014004","toprak":true, 
-  "t": "1782-04-20",
+  "t": "1782-04-06",
   "devlet": "siyam-chakri",
   "taraflar": [
    "siyam-chakri",
