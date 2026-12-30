@@ -2208,3 +2208,7 @@ Atlas haritası 1402-01-01, m-009205 ise 1408 idi · restorasyon makalesi (Türk
 ## Ç-SARUHAN-1410 — Saruhanoğulları'nın sonu ve Manisa'nın sahibi (30 Aralık 2026, gezi-beylik)
 
 TDV saruhanogullari: 1411'den sonra, 1415'ten önce · H. Acun (DergiPark 1984026, s. 479-480, okundu): 1410'da Çelebi Mehmed son verdi · Ceylan 2013 (künyedeki kayıt; bugün okunmadı): Hızır Şah 1402-1410. İki kaynak 1410 verdiği için Manisa, Akhisar ve Sart 1410'da Çelebi Mehmed'e geçti; 1410-1415 boşluğu kalktı. KAPANDI.
+
+## Ç-SAMSUN-1420 — Samsun’un Candaroğulları’ndan Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik)
+
+S. Eğilmez vd. (Tarih İncelemeleri Dergisi 36/2, 2021, özet): önce Simisso, 1419’da Müslüman Samsun; 1420’de Simisso’nun surları yıkıldı · M. Albayrak (SKAD 4/7, 2018, s. 92-93): Hızır Bey 1420’de teslim etti · TDV samsun (arama özeti, madde bugün açılmadı): 823 / 1420. Harita 1420-01-17 (hicrî 823’ün 1420’deki ilk günü). AÇIK.
