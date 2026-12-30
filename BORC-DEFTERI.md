@@ -30,6 +30,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## A. EMRE'DEN BEKLEYEN KARAR / İZİN / İSTEK
 
+- [ ] YAYIN-DUZELT-3012-1 (30.12.2026, Mac): yayın kapısı `isg:` içindeki `d:"osmanli"` için 1 kimlik / 11 pencere ihlali veriyor (Teselya 1897, İran 1916-18). Veri şemaya uygun (VERI-YAPISI `isg:` ölçütü; app.js ve uret_devirler.py `osmanli`yı tanır), ama Osmanlı'nın künyesi ve BOYALAR anahtarı yok. Kör nokta `arac/durum_tablosu.py` `kimlik_sayaci`: `isg:`te ayrılmış `osmanli` kimliği sayılmamalı. Ölçüt değişikliği olduğu için yapılmadı; karar bekliyor.
+- [ ] YAYIN-DUZELT-3012-2 (30.12.2026, Mac): iniş zincirinde `kodla.py coz-c data data/petek_govde.js govde` `uret_devirler.py`den ÖNCE koşmalı; atlanırsa devirler.js işgal örtüsüz (ISGALLER yok) yazılır ve betik çıkış 0 verir. Ayrıca 12 işgal döneminin gövdesi kurulamadı (loglarda adı geçen dönemler; sebep ölçülmedi, tahmin: noktaların peteği son koşuda yok).
 - [ ] POSTIT-MAC-2712-1 (27.12.2026, Mac yürütücüsü): `postit-yurutucu-mac` dalı (e41c5e85a: #287 için 8 Kosova/Sırbistan/Karadağ noktası; 7d85c037b: #245 için Ascensión; ea671a7a0: #306/#307 Meriç çıpaları; a3a0de0d4: #245 Deming/Bakersfield) yalnız MAC'te, İTİLMEDİ; itme/birleştirme Emre onayı bekliyor. `origin/postit-grup-balkan-2212` (62cbc401d) olduğu gibi birleştirilmesin: Dragaš, Štrpce, Leskovac, Debar main'de zaten var (mükerrer olur).
 
 - [ ] DEVIR-2612-3 (26.12.2026, Emre kararı bekliyor): UMIT'te locked umit-bati-afrika-1221 worktree'si (483 dosya, origin yedek dalıyla fark 0) silinsin mi?
