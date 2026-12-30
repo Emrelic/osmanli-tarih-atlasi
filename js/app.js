@@ -14527,6 +14527,20 @@ function _farkKutusuCiz(o, kutuEl, yazi, degisim, anaMetin, onceStr, kirilma, so
                  savasOncesi: _sahipRengi(e.k1), fiili: _sahipRengi(e.k2), antSonrasi: _sahipRengi(e.k3),
                  k1: e.k1, k3: e.k3 });
   });
+  // 30.12.2026 (İskoçya 1707-05-12): aynı delik antlaşma OLMAYAN maddede de vardı —
+  // o gün dönemi olmayan noktanın peteği komşusunun rengindedir ama yanıp sönmüyordu.
+  // Yalnız maddeye bağlı bir değişimle AYNI once→sonra çiftini alan petek eklenir;
+  // kenarı çizilmez (kendi başına bölge değil).
+  if (!kademe && window.SUZGEC && window.SUZGEC.emilenSahipsizler) {
+    var ciftler = {}, listede = {};
+    degisim.forEach(function (d) { ciftler[d.once + ">" + d.sonra] = 1; listede[d.i] = 1; });
+    var sonraStr = window.SUZGEC.gunKaydir(onceStr, 1);
+    window.SUZGEC.emilenSahipsizler(Y, degisim.map(function (d) { return d.i; }), onceStr, onceStr, sonraStr, null).forEach(function (e) {
+      if (listede[e.i] || !ciftler[e.k1 + ">" + e.k3]) return;
+      liste.push({ pi: ANT_FARK.petAd[Y[e.i].ad], once: _sahipRengi(e.k1), sonra: _sahipRengi(e.k3), ad: Y[e.i].ad, kenar: 0,
+                   savasOncesi: SAYDAM, fiili: _sahipRengi(e.k1), antSonrasi: _sahipRengi(e.k3), k1: "", k3: e.k3 });
+    });
+  }
   var fsYerel = [];
   // Bölge geometrisi: PETEK_GOVDE[pi] → PETEK_GOVDE_PARCA poligonları (MultiPolygon).
   function ozellikleriKur() {

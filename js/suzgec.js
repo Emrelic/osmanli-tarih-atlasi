@@ -695,8 +695,9 @@ function emilenSahipsizler(Y, kumeIx, k1gun, k2gun, k3gun, T) {
   aday.forEach(function (j) {
     var a = enYakinSahip(j, k1gun), b = enYakinSahip(j, k3gun);
     if (!a.k || !b.k || a.k === b.k) return;
+    // T yoksa (antlaşma olmayan madde, 30.12.2026) taraf süzgeci çağırandadır.
     var oa = _sgOsmTarafi(a.k), ob = _sgOsmTarafi(b.k);
-    if (oa === ob || !sahipIlgiliMi(oa ? b.k : a.k, T)) return;
+    if (T && (oa === ob || !sahipIlgiliMi(oa ? b.k : a.k, T))) return;
     R.push({ i: j, k1: a.k, k2: enYakinSahip(j, k2gun || k3gun).k, k3: b.k, kaynak: b.i });
   });
   return R;
