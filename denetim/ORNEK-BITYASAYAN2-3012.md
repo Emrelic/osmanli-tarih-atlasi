@@ -1,0 +1,75 @@
+# Bağımsız kaynak denetimi: bit-yasayan2-3012 = 500891580 (16 rastgele boşluk dilimi, 30.12.2026)
+
+Evren `d3b0ba9c4..500891580` (birlesik-3012 ile ortak ata, 2 commit, 39 yer). Betik eski `__BOSLUK__` dilimlerinden bugün sahibi olanları sayar: 74 dilim, 38 yer
+(yazar 78 der; ikisi, -944 Tanis ve -167 Pella, 1281 öncesidir ve sayım farkı ölçülmedi). Çekiliş: tohum 30122026, mulberry32 + Fisher-Yates, Bamburgh havuz dışı, kaynak açılmadan önce.
+Ölçüt: YANLIŞ+BEYANSIZ ≤ 1. Veri düzeltilmedi, TDV'ye istek yok, `denetle` koşturulmadı.
+
+**Okunan (kendim indirdim ya da önceki denetimde indirilmişti):** Mercier III (1891), Cochin State Manual (1911), Treccani «Sparta», Oxford Companion «Bamburgh castle» (encyclopedia.com), bamburghcastle.com.
+Açılmayan: UNESCO 96 (Stari Ras) ve Iranica «Gorgan» 403. Tablodaki öteki satırlarda dış kaynak açılmadı; yalnız kayıt, merkez kaydı ve gerekçe okundu.
+
+## Kural kural (bütün evren)
+
+1. **Bağ yazılı mı:** 38 yerin yalnız birinde (Worms) bağı gösteren kaynak var. Çoğunda birkaç kelimelik coğrafî gerekçe ("Yukarı Avusturya", "Perthshire", "Likya kıyısı") yazılı. On birinde yalnız kilometre var, bağ hiç yazılmamış:
+   Horinger, Tamesna, Samsat, Falkirk, Pella, Nin (Zadar), Gampola, Kodungallur, İzeh, Necran, Ağmât.
+2. **Merkezin zinciri kaynaklı mı:** zincirleme yok (hiçbir merkez dilimi `ABİ MERKEZ` ya da `TEK DEVLETLE` taşımıyor). Ama eşleşen 135 merkez diliminin 29'unda `kaynak:` boş, 34'ü `DEVRALMA` (olay kaynağı, yer tanıklığı değil).
+   Hiç kaynağı olmayanlar: Mandu 1370-1601 (5/5), Kandy 1281-1815, Rabat, Kâhta, Tokat 1393-98, Râmhürmüz 1503-08, Hakata; Koçin'in ilk üç dilimi, Kaş'ın ilk dilimlerinin üçü. "Günler merkezin kendi kaynaklarına dayanır" cümlesi buralarda doğru değil.
+3. **350 km:** betikle hepsi ölçüldü, aşan yok. En uzak Lubnı-Pereyaslav 107 km, Varşova-Płock 97 km. Yazılan kilometreler ölçümle aynı. Yeni zincirler merkezin zinciriyle yıl yıl tutuyor.
+4. **O devirde var mıydı:** hiçbir kayıtta sınanmamış. TGN Patara ve Ras'ı "deserted settlements" sayıyor, Cürcân "bölge temsilcisi, yer bilinmiyor" diye işaretli. **Sparta'da cevap olumsuz:** Treccani'ye göre halk 1249'dan sonra Mistra'ya taşındı, bugünkü şehir 1834'te kuruldu; 1281-1834 dilimleri kuralın 4. basamağına aykırı.
+
+## Rastgele 16
+
+| Yer, eski boşluk | Merkez | Bulgu | Sonuç |
+|---|---|---|---|
+| Ağmât 1488-1549 merini | Merakeş | Sâdîler Merakeş'i 1519/20'de aldı (Mercier III); atlasın kendi maddesi m-010782 1524 der (TDV `sadiler`). Merkez zinciri 1549'a dek `merini` ve yanlış | **YANLIŞ** |
+| Kodungallur 1281-1954 | Koçin | Aşağıda | **YANLIŞ** |
+| Ras 1941-44 yugoslavya | Yenipazar | Merkezin kaynağı yalnız 1 Aralık 1918'i taşır, bitişi "okunmadı" der; işgal dönemi hiç beyan edilmemiş. Belgrad aynı günlerde `sirbistan-nedic` | **BEYANSIZ** |
+| Necran 1547-1635 yemen-zeydi | Sa'de | Bağ yalnız "73 km". Merkez dilimi 1281-1872 tek parça ve yalnız 1872 San'a olayına dayanıyor | **BEYANSIZ** (bağ) |
+| Falkirk 1335-41 iskocya | Glasgow | Bağ yazılı değil, merkez Treccani | BEYANLI |
+| Falkirk 1650-60 iskocya, ingiltere | Glasgow | Merkezin 1652 kaynağı Vikipedi | BEYANLI, kaynak zayıf |
+| Pereyaslav 1917-18 | Kiev | Merkez Encyclopedia of Ukraine | BEYANLI |
+| Patara 1920-2000 | Kaş | Sahip makul; yerin yaşadığı yazılı değil | BEYANLI |
+| Pella 1403-30 | Yenice-i Vardar | Merkez DEVRALMA (TDV Mûsâ Çelebi) | BEYANLI |
+| Ras 1281-1456 | Yenipazar | Sırp dilimi merkezde kaynaksız; yerin yaşadığı yazılı değil | BEYANLI |
+| Ras 1999-2000 | Yenipazar | Merkez DEVRALMA | BEYANLI |
+| Tirol Kalesi 1859-2000 | Brixen | Merkez DEVRALMA; Güney Tirol bağı makul | BEYANLI |
+| Steyr 1918-2000 | Linz | Bağ makul; merkez 1938 ve 1945 için Britannica | BEYANLI, kaynak zayıf |
+| Bonn 1801-15 | Köln | Lunéville, Ren sol yakası | BEYANLI |
+| Rochester 1558-2000 | Canterbury | İkisi de Kent | BEYANLI |
+| Bozra 1516-17 | Kerak | Merkez Lane-Poole | BEYANLI |
+
+**Kodungallur** (Cochin State Manual): Cranganur'un Koçin'den ayrı bir racası vardı. Portekizliler 1503'te değil, 1534 seferinden sonra yerleşti (kule 1535). Hollandalılar kaleyi 1663'te değil Ocak 1662'de aldı ve yeri Cranganur racasına bıraktı.
+Kale 1789 dolayında Travancore'a satıldı, ardından Tipu'nun ordusu girdi; 1795'te Hollanda'nın elinde değildi. Yani Koçin'den alınan üç günün (1503, 1663, 1795) üçü de tutmuyor.
+
+Sayım (16): BEYANLI 12, YANLIŞ 2, BEYANSIZ 2. **Eşik aşıldı (4 > 1).** Tinmel 1505-49 da Merakeş'e bağlı olduğu için Ağmât'la aynı hatayı taşır.
+
+## 35 "maddesiz" el değiştirme
+
+Çekilen beş (aynı tohum), ±30 gün, bütün kronoloji dosyaları ve künyeler:
+
+| Kırılma | Sonuç |
+|---|---|
+| Albarracín 1938-02-22 | maddesiz, doğru |
+| Kodungallur 1795-10-20 | maddesiz, doğru (ama gün yanlış; madde yazılmamalı) |
+| Dhâr 1732-01-01 | maddesiz, doğru |
+| Samsat 1400-01-01 | maddesiz sayılır; en yakını m-009055 (Malatya, aynı gün), Kâhta ya da Samsat'ı anmaz |
+| Nin 1806-02-01 | **maddesi var:** m-014516, aynı gün, `toprak:true`, `yer_id` Zadar |
+
+Listenin tamamında aynı gün `toprak:true` maddesi olan yedi satır daha var: Nin 1409 (m-009224), Nin 1797 (m-014323), Płock 1815 (m-014784), Sparta ve Karytaina 1821 (m-930200), Haseke ve Bozra 1923 (Lozan, m-017740).
+Yani "35 gerçek" fazla sayılmış; gerçek sayı 27 dolayında. Madde yazmadan önce Kodungallur satırları çıkarılmalı.
+
+## Bamburgh
+
+İki dal da aynı sonucu yazıyor: 1281-2000 tek dilim `ingiltere`. **Bu dalın kaydı (bit-yasayan2) alınmalı:** kaynağı kalenin kendisi. Oxford Companion, kalenin 1095'ten XVI. yüzyıla dek (Stephen dönemi dışında) krallık elinde kaldığını yazar.
+maddesiz-3012'nin dayanağı Newcastle ve Dunstanburgh kalesidir; ikisi de başka yer.
+
+## Hüküm
+
+**GİRMEZ.** Girmesi için:
+
+1. Ağmât, Tinmel ve merkez Merakeş'te 1524 sonrası `sadi` (m-010782 ile aynı gün).
+2. Kodungallur zinciri geri alınsın ya da kendi kaynağıyla yazılsın; Koçin bağlanmasın.
+3. Ras 1941-44 ve Necran 1547-1635 boşluğa dönsün ya da kaynakla yazılsın.
+4. Sparta 1281-1834 kırpılsın (yer yaşamıyordu); Patara, Ras ve Cürcân'da varlık sınansın.
+5. Yalnız kilometre yazan on bir yerde bağ kaynağı eklensin; merkezi kaynaksız dilimlerde "merkezin kendi kaynaklarına dayanır" cümlesi "merkez de kaynaksız" diye düzelsin.
+
+Bamburgh ayrı alınabilir: tek başına GİRER.
