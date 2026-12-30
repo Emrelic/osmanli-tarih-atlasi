@@ -3467,9 +3467,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 ## B-GEZI-ALTINORDA-3012 — Altın Orda ve ardılları harita gezisi (dal `gezi-altinorda-3012`, 30.12.2026)
 
 - [ ] B-GEZI-ALTINORDA-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
-- [ ] B-GEZI-ALTINORDA-3012-2: Buzuluk 1736 ve İlek 1737 kırılmalarının maddesi yok: kuruluşlarının akademik kaynağı okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-2: Buzuluk 1736 yıl düzeyindedir; Rıçkov Kirilov'un dönüşünü anlatır, kuruluş günü okunmadı. İlek'te gün kuruluş izninindir (16 Şubat 1737), yerleşme günü okunmadı.
 - [ ] B-GEZI-ALTINORDA-3012-3: Uralsk'ta Kazak hükûmetinin başladığı gün (1918) okunmadı; 1918-11-18 ile 1919-01-21 arası Kolçak dönemi beyandır.
-- [ ] B-GEZI-ALTINORDA-3012-4: Üstyurt kuzeyi ve Beyneu 1731-1873 `kazak-hanligi`: künye 1847'de bitiyor, 26 yıllık aşım. Uç gezi-orta-asya-3012'nin kararıdır; künye ya da veri kararı bekliyor (MOTOR LİSTESİ: Aday boyu).
+- [ ] B-GEZI-ALTINORDA-3012-4: Üstyurt kuzeyi ve Beyneu 1847-1873 beyanlı boşluk (birlesik6-3012 ile aynı): Aday boyunun künyesi yok (MOTOR LİSTESİ).
 - [ ] B-GEZI-ALTINORDA-3012-5: Saraycık 1640'tan sonrası: kentin terk yılı ve sonraki sahibi için kaynak okunmadı.
 - [ ] B-GEZI-ALTINORDA-3012-6: Tambov ve Voronej çevresi 1441'den sonra haritada boş; bozkırın sahibi okunmadı. Zaural Başkurt ilinin Küçüm'e bağlılığı şüpheli (Miller, s.198), beyan yazıldı.
 - [ ] B-GEZI-ALTINORDA-3012-7: Kabartay ile Kuzey Osetya çevresinde boyasız şerit: eski yerleşim noktası yok (Alagir, Buron ve Kazbegi 1918-1921'de başlıyor).

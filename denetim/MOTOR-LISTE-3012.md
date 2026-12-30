@@ -101,5 +101,5 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | Akdağlı hocalar (Kaşgar, Yarkent, Hotan) | 1758-1759 | Beyanlı boşluk (UNESCO HCCA V, s.203-204) | Künye ve renk yok |
 | Hotan İslâm Emirliği | 1933-04 - 1934-07 | Beyanlı boşluk (Forbes 1986; UNESCO HCCA VI, s.384) | Künye ve renk yok |
 | Orenburg Kazak hükûmeti (Dutov) | 1918-07-07 - 1918-11-18 | Beyanlı boşluk (Ganin'in Dutov yayını) | Künye ve renk yok |
-| Aday boyu (Üstyurt, Beyneu) | 1847-1873 | `kazak-hanligi` künyesi 1847'de bitiyor, dönem 1873'e uzanıyor | Künye ya da veri kararı |
+| Aday boyu (Üstyurt, Beyneu) | 1847-1873 | Beyanlı boşluk (UNESCO HCCA VI, s.41) | Künye ve renk yok |
 | `kumuk-samhalligi` başlangıcı | 1578 yerine en geç 1555 (Belokurov 1889: şamhalın Moskova'ya elçisi) | Tarki 1501-1578 Safevî | Künye değişikliği |

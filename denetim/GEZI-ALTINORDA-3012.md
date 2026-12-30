@@ -23,6 +23,7 @@ Eksik kareler "MADDE YOK" verdi (site o günde maddeyi göstermedi): m-1946-06-2
 - **Kumuk:** Tarki ve Ağraham 1607-1722 Safevî görünüyordu, şamhallık oldu. Terek deltası 1502-1567 ve 1572-1589 beyanlı boşluk (Tümen beyliği).
 - **Ögedey ulusu:** Çöçek, Cungarya havzası ve Zaysan 1281-1309.
 - **Doğu Türkistan:** 1933 devletinin son günü 21 Mart değil 6 Şubat 1934; Hotan 1933-1934 boşluk (ayrı emirlik); 1944 devleti Altay, Tarbagatay ve Almalık'ı da kaplıyor.
+- **Orenburg hattı:** Buzuluk (1736) ve İlek (16 Şubat 1737) kırılmalarının maddesi yazıldı. Üstyurt kuzeyi ve Beyneu 1847-1873 beyanlı boşluk.
 - **Bâmiyan:** 1281-1893 boşluğu Kâbil zinciriyle doldu.
 - **Mangışlak:** 1639-1771 Kalmuk.
 - **Uralsk ve Orenburg 1918-1920:** Dutov, Kolçak ve Kızıl Ordu dönemleri ayrıldı.
@@ -39,8 +40,9 @@ Eksik kareler "MADDE YOK" verdi (site o günde maddeyi göstermedi): m-1946-06-2
 - "ABİ MERKEZ", "BOŞLUK BEYANI" ve "BEYANLI YAKLAŞIKLIK" yazılı uçlar beyandır; yerin kendi tanığı okunmadı.
 - cyberleninka.ru 403, Lantzeff kısıtlı ödünç, ojs.wku.edu.kz yanıtsız: üstelenmedi. TDV ve Iranica'ya istek atılmadı.
 - Örneklem: 159 kayıttan rastgele 12 (tohum 3012), kaynağın metni açılarak: VAR 7, BEYANLI 4, HATALI 1 (Ayuka’nın andı bir gün geçti: m-946008 1673-03-09 oldu), BEYANSIZ 0.
+- İkinci sınama, 12 kayıt: Ufa, Başkurt ve Menzelinsk partisinin 9 kaydının tümü ile Sviyajsk, Çeboksarı ve Alatır. Kaynağın sayfası açıldı: 9 temiz, 3 kusurlu. Ufa ile Menzelinsk’in Altın Orda dilimleri dayanaksız bir merkeze bağlıydı, bölge tanığına bağlandı; m-946025’te kürk vergisi fazla kesin yazılmıştı. İki Başkurt noktasının eski kaynaksız Altın Orda dilimi de aynı tanığa bağlandı.
 
 ## Çeviri bekleyen
 
-- Yeni 26 madde: m-946001…m-946026.
+- Yeni 28 madde: m-946001…m-946028.
 - Metni ya da günü değişen: m-017919, m-015988 (yalnız gün), m-011195, m-027280, m-025627, m-025664, m-024497 (yalnız gün).
