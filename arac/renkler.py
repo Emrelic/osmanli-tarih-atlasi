@@ -4301,7 +4301,7 @@ BOYALAR = {
     #    `oner()` hedefi `DE_KOMSU + pay` olmali (emsal 13,0).
     # ================================================================
     "agadez-sultanligi": ("Agadez (Aïr) Sultanlığı — Tuareg", "#2a2a42"),
-    "ammarogullari": ("Ammâroğulları (Trablusgarp)", "#2442d2"),
+    "ammarogullari": ("Ammâroğulları (Trablusgarp)", "#f01854"),
     "arma": ("Arma Paşalığı (Tinbüktü)", "#24c0d2"),
     "buhara-halk-cumhuriyeti": ("Buhara Halk Sovyet Cumhuriyeti", "#244ed2"),
     "cemisgezek-beyligi": ("Cemisgezek Beyligi (Melkisi)", "#fc00e4"),
@@ -4736,7 +4736,7 @@ BOYALAR = {
     "oyana-trio-halklari": ("Wayana · Trio · Oyapock Halkları (Tumucumaque)", "#2a72de"),
     "waiwai-halki": ("Waiwai Halkı (Mapuera)", "#24ba90"),
     "macushi-wapishana-halklari": ("Macushi ve Wapishana Halkları (Rupununi · Tacutu)", "#9018de"),
-    "yanomami-halklari": ("Yanomami Halkları (Guaharibo · Waica · Shiriana)", "#de1ee4"),
+    "yanomami-halklari": ("Yanomami Halkları (Guaharibo · Waica · Shiriana)", "#0cfc0c"),
     "guney-konu-kanal-halklari": ("Güney Koni ve Kanal Halkları (Yahgan · Alacaluf · Chono · Ona · Tehuelche)", "#36d824"),
     "cin-sovyet-cumhuriyeti": ("Çin Sovyet Cumhuriyeti (Jiangxi)", "#5424cc"),
     "ciskei": ("Ciskei (Bantustan)", "#a224cc"),
