@@ -345,10 +345,9 @@ window.YERLESIMLER_E9353F = [
 //   "burada komşum var" diye YALAN söylüyor.
 { ad:"İfe (Ile-Ife)", kaynak:"Treccani, «Nigeria», treccani.it/enciclopedia/nigeria (okundu 27.12.2026): protektoralar 1914 te tek sömürge; bağımsızlık 1 Ekim 1960 · İfe nin adı bu maddede geçmiyor: bugünkü Nijerya içindeki konumdan çıkarım, BEYANLI YAKLAŞIKLIK",
   tur:"sehir", lat:7.467, lon:4.567, g:0, k:3,
-  s:[{f:"1914-01-01", t:"1960-10-01", d:"ingiliz-nijerya", kaynak:"POSTIT-333 (21 Aralık 2026): 1914-01-01 HARİTADA GÖRÜNME ALT SINIRI, İfe'nin katılış günü DEĞİL — devletler.js ingiliz-nijerya künyesi (Kuzey+Güney birleşmesi 1914-01-01); İfe'nin bu çatı içinde olduğu Güneybatı Nijerya'da 1914'te bilinen gerçektir, kaynak okunmadı. 1914 öncesi sahipsiz bırakıldı (künye yok)."},
+  s:[{f:"1914-01-01", t:"1960-10-01", d:"ingiltere", kaynak:"POSTIT-333 (30 Aralık 2026): kimlik ingiliz-nijerya → ingiltere; öteki 24 Nijerya merkeziyle aynı, yoksa ülke iki gövdeye bölünüyordu · (21 Aralık 2026): 1914-01-01 HARİTADA GÖRÜNME ALT SINIRI, İfe'nin katılış günü DEĞİL — devletler.js ingiliz-nijerya künyesi (Kuzey+Güney birleşmesi 1914-01-01); İfe'nin bu çatı içinde olduğu Güneybatı Nijerya'da 1914'te bilinen gerçektir, kaynak okunmadı. 1914 öncesi sahipsiz bırakıldı (künye yok)."},
      {f:"1960-10-01", t:"2000-12-31", d:"nijerya", kaynak:"POSTIT-333: devletler.js nijerya künyesi; komşu kayıtlarla aynı zincir"}], d:[], v:[],
-  bos:"veri-yok",
-  neden:"kunye-yok — Ife 1281'de mevcut ve Yoruba dunyasinin merkezi bir kralligiydi; kaynak SUSMUYOR. Ama devletler.js'te `ife` kunyesi YOK, o yuzden §3.5 geregi hicbir kimlik yazilmadi. oyo-imparatorlugu (f:1400) buraya yazilamaz: hem 1281'de yok hem baska devlet. KOORDINATORE ISTEK: ife kunyesi." },
+  neden:"1914 öncesi: kunye-yok — Ife 1281'de mevcut ve Yoruba dunyasinin merkezi bir kralligiydi; kaynak SUSMUYOR. Ama devletler.js'te `ife` kunyesi YOK, o yuzden §3.5 geregi hicbir kimlik yazilmadi. oyo-imparatorlugu (f:1400) buraya yazilamaz: hem 1281'de yok hem baska devlet. KOORDINATORE ISTEK: ife kunyesi." },
 
 // OYO-İLE (Eski Oyo / Katunga) — Oyo İmparatorluğu'nun başşehri.
 // oyo-imparatorlugu künyesi f:1400-01-01 · t:1836-01-01.
