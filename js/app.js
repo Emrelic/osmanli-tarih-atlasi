@@ -5781,19 +5781,26 @@ function kisaAdKalibi(ad) {
   return new RegExp("(^|[^" + HARF_SINIF + "])" + esc + "(?![" + HARF_SINIF + "])");
 }
 // 🔴 "ERZİNCAN" ERZİN'İ YAKIYORDU (osmanli6 karesi, duzelt-osmanli14-3112): uzun adlarda
-// sağ sınır yoktu, "Trablusgarp" Trablus'u, "Karadeniz" Kara'yı da vurguluyordu.
+// sağ sınır yoktu, "Karadeniz" Kara'yı, "Romanya" Roma'yı da vurguluyordu.
 // Sınır değil EK sınanır: addan sonra kesmesiz harf kalıyorsa Türkçe çekim/yapım eki olmalı
-// ("Edirneye", "Vidinliler" geçer; "Erzin+can", "Trablus+garp" geçmez).
+// ("Edirneye", "Vidinliler" geçer; "Erzin+can", "İtalya+n", "Ahlat+şah" geçmez: millet ve hanedan adı yer değildir).
+// İki istisna: "Trablusgarp" Libya'daki `Trablus` noktasının kendisidir; iyelikli bileşik adda
+// kaynaştırma n'si gelir ("Kazak bozkırı+nı").
 var YER_EK = /^(?:l[ıiuü]|n?[ıiuü]n|y?[aeıiuü]|[dt][ae]n?|s[ıiuü]|l[ae]r|n[dt][ae]n?|c[ae]|k[iı]|yl[ae])*$|^(?:h|g|hos)(?![a-zçğıöşü])/;   // son dal: Edinburg/h, Pekin/g, Korint/hos
 var YER_KALAN = /^[A-Za-zÇĞİıÖŞÜçğöşüâîûÂÎÛ]+/;
-function yerAdiBiter(metin, son) {
-  var kalan = metin.slice(son, son + 40).match(YER_KALAN);
-  return !kalan || YER_EK.test(kalan[0]);
+var YER_ES_KALAN = { "Trablus": /^gar[pb]/ };
+function yerAdiBiter(metin, j, ad) {
+  var son = j + ad.length, kalan = metin.slice(son, son + 40).match(YER_KALAN);
+  if (!kalan) return true;
+  var k = YER_ES_KALAN[ad] ? kalan[0].replace(YER_ES_KALAN[ad], "") : kalan[0];
+  if (/ .*[ıiuü]$/.test(ad)) k = k.replace(/^n(?=[ıiuüae]$)/, "");
+  return YER_EK.test(k);
 }
 // Aynı konumda daha uzun bir ad tutuyorsa kısa olan yalnız kendi başına sözcükse kalır.
-function yerAdiUygun(metin, j, boy, enUzun) {
+function yerAdiUygun(metin, j, ad, enUzun) {
+  var boy = ad.length;
   if (boy < enUzun && YER_KALAN.test(metin.slice(j + boy, j + boy + 1))) return false;
-  return yerAdiBiter(metin, j + boy);
+  return yerAdiBiter(metin, j, ad);
 }
 function olayYeriKur() {
   // Kalıplar bir kez kurulur: 958 madde × 33 kısa ad = her koşuda 31.614 regex
@@ -5826,7 +5833,7 @@ function olayYeriKur() {
       }
       for (var c = 0; c < aday.length; c++) {
         var i = aday[c][0];
-        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && yerAdiUygun(metin, j, aday[c][1].length, enUzun) && !yeKisiGecisi(metin, j, aday[c][1])) {
+        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && yerAdiUygun(metin, j, aday[c][1], enUzun) && !yeKisiGecisi(metin, j, aday[c][1])) {
           bulunan[i] = true; liste.push(i);
         }
       }

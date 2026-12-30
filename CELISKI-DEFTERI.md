@@ -2848,3 +2848,9 @@ TDV «Nusaybin» (depodaki önbellek): önce İngiliz, sonra Fransız işgali; g
 
 ## Ç-VAN-1918 — Van'ın geri alındığı gün (30 Aralık 2026, DUZELT-LEH-3112)
 TDV «Van» ve Koç Çiftçi 2022, s. 1154 (okundu): 2 Nisan 1918 · Selvi (TÜBA c. 9, s. 90, okundu): 2-6 Nisan arası, giriş için 6 Nisan. KARAR: 2 Nisan kalır. İşgalin başı: Günay-Çaykıran 2020 ve Koç Çiftçi 20 Mayıs 1915, Selvi 17 Mayıs (boşaltma günü); 20 Mayıs yazıldı.
+
+## Ç-RAHOVA-1877 — Rahova'nın Romenlerce alındığı gün (30 Aralık 2026, DUZELT-OSMANLI14-3112)
+Greene (1879), s. 298 (okundu): 19 Kasım · Văcărescu (1887), IX. kitap (okundu): hücum 7/19 Kasım, alınış 9/21 Kasım · Maurice (1905, okundu): 21 Kasım · Revista de Istorie Militară 1-2/2023 (okundu): 9/21 Kasım. KARAR: 21 Kasım 1877; 19 Kasım hücumun ilk günüdür. DURUM: KAPALI.
+
+## Ç-UMIT-GUN-1916-09-17 EKİ — Tâif'in teslim günü (30 Aralık 2026, DUZELT-OSMANLI14-3112)
+Denetim «tek kaynak» dedi; üç makale yeniden açıldı. AAMD 2022: 22 Eylül (dipnotsuz) · Erickson, BJMH: 22 Eylül; İngiliz resmî harp tarihine (MacMunn-Falls, s. 226-227) ve Türk resmî harp tarihine (Erkal) dayanır, TDV'den bağımsızdır · Bostancı 2014: 22 Eylül, fakat dipnotu TDV «Fahreddin Paşa» maddesidir (Yatak), bağımsız sayılmaz. KARAR DEĞİŞMEDİ: 22 Eylül 1916. DURUM: KAPALI.
