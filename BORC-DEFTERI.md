@@ -3094,3 +3094,10 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] -12: «1918-09-02 Tebriz'e girdi» maddesi Budak'la çelişiyor (8 Haziran giriş, 23 Ağustos 11. Fırka); madde değiştirilmedi.
 - [ ] -13: Diyarbakır 1353/1364, Musul 1366 (Wing, The Jalayirids; OAPEN indirmesi hata verdi, okunmadı), Tiflis 1521 (araştırılmadı). Tebbes 1353-81 `kert` dilimi dayanaksız: `kaynak:` Meyyâfârikîn boşluk notunu taşıyor.
 - [ ] -14: Vâsıt/Basra 1411-1416 Döndü Hatun (Celâyirli) idaresinde (Delibalta 2026); veride 1411'den Karakoyunlu. Hille 1421-23 ara dönemi Karakoyunlu bırakıldı.
+
+## B-GEZI-BALKAN-3012 — Bizans, Kırım, Eflak, Boğdan gezisi (dal `gezi-balkan-3012`, 30.12.2026)
+- [ ] -1: Eflak vasallığı: m-009012 (1396) ve 1417 maddesi vasallık diyor, veride Eflak `v:` 1462-06-01'den başlıyor. TDV eflak 403 (30.12), okunmadı.
+- [ ] -2: m-013217 (Brâncoveanu idamı, yalnız yıl) tahttan indirilme m-038881'den (1714-04-04) önce sıralanıyor. İdam günü için akademik kaynak bulunamadı (DOAJ 403; Căprioară-Bejan makalesinde gün yok).
+- [ ] -3: m-013892 Küçük Kaynarca 26 Temmuz (TDV gövdesi), kardeş maddeler 21 Temmuz. `ic_not_t`de beyanlı; değiştirilmedi.
+- [ ] -4: Floci (Târgu de Floci) 1828-34 Rus işgal dilimi yazılmadı (kayıt çok satırlı; kasabanın o tarihte varlığı sınanmadı).
+- [ ] -5: Bizans: 1308 Aydınoğulları İzmir maddesi, veride İzmir 1329'a kadar Bizans. 1349 «Duşan Epir'in kalanını aldı» maddesi, veride Yanya Bizans. Ölçüldü, kaynakla sınanmadı.
