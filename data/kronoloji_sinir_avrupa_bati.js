@@ -642,11 +642,6 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
-{ kimlik:"m-011108","toprak":true,  t:"1543-09-12", devlet:"ispanya", devletler:["ispanya","almanya"], sinir_id:"",
-  b:"Venlo Antlaşması — Gelre Dükalığı ve Roermond V. Karl'a geçti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Roermond",
-  etiket:["konu-siyasi","ispanya","almanya"],
-  d:"Kleve Dükü Wilhelm 12 Eylül 1543'te Venlo'da imzalanan antlaşmayla Gelre Dükalığı'nı İmparator V. Karl'a bıraktı. Yukarı Gelre'nin merkezi Roermond böylece Habsburg Hollandası'nın (Habsburg İspanyası'nın) parçası oldu.",
-  kaynak:"Maastricht Üniversitesi «Tractaat van Venlo» (bazı kaynaklar 7 Eylül der)" },
 
 { kimlik:"m-013094","toprak":true,  t:"1702-10-06", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
   b:"Müttefik ordusu Roermond'u aldı", tur:"isgal", onem:2, dunya:1, kapsam:"dis", yer_id:"Roermond",

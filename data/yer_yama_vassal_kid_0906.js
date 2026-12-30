@@ -217,7 +217,7 @@ window.YER_YAMA_VASSAL_KID_0906 = [
   { ad:"Benzert (Bizerte)", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },
   { ad:"Halkulvâdî", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },
   { ad:"Mâtir (Mateur)", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },
-  { ad:"Tabarka", v:[{f:"1741-06-12",t:"1923-10-29",statu:"vassal"}] },
+  { ad:"Tabarka", v:[{f:"1741-06-20",t:"1923-10-29",statu:"vassal"}] },
   { ad:"Bâce (Béja)", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },
   { ad:"Cendûbe", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },
   { ad:"Kef", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },

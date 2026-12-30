@@ -119,10 +119,10 @@ window.KRONOLOJI_ISPANYA = [
   d:"Papa IV. Sixtus'un fermanıyla, Kastilya tacına bağlı ama doğrudan krallık denetiminde çalışan Engizisyon kuruldu; ilk mahkeme 1480'de Sevilla'da göreve başladı. Kurum, sonraki üç asır boyunca dinî birlik ve siyasî denetimin başlıca aracı oldu ve 1834'e dek (ara kesintilerle) yürürlükte kaldı.",
   kaynak:"standart akademik kaynak (Kamen, The Spanish Inquisition: A Historical Revision)" },
 
-{ kimlik:"m-010064", odak_yer:["Toledo","Zaragoza","Barselona"], t:"1479-01-19", b:"Kastilya ile Aragon tacları fiilen birleşti", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"",
+{ kimlik:"m-010064", "gun":"19 Ocak 1479 (II. Juan'ın ölümü)", "toprak":true, "taraflar":["aragon","kastilya","ispanya"], "ic_not_birlesim":"IBERYA-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-010069 1479-01-19 «II. Fernando Aragon tahtına çıkar: Kastilya ile Aragon'un birleşmesiyle İspanya» (kronoloji_cok_senkron_0930.js); metni: «Aragon Kralı II. Juan'ın ölümüyle oğlu Fernando Aragon tahtına geçti. Eşi I. Isabel'in Kastilya kraliçesi olmasıyla iki taç aynı hükümdar çiftinde birleşti; birleşik İspanya monarşisinin başlangıcı bu tarih sayılır.»; kaynağı: J. H. Elliott, Imperial Spain 1469–1716 (London 1963)", odak_yer:["Toledo","Zaragoza","Barselona"], t:"1479-01-19", b:"Kastilya ile Aragon tacları fiilen birleşti", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"Barselona",
   etiket:["hanedan","antlasma","konu-siyasi","konu-diplomasi","konu-hanedan"],
-  d:"Fernando'nun babası II. Juan'ın ölümüyle Aragon tahtına çıkması, İsabel'in zaten hüküm sürdüğü Kastilya ile tacı aynı çiftin elinde birleştirdi. İki krallık ayrı kurumlarını (Cortes, para birimi, hukuk) korudu; birlik kişisel/hanedan temelliydi, tam idari birleşme 18. yüzyıl Nueva Planta kararnamelerini bekleyecekti.",
-  kaynak:"gün: DBE (Real Academia de la Historia), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» (https://dbe.rah.es/biografias/10845/juan-ii-de-aragon-y-de-navarra); Gran Enciclopèdia Catalana aynı · standart akademik kaynak (Elliott)",
+  d:"Fernando'nun babası II. Juan'ın ölümüyle Aragon tahtına çıkması, İsabel'in zaten hüküm sürdüğü Kastilya ile tacı aynı çiftin elinde birleştirdi. İki krallık ayrı kurumlarını (Cortes, para birimi, hukuk) korudu; birlik kişisel/hanedan temelliydi, tam idari birleşme 18. yüzyıl Nueva Planta kararnamelerini bekleyecekti. Birleşik İspanya monarşisinin başlangıcı bu tarih sayılır.",
+  kaynak:"gün: DBE (Real Academia de la Historia), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» (https://dbe.rah.es/biografias/10845/juan-ii-de-aragon-y-de-navarra); Gran Enciclopèdia Catalana aynı · standart akademik kaynak (Elliott) · J. H. Elliott, Imperial Spain 1469–1716 (London 1963)",
   ic_not_t:"gün 14 Ekim 2026 Emre kararıyla DBE'ye göre düzeltildi (eski: 1479-01-20, künyelerden devralınmıştı; o gün yalnız Vikipedi'de)", kapsam_genis:true },
 
 { kimlik:"m-010220","toprak":true,  t:"1492-01-02", b:"Gırnata'nın düşüşü — Endülüs'te sekiz asırlık İslâm hâkimiyeti sona erdi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Granada",
@@ -260,10 +260,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Osmanlı donanmasının komutanı Barbaros Hayreddin Paşa, Hafsî hükümdarını tahttan indirip Tunus'u ele geçirdi; bu, Şarlken için İspanya'nın Kuzey Afrika kıyısındaki nüfuz alanına doğrudan bir tehditti. TDV'nin kaydına göre sefer İtalyan kıyılarını vurarak Ağustos 1534'te İstanbul'dan yola çıkmıştı.",
   kaynak:"TDV `barbaros-hayreddin-pasa`: \"1534 Ağustosunda seksen gemiyle İstanbul'dan ayrıldı... ele geçirdi (22 Eylül)\" (gövdesi OKUNDU)" },
 
-{ kimlik:"m-010967","toprak":true,  t:"1535-07-21", b:"Şarlken Tunus Seferi — şehir geri alındı, İspanyol garnizonu kuruldu", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Şarlken bizzat komuta ettiği büyük bir donanmayla Tunus'u geri aldı, eski Hafsî hükümdarı Mevlây Hasan'ı vasal olarak tahta oturttu ve limanı koruyan Halkulvâdî (La Goletta) kalesine İspanyol garnizonu yerleştirdi. Zafer Avrupa'da büyük yankı uyandırdı ama Osmanlı'nın Akdeniz'deki ağırlığını kalıcı olarak kıramadı.",
-  kaynak:"TDV `barbaros-hayreddin-pasa` (dolaylı, Tunus'un kaybı bağlamında)", ic_not_kaynak:"`data/devletler.js` `ispanya` künyesi (tarih korunuyor)" },
 
 { kimlik:"m-011027","toprak":false,  t:"1538-09-28", b:"Preveze Deniz Savaşı — Osmanlı'nın Akdeniz'de üstünlüğü", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -358,7 +354,7 @@ window.KRONOLOJI_ISPANYA = [
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
 
-{ kimlik:"m-011702","toprak":true,  t:"1581-04-15", b:"Tomar Kortesleri — II. Felipe Portekiz kralı ilan edildi", tur:"birlesme", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011702","toprak":false,  t:"1581-04-15", b:"Tomar Kortesleri — II. Felipe Portekiz kralı ilan edildi", tur:"birlesme", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["hanedan","antlasma","konu-siyasi","konu-diplomasi","konu-hanedan"],
   d:"Portekiz Kortesleri, II. Felipe'yi (Portekiz'de I. Filipe unvanıyla) kral olarak tanıdı; Portekiz kendi kurumlarını, parasını ve sömürge imparatorluğunu koruyarak kişisel birlik hâlinde İspanya tacına bağlandı. Birlik, 1640'taki Braganza ayaklanmasına dek sürecekti.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain)", yer_kon:[39.6033,-8.4177] },
@@ -437,7 +433,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Barselona'da Corpus Christi bayramında kraliyet askerlerine karşı patlak veren şiddet, hızla Katalonya genelinde bir isyana dönüştü; Katalanlar geçici olarak Fransa'nın himayesine girdi. İsyan, on iki yıl sürecek ve 1652'de ancak İspanya'nın Katalan özerk kurumlarını (Generalitat) tanımasıyla sona erecekti.",
   kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-84) BULUNDU, tek kaynak, çift teyit YOK: 7 Haziran 1640; \"El dia 7 de juny, a les 8 del matí\"; Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang" },
 
-{ kimlik:"m-012406","toprak":true,  t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
+{ kimlik:"m-012406","toprak":false,  t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
   etiket:["isyan","toprak-kayip","hanedan","konu-askeri","konu-isyan","konu-hanedan"],
   d:"Portekizli soylular Lizbon'da saraya baskın düzenleyip İspanyol valiyi devirdi ve Braganza Dükü'nü IV. João unvanıyla kral ilan etti. Altmış yıllık İberya Birliği böylece fiilen sona erdi; İspanya bağımsızlığı ancak 1668'de resmen tanıyacaktı.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },

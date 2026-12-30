@@ -290,10 +290,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Rodos kuşatmasını genç bir şövalye olarak yaşamış ve bir dönem Osmanlı kadırgasında forsalık etmiş olan Valette büyük üstat seçildi. Malta'nın savunmasını sekiz yıl boyunca hazırladı ve tahkimatı elden geçirdi. 1565 kuşatmasının kazanılmasında kişisel payı büyük sayılır.",
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · Setton, The Papacy and the Levant, c. IV" },
 
-{ kimlik:"m-011374","toprak":false,  odak_yer:["Cerbe"], t:"1560-05-11", b:"Cerbe bozgunu — Hristiyan donanmasının imhası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Tarikatın da kadırga verdiği İspanyol öncülüğündeki Haçlı donanması Cerbe (Djerba) açıklarında Piyale Paşa tarafından imha edildi. Akdeniz'de Osmanlı deniz üstünlüğü bu bozgunla doruğa çıktı. Malta'nın beş yıl sonra tek başına kalacak olmasının sebebi bu yenilgidir.",
-  kaynak:"TDV 'cerbe' md. · Setton, The Papacy and the Levant, c. IV" },
 
 { kimlik:"m-011440","toprak":false,  t:"1565-05-18", b:"Büyük Malta Kuşatması'nın başlaması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
   etiket:["askeri","kusatma","konu-askeri"],
