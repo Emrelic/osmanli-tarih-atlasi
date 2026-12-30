@@ -2080,8 +2080,9 @@ Atlas: Selçuklu 28.05.1180-1182, boşluk 1182-1204. A. Kolay, DPÜ SBD 73 (2022
 ## Ç-CIZRE-3012 (30.12.2026) — Cizre 1085-1108 sahibi — AÇIK
 Atlas: boşluk. İbn Şeddâd (çev. H. Güneş, 2011): 1085-1092 Selçuklu, 1092-1094 Mervânî, 1094-1107 Çökermiş. İkinci bağımsız kaynak okunmadı.
 
-## Ç-URFA-3012 (30.12.2026) — Urfa 1095-1098 ve 1250-1260 — AÇIK
+## Ç-URFA-3012 (30.12.2026) — Urfa 1095-1098 ve 1250-1260 — KAPANDI
 Atlas: büyük Selçuklu 1087-1098; Eyyûbî 1182-30.04.1250, boşluk 1250-1260. Kültür Araştırmaları D. 12 (2022): 1095-1098 Ermeni Thoros. İbn Şeddâd (çev. Güneş): 1251 sıralarında Ruha Halep Eyyûbîsinde. İkinci bağımsız kaynak okunmadı.
+HAKEM (dal celiski-osmanli-3012). ① 1095-02-26 → 1098-03-10 urfa-toros-beyligi: TDV sanliurfa (künye alıntısı, 488'den itibaren) + Deveci Bozkuş-Güler, Kültür Araştırmaları D. 12 (2022) (okundu). Gün Tutuş'un ölümüne bağlandı (BEYANLI). Yeni madde m-943250. ② 1250-04-30 → 1260-01-01 eyyubi-halep: İbn Şeddâd (çev. Güneş, article-file/622938, okundu: Nâsır'ın elindeki yerler arasında Ruha) + İ. Güneş, Tarih ve Gelecek D. 7/2 (2021) (okundu; Cûzcânî, İbn Bîbî, Ebu'l-Ferec atfıyla). Urfa ve ona bağlı abi dilimleri birlikte (1095: 6, 1250: 5 dönem). Okunmayan: Humphreys 1977 (403), Segal 1970.
 
 ## Ç-AHISKA-3012 (30.12.2026) — Ahıska, Gürcü işgali günü — AÇIK
 Atlas: boşluk 30.10.1918-13.04.1919. S. Kurt, Karadeniz Araştırmaları 58 (2018): 05.12.1918. İkinci kaynak okunmadı.
