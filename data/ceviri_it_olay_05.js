@@ -1,6 +1,7 @@
 /* ÇEVİRİ it · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("it","olay",{
+"OLAYLAR_GEZGINLER:1522-09-06:0":{"b": ["La Victoria, compiuto il giro del mondo, torna a Sanlúcar", "149990ef"], "d": ["Il 6 settembre 1522 la Victoria entrò a Sanlúcar, l'8 settembre gettò l'ancora a Siviglia; delle 5 navi partite ne era tornata una sola, con circa 18 uomini (il numero di uomini si basa su conoscenze generali).", "9643b2e4"]},
 "OLAYLAR_GEZGINLER:1524-10-01:0":{"b": ["Spedizione di Cortés alle Hibueras (Honduras) (Città del Messico – Coatzacoalcos – Acalan – Petén Itzá – Nito)", "80781b04"], "d": ["Itinerario: Tenochtitlan → Coatzacoalcos → Acalan (Itzamkanac) → Taiza (Petén Itzá) → Nito. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "8f394109"]},
 "OLAYLAR_GEZGINLER:1532-09-24:0":{"b": ["Itinerario della spedizione di Pizarro (San Miguel – Sechura – Motupe – La Ramada – Cajamarca), 1532", "c8bfdbe8"], "d": ["Itinerario: Piura (San Miguel) → Sechura → Motupe → La Ramada (valle del Jequetepeque) → Cajamarca. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "552d7018"]},
 "OLAYLAR_GEZGINLER:1533-01-05:0":{"b": ["Spedizione di Hernando Pizarro (Cajamarca – Huamachuco – Corongo – Huaraz – Huaura – Pachacamac), 1533", "36bd7a08"], "d": ["Itinerario: Cajamarca → Huamachuco → Corongo → Huaraz → Huaura → Pachacamac. L'intero viaggio è mostrato sulla mappa come linea di viaggio.", "b2d58f99"]},

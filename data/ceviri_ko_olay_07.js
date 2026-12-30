@@ -1,6 +1,7 @@
 /* ÇEVİRİ ko · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ko","olay",{
+"OLAYLAR_ORTACAG_ORTADOGU:1117-01-01:0":{"b": ["마르딘의 아르투크 왕조 통치자 일가지가 알레포를 장악했다; 시리아 셀주크의 알레포 계통이 끝났다", "a33fde9d"], "d": ["마르딘의 아르투크 왕조 통치자 일가지가 알레포를 장악했다; 시리아 셀주크의 알레포 계통이 끝났다", "a33fde9d"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1118-01-01:0":{"b": ["보두앵 1세의 죽음으로 에데사 백작 보두앵 뒤 부르가 예루살렘 왕으로 선출되었다(1118년 봄).", "02e855ca"], "d": ["보두앵 1세의 죽음으로 에데사 백작 보두앵 뒤 부르가 예루살렘 왕으로 선출되었다(1118년 봄).", "02e855ca"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1119-01-01:0":{"b": ["조슬랭이 백국의 통치를 맡았다(1119년 가을).", "47cc2acf"], "d": ["조슬랭이 백국의 통치를 맡았다(1119년 가을).", "47cc2acf"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1119-06-28:0":{"b": ["일가지가 안티오키아의 통치자 로제르의 군대를 텔 이프린 계곡에서 궤멸시켰다; 로제르가 죽었다(라비 알아왈 17일 513).", "5a812d21"], "d": ["일가지가 안티오키아의 통치자 로제르의 군대를 텔 이프린 계곡에서 궤멸시켰다; 로제르가 죽었다(라비 알아왈 17일 513).", "5a812d21"]},

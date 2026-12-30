@@ -1,6 +1,7 @@
 /* ÇEVİRİ en · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("en","olay",{
+"OLAYLAR_ORTACAG_IBERYA_MAGRIB:1246-01-01:0":{"b": ["Ghalib-Billah accepted allegiance to Castile and gave up Jaén", "754718f2"], "d": ["Muhammad I, the founder of the Nasrids, being helpless in the defence of Jaén, signed a treaty on condition of recognizing the sovereignty of the King of Castile, giving up Jaén and some fortresses, and paying an annual tribute (643/1246).", "28a8266d"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1255-02-10:0":{"b": ["The Marinids defeated an Almohad army of 80,000 men near Fez", "d88fb0f0"], "d": ["Abu Yahya Abu Bakr defeated the Almohad army near Fez in the year 653 (1255); Almohad rule remained limited to the region of Marrakesh.", "b1248952"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1263-01-01:0":{"b": ["Abu Yusuf Ya'qub besieged Marrakesh but could not take it", "8140e358"], "d": ["The Marinid sultan Abu Yusuf Ya'qub besieged Marrakesh, the capital of the Almohads, with a great army in the year 661 (1263), but could not seize it.", "11966886"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:1264-10-24:0":{"b": ["The people of Murcia rebelled at the urging of the Nasrids", "ee46ead4"], "d": ["At the urging of the Nasrid rulers, the people of Murcia rebelled against Castile once more in 663 (1264-65).", "4feae798"]},
