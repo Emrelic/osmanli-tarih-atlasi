@@ -178,16 +178,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Hanedanın kurucusu Muhammed'in vefatının ardından oğlu Ahmed el-A'rec tahta geçti.",
   kaynak:"TDV `sadiler`: 923/1517'de Muhammed'in vefatı; Ahmed el-A'rec'in tahta geçmesi" },
 
-{ kimlik:"m-010782","toprak":true,  taraflar:["sadi"], t:"1524-01-01", b:"Merakeş'e girilip başşehir yapıldı", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Merakeş",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Sâdîler Merakeş'e girerek şehri başşehir yaptı; Sûs'taki yerel bir cihad hareketi artık bölgesel bir devletin merkezine sahipti.",
-  kaynak:"TDV `sadiler`: 930/1524'te Merakeş'e girerek başşehir yapılması" },
-
-{ kimlik:"m-010979","toprak":true,  odak_yer:["Fas"], taraflar:["sadi"], t:"1536-01-01", b:"Ukbâ savaşı sonrası Vattâsîlerle sınır antlaşması", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"Ukbâ savaşının ardından Sâdîler ile eski Merînî vezirleri Vattâsîler arasında egemenlik alanlarını belirleyen bir antlaşma yapıldı — ülke fiilen ikiye bölünmüş durumdaydı.",
-  kaynak:"TDV `sadiler`: 943/1536'da Ukbâ savaşından sonra Vattâsîler ile egemenlik alanları belirleme antlaşması" },
-
 { kimlik:"m-010995","toprak":false,  odak_yer:["Fas"], taraflar:["sadi"], t:"1537-01-01", b:"Portekiz ile üç yıllık antlaşma", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
   d:"Sâdîler, kıyı kalelerini elinde tutan Portekiz ile üç yıllık bir antlaşma imzaladı.",
@@ -198,15 +188,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Sâdîler Agadir'i ele geçirdi ve Safî kalesini kuşattı; baskı altındaki Portekiz, Safî ve Azemmûr limanlarını tahliye etti — Fas kıyısındaki bir asırlık Portekiz varlığının geri çekilişi başladı.",
   kaynak:"TDV `sadiler`: \"1541'de Agādîr'in ele geçirilmesi\" · \"1541'de Safî Kalesi kuşatılması; Portekizlilerin Safî ve Azemmûr'u terketmesi\"" },
 
-{ taraflar: ["sadi", "merini"], kimlik:"m-011166","toprak":true,  t:"1549-01-01", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
+{ taraflar: ["sadi", "merini"], kimlik:"m-011166","toprak":true,  t:"1549-01-31", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Muhammed eş-Şeyh, Fas şehrine girerek Vattâsî hâkimiyetine son verdi; Sâdîler artık bütün Fas'ın tek hâkimiydi. bkz. [[fas]] (ülke şemsiye kimliği bu tarihte başlıyor).",
-  kaynak:"TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
-
-{ kimlik:"m-011254","toprak":true,  taraflar:["sadi"], t:"1554-01-01", b:"Osmanlı ordusu Sâdîleri Fas'tan çıkardı, Ebû Hassûn'u tahta oturttu", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Osmanlı-destekli bir sefer Fas şehrini ele geçirip Sâdîleri geçici olarak çıkardı ve eski Vattâsî hanedanından Ebû Hassûn'u tahta oturttu — Osmanlı'nın Fas'a ilk ve tek doğrudan askerî müdahalesi. Aynı yıl Muhammed eş-Şeyh Ebû Hassûn'u yenip öldürerek Fas'ı geri aldı.",
-  kaynak:"TDV `sadiler`: 961/1554'te Osmanlı ordusu tarafından Fas'tan çıkarılması; Ebû Hassûn'un iktidarı · \"Aynı yıl Muhammed eş-Şeyh tarafından Ebû Hassûn'un yenilgisi ve ölümü\"" },
+  kaynak: "TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
 
 { kimlik:"m-011318","toprak":false,  odak_yer:["Fas"], taraflar:["sadi"], t:"1557-01-01", b:"Muhammed eş-Şeyh Osmanlı ordusunca öldürüldü, Abdullah tahta geçti", tur:"olum", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["hanedan","konu-kisiler","konu-hanedan","konu-din"],

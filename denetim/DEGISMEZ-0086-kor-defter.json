@@ -1,6 +1,6 @@
 {
  "_GECICI": ["GEÇİCİ (29.12.2026, KOŞU 1228 inişi): 9 (hat,gün), 8 hat. Ölçülen sebep: yerleşim verisinde sahip düzeltildi, hattın `taraflar` alanı eski kimlikte kaldı. Drina 1878/1882: Bosna tek işgalci (#508), `bosna-isgal` gövdesi yok. Altın Kıyısı-Togo: Bono-Manso `ingiltere` oldu (#544); Keta kıyısı artık alman-togo'ya düşüyor, GERÇEK KUSUR (borç B-MAC-1228-KETA). Irak-Suriye 1921: Suriye Lozan kuralında OSMANLI + isg: (#485). Cezayir-Libya: Gat ve Sebha artık libya-fransiz-fizan. Siyam-Çinhindi: Battambang artık kamboc-kralligi (#543). 25 nokta iki haritada ölçüldü, boş nokta yok. KALDIRMA ŞARTI: `taraflar` düzeltilince (borç B-MAC-1228-HAT-TARAF) sonraki tam koşuda yeniden incele."],
- "_NOT": "Değişmez 8 KÖRLÜK defteri: `degismez8().olculemeyen` (hat, gün) çiftleri. Üyelik `hat¦gun`; tam_kor/yarim yalnız bilgi. 'Defterde var' ≠ 'incelendi ve kabul edildi': bu hatlar bugün de KÖRDÜ, kimse bilmiyordu — defter körlüğü GÖRÜNÜR kılar, kapatmaz. Yazıldığı gövde: 2026-12-27 21:57 · uret_petek 3ba0ad55 · bölge PENCERELİ",
+ "_NOT": "Değişmez 8 KÖRLÜK defteri: `degismez8().olculemeyen` (hat, gün) çiftleri. Üyelik `hat¦gun`; tam_kor/yarim yalnız bilgi. 'Defterde var' ≠ 'incelendi ve kabul edildi': bu hatlar bugün de KÖRDÜ, kimse bilmiyordu — defter körlüğü GÖRÜNÜR kılar, kapatmaz. Yazıldığı gövde: 2026-12-27 21:57 · uret_petek 3ba0ad55 · bölge PENCERELİ 30.12.2026: hat #338 ile ikiye bölündü; iki parça eski 1330,6 km'lik kör hattın alt kümesi (409,7 + 703,9 km), yeni kör bölge yok; ad değişikliği (genel koordinatör kararı).",
  "cift": [
   "a2-1851-br-uy-imp-2¦1851-10-12",
   "a2-1881-ar-cl-ates-1¦1881-07-23",
@@ -45,7 +45,8 @@
   "d1639-osm-safevi-kasrisirin¦1728-09-21",
   "d1751-osm-zend-kerden¦1751-01-01",
   "d1859-ru-rp-prut-kuzey¦1859-02-05",
-  "d1886-angola-almanya-swa¦1886-01-01",
+  "d1886-angola-almanya-swa-bati¦1886-01-01",
+  "d1886-angola-almanya-swa-dogu¦1886-01-01",
   "d1890-fransa-cumhu-kongo-serbes-10¦1885-03-12",
   "d1890-fransa-cumhu-kongo-serbes-14¦1885-03-12",
   "d1890-fransa-cumhu-kongo-serbes-15¦1885-03-12",
@@ -663,7 +664,8 @@
   "d1639-osm-safevi-kasrisirin",
   "d1751-osm-zend-kerden",
   "d1859-ru-rp-prut-kuzey",
-  "d1886-angola-almanya-swa",
+  "d1886-angola-almanya-swa-bati",
+  "d1886-angola-almanya-swa-dogu",
   "d1890-fransa-cumhu-kongo-serbes-10",
   "d1890-fransa-cumhu-kongo-serbes-14",
   "d1890-fransa-cumhu-kongo-serbes-9",

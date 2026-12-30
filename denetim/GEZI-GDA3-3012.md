@@ -4,9 +4,19 @@
 
 ## Birleştirme (KASA)
 
-- `origin/birlesik6-3012` (2f24d55d5) ile deneme birleştirmesi: `devletler.js`, `yerlesimler_asya.js`, `yerlesimler_gdasya.js` çakışıyor. Çakışan parçalarda bu dal alınabilir: kesinleşmiş günler (1400-03-23, 1471-03-22, 1511-08-24, 1527-07-12, 1802-07-20, m-026508 1788-12-22) buraya taşındı. Bu yolla sınır boşluğu, çakışma ya da ters dönem çıkmadı.
-- İstisna: m-028586 (Senato onayı, 6 Şubat 1899) için birlesik6'nın kaynağı (Library of Congress kronolojisi) alınmalı; buradaki kayıt günü teyitsiz sayıyor.
-- m-024703 birlesik6'da mükerrer diye silindi; bu dalda duruyor, birleştirmede silinmeli.
+- `origin/birlesik6-3012` (2f24d55d5) bu dala birleştirildi. Çakışmada bu dal alındı; karşı dalın düşen parçaları elle geri kondu: MOTOR-LISTE'nin 9 satırı, 8 maddenin kaynağı, Haka, Falam ve Aijal'ın dönem sonları, Nakhon Phanom'un kaynağı, iki `kd:` günü.
+- Kesinleşmiş günler yerinde: 1400-03-23, 1471-03-22, 1511-08-24, 1527-07-12, 1802-07-20, m-026508 1788-12-22.
+
+## Bağımsız örneklemden sonra (30.12.2026)
+
+- Johor, Muar ve öteki yarımada noktalarının kaynak metninde 1511-08-10 kalmıştı, 1511-08-24 yazıldı.
+- Klang, Perak, Seremban ve Kuala Pilah 1477 - 1511-08-24 arasında Malaka (Hall bl. 19). Seremban ve Kuala Pilah yaklaşıklıktır.
+- Butuan işgali Mayıs 1942, Puerto Princesa en erken 12 Mayıs 1942, Dagupan en erken 22 Aralık 1941 (Morton).
+- Hué ve komşularında Tây Sơn başlangıcı 1786-06-01 yerine 1786-07-01 (Hall s. 452: Temmuz 1786).
+- m-028217 ile m-028218 aynı antlaşmadır, iki tarafın künyesinde durur; okunan metin yalnız ayı verir (Haziran 1884).
+- Mükerrerler: m-944501 m-023890'a, m-944533 m-039302'ye birleşti; m-024703 silindi.
+- Bütün değişen kayıtlar uç uç tarandı (842 uç): metinde bulunmayan her gün ve yıl kayıtta kendi tarihiyle beyan edildi ("GÜN BEYANI", "YIL BEYANI"). Kaynak adı taşımayan 23 Vietnam ve Çampa dilimine kaynak yazıldı. Yeni dört delta noktasından Britannica atfı çıkarıldı.
+- Dayanağı okunamayan maddeler: m-025910, m-025577, m-030729, m-031116, m-028817 (B-GEZI-GDA3-3012-10).
 
 ## Bakılan (283 görüntü)
 
@@ -43,7 +53,7 @@ Kaynağı okunamayan her uç kayıtta beyan edildi ("UÇ BEYANI", "BEYANLI YAKLA
 
 ## Çeviri bekleyen
 
-- Yeni 34 madde: m-944501…m-944534.
+- Yeni 32 madde: m-944502…m-944534 (m-944533 dışında).
 - Metni değişen 21 madde: m-025477 m-025791 m-025811 m-026427 m-026512 m-027083 m-027427 m-028070 m-028450 m-028586 m-029765 m-029766 m-029820 m-029821 m-029848 m-029849 m-029859 m-029860 m-031014 m-031043 m-031588.
 
 ## Kendi örneklemi (rastgele 24 kayıt, kaynağı açılarak)
@@ -54,3 +64,24 @@ Kaynağı okunamayan her uç kayıtta beyan edildi ("UÇ BEYANI", "BEYANLI YAKLA
 | 2 (son hâl) | 12 | VAR 7 · BEYANLI 5 · BEYANSIZ 0 · YANLIŞ 0 |
 
 İkinci tur: Beaufort 1884 VAR · m-029766 VAR · m-944522 VAR · m-025081 VAR (yıl; gün ay takvimi kararından) · Karimun VAR (zincir Bintan'dan) · Kuala Pilah 1895 VAR · Vinh 1545 BEYANLI · Huế 1527 BEYANLI · Rupat BEYANLI · Baucau 1975 BEYANLI · Kedah 1941-45 başı BEYANLI, sonu VAR (Donnison: 19 Eylül) · m-025263 VAR (LoC çizelgesi: 1558).
+
+Bağımsız örneklem (20 kayıt, denetim/ORNEK-GDA3-3012.md): VAR 9 · BEYANLI 8 · BEYANSIZ 3 · YANLIŞ 0; bulgular yukarıda kapatıldı.
+
+Düzeltmeden sonra dört yeni tur (tohum 301214, 14302, 771203, 902611; her biri 12 kayıt). İlk üç turun her biri yeni bir kusur sınıfı gösterdi: boş kaynak ve anılmayan yıl; metinde olan güne "yok" diyen beyan; Hué 1786. Her sınıf bütün kayıtlarda tarandı. Son tur:
+
+| Kayıt | Sonuç |
+|---|---|
+| Quang Tri 1527-1545 | BEYANLI |
+| Sumbawa 1478-1623 | BEYANLI boşluk; 1623 VAR (Andaya) |
+| Lawas 1405-1905 | BEYANLI |
+| Kotabato 1942-1945 | VAR (Morton 29 Nisan; Smith 17 Nisan) |
+| Long Semado 1281-1405 | BEYANLI boşluk |
+| Malaka 1641-1795 | 1795 VAR; 1641 günü BEYANLI |
+| m-026420, 1777 | VAR |
+| m-030574, 1962 | BEYANLI çelişki |
+| m-026489, 1786 | BEYANLI (yalnız yıl) |
+| Belaga 1963 | VAR |
+| m-024941, 1511 | Yıl VAR; gün BEYANLI |
+| Ternate 1281-1663 | VAR |
+
+VAR 5 · BEYANLI 7 · BEYANSIZ 0 · YANLIŞ 0.

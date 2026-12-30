@@ -1281,11 +1281,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Dulkadırlı kuvvetleri, Ayas Savaşı'nda Memlük kumandanı Timurbay'ı yenilgiye uğrattı. Bu zafer, beyliğin Memlük baskısına karşı güçlü direniş gösterebildiği dönemlerden biriydi.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-008778","toprak":true,  taraflar:["dulkadir"], t:"1381-01-01", b:"Memlükler Maraş'ı ele geçirdi", tur:"toprak-kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["Maraş", "Memlük", "işgal", "konu-askeri"],
-  yer_id:"Maraş",
-  d:"Güçlü bir Memlük ordusu Dulkadır kuvvetlerini yenerek Maraş şehrini ele geçirdi. Şehir üç yıl boyunca Memlük idaresinde kaldı.",
-  kaynak:"kahramanmaras" },
 
 { kimlik:"m-008821","toprak":true,  taraflar:["dulkadir"], t:"1384-01-01", b:"Halil Bey Maraş'ı geri aldı", tur:"toprak-kazanc",
   onem:3, dunya:1, kapsam:"dis", etiket:["Maraş", "geri alma", "konu-askeri"],
@@ -1437,11 +1432,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Osmanlı'ya tâbi olan Şehsuvaroğlu Ali Bey, Yavuz Sultan Selim'in Memlüklere karşı yürüttüğü Mercidâbık Savaşı'na Osmanlı ordusu safında katıldı. Bu katılım, beyliğin Osmanlı'ya bağlılığının askerî bir kanıtıydı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-010644","toprak":true,  odak_yer:["Kahire"], taraflar:["dulkadir"], t:"1517-01-22", b:"Ali Bey Ridâniye Savaşı'na katıldı, Memlük Sultanlığı sona erdi", tur:"savas",
-  onem:3, dunya:5, kapsam:"dis", etiket:["Ridaniye", "Memlük", "Osmanlı", "konu-askeri"],
-  yer_id:"", kapsam_genis:true,
-  d:"Şehsuvaroğlu Ali Bey, Ridâniye Savaşı'nda da Osmanlı ordusuyla birlikte hareket etti. Bu savaşın ardından Memlük Sultanlığı tarihe karıştı ve Dulkadıroğulları'nın konumu tamamen Osmanlı'ya bağımlı hâle geldi.",
-  kaynak:"dulkadirogullari" },
 
 { kimlik:"m-010682","toprak":false,  odak_yer:["Hattuşa","Kırşehir"], taraflar:["dulkadir"], t:"1519-01-01", b:"Bozoklu Şeyh Celâl isyanının bastırılmasına katkı", tur:"isyan",
   onem:2, dunya:1, kapsam:"dis", etiket:["isyan", "Bozok", "Osmanlı hizmeti", "konu-isyan", "konu-din"],
@@ -1821,11 +1811,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yerli baronların yabancı (Latin) hanedana duyduğu güvensizlik yeniden patladı; II. Konstantin bir isyanda öldürüldü, yerine uzak akraba III. Konstantin geçti.",
   kaynak:"Bournoutian (2006); ikincil özetten derlendi", odak_kimlik:["kilikya-ermeni"], kapsam_genis:true },
 
-{ kimlik:"m-008719","toprak":true,  taraflar:["kilikya-ermeni"], t:"1375-04-01", gun:"Nisan 1375 (H. 776; gün kaynaklarda 12/13/16 Nisan diye ayrışır)", kesinlik:"ay", b:"Memlûk fethiyle krallık sona erdi", tur:"son",
-  onem:5, dunya:3, kapsam:"dis", etiket:["son", "Memluk", "Sis", "konu-siyasi"],
-  yer:"Sis (Kozan), Kadirli", yer_id:"",
-  d:"Memlûk Sultanlığı'nın son büyük seferi karşısında başkent Sis düştü ve son kral VI. Levon esir alındı; Kilikya Ermeni Krallığı 176 yıllık varlığının ardından tarihe karıştı. Kralın Kahire'deki esareti ve sonraki Avrupa'ya sürgünü bu çöküşün doğrudan sonucudur. Aynı tarihte elden çıkan diğer yerleşim: Kadirli.",
-  kaynak:"F. Akkuş Yiğit, «Memlûk-Ermeni Münâsebetleri», Gazi Akademik Bakış 8/16 (2015) s.201 (13 Nisan 1375) · G. Grigoryan Savary, «Armenian Colophons on the Takeover of Sis (1375)», Revue des Études Arméniennes 40 (2021) s.85-95 (Nisan 1375; kolofonlarda 12 ve 16 Nisan) · Bournoutian, A Concise History of the Armenian People (2006)", ic_not_d:"LAB19-2S-P2: Sis (Kozan) için TDV misis (yerleşim kaydındaki alıntı): «Memlükler 1375'te başşehir Sîs'i ele geçirip Kilikya Ermeni Krallığı'na son verdiler». Kadirli adıyla anılmaz; ABİ MERKEZ Sis (26 km), BEYANLI YAKLAŞIKLIK. #626: TDV (memlukler, misis) yalnız yıl (776/1375) verir; iki bağımsız akademik makale ay olarak Nisan 1375'te birleşir, günde ayrışır: ay hassasiyeti, 1375-04-01. H.776 = 12.06.1374 – 01.06.1375.", yer_kon:[37.4522,35.8283] },
 
 { taraflar: ["kibris-krallik"], kimlik:"m-008720","toprak":false,  t:"1375-06-01", b:"Kilikya Ermenilerinin Kıbrıs'a göçü", tur:"sosyal",
   onem:3, dunya:1, kapsam:"dis", etiket:["göç", "Kıbrıs", "diaspora", "konu-sosyal", "konu-demografi"],

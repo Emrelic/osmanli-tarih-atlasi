@@ -598,10 +598,10 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Serbedârî hükümdarı Yahyâ Kerrâbî, ordusu veba salgını yüzünden zayıflayan Toğa Timur ile önce istemeyerek bir barış yaptı, ardından onu karargâhında öldürttü (16 Zilkade 754 / 13 Aralık 1353). TDV'nin ifadesiyle 'Toğa Timur'un ölümüyle Cengiz Han soyundan gelenlerin bölgedeki saltanatı sona ermiş oldu.'", ic_not_d:"🔴 Yüz yıllık Moğol hânedan iddiası bir Şiî halk hareketinin elinde biter — İran fetretinin kapanış maddesi budur.",
   kaynak:"serbedariler" },
 
-{ taraflar: ["altinorda"], kimlik:"m-008514","toprak":true,  t:"1355-01-01", b:"Melik Eşref dönemi kapandı — Çobanlıların Azerbaycan hâkimiyeti sona erdi", gun:"1355", ic_not_gun:"1355 — yıl hassasiyeti · TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son",
+{ taraflar: ["altinorda"], kimlik:"m-008514","toprak":true,  t:"1357-01-01", b:"Melik Eşref dönemi kapandı — Çobanlıların Azerbaycan hâkimiyeti sona erdi", gun:"1357", ic_not_gun:"1357 — yıl hassasiyeti. TDV-UYGULA 30.12.2026: eski t 1355 (TDV `hasan-i-buzurg`); Iranica 'Chobanids' 758/1357 ve TDV `İran` (Melik Eşref'in ölümü 758/1357) ile 1357; Tebriz zinciri (m-588005) buna bağlı", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Tebriz",
-  d:"Hasan-ı Kûçek'in kardeşi Melik Eşref'in 1343'te başlayan Azerbaycan hâkimiyeti 1355'te sona erdi; Çobanlılar'ın on yedi yıllık Tebriz idaresi böylece kapandı.", ic_not_d:"TDV `tebriz` maddesi şehrin el değiştirme sırasını doğrudan veriyor: 'İlhanlılar'ın ardından Çobanlı, Altın Orda, Muzafferîler ve Celâyirliler'in hâkimiyetine girdi.' ⚠️ Melik Eşref'in sonu için TDV `hasan-i-buzurg` maddesi 1355'i veriyor; Altın Orda Hanı Cânî Beg'in Tebriz'e girişi için ayrı bir gün ARANMADI, bu dosyanın kapsamı dışındadır.",
+  d:"Hasan-ı Kûçek'in kardeşi Melik Eşref'in 1343'te başlayan Azerbaycan hâkimiyeti 1357'de Altın Orda hanı Canı Beg'in Tebriz'i almasıyla sona erdi; Çobanlılar'ın Tebriz idaresi böylece kapandı.", ic_not_d:"TDV `tebriz` maddesi şehrin el değiştirme sırasını doğrudan veriyor: 'İlhanlılar'ın ardından Çobanlı, Altın Orda, Muzafferîler ve Celâyirliler'in hâkimiyetine girdi.' ⚠️ Melik Eşref'in sonu için TDV `hasan-i-buzurg` maddesi 1355'i veriyor; Altın Orda Hanı Cânî Beg'in Tebriz'e girişi için ayrı bir gün ARANMADI, bu dosyanın kapsamı dışındadır.",
   kaynak:"hasan-i-buzurg" },
 
 // ═════════════════════════════════════════════════════════════════════

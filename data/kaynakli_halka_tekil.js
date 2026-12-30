@@ -4,7 +4,7 @@
 // 🔴 Yalnız kaynağın söylediği; atlas dönemi/günü dayanak DEĞİL (§4).
 window.KAYNAKLI_HALKA_TEKIL = [
 { id:"tk-malaka-tdv", yer:"Malaka", devlet:"portekiz",
-  f:"1511-08-10", t:"1641-01-01", kesinlik:{ f:"gun", t:"ay" },
+  f:"1511-08-24", t:"1641-01-01", kesinlik:{ f:"gun", t:"ay" },
   kaynak:{ ad:"TDV İslâm Ansiklopedisi, «Malaka» (İsmail Hakkı Göksoy, 2003)", slug:"malaka",
     alinti:"Malaka 10 Ağustos 1511 tarihinde Alfonso de Albuquerque tarafından ele geçirildi … Şehir 130 yıl Portekiz işgali altında kaldıktan sonra Ocak 1641'de Hollandalılar'ın eline geçti",
     gelenek:"TR" },

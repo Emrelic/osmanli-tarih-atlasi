@@ -29851,7 +29851,7 @@ window.SEHIR_TARIHCE_OSM = [
     "gun": "1838",
     "k": "kurulus",
     "b": "Mareşal Valée Rusicade harabesini Araplardan satın aldı; Philippeville kuruldu",
-    "kaynak": "EB1911 'Philippeville' (Wikisource)"
+    "kaynak": "Treccani, Enciclopedia Italiana, «Philippeville»: «venne fondata dai Francesi nel 1838, nel luogo dove già sorgeva la fenicia Rusicade», https://www.treccani.it/enciclopedia/philippeville_(Enciclopedia-Italiana)/ (30.12.2026 metni okundu; satın alma ayrıntısı bu kaynakta yok)"
    }
   ],
   "dikis_beyan": "Atlas 1281-01-01'i 'zeyyani' ile açıyor. EB1911'e göre şehir orta çağda iskândan çıktı ve 1838'de Fransızlarca yeniden kuruldu; bölge 1230'dan beri Hafsî (TDV KOSTANTİNE/HAFSÎLER) — Zeyyânî iddiası hem yerleşim hem bölge düzeyinde çelişkili. Atlas düzeltmesi önerisi: Skikda noktası 1838'den (cezayir-fransiz) başlamalı; Rusicade ayrı antik kayıt olabilir. Arandı: TDV (Skikda/Sikikde/Philippeville/Rusicade maddesi yok), Pleiades, EB1911.",

@@ -208,10 +208,6 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Ahmed el-Mücâhid 1530'da Fatagar ve Evfât bölgelerini ele geçirdi. Bir asır önce yıkılan İfat Emirliği'nin toprakları böylece müslüman idaresine döndü; fetih artık akın değil kalıcı ilhak niteliği kazandı.",
   kaynak:"TDV `ahmed-el-mucahid`: \"1530'da Fatagar ve Evfât bölgelerini ... ele geçirdi\"", odak_kimlik:["adal"], kapsam_genis:true },
 
-{ kimlik:"m-010889","toprak":true,  odak_yer:["Ankober","Addis"], taraflar:["adal"], t:"1531-01-01", b:"Davâro ve Şüve eyaletlerinin fethi", tur:"toprak", onem:5, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak","konu-askeri","konu-idari"],
-  d:"Ahmed el-Mücâhid 1531'de Davâro ve Şüve (Shoa) eyaletlerini aldı. Bu iki eyalet Habeş krallığının güney kanadını oluşturuyordu; kaybı, kralın başkentini savunmasız bıraktı.",
-  kaynak:"TDV `ahmed-el-mucahid`: \"1531'de Davâro ve Şüve (Shoa) eyaletlerini\"", odak_kimlik:["adal"], kapsam_genis:true },
 
 { kimlik:"m-010891","toprak":true,  taraflar:["adal"], t:"1531-01-02", b:"Başkent Aksum'un ele geçirilmesi", tur:"toprak", onem:5, dunya:3, kapsam:"dis", yer_id:"Aksum",
   etiket:["askeri","toprak","din","konu-askeri","konu-din"],
@@ -443,6 +439,16 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   etiket:["idari","askeri","konu-askeri","konu-idari"],
   d:"Özdemir Paşa'nın oğlu Osman Paşa Habeş eyaleti beylerbeyiliğine tayin edildi. Daha sonra Osmanlı sadrazamlığına kadar yükselecek olan Özdemiroğlu'nun askerî kariyeri bu eyalette başladı.",
   kaynak:"TDV `habes-eyaleti`: \"Özdemir Paşa'nın oğlu Osman Paşa Habeş eyaleti beylerbeyiliğine tayin edildi (1561)\" · TDV slug `osman-pasa-ozdemiroglu` CANLI", ic_not_kaynak:"(aranan `ozdemir-pasa` ÖLÜ çıktı)" },
+
+{ kimlik:"m-945101","toprak":true, taraflar:["adal","habesistan"], odak_yer:["Dese","Mekdelâ"], t:"1533-01-01", b:"Ahmed Gran'ın ordusu Amhara'yı ele geçirdi", tur:"toprak", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+  etiket:["toprak-kazanc","toprak-kayip","konu-askeri"],
+  d:"Adal ordusu 1533'te Amhara eyaletini ele geçirdi. İstila, 1543'te Wayna Daga yenilgisine kadar sürdü.",
+  kaynak:"Satarov, Habesh Eyalet (doktora tezi, St. Petersburg Devlet Üniv. 2024, disser.spbu.ru/files/2024/disser_en_satarov_andrei.pdf) s.46", ic_not:"Gün/ay yok; YYYY-01-01 beyanlı. Kaynak yerleşim adı vermez; odak Amhara eyaletini temsil eder." },
+
+{ kimlik:"m-945100","toprak":true, taraflar:["habesistan"], odak_yer:["Debârve"], t:"1561-01-01", b:"Habeşler Debârvâ'yı geri aldı", tur:"toprak", onem:3, dunya:1, kapsam:"dis", yer_id:"Debârve",
+  etiket:["toprak-kayip","konu-askeri"],
+  d:"Özdemir Paşa'nın 1560'ta Debârvâ'da ölümünden sonra Osmanlı kuvvetleri zayıfladı ve Habeş ordusu kasabayı geri aldı; Osmanlı yapıları yıkıldı. Osmanlılar Ocak 1562'de Debârvâ'ya döndü.",
+  kaynak:"Satarov, Habesh Eyalet (doktora tezi, St. Petersburg Devlet Üniv. 2024, disser.spbu.ru/files/2024/disser_en_satarov_andrei.pdf) s.59-60", ic_not:"Gün/ay yok: 1560 ölümünden sonra, Temmuz 1561 öncesi; YYYY-01-01 beyanlı." },
 
 { kimlik:"m-011396","toprak":true,  taraflar:["habesistan"], t:"1562-01-01", b:"Debârvâ ve çevresinin yeniden Osmanlı hâkimiyetine alınması", tur:"toprak", onem:3, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak","konu-askeri"],
@@ -1115,10 +1121,31 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Menelik'in güney seferleri sırasında Sidamo bölgesindeki krallıklar Etiyopya'ya katıldı. Bu genişleme, imparatorluğun nüfusunu ve tarım kaynaklarını iki katına çıkardı ve Adva'da Avrupa'ya direnecek malî gücü sağladı.",
   kaynak:"TDV'de MÜSTAKİL MADDE YOK · dayanak: Bahru Zewde, A History of Modern Ethiopia 1855-1974", ic_not_kaynak:"data/devletler.js `sidamo-kralliklari` künyesi (t: 1897-01-01)" },
 
-{ taraflar: ["kaffa-kralligi", "habesistan"], kimlik:"m-016544","toprak":true,  t:"1897-09-10", b:"Kaffa Krallığı'nın düşüşü — son kral Gaki Şeroço'nun esir alınması", tur:"yikilis", onem:5, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
+{ kimlik:"m-945105","toprak":true, taraflar:["habesistan","italya"], t:"1935-11-08", b:"İtalyan kuvvetleri Mekele'ye ulaştı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Mekelle",
+  etiket:["askeri","konu-askeri"],
+  d:"3 Kasım'da başlayan ileri harekâtla İtalyanlar 8 Kasım 1935'te Mekele hedefine ulaştı.",
+  kaynak:"Treccani, Enciclopedia Italiana, «Italo-etiopica, guerra» (treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/)" },
+{ kimlik:"m-945106","toprak":true, taraflar:["habesistan","italya"], t:"1936-01-20", b:"İtalyanlar Negele'yi aldı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Negele Borana",
+  etiket:["askeri","konu-askeri"],
+  d:"Güney cephesinde Graziani'nin kuvvetleri 20 Ocak 1936'da Borana merkezi Negele'ye ulaştı.",
+  kaynak:"Treccani, Enciclopedia Italiana, «Italo-etiopica, guerra» (treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/)" },
+{ kimlik:"m-945110","toprak":true, taraflar:["habesistan","italya"], t:"1936-05-08", b:"İtalyan kuvvetleri Harar'a girdi", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Harar",
+  etiket:["askeri","konu-askeri"],
+  d:"Graziani 8 Mayıs 1936'da Harar'a girdi; ertesi gün Dire Dava alındı.",
+  kaynak:"Treccani, Enciclopedia Italiana, «Italo-etiopica, guerra» (treccani.it/enciclopedia/guerra-italo-etiopica_(Enciclopedia-Italiana)/)" },
+{ kimlik:"m-945111","toprak":true, taraflar:["habesistan","italya"], t:"1941-03-17", b:"İngiliz Milletler Topluluğu kuvvetleri Cîcîga'ya girdi", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Cîcîga",
+  etiket:["askeri","konu-askeri"],
+  d:"Nijerya Tugayı öncüleri 17 Mart 1941'de Cîcîga'ya girdi.",
+  kaynak:"Playfair, The Mediterranean and Middle East, c.I b.22 (ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-22.html)" },
+{ kimlik:"m-945112","toprak":true, taraflar:["habesistan","italya"], t:"1941-03-26", b:"İngiliz Milletler Topluluğu kuvvetleri Harar'ı aldı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Harar",
+  etiket:["askeri","konu-askeri"],
+  d:"Açık şehir ilan edilen Harar 26 Mart 1941'de alındı.",
+  kaynak:"Playfair, The Mediterranean and Middle East, c.I b.22 (ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-22.html)" },
+
+{ taraflar: ["kaffa-kralligi", "habesistan"], kimlik:"m-016544","toprak":true,  t:"1897-10-01", b:"Kaffa Krallığı'nın düşüşü — son kral Gaki Şeroço'nun esir alınması", tur:"yikilis", onem:5, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
   etiket:["askeri","toprak-kayip","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Ras Wolde Giyorgis komutasındaki Habeş ordusu, beş asırlık Kaffa Krallığı'nın son kralı Gaki Şeroço'yu esir aldı ve ülke Etiyopya'ya katıldı. Güneybatı krallıklarının bağımsız varlığı böylece sona erdi; Menelik'in güney fetihleri tamamlandı.",
-  kaynak:"data/devletler.js `kaffa-kralligi` künyesi: \"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı\" · TDV'de MÜSTAKİL MADDE YOK · dayanak: Richard Pankhurst, The Ethiopian Borderlands (Red Sea Press, 1997)" },
+  kaynak:"DACB, 'Sherocho, Gaki' (dacb.org/stories/ethiopia/gaki-sherocho/, okundu 30.12.2026): \"Gaki Sherocho was captured and submitted, in October 1897\" · AY hassasiyeti; eski 09-10 dayanaksızdı · data/devletler.js `kaffa-kralligi` künyesi: \"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı\" · TDV'de MÜSTAKİL MADDE YOK · dayanak: Richard Pankhurst, The Ethiopian Borderlands (Red Sea Press, 1997)" },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. BUGANDA KRALLIĞI — 1300-1923
@@ -1196,10 +1223,10 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"1888'de tahttan indirilip sürgüne gönderilen Muvanga, iki yıl sonra hıristiyanların desteğiyle tekrar tahta oturdu. Bu darbe ve karşı darbe dizisi, sarayda müslüman, Protestan ve Katolik hizipleri arasındaki iktidar mücadelesinin doğrudan sonucudur.",
   kaynak:"TDV `uganda`: \"1888'de tahttan indirilip sürgüne gönderilen Muvanga iki yıl sonra hıristiyanların desteğiyle tekrar tahta oturdu\"" },
 
-{ kimlik:"m-016413","toprak":true,  taraflar:["buganda"], t:"1890-01-02", b:"Almanya-İngiltere antlaşması ile Doğu Afrika'nın paylaşılması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"Zanzibar (Zengibar)",
+{ kimlik:"m-016413","toprak":true,  taraflar:["buganda"], t:"1890-07-01", b:"Almanya-İngiltere antlaşması ile Doğu Afrika'nın paylaşılması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"Zanzibar (Zengibar)",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Almanya ile İngiltere, Afrika'nın doğu sahillerini aralarında paylaşma konusunu ilk defa 1890 yılında bir anlaşma ile gündeme getirdiler. Helgoland-Zengibar Antlaşması olarak bilinen bu düzenleme, Uganda'yı İngiliz, Tanganyika'yı Alman nüfuz bölgesine bıraktı ve Zengibar'ı İngiliz himayesine soktu.",
-  kaynak:"TDV `uganda`: \"Almanya ile İngiltere, Afrika'nın doğu sahillerini aralarında paylaşma konusunu ilk defa 1890 yılında bir anlaşma ile gündeme getirdiler\" · TDV `zengibar`: 1890: Helgoland-Zanzibar Antlaşması İngiliz himayesini kurar" },
+  kaynak:"İngiliz-Alman Antlaşması metni, «Berlin, July 1, 1890» — GHI, German History in Documents and Images (germanhistorydocs.org (30 Aralık 2026'da okundu)) · TDV `uganda`: \"Almanya ile İngiltere, Afrika'nın doğu sahillerini aralarında paylaşma konusunu ilk defa 1890 yılında bir anlaşma ile gündeme getirdiler\" · TDV `zengibar`: 1890: Helgoland-Zanzibar Antlaşması İngiliz himayesini kurar" },
 
 { kimlik:"m-016448","toprak":true,  taraflar:["buganda"], t:"1892-01-01", b:"Buganda'da Katolik-Protestan iç savaşı ve İngiliz sömürgeciliğinin başlaması", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Mengo (Buganda)",
   etiket:["din","askeri","isyan","konu-askeri","konu-isyan","konu-din"],

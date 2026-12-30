@@ -53,20 +53,12 @@ window.KRONOLOJI_ATINA_DUKALIGI = [
   d:"de la Roche hanedanının erkek kolu tükenince dukalık, evlilik yoluyla Brienne ailesine geçti ve Gautier V duka oldu. Yeni duka, kuzeydeki Epir ve Tesalya güçlerine karşı genişleme siyaseti güttü. Bu siyaset onu üç yıl sonra Katalan Kumpanyası'nı kiralamaya götürecektir.",
   kaynak:"Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975) · Lock, The Franks in the Aegean · gün yaklaşıktır" },
 
-{ kimlik:"m-007998","toprak":true,  t:"1311-03-15", b:"Katalanlar Atina Düklüğü'nü ele geçirdi", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Livadya",
-  etiket:["askeri","toprak-kayip","hanedan","konu-askeri","konu-hanedan"],
-  d:"Halmyros (Kifisos) Savaşı'nda Katalan Kumpanyası, kendisini ücretini ödemeden dağıtmak isteyen Duka Gautier V'in ordusunu imha etti; duka ve Frank şövalyelerin neredeyse tamamı öldü. Bataklık araziye çekilen ağır süvarinin kırılması, Orta Çağ'ın en kesin taktik derslerinden biridir. Burgonya-Fransız Atina Dukalığı 106 yıl sonra sona erdi ve yerine Katalan idaresi kuruldu.",
-  kaynak:"Kenneth M. Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975) · Lock, The Franks in the Aegean · `dunya:2` ve başlık", ic_not_kaynak:"`data/kronoloji_bizans.js` ile BİREBİR aynı, denetimin 8. dalı için hizalandı" },
 
 { kimlik:"m-008750","toprak":true,  t:"1379-01-01", b:"Navarra Kumpanyası'nın Tebai'yi alması", tur:"savas", onem:4, dunya:1, kapsam:"dis", yer_id:"İstefe (Tebai)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Bir başka paralı asker topluluğu olan Navarra Kumpanyası, Katalanlar'ın elindeki idarî merkez Tebai'yi ele geçirdi. Dukalığın ağırlık merkezi böylece Atina'ya kaydı. Yunanistan'ın bir paralı asker şirketinden ötekine el değiştirmesi, 14. yüzyıl Latin Yunanistan'ının çürümesinin özeti sayılır.",
   kaynak:"Setton, Catalan Domination of Athens 1311-1388 · gün bilinmiyor" },
 
-{ kimlik:"m-008886","toprak":true,  t:"1388-05-02", b:"Nerio Acciaiuoli'nin Atina'yı alması — Floransa devrinin başlaması", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Atina",
-  etiket:["toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
-  d:"Floransalı bankacı ailesinden Korinthos derebeyi Nerio Acciaiuoli, uzun bir kuşatmanın ardından Akropolis'i teslim aldı ve Katalan hâkimiyeti Atina'da sona erdi. Yeni efendi bir şövalye değil bir tüccar-bankacı ailesindendi ve bu, Latin Yunanistan'ın son devrinin karakterini belirledi. Nerio, 1394'te papalıktan duka unvanını da aldı.",
-  kaynak:"TDV `atina`: \"1387’de ise çevresindeki Attikê bölgesiyle birlikte Floransalı Korinthos (Gördüs) derebeyi Nerio Acciajuoli tarafından ele geçirildi.\" · Setton, Catalan Domination of Athens 1311-1388 (doğrulanmadı) · BEYAN — ÇELİŞKİ: kullanılan gün 1388-05-02 (Setton: Akropolis'in teslimi) · kullanılmayan kaynaklı yıl 1387 (TDV) · neden: TDV alt şehir/Akropolis ayrımı yapmıyor; iki kaynak iki yıl veriyor, tek seçilmez (§4 ⑥) · önceki \"1387: …\" tırnağı TDV cümlesinin birebir hâli değildi, düzeltildi; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1388-01-01 yazılıydı, kaynaksız (yıl hassasiyeti)" },
 
 { kimlik:"m-008982","toprak":false,  t:"1394-09-25", b:"Nerio I'in ölümü ve Partenon'un gümüşlerinin vasiyeti", tur:"olum", onem:4, dunya:1, kapsam:"ic", yer_id:"Atina",
   etiket:["siyaset","din","konu-siyasi","konu-kisiler","konu-din"],

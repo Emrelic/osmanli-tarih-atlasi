@@ -26,13 +26,6 @@
 
 window.KRONOLOJI_COK_ANADOLU2 = [
 
-{ kimlik:"m-007872","toprak":true,  t:"1300-01-01", devlet:"germiyan", devletler:["germiyan"],
-  b:"Germiyanoğulları Yâkub Bey idaresinde bağımsızlaştı", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi"],
-  yer_id:"Kütahya", gun:"'1300 yıllarında' (TDV germiyanogullari) — gün ve kesin yıl yok",
-  d:"Kütahya merkezli Germiyan Türkmenleri, Selçuklu hâkimiyetini tanıdıkları uzun bir uç beyliği döneminden sonra Yâkub Bey zamanında bağımsız bir beylik hâline geldi. Yâkub Bey devri (1300-1340) beyliğin en güçlü dönemidir; kaynaklar hâkim olduğu toprakları 'Yâkub-ili' diye anar.",
-  ic_not_d:"Harita aynı gün Alaşehir, Emet, Simav, Sivrihisar, Tavşanlı, Uşak ve Kütahya'yı selcuklu→germiyan çeviriyor (yıl temsilî). Künye germiyan f:1300-01-01 aynı yıl hassasiyetini taşıyor.",
-  kaynak:"TDV germiyanogullari ('Beyliğin ilk müstakil idarecisi olan Yâkub Bey devri (1300-1340) Germiyanoğulları'nın en güçlü dönemini oluşturur'; '1300 yıllarında bağımsızlığını kazandığı anlaşılan Yâkub Bey')" },
 
 { kimlik:"m-008276","toprak":true,  t:"1338-01-01", devlet:"dulkadir", devletler:["dulkadir","eretna"],
   b:"Dulkadiroğulları Karaca Bey Darende'yi Eretna Beyliği'nden aldı", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
