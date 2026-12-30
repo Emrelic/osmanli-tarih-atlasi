@@ -3335,3 +3335,15 @@ ARANDI, BULUNAMADI (gün teyidi; okunmayanlar ayrı: B-UMIT3012-PARCA ve maddeni
 - [ ] data/olaylar_ek5.js (17): m-010620, m-009879, m-010671, m-012500, m-013110, m-015122, m-010710, m-011458, m-013425, m-007923, m-008165, m-007924, m-010000, m-010060, m-010094, m-007581, m-008871
 - [ ] data/devletler.js: kimliksiz 1 satırda "bulunamadı" notu var (maddenin ic_not'una bakılır).
 - [ ] data/yerlesimler.js: kimliksiz 3 satırda "bulunamadı" notu var (maddenin ic_not'una bakılır).
+
+## B-TAKILI-3012-680 (30.12.2026)
+- #680: Laon, Mons, Namur 1914-18 Alman işgali yazılmadı. Laon giriş günü (2.09.1914) akademik metinde okunmadı; Namur boşaltma günü bulunamadı; Mons için 1914-1918-online açılmadı (30 sn yanıtsız), Canadian Encyclopedia metni gelmedi.
+- #680: Koblenz (12.12.1918 ABD, Schlemmer/LVR okundu; devir ve bitiş günü okunmadı), Aachen (Belçika/Fransa, gün çelişik), Trier, Bonn yazılmadı.
+- #680: Köln bitişi 26.01.1926 (LVR Zeittafel okundu); 31.01.1926 yalnız arama özetinde görüldü, okunmadı.
+- #644, #646: kalan yerler bu turda denenmedi.
+
+## B-TAKILI-3012 (30.12.2026, ek tur)
+- #644 Süveyş: M. Abd el-Raziq, J. Marchand, C. Somaglino (MOM Éditions, books.openedition.org/momeditions/16361) okundu: el-Kulzum 11. yy'da geriledi, Eyyûbî seramiği var. 1243 sahibini söyleyen cümle yok; veri değişmedi.
+- #644 Feremâ: Treccani (Pelusio) Arap fethinden sonra tam terk diyor; arama özetleri 9.-12. yy arasında çelişiyor (okunmadı). Yerin 1243'te varlığı belirsiz; veri değişmedi.
+- #646 Kruja, Silistre, Tutrakan, Hırsova, Maçin, Lofça, Semendire, Ćuprija: arandı, 1243 sahibini veren okunmuş akademik metin bulunamadı. Treccani Silistra, Kruja, Lovec sayfaları metin vermedi (okunmadı). Semendire/Ćuprija yöresinde 1240'ların sahibi arama özetine göre tartışmalı (Madgearu, The Asanids; okunmadı).
+- #525: p525-fr-mrt geri eklendi; denetle koşmadı, kapıda ölçülecek.
