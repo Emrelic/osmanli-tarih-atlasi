@@ -51,7 +51,7 @@ Toplam 374/725 kare. Kalan 339 maddenin haritası bakılmayı bekliyor: ispanya 
 
 Müslüman Menorka emirliği (1287'ye kadar), Lara Albarracín beyliği (1284'e kadar), Tapınak Şövalyeleri Tartus (1289-1291), Pallars Sobirà kontluğu (1281-1488), Habsburg davacısı III. Karl'ın İspanya krallığı (1705-1715; bugün Avusturya rengiyle).
 
-- MOTOR LİSTESİ: Vattâsîler (Fas, 1465 sonrası) için ayrı künye ve renk yok; Merînî künyesiyle gösteriliyor.
+Vattâsîler (Fas, 1471-1549) için ayrı künye ve renk yok; Merînî rengiyle, kendi adıyla gösteriliyor.
 
 ## Çeviri isteyen maddeler
 
@@ -118,7 +118,7 @@ Aynı olayın iki maddesinden sınır dosyasında sayılan kaldı; silinenin kay
 | C Tanca 1471-08-24'te Portekiz değil | HATA DEĞİL (harita), madde GERÇEK | Tanca 28 Ağustos'ta geçti (m-009965), Arzila 24 Ağustos'ta (m-009964). İki şehri tek güne yazan m-038629 silindi. |
 | D kamera: Toro, Mossel Bay, Büyük Balık | ESKİ YAYIN | m-010020'nin odağı Zamora; m-010176 ve m-010177'ye konum 3205352a7 ile girmiş. |
 | E Toro iki maddede | GERÇEK, düzeltildi | m-038636 silindi, m-010020 kaldı. |
-| F 1465 sonrası Merînîler adı | ESKİ YAYIN | Künyenin adı dalda «Merînî ve Vattâsî Fas Krallığı». Ayrı Vattâsî künyesi yok (MOTOR LİSTESİ). |
+| F 1465 sonrası Merînîler adı | GERÇEK, düzeltildi | Etiket renkler.py'deki «Merînîler (Fas)» adından geliyordu. Künyeye `ad_donem` eklendi: 1465-1471 genel ad, 1471-1549 «Vattâsîler» (García-Arenal, BSOAS 1978: yalnız dipnotları okundu; Treccani). Koşu gerekmez, yayınla görünür. m-009874 Tanca'nın alınışını 1465'e koyuyordu, çıkarıldı. |
 
 - `arac/gezi_goruntu.mjs`: yayında olmayan madde için artık kare çekilmiyor, listede "MADDE YOK" kalıyor.
 
