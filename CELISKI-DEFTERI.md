@@ -2730,3 +2730,4 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 - Namur 1914 (#680): 21 Ağustos (OpenEdition Septentrion) bombardımanın başıdır; 23 Ağustos kentin düşüşüdür (Edmonds 1914 I s. 35-36; Belçika Genelkurmayı bl. IV). Seçilen 23 Ağustos. KAPANDI.
 - 's-Hertogenbosch 1944 (#676): Stacey s. 390 giriş 24 Ekim, MacDonald (Siegfried Line) taarruzdan iki gün sonra · belediye 27 Ekim (temizliğin sonu). Seçilen 24 Ekim. KAPANDI.
 - Brezno 1945 (#507): Rýzner 1955 ve Duţu 1998 31 Ocak · Vojenské rozhledy 1955/2'deki iki başka yazı 30 Ocak. 31 Ocak kaldı. Üçüncü bağımsız kaynak aranmadı. AÇIK.
+- Ç-BIRLESIK10-3112-1, Tesalya’nın Sırplarca alınışı: Miller 1908 (s. 280) 1349 · Fine 1987 (s. 320) ve Jireček 1911 (s. 394-395) Kasım 1348. HAKEMLİ KARAR (31.12.2026, Fable; denetim/DENETIM-BIRLESIK10-3112.md): 1348, yıl düzeyi. Devamı: 1356 Epir, 1359 Simeon Uroş, 1373 yerel beyler, 1382 Bizans metbûluğu, 1394 Osmanlı. KAPANDI.
