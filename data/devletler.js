@@ -2391,7 +2391,7 @@ window.DEVLETLER = [
 },
 { id:"teke", ad:"Tekeoğulları", tur:"beylik", bolge:"anadolu",
   f:"1321-01-01", t:"1423-02-09", ic_not_f:"ÇELİŞKİ-1113 BEYLİKLER: 1321 kuruluş yılı olarak kaynaksız. S. Kofoğlu, SEMA 4/4 (2019) s.27-48: Antalya'nın alınışı 708/1308 ya da (medrese kitabesine göre) 719/1319, Dündar Bey'in alışı 1316-1318 civarı; 1321 yalnız Takvimü'l-Büldan'ın yazılışı (terminus ante quem). TDV 1308-1319 aralığı. f yıl düzeyinde kaldı, kuruluş ≤1319 [kesinlik: aralık 1308-1319].", baskent:"Antalya", harita:"teke",
-  ozet:"Hamîdoğulları'ndan ayrılarak Antalya'da kurulan denizci beylik (hanedan ömrü, iki dönem); 1392'de Osmanlı'ya katıldı. 1402'den sonra son bey Osman Çelebi, Karamanoğulları'nın nüfuzu altında İstanos'ta (Korkuteli) oturdu; Hamza Bey'in baskınında öldürüldü ve 1423'te Teke ili bütünüyle Osmanlı'ya geçti.",
+  ozet:"Hamîdoğulları'ndan ayrılarak Antalya'da kurulan denizci beylik (hanedan ömrü, iki dönem); 1392'de Osmanlı'ya katıldı. 1402'den sonra son bey Osman Çelebi, Karamanoğulları'na geçen Teke ilinde, İstanos'ta (Korkuteli) oturdu; Hamza Bey'in baskınında öldürüldü ve 1423'te Teke ili bütünüyle Osmanlı'ya geçti.",
   kaynak:"tekeogullari",
   kronoloji:[
     { kimlik:"m-023755", odak_yer:["Antalya"], t:"1321-01-01", tur:"kurulus", b:"Antalya yöresi Hamîdoğullarının Teke kolunda (kolun başlangıç yılı kesin değil)" },
@@ -2693,7 +2693,7 @@ window.DEVLETLER = [
   kaynak:"trabzon",
   kronoloji:[
     { kimlik:"m-022974", odak_yer:["Trabzon"], t:"1204-01-01", tur:"kurulus", b:"Aleksios Komnenos, Gürcü Kraliçesi Tamar'ın desteğiyle Trabzon'da bağımsız Rum devletini kurdu" },
-    { kimlik:"m-023056", odak_yer:["Trabzon","Sinop"], t:"1214-05-20", tur:"toprak-kayip", b:"Anadolu Selçuklu Sultanı I. İzzeddin Keykâvus Sinop'u aldı (611/1214, hicrî yıl başı); Trabzon batı topraklarını yitirdi ve 1243'e kadar Selçuklu tâbiliği sürdü.", kaynak:"TDV İslâm Ansiklopedisi, PERVÂNEOĞULLARI, https://islamansiklopedisi.org.tr/pervaneogullari; TDV, TRABZON, https://islamansiklopedisi.org.tr/trabzon" },
+    { kimlik:"m-023056", odak_yer:["Trabzon","Sinop"], t:"1214-11-02", kesinlik:"gun", ic_not_t:"26 Cemâziyelâhir 611 / 2 Kasım 1214 (TDV sinop; depodaki alıntı, bugün açılmadı); önceki gün hicrî yılın başıydı · GEZI-BEYLIK-3012", tur:"toprak-kayip", b:"Anadolu Selçuklu Sultanı I. İzzeddin Keykâvus Sinop'u aldı; Trabzon batı topraklarını yitirdi ve 1243'e kadar Selçuklu tâbiliği sürdü.", kaynak:"TDV İslâm Ansiklopedisi, PERVÂNEOĞULLARI, https://islamansiklopedisi.org.tr/pervaneogullari; TDV, TRABZON, https://islamansiklopedisi.org.tr/trabzon" },
     { kimlik:"m-023128", odak_yer:["Trabzon"], t:"1228-01-01", tur:"savas", b:"Gıyâseddin Keyhusrev Trabzon'u kuşattı; kuşatma başarısız oldu, kendisi esir düştü ve bir anlaşmayla serbest bırakıldı (625).", kaynak:"TDV İslâm Ansiklopedisi, TRABZON, https://islamansiklopedisi.org.tr/trabzon" },
     { kimlik:"m-023231", odak_yer:["Trabzon"], t:"1243-01-01", tur:"vassal", b:"Moğol üstünlüğü kabul edildi; Trabzon 1243'ten itibaren Moğollara tâbi oldu.", kaynak:"TDV İslâm Ansiklopedisi, TRABZON, https://islamansiklopedisi.org.tr/trabzon ; Bekir Sarıyıldız, «XIII. ve XIV. Yüzyıllarda Trabzon Rum Devleti'nin Batı Sınırları», Karadeniz İncelemeleri Dergisi 32 (2022), s.463, https://dergipark.org.tr/tr/download/article-file/2374207 — «Komnenosların da Moğol hâkimiyetini kabul ettiği 1243 yılında»", ic_not:"R5b (10 Aralık 2026): Vikipedi dayanağı çıkarıldı. TDV maddesi bu turda yeniden okunamadı (403)." },
     { kimlik:"m-023363", odak_yer:["Trabzon","Sinop"], t:"1266-01-01", tur:"toprak-kayip", b:"Muînüddin Süleyman Pervâne, Abaka'nın izniyle yaklaşık bir yıl süren kuşatmadan sonra Sinop'u aldı; şehir 1259'da Trabzon yönetimine dönmüştü (664/1266).", kaynak:"TDV İslâm Ansiklopedisi, PERVÂNEOĞULLARI, https://islamansiklopedisi.org.tr/pervaneogullari" },
@@ -2705,7 +2705,7 @@ window.DEVLETLER = [
     { kimlik:"m-024298", odak_yer:["Trabzon"], t:"1402-01-01", tur:"vassal", b:"Trabzon Timur'un hâkimiyetini kabul etti.", kaynak:"TDV İslâm Ansiklopedisi, TRABZON, https://islamansiklopedisi.org.tr/trabzon" },
     { kimlik:"m-024517", odak_yer:["Trabzon"], t:"1442-01-01", tur:"savas", b:"II. Murad'ın donanması Trabzon'a ulaşıp bölgeyi yağmaladı.", kaynak:"TDV İslâm Ansiklopedisi, TRABZON, https://islamansiklopedisi.org.tr/trabzon" },
     { kimlik:"m-024629", odak_yer:["Trabzon"], t:"1461-01-01", tur:"antlasma", b:"Akkoyunlu Uzun Hasan ile evlilik ittifakı (Despina Hatun) üzerinden Osmanlı'ya karşı destek arandı" },
-    { kimlik:"m-024630", odak_yer:["İstanbul"], t:"1461-08-15", tur:"son", b:"Fatih'in kuşatmasıyla teslim oldu; İmparator David Komnenos ailesiyle İstanbul'a sürüldü — Bizans mirasının son parçası", ic_not_b:"eski b: Fatih'in kuşatmasıyla teslim oldu; İmparator David Komnenos ailesiyle İstanbul'a sürüldü — Bizans mirasının son parçası (bkz. [[bizans]])" }
+    { kimlik:"m-024630", odak_yer:["Trabzon"], t:"1461-08-15", tur:"son", b:"Fatih'in kuşatmasıyla teslim oldu; İmparator David Komnenos ailesiyle İstanbul'a sürüldü — Bizans mirasının son parçası", ic_not_b:"eski b: Fatih'in kuşatmasıyla teslim oldu; İmparator David Komnenos ailesiyle İstanbul'a sürüldü — Bizans mirasının son parçası (bkz. [[bizans]])" }
   ]
 },
 { id:"zend", ad:"Zend Hanedanı (İran)", tur:"devlet", bolge:"iran", harita:"zend",
