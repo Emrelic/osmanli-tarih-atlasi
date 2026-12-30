@@ -2647,8 +2647,8 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
    arada haritanın üstünde ince bir ilerleme çizgisi akar (metinsiz). */
 .atlamada .maplibregl-marker { opacity: 0 !important; transition: none !important; }
 .atlamada::after {
-  content: ""; position: absolute; left: 0; top: 0; width: 30%; height: 3px; z-index: 5;
-  background: #d9a441; pointer-events: none; animation: atlama-akis 1s linear infinite;
+  content: ""; position: absolute; left: 0; top: 0; width: 30%; height: 4px; z-index: 5;
+  background: #c1121f; pointer-events: none; animation: atlama-akis 1s linear infinite;
 }
 @keyframes atlama-akis { from { transform: translateX(-100%); } to { transform: translateX(334%); } }
 

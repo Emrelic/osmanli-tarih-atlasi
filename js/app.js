@@ -2115,7 +2115,8 @@ var ATLAMA_RENK = ["devlet", "osmanli", "vassal", "himaye", "imparatorluk", "ser
   "dolgu", "isgal", "isyan", "devir", "rotus"];
 var ATLAMA_CIZGI = ["devlet-kenar", "osmanli-kenar", "imparatorluk-kenar", "himaye-hat",
   "paylasim-hat", "vassal-ic", "d-sinir-hat", "hukuki-sinir-dolgu", "hukuki-sinir-hat",
-  "hukuki-sinir-nokta", "rotus-cizim", "seferler", "koridor-yol", "koridor-kenar", "koridor-dugum"];
+  "hukuki-sinir-nokta", "rotus-cizim", "seferler", "koridor-yol", "koridor-kenar", "koridor-dugum",
+  "antlasma-fark", "bolge-parlama", "sefer-anim"];
 var _atlama = null;             // { bas, yil, adim, gizli: { kaynak: 1 }, renkHazir, borc }
 function _atlamaBoyaciSar() {
   var b = harita.painter;
