@@ -478,7 +478,7 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Bethlen, Bohemyalı Protestan isyancılarla ittifak kurarak Habsburg topraklarına saldırdı ve kısa süreliğine Macaristan Kralı unvanını da aldı; sefer Erdel'i Otuz Yıl Savaşları'nın Protestan cephesinin doğu kanadı hâline getirdi.",
   kaynak:"akademik: Kontler (2002), s. 158", yer_id:"Erdel (Kaloşvar)" },
 
-{ kimlik:"m-012206","toprak":true,  t:"1621-12-31", devletler:["erdel","habsburg"], b:"Nikolsburg Barışı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
+{ odak_yer:["Kassa (Košice)"], kimlik:"m-012206","toprak":true,  t:"1621-12-31", devletler:["erdel","habsburg"], b:"Nikolsburg Barışı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"",
   d:"Bethlen, Macaristan Kralı unvanından vazgeçmesi karşılığında yedi Kuzey-Doğu Macaristan ilini (megye) Erdel'e katma hakkı kazandı; barış Erdel'in toprak genişliğinin zirvesini temsil eder.",

@@ -118,7 +118,7 @@ window.KRONOLOJI_HABSBURG_A = [
   ic_not:"Gün kaynakta aynen var. Jülyen günü." },
 { taraflar: ["habsburg"], kimlik:"m-038751","toprak":false,  t:"1576-10-12", b:"II. Maximilian öldü", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis", bolge:3,
   etiket:["hanedan","habsburg"], yer_id:"",
-  d:"II. Maximilian, 1575 Aralık'ında bir fraksiyon tarafından seçilmişti (Regensburg Diyeti); ölüm döşeğinde son ayini kabul etmeyi reddederek öldü; yerine oğlu II. Rudolf geçti.",
+  d:"II. Maximilian 1575 Aralık'ında bir hizip tarafından Lehistan kralı seçilmişti. Ertesi yıl Regensburg Diyeti sırasında, ölüm döşeğinde son ayini kabul etmeyi reddederek öldü; yerine oğlu II. Rudolf geçti.",
   kaynak:"V. Press, «Maximilian II.», NDB 16 (1990), s.471-475: «† 12.10.1576 Regensburg», https://www.deutsche-biographie.de/sfz59365.html (30.12.2026 metni okundu)",
   ic_not:"Gün kaynakta aynen var. Jülyen günü." },
 { taraflar: ["habsburg"], kimlik:"m-038769","toprak":false,  t:"1608-11-16", b:"Matthias Macaristan kralı seçildi", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis", bolge:4,

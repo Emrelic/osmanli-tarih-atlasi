@@ -21,3 +21,8 @@ Ege-Venedik adaları (veri değiştirilmedi; deniz-komsu-3012'ye):
 - 032 · 27 Eylül 1669 karesinde madde yok.
 
 Açık (şüpheli, değiştirilmedi): 003 ve 028 kamera geniş; 030-032 ilgisiz gezi çizgileri (gezgin katmanı).
+
+## Habsburg 001-023
+Düzeltildi: 011 cümlede seçildiği taht yoktu (Lehistan) · 002 başlıkta ham tarih · 008/010/020 kamera.
+Açık: 002-005 ve m-025069/025070/010818/010819/010820 aynı olay (1526-10-23), birleştirme koordinatör kararı ister · 007, 009 karede madde yok · 018 taç günü, 023 yer tutucu gün (şüpheli).
+
