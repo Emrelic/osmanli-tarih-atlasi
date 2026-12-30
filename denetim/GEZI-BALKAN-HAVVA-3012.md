@@ -21,3 +21,11 @@ Yalnız bulgular; düzeltilmeyenler burada durur.
 - Kule (Turnu Măgurele) peteği (Romanya) Tuna'nın güneyine taşıyor (1878-1908 bütün karelerde Niğbolu-Ziştovi arasında); petek/nehir kırpması, veri hatası değil.
 - 1870-03-11 (Eksarhlık) ve 1878-07-13#1 (yer bağsız) kameraları Bulgaristan'ı ortalamıyor.
 - bulgar-carligi: ilk çekimde site ODAK_AYARLA hatası verdi (16 kare geçersiz); yeniden çekildi.
+
+## Bulgaristan Krallığı
+
+- Sırbistan'ın 1915-1918 işgali (Avusturya-Macaristan / Bulgaristan) haritada yok: Belgrad, Niş, Kragujevac, Valjevo, Priştine, Manastır kayıtlarında 1915-1918 isg yok; yalnız Üsküp var. "Sırbistan işgal altına girdi" (1915-11-26) gününde harita düz Sırp boyalı.
+- Kırcaali: 1913-05-30 (Londra) - 07-14 arası düz Osmanlı kırmızısı, çevresi Bulgar (d: 1913-09-29'a, isg 05-30'da bitiyor); Midye-Enez hattının batısındaki komşularla tutarsız.
+- 1915-09-06 ve 10-14 karelerinde Dimetoka Osmanlı görünüyor; veride 1915-09-06'dan Bulgar (bayatlık olabilir, sonraki koşuda bakılmalı).
+- "Balkan Savaşları'na giriş" maddeleri 1912-10-08 (iki kayıt) ve 10-18'de; Bulgaristan'ın savaşa girişi 17-18 Ekim — 10-08 kayıtları gün/mükerrer adayı.
+- Mükerrer adayları: 1908-10-05 (5 madde), 1913-05-30 (3), 1913-08-10 (5), 1918-10-03 (2).
