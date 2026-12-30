@@ -2862,3 +2862,8 @@ TDV «Van» ve Koç Çiftçi 2022, s. 1154 (okundu): 2 Nisan 1918 · Selvi (TÜB
 
 - Ç-DUZELT-KIRIM-3112-1, Artvin’in Osmanlı’ya geçişi: atlas 1551 (İskender Paşa seferi; TDV çıldır-eyaleti yalnız Ardanuç ve Ardahan’ı sayar) · TDV gurcistan 1549 (Kara Ahmed Paşa, Artvin adıyla). Seçilen: 1549, yıl düzeyi. KAPANDI.
 - Ç-DUZELT-KIRIM-3112-2, Saray’ın 1502’de tahribi: TDV kirim (Mengli Giray şehri tahrip etti) ve Başer 2019 · İ. Vásáry 2014, s.337 (tahribat yok; dayandığı L. Collins 1991, s.369-370 okunmadı). Atlas metni TDV’de kaldı. Savaşın ayı ayrı konu ve çelişkisiz: Haziran 1502 (Bityukov 2025). AÇIK.
+## Ç-RAHOVA-1877 — Rahova'nın Romenlerce alındığı gün (30 Aralık 2026, DUZELT-OSMANLI14-3112)
+Greene (1879), s. 298 (okundu): 19 Kasım · Văcărescu (1887), IX. kitap (okundu): hücum 7/19 Kasım, alınış 9/21 Kasım · Maurice (1905, okundu): 21 Kasım · Revista de Istorie Militară 1-2/2023 (okundu): 9/21 Kasım. KARAR: 21 Kasım 1877; 19 Kasım hücumun ilk günüdür. DURUM: KAPALI.
+
+## Ç-UMIT-GUN-1916-09-17 EKİ — Tâif'in teslim günü (30 Aralık 2026, DUZELT-OSMANLI14-3112)
+Denetim «tek kaynak» dedi; üç makale yeniden açıldı. AAMD 2022: 22 Eylül (dipnotsuz) · Erickson, BJMH: 22 Eylül; İngiliz resmî harp tarihine (MacMunn-Falls, s. 226-227) ve Türk resmî harp tarihine (Erkal) dayanır, TDV'den bağımsızdır · Bostancı 2014: 22 Eylül, fakat dipnotu TDV «Fahreddin Paşa» maddesidir (Yatak), bağımsız sayılmaz. KARAR DEĞİŞMEDİ: 22 Eylül 1916. DURUM: KAPALI.
