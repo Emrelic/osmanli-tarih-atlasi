@@ -3209,3 +3209,9 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - [ ] B-BIRLESIK-KUR-3012: kuruluş yılı kaynaksız, `kur:` yalnız görünme alt sınırı: Sukabumi 1813 (Patanjala 9/3, 2017 okunamadı, 403), Tasikmalaya 1901 (Falah, 1820-1942 tarihçesi okunamadı, 403), Hayraw 1794 (kaynak bulunamadı). Betar'ın 16. yy tahrir tanığı (Hütteroth-Abdulfattah) okunamadı; IPCC raporuna dayanıyor.
 - [ ] B-BIRLESIK-ISG-OSMANLI-3012: `isg:` içinde `d:"osmanli"` taşıyan 11 nokta (Teselya 1897-98, İran 1916-18) doğru boyanmayacak: uret_petek.py `isg:`i okumaz (taban rengi yasal sahibindir); uret_devirler.py örtü üretir ama renkler.py BOYALAR'da `osmanli` yok ⇒ şerit gri (#888888), alt şerit de Osmanlı tâbi tonu olur (yerleşimde d:/v: yok). Yayındaki data/devirler.js'te `osmanli` örtüsü 0. Öneri: uret_devirler.py'de osmanli rengi #8e0b22, sahip şeridi `s:` sahibinin rengi; kod işi, koşu makinesi.
 - [ ] B-BIRLESIK-BIHAC-3012: Bihaç'ın işgali yerleşimde 19 Eylül 1878 (K.K. Kriegs-Archiv 1879), m-016174'te 18 Eylül (TDV bihac). Üçüncü bağımsız kaynak okunmadı; ±30 gün eşleşmesi bozulmuyor.
+
+## B-TAKILI-3012-680 (30.12.2026)
+- #680: Laon, Mons, Namur 1914-18 Alman işgali yazılmadı. Laon giriş günü (2.09.1914) akademik metinde okunmadı; Namur boşaltma günü bulunamadı; Mons için 1914-1918-online açılmadı (30 sn yanıtsız), Canadian Encyclopedia metni gelmedi.
+- #680: Koblenz (12.12.1918 ABD, Schlemmer/LVR okundu; devir ve bitiş günü okunmadı), Aachen (Belçika/Fransa, gün çelişik), Trier, Bonn yazılmadı.
+- #680: Köln bitişi 26.01.1926 (LVR Zeittafel okundu); 31.01.1926 yalnız arama özetinde görüldü, okunmadı.
+- #644, #646: kalan yerler bu turda denenmedi.
