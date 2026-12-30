@@ -3590,3 +3590,22 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-BIRLESIK-3012-T6-6 (kalıcı, yapısal): d1923-fi-lb ve d1923-sy-jo-1920, 1923-07-23 günü ölçülemez ve koşuyla kapanmaz. Atlas Lozan'a (1923-07-24) dek hukukî sahibi Osmanlı gösterir; hattın iki yakası aynı renktedir, hat manda idaresi sınırıdır. Araç önerisi: Değişmez 8k `isg:` yakasını da okumalı (araca dokunulmadı).
 - [ ] B-BIRLESIK-3012-T6-7: Djado ve Vâdî Tanezzûft'a 1919-09-12..1960-08-03 Fransız dilimi eklendi (IBS No. 2, 1961, okundu: 12 Eylül 1919 düzenlemesi). Djado'nun fiilî Fransız işgal günü okunmadı (ICJ Libya/Çad dilekçeleri 403 verdi); 1919 öncesi boş.
 - **B-EMRELIC-3012-VD2** · viki-dunya2: ① Labuan 1946-04-01→1948-02-01 `malaya-birligi` ve sonraki `ingiliz-malaya` dilimi TEYİTSİZ/şüpheli (NLB Labuan'ı üye saymıyor; 1946-07-15 Kuzey Borneo Taç kolonisine katılım m-029900) — Straits Settlements (Repeal) Act 1946 okunup dilim düzeltilmeli. ② `devletler.js` moritanya, angola, meiji-japonya, danimarka-hindistani, fas-ispanyol-himayesi, fed-malay künye maddelerinde Vikipedi/Britannica/worldstatesmen dayanağı sürüyor (bu turun 4 commit'i dışı). ③ m-001846/1848/2416 birincil metni Wikisource aktarımından; eleştirel neşir görülmedi. ④ Malaya SI 1948/108 metni okunmadı.
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+## B-GEZI-ALTINORDA-3012 — Altın Orda ve ardılları harita gezisi (dal `gezi-altinorda-3012`, 30.12.2026)
+
+- [ ] B-GEZI-ALTINORDA-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede `paketle yenile` + `surum_damgala` gerekir; denetle koşturulmadı.
+- [ ] B-GEZI-ALTINORDA-3012-2: Buzuluk 1736 yıl düzeyindedir; Rıçkov Kirilov'un dönüşünü anlatır, kuruluş günü okunmadı. İlek'te gün kuruluş izninindir (16 Şubat 1737), yerleşme günü okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-3: Uralsk'ta Kazak hükûmetinin başladığı gün (1918) okunmadı; 1918-11-18 ile 1919-01-21 arası Kolçak dönemi beyandır.
+- [ ] B-GEZI-ALTINORDA-3012-4: Üstyurt kuzeyi ve Beyneu 1847-1873 beyanlı boşluk (birlesik6-3012 ile aynı): Aday boyunun künyesi yok (MOTOR LİSTESİ).
+- [ ] B-GEZI-ALTINORDA-3012-5: Saraycık 1640'tan sonrası: kentin terk yılı ve sonraki sahibi için kaynak okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-6: Tambov ve Voronej çevresi 1441'den sonra haritada boş; bozkırın sahibi okunmadı. Zaural Başkurt ilinin Küçüm'e bağlılığı şüpheli (Miller, s.198), beyan yazıldı.
+- [ ] B-GEZI-ALTINORDA-3012-7: Kabartay ile Kuzey Osetya çevresinde boyasız şerit: eski yerleşim noktası yok (Alagir, Buron ve Kazbegi 1918-1921'de başlıyor).
+- [ ] B-GEZI-ALTINORDA-3012-8: Hunzah ile Tlyarata 1813-10-24'ten önce beyanlı boşluk, 1813-1843 Rusya'ya bağlı Avar hanlığı olarak Rus renginde (Baddeley, s.90, 130, 236, 253, 295-296): Avar hanlığının künyesi yok (MOTOR LİSTESİ). Gimry Aralık 1829'dan önce boşluk.
+- [ ] B-GEZI-ALTINORDA-3012-9: Tarki 1501-1578 hâlâ Safevî: şamhalın 1555 ve 1557'de Moskova'ya kendi elçisini yolladığı okundu (Belokurov, giriş); künye 1578'de başlıyor. 1607'den sonra İran şahına bağlılık derecesi okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-10: Hamzad 1834'te Hunzah'ı birkaç ay tuttu, öncesinde Avaristan'ın geri kalanını aldı (Baddeley, s.284-287); günleri okunmadı, harita o yıllarda Rus gösterir.
+- [ ] B-GEZI-ALTINORDA-3012-11: Karaçay 1828-11-03 günü teyit edilmedi. Terek kalesinin 1567, 1572 ve 1589 yılları atlasın kendi maddelerinden; kaynakları bu gezide yeniden açılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-12: Kabartay 1774, Maykop 1864, Taganrog 1739 ve Buryat 1631 KASA'nın uyumsuz-3012 dalında; bu gezide dokunulmadı.
+- [ ] B-GEZI-ALTINORDA-3012-13: "MADDE YOK" veren kareler (Gulca 1946-06-27, Kabartay 1557-07-01, Kumuk 1786, Kafkas İmamlığı 1832-10-29 ve 1840-03-08): görüntüsü alınamadı, bakılmış sayılmadı.
+- [ ] B-GEZI-ALTINORDA-3012-14: Sarapul 1596, Birsk 1663 ve Kungur 1648 öncesinde boş: aşağı Belaya ile Kama kıvrımının sahibi okunmadı.
+- [ ] B-GEZI-ALTINORDA-3012-15: Kazan künyesinde yakın maddeler var, mükerrerlik kararı verilmedi: 1487-01-01 ile 1487-07-09/10 (vasallık), 1552-01-01 ile 1552-01-15 (Yâdigâr).

@@ -1345,7 +1345,7 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-UMIT-GUN-1924-10-16 | 17.12 | UMIT 17 ARALIK | Mekke Suudiler'e geçti, Şerif Hüseyin'in krallığı sona erdi | atlas 1924-10-16 / kaynak 1924-10-14: Makale İhvan'ın Mekke'ye girişini 14 Ekim veriyor, atlas 16. Tek akademik kaynak; akademik olmayan sayfalarda 13 Ekim. TDV açılamadı (403). | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1929-02-11 | 17.12 | UMIT 17 ARALIK | Laterano Antlaşmaları: İtalya Vatikan Şehri Devleti'nin egemenliğini tanıdı / Lateran Antl | atlas 1929-02-11 / kaynak 1929-06-07: 11 Şubat imza; antlaşma 7 Haziran 1929 onay teatisiyle yürürlüğe girdi. Atlasın ikinci maddesi onay teatisini anlatıyor. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1933-06-23 | 17.12 | UMIT 17 ARALIK | Milletler Cemiyeti komisyonu Leticia'nın yönetimini devraldı | atlas 1933-06-23 / kaynak 1933-06-25: 23 Haziran Komisyonun planlanan varışı; FRUS teslimi 25 Haziran veriyor. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
-| Ç-UMIT-GUN-1934-03-21 | 17.12 | UMIT 17 ARALIK | Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine dön | atlas 1934-03-21 / kaynak 1934-02-06: Hükûmet Kaşgar'ı 21 Mart'ta değil 5/6 Şubat 1934 gecesi terk etti. SUTAD 2019 (Tuncer, Tarım hatıratından); tek kaynak; yıl metindeki 8 Ocak 1934 ziyaretinden. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
+| Ç-UMIT-GUN-1934-03-21 | 17.12 | UMIT 17 ARALIK | Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine dön | atlas 1934-03-21 / kaynak 1934-02-06: Hükûmet Kaşgar'ı 21 Mart'ta değil 5/6 Şubat 1934 gecesi terk etti. SUTAD 2019 (Tuncer, Tarım hatıratından); tek kaynak; yıl metindeki 8 Ocak 1934 ziyaretinden. | HAKEM: UNESCO HCCA VI, s.384 (6 Şubat 1934) ile Forbes 1986, s.122-123 (5/6 Şubat) bağımsız ve aynı günü verir | KAPANDI 30.12 (GEZI-ALTINORDA-3012): 1934-02-06 |
 | Ç-UMIT-GUN-1938-01-07 | 17.12 | UMIT 17 ARALIK | Teruel Cumhuriyetçilere teslim oldu (22 Şubat 1938'de geri alınacak) | atlas 1938-01-07 / kaynak 1938-01-08: Hakemli makale teslimi 8 Ocak'a koyuyor, atlas 7 Ocak. RAH biyografisinin 7 Ocak imza tarihi verdiği aramada görüldü, sayfa okunamadı; tek kaynak. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1938-04-04 | 17.12 | UMIT 17 ARALIK | Milliyetçi birlikler Lleida'yı aldı | atlas 1938-04-04 / kaynak 1938-04-03: Lleida 3 Nisan 1938'de alındı, atlas 4 Nisan. Segre'nin sol yakası 1939'a dek alınmadı (arama özeti). | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1941-06-01 | 17.12 | UMIT 17 ARALIK | Alman ordusu Białystok'u işgal etti (Bezirk Bialystok, Doğu Prusya'ya bağlı) | atlas 1941-06-01 / kaynak 1941-06-27: Almanlar Białystok'a 27 Haziran'da girdi; 1 Haziran savaş başlamadan önce. tek kaynak (IPN portalı, P. Kornacki); Bezirk yönetimi 1 Ağustos ayrı olay | HAKEM GEREKİR (atlas günü değişmedi) | açık |
@@ -2207,3 +2207,28 @@ Ek (viki-dunya2): Malaya için okunan dayanak Hansard 4.02.1948, London Gazette 
 
 ## Ç-SERAMPORE-1801 eki (30.12.2026, viki-dunya2)
 m-026703 günü (8 Mayıs, yalnız Vikipedi) yıl hassasiyetine indirildi: 1801-01-01.
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+## Ç-ASTRAHAN-1466 — Astarhan Hanlığı'nın başlangıcı (30 Aralık 2026, gezi-altinorda)
+
+Atlas (TDV): 1466 · İ. V. Zaytsev ve Trepavlov 2016: ayrı bir hanlık ancak Büyük Orda'nın 1502'de dağılmasından sonra. Künye TDV'de kaldı; hanlığın kuzeye uzantısı 1502'ye dek Altın Orda yazıldı. AÇIK.
+
+## Ç-TUMEN-1586 — Tümen kalesinin kuruluş günü (30 Aralık 2026, gezi-altinorda)
+
+TDV (atlastaki m-011761): 29 Temmuz 1586 · G. F. Miller, İstoriya Sibiri I, bölüm 3, §3: voyvodalar 29 Haziran 7094’te (1586) geldi. TDV günü kaldı. AÇIK.
+
+## Ç-YAYIK-HAKNAZAR — Yayık'ın sol yakası, 1550-1580 (30 Aralık 2026, gezi-altinorda)
+
+UNESCO HCCA V: Haknazar Han Yayık'ın sol yakasına dek uzandı · Trepavlov 2016: aynı yıllarda bozkır Nogay Ordası'nındı. Kaynağı belgeye dayanan Trepavlov izlendi, harita Nogay. AÇIK.
+
+## Ç-BASKURT-1555 — Başkurt ilinin Rusya’ya geçişi (30 Aralık 2026, gezi-altinorda)
+
+İki tarih iki ayrı olaydır. Bağlılık andı: Kuzeyev, Sovetskaya Etnografiya 1957/4, s.9-12 (batı boyları 1554-1555, Min 1555, güneydoğu 1555 ya da 1556 başı, beratlar 1556-1557) → m-946029, harita değişmez. Fiilî geçiş: Trepavlov 2016, s.329-330 (Nogaylar 1570’lerde çekildi, Rus garnizonu yerleşti) ve Vitevskiy 1897, s.127 (Ufa’nın temeli 1574) → m-946026, harita 1574. KAPANDI.
+
+## Ç-KALMUK-1771 — Kalmuk göçünün günü (30 Aralık 2026, gezi-altinorda)
+
+5 Ocak 1771 Jülyen = 16 Ocak 1771 Gregoryen. Çelişki takvim farkıdır; atlas günü 1771-01-16. KAPANDI.
+
+## Ç-TEREK-1567 — Terek kalesinin kuruluşu (30 Aralık 2026, gezi-altinorda)
+
+Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıldı, 1578-1580 yeniden, 1589'da kalıcı · Baddeley 1908: 1588 · TDV (atlastaki madde): 1563 ve 1574. İlki seçildi: dört aşamayı ayrı ayrı tarihler, Baddeley yalnız sonuncuyu anlatır. TDV günlü iki madde (cerkez, 1563 ve 1574) yerinde kaldı. AÇIK.

@@ -252,12 +252,6 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kazan'daki iktidar zümresi, barışın korunması için çocuk han Ütemiş Giray ile annesi Süyünbike'yi Moskova'ya teslim etmek zorunda kaldı. Bir hanedanın kendi hanını rehin vermesi, hanlığın siyasî iradesinin fiilen bittiğinin işaretidir; Kazan Tatar hâfızasında Süyünbike bu teslimle millî bir sembol hâline gelmiştir.",
   kaynak:"kazan-hanligi (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: Atlas kaydı 1551-01-01 (yıl hassasiyeti); Kurat gün veriyor: 11 Ağustos 1551. TDV yılı (1551) ile çelişmez, günü eklemek hassasiyet iyileştirmesi. Tek akademik kaynak okundu; TDV günü yok. 16 Ağustos 1551'de Şah Ali tekrar Kazan'a girdi (Kurat). Konvansiyon: 1551 < 1582, kaynak günü. [k2: A. N. Kurat, DTCF Dergisi s.~236 ('11 Ağustos (1551) günü Süyüm-Bike ve oğlu Ruslara teslim edildiler') https://dergipark.org.tr/tr/download/article-file/2152582] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1551-01-01 -> 1551-08-11 (Kurat, tek kaynak; ikinci kaynak bulunursa 'çift teyit' yazılır); gun alanı '11 Ağustos 1551'. Aynı kaynakta çelişen adaylar yok." },
 
-{ kimlik:"m-011195","toprak":true,  taraflar:["kazan"], t:"1551-06-01", b:"Sviyajsk kalesi kuruldu — Kazan'ın karşı yakasına Rus üssü", tur:"idari", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","idari","toprak-kayip","konu-askeri","konu-idari"],
-  yer_id:"Sviyajsk",
-  d:"IV. İvan, Kazan'ın batısında İdil ile Sviyaga'nın birleştiği noktada bir kale kurdurarak seferin lojistik üssünü hanlığın kapısına yerleştirdi. Kalenin kurulmasıyla Kazan'ın dağ tarafı (yani sağ yaka) merkezden koptu ve ertesi yılki kuşatma bu üsten beslendi. Kale bugün de aynı adla ayakta olan bir ada yerleşimidir.",
-  kaynak:"bulunamadı — TDV kazan-hanligi maddesi Sviyajsk'ı adıyla anmıyor; dayanak standart akademik kaynak (Kurat, Türkiye ve İdil Boyu), ay YAKLAŞIK; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: AY ÇELİŞKİSİ: atlas 1551-06-01 (ay yaklaşık, dayanak olarak Kurat gösterilmiş) ama Kurat 'ilk bahar' der, Haziran demez ('kısa bir zamanda bitirildi'). Okunan metinde ay yok; Haziran 1 uydurma sayılır. Rus kaynaklarında inşa başlangıcı Mayıs'tır (arama özeti, okunmadı). [k2: A. N. Kurat, DTCF Dergisi s.~236 ('1551 ilk baharında inşasına başlanılan bu kale kısa bir zamanda bitirildi'; kale Sura/İdil kavşağı, Kazan'dan 60 km yukarı) https://dergipark.org.tr/tr/download/article-file/2152582] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1551-06-01 -> 1551-04-01 ('ilk bahar' kaynak sözü; ay uydurma riski) VEYA hassasiyeti yıl yap (1551-01-01) ve ic_not'a 'ilkbahar' yaz; karar Emre'ye." },
-
 { kimlik:"m-011218","toprak":false,  taraflar:["kazan"], t:"1552-01-15", b:"Yâdigâr Han Kazan tahtına davet edildi — son direniş", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["hanedan","hukumdar","isyan","konu-isyan","konu-hanedan"],
   yer_id:"Kazan",
@@ -1069,12 +1063,6 @@ window.KRONOLOJI_ORTA_ASYA = [
   yer_id:"Ürümçi (Dihua)",
   d:"Doğu Türkistan'daki müstakil hanlıkları kendi yönetimi altında birleştirmek isteyen Yâkub Beg, Çinliler ve Dunganlarla (Tungan) mücadeleye girişti ve onları 1870'te Urumçi'den uzaklaştırdı. Bir yıl sonra, Rusların işgal ettiği Kulca dışında bütün Doğu Türkistan onun egemenliğine girecekti.",
   kaynak:"yakub-beg (TDV)" },
-
-{ kimlik:"m-015988","toprak":true,  taraflar:["yakub-beg"], t:"1871-06-01", b:"Ruslar Kulca'yı işgal etti — Yâkub Beg dışında kalan tek bölge", tur:"isgal", onem:3, dunya:3, kapsam:"dis",
-  etiket:["askeri","isgal","toprak-kayip","konu-askeri"],
-  yer_id:"Gulca (Yining)",
-  d:"1871'de Ruslar Kulca'yı (İli) işgal etti; Yâkub Beg bu bölge dışında bütün Doğu Türkistan'ı egemenliği altına aldı. Kulca meselesi bundan sonra on yıl boyunca Rusya ile Çin arasında bir sınır anlaşmazlığı olarak sürecektir.",
-  kaynak:"yakub-beg (TDV) — ay YAKLAŞIK" },
 
 { taraflar: ["yakub-beg", "osmanli"], kimlik:"m-016006","toprak":false,  t:"1872-01-01", b:"Kâşgar elçilik heyeti İstanbul'a geldi — Abdülaziz'e biat", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","din","siyaset","konu-siyasi","konu-diplomasi","konu-din"],
