@@ -2842,3 +2842,5 @@ Treccani «Cipro»: 1373’te alındı, 1382’de kesin bırakıldı · Treccani
 
 ## Ç-MIDILLI-1462 — Midilli’nin teslim günü (30 Aralık 2026, DUZELT-MACAR-3112)
 TDV midilli: Eylül 1462 · eski harita günü 17 Eylül: Leonardus ve Miller s. 348’de halkın sultanın önünden geçirildiği gün, alınıştan sonraki ikinci gün. KARAR: 15 Eylül 1462 (hesapla, en geç 16). KAPANDI.
+
+- Ç-DUZELT-KIRIM-3112-1, Artvin’in Osmanlı’ya geçişi: atlas 1551 (İskender Paşa seferi; TDV çıldır-eyaleti yalnız Ardanuç ve Ardahan’ı sayar) · TDV gurcistan 1549 (Kara Ahmed Paşa, Artvin adıyla). Seçilen: 1549, yıl düzeyi. KAPANDI.

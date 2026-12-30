@@ -216,10 +216,6 @@ window.DEVLETLER = [
   kaynak:"altin-orda-hanligi",
   kronoloji:[
     { kimlik:"m-023224", odak_yer:["Donets bozkırı"], t:"1242-01-01", tur:"kurulus", b:"Batu Han, Altın Orda'yı kurdu" },
-    { kimlik:"m-024119", t:"1380-09-08", tur:"toprak-kayip", b:"Kulikovo'da Moskova Knezliği'ne yenildi — Rus bağımsızlığının başlangıcı" },
-    { kimlik:"m-024242", t:"1395-04-15", tur:"isgal", b:"Timur'un istilası, Saray tahrip edildi", kaynak:"ÇELİŞKİ-1113 ALTIN-ORDA: TDV «Toktamış Han»: Terek muharebesi 15 Nisan 1395 (23 Cemâziyelâhir 797); TDV «Altın Orda Hanlığı» «Nisan 1395». Atlasın yıl yer tutucusu 1395-01-01 → 15 Nisan. «Saray tahrip edildi» ifadesi TDV «Toktamış Han»da YOK (kaynaksız, ikinci akademik kaynak OKUNMADI) [gün: TDV Terek]." },
-    { kimlik:"m-024515", t:"1441-01-01", tur:"bolunme", b:"Kırım, Kazan, Astrahan ve Sibir hanlıkları ayrıştı" },
-    { kimlik:"m-024880", t:"1502-01-01", tur:"son", b:"Büyük Orda, Kırım Hanlığı tarafından dağıtıldı", kaynak:"yıl künyeden: TDV «Altın Orda Hanlığı» (1241-1502) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Pravoslavnaya Entsiklopediya «Orda», https://www.pravenc.ru/text/2581481.html (yalnız 1502) arandı, gün bulunamadı" }
   ]
 },
 
@@ -229,14 +225,11 @@ window.DEVLETLER = [
   ozet:"Osmanlı'nın en uzun süreli ve en yakın vasalı; 1475'ten itibaren Osmanlı himayesinde, 1783'te Rusya tarafından ilhak edildi.",
   kaynak:"kirim",
   kronoloji:[
-    { kimlik:"m-024510", t:"1441-01-01", tur:"kurulus", b:"Hacı Giray, Altın Orda'dan bağımsızlığını ilan etti" },
     { kimlik:"m-024721", t:"1475-06-06", tur:"antlasma", b:"Osmanlı Kefe'yi fethetti; Kırım Hanlığı Osmanlı'ya tâbi oldu", kaynak:"TDV «Gedik Ahmed Paşa»: Kefe 6 Haziran 1475'te teslim oldu (WebFetch/yerlesimler_ek2 alıntısı); TDV «Kefe»: Safer 880 / Haziran 1475. ÇELİŞKİ-1113: künye içi 06-01 ↔ 06-06 tutarsızlığı TDV günü 06-06'ya hizalandı" },
-    { kimlik:"m-024877", t:"1502-01-01", tur:"toprak-kazanc", b:"Büyük Orda'yı ortadan kaldırdı" },
     { kimlik:"m-025714", t:"1648-05-01", tur:"ittifak", b:"Tugay Bey kuvvetleri Hetman Hmelnitski'nin Kazak ayaklanmasına destek verdi" },
     { kimlik:"m-025913", t:"1687-01-01", tur:"savas", b:"Rus Kırım seferleri püskürtüldü (1689'a dek)" },
     { kimlik:"m-026029", t:"1711-07-08", tur:"ittifak", b:"Devlet II Giray, Prut Seferi'nde Osmanlı ordusuna katıldı" },
     { kimlik:"m-026159", odak_yer:["Bahçesaray"], t:"1736-01-01", tur:"isgal", b:"Rus orduları Bahçesaray'ı yaktı" },
-    { kimlik:"m-026397", t:"1774-07-21", tur:"antlasma", b:"Küçük Kaynarca — Kırım siyaseten bağımsız ilan edildi, dinî bağ Osmanlı'da kaldı" },
     { kimlik:"m-026468", t:"1783-04-19", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen; gün DEĞİŞMEDİ, iptal edilen 1e8b2db53'ün hedefiydi): Jülyen 1783-04-08 (Kırım'ın ilhakı; TDV kirim '8 Nisan 1783', eski takvim) = Gregoryen 1783-04-19", tur:"son", b:"Rusya, Kırım'ı ilhak etti", ic_not_b:"eski b: Rusya, Kırım'ı ilhak etti (II. Katerina'nın ilhak manifestosu; kaynaklarda 8 Nisan 1783 olarak da geçer — o ESKİ TAKVİM/Julian karşılığıdır, XVIII. yy'da fark 11 gün. Bu dizin YENİ TAKVİM/Gregoryen kullanır; aynı konvansiyon Küçük Kaynarca'da da geçerli: 1774-07-21 Yeni, Eski'de 10 Temmuz) | #580: b'den tasinan kaynak/calisma notu: (II. Katerina'nın ilhak manifestosu; kaynaklarda eski takvimle 8 Nisan 1783 olarak da geçer)" }
   ]
 },
@@ -1281,9 +1274,7 @@ window.DEVLETLER = [
     { kimlik:"m-022824", t:"1184-01-01", tur:"hukumdar", b:"Kraliçe Tamar döneminde krallık en geniş sınırlarına ulaştı (altın çağ)" },
     { kimlik:"m-023090", odak_yer:["Tiflis"], t:"1220-01-01", tur:"isgal", b:"Moğol istilaları başladı, krallık zayıfladı" },
     { kimlik:"m-024158", t:"1386-01-01", tur:"isgal", b:"Timur'un art arda seferleri ülkeyi harap etti" },
-    { kimlik:"m-024813", t:"1490-01-01", tur:"bolunme", b:"Krallık Kartli, Kaheti ve İmereti'ye bölündü, Samçhe (Meskheti) atabekliği de ayrıca bağımsızlaştı" },
-    { kimlik:"m-025250", t:"1555-05-29", tur:"bolunme", b:"Amasya Barışı ile Osmanlı-Safevî nüfuz bölgelerine bölündü" },
-    { kimlik:"m-025410", t:"1590-03-21", tur:"toprak-kazanc", b:"Ferhad Paşa Antlaşması ile Gürcistan Osmanlı nüfuzuna girdi" },
+    {"kimlik":"m-024813","t":"1490-01-01","tur":"bolunme","b":"Krallık Kartli, Kaheti ve İmereti'ye bölündü, Samçhe (Meskheti) atabekliği de ayrıca bağımsızlaştı","kesinlik":"yil"},
     { kimlik:"m-026305", t:"1762-01-01", tur:"birlesme", b:"II. Herakli, Kartli ve Kaheti'yi kişisel birlikte topladı" },
     { kimlik:"m-026470", t:"1783-08-04", tur:"antlasma", b:"Georgievsk Antlaşması ile Kartli-Kaheti Rusya himayesine girdi", kaynak:"Gürcüce: Georgian Soviet/National Encyclopedia «24 ივლისს (4 აგვ.)»; Rusça: Volkhonsky — Ağustos 1783", ic_not_takvim:"Jülyen 24 Temmuz 1783 = Gregoryen 4 Ağustos 1783 (çift teyit: Gürcüce + Rusça)" },
     { kimlik:"m-026710", t:"1801-09-24", tur:"son", b:"Kartli-Kaheti Krallığı Rusya tarafından ilhak edildi" }
@@ -2758,11 +2749,10 @@ window.DEVLETLER = [
   ozet:"Moskova Büyük Knezliği'nin Altın Orda'dan kaçan Tatar prensi Kâsım'a (Uluğ Muhammed'in oğlu) verdiği, biçimsel olarak hanlık ama fiilen Moskova'ya bağımlı tampon devlet; son hükümdar Fâtıma Sultan Bike'nin ölümüyle sona erdi (bkz. [[moskova]], [[rusya]]). HANEDAN/VASAL DEVLET kimliğidir. ⚠️ Kuruluş yılı TDV'nin kendi maddesinde tartışmalı (\"1445\" ya da \"1452-1456\" — kaynaklar farklı), 1452 orta bir tarih olarak seçildi. (kaynak: TDV, madde: kasim-hanligi — bitiş \"1681 yılında... Kāsım Hanlığı tarihe karıştı\" birebir)",
   kaynak:"kasim-hanligi",
   kronoloji:[
-    { kimlik:"m-024576", odak_yer:["Moskova"], t:"1452-01-01", tur:"kurulus", b:"Moskova, Tatar prensi Kâsım'a Oka nehri kıyısında bir toprak/hanlık verdi (kesin yıl tartışmalı, 1445-1456 arası)", ic_not_b:"eski b: Moskova, Tatar prensi Kâsım'a Oka nehri kıyısında bir toprak/hanlık verdi (TDV: kesin yıl tartışmalı, 1445-1456 arası)" },
     { kimlik:"m-024673", odak_yer:["Kasimov"], t:"1468-01-01", tur:"hukumdar", b:"Kâsım ölür; oğlu Danyal han olur ve 1486'ya dek hüküm sürer, Rus seferlerine katılır.", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
     { kimlik:"m-024792", odak_yer:["Kasimov"], t:"1486-01-01", tur:"hukumdar", b:"Danyal'dan sonra III. İvan, Nur Devlet Giray'ı Kāsım tahtına oturtur; Uluğ Muhammed hanedanının hanlığı sona erer.", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
-    { kimlik:"m-024952", odak_yer:["Smolensk"], t:"1512-01-01", tur:"hukumdar", b:"Astarhan bağlantılı Şeyh Avliyar han olur (1512-1517) ve 1516 Smolensk seferine katılır.", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
-    { kimlik:"m-024976", odak_yer:["Kasimov"], t:"1516-01-01", tur:"hukumdar", b:"Avliyar'ın oğlu Şah Ali han olur (1516-1519).", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
+    {"kimlik":"m-024952","odak_yer":["Smolensk"],"t":"1512-01-01","tur":"hukumdar","b":"Astarhan bağlantılı Şeyh Avliyar han olur (1512-1517) ve 1516 Smolensk seferine katılır.","kaynak":"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)","kesinlik":"yil"},
+    {"kimlik":"m-024976","odak_yer":["Kasimov"],"t":"1516-01-01","tur":"hukumdar","b":"Avliyar'ın oğlu Şah Ali han olur (1516-1519).","kaynak":"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)","kesinlik":"yil"},
     { kimlik:"m-025000", odak_yer:["Kasimov"], t:"1519-01-01", tur:"hukumdar", b:"Şah Ali'nin kardeşi Can Ali Kāsım tahtına geçer (1519-1532).", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
     { kimlik:"m-025129", odak_yer:["Kazan"], t:"1536-01-01", tur:"hukumdar", b:"Şah Ali Kāsım tahtına döner; Kazan, Litvanya ve Baltık seferlerinde Rusya adına savaşır (1536-1567).", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
     { kimlik:"m-025306", odak_yer:["Kasimov"], t:"1567-01-01", tur:"hukumdar", b:"Şah Ali ölür; Sayın Bulat han olur.", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
@@ -2771,7 +2761,7 @@ window.DEVLETLER = [
     { kimlik:"m-025495", odak_yer:["Kasimov"], t:"1609-01-01", tur:"savas", b:"Rus kuvvetleri Kāsım şehrini ele geçirir ve halkın büyük bölümünü öldürür.", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
     { kimlik:"m-025578", odak_yer:["Moskova"], t:"1627-01-01", tur:"hukumdar", b:"Küçük yaştaki Seyyid Burhan, annesi Fatıma Sultan ve dedesi Ak Muhammed'in vesayetinde han olur; Moskova'da Vasili adıyla vaftiz edilse de tahtta kalır (1627-1679).", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
     { kimlik:"m-025869", odak_yer:["Kasimov"], t:"1679-01-01", tur:"hukumdar", b:"Seyyid Burhan'ın ölümüyle annesi Fatıma Sultan Bike han olur (1679-1681).", kaynak:"https://islamansiklopedisi.org.tr/kasim-hanligi (TDV, Kāsım Hanlığı)" },
-    { kimlik:"m-025884", odak_yer:["Kasimov"], t:"1681-01-01", tur:"son", b:"Son hükümdar Fâtıma Sultan Bike'nin ölümüyle hanlık tarihe karıştı" }
+    {"kimlik":"m-025884","odak_yer":["Kasimov"],"t":"1681-01-01","tur":"son","b":"Son hükümdar Fâtıma Sultan Bike'nin ölümüyle hanlık tarihe karıştı","kesinlik":"yil"}
   ]
 },
 { id:"kazan", ad:"Kazan Hanlığı", tur:"hanlik", bolge:"sibirya-bozkir",
@@ -2779,21 +2769,7 @@ window.DEVLETLER = [
   ozet:"Altın Orda'nın dağılmasıyla Uluğ Muhammed'in kurduğu, İdil-Ural bölgesinin önemli bir İslâm ve ticaret merkezi olan hanlık; IV. İvan tarafından ilhak edildi. (kaynak: TDV, madde: kazan)",
   kaynak:"kazan-hanligi",
   kronoloji:[
-    { kimlik:"m-024497", odak_yer:["Kazan"], ic_not:"1437-01-01 → 1438-01-01: hanlık, 1437 sonundaki Belev savaşından sonra kuruldu (m-009547); harita da 1438’de değişir. · GEZI-ALTINORDA-3012", t:"1438-01-01", tur:"kurulus", b:"Altın Orda hanı Uluğ Muhammed, Kazan'da hanlığını kurdu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (bazı kaynaklara göre 1445)" },
-    { kimlik:"m-024530", odak_yer:["Suzdal"], t:"1445-07-07", tur:"savas", b:"Uluğ Muhammed Suzdal yakınında Rusları yener; Büyük Knez Vasili esir düşer, 200.000 ruble fidye öder ve Kâsım Hanlığı'nın kurulmasına izin verir.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-024666", odak_yer:["Kazan"], t:"1467-01-01", tur:"hukumdar", b:"İbrâhim, Halil'i tahttan indirerek Kazan hanı olur (1467-1478).", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-024667", odak_yer:["Kazan"], t:"1467-01-01", kesinlik:"yil", tur:"savas", b:"Ekim 1467'de Kâsım'ın ve III. İvan'ın gönderdiği kuvvetler Kazan'a saldırır ve geri püskürtülür.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-024798", odak_yer:["Moskova"], t:"1487-07-09", tur:"antlasma", b:"III. İvan'ın seferi sonucu Moskova yanlısı bir han tahta çıkarıldı, hanlık fiilen vasal oldu", kaynak:"TDV İslâm Ansiklopedisi, «Kazan Hanlığı»: Kazan «9 Temmuz 1487 tarihinde» Ruslar'ın eline geçti (WebFetch özeti; ÇELİŞKİ-1113 ALTIN-ORDA: atlas yıl yer tutucusu 1487-01-01 → TDV günü; ikinci akademik kaynak OKUNMADI)" },
-    { kimlik:"m-024902", odak_yer:["Moskova","Kazan"], t:"1506-05-22", tur:"savas", b:"Muhammed Emin'in Moskova'ya karşı açtığı seferde Rus ordusu Kazan'da yenilir (22 Mayıs 1506).", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-024903", odak_yer:["Kazan"], t:"1506-06-22", tur:"savas", b:"Rus orduları Kazan önünde ikinci kez yenilir (22 Haziran 1506).", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025002", odak_yer:["Moskova","Kazan"], t:"1519-01-01", tur:"hukumdar", b:"Moskova'nın adayı Şah Ali Kazan tahtına geçer.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025023", odak_yer:["Moskova","Kazan"], t:"1521-01-01", tur:"hukumdar", b:"Şah Ali'nin muhalifleri Kırım hanını çağırır; Sâhib Giray Kazan tahtına geçer ve Moskova'ya karşı sefer açar.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025051", odak_yer:["Kazan"], t:"1524-01-01", tur:"savas", b:"Ruslar Kazan'ı kuşatır ancak sonuç alamaz; bir yıl önce Saâdet Giray'ın Kırım tahtına geçmesiyle Kırım-Kazan iş birliği sona ermiştir.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025104", odak_yer:["Moskova","Kazan"], t:"1530-01-01", tur:"antlasma", b:"Ruslar Kazan'ı yeniden kuşatır; Kazan Moskova ile anlaşıp yıllık vergi ödemek zorunda kalır.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025223", odak_yer:["Moskova"], t:"1551-01-01", tur:"siyaset", b:"Çocuk yaşta han ilan edilen Ütemiş Giray ile annesi Süyünbike Moskova'ya teslim edilir (1548-1551).", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025230", odak_yer:["Kazan"], t:"1552-01-01", tur:"hukumdar", b:"Astarhan Hanı Kâsım'ın oğlu Yâdigâr Kazan tahtına davet edilir; Kazan'ın son hanı olur.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025232", odak_yer:["Kazan"], t:"1552-08-23", tur:"savas", b:"IV. İvan'ın ordusu Kazan'a ulaştıktan (20 Ağustos) üç gün sonra şehir kuşatılır.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025233", odak_yer:["Kazan"], t:"1552-10-02", tur:"son", b:"IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi", ic_not_b:"eski b: IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi (bkz. [[rusya]])", kaynak:"gün künyeden: D. A. Kotlyarov, Vestnik Udmurtskogo Universiteta (2012); H. Ertürk, MANAS Sosyal Araştırmalar 15/2 (2026): 2 Ekim 1552 (Jülyen)" }
+    {"kimlik":"m-024497","odak_yer":["Kazan"],"ic_not":"1437-01-01 → 1438-01-01: hanlık, 1437 sonundaki Belev savaşından sonra kuruldu (m-009547); harita da 1438’de değişir. · GEZI-ALTINORDA-3012","t":"1438-01-01","tur":"kurulus","b":"Altın Orda hanı Uluğ Muhammed, Kazan'da hanlığını kurdu","ic_not_b":"#580: b'den tasinan kaynak/calisma notu: (bazı kaynaklara göre 1445)","kesinlik":"yil"},
   ]
 },
 { id:"astarhan", ad:"Astarhan (Ejderhan) Hanlığı", tur:"hanlik", bolge:"sibirya-bozkir",
@@ -2813,12 +2789,8 @@ window.DEVLETLER = [
   ozet:"Altın Orda'nın dağılma sürecinde Mangıt beyi Edigü'nün mirasından doğan Türk-Tatar konfederasyonu; 1557-58'de Osmanlı yanlısı Büyük Nogay ile Moskova/Kırım yanlısı Küçük Nogay olarak ikiye bölündü, Rus/Kalmuk baskısıyla bağımsızlığını yitirdi. (kaynak: TDV, madde: nogaylar)",
   kaynak:"nogaylar",
   kronoloji:[
-    { kimlik:"m-024416", odak_yer:["Uralsk (Yayık)"], t:"1420-01-01", tur:"hukumdar", b:"Mangıt beyi Edigü öldü; ardından oğulları konfederasyonun çekirdeğini oluşturdu" },
-    { kimlik:"m-025259", odak_yer:["Moskova"], t:"1557-01-01", tur:"bolunme", b:"Osmanlı yanlısı Yûsuf Mirza ile Moskova yanlısı İsmâil Mirza arasındaki çekişme konfederasyonu ikiye böldü" },
-    { kimlik:"m-025266", odak_yer:["Uralsk (Yayık)"], t:"1558-01-01", tur:"bolunme", b:"Kadı Mirza'nın grubu Volga'yı geçip Küçük Nogay Ordası'nı kurdu, Büyük Nogay bozkırda kaldı" },
     { kimlik:"m-025319", odak_yer:["Uralsk (Yayık)"], t:"1569-01-01", tur:"savas", ic_not_ham_b:"Osmanlı'nın Astarhan seferine etki etti ama askerî destek vermedi (bkz. [[astarhan]], [[rusya]])", b:"Osmanlı'nın Astarhan seferine etki etti ama askerî destek vermedi" },
-    { kimlik:"m-025400", odak_yer:["Moskova","Saratov","Samara"], t:"1586-01-01", tur:"toprak-kayip", b:"Moskova'nın Samara (1586), Tsaritsın (1589) ve Saratov (1590) kalelerini kurmasıyla akınları sınırlandı", ic_not:"Düzeltme 9 Aralık 2026: kale yılları ayrıldı (Samara 1586, Tsaritsın 1589, Saratov 1590); dayanak: islamansiklopedisi.org.tr/nogaylar; LAB denetimi: DOĞRU. Tarih 1586 (ilk kale) olarak kaldı" },
-    { kimlik:"m-026465", odak_yer:["Kuban"], t:"1783-01-01", tur:"son", b:"Nogayların Suvorov karşısındaki yenilgisiyle Büyük Nogay'ın bağımsızlığı fiilen sona erdi", ic_not:"Düzeltme 9 Aralık 2026: 'Suvorov'un Kuban'daki yenilgisi'→'Nogayların Suvorov karşısındaki yenilgisi' (1783'te Suvorov ve Leontyev kuvvetleri Nogayları ağır yenilgiye uğrattı); dayanak: islamansiklopedisi.org.tr/nogaylar; LAB denetimi: DOĞRU (kısmen)" }
+    {"kimlik":"m-026465","odak_yer":["Kuban"],"t":"1783-01-01","tur":"son","b":"Nogayların Suvorov karşısındaki yenilgisiyle Büyük Nogay'ın bağımsızlığı fiilen sona erdi","ic_not":"Düzeltme 9 Aralık 2026: 'Suvorov'un Kuban'daki yenilgisi'→'Nogayların Suvorov karşısındaki yenilgisi' (1783'te Suvorov ve Leontyev kuvvetleri Nogayları ağır yenilgiye uğrattı); dayanak: islamansiklopedisi.org.tr/nogaylar; LAB denetimi: DOĞRU (kısmen)","kesinlik":"yil"}
   ]
 },
 // VERİ DEVLET (7 Ağustos 2026) — `yerlesimler_ek17.js`nin işaretlediği kalem
@@ -8279,9 +8251,7 @@ window.DEVLETLER = [
   kaynak:"sibir-hanligi",
   kronoloji:[
     { kimlik:"m-024462", odak_yer:["Abalak"], t:"1430-01-01", tur:"kurulus", b:"Şeybânî Hacı Muhammed'in oğlu Mahmutek döneminde hanlık şekillendi", kaynak:"yıl künyeden: TDV «Sibir Hanlığı»: Mahmutek 1430'dan itibaren [yalnız yıl teyitli; gün teyitsiz]" },
-    { kimlik:"m-025282", odak_yer:["Abalak"], t:"1563-01-01", tur:"hukumdar", b:"Şeybânî Küçüm Han Tayboğa soyunu yenip tahtı ele geçirdi" },
     { kimlik:"m-025387", odak_yer:["Abalak"], t:"1581-01-01", tur:"savas", b:"Stroganovlar'ın gönderdiği Yermak'ın Kazak birliği Küçüm Han üzerine yürüdü" },
-    { kimlik:"m-025440", odak_yer:["Abalak"], t:"1598-08-20", tur:"son", b:"Küçüm Han'ın son yenilgisi — hanlık sona erdi, Batı Sibirya Rusya'ya geçti", kaynak:"TDV İslâm Ansiklopedisi, Küçüm Han maddesi, https://islamansiklopedisi.org.tr/kucum-han («20 Ağustos 1598» son yenilgi)" }
   ]
 },
 { id:"izlanda", ad:"İzlanda", tur:"ulke", bolge:"kuzey-avrupa",
@@ -9499,8 +9469,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-026176", odak_yer:["Kabartay (Nalçik)"], t:"1739-09-18", tur:"antlasma",
       b:"Belgrad Antlaşması — Kabartay iki imparatorluğun dışında tarafsız ilan edildi" },
-    { kimlik:"m-026396", odak_yer:["Kabartay (Nalçik)"], t:"1774-07-21", tur:"son",
-      b:"Küçük Kaynarca'nın 21. maddesiyle Küçük ve Büyük Kabartaylar Rusya'ya bırakıldı" }
+    {"kimlik":"m-026396","odak_yer":["Kabartay (Nalçik)"],"t":"1774-07-21","tur":"son","b":"Küçük Kaynarca: Kabartayların Rusya’ya bağlılığı Kırım Hanı’nın rızasına bırakıldı","kaynak":"antlaşmanın 21. maddesi (m-943205’teki metin)"}
   ] },
 { id:"eyyubi-hisnikeyfa", ad:"Hısnıkeyfâ Eyyûbîleri", tur:"beylik", bolge:"anadolu",
   f:"1232-01-01", t:"1462-01-01", baskent:"Hısnıkeyfâ (Hasankeyf)",
