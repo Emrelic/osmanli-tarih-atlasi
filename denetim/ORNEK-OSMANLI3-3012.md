@@ -65,3 +65,33 @@ Tam metin: Miller 1908, Phillips 1897, Gordon 1832, Moltke 1854, Ranke 1848 (arc
 ## Hüküm
 
 **GİRER** — YANLIŞ 1 (Muş), BEYANSIZ 0; eşik ≤1. Muş düzeltmesi birleşmeden önce yapılmalı.
+
+## Ek örneklem: `12f468b22..5e45d9c77`
+
+Açılan ve okunan: Chesney 1854, Monteith 1856, Moltke 1854, Saygılı (dergipark 1127215), Çaycıoğlu (868585), Aslantaş (3733454), Düzen 2026 (6206540); bağımsız: Puşkin, «Путешествие в Арзрум», 4. bölüm (ru.wikisource, görgü tanığı). Chrome, denetle ve TDV isteği yok.
+
+| Kayıt | Kaynakta okunan | Hüküm |
+|---|---|---|
+| Kars 5.7.1828 | Chesney s. 149: surlar 23 Haziran'da alındı, paşa iç kaleyi teslime razı oldu. Monteith: tabyalar 23 Haziran sabahı ateş açtı, muhafıza iki saat verildi, garnizon saat 10'da teslim oldu. Bu iki kaynakta giriş ile iç kale teslimi için ayrı gün yok. Saygılı bütün diziyi iki gün geç verir (Arpaçay geçişi 28 Haziran, Monteith 26 Haziran; hücum ve düşüş 7 Temmuz): fark giriş/teslim ayrımı değil, gün kayması görünüyor. Ç-OSMANLI3-3012-5 beyanlı | VAR |
+| Erzurum 9.7.1829 | Chesney s. 211: 27 Haziran. Puşkin: 27 Haziran, Poltava yıldönümü, Rus bayrağı iç kalede. Poltava yıldönümü 27 Haziran Jülyendir; +12 bir kez | VAR |
+| Hasankale 5.7.1829 | Chesney s. 211: 23 Haziran, aynı Jülyen dizi | VAR |
+| Ahıska 28.8.1828 | Monteith: hücum 15 Ağustos, Meryem Ana günü (Jülyen); ateş gece 3'te kesildi, teslim ondan sonra: 16 Ağustos J = 28 Ağustos | VAR |
+| Ahılkelek 5.8.1828 | Çaycıoğlu: 24 Temmuz 1828 (Tiflis'teki Rus gazetesi) = 5 Ağustos | VAR |
+| Doğubayazıt 8.9.1828 | Çaycıoğlu: 27 Ağustos 1828 (aynı gazete) = 8 Eylül. Makale takvimi yazmaz; kayıt Jülyen saydığını beyan eder | VAR |
+| Edirne sonu 20.11.1829 | Moltke s. 445: 20 Kasım, girişten tam üç ay sonra (giriş 20 Ağustos, Gregoryen); Aslantaş s. 48 aynı gün | VAR |
+| Kars sonu 26.6.1830 | Saygılı: 26 Haziran 1830 (Kop 1999'dan) | VAR |
+| Silistre sonu ve m-015221 11.9.1836 | Düzen s. 1683: 11 Eylül, HAT 1600/83; son taksit Ağustos 1836. Madde metni kaynakla uyumlu | VAR |
+| Dobruca ve Varna sonu 2.12.1830 | Aslantaş s. 57: 2 Aralık 1830 itibarıyla Silistre dışında Tuna'nın beri yakası boşaltılmıştı; üst sınır diye yazılı | BEYANLI |
+| Kırklareli 20.8.1829 | Moltke: Budberg 20 Ağustos akşamı Kirklissa'da; son, Aslantaş s. 46-47 (Edirne, Kırkkilise, Bergos birlikte) | VAR |
+| Lüleburgaz 8.9, Babaeski 7.9.1829 | Moltke s. 441: Roth 7'sinde Eskibaba, 8'inde Luleh Burgass | VAR |
+| Vize 6.9, İğneada 29.8.1829 | Moltke s. 440: Pahlen 6'sında Visa; Greig 29 Ağustos'ta Iniada. Bitiş Edirne'den, beyanlı | VAR / BEYANLI |
+| İslimye 12.8, Yanbolu 14.8.1829 | Moltke s. 395-401: 12 Ağustos muharebesi, 37. Avcı Alayı garnizonda; ordu 14 Ağustos'ta Yanbolu'ya. Bitiş Mayıs 1830, ay düzeyi beyanlı | VAR / BEYANLI |
+| Muş 1387-01-22 | Yerleşim ve m-008871 aynı günde; önceki YANLIŞ giderildi | VAR |
+
+**Takvim:** bakılan kayıtlarda +12'nin iki kez eklendiği yer bulunmadı. Uyarı: Chesney ve Monteith takvim belirtmez ve karışıktır. Monteith'te Arpaçay geçişi 26 Haziran (Gregoryen; Chesney 14 Haziran), Kars topçu ateşi 23 Haziran (Jülyen). Chesney'nin Anapa günü (23 Haziran) da Gregoryen diziye uyar. Bu iki kitaptan alınacak yeni günlere toplu +12 uygulanmamalı, her gün ayrıca sınanmalıdır.
+
+**İşgal edilmediği hâlde işgalli görünen yer:** Rus işgalli yerlerin listesi gözle tarandı; açılan kaynaklara aykırı yer görülmedi. Ters yönde eksik: Ahtapolu, Moltke'nin İğneada cümlesinde birlikte alınan limandır (Ajeboli, s. 440); çizilmedi ve borçta anılmıyor. Umur Fakih de Moltke'nin saydığı Rus yayılma hattındadır (Umur-Faki, s. 394-395), işgalsiz görünür.
+
+**Küçük notlar:** m-015221 `ic_not_gun`daki «tazminat şartı okunan kaynakta YOK» cümlesi artık bayattır (Düzen yazar). İshakçı'nın 5 Temmuz günü beyanlı üst sınırdır; kaydın kendi notu haziran başını anar. Yapı taramasında (kendi betiğim; denetle değil) maddesiz yeni kırılma çıkmadı.
+
+**Hüküm: YANLIŞ 0, BEYANSIZ 0. GİRER.**
