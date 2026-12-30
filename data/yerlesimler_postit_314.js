@@ -14,7 +14,7 @@ window.YERLESIMLER_POSTIT_314 = [
   neden:"kur: KURULUŞ DEĞİL — HARİTADA GÖRÜNME ALT SINIRI (şırnak kalıbı): yer 1430'dan beri bilinir (TDV TAŞLICA); kayıt yalnız Karadağ'a ait bölgenin Habsburg'a emilmesini önlemek içindir (post-it #314).",
   s:[
     {f:"1913-05-30",t:"1918-11-26",d:"karadag",kaynak:"Londra Antlaşması 1913-05-30 (kronoloji m-016909; atlas Yenipazar/Midye-Enez için aynı günü kullanıyor); Pljevlja'nın Karadağ'a bırakıldığı gün-teyidi: Wikipedia 'Pljevlja' ve Acta Histriae 2018 (Leković) yalnız arama sonucunda görüldü, TDV 403 verdi → OKUNMADI; gün BEYANLI YAKLAŞIKLIK, çift teyit yok"},
-    {f:"1918-11-26",t:"1945-11-29",d:"yugoslavya",kaynak:"zincir Cetinje'den devralındı (Podgorica kararı 1918-11-26; gün o kaydın kaynağı)"},
+    {f:"1918-11-26",t:"1918-12-01",d:"sirbistan-kralligi",kaynak:"GEZI-BALKAN-HAVVA-3012: Podgorica Meclisi Karadağ'ın SIRBİSTAN ile birleşmesini ilan etti (Treccani, Enciclopedia Italiana «Montenegro», okundu: «l'unione del Montenegro alla Serbia»; Treccani günü 12.11.1918 verir, atlas günü 26.11 = kronoloji m-017410, değiştirilmedi); SHS Krallığı 1.12.1918 (künye yugoslavya f). · ÖNCEKİ: zincir Cetinje'den devralındı (Podgorica kararı 1918-11-26; gün o kaydın kaynağı)"},{f:"1918-12-01",t:"1945-11-29",d:"yugoslavya",kaynak:"SHS Krallığı 1 Aralık 1918: künye yugoslavya f (atlas künyesi TDV «Yugoslavya» gösterir; bu turda TDV okunmadı). GEZI-BALKAN-HAVVA-3012."},
     {f:"1945-11-29",t:"1992-04-27",d:"yugoslavya-federal",kaynak:"zincir Cetinje'den devralındı (gün o kaydın kaynağı)"},
     {f:"1992-04-27",t:"2000-12-31",d:"yugoslavya-federal-cumhuriyeti",kaynak:"zincir Bijelo Polje'den devralındı (data/yerlesimler_halef_1946.js)"}
   ],
