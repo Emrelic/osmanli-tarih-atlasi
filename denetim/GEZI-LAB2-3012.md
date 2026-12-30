@@ -14,6 +14,36 @@ Yalnız tam metni okunmuş akademik kaynak; günler Gregoryen.
   Şubat-Nisan 1919 Alman garnizonu/BHC/Litvanya Belarus alayı ara dönemi yazılmadı (beyan).
 - Maddeler m-940616 … m-940620 (dosya ortasına, m-017449'un arkasına — `gezi-lab-3012`'nin dosya sonu eklemesiyle çatışmasın diye).
 
+## BIRLESIK-3012-TUR2 «maddesi olmayan `s:` kırılması» — 28 gün (dal birlesik-3012 109efff15 ile birleştirildi)
+
+Ölçüm: denetle.py 2s YER kolunun sade kopyası (LAB scratchpad `kapanis.js`; taraf kolu ve eş-ad muafiyeti yok — resmî sayı Mac denetle'de).
+**16 kapandı · 4 madde gerekmez · 8 açık.**
+
+| Gün | Sonuç |
+|---|---|
+| 1314-03-14 | m-940639 Edinburgh Kalesi (DNB Henderson; Jülyen) |
+| 1370-04-09 | m-940638 Timur kurultayı (Forsyth/Bellew 1875 — ZAYIF, ±1-2 gün Jülyen) |
+| 1400-03-01 → **1400-04-01** | GÜN DÜZELTİLDİ (13 kayıt + künye tran t, ho f; Toàn thư q. 8, ay 2/28) + m-940628 |
+| 1527-06-15 → **1527-07-22** | GÜN DÜZELTİLDİ (8 kayıt + künye mac f; ay takvimi 6/15 Batı günü sanılmıştı; Toàn thư q. 15) + m-940629 |
+| 1536-10-30 | m-010986'ya `yer` (Frösön, Sveg) eklendi |
+| 1643-10-11 → **1643-11-22** | GÜN DÜZELTİLDİ (6 kayıt; Mingshi q. 24 壬申) + m-940632 · dashun künyesi 1644-01-01'de başlıyor (kayıtlar önce) — BORÇ |
+| 1644-09-09 | m-940633 Chengdu (Shubi) · VERİ: Zhang Xianzhong = Daxi, kayıtlar `dashun` — künye BORÇ |
+| 1645-06-08 | m-940634 Nanjing (Qingshi gao q. 4) |
+| 1650-09-13 | m-940640 Dunbar (HES BTL7) |
+| 1655-05-20 | m-940641 Jamaika (Venables, Camden 1900; Jülyen 10 Mayıs) |
+| 1680-02-01 → **1680-02-03** | GÜN DÜZELTİLDİ (3 kayıt; Qingshi gao q. 6 甲午) + m-940635 |
+| 1681-12-07 | m-940636 Kunming (Qingshi gao q. 6) |
+| 1786-07-21 | m-940630 Tây Sơn Thăng Long (Cương mục q. 46; AY — 21 Temmuz kaynakta yok) |
+| 1883-08-25 | m-940631 Harmand Antlaşması (metin, Digithèque MJP) |
+| 1932-03-09 | m-940637 Puyi (FRUS 1932 III d746) |
+| 1936-07-18/19 | sade ölçümde m-017970/971 ile kapalı görünüyor (Sevilla/Palma) — resmî listede YOK idi; Mac denetle'de bakılmalı |
+| 0804, 1661, 1902-08-06, 1902-11-20 | **madde gerekmez** — kayıt başlangıcı (`undefined` → sahip) |
+| 1296-01-01 | AÇIK: yıl yer tutucusu; Balliol'ün tahtı bırakışı 10 Temmuz 1296 J (= 17 Temmuz G) yalnız POMS arama özetinden |
+| 1540-05-17, 1555-07-23 | AÇIK: Kannauj günü bulunamadı; Humayun 23 Temmuz yalnız Malleson 1890 (zayıf). Rajagriha (Bihar) Delhi olayına bağlanamaz |
+| 1573-08-15 | AÇIK: Shinchō kōki 7/18 = 15 Ağustos J; ama Dazaifu (Kyūshū) 1573'te Oda'ya bağlı değildi — BIT-YASAYAN türetmesi şüpheli |
+| 1644-10-01 | AÇIK: Taiyuan'ın alınış kaydı 1644-11-11 (Qingshi gao q. 4); Gansu kentleri ayrı — kaydırılmadı |
+| 1652-02-14, 1660-06-08 | AÇIK: yalnız archontology (akademik değil). Bamburgh (Northumberland) 1281-1652 `__BOSLUK__` — İngiliz kraliyet kalesi; kaynak okunamadı (Historic England 403) |
+
 ## Borç (sürüyor / yazılmadı)
 
 - **Brest-Litovsk**: yalnız IPN takvimi (1 Ağustos 1920 Kızıl Ordu, 19 Ağustos 1920 Polonya); 1915 Alman alışı ve 1919 Polonya alışı
