@@ -3104,3 +3104,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-KURULUS-3012-14: 0966-01-01 Mieszko maddesinde harita boş (Polonya yerleşimlerinde o çağ zinciri yok).
 - [ ] B-GEZI-KURULUS-3012-15: Berdiçev ve Fastiv 1569-07-01 e dek Litvanya görünüyor; Kiev voyvodalığı komşuları 1569-06-06 da Kraliyet e geçiyor (voyvodalık bağı kaynakla doğrulanacak, 24 günlük pencere).
 - [ ] B-GEZI-KURULUS-3012-16: yıl hassasiyetli Venedik maddeleri (1479-01-01 m-038638, 1500-01-01 m-038654) harita kırılmasından (1479-08-01, 1500-08-09) önce açıldığı için değişimi göstermiyor; aynı olayın günlü maddeleri (m-010073, m-010354) var.
+- [ ] B-GEZI-KURULUS-3012-17 (post-it açılamadı: hız freni, 30.12): 1516-01-23..1714 güney Alçak Ülkeler (Brüksel, Anvers, Gent, Namur) «ispanya», Amsterdam 1581 e dek «habsburg-hollandasi»; V. Karl döneminde (1516-1555) tek yapı olmalı mı, ispanya geçişi 1556 mı (akademik kaynakla karar; okunmadı).
