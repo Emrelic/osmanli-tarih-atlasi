@@ -316,11 +316,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"824 (1421) yılında Memlük Sultanı el-Melikü'n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve beyliğine döndü.",
   kaynak:"karamanogullari", yer_id:"Kahire" },
 
-{ kimlik:"m-009395","toprak":false,  taraflar:["karaman"], t:"1423-01-01", b:"II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü", tur:"son",
+{ kimlik:"m-009395","toprak":false,  taraflar:["karaman"], t:"1423-02-09", b:"II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü", tur:"son",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Antalya",
-  d:"826 (1423) yılında Antalya kuşatması sırasında bir top güllesi isabetiyle II. Mehmed Bey öldü.",
-  kaynak:"karamanogullari" },
+  d:"27 Safer 826 (9 Şubat 1423) günü Antalya kuşatması sırasında bir top güllesi isabetiyle II. Mehmed Bey öldü.",
+  kaynak:"karamanogullari · Y. Başkan, İstanbul Ü. doktora tezi (2007), s.39" },
 
 { kimlik:"m-009488","toprak":false,  taraflar:["karaman"], t:"1432-01-01", b:"Tâceddin İbrâhim Bey, Karaman'da büyük külliyesini tamamlattı", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar"],

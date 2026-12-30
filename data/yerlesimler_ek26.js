@@ -80,7 +80,7 @@ window.YERLESIMLER_EK26 = [
      {f:"1991-04-09",t:"2000-12-31",d:"gurcistan-cumhuriyeti",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye gurcistan-cumhuriyeti f ucunun kaynağı — Suny, Making of the Georgian Nation (1994) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Library of Congress Country Studies / Britannica ilgili ulke maddesi; bagimsizlik ilani gunu devletler dizini f degeri"}],
   d:[
      {f:"1574-01-01",t:"1609-01-01",kesinlik:"yil",kaynak:"Z. Shashikadze, «The final seizure of Batumi and the establishment of Ottoman administrative authority», Herald of Oriental Studies 6/2 (2023), s.48 dipnot 24: Acara sancağının 1574 tarihli mufassal defteri",ic_not:"BEYANLI YAKLAŞIKLIK: en geç uç · GEZI-BEYLIK-3012"},
-     {f:"1617-01-01",t:"1878-03-03",kesinlik:"yil",kaynak:"Z. Shashikadze, «The final seizure of Batumi and the establishment of Ottoman administrative authority», Herald of Oriental Studies 6/2 (2023), s.40-41",ic_not:"BEYANLI YAKLAŞIKLIK: dönüş yılı Batum’unkidir · GEZI-BEYLIK-3012"},
+     {f:"1617-01-01",t:"1878-03-03",kesinlik:"yil",kaynak:"Z. Shashikadze, «The final seizure of Batumi and the establishment of Ottoman administrative authority», Herald of Oriental Studies 6/2 (2023), s.40-41",ic_not:"BEYANLI YAKLAŞIKLIK, EN GEÇ UÇ: dönüş yılı Batum’unkidir; kaynak yılı vermez, 1615 ile 1617 arasıdır · GEZI-BEYLIK-3012"},
      {f:"1918-04-14",t:"1918-12-24",kaynak:"gün komşudan: Batum · TDV batum, Sarı-ES (Batum sancağı, Acara)"}], v:[] },
 
 // ───────── ERMENİSTAN HATTI · Arpaçay (Ahuryan) ─────────

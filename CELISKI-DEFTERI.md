@@ -2189,7 +2189,9 @@ Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kı
 
 TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kuruldu, Antalya 1423'te alındı · S. Alıç, MJH XIV (2024), s. 146: Osman Çelebi İstanos'taydı, Antalya'yı Firuz Bey'in ölümünden sonra atanan Hamza Bey yönetiyordu · H. Başkan (doktora tezi, 2007): Antalya kalesi Osmanlı'nın elindeydi, muhafızı Firuz Bey oğlu Hamza Bey'di. Son iki kaynak 1422-1423'teki durumu gösterir, 1402-1413 için gün vermez. Harita değişmedi, AÇIK.
 
-Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. Elmalı ve Finike 1423’e dek Teke. KAPANDI.
+Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. ~~Elmalı ve Finike 1423’e dek Teke.~~ KAPANDI.
+
+Düzeltme (30.12.2026, bağımsız sınama bulgusu, kaynakta doğrulandı): iç kesim (Elmalı, Finike, Kaş) 1402-1423 Karamanoğulları’ndadır (Alıç 2024 s. 145-146: «Antalya ve Alâiye dışında kalan bütün Teke-ili»; Kofoğlu, SEMA 4, 2019, s. 42: 1402-1415). TDV’deki “beylik yeniden kuruldu” ifadesine karşı iki akademik kaynak; Osman Çelebi yalnız İstanos’taydı. Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan 2007 s. 39), Ocak 1423 kuşatmanın başlangıcıdır. Âşıkpaşazâde 831 ve Neşrî 830 der, seçilmedi.
 
 ## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
 
