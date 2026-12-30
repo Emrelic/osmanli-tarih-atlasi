@@ -117,3 +117,15 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | Güney Vietnam Cumhuriyeti 1975-76 | Geçici Devrimci Hükûmet künyesi | Güney bu 14 ay `vietnam-dc` renginde | Künye yok |
 | Doğu Cava'da kırmızı parça | Yaklaşık 7,9 G, 114 D'de küçük yabancı renkli petek parçası | Yalnız görüntü | Motor çıktısı, sebep ölçülmedi |
 | `singapur-kolonisi` künyesi | `harita:"ingiliz-malaya"` kaldırılsın; kendi rengi `renkler.py`de var (#188a24) | 1957-08-31 - 1959-06-03 arasında bütün Malaya'nın üstünde "Singapur Kolonisi" yazıyor (aynı `harita:` anahtarını Malezya da kullanıyor) | Künye kararı |
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+### Orta Asya ikinci gezisinin künye istekleri (30.12.2026)
+
+| İstek | Dönem | Bugünkü durum | Tür |
+|---|---|---|---|
+| Duğlat beyliği (Mirza Ebûbekir; Kaşgar, Yarkent, Hotan) | 1480-1514 | Beyanlı boşluk (Tarikh-i-Rashidi; UNESCO HCCA V) | Künye ve renk yok |
+| `yarkent-hanligi` bağlılığı | 1680-1705 Cungar'a bağlı (UNESCO HCCA V, s.183, 194; son yıl 1696 da veriliyor) | `tabi:` yok | Künye değişikliği |
+| Hezâreler (Orta Afganistan) | 1819-1893 | Beyanlı boşluk (UNESCO HCCA V, s.299; VI, s.432) | Künye ve renk yok |
+| Künye maddesi m-024651 | 1465 | Dayanağı Vikipedi; Rashidi Yarkent'i yaklaşık 1468-69, Kaşgar'ı 1480 verir | Künye maddesi |
+| Künye maddesi m-025876 | 1680 Turfan | Harita 1679 (UNESCO HCCA V, s.149, 157) | Künye maddesi |
+<!-- GEZI-ORTAASYA2-3012-SON -->

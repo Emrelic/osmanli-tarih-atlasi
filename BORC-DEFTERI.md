@@ -3690,3 +3690,22 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Cezayir kıyısında okunup günü bulunamayanlar: Merînîlerin 1393'teki kısa işgali (Mercier II s. 377), Şerşel ve Tenes'in 1518'deki kısa isyanı (Grammont s. 30). Haritaya yazılmadı.
 - Bakılmadı: Cicel'de Oruç Reis 1519'dan önce vardı (Mercier III s. 15-17), kayıt 1519'a dek Hafsî. Tîzî Vezzû 1281-1519 Zeyyânî kaydının kaynağı yok.
 - Katîf 1521: Castanheda V bl. 60 ve Barros III/6 bl. 5 kaleyi de Portekiz ve Hürmüz adına Reis Şeref'in teslim aldığını yazar; kayıt TDV'ye göre 1524'e dek Cebrî. Hakemli bakılmalı.
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+## B-GEZI-ORTAASYA2-3012 — Orta Asya ve Afganistan, ikinci gezi (dal `gezi-orta-asya2-3012`, 30.12.2026)
+
+- [ ] B-GEZI-ORTAASYA2-3012-1: daldaki düzeltmeler koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. Birleştirmede paketle yenile, surum_damgala ve denetle KASA'da koşar.
+- [ ] B-GEZI-ORTAASYA2-3012-2: "MADDE YOK" veren kareler (site o günde maddeyi göstermedi, bakılmış sayılmadı): Hokand 1864-06-24, 1876-03-02 (iki madde); Yakub Bey 1871-07-04; Türkistan ÖSSC 1919-01-21, 1919-10-08, 1920-06-22; Alaş 1918-01-01.
+- [ ] B-GEZI-ORTAASYA2-3012-3: m-012456, Hîve'nin Buhara'ya geçişinde m-012457'nin mükerreri görünüyor; hangisinin kalacağına karar verilmedi.
+- [ ] B-GEZI-ORTAASYA2-3012-4: Aksu ve Üçturfan 1504'te Mirza Ebûbekir'ce yağmalandı (Tarikh-i-Rashidi); sonraki sahip okunmadı, Moğulistan kaldı.
+- [ ] B-GEZI-ORTAASYA2-3012-5: Türkistan'ın Hokand'a geçişi 1816 yazıldı; Iranica'nın tam metni okunmadı (Ç-TURKISTAN-1816).
+- [ ] B-GEZI-ORTAASYA2-3012-6: Kuça, Karaşar ve Turfan'ın Moğulistan'dan Yarkent Hanlığı'na geçiş yılı okunmadı; harita Muhammed Han'ın tahta çıkışını (1591) kullanır (UNESCO HCCA V, s.185).
+- [ ] B-GEZI-ORTAASYA2-3012-7: Çerçen ve Çarklık'ın 1514 ucu ile Yarkent Hanlığı'nın 1705 sonu için yere özgü kaynak okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-8: Hucend'in 1841-42 kışında kısa süre Hokand'a dönüşü gösterilmedi, iki ucu okunmadı. 1842-43'teki kesin dönüşün günü de okunmadı; Taşkent'le birlikte 1843-02-01 yazıldı (Nalivkine 1889).
+- [ ] B-GEZI-ORTAASYA2-3012-9: Dört dolgu noktası beyandır: Çatkal ve Kökşaal vadilerinde bağın kaynağı yok, Gur ile Hezâre dağlarında bağ UNESCO HCCA V'ten. Hezâre dağları 1819-1893 beyanlı boşluk: Kâbil'e bağlılık derecesi okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-10: canlı haritada Rusya-Kazak sınırı boyunca (Ural, Orsk, Troitsk) boyasız şerit görüldü. Önceki dallarda konan noktalar kapatıyor olmalı; ölçülmedi, sonraki koşudan sonra bakılacak.
+- [ ] B-GEZI-ORTAASYA2-3012-11: Kuça künyesinin m-027799 maddesi 1864-01-01, harita 1864-06-04 (m-015809). TDV yalnız yıl verir, 3-4 Haziran gecesi EBSCO özetindendir; akademik kaynakta gün okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-12: Kırgızistan 1991-10-12 karesinde Çin sınırı boyunca Sovyetler Birliği renginde ince şerit var; sebebi ölçülmedi, sonraki koşudan sonra bakılacak.
+- [ ] B-GEZI-ORTAASYA2-3012-13: Sayram ve Çimkent'in Özbeklere dönüşü için 1517 en geç yıldır. Taşkent 1512 ucu Semerkant günüdür; Özbekler Taşkent'i ondan sonra aldı, gün okunmadı.
+- [ ] B-GEZI-ORTAASYA2-3012-14: Ura-tepe'yi (İstaravşan) emir 1841 güzünde aldı, kışın yitirdi (Howorth II/2, s.793); harita 1842-01-01 der. Aksu 1877-10-18 ile Hucend 1802-01-01 günlerinin, Ak-Meçit 1500 ucunun kaynağı okunmadı.
+<!-- GEZI-ORTAASYA2-3012-SON -->

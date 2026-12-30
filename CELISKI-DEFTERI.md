@@ -2385,3 +2385,23 @@ EB1911: 9 Nisan (atama duyurusu). Kárbin Ákos, «A második Wekerle-kormány m
 
 ## Ç-VIKI2-3012-12 (30.12.2026) — Beust / Andrássy (m-039091, Ç-VIKI-3012-7'ye ek) — AÇIK
 Beust'un düşüşü: EB1911 6.11.1871; ADB «Beust»: 8.11.1871; NDB 2 «Beust»: Reichskanzler 6.10.1871'e dek. Andrássy'nin atanması: ADB ve ÖBL 13.11.1871. Gün değiştirilmedi.
+
+## Ç-TASKENT-1808 — Hokand'ın Taşkent'i alışı (30 Aralık 2026, gezi-orta-asya2)
+
+TDV (m-014566): 1808 · İvanov 1939 (ZIV VII, s.124): Âlim Han'ın ölümünden (1809 baharı) bir yıl önce, 1808 · UNESCO HCCA VI (2005): 1809. İki bağımsız kaynak 1808 der; 1808 seçildi. KAPANDI.
+
+## Ç-TURKISTAN-1816 — Hokand'ın Türkistan (Yesi) şehrini alışı (30 Aralık 2026, gezi-orta-asya2)
+
+Encyclopaedia Iranica özeti: 1816 · Nalivkin (Fr. 1889, s.134-135): 1235 H. baharı (1819) · UNESCO HCCA V s.76: yıl vermez, Ömer Han devri (1810-1822) · İvanov 1939 Nalivkin'in bu yıllardaki tarihlerine güvenmez. 1816 tutuldu; daldaki 1815 maddesinin kaynağı yoktu, silindi. Iranica'nın tam metni okunmadı. AÇIK.
+
+## Ç-HIVE-1645 — Ebülgazi'nin Hîve'yi alışı (30 Aralık 2026, gezi-orta-asya2)
+
+TDV ve Desmaisons çevirisi (s.343, 1055 H.): 1645 · Howorth II/2 s.901: 1644. 1645 tutuldu. KAPANDI.
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+## Ç-KASGAR-1680 — Galdan'ın Kaşgar ve Yarkent'i bağlaması (30 Aralık 2026, gezi-orta-asya2)
+
+- UNESCO HCCA V, s.157 ve 193: 1680; s.193 dn.39 tarihlerin 1678 ile 1683 arasında değiştiğini, çoğunluğun 1680'i kabul ettiğini söyler. TDV'ye dayanan m-012815: 1682.
+- Karar: harita ve madde değişmedi, çelişki m-012815'te yazılı. İkinci bağımsız akademik kaynak okunmadı.
+- Durum: AÇIK.
+<!-- GEZI-ORTAASYA2-3012-SON -->
