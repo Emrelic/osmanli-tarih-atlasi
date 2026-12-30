@@ -570,10 +570,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"1849 anayasası yürürlükten kaldırıldı ve imparator doğrudan idareyi yeniden kurdu. Bach sisteminin on yılı, merkezîleşme ve modern bürokrasi ile birlikte sıkı bir polis rejimi anlamına geliyordu.",
   kaynak:"Wien Geschichte Wiki, 'Silvesterpatent', https://www.geschichtewiki.wien.gv.at/Silvesterpatent — Franz Joseph'in 31 Aralık 1851 tarihli patenti 1849 anayasasını kaldırdı", yer_id:"Viyana" },
 
-{ kimlik:"m-015558","toprak":true,  odak_yer:["Bükreş","Yaş"], t:"1854-01-01", b:"Kırım Savaşı'nda silahlı tarafsızlık — Rusya'nın Tuna'dan çekilmesi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015558","toprak":true,  odak_yer:["Bükreş","Yaş"], t:"1854-06-03", gun:"3 Haziran 1854", b:"Avusturya, Rusya'dan Eflak ve Boğdan'ı boşaltmasını istedi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","askeri","konu-askeri","konu-diplomasi"],
-  d:"Avusturya savaşa girmedi ama Tuna prensliklerine asker yığarak Rusya'yı çekilmeye mecbur bıraktı. 1849'da kendisini kurtaran Rusya'yı bu şekilde karşısına alması, imparatorluğu Avrupa'da yalnızlaştırdı.",
-  kaynak:"TDV `avusturya`: Avusturya tarafsızlığını korudu, sonra \"Rusya'yı çekilmek mecburiyetinde bırakmıştır (1854)\" · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
+  d:"Avusturya 3 Haziran 1854'te Rusya'ya bir ültimatom vererek Tuna prensliklerindeki işgale son vermesini istedi. Savaşa girmedi, ama bu baskı Rusya'yı aynı yaz çekilmeye mecbur bıraktı. 1849'da kendisini kurtaran Rusya'yı bu şekilde karşısına alması, imparatorluğu Avrupa'da yalnızlaştırdı.",
+  kaynak:"TDV `avusturya`: Avusturya tarafsızlığını korudu, sonra \"Rusya'yı çekilmek mecburiyetinde bırakmıştır (1854)\" · T. S. Birbudak, «1853-1856 Kırım Harbi'nde Osmanlı-Avusturya İlişkileri», Belleten (belleten.gov.tr/tam-metin/325/tur; okundu): Kont Buol'ün ültimatomu 3 Haziran 1854 · gezi-osmanli9-3112", kapsam_genis:true },
 
 { kimlik:"m-015573","toprak":false,  t:"1854-07-17", b:"Semmering demiryolu — Avrupa'nın ilk dağ demiryolu", tur:"reform", onem:4, dunya:3, kapsam:"ic", etiket:["teknoloji","ekonomi","imar","islahat","konu-bilim","konu-ekonomi","konu-imar","konu-islahat","konu-ulastirma"], yer_id:"", kapsam_genis:true,
   d:"Carl Ritter von Ghega'nın inşa ettiği Semmering geçişi tamamlandı ve Gloggnitz-Mürzzuschlag bağlantısı açıldı. Bir dağ silsilesini normal açıklıklı rayla aşan ilk demiryoluydu; Viyana'yı Trieste limanına bağlayan hattın kilit halkasıydı ve imparatorluğun iç pazarını birleştirdi.",

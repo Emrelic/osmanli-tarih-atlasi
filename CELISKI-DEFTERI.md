@@ -2800,3 +2800,19 @@ Karar genel koordinatörün, denetim raporu DENETIM-BALKANHARBI-3112 üzerine: h
 - Arnavutluk istiklâl ilânı (28.11.1912) yerine Londra: 13 yer; İşkodra ve Drivasto 14.05 yerine. İSTİSNA: Avlonya ve Kanina 28.11.1912 (geçici hükûmetin merkezi; Durham, s. 234 ve 309; Miller, s. 504 ve 508).
 - Önceki kayıt: BORC C-HARITA-1220-2 (20.12, "DOKUNULMADI, istenirse Londra'ya çekilir").
 - Ç-BIRLESIK10-3112-3, Van’ın Safevîlere geçişi: Karataş 2025 22 Eylül 1535 (künyesiz, açılamadı) · TDV irakeyn-seferi: Kanûnî’nin 23 Eylül 1535’te Ahlat’a varışından sonra, gün yok · TDV van: 1536 başı. Seçilen: 1535 sonbaharı, yıl düzeyi (madde ve dilim 1535-10-01, sıra işareti). AÇIK (gün veren ikinci kaynak yok).
+Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Atlas Ocak 1891 (21'ine konuldu, ay düzeyi), AÇIK.
+
+## Ç-BUKRES-1854 — Bükreş'in Ruslarca boşaltılması (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Bogdanoviç II: Ruslar 20 Temmuz Jülyen (1 Ağustos 1854) günü ayrıldı, Ömer Paşa 22 Ağustos'ta girdi · Birbudak (Belleten): Osmanlı birlikleri 6 Ağustos'ta şehri denetim altına aldı · The Annual Register 1854: Türkler 26 Temmuz'da girdi. KARAR: Rus çıkışı 1 Ağustos (Rus resmî tarihi, Birbudak'la uyumlu). Yergöğü çarpışması: Bogdanoviç 7 Temmuz, Annual Register 8 Temmuz; çekilme 7'yi 8'e bağlayan gece sayıldı.
+
+## Ç-AVUSTURYA-1857 — Avusturya'nın Memleketeyn'den çekilmesi (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Birbudak (Belleten; arşiv telgrafı, günü veren tek kaynak): 23 Mart 1857 · Revista de istorie LVC («Austria şi Unirea Principatelor Române»): 30 Mart 1857'ye kadar · Xenopol: Mart 1857. KARAR: 23 Mart.
+
+## Ç-KEREN-1889 — Keren ve Asmara'nın İtalyan işgali (30 Aralık 2026, GEZI-OSMANLI9-3112)
+
+Treccani: Keren 2 Haziran 1889 (Baldissera), Asmara 3 Ağustos 1889 (Asmara) · Wylde, Modern Abyssinia (1901): ikisi de Aralık 1889. KARAR: Treccani günleri. Asmara'nın harita dilimi antlaşmanın imza gününde (2 Mayıs 1889) kaldı.
+
+## Ç-BABADAG-1854 — Babadağ'ın Ruslarca tutulması (30 Aralık 2026, GEZI-OSMANLI9-3112)
+Bogdanoviç II (1876): 18 Mart Jülyen (30 Mart 1854), Uşakov'un öncüsü · Kovalevski (1868): Kazaklar 15 Mart Jülyen (27 Mart 1854). KARAR: 30 Mart (resmî tarih; şehri tutan birlik); üçüncü kaynak aranmadı.

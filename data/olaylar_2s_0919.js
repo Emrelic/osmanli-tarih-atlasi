@@ -483,10 +483,10 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"Nairobi City County, 'History', https://nairobi.go.ke/history — AYNEN: \"The area Nairobi currently occupies was essentially uninhabited swamp until a supply depot of the Uganda Railway was built by the British in 1899 linking Mombasa to Uganda.\" · Kenya Railways Corporation broşürü: \"1899: Rail head reach Nyrobi\" · hassasiyet: YIL" },
 
 // ── Yola 1901 ────────────────────────────────────────────────────────
-{ kimlik:"m-016612","toprak":true,  bolge:1, t:"1901-01-01", b:"Adamava paylaşıldı — Yola İngiliz Kuzey Nijerya'sında kaldı", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Yola",
+{ kimlik:"m-016612","toprak":true,  bolge:1, t:"1901-09-02", kesinlik:"ay", gun:"Eylül 1901 (gün kaynakta yok)", b:"İngilizler Yola'yı aldı — Adamava'nın batısı Kuzey Nijerya'ya katıldı", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Yola",
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
-  d:"Adamava, İngiltere'ye bağlı Kuzey Nijerya ile Almanya'ya bağlı Kamerun arasında paylaşıldı; Adama'nın dördüncü oğlu Bobbo Ahmedü İngiliz bölgesinde Yola emîri oldu.",
-  kaynak:"TDV `adamava` — AYNEN: \"1901’de Adamava, İngiltere’ye bağlı Kuzey Nijerya ile Almanya’ya bağlı Kamerun arasında paylaşılmış ve Adama’nın dördüncü oğlu Bobbo Ahmedü (Bobo Amadu), İngiliz bölgesinde Yola emîri olmuştur.\" · hassasiyet: YIL" },
+  d:"Yaklaşık 400 kişilik bir İngiliz kuvveti Eylül 1901'de Yola'ya yürüdü ve şehri hücumla aldı; emir Zübeyr kaçtı. Adamava, İngiltere'ye bağlı Kuzey Nijerya ile Almanya'ya bağlı Kamerun arasında paylaşıldı; Adama'nın dördüncü oğlu Bobbo Ahmedü İngiliz bölgesinde Yola emîri oldu.",
+  kaynak:"TDV `adamava` — AYNEN: \"1901’de Adamava, İngiltere’ye bağlı Kuzey Nijerya ile Almanya’ya bağlı Kamerun arasında paylaşılmış ve Adama’nın dördüncü oğlu Bobbo Ahmedü (Bobo Amadu), İngiliz bölgesinde Yola emîri olmuştur.\" · C. W. J. Orr, The Making of Northern Nigeria (1911; archive.org makingofnorthern00orrc, okundu), s. 101: Eylül 1901'de Yola'ya yaklaşık 400 kişilik kuvvet gönderildi, şehir hücumla alındı, emir kaçtı, tanınan vâris yerine geçirildi. Yalnız ay; gün Adamava'nın paylaşım maddesinden (m-016621), BEYANLI · gezi-osmanli9-3112" },
 
 // ── 1905 ─────────────────────────────────────────────────────────────
 { kimlik:"m-016671", bolge:1, t:"1905-01-01", kesinlik:"yil", b:"Orenburg-Taşkent demiryolunda Aral Denizi istasyonu açıldı — Aralsk yerleşimi kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Aralsk (Aral)",
