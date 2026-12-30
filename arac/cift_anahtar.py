@@ -122,7 +122,7 @@ def liste_metni(ham):
 def sinif(ad, a, b):
     if temiz(a) == temiz(b) or (dize(a) is not None and dize(a) == dize(b)):
         return "AYNI"
-    if dize(a) == "" and temiz(b):
+    if (dize(a) == "" or temiz(a) == "[]") and temiz(b):
         return "BOS"
     if METIN.match(ad) and dize(a) is not None and dize(b) is not None:
         return "METIN"
@@ -196,8 +196,8 @@ def sina():
                 "window.X=[{a:'it\\'s, a: b', b:`q`}];"]
     for t in temizler:
         bekle("temiz veride bulgu: " + t, not bul(t))
-    v = 'window.X=[{ad:"A",kaynak:"bir",f:"1",kaynak:"iki"},{"d":"x","d":"y"},{odak_yer:["P"],t:"1",odak_yer:["R"]},{n:1,n:1},{y:"",y:"Z"},{y:"Z",y:""},{taraflar:["R","o","x-y"],taraflar:"Ro"}];'
-    bekle("sınıflar", sorted(x[0] for x in bul(v)) == ["AYNI", "BOS", "ELLE", "ELLE", "LISTE", "LISTE", "METIN"])
+    v = 'window.X=[{ad:"A",kaynak:"bir",f:"1",kaynak:"iki"},{"d":"x","d":"y"},{odak_yer:["P"],t:"1",odak_yer:["R"]},{n:1,n:1},{y:"",y:"Z"},{d:[],d:[1]},{y:"Z",y:""},{taraflar:["R","o","x-y"],taraflar:"Ro"}];'
+    bekle("sınıflar", sorted(x[0] for x in bul(v)) == ["AYNI", "BOS", "BOS", "ELLE", "ELLE", "LISTE", "LISTE", "METIN"])
     y, _ = onar(v)
     bekle("birleşmiş metin", '"bir · iki"' in y)
     bekle("ELLE dokunuldu", '"d":"x","d":"y"' in y)
