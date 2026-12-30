@@ -3094,3 +3094,16 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-KUZEY-3012-16: Tebriz `isg` 1827-10-25 günü akademik kaynakta teyit edilemedi (bigenc 401, booksite 403, LSE tezi 10 MB sınırını aştı; Iranica aranıp bulunamadı). Madde ay hassasiyetinde.
 - [x] B-GEZI-KUZEY-3012-17: Navarin noktası EKLENMEDİ: mükerrer yok (Pylos Ano Englianos harabesi ~14 km, boş zincir), ama Modon noktası ~11 km'de ve 1500-1828 sahipliği aynı; ayrı nokta haritayı değiştirmez. Günü Modon'dan ayrılan bir madde gösterilmek istenirse Neokastro (1573) kaynaklı zincirle açılır.
 - [ ] B-GEZI-KUZEY-3012-18 (arayüz, not #658): «İşgal altında» lejantı dünya geneli; yama önerisi `denetim/ISGAL-LEJANTI-3012.md`. Ayrıca `ISGALCI_AD` 1789'da «Avusturya-Macaristan» yazdırıyor.
+
+- [ ] B-GEZI-KUZEY-3012-19 (30.12, rusya turu): mukerrer maddeler: Kazan 1552 (m-011232/m-011233 10-15; CELISKI hakemi 2 Ekim), birinci taksim, Zaporojye, Semerkant, Aigun, Ayastefanos; Kucuk Kaynarca 07-21 / m-013892 07-26. Silme/birlestirme yapilmadi.
+- [ ] B-GEZI-KUZEY-3012-20: Rusya icinde boyasiz delikler (Kazak bozkiri 1854, Sibirya 1877/1879/1710, Amur kuzeyi 1858, Ussuri dogusu 1860-1905). Motor/kosu kapsami; kosu 1228 haritasinda olculdu.
+- [ ] B-GEZI-KUZEY-3012-21: yeri olmayan maddelerde kamera Moskova'ya dusuyor (174 Mazurya, 188 Romanya, 100 Alaska devri). yer_kon eklenmeli.
+- [ ] B-GEZI-KUZEY-3012-22: 1905 karesinde ABD yerlesim adlari yila uymuyor (Fort Orange, Mohawk, Norridgewock).
+- [ ] B-GEZI-KUZEY-3012-23: Almanya/Avusturya sinirina bitisik isgal alanlari (Czestochowa 1914-08-03, Lodz 1914-12-06, Kielce 1915-05-13, Lublin/Chelm 1915-08) ekranda tarali secilmiyor, ilhak gibi gorunuyor. Veri isg dogru; cizim olculmedi.
+- [ ] B-GEZI-KUZEY-3012-24: 1877 Romanya uzerinde uc ust uste etiket (Birlesik Prenslikler / Birlesik Prensler / Bogdan).
+- [ ] B-GEZI-KUZEY-3012-25: veri rusya/himaye dedigi halde kosu 1228 haritasinda boyasiz: Ilimsk 1630, Selenginsk 1665, Kizil 1914-04-17. Sonraki tam kosuda yeniden bakilmali.
+- [ ] B-GEZI-KUZEY-3012-26: Kodiak zinciri 1792'de basliyor, madde 1784 (Uc Aziz). Kulca maddesi 1871-01-01, Gulca verisi 1871-07-04. Akademik gun olmadan degistirilmedi.
+- [ ] B-GEZI-KUZEY-3012-27: m 1915-08-26 'Bialystok, Brest, Grodno isgali': Bialystok'ta isg yok, Grodno isg 1915-09-03.
+- [ ] B-GEZI-KUZEY-3012-28: 'Uryanhay - Rus himayesi, Rusya Gecici Hukumeti'ne tabi' etiketi 1917-03'te Baltik uzerine ciziliyor (189, 190).
+- [ ] B-GEZI-KUZEY-3012-29: 'Isyan' lejanti da dunya geneli (Sibirya 1604 karesinde Erdel); isgal yamasi bunu kapsamiyor.
+- [ ] B-GEZI-KUZEY-3012-30: rusya turunda bakilmayan madde kaldi (toprak disi, dusuk onem): sayisi denetim/GEZI-KUZEY-TAMBOY-3012.md basinda.

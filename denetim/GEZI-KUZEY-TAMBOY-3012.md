@@ -415,3 +415,140 @@ Resimler 624 px özgün dosyalar, tek tek açıldı. Yalnız bakılan maddeler y
 - 064 1525-01-01#1 Prusya biatı — Töton Devleti dünyevî düklüğe dönüştü — yetersiz: Prusya cercevede yok
 - 065 1526-03-10#1 Mazovya Piast hanedanı sona erdi: Mazovya (Varşova) Polonya tacına birleşti — tam boy
 - 073 1569-07-01#1 Lublin Birliği ile Litvanya'yla tam birleşerek Lehistan-Litvanya Birliği'ni oluşturdu — tam boy
+
+## rusya (30.12, ikinci tur; canli site, kosu 1228)
+
+Acilan: 132 / kalan 190. Kalan 58 madde (toprak disi, dusuk onem) BAKILMADI. `bakti` yazilmadi.
+
+- 001 1547-01-16#2 IV. İvan çar olarak taç giyer: Moskova Büyük Knezliği Rusya Çarlığı olur — tam boy
+- 002 1552-08-23#1 IV. İvan'ın ordusu Kazan'ı kuşattı — tam boy
+- 003 1552-10-02#1 Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti — mukerrer Kazan maddesi (B-19)
+- 004 1552-10-15#1 Kazan Hanlığı'nın düşüşü: IV. İvan Kazan'ı alır, Rusya Orta İdil'e yerleşir — mukerrer Kazan maddesi (B-19)
+- 005 1552-10-15#2 Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti — mukerrer Kazan maddesi (B-19)
+- 007 1557-01-01#1 Hac yolu kapandı — Orta Asya müslümanları İstanbul'a elçi gönderdi — tam boy
+- 012 1579-08-30#1 Lehistan-Litvanya Polotsk'u geri aldı — yetersiz: Polotsk cercevede yok
+- 015 1586-01-01#1 Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu — tam boy
+- 016 1598-08-20#1 Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi — tam boy
+- 017 1604-01-01#2 Tomsk kalesi kuruldu — Sibirya lejantinda Erdel isyani (B-29)
+- 018 1618-12-11#1 Deulino Mütarekesi — Smolensk, Çernigov ve Novgorod-Seversk Lehistan'a bırakıldı — tam boy
+- 019 1630-01-01#2 İlimsk kışlağı kuruldu — Yenisey'den Lena'ya geçiş yolunda — SUPHELI: Ilimsk boyasiz, veri 1630 rusya (B-25)
+- 021 1665-01-01#2 Selenginsk ostrogu kuruldu — Moğol sınırına doğru — SUPHELI: Selenginsk boyasiz, veri 1665 rusya (B-25)
+- 022 1667-02-09#1 Andrusovo: Sağ Yaka Lehistan'a döndü (Bila Tserkva, Fastov, Kaniv, Çerkasi, Uman, Vinnitsa — tam boy
+- 023 1682-05-07#1 III. Fyodor öldü, I. Petro çar ilan edildi — yetersiz: genel Moskova karesi
+- 024 1685-06-01#1 Albazin kalesi ilk Mançu kuşatmasından sonra Haziran 1685'te yanıp yıkıldı — tam boy
+- 025 1686-05-16#1 Ebedî Barış: Polonya Kiev'i ve sol yaka Ukrayna'yı Rusya'ya bıraktı — yetersiz: Kiev gorunmuyor
+- 026 1689-09-06#1 Nerçinsk Antlaşması — ilk Rus–Mançu sınırı — tam boy
+- 028 1709-06-29#1 Bi ve Katun'un birleştiği yerde ilk Bikatun ostrogu (sonraki Biysk) inşa edildi — tam boy
+- 029 1710-01-01#1 Zungar müfrezesi zaysan Duhar komutasında ilk Bikatun ostrogunu yaktı — yetersiz: kure gorunumu; Sibirya delikleri (B-20)
+- 030 1711-07-11#1 Prut kıyısında Rus ordusu Osmanlı kuvvetlerince çevrildi (Stănileşti) — tam boy
+- 031 1718-01-01#2 Semipalatinsk kalesi kuruldu — İrtiş hattı Cungar sınırına ilerledi — tam boy
+- 032 1720-01-01#2 İrtiş hattı: Koryakovsk forpostu (Pavlodar) ve Ust-Kamenogorsk kalesi kuruldu — tam boy
+- 033 1721-09-10#1 Nystad Antlaşması — Büyük Kuzey Savaşı sona erdi, Baltık kıyıları Rusya'ya geçti — tam boy
+- 034 1721-11-02#2 Rusya İmparatorluğu ilan edildi — I. Petro İmparator unvanını aldı — tam boy
+- 036 1723-09-23#1 Petersburg Antlaşması: Derbend, Bakü ve Hazar'ın güney kıyıları Rusya'ya bırakıldı — tam boy
+- 038 1727-10-12#1 Bur Antlaşması ve protokolleri — Moğolistan'ın kuzeyinde Rus–Çin sınırı çizildi — tam boy
+- 039 1732-01-01#1 Reşt Antlaşması: Rusya Hazar kıyısındaki toprakların bir kısmını İran'a iade etti — tam boy
+- 040 1735-01-01#1 Gence Antlaşması: Rusya Hazar kıyısından çekildi — aday: madde yil gunlu (1735-01-01), Gence Ant. Mart 1735; degistirilmedi
+- 043 1762-07-09#1 II. Katerina darbeyle tahta çıktı — III. Petro devrildi — tam boy
+- 044 1770-01-01#1 Ubaşi göçü — 300.000 Kalmuk yola çıktı, 70.000'i vardı — tam boy
+- 045 1772-08-05#1 Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı  — mukerrer birinci taksim (B-19)
+- 046 1772-08-05#2 Lehistan'ın Birinci Paylaşımı: Prusya, Rusya ve Avusturya Lehistan-Litvanya'dan toprak alı — mukerrer birinci taksim (B-19)
+- 047 1773-09-28#1 Yemelyan Pugaçov Yayık Kazakları'nı ayaklandırdı — Pugaçov İsyanı başladı — tam boy
+- 048 1773-09-30#1 Polonya meclisi birinci paylaşmayı onayladı — tam boy
+- 050 1774-07-21#2 Küçük Kaynarca: Kırım Hanlığı Osmanlı'dan bağımsız sayıldı (Aluşta, Arabat, Anapa, Taman); — yetersiz: Kerc secilmiyor; madde 07-21, m-013892 07-26 (mukerrer, B-19)
+- 051 1774-07-26#1 Küçük Kaynarca Antlaşması: Kırım Hanlığı bağımsız olur, Kerç ve Yenikale Rusya'ya bırakılı — tam boy
+- 052 1775-06-15#1 Zaporojye Seçi Rus ordusunca dağıtıldı — Zaporojye Kazak ordusunun sonu — mukerrer Zaporojye (B-19)
+- 053 1775-06-15#2 Zaporojye Siçi Rus ordusunca dağıtılır: Zaporojye Kazak Hetmanlığı sona erer — mukerrer Zaporojye (B-19)
+- 055 1783-07-01#1 Suvarov kıyımı — Nogay direnişi ezildi — tam boy
+- 056 1784-01-01#1 Şelihov, Kodiak'ta Üç Aziz Körfezi yerleşimini kurdu — Alaska'da ilk kalıcı Rus yerleşimi — Kodiak boyasiz; veri 1792'de basliyor, madde 1784 (B-26)
+- 057 1793-01-23#2 İkinci Taksim: Rusya Rivne, Minsk, Kamaniçe, Bar, Vinnitsa, Braslav, Bila Tserkva'yı; Prus — tam boy
+- 058 1795-10-24#2 Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, — tam boy
+- 061 1801-09-12#1 Kartli-Kaheti (Gürcistan) krallığı Rusya'ya ilhak edilir — DUZELTILDI: m-014414 1801-09-24
+- 063 1804-01-15#1 Gence Hanlığı'nın sonu: Ruslar Gence'yi aldı, Cevad Han şehid düştü — tam boy
+- 064 1804-05-07#1 İmereti Krallığı Rus himayesine girdi — Osmanlı tâbiliği sona erdi — tam boy
+- 066 1809-10-14#1 Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya — yetersiz: Tarnopol secilmiyor
+- 067 1811-12-23#1 Eski Finlandiya (Viipuri ili) Finlandiya Büyük Dükalığı'na bağlandı — tam boy
+- 068 1812-05-28#2 Bükreş Antlaşması: Prut-Dinyester arası (Besarabya) Rusya'ya bırakılır — SUPHELI: Besarabya Bogdan renginde (B-13)
+- 069 1812-08-21#1 İran ordusu Lenkeran'ı aldı — tam boy
+- 070 1813-01-01#1 Ruslar Lenkeran'ı aldı: Talış Hanlığı'nın merkezi Rus eline geçti — tam boy
+- 071 1813-10-24#1 Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı — tam boy
+- 072 1815-09-26#1 Kutsal İttifak — Rusya, Avusturya ve Prusya hükümdarları Paris'te birleşti — tam boy
+- 079 1824-01-01#1 Karkaralı ve Kökçetav dış okrugları açıldı — Orta Cüz'de hanlık kalktı — tam boy
+- 081 1828-02-22#1 Türkmençay Antlaşması: Revan ve Nahçıvan Rusya'ya, Aras sınır oldu — tam boy
+- 082 1829-09-14#2 Edirne Antlaşması: Anapa ve Poti Rusya'ya bırakılır, Çerkez kıyısında Osmanlı hâkimiyeti s — tam boy
+- 084 1846-11-11#1 Avusturya Kraków Serbest Şehri'ni ilhak etti — tam boy
+- 085 1850-01-01#2 Revan (Erivan) guberniyası Kafkasya Genel Valiliği'ne katıldı — tam boy
+- 086 1854-03-28#1 Britanya Rusya'ya savaş ilân etti — Kırım Savaşı'na Osmanlı'nın yanında girdi — yetersiz: kure gorunumu
+- 087 1854-06-22#1 I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı — bozkirda boyasiz delikler (B-20)
+- 088 1855-02-07#1 Şimoda Antlaşması — Kuriller'de sınır Etorofu-Uruppu arasından geçti, Sahalin bölünmedi — tam boy
+- 090 1856-01-01#2 Çokan Velihanoğlu Manas destanı'nın bir varyantını derledi — tam boy
+- 091 1858-05-28#1 Aigun Antlaşması — Amur Rus–Çin sınırı oldu — mukerrer Aigun; Amur kuzeyinde boyasiz alan (B-20)
+- 092 1858-05-28#2 Aigun Antlaşması — Qing, Amur'un sol kıyısını Rusya'ya bıraktı — mukerrer Aigun; boyasiz alan (B-20)
+- 093 1860-11-14#1 Pekin Ek Antlaşması — Ussuri'nin doğusu Rusya'ya geçti — Ussuri dogusunda boyasiz alan (B-20)
+- 094 1864-01-01#4 Kırgızlar Rus hâkimiyetine girdi — tam boy
+- 095 1864-06-12#1 Türkistan (Yesi) şehri Rus kuvvetlerince alındı — tam boy
+- 096 1864-10-04#1 Çimkent Rus ordusunca alındı — Hokand'ın sınır kaleleri düştü — tam boy
+- 097 1864-10-07#1 Tarbagatay (Çuguçak) Protokolü — Orta Asya'da Rus–Çin sınırı çizildi — tam boy
+- 098 1865-01-01#1 Kitlesel göç sona erdi — Nogaylar Anadolu'ya iskân edildi — tam boy
+- 099 1866-06-05#1 Hucend fırtınayla alındı — Hokand'ın son büyük kalesi — tam boy
+- 100 1867-10-18#1 Alaska ABD'ye devredildi — 141. meridyen ABD'nin sınırı oldu — yetersiz: kamera Moskova'da, Alaska yok (B-21)
+- 101 1867-10-18#2 Rusya Alaska'yı Sitka'da ABD'ye teslim etti — Rus Amerikası sona erdi — tam boy
+- 102 1868-01-01#1 1867-1868 nizamnameleri — toprak devlet malı ilân edildi — tam boy
+- 104 1868-05-14#1 Rus ordusu Semerkant'ı zaptetti — şehir Buhara Emirliği'nden Türkistan genel valiliğine ge — mukerrer Semerkant (B-19)
+- 105 1868-05-14#2 Rusya Semerkant'ı Buhara Emirliği'nden alır — mukerrer Semerkant (B-19)
+- 106 1869-01-01#1 Krasnovodsk kuruldu — Rusya Hazar'ın doğu kıyısına çıktı — tam boy
+- 109 1871-01-01#1 Rusya İli (Kulca) bölgesini işgal etti — harita Kulca'yi Cin gosteriyor: madde 1871-01-01, veri 07-04 (B-26)
+- 110 1873-01-31#1 İngiliz–Rus anlaşması — Amuderya Afganistan'ın kuzey sınırı sayıldı — tam boy
+- 113 1873-06-04#1 Ruslar Hazarasp'ı savaşsız aldı; Hîve Hanı Seyyid Muhammed Rahim mektup gönderdi — tam boy
+- 114 1873-06-14#1 Hîve Hanı Seyyid Muhammed Rahim Rus karargâhına gelip teslim oldu — tam boy
+- 117 1875-05-07#1 St. Petersburg Antlaşması — Sahalin'in tamamı Rusya'ya, Kuriller Japonya'ya — tam boy
+- 118 1875-08-03#1 Hudayâr Han ordusunun dağılması üzerine Rus elçilerine sığınıp Hokand'dan ayrıldı — tam boy
+- 119 1875-09-10#1 Kaufmann'ın ordusu Hokand şehrinin kapılarını ve surlarını savaşsız işgal etti — tam boy
+- 121 1876-01-20#1 Skobelev'in birlikleri Andican'ı fırtınayla aldı — tam boy
+- 123 1876-02-19#1 Hokand Hanlığı ilhak edildi — tam boy
+- 124 1876-03-02#1 Çar II. Aleksandr Hokand'ın Rusya'ya ilhakı emrini imzaladı; Fergana vilayeti kuruldu — tam boy
+- 125 1877-04-16#1 Rusya ile Romanya arasında Rus ordusunun geçişini düzenleyen gizli sözleşme imzalandı — Romanya uzerinde ust uste uc etiket (B-24)
+- 126 1877-04-24#2 93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti — tam boy
+- 127 1877-07-16#1 Ruslar Niğbolu'yu ağır bombardımanla ele geçirdi (93 Harbi) — tam boy
+- 128 1877-08-21#1 Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu — yetersiz: Sipka/Balkanlar cercevede yok; bozkir-Sibirya delikleri (B-20)
+- 129 1877-12-10#1 Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu — tam boy
+- 130 1878-01-04#1 Sofya Rus kuvvetlerince işgal edildi — tam boy
+- 131 1878-03-03#1 Ayastefanos Antlaşması — 'Büyük Bulgaristan' kısa ömürlü ilan edildi — mukerrer Ayastefanos (B-19)
+- 132 1878-03-03#2 Ayastefanos Antlaşması: Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya bırakılır — mukerrer Ayastefanos (B-19)
+- 135 1879-09-01#1 Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı — yetersiz: kure; Goktepe secilmiyor
+- 137 1881-06-18#1 Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma — tam boy
+- 138 1881-08-19#1 İli (St. Petersburg) Antlaşması onaylandı — Rus–Çin sınırı Tekes'ten Kara İrtiş'e yeniden  — tam boy
+- 139 1881-12-21#1 Ahal-Horasan Sözleşmesi: Rus-İran sınırı Babadurmaz'a kadar çizildi — tam boy
+- 140 1884-05-22#1 Novi-Margelan protokolü — Kaşgar kesiminde Rus–Çin sınırı ayrıntılandı — tam boy
+- 142 1885-03-30#1 Kuşka (Penjdeh) çatışması: General Komarov'un Rus birlikleri Afganları yendi — tam boy
+- 146 1885-09-10#1 Londra protokolü — Afgan–Rus sınırı Zülfikar'dan doğuya tarif edildi — tam boy
+- 151 1888-01-26#1 Kham Ab son protokolü — Afgan–Rus sınırının batı kesimi tamamlandı — tam boy
+- 152 1888-05-27#1 Transhazar demiryolunun Semerkant'a ulaşması törenle kutlandı — tam boy
+- 157 1893-12-20#1 Barlık protokolü — Tarbagatay kesiminde Rus–Çin sınırı düzeltildi — tam boy
+- 158 1894-01-04#1 Fransız-Rus İttifakı resmîleşti — tam boy
+- 161 1895-03-11#2 İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı — tam boy
+- 162 1898-03-27#1 Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı — tam boy
+- 164 1905-09-05#1 Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi — kamera imza yeri Portsmouth (ABD); 1905'te eski yerlesim adlari (B-22)
+- 165 1905-09-05#2 Portsmouth Antlaşması — Sahalin 50. paralelden bölündü — Primorye'de boyasiz alan (B-20)
+- 168 1914-04-17#1 II. Nikolay Uryanhay'ın (Tuva) Rus himayesine alınmasını onayladı — Tuva boyasiz; veri 1914-04-17 himaye (B-25)
+- 170 1914-08-01#1 Almanya Rusya'ya savaş ilan etti — tam boy
+- 171 1914-08-03#1 Alman birlikleri Częstochowa'ya girdi — SUPHELI: Czestochowa isgali tarali degil (B-23)
+- 172 1914-08-12#1 Piłsudski'nin strzelcy birlikleri Kielce'ye girdi — tam boy
+- 173 1914-08-19#1 Polonya birlikleri Kielce'ye yeniden girdi — tam boy
+- 174 1914-09-07#1 Birinci Mazurya Gölleri Muharebesi — yetersiz: kamera Moskova'da, Dogu Prusya yok (B-21)
+- 175 1914-09-30#1 Alman ordusu Kielce'yi aldı — tam boy
+- 176 1914-12-06#1 Alman ordusu Łódź'u aldı — SUPHELI: Lodz isgali tarali degil, ilhak gibi (B-23)
+- 177 1915-05-02#1 Gorlice-Tarnów yarması — Rus ordusu Galiçya'dan çekildi — tam boy
+- 178 1915-05-13#1 Ruslar Kielce'yi tahliye etti, Alman ordusu şehre girdi — SUPHELI: Kielce isgali tarali degil (B-23)
+- 179 1915-06-12#1 Horgos nehri boyunca Rus–Çin sınırlandırma protokolü — tam boy
+- 180 1915-07-01#1 Mackensen'in birlikleri Zamość'u aldı — tam boy
+- 181 1915-07-01#2 Radom Avusturya birliklerince işgal edildi (Temmuz 1915) — tam boy
+- 182 1915-08-01#1 Lublin Avusturya-Macaristan Askerî Genel Valiliği (MGG Lublin) idaresine geçti — SUPHELI: isgal tarali degil (B-23)
+- 183 1915-08-01#2 Ruslar çekildi, Avusturya birlikleri Chełm'e girdi (Ağustos 1915) — SUPHELI: isgal tarali degil (B-23)
+- 184 1915-08-05#1 Alman ordusu Varşova'ya girdi — tam boy
+- 185 1915-08-26#1 Almanya Białystok, Brest-Litovsk ve Grodno'yu işgal etti — SUPHELI: Bialystok'ta isg yok, madde isgal diyor (B-27)
+- 186 1916-06-25#1 II. Nikola'nın fermanı Kırgız ayaklanmasını başlattı — tam boy
+- 187 1916-07-01#1 1916 ayaklanması — seferberlik fermanı bozkırı ateşe verdi — tam boy
+- 188 1916-08-17#1 Romanya ile İtilâf devletleri arasında siyasî ve askerî sözleşme imzalandı — yetersiz: kamera Moskova'da (B-21)
+- 189 1917-03-15#2 II. Nikolay tahttan çekildi, Rusya yönetimi Geçici Hükümet'e geçti (Mitau, Goldingen, Ani, — 'Uryanhay - Rus himayesi' etiketi Baltik'ta (B-28)
+- 190 1917-03-15#3 Rusya'da Şubat Devrimi: II. Nikolay tahttan çekilir, Rusya Geçici Hükümeti kurulur — 'Uryanhay' etiketi Baltik'ta (B-28)
