@@ -2212,3 +2212,11 @@ Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonra
 ## Ç-OSMANLI3-3012-7 — Kili'nin Ruslara düşüşü, 1770 (30 Aralık 2026, gezi-osmanli3)
 
 Iorga, GOR IV (1911), s. 497: 30 Ağustos · Sytin askerî ansiklopedisi «Килия»: 21 Ağustos Jülyen = 1 Eylül. Akademik monografinin günü seçildi (1770-08-30); üçüncü kaynak okunmadı, AÇIK.
+
+## Ç-OSMANLI3-3012-8 — Vidin'in Avusturya'ya düşüşü, Ekim 1689 (30 Aralık 2026, gezi-osmanli3)
+
+TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alıntı): varoş 15, iç kale 19 Ekim · Iorga, GOR IV (1911), s. 246: 29 Ekim, çetin bir savaştan sonra. Üçü de Ekim der; veri ay düzeyinde (1689-10-01) bırakıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
+
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: 24 Temmuz muharebesinin ardından ikisi de hemen boşaltıldı. Atlasta İnebahtı Patras'tan önce düşüyordu; ikisi de 24 Temmuz 1687 oldu. KAPANDI.
