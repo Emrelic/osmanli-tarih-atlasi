@@ -9,3 +9,26 @@ Site koşu 1228 haritası; her görüntü tam boy, tek tek açıldı. Bu daldaki
 15. guney-afrika-birligi 16. kongo-serbest-devleti / belcika-kongo 17. ingiliz-nijerya 18. asanti 19. ingiliz-kenya-kolonisi
 20. alman-dogu-afrikasi / ingiliz-tanganika-mandasi 21. italyan-eritre / italyan-dogu-afrikasi / italyan-somali
 22. bağımsız devletler (nijerya, gana, kenya, tanzanya, kongo-kinsasa, etiyopya-*)
+
+## Habeşistan (habesistan) — bakıldı 134/135 (bakılmayan 1: bu dalda eklenen m-945101)
+
+1270-01-01#1, 1312-01-01#1, 1332-01-01#1, 1382-01-01#1, 1386-01-01#1, 1415-01-01#1, 1434-01-01#1, 1438-01-01#1, 1441-01-01#1, 1445-01-01#1, 1520-01-02#1, 1529-03-09#1, 1529-03-09#2, 1529-03-09#3, 1541-04-10#1, 1543-02-21#1, 1543-02-21#2, 1543-02-21#3, 1552-01-01#1, 1554-01-01#1, 1554-04-01#1, 1554-04-10#1, 1555-07-05#1, 1555-11-17#1, 1555-11-30#1, 1557-04-02#1, 1558-01-01#1, 1559-01-01#1, 1559-01-02#1, 1560-01-01#1, 1561-01-01#1, 1562-01-01#1, 1562-04-20#1, 1563-01-01#1, 1564-01-01#1, 1565-01-01#1, 1573-07-26#1, 1574-01-01#1, 1577-01-01#1, 1578-01-01#1, 1579-01-01#1, 1579-12-13#1, 1582-12-21#1, 1584-02-13#1, 1584-12-26#1, 1589-01-01#1, 1626-01-01#1, 1632-01-01#1, 1632-01-02#1, 1636-01-01#1, 1636-01-01#2, 1648-01-01#1, 1665-01-01#1, 1667-01-01#1, 1672-01-01#1, 1673-01-01#1, 1698-01-01#1, 1699-01-01#1, 1701-10-01#1, 1769-01-01#1, 1769-01-01#2, 1769-01-01#3, 1769-09-19#1, 1770-01-10#1, 1770-11-04#1, 1846-01-01#1, 1847-01-01#1, 1849-01-01#1, 1849-08-02#1, 1853-01-01#1, 1855-02-11#1, 1855-02-11#2, 1864-01-01#1, 1865-01-01#1, 1868-01-07#1, 1868-04-13#1, 1872-01-01#1, 1872-01-02#1, 1873-01-01#1, 1874-01-01#1, 1875-11-13#1, 1876-03-25#1, 1877-01-01#1, 1878-01-01#1, 1879-09-30#1, 1561-01-01#2, 1882-07-05#1, 1884-01-01#1, 1884-06-03#1, 1884-09-12#1, 1885-01-01#1, 1885-02-05#1, 1886-01-01#1, 1887-01-01#1, 1887-01-06#1, 1887-01-07#1, 1887-01-26#1, 1888-03-01#1, 1889-01-01#1, 1889-03-10#1, 1889-05-02#1, 1889-05-02#2, 1889-05-02#3, 1889-06-01#1, 1889-11-04#1, 1890-01-01#1, 1890-01-01#2, 1893-05-11#1, 1894-01-17#1, 1895-01-13#1, 1895-12-07#1, 1896-01-23#1, 1896-03-01#1, 1896-03-01#2, 1896-10-26#1, 1897-01-01#1, 1897-05-15#1, 1897-09-10#1, 1902-01-01#1, 1902-05-15#1, 1906-01-01#1, 1907-01-01#1, 1908-05-16#1, 1911-01-01#1, 1913-01-01#1, 1913-01-02#1, 1916-01-01#1, 1922-01-01#1, 1923-09-28#1, 1936-05-09#1, 1941-05-05#1, 1950-12-02#1, 1952-09-11#1, 1963-05-25#1
+
+Bulunan ve düzeltilen (veri; haritada koşudan sonra görünür):
+- Debârvâ 1559 alınıyor, harita Habeş gösteriyordu: Osmanlı 1559-1561 ve 1562-1579 (Satarov 2024 s.58-64). Geri alınış yılı (1561) kaynakta yazılı değil, temsilî.
+- Ahmed Gran istilası (1531-1543) haritada hiç yoktu: Şüve noktalarında isg 1531, Amhara noktalarında 1533, bitiş 1543-02-21 (eyalet kapsamı, yerleşim adı kaynakta yok; beyanlı).
+- Kaffa sonu 1897-09-10 dayanaksızdı (veri 10-01 iken madde ve künye 09-10): madde ve künye 1897-10-01 (DACB, ay).
+- 1941: Addis işgali 05-05'e dek sürüyordu; 6 Nisan (Playfair I b.22); Debre Markos 04-06, Dire Dava 03-29.
+
+Çözülmeyen (not adayı):
+- 1332 m-008200 "Zeyla ve Evfât topraklarının çoğunu aldı": harita değişmiyor (Zeyla 1415'e dek Ifat). TDV ile GHA IV çelişiyor; sahiplik yazılmadı.
+- İtalyan işgali bütün noktalarda 1936-06-01'de başlıyor: 09.05.1936 ilhak maddesinde harita işgalsiz; Ekim 1935 - Mayıs 1936 giriş günleri için okunan kaynak yok.
+- 1952-09-11 federasyon maddesi ile harita/künye 1952-09-15: hangi günün neyi tarihlediği okunmadı.
+- Aksum 1531 (TDV etiyopya) ↔ Tigre 1535 (TDV ahmed-el-mucahid): maddenin kendi ic_not'unda.
+
+Kusur sayılmayan: Afar/Obok kıyısında beyanlı boşluk (belgesiz devir).
+
+## MOTOR LİSTESİ
+
+- 1908-1950 karelerinde Afar/Cibuti çevresinde Habeşistan renginde kopuk küçük parçalar ve kırmızı hat kırıntıları (belgeli sınır D katmanı ile petek uyuşmuyor).
+- 1913 karelerinde Tana Gölü çevresine kırmızı sınır çiziliyor.
