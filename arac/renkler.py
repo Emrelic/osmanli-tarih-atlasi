@@ -3108,6 +3108,7 @@ BOYALAR = {
     # MOTOR PENCERESİ 30.12.2026 — renk_olc --oner (üçü birlikte): en yakın engel ΔE 15,5 · 12,2 · 12,1
     "hessen-kassel": ("Hessen-Kassel (Landgraflık → Elektörlük)", "#e4a8d8"),   # KUNYE-ONERI-GEZID-3012
     "hessen-darmstadt": ("Hessen-Darmstadt (Landgraflık → Büyük Dükalık)", "#0c5418"),   # KUNYE-ONERI-GEZID-3012
+    "sealibe": ("Seâlibe (Thaâliba) Şeyhliği", "#543c0c"),   # MOTOR LISTESI 30.12.2026
     "zevave": ("Zevâve (Büyük Kabiliye) birlikleri", "#6030d8"),   # KUNYE-ONERI-GEZID-3012
     "mzab-konfederasyonu": ("Mîzâb (M'zab) Konfederasyonu", "#0cfc6c"),   # KUNYE-ONERI-GEZID-3012
     "herat-emirligi": ("Herat Emirliği", "#9c24d8"),                          # post-it #627

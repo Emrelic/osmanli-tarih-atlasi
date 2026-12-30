@@ -1429,6 +1429,15 @@ window.DEVLETLER = [
     { kimlik:"m-027081", odak_yer:["Dir'iye"], t:"1818-09-09", tur:"son", b:"İbrâhim Paşa'nın kuşatmasıyla Dir'iye düştü, devlet sona erdi" }
   ]
 },
+{ id:"sealibe", harita:"sealibe", ad:"Seâlibe (Thaâliba) Şeyhliği", tur:"seyhlik", bolge:"kuzey-afrika",
+  f:"1439-03-18", t:"1517-06-01", baskent:"Cezayir",
+  ozet:"Metîce ovasına ve Cezayir şehrine hâkim Arap kabilesinin şeyhleri. Son şeyh Sâlim et-Tûmî, İspanyollara karşı yardıma çağırdığı Oruç Reis tarafından 1516'da öldürüldü.",
+  kaynak:"Tenesî, Histoire des Beni Zeiyan, çev. J. J. L. Bargès (1852), s. 131-132 · E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 388-389 (Seâlibe Metîce'nin ve Cezayir'in hâkimi), s. 425-426 (Sâlim et-Tûmî, Seâlibe reisi ve şehrin şeyhi); III (1891), s. 7-8 ve 15-18 (https://archive.org/details/mercier-histoire-de-l-afrique-septentrionale-berberie-depuis-les-temps-les-plus-_20211106)",
+  ic_not:"MOTOR LİSTESİ isteği, 30.12.2026. f: Zeyyânî prensi Ebû Zeyyân'ın Cezayir'de öldürüldüğü gün (Tenesî, 2 Şevval 842; BEYANLI: şeyhlerin o günden beri kesintisiz yönettiğini söyleyen cümle okunmadı, Mercier şehre bir süre yalnız vergi yükümlülüğüyle hâkim olduklarını olası sayar). t: Metîce'nin Barbaros kardeşlere boyun eğmesi (Mercier III s. 18, ay); Cezayir şehri 1516'da çıktı. 31 Ocak 1510'da İspanya kralı metbû tanındı, yönetim değişmedi. Dellîs'in yöneticisi bulunamadı, KATILMADI.",
+  kronoloji:[
+    { kimlik:"m-185721", odak_yer:["Cezayir"], t:"1516-01-01", kesinlik:"yil", tur:"son", b:"Son şeyh Sâlim et-Tûmî öldürüldü; Cezayir Oruç Reis'in eline geçti.", kaynak:"E. Mercier, Histoire de l'Afrique septentrionale III (1891), s. 15-17" }
+  ]
+},
 { id:"cezayir-ocagi", ad:"Cezayir Ocağı", tur:"ocaklik", bolge:"kuzey-afrika",
   f:"1516-01-01", t:"1830-07-05", baskent:"Cezayir",
   ozet:"Barbaros kardeşlerin kurduğu, Osmanlı'ya bağlı ama fiilen özerk deniz gücü ocağı; Fransız işgaliyle sona erdi.",
@@ -9072,6 +9081,15 @@ window.DEVLETLER = [
     { kimlik:"m-031817", odak_yer:["Quito"], t:"1995-01-26", tur:"savas", b:"Cenepa Savasi: Ekvador ve Peru arasindaki sinir anlasmazligi silahli catismaya donustu.", kaynak:"Library of Congress Country Studies Ecuador; Britannica Ecuador-Peru" },
     { kimlik:"m-031953", odak_yer:["Quito"], t:"1998-10-26", tur:"antlasma", b:"Brasilia Baskanlik Belgesi ile Ekvador-Peru siniri kesinlesti, uzun suren anlasmazlik sona erdi.", kaynak:"Library of Congress Country Studies Ecuador; OAS Ecuador-Peru" },
     { kimlik:"m-032019", odak_yer:["Quito"], t:"2000-01-09", tur:"siyaset", b:"Baskan Mahuad ekonomik krize karsi ABD dolarinin resmi para birimi yapilmasini (dolarizasyon) acikladi.", kaynak:"Library of Congress Country Studies Ecuador; Britannica Ecuador" }
+  ]
+},
+{ id:"venezuela-ilk-cumhuriyet", harita:"venezuela-cumhuriyeti", ad:"Venezuela Cumhuriyeti (1811-1819)", tur:"cumhuriyet", bolge:"guney-amerika",
+  f:"1811-07-05", t:"1819-12-17", baskent:"Caracas",
+  ozet:"İspanya'dan bağımsızlığını ilan eden cumhuriyet. 1812'de kralcılara teslim oldu, 1813'te Bolívar'ın seferiyle yeniden kuruldu, 1814'te ikinci kez düştü. 1817'den sonra Angostura'dan yönetildi ve 1819'da Büyük Kolombiya'ya katıldı.",
+  kaynak:"I. Quintero, Á. R. Almarza, «Autoridad militar vs. legalidad constitucional», Revista de Indias LXVIII/242 (2008), s. 181, 202 (https://revistadeindias.revistas.csic.es/index.php/revistadeindias/article/download/639/705/1124) · F. L. Petre, Simon Bolivar (1910; https://archive.org/details/cu31924021135037), s. 59-65, 98-100, 137-138, 189",
+  ic_not:"MOTOR LİSTESİ isteği (B-MADDESIZ-3012-1), 30.12.2026. Üç kesintili dönem tek künyede: 5.07.1811-25.07.1812, 6.08.1813-16.07.1814, 17.07.1817-17.12.1819; aralarda ülke İspanyol yönetimindedir. 1830'da kurulan `venezuela-cumhuriyeti`nin rengini taşır, onunla zamanı örtüşmez. Resmî adı Venezuela Birleşik Devletleri / Konfederasyonu olarak da geçer. Maracaibo, Coro ve Guayana ilk iki dönemde kralcı kaldı (Quintero, Almarza s. 202).",
+  kronoloji:[
+    { kimlik:"m-185722", odak_yer:["Caracas"], t:"1811-07-05", kesinlik:"gun", tur:"kurulus", b:"Venezuela Kongresi bağımsızlığı ilan etti.", kaynak:"Quintero, Almarza 2008, s. 181" }
   ]
 },
 { id:"venezuela-cumhuriyeti", ad:"Venezuela Cumhuriyeti", tur:"cumhuriyet", bolge:"guney-amerika",
