@@ -23,12 +23,13 @@ KRONOLOJI_SINIR_AVRUPA_BATI:1814-02-02:0	1814-02-02	1814-02-02'de Belçika'nın 
 OLAYLAR_EK16:1870-09-28:0	1870-09-28	Longwy noktası ve çevresi Lüksemburg Büyük Dükalığı renginde (sınır çizgisinin Fransa yanında değil; 235, 242, 260 karelerinde de).	Longwy fransa 1679.. / fransa-cumhuriyet ..1940 (yayın = birlesik12); boya veriyle çelişiyor (petek/sınır hattı).	kesin	data/yerlesimler_avrupa.js
 OLAYLAR_EK6:1854-12-02:0	1854-12-02	'Renkler belgeli (D) sınır hatlarına yaslanıyor' bandı kare üstünde kalıyor (255, 262-264).	İberya turunda da görüldü; veriyle ilgisi ölçülmedi.	şüpheli	js/app.js
 OLAYLAR_FRANSA_KONTROL_1027:1861-02-02:0	1861-02-02	1861-02-02'de Menton devriyle birlikte Piyemonte batısında geniş boyasız (krem) alan beliriyor.	Saluzzo zinciri yayında __BOSLUK__ 1720..1861-03-17; birlesik12'de dolu.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_COK_1DUNYA_B:1914-08-23:0	1914-08-23	1914-08-23'te Namur, Mons, Virton Alman işgali taraması gelmiyor (iki kare aynı).	birlesik12: isg:almanya 1914-08-23; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
 
 # ÖZET
-# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 173. Bakılmayan temiz sayılmaz.
-# Fransa bakılmayan gün sayısı: 10 (1903-11-11 ve sonrası)
+# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 183. Bakılmayan temiz sayılmaz.
+# Fransa bakılmayan gün sayısı: 0
 # Fransa: yayında yüklenmeyen 134 madde kare çekilmeden elendi (denetim/GEZI-FRANSA-YAYINDA-YOK-3112.tsv).
 # İngiltere/Britanya: değişimli ve maddeli gün 59; yayında maddesi olan 0; bakılan 0. Bakılmayan temiz sayılmaz.
-# Bulgu satırı: kesin 3, şüpheli 10, eski koşu 11.
+# Bulgu satırı: kesin 3, şüpheli 10, eski koşu 12.
 # Daha önce bakılmış (arac/gezi_madde.js bakti kaydı) günler yeniden okunmadı: Fransa 46, İngiltere 7 gün. Değişim günü olup o güne yazılı maddesi bulunmayan: Fransa 63, İngiltere 17 gün (kare çekilmedi; +-30 gün taranmadı).
 # Yöntem: kronoatlas.com (koşu 1228), başsız tek Chrome; gün başı gün-1 ve gün karesi, değişen noktalara göre sabit çerçeve, yaslama bittikten sonra; 2x4 küçültülmüş tabakalar, yalnız şüpheli yer büyütüldü. Küçük ölçekte ince değişim kaçabilir. Karşılaştırma: origin/birlesik12-3112 (e48b0fb10).
