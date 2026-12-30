@@ -2138,3 +2138,6 @@ EB1911: 4 Mart 1459 Wiener Neustadt'ta taç giydirildi. NDB «Matthias I. Corvin
 
 ## Ç-VIKI2-3012-9 (30.12.2026) — Carol I'in yemini ve anayasa (m-039074, m-039075) — AÇIK
 EB1911: 22 Mayıs 1866 yemin; anayasa 11 Temmuz'da oybirliğiyle. Enciclopedia Italiana «Carlo I re di Romania»: 22 Mayıs giriş; «12 giugno» anayasayı ilan etti ve ona yemin etti. Gün değiştirilmedi.
+
+## Ç-VIKI2-3012-10 (30.12.2026) — I. Lajos'un ölümü (m-038555) — Ç-VIKI-3012-8 KAPANDI: 11 Eylül 1382
+10 Eylül: EB1911, Magyar Életrajzi Lexikon. 11 Eylül: Hrvatski biografski leksikon «Anžuvinci», NDB 24 «Sigismund», Engel 2001 (m-008805). Madde 11 Eylül'e taşındı. m-038555 ile m-008805 aynı olaydır (mükerrer).
