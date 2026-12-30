@@ -69,6 +69,16 @@ m-010644 Ridâniye 1517-01-22 → Feremâ 01-11 ve Ebû Ramâd 01-22 (TDV dulkad
 m-017695 Katowice (Gerlich & Stawarz; madde 1922-06-20, kayıt 06-03 — gün farkı BORÇ) · m-012356 Tambov 1636 (BRE) · m-008708 Cebelitarık 1374 (TDV).
 Yazılmayan: Kabartay 1774 (kaynak devri desteklemiyor), Mantova 1707 / Piombino 1548 / Stuttgart 1534 / Barnaul 1730 (adayların kaynağı Vikipedi ya da doğrulanmamış).
 
+**Parti 4 (A araştırması; 5 gün kapandı + 1381 çelişkisi kapandı)** — TDV kullanılmadı (robot doğrulaması).
+- **Ç-LAB-3012-1 KAPANDI**: Uzunçarşılı, Belleten XXXII s. 186 «782 Zilkade» → TDV 783'e karşı iki bağımsız kaynak (Öden + Uzunçarşılı); 14 kayıt,
+  künye eretna t / burhaneddin f ve m-940642 **1381-02-09**'a çekildi; defter satırı Kapalı'ya taşındı.
+- m-940653 İvranye Ocak 1413 (Hauziński 2014, ay) · m-940654 Çamurlu 1413-07-05 → Niş (Hauziński) · m-940655 Petersburg 1723-09-23 (Iranica «Gīlān vi») ·
+  m-940656 İstanbul 1724-06-24 (Kurtaran, Belleten 285) · m-940657 Reşt Şubat 1732 (Iranica, ay). Kür deltası yerleri kaynakta adla geçmez — beyanlı.
+- **Okunmuş kaynak yok (dokunulmadı)**: 1385 Erzurum Karakoyunlu (Yücel, Belleten 140: Erzurum Mutahharten'de, Avnik 1387'de Karakoyunlu — 1385 desteklenmiyor) ·
+  1402-07-28 Malatya vd. (Akçadağ OTAM 52: gün yok; Memlûk alımı Şeyh devrinde de var) · 1403 Erzurum/Belgrad (Yücel: 1403 ayrı verilişi yok) ·
+  1406-10-21 Gence (Şahin, OAD 6/1: Aras savaşı 14 Ekim 1406, Gence anılmaz) · 1375 Ürgüp (Uzunçarşılı: Kayseri 777 H, Ürgüp anılmaz; hicrî kesişim kuralı) ·
+  1399-09-01 Samsat (Osmanlı alımı, Samsat anılmaz) · 1515-09-19 Haseke (Bacqué-Grammont: Âmid 10-19.9.1515, son Safevî birlikleri Mayıs-Haziran 1516 — BULGU).
+
 ## BIRLESIK-3012-TUR3 — 6 gün (dal aab770b75 ile birleştirildi)
 
 | Gün | Sonuç |
