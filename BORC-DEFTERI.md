@@ -3071,3 +3071,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - #637: yeni devlet 'Sicilya Komünü' (Communitas Siciliae), 1282-03-30..1282-08-30, başkent Palermo, önerilen renk #7094cc (G. Colomer Pérez, De Medio Aevo 14/2, 2025, s.295). devletler.js + renkler.py BOYALAR.
 - #639: Suriye Hospitalierleri için devlet künyesi ve rengi yok (Merkab/Margat, 1186-1285). Kimlik ve renk önerisi henüz yazılmadı.
+
+## KASA 30.12.2026 — #535 ve #674: okunmadı / bulunamadı
+
+- #535: 1919-07-01'de 58-120° D, 50° K üstünde hâlâ Sovyet görünen 86 yer var (postit-opus-3012 düzeltmeleri dahil). İlk 10: Güney Başkurt bozkırı, Başkurt toprakları (İdil-Ural), Orsk, Vaygaç, Zlatoust, Nijniy Tagil, Yekaterinburg, Verhoturye, Çelyabinsk, Troitsk. Bu yerleri Kolçak elindeki bir merkeze bağlayan kaynak OKUNMADI (aranmadı); veri değiştirilmedi.
+- #674: Šiauliai/Marijampolė/Suwałki Alman işgalinin günü. Arama sonuçlarında gün veren hakemli kaynak çıkmadı; litvaksig, jewishgen, staff.washington.edu, journals.lka.lt sayfaları OKUNMADI. vle.lt 403, 1914-1918-online robot doğrulaması (yeniden gidilmeyecek). AÇIK.
