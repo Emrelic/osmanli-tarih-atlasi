@@ -365,7 +365,7 @@ window.YERLESIMLER_AMERIKA = [
 { ad:"Nojpetén (Tayasal / Flores)", tur:"sehir", lat:16.9284, lon:-89.8903, g:1, k:1,
   s:[{f:"1281-01-01",t:"1697-03-13",d:"maya-sehir-devletleri"},
      {f:"1697-03-13",t:"1821-09-15",d:"guatemala-kaptanligi",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Orta Amerika Bağımsızlık Bildirisi — Guatemala Genel Kaptanlığı İspanya'dan ayrıldı» (1821-09-15, yer kolu) kaynağı — Ralph Lee Woodward Jr., Central America: A Nation Divided (New York: Oxford University Press) — Orta Amerika bağımsızlığının standart genel tarihi · hassasiyet: GÜN · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
-     {f:"1821-09-15",t:"2000-12-31",d:"guatemala"}] },
+     {f:"1821-09-15",t:"1823-07-01",d:"guatemala",kaynak:"BEYANLI YAKLAŞIKLIK: 1822-1823 Meksika İmparatorluğu dönemi modellenmedi"},{f:"1823-07-01",t:"1839-04-17",d:"orta-amerika-federasyonu",kaynak:"P. J. Chamorro, Historia de la Federación de la América Central 1823-1840, https://sajurin.enriquebolanos.org/docs/historiafederacionamericacentral-1823-1840.pdf PDF s.226 (Guatemala eyaleti federasyon üyesi), s.470 (17-04-1839)"},{f:"1839-04-17",t:"2000-12-31",d:"guatemala",kaynak:"P. J. Chamorro, Historia de la Federación de la América Central 1823-1840, https://sajurin.enriquebolanos.org/docs/historiafederacionamericacentral-1823-1840.pdf PDF s.453, 470"}] },
 // kaynak: Grant D. Jones, "The Conquest of the Last Maya Kingdom" (Stanford UP, 1998) —
 //         son bağımsız Maya devleti, 13 Mart 1697'de düştü.
 // k gerekçesi: son bağımsız Maya krallığının başkenti — k:1
@@ -417,7 +417,7 @@ window.YERLESIMLER_AMERIKA = [
 
 { ad:"Antigua Guatemala (Santiago de los Caballeros)", tur:"sehir", lat:14.5586, lon:-90.7295, g:2, k:1,
   kur:"1543-01-01",
-  s:[{"f":"1543-03-10","t":"1609-01-01","d":"yeni-ispanya"},{"f":"1609-01-01","t":"1821-09-15","d":"guatemala-kaptanligi"},{"f":"1821-09-15","t":"2000-12-31","d":"guatemala"}] },
+  s:[{"f":"1543-03-10","t":"1609-01-01","d":"yeni-ispanya"},{"f":"1609-01-01","t":"1821-09-15","d":"guatemala-kaptanligi"},{f:"1821-09-15",t:"1823-07-01",d:"guatemala",kaynak:"BEYANLI YAKLAŞIKLIK: 1822-1823 Meksika İmparatorluğu dönemi modellenmedi"},{f:"1823-07-01",t:"1839-04-17",d:"orta-amerika-federasyonu",kaynak:"P. J. Chamorro, Historia de la Federación de la América Central 1823-1840, https://sajurin.enriquebolanos.org/docs/historiafederacionamericacentral-1823-1840.pdf PDF s.226 (Guatemala eyaleti federasyon üyesi), s.470 (17-04-1839)"},{f:"1839-04-17",t:"2000-12-31",d:"guatemala",kaynak:"P. J. Chamorro, Historia de la Federación de la América Central 1823-1840, https://sajurin.enriquebolanos.org/docs/historiafederacionamericacentral-1823-1840.pdf PDF s.453, 470"}] },
 // kaynak: Real Audiencia de Guatemala kayıtları — şehir ÜÇÜNCÜ kez burada kuruldu (1543).
 // k gerekçesi: Guatemala Kaptanlığı'nın (1543-1773) başkenti — k:1
 
