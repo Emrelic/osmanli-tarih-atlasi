@@ -175,3 +175,7 @@ Günü teyit edilemeyen 10 (kayıt değişmedi):
 - bulunamadı (okunan kaynakta gün yok): m-027024 1815-06-09 (Treccani: krallık 7 Nisan 1815, başka işlem); m-024664 1466-10-19 (yalnız yıl); m-024362 1410-07-15 (yalnız yıl); m-025151 1538-02-24 (Treccani yalnız yıl); m-026958 1813-01-13 (Iranica: "early 1813"); m-029123 1919-05-25 (Yavuz makalesi yalnız 1919); m-039117 1878-11-26 (Kamil-Alpay: I. Karol 14 Kasım'da Dobruca'ya gitti; takvim ve teslim günü açık değil); m-038767 1608-06-25 (Treccani: Haziran 1608); m-038541 1346-07-01 (Treccani "Zara" maddesinde yok).
 
 İlk 25 dışında bakılan: Nystad 10 Eylül 1721 (Treccani, aynı); Andrusovo (CELISKI); Pereyaslav (IEU: yalnız Ocak 1654 görüldü). m-039114 (1877-04-26) denenmedi. Kalan kayıtlar denenmedi.
+
+## İkinci tur, parti 1 (30.12.2026): Habsburg maddeleri
+Doğrulanan 19 (kaynak değişti, gün aynı; ağırlıkla NDB/ADB/ÖBL): m-038517, 038520, 038526, 038561, 038595, 038597, 038598, 038601, 038620, 038624, 038648, 038687, 038693, 038751, 038772, 038782, 038858, 039080, 039168 (son ikisi ikinci kaynakla çelişkili, CELISKI Ç-VIKI-3012-3/4).
+Çelişen, kayıt değişmedi 2: m-038682 (Ç-VIKI-3012-5), m-038900 (Ç-VIKI-3012-6).

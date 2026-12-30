@@ -112,8 +112,8 @@ window.KRONOLOJI_MACARISTAN_A = [
   etiket:["hukumdar","veraset","hunyadi"],
   yer_id:"",
   d:"László Hunyadi'nin idamından sekiz ay sonra, tepkiden Prag'a kaçan genç Kral V. Ladislaus Fransa Kralı VII. Charles'ın kızıyla evlenme hazırlığı sırasında ansızın öldü. Ölüm Macar tahtını boş bıraktı ve Matyas Hunyadi'nin seçilmesinin yolunu açtı.",
-  kaynak:"EB1911 (en.wikisource), 'Ladislaus V.': \"died suddenly (Nov. 23rd, 1457)\"; EB1911 'Hungary' (History): \"on the death of ... Ladislaus V., six months later (Nov. 23, 1457)\"",
-  ic_not:"İki EB1911 makalesi aynı günü verir (aynı yayının iç tutarlılığı; çift bağımsız teyit sayılmadı). Atlasta 1457-03-16 (László Hunyadi'nin idamı) ve 1458-01-24 (Mátyás seçimi) var; ölüm günü eksikti. EB 'zehirlendiği sanılıyor' der — hüküm yazılmadı." },
+  kaynak:"G. Hödl, «Ladislaus Postumus», NDB 13 (1982), s.393-394: «† 23.11.1457 Prag», https://www.deutsche-biographie.de/sfz57410.html (30.12.2026 metni okundu)",
+  ic_not:"Gün kaynakta aynen var. Jülyen günü." },
 
 { taraflar: ["macaristan"], kimlik:"m-038626","toprak":false,  t:"1459-03-04", b:"Macar isyancılar III. Friedrich'i Wiener Neustadt'ta Macar kralı olarak taç giydirdi", tur:"isyan", onem:3, dunya:2, kapsam:"ic",
   etiket:["habsburg","magnatlar","mathias"],

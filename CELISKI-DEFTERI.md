@@ -2018,3 +2018,15 @@ Atlas 1667-01-30 (yer_yama/kronoloji_rusya). Internet Encyclopedia of Ukraine "A
 ## Ç-VIKI-3012-2 (30.12.2026, viki-osmanli) — Lombardiya-Venedik Krallığı'nın kuruluş günü — AÇIK
 
 m-027024: 1815-06-09. Treccani (Dizionario di Storia 2010 ve "Lombardo-Veneto, Regno"): krallık 7 Nisan 1815'te kuruldu. 9 Haziran Viyana Nihai Senedi günü olabilir (okunan kaynakta teyit edilmedi). Madde değiştirilmedi.
+
+## Ç-VIKI-3012-3 (30.12.2026) — Beust'un başbakanlığı (m-039080) — AÇIK
+Atlas 1867-02-07. ADB 55 (Fischel, «Taaffe», 1910): 7 Şubat 1867. NDB 2 (Rößler, «Beust», 1955): 1.2.1867. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-4 (30.12.2026) — Körber hükümetinin düşüşü (m-039168) — AÇIK
+Atlas 1904-12-31. ÖBL «Koerber»: 31.12.1904 görevden af. NDB 12 (Rieckenberg, 1980): istifa 27.12.1904. İstifa/kabul farkı olabilir (teyit edilmedi). Gün değiştirilmedi.
+
+## Ç-VIKI-3012-5 (30.12.2026) — Brüksel Antlaşması 1516 (m-038682) — AÇIK
+Atlas 1516-12-04 (yalnız Britannica). Treccani, Enciclopedia Italiana «Massimiliano I»: 3 Aralık. İkinci akademik kaynak okunmadı; gün değiştirilmedi.
+
+## Ç-VIKI-3012-6 (30.12.2026) — Karl Albrecht'in Prag töreni (m-038900) — AÇIK
+Atlas 1741-12-17 "Bohemya kralı olarak taç giydi" (yalnız Britannica). NDB 11 «Karl VII.»: 19.12.1741 Prag'da Bohemya kralı olarak biat (Huldigung) edildi; taç giymeden söz etmiyor. İkinci kaynak yok; gün ve metin değiştirilmedi.
