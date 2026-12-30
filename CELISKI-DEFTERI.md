@@ -2657,3 +2657,7 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 - TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
 - Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
 - Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
+
+## Ç-MAC-3012-BUDIN1527 — Budin Ferdinand'a 20 Ağustos'ta mı 23 Eylül 1527'de mi geçti (30 Aralık 2026, MAC Opus)
+
+J. Bánlaky, A magyar nemzet hadtörténelme XIII (https://mek.oszk.hu/09400/09477/html/0013/954.html, okundu): Budin 20 Ağustos 1527'de teslim oldu; Estergon'un günü buna dayanır · TDV suleyman-i (depodaki alıntı): 23 Eylül 1527; atlasta Subotica ve Zenta bu günü taşır. Açık: ikinci bağımsız kaynak okunmadı, iki gün de yerinde kaldı.
