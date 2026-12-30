@@ -3034,7 +3034,7 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 ## #627 — 1856-57 Kaçar işgali yazıldı, günler yaklaşık (HAVVA 29.12)
 
 - **B-HAVVA-1229-627b** · Giriş günü Iranica (Calmard) yalnız “Ekim 1856 sonu” diyor; boşaltma günü akademik kaynakta **bulunamadı** (Standish 1966 **okunmadı**). Bitiş 1857-05-02 antlaşma onayıdır. 1857-1863 Herat Emirliği dilimi motor penceresini bekliyor (değişmedi).
-- [ ] B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.
+- [x] (30.12, birlesik12-leh: m-032430 sonra bagiyla, m-004768 m-004770 ile birlesti) B-EMRELIC-1229-SIRA (29.12.2026, eski borc): kronoloji_sira denetle 5 bozuk cift (m-004768/69/70, m-022088/89 < m-032430, Malazgirt 1071); origin/main 10c0ce2da uzerinde de ayni.
 
 - B-KASA-2912-GWL: Gvalyar (Gwalior) 1948-05-28 hindistan-cumhuriyeti diliminin kaynagi yasak listedeki Britannica (eski kayit; #630 onariminda oldugu gibi geri kondu). Akademik kaynakla degistirilecek.
 - [ ] B-KASA-2912-ODAK (29.12.2026, KASA gezi): Kolomb/Dias duraklarında (Mossel Bay, Büyük Balık Irmağı, Palos, Guanahani, San Nicolás) kamera odağı yok; yer atlasta yerleşim değil, koordinat kaynağı gerekir. Aynı sebeple gezgin dosyasında toplam 99 madde odaksız (dal postit-odak-2912).

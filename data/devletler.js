@@ -12356,7 +12356,7 @@ window.DEVLETLER = [
     { kimlik:"m-022004", odak_yer:["Tebriz"], t:"1059-01-01", tur:"isyan", b:"Ebû Nasr Memlân Selçuklulara karşı ayaklanır (451/1059).", kaynak:"TDV İslâm Ansiklopedisi, REVVÂDÎLER, https://islamansiklopedisi.org.tr/revvadiler" },
     { kimlik:"m-022014", odak_yer:["Tebriz"], t:"1060-01-01", tur:"savas", b:"Tuğrul Bey'in Tebriz kuşatması başarısız kalır (452/1060).", kaynak:"TDV İslâm Ansiklopedisi, REVVÂDÎLER, https://islamansiklopedisi.org.tr/revvadiler" },
     { kimlik:"m-022025", odak_yer:["Tebriz"], t:"1062-01-01", tur:"tabiiyet", b:"Tuğrul Bey Azerbaycan'a döndü ve Revvâdîleri itaat altına aldı", kaynak:"revvadiler" },
-    { kimlik:"m-022085", sonra:["m-004768","m-004769","m-004770","m-022088","m-022089"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Malazgirt'ten sonra Ebû Nasr Memlân'ın Tebriz hâkimiyetine son verildi»", odak_yer:["Tebriz"], t:"1071-01-01", tur:"yikilis", b:"Malazgirt'ten sonra Ebû Nasr Memlân'ın Tebriz hâkimiyetine son verildi", kaynak:"revvadiler" }
+    { kimlik:"m-022085", sonra:["m-004769","m-004770","m-022088","m-022089"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Malazgirt'ten sonra Ebû Nasr Memlân'ın Tebriz hâkimiyetine son verildi»", odak_yer:["Tebriz"], t:"1071-01-01", tur:"yikilis", b:"Malazgirt'ten sonra Ebû Nasr Memlân'ın Tebriz hâkimiyetine son verildi", kaynak:"revvadiler" }
   ]
 },
 { id:"bavendi", ad:"Bâvendîler", tur:"hanedanlik", bolge:"iran",
