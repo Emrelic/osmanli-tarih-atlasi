@@ -70,12 +70,98 @@ Kusur sayılmayan: Afar/Obok kıyısında beyanlı boşluk (belgesiz devir).
 
 - 1332 kusuru Habeşistan bölümünde. 1285 ve 1415 için dörder yakın mükerrer madde var.
 
-## Bakılmayan (250 sınırı)
+# İkinci kısım (30.12) — 213 madde
 
-somali, kongo-kralligi, zulu, Güney Afrika ve Boer devletleri, sömürge ve bağımsız devletler.
+#720 veriyle çözüldü (isg: italya, m-945104..945112). #719: Bulala künyesi yok, akademik kaynak okunamadı (MOTOR LİSTESİ).
+KASA örneklemi sonrası: dalda eklenen/değiştirilen kayıtlarda okunmamış her uç `kaynak:`ta "UÇ BEYANI" ile yazıldı; beyansız dayanaksız uç: 0.
+
+## Somali (somali) — bakıldı 34
+1500-01-01#1 · 1500-01-01#2 · 1585-01-02#1 · 1700-01-01#1 · 1700-01-01#2 · 1700-01-02#1 · 1750-01-01#1 · 1752-01-01#1 · 1823-01-01#1 · 1828-01-01#1 · 1840-01-01#1 · 1843-01-01#1 · 1848-01-01#1 · 1854-10-01#1 · 1859-01-01#1 · 1864-01-01#1 · 1865-01-02#1 · 1875-01-01#1 · 1875-06-01#1 · 1877-01-02#1 · 1878-01-01#1 · 1883-01-01#1 · 1884-07-18#1 · 1887-01-02#1 · 1888-01-01#1 · 1889-01-02#1 · 1891-03-02#1 · 1892-01-01#1 · 1897-01-01#1 · 1902-01-02#1 · 1905-01-01#1 · 1911-01-02#1 · 1916-01-01#1 · 1920-01-01#1
+Bulgu: 1585 Makdişu Osmanlı bağı ve 1823/1828 nominal Umman gösterilmiyor; 1892-1902 sahil İtalyan görünmüyor (1905ten). 1916 görünümünde Arabistanda koyu kırmızı çapraz çubuk (motor adayı).
+
+## İtalyan Somalisi (italyan-somali) — bakıldı 2
+1941-02-14#1 · 1941-02-22#1
+Bulgu: Listede 3 satır MADDE YOK. Kısmâyûya 1941-02-14 İngiliz askerî idaresi yazıldı.
+
+## Kongo Krallığı (kongo-kralligi) — bakıldı 5
+1390-01-01#1 · 1491-01-01#1 · 1665-10-29#1 · 1876-10-27#1 · 1914-01-01#1
+Bulgu: 1914 son maddesinde kamera denizde (toprak yok).
+
+## Zulu (zulu-kralligi) — bakıldı 13
+1816-01-01#1 · 1828-09-22#1 · 1829-01-01#1 · 1837-10-24#1 · 1838-12-16#1 · 1840-01-01#1 · 1856-01-01#1 · 1873-01-01#1 · 1879-01-10#1 · 1879-01-22#1 · 1879-01-22#2 · 1879-07-04#1 · 1879-07-04#2
+Bulgu: m-028130 1879 "ilhak" diyordu; 1879da krallık dağıtıldı, resmî ilhak 1887 (Hansard) — metin düzeltildi. Harita 1879dan İngiliz gösteriyor (beyan).
+
+## Transvaal (transvaal) — bakıldı 14
+1852-01-17#1 · 1872-02-14#1 · 1877-04-12#1 · 1881-02-27#1 · 1881-08-03#1 · 1884-02-27#1 · 1886-01-01#1 · 1895-12-29#1 · 1897-01-01#1 · 1899-10-11#1 · 1900-01-01#1 · 1902-05-31#1 · 1902-05-31#2 · 1902-05-31#3
+Bulgu: İki maddenin kamerası Türkiye/Londraya gidiyordu (düzeltildi). 1877-1881 İngiliz ilhakı iki noktada da yoktu (eklendi).
+
+## Oranj (oranj) — bakıldı 12
+1854-02-23#1 · 1854-04-07#1 · 1858-03-19#1 · 1865-01-01#1 · 1866-04-11#1 · 1869-01-01#1 · 1871-10-27#1 · 1876-01-01#1 · 1897-01-01#1 · 1899-10-11#1 · 1902-05-31#1 · 1902-05-31#2
+Bulgu: 1848-1854 İngiliz egemenliği boşluktu (eklendi, m-945113).
+
+## Güney Afrika Birliği (guney-afrika-birligi) — bakıldı 13
+1910-05-31#1 · 1910-05-31#2 · 1913-06-19#1 · 1914-10-09#1 · 1914-11-16#1 · 1915-01-01#1 · 1915-07-09#1 · 1915-07-09#2 · 1919-06-28#1 · 1920-12-17#1 · 1931-12-11#1 · 1948-05-26#1 · 1948-06-04#1
+Bulgu: 1920de Bechuanaland sınırında tarak biçimli koyu kırmızı artefakt (motor). 1915 Güneybatı teslimi maddesinde kamera Güney Afrikada.
+
+## Kongo Serbest Devleti (kongo-serbest-devleti) — bakıldı 15
+1885-01-01#1 · 1885-02-14#1 · 1887-03-19#1 · 1887-05-01#1 · 1887-06-28#1 · 1888-04-02#1 · 1892-01-01#1 · 1894-01-01#1 · 1894-05-12#1 · 1897-01-01#1 · 1904-01-01#1 · 1906-01-01#1 · 1908-01-01#1 · 1908-11-15#1 · 1908-11-15#2
+Bulgu: Kuruluş maddesinin kamerası Berlindeydi (Boma yapıldı). Aşağı Kongo doğusunda boyasız dilim. 1892-94 savaş maddeleri Kongo ağzına bakıyor.
+
+## Belçika Kongosu (belcika-kongo) — bakıldı 6
+1908-11-15#1 · 1908-11-15#2 · 1910-06-16#1 · 1921-10-03#1 · 1959-01-04#1 · 1960-01-01#1
+Bulgu: 1908de Kongo Krallığı bağımsız görünüyor (künye 1914e dek).
+
+## İngiliz Nijeryası (ingiliz-nijerya) — bakıldı 11
+1861-01-01#1 · 1885-04-01#1 · 1885-06-01#1 · 1911-01-01#1 · 1913-03-11#1 · 1914-01-01#1 · 1916-02-18#1 · 1916-03-04#1 · 1919-07-10#1 · 1922-07-20#1 · 1960-10-01#1
+Bulgu: 1916/1919 Kamerun maddelerinde kamera Avrupaya gidiyor (devlet alanı Fransa); aynı ülke iki ayrı renk anahtarıyla (ingiltere / ingiliz-nijerya).
+
+## Gana (gana) — bakıldı 6
+1957-03-06#1 · 1960-07-01#1 · 1966-02-24#1 · 1979-06-04#1 · 1981-12-31#1 · 1992-04-28#1
+Bulgu: 1966-1992 batı sınırında ince mavi çıkıntı (motor).
+
+## Kenya (ingiliz-kenya-kolonisi) — bakıldı 5
+1895-07-01#1 · 1902-04-01#1 · 1920-07-23#1 · 1922-07-20#1 · 1963-12-12#1
+Bulgu: Kusur görülmedi.
+
+## Uganda (ingiliz-uganda-himayesi) — bakıldı 2
+1894-06-18#1 · 1896-01-01#1
+Bulgu: 1894 himaye maddesinde Buganda bağımsız görünüyordu (London Gazette 26523 ile düzeltildi). Unyoro/Ankole 1896 genişletmesi haritada yok.
+
+## Tanganika (ingiliz-tanganika-mandasi) — bakıldı 9
+1922-07-20#1 · 1922-07-20#2 · 1922-07-20#3 · 1922-07-20#4 · 1946-12-13#1 · 1954-01-01#1 · 1960-08-01#1 · 1960-09-01#1 · 1961-12-09#1
+Bulgu: Manda ayrı adla görünmüyor (Britanya). Sınır boylarında boyasız dilimler.
+
+## Angola (portekiz-angola) — bakıldı 20
+1575-01-01#1 · 1641-01-01#1 · 1648-08-24#1 · 1665-10-29#1 · 1671-11-29#1 · 1836-01-01#1 · 1851-08-16#1 · 1853-11-11#1 · 1854-09-20#1 · 1874-08-26#1 · 1885-02-14#1 · 1885-02-26#1 · 1894-03-24#1 · 1912-01-01#1 · 1915-01-01#1 · 1926-05-28#1 · 1951-01-01#1 · 1961-02-04#1 · 1961-03-15#1 · 1975-01-15#1
+Bulgu: 1641-1648 Hollanda işgali yoktu (Luanda, Benguela isg eklendi). 1885/1894 maddeleri Berlin/Brüksele bakıyor; 1853/1874 gezi maddeleri küre ölçeğinde.
+
+## Mozambik (portekiz-mozambik) — bakıldı 11
+1505-01-01#1 · 1586-01-01#1 · 1752-01-01#1 · 1798-07-03#1 · 1855-11-03#1 · 1890-01-11#1 · 1891-06-11#1 · 1895-12-28#1 · 1923-09-12#1 · 1951-06-11#1 · 1975-06-25#1
+Bulgu: 1752de Maputo kıyısı boyasız. 1586/1855 gezi maddeleri küre ölçeğinde. 1951de katman üst üste binmesi (motor). 8 satır MADDE YOK.
+
+## Güney Rodezya (ingiliz-guney-rodezya) — bakıldı 6
+1890-01-01#1 · 1896-03-01#1 · 1898-10-20#1 · 1923-01-01#1 · 1923-09-12#1 · 1965-11-11#1
+Bulgu: 1890 Maşonaland işgali haritada yok. 1923 ilhak maddesi Londraya bakıyordu (düzeltildi).
+
+## Madagaskar (madagaskar-fransiz) — bakıldı 4
+1896-08-06#1 · 1897-01-28#1 · 1947-03-29#1 · 1960-06-26#1
+Bulgu: 1896-08-06 koloni ilanında ve 1897-01-28de Merina hâlâ görünüyor (nokta 1897-01-27de geçiyor).
+
+## Fransız Batı Afrikası (fransiz-bati-afrika) — bakıldı 8
+1895-06-16#1 · 1902-10-01#1 · 1904-01-01#1 · 1906-01-01#1 · 1946-05-07#1 · 1956-06-23#1 · 1958-10-05#1 · 1959-01-01#1
+Bulgu: AOF ayrı renk/ad taşımıyor (Fransa Cumhuriyeti).
+
+## Fransız Ekvator Afrikası (fransiz-ekvator-afrikasi) — bakıldı 5
+1910-01-15#1 · 1919-09-08#1 · 1940-08-26#1 · 1944-01-30#1 · 1958-01-01#1
+Bulgu: Renk iki anahtara bölünmüş (Fransa / AEF); 1910 kuruluş maddesi Avrupaya bakıyor.
+
+## Güneybatı Afrika (guneybati-afrika-mandasi) — bakıldı 12
+1920-12-17#1 · 1920-12-17#2 · 1920-12-17#3 · 1966-08-26#1 · 1966-10-27#1 · 1968-06-12#1 · 1971-06-21#1 · 1978-09-29#1 · 1988-08-05#1 · 1988-12-22#1 · 1989-04-01#1 · 1989-11-07#1
+Bulgu: 1920 birinci maddenin kamerası küre; Bechuanaland sınırında tarak artefaktı (motor).
 
 ## MOTOR LİSTESİ
 
 - 1908-1950 karelerinde Afar/Cibuti çevresinde Habeşistan renginde kopuk küçük parçalar ve kırmızı hat kırıntıları (belgeli sınır D katmanı ile petek uyuşmuyor).
 - 1913 karelerinde Tana Gölü çevresine kırmızı sınır çiziliyor.
 - Bulala künyesi/boyası yok (not #719).
+- Ortak: sömürge federasyonları (AOF, AEF, Nijerya) iki renk anahtarına bölünmüş; 20° D Güneybatı Afrika–Bechuanaland sınırında tarak artefaktı; Gana batı sınırında çıkıntı.
