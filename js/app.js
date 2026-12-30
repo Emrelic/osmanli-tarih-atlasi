@@ -5819,6 +5819,27 @@ function yerBagliya(o, metin, liste) {
   });
   return out;
 }
+// 🔴 MADDENİN BAĞLI YERİ HER ZAMAN YANAR (yer-isaret-3112): `yer_id`/`odak_yer` işaretleri metin
+// eşlemesine EKLENİR. Ölçüldü (5526 madde): 1368 maddede bağlı yerin adı başlıkta geçmediği için
+// işareti yanmıyordu (m-007667: "Lyon birliği" Lyon'u yakıyor, olayın yeri Roma sönük).
+// `odak_yer` olayın yeri değil kameranın baktığı yerdir ⇒ yalnız oradan gelen işaret `L.odak`tadır
+// ve savaş simgesi almaz. İşareti olmayan bölge kaydı (Yemen, Mısır…) eklenmez.
+var _yerIsaretIx = null;
+function yerBagliEkle(o, liste) {
+  if (!_yerIsaretIx) {
+    _yerIsaretIx = new Map();
+    sehirler.forEach(function (m, i) { _yerIsaretIx.set(m.s._orij, i); });
+  }
+  [["yer_id", false], ["odak_yer", true]].forEach(function (a) {
+    [].concat(o[a[0]] || []).forEach(function (ad) {
+      var p = adKonumBul(ad, o), i = p ? _yerIsaretIx.get(p.y) : undefined;
+      if (i === undefined || liste.indexOf(i) >= 0) return;
+      liste.push(i);
+      if (a[1]) (liste.odak = liste.odak || {})[i] = true;
+    });
+  });
+  return liste;
+}
 function olayYeriKur() {
   // Kalıplar bir kez kurulur: 958 madde × 33 kısa ad = her koşuda 31.614 regex
   // derlemesi olurdu.
@@ -5862,7 +5883,7 @@ function olayYeriKur() {
       }
     }
     liste = yerBagliya(o, metin, liste);
-    return yeAyniAdlilar(o, metin, liste).sort(function (x, y) { return x - y; });
+    return yerBagliEkle(o, yeAyniAdlilar(o, metin, liste)).sort(function (x, y) { return x - y; });
   });
 }
 
@@ -6220,7 +6241,7 @@ function sehirGuncelle(t) {
       // ediniliş-simgesi yuvasına (boşsa) bir savaş simgesi düşüyor.
       var muhSimge = olayMuharebeTuru(o);
       if (muhSimge) {
-        for (var lim = 0; lim < L.length; lim++) savasSimgesi[L[lim]] = { s: muhSimge, b: o.b };
+        for (var lim = 0; lim < L.length; lim++) if (!L.odak || !L.odak[L[lim]]) savasSimgesi[L[lim]] = { s: muhSimge, b: o.b };
       }
       // 🔴 FETİH TARİHİ ETİKETİ — YALNIZ `fethedilen:` ALANINDAN.
       // Kullanıcı: *"harita üzerinde fetih tarihi küçük punto ile gösterilsin."*
