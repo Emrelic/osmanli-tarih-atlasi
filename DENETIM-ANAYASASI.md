@@ -120,13 +120,13 @@ Her kayıtta sor. Vakalar gerçek denetimlerdendir (`denetim/ORNEK-*-3012.md`, n
 
 | # | Hata | Vaka | Sorulacak soru |
 |---|---|---|---|
-| 1 | Savaş ya da kuşatma günü, şehrin geçiş günü sanılmış | Belgrad: şehir 12.12.1806, iç kale 07.03.1807 (Ranke) | Cümle teslimi mi, kuşatmanın başını mı, savaşı mı tarihliyor? |
+| 1 | Savaş ya da kuşatma günü, şehrin geçiş günü sanılmış | Belgrad: şehir 12.12.1806, iç kale ay sonu (Ranke) · Megrelya: 1857 geçici Rus idaresi, 1867 prensliğin kaldırılışı; iki ayrı olay (#621) | Cümle teslimi mi, kuşatmanın başını mı, savaşı mı tarihliyor? |
 | 2 | Rapor ya da saray kayıt günü, olay günü sanılmış | Fuzhou 1676-11-21 rapor günü (疏聞); Taiyuan saray kaydı | Bu gün olayın mı, haberin başkente varışının mı? |
 | 3 | Ay takvimi günü Batı günü sanılmış | Xi'an: "1. ay 18. gün" 18 Ocak yazılmış, doğrusu 14.02.1645 | Kaynak ay-güneş takvimi mi? Çevrimi bağımsız hesapla. |
 | 4 | Jülyen/Gregoryen yanlış (sınır 1582-10-15) | Muş 1387: Jülyen 22 Ocak yerine proleptik 30 Ocak | 1582 öncesi Jülyen mi kaldı? Sonrası çevrildi mi, iki gün `ic_not`ta mı? |
 | 5 | Hicrî yıl yanlış kesişim | Müntefik: "1106 başları (1695)" aslında 22.08.1694 (#607) | Hicrî aralık ∩ mîlâdî yıl ∩ ay; ilk gün seçildi mi, beyan var mı? |
 | 6 | İşgal (`isg:`) ile hukukî sahip karışmış | Ras 1941-44 `yugoslavya`, işgal beyansız; Rumeli 1828-29 doğru: `isg:`, `d:` kesilmemiş | Alan orayı kendi toprağı saydı mı? (`VERI-YAPISI.md` tahrir ölçütü) |
-| 7 | Himaye, ilhak diye yazılmış | Megrelya 1857 (#621), İmereti 1804 (#622), Karenni 1889 | Kaynak "ilhak" mı diyor, "himaye/tâbi" mi? `v:`+`himaye` mi, `d:` mi? |
+| 7 | Himaye, ilhak diye yazılmış | Karenni 1889: kaynak tâbi beylik der, kayıt "ilhak" ve `ingiliz-hindistani` yazmış · doğru örnek İmereti: 1804 himaye, 1810 ilhak (#622) | Kaynak "ilhak" mı diyor, "himaye/tâbi" mi? `v:`+`himaye` mi, `d:` mi? |
 | 8 | Antlaşmada imza günü yerine yürürlük/teslim | Güney Dobruca: imza 07.09.1940, 17 köy 25.09'da kalmış | Devir günü imza günü mü? Fiilî devir ayrı madde ya da `isg:` mi? |
 | 9 | Abi merkez bağı kaynaksız | 11 yerde yalnız kilometre yazılı; Kodungallur ← Koçin: ayrı racası vardı | Bağı gösteren kaynak yazılı mı? Yer o devirde var mıydı (Sparta)? |
 | 10 | Zincirleme devralma | Samsat ← Kâhta ← Malatya | Merkezin kendi günü kaynaklı mı, yoksa o da devralma mı? |
@@ -134,7 +134,7 @@ Her kayıtta sor. Vakalar gerçek denetimlerdendir (`denetim/ORNEK-*-3012.md`, n
 | 12 | Maddesiz kırılma, ya da var olan maddeye "yok" demek | "35 maddesiz"in 8'inin aynı gün maddesi vardı | ±30 günde **yeri anan** madde var mı? Bütün kronoloji dosyalarında ara. |
 | 13 | Anakronik ülke adı | 1966 haritasında "Afganistan Emirliği" (#722) | O gün o ad var mıydı? Künye `f`/`t` ile ad uyuyor mu? |
 | 14 | Eski koşunun haritasına bakıp veri hatası sanmak | `kosu-bekliyor` notları: veri doğru, harita eski | Yayındaki koşu no kaç, düzeltme o koşunun tabanında mı? |
-| 15 | Küçük resme bakıp "bakıldı" demek | Gezi dökümünde "okundu" ile "bakıldı" karışması | Görüntü tam boy mu, madde odağında mı, iki gün karşılaştırıldı mı? |
+| 15 | Küçük resme bakıp "bakıldı" demek | Vaka değil, kural: `koordinasyon/GEZI-KRONOLOJI.md` (Emre, 27.12) "okundu" ile "bakıldı"yı ayrı saydırır | Görüntü tam boy mu, madde odağında mı, iki gün karşılaştırıldı mı? |
 | 16 | Komşu kayıt unutulmuş | Basra düzeldi, Abâdân eski günde kaldı (#607) | Aynı olaya bağlı öteki yerler birlikte taşındı mı? |
 | 17 | Kaynak eklendi, gün hizalanmadı | Dobruca köyleri: kaynak 7 Eylül der, kayıt 25 Eylül | Satırın kaynağı ile günü aynı şeyi mi söylüyor? |
 | 18 | Yıl ya da ay, gün gibi yazılmış | Ramazanoğlu 18.02.1352 (hicrî yılın ilk günü) kesin gün gibi | `kesinlik` ve `gun` alanı gerçek hassasiyeti söylüyor mu? |
