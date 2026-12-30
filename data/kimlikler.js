@@ -244,7 +244,7 @@ window.KIMLIKLER = {
   "cagatay": { ad:"Çağatay Hanlığı", f:"1227-01-01", t:"1370-01-01", bolge:"orta-asya", harita:"cagatay" },
   "buhara": { ad:"Buhara Hanlığı / Emirliği", f:"1500-01-01", t:"1920-09-02", bolge:"orta-asya", harita:"buhara" },
   "hive": { ad:"Hive Hanlığı", f:"1512-01-01", t:"1920-04-26", bolge:"orta-asya", harita:"hive" },
-  "hokand": { ad:"Hokand Hanlığı", f:"1710-01-01", t:"1876-02-19", bolge:"orta-asya", harita:null },
+  "hokand": { ad:"Hokand Hanlığı", f:"1710-01-01", t:"1876-03-02", bolge:"orta-asya", harita:null },
   // BOYALAR'daki gerçek anahtar "kazak-hanligi"dir, "kazak" DEĞİL (renkler.py
   // doğrudan okundu, doğrulandı) — harita:"kazak" sessizce çökerdi (VERİ
   // KİMLİK 2'nin bulgusu, Oturum 9 düzeltti).

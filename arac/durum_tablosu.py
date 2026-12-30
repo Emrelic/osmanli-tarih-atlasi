@@ -158,6 +158,11 @@ def kimlik_sayaci(Y):
         for kat in ("s", "isg"):
             for p in (y.get(kat) or []):
                 if isinstance(p, dict) and p.get("d"):
+                    # İşgalci Osmanlı (Teselya 1897, İran 1916-18): künyesi yok, rengi
+                    # uret_devirler.py ISGALCI_RENK["osmanli"]dan gelir; BOYALAR/dizin
+                    # aranmaz. `s:` içindeki "osmanli" ise HÂLÂ kusurdur ve sayılır.
+                    if kat == "isg" and p["d"] == "osmanli":
+                        continue
                     kul[p["d"]] += 1
     return kul
 
@@ -507,11 +512,12 @@ def _sina():
     #    bağımsızdır — biçim körlüğü bu yüzden yukle()'den sonra imkânsız.
     _k = kimlik_sayaci([
         {"_kaynak": "yerlesimler_x.js", "s": [{"d": "a"}, {"d": "b"}],
-         "isg": [{"d": "a"}], "d": [{"y": "z"}], "v": [{"kid": "c"}]},
+         "isg": [{"d": "a"}, {"d": "osmanli"}], "d": [{"y": "z"}], "v": [{"kid": "c"}]},
+        {"_kaynak": "yerlesimler_y.js", "s": [{"d": "osmanli"}]},
         {"_kaynak": "yer_yama_x.js", "s": [{"d": "yabanci"}]},
     ])
     t += 1
-    ok = dict(_k) == {"a": 2, "b": 1}
+    ok = dict(_k) == {"a": 2, "b": 1, "osmanli": 1}
     gecti += 1 if ok else 0
     print("  %s %-42s %s" % ("OK " if ok else "!!!", "9 SAYAC (s+isg, yalniz yerlesimler)",
                               dict(_k)))

@@ -23,6 +23,7 @@ Her satır ayrı bayraktır; verilmezse o satır eski hâlinde kalır.
 | #637 | Sicilya Komünü, 30.03 - 30.08.1282 | **Hazır:** `sicilya-komunu`. KASA'nın önerdiği renk #7094cc, dalda ölçülerek seçilen #24b42a; dalınki kalsın |
 | #639 | Hospitalier Şövalyeleri (Merkab, 1187-1285) | **Hazır:** `rodos-sovalyeleri` künyesi 1113'ten başlar (Treccani; yalnız yıl), 1310 öncesi adı «Hospitalier Şövalyeleri»; Merkab Şubat 1187 - 25.05.1285 onundur (Kázmér ve Major 2010). Renk aynı, `renkler.py` değişmedi |
 | #535 | Kolçak (Omsk) hükümeti, 1918-1919 | Yeni renk istenmemiş; künye ve renk zaten var. Eksik olan 86 yerin sahiplik kaynağı, motor işi değil |
+| AMDZ-3012-6 | Yeni Granada Birleşik Eyaletleri 1811-1816 künyesi ve rengi (yurtsever cunta dönemi; şimdilik yeni-granada-valiligi yazılı, beyanlı) | **Öneri, yazılmadı:** kimlik önerisi `yeni-granada-birlesik-eyaletleri`; renk seçilmedi |
 
 ## Kırıntı kuralıyla düzelmesi beklenenler (tek tek sınanmadı)
 
@@ -61,6 +62,7 @@ Aynı kesitte her noktaya 75 km yarıçap verilerek sınandı: noktalar Paraguay
 | borç ABD-GOVDE | Aynı devletin komşu parçaları gövde yazılırken birleşsin | Site bunu çizimde dolanıyor |
 | #663 | Menorka künyesi ve rengi | EMRELİC yazıyor |
 | borç DRAGUTIN | Sirem krallığı künyesi ve rengi | Künye yazılmadı |
+| levant-3012 | `bingazi-emirligi` (Sirenayka Emirliği, 1949-1951) rengi | `renkler.py` BOYALAR'da yok; Bingazi, Derne ve Berka noktaları 1.3.1949-24.12.1951 için dilim bekliyor |
 
 ## Kapalı kalması önerilen
 
@@ -69,3 +71,33 @@ Aynı kesitte her noktaya 75 km yarıçap verilerek sınandı: noktalar Paraguay
 ## Emre'ye sorulacak tek soru
 
 Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI_SAHIP`, `MOTOR_DOLGU_KBK`, `MOTOR_BIT_DEVIR`, `MOTOR_KIRINTI`, `MOTOR_DOLGU_YAY=8`?
+
+## Doğu Asya gezisi (gezi-dogu-asya2-3012)
+
+| Not | Gereken değişiklik | Etki | Durum |
+|---|---|---|---|
+| #701, #703, #704 | `MOTOR_KUR_DEVIR=1`: kur: öncesi peteği komşuya devreder | Kur öncesi dönemi olmayan öteki noktaların delikleri kapanır; bu notlardaki noktalar veriyle uzatıldı | Ölçülmedi |
+| #714 | Yeni künye ve renk: Bihar Lohânî hükümdarlığı (Bihar, 1526 - 1530'lar; ardından Şîr Han) | Patna, Gayâ ve Râcgîr 1526-1540 beyanlı boşluktan çıkar (Cambridge History of India IV, Şîr Şah bölümü) | Künye yok |
+| #721 | Yeni künye ve renk (isteğe bağlı): Las Bela Câmlığı, 1742-1948 | Bela şimdilik metbûu Kalat Hanlığı rengindedir | Künye yok |
+
+## Güneydoğu Asya gezisi (gezi-dogu-asya2-3012)
+
+| Not / konu | Gereken değişiklik | Etki | Durum |
+|---|---|---|---|
+| Lan Na 1727-1764 | `lan-na` künyesine ikinci dönem ya da ayrı "Chiang Mai Beyliği" künyesi | Chiang Mai yöresi bu yıllarda Toungoo/Konbaung rengindedir | Künye yok |
+| Siyam'ın parçalanması 1767-1770 | Nakhon Si Thammarat (Ligor, 1767-1769) ile Phitsanulok ve Fang (1767-1770) künyeleri | Bu yerler `tonburi` ya da beyanlı boşluk | Künye yok |
+| Surapati soyu | Malang/Pasuruan 1743-1771 | Malang beyanlı boşluk (Carey 2007, s. 161-162) | Künye yok |
+| Pajang | yaklaşık 1568-1586 | Orta Cava 1546-1587 arası `demak` görünür (Hall 1981, s. 303-304) | Künye yok |
+| Surabaya | 1587-1625 kıyı beyliği | Surabaya, Pasuruan, Mojokerto, Madura beyanlı boşluk (Hall 1981, s. 305-308) | Künye yok |
+| `hanthawaddy` sonu | 1539 yerine Martaban'ın düştüğü 1541 (Harvey 1925) | Moulmein ve Thaton 1539-1541 | Künye değişikliği |
+| `banten-sultanligi` sonu | 1813 yerine 1808 (Hall 1981, bl. 28: Daendels ülkeyi kralın mülkü ilan etti) | Harita düzeltildi, künye 1813'te bitiyor | Künye değişikliği |
+| `malaka-sultanligi` sonu | 1511-08-10 yerine 1528, ya da `cohor-sultanligi` başı 1511 (Hall 1981, s. 365: Sultan Mahmud 1511'de Johor'a, 1521'de Bintan'a çekildi, 1526'da Bintan yıkıldı, 1528'de öldü) | Johor, Muar, Bintan, Siak, Jambi ve Indragiri 1511-1528 şimdilik Malay Sultanlıkları rengindedir | Künye değişikliği |
+| Kırgız boyları | Issık Göl, Narın, Çu, Talas: 1580-1681 ve 1758-1825 | Beyanlı boşluk (dal gezi-orta-asya-3012; UNESCO HCCA V, s. 117-119; Bartol'd, Kirgizy 1927) | Künye ve renk yok |
+| Bağımsız Taşkent beyliği | 1784-1809 (Yunus Hoca ve oğulları) | Beyanlı boşluk (Ivanov 1958, s. 98-99) | Künye ve renk yok |
+| Darvaz ve Karategin beylikleri | 1878'e dek (Hokand arası 1834-1845) | Beyanlı boşluk (UNESCO HCCA V, s. 231-232) | Künye ve renk yok |
+| Bedahşan ve Kunduz (Katagan) beylikleri | Kunduz 1819-1859, Bedahşan 1680-1859 | Beyanlı boşluk | Künye ve renk yok |
+| Ürümçi Döngen hükümeti (To Ming) | 1864-1870 | Beyanlı boşluk (UNESCO HCCA VI, s. 372) | Künye ve renk yok |
+| İli sultanlığı | 1865-1871 | Beyanlı boşluk (UNESCO HCCA VI, s. 373) | Künye ve renk yok |
+| `cungar` sonu | 1758 yerine 1759 ya da Tarım'da Hocalar arası | Kaşgar, Yarkent, Hotan ve komşuları 1759'a dek `cungar`, künye 1758'de bitiyor | Künye ya da veri kararı |
+| Geçici Sibirya Hükûmeti ve Ufa Direktuvarı | 1918-06 - 1918-11-18 | Omsk, Semipalatinsk, Petropavlovsk, Akmola ve çevresi beyanlı boşluk | Künye ve renk yok |
+| Afganistan'ın dönemli adı | 1973-07-17 cumhuriyet ve sonrası | Harita 1996'da da "Afganistan Emirliği" yazıyor | Künye adı değişikliği |

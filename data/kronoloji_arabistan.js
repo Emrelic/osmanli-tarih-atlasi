@@ -293,8 +293,8 @@ window.KRONOLOJI_ARABISTAN = [
 { taraflar: ["umman", "portekiz"], kimlik:"m-012535","toprak":true,  t:"1650-01-26", b:"Maskat, Portekiz'den geri alındı", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   yer_id:"Maskat",
-  d:"Sultân b. Seyf komutasındaki Ya'rubî kuvvetleri, Portekiz'in 143 yıldır elinde tuttuğu Maskat'ı geri aldı — Uman'ın kendi başkentini Avrupa sömürgeciliğinden kurtardığı dönüm noktası ve bölgedeki Portekiz varlığının fiilen sonu.", ic_not_d:"Tarih data/yerlesimler.js Maskat kaydıyla (1650-01-26) birebir örtüşüyor.",
-  kaynak:"TDV `uman`: '1650, 26 Ocak: Maskat, Portekiz'den alındı.'", ic_not_kaynak:"data/yerlesimler.js Maskat kaydıyla çapraz doğrulandı." },
+  d: "Sultân b. Seyf komutasındaki Ya'rubî kuvvetleri Maskat'ı Portekiz'den geri aldı: kale 23 Ocak'ta, Portekizlilerin son mevzii olan ticaret evi 26 Ocak'ta teslim oldu. 143 yıllık Portekiz varlığı fiilen sona erdi.", ic_not_d: "26 Ocak son Portekiz mevziinin (ticaret evi) teslim günüdür; kale 23 Ocak'ta düştü (m-012532) ve harita o günü kullanır.",
+  kaynak: "Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 402: kale 23 Ocak 1650'de, ticaret evi (factory) üç gün sonra, 26 Ocak'ta teslim oldu (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `uman`: '1650, 26 Ocak: Maskat, Portekiz'den alındı.'" },
 
 { kimlik:"m-012799","toprak":false,  taraflar:["umman"], t:"1680-01-01", b:"I. Sultân b. Seyf'in ölümü, Bel'arab yönetimi devraldı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],

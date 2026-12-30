@@ -141,7 +141,7 @@ window.EKOKUMA_DEVCIN01 = [
 
 { id:"cin-kaifeng-1642-sel", tur:"teknik-bilimsel",
   baslik:"Kaifeng 1642: Toprağın altından çıkan sel",
-  olay:["1642-09-01|Kaifeng"],
+  olay:["1642-10-08|Kaifeng"],
   kisa:"Belgeler, bir ordunun Sarı Nehir setini yarıp büyük bir kenti sulara boğduğunu ve yaklaşık 300.000 kişinin öldüğünü yazar. Arkeologlar o selin izini metrelerce çamurun altında buldu.",
   metin:"Kaifeng eski bir imparatorluk başkentiydi ve Sarı Nehir'in taşkın ovasında duruyordu. Son 3.000 yılda nehir kenti yaklaşık 40 kez bastı. Ama yalnız bir sel kenti yok edecek güçteydi: Ming hanedanının resmî kayıtlarına göre 1642'de kalabalık bir ordu, kenti kasten su altında bırakmak için setleri yardı; ölü sayısı 300.000'e yaklaştı.\n\n" +
     "2020'de yayımlanan bir araştırma kentteki kurtarma kazılarını bir araya getirdi. Beş ayrı noktada seramik, radyokarbon ve tortu verileri aynı felaketi gösterdi. Bir saray yerleşkesinde sel tortusu yaklaşık 3 metre kalınlığındaydı. Aynı yerde 15, başka bir kazı alanında 11 kişinin kalıntısı bulundu. Bazıları selin sürüklediği döküntülerle parçalanmıştı; ikisi bir yatak iskeletinin üzerinde yüzükoyun yatıyordu. Üstteki 1695 tarihli bir yazıt, o noktada hayatın yeniden başladığını gösteriyor.\n\n" +

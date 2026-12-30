@@ -316,13 +316,13 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-18 — Âl-i Halîfe'nin fethi   🔴 RENK KİMLİĞİ YOK (ilerleme dosyası §İŞ ③)
 // ---------------------------------------------------------------------------
-{ kimlik:"m-014015","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1783-01-01", k:"siyaset", etiket:["siyaset","konu-siyasi","konu-hanedan"],
+{ kimlik:"m-014015","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1783-07-28", k:"siyaset", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   kapsam:"dis", b:"Âl-i Halîfe'nin Bahreyn'i fethi — bugüne kadar süren hanedanın kuruluşu",
-  gun:"1783", ic_not_gun:"(TDV: \\\"Bahreyn 1783 yılında Utûb kabilesinden Âl-i Halîfe'nin hâkimiyetine girdi\\\"; ay ve gün yok)",
+  gun:"28 Temmuz 1783", ic_not_gun:"(TDV: \\\"Bahreyn 1783 yılında Utûb kabilesinden Âl-i Halîfe'nin hâkimiyetine girdi\\\"; ay ve gün yok)",
   yer:"Bahreyn (Evâl adaları), Zübâre — Katar yarımadası",
   kisiler:"Ahmed b. Muhammed b. Halîfe, Nasr Âl-i Mezkûr",
   d:"Zend idaresinin Bahreyn valisi Nasr Âl-i Mezkûr, Katar yarımadasındaki Zübâre'yi kuşattı; Ahmed b. Muhammed b. Halîfe kumandasındaki Utûb kuvvetleri kuşatmayı kırdı ve karşı taarruza geçerek aynı yıl Bahreyn'i aldı. TDV'nin kaydı kısadır: \"Bahreyn 1783 yılında Utûb kabilesinden Âl-i Halîfe'nin hâkimiyetine girdi.\" Ahmed b. Muhammed bu zaferden sonra \"el-Fâtih\" lakabıyla anıldı ve kurduğu hanedan adada bugüne kadar hüküm sürdü.",
-  kaynak:"bahreyn", duygu:["🏛"], yer_id:"Manama (Bahreyn)", odak_yer:["Manama (Bahreyn)","Katar Yarımadası (iç, dolgu)"] },
+  kaynak:"bahreyn | gün: Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 839-840: İran garnizonu 28 Temmuz 1783'te teslim oldu (OKUNDU) · gezi-arap4 30.12.2026", duygu:["🏛"], yer_id:"Manama (Bahreyn)", odak_yer:["Manama (Bahreyn)","Katar Yarımadası (iç, dolgu)"] },
 
 // ---------------------------------------------------------------------------
 // A-19 — İngiltere ile antlaşma   ⚠️ TDV 21 MAYIS, ATLAS 31 MAYIS

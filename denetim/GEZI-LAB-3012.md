@@ -56,6 +56,29 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
   MOTOR_BIT_DEVIR=1 (sonraki koşu). Yeni not açılmadı (mükerrer). Gäddede/Røyrvik/Strömsund/Vilhelmina 1989'dan (görünme alt sınırı) — ilgisiz.
 - 1751 öncesi kuzeyde (≈16 D, 63.5-66 K) soluk şerit: Laponya ortak bölgesi kasıtlı boşluk olabilir — kontrol edilmeli.
 
+## Ukrayna (UHC 28, Hetmanlık 11) ve Belarus (2/3) — 30.12 06:40-06:55
+
+- **Hetmanlık 1918 sol yaka/güney boşluğu (BÜYÜK)**: 1918-08-01'de Çernigov, Poltava, Lubnı, Kremençuk, Sumı, Hluhiv, Baturin,
+  Putivl, Novgorod-Seversk, Yekaterinoslav, Yelisavetgrad, Novomirgorod, Zaporojye bozkırı `sovyet-rusya`. Mart-Nisan 1918 Alman-Avusturya
+  ilerleyişinden Aralık 1918-Ocak 1919'a kadar bunlar Hetmanlık (ve öncesinde UHC) idaresindeydi. Kent kent gün ister — BORÇ.
+- **YAZILDI — Volhynia** (`yerlesimler_p0037.js`): Lutsk UHC → Hetmanlık 1918-04-29 → UHC 1918-12-14 → Polonya **1919-05-16** (çift teyit;
+  eski 1919-05-01) + isg Sovyet 1920-08-03 → 09-16. Kovel Hetmanlık 1918-04-29 → UHC 1918-12-14 → Polonya 1919-02-04 + isg 1920-08-04 → 09-12.
+  Rivne UHC → Hetmanlık → UHC → Sovyet 1919-05-22 → Polonya 1919-08 (AY) + isg 1920-07 (AY) → 09-18 (ÇELİŞKİ 16/18).
+  m-017457 1919-05-01 → 1919-05-16. Kaynak: Skalskyi & Basara-Tylishchak 2024; ESU «Волинська губернія»; Slobodianiuk 2018; Dem'ianiuk 2022;
+  Marchuk 2017; Suławka 2015; Przybylski 1998; Pasiuk 2017; Petrushko 2023; Sztama 2020; Hładyszuk 2015. Kovel 1917-18 eski kayıt (beyan).
+- **YAZILDI — Minsk** (`yerlesimler.js`): isg Alman 1918-02-21 → 1918-12-10 (Melnikova); isg Polonya 1919-08-08 → 1920-07 (AY)
+  (Gierowska-Kałłaur 2010; Cichoracki 2022). Maddeler m-940608 … m-940615 (`kronoloji_sinir_lehistan_ukrayna_1028.js`).
+- **Finlandiya iç savaşı 1918 — YAZILMADI (künye yok)**: Kızıl yönetim (Kansanvaltuuskunta) için `devletler.js` künyesi ve `renkler.py`
+  BOYALAR girdisi yok; `renkler.py` motor tuzudur, veri işinde değiştirilemez → MOTOR PENCERESİ isteği. Kaynaklı günler hazır:
+  Helsinki Kızıl 27/28.1.1918 gecesi → Alman 13.4.1918 (T. Tepora, 1914-1918-online 2014; J. H. Lind, lex.dk); Tampere Beyaz 6.4.1918
+  (Jalonen 2014 + Tepora, çift teyit); Viipuri Beyaz 29.4.1918 (Tepora). Turku: bulunamadı. Atlasta dört kent 1917-12-06'dan kesintisiz `finlandiya`.
+  (Uyarı: snl.no «den finske borgerkrigen» Helsinki için 19 Mayıs der — geçit töreni günü, kullanılmamalı.)
+- **Polonya-Sovyet savaşı 1919-1920**: 1919-05-01, 1920-04-21, 1920-11-21 görüntülerinde Brest-Litovsk, Pinsk, Grodno, Kovel,
+  Minsk `sovyet-rusya`; Polonya denetimi (1919 baharından Temmuz 1920'ye; Ekim 1920'den Riga'ya) yok. BORÇ (Belarus+Volhynia kentleri).
+- **Belarus Halk Cumhuriyeti** künyesinin hiç toprağı yok (odak kamerası kurulamadı); Minsk 1917-11-07 → 1941 kesintisiz `sovyet-rusya`
+  (Alman işgali 1918, Polonya 1919-20 yok).
+- UHC başlangıcında Odessa ve Kiev doğru; Odessa 1918-20 `postit-umit-3012`'de yazılı — dokunulmadı. Galiçya'ya dokunulmadı.
+
 ## Baltık işgalleri 1918-1920 — yazıldı (açık metin akademik kaynak, tam metin okundu)
 
 - **Narva** `isg:` sovyet-rusya 1918-11-28 → 1919-01-18 (A. Jürman, Eesti Sõjaajaloo Aastaraamat 12, 2022, s. 132-140); madde m-940604, m-940606.

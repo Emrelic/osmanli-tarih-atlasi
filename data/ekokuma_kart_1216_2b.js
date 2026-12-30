@@ -74,7 +74,7 @@ window.EKOKUMA_KART_1216_2B = [
   "tur": "savas",
   "baslik": "Hokand Hanlığı'nın Rusya'ya ilhakı",
   "olay": [
-   "1876-02-19|Hokand Hanlığı ilhak edildi"
+   "1876-03-02|Hokand Hanlığı ilhak edildi"
   ],
   "kisa": "Britannica 1911'e göre Rusya Şubat 1876'da Andican ve Hokand'ı alıp hanlığı ilhak etti; toprak Fergana ili oldu.",
   "metin": "Britannica 1911'e göre Rus seferleri 1847'den sonra Hokand kalelerine yöneldi; 1866'da Ura-tübe ve Cizak işgaliyle hanlık Buhara'dan ayrıldı. 1875 savaşı Mahram'ın alınması ve Hokand ile Marghilan'ın işgaliyle bitti, ertesi yıl çatışma yeniden başladı. Şubat 1876'da Andican ve Hokand ele geçirildi, hanlık ilhak edildi ve topraktan Rus Fergana ili kuruldu. TDV İslâm Ansiklopedisi ise Endican'ın işgalini 8 Ocak 1876 verir; gün iki kaynakta ayrışır, yıl ve Fergana ili ortaktır.",

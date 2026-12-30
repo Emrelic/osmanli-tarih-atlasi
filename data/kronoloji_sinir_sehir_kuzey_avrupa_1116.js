@@ -15,6 +15,7 @@ window.KRONOLOJI_SEHIR_KUZEY_AVRUPA_1116 = [
 { kimlik:"m-010986","toprak":true,  t:"1536-10-30", kesinlik:"gun", gun:"30 Ekim 1536",
   b:"III. Christian'ın håndfestning'i (Norgesparagrafı) — Norveç artık ayrı bir krallık olmayacak, Danimarka'nın parçası sayıldı",
   tur:"birlesme", onem:4, dunya:2, kapsam:"dis", yer_id:"Trondheim", odak_yer:["Trondheim"],
+  yer:"Trondheim, Frösön (Jämtland), Sveg (Härjedalen)", ic_not_yer:"GEZİ LAB2 30.12.2026: Jämtland ve Härjedalen Norveç tacındaydı (SNL «Jämtland» — «Jämtland lå under den norske kronen fra slutten av 1100-tallet»; SNL «Härjedalen» — «var en del av Norge fram til 1645»); bu karar onları da Danimarka-Norveç'e bağladı.",
   devlet:"norvec-kralligi", devletler:["norvec-kralligi","danimarka"],
   etiket:["sinir","birlesme","konu-siyasi","norvec","danimarka"],
   d:"Danimarka-Norveç ortak tahtının sahibi III. Christian'ın seçim sözleşmesi (håndfestning) Norveç için şu hükmü içerdi: Norveç bundan böyle ayrı bir krallık olmayacak ve öyle anılmayacak. Norveç Rigsråd'ı kalktı, ülke Danimarka tacına bağlı bir kraliyet toprağı olarak yönetildi; Reform ve başpiskopos Olav Engelbrektsson'un sürülmesi (1537) aynı çerçevenin parçasıdır.",

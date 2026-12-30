@@ -335,6 +335,22 @@ window.KRONOLOJI_COK_CEZAYIR = [
   etiket:["siyasi","konu-siyasi"], yer_id:"Cezayir", taraflar:["cezayir-fransiz"],
   d:"Emîr Abdülkādir'in torunu Emîr Hâlid, haklarda eşitlik, İslâmî kimliğin korunması ve yerli halka seçme hakkı talep eden bir teşkilât kurdu. Emîr Hâlid'in üç yıl sonra sürgüne gönderilmesiyle dağıldı ama Cezayir millî hareketinin ilk örgütlü adımlarından biri oldu.",
   kaynak:"TDV `cezayir`: \"Emîr Abdülkādir’in torunu Emîr Hâlid önderliğinde 1920 yılında kurulan Jeune Algérien adlı milliyetçi ve reformcu teşkilâtın\"",
-  gun:"1920 (TDV gün vermez)" }
+  gun:"1920 (TDV gün vermez)" },
+{ kimlik:"m-943180","toprak":true,  t:"1840-03-15", b:"Fransızlar Şerşel'i kalıcı olarak işgal etti", tur:"isgal", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-askeri"], yer_id:"Şerşel (Cherchell)", devlet:"fransa-cumhuriyet", taraflar:["fransa-cumhuriyet","abdulkadir"],
+  d:"Bir Fransız ticaret gemisinin Şerşel limanına çekilip yağmalanması üzerine Vali Mareşal Valée karadan ve denizden bir sefer düzenledi. Birlikler 12 Mart'ta Kolea ve Blida'dan çıktı, 15 Mart 1840'ta halkının boşalttığı şehre çatışmasız girdi.",
+  kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
+  ic_not:"#716. Tek ciddi kaynak, çağdaş anlatı; ikinci akademik teyit okunmadı." },
 
+{ kimlik:"m-943181","toprak":true,  t:"1840-05-17", b:"Fransızlar Medea'yı kalıcı olarak aldı", tur:"isgal", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-askeri"], yer_id:"Medea (Titteri)", devlet:"fransa-cumhuriyet", taraflar:["fransa-cumhuriyet","abdulkadir"],
+  d:"Mareşal Valée'nin ordusu Müzâye geçidini zorladıktan sonra 17 Mayıs 1840'ta Medea'ya girdi. Emîr Abdülkādir çekilirken halkı da şehirden çıkarmıştı. Şehre 1830'da giren Fransızlar orada kalmamıştı.",
+  kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
+  ic_not:"#716. Tek ciddi kaynak, çağdaş anlatı; ikinci akademik teyit okunmadı." },
+
+{ kimlik:"m-943182","toprak":true,  t:"1840-06-08", b:"Fransızlar Miliana'yı aldı", tur:"isgal", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-askeri"], yer_id:"Miliana", devlet:"fransa-cumhuriyet", taraflar:["fransa-cumhuriyet","abdulkadir"],
+  d:"Medea'nın alınmasından sonra Fransız ordusu 5 Haziran 1840'ta Miliana üzerine yürüdü. Emîr Abdülkādir şehri ateşe verip çekildi; Fransızlar yangını söndürüp surları onardı ve bir garnizon bıraktı.",
+  kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
+  ic_not:"#716. Gün yürüyüş sayımından: çıkış 5 Haziran, iki gün yürüyüş, geçit, ertesi gün varış. Metinde varış günü açık yazılı değil (BEYANLI)." },
 ];
