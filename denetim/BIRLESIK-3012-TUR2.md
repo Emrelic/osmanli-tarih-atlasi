@@ -240,3 +240,63 @@ m-014414/415/416 · m-013336/337 · m-014745/746 · m-018187/188 · m-008367/369
 - `OLAYLAR_POSTIT_665:1674-06-06:0` Dole Fransızlara teslim oldu
 
 Arayüz: 14 dize; bir kısmı çıkarıcının yakaladığı düzenli ifadedir, çeviri istemez: `# (#) — günü bilinmiyor; hicrî yılın #’e düşen ilk günü` · `# (kaynak yalnız yıl verir)` · `# Haziran # (en geç)` · `# Temmuz # (en geç)` · `# baharı (günü teyitsiz)` · `# sonbaharı (yalnız yıl biliniyor)` · `# yılı sonu (günü bilinmiyor)` · `(?! [A-ZÇĞİÖŞÜÂÎ]))` · `(?![A-Za-zÇĞİıÖŞÜÂÎÛçğöşüâîû])` · `(^|[^A-Za-zÇĞİıÖŞÜÂÎÛçğöşüâîû])` · `Mora (Tripoliçe)` · `Radom (Polonya)` · `Sûr (Tyre) — Lübnan` · `^(?:l[ıiuü])?(?:`
+
+## Ek: bu turda giren yalnız-taraf birimleri
+
+Birinci tur ucu 6d1ef9c51 ile karşılaştırma: 8749 → 8978. Giren 253 (yeni noktadan 105, önceden yer adıyla kapalı olan 0), çıkan 24. İlk 50 (gün sırasıyla):
+
+- 1138-01-01 Gnezno (Gniezno)
+- 1138-01-01 Lublin
+- 1237-01-01 Cēsis (Wenden)
+- 1237-01-01 Elbing (Elbląg)
+- 1238-06-07 Narva
+- 1282-12-27 Ensisheim (yeni nokta)
+- 1340-01-01 Przemyśl (yeni nokta)
+- 1349-01-01 Przemyśl (yeni nokta)
+- 1402-07-28 Buzău
+- 1402-07-28 Bükreş
+- 1402-07-28 Calafat
+- 1402-07-28 Călărași
+- 1402-07-28 Krayova (Craiova)
+- 1402-07-28 Kule (Turnu Măgurele)
+- 1402-07-28 Kımpulung (Câmpulung)
+- 1402-07-28 Oltenița
+- 1402-07-28 Piteşti
+- 1402-07-28 Rimnik (Râmnicu Vâlcea)
+- 1402-07-28 Rimnik-i Sârat (Râmnicu Sărat)
+- 1402-07-28 Roșiori de Vede
+- 1402-07-28 Slatina
+- 1402-07-28 Turnu Severin
+- 1402-07-28 Tırgovişte
+- 1402-07-28 Tırgu Jiu
+- 1402-07-28 Yergöğü (Giurgiu)
+- 1402-07-28 Zimnicea
+- 1417-01-01 Balçık (Balchik)
+- 1417-01-01 Buzău
+- 1417-01-01 Bükreş
+- 1417-01-01 Calafat
+- 1417-01-01 Călărași
+- 1417-01-01 Hırsova (Hârșova)
+- 1417-01-01 Krayova (Craiova)
+- 1417-01-01 Kule (Turnu Măgurele)
+- 1417-01-01 Köstence
+- 1417-01-01 Küçük Kaynarca
+- 1417-01-01 Kımpulung (Câmpulung)
+- 1417-01-01 Mangalya (Mangalia)
+- 1417-01-01 Maçin
+- 1417-01-01 Oltenița
+- 1417-01-01 Piteşti
+- 1417-01-01 Rimnik (Râmnicu Vâlcea)
+- 1417-01-01 Rimnik-i Sârat (Râmnicu Sărat)
+- 1417-01-01 Roșiori de Vede
+- 1417-01-01 Silistre
+- 1417-01-01 Slatina
+- 1417-01-01 Tulça (Tulcea)
+- 1417-01-01 Turnu Severin
+- 1417-01-01 Tutrakan
+- 1417-01-01 Tırgu Jiu
+
+## Ek: 8k geometri ölçümü ve kaynak adayları
+
+- Angola hattı: günler, taraflar, sınıf ve sol taraf eskisiyle aynı; geometri aynı DEĞİL. Eski hat 1330,6 km; yeni iki parça 409,7 + 703,9 = 1113,6 km. 15,15°D ile 17,20°D arasındaki yaklaşık 217 km çıkarıldı (post-it #338, Ovambo). Kalan bütün köşeler eski hattın köşeleri; yalnız iki kesim ucu yeni. Bu yüzden körlük defterine dokunulmadı.
+- `kaynak:` adayları: `denetim/KAYNAK-ADAY-374.tsv` (374 satır; makine elemesi, hata listesi değil).
