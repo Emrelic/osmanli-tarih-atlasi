@@ -52,6 +52,21 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
 - **Sınır şeridi deliği**: ≈64.5-65 K, 14 D (Gäddede-Røyrvik) Norveç-İsveç sınırında ince boyasız şerit 1814-1905 bütün görüntülerde.
 - 1751 öncesi kuzeyde (≈16 D, 63.5-66 K) soluk şerit: Laponya ortak bölgesi kasıtlı boşluk olabilir — kontrol edilmeli.
 
+## Finlandiya (17), Livonya Tarikatı (3/5), Töton (16/17), Kurland (11), Estonya (19), Letonya (15/16) — 30.12 06:00-06:30
+
+Toprak kusuru olarak (kaynakla yazılması gereken, yazılmadı):
+- **Narva 1918-11-29 → 1919-01 Kızıl Ordu işgali yok** (madde m-029049 «Kızıl Ordu Narva'yı aldı… Emekçi Komünü», kaynak VLE).
+  Zincir 1918-02-24'ten kesintisiz `estonya`, `isg:` yok. Geri alınış günü (Ocak 1919) okunmuş kaynakla `isg:` olarak yazılmalı.
+- **Letonya Sovyet işgali 1918-12 → 1919-05 yok**: maddeler 1918-12-17 (Valka'dan giriş), 1919-01-01 (Riga'ya giriş), 1919-05-22
+  (Freikorps Riga'yı aldı) var; Riga, Cēsis haritada hep `letonya`. Ayrıca 1919-01-01#3 «Ulmanis'in ikinci hükûmeti Riga'ya döndü»
+  günü şüpheli (Ulmanis Riga'ya Temmuz 1919'da döndü) — madde günü kaynakla teyit edilmeli.
+- **Latgale (Rēzekne, Daugavpils) 1918-11-18'den Letonya**: Daugavpils 1919-1920 kışına kadar Kızıl Ordu'da (Polonya-Letonya
+  ortak harekâtı Ocak 1920); zincir bunu göstermiyor. Kaynakla `isg:` gerekir.
+- 1525-04-08 (Krakov Barışı) karesi geçiş anı: Doğu Prusya'nın çoğu kısa süre Polonya renginde göründü; veri 04-08 ve 04-11'de
+  aynı (yalnız Königsberg + Memel `prusya-dukaligi`, öteki noktalar dönemsiz) — Doğu Prusya'da 1945 öncesi nokta azlığı ayrı borç.
+- Site: 1298 Turaida, 1435 Konfederasyon (livonya), 1454-02-04 (teuton), 1919-07-03 Strazdumuiža (letonya) odak listesinde yok (MADDE YOK).
+- 1884 görüntüsünde Tornio vadisi Fin tarafında «RUSYA İMPARATORLUĞU» etiketi — veri Finlandiya (Tornio, Rovaniemi); etiket/katman.
+
 ## Litvanya gezisi (51 madde)
 
 - **Samogitya 1398-10-12 → 1411-02-01 Töton'e geçmiyor** (m-009035 Salynas, m-009156 Raciąż, m-009250 Toruń maddeleri var,
