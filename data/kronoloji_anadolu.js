@@ -196,7 +196,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Bedreddin İbrâhim Bey, Lârende'yi (Karaman) beyliğin başkenti ilan edip burada bir saray yaptırdı; şehir bundan sonra beyliğin siyasi merkezi olarak öne çıktı.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-008155","toprak":true,  taraflar:["karaman"], t:"1328-01-01", b:"Karamanlılar Konya, Gevele Kalesi ve Beyşehir'i yeniden aldı", tur:"toprak-kazanc",
+{ kimlik:"m-008155","toprak":true,  taraflar:["karaman"], t:"1328-11-05", kesinlik:"yil", b:"Karamanlılar Konya, Gevele Kalesi ve Beyşehir'i yeniden aldı", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"dis", etiket:["toprak-kazanc","askeri","konu-askeri"],
   yer_id:"Konya",
   d:"729 (1328-29) yıllarında Karamanoğulları, daha önce kaybettikleri Konya, Gevele Kalesi ve Beyşehir'i yeniden ele geçirdi; beyliğin Orta Anadolu'daki nüfuzu bu tarihten sonra yeniden güçlendi.",
@@ -274,7 +274,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"793 (1391) yılında Yıldırım Bayezid ile yapılan barış antlaşmasıyla Karamanoğulları'nın batı sınırındaki bazı topraklar Osmanlı'ya bırakıldı.",
   kaynak:"karamanogullari", odak_kimlik:["karaman"], kapsam_genis:true },
 
-{ taraflar: ["karaman", "osmanli"], kimlik:"m-009021","toprak":true,  t:"1397-01-01", b:"Akçay'da yenilgi; Konya kuşatılıp alındı", tur:"toprak-kayip",
+{ taraflar: ["karaman", "osmanli"], kimlik:"m-009021","toprak":true,  t:"1397-09-24", kesinlik:"yil", b:"Akçay'da yenilgi; Konya kuşatılıp alındı", tur:"toprak-kayip",
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
   yer_id:"Konya",
   d:"800 (1397) yılında Akçay mevkiinde Yıldırım Bayezid karşısında yenilen Alâeddin Bey'in ardından Konya kuşatılıp ele geçirildi; beyliğin ilk büyük Osmanlı ilhakının başlangıcı oldu.",
@@ -292,7 +292,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.",
   kaynak:"karamanogullari", kapsam_genis:true },
 
-{ kimlik:"m-009270","toprak":true,  taraflar:["karaman"], t:"1413-01-01", b:"II. Mehmed Bey Bursa'yı kuşattı, Memlüklerden Tarsus'u aldı", tur:"toprak-kazanc",
+{ kimlik:"m-009270","toprak":true,  taraflar:["karaman"], t:"1413-04-03", kesinlik:"yil", b:"II. Mehmed Bey Bursa'yı kuşattı, Memlüklerden Tarsus'u aldı", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Tarsus",
   d:"816 (1413-14) yıllarında II. Mehmed Bey, Fetret Devri'nin kargaşasından yararlanarak Bursa'yı kuşattı (başarısız oldu) ve aynı dönemde Memlüklerden Tarsus'u aldı.",
@@ -304,7 +304,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"817 (1414) yılında II. Mehmed Bey, Çelebi Mehmed'in gücünü kabul ederek Beyşehir, Seydişehir ve Akşehir'i Osmanlı'ya bıraktı.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-009335","toprak":true,  taraflar:["karaman"], t:"1419-01-01", b:"Memlük kuvvetleri Kayseri'yi işgal etti, Mehmed Bey Mısır'da hapsedildi", tur:"toprak-kayip",
+{ kimlik:"m-009335","toprak":true,  taraflar:["karaman"], t:"1419-01-28", kesinlik:"yil", b:"Memlük kuvvetleri Kayseri'yi işgal etti, Mehmed Bey Mısır'da hapsedildi", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
   yer_id:"Kayseri",
   d:"822 (1419) yılında Memlük kuvvetleri Kayseri'yi işgal etti ve II. Mehmed Bey yakalanıp Mısır'a götürülerek hapsedildi.",
@@ -316,11 +316,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"824 (1421) yılında Memlük Sultanı el-Melikü'n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve beyliğine döndü.",
   kaynak:"karamanogullari", yer_id:"Kahire" },
 
-{ kimlik:"m-009395","toprak":false,  taraflar:["karaman"], t:"1423-01-01", b:"II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü", tur:"son",
+{ kimlik:"m-009395","toprak":false,  taraflar:["karaman"], t:"1423-02-09", b:"II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü", tur:"son",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Antalya",
-  d:"826 (1423) yılında Antalya kuşatması sırasında bir top güllesi isabetiyle II. Mehmed Bey öldü.",
-  kaynak:"karamanogullari" },
+  d:"27 Safer 826 (9 Şubat 1423) günü Antalya kuşatması sırasında bir top güllesi isabetiyle II. Mehmed Bey öldü.",
+  kaynak:"karamanogullari · Y. Başkan, İstanbul Ü. doktora tezi (2007), s.39" },
 
 { kimlik:"m-009488","toprak":false,  taraflar:["karaman"], t:"1432-01-01", b:"Tâceddin İbrâhim Bey, Karaman'da büyük külliyesini tamamlattı", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar"],
@@ -328,7 +328,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"836 (1432) yılında Tâceddin İbrâhim Bey, Lârende'de cami, medrese, imaret ve hamamdan oluşan büyük külliyesini tamamlattı; yapı beyliğin en önemli mimari eserlerinden biri sayılır.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-009492","toprak":true,  taraflar:["karaman"], t:"1433-01-01", b:"İbrâhim Bey, Hamîdoğulları'ndan Eğirdir ve Isparta'yı aldı", tur:"toprak-kazanc",
+{ kimlik:"m-009492","toprak":true,  taraflar:["karaman"], t:"1433-08-18", kesinlik:"yil", b:"İbrâhim Bey, Hamîdoğulları'ndan Eğirdir ve Isparta'yı aldı", tur:"toprak-kazanc",
   onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
   yer_id:"Eğirdir",
   d:"837 (1433) yılında İbrâhim Bey, komşu Hamîdoğulları topraklarından Eğirdir ve Isparta'yı ele geçirdi.",
@@ -1300,11 +1300,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Şaban Süli (Sevli) Bey, Memlük Sultanı Berkuk'un emriyle öldürüldü. Yerine Sadaka Bey tahta çıktı, ancak onun hükümdarlığı da kısa sürdü.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-009040","toprak":false,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1399-01-01", b:"Yıldırım Bayezid desteğiyle Nasîrüddin Mehmed Bey tahta çıktı", tur:"ittifak",
+{ kimlik:"m-009040","toprak":false,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1399-08-02", kesinlik:"gun", b:"Yıldırım Bayezid desteğiyle Nasîrüddin Mehmed Bey tahta çıktı", tur:"ittifak",
   onem:4, dunya:1, kapsam:"dis", etiket:["Osmanlı", "ittifak", "Yıldırım Bayezid", "konu-diplomasi", "konu-hanedan"],
   yer_id:"", odak_kimlik:["dulkadir"], kapsam_genis:true,
   d:"Osmanlı Padişahı Yıldırım Bayezid'in yardımıyla Sadaka Bey tahttan indirilerek yerine Nasîrüddin Mehmed Bey geçirildi. Bu olay, Dulkadıroğulları'nın Memlük himayesinden çıkıp Osmanlı nüfuz alanına girişinin ilk önemli adımıydı.",
-  kaynak:"dulkadirogullari" },
+  kaynak:"dulkadirogullari · A. Kılıç, Avrasya Uluslararası Araştırmalar Dergisi 9/27 (2021), s.441: 2 Ağustos 1399", ic_not_t:"GEZI-BEYLIK-3012: eski t yıl başıydı (1399-01-01)" },
 
 { kimlik:"m-009063","toprak":false,  taraflar:["dulkadir"], t:"1400-01-01", b:"Timur'un Anadolu seferi karşısında direniş", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["Timur", "istila", "direniş", "konu-askeri", "konu-isyan"],
@@ -1480,9 +1480,9 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["aydin", "bizans"], kimlik:"m-008171","toprak":true,  t:"1329-01-01", b:"İzmir Liman Kalesi'nin (Aşağı Kale) fethi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["İzmir", "liman", "Martino Zaccaria", "Ceneviz", "konu-askeri", "konu-ulastirma"],
-  yer_id:"İzmir",
-  d:"Mehmed Bey, İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) hâlâ Bizans elinde kaldı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
-  kaynak:"aydinogullari" },
+  yer:"İzmir, Urla", yer_id:"İzmir",
+  d:"Aydınoğulları, Umur Bey'in kuşatmasıyla İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) 1317'den beri Aydınoğulları'ndaydı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
+  kaynak:"aydinogullari · H. Arslan, İnsan ve Toplum Bilimleri Araştırmaları Dergisi 5/2 (2016) · F. Adıtatar, Tarih Araştırmaları Dergisi 39/68 (2020), s. 183 ve 199" },
 
 { kimlik:"m-008228","toprak":false,  taraflar:["aydin"], t:"1334-01-01", b:"Mehmed Bey'in ölümü, Umur Bey'in cülûsu", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["Umur Bey", "cülus", "hükümdar", "konu-kisiler", "konu-hanedan"],

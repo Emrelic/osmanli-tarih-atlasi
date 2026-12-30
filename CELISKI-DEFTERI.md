@@ -141,7 +141,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 
 | No | Kapanış | Konu | Kaynaklar | Karar ve gerekçe | Kanıt (commit/dal) |
 |---|---|---|---|---|---|
-| Ç-LAB-3012-1 | 30.12 (LAB, gezi-lab2-3012) | Kadı Burhâneddin'in sultanlık ilanı / Eretnaoğulları'nın sonu (13 yer) | TDV «Kâdî Burhâneddin» (künye alıntısı: «783/1381») · Z. Günal Öden, Belleten LXIV (dergipark 1545942) · İ. H. Uzunçarşılı, «Sivas-Kayseri ve Dolaylarında Eretna Devleti», Belleten XXXII s. 186 (belleten.gov.tr/tam-metin-pdf/3137) | **1381-02-09**: iki bağımsız akademik kaynak TDV'nin hicrî 783'üne karşı Zilkade 782 verir — Öden «14 Zilkâde 782 / 9 Şubat 1381'de sultanlığını ilân etti», Uzunçarşılı «(782 Zilkade = 1381 Ocak)» (ay; çevirisi gevşek, Zilkade 782 ≈ 27 Ocak'ta başlar). Gün Öden'den. Kayıtlar (14), künye eretna t / burhaneddin f ve m-940642 bu güne çekildi | gezi-lab2-3012 |
+| Ç-LAB-3012-1 | 30.12 (LAB, gezi-lab2-3012) | Kadı Burhâneddin'in sultanlık ilanı / Eretnaoğulları'nın sonu (13 yer) | TDV «Kâdî Burhâneddin» (künye alıntısı: «783/1381») · Z. Günal Öden, Belleten LXIV (dergipark 1545942) · İ. H. Uzunçarşılı, «Sivas-Kayseri ve Dolaylarında Eretna Devleti», Belleten XXXII s. 186 (belleten.gov.tr/tam-metin-pdf/3137) | **1381-02-09**: iki bağımsız akademik kaynak TDV'nin hicrî 783'üne karşı Zilkade 782 verir — Öden «14 Zilkâde 782 / 9 Şubat 1381'de sultanlığını ilân etti», Uzunçarşılı «(782 Zilkade = 1381 Ocak)» (ay; çevirisi gevşek, Zilkade 782 ≈ 27 Ocak'ta başlar). Gün Öden'den. Kayıtlar (14), künye eretna t / burhaneddin f ve m-940642 bu güne çekildi. **DÜŞTÜ: aşağıdaki «Ç-LAB-3012-1 — YENİDEN KARAR» geçerli (1381-12-01)**. 30.12.2026 AKŞAM: o karar da döndü, bu satırın 1381-02-09 günü GEÇERLİ | gezi-lab2-3012 |
 | Ç-ADILSAHI-1490 | 30.12 | Âdilşâhî (Bîcâpûr) bağımsızlık yılı (m-024801, m-010183; #715) | TDV «Behmenîler»: 1489 ↔ Cambridge History of India III (Haig 1928) s. 425-426: 1490 · R. M. Eaton, *Sufis of Bijapur* (1978): 1490-1686 · H. K. Sherwani, *The Bahmanis of the Deccan*: 1490 | **1490** (yalnız yıl). Üç bağımsız akademik kaynak TDV'ye karşı; üçünün de metni okundu. Kalyani zinciri, künye ve maddeler 1490'a getirildi | dal gezi-dogu-asya2-3012 |
 | Ç-TUNUS-1534 | 28.12 | Barbaros'un Tunus'u alış günü 1534 (m-010941, m-010943, m-010944, m-025120; post-it #574) | TDV `barbaros-hayreddin-pasa` (Ş. Turan, c. 5, s. 65-67; UMIT okudu): "Mevlây Hasan'ın terkettiği şehri ele geçirdi (22 Eylül)", hicrî gün ve dipnot yok ↔ Naki, OTAM 40 (2016), s. 131: 15 Ağustos Bizerte + üç gün = 18 Ağustos; cümlede dipnot yok, paragraf sonu dn. 5 Hess, *Unutulmuş Sınırlar*, s. 107 ↔ Kavas, SBFD I/1 (2016): gün yok, "10 ay 24 gün" (21.07.1535'ten geriye ağustos sonu; çıkarım) | **22 Eylül 1534 kalır** (TDV). TDV'ye karşı aynı günü veren iki bağımsız kaynak yok. Hess okunmadı: archive.org'daki tek kopya kısıtlı ödünç, açık nüsha bulunamadı. Hess okunursa yalnız o karşılaştırılır | postit-mac-tur3 |
 | Ç-HAVVA-1223-MENELIK-OLUM | 23.12 | II. Menelik'in ölüm günü (m-016891) | UNESCO GHA VII (Aralık 1913, ay) ↔ atlas 1913-01-02; L. de Coppet 1930-31 + Bairu Tafla (bağımsız) | **1913-12-12**. İki bağımsız kaynak günü verir, GHA VII ayı teyit eder. Veri önerisi: kronoloji_dogu_afrika.js:738 → 1913-12-12 (uygulanmadı, veri işi) | HAVVA hakemi denetim/CELISKI-HAKEM-HAVVA-1223.md (kisi-kart-havva-1223-k3 f0ea541e2) |
@@ -2521,3 +2521,70 @@ Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonra
 - Chengdu 1652: Xu Ming jishi benmo 11 Qing alışını 1. aya, Li Tingfang’ın elinden koyar; Qing shi gao 5 günlü kaydı seçildi. Şehir sonbaharda yine Ming’e geçti, 1659’un 6. ayında teslim oldu. Qing shi gao 5: Liu Wenxiu teslim oldu · Qing shi gao 474: kenti bırakıp gitti. Qing’e geçiş günü aynı (21 Ağustos 1652). KAPALI.
 - Siçuan 1647: Qing shi gao 4: «四川平» (15 Eylül 1647) · Shubi: Qing ordusu çekildi, bütün Siçuan Güney Ming’e bağlandı. Seçilen: Güney Ming; Qing listesi Chengdu, Chongqing, Xuzhou ve Luzhou’yu saymaz. DÜZELTME (örneklem, 30.12.2026): Chengdu’da Xu Ming jishi benmo 11 Qing yönetimini açıkça yazar; şehir 2 Ocak – 26 Aralık 1647 Qing, sonra Güney Ming. KAPALI.
 - Berat’ın Sırplara geçişi: atlas 1345 (yıl) · Jireček I s. 385: güz 1345. Yıl aynı, dilim değişmedi.
+
+## Ç-ANTALYA-1402 — Antalya'nın 1402-1423 sahibi, YENİDEN AÇIK (30 Aralık 2026, gezi-beylik)
+
+TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kuruldu, Antalya 1423'te alındı · S. Alıç, MJH XIV (2024), s. 146: Osman Çelebi İstanos'taydı, Antalya'yı Firuz Bey'in ölümünden sonra atanan Hamza Bey yönetiyordu · Y. Başkan (doktora tezi, 2007): Antalya kalesi Osmanlı'nın elindeydi, muhafızı Firuz Bey oğlu Hamza Bey'di. Son iki kaynak 1422-1423'teki durumu gösterir, 1402-1413 için gün vermez. Harita değişmedi, AÇIK.
+
+Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. Şehir için karar geçerli.
+
+İç kesim (Elmalı, Finike, Kaş, İstanos) AÇIK: Alıç 2024 s. 146 «Antalya ve Alâiye dışında kalan bütün Teke-ili» Karaman der (Tekindağ 1974’ten); Kofoğlu, SEMA 4 (2019) s. 43 güney kıyısını 1402-1415 arasında Karamanoğlu’na verir; Başkan 2007 s. 35 «sıhhatli bilgi veren bir kaynak mevcut değildir», yalnız nüfuz sahası der, Osman Bey’i Korkuteli’de hüküm sürer gösterir. Koordinatör kararı: Teke kalır, beyanla. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133. Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Ocak 1423 kuşatmanın başlangıcıdır; Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
+
+## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
+
+TDV alasehir (depodaki alıntı): 1391 · H. A. Gibbons 1916, s. 154, 197: 1379; Hammer 1391. TDV yılı tutuldu, AÇIK.
+
+## Ç-AYASULUK-1304 — Ayasuluk'un Sasa Bey'e geçişi (30 Aralık 2026, gezi-beylik)
+
+Düstûrnâme: 1308 · Z. Arıkan, Belleten 54/209 (1990): şehirdeki kâtibin günlüğü 24 Ekim 1304. Çağdaş tanık seçildi, harita ve m-949006 1304-10-24. KAPANDI.
+
+## Ç-SEVLI-1398 — Dulkadirli Sevli Bey'in ölümü (30 Aralık 2026, gezi-beylik)
+
+Atlas (m-008991): 1395 · Alıç 2020: Mayıs 1398 · A. Kılıç 2021 (dipnot): 1399. İki kaynak aynı günü vermiyor; madde değişmedi, AÇIK.
+
+## Ç-BODRUM-1408 — Şövalyelerin Bodrum'a yerleşmesi (30 Aralık 2026, gezi-beylik)
+
+Atlas haritası 1402-01-01, m-009205 ise 1408 idi · restorasyon makalesi (Türk Arkeoloji ve Etnografya Dergisi 82, 2021, Diler'den): 1402 · T. Karaduman 2019 ve TDV bodrum (kayıttaki alıntı): 1415, Çelebi Mehmed'in izniyle · Ş. Çeler 2024: İzmir'in kaybından sonra, Menteşe'ye rağmen. İzmir Aralık 1402'de düştüğü için 1402 başı olamaz. Harita maddeye uyduruldu (1408); Luttrell okunmadı, AÇIK.
+
+## Ç-SARUHAN-1410 — Saruhanoğulları'nın sonu ve Manisa'nın sahibi (30 Aralık 2026, gezi-beylik)
+
+TDV saruhanogullari: 1411'den sonra, 1415'ten önce · H. Acun (DergiPark 1984026, s. 479-480, okundu): 1410'da Çelebi Mehmed son verdi · Ceylan 2013 (künyedeki kayıt; bugün okunmadı): Hızır Şah 1402-1410. İki kaynak 1410 verdiği için Manisa, Akhisar ve Sart 1410'da Çelebi Mehmed'e geçti; 1410-1415 boşluğu kalktı. KAPANDI.
+
+## Ç-SAMSUN-1420 — Samsun’un Candaroğulları’ndan Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik)
+
+S. Eğilmez vd. (Tarih İncelemeleri Dergisi 36/2, 2021, özet): önce Simisso, 1419’da Müslüman Samsun; 1420’de Simisso’nun surları yıkıldı · M. Albayrak (SKAD 4/7, 2018, s. 92-93): Hızır Bey 1420’de teslim etti · TDV samsun (arama özeti, madde bugün açılmadı): 823 / 1420. Harita 1420-01-17 (hicrî 823’ün 1420’deki ilk günü). AÇIK.
+
+## Ç-BATUM-1564 — Batum’un Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik, not #743)
+
+TDV gurcistan: Acaristan 1479 · Kazdal 2022 (s. 215): 1546’da Osmanlı kuvvetleri Güril’in şehri Batum’a yerleşti · Shashikadze 2023 (s. 36-43): 1547 çıkarması püskürtüldü, 1549 sancağı kâğıt üstünde, 1556’da sınır Çoruh, 1564 belgesinde Osmanlı, 1609 ve 1660’larda yine Güryel, kesin alınış 1703 · atlas: 1578 idi. Harita Shashikadze’ye göre düzeldi.
+
+Üçüncü kaynak turu (30.12.2026): S. Oreshkova, Review of Armenian Studies 32 (2015), s. 211: Batum 1555’ten sonra alındı ve Trabzon’a bağlandı · N. Gümüş, AKADEMİK-US 4/1 (2020), s. 2: Gönye 1556’da Batum sancağına bağlı; Batum 1568-1574’te Erzurum’un sancağı, Acara ayrı sancak · karşı: N. Yıldırım, ATAD 7 (2022), s. 153: 1545’te alındı ve bir daha çıkmadı (Bilge ve Aydın 1998’e dayanarak).
+
+Karar: 1564-12-11 kalır, BEYANLI YAKLAŞIKLIK (iki bağımsız kaynak 1555 sonrası ile 1568 arasını gösterir). 1479 ve 1545 kalıcı idare sayılmadı. KAPANDI. 1609-1617 ve 1660-1703 Güryel dönemleri tek kaynaklıdır, borçta.
+
+## Ç-SOHUM-1454 — Sohum’un ilk Osmanlı dönemi (30 Aralık 2026, gezi-beylik)
+
+C. Fedakar (Vakanüvis 2, 2017, s. 166): Haziran 1454’te donanma aldı · Beradze vd.: XV. ve XVI. yüzyılda Odişi (Megrelya) içinde · atlas: 1578. Üçüncü kaynak turu (30.12.2026): S. Oreshkova, Review of Armenian Studies 32 (2015), s. 211: donanma 1454’te yalnız uğradı, 1578 sonrasında da kıyı kalelerinde sürekli garnizon yoktu · R. Agrba, Abkhazia and the Sublime Porte, I. bölüm (İngilizce çeviri, PDF s. 7-8): şehir Haziran 1454’te yakıldı, Abhazlar Kasım 1454’te geri aldı.
+
+Karar: 1454 bir baskındır, haritaya dönem yazılmaz; m-009753 («donanma Sohum’u vurdu») doğru. KAPANDI.
+
+Yan çelişki, AÇIK: 1555-1578 sahibi. Beradze vd. Odişi (Megrelya) der; Agrba 1454’te Şervaşidze (Abhaz) elinde gösterir; H. Şogan’ın 1566 tarihli mühimme kaydı Abhazları Dadyan ülkesinin ötesine koyar. Harita Megrelya’da kaldı.
+
+## Ç-LAB-3012-1 — YENİDEN KARAR: Kadı Burhâneddin’in nâibliği ve sultanlığı (30 Aralık 2026, gezi-beylik)
+
+Önceki karar (1381-02-09, sultanlık) düştü. İki ayrı olay var:
+
+- **9 Şubat 1381 / 14 Zilkade 782: nâiblik.** E. Kılınç, Hacettepe tezi (2017), s. 48 (Esterâbâdî s. 172-219, Yücel s. 65-74, 258): toplantı onu çocuk hükümdar Mehmed’e nâib seçti. İ. Turan, Ortaçağ Araştırmaları Dergisi 6/2 (2023), s. 458: «emirlik makamına geçtikten sonra».
+- **Aralık 1381 / Ramazan-Şevval 783: sultanlık.** Kılınç s. 60 (Esterâbâdî s. 243-248, Yücel s. 84-87): Şadgeldi yenilgisinin ardından hutbe, sikke, ilan. Turan s. 456 aynı sırayı verir (Yücel, Anadolu Beylikleri, s. 59). TDV: 783/1381.
+
+Karşı tanıklar: Z. G. Öden (Belleten, 2000) 9 Şubat’a «sultanlığını ilân etti» der. İ. H. Uzunçarşılı iki makalesinde de hükümdarlığı Zilkade 782’ye koyar (Belleten XXXII, s. 186 ve s. 198), ama hutbe ve sikkeyi Şadgeldi zaferinin ardına yazar (s. 199). M. Çayırdağ (Belleten, Eretna paraları): 1381 başında yönetimi ele aldı.
+
+Bağımsızlık: Kılınç bu konuda Uzunçarşılı’dan değil Esterâbâdî ile Yücel’den aktarıyor. Turan da Yücel’e dayanıyor; ikisi tam bağımsız iki tanık sayılmaz. Hepsinin kökü Bezm u Rezm’dir. Esterâbâdî ve Yücel’in kendisi okunmadı; 1381 sonuna tarihli sikke görülmedi.
+
+Karar: TDV’nin 783’ü kalır, ay Kılınç’tan: **1381-12-01 (ay hassasiyeti)**. Şadgeldi savaşı Ramazan 783 (m-024124, m-008777: 1381-11-19).
+
+SON KARAR (30.12.2026, koordinatör, bağımsız örneklem bulgusu): Aralık kararı DÜŞTÜ, **1381-02-09 sultanlık**. Dayanak: Öden 2000 s. 860 (gün), Uzunçarşılı 1968 s. 198 (Zilkade 782 hükümdarlık), Çayırdağ s. 452 dn. 36 (adına 782 tarihli sikkeler; 782 yılı 27 Mart 1381’de biter). Sikke okuması ikinci eldendir; Artuk II s. 826-827 ve Tevhid s. 442 açılmadı. TDV 783 ile Kılınç’ın Aralık 1381’i karşı tanık olarak kayıtta. 16 yer, Kırşehir, iki künye, m-940642, m-008781, m-024122, m-024126 ve m-949032 bu güne çekildi. KAPANDI.
+
+## Ç-ACARA-1535 — Acara’nın 1535’teki sahibi (30 Aralık 2026, gezi-beylik)
+
+TDV acara (kayıttaki alıntı; bugün açılmadı): fetih 1535, Osmanlı · TDV gurcistan: 1479 · Z. Shashikadze, Herald of Oriental Studies 6/2 (2023), s. 36: Ağustos 1535 zaferinden sonra Güryel’e; s. 48 dn. 24: 1574 tarihli Osmanlı defteri. Harita ve m-010953 Shashikadze’yi izler; ikinci bağımsız kaynak okunmadı. AÇIK.
