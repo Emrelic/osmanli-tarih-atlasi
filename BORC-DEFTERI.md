@@ -3430,3 +3430,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - B-KAYNAK374-6: Toruń zincirini devralan başka kayıtlar ve Roma zincirinden 1870 devralan başka Umbria/Marche kayıtları bu taramanın dışında; taranmadı.
 
 - **DEVAM NOTU (gezi-arap4-3012, 30 Aralık 2026):** Arap gezisinde 9 künye gezildi (252 madde); cezayir, Libya künyeleri, Fas, Maşrık, Arabistan, Sudan BAKILMADI. Ayrıntı ve doğrulanamayanlar (1329/1357 Tunus, 1550 Cerbe, 1551 Sûs-Kayrevan, XIV.-XVI. yy Fizan): denetim/GEZI-ARAP4-3012.md. #716 ve #717 açık.
+
+## GEZI-ARAP4-3012 — Libya, Suriye, Lübnan, Irak, Filistin, Ürdün gezisinden kalanlar (30.12.2026, dal gezi-arap4-3012; ayrıntı denetim/GEZI-ARAP4-3012.md)
+
+- **Bakılmadı:** Hicaz, Necid/Suudi, Yemen, Sudan, Mısır'ın kalanı, Fas, cezayir (7), Umman, Kuveyt, Körfez.
+- **Okunamadı (Iranica 403):** Muhammere (Hürremşehr) 1980-1982 ve Kasr-ı Şîrîn Irak işgali yazılmadı.
+- **Eski çakışmalar (bu turdan önce vardı, dokunulmadı):** Şehrizor ve Halepçe `s` 1508-1554 / `d` 1535-1550; İğneada ve Vize `s`/`v` 1424-1453; Praviște ve Lanzaka `s`/`v` 1372-1387.
+- **Künyesi var, noktası yok:** Şam, Halep, Cebel Dürzî devletleri, İskenderun Sancağı, Büyük Lübnan, Arap Birliği (Irak-Ürdün 1958), Sirenayka 1949-51. Nokta verilirse belgeli hat çiftleri de yazılmalı.
+- **Kaynaktan doğrulanmadı:** Payas ve Dörtyol 1918-10-30, Lazkiye 1918-10-08 Fransız işgal günleri.
+- **Çeviri bekleyen:** m-943177..m-943182, m-011178, m-017343.

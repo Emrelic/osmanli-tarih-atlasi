@@ -9668,9 +9668,9 @@ window.DEVLETLER = [
   kaynak:"TDV, madde: urdun — \"Şubat 1921'de kendini Şarkī Ürdün emîri ilân etti.\"",
   kronoloji:[
     { kimlik:"m-029265", odak_yer:["Kerak"], t:"1921-02-01", tur:"kurulus", b:"Abdullah bin Hüseyin kendini Şarkî Ürdün Emîri ilan etti", kaynak:"TDV: urdun — «kardeşi Abdullah Ürdün’e gelerek Şubat 1921’de kendini Şarkī Ürdün emîri ilân etti.» — AY (gün TDV'de yok)" },
-    { kimlik:"m-029880", odak_yer:["Londra"], t:"1946-05-25", tur:"son", b:"Londra Antlaşması ile İngiliz mandası sona erdi, Ürdün Krallığı ilan edildi", kaynak:"standart akademik/ansiklopedik (Treaty of London 1946) — TDV kapsam dışı, künyenin t: alanıyla (1946-05-25) birebir uyumlu" },
+    { kimlik:"m-029880", odak_yer:["Amman"], t:"1946-05-25", tur:"son", b:"Londra Antlaşması ile İngiliz mandası sona erdi, Ürdün Krallığı ilan edildi", kaynak:"standart akademik/ansiklopedik (Treaty of London 1946) — TDV kapsam dışı, künyenin t: alanıyla (1946-05-25) birebir uyumlu" },
     { kimlik:"m-029774", odak_yer:["Kerak"], t:"1945-03-22", tur:"ittifak", b:"Şarkî Ürdün, Arap Birliği'nin kurucu üyelerinden olarak Birlik paktına katıldı.", kaynak:"https://countrystudies.us/jordan/9.htm" },
-    { kimlik:"m-029867", odak_yer:["Londra"], t:"1946-03-22", tur:"antlasma", b:"Londra Antlaşması ile Britanya, Ürdün'ün bağımsızlığını tanıdı.", kaynak:"https://history.state.gov/historicaldocuments/frus1946v07/d620" },
+    { kimlik:"m-029867", odak_yer:["Amman"], t:"1946-03-22", tur:"antlasma", b:"Londra Antlaşması ile Britanya, Ürdün'ün bağımsızlığını tanıdı.", kaynak:"https://history.state.gov/historicaldocuments/frus1946v07/d620" },
     { kimlik:"m-029887", odak_yer:["Kerak"], t:"1946-06-17", tur:"siyaset", b:"Londra Antlaşması'nın onay belgeleri Amman'da değiştirildi; mandanın resmen bittiği tarih olarak da anılır.", kaynak:"UK Treaty Series 1946 No.32 (Londra Antlaşması, 22 Mart 1946; 'ratifications exchanged at Amman, June 17, 1946') https://treaties.fcdo.gov.uk/data/Library2/pdf/1946-TS0032.pdf (arama özeti üzerinden teyit; PDF gövdesi okunmadı)" }
   ] },
 { id:"misir-sultanligi", tabi:[{f:"1914-12-18", t:"1922-03-15", ust:"ingiltere", tur:"himaye", yazi:"İngiltere himayesinde", kaynak:"TDV misir: 18 Aralik 1914 tek tarafli himaye"}], ad:"Mısır Sultanlığı (İngiliz Himayesi)", bolge:"misir-sudan", f:"1914-12-18", t:"1922-03-15",

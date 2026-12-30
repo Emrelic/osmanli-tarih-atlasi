@@ -80,3 +80,29 @@ Kareler canlı siteden (Koşu 1228) tam boy açıldı. Bu daldaki veri düzeltme
 - Birleşik Arap Cumhuriyeti ↔ Ürdün (1958-61) belgeli hat çifti yok; Türkiye-Suriye hattı Kilis-Cerablus arasında basamaklı (1924-46); Lazkiye 1924-36 canlıda manda renginde, veri alevi-devleti-lazkiye (koşudan sonra bakılmalı).
 - 1941-44 Alman işgali Yunanistan'da yalnız Atina ve Selanik çevresinde; Dâmgan 1941 yazılmadı. Payas, Dörtyol 1918-10-30 ve Lazkiye 1918-10-08 günleri kaynaktan doğrulanmadı.
 - Tarama: Şehrizor, Halepçe (`s` 1508-1554 / `d` 1535-1550), İğneada, Vize (`s`/`v` 1424-1453), Praviște, Lanzaka (`s`/`v` 1372-1387) çakışmaları bu turdan ÖNCE vardı, dokunulmadı.
+
+### Altıncı kolun devamı: Lübnan'dan Ürdün'e
+
+Düzeltilenler:
+
+- Cübeyl (Gubla) ve Zahle yöresi (Lübnan noktası) 1861-06-09..1915-07-11 doğrudan Osmanlı → Cebel-i Lübnan Mutasarrıflığı (Reyhan, nizamname md. 3, OKUNDU). Mutasarrıflık haritada yalnız Deyrülkamer çevresiydi.
+- Sayda 1982-06-06..1985-02-16, Sûr 1982-06-06..1985-04-29 İsrail işgali (BM S/17557 ve BM Yıllığı 1982, OKUNDU). Başlangıç istilanın günü; şehre giriş günü okunan metinde yok (beyanlı). Güney Lübnan güvenlik kuşağında (1985-2000) nokta yok.
+- Kuveyt'in altı noktası 1990-08-02..1991-02-26 Irak işgali (BM E/CN.4/1992/26, OKUNDU). 2 Ağustos 1990 maddesinde harita değişmiyordu.
+- m-030580 (Arif'in Baas'ı devirmesi) 1963-01-01 → 1963-11-18 (FRUS 1961-63 c. XVIII, belge 363, OKUNDU).
+- Kamera odakları: m-027410, m-027418 Malta → Deyrülkamer; m-029549 Peel (Man Adası) → Kudüs; m-031729, m-031732, m-031733, m-031842, m-031843 Oslo → Kudüs; m-031889 Hebron (Labrador) → Kudüs; m-029867, m-029880 Londra → Amman.
+
+Açık notlar: #727 (İsrail-Ürdün yaka değişimi 1946-2000 ve Birleşik Arap Cumhuriyeti hat çiftleri), #732 (Libya-Mısır hattı 1943-51, 1958-71), #724 (Golan ve Ürdün parmakları).
+
+MOTOR/KARAR LİSTESİ (ek): Büyük Lübnan Devleti (1920-26), Arap Birliği Irak-Ürdün (1958), Celîlî Musul: künyesi var, noktası yok; maddeleri haritada görünmez. 1921 Irak karesindeki Bağdat-Hille boşluğu ölü arkeoloji noktalarındandır (#682 ile aynı sebep).
+
+Doğrulanamadı: Hürremşehr (Muhammere) 1980-1982 ve Kasr-ı Şîrîn Irak işgali; Iranica 403 verdi, okunmadı, veri yazılmadı. Semâve'nin eski 1914 günü için kaynak bulunmadı, 1917-12-01 yazıldı.
+
+Yarım yüklenen kareler: Suriye 1946-04-17 (iki kez), 1961-10-10, Irak 1958-07-14 ve 1958-07-27, İsrail 1948-05-14; çizgi ve adlar görünüyor, dolgu renkleri tam değil. Irak ve İsrail günleri başka künyenin karesinde tam görüldü.
+
+### Künye künye (açılan / toplam)
+
+italyan-libya 7/7 · libya-ingiliz-askeri-idaresi 7/8 · libya-fransiz-fizan 6/6 · bingazi-emirligi 6/7 · libya-krallik 8/8 · libya-cumhuriyet-cemahiriye 5/5 · misir-suriye-idaresi 9/10 · oeta-bati-fransiz 7/7 · suriye-arap-kralligi 6/6 · suriye-lubnan-mandasi 10/10 · sam-devleti 6/6 · halep-devleti 6/6 · alevi-devleti-lazkiye 7/7 · cebel-durzi-devleti 7/7 · iskenderun-sancagi-ozel-idare 9/9 · suriye-cumhuriyeti-1946 9/9 · birlesik-arap-cumhuriyeti 4/4 · suriye-arap-cumhuriyeti 10/10 · harfusogullari 10/10 · lubnan-emirligi 15/15 · lubnan-kaymakamliklari 5/5 · cebel-i-lubnan-mutasarrifligi 11/11 · buyuk-lubnan-devleti 6/6 · lubnan-cumhuriyeti 12/12 · celili-musul 6/6 · irak-kralligi 13/14 · arap-birligi-irak-urdun 4/4 · irak-cumhuriyeti 18/18 · irak-sam-islam-devleti 2/14 (atlas ufku 2000'de bitiyor, kamera dünyaya düşüyor; kalan 12'si açılmadı) · oeta-guney 7/7 · filistin-mandasi 13/13 · misir-gazze-idaresi 6/6 · filistin-devleti 16/16 · israil-devleti 12/12 · urdun-emirligi 5/5 · urdun-hasimi-krallik 4/4. **Toplam 294.**
+
+Bakılmayan: Hicaz, Necid/Suudi, Yemen, Sudan, Mısır'ın kalanı, Fas, cezayir (7), Umman, Kuveyt, Körfez.
+
+Çeviri bekleyen: m-943177, m-943178, m-943179, m-943180, m-943181, m-943182, m-011178, m-017343.
