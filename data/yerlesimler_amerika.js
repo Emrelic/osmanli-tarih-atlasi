@@ -1053,7 +1053,8 @@ window.YERLESIMLER_AMERIKA = [
   s:[{f:"1503-01-01",t:"1697-09-20",d:"ispanya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Ryswick Antlaşması: Lüksemburg Dükalığı, Mons ve Ypres İspanya'ya iade edildi» (1697-09-20, taraf kolu) kaynağı — Peace Palace Library, «The Treaties of Ryswick (1697)» https://peacepalacelibrary.nl/blog/2017/treaties-ryswick-1697 ; Grands traités politiques (mjp.univ-perp.fr) Fransa-Birleşik Eyaletler metni https://mjp.univ-perp.fr/traites/1697ryswick.htm — «20 September 1697 – Treaty of Peace between France and Spain» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1697-09-20",t:"1792-09-22",d:"fransa",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Ryswick Antlaşması: Lüksemburg Dükalığı, Mons ve Ypres İspanya'ya iade edildi» (1697-09-20, taraf kolu) kaynağı — Peace Palace Library, «The Treaties of Ryswick (1697)» https://peacepalacelibrary.nl/blog/2017/treaties-ryswick-1697 ; Grands traités politiques (mjp.univ-perp.fr) Fransa-Birleşik Eyaletler metni https://mjp.univ-perp.fr/traites/1697ryswick.htm — «20 September 1697 – Treaty of Peace between France and Spain» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1792-09-22",t:"1804-01-01",d:"fransa-cumhuriyet",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Fransa'da Birinci Cumhuriyet'in ilânı — krallığın sonu» (1792-09-22, taraf kolu) kaynağı — TDV İslâm Ansiklopedisi: fransa · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
-     {f:"1804-01-01",t:"2000-12-31",d:"haiti",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Dessalines Gonaïves'te Haiti'nin bağımsızlığını ilan etti; Saint-Domingue (Cap-Français, Port-au-Prince dahil) Haiti …» (1804-01-01, taraf kolu) kaynağı — Saylor Academy HIST 303, Haitian Act of Independence (resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2011/08/HIST-303-4.4.6-Act-of-Independence.pdf); marxists.org Haiti 1804 belge arşivi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}] },
+     {f:"1804-01-01",t:"2000-12-31",d:"haiti",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Dessalines Gonaïves'te Haiti'nin bağımsızlığını ilan etti; Saint-Domingue (Cap-Français, Port-au-Prince dahil) Haiti …» (1804-01-01, taraf kolu) kaynağı — Saylor Academy HIST 303, Haitian Act of Independence (resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2011/08/HIST-303-4.4.6-Act-of-Independence.pdf); marxists.org Haiti 1804 belge arşivi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}],
+    isg:[{f:"1915-07-28",t:"1934-08-15",d:"abd",kaynak:"LoC Country Study Haiti (countrystudies.us/haiti/14.htm, /15.htm): ilk denizci ve deniz piyadeleri 28 Temmuz 1915'te Port-au-Prince'e cikti; son birlikler 1934 Agustos ortasinda ayrildi (gun 15 = 'mid-August' BEYANLI YAKLASIKLIK; atlasta m-017931 ayni gun). Ulke geneli tek gunden boyandi (beyanli)."}] },
 // kaynak: Samuel M. Wilson, "Hispaniola: Caribbean Chiefdoms in the Age of Columbus" (Univ. of
 //         Alabama Press, 1990). Ryswick Antlaşması (1697-09-20) adanın batı üçte birini Fransa'ya verdi.
 
@@ -1066,7 +1067,8 @@ window.YERLESIMLER_AMERIKA = [
      {f:"1822-02-09",t:"1844-02-27",d:"haiti"},
      {f:"1844-02-27",t:"1861-03-18",d:"dominik-cumhuriyeti"},
      {f:"1861-03-18",t:"1865-03-03",d:"ispanya"},
-     {f:"1865-03-03",t:"2000-12-31",d:"dominik-cumhuriyeti"}] },
+     {f:"1865-03-03",t:"2000-12-31",d:"dominik-cumhuriyeti"}],
+    isg:[{f:"1916-11-29",t:"1924-09-18",d:"abd",kaynak:"FRUS 1916 belge 265 (history.state.gov/historicaldocuments/frus1916/d265): askeri hukumet bildirisi 29 Kasim 1916; FRUS 1924 c.I belge 595 (.../frus1924v01/d595): 18 Eylul 1924 telgrafi, isgal kuvvetlerinin tamami ulkeden ayrildi."}] },
 // kaynak: Wilson (1990); latinamericanstudies.org (Bartolomé de las Casas'a dayanan derleme,
 //         akademik anlatı ile çapraz doğrulandı).
 
@@ -1077,7 +1079,8 @@ window.YERLESIMLER_AMERIKA = [
      {f:"1822-02-09",t:"1844-02-27",d:"haiti"},
      {f:"1844-02-27",t:"1861-03-18",d:"dominik-cumhuriyeti"},
      {f:"1861-03-18",t:"1865-03-03",d:"ispanya"},
-     {f:"1865-03-03",t:"2000-12-31",d:"dominik-cumhuriyeti"}] },
+     {f:"1865-03-03",t:"2000-12-31",d:"dominik-cumhuriyeti"}],
+    isg:[{f:"1916-05-05",t:"1924-09-18",d:"abd",kaynak:"FRUS 1916 belge 265 (history.state.gov/historicaldocuments/frus1916/d265): askeri hukumet bildirisi 29 Kasim 1916; FRUS 1924 c.I belge 595 (.../frus1924v01/d595): 18 Eylul 1924 telgrafi, isgal kuvvetlerinin tamami ulkeden ayrildi. Baskentte baslangic: 5 Mayis 1916 cikarmasi (m-017126)."}] },
 // kaynak: BlackPast.org "Santo Domingo de Guzman" (1496, Bartholomew Columbus), UNESCO Dünya
 //         Mirası dosyasıyla çapraz doğrulandı; Frank Moya Pons, "The Dominican Republic: A
 //         National History" (Markus Wiener, rev. ed. 2010) — standart akademik monografi.

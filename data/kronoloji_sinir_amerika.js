@@ -38,7 +38,7 @@
 
 window.KRONOLOJI_SINIR_AMERIKA = [
 
-{ kimlik:"m-014830","toprak":true,  odak_yer:["Philadelphia"], t:"1818-10-20", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-prairie",
+{ kimlik:"m-014830","toprak":true,  odak_yer:["Fort St. Pierre (Rainy Lake)","Pembina","Fort Benton"], t:"1818-10-20", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-prairie",
   b:"1818 Sözleşmesi — Lake of the Woods'tan Kayalık Dağlar'a 49. paralel sınır", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","abd","ingiliz-kuzey-amerika"],
   d:"ABD ile Britanya arasındaki 1818 Sözleşmesi'nin 2. maddesi, sınırın Lake of the Woods'un en kuzeybatı noktasından 49. paralele inip bu paralel boyunca Kayalık Dağlar'a gitmesini kararlaştırdı. Dağların batısı (Oregon) için karar ertelendi. Hat ancak 1872'den sonra kurulan karma komisyonca arazide işaretlendi. Sözleşme 20 Ekim 1818'de imzalandı.",
@@ -50,19 +50,19 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"Rusya ile Britanya, 28 Şubat 1825 (Jülyen 16 Şubat) tarihli sözleşmeyle Kuzey Amerika'daki topraklarını ayırdı. Kıyı şeridinin kuzeyinde sınır, 141. batı meridyeni boyunca Kuzey Buz Denizi'ne uzandı. Bu meridyen, Alaska 1867'de ABD'ye geçtikten sonra da aynen sınır kaldı. Kıyı şeridinin (panhandle) yorumu ise 1903 hakem kararına kadar tartışmalı oldu.",
   kaynak:"UN RIAA XV 481–540 (Alaska Sınır Mahkemesi kararı; 1825 sözleşmesinin metni ve yorumu)" },
 
-{ kimlik:"m-015352","toprak":true,  odak_yer:["Philadelphia"], t:"1842-08-09", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-dogu",
+{ kimlik:"m-015352","toprak":true,  odak_yer:["Norridgewock (Abenaki)","Madawaska (Maliseet)","Fort St. Pierre (Rainy Lake)"], t:"1842-08-09", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-dogu",
   b:"Webster–Ashburton Antlaşması — Maine'den Lake of the Woods'a sınır kesinleşti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","abd","ingiliz-kuzey-amerika"],
   d:"St. Croix kaynağından St. Lawrence'a kadar olan kesim (Maine sınırı) ve St. Mary's Nehri'nden Lake of the Woods'a uzanan bölümler, ancak 1842 Webster–Ashburton Antlaşması'yla kararlaştırıldı. Böylece Atlantik'ten Kayalık Dağlar'a kadar sınır hukuken tamamlandı. Antlaşma 9 Ağustos 1842'de imzalandı.",
   kaynak:"International Boundary Commission, History ('It was not until the Webster-Ashburton Treaty of 1842') · gün: Avalon Project br-1842 + Library of Congress «Signed August 9, 1842» (UMIT TOP100-1103 EK-cift-teyit §2a E8, çift teyit)" },
 
-{ kimlik:"m-015407","toprak":true,  odak_yer:["Philadelphia"], t:"1846-06-15", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-bati",
+{ kimlik:"m-015407","toprak":true,  odak_yer:["Victoria (Fort Victoria)","Fort Langley","Fort Colvile"], t:"1846-06-15", devlet:"abd", devletler:["abd","ingiliz-kuzey-amerika"], sinir_id:"g4-bna-us-bati",
   b:"Oregon Antlaşması — 49. paralel Kayalık Dağlar'dan Pasifik'e uzatıldı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","abd","ingiliz-kuzey-amerika"],
   d:"1818'de ertelenen Oregon meselesi 1846'da çözüldü. Sınır Kayalık Dağlar'ın zirvesinden 49. paralel boyunca Georgia Boğazı'na, oradan Juan de Fuca Boğazı üzerinden Pasifik'e uzatıldı; Vancouver Adası Britanya'da kaldı. ABD Senatosu antlaşmayı 18 Haziran 1846'da onayladı. Antlaşma 15 Haziran 1846'da imzalandı (Avalon br-1846 «fifteenth day of June»; Library of Congress «Signed June 15, 1846» — UMIT TOP100-1103 EK-cift-teyit §2a E6, çift teyit; yerleşim ucu zaten 06-15).",
   kaynak:"International Boundary Commission, History · ABD Dışişleri Office of the Historian, Oregon Territory ('The Senate ratified the treaty … on June 18, 1846')" },
 
-{ kimlik:"m-015448","toprak":true,  odak_yer:["Philadelphia"], t:"1848-05-30", devlet:"abd", devletler:["abd","meksika"], sinir_id:"d1923-us-mx-kaliforniya",
+{ kimlik:"m-015448","toprak":true,  odak_yer:["San Diego (Misyon San Diego de Alcalá)","Yuma geçidi (La Purísima Concepción)"], t:"1848-05-30", devlet:"abd", devletler:["abd","meksika"], sinir_id:"d1923-us-mx-kaliforniya",
   b:"Guadalupe Hidalgo Antlaşması yürürlüğe girdi — Kaliforniya sınırı çizildi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","abd","meksika"],
   d:"2 Şubat 1848'de imzalanan ve Meksika Savaşı'nı bitiren antlaşmanın onayları 30 Mayıs 1848'de Querétaro'da değiş tokuş edildi. Antlaşmanın 5. maddesi, Gila ile Colorado nehirlerinin birleştiği yerden Pasifik'e, San Diego limanının bir deniz fersahı güneyine düz bir hat çizdi. Bu Kaliforniya kesimi 1854 Gadsden Antlaşması'yla aynen korundu ve bugünkü sınırdır.",
@@ -74,7 +74,7 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"23 Ekim 1851'de Lima'da imzalanan sözleşmenin onayları 18 Ekim 1852'de Rio'da değiş tokuş edildi. Sözleşme Brezilya ile Peru arasında Tabatinga'dan Apaporis ağzına düz bir hat ve Javari nehrini sınır kabul etti. Karma komisyon hattı 1866–1874 arasında işaretledi. Kolombiya bu hatta itiraz etti ve 1875'te protesto etti.",
   kaynak:"Ireland 1938 (Harvard UP) s. 125–130" },
 
-{ kimlik:"m-015572","toprak":true,  odak_yer:["Philadelphia"], t:"1854-06-30", devlet:"abd", devletler:["abd","meksika"], sinir_id:"d1923-us-mx-gadsden",
+{ kimlik:"m-015572","toprak":true,  odak_yer:["Yuma geçidi (La Purísima Concepción)","Tucson (San Agustín del Tucsón)","El Paso del Norte"], t:"1854-06-30", devlet:"abd", devletler:["abd","meksika"], sinir_id:"d1923-us-mx-gadsden",
   b:"Gadsden Antlaşması yürürlüğe girdi — Colorado'dan Rio Grande'ye yeni kara sınırı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","abd","meksika"],
   d:"30 Aralık 1853'te Mexico City'de imzalanan antlaşmanın onayları 30 Haziran 1854'te Washington'da değiş tokuş edildi. Meksika, Gila nehrinin güneyindeki bir şeridi ABD'ye bıraktı; yeni kara sınırı Colorado'dan Rio Grande'ye düz hatlarla çizildi. İki Kaliforniya arasındaki 1848 hattı ise aynen korundu. Hat 1891–1894'te yeniden ölçülüp 258 anıtla işaretlendi.",
@@ -98,19 +98,19 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"30 Mart 1867'de satın alma antlaşması imzalandı ve ABD Senatosu onu 9 Nisan'da onayladı. Alaska 18 Ekim 1867'de resmen ABD'ye devredildi. 1825'ten beri Rus Amerikası ile İngiliz toprakları arasında olan 141. meridyen böylece ABD ile İngiliz Kuzey Amerikası arasındaki sınır oldu. Hattın kendisi değişmedi.",
   kaynak:"ABD Dışişleri Office of the Historian, Purchase of Alaska ('Alaska was formally transferred to the United States on October 18, 1867.')" },
 
-{ kimlik:"m-015950","toprak":true,  odak_yer:["Bytown"], t:"1870-07-15", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-prairie",
+{ kimlik:"m-015950","toprak":true,  odak_yer:["Fort St. Pierre (Rainy Lake)","Pembina","Fort Benton"], t:"1870-07-15", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-prairie",
   b:"Rupert's Land Kanada'ya devredildi — 49. paralel sınırı Kanada'nın oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","kanada","abd","ingiliz-kuzey-amerika"],
   d:"Britanya Tacı, Hudson's Bay Company'nin eski toprağı Rupert's Land'i ve Kuzey-Batı Topraklarını 15 Temmuz 1870'te Kanada'ya devretti; aynı gün Manitoba beşinci eyalet oldu. Böylece Lake of the Woods'tan Kayalık Dağlar'a uzanan 49. paralel hattı Kanada–ABD sınırı hâline geldi. Hattın yeri değişmedi.",
   kaynak:"The Canadian Encyclopedia, Confederation timeline ('The British Crown officially transferred Rupert's Land and the North-Western Territory to Canada.')" },
 
-{ kimlik:"m-015951","toprak":true,  odak_yer:["Bytown"], t:"1870-07-15", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-141",
+{ kimlik:"m-015951","toprak":true,  odak_yer:["Dawson City","Eagle (Fort Egbert)"], t:"1870-07-15", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-141",
   b:"Kuzey-Batı Toprakları Kanada'ya geçti — Alaska sınırı (141. meridyen) Kanada'nın oldu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","kanada","abd","ingiliz-kuzey-amerika"],
   d:"15 Temmuz 1870 devriyle Kuzey-Batı Toprakları Kanada'nın oldu. Böylece 1867'den beri ABD'ye ait Alaska'yı İngiliz topraklarından ayıran 141. meridyen de Kanada–ABD sınırı hâline geldi. Hattın yeri değişmedi.",
   kaynak:"The Canadian Encyclopedia, Confederation timeline · ABD Dışişleri Office of the Historian, Purchase of Alaska" },
 
-{ kimlik:"m-015991","toprak":true,  odak_yer:["Britanya"], t:"1871-07-20", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-bati",
+{ kimlik:"m-015991","toprak":true,  odak_yer:["Victoria (Fort Victoria)","Fort Langley","Fort Colvile"], t:"1871-07-20", devlet:"kanada", devletler:["kanada","abd"], sinir_id:"d1923-ca-us-bati",
   b:"Britanya Kolumbiyası Kanada'ya katıldı — Pasifik kesimindeki 49. paralel Kanada'nın oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","kanada","abd","ingiliz-kuzey-amerika"],
   d:"Britanya Kolumbiyası 20 Temmuz 1871'de Kanada'nın altıncı eyaleti oldu. Böylece 1846 Oregon Antlaşması'nın Kayalık Dağlar'dan Pasifik'e çizdiği 49. paralel hattı Kanada–ABD sınırı hâline geldi. Hattın yeri değişmedi.",
@@ -128,7 +128,7 @@ window.KRONOLOJI_SINIR_AMERIKA = [
   d:"3 Şubat 1876'da imzalanan antlaşmanın onayları 13 Eylül 1876'da değiş tokuş edildi. Antlaşma Paraná ve Paraguay nehirlerinde sınırı ana akımın orta kanalı olarak belirledi; Apipé Adası Arjantin'e, Yacyretá Paraguay'a kaldı. Pilcomayo ile Verde arasındaki Chaco bölgesi için hakemliğe gidildi; ABD Başkanı Hayes'in 1878 kararı Pilcomayo'yu sınır yaptı.",
   kaynak:"IBS No. 166 Argentina–Paraguay s. 4–7 ('by the mid-channel of the main stream of the Parana')" },
 
-{ kimlik:"m-016257","toprak":true,  odak_yer:["Mazapil"], t:"1882-09-27", devlet:"meksika", devletler:["meksika","guatemala"], sinir_id:"d1923-mx-gt",
+{ kimlik:"m-016257","toprak":true,  odak_yer:["Tonalá (Chiapas)","Antigua Guatemala (Santiago de los Caballeros)"], t:"1882-09-27", devlet:"meksika", devletler:["meksika","guatemala"], sinir_id:"d1923-mx-gt",
   b:"Meksika–Guatemala Sınır Antlaşması imzalandı — Guatemala, Chiapas ve Soconusco üzerindeki haklarından vazgeçti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","meksika","guatemala"],
   d:"27 Eylül 1882 tarihli antlaşmanın 1. maddesiyle Guatemala, Chiapas ve Soconusco üzerindeki iddialarından vazgeçti; 3. madde hattı sekiz kesim hâlinde tarif etti. 1883 protokolüyle kurulan sınır komisyonları hattı sütun ve anıtlarla işaretledi ve bu iş Mayıs 1899'da bitti. Salinas (Chixoy) kesimindeki belirsizliği 1 Nisan 1895 sözleşmesi giderdi. Tarih imza günüdür; onay günü bulunamadı.",

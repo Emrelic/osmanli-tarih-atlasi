@@ -52,7 +52,7 @@ if (devlet !== "osmanli") {
   } catch (e) { console.error("ÖLÇÜLEMEDİ: " + e.message); process.exit(2); }
   for (const dizi of Object.keys(w).filter(k => /^(KRONOLOJI|OLAYLAR)/.test(k) && Array.isArray(w[k])))
     for (const m of w[dizi]) {
-      if (!m || !m.t || !m.b || ![].concat(m.devlet || []).includes(devlet) || say(m.t) < say("1281-01-01") || say(m.t) > say("1923-12-31") || gorulen.has(imza(m))) continue;
+      if (!m || !m.t || !m.b || ![].concat(m.devlet || [], m.devletler || [], m.taraflar || []).includes(devlet) || say(m.t) < say("1281-01-01") || say(m.t) > say("1923-12-31") || gorulen.has(imza(m))) continue;
       gorulen.add(imza(m));
       ilave.push({ t: m.t, b: m.b, d: m.d, bag: "?gun=" + m.t });
     }
