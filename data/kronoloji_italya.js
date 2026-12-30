@@ -226,10 +226,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"I. Vatikan Konsili, papanın resmî sıfatla (ex cathedra) inanç ve ahlâk konularında yanılmaz olduğunu dogma hâline getirdi — tam da İtalyan birlik kuvvetlerinin Roma kapılarına dayandığı haftalarda. Konsil, Fransız-Prusya Savaşı'nın patlak vermesiyle yarıda kesildi.",
   kaynak:"archive.org tam metin arama (FTS), Vatican I Session 4 of 18 July 1870, Pastor aeternus (Tanner, Decrees atıfları; ör. 'Consolidation of Roman Primacy...' makalesi, 'Primacy of the Pope...') — okunan: 18 July 1870" },
 
-{ kimlik:"m-015961","toprak":true,  devletler:["papalik","italya"], t:"1870-09-20", b:"Roma'nın işgali — Papalık Devleti'nin dünyevî iktidarının sonu", tur:"son", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
-  etiket:["papalik","isgal","milliyetcilik","konu-askeri","konu-siyasi"],
-  d:"Fransa'nın Sedan'da yenilip Roma garnizonunu çekmesinden bir ay sonra İtalyan Krallığı orduları Porta Pia'dan gedik açıp şehre girdi; Papa IX. Pius direnmeyip kendini \"Vatikan mahpusu\" ilan etti. On bir yüzyıllık Papalık Devleti'nin dünyevî hükümranlığı sona erdi ve İtalyan birleşmesi fiilen tamamlandı — Roma sorunu ancak 1929 Laterano Antlaşmaları'yla çözülecekti.",
-  kaynak:"Treccani, Dizionario di Storia, 'Questione romana': \"Il 20 sett. 1870 le truppe italiane entrarono a Roma\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu) | tarih data/devletler.js `papalik` (t:) ve `italya` embedded kronolojisiyle birebir uyumlu" },
 
 { kimlik:"m-015985","toprak":false,  devlet:"italya", t:"1871-05-13", b:"Garanti Kanunu — Papa'nın statüsünün tek taraflı düzenlenmesi", tur:"kanun", onem:3, dunya:2, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","idari","konu-idari","konu-hukuk"],
@@ -559,10 +555,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"İmparator V. Karl'ın kuvvetleri, Milano'yu geri almaya çalışan I. François'in ordusunu Pavia'da imha etti; kralın kendisi esir düştü. Savaş, Habsburg üstünlüğünün İtalya'da kesin biçimde tesis edildiği dönüm noktasıdır ve Avrupa güç dengesini bir nesil boyunca V. Karl lehine değiştirdi.",
   kaynak:"Encyclopaedia Britannica, 'Battle of Pavia': \"The Battle of Pavia on February 24, 1525, resulted in the annihilation of the French army and the capture of King Francis I by Habsburg forces\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_kon:[45.185,9.156] },
 
-{ kimlik:"m-010970","toprak":true,  devlet:"milano-dukaligi", t:"1535-11-01", b:"Son Sforza dükünün ölümü — Milano'nun İspanyol tacına katılması", tur:"bolunme", onem:5, dunya:4, kapsam:"dis", yer_id:"Milano",
-  etiket:["milano","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"Francesco II Sforza'nın varissiz ölümüyle hanedan sona erdi; İmparator V. Karl dükalığı doğrudan kendi tacına (sonradan oğlu İspanya Kralı II. Felipe'ye) kattı. Milano bundan sonra bağımsız bir hanedanlık değil, İspanyol-Habsburg imparatorluğunun bir eyaleti olarak yönetilecekti.",
-  kaynak:"G. Benzoni, Dizionario Biografico degli Italiani (Treccani) «Francesco II Sforza», https://www.treccani.it/enciclopedia/francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1 Kasım'ı 2 Kasım 1535'e bağlayan gece", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-54) BULUNDU, tek kaynak, çift teyit YOK: 1/2 Kasım 1535 gecesi ölüm; \"nella notte tra il 1° e il 2 nov. 1535\"; DBI Francesco II Sforza, T francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/" },
 
 { kimlik:"m-011362", devlet:"milano-dukaligi", t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","diplomasi","konu-diplomasi"],
@@ -589,10 +581,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Genç general Napolyon Bonapart, İtalya Seferi'nin açılış zaferlerinin ardından Milano'ya muzaffer biçimde girdi; iki asırlık Avusturya yönetimi burada fiilen sona erdi ve şehir kısa süre içinde Fransız güdümündeki bir cumhuriyetin başkenti olacaktı.",
   kaynak:"Enciclopedia Italiana, \"Milano\", Treccani https://www.treccani.it/enciclopedia/milano_(Enciclopedia-Italiana)/ — okunan: 1796-05-15" },
 
-{ kimlik:"m-014319","toprak":true,  devlet:"italya-napolyon", t:"1797-07-09", b:"Cisalpine Cumhuriyeti'nin ilanı", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
-  etiket:["milano","kurulus","siyaset","konu-siyasi"],
-  d:"Napolyon, Milano merkezli fethettiği toprakları birleştirip Fransız modelinde bir Cisalpine Cumhuriyeti kurdu; bu, İtalyan topraklarının modern anlamda tek bir devlet çatısı altında birleştirilmesinin ilk (ve kısa ömürlü) denemesiydi.",
-  kaynak:"archive.org tam metin arama (FTS), British Museum, Guide to the Exhibition of Historical Medals (1924) [id guidetoexhibitio0000vari] — okunan: Cisalpine Republic 9 July 1797" },
 
 { kimlik:"m-014768","toprak":true,  devlet:"milano-dukaligi", t:"1815-04-07", b:"Lombardiya-Venedik Krallığı'nın Avusturya'ya bağlanması", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -748,10 +736,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"II. Bağımsızlık Savaşı'nın patlak vermesiyle Floransa'da milliyetçi bir hareket, Büyük Dük II. Leopold'u kansız biçimde tahttan indirip geçici bir hükümet kurdu; Toskana böylece kendi isteğiyle Piyemonte önderliğindeki birleşme sürecine katılan ilk devletlerden biri oldu.",
   kaynak:"Treccani, DBI, Leopoldo II d'Asburgo-Lorena, https://www.treccani.it/enciclopedia/leopoldo-ii-di-asburgo-lorena-granduca-di-toscana_(Dizionario-Biografico)/ — okunan: 27 apr. 1859 Büyük Dük Toskana'yı terk etti" },
 
-{ kimlik:"m-015688","toprak":true,  devlet:"toskana", t:"1860-03-22", b:"Halkoylamasıyla Sardinya-Piyemonte'ye katılım", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"Floransa",
-  etiket:["floransa","toskana","milliyetcilik","anayasa","konu-siyasi","konu-islahat","konu-hukuk"],
-  d:"Toskana'da yapılan halkoylamasında ezici çoğunluk Sardinya-Piyemonte Krallığı'na katılım yönünde oy kullandı; üç asırlık ayrı Toskana devleti tarihi burada resmen son buldu.",
-  kaynak:"Treccani, 'I plebisciti e le elezioni', L'Unificazione, https://www.treccani.it/enciclopedia/i-plebisciti-e-le-elezioni_(L'Unificazione)/ · Enciclopedia Italiana (1935), 'Plebiscito' (Treccani), https://www.treccani.it/enciclopedia/plebiscito_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 22 Mart 1860 (kralın kabulü); plebisit 11-12 Mart · Önceki: Dizionario di Storia (2010), 'Toscana' (Treccani), https://www.treccani.it/enciclopedia/toscana_(Dizionario-di-Storia)/ · Enciclopedia Italiana (1935), 'Plebiscito', https://www.treccani.it/enciclopedia/plebiscito_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Plebisit 11-12 Mart 1860 (EI) / 15 Mart 1860 (Dizionario di Storia); 22 Mart görülmedi · 30.12.2026: Treccani «I plebisciti», Enc. Italiana «Plebiscito» ve «Toscana» (oylama 11-12 Mart) arandı, gün bulunamadı", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): atlas tarihi kaldı. Plebisit 11-12 Mart, kralın kabulü 22 Mart 1860. Ansiklopedi düzeyi; güncel akademik kaynak aranmalı. Önceki not: 16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-59) KISMEN, tek kaynak, çift teyit YOK: plebisit 11-12 Mart 1860 (EI Toscana: 15 Mart); 22 Mart kararnamesi görülmedi; EI Plebiscito, T plebiscito_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-015831","toprak":false,  devlet:"italya", t:"1865-02-03", b:"Floransa'nın İtalya Krallığı'nın geçici başkenti olması", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","idari","konu-idari"],
@@ -772,10 +756,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Veba, Siena nüfusunun büyük bir bölümünü öldürdü; şehrin o dönemde Hristiyanlığın en büyük katedrali olmayı hedefleyen devasa genişletme projesi (bugün yalnız yarım kalan duvarlarıyla görülür) işçi ve kaynak kıtlığı yüzünden terk edildi. Salgın öncesi zenginliğinin zirvesindeki cumhuriyet, bu tarihten sonra bir daha eski gücüne kavuşamadı.",
   kaynak:"Treccani \"Siena\" https://www.treccani.it/enciclopedia/siena/ ; Enciclopedia Italiana \"Siena\" https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ — okunan: 1348 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · 30.12.2026: kaynakta gösterilen Treccani/akademik sayfalar (Siena) arandı, gün bulunamadı", yer_id:"Siena" },
 
-{ kimlik:"m-011277","toprak":true,  devlet:"siena", t:"1555-04-17", b:"Siena'nın Floransa-İspanyol kuvvetlerine teslimi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["siena","askeri","son","konu-askeri","konu-siyasi"],
-  d:"Cosimo I'in Floransa'sı ile İspanya'nın müttefik kuvvetleri, on dört ay süren açlık kuşatmasının ardından cumhuriyeti teslim aldı; birkaç yıl sonra Cateau-Cambrésis Antlaşması Siena'yı resmen Toskana Büyük Dükalığı'na kattı. Üç yüz elli yıllık bağımsız cumhuriyet tarihi böylece sona erdi.",
-  kaynak:"Enciclopedia Italiana (1936), «Siena», Treccani, https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Nisan 1555", yer_id:"Siena", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/" },
 
 { kimlik:"m-006983","toprak":true,  devlet:"ferrara", t:"1240-01-01", b:"Este ailesinin Ferrara'da beyliğini kurması", tur:"kurulus", onem:4, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","kurulus","konu-siyasi"],
