@@ -444,10 +444,10 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Özdemir Paşa'nın oğlu Osman Paşa Habeş eyaleti beylerbeyiliğine tayin edildi. Daha sonra Osmanlı sadrazamlığına kadar yükselecek olan Özdemiroğlu'nun askerî kariyeri bu eyalette başladı.",
   kaynak:"TDV `habes-eyaleti`: \"Özdemir Paşa'nın oğlu Osman Paşa Habeş eyaleti beylerbeyiliğine tayin edildi (1561)\" · TDV slug `osman-pasa-ozdemiroglu` CANLI", ic_not_kaynak:"(aranan `ozdemir-pasa` ÖLÜ çıktı)" },
 
-{ kimlik:"m-945101","toprak":true, taraflar:["adal","habesistan"], odak_yer:["Dese","Mekdelâ"], t:"1533-01-01", b:"Ahmed Gran'ın ordusu Amhara'yı ele geçirdi", tur:"toprak", onem:4, dunya:2, kapsam:"dis", yer_id:"Dese",
+{ kimlik:"m-945101","toprak":true, taraflar:["adal","habesistan"], odak_yer:["Dese","Mekdelâ"], t:"1533-01-01", b:"Ahmed Gran'ın ordusu Amhara'yı ele geçirdi", tur:"toprak", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["toprak-kazanc","toprak-kayip","konu-askeri"],
   d:"Adal ordusu 1533'te Amhara eyaletini ele geçirdi. İstila, 1543'te Wayna Daga yenilgisine kadar sürdü.",
-  kaynak:"Satarov, Habesh Eyalet (doktora tezi, St. Petersburg Devlet Üniv. 2024, disser.spbu.ru/files/2024/disser_en_satarov_andrei.pdf) s.46", ic_not:"Gün/ay yok; YYYY-01-01 beyanlı." },
+  kaynak:"Satarov, Habesh Eyalet (doktora tezi, St. Petersburg Devlet Üniv. 2024, disser.spbu.ru/files/2024/disser_en_satarov_andrei.pdf) s.46", ic_not:"Gün/ay yok; YYYY-01-01 beyanlı. Kaynak yerleşim adı vermez; odak Amhara eyaletini temsil eder." },
 
 { kimlik:"m-945100","toprak":true, taraflar:["habesistan"], odak_yer:["Debârve"], t:"1561-01-01", b:"Habeşler Debârvâ'yı geri aldı", tur:"toprak", onem:3, dunya:1, kapsam:"dis", yer_id:"Debârve",
   etiket:["toprak-kayip","konu-askeri"],
