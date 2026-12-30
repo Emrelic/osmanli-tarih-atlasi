@@ -38,7 +38,7 @@ MOTOR LİSTESİ: motor, beyanlı boşluk olan Avar Hanlığı'nı (1578-1606) ve
 ## Kaynak ve beyan
 
 - Başlıca: Miller, The Latins in the Levant; Babinger; Ranke, History of Servia; Aslantaş (DergiPark); Azap (Tarih Dergisi 77); Zapadenko ve Leskiv 2022; Phillips 1897; Gordon 1832; Moltke 1854; Monteith 1856.
-- ESBE (Brockhaus-Efron, eski genel ansiklopedi) kaynak sayılmaz. 1828-29 günleri onun yerine okunan dönem kaynaklarına bağlandı: Chesney 1854 (Kars, Erzurum, Hasankale), Monteith 1856 (Kars, Ahıska), Moltke 1854 (Dobruca, Varna, Aydos, Edirne), Çaycıoğlu 2019 (Ahılkelek, Bayezid). Rus günleri Jülyen'den +12 çevrildi. 1769-1792 günleri hâlâ yalnız ESBE'dedir (B-GEZI-OSMANLI3-3012-13).
+- ESBE (Brockhaus-Efron, eski genel ansiklopedi) kaynak sayılmaz. 1828-29 günleri onun yerine okunan dönem kaynaklarına bağlandı: Chesney 1854 (Kars, Erzurum, Hasankale), Monteith 1856 (Kars, Ahıska), Moltke 1854 (Dobruca, Varna, Aydos, Edirne), Çaycıoğlu 2019 (Ahılkelek, Bayezid). Rus günleri Jülyen'den +12 çevrildi. 1769-1792 ve 1806 günleri de akademik kaynağa bağlandı: Kaşirin 2024 (Hotin, Yaş), Iorga IV-V (Bükreş, Kahul, Kili, Bender, Akkirman, Krayova), Engin–Keçeci 2026 ve Doğanay 2024 (Kili 1790), Epure 2025 (Bükreş 1806). Jülyen günler 18. yüzyılda +11 çevrildi. Bunun sonucu: Eflak Haziran–Kasım 1770'te Osmanlı'ya döner, Oltenya'nın işgali 1771'de başlar.
 - TDV'ye bugün istek yapılmadı; TDV alıntıları depodakilerdir.
 - "ABİ MERKEZ" ve "BEYANLI YAKLAŞIKLIK" yazılı uçlar beyandır; yerin kendi tanığı okunmadı. 1828-29 işgalinin bitişi artık fiilî tahliyedir: Edirne 20 Kasım 1829 (Aslantaş ve Moltke), Kars 26 Haziran 1830 (Saygılı), Silistre 11 Eylül 1836 (Düzen 2026); ötekiler beyanlı üst sınır.
 

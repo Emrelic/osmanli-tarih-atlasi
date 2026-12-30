@@ -2203,8 +2203,12 @@ m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazin
 
 ## Ç-OSMANLI3-3012-5 — Kars'ın Ruslara teslim günü, 1828 (30 Aralık 2026, gezi-osmanli3)
 
-Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05), AÇIK.
+Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05). Saygılı'nın bütün dizisi iki gün kayıktır; ayrı bir tanık sayılmaz. KAPANDI: 5 Temmuz 1828.
 
 ## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
 
 Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonraki baskılarla Yunan devletinin parçası oldu · Gordon (1832), s. 350 ve 371: 1822'de donanmaya direnmeye hazırlandı, Yunan idaresinin valisi vardı · Finlay: Türk esirler adada öldürüldü. Harita fiilî idareyi izler: 1821 Mayıs'tan Yunanistan. AÇIK. Okunamayan: Kousouris ve Gekas, Historein (site bot denetimi koydu).
+
+## Ç-OSMANLI3-3012-7 — Kili'nin Ruslara düşüşü, 1770 (30 Aralık 2026, gezi-osmanli3)
+
+Iorga, GOR IV (1911), s. 497: 30 Ağustos · Sytin askerî ansiklopedisi «Килия»: 21 Ağustos Jülyen = 1 Eylül. Akademik monografinin günü seçildi (1770-08-30); üçüncü kaynak okunmadı, AÇIK.
