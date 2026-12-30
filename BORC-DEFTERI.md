@@ -3621,3 +3621,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI5-3012-7: Değişen 9 ve yeni 8 maddenin çevirisi bekliyor (liste aynı belgede).
 - [ ] B-GEZI-OSMANLI5-3012-8: Lipova, Lugos ve Karánşebeş'in 1690 geri alınış günü yok (Kasım 1690 yaklaşık); Lugos ve Karánşebeş'in 1691 dönüşü 5 Kasım alt sınır. Arad ve Világos'un ara dönemi bakılmadı.
 - [ ] B-GEZI-OSMANLI5-3012-9: Günü 01 olup kaynağı yıl veren beyansız 122 Osmanlı kırılması (26 madde) kaynaktan okunup beyan edilecek; "ilk kez" geçen 81 Osmanlı dışı madde taranmadı. Liste `denetim/GEZI-OSMANLI5-3012.md` TARAMA A ve B.
+
+## B-GEZI-OSMANLI6-3012 (30 Aralık 2026, gezi-osmanli6)
+
+- [ ] Şehâre ve Sa'de 1872-1918 bütünüyle Osmanlı çiziliyor. Şehâre 1911'de imamın kalesiydi (Western Arabia and the Red Sea, 1946, s. 288); el değiştirme günleri okunmadı.
+- [ ] San'a 1905: imamın elindeki öteki Yemen yerlerinin günü okunmadı; şehir haritada tek başına ada.
+- [ ] MOTOR: Negev 1882'de boyasız (Gazze ile Sina arası). Osmanlı ile tâbi Mısır arasında kalan boşluk için dolgu kuralı.
+- [ ] Bardiye (31,76 K, 25,10 D; Handbook of Libya, 1920, s. 180 «Port Bardia») atlasta yok; Sellûm'un peteği bu yüzden Tobruk'a uzanıyor. Zinciri kaynaklanınca eklenecek.
+- [ ] 93 Harbi: Vidin, İslimye, Burgaz, İhtiman, Köstendil, Doğubayazıt ve Eski Zağra'nın ikinci işgalinin günü okunmadı; Artvin, Borçka, Hanak, Posof, Şavşat, Saylıca, Hulo, Makhalak'auri ve Sarp için Berlin öncesi Rus işgali kaynaklanmadı.
+- [ ] Silistre ve Hacıoğlupazarcığı Şubat 1878 ay düzeyi; Kuzey Dobruca'da altı yerin kendi günü yok (en geç 18 Temmuz 1877).
