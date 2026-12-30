@@ -25,3 +25,8 @@ Araç: arac/gezi_goruntu.mjs (odak kurulamayan devlette her maddede bütün list
 ## MOTOR LİSTESİ
 
 - #717: dolgu-b-alan tâbiyet kademesini izlemiyor.
+
+## trablusgarp-ocagi — 45/45
+
+- Veri düzeltmesi yok. Koyu parçalar (Fizan, güney) #717 ile aynı dolgu kusuru.
+- Gözlem: aynı olay iki madde — 1711-01-01 / 1711-07-29 (Karamanlı hanedanı) ve 1835-01-01 / 1835-05-27 (doğrudan idare). Yıl maddesi haritada değişimden önceki hâli gösteriyor. Silinmedi.
