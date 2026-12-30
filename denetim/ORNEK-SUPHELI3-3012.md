@@ -38,3 +38,12 @@
 - **Chongqing 1644, 1645, 1658: VAR.** 1652'deki kısa Qing alışı ve kaybı maddede ve borçta yazılı.
 - **Hotan, Keriya 1758: VAR.** Çerçen ve Çarklık Keriya'ya bağlı, beyanlı. Keriya'nın 1759 başındaki kaybı borçta yazılı.
 - **Yibin 1659:** yıl düzeyinde doğru; Xu Ming jishi benmo 6. ay verir (1659-07-19'da başlar).
+
+## Yeniden örneklem: 44df0f7b2 (yalnız a9fe22678..44df0f7b2) — GİRER (YANLIŞ 0, BEYANSIZ 0)
+
+- **K1 ve K4 kapandı:** Chengdu'nun beş dilimi bitişik: Qing 1647-01-02, Güney Ming 1647-12-26, Qing 1652-08-21, Güney Ming 1652-11-01, Qing 1659-07-19. Uçlar Qing shi gao 5, 237, 240 ve Xu Ming jishi benmo 11 metninde var. Qing'in giriş gününün bilinmediği ve 1646 güzündeki ara dönem beyanlı.
+- **K2 kapandı:** Luzhou 1646-04-16; Shubi ve Xu Ming jishi benmo aynı ayı verir.
+- **K3 kapandı:** Yibin'in 1645 sonundaki kaybı karşı tanık olarak yazılmış, ara dilimin neden açılmadığı beyanlı. Yibin ve Luzhou'nun Qing'e geçişi 1659-07-19; Luzhou Yibin'e bağlı, beyanlı.
+- **m-955006, 007, 008** kendi kırılmalarını anlatıyor, kaynak cümleleri metinde var. m-955002 ve m-955005 düzeltilmiş.
+- **Takvim (bağımsız hesap):** 1646 3. ay = 04-16, 1647 12. ay = 12-26, 1652 10. ay = 11-01, 1659 6. ay = 07-19. Hepsi doğru, ay düzeyi beyanlı.
+- **Küçük (iç alan, günü etkilemez):** Chongqing ve Yibin'in 1645 dilimlerinde `kaynak` metni hâlâ "aynı bahar «侯天錫、高明佐取瀘州»" diyor; o cümle 1646'dır, çıkarılmalı. m-955007'nin kaynağı Qing'in Chengdu'ya girişini "1647" diye etiketliyor; eser bunu 1646 yılının sonunda anlatır.
