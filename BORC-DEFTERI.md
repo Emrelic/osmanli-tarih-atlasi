@@ -3594,7 +3594,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - [ ] B-GEZI-BEYLIK-3012-1 (MOTOR LİSTESİ, künye + renk gerek): Amasya emirliği. Hacı Şadgeldi 1360'ta Eretna'dan ayrılıp müstakil beylik kurdu (S. Özcan, DergiPark article-file/19685); oğlu Ahmed 1390'lara dek sürdürdü. Haritada Amasya eretna, sonra burhaneddin görünüyor; ayrı künyesi yok.
 - [ ] B-GEZI-BEYLIK-3012-2: Teke. Antalya 1402-1423 `teke`; Alıç 2024 (s. 146) ve Başkan 2007 şehri Osmanlı'nın atadığı Firuz ve Hamza Bey'in elinde gösterir. Çelişki defterinde; başlangıç günü okunmadı.
-- [ ] B-GEZI-BEYLIK-3012-3: Zamantı 1335-11-30'dan 1339'a dek yalnız kalan bir İlhanlı lekesi; Kayseri 1335-11-30'da Eretna, m-008288 ise Eretna'nın Kayseri'yi 1339'da bağladığını yazar. İki uçtan biri yanlış, kaynağı okunmalı.
+- [x] B-GEZI-BEYLIK-3012-3: Zamantı 1335-11-30'dan 1339'a dek yalnız kalan bir İlhanlı lekesi; Kayseri 1335-11-30'da Eretna, m-008288 ise Eretna'nın Kayseri'yi 1339'da bağladığını yazar. İki uçtan biri yanlış, kaynağı okunmalı. KAPANDI 30.12.2026: Kayseri, Tokat ve Samsun 1339 gününe çekildi (Kaya 2014, s. 89 okundu).
 - [ ] B-GEZI-BEYLIK-3012-4: Kırşehir (Niğde, Üçhisar) 1415'te bırakıldı (Başkan s. 16), harita 1419. Kırşehir'in Burhaneddin'e geçişi harita 1381, m-024186 1389.
 - [ ] B-GEZI-BEYLIK-3012-5: Kayseri 1436-1438 (Başkan s. 83-85) ile 1437 (TDV); Beyşehir bırakılışı 1414-06-01 ile 1415-03-01; Beyşehir barışı 1390 ile 1391; Tarsus 1405 ile 1413; Ayas 1337 ile 1338. Tek kaynaklı uçlar, değiştirilmedi.
 - [ ] B-GEZI-BEYLIK-3012-6: Kasım Bey'in 1471'de Konya'yı kısa süre geri alması haritada yok; dönüş günü okunmadı.
