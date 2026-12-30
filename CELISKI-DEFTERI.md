@@ -2092,5 +2092,6 @@ Atlas: Napoli 1282-1284, Bizans 1284-1345, Sırp 1345-1378, Zeta 1378-1417. Trec
 ## Ç-MORA-3012 (30.12.2026) — Mora despotluğunun başı — AÇIK
 Atlas 1349. Treccani «Mistra»: 1348. Tek kaynak.
 
-## Ç-SAMAHI-3012 (30.12.2026) — Nâdir'in Şemâhî'yi alışı — AÇIK (öncelikli)
+## Ç-SAMAHI-3012 (30.12.2026) — Nâdir'in Şemâhî'yi alışı — KAPANDI: 17.08.1734
 Atlas ve TDV sirvan alıntısı: 17.08.1733 (m-013446). dergipark article-file/235371: 24.08.1734. article-file/2565971: 1734 (gün yok). Yıl için iki kaynak 1734; gün tek kaynakta. Değiştirilmedi.
+HAKEM (Ç-3012 turu, dal celiski-osmanli-3012): iki ayrı olay. 1146/1733 Bağdat uzlaşması (Nâdir-Ahmed Paşa) iade şartıdır; şehrin fiilen alınışı 1734 yazıdır (Surhay Han'dan savaşla, ardından Nâdir'in valisi atanır: kırılma fiilî günde). Okunan: A. Bakihanov, Gülistan-i İrem (Rusça neşir, vostlit.info text4) «17 ağustos 1147 (1734)»; Yörük-Valiyev, SUTAD 40 (2016) ve Adıgüzel-Yıldırım (isamveri, 2017): 24.08.1734. Yıl 1734 kesin. Gün: TDV (17 Ağustos) + Bakihanov ↔ iki makale 24; eşit, TDV günü kaldı. m-013446 ve Şamahı, Kabala, Ereş, Kuba, Şeki d: uçları 17.08.1734. Okunmayan: Mirza Mehdi Han (Cihangüşâ), Lockhart 1938. m-013446 çevirileri bayat. Bağdat uzlaşması için madde eklenmedi (tek okunmuş kaynak, gün yok).
