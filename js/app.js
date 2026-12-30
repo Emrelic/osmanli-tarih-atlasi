@@ -6776,7 +6776,10 @@ function isgalLejanti(fs) {
     _isgalDinliyor = true;
     harita.on("moveend", function () {
       clearTimeout(_isgalZaman);
-      _isgalZaman = setTimeout(function () { isgalLejanti(_isgalGunluk); }, 200);
+      _isgalZaman = setTimeout(function () {
+        isgalLejanti(_isgalGunluk);
+        if (ISYAN.fs) isyanLejanti(ISYAN.fs);
+      }, 200);
     });
   }
   var sinir = harita.getBounds();
@@ -7150,6 +7153,12 @@ function isyanLejanti(fs) {
     el.className = "devir-lejant isyan-lejant";
     document.getElementById("harita").appendChild(el);
   }
+  // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
+  var sinir = harita.getBounds();
+  fs = fs.filter(function (f) {
+    if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
+    return isgalGorunur(f.kayit, sinir);
+  });
   if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
   var LJ = (window.ISYAN_TARAMA && window.ISYAN_TARAMA.lejant) || {}, grup = {}, sira = [];
   fs.forEach(function (f) {
