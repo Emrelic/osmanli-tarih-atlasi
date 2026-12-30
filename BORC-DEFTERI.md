@@ -3098,4 +3098,9 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] B-GEZI-KURULUS-3012-9: 1597-01-01 (Lur-i Küçek), 1724-09-20, 1729-12-01 maddeleri yayında yok; haritalarına bakılamadı. 1336-07-01, 1344-03-26, 1402-12-20, 1458-01-01#2, 1458-12-01 görüntüsü yetersiz.
 - [ ] B-GEZI-KURULUS-3012-10: m-008784 yeni başlık ve metin çeviri bekliyor; dalda paketle/damga/denetle/push_kapisi koşturulmadı.
 - [ ] B-GEZI-KURULUS-3012-11 (koşu bekliyor): Hama veride 1310-10-03..1342 eyyubi-hama, yayındaki boya 1299 sonrası hep memluk (ölçüldü); 1320 ve 1331 maddelerinde emirlik görünmüyor.
-- [ ] B-GEZI-KURULUS-3012-12 (kamera): Kolomb 1492-1493 ve Dias 1488 varış maddeleri (Guanahani, Hispaniola, Antiller, Navidad, Mossel Bay) Lizbon/Kadiz/İstanbul gösteriyor; toprak maddesi olmadıkları için odak yazılmadı.
+- [x] B-GEZI-KURULUS-3012-12 (kamera): Kolomb 1492-1493 ve Dias 1488 varış maddeleri (Guanahani, Hispaniola, Antiller, Navidad, Mossel Bay) Lizbon/Kadiz/İstanbul gösteriyor; toprak maddesi olmadıkları için odak yazılmadı.
+  Kapandı 30.12: 89 keşif/sefer maddesine yer_kon (GeoNames/Natural Earth); konumu belirsiz 9 madde açık (B-13).
+- [ ] B-GEZI-KURULUS-3012-13: konumu belirsiz/tartışmalı olduğu için kamera yazılmayan 9 madde: 1246-04-04 ve 1253-08-05 İdil, 1253-12-27 Möngke ordugâhı, 1579-03-01 Ekvador kıyısı, 1579-06-17 Nova Albion, 1670-01-01 Mora, 1797-05-11 Dindikoo, 1844-04-24 Mojave Nehri, 1888-04-02 Fort Bodo.
+- [ ] B-GEZI-KURULUS-3012-14: 0966-01-01 Mieszko maddesinde harita boş (Polonya yerleşimlerinde o çağ zinciri yok).
+- [ ] B-GEZI-KURULUS-3012-15: Berdiçev ve Fastiv 1569-07-01 e dek Litvanya görünüyor; Kiev voyvodalığı komşuları 1569-06-06 da Kraliyet e geçiyor (voyvodalık bağı kaynakla doğrulanacak, 24 günlük pencere).
+- [ ] B-GEZI-KURULUS-3012-16: yıl hassasiyetli Venedik maddeleri (1479-01-01 m-038638, 1500-01-01 m-038654) harita kırılmasından (1479-08-01, 1500-08-09) önce açıldığı için değişimi göstermiyor; aynı olayın günlü maddeleri (m-010073, m-010354) var.
