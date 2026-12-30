@@ -1070,12 +1070,6 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Doğu Türkistan'daki müstakil hanlıkları kendi yönetimi altında birleştirmek isteyen Yâkub Beg, Çinliler ve Dunganlarla (Tungan) mücadeleye girişti ve onları 1870'te Urumçi'den uzaklaştırdı. Bir yıl sonra, Rusların işgal ettiği Kulca dışında bütün Doğu Türkistan onun egemenliğine girecekti.",
   kaynak:"yakub-beg (TDV)" },
 
-{ kimlik:"m-015988","toprak":true,  taraflar:["yakub-beg"], t:"1871-06-01", b:"Ruslar Kulca'yı işgal etti — Yâkub Beg dışında kalan tek bölge", tur:"isgal", onem:3, dunya:3, kapsam:"dis",
-  etiket:["askeri","isgal","toprak-kayip","konu-askeri"],
-  yer_id:"Gulca (Yining)",
-  d:"1871'de Ruslar Kulca'yı (İli) işgal etti; Yâkub Beg bu bölge dışında bütün Doğu Türkistan'ı egemenliği altına aldı. Kulca meselesi bundan sonra on yıl boyunca Rusya ile Çin arasında bir sınır anlaşmazlığı olarak sürecektir.",
-  kaynak:"yakub-beg (TDV) — ay YAKLAŞIK" },
-
 { taraflar: ["yakub-beg", "osmanli"], kimlik:"m-016006","toprak":false,  t:"1872-01-01", b:"Kâşgar elçilik heyeti İstanbul'a geldi — Abdülaziz'e biat", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","din","siyaset","konu-siyasi","konu-diplomasi","konu-din"],
   yer_id:"Kaşgar",
