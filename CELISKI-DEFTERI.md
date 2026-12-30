@@ -2901,3 +2901,18 @@ Belçika Temsilciler Meclisi Kütüphanesi yayını iki gün taşır: «Op 11 no
 
 ## Ç-VIKI-3112-8 — Kelkit'in Rus işgali 1916 (31 Aralık 2026, DUZELT-VIKI-3112)
 Aşkın 2016, s. 115 (San 1987'den): 9 Temmuz 1916 · Eşki 2021, s. 101 (Belen'den) ve Türkman 2020, s. 150 (Çakmak'tan): 22 Temmuz 1916. 9 Temmuz'un Jülyen olduğuna makalede kanıt yok; aynı makalede Gümüşhane ve Torul 19 Temmuz'dur. HAKEMLİ KARAR: 22 Temmuz. KAPANDI.
+
+## Ç-VIKI-MADDE-3112-1 — Matteo Orsini'nin üstünlük tanıması ve başlangıcı (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Papalık: Miller 1908, s. 47: 1207 · Vikipedi dipnotu: 1216. Başlangıç: Miller tablosu 1194 · Vikipedi 1195. Karar: papalık 1207'ye alındı; başlangıçta 1195 korundu (1194 kuruluş maddesi ayrıdır). İkinci akademik kaynak okunmadı. AÇIK.
+
+## Ç-VIKI-MADDE-3112-2 — Gence kuşatmasının başı 1803 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Voyennaya entsiklopediya (1911-1915): 22 Kasım (Jülyen) Tiflis'ten çıkış, 2 Aralık (Jülyen; 14 Aralık Gregoryen) kuşatma · Vikipedi: 22 Kasım (Gregoryen) kuşatma. Karar: 14 Aralık. Bournoutian 2017 okunmadı. AÇIK.
+
+## Ç-VIKI-MADDE-3112-3 — Taif Antlaşması 1934 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Encyclopedia of the Modern Middle East and North Africa: Mayıs 1934'te imza · British Library dosyası (yalnız arama özeti): 20 Mayıs imza, 22 Haziran onay · önceki kayıt: 14 Haziran. Karar: 20 Mayıs. Belgenin kendisi açılamadı. AÇIK.
+
+## Ç-VIKI-MADDE-3112-4 — Duklja kralı Bodin'in ölümü (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Hrvatska enciklopedija «Bodin»: 1108 · Fine 1991 (Vikipedi atfıyla, okunmadı): 1101. Hakem kaynak bulunamadı; 1101 korundu, teyitsiz. AÇIK.
+
+## Ç-VIKI-MADDE-3112-5 — Bedirhan Bey'in teslimi 1847 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğan'da Han Mahmud'un teslim günü) · cizre-botan künyesi: 29 Temmuz (TDV «Kürtler» atfıyla; bu turda okunmadı). Karar: 30 Haziran. Künye ucu açık. AÇIK.
