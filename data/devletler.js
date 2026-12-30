@@ -869,7 +869,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"cenova", ad:"Cenova Cumhuriyeti", tur:"cumhuriyet", bolge:"italya",
-  f:"1099-01-01", t:"1797-06-14", baskent:"Cenova", harita:"ceneviz",
+  f:"1099-01-01", t:"1815-01-07", ic_not_t:"#649: 1797-1814 arası kesintili (Ligurya, Fransa); 26 Nisan 1814 - 7 Ocak 1815 geri getirilen cumhuriyet.", baskent:"Cenova", harita:"ceneviz",
   ozet:"Kefe, Sakız ve Sinop'ta kolonileri olan İtalyan deniz cumhuriyeti; kolonilerini sırayla Osmanlı'ya kaptırdı.",
   kaynak:"Aldo Gallotta, «Ceneviz», TDV İslâm Ansiklopedisi, c.7 (İstanbul 1993), s.363-365 (islamansiklopedisi.org.tr/ceneviz) — «Bağımsızlığına 1099'da kavuştuktan sonra…»",
   ic_not:"KUNYE-KAYNAK-1108 (9 Kasım 2026): f yılı (1099) TDV «Ceneviz» maddesinde okunarak teyit edildi; gün yok, f=YYYY-01-01 yıl düzeyidir [yalnız yıl teyitli; gün teyitsiz]. TEK KAYNAK. t (1797-06-14) bu işte teyit edilmedi, dokunulmadı.",
