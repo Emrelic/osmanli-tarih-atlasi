@@ -3584,5 +3584,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - [ ] B-BIRLESIK-3012-T6-1: Mangışlak, Aktau, Janaozen, Şetpe ve batı Üstyurt'un Rusya'ya geçişi 1881'den 1873-08-24'e alındı (UNESCO HCCA VI s. 41 ve 46 okundu). Kaynak 1873'ü alt sınır olarak verir, denetimin 1870'lerin sonu ile 1880'lerin başında tamamlandığını da söyler; yere özgü gün bulunamadı.
 - [ ] B-BIRLESIK-3012-T6-2: Üstyurt kuzeyi ve Beyneu 1847-1873 beyanlı boşluk. Kazak Hanlığı künyesi 1847'de bitiyor; Aday boyunun ayrı künyesi yok.
-- [ ] B-BIRLESIK-3012-T6-3: Louisiana batı yakası: New Orleans, Natchitoches ve Spiro 1762-11-03, Ste. Genevieve 1763-02-10 yazıyor. Hangi günün esas olacağı kararlaştırılmadı.
-- [ ] B-BIRLESIK-3012-T6-4: Yemen'in kaybı maddesi (OLAYLAR_EK6, 1635) Kızıldeniz'in doğu kıyısının 1872'ye kadar imparatorluk dışında kaldığını yazıyor; Tihâme'ye 1849'da dönüldüğü öne sürüldü. Kaynakla sınanmadı, metin değişmedi.
+- [x] B-BIRLESIK-3012-T6-3: Louisiana batı yakası: New Orleans, Natchitoches, Spiro ve Ste. Genevieve'in dilimleri 1762-11-03'te aynı gün. uyumsuz-3012 (722e3ddc5) düzeltmesi birleşikte duruyor; Ste. Genevieve'de `isg:` yok.
+- [x] B-BIRLESIK-3012-T6-4: Yemen'in kaybı maddesi (m-012334): kıyı 1849'da, San'a ve iç kesim 1872'de geri alındı diye düzeltildi (atlastaki m-015465 ve m-016011 ile aynı); 29 dil yenilendi.
