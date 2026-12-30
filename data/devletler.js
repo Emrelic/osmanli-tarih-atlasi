@@ -7677,6 +7677,8 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-026356", odak_yer:["Katmandu"], t:"1768-09-25", tur:"birlesme", b:"Prithvi Narayan Şah Katmandu'yu alıp vadiyi Gorkha yönetiminde birleştirdi" },
     { kimlik:"m-027036", odak_yer:["Katmandu"], t:"1816-03-04", tur:"antlasma", b:"Sugauli Antlaşması ile İngilizlere toprak verildi, sınırlar bugünkü hâline yaklaştı" },
+    { kimlik:"m-944106", odak_yer:["Katmandu"], t:"1795-01-01", tur:"toprak-kazanim", b:"Bahadur Şah'ın naipliği (1786-1795) sonunda Nepal toprakları Bhutan'dan Keşmir'e, Tibet'ten İngiliz eyaletlerinin sınırına uzanmıştı", kaynak:"The Imperial Gazetteer of India, new ed., Oxford 1908, XIX, \"Nepal\" (archive.org imperialgazettee19greauoft, metin okundu) s. 33", ic_not:"Yalnız yıl; 1795 naipliğin ve yayılmanın son yılı." },
+    { kimlik:"m-944107", odak_yer:["Nepalganj"], t:"1860-01-01", tur:"toprak-kazanim", b:"Antlaşmayla, 1816'da İngilizlere bırakılan Oudh sınırındaki etek arazisi Nepal'e geri verildi", kaynak:"The Imperial Gazetteer of India, new ed., Oxford 1908, XIX, \"Nepal\" (archive.org imperialgazettee19greauoft, metin okundu) s. 37", ic_not:"Yalnız yıl teyitli." },
     { kimlik:"m-027487", odak_yer:["Katmandu"], t:"1846-09-15", tur:"hukumdar", b:"Kot katliamıyla Rana ailesi fiilî iktidarı ele geçirdi, krallar sembolik kaldı" }
   ,
     { kimlik:"m-026357", odak_yer:["Katmandu"], t:"1768-09-25", tur:"kurulus", b:"Prithvi Narayan Shah, Kathmandu'yu alıp Nepal Krallığı'nın kuruluşunu resmen ilân etti; başkentini Gorkha'dan Kathmandu'ya taşıdı", kaynak:"🔴 KÜNYENİN KENDİ f:/t: GÜNÜNE DAYANILMADI (CLAUDE.md §4 uyarısı) — bulunamadı (TDV), standart akademik kaynak, GÜN hassasiyeti (25 Eylül 1768) çevrimiçi ikincil kaynaklarla ('Prithvi Narayan Shah') BAĞIMSIZ doğrulandı." },
