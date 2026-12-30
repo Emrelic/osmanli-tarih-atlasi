@@ -933,7 +933,7 @@ devletler2.forEach(function (s) {
 // yeniden kurma bedava sayılır, tembel HESAP yapmaya gerek yoktur (o yol
 // ölçülüp REDDEDİLDİ, kazancı 16 ms'ti).
 window.__govdeYenile = function () {
-  if (_atlamaErtele("__govdeYenile")) return true;
+  if (_atlamaErtele("__govdeYenile")) return false;
   var yeni = window.DEVLET_PARCALAR;
   if (!yeni || !yeni.length) return false;
   DEVLET_PARCALAR = yeni;
@@ -967,7 +967,7 @@ window.__govdeYenile = function () {
 //    (`di !== aktifDonem`); bu yüzden aktifDonem -1'e ("henüz çizilmedi")
 //    çekilir — 11055'teki rotus yolu aynı yöntemi kullanıyor.
 window.__donemYenile = function () {
-  if (_atlamaErtele("__donemYenile")) return true;
+  if (_atlamaErtele("__donemYenile")) return false;
   var yeni = window.PARCALAR;
   if (!yeni || !yeni.length) return false;
   PARCALAR = yeni;
