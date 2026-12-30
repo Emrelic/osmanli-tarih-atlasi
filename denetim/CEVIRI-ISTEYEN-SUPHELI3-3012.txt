@@ -5,13 +5,16 @@ m-025681	b	1644-09-09	devletler.js	Zhang Xianzhong Chengdu’yu aldı.
 m-025683	b	1645-03-28	devletler.js	Ming komutanları baharda Chongqing’i Zhang Xianzhong’dan geri aldı.
 m-940633	d	1644-09-09	kronoloji_sinir_asya.js	Zhang Xianzhong Chengdu'yu aldı
 m-955001	YENI	1644-07-23	kronoloji_sinir_asya.js	Zhang Xianzhong Chongqing’i aldı
-m-955002	YENI	1645-03-28	kronoloji_sinir_asya.js	Ming komutanları Xuzhou, Luzhou ve Chongqing’i geri aldı
+m-955002	YENI	1645-03-28	kronoloji_sinir_asya.js	Ming komutanları Xuzhou ve Chongqing’i geri aldı
 m-955003	YENI	1652-08-21	kronoloji_sinir_asya.js	Qing ordusu Chengdu’yu aldı
 m-955004	YENI	1658-05-11	kronoloji_sinir_asya.js	Qing ordusu Chongqing’i aldı
-m-955005	YENI	1659-01-01	kronoloji_sinir_asya.js	Qing ordusu Xuzhou’yu (Yibin) aldı
+m-955005	YENI	1659-07-19	kronoloji_sinir_asya.js	Chengdu ve Xuzhou (Yibin) Qing’e teslim oldu
 m-955010	YENI	1758-10-28	kronoloji_sinir_asya.js	Hotan Qing’e teslim oldu
 m-955011	YENI	1758-12-18	kronoloji_sinir_asya.js	Keriya Qing’e teslim oldu
 m-955012	YENI	1759-10-13	kronoloji_sinir_asya.js	Qing ordusu Pamir’e ulaştı, Sarıkol boyun eğdi
+m-955006	YENI	1646-04-16	kronoloji_sinir_asya.js	Ming komutanları Luzhou’yu geri aldı
+m-955007	YENI	1647-12-26	kronoloji_sinir_asya.js	Yang Zhan Chengdu’yu Qing’den geri aldı
+m-955008	YENI	1652-11-01	kronoloji_sinir_asya.js	Liu Wenxiu Chengdu’yu geri aldı
 m-012455	b	1644-12-04	kronoloji_sinir_asya_zincir_1024.js	Zhang Xianzhong Chengdu’da Daxi Krallığı’nı ilan etti, şehre Xijing (Batı Başkenti) adını verdi
 m-012482	b+d	1647-01-02	kronoloji_sinir_asya_zincir_1024.js	Zhang Xianzhong Xichong’da Qing ordusunca öldürüldü, Daxi devleti çöktü
 m-017164	d+gun	1916-09-22	olaylar_lab19_2s.js	Tâif Şerif Hüseyin'in eline geçti
