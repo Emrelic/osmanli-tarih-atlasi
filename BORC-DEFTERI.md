@@ -3433,3 +3433,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-DOGU-ASYA-3012-1: daldaki yeni nokta ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. odak_yer ve madde günü değişiklikleri için birleştirmede `paketle.py yenile` + `surum_damgala.py` gerekir (bu dalda koşturulmadı); denetle koşturulmadı.
 - [ ] B-GEZI-DOGU-ASYA-3012-2: `kur:` tarihinden önce dönemi olmayan noktalar haritada delik açıyor (MOTOR_KUR_DEVIR kapalı; notlar #701, #703, #706). Motor kararı ya da zincirlerin geriye uzatılması gerekir.
 - [ ] B-GEZI-DOGU-ASYA-3012-3: kaynak bekleyen notlar #700, #702, #704, #705, #707, #708 (akademik kaynak okunmadı).
+
+## B-GEZI-BALKAN2-3012 — Balkan eksik işgalleri (dal gezi-balkan2-3012, 30.12.2026)
+
+- [ ] B-GEZI-BALKAN2-3012-1: yeni isg dönemleri ve m-940101..940115 maddeleri harita koşusu 1228'de yok; sonraki ilk tam koşuda ve paketle + surum_damgala sonrasında görünür. Bu dalda denetle / paketle / surum_damgala koşturulmadı.
+- [ ] B-GEZI-BALKAN2-3012-2: okunamayan kaynaklar: 1914-1918-online (bağlantı zaman aşımı; archive.org kopyası 429), Ago-Venxha makalesi (429), Cairn GMCC 213 (403), EKT ejournals (403), stelexi.army.gr (ad çözülmedi). TDV'ye istek yapılmadı.
+- [ ] B-GEZI-BALKAN2-3012-3: eklenmeyen yerler: Berat (1916-18 işgalcisi ve günleri belirsiz: Bulgar/A-M/İtalyan), Prizren (Pisarri sınır tarifi hangi yana düştüğünü açık vermiyor), Ćuprija (Morava'nın iki yakası), Peç / Podgorica / Bar / Pljevlja (Karadağ 1916-18, kapsam dışı), Belgrad'ın Aralık 1914 işgali, güney Arnavutluk'un 1914-16 Yunan işgali (Korçë dışı), 1918-20 kuzey Arnavutluk'ta İtalyan/müttefik işgali.
+- [ ] B-GEZI-BALKAN2-3012-4: şehir günü okunamayan uçlar beyanlı ay ya da üst sınır olarak yazıldı (Sırbistan'ın çoğu noktası: başlangıç 1915-11-01 / 11-26, bitiş 1918-11-01; Draç bitişi 1918-10; güney Arnavutluk İtalyan bitişi 1920-08-03 protokol günü; Niş kurtuluşu Falls 10 Ekim, gün metinde dolaylı). Şehir monografisi ya da Sırp resmî harp tarihiyle daraltılmalı.
+- [ ] B-GEZI-BALKAN2-3012-5: Florina ve Kesriye günleri yalnız belediye sitelerine dayanıyor (Jülyen 7/11 Kasım = 20/24 Kasım 1912); akademik ikinci kaynak okunmadı.

@@ -1964,3 +1964,9 @@ HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1
 ## Ç-FRANSKONTE-1556 — Franş-Konte'nin İspanyol koluna geçiş yılı (30 Aralık 2026, HAVVA, #665)
 
 1555/1556/1558 adayları; atlas 1556 (m-980668: Universalis «Franche-Comté», M. Weis). Kaynakların hangisinin hangi yılı verdiği m-980668 kaynağı dışında kayda geçmedi; hakem sonucu yok, AÇIK.
+
+## Ç-BALKAN2-3012 — Korçë ve Elbasan işgalleri (30 Aralık 2026, HAVVA, dal gezi-balkan2-3012)
+
+- Korçë'den Fransız çekilişi: Begolli (AJIS 7/1, 2018) 24 Mayıs 1920; Treccani «Albania» Haziran 1920. Atlasa 1920-05-24 yazıldı; hakem sonucu yok, AÇIK.
+- Korçë'den 1914 Yunan çekilişi: Begolli 1 Mart 1914; atlastaki mevcut kayıt (Ago-Venxha) Mart 1914, taahhüt 31 Mart. Mevcut kayıt değiştirilmedi; AÇIK.
+- Elbasan 1916 işgalcisi: Treccani «Albania» 1916 başında Bulgarlar; Kadria (2018) Mart 1916'da Avusturya-Macaristan komutanlığı. Atlasa 1916-03'ten Avusturya-Macaristan yazıldı; AÇIK.
