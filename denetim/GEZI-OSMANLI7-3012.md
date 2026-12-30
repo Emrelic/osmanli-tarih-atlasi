@@ -15,3 +15,9 @@ Kare: ayrı profilli görünmez Chrome, 780×760 ölçeksiz, "renkler yaslanıyo
 | 005 | 1918-11-03 | Araz Türk Hükûmeti | sorun yok |
 | 007 | 1918-11-08 | İngilizlerin Musul'a girişi | sorun yok (Nusaybin: bkz. 004) |
 | 009 | 1918-11-11 | Alman kuvvetleri Eflak'ı boşalttı | ESKİ KOŞU: Erdel'de ayrı ikinci "Macaristan" parçası (birlesik-3012'de 11-16'ya alındı) |
+| 014 | 1918-11-13 | İtilaf donanması İstanbul'da | sorun yok |
+| 056 | 1919-05-15 | İzmir'in işgali | ŞÜPHELİ: Kuşadası'nda İtalyan taraması görünmüyor; veride `isg:` italya 1919-05-14..1922-04-29 (main'de de aynı) |
+| 099 | 1920-04-23 | TBMM'nin açılışı | ESKİ KOŞU: Tedmür Fransız taramalı (yayın verisi; birlesik-3012'de Suriye Arap Krallığı). Karedeki petek çizgileri el değiştirme canlandırması sürerken çekildiği içindir, sayılmadı |
+| 112 | 1920-07-20 | Yunan ordusunun Doğu Trakya'yı işgali | ESKİ KOŞU: Trakya TBMM renginde (veride 1922-11'e dek Osmanlı), İzmit'te İtilaf taraması yok (veride var). ŞÜPHELİ (kesin veri farkı): madde günü 07-20 ve başlığı "Edirne ve Kırklareli", veride ikisinin `isg:` başlangıcı 07-26: madde gününde harita bunu gösteremez |
+| 113 | 1920-07-24 | Han Meyselûn | ŞÜPHELİ: kamera z3.5 ile Avrupa+Ortadoğu gösteriyor, Suriye seçilmiyor (odak geniş) |
+| 192 | 1923-07-24 | Lozan Antlaşması | sorun yok |
