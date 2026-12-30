@@ -30,3 +30,9 @@ Araç: arac/gezi_goruntu.mjs (odak kurulamayan devlette her maddede bütün list
 
 - Veri düzeltmesi yok. Koyu parçalar (Fizan, güney) #717 ile aynı dolgu kusuru.
 - Gözlem: aynı olay iki madde — 1711-01-01 / 1711-07-29 (Karamanlı hanedanı) ve 1835-01-01 / 1835-05-27 (doğrudan idare). Yıl maddesi haritada değişimden önceki hâli gösteriyor. Silinmedi.
+
+## Fizan (koordinatör eki)
+
+- DÜZELTİLDİ: Murzuk, Sebha, Ubârî, Tırgan, Zevîle 1550-01-01..1577-01-01 kanem-bornu yerine fezzan (el-Katrûn ile aynı); madde m-943177. 1550 yılı künye konvansiyonu, akademik metinde okunmadı; yerleşim adıyla tanık yok (beyanlı).
+- BEYAN: Sokna, Vaddân, Zilla (Cufre) ve beş Fizan yerinde XIV. yy sonrası Kanem boyası dayanaksız; Martin, JAH 10 (1969) yalnız yayıncı özeti okundu.
+- MOTOR LİSTESİ: XIV.-XVI. yy Fizan bağımsız devletlerinin künyesi yok.

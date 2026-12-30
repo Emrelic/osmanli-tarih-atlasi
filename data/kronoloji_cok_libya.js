@@ -42,6 +42,12 @@
 
 window.KRONOLOJI_COK_LIBYA = [
 
+{ kimlik:"m-943177","toprak":true,  t:"1550-01-01", b:"Fizan'da Evlâd-ı Muhammed sultanlığı (yaklaşık yıl)", tur:"kurulus", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-siyasi"], yer_id:"Murzuk (Fizan)", devlet:"fezzan", taraflar:["fezzan","kanem-bornu"],
+  d:"Fizan'da Murzuk merkezli Evlâd-ı Muhammed hanedanı hâkim oldu. Kuruluş yılı kesin değildir; yaklaşık 1550 gösterilir. Kanem'in bölgedeki denetimi on üçüncü yüzyıla aittir.",
+  kaynak:"B. G. Martin, «Kanem, Bornu, and the Fazzan», The Journal of African History 10 (1969) — yayıncı özeti okundu (Kanem XIII. yy; sonrasında bağımsız devletler). 1550 yılı fezzan künyesidir.",
+  ic_not:"1550 akademik metinde OKUNMADI (künye konvansiyonu). TDV fizan Evlâd-ı Muhammed'i XIV. yy'a koyar (devletler.js ic_not); çelişki açık." },
+
 { kimlik:"m-010681","toprak":true,  t:"1519-01-01", b:"Tâcûrâ heyeti İstanbul'da — Hadım Murad Ağa beylerbeyi unvanıyla gönderildi", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi","konu-siyasi"], yer_id:"Trablus", taraflar:["ispanya"],
   d:"İspanyol işgalinden kaçıp Tâcûrâ'ya sığınan Trablus halkı İstanbul'a heyet göndererek yardım istedi. Divân-ı Hümâyun, Hadım Murad Ağa'yı bir filo ve askerle beylerbeyi unvanıyla bölgeye yolladı; birlikler Tâcûrâ'da toplandı. Böylece Trablus'un 1551 fethine uzanan Osmanlı varlığı İspanyol kalesinin kapısında kurulmuş oldu.",
