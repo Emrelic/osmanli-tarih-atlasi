@@ -3110,3 +3110,4 @@ Kaynak: `koordinasyon/<AD>.md` (KASA 16:59, HAVVA 17:06, UMIT 17:04, EMRELIC 16:
 - [ ] -2: Brâncoveanu idam günü: arandı, bulunamadı (CEEOL özet, Căprioară-Bejan ve Dinu makalelerinde gün yok; Cepraga 403). Sıralama düzeltilmedi.
 - [ ] -3: Küçük Kaynarca: takvim farkı değil (10 Temmuz J = 21 Temmuz G). Davison, Slavic Review 35/3 (1976) ilk sayfa: 21 Temmuz; ikinci bağımsız akademik tam metin okunmadı ⇒ TDV 26 Temmuz kaldı.
 - [ ] -7: Kurşunlu/Prokuplje 1444: arandı, bulunamadı.
+- Üçüncü tur: -1 ve -3 KAPANDI (KASA TDV okuması). Eflak `v:` 1396-09-25..1402-07-28 ve 1417'den kesintisiz (31 yerleşim, m-940504). [ ] 1417-1462 arasında bağlılığın koptuğu yıllar (ör. Vlad Tepeş 1459-62) kaynakta ölçülmedi.
