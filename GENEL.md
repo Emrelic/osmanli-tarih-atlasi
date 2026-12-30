@@ -1,3 +1,10 @@
+## LAB GÖREVİ (30.12.2026 04:20, Emre: "lab bilgisayarına da görev verebiliriz")
+LAB yeniden atlas işinde; eczane işi mesaide önce gelir, 08:30-19:00 yalnız metin okuma.
+1. CPU, boş RAM, disk ölç; yardımcıyı ölçerek ekle (CPU <%85, boş RAM >3 GB, en çok 2 Chrome).
+2. GEZİ: İsveç, sonra Danimarka ve Polonya-Litvanya (litvanya-buyuk-dukalik); 1281-1923; dal gezi-lab-3012, taban origin/gezi-kuzey2-3012; araç origin/gezi-iran2-3012 arac/gezi_madde.js + gezi_goruntu.mjs. Her resme TAM BOY tek tek bakılır; küçültme ve toplu sayfa yok; yalnız açılan resim bakıldı yazılır.
+3. ÇÖZÜM: bulguyu metni okunmuş akademik kaynakla düzelt (madde ±30 gün, yeni kimlikler m-9406NN), düzeltilemeyene not aç (tavan yok: origin/gezi-dokum-2912 arac/not_ac.py), kendi notunu çöz, Antigravity denetlesin.
+4. TDV: tek deneme, robot doğrulaması/403 çıkarsa bırak. İzin penceresi onaylama. main, kapı, koşu, silme yok. VERITABANI-GECISI-ANALIZ-2112.md dosyasına dokunma.
+5. Her 40 maddede it; genel koordinatöre (MACAIR 27 ARALIK-B) ≤4 satır rapor.
 # 30.12.2026 02:45 DURUM / DEVAM NOTU (genel koordinator)
 Kullanim %42 (21 sa kaldi). Kosu yok, kapi yok (Persembe 00:00). TEK ISTISNA bekliyor: donma-3012 (ef2eb7f9f; js/d_katman.js, js/cakisma_hizli.js) erken yayin onayi Emre ye soruldu 02:42, cevap yok; onaysiz yayinlanmaz.
 Mac te suren: gezi-kuzey (Rusya-Lehistan-Avusturya-Venedik-Macaristan), gezi-iran2 (Iran+Memluk kronolojisi), teyit-avrupa 2. tur, gezi-d son kaynak kontrolu, atlama-hizi (1453->2000), Opus (motor-pencere ince ayar + 33 not; yerel sunucu 8941).
