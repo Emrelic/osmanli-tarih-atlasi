@@ -1,11 +1,23 @@
 # birlesik10-3112: ceviri isteyen maddeler ve kunyeler, 56d8f5715 ile metin (ilk listeye EK) karsilastirmasi (denetle/ceviri kosturulmadi)
 # kimlik	ne	t	dosya	baslik
+m-008511	d	1354-08-01	olaylar_ek.js	Ankara'nın alınışı
+m-008843	d+gun	1383-03-06	olaylar_ek.js	Sofya'nın fethi
+m-009302	d+gun	1414-03-23	olaylar_ek5.js	İzmir'in Aydınoğlu Cüneyd Bey'den alınışı
+m-009419	yer	1425-06-01	olaylar_ek.js	Batı Anadolu beyliklerinin yeniden ilhakı: Menteşe ve Aydın
+m-009423	yer	1426-01-01	olaylar_ek11.js	Cüneyd Bey ve ailesinin idamı — Aydınoğulları Beyliği'nin sonu
+m-010679	d+gun	1520-01-01	kronoloji_cok_cezayir.js	Kostantîne Hasan Ağa tarafından zaptedildi
+m-010693	d+gun	1519-11-03	olaylar_ek5.js	Cezayir'in Osmanlı Devleti'ne bağlanması
+m-010943	yer	1534-09-22	olaylar_ek5.js	Barbaros'un Tunus'u fethi
+m-011023	gun	1538-09-21	olaylar_ek5.js	Boğdan Seferi ve Bucak (Bender) bölgesinin ilhakı
+m-014258	b+d+gun	1795-04-01	olaylar_ek6.js	Kuveyt’te Sabah ailesinin Osmanlı kaymakamlığı
 m-015965	d+gun	1871-08-14	olaylar_ek5.js	Asîr'in doğrudan idareye alınması
+m-016011	d+gun	1872-04-25	olaylar_ek5.js	San'a'nın alınışı: Yemen'de Osmanlı otoritesinin yeniden kurulması
 m-016132	d	1877-08-23	olaylar_ek10.js	Lofça Rus ordusunca işgal edildi
 m-016141	gun	1878-01-04	olaylar_ek5.js	Sofya'nın Rus kuvvetlerince işgali
 m-016147	yer	1878-03-03	olaylar_ek5.js	Ayastefanos Antlaşması: Büyük Bulgaristan tasarısı
 m-016159	d+yer	1878-07-13	olaylar_ek5.js	Kars, Ardahan ve Batum Rusya'ya bırakıldı — elviye-i selâse
 m-016836	d	1912-07-17	olaylar_ek6.js	Nikarya'nın bağımsızlık ilanı
+m-017357	yer	1918-10-30	olaylar.js	Mondros Mütarekesi
 m-930206	b+d+gun	1944-10-24	olaylar_ek6.js	Britanya birlikleri 's-Hertogenbosch'a girdi
 m-930208	gun	1914-09-02	olaylar_ek6.js	Laon Alman işgaline girdi
 m-930210	d	1918-10-17	olaylar_ek6.js	Lille ve Laon Alman işgalinden kurtuldu
@@ -17,10 +29,20 @@ m-944010	YENI	1356-01-01	kronoloji_sinir_komsu.js	II. Nikeforos Tesalya’yı al
 m-944011	YENI	1359-01-01	kronoloji_sinir_komsu.js	Simeon Uroş Tırhala’da imparator olarak karşılandı
 m-944012	YENI	1373-01-01	kronoloji_sinir_komsu.js	Yuannis Uroş keşiş oldu; Tesalya Aleksios Angelos’a kaldı
 m-944013	YENI	1382-01-01	kronoloji_sinir_komsu.js	Tesalya beyi Bizans’ın üstünlüğünü tanıdı
+m-944014	YENI	1458-06-04	olaylar_ek5.js	Atina’yı bırakan Franco Acciaiuoli’ye İstefe ve Livadya verildi
 m-949815	d+gun	1770-11-01	kronoloji_sinir_maddesiz3012.js	Ruslar İbrail'i aldı
 m-949830	YENI	1769-11-16	kronoloji_sinir_maddesiz3012.js	Ruslar Bükreş'i bastı
 m-949831	YENI	1770-11-25	kronoloji_sinir_maddesiz3012.js	Ruslar Bükreş'e yeniden girdi
 m-950101	d	1877-07-07	olaylar_ek10.js	Tırnova'nın Rus kuvvetlerince işgali
+m-957011	YENI	1356-01-05	olaylar_ek5.js	Sivrihisar Osmanlı idaresine girdi
+m-957012	YENI	1362-03-01	olaylar_ek5.js	Karamanoğulları Sivrihisar’ı aldı
+m-957013	YENI	1363-03-21	olaylar_ek5.js	I. Murad Sivrihisar’ı geri aldı
+m-957014	YENI	1872-10-07	olaylar_ek5.js	Osmanlı askeri Taiz Kalesi’ne savaşmadan girdi
+m-957015	YENI	1371-09-26	olaylar_ek5.js	Serez ile Vardar arasındaki Sırp beyi Bogdan Osmanlı’ya tâbi oldu
+m-957016	YENI	1521-01-01	olaylar_ek5.js	Barbaros Hayreddin Kolo’yu (Collo) aldı
+m-957017	YENI	1522-01-01	olaylar_ek5.js	Barbaros Hayreddin Annaba’yı aldı
+m-957018	YENI	1423-01-01	olaylar_ek5.js	II. Murad Tire’yi yeniden Osmanlı idaresine aldı
+m-957019	YENI	1534-04-06	olaylar_ek5.js	Kabiliye Osmanlı toprağı oldu
 m-958001	YENI	1878-01-11	olaylar_ek10.js	Niş’in Sırp ordusuna teslimi
 m-958002	YENI	1877-12-28	olaylar_ek10.js	Şehirköy (Pirot), Leskofça ve Ürküp Sırpların eline geçti
 m-958003	YENI	1877-07-18	olaylar_ek10.js	Kuzey Dobruca’nın Rus işgali
