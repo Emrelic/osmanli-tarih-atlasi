@@ -6331,7 +6331,7 @@ window.DEVLETLER = [
     { kimlik:"m-020864", odak_yer:["Tırgan (Traghan)"], t:"0800-01-01", tur:"kurulus", b:"Kanem Krallığı, Çad Gölü'nün kuzeydoğusunda kuruldu" },
     { kimlik:"m-022110", odak_yer:["Tırgan (Traghan)"], t:"1075-01-01", tur:"hukumdar", b:"Hanedan İslâmiyet'i kabul etti" },
     { kimlik:"m-025335", odak_yer:["Tırgan (Traghan)"], t:"1571-01-01", tur:"hukumdar", b:"İdris Alooma döneminde imparatorluk zirvesine ulaştı, başkent Ngazargamu'ya taşındı" },
-    { kimlik:"m-028715", odak_yer:["Tırgan (Traghan)"], t:"1905-01-01", tur:"son", b:"Sömürge güçleri arasında bölünerek tarihî devlet tamamen sona erdi" }
+    { kimlik:"m-028715", odak_yer:["Kukava (Kukawa)"], t:"1905-01-01", tur:"son", b:"Sömürge güçleri arasında bölünerek tarihî devlet tamamen sona erdi" }
   ]
 },
 { id:"hausa-sehir-devletleri", ad:"Hausa Şehir Devletleri", tur:"devlet", bolge:"bati-afrika",
