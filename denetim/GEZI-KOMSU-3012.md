@@ -1,0 +1,23 @@
+# Komşu gezisi (Venedik, Habsburg, Macaristan-Habsburg 1526-1791) — 30.12.2026 EMRELİC
+
+Kareyi Sonnet alt ajanı tam boy, tek tek açtı; bulguyu Opus kaynaktan baktı. Kolaj yok.
+
+## Venedik 001-034 (bakılan 34)
+Düzeltildi:
+- 010 · Bar-Ülgün 1571-01-01 yer tutucu → **1571-08** (ay hassasiyeti; veri + kart).
+- 017 · Avlonya baskını → **6 Ağustos 1638** (Dipratu, NEC Yearbook 2018-19). Tazminat: Dipratu 250.000 zecchini, TDV 30.000 duka; tek karşı tanık, TDV kaldı (kartta beyan).
+
+Gerçek çıkmadı:
+- 020 · 13 Mayıs 1654 doğru (Bostan, Tarih Dergisi 71, 2020, s.224).
+
+Ege-Venedik adaları (veri değiştirilmedi; deniz-komsu-3012'ye):
+- 004 · Bragadin kartında cümle bozuk ("eylülünden önce değil adaya, Magosa'ya ulaştı"); Girne doğusunda ince kırmızı şerit (şüpheli).
+- 006/008 · Lefkoşe kuşatmasının başlangıcı bir kartta 25, ötekinde 27 Temmuz; 1-2 Temmuz Limasol kalıcı fetih mi (şüpheli).
+- 012 · Başlıkta "İnebahtı zaferine rağmen" anakronik (kart 1 Ağustos, savaş 7 Ekim).
+- 013 · Metinde kaynak notu "(gün vermez)" okura görünüyor.
+- 018 · "yalnız Kandiye, Siteia, Grabusa, Spinalonga" listesinde Suda yok.
+- 024 · "Este dükü": Almerigo d'Este dük değil (şüpheli). İsfakiye çevresinde yapay sınır (boya, 027-032).
+- 031 · Okura görünen metinde iç kimlik "(m-012720)".
+- 032 · 27 Eylül 1669 karesinde madde yok.
+
+Açık (şüpheli, değiştirilmedi): 003 ve 028 kamera geniş; 030-032 ilgisiz gezi çizgileri (gezgin katmanı).
