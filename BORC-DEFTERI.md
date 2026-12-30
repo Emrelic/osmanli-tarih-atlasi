@@ -3420,3 +3420,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] BIRLESIK-T2-6: Şiraz 1729-12-01 diliminin kaynağı 1503'ü anlatıyor; yılı ya da yeri uymayan 374 `kaynak:` adayı tek tek okunmadı.
 - [ ] BIRLESIK-T2-7: Tanis ve Feremâ'nın 1798-1801 kendi giriş/boşaltma günleri aranmadı (gün komşudan). Ternopil Rus işgali yalnız ay (Ağustos 1914).
 - [ ] BIRLESIK-T2-8: Çeviri bekleyen 135 madde (kimlikler raporda).
+## B-GEZI-DOGU-ASYA-3012 — Japonya, Kore, Çin, Moğolistan, Tibet harita gezisi (dal `gezi-dogu-asya-3012`, 30.12.2026)
+
+- [ ] B-GEZI-DOGU-ASYA-3012-1: daldaki yeni nokta ve dönem düzeltmeleri koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. odak_yer ve madde günü değişiklikleri için birleştirmede `paketle.py yenile` + `surum_damgala.py` gerekir (bu dalda koşturulmadı); denetle koşturulmadı.
+- [ ] B-GEZI-DOGU-ASYA-3012-2: `kur:` tarihinden önce dönemi olmayan noktalar haritada delik açıyor (MOTOR_KUR_DEVIR kapalı; notlar #701, #703, #706). Motor kararı ya da zincirlerin geriye uzatılması gerekir.
+- [ ] B-GEZI-DOGU-ASYA-3012-3: kaynak bekleyen notlar #700, #702, #704, #705, #707, #708 (akademik kaynak okunmadı).
