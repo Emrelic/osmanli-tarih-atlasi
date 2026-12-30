@@ -23263,7 +23263,6 @@ window.DEVLETLER = [
   ozet:"Tutuş'un ölümü sonrasında Urfa'yı elinde tutan Ermeni kuropalat Toros'un kısa ömürlü beyliği; 1098'de Baudouin'in gelişiyle Toros öldürüldü ve Urfa Haçlı Kontluğu kuruldu.",
   kaynak:"TDV: sanliurfa (ŞANLIURFA) · T5-1000-A-1016",
   kronoloji:[
-    { kimlik:"m-022252", odak_yer:["Urfa"], t:"1095-01-01", tur:"kurulus", b:"Urfa Ermeni Toros'un hâkimiyetinde (488/1095'ten itibaren)", kaynak:"TDV: sanliurfa" },
     { kimlik:"m-022282", odak_yer:["Urfa"], t:"1098-03-10", tur:"son", b:"Toros öldürüldü; Baudouin Urfa'ya hâkim olup Haçlı Kontluğu'nu kurdu", kaynak:"TDV: sanliurfa", gun:"10 Mart 1098" },
   ] },
 { id:"zengi-cizre", ad:"Zengîler (Cezîre-i İbn Ömer / Cizre kolu)", tur:"atabeglik", bolge:"mezopotamya",
