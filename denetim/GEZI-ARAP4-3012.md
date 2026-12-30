@@ -41,3 +41,9 @@ Araç: arac/gezi_goruntu.mjs (odak kurulamayan devlette her maddede bütün list
 - DÜZELTİLDİ: Mehdiye 1550 (15 Eylül en geç sınır) - 1554 ispanya, 1554'ten Osmanlı (Baskins 2017, okundu); m-011178 güne çekildi, yeni m-943178. Sonuç ilk tam koşuda görünür (1228 sonrası).
 - DOĞRULANAMADI (haritada hafsi kalıyor): 1329 Tunus'un Abdülvâdî işgali; 1357 Merînî hâkimiyeti; 1550 Cerbe işgali; 1551 Sûs/Manastır/Kayrevan'ın Trablusgarp'a bağlanması (m-011191).
 - 1534-1574 Kartaca/Tunus düzeltmesi canlıda henüz yok.
+
+## tunus-krallik 8/8, tunus 4/4, cezayir-gpra 4/5
+Harita-metin uyuşuyor. GPRA 1962-08-02 maddesi canlıda yok ("MADDE YOK"). 1962-07-03 maddesinde harita henüz Fransız (veri 07-05).
+
+## Kalanlar (bu turda bakılmadı)
+cezayir 7 (kareler yükleme ekranı, HATA ODAK_AYARLA; yeniden çekilmeli), italyan-libya, libya-* (çekim yükte takıldı), Fas, Suriye, Lübnan, Irak, Ürdün, Filistin/İsrail, Hicaz, Necid/Suudi, Yemen, Umman, Kuveyt, Körfez, Sudan.
