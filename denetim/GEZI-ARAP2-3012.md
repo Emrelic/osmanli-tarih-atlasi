@@ -11,3 +11,8 @@
 
 - tunus-ocagi 4-62, cezayir-ocagi 45, trablusgarp-ocagi 45, misir-eyaleti 32, cezayir-fransiz 32, yemen-zeydi 30, tunus-beyligi-fransiz 16, hicaz-kralligi 16, turk-misir-sudani 12 ve öteki Arap künyeleri.
 - Bakıldı defteri bu makinede: ~/.atlas-gezi-madde-tunus-ocagi.bakilan.txt (3 madde).
+
+## LAB denemesi (30.12.2026 07:05-07:12, dal gezi-arap3-3012)
+
+- tunus-ocagi 4'ten başlatıldı; ilk kare gelmeden boş RAM 2,8 GB'tan 0,4 GB'a indi (LAB sınırı 1 GB). Koşu durduruldu, kare yok, bakılan yok.
+  Durunca boş RAM 2,6 GB. LAB'da (7,9 GB toplam) bu gezi açılamıyor; 4 GB+ boş RAM'li makine gerekir.
