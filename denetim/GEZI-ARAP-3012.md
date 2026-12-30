@@ -24,3 +24,8 @@
 ## misir-kavalali 61-80 (1840-11-27 .. 1872-01-01)
 
 - Yeni kusur görülmedi; Halîl boşluğu (#682) sürüyor.
+
+## misir-kavalali 81-100 (1874-01-01 .. 1914-12-18) — künye tamamlandı (100/100)
+
+- AÇIK (yeni not): 1914-12-18 sonrası Mısır içinde işgal taramasız yamalar (canlı sitede doğrulandı; veride 65 noktanın hepsinde isg: var).
+- Gözlem: 1899-01-19 Kondominyum iki ayrı maddeyle yazılmış (#1, #2); 1914-12-18 himaye de iki madde. Silinmedi.
