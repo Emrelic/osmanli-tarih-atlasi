@@ -33,6 +33,8 @@ Yalnız metni açılıp okunan kaynak kullanıldı (tek istisna Ürgüp, aşağ�
 | 1709 Kandehar | 21 Nisan için okunan akademik kaynak yok (devletler.js'teki madde «standart akademik kaynak» der) |
 | 1739 Taganrog | BULGU: Belgrad md. 3 (BOA metni, Kurtaran, Belleten) Azak bölgesini iki devletin tasarrufundan çıkarır, «Taygan kalesi dahi bina olunmaya» der; atlas Taganrog ve Azak'ı 1739'dan Rusya gösterir, TDV azak «terk» der. Taganrog'un 1739-1774 sahibi için karar (boşluk mu) gerekiyor; Küçük Kaynarca art. 20 Azak ve kazasını Rusya'ya verir |
 
+**Ek (30.12.2026, KASA):** 1739 Azak ve Taganrog karara bağlandı: boş ara bölge (`__BOSLUK__`) 1739-09-18 → 1769-03 (Azak) / 1769-04 (Taganrog); maddeler m-943210, m-943211 (bkz. CELISKI-DEFTERI Ç-KASA-3012-AZAK).
+
 ## Borç
 - Drivasto 1393-1395 Osmanlı dilimi (Premović) kayıtta yok.
 - Bar: Despot'un kenti Venedik'ten geri alış günü (Vikipedi «Kasım 1421», okunmadı).

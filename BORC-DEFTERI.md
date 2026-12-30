@@ -3491,3 +3491,16 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-GEZI-HINDISTAN-3012-2: #714, #715, #718, #721, #722 dalda çözüldü (30.12.2026). KALAN: Bihar 1526-1540 künyesiz (MOTOR LİSTESİ); Las Bela'nın katılım günü okunmuş akademik metinde yok (Mart 1948, ay); Afganistan adının 1987, 1992 ve 1996 dönümleri okunmadı.
 - [ ] B-GEZI-HINDISTAN-3012-3: Nepal dilimleri beyanlı yaklaşıklık: 1795 en geç yıl; 1816 Sugauli'nin etek arazisine geçici etkisi ve batı Terai'nin 1816 öncesi işlenmedi; Bhairawa hâlâ 1923 öncesi dilimsiz (kaynak okunmadı).
 - [ ] B-GEZI-HINDISTAN-3012-4 (küçük, düzeltilmedi): Bangalore 1686-1687 Bîcâpur (Bîcâpur'un düşüşünden sonra) · Ecmîr 1818-06-25'e dek Maratha (konfederasyon sonu 06-03) · 1947-08-14 «Pakistan ayrıldı» maddesinde harita 08-15'e dek Britanya Hindistanı gösteriyor.
+
+## B-KASA-3012-KARARSIZ — kararsız 9 gün ve Azak kalanları (dal `uyumsuz-3012`, 30.12.2026; veriye dokunulmadı)
+
+- [ ] 1325 Moskova (Kostroma, Vladimir ve ötekiler): metropolitlik taşınması toprak devri değil; yer yer knezlik zinciri kaynağı gerekir.
+- [ ] 1382 Derbend: İbrahim'in Şirvanşah oluşu okundu (Magaramov 2009); Derbend'in o gün Altın Orda'dan el değiştirdiğini veren kaynak yok; bigenc 401.
+- [ ] 1385 Erzurum: 1381-1385 boşluğu ve 1385 ucu karara yetmiyor; Yücel (Belleten 140) açılamadı.
+- [ ] 1399 Samsat: Samsat'ı adıyla anan kaynak yok.
+- [ ] 1402 Malatya: Dulkadir → Memlûk devrinin yılı okunmadı.
+- [ ] 1403 Erzurum: Timurlu → Mutahharten devrinin günü/olayı okunmadı.
+- [ ] 1406 Gence: Gence'yi anan kaynak yok.
+- [ ] 1515 Haseke: kaynak yok; boşluk komşu günlerinden türemiş (son Safevî birlikleri 1516).
+- [ ] 1709 Kandehar: 21 Nisan için okunan akademik kaynak yok.
+- [ ] Azak/Taganrog 1769: günler yok (ay hassasiyeti). Çeviri yenilenecek: m-013538, m-013466, kronoloji_kirim 1696 Azak maddesi; yeni m-943210, m-943211. denetle koşturulmadı; haritada bir sonraki ilk tam koşuda görünür (koşu 1228'e yetişmedi).
