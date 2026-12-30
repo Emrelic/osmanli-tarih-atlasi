@@ -1984,6 +1984,7 @@ if (document.readyState === "loading") {
   var _dEskiGuncelle = window.guncelle;
   window.guncelle = function () {
     var r = _dEskiGuncelle.apply(this, arguments);
+    if (typeof _atlama !== "undefined" && _atlama && _atlama.adim < 3) return r;   // HIZ-3012: kapı kendisi kurar
     if (typeof haritaHazir !== "undefined" && haritaHazir && typeof suanki !== "undefined") {
       _dSinirGuncelle(suanki);
       _dYaslaPlanla(suanki);

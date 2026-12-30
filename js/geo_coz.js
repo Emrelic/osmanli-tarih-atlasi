@@ -403,7 +403,7 @@
                      (PD.devlet.m || PD.donem.m));
   if (!PARCA_KIP) { PD.devlet.m = null; PD.donem.m = null; PD.dolgu.m = null; }
   var pDurum = {};          // ad → 0 inmekte · 1 indi
-  var pKuyruk = [], pUcta = 0, P_ESZAMAN = 4;
+  var pKuyruk = [], pUcta = 0, P_ESZAMAN = 6;
   var pSayfaHazir = false, pBekleyenYil = null, pSonYil = null;
   // Ölçüm (tarayıcı sınavı ve teşhis için; arayüz metni DEĞİL):
   kok.__PARCA_OLCUM = { istenen: 0, inen: 0, bayt: 0, hata: 0, ms: 0, kip: PARCA_KIP };
@@ -543,9 +543,11 @@
     return H.m;
   };
   // Teşhis: o yıl için GEREKEN parçaların hepsi indi mi?
-  kok.parcaHazirMi = function (yil) {
+  // `dolgu`: açık dolgu katmanının dilimleri de sorulur (HIZ-3012 atlama kapısı).
+  kok.parcaHazirMi = function (yil, dolgu) {
     if (!PARCA_KIP) return true;
     var hepsi = pGerekenler(PD.devlet, yil).concat(pGerekenler(PD.donem, yil));
+    if (dolgu && PD.dolgu) hepsi = hepsi.concat(pGerekenler(PD.dolgu, yil));
     for (var i = 0; i < hepsi.length; i++) if (pDurum[hepsi[i].ad] !== 1) return false;
     return true;
   };

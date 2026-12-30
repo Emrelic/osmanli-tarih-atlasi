@@ -932,6 +932,10 @@ devletler2.forEach(function (s) {
 // tazelenir. ÖLÇÜLDÜ: 4.186 dönemin hepsini yeniden kurmak 16 ms — yani bu
 // yeniden kurma bedava sayılır, tembel HESAP yapmaya gerek yoktur (o yol
 // ölçülüp REDDEDİLDİ, kazancı 16 ms'ti).
+var _govdeTamGun = null, _donemTamGun = null;  // kancanın o yılın BÜTÜN dilimleriyle kurduğu gün
+function _parcaTam() {
+  return typeof window.parcaHazirMi === "function" && window.parcaHazirMi(idxTarih(suanki).y);
+}
 window.__govdeYenile = function () {
   if (_atlamaErtele("__govdeYenile")) return false;
   var yeni = window.DEVLET_PARCALAR;
@@ -946,7 +950,10 @@ window.__govdeYenile = function () {
   // 🔴 İmza yalnız "hangi dönem etkin"i özetler, geometriyi DEĞİL: aynı günde
   // eksik halkalar sonradan gelirse `devletGuncelle` "değişmedi" sayıp ÇİZMEZDİ
   // (zaman dilimli parça kipinde her yeni tarihte olur). Sıfırla ⇒ yeniden çiz.
+  if (_govdeTamGun === suanki) { _farkKirpYenile(); return false; }   // HIZ-3012: bu gün tam çizili, inen dilim komşu yılın
   devletImza = null;
+  _govdeTamGun = _parcaTam() ? suanki : null;
+  if (_atlamaBekliyor()) return false;         // harita kurulumu bekliyor, bir kez kurulacak
   _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __govdeYenile: guncelle() attı:", e);
@@ -980,7 +987,10 @@ window.__donemYenile = function () {
       if (k.h[j]) k.h[j].g = parcaCoz(hb.g, PARCALAR, PARCA_HALKA);
     });
   });
+  if (_donemTamGun === suanki) { _farkKirpYenile(); return false; }   // HIZ-3012: bkz. __govdeYenile
   if (typeof aktifDonem !== "undefined" && aktifDonem >= 0) aktifDonem = -1;
+  _donemTamGun = _parcaTam() ? suanki : null;
+  if (_atlamaBekliyor()) return false;
   _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __donemYenile: guncelle() attı:", e);
@@ -1753,7 +1763,7 @@ function _etiketYalin(ad) {
 }
 
 function devletGuncelle(t) {
-  if (!haritaHazir) return;
+  if (!haritaHazir || _atlamaBekliyor()) return;
   var fs = [], et = [], imza = "";
   devletler2.forEach(function (s) {
     for (var i = 0; i < s.dnm.length; i++) {
@@ -2069,6 +2079,7 @@ function _kenarVeri(ad, bitis) {
 }
 function kenarHesapla() {
   kenarZaman = null;
+  if (_atlama && _atlama.yavas && _atlama.gizli.devlet) return;   // renk açılınca `_atlamaBak` yeniden ister
   var bitis = Date.now() + KENAR_DILIM_MS;
   for (var i = 0; i < KENAR_KAYNAK.length; i++) {
     var ad = KENAR_KAYNAK[i], kaynak = harita.getSource(ad + "-kenar");
@@ -2084,120 +2095,123 @@ function kenarHesapla() {
   }
 }
 // ═══════════════════════════════════════════════════════════════════════
-// ATLAMA KAPISI (HIZ-3012) — uzak bir yıla atlanınca bütün sınır katmanları TEK KAREDE değişir
+// ATLAMA KAPISI (HIZ-3012) — uzak bir yıla atlanınca eski çağ HEMEN söner, yenisi birlikte açılır
 // ═══════════════════════════════════════════════════════════════════════
 // Her kaynağın karosu işçiden ayrı anda döner: yeni renk eski çağın çizgisi ve deliğiyle 1-3 sn
-// birlikte duruyordu (çizgi, `kenarHesapla` birleşimi bitince en son gelir). Kapı açılana kadar
-// gelen karolar TUTULUR (ekranda eski harita bütün kalır, yalnız adları gizlenir), sonra hepsi
-// birlikte takılır. Küçük adım, oynatma, sürükleme ve göz kırpma kapıdan GEÇMEZ.
+// (dilimler inmemişse ~10 sn) birlikte duruyordu. Atlamada üç adım:
+//   0  devlet rengi, çizgi ve adlar söner (zemin kalır), ince ilerleme çizgisi yanar; tarayıcı bu
+//      kareyi ÇİZDİKTEN sonra ve yılın gövde dilimleri inince harita bir KEZ kurulur
+//   1  YALNIZ renk kaynakları yazılır; ana iş parçacığı boşalır ki karolar beklemesin
+//   2  şehir/savaş/sefer işaretleri ve panel   3  belgeli hatlar (d_katman)
+// Renkler hazır olunca açılır; işaret ve çizgi o an hazırsa AYNI karede, değilse arkadan gelir.
+// Küçük adım, oynatma, sürükleme ve göz kırpma kapıdan GEÇMEZ. `visibility`ye dokunulmaz: katman
+// seçici, kenar ve yaslama onu okuyor; gizleme yalnız çizim anındadır (`painter.renderLayer`).
 var ATLAMA_YIL = 5;             // bundan kısa adımda kapı yok
-var ATLAMA_KENAR_MS = 600;      // renkler hazırken çizginin birleşimi en çok bu kadar beklenir
-var ATLAMA_PARCA_MS = 2500;     // inmemiş gövde dilimi en çok bu kadar beklenir (sonrası geldikçe çizilir)
-var ATLAMA_TAVAN_MS = 8000;     // ne olursa olsun açılır
-var ATLAMA_KAYNAK = ["devlet", "osmanli", "vassal", "himaye", "imparatorluk", "serbest", "bolge",
-  "dolgu", "himaye-hat", "paylasim-hat", "vassal-ic", "isgal", "isyan", "devir", "d-sinir-hat",
-  "hukuki-sinir-dolgu", "hukuki-sinir-hat", "hukuki-sinir-nokta", "rotus", "rotus-cizim",
-  "seferler", "koridor-yol", "koridor-kenar", "koridor-dugum"];
-var ATLAMA_CIZGI = ["devlet-kenar", "osmanli-kenar", "imparatorluk-kenar"];
-var _atlama = null;             // { bas, yil, karo: Map(karo → tutulan), ucan: { kaynak: sayı }, renkHazir }
-function _atlamaSar(ad) {
-  var k = harita.getSource(ad);
-  if (!k || k._atlamaSarili || !k.loadTile || !k.unloadTile) return;
-  k._atlamaSarili = true;
-  var yukle = k.loadTile, birak = k.unloadTile;
-  k.loadTile = function (karo) {
-    var a = _atlama;
-    if (!a) return yukle.apply(this, arguments);
-    var o = a.karo.get(karo);
-    if (!o) {
-      a.karo.set(karo, o = { bosalt: false, veri: null });
-      karo.unloadVectorData = function () { o.bosalt = true; };
-      karo.loadVectorData = function () { o.veri = arguments; };
-    }
-    a.ucan[ad] = (a.ucan[ad] || 0) + 1;
-    var bas = a.bas;
-    function bitti() { a.ucan[ad]--; if (o.veri && a.bas === bas) a.geldi[ad] = 1; }
-    var soz = yukle.apply(this, arguments);
-    Promise.resolve(soz).then(bitti, bitti);
-    return soz;
+var ATLAMA_KENAR_MS = 250;      // renkler hazırken çizgi en çok bu kadar beklenir
+var ATLAMA_PARCA_MS = 20000;    // inmeyen dilim (ağ hatası) haritayı sonsuza dek bekletmesin
+var ATLAMA_TAVAN_MS = 30000;
+var ATLAMA_YAVAS_MS = 200;      // renk adımı bundan uzun sürdüyse cihaz yavaştır
+var ATLAMA_RENK = ["devlet", "osmanli", "vassal", "himaye", "imparatorluk", "serbest", "bolge",
+  "dolgu", "isgal", "isyan", "devir", "rotus"];
+var ATLAMA_CIZGI = ["devlet-kenar", "osmanli-kenar", "imparatorluk-kenar", "himaye-hat",
+  "paylasim-hat", "vassal-ic", "d-sinir-hat", "hukuki-sinir-dolgu", "hukuki-sinir-hat",
+  "hukuki-sinir-nokta", "rotus-cizim", "seferler", "koridor-yol", "koridor-kenar", "koridor-dugum"];
+var _atlama = null;             // { bas, yil, adim, gizli: { kaynak: 1 }, renkHazir, borc }
+function _atlamaBoyaciSar() {
+  var b = harita.painter;
+  if (!b || typeof b.renderLayer !== "function") return false;
+  if (b._atlamaSarili) return true;
+  var ciz = b.renderLayer;
+  b.renderLayer = function (r, k, katman) {
+    if (_atlama && katman && _atlama.gizli[katman.source]) return;
+    return ciz.apply(this, arguments);
   };
-  k.unloadTile = function (karo) {
-    var o = _atlama && _atlama.karo.get(karo);
-    if (o) { _atlama.karo.delete(karo); delete karo.unloadVectorData; delete karo.loadVectorData; }
-    return birak.apply(this, arguments);
-  };
+  return (b._atlamaSarili = true);
 }
 function atlamaBasla(once, simdi) {
   if (!haritaHazir || _kirpmaKilitli || _kaySurukleniyor || zamanlayici || document.hidden) return;
-  if (!(Math.abs(simdi - once) >= ATLAMA_YIL * 365)) return;
-  ATLAMA_KAYNAK.concat(ATLAMA_CIZGI).forEach(_atlamaSar);
-  if (!_atlama) {
-    _atlama = { karo: new Map(), ucan: {}, geldi: {}, borc: {} };
-    _atlama.saat = setInterval(_atlamaBak, 30);
-    harita.getContainer().classList.add("atlamada");
-  }
-  _atlama.bas = performance.now();
-  _atlama.yil = idxTarih(simdi).y;
-  _atlama.renkHazir = _atlama.parcaHazir = 0;
-  _atlama.geldi = {};
-  // Çizgi birleşimi gecikirse kapı çizgisiz açılsın, eski çağın çizgisiyle değil.
-  ATLAMA_CIZGI.forEach(function (ad) {
-    var k = harita.getSource(ad);
-    if (k) { k._kenarImza = null; k.setData(bosVeri()); }
-  });
-  var hh = harita.getSource("himaye-hat");         // o da `kenarHesapla` sonunda yazılır
-  if (hh) { _himayeImza = null; hh.setData(bosVeri()); }
-  kenarIste();
+  if (!(Math.abs(simdi - once) >= ATLAMA_YIL * 365) || !_atlamaBoyaciSar()) return;
+  var a = _atlama || (_atlama = { saat: setInterval(_atlamaBak, 30) });
+  a.bas = performance.now(); a.yil = idxTarih(simdi).y; a.adim = 0; a.cizildi = false;
+  a.renkHazir = a.parcaHazir = 0; a.yavas = false; a.gizli = {}; a.borc = {};
+  ATLAMA_RENK.concat(ATLAMA_CIZGI).forEach(function (ad) { a.gizli[ad] = 1; });
+  harita.getContainer().classList.add("atlamada");
+  harita.triggerRepaint();
+  requestAnimationFrame(function () { setTimeout(function () { a.cizildi = true; _atlamaBak(); }, 0); });
 }
-// Kapı kapalıyken inen HER dilim bütün haritayı baştan kurdurmasın (soğuk yüklemede dilim başına
-// ~1 sn): yılın dilimleri tamamlanınca ya da süre dolunca bir kez kurulur.
+// 0. adımda harita kurulmaz (kurulum `_atlamaKur`da bir kez yapılır).
+function _atlamaBekliyor() { return !!_atlama && _atlama.adim === 0; }
+function _atlamaRenkAdimi() { return !!_atlama && _atlama.adim === 1; }
+// 1. adımda inen KOMŞU dilim gövdeleri baştan yazıp karoları sıfırlamasın: açılınca kurulur.
 function _atlamaErtele(kanca) {
-  var a = _atlama;
-  if (!a) return false;
-  if (window.parcaHazirMi(a.yil) || performance.now() - a.bas >= ATLAMA_PARCA_MS) {
-    delete a.borc[kanca];
-    return false;
-  }
-  a.borc[kanca] = 1;
+  if (!_atlama || !_atlama.adim) return false;
+  _atlama.borc[kanca] = 1;
   return true;
 }
 function _atlamaBak() {
-  var a = _atlama, t = performance.now(), gec = t - a.bas >= ATLAMA_PARCA_MS;
-  // Süre dolunca kaynağın ilk yeni karosu yeter: ardı gelen yazımlar kapıyı kapalı tutmasın.
-  function hazir(ad) {
-    var k = harita.getSource(ad);
-    return !k || (!a.ucan[ad] && k.loaded()) || (gec && a.geldi[ad]);
+  var a = _atlama, t = performance.now();
+  if (!a || !a.cizildi) return;
+  if (a.adim === 0) {
+    var indi = typeof window.parcaHazirMi !== "function" || window.parcaHazirMi(a.yil, true);
+    // Dilim inince gövdeleri kuran kanca 30 ms sonra koşar; zaten inmişse beklenmez.
+    if (!indi) { a.bekledi = true; if (t - a.bas < ATLAMA_PARCA_MS) return; }
+    else if (a.bekledi) { a.bekledi = false; a.parcaHazir = t; return; }
+    if (indi && a.parcaHazir && t - a.parcaHazir < 60) return;
+    a.adim = 1;
+    ATLAMA_CIZGI.slice(0, 3).forEach(function (ad) {       // eski çağın kenarı ve himaye hattı
+      var k = harita.getSource(ad);
+      if (k) { k._kenarImza = null; k.setData(bosVeri()); }
+    });
+    var hh = harita.getSource("himaye-hat");
+    if (hh) { _himayeImza = null; hh.setData(bosVeri()); }
+    kenarIste();
+    _atlamaKos(window.guncelle);
+    a.yavas = performance.now() - t > ATLAMA_YAVAS_MS;
+    return;
   }
-  if (t - a.bas < ATLAMA_TAVAN_MS) {
-    // Dilim inince kanca 30 ms sonra yeniden çizer: "indi"den sonra o çizim de beklenir.
-    var indi = typeof window.parcaHazirMi !== "function" || window.parcaHazirMi(a.yil);
-    if (!indi) a.parcaHazir = 0; else if (!a.parcaHazir) a.parcaHazir = t;
-    var borc = Object.keys(a.borc);
-    if (borc.length && (indi || gec)) {
-      borc.forEach(function (kanca) { window[kanca](); });
-      a.parcaHazir = 0;
-      return;
-    }
-    if (!(a.parcaHazir && t - a.parcaHazir > 60) && !gec) return;
-    if (!ATLAMA_KAYNAK.every(hazir)) { a.renkHazir = 0; return; }
-    if (!a.renkHazir) a.renkHazir = t;
-    if ((kenarZaman !== null || !ATLAMA_CIZGI.every(hazir)) && t - a.renkHazir < ATLAMA_KENAR_MS) return;
+  function hazir(ad) { return !harita.getSource(ad) || harita.isSourceLoaded(ad); }
+  // Yavaş cihazda karo ile ana iş parçacığı arasındaki gidiş-geliş uzun işlerin arasında sıkışıyordu
+  // (4× yavaşlatmada renk 2 sn geç geliyordu): işaret, hat ve kenar birleşimi rengi BEKLER.
+  if (a.yavas && a.gizli.devlet && t - a.bas < ATLAMA_TAVAN_MS) {
+    if (ATLAMA_RENK.every(hazir)) { _atlamaRenkAc(); kenarIste(); }
+    return;
   }
-  _atlamaAc();
+  if (a.adim === 1) {
+    a.adim = 2;
+    _atlamaKos(window.guncelle);
+    if (_atlama && !a.gizli.devlet) harita.getContainer().classList.remove("atlamada");
+    return;
+  }
+  if (a.adim === 2) {
+    a.adim = 3;
+    _atlamaKos(function () {
+      if (typeof _dSinirGuncelle === "function") { _dSinirGuncelle(suanki); _dYaslaPlanla(suanki); }
+    });
+    return;
+  }
+  var tavan = t - a.bas >= ATLAMA_TAVAN_MS;
+  if (!a.renkHazir) {
+    if (!tavan && !ATLAMA_RENK.every(hazir)) return;
+    a.renkHazir = t;
+  }
+  var cizgi = kenarZaman === null && ATLAMA_CIZGI.every(hazir);
+  if (cizgi || tavan) { _atlamaAc(); return; }
+  if (a.gizli.devlet && t - a.renkHazir >= ATLAMA_KENAR_MS) _atlamaRenkAc();
+}
+// Adım arası boşlukta (30 ms'lik saat) gelen karolar işlenir; hata kapıyı kapalı bırakmaz.
+function _atlamaKos(is) { try { is(); } catch (e) { _atlamaAc(); throw e; } }
+function _atlamaRenkAc() {
+  ATLAMA_RENK.forEach(function (ad) { delete _atlama.gizli[ad]; });
+  if (_atlama.adim >= 2) harita.getContainer().classList.remove("atlamada");   // yeni adlar kuruldu
+  harita.redraw();                                         // adlarla aynı karede
 }
 function _atlamaAc() {
   var a = _atlama;
   _atlama = null;
   clearInterval(a.saat);
+  harita.getContainer().classList.remove("atlamada");
+  harita.redraw();
   Object.keys(a.borc).forEach(function (kanca) { window[kanca](); });
-  harita.getContainer().classList.remove("atlamada");   // önce: karo takılırken hata çıksa da adlar geri gelir
-  a.karo.forEach(function (o, karo) {
-    delete karo.unloadVectorData; delete karo.loadVectorData;
-    if (o.bosalt) karo.unloadVectorData();
-    if (o.veri) karo.loadVectorData.apply(karo, o.veri);
-  });
-  harita.fire("data", { dataType: "source" });      // karo listesi yenilensin
-  harita.redraw();                                  // adlarla aynı karede
 }
 
 // Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
@@ -2266,7 +2280,7 @@ function bVeriKapisi() {
 
 var dolguImza = null;
 function dolguGuncelle(t) {
-  if (!dolgular.length) return;
+  if (!dolgular.length || _atlamaBekliyor()) return;
   var acik = true;
   try {
     // Katman stil yüklenmeden önce yoktur; `getLayoutProperty` o hâlde konsola
@@ -9258,8 +9272,15 @@ var _kirpmaBorcu = false;
 function _haritaSakinlesince(is) {
   if (!harita || !haritaHazir || typeof harita.once !== "function") { is(); return; }
   var yapildi = false, zaman = null;
+  var ilk = performance.now();
   function calistir() {
     if (yapildi) return;
+    // HIZ-3012: uçuş, atlama kapısı kapalıyken başlamasın (yeni karolar uçuş bitene dek hazır olmaz).
+    if (_atlama && performance.now() - ilk < 4000) {
+      if (zaman) clearTimeout(zaman);
+      zaman = setTimeout(calistir, 60);
+      return;
+    }
     yapildi = true;
     if (zaman) { clearTimeout(zaman); zaman = null; }
     try { harita.off("idle", calistir); } catch (e) { /* zaten çözülmüş */ }
@@ -13072,6 +13093,8 @@ function guncelle() {
   kapsamSeridiGuncelle(suanki);
   if (ustbarTarih) ustbarTarih.textContent = zamanTarihYazi(suanki);
   if (ustbarYil) ustbarYil.textContent = idxTarih(suanki).y;
+  // HIZ-3012: uzak atlamanın 0. adımı — önce eski harita sönsün, kurulum bir kare sonra.
+  if (_atlamaBekliyor()) { panelGuncelle(); return; }
   var di = donemBul(suanki);
   // P84-ROTUS — Osmanlı dalı yalnız dönem değişince çizer; etkin rötuş kümesi
   // dönem ortasında değişirse dal ZORLA yeniden girilir. Rötuş yoksa imza
@@ -13217,6 +13240,7 @@ function guncelle() {
   // Ⓑ DOLGU — `devletGuncelle`nin hemen ARDINDAN, aynı desende (imza kapılı).
   // Katman kapalıyken maliyeti bir `if`tir (bkz. tanım).
   agirOlc("dolguGuncelle", function () { dolguGuncelle(suanki); });
+  if (_atlamaRenkAdimi()) return;            // HIZ-3012: işaret ve panel sonraki adımda
   // GÜVEN KUŞAKLARI (KITA 12 prototipi) — GUVEN_ODAK_DEVLET boşken fonksiyon
   // hemen çıkar (bkz. tanım, satır ~440), yani varsayılan durumda bu satırın
   // maliyeti bir `if` kadardır.
@@ -13286,7 +13310,9 @@ function guncelle() {
   //   (dokunulmasın). `sehir/savas/sefer/koridor/devir/isgal` hepsi harita
   //   katmanı, o yüzden yukarıda kaldı.
   if (_kirpmaKilitli) return;
-
+  panelGuncelle();
+}
+function panelGuncelle() {
   padisahGuncelle(suanki);
   olaylarGuncelle(suanki);
   tepeEtiketGuncelle();
