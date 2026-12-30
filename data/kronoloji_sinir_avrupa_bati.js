@@ -273,7 +273,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Fransa ile İspanya, 1659 Pireneler Antlaşması'ndan beri ayrıntılı olarak çizilmemiş sınırlarının batı kesimini Bayonne'da imzalanan antlaşmayla belirledi. Antlaşma Bidasoa nehrinde talvegi sınır yaptı ve Sülün Adası'nı iki devletin ortak egemenliğine bıraktı. Sınır maddeleri 1859'da uygulanmaya başladı; doğu kesimleri 1862 ve 1866 antlaşmalarıyla tamamlandı.",
   kaynak:"UNTS c.1142 No. 838 (Bayonne 1856, md. 9 ve 27) · J. Capdevila i Subirana, Historia del deslinde de la frontera hispano-francesa (IGN)" },
 
-{ kimlik:"m-015693","toprak":true,  odak_yer:["Fas"], t:"1860-04-26", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-ceuta",
+{ kimlik:"m-015693","toprak":true,  odak_yer:["Sebte (Ceuta)"], t:"1860-04-26", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-ceuta",
   b:"Wad-Ras Antlaşması — Ceuta'nın sınırı genişletildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
   d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; akademik bir rapora göre Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
@@ -328,7 +328,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"30 Aralık 1892'de imzalanan Ren düzenlemesi antlaşması, Avusturya-Macaristan ile İsviçre arasındaki sınırı Eski Ren'in ortasına bağladı. Nehrin yeni yataklara alınması sınırı taşımadı; Diepoldsau kesiminde sınırın yeni kanala uyarlanması Birinci Dünya Savaşı'ndan sonraya kaldı.",
   kaynak:"Avusturya Dışişleri Bakanlığı (BMEIA) Bern Büyükelçiliği antlaşma listesi" },
 
-{ kimlik:"m-016473","toprak":true,  odak_yer:["Fas"], t:"1894-03-05", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-melilla",
+{ kimlik:"m-016473","toprak":true,  odak_yer:["Melîle (Melilla)"], t:"1894-03-05", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-melilla",
   b:"Merakeş Sözleşmesi — Melilla sınırı ve tarafsız bölge", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
   d:"İspanya ile Fas, Melilla çevresindeki sınır ve tarafsız bölge düzenini Merakeş'te imzalanan sözleşmeyle bağladı. Hattın dayanağı 1859 Tetuan Sözleşmesi, 1862 Tanca demarkasyon akdi ve 1891 yeniden işaretleme akdidir; İspanya hükümeti bugünkü sınırı bu belgelerin tamamına dayandırıyor. 1894 sözleşmesinin hattı değiştirip değiştirmediği ölçülmedi.",

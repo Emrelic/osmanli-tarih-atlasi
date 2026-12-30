@@ -13561,7 +13561,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "İlk ayaklanmanın yılı alındı."
  },
- { "kimlik":"m-011337","toprak":true,  "odak_yer":["Lizbon"], 
+ { "kimlik":"m-011337","toprak":true,  "odak_yer":["Malé"], 
   "t": "1558-01-01",
   "b": "Portekiz Maldivleri işgal etti (965-981 / 1558-1573)",
   "tur": "isgal",
@@ -13583,7 +13583,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok; hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1558: kesişimin ilk günü 1558-01-01 alındı.",
   "ic_not_takvim": "Hicrî 965 yılı (1557-10-24 … 1558-10-13 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1558: kesişimin ilk günü 1558-01-01."
  },
- { "kimlik":"m-011572","toprak":true,  "odak_yer":["Lizbon"], 
+ { "kimlik":"m-011572","toprak":true,  "odak_yer":["Malé"], 
   "t": "1573-05-03",
   "b": "Portekizliler Maldivlerden çıkarıldı; Muhammed Takurufânu sultan ilân edildi",
   "tur": "toprak-kazanc",
