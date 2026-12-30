@@ -1280,6 +1280,14 @@ function _dSadelestir(h, tolKm) {              // Douglas–Peucker, yerel km iz
   }
   return h.filter(function (c, i) { return tut[i]; });
 }
+// Küçük eksklav halkası (Llivia, 14,6 km çevre) geniş şeridin toleransında sadeleşince
+// 2-3 köşeye çöker: içi kalmaz, şerit ya kurulamaz ya da iki yanı rastgele verir.
+// O genişlik atlanır; halkanın çevresini zaten dar genişlikler belirler.
+function _dHalkaCoktu(k, w) {
+  var h = k.hat, son = h[h.length - 1];
+  if (h.length < 4 || h[0][0] !== son[0] || h[0][1] !== son[1] || _dKapaliUlkeHalkasi(k)) return false;
+  return _dSadelestir(h, w * _D_SADE_ORAN).length < 4;
+}
 // MultiPolygon koordinatının kutusu [minx, miny, maxx, maxy] ve iki kutunun değmesi.
 function _dKutu(mp) {
   var k = [Infinity, Infinity, -Infinity, -Infinity];
@@ -1328,6 +1336,7 @@ function* _dSeritlerKumeAdim(kayitlar) {
     for (var ki = 0; ki < kayitlar.length; ki++) {
       var k = kayitlar[ki];
       if (wi > 0 && _D_SERIT_KM[wi - 1] >= _dSeritAzamiKm(k)) continue;   // C: hata payının ötesi
+      if (_dHalkaCoktu(k, w)) continue;        // küçük eksklav halkası bu genişlikte anlamsız
       try {
         var s = null;
         for (var oi = 0; !s; oi++) {
@@ -1403,6 +1412,16 @@ function _dOsmanliKaynaginiYaz(geo) {
                      geometry: { type: "MultiPolygon", coordinates: geo } }] }
                  : (d.o ? tekVeri(d.o) : petekVerisi(d));
   harita.getSource("osmanli").setData(veri);
+  return veri;
+}
+// İmparatorluk halesi Osmanlı + tâbi gövdelerinin dış çerçevesidir; ham gövdede kalırsa
+// yaslanan sınırın gerisinde eski petek kenarı koyu bir iz bırakır (Split 1900, #508).
+function _dHaleYaz(osm, vas) {
+  if (!harita.getSource("imparatorluk")) return;
+  var d = donemler[aktifDonem];
+  osm = osm || (d.o ? tekVeri(d.o) : petekVerisi(d));
+  vas = vas || (d.v ? tekVeri(d.v) : bosVeri());
+  harita.getSource("imparatorluk").setData({ type: "FeatureCollection", features: (osm.features || []).concat(vas.features || []) });
 }
 // PAKET-0076-TABI-GOVDE-1004 — `_dOsmanliKaynaginiYaz` ile aynı desen; null ⇒ app.js'in hâli.
 function _dVassalKaynaginiYaz(geo) {
@@ -1411,6 +1430,7 @@ function _dVassalKaynaginiYaz(geo) {
                      geometry: { type: "MultiPolygon", coordinates: geo } }] }
                  : (d && d.v ? tekVeri(d.v) : bosVeri());
   harita.getSource("vassal").setData(veri);
+  return veri;
 }
 
 // EŞZAMANLI giriş — denetim/ölçüm betikleri bunu çağırıp sonucu HEMEN okur
@@ -1648,10 +1668,10 @@ function _dYaslaHazirla(gun) {
   // app.js kaynağı yeniden yazdıysa (devletImza / aktifDonem değişti) bizim
   // düzeltmemiz silinmiştir — imzaya onlar da girer.
   var imza = isler.map(function (x) { return x.anahtar; }).join("+") +
-    "|dv:" + (typeof devletImza === "undefined" ? "?" : devletImza) + "|dn:" + aktifDonem + "|dl:" + _dDolguImza();
+    "|dv:" + (typeof devletImza === "undefined" ? "?" : devletImza) + "|dn:" + aktifDonem + "|dl:" + _dDolguImza() + "|ig:" + _dIsgalImza(gun);
   if (imza === _dYaslaImza) return null;
   _dYaslaImza = imza;
-  var sonucAnahtari = isler.map(function (x) { return x.anahtar; }).join("+") + "|dl:" + _dDolguImza();
+  var sonucAnahtari = isler.map(function (x) { return x.anahtar; }).join("+") + "|dl:" + _dDolguImza() + "|ig:" + _dIsgalImza(gun);
   var hazir = _dGovdeOnbellek[sonucAnahtari];
   // `atlanan` güne bağlıdır (gövdesi o gün olmayan taraf) — önbellekten
   // dönen sonucun kendi listesi değil, BUGÜNÜN listesi yazılır; yamaya bağlı
@@ -1828,7 +1848,8 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
   yield* _dKopukDuzeltAdim(yeni, govde, kabul, gun);
   for (var ti = 0; ti < hkler.length; ti++) if (yeni[hkler[ti]]) { yeni[hkler[ti]] = _dKilsiz(yeni[hkler[ti]]); yield; }
   var dolgu = yield* _dDolguKesAdim(isler.filter(function (x) { return x.sinif !== "C" && yaslanan[x.kayit.id]; }), kumeler);
-  var sonuc = { yeni: yeni, dolgu: dolgu, yaslanan: yaslanan, yamaAtlanan: yamaAtlanan,
+  var tarama = yield* _dIsgalKesAdim(kabul, gun);
+  var sonuc = { yeni: yeni, dolgu: dolgu, isgal: tarama, yaslanan: yaslanan, yamaAtlanan: yamaAtlanan,
                 sayac: { kayit: Object.keys(yaslanan).length, yama: yamalar.length, govde: n } };
   _dGovdeOnbellekKoy(sonucAnahtari, sonuc);
   // Hesap sürerken başka bir imza devraldıysa (gün değişti) bu sonuç ekrana
@@ -2018,6 +2039,61 @@ function* _dDolguKesAdim(isler, kumeler) {
   }
   return sonuc;
 }
+// ⑥ İŞGAL TARAMASI DA HATTA DAYANIR (post-it #508). Tarama yerleşimin peteğinden gelir;
+// gövde hatta yaslanınca kazanılan dilim taramasız, verilen dilim taramalı kalıyordu
+// (Bosna 1900: Knin'in doğusu, Kladuşa, Stolac). Verilen dilim taramadan düşer; kazanılan
+// dilim, yeni sahibinin en yakın yerleşimi o gün aynı devletin işgalindeyse taranır.
+var _dIsgalKesik = {};                         // ISGALLER sırası → kesilmiş parça
+function _dIsgalAcik(gun) {
+  var l = typeof ISGALLER === "undefined" ? [] : ISGALLER, out = [];
+  for (var i = 0; i < l.length; i++) if (gun >= gunIdx(l[i].f) && gun < gunIdx(l[i].t)) out.push(i);
+  return out;
+}
+function _dIsgalImza(gun) { return _dIsgalAcik(gun).join(","); }
+function _dIsgalParca(i, parca) { return _dGoster && _dIsgalKesik[i] || parca; }
+function _dEnYakinYer(n, hk, gun) {            // n'ye en yakın, o gün hk'nin olan yerleşim (≤ 150 km)
+  var l = window.YERLESIMLER || [], kx = 111.32 * Math.cos(n[1] * Math.PI / 180), en = 150, sec = null;
+  for (var i = 0; i < l.length; i++) {
+    var d = Math.hypot((l[i].lon - n[0]) * kx, (l[i].lat - n[1]) * 110.57);
+    if (d < en && _dAyniTaraf(_dYerTarafi(l[i], gun), hk)) { en = d; sec = l[i]; }
+  }
+  return sec;
+}
+function* _dIsgalKesAdim(kabul, gun) {
+  var acik = _dIsgalAcik(gun), sonuc = {};
+  if (!acik.length || !kabul.length) return sonuc;
+  var ham = acik.map(function (i) { return ISGALLER[i].parca; }), kutu = ham.map(_dKutu), ver = {}, al = {};
+  for (var yi = 0; yi < kabul.length; yi++) {
+    var y = kabul[yi], kt = _dKutu(y.g);
+    for (var a = 0; a < acik.length; a++) if (_dKutuDeger(kt, kutu[a])) (ver[a] = ver[a] || []).push(y.g);
+    for (var pi = 0; pi < y.g.length; pi++) {
+      var p = y.g[pi], pk = _dKutu([p]), yakin = [];
+      for (a = 0; a < acik.length; a++) {
+        if (pk[0] - 0.5 <= kutu[a][2] && kutu[a][0] <= pk[2] + 0.5 && pk[1] - 0.5 <= kutu[a][3] && kutu[a][1] <= pk[3] + 0.5) yakin.push(a);
+      }
+      if (!yakin.length) continue;
+      var yer = _dEnYakinYer(_dIcNokta(p), y.kime, gun);
+      var ig = yer && (yer.isg || []).filter(function (x) { return gun >= gunIdx(x.f) && gun < gunIdx(x.t); })[0];
+      if (!ig) continue;
+      // aynı işgalcinin birden çok kaydı varsa yerleşimi içeren kayıt
+      var uygun = yakin.filter(function (q) { return ISGALLER[acik[q]].id === ig.d; });
+      var sec = uygun.filter(function (q) { return _dNoktaPolide(yer.lon, yer.lat, ham[q]); })[0];
+      if (sec === undefined) sec = uygun[0];
+      if (sec !== undefined) (al[sec] = al[sec] || []).push([p]);
+    }
+    yield;
+  }
+  for (var k in Object.assign({}, ver, al)) {
+    try {
+      var g = ham[k];
+      if (ver[k]) g = yield* _dPcDayanikli("difference", g, ver[k]);
+      if (al[k]) g = yield* _dPcDayanikli("union", g, al[k]);
+      sonuc[acik[k]] = _dKilsiz(g);
+    } catch (e) { console.warn("D YASLAMA: işgal taraması kesilemedi (" + ISGALLER[acik[k]].id + "):", e); }
+    yield;
+  }
+  return sonuc;
+}
 var _dDolguDegisti = false;
 function _dDolguKaynaginiYaz(kesik) {
   if (typeof dolguHam === "undefined" || !harita.getSource("dolgu")) return;
@@ -2055,15 +2131,20 @@ function _dYaslaUygula(gun, sonuc, atlanan) {
   var yabanciVar = Object.keys(yeni).length > 0;
   if (yabanciVar || _dDevletDegisti) _dDevletKaynaginiYaz(gun, yeni);
   _dDevletDegisti = yabanciVar;
-  if (osm) { _dOsmanliKaynaginiYaz(osm); _dOsmDegisti = true; }
-  else if (_dOsmDegisti && aktifDonem >= 0) { _dOsmanliKaynaginiYaz(null); _dOsmDegisti = false; }
+  var hOsm = null, hVas = null, hale = false;
+  if (osm) { hOsm = _dOsmanliKaynaginiYaz(osm); _dOsmDegisti = hale = true; }
+  else if (_dOsmDegisti && aktifDonem >= 0) { hOsm = _dOsmanliKaynaginiYaz(null); _dOsmDegisti = false; hale = true; }
   // Tâbi gövdesi: bugüne kadar yalnız osmanli + devlet yazılıyordu ⇒ tâbi taraf tanınsa bile
   // kesilmiş gövde haritaya HİÇ inmezdi (tek kollu yama "düzeldi" sanılırdı).
-  if (vas) { _dVassalKaynaginiYaz(vas); _dVasDegisti = true; }
-  else if (_dVasDegisti && aktifDonem >= 0) { _dVassalKaynaginiYaz(null); _dVasDegisti = false; }
+  if (vas) { hVas = _dVassalKaynaginiYaz(vas); _dVasDegisti = hale = true; }
+  else if (_dVasDegisti && aktifDonem >= 0) { hVas = _dVassalKaynaginiYaz(null); _dVasDegisti = false; hale = true; }
+  if (hale && aktifDonem >= 0) _dHaleYaz(hOsm, hVas);
   var dolguVar = Object.keys(sonuc.dolgu || {}).length > 0;
   if (dolguVar || _dDolguDegisti) _dDolguKaynaginiYaz(sonuc.dolgu || {});
   _dDolguDegisti = dolguVar;
+  var isgalVar = Object.keys(sonuc.isgal || {}).length > 0, isgalEski = Object.keys(_dIsgalKesik).length > 0;
+  _dIsgalKesik = sonuc.isgal || {};
+  if ((isgalVar || isgalEski) && typeof isgalGuncelle === "function") isgalGuncelle(gun);
   _dYaslananlar = sonuc.yaslanan;
   _dYaslaSayac = Object.assign({}, sonuc.sayac, { atlanan: atlanan });
 }

@@ -6720,7 +6720,8 @@ function isgalGuncelle(t) {
               properties: { desen: isgalDesenAdi(ig), renk: ig.renk,
                             sahipRenk: ig.sahipRenk || "#8e0b22",
                             isgalci: ig.ad === ig.id ? devletAdi(ig.id, t) : ig.ad },
-              geometry: { type: "MultiPolygon", coordinates: ig.parca } });
+              geometry: { type: "MultiPolygon",
+                          coordinates: typeof _dIsgalParca === "function" ? _dIsgalParca(i, ig.parca) : ig.parca } });
   }
   harita.getSource("isgal").setData({ type: "FeatureCollection", features: fs });
   isgalLejanti(fs);
