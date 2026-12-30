@@ -88,3 +88,23 @@ Ana sürümde Akkoyunlu'ya geçiş 95 yerde 1469. Bu iki dal **12 yerde 1470'e g
 | 10 | Ulm, Almanya 1281 - 1802 | **Hata** | Kaynak alanı 1945 Berlin Bildirgesi'ni anlatıyor. Aynı metin `data/yerlesimler_avrupa.js`te 18 kez geçiyor; hangilerinin yanlış dönemde durduğu tek tek ölçülmedi |
 
 **Öneri:** Mons ve Tournai'nin başlangıcı düzeltilsin; Lucca günü için tek karar verilsin; Aachen'de Belçika-Fransa devri araştırılsın.
+
+---
+
+# Üçüncü örneklem: gezi-orta-3012 (uç 55212a3cb)
+
+12 kayıt, önceki örneklerdekiler hariç; 4'ü son düzeltmeden, 4'ü Hollanda/Prusya ve işgal turundan, 4'ü kalandan rastgele.
+**Sonuç: 10 var, 0 hata, 2 açılamadı. Bu örnekleme göre dal birleştirmeye uygun.**
+
+| # | Kayıt | Sonuç | Dayanak |
+|---|---|---|---|
+| 1, 3, 4 | Konstanz, Freiburg, Kiel: Almanya 18.01.1871 - 5.06.1945 (düzeltme) | Var | Bitiş: Berlin Bildirgesi, 5 Haziran 1945 (Avalon). Kente özgü kaynak okunmadığı beyanlı |
+| 2 | Tournai, Alman işgali 24.08.1914 - Kasım 1918 (düzeltme) | Var | 24 Ağustos çarpışmasını şehirdeki anıtın tanıtımı da veriyor (arama özetinden); müze sayfası açılamadı. Yaklaşıklık beyanlı |
+| 5, 7, 8 | Niebüll, Kiel, Haderslev: Prusya 30.10.1864 - 1871 (#678) | Var | lex.dk: Viyana Barışı 30.10.1864, eyalet Ocak 1867; ortak yönetim beyanlı |
+| 6 | Prenzlau, Prusya 1701 - 1871 (#678) | Açılamadı | Berlin'den devralınmış, kente özgü sayfa okunmadığı beyanlı; sınanacak kaynak yok |
+| 9 | Thonon, Sardinya 1720 - 27.11.1792 | Var | HLS «Savoie»: 1720; mjp: 27 Kasım 1792 kararnamesi. 2 Ağustos günü beyanlı |
+| 10 | Kalafat çıkarması, Nisan 1790 | Açılamadı | Dayanağı TDV (istek yapılmadı) |
+| 11 | 's-Hertogenbosch, işgal 15.05.1940 - 27.10.1944 | Var | 27 Ekim'i Birleşik Krallık hükümet sayfası da veriyor (arama özetinden); gösterilen sayfa açılamadı. Giriş günü beyanlı |
+| 12 | Neubrandenburg, Mecklenburg-Strelitz 17.06.1815 - 1871 (#678) | Var | ADB, Karl II: 17 Haziran 1815 |
+
+Lucca'nın 4 Mayıs kararı da okundu: Lucca belediye arşivi envanteri Starhemberg'i 4 Mayıs 1814'ten, Enciclopedia Italiana naipliği 11 Mayıs'tan başlatıyor. Karar kaynakla uyumlu.
