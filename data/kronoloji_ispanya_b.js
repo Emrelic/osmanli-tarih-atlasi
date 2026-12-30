@@ -74,12 +74,6 @@ window.KRONOLOJI_ISPANYA_B = [
   d:"İspanya'nın ilk Bourbon kralı V. Felipe ölmüş, tahta ikinci oğlu VI. Fernando (hükümdarlık 1746-1759) geçmiştir. Fernando barış ve tarafsızlık siyaseti izledi; İspanya Avusturya Veraset Savaşı'nın sonunda Aachen Barışı'yla (1748) dış savaşlardan uzaklaştı.",
   kaynak:"1911 Encyclopaedia Britannica, 'Spain': \"The king, who had become almost entirely mad at the end of his life, died on the 9th of July 1746. His successor, Ferdinand VI.\"",
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler. Aachen 1748 cümlesi ek bilgidir, EB1911'de bu tarihle okunmadı (yalnız 'policy of peace with England' okundu); d: alanından çıkarılabilir." },
-{ taraflar: ["ispanya", "abd"], kimlik:"m-038942","toprak":true,  t:"1795-10-27", b:"San Lorenzo Antlaşması: İspanya ABD sınırını ve Mississippi seyrini kabul etti", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","ispanya","abd","sinir","louisiana"],
-  yer_id:"Madrid",
-  d:"İspanya ile ABD arasında imzalanan Dostluk, Sınırlar ve Seyrüsefer Antlaşması (Pinckney Antlaşması) Florida'nın kuzey sınırını 31. paralele bağladı ve Amerikalılara Mississippi'de serbest seyrüsefer ile New Orleans'ta depo hakkı tanıdı. Antlaşma, İspanyol Louisiana ve Florida'sının güneydoğu ucundaki sınırı ilk kez yazılı hâle getirdi.",
-  kaynak:"Avalon Project, Yale Law School, 'Treaty of Friendship, Limits, and Navigation Between Spain and The United States; October 27, 1795' (avalon.law.yale.edu/18th_century/sp1795.asp)",
-  ic_not:"Birincil belge neşri başlığında ve metinde gün okundu. Madrid 1795'te düzenlenen antlaşma yeri San Lorenzo de El Escorial'dir; atlasta ayrı bir yerleşim kimliği olmadığından yer_id olarak Madrid yazıldı (yakınlık)." },
 
 // === D) NAPOLYON İŞGALİ ve YARIMADA SAVAŞI (1807-1813) =============================
 { taraflar: ["ispanya", "fransa-cumhuriyet"], kimlik:"m-038963","toprak":true,  t:"1807-10-27", b:"Fontainebleau Antlaşması: Fransa ve İspanya Portekiz'in paylaşımında anlaştı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis",

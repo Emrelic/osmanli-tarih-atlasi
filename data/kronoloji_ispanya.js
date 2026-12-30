@@ -357,10 +357,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Girit doğumlu ressam Domínikos Theotokópoulos (El Greco), Roma'dan Toledo'ya taşınarak İspanyol Altın Çağı resim sanatının en özgün isimlerinden biri hâline geldi; kalan otuz yedi yılını burada geçirdi.", ic_not_d:"Yıl kesin, ay/gün kaynaklarda net değil.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
-{ kimlik:"m-011691","toprak":true,  t:"1580-08-25", b:"Alcántara Savaşı — İspanya Portekiz'i fethetti", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["askeri","toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
-  d:"Portekiz kralı Kardinal Henrique'nin varissiz ölümüyle açılan veraset boşluğunda II. Felipe, ordusunu Portekiz'e sokarak Alcántara'da direnişi kırdı ve Lizbon'a girdi. Bu, İber yarımadasının 1640'a dek (altmış yıl) tek taç altında birleşmesinin (\"İberya Birliği\") başlangıcıydı.",
-  kaynak:"standart akademik kaynak (Elliott, Imperial Spain)" },
 
 { kimlik:"m-011702","toprak":true,  t:"1581-04-15", b:"Tomar Kortesleri — II. Felipe Portekiz kralı ilan edildi", tur:"birlesme", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["hanedan","antlasma","konu-siyasi","konu-diplomasi","konu-hanedan"],

@@ -631,12 +631,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Oliver Cromwell'in ölümüyle yerine geçen oğlu Richard, ne orduyu ne siyasî kesimleri bir arada tutabildi; Protektörlük hızla çöktü. Çöküş, 1660'taki monarşinin restorasyonunun yolunu açtı.",
   kaynak:"Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Scribner/Gale), I. Gentles, «Cromwell, Oliver», encyclopedia.com https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/oliver-cromwell — «By the time he died (3 September 1658)» ; el-kitabi" },
 
-{ kimlik:"m-012625","toprak":true,  t:"1660-06-08", b:"Restorasyon — II. Charles Londra'ya döndü", tur:"hukumdar",
-  onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","hanedan","ingiltere","konu-siyasi","konu-hanedan"],
-  yer_id:"Londra",
-  ic_not_ham_gun:"GREGORYEN 8 Haziran 1660 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 29 Mayıs 1660 Jülyen/eski üslup · eski not: 29 Mayıs 1660 JÜLYEN (İngiliz eski takvimi; Gregoryen 8 Haziran 1660)", gun:"8 Haziran 1660 (Jülyen takvimiyle 29 Mayıs 1660)",
-  d:"On bir yıllık cumhuriyet deneyiminin ardından General Monck'un öncülüğüyle Parlamento, sürgündeki II. Charles'ı geri çağırdı; kral, otuzuncu doğum gününde büyük bir coşkuyla Londra'ya girdi. Restorasyon, monarşiyi ve Anglikan Kilisesi'ni yeniden kurumsal düzenin merkezine oturttu.",
-  kaynak:"Europe, 1450 to 1789: Encyclopedia of the Early Modern World (Scribner/Gale), R. Hutton, «Charles II (England)», encyclopedia.com https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/charles-ii-england — «on his thirtieth birthday, 29 May 1660, when he entered London» ; el-kitabi" },
 
 { kimlik:"m-012630","toprak":false,  t:"1660-12-08", b:"Kraliyet Cemiyeti kuruldu", tur:"bilim",
   onem:5, dunya:3, kapsam:"ic", etiket:["bilim","ingiltere","konu-bilim"],
