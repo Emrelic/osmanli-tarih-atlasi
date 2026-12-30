@@ -265,3 +265,46 @@ Bu dilim üç yeni noktaya ve komşularına eklenince Bölüm 1'de YANLIŞ kalma
 Ek: Chiredzi/Beitbridge/Rutenga `kaynak:`ı komşunun iç notunu («YANLIŞ SAHİP ... [ONERI] ... TDV ... id ingiltere →
 ingiliz-guney-rodezya») aynen kopyalamış; 1965-1979 dilimlerinin komşuda dayanağı Britannica (yasak kaynak), kopyada
 «ansiklopedi düzeyinde» diye yazılmış (zincirleme devralma).
+
+## Beşinci örneklem: gezi-arap4-3012 yeni aralığı (826349a5c..6c2991f61, tohum 30122026, 16 kayıt)
+
+Havuz: **207 kayıt** (198 yerleşim dilimi + 9 madde; 24 veri dosyası; yeni ya da gün/sahip/kaynak/metin değişen;
+yalnız kamera sayılmadı). `kaynak:`ında «gün komşudan» yazan 62. Tabakalar: 4 «gün komşudan» + 4 1914-1918
+Irak/Suriye + 8 öteki (mulberry32 + Fisher-Yates). Örnekte madde çıkmadı. Kaynaklar 30.12.2026'da indirilip
+metninden (Emhemmed s.108-109 sayfa görüntüsünden) okundu: D:\atlas-gecici\kasa-3012\ornek5. TDV'ye istek yok,
+veri düzeltilmedi.
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Krak isg 1920-07-24 – 1923-07-24 manda (komşu Trablusşam) | komşunun dayanağı yalnız TDV | **AÇILAMADI.** |
+| 2 | Serîr s 1943-01-23 – 1951-12-24 İngiliz askerî idaresi (komşu Bingazi) | Emhemmed 2021 s.108-109; Fanack | **BEYANLI.** «Ocak 1943 sonu», 24.12.1951 var. 23 Ocak günü komşunun açılan kaynağında yok (Fanack yalnız ay, o da Trablus için). |
+| 3 | Mohaç isg 1918-12-01 – 1921-08-22 (komşu Peçuy) | MNL Baranya | **BEYANLI.** 22.8.1921 var; 1.12.1918 künye bölmesi (Peçuy'da beyanlı); işgalin 14.11'de başladığı Pécs için yazılı. |
+| 4 | Tâzirbû s 1943-01-23 – 1951-12-24 (komşu Bingazi) | 2 ile aynı | **BEYANLI.** |
+| 5 | Mısyâf isg 1918-10-20 – 1920-07-25 suriye-arap-kralligi (abi merkez Hama) | London Gazette 31087 s.15190 | **BEYANSIZ** (sahip). 20 Ekim'de Hama'ya giren İngiliz zırhlı araçları; Arap idaresi o gün için metinde yok. Bitiş komşudan (TDV, açılmadı). |
+| 6 | Baalbek isg 1918-10-23 – 1920-07-24 suriye-arap | LG 31498 s.10191 | **YANLIŞ** (başlangıç). Gösterilen kaynak bölünmeyi **22** Ekim 1918 diye verir; kayıt 23'ü beyansız yazmış (öteki kayıtlarda 23 «TDV maddesi» diye beyanlı). |
+| 7 | Katna isg 1918-10-15 – 1920-07-25 suriye-arap (abi merkez Humus) | LG 31087 s.15190 | **BEYANSIZ** (sahip). 15 Ekim'de Humus'a varan İngiliz 5. Süvari Tümeni; Arap idaresi yok. |
+| 8 | Tedmür isg 1918-10-23 – 1920-07-24 | LG 31498 | **YANLIŞ** (6 ile aynı). |
+| 9 | Serîr s 1931-01-24 – 1943-01-23 italya (abi merkez Kufra) | HC Deb 2.2.1931 | **BEYANSIZ** (bitiş). 24.1.1931 var. Seçilen abi merkez Kufra'da İtalyan idaresi 1.3.1941'de bitiyor (atlasın kendi Kufra dilimi; Emhemmed: Mart 1941); 1943'e uzatmanın tanığı ve beyanı yok. |
+| 10 | Tiberya isg 1918-09-25 ingiltere | LG 31087 s.15189 | **VAR.** 24 Eylül'ün «ertesi günü». (Bitiş 1920-07-01 sonraki dilimin kaynağına dayanır.) |
+| 11 | Kerak isg 1918-10-23 – 1920-07-24 suriye-arap | LG 31498 | **YANLIŞ** (6 ile aynı). Ayrıca bitiş 24.7.1920 kaynakta yok ve 1921-02-01'e dek isg boş: harita Osmanlı'ya geri döner. |
+| 12 | Şerşel s 1832-11-22 – 1840-03-15 abdulkadir | Fondation Napoléon; Montrond II | **BEYANLI** (başlangıç komşudan, TDV). 30.5.1837 ve 15 Mart (1840) var. |
+| 13 | Lübnan d 1850-01-01 – 1861-06-09 («komşu Ba'lebek'ten») | komşu kayıt | **BEYANSIZ.** Ba'lebek'te 1861-06-09 günü YOK (d: 1850-1923 tek dilim, `kaynak:`sız). Arap4 dilimi bölmüş, eski atıf cümlesi kalmış. |
+| 14 | Medea s 1832-11-22 – 1840-05-17 abdulkadir | 12 ile aynı | **BEYANLI.** 17 Mayıs (1840) var. |
+| 15 | Betar isg 1917-12-09 – 1920-07-01 («gün Kudüs'ten») | komşunun dayanağı yalnız TDV | **AÇILAMADI.** |
+| 16 | Sokna s 1281-01-01 – 1350-01-01 kanem-bornu | UNESCO GHA IV (tam metin) | **BEYANLI.** Zella/Vaddân, XIV. yy ortası, 1258-59 elçileri var; Sokna adı yok. |
+
+Sayılar: VAR 1 · YANLIŞ 3 · BEYANLI 6 · BEYANSIZ 4 · AÇILAMADI 2. YANLIŞ+BEYANSIZ = 7 → **birleşemez** (6c2991f61 için).
+(22/23 Ekim üçlüsü TDV gününe bağlanıp beyan edilse bile 4 BEYANSIZ kalır.)
+
+Kalıpların havuzdaki sayısı (betik):
+- LG 31498'e dayanıp 23 Ekim'i açıklamayan `1918-10-23` başlangıcı: 13 kayıttan **5** (Amman, Kerak, Ba'lebek, Dibon, Tedmür).
+- İngiliz girişi gününden Arap sahipliği (LG 31087): **4** yerleşim (Humus, Hama, Mısyâf, Katna; ayrıca m-017343 aynı kümede,
+  tek tek okunmadı). Aynı dalda Ba'lebek, Krak, Lübnan 23 Ekim'e dek `ingiltere`. Tarihen Arap idaresi kurulmuş olabilir;
+  gösterilen kaynak söylemiyor.
+- İtalya bitişi 1943-01-23, abi merkez Kufra: **4** (Serîr, Tâzirbû, Rebyâne, Serîr Kalanşû).
+- Arap isg'si 1920-07-24'te bitip ardılı 1921-02-01 olan (6 ay Osmanlı'ya dönüş): **4** (Amman, Kerak, Dibon, Bozra).
+- «komşu Ba'lebek» atfı olup günü Ba'lebek'te bulunmayan: **2** (Lübnan d 1850-1861 ve 1915-1923).
+
+İşgal/egemenlik kalıbı: örneklenen 1917-1923 dilimleri `isg:`de, bitiş 24.7.1923 imza günü. Aykırı: askerî idare `s:`ye
+yazılmış (libya-ingiliz-askeri-idaresi vb.; havuzda `s:` askerî idare dilimi **10**; örnekte #2, #4). Mevcut atlas
+konvansiyonu (Bingazi) izlenmiş; 10.2.1947 Paris Antlaşması'na kadar egemenlik İtalya'dadır. Veri düzeltilmedi.
