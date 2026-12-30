@@ -1420,6 +1420,7 @@ function _dYaslaGosterge(acik) {
   } catch (e) { }
 }
 function _dYaslaPlanla(gun) {
+  if (typeof _atlama !== "undefined" && _atlama && _atlama.adim < 3) return;   // HIZ-3012: gövdeler henüz eski günün; kapı sonra planlar
   var is = _dYaslaHazirla(gun);
   if (!is) return;
   _dYaslaIsi = is;
