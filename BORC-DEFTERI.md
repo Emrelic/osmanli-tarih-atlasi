@@ -3443,5 +3443,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-GDASYA-3012-4: sahibi kaynakla sınanmadı: Nakhon Ratchasima, Loei ve Roi Et (1281-1438, 1767-68) · Angkor 1941 · Yafna 1468 ve 1619 · Makassar'ın 1810'lardaki İngiliz dönemi (Hall yalnız "Cava dışındaki yerler düştü" der) · Perak, Pahang ve Kedah'ın Açe'ye bağlılığı (Hall: 1575, 1618-1620).
 - [ ] B-GEZI-GDASYA-3012-5: Vikipedi ya da popüler kaynağa dayanan modern maddeler sürüyor: Kampuçya 1971-1976 ve 1985-1993 (Chenla II, Lon Nol 1972, Pol Pot 1976, Hun Sen 1985, adın 1989'da değişmesi), Laos 1975-12-08 ve 1998, Filipinler 1899-02-06, 1902, 1916, 1935, 1948; Brunei 1959-1984; Malezya 1963-1981 ve 2018. Okunan LoC kitaplarında karşılığı bulunmadı ya da aranmadı.
 - [ ] B-GEZI-GDASYA-3012-6: EMRELIC'in ipucu (Yushan başlangıcı; Luzhou 1644 Dashun mu Zhang Xianzhong mu) DENENMEDİ.
-- [ ] B-GEZI-GDASYA-3012-7: çeviri bekleyen yeni maddeler m-944101…m-944135 ve metni değişen maddeler (liste: `denetim/GEZI-GD-ASYA-3012.md`).
+- [ ] B-GEZI-GDASYA-3012-7: çeviri bekleyen yeni maddeler m-944101…m-944137 ve metni değişen maddeler (liste: `denetim/GEZI-GD-ASYA-3012.md`).
 - [ ] B-GEZI-GDASYA-3012-8: Kaynak siteleri 403: iranicaonline.org, qdl.qa, countrystudies.us. Bir daha denenmedi; aynı LoC kitapları DTIC/archive.org baskısından okundu.
