@@ -3456,6 +3456,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Gwadar (yazılmadı):** 1792'den Umman'ın (Lorimer I/1 s. 601-603, okundu). 1958'de Pakistan'a devri açık akademik kaynakta okunamadı (QDL, Iranica, loc.gov 403). Mekran'da 1947 öncesi komşu nokta yok; tek nokta bütün kıyıyı boyar.
 - **Katye ve Feremâ:** 9 Haziran 1967 sonrası İsrail işgal dilimi yok. Kaynak aranmadı.
 - **Dâr Masalit, Kebkâbiye 1884 sonrası:** künye yok, komşu sahibin renginde.
-- **Mombasa 1746-1837 (Mezrûî valileri):** fiilen bağımsızlar (Miles II, Guillain I; okundu); künye yok, harita Umman-Zengibar gösteriyor. 1824-1826 İngiliz himayesi (Miles II s. 330-331) de yazılmadı.
+- **Mombasa 1814-1837 (Mezrûî valileri):** Umman'a vergiyi kesip direndiler (Miles II s. 329-338, okundu); künye yok, harita Umman-Zengibar gösteriyor. 1824-1826 İngiliz himayesi (Miles II s. 330-331) de yazılmadı.
 - **Merakeş 1374 sonrası ayrı Merînî kolu** ve Medea 1370-1372, Annaba 1357: Mercier II'de geçiyor, haritaya yazılmadı.
 - **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).
