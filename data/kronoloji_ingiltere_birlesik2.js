@@ -69,12 +69,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"Avalon Project (Yale Law School), «Jay Treaty» https://avalon.law.yale.edu/18th_century/jay.asp — «Done at London, this Nineteenth Day of November, One thousand seven hundred and ninety Four»; Madde II: «This Evacuation shall take place on or before the first Day of June One thousand seven hundred and ninety six»",
   ic_not:"Gün metnin kendisinden okundu (birincil belge). 1582 sonrası; Britanya'da 1752'den beri Gregoryen, çevrim yok." },
 
-{ taraflar: ["ingiltere", "fransa-cumhuriyet"], kimlik:"m-038958","toprak":true,  t:"1802-03-25", b:"Amiens Barışı — Britanya Trinidad ve Seylan'ı aldı", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","ingiltere","konu-diplomasi"],
-  yer_id:"",
-  d:"Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Barış yalnız bir yıl sürdü.",
-  kaynak:"«Treaty of Amiens», Wikisource (metin) https://en.wikisource.org/wiki/Treaty_of_Amiens — «Done at Amiens, the 4th Germinal, in the year 10 (March 25, 1802)»; Madde IV (Trinidad), Madde V (Seylan), Madde X (Malta boşaltılacak)",
-  ic_not:"Gün metnin kapanış satırından okundu (25 Mart 1802 = 4 Germinal X). Bazı yayınlar 27 Mart verir (Britannica özetleri; sayfası açılmadı); metindeki gün seçildi. Aynı gün Fransa dosyasında var." },
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-038983","toprak":false,  t:"1814-12-24", b:"Gent Antlaşması — 1812 Britanya-ABD savaşı sona erdi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],
