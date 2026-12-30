@@ -105,3 +105,15 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | Orenburg Kazak hükûmeti (Dutov) | 1918-07-07 - 1918-11-18 | Beyanlı boşluk (Ganin'in Dutov yayını) | Künye ve renk yok |
 | Aday boyu (Üstyurt, Beyneu) | 1847-1873 | Beyanlı boşluk (UNESCO HCCA VI, s.41) | Künye ve renk yok |
 | `kumuk-samhalligi` başlangıcı | 1578 yerine en geç 1555 (Belokurov 1889: şamhalın Moskova'ya elçisi) | Tarki 1501-1578 Safevî | Künye değişikliği |
+
+## Güneydoğu Asya'nın kalanı gezisi (gezi-gda3-3012)
+
+| Not / konu | Gereken değişiklik | Etki | Durum |
+|---|---|---|---|
+| Blambangan | Doğu Cava'da 1478 sonrası için künye (Hall 1981, s. 301-308) | Banyuwangi, Pasuruan beyanlı boşluk | Künye yok |
+| Batı Borneo sultanlıkları | Sambas, Sukadana, Landak için künye | 1405-1819 arası beyanlı boşluk | Künye yok |
+| Sumbawa krallıkları | Bima, Sumbawa için künye | Gowa'dan önce ve sonra beyanlı boşluk | Künye yok |
+| `filipin-commonwealth` boyası | `harita:"abd"` yerine kendi rengi ya da `amerikan-filipinleri` | 1935-1946 haritada "Amerika Birleşik Devletleri" yazıyor; 1934'te "Amerikan Filipinleri" yazıyor | Renk kararı |
+| Güney Vietnam Cumhuriyeti 1975-76 | Geçici Devrimci Hükûmet künyesi | Güney bu 14 ay `vietnam-dc` renginde | Künye yok |
+| Doğu Cava'da kırmızı parça | Yaklaşık 7,9 G, 114 D'de küçük yabancı renkli petek parçası | Yalnız görüntü | Motor çıktısı, sebep ölçülmedi |
+| `singapur-kolonisi` künyesi | `harita:"ingiliz-malaya"` kaldırılsın; kendi rengi `renkler.py`de var (#188a24) | 1957-08-31 - 1959-06-03 arasında bütün Malaya'nın üstünde "Singapur Kolonisi" yazıyor (aynı `harita:` anahtarını Malezya da kullanıyor) | Künye kararı |

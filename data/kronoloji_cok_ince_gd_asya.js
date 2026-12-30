@@ -89,7 +89,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   taraflar:["malay-sultanliklari","ingiltere"], etiket:["konu-siyasi","konu-diplomasi"] },
 
 { kimlik:"m-014936","toprak":true,  onem:4, dunya:3, bolge_onem:5, puan_s:"v2", t:"1824-03-17", k:"siyasi",tur:"siyasi", b:"Anglo-Hollanda Antlaşması — Malay dünyası İngiliz ve Hollanda etki alanlarına bölündü",
-  gun:"17 Mart 1824", yer:"Londra", yer_id:"Londra",
+  gun:"17 Mart 1824", yer:"Londra", yer_id:"Londra", odak_yer:["Malaka","Singapur","Bintan (Riau)"],
   d:"İngiltere ve Hollanda, Boğaz'ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı; Malaka Hollanda'dan İngiltere'ye geçti. Tek bir Malay kültür alanı böylece iki sömürge sınırına bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur.",
   kaynak:"Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi.",
   taraflar:["malay-sultanliklari","hollanda-dogu-hint","ingiltere"], etiket:["konu-diplomasi","konu-siyasi"] },
