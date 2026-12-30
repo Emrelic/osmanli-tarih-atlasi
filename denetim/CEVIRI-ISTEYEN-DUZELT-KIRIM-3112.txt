@@ -1,20 +1,21 @@
+DEĞİŞTİ m-024875 devletler.js 1502-06-01 (t)
 DEĞİŞTİ m-026396 devletler.js 1774-07-21 (b)
-DEĞİŞTİ m-010377 kronoloji_altinorda.js 1502-03-01 (t)
+DEĞİŞTİ m-010377 kronoloji_altinorda.js 1502-06-01 (gun, t)
 DEĞİŞTİ m-010721 kronoloji_cok_gurcistan.js 1521-01-01 (d)
 YENİ m-972001 kronoloji_cok_gurcistan.js 1524-05-23
-YENİ m-972002 kronoloji_cok_gurcistan.js 1606-01-01
 DEĞİŞTİ m-008514 kronoloji_iran_ardillari.js 1357-01-01 (b)
-DEĞİŞTİ m-010374 kronoloji_kirim.js 1502-03-01 (t)
+DEĞİŞTİ m-010374 kronoloji_kirim.js 1502-06-01 (gun, t)
 DEĞİŞTİ m-009626 kronoloji_orta_asya.js 1445-08-01 (d)
 DEĞİŞTİ m-010437 kronoloji_orta_asya.js 1506-05-22 (b)
 DEĞİŞTİ m-011180 kronoloji_orta_asya.js 1550-01-01 (d)
 DEĞİŞTİ m-009361 kronoloji_orta_asya.js 1420-06-01 (b)
 DEĞİŞTİ m-009356 kronoloji_orta_asya.js 1420-01-02 (b)
 DEĞİŞTİ m-038606 kronoloji_rusya_knez.js 1445-07-07 (d)
-DEĞİŞTİ m-038660 kronoloji_rusya_knez.js 1502-03-01 (b, d, t)
+DEĞİŞTİ m-038660 kronoloji_rusya_knez.js 1502-06-01 (b, d, gun, t)
 DEĞİŞTİ m-943205 kronoloji_sinir_komsu.js 1774-07-21 (d)
 DEĞİŞTİ m-008602 kronoloji_sinir_lehistan_ukrayna_1028.js 1363-01-01 (b, d)
 DEĞİŞTİ m-008589 kronoloji_sinir_lehistan_ukrayna_1028.js 1362-01-01 (d)
+DEĞİŞTİ m-010381 olaylar_ek5.js 1502-06-01 (gun, t)
 DEĞİŞTİ m-011690 olaylar_gezginler.js 1580-08-01 (b, d)
 SİLİNDİ m-024119 devletler.js 1380-09-08
 SİLİNDİ m-024242 devletler.js 1395-04-15

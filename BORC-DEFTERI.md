@@ -4090,3 +4090,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-KIRIM-3112-12: Tver Knezi Mihail’in öldürüldüğü yer (m-038533): kamera Saray’da. Terek yakınındaki ordugâh okunmuş kaynakla doğrulanmadı. (30.12.2026)
 - [ ] B-DUZELT-KIRIM-3112-13: Tarih konusu: Azak’ın 1475’te Kefe ile aynı güne (6 Haziran) yazılması ve Nogayların 1783 güz yenilgisi (m-026465) gün düzeyinde sınanmadı. Kırım himaye günü dalına (duzelt-leh/rus) dokunulmadı. (30.12.2026)
 - [ ] B-DUZELT-KIRIM-3112-14: `data/kronoloji_sira.json` (üretilmiş) silinen 39 ikizi hâlâ sayıyor; birleştirmeden sonra `node arac/kronoloji_sira.js uret --yaz` gerekir. Çeviri anahtarları da kayar. (30.12.2026)
+- [ ] B-DUZELT-KIRIM-3112-15: Baraba bozkırı Rus işgali 1595-03-17..1598-08-20 SINANMADI: dayanağı TDV «Küçüm Han»ın m-011876’daki eski okuması, madde önbellekte yok. Yeniden okunacak. (30.12.2026)
+- [ ] B-DUZELT-KIRIM-3112-16: Büyük Orda’nın sonu Haziran 1502’ye çekildi; `yer_yama*.js` (siteye bağlı değil) eski günü taşıyor. Trepavlov ve Gorski yalnız Bityukov 2025 üzerinden okundu. (30.12.2026)
