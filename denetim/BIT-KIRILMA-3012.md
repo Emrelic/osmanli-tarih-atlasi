@@ -1,5 +1,23 @@
 # BIT-YASAYAN düzeltmesi: maddesi olmayan el değiştirmeler (30 Aralık 2026)
 
+## Güncel durum (bit-yasayan3-3012)
+
+Aşağıdaki 45 satırlık liste önceki dalın (500891580) fotoğrafıdır. Sonuç:
+
+- **Eski `bit:` hâline döndü (8):** Horinger, Tanis, Feremâ, Patara, Pella, Ras, Cürcân, Sparta. Harabeler ya da 1281 sonrası varlığı
+  gösterilemeyenler; gerekçe kaydın `bit_not` alanında. Sparta için 1834'te kurulan yeni şehir ayrı kayıt oldu (Sparti).
+- **Kendi kaynağıyla yeniden yazıldı:** Nin, Albarracín, Worms, Bonn, Tirol Kalesi, Steyr, Płock (1793 Prusya, 1939 Reich),
+  Karytaina (1281-1460 doldu), Kodungallur (1535 / 1662 / 1789 / 1792), Almuñécar, Falkirk, Dunkeld, Pereyaslavl, Gampola.
+- **Merkez + bağ kaynağıyla kaldı:** Samsat (doğrudan Malatya), Dhâr (Mandu), Paithan (Devletâbâd), Râcgîr (Patna).
+- **Merkezin kendisi düzeldi:** Patna ve Gayâ: 1497-1538 Bengal kaldırıldı (Delhi, 1526'dan sonra boşluk), Bâbürlü günü
+  1574-08-03 → 1574-08-09. Mandu ve Devletâbâd dilimlerine kaynak eklendi.
+- **Bağ kaynağı bulunamadı, gerekçeyle beyanlı:** Bac Ninh, Zile, Rochester, Oswestry, Dazaifu, İzeh, Płock 1945, Albarracín 1936, Ağmât.
+- **Yeni madde 19:** m-953001 … m-953019. **Genişletilen 15:** m-008557, m-008558, m-009055, m-009224, m-013766, m-014216, m-014323,
+  m-014516, m-014680, m-014774, m-017740, m-017971, m-018076, m-018407, m-930200.
+- **Maddesiz kalan:** Gampola/Kandy 1469 (yılın kaynağı bulunamadı) · Samsat 1402-07-28 · Falkirk/Dunkeld 1660-06-08 (çekirdekte madde yok).
+
+---
+
 Dal `bit-yasayan2-3012`, taban `origin/birlesik-3012` (d3b0ba9c4). Ölçü: ±30 günde yer adını ya da iki taraftan birini
 anan toprak maddesi bulunmayan yeni `s:` kırılmaları (45 satır; `d:` dilimleri bu ölçüde yok). Gevşek metin eşlemesidir:
 madde yazmadan önce aynı olayın maddesi olup olmadığına bak. Günler abi merkezin kaydından geldi; bu yerlerin kendi kaynağı
