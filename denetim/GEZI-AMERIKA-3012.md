@@ -99,3 +99,11 @@ Not açılan: #709 Misiones Paraguay rengi · #710 güney Şili fiyortları Arja
 - 1888-07-12 maddesi kırılmadan (07-13) bir gün önce.
 - 1998-10-26 Brasília antlaşması odağı sınırda değil Peru ortasında; 1884-10-31, 1899, 1902 Şili karelerinde kamera küreye açılıyor.
 
+## Beşinci tur (30.12.2026, tarayıcısız)
+
+- #709: San Javier (Misiones) noktası, 1862'den Arjantin (Alcaraz 2020, UNaM). Kuzeydoğu Misiones için okunmuş kaynaklı nokta yok: not açık.
+- #710: "Beyan G50.4 B74.3" (G52.5 B74.5 zinciriyle). #711: Quibdó, 1690'dan (BanRep; sahip zinciri Cartago'dan, beyanlı).
+- #712 karar: 23°G güneyi (Antofagasta) 1879-02-14; 23°G–Loa arası (Tocopilla, San Pedro) 1884-04-04 (Tregua; L. Barros, BCN), Tocopilla 1879-03-27'den isg. ic_not yazıldı. San Pedro işgal günü okunmadı; Calama 1904 öncesi dönemsiz.
+- Lima kralcı işgali: 1823-06-18..07-16; 1824-03 (ay başı) .. 12-09 (uç beyanlı). Callao 1824-26 zaten İspanya.
+- Peru-Bolivya Konfederasyonu: 56 dilim 1836-10-28..1839-01-20. Motor listesine madde gerekmedi.
+
