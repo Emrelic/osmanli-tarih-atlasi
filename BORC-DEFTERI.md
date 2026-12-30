@@ -3084,5 +3084,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - KARAR BEKLER (30.12, koordinatör bildirimi, KASA kaydı): 1947 Paris İtalya antlaşması atlasta yürürlük günüyle (15.09.1947) duruyor (Oniki Ada, Istria, Fransız sınırı; Libya, Eritre, Somali de buna uyduruldu); F8 (d: = imza günü) 10.02.1947 der. Hepsi birlikte tek kararla ele alınsın, parça parça değiştirilmesin. AÇIK.
 - KARAR BEKLER (30.12, KASA gezi sınaması): İstanbul ve Edirne 1920-04-23'ten itibaren TBMM rengiyle boyanıyor, Osmanlı d: aynı gün bitiyor (gezi-kasa2-3012 011791484e, denetim/GEZI-KASA2-3012.md). AÇIK.
 - Onay bekler (30.12): m-038555 ikizi m-008805'te birleştirildi (viki-osmanli-3012 4de011d89a); Emre'ye sorulmadan yaptırıldı, main'de değil. AÇIK.
-- KARAR BEKLER (30.12, KASA gezi sınaması): İstanbul ve Edirne 1920-04-23'ten itibaren TBMM rengiyle boyanıyor, Osmanlı d: aynı gün bitiyor (gezi-kasa2-3012 011791484e, denetim/GEZI-KASA2-3012.md). AÇIK.
-- Onay bekler (30.12): m-038555 ikizi m-008805'te birleştirildi (viki-osmanli-3012 4de011d89a); Emre'ye sorulmadan yaptırıldı, main'de değil. AÇIK.
+- KAPANDI (30.12, Emre: 'sen karar ver'): m-017165 silindi; m-017543 silinmedi, yalnız Sevr maddesi oldu (1920-08-10). silme-kasa-3012 558725bb48, main'de değil, çevirisi bayat. #657.
