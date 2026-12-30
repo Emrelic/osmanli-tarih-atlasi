@@ -1844,7 +1844,7 @@ window.DEVLETLER = [
   ozet:"Terra Portucalensis kontluğundan (Henri ve Teresa, 1097) doğan, I. Alfons döneminde Zamora Antlaşması'yla (1143) krallık olarak tanınan ve Lizbon'u 1147'de alarak merkez yapan İber krallığı; III. Alfons döneminde (1245-1279) bugünkü sınırlarına ulaştı, 1581-1640 arası İspanya ile şahsî birlik içinde kaldı. Hint Okyanusu'nda Osmanlı'nın 16. yüzyıl rakibi: Kızıldeniz, Basra Körfezi ve Umman kıyılarında donanmalar çarpıştı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"TDV İslâm Ansiklopedisi, «Portekiz» (https://islamansiklopedisi.org.tr/portekiz): «Portekiz’in müstakil bir devlet haline gelişi 1095’ten itibaren başladı», 1143 Zamora, «Üşbûne ... 1147’de zaptedilince yeni krallığın merkezi oldu», «Müslümanlar III. Alfons devrinde (1245-1279) güneye doğru geri çekilmeye zorlandı», «1640 yılına kadar devam edecek şahsî bir birlik»; Gran Enciclopèdia Catalana, «Alfons I de Portugal» (1139 sonrası kral unvanı, 1143 Zamora). · IBER-KRON-1028",
   kronoloji:[
-    { kimlik:"m-024906", odak_yer:["Lizbon"], t:"1507-01-01", tur:"toprak-kazanc", b:"Hürmüz ve Umman kıyılarını aldı" },
+    { kimlik:"m-024906", odak_yer:["Maskat","Hürmüz Adası"], t:"1507-01-01", tur:"toprak-kazanc", b:"Hürmüz ve Umman kıyılarını aldı" },
     { kimlik:"m-025154", t:"1538-08-04", tur:"savas", b:"Hadım Süleyman Paşa'nın Diu kuşatması — Osmanlı-Portekiz savaşlarının zirvesi" },
     { kimlik:"m-025228", t:"1552-01-01", tur:"savas", b:"Pîrî Reis'in Hürmüz seferi" },
     { kimlik:"m-025734", odak_yer:["Maskat"], t:"1650-01-26", tur:"toprak-kayip", b:"Umman, Maskat'ı geri aldı" },
@@ -7062,7 +7062,7 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «İspanya» (https://islamansiklopedisi.org.tr/ispanya): «Navarra Krallığı’nın ikiye ayrılması ile Aragon ve Kastilya krallıkları meydana geldi (1035)»; Gran Enciclopèdia Catalana, «regne de Lleó»: «Amb Ferran III s’uniren definitivament els regnes de Lleó i Castella (1230)» (yıl; gün için bkz. León künyesi). · IBER-KRON-1028",
   kronoloji:[
     { kimlik:"m-023148", odak_yer:["Toledo"], t:"1230-09-24", tur:"birlesme", b:"III. Fernando, Kastilya ve León taçlarını kalıcı olarak birleştirdi" },
-    { kimlik:"m-023871", odak_yer:["Toledo"], t:"1340-10-30", tur:"savas", b:"Río Salado Savaşı'nda Merînî-Gırnata ittifakını yendi" },
+    { kimlik:"m-023871", odak_yer:["Cezîretülhadrâ (Algeciras)","Cebelitarık (Gibraltar)"], t:"1340-10-30", tur:"savas", b:"Río Salado Savaşı'nda Merînî-Gırnata ittifakını yendi" },
     { kimlik:"m-024687", odak_yer:["Toledo"], t:"1469-10-19", tur:"birlesme", b:"İsabel, Aragon veliaht prensi Fernando ile evlendi" },
     { kimlik:"m-024751", odak_yer:["Toledo"], t:"1479-01-19", tur:"son", ic_not_ham_b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti (bkz. [[aragon]], [[ispanya]])", b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
     { kimlik:"m-021863", odak_yer:["Toledo"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle I. Fernando Kastilya kralı unvanını aldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Kastilja», «Aragonija» (yalnız 1035) arandı, gün bulunamadı · 30.12.2026: Hrvatska enciklopedija «Kastilja», https://www.enciklopedija.hr/clanak/kastilja — I. Fernando 1035-65 [yıl teyitli]" }
@@ -7074,7 +7074,7 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «İspanya» (https://islamansiklopedisi.org.tr/ispanya): «Navarra Krallığı’nın ikiye ayrılması ile Aragon ve Kastilya krallıkları meydana geldi (1035)»; «Aragon önce Katalonya ile birleşti (1164)». Katalan Taçlarıyla birleşme: Gran Enciclopèdia Catalana, «corona catalanoaragonesa». · IBER-KRON-1028",
   kronoloji:[
     { kimlik:"m-022704", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"II. Alfonso, Aragon Krallığı ile Barselona Kontluğu'nu birleştirdi" },
-    { kimlik:"m-023525", odak_yer:["Zaragoza"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
+    { kimlik:"m-023525", odak_yer:["Palermo"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
     { kimlik:"m-024750", odak_yer:["Zaragoza"], t:"1479-01-19", tur:"son", b:"II. Fernando'nun Kastilya ile evliliği tacı fiilen birleştirdi", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
     { kimlik:"m-021860", odak_yer:["Zaragoza"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Aragonija» (yalnız 1035) arandı, gün bulunamadı · 30.12.2026: Hrvatska enciklopedija «Aragon», https://www.enciklopedija.hr/clanak/aragon — I. Ramiro 1035-63 [yıl teyitli]" }
   ]
