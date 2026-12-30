@@ -9907,7 +9907,7 @@ window.DEVLETLER = [
   kaynak:"kruya",
   kronoloji:[
     { kimlik:"m-024027", odak_yer:["Akçahisar"], t:"1363-01-01", tur:"kurulus", b:"Charles Thopia Kruya'ya (Akçahisar) hâkim oldu", kaynak:"künyenin kendi kaynak alanı (TDV kruya)" },
-    { kimlik:"m-024206", odak_yer:["Helena"], t:"1392-01-01", tur:"toprak-kayip", b:"Charles'ın oğlu ve halefi George'un ölümüyle Kruya elden çıktı; kız kardeşi Helena Venedikli Barbadigo ile evlendi", kaynak:"künyenin kendi kaynak alanı (TDV kruya)" },
+    { kimlik:"m-024206", odak_yer:["Akçahisar (Kruja)"], t:"1392-01-01", tur:"toprak-kayip", b:"Charles'ın oğlu ve halefi George'un ölümüyle Kruya elden çıktı; kız kardeşi Helena Venedikli Barbadigo ile evlendi", kaynak:"künyenin kendi kaynak alanı (TDV kruya)" },
     { kimlik:"m-024231", odak_yer:["Akçahisar (Kruja)"], t:"1394-01-01", tur:"toprak-kayip", b:"Osmanlı vasali olarak Sırp Prensi Konstantin Balšić Kruya'ya getirildi", kaynak:"künyenin kendi kaynak alanı (TDV kruya)" },
     { kimlik:"m-024394", odak_yer:["Akçahisar (Kruja)"], t:"1415-01-01", tur:"son", b:"Nikola Thopia Kruya'yı ailesi adına geri aldı ve aynı yıl ölümüne kadar elinde tuttu", kaynak:"künyenin kendi kaynak alanı (TDV kruya)" }
   ] },
