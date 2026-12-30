@@ -138,7 +138,7 @@ iki denemeden sonra bırakıldı. Okunmadı: EB1911 metinleri (sayılmayan kayna
 | # | Kayıt | Kaynak, cümle; cümle neyi tarihliyor | Kat. | Sınıf | Ağır? |
 |---|---|---|---|---|---|
 | 1 | m-025151 Varad antlaşması 1538-02-24 | Erdély története (MEK 02109/93): "A békét Nagyváradon, 1538. február 24-én írták alá" (imza). Alıntı aynen | 8 | VAR | hayır |
-| 2 | m-038766 Bocskai Erdel prensi 1605-04-05 → 02-21 | Juhász s. 9 (PDF 4): "Az 1605. február 21-i, nyárádszeredai országgyűlésen … Bocskai Istvánt Erdély fejedelmévé … választották" (seçim). MEK 03407/119: 16 Şubat beyannamesi, "Five days later … acclaimed their new prince"; aynı sayfa: "on 20 April 1605, a diet convened at Szerencs had acclaimed István Bocskai ruling prince of Hungary". Ayrım kaynakta var. Not: kapalı hakem kararı Ç-K6-T2I-6'yı (20 Nisan) değiştirir | 1 | VAR | hayır |
+| 2 | m-038766 Bocskai Erdel prensi 1605-04-05 → 02-21 | Juhász s. 10 (PDF 5): "Az 1605. február 21-i, nyárádszeredai országgyűlésen … Bocskai Istvánt Erdély fejedelmévé … választották" (seçim). MEK 03407/119: 16 Şubat beyannamesi, "Five days later … acclaimed their new prince"; aynı sayfa: "on 20 April 1605, a diet convened at Szerencs had acclaimed István Bocskai ruling prince of Hungary". Ayrım kaynakta var. Not: kapalı hakem kararı Ç-K6-T2I-6'yı (20 Nisan) değiştirir | 1 | VAR | hayır |
 | 3 | m-039172 Koalisyon-taç anlaşması ve Wekerle kabinesi 1906-04-08 | Kárbin AÇILAMADI. Korunk 2007/12 (kayıt kardeş maddeye atıfla anıyor): "kompromisszum árán – 1906. április 8-án kinevezte a koalíciós kormányt" (atama). Anlaşmanın günü için kayıt hâlâ EB1911'i gösteriyor | 17 | VAR | hayır |
 | 4 | m-039122 Andrássy'nin ayrılışı 1879-10-08 | NDB: "Am 8.10.1879 schied A. aus dem Staatsdienst aus" (hizmetten ayrılış). Başlık ve metin buna göre düzeltilmiş | 1 | VAR | hayır |
 | 5 | Kişi othon1 (1815-1867) | NDB: "* 1.6.1815 … † 26.7.1867"; "Im Oktober 1862 zwang eine erneute Militärrevolte O. … zur Rückkehr". 23 Ekim günü yok; kayıt bunu yazıp Britannica'yı gösteriyor | 18 | BEYANLI | hayır |
@@ -195,3 +195,98 @@ Düzeltme önerileri (girişi durdurmaz):
 Doğrulananlar (yeniden yapılmasın): m-038766, m-038768, m-038602, m-038555/m-008805, m-039173, m-025151, m-038767, m-038702,
 m-038765, m-039122, m-029142, m-039117 günleri.
 Borç ve çelişki: BORÇ: real.mtak.hu açılamadı (Kárbin, Heka, EOE VI) · ÇELİŞKİ: yeni yok (yazarın açtıkları defterde).
+
+
+# C · abi-osmanli2-3012 = 195ea26bcc (yazan: Opus, KASA bildirimi)
+
+Taban: 39dc97a58. Kendi commit'leri (birleştirme hariç, `--first-parent`): a77bf93cc, 65a30c2ed, 6bd9b5086, ab6b03e81,
+ec6021713, 0066abd38, 8268759fe, c14b293a8, 80a9d3114, 900aecf9e, 195ea26bc. Birleştirme 14f33ce05 (abi-osmanli-3012 kolu,
+ucu fa76f69ba) evren dışı tutuldu; ölçülen aralıklar 39dc97a58..80a9d3114 ve 14f33ce05..195ea26bc.
+Evren: **467 birim** = 465 dönem dilimi (438 yalnız kaynak/not, 17 yeni dilim ya da sahip, 7 gün, 2 yeni `d:`, 1 `isg` kaynağı;
+151 yer) + 2 yeni madde (m-943220, m-943221). 200'den büyük: rastgele 30, eşik ≤2. Tohum 30122026, çekiliş kaynak açılmadan
+önce yapıldı (anahtar: tür|ad|alan|f|sahip; yer başına 1 birim). `denetle` koşturulmadı.
+
+Okunan kaynaklar (hepsi curl ile, başlıksız, 200): Treccani «Atene» (EI), «Nicea» (çevrimiçi ve EI), «Efeso», «Nicomedia»,
+«Mistra», «Serbia» (EI), «Bulgaria», «Dobrugia» (EI) · Hrvatska enciklopedija «Istanbul», «Balšići», «Bugarska», «Albanija»,
+«Jugoslavija», «Temišvar» · Malltezi, Studia Albanica · Premović, Radovi HAZU Zadar 60 (2018) · Kılıç, U.Ü. FEF SBD 14/25 (2013)
+· Alican, MKÜ SBE 11/27 (2014) · Kurt 2018 (dergipark 2247136) · İbn Şeddâd çev. Güneş (dergipark 622938) · dergipark 3645251
+(Nâdir Şah) · Miller, The Latins in the Levant (1908, archive.org düz metni). TDV ve Iranica'ya istek yapılmadı.
+
+## Rastgele (30 etkin; 33 çekildi)
+
+| # | Birim | Kaynakta ne var | Sınıf |
+|---|---|---|---|
+| 1 | Eleusis 1204 → 1311-03-15 atina-dukaligi [gün: t 1456 → 1311] | Treccani Atene: "morì in battaglia, al Cefiso (15 marzo 1311)", dukalık Katalanlara. Yer adıyla yok (beyan var) | BEYANLI |
+| 2 | Bursa MÖ 73 roma-cumhuriyeti | Treccani Nicomedia: "capitale del regno di Bitinia e poi della provincia romana di Ponto e Bitinia"; yıl yok (beyan var) | BEYANLI |
+| 3 | Dömeke 1388 bizans | Dal yalnız "merkez tanığı yok" beyanını ve Miller çelişkisini ekledi; Miller: Bayezid Domoko'yu Sırp vali Stephen Doukas Chlapen'den aldı (metinde var) | BEYANLI |
+| 4 | Edremit MÖ 27 roma-imp | Treccani Efeso: Asia eyaleti (129); şehir adıyla yok (beyan var) | BEYANLI |
+| 5 | Muş 1281 ilhanli | Dal "merkez günü kaynaksız" beyanını ekledi; okunacak kaynak yok | BEYANLI |
+| 6 | Ereğli (Konya) 1216 selcuklu | Yalnız TDV (karaman, eregli); istek yasak | AÇILAMADI |
+| 7 | Ljubovija 1878 | Dal "merkez günü kaynaksız" beyanını ekledi | BEYANLI |
+| 8 | İstanbul 1204 latin | HE Istanbul: "1204. podlegao je križarima i Mlečanima… Latinskoga Carstva. Restauracija bizantske vlasti (1261)". Gün (13 Nisan) eski TDV alıntısından | VAR |
+| 9 | Drivasto 1396-04-14 venedik [gün] | Malltezi: "Shkodra and Drishti from Gjergj II Balsha in 1396"; HE Balšići: "iduće godine ustupio Mlečanima". Yıl teyitli; 14 Nisan İşkodra antlaşma günü, Drivast için teyitsiz (beyan var; Premović'te de antlaşma metni Drivast'ı saymaz) | BEYANLI |
+| 10 | Enevo 1940 | HE Bugarska: "7. IX. 1940. sporazumom u Krajovi dobila je od Rumunjske južnu Dobrudžu"; köy adıyla yok | BEYANLI |
+| 11 | Oreshene 1913 | HE Bugarska: "Bukureštu 10. VIII. 1913 … izgubila je južnu Dobrudžu" | BEYANLI |
+| 12 | Beri 1338 cobaniler | Yalnız Iranica «Chobanids»; istek yasak | AÇILAMADI |
+| 13 | İşkodra 1991-04-29 | HE Albanija: 1991 ilk çok partili seçim; 29 Nisan yok (beyan var) | BEYANLI |
+| 14 | Haram 1918 | Dal "DOĞRULANAMADI" beyanını ekledi | BEYANLI |
+| 15 | Mora (Tripoliçe) 1281-1349 bizans | Treccani Mistra: "(1348-1460) capitale del despotato"; atlas 1349. Çelişki notta ve defterde (Ç-MORA-3012) | BEYANLI |
+| 16 | Strahil 1946 | HE Bugarska: "15. IX. 1946. postaje narodna republika" | BEYANLI |
+| 17 | Adranos 1097 bizans | Treccani Nicea: "conquistata nel 1078 dal sultano Solimano, fu liberata nel 1097"; gün yok, yer yok (beyan var) | BEYANLI |
+| 18 | Obrochishte 1940 | #10 ile aynı kaynak | BEYANLI |
+| 19 | Leblebicihisar 1078 | #17 ile aynı kaynak | BEYANLI |
+| 20 | Tutrakan 1946 | HE Bugarska 15. IX. 1946; Treccani Dobrugia "Turtucaia"yı anar | BEYANLI |
+| 21 | Balçık 1940-09-07 | HE Bugarska 7. IX. 1940; Treccani Dobrugia: "Balcic … grosso borgo del quadrilatero". Fiilî giriş 21 Eylül ayrı maddede beyanlı (m-943240) | VAR |
+| 22 | Goris 1357 altinorda | Yalnız Iranica; istek yasak | AÇILAMADI |
+| 23 | Sart MÖ 129 | Treccani Efeso (129); Sardis adıyla yok | BEYANLI |
+| 24 | Savin 1946 | #16 ile aynı | BEYANLI |
+| 25 | Tebriz 1736-03-08 afsar | dergipark 3645251: "22 Şevval 1148'de (6 Mart 1736) … Moğan kurultayında … taç giydi". Atlas 8 Mart; fark notta beyanlı, gün değiştirilmedi | BEYANLI |
+| 26 | Hasköy 1946 | #16 ile aynı | BEYANLI |
+| 27 | Rudnik 1281 sirbistan-nemanjic | Treccani Serbia: "nel 1217 elevatosi a regno, indi nel 1346 ad impero, per declinare dopo il 1389"; uçlar sınanmadı (beyan var) | BEYANLI |
+| 28 | Kozluca 1410-06-15 suleyman-celebi [yeni dilim] | Kılıç: "(14-15 June 1410). At first, Süleyman succeeded in pushing back Musa … killed on 17 February 1411". Yer adıyla yok; bağ yakınlık (beyan var) | BEYANLI |
+| 29 | Ayasuluk MÖ 129 | Treccani Efeso: "Passata sotto il dominio romano divenne capitale della provincia di Asia (129)" | VAR |
+| 30 | İnegöl 1078 | #17 ile aynı | BEYANLI |
+| y1 | Akhisar (Manisa) MÖ 129 | Treccani Efeso; şehir adıyla yok | BEYANLI |
+| y2 | Behisni 1150 selcuklu | Alican: "545/1150 … Behesni şehri … Türkiye Selçuklu Sultanı I. Mesûd'un hâkimiyetine girdi" | VAR |
+| y3 | Valjevo 1992-04-27 | HE Jugoslavija: "Srbija i Crna Gora proglasile su 27. IV. 1992. Saveznu Republiku Jugoslaviju" | BEYANLI |
+
+Sayım (30 etkin): VAR 4 · BEYANLI 26 · BEYANSIZ 0 · YANLIŞ 0 · AĞIR 0 · AÇILAMADI 3/33 (%9; yedekle değiştirildi).
+
+## Hedefli
+
+- **İşkodra-Drivast 1393-1396 (m-943220, m-943221, m-940643; 2 yeni `d:`):** Premović alıntıları metinde AYNEN var:
+  "Osmanlije su se zadržali više od dvije godine (1393. – 1395.) u Danju, Drivastu i Skadru"; "u rujnu ili u prvoj polovici
+  listopada 1395., vratiti od Osmanlija …"; "Prekinuo je veze s Osmanlijama i daljnje plaćanje harača"; "14. travnja 1396.
+  zaključio sporazum s Mlečanima". 1395-09-01 iki aylık aralığın ilk günü, beyanlı. VAR. Not: esir düşme Premović'te Eylül
+  1392 sonu ("na prijevaru zarobili"), HE'de 1392; teslim yılı 1393 Premović aralığından. Tutarlı.
+- **Eleusis 4 yeni dilim (1311, 1388-05-02, 1395, 1402):** Treccani Atene'de hepsi var ("nel 1387 la città e il 2 maggio 1388
+  l'acropoli"; "Dal 1395 al 1402 Atene fu in possesso dei Veneziani"; Neri 1394'te öldü). Yer adıyla yok, beyanlı. BEYANLI.
+- **Süleyman/Musa dilimleri (Dömeke, Kozluca, Kumanova, Pharsalus; 12 yeni dilim):** günler merkez kayıtlarından; Kılıç'ta
+  28 Temmuz 1402, "mid 1409 Musa arrived in Wallachia", Şubat 1410 Gelibolu, 14-15 Haziran 1410, 17 Şubat 1411 var. 13 Şubat
+  1410 bu makalede yok (beyan var). BEYANLI. **Küçük kusur:** notlar savaşı "Kosmidion savaşı" diye Kılıç'a bağlıyor; bu ad
+  Kılıç'ın metninde geçmiyor ("near the Byzantine capital"). Ad kaynaktan değil; atıftan çıkarılmalı ya da kaynağı yazılmalı.
+- **Güney Dobruca 1940:** ilk ölçümde (80a9d3114) 17 köy 25.09.1940'ta, merkezleri 07.09.1940'taydı; pakette (uç 195ea26bc ve
+  birlesik-3012) 22 dilim 07.09.1940, 25.09'da kalan yok. Düzelten commit fa76f69ba (abi-osmanli-3012 kolu, birleştirmeyle
+  geldi). m-943240 (21 Eylül fiilî giriş) kaynağı lege5.ro ve Şumnu bildirisi: bu turda açılmadı (ölçülmedi).
+- **Doğrulanamadı beyanları:** Ahıska: Kurt 2018'de "5 Aralık 1918'de Ahıska ve çevresi Gürcistan Hükümet kuvvetleri
+  tarafından işgal edilmiştir" aynen var; defterde (Ç-AHISKA-3012). Urfa: İbn Şeddâd'da Ruha Melik Nâsır'ın elindeki yerler
+  arasında sayılır; "1251 sıraları" yılını bu turda metinden çıkaramadım (ölçülmedi); defterde (Ç-URFA-3012).
+- **Yazarın kendi beyanı (süreç):** ec6021713 mesajı 16 istekte tarayıcı başlığı kullanıldığını, sonra başlıksız yeniden
+  açıldığını söylüyor. Veriye etkisini ölçemem; kural ihlali olarak koordinatöre bildirilir.
+- **Çapraz sınama (hüküm dışı):** uç durumuna göre (39dc97a58..195ea26bc, birleşen kol dahil 469 birim) ikinci bir 30'luk
+  çekiliş yapıldı; kaynaklar açıldıktan sonra çekildiği için hükme sayılmadı. Açılabilen birimlerde YANLIŞ yok: Lippa 1716
+  (HE Temišvar "osvojile 1716"), Vranje 1992, İznik zinciri, Kumanova, Behisni 949/1085 (Alican "338/949", "477/1085"; atlasın
+  1084'ü TDV'den, fark notta), Şamahı (Iranica) açılmadı.
+- **Yapı:** değişen bütün `data/yerlesimler*.js`, `kronoloji_sinir_komsu.js`, `kronoloji_sinir_halef_1923_2000.js` uç
+  durumunda `node --check` temiz. `denetle` koşturulmadı.
+
+## Hüküm C: GİRER
+
+Rastgele örneklemde YANLIŞ/BEYANSIZ 0 (eşik ≤2), AĞIR yok, AÇILAMADI %9. Dalın yaptığı iş büyük ölçüde "merkez kaynağını
+adıyla yazmak ve yer adının geçmediğini beyan etmek"tir; okunan her alıntı kaynakta bulundu.
+Düzeltme önerileri (girişi durdurmaz):
+1. "Kosmidion" adı Kılıç atfından çıkarılmalı ya da adı veren kaynak yazılmalı (12 dilim notu).
+2. Tebriz 8 Mart / 6 Mart 1736 farkı CELISKI-DEFTERI'nde bulunamadı ("6 Mart 1736", "22 Şevval" araması 0); deftere yazılmalı.
+3. Drivasto 1396-04-14: antlaşma metni Drivast'ı saymıyor (Premović s. 110); gün yıl düzeyine inebilir.
+4. m-943240 kaynakları ve Urfa "1251" yılı ikinci bir gözle okunmalı (bu turda ölçülmedi).
+Borç: TDV ve Iranica'ya dayalı birimler (Ereğli, Beri, Goris, Şamahı) bu denetimde açılmadı; AÇILAMADI, yok değil.
