@@ -53,5 +53,25 @@ window.YER_AD_DONEM = {
   "Girit (Resmo)": [["-0065-01-01", "Resmo"]],
   // Osmanlı devrinde kasaba ve sancak Bayezid adını taşır (Hakan Kaya 2017). 1534 öncesinin adı okunmadı, aynı ad yazıldı. «Doğubayazıt» adı 4 Mayıs 1935 kararıyla:
   // B. Tunç - H. Aydın, Current Research in Social Sciences 3/3 (2017), BCA 54.33.16 ve Resmî Gazete 1714 (okundu).
-  "Doğubayazıt": [["1281-01-01", "Bayezid"], ["1935-05-04", "Doğubayazıt"]]
+  "Doğubayazıt": [["1281-01-01", "Bayezid"], ["1935-05-04", "Doğubayazıt"]],
+  // duzelt-bit-3112 (30.12.2026): 1281'den sonra süren yerler antik adla görünmesin. 1281-01-01 ad değişikliği günü
+  // DEĞİL, atlasın eşiğidir (BEYANLI); yeni adın ilk kullanımı çoğunda daha eskidir. Kaynaklar 30.12.2026'da okundu.
+  // Hrvatska enciklopedija «Makarska»: bugünkü adla ilk anılış 1502 belgesi; öncesinin yerel biçimi ayrıca yazılmadı.
+  "Mokro": [["1281-01-01", "Makarska"]],
+  // NÖ Landesarchiv, «Schlossarchiv Petronell»: Petronell beyliğinin belgeleri 1141'de başlar.
+  "Carnuntum": [["1281-01-01", "Petronell"]],
+  // HLS «Avenches (commune)», 002308: kent 1074'te bugünkü yerine taşındı.
+  "Aventicum": [["1281-01-01", "Avenches"]],
+  // Enciclopedia Italiana «Châlons-sur-Marne» (1931). Son ekler (sur-Marne, en-Champagne) için gün okunmadı, yalın ad yazıldı.
+  "Catalaunum (Châlons) (Châlons-en-Champagne)": [["1281-01-01", "Châlons"]],
+  // Enciclopedia Italiana «Sassoferrato» (1936): yeni kale 1000 dolaylarında, dış mahalle 1200 dolaylarında.
+  "Sentinum (Sassoferrato)": [["1281-01-01", "Sassoferrato"]],
+  // Enciclopedia Italiana «Orvieto» (1935): 12-13. yüzyılda Orvieto komünü.
+  "Volsinii (Orvieto)": [["1281-01-01", "Orvieto"]],
+  // S. Aktaş Batar (2025; dergipark article-file/4460548): 1543 ve 1566 tahrirlerinde Malazgird.
+  "Malazgirt (Manzikert)": [["1281-01-01", "Malazgirt"]],
+  // W. Miller, The Latins in the Levant (1908): Frank ve Osmanlı devrinde Salona, Boudonitza. Bugünkü adların
+  // resmî günü okunmadı; 1832'den sonra kaydın iki adlı biçimi kalır.
+  "Salona (Ámfissa)": [["1281-01-01", "Salona"], ["1832-01-01", "Salona (Ámfissa)"]],
+  "Bodonitsa (Mendhenítsa)": [["1281-01-01", "Bodonitsa"], ["1832-01-01", "Bodonitsa (Mendhenítsa)"]]
 };
