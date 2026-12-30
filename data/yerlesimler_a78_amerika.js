@@ -2030,7 +2030,7 @@ window.YERLESIMLER_A78_AMERIKA = [
   neden:"#342: 1914 Paraná'nın batı ucunda nokta yoktu; 1889'dan beri Brezilya askerî kolonisi. Öncesi komşu peteklere kalır.",
   not:"konum YAKLAŞIK (bugünkü şehir merkezi). Mükerrer taraması: ad ve 3 km içinde kayıt yok." },
 { ad:"Ste. Genevieve", tur:"sehir", lat:37.981, lon:-90.047, g:0, kur:"1750-01-01",
-  s:[{f:"1750-01-01",t:"1763-02-10",d:"fransa"},{f:"1763-02-10",t:"1804-03-10",d:"yeni-ispanya"},{f:"1804-03-10",t:"2000-12-31",d:"abd"}],
+  s:[{f:"1750-01-01",t:"1762-11-03",d:"fransa"},{f:"1762-11-03",t:"1804-03-10",d:"yeni-ispanya", kaynak:"UYUMSUZ-3012 (30.12.2026): Fontainebleau 3 Kasım 1762, ırmağın batısındaki Louisiana İspanya’ya (Elizabeth Clark Neidenbach, «Treaty of Fontainebleau», 64 Parishes, https://64parishes.org/entry/the-treaty-of-fontainebleau, okundu: «all the territory of colonial Louisiana west of the Mississippi River, along with New Orleans, to Spain»). Hukukî devir günüdür; fiilî İspanyol idaresi sonradır (New Orleans ve Natchitoches ile aynı). Eski 1763-02-10 (Paris) yanlıştı."},{f:"1804-03-10",t:"2000-12-31",d:"abd"}],
   kaynak:"NPS Ste. Genevieve Foundation Document (home.nps.gov/stge/learn/management/foundation-document.htm): yaklasik 1750 de kuruldu, 1804 e kadar Ispanyol idaresi; devir gunu St. Louis ile (NPS Louisiana Purchase Transfer Document: Mart 1804). Kurulus yil hassasiyeti; koordinat yaklasik. 10 Mart 1804: gun merkezden: St. Louis (nps.gov/articles/u-s-takes-possession-of-louisiana.htm)." },
 { ad:"Mazatlán", tur:"liman", lat:23.21, lon:-106.42, g:0, kur:"1820-01-01",
   s:[{f:"1820-01-01",t:"1821-09-27",d:"yeni-ispanya"},{f:"1821-09-27",t:"2000-12-31",d:"meksika"}],
