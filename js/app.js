@@ -6854,13 +6854,52 @@ function isgalGuncelle(t) {
     if (ig.gs === undefined) ig.gs = gunIdx(ig.t);
     if (t < ig.gi || t >= ig.gs) continue;      // devirden farkı: sabit aralık
     fs.push({ type: "Feature",
-              properties: { desen: isgalDesenAdi(ig), renk: ig.renk,
+              kayit: ig,   // lejant süzgeci için (kaynağa giden kopyada okunmaz)
+            properties: { desen: isgalDesenAdi(ig), renk: ig.renk,
                             sahipRenk: ig.sahipRenk || "#8e0b22",
                             isgalci: ig.ad === ig.id ? devletAdi(ig.id, t) : ig.ad },
               geometry: { type: "MultiPolygon", coordinates: ig.parca } });
   }
-  harita.getSource("isgal").setData({ type: "FeatureCollection", features: fs });
+  harita.getSource("isgal").setData({ type: "FeatureCollection",
+    features: fs.map(function (f) {
+      return { type: f.type, properties: f.properties, geometry: f.geometry };
+    }) });
+  _isgalGunluk = fs;
   isgalLejanti(fs);
+}
+
+// Not #658 (30.12.2026): lejant yalnız GÖRÜNEN alandaki işgalcileri sayar.
+// Kutular kayıt başına bir kez hesaplanır; kamera durunca 200 ms gecikmeyle
+// yenilenir (kaydırma sırasında iş yapılmaz).
+var _isgalGunluk = [];
+var _isgalZaman = null;
+var _isgalDinliyor = false;
+
+// Her halka için [batı, güney, doğu, kuzey]. Kayıt başına tek kutu, deniz aşırı
+// parçaların arasını da «görünür» sayardı.
+function isgalKutulari(ig) {
+  if (!ig.kutular) {
+    ig.kutular = ig.parca.map(function (p) {
+      var k = [Infinity, Infinity, -Infinity, -Infinity];
+      p[0].forEach(function (c) {
+        if (c[0] < k[0]) k[0] = c[0];
+        if (c[1] < k[1]) k[1] = c[1];
+        if (c[0] > k[2]) k[2] = c[0];
+        if (c[1] > k[3]) k[3] = c[1];
+      });
+      return k;
+    });
+  }
+  return ig.kutular;
+}
+
+function isgalGorunur(ig, b) {
+  var bati = b.getWest(), dogu = b.getEast(), guney = b.getSouth(), kuzey = b.getNorth();
+  return isgalKutulari(ig).some(function (k) {
+    if (k[3] < guney || k[1] > kuzey) return false;
+    // dünya kopyaları: görünüm ±180'i aşabilir
+    return [-360, 0, 360].some(function (d) { return k[2] + d >= bati && k[0] + d <= dogu; });
+  });
 }
 
 // Taralı alan tek başına anlamsız; devirde olduğu gibi burada da kim işgal etti
@@ -6874,6 +6913,18 @@ function isgalLejanti(fs) {
     el.className = "devir-lejant isgal-lejant";
     document.getElementById("harita").appendChild(el);
   }
+  if (!_isgalDinliyor) {
+    _isgalDinliyor = true;
+    harita.on("moveend", function () {
+      clearTimeout(_isgalZaman);
+      _isgalZaman = setTimeout(function () {
+        isgalLejanti(_isgalGunluk);
+        if (ISYAN.fs) isyanLejanti(ISYAN.fs);
+      }, 200);
+    });
+  }
+  var sinir = harita.getBounds();
+  fs = fs.filter(function (f) { return isgalGorunur(f.kayit, sinir); });
   if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
   el.style.display = "";
   // 🔴 ORAN ÇEVRİLDİ (DALGA-0068 H-0001): işgalci rengi artık BASKIN (%62),
@@ -7243,6 +7294,12 @@ function isyanLejanti(fs) {
     el.className = "devir-lejant isyan-lejant";
     document.getElementById("harita").appendChild(el);
   }
+  // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
+  var sinir = harita.getBounds();
+  fs = fs.filter(function (f) {
+    if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
+    return isgalGorunur(f.kayit, sinir);
+  });
   if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
   var LJ = (window.ISYAN_TARAMA && window.ISYAN_TARAMA.lejant) || {}, grup = {}, sira = [];
   fs.forEach(function (f) {
