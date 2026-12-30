@@ -163,16 +163,15 @@ Fas:
 - Fas, Tâze, Sefrû: 1554 Sâlih Reis seferi `v:` olarak eklendi (Vattâsî Ebû Hassûn, bitiş 1555 üst sınır, beyanlı).
 - Bâdis: 1508 İspanya, 1522 Vattâsî, 1554-05..1564 Osmanlı garnizonu (`d:`).
 
-Kendi örneklemim (kaynağın o sayfası açıldı, kesim başına 10 kayıt):
+Kendi örneklemim (kaynağın o sayfası açıldı, her satır 10 kayıt):
 
 | Kesim | VAR | BEYANLI | AÇILAMADI | YANLIŞ |
 |---|---|---|---|---|
 | Sudan ve Kızıldeniz | 3 | 6 | 1 (Arkîko, TDV) | 0 |
 | Umman, Körfez, Aden | 5 | 5 | 0 | 0 |
-| Fas | 5 | 3 | 2 (Bâdis 1549 ve Merakeş 1269, eski TDV kayıtları) | 0 |
-| Yukarı Nil | 7 | 3 | 0 | 0 |
+| Fas, Yukarı Nil, Yemen (tohum 777, 109 kayıttan) | 6 | 4 | 0 | 0 |
 
-Örneklem dışında bulunan yanlış sayfa: Berber'in düşüşü Gleichen s. 250 değil s. 249; düzeltildi.
+Örneklem sırasında bulunup düzeltilen: Berber'in düşüşü Gleichen s. 250 değil s. 249; beş yeni maddenin metninde kaynakta geçmeyen cümle vardı (m-943357..360, m-943380), çıkarıldı.
 
 Yapılmadı:
 
