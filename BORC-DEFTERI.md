@@ -3635,3 +3635,39 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Medea 1350:** Ebû Sâbit'in kısa süreli alışı ve Ebü'l-Hasan'ın geri dönüşü (Mercier II s. 302-303) yazılmadı.
 - **Sîva 1914-1916:** Wavell s. 36 vahayı Senûsîlerin kalesi sayar; harita Ekim 1916'ya kadar İngiliz işgali gösteriyor.
 - **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).
+
+- [ ] B-ABI-OSMANLI-3012 (30.12.2026): Osmanli cografyasi abi merkez turu kismi. 41 dilimde merkez adi eslesmedi, 13 dilime "merkez gunu kaynaksiz" beyani, 756 dilimin merkez kaynagi okunup sinanmadi. Ayrinti denetim/ABI-OSMANLI-3012.md.
+- [ ] B-ABI-OSMANLI-3012-2 (30.12.2026): 30 merkezde 121 merkez donemi ACILAMADI (cogu TDV; Iranica 403). KARAR: Iskodra zeta 1360-1396 (hrv. enc. ve TDV alintisi 1396 oncesi Osmanli der). Iskodra 29.04.1991 ve Nahcivan 18.10.1991 gunleri teyitsiz. Yanbolu ve Babaeski 1410 Musa arasi yok. Ayrinti denetim/ABI-OSMANLI-3012.md.
+- [ ] B-ABI-OSMANLI-3012-3 (30.12.2026): 121 merkez dönemi AÇILAMADI: DOĞRULANMIŞ SAYILMAZ (merkez: dönem sayısı — gösterilen kaynağın açılamama nedeni). Bu merkezlere bağlı abi dilimleri de sınanmamıştır. 30 merkez dışındaki merkezler hiç sınanmadı.
+  - Lugos (Lugoj): 11 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 8, LoC açılamadı 2, diğer (bu turlarda açılıp okunmadı) 1
+  - Behisni (Besni): 10 — TDV (istek atılmadı) 10
+  - Temeşvar: 8 (3 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 6, LoC açılamadı 2
+  - Tebriz: 7 — TDV (istek atılmadı) 5, Iranica 403 2
+  - Cizre: 7 — TDV (istek atılmadı) 7
+  - Urfa: 7 — TDV (istek atılmadı) 7
+  - Kütahya: 6 — TDV (istek atılmadı) 6
+  - Ahıska: 6 — TDV (istek atılmadı) 6
+  - Haram (Banatska Palanka): 6 — TDV (istek atılmadı) 5, diğer (bu turlarda açılıp okunmadı) 1
+  - Mora (Tripoliçe): 5 — TDV (istek atılmadı) 4, diğer (bu turlarda açılıp okunmadı) 1
+  - Avlonya: 5 — TDV (istek atılmadı) 4, diğer (bu turlarda açılıp okunmadı) 1
+  - Belgrad: 5 — TDV (istek atılmadı) 3, diğer (bu turlarda açılıp okunmadı) 2
+  - İznik: 4 (4 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 4
+  - Rudnik: 4 — TDV (istek atılmadı) 2, diğer (bu turlarda açılıp okunmadı) 2
+  - İstanbul: 4 — TDV (istek atılmadı) 4
+  - İşkodra: 4 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 3, diğer (bu turlarda açılıp okunmadı) 1
+  - Şumnu: 3 (1 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 1, LoC açılamadı 2
+  - Tırnova: 3 (1 dönemde yerine okunmuş kaynak eklendi) — LoC açılamadı 2, diğer (bu turlarda açılıp okunmadı) 1
+  - Hasköy (Haskovo): 3 — TDV (istek atılmadı) 2, LoC açılamadı 1
+  - Ayasuluk (Selçuk): 2 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 2
+  - Küçük Kaynarca: 2 (1 dönemde yerine okunmuş kaynak eklendi) — LoC açılamadı 2
+  - Rusçuk: 2 (1 dönemde yerine okunmuş kaynak eklendi) — LoC açılamadı 2
+  - İzmit: 2 (2 dönemde yerine okunmuş kaynak eklendi) — TDV (istek atılmadı) 2
+  - Şamahı: 2 — TDV (istek atılmadı) 2
+  - Tutrakan: 1 — LoC açılamadı 1
+  - Nahçıvan: 1 — TDV (istek atılmadı) 1
+  - Balçık (Balchik): 1 — LoC açılamadı 1
+  - İşkodra zeta 1360-1396 kararı KAPANDI (ABI3, Ç-ISKODRA-3012): Osmanlı 1393-1395 ayrıldı, m-943220/221. denetle koşulmadı.
+- [ ] B-ABI-OSMANLI-3012-4 (30.12.2026): İşkodra 29.04.1991 ve Nahçıvan 18.10.1991 günleri teyitsiz; Konstantin Balšić’in Danj’ı (1393-1395) atlasta nokta değil, işlenmedi; Sveti Srđ de öyle. E. Malaj (Studime Historike 2024/2) tam metni açılamadı (ih-revista.edu.al 526). Veri değişti: paketle yenile + denetle KASA’da (7e tavanı kaldırılmış, bloke etmez).
+- [ ] B-ABI-OSMANLI-3012-5 (30.12.2026): Güney Dobruca fiilî devir: 17 köy ve Küçük Kaynarca’nın hangi bölgede (21/25/28.09, 01.10.1940) kaldığı okunmadı (Craiova Ek B haritası / L1-L3). m-018131 metnindeki "fiilî devir günü doğrulanmadı" cümlesi eskidi (çeviri borcu doğurmasın diye değiştirilmedi); m-943240 çevirisi yok.
+- [ ] B-ABI-OSMANLI-3012-6 (30.12.2026): Dömeke 1311-1394: 1388 sonu ve 1388-1394 Bizans dilimi doğrulanmadı. Miller 1908 s.346: 1393’te Sırp vali Chlapen elindeyken Bayezid aldı (atlas d: 1394-01-01). s.224: 1310 dolayında Katalanlar Dömeke’yi aldı; s.247: Fadrique dönemi. Hakem gerek: TIB 1 (Koder-Hild) ya da Loenertz; okunmadı. ÇELİŞKİ defterine aktarılacak.
+- [ ] B-ABI-OSMANLI2-3012 (30.12.2026): 121 AÇILAMADI merkez döneminden 80 doğrulandı (çoğu yıl düzeyinde), 1 değişti, 40 KALDI. 9 açık çelişki CELISKI-DEFTERI.md Ç-*-3012 (öncelik Ç-SAMAHI: 1733/1734, m-013446). Ayrıntı denetim/ABI-OSMANLI2-3012.md.
