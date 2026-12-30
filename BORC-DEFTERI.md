@@ -3420,3 +3420,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] BIRLESIK-T2-6: Şiraz 1729-12-01 diliminin kaynağı 1503'ü anlatıyor; yılı ya da yeri uymayan 374 `kaynak:` adayı tek tek okunmadı.
 - [ ] BIRLESIK-T2-7: Tanis ve Feremâ'nın 1798-1801 kendi giriş/boşaltma günleri aranmadı (gün komşudan). Ternopil Rus işgali yalnız ay (Ağustos 1914).
 - [ ] BIRLESIK-T2-8: Çeviri bekleyen 135 madde (kimlikler raporda).
+
+## KAYNAK374-3012 (30.12.2026) — kaynak adayı taramasından kalanlar
+- B-KAYNAK374-1: Athlone / Sligo / Tralee 1281-1603 «irlanda» sahipliğinin akademik kaynağı YOK (denenmedi: DIB); ic_not'ta "kaynağı doğrulanmadı". Athlone'da Anglo-Norman idaresi olasılığı sahip değişikliği gerektirebilir.
+- B-KAYNAK374-2: Chełmno 1772 devri — okunan zpe.gov.pl Kraliyet Prusyasını anar, Chełmno'yu adıyla anmaz; şehre özgü akademik teyit gerek.
+- B-KAYNAK374-3: Aquileia — 1915-05 İtalyan girişi (Treccani) isg: olarak yazılmadı; 1509 (Treccani) / 1511 (Gradisca kaydı) başlangıç çelişkisi.
+- B-KAYNAK374-4: Arkadia 1821-04-02 başlangıç günü kaynaksız (merkez Tripoliçe 1821-10-05).
+- B-KAYNAK374-5: Britannica'ya dayanan dilimler (Harlech, Donegal, Sligo, Athlone, Tralee, Călărași) akademik kaynakla değiştirilmeli.
+- B-KAYNAK374-6: Toruń zincirini devralan başka kayıtlar ve Roma zincirinden 1870 devralan başka Umbria/Marche kayıtları bu taramanın dışında; taranmadı.

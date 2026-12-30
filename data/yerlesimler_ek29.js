@@ -910,7 +910,7 @@ window.YERLESIMLER_EK29 = [
 //   noktalara YAZILMADI — şehir düzeyi gün kaynakta bulunamadı.
 { ad:"Kule (Turnu Măgurele)", kaynak:"TDV yergogu + TDV nigbolu + TDV eflak; L. Maxim 'Raiaua Turnu (1419-1829)' (2006) — KUTU-B-1014", tur:"kale", lat:43.749, lon:24.871, g:0, k:0,
   s:[{f:"1281-01-01",t:"1330-01-01",d:"macaristan",kaynak:"BEYAN bölge sahibi: TDV eflak 'Macarlar'ı 1330 yılında Posada mevkiinde yenerek istiklâlini ilân etti' (bölge düzeyi; şehir düzeyi hüküm bulunamadı)"},
-     {f:"1330-01-01",t:"1396-09-25",d:"eflak",kesinlik:{f:"yil",t:"yil"},kaynak:"TDV eflak (1330) · t: TDV yergogu (aşağıda)"},{f:"1402-07-28",t:"1417-01-01",d:"eflak",kesinlik:{f:"yil",t:"yil"},kaynak:"TDV eflak (1330) · t: TDV yergogu (aşağıda)"},
+     {f:"1330-01-01",t:"1396-09-25",d:"eflak",kesinlik:{f:"yil",t:"yil"},kaynak:"TDV eflak (1330) · t: TDV yergogu (aşağıda)"},{f:"1402-07-28",t:"1417-01-01",d:"eflak",kesinlik:{f:"yil",t:"yil"},kaynak:"TDV eflak (1330) · t: TDV yergogu (aşağıda) · KAYNAK374-3012: 1402-1417 sahipliği Eflak voyvodalığı (bölge) zincirinden devralındı; 1402 ucu Ankara Savaşı günü, 1417 ucu TDV `eflak` (yalnız yıl). 1330 cümlesi bu aralığı tarihlemez; şehre özgü tanık okunmadı. BEYANLI YAKLAŞIKLIK."},
      {f:"1877-05-21",t:"1881-03-26",d:"romanya",kaynak:"TDV romanya: '9 Mayıs 1877 tarihinde bağımsızlığını ilân etti'"},
      {f:"1881-03-26",t:"1947-12-30",d:"romanya-kralligi"},
      {f:"1947-12-30",t:"1989-12-22",d:"romanya-halk",kaynak:"LoC Romania Country Study"},
