@@ -11,7 +11,10 @@ Düzeltilenler bu dalın commit'lerindedir ve haritaya ancak koşudan sonra yans
 - Küçük adalar ve kıyılar boyasız: Turneffe, Ambergris, Carriacou, Grenadinler, Barbados güneydoğusu, Jamaika batı ucu, Bahamalar, Saint Lucia/Vincent doğusu.
 - Taşma: Marie-Galante Dominika rengi; Anguilla ve Saint-Barthélemy Hollanda Antilleri rengi; Guyana boyası Surinam'da Nickerie'ye.
 
+- Venezuela: doğuda (Orinoco deltası, Guayana) boyasız alanlar 1831-1899; 1948 sonrası güneybatıda ve Paria'da sınır çizgisi kırıntıları.
+
 ## Veri (kaynak aranmalı)
+- El Salvador noktalarında 1821-09-15 – 1823-07-01 beyanlı boşluk duruyor (Honduras ve Nikaragua gibi); Guatemala noktalarında `guatemala` seçildi.
 - Managua 1933'ten önce, Mosquito kıyısı 1894'ten önce sahipsiz (1860 Managua antlaşması görünmüyor).
 - El Salvador'un federasyondan ayrılış günü bulunamadı (1841 yıl hassasiyetli). Guatemala 1847 cumhuriyet ilanı okunamadı.
 - Venezuela 1811-1814 ve 1817-1821 yurtsever yönetim modellenmedi (beyanlı).
