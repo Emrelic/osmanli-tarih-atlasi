@@ -61,7 +61,7 @@ window.KRONOLOJI_PORTEKIZ_B = [
   d:"1820 Porto devriminin çağırdığı Cortes, 23 Eylül 1822'de anayasayı onayladı; egemenlik ulusa verildi, yasama doğrudan seçilen tek meclise, yürütme krala ve devlet sekreterlerine, yargı mahkemelere bırakıldı. Kral VI. João daha önce Portekiz'e dönmeye karar vermiş ve anayasaya bağlılık yemini etmişti. Anayasa 1824 Abrilada sonrası askıya alındı.",
   kaynak:"Solsten (ed.), Portugal: A Country Study (LoC 1994), 'Revolution of 1820': \"...abolished seignorial rights and the Inquisition, and, on September 23, approved a constitution.\"; EB 1911 'Portugal': \"In 1822, on the advice of D. Pedro, he swore to obey the constitution.\"",
   ic_not:"Yıl: LoC cümlesi 1822'yi 'Brezilya bağımsızlığı' bağlamına bitişik anlatır; 'September 23' LoC'de yıl ile birlikte 1822 anayasasına bağlanmıştır (çalışma 1822 Anayasası). Yıl teyidi EB1911 'swore to obey the constitution (1822)' ile yapıldı; gün için ikinci bağımsız kaynak okunamadı (tek kaynaklı gün)." },
-{ taraflar: ["portekiz"], kimlik:"m-039000","toprak":true,  t:"1822-10-12", b:"Pedro Brezilya İmparatoru ilan edildi (12 Ekim 1822)", tur:"kurulus", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["portekiz"], kimlik:"m-039000", odak_yer:["Rio de Janeiro"],"toprak":true,  t:"1822-10-12", b:"Pedro Brezilya İmparatoru ilan edildi (12 Ekim 1822)", tur:"kurulus", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","brezilya","bagimsizlik"],
   yer_id:"",
   d:"LoC çalışmasına göre Brezilya'nın bağımsızlığı 12 Ekim 1822'de Pedro'nun anayasal imparator ilan edilmesiyle resmîleşti. 7 Eylül 1822 'İpiranga Çağrısı' kopuşun siyasi beyanıdır; 12 Ekim ise Pedro'nun imparatorluk unvanını aldığı gündür.",

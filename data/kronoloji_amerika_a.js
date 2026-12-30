@@ -78,7 +78,7 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"...fixed his headquarters at Angostura on the Orinoco. At the opening of the congress which assembled in that city on the 15th February 1819 he submitted an elaborate exposition of his views on government, and concluded by surrendering his authority into the hands of congress.\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. 'Yeniden başkomutan seçildi' ifadesi EB'nin 'Being, however...' devam cümlesinden çıkarım (cümlenin kalanı okunmadı), d:'de ana olgu değil. Atlasın 1819-12-17 maddesiyle birlikte okunur." },
 
-{ taraflar: ["gran-kolombiya", "ispanya"], kimlik:"m-038989","toprak":false,  t:"1820-11-25", b:"Trujillo ateşkesi: Bolívar ve Morillo altı aylık mütareke yaptı", tur:"antlasma", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["gran-kolombiya", "ispanya"], kimlik:"m-038989", odak_yer:["Mérida (Venezuela)"],"toprak":false,  t:"1820-11-25", b:"Trujillo ateşkesi: Bolívar ve Morillo altı aylık mütareke yaptı", tur:"antlasma", onem:3, dunya:1, kapsam:"ic",
   etiket:["bagimsizlik","bolivar","ateskes"],
   yer_id:"",
   d:"İspanya'da 1820 liberal darbesi sonrası Bolívar'ın hamlesiyle 25 Kasım 1820'de Trujillo'da altı aylık bir mütareke imzalandı. Bolívar, İspanyolların uzlaşmaya yanaşabileceğini umuyordu; ateşkes bu yüzden bir Bolívar kazanımıdır ve Carabobo'ya (24 Haziran 1821) giden yolu hazırladı.",
@@ -191,7 +191,7 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Mexico': \"...the Congress elected him emperor. He was crowned on the 21st of July 1822. Fresh conflicts broke out between him and the Congress, and Antonio Lopez de Santa Anna, captain-general of Vera Cruz, proclaimed a republic...\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Seçim günü bu cümlede yoktur (yalnız taç giyme günü okundu). 'Bir yıl dolmadan devrildi' hesabı EB'nin 1823 tarihlerinden (abdikasyon günü EB'de 19 Nisan 1823, standart 19 Mart 1823; bkz. dosya başı YAZILMAYAN) çıkarımdır, günsüz yılsal ifade. Atlasın 1821-09-27 künyesindeki 'kısa ömürlü I. Meksika İmparatorluğu (Iturbide)' ifadesinin gün-hassas karşılığı." },
 
-{ taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-039067","toprak":false,  t:"1861-10-31", b:"Londra Sözleşmesi: Britanya, Fransa ve İspanya Meksika'ya ortak müdahale kararı aldı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-039067", odak_yer:["Londra"],"toprak":false,  t:"1861-10-31", b:"Londra Sözleşmesi: Britanya, Fransa ve İspanya Meksika'ya ortak müdahale kararı aldı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
   etiket:["meksika","fransa","mudahale"],
   yer_id:"",
   d:"Meksika'nın dış borçlarını ödemeyi askıya almasının ve yabancılara karşı işlenen suçların gerekçesiyle Britanya, Fransa ve İspanya 31 Ekim 1861'de Londra'da ortak müdahale sözleşmesi imzaladı. Britanya ve İspanya Mart 1862'de çekildi; Fransa tek başına müdahaleyi sürdürüp II. Meksika İmparatorluğu'nu kurdu.",

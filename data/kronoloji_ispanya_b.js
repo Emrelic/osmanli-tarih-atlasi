@@ -132,7 +132,7 @@ window.KRONOLOJI_ISPANYA_B = [
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 
 // === E) AMERİKA BAĞIMSIZLIK DÖNEMİ ve ARDILLARI (1821-1822) =========================
-{ taraflar: ["ispanya", "yeni-ispanya"], kimlik:"m-038994","toprak":true,  t:"1821-08-24", b:"Córdoba Antlaşmaları: İspanya Yeni İspanya'nın bağımsızlığını fiilen kabul etti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
+{ taraflar: ["ispanya", "yeni-ispanya"], kimlik:"m-038994", odak_yer:["Puebla de los Ángeles"],"toprak":true,  t:"1821-08-24", b:"Córdoba Antlaşmaları: İspanya Yeni İspanya'nın bağımsızlığını fiilen kabul etti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["diplomasi","meksika","bağımsızlık","yeni-ispanya"],
   d:"İspanyol Genel Kaptanı Juan O'Donojú ile Meksika İmparatorluğu temsilcisi Agustín de Iturbide, Veracruz'un iç kesimindeki Córdoba kasabasında bir araya gelerek Meksika'nın bağımsızlığını tanıyan antlaşmaları imzaladı. Antlaşma Yeni İspanya Genel Valiliği'nin sonunu belgeler; Meksika İmparatorluğu İspanyol hanedanından bir prensin tahtına davet edilmesini öngörüyordu.",
   kaynak:"es.wikisource.org, 'Tratados de Córdoba' (Tratados celebrados en la villa de Córdoba el 24 del presente...): \"Verificóse la entrevista en la villa de Córdoba el 24 de Agosto de 1821\"",
