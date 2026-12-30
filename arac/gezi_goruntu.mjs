@@ -50,7 +50,9 @@ const ac = async () => {
   await c("Page.enable"); await c("Runtime.enable");
   await c("Emulation.setDeviceMetricsOverride", { width: 1200, height: 760, deviceScaleFactor: 1, mobile: false });
   await c("Page.navigate", { url: SITE });
-  for (let i = 0; i < 90; i++) { await bekle(1000); if (await js("typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA") === true) break; }
+  // Başka devlette ODAK_AYARLA da beklenir: yavaş makinede (LAB, 30.12) harita hazır olup app.js'in sonu yetişmeyince bütün maddeler HATA verdi.
+  const hazir = "typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA" + (DEVLET === "osmanli" ? "" : "&&typeof ODAK_AYARLA==='function'&&!!window.ODAK_GEZINTI");
+  for (let i = 0; i < 150; i++) { await bekle(1000); if (await js(hazir) === true) break; }
   await bekle(6000);
   if (nesil === 1) console.log("koşu", await js("KOSU_DAMGA.no"), "· madde", L.length);
   await js(`(()=>{const e=document.createElement('div');e.id='gz-yazi';e.style.cssText='position:fixed;left:0;top:0;z-index:2147483647;background:#fff;color:#000;font:bold 15px sans-serif;padding:3px 6px;max-width:760px';document.body.appendChild(e);})()`);

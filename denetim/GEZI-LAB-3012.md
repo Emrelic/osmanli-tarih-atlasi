@@ -11,6 +11,7 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
 |---|---|---|
 | isvec-birlik-oncesi | 24 | 24 |
 | isvec | 50 | 50 |
+| danimarka | 61 | 61 |
 
 ## Düzeltilen (bu dalda, kaynaklı)
 
@@ -36,6 +37,26 @@ Yakın plan teyidi için ayrıca canlı sitede gün + merkez + zoom çekimi yap�
 - m-038689 başlığındaki «Dalarna» kaynakta yok (başlık çeviri anahtarı, değiştirilmedi).
 - m-010719 (1521 Dalarna ayaklanması) kamerası bütün Avrupa'yı gösteriyor (`kapsam_genis`).
 - 1714-09-19 «Osmanlı topraklarını terk etti» maddesine site odak gezintisinde ulaşılamıyor (araç: MADDE YOK).
+
+## Danimarka gezisi (61 madde)
+
+Toprak tarafında yeni kesin kusur bulunmadı; Jämtland bulgusu 1527, 1536, 1570 görüntülerinde de görünüyor (düzeltildi).
+- **Site/kamera:** odak gezintisinde (`--devlet danimarka`) şu maddeler `yer_id` taşıdığı hâlde kamera kıta/küre ölçeğine açılıyor:
+  m-038787 Lutter 1626-08-27 (z2.0), m-033880 Lübeck 1629-01-01 (z2.0), m-038820 Taastrup 1658-02-28 (z2.1),
+  m-038823 Sund 1658-11-08 (z2.1), m-038826 Rigsdag 1660-09-20 (z2.1). m-039071 Düppel ve m-039072 Alsen
+  (`yer_id:"Sønderborg"`) kamerası Zelanda'ya (11.1, 55.6) gidiyor. Veri değil, sitenin odak kamerası.
+- Danimarka Altın Kıyısı (Keta 1784, 1850) ve Christiansborg: Danimarka kaleleri haritada görünmüyor (küçük ölçek; nokta var mı bakılmadı).
+
+## NOT AÇILACAK (LAB'da GitHub token 401 — `not_ac.py` bir kez denendi, açılmadı)
+
+1. **Mecklenburg ve Yeni Pomeranya 1806-1871 "ALMANYA" boyanıyor** · gün 1831-05-28 · merkez 53.8 K, 12.6 D · yarıçap 120 km.
+   `almanya` künyesinin adı "Kutsal Roma 962-1806" ama 1945'e kadar açık. 1831'de Rostock, Schwerin, Neubrandenburg,
+   Prenzlau, Stralsund, Greifswald, Wolgast `almanya`; komşu Anklam/Pasewalk/Ueckermünde `prusya`.
+   Olmalı: Mecklenburg-Schwerin, Mecklenburg-Strelitz (künye var, f 1815-06-17), Prusya (Uckermark; 1815'ten Yeni Pomeranya).
+   Neubrandenburg ve Prenzlau 1281-1945 tek parça `almanya`. Bölge LAB dışı (Almanya) — çözüm Almanya gezisine.
+   Metin: LAB scratchpad `not_almanya.txt` (aynı içerik bu madde).
+2. **Saaremaa/Hiiumaa (Ösel) 1281-1920 boyasız** · gün 1700-01-01 · merkez 58.4 K, 22.6 D · yarıçap 90 km.
+   LAB çözüyor (aşağıda "Ösel"); çözülemezse not açılmalı.
 
 ## Düşen şüpheler (yakın planla teyit)
 
