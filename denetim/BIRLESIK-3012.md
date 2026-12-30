@@ -22,35 +22,40 @@ Aynı alanda çakışma (5 kayıt):
 
 Alan düzeyinde kendiliğinden birleşen satırlar: Isfahan, Floransa, Pisa, Tırnova, Varna, Şumnu, Travnik, İzvornik, Foça, Livno, Yayça, Srebrenik, Yergöğü, Brüj, Gent, Ypres, Anvers, Brüksel, Namur, Mons, iki Bulgaristan zinciri, m-014745, Flensburg, Niebüll, Münster, Dortmund, Aachen, Koblenz, Düsseldorf, Saarbrücken, Trier, Delfzijl, Winschoten, m-010594 bloğu. (Çakışan blokta duran komşu satırlar da sayılıdır.)
 
-### Belirsiz kalanlar
+### Belirsizlerin kararı (ikinci iş, 30.12.2026)
 
-- **Betar ve Birüssebi `bit:`** — gezi-b "o devirde var olduğu iddia edilmez" diye `bit:1281`i korumuştu; bit-yasayan yer bugün yaşadığı için kaldırdı. Kaldırıldı, çünkü `bit:` yeri 1281'de sona erdirir. 1281-1900 arasında yerleşim varlığı okunmadı; doğru çözüm kaynaklı `kur:` olabilir.
-- **Bandung, Tasikmalaya, Sukabumi `kur:1948-02-26` ve Hayraw `kur:1794-01-01`** — gezi-b zinciri 1281'e uzattı, `kur:` yerinde kaldı (Değişmez 5). `kur:` kaldırıldı, çünkü ikisi de kuruluş günü değildi (Pasundan künyesinin günü; "haritada görünme alt sınırı"). Bedeli: bu adlar 1281'den itibaren haritada görünebilir. Öteki yol `devir_beyani` idi, ama muaf tavanını (2) aşar; hüküm ister.
-- **Asti 1395-1447** — kaynak "Visconti/Orléans" diyor; Visconti künyesi 1395-05-11'de bittiği için kalan dilim `milano-dukaligi` yazıldı. Orléans (Fransa) seçeneği okunmadı.
+- **Birüssebi:** `kur:1900-01-01` (yıl; Amara, Law and History Review 36/4, 2018, özet; Bochum projesi). TDV 403, okunmadı. 1900 öncesi dönemler kırpıldı.
+- **Bandung:** `kur:1810-01-01` (yıl; Prasetyo, Lembaran Sejarah 15/1, 2019: kararname 25 Eylül 1810).
+- **Kuruluş yılı kaynaksız, yalnız görünme alt sınırı (beyanlı):** Sukabumi 1813, Tasikmalaya 1901, Hayraw 1794. Hiçbiri artık 1281'den görünmez.
+- **Betar:** kalıyor. Hütteroth-Abdulfattah okunamadı; dayanak IPCC Battir raporu (2020): köy çekirdeği Memlük devrinden beri meskûn.
+- **Asti 1395-1447:** `milano-dukaligi` kalıyor.
 
 ## Dallar arası uyum için değiştirilenler
 
-- Merkezinin günü başka dalda değişen, zinciri devralınmış noktalar merkeze uyduruldu: Cremona (Milano 1814-04-28), Volterra (Floransa 1532-04-27 ve 1814-05-01), Nîl (Hille/Kerbelâ 1470-01-01), Riyad (Hacrülyemâme) (Riyad 1773-01-01).
+- Merkezinin günü başka dalda değişen, zinciri devralınmış noktalar merkeze uyduruldu: Cremona (Milano 1814-04-28), Volterra (Floransa 1532-04-27 ve 1814-05-01), Riyad (Hacrülyemâme) (Riyad 1773-01-01).
 - İsfahan 1722: gezi-c'nin 25 Ekim günü yerine **1722-11-10** (Ç-ISFAHAN-1722-B); safevi bitişi, galzay başlangıcı ve m-026096 birlikte.
 - Filistin noktası, abi merkezi Remle'nin yeni gününe (1516-09-27) uyduruldu.
 - Delfzijl ve Winschoten, abi merkezleri Groningen'in yeni gününe (1514-11-03) uyduruldu.
-- Yerleşim kırılması taşınmış, maddesi eski günde kalmıştı; madde de taşındı: m-010242 (Arras, 1493-05-23), m-011810 (Hulst, 1591-09-24; günün kaynağı hakemsiz), m-010551 (Groningen, 1514-11-03).
+- Yerleşim kırılması taşınmış, maddesi eski günde kalmıştı; madde de taşındı: m-010242 (Arras, 1493-05-23), m-011810 (Hulst, 1591-09-24; ay hakemli, gün Motley'nin monografisinden, hakemli dergide bulunamadı), m-010551 (Groningen, 1514-11-03).
 - Çakışan 5 kimlik gezi-c'de taşındı: m-990002→m-991002, m-990003→m-991003, m-990004→m-991004, m-990005→m-991005, m-990006→m-991006. m-990002…007 yer-esleme'de kaldı.
 - Kimliksiz madde (Toskana, 1814-05-01) m-991007 aldı.
 - Mükerrer kaldırıldı: m-980102 (m-017971 ile aynı gün, aynı kaynak); m-014760 (yalnız yıl) → m-950109 (1815-06-17), kaynağı eklendi.
 - Yeni madde m-991008: Cuenca 1177-09-21 (yeni kırılmanın maddesi yoktu; kaynak yerleşim kaydından, bu oturumda yeniden açılmadı).
 
-## Uydurulmayan, açık kalan "gün komşudan" kayıtları
+## Merkeze bağlı noktalar ve maddeler (ikinci iş)
 
-Merkezinin günü bu gece değişti, bu noktalar eski günde (dal sahibi karar vermeli):
+- **Bağdat geri alındı:** 1470 → 1469-01-01 (Bağdat + 11 Irak noktası + Nîl, madde m-009940). Kapalı hüküm Ç-BAGDAT-1469 yılı 1469 der. 12 bağlı nokta (Kerkük, Erbil, Tikrit…) zaten 1469'daydı.
+- **Bosna 1878, kendi günü bulunanlar** (K.K. Kriegs-Archiv, 1879): Bijeljina 20 Eylül · Bileća 16 Eylül · Orašje 15 Eylül (bağlamdan) · Ostrovica 26 Eylül. **Merkezden:** Blagay 5 Ağustos (Mostar).
+- **Merkezden devralınan:** Legnano 1814-04-28 (Milano) · Menfûha 1773-01-01 (Riyad) · Katar Yarımadası (iç) 1795-01-01 (Ukayr, yalnız yıl; 1795-1868 beyanlı boşluk veriye yazıldı).
+- **Biloxi:** 1803-12-20 → 1811-01-01 (yıl; Cox, West Florida Controversy, 1918, s. 580-581); yeni madde m-991009.
+- **Toskana:** toprak devri 1814-05-01 (m-991007, m-014749); m-014750 dükün 17 Eylül 1814 dönüşüne çevrildi (DBI).
+- **İsfahan sonrası:** m-013336 ve m-013337 1722-11-10; m-970108 ve Kazvin kırılması 1722-11-10 (alt sınır, kaynak yalnız yıl).
+- **Açık:** Bihaç kırılması 19 Eylül (Kriegs-Archiv), m-016174 18 Eylül 1878 (TDV). Legnano maddesi m-015679 1859-11-10'da kırılmasız.
+- Künye ve kronoloji_iran/safevi katmanlarında aynı olayın ikinci maddesi duruyor (dokunulmadı): Saraybosna m-950112/m-016173 · Anvers m-990006/m-011751 · Reşt m-970103/m-017558 · İsfahan 1722 m-013339 / m-026097 / m-026096.
 
-- Mostar 1878-08-05: Blagay 1878-07-29 · Trebinye 1878-09-07: Bileća 1878-07-29 · Tuzla 1878-09-22: Bijeljina, Orašje 1878-07-29 · Bihaç 1878-09-19: Ostrovica 1878-09-18
-- Bağdat 1470-01-01: Kerkük, Kasr-ı Şîrîn, Tikrit, Erbil, Kifri, Tuz Hurmatu, Âne, Hît, Köysancak, Hayraw, Altınköprü, Kızılrubat 1469-01-01
-- Milano 1814-04-28: Legnano 1814-04-16 · Riyad 1773: Menfûha 1744 · Ukayr 1795-01-01: Katar Yarımadası (iç) 1795-04-01 · Mobile 1813: Biloxi 1803-12-20 (B-GEZIC-BILOXI)
-- Toskana: m-014750 (1814-09-01, "restore edildi") duruyor, ama kırılma artık 1814-05-01'de (m-991007); biri ötekinin kopyası mı, dük dönüşü mü, karar gerekir. Bihaç maddesi m-016174 18 Eylül, kırılma 19 Eylül 1878. Legnano maddesi m-015679 1859-11-10'da kırılmasız kaldı.
-- Künye ve kronoloji_iran/safevi katmanlarında aynı olayın ikinci maddesi duruyor (atlasın iki katmanlı düzeni, dokunulmadı): Saraybosna m-950112/m-016173 · Anvers m-990006/m-011751 · Reşt m-970103/m-017558 · İsfahan 1722 m-013339 / m-026097 / m-026096 (üçü de 11-10)
-- İsfahan 1722-11-10 olunca iki madde sırada önde kaldı: m-013337 ve m-013336 (Mahmud'un şah ilanı, 1722-10-25) ve m-970108 (Kazvin, 1722-11-01, "İsfahan'ın düşüşünden sonra"; gün kaynaksız, yalnız yıl).
-- 1897-98 Teselya (7 nokta) ve 1916-18 İran (Tebriz, Hemedan, Kirmanşah, Urmiye) `isg: d:"osmanli"` taşıyor; boyaması motorda ölçülmedi, `osmanli` için `devletler.js` künyesi yok, denetle "künyesiz" sayar (ihlal değil).
+## `isg: d:"osmanli"` (11 nokta: Teselya 1897-98, İran 1916-18)
+
+Yalnız kod okundu, değişiklik yok. `uret_petek.py` `isg:`i okumaz (`girdi.py`: kasten); taban rengi yasal sahibin kalır. `uret_devirler.py` örtü üretir, ama `renkler.py` `BOYALAR`da `osmanli` yok: ana şerit gri `#888888` olur. Yerleşimlerde `d:`/`v:` olmadığı için ince şerit de Yunan/Kaçar yerine Osmanlı tâbi tonunu (`#a53c4e`) alır. Yani sıradaki `uret_devirler` koşusunda taranır, renkleri yanlış çıkar. Bugünkü `data/devirler.js`te bu örtü yok. Borç: B-BIRLESIK-ISG-OSMANLI-3012.
 
 ## denetle.py
 
@@ -66,9 +71,18 @@ Merkezinin günü bu gece değişti, bu noktalar eski günde (dal sahibi karar v
 
 **Düzeltmeden ve main birleştirmesinden sonraki koşu: çıkış 0**, ihlal yok (venv Python, Değişmez 8 dahil).
 
-Tavan değiştirilmedi. İhlal saymayan iki uyarı: yalnız-taraf kapanışı 8757 (tavan 7488), yıl-temsilî borç 590 (tavan 561). `origin/main`deki değerleri ölçülmedi, artışın ne kadarının bu geceden olduğu bilinmiyor.
+Tavan değiştirilmedi. İhlal saymayan iki uyarı, main ile karşılaştırma (aynı ölçüt, iki ağaç):
 
-"Cebele 1101-1285" satırı `arac/denetle.py` `BEYAN_EDILEN_BOSLUK` listesinde bayat kaldı; silinebilir (dokunulmadı).
+| | tavan | main 5647dd887 | birlesik-3012 | bizden |
+|---|---|---|---|---|
+| yalnız-taraf kapanışı | 7488 | 8278 | 8749 | +471 (491 giren, 20 çıkan) |
+| yıl-temsilî borç | 561 | 580 | 590 | +10 gün |
+
+Main iki tavanı da zaten aşıyor. Girenin 435'i, bit-yasayan dalında `bit:`i kalkıp zinciri açılan 104 yer. Liste: `denetim/BIRLESIK-3012-TARAF.md`. main değerleri `denetle.py` tam koşusuyla da aynı çıktı (30.12, çıkış 0).
+
+İkinci işten sonra birleşik dalda `denetle.py` yeniden koşulmadı; veri ölçütleri (sıfır/ters/çakışan dönem, açık kırılma, künye ömrü, beyansız boşluk, `kur:` öncesi dönem) betikle ölçüldü, yeni ihlal 0.
+
+"Cebele 1101-1285" ve "Katar Yarımadası 1795-04-01" satırları `arac/denetle.py` `BEYAN_EDILEN_BOSLUK` listesinde bayat kaldı; silinebilir (bayat beyan uyarısı ihlal değil) (dokunulmadı).
 
 ## Öteki sınamalar (origin/main'e göre)
 
@@ -76,15 +90,16 @@ Tavan değiştirilmedi. İhlal saymayan iki uyarı: yalnız-taraf kapanışı 87
 - Sıfır, ters, çakışan dönem 0; künye ömrü dışı 0. Künyesiz kimlik 0 → 11 (hepsi `isg: osmanli`).
 - Maddesiz yeni `d:`/`v:`/`s:` kırılması: 0 (Cuenca'nınki yazıldı).
 - `node --check`: değişen 123 js, hata 0. Tarayıcıda açılmadı.
-- Madde: 55 yeni, 2 silinen, 43'ünün günü, 25'inin metni değişti.
+- Madde: 56 yeni, 2 silinen, 48 maddenin günü, 27 maddenin metni değişti.
 
-## Çeviri isteyen olay metinleri (58 kimlik; 34 dilin hepsinde aynı küme)
+## Çeviri isteyen olay metinleri (61 kimlik; 34 dilin hepsinde aynı küme)
 
 Anahtar = dizi:gün:sıra (`arac/ceviri.py` kimliği).
 
 - `OLAYLAR_2S0920:1517-04-15:0` II. Âmir San'a yakınında öldürüldü — Tâhirî Devleti çöktü, Aden kolu sürdü
 - `OLAYLAR_BK_ZINCIR_1024:1813-01-13:0` Ruslar Lenkeran'ı aldı: Talış Hanlığı'nın merkezi Rus eline geçti
 - `OLAYLAR_DEVLETSIZ_1217:1850-01-01:0` Şeyzer’in terk edilmesi (XIX. yüzyıl ortası)
+- `OLAYLAR_DUNYA_BOLGE_1109:1722-11-10:0` Mahmud Hotakî'nin şah ilan edilmesi
 - `OLAYLAR_DUNYA_BOLGE_1109:1729-11-16:0` Nâdir İsfahan'a girdi; Hotakî hâkimiyeti sona erdi
 - `OLAYLAR_EK10:1348-07-08:0` Mecklenburg imparatorluk dükalığı oldu — Stargard toprağı dahil
 - `OLAYLAR_EK10:1806-07-12:0` Biberach Baden’den Württemberg’e geçti (Rheinbund Senedi)
@@ -120,7 +135,7 @@ Anahtar = dizi:gün:sıra (`arac/ceviri.py` kimliği).
 - `OLAYLAR_EK5:1585-08-17:0` Anvers Parma'ya teslim oldu — şehir yeniden İspanyol yönetiminde
 - `OLAYLAR_EK5:1597-01-01:0` Lur-i Küçek atabegliği sona erdi
 - `OLAYLAR_EK5:1656-01-01:0` VOC Buru adasını denetimine aldı
-- `OLAYLAR_EK5:1722-11-01:0` Galzaylar Kazvin’e girdi
+- `OLAYLAR_EK5:1722-11-10:0` Galzaylar Kazvin’e girdi
 - `OLAYLAR_EK5:1723-01-01:0` Galzaylar Kazvin’den çekildi
 - `OLAYLAR_EK5:1724-09-20:0` Galzaylar Şiraz’ı ele geçirdi
 - `OLAYLAR_EK5:1729-12-01:0` Nâdir Galzayları Şiraz’dan çıkardı
@@ -131,6 +146,7 @@ Anahtar = dizi:gün:sıra (`arac/ceviri.py` kimliği).
 - `OLAYLAR_EK7:1656-10-01:0` Kadızadeliler hareketinin sadrazam tarafından bastırılması
 - `OLAYLAR_FRANSA_KONTROL_1027:1493-05-23:0` Senlis Antlaşması: Arras (Artois) Habsburg Maximilian'a döndü
 - `OLAYLAR_KAMERIKA:1780-03-14:0` Gálvez Mobile'ı İngilizlerden aldı
+- `OLAYLAR_KAMERIKA:1811-01-01:0` ABD, Biloxi ve Pascagoula kıyısında yönetim kurdu
 - `OLAYLAR_KAMERIKA:1813-04-13:0` Mobile'daki İspanyol garnizonu ABD'ye teslim oldu
 - `OLAYLAR_LAB19_2S_P6:1841-05-30:0` Fransız ordusu Muaskar'a girdi: Abdülkādir'in iç Cezayir'deki merkezi düştü
 - `OLAYLAR_LAB19_BOS_1119:1551-08-15:0` 1551 Trablusgarp seferinde Berka bölgesi Osmanlı hâkimiyetine girdi
@@ -139,6 +155,7 @@ Anahtar = dizi:gün:sıra (`arac/ceviri.py` kimliği).
 - `OLAYLAR_NAPOLYON_ITALYA_1028:1814-04-28:0` Avusturya birlikleri Milano'ya girdi; Napolyon'un İtalya Krallığı sona erdi
 - `OLAYLAR_NAPOLYON_ITALYA_1028:1814-05-01:0` Toskana III. Ferdinando adına devralındı: Fransız yönetiminin ardından dükalık geri döndü
 - `OLAYLAR_NAPOLYON_ITALYA_1028:1814-07-15:0` IV. Francesco Modena Dükü olarak yönetime geçti: Este-Habsburg dükalığı restore edildi
+- `OLAYLAR_NAPOLYON_ITALYA_1028:1814-09-17:0` Büyük Dük III. Ferdinando Floransa'ya döndü
 - `OLAYLAR_ORTACAG_BATI_AVRUPA:1177-09-21:0` Kastilya kralı VIII. Alfonso uzun kuşatmanın ardından Cuenca'yı aldı
 
 Devlet adı: 0. Arayüz: 12 kalıp:
@@ -158,6 +175,6 @@ Devlet adı: 0. Arayüz: 12 kalıp:
 
 Arayüz listesindeki düzenli ifade parçaları ve `YE_YALIN` yer adları (`js/app.js`, yer eşlemesi) okura görünmez; çeviri değil, `ceviri_cikar.js` süzgeci ister.
 
-## Yeni madde kimlikleri (55)
+## Yeni madde kimlikleri (56)
 
-m-991005, m-980101, m-970231, m-970232, m-970233, m-970234, m-970235, m-970236, m-970237, m-970238, m-991006, m-950106, m-950107, m-950108, m-950109, m-950110, m-950111, m-950112, m-950113, m-950114, m-950117, m-950101, m-950104, m-950105, m-950103, m-950102, m-930101, m-930102, m-930103, m-930104, m-930105, m-930106, m-930107, m-930108, m-990007, m-990004, m-990005, m-990006, m-990002, m-990003, m-970101, m-970102, m-970103, m-970104, m-970105, m-970106, m-970107, m-970108, m-970109, m-991002, m-991003, m-991004, m-990101, m-991007, m-991008
+m-991005, m-980101, m-970231, m-970232, m-970233, m-970234, m-970235, m-970236, m-970237, m-970238, m-991006, m-950106, m-950107, m-950108, m-950109, m-950110, m-950111, m-950112, m-950113, m-950114, m-950117, m-950101, m-950104, m-950105, m-950103, m-950102, m-930101, m-930102, m-930103, m-930104, m-930105, m-930106, m-930107, m-930108, m-990007, m-990004, m-990005, m-990006, m-990002, m-990003, m-970101, m-970102, m-970103, m-970104, m-970105, m-970106, m-970107, m-970108, m-970109, m-991002, m-991009, m-991003, m-991004, m-990101, m-991007, m-991008
