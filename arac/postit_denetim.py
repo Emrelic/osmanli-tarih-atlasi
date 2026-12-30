@@ -84,6 +84,7 @@ def olc():
         son_c = max((k for k, c in enumerate(yorumlar) if CLAUDE_YORUM.match(c.get("body") or "")),
                     default=-1)
         emre = yorumlar[son_c + 1:] if son_c >= 0 else yorumlar
+        emre = [c for c in emre if not NOT.denetci_sessiz(c.get("body"))]
         emre_son = emre[-1]["created_at"] if emre else (i["created_at"] if son_c < 0 else "")
         satir = {"no": no, "baslik": i["title"], "son": son, "durum": NOT.coz(i)[1],
                  "sahip": ",".join(sahipler) or "-", "emre_son": emre_son,
