@@ -58,7 +58,7 @@
 
 ## Karar bekleyen ve ölçülmeyen
 
-- **Sömürgeler için F8 yorumu:** imza günü mü, yürürlük günü mü? Öneri imza günü; hak bırakma ile devir aynı sayılmış olur.
+- **Sömürgeler: karar verildi** (koordinatör, 30.12.2026): imza günü, 10.02.1947. Her kayıtta md. 23'ün hak bırakma olduğu ve yürürlük günü (15.09.1947) `ic_not`ta beyan edilir. Taşıma `paris1947-3112` dalında, hazır `birlesik9-3012` ucundan, tek commit'le yapılır.
 - **Oniki Ada'da fiilî idare boş:** 1945-1947 İngiliz askerî idaresi `isg:`de yok. m-018539 Yunan yönetimini 31.03.1947'den başlatıyor; imza gününe çekilince bu fark görünür hâle gelir. Kaynağı bu planda okunmadı.
 - **Fiume, Zadar, Cres, Lošinj, Lastovo'da** 1945-1947 Yugoslav askerî idaresi `isg:`de yok; yalnız Opatija'da var.
 - Kutu sınaması ve `denetle` bu plan için çalıştırılmadı.

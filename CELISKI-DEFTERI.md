@@ -2417,3 +2417,11 @@ Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 �
 ## Ç-IZMIT-ISGAL — İzmit’te İngiliz işgalinin başlangıç günü (30 Aralık 2026, ISTANBUL-1922-3012)
 
 Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen işgal) · aynı yazarlar ch04: 16 Mart 1920 (İstanbul ile birlikte fiilen) · TDV izmit (atlas kaydındaki alıntı, bu turda okunmadı): 6 Temmuz 1920 (ch05’e göre o gün İzmit’e yeni İngiliz kuvveti sevk edildi). Atlas isg: ve m-943291 26.04.1920; bağımsız ikinci akademik kaynak aranmadı. TEYİTSİZ KALDI (AÇIK).
+
+## Ç-MAC-3012-MOHAC — Mohaç'ta kalıcı Osmanlı idaresinin başlangıcı (30 Aralık 2026, MAC Opus)
+
+Atlas `d: 1526-09-01` (kaynaksız) · Szakály 1999: Mohaç'ta kale yok, ad 1526 zaferinin anısı, sancak Mart 1542'de belgeli · Hegyi (aynı cilt): Tuna geçitlerinde Osmanlı askeri 1541 sonbaharı, en geç 1542 ilkbaharı · Sz. Simon 2024: sancak 1543. HAKEM SONUCU VAR: 1526 değil, 1541 sonbaharı. Gün teyitsiz; veri henüz değişmedi (B-MOH-2).
+
+## Ç-MAC-3012-SIMONTORNA — Şimontorna'nın düşüşü (30 Aralık 2026, MAC Opus)
+
+Atlas 1544-09-01 (kaynaksız) · Bánlaky XIII: 1543'te direnmeden düştü, işgallerin çoğu geçici · Hegyi: Tolna kaleleri 1545, Şimontorna askeri 6 Aralık'ta başlayan üç aylık dönemde «yeni fethedildi» · Tóth, Aetas 2008/4 (Dávid 1982'ye dayanarak): 1545. HAKEM SONUCU VAR: 1545 sonbaharı. Gün teyitsiz; Dávid 1982 okunmadı; veri henüz değişmedi.

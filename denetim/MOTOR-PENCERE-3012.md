@@ -184,3 +184,38 @@ Kutu sınaması bayraklarla ve bayraksız yapıldı (`eff8cddf3` verisi).
 - Borç: B-MOH-1, B-MOH-2.
 
 **Worms** bu dalda hâlâ boş; `birlesik9-3012`de Treccani ile dolu. O uç alınınca 1816-07-12 sonrası `hessen-darmstadt` künyesine bağlanabilir.
+
+## 9. Mohaç kuzeyi 1526-45: yer başına taraf ve gün (30.12.2026)
+
+8. bölümdeki «bulunamadı» hükmünün yerine geçer. **Veri yazılmadı;** dilimler `birlesik9-3012` alındıktan sonra yazılacak öneridir.
+
+| Yer | Dönem | Taraf | Dayanak |
+|---|---|---|---|
+| Kalocsa | 1527-01-01 → 1527-11-03 | Zapolya | Szakály: bölge ve «hemen bütün ülke» 1527'de Ferdinand'a geçene dek János'taydı |
+| | 1527-11-03 → 1529-08-15 | Habsburg | Szakály (Ferdinand'ın 3 Kasım 1527 taç giymesi) · Romsics: katedral heyeti Ferdinand'dan yanaydı |
+| | 1529-08-15 → 1541-08-29 | Zapolya | Romsics: Osmanlı 15.08.1529'da aldı (geçici), makamı János yanlısı Başpiskopos Frangepán tuttu; kesin alınış 1541 sonu |
+| Segedin | 1527-01-01 → 1528-03-01 | Zapolya | Blazovich: başyargıç Zákány János'un yanında; Černojević'i şehirliler vurdu (1527) |
+| | 1528-03-01 → 1529-02-22 | Habsburg | Blazovich: 1528 ilkbaharı, «Habsburg nüfuz alanı» (ay düzeyi, yaklaşık) |
+| | 1529-02-22 → 1530-01-01 | Zapolya | Blazovich: János Lipva'da Segedinlilere himaye verdi; sonrası atlasta zaten Zapolya (TDV) |
+| Şimontorna | 1527-01-01 → 1527-11-03 | Zapolya | Szakály |
+| | 1527-11-03 → 1530-05-20 | Habsburg | Szakály: bütün güney Tuna ötesi Ferdinand'a geçti |
+| | 1530-05-20 → 1541-08-29 | Zapolya | Szakály: 20 Mayıs 1530'dan önceki mektup, Tolna soyluları János'tan yana. **Beyanlı yaklaşıklık** (il düzeyi) |
+| | 1541-08-29 → 1545 | Habsburg | Szakály: Şubat 1543'te kale Ferdinand'ın naibi Ferenc Révay'ın eşinin elinde. Başlangıç Peçuy'a bağlanır (ABİ MERKEZ, yaklaşık) |
+
+**Kaynaklar (okundu):**
+
+- F. Szakály, «A dél-dunántúli hadszíntér 1526–1543», *Tanulmányok Pécs történetéből* 7 (1999): mediadigitar.hu PDF'i
+- L. Blazovich, *Szeged rövid története*, ortaçağ bölümü: virtualis.sk-szeged.hu/szrt/kozepkor.html
+- I. Romsics, «Az ezeréves Kalocsa», *Honismeret* 2001/4: epa.oszk.hu 03018/00162. Yerel tarih dergisi, dipnotsuz; 15.08.1529 günü tek kaynaklıdır.
+- Aynı Pécs cildinde K. Hegyi, «Pécs török katonasága» · S. L. Tóth, *Aetas* 2008/4 · É. Sz. Simon, *Történelmi Szemle* 2024/2
+
+**İki kayıt daha yanlış görünüyor:**
+
+- **Mohaç `d: 1526-09-01` → 1541 sonbaharı.** Szakály: Mohaç'ta kale yoktu, sancak adını 1526 zaferinin anısından aldı; sancak Mart 1542 belgesinde var. Hegyi: Tuna geçitlerine Osmanlı askeri 1541 sonbaharında, en geç 1542 ilkbaharında yerleşti. 1527-41 arası Şimontorna ve Peçuy gibi iki kral arasındadır. Taşma bu günden doğuyor.
+- **Şimontorna `d: 1544-09-01` → 1545 sonbaharı.** Hegyi: Tolna kaleleri 1545'te düştü, Şimontorna'nın askerine 6 Aralık'ta başlayan üç aylık dönemde ödeme yapıldı ve kale «yeni fethedildi» diye yazıldı. Tóth (Dávid'e dayanarak) 1545. Gün okunmadı.
+
+**Teyitli kalan:** Ösek'te Osmanlı tahkimatı 1530 ilkbaharında tamamlandı (Szakály); 1526-09-01 başlangıcını doğrulamıyor, çürütmüyor da.
+
+**Segedin'in düşüşü:** Sz. Simon (Fóti'ye dayanarak) Segedin beyini 11 Şubat 1542'de anıyor; atlas 1543-01-01 (TDV) yazıyor. Değiştirme önerilmedi.
+
+**Okunmadı:** TDV (istek atılmadı), Dávid 1982 (Şimontorna sancağı), Szakály 1969 ve 1995, Fóti 2023. 1536'da János'un Şimontorna'yı Pestyéni Gergely'e verdiği yalnız kale tanıtım sitelerinde geçiyor; sayılmadı.
