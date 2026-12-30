@@ -1,3 +1,13 @@
+## 30.12.2026 22:00 - gece yayini hazir, birlesik12 kapandi (MACAIR 27 ARALIK-B)
+
+- **GECE YAYINI (00:04):** yerel dal yayin-3112 4ac57f428, ~/atlas-yayin-3112 (birlesik10 5df9172fd + uretilenler; kuru kapi 0; origin/main'den 0 geride). Komut: `cd ~/atlas-yayin-3112; PATH=$HOME/atlas-venv/bin:$PATH ~/atlas-venv/bin/python3 arac/push_kapisi.py --kim "MACAIR 27-B" --uretilen-onay "yayin-3112: devirler.js uret_devirler ile veriden tazelendi"`. Yayindan sonra 11 kasif guzergahinin kamerasi gozle bakilacak.
+- **SONRAKI PAKET: birlesik12-3112 67028feff (origin'de, KAPANDI; birlesik11'i icerir).** Osmanli 1878-1923 (ilk 60 kare), Mora, Macar/Ceneviz, Rusya, Lehistan, Kirim/Orda, Iberya. Tam denetle 0 (476b34848'de; ustune yalniz ceviri girdi), 29 dil ceviri borcu 0, hepsi Fable'dan gecti. Kapidan once: uretim demeti (petek_govde coz-c -> devirler -> kronoloji_sira -> paketle yenile -> damga; topla KOSULMAZ) + denetle_yayin.
+- **birlesik13-3112 13a95c83e (origin'de, acik):** yer isareti (js/app.js, bagli yer 1368 -> 0; Fable GIRER). birlesik12'nin cevirili ucunu almasi gerek. Siradaki: duzelt-fransa-3112 (Opus yaziyor), Osmanli 1914-1923'un kalan ~200 karesi (scratchpad/osmanli6), Isvec/Hollanda/Papalik (HAVVA, gezi-isvec-3112).
+- **Kosu girdisi:** paris1947-3112 5d7ff94ba (yerel; origin'de 2b6498a71). birlesik12 icinde. denetle 2: yalniz D8 korluk 18 hat (kosudan sonra olculur), ihlal yok. KOSU ONAYI YOK, yayindan sonra Emre'ye sorulacak.
+- **Notlar:** 45 not hukmu nota yazilmadi (yayindan sonra not.py denetci-hukum; DENETIM-KUYRUK.md).
+- **Gezilmedi:** Gurcu kralliklari ve Kafkas'in kalani; yayinda olmayan maddeler (Iberya 160, Macar 16, Mora 11, Fransa/Britanya: gezi-fransa-3112 denetim/ listeleri); somurgeler.
+- **Emre'de:** denetim raporu dallarini itme izni (yerel: ~/atlas-denetim1..7); kosu girdisinin yeni ucu (Yurutucu MAC Opus ekrani); KASA 6 not alma izni (KASA ekrani); kosu onayi.
+
 ## 30.12.2026 18:55 - gece yayini birlesik10 (MACAIR 27 ARALIK-B)
 
 - **Duzen (Emre 30.12):** Sonnet gezer, Opus arastirip duzeltir, Fable denetler. Kosu ve main kapisi Persembe 00:00'a dek beklemede.
