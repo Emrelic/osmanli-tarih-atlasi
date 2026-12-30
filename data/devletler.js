@@ -2133,7 +2133,7 @@ window.DEVLETLER = [
   ic_not:"KUNYE-AFRIKA-1110: Atlas f=1390, t=1897-09-10. Haberland: hanedan 15. yy sonundan beri (1390 doğrulanmadı), ülke Mart 1897'de fethedildi, kral Ekim 1897'de teslim oldu; 10 Eylül günü bu kaynakta yok (başka kaynaklarda 10/11 Eylül 1897 yakalanma geçiyor, okunmadı). 30.12.2026: uç DACB'ye göre 1897-10-01 (ay hassasiyeti).",
   kronoloji:[
     { kimlik:"m-024193", odak_yer:["Bonga"], t:"1390-01-01", tur:"kurulus", b:"Minjo hanedanı tarafından kuruldu (gelenek)" },
-    { kimlik:"m-028540", odak_yer:["Bonga"], t:"1897-10-01", tur:"son", b:"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı" }
+    { kimlik:"m-028540", odak_yer:["Bonga"], t:"1897-10-01", tur:"son", b:"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı", kaynak:"UÇ BEYANI (30.12.2026): gün: 1897 Ekim (DACB, Gaki Sherocho: «captured and submitted, in October 1897»); 01 ay hassasiyeti." }
   ,
     { kimlik:"m-028343", odak_yer:["Bonga"], t:"1890-04-06", tur:"hukumdar", b:"Son kral Gaki Şeroço tahta çıktı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, GÜN hassasiyeti çevrimiçi ikincil kaynaklarla ('Gaki Sherocho') doğrulandı.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" },
     { kimlik:"m-028517", odak_yer:["Bonga"], t:"1897-01-01", tur:"savas", b:"Ras Wolde Giyorgis, 31.000 kişilik orduyla Kaffa'ya saldırdı; Gaki Şeroço'nun yalnız 300 eski tüfekle sürdürdüğü direniş aylarca sürdü", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla doğrulandı. Künyenin kendi 'son' maddesindeki komutanla (Ras Wolde Giyorgis) BİREBİR TUTARLI.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" }
@@ -6537,7 +6537,7 @@ window.DEVLETLER = [
     { kimlik:"m-028017", odak_yer:["Ulundi"], t:"1873-01-01", tur:"hukumdar", b:"Shepstone Zululand'a giderek Cetshwayo'yu Zulu kralı olarak resmen tanıdı", kaynak:"South African History Online, 'King Cetshwayo' — «In September 1873 Shepstone travelled to Zululand and formally recognised Cetshwayo as King of the Zulu»; aynı gövde babasının ölümüyle 1872'de fiilen kral olduğunu da yazıyor." },
     { kimlik:"m-028120", odak_yer:["Ulundi"], t:"1879-01-10", tur:"savas", b:"İngiliz kuvvetlerinin Zululand'a girmesiyle Anglo-Zulu Savaşı başladı; savaşın gerekçesi Sir Bartle Frere'in 11 Aralık 1878'de Cetshwayo'ya verdiği, orduyu otuz gün içinde dağıtmasını isteyen ültimatomdu", kaynak:"South African History Online, dated-event 'Beginning of the Anglo-Zulu War, 10 January 1879'; ültimatom için aynı sitenin dated-event'i — «On 11 December 1878, the newly appointed British High Commissioner … delivers to Cetshwayo the Zulu king an ultimatum to disband his army»." },
     { kimlik:"m-028121", odak_yer:["Ulundi"], t:"1879-01-22", tur:"savas", b:"Isandlwana'da İngilizlere ağır darbe vurdu" },
-    { kimlik:"m-028130", odak_yer:["Ulundi"], t:"1879-07-04", tur:"son", b:"Ulundi Savaşı'nda kesin yenilgi aldı; krallık dağıtılıp şefliklere bölündü, İngiliz üst otoritesi altına girdi (resmî ilhak 1887)" }
+    { kimlik:"m-028130", odak_yer:["Ulundi"], t:"1879-07-04", tur:"son", b:"Ulundi Savaşı'nda kesin yenilgi aldı; krallık dağıtılıp şefliklere bölündü, İngiliz üst otoritesi altına girdi (resmî ilhak 1887)", kaynak:"UÇ BEYANI (30.12.2026): 1879-07-04 devralma, okunmadı; resmî ilhak 1887: Hansard HC 19 Mayıs 1887. 1879’da ilhak edilmediği: Hansard 19 Mayıs 1887 görüşmesi." }
   ]
 },
 { id:"merina", ad:"Merina Krallığı (Madagaskar)", tur:"krallik", bolge:"dogu-afrika",
