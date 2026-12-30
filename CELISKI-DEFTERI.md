@@ -1934,3 +1934,7 @@ TDV «Murad I» / «Timurtaş Paşa»: 1369 (madde) · Trakya Üniv. yayını (D
 
 ## Ç-KAYNARCA-1774 (gezi-balkan, 30.12.2026) — KAPANDI
 KARAR: 21 Temmuz 1774. TDV `kucuk-kaynarca-antlasmasi` gövdesi 12 Cemâziyelevvel 1188 = 21 Temmuz (yalnız ilk cümle 26 der; KASA okudu) · Davison, Slavic Review 35/3 (1976), s. 463: 21 Temmuz. m-013892 taşındı (etkilenen kayıt 1; `s:`/`v:` kırılması yok).
+
+## Ç-MOSKOVA-LITVANYA-1503 — mütareke günü: 25 Mart ↔ 2 Nisan 1503 (UMIT 30.12.2026) — ÇÖZÜLDÜ
+
+Jülyen/Gregoryen farkı DEĞİL (1503'te fark 9-10 gün olurdu ve kaynaklar Jülyen yazar). Birincil neşir Sbornik RIO t. 35 (1882), s. 396-407: 25 Mart (Cumartesi) elçilerle metin taslağı görüşüldü; 1 Nisan taslaklar gösterildi; 2 Nisan (Pazar) III. İvan ve elçiler antlaşma üzerine haç öptü. Antlaşma süresi 'Благовещенье 7011' (25 Mart 1503) gününden 7017'ye sayılır. Piçeta ve Živopisnaya Rossiya'nın 25 Mart'ı süre başlangıcıdır. Atlas günü 1503-04-02 (bağlanma) kaldı; mükerrer m-038662 silindi, atıfları m-010398'e taşındı.

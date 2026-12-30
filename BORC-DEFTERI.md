@@ -3314,3 +3314,24 @@ TDV sayfaları bu oturumda 403 verdi (okunmadı). Tam `denetle`, `paketle`, damg
 - [ ] -3: Küçük Kaynarca: takvim farkı değil (10 Temmuz J = 21 Temmuz G). Davison, Slavic Review 35/3 (1976) ilk sayfa: 21 Temmuz; ikinci bağımsız akademik tam metin okunmadı ⇒ TDV 26 Temmuz kaldı.
 - [ ] -7: Kurşunlu/Prokuplje 1444: arandı, bulunamadı.
 - Üçüncü tur: -1 ve -3 KAPANDI (KASA TDV okuması). Eflak `v:` 1396-09-25..1402-07-28 ve 1417'den kesintisiz (31 yerleşim, m-940504). [ ] 1417-1462 arasında bağlılığın koptuğu yıllar (ör. Vlad Tepeş 1459-62) kaynakta ölçülmedi.
+
+## B-UMIT3012-PARCA (30.12.2026, dal postit-umit-3012)
+
+- [ ] B-UMIT3012-PARCA-1: ADAY 1864-11-28 (16/28 Kasım 1864 Anayasası, m-015798). Kaynak parçası: The theory and practice of dissolution of parliament (1972); tam metin erişime kapalı, OKUNMADI.
+- [ ] B-UMIT3012-PARCA-2: ADAY 1901-11-21 (J. 8 Kasım, Evangelika, m-016623). Encyclopedia of Modern Greek Literature; OKUNMADI.
+- [ ] B-UMIT3012-PARCA-3: ADAY 1514-09-08 (Orşa, m-038676). Davies, God's Playground c.1; OKUNMADI.
+- [ ] B-UMIT3012-PARCA-4: ADAY 1915-07-30 (Lublin, m-017077 + yerlesimler_p0037 isg). Stępnik-Gabryś (red.), Nacjonalizm polski do 1939 roku (2011); OKUNMADI.
+- [ ] B-UMIT3012-PARCA-5: m-008901, m-009855, m-038641 notlarındaki parça kaynakları okunmadı (tarih değişmedi).
+- [ ] B-UMIT3012-PARCA-6: m-010398 `d` metni değişti, çevirileri bayat; m-038662 silindi, `data/kronoloji_sira.json` yeniden üretilmeli (paketleme KASA'da).
+
+## B-UMIT3012-BULUNAMADI (30.12.2026, dal postit-umit-3012)
+
+ARANDI, BULUNAMADI (gün teyidi; okunmayanlar ayrı: B-UMIT3012-PARCA ve maddenin ic_not'u). Bir maddenin notunda hem bulunamayan hem okunmayan kaynak olabilir. Liste, not metninde «bulunamad» geçen satırlardan çıkarıldı: bazı maddelerde gün sonradan bulunmuş ya da kaynak eklenmiş olabilir, maddenin ic_not alanı esastır.
+
+- [ ] data/kronoloji_balkan.js (11): m-009687, m-009873, m-010240, m-010847, m-015123, m-015417, m-006903, m-007597, m-008717, m-009151, m-014924
+- [ ] data/kronoloji_rusya_knez.js (12): m-038479, m-038486, m-038487, m-038488, m-038521, m-038537, m-038542, m-038548, m-038619, m-038622, m-038640, m-038695
+- [ ] data/kronoloji_sinir_lehistan_ukrayna_1028.js (16): m-008602, m-009461, m-004914, m-004008, m-008589, m-009956, m-006294, m-013766, m-010013, m-006936, m-008241, m-008024, m-018347, m-009889, m-008436, m-039466
+- [ ] data/olaylar_ek16.js (17): m-007961, m-008036, m-010989, m-012564, m-016424, m-009715, m-009741, m-013146, m-008315, m-009993, m-007685, m-008119, m-007951, m-008939, m-007886, m-007925, m-008404
+- [ ] data/olaylar_ek5.js (17): m-010620, m-009879, m-010671, m-012500, m-013110, m-015122, m-010710, m-011458, m-013425, m-007923, m-008165, m-007924, m-010000, m-010060, m-010094, m-007581, m-008871
+- [ ] data/devletler.js: kimliksiz 1 satırda "bulunamadı" notu var (maddenin ic_not'una bakılır).
+- [ ] data/yerlesimler.js: kimliksiz 3 satırda "bulunamadı" notu var (maddenin ic_not'una bakılır).
