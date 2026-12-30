@@ -14,7 +14,7 @@ yazanı bitirmiş ama denetlenmemiş 61, eski denetçinin "mutabık" dediği 69 
 | 3 | Notlar 742, 743, 638 (İzmir, Batum, Belgrad 1284) | Mac gezi, KASA | DENETÇİ-1 | 742, 638 DOĞRU; 743 KAYNAK AÇILAMADI |
 | 4 | birlesik-3012 76507609a: Osmanlı bölümleri (istanbul-1922 0f8f70614e, viki-osmanli 4de011d89a, abi-osmanli2 195ea26bcc) | KASA (Sonnet), abi-osmanli2 Opus | DENETÇİ-2 (Fable, Mac) | eski ölçüyle geçti |
 | 5 | abi-osmanli3-3012, gezi-osmanli3-3012, gezi-beylik-3012 | Opus | | Opus örneklemi sürüyor |
-| 6 | Büyük komşular: 651, 649, 679, 713, 723, 666, 665, 664 | HAVVA, EMRELIC | DENETÇİ-1 | 651 DOĞRU; 649 KAYNAK AÇILAMADI; 679 YANLIŞ (EMRELIC); ötekiler sürüyor |
+| 6 | Büyük komşular: 651, 649, 679, 713, 723, 666, 665, 664 | HAVVA, EMRELIC | DENETÇİ-1 | 651 DOĞRU; 649 KAYNAK AÇILAMADI; 664, 665, 666, 723 DOĞRU; 679, 713 YANLIŞ (EMRELIC) |
 | 7 | Ötekiler: 507 525 630 632 672 673 675 676 677 678 680 681 683 684 686 688 690 691 692 693 694 695 700 701 702 705 706 707 708 710 711 712 714 715 718 719 720 721 722 724 727 728 729 730 732 | çeşitli | | |
 
 ## Verilen hükümler
