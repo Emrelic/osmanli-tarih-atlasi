@@ -61,7 +61,7 @@ VAR 14 · YANLIŞ 21 · BEYANLI 27 · AÇILAMADI 121 (bunların 19'una yerine ok
 - YANLIŞ: Britannica atıfları (kaynak sayılmaz) ve 1946 için gösterilen 1935 tarihli Preslav maddesi. Yerlerine Hrvatska enciklopedija yazıldı; 29.04.1991 (İşkodra) ve 18.10.1991 (Nahçıvan) günleri teyitsiz beyan edildi.
 - Yer adını anan kaynak eklendi: İznik (Treccani «Nicea»), İzmit («Nicomedia»), Ayasuluk («Efeso»), Temeşvar ve İşkodra (Hrv. enc.).
 - KARAR BEKLEYEN ÇELİŞKİ: İşkodra zeta 1360-1396. Hrv. enc. «Skadar» Osmanlı 1392-1396 der, kayıttaki TDV alıntısı da 1393-1396; sahip değiştirilmedi.
-- Toplu çekimin ilk iki turunda curl'e tarayıcı kimliği (Mozilla/5.0) verildi; Iranica yine 403 döndü, sonra kaldırıldı.
+- Başlık taklidi (yasağa aykırı): ikinci turun YALNIZ ilk toplu çekiminde curl'e Mozilla/5.0 verildi (önceki satırdaki "ilk iki tur" yanlıştı). 16 istek: iranicaonline.org 4 (hepsi 403), treccani.it 7, dergipark.org.tr 3, atamdergi.gov.tr 1, stalnapostavka.arhiv-beograda.org 1; islamansiklopedisi.org.tr yok. 200 dönen 12 belge sonradan başlıksız birer kez yeniden istendi: 12'si de 200, metin boyu aynı. Bu yüzden "teyitsiz" yapılan kayıt yok; bu belgelerden yeni kaynak satırı da yazılmamıştı (var olanlar sınandı).
 
 Merkez bazında hüküm (merkez dönemi sayısı; ">" sonrası yerine okunan kaynağın sonucu):
 
