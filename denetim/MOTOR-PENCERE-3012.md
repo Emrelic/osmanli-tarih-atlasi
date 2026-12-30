@@ -119,3 +119,26 @@ Koşu 1228 kesitlerinde sınandı; yedi yapay sınama geçti, dolu toprakla çak
 ## Yeniden ölçmek
 
 `py denetim/ARAC-DEVIR-KUTU-3012.py <ayrı ağaç> <çıktı> <ad> <x0,y0,x1,y1> <günler>` (kutu başına ~2 dk) · KBK: `ARAC-KESIT-CEK-2912.py` + `ARAC-KBK-SINA-2912.py`.
+
+## 6. `birlesik-3012` (2f8fad3f5) alındıktan sonra yinelenen ölçüm (30.12.2026, akşam)
+
+Altı veri dosyasındaki çatışmada birleşik esas alındı; yeni künyelere bağlı dilimler ile Birgi ve Karadeniz Ereğli'deki İznik dönemi korundu. Yalnız A katmanı ölçüldü; **tam koşu ve tam `denetle` yapılmadı.** Kırıntı, KBK ve dolgu yayı sınamaları yinelenmedi (kodları değişmedi).
+
+| Kutu | Gün | Bayrakla dolan boşluk, km² (önceki) |
+|---|---|---|
+| Ortadoğu, `MOTOR_BIT_DEVIR` | 1300 · 1600 · 1850 · 1914 | 161.599 (228.392) · 192.626 (251.400) · 115.361 (205.426) · 110.094 (175.887) |
+| Kuzey Afrika, aynı | 1600 · 1835 · 1850 | 21.458 · 22.029 · 22.029 (değişmedi) |
+| Güney Amerika, aynı | 1750 · 1850 · 1914 | 38.342 · 5.606 · 59.473 (değişmedi) |
+| Orta Amerika, aynı | 1300 · 1600 · 1850 | 191.922 (aynı) · 223.676 (223.602) · 13.731 (13.658) |
+| Anadolu, `MOTOR_MERKEZ_AYNI_SAHIP` | 1080 · 1228 | 88.000 (83.647) · 77.058 (72.014) |
+| Ortadoğu, aynı | 1228 | 137.067 (140.958) |
+
+Ortadoğu'da bayrağın doldurduğu alan azaldı, ama bayraktan sonra kalan boşluk da azaldı (1300'de 1.085.252 → 1.079.974). Kuzey Amerika kutusu yinelenmedi.
+
+**Düzeltilenler:** Birleşik'in yeni noktaları, motor dalındaki künyeleri bilmeden boşluk yazılmıştı.
+- Gülran, Bâlâ Murgab, Guzarah, Sang Atesh, Zindah Jan, Farah: Herat zinciri, 1842-1856 ve 1857-1863 `herat-emirligi`. Alan 8.336 → 132.596 km².
+- Gela, Agrigento, Lentini: Palermo zinciri, 30.03-30.08.1282 `sicilya-komunu`. Alan 13.686 → 25.724 km² (öncekiyle aynı).
+- Chojnice 1281-1294 `pomerelya-dukaligi`; 1294-1309 beyanlı boşluk. Alan 7.120 → 26.634 km².
+- Altı renk ayrıldı: komşu çakışması 5 → 0, aynı hex 1 → 0.
+
+**Açık kalan:** İtalya ve Hessen kutularında boşluk önceki ölçümden büyük (1282'de 77.985, 1600'de 5.915 km²). Baktığım parçaların bir bölümü Steyr ve Worms gibi BIT-YASAYAN boşluklarına düşüyor; bunları `bit-yasayan2-3012` dolduruyor. O dal birleşince yeniden ölçülmeli; bugünkü uçta yedi `yerlesimler_*` dosyasında çatışıyor.
