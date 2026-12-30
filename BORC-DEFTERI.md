@@ -3079,3 +3079,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - #535 (30.12 devam, KASA): Zlatoust yazıldı (13.07.1919). Perm: bitiş 1 Temmuz 1919 bashenc «Восточный фронт»ta var, Kolçak başlangıcı (Aralık 1918) için okunan kaynak yok, yazılmadı. Yekaterinburg: arandı, hakemli/ansiklopedik gün bulunamadı (popüler dergi 14.07 diyor, alınmadı). cyberleninka 403, bigenc 401: yeniden gidilmeyecek. Öteki yerler ARANMADI.
 - #535 (30.12, KASA): Kurgan ve Petropavlovsk giriş günü arandı; çıkanlar yerel tarih/popüler site (history.kurgan.pro, ural-eurasia.ru), akademik kaynak bulunamadı. Veri değişmedi.
+- #682 (30.12, KASA): Beyrut kuzeyi delik; olası sebep yan yana ölü+sahipsiz noktalar (Gubla, Lübnan) motorun %90 kuşatma eşiğine takılıyor (koddan okundu, sınanmadı). Motor penceresi ya da Cübeyl zinciri bekliyor. AÇIK.
