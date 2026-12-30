@@ -2248,3 +2248,7 @@ Pfeiffer 2017 aktarır: Reiszig, Szentkláray, Csorba, Zirojević 1529 (dayanak:
 ## Ç-MAC-3012-OSEK — Ösek ne zaman kalıcı Osmanlı oldu: 1526, 1529, 1530, 1532 (30 Aralık 2026, MAC Opus)
 
 Evliya 1526 (H. 932; Dávid güvenmez) · Pfeiffer 2017: 1526'da garnizon bırakılmadı, 1527 ilkbaharında boş · Peçevî H. 936 (5 Eylül 1529 - 24 Ağustos 1530) · Szakály: tahkimat 1530 ilkbaharında bitti (20 Mayıs 1530'dan önceki mektup) · Hegyi 1999: «1529'da ya da 1532'de». Seçilen: 1530-05-20 (en geç gün, beyanlı); Peçevî ile mektup birbirinden bağımsızdır, 1532 için gerekçe okunmadı.
+
+## Ç-MAC-3012-BUDIN1527 — Budin Ferdinand'a 20 Ağustos'ta mı 23 Eylül 1527'de mi geçti (30 Aralık 2026, MAC Opus)
+
+J. Bánlaky, A magyar nemzet hadtörténelme XIII (https://mek.oszk.hu/09400/09477/html/0013/954.html, okundu): Budin 20 Ağustos 1527'de teslim oldu; Estergon'un günü buna dayanır · TDV suleyman-i (depodaki alıntı): 23 Eylül 1527; atlasta Subotica ve Zenta bu günü taşır. Açık: ikinci bağımsız kaynak okunmadı, iki gün de yerinde kaldı.
