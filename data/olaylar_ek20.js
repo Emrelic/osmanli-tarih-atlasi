@@ -382,7 +382,7 @@ window.OLAYLAR_EK20 = [
   kaynak:"dulkadirogullari — R. Yinanç, c.9 (cümleyi Antigravity okudu) · R1: DergiPark article-file/183340, s.4 ve s.8 (R. Yinanç 1989: 9-10; Sümer 1970: 103 atfıyla) · R2: DergiPark article-file/1778218, s.2 (Gökhan 2011: 89 atfıyla)" },
 
 // #624: Ramazanoğlu ve Teke kırılmalarının maddeleri
-{ kimlik:"m-624002","toprak":true,  bolge:3, t:"1352-02-18", gun:"1352 (753 H.; gün bilinmiyor)", kesinlik:"yil", taraflar:["ramazanoglu","memluk"],
+{ kimlik:"m-624002","toprak":false,  bolge:3, t:"1352-02-18", gun:"1352 (753 H.; gün bilinmiyor)", kesinlik:"yil", taraflar:["ramazanoglu","memluk"],
   b:"Ramazan Bey Memlüklere bağlı Türkmen emirliğine atandı",
   tur:"kurulus",
   onem:2, dunya:1, kapsam:"dis",
@@ -391,7 +391,7 @@ window.OLAYLAR_EK20 = [
   yer_id:"Adana",
   kisiler:"Ramazan Bey",
   d:"İsyana katılan Karaca Bey Türkmen emirliğinden azledilince bu göreve Ramazan Bey getirildi; Ramazanoğulları Beyliği'nin başlangıcı sayılır. Ramazan Bey öldükten sonra 1354'te emirlik oğluna verildi.",
-  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana'nın bu günden gösterilmesi beyanlı yaklaşıklıktır.",
+  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana haritada 1360 fethinden sonra beyliğe geçer (m-624004, GEZI-BEYLIK-3012).",
   kaynak:"ramazanogullari" },
 { kimlik:"m-624003","toprak":true,  bolge:3, t:"1321-01-01", gun:"1321 (yörenin anıldığı yıl)", kesinlik:"yil", taraflar:["teke","hamid"],
   b:"Antalya yöresi Hamîdoğullarının Teke kolunda",
@@ -405,16 +405,16 @@ window.OLAYLAR_EK20 = [
   kaynak:"tekeogullari" },
 
 // #624: Tarsus'un Memlüklere geçişi (yalnız yıl)
-{ kimlik:"m-624004","toprak":true,  bolge:3, t:"1360-01-01", gun:"1360 (761 H.)", kesinlik:"yil", taraflar:["memluk","kilikya-ermeni"],
-  b:"Memlükler Tarsus'u aldı",
+{ kimlik:"m-624004","toprak":true,  bolge:3, t:"1360-07-16", gun:"Ramazan 761 (Temmuz-Ağustos 1360)", kesinlik:"ay", taraflar:["memluk","kilikya-ermeni"], odak_yer:["Adana","Tarsus","Misis (Yakapınar)"],
+  b:"Memlükler Adana, Misis ve Tarsus'u aldı",
   tur:"fetih",
   onem:2, dunya:1, kapsam:"dis",
   etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
   yer:"Tarsus",
   yer_id:"Tarsus",
   kisiler:"Seyfeddin Begtemür el-Hârizmî",
-  d:"Memlüklerin Halep valisi Seyfeddin Begtemür el-Hârizmî Tarsus'u fethetti; Ermeni hâkimiyetindeki Çukurova'nın batı kapısı Memlüklere geçti.",
-  ic_not_d:"TDV tarsus yalnız yıl verir (761/1360).",
+  d:"Memlüklerin Halep valisi Seyfeddin el-Hârizmî, Türkmenlerin desteğiyle Ermeni Krallığı üzerine yürüdü; Adana, Misis ve Tarsus alındı, sultan adına hutbe okundu. Tarsus ile Adana'ya birer nâib atandı; Adana sonraki yıllarda Ramazanoğullarının elinde görülür.",
+  ic_not_d:"TDV tarsus yalnız yıl verir (761/1360). Ay: F. Akkuş Yiğit, «Ramazanoğulları Beyliği’nin Kuruluşu», Akademik Bakış 7/13 (2013), s.220. 1 Ramazan 761 = 16 Temmuz 1360. GEZI-BEYLIK-3012",
   kaynak:"tarsus" },
 
 { kimlik:"m-624005","toprak":true,  bolge:3, t:"1310-10-03", taraflar:["memluk","eyyubi-hama"],
@@ -528,4 +528,24 @@ window.OLAYLAR_EK20 = [
   yer:"Tasikmalaya", yer_id:"Tasikmalaya",
   d:"1705 antlaşmasıyla Mataram, doğu kesimi de dahil bütün Priangan yaylasını Hollanda Doğu Hint Kumpanyası'na bıraktı.",
   kaynak:"Atsuko Ohashi, \"The Genesis of Local Dutch East Indian Administration\", Forum of International Development Studies 50-1 (2019), pdf s.3: 1677 antlaşmasıyla Batı ve Orta Priangan VOC toprağı; Mataram'ın bağlı hanedanı Cirebon 1681'de VOC himayesine girdi; 1705 antlaşmasıyla bütün Priangan VOC'a" },
+
+// abi-osmanli3-3012 (30.12.2026): Argos 1463, Kastri 1479 ve 1537
+
+{ kimlik:"m-954002","toprak":true, bolge:3, t:"1479-01-25", gun:"1479 (barış 25 Ocak; sınır komisyonu sonra)", kesinlik:"yil", taraflar:["osmanli","venedik"],
+  tur:"antlasma", onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Kastri (Ermiyoni), Thermisi", yer_id:"Ermiyoni (Hermione)",
+  b:"Kastri ve Thermisi Venedik'in Anabolu ülkesine bırakıldı",
+  d:"On altı yıllık savaşı bitiren barıştan sonra Mora'daki sınırı bir komisyon çizdi. Uzun görüşmelerin ardından Hidra adasının karşısındaki Thermisi kalesi ve tuzlası, yanındaki Kastri (bugünkü Ermiyoni) ve Kiveri, Venedik'in Anabolu ülkesinde kaldı.",
+  ic_not_d:"Komisyonun günü kaynakta yok; t barışın imza günüdür. Barış maddeleri: m-010070, m-010071 (ayrı olay: bu madde Argolis sınırını anlatır).",
+  kaynak:"W. Miller, The Latins in the Levant (1908; archive.org, okundu) s. 465-467, 481 (Miklosich-Müller, Acta III 293-309'a dayanır): 1479 barışından sonra sınır komisyonu, Hidra'nın karşısındaki Thermisi ile yanındaki Kastri'yi Venedik'in Anabolu ülkesine bıraktı. W. M. Leake, Travels in the Morea II (1830; okundu) s. 460-462: Hermione'nin yeri \"Kastri\" adını taşır (ABI3-OSMANLI3-3012)" },
+
+{ kimlik:"m-954003","toprak":true, bolge:3, t:"1537-09-14", gun:"Eylül 1537 ve sonrası", kesinlik:"ay", taraflar:["osmanli","venedik"],
+  tur:"fetih", onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Kastri (Ermiyoni), Thermisi", yer_id:"Ermiyoni (Hermione)",
+  b:"Kasım Paşa Kastri ve Thermisi kalelerini aldı",
+  d:"Osmanlı birlikleri 14 Eylül 1537'de Venedik'in Mora'daki merkezi Anabolu'nun önünde harekâta başladı. Şehir dayandı, ama dıştaki iki kale düştü: Kastri alındı ve kalenin sahibi dört Palaiologos Argos'ta idam edildi, ardından Thermisi teslim oldu. Anabolu 1540'taki barışa kadar Venedik'te kaldı.",
+  ic_not_d:"Kalelerin düştüğü gün kaynakta yok; t Anabolu önündeki harekâtın başlangıcıdır. Jülyen.",
+  kaynak:"Miller 1908 s. 508: Anabolu önündeki harekât 14 Eylül 1537'de başladı; Kasım Paşa Kastri'yi aldı, ardından Thermisi teslim oldu (ABI3-OSMANLI3-3012)" },
 ];

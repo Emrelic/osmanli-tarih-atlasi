@@ -1938,7 +1938,7 @@ window.OLAY_TARAF = {
  "1379-01-01|Timur Harezm'i kesin olarak ele geçirdi": ["timurlu"],
  "1379-01-01|Tâceddin Bey Eretna ordusunu Niksar'da bozdu, bağımsız hareket etti": ["eretna","taceddin"],
  "1381-04-01|Timur Herat'ı aldı: Kert hânedanının sonu ve Horasan'ın Timurlu'ya geçişi": ["timurlu","kert"],
- "1381-03-28|Eretna Beyliği'nin sona ermesi ve Kadı Burhâneddin Devleti'nin kuruluşu": ["burhaneddin"],
+ "1381-02-09|Eretna Beyliği'nin sona ermesi ve Kadı Burhâneddin Devleti'nin kuruluşu": ["burhaneddin"],
  "1382-01-01|Bosna Kralı I. Tvrtko Herseknovi'yi kurdu": ["bosna-kralligi"],
  "1384-01-01|Dulkadıroğlu Halil Bey Elbistan'ı Memlüklerden geri aldı": ["dulkadir","memluk"],
  "1386-01-01|Timur'un 'üç yıllık sefer'i: Azerbaycan ve Kuzey İran'ın alınması": ["timurlu","celayirli"],

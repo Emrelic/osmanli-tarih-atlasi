@@ -252,14 +252,14 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Alba Dükü'nün Kanlı Divan'ı (Raad van Beroerten) Egmont ve Hoorn kontlarını 5 Haziran 1568'de Brüksel Grand-Place'ta idam ettirdi. Soylu muhalefetin liderlerinin ölümü Willem van Oranje'nin silâhlı isyanını (Heiligerlee, 23 Mayıs 1568'den sonra) geri dönülmez kıldı.",
   kaynak:"Britannica «Lamoral, count of Egmond»; Parker, The Dutch Revolt (1977) · ikincil kaynak" },
 
-{ kimlik:"m-011593","toprak":false, yer_id:"Leiden",  t:"1574-10-03", b:"Leiden kuşatması kaldırıldı", tur:"savas",
+{ kimlik:"m-011593", odak_yer:["Leiden"],"toprak":false, yer_id:"Leiden",  t:"1574-10-03", b:"Leiden kuşatması kaldırıldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","ispanya"], yer_id:"",
   gun:"3 Ekim 1574",
   d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı (8 Şubat 1575 maddesine bkz.).",
   kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş" },
 
-{ kimlik:"m-011664","toprak":false,  t:"1579-01-06", b:"Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı", tur:"antlasma",
+{ kimlik:"m-011664", odak_yer:["Arras"],"toprak":false,  t:"1579-01-06", b:"Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-siyasi","benelux"],
   devlet:"habsburg-hollandasi", devletler:["habsburg-hollandasi","ispanya"], yer_id:"",
   gun:"6 Ocak 1579",
@@ -444,7 +444,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Maaşsız İspanyol askerleri 4 Kasım 1576'da Anvers'i yağmaladı (yaklaşık 7-8 bin ölü); olay dört gün sonra Gent Uzlaşması'na yol açan birliğin en güçlü nedeniydi.",
   kaynak:"Britannica «Spanish Fury»; Wikipedia «Spanish Fury» · ikincil" },
 
-{ kimlik:"m-012265","toprak":true, yer_id:"'s-Hertogenbosch",  t:"1629-09-14", b:"'s-Hertogenbosch Frederik Hendrik'e teslim oldu", tur:"kusatma",
+{ kimlik:"m-012265", odak_yer:["'s-Hertogenbosch"],"toprak":true, yer_id:"'s-Hertogenbosch",  t:"1629-09-14", b:"'s-Hertogenbosch Frederik Hendrik'e teslim oldu", tur:"kusatma",
   onem:3, dunya:2, kapsam:"dis", etiket:["kusatma","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","ispanya"], yer_id:"",
   gun:"14 Eylül 1629",

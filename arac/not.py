@@ -10,6 +10,14 @@ notlar GitHub Issues'tadır (etiket `harita-notu`, durum `not:<anahtar>`).
     py arac/not.py durum 123 cozuldu
     py arac/not.py arsivle 123                       yalnız Emre isterse
 
+DENETÇİ HÜKMÜ (Emre 30 Aralık 2026 — DENETIM-ANAYASASI.md):
+    py arac/not.py denetci-hukum N --hukum dogru|yanlis|acilamadi --denetci "<oturum adı>" --model "<model>"
+                                   --dosya <hüküm.md> [--kim <kimlik>] [--kuru]
+      yorum "🔎 DENETÇİ (...)" + etiket denetci:<hüküm>. dogru: kapanışta mutabik gibi sayılır · yanlis: not
+      araştırılıyor durumuna, sıra yazana döner · acilamadi: durum değişmez. Metinde "Kaynak:" satırı şart.
+      karar:emre etiketine, sahipliğe ve arşive dokunmaz; notun sahibi kendi notuna hüküm veremez.
+    py arac/not.py liste --denetlenmemis             cozuldu/dogru-bulundu olup ne mutabik ne denetci:*
+
 POST-İT KUYRUĞU (Emre 16 Ekim 2026 — `/postit` skill'i, 1 not = 1 oturum):
     py arac/not.py al [N]                            bu oturumun notu varsa onu, yoksa sıradaki
                                                      sahipsiz notu (ya da #N'i) al, tam metnini bas
@@ -97,6 +105,10 @@ KAYNAK = "kaynak-bekliyor"    # kaynağı bu oturum açamadı; Chrome'lu kaynak 
 BAKAN = "bakan:"              # nota bakan modelin izi: bakan:opus | bakan:sonnet | bakan:antigravity
 TUR_UST = 4         # Emre'nin son sözünden beri Antigravity bu kadar yazdı, mutabakat yoksa karar Emre'ye çıkar
 KAPALI = ("cozuldu", "dogru-bulundu")
+DENETCI = "denetci:"          # denetçi hükmü etiketi: denetci:dogru | denetci:yanlis | denetci:acilamadi
+DENETCI_DOGRU = DENETCI + "dogru"
+DENETCI_ONEK = "🔎 DENETÇİ"
+HUKUMLER = {"dogru": "DOĞRU", "yanlis": "YANLIŞ", "acilamadi": "KAYNAK AÇILAMADI"}
 MODEL_OPUS = "model:opus"   # motor/geometri notu: Sonnet oturumu almaz, sitede 🧠 Opus rozeti
 BOS_YOK = 3          # `al`: alınacak not yok (hata değil)
 
@@ -259,13 +271,20 @@ def yorumlar_hepsi(no):
 
 
 def yazan(govde):
-    """Yorumu kim yazdı: claude | antigravity | emre (üçü de aynı GitHub hesabından yazar)."""
+    """Yorumu kim yazdı: claude | antigravity | denetci | emre (hepsi aynı GitHub hesabından yazar)."""
     b = (govde or "").lstrip()
+    if b.startswith(DENETCI_ONEK):
+        return "denetci"
     if re.match(r"(🤖|\*\*Claude)", b):
         return "claude"
     if re.match(r"\[Antigravity|\*\*Önerilen grup", b):
         return "antigravity"
     return "emre"
+
+
+def denetci_sessiz(govde):
+    """DOĞRU / AÇILAMADI hükmü sahibi uyandırmaz (cevap beklemez); YANLIŞ uyandırır."""
+    return yazan(govde) == "denetci" and "\nHüküm: " + HUKUMLER["yanlis"] not in (govde or "")
 
 
 def kimde(issue):
@@ -274,7 +293,8 @@ def kimde(issue):
     son = son_yazan(issue)
     if KAYNAK in et:
         return "kaynak"
-    if son == "claude" and MUTABIK in et and durum in KAPALI:
+    onayli = MUTABIK in et or (DENETCI_DOGRU in et and KARAR_EMRE not in et)
+    if son == "claude" and onayli and durum in KAPALI:
         if KOSU in et:
             return "kosu"
         return "bitti"                # Emre sitede arşivler
@@ -411,15 +431,18 @@ def k_liste(a):
         v, d = coz(i)
         if a.durum and d != a.durum:
             continue
+        hukum = ",".join(x[len(DENETCI):] for x in etiketler(i) if x.startswith(DENETCI))
+        if a.denetlenmemis and (d not in KAPALI or hukum or MUTABIK in etiketler(i)):
+            continue
         sahip = ",".join(s[len(OTURUM):] for s in sahip_etiketleri(i)) or "-"
         g = ",".join(x[len(GRUP):] for x in grup_etiketleri(i))
         satir.append((v.get("gun") if v else "?", i["number"], d, i["state"],
                       i.get("comments", 0), son_yazan(i) or "?", sahip + (" grup:" + g if g else ""),
-                      hedef_yazi(v), i["title"]))
+                      hedef_yazi(v), i["title"], " denetçi:" + hukum if hukum else ""))
     satir.sort()
-    for gun, no, d, st, yc, son, sahip, hd, bas in satir:
-        print("#%-4d %-10s %-14s %s yorum:%d son:%-6s oturum:%s  %s  ·  %s" %
-              (no, gun, d, "" if st == "open" else "[ARŞİV]", yc, son, sahip, hd, bas))
+    for gun, no, d, st, yc, son, sahip, hd, bas, hk in satir:
+        print("#%-4d %-10s %-14s %s yorum:%d son:%-6s oturum:%s%s  %s  ·  %s" %
+              (no, gun, d, "" if st == "open" else "[ARŞİV]", yc, son, sahip, hk, hd, bas))
     print("— %d not" % len(satir))
 
 
@@ -467,7 +490,12 @@ def durum_yaz(no, yeni):
     if not token():
         raise Olculemedi("yazma için token yok: ATLAS_GH_TOKEN ya da ~/.atlas_gh_token")
     i = gh("/issues/%d" % no)
+    eski = coz(i)[1]
     etiketler = [l["name"] for l in i.get("labels") or [] if not l["name"].startswith("not:")]
+    if yeni not in KAPALI:            # çözüm açıldı: DOĞRU hükmü düşer
+        etiketler = [x for x in etiketler if x != DENETCI_DOGRU]
+    elif eski not in KAPALI:          # yeniden çözüldü: eski hüküm bayat, yeniden denetlenir
+        etiketler = [x for x in etiketler if not x.startswith(DENETCI)]
     etiketler.append("not:" + yeni)
     gh("/issues/%d/labels" % no, "PUT", {"labels": etiketler}, yazma=True)
 
@@ -579,6 +607,59 @@ def k_agy_yanit(a):
     son_yaz(i, "emre")
 
 
+def k_denetci_hukum(a):
+    """Denetçi yalnız hüküm verir: yorum + denetci: etiketi. karar:emre, sahiplik ve arşive dokunmaz."""
+    with open(a.dosya, encoding="utf-8") as f:
+        metin = f.read().strip()
+    if not re.search(r"(?im)^[\W_]*Kaynak\s*:[\s*_]*\w", metin):
+        raise ValueError("hüküm metninde 'Kaynak:' satırı yok (açılan ya da açılamayan kaynağı yaz)")
+    ad, model = a.denetci.strip(), a.model.strip()
+    if not ad or not model:
+        raise ValueError("--denetci ve --model boş olamaz")
+    # kendi notuna hüküm yok: ortam kimliği, --kim ve --denetci adı sahiple karşılaştırılır
+    sid = os.environ.get("CLAUDE_CODE_SESSION_ID") or os.environ.get("CLAUDE_SESSION_ID") or ""
+    if not (a.kim or sid):
+        raise ValueError("oturum kimliği yok (CLAUDE_CODE_SESSION_ID) — --kim ver")
+    kimlikler = {sid[:6].lower(), kim_coz(a).lower(), ad.lower()} - {""}
+    i = gh("/issues/%d" % a.no)
+    if i.get("state") != "open":
+        raise ValueError("#%d arşivde; denetçi arşive dokunmaz" % a.no)
+    for s in sahip_etiketleri(i):
+        o = s[len(OTURUM):].lower()
+        if o in kimlikler or re.search(r"\boturum[-:]%s\b" % re.escape(o), ad.lower()):
+            raise ValueError("#%d sahibi (%s) kendi notuna hüküm veremez" % (a.no, s))
+    durum, et = coz(i)[1], etiketler(i)
+    if durum not in KAPALI:
+        raise ValueError("#%d çözülmüş değil (durum: %s); denetlenecek evren: %s" % (a.no, durum, ", ".join(KAPALI)))
+    govde = "%s (%s, %s)\nHüküm: %s\n\n%s" % (DENETCI_ONEK, ad, model, HUKUMLER[a.hukum], metin)
+    yeni = DENETCI + a.hukum
+    ekle, sil = [yeni], [x for x in et if x.startswith(DENETCI) and x != yeni]
+    yeni_durum = None
+    if a.hukum == "yanlis":           # not yazana döner
+        yeni_durum = "arastiriliyor"
+        # sıra yazana: Antigravity'nin elindeki not ona (son:claude), ötekiler Claude'a (son:emre)
+        son = SON + ("claude" if any(s.startswith(OTURUM + AGY) for s in sahip_etiketleri(i)) else "emre")
+        ekle += [son, "not:" + yeni_durum]
+        sil += [x for x in et if x in ["not:" + d for d in KAPALI] or x == MUTABIK
+                or (x.startswith(SON) and x != son)]
+    if a.kuru:
+        print("KURU — #%d'e yazılmadı.\n--- yorum ---\n%s\n--- etiket ---" % (a.no, govde))
+        print("eklenecek:", ", ".join(x for x in ekle if x not in et) or "-")
+        print("silinecek:", ", ".join(sil) or "-")
+        print("durum:", "%s -> %s" % (durum, yeni_durum) if yeni_durum else durum + " (değişmez)")
+        return
+    c = gh("/issues/%d/comments" % a.no, "POST", {"body": govde}, yazma=True)
+    print("yazıldı:", c["html_url"])
+    if yeni_durum:
+        durum_yaz(a.no, yeni_durum)   # not:* etiketini bu değiştirir
+    gh("/issues/%d/labels" % a.no, "POST", {"labels": [x for x in ekle if not x.startswith("not:")]}, yazma=True)
+    for x in sil:
+        # durum_yaz not:* ve denetci:dogru'yu zaten düşürdü; 404 etiket_sil'de yutulur
+        if not x.startswith("not:"):
+            etiket_sil(a.no, x)
+    print("#%d %s" % (a.no, yeni))
+
+
 AGY = "agy"      # Antigravity'nin sahiplik kimliği: `oturum:agy` (Mac); kendi Antigravity'si olan makinede `oturum:agy-<ad>`
 # Kendi döngüsünü kendi yürüten makineler (Emre 27.12: "her bilgisayar kendi açtığını kendi çözsün"). Bu makinelerin
 # `gezi:<ad>` notlarını başka makinenin yürütücüsü ve Antigravity'si almaz. Makine eklenince ad buraya yazılır.
@@ -641,6 +722,9 @@ def k_agy_coz(a):
     c = gh("/issues/%d/comments" % a.no, "POST", {"body": AGY_ONEK + "ÇÖZÜM (Claude denetlesin): " + metin}, yazma=True)
     print("yazıldı:", c["html_url"])
     etiket_sil(a.no, MUTABIK)
+    for x in etiketler(i):
+        if x.startswith(DENETCI):
+            etiket_sil(a.no, x)       # yeni çözüm: eski denetçi hükmü bayat
     son_yaz(i, "emre")
     etiket_sil(a.no, OTURUM + kimlik)
 
@@ -727,7 +811,11 @@ def k_is_bekle(a):
             cevap = [i for i in benim if kimde(i) == "claude"]
             canli = cevap      # sınır yalnız sırası Claude'da olanı sayar
             for i in cevap:
-                print("CEVAP #%d%s · %s" % (i["number"], " [mutabik: uygula, kapat]" if MUTABIK in etiketler(i) else "",
+                et = etiketler(i)
+                ek = (" [mutabik: uygula, kapat]" if MUTABIK in et else
+                      " [denetçi DOĞRU: kapat]" if DENETCI_DOGRU in et else
+                      " [denetçi YANLIŞ: düzelt]" if DENETCI + "yanlis" in et else "")
+                print("CEVAP #%d%s · %s" % (i["number"], ek,
                                             (i.get("title") or "")[:70]))
             yeni = []
             ust = SIKISIK_UST if donanim_sikisik() else GRUP_UST
@@ -869,7 +957,7 @@ def emre_cevaplari(no):
     yorumlar = gh("/issues/%d/comments?per_page=100" % no) or []
     son_c = max((k for k, c in enumerate(yorumlar)
                  if re.match(r"^\s*(🤖|\*\*Claude)", c.get("body") or "")), default=-1)
-    return [c for c in yorumlar[son_c + 1:]]
+    return [c for c in yorumlar[son_c + 1:] if not denetci_sessiz(c.get("body"))]
 
 
 def k_bekle(a):
@@ -1047,7 +1135,12 @@ def main():
     p = argparse.ArgumentParser(description="Geliştirici notları (GitHub Issues)")
     alt = p.add_subparsers(dest="komut", required=True)
     s = alt.add_parser("liste"); s.add_argument("--durum", choices=DURUMLAR); s.add_argument("--hepsi", action="store_true")
+    s.add_argument("--denetlenmemis", action="store_true", help="çözülmüş olup mutabik / denetci:* taşımayanlar")
     s.set_defaults(f=k_liste)
+    s = alt.add_parser("denetci-hukum"); s.add_argument("no", type=int)
+    s.add_argument("--hukum", required=True, choices=sorted(HUKUMLER)); s.add_argument("--denetci", required=True)
+    s.add_argument("--model", required=True); s.add_argument("--dosya", required=True)
+    s.add_argument("--kim"); s.add_argument("--kuru", action="store_true"); s.set_defaults(f=k_denetci_hukum)
     s = alt.add_parser("oku"); s.add_argument("no", type=int); s.set_defaults(f=k_oku)
     s = alt.add_parser("yanit"); s.add_argument("no", type=int); s.add_argument("--dosya", required=True)
     s.add_argument("--durum", choices=DURUMLAR); s.add_argument("--birak", action="store_true")

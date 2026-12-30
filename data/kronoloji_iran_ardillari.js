@@ -406,17 +406,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 
 // ───────────────────────── OLCAYTU (1304-1316)
 
-{ kimlik:"m-007930","toprak":false,  taraflar:["ilhanli"], t:"1304-05-21", b:"Olcaytu tahta çıktı ve Şiîliği kabul etti", tur:"din",
-  onem:4, dunya:1, kapsam:"ic", etiket:["din","hukumdar","konu-hanedan","konu-din"],
-  yer_id:"Tebriz",
-  d:"Gāzân Han'ın ölümüyle yerini kardeşi Olcaytu (Muhammed Hudâbende) aldı. Ağabeyi gibi muktedir bir kişiliğe sahip olmamakla birlikte onun kurduğu sistem ve siyasetleri takip ettiği için ülkedeki huzur ve güvenin sürmesini sağladı. Saltanatı sırasında Şiîliği kabul etti ve bu mezhep devletin âdeta resmî mezhebi hâline geldi — İran'ın Şiîleşme tarihinde Safevîler'den iki yüzyıl önce gelen ilk devlet eliyle deneme budur.",
-  kaynak:"ilhanlilar" },
 
-{ kimlik:"m-007936","toprak":false,  taraflar:["ilhanli"], t:"1305-01-01", b:"Sultâniye şehri kuruldu ve devlet merkezi oraya taşındı", gun:"1305", ic_not_gun:"1305 — yıl hassasiyeti · TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kurulus",
-  onem:4, dunya:2, kapsam:"ic", etiket:["mimari","idari","sehircilik","imar","konu-siyasi","konu-idari","konu-imar"],
-  yer_id:"Sultâniye",
-  d:"Olcaytu, Kazvin ile Tebriz arasında Sultâniye adlı bir şehir kurdu ve devlet merkezini buraya nakletti. Bozkırdaki bir yaylak alanının planlı bir başşehre dönüştürülmesi, İlhanlı'nın yerleşik devlet olma iddiasının en açık ifadesidir.", ic_not_d:"⚠️ TARİH HAKKINDA: TDV `ilhanlilar` maddesi şehrin kuruluşuna yıl vermiyor, yalnız Olcaytu saltanatı içinde anlatıyor; madde saltanatın ilk yılına konuldu ve bu bir tercihtir.",
-  kaynak:"ilhanlilar" },
 
 { kimlik:"m-008021","toprak":false,  taraflar:["ilhanli"], t:"1313-01-01", b:"Olcaytu Türbesi (Sultâniye Kümbeti) yapıldı", gun:"1313", ic_not_gun:"1313 — yıl hassasiyeti · TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"mimari",
   onem:3, dunya:3, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar"],
@@ -457,11 +447,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Memlükler ile yıllardır devam eden mücadeleye 1323'te yapılan bir antlaşmayla son verildi. Aynicâlût'tan (1260) beri altmış üç yıl süren düşmanlık böylece kapandı; iki devlet arasında ticaret ve hac yolları yeniden açıldı.", ic_not_d:"`kapsam_genis` — antlaşma iki devletin bütün sınırını bağlar.",
   kaynak:"ilhanlilar", odak_kimlik:["ilhanli"], kapsam_genis:true },
 
-{ kimlik:"m-008146","toprak":false,  taraflar:["ilhanli"], t:"1327-01-01", b:"Emîr Çoban ve oğlu Herat'ta öldürüldü — Çobanlı ailesinin tasfiyesi", gun:"H. 727 / 1327", ic_not_gun:"H. 727 / 1327 — yıl hassasiyeti · TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"siyaset",
-  onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","olum","ic-savas","taht-kavgasi","konu-askeri","konu-siyasi","konu-kisiler","konu-isyan","konu-hanedan"],
-  yer_id:"Herat",
-  d:"Ebû Said ile Emîr Çoban'ın arası açıldı; sultan başarılı hizmetler veren Çoban ailesini ihanetle suçlayarak bütün fertlerinin öldürülmesini emretti. Kert Meliki Gıyâseddin, yanına sığınan Melikü'l-ümerâ Emîr Çoban ile oğlu Calav Han'ı ilhanın emriyle öldürtmekte tereddüt göstermedi (727/1327). Ebû Said'i bu karara iten sebep, Emîr Çoban'ın evli kızı Bağdat Hatun'a âşık olmasıydı.", ic_not_d:"⚠️ Bu madde devletin sonunun anahtarıdır: tasfiye edilen aile yok olmadı, torunu Hasan-ı Kûçek'te dirilerek Çobanlılar'ı kuracaktır.",
-  kaynak:"kert" },
 
 { kimlik:"m-008209","toprak":false,  taraflar:["ilhanli"], t:"1333-01-01", b:"Hasan-ı Büzürg affedilip Anadolu valiliğine tayin edildi", gun:"1333", ic_not_gun:"1333 — yıl hassasiyeti · TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","idari","konu-siyasi","konu-idari"],
@@ -502,11 +487,11 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Ebû Said Bahadır Han döneminde Şîraz'ı ve hemen hemen bütün Fars'ı hâkimiyeti altına almış olan İncûlu Şerefeddin Mahmud Şah, yeni ilhan Arpa Han tarafından öldürtüldü (736/1336). Fars'ta dört oğlu arasında başlayan iktidar mücadelesi, İran'ın güneyindeki fetretin başlangıcıdır.",
   kaynak:"inculular" },
 
-{ taraflar: ["ilhanli"], kimlik:"m-008251","toprak":false,  t:"1336-01-01", b:"Aladağ Savaşı — Hasan-ı Büzürg, Uyrat Ali Pâdişah'ı yendi", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-07-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"savas",
+{ taraflar: ["ilhanli"], kimlik:"m-008251","toprak":false,  t:"1336-07-24", b:"Aladağ Savaşı — Hasan-ı Büzürg, Uyrat Ali Pâdişah'ı yendi", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-07-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"savas",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","ic-savas","siyaset","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"Erciş",
   d:"Ebû Said'in ölümü üzerine Moğol kabilelerinden Celâyir, Suldus, Uyrat ve Sutaylar arasında başlayan mücadelede Hasan-ı Büzürg, şehzadelerden Muhammed'i destekleyip ilhan ilân etti ve Şehzade Mûsâ adına saltanat iddiasında bulunan Uyratlar'dan Ali Pâdişah'ın üzerine yürüdü. Van gölünün kuzeyindeki Aladağ yakınlarında meydana gelen savaşta Ali Pâdişah hem savaşı hem hayatını kaybetti (1336).", ic_not_d:"⚠️ YER HAKKINDA: Aladağ veride kayıtlı değildir; madde Van gölünün kuzeyindeki en yakın kayıtlı yerleşim olan Erciş'e bağlandı.",
-  kaynak:"hasan-i-buzurg" },
+  kaynak:"hasan-i-buzurg", ic_not_gun_kaynak:"P. Wing, The Jalayirids (2016), s.83: 14 Zilhicce 736 / 24 Temmuz 1336." },
 
 { taraflar: ["ilhanli"], kimlik:"m-008252","toprak":false,  t:"1336-01-01", b:"Hasan-ı Büzürg Tebriz'i pâyitaht yaptı — beş emîr onu metbû tanıdı", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-09-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"siyaset",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","idari","toprak","konu-askeri","konu-siyasi","konu-idari"],
@@ -614,11 +599,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Ebû Said Bahadır Han'ın son eşi Dilşâd Hatun'la evlenerek kendisine yapılan haksızlığın intikamını alan Hasan-ı Büzürg vefat edince yerine oğlu Şeyh Üveys geçti (757/1356). Kurucunun on altı yılda yaptığı, bir yenilgiden bir devlet çıkarmaktı; oğlu bunu bir imparatorluğa çevirecektir.",
   kaynak:"celayirliler" },
 
-{ kimlik:"m-008551","toprak":true,  taraflar:["celayirli"], t:"1358-01-01", b:"Şeyh Üveys Azerbaycan ve Tebriz'i ele geçirdi", gun:"1358", ic_not_gun:"1358 — yıl hassasiyeti · TDV `celayirliler`, `ilhanlilar`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","toprak","konu-askeri","konu-din"],
-  yer_id:"Tebriz",
-  d:"Üveys 1358'de Azerbaycan ile Tebriz'i ele geçirerek devletin sınırlarını genişletti.", ic_not_d:"🔴 Babasının 1338'de kaybettiği başşehir yirmi yıl sonra oğlu tarafından geri alınmıştır — arada geçen süre Çobanlılar'ın ve Altın Orda'nın hâkimiyetidir. Bu tarih, veride Tebriz'in `celayirli` kaydının 1340 değil 1358'de başlaması gerektiğini gösteren dayanaktır.",
-  kaynak:"celayirliler" },
 
 { kimlik:"m-008610","toprak":true,  taraflar:["celayirli"], t:"1364-01-01", b:"Musul ve Diyarbekir alındı", gun:"1364", ic_not_gun:"1364 — yıl hassasiyeti · TDV `celayirliler`, `ilhanlilar`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak","konu-askeri"],

@@ -381,13 +381,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"İstanbul'un düşmesiyle Karadeniz kolonilerini savunamayacağını anlayan cumhuriyet, Kefe ve bağlı yerleşmelerin yönetimini Banco di San Giorgio'ya bıraktı. Bir devletin sömürgelerini kendi bankasına devretmesi Avrupa tarihinde ilktir ve iki asır sonraki Doğu Hindistan şirketlerinin habercisidir. Banka yirmi iki yıl boyunca Kırım'da bayrak, vali ve garnizon sahibi oldu.",
   kaynak:"Balard, La Romanie génoise; Cambridge Economic History of Europe, c. III" },
 
-{ kimlik:"m-009763","toprak":true,  taraflar:["cenova"], t:"1455-12-01",
+{ kimlik:"m-009763","toprak":true,  taraflar:["cenova"], t:"1455-10-31", kesinlik:"gun",
   b:"Eski ve Yeni Foça'nın kaybedilmesi — şap tekelinin sonu",
   tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
   etiket:["osmanli","ticaret","toprak-kayip","konu-askeri","konu-ekonomi"],
-  yer_id:"Sakız",
+  yer_id:"Yeni Foça",
   d:"Fâtih Sultan Mehmed, Ceneviz Maonası'nın elindeki Foça'yı aldı; buradaki şap madenleri Avrupa dokuma sanayiinin boya sabitleyicisini karşılıyor ve Cenova'ya tekel kârı sağlıyordu. Tekelin kırılması, on yıl sonra Papalık'ın Tolfa şap yataklarını işletmesiyle kalıcı hâle geldi. TDV'nin 'ceneviz' maddesi kaybı 1455'e, 'foça' maddesi ise Osmanlı idaresine geçişi 1465'e koyar.", ic_not_d:"iki tarih arasındaki fark bu maddede açıkça bırakılmıştır.",
-  kaynak:"TDV 'ceneviz' (1455) ile TDV 'foca' (1465) ÇELİŞİYOR — çelişki gizlenmedi; ayrıca Balard, La Romanie génoise" },
+  kaynak:"TDV 'ceneviz' (1455) ile TDV 'foca' (1465) ÇELİŞİYOR — çelişki gizlenmedi; ayrıca Balard, La Romanie génoise · W. Miller, Essays on the Latin Orient, Cambridge 1921, s.295-296, 337: Yeni Foça 31 Ekim 1455, Eski Foça 24 Aralık 1455", ic_not_t:"GEZI-BEYLIK-3012: eski t 1455-12-01 idi; iki kaynak (Miller gün, TDV ceneviz yıl) 1455 verir" },
 
 { kimlik:"m-009767","toprak":true,  taraflar:["cenova"], t:"1456-01-01",
   b:"Enez'in kaybedilmesi",
