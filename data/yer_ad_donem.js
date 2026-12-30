@@ -53,5 +53,9 @@ window.YER_AD_DONEM = {
   "Girit (Resmo)": [["-0065-01-01", "Resmo"]],
   // Osmanlı devrinde kasaba ve sancak Bayezid adını taşır (Hakan Kaya 2017). 1534 öncesinin adı okunmadı, aynı ad yazıldı. «Doğubayazıt» adı 4 Mayıs 1935 kararıyla:
   // B. Tunç - H. Aydın, Current Research in Social Sciences 3/3 (2017), BCA 54.33.16 ve Resmî Gazete 1714 (okundu).
-  "Doğubayazıt": [["1281-01-01", "Bayezid"], ["1935-05-04", "Doğubayazıt"]]
+  "Doğubayazıt": [["1281-01-01", "Bayezid"], ["1935-05-04", "Doğubayazıt"]],
+  // duzelt-osmanli15 30.12.2026: "Erdel (Kaloşvar)" anahtar addır; nokta şehirdir, etiket bölge adını taşımaz.
+  // Treccani, Enciclopedia Italiana (1931) «Cluj»: "ungh. Kolozsvar; ted. Klausenburg" (okundu). Ad değişikliğinin kendi
+  // günü okunmadı; Romanya'ya hukukî geçiş günü (Trianon, yerleşimin `s:` ucu) alındı: BEYANLI YAKLAŞIKLIK.
+  "Erdel (Kaloşvar)": [["1281-01-01", "Kaloşvar"], ["1920-06-04", "Cluj"]]
 };

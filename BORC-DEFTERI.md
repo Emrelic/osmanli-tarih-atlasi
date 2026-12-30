@@ -4153,3 +4153,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-FRANSA-3112-6 (Belçika 1814): Gent ve ötekiler 1814-02-02'de Hollanda oluyor; m-014721'in kaynağı akademik değil. Müttefik genel valiliği dönemi akademik kaynaktan okunmadı. Breda ve 's-Hertogenbosch'ta 1813-1814 taraması fiilî/hukukî gün ayrımından geliyor (F8 kuralı), değiştirilmedi.
 - [ ] B-DUZELT-FRANSA-3112-7 (motor/çizim): Gazze-Remle-Kudüs batısı 1799-1914 karelerinde boyasız, oysa kayıtlar kesintisiz Osmanlı; lejantta 1791'de «Avusturya-Macaristan» adı. Nedenleri ölçülmedi.
 - [ ] B-DUZELT-FRANSA-3112-8 (Cassel): kayıt Boulogne gibi 1281'de bitiyor, sonrası sahipsiz. Kaynak okunmadı, yazılmadı.
+
+## DUZELT-OSMANLI15-3112 (30 Aralık 2026)
+
+- [ ] B-DUZELT-OSMANLI15-3112-1 (kamera, js): m-232846 (Karabağ), m-017551 (Bakü), m-017626 (Tiflis), m-017433 (Vilnius) karelerinde olay yeri sol kenarda, «İşgal altında» lejantının altında kalıyor. Yer bilgisi doğru (Şuşa `yer_kon`, ötekiler `yer_id`). Koddan okunan olası sebep: `otoKameraBul` (js/app.js) kareyi Sovyet Rusya gövdesine göre kurup olayı kenara koyuyor ve lejantın kapladığı alanı hesaba katmıyor. Tarayıcıda sınanmadı, kod değiştirilmedi.
+- [ ] B-DUZELT-OSMANLI15-3112-2 (Sibirya 1918): Tomsk, Semipalatinsk, Krasnoyarsk, İrkutsk'ta Sovyet dilimi doğru günde bitiyor; 18.11.1918'e dek beyanlı boşluk var, ama karede çevredeki Sovyet rengi görünüyor. Batı Sibirya Komiserliği / Geçici Sibirya Hükûmeti künyesi ve rengi yok; renk `renkler.py` ister (motor dosyası, dokunulmadı). Çelyabinsk'in 1918 yazındaki el değiştirme günü okunmadı; Tümen, Tobolsk ve Kurgan kayıtlarında 1918-1919 Beyaz dönemi hiç yok.
+- [ ] B-DUZELT-OSMANLI15-3112-3 (Adapazarı): 25 Mart 1921 yalnız TDV'ye dayanıyor. Z. Türkmen, AAMD 15/45 (1999) indirildi, PDF açılamadı; atamdergi.gov.tr yanıt vermedi, okunmadı.
+- [x] B-DUZELT-OSMANLI15-3112-4 (Cluj, KAPANDI 30.12.2026): 24 Aralık 1918 doğru. Çelişki defterinde kapalı satır Ç-CLUJ-1918.
+- [ ] B-DUZELT-OSMANLI15-3112-5 (Beyrut kamerası): m-017347 karesi bütün Avrupa-Akdeniz'i gösteriyor; `yer_id` Beyrut doğru, sebep ölçülmedi.
