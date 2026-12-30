@@ -2189,6 +2189,8 @@ Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kı
 
 TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kuruldu, Antalya 1423'te alındı · S. Alıç, MJH XIV (2024), s. 146: Osman Çelebi İstanos'taydı, Antalya'yı Firuz Bey'in ölümünden sonra atanan Hamza Bey yönetiyordu · H. Başkan (doktora tezi, 2007): Antalya kalesi Osmanlı'nın elindeydi, muhafızı Firuz Bey oğlu Hamza Bey'di. Son iki kaynak 1422-1423'teki durumu gösterir, 1402-1413 için gün vermez. Harita değişmedi, AÇIK.
 
+Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. Elmalı ve Finike 1423’e dek Teke. KAPANDI.
+
 ## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
 
 TDV alasehir (depodaki alıntı): 1391 · H. A. Gibbons 1916, s. 154, 197: 1379; Hammer 1391. TDV yılı tutuldu, AÇIK.
@@ -2212,3 +2214,11 @@ TDV saruhanogullari: 1411'den sonra, 1415'ten önce · H. Acun (DergiPark 198402
 ## Ç-SAMSUN-1420 — Samsun’un Candaroğulları’ndan Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik)
 
 S. Eğilmez vd. (Tarih İncelemeleri Dergisi 36/2, 2021, özet): önce Simisso, 1419’da Müslüman Samsun; 1420’de Simisso’nun surları yıkıldı · M. Albayrak (SKAD 4/7, 2018, s. 92-93): Hızır Bey 1420’de teslim etti · TDV samsun (arama özeti, madde bugün açılmadı): 823 / 1420. Harita 1420-01-17 (hicrî 823’ün 1420’deki ilk günü). AÇIK.
+
+## Ç-BATUM-1564 — Batum’un Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik, not #743)
+
+TDV gurcistan: Acaristan 1479 · Kazdal 2022 (s. 215): 1546’da Osmanlı kuvvetleri Güril’in şehri Batum’a yerleşti · Shashikadze 2023 (s. 36-43): 1547 çıkarması püskürtüldü, 1549 sancağı kâğıt üstünde, 1556’da sınır Çoruh, 1564 belgesinde Osmanlı, 1609 ve 1660’larda yine Güryel, kesin alınış 1703 · atlas: 1578 idi. Harita Shashikadze’ye göre düzeldi. D. Aydın 1998 okunmadı, AÇIK.
+
+## Ç-SOHUM-1454 — Sohum’un ilk Osmanlı dönemi (30 Aralık 2026, gezi-beylik)
+
+C. Fedakar (Vakanüvis 2, 2017, s. 166): Haziran 1454’te donanma aldı · Beradze vd.: XV. ve XVI. yüzyılda Odişi (Megrelya) içinde · atlas: 1578. Kalıcı idare kaynağı olmadığı için 1454 haritaya yazılmadı, AÇIK.

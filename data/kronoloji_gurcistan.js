@@ -120,7 +120,7 @@ window.KRONOLOJI_GURCISTAN = [
   kaynak:"gurcistan (TDV, madde: gurcistan)" },
 
 // === C) BÖLÜNME VE OSMANLI-SAFEVİ REKABETİ (1479-1736) =======================
-{ kimlik:"m-010063","toprak":true,  t:"1479-01-01", b:"Acaristan (Batum ve çevresi) Osmanlı tarafından fethedildi", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-010063","toprak":true,  t:"1479-01-01", ic_not_yer:"ÇELİŞKİ Ç-BATUM-1564: TDV gurcistan 1479 der; Shashikadze 2023 ve Kazdal 2022 Batum’u 1546’da ve 1556’da Güryel elinde gösterir. Harita ikisine uyar, 1479’da değişim göstermez (GEZI-BEYLIK-3012)", b:"Acaristan (Batum ve çevresi) Osmanlı tarafından fethedildi", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Batum",
   d:"Osmanlı Devleti, Gürcistan Krallığı'nın parçalanma sürecindeyken Karadeniz kıyısındaki Acaristan bölgesini (Batum ve çevresi) fethetti; bu, Osmanlı'nın Gürcü topraklarındaki ilk kalıcı kazanımıdır ve bir yüzyıl sonraki Çıldır Eyaleti genişlemesinin öncüsüdür.",
