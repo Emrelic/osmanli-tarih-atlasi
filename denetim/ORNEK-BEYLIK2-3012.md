@@ -7,6 +7,8 @@ TDV'ye istek, Chrome ve `denetle` yok. Veri değiştirilmedi.
 
 20 rastgele maddede YANLIŞ 0, BEYANSIZ 1 (eşik ≤ 1). Ağır hata yok. Aşağıdaki küçük düzeltmeler önerilir.
 
+**Kapsam uyarısı:** hüküm yalnız 32907c777 içindir. Dal bu sırada c661ce7e0'a ilerledi (Adana, Tarsus 1456-1488, Niksar 1386-1398, Tâceddin ve Ramazanoğlu tâbiliği; m-949033..949042). O commit örneklenmedi. Farka bakınca görülen: Adana'nın yeni Osmanlı dilimlerinde `d:undefined` yazılı, temizlenmeli; Tarsus 1415-03-13 hâlâ maddesiz.
+
 ## ① Önceki bulguların düzeltmesi
 
 | Konu | Sonuç |
