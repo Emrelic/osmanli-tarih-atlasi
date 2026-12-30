@@ -2780,7 +2780,7 @@ window.DEVLETLER = [
   ozet:"Altın Orda'nın dağılmasıyla Uluğ Muhammed'in kurduğu, İdil-Ural bölgesinin önemli bir İslâm ve ticaret merkezi olan hanlık; IV. İvan tarafından ilhak edildi. (kaynak: TDV, madde: kazan)",
   kaynak:"kazan-hanligi",
   kronoloji:[
-    { kimlik:"m-024497", odak_yer:["Kazan"], t:"1437-01-01", tur:"kurulus", b:"Altın Orda hanı Uluğ Muhammed, Kazan'da hanlığını kurdu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (bazı kaynaklara göre 1445)" },
+    { kimlik:"m-024497", odak_yer:["Kazan"], ic_not:"1437-01-01 → 1438-01-01: hanlık, 1437 sonundaki Belev savaşından sonra kuruldu (m-009547); harita da 1438’de değişir. · GEZI-ALTINORDA-3012", t:"1438-01-01", tur:"kurulus", b:"Altın Orda hanı Uluğ Muhammed, Kazan'da hanlığını kurdu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (bazı kaynaklara göre 1445)" },
     { kimlik:"m-024530", odak_yer:["Suzdal"], t:"1445-07-07", tur:"savas", b:"Uluğ Muhammed Suzdal yakınında Rusları yener; Büyük Knez Vasili esir düşer, 200.000 ruble fidye öder ve Kâsım Hanlığı'nın kurulmasına izin verir.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
     { kimlik:"m-024666", odak_yer:["Kazan"], t:"1467-01-01", tur:"hukumdar", b:"İbrâhim, Halil'i tahttan indirerek Kazan hanı olur (1467-1478).", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
     { kimlik:"m-024667", odak_yer:["Kazan"], t:"1467-01-01", kesinlik:"yil", tur:"savas", b:"Ekim 1467'de Kâsım'ın ve III. İvan'ın gönderdiği kuvvetler Kazan'a saldırır ve geri püskürtülür.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
