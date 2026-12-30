@@ -5824,6 +5824,9 @@ function yerBagliya(o, metin, liste) {
 // işareti yanmıyordu (m-007667: "Lyon birliği" Lyon'u yakıyor, olayın yeri Roma sönük).
 // `odak_yer` olayın yeri değil kameranın baktığı yerdir ⇒ yalnız oradan gelen işaret `L.odak`tadır
 // ve savaş simgesi almaz. İşareti olmayan bölge kaydı (Yemen, Mısır…) eklenmez.
+// Yalın hâli başka bir Türkçe sözcük olan adlar: "Aralık 886" aydır, "Bulgar ordusu" kavimdir. Metinde
+// yalnız tam adıyla ("Bulgar (Bolgar)") tanınır; madde oraya bağlıysa işaret `yerBagliEkle`den gelir.
+var YER_SOZCUK = { "Aralık": true, "Bulgar": true };
 var _yerIsaretIx = null;
 function yerBagliEkle(o, liste) {
   if (!_yerIsaretIx) {
@@ -5852,6 +5855,7 @@ function olayYeriKur() {
   for (var k = 0; k < sehirler.length; k++) {
     // Parantezli karşılık da eşleşsin: "Bapheus (Koyunhisar)" → "Bapheus"
     var a = sehirler[k].s.ad.split(" (")[0];
+    if (YER_SOZCUK[a]) a = sehirler[k].s.ad === a ? "" : sehirler[k].s.ad;
     kalip[k] = (a.length > 0 && a.length < 4) ? kisaAdKalibi(a) : null;
     if (a.length >= 4) {                                  // gevşek: ek alabilir
       var o4 = a.slice(0, 4);
