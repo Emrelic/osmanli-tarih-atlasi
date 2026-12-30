@@ -556,7 +556,9 @@ window.YERLESIMLER_AMERIKA = [
 
 { ad:"Lima (Ciudad de los Reyes)", tur:"sehir", lat:-12.0464, lon:-77.0428, g:2, k:1, kur:"1535-01-18",
   s:[{f:"1535-01-18",t:"1542-11-20",d:"ispanya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Lima kuruldu — İspanyol Peru'sunun başkenti Rimac vadisine taşındı» (1535-01-18, yer kolu) kaynağı — John Hemming, The Conquest of the Incas (Macmillan, 1970) · James Lockhart, Spanish Peru, 1532-1560 (Madison: University of Wisconsin Press, 1968) · hassasiyet: GÜN · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1542-11-20",t:"1824-12-09",d:"ispanyol-peru",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Peru Genel Valiliği resmen kuruldu» (1542-11-20, taraf kolu) kaynağı — Estudios Humanísticos (Dialnet, 2011) makalesi: 'Real Cédula del 20 de noviembre de 1542' ile Carlos I Peru Genel Valiliği'nin kurulmasına karar verdi (Barselona, Leyes Nuevas ile aynı gün); makale künyesi: https://dialnet.unirioja.es/descarga/articulo/5402648.pdf — sayfa açılamadı, özet arama sonucundan okundu; Archivo General de Indias belgesi bakılmadı · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
-     {f:"1824-12-09",t:"2000-12-31",d:"peru-cumhuriyeti"}] },
+     {f:"1824-12-09",t:"2000-12-31",d:"peru-cumhuriyeti"}],
+    isg:[{f:"1881-01-17",t:"1883-10-01",d:"sili-cumhuriyeti",kaynak:"Memoria Chilena (Biblioteca Nacional de Chile), memoriachilena.gob.cl/602/w3-article-693.html: 17 Ocak 1881 Sili ordusu Lima yi isgal etti; w3-printer-96351.html: Ancon Antlasmasi Ekim 1883. Isgalin son gunu okunmadi: antlasma ayi (BEYANLI YAKLASIKLIK)."}]
+  },
 // kaynak: Cambridge History of Latin America, Vol. I, ed. L. Bethell (1984); Hemming (1993), s. 175-180.
 // k gerekçesi: And valiliğinin başkenti — k:1
 
@@ -1284,7 +1286,9 @@ window.YERLESIMLER_AMERIKA = [
 
 { ad:"Asunción", tur:"sehir", lat:-25.2637, lon:-57.5759, g:1, k:1, kur:"1537-08-15",
   s:[{f:"1537-08-15",t:"1811-05-14",d:"ispanya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Asunción kuruldu — Paraguay ırmağında İspanyol üssü» (1537-08-15, yer kolu) kaynağı — Elman R. Service, Spanish-Guaraní Relations in Early Colonial Paraguay (Ann Arbor: University of Michigan Press, 1954) · hassasiyet: GÜN · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
-     {f:"1811-05-14",t:"2000-12-31",d:"paraguay-cumhuriyeti"}] },
+     {f:"1811-05-14",t:"2000-12-31",d:"paraguay-cumhuriyeti"}],
+    isg:[{f:"1869-01-01",t:"1876-01-01",d:"brezilya-imparatorlugu",kaynak:"Senado Noticias (senado.leg.br, 28.11.2014): Ocak 1869 da Brezilya birlikleri Asuncion u isgal etti; FFLCH-USP (fflch.usp.br/43329): Brezilya isgali 1876 ya, Arjantin 1879 a kadar surdu. Ay/yil hassasiyeti (BEYANLI)."}]
+  },
 // kaynak: John Hoyt Williams, "The Rise and Fall of the Paraguayan Republic, 1800-1870"
 //         (Univ. of Texas Press, 1979) — "Şehirlerin Anası", Buenos Aires/Santa Fe/Corrientes'in
 //         kuruluş üssü. 14-15 Mayıs 1811'de doğrudan İspanya'dan (Buenos Aires'ten DEĞİL,
