@@ -44,6 +44,17 @@ Yalnız tam metni okunmuş akademik kaynak; günler Gregoryen.
 | 1644-10-01 | AÇIK: Taiyuan'ın alınış kaydı 1644-11-11 (Qingshi gao q. 4); Gansu kentleri ayrı — kaydırılmadı |
 | 1652-02-14, 1660-06-08 | AÇIK: yalnız archontology (akademik değil). Bamburgh (Northumberland) 1281-1652 `__BOSLUK__` — İngiliz kraliyet kalesi; kaynak okunamadı (Historic England 403) |
 
+## main'den kalan maddesiz kırılmalar — Osmanlı ve komşuları
+
+Liste: LAB `acik_gunler.js` (sade 2s: YER kolu + başlıkta taraf adı; 1281-1923) → 754 açık gün, Osmanlı+komşu süzgeci 106, Amerika/Uzak
+Doğu/Hind çıkarılınca 73. Resmî sayı Mac denetle'de (TUR2: 684).
+
+**Parti 1 (evrene taşıma, 13 gün kapandı)** — evren dışında duran kaynaklı maddeler `data/kronoloji_sinir_komsu.js`'e taşındı, `yer` eklendi:
+1300-01-01 m-007872 (TDV germiyanogullari) · 1311-03-15 m-007998 (Setton) · 1375-04-01 m-008719 (Akkuş Yiğit 2015) · 1388-05-02 m-008886 (TDV atina) ·
+1390-01-01 m-008915 (Miller 1908) · 1453-05-29 m-009730 (TDV istanbul) · 1506-01-01 m-010431 (Britannica, EI²) · 1517-04-13 m-010657 (TDV tomanbay) ·
+1547-01-16 m-011139 (Madariaga 2005) · 1621-09-25 m-012202 (Roberts 1953) · 1762-01-01 m-013733 (TDV gurcistan) · 1864-06-02 m-015807 (Clogg 1992) ·
+1875-05-07 m-016073 (Rusya Cumhurbaşkanlığı Kütüphanesi). Kaynakları maddelerin kendi alanıdır; bu turda yeniden okunmadı.
+
 ## Borç (sürüyor / yazılmadı)
 
 - **Brest-Litovsk**: yalnız IPN takvimi (1 Ağustos 1920 Kızıl Ordu, 19 Ağustos 1920 Polonya); 1915 Alman alışı ve 1919 Polonya alışı
