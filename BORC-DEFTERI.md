@@ -4032,5 +4032,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-MORA-3112-3: Vostitsa 1463-1470 dolayında Venedik'teydi (Miller s. 465, 479); harita Osmanlı gösterir. Giriş-çıkış günü okunmadı.
 - [ ] B-DUZELT-MORA-3112-4: Glarentza (Killini) ve Muhli (Mouchli) noktaları yok; m-032557 ve m-032573 haritada görünmez.
 - [ ] B-DUZELT-MORA-3112-5: Argos verisi doğru (1388 despotluk, 1394 Venedik); 29 Aralık 14:03'te yazıldığı için Koşu 1228'e yetişmedi, sonraki tam koşuda bakılmalı.
-- [ ] B-DUZELT-MORA-3112-6: Yergöğü'nün 853 H (1449) günü haritada 1450-01-01 (G4-A6A-Y7 kararı); CLAUDE.md hicrî kuralı 1449-02-24 verir. İki dilim ve iki madde birlikte taşınmalı; önceki karar bozulmadı.
+- [x] B-DUZELT-MORA-3112-6: Yergöğü 853 H (1449): iki dilim ucu, m-009658 ve m-009680 1449-02-24'e taşındı (30.12.2026). G4-A6A-Y7'nin 1450-01-01 seçimi hicrî yılın içinde ama kaynağın mîlâdî yılının dışındaydı.
 - [ ] B-DUZELT-MORA-3112-7: 1458-1460'ta Patras, Vostitsa ve Kalavrita Osmanlı, bölge merkezi Mora (Tripoliçe) hâlâ despotluktur; bölge (kd:) sınırı ülke sınırını aşıyor olabilir, ölçülmedi.
+- [ ] B-DUZELT-MORA-3112-8: TDV yergogu'nun 1420'de alındığını yazdığı sağ kıyıdaki Orşova, Fethülislâm (Kladovo) olabilir; Kladovo'nun 1420 dolayındaki sahibi bu kaynakla sınanmadı.
