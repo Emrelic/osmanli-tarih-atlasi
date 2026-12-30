@@ -2127,13 +2127,13 @@ window.DEVLETLER = [
   ]
 },
 { id:"kaffa-kralligi", ad:"Kaffa Krallığı", tur:"krallik", bolge:"dogu-afrika",
-  f:"1390-01-01", t:"1897-09-10", baskent:"Bonga", harita:"kaffa",
+  f:"1390-01-01", t:"1897-10-01", baskent:"Bonga", harita:"kaffa",
   ozet:"Güneybatı Habeşistan'da Gomara/Minjo hanedanınca kurulan, kahve bitkisinin adını aldığı söylenen krallık; Habeş İmparatoru II. Menelik'in seferiyle ilhak edildi. TDV'de ayrı maddesi yok, tarihler standart akademik kaynaklara göredir, kesinlik düşük.",
   kaynak:"Eike Haberland, 'Sherocho, Gaki', Dictionary of African Christian Biography (dacb.org), Encyclopaedia Africana Dictionary of African Biography c.1, 1997: Menjo hanedanı 15. yy sonundan beri Kaffa'yı yönettiği söylenir; Gaki Sherocho 1890'da kral, Mart 1897'de Menilik'in orduları (Ras Walda Giyorgis) istila etti, Ekim 1897'de yakalandı/teslim oldu",
-  ic_not:"KUNYE-AFRIKA-1110: Atlas f=1390, t=1897-09-10. Haberland: hanedan 15. yy sonundan beri (1390 doğrulanmadı), ülke Mart 1897'de fethedildi, kral Ekim 1897'de teslim oldu; 10 Eylül günü bu kaynakta yok (başka kaynaklarda 10/11 Eylül 1897 yakalanma geçiyor, okunmadı).",
+  ic_not:"KUNYE-AFRIKA-1110: Atlas f=1390, t=1897-09-10. Haberland: hanedan 15. yy sonundan beri (1390 doğrulanmadı), ülke Mart 1897'de fethedildi, kral Ekim 1897'de teslim oldu; 10 Eylül günü bu kaynakta yok (başka kaynaklarda 10/11 Eylül 1897 yakalanma geçiyor, okunmadı). 30.12.2026: uç DACB'ye göre 1897-10-01 (ay hassasiyeti).",
   kronoloji:[
     { kimlik:"m-024193", odak_yer:["Bonga"], t:"1390-01-01", tur:"kurulus", b:"Minjo hanedanı tarafından kuruldu (gelenek)" },
-    { kimlik:"m-028540", odak_yer:["Bonga"], t:"1897-09-10", tur:"son", b:"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı" }
+    { kimlik:"m-028540", odak_yer:["Bonga"], t:"1897-10-01", tur:"son", b:"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı" }
   ,
     { kimlik:"m-028343", odak_yer:["Bonga"], t:"1890-04-06", tur:"hukumdar", b:"Son kral Gaki Şeroço tahta çıktı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, GÜN hassasiyeti çevrimiçi ikincil kaynaklarla ('Gaki Sherocho') doğrulandı.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" },
     { kimlik:"m-028517", odak_yer:["Bonga"], t:"1897-01-01", tur:"savas", b:"Ras Wolde Giyorgis, 31.000 kişilik orduyla Kaffa'ya saldırdı; Gaki Şeroço'nun yalnız 300 eski tüfekle sürdürdüğü direniş aylarca sürdü", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla doğrulandı. Künyenin kendi 'son' maddesindeki komutanla (Ras Wolde Giyorgis) BİREBİR TUTARLI.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" }

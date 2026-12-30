@@ -1125,10 +1125,15 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Menelik'in güney seferleri sırasında Sidamo bölgesindeki krallıklar Etiyopya'ya katıldı. Bu genişleme, imparatorluğun nüfusunu ve tarım kaynaklarını iki katına çıkardı ve Adva'da Avrupa'ya direnecek malî gücü sağladı.",
   kaynak:"TDV'de MÜSTAKİL MADDE YOK · dayanak: Bahru Zewde, A History of Modern Ethiopia 1855-1974", ic_not_kaynak:"data/devletler.js `sidamo-kralliklari` künyesi (t: 1897-01-01)" },
 
-{ taraflar: ["kaffa-kralligi", "habesistan"], kimlik:"m-016544","toprak":true,  t:"1897-09-10", b:"Kaffa Krallığı'nın düşüşü — son kral Gaki Şeroço'nun esir alınması", tur:"yikilis", onem:5, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
+{ kimlik:"m-945102","toprak":false, taraflar:["habesistan"], odak_yer:["Addis"], t:"1941-04-06", b:"İngiliz Milletler Topluluğu kuvvetleri Addis Ababa'ya girdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Addis",
+  etiket:["askeri","konu-askeri"],
+  d:"6 Nisan 1941'de İngiliz Milletler Topluluğu kuvvetleri Addis Ababa'ya girdi; şehirdeki İtalyan işgali sona erdi.",
+  kaynak:"I.S.O. Playfair, The Mediterranean and Middle East, c.1 (HMSO 1954), b.22 (ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-22.html)" },
+
+{ taraflar: ["kaffa-kralligi", "habesistan"], kimlik:"m-016544","toprak":true,  t:"1897-10-01", b:"Kaffa Krallığı'nın düşüşü — son kral Gaki Şeroço'nun esir alınması", tur:"yikilis", onem:5, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
   etiket:["askeri","toprak-kayip","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Ras Wolde Giyorgis komutasındaki Habeş ordusu, beş asırlık Kaffa Krallığı'nın son kralı Gaki Şeroço'yu esir aldı ve ülke Etiyopya'ya katıldı. Güneybatı krallıklarının bağımsız varlığı böylece sona erdi; Menelik'in güney fetihleri tamamlandı.",
-  kaynak:"data/devletler.js `kaffa-kralligi` künyesi: \"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı\" · TDV'de MÜSTAKİL MADDE YOK · dayanak: Richard Pankhurst, The Ethiopian Borderlands (Red Sea Press, 1997)" },
+  kaynak:"DACB, 'Sherocho, Gaki' (dacb.org/stories/ethiopia/gaki-sherocho/, okundu 30.12.2026): \"Gaki Sherocho was captured and submitted, in October 1897\" · AY hassasiyeti; eski 09-10 dayanaksızdı · data/devletler.js `kaffa-kralligi` künyesi: \"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı\" · TDV'de MÜSTAKİL MADDE YOK · dayanak: Richard Pankhurst, The Ethiopian Borderlands (Red Sea Press, 1997)" },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. BUGANDA KRALLIĞI — 1300-1923
