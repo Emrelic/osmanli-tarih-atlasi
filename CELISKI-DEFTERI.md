@@ -23,6 +23,11 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 5. Karar atlas verisine de işlenir: `ic_not`ta çelişen kaynaklar + teyit edenler + seçilen değer (CLAUDE.md).
 6. Defter `main`e yalnız KASA kapısından girer.
 
+## Ç-KASA-3012-AZAK (30.12.2026) — Belgrad 1739: Azak Rusya'ya mı, boş ara bölgeye mi — HAKEM SONUCU VAR
+- Ahidnâme md. 3 (BOA A.DVN.DVE.d 83/1; Kurtaran 2014 s. 224) + Engin-Keçeci (HÜEF Dergisi 43/1, 2026): kale yıkılır, arazi iki devletin tasarrufundan çıkar, boş kalır.
+- TDV azak: «yıkılmak şartıyla Rusya'ya terk». Stoyanov (Leiden tezi 2017, s. 238): «Azov was kept». İkisi de boş bölgeden söz etmiyor.
+- Karar: `__BOSLUK__` (Azak 1739-09-18 → 1769-03-01; Taganrog → 1769-04-01). Gerekçe: antlaşma metni + bağımsız çalışma. Okunmadı: Savaş, Belgeler 16/20 (yalnız aktarımından), Davies (Empire and Military Revolution), BRE (401), cyberleninka (403).
+
 ## Açık çelişkiler
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |

@@ -3549,3 +3549,16 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Fas'ta 1907-1912 işgalleri (gezi-arap4):** Vecde (Mart 1907), Dârülbeyzâ (1907), Fes (1911), Arâiş ve Kasrülkebîr (1911) için `isg:` dilimi yok. Okunan tek metin Morel 1912, polemik eser; akademik kaynak bulunana kadar yazılmadı.
 - **Ifni'nin fiilî devir günü (gezi-arap4):** atlas maddesi 30 Haziran 1969 der (m-030789, web kaynağı); okunan BOE metni yalnız 13 Mayıs 1969 yürürlüğünü verir. Harita 13 Mayıs'ı kullanır.
 - **Yalnız yıl düzeyinde kalan maddeler (gezi-arap4):** Güney Yemen 1969 ve 1986, İspanyol Fas'ı 1936 ayaklanması (Temmuz), Kuveyt anayasası 1962, Irak-Kuveyt tutanağı 1963. Kaynak aranmadı.
+
+## B-KASA-3012-KARARSIZ — kararsız 9 gün ve Azak kalanları (dal `uyumsuz-3012`, 30.12.2026; veriye dokunulmadı)
+
+- [ ] 1325 Moskova (Kostroma, Vladimir ve ötekiler): metropolitlik taşınması toprak devri değil; yer yer knezlik zinciri kaynağı gerekir.
+- [ ] 1382 Derbend: İbrahim'in Şirvanşah oluşu okundu (Magaramov 2009); Derbend'in o gün Altın Orda'dan el değiştirdiğini veren kaynak yok; bigenc 401.
+- [ ] 1385 Erzurum: 1381-1385 boşluğu ve 1385 ucu karara yetmiyor; Yücel (Belleten 140) açılamadı.
+- [ ] 1399 Samsat: Samsat'ı adıyla anan kaynak yok.
+- [ ] 1402 Malatya: Dulkadir → Memlûk devrinin yılı okunmadı.
+- [ ] 1403 Erzurum: Timurlu → Mutahharten devrinin günü/olayı okunmadı.
+- [ ] 1406 Gence: Gence'yi anan kaynak yok.
+- [ ] 1515 Haseke: kaynak yok; boşluk komşu günlerinden türemiş (son Safevî birlikleri 1516).
+- [ ] 1709 Kandehar: 21 Nisan için okunan akademik kaynak yok.
+- [ ] Azak/Taganrog 1769: günler yok (ay hassasiyeti). Çeviri yenilenecek: m-013538, m-013466, kronoloji_kirim 1696 Azak maddesi; yeni m-943210, m-943211. denetle koşturulmadı; haritada bir sonraki ilk tam koşuda görünür (koşu 1228'e yetişmedi).

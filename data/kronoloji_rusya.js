@@ -342,7 +342,7 @@ window.KRONOLOJI_RUSYA = [
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"",
   kapsam_genis:true,
-  d:"Rusya, Avusturya ile ittifak hâlinde Osmanlı'ya karşı savaşa girdi; Azak'ı yeniden ele geçirdi ama Belgrad Antlaşması'yla (1739) tahkimatsız biçimde elinde tutabildi ve Karadeniz'de donanma bulundurma hakkı kazanamadı.",
+  d:"Rusya, Avusturya ile ittifak hâlinde Osmanlı'ya karşı savaşa girdi; Azak'ı yeniden ele geçirdi ama Belgrad Antlaşması (1739) kalenin yıkılmasını ve çevresinin iki devlet arasında boş bırakılmasını öngördü; Rusya Karadeniz'de donanma bulundurma hakkı kazanamadı.",
   kaynak:"belgrad-antlasmalari (TDV, doğrulanmış — data/olaylar*.js kullanıyor)" },
 { kimlik:"m-013572","toprak":false,  t:"1741-12-06", b:"Elizaveta Petrovna darbeyle tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","darbe-askeri","konu-siyasi","konu-darbe","konu-hanedan"],

@@ -497,7 +497,7 @@ window.ANTLASMALAR = [
   savas_basi_kaynak:"Kronoloji maddesi 'Doğu seferi: Tiflis'in alınışı ve İran savaşının başlaması' (kaynak TDV ahmed-iii, gün yalnız 'Haziran 1723'). Antlaşma günü TDV ahmed-iii: “Eşref Han ile imzalanan 4 Ekim 1727 tarihli Hemedan Mukāsemenâmesi”; TDV hemedan ise “17 Safer 1141'de (22 Eylül 1728)” der — çelişki beyanlı, atlas günü değiştirilmedi.",
   taraf:["osmanli","safevi","galzay"], topraklar:"Antlaşma günü toprak el değiştirmedi: Osmanlı'nın 1723-1725'te Safevî'den aldığı Gürcistan, Revan, Nahçıvan, Gence, Tebriz-Azerbaycan, Erdelan, Kirmanşah ve Hemedan Afgan hükümdarı Eşref Şah tarafından tanındı." },
 { t:"1739-09-18", ad:"Belgrad", savas_basi:"1737-07-01",              taraf_metin:"Habsburg-Rusya",   ozet:"Belgrad geri alındı",
-  taraf:["osmanli","habsburg","rusya"], topraklar:"Belgrad ve kuzey Sırbistan ile Batı Eflak Habsburg'dan Osmanlı'ya geri alındı; Rusya'ya Azak yıkılmak şartıyla bırakıldı." },
+  taraf:["osmanli","habsburg","rusya"], topraklar:"Belgrad ve kuzey Sırbistan ile Batı Eflak Habsburg'dan Osmanlı'ya geri alındı; Azak Kalesi yıkılacak, çevresi Osmanlı ile Rusya arasında boş ara bölge kalacaktı." },
 { t:"1774-07-21", ad:"Küçük Kaynarca", savas_basi:"1768-10-08",       taraf_metin:"Rusya",            ozet:"Kırım'a 'bağımsızlık'; Karadeniz'de Rusya",
   // ⚠️ GÜN DEĞİŞTİRİLMEDİ, ÇELİŞKİ BEYAN EDİLDİ (21 Eylül 2026, 1.MURAT hükmü):
   // TDV ay veriyor, atlas gün diyor. TDV'nin hicrî ay çevirisi literatürde yaygın
