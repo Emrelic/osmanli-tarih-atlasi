@@ -2719,7 +2719,7 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 
 ## Ç-EDIRNE-1913 — Edirne'nin geri alındığı gün (30 Aralık 2026, GEZI-OSMANLI8-3112)
 
-TDV «edirne» ve İ. Alp (Karadeniz Araştırmaları XV/60, 2018): 21 Temmuz 1913 · Öztaş - Koçan (Humanitas 11, 2023, s. 292-294, Süer 1981'e dayanır): Bulgarlar 21/22 Temmuz gecesi boşalttı, Enver Bey'in telgrafı 22 Temmuz, saat 10.30. KARAR: 22 Temmuz (olay gününün telgrafı). Kırklareli 21 Temmuz kalır (iki kaynak aynı).
+TDV «edirne» ve İ. Alp (Karadeniz Araştırmaları XV/60, 2018): 21 Temmuz 1913 · Öztaş - Koçan (Humanitas 11, 2023, s. 292-294, Süer 1981'e dayanır): Bulgarlar 21/22 Temmuz gecesi boşalttı, Enver Bey'in telgrafı 22 Temmuz, saat 10.30. Bağımsız teyit (denetim sonrası, 30.12): Carnegie Report (1914, s. 69): «on the 22d, it recaptured Adrianople» · W. Miller, The Ottoman Empire and Its Successors (1923, s. 515): 22 Temmuz. KARAR: 22 Temmuz 1913; TDV’ye karşı üç ayrı soy (Süer 1981/telgraf, Carnegie, Miller). KAPALI. Kırklareli 21 Temmuz kalır (Öztaş - Koçan ve Carnegie); Miller onu da 22 Temmuz’a koyar.
 
 ## Ç-TEKIRDAG-1912 — Tekirdağ'ın Bulgar işgali (30 Aralık 2026, GEZI-OSMANLI8-3112)
 
@@ -2727,8 +2727,16 @@ Ashmead-Bartlett (1913, s. 240): 11 Kasım'dan iki gün sonra (13 Kasım) · Kol
 
 ## Ç-LAHSA-1913 — Lahsa'nın İbn Suûd'a geçişi (30 Aralık 2026, GEZI-OSMANLI8-3112)
 
-TDV «lahsa»: 8 Temmuz 1913 · TDV «suudi-arabistan»: 4 Mayıs · A Handbook of Arabia (Admiralty, 1916, s. 302-303): 5 Mayıs · Kurşun (Belleten 63/236, 1999): Mayıs 1913. KARAR: 5 Mayıs 1913.
+TDV «lahsa»: 8 Temmuz 1913 · TDV «suudi-arabistan»: 4 Mayıs · A Handbook of Arabia (Admiralty, I.D. 1128; tarama 1920 etiketli, s. 302-303): 5 Mayıs · Kurşun (Belleten 63/236, 1999): Mayıs 1913. KARAR: 5 Mayıs 1913.
 
 ## Ç-MULEYDA-1891 — Müleydâ savaşı (30 Aralık 2026, GEZI-OSMANLI8-3112)
 
-Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Atlas Ocak 1891 (21'ine konuldu, ay düzeyi), AÇIK.
+Philby (Arabia, 1930, s. 155): Ocak 1891 · Lorimer (Gazetteer, 1915): Mart ya da Nisan 1891 · 21 Ocak günü akademik metinde görülmedi. Philby’nin cümlesi savaşı değil Zâmil’in sefere çıkışını Ocak’a koyar. Atlas 1891-01-01 (ay düzeyi; 21 Ocak kaldırıldı), AÇIK. Bakılacak: Lorimer I/1, s. 1140 dolayı; Winder (1965).
+
+## Ç-LONDRA-1913 — Rumeli'de hukukî devir günü (30 Aralık 2026, GEZI-OSMANLI8-3112)
+
+Karar genel koordinatörün, denetim raporu DENETIM-BALKANHARBI-3112 üzerine: hukukî sahip Londra Antlaşması'nın imzasına (30 Mayıs 1913) dek Osmanlı, öncesi isg:. Metin: Miller (1923), s. 508-509, md. 2-5; Öztaş - Koçan (2023), s. 276.
+- Atina (14.11.1913) yerine Londra: Selanik, Yanya ve 16 yer. AYNAROZ taşınmadı: md. 5 yarımadayı Ege adalarıyla birlikte büyük devletlere bıraktı, AÇIK.
+- İstanbul (29.09.1913) yerine Londra: Mustafapaşa, Malko Tırnova, Ahtapolu, Rezve, Kırcaali. Mustafapaşa'da 26.07-29.09.1913 Osmanlı işgali (Carnegie, s. 134; Öztaş - Koçan, s. 294).
+- Arnavutluk istiklâl ilânı (28.11.1912) yerine Londra: 13 yer; İşkodra ve Drivasto 14.05 yerine. İSTİSNA: Avlonya ve Kanina 28.11.1912 (geçici hükûmetin merkezi; Durham, s. 234 ve 309; Miller, s. 504 ve 508).
+- Önceki kayıt: BORC C-HARITA-1220-2 (20.12, "DOKUNULMADI, istenirse Londra'ya çekilir").
