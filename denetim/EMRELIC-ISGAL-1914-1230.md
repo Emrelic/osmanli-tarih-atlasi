@@ -12,3 +12,10 @@ Yazılanların günleri sayfa özeti/arama özeti düzeyinde okundu; akademik ik
 22 uçtan 17'si sayfa metninden gün olarak teyitli (Trier devri 1919-08-11, Koblenz devri 1923-01-24 olarak düzeltildi); Mons girişi, Namur çıkışı, Tournai'nin iki ucu ay hassasiyetine indirildi; Koblenz bitiş günü komşudan (Aachen).
 **Rethel günleri OKUNMADI (yalnız arama özeti): kaynak sayfası açılmadan atlasa yazılmasın.**
 Sonraki iz: Arch. de l'État 1918 sergi kataloğu https://www.arch.be/docs/catalogues/catalogue_expo1918_fr.pdf (açılmadı).
+
+## Kaynak sınıflandırması (#676 ve #680)
+- Akademik / resmî kurum: IRHiS (Univ. de Lille) · Département de l'Aisne (chemindesdames.fr) · Ville de Namur · Stadt Trier · LVR Portal Rheinische Geschichte ve KuLaDig · regionalgeschichte.net (Teske) · Connaître la Wallonie (bölge portalı; yalnız ay) · Haags Gemeentearchief · Erfgoed 's-Hertogenbosch · Gemeente Breda resmî ilanı · Gemeentearchief Roermond · Regionaal Archief Dordrecht · Stacey, Kanada resmî harp tarihi · Didden, Noordbrabants Historisch Jaarboek.
+- Yerel tarih / müze: Canadian War Museum · Musée d'Histoire militaire de Tournai · ONH (Kuzey Hollanda miras platformu) · Kazemattenmuseum (Stavoren girişi).
+- Popüler / ansiklopedi: yalnız Encyclopedie van Zeeland (Terneuzen ve Hulst girişi 24.05.1940) → TEYİTSİZ, borç.
+- Köln tahliyesi çelişkili: KuLaDig 31.01.1926 (yazıldı) / LVR Zeittafel 26.01.1926.
+- Mac kolu (origin/takili-notlar-3012 e974d3f26) Lille için aynı iki günü Mastin (PUR) ve Liénart (Septentrion) ile veriyor; bu iki metin burada açılmadı.
