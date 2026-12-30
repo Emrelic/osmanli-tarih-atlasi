@@ -2877,3 +2877,21 @@ Masson 1903: ilk sözleşme 1542 · İtalya Dışişleri sayfası: 1544 · Bitos
 
 ## Ç-OSMANLI15-3112-1 — Aydın'ın yeniden işgali: 3 mü, 4 Temmuz 1919 mu (30 Aralık 2026, duzelt-osmanli15)
 TDV aydin (depodaki önbellek): 4 Temmuz · M. Turan, N. Uzman, «Millî Mücadele Döneminde Aydın», TÜBA 2022 (doi 10.53478/TUBA.978-625-8352-63-4.ch03), özet, gövde (s. 104) ve sonuç: 3 Temmuz. Aynı çalışma kurtuluş için bir yerde 28, bir yerde 30 Haziran der. Tek kaynak TDV'ye karşı günü değiştirmez: 4 Temmuz kaldı (m-975002). Okunmadı: Türk İstiklal Harbi c. II ks. 1. AÇIK.
+
+## Ç-VIKI-3112-1 — Grodno'nun 1941 işgali ve 1944 kurtuluşu (31 Aralık 2026, DUZELT-VIKI-3112)
+Encyclopaedia Judaica «Grodno»: 22 Haziran 1941 ve 14 Temmuz 1944 · haritadaki kayıt: 23 Haziran ve 16 Temmuz (yalnız Vikipedi). İkinci bağımsız kaynak okunmadı (sztetl.org.pl 403). Gün korundu. AÇIK.
+
+## Ç-VIKI-3112-2 — Tournai 862'den sonra kimin (31 Aralık 2026, DUZELT-VIKI-3112)
+Enciclopedia Italiana «Tournai»: çevre Flandre'ye katıldı, şehir ise kralın altındaki piskoposun senyörlüğüydü · haritada 862-01-01'de Batı Francia dilimi kapanır · Pirenne I: Baudouin'in kontluğu 864 (?). Dilimin sonu değiştirilmedi. AÇIK.
+
+## Ç-VIKI-3112-3 — Loon Kontluğu'nun Liège'e geçişi (31 Aralık 2026, DUZELT-VIKI-3112)
+Pirenne II: Liège 1361'de kontluğu ele geçirdi · «Territorium Loon» (daris.be, yerel derleme): Arnold van Rummen haklarını 1366'da sattı. 21 Eylül 1366 günü akademik kaynakta okunmadı. Gün korundu (Hasselt, m-008630). AÇIK.
+
+## Ç-VIKI-3112-4 — Müttefiklerin Brüksel'e girişi 1814 (31 Aralık 2026, DUZELT-VIKI-3112)
+Pirenne VI: Prusya öncüsü 1 Şubat 1814 · haritada 2 Şubat (bütün Belçika için tek gün, m-014721). Ch. Terlinden 1913 okunmadı. Gün korundu. AÇIK.
+
+## Ç-VIKI-3112-5 — Mons'un kurtuluşu 1944 (31 Aralık 2026, DUZELT-VIKI-3112)
+Blumenson: öncüler 2 Eylül gecesi, kesin denetim 3 Eylül sabahı · Belçika Savunma Bakanlığı yayını ve CegeSoma: 2 Eylül akşamı. KARAR: 3 Eylül (denetimin kesinleştiği gün; ilk giriş kayıtta yazılı). KAPANDI.
+
+## Ç-VIKI-3112-6 — Gorizia'nın Avusturya'ya dönüşü (31 Aralık 2026, DUZELT-VIKI-3112)
+«Gorizia nell'Ottocento» (Regione Storia FVG): 1813 · Enciclopedia Italiana «Gorizia»: Fransız dönemi 1809-1814, Avusturya 1815'ten. KARAR: fiilî dönüş 1813 kaldı, gün yer tutucu. KAPANDI.
