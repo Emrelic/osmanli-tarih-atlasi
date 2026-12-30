@@ -2842,3 +2842,9 @@ Treccani «Cipro»: 1373’te alındı, 1382’de kesin bırakıldı · Treccani
 
 ## Ç-MIDILLI-1462 — Midilli’nin teslim günü (30 Aralık 2026, DUZELT-MACAR-3112)
 TDV midilli: Eylül 1462 · eski harita günü 17 Eylül: Leonardus ve Miller s. 348’de halkın sultanın önünden geçirildiği gün, alınıştan sonraki ikinci gün. KARAR: 15 Eylül 1462 (hesapla, en geç 16). KAPANDI.
+
+## Ç-IBERYA-3112-1 — Nijmegen'in İspanyol tarafına geçişi (30 Aralık 2026, DUZELT-IBERYA-3112)
+Treccani EI «Nimega»: 1579 · van den Broek 2009 (Verdugo neşri): 16 Mart 1585 · Motley: 1585'te «yeni geçti». KARAR: 16 Mart 1585. KAPANDI.
+
+## Ç-IBERYA-3112-2 — Tabarka'ya Ceneviz yerleşmesi (30 Aralık 2026, DUZELT-IBERYA-3112)
+Masson 1903: ilk sözleşme 1542 · İtalya Dışişleri sayfası: 1544 · Bitossi 1997: sözleşme Mayıs 1547'den birkaç ay önce, sıralama kesin değil. Haritada 1542 (yıl, beyanlı). AÇIK.
