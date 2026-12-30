@@ -531,3 +531,27 @@ Bartol'd 1927 (archive.org), Sargent 2004, Imperial Gazetteer Afghanistan 1908, 
 - Kayda değer (örneklem hükmüne girmedi): Janaozen/Mangışlak'ta «turkmen → 1881» ucu, merkezin kaynağı (V s.128, XVI-XVIII. yy) ile taşınmıyor; VI s.41 Mangıstav'ın Rus denetimine Hive'nin düşüşüyle (1873) girdiğini yazıyor, dalda Üstyurt ve Beyneu buna göre 1873'e çekilmişti.
 
 **Hüküm: birleşebilir** (YANLIŞ+BEYANSIZ 0).
+
+## viki-dunya-3012 = 54eafbdd1 (e7a6d665f sonrası 4 commit; tohum 30122026, 12 kayıt)
+
+Havuz **260** (246 dilim, 13 madde, 1 devlet). Sayfalar açıldı: Lao National Assembly, FRUS 1961-63 c.19 b.76, history.state.gov (Kongo, Ruanda), parlimen.gov.my, encyclopedia.com (Peláez Almengor), MJP Digithèque. Soru: kaynak o günü ve sahibi söylüyor mu.
+
+| # | Kayıt | Sonuç |
+|---|---|---|
+| 1 | Surakarta endonezya 1946-07-15 | BEYANSIZ: gün değişti, kaynak hâlâ «Britannica (ilgili devlet/ülke maddesi)» (Huda yalnız CELISKI'de) |
+| 2 | Vientiane 1975-12-02 | BEYANLI (gün ve devlet sayfada; yer adı yok) |
+| 3 | Champasak 1975-12-02 | BEYANLI |
+| 4 | Negeri Sembilan malaya-birligi → 1948-02-01 | BEYANSIZ: yeni bitiş gününü kayıttaki kaynak (1946 ucu, worldstatesmen) söylemiyor |
+| 5 | Goa 1961-12-19 | VAR |
+| 6 | Negeri Sembilan ingiliz-malaya 1948-02-01 | BEYANSIZ: gün yeni, kaynak «Britannica Federation of Malaya 1948» |
+| 7 | Kabongo 1960-06-30 | BEYANLI |
+| 8 | Bintulu 1963-09-16 | BEYANLI |
+| 9 | Kigali 1962-07-01 | BEYANLI |
+| 10 | m-014927 1823-07-01 | BEYANLI |
+| 11 | m-018624 → 1956-04-07 | YANLIŞ (kayıt içi): t 7 Nisan, ama `gun`, `d` ve `kaynak` hâlâ «5 Nisan, TDV esas». Doğrusu 7 Nisan (MJP ortak bildiri metni; CELISKI Ç-TETUAN-1956 UNTS 22464); kayda yazılmalı |
+| 12 | Luang Prabang 1975-12-02 | BEYANLI |
+
+Sayılar: **VAR 1 · BEYANLI 7 · BEYANSIZ 3 · YANLIŞ 1 · AÇILAMADI 0.**
+Yeni yazılan kaynak olan 8 kaydın 8'i günü ve sahibi taşıyor. Kusurlu 4 kayıt, «karar bekleyenler» commit'inde günü değişip kaynağı yenilenmeyen kayıtlar. Havuzda 20 kayıt hâlâ Britannica anıyor (çoğu 1948-02-01 Malaya dilimi); Tetuan/Larache dilimlerinde BOE metni «yalnız aramada özet gördüm» diye yazılı.
+
+**Hüküm: birleşemez** (YANLIŞ+BEYANSIZ 4 > 1). Gereken: 1948-02-01 Malaya dilimlerine SI 1948/108 (ya da okunan akademik kaynak), Surakarta'ya Huda/Maryanto, m-018624 ve 1956-04-07 dilimlerine ortak bildiri/UNTS yazılsın.
