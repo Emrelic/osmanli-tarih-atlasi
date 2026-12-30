@@ -3908,10 +3908,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 ## B-GEZI-OSMANLI8-3112 — Osmanlı 1850-1913, ikinci kısım (dal gezi-osmanli8-3112, 30.12.2026)
 
 - [ ] B-GEZI-OSMANLI8-3112-1: NOKTA/MOTOR: Akabe noktası var ama 1946'da başlıyor; 1906 karesinde Taba'nın peteği doğu yakasına taşıyor (m-016711). 1906-1946 sahip zinciri (Osmanlı, Hicaz, Ürdün mandası) kaynağı okununca geriye uzatılacak.
-- [ ] B-GEZI-OSMANLI8-3112-2: SORU (Emre): Bozcaada ve İmroz 30.05.1913-1923 arası düz Yunan (21.12.2026 hakem kararı). Limni, Midilli ve Sakız aynı dönemde Osmanlı + işgal taralı. Öneri: üçü gibi yazılsın. Varsayılan: karar korundu, yalnız 1912-30.05.1913 işgal yapıldı.
+- [x] B-GEZI-OSMANLI8-3112-2: Bozcaada ve İmroz 1913-1923: genel koordinatör kararıyla (30.12) Osmanlı + Yunan işgali yazıldı; uçlar değişmedi.
 - [ ] B-GEZI-OSMANLI8-3112-3: 1912 işgal günü okunmayan, beyanlı yazılan yerler: Mustafapaşa, Kavala, Pravişte, İskeçe, Nevrokop, Petriç, Doyran, Gevgili, Ferecik, Sofulu, Dimetoka, Távri, İpek, Taşlıca, Draç, Leş, Vize, Uzunköprü, Keşan, Malkara, Şarköy, İpsala, Enez ve sınır köyleri. Okunmadı: Erickson, Defeat in Detail; Hall; ATASE Balkan Harbi ciltleri. DergiPark 429, dlib.si (Leković 2018) ve army.gr açılmadı.
 - [ ] B-GEZI-OSMANLI8-3112-4: Akçahisar ve Mat'ın 1912-13 Sırp işgali için yer adı geçen metin bulunamadı; yazılmadı. Sırp çekilmesi (Nisan 1913) yalnız makale özetinden.
 - [ ] B-GEZI-OSMANLI8-3112-5: KÜNYE: Kuzey Epir özerk yönetimi (Şubat-Ekim 1914) için künye ve renk yok; harita Arnavutluk gösterir.
 - [ ] B-GEZI-OSMANLI8-3112-6: Doğu Trakya'nın batısında hukukî sahip: Edirne ve Kırklareli 30.05-21/22.07.1913 arası Osmanlı + işgal, Dimetoka ile Kumçiftliği aynı aralıkta Bulgar toprağı. Eski kalıp korundu (Edirne İstanbul Antlaşması'yla Osmanlı'da kaldı).
 - [ ] B-GEZI-OSMANLI8-3112-7: Bagirmi 1897 ve Uganda 1899 himaye etiketi (şüpheli, kapsam dışı komşu) ele alınmadı.
 - [ ] B-GEZI-OSMANLI8-3112-8: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI8-3112.txt.
+- [ ] B-GEZI-OSMANLI8-3112-9: «Saroz kuzey kıyısı» (40,65 K, 26,70 D) 1912-13’te işgalsiz Osmanlı. Sınandı: Öztaş - Koçan (2023, s. 280-282) Bolayır Kolordusu’nun 13 Temmuz 1913’te ikinci ateşkes hattından çıktığını, 14 Temmuz hedefinin Evreşe-Turhan olduğunu yazar; nokta Bolayır’ın kuzeyindedir ve büyük olasılıkla hattın Bulgar tarafındadır. Hattın tam yeri okunmadı. Öneri: isg: Bulgaristan, Kasım 1912 - 14.07.1913 (beyanlı).
