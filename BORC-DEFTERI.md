@@ -3466,10 +3466,15 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **1959-60'a kadar Buraymî hücresi** Al Ayn'ı da kapsıyor (Umman renginde, 1971'e kadar).
 
 ## BORÇ — gezi-arap6 (MAC, 30.12.2026, dal gezi-arap6-3012)
-- Urfa, Birecik ve Nizip 1839-1840: Correspondence, Levant III (1841) Ekim 1840'ta Urfa'da 12-15.000 Mısır askeri, Kasım 1840'ta çekiliş yazar; başlangıç günü bulunamadı, `isg:` yazılmadı. Maraş ve Elbistan yazıldı.
 - Akabe ve Hakl: 1892 öncesi Mısır idaresi için atlasta nokta zinciri yok; el-Vech 1891'e kadar Mısır'a bağlandı.
 - Midyan'ın 1811 başlangıcı ve Yenbu'yla bağı beyanlı; noktanın kendi tanığı aranmadı.
 - Cîcîga 1875-1885: Paulitschke Mısır gücünün Harar çevresinde ve Zeyla yolunda olduğunu yazar, yer adı vermez; dokunulmadı.
-- Konya-Kütahya yolu 1833: Akşehir, Ilgın, İshaklı ve Ulukışla için Mısır işgali yazılı değil; elimizdeki metinlerde günleri bulunamadı.
 - Seyûn 1700-1848: Yâfiî reislerin künyesi yok; Kesîrî beyanlı yaklaşıklıkla kaldı (motor listesi).
-- Post-it #738 (Zemâr), #739 (Bahreyn doğusu ve Muharrak), #740 (Güney Irak 1914) gezi sahibini bekliyor.
+
+## BORÇ — gezi-arap7 (MAC, 30.12.2026, dal gezi-arap7-3012)
+- Mısır işgalinde şehrin kendi günü bulunamayan uçlar (beyanlı): Karaman girişi, Akşehir, Ilgın, Karahisar ve İshaklı girişi (evrak günü), Konya yolunun boşalması (üst sınır 27 Mayıs 1833), Kütahya'dan çıkış (Mayıs 1833), Birecik ve Urfa girişi (rapor günü 29 Haziran 1839) ile çekilişi (üst sınır 19 Kasım 1840).
+- Mısır ordusunun yolu dışında kalan, metinde Mısır yönetimi geçen yerler yazılmadı; karar ister: Antalya (Dinç, Belleten 80/289, 2016: Şubat-Mayıs 1833), Manisa-Aydın ve İzmir (Uzunçarşılı, Belleten 47/185, 1983; Gencer 2016: Şubat-Mayıs 1833), Isparta-Burdur, Kayseri. Buralarda ordu değil Mısır adına mütesellim ve küçük birlik vardı.
+- Urfa 1833: Kutluoğlu (Osmanlı Araştırmaları XVII, 1997, s. 284) İbrâhim Paşa'nın çekilirken Urfa'da birlik bıraktığını yazar; bitiş günü yok, yazılmadı.
+- Post-it #738 Zemâr: 1174-1281 zinciri kaynaklı (nottaki yanıtta), 1281-1923 zinciri için kaynak okunmadı; nokta bu yüzden eklenmedi.
+- Post-it #740: Semâve ile Selman arasındaki çölün 1914 Osmanlı sahipliği için nokta zinciri yok; ilk tam koşudan sonra bakılacak.
+- Abi merkezi 350 km'den uzak 12 dilim (gezi-arap dalları, `ABİ MERKEZ` beyanlı): Kufra, Rebyâne, Tâzirbû, Serîr, Serîr Kalanşû 1943-1951 (Bingazi, 463-935 km), Serîr ve Serîr Kalanşû 1931-1943 (Kufra), Cezayir, Dellîs, Blida 1372-1519 (Tilimsan, 414-522 km), Şerşel ve Miliana 1372-1519 (Tilimsan, 370 ve 357 km). Dellîs 1360-1370 (Oran, 429 km) on üçüncüsü. Libya'da bağ idarîdir (Sirenayka yönetimi); Cezayir kıyısında zeyyani bağının 1372-1519 boyunca sürdüğü ayrıca sınanmalı.

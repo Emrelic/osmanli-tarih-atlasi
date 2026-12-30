@@ -54,7 +54,7 @@ Yâfiî reisleri (Seyûn ve Terîm 1700-1848), Kesâdî (Mükellâ 1881 öncesi)
 
 ## Kendi örneklemim
 
-İki tur 12'lik rastgele örneklem (tohum 3013 ve 8080). Correspondence Levant III, Napier I, Miles I, Lorimer I/1, Gleichen I, Cromer II ve Peace Handbook no. 97 metinleri yeniden açıldı. TDV kayıtları yeniden açılmadı, atlastaki alıntı okundu.
+İki tur 12'lik rastgele örneklem (tohum 3013 ve 8080). Correspondence Levant III, Napier I, Miles I, Lorimer I/1, Gleichen I, Cromer II ve Peace Handbook no. 97 metinleri birinci turda (tohum 3013) yeniden açıldı. İkinci turda (tohum 8080) kayıtlar aynı oturumda okunmuş metinlerle karşılaştırıldı, metinlerin hepsi yeniden açılmadı. TDV kayıtları iki turda da açılmadı, atlastaki alıntı okundu.
 Yanlış gün ya da sahip çıkmadı. Dört kusur düzeltildi: Berbera ve Harar'ın önceki dilimi kendi bitişini anlatan kaynağı taşımıyordu; on çöl noktasında Miles sayfası yanlıştı (s. 133); m-016264'ün metni hâlâ 1883 diyordu; m-015327'nin gün alanı eskiydi.
 
 Sınama: değişen dosyalarda node --check temiz; 110 değişen yerleşimde bu dalın getirdiği çakışma, ters ya da sıfır dönem yok; her kırılmanın 30 gün yakınında sayılan madde var. Önceden kalan sekiz uyarı sürüyor: Maraş ve Elbistan'da 1515 Dulkadir-tâbi çakışması; Halep, Kilis, Azez, Münbiç'te Mirdâsî ve Tâif, el-Vech'te Memlük dilimi künyeden birkaç ay uzun. denetle, paketle ve push_kapisi koşturulmadı.

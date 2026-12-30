@@ -21,13 +21,6 @@
 
 window.KRONOLOJI_COK_ARABISTAN2 = [
 
-{ kimlik:"m-011007","toprak":true,  t:"1538-11-27", devlet:"kesiri-sultanligi", devletler:["kesiri-sultanligi"],
-  b:"Hadramut Osmanlı sancağı oldu — iç idare Kesîrî reislerinde kaldı", tur:"idari", onem:4, dunya:1, kapsam:"dis",
-  etiket:["idari","siyaset","konu-idari","konu-siyasi"],
-  yer_id:"Seyûn (Sayvan)", gun:"1538 (Hadım Süleyman Paşa'nın Hint seferi; TDV hadramut gün vermez)",
-  d:"Hadım Süleyman Paşa'nın Hindistan seferi sırasında Osmanlı idaresine giren Hadramut, Yemen'e bağlı bir sancak olarak teşkilatlandırıldı. Ancak Hadramut'un içinde idareyi fiilen Kesîrî kabilesi reisleri elinde tuttu; Osmanlı hâkimiyeti kıyı ve vergi bağıyla sınırlı kaldı.",
-  ic_not_d:"Harita Seyûn'u aynı yıl kesiri-sultanligi→tâbi (Kesîrî reisleri) çeviriyor — kaynakla uyumlu. Tâbiliğin sonu (1635-10-22) data/kronoloji_arabistan.js 'Osmanlı çekilişi tamamlandı' maddesiyle aynı gün.",
-  kaynak:"gün m-011032 ile aynı: TDV suleyman-pasa-hadim, Süleyman Paşa 27 Kasım 1538'de Şihr'e uğradı; harita da bu gün döner · gezi-arap6 30.12.2026 · önceki: TDV hadramut ('Hadım Süleyman Paşa'nın Hindistan seferi sırasında (1538) Osmanlı Devleti'nin idaresine giren Hadramut Yemen'e bağlı bir sancak olarak teşkilâtlandırıldı. Ancak Hadramut içinde idareyi ellerinde bulunduranlar Kesîrî kabilesi reisleri idi')" },
 
 { kimlik:"m-012605","toprak":true,  t:"1659-01-01", devlet:"kesiri-sultanligi", devletler:["kesiri-sultanligi","yemen-zeydi"],
   b:"Zeydî İmamı Mütevekkil-Alellah Hadramut'u istila etti — Kesîrî Sultanlığı Yemen imametine bağlandı", tur:"isgal", onem:4, dunya:1, kapsam:"dis",
