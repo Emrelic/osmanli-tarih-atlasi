@@ -28,9 +28,9 @@ window.KRONOLOJI_VENEDIK_SON_YUZYIL_1718_1797 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, Dizionario Biografico degli Italiani «Emo, Angelo» (Paolo Preto, c. 42, 1993; treccani.it/enciclopedia/angelo-emo_res-b26e58d3-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/) — «Il 6 marzo 1784 fu nominato capitano straordinario della flotta inviata contro Tunisi, che aveva dichiarato guerra alla Repubblica per la bruciatura di una nave veneziana carica di merci barbaresche, infetta di peste, ad opera della Reggenza di Malta»",
   ic_not:"Tek kaynak (DBI). Atlasta m-014040 (1784-05-01, «Emo'nun Kuzey Afrika seferi», gün doğrulanmamış) ayrı bir kayıttır; bu madde yalnız atama günüdür, mükerrer sayılmadı." },
 
-{ kimlik:"m-038925","toprak":false,  t:"1786-03-06", devlet:"venedik", devletler:["venedik","tunus-ocagi"], b:"Emo'nun Sfax'a 1786 bombardımanları başladı (6, 18, 22 Mart, 30 Nisan, 4 Mayıs)", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-038925","toprak":false,  t:"1786-03-06", devlet:"venedik", devletler:["venedik","tunus-ocagi"], b:"Emo'nun Sfax'a 1786 bombardımanları başladı (6, 18, 22 Mart, 30 Nisan, 4 Mayıs)", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Sfaks", odak_yer:["Sfaks"],
   etiket:["askeri","konu-askeri"],
-  d:"Angelo Emo'nun filosu 1786'da Sfax'ı yeniden bombaladı: DBI'nın saydığı günler 6, 18, 22 Mart, 30 Nisan ve 4 Mayıs 1786'dır; madde serinin ilk gününü verir. Emo yüzer bataryalarını (kendi buluşu) kullandı.",
+  d:"Angelo Emo'nun filosu 1786'da Sfax'ı yeniden bombaladı: Saldırılar 6, 18, 22 Mart, 30 Nisan ve 4 Mayıs 1786'da yinelendi. Emo yüzer bataryalarını (kendi buluşu) kullandı.",
   kaynak:"AÇILDI/OKUNDU: Treccani, DBI «Emo, Angelo» (Preto, c. 42, 1993) — «dopo nuovi furiosi bombardamenti su Sfax, del 6, 18, 22 marzo, 30 aprile e 4 maggio 1786»",
   ic_not:"Tek kaynak (DBI). Gün listesinin yılı cümle sonunda açıkça 1786'dır; ilk gün seri başı olarak alındı. Wikipedia türevi sayfalar kaynak sayılmadı." },
 
