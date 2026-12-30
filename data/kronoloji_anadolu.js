@@ -1300,11 +1300,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Şaban Süli (Sevli) Bey, Memlük Sultanı Berkuk'un emriyle öldürüldü. Yerine Sadaka Bey tahta çıktı, ancak onun hükümdarlığı da kısa sürdü.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-009040","toprak":false,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1399-01-01", b:"Yıldırım Bayezid desteğiyle Nasîrüddin Mehmed Bey tahta çıktı", tur:"ittifak",
+{ kimlik:"m-009040","toprak":false,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1399-08-02", kesinlik:"gun", b:"Yıldırım Bayezid desteğiyle Nasîrüddin Mehmed Bey tahta çıktı", tur:"ittifak",
   onem:4, dunya:1, kapsam:"dis", etiket:["Osmanlı", "ittifak", "Yıldırım Bayezid", "konu-diplomasi", "konu-hanedan"],
   yer_id:"", odak_kimlik:["dulkadir"], kapsam_genis:true,
   d:"Osmanlı Padişahı Yıldırım Bayezid'in yardımıyla Sadaka Bey tahttan indirilerek yerine Nasîrüddin Mehmed Bey geçirildi. Bu olay, Dulkadıroğulları'nın Memlük himayesinden çıkıp Osmanlı nüfuz alanına girişinin ilk önemli adımıydı.",
-  kaynak:"dulkadirogullari" },
+  kaynak:"dulkadirogullari · A. Kılıç, Avrasya Uluslararası Araştırmalar Dergisi 9/27 (2021), s.441: 2 Ağustos 1399", ic_not_t:"GEZI-BEYLIK-3012: eski t yıl başıydı (1399-01-01)" },
 
 { kimlik:"m-009063","toprak":false,  taraflar:["dulkadir"], t:"1400-01-01", b:"Timur'un Anadolu seferi karşısında direniş", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["Timur", "istila", "direniş", "konu-askeri", "konu-isyan"],

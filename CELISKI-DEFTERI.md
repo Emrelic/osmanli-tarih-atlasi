@@ -2184,3 +2184,19 @@ TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanista
 ## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
 
 Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
+
+## Ç-ANTALYA-1402 — Antalya'nın 1402-1423 sahibi (30 Aralık 2026, gezi-beylik)
+
+TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kuruldu, Antalya 1423'te alındı · S. Alıç, MJH XIV (2024), s. 146: Osman Çelebi İstanos'taydı, Antalya'yı Firuz Bey'in ölümünden sonra atanan Hamza Bey yönetiyordu · H. Başkan (doktora tezi, 2007): Antalya kalesi Osmanlı'nın elindeydi, muhafızı Firuz Bey oğlu Hamza Bey'di. Son iki kaynak 1422-1423'teki durumu gösterir, 1402-1413 için gün vermez. Harita değişmedi, AÇIK.
+
+## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
+
+TDV alasehir (depodaki alıntı): 1391 · H. A. Gibbons 1916, s. 154, 197: 1379; Hammer 1391. TDV yılı tutuldu, AÇIK.
+
+## Ç-AYASULUK-1304 — Ayasuluk'un Sasa Bey'e geçişi (30 Aralık 2026, gezi-beylik)
+
+Düstûrnâme: 1308 · Z. Arıkan, Belleten 54/209 (1990): şehirdeki kâtibin günlüğü 24 Ekim 1304. Çağdaş tanık seçildi, harita ve m-949006 1304-10-24. KAPANDI.
+
+## Ç-SEVLI-1398 — Dulkadirli Sevli Bey'in ölümü (30 Aralık 2026, gezi-beylik)
+
+Atlas (m-008991): 1395 · Alıç 2020: Mayıs 1398 · A. Kılıç 2021 (dipnot): 1399. İki kaynak aynı günü vermiyor; madde değişmedi, AÇIK.
