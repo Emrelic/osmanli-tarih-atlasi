@@ -2184,3 +2184,11 @@ TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanista
 ## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
 
 Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
+
+## Ç-IZMIT-1920 — İzmit bölgesinin İngilizlerden Yunanlara geçişi (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Eylül 1920 · aynı yazarlar ch05 §5.3: Ağustos 1920. Atlas 26.09.1920 (günü veren), AÇIK.
+
+## Ç-YALOVA-1920 — Yalova'da üçüncü Yunan işgalinin başlangıcı (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 §8.2: 23 Şubat 1921. Atlas 15.09.1920 (Yalova'ya özgü bölüm), AÇIK.
