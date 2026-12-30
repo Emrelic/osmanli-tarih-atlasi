@@ -5802,6 +5802,23 @@ function yerAdiUygun(metin, j, ad, enUzun) {
   if (boy < enUzun && YER_KALAN.test(metin.slice(j + boy, j + boy + 1))) return false;
   return yerAdiBiter(metin, j, ad);
 }
+// Yalın ad iki ayrı şehri anlatabilir: "Trablus" Libya'daki noktadır, Haçlı maddelerinde ise
+// Trablusşam'dır. Madde `yer_id`/`odak_yer` ile uzun adlı noktaya bağlıysa vurgu ona geçer.
+var YER_BAGLI = { "Trablus": "Trablusşam" };
+function yerBagliya(o, metin, liste) {
+  var bagli = [].concat(o.yer_id || [], o.odak_yer || []);
+  if (!bagli.length) return liste;
+  var out = [];
+  liste.forEach(function (i) {
+    var hedef = YER_BAGLI[sehirler[i].s.ad];
+    if (hedef && bagli.indexOf(hedef) >= 0 && bagli.indexOf(sehirler[i].s.ad) < 0 && !/Trablusgar[pb]/.test(metin)) {
+      i = sehirler.findIndex(function (m) { return m.s.ad === hedef; });
+      if (i < 0) return;
+    }
+    if (out.indexOf(i) < 0) out.push(i);
+  });
+  return out;
+}
 function olayYeriKur() {
   // Kalıplar bir kez kurulur: 958 madde × 33 kısa ad = her koşuda 31.614 regex
   // derlemesi olurdu.
@@ -5844,6 +5861,7 @@ function olayYeriKur() {
         if (!yeKisiGecisi(metin, es.index + es[1].length, kad)) { liste.push(kisa[q]); break; }
       }
     }
+    liste = yerBagliya(o, metin, liste);
     return yeAyniAdlilar(o, metin, liste).sort(function (x, y) { return x - y; });
   });
 }
