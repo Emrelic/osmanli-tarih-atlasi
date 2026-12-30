@@ -189,3 +189,9 @@ Bulunamadı (okunan kaynakta gün yok): m-038530, 038604, 039063, 038769, 038773
 Doğrulanan 6: Kremenchuk 1571, Okhtyrka 1641, Rivne 1282, Sumy 1652, Nikolayev 1784 (hepsi IEU), Skikda 1838 (Treccani).
 Çelişen 1: Berdychiv (Ç-VIKI-3012-10).
 Atlandı 1: Şuşa 1750 (ana tanık TDV; Vikipedi yalnız ikinci tanık olayında).
+
+## İkinci tur, parti 4 ve kalan (30.12.2026)
+Doğrulanan 2: kisiler franz2 (NDB), m-023915 (Wheelis 2002, yıl).
+Sınırlı taramada (Treccani/NDB/ÖBL) gün ya da yıl tanığı bulunamadı: m-038765, 038881, 039075, 039114, 039124, 008676, 011149, 013447, 013448, 038559, 038602, 038594, 038702, 038766, 038768, 038872, 039012, 039036, 039038, 039146, 039173, 038802, 028866, 025710; şehir: Tiraspol, Grozny, Zagazig, Zinder, Agadez.
+Denenmedi: m-038852, 039037, 039040, 039107, 039171, 029161, 028891, 028908, 028889, 027213, 026122, 028773, 029353; Birnin Kebbi, Dikva, Ndjamena, Batna, Sidi Bel Abbès; Vâdî Halfâ ve Zerenc (1923-10-29 kesim günü).
+İkinci tur toplamı: doğrulanan 35 (ikisi çelişki notlu), çelişen 6, bulunamadı 42, atlanan 1, kalan yaklaşık 27.
