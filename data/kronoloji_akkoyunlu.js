@@ -337,11 +337,11 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"874 (1469) yılında Kirman ele geçirildi. Akkoyunlu toprakları böylece İran'ın güneydoğusuna kadar uzandı; Diyarbekir'de kurulan hanedan artık bir Doğu Anadolu beyliği değil, İran platosunun büyük kısmına hükmeden bir imparatorluktur.",
   kaynak:"akkoyunlular" },
 
-{ kimlik:"m-009940","toprak":true,  t:"1470-01-01", b:"Bağdat ele geçirildi", gun:"H. 875 / 1470", ic_not_gun:"H. 875 / 1470 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
+{ kimlik:"m-009940","toprak":true,  t:"1469-01-01", b:"Bağdat ele geçirildi", gun:"H. 874 / 1469", ic_not_gun:"1470 → 1469 (Ç-BAGDAT-1469): Iranica (Zaryab) + TDV Karakoyunlular 1469; TDV Akkoyunlular 875/1470 der. Yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak","fetih","konu-askeri"],
   yer_id:"Bağdat",
-  d:"875 (1470) yılında Bağdat ele geçirildi. Irak'ın merkezi, üç yıl önce Karakoyunlu'nun elindeyken şimdi Akkoyunlu'nundur; Uzun Hasan'ın imparatorluğu bu fetihle Basra körfezine açılan ticaret yollarını da kapsar hâle geldi.",
-  kaynak:"akkoyunlular" },
+  d:"1469'da Bağdat ele geçirildi. Irak'ın merkezi, iki yıl önce Karakoyunlu'nun elindeyken şimdi Akkoyunlu'nundur; Uzun Hasan'ın imparatorluğu bu fetihle Basra körfezine açılan ticaret yollarını da kapsar hâle geldi.",
+  kaynak:"Encyclopaedia Iranica, A. Zaryab, EIr XIII/5 s. 550-556 (1469) · TDV karakoyunlular (son Karakoyunlu beyi 19 Aralık 1469'da, teslimden sonra idam edildi) · TDV akkoyunlular (1470, farklı)" },
 
 { kimlik:"m-009972","toprak":false,  odak_yer:["Tebriz","Venedik"], t:"1472-01-01", b:"Venedik'e elçi gönderildi — ateşli silâh talebi", gun:"H. 877 / 1472", ic_not_gun:"H. 877 / 1472 — yıl hassasiyeti · TDV `uzun-hasan`, `akkoyunlular`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"siyaset",
   onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","ittifak","teknoloji","venedik","osmanli","konu-siyasi","konu-diplomasi","konu-bilim"],

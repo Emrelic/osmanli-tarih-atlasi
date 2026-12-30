@@ -619,7 +619,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Maurits Hulst'u İspanyollardan aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Hulst",
   etiket:["konu-siyasi","hollanda","ispanya"],
   d:"Nassau'lu Maurits Eylül 1591'de Flandre'ın kuzey ucundaki Hulst kalesini aldı. Şehir beş yıl sonra yeniden İspanyolların eline geçti.",
-  kaynak:"Encyclopedie van Zeeland «Hulst» (yıl) · A. de Kraker, BMGN (dbnl.org): Eylül 1591 · Bogaert, Museum Hulst sergi kitapçığı s. 8-9: gün (hakemsiz)", ic_not:"1591-01-01 → 1591-09-24, yerleşim kırılmasıyla (Hulst, HAVVA teyidi 30.12.2026) birlikte; ay hakemli, gün hakemsiz kaynaktan (birleşik-3012)." },
+  kaynak:"Encyclopedie van Zeeland «Hulst» (yıl) · A. de Kraker, BMGN (dbnl.org): Eylül 1591 · J. L. Motley, De opkomst van de Nederlandsche Republiek VIII (1880, dbnl.org/tekst/motl001opko08_01; okundu): Maurits 19 Eylül'de Hulst önüne geldi, «gelişinden sonraki altıncı günde» şehre girdi ⇒ 24 Eylül (19'u birinci gün sayınca; sayılmazsa 25) · Bogaert, Museum Hulst sergi kitapçığı s. 8-9: 24 Eylül (hakemsiz)", ic_not:"1591-01-01 → 1591-09-24, yerleşim kırılmasıyla (Hulst, HAVVA teyidi 30.12.2026) birlikte; ay hakemli (BMGN), gün Motley'nin monografisinden; hakemli dergide gün bulunamadı (birleşik-3012)." },
 
 { kimlik:"m-011891","toprak":true,  t:"1596-08-18", devlet:"ispanya", devletler:["ispanya","hollanda"], sinir_id:"",
   b:"Arşidük Albert Hulst'u geri aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Hulst",

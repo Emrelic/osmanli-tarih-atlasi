@@ -2283,7 +2283,7 @@ window.OLAY_TARAF = {
  "1814-05-24|VII. Pius Roma'ya döndü: Papalık yönetimi yeniden kuruldu": ["papalik"],
  "1814-05-30|Paris Antlaşması: Monako Grimaldi egemenliğine döndü": ["monako","fransa-cumhuriyet"],
  "1814-07-14|IV. Francesco Modena Dükü olarak yönetime geçti: Este-Habsburg dükalığı restore edildi": ["modena","habsburg"],
- "1814-09-01|Toskana Büyük Dükü III. Ferdinando restore edildi": ["toskana","habsburg"],
+ "1814-09-17|Büyük Dük III. Ferdinando Floransa'ya döndü": ["toskana","habsburg"],
  "1815-05-03|Viyana'da Krakov serbest, bağımsız ve tarafsız şehir ilân edildi": ["krakow-serbest-sehri","rusya","habsburg","prusya"],
  "1815-06-09|Viyana Kongresi Nihai Senedi — Napolyon sonrası Avrupa haritası yeniden çizildi": ["habsburg","prusya","rusya","ingiltere"],
  "1815-11-05|Ayamavra ve İyon Adaları'nın İngiliz himayesine geçişi — Napolyon sonrası düzen": ["birlesik-iyon-adalari","ingiltere"],

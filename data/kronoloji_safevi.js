@@ -400,10 +400,10 @@ window.KRONOLOJI_SAFEVI = [
   etiket:["diger"],
   d:"Altı ay süren kuşatma boyunca şehir dışıyla bağlantısı tamamen kesilen İsfahan'da erzak tükendi; çağdaş kaynaklar şehir halkının köpek, kedi ve deri eşyaları yiyecek kadar açlığa sürüklendiğini, günde binlerce kişinin açlıktan öldüğünü anlatır — kuşatmanın sonunu getiren asıl etken doğrudan askerî yenilgi değil bu insani çöküştü.",
   kaynak:"Encyclopaedia Iranica, madde: MAḤMUD ḠALZAY; Cambridge History of Iran, c.6", yer_id:"Isfahan" },
-{ kimlik:"m-013336","toprak":true,  t:"1722-10-25", b:"Mahmud Hotakî'nin şah ilan edilmesi", tur:"kurulus", onem:4, dunya:3, kapsam:"ic",
+{ kimlik:"m-013336","toprak":true,  t:"1722-11-10", b:"Mahmud Hotakî'nin şah ilan edilmesi", tur:"kurulus", onem:4, dunya:3, kapsam:"ic",
   etiket:["kurulus","siyaset","konu-siyasi"],
   d:"İsfahan'ın teslim alınmasının hemen ardından Mahmud, kendini İran şahı ilan etti; bir Sünni Afgan liderinin Şiî İran tahtına çıkışı, İran tarihyazımında ülkenin \"yabancı işgali\" olarak anılan kısa ama travmatik Hotakî döneminin (1722-1729) başlangıcıdır.",
-  kaynak:"Encyclopaedia Iranica, madde: MAḤMUD ḠALZAY", yer_id:"Isfahan" },
+  kaynak:"Encyclopaedia Iranica, madde: MAḤMUD ḠALZAY · gün: TDV safeviler", ic_not:"1722-10-25 → 1722-11-10 (Ç-ISFAHAN-1722-B): teslim TDV safeviler 30 Muharrem 1135; Iranica 25 Ekim 1722 der. Şah ilanı teslimin hemen ardından, ayrı gün yok; gün teslimden (birleşik-3012).", yer_id:"Isfahan" },
 
 // === O) HOTAKÎ ARA DÖNEMİ VE SAFEVÎ'NİN NOMİNAL DEVAMI (1722-1736) ==========
 { kimlik:"m-013381","toprak":false,  t:"1725-04-25", b:"Mahmud Hotakî'nin öldürülmesi, Eşref Han'ın tahta çıkışı", tur:"diger", onem:3, dunya:1, kapsam:"ic",
