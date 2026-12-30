@@ -57,3 +57,19 @@ Kaynak: Sofuoğlu–Bilgin, TÜBA 65-8, ch05 ve ch06 PDF'leri açıldı, ilgili 
 - Bilgi: İznik haritada 30.9.1920'den sonra işgalsiz görünür; 24 Kasım işgalinin bitiş günü bulununca eklenmeli (borçta yazılı).
 
 **Hüküm: GİRER** — YANLIŞ 0, BEYANSIZ 0 (7 madde, 4 yerleşimin 6 `isg:` dilimi). `denetle` koşturulmadı.
+
+## Ek örneklem: kasa3-3012 `0a7a0ad6e0..e7e22e3fbb` (Tuva, Kauai)
+
+Açılan ve okunan: Vasilenko, NIT 2013/3 s. 59-61; Greene, NPS 1993, chap1 ve chap4 (npshistory.com). Chrome, denetle ve TDV isteği yok.
+
+| Kayıt | Kaynakta okunan | Hüküm |
+|---|---|---|
+| m-943430, Ocak 1912 | Vasilenko s. 60: amban-noyon Ocak 1912'de görevlileri topladı, Tannu Uryanhay'ın Rus himayesinde bağımsız ilanına karar verildi, çara dilekçe gitti. Madde Çin'den kopuşu değil **bu kararı** tarihler; Nisan 1912 Salçak ve Toca başvurusu da s. 61'de. Gün yok, takvim belirsiz: ikisi de beyanlı | VAR |
+| Harita 1911-1914 | Samagaltay: Qing 1.12.1911'e dek, sonra beyanlı `__BOSLUK__`, 17.4.1914'ten Rus himayesi. Kopuş Aralık 1911'dedir, maddeyle çelişmez; madde `toprak:false` | BEYANLI |
+| Waimea (Kauai) 21,956 / -159,670 | Waimea Nehri ağzına uyar, yaklaşık olduğu beyanlı; 3 km içinde mükerrer yok | BEYANLI |
+| Kauai 1810 | Greene chap4: Kamehameha hükümdar tanındı, Kaumualiʻi Kauai'yi yönetmeyi sürdürdü, beklenen savaş olmadı; birleşme 1810 (chap1, chap4). Yerleşim ve m-026905 aynı günde (1810-01-01, yalnız yıl) | VAR |
+| hawaii-seflikleri t 1810 | Greene chap1: Kauai ile Niihau ayrı krallıktı. Hilo, Lahaina ve «Hawaii Adaları» noktası 1795-01-01'de krallığa geçmeyi sürdürür, Honolulu krallıkla başlar; dilim çakışması ve boşluğu yok | VAR |
+
+**Bloke etmeyen notlar:** m-026581 (1795, «Rakip şeflikler… katıldı») künyede `tur:"son"` kaldı, oysa künye artık 1810'da biter; «Kauai ve Niihau dışında» denmeli ve 1810 sonu yazılmalı. m-943430'un yeri Samagaltay yazılmış; okuduğum pasaj kurultayın yerini vermez, beyan eklenmeli. Kailua-Kona 1281-1795 `__BOSLUK__`tur, komşusu Hilo şeflik rengindedir (bu dalda değişmedi).
+
+**Hüküm: YANLIŞ 0, BEYANSIZ 1 (Samagaltay yeri). GİRER.** `denetle` koşturulmadı.
