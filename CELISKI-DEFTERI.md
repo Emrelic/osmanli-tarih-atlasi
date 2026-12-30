@@ -2329,3 +2329,4 @@ Kütahya fethi: TDV kutahya «1080 yılına doğru» / Kolay 2022: 1075-1078. Be
 - Cebrî hânedanının sonu: künye 1 Ocak 1524 · TDV cebriler 931 H. (29 Ekim 1524'te başlar). Hicrî yıl kuralıyla 29 Ekim 1524. KAPALI.
 - Portekiz'in Bahreyn'i alışı: atlas 1521 (yıl) · TDV cebriler Emîr Mukrin'in ölümünü 27 Temmuz 1521'e koyar ve Portekizlileri o sırada adada sayar. Adanın kendi günü okunmadı, yıl kaldı. AÇIK.
 - San'a'nın Eyyûbîlere geçişi: TDV hemdaniler 569 H. (1174) · künye maddesi 1175. Seçilen 1174. KAPALI.
+- Rabat ve Selâ'nın Fransızlarca işgali: atlas 19 Temmuz 1911 (TDV rabat) · Augustin Bernard, Le Maroc (3. bs., 1916), s. 349: General Moinier 9 Temmuz 1911'de Rabat'a döndü, yani Fransızlar bu tarihten önce oradaydı. İkinci bağımsız kaynak aranmadı, TDV günü kaldı (m-016799). AÇIK.
