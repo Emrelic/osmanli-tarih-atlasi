@@ -2025,3 +2025,6 @@ Atlas 24 Şubat (Britannica, «en geç») ↔ ADB «Leggatt» ve AWM (Manera) 23
 
 ## Ç-AOI-1941 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR (tek kaynak)
 Italyan Doğu Afrikası dilim sonları (1941-04-01 / 02-25): okunan kaynakta Masavva 8 Nisan, Kerene 27 Mart, Cilib 22 Şubat, Berâve en geç 24 Şubat. İlgili kayıtların kaynak alanında beyanlı; gün değiştirilmedi.
+
+## Ç-VIKI2-3012 (30.12.2026, EMRELIC viki-dunya) — BEKLİYOR (tek kaynak, gün değiştirilmedi)
+Federation of Malaya Order in Council 1948: appointed day 1 Şubat ↔ atlas 31 Ocak 1948 (11 nokta). Huda (UII): Surakarta yönetimi 15 Temmuz 1946 ↔ atlas 16 Haziran. HuTime/Kotobank: Fujiwara no Mototsune ölümü 24 Şubat 891 ↔ atlas 25 (m-003235). 1923-10-29 başlangıçlı dilimler (Yogyakarta, Tidore, Asâyita) dayanaksız, veri artığı görünüyor. Bhopâl 1956-11-01 yasa metninden okunamadı.
