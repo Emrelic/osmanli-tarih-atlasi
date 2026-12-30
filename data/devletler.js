@@ -11050,7 +11050,7 @@ window.DEVLETLER = [
     { kimlik:"m-024660", odak_yer:["Aden"], t:"1466-06-22", tur:"hukumdar", b:"I. Âmir San'a yakınındaki savaşta öldürüldü (8 Zilkade 870)", kaynak:"TDV, 'Tâhirîler' (Yemen); tarih TDV'de 22 Haziran 1466" },
     { kimlik:"m-024745", odak_yer:["Aden"], t:"1478-07-11", tur:"hukumdar", b:"Ali (el-Mücâhid) öldü; Abdülvehhâb b. Dâvûd (el-Mansûr) iktidara geçti (10 Rebîülâhir 883)", kaynak:"TDV, 'Tâhirîler' (Yemen)" },
     { kimlik:"m-024804", odak_yer:["Aden"], t:"1489-01-01", tur:"hukumdar", b:"Abdülvehhâb Cüben'de öldü (894/1489); Muhammed b. Âmir yenildi", kaynak:"TDV, 'Tâhirîler' (Yemen); Muhammed'in yenilgisi Ramazan 894/Ağustos 1489, gün yok" },
-    { kimlik:"m-024977", odak_yer:["Zebîd"], t:"1516-01-01", kesinlik:"yil", tur:"savas", b:"Tâhirî ordusu Zebîd yakınında ağır yenildi, Zebîd Memlükler'in eline geçti (Şevval 922/Kasım 1516)", kaynak:"TDV, 'Tâhirîler' (Yemen); gün yok" },
+    { kimlik:"m-024977", odak_yer:["Zebîd"], t:"1516-06-20", kesinlik:"gun", tur:"savas", b:"Tâhirî ordusu Zebîd yakınında ağır yenildi, Zebîd Memlükler'in eline geçti", kaynak:"TDV, 'Tâhirîler' (Yemen) Şevval 922/Kasım 1516 yazar; 20 Haziran 1516 hakemli gün (m-010605) · gezi-arap4 30.12.2026" },
     { kimlik:"m-024992", odak_yer:["Aden"], t:"1517-04-15", tur:"son", b:"Son hükümdar II. Âmir San'a yakınında öldürüldü, hânedan sona erdi (23 Rebîülevvel 923)", kaynak:"TDV, 'Tâhirîler' (Yemen) — https://islamansiklopedisi.org.tr/tahiriler--yemen" }
   ] },
 { id:"yeni-granada-valiligi", ad:"Yeni Granada Genel Valiliği", tur:"gecici-isgal", bolge:"guney-amerika",
