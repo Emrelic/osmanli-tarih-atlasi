@@ -383,3 +383,77 @@ Ocak 1979'un dayanağı («within two months», Byrnes s.203-204) **AÇILAMADI**
 ### Hüküm
 
 YANLIŞ+BEYANSIZ = **0** → **birleşebilir** (607ca78cb).
+
+## Sekizinci örneklem: gezi-dogu-asya2 · levant · eritre-somali (tohum 30122026)
+
+Betik: D:\atlas-gecici\kasa-3012\ornek8-betik (havuz.js, a.js, b.js, c.js); mulberry32 + Fisher-Yates. Kaynaklar 30.12.2026'da
+indirilip metninden okundu (ornek8\dl; Hall ve Harvey metni ornek6, Emhemmed ve LG sayfaları ornek5 kopyasından).
+TDV'ye istek yok, veri düzeltilmedi. A/2188'in ilk iki adresi belge vermedi (uygulama kabuğu); UN kayıt 624014'ün açık PDF'i okundu.
+
+### A) gezi-dogu-asya2-3012 = ce9f91dee
+
+Havuz: 25bb67208..ce9f91dee **160** (146 dilim, 13 madde, 1 künye) → 6; 2420355ee..ce9f91dee **368** (238, 129, 1), önceki 16 ve
+ilk 6 çıkınca **337** → 10. Birim: yeni ya da değişen dilim/madde (yalnız kamera sayılmadı).
+
+| # | Kayıt · iddia | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Rembang isg 1811-09-17..1816-08-19 İngiltere | Hall s.522, 581 | BEYANLI (iki gün var, yer adı yok) |
+| 2 | Jian'ou san-fan 1674-1676 | CHGIS hvd_40228 (yalnız varlık) | BEYANLI |
+| 3 | Naha meiji 1879-03-27..1945-04-01 | kayıt beyanı | BEYANLI (uçlar okunmadı) |
+| 4 | Surabaya mataram 1625..1743 | Hall s.306-308 | BEYANLI (1625 var) |
+| 5 | Bandung hollanda-dogu-hint 1811..1816 | Hall s.522, 581 | BEYANLI |
+| 6 | Banda Neira isg 1810..1817 | Hall bl.28 | BEYANLI (yıl) |
+| 7 | Shexian qing 1861-09-05..1912 | kayıt beyanı | BEYANLI |
+| 8 | m-026311 Mayıs 1764 Manila iadesi | Dolan (DTIC ADA264998) | VAR |
+| 9 | m-026245 1752 hanedan kuruluşu | Harvey | VAR (yıl; Harvey bastırmayı 1752-7'ye yayar) |
+| 10 | Savannakhet siyam 1828..1893 | kayıt beyanı; Hall | BEYANLI |
+| 11 | Hirara ryukyu 1500..1879 | Kerr (1500 Miyako seferi) | BEYANLI (1500 var) |
+| 12 | Medan malay-sultanliklari 1400..1528 | Hall s.227 | BEYANLI |
+| 13 | Demak isg 1811-09-17..1816-08-19 | Hall s.522, 581 | BEYANLI |
+| 14 | m-024943 1511 Malaka | Hall bl.13, 19 | **BEYANSIZ**: «yaklaşık 40 günlük kuşatma» gösterilen kaynakta bulunamadı (metin araması); gün beyanlı, süre değil. Dal eski kaynağı Hall ile değiştirdi. |
+| 15 | m-027792 1863-08-11 Kamboçya himayesi | LoC (Ağustos 1863), MJP (11 Ağustos) | VAR |
+| 16 | Nemuro japonya 1947-05-03 | kayıt beyanı | BEYANLI |
+
+Sayılar: VAR 3 · YANLIŞ 0 · BEYANLI 12 · BEYANSIZ 1 · AÇILAMADI 0. Önceki kusurların dördü **kapandı** (m-944130, m-944131
+hollanda-dogu-hint'te; Ternate 1810-1817 isg:; 1828-11-01 ile biten/başlayan dilim 0). `s:`te İngiltere 2 dilim (Trowulan,
+Bojonegoro; antlaşmayla devir beyanlı). **Hüküm: birleşebilir** (YANLIŞ+BEYANSIZ = 1).
+
+### B) levant-3012 = a3a37f0db
+
+Havuz: 6c2991f61..a3a37f0db **548** (441 dilim, 15 madde, 92 hat künyesi) → 14.
+
+| # | Kayıt | Okunan | Sonuç |
+|---|---|---|---|
+| 1 | Ecdâbiye italya-cumhuriyeti 1946-1947 | Paris antlaşması md.23 (TIAS 1648, Bevans IV) | BEYANLI (15.9.1947 var) |
+| 2 | Beyrut buyuk-lubnan 1923-1926 | Statesman's YB 1922; MJP lb1926 | VAR |
+| 3 | Sebha italya-cumhuriyeti | TIAS | BEYANLI |
+| 4 | Hama isg manda 1920-07-25..09-01 | gösterilen yalnız TDV | AÇILAMADI |
+| 5 | Kuneytra isg Şam devleti 1920-09-01 | YB 1922; Hourani 1946 (Eylül 1920) | BEYANLI |
+| 6 | d1950 Tunus-Libya k4 1947-09-15 | TIAS | VAR |
+| 7 | el-Katrûn Fransız Fizan 1947-1951 | TIAS | BEYANLI |
+| 8 | Zilla İngiliz idaresi 1947-1951 | TIAS | BEYANLI |
+| 9 | Kerak isg Ürdün 1921-02-01 | yalnız beyan (TDV; gün künyeden) | BEYANLI |
+| 10 | Tedmür isg Şam devleti | YB 1922; Hourani | BEYANLI |
+| 11 | Kufra isg Fransa 1941-03-01..1943-01-23 | Playfair I böl.XV | BEYANLI (1.3 var) |
+| 12 | lv30 Nijer-Libya hattı 1946-1947 | TIAS | VAR |
+| 13 | Muhambal manda 1925-1946 | Hourani («As from January, 1925») | BEYANLI; atıf döngüsel («Muhambal'dan devralındı») |
+| 14 | lv30 Ürdün-Şam hattı 1923-1925 | YB 1923 (Imtar, Jabal Druz); Hourani | VAR |
+
+Sayılar: VAR 4 · YANLIŞ 0 · BEYANLI 9 · BEYANSIZ 0 · AÇILAMADI 1.
+gezi-arap4'ün 7 kusuru **kapandı**: Baalbek, Tedmür, Kerak (23 Ekim artık TDV / LG 22 diye beyanlı); Mısyâf, Katna (23'üne dek
+İngiltere); Serîr (1943 İtalyan bitişi kalktı); Lübnan 1850-1861 (Ba'lebek `d:` 1850'de başlıyor; 9 Haziran 1861 Reyhan'da var).
+Betik (yerlesimler + devletler): beyansız LG31498 `1918-10-23` 0 · Arap isg 1920-07-24 sonrası boşluk 0 · `italya` 1943-01-23
+bitişi 0 · 15.9.1947 öncesi Libya `s:` askerî idare 0. Amman-Kerak 1920-21 artık filistin-mandasi (Osmanlı'ya dönüş yok).
+Cebel Dürzî (Hourani: Nisan 1922) ve Büyük Lübnan (1.9.1920) başlangıçları kaynakta var; Halep/Şam hükûmetleri yalnız ay (beyanlı).
+Ek (örnek dışı, sayılmadı): Halep `isg:` Arap 1918-10-27 başlıyor, kayıt TDV iç çelişkisini (23/27) beyan ediyor; LG 31087
+s.15190 Arap birliğinin 25-26 Ekim gecesi girdiğini yazar, bu kayıtta ve beyanında yok: çelişki defterlik.
+**Hüküm: birleşebilir** (0).
+
+### C) eritre-somali-3012 = 311fd0a61
+
+Havuz: 607ca78cb sonrası değişen **47 nokta** → 10 (yalnız 1941-1952 iddiaları). Okunan: Rodd (BMA), Playfair I böl.XXI/XXIII,
+The Abyssinian Campaigns, TIAS 1648, A/2188, FRUS 1950 V d910.
+**VAR 5** (Asmara 1.4, Galkayo 20.3, Bosaso 5.5, Obbiya 13.4, Berâve 24.2) · **BEYANLI 5** (Zula, Arkîko, Ceel Buur, Debârve:
+gün komşudan; Bulo Burte: «Left from» günü) · YANLIŞ 0 · BEYANSIZ 0 · AÇILAMADI 0.
+Üç uç **VAR**: 15.9.1947 yürürlük (TIAS), 15.9.1952 yetki devri (A/2188 par.766-769), 1.4.1950 (FRUS d910). 15.9.1947 öncesi
+`s:` askerî idare kalmadı. **Hüküm: birleşebilir** (0).
