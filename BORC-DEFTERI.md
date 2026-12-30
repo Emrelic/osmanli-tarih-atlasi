@@ -3438,7 +3438,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 
 - SUPHELI (duzeltilmedi): 1676-03-01 Kanton/Chaozhou; 1676-10-01 Quanzhou/Fuzhou/Zhangzhou (ay 10. ayi = Kasim olmali, gun yok); 1683-08-01 m-012826; 1644-10-01 Taiyuan; 1356-09-17, 1358-06-19, 1358-11-01 kaynaksiz Yuan dilimleri.
 - Thanh Hoa kaydi (yerlesimler_gdasya.js) gezi-dogu-asya2-3012 degistirdigi icin DOKUNULMADI: 1400-04-01/1400-03-01 -> 1400-03-23, 1527-07-22 -> 1527-07-12, 1802-06-20 -> 1802-07-20 dallar birlesince uygulanacak.
-- Maddesi olmayan kirilma (onceden de yoktu): 1802-07-20 (Tay Son -> Nguyen), 1674-04-21 (Geng Jingzhong isyani).
+- 1802-07-20 ve 1674-04-21 maddeleri yazildi (m-945301, m-945302). Hala acik: 1471-03-22 kirilmasinin (campa -> le) Degismez 2 evreninde gunlu maddesi yok (yalniz yil maddesi m-009960; onceden de yoktu).
 - m-024702 ve m-024703 (campa) artik ayni gun (1471-03-22): mukerrer olabilir.
 - Tarama ay-gun metni/gan-zhi isaretine ve baslik okumasina dayanir; ISARET-YOK satirlari kaynakla tek tek sinanmadi. Ay hassasiyetli (gun=01) maddelerde ayni kusur icin ayri tur gerekir.
 - ICU Cin takvimi 1645 oncesinde 1 gun sapabiliyor (1527 ornegi): yeni cevirilerde Sillok gan-zhi ile sagla.
