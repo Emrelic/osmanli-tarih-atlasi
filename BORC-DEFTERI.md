@@ -4032,3 +4032,13 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI11-3112-5: Sellûm’da İngiliz işgali 1911’den başlar, öteki Mısır noktaları gibi 1882’den DEĞİL: okunan kaynak (Peace Handbooks 127) Mısır kuvvetinin Kasım 1911’de girdiğini yazar (m-958005). Batı Çölü noktaları 1899’da başlar ve o günden beri kalıptadır; Nuveybi ile Şarmü’ş-Şeyh 1906’da başlar.
 - [x] B-GEZI-OSMANLI11-3112-6: KARAR (30.12.2026) TUNUS: 1881’den Fransız himayesi kalır; Osmanlı’nın Bardo’yu tanımaması yerin `ic_not`undadır.
 - [x] B-GEZI-OSMANLI11-3112-7: KARAR (30.12.2026) KUVEYT: 1899’dan İngiliz himayesindeki Kuveyt kalır; 1899 antlaşması ile onaylanmamış 1913 sözleşmesinin ayrılığı `ic_not`tadır.
+
+## DUZELT-MORA-3112 (30 Aralık 2026)
+- [ ] B-DUZELT-MORA-3112-1: Vostitsa'nın Franklardan Mora Despotluğu'na geçtiği yıl okunmadı (1391-1430 arası; 1430 üst sınır yazıldı). Bon (La Morée franque), Topping (HC III), Zakythinos (Le Despotat I) ve Setton okunmadı: açık ve yasal tam metin denenmedi.
+- [ ] B-DUZELT-MORA-3112-2: Kalavrita'nın 1400-1404'te şövalyelerce fiilen tutulup tutulmadığı okunmadı; 1459-1460'ta Thomas'ın adamlarının geri alışı (Miller s. 445, 450) haritada yok, gün okunmadı.
+- [ ] B-DUZELT-MORA-3112-3: Vostitsa 1463-1470 dolayında Venedik'teydi (Miller s. 465, 479); harita Osmanlı gösterir. Giriş-çıkış günü okunmadı.
+- [ ] B-DUZELT-MORA-3112-4: Glarentza (Killini) ve Muhli (Mouchli) noktaları yok; m-032557 ve m-032573 haritada görünmez.
+- [ ] B-DUZELT-MORA-3112-5: Argos verisi doğru (1388 despotluk, 1394 Venedik); 29 Aralık 14:03'te yazıldığı için Koşu 1228'e yetişmedi, sonraki tam koşuda bakılmalı.
+- [x] B-DUZELT-MORA-3112-6: Yergöğü 853 H (1449): iki dilim ucu, m-009658 ve m-009680 1449-02-24'e taşındı (30.12.2026). G4-A6A-Y7'nin 1450-01-01 seçimi hicrî yılın içinde ama kaynağın mîlâdî yılının dışındaydı.
+- [ ] B-DUZELT-MORA-3112-7: 1458-1460'ta Patras, Vostitsa ve Kalavrita Osmanlı, bölge merkezi Mora (Tripoliçe) hâlâ despotluktur; bölge (kd:) sınırı ülke sınırını aşıyor olabilir, ölçülmedi.
+- [ ] B-DUZELT-MORA-3112-8: TDV yergogu'nun 1420'de alındığını yazdığı sağ kıyıdaki Orşova, Fethülislâm (Kladovo) olabilir; Kladovo'nun 1420 dolayındaki sahibi bu kaynakla sınanmadı.
