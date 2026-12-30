@@ -531,6 +531,7 @@ window.DEVLETLER = [
 },
 { id:"ramazanoglu", ad:"Ramazanoğulları", tur:"beylik", bolge:"anadolu",
   f:"1352-02-18", ic_not_f:"H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18; 1352 Ramazan Bey'in atama yılıdır (TDV ramazanogullari), gün kaynakta yok.", t:"1608-01-01", baskent:"Adana", harita:"ramazanoglu",
+  tabi:[{f:"1352-02-18", t:"1516-08-24", ust:"memluk", kaynak:"F. Akkuş Yiğit, «Ramazanoğulları Beyliği’nin Kuruluşu», Akademik Bakış 7/13 (2013)"}],
   ozet:"Çukurova'da Memlûk tâbiliğinde kurulan beylik (hanedan ömrü); 1352'de Ramazan Bey'in atanmasıyla doğdu, Osmanlı vasalı olarak sürdü, TDV'nin aktardığı bir rivayete göre 1608'de Pîr Mansûr'un beyliği bırakmasıyla sona erdi.",
   kaynak:"ramazanogullari",
   kronoloji:[
@@ -540,7 +541,7 @@ window.DEVLETLER = [
     { kimlik:"m-024392", odak_yer:["Tarsus"], t:"1415-03-13", kesinlik:"yil", tur:"toprak-kazanc", b:"Ahmed Bey, yedi ay süren kuşatmanın ardından Tarsus'u Karamanoğulları'ndan aldı ve Memlûk Sultanı Şeyh adına hutbe okuttu (818/1415).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «818’de (1415) yedi ay kuşatmadan sonra Tarsus’u Karamanoğlu’nun elinden alarak» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
     { kimlik:"m-024405", odak_yer:["Adana"], t:"1417-01-01", tur:"hukumdar", b:"Beyliğin en önemli hükümdarı Ahmed Bey öldü (819 sonu).", kaynak:"https://islamansiklopedisi.org.tr/ramazanogullari ; https://kureansiklopedi.com/tr/detay/ramazanogullari" },
     { kimlik:"m-024412", odak_yer:["Tarsus","Adana"], t:"1419-01-01", tur:"savas", b:"Şam valisinin komutasındaki Memlûk kuvvetleri İbrahim ve Karamanoğlu Mustafa'yı yenip Adana ve Tarsus'u geri aldı (822/1419).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «İbrâhim Bey’le Karamanoğlu Mustafa Bey’i bozguna uğratıp Adana ile Tarsus’u ele geçirdiler (822/1419)» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
-    { kimlik:"m-024785", odak_yer:["İstanbul","Adana"], t:"1485-01-01", tur:"toprak-kayip", b:"Osmanlı kuvvetleri Adana'yı aldı; Ömer Bey yenilip esir edilerek İstanbul'a gönderildi.", kaynak:"https://islamansiklopedisi.org.tr/ramazanogullari ; https://kureansiklopedi.com/tr/detay/ramazanogullari" },
+    { kimlik:"m-024785", odak_yer:["İstanbul","Adana"], t:"1485-05-16", kesinlik:"ay", ic_not_t:"890 Cemâziyelevvel / Mayıs 1485 (Tekindağ 1967, s.351); ayın ilk günü", tur:"toprak-kayip", b:"Osmanlı kuvvetleri Adana'yı aldı; Ömer Bey yenilip esir edilerek İstanbul'a gönderildi.", kaynak:"https://islamansiklopedisi.org.tr/ramazanogullari ; https://kureansiklopedi.com/tr/detay/ramazanogullari" },
     { kimlik:"m-024980", odak_yer:["Adana"], t:"1516-08-24", tur:"hukumdar", b:"Mercidâbık zaferinden sonra Ramazanoğulları beyliği Yavuz Sultan Selim tarafından Mahmud Bey'e verildi (25 Receb 922).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «Mercidâbık zaferini (25 Receb 922 / 24 Ağustos 1516) müteakip yapılan tevcihler esnasında Mahmud Bey’e» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
     { kimlik:"m-024988", odak_yer:["Adana"], t:"1517-01-22", tur:"antlasma", b:"Yavuz'un Mısır seferi sonrası Osmanlı tâbiliğine geçti", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1517-01-22 (Ridâniye günü; Mahmud Bey orada öldü); TDV ramazanogullari: Mercidâbık (24 Ağustos 1516) sonrası tevcihlerle tâbilik 1516; Ç.Ü. SBE Dergisi 2012 (dergipark.org.tr/tr/download/article-file/50794): 1516'da Osmanlı egemenliği. Gün TDV'de yok; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024989", odak_yer:["Adana"], t:"1517-01-22", tur:"savas", b:"Mahmud Bey Ridâniye Savaşı'nda öldü, yerine Kubâd Bey geçti (28 Zilhicce 922).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «Ridâniye’de yapılan savaşta (28 Zilhicce 922 / 22 Ocak 1517) [...] hayatını kaybetti» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
@@ -2365,12 +2366,12 @@ window.DEVLETLER = [
 },
 { id:"taceddin", ad:"Tâceddinoğulları (Canik)", tur:"beylik", bolge:"anadolu",
   f:"1348-01-01", t:"1427-01-01", baskent:"Niksar", harita:"taceddin",
-  ozet:"Niksar merkezli, Karadeniz kıyısına (Samsun-Ordu-Giresun) uzanan Canik beyliği; Ankara Savaşı sonrası Osmanlı tâbiliğinde varlığını 1427'ye dek sürdürdü. (kaynak: TDV, madde: taceddinogullari)",
+  ozet:"Niksar merkezli, Karadeniz kıyısına (Samsun-Ordu-Giresun) uzanan Canik beyliği; 1398'de Osmanlı'yı metbû tanıdı, Ankara Savaşı'ndan sonra yeniden bağımsız davrandı ve 1427'de Osmanlı'ya katıldı. (kaynak: TDV, madde: taceddinogullari)",
   kaynak:"taceddinogullari",
   kronoloji:[
     { kimlik:"m-023931", odak_yer:["Niksar"], t:"1348-01-01", tur:"kurulus", b:"Tâceddin Bey (Canikli) tarafından kuruldu" },
     { kimlik:"m-024164", odak_yer:["Niksar"], t:"1386-10-24", tur:"savas", b:"Tâceddin Bey, Hacıemîroğulları kuvvetlerine yenilip öldürüldü" },
-    { kimlik:"m-024302", odak_yer:["Ankara"], t:"1402-07-28", tur:"antlasma", b:"Ankara Savaşı sonrası Osmanlı tâbiliğine geçti" },
+    { kimlik:"m-024302", odak_yer:["Niksar"], t:"1402-07-28", tur:"siyaset", b:"Ankara Savaşı’ndan sonra Timur’un himayesinde yeniden bağımsız davrandı", kaynak:"T. Karakök, «Canik Beyleri/Beylikleri», İslam Tarihi ve Medeniyeti 11: Anadolu Beylikleri (Siyer, 2018), s.212" },
     { kimlik:"m-024444", odak_yer:["Niksar"], t:"1427-01-01", tur:"son", b:"Son hükümdar Hasan Bey, Rumeli'de dirlik karşılığında bağımsız yönetime son verdi" }
   ]
 },
