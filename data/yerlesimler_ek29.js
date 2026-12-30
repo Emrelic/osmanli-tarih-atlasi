@@ -904,7 +904,7 @@ window.YERLESIMLER_EK29 = [
 // 🔴 BEYAN — BÖLGE SAHİBİ YAKLAŞIKLIĞI: Eflak kıyısı noktalarının (Kule dışında) ve Dobruca noktalarının 1419 öncesi
 //   kendi şehir düzeyi tanıklığı YOK; zincir bölge düzeyindeki TDV cümlelerinden kurulur (TDV eflak: 1330 öncesi Macar
 //   üstünlüğü, 1330 bağımsızlık; TDV kostence/tulca: 1402 Mircea, 1419 Osmanlı). Osmanlı rayası olmayan Eflak
-//   kasabaları (TDV yergogu: Eflak rayaları yalnız Turnu, Yergöğü, İbrail) Eflak voyvodalığının tâbi zincirini izler.
+//   kasabaları (1829 öncesi Osmanlı elindeki sol kıyı yerleri için bkz. Zimnicea kaynağı) Eflak voyvodalığının tâbi zincirini izler.
 //   Prenslik çapındaki Rus işgalleri (1806-12, 1828-34, 1877-78) Bükreş kaydının günleriyle yazıldı (aynı süreç).
 //   1789-91 Avusturya işgali (yalnız Bükreş'te var) ve Dobruca'daki Rus işgalleri (1809-12, 1828-29, 1877-78) bu
 //   noktalara YAZILMADI — şehir düzeyi gün kaynakta bulunamadı.
