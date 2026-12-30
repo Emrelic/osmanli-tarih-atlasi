@@ -2235,7 +2235,7 @@ Karataş 2025 (depodaki alıntı): Van 22 Eylül 1535 · TDV irakeyn-seferi: 153
 
 ## Ç-OSMANLI5-3012-4 — Doyran 1371-1395 Dejanović toprağı mıydı (30 Aralık 2026, gezi-osmanli5)
 
-Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili bu yüzden Dejanović'e değil Selanik zincirine bağlandı. AÇIK.
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili Dejanović'e bağlanmadı; Selanik zinciri de kaynaksız kaldığı için geri alındı. AÇIK.
 
 ## Ç-OSMANLI5-3012-5 — Lipova 1695: 7 mi 8 Eylül mü (30 Aralık 2026, gezi-osmanli5)
 
