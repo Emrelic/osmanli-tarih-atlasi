@@ -39,3 +39,61 @@ Taban `origin/birlesik-3012` @39dc97a58. Yalnız `kaynak` alanları değişti: *
 - Roma Cumhuriyeti / Atina Dukalığı dilimlerinde merkez kaydının sahip kimliği farklı ya da dönemi yok (7 dilim): beyan yazılmadı, veri hatası mı ölçülmedi (Korint ↔ Gördüs eşleşmesi dahil).
 - Trabzon, Mardin, Arad, Tırhala zincirleri ve Bolu (kendi adını anan) bırakıldı.
 - Belgrad 20 Ekim 1944, Tebriz 8 Mart 1736, Belgrad 17 Ekim 1830 günleri okunan maddelerde yok.
+
+## İkinci tur (30.12.2026, abi2)
+
+Sınıflandırma betiği yeniden yazıldı (ilk turun betiği saklanmamış): kapsam süzgeci yaklaşıktır, sayılar ilk turdan farklıdır (merkez kaynağı "dolu" 835 dilim, 756 değil).
+
+### ① Uyumsuz devralmalar (gün/sahip değişen 6 yer)
+- Kozluca, Pharsalus, Dömeke, Kumanova: 1402-1411 tek parça Süleyman dilimi merkezdeki gibi üçe ayrıldı (Musa 13.02.1410-15.06.1410). Kılıç makalesi Şubat 1410 (ay) ve 14-15 Haziran 1410 der; 13 günü atlasın Yanbolu maddesinden.
+- Dömeke: katalan başı 1311-03-15 → 1318-01-01 (merkez İzdin); 1311-1318 beyanlı boşluk. 1318 için İzdin'in kendi kırılması dışında Dömeke'yi anan madde yok; denetle koşulmadı.
+- Eleusis: Atina Dukalığı tek parçası Atina zincirine bölündü (katalan 1311-1388, venedik 1395-1402; Treccani «Atene» okundu).
+- Arkadia: v kaydında sahip kimliği yoktu; Mora'daki misir-kavalali yazıldı.
+- Behisni 1418-1436: "abi merkez Antep" ifadesi kaldırıldı (Antep o dönemde Memlük); günler değişmedi.
+- Bakılmayan benzer: Yanbolu ve Babaeski de Musa arasını birleştiriyor (abi merkez değil, dokunulmadı).
+
+### ② Eşleşmeyen merkez adları
+Efes → Ayasuluk (Selçuk) 24 dilim; Lârende → Karaman 2; "Erivan zinciri" metinlerine atlas adı Revan 6; Sikyon'da Korint/Gördüs 2. Kalanı devralma değil (boşluk beyanında "abi merkez bulunamadı", eyalet düzeyi) ya da betiğin ayrıştıramadığı ama metinde okunur ad.
+
+### ③ En çok dilim taşıyan 30 merkez: 183 merkez dönemi, gösterilen kaynak
+VAR 14 · YANLIŞ 21 · BEYANLI 27 · AÇILAMADI 121 (bunların 19'una yerine okunmuş kaynak eklendi: 10 tam, 9 kısmi).
+- AÇILAMADI'nın çoğu TDV (istek atılmadı; depodaki alıntılar bugün açılmadı). Iranica bugün 403 (Tebriz dilimleri; ilk turdaki "okundu" bugün yinelenemedi). Pleiades bot koruması, LoC PDF 404, defensie.nl TLS hatası.
+- YANLIŞ: Britannica atıfları (kaynak sayılmaz) ve 1946 için gösterilen 1935 tarihli Preslav maddesi. Yerlerine Hrvatska enciklopedija yazıldı; 29.04.1991 (İşkodra) ve 18.10.1991 (Nahçıvan) günleri teyitsiz beyan edildi.
+- Yer adını anan kaynak eklendi: İznik (Treccani «Nicea»), İzmit («Nicomedia»), Ayasuluk («Efeso»), Temeşvar ve İşkodra (Hrv. enc.).
+- KARAR BEKLEYEN ÇELİŞKİ: İşkodra zeta 1360-1396. Hrv. enc. «Skadar» Osmanlı 1392-1396 der, kayıttaki TDV alıntısı da 1393-1396; sahip değiştirilmedi.
+- Toplu çekimin ilk iki turunda curl'e tarayıcı kimliği (Mozilla/5.0) verildi; Iranica yine 403 döndü, sonra kaldırıldı.
+
+Merkez bazında hüküm (merkez dönemi sayısı; ">" sonrası yerine okunan kaynağın sonucu):
+
+| merkez | hüküm |
+|---|---|
+| Tebriz | AÇILAMADI 7 |
+| İznik | AÇILAMADI>VAR 3, AÇILAMADI>BEYANLI 1 |
+| Behisni (Besni) | AÇILAMADI 10 |
+| Ayasuluk (Selçuk) | AÇILAMADI>VAR 2 |
+| Kütahya | AÇILAMADI 6 |
+| Tutrakan | VAR 1, YANLIŞ 2, AÇILAMADI 1 |
+| Küçük Kaynarca | BEYANLI 1, YANLIŞ 1, AÇILAMADI>BEYANLI 1, AÇILAMADI 1 |
+| Nahçıvan | BEYANLI 3, VAR 3, YANLIŞ 1, AÇILAMADI 1 |
+| Cizre | AÇILAMADI 7 |
+| Şumnu | AÇILAMADI 2, BEYANLI 4, VAR 1, AÇILAMADI>BEYANLI 1 |
+| Balçık (Balchik) | VAR 1, YANLIŞ 2, AÇILAMADI 1 |
+| Ahıska | AÇILAMADI 6 |
+| Urfa | AÇILAMADI 7, BEYANLI 1 |
+| Sin (Sinj) | VAR 6, BEYANLI 1, YANLIŞ 1 |
+| Lugos (Lugoj) | AÇILAMADI 9, AÇILAMADI>VAR 2 |
+| Rusçuk | VAR 1, AÇILAMADI>BEYANLI 1, AÇILAMADI 1 |
+| Tırnova | AÇILAMADI>BEYANLI 1, AÇILAMADI 2, BEYANLI 4, VAR 1 |
+| İzmit | AÇILAMADI>BEYANLI 2 |
+| Mora (Tripoliçe) | AÇILAMADI 5, YANLIŞ 1 |
+| Kragujevac | BEYANLI 1, YANLIŞ 2 |
+| Niş | BEYANLI 1, YANLIŞ 2 |
+| Temeşvar | AÇILAMADI>VAR 3, AÇILAMADI 5 |
+| Rudnik | AÇILAMADI 4, BEYANLI 3 |
+| Avlonya | AÇILAMADI 5 |
+| Belgrad | AÇILAMADI 5, BEYANLI 2, YANLIŞ 2 |
+| Hasköy (Haskovo) | AÇILAMADI 3, BEYANLI 5, YANLIŞ 1 |
+| İstanbul | AÇILAMADI 4, BEYANLI 1 |
+| İşkodra | AÇILAMADI>BEYANLI 2, AÇILAMADI>YANLIŞ-ADAYI 1, AÇILAMADI 1, YANLIŞ 4 |
+| Haram (Banatska Palanka) | AÇILAMADI 6, YANLIŞ 2 |
+| Şamahı | AÇILAMADI 2 |

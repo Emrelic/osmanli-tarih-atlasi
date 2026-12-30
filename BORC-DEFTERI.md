@@ -3493,3 +3493,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HINDISTAN-3012-4 (küçük, düzeltilmedi): Bangalore 1686-1687 Bîcâpur (Bîcâpur'un düşüşünden sonra) · Ecmîr 1818-06-25'e dek Maratha (konfederasyon sonu 06-03) · 1947-08-14 «Pakistan ayrıldı» maddesinde harita 08-15'e dek Britanya Hindistanı gösteriyor.
 
 - [ ] B-ABI-OSMANLI-3012 (30.12.2026): Osmanli cografyasi abi merkez turu kismi. 41 dilimde merkez adi eslesmedi, 13 dilime "merkez gunu kaynaksiz" beyani, 756 dilimin merkez kaynagi okunup sinanmadi. Ayrinti denetim/ABI-OSMANLI-3012.md.
+- [ ] B-ABI-OSMANLI-3012-2 (30.12.2026): 30 merkezde 121 merkez donemi ACILAMADI (cogu TDV; Iranica 403). KARAR: Iskodra zeta 1360-1396 (hrv. enc. ve TDV alintisi 1396 oncesi Osmanli der). Iskodra 29.04.1991 ve Nahcivan 18.10.1991 gunleri teyitsiz. Yanbolu ve Babaeski 1410 Musa arasi yok. Ayrinti denetim/ABI-OSMANLI-3012.md.
