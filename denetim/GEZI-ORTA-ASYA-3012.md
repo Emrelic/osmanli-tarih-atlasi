@@ -47,7 +47,17 @@ altinorda, nogay, kazan, astarhan, kasim, sibir, kalmuk, ogedey, Doğu Türkista
 - cyberleninka.ru 403 verdi, yeniden denenmedi. TDV ve Iranica'ya istek atılmadı; bu kaynaklardan yapılan alıntılar atlasın önceki kayıtlarındandır.
 - Çelişkiler `CELISKI-DEFTERI.md`, künye istekleri `MOTOR-LISTE-3012.md`.
 
+## KASA düzeltmesi (30.12.2026, ORNEK-KASA-3012 son bölüm)
+
+- m-945037 yalnız Darvaz'ı anlatıyor (UNESCO HCCA V, s. 231-232); "şah Buhara'ya götürüldü" cümlesi çıktı. Karategin ayrı maddede: m-945044 (1876; Bartol'd 1927, s. 229-230). Garm ile Lahş 1876'dan, Kal'a-i Hum ile Vanç 1878'den Buhara'da.
+- Merkez merkez sayım (dilim): Kandehar 94, Herat 91, Issık Göl 25, Belh 22, Mangışlak 21, Kunduz 20 … Merkezlerin 290 dönemine okunmuş kaynak ya da "merkez günü kaynaksız" beyanı yazıldı; dalın kaynaksız dönemi kalmadı.
+- 566 dilimin 359'unda bağ kaynaklı, 207'sinde yalnız gerekçe yazılı; 40'ında merkez günü kaynaksız.
+- Zincirleme devralma: Lahş 1920'den sonra doğrudan Kal'a-i Hum'a, Toktogul Andican yerine Narın'a bağlandı; ötekilerin ara merkezine kendi kaynağı yazıldı.
+- Olgu düzeltmesi: Toktogul 1825'e dek Hokand'da değildi (UNESCO V, s. 119-120); Üstyurt kuzeyi ile Beyneu 1847 değil 1873-08-24'ten Rusya'da (UNESCO VI, s. 41, 46).
+- Örneklem: 14 dilim, VAR 4, BEYANLI 10, BEYANSIZ 0.
+- Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
 ## Çeviri bekleyen
 
-- Yeni 43 madde: m-945001…m-945043.
+- Yeni 44 madde: m-945001…m-945044 (m-945037’nin metni değişti).
 - Metni ya da günü değişen 7 madde: m-028074 m-016088 m-016087 m-015810 m-015549 m-017256 m-029374.

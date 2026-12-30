@@ -2005,3 +2005,15 @@ Atlas künyesi (TDV'ye dayanır): Ekim 1747 · UNESCO HCCA V, s. 289: Temmuz 174
 ## Ç-ALAS-1917 — Alaş özerkliğinin ilan günü (30 Aralık 2026, gezi-orta-asya)
 
 UNESCO HCCA VI, s. 161, 249: kurultay 5-13 Aralık 1917 (eski takvim) · e-history.kz: 5-12 Aralık. İki madde de 26 Aralık 1917'de (13 Aralık eski takvim), ilanın kendi günü iki kaynakta da yok, AÇIK.
+
+## Ç-DARVAZ-1878 — Buhara'nın Darvaz'ı alışı (30 Aralık 2026, gezi-orta-asya)
+
+Iranica «DARVĀZ» (atlasın eski kaydındaki alıntı, bu oturumda okunmadı): 1290/1873 · UNESCO HCCA V, s. 231-232: 1877-1878 kışı, ilhak 1878. Atlas 1878'e alındı (kayıt ve m-945037), Iranica yeniden okununca kesinleşir, AÇIK.
+
+## Ç-BELH-1841 — Belh'in Afganlara dönüşü (30 Aralık 2026, gezi-orta-asya)
+
+TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanistan and Nepal (1908), s. 83, 85: 1850 · UNESCO HCCA V, s. 60: 1851. İki kaynak TDV'ye karşı ama aynı yılı vermiyor; atlas 1841'de kaldı, AÇIK.
+
+## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
+
+Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
