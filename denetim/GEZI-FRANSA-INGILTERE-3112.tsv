@@ -9,12 +9,18 @@ KRONOLOJI_COK_ITALYA:1495-02-22:0	1495-02-22	Napoli'ye giriş gününde Fransız
 KRONOLOJI_SINIR_AVRUPA_BATI:1500-04-14:0	1500-04-14	1500-04-14'te Milano'da Fransız işgali taraması yok (064, 1512 de aynı).	birlesik12: Milano isg:fransa 1500-04-14..1512-06-10; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
 KRONOLOJI_COK_INCE_AVRUPA_AMERIKA:1536-01-01:0	1536-01-01	1536-01-01'de Savoya/Piyemonte'de Fransız işgali taraması yok (074, 1559 de aynı).	birlesik12: Torino, Chambéry isg:fransa 1536-01-01..; yayında isg yok.	eski koşu	data/yerlesimler_avrupa.js
 KRONOLOJI_SINIR_ALMANYA_1866:1654-01-01:0	1654-01-01	'Besançon İspanya'ya geçti' (1654-01-01): şehir çevresi iki karede de, 1556'dan beri, İspanya rengi.	Besançon almanya ..1654-01-01; boya Franche-Comté (ispanya 1556'dan) peteğinde. Önceki Fransa gezisinde de not edilmişti.	şüpheli	data/yerlesimler_avrupa.js
+KRONOLOJI_SINIR_AVRUPA_BATI:1763-02-10:0	1763-02-10	1763-02-09'da Menorka zaten Britanya renginde (Fransız dönemi boyanmıyor).	birlesik12: Menorka fransa 1756-06-29..1763-02-10. İberya gezisinde de yazıldı.	eski koşu	data/yerlesimler_avrupa.js
+OLAYLAR_FRANSA_KONTROL_1027:1791-09-14:0	1791-09-14	1791 karesinde 'İşgal altında' lejantında 'Avusturya-Macaristan' (1867 öncesi ad).	Lejant işgalci adını çağdışı gösteriyor; önceki Fransa gezisinde de aday olarak yazılmıştı.	şüpheli	js/app.js
+OLAYLAR_FRANSA_KONTROL_1027:1793-01-03:0	1793-01-03	Saluzzo çevresi 1720-1860 arasında boyasız (krem) yama (100, 106, 107, 124, 138 kareleri).	birlesik12: Saluzzo sardinya-piyemonte 1720-08-02..; yayında __BOSLUK__ 1720-08-02..1861-03-17.	eski koşu	data/yerlesimler_avrupa.js
+KRONOLOJI_COK_ITALYA:1796-05-15:0	1796-05-15	1796-05-15'te yalnız Milano peteği Fransız oluyor; Legnano çevresi Milano Dükalığı renginde kalıyor.	birlesik12: Legnano avusturya/fransa-cumhuriyet zinciri; yayında milano-dukaligi 1395..1859.	eski koşu	data/yerlesimler_avrupa.js
+OLAYLAR_P0055:1799-12-28:0	1799-12-28	1798-1801 karelerinde Osmanlı Filistin'inde Gazze-Remle-Kudüs batısı geniş boyasız (krem) alan (126, 129, 134).	Gazze, Remle, Hebron zinciri Osmanlı (d: 1516..1923); boyasızlığın karşılığı veride görülmedi, sebep ölçülmedi.	şüpheli	data/yerlesimler.js
+OLAYLAR_MISIR1801:1801-08-31:0	1801-08-31	1801-08-31'de İskenderiye Fransız taraması kalkıyor, İngiliz işgali taraması gelmiyor.	birlesik12: İskenderiye isg:ingiltere 1801-08-31..1803-03-14; yayında yok.	eski koşu	data/yerlesimler.js
 
 # ÖZET
-# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 82. Bakılmayan temiz sayılmaz.
-# Fransa bakılmayan gün sayısı: 101 (1714-03-07 ve sonrası)
+# Fransa: değişimli ve maddeli gün 280; yayında maddesi olan 183; bakılan 122. Bakılmayan temiz sayılmaz.
+# Fransa bakılmayan gün sayısı: 61 (1808-11-16 ve sonrası)
 # Fransa: yayında yüklenmeyen 134 madde kare çekilmeden elendi (denetim/GEZI-FRANSA-YAYINDA-YOK-3112.tsv).
 # İngiltere/Britanya: değişimli ve maddeli gün 59; yayında maddesi olan 0; bakılan 0. Bakılmayan temiz sayılmaz.
-# Bulgu satırı: kesin 2, şüpheli 4, eski koşu 4.
+# Bulgu satırı: kesin 2, şüpheli 6, eski koşu 8.
 # Daha önce bakılmış (arac/gezi_madde.js bakti kaydı) günler yeniden okunmadı: Fransa 46, İngiltere 7 gün. Değişim günü olup o güne yazılı maddesi bulunmayan: Fransa 63, İngiltere 17 gün (kare çekilmedi; +-30 gün taranmadı).
 # Yöntem: kronoatlas.com (koşu 1228), başsız tek Chrome; gün başı gün-1 ve gün karesi, değişen noktalara göre sabit çerçeve, yaslama bittikten sonra; 2x4 küçültülmüş tabakalar, yalnız şüpheli yer büyütüldü. Küçük ölçekte ince değişim kaçabilir. Karşılaştırma: origin/birlesik12-3112 (e48b0fb10).
