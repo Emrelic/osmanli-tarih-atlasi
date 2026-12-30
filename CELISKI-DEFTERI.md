@@ -2497,3 +2497,15 @@ Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Te
 ## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
 
 Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonraki baskılarla Yunan devletinin parçası oldu · Gordon (1832), s. 350 ve 371: 1822'de donanmaya direnmeye hazırlandı, Yunan idaresinin valisi vardı · Finlay: Türk esirler adada öldürüldü. Harita fiilî idareyi izler: 1821 Mayıs'tan Yunanistan. AÇIK. Okunamayan: Kousouris ve Gekas, Historein (site bot denetimi koydu).
+
+## Ç-IBERYA2-3012 — Memlûk ve İberya gezisinin çelişkileri (30 Aralık 2026, gezi-iberya2-3012)
+
+- Adana'nın Memlûk/Ramazanoğlu geçişi: atlas 1352-02-18 · Akkuş Yiğit 2015 fetih için 1360. Atlas değişmedi, AÇIK.
+- m-624004 (Misis 1360): kumandan adı Begtemür ile Baydemir arasında değişiyor. AÇIK.
+- Sûr'un düşüşü 1291: atlas 14 Temmuz · Stevenson 1907: 19 Mayıs. AÇIK.
+- Barselona 1652: GEC «guerra dels Segadors» nisan der · atlas ve öteki okunan anlatı 13 Ekim. 13 Ekim kaldı.
+- Girona 1809: 10 ya da 11 Aralık; Badajoz 1811: 10 ya da 11 Mart. Oman'ın günü (11) yazıldı.
+- Montevideo'nun boşaltılması 1807: HMS Medusa defteri 8 Eylül · Roldán Oquendo'nun aktardığı bildirim 9 Eylül. 8 Eylül yazıldı.
+- Lleida 1707: Parnell (1888) şehir için 14-15 Ekim, iç kale için kasım · GEC şehir için 2 Kasım. 15 Ekim yazıldı.
+- Madrid 1706: Parnell giriş 27 Haziran, ilan 2 Temmuz · Morse Stephens 2 Temmuz. 2 Temmuz kaldı.
+- Cebelitarık 1462: 16 ya da 20 Ağustos; akademik gün okunmadı. AÇIK.

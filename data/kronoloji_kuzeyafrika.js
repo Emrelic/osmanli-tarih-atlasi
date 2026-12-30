@@ -134,10 +134,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Hafsî sultanının Fas üzerine yürümesiyle Merînîler fiilî bağımsızlığını kaybetti; hanedan artık bir Hafsî nüfuz alanına dönüştü. On yıllar süren taht kavgaları ve vezir saltanatları döneminin (Vattâsîler) zemini burada atıldı.",
   kaynak:"TDV `meriniler`: 812/1409'da Hafsî sultanının Fas üzerine yürüyüşü; Merînîler istiklâlini kaybetti" },
 
-{ taraflar: ["portekiz", "merini"], kimlik:"m-009297","toprak":true,  t:"1415-01-01", b:"Portekiz Sebte'yi işgal etti", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"Sebte (Ceuta)",
-  etiket:["toprak-kayip","konu-askeri"],
-  d:"Portekiz Kralı I. Jean, Sebte'yi işgal ederek Fas kıyısındaki ilk Avrupa kolonizasyon hamlesini başlattı — Portekiz'in Fas sahillerini adım adım ele geçireceği bir asrın ilk halkası ve Avrupa'nın deniz aşırı yayılma çağının erken işaretlerinden biri.",
-  kaynak:"TDV `meriniler`: \"818 (1415) yılında Sebte altın, köle ve baharat yolu ticaretini eline geçirmeyi hedefleyen Portekiz Kralı I. Jean tarafından işgal edildi.\"" },
+/* m-009297 mükerrer, silindi: m-009303 ile aynı olay (Sebte 21.8.1415) (30.12.2026) */
 
 { kimlik:"m-009791","toprak":true,  taraflar:["merini"], t:"1458-01-01", b:"Kasrüssagīr Portekizlilerin eline geçti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["toprak-kayip","konu-askeri"],

@@ -413,7 +413,7 @@ window.OLAYLAR_EK20 = [
   yer:"Tarsus",
   yer_id:"Tarsus",
   kisiler:"Seyfeddin Begtemür el-Hârizmî",
-  d:"Memlüklerin Halep valisi Seyfeddin Begtemür el-Hârizmî Tarsus'u fethetti; Ermeni hâkimiyetindeki Çukurova'nın batı kapısı Memlüklere geçti.",
+  d:"Memlüklerin Halep valisi Seyfeddin Begtemür el-Hârizmî Tarsus'u fethetti; Ermeni hâkimiyetindeki Çukurova'nın batı kapısı Memlüklere geçti. Aynı seferde Adana ve Misis de alındı.",
   ic_not_d:"TDV tarsus yalnız yıl verir (761/1360).",
   kaynak:"tarsus" },
 

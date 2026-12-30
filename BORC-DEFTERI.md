@@ -3780,3 +3780,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI3-3012-9: Larnaka (Tuzla) 1570-07-02 çıkarmasında Venedik görünür, Limasol geçer; çıkarma yerinin günü ayrı okunmadı.
 - [ ] B-GEZI-OSMANLI3-3012-11: Kareleri açılmamış günler: 1389-07-01, 1403-06-01, 1419-01-01, 1455-06-01, 1470-07-12, 1478-06-15, 1481-01-01, 1500-08-09, 1512-01-01, 1515-09-15, 1518-01-01, 1534-11-28, 1544-09-01, 1552-08-01, 1556-03-12, 1574-08-25, 1801-01-01, 1813-01-23, 1813-10-05, 1814-03-01, 1822-12-12; ayrıca 1595-10-23 – 1699-12-31 ve 1832-01-01 – 1849-05-01. 1700-01-01 – 1788-08-26 EMRELIC'te (dal gezi-osmanli4-3012).
 - [ ] B-GEZI-OSMANLI3-3012-10: Zile 1393-98, Necran ve Harc boşlukları beyanlıdır; kaynak bulunmadı.
+
+## gezi-iberya2 (30 Aralık 2026, dal gezi-iberya2-3012)
+
+- [ ] B-IBERYA2-1: 339 maddenin haritasına bakılmadı: ispanya 1567-04'ten sonrası (121), portekiz 152, granada 42, navarra 24. Sebep: yayın denemesi için Chrome durduruldu. Veri taraması yapıldı.
+- [ ] B-IBERYA2-2: Yarımada Savaşı'nda on yerin (Málaga, Jaén, Almería, Salamanca, Valladolid, Bilbao, Santander, Toledo, Coimbra, Faro) işgal uçları okunmadı; harita İspanyol/Portekiz gösterir.
+- [ ] B-IBERYA2-3: Nokta eksik: Saint-Jean-Pied-de-Port (Aşağı Navarra), Olivenza, Alcácer do Sal, Silves, Elvas.
+- [ ] B-IBERYA2-4: m-952001..m-952092 ile metni değişen on bir eski madde çeviri bekliyor.
+- [ ] B-IBERYA2-5: Denenip açılamayan kaynaklar: pares.mcu.es, dialnet, enciclopedia-aragonesa.com, academica-e.unavarra.es, revistes.iec.cat (bağlantı yok), dbe.rah.es (boş sayfa), anpuh.org.br (403). Okunmadı, "yok" değildir.
+- [ ] B-IBERYA2-6: Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşudan sonra yeniden bakılacak.
