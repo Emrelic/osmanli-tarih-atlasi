@@ -590,7 +590,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Hudayâr Han'ın ağır vergileri ve Rus baskısına boyun eğmesi, geniş bir halk ayaklanmasını tetikledi; isyan üç yıl sürecek bir çöküş sürecini başlattı ve sonunda Rusya'nın doğrudan müdahalesine (1876 ilhakı) zemin hazırladı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Schuyler c.2: 'Hokand'da 1873'te isyan çıktı, 1874'te yenilendi, 1875'te Rus işgaliyle sonuçlanan savaşa dönüştü'; Bosworth NID: 1292/1875 iç isyanın Rus ordusunu getirmesi (AH 1292 ≈ 1875-02-07..1876-01-27). Atlas 1873 başlangıç yılı Schuyler'le uyumlu. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
-{ taraflar: ["rusya", "hokand"], kimlik:"m-016088","toprak":true,  t:"1876-02-19",
+{ taraflar: ["rusya", "hokand"], kimlik:"m-016088","toprak":true,  t:"1876-03-02", ic_not:"Takvim: eski gün 19 Şubat 1876 Jülyendi; Gregoryen karşılığı 2 Mart 1876 (E. Schuyler, Turkistan, c. II, London 1876: ilhak 2 Mart 1876). GEZI-ORTAASYA-3012.",
   b:"Hokand Hanlığı ilhak edildi",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","son","toprak-kayip","hokand","konu-askeri","konu-siyasi"],

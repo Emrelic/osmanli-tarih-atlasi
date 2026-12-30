@@ -2318,7 +2318,7 @@ window.OLAY_TARAF = {
  "1851-09-17|Fort Laramie Antlaşması — Kuzey Ovalar'da sınırlar çizildi": ["abd","lakota"],
  "1852-01-01|Kıyı tüccarları Kazeh'e (Tabora) yerleşti": ["nyamvezi"],
  "1852-12-04|Ağvât'ın (Laghouat) düşüşü — Sahra kapısının açılması": ["cezayir-fransiz"],
- "1853-07-28|Ak-Meçit Kalesi Rus kuvvetlerince alındı — Hokand Hanlığı'nın Sirderya hattı çöktü": ["rusya","hokand"],
+ "1853-08-09|Ak-Meçit Kalesi Rus kuvvetlerince alındı — Hokand Hanlığı'nın Sirderya hattı çöktü": ["rusya","hokand"],
  "1857-07-11|Büyük Kabiliye'nin düşüşü — Lalla Fatma N'Sûmer'in esareti": ["cezayir-fransiz"],
  "1861-01-01|El-Hâc Ömer'in Fûlânîleri Cenne'yi aldı": ["tekrur","massina"],
  "1861-02-02|Fransa-Monako antlaşması: Monako, Menton (ve Roquebrune) üzerindeki haklarından 4 milyon frank karşılığı vazgeçti; Menton Fransa'ya geçti": ["fransa-cumhuriyet","monako"],

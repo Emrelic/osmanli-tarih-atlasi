@@ -621,7 +621,7 @@ window.KRONOLOJI_RUSYA = [
   kapsam_genis:true,
   d:"Binlerce genç narodnik (halkçı) aydın, köylüleri devrimci fikirlerle bilinçlendirmek amacıyla kırsala göç etti; hareket köylülerin ilgisizliği ve devlet baskısıyla büyük ölçüde başarısız oldu, ama Rus devrimci hareketinin sonraki, daha radikal (terörist) aşamalarına zemin hazırladı.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{ kimlik:"m-016087","toprak":true,  t:"1876-02-19", b:"Kokand Hanlığı ilhak edildi", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis",
+{ kimlik:"m-016087","toprak":true,  t:"1876-03-02", ic_not:"Takvim: eski gün 19 Şubat 1876 Jülyendi; Gregoryen karşılığı 2 Mart 1876 (E. Schuyler, Turkistan, c. II, London 1876: ilhak 2 Mart 1876). GEZI-ORTAASYA-3012.", b:"Kokand Hanlığı ilhak edildi", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak","konu-askeri"],
   yer_id:"Hokand",
   d:"Orta Asya'daki üç hanlıktan Kokand, isyanların ardından doğrudan ilhak edilerek Fergana vilayeti olarak Türkistan genel valiliğine bağlandı; Buhara ve Hive'den farklı olarak nominal bağımsızlığı bile ortadan kalktı.",

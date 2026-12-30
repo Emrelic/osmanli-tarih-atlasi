@@ -2148,3 +2148,39 @@ G. Antonius, The Arab Awakening (1938; okundu): Arap kuvvetleri 25 Ekim öğlede
 - Berber'in Mehdîlere geçişi: Gleichen 1905 s. 249 ve Wingate 1891 bir yerde 20 Mayıs 1884 · Gleichen'in Berber maddesi ve Wingate'in tanık anlatısı 26 Mayıs. Atlas 20 Mayıs'ta kaldı. AÇIK.
 - Ubeyyid'in teslimi: TDV 19 Ocak 1883 · Gleichen s. 246-247: 17 Ocak. TDV günü kaldı. AÇIK.
 - Bahreyn'in Umman'ca alınışı: Lorimer 1717 · öteki anlatılar 1718. Veri yazılmadı. AÇIK.
+
+## Ç-HAREZM-1511 — Safevî garnizonlarının Hârizm'den çıkışı ve Arabşahîler (30 Aralık 2026, gezi-orta-asya)
+
+UNESCO HCCA V, s. 65-66: 1511 · atlas (hive künyesi, TDV'ye dayanır): 1512. Hakem sonucu yok, atlas 1512'de kaldı, AÇIK.
+
+## Ç-SEMERKANT-1511 — Babür'ün Semerkant'a son girişi (30 Aralık 2026, gezi-orta-asya)
+
+Mirza Haydar, Tarikh-i-Rashidi, s. 246: Receb 917 ortası (8 Ekim 1511) · UNESCO HCCA V, s. 40: 1512. Çağdaş tanık seçildi (1511-10-08). İkinci bağımsız kaynak bu gezide okunmadı, AÇIK.
+
+## Ç-TASKENT-1809 — Hokand'ın Taşkent'i alışı (30 Aralık 2026, gezi-orta-asya)
+
+Çehoviç: 1808 · UNESCO HCCA VI: 1809 · Bartol'd: 1810'dan az önce. Atlas 1809'da kaldı, AÇIK.
+
+## Ç-TURKISTAN-OSSC-1924 — Türkistan ÖSSC'nin sonu (30 Aralık 2026, gezi-orta-asya)
+
+TDV «Türkistan»: 16 Eylül 1924 (karar) · UNESCO HCCA VI, s. 176, 313: onay 14 ve 27 Ekim 1924. Atlas TDV gününde kaldı, AÇIK.
+
+## Ç-DURRANI-1747 — Ahmed Şah'ın tahta çıkışı (30 Aralık 2026, gezi-orta-asya)
+
+Atlas künyesi (TDV'ye dayanır): Ekim 1747 · UNESCO HCCA V, s. 289: Temmuz 1747. Atlas değişmedi, AÇIK.
+
+## Ç-ALAS-1917 — Alaş özerkliğinin ilan günü (30 Aralık 2026, gezi-orta-asya)
+
+UNESCO HCCA VI, s. 161, 249: kurultay 5-13 Aralık 1917 (eski takvim) · e-history.kz: 5-12 Aralık. İki madde de 26 Aralık 1917'de (13 Aralık eski takvim), ilanın kendi günü iki kaynakta da yok, AÇIK.
+
+## Ç-DARVAZ-1878 — Buhara'nın Darvaz'ı alışı (30 Aralık 2026, gezi-orta-asya)
+
+Iranica «DARVĀZ» (atlasın eski kaydındaki alıntı, bu oturumda okunmadı): 1290/1873 · UNESCO HCCA V, s. 231-232: 1877-1878 kışı, ilhak 1878. Atlas 1878'e alındı (kayıt ve m-945037), Iranica yeniden okununca kesinleşir, AÇIK.
+
+## Ç-BELH-1841 — Belh'in Afganlara dönüşü (30 Aralık 2026, gezi-orta-asya)
+
+TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanistan and Nepal (1908), s. 83, 85: 1850 · UNESCO HCCA V, s. 60: 1851. İki kaynak TDV'ye karşı ama aynı yılı vermiyor; atlas 1841'de kaldı, AÇIK.
+
+## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
+
+Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.

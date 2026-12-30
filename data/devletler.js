@@ -5529,14 +5529,14 @@ window.DEVLETLER = [
   ]
 },
 { id:"hokand", ad:"Hokand Hanlığı", tur:"hanlik", bolge:"orta-asya",
-  f:"1710-01-01", t:"1876-02-19", baskent:"Hokand",
+  f:"1710-01-01", t:"1876-03-02", baskent:"Hokand",
   ozet:"Fergana'da Ming boyundan Şahruh'un kurduğu hanlık; Âlim Han ve Muhammed Ali Han dönemlerinde genişledi, Rus istilasıyla Fergana vilayetine dönüştürüldü. (kaynak: TDV, madde: hokand-hanligi)",
   kaynak:"hokand-hanligi",
   kronoloji:[
     { kimlik:"m-026020", odak_yer:["Hokand"], t:"1710-01-01", tur:"kurulus", b:"Ming boyundan Şahruh, Hokand'ı başkent yaparak hanlığını kurdu" },
     { kimlik:"m-026867", odak_yer:["Taşkent"], t:"1808-01-01", tur:"toprak-kazanc", b:"Âlim Han, Taşkent'i alarak hanlığı genişletti" },
     { kimlik:"m-027902", odak_yer:["Hokand"], t:"1868-01-01", tur:"antlasma", b:"Hudayâr Han, Rusya ile antlaşma imzalayıp toprak kaybetti" },
-    { kimlik:"m-028074", odak_yer:["Hokand"], t:"1876-02-19", tur:"son", b:"Rusya hanlığı tamamen ilhak edip Fergana vilayeti yaptı" }
+    { kimlik:"m-028074", odak_yer:["Hokand"], t:"1876-03-02", tur:"son", b:"Rusya hanlığı tamamen ilhak edip Fergana vilayeti yaptı", ic_not:"Takvim: eski gün 19 Şubat 1876 Jülyendi; Gregoryen karşılığı 2 Mart 1876 (E. Schuyler, Turkistan, c. II, London 1876: ilhak 2 Mart 1876). GEZI-ORTAASYA-3012." }
   ]
 },
 { id:"kazak-hanligi", ad:"Kazak Hanlığı", tur:"hanlik", bolge:"orta-asya",
@@ -9779,7 +9779,7 @@ window.DEVLETLER = [
     { kimlik:"m-029255", odak_yer:["Buhara"], t:"1921-01-01", tur:"ic-savas", b:"1921 sonunda Enver Paşa Doğu Buhara'da Sovyet karşıtı Basmacı hareketinin başına geçti.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yalnız yıl sonu biliniyor, gün yok)", kaynak:"Bukharan People's Soviet Republic, Vikipedi (Sonyel 1990, Middle Eastern Studies dipnotuyla) (https://en.wikipedia.org/wiki/Bukharan_People%27s_Soviet_Republic); FOTW (https://crwflags.com/fotw/FLAGS/su-bu.html)" },
     { kimlik:"m-029294", odak_yer:["Buhara"], t:"1921-09-23", tur:"siyaset", b:"II. Tüm-Buhara Halk Temsilcileri Kurultayı cumhuriyetin anayasasını kabul etti.", kaynak:"Constitution of the Bukhara People's Soviet Republic, 23 Eylül 1921 (https://soviethistory.msu.edu/1921/muslim-east/muslim-east-texts/constitution-of-the-bukhara-peoples-soviet-republic/)" },
     { kimlik:"m-029339", odak_yer:["Buhara"], t:"1922-08-04", tur:"savas", b:"Enver Paşa Doğu Buhara'da Kızıl Ordu ile çatışmada öldü; Basmacı ayaklanması çöktü.", kaynak:"Enver Pasha's Rebellion, Vikipedi (https://en.wikipedia.org/wiki/Enver_Pasha%27s_Rebellion); FOTW (https://crwflags.com/FOTW/FLAGS/su_cak.html); Belleten makalesi (https://belleten.gov.tr/eng/full-text/496/tur)" },
-    { kimlik:"m-029374", odak_yer:["Buhara"], t:"1924-01-01", tur:"son", b:"Hükümet lağvedildi, Buhara topraklarının çoğu yeni Özbek SSC'ye katıldı.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynak Ekim 1924 diyor, gün yok; ay-1 yazılmadı, yıl başı konuldu)", kaynak:"https://islamansiklopedisi.org.tr/buhara (gövde okundu: «Ekim 1924'te hükümet lağvedilip»)" },
+    { kimlik:"m-029374", odak_yer:["Buhara"], t:"1924-10-27", tur:"son", b:"Hükümet lağvedildi, Buhara topraklarının çoğu yeni Özbek SSC'ye katıldı.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynak Ekim 1924 diyor, gün yok; ay-1 yazılmadı, yıl başı konuldu)", kaynak:"TDV İslâm Ansiklopedisi, «Buhara» (Ekim 1924) ; History of Civilizations of Central Asia, Vol. VI (UNESCO, Paris 2005), s.176: SSCB Merkez Yürütme Komitesi millî sınırlandırmayı 27 Ekim 1924’te onayladı", ic_not:"GEZI-ORTAASYA-3012: yıl başı (1924-01-01) idi, haritanın kırılma gününe (27 Ekim) alındı." },
     { kimlik:"m-029388", odak_yer:["Buhara"], t:"1924-09-19", tur:"siyaset", b:"V. Tüm-Buhara Sovyetler Kongresi cumhuriyeti Buhara Sosyalist Sovyet Cumhuriyeti'ne dönüştürmeye ve millî sınırlandırmaya karar verdi.", kaynak:"Buhara Üniversitesi müzesi sayfası (https://buxdu.uz/en/166-museum/8153/8153-i-hall-6-exposure-republic-of-bukhara-peoples-soviets/); Vikipedi (https://en.wikipedia.org/wiki/Bukharan_People%27s_Soviet_Republic)" }
   ] },
 { id:"rif-cumhuriyeti", ad:"Rif Cumhuriyeti (Abdülkerim el-Hattâbî)", bolge:"kuzey-afrika", f:"1921-09-19", t:"1926-05-25",
