@@ -169,3 +169,18 @@ Güney Amerika kutusunun kuzey kenarı 8°K'den 12°K'ye alındı (Venezuela iç
 **Kırıntı (`MOTOR_KIRINTI`):** dokuz yapay sınama geçti; 1453, 1657, 1850, 1914 ve 2000 kesitlerinde toprağını yitiren yerleşim 0, boş kalan en çok 0,2 km². Kesitler Koşu 1228'indir; motorun içinde koşulmadı.
 
 **Dolgu yayı (`MOTOR_DOLGU_YAY=8`):** bu ucun kutu gövdeleriyle, izgara ve duvar olmadan. 80 km'den uzun düz serbest kenar Anadolu 1080'de 4 → 0, Ortadoğu 1600'de 13 → 0 (en uzunu 198 → 63 km). Dolgu alanı Anadolu'da 271.974 → 274.208, Ortadoğu'da 140.479 → 138.531 km². 40-80 km arası kenar sayısı artar (Ortadoğu 8 → 58), çünkü uzun kirişler bölünür.
+
+## 8. Hakemin iki bulgusu: veri mi, bayrak mı (30.12.2026, akşam)
+
+Kutu sınaması bayraklarla ve bayraksız yapıldı (`eff8cddf3` verisi).
+
+**Kudüs-Han Yunus, 1571 ve 1799: veri sorunuydu, kapandı.** Kudüs, Hebron, Gazze, Han Yunus, Birüssebi ve Askalan bayraksız da Osmanlı boyanıyor; boşluğu Birüssebi'nin kuruluş yılı (`kur` 1900) kapatmıştı. Bayrak yalnız güneydeki ve doğudaki boşluğu dolduruyor (15.723 → 0 km²). Koşu 1228'den sonraki ilk tam koşuda görünür.
+
+**Mohaç'ın kuzeyi, 1527: veri boşluğu, açık.** Bayrak etkisiz. Kalocsa (1527-01-01..1541-08-29), Segedin (1527..1530) ve Şimontorna (1527..1544-09-01) `__BOSLUK__`; Osmanlı dolgusu Mohaç'tan bu boşluğa taşıyor.
+
+- **Deneme (yalnız kopyada):** Kalocsa ve Segedin Zapolya'ya, Mohaç 1541'e dek Habsburg'a yazılınca Baja, Kalocsa ve Segedin Doğu Macar krallığının oluyor; düz Osmanlı kenarı büyük ölçüde kayboluyor.
+- **Veri yazılmadı.** Bánlaky, *A magyar nemzet hadtörténelme* XIII taraması 1527-41'de Kalocsa ve Şimontorna'nın hangi krala bağlı olduğunu açıkça söylemiyor. Segedin için: Şubat 1527'de Černojević'in elinde; 25 Temmuz 1527 yenilgisinden sonra şehir onu içeri almadı.
+- **Mohaç'ın `d: 1526-09-01` günü şüpheli:** Bánlaky'de Süleyman 1529'da orada Kral János'la buluşup yoluna devam eder; Mohaç sancakbeyi Kasım ilk kez 1543'te, Peçuy'u alırken geçer.
+- Borç: B-MOH-1, B-MOH-2.
+
+**Worms** bu dalda hâlâ boş; `birlesik9-3012`de Treccani ile dolu. O uç alınınca 1816-07-12 sonrası `hessen-darmstadt` künyesine bağlanabilir.
