@@ -1973,12 +1973,6 @@ window.KRONOLOJI_INGILTERE = [
   onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","iskocya","konu-askeri"],
   yer_id:"",
   d:"Liddesdale Lordu William Douglas, Edinburgh Kalesi'ni İngilizlerden geri aldı; İngiliz işgali altındaki İskoçya'nın merkezi yeniden İskoç eline geçti.",
-  kaynak:"Wikipedia 'Edinburgh Castle' (1341) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" },
-
-{ kimlik:"m-012544","toprak":true,  t:"1652-02-14", ic_not_takvim:"GREGORYEN 14 Şubat 1652 (Jülyen 4 Şubat; archontology.org 'Scotland and the Commonwealth': 'proclaimed ... at the Mercat Cross in Edinburgh on 4/14 Feb 1652'; CLAUDE.md Takvim; KASA SALI kuyruğu L2-227, KASA PAZAR 4 Kasım 2026)", b:"Birlik Teklifi (Tender of Union) Edinburgh'da ilan edildi — İskoçya Cromwell'in Commonwealth'ine katıldı", tur:"siyaset",
-  onem:3, dunya:1, kapsam:"dis", etiket:["siyaset","iskocya","ingiltere","konu-siyaset"],
-  yer_id:"",
-  d:"Dunbar ve Worcester'den sonra İskoçya askerî olarak boyun eğdi; Tender of Union Edinburgh mercat cross'ta ilan edildi. Birleşme ordonansı 12 Nisan 1654'te çıktı, 1660'a dek İskoçya İngiliz Commonwealth'inin parçası sayıldı.",
-  kaynak:"Wikipedia 'Scotland under the Commonwealth' https://en.wikipedia.org/wiki/Scotland_under_the_Commonwealth — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189] }
+  kaynak:"Wikipedia 'Edinburgh Castle' (1341) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" }
 
 ];
