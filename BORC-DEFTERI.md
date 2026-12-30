@@ -4042,3 +4042,16 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-DUZELT-MORA-3112-6: Yergöğü 853 H (1449): iki dilim ucu, m-009658 ve m-009680 1449-02-24'e taşındı (30.12.2026). G4-A6A-Y7'nin 1450-01-01 seçimi hicrî yılın içinde ama kaynağın mîlâdî yılının dışındaydı.
 - [ ] B-DUZELT-MORA-3112-7: 1458-1460'ta Patras, Vostitsa ve Kalavrita Osmanlı, bölge merkezi Mora (Tripoliçe) hâlâ despotluktur; bölge (kd:) sınırı ülke sınırını aşıyor olabilir, ölçülmedi.
 - [ ] B-DUZELT-MORA-3112-8: TDV yergogu'nun 1420'de alındığını yazdığı sağ kıyıdaki Orşova, Fethülislâm (Kladovo) olabilir; Kladovo'nun 1420 dolayındaki sahibi bu kaynakla sınanmadı.
+
+## Rusya 1480-1914 gezisi düzeltmesi (duzelt-rus-3112, 30.12.2026)
+- [ ] B-DUZELT-RUS-3112-1: Aynı olayın ikinci maddesi (silinmedi, karar mükerrer taramasında): Ugra m-024757/m-010091 · Vedroşa m-038656 ve ikizi · Pskov 1510 (3) · Ryazan 1521 (3) · çar ilanı 1547 (2) · Selenginsk m-943204 · Semipalatinsk m-013273 · Ust-Kamenogorsk m-013297 · imparatorluk m-013323 · Yekaterinburg m-013344/m-013358 · Küçük Kaynarca (3) · Zaporojye Seçi m-013912/m-013914 · Bükreş m-026942 · Edirne m-027230 · Alaska m-015889 · Kulca m-015969 · Hokand m-016088 · 93 Harbi m-028081.
+- [ ] B-DUZELT-RUS-3112-2: Orşa Savaşı m-038676 hâlâ 1514-01-01. VLE (orsos-musis) arama özetinde 8 Eylül 1514 görünüyor ama sayfa 403 verdi (okunmadı); okunan iki Litvanya akademik sayfası (Čiurinskas 2015, Saganoviç 2011) gün vermiyor.
+- [ ] B-DUZELT-RUS-3112-3: Sohum'da 1854-1856 Osmanlı varlığı haritada yok: giriş Mayıs 1854 (TDV), çıkış günü bulunamadı. Aday kaynak: Badem, The Ottoman Crimean War (Brill, OAPEN açık erişim); 30.12.2026'da sunucu 503 verdi, okunmadı.
+- [ ] B-DUZELT-RUS-3112-4: Tebriz, Hoy, Merend, Erdebil ve Urmiye'nin 1828 tahliye günleri okunmadı; işgal bitişi Türkmençay günüyle beyanlı. Selmâs ve Merâga'nın işgali Monteith s. 150'de anılıyor, gün verilmediği için yazılmadı.
+- [ ] B-DUZELT-RUS-3112-5: Hîve 1873: Amu Derya'nın sağ kıyısı 24 Ağustos'ta Rusya'ya geçti; haritada Hîve gövdesi nehrin doğusunda sürüyor. Sağ kıyıda yerleşim noktası (Petro-Aleksandrovsk/Türtkül, Nukus) yok, nokta eklenmeli.
+- [ ] B-DUZELT-RUS-3112-6: Rusya içinde boyasız alanlar (Orta Sibirya, Amur kuzeyi 1858, Ussuri 1860, Üstyurt-Karaboğaz, Altay-Kobdo, Tuva 1914): yerleşim noktası eksiği ya da motorun dolgu sınırı; veriyle düzeltilmedi, ölçülmedi.
+- [ ] B-DUZELT-RUS-3112-7: Svaneti: TDV 1856 birleşme (m-015600), kayıt 1858'de bitiyor; iki tarih arasında hakem kaynağı aranmadı. Abhazya Prensliği'nin 1810-1864 Rus himayesi künyeye yazılmadı (gün ve kaynak sınanmadı).
+- [ ] B-DUZELT-RUS-3112-8: Bakü-Batum boru hattı m-016591 TDV'ye göre 1900; başka kaynaklar tamamlanışı 1906-1907 verir denildi, okunmadı.
+- [ ] B-DUZELT-RUS-3112-9: "Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir" cümlesi gezgin maddelerinde duruyor, gezi karelerinde çizgi görünmedi; çizginin nasıl açıldığı js'te ölçülmedi.
+- [ ] B-DUZELT-RUS-3112-10: 73 şüpheli satırdan yalnız 1700 sonrası Osmanlı/Kafkas değenler (13) gözden geçirildi; ötekiler incelenmedi. Verhoyansk, Perm 1723, Kalmuk 1741, Aigun sonrası m-015637 günleri de incelenmedi.
+- [ ] B-DUZELT-RUS-3112-11: Çeviri isteyen maddeler (29 dil): m-013358, m-011326, m-011690, m-012279.
