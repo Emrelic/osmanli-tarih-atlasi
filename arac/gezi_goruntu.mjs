@@ -36,7 +36,7 @@ const kapat = async () => {
 const bitir = async kod => { await kapat(); process.exit(kod); };
 const ac = async () => {
   const port = 9400 + (process.pid + nesil++) % 500, prof = mkdtempSync(join(tmpdir(), "gezi-"));
-  const ch = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, "--no-first-run", "--mute-audio", "--enable-gpu",
+  const ch = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, "--no-first-run", "--mute-audio", "--enable-gpu", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding",
     ...(process.platform === "darwin" ? ["--use-angle=metal"] : []), "about:blank"], { stdio: "ignore" });
   tarayici = { ch, prof };
   let ws;
@@ -48,6 +48,8 @@ const ac = async () => {
   c = (method, params = {}) => new Promise(r => { const n = ++id; bek.set(n, r); s.send(JSON.stringify({ id: n, method, params })); });
   js = async e => { const r = await c("Runtime.evaluate", { expression: e, returnByValue: true, awaitPromise: true }); return r?.exceptionDetails ? "HATA " + (r.exceptionDetails.exception?.description || "").slice(0, 160) : r?.result?.value; };
   await c("Page.enable"); await c("Runtime.enable");
+  // Ekran kapanınca/kilitlenince macOS sayfayı "hidden" yapar ve harita hiç yüklenmez (30.12.2026): sayfa görünür tutulur.
+  await c("Page.bringToFront"); await c("Emulation.setFocusEmulationEnabled", { enabled: true });
   await c("Emulation.setDeviceMetricsOverride", { width: 1200, height: 760, deviceScaleFactor: 1, mobile: false });
   await c("Page.navigate", { url: SITE });
   // Başka devlette ODAK_AYARLA da beklenir: yavaş makinede (LAB, 30.12) harita hazır olup app.js'in sonu yetişmeyince bütün maddeler HATA verdi.
