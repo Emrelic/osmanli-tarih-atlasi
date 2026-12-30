@@ -36,28 +36,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Britanya Kraliyet Meclisi'nin kararıyla, Kuzey Amerika'nın kuzeyindeki bütün adalar ve hakları Kanada Dominyonu'na devredildi. Karar, 1870'te Rupert's Land'in devrini tamamlayan son adımdı ve Kanada'nın bugünkü kuzey sınırlarını kâğıt üzerinde kurdu. Devir, o topraklarda yaşayan İnuit topluluklarına danışılmadan yapıldı ve fiilî idare on yıllarca kurulmadı.", "ic_not_d": "Bu gün, atlasta otuz üç İnuit yerleşiminin bağlı olduğu kimliğin değiştiği gündür. TDV bu coğrafyayı kapsamamaktadır; Historical Atlas of Canada (University of Toronto Press) esas alındı."
   },
 
-  { kimlik:"m-015912","toprak":true,  onem:3, bolge_onem:2, puan_s:"v2", tur:"antlasma","bolge": 1, 
-    "t": "1868-07-03",
-    "k": "antlasma",
-    "etiket": [
-      "antlasma",
-      "toprak-kayip",
-      "konu-askeri",
-      "konu-diplomasi"
-    ],
-    "b": "Fort Bridger Antlaşması — Wind River Rezervasyonu kuruldu",
-    "gun": "3 Temmuz 1868",
-    "yer": "Fort Bridger, Wyoming",
-    "yer_id": "Fort Washakie (Wind River)",
-    "kisiler": "Şef Washakie, ABD Barış Komisyonu",
-    "kapsam": "dis",
-    "dunya": 2,
-    "duygu": [
-      "🤝"
-    ],
-    "kaynak": "WyoHistory.org (Wyoming State Historical Society), 'Coming to Wind River: The Eastern Shoshone Treaties of 1863 and 1868', 23.05.2018, https://www.wyohistory.org/encyclopedia/coming-wind-river-eastern-shoshone-treaties-1863-and-1868 — 'On July 3, 1868, leaders of Bannock and Eastern Shoshone bands signed a treaty'; 'A reservation would be created in the Wind River Valley'. Resmî metin: 15 Stat. 673-674 (govinfo.gov; PDF okunamadı). Okuma 24.11.2026. Handbook of North American Indians c.11 okunmadı. Tek bölgesel akademik kaynak; ikinci bağımsız teyit yok.",
-    "d": "Doğu Şoşonileri ile Bannockların ABD ile imzaladığı antlaşma, Washakie önderliğindeki Şoşonilere Wind River havzasında bir rezervasyon tanıdı. Şoşoniler, ovalarda ABD'ye karşı savaşan öteki halkların aksine ittifak yolunu seçmiş ve yurtlarının bir bölümünü bu sayede elde tutmuştu. Antlaşma, Büyük Havza'nın kuzey kesimindeki Şoşoni topraklarının hukukî statüsünü belirledi.", "ic_not_d": "TDV bu coğrafyayı kapsamamaktadır; Handbook of North American Indians c.11 (Smithsonian) esas alındı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: WyoHistory + birincil metin (15 Stat. 673/674; başlangıç sayfası kaynakta 673-674 olarak değişiyor). Gün 1868-07-03. Uyarı: 1863 Fort Bridger antlaşmasıyla karıştırılmamalı. Konvansiyon: antlaşma imza günü. [k2: Kappler, Indian Affairs: Laws and Treaties, 15 Stat. 673-674 (govinfo.gov/link/statute/15/674): 'made the third Day of July, 1868, at Fort Bridger', onay 26 Şubat 1869; Wyoming State Parks/Fort Bridger anma kayıtları (arama özeti)]"
-  },
+  {"kimlik":"m-015912","toprak":true,"onem":3,"bolge_onem":2,"puan_s":"v2","tur":"antlasma","bolge":1,"t":"1868-07-03","k":"antlasma","etiket":["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],"b":"Fort Bridger Antlaşması — Wind River Rezervasyonu kuruldu","gun":"3 Temmuz 1868","yer":"Fort Bridger, Wyoming; Camas Ovası (Kuzey Şoşoni)","yer_id":"Fort Washakie (Wind River)","kisiler":"Şef Washakie, ABD Barış Komisyonu","kapsam":"dis","dunya":2,"duygu":["🤝"],"kaynak":"WyoHistory.org (Wyoming State Historical Society), 'Coming to Wind River: The Eastern Shoshone Treaties of 1863 and 1868', 23.05.2018, https://www.wyohistory.org/encyclopedia/coming-wind-river-eastern-shoshone-treaties-1863-and-1868 — 'On July 3, 1868, leaders of Bannock and Eastern Shoshone bands signed a treaty'; 'A reservation would be created in the Wind River Valley'. Resmî metin: 15 Stat. 673-674 (govinfo.gov; PDF okunamadı). Okuma 24.11.2026. Handbook of North American Indians c.11 okunmadı. Tek bölgesel akademik kaynak; ikinci bağımsız teyit yok. · Antlaşma metni (Kappler; treaties.okstate.edu, okundu): 2. madde «will and do hereby relinquish all title, claims, or rights in and to any portion of the territory of the United States»; «Kansas Prairie» (Camas Ovası) metinde geçer · MADDESIZ 30.12.2026","d":"Doğu Şoşonileri ile Bannockların ABD ile imzaladığı antlaşma, Washakie önderliğindeki Şoşonilere Wind River havzasında bir rezervasyon tanıdı. Şoşoniler, ovalarda ABD'ye karşı savaşan öteki halkların aksine ittifak yolunu seçmiş ve yurtlarının bir bölümünü bu sayede elde tutmuştu. Antlaşma, Büyük Havza'nın kuzey kesimindeki Şoşoni topraklarının hukukî statüsünü belirledi.","ic_not_d":"TDV bu coğrafyayı kapsamamaktadır; Handbook of North American Indians c.11 (Smithsonian) esas alındı.","ic_not":"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: WyoHistory + birincil metin (15 Stat. 673/674; başlangıç sayfası kaynakta 673-674 olarak değişiyor). Gün 1868-07-03. Uyarı: 1863 Fort Bridger antlaşmasıyla karıştırılmamalı. Konvansiyon: antlaşma imza günü. [k2: Kappler, Indian Affairs: Laws and Treaties, 15 Stat. 673-674 (govinfo.gov/link/statute/15/674): 'made the third Day of July, 1868, at Fort Bridger', onay 26 Şubat 1869; Wyoming State Parks/Fort Bridger anma kayıtları (arama özeti)]"},
 
   { kimlik:"m-010961", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-010959 «İlk genel vali Antonio de Mendoza atanıp Yeni İspanya resmen kuruldu» — devletler.js “yeni-ispanya” künye kronolojisi (kaynak: amerika)", "taraflar": ["yeni-ispanya"],"toprak":true,  onem:5, bolge_onem:4, puan_s:"v2","bolge": 1, 
     "t": "1535-04-17",

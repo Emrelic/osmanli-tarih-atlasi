@@ -1961,12 +1961,6 @@ window.KRONOLOJI_INGILTERE = [
   onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","iskocya","ingiltere","konu-askeri"],
   yer_id:"",
   d:"İkinci Bağımsızlık Savaşı'nda III. Edward'ın kuvvetleri Edinburgh Kalesi'ni yeniden işgal edip tahkim etti.",
-  kaynak:"Wikipedia 'Edinburgh Castle' (1335) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" },
-
-{ kimlik:"m-008317","toprak":true,  t:"1341-01-01", b:"William Douglas Edinburgh Kalesi'ni İngilizlerden geri aldı", tur:"toprak-kazanc",
-  onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","iskocya","konu-askeri"],
-  yer_id:"",
-  d:"Liddesdale Lordu William Douglas, Edinburgh Kalesi'ni İngilizlerden geri aldı; İngiliz işgali altındaki İskoçya'nın merkezi yeniden İskoç eline geçti.",
-  kaynak:"Wikipedia 'Edinburgh Castle' (1341) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" }
+  kaynak:"Wikipedia 'Edinburgh Castle' (1335) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.953,-3.189], ic_not_t:"ay/gün kaynakta yok; yıl hassasiyeti" }
 
 ];

@@ -85,12 +85,6 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"...on the 25th of November 1820 concluded at Truxillo an armistice of six months, probably in the hope that the Spaniards would come to terms...\"",
   ic_not:"Tek kaynak (EB1911), gün ve süre cümlede okundu; 'Morillo'nun karşı taraf olduğu' EB cümlesinde adıyla bu pasajda okunmadı, bu yüzden başlıktaki 'Morillo' yargısı Trujillo mütarekesinin bilinen tarafıdır (bağımsız teyit okunmadı). Trujillo yerleşimi Venezuela'dakiyle atlasta tanımlı olmadığından yer_id boş." },
 
-{ taraflar: ["gran-kolombiya", "ispanya"], kimlik:"m-038992","toprak":true,  t:"1821-06-29", b:"Bolívar Carabobo zaferinin ardından Caracas'a girdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
-  etiket:["bagimsizlik","bolivar","venezuela"],
-  yer_id:"Caracas (Santiago de León de Caracas)",
-  d:"24 Haziran 1821'deki Carabobo Muharebesi'nin ardından Bolívar 29 Haziran 1821'de Caracas'a girdi; yıl sonuna kadar yalnız Puerto Cabello dışında İspanyollar Venezuela eyaletinin her yerinden sürüldü. Carabobo savaşı bu bölgede savaşı fiilen bitirmiş sayılır.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"The battle of Carabobo may be considered as having put an end to the war in Venezuela. On the 29th of June 1821 Bolivar entered Caracas, and by the close of the year the Spaniards were driven from every part of the province except Puerto Cabello.\"",
-  ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Carabobo gününü (24 Haziran 1821) atlas zaten taşır; bu madde onun gün-hassas devamıdır." },
 
 { "taraflar": ["peru-cumhuriyeti"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: peru-cumhuriyeti (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038998","toprak":false,  t:"1822-09-20", b:"San Martín Peru'daki Koruyucu yetkilerinden çekildi, ilk Peru Kongresi egemen güç oldu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["bagimsizlik","san-martin","peru"],
