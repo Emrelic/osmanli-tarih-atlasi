@@ -30550,7 +30550,7 @@ window.DEVLETLER = [
     }
   ] },
 { id:"ispanyol-oran-2", ad:"İspanyol Oran (II. dönem)", tur:"somurge", bolge:"kuzey-afrika", boya_gerekli:true,
-  f:"1732-01-01", t:"1792-09-12", kesinlik:{ f:"yil" }, baskent:"Oran (Vehrân)",
+  f:"1732-01-01", t:"1792-02-12", kesinlik:{ f:"yil" }, baskent:"Oran (Vehrân)", ic_not_t:"eski t 1792-09-12 (TDV'ye atfen); harita kırılması ve m-014183 ile aynı güne alındı. I. Terki-Hassaine, «Oran au XVIIIe siècle: du désarroi à la clairvoyance politique de l'Espagne», Insaniyat 23-24 (2004), okundu: «Comme c'était convenu le 12 février 1792, Oran et Mers-el-Kébir furent évacués par les troupes espagnoles» (DUZELT-IBERYA-3112)",
   ozet:"İspanya 1732'de Oran'ı yeniden aldı; 1792'de Cezayir Dayılığı'na bırakıldı (1708-1732 arası Osmanlı/Cezayir idaresi).",
   kaynak:"TDV İslâm Ansiklopedisi, VEHRÂN, https://islamansiklopedisi.org.tr/vehran (1732 dönüş; son çıkış 12 Eylül 1792)",
   ic_not_f:"29 Ekim 2026 (DENETIM-MAGRIB): [yalnız yıl teyitli; gün teyitsiz] 1732 dönüşü TDV'de yıl düzeyinde. boya_gerekli (denetim/BOYA-magrib-1029.tsv); s:/d: dönemi yazılmadı.",
