@@ -2200,3 +2200,15 @@ Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen i�
 ## Ç-IZNIK-1920 — İznik’in ilk Yunan işgalinden kurtuluş günü (30 Aralık 2026, ISTANBUL-1922-3012)
 
 Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch05 s. 332 metni: 30 Eylül 1920 · aynı sayfanın dipnotu («Harp Mıntıkaları…» adlı eserden, okunmadı): 6 Ekim. Atlas 30.09.1920. AÇIK.
+
+## Ç-ADANA-1918 — Adana’nın Fransız işgali günü (30.12.2026, KASA3-3012)
+
+N. Günay, TÜBA Yerel Tarih ch09 (10.53478/TUBA.978-625-8352-66-5.ch09): 21 Aralık 1918 · atlas (TDV `adana` diye kayıtlı, bu turda okunmadı): 24 Aralık. İkinci bağımsız okunmuş kaynak yok; atlas günü KALDI (AÇIK).
+
+## Ç-ANTEP-1919 — Antep’te Fransız devralma günü (30.12.2026, KASA3-3012)
+
+M. Can, TÜBA ch05: 25 Ekim (ilk subaylar), 29 Ekim (süvari), 1 Kasım (resmî devir) · DergiPark article-file 3795574, 4316440, 4531606: 5 Kasım 1919. Atlas 05.11.1919 KALDI. (AÇIK)
+
+## Ç-KILIS-1921 — Kilis’ten Fransız çekilişi (30.12.2026, KASA3-3012)
+
+M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turda okunmadı): 23 Aralık. İkinci bağımsız okunmuş kaynak yok; atlas günü KALDI (AÇIK).
