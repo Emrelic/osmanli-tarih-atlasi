@@ -2010,3 +2010,11 @@ NPS Appomattox ("Surrender Events After Appomattox") ve Dickinson College House 
 ## Ç-AMDZ-3012-2 (30.12.2026, amerika-duzelt) — Mexico City'de Fransız işgalinin başı — KAPALI
 
 García Bahena (UNAM tezi, 2018): öncü birlik 5 Haziran, Forey'in girişi ve işgalin başı 10 Haziran 1863. UNAM IIH DJM018: Bazaine 7 Haziran, Forey iki gün sonra. Karar 1863-06-10: tez konunun özel çalışmasıdır ve m-015786 ile aynı gündür.
+
+## Ç-VIKI-3012-1 (30.12.2026, viki-osmanli) — Andrusovo Ateşkesi günü — AÇIK
+
+Atlas 1667-01-30 (yer_yama/kronoloji_rusya). Internet Encyclopedia of Ukraine "Andrusovo, Treaty of" (1984): "signed 13 January 1667" (takvim belirtilmiyor; Jülyen ise Gregoryen 23 Ocak). Treccani "Polonia": yalnız 1667. İki bağımsız kaynak yok; gün değiştirilmedi.
+
+## Ç-VIKI-3012-2 (30.12.2026, viki-osmanli) — Lombardiya-Venedik Krallığı'nın kuruluş günü — AÇIK
+
+m-027024: 1815-06-09. Treccani (Dizionario di Storia 2010 ve "Lombardo-Veneto, Regno"): krallık 7 Nisan 1815'te kuruldu. 9 Haziran Viyana Nihai Senedi günü olabilir (okunan kaynakta teyit edilmedi). Madde değiştirilmedi.

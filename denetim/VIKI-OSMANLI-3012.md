@@ -160,3 +160,18 @@ Kaynak liste: `denetim/VIKI-TEK-KAYNAK-3012.md` (3148 alan). Ayrım betikle yap�
 - sehir_tarihce_osm.js | Sidi Bel Abbès  | 1843-01-01
 - sehir_tarihce_osm.js | Skikda  | 1838-01-01 | Mareşal Valée Rusicade harabesini Araplardan satın aldı; Philippeville kuruldu
 - sehir_tarihce_osm.js | Zagazig  | 1829-01-01 | Pamuk ziraatinin doğu deltaya yayılmasıyla bugünkü Zekâzîk şehri doğdu; sonra Bi
+
+## Not: yer_yama.js
+Bu dosyadaki 11 kayıtta Vikipedi/Britannica `eksik_nokta.kaynak` alanıdır (koordinat/mahal dayanağı), madde gününün kaynağı değildir; gün araştırmasına alınmadı.
+
+## İlk 25'in akademik teyit sonucu (30.12.2026)
+
+Doğrulanan 14 (kaynak alanı değişti, gün aynı): m-028100, m-028759, m-028758, m-028264, m-028263, m-028786, m-029218, m-027712, m-027868, m-029053, m-039113, m-039126, m-024191, Astara 1925-10-31 (yalnız bitiş günü).
+
+Çelişen 1: m-027307 Kütahya 1833-05-04 (Britannica) → 1833-05-06 (Kutluoğlu 1997 s.283; önceki hakem kararı Ç-K6-T2M-13, atlasın olaylar maddesi). Aynı kimlik için dil çeviri dosyaları bu turda güncellenmedi.
+
+Günü teyit edilemeyen 10 (kayıt değişmedi):
+- okunmadı (HLS 403; dolanılmadı): m-027713 Zürih 1859-11-10 (Treccani yalnız yılı veriyor).
+- bulunamadı (okunan kaynakta gün yok): m-027024 1815-06-09 (Treccani: krallık 7 Nisan 1815, başka işlem); m-024664 1466-10-19 (yalnız yıl); m-024362 1410-07-15 (yalnız yıl); m-025151 1538-02-24 (Treccani yalnız yıl); m-026958 1813-01-13 (Iranica: "early 1813"); m-029123 1919-05-25 (Yavuz makalesi yalnız 1919); m-039117 1878-11-26 (Kamil-Alpay: I. Karol 14 Kasım'da Dobruca'ya gitti; takvim ve teslim günü açık değil); m-038767 1608-06-25 (Treccani: Haziran 1608); m-038541 1346-07-01 (Treccani "Zara" maddesinde yok).
+
+İlk 25 dışında bakılan: Nystad 10 Eylül 1721 (Treccani, aynı); Andrusovo (CELISKI); Pereyaslav (IEU: yalnız Ocak 1654 görüldü). m-039114 (1877-04-26) denenmedi. Kalan kayıtlar denenmedi.
