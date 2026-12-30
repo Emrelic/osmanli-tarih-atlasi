@@ -15,6 +15,15 @@ Her satır ayrı bayraktır; verilmezse o satır eski hâlinde kalır.
 | #587 | `MOTOR_DOLGU_YAY=8`: dolgu kenarı düz çizgi yerine yay | 1453'te 80 km'den uzun düz kenar 324'ten 24'e iner | Ölçüldü |
 | #601, #627, #649 | Yeni künye ve renkler (Amasya, Herat, Cenova 1814, Lucca 1814 ve gezi önerileri) | Bu yerler boşluktan ya da yanlış renkten çıkar | Renk çakışması 0; 29 dil çevirisi yok |
 
+### Yeni künye ve renk istekleri (30.12.2026 akşamı eklendi)
+
+| Not | İstek | `motor-pencere-3012`deki durum |
+|---|---|---|
+| #678 | Hessen Büyük Dükalığı (Mainz) ve Hessen-Kassel Elektörlüğü (Kassel), 1815-1866/71 | **Hazır:** `hessen-darmstadt` (#0c5418; Mainz 12.07.1816'dan) ve `hessen-kassel` (#e4a8d8; 3.10.1866'ya dek). `gezi-orta-3012` aynı şehirlere üye devlet dönemi yazdı; birleştirirken iki yazım karşılaştırılmalı |
+| #637 | Sicilya Komünü, 30.03 - 30.08.1282 | **Hazır:** `sicilya-komunu`. KASA'nın önerdiği renk #7094cc, dalda ölçülerek seçilen #24b42a; dalınki kalsın |
+| #639 | Suriye Hospitalierleri (Merkab, 1186-1285) | **Yazılmadı:** kimlik ve renk önerisi yok, önce künye araştırması gerekir |
+| #535 | Kolçak (Omsk) hükümeti, 1918-1919 | Yeni renk istenmemiş; künye ve renk zaten var. Eksik olan 86 yerin sahiplik kaynağı, motor işi değil |
+
 ## Kırıntı kuralıyla düzelmesi beklenenler (tek tek sınanmadı)
 
 Hepsi Koşu 1228 çıktısındaki, veride karşılığı olmayan küçük parçalardır; ekran çizimi düzeltmesinden sonra da duruyorlar.

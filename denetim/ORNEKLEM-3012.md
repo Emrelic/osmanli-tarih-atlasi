@@ -66,3 +66,25 @@ Ana sürümde Akkoyunlu'ya geçiş 95 yerde 1469. Bu iki dal **12 yerde 1470'e g
 **gezi-balkan-3012** (2 var): Khojavend ve Berde Kasım 1822 (Belgi 2012). Açılamadı (TDV'ye dayanıyor): Oltenița, Leskofça, Kazvin, Karabağ 1747, Vâsıt, İbrail. 262 kayıtlık bu en büyük dal **pratikte sınanmamış sayılmalı.**
 
 **gezi-orta-3012** (2 var): Siena 1.05.1814 (storiadifirenze.org) · Argos 1821 (gün bulunamadığı beyanlı). Açılamadı ya da gösterilmedi: Cenova 7.01.1815 (belirtilen sayfa bulunamadı), Legnano 1395 (Milano zinciri), Ukayr 1795 (kaynaksız olduğu beyanlı). Hata: yukarıdaki üç kayıt.
+
+---
+
+# İkinci örneklem: gezi-orta-3012 (uç 8318c059b)
+
+10 kayıt, önceki 8 ve üç yedek hariç; 7'si #678 ve #680'den, 3'ü dalın kalanından (işgal dışı) rastgele. #676 etiketi taşıyan yeni ya da değişen kayıt bulunamadı.
+**Sonuç: 5 var, 2 hata, 3 açılamadı (üçünde de başka kaynakla çelişki belirtisi var).**
+
+| # | Kayıt | Sonuç | Dayanak |
+|---|---|---|---|
+| 1 | Mons, Alman işgali 1.08.1914 - 11.11.1918 (#680) | **Hata** | Almanya Belçika'ya 4 Ağustos'ta girdi; başlangıç işgalden önceki bir gün. Mons muharebesi 23 Ağustos. Bitiş doğru (Canadian War Museum). Aynı başlangıç **Tournai**'de de var |
+| 2 | Sønderborg, Prusya 30.10.1864 - 18.01.1871 (#678) | Var | lex.dk: Viyana Barışı 30.10.1864; ortak yönetim beyanlı |
+| 3 | Aabenraa, aynı dönem (#678) | Var | aynı madde |
+| 4 | Ulm, Bavyera 1802 - 1810 (#678) | Var | HLS 006608 |
+| 5 | Aachen, Belçika işgali 30.11.1918 - 30.11.1929 (#680) | Açılamadı | LVR sayfası bulunamadı. Giriş günü Anne Frank Evi zaman çizelgesinde aynı; ama orada Belçikalıların yaklaşık bir buçuk yıl sonra çekildiği, yerlerine Fransızların geçtiği yazıyor. 1929'a dek Belçika denmesi kuşkulu |
+| 6 | Biberach, Württemberg 1806 - 1871 (#678) | Var | Baden-Württemberg istatistik ofisi yazısı: 1806'da takasla geçti |
+| 7 | Koblenz, Fransız işgali 24.01.1923 - 30.11.1929 (#680) | Açılamadı | Bitiş doğru (Mahnmal Koblenz). Başlangıç: gösterilen site açıldı, 24 Ocak bulunamadı; bir arama özeti devrin 27 Ocak öğlen olduğunu söylüyor, sayfası açılmadı |
+| 8 | Lucca, Avusturya 4.05.1814 - 9.06.1815 (#649) | Açılamadı | Arşiv sayfası açılmadı. `motor-pencere-3012` aynı geçişi **11 Mayıs** yazıyor: iki dal birleşince çelişir |
+| 9 | Rostock, Mecklenburg 1348 - 17.06.1815 | Var | NDB: 1348. Bitiş için NDB yalnız 1815 diyor; 17 Haziran beyansız |
+| 10 | Ulm, Almanya 1281 - 1802 | **Hata** | Kaynak alanı 1945 Berlin Bildirgesi'ni anlatıyor. Aynı metin `data/yerlesimler_avrupa.js`te 18 kez geçiyor; hangilerinin yanlış dönemde durduğu tek tek ölçülmedi |
+
+**Öneri:** Mons ve Tournai'nin başlangıcı düzeltilsin; Lucca günü için tek karar verilsin; Aachen'de Belçika-Fransa devri araştırılsın.
