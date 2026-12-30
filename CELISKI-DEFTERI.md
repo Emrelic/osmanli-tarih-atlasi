@@ -2661,3 +2661,7 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 ## Ç-MAC-3012-BUDIN1527 — Budin Ferdinand'a 20 Ağustos'ta mı 23 Eylül 1527'de mi geçti (30 Aralık 2026, MAC Opus)
 
 J. Bánlaky, A magyar nemzet hadtörténelme XIII (https://mek.oszk.hu/09400/09477/html/0013/954.html, okundu): Budin 20 Ağustos 1527'de teslim oldu; Estergon'un günü buna dayanır · TDV suleyman-i (depodaki alıntı): 23 Eylül 1527; atlasta Subotica ve Zenta bu günü taşır. Açık: ikinci bağımsız kaynak okunmadı, iki gün de yerinde kaldı.
+
+## Ç-MAC-3012-KUBAD — Kubadoğulları ne zaman kuruldu ve bitti (30 Aralık 2026, MAC Opus)
+
+T. Karakök 2018 kendi içinde ayrılır: s. 177 «1395-1422» · s. 179: 1419'da ortadan kaldırıldı · s. 193: 1318 dolayında kuruldu · s. 194: 1340-1350 dolayında ikiye bölündü · s. 196: Cüneyd Bey 1417-1418'de öldürüldü. Atlas 1350-1417 yazar (harita dilimleri s. 194-196'ya dayanır). Açık: ikinci bağımsız kaynak okunmadı.

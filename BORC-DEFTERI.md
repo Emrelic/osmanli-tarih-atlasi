@@ -3923,7 +3923,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 
 140 yama ve yerleşim ucu değil, 126 yer taşındı: Oniki Ada 13 (yamasıyla), Adriyatik 7, sömürgeler 106. Triyeste, Koper ve Umag 15.09.1947'de kaldı. Koşu 1228'den sonraki, bu veriyi içeren ilk tam koşuda görünür; hat, madde ve künye koşusuz görünür.
 
-- [ ] B-PAR-2: Oniki Ada'da 1945-1947 İngiliz askerî idaresi `isg:`de yok. İmza günüyle Yunanistan rengi 31.03.1947'deki fiilî devirden 49 gün önce başlar. Kaynak okunmadı.
+- [ ] B-PAR-2: Oniki Ada'da 1945-1947 İngiliz askerî idaresi `isg:`de yok. İmza günüyle Yunanistan rengi 31.03.1947'deki fiilî devirden 49 gün önce başlar. Kaynak okunmadı. 31.03.1947 (fiilî devir) ve 07.03.1948 (birleşme ilanı) günleri yalnız army.gr'ye dayanıyordu; m-018539'dan ve ada notlarından çıkarıldı, akademik kaynak bulununca geri yazılır.
 - [ ] B-PAR-3: Zadar, Fiume, Cres, Lošinj ve Lastovo'da 1945-1947 Yugoslav askerî idaresi `isg:`de yok (yalnız Opatija'da var). Kaynak okunmadı.
 - [ ] B-PAR-4: 1947 sonrası İtalya - Yugoslavya ana hattı (`yu1947`) sitede çizilmiyor: bitiş günü okunmadığı için daha önce çıkarılmış (HAT-FT-CIKAN-ITALYA216-1217). Yeni ara hat (`itd-fts-on-b0-1947-02-10`) yalnız sonraki B bölgesinin çevresini çizer. Fransa - İtalya'nın değişmeyen kesimleri 18.06.1946 ile 10.02.1947 arasında kısmen çizilmiyor.
 - [ ] B-PAR-5: `arac/hat_italya_dis.py` ve `hat_devam1217_spec.json` günü taşındı ama yeniden çalıştırılmadı (geoBoundaries girdisi bu makinede yok); çıktı aynı değişiklikle elle düzeltildi, eski hat kimliklerinin adında 1947-09-15 kaldı. Çeviri: m-018537, m-018538, m-018539, m-978407, m-978504 ve m-029957 metni değişti, 29 dilde eski.
