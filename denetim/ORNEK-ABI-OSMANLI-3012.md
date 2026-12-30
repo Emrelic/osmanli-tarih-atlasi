@@ -1,0 +1,74 @@
+# Örneklem denetimi: abi-osmanli-3012 (30.12.2026)
+
+Evren: `39dc97a58..8268759fe8` · 151 kayıt, 377 birim (374 dilim + 3 madde; 27 dilimde gün/sahip değişmiş, kalanı yalnız kaynak).
+Tohum 30122026, yer başına en çok 1 birim: 16 rastgele + gün/sahip değişen 6 yerden 4'ü + İşkodra-Drivasto + Dömeke.
+Veri düzeltilmedi. TDV'ye istek atılmadı. curl başlığı değiştirilmedi. Seçim, kaynaklar açılmadan önce bir kez yeniden çekildi
+(betik MÖ yıllarını yanlış kıyaslıyor, 21 Roma dilimini "gün değişmiş" sayıyordu).
+
+**HÜKÜM: BİRLEŞEMEZ** — rastgele 16'da YANLIŞ 5 (ölçüt ≤1). Beşinin sebebi tek: aşağıdaki Güney Dobruca günü. Düzeltmesi mekaniktir.
+
+## Engel: Güney Dobruca, 17 köy, 34 dilim
+
+Merkezler (Balçık, Tutrakan, Küçük Kaynarca) 15.12.2026'da **1940-09-07**'ye alınmış (F8: de jure devir antlaşma gününde).
+Onlardan "zincir devralındı" diyen 17 köy **1940-09-25**'te kalmış. Dal bu köylere "7 Eylül 1940 Craiova" diyen kaynağı ekledi:
+satırın kaynağı ile günü çelişiyor, fark beyan edilmemiş, yazarın raporunda da yok. Gün daldan önce de böyleydi; dal kaynağı ekleyip hizalamadı.
+
+Köyler (`data/yerlesimler_sinir_dobruca.js`): Nova Cherna, Zvŭnartsi, Madrevo, Brenitsa, Raynino, Oreshene (Tutrakan) ·
+Okorsh, Grancharovo, Gradnitsa, Nova Kamena, Zheglartsi, Enevo (Küçük Kaynarca) · Samuilovo, Bogdan, Stozher, Prilep, Obrochishte (Balçık).
+Öneri: 34 uçta 1940-09-25 → 1940-09-07; m-018131/m-018132 aynı günde duruyor.
+
+## Rastgele 16
+
+| # | Yer, dönem | Kaynak ne diyor | Hüküm |
+|---|---|---|---|
+| 1 | Raynino 1946-09-15..1990-11-15 | Hrv. enc. «Bugarska»: 15.9.1946 halk cumhuriyeti; 1990 sonu yok, kayıt beyan ediyor | BEYANLI |
+| 2 | Tırnova 1410-06-15..1411-02-17 | Kılıç: 14-15 Haziran 1410, 17 Şubat 1411; Rumeli geneli beyanlı | BEYANLI |
+| 3 | Oreshene 1940-09-25..1946-09-15 | Hrv. enc.: 7.9.1940 | YANLIŞ |
+| 4 | Bogdan 1913-08-10..1940-09-25 | Hrv. enc.: 10.8.1913 tutuyor, son 7.9.1940 | YANLIŞ |
+| 5 | Şeyh Salû-yi Ulyâ 1358..1386 | Iranica 403; 1358-1386 bağının okunmadığı kayıtta yazılı | AÇILAMADI |
+| 6 | Pasarofça 1992-04-27..2000 | Hrv. enc. «Jugoslavija»: 27.4.1992; ülke geneli beyanlı | BEYANLI |
+| 7 | Brenitsa 1940-09-25..1946-09-15 | Hrv. enc.: 7.9.1940 | YANLIŞ |
+| 8 | Beri 1338-07-16..1357 | Iranica 403 | AÇILAMADI |
+| 9 | Meğri 1357..1358 | Iranica 403 | AÇILAMADI |
+| 10 | Lefke 1078..1097-06-19 | Treccani «Nicea»: 1078, 1097 (yıl); gün vermediği yazılı | BEYANLI |
+| 11 | Obrochishte 1913-08-10..1940-09-25 | Hrv. enc.: son 7.9.1940 | YANLIŞ |
+| 12 | Kozluca 1411-02-17..1413-07-05 | Kılıç: iki gün de var; Rumeli geneli beyanlı | BEYANLI |
+| 13 | Kite 1204-04-13..1261-07-25 | Treccani: 1204, Ağustos 1261 (yıl/ay); gün vermediği yazılı | BEYANLI |
+| 14 | Ereğli (Konya) 1216..1281 | Dalda yalnız merkez adı düzeldi (Lârende → Karaman). TDV açılmadı. TDV 1276 çelişkisi yazılı, çözülmemiş | BEYANLI |
+| 15 | Sart MÖ 27..395 | Treccani «Efeso»: MÖ 129'dan sonra Asia başkenti; eyalet eşlemesi beyanlı | BEYANLI |
+| 16 | Nova Kamena 1913-08-10..1940-09-25 | Hrv. enc.: son 7.9.1940. Merkezin "fiilî devir 25 Eylül" cümlesi yarım taşınmış; merkez artık 7 Eylül'de | YANLIŞ |
+
+VAR 0 · BEYANLI 8 · YANLIŞ 5 · BEYANSIZ 0 · AÇILAMADI 3.
+
+## Gün/sahip değişenler ve hedefli kontroller
+
+| Yer | Sonuç |
+|---|---|
+| Arkadia v 1825-1828 | Sahip kimliği (misir-kavalali) merkez Mora ile aynı; merkez günü kaynaksız diye beyanlı. BEYANLI |
+| Kozluca, Kumanova, Pharsalus 1402-1411 | Üç parça da merkezle aynı gün ve sahipte. Kılıç Şubat 1410 (ay), 14-15 Haziran 1410, 17 Şubat 1411 der; 13 Şubat'ın makalede olmadığı yazılı. BEYANLI |
+| Eleusis (tarandı, örnek dışı) | Treccani EI «Atene»: 15.3.1311, 2.5.1388, 1395-1402, 4.6.1456. Beş parça Atina'yla aynı gün. VAR |
+| İşkodra-Drivasto 1393 (m-943220) | Premović s.109-111: Eylül 1392 sonunda esir, birkaç ay sonra kentleri verdi; Osmanlı 1393-1395. Hrv. enc. «Skadar» 1392 der, çelişki yazılı. VAR (yıl) |
+| İşkodra-Drivasto 1395 (m-943221) | Premović: Eylül ya da Ekim'in ilk yarısı 1395; Hrv. enc. «Balšići» 1395. VAR (ay, beyanlı) |
+| İşkodra-Drivasto 1396-04-14 | Premović: 14 Nisan 1396. Drivasto o listede yok; Malltezi 1396 (yıl) verir, gün teyitsiz diye yazılı. VAR / Drivasto günü BEYANLI |
+| Dömeke 1318-1388 | İzdin (Lamia) için bağımsız teyit: Ayensa, Medievalia 19/2 (2016), Fadrique seferi 1318-1319; oradaki Loenertz alıntısı Lamia'yı 1318'den az sonraya koyar. Dömeke adıyla geçmez, kayıt bunu yazıyor. BEYANLI |
+
+Dömeke için aday (engel değil): Setton, A History of the Crusades III, Domokos ve Pharsala'nın Fadrique'e geçtiğini ve sonradan kaybedildiğini
+söylüyor görünüyor; öyleyse 1388 sonu geç kalır. Yalnız arama özetinde görüldü, sayfa açılmadı: **okunmadı**, dayanak değil.
+
+## Betik taraması (374 dilimin hepsi)
+
+- 298 dilim bir merkeze bağlı, 76'sı merkezin kendi kaydı ya da merkez anmıyor.
+- 298'in 240'ı merkezle aynı gün ve sahipte (Eleusis'in 3 parçası `atina-dukaligi`, Atina `atinadukaligi`: aynı boya, iki yazım).
+- 34'ü yukarıdaki Dobruca farkı.
+- 1'i Hisarcık (Grocka): yugoslavya 1944-10-06, merkez Belgrad 1944-10-20. Kayıt "merkez günü kaynaksız" diyor, 14 günlük farkı yazmıyor. Daldan önce de vardı.
+- 23'ünün farkı kayıttan ya da dönem yapısından anlaşılıyor, tek tek kaynakla sınanmadı: Roma'nın Bithynia dilimleri 6 (Karadeniz Ereğli kendi yılıyla), Prevadi'ye bağlı 6 köy (1913'te başlar),
+  Becse ve Lippa (1716 yıl), Gerger 2, Dömeke 2, Ereğli, Muş, Ljubovija, Sikyon, Pharsalus 395-1204.
+- Ülke geneli kaynak: yer adı anmayan Hrv. enc. maddesine dayanan 128 dilimin 88'i "ülke geneli" diye beyanlı; 34'ü yalnız "BEYANLI YAKLAŞIKLIK" diyor
+  (aynı Dobruca köyleri); 6'sı (Balçık, Tutrakan, Küçük Kaynarca) beyansız. Kaynak "Güney Dobruca" bölgesini adıyla andığından engel sayılmadı, bir cümle eklenmeli.
+- Kaynaksız dilim 0, ters ya da sıfır uzunlukta dilim 0. Britannica adı yalnız "geçerli dayanak değil" açıklamasında geçiyor (24 dilim).
+
+## Okunan ve okunamayan
+
+Okundu (düz curl, 30.12.2026): Hrvatska enciklopedija «Bugarska», «Jugoslavija», «Balšići», «Skadar»; Treccani «Nicea» (iki madde), «Efeso», «Dobrugia», «Atene»;
+Kılıç 2013; Premović 2018; Malltezi (Studia Albanica); Ayensa 2016 (ilgili sayfalar).
+Okunamadı: Iranica «Chobanids» (403), Setton (sunucu yanıt vermedi). TDV yasak gereği denenmedi.
