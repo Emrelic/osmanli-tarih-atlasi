@@ -20,7 +20,7 @@ Bulunan ve düzeltilen (veri; haritada koşudan sonra görünür):
 - Kaffa sonu 1897-09-10 dayanaksızdı (veri 10-01 iken madde ve künye 09-10): madde ve künye 1897-10-01 (DACB, ay).
 - 1941: Addis işgali 05-05'e dek sürüyordu; 6 Nisan (Playfair I b.22); Debre Markos 04-06, Dire Dava 03-29.
 
-Çözülmeyen (not adayı):
+Çözülmeyen (İtalyan işgali maddesi için not #720):
 - 1332 m-008200 "Zeyla ve Evfât topraklarının çoğunu aldı": harita değişmiyor (Zeyla 1415'e dek Ifat). TDV ile GHA IV çelişiyor; sahiplik yazılmadı.
 - İtalyan işgali bütün noktalarda 1936-06-01'de başlıyor: 09.05.1936 ilhak maddesinde harita işgalsiz; Ekim 1935 - Mayıs 1936 giriş günleri için okunan kaynak yok.
 - 1952-09-11 federasyon maddesi ile harita/künye 1952-09-15: hangi günün neyi tarihlediği okunmadı.
@@ -28,7 +28,36 @@ Bulunan ve düzeltilen (veri; haritada koşudan sonra görünür):
 
 Kusur sayılmayan: Afar/Obok kıyısında beyanlı boşluk (belgesiz devir).
 
+## Mali (mali-imparatorlugu) — bakıldı 15
+
+1235-01-01#1, 1307-01-01#1, 1324-01-01#1, 1324-01-01#2, 1324-01-01#3, 1325-01-01#1, 1336-01-01#1, 1353-01-01#1, 1359-01-01#1, 1374-01-01#1, 1390-01-01#1, 1430-01-01#1, 1468-01-01#1, 1468-01-01#2, 1670-01-01#1
+
+- m-009462 (1430): Gao'yu Tevarik aldı diyor, haritada Gao 1464'e dek Mali; Timbuktu/Valata 1430'da beyanlı boşluk (Tuareg künyesi yok). Gao günü çelişkili (TDV mali), değiştirilmedi.
+- 1235 kuruluş maddesi 1281 öncesi: harita boş (kapsam dışı).
+
+## Songhay (songhay-imparatorlugu) — bakıldı 9
+
+1464-01-01#1, 1468-01-01#1, 1468-01-01#2, 1473-01-01#1, 1493-01-01#1, 1494-01-01#1, 1515-01-01#1, 1591-03-13#1, 1591-03-13#2
+
+- 1515 "Agadez Songhay'a bağlandı": haritada Agadez ayrı sultanlık (haraç bağı mı ilhak mı okunmadı).
+
+## Kanem-Bornu (kanem-bornu) — bakıldı 17
+
+0800-01-01#1, 1075-01-01#1, 1376-01-01#1, 1382-01-01#1, 1389-01-01#1, 1465-01-01#1, 1484-01-01#1, 1497-01-01#1, 1512-01-01#1, 1555-01-01#1, 1564-01-01#1, 1571-01-01#1, 1759-01-01#1, 1823-12-14#1, 1824-01-01#1, 1851-03-09#1, 1905-01-01#1
+
+- Düzeltildi: m-028715 (1905 son) kamerası Fizan'a gidiyordu; odak Kukava.
+- 1382-1497 Bulala dönemi haritada yok: not #719.
+- Sebha/Zilla/Murzuk 1577'ye dek Kanem-Bornu boyalı (Libya, öteki ajanın alanı; dokunulmadı).
+
+## Sokoto (sokoto) — bakıldı 20
+
+1804-01-01#1, 1804-06-21#1, 1806-01-01#1, 1807-01-01#1, 1808-01-01#1, 1809-01-01#1, 1809-01-01#2, 1812-01-01#1, 1817-01-01#1, 1817-04-20#1, 1823-12-14#1, 1824-02-23#1, 1826-05-02#1, 1849-01-01#1, 1851-03-09#1, 1853-05-08#1, 1853-06-24#1, 1903-02-03#1, 1903-03-15#1, 1903-07-27#1
+
+- Düzeltildi: Bauchi 1903-07-27'ye dek Sokoto görünüyordu (halifeliğin son günü yerleşime taşınmıştı); İngiliz girişi 16.02.1902 (London Gazette 27546 s.2599); yeni madde m-945103.
+- 1804-01-01 cihad ilanında Sokoto çevresi şimdiden halifelik renginde (yıl hassasiyeti).
+
 ## MOTOR LİSTESİ
 
 - 1908-1950 karelerinde Afar/Cibuti çevresinde Habeşistan renginde kopuk küçük parçalar ve kırmızı hat kırıntıları (belgeli sınır D katmanı ile petek uyuşmuyor).
 - 1913 karelerinde Tana Gölü çevresine kırmızı sınır çiziliyor.
+- Bulala künyesi/boyası yok (not #719).
