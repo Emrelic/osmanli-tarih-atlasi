@@ -56,6 +56,24 @@ Kusur sayılmayan: Afar/Obok kıyısında beyanlı boşluk (belgesiz devir).
 - Düzeltildi: Bauchi 1903-07-27'ye dek Sokoto görünüyordu (halifeliğin son günü yerleşime taşınmıştı); İngiliz girişi 16.02.1902 (London Gazette 27546 s.2599); yeni madde m-945103.
 - 1804-01-01 cihad ilanında Sokoto çevresi şimdiden halifelik renginde (yıl hassasiyeti).
 
+## Adal (adal) — bakıldı 39
+
+1415-01-01#1, 1415-01-02#1, 1480-01-01#1, 1506-01-01#1, 1508-01-01#1, 1520-01-01#1, 1527-01-01#1, 1528-01-01#1, 1529-03-09#1, 1529-03-09#2, 1529-03-09#3, 1530-01-01#1, 1531-01-01#1, 1531-01-02#1, 1532-01-01#1, 1535-01-01#1, 1541-01-01#1, 1542-01-01#1, 1542-08-28#1, 1543-02-21#1, 1543-02-21#2, 1543-02-21#3, 1543-02-22#1, 1550-01-01#1, 1551-01-01#1, 1554-01-01#1, 1559-01-01#1, 1567-01-01#1, 1569-01-01#1, 1577-01-01#1, 1577-01-01#2, 1577-01-02#1, 1647-01-01#1, 1854-10-29#1, 1856-01-01#1, 1875-10-11#1, 1885-05-20#1, 1886-11-01#1, 1887-01-06#1
+
+- Düzeltildi: Harar 1875-1885 Mısır idaresi haritada yoktu (maddeler m-016079, m-016328); v: misir-kavalali 1875-10-11..1885-05-20.
+- 1531-1535 istila maddelerinde Aksum/Tigre/Lasta işgalsiz (Habeşistan bölümündeki kayıtla aynı).
+- Harar 1936-1941 isg bitişi 1941-11-30 (şehrin 1941 baharında alındığı okunmadı; dokunulmadı).
+
+## Ifat (ifat-sultanligi) — bakıldı 11
+
+1285-01-01#1, 1285-01-01#2, 1285-01-01#3, 1285-01-01#4, 1332-01-01#1, 1332-01-01#2, 1386-01-01#1, 1415-01-01#1, 1415-01-01#2, 1415-01-01#3, 1415-01-01#4
+
+- 1332 kusuru Habeşistan bölümünde. 1285 ve 1415 için dörder yakın mükerrer madde var.
+
+## Bakılmayan (250 sınırı)
+
+somali, kongo-kralligi, zulu, Güney Afrika ve Boer devletleri, sömürge ve bağımsız devletler.
+
 ## MOTOR LİSTESİ
 
 - 1908-1950 karelerinde Afar/Cibuti çevresinde Habeşistan renginde kopuk küçük parçalar ve kırmızı hat kırıntıları (belgeli sınır D katmanı ile petek uyuşmuyor).
