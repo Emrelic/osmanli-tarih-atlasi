@@ -78,7 +78,7 @@ window.KRONOLOJI_COK_HABSBURG = [
   d:"Erdel'in elçileri, imparatorluk generali Antonio Caraffa ile yaptıkları anlaşmada I. Leopold'ü hükümdar olarak tanıdı ve Osmanlı himayesinden ayrılmayı kabul etti. Balázsfalva'nın askerî denetimi böylece siyasi bir bağlılığa dönüştü; prenslik unvanı yaşasa da Erdel artık Macar tacının Habsburg hükümdarına bağlanmıştı.",
   kaynak:"Magyar Katolikus Lexikon, 'Apafi' (sayfa okundu): \"1688. V. 9: a Caraffával kötött megállapodásban ~ követei elismerték I. Lipótot\"" },
 
-{ kimlik:"m-012976", t:"1691-12-04", b:"Diploma Leopoldinum — Erdel'in Habsburg monarşisi içindeki statüsü", tur:"kanun",
+{ odak_yer:["Erdel Belgradı (Gyulafehérvár)"], kimlik:"m-012976", t:"1691-12-04", b:"Diploma Leopoldinum — Erdel'in Habsburg monarşisi içindeki statüsü", tur:"kanun",
   onem:4, dunya:2, kapsam:"ic", etiket:["kanun","anayasa","idari","konu-hukuk","konu-idari"],
   yer_id:"Viyana", devlet:"habsburg", gun:"4 Aralık 1691 (metnin çıkışı); hükümdar onayı 16 Ekim 1690",
   d:"I. Leopold, Erdel zümrelerinin tekliflerine dayanan bir hükümdar beratıyla Erdel'in kamu hukuku statüsünü belirledi. Üç zümrenin eski ayrıcalıkları ve 'kabul edilmiş dört din'in serbestliği tanındı; ülke kendi idaresini korumakla birlikte Habsburg monarşisinin bir parçası oldu. Belge 1848'e kadar Erdel'in temel hukuku sayıldı.",

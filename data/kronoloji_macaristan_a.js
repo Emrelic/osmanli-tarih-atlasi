@@ -150,12 +150,12 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"EB1911 (en.wikisource), 'Hungary' (History): \"Gabriel Bathóry had been elected (Nov. 11, 1608) in place of the decrepit Sigismund Rákoczy, Bocskay's immediate successor\"",
   ic_not:"Tek kaynak; gün açık. Aynı sayfada Matthias'ın 16 Kasım 1608 seçimi atlasta var." },
 
-{ taraflar: ["erdel", "habsburg"], kimlik:"m-038802","toprak":false,  t:"1645-09-16", b:"Linz Barışı — I. György Rákóczi Macar Protestanlarının haklarını teyit ettirdi", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
+{ taraflar: ["erdel", "habsburg"], kimlik:"m-038802","toprak":false,  t:"1645-12-16", b:"Linz Barışı — I. György Rákóczi Macar Protestanlarının haklarını teyit ettirdi", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
   etiket:["erdel","rakoczi","protestan"],
   yer_id:"",
   d:"Erdel Prensi I. György Rákóczi, otuz yıl savaşları sırasında Habsburg'a karşı kazandığı üstünlükle imparatoru Macar Protestanlarının tüm haklarını bir kez daha onaylamaya zorladı. Linz Barışı, Macar Protestanlığının son büyük siyasî zaferi olarak anılır.",
   kaynak:"EB1911 (en.wikisource), 'Hungary' (History): \"His principal achievement was the peace of Linz (Sept. 16, 1645), the last political triumph of Hungarian Protestantism\"",
-  ic_not:"Tek kaynak; gün açık (EB 'Sept. 16'). Başka kaynaklarda Linz barışı için farklı gün bu turda kontrol edilmedi (TDV denenmedi)." },
+  ic_not:"ÇELİŞKİ: EB1911 16 Eylül 1645 verir; Zs. Hámori Nagy, Világtörténet 2012/1-2, s.3: III. Ferdinand barışı 16 Aralık 1645'te Linz'de imzaladı. Akademik makale seçildi." },
 
 { taraflar: ["macaristan-habsburg"], kimlik:"m-038872","toprak":false,  t:"1704-07-06", b:"II. Rákóczi Ferenc Macar sınıflarınca prens seçildi", tur:"isyan", onem:4, dunya:3, kapsam:"ic",
   etiket:["rakoczi","bagimsizlik","kuruc"],
