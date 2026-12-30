@@ -328,11 +328,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"836 (1432) yılında Tâceddin İbrâhim Bey, Lârende'de cami, medrese, imaret ve hamamdan oluşan büyük külliyesini tamamlattı; yapı beyliğin en önemli mimari eserlerinden biri sayılır.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-009492","toprak":true,  taraflar:["karaman"], t:"1433-08-18", kesinlik:"yil", b:"İbrâhim Bey, Hamîdoğulları'ndan Eğirdir ve Isparta'yı aldı", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
-  yer_id:"Eğirdir",
-  d:"837 (1433) yılında İbrâhim Bey, komşu Hamîdoğulları topraklarından Eğirdir ve Isparta'yı ele geçirdi.",
-  kaynak:"karamanogullari" },
+// m-009492 -> kronoloji_sinir_beylik3012.js (30.12.2026)
 
 { kimlik:"m-009514","toprak":true,  taraflar:["karaman"], t:"1435-01-01", b:"Antlaşmayla Hamîd toprakları Osmanlı sancağı sayıldı; Dulkadirlilardan Kayseri alındı", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-idari","konu-diplomasi"],
@@ -1312,11 +1308,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Nasîrüddin Mehmed Bey, Timur'un Anadolu'ya yönelik büyük seferi sırasında bölgeyi savunmaya çalıştı. Timur kuvvetlerinin bu istilası, dönemin bütün Anadolu beylikleri gibi Dulkadıroğulları'nı da derinden sarstı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-009533","toprak":true,  taraflar:["dulkadir"], t:"1437-01-01", b:"Kayseri Dulkadırlılar tarafından alındı", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"dis", etiket:["Kayseri", "fetih", "konu-askeri"],
-  yer_id:"Kayseri",
-  d:"Nasîrüddin Mehmed Bey döneminde Dulkadırlı kuvvetleri Kayseri'yi kısa bir kuşatmanın ardından ele geçirdi. Şehir, beyliğin batıya doğru genişlemesinde önemli bir kazanım oldu.",
-  kaynak:"dulkadirogullari" },
+// m-009533 -> kronoloji_sinir_beylik3012.js (30.12.2026)
 
 { kimlik:"m-009571","toprak":false,  odak_yer:["Elbistan","Kahire"], taraflar:["dulkadir"], t:"1440-01-01", b:"Mehmed Bey'in kızı Memlük Sultanı Çakmak ile evlendirildi", tur:"ittifak",
   onem:4, dunya:1, kapsam:"dis", etiket:["evlilik", "Memlük", "Çakmak", "konu-diplomasi", "konu-hanedan"],

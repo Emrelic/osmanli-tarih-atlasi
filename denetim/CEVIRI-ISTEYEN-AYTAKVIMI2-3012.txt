@@ -26,7 +26,7 @@ m-953113	YENI	1644-12-31	kronoloji_sinir_asya.js	Qing, Sarı Nehir’in kuzeyind
 m-953114	YENI	1644-01-30	kronoloji_sinir_asya.js	Li Zicheng’in ordusu Pingyang’ı aldı
 m-012813	d+gun	1681-12-07	kronoloji_sinir_asya.js	Qing orduları Kunming'e girdi — Üç Vasal İsyanı'nın son kalesi düştü
 m-953001	YENI	1284-01-01	kronoloji_sinir_avrupa_bati.js	Aragon kralı II. Pere Albarracín senyörlüğünü aldı
-m-953002	YENI	1320-01-01	kronoloji_sinir_avrupa_bati.js	Bizans valisi Asan, Karytaina ve Akova kalelerini satın aldı
+m-953002	YENI	1320-01-01	kronoloji_sinir_avrupa_bati.js	Bizans valisi Asan, Karytaina ve Akova kalelerini satın aldı  [silindi: m-949002 kaldi]
 m-953018	YENI	1489-12-22	kronoloji_sinir_avrupa_bati.js	Almuñécar kıyısı Kastilya’ya teslim oldu
 m-012544	b+d	1652-02-14	kronoloji_sinir_avrupa_bati.js	Birlik Teklifi ilân edildi: İskoçya, İngiliz Commonwealth’ine bağlandı
 m-012826	d+gun	1683-10-19	kronoloji_sinir_nokta2.js	Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu
