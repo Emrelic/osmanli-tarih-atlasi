@@ -3410,3 +3410,13 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] GEZI-AMERIKA-3012-7: ceviri bekleyen ek kimlikler m-942008, m-942009.
 - Girit Mısır idaresi (30.12, KASA): madde 1830-01-01 (yıl), yerleşim v: 1830-11-01; TDV «Girit» gün vermiyor, 11-01'in kaynağı gösterilmemiş. Akademik gün aranmadı. AÇIK.
 - Mısır 1914-12-18 sonrası (30.12, KASA): içeride İngiliz işgal taraması olmayan yeşil yamalar (canlı sitede 1915-02-01'de doğrulandı). Veride 65 noktanın hepsinde isg: var; tahmin: devredilen ölü/sahipsiz petekler taramayı almıyor (sınanmadı, #682 ile akraba). Not #696 açıldı; kod düzeltildi (f602d692df). devirler.js Mac'te yeniden üretilince sitede doğrulanacak. AÇIK.
+
+## BIRLESIK-3012-T2 — ikinci birleştirme turundan kalanlar (30.12.2026, dal birlesik-3012; ayrıntı denetim/BIRLESIK-3012-TUR2.md)
+- [ ] BIRLESIK-T2-1: Değişmez 8k körlük defteri: `d1886-angola-almanya-swa¦1886-01-01` hattı `-bati` ve `-dogu` diye bölündü; defterde ad değişikliği karar bekliyor.
+- [ ] BIRLESIK-T2-2: 28 günde kırılmanın ±30 gün içinde maddesi yok (liste raporda; Falkirk/Dunkeld, Bac Ninh, Jämtland 1536, Rajagriha, Stade/Verden 804, Tirmiz 1370, Çin 1643-1645). Kaynak aranmadı.
+- [ ] BIRLESIK-T2-3: Płock 1281-1526 Mazovya dönemi için kaynak aranmadı.
+- [ ] BIRLESIK-T2-4: UMIT notlarında gün teyidi olarak "1911 EB" geçiyor (m-016131 ve Karadağ maddeleri); Britannica kaynak sayılmaz, akademik teyit aranmadı.
+- [ ] BIRLESIK-T2-5: m-022602 (Lleida 1149-01-01) ile m-039650 (1149-10-01) ve m-027007 (Schwerin 1815-01-01) ile dönem (1815-06-17) günleri farklı; künye maddeleri düzeltilmedi.
+- [ ] BIRLESIK-T2-6: Şiraz 1729-12-01 diliminin kaynağı 1503'ü anlatıyor; yılı ya da yeri uymayan 374 `kaynak:` adayı tek tek okunmadı.
+- [ ] BIRLESIK-T2-7: Tanis ve Feremâ'nın 1798-1801 kendi giriş/boşaltma günleri aranmadı (gün komşudan). Ternopil Rus işgali yalnız ay (Ağustos 1914).
+- [ ] BIRLESIK-T2-8: Çeviri bekleyen 135 madde (kimlikler raporda).
