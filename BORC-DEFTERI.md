@@ -4020,7 +4020,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [x] B-GEZI-OSMANLI10-3112-3: Sayılı 26 bölge noktasının adı gizlendi (js/app.js teknikNoktaMi, tur:"bolge" ve sonu 2-9). Boya ve kamera değişmedi.
 - [ ] B-GEZI-OSMANLI10-3112-4: Kamera konumu olmayan beş gezi maddesi: m-007087, m-007201, m-007202, m-011668, m-014311 (yer_kon, yer_id, odak_yer yok).
 - [ ] B-GEZI-OSMANLI10-3112-5: Soçi 1838 başlangıcı yıl düzeyinde kaldı; Aleksandriya kalesi 5 Mayıs 1838’de kuruldu (tek kaynak), ama ortak madde m-015254 Tuapse’yi de anlatıyor. Tuapse’ye Rus dönüşü için gün var: 23 Şubat 1864 Jülyen = 6 Mart 1864 (militera, tek kaynak); kayıt ay düzeyinde.
-- [ ] B-GEZI-OSMANLI10-3112-6: KIBRIS 1878-1914: atlas düz Britanya gösterir; hukuken Osmanlı, idare İngiliz idi (ilhak 1914). 12 yer, Mısır’daki gibi idare gösterimi karar bekliyor (m-016819).
+- [x] B-GEZI-OSMANLI10-3112-6: Kıbrıs: Osmanlı 05.11.1914’e dek, 12.07.1878’den İngiliz idaresi (`isg:`), Bosna kalıbı; genel koordinatör kararı. 10 yer; Athienu ve Avgoru 1960’ta başladığı için değişmedi (m-964005, m-964006).
 - [ ] B-GEZI-OSMANLI10-3112-7: Morogoro, Kilosa ve Mpvapva 1281-1890 kaynaksız `nyamvezi`; Nyamvezi yurdu Tabora çevresidir. Doğru sahip okunmadı (m-015627).
 - [ ] B-GEZI-OSMANLI10-3112-8: Kapsama eksikleri: Sayan-Altay’daki Kapsama 348 noktaları 1886’da başlıyor (veri setinin ilk yılı), öncesi boş (m-016192); Viktorya’nın doğu dağları 1851’den (m-015705); 72. enlemin kuzeyindeki Kanada adaları 1.9.1880’den (m-016210; Sverdrup adaları ayrı bakılmalı). Kaynaklı nokta gerekiyor.
 - [ ] B-GEZI-OSMANLI10-3112-9: Tacûra’nın Fransa’ya geçişi kayıtta 1884-01-01; Hertslet no. 184 antlaşmayı 21 Eylül 1884’e koyar (metni okunmadı).
