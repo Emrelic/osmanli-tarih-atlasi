@@ -254,10 +254,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Francisco Pizarro'nun küçük müfrezesi, İnka İmparatoru Atahualpa'yı bir tuzakla Cajamarca'da yakaladı; on binlerce koruma yanındayken imparatorun ele geçirilmesi İnka devlet aygıtını felç etti. Fidye olarak muazzam miktarda altın-gümüş toplanmasına rağmen Atahualpa dokuz ay sonra idam edildi.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_id:"Cajamarca" },
 
-{ kimlik:"m-010921","toprak":true,  t:"1533-11-15", b:"Cuzco'nun ele geçirilmesi — İnka İmparatorluğu'nun fiilen sonu", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Cusco (Qosqo)",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Pizarro'nun kuvvetleri İnka başkenti Cuzco'ya girdi; Atahualpa'nın idamından üç ay sonraki bu giriş, dünyanın en büyük ön-Kolomb imparatorluklarından birinin fiilî sonu oldu. Direniş cepheleri (Vilcabamba) 1572'ye dek sürse de imparatorluğun merkezi otoritesi burada çöktü.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New) — gün hassasiyeti kaynaklar arası küçük farklarla (14-15 Kasım) verilir" },
 
 { kimlik:"m-010944","toprak":true,  t:"1534-09-22", b:"Barbaros Hayreddin Paşa Tunus'u ele geçirdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -673,10 +669,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"General Castaños komutasındaki İspanyol ordusu, Bailén'de bir Fransız kolordusunu kuşatıp teslim olmaya zorladı; bu, Napolyon'un Avrupa'daki yenilmezlik efsanesinin kırıldığı ilk büyük yenilgiydi ve kıta çapında direniş hareketlerine ilham verdi.",
   kaynak:"Encyclopaedia Britannica, 'Battle of Bailén': 19 Temmuz 1808; teslim antlaşması 22 Temmuz · C. J. Esdaile, The Peninsular War (2002)", yer_kon:[38.0956,-3.7789] },
 
-{ kimlik:"m-014618", t:"1810-05-25", b:"Buenos Aires'te Mayıs Devrimi — Amerika'da bağımsızlık sürecinin başlaması", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["isyan","toprak-kayip","konu-askeri","konu-isyan"],
-  d:"İspanya'nın Napolyon işgali altında meşruiyetinin sarsılmasından yararlanan Buenos Aires kreolleri, kraliyet valisini görevden alıp kendi geçici hükümetini kurdu; bu, sonraki on beş yılda bütün kıta Amerika'sının bağımsızlaşacağı sürecin ilk büyük kıvılcımıydı.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", yer_id:"Buenos Aires", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: 25 Mayıs 1810 ve cuntanın kurulması iki kaynakta uyumlu. [k2: encyclopedia.com, 'Buenos Aires', https://www.encyclopedia.com/places/latin-america-and-caribbean/south-american-political-geography/buenos-aires]" },
 
 { kimlik:"m-014629","toprak":false,  t:"1810-09-24", b:"Cádiz Kortesleri'nin toplanması", tur:"reform", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["reform","anayasa","konu-islahat","konu-hukuk"],
@@ -718,10 +710,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Agustín de Iturbide komutasındaki Üç Güvence Ordusu Meksika City'ye girerek üç asırlık İspanyol egemenliğini sona erdirdi; kayıp, İspanya'nın Kuzey Amerika'daki en büyük ve en zengin kolonisinin sonuydu.",
   kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-89) BULUNDU, tek kaynak, çift teyit YOK: 27 Eylül 1821; \"l'entrata trionfale ... il 27 settembre 1821\"; EI Messico, T messico_(Enciclopedia-Italiana)/" },
 
-{ kimlik:"m-014947","toprak":true,  t:"1824-12-09", b:"Ayacucho Savaşı — Güney Amerika'da İspanyol egemenliğinin fiilen sonu", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Antonio José de Sucre komutasındaki bağımsızlıkçı ordu, son büyük kraliyetçi orduyu Ayacucho'da yenilgiye uğrattı; bu zafer, üç asırlık İspanyol Güney Amerika imparatorluğunun fiilen sona ermesi anlamına geliyordu. Küba ve Porto Riko dışında bütün kıta Amerika kolonileri bu tarihe dek kaybedilmişti.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi) — bir kıtasal imparatorluğun sonu, dünya güçler dengesini kalıcı biçimde değiştirdi", yer_kon:[-13.1588,-74.2239], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-90) BULUNDU, tek kaynak, çift teyit YOK: 9 Aralık 1824; \"si venne a battaglia (9 dicembre 1824)\"; EI Ayacucho, T ayacucho_(Enciclopedia-Italiana)/" },
 
 // ───────────────────────────────────────────────────────────────────
 // VII. 19. YÜZYIL İÇ ÇATIŞMALARI VE SON (1833-1923)

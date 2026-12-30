@@ -161,7 +161,6 @@ window.OLAYLAR_LAB19_2S_P1 = [
   kaynak:"Neue Deutsche Biographie, 'Lothar I.' (Schieffer 1987, deutsche-biographie.de/sfz54387.html): «dem jüngsten Sohne Karl die provenzalisch-burgund. Rhonelande mit Lyon»; «Am 23.9.855 ließ L. sich als Mönch in Prüm aufnehmen und starb dort sechs Tage später.» · hassasiyet: GÜN",
   kesinlik:"gun",
   hassasiyet:"gun" },
-];
 // =====================================================================
 // OLAYLAR_LAB19_2S_P2 — LAB 19 Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 27-52, B tipi)
 // 19 Kasım 2026 · alt ajan · yalnız bu oturumda OKUNAN kaynağa dayanır (TDV katade-b-idris, belgrad,
@@ -170,7 +169,6 @@ window.OLAYLAR_LAB19_2S_P1 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P2. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P2 = [
 { taraflar: ["mekke-serifligi"], kimlik:"m-006325","toprak":true,  t:"1200-05-13",
   kesinlik:"gun",
   hassasiyet:"gun",
@@ -287,8 +285,7 @@ window.OLAYLAR_LAB19_2S_P2 = [
   kisiler:"Emîr Süleyman Çelebi",
   d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı. Devlet hazinesini ve arşivini Rumeli'ye taşıyan Süleyman, Edirne'de hükümdarlığını ilân etti; böylece Osmanlı ağırlık merkezi bir süre Balkanlar'a kaydı.",
   ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin suleyman-celebi dilimi f'si kayıtlarda 1402-07-28 (Ankara günü) yazılıdır; bu madde 08-20'dir — dilim ucu yerleşim ucunda (UMIT) düzeltilecektir.",
-  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" }
-];
+  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P3 — LAB19 Değişmez 2s kapsam borcu, parti 3
 // (denetim/LAB19-2s-acik-157.txt satır 53-78) · 21 Kasım 2026 · alt ajan (Sonnet)
@@ -296,7 +293,6 @@ window.OLAYLAR_LAB19_2S_P2 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P3. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P3 = [
 { kimlik:"m-009697","toprak":true,  t:"1451-06-30",
   k:"fetih",
   onem:4,
@@ -314,8 +310,7 @@ window.OLAYLAR_LAB19_2S_P3 = [
   hassasiyet:"gun",
   d:"VII. Charles'ın komutanı Dunois 1451 baharında Gaskonya'ya girdi; Bordeaux şehri ve Gaskon soyluları 12 Haziran'da, İngiltere'den yardım gelmezse teslim olmayı öngören bir antlaşma imzaladı. Yardım gelmeyince Fransız kuvvetleri 30 Haziran 1451'de şehre girdi ve üç yüz yıllık İngiliz Gaskonya'sı fiilen sona erdi; şehir Ekim 1452'de Talbot'a yeniden açılacaktı.",
   ic_not_d:"ayna: data/kronoloji_cok_fransa.js (satır 22; ikinci kopya data/kronoloji_cok_senkron_0930.js satır 328) — LAB19-2s satır 59: o dosyalar Değişmez 2 evreninde olmadığı için Bordo'nun 1451-06-30 kırılması (İngiltere→Fransa) ±30 günde madde bulamıyordu. 12 Haziran antlaşması günü yalnız Vale (English Gascony 1399-1453) atfıyla, kaynak açılmadı. Bordo 1452-10-23'te yeniden el değiştirir (ayrı kırılma, bu madde kapsamaz).",
-  kaynak:"Royal Historical Society, Transactions of the RHS, «The Last Years of English Gascony, 1451-1453» (Cambridge Core), dipnot: «Dunois' entry into Bordeaux on 30 June 1451» (Escouchy, Chronique, ed. Beaucourt, I, s. 356-58 atfıyla) · A. Curry, «The Gascon Rolls and the end of English Gascony 1451-1453», Gascon Rolls Project (gasconrolls.org): Bordeaux 30 Haziran 1451'de VII. Charles'a düştü · çift teyit: iki bağımsız kaynak 30 Haziran'da birleşir (okuma: kronoloji_cok_fransa.js maddesi, 14.11.2026) · hassasiyet: GÜN" }
-];
+  kaynak:"Royal Historical Society, Transactions of the RHS, «The Last Years of English Gascony, 1451-1453» (Cambridge Core), dipnot: «Dunois' entry into Bordeaux on 30 June 1451» (Escouchy, Chronique, ed. Beaucourt, I, s. 356-58 atfıyla) · A. Curry, «The Gascon Rolls and the end of English Gascony 1451-1453», Gascon Rolls Project (gasconrolls.org): Bordeaux 30 Haziran 1451'de VII. Charles'a düştü · çift teyit: iki bağımsız kaynak 30 Haziran'da birleşir (okuma: kronoloji_cok_fransa.js maddesi, 14.11.2026) · hassasiyet: GÜN" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P4 — LAB 19 Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 79-105)
 // 19 Kasım 2026 · alt ajan (Sonnet) · yalnız kaynakta OKUNMUŞ ve gün/yıl hassasiyeti teyitli maddeler.
@@ -323,7 +318,6 @@ window.OLAYLAR_LAB19_2S_P3 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P4. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P4 = [
 { kimlik:"m-013495","toprak":true,  t:"1736-09-13",
   k:"kurulus",
   onem:2,
@@ -374,8 +368,7 @@ window.OLAYLAR_LAB19_2S_P4 = [
   ic_not_d:"ayna: data/kronoloji_cok_fransa.js (aynı madde, t 1833-07-28). Yer adı yazımı farklıdır (Mustagānim / Müstegānim); eşleştirme için ikisi de yer alanında.",
   ikiz_cekirdek:"data/kronoloji_cok_fransa.js",
   kaynak:"TDV `musteganim`: «28 Temmuz 1833'te Müstegānim'in Türk beyi İbrâhim … Desmichels'in yanına gitti» · ANOM geo 'Mostaganem' (commissariat civil 30 Mayıs 1841) · hassasiyet: GÜN",
-  hassasiyet:"gun" }
-];
+  hassasiyet:"gun" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P5 — Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 106-131)
 // 19 Kasım 2026 · alt ajan (Sonnet) · EVREN AYNALARI: aynı olay kronoloji_cok_*.js'te zaten vardı
@@ -384,7 +377,6 @@ window.OLAYLAR_LAB19_2S_P4 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P5. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P5 = [
 { kimlik:"m-015280","toprak":true,  t:"1839-05-13",
   k:"isgal",
   tur:"isgal",
@@ -499,7 +491,6 @@ window.OLAYLAR_LAB19_2S_P5 = [
   ikiz_cekirdek:"kronoloji_cok_fransa.js",
   ic_not_d:"ayna: kronoloji_cok_fransa.js (t 1918-10-07). Sûr ve Deyrülkamer: zincir Beyrut'tan devralındı — BEYANLI YAKLAŞIKLIK (yerleşim kaydı 1918-10-08, düzeltme UMIT'te). Trablusşam: TDV yalnız 'Ekim 1918' der, 13 Ekim günü kaynaksızdır; bu maddede gün iddiasına bağlanmadı. Sayda'yı TDV'ye göre ilk İngilizler aldı. OETA West 23 Ekim kuruluşu arama özetinde görüldü, akademik metin açılmadı. Ba'lebek bu maddeye BAĞLANMADI.",
   kaynak:"TDV 'beyrut' — '7 Ekim 1918'de Fransız kuvvetlerinin bölgeyi işgal etmelerine kadar' · TDV 'trablussam' — 'Trablusşam 1918 Ekiminde Fransızlar tarafından işgal edildi' · TDV 'sayda' — 'Ekim 1918 başında İngilizler tarafından işgal edildi' · hassasiyet: GÜN" },
-];
 // =====================================================================
 // OLAYLAR_LAB19_2S_P6 — Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 132-157)
 // 19 Kasım 2026 · alt ajan (Sonnet) · EVREN AYNALARI + YENİ MADDELER: kaynak bu oturumda açılıp okundu;
@@ -509,7 +500,6 @@ window.OLAYLAR_LAB19_2S_P5 = [
 // 132, 133, 147, 148, 149, 151, 152, 154, 155 — bkz. oturum raporu.
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P6 = [
 { taraflar: ["estonya", "sovyet-rusya"], kimlik:"m-017533","toprak":true,  t:"1920-02-02",
   k:"antlasma",
   tur:"antlasma",
@@ -983,3 +973,4 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"LAB19 (19 Kasım 2026): Moberly, The Campaign in Mesopotamia, vol. IV (HMSO 1927), s. 321: «Early that day General Lewin's column occupied Altun Kopri without opposition» (bağlam: 31 Ekim 1918; Mondros mütarekesi 31 Ekim öğle yürürlüğe girdi). Atlasın eski 30 Ekim günü kaynaksızdı (Kerkük zincirinden devralma). Babū ve Cumai Moberly'de adıyla yok, bu iki yerin günü beyanlı kaldı.",
   kaynak:"F. J. Moberly, The Campaign in Mesopotamia 1914-1918, vol. IV (London: HMSO, 1927), s. 321 (https://archive.org/details/in.ernet.dli.2015.210669): «Early that day General Lewin's column occupied Altun Kopri without opposition.» · hassasiyet: GÜN" },
 ];
+// P2-P6 dizileri P1 ile tek dizide birlestirildi (MADDESIZ-3012): denetle.py dosya basina yalniz ILK pencereyi okuyordu.
