@@ -21,7 +21,7 @@ oturumların kayıtlarındaki beyandır. TDV ve iranicaonline'a istek yapılmad�
 
 ## #742 İzmir çevresi 1344-1402
 - Notta 2 cevap var (`cozuldu`, `kosu-bekliyor`).
-- `gezi-beylik`: Kadifekale (1317), Urla (1329), Bornova (1329), Menemen (1313) noktaları var. `kasa3`te bu dört nokta yok; `main`de Kadifekale yok (ötekiler `main`de ölçülmedi).
+- `gezi-beylik`: Kadifekale (1317), Urla (1329), Bornova (1329), Menemen (1313) noktaları var. `kasa3`te bu dört nokta yok; dördü `main`de de yok.
 - Kaynaklar (depo): F. Adıtatar, Tarih Araştırmaları Dergisi 39/68 (2020), s. 183, 199; H. Arslan (2016); V. Günay, Tarih İncelemeleri Dergisi 23/2 (2008), s. 185; R. Duran (1996).
 
 ## #743 Batum / Sohum kıyısı 1490-1578
