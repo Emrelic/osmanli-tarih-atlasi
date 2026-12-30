@@ -64,3 +64,8 @@ Bitiş günü doğru (Passek 16-17 Kasım 1843 J). Baddeley hanların Rusya'dan 
 - `kaynak:` ve `ic_not` ikisi de boş 24 dilim, tümü değişen bir ucu olan eski dilim (9’u Tarım 1705 Cungar). Yeni yazılan dilimlerde yok.
 - Yalnız Vikipedi/Britannica’ya dayanan: İmamlık künyesinde dört madde (m-027213, 027393, 027397, 027413; m-027324 Vikipedi ile bir üniversite sitesine). Metin eski, dal yalnız kamerayı değiştirmiş. m-027413 (8 Mart 1840) için ikinci kaynak yok diye yazılı.
 - Abi merkez 60 dilim; gerekçesiz bağ 0, ama 50'sinde bağın kaynağı «okunmadı», 5'inde merkez günü kaynaksız (beyanlı).
+
+## Kapanış kontrolü: 4bd6daa5d..e8805062a → **GİRER**
+
+- Kaynak söyleneni taşıyor: Gimry ile m-027213 («1829 sonu», ay düzeyi beyanlı); Hunzah-Tlyarata (Baddeley s.90, 130, 235-236, 253, 295; bağlı hanlık, beyanlı); m-946029 (Kuzeev s.9-12); m-027324, 027393, 027397 (s.288-289, 323, 339-341; çevrimler doğru).
+- Veden 1840-03-01 ay düzeyinde doğru: s.347 «Mart ortası» der, Gregoryen Mart sonudur, beyanlı. Küçük not: 1803 yemini s.235'te başlar, atıf «s.235-236» olmalı.
