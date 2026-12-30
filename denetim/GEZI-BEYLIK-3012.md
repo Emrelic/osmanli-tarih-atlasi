@@ -35,6 +35,7 @@ Eretna'da 2, Candar'da 3 madde yayındaki haritada henüz yok (yeni madde); kare
 - **Batum kıyısı (#743):** Batum ve Acara Güryel ile Osmanlı arasında beş kez el değiştiriyor; Sohum 1490 İmereti, 1555 Megrelya. Güryel künyesi 1490'da başlıyor.
 - **Eflani 1292:** Candaroğulları; künye 1309 yerine 1292'de başlıyor.
 - **Kırşehir 1381-1389 (#744):** Kadı Burhâneddin yerine Osmanlı; ona geçiş Kosova savaşından sonra, 1389.
+- **Kadı Burhâneddin 1381:** 9 Şubat nâiblik maddesi oldu; harita Aralık 1381’de, sultanlıkla değişiyor (13 yer, iki künye; Kırşehir’in Osmanlı dilimi de aynı aydan başlar).
 
 ## Görüldü, düzeltilmedi
 
@@ -59,4 +60,4 @@ Dört tur, her biri rastgele 12 kayıt; kaynak metni yeniden açıldı.
 
 ## Çeviri bekleyen maddeler
 
-Yeni: m-949001 ile m-949032 arası (32 madde). Metni değişen: m-624004, m-007452, m-024196, m-009298, m-023836, m-024280, m-009392; candar ve guria-prensligi künye özetleri. Yalnız gün ya da kaynak: m-009763, m-008778, m-009021, m-009335, m-024255, m-009040, m-023582, m-010063, m-024186; m-940642 (yer listesinden Kırşehir çıktı).
+Yeni: m-949001 ile m-949032 arası (32 madde). Metni değişen: m-624004, m-007452, m-024196, m-009298, m-023836, m-024280, m-009392; candar ve guria-prensligi künye özetleri. Yalnız gün ya da kaynak: m-009763, m-008778, m-009021, m-009335, m-024255, m-009040, m-023582, m-010063, m-024186, m-024122, m-024124, m-024126, m-008777. Metni ayrıca değişen: m-940642, m-008781.
