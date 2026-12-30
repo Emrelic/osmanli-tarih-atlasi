@@ -164,12 +164,12 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `azerbaycan` — AYNEN: \"28 Mayıs 1918'de Azerbaycan Demokratik Cumhuriyeti ilân edildi\" · hassasiyet: GÜN · Revan/Ermenistan kolu için TDV kaynağı BULUNAMADI: `ermenistan` slug'ı ÖLÜ (302) ve `gurcistan` maddesi Ermenistan ile Azerbaycan'ın ilân tarihlerini vermiyor. Aynı gün ilânı metinde yazıldı, TDV'ye DAYANDIRILMADI · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Azerbaycan' (islamansiklopedisi.org.tr/azerbaycan)" },
 
 // ── 1918 · Halep ─────────────────────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-017354","toprak":true,  tur:"isgal", t:"1918-10-27", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Halep",
+{ taraflar: ["osmanli"], kimlik:"m-017354","toprak":true,  tur:"isgal", t:"1918-10-26", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Halep",
   b:"Halep'in Arap ve İngiliz kuvvetlerince işgali",
-  gun:"27 Ekim 1918", yer:"Halep", kisiler:"Arap kuvvetleri, İngiliz ordusu",
+  gun:"26 Ekim 1918", yer:"Halep", kisiler:"Arap kuvvetleri, İngiliz ordusu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
-  d:"Filistin cephesinin çökmesinin ardından kuzeye ilerleyen kuvvetler Halep'e girdi; şehir önce Arap, ardından İngiliz birliklerinin eline geçti. Mondros Mütarekesi'nden üç gün önce gerçekleşen bu işgal, Osmanlı Devleti'nin Suriye'deki dört asırlık idaresini fiilen bitirdi.",
-  kaynak:"TDV `halep` — AYNEN: \"şehir önce Arap kuvvetleri, ardından da İngilizler tarafından işgal edildi (27 Ekim 1918)\" · hassasiyet: GÜN" },
+  d:"Filistin cephesinin çökmesinin ardından kuzeye ilerleyen kuvvetler Halep'e girdi; şehir önce Arap, ardından İngiliz birliklerinin eline geçti. Mondros Mütarekesi'nden dört gün önce gerçekleşen bu işgal, Osmanlı Devleti'nin Suriye'deki dört asırlık idaresini fiilen bitirdi.",
+  kaynak:"TDV `halep` — AYNEN: \"şehir önce Arap kuvvetleri, ardından da İngilizler tarafından işgal edildi (27 Ekim 1918)\" · hassasiyet: GÜN · Allenby raporu 31.10.1918, London Gazette 31087 (30.12.1918), s. 15190: Arap müfrezesi 25-26 Ekim gecesi şehre girdi, 26 Ekim sabahı süvari şehri dolandı · gün rapordan, TDV 27 Ekim der (birleşik tur 6)" },
 
 // ── 1920 · Bakü ──────────────────────────────────────────────────────
 { kimlik:"m-017551","toprak":true,  tur:"isgal", bolge:4, ic_not_bolge:"KRON-DUNYA-BOLGE-1109: 3→4 — doğrudan komşunun yıkılışı (ölçüt 4); Ankara-Moskova kara bağlantısını açtı.", t:"1920-04-27", k:"isgal", onem:3, dunya:3, kapsam:"dis", yer_id:"Bakü",
