@@ -35,3 +35,12 @@ Evren `0a88e9329c..471d8ef282`: 4 yerleşimin `isg:` alanı (Urfa, Antalya, Nika
 - Adana'nın işgali için kronolojide madde bulunamadı; gün düzeltilirken eklenebilir.
 
 Açılamayan: arastirmax.com'daki Kilis makalesi (403, zorlanmadı). TDV maddeleri kural gereği istenmedi.
+
+## Ek: 471d8ef282..0a7a0ad6e0 (30.12.2026)
+
+**Karar: GİRER.** YANLIŞ 0, BEYANSIZ 0.
+
+- Adana `isg:` 1918-12-21 ve m-943420: Günay ch09 ve Bozkurt (2018) ile aynı; valinin 24 Aralık raporu da Günay metninden doğru aktarılmış. `girdi.yukle()` Adana için 1918-12-21 → 1922-01-05 veriyor. Eski günü taşıyan `yer_yama_cukurova_isg_0907.js` yüklenmiyor, sonucu etkilemiyor.
+- Ç-ADANA-1918 ve Ç-ANTEP-1919 kapanışları okunan metinlere uygun; Ç-IKARYA-1912 satırındaki Özcan açıklaması düzeltilmiş.
+- m-017455, m-017642 ve m-017542 için önceki notlar kapandı: iç notlar yeni günlerde, Çelebi `kaynak:` alanında.
+- Açık kalan: Ç-KILIS-1921 (önerim 07.12.1921). `denetle` koşturulmadı; değişen iki veri dosyasında `node --check` temiz.
