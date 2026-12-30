@@ -492,3 +492,42 @@ merkezin örtüşen dönemi **kaynak alansız 149** (7 ve 10 bu sınıfta) · me
 merkezde aynı sahipli dönem eşleşmeyen 88 (bir kısmı Nâdirâbâd gibi zincirin başka kayıttan alınması; ayrıca incelenmedi).
 **Hüküm: birleşemez** (YANLIŞ+BEYANSIZ 3 > 1). Gereken: m-945037'nin iki iddiası kaynaklansın ya da çıkarılsın; 149 dilimde
 merkez dönemi kaynaklansın ya da «merkez dönemi kaynaksız» beyan edilsin; 30 zincirleme devralma çözülsün; bağ cümlelerine kaynak.
+
+## gezi-orta-asya-3012 = 7734747a5 (yeniden örneklem, KASA düzeltmesi sonrası)
+
+Tohum 30122026; önceki bölümde bakılanlar hariç. Havuz ① 1cb964325..7734747a5: **866** (863 dilim, 3 madde; bakılmamış 856).
+Havuz ② 25bb672087..7734747a5 (ce9f91dee dalın atası değil): **1126** (1076 dilim, 49 madde, 1 devlet; bakılmamış ve ①'de seçilmemiş 1101).
+Gerekçeli bağ havuzu («bağ gerekçesi (kaynak okunmadı)»): **207**. Okunan: UNESCO HCCA V-VI (archive.org PDF, sayfa metni; V s.119, s.232 ve VI s.41 görüntü),
+Bartol'd 1927 (archive.org), Sargent 2004, Imperial Gazetteer Afghanistan 1908, Омск 2022, Tarikh-i-Rashidi (metin). TDV'ye istek yok.
+
+| # | Kayıt | Sonuç |
+|---|---|---|
+| A1 | Ebîverd transkaspi 1918-07-14 (abi Aşkabad) | BEYANLI (merkez günü Sargent'ta var) |
+| A2 | Betpakdala kazakistan 1991 | BEYANLI (VI s.257) |
+| A3 | Balkanabat turkistan-ossc 1920 | BEYANLI; bağın «aynı vergi topluluğu» sözü V s.66'dan fazlasını söylüyor |
+| A4 | Andican rusya-gecici-hukumet 1917 | BEYANLI |
+| A5 | Kalât (Zâbul) safevi 1622 | BEYANLI (Gazetteer s.71, V s.260 doğru) |
+| A6 | Tarin Kowt babur 1526 | BEYANLI (Gazetteer s.61, V s.279 doğru) |
+| A7 | Kalât (Zâbul) timurlu 1383 | BEYANLI (merkez TDV, açılmadı) |
+| A8 | Nehbandân afsar 1736 | BEYANLI |
+| B1 | Atbasar kolçak 1918-19 | BEYANLI (Омск s.13, s.178) |
+| B2 | Navoiy buhara-hc 1920 | BEYANLI (V s.57, 60; Çetin açılmadı) |
+| B3 | Ölgiy yuan | BEYANLI (V s.142, 222) |
+| B4 | Gazne durrani 1747 | VAR (V s.289-290) |
+| B5 | Qaranghu Toghai buhara 1584-1646 | BEYANLI; bağ cümlesi (V değil, Gazetteer s.83) XIX. yy Murad Bey'i anlatıyor, XVI. yy bağını göstermiyor |
+| B6 | Belh cagatay 1227-1370 | BEYANLI (başlangıç kaynaksız diye yazılı; Rashidi) |
+| B7 | Merv turkistan-ossc 1919-05..07-15 | VAR (Sargent s.33) |
+| B8 | Kızılkum boşluk | BEYANLI |
+| B9 | Almatı sovyet 1917-11-07 | BEYANLI (VI s.157 genel bölge cümlesi, Vernıy'i anmaz) |
+| B10 | Karşi buhara 1512-1920 | VAR (V s.40-41; VI s.172, 311; başlangıç günü komşu dilimin ic_not'unda) |
+
+①+② sayıları: **VAR 3 · YANLIŞ 0 · BEYANLI 15 · BEYANSIZ 0 · AÇILAMADI 0.**
+
+**③ Özel**
+- m-945037: VAR (V s.231-232, 1877-78 kışı). Küçük eksik: kaynak son şahın elinde kalanlara Panc'ın sol kıyısındaki emlâkdâr topraklarını da sayar; madde «yalnız» deyip bunu atlıyor.
+- m-945044: VAR (Bartol'd 1927 s.229-230: işgal, Hudayar'ın itirazı, 1876'da Kaufman'ın Buhara mülkü saydığı).
+- UNESCO sayfa numaraları: yeni 233 atıftan rastgele 10'u (V s.35, 42, 60, 70-71, 119-120, 142/210, 291-296; VI s.41, 43, 310) doğru sayfada. Hangi 12'sinin düzeltildiği listelenmemiş, tek tek o 12 sınanmadı.
+- Gerekçeli 207'den 3: Betpakdala 1429 (aynı çöl), Janaozen 1600-1881 (Mangışlak yarımadası), Spin Boldak 1819 (Kandehar ovası ucu): **üçü de abi merkez bağı olarak makul**.
+- Kayda değer (örneklem hükmüne girmedi): Janaozen/Mangışlak'ta «turkmen → 1881» ucu, merkezin kaynağı (V s.128, XVI-XVIII. yy) ile taşınmıyor; VI s.41 Mangıstav'ın Rus denetimine Hive'nin düşüşüyle (1873) girdiğini yazıyor, dalda Üstyurt ve Beyneu buna göre 1873'e çekilmişti.
+
+**Hüküm: birleşebilir** (YANLIŞ+BEYANSIZ 0).
