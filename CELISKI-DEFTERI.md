@@ -2120,3 +2120,26 @@ Demirel s. 77: 5 Nisan 1922 (Süveyde'de ilan; künye) · Archontology (BOAAHC'y
 
 ## Ç-HALEP-1918'e ek (30 Aralık 2026, levant-3012)
 G. Antonius, The Arab Awakening (1938; okundu): Arap kuvvetleri 25 Ekim öğleden sonra girdi, İngiliz süvarisi ve Arap nizamî birlikleri 26 Ekim sabahı. Allenby raporuyla aynı gün; ama Antonius'un rapora dayanıp dayanmadığı belli değil, bağımsızlık gösterilemedi. 27 Ekim (TDV) kaldı. Aday: 26 Ekim. AÇIK.
+
+## Ç-ARABISTAN-1920-25 (30 Aralık 2026, gezi-arap4)
+- Mekke'nin Suûdîlere geçişi: TDV Abdülazîz b. Suûd ve Şerîf Hüseyin 16 Ekim 1924 · Toynbee, Survey 1925 I s. 300 ve Chronology s. 6: 13 Ekim · Philby 1930: Ekim ortası · B.R. 527: Ekim. 13 Ekim'i veren tek bağımsız yazar var; TDV günü kaldı. AÇIK.
+- Ebhâ: TDV Ebhâ İdrîsî 1919, Suûdî 1922 · Philby 1930 s. 276 yaz 1920, Âiz ailesinden · B.R. 527 s. 301: 1920 · Survey 1925 I s. 288: iç kesimde Âiz ailesi. Seçilen: yaz 1920 (1920-06-21 temsilî). KAPALI.
+- Medine: Survey 1925 I s. 306 ve TDV 5 Aralık 1925 · Chronology eki 6 Aralık. Seçilen: 5 Aralık. KAPALI.
+- Cevf: TDV 1921 · Philby 1930 s. 287: 1922 yazından sonra. TDV yılı kaldı. AÇIK.
+- Tâif Antlaşması: atlas künyesi 14 Haziran 1934 · B.R. 527 s. 302: Mayıs 1934. UNTC kaydı 20 Mayıs 1934. Necran ve m-017923 20 Mayıs'a çekildi; künye 14 Haziran'da kaldı. AÇIK.
+- Tâif'in alınışı: TDV 8 Eylül 1924 · Survey 1925 5 Eylül. TDV günü kaldı. AÇIK.
+- Kasîm'de Mısır işgalinin sonu: Lorimer s. 1174: 1842 baharından sonra; Necid'in kalanı Mayıs 1840. Seçilen: 1842, 1 Haziran yaklaşık. KAPALI.
+- Mısır'ın Kasîm'den ilk çıkışı: Lorimer s. 1174 Mısır askerinin Necid'den çıkışını 1824'e koyar, Kasîm'i sonra büyük olasılıkla bağımsız sayar, Suûdî dönüşünü 1835 dolayına yazar · Philby 1930: Türkî 1827'de Kasîm'i aldı. Atlas Philby'yi izler (Mısır 1827'ye kadar, sonra Suûdî); veri değişmedi. AÇIK.
+## Ç-YEMEN-UMMAN-FAS (30 Aralık 2026, gezi-arap4)
+- San'a'nın Osmanlı elinden çıkışı: atlas 1635 (TDV yemen, bütün eyalet) · B.R. 527 s. 255-256: 1629. Şehir için 1629, kıyı için 1635 yazıldı. KAPALI.
+- Maskat'ın Portekiz'den alınışı: TDV yıl düzeyinde ayrışır (1620/1650) · Lorimer I/1 s. 402: 23 Ocak 1650. Seçilen: 1650-01-23. KAPALI.
+- Zebîd'in Memlüklere geçişi: TDV Tâhirîler Şevval 922 (Kasım 1516) · m-010605 hakemliği 20 Haziran 1516. Künye maddesi m-024977 hakemli güne çekildi. KAPALI.
+- Merakeş'in Sa'dîlere geçişi: TDV 1524 · Meakin s. 117: 1519 · el-Ufrânî (Houdas 1889) 930 / 1523-24 · Castries, Espagne I: Haziran 1527'den üç yıl önce. 1524 doğrulandı. KAPALI.
+- Fas'ın Sa'dîlerce geri alınışı: TDV aynı yıl (1554) · Grammont s. 82: Bicâye seferi (1555) sürerken. TDV Fas 23 Eylül 1554, TDV Vattâsîler 22 Eylül 1554 verir; TDV günü (23 Eylül) yazıldı. KAPALI.
+- Ebû Hassûn'un Fas'a girişi: el-Ufrânî ve Castries 9 Ocak 1554 · Cour 6 Ocak. Seçilen: 9 Ocak. KAPALI.
+- Bû Ukbe savaşı: el-Ufrânî s. 39 8 Safer 943 Cuma / 28 Temmuz 1536 (haftanın günü tutuyor) · Castries 24 Temmuz. Seçilen: 28 Temmuz; paylaşım antlaşmasının günü yok. Eski 19 Haziran 1536 savaştan önceydi. KAPALI.
+- Vâdidernâ savaşı ve Miknâs'ın alınışı: kaynaklar 1544/1545 ve 1547/1548 diye ayrışır. Castries'in belgeleri izlendi: Eylül 1545, 20 Ağustos 1547 (Miknâs için en geç gün). KAPALI.
+- Maskat: Lorimer I/1 s. 402: 23 Ocak 1650 kale (m-012532), 26 Ocak 1650 ticaret evi (m-012534 ve m-012535, aynı olay). m-012532 imamı Nâsır b. Mürşid yazar, Lorimer Sultân b. Seyf dönemini verir. AÇIK (yalnız imam adı).
+- Berber'in Mehdîlere geçişi: Gleichen 1905 s. 249 ve Wingate 1891 bir yerde 20 Mayıs 1884 · Gleichen'in Berber maddesi ve Wingate'in tanık anlatısı 26 Mayıs. Atlas 20 Mayıs'ta kaldı. AÇIK.
+- Ubeyyid'in teslimi: TDV 19 Ocak 1883 · Gleichen s. 246-247: 17 Ocak. TDV günü kaldı. AÇIK.
+- Bahreyn'in Umman'ca alınışı: Lorimer 1717 · öteki anlatılar 1718. Veri yazılmadı. AÇIK.
