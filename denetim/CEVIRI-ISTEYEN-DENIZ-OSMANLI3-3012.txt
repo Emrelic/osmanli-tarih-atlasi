@@ -1,0 +1,81 @@
+# kimlik	ne	gun	dosya	baslik (76507609a ile karsilastirma)
+m-012347	d	1635-10-22	kronoloji_arabistan.js	Osmanlı çekilişi tamamlandı — imamet bağımsızlığını kazandı
+m-013022	gun	1696-08-06	kronoloji_kirim.js	I. Petro Azak Kalesi'ni zaptetti
+m-013020	gun	1696-08-06	kronoloji_rusya.js	I. Petro Azak'ı aldı
+m-956001	YENI	1324-01-01	kronoloji_sinir_avrupa_bati.js	Gravinalı John Orsini kontlarını Kefalonya ve Zaklise’den çıkardı
+m-956002	YENI	1357-01-01	kronoloji_sinir_avrupa_bati.js	Leonardo Tocco Kefalonya kontu oldu
+m-956003	YENI	1362-01-01	kronoloji_sinir_avrupa_bati.js	Ayamavra ile Vonitsa Leonardo Tocco’ya geçti
+m-956004	YENI	1331-01-01	kronoloji_sinir_avrupa_bati.js	Brienne’li Walter Ayamavra ile Vonitsa’yı aldı
+m-956005	YENI	1300-01-01	kronoloji_sinir_avrupa_bati.js	Ayamavra Orsini ailesine geçti
+m-956006	YENI	1481-01-01	kronoloji_sinir_avrupa_bati.js	Antonio Tocco Kefalonya ile Zaklise’yi geri aldı
+m-956007	YENI	1483-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Kefalonya’yı aldı
+m-956008	YENI	1485-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Kefalonya’yı Osmanlı’ya bıraktı
+m-956009	YENI	1502-08-30	kronoloji_sinir_avrupa_bati.js	Venedik Ayamavra’yı ele geçirdi
+m-956010	YENI	1503-08-31	kronoloji_sinir_avrupa_bati.js	Ayamavra Osmanlı’ya geri verildi
+m-956011	YENI	1716-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Ayamavra’yı yeniden aldı
+m-956012	YENI	1717-10-01	kronoloji_sinir_avrupa_bati.js	Venedik Preveze ile Vonitsa’yı aldı
+m-956020	YENI	1798-10-06	kronoloji_sinir_avrupa_bati.js	Rus-Osmanlı donanması İyon adalarını Fransızlardan almaya başladı
+m-956021	YENI	1799-03-05	kronoloji_sinir_avrupa_bati.js	Korfu’daki Fransız garnizonu Rus-Osmanlı donanmasına teslim oldu
+m-956022	YENI	1809-10-02	kronoloji_sinir_avrupa_bati.js	İngilizler Zaklise’yi Fransızlardan aldı
+m-956023	YENI	1814-03-22	kronoloji_sinir_avrupa_bati.js	Parga halkı kasabayı İngilizlere teslim etti
+m-956024	YENI	1814-05-01	kronoloji_sinir_avrupa_bati.js	Fransızlar Korfu’yu İngilizlere bıraktı
+m-956030	YENI	1456-05-01	kronoloji_sinir_avrupa_bati.js	Limni halkı Osmanlı valisini kabul etti
+m-956031	YENI	1456-09-01	kronoloji_sinir_avrupa_bati.js	Papalık donanması Limni, Semadirek ve Taşoz’u aldı
+m-956032	YENI	1459-01-01	kronoloji_sinir_avrupa_bati.js	Limni yeniden Osmanlı idaresine girdi
+m-956033	YENI	1459-09-01	kronoloji_sinir_avrupa_bati.js	Osmanlı donanması Taşoz ile Semadirek’i geri aldı
+m-956034	YENI	1464-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Limni’yi aldı
+m-956035	YENI	1466-01-01	kronoloji_sinir_avrupa_bati.js	Venedik İmroz, Taşoz ve Semadirek’i aldı
+m-956036	YENI	1470-06-01	kronoloji_sinir_avrupa_bati.js	Osmanlı donanması İmroz’u geri aldı
+m-956037	YENI	1479-01-25	kronoloji_sinir_avrupa_bati.js	Venedik Limni, Taşoz ve Semadirek’i Osmanlı’ya bıraktı
+m-956040	YENI	1460-09-01	kronoloji_sinir_avrupa_bati.js	Monemvasia papalığın himayesine girdi
+m-956041	YENI	1464-01-01	kronoloji_sinir_avrupa_bati.js	Monemvasia Venedik idaresine geçti
+m-956045	YENI	1309-01-01	kronoloji_sinir_avrupa_bati.js	Çuha Adası Venier ailesine döndü
+m-956046	YENI	1378-01-01	kronoloji_sinir_avrupa_bati.js	Arnavut beyi Ghin Boua Spata İnebahtı’yı aldı
+m-956047	YENI	1296-01-01	kronoloji_sinir_avrupa_bati.js	Bonifacio da Verona Karistos’u Bizans’tan geri aldı
+m-956048	YENI	1365-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Karistos baronluğunu satın aldı
+m-956049	YENI	1252-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Girit’in batısında Hanya’yı kurdu
+m-956050	YENI	1532-01-01	kronoloji_sinir_avrupa_bati.js	Andrea Doria Koron’u ele geçirdi
+m-956051	YENI	1534-01-01	kronoloji_sinir_avrupa_bati.js	İspanyollar Koron’u boşalttı
+m-032506	b	1294-01-01	kronoloji_sinir_avrupa_bati.js	Epir prensesi Thamar'ın Taranto'lu Filippo ile evlenmesi ve İnebahtı ile Vonitsa'nın çeyiz verilmesi
+m-956052	YENI	1798-11-17	kronoloji_sinir_avrupa_bati.js	Ayamavra Rus-Osmanlı donanmasına teslim oldu
+m-956053	YENI	1810-01-01	kronoloji_sinir_avrupa_bati.js	İngilizler Ayamavra’yı Fransızlardan aldı
+m-013233	gun	1715-09-25	olaylar.js	Suda ve Spinalonga kalelerinin fethi — Girit'te son Venedik izinin silinmesi
+m-011223	gun	1552-08-06	olaylar_2s_0920.js	Lugoş (Lugoj) ve Karánşebeş kalelerinin fethi — Temeşvar seferinin devamı
+m-010354	gun	1500-08-10	olaylar_ek.js	Modon ve Koron'un fethi
+m-009135	b	1403-02-01	olaylar_ek3.js	Gelibolu Antlaşması: Selanik ve Misivri'ye kadar Karadeniz kıyısı Bizans'a bırakıldı
+m-013021	gun	1696-08-06	olaylar_ek3.js	Azak Kalesi'nin kaybı
+m-009657	gun	1449-03-24	olaylar_ek5.js	Epir kıyısının katılışı: Arta ve Preveze
+m-010054	gun	1478-06-16	olaylar_ek5.js	Akçahisar'ın (Kruja) fethi ve Arnavutluk'un tamamlanması
+m-011058	b+gun	1540-10-03	olaylar_ek5.js	Anabolu (Nauplion) ve Benefşe'nin (Monemvasia) antlaşmayla devralınması
+m-948001	YENI	1404-01-01	olaylar_ek5.js	Salona yeniden Osmanlı idaresinde: Mora Despotu'nun iki yıllık işgali sona erdi
+m-948002	YENI	1463-01-01	olaylar_ek5.js	Argos'un alınışı: Venedik savaşını başlatan kayıp
+m-948003	YENI	1805-12-01	olaylar_ek5.js	Semendire'nin Sırp isyancılarca alınması
+m-948004	YENI	1807-01-01	olaylar_ek5.js	Belgrad'ın Sırp isyancılara kaybı
+m-948005	YENI	1821-04-30	olaylar_ek5.js	Sisam ve İpsara adalarının Yunan isyanına katılması
+m-948006	YENI	1824-07-02	olaylar_ek5.js	İpsara'nın geri alınması ve adanın yıkımı
+m-948007	YENI	1821-05-02	olaylar_ek5.js	Tinos ve Kiklad adalarının Yunan isyanına katılması
+m-948008	YENI	1828-07-05	olaylar_ek5.js	Kars'ın Ruslara teslimi
+m-948009	YENI	1828-08-28	olaylar_ek5.js	Ahıska'nın Ruslarca alınması
+m-948010	YENI	1828-10-11	olaylar_ek5.js	Varna'nın Ruslara teslimi
+m-948011	YENI	1829-07-09	olaylar_ek5.js	Erzurum'un Ruslara teslimi
+m-948012	YENI	1829-08-20	olaylar_ek5.js	Edirne'nin Ruslara teslimi
+m-948013	YENI	1689-10-21	olaylar_ek5.js	Avusturya kuvvetleri Priştine'de — Kosova'nın işgali
+m-948014	YENI	1689-10-26	olaylar_ek5.js	Piccolomini Üsküp'ü yaktırdı
+m-948015	YENI	1689-11-06	olaylar_ek5.js	Piccolomini Prizren'e girdi
+m-948016	YENI	1690-01-02	olaylar_ek5.js	Kaçanik zaferi — Kosova geri alındı
+m-948017	YENI	1690-08-12	olaylar_ek5.js	Benefşe'nin (Monemvasia) Venedik'e kaybı — Mora'daki son kale
+m-948018	YENI	1715-09-07	olaylar_ek5.js	Benefşe'nin (Monemvasia) geri alınışı
+m-948019	YENI	1821-08-03	olaylar_ek5.js	Benefşe'nin (Monemvasia) Yunan isyancılara teslimi
+m-012334	d	1635-01-01	olaylar_ek6.js	Yemen'in kaybı — Kāsımî imamlarının hâkimiyeti
+m-012893	d+gun	1687-07-24	olaylar_ek6.js	Balyabadra'nın (Patras) kaybı — Mora'nın kuzey kapısı
+m-013236	d+gun	1715-07-03	olaylar_ek6.js	Gördüs'ün (Korint) geri alınışı
+m-012595	gun	1657-11-12	olaylar_ek8.js	Limni ve Semadirek'in geri alınışı
+m-009600	d+gun	1443-11-28	olaylar_ok104.js	İskender Bey Kruja'yı (Akçahisar) ele geçirdi — Arnavut direnişi başlıyor
+m-014537	b	1806-12-25	olaylar_p0056.js	Miloradoviç’in Bükreş önüne varması: Eflak’ın Rus işgali
+m-015221	d+gun	1836-09-11	olaylar_p0056.js	Rusların Silistre'yi boşaltması
+m-013836	gun	1770-10-01	olaylar_p0917kosu13.js	Dinyester ağzında Akkirman Kalesi düştü
+m-013833	d+gun	1770-08-30	olaylar_p0917kosu13.js	Kili Kalesi'nin Repnin'e teslimi
+m-014115	d+gun	1789-11-09	olaylar_p0917kosu13.js	Avusturya ordusunun (Coburg) Bükreş'i işgali
+m-014141	d+gun	1790-10-01	olaylar_p0917kosu13.js	Kili Kalesi'nin Ruslara teslimi
+m-009599	d+gun	1443-11-04	olaylar_serhat.js	Haçlı ordusu Şehirköy'ü zaptetti — 'Uzun Sefer'in Nişava kolu
+# silinen kimlikler: m-010095, m-009141

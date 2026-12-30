@@ -2474,6 +2474,20 @@ M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turd
 
 Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle s. 72’den 73’e sürer; Nikarya’yı açıkça 31 Ekim’e bağlar). Atlas 17.11.1912 (Turan). AÇIK.
 
+- Gördüs 1715: TDV Haziran · Finlay s. 265-267: 25 Haziran kıstak, 28 Haziran siper, «3d August» sabahı düşüş (ay adı dizgi hatası; dipnotta Brue «July 4») · Setton 1991, s. 428: beş günlük bombardıman, gün yok. Seçilen 3 Temmuz 1715; günü taşıyan tek kaynak Finlay’dir. AÇIK (ikinci gün kaynağı aranabilir).
+- Balyabadra 1687: TDV Ağustos · Setton 1991, s. 299, not 39: muharebe 24 Temmuz, kent hemen ardından alındı · Finlay s. 219-220: yalnız «22 Temmuz gecesi» ve hemen boşaltma, 24 Temmuz’u vermez. Seçilen 24 Temmuz 1687 (gün yalnız Setton’da; Finlay ayı doğrular). KAPALI.
+- Limni 1656-57: TDV Temmuz 1656 ve Kasım 1657 · Setton 1991 20 Ağustos 1656 ve 12 Kasım 1657. Bitiş 12 Kasım (TDV ayıyla uyumlu); başlangıç TDV ayında kaldı, ikinci bağımsız kaynak yok. AÇIK.
+- Bozcaada 1656-57: TDV 13 Temmuz 1656, 25 Ağustos 1657 · Setton 1991 8 Temmuz 1656, 31 Ağustos 1657. TDV kaldı. AÇIK.
+- İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
+- Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
+- Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921, s. 239 1463-1464, «The actual date is uncertain»; Senato kararı 21 Eylül 1464. Atlasa 1464 (yıl) yazıldı: Setton II’nin yasal açık kopyasını denetçi bulamadı. AÇIK.
+- Monemvasia 1821: Gordon 3 Ağustos · Prokesch-Osten I (1867), s. 100 3 Ağustos · isyancı bildirisi 22 Temmuz Jülyen (Pouqueville III) · Finlay 1861, s. 260-261 5 Ağustos · Jervis ağustos sonu. Seçilen 3 Ağustos 1821. Prokesch-Osten’in Gordon’dan bağımsızlığı gösterilemedi; çift teyit sayılmaz. KAPALI.
+- Monemvasia 1540: antlaşma 3 Ekim · fiilî devir Kasım (Miller 1908, böl. XIV). Dilim Kasım, ortak madde m-011058 antlaşma günü. KAPALI.
+- Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
+- Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
+- Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
+- Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
+- Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
 ## Ç-OSMANLI3-3012-1 — Azak'ın kaybı, 1696 (30 Aralık 2026, gezi-osmanli3)
 
 TDV (depodaki alıntı): 7 Muharrem 1108 = 6 Ağustos 1696 · Rus anlatısı: 18-19 Temmuz Jülyen = 28-29 Temmuz Gregoryen · Kurtaran, Belleten: 26 Temmuz · bir DergiPark makalesi: 19 Temmuz · bir Balıkesir Üniversitesi makalesi: 6 Ağustos. Son üçü yalnız arama özetinde görüldü, okunmadı. Atlasın dört ayrı günü TDV gününde birleşti (1696-08-06), AÇIK.
@@ -2492,7 +2506,7 @@ m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazin
 
 ## Ç-OSMANLI3-3012-5 — Kars'ın Ruslara teslim günü, 1828 (30 Aralık 2026, gezi-osmanli3)
 
-Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05), AÇIK.
+Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05). Saygılı'nın bütün dizisi iki gün kayıktır; ayrı bir tanık sayılmaz. KAPANDI: 5 Temmuz 1828.
 
 ## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
 
@@ -2620,3 +2634,14 @@ Kısaltmalar: Setton 1991 (Venice, Austria, and the Turks), Setton II (Papacy an
 - Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
 - Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
 - Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
+## Ç-OSMANLI3-3012-7 — Kili'nin Ruslara düşüşü, 1770 (30 Aralık 2026, gezi-osmanli3)
+
+Iorga, GOR IV (1911), s. 497: 30 Ağustos · Sytin askerî ansiklopedisi «Килия»: 21 Ağustos Jülyen = 1 Eylül. Akademik monografinin günü seçildi (1770-08-30); üçüncü kaynak okunmadı, AÇIK.
+
+## Ç-OSMANLI3-3012-8 — Vidin'in Avusturya'ya düşüşü, Ekim 1689 (30 Aralık 2026, gezi-osmanli3)
+
+TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alıntı): varoş 15, iç kale 19 Ekim · Iorga, GOR IV (1911), s. 246: 29 Ekim, çetin bir savaştan sonra. Üçü de Ekim der; veri ay düzeyinde (1689-10-01) bırakıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
+
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: muharebenin ardından ikisi de hemen boşaltıldı; 24 Temmuz günü yalnız Setton'dadır (s. 299, not 39). Atlasta Patras 24 Temmuz 1687, İnebahtı ile Missolonghi Temmuz 1687 (ay düzeyi; DENETIM-DENIZ-3012). KAPANDI.
