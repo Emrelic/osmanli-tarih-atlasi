@@ -102,15 +102,6 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Schwerin'in 1161'de Aslan Heinrich'çe kurulduğu ve kont merkezi olduğu Treccani'den (okundu). Kontluk döneminde atlas sahibi 'almanya' (Kutsal Roma) yazıldı; kaynakta Schwerin kontunun HRE tâbiliği ayrıca adlandırılmıyor.",
   kaynak:"ADB 'Albrecht II.' (Deutsche Biographie, deutsche-biographie.de/sfz56550.html, okundu): Albrecht «gelangte durch Vertrag vom 1. Dec. 1358, gegen Zahlung einer Summe von 10000 Mark löth. Silb. an den Grafen Nicolaus, in den Besitz derselben» · Treccani 'Schwerin' (okundu): «Capoluogo di contea … passò al Meclemburgo nel 1358» · hassasiyet: GÜN" },
 
-{ taraflar: ["mecklenburg-dukaligi"], kimlik:"m-014760", t:"1815-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
-  yer_id:"Schwerin",
-  b:"Mecklenburg-Schwerin dükalığı büyük dükalık unvanını aldı",
-  gun:"1815",
-  yer:"Schwerin",
-  etiket:["siyaset"],
-  ic_not_ham_d:"Mecklenburg-Schwerin Dükü Friedrich Franz I 1815'te büyük dükalık ('großherzogliche Würde') unvanını aldı; Mecklenburg dükalığı (1348-1815) künyesi bu noktada sona erer, ülke Alman Konfederasyonu içinde büyük dükalık olarak sürer.", d:"Mecklenburg-Schwerin Dükü Friedrich Franz I 1815'te büyük dükalık ('großherzogliche Würde') unvanını aldı; Mecklenburg dükalığı (1348-1815) bu noktada sona erer, ülke Alman Konfederasyonu içinde büyük dükalık olarak sürer.",
-  ic_not_d:"YALNIZ YIL teyitli; gün (Viyana Kongresi Nihai Senedi 9 Haziran 1815 çevresi) kaynakta okunmadı → YYYY-01-01 + yıl hassasiyeti. Künye mecklenburg-dukaligi t = 1815-01-01 ile aynı.",
-  kaynak:"Deutsche Biographie, 'Mecklenburg' (deutsche-biographie.de/sfz59704.html, okundu): «1815 nahm er die großherzogl. Würde an»; Schwerin 'erst im 16. Jh. zur festen Residenz' · hassasiyet: YIL" },
 
 // ---------------- A · Stettin (Pomeranya Dükalığı) ----------------
 { taraflar: ["pomeranya-dukaligi"], kimlik:"m-012364", t:"1637-03-10", k:"hukumdar", onem:3, dunya:1, kapsam:"dis",

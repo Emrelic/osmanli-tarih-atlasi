@@ -387,7 +387,7 @@ window.OLAYLAR_EK10 = [
   b:"Mecklenburg dükleri büyük dük unvanını aldı",
   yer:"Schwerin", yer_id:"Schwerin",
   d:"Viyana Kongresi düzeni içinde Mecklenburg-Schwerin ve Mecklenburg-Strelitz hükümdarları büyük dük oldu.",
-  kaynak:"Deutsche Biographie «Friedrich Franz I.» (deutsche-biographie.de/sfz56970.html): «Am 17. Juni erhielten beide mecklenburgische Fürsten die großherzogliche Würde» (1815)", yer_kon:[53.629,11.415] },
+  kaynak:"Deutsche Biographie «Friedrich Franz I.» (deutsche-biographie.de/sfz56970.html): «Am 17. Juni erhielten beide mecklenburgische Fürsten die großherzogliche Würde» (1815) · Deutsche Biographie «Mecklenburg» (deutsche-biographie.de/sfz59704.html): «1815 nahm er die großherzogl. Würde an» · yıl hassasiyetli kopya m-014760 (1815-01-01) birleşik-3012'de kaldırıldı", yer_kon:[53.629,11.415] },
 
 { taraflar:["prusya", "isvec"], kimlik:"m-950110","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1815-10-23", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"İsveç Pomeranyası Prusya’ya teslim edildi — Stralsund’da bayrak değişti",
