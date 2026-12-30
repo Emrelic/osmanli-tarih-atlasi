@@ -1938,7 +1938,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"suud-ikinci", ad:"II. Suûdî Devleti (Necid Emirliği)", tur:"devlet", bolge:"arabistan",
-  f:"1824-06-01", t:"1891-01-24", baskent:"Riyad", harita:"suud",
+  f:"1824-06-01", t:"1891-01-01", ic_not_t:"Eski gün 1891-01-24’ün akademik kaynağı yok. TDV yalnız 1891 der; Philby (Arabia, 1930, s. 155) seferin Ocak 1891’de başladığını yazar, savaşın gününü vermez. Yıl düzeyi; yerler ve m-016424 ile aynı gün (Ç-MULEYDA-1891) · GEZI-OSMANLI8-3112", baskent:"Riyad", harita:"suud",
   ozet:"Dir'iye'nin yıkımından sonra Riyad merkezli yeniden kurulan emirlik; Şammar (Reşîdî) emirliğine yenilerek dağıldı. Bkz. [[suud-birinci]], [[suud-ucuncu]].",
   kaynak:"necid",
   kronoloji:[
@@ -1949,7 +1949,7 @@ window.DEVLETLER = [
     { kimlik:"m-027825", odak_yer:["Riyad"], t:"1865-01-01", tur:"bolunme", b:"Faysal b. Türkî'nin ölümünün ardından oğulları Abdullah ile Suûd arasında taht kavgası başladı; İngilizler Suûd'u desteklerken Abdullah Osmanlı himayesine başvurdu", kaynak:"TDV: necid — Faysal'ın 1865'teki ölümünden sonra Abdullah ve kardeşi Suûd arasındaki anlaşmazlıklar ve İngilizlerin Suûd'u desteklediği, Abdullah'ın Osmanlı korumasına yöneldiği. Gün TDV'de VERİLMİYOR (yalnız 1865 yılı, Faysal'ın ölüm yılı) — YYYY-01-01 kaba." },
     { kimlik:"m-027974", odak_yer:["Riyad"], t:"1871-07-15", ic_not_t:"künye maddesi haritadaki Lahsa kırılmasıyla (1871-07-15) aynı güne alındı", tur:"toprak-kayip", b:"Osmanlı seferi Lahsâ'yı ele geçirdi; Doğu Arabistan Necid emirliğinin dışında kaldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Katar' (Z. Kurşun, c. 25, 2022, s. 29-31): https://islamansiklopedisi.org.tr/katar" },
     { kimlik:"m-028315", odak_yer:["Riyad"], t:"1889-01-01", tur:"hukumdar", b:"Mülteci Suûdîler Riyad'a döndü, Abdurrahman b. Faysal emirliği yeniden aldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Suûdîler': https://islamansiklopedisi.org.tr/suudiler" },
-    { kimlik:"m-028370", odak_yer:["Hâil"], t:"1891-01-24", tur:"son", b:"Müleyde yenilgisiyle Şammar (Hâil) emirliği Necid'e hâkim oldu" }
+    { kimlik:"m-028370", odak_yer:["Hâil"], t:"1891-01-01", kesinlik:"yil", tur:"son", b:"Müleyde yenilgisiyle Şammar (Hâil) emirliği Necid'e hâkim oldu", ic_not_t:"Eski gün 1891-01-24’ün akademik kaynağı yok. TDV yalnız 1891 der; Philby (Arabia, 1930, s. 155) seferin Ocak 1891’de başladığını yazar, savaşın gününü vermez. Yıl düzeyi; yerler ve m-016424 ile aynı gün (Ç-MULEYDA-1891) · GEZI-OSMANLI8-3112" }
   ]
 },
 { id:"suud-ucuncu", ad:"III. Suûdî Devleti (Necid ve Hicaz Sultanlığı)", tur:"devlet", bolge:"arabistan",
@@ -1960,7 +1960,7 @@ window.DEVLETLER = [
   kaynak:"abdulaziz-b-suud",
   kronoloji:[
     { kimlik:"m-028652", odak_yer:["Riyad"], t:"1902-01-15", tur:"kurulus", b:"Abdülazîz bin Suûd Riyad'ı geri alarak üçüncü Suûdî devletini kurdu" },
-    { kimlik:"m-028841", odak_yer:["Riyad"], t:"1913-05-04", tur:"toprak-kazanc", b:"Abdülazîz bin Suûd Lahsâ'ya girdi; Osmanlı garnizonunun çıkışı ve Lahsâ idaresinin devri 8 Temmuz 1913'te tamamlandı.", ic_not_b:"eski t: 1913-01-01 (yıl-temsilî). TDV suudi-arabistan: «4 Mayıs'ta Lahsâ'ya girdi»; TDV lahsa: «merkezi Hüfûf'a yerleşti (8 Temmuz 1913)» — iki farklı olay; haritadaki devir günü 1913-07-08 (TDV lahsa) kalır.", kaynak:"TDV İslâm Ansiklopedisi, 'Suûdî Arabistan' (islamansiklopedisi.org.tr/suudi-arabistan) ve 'Lahsâ'" },
+    {"kimlik":"m-028841","odak_yer":["Riyad"],"t":"1913-05-04","tur":"toprak-kazanc","b":"Abdülazîz bin Suûd Lahsâ'ya girdi; Osmanlı garnizonu Katar üzerinden Basra'ya çekildi.","ic_not_b":"eski t: 1913-01-01 (yıl-temsilî). TDV suudi-arabistan: «4 Mayıs'ta Lahsâ'ya girdi»; TDV lahsa: «merkezi Hüfûf'a yerleşti (8 Temmuz 1913)» — iki farklı olay; haritadaki devir günü 1913-07-08 (TDV lahsa) kalır.","kaynak":"TDV İslâm Ansiklopedisi, 'Suûdî Arabistan' (islamansiklopedisi.org.tr/suudi-arabistan) ve 'Lahsâ'","ic_not":"Haritadaki devir günü artık 5 Mayıs 1913 (m-016916); bu madde TDV suudi-arabistan’ın 4 Mayıs gününü taşır, devletin iç kronolojisidir · GEZI-OSMANLI8-3112"},
     { kimlik:"m-028906", odak_yer:["Riyad"], t:"1915-12-26", tur:"antlasma", b:"Darin Antlaşması: İngiltere Necid ve Hasa'daki Abdülazîz'in hâkimiyetini tanıdı, o da İngiltere yanında savaş tutumu aldı (Percy Cox ile imza).", kaynak:"https://www.newsghana.com.gh/treaty-darin-1915-new-saudi-land-came-existence/ ; https://en.wikipedia.org/wiki/Ibn_Saud" },
     { kimlik:"m-029216", odak_yer:["Riyad"], t:"1920-08-31", tur:"ittifak", b:"Abdülazîz ile Asir'in İdrisî lideri Seyyid Muhammed b. Ali el-İdrisî arasında antlaşma imzalandı.", kaynak:"Qatar Digital Library, Ibn Saud-Idrisi antlaşması çevirisi https://www.qdl.qa/en/archive/81055/vdc_100045327440.0x000052 ; https://en.wikipedia.org/wiki/Emirate_of_Asir" },
     { kimlik:"m-029302", odak_yer:["Hâil"], t:"1921-11-02", tur:"toprak-kazanc", b:"Şammar (Hâil) emirliğinin teslimiyle Kuzey Necid'e hâkim oldu" },
@@ -1986,7 +1986,7 @@ window.DEVLETLER = [
   kaynak:"residiler",
   kronoloji:[
     { kimlik:"m-027325", odak_yer:["Reşîd","Hâil"], t:"1835-01-01", tur:"kurulus", b:"Abdullah b. Reşîd, kardeşi Ubeyd ile İbn Ali ailesine karşı mücadeleyi kazanıp Hâil emirliğini ele geçirdi, Reşîdî hânedanının hâkimiyetini kurdu", ic_not_b:"eski b: Abdullah b. Reşîd, kardeşi Ubeyd ile İbn Ali ailesine karşı mücadeleyi kazanıp Hâil emirliğini ele geçirdi, Reşîdî hânedanının hâkimiyetini kurdu (TDV residiler maddesi)", kaynak:"TDV: residiler — «İbn Ali ailesine karşı başlattığı mücadele 1835’te Abdullah b. Reşîd’in Hâil emirliğini ele geçirmesiyle sonuçlandı»" },
-    { kimlik:"m-028369", odak_yer:["Hâil"], t:"1891-01-24", tur:"toprak-kazanc", b:"Müleyde zaferiyle Necid'i ele geçirdi" },
+    { kimlik:"m-028369", odak_yer:["Hâil"], t:"1891-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"Müleyde zaferiyle Necid'i ele geçirdi", ic_not_t:"Eski gün 1891-01-24’ün akademik kaynağı yok. TDV yalnız 1891 der; Philby (Arabia, 1930, s. 155) seferin Ocak 1891’de başladığını yazar, savaşın gününü vermez. Yıl düzeyi; yerler ve m-016424 ile aynı gün (Ç-MULEYDA-1891) · GEZI-OSMANLI8-3112" },
     { kimlik:"m-028653", odak_yer:["Riyad"], t:"1902-01-15", tur:"toprak-kayip", b:"İbn Suûd, Reşîdîler'in elindeki Riyad'ı geri aldı; Suûdî-Reşîdî mücadelesinde dönüm noktası oldu", ic_not_b:"eski b: İbn Suûd, Reşîdîler'in elindeki Riyad'ı geri aldı; Suûdî-Reşîdî mücadelesinde dönüm noktası oldu (TDV residiler maddesi)", kaynak:"TDV: residiler — «İbn Suûd, Riyad’ı geri almayı başardı (15 Ocak 1902)»" },
     { kimlik:"m-028731", odak_yer:["Hâil"], t:"1906-01-01", tur:"savas", b:"Reşîdî Emîri Abdülazîz b. Mut'ab, İbn Suûd'la savaşta öldü; Kasîm bölgesi de Suûdîler'e geçip emirlik zayıflamaya başladı", ic_not_b:"eski b: Reşîdî Emîri Abdülazîz b. Mut'ab, İbn Suûd'la savaşta öldü; Kasîm bölgesi de Suûdîler'e geçip emirlik zayıflamaya başladı (TDV residiler maddesi)", kaynak:"TDV: residiler — «İbn Suûd, 1906’da Reşîdî Emîri Abdülazîz b. Mut‘ab’ın da (Müt‘ib) hayatını kaybettiği savaş sonrasında Kasîm’i de ele geçirerek Reşîdîler’e büyük bir darbe vurdu»" },
     { kimlik:"m-029303", odak_yer:["Hâil"], t:"1921-11-02", tur:"son", b:"Hâil, İbn Suûd'a teslim oldu" }
