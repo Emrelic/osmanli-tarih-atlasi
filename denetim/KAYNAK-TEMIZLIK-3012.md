@@ -12,4 +12,9 @@
 - Bu oturumda yeniden açılmayan, atlastaki "okundu" kaydından alınan alıntılar: m-025896 (Deutsche Biographie), yeni-granada-valiligi (Ruigómez), m-012693 (VLE).
 - Tek dayanağı kalmayan: m-024973 Karadağ 1516 (beyan). Yalnız yıl okunanlar borçta.
 - Płock 7 dilimin JewishGen atıfları (tek dayanak) bu dalda yok; yedek kaynak borçta.
-- "Bamburgh" satırı: The Oxford Companion to British History maddesinin encyclopedia.com kopyası; bu atıf yalnız bit-yasayan3 dalında, burada değiştirilmedi.
+- "Bamburgh": encyclopedia.com atfı yalnız eski bit-yasayan3 metninde vardı; birlesik9’da kayıt English Heritage ve Treccani’ye dayanıyor. DÜZELTME: "bu atıf yayında" bilgisi yanlıştı, yapılacak iş yok.
+
+## 3. Ek (30 Aralık 2026 akşam)
+- TDV/Iranica’ya dayanan kayıtlar: denetim/TDV-YENIDEN-OKU-3112.tsv (siteye istek atılmadı; ajan kaydı, commit ve atıf eşlendi).
+- Płock ve Waimea atıfları: denetim/KAYNAK-TEMIZLIK-BIRLESIK9-3012.patch (taban origin/birlesik9-3012, `git apply`; yalnız kaynak/ic_not).
+- Andrusovo: m-025806 ve m-012691 1667-02-09’a taşındı.
