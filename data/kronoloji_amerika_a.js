@@ -137,7 +137,7 @@ window.KRONOLOJI_AMERIKA_A = [
 { taraflar: ["ispanya", "venezuela-cumhuriyeti"], kimlik:"m-039029","toprak":true,  t:"1845-03-30", b:"Madrid Antlaşması: İspanya Venezuela'nın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:1, kapsam:"dis",
   etiket:["venezuela","antlasma","tanima"],
   yer_id:"Madrid",
-  d:"On yıldan uzun süren bağımsızlık savaşının (1810-1821) bitiminden çok sonra, 30 Mart 1845'te Madrid Antlaşması'yla İspanya Venezuela Cumhuriyeti'nin bağımsızlığını resmen tanıdı. (İspanya Arjantin'i 1842'de tanıdı; EB.)",
+  d:"On yıldan uzun süren bağımsızlık savaşının (1810-1821) bitiminden çok sonra, 30 Mart 1845'te Madrid Antlaşması'yla İspanya Venezuela Cumhuriyeti'nin bağımsızlığını resmen tanıdı.",
   kaynak:"1911 Encyclopaedia Britannica, 'Venezuela': \"It was not till the 30th of March 1845 that the independence of the republic was recognized by Spain in the treaty of Madrid.\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Parantezdeki 'Arjantin 1842' EB 'Argentina' maddesinde 'formally acknowledge... until the year 1842' cümlesinden (yıl); d:'nin ana olgusu değildir." },
 
