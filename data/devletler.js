@@ -6220,6 +6220,10 @@ window.DEVLETLER = [
     { kimlik:"m-025506", odak_yer:["Yogyakarta"], t:"1613-01-01", tur:"hukumdar", b:"Sultan Agung döneminde Cava'nın büyük bölümüne hâkim oldu", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 304: Sultan Agung 1613-1645" },
     { kimlik:"m-026260", odak_yer:["Yogyakarta","Surakarta"], t:"1755-02-13", tur:"son", b:"Giyanti Antlaşması ile Yogyakarta ve Surakarta olarak ikiye bölündü", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 360: 1755; antlaşma günü okunan metinde yok" }
   ,
+    { kimlik:"m-944126", odak_yer:["Trowulan (Majapahit)"], t:"1615-01-01", tur:"toprak-kazanc", b:"Sultan Agung, Mojokerto çevresindeki Virasaba beyliğini aldı", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 306: 1615", kesinlik:"yil" },
+    { kimlik:"m-944127", odak_yer:["Pasuruan"], t:"1616-01-01", tur:"toprak-kazanc", b:"Mataram, Surabaya'nın müttefiki Pasuruan'ı aldı", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 306", kesinlik:"yil", ic_not:"Yıl kaynakta yazılı değil: 1615'ten sonra, 1617'den önce; 1616 BEYANLI YAKLAŞIKLIK." },
+    { kimlik:"m-944128", odak_yer:["Sumenep (Madura)"], t:"1624-01-01", tur:"toprak-kazanc", b:"Mataram Madura Adası'nı aldı", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 308: 1624", kesinlik:"yil" },
+    { kimlik:"m-944129", odak_yer:["Surabaya"], t:"1625-01-01", tur:"toprak-kazanc", b:"Surabaya beş yıllık kuşatmadan sonra Mataram'a teslim oldu", kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 307: 1625", kesinlik:"yil" },
     { kimlik:"m-025460", odak_yer:["Yogyakarta"], t:"1601-01-01", tur:"hukumdar", b:"Kurucu Sutawicaya (Pajang'a karşı ayaklanıp Mataram Sultanlığı'nı kuran vali) öldü; ölümünde sultanlık yirmi beş kadar bölgeyi kapsıyordu", kaynak:"TDV: endonezya (okundu, birebir alıntı).", ic_not:"UÇ BEYANI: 1601-01-01, adı verilen kaynakta bu gezide yeniden okunmadı; gezide yalnız kamera odağı ya da metni düzeltildi." }
   ]
 },
