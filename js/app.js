@@ -6857,7 +6857,9 @@ function isgalGuncelle(t) {
               kayit: ig,   // lejant süzgeci için (kaynağa giden kopyada okunmaz)
             properties: { desen: isgalDesenAdi(ig), renk: ig.renk,
                             sahipRenk: ig.sahipRenk || "#8e0b22",
-                            isgalci: ig.ad === ig.id ? devletAdi(ig.id, t) : ig.ad },
+                            // #664: üretici `avusturya`ya sabit "Avusturya-Macaristan"
+                            // yazıyor (1788'de çağdışı); o günkü adı künye verir.
+                            isgalci: ig.ad === ig.id || ig.id === "avusturya" ? devletAdi(ig.id, t) : ig.ad },
               geometry: { type: "MultiPolygon", coordinates: ig.parca } });
   }
   harita.getSource("isgal").setData({ type: "FeatureCollection",
