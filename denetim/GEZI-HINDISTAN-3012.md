@@ -1,6 +1,6 @@
 # Gezi — Hindistan alt kıtası (30.12.2026, dal gezi-dogu-asya2-3012)
 
-**BİRLEŞMEYE HAZIR: `2420355ee`** (30.12.2026). EMRELIC örnekleminin iki beyansız ucu kapandı:
+**BİRLEŞMEYE HAZIR: `5aee473df`** (30.12.2026). EMRELIC örnekleminin iki beyansız ucu kapandı:
 
 - Asîrgarh: kale 9 Nisan 1819'da teslim oldu (V. Blacker, Memoir, London 1821, s. 420-424, okundu). İngiliz devri ve m-944104 bu güne alındı. 3 Haziran 1818 kalenin düştüğü gün değildir, maratha künyesinin sonudur; kayıtta beyan edildi.
 - m-026749: kaynak yazıldı (W. Thorn, Memoir, London 1818; Cambridge History of India V).
