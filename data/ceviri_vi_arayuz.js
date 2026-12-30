@@ -1020,6 +1020,7 @@ Ceviri.ekle("vi","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["Tháng 9 năm # [chỉ xác minh được năm; ngày chưa được xác minh]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["giữa tháng 9 năm # (nguồn không ghi ngày chinh phục; # tháng 9 năm # ra lệnh tiến quân đến Revan)", "e2eac0a0"],
 "Eylül # ortası":["giữa tháng 9 năm #", "b48bc5df"],
+"Eylül # sonu":["Cuối tháng 9 năm #", "8c193052"],
 "Eylül ortası #":["giữa tháng 9 năm #", "d547b2a3"],
 "Eğik atış":["Bay vòng cung", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Đường vòng cung: bay lên, tiến tới, hạ xuống.", "7f675f45"],

@@ -1081,6 +1081,7 @@ Ceviri.ekle("fr","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["septembre # [seule l'année est confirmée ; jour non confirmé]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["mi-septembre # (jour de la conquête absent de la source ; ordre de marche sur Erevan le # septembre #)", "e2eac0a0"],
 "Eylül # ortası":["mi-septembre #", "b48bc5df"],
+"Eylül # sonu":["Fin septembre #", "8c193052"],
 "Eylül MÖ #":["septembre # av. J.-C.", "80ff4bf9"],
 "Eylül ortası #":["mi-septembre #", "d547b2a3"],
 "Eğik atış":["Vol oblique", "b066ed4d"],

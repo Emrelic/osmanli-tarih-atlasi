@@ -1040,6 +1040,7 @@ Ceviri.ekle("ja","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["#年9月 [年のみ確認済み; 日は未確認]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["#1年9月半ば(征服の日は史料にない; #3年9月#2日 エレバンへの進軍命令)", "e2eac0a0"],
 "Eylül # ortası":["#年9月半ば", "b48bc5df"],
+"Eylül # sonu":["#年9月末", "8c193052"],
 "Eylül ortası #":["#年9月半ば", "d547b2a3"],
 "Eğik atış":["弧状移動", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["放物線：上昇し、進み、下降します。", "7f675f45"],

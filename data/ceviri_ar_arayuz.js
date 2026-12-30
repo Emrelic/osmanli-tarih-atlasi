@@ -1081,6 +1081,7 @@ Ceviri.ekle("ar","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["سبتمبر # [السنة فقط مؤكدة؛ اليوم غير مؤكد]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["منتصف سبتمبر # (يوم الفتح غير مذكور في المصدر؛ أمر الزحف على يريفان # سبتمبر #)", "e2eac0a0"],
 "Eylül # ortası":["منتصف سبتمبر #", "b48bc5df"],
+"Eylül # sonu":["نهاية سبتمبر #", "8c193052"],
 "Eylül MÖ #":["سبتمبر # ق.م", "80ff4bf9"],
 "Eylül ortası #":["منتصف سبتمبر #", "d547b2a3"],
 "Eğik atış":["رمية منحنية", "b066ed4d"],

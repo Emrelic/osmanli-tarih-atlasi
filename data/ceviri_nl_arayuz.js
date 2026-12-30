@@ -1038,6 +1038,7 @@ Ceviri.ekle("nl","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["september # [alleen jaar bevestigd; dag onbevestigd]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["medio september # (de dag van de verovering ontbreekt in de bron; # september # bevel om tegen Erevan op te trekken)", "e2eac0a0"],
 "Eylül # ortası":["medio september #", "b48bc5df"],
+"Eylül # sonu":["Eind september #", "8c193052"],
 "Eylül ortası #":["medio september #", "d547b2a3"],
 "Eğik atış":["Schuine worp", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Schuine worp: stijgen, vooruit, dalen.", "7f675f45"],

@@ -1020,6 +1020,7 @@ Ceviri.ekle("ku","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["Îlon # [tenê sal piştrastkirî ye; roj nepiştrastkirî ye]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["Nîvê Îlon # (roja fethê di çavkaniyê de tune ye; # Îlon # fermana meşîna ser Rewanê)", "e2eac0a0"],
 "Eylül # ortası":["Nîvê Îlon #", "b48bc5df"],
+"Eylül # sonu":["dawiya îlona #", "8c193052"],
 "Eylül ortası #":["Nîvê îlonê #", "d547b2a3"],
 "Eğik atış":["Avêtina xwar", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Avêtina xwar: bilind bibe, pêşve here, dakeve.", "7f675f45"],

@@ -1020,6 +1020,7 @@ Ceviri.ekle("bs","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["Septembar #. [potvrđena samo godina; dan nepotvrđen]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["Sredina septembra #. (dan osvajanja nije naveden u izvoru; #. septembar # naredba za marš na Erivan)", "e2eac0a0"],
 "Eylül # ortası":["Sredina septembra #.", "b48bc5df"],
+"Eylül # sonu":["kraj septembra #.", "8c193052"],
 "Eylül ortası #":["Sredina septembra #.", "d547b2a3"],
 "Eğik atış":["Kosi hitac", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Lučni let: uspni se, napreduj, spusti se.", "7f675f45"],

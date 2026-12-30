@@ -1038,6 +1038,7 @@ Ceviri.ekle("az","arayuz",{
 "Eylül # [yalnız yıl teyitli; gün teyitsiz]":["Sentyabr # [yalnız il təsdiqlidir; gün təsdiqsiz]", "0c9e891e"],
 "Eylül # ortaları (fetih günü kaynakta yok; # Eylül # Revan üzerine yürüyüş emri)":["Sentyabr # ortaları (fəth günü mənbədə yoxdur; # Sentyabr # İrəvan üzərinə yürüş əmri)", "e2eac0a0"],
 "Eylül # ortası":["Sentyabr # ortası", "b48bc5df"],
+"Eylül # sonu":["# sentyabrın sonu", "8c193052"],
 "Eylül ortası #":["Sentyabr ortası #", "d547b2a3"],
 "Eğik atış":["Maili atış", "b066ed4d"],
 "Eğik atış: yüksel, ilerle, alçal.":["Maili atış: yüksəl, irəlilə, en.", "7f675f45"],
