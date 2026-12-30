@@ -33,3 +33,8 @@ Olgu hükümlerinin çoğu görüntü okuyanın genel bilgisine dayanır; düzel
 
 ## Kare boyutu (denetim anayasası 3c)
 TAM BOY tek tek açılan: 247 kare (çekim boyu 624x608, her biri ayrı ayrı). Küçük resim / kolaj: 0. Bazı karelerde ayrıca kırpıp büyütme yapıldı. Dört okuyucu paralel çalıştı; süre bu yüzden kısadır.
+
+## Örneklem sonrası (ornek-gda3-3012, e5a9fa4e5)
+Açık kalemlerin sınıfı: Orsova, Suda/Spinalonga, Ukek/Beldjamen **veri işi** (koşu düzeltmez) · Riyad: koşudan sonra bakılacak · Hotin hata değil (08-28 Stavuçani, 08-30 teslim) · II. Mustafa'nın Edirne'de ölümü kartta TDV alıntılı.
+m-013311'deki Gezer atfı cümleden çıkarıldı (makale o görüşü eleştiriyor). Kare sayımı: 235 bakıldı, içerik temiz demek değildir (örneklem 12'de 3 eski hata buldu).
+
