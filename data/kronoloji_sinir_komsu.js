@@ -55,7 +55,6 @@ window.KRONOLOJI_SINIR_KOMSU = [
   kaynak:"dulkadirogullari", yer:"Ebû Ramâd (Şalâtîn), Feremâ", ic_not_yer:"GEZİ LAB2 30.12.2026: Değişmez 2 evrenine taşındı (maddesiz s: kırılması, Osmanlı+komşu parti 3); `yer` o gün kırılan yerleşimleri adlandırır. Eski dosya: kronoloji_anadolu.js." },
 { kimlik:"m-013195","toprak":true,  t:"1711-07-21", b:"Prut'ta Osmanlı'ya yenildi, Azak geri verildi", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","kayip","konu-askeri"],
-  yer_id:"",
   d:"I. Petro'nun bizzat komuta ettiği ordu, Prut Nehri kıyısında Osmanlı-Kırım kuvvetlerince kuşatıldı; ağır bir askerî felaketten ancak diplomasiyle kurtuldu. Prut Antlaşması ile Azak Osmanlı'ya geri verildi, Taganrog tahkimatı yıkıldı — Petro'nun tek büyük dış siyaset başarısızlığı sayılır.",
   kaynak:"prut-antlasmasi (TDV, doğrulanmış)", ic_not_kaynak:"devletler.js:291'den taşındı, doğrulandı", yer_id:"Yaş", yer:"Taganrog", ic_not_yer:"GEZİ LAB2 30.12.2026: Değişmez 2 evrenine taşındı (maddesiz s: kırılması, Osmanlı+komşu parti 3); `yer` o gün kırılan yerleşimleri adlandırır. Eski dosya: kronoloji_rusya.js." },
 { kimlik:"m-017695","toprak":true,  t:"1922-06-20", b:"Polonya ordusu Katowice'ye girdi — Yukarı Silezya'nın doğusu Polonya'ya geçti", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
