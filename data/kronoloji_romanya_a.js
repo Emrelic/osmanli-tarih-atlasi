@@ -47,8 +47,8 @@ window.KRONOLOJI_ROMANYA_A = [
   etiket:["diplomasi","romanya","rusya"],
   yer_id:"Bükreş",
   d:"Romanya Rus ordularına ülkesinden serbest geçiş hakkı tanıdı; çar buna karşılık Romanya'nın siyasi haklarını ve toprak bütünlüğünü koruma sözü verdi. Sözleşme Rusya'nın 23 Nisan'daki savaş ilanından önce imzalandı.",
-  kaynak:"EB1911 'Rumania': \"A secret convention was signed between Russia and Rumania on the 16th of April, by which Rumania allowed free passage to the Russian armies\"",
-  ic_not:"Tek kaynak. Rumen kaynaklarındaki Jülyen karşılığı (4 Nisan) bu turda okunmadı; EB günü Gregoryen alındı." },
+  kaynak:"İ. Kamil - E. Alpay, «Osmanlı-Rus Savaşı’nda Romanya ve Kuzey Dobruca Sorunu (1877-1878)», Karadeniz Araştırmaları Enstitüsü Dergisi 7/12 (2021), s.75-93: «16 Nisan 1877’de ikili antlaşma imzalamışlardır», https://dergipark.org.tr/tr/download/article-file/1849834 (30.12.2026 metni okundu)",
+  ic_not:"Gün kaynakta aynen var. Jülyen karşılığı (4 Nisan) bu turda okunmadı." },
 { taraflar: ["romanya", "osmanli"], kimlik:"m-039114","toprak":false,  t:"1877-04-26", b:"Rumen meclisi Rusya sözleşmesini onayladı; Osmanlı diplomatik ilişkiyi kesti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["diplomasi","romanya","osmanli"],
   yer_id:"Bükreş",
@@ -77,6 +77,6 @@ window.KRONOLOJI_ROMANYA_A = [
   etiket:["siyaset","romanya","kralik"],
   yer_id:"Bükreş",
   d:"Krallığın ilanından sonra taç giyme töreni Bükreş'te yapıldı. Kraliyet tacı Plevne'de ele geçirilen Osmanlı toplarının çeliğinden yapılmıştı.",
-  kaynak:"EB1911 'Rumania': \"the coronation took place at Bucharest on the 22nd of May 1881. The royal crown was constructed of steel made from Turkish cannon captured at Plevna.\"",
-  ic_not:"Tek kaynak. Atlasta krallığın ilanı 1881-03-26 olarak vardır; bu madde taç giyme günüdür (ilan günüyle karıştırılmamalı). Gregoryen/Jülyen ayrımı EB'de belirtilmiyor; Rumen 10 Mayıs Jülyen karşılığı okunmadı." }
+  kaynak:"Treccani, Enciclopedia Italiana, «Romania»: 14 Mart 1881 krallık unvanı teklifi, «Il 10 maggio avvenne l’incoronazione solenne», https://www.treccani.it/enciclopedia/romania_(Enciclopedia-Italiana)/ (30.12.2026 metni okundu)",
+  ic_not:"Kaynak günü 10 Mayıs 1881 (Jülyen) = 22 Mayıs 1881 (Gregoryen). Atlasta krallığın ilanı 1881-03-26 olarak vardır; bu madde taç giyme günüdür." }
 ];

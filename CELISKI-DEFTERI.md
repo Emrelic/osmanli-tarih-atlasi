@@ -2023,3 +2023,40 @@ ADB 43 (1898), 'Wilhelm, Herzog zu Nassau': 23 Mart 1816. Atlas (m-027037) ve Vi
 
 NDB 10 (1974): 9 Ekim 1436. Atlas (m-024496) ve Vikipedi: 8 Ekim 1436. İkinci bağımsız akademik kaynak okunmadı; gün ve kaynak değiştirilmedi. Araştırma durumu: SÜRÜYOR.
 
+
+## Ç-VIKI-3012-1 (30.12.2026, viki-osmanli) — Andrusovo Ateşkesi günü — KAPANDI: 9 Şubat 1667 (Gregoryen)
+
+Atlas 1667-01-30 (yer_yama/kronoloji_rusya). Internet Encyclopedia of Ukraine "Andrusovo, Treaty of" (1984): "signed 13 January 1667" (takvim belirtilmiyor; Jülyen ise Gregoryen 23 Ocak). Treccani "Polonia": yalnız 1667. İki bağımsız kaynak yok; gün değiştirilmedi.
+SONUÇ (30.12.2026): Europe 1450-1789 (encyclopedia.com) «protocol signed on 30 January 1667» (Jülyen) + atlasın önceki takvim kararı (m-012696; VE Sytin, eski takvim) = 9 Şubat Gregoryen. BRE (bigenc.ru) 401, okunmadı. IEU'nun 13 Ocak'ı azınlıkta. m-012693, m-012694 ve yer_yama satırları 1667-02-09'a taşındı.
+
+## Ç-VIKI-3012-2 (30.12.2026, viki-osmanli) — Lombardiya-Venedik Krallığı'nın kuruluş günü — KAPANDI: 7 Nisan 1815
+
+m-027024: 1815-06-09. Treccani (Dizionario di Storia 2010 ve "Lombardo-Veneto, Regno"): krallık 7 Nisan 1815'te kuruldu. 9 Haziran Viyana Nihai Senedi günü olabilir (okunan kaynakta teyit edilmedi). Madde değiştirilmedi.
+SONUÇ (30.12.2026): Patente Imperiale 7 Nisan 1815 (birincil metin neşri, dircost.unito.it) Treccani'yi teyit etti. m-027024 ve lombardiya-venedik künye f 1815-04-07.
+
+## Ç-VIKI-3012-3 (30.12.2026) — Beust'un başbakanlığı (m-039080) — AÇIK
+Atlas 1867-02-07. ADB 55 (Fischel, «Taaffe», 1910): 7 Şubat 1867. NDB 2 (Rößler, «Beust», 1955): 1.2.1867. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-4 (30.12.2026) — Körber hükümetinin düşüşü (m-039168) — AÇIK
+Atlas 1904-12-31. ÖBL «Koerber»: 31.12.1904 görevden af. NDB 12 (Rieckenberg, 1980): istifa 27.12.1904. İstifa/kabul farkı olabilir (teyit edilmedi). Gün değiştirilmedi.
+
+## Ç-VIKI-3012-5 (30.12.2026) — Brüksel Antlaşması 1516 (m-038682) — AÇIK
+Atlas 1516-12-04 (yalnız Britannica). Treccani, Enciclopedia Italiana «Massimiliano I»: 3 Aralık. İkinci akademik kaynak okunmadı; gün değiştirilmedi.
+
+## Ç-VIKI-3012-6 (30.12.2026) — Karl Albrecht'in Prag töreni (m-038900) — AÇIK
+Atlas 1741-12-17 "Bohemya kralı olarak taç giydi" (yalnız Britannica). NDB 11 «Karl VII.»: 19.12.1741 Prag'da Bohemya kralı olarak biat (Huldigung) edildi; taç giymeden söz etmiyor. İkinci kaynak yok; gün ve metin değiştirilmedi.
+
+## Ç-VIKI-3012-7 (30.12.2026) — Andrássy'nin Dışişleri Bakanlığı (m-039091) — AÇIK
+Atlas 1871-11-06 (Beust'un düşüşü ve ardılı tek maddede). ÖBL «Andrassy»: 13.11.1871 (Beust'tan sonra bakan). ÖBL 6 Kasım'ı vermiyor; ikinci kaynak okunmadı. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-8 (30.12.2026) — I. Lajos'un ölümü (m-038555) — AÇIK
+Atlas 1382-09-10. NDB 24 «Sigismund»: 11 Eylül 1382. İkinci kaynak okunmadı; gün değiştirilmedi.
+
+## Ç-VIKI-3012-9 (30.12.2026) — Andrássy'nin istifası (m-039122) — AÇIK
+Atlas 1879-10-08. ÖBL: istifa 22.9.1879, imparatorca 7.10.1879 ittifak imzasından sonra kabul. 8 Ekim kaynakta yok. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-10 (30.12.2026) — Berdychiv: 1482 kuruluş ↔ 1545 ilk anılış — AÇIK
+sehir_tarihce_onpr_r3a: 1482 "kurulus" (yalnız Britannica). Internet Encyclopedia of Ukraine «Berdychiv»: ilk belge kaydı 1545 (1482'den söz etmiyor). İkinci kaynak okunmadı; kayıt değiştirilmedi.
+
+## Ç-VIKI-3012-11 (30.12.2026) — Hafâir anlaşması: 1910 ↔ 1909 sonu (m-028773) — AÇIK
+Atlas 1910 (yıl; yalnız Vikipedi: Ocak 1910 onaylı). Alamer, Nationalities Papers 2024 (doi:10.1017/nps.2024.57): Osmanlı elçisi Ekim 1909'da gönderildi, görüşme kaymakamlık anlaşmasıyla bitti. Marmara Üniv. açık erişim kaydı «Osmanlı belgelerine göre Asir bölgesinde Seyyid İdrisi isyanı» (yalnız özet okundu): ilk isyan 1909 sonlarında anlaşmayla bastırıldı. Onay tarihi (Ocak 1910) okunan akademik kaynakta yok; kayıt değiştirilmedi. Anne K. Bang 1996 okunmadı.
