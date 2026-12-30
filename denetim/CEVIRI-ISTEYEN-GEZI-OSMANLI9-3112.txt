@@ -12,6 +12,9 @@ m-963006	YENI	1854-08-01	kronoloji_sinir_avrupa_orta.js	Rus ordusu Bükreş'ten 
 m-963007	YENI	1854-08-20	kronoloji_sinir_avrupa_orta.js	Avusturya ordusu Eflak'a girdi
 m-963008	YENI	1854-09-02	kronoloji_sinir_avrupa_orta.js	Ruslar Boğdan'ı boşalttı, yerlerini Avusturya birlikleri aldı
 m-963009	YENI	1857-03-23	kronoloji_sinir_avrupa_orta.js	Avusturya ordusu Eflak ve Boğdan'dan çekildi
+m-963013	YENI	1854-03-24	kronoloji_sinir_avrupa_orta.js	Rus ordusu Tuna'yı geçip Kuzey Dobruca'yı işgal etti
+m-963014	YENI	1854-06-23	kronoloji_sinir_avrupa_orta.js	Ruslar Silistre kuşatmasını kaldırdı
+m-963015	YENI	1854-09-02	kronoloji_sinir_avrupa_orta.js	Ruslar Dobruca'yı boşalttı
 m-016389	b+d+gun+t	1889-06-02	olaylar_2s_0918.js	İtalya Keren'i aldı, ardından Asmara'yı işgal etti
 m-016612	b+d+gun+t	1901-09-02	olaylar_2s_0919.js	İngilizler Yola'yı aldı — Adamava'nın batısı Kuzey Nijerya'ya katıldı
 m-016303	d+gun+yer	1884-07-14	olaylar_ek16.js	Britanya'nın kuzey Somali kıyısında himaye kurması — Somaliland'ın başlangıcı

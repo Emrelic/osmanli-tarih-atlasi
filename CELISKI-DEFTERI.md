@@ -2744,3 +2744,6 @@ Birbudak (Belleten; arşiv telgrafı, günü veren tek kaynak): 23 Mart 1857 · 
 ## Ç-KEREN-1889 — Keren ve Asmara'nın İtalyan işgali (30 Aralık 2026, GEZI-OSMANLI9-3112)
 
 Treccani: Keren 2 Haziran 1889 (Baldissera), Asmara 3 Ağustos 1889 (Asmara) · Wylde, Modern Abyssinia (1901): ikisi de Aralık 1889. KARAR: Treccani günleri. Asmara'nın harita dilimi antlaşmanın imza gününde (2 Mayıs 1889) kaldı.
+
+## Ç-BABADAG-1854 — Babadağ'ın Ruslarca tutulması (30 Aralık 2026, GEZI-OSMANLI9-3112)
+Bogdanoviç II (1876): 18 Mart Jülyen (30 Mart 1854), Uşakov'un öncüsü · Kovalevski (1868): Kazaklar 15 Mart Jülyen (27 Mart 1854). KARAR: 30 Mart (resmî tarih; şehri tutan birlik); üçüncü kaynak aranmadı.

@@ -3928,6 +3928,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-OSMANLI9-3112-7: Gweru (m-016469): 1894 kuruluşu Britannica'dan, teyitsiz. Hensman, A History of Rhodesia (1900) yalnız 1896'daki varlığını gösteriyor. "Güney Rodezya" adının 1894 için erken olduğu da çözülmedi.
 - [ ] B-GEZI-OSMANLI9-3112-8: Semerkant (m-015908): kamera sabitlendi; savaş simgesinin Buhara ve Türkistan (Yesi) üstüne düşmesi uygulamanın ad eşlemesi, dokunulmadı.
 - [ ] B-GEZI-OSMANLI9-3112-9: Garua'nın Alman işgal günü için kaynak okunmadı (2 Eylül 1901 duruyor); Yola'nın günü oradan alındı.
-- [ ] B-GEZI-OSMANLI9-3112-11: Dobruca'nın 1854 Rus işgali (bahar-Ağustos sonu, Bogdanoviç II) isg: olarak yazılmadı; bu dalın kapsamı dışı.
+- [ ] B-GEZI-OSMANLI9-3112-11: Dobruca'nın 1854 Rus işgali yazıldı; Tulça, İsakça, Maçin, Babadağ ve Hırsova'nın çıkış günleri okunmadı (ay, beyanlı). Köstence'ye işgal yazılmadı (yalnız Kazak kolları); Karasu/Mecidiye atlasta nokta değil. N. Uşakov'un hatıratı bulunamadı.
+- [ ] B-GEZI-OSMANLI9-3112-13: Abin'in 1864 ucu zayıf vekile bağlı (Tuapse'den devralma; Tuapse günü de ay düzeyinde ve Jülyen varsayımlı). Abin'in kendi kaynağı aranmalı.
 - [ ] B-GEZI-OSMANLI9-3112-12: Tuapse kalesinin alınış günü akademik kaynakta okunmadı; Thamokova yalnız yöreyi ve "Şubat sonu"nu verir. Duhovskiy (Voyennıy sbornik 1864) aranmalı.
 - [ ] B-GEZI-OSMANLI9-3112-10: denetle, paketle, koşu yapılmadı; harita görülmedi. Çeviri listesi: denetim/CEVIRI-ISTEYEN-GEZI-OSMANLI9-3112.txt.
