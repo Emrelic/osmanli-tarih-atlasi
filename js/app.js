@@ -2141,6 +2141,8 @@ function atlamaBasla(once, simdi) {
     var k = harita.getSource(ad);
     if (k) { k._kenarImza = null; k.setData(bosVeri()); }
   });
+  var hh = harita.getSource("himaye-hat");         // o da `kenarHesapla` sonunda yazılır
+  if (hh) { _himayeImza = null; hh.setData(bosVeri()); }
   kenarIste();
 }
 function _atlamaBak() {
@@ -2161,12 +2163,12 @@ function _atlamaAc() {
   var a = _atlama;
   _atlama = null;
   clearInterval(a.saat);
+  harita.getContainer().classList.remove("atlamada");   // önce: karo takılırken hata çıksa da adlar geri gelir
   a.karo.forEach(function (o, karo) {
     delete karo.unloadVectorData; delete karo.loadVectorData;
     if (o.bosalt) karo.unloadVectorData();
     if (o.veri) karo.loadVectorData.apply(karo, o.veri);
   });
-  harita.getContainer().classList.remove("atlamada");
   harita.fire("data", { dataType: "source" });      // karo listesi yenilensin
   harita.redraw();                                  // adlarla aynı karede
 }
