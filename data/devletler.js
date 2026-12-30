@@ -1949,7 +1949,7 @@ window.DEVLETLER = [
     { kimlik:"m-027443", odak_yer:["Riyad"], t:"1843-01-01", tur:"hukumdar", b:"Faysal b. Türkî Mısır'dan serbest bırakılıp Riyad'a dönerek ikinci kez emirliği ele aldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Suûdîler': https://islamansiklopedisi.org.tr/suudiler" },
     { kimlik:"m-027510", odak_yer:["Riyad"], t:"1848-01-01", tur:"vassal", b:"Faysal Osmanlı hâkimiyetini tanıdı ve Necid kaymakamı atandı.", kaynak:"TDV İslâm Ansiklopedisi, 'Riyad': https://islamansiklopedisi.org.tr/riyad ve 'Kasîm': https://islamansiklopedisi.org.tr/kasim--suudi-arabistan" },
     { kimlik:"m-027825", odak_yer:["Riyad"], t:"1865-01-01", tur:"bolunme", b:"Faysal b. Türkî'nin ölümünün ardından oğulları Abdullah ile Suûd arasında taht kavgası başladı; İngilizler Suûd'u desteklerken Abdullah Osmanlı himayesine başvurdu", kaynak:"TDV: necid — Faysal'ın 1865'teki ölümünden sonra Abdullah ve kardeşi Suûd arasındaki anlaşmazlıklar ve İngilizlerin Suûd'u desteklediği, Abdullah'ın Osmanlı korumasına yöneldiği. Gün TDV'de VERİLMİYOR (yalnız 1865 yılı, Faysal'ın ölüm yılı) — YYYY-01-01 kaba." },
-    { kimlik:"m-027974", odak_yer:["Riyad"], t:"1871-01-01", tur:"toprak-kayip", b:"Osmanlı seferi Lahsâ'yı ele geçirdi; Doğu Arabistan Necid emirliğinin dışında kaldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Katar' (Z. Kurşun, c. 25, 2022, s. 29-31): https://islamansiklopedisi.org.tr/katar" },
+    { kimlik:"m-027974", odak_yer:["Riyad"], t:"1871-07-15", ic_not_t:"künye maddesi haritadaki Lahsa kırılmasıyla (1871-07-15) aynı güne alındı", tur:"toprak-kayip", b:"Osmanlı seferi Lahsâ'yı ele geçirdi; Doğu Arabistan Necid emirliğinin dışında kaldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Katar' (Z. Kurşun, c. 25, 2022, s. 29-31): https://islamansiklopedisi.org.tr/katar" },
     { kimlik:"m-028315", odak_yer:["Riyad"], t:"1889-01-01", tur:"hukumdar", b:"Mülteci Suûdîler Riyad'a döndü, Abdurrahman b. Faysal emirliği yeniden aldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Suûdîler': https://islamansiklopedisi.org.tr/suudiler" },
     { kimlik:"m-028370", odak_yer:["Hâil"], t:"1891-01-24", tur:"son", b:"Müleyde yenilgisiyle Şammar (Hâil) emirliği Necid'e hâkim oldu" }
   ]
@@ -2907,7 +2907,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"aiz", ad:"Âiz Emirliği (Ebhâ / Asîr)", tur:"devlet", bolge:"arabistan",
-  f:"1918-10-30", t:"1919-02-01", baskent:"Ebhâ", harita:"aiz",
+  f:"1918-10-30", t:"1920-06-21", baskent:"Ebhâ", harita:"aiz",
+  ic_not_t_1230:"t 1919-02-01 → 1920-06-21: Philby, Arabia (Londra, 1930), s. 276: Ebhâ ve dağlık Asîr 1920 yazında Faysal'ın seferiyle ilhak edildi, o sırada yöre Âiz ailesinin elindeydi; Western Arabia and the Red Sea (Naval Intelligence Division, B.R. 527, 1946), s. 301: dağlık kesim 1920'de boyun eğdirildi; Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 288: Asîr'in içinde Âiz ailesi hüküm sürüyordu, İdrîsî orada hâkimiyet kuramamıştı (OKUNDU). TDV Ebhâ: İdrîsî Şubat 1919, Suûdî 1922 (ÇELİŞKİ, CELISKI-DEFTERI). Yazın günü yok, 1920-06-21 temsilî (BEYANLI) · gezi-arap4 30.12.2026",
   ic_not_t:"UMIT 19 KASIM · 19 Kas 2026 (EMRELİC 19 + LAB 19 kararı, TDV günü esas): t 1920-01-01 → 1919-02-01. TDV EBHÂ (M. L. Bilge, islamansiklopedisi.org.tr/ebha, tarayıcıda gövdeden okundu): «Ekim 1918-Şubat 1919 tarihleri arasında Osmanlı Devleti’nin Ebhâ’dan çekilmesiyle bölgede bir otorite boşluğu doğdu ... Önce eski Âiz ailesi hâkimiyeti ele geçirdiyse de hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu.» Âiz'den İdrîsî'ye geçiş günü kaynakta YOK; aralığın sonu (Şubat 1919) alındı, ay hassasiyeti, BEYANLI YAKLAŞIKLIK. Eski t (1920-01-01) TDV asir--suudi-arabistan'daki Abdülazîz fethi anlatısından geliyordu; TDV ebha ile çelişir, TDV ebha esas (çelişki iki kaynağıyla beyan).",
   ozet:"Mondros Mütarekesi'yle Osmanlı'nın Asîr'den çekilmesinin ardından Ebhâ yaylasında Hasan b. Muhammed Âiz'in kurduğu kısa ömürlü emirlik; ailenin bölgedeki nüfuzu 1840'lardan beri sürüyordu. TDV EBHÂ: Ekim 1918-Şubat 1919 arasındaki otorite boşluğunda önce Âiz ailesi hâkimiyeti ele geçirdi, hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu; Suûdîler 1922'de hâkimiyetlerini ilân etti. (kaynak: TDV, madde: ebha; eski kaynak: asir--suudi-arabistan)",
   kaynak:"ebha",
@@ -2915,8 +2916,7 @@ window.DEVLETLER = [
     { kimlik:"m-027836", odak_yer:["Ebha"], t:"1866-01-01", tur:"hukumdar", b:"Muhammed b. Âiz, Osmanlı tarafından \"ümerâ emiri\" tanınarak ailenin Asîr'deki nüfuzu perçinlendi" },
     { kimlik:"m-027964", odak_yer:["Ebha"], t:"1871-01-01", tur:"savas", b:"Redif Paşa'nın seferiyle Osmanlı doğrudan idareyi yeniden kurdu, emirlik bir mutasarrıflığa dönüştü" },
     { kimlik:"m-029013", odak_yer:["Ebha"], t:"1918-10-30", tur:"kurulus", b:"Mondros Mütarekesi'yle Osmanlı çekildi, Hasan b. Muhammed Âiz Ebhâ'da fiilî bağımsız emirliğini kurdu" },
-    { kimlik:"m-029088", odak_yer:["Ebha"], t:"1919-02-01", kesinlik:"ay", tur:"son", b:"Âiz hâkimiyeti sona erdi; Muhammed b. Ali el-İdrîsî Ebhâ'ya hâkim oldu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (TDV ebha: Ekim 1918-Şubat 1919 otorite boşluğu; geçiş günü kaynakta yok, aralık sonu)" },
-    { kimlik:"m-029309", odak_yer:["Ebha"], t:"1922-01-01", tur:"toprak-kazanc", b:"Suûdîler'in emîri Abdülazîz, oğlu Faysal'ı bölgeye göndererek Ebhâ üzerinde hâkimiyetini ilân etti", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (TDV ebha: 1922; yıl hassasiyeti)" }
+    { kimlik:"m-029088", odak_yer:["Ebha"], t:"1920-06-21", kesinlik:"yil", tur:"son", b:"Suûdî emîri Abdülazîz'in oğlu Faysal 1920 yazında Ebhâ'yı aldı, Âiz hâkimiyeti sona erdi", ic_not_b:"gün temsilî (yalnız 'yaz 1920'); eski gün 1919-02-01 (TDV aralık sonu); TDV çelişkisi CELISKI-DEFTERI'nde · gezi-arap4 30.12.2026" }
   ]
 },
 

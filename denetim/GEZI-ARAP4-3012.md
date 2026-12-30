@@ -106,3 +106,29 @@ italyan-libya 7/7 · libya-ingiliz-askeri-idaresi 7/8 · libya-fransiz-fizan 6/6
 Bakılmayan: Hicaz, Necid/Suudi, Yemen, Sudan, Mısır'ın kalanı, Fas, cezayir (7), Umman, Kuveyt, Körfez.
 
 Çeviri bekleyen: m-943177, m-943178, m-943179, m-943180, m-943181, m-943182, m-011178, m-017343.
+
+## Yedinci kol: Hicaz, Necid, Asîr ve Yemen kıyısı
+
+Kaynaklar (tam metin indirildi, OKUNDU): Toynbee, Survey of International Affairs 1925 c. I ve Chronology eki; Philby, Arabia (1930); Naval Intelligence Division, Western Arabia and the Red Sea (B.R. 527, 1946); Lorimer, Gazetteer I/1 (1915). Düzeltmeler Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür.
+
+Düzeltilenler:
+
+- Türabe, Hurma 1916-1919: künyede olmayan `hicaz` kimliği → hicaz-kralligi.
+- Tâif'in Suûdîlere geçişi 1925-12-19 → 1924-09-05. Râbiğ 1925-12-19 ve Kunfüze 1924-01-01 → 1924-10-16 (Mekke'nin günü, beyanlı). Medine → 1925-12-05. Yenbu ve Bedir → 1925-12-21. Hayber 1925-12-19 ve Teymâ 1921-11-02 → 1922-06-21 (yaz 1922, beyanlı).
+- el-Vech 1918-01-01 → 1917-01-01 (ay). Yenbu'daki 1803-1805 çift sahip çakışması giderildi.
+- Ebhâ: İdrîsî 1919-1922 dilimi kaldırıldı; Âiz 1918-10-30..1920-06-21, sonra Suûdî. aiz künyesinin bitişi ve m-017439, m-017681, m-029088 buna göre düzeltildi; m-029309 (aynı olayın 1922 günlü eşi) silindi.
+- Hudeyde: 1918-10-30..1921-01-31 İngiliz işgali (hukuken Osmanlı), 1921-01-31..1925-03-27 İdrîsî, sonra Yemen. Eskiden 1918'de doğrudan Yemen oluyordu.
+- Hudeyde, Moha, Zebîd: 1833-1840 Mısır, 1840-1849 Ebû Arîş Şerifliği (tâbi) eklendi.
+- Necid: Hurşid Paşa'nın 1837-1840 (Lahsâ kıyısı 1839-1840) idaresi eklendi. Kasîm 1744 → 1770, Şakrâ ve Necid içi 1744 → 1755. Kasîm'in Mısır'dan Türkî'ye geçişi 1824 → 1827. Reşîdî'den Suûdî'ye: Şakrâ 1902 → 1903, Uneyze → 1904-03, Büreyde → 1904-06.
+- Necran 1934-05'ten sonra boşluk → Suudi Arabistan (Tâif Antlaşması).
+- m-017038 (İngiltere-İbn Suûd anlaşması) 1915-01-01 → 1915-12 (metni zaten Aralık diyordu). m-027974 1871-01-01 → 1871-07-15.
+
+Kendi örneklemim (KASA kalıbı; tohum 30122026, 118 kayıttan 10): VAR 4 (Yenbu 1925, Büreyde 1827, Uneyze 1837 ve 1904) · BEYANLI 5 (Necid içi 1840, Lahsâ ve Ukayr 1839, Zebîd 1635, Şakrâ 1824) · AÇILAMADI 1 (Menfûha, dayanağı TDV) · YANLIŞ 0. Örneklemden önce 12 değişmiş dilim kaynaksızdı; hepsine kaynak ya da beyan yazıldı.
+
+Dokunulmadı:
+
+- Cevf (Dûmetülcendel) ve Teymâ'nın 1836-1921 boşluğu Emre kararıdır (13 Ekim 2026). Philby s. 134-135 ve 198 Cevf'i 1855-1909 Hâil'e bağlı, Teymâ'yı 1909-10'da kısa süre Osmanlı garnizonlu gösterir; karar için borca yazıldı.
+- Tebük ve el-Ulâ'nın 1918-01-01 kırılmasının dayanağı yok. Tebük'te 1916'da 5.000 Osmanlı askeri vardı; çıkış günü okunan kaynaklarda bulunamadı.
+- Akabe'nin 1946 öncesi yok. Survey 1925 s. 342: Hicaz elinde tuttu, İngiltere 1925 Haziran'ından sonra Şarkî Ürdün'e bağladı. Ürdün hatları başka ajanda olduğu için yazılmadı.
+- Ebhâ 1281-1871'de Zeydî Yemen görünüyor; 1830'lardan sonra Âiz ailesi yönetiyordu (künye 1918'de başlıyor) → KÜNYE LİSTESİ.
+- 1848'de Osmanlı kaymakamlığını kabul eden II. Suûdî devleti haritada bağımsız; tâbilik kararı ayrıca verilmeli.

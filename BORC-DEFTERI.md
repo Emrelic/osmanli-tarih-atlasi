@@ -3439,3 +3439,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - **Künyesi var, noktası yok:** Şam, Halep, Cebel Dürzî devletleri, İskenderun Sancağı, Büyük Lübnan, Arap Birliği (Irak-Ürdün 1958), Sirenayka 1949-51. Nokta verilirse belgeli hat çiftleri de yazılmalı.
 - **Kaynaktan doğrulanmadı:** Payas ve Dörtyol 1918-10-30, Lazkiye 1918-10-08 Fransız işgal günleri.
 - **Çeviri bekleyen:** m-943177..m-943182, m-011178, m-017343.
+- **Gezi-arap4 yedinci kol (30.12.2026), karar bekleyen:** (1) Cevf 1855-1909 Reşîdî yazılsın mı (Philby 1930 s. 134-135, 198 okundu; 13 Ekim 2026 boşluk kararı duruyor). (2) II. Suûdî devleti 1848'den sonra Osmanlı'ya tâbi (`v:`) gösterilsin mi.
+- **Kaynağı bulunamayan:** Tebük ve el-Ulâ'dan Osmanlı çekilişinin günü (kayıtta dayanaksız 1918-01-01).
+- **Okunmadı:** Bang, The Idrisi State in Asir ve Philby, Sa'udi Arabia (1955); archive.org 500 verdi.
