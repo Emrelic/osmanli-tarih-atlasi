@@ -55,6 +55,48 @@ Doğu/Hind çıkarılınca 73. Resmî sayı Mac denetle'de (TUR2: 684).
 1547-01-16 m-011139 (Madariaga 2005) · 1621-09-25 m-012202 (Roberts 1953) · 1762-01-01 m-013733 (TDV gurcistan) · 1864-06-02 m-015807 (Clogg 1992) ·
 1875-05-07 m-016073 (Rusya Cumhurbaşkanlığı Kütüphanesi). Kaynakları maddelerin kendi alanıdır; bu turda yeniden okunmadı.
 
+**Parti 2 (yeni madde, 9 gün kapandı)** — `data/kronoloji_sinir_komsu.js` m-940642 … m-940650:
+1381-03-28 Kadı Burhâneddin (TDV künye alıntısı; ÇELİŞKİ Öden/Belleten 9.2.1381; 13 kayıt 1381-01-01 → künye günü 1381-03-28) ·
+1396-04-14 İşkodra (Premović 2018; kayıt 1396-01-01 → 04-14) · 1469-01-01 Akkoyunlu (Kılıç 2003, yıl; gün koordinatör kararı) ·
+1387-01-01 Timur (Keleş; Bostancı 2025, yıl) · 1420-06-06 Udine (Zannini, gazete — zayıf) · 1420-01-01 Korčula (Schmitt, yıl) ·
+1814-04-16 Schiarino-Rizzino (Martini, 19. yy — zayıf) · 1867-06-20 Erdel (History of Transylvania III) · 1715-07-01 Mora (Sarıkaya-Göger 2018, ay).
+Yazılmayan ve bulgular: 1774-07-21 Kabartay — Kazgerieva vd. (EpSBS 2019) Küçük Kaynarca'nın Kabartay'ın statüsünü BELİRLEMEDİĞİNİ yazar (atlas devri
+sorunlu, BULGU). 1380 Yalta/Aluşta (antlaşmalar 28.11.1380 / 23.2.1381 yalnız özetten). Drivasto 1396 (kaynak: daha önce Osmanlı'ya geçti). Cividale 1420
+(kaynak: 1419 sonu). 1385, 1402, 1403, 1406, 1413, 1723 → `denetim/TDV-GEREKEN-LAB2-3012.md`.
+
+**Parti 3 (evrene taşıma, 8 gün kapandı)** — m-008778 Maraş 1381 (TDV kahramanmaras) · m-009174 Muş 1405-02-18 (TDV timur) ·
+m-010644 Ridâniye 1517-01-22 → Feremâ 01-11 ve Ebû Ramâd 01-22 (TDV dulkadirogullari) · m-013195 Prut 1711-07-21 → Taganrog (TDV prut) ·
+m-017695 Katowice (Gerlich & Stawarz; madde 1922-06-20, kayıt 06-03 — gün farkı BORÇ) · m-012356 Tambov 1636 (BRE) · m-008708 Cebelitarık 1374 (TDV).
+Yazılmayan: Kabartay 1774 (kaynak devri desteklemiyor), Mantova 1707 / Piombino 1548 / Stuttgart 1534 / Barnaul 1730 (adayların kaynağı Vikipedi ya da doğrulanmamış).
+
+**Parti 4 (A araştırması; 5 gün kapandı + 1381 çelişkisi kapandı)** — TDV kullanılmadı (robot doğrulaması).
+- **Ç-LAB-3012-1 KAPANDI**: Uzunçarşılı, Belleten XXXII s. 186 «782 Zilkade» → TDV 783'e karşı iki bağımsız kaynak (Öden + Uzunçarşılı); 14 kayıt,
+  künye eretna t / burhaneddin f ve m-940642 **1381-02-09**'a çekildi; defter satırı Kapalı'ya taşındı.
+- m-940653 İvranye Ocak 1413 (Hauziński 2014, ay) · m-940654 Çamurlu 1413-07-05 → Niş (Hauziński) · m-940655 Petersburg 1723-09-23 (Iranica «Gīlān vi») ·
+  m-940656 İstanbul 1724-06-24 (Kurtaran, Belleten 285) · m-940657 Reşt Şubat 1732 (Iranica, ay). Kür deltası yerleri kaynakta adla geçmez — beyanlı.
+- **Okunmuş kaynak yok (dokunulmadı)**: 1385 Erzurum Karakoyunlu (Yücel, Belleten 140: Erzurum Mutahharten'de, Avnik 1387'de Karakoyunlu — 1385 desteklenmiyor) ·
+  1402-07-28 Malatya vd. (Akçadağ OTAM 52: gün yok; Memlûk alımı Şeyh devrinde de var) · 1403 Erzurum/Belgrad (Yücel: 1403 ayrı verilişi yok) ·
+  1406-10-21 Gence (Şahin, OAD 6/1: Aras savaşı 14 Ekim 1406, Gence anılmaz) · 1375 Ürgüp (Uzunçarşılı: Kayseri 777 H, Ürgüp anılmaz; hicrî kesişim kuralı) ·
+  1399-09-01 Samsat (Osmanlı alımı, Samsat anılmaz) · 1515-09-19 Haseke (Bacqué-Grammont: Âmid 10-19.9.1515, son Safevî birlikleri Mayıs-Haziran 1516 — BULGU).
+
+**Parti 5 (C araştırması; 6 gün kapandı)** — m-940658 Yalta/Aluşta 1380-01-01 → **1380-11-28** (Talakh 2021, Jülyen; kayıtlar kaydırıldı) ·
+m-940659 Trieste 1382-09-30 (Joppi) · m-940660 Verona 1405-06-22 (Mallett, Storia di Venezia) · m-940661 Brescia 1426-01-01 → **1426-03-17** (DBI; kayıt kaydırıldı) ·
+m-940662 Chojnice 1466-09-28 (Szybkowski 2010) · m-940663 Mistra 1687 (Setton 1991: Patras 24.7.1687 sonrası boşaltıldı; Karytaina beyanlı).
+**Okunmuş kaynak yok**: 1325 Moskova (çerçeve şüpheli: knezlikler Orda bağımlısıydı, toprağı değil) · 1382-01-01 Derbend (Iranica 403) ·
+1421-01-01 Bar (Papović 2021: Balša III 28.4.1421 öldü, Despot Ağustos sonu Zeta'ya geldi — 1 Ocak erken, BULGU; devralanın günü yok) ·
+1828-10-05 Sparta/Karytaina (BULGU: iç Mora 1821'den beri Yunan elinde; 1828 Fransız seferi kıyı kalelerini aldı — çerçeve şüpheli).
+
+## BIRLESIK-3012-TUR3 — 6 gün (dal aab770b75 ile birleştirildi)
+
+| Gün | Sonuç |
+|---|---|
+| 1421-03-01 → **1429-03-01** | Namur, Charleroi kaydırıldı (Piot, Biographie nationale de Belgique 10: satış 23.4.1421 usufruct saklı, ölüm 1.3.1429) + m-940651 |
+| 1519-01-01 → **1519-04-07** | Stuttgart, Hohenstaufen kaydırıldı (ADB 39 Schneider: Stuttgart 7.4.1519 işgal; NDB Haug-Moritz: 1520 satış, yalnız yıl) + m-940652 — Swabya Birliği künyesi yok, beyanlı |
+| 1690-01-01 Quibdó | madde gerekmez (kayıt başlangıcı) |
+| 1692-03-22 | m-025932 (NDB sfz52917) Hannover künye kronolojisinden evrene taşındı + yer |
+| 1717-05-27 | m-013268 (Burkholder & Johnson, OUP) evrene taşındı + yer |
+| 1836-10-28 | m-015227 (Klarén, OUP) evrene taşındı + yer |
+
 ## Borç (sürüyor / yazılmadı)
 
 - **Brest-Litovsk**: yalnız IPN takvimi (1 Ağustos 1920 Kızıl Ordu, 19 Ağustos 1920 Polonya); 1915 Alman alışı ve 1919 Polonya alışı

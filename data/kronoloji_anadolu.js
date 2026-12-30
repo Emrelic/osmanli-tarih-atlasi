@@ -1281,11 +1281,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Dulkadırlı kuvvetleri, Ayas Savaşı'nda Memlük kumandanı Timurbay'ı yenilgiye uğrattı. Bu zafer, beyliğin Memlük baskısına karşı güçlü direniş gösterebildiği dönemlerden biriydi.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-008778","toprak":true,  taraflar:["dulkadir"], t:"1381-01-01", b:"Memlükler Maraş'ı ele geçirdi", tur:"toprak-kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["Maraş", "Memlük", "işgal", "konu-askeri"],
-  yer_id:"Maraş",
-  d:"Güçlü bir Memlük ordusu Dulkadır kuvvetlerini yenerek Maraş şehrini ele geçirdi. Şehir üç yıl boyunca Memlük idaresinde kaldı.",
-  kaynak:"kahramanmaras" },
 
 { kimlik:"m-008821","toprak":true,  taraflar:["dulkadir"], t:"1384-01-01", b:"Halil Bey Maraş'ı geri aldı", tur:"toprak-kazanc",
   onem:3, dunya:1, kapsam:"dis", etiket:["Maraş", "geri alma", "konu-askeri"],
@@ -1437,11 +1432,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Osmanlı'ya tâbi olan Şehsuvaroğlu Ali Bey, Yavuz Sultan Selim'in Memlüklere karşı yürüttüğü Mercidâbık Savaşı'na Osmanlı ordusu safında katıldı. Bu katılım, beyliğin Osmanlı'ya bağlılığının askerî bir kanıtıydı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-010644","toprak":true,  odak_yer:["Kahire"], taraflar:["dulkadir"], t:"1517-01-22", b:"Ali Bey Ridâniye Savaşı'na katıldı, Memlük Sultanlığı sona erdi", tur:"savas",
-  onem:3, dunya:5, kapsam:"dis", etiket:["Ridaniye", "Memlük", "Osmanlı", "konu-askeri"],
-  yer_id:"", kapsam_genis:true,
-  d:"Şehsuvaroğlu Ali Bey, Ridâniye Savaşı'nda da Osmanlı ordusuyla birlikte hareket etti. Bu savaşın ardından Memlük Sultanlığı tarihe karıştı ve Dulkadıroğulları'nın konumu tamamen Osmanlı'ya bağımlı hâle geldi.",
-  kaynak:"dulkadirogullari" },
 
 { kimlik:"m-010682","toprak":false,  odak_yer:["Hattuşa","Kırşehir"], taraflar:["dulkadir"], t:"1519-01-01", b:"Bozoklu Şeyh Celâl isyanının bastırılmasına katkı", tur:"isyan",
   onem:2, dunya:1, kapsam:"dis", etiket:["isyan", "Bozok", "Osmanlı hizmeti", "konu-isyan", "konu-din"],
