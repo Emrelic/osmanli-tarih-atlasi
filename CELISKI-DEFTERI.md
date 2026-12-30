@@ -2799,3 +2799,4 @@ Karar genel koordinatörün, denetim raporu DENETIM-BALKANHARBI-3112 üzerine: h
 - İstanbul (29.09.1913) yerine Londra: Mustafapaşa, Malko Tırnova, Ahtapolu, Rezve, Kırcaali. Mustafapaşa'da Temmuz (ay düzeyi)-29.09.1913 Osmanlı işgali (Carnegie, s. 134; Öztaş - Koçan, s. 294).
 - Arnavutluk istiklâl ilânı (28.11.1912) yerine Londra: 13 yer; İşkodra ve Drivasto 14.05 yerine. İSTİSNA: Avlonya ve Kanina 28.11.1912 (geçici hükûmetin merkezi; Durham, s. 234 ve 309; Miller, s. 504 ve 508).
 - Önceki kayıt: BORC C-HARITA-1220-2 (20.12, "DOKUNULMADI, istenirse Londra'ya çekilir").
+- Ç-BIRLESIK10-3112-3, Van’ın Safevîlere geçişi: Karataş 2025 22 Eylül 1535 (künyesiz, açılamadı) · TDV irakeyn-seferi: Kanûnî’nin 23 Eylül 1535’te Ahlat’a varışından sonra, gün yok · TDV van: 1536 başı. Seçilen: 1535 sonbaharı, yıl düzeyi (madde ve dilim 1535-10-01, sıra işareti). AÇIK (gün veren ikinci kaynak yok).
