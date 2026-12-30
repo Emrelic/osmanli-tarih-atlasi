@@ -583,13 +583,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cumhuriyet, en zengin ailelerin saraylarını tek bir eksende toplamak için Galeazzo Alessi'nin planına göre yeni bir cadde açtı; bugünkü Via Garibaldi. Cadde, bir şehrin soylu konutlarını devlet eliyle planladığı ilk Avrupa örneğidir ve Rubens'in 1622'de yayımladığı albümle bütün kıtaya yayıldı. Saraylar, resmî konuk ağırlama sırasına göre kayda geçirildi — 'Rolli' sistemi.",
   kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1550 (plan uygulamaya konuldu); 1558 Cantone dilekçesi [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
-{ kimlik:"m-011373","toprak":false,  taraflar:["cenova"], t:"1560-05-11",
-  b:"Cerbe bozgunu — Ceneviz kadırgalarının Osmanlı donanmasına kaybedilmesi",
-  tur:"savas", onem:4, dunya:3, kapsam:"dis",
-  etiket:["askeri","denizcilik","osmanli","konu-askeri"],
-  yer_id:"Tunus",
-  d:"Giovanni Andrea Doria'nın da bulunduğu Hıristiyan donanması Cerbe adası açıklarında Piyâle Paşa tarafından imha edildi; İspanyol-Ceneviz filosunun yarıya yakını battı ya da esir alındı. Cenova bir yılda yıllık gelirine denk kadırga kaybetti. Akdeniz'de Osmanlı üstünlüğü İnebahtı'ya kadar tartışılmadı.",
-  kaynak:"Kirk, Genoa and the Sea" },
 
 { kimlik:"m-011380","toprak":false,  taraflar:["cenova"], t:"1560-11-25",
   b:"Andrea Doria'nın ölümü — kurucu neslin sonu",

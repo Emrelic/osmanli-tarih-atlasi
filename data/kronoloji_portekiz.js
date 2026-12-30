@@ -329,12 +329,12 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Genç Kral Sebastião, Fas'a bir haçlı seferi düzenleyip tahttan indirilmiş Sa'dî sultanı Muhammed el-Mütevekkil'i geri getirmeye kalkıştı; Osmanlı destekli Sultan Abdülmelik'in ordusu Portekiz ordusunu Vâdisseyl'de imha etti. Sebastião savaş alanında öldü, vâris bırakmadı ve Abdülmelik de aynı gün öldü — üç kral bir günde kaybedildiği için savaş 'Üç Kral Savaşı' olarak da anılır.",
   kaynak:"TDV `portekiz`: 1578 (4 Ağustos): Vâdisseyl Savaşında Portekiz ordusu yenildi, Kral Sebastian öldürüldü · TDV `sadiler`: Sultan Abdülmelik çarpışma sırasında öldü (4 Ağustos 1578) — Dikkat: TDV'de savaşın müstakil maddesi yok, iki kaynaktan birleştirildi" },
 
-{ kimlik:"m-011692","toprak":true,  t:"1580-08-25", b:"Alcântara Savaşı — İspanya birliğinin askerî kesinleşmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
+{ kimlik:"m-011692","toprak":false,  t:"1580-08-25", b:"Alcântara Savaşı — İspanya birliğinin askerî kesinleşmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
   etiket:["askeri","hanedan","konu-askeri","konu-hanedan"],
   d:"Sebastião'nun vârissiz ölümünden sonra Portekiz tahtına en güçlü aday olan İspanya Kralı II. Felipe'nin ordusu, rakip aday Dom António'yu Alcântara'da (Lizbon yakınında) kesin bir yenilgiye uğrattı. Zafer, Felipe'nin Portekiz tahtını fiilen ele geçirmesini sağladı; sekiz ay sonra Tomar Cortes'i bunu resmen onaylayacaktı.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Battle of Alcântara, 25 Ağustos 1580)" },
 
-{ kimlik:"m-011704","toprak":true,  odak_yer:["Lizbon"], t:"1581-04-16", b:"Tomar Cortes'i — II. Felipe Portekiz kralı ilan edildi, İberya Birliği başladı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-011704","toprak":false,  odak_yer:["Lizbon"], t:"1581-04-16", b:"Tomar Cortes'i — II. Felipe Portekiz kralı ilan edildi, İberya Birliği başladı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["hanedan","anayasa","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"Portekiz kortesleri Tomar'da toplanıp İspanya Kralı II. Felipe'yi I. Felipe unvanıyla Portekiz kralı tanıdı; Felipe karşılığında Portekiz'in kendi hukukunu, parasını, dilini ve denizaşırı imparatorluğunu ayrı tutacağına yemin etti. Altmış yıl sürecek İberya Birliği (1581-1640) böyle başladı — Portekiz bağımsız bir taç olarak değil, kişisel birlik hâlinde varlığını sürdürdü.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Cortes of Tomar, 16 Nisan 1581) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): 1580 hanedan sona erdi, meclis II. Felipe’yi Portekiz kralı ilan etti (1581), 1640’a kadar şahsî birlik" },
@@ -348,7 +348,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Safevî Şahı I. Abbas, İngiliz Doğu Hindistan Şirketi donanmasının desteğiyle Hürmüz'ü 108 yıllık Portekiz hâkimiyetinden aldı. Kayıp, Portekiz'in Basra Körfezi'ndeki tekelinin sonu ve İngiliz-Hollanda rekabetinin Hint Okyanusu'nda Portekiz'in yerini almaya başladığının ilk büyük işaretiydi.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Hürmüz'ün 23 Nisan 1622'de Safevî-İngiliz ortak seferiyle alınması); TDV `hurmuz--iran` bu olayı 108 yıllık işgalin sonu olarak anar" },
 
-{ kimlik:"m-012407","toprak":true,  t:"1640-12-01", b:"Bragança Hanedanı'nın restorasyonu — bağımsızlık geri alındı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
+{ kimlik:"m-012407","toprak":false,  t:"1640-12-01", b:"Bragança Hanedanı'nın restorasyonu — bağımsızlık geri alındı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","isyan","konu-siyasi","konu-isyan","konu-hanedan"],
   d:"Lizbon'daki bir saray darbesiyle Bragança Dükü, IV. João unvanıyla kral ilan edildi; altmış yıllık İspanya birliği fiilen sona erdi. Ayaklanma, otuz yıllık bir bağımsızlık savaşını (1640-1668) başlattı ve Portekiz sömürge imparatorluğunun (Ceuta hariç) neredeyse tamamını yeni hanedana devretti.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Encyclopedia.com, 'Restoration, Portuguese War of'; 1 Aralık 1640 darbesi)" },
