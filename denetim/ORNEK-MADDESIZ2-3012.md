@@ -49,7 +49,7 @@ Kuradan çıkan 18'in 3'ü istenen dar aralıktadır (m-951036, m-027387, m-0148
 | m-027379 | KAPANDI: federasyon künyesine döndü, o güne bağlı kırılma yok |
 | m-030310 | KAPANDI: 1956 yıl, LoC okundu (az farklı çoğunluk, yüzde 39,8) |
 | Dominik odağı | KAPANDI: m-027794 Santiago de los Caballeros; m-027463, m-027746, m-027827 yerinde |
-| Zorlanmış m-014626, m-027591 | GERİ ALINDI: eski dosyalarında. Altlarındaki kırılmalar yeniden maddesiz (Quito, Loja, Barbacoas; Knife River, On-A-Slant, Crow Agency) |
+| Zorlanmış m-014626, m-027591 | GERİ ALINDI: eski dosyalarında. Quito, Loja ve Barbacoas kırılması (1810-07-20) yine kendi maddesinden yoksun; 1851-09-17 için evrende m-015520 var |
 | Zorlanmış m-028593 | KAPANDI: dokuz yer üçe indi, antlaşma dışındakiler kendi günlerine taşındı |
 
 ## Eski yerde ikiz
