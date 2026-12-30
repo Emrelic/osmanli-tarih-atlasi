@@ -111,3 +111,5 @@ Düzeltme yapılmadı; aşağıdakiler yazıldı.
 - Bosna 1878-07-29 ve 1878-10-20: işgal tarama görünüyor; 07-29 karesi Avrupa geneline bakıyor (kamera).
 - 1918-11-26 Karadağ: koşu 1228 karesinde Karadağ yugoslavya renginde (bu dalda düzeltilen hayalet yugoslavya; sonraki koşuda görünür).
 - 1918-11: Saraybosna, Mostar, Bihaç 11-11 > 12-01 sirbistan-kralligi; Tuzla 10-29 > 12-01 shs-devleti. Bosna içinde iki ayrı hüküm; kaynak okunmadı, düzeltilmedi.
+
+- İzmir bölgesi 1920-08-10 ve 1922-09-09: Yunan taraması beklenen yerlerde; bulgu yok.
