@@ -4265,3 +4265,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-66 (31.12.2026, HAVVA, harita gezisi): m-011856 (1594 ada paylaşımı): sultana kalan payın haritada gösterilmesi gerekebilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-67 (31.12.2026, HAVVA, harita gezisi): m-024955 (Dahlak): "idarenin Yemen'e iadesi" ifadesinin neyi anlattığı belirsiz. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-68 (31.12.2026, HAVVA, harita gezisi): m-952129 (Mafia, 1505-01-01): Portekiz'e geçiş Kilve'den yaklaşık yedi ay önce görünüyor; gün yılı temsil eden 1 Ocak olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-69 (31.12.2026, HAVVA, harita gezisi): yeni-granada-valiligi 1816-01-01#1 (Chocó'nun İspanyollarca yeniden alınması): madde `toprak:false` işaretli ama toprak değişikliği anlatıyor; veride devletin ±30 gününde kırılma yok. Karesi çekilmedi, dış kaynak denenmedi.
