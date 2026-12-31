@@ -74,17 +74,17 @@ diyorsa sunucuya hiçbir şey kaydedilmez ve numara bile üretilmez (tarayıcın
 <tr><td><strong>Sonuç vermeyen aramalarınız</strong></td><td>Atlastaki arama ve tarih kutularına yazıp sonuç bulamadığınız metin (en çok 60 karakter), eksiklerimizi görmek için. Sonuç veren aramalar ve başka yere yazdığınız metinler kaydedilmez; “@” ya da uzun numara içeren metin gönderilmez. Lütfen arama kutularına kişisel bilgi yazmayın.</td></tr>
 <tr><td><strong>Sayfa hataları</strong></td><td>Sayfada oluşan teknik hatanın kısa iletisi, dosya adı ve satırı; adresler ve e-postalar iletiden silinir.</td></tr>
 <tr><td>Rastgele <strong>oturum numarası</strong></td><td>Yalnız o sekme açıkken tarayıcınızda durur (sessionStorage); aynı ziyaretteki olayları birleştirmek içindir.</td></tr>
-<tr><td>Ülke (iki harf, ör. TR) ve <strong>yaklaşık şehir</strong></td><td>Sunucu, bağlantı anında IP adresinizden çıkarır; <strong>IP adresiniz tablolarımıza yazılmaz</strong>. Şehir bir tahmindir, yanlış olabilir (ör. cep telefonu bağlantısında ya da VPN'de); bulunamazsa boş kalır. Tarayıcınızdan konum izni istenmez; semtiniz ve kesin konumunuz alınmaz. Olay olarak, takma numarayla birlikte saklanır ve yalnız yönetici görür. Barındırma altyapısı (Supabase, Cloudflare) bağlantıyı yönlendirirken kendi teknik günlüklerinde IP adresi görebilir; biz bunu istatistik için kullanmayız.</td></tr>
+<tr><td>Ülke (iki harf, ör. TR); Türkiye'den bağlanıyorsanız <strong>yaklaşık il</strong></td><td>Sunucu, bağlantı anında IP adresinizden çıkarır; <strong>IP adresiniz tablolarımıza yazılmaz</strong>. İl bir tahmindir, yanlış olabilir (ör. cep telefonu bağlantısında ya da VPN'de); bulunamazsa boş kalır. Tahmin kendi veritabanımızda yapılır, IP adresiniz bunun için başka bir hizmete gönderilmez. Tarayıcınızdan konum izni istenmez; ilçeniz, semtiniz ve kesin konumunuz alınmaz. Olay olarak, takma numarayla birlikte saklanır ve yalnız yönetici görür. Barındırma altyapısı (Supabase, Cloudflare) bağlantıyı yönlendirirken kendi teknik günlüklerinde IP adresi görebilir; biz bu günlükleri istatistik için kullanmayız.</td></tr>
 <tr><td>Tarayıcınızda tutulanlar</td><td>Tercihiniz (“evet” ya da “hayır”), takma numara ve son kullandığınız dil. Siz silmedikçe orada kalır.</td></tr>
 <tr><td>Giriş yaptıysanız</td><td>Aynı olaylar hesabınıza (kullanıcı adınıza) bağlanır; aynı tarayıcıdaki giriş yapmadan önceki ziyaretleriniz de aynı numarayla birlikte görünür. Yalnız yönetici görür; yönetici panelinde hesabınızın e-posta adresi de bu kayıtların yanında gösterilir (kayıtların içine yazılmaz). Hesabınızı sildiğinizde hesabınıza bağlı olaylar da silinir.</td></tr>
 </table>
-<p><strong>Saklanmayanlar:</strong> adınız, e-postanız, telefonunuz, IP adresiniz, makine adınız, semtiniz ve kesin konumunuz, telefon modeliniz, parmak izi.
+<p><strong>Saklanmayanlar:</strong> adınız, e-postanız, telefonunuz, IP adresiniz, makine adınız, ilçeniz, semtiniz ve kesin konumunuz, telefon modeliniz, parmak izi.
 Reklam amaçlı kullanılmaz, kimseyle paylaşılmaz ya da satılmaz; veriyi yalnız site yöneticisi görür.</p>
 <p><strong>Hukukî sebep:</strong> açık rızanız (bildirimde “Kabul”; KVKK m.5/1, GDPR m.6/1-a). Rızayı istediğiniz an
 geri alabilirsiniz: <a href="../?cerez=sifirla">tercihimi sıfırla</a> bildirimi yeniden açar; orada <strong>“Reddet”</strong>
 derseniz bu tarayıcıdaki numaranıza ait kayıtlar da silinir ve numara bırakılır.</p>
-<p><strong>Saklama:</strong> ayrıntılı olay kaydı (yaklaşık şehir ve ekran sınıfı dahil) <strong>12 ay</strong> tutulur; sonra silinir. Yalnız
-“hangi gün kaç kişi” gibi kişi numarası ve şehir içermeyen günlük özet kalabilir.</p>
+<p><strong>Saklama:</strong> ayrıntılı olay kaydı (yaklaşık il ve ekran sınıfı dahil) <strong>12 ay</strong> tutulur; sonra silinir. Yalnız
+“hangi gün kaç kişi” gibi kişi numarası ve il içermeyen günlük özet kalabilir.</p>
 <p><strong>Silme / itiraz:</strong> bu tarayıcıdaki numaranıza ait kayıtları şu bağlantıyla anında silersiniz:
 <a href="../?verilerimi_sil=1">verilerimi sil</a>. Giriş yaptıysanız aynı bağlantı hesabınıza bağlı
 kayıtları da siler. Başka yolla silme için: <a href="mailto:iletisim.kronoatlas@gmail.com">iletisim.kronoatlas@gmail.com</a>

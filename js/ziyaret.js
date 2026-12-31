@@ -4,13 +4,13 @@
 // NE YAPAR: izin veren ziyaretçinin kaba kullanımını (açılış, bakılan madde, oynat,
 // uçuş kipi, dil, cihaz türü, sitede kalma süresi; 11 Aralık 2026'dan beri tarayıcı ve işletim
 // sistemi adı, haritada tıklanan devlet/şehir, basılan düğmenin kimliği, gelinen sitenin alan adı, sonuç
-// vermeyen arama, sayfa hatası; 31 Aralık 2026'dan beri ekran boyutu sınıfı ve sunucuda çıkarılan yaklaşık şehir) rastgele bir takma numarayla
+// vermeyen arama, sayfa hatası; 31 Aralık 2026'dan beri ekran boyutu sınıfı ve sunucuda çıkarılan yaklaşık il) rastgele bir takma numarayla
 // Supabase `ziyaret_kaydet()` işlevine toplu gönderir (supabase/gunluk_g1.sql).
 //
-// NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, semt ya da kesin konum, tıklama koordinatı,
+// NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, ilçe, semt ya da kesin konum, tıklama koordinatı,
 // telefon modeli, düğme YAZISI (üye adı taşıyabilir), gelinen sayfanın tam adresi, SONUÇ VEREN arama toplamaz.
 // Ülkeyi SUNUCU ön kapısı verir (ham IP okunmaz); yoksa saat-dilimi tahmini (ZIYARETCI.ulke).
-// Yaklaşık şehri de sunucu bağlantı anında çıkarır, bulamazsa boş bırakır; konum izni İSTENMEZ, tarayıcı şehir göndermez.
+// Türkiye'de yaklaşık ili de sunucu bağlantı anında çıkarır, bulamazsa boş bırakır; konum izni İSTENMEZ, tarayıcı il göndermez.
 //
 // İZİN: ilk açılışta Kabul / Reddet. Reddeden, ya da tarayıcısı "İzleme" (DNT) diyen
 // ziyaretçi için HİÇBİR ŞEY kaydedilmez, numara bile üretilmez. Tercih localStorage "ka_cerez".
@@ -133,7 +133,7 @@
   if (/[?&]cerez=sifirla/.test(q)) { LS.del("ka_cerez"); }
 
   // ─── İzin ────────────────────────────────────────────────────────────────
-  var IZIN_SURUM = "4";                            // 2 = tarayıcı, işletim sistemi, tıklama · 3 = geliş kaynağı, boş arama, hata (11 Aralık 2026) · 4 = yaklaşık şehir, ekran sınıfı (31 Aralık 2026)
+  var IZIN_SURUM = "4";                            // 2 = tarayıcı, işletim sistemi, tıklama · 3 = geliş kaynağı, boş arama, hata (11 Aralık 2026) · 4 = yaklaşık il, ekran sınıfı (31 Aralık 2026)
   var izin = LS.get("ka_cerez");                  // "evet" | "hayir" | null (sorulmadı)
   if (izin === "evet" && LS.get("ka_cerez_surum") !== IZIN_SURUM) izin = null;   // dar kapsamlı eski onay: yeniden sor
   var dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1";
@@ -398,7 +398,7 @@
     p.textContent = T("Siteyi geliştirmek için ziyaretleri kaydederiz: baktığınız madde, haritada tıkladığınız devlet ve şehir, bastığınız düğmeler, kalma süresi, dil, ülke, tarayıcı ve cihaz türü.") + " " +
       T("Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.") + " " +
       T("Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.") + " " +
-      T("Bağlantı anında IP adresinizden çıkarılan yaklaşık şehrinizi ve ekranınızın boyut sınıfını (dar, orta, geniş) da kaydederiz.") + " " +
+      T("Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.") + " " +
       T("IP adresiniz saklanmaz, veriler reklam için kullanılmaz. Kayıtlar 12 ay tutulur.");
     var a = document.createElement("a");
     a.href = "gizlilik/#istatistik"; a.textContent = " " + T("Ayrıntı");

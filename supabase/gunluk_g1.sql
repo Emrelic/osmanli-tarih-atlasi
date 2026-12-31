@@ -10,9 +10,9 @@
 -- kimliği (olay 'tik'). Koordinat, telefon modeli, düğmenin yazısı SAKLANMAZ.
 -- 11 Aralık 2026 (3. aşama): + gelinen sitenin ALAN ADI (olay 'kaynak'; tam adres değil), SONUÇ VERMEYEN arama metni
 -- (olay 'bosarama'; e-posta/telefon benzeri metin tarayıcıda elenir), sayfa hatası (olay 'hata').
--- 31 Aralık 2026 (4. aşama, Emre): + YAKLAŞIK ŞEHİR adı (bağlantı anında çıkarılır; IP hiçbir tabloya yazılmaz) ve
+-- 31 Aralık 2026 (4. aşama, Emre): + Türkiye'den bağlananın YAKLAŞIK İLİ (bağlantı anında çıkarılır; IP hiçbir tabloya yazılmaz) ve
 -- ekran boyutu SINIFI (dar/orta/genis; tam ölçü değil). İkisi de yalnız 4. sürüm izni veren sayfadan (p_ekran dolu) yazılır.
--- NE SAKLANMAZ: IP adresi, ad, e-posta, telefon, makine adı, parmak izi, semt, kesin konum, telefon modeli.
+-- NE SAKLANMAZ: IP adresi, ad, e-posta, telefon, makine adı, parmak izi, ilçe/semt, kesin konum, telefon modeli.
 -- Giriş yapmış üyede ek olarak üyenin kimliği (uye_id) tutulur; panel kullanıcı adını gösterir.
 --
 -- GÜVENLİK: tarayıcıda yalnız "anon" anahtar durur. Tabloya DOĞRUDAN yazma/okuma YOKTUR:
@@ -46,10 +46,10 @@ create table if not exists public.ziyaret_olaylari (
 -- 11 Aralık 2026 (2. ve 3. aşama): yeni sütunlar ve olaylar. Var olan tabloya da uygulanır, kayıt silmez.
 alter table public.ziyaret_olaylari add column if not exists tarayici text;
 alter table public.ziyaret_olaylari add column if not exists isletim  text;
-alter table public.ziyaret_olaylari add column if not exists sehir    text;   -- yaklaşık; bulunamazsa boş
+alter table public.ziyaret_olaylari add column if not exists il    text;   -- yaklaşık; bulunamazsa boş
 alter table public.ziyaret_olaylari add column if not exists ekran    text;
-alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_sehir_check;
-alter table public.ziyaret_olaylari add constraint ziyaret_olaylari_sehir_check check (char_length(sehir) between 2 and 60);
+alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_il_check;
+alter table public.ziyaret_olaylari add constraint ziyaret_olaylari_il_check check (char_length(il) between 2 and 60);
 alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_ekran_check;
 alter table public.ziyaret_olaylari add constraint ziyaret_olaylari_ekran_check check (ekran in ('dar','orta','genis'));
 alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_olay_check;
@@ -104,19 +104,47 @@ drop policy if exists ziyaret_gunluk_yonetici_oku on public.ziyaret_gunluk;
 create policy ziyaret_gunluk_yonetici_oku on public.ziyaret_gunluk
   for select to authenticated using (public.forum_rol() = 'yonetici');
 
--- ─── 2b. YAKLAŞIK ŞEHİR ───────────────────────────────────────────────────────────
--- Supabase ön kapısının (Cloudflare) 'cf-ipcity' başlığı. Başlık gelmiyorsa ya da okunaklı bir ad değilse BOŞ döner;
--- tahmin yazılmaz. IP okunmaz. Başlığın geldiği ölçülmeden yayına alınmaz: supabase/olcum_sehir_basligi.sql.
-create or replace function public.ziyaret_sehir_bul() returns text
+-- ─── 2b. YAKLAŞIK İL (yalnız Türkiye) ────────────────────────────────────────────
+-- Supabase ön kapısı şehir vermiyor (ölçüldü 31 Aralık 2026: yalnız cf-ipcountry). İl, buradaki yerel tablodan bulunur:
+-- IP hiçbir dış hizmete gitmez, hiçbir tabloya ya da günlüğe YAZILMAZ; işlev yalnız il adını döndürür.
+-- Tablo arac/uret_ip_il.py'nin CSV'siyle doldurulur (DB-IP City Lite, CC BY 4.0). Boşken il de boş kalır, kayıt sürer.
+create table if not exists public.ip_il (
+  bas inet primary key,
+  son inet not null,
+  il  text not null check (char_length(il) between 2 and 30),
+  check (family(bas) = family(son) and bas <= son)
+);
+alter table public.ip_il enable row level security;      -- politika YOK ⇒ tarayıcıdan kimse okuyamaz, yazamaz
+revoke all on public.ip_il from public, anon, authenticated;
+
+create or replace function public.ziyaret_il_bul() returns text
 language plpgsql stable set search_path = public as $$
-declare v text;
+declare
+  b jsonb;
+  aday text;
+  adres inet;
+  v text;
 begin
-  v := btrim(regexp_replace(coalesce((current_setting('request.headers', true)::json) ->> 'cf-ipcity', ''), '\s+', ' ', 'g'));
-  if char_length(v) not between 2 and 60 or v ~ '[0-9<>@/\\|{}]' or v ~ '[[:cntrl:]]' then return null; end if;
-  return v;
-exception when others then return null;
+  b := coalesce(nullif(current_setting('request.headers', true), ''), '{}')::jsonb;
+  -- Birden çok başlık denenir: ön kapı araya girince cf-connecting-ip ziyaretçinin değil ara sunucunun olabilir;
+  -- ara sunucu Türkiye tablosunda bulunmaz, sıradakine geçilir.
+  foreach aday in array array[b ->> 'cf-connecting-ip', split_part(b ->> 'x-forwarded-for', ',', 1),
+                              split_part(b ->> 'sb-forwarded-for', ',', 1)] loop
+    begin
+      adres := nullif(btrim(aday), '')::inet;
+    exception when others then adres := null;
+    end;
+    if adres is null then continue; end if;
+    v := null;
+    select case when t.son >= adres then t.il end into v
+      from (select i.son, i.il from public.ip_il i where i.bas <= adres order by i.bas desc limit 1) t;
+    if v is not null then return v; end if;
+  end loop;
+  return null;
+exception when others then return null;                  -- il bulunamadı diye ziyaret kaydı kaybolmaz
 end $$;
-revoke all on function public.ziyaret_sehir_bul() from public, anon, authenticated;
+revoke all on function public.ziyaret_il_bul() from public, anon, authenticated;
+drop function if exists public.ziyaret_baslik_olc();     -- 31 Aralık 2026'nın geçici ölçümü
 
 -- ─── 3. KAYDET (tarayıcının TEK yazma yolu) ──────────────────────────────────────
 -- p_olaylar: [{"o":"madde","a":"İstanbul'un Fethi","n":12}, ...]  (en çok 50 öğe)
@@ -141,9 +169,9 @@ declare
   tarayici text := case when p_tarayici in ('chrome','safari','firefox','edge','opera','samsung','diger') then p_tarayici end;
   isletim  text := case when p_isletim in ('windows','macos','ios','android','linux','chromeos','diger') then p_isletim end;
   ekran    text := case when p_ekran in ('dar','orta','genis') then p_ekran end;
-  -- p_ekran yalnız 4. sürüm izni almış sayfadan gelir. Önbellekteki eski sayfa göndermez ⇒ şehir de YAZILMAZ
-  -- (eski "Kabul" şehri kapsamıyordu).
-  sehir    text := case when p_ekran in ('dar','orta','genis') then public.ziyaret_sehir_bul() end;
+  -- p_ekran yalnız 4. sürüm izni almış sayfadan gelir. Önbellekteki eski sayfa göndermez ⇒ il de YAZILMAZ
+  -- (eski "Kabul" ili kapsamıyordu).
+  il    text := case when p_ekran in ('dar','orta','genis') then public.ziyaret_il_bul() end;
   uid    uuid := auth.uid();
   sayi   integer;
 begin
@@ -173,8 +201,8 @@ begin
     if (e ->> 'o') not in ('acilis','madde','oynat','ucus','dil','kalma','sayfa','tik','kaynak','bosarama','hata') then continue; end if;
     sayi := null;
     if (e ->> 'n') ~ '^[0-9]{1,6}$' then sayi := least((e ->> 'n')::integer, 86400); end if;
-    insert into public.ziyaret_olaylari (kisi, uye_id, oturum, olay, ayrinti, sayi, cihaz, dil, ulke, tarayici, isletim, sehir, ekran)
-    values (p_kisi, uid, oturum, e ->> 'o', left(nullif(e ->> 'a', ''), 300), sayi, cihaz, dil, ulke, tarayici, isletim, sehir, ekran);
+    insert into public.ziyaret_olaylari (kisi, uye_id, oturum, olay, ayrinti, sayi, cihaz, dil, ulke, tarayici, isletim, il, ekran)
+    values (p_kisi, uid, oturum, e ->> 'o', left(nullif(e ->> 'a', ''), 300), sayi, cihaz, dil, ulke, tarayici, isletim, il, ekran);
   end loop;
 end $$;
 revoke all on function public.ziyaret_kaydet(text,text,jsonb,text,text,text,text,text,text) from public;
@@ -238,7 +266,7 @@ drop function if exists public.ziyaret_ziyaretler(timestamptz, text);   -- dön�
 create or replace function public.ziyaret_ziyaretler(p_bas timestamptz, p_kisi text default null)
 returns table (kisi text, no bigint, bas timestamptz, son timestamptz, kalma_sn bigint, olay_sayisi bigint,
                madde_sayisi bigint, tik_sayisi bigint, uye_id uuid, cihaz text, dil text, ulke text,
-               tarayici text, isletim text, sehir text, ekran text)
+               tarayici text, isletim text, il text, ekran text)
 language sql stable security definer set search_path = public as $$
   with i as (
     select o.*, case when o.zaman - lag(o.zaman) over w <= interval '30 minutes' then 0 else 1 end as yeni
@@ -259,7 +287,7 @@ language sql stable security definer set search_path = public as $$
          (array_agg(n.ulke   order by n.zaman desc, n.id desc) filter (where n.ulke   is not null))[1],
          (array_agg(n.tarayici order by n.zaman desc, n.id desc) filter (where n.tarayici is not null))[1],
          (array_agg(n.isletim  order by n.zaman desc, n.id desc) filter (where n.isletim  is not null))[1],
-         (array_agg(n.sehir    order by n.zaman desc, n.id desc) filter (where n.sehir    is not null))[1],
+         (array_agg(n.il    order by n.zaman desc, n.id desc) filter (where n.il    is not null))[1],
          (array_agg(n.ekran    order by n.zaman desc, n.id desc) filter (where n.ekran    is not null))[1]
     from n group by n.kisi, n.zno
 $$;
@@ -324,10 +352,10 @@ begin
     'isletim', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
         select jsonb_build_object('ad', isletim, 'kisi', count(distinct kisi)) g from public.ziyaret_olaylari
          where zaman >= v_bas and isletim is not null group by isletim) x), '[]'::jsonb),
-    -- Yaklaşık şehir: aynı adlı şehirler karışmasın diye ülkeyle birlikte
-    'sehir', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
-        select jsonb_build_object('ad', sehir, 'ulke', ulke, 'kisi', count(distinct kisi)) g from public.ziyaret_olaylari
-         where zaman >= v_bas and sehir is not null group by sehir, ulke
+    -- Yaklaşık il (yalnız Türkiye)
+    'il', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
+        select jsonb_build_object('ad', il, 'kisi', count(distinct kisi)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and il is not null group by il
          order by count(distinct kisi) desc limit 40) x), '[]'::jsonb),
     'ekran', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
         select jsonb_build_object('ad', ekran, 'kisi', count(distinct kisi)) g from public.ziyaret_olaylari
@@ -410,7 +438,7 @@ begin
              (array_agg(z.ulke  order by z.son desc) filter (where z.ulke  is not null))[1] as ulke,
              (array_agg(z.tarayici order by z.son desc) filter (where z.tarayici is not null))[1] as tarayici,
              (array_agg(z.isletim  order by z.son desc) filter (where z.isletim  is not null))[1] as isletim,
-             (array_agg(z.sehir    order by z.son desc) filter (where z.sehir    is not null))[1] as sehir,
+             (array_agg(z.il    order by z.son desc) filter (where z.il    is not null))[1] as il,
              (array_agg(z.ekran    order by z.son desc) filter (where z.ekran    is not null))[1] as ekran
         from public.ziyaret_ziyaretler(v_bas) z
        group by z.kisi
@@ -453,7 +481,7 @@ begin
     'ziyaretler', coalesce((select jsonb_agg(jsonb_build_object(
           'bas', v.bas, 'son', v.son, 'kalma_sn', v.kalma_sn, 'olay', v.olay_sayisi,
           'cihaz', v.cihaz, 'dil', v.dil, 'ulke', v.ulke, 'tik', v.tik_sayisi,
-          'tarayici', v.tarayici, 'isletim', v.isletim, 'sehir', v.sehir, 'ekran', v.ekran,
+          'tarayici', v.tarayici, 'isletim', v.isletim, 'il', v.il, 'ekran', v.ekran,
           'olaylar', coalesce((select jsonb_agg(jsonb_build_object('z', e.zaman, 'o', e.olay, 'a', e.ayrinti) order by e.zaman, e.id)
               from (select o.id, o.zaman, o.olay, o.ayrinti from public.ziyaret_olaylari o
                      where o.kisi = p_kisi and o.olay <> 'kalma' and o.zaman between v.bas and v.son

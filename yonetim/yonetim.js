@@ -305,7 +305,7 @@
   var suzgec = "hepsi";
   var KISI_SINIR = 1000;                           // ziyaret_kisiler() üst sınırı; "cihazlarım hariç" sayıları bu listeden çıkar
   function ozetBilgi(x) {
-    return [x.ulke ? ulkeAdi(x.ulke) : null, x.sehir ? "yaklaşık " + x.sehir : null, x.cihaz ? CIHAZ_AD[x.cihaz] || x.cihaz : null,
+    return [x.ulke ? ulkeAdi(x.ulke) : null, x.il ? "yaklaşık " + x.il : null, x.cihaz ? CIHAZ_AD[x.cihaz] || x.cihaz : null,
       x.isletim ? ISLETIM_AD[x.isletim] || x.isletim : null, x.tarayici ? TARAYICI_AD[x.tarayici] || x.tarayici : null,
       x.ekran ? EKRAN_AD[x.ekran] || x.ekran : null, x.dil].filter(Boolean).join(" · ");
   }
@@ -487,7 +487,7 @@
     iz.appendChild(liste("Nereden geldiler (kişi sayısı)", o.kaynak, function (x) { return kaynakYaz(x.ad); }, function (x) { return x.kisi; }, null, true));
     iz.appendChild(liste("Sonuç vermeyen aramalar (kişi sayısı)", o.bosarama, function (x) { return aramaYaz(x.ad); }, function (x) { return x.kisi; }, null, true));
     iz.appendChild(liste("Ülke (kaba)", o.ulke, function (x) { return ulkeAdi(x.ad); }, function (x) { return x.kisi; }));
-    iz.appendChild(liste("Şehir (yaklaşık)", o.sehir, function (x) { return x.ad + (x.ulke ? ", " + x.ulke : ""); }, function (x) { return x.kisi; }));
+    iz.appendChild(liste("İl (yaklaşık, yalnız Türkiye)", o.il, function (x) { return x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Ekran boyutu sınıfı", o.ekran, function (x) { return EKRAN_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Cihaz", o.cihaz, function (x) { return CIHAZ_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Tarayıcı", o.tarayici, function (x) { return TARAYICI_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
@@ -506,7 +506,7 @@
     }, function (x) { return x.olay; }, null, true));
     govde.appendChild(iz);
     var not = el("p", "bilgi", "Dönem başı: " + String(o.bas || "").slice(0, 10) + " · günlük özet arşivi: " + sayi(o.arsiv_gun) + " satır. " +
-      "Şehir internet bağlantısından tahmindir: cep telefonu bağlantısında ve VPN'de başka şehir çıkabilir; bulunamazsa boş kalır. " +
+      "İl internet bağlantısından tahmindir: başka illerdeki ziyaretçi de İstanbul görünebilir; bulunamazsa boş kalır. " +
       "Ülke ve cihaz sayıları tekil kişi sayısıdır; çerezini silen ya da başka tarayıcıdan gelen yeni kişi sayılır. " +
       "Üye olma oranı: istatistiğe izin veren ve dönem başında üye olmayan kişilerden kaçının hesap açtığı. Yeni hesap sayısı izin vermeyenleri de kapsar.");
     govde.appendChild(not);

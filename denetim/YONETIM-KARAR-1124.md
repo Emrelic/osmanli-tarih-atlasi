@@ -92,3 +92,7 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   Supabase'e hiçbir şey yüklenmedi.
 - **İki bağlantıda sınandı (31 Aralık 2026):** sabit internet ve Samsung'un mobil erişim noktası (IPv4 + IPv6) → ikisi de İstanbul;
   Emre: Mac İstanbul'da, yani il düzeyinde 2/2 doğru. İstanbul dışında SINANMADI. Emre'den beklenen: il eklensin mi, vazgeçilsin mi.
+- **Emre seçti (31 Aralık 2026, kendi ekranında): "Şimdi ekle".** Uygulanan: Supabase içinde `ip_il` tablosu, yalnız Türkiye, yalnız il
+  (`arac/uret_ip_il.py`; DB-IP bağlantısı `yonetim/` altında). Yukarıdaki `cf-ipcity` yolu ve "şehir" alanı kaldırıldı, alan adı `il`.
+  Sıra: ① metinleri Emre onaylar ② izin cümlesi 34 dile çevrilir ③ Emre `gunluk_g1.sql`i koşar ④ `ip_il` CSV'si yüklenir ⑤ yayın.
+  SQL koşmadan yayına girerse kayıt sürer (404'te eski biçimle yeniden dener) ama il ve ekran sınıfı yazılmaz.
