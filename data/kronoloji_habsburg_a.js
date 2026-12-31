@@ -153,14 +153,9 @@ window.KRONOLOJI_HABSBURG_A = [
   ic_not:"Ayrılış günü kaynakta aynen var; yıl (1848) bağlamdan." },
 { taraflar: ["habsburg"], kimlik:"m-039063","toprak":false,  t:"1860-10-20", b:"Oktoberdiplom — Habsburg monarşisinde anayasal rejime dönüş", tur:"reform", onem:4, dunya:2, kapsam:"dis", bolge:2,
   etiket:["anayasa","habsburg"], yer_id:"Viyana",
-  d:"20 Ekim 1860 tarihli belge, EB'ye göre monarşide anayasal hükûmet biçimini getirdi; 1861 anayasası ve 1867 Ausgleich bu zincirin devamıdır.",
-  kaynak:"EB1911 'Austria-Hungary': \"of the 20th of October 1860, whereby the constitutional form of government is introduced\"",
-  ic_not:"Tek kaynak (EB1911). Gregoryen. 'Oktoberdiplom' adı EB cümlesinde geçmez (belge adı yaygın kullanımdır); içeriği okunmadı. Atlasta 1851-12-31 (neo-mutlakiyet) ve 1867 maddeleriyle ilişkili." },
-{ taraflar: ["habsburg"], kimlik:"m-039065","toprak":false,  t:"1861-02-26", b:"Şubat Patenti (Schmerling anayasası) ilan edildi", tur:"reform", onem:3, dunya:1, kapsam:"dis", bolge:1,
-  etiket:["anayasa","habsburg"], yer_id:"Viyana",
-  d:"Anton von Schmerling'in hazırladığı, bütün monarşi için çıkarılan yeni anayasa ilan edildi; Macar Diyeti 2 Nisan 1861'de Pest'te toplandı; ilişkiler 1867'de Ausgleich ile düzenlendi.",
-  kaynak:"EB1911 'Austria-Hungary': \"The proclamation on the 26th of February 1861 of the new constitution for the whole monarchy, elaborated by Anton von Schmerling, though far from satisfying\"; 'Hungary': Pest Diyeti 2 Nisan 1861'de toplandı",
-  ic_not:"Tek kaynak (EB1911). Gregoryen. 'Patent' adı EB cümlesinde geçmez (Februarpatent adı yaygın tarihyazımıdır, okunan kaynakta yok)." },
+  d:"İmparator Franz Joseph'in 20 Ekim 1860'ta çıkardığı belge monarşide anayasal hükûmet biçimini getirdi; 1861 anayasası ve 1867 Uzlaşması bu zincirin devamıdır.",
+  kaynak:"EB1911 'Austria-Hungary': \"of the 20th of October 1860, whereby the constitutional form of government is introduced\" · AÇILDI/OKUNDU: Austria-Forum AEIOU «Oktoberdiplom 1860» (EN) (austria-forum.org/af/AEIOU/Oktoberdiplom_1860/Oktoberdiplom_1860_english) — 'The Oktoberdiplom was issued by emperor Franz Joseph on October 20, 1860'",
+  ic_not:"Tek kaynak (EB1911). Gregoryen. 'Oktoberdiplom' adı EB cümlesinde geçmez (belge adı yaygın kullanımdır); içeriği okunmadı. Atlasta 1851-12-31 (neo-mutlakiyet) ve 1867 maddeleriyle ilişkili.", ic_not_ikiz:"IKIZ-3112: kronoloji_alman_habsburg_ek.js 1860-10-20 «Oktoberdiplom'un çıkarılması» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not: Sayfa 1995 tarihli çeviri bir sözlük maddesidir; tek kaynak. İçeriği (federalist nitelik) bu sayfadan okunmadığı için d:'ye yazılmadı." },
 ];
 // OKUNAMAYAN / YAPILMAYAN: TDV, DergiPark, ÖNB/Parlament açık metinleri bu turda taranmadı (süre/tasarruf, EB1911 tek geçişte
 // gün veren ham kaynaktı). Medeni/diplomatik 1850-1914 çukurları (1859-1866, 1878 sonrası, 1912-1918) için sonraki tur öneri:

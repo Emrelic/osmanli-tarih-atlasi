@@ -46,17 +46,12 @@ window.KRONOLOJI_ALMAN_HABSBURG_EK = [
   kaynak:"AÇILDI/OKUNDU: habsburger.net «Solemn marriage of His Imperial and Royal Apostolic Majesty Franz Josef I with Her Royal Highness Princess Elisabeth in Bavaria in the Court Chapel of St. Augustine on April 24, 1854» (habsburger.net/en/media/solemn-marriage-his-imperial-and-royal-apostolic-majesty-franz-josef-i-her-royal-highness); NDB 4 (1959) Elisabeth (deutsche-biographie.de/sfz56831.html) yalnız yıl+yer: '⚭ Wien 1854'",
   ic_not:"Gün habsburger.net resim başlığından; NDB yalnız 1854/Viyana verir (çelişki yok, yalnız gün vermez). İkinci akademik gün teyidi yok. Franz Joseph NDB 5 (1961, Hantsch) de yalnız '⚭ Wien 1854' yazar. Bu sayfada şapel adı 'St. Augustine' yazar." },
 
-{ kimlik:"m-039062","toprak":false,  t:"1860-10-20", devlet:"habsburg", b:"Oktoberdiplom'un çıkarılması", tur:"kanun", onem:4, dunya:2, kapsam:"ic", yer_id:"Viyana",
-  etiket:["siyaset","konu-siyasi"],
-  d:"Oktoberdiplom, İmparator Franz Joseph tarafından 20 Ekim 1860'ta çıkarıldı.",
-  kaynak:"AÇILDI/OKUNDU: Austria-Forum AEIOU «Oktoberdiplom 1860» (EN) (austria-forum.org/af/AEIOU/Oktoberdiplom_1860/Oktoberdiplom_1860_english) — 'The Oktoberdiplom was issued by emperor Franz Joseph on October 20, 1860'",
-  ic_not:"Sayfa 1995 tarihli çeviri bir sözlük maddesidir; tek kaynak. İçeriği (federalist nitelik) bu sayfadan okunmadığı için d:'ye yazılmadı." },
 
 { kimlik:"m-039064","toprak":false,  t:"1861-02-26", devlet:"habsburg", b:"Februarpatent'in (Şubat Patenti) çıkarılması", tur:"kanun", onem:4, dunya:2, kapsam:"ic", yer_id:"Viyana",
   etiket:["siyaset","konu-siyasi"],
   d:"Şubat Patenti 26 Şubat 1861'de İmparator Franz Joseph tarafından bütün Avusturya İmparatorluğu için çıkarıldı; Devlet Bakanı A. v. Schmerling hazırladı. Yasama yetkisini Taç ile iki Reichsrat kamarası arasında böldü; Macaristan ve başlangıçta Galiçya aşırı merkeziyetçi bularak karşı çıktı. 20 Eylül 1865'te askıya alındı.",
   kaynak:"AÇILDI/OKUNDU: Austria-Forum AEIOU «Februarpatent» (EN) (austria-forum.org/af/AEIOU/Februarpatent/Februarpatent_english) — 'enacted throughout the Austrian Empire by Emperor Franz Joseph on February 26, 1861'; 'was suspended on September 20, 1865'",
-  ic_not:"Tek kaynak (AEIOU). Sayfa ayrıca 1867 Batı yarısı anayasasının temeli olduğunu söyler (d:'ye alınmadı)." },
+  ic_not:"Tek kaynak (AEIOU). Sayfa ayrıca 1867 Batı yarısı anayasasının temeli olduğunu söyler (d:'ye alınmadı).", ic_not_ikiz:"IKIZ-3112: kronoloji_habsburg_a.js 1861-02-26 «Şubat Patenti (Schmerling anayasası) ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not: Tek kaynak (EB1911). Gregoryen. 'Patent' adı EB cümlesinde geçmez (Februarpatent adı yaygın tarihyazımıdır, okunan kaynakta yok)." },
 
 { kimlik:"m-039102","toprak":false,  t:"1873-10-22", devlet:"habsburg", b:"Drei-Kaiser-Abkommen: Wilhelm I'in katılımı", tur:"ittifak", onem:3, dunya:3, kapsam:"dis", yer_id:"Viyana",
   etiket:["siyaset","konu-siyasi"],
@@ -64,11 +59,6 @@ window.KRONOLOJI_ALMAN_HABSBURG_EK = [
   kaynak:"AÇILDI/OKUNDU: DHM LeMO «Bismarcks Bündnissystem» (dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/bismarcks-buendnissystem.html) — 'durch den Beitritt Wilhelms I. am 22. Oktober 1873 zum \"Drei-Kaiser-Abkommen\" erweitert'; Austria-Forum AEIOU «Schönbrunner Konvention» (EN) (austria-forum.org/af/AEIOU/Sch%C3%B6nbrunner_Konvention/Sch%C3%B6nbrunner_Konvention_english) — 'The German Empire joined on October 22, 1873'",
   ic_not:"İki bağımsız kurumsal kaynakta aynı gün: çift teyit. AEIOU Haziran sözleşmesine gün verir: 6 Haziran 1873 (Avusturya-Macaristan–Rusya, Schönbrunn); LeMO yalnız 'Juni 1873' der." },
 
-{ kimlik:"m-039127","toprak":false,  t:"1881-06-18", devlet:"habsburg", b:"Drei-Kaiser-Bündnis (üç yıl süreli gizli ittifak)", tur:"ittifak", onem:3, dunya:3, kapsam:"dis", yer_id:"Viyana",
-  etiket:["siyaset","konu-siyasi"],
-  d:"18 Haziran 1881 tarihli, üç yıl süreli gizli 'Drei-Kaiser-Bündnis'.",
-  kaynak:"AÇILDI/OKUNDU: DHM LeMO «Bismarcks Bündnissystem» (dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/bismarcks-buendnissystem.html) — 'das auf drei Jahre befristete geheime \"Drei-Kaiser-Bündnis\" vom 18. Juni 1881'",
-  ic_not:"Taraflar bu LeMO paragrafından okunmadı; arama listesinde GHDI belge başlığı 'Dreikaiservertrag: Dreikaiserbündnis mit Österreich und Russland, 18. Juni 1881' görüldü, sayfa açılmadı. Tek açılan kaynak LeMO." },
 
 { kimlik:"m-039193","toprak":false,  t:"1916-10-21", devlet:"habsburg", b:"Başbakan Stürgkh'ün Friedrich Adler tarafından öldürülmesi", tur:"olum", onem:3, dunya:2, kapsam:"ic", yer_id:"Viyana",
   etiket:["siyaset","konu-siyasi"],

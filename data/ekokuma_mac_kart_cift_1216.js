@@ -57,7 +57,7 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
 {
   id: "mc1216-uc-imparator-1881", tur: "antlasma", yayin_adayi: false,
   baslik: "1881 Üç İmparator antlaşması: Boğazlar ve Balkanlar için gizli uzlaşma",
-  olay: ["1881-06-18|Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma", "1881-06-18|Drei-Kaiser-Bündnis (üç yıl süreli gizli ittifak)"],
+  olay: ["1881-06-18|Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma", "1881-06-18|Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma"],
   kisa: "Almanya, Avusturya-Macaristan ve Rusya 18 Haziran 1881'de Berlin'de, ek protokolüyle birlikte gizli tutulacak üç yıllık bir antlaşma imzaladı.",
   metin: "Antlaşmaya göre üç devletten biri dördüncü bir büyük güçle savaşırsa öteki ikisi dostane tarafsız kalacak ve çatışmayı sınırlamaya çalışacaktı; Osmanlı ile savaşta bu kural ancak savaşın sonuçları önceden kararlaştırılmışsa geçerliydi. Balkanlar'daki Avrupa topraklarında değişiklik ortak onaya bağlandı. İstanbul ve Çanakkale boğazlarının savaş gemilerine kapalılığı ilkesi karşılıklı bağlayıcı sayıldı: Osmanlı bir savaşan devlete geçit verirse, üç saray onu zarar gören tarafla savaş hâlinde sayacaktı. Ek protokol Avusturya-Macaristan'a Bosna-Hersek'i uygun gördüğü anda ilhak etme hakkını saklı tuttu; Bulgaristan ile Doğu Rumeli'nin birleşmesine üç devlet karşı çıkmayacak, Bulgaristan'ı saldırgan davranıştan uyaracaktı. German History in Documents'ın giriş notu, antlaşmanın resmî bir ittifaka varmadan üç imparatorluk ilişkisini onardığını ve Rusya'nın gelecekteki bir Fransız-Alman savaşında Fransa'yı desteklemesinin yolunu kestiğini belirtir. Onay belgeleri 27 Haziran'da Berlin'de değiş tokuş edildi.",
   kesinlik: "kesin",
@@ -77,7 +77,7 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
 {
   id: "mc1216-koniggratz-1866", tur: "savas-hikayesi", yayin_adayi: false,
   baslik: "Königgrätz 1866: telgraf, demiryolu ve arkadan dolan tüfek",
-  olay: ["1866-07-03|Königgrätz (Sadowa) Muharebesi: Prusya Avusturya ve Saksonya'yı yendi", "1866-07-03|Königgrätz — Almanya'daki üstünlüğün kaybı", "1866-07-03|Königgrätz bozgununun Ausgleich'i kaçınılmaz kılması"],
+  olay: ["1866-07-03|Königgrätz (Sadowa) Muharebesi: Prusya Avusturya ve Saksonya'yı yendi", "1866-07-03|Königgrätz (Sadowa) Muharebesi: Prusya Avusturya ve Saksonya'yı yendi", "1866-07-03|Königgrätz bozgununun Ausgleich'i kaçınılmaz kılması"],
   kisa: "3 Temmuz 1866'da Bohemya'da Prusya orduları, Benedek komutasındaki Avusturya-Sakson ordusunu kesin biçimde yendi.",
   metin: "Genelkurmay başkanı Helmuth von Moltke, büyük birlikleri telgraf ve demiryoluyla hızla Bohemya'nın kuzeyine aktardı; ayrı yürüyen üç Prusya ordusu savaş alanında birleşti. Deutsches Historisches Museum'a göre iki tarafta yaklaşık 200.000'er asker karşı karşıya geldi. Prusya piyadesinin arkadan dolan tüfeği dakikada beş-altı atış yapabiliyor, Avusturya'nın namludan dolan tüfeği ise iki-üç atışta kalıyordu; buna karşılık Avusturya topçusu yivliydi. Avusturya yaklaşık 45.000 asker, Prusya ise yaklaşık 9.000 asker yitirdi; iki kaynak da ayrıntıda farklı kalemler verse de kaybın Avusturya aleyhine ağır olduğunda birleşir. Benedek güneydoğuya çekildi, Prusyalılar Pressburg'a doğru ilerledi; ikmal sıkıntısı ve kolera ile diplomatik görüşmeler araya girdi. 23 Ağustos'taki Prag Antlaşması savaşı bitirdi, Avusturya Alman siyasetinin dışında kaldı ve 1871'deki birleşmenin yolu açıldı.",
   kesinlik: "kesin",

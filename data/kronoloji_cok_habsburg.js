@@ -81,10 +81,5 @@ window.KRONOLOJI_COK_HABSBURG = [
 
 // ───────────────────────── 1921 · BURGENLAND
 
-{ kimlik:"m-017668","toprak":true,  t:"1921-11-13", b:"Avusturya ordusu Burgenland'a girdi — bölge Avusturya Cumhuriyeti'ne katıldı", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","askeri","konu-askeri","konu-siyasi"],
-  yer_id:"Eisenstadt (Kismarton)", devletler:["avusturya-cumhuriyet","macaristan-naiplik"], gun:"13 Kasım 1921 (girişin başlangıcı)",
-  d:"Saint-Germain ve Trianon antlaşmalarıyla Avusturya'ya bırakılan Batı Macaristan'ı (Burgenland) Macar gönüllü birlikleri aylarca elinde tutmuştu. 13 Ekim 1921 Venedik Protokolü'yle Ödenburg (Sopron) için halk oylaması kararlaştırıldı. Macar birlikleri çekildikten sonra Avusturya ordusu 13 Kasım'dan itibaren bölgeye girdi; Eisenstadt Avusturya'nın oldu, Sopron ise Aralık oylamasıyla Macaristan'da kaldı.",
-  kaynak:"TRUPPENDIENST (BMLV), 'Ungarns Kampf um das Burgenland 1921' (sayfa okundu): \"Damit stand dem Einmarsch des Bundesheeres ab dem 13. November sowie der Ödenburger Volksabstimmung Mitte Dezember keine organisierte Freischar mehr im Wege\" · Venedik: \"am 13. Oktober 1921 in Venedig\"" },
 
 ];

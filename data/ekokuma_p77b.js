@@ -410,7 +410,7 @@ window.EKOKUMA_P77B = [
     +"Dağılış Viyana-Budapeşte-Prag üçlüsüyle bitmedi: toprağın bir kısmı mevcut devletlere (Romanya, Sırbistan) katıldı, bir kısmı yeni devletler (Çekoslovakya, Yugoslavya) doğurdu. Haritada bu ilanlar 11 Kasım 1918'de tek güne toplanır; ilanların kendisi 18 Ekim ile 1 Aralık arasına yayılır.",
   not:"İki boşluk açıkça bildirilir: ① İtalya'ya bırakılan topraklar (Güney Tirol, Trieste, İstria) ve ② Galiçya'nın Polonya'ya geçişi — okunan TDV maddelerinde (avusturya · macaristan · birinci-dunya-savasi) bu devirleri tarihleyen cümle bulunamadı; kart bu yüzden onları anlatmaz. Çekoslovakya'nın bağımsızlık ilanı için TDV avusturya 18 Ekim (Paris'teki geçici hükümet) ile 29 Ekim (Prag) günlerini ayrı ayrı verir; kronolojideki 28 Ekim maddesi TDV cekoslovakya'dandır — üç gün üç ayrı olayı tarihliyor.",
   kesinlik:"kesin",
-  olay:["1918-10-30|Alman-Avusturya Devleti","1918-11-11|monarşinin sonu"],
+  olay:["1918-10-30|Alman-Avusturya Devleti","1918-11-11|İmparator I. Karl devlet işlerine katılmaktan vazgeçtiğini bildirdi (Avusturya için)"],
   kaynak:"TDV: avusturya (1804-1867 / 1867-1918 adları, 1867 ikili devletin sebebi, 'Tuna'daki hasta adam', Çekler ve Sırp-Hırvat-Slovenlerin 1918 hareketleri ve ekonomik zorluklar, 18 Ekim Paris, 24 Ekim Macarlar, 29 Ekim Prag ve Zagreb, 30 Ekim Avusturya Cumhuriyeti, 3 Kasım Villa Giusti, 10 Eylül 1919 Saint-Germain hükümleri) · macaristan (4 Haziran 1920 Trianon: 283.000 km², üçte iki, %60, 35.000) · romanya ve yugoslavya (1 Aralık 1918 birleşmeleri — bu dosyadaki p77b-buyuk-romanya-1918 ve p77b-sirp-hirvat-sloven-kralligi-yugoslavya-1918 kartlarının kaynağı)" },
 
 ];

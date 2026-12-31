@@ -100,10 +100,6 @@ window.KRONOLOJI_HABSBURG = [
 // I. KURULUŞ VE İKİ CEPHE (1526-1608)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010814","toprak":false,  t:"1526-08-29", b:"Mohaç Meydan Savaşı ve Habsburg mirasının doğuşu", tur:"kurulus", onem:5, dunya:5, kapsam:"dis", yer_id:"Mohaç",
-  etiket:["askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
-  d:"Macar Kralı II. Lajos'un Mohaç'ta ölmesiyle Jagellon hanedanı sona erdi ve Bohemya ile Macaristan taçları eniştesi Habsburglu Ferdinand'a kaldı. Avusturya tarihyazımı bu günü, Alpler'deki bir arşidüklüğü Orta Avrupa imparatorluğuna dönüştüren dönüm noktası sayar. Aynı gün üç asır sürecek Osmanlı-Habsburg mücadelesini de başlattı.",
-  kaynak:"TDV `avusturya`: \"1526 Mohaç Meydan Savaşı sonunda Macar Krallığı'nın yıkılması… XVI. yüzyıl boyunca devam edecek olan Osmanlı-Avusturya mücadelelerinin başlıca sebebini teşkil\" · Die Welt der Habsburger: 1526 Wendepunkt, Ferdinand Bohemya ve Macaristan'ı miras aldı", ic_not_kaynak:"depo savaslar.js" },
 
 { kimlik:"m-010871","toprak":false,  t:"1529-09-27", b:"I. Viyana Kuşatması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -190,10 +186,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Habsburg'un Macaristan'da yürüttüğü karşı-reform ve merkezîleştirme siyaseti, Bocskai István önderliğinde bir soylu ayaklanmasını tetikledi. İsyan, Viyana'yı hem Osmanlı hem de kendi Macar tebaası karşısında iki cepheli bir mücadeleye zorladı.",
   kaynak:"gün komşudan: kronoloji_macaristan.js · akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604) — önceki yıl damgası (1604-01-01) KRONO-ORTA-AVRUPA-0929 ile değiştirildi", kapsam_genis:true },
 
-{ kimlik:"m-012046","toprak":false,  t:"1606-06-23", b:"Viyana Barışı — Macar Protestanlarına mezhep serbestisi", tur:"antlasma", onem:3, dunya:2, kapsam:"ic", yer_id:"Viyana",
-  etiket:["din","anayasa","isyan","konu-diplomasi","konu-isyan","konu-din","konu-islahat","konu-hukuk"],
-  d:"Bocskai ayaklanması, Macar soylularına ve şehirlerine mezhep serbestisi tanıyan bir uzlaşmayla sona erdi. Habsburg'un Macaristan'da mutlakiyeti dayatma denemesi bu turda başarısız oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'Zitvatorok Antlaşması' maddesi, https://islamansiklopedisi.org.tr/zitvatorok-antlasmasi — Viyana barışı: Macar heyeti barış şartlarını kabul etti (23 Haziran 1606); gün teyit (mezhep serbestisi içeriği okunmadı)" },
 
 { kimlik:"m-012053","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması — protokolde eşitlik", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
@@ -319,15 +311,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"İspanya Habsburglarının erkek hattı tükenince Viyana, mirası Bourbonlara kaptırmamak için savaşa girdi. Savaş on üç yıl sürdü ve Habsburg'u Batı Avrupa'nın belirleyici güçlerinden biri hâline getirdi.",
   kaynak:"habsburger.net, 'Kampf um das spanische Erbe', https://www.habsburger.net/de/kapitel/kampf-um-das-spanische-erbe — Prinz Eugen 1701'de kriegserklärungsız İtalya seferiyle Spanische Erbfolgekrieg'i başlattı; Eylül 1701 Büyük İttifak; yalnız yıl" },
 
-{ kimlik:"m-013096","toprak":false,  odak_yer:["Kassa (Košice)","Viyana"], t:"1703-01-01", b:"II. Rákóczi Ferenc ayaklanmasının başlaması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
-  etiket:["isyan","milliyetcilik","konu-siyasi","konu-isyan"],
-  d:"Türk hâkimiyetinden yeni kurtulmuş Macaristan'ı Viyana'ya sıkı sıkıya bağlamak isteyen mutlakiyetçi yeniden düzenlemeye karşı, Rákóczi önderliğinde bir bağımsızlık savaşı patlak verdi. Ayaklanma 1704'te Viyana'yı doğrudan tehdit etti ve şehirde Linienwall savunma duvarının yapımına yol açtı.",
-  kaynak:"Wien Geschichte Wiki, 'Friede von Szatmár' ve 'Kuruzzeneinfall': 1703'te patlak veren Macar isyanı; 1704'te Viyana tehdidi ve Linienwall · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
 
-{ kimlik:"m-013186","toprak":false,  t:"1711-04-29", gun:"29 Nisan 1711 (Nagykároly'da imza); onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı — Macaristan'la uzlaşma", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", 
-  etiket:["antlasma","isyan","anayasa","konu-diplomasi","konu-isyan","konu-islahat","konu-hukuk"],
-  d:"VI. Karl, ödünler vererek Rákóczi ayaklanmasını sona erdirdi ve Macaristan'ı hanedana daha sıkı bağladı. Habsburg, Macaristan'ı bastırarak değil uzlaşarak tuttuğu ilk büyük denemeyi burada yaptı; 1867'nin uzlaşma modeli bu geleneğe dayanır.",
-  kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (A hét dokumentuma; sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · Düzeltme: önceki gün 29 Kasım 1711 Wien Geschichte Wiki'den alınmıştı; o sayfa gerçekten '29. November 1711' diyor ama Mayıs'ta onaylanmış bir barışla bağdaşmaz, ulusal arşivin günü esas alındı", yer_id:"Szatmár (Satu Mare)" },
 
 { kimlik:"m-013210","toprak":false,  t:"1713-04-19", b:"Pragmatik Yaptırım — monarşinin ilk temel yasası", tur:"reform", onem:5, dunya:4, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","hanedan","konu-hanedan","konu-islahat","konu-hukuk"],
@@ -413,10 +397,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Barış savaşı statükoyla bitirdi: Maria Theresia Silezya'dan kesin olarak vazgeçti, buna karşılık II. Friedrich oğlu Joseph'in imparator seçilmesinde oyunu verdi. Avusturya'nın Almanya'daki üstünlüğü artık Prusya ile paylaşılıyordu.",
   kaynak:"Wien Geschichte Wiki, 'Friede von Hubertusburg': \"(15. Februar 1763)\" · Die Welt der Habsburger: statüko, Silezya'dan vazgeçiş, Friedrich'in oy sözü", yer_kon:[51.278,12.939] },
 
-{ kimlik:"m-013849","toprak":true,  t:"1772-01-01", b:"Lehistan'ın birinci paylaşımı — Galiçya'nın ilhakı", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Lvov",
-  etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
-  d:"Galiçya ve Lodomerya, Lehistan'ın birinci paylaşımıyla Habsburg monarşisine katıldı. Yapay biçimde kurulmuş bu krallık, imparatorluğun en kalabalık ve en yoksul eyaletlerinden biri olacak ve 1918'e kadar Leh-Rutenya meselesinin merkezinde duracaktı.",
-  kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Am Rande des Reiches: Galizien und Bukowina': \"Nach der 'Ersten Polnischen Teilung' kamen Galizien und Lodomerien 1772 zur Habsburgermonarchie\" · Dikkat: gün DOĞRULANMADI" },
 
 { kimlik:"m-013877","toprak":false,  t:"1774-12-06", b:"Allgemeine Schulordnung — zorunlu ilköğretim", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","kultur","konu-kultur","konu-islahat"],
@@ -476,10 +456,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Devrimci Fransa Avusturya'ya savaş ilan etti; Marie Antoinette'in kardeşi olan imparator için mesele hem hanedanî hem rejim meselesiydi. Yirmi üç yıl sürecek savaşlar dizisi başladı.",
   kaynak:"habsburger.net, 'Aux armes, citoyens', https://www.habsburger.net/de/kapitel/aux-armes-citoyens-zu-den-waffen-buerger — 20 Nisan 1792'de Fransa Avusturya-Prusya koalisyonuna savaş ilan etti; gün teyit", kapsam_genis:true },
 
-{ kimlik:"m-014324","toprak":true,  t:"1797-10-17", b:"Campo Formio — Belçika'nın kaybı, Venedik'in kazanılması", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kayip","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Avusturya Hollandası (Belçika) Fransa'ya bırakıldı, karşılığında Venedik Cumhuriyeti'nin toprakları alındı. Habsburg ağırlığı Batı'dan Adriyatik ve Tuna'ya kaydı.",
-  kaynak:"Wien Geschichte Wiki, 'Friede von Campoformido', https://www.geschichtewiki.wien.gv.at/Friede_von_Campoformido — 17 Ekim 1797; Avusturya güney Hollanda'yı (Belçika), Milano ve Mantua'yı kaybetti (Venedik kazanımı bu sayfada okunmadı)", yer_kon:[46.0167,13.1667] },
 
 { kimlik:"m-014472","toprak":true,  t:"1804-08-11", b:"Avusturya İmparatorluğu'nun ilanı", tur:"kurulus", onem:5, dunya:4, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","anayasa","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
@@ -555,15 +531,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"I. Ferdinand tahttan çekildi; babası Franz Karl'ın feragatiyle on sekiz yaşındaki yeğeni Franz Joseph Avusturya imparatoru ilan edildi. Altmış sekiz yıl sürecek saltanat, Avusturya belleğinde imparatorluğun kendisiyle özdeşleşir.",
   kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki: \"On December 2, 1848, Ferdinand I abdicated; his nephew, the then 18-year-old Franz Joseph, was proclaimed Emperor of Austria (after his father Franz Karl renounced the throne)\"" },
 
-{ kimlik:"m-015475","toprak":true,  t:"1849-04-14", b:"Macaristan'ın Habsburg hâkimiyetinden ayrılma ilanı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
-  etiket:["isyan","milliyetcilik","konu-siyasi","konu-isyan"],
-  d:"Macar meclisi Habsburg hanedanını tahttan indirdiğini ilan etti. Monarşi ilk kez, tebaasından birinin resmen ayrıldığı bir durumla karşı karşıyaydı.",
-  kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki: \"Hungary, which broke away from Habsburg rule on April 14, 1849\"", yer_kon:[47.5316,21.6273] },
 
-{ kimlik:"m-015487","toprak":true,  t:"1849-08-13", b:"Macar ayaklanmasının Rus yardımıyla bastırılması", tur:"savas", onem:4, dunya:3, kapsam:"ic", yer_id:"",
-  etiket:["askeri","isyan","konu-askeri","konu-isyan"],
-  d:"Haziran'dan itibaren Rus desteğiyle yürütülen harekât 13 Ağustos'ta Macar ordusunun teslimiyle sonuçlandı; Macaristan anayasasını yitirdi ve 1850 yazına kadar Haynau'nun askerî idaresi altında çok sayıda idam yapıldı. Viyana'nın kendi tebaasını bastırmak için Rusya'ya muhtaç kalması, imparatorluğun zayıflığının açık kanıtı sayıldı.",
-  kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki: \"militärisch bis 13. August 1849 unterworfen (ab Juni mit russischer Unterstützung) und verlor seine Verfassung (Militärherrschaft unter Haynau bis Sommer 1850 mit zahlreichen Hinrichtungen)\"", yer_kon:[46.2578,21.6217] },
 
 { kimlik:"m-015525","toprak":false,  t:"1851-12-31", b:"Silvester Patenti — neo-mutlakiyetin kurulması", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","reform","konu-islahat","konu-hukuk","konu-kesif"],
@@ -597,15 +565,7 @@ window.KRONOLOJI_HABSBURG = [
   d:"Brünn'de öğretmenlik yapan rahip Gregor Mendel, bezelye melezleri üzerindeki deneylerinin sonuçlarını Brünn Doğa Tarihi Cemiyeti'nin bildirilerinde yayımladı. Çalışmanın önemi ancak ölümünden sonra, 1900 civarında anlaşıldı; genetik biliminin kurucu metnidir ve bir Habsburg taşra şehrinde yazılmıştır.",
   kaynak:"Wien Geschichte Wiki, 'Gregor Mendel': bulgular 1866'da Brünn Doğa Tarihi Cemiyeti bildirilerinde yayımlandı; 1854'ten itibaren Brünn'de öğretmenlik, 1856'dan itibaren bezelye deneyleri; öneminin 1900 civarında ölümünden sonra anlaşıldığı · Dikkat: GÜN DOĞRULANMADI · Dikkat: yer_id BOŞ: Brünn/Brno yerleşim listesinde YOK (ölçüldü)", yer_kon:[49.1951,16.6068] },
 
-{ kimlik:"m-015850","toprak":false,  t:"1866-07-03", b:"Königgrätz — Almanya'daki üstünlüğün kaybı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Prusya-Avusturya savaşının kaderini belirleyen muharebe Habsburg monarşisinin aleyhine sonuçlandı. Yenilgi, Avusturya'nın Alman prensleri arasındaki önderliğinin kesin kaybı demekti; Almanya Prusya çevresinde birleşecek, Avusturya ise Tuna havzasına kapanacaktı. Franz Joseph'in saltanatının en derin sarsıntısıdır.",
-  kaynak:"Die Welt der Habsburger, 'Schlacht von Königgrätz 1866' ve 'Entscheidungsschlacht gegen Preußen': \"Am 3. Juli 1866 brachte die Schlacht von Königgrätz die Entscheidung zu Ungunsten der Habsburgermonarchie\"; \"den endgültigen Verlust der habsburgischen Vorherrschaft unter den deutschen Fürsten zur Folge\"", yer_kon:[50.2092,15.8328] },
 
-{ kimlik:"m-015856","toprak":true,  t:"1866-10-03", b:"Viyana Barışı — Venedik'in kaybı", tur:"toprak-kayip", onem:3, dunya:4, kapsam:"dis", yer_id:"Viyana",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Savaşın sonunda Venedik İtalya'ya bırakıldı ve Habsburg'un İtalya'daki varlığı sona erdi. İki yenilgi (1859 ve 1866) imparatorluğu iç düzenini değiştirmeye zorladı.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 1866 savaşı sonrası Venedik İtalya'ya; EB: 5 Temmuz 1866'da Avusturya Venedik'i Napolyon'a bıraktı; 3 Ekim Viyana Barışı günü EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 // ══════════════════════════════════════════════════════════════════
 // VIII. İKİLİ MONARŞİ VE ÇÖKÜŞ (1867-1918)
@@ -640,10 +600,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek üzere Bosna-Hersek'i işgal ve idare etme hakkını aldı. Toprak hukuken Osmanlı'da kaldı; bu ikili durum otuz yıl sürecek ve 1908 krizini doğuracaktı.",
   kaynak:"Die Welt der Habsburger, 'Okkupation Bosniens 1878': Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek için Bosna-Hersek'i işgal ve idare hakkını aldı · TDV `bosna-hersek` slug CANLI · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
-{ kimlik:"m-016197","toprak":false,  t:"1879-10-07", b:"Zweibund — Almanya ile ittifak", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Viyana",
-  etiket:["ittifak","diplomasi","konu-diplomasi"],
-  d:"Almanya ile imzalanan savunma ittifakı, Avusturya-Macaristan'ın dış siyasetini Berlin'e bağladı ve 1914'te savaşa giden blokların ilk halkası oldu. Königgrätz'in galibi artık en yakın müttefikti.",
-  kaynak:"Wien Geschichte Wiki, 'Julius Andrássy der Ältere', https://www.geschichtewiki.wien.gv.at/Julius_Andr%C3%A1ssy_der_%C3%84ltere — Andrássy 7 Ekim 1879'da Bismarck ile Gastein'da Zweibund'u akdetti" },
 
 { kimlik:"m-016392","toprak":false,  t:"1889-01-30", b:"Mayerling — Veliaht Rudolf'un ölümü", tur:"hanedan", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -659,10 +615,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Paris'teki araştırma döneminden sonra Viyana'ya yerleşen Sigmund Freud, en önemli eseri sayılan Rüyaların Yorumu'nu yayımladı. Psikanaliz, imparatorluğun son yıllarındaki Viyana'nın dünyaya bıraktığı en kalıcı fikir oldu.",
   kaynak:"Universität Wien, '650 plus' — Sigmund Freud sayfası: \"Die Traumdeutung (1900/01)\" Freud'un en önemli eserlerinden; Paris'teki araştırma döneminden sonra Viyana'ya hekim olarak yerleşti · Dikkat: GÜN DOĞRULANMADI" },
 
-{ kimlik:"m-016744","toprak":true,  t:"1908-10-06", b:"Bosna-Hersek'in ilhakı ve ilhak krizi", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Saraybosna",
-  etiket:["toprak-kazanc","kriz","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi"],
-  d:"Otuz yıldır fiilen idare edilen Bosna-Hersek resmen ilhak edildi. İlhak uluslararası düzeyde, devletlerarası anlaşmaları çiğneyen saldırgan bir işlem olarak algılandı; Sırbistan ve Rusya bunu bir tahrik saydı ve savaş tehdidinde bulundu. Saraybosna suikastının arkasındaki örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür.",
-  kaynak:"TDV `avusturya`: \"otuz yıldır fiilen idare ettiği Bosna-Hersek'i resmen ilhak etmiştir (1908)\" · Der Erste Weltkrieg, 'Die Annexionskrise 1908': uluslararası algı, Sırbistan ve Rusya'nın savaş tehdidi, 1911'de kurulan örgütün radikalleşmeyle bağı · Dikkat: GÜN DOĞRULANMADI" },
 
 { kimlik:"m-016946","toprak":false,  t:"1914-06-28", b:"Saraybosna suikastı — Veliaht Franz Ferdinand'ın öldürülmesi", tur:"olum", onem:5, dunya:4, kapsam:"dis", yer_id:"Saraybosna",
   etiket:["hanedan","kriz","suikast","konu-siyasi","konu-kisiler","konu-hanedan","konu-imar"],
@@ -679,9 +631,5 @@ window.KRONOLOJI_HABSBURG = [
   d:"Altmış sekiz yıl hüküm süren imparator savaşın ortasında öldü; yerine yeğeninin oğlu I. Karl geçti. Franz Joseph'in şahsı, monarşinin farklı halklarını bir arada tutan son bağ sayılıyordu.",
   kaynak:"Wien Geschichte Wiki, 'Franz Joseph I.', https://www.geschichtewiki.wien.gv.at/Franz_Joseph_I. — ölüm 21 Kasım 1916 Viyana" },
 
-{ kimlik:"m-017378","toprak":true,  t:"1918-11-11", b:"I. Karl'ın devlet işlerinden çekilmesi ve monarşinin sonu", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Viyana",
-  etiket:["anayasa","hanedan","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"Savaşın kaybedilmesiyle imparatorluk halklarına ayrıldı ve I. Karl devlet işlerine katılmaktan çekildiğini açıkladı; ertesi gün Avusturya cumhuriyet ilan etti. Habsburg monarşisi Kasım 1918'de sona erdi — 1526'da Mohaç'ta kurulan miras üç yüz doksan iki yıl sonra dağıldı.",
-  kaynak:"Der Erste Weltkrieg / Die Welt der Habsburger: \"In November 1918, the Habsburg monarchy came to an end\" · TDV `avusturya`: \"Savaş her iki imparatorluğun da yıkılması ile sonuçlanmış\" · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 ];
