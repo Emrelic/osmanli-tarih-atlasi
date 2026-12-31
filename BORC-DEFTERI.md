@@ -4355,3 +4355,41 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 
 ### Yer adları
 - [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (22 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
+
+### Sayfası açılamayan/açılmayan günler (3. tur; TDV sitesi 403 veriyor, zorlanmadı; eski güne döndü, aday gün ve alıntı `ic_not_t`de)
+- [ ] LAB-GUN-10: m-017783 aday Temmuz 1925. TDV/suriye açılamadı.
+- [ ] LAB-GUN-11: m-024063 aday Ağustos 1370. TDV/tekeogullari açılamadı.
+- [ ] LAB-GUN-12: m-024294 aday Aralık 1402. TDV/izmir açılamadı.
+- [ ] LAB-GUN-13: m-027407 aday 15 Temmuz 1840. TDV/londra-antlasmasi açılamadı.
+- [ ] LAB-GUN-14: m-028887 aday 30 Nisan 1915. Toynbee, Survey 1925 I, s. 274, 287 bu turda açılmadı; TDV/asir--suudi-arabistan açılamadı.
+- [ ] LAB-GUN-15: m-029400 aday Kasım 1925. FRUS 1925 II belge 75: yalnız cilt dizini açıldı, belge metni görülmedi; Provence açılmadı.
+- [ ] LAB-GUN-16: m-031815 aday Eylül 1995. Oxford «Oslo» kaynağı açılmadı; TDV 1994 der, çelişki açık.
+- [ ] LAB-GUN-17: m-032018 aday Eylül 2000. TDV maddesi (kayıtta «TDV-ARF») açılamadı.
+- [ ] LAB-GUN-18: m-032092 aday Temmuz 2003. CRS raporu (congress.gov) açılamadı.
+- [ ] LAB-GUN-19: m-032314 aday Mart 2025. CRS raporu RL33487 (congress.gov) açılamadı.
+- [ ] LAB-GUN-20: m-032316 aday Mart 2025. CRS raporu (congress.gov) açılamadı.
+- [ ] LAB-GUN-21: m-032318 aday Ekim 2025. CRS raporu (congress.gov) açılamadı.
+- [ ] LAB-GUN-22: m-039671 aday Mayıs 1508. Baluken 2021, s. 55-56 bu turda açılmadı.
+- [ ] LAB-GUN-23: m-013150 aday Ağustos 1709. Kamei, History of Manipur (archive.org) bu turda açılmadı.
+- [ ] LAB-GUN-24: m-015191 aday 9 Ocak 1834. Kamei, A History of Modern Manipur (archive.org) bu turda açılmadı.
+- [ ] LAB-GUN-25: m-015562 aday 6 Ocak 1854. Michaels, The Muluki Ain of 1854 (heiUP, açık erişim) bu turda açılmadı.
+- [ ] LAB-GUN-26: m-017182 aday 19 Aralık 1917. Kamei, A History of Modern Manipur (archive.org) bu turda açılmadı.
+- [ ] LAB-GUN-27: m-025763 aday Temmuz 1658 (21 ya da 31). TDV/baburluler açılamadı, TDV/evrengzib açılamadı.
+- [ ] LAB-GUN-28: m-028813 aday Ocak 1913. Jagou, RET 78 (2025) açılamadı.
+- [ ] LAB-GUN-29: m-039059 aday Aralık 1858. TDV/baburluler açılamadı.
+- [ ] LAB-GUN-30: m-200055 aday Şubat 1607. Bell 1883, s. 29-30 (archive.org) bu turda açılmadı.
+- [ ] LAB-GUN-31: m-009005 aday Nisan 1396. TDV/nigbolu-savasi açılamadı.
+- [ ] LAB-GUN-32: m-016821 aday Mart 1912. TDV/senusi-ahmed-serif açılamadı.
+- [ ] LAB-GUN-33: m-016942 aday Ağustos 1914. TDV/fizan açılamadı.
+- [ ] LAB-GUN-34: m-017181 aday Nisan 1917. TDV/senusiyye açılamadı.
+- [ ] LAB-GUN-35: m-017802 aday Şubat 1926. TDV/senusiyye açılamadı; TDV/berka 1927 der.
+- [ ] LAB-GUN-36: m-023934 aday Mayıs 1348. Bowsky makalesi ve Agnolo di Tura kroniği bu turda açılmadı.
+- [ ] LAB-GUN-37: m-039054 aday Aralık 1856. TDV/nasirüddin-sah açılamadı.
+- [ ] LAB-GUN-38: m-039215 aday Temmuz 1920. TDV/suriye açılamadı.
+- [ ] LAB-GUN-39: m-011705 aday Temmuz 1581. TDV/kucum-han açılamadı.
+- [ ] LAB-GUN-40: m-015830 aday Ocak 1865. TDV/yakub-beg açılamadı.
+- [ ] LAB-GUN-41: m-028024 aday Mart 1873. TDV/hive-hanligi açılamadı.
+- [ ] LAB-GUN-42: m-028961 aday 19 Ocak 1918 (6 Ocak Jülyen). Riasanovsky & Steinberg 2010 ve Cambridge History of Russia III (m-039201'in dayanağı) bu turda açılmadı.
+- [ ] LAB-GUN-43: m-949804 aday Ağustos 1584; 6 günü kaynaksız. TDV/kucum-han açılamadı.
+- [ ] LAB-GUN-44: m-010453 aday 19 Mayıs 1507 (7 Muharrem 913). TDV/zunnun-argun açılamadı.
+- [ ] LAB-YER-2: yerleşim adı «San Salvador Kalesi, Heping Adasi (Keelung)» → «Adası»: ad anahtardır (yer_id, odak_yer, üretilmiş bölge dosyaları), koşuyla birlikte değişmeli; yalnız `yer` alanları düzeltildi.

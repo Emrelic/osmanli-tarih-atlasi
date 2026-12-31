@@ -58,10 +58,8 @@
   {
    "kimlik": "m-024063",
    "dosya": "data/devletler.js",
-   "t": "1370-08-01",
-   "eski_t": "1370-01-01",
+   "t": "1370-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -122,10 +120,8 @@
   {
    "kimlik": "m-025763",
    "dosya": "data/devletler.js",
-   "t": "1658-07-01",
-   "eski_t": "1658-01-01",
+   "t": "1658-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -167,12 +163,11 @@
   {
    "kimlik": "m-023934",
    "dosya": "data/devletler.js",
-   "t": "1348-05-01",
-   "eski_t": "1348-01-01",
+   "t": "1348-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "Kara Ölüm 1348'de Siena'yı kırar; Agnolo di Tura'nın kroniğine göre birkaç ayda önceki yirmi yıldan çok kişi ölür."
   },
   {
    "kimlik": "m-024695",
@@ -500,10 +495,8 @@
   {
    "kimlik": "m-031815",
    "dosya": "data/devletler.js",
-   "t": "1995-09-01",
-   "eski_t": "1995-01-01",
+   "t": "1995-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -519,12 +512,11 @@
   {
    "kimlik": "m-032018",
    "dosya": "data/devletler.js",
-   "t": "2000-09-01",
-   "eski_t": "2000-01-01",
+   "t": "2000-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "Camp David zirvesinin (Temmuz 2000) tıkanmasının ardından 2000'de İkinci (Aksâ) İntifadası başladı."
   },
   {
    "kimlik": "m-030526",
@@ -628,26 +620,23 @@
   {
    "kimlik": "m-025709",
    "dosya": "data/devletler.js",
-   "t": "1648-05-20",
+   "t": "1648-05-30",
    "eski_t": "1648-01-01",
    "alanlar": [
     "t",
     "kesinlik",
     "b"
    ],
-   "b": "Konfederasyon 20 Mayıs 1648'de Inchiquin ile ateşkes yaptı; Rinuccini 27 Mayıs'ta ateşkese uyanları aforoz etti ve yaz aylarında iç çatışma çıktı."
+   "b": "Konfederasyon 30 Mayıs 1648'de Inchiquin ile ateşkes yaptı; Rinuccini 6 Haziran'da ateşkese uyanları aforoz etti ve yaz aylarında iç çatışma çıktı."
   },
   {
    "kimlik": "m-024294",
    "dosya": "data/devletler.js",
-   "t": "1402-12-01",
-   "eski_t": "1402-01-01",
+   "t": "1402-01-01",
    "alanlar": [
-    "t",
-    "kesinlik",
     "b"
    ],
-   "b": "Timur, Aralık 1402'de İzmir kalesini kuşatıp Rodos Şövalyelerinden aldı."
+   "b": "Timur, 1402'de İzmir kalesini kuşatıp Rodos Şövalyelerinden aldı."
   },
   {
    "kimlik": "m-023789",
@@ -693,14 +682,11 @@
   {
    "kimlik": "m-028961",
    "dosya": "data/devletler.js",
-   "t": "1918-01-19",
-   "eski_t": "1918-01-01",
+   "t": "1918-01-01",
    "alanlar": [
-    "t",
-    "kesinlik",
     "b"
    ],
-   "b": "Bolşevikler 19 Ocak 1918'de Rusya Kurucu Meclisi'ni dağıtır; Alaş Orda özerklik yerine Alaş Cumhuriyeti projesine yönelir ve uluslararası tanınma arar."
+   "b": "Bolşevikler 1918'de Rusya Kurucu Meclisi'ni dağıtır; Alaş Orda özerklik yerine Alaş Cumhuriyeti projesine yönelir ve uluslararası tanınma arar."
   },
   {
    "kimlik": "m-028986",
@@ -794,60 +780,41 @@
   {
    "kimlik": "m-029400",
    "dosya": "data/devletler.js",
-   "t": "1925-11-01",
-   "eski_t": "1925-01-01",
+   "t": "1925-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
-  },
-  {
-   "kimlik": "m-032314",
-   "dosya": "data/devletler.js",
-   "t": "2025-03-01",
-   "eski_t": "2025-01-01",
-   "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "Sultan el-Atraş'ın kardeşi Zeyd komutasındaki isyancılar 1925'te Vâdî't-Teym'e girip Kevkeba'yı yağmaladı ve Raşeyya'yı kuşattı; Hıristiyan köylüler kaçtı."
   },
   {
    "kimlik": "m-032316",
    "dosya": "data/devletler.js",
-   "t": "2025-03-01",
-   "eski_t": "2025-01-01",
+   "t": "2025-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
   {
    "kimlik": "m-032318",
    "dosya": "data/devletler.js",
-   "t": "2025-10-01",
-   "eski_t": "2025-01-01",
+   "t": "2025-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
   {
    "kimlik": "m-032092",
    "dosya": "data/devletler.js",
-   "t": "2003-07-01",
-   "eski_t": "2003-01-01",
+   "t": "2003-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
   {
    "kimlik": "m-027407",
    "dosya": "data/devletler.js",
-   "t": "1840-07-15",
-   "eski_t": "1840-01-01",
+   "t": "1840-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -863,14 +830,11 @@
   {
    "kimlik": "m-028887",
    "dosya": "data/devletler.js",
-   "t": "1915-04-30",
-   "eski_t": "1915-01-01",
+   "t": "1915-01-01",
    "alanlar": [
-    "t",
-    "kesinlik",
     "b"
    ],
-   "b": "Muhammed el-İdrisî 30 Nisan 1915'te İngiltere ile dostluk antlaşması imzalayarak Osmanlı'ya karşı İtilaf safına geçti."
+   "b": "Muhammed el-İdrisî 1915'te İngiltere ile dostluk antlaşması imzalayarak Osmanlı'ya karşı İtilaf safına geçti."
   },
   {
    "kimlik": "m-024481",
@@ -1016,20 +980,17 @@
   {
    "kimlik": "m-200055",
    "dosya": "data/kronoloji_bosluk1219_a.js",
-   "t": "1607-02-01",
-   "eski_t": "1607-01-01",
+   "t": "1607-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "gun"
+   ],
+   "gun": "1607"
   },
   {
    "kimlik": "m-039671",
    "dosya": "data/kronoloji_bosluk1219_c.js",
-   "t": "1508-05-01",
-   "eski_t": "1508-01-01",
+   "t": "1508-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -1072,12 +1033,12 @@
   {
    "kimlik": "m-017783",
    "dosya": "data/kronoloji_cok_1923_1945.js",
-   "t": "1925-07-01",
-   "eski_t": "1925-01-01",
+   "t": "1925-01-01",
    "alanlar": [
-    "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1925"
   },
   {
    "kimlik": "m-017793",
@@ -1101,12 +1062,12 @@
   {
    "kimlik": "m-017802",
    "dosya": "data/kronoloji_cok_1923_1945.js",
-   "t": "1926-02-01",
-   "eski_t": "1926-01-01",
+   "t": "1926-01-01",
    "alanlar": [
-    "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1926 (TDV «Berka» 1927 der)"
   },
   {
    "kimlik": "m-017813",
@@ -1555,14 +1516,12 @@
   {
    "kimlik": "m-009005",
    "dosya": "data/kronoloji_cok_fransa.js",
-   "t": "1396-04-01",
-   "eski_t": "1396-01-01",
+   "t": "1396-01-01",
    "alanlar": [
-    "t",
     "gun",
     "kesinlik"
    ],
-   "gun": "Nisan 1396"
+   "gun": "1396"
   },
   {
    "kimlik": "m-038531",
@@ -1787,15 +1746,12 @@
   {
    "kimlik": "m-039215",
    "dosya": "data/kronoloji_cok_fransa_c.js",
-   "t": "1920-07-01",
-   "eski_t": "1920-01-01",
+   "t": "1920-01-01",
    "alanlar": [
-    "t",
     "gun",
-    "kesinlik",
     "d"
    ],
-   "gun": "Temmuz 1920",
+   "gun": "1920",
    "d": "Temmuz 1920'de Beyrut-Şam arasında Han Meyselûn'da Fransızlar Suriyelileri ağır bir yenilgiye uğrattı; ardından Faysal dönemi sona erdi."
   },
   {
@@ -1911,11 +1867,12 @@
   {
    "kimlik": "m-039054",
    "dosya": "data/kronoloji_cok_iran_c.js",
-   "t": "1856-12-01",
-   "eski_t": "1856-01-01",
+   "t": "1856-01-01",
    "alanlar": [
-    "t"
-   ]
+    "gun",
+    "kesinlik"
+   ],
+   "gun": "1856"
   },
   {
    "kimlik": "m-008138",
@@ -1930,32 +1887,32 @@
   {
    "kimlik": "m-016821",
    "dosya": "data/kronoloji_cok_libya.js",
-   "t": "1912-03-01",
-   "eski_t": "1912-01-01",
+   "t": "1912-01-01",
    "alanlar": [
-    "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1912"
   },
   {
    "kimlik": "m-016942",
    "dosya": "data/kronoloji_cok_libya.js",
-   "t": "1914-08-01",
-   "eski_t": "1914-01-01",
+   "t": "1914-01-01",
    "alanlar": [
-    "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1914"
   },
   {
    "kimlik": "m-017181",
    "dosya": "data/kronoloji_cok_libya.js",
-   "t": "1917-04-01",
-   "eski_t": "1917-01-01",
+   "t": "1917-01-01",
    "alanlar": [
-    "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1917"
   },
   {
    "kimlik": "m-012326",
@@ -2557,10 +2514,9 @@
   {
    "kimlik": "m-015562",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1854-01-06",
-   "eski_t": "1854-01-01",
+   "t": "1854-01-01",
    "alanlar": [
-    "t",
+    "kesinlik",
     "d"
    ],
    "d": "Jung Bahadur'un çıkarttığı kanunnâme ceza, miras, evlilik ve kast ilişkilerini tek metinde topladı ve ülkenin bütün halklarını tek bir hiyerarşik düzene bağladı. Nepal'in modern devlet olma yolundaki en kapsamlı hukuk metnidir — ve toplumsal eşitsizliği de aynı ölçüde kalıcılaştırmıştır."
@@ -3108,10 +3064,8 @@
   {
    "kimlik": "m-013150",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1709-08-01",
-   "eski_t": "1709-01-01",
+   "t": "1709-01-01",
    "alanlar": [
-    "t",
     "kesinlik",
     "d"
    ],
@@ -3175,10 +3129,9 @@
   {
    "kimlik": "m-015191",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1834-01-09",
-   "eski_t": "1834-01-01",
+   "t": "1834-01-01",
    "alanlar": [
-    "t",
+    "kesinlik",
     "d"
    ],
    "d": "Manipûr'un doğusundaki verimli vadi, İngiliz hakemliğiyle Burma'ya devredildi ve karşılığında krallığa yıllık ödeme bağlandı. Sınır çizen tarafın kendisi olmadığı bir kararla toprak kaybetmek, tâbi devlet olmanın bedeliydi."
@@ -3222,10 +3175,9 @@
   {
    "kimlik": "m-017182",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1917-12-19",
-   "eski_t": "1917-01-01",
+   "t": "1917-01-01",
    "alanlar": [
-    "t",
+    "kesinlik",
     "d"
    ],
    "d": "I. Dünya Savaşı için Fransa'ya işçi taburu toplanmasına direnen tepe kabileleri iki yıl süren bir ayaklanma başlattı. İsyanın bastırılmasından sonra tepe bölgeleri vadiden ayrı bir idarî düzene bağlandı — Manipûr'un XX. yüzyıl boyunca sürecek vadi-tepe ayrımı buradan doğdu."
@@ -4646,13 +4598,12 @@
   {
    "kimlik": "m-039059",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1858-12-01",
-   "eski_t": "1858-01-01",
+   "t": "1858-01-01",
    "alanlar": [
-    "t",
-    "kesinlik",
+    "gun",
     "d"
    ],
+   "gun": "1858",
    "d": "II. Bahadır Şah (Sirâceddin, 1837-1858) 1858 Aralığında Birmanya'da Rangun'a sürüldü ve 6 Kasım 1862'de orada öldü; Bâbürlü hânedanı fiilen sona erdi."
   },
   {
@@ -5647,10 +5598,8 @@
   {
    "kimlik": "m-015830",
    "dosya": "data/kronoloji_orta_asya.js",
-   "t": "1865-01-01",
-   "eski_t": "1865-01-15",
+   "t": "1865-01-15",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -6257,15 +6206,6 @@
    "d": "Ubaşa Han otuz üç bin kadar aileyle Cungarya’ya doğru yola çıktı. Volga’nın batısında kalanlar Rus idaresine bağlandı."
   },
   {
-   "kimlik": "m-949804",
-   "dosya": "data/kronoloji_sinir_asya.js",
-   "t": "1584-08-01",
-   "eski_t": "1584-08-06",
-   "alanlar": [
-    "t"
-   ]
-  },
-  {
    "kimlik": "m-012457",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1645-01-01",
@@ -6300,18 +6240,6 @@
     "b"
    ],
    "b": "Ming komutanları Xuzhou’yu geri aldı"
-  },
-  {
-   "kimlik": "m-010453",
-   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
-   "t": "1507-05-19",
-   "eski_t": "1507-05-01",
-   "alanlar": [
-    "t",
-    "gun",
-    "kesinlik"
-   ],
-   "gun": "19 Mayıs 1507"
   },
   {
    "kimlik": "m-010753",
@@ -7057,7 +6985,7 @@
    ],
    "b": "Japonya'da Meiji Anayasasi yerine yeni Anayasa yururluge girdi, Japonya Devleti donemi basladi",
    "d": "3 Kasim 1946'da ilan edilen Japonya Anayasasi 3 Mayis 1947'de yururluge girdi; imparator egemenligi halka devretti ve devlet parlamenter sisteme gecti. Japon ana adalari bu tarihte yeni devletin toprağıdır (isgal altinda). Bu anayasayla Okinawa dışındaki bütün Japonya, Japonya Devleti dönemine geçti.",
-   "yer": "Kyoto, Osaka, Nagoya, Hiroşima, Nagazaki, Sendai, Sapporo"
+   "yer": "Tokyo, Kyoto, Osaka, Nagoya, Hiroşima, Nagazaki, Sendai, Sapporo"
   },
   {
    "kimlik": "m-018530",
@@ -7128,7 +7056,7 @@
    ],
    "b": "Güney Kamerun (İngiliz mandası) Kamerun Cumhuriyeti ile birleşip Kamerun Federal Cumhuriyeti'ni kurdu.",
    "d": "1961 plebisiti sonucu Güney Kamerun 1 Ekim 1961'de eski Fransız Kamerunu ile federasyon kurdu; Kuzey Kamerun ise Haziran 1961'de Nijerya'ya katılmayı seçti.",
-   "yer": "Banyo, Marua (Maroua), Garua (Garoua), Ngaunder (Ngaoundéré), Tibati"
+   "yer": "Buea, Bamenda, Kumba"
   },
   {
    "kimlik": "m-018725",
@@ -7444,7 +7372,7 @@
     "yer"
    ],
    "d": "Sonargaon valisi Bahram Han'ın ölümünden sonra silahdarı Fahreddin Mübarek Şah 1338'de bağımsız sultan oldu; Lakhnauti (Gauda) ve Satgaon'da da Delhi'den kopuk sultanlar çıktı. Bengal'in bu ilk bağımsız sultanlığı Banglapedia'ya göre 1338'de başlar; Nadia/Paharpur'un hangi hanedanın elinde olduğu 1342 İlyas Şah birleşmesine kadar dağınık kalır.",
-   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)"
+   "yer": "Sonargaon"
   },
   {
    "kimlik": "m-009053",
@@ -7551,7 +7479,7 @@
     "yer"
    ],
    "d": "Hollanda Doğu Hindistan Şirketi kuvvetleri 19-26 Ağustos 1642 arasında Keelung'daki San Salvador Kalesi'ni kuşattı; İspanyol garnizonu 26 Ağustos'ta teslim oldu. Böylece Hollandalılar adanın tamamına egemen oldu ve kale Fort Noord Holland adıyla yeniden inşa edildi.",
-   "yer": "San Salvador Kalesi, Heping Adasi (Keelung)"
+   "yer": "San Salvador Kalesi, Heping Adası (Keelung)"
   },
   {
    "kimlik": "m-012645",
@@ -7562,7 +7490,7 @@
     "yer"
    ],
    "d": "Zeelandia Kalesi 12 Ocak 1662'de yeniden bombalandı; erzak tükenip takviye gelmeyince Coyett teslim şartlarını görüştü ve teslim 1 Şubat 1662'de tamamlandı. Hollandalılar kişisel eşyalarıyla ayrılabildi, Şirket malı kaldı; son personel 17 Şubat'ta adadan ayrıldı.",
-   "yer": "San Salvador Kalesi, Heping Adasi (Keelung), Zeelandia Kalesi (Anping, Tainan)"
+   "yer": "San Salvador Kalesi, Heping Adası (Keelung), Zeelandia Kalesi (Anping, Tainan)"
   },
   {
    "kimlik": "m-013263",
@@ -7651,7 +7579,7 @@
     "yer"
    ],
    "d": "Çin-Japon Savaşı'nı bitiren Şimonoseki Antlaşması 17 Nisan 1895'te imzalandı; Tayvan ve Penghu (Pescadores) Japonya'ya bırakıldı. Antlaşma 8 Mayıs 1895'te yürürlüğe girdi ve Japonya Tayvan'ın ilk genel valisini 10 Mayıs'ta atadı. Bu olayla Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung (Formosa adası) Japonya'ya geçti.",
-   "yer": "San Salvador Kalesi, Heping Adasi (Keelung), Zeelandia Kalesi (Anping, Tainan)"
+   "yer": "San Salvador Kalesi, Heping Adası (Keelung), Zeelandia Kalesi (Anping, Tainan)"
   },
   {
    "kimlik": "m-017934",
