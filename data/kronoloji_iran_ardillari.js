@@ -1021,7 +1021,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:3, dunya:1, kapsam:"dis", etiket:["isyan","son","konu-siyasi","konu-isyan"],
   yer_id:"Herat",
   d:"Hâce Ali'nin bir akrabası olan Sultan Ali, Timur'un ölümü (807/1405) üzerine ayaklanarak hânedanı ihya etme teşebbüsünde bulunduysa da yakalanıp Herat'ta öldürüldü. Serbedârî adının son siyasî görünüşüdür.", ic_not_d:"📌 Timur'un ölüm yılı için `dunya:2` değeri `data/kronoloji_iran.js`te kayıtlıdır; bu madde ayrı bir olaydır ve kendi puanını taşır.",
-  kaynak:"serbedariler" },
+  kaynak:"serbedariler", ic_not:"LAB2-3112: Sultan Ali'nin ayaklanması Timur'un ölümü üzerinedir (TDV serbedariler: 807/1405, gün yok). Timur 17 Şâban 807 / 18 Şubat 1405'te Otrar'da öldü (E. Rossi, Enc. Italiana 'Tamerlano'). Hicrî kural: 807 (10 Temmuz 1404 – 28 Haziran 1405) ∩ 1405 ∩ Timur'un ölümünden sonra → en erken uç 18 Şubat 1405; beyanlı yaklaşıklık." },
 
 { kimlik:"m-008516","toprak":false,  taraflar:["serbedariler"], t:"1355-01-01", b:"Serbedârî bayındırlık işleri: Tûs su kanalları ve Sebzevâr Mescid-i Câmi'i", gun:"Yahyâ Kerrâbî ve Hâce Ali devirleri", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["mimari","tarim","sehircilik","imar","konu-imar","konu-ulastirma","konu-sanayi"],

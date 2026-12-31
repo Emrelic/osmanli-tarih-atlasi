@@ -48,12 +48,12 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi.",
   taraflar:["edo-bakufu"], etiket:["konu-diplomasi","konu-siyasi"] },
 
-{ kimlik:"m-015862","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1867-01-01", k:"siyasi",tur:"siyasi", b:"Tokugawa Yoshinobu yönetimi imparatora geri verdi (Taisei Hōkan)",
-  ic_not_ham_gun:"Kasım 1867 (Japon ay takvimi; Gregoryen çevrim sınanmadı)", gun:"Kasım 1867", yer:"Kyoto", yer_id:"Kyoto", kisiler:"Tokugawa Yoshinobu",
+{ kimlik:"m-015862","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1867-11-09", k:"siyasi",tur:"siyasi", b:"Tokugawa Yoshinobu yönetimi imparatora geri verdi (Taisei Hōkan)",
+  ic_not_ham_gun:"Kasım 1867 (Japon ay takvimi; Gregoryen çevrim sınanmadı)", gun:"9 Kasım 1867", yer:"Kyoto", yer_id:"Kyoto", kisiler:"Tokugawa Yoshinobu",
   ic_not_ham_d:"Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, ocak 1868'deki Meiji Restorasyonu ilanından (künyenin bitiş günü) önceki son adımdır; Boshin Savaşı yine de çıkmıştır.", d:"Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, ocak 1868'deki Meiji Restorasyonu ilanından önceki son adımdır; Boshin Savaşı yine de çıkmıştır.",
-  kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi.",
+  kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi. · W. G. Beasley, The Meiji Restoration (Stanford UP 1972), s. 280-281: 9 Kasım 1867",
   taraflar:["edo-bakufu"], etiket:["konu-siyasi"],
-  ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı." },
+  ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı. · LAB2-3112: t 1867-01-01 → 1867-11-09; dayanak: Taisei Hōkan dilekçesi 9 Kasım 1867'de (Gregoryen; Keiō 3, 10. ay 14. gün) imparatora sunuldu, 10 Kasım'da saray kabul etti (Beasley 1972, s. ~280-281; tek akademik kaynak). Beasley Gregoryen gün verir, ay takvimi çevrimi yapılmadı. 'Kasım 1867' gün metni '9 Kasım 1867' olmalı.", ic_not_gun:"LAB2-3112: önceki gün etiketi «Kasım 1867»" },
 
 // ── TİMOR BEYLİKLERİ ───────────────────────────────────────────────
 { kimlik:"m-012552","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1653-01-01", k:"siyasi",tur:"siyasi", b:"Hollanda Doğu Hindistan Şirketi Kupang'ı ele geçirdi — Batı Timor'da ikinci sömürge odağı",

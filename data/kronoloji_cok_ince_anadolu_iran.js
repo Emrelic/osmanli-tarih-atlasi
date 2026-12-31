@@ -55,12 +55,12 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   kaynak:"TDV: karesiogullari ('Andronikos'un 1328'de Biga'ya gelerek Demirhan Bey'le bir saldırmazlık anlaşması yapması, Demirhan Bey'in müstakil bir bey gibi hareket ettiğini ve böylece Karesioğulları'nın biri Balıkesir, diğeri Bergama olmak üzere iki merkezden yönetilen geniş topraklara sahip bir beylik haline geldiğini göstermektedir')",
   taraflar:["karesi","bizans"], etiket:["antlasma","diplomasi","konu-diplomasi"] },
 
-{ kimlik:"m-008226","toprak":false,  t:"1334-01-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008226","toprak":false,  t:"1334-09-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   b:"Edremit deniz savaşı — Haçlı donanması Yahşi Bey'in Karesi donanmasını yendi",
-  gun:"735 Muharremi (Eylül 1334) — TDV karesiogullari; gün yok",
+  gun:"Eylül 1334",
   yer_id:"Edremit", d:"Yahşi Bey kumandasındaki Karesi donanması Edremit sularında Haçlı donanmasıyla karşılaştı ve ağır bir yenilgiye uğradı. Ege'de akınlarıyla Latin devletlerini tedirgin eden Türk beyliklerine karşı kurulan ilk Haçlı deniz birliğinin bu zaferi, Karesi'nin deniz gücünü geçici olarak kırdı.",
   kaynak:"TDV: karesiogullari ('735 Muharreminde (Eylül 1334) Edremit sularında Yahşi Bey'in kumandasındaki Türk donanmasıyla Haçlılar arasında meydana gelen şiddetli savaşta Haçlı donanması Türkler'i ağır bir yenilgiye uğrattı')",
-  taraflar:["karesi"], etiket:["savas","askeri","konu-askeri"] },
+  taraflar:["karesi"], etiket:["savas","askeri","konu-askeri"], ic_not_t:"LAB2-3112: t 1334-01-01 → 1334-09-01; dayanak: [yalnız ay teyitli; gün teyitsiz] Hicrî Muharrem 735 = 1334-09-01/1334-09-30 (Jülyen, tablo hesabı) ∩ kaynağın mîlâdî ayı Eylül 1334 → kesişimin ilk günü 1334-09-01 (CLAUDE.md hicrî kuralı). Tek kaynak: TDV Karesioğulları.", kesinlik:"ay", ic_not_gun:"LAB2-3112: önceki gün etiketi «735 Muharremi (Eylül 1334) — TDV karesiogullari; gün yok»" },
 
 // === TÂCEDDİNOĞULLARI (taceddin) ===========================================
 { kimlik:"m-008746","toprak":true,  t:"1379-01-01", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
