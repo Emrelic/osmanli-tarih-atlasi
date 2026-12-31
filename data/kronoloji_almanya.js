@@ -113,7 +113,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Papa II. Pius'un (Basel Konsili'nde bulunmuş hümanist Enea Silvio Piccolomini) bullasıyla kurulan Basel Üniversitesi, hümanizmin Alman dünyasındaki en önemli merkezlerinden biri oldu. Basel bu tarihte Kutsal Roma İmparatorluğu'nun bir şehridir; 1501'de İsviçre Konfederasyonu'na katıldı.",
   kaynak:"Josef Stöcklin, Johann VI. von Venningen, Bischof von Basel (Basel 1902), https://archive.org/details/IA41541112_0143 (tam metin okundu) — okunan: 1460-04-04" },
 
-{ kimlik:"m-009997","toprak":false,  t:"1474-02-28", devlet:"hanse-birligi", b:"Utrecht Barışı — Hansa'nın İngiltere'yle ticarî imtiyazları", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009997","toprak":false,  t:"1474-02-28", devlet:"hanse-birligi", b:"Utrecht Barışı — Hansa'nın İngiltere'yle ticarî imtiyazları", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
   etiket:["ekonomi","diplomasi","hansa","konu-diplomasi","konu-ekonomi"],
   d:"Dokuz yıl süren Anglo-Hanseatik Savaşı'nı sona erdiren Utrecht Antlaşması, Hansa tüccarlarına İngiltere'de geniş gümrük muafiyetleri ve Londra'da kendi ticaret merkezlerini (Stalhof) tanıdı. Antlaşma Hansa'nın Kuzey Avrupa ticaretindeki zirve gücünü perçinledi.",
   kaynak:"Schulze, Germany: A New History — Hansa'nın İngiltere ile 1474 Utrecht uzlaşması", yer_id:"Utrecht" },
@@ -173,10 +173,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"Wartburg'da sürgündeyken Yeni Ahit'i Yunanca aslından Almancaya çeviren Luther, çeviriyi Eylül 1522'de yayımladı (\"Septembertestament\"). Eser, standart Yeni Yüksek Almanca yazı dilinin oluşumunda ve halkın doğrudan kutsal metne erişiminde dönüm noktası oldu.",
   kaynak:"Whaley — Luther'in Wartburg çevirisi ve Eylül 1522 basımı, gün 21 Eylül olarak yaygın kabul görür" },
 
-{ kimlik:"m-010799","toprak":true,  t:"1525-04-10", devlet:"teuton-devleti", b:"Töton Şövalyeleri Tarikatı'nın sekülerleşmesi — Prusya Dükalığı", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Königsberg",
-  etiket:["hanedan","din","toprak-kazanc","teuton-devleti","konu-askeri","konu-siyasi","konu-hanedan","konu-din"],
-  d:"Kraków Antlaşması'yla Hohenzollern hanedanından Töton Büyük Üstadı Albrecht, tarikatı Lehistan kralına bağlı kalıtsal bir dünyevî dükalığa (Prusya Dükalığı) dönüştürdü ve Lutherciliğe geçti. Bu, Brandenburg Hohenzollernleri'nin bir asır sonra devralacağı Prusya'nın kurumsal doğumuydu.",
-  kaynak:"Clark, Iron Kingdom — Töton Tarikatı'nın 1525 sekülerleşmesi ve Prusya Dükalığı'nın kuruluşu" },
 
 { kimlik:"m-010800","toprak":false,  odak_yer:["Erfurt"], t:"1525-05-15", devlet:"almanya", b:"Alman Köylü Savaşı'nın Frankenhausen'de bastırılması", tur:"isyan", onem:4, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["isyan","sosyal","kutsal-roma","konu-isyan","konu-sosyal"],
@@ -256,7 +252,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"İspanyol ve imparatorluk kuvvetlerinin birleşik ordusu, Nördlingen'de İsveç-Protestan ordusunu neredeyse yok etti. Yenilgi, İsveç'in savaştaki önderlik iddiasını kırdı ve Fransa'nın 1635'te savaşa doğrudan girmesine zemin hazırladı.",
   kaynak:"Wilson, Europe's Tragedy — Nördlingen'in 6 Eylül 1634 muharebesi" },
 
-{ kimlik:"m-012342","toprak":false,  t:"1635-05-30", devlet:"saksonya", b:"Prag Barışı — imparatorluk içi uzlaşma girişimi", tur:"antlasma", onem:3, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-012342","toprak":false,  t:"1635-05-30", devlet:"saksonya", b:"Prag Barışı — imparatorluk içi uzlaşma girişimi", tur:"antlasma", onem:3, dunya:3, kapsam:"ic", 
   etiket:["diplomasi","saksonya","konu-diplomasi"],
   d:"İmparator II. Ferdinand ile Sakson Elektörü arasında imzalanan Prag Barışı, çoğu Protestan prensi imparatorluk tarafına çekmeyi amaçladı ve Reichskreise'yi tek bir imparatorluk ordusu altında birleştirdi. Fransa'nın savaşa girişiyle barış kısa ömürlü kaldı, savaş 1648'e kadar sürdü.",
   kaynak:"Wilson, Europe's Tragedy — Prag Barışı'nın 30 Mayıs 1635 imzası", yer_id:"Prag" },
@@ -295,7 +291,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Babasının saray israfına tepkiyle sert bir tasarruf ve askerî disiplin rejimi kuran I. Friedrich Wilhelm, devlet gelirinin büyük kısmını orduya (Potsdam Devleri dahil) ayırdı ve merkezî bürokrasiyi (Generaldirektorium, 1723) kurdu. Onun bıraktığı disiplinli devlet aygıtı, oğlu Büyük Friedrich'in fetihlerinin temeliydi.",
   kaynak:"Clark, Iron Kingdom — I. Friedrich Wilhelm'in 1713-1740 saltanatı ve devlet inşası" },
 
-{ kimlik:"m-013275","toprak":false,  t:"1718-01-14", devlet:"prusya", b:"Nişancı Mehmed Paşa'nın Prusya Kralı'na dostluk mektubu göndermesi", tur:"diplomasi", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013275","toprak":false,  t:"1718-01-14", devlet:"prusya", b:"Nişancı Mehmed Paşa'nın Prusya Kralı'na dostluk mektubu göndermesi", tur:"diplomasi", onem:2, dunya:1, kapsam:"dis", 
   etiket:["diplomasi","brandenburg-prusya","konu-diplomasi","konu-burokrasi"],
   d:"Osmanlı Sadrazamı Nişancı Mehmed Paşa, Prusya Kralı I. Friedrich Wilhelm'e dostluk kurulmasını arzu ettiğini bildiren bir mektup gönderdi — iki devlet arasında resmî diplomatik temasın ilk adımlarından biri, kırk üç yıl sonraki 1761 antlaşmasının zeminini hazırladı.",
   kaynak:"TDV `prusya`: \"Prusya ve Osmanlı Devleti arasındaki ilk resmî ilişkiler, 1718 Pasarofça görüşmeleri öncesinde yapılan diplomatik açılımlar çerçevesinde Sadrazam Nişancı Mehmed Paşa’nın Polonya ve Rusya yanında Prusya Kralı I. Friedrich Wilhelm’e de dostluk tesisini arzu eden 11 Safer 1130 (14 Ocak 1718) tarihli bir mektup yollamasıyla başlamıştır (TSMK, Revan Köşkü, nr. 1946, vr.\" — okundu", yer_id:"İstanbul" },
@@ -335,7 +331,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Savaşın en kanlı muharebelerinden birinde Friedrich, Avusturya ordusunu Torgau'da ağır kayıplar pahasına yendi. Zafer taktik olarak belirsizdi ama Prusya'nın savaşta tükenmediğini gösterdi; iki yıl sonra Rusya'nın savaştan çekilmesiyle (Petersburg Barışı) Prusya'nın konumu kurtuldu.",
   kaynak:"Clark, Iron Kingdom — Torgau'nun 3 Kasım 1760 muharebesi", yer_kon:[51.56,13] },
 
-{ kimlik:"m-013726","toprak":false,  t:"1761-03-22", devlet:"prusya", b:"Osmanlı-Prusya dostluk ve ticaret antlaşması", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013726","toprak":false,  t:"1761-03-22", devlet:"prusya", b:"Osmanlı-Prusya dostluk ve ticaret antlaşması", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
   etiket:["diplomasi","ekonomi","brandenburg-prusya","konu-diplomasi","konu-ekonomi"],
   d:"Yedi Yıl Savaşları sürerken imzalanan antlaşma, iki devlet arasındaki ilk resmî dostluk ve ticaret çerçevesini kurdu. Osmanlı tarafı, Avrupa'daki güçler dengesinde Prusya'yı Avusturya ve Rusya'ya karşı potansiyel bir denge unsuru olarak görüyordu.",
   kaynak:"TDV `prusya`: 22 Mart 1761 Dostluk ve ticaret antlaşması imzalanır — okundu", yer_id:"İstanbul" },
@@ -359,7 +355,7 @@ window.KRONOLOJI_ALMANYA = [
 // V. FRANSIZ İHTİLALİ, NAPOLYON VE PRUSYA REFORMLARI (1790-1815)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-014128","toprak":false,  t:"1790-01-31", devlet:"prusya", b:"Prusya-Osmanlı ittifak antlaşması", tur:"ittifak", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014128","toprak":false,  t:"1790-01-31", devlet:"prusya", b:"Prusya-Osmanlı ittifak antlaşması", tur:"ittifak", onem:3, dunya:3, kapsam:"dis", 
   etiket:["diplomasi","ittifak","brandenburg-prusya","konu-diplomasi"],
   d:"Avusturya ve Rusya'nın Osmanlı'ya karşı savaşı sürerken imzalanan antlaşma, Prusya'yı Osmanlı'nın savunma müttefiki ilan etti. Antlaşma çok geçmeden Prusya'nın diplomatik önceliklerini Lehistan meselesine çevirmesiyle fiilen işlevsiz kaldı, ama Reichenbach Konvansiyonu'nun zeminini hazırladı.",
   kaynak:"TDV `prusya`: 31 Ocak 1790 Prusya-Osmanlı ittifak antlaşması imzalanır — okundu", yer_id:"İstanbul" },
@@ -438,7 +434,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"\"Ludwigsbahn\" adı verilen altı kilometrelik hat, Nürnberg ile Fürth arasında Almanya'nın ilk buharlı tren seferini başlattı. Sonraki otuz yılda hızla genişleyen demiryolu ağı, Zollverein'in ekonomik birleşmesini fiziksel olarak tamamladı ve 1866-71 seferberliğinde askerî lojistiğin belkemiği oldu.",
   kaynak:"Blackbourn — Nürnberg-Fürth hattının 7 Aralık 1835 açılışı, standart tarih" },
 
-{ kimlik:"m-015297","toprak":false,  t:"1840-01-01", devlet:"alman-konfederasyonu", b:"Osmanlı-Alman ticaret antlaşmasının yenilenmesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015297","toprak":false,  t:"1840-01-01", devlet:"alman-konfederasyonu", b:"Osmanlı-Alman ticaret antlaşmasının yenilenmesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", 
   etiket:["ekonomi","diplomasi","alman-konfederasyonu","konu-diplomasi","konu-ekonomi"],
   d:"Zollverein'in genişlemesiyle birlikte Osmanlı-Alman ticarî ilişkileri 1840'ta yeni bir antlaşmayla güncellendi. Antlaşma, on dokuzuncu yüzyıl boyunca giderek yoğunlaşacak Osmanlı-Alman ticaretinin erken aşamalarından biriydi.",
   kaynak:"TDV `almanya`: 1840 Osmanlı-Alman ticaret antlaşması yenilendi — okundu, gün belirtilmedi", yer_id:"İstanbul" },
@@ -493,7 +489,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Düsseldorf yakınındaki Neander Vadisi'nde bir kireç taşı ocağında bulunan iskelet parçaları, Homo neanderthalensis türünün bilim dünyasınca tanınan ilk örneğiydi. Keşif, insan evrimi tartışmasının Darwin'in \"Türlerin Kökeni\"nden üç yıl önce başlamasını sağladı.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Neanderthal», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Neanderthal (19.12.2026 okundu). Kaynağın verdiği: 1856 (EB: keşif 1856); Ağustos EB'de yok [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[51.2225,6.9497] },
 
-{ kimlik:"m-015759","toprak":false,  t:"1862-03-20", devlet:"prusya", b:"Zollverein-Osmanlı gümrük muahedesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015759","toprak":false,  t:"1862-03-20", devlet:"prusya", b:"Zollverein-Osmanlı gümrük muahedesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", 
   etiket:["ekonomi","diplomasi","brandenburg-prusya","konu-diplomasi","konu-ekonomi"],
   d:"Alman Gümrük Birliği ile Osmanlı Devleti arasında yeni bir ticaret ve gümrük antlaşması imzalandı; bu, birleşme öncesi dağınık Alman devletlerinin ortak ekonomik kimliğiyle Osmanlı'yla kurduğu ilişkinin bir göstergesiydi.",
   kaynak:"TDV `prusya`: 20 Mart 1862 Zollverein ile yeni muahede yapıldı — okundu", yer_id:"İstanbul" },
@@ -518,7 +514,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Prusya önderliğinde yirmi iki Kuzey Alman devletini birleştiren Konfederasyon, evrensel oyla seçilen bir Reichstag ve Prusya kralının başkanlığındaki federal bir yapı kurdu. Bu anayasa, dört yıl sonra ilan edilecek Alman İmparatorluğu'nun anayasasının doğrudan taslağıydı.",
   kaynak:"Blackbourn — Kuzey Alman Konfederasyonu Anayasası'nın 16 Nisan 1867 kabulü" },
 
-{ kimlik:"m-015955","toprak":false,  t:"1870-07-19", devlet:"prusya", b:"Fransa'nın Prusya'ya savaş ilanı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015955","toprak":false,  t:"1870-07-19", devlet:"prusya", b:"Fransa'nın Prusya'ya savaş ilanı", tur:"savas", onem:5, dunya:4, kapsam:"dis", 
   etiket:["askeri","diplomasi","brandenburg-prusya","konu-askeri","konu-diplomasi"],
   d:"İspanya tahtı meselesi ve Bismarck'ın kışkırtıcı biçimde düzenlediği Ems Telgrafı krizinin ardından Fransa, Prusya'ya savaş ilan etti. Bismarck'ın beklediği gibi Güney Alman devletleri de Prusya'nın yanında savaşa girdi — bu ortak seferberlik, birleşmenin son adımını hazırladı.",
   kaynak:"Blackbourn — Fransa'nın 19 Temmuz 1870 savaş ilanı", yer_id:"Paris" },
@@ -583,12 +579,12 @@ window.KRONOLOJI_ALMANYA = [
   d:"I. Wilhelm'in Mart'ta, kanser hastası oğlu III. Friedrich'in yalnızca doksan dokuz gün sonra ölmesiyle taht torunu II. Wilhelm'e geçti. Genç, hırslı ve dış siyasette Bismarck'tan bağımsız hareket etmeye kararlı yeni imparator, iki yıl içinde \"yaşlı şansölye\"yi görevden alacaktı.",
   kaynak:"Blackbourn — 'Üç İmparator Yılı'nın 15 Haziran 1888'de II. Wilhelm'in tahta çıkışıyla kapanması" },
 
-{ kimlik:"m-016382","toprak":false,  t:"1888-10-04", devlet:"almanya", b:"Deutsche Bank'ın Haydarpaşa-İzmit hattı imtiyazını alması", tur:"ekonomi", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016382","toprak":false,  t:"1888-10-04", devlet:"almanya", b:"Deutsche Bank'ın Haydarpaşa-İzmit hattı imtiyazını alması", tur:"ekonomi", onem:3, dunya:2, kapsam:"dis", 
   etiket:["ekonomi","diplomasi","alman-imparatorlugu","konu-diplomasi","konu-ekonomi"],
   d:"Deutsche Bank, İstanbul'un Haydarpaşa yakasından İzmit'e uzanan demiryolu hattının işletme imtiyazını aldı — Bağdat Demiryolu'na uzanacak on beş yıllık Alman-Osmanlı demiryolu ortaklığının ilk somut adımıydı. Aynı yıl imtiyaz Ankara'ya kadar genişletildi.",
   kaynak:"TDV `almanya`: \"4 Ekim 1888’de imzalanan imtiyaz sözleşmesiyle Deutsche Bank, işletmeye açılmış bulunan Haydarpaşa-İzmit hattının işletme hakkını, Eskişehir üzerinden Ankara’ya ulaşacak İzmit-Ankara hattının inşa ve işletme imtiyazını, Bursa ve Kütahya yan hatlarının inşa hakkını, Haydarpaşa-Ankara hattı boyunca 20 km. enindeki bir şerit dahilinde kalan toprak altı zenginliklerin çıkarılması ve orman kesme imtiyazlarını elde etti.\" — okundu", yer_id:"İstanbul" },
 
-{ kimlik:"m-016383","toprak":false,  t:"1889-01-01", devlet:"almanya", b:"II. Wilhelm'in İstanbul ziyareti", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016383","toprak":false,  t:"1889-01-01", devlet:"almanya", b:"II. Wilhelm'in İstanbul ziyareti", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", 
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"Tahta çıkışından altı ay sonra II. Sultan Abdülhamid'i ziyaret eden II. Wilhelm, bir Avrupa hükümdarının Osmanlı başkentine yaptığı ilk resmî ziyaretlerden birini gerçekleştirdi. Ziyaret, sonraki otuz yılın Alman-Osmanlı yakınlaşmasının açılış sahnesiydi.",
   kaynak:"TDV `almanya`: 1889 II. Wilhelm'in İstanbul ziyareti gerçekleşti — okundu, gün belirtilmedi", ic_not_kaynak:"devletler.js `almanya` künyesindeki 1889-01-01 tarihiyle HİZALANDI", yer_id:"İstanbul" },
@@ -603,12 +599,12 @@ window.KRONOLOJI_ALMANYA = [
   d:"II. Wilhelm ile artan gerginlik sonucu Bismarck, imparatorluğu on dokuz yıl yöneten şansölyelik görevinden istifaya zorlandı. \"Kılavuzun bırakılması\" (Dropping the Pilot) karikatürüyle dünya basınına yansıyan olay, Almanya'nın dış siyasetinde ölçülü Bismarck dengesinden II. Wilhelm'in daha saldırgan \"Weltpolitik\"ine geçişi simgeledi.",
   kaynak:"Blackbourn — Bismarck'ın 20 Mart 1890 istifası" },
 
-{ kimlik:"m-016502","toprak":false,  t:"1895-11-08", devlet:"almanya", b:"Röntgen'in X-ışınlarını keşfetmesi", tur:"bilim", onem:5, dunya:4, kapsam:"ic", yer_id:"",
+{ kimlik:"m-016502","toprak":false,  t:"1895-11-08", devlet:"almanya", b:"Röntgen'in X-ışınlarını keşfetmesi", tur:"bilim", onem:5, dunya:4, kapsam:"ic", 
   etiket:["bilim","alman-imparatorlugu","konu-bilim","konu-kesif"],
   d:"Würzburg Üniversitesi'nde fizik profesörü Wilhelm Conrad Röntgen, katot ışını tüpleriyle deney yaparken bilinmeyen bir ışının opak nesnelerden geçebildiğini keşfetti ve buna \"X-ışını\" adını verdi. Keşif, tıbbi görüntülemeyi kökten değiştirdi ve Röntgen'e 1901'de ilk Nobel Fizik Ödülü'nü kazandırdı.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/wilhelm-conrad-rontgen_(Enciclopedia-Italiana)/) — okunan: 8 Kasım 1895 (Würzburg; 28 Aralık 1895 ilk makale)", yer_id:"Würzburg" },
 
-{ kimlik:"m-016565","toprak":false,  t:"1898-11-08", devlet:"almanya", b:"II. Wilhelm'in Şam ziyareti — '300 milyon Müslümanın dostu' beyanı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016565","toprak":false,  t:"1898-11-08", devlet:"almanya", b:"II. Wilhelm'in Şam ziyareti — '300 milyon Müslümanın dostu' beyanı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", 
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"İstanbul-Kudüs-Şam güzergâhlı ikinci Osmanlı seyahatinde II. Wilhelm, Selahaddin Eyyûbî'nin türbesini ziyaret ederek kendisini \"dünyadaki üç yüz milyon Müslümanın dostu\" ilan etti. Beyan, Almanya'nın İslâm dünyasına yönelik siyasetinin sembolik zirvesiydi ve İngiliz-Fransız kamuoyunda büyük tepki yarattı.",
   kaynak:"TDV `almanya`: 1898 sonbahar II. Wilhelm'in İstanbul-Kudüs ziyareti; kendini 300 milyon müslümanın dostu ilân etti — okundu; Şam konuşmasının 8 Kasım 1898 tarihi standart tarihyazımı", yer_id:"Şam" },
@@ -623,22 +619,22 @@ window.KRONOLOJI_ALMANYA = [
   d:"Berlin Fizik Derneği'nde konuşan Max Planck, kara cisim ışımasını açıklamak için enerjinin sürekli değil, kesikli paketler (kuvanta) hâlinde yayıldığını öne sürdü. Bu hipotez, klasik fiziğin temellerini sarsan ve yirminci yüzyıl kuantum fiziğinin doğuşunu işaretleyen dönüm noktası oldu.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/max-planck_(Enciclopedia-Italiana)/) — okunan: 1900 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016647","toprak":false,  t:"1903-03-05", devlet:"almanya", b:"Bağdat Demiryolu Antlaşması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016647","toprak":false,  t:"1903-03-05", devlet:"almanya", b:"Bağdat Demiryolu Antlaşması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", 
   etiket:["ekonomi","diplomasi","alman-imparatorlugu","islahat","konu-diplomasi","konu-ekonomi","konu-islahat","konu-ulastirma"],
   d:"Deutsche Bank önderliğindeki Alman sermayesine, İstanbul'dan Bağdat ve Basra Körfezi'ne uzanacak demiryolu hattının inşa ve işletme imtiyazını veren antlaşma imzalandı. Proje, İngiliz-Alman emperyal rekabetinin (\"Berlin-Bağdat\" hattı) simgesi oldu ve I. Dünya Savaşı öncesi gerginliklerin kaynaklarından biri sayılır.",
   kaynak:"TDV `almanya`: 5 Mart 1903 Bağdat Demiryolu Antlaşması imzalandı; TDV `bagdat-demiryolu`: nihai finansman anlaşması 21 Mart 1903, şirketin resmî kuruluşu 13 Nisan 1903 — ikisi de okundu, antlaşmanın imza tarihi olarak almanya maddesindeki 5 Mart esas alındı", yer_id:"İstanbul" },
 
-{ kimlik:"m-016675","toprak":false,  t:"1905-03-31", devlet:"almanya", b:"Birinci Fas Krizi — Tanca çıkarması", tur:"kriz", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016675","toprak":false,  t:"1905-03-31", devlet:"almanya", b:"Birinci Fas Krizi — Tanca çıkarması", tur:"kriz", onem:4, dunya:4, kapsam:"dis", 
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"II. Wilhelm, Fransa'nın Fas üzerindeki artan nüfuzunu protesto etmek amacıyla Tanca'ya çıkarak Fas'ın bağımsızlığını destekleyen bir konuşma yaptı. Kriz, Fransa-İngiltere yakınlaşmasını (Entente Cordiale) pekiştirmesi bakımından tersine tepti ve Almanya'nın diplomatik yalnızlaşmasını derinleştirdi.",
   kaynak:"Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903, ch. IV s.132-133; Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/marocco_(Enciclopedia-Italiana)/) (1905 tutumu) — okunan: Mart 1905 (gün yok) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_id:"Tanca" },
 
-{ kimlik:"m-016797","toprak":false,  t:"1911-07-01", devlet:"almanya", b:"İkinci Fas Krizi — Agadir Krizi", tur:"kriz", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016797","toprak":false,  t:"1911-07-01", devlet:"almanya", b:"İkinci Fas Krizi — Agadir Krizi", tur:"kriz", onem:4, dunya:4, kapsam:"dis", 
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"Almanya, Fransa'nın Fas'taki genişlemesine karşılık Agadir limanına Panther adlı bir savaş gemisi gönderdi. Kriz diplomatik yollarla (Almanya'nın Orta Afrika'da toprak tavizi almasıyla) çözüldü, ama İngiltere'de Almanya'ya karşı kamuoyu tepkisini keskinleştirdi ve I. Dünya Savaşı öncesi silahlanma yarışını hızlandırdı.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/marocco_(Enciclopedia-Italiana)/) 'Marocco' maddesi, tarih bölümü — okunan: 1 Temmuz 1911 (Panther gambotu Agadir'e)", yer_id:"Agadir" },
 
-{ kimlik:"m-016940","toprak":false,  t:"1913-12-14", devlet:"almanya", b:"Liman von Sanders'in Osmanlı ordusuna atanması", tur:"askeri", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016940","toprak":false,  t:"1913-12-14", devlet:"almanya", b:"Liman von Sanders'in Osmanlı ordusuna atanması", tur:"askeri", onem:4, dunya:3, kapsam:"dis", 
   etiket:["askeri","diplomasi","alman-imparatorlugu","konu-askeri","konu-diplomasi"],
   d:"Alman General Otto Liman von Sanders başkanlığındaki subay heyeti, Osmanlı ordusunun üst kademelerine danışman olarak atandı ve İstanbul'a geldi. Atama, Rusya'nın sert tepkisiyle uluslararası bir krize (Liman von Sanders Krizi) dönüştü ve Almanya'nın Osmanlı ordusundaki etkisinin I. Dünya Savaşı öncesi zirvesini işaretledi.",
   kaynak:"TDV `almanya`: 1913 General Liman von Sanders başkanlığındaki Alman subay grubu ordunun üst makamlarına tayin edildi — okundu; varış tarihi 14 Aralık 1913 standart tarihyazımından alındı", yer_id:"İstanbul" },
@@ -647,7 +643,7 @@ window.KRONOLOJI_ALMANYA = [
 // VIII. DÜNYA SAVAŞI VE ÇÖKÜŞ (1914-1923)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-016958","toprak":false,  t:"1914-08-02", devlet:"almanya", b:"Osmanlı-Alman gizli ittifak antlaşması", tur:"ittifak", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016958","toprak":false,  t:"1914-08-02", devlet:"almanya", b:"Osmanlı-Alman gizli ittifak antlaşması", tur:"ittifak", onem:5, dunya:4, kapsam:"dis", 
   etiket:["ittifak","diplomasi","alman-imparatorlugu","konu-diplomasi"],
   d:"Sırbistan'a savaş ilanından beş gün sonra, Osmanlı Devleti ile Almanya arasında savunma amaçlı gizli bir ittifak antlaşması imzalandı. Antlaşma, Osmanlı'nın üç ay sonra Almanya'nın yanında savaşa girmesinin hukukî temelini oluşturdu.",
   kaynak:"TDV `almanya`: \"2 Ağustos 1914’te iki devlet arasında imzalanan gizli bir antlaşma ile Osmanlı Devleti savaşa girdi.\" — okundu", ic_not_kaynak:"devletler.js `almanya` künyesindeki 1914-08-02 tarihiyle BİREBİR örtüşüyor", yer_id:"İstanbul" },
@@ -719,17 +715,13 @@ window.KRONOLOJI_ALMANYA = [
 // elektörlükler · Töton Şövalyeleri maddeleri.
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-009239","toprak":false,  t:"1410-07-15", devlet:"teuton-devleti", b:"Grunwald (Tannenberg) Muharebesi — Töton Tarikatı'nın yenilgisi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","teuton-devleti","konu-askeri","konu-din"],
-  d:"Lehistan-Litvanya birleşik ordusu, Töton Şövalyeleri Tarikatı'nın ordusunu Grunwald (Almanca: Tannenberg) yakınında ağır bir yenilgiye uğrattı; Büyük Üstat Ulrich von Jungingen savaş meydanında öldü. Yenilgi, tarikatın bir asır sonra 1525'te dünyevî bir dükalığa dönüşmesiyle sonuçlanacak uzun çöküşünün başlangıcıydı.", ic_not_d:"⚠️ Almanca 'Tannenberg' adı, 1914'teki Alman zaferine bilinçli bir tarihî gönderme olarak seçilmişti — iki savaş aynı bölgede, beş asır arayla ve ters sonuçla yaşandı.",
-  kaynak:"Wilson, Heart of Europe — Grunwald/Tannenberg'in 15 Temmuz 1410 muharebesi ve Töton Tarikatı'nın gerilemesi. Grunwald yerleşim kaydı yok", yer_kon:[53.4917,20.2306] },
 
-{ kimlik:"m-012185","toprak":true,  t:"1619-08-26", devlet:"pfalz", b:"Friedrich V'in Bohemya tacını kabulü — 'Kış Kralı'", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012185","toprak":true,  t:"1619-08-26", devlet:"pfalz", b:"Friedrich V'in Bohemya tacını kabulü — 'Kış Kralı'", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", 
   etiket:["hanedan","siyaset","din","pfalz","konu-siyasi","konu-hanedan","konu-din"],
   d:"Pfalz Elektörü V. Friedrich, Habsburg'a isyan eden Bohemya Meclisi'nin sunduğu krallık tacını kabul ederek İmparator'a açıkça meydan okudu. Yalnızca bir kış süren saltanatı, ertesi yıl Beyaz Dağ'daki (Habsburg dosyasında işlenmiştir) yenilgiyle sona erdi; Friedrich hem Bohemya tacını hem de kalıtsal Pfalz topraklarını kaybederek ömrünün geri kalanını sürgünde geçirdi.",
   kaynak:"Wilson, Europe's Tragedy — Friedrich V'in 26 Ağustos 1619 Bohemya tacını kabulü, 'Kış Kralı' (Winterkönig) lakabı", yer_id:"Prag" },
 
-{ kimlik:"m-012218","toprak":true,  t:"1623-02-25", devlet:"pfalz", b:"Pfalz Elektörlüğü unvanının Bavyera'ya devri", tur:"bolunme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-012218","toprak":true,  t:"1623-02-25", devlet:"pfalz", b:"Pfalz Elektörlüğü unvanının Bavyera'ya devri", tur:"bolunme", onem:5, dunya:3, kapsam:"ic", 
   etiket:["siyaset","toprak-kayip","pfalz","bavyera","konu-askeri","konu-siyasi"],
   d:"Regensburg Diyeti'nde İmparator II. Ferdinand, isyancı Friedrich V'in elinden aldığı seçici prenslik unvanını müttefiki Bavyera Dükü Maximilian'a verdi. Bir Wittelsbach kolundan diğerine geçen bu unvan devri, Pfalz'ın bir asır sürecek siyasî güç kaybının ve Bavyera'nın imparatorluk içindeki yükselişinin dönüm noktasıydı.",
   kaynak:"Wilson, Europe's Tragedy — Pfalz elektörlük unvanının 25 Şubat 1623'te Bavyera'ya devri", yer_id:"Regensburg" },
@@ -739,7 +731,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Sakson Elektörü Friedrich August I, Lehistan tacını kazanabilmek için Lutherciliği bırakıp Katolikliğe geçti ve August II ('Güçlü August') olarak Lehistan-Litvanya Krallığı'na seçildi. Saksonya-Lehistan kişisel birliği, Sakson elektörlüğünü doğrudan Osmanlı'nın kuzey komşusu bir krallığın tacıyla birleştirerek 1763'e kadar (aralıklarla) sürdü.",
   kaynak:"Cambridge Modern History vol. V, 1908 (Lutherci mezhebi bırakıp Lehistan tahtı); Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/polonia_(Enciclopedia-Italiana)/) — okunan: 1697 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-013227","toprak":false,  t:"1714-08-12", ic_not_takvim:"GREGORYEN 12 Ağustos 1714 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 1 Ağustos 1714 Jülyen/eski üslup", devlet:"hannover", b:"Hannover Elektörü'nün İngiltere Kralı I. George olarak tahta çıkışı", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013227","toprak":false,  t:"1714-08-12", ic_not_takvim:"GREGORYEN 12 Ağustos 1714 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 1 Ağustos 1714 Jülyen/eski üslup", devlet:"hannover", b:"Hannover Elektörü'nün İngiltere Kralı I. George olarak tahta çıkışı", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", 
   etiket:["hanedan","siyaset","hannover","konu-siyasi","konu-hanedan"],
   d:"İngiltere'nin 1701 Veraset Yasası, Katolik Stuart hanedanını dışlayıp en yakın Protestan varis olarak Hannover hanedanını belirlemişti; Kraliçe Anne'nin ölümüyle Hannover Elektörü Georg Ludwig, İngiltere-İskoçya-İrlanda Kralı I. George oldu. Hannover ile Britanya arasında kurulan bu kişisel birlik, 123 yıl sürecekti.",
   kaynak:"Cambridge Modern History vol. VI, 1909, ch. I s.18; archive.org in.ernet.dli.2015.80043; Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/hannover_(Enciclopedia-Italiana)/) — okunan: 1 Ağustos 1714 (Jülyen; kraliçenin ölümü ve kral ilanı)", yer_id:"Londra" },
@@ -754,7 +746,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Napolyon'un arabuluculuğuyla hazırlanan İmparatorluk Deputasyon Kararı, Ren'in solundaki topraklarını Fransa'ya kaptıran prensleri telafi etmek için neredeyse bütün kilise topraklarını (Mainz, Köln, Trier başpiskoposluk-elektörlükleri dahil) sekülerleştirdi ve elli civarında serbest imparatorluk şehrini ilhak etti. İmparatorluğun yaklaşık üç yüz bileşen biriminden otuza inmesiyle sonuçlanan bu köklü yeniden yapılanma, üç yıl sonraki 1806 fesih kararının doğrudan hazırlayıcısıydı.",
   kaynak:"Whaley, Germany and the Holy Roman Empire II — Reichsdeputationshauptschluss'un 25 Şubat 1803 kabulü ve kilise topraklarının sekülerleşmesi" },
 
-{ kimlik:"m-014508","toprak":true,  t:"1806-01-01", devlet:"bavyera", b:"Bavyera'nın krallığa yükseltilmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-014508","toprak":true,  t:"1806-01-01", devlet:"bavyera", b:"Bavyera'nın krallığa yükseltilmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", 
   etiket:["hanedan","siyaset","bavyera","konu-siyasi","konu-hanedan"],
   d:"Napolyon'un müttefiki olan Bavyera Elektörü IV. Maximilian Joseph, Pressburg Antlaşması'nın (1805) tanıdığı hakla kendini Kral I. Maximilian I Joseph ilan etti. Bavyera'nın bir elektörlükten krallığa yükselmesi, Napolyon'un Almanya'yı yeniden düzenleme siyasetinin en görünür sonuçlarından biriydi.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/baviera_(Enciclopedia-Italiana)/) — okunan: 1 Ocak 1806 (Maximilian Joseph kral unvanını aldı)", yer_id:"Bratislava" },

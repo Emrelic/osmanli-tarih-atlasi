@@ -136,7 +136,7 @@
   #detay-metin { max-height: none; }
   /* Harekât/lejant haritanın en çok üçte birini örter. */
   /* "İşgal altında" simge kutusu haritada görünmez (Emre 22 Kasım); JS satır içi display açar → !important. */
-  #isgal-lejant { display: none !important; }
+  .isgal-lejant { display: none !important; }   /* kamera ölçüm kutusu da bu sınıfta (js/app.js _ortuKutulari) */
   .lejant { max-width: 34%; max-height: 30%; overflow-y: auto; font-size: 11px; padding: 3px 6px; }
 }
 

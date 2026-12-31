@@ -1,0 +1,264 @@
+# birlesik12: ceviri isteyen maddeler, tek liste. Taban febd8502c (son ceviri islenen commit) ile calisma agaci betikle karsilastirildi.
+# kimlik	ne	gun	dosya	baslik
+m-008024	d	1314-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Büyük Polonya (Poznań–Gniezno) Dükalığı Władysław Łokietek'çe birleştirildi: Poznań Polonya Krallığı'nda
+m-008242	b+d+gun	1335-11-19	kronoloji_cok_lehistan.js	Visegrád Kongresi — Macaristan, Bohemya ve Polonya krallarının buluşması
+m-008297	b+d+gun+t	1340-04-07	kronoloji_sinir_lehistan_ukrayna_1028.js	Galiçya-Volhinya Knezliği sona erdi: Lvov, Haliç, Chełm, Kovel, Lutsk, Volodymyr ve Rivne Litvanya yönetiminde
+m-008298	b+d+t	1340-04-07	kronoloji_cok_lehistan.js	Haliç-Rus (Kızıl Rutenya) topraklarına yönelme
+m-008408	d	1348-01-01	kronoloji_sinir_avrupa_orta.js	Namysłów barışı: Polonya Silezya'daki Çek egemenliğini tanıdı
+m-008436	d	1349-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	III. Kazimierz Lvov'u aldı: Lvov ve Haliç Polonya'da
+m-008482	b+d	1352-01-01	kronoloji_sinir_once1281_geriye.js	Orhan Bey’in atlı birlikleri Kadıköy ve Üsküdar’da
+m-008514	b	1357-01-01	kronoloji_iran_ardillari.js	Canı Beg Tebriz’i aldı, Çobanlıların Azerbaycan hâkimiyeti sona erdi
+m-008558	b+d	1358-02-18	olaylar_2s_0918.js	Zadar Antlaşması — Venedik Dubrovnik’ten vazgeçti
+m-008589	d	1362-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Kiev Litvanya'ya geçti: Gediminoğulları'nın Kiev Knezliği (Volodymyr Olgerdoviç)
+m-008602	b+d	1363-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Algirdas orta Podolya’yı aldı (Kamaniçe, Bar, Meciboj)
+m-008703	gun	1373-10-01	kronoloji_italya_sehir.js	Magosa'nın ele geçirilmesi — Kıbrıs'ın ticaret kapısının alınması
+m-008841	gun	1385-08-14	olaylar_dunya_bolge_1109.js	Krewo akdi — Polonya-Litvanya birliğine giden adım
+m-008984	d	1394-10-10	olaylar_ek.js	Rovine Savaşı — Eflak seferi
+m-008986	gun+t	1395-08-01	olaylar_ek6.js	Gördüs (Korint) Mora Despotluğu'na geçti
+m-009203	d+gun+t	1408-09-01	kronoloji_sinir_avrupa_orta.js	Ugra barışı: Litvanya-Moskova sınırı Ugra ırmağı oldu
+m-009240	b+d	1410-07-15	kronoloji_cok_lehistan.js	Grunwald (Tannenberg) Muharebesi — Töton Tarikatı'nın yenilgisi
+m-009267	gun+t	1413-10-02	kronoloji_cok_lehistan.js	Horodło Birliği — Litvanya boyarlarına Polonya soyluluk armaları
+m-009279	t	1414-03-23	kronoloji_cok_ceneviz.js	İzmir'in yeniden fethinde Foça, Sakız ve Midilli Cenevizlileri Osmanlı donanmasında yer aldı
+m-009281	t	1414-03-23	kronoloji_anadolu.js	Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü
+m-009344	b+d	1420-01-01	olaylar_ek10.js	Aşağı Tuna'nın kapanması — Yergöğü ve Turnu'nun ilhakı
+m-009356	b	1420-01-02	kronoloji_orta_asya.js	Şeybânî Hacı Muhammed Tura’da hanlığın temelini attı
+m-009361	b	1420-06-01	kronoloji_orta_asya.js	Edige öldü, oğulları Mangıt beyliğini kurdu
+m-009384	gun+t	1422-09-27	kronoloji_cok_lehistan.js	Melno Antlaşması — Litvanya-Töton sınırı sabitlendi
+m-009415	t	1425-11-13	kronoloji_cok_ceneviz.js	Foça ve Sakız Cenevizlileri Aydınoğlu Cüneyd Bey'in sığındığı İpsili'yi denizden kuşattı
+m-009420	t	1426-01-01	kronoloji_anadolu.js	Cüneyd Bey'in yakalanıp idam edilmesi, kesin Osmanlı ilhakı
+m-009461	d+gun+t	1430-10-27	kronoloji_sinir_lehistan_ukrayna_1028.js	Kamaniçe ve Podolya'da Polonya hâkimiyeti (Jagiełło–Švitrigaila çekişmesi)
+m-009524	d	1435-12-31	kronoloji_sinir_avrupa_orta.js	Brześć Kujawski barışı
+m-009626	d	1445-08-01	kronoloji_orta_asya.js	Kāsım Hanlığı'nın kurulmasına Moskova rıza gösterdi
+m-009658	t	1449-02-24	kronoloji_cok_romanya.js	Yergöğü yeniden ve kalıcı olarak Osmanlı denetimine girdi
+m-009680	b+d+gun+t	1449-02-24	olaylar_p0917kosu13.js	Yergöğü'nün yeniden Osmanlı kontrolüne girişi (853/1449)
+m-009745	gun+t	1454-03-06	kronoloji_sinir_lehistan_ukrayna_1028.js	Prusya'nın krallığa katılma fermanı — On Üç Yıl Savaşı başladı
+m-009848	gun+t	1462-09-15	olaylar_ek5.js	Midilli adasının fethi
+m-009863	d+t	1464-01-20	olaylar_ek10.js	Magosa'nın Kıbrıs'a iadesi ve şehrin Milano'ya teslimi
+m-009888	b+d	1466-10-19	olaylar_ek16.js	İkinci Toruń (Thorn) Barışı — Gdańsk, Toruń ve Batı Prusya Polonya'ya bırakıldı
+m-009956	d	1471-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Kiev Knezliği kaldırıldı, Kiev Voyvodalığı kuruldu
+m-010001	gun+t	1475-06-06	kronoloji_cok_lehistan.js	Kırım Hanlığı Osmanlı himayesine girdi — kuzey dengesi değişti
+m-010061	d+gun+t	1479-07-21	kronoloji_sinir_avrupa_orta.js	Olmütz antlaşmaları: Moravya, Silezya ve Lusatya Matthias Corvinus'a
+m-010064	d+gun	1479-01-19	kronoloji_ispanya.js	Kastilya ile Aragon tacları fiilen birleşti
+m-010143	gun+t	1484-07-15	kronoloji_cok_lehistan.js	Kili'nin Osmanlılarca alınması
+m-010145	t	1484-08-04	kronoloji_cok_lehistan.js	Akkirman'ın Osmanlılarca alınması — Karadeniz kapısı kapandı
+m-010205	gun	1490-04-06	olaylar_dunya_bolge_1109.js	Mátyás Corvinus'un ölümü
+m-010216	gun+t	1492-06-07	kronoloji_cok_lehistan.js	IV. Kazimierz öldü — Jagiellon mirası bölündü
+m-010249	d+gun+t	1494-02-05	kronoloji_sinir_avrupa_orta.js	Litvanya-Moskova 'ebedî' barışı: Vyazma Moskova'ya
+m-010352	d+gun	1500-07-14	olaylar_ek16.js	Vedroşa Muharebesi — Moskova, Litvanya ordusunu yendi; Bryansk ve Seversk toprakları Moskova'da kaldı
+m-010355	d+gun	1500-08-10	kronoloji_venedik.js	Modon ve Koron'un kaybı — "cumhuriyetin iki gözü"
+m-010374	gun+t	1502-06-01	kronoloji_kirim.js	Mengli Giray, Saray şehrini tahrip ederek Büyük Orda'ya son darbeyi vurdu
+m-010377	gun+t	1502-06-01	kronoloji_altinorda.js	Büyük Orda sona erdi — Mengli Giray Saray'ı yıkarak Altın Orda mirasını kapattı
+m-010381	gun+t	1502-06-01	olaylar_ek5.js	Altın Orda Hanlığı'nın yıkılışı ve Kırım'ın yükselişi
+m-010418	b	1505-01-01	kronoloji_cok_lehistan.js	Nihil novi — kral tek başına kanun koyamaz
+m-010437	b	1506-05-22	kronoloji_orta_asya.js	Muhammed Emin Han Rus ordusunu Kazan önünde yendi
+m-010548	b+d+gun	1514-07-31	olaylar_ek16.js	Smolensk Moskova'ya teslim oldu — III. Vasili şehre girdi
+m-010552	gun+t	1514-09-08	kronoloji_cok_lehistan.js	Orşa Muharebesi — Moskova'ya karşı zafer
+m-010721	d	1521-01-01	kronoloji_cok_gurcistan.js	Şah İsmail Tiflis'i ele geçirdi
+m-010798	b+d+gun	1525-04-08	olaylar_sessiz_borc_0919.js	Krakov Antlaşması ve Prusya biatı — Töton Tarikatı devleti Prusya Dükalığı'na dönüştü
+m-010808	d	1526-03-10	kronoloji_sinir_lehistan_ukrayna_1028.js	Mazovya Piast hanedanı sona erdi: Mazovya (Varşova) Polonya tacına birleşti
+m-010966	d	1535-07-21	olaylar_ek5.js	Tunus'un Şarlken'e kaybı
+m-011102	d+gun	1543-05-24	kronoloji_cok_lehistan.js	Kopernik öldü — Güneş merkezli evren modeli yayımlandı
+m-011107	b+d	1543-09-07	kronoloji_sinir_benelux.js	Venlo Antlaşması: Gelre Dükalığı V. Karl'a geçti
+m-011111	d+t	1542-01-01	olaylar_2s_0919.js	Cenevizliler Tabarka adasına yerleşti
+m-011138	d	1547-01-16	kronoloji_rusya.js	IV. İvan (Korkunç) "Çar" unvanını aldı
+m-011149	d	1548-04-01	kronoloji_cok_lehistan.js	II. Zygmunt August babasının ölümüyle tek hükümdar oldu
+m-011180	d	1550-01-01	kronoloji_orta_asya.js	Süyünbike Kazan'da bir kütüphane kurdu
+m-011234	d	1552-10-16	kronoloji_orta_asya.js	Kazan direnişi şehrin düşüşünden sonra da sürdü
+m-011326	b	1557-07-12	olaylar_gezginler.js	Aziz Nikola Körfezi – Kholmogory – Ustyug – Vologda – Moskova (Jenkinson, 1557)
+m-011375	d+gun	1560-05-14	olaylar_ek5.js	Cerbe Deniz Zaferi
+m-011506	b+d+gun	1569-07-01	olaylar_2s_0918.js	Lublin Birliği — Polonya ile Litvanya tek devlette birleşti (Rzeczpospolita)
+m-011660	d	1579-08-30	kronoloji_sinir_avrupa_orta.js	Lehistan-Litvanya Polotsk'u geri aldı
+m-011690	b+d	1580-08-01	olaylar_gezginler.js	Yermak seferi: Turinsk’ten Tümen, Tobolsk ve İsker’e
+m-011691	b+d	1580-08-25	kronoloji_sinir_maddesiz3012.js	Alcántara Savaşı — II. Felipe'nin ordusu Lizbon yolunu açtı
+m-011758	d	1586-01-01	kronoloji_orta_asya.js	Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu
+m-011924	b	1598-08-20	kronoloji_orta_asya.js	Küçüm Han'ın son savaşı — Sibir Hanlığı sona erdi
+m-012279	b+d	1630-01-01	olaylar_lab19_bos_1119_sibirya.js	Kirensk ostrogu kuruldu: Tunguzları haraca (yasak) bağlamak için Rus kazak ostrogu
+m-012373	b	1638-01-01	kronoloji_cok_rusya.js	Verhoyansk kuruldu — Yana ırmağında Rus karakolu
+m-012555	gun	1654-01-01	kronoloji_cok_rusya.js	Balagansk ostrogu kuruldu — Angara üzerinde
+m-012664	b+d	1665-01-01	kronoloji_cok_rusya.js	Selenginsk ve Udinsk ostrogları kuruldu — Moğol sınırına doğru
+m-012938	d	1689-09-06	kronoloji_sinir_asya.js	Nerçinsk Antlaşması — ilk Rus–Mançu sınırı
+m-013055	d	1699-01-26	kronoloji_sinir_lehistan_ukrayna_1028.js	Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü
+m-013176	d	1711-01-01	kronoloji_sinir_adalar_dogu_asya.js	Antsiferov-Kozyrevsky seferiyle Şumşu ve Paramuşir'deki Ainu toplulukları Rus Kazak haraç denetimine alındı
+m-013297	b+d	1720-01-01	kronoloji_cok_rusya.js	İrtiş hattı: Koryakovsk forpostu (Pavlodar) kuruldu
+m-013343	b+d	1723-01-01	kronoloji_cok_rusya.js	Yegoşiha bakır fabrikası kuruldu — Perm'in çekirdeği
+m-013355	d	1723-09-23	kronoloji_sinir_komsu.js	Petersburg Antlaşması: Derbend, Bakü ve Hazar'ın güney kıyıları Rusya'ya bırakıldı
+m-013358	d	1723-11-18	olaylar_2s_0920.js	Yekaterinburg demir fabrikası-kalesi kuruldu — Ural'ın maden bölgesinin merkezi
+m-013564	d+gun+t	1741-11-16	kronoloji_sinir_adalar_dogu_asya.js	Bering seferi Komandor (Bering) Adası'na ulaştı; Rusya adayı kendi toprağı saydı
+m-013571	gun+t	1741-07-27	kronoloji_rusya.js	Bering'in Alaska keşfi
+m-013766	d	1764-11-21	kronoloji_sinir_lehistan_ukrayna_1028.js	Hetman makamı kaldırıldı: Çernigov, Baturin, Poltava, Lubnı, Novgorod-Seversk Rus idaresinde
+m-013858	d	1772-08-05	kronoloji_sinir_lehistan_ukrayna_1028.js	Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Elbląg), Rusya Beyaz Rusya'yı aldı
+m-013873	d	1773-09-30	kronoloji_sinir_avrupa_orta.js	Polonya meclisi birinci paylaşmayı onayladı
+m-013882	d	1774-01-01	kronoloji_orta_asya.js	Geride kalan Kalmuklar Pugaçev ayaklanmasına katıldı
+m-013890	d	1774-07-21	kronoloji_sinir_lehistan_ukrayna_1028.js	Küçük Kaynarca: Kırım Hanlığı Osmanlı'dan bağımsız sayıldı (Aluşta, Arabat, Anapa, Taman); Kerç, Yenikale, Kılburun Rusya'ya
+m-013912	d+t	1775-06-16	kronoloji_cok_rusya.js	Zaporojye Seçi Rus ordusunca dağıtıldı — Zaporojye Kazak ordusunun sonu
+m-014216	b+d	1793-01-23	olaylar_ek16.js	İkinci Taksim: Rusya Minsk, Kamaniçe ve Sağ Yaka Ukrayna'yı, Prusya Gdańsk, Toruń ve Poznań'ı aldı
+m-014271	d	1795-10-24	kronoloji_sinir_lehistan_ukrayna_1028.js	Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, Częstochowa, Varşova, Krakov, Lublin paylaşıldı)
+m-014289	d	1796-06-26	kronoloji_sinir_komsu.js	Zubov seferi: Rus kuvvetleri Bakü ve Kuba'ya girdi
+m-014294	d	1796-10-18	kronoloji_sinir_komsu.js	Zubov Yeni Şemâhî'ye ulaştı — Şirvan Rus işgaline girdi
+m-014307	d	1797-02-16	kronoloji_sinir_komsu.js	Rus kuvvetleri Zakafkasya'dan çekildi — 1796 işgali sona erdi
+m-014485	d	1805-06-02	kronoloji_sinir_komsu.js	Şeki Hanı Selim Han Rus hükümranlığını kabul etti
+m-014523	d	1806-07-01	kronoloji_sinir_komsu.js	Gudoviç Derbend'i aldı — Derbend Rusya'ya katıldı
+m-014665	d	1812-05-28	olaylar_ek.js	Bükreş Antlaşması — Besarabya'nın kaybı
+m-014970	d	1826-01-01	kronoloji_sinir_komsu.js	Talış Hanlığı ilga edildi
+m-015012	d+gun+t	1827-10-25	kronoloji_sinir_komsu.js	Rus kuvvetleri Tebriz'e girdi; Hoy da Rus saldırısına uğradı
+m-015026	d+gun+t	1828-02-06	kronoloji_sinir_komsu.js	Ruslar Erdebil'i işgal etti
+m-015411	d	1846-11-11	kronoloji_sinir_avrupa_orta.js	Avusturya Kraków Serbest Şehri'ni ilhak etti
+m-015637	gun+t	1858-05-28	kronoloji_cok_rusya.js	Kazakeviçevo (Ust-Ussuriysk) stanitsası adını aldı — Amur-Ussuri kavşağı
+m-015889	d	1867-10-18	kronoloji_sinir_amerika.js	Alaska Rusya'dan Amerika Birleşik Devletleri'ne devredildi: 141. meridyen ABD'nin sınırı oldu
+m-015969	d+gun+t	1871-07-04	kronoloji_cok_rusya.js	Rusya İli (Kulca) bölgesini işgal etti
+m-016088	d	1876-03-02	kronoloji_ozbek.js	Hokand Hanlığı ilhak edildi
+m-016116	d	1877-04-24	olaylar.js	93 Harbi (1877–78 Osmanlı-Rus Savaşı)
+m-016424	d	1891-01-01	olaylar_ek16.js	Müleydâ Savaşı — İkinci Suud Devleti'nin sonu, Necid Râşidîler'e geçti
+m-016430	b	1891-01-01	kronoloji_orta_asya.js	Kazak bozkırında 1891 nizamnamesi — Rus idaresinin son çerçevesi
+m-016690	d	1905-09-05	kronoloji_japonya.js	Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi
+m-016907	d	1913-05-30	olaylar.js	Londra Antlaşması — Rumeli'nin kaybı
+m-016928	d	1913-08-31	olaylar_ek12.js	Gümülcine merkezli Garbî Trakya Hükûmet-i Muvakkatesi ilân edildi
+m-017135	d	1916-06-10	olaylar.js	Şerif Hüseyin isyanı
+m-017287	b	1918-03-12	olaylar_p0057.js	Kâzım Karabekir'in kış harekâtı: Hasankale (Pasinler) geri alındı
+m-017571	b+d+gun	1920-07-20	olaylar_p0057.js	Yunan ordusu Doğu Trakya'ya çıktı — Tekirdağ ve Çorlu işgal edildi
+m-023751	b	1320-01-20	devletler.js	Władysław Łokietek Krakov'da taç giyerek fetret dönemini sona erdirdi
+m-023868	t	1340-04-07	devletler.js	Romanoviç hanedanı sona erdi; Polonya-Litvanya çekişmesi başladı
+m-024156	t	1386-03-04	devletler.js	Büyük Dük Jogaila, Polonya Kraliçesi Jadwiga ile evlenip Polonya kralı oldu — kişisel birlik başladı
+m-024436	t	1426-01-01	devletler.js	II. Murad tarafından kesin ilhak edildi
+m-024664	b	1466-10-19	devletler.js	İkinci Torun Barışı ile Cermen Şövalyeleri Batı Prusya'yı (Pomerelya) Polonya'ya bıraktı.
+m-024757	t	1480-11-11	devletler.js	Altın Orda hâkimiyetinden fiilen çıktı (Ugra Nehri karşılaşması)
+m-024787	b	1485-09-08	devletler.js	III. İvan Tver'i kuşattı; şehir savaşmadan teslim olacak.
+m-024875	t	1502-06-01	devletler.js	Kırım Hanı Mengli Giray, Osmanlı desteğiyle Saray şehrini yıktı; hanlık ~20 yıl Kırım nüfuzuna girdi
+m-025325	b	1569-07-01	devletler.js	Litvanya Büyük Dükalığı Lublin Birliği'yle Polonya'yla birleşti; Lehistan-Litvanya Birliği kuruldu
+m-025545	b+t	1620-09-17	devletler.js	Osmanlı-Lehistan savaşı Cecora (Ţuţora) çarpışmalarıyla başladı
+m-025983	b	1700-01-01	devletler.js	Büyük Kuzey Savaşı başladı — Rusya 1721'de İsveç'i yenip Baltık'a açılacak
+m-026030	b	1711-07-21	devletler.js	Rusya Prut'ta Osmanlı'ya yenildi; Azak'ın geri verilmesi kabul edildi
+m-026185	b+t	1741-07-27	devletler.js	Bering seferi Alaska kıyısını gördü; dönüş yolunda Aleutlarla karşılaştı
+m-026396	b	1774-07-21	devletler.js	Küçük Kaynarca: Kabartayların Rusya’ya bağlılığı Kırım Hanı’nın rızasına bırakıldı
+m-026469	b	1783-04-19	devletler.js	Rusya Kırım Hanlığı'nı ilhak etti
+m-026942	b	1812-05-28	devletler.js	Bükreş Antlaşması: Osmanlı Besarabya'yı Rusya'ya bıraktı
+m-027617	b	1853-10-04	devletler.js	Osmanlı Rusya'ya savaş açtı: Kırım Savaşı başladı
+m-028851	b	1913-08-31	devletler.js	Müderris Sâlih Efendi başkanlığında Garbî Trakya Hükûmet-i Muvakkatesi (geçici hükûmet) kuruldu
+m-028855	b+t	1913-10-02	devletler.js	Yunan birlikleri çekilirken Dedeağaç’ı Garbî Trakya hükûmetine bıraktı.
+m-032577	gun+t	1460-05-30	kronoloji_cok_roma_r5_mora.js	Menekşe teslim olmayı reddedip Osmanlı idaresi dışında kaldı
+m-032578	t	1460-09-01	kronoloji_cok_roma_r5_mora.js	II. Mehmed Mora'dan ayrılırken yarımadaya askerî vali bıraktı
+m-038541	b+d	1346-07-01	kronoloji_macaristan_a.js	Zadar önünde bastida muharebesi — I. Lajos Venedik’e yenildi
+m-038606	d	1445-07-07	kronoloji_rusya_knez.js	II. Vasili, Suzdal önünde Kazan Tatarlarına esir düştü
+m-038660	b+d+gun+t	1502-06-01	kronoloji_rusya_knez.js	Mengli Giray Büyük Orda’yı dağıttı
+m-038676	gun+t	1514-09-08	kronoloji_rusya_knez.js	Orşa Savaşı — Litvanya Moskova ordusunu yendi
+m-038699	t	1522-09-14	kronoloji_rusya_knez.js	Litvanya ile ateşkes — Smolensk Moskova'da kaldı
+m-038736	d	1569-07-01	kronoloji_rusya_knez.js	Lublin Birliği — Litvanya ve Lehistan tek devlet, Kiev ve Volhinya Lehistan'a
+m-039466	d	1456-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Polonya Kralı IV. Kazimierz Żywiec toprağını satın aldı
+m-943205	d	1774-07-21	kronoloji_sinir_komsu.js	Küçük Kaynarca: Kabartayların Rusya'ya bağlılığı Kırım Hanı'nın rızasına bırakıldı
+m-965001	YENI	1879-04-21	olaylar_ek10.js	Avusturya-Macaristan Yenipazar sancağında asker bulundurma hakkını aldı
+m-965002	YENI	1878-01-19	olaylar_ek10.js	Hasköy’ün Rus işgali
+m-965003	YENI	1913-10-02	olaylar_ek10.js	Dedeağaç Garbî Trakya hükûmetine geçti
+m-966001	YENI	1430-01-01	kronoloji_sinir_balkan2_3012.js	Vostitsa Mora Despotluğu’nun elinde
+m-967001	YENI	1377-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Chełm bölgesi Macar yönetimine geçti
+m-967002	YENI	1378-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Galiçya Macar valilerine verildi: Lvov, Haliç ve Przemyśl
+m-967003	YENI	1387-01-01	kronoloji_sinir_lehistan_ukrayna_1028.js	Jadwiga Galiçya'yı ve Chełm'i Polonya'ya bağladı
+m-967004	YENI	1490-04-06	kronoloji_sinir_lehistan_ukrayna_1028.js	Matthias Corvinus'un ölümüyle Moravya, Silezya ve Lusatya Bohemya tacına döndü
+m-967005	YENI	1469-05-31	kronoloji_sinir_lehistan_ukrayna_1028.js	Breslau, Matthias Corvinus'a biat etti; Silezya ve Lusatya Macar kralının yanında
+m-967006	YENI	1455-03-23	kronoloji_sinir_lehistan_ukrayna_1028.js	Königsberg ayaklanarak Töton Tarikatı'na döndü
+m-967007	YENI	1460-08-06	kronoloji_sinir_lehistan_ukrayna_1028.js	Marienburg (Malbork) şehri üç yıllık direnişten sonra Polonya'ya teslim oldu
+m-967008	YENI	1920-07-26	olaylar_p0057.js	Yunan ordusu Edirne ve Kırklareli'yi işgal etti
+m-967009	YENI	1921-04-23	olaylar_p0049.js	Türk ordusu Gümrü'yü boşalttı
+m-967010	YENI	1915-05-20	olaylar_p0057.js	Rus ordusu Van'ı işgal etti
+m-967011	YENI	1457-06-07	kronoloji_sinir_lehistan_ukrayna_1028.js	Töton Tarikatı'nın merkezi Marienburg (Malbork) kalesi Polonya kralına geçti
+m-968001	YENI	1828-07-01	kronoloji_sinir_komsu.js	Rus birliği tazminat ödenince Hoy'dan çekildi
+m-969001	YENI	1345-08-12	olaylar_ek10.js	Zadar Venedik’e başkaldırdı, kuşatma başladı
+m-969002	YENI	1346-12-21	olaylar_ek10.js	Zadar teslim oldu, Venedik ordusu şehre girdi
+m-970001	YENI	1585-03-16	kronoloji_sinir_benelux.js	Nijmegen İspanya kralının tarafına geçti
+m-970002	YENI	1591-10-21	kronoloji_sinir_benelux.js	Maurits Nijmegen'i İspanyollardan aldı
+m-970003	YENI	1544-01-01	kronoloji_sinir_iberya3012.js	Portekizliler Quelimane'de ticaret yeri kurdu
+m-971001	YENI	1910-07-01	olaylar_p0057.js	Medine Hicaz vilâyetinden ayrıldı, doğrudan İstanbul'a bağlandı
+m-971002	YENI	1877-11-21	olaylar_ek10.js	Rahova'nın Romen ordusunca alınması
+m-972001	YENI	1524-05-23	kronoloji_cok_gurcistan.js	Gürcüler Safevî askerini Tiflis’ten çıkardı
+portekiz	ozet	1097-01-01..undefined	devletler.js	Portekiz Krallığı
+gattilusio	ozet	1355-01-01..1462-09-15	devletler.js	Gattilusio Lordluğu (Midilli, Limni, Taşoz, Enez)
+m-004768	SILINDI	1071-08-26	kronoloji_cok_once1281_iran.js	Malazgirt Savaşı
+m-008237	SILINDI	1335-01-01	kronoloji_cok_lehistan.js	Visegrád kongresi — Silezya'dan vazgeçiş pazarlığı
+m-008842	SILINDI	1385-08-14	olaylar_dunya_bolge_1109.js	Krewo akdi — Polonya-Litvanya birliğine giden adım
+m-009239	SILINDI	1410-07-15	kronoloji_almanya.js	Grunwald (Tannenberg) Muharebesi — Töton Tarikatı'nın yenilgisi
+m-009889	SILINDI	1466-10-19	kronoloji_sinir_lehistan_ukrayna_1028.js	II. Toruń Barışı: Batı Prusya (Gdańsk, Toruń, Elbląg) Polonya'ya bırakıldı
+m-009890	SILINDI	1466-10-19	kronoloji_cok_lehistan.js	İkinci Toruń Barışı — Gdańsk ve Kraliyet Prusyası kazanıldı
+m-010069	SILINDI	1479-01-19	kronoloji_cok_senkron_0930.js	II. Fernando Aragon tahtına çıkar: Kastilya ile Aragon'un birleşmesiyle İspanya
+m-010091	SILINDI	1480-11-11	kronoloji_cok_rusya.js	Ugra Nehri'nde karşı karşıya gelme — Tatar boyunduruğunun bitişi
+m-010092	SILINDI	1480-11-11	kronoloji_altinorda.js	Ugra Nehri karşılaşması — Rus knezliklerinin haraç ödemesi sona erdi
+m-010206	SILINDI	1490-04-06	olaylar_dunya_bolge_1109.js	Mátyás Corvinus'un ölümü
+m-010238	SILINDI	1493-01-01	kronoloji_cok_ince_misir_orta_asya.js	İbak Han öldürüldü; Tümen/Sibir tahtı Şeybânîlerden Tayboğa soyuna geçti
+m-010353	SILINDI	1500-07-14	kronoloji_cok_senkron_0930.js	Vedroşa Savaşı: Moskova Litvanya Büyük Dükalığı'nı yener
+m-010436	SILINDI	1506-05-22	kronoloji_cok_ince_misir_orta_asya.js	Muhammed Emin Han'ın Kazan'ı Rus ordularını yendi (22 Mayıs ve 22 Haziran 1506)
+m-010496	SILINDI	1510-01-13	kronoloji_sinir_avrupa_orta.js	Pskov Cumhuriyeti Moskova'ya katıldı
+m-010560	SILINDI	1514-08-01	olaylar_ek16.js	Smolensk Moskova'ya teslim oldu — III. Vasili şehre girdi
+m-010561	SILINDI	1514-08-01	kronoloji_cok_senkron_0930.js	Moskova Smolensk'i Litvanya Büyük Dükalığı'ndan alır
+m-010715	SILINDI	1521-01-01	kronoloji_sinir_avrupa_orta.js	Ryazan Knezliği Moskova'ya katıldı
+m-010792	SILINDI	1525-01-01	kronoloji_cok_lehistan.js	Prusya biatı — Töton Devleti dünyevî düklüğe dönüştü
+m-010799	SILINDI	1525-04-10	kronoloji_almanya.js	Töton Şövalyeleri Tarikatı'nın sekülerleşmesi — Prusya Dükalığı
+m-010967	SILINDI	1535-07-21	kronoloji_ispanya.js	Şarlken Tunus Seferi — şehir geri alındı, İspanyol garnizonu kuruldu
+m-010968	SILINDI	1535-07-21	kronoloji_kuzeyafrika.js	V. Karl (Şarlken) donanmasıyla Tunus'u geri aldı
+m-011092	SILINDI	1543-01-01	kronoloji_cok_lehistan.js	Kopernik'in 'De revolutionibus'u basıldı
+m-011108	SILINDI	1543-09-12	kronoloji_sinir_avrupa_bati.js	Venlo Antlaşması — Gelre Dükalığı ve Roermond V. Karl'a geçti
+m-011139	SILINDI	1547-01-16	kronoloji_sinir_komsu.js	IV. İvan çar olarak taç giyer: Moskova Büyük Knezliği Rusya Çarlığı olur
+m-011213	SILINDI	1552-01-01	kronoloji_cok_ince_misir_orta_asya.js	Ediger Han Moskova'ya elçi gönderip Rus çarının hâkimiyetini tanımak istedi
+m-011373	SILINDI	1560-05-11	kronoloji_italya_sehir.js	Cerbe bozgunu — Ceneviz kadırgalarının Osmanlı donanmasına kaybedilmesi
+m-011374	SILINDI	1560-05-11	kronoloji_rodos_sovalyeleri.js	Cerbe bozgunu — Hristiyan donanmasının imhası
+m-011507	SILINDI	1569-07-01	kronoloji_sinir_once1281_geriye.js	Haliç: Polonya Krallığı (Birlik Öncesi) → Lehistan-Litvanya Birliği
+m-011508	SILINDI	1569-07-01	olaylar_2s_0918.js	Lublin Birliği — Polonya ile Litvanya tek devlette birleşti
+m-011742	SILINDI	1584-08-06	kronoloji_orta_asya.js	Küçüm Han baskınla Yermak'ı öldürdü
+m-012446	SILINDI	1644-01-01	kronoloji_cok_ince_misir_orta_asya.js	Kalmuklar Nogayları geri çekmek için Kabarda'ya sefer yaptı
+m-013273	SILINDI	1718-01-01	kronoloji_cok_rusya.js	Semipalatinsk kalesi kuruldu — İrtiş hattı Cungar sınırına ilerledi
+m-013323	SILINDI	1721-11-02	kronoloji_cok_rusya.js	Rusya İmparatorluğu ilan edildi — I. Petro İmparator unvanını aldı
+m-013344	SILINDI	1723-01-01	kronoloji_cok_rusya.js	Yekaterinburg fabrikası çalışmaya başladı — Ural madencilik merkezi
+m-013857	SILINDI	1772-08-05	kronoloji_lehistan.js	Birinci taksim — Rusya, Prusya ve Avusturya toprak aldı
+m-013888	SILINDI	1774-07-21	kronoloji_rusya.js	Küçük Kaynarca — Kırım bağımsız, Karadeniz'de donanma hakkı kazanıldı
+m-013889	SILINDI	1774-07-21	kronoloji_kirim.js	Küçük Kaynarca Antlaşması imzalandı — Kırım Hanlığı Osmanlı'dan siyaseten bağımsız ilan edildi
+m-013892	SILINDI	1774-07-21	kronoloji_cok_senkron_0930.js	Küçük Kaynarca Antlaşması: Kırım Hanlığı bağımsız olur, Kerç ve Yenikale Rusya'ya bırakılır
+m-013914	SILINDI	1775-06-16	kronoloji_sinir_lehistan_ukrayna_1028.js	Rus ordusu Zaporog Seç'ini yıktı: Zaporojye Seçi, Hortiça, Bazavluk, Mıkıtın Rog (Nikopol), Çortomlık Rusya'ya
+m-014213	SILINDI	1793-01-23	olaylar_ek16.js	Polonya'nın İkinci Paylaşımı — Rusya ve Prusya'ya toprak kaybı
+m-014215	SILINDI	1793-01-23	kronoloji_lehistan.js	İkinci taksim — Rusya ve Prusya yeniden böldü
+m-014270	SILINDI	1795-10-24	kronoloji_lehistan.js	Üçüncü taksim — Polonya devleti haritadan silindi
+m-014272	SILINDI	1795-10-24	kronoloji_cok_senkron_0930.js	Lehistan'ın Üçüncü Paylaşımı: Lehistan-Litvanya Prusya, Rusya ve Avusturya arasında bölünür
+m-014666	SILINDI	1812-05-28	kronoloji_rusya.js	Bükreş Antlaşması ile Besarabya alındı
+m-014667	SILINDI	1812-05-28	kronoloji_cok_romanya.js	Bükreş Antlaşması — Besarabya Rusya'ya bırakıldı
+m-014669	SILINDI	1812-05-28	kronoloji_cok_senkron_0930.js	Bükreş Antlaşması: Prut-Dinyester arası (Besarabya) Rusya'ya bırakılır
+m-015061	SILINDI	1829-09-14	kronoloji_rusya.js	Edirne Antlaşması — Osmanlı-Rus savaşı sonu
+m-015064	SILINDI	1829-09-14	kronoloji_balkan.js	Edirne Antlaşması
+m-015890	SILINDI	1867-10-18	kronoloji_cok_rusya.js	Rusya Alaska'yı Sitka'da ABD'ye teslim etti — Rus Amerikası sona erdi
+m-015988	SILINDI	1871-07-04	kronoloji_sinir_asya.js	Ruslar Kulca'yı işgal etti — Yâkub Beg dışında kalan tek bölge
+m-016118	SILINDI	1877-04-24	kronoloji_rusya.js	93 Harbi — Ayastefanos ve Berlin antlaşmalarına giden savaş
+m-016119	SILINDI	1877-04-24	kronoloji_balkan.js	93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti
+m-024119	SILINDI	1380-09-08	devletler.js	Kulikovo'da Moskova Knezliği'ne yenildi — Rus bağımsızlığının başlangıcı
+m-024242	SILINDI	1395-04-15	devletler.js	Timur'un istilası, Saray tahrip edildi
+m-024416	SILINDI	1420-01-01	devletler.js	Mangıt beyi Edigü öldü; ardından oğulları konfederasyonun çekirdeğini oluşturdu
+m-024510	SILINDI	1441-01-01	devletler.js	Hacı Giray, Altın Orda'dan bağımsızlığını ilan etti
+m-024515	SILINDI	1441-01-01	devletler.js	Kırım, Kazan, Astrahan ve Sibir hanlıkları ayrıştı
+m-024530	SILINDI	1445-07-07	devletler.js	Uluğ Muhammed Suzdal yakınında Rusları yener; Büyük Knez Vasili esir düşer, 200.000 ruble fidye öder ve Kâsım Hanlığı'nın kurulmasına izin verir.
+m-024576	SILINDI	1452-01-01	devletler.js	Moskova, Tatar prensi Kâsım'a Oka nehri kıyısında bir toprak/hanlık verdi (kesin yıl tartışmalı, 1445-1456 arası)
+m-024666	SILINDI	1467-01-01	devletler.js	İbrâhim, Halil'i tahttan indirerek Kazan hanı olur (1467-1478).
+m-024667	SILINDI	1467-01-01	devletler.js	Ekim 1467'de Kâsım'ın ve III. İvan'ın gönderdiği kuvvetler Kazan'a saldırır ve geri püskürtülür.
+m-024798	SILINDI	1487-07-09	devletler.js	III. İvan'ın seferi sonucu Moskova yanlısı bir han tahta çıkarıldı, hanlık fiilen vasal oldu
+m-024877	SILINDI	1502-01-01	devletler.js	Büyük Orda'yı ortadan kaldırdı
+m-024880	SILINDI	1502-01-01	devletler.js	Büyük Orda, Kırım Hanlığı tarafından dağıtıldı
+m-024902	SILINDI	1506-05-22	devletler.js	Muhammed Emin'in Moskova'ya karşı açtığı seferde Rus ordusu Kazan'da yenilir (22 Mayıs 1506).
+m-024903	SILINDI	1506-06-22	devletler.js	Rus orduları Kazan önünde ikinci kez yenilir (22 Haziran 1506).
+m-025002	SILINDI	1519-01-01	devletler.js	Moskova'nın adayı Şah Ali Kazan tahtına geçer.
+m-025023	SILINDI	1521-01-01	devletler.js	Şah Ali'nin muhalifleri Kırım hanını çağırır; Sâhib Giray Kazan tahtına geçer ve Moskova'ya karşı sefer açar.
+m-025051	SILINDI	1524-01-01	devletler.js	Ruslar Kazan'ı kuşatır ancak sonuç alamaz; bir yıl önce Saâdet Giray'ın Kırım tahtına geçmesiyle Kırım-Kazan iş birliği sona ermiştir.
+m-025104	SILINDI	1530-01-01	devletler.js	Ruslar Kazan'ı yeniden kuşatır; Kazan Moskova ile anlaşıp yıllık vergi ödemek zorunda kalır.
+m-025223	SILINDI	1551-01-01	devletler.js	Çocuk yaşta han ilan edilen Ütemiş Giray ile annesi Süyünbike Moskova'ya teslim edilir (1548-1551).
+m-025230	SILINDI	1552-01-01	devletler.js	Astarhan Hanı Kâsım'ın oğlu Yâdigâr Kazan tahtına davet edilir; Kazan'ın son hanı olur.
+m-025232	SILINDI	1552-08-23	devletler.js	IV. İvan'ın ordusu Kazan'a ulaştıktan (20 Ağustos) üç gün sonra şehir kuşatılır.
+m-025233	SILINDI	1552-10-02	devletler.js	IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi
+m-025250	SILINDI	1555-05-29	devletler.js	Amasya Barışı ile Osmanlı-Safevî nüfuz bölgelerine bölündü
+m-025259	SILINDI	1557-01-01	devletler.js	Osmanlı yanlısı Yûsuf Mirza ile Moskova yanlısı İsmâil Mirza arasındaki çekişme konfederasyonu ikiye böldü
+m-025266	SILINDI	1558-01-01	devletler.js	Kadı Mirza'nın grubu Volga'yı geçip Küçük Nogay Ordası'nı kurdu, Büyük Nogay bozkırda kaldı
+m-025282	SILINDI	1563-01-01	devletler.js	Şeybânî Küçüm Han Tayboğa soyunu yenip tahtı ele geçirdi
+m-025400	SILINDI	1586-01-01	devletler.js	Moskova'nın Samara (1586), Tsaritsın (1589) ve Saratov (1590) kalelerini kurmasıyla akınları sınırlandı
+m-025410	SILINDI	1590-03-21	devletler.js	Ferhad Paşa Antlaşması ile Gürcistan Osmanlı nüfuzuna girdi
+m-025440	SILINDI	1598-08-20	devletler.js	Küçüm Han'ın son yenilgisi — hanlık sona erdi, Batı Sibirya Rusya'ya geçti
+m-026397	SILINDI	1774-07-21	devletler.js	Küçük Kaynarca — Kırım siyaseten bağımsız ilan edildi, dinî bağ Osmanlı'da kaldı
+m-038548	SILINDI	1362-01-01	kronoloji_rusya_knez.js	Mavi Sular Savaşı — Kiev Litvanya Büyük Dükalığı'na geçti
+m-038619	SILINDI	1452-01-01	kronoloji_rusya_knez.js	Kasimov Hanlığı kuruldu — Moskova himayesinde Tatar tampon devleti
+m-038640	SILINDI	1487-01-01	kronoloji_rusya_knez.js	Kazan Hanlığı Moskova'nın vasalı yapıldı
+m-038656	SILINDI	1500-07-14	kronoloji_rusya_knez.js	Vedroşa Savaşı — Moskova Litvanya ordusunu yendi
+m-039111	SILINDI	1876-03-02	kronoloji_ortaasya_a.js	Çar II. Aleksandr Hokand'ın Rusya'ya ilhakı emrini imzaladı; Fergana vilayeti kuruldu
+m-039674	SILINDI	1535-07-21	kronoloji_bosluk1219_c.js	V. Karl ve Hafsî emiri Mevlây Hasan Tunus şehrine girdi
+m-039717	SILINDI	1792-01-01	kronoloji_bosluk1219_c.js	Cezayir beyi Muhammed Oran'a girdi; İspanyol hâkimiyeti bitti
+m-588005	SILINDI	1357-01-01	olaylar_postit_596.js	Altın Orda hükümdarı Canı Beg Tebriz’e girdi
+m-943204	SILINDI	1665-01-01	kronoloji_sinir_komsu.js	Selenga havzasında Selenginsk ve Udinsk kaleleri kuruldu

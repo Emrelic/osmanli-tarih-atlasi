@@ -129,13 +129,13 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["osmanli", "sirbistan-nemanjic"], kimlik:"m-008902","toprak":true, yer_id:"Kosova Ovası (Kosovo Polje)",  t:"1389-06-15", b:"I. Kosova Savaşı — Sırp Krallığı Osmanlı tâbiiyetine girdi", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi.", ic_not_d:"Yenilgiyle Sırp Krallığı Osmanlı'ya haraca bağlandı ve bu tarih Sırp millî hafızasında (Kosova destanı, Vidovdan/Aziz Vitus günü anması) merkezi bir yer tutar. dunya puanı kronoloji_bizans.js'teki aynı olayla eşleştirildi.",
   kaynak:"TDV `kosova`: 'Osmanlılar Balkanlar'da daha kalıcı olarak yerleşmiş ve Sırp Krallığı Osmanlı tâbiiyetine girmişti.'" },
 
 // ───────────────────────── SIRP DESPOTLUĞU (1402-1459)
 
-{ taraflar: ["sirp-despotlugu"], kimlik:"m-009092","toprak":true, yer_id:"Belgrad",  t:"1402-01-01", b:"Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)", tur:"kurulus",
+{ taraflar: ["sirp-despotlugu"], kimlik:"m-009092","toprak":true, t:"1402-01-01", b:"Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)", tur:"kurulus",
   onem:4, dunya:2, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
   yer_id:"",
   d:"Ankara Savaşı'nda (1402) Osmanlı yenilgisinin doğurduğu Fetret Devri'nden yararlanan Stefan Lazareviç, Bizans'tan 'despot' unvanını aldı ve Sırp Despotluğu'nu kurdu; başkent önce Belgrad oldu. Bu, Nemanjiç krallığının Osmanlı vasallığı altında dönüşmüş devamıdır.", ic_not_d:"(devletler.js `sirp-despotlugu` künyesi)",
@@ -191,11 +191,6 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"Osmanlı-Avusturya savaşında (1683-1699) Habsburg tarafını tutan Sırplar, savaş Osmanlı lehine döndüğünde Osmanlı misillemesinden korkarak Patrik Arsenije III Crnojević önderliğinde Kosova ve çevresini terk edip kuzeye, Habsburg topraklarındaki Karlofça'ya göç etti (tahminen on binlerce aile). Göç, Kosova'nın etnik demografisini kalıcı biçimde değiştirdi ve modern Sırp-Arnavut anlaşmazlığının köklerinden biri sayılır.",
   kaynak:"TDV `sirbistan`: 'Osmanlılar’ın rakiplerine destek veren Patrik Arsenije III. Crnojević, 1690 yılında büyük bir grupla (Sırp kaynaklarına göre yaklaşık 37.000 Sırp ailesiyle) Kosova’yı terkederek Karlofça’ya (Karlovci) göç etti ve Avusturya imparatorunun sağladığı imtiyazla burada dinî bir merkez kurdu.' Gün verilmiyor, YYYY-01-01.", kunye:["sirbistan-eyaleti"] },
 
-{ taraflar: ["osmanli", "habsburg"], kimlik:"m-013541","toprak":true,  t:"1739-09-18", b:"Belgrad Antlaşması — kuzey Sırbistan yeniden Osmanlı'ya döndü", tur:"toprak-kazanc",
-  onem:3, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  yer_id:"Belgrad",
-  d:"1717-1739 arası yirmi iki yıl Habsburg idaresinde kalan Belgrad ve kuzey Sırbistan, Osmanlı-Avusturya savaşını bitiren Belgrad Antlaşması'yla yeniden Osmanlı'ya geçti.", ic_not_d:"dunya puanı kronoloji_habsburg.js'teki aynı olayla eşleştirildi; kronoloji_kirim.js aynı olaya dunya:2 veriyor — iki dosya arasındaki bu çelişki bildirildi (M-1021), burada habsburg değeri alındı.",
-  kaynak:"TDV `avusturya`: 'Avusturya Pasarofça'da kazandığı yerleri…ve Belgrad'ı geri vermiştir.'", ic_not_kaynak:"(kronoloji_habsburg.js'te alıntılanan)", kunye:["sirbistan-eyaleti"] },
 
 { kimlik:"m-013777","toprak":false,  odak_yer:["Peç (Pejë)"], taraflar:["sirbistan-eyaleti"], t:"1766-01-01", b:"Peç Patrikliği kalıcı olarak kaldırıldı", tur:"din",
   onem:3, dunya:1, kapsam:"ic", etiket:["din","konu-din"],
@@ -207,7 +202,7 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["sirbistan-prensligi", "osmanli"], kimlik:"m-014466","toprak":false, yer_id:"Orašac (Aranđelovac)",  t:"1804-02-14", b:"Birinci Sırp Ayaklanması başladı (Kara Yorgi)", tur:"isyan",
   onem:5, dunya:3, kapsam:"dis", etiket:["isyan","kurulus","konu-siyasi","konu-isyan"],
-  yer_id:"",
+  
   d:"Belgrad sancağındaki yeniçeri (dahi) zorbalığına ve 'knezlerin katliamı'na (Seča knezova, Ocak 1804) tepki olarak Georgije Petrović (Kara Yorgi/Karadjordje) önderliğinde Orašac meclisinde ayaklanma ilan edildi.", ic_not_d:"Bu tarih devletler.js `sirbistan-prensligi` künyesinin f: tarihidir ve modern Sırp devlet sürekliliğinin başlangıcı sayılır.",
   kaynak:"TDV `sirbistan`: '1804'te Karadjordje (Djordje Petkoviç) liderliğinde Sırp isyanı patlak verdi.' Gün: devletler.js künyesi + akademik (B. Jelavich, History of the Balkans, 1983)." },
 
@@ -221,7 +216,7 @@ window.KRONOLOJI_SIRBISTAN = [
 
 { taraflar: ["sirbistan-prensligi", "osmanli"], kimlik:"m-014770","toprak":false, yer_id:"Takova (Takovo)",  t:"1815-04-23", b:"İkinci Sırp Ayaklanması (Miloš Obrenović)", tur:"isyan",
   onem:5, dunya:3, kapsam:"dis", etiket:["isyan","konu-isyan"],
-  yer_id:"",
+  
   d:"Knez Miloš Obrenović önderliğinde Takovo meclisinde ikinci ayaklanma ilan edildi. Birincinin aksine Miloš, tam bağımsızlık yerine müzakere yoluyla özerklik hedefledi; bu pragmatik çizgi 1830 fermanına giden yolu açtı ve Obrenović hanedanının temelini attı.",
   kaynak:"TDV `sirbistan`: 'İkinci Sırp isyanı Miloş Obrenoviç isimli bir Sırp knezinin önderliğinde 1815 yılında patlak verdi.' Gün: devletler.js künyesi + akademik (Jelavich)." },
 
@@ -299,11 +294,7 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"Balkan İttifakı'nın (Sırbistan, Bulgaristan, Yunanistan, Karadağ) bir parçası olarak Sırbistan Osmanlı Devleti'ne savaş ilan etti; birkaç hafta içinde Kosova ile Üsküp ve Manastır'ı içine alan Vardar Makedonyası'nı ele geçirdi. 1389'dan beri Sırp millî hafızasının merkezinde duran Kosova, beş asır sonra Sırbistan'a geri döndü.", ic_not_d:"Tarih devletler.js `sirbistan-kralligi` künyesiyle eşleşiyor.",
   kaynak:"TDV `sirbistan`: Sırbistan '...Kosova'yı ve Üsküp ile Manastır'ı da içine alan Vardar Makedonyası'nı topraklarına kattı.'" },
 
-{ taraflar: ["sirbistan-kralligi", "bulgaristan-kralligi"], kimlik:"m-016927","toprak":true, yer_id:"Bükreş",  t:"1913-08-10", b:"Bükreş Antlaşması — İkinci Balkan Savaşı'nın sonu, toprak kazanımları kesinleşti", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Eski müttefiki Bulgaristan'a karşı savaşan Sırbistan, Bükreş Antlaşması'yla Birinci Balkan Savaşı'nda kazandığı Vardar Makedonyası topraklarını kalıcı olarak güvence altına aldı; Sırbistan'ın yüzölçümü ve nüfusu neredeyse iki katına çıktı. Bu kazanım, bir yıl sonra patlak verecek I. Dünya Savaşı'nda Avusturya-Macaristan'ın Sırbistan'ı büyüyen bir tehdit olarak görmesine katkıda bulundu.",
-  kaynak:"TDV `sirbistan` genel anlatısı + akademik (Jelavich, History of the Balkans) — antlaşmanın tam tarihi (10 Ağustos 1913) standart kaynaklarla doğrulandı." },
+{"taraflar":["sirbistan-kralligi","bulgaristan-kralligi"],"kimlik":"m-016927","toprak":true,"yer_id":"","t":"1913-08-10","b":"Bükreş Antlaşması — İkinci Balkan Savaşı'nın sonu, toprak kazanımları kesinleşti","tur":"antlasma","onem":4,"dunya":3,"kapsam":"dis","etiket":["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],"d":"Eski müttefiki Bulgaristan'a karşı savaşan Sırbistan, Bükreş Antlaşması'yla Birinci Balkan Savaşı'nda kazandığı Vardar Makedonyası topraklarını kalıcı olarak güvence altına aldı; Sırbistan'ın yüzölçümü ve nüfusu neredeyse iki katına çıktı. Bu kazanım, bir yıl sonra patlak verecek I. Dünya Savaşı'nda Avusturya-Macaristan'ın Sırbistan'ı büyüyen bir tehdit olarak görmesine katkıda bulundu. Savaş boyunca Bulgarların elinde olan Doyran da Sırbistan'a geçti.","kaynak":"TDV `sirbistan` genel anlatısı + akademik (Jelavich, History of the Balkans) — antlaşmanın tam tarihi (10 Ağustos 1913) standart kaynaklarla doğrulandı.","yer":"Doyran, Vardar Makedonyası","ic_not":"Doyran eklendi: harita kasabayı 10 Ağustos 1913’e dek Bulgar gösterir (V. Gjorgjiev 2013, s. 76) · GEZI-OSMANLI8-3112"},
 
 { taraflar: ["yugoslavya", "sirbistan-kralligi"], kimlik:"m-017416","toprak":true,  t:"1918-12-01", b:"Sırp-Hırvat-Sloven Krallığı'nın kuruluşuyla birleşme", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["kurulus","son","konu-siyasi"],

@@ -228,7 +228,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-008320","toprak":false,  taraflar:["karaman"], t:"1341-01-01", b:"İbrâhim Bey'in Kahire'ye giden elçisi Memlük hil'at ve sikke kalıplarıyla döndü", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["idari","antlasma","konu-idari","konu-diplomasi","konu-ekonomi"],
-  yer_id:"",
+  
   d:"İbrâhim Bey'in Memlük sarayına gönderdiği elçi, sultanın hil'atı ve sikke kalıplarıyla Lârende'ye döndü; bu, beyliğin Memlük Sultanlığı'yla kurduğu sembolik bağlılık ilişkisinin bir göstergesidir.",
   kaynak:"karamanogullari", yer_id:"Karaman" },
 
@@ -312,7 +312,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-009367","toprak":false,  taraflar:["karaman"], t:"1421-01-01", b:"Memlük sultanının ölümüyle Mehmed Bey serbest kalıp döndü", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"dis", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"824 (1421) yılında Memlük Sultanı el-Melikü'n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve beyliğine döndü.",
   kaynak:"karamanogullari", yer_id:"Kahire" },
 
@@ -398,7 +398,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["memluk"], kimlik:"m-010163","toprak":true,  t:"1487-01-01", b:"Mahmud Bey Halep'e kaçtı; Karamanoğulları tarihe karıştı", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son","toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"",
+  
   d:"892 (1487) yılında Mahmud Bey'in Memlük yanlısı tutumu üzerine gelen Osmanlı askerî harekâtı karşısında Halep'e kaçmasıyla Karamanoğulları'nın son kalıntısı da ortadan kalktı; iki asrı aşkın süren beylik tarihe karıştı.",
   kaynak:"karamanogullari", yer_id:"Halep" },
 
@@ -1124,7 +1124,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-006706","toprak":false,  taraflar:["artuklu"], t:"1222-01-01", b:"Melik Mesud Hasankeyf-Âmid tahtına çıktı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Hasankeyf", "Mesud", "konu-hanedan"],
-  yer_id:"",
+  
   d:"Nâsırüddin Mahmud'un ölümü üzerine Hasankeyf-Âmid Artuklu tahtına oğlu Melik Mesud geçti. Onun saltanatı, kolun 1232'deki Eyyûbî ilhakıyla sona erecek son dönemdi.",
   kaynak:"hasankeyf", yer_id:"Diyarbakır" },
 
@@ -1490,7 +1490,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-008238","toprak":true,  taraflar:["aydin"], t:"1335-01-01", b:"Umur Bey'in Mora seferi ve Alaşehir'in fethi", tur:"toprak-kazanc",
   onem:3, dunya:1, kapsam:"dis", etiket:["Mora", "Alaşehir", "Saruhanoğulları", "sefer", "konu-askeri"],
-  yer_id:"",
+  
   d:"Umur Bey, Saruhanoğulları ile birlikte Yunanistan ve Mora'ya seferler düzenledi; aynı dönemde Alaşehir'i ele geçirdi. Bu seferler beyliğin hem Anadolu'daki hem Ege'nin karşı kıyısındaki etkisini genişletti.",
   kaynak:"aydinogullari", yer_id:"Alaşehir" },
 
@@ -1596,7 +1596,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"II. Umur'un ölümünün ardından Fâtih İbrâhim Bey'in oğlu Cüneyd Bey, Alaşehir, Salihli ve Nif gibi yerleri de ele geçirerek beylik topraklarının tek hâkimi konumuna geldi. Cüneyd Bey'in yönetimi, Osmanlı şehzadeleriyle kurduğu değişken ittifaklarla belirlenecekti.",
   kaynak:"cuneyd-bey" },
 
-{ kimlik:"m-009281","toprak":true,  taraflar:["aydin"], t:"1414-01-01", b:"Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü", tur:"toprak-kayip",
+{ kimlik:"m-009281","toprak":true,  taraflar:["aydin"], t:"1414-03-23", kesinlik:"yil", ic_not_t:"1 Ocak → 23 Mart: hicrî 817 ile 1414’ün kesişiminin ilk günü, m-009302 ve haritayla aynı (yıl düzeyi) · DUZELT-MACAR-3112", b:"Çelebi Mehmed'in İzmir'i alması, Cüneyd Bey'in Niğbolu'ya sürgünü", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"ic", etiket:["Çelebi Mehmed", "İzmir", "sürgün", "Niğbolu", "konu-askeri", "konu-demografi"],
   yer_id:"İzmir",
   d:"Osmanlı tahtını yeniden birleştiren I. Mehmed (Çelebi Mehmed), Cüneyd Bey üzerindeki baskısını artırarak İzmir'i ele geçirdi. Cüneyd Bey, Niğbolu sancakbeyliğine atanarak Anadolu'dan uzaklaştırıldı (817/1414-15).",
@@ -1620,11 +1620,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu'da yazılan ilk Türkçe tıp kitaplarının müellifi Hacı Paşa, uzun yıllar bağlı kaldığı Birgi'de vefat etti (827/1424). Mezarı üzerine 1935'te bir mermer anıt dikildi.",
   kaynak:"haci-pasa" },
 
-{ kimlik:"m-009420","toprak":true,  odak_yer:["Akhisar (Manisa)","Kuşadası"], taraflar:["aydin"], t:"1425-06-01", b:"Cüneyd Bey'in yakalanıp idam edilmesi, kesin Osmanlı ilhakı", tur:"son",
+{ kimlik:"m-009420","toprak":true,  odak_yer:["Aydın","Kuşadası"], taraflar:["aydin"], t:"1426-01-01", kesinlik:"yil", ic_not_t:"1425-06-01 → 1426-01-01: 829 (13 Kasım 1425-1 Kasım 1426) ile TDV cuneyd-bey’in 1426’sının kesişimi, m-009423 ile aynı gün (yıl düzeyi). 1 Haziran 1425 İzmir ve çevresinin alınışıdır (m-009419) · DUZELT-MACAR-3112", b:"Cüneyd Bey'in yakalanıp idam edilmesi, kesin Osmanlı ilhakı", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["Cüneyd Bey", "idam", "ilhak", "II. Murad", "konu-siyasi", "konu-kisiler"],
   yer_id:"", kapsam_genis:true,
   d:"Cüneyd Bey, Akhisar yakınında uğradığı askerî yenilgi, Ceneviz donanmasının deniz ablukası ve beklediği Karamanoğlu desteğinin gelmemesi üzerine İpsili'de teslim oldu. II. Murad onu yakalatıp bütün ailesiyle birlikte idam ettirdi (829/1425-26); Aydınoğulları toprakları kesin olarak Osmanlı Devleti'ne katıldı.", ic_not_d:"TDV maddesi kesin ayı/günü vermediği için yıl aralığı (1425-26) not düşülmüştür.",
-  kaynak:"cuneyd-bey" },
+  ic_not:"M. Adak, «İzmiroğlu Cüneyd Bey», Tarih Araştırmaları Dergisi 41/71 (2022), s. 259 (okundu 30.12.2026): Cüneyd 1425’te yenilip İpsili’ye çekildi, teslimi 1425-26 · Doukas, bölüm 28 (Bonn 1834, s. 192-196; okundu 30.12.2026): Halil Bey, Cüneyd’in oğlunu yendikten sonra Nif’e ve Ayasuluk’a girdi ve bölge kendisine verildi; Cüneyd İpsili’de sonra kuşatıldı · DUZELT-MACAR-3112", kaynak:"cuneyd-bey" },
 
 
 // ═══════════════════ KİLİKYA ERMENİ KRALLIĞI (1199-1375) ═══════════════════
@@ -1667,7 +1667,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["kilikya-ermeni", "mogol-imparatorlugu"], kimlik:"m-007098","toprak":false,  t:"1247-01-01", b:"Kral Hetum I, Karakurum'a elçi gönderip Moğollarla ilk temas kurdu", tur:"ittifak",
   onem:3, dunya:2, kapsam:"dis", etiket:["Moğol", "ittifak", "Sempat", "konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kral Hetum I, kardeşi Sparapet Sempat'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı bir ittifak zemini aradı — krallığın sonraki on yıllarına damgasını vuracak Moğol ittifakı siyasetinin ilk adımıydı. Hetum'un 1254'teki bizzat ziyareti bu temasın devamıdır (Bournoutian 2006, s.45).",
   kaynak:"Bournoutian, A Concise History of the Armenian People (2006)", yer_id:"Karakurum" },
 
@@ -1679,7 +1679,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-007214","toprak":false,  taraflar:["kilikya-ermeni"], t:"1254-09-13", b:"Hetum I bizzat Karakurum'da Möngke Han'ın huzurunda", tur:"ittifak",
   onem:4, dunya:2, kapsam:"dis", etiket:["Moğol", "Karakurum", "Möngke Han", "konu-diplomasi"],
-  yer_id:"",
+  
   d:"Hetum I bizzat Orta Asya'yı geçerek Moğol başkenti Karakurum'a ulaştı ve 13 Eylül 1254'te Möngke Han'ın huzuruna çıktı; ittifakı bizzat yeniledi, Ermeni kilisesi ve halkı için ayrıcalıklar içeren fermanlar aldı. Yolculuk maiyetindeki tarihçi Kirakos Gandzaketsi tarafından kayda geçirildi.",
   kaynak:"Bournoutian (2006); Ghazarian (2000); ikincil özetten derlendi", yer_id:"Karakurum" },
 
@@ -1733,7 +1733,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-007857","toprak":false,  taraflar:["kilikya-ermeni"], t:"1299-01-01", b:"II. Hetum yeniden tahtta, Gazan Han'ın Suriye seferine katıldı", tur:"ittifak",
   onem:3, dunya:2, kapsam:"dis", etiket:["Gazan Han", "Moğol", "sefer", "konu-askeri", "konu-diplomasi"],
-  yer_id:"",
+  
   d:"Kısmen iyileşen II. Hetum tahta üçüncü kez döndü ve İlhanlı hükümdarı Gazan Han'ın Suriye seferine katıldı; ortak kuvvetler Vadi el-Hazandar'da (Humus yakını) Memlükleri yendi.",
   kaynak:"Stewart (2001); ikincil özetten derlendi", yer_id:"Humus" },
 
@@ -1808,7 +1808,7 @@ window.KRONOLOJI_ANADOLU = [
 
 { taraflar: ["memluk"], kimlik:"m-008806","toprak":false, yer_id:"Kahire",  t:"1382-10-01", b:"VI. Levon Kahire esaretinden fidyeyle kurtuldu", tur:"sosyal",
   onem:3, dunya:2, kapsam:"dis", etiket:["esaret", "fidye", "Kastilya", "konu-kisiler", "konu-sosyal"],
-  yer_id:"", kapsam_genis:true,
+  kapsam_genis:true,
   d:"Krallığın son kralı VI. Levon, Sis'in düşüşünden sonra ailesiyle Kahire'de yedi yıl esir tutuldu; Kastilya Kralı I. Juan'ın ödediği fidyeyle 1382'de serbest bırakıldı ve Fransa'ya sığınarak ömrünün geri kalanını Avrupa saraylarında Haçlı seferi çağrısı yaparak geçirdi; 1393'te Paris'te öldü, Saint-Denis yakınındaki Célestins kilisesine gömüldü.",
   kaynak:"Bournoutian (2006); genel Lusignan hanedanı literatürü — ikincil özetten derlendi, doğrudan doğrulama önerilir" },
 

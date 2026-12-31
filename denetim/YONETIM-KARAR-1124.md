@@ -60,3 +60,12 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   sayfa başına en çok 10; `js/ziyaret.js` son betik olduğu ve izin beklediği için açılıştaki hatalar YAKALANMAZ.
   Üye olma oranı = dönem başında üye olmayan, istatistiğe izin vermiş kişilerden hesap açanlar; yeni hesap sayısı herkesi kapsar.
   `supabase/gunluk_g1.sql`in 3. aşama hâli henüz Supabase'te koşturulmadı (koşmadan yayına girerse yeni olaylar sessizce atlanır).
+
+## Ek (31 Aralık 2026): yöneticinin kendi cihazları
+- Emre: "bu cihazlardan girişlerin benim tarafımdan tanınabilmesi için bunlara özel bir nickname olarak cihaz isimlerini yazalım".
+- Yeni tablo `yonetici_cihazlari` (`supabase/gunluk_g2_cihaz.sql`): takma numara → ad. Yalnız yönetici okur ve yazar.
+  Ziyaretçiden yeni veri toplanmaz; izin metni, gizlilik §8 ve `IZIN_SURUM` değişmedi.
+- `yonetim/`: "Bu tarayıcı" kutusu, listede ve kartta ad verme/kaldırma, "Benim cihazlarım" / "Ötekiler" süzgeci,
+  "Kendi cihazlarım hariç" sayıları (kişi listesinden, en çok 1000 kişi). Tablo yokken sayfa eskisi gibi çalışır.
+- Yalnız yöneticinin kendi cihazları içindir: başka üyenin hesabına bağlı numarada ad verme düğmesi çıkmaz.
+- SQL henüz Supabase'te koşturulmadı. Yeni veri toplama seçenekleri: `denetim/ZIYARETCI-TANIMA-ONERI-3112.md`.

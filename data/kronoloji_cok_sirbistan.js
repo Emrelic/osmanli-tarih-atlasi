@@ -84,12 +84,6 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"Despotluğun topraklarında kurulan Osmanlı idaresi yeniden düzenlendi: Braniçeva vilâyeti büyük ölçüde genişletilerek Semendire sancağına dönüştürüldü. Bu sancak 1521'de Belgrad'ın fethine kadar Osmanlı'nın Macar sınırındaki başlıca uç birimi oldu; merkez sonra Belgrad'a taşındı.",
   kaynak:"TDV `semendire`: '871'de (1467) Braniçeva vilâyeti büyük ölçüde genişletilip adı Semendire sancağı olarak değiştirildi.' · TDV `sirbistan`: 1521'de Belgrad sancağın merkezi yapıldı." },
 
-{ kimlik:"m-013283","toprak":true,  t:"1718-07-21", b:"Pasarofça Antlaşması — Belgrad ve Kuzey Sırbistan Avusturya'ya bırakıldı", tur:"toprak-kayip",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-diplomasi"],
-  yer_id:"Belgrad", devlet:"sirbistan-eyaleti",
-  d:"Pasarofça barışıyla Sırbistan'ın kuzey yarısı Belgrad'la birlikte Habsburg idaresine geçti ve yirmi bir yıl sürecek bir Avusturya dönemi başladı. Osmanlı buna karşılık yeni sınırın gerisinde, Niş'te 1723'e kadar süren büyük bir tahkimat inşa etti; bölge 1739 Belgrad Antlaşması'yla geri alınacaktır.",
-  ic_not_d:"Aynı antlaşma çekirdekte (olaylar_ek5.js) Osmanlı gözüyle duruyor; bu madde sirbistan-eyaleti künyesinin 1717 ile 1739 maddeleri arasındaki halkayı tamamlıyor.",
-  kaynak:"TDV `sirbistan`: 'Pasarofça Antlaşması (1718) sırasında Sırbistan'ın kuzey yarısı Avusturya'nın eline geçti ve bu tarihten 1723'e kadar Osmanlı Devleti Niş'te … büyük bir kale yaptı.'" },
 
 { kimlik:"m-014419","toprak":false,  t:"1801-12-15", b:"Dayılar Belgrad valisi Hacı Mustafa Paşa'yı öldürüp paşalığı ele geçirdi", tur:"kriz",
   onem:4, dunya:1, kapsam:"ic", etiket:["kriz","isyan","konu-siyasi","konu-askeri"],

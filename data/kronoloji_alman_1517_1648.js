@@ -84,7 +84,7 @@ window.KRONOLOJI_ALMAN_1517_1648 = [
 
 { kimlik:"m-033887","toprak":false,  odak_yer:["Viyana"], t:"1632-04-13", devlet:"habsburg", b:"Wallenstein'ın imparatorluk ordusunun başına yeniden getirilmesi", tur:"siyaset", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["siyaset","savas","konu-siyasi"],
-  d:"Wallenstein, 1632'de imparatorluk ordusunun başkomutanlığına yeniden verildi; Deutsche Biographie bunun kesin biçimde 13 Nisan 1632'de olduğunu yazar.",
+  d:"Wallenstein, 1632'de imparatorluk ordusunun başkomutanlığına yeniden verildi; atama 13 Nisan 1632'de kesinleşti.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie, «Wallenstein, Albrecht von» (deutsche-biographie.de/118628755.html; NDB) — 'endgültig am 13. 4. 1632'",
   ic_not:"Gün yalnız bu kaynaktan okundu (NDB); 'endgültig' sözcüğü ön görüşmelere işaret eder, ön aşamaların günleri okunmadı." },
 

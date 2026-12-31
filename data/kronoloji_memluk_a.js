@@ -56,7 +56,7 @@ window.KRONOLOJI_MEMLUK_A = [
   ic_not:"Tek kaynak (Lane-Poole). Yıl 1221 bağlamdan (Pelagius'un Kahire yürüyüşü, 1221 Dimyat tahliyesi); aynı sayfada yıl rakamı OCR'da silik. Boşaltma günü atlasta 1221-08-29 (Kâmil-Haçlı barışı, sehir_tarihce/ortadogu kayıtları)." },
 
 // === B) KALAVUN ve HAÇLI KALINTILARI ile ANTLAŞMALAR (1281-1291) =============================
-{ taraflar: ["memluk"], kimlik:"m-038512","toprak":false,  t:"1281-07-16", b:"Kalavun Trablus Kontu ile on yıllık ateşkes yaptı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
+{ taraflar: ["memluk"], kimlik:"m-038512", odak_yer:["Trablusşam"],"toprak":false,  t:"1281-07-16", b:"Kalavun Trablus Kontu ile on yıllık ateşkes yaptı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["antlasma","hacli","memluk"],
   yer_id:"Trablusşam",
   d:"Sultan Kalavun, Sungur'un isyanını bastırıp ve II. Humus öncesi iç düzeni sağlayınca Haçlı kalıntılarıyla on yıllık ateşkesler imzaladı; bunların ilki 16 Temmuz 1281'de Trablus Kontu ile yapıldı. Antlaşmalar Haçlıların elinde kalan kıyı topraklarının Memlûk vergi ve ticaret düzenine bağlanmasını öngörüyordu.",
