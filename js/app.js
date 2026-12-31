@@ -18398,7 +18398,12 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
     if (_odakK.kutu) {
       var _obKutu = _odakK.kutu;
       var _obAnahtar = _odakK.anahtar;
-      if (_obAnahtar !== sonUcusKonumAnahtari) {
+      // KAMERA-AYNI-YER-0101: "aynı yer" son UÇUŞUN yeridir, kameranın şu anki yeri değil. Arada odak
+      // devlet görünümü ya da kullanıcı kamerayı götürdüyse (Madrid 1808 Avrupa ölçeğinde kalıyordu)
+      // yeniden uçulur; kamera hâlâ o karedeyse eskisi gibi oynamaz.
+      var _obYerinde = _obAnahtar === sonUcusKonumAnahtari && (!otoKonumAcik() ||
+        (_ekrandaMi(hedef, _haritaKutu(), true) && !!KAMERA_SON && Math.abs(harita.getZoom() - KAMERA_SON.zoom) < 0.35));
+      if (!_obYerinde) {
         sonUcusKonumAnahtari = _obAnahtar;
         // Aynı kamera yolunu (cameraForBounds → flyTo, essential kapısı)
         // kullanıyoruz — `kapsam_genis` dalıyla AYNI desen (yukarıda), iki
