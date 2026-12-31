@@ -39,3 +39,31 @@ aydin	1308-01-01#2	1308-01-01	#1 "Birgi merkezli kuruldu", #2 "Beyliği'nin kuru
 aydin	1308-01-01#3	1308-01-01	Metin İzmir'in Müslüman kesiminin 1308'de alındığını söylüyor; haritada İzmir Bizans	İzmir 1261-1329 Bizans, aydin 1329'da başlıyor	şüpheli	yerlesimler.js:171
 aydin	1317-01-01#1	1317-01-01	"İzmir'in yukarı kalesini aldı; liman kalesi Cenevizlilerde"; haritada İzmir Bizans, değişim görünmüyor	İzmir 1261-1329 Bizans (Ceneviz değil, yukarı kale ayrımı yok)	şüpheli	yerlesimler.js:171
 aydin	1329-01-01#2	1329-01-01	#1 "Umur Bey İzmir'i ele geçirdi" ile #2 "İzmir Liman Kalesi'nin fethi" aynı gün	Aynı alış iki kart	mükerrer	devletler.js:459
+aydin	1334-09-01#1	1334-09-01	Alaşehir Germiyan renginde	Alaşehir 1300-1391 bizans	eski koşu	data\yerlesimler.js:2031
+aydin	1335-01-01#1	1335-01-01	Kart "Alaşehir'i ele geçirdi" (toprak-kazanç); haritada Alaşehir Aydın değil	Alaşehir 1300-1391 bizans (ic_not çelişkiyi beyan ediyor; okur görmüyor)	hata	data\kronoloji_anadolu.js:1491 ; data\yerlesimler.js:2031
+aydin	1335-01-01#1	1335-01-01	Alaşehir Germiyan renginde	Alaşehir 1300-1391 bizans	eski koşu	data\yerlesimler.js:2031
+aydin	1344-10-28#1	1344-10-28	Aydın şehri çevresi beyaz, "Rodos Şövalyeleri" etiketli	Aydın 1308-1390 aydin	eski koşu	data\yerlesimler.js:177
+aydin	1344-10-28#1	1344-10-28	Başlık "İzmir'i aldı"; aynı günün öteki kartı yalnız Liman Kalesi (Aşağı Kale) der; aynı olay iki kart	devletler künye maddesi + kronoloji maddesi	mükerrer	data\devletler.js:460 ; data\kronoloji_anadolu.js:1509
+aydin	1344-10-28#2	1344-10-28	Yalnız liman kalesi alındığı halde İzmir peteğinin tamamı Rodos renginde	İzmir 1344-10-28 - 1402-12-01 rodos-sovalyeleri (yukarı kale ayrımı yok)	şüpheli	data\yerlesimler.js:171
+aydin	1344-10-28#2	1344-10-28	Aydın şehri çevresi "Rodos Şövalyeleri"	Aydın 1308-1390 aydin	eski koşu	data\yerlesimler.js:177
+aydin	1345-01-17#1	1345-01-17	Aydın şehri çevresi "Rodos Şövalyeleri"	Aydın 1308-1390 aydin	eski koşu	data\yerlesimler.js:177
+aydin	1348-03-01#1	1348-03-01	Aydın şehri çevresi "Rodos Şövalyeleri"	Aydın 1308-1390 aydin	eski koşu	data\yerlesimler.js:177
+aydin	1348-08-18#1	1348-08-18	Aydın şehri çevresi "Rodos Şövalyeleri"	Aydın 1308-1390 aydin	eski koşu	data\yerlesimler.js:177
+aydin	1353-04-01#1	1353-04-01	Aydın şehri çevresi "Rodos Şövalyeleri"	Aydın 1308-1390 aydin	eski koşu	data\yerlesimler.js:177
+aydin	1371-01-01#1	1371-01-01	Aydın şehri çevresi "Rodos Şövalyeleri"; Alaşehir Germiyan	Aydın aydin; Alaşehir bizans	eski koşu	data\yerlesimler.js:177 ; data\yerlesimler.js:2031
+aydin	1374-01-01#1	1374-01-01	Aydın şehri çevresi "Rodos Şövalyeleri"; Alaşehir Germiyan	Aydın aydin; Alaşehir bizans	eski koşu	data\yerlesimler.js:177 ; data\yerlesimler.js:2031
+aydin	1375-01-01#1	1375-01-01	Aydın şehri çevresi "Rodos Şövalyeleri"; Alaşehir Germiyan	Aydın aydin; Alaşehir bizans	eski koşu	data\yerlesimler.js:177 ; data\yerlesimler.js:2031
+aydin	1385-01-01#1	1385-01-01	Aydın şehri çevresi "Rodos Şövalyeleri"; Alaşehir Germiyan	Aydın aydin; Alaşehir bizans	eski koşu	data\yerlesimler.js:177 ; data\yerlesimler.js:2031
+aydin	1390-01-01#1	1390-01-01	Kuşadası Aydın renginde kalmış	Kuşadası 1390-1402 Osmanlı (d:)	eski koşu	data\yerlesimler.js:141
+aydin	1390-01-01#1	1390-01-01	Aynı ilk ilhak iki kart (#1 detaysız, #2 ayrıntılı)	devletler künye maddesi + kronoloji maddesi	mükerrer	data\devletler.js:461
+aydin	1390-01-01#2	1390-01-01	Kart "Tire çevresinin idaresi İsa Bey'e bırakıldı"; haritada Tire doğrudan Osmanlı	Tire 1390-1402 d: (doğrudan Osmanlı; tabi/vassal dönemi yok)	şüpheli	data\yerlesimler.js:2012
+aydin	1390-01-01#2	1390-01-01	Kuşadası Aydın renginde	Kuşadası 1390-1402 d:	eski koşu	data\yerlesimler.js:141
+aydin	1390-06-01#1	1390-06-01	"Tire İsa Bey'e bırakılan idari merkez" derken Tire doğrudan Osmanlı renginde	Tire 1390-1402 d:	şüpheli	data\kronoloji_anadolu.js:1575 ; data\yerlesimler.js:2012
+aydin	1390-06-01#1	1390-06-01	Kuşadası Aydın renginde	Kuşadası 1390-1402 d:	eski koşu	data\yerlesimler.js:141
+aydin	1402-07-28#1	1402-07-28	Aynı yeniden kuruluş iki kart (#1 detaysız, #2 ayrıntılı)	devletler künye maddesi + kronoloji maddesi	mükerrer	data\devletler.js:462
+aydin	1402-07-28#2	1402-07-28	Kart toprakların iade edildiğini söyler; Aydın şehri ve Söke Timurlu renginde	Aydın 1402-07-28 - 09-15 timurlu, aydin 09-15'te başlıyor (Ayasuluk/Tire ise 07-28'de aydin)	şüpheli	data\yerlesimler.js:177
+aydin	1405-01-01#1	1405-01-01	Kart "Alaşehir, Salihli, Nif'i ele geçirdi"; haritada Alaşehir Germiyan, Sart yöresi Saruhan	Alaşehir 1402-1429 germiyan; Sart 1402-08-17 - 1410 saruhan	hata	data\kronoloji_anadolu.js:1593 ; data\yerlesimler.js:2031 ; data\yerlesimler_ms1_1281_yeni.js:317
+aydin	1414-03-23#1	1414-03-23	İzmir ve çevresi hâlâ Aydın renginde	İzmir 1414-03-23'ten Osmanlı (d:)	eski koşu	data\yerlesimler.js:172
+aydin	1414-03-23#1	1414-03-23	Manisa-Sart-Akhisar yöresi etiketsiz krem renkte	Sart saruhan dilimi en geç 1413-07-05'te biter	eski koşu	data\yerlesimler_ms1_1281_yeni.js:317
+aydin	1424-01-01#1	1424-01-01	Tire Aydın renginde	Tire 1423-01-01'den Osmanlı (d:)	eski koşu	data\yerlesimler.js:2012
+aydin	1426-01-01#1	1426-01-01	Aynı kesin ilhak iki kart (#1 detaysız, #2 ayrıntılı)	devletler künye maddesi + kronoloji maddesi	mükerrer	data\devletler.js:463
