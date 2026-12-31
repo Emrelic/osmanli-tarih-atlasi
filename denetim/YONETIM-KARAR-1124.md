@@ -79,6 +79,8 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   onu yalnız site sahibi "visitor location headers" ayarını açarsa ekler, `supabase.co` için ayar bizde değildir.
   Ölçüm: `supabase/olcum_sehir_basligi.sql` (Emre bir kez çalıştırır). Başlık gelmiyorsa bu dal yayına alınmaz, yoksa
   hiç toplanamayan bir veri için herkese yeniden izin sorulur.
-- Başlık gelmezse yollar: (a) Supabase içinde yerel IP-şehir tablosu, yalnız Türkiye satırları: IP dışarı gitmez; tablonun boyutu,
+- **ÖLÇÜLDÜ (31 Aralık 2026, Mac'ten anon çağrı; işlevi Emre kurdu): `cf-ipcity` GELMİYOR.** Gelenler: `cf-ipcountry` (TR),
+  `cf-connecting-ip`, `x-forwarded-for`, `sb-forwarded-for`. Yani bu dal bugünkü hâliyle şehri hep boş yazar; yayına alınmaz.
+- Başlık gelmediği için yollar: (a) Supabase içinde yerel IP-şehir tablosu, yalnız Türkiye satırları: IP dışarı gitmez; tablonun boyutu,
   lisansı ve isabeti ölçülmedi, ayda bir elle yenilenir. (b) Emre'nin Cloudflare hesabında küçük bir Worker: kolay, ama
   ziyaretçinin tarayıcısı ayrıca Cloudflare'e bağlanır; Emre'nin açık onayı gerekir. (c) ipinfo gibi hizmete IP göndermek: YAPILMAZ.
