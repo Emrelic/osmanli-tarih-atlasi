@@ -4300,7 +4300,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-POSTIT-KASA-3112-6: bu altı notun verisi için `denetle` KOŞTURULMADI (kapı bekletiliyor, bellek çekimde); KASA kapısında ölçülecek.
 
 ## DUZELT-KAFKAS-HABSBURG-3112 (31 Aralık 2026, dal duzelt-kafkas-habsburg-3112)
-- [ ] B-KAFKAS-3112-1 (EMRE KARARI): Çerkez kıyısı (Soçi, Tuapse, Maykop, Abin) 1475-1484. TDV cerkezler: 1475/1480’de Osmanlı himayesi, 1484’te II. Bayezid Kırım hanına verdi. Harita 1475’ten Kırım gösterir (Emre kararı D, 13.09.2026). Öneri: 1475-06-06→1484-01-01 doğrudan Osmanlı’ya gevşek tâbi, sonra Kırım. Varsayılan: değiştirilmedi.
+- [x] B-KAFKAS-3112-1 KAPANDI (Emre 31.12.2026: TDV ne diyorsa o; 13.09.2026 karar D geçersiz, dal duzelt-kirim-cerkez-3112): Soçi ve Tuapse 6 Haziran 1475'ten, Maykop ve Abin 1480'den Osmanlı himayesi; dördü 1484'ten 1774'e hukuken Kırım, 1774'ten 1829'a Osmanlı hakkı. Anapa 1479'a dek Ceneviz, sonra 1829'a dek doğrudan Osmanlı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
 - [ ] B-KAFKAS-3112-2 (kaynak gerekir): Abhazya prensliğinin başlangıcı ve toprağı (m-024635 Britannica’ya dayanır; KAS kitabı 410 verdi, okunmadı) · Kabartay 1557/1589 «himaye» nitelemesi (ikinci bağımsız kaynak) · Kuba 1735 (TDV «Kuba» 403, okunmadı) · Nahçıvan 26 Mayıs 1827 (tek dayanak yerel dizin) · Eçmiyadzin’in 1827’de alınış günü · Lori’yi Mayıs-Ekim 1918’de kimin tuttuğu · Sohum 1771-1774 günleri.
 - [ ] B-KAFKAS-3112-3 (kaynak gerekir): Avusturya Alçak Ülkeleri’nin 1794’te şehir şehir Fransız işgaline geçiş günleri (Brüksel, Gent, Mons, Namur…); arandı, akademik gün bulunamadı. Harita 1 Ekim 1795’e dek işgalsiz.
 - [ ] B-KAFKAS-3112-4 (motor/nokta listesi): Ozurgeti (Guria) ve Radkersburg yerleşim noktaları; Salyan Sultanlığı künyesi ve boyası (Salyan, Mahmudâbâd 1747-1759 hâlâ Afşar).
@@ -4327,3 +4327,10 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-LISTELER-3112-8 (kaynak gerekir): Meksika'da Querétaro, Morelia, Guanajuato, San Luis Potosí, Aguascalientes, Toluca, Orizaba, Cuernavaca atlasta yok; Guadalajara'nın geri alınış günü akademik kaynakta BULUNAMADI.
 - [ ] B-LISTELER-3112-9: ikiz m-013115 / m-038872 (Rákóczi) ve 130 silme önerisi ayrı işte.
 - [ ] B-LISTELER-3112-10: çeviri kuyruğu denetim/CEVIRI-KUYRUK-LISTELER-3112.json (çeviri yapılmadı; günü taşınan maddelerin çeviri anahtarı eski günde). data/kaynakca.js de eski başlıkları taşır, yeniden üretilmeli.
+### Çerkez kıyısı TDV'ye göre düzeltildi (31.12.2026, KIRIM-CERKEZ-3112)
+
+- [ ] B-KIRIM-CERKEZ-3112-1 (okunmadı): TDV 31.12.2026'da 11 sayfada 403 verdi (cerkezler, kirim, kefe, anapa, taman, azak, kabartay, mengli-giray…). TDV «Kırım», «Kefe», «Anapa», «Mehmed II» depodaki önbellekten okundu. «Çerkezler»in 1480 ve 1484 cümleleri yalnız özet olarak elde (20.12.2026 okuması); bire bir cümle alınacak. «Azak», «Taman», «Mengli Giray» okunmadı.
+- [ ] B-KIRIM-CERKEZ-3112-2 (kaynak gerekir): Kopa (Slavyansk-na-Kubani) atlasta yok; TDV «Mehmed II» 1479'da Anapa ve Matrega ile birlikte alındığını yazar. Koordinatı akademik kaynakla teyit edilip nokta eklenecek.
+- [ ] B-KIRIM-CERKEZ-3112-3: Temrük 1515'ten başlar (kale). TDV «Çerkezler» Temrük'ü Ceneviz kolonileri arasında sayar; Osmanlı öncesi yerleşimin dönemi araştırılmadı. İnci 2019 (Öztürk 2000, s. 108): kale XVI. yüzyılın ilk çeyreğinde yapıldı.
+- [ ] B-KIRIM-CERKEZ-3112-4: 1484 için ikinci bağımsız kaynak bulunamadı (DergiPark arandı; A. İnci, Kafkasya Çalışmaları 5/9, 2019 okundu, 1480 ve 1484'ü anmaz). BA, HH, nr. 1022 görülmedi.
+- [ ] B-KIRIM-CERKEZ-3112-5: çeviri kuyruğu denetim/CEVIRI-KUYRUK-KIRIM-3112.json (çeviri yapılmadı; m-010003, m-200009, m-200010'un çeviri anahtarı eski yerinde). Silinen m-010010'un sayfası ve paketler yayın adımında tazelenir. Tam denetle koşulmadı.

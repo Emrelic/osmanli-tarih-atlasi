@@ -2963,3 +2963,9 @@ ADB 6 «Ernst»: 26 Ağustos 1485 · Sächsische Biografie (Thieme 2004): 9 Kas�
 
 ## Ç-AMASYA-1393 — Amasya'nın Osmanlı'ya katılışı (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Bayezid I»: 1393 · TDV «Amasya»: 1398 · Zachariadou, OTAM 30 (2011): Bayezid-Burhâneddin çatışması 1391, 1392 ya da 1393. Koordinatör kararı: mevcut 1393 kalır. AÇIK.
+
+## Ç-ANAPA-1479 — Anapa kalesi 1479'dan sonra Osmanlı'nın mı, Kırım'ın mı (31 Aralık 2026, KIRIM-CERKEZ-3112)
+TDV «Mehmed II» (İnalcık): 1479 donanması Anapa'yı «zaptetti» · TDV «Çerkezler» (Bilge): koloniler Osmanlı idaresine alındı, kıyı üç asır Osmanlı hâkimiyetinde kaldı · TDV «Anapa» (Fedakar): Kırım'ın himayeye girmesinden sonra Anapa'nın bulunduğu Kuzey Kafkasya kesimi «Kırım hanlarının nüfuz alanı» oldu. Seçilen: kale doğrudan Osmanlı (Emre 13.10.2026 kararıyla da uyumlu), çevre 1484'ten Kırım'a tâbi. AÇIK.
+
+## Ç-CERKEZ-FIILI — Çerkez yurdunda Osmanlı-Kırım hâkimiyetinin fiilî ölçüsü (31 Aralık 2026, KIRIM-CERKEZ-3112)
+TDV «Çerkezler»: 1480 himaye, 1484 Kırım'a verilme, kıyı üç asır Osmanlı hâkimiyetinde · A. İnci, Kafkasya Çalışmaları 5/9 (2019), Öztürk 2000 s. 101'e dayanarak: Osmanlı'nın alanı «fiiliyatta Taman ve Azak çevresiyle sınırlıydı», Taman ötesindeki Çerkezler darülharp sayılırdı. Bu, TDV'nin «gerçekte ise serbest» sözüyle bağdaşır; bağ haritada gevşek himaye (içi Çerkez ya da Kırım rengi) olarak çizilir. Emre kararı: TDV esas. KAPANDI.
