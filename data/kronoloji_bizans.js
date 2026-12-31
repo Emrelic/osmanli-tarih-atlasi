@@ -166,7 +166,7 @@ window.KRONOLOJI_BIZANS = [
   d:"Osman Gazi, Bursa'yı doğrudan hücumla almak yerine çevresine kaleler yaptırarak yıllarca sürecek bir ablukaya aldı. Bizans'ın Bitinya şehirlerini kaybetme biçimi budur: hızlı bir fetih değil, yardım gelmeyen şehirlerin yavaş yavaş tükenmesi.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-008151","toprak":false,  t:"1328-01-01", b:"III. Andronikos tahta çıktı — iç savaş sona erdi", tur:"hukumdar",
+{ "gun": "Mayıs 1328", kimlik:"m-008151","toprak":false,  t:"1328-01-01", b:"III. Andronikos tahta çıktı — iç savaş sona erdi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Torun dedesini tahttan indirerek başkente girdi. Yeni imparator Anadolu'yu kurtarmayı denedi ama elinde kalan kuvvet bunun için çoktan yetersizdi.",
@@ -217,7 +217,7 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"T. V. Kushch, «The Tunic of Christ and the Crown Jewels: Relics in the Byzantine Diplomacy of the Fourteenth Century», Science Journal of Volgograd State University. History 26/6 (2021), 161–170, doi:10.15688/jvolsu4.2021.6.14 — «In August 1343, the Senate of Venice gave credit of 30,000 gold ducats to the Empress» ; el-kitabi",
   ic_not_t:"eski tarih 1345-01-01 yalnız güvensiz kaynakta (el-kitabi). Hakemli kaynak yalnız ay verir: Ağustos 1343 ⇒ ay düzeyi YYYY-01-01 + beyan (CLAUDE.md: «1343-08» yazılmaz). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014). Aynı gün (1345-01-01) Makedonya'daki bizans→sırp yerleşim uçları BAŞKA olaydır (Duşan fetihleri) — kaydırılmadı." },
 
-{ kimlik:"m-008372","toprak":true,  t:"1346-01-01", b:"Stefan Dušan 'Sırpların ve Rumların imparatoru' ilan edildi", tur:"toprak-kayip",
+{ "gun": "Nisan 1346", kimlik:"m-008372","toprak":true,  t:"1346-01-01", b:"Stefan Dušan 'Sırpların ve Rumların imparatoru' ilan edildi", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Üsküp",
   d:"Sırp kralı, Bizans'ın Makedonya ve Epir topraklarını alarak imparator unvanını üstlendi. Balkanlar'da Bizans'ın yerini almaya aday yeni bir güç doğmuştu; ancak Dušan'ın 1355'teki ani ölümü bu devleti dağıtacaktı.",
@@ -290,7 +290,7 @@ window.KRONOLOJI_BIZANS = [
   d:"Trakya'nın kuzeyindeki en önemli şehir alınarak Balkan içlerine giden yol açıldı. Bizans'ın Avrupa'daki toprakları başkentin çevresindeki dar bir şeride indi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1363'te Edirne ve Filibe'yi zaptettikten sonra Edirne'yi başşehir yapmak suretiyle» ; el-kitabi" },
 
-{ kimlik:"m-008621","toprak":true,  t:"1366-01-01", b:"Savoy'lu Amadeo Gelibolu'yu geri aldı — tek Batı yardımı", tur:"toprak-kazanc",
+{ "gun": "Ağustos 1366", kimlik:"m-008621","toprak":true,  t:"1366-01-01", b:"Savoy'lu Amadeo Gelibolu'yu geri aldı — tek Batı yardımı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   yer_id:"Gelibolu",
   d:"İmparatorun kuzeni olan Savoy kontu küçük bir haçlı filosuyla gelip Gelibolu'yu geri aldı ve Bulgarların elindeki imparatoru kurtardı. Bizans'ın Batı'dan gerçekten aldığı tek somut askerî yardım budur; kale 1376'da yeniden Osmanlılara verilecekti.",
@@ -393,7 +393,7 @@ window.KRONOLOJI_BIZANS = [
   d:"Bizans'ı kurtarmak için toplanan Avrupa ordusu Tuna kıyısında imha edildi. Batı'nın Bizans'ı askerî olarak kurtarabileceği fikri bu bozgunla birlikte fiilen sona erdi ve başkent yalnız kaldı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «25 Eylül 1396'da Niğbolu'da yapılan savaşta Yıldırım Bayezid'in kumandasındaki Türkler karşısında» ; el-kitabi" },
 
-{ kimlik:"m-009037","toprak":false,  t:"1399-01-01", b:"II. Manuel yardım aramak için Batı'ya gitti", tur:"diplomasi",
+{ "gun": "1399 yılı sonu", kimlik:"m-009037","toprak":false,  t:"1399-01-01", b:"II. Manuel yardım aramak için Batı'ya gitti", tur:"diplomasi",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
   yer_id:"İstanbul",
   d:"İmparator Venedik, Paris ve Londra'yı dolaşarak üç yıl boyunca yardım aradı; bir Bizans imparatorunun İngiltere'ye gitmesi ilk ve son kez oldu. Nazik karşılamalar dışında somut bir sonuç alınamadı.",
@@ -500,7 +500,7 @@ window.KRONOLOJI_BIZANS = [
   d:"İmparator, patrik ve yedi yüz kişilik heyet, Batı yardımının şartı olan kilise birliğini görüşmek üzere yola çıktı. Heyetin içinde Bizans'ın son büyük bilginleri vardı ve İtalya'da bıraktıkları etki Rönesans'ı besleyecekti.",
   kaynak:"Encyclopaedia Britannica, «John VIII Palaeologus» https://www.britannica.com/biography/John-VIII-Palaeologus — «In 1437 he went to Italy» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1437-11-27; güvenilir kaynağın tarihi: 1437; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-009541","toprak":false,  t:"1438-01-01", b:"Plethon ve Bessarion İtalya'da — Bizans bilgisinin Batı'ya geçişi", tur:"kurulus",
+{ "gun": "Mart 1438", kimlik:"m-009541","toprak":false,  t:"1438-01-01", b:"Plethon ve Bessarion İtalya'da — Bizans bilgisinin Batı'ya geçişi", tur:"kurulus",
   onem:3, dunya:4, kapsam:"dis", etiket:["kultur","konu-siyasi","konu-kultur"],
   yer_id:"Floransa",
   d:"Birlik görüşmeleri için giden heyetteki Georgios Gemistos Plethon, Floransa'da Platon üzerine verdiği derslerle Medici çevresini derinden etkiledi ve Platon Akademisi'nin kurulmasına yol açtı. Bizans siyasî olarak biterken, taşıdığı Yunan mirası İtalyan Rönesansı'na aktarıldı — imparatorluğun dünya tarihine en kalıcı katkısı bu aktarımdır.",

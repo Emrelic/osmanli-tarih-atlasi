@@ -1,0 +1,451 @@
+no	kimlik	dosya	alan	eski	yeni	karar	neden	borc
+M2	m-030478	data/devletler.js	gun		Aralık 1961	uygula	Ay b metninde	
+M4	m-031526	data/devletler.js	gun		Mart-Nisan 1991	uygula	Kayıttaki Larousse alıntısı	
+M7	m-025146	data/devletler.js	b	Veriden devralınan bitiş tarihi	Arvanid (Arnavut-ili) Sancağı'nın sonu (tarih kesin değil)	uygula	İç not başlık doğal cümle oldu	
+M9	m-007668	data/kronoloji_sinir_komsu.js	d	TDV'ye göre şehirde 110 yıl sürecek	Şehirde 110 yıl sürecek	uygula	İç dil çıkarıldı; atıf kaynakta	
+M9	m-007668	data/kronoloji_sinir_komsu.js	d	 Gün bilinmiyor; madde yıl hassasiyetindedir.		uygula	İç dil çıkarıldı; atıf kaynakta	
+M10	m-007706	data/olaylar_ok104.js	d	 (TDV Kruya: 'Avlonya, Draç ve Kruya'yı yeniden aldı'). Yalnız yılı biliniyor.	.	uygula	İç not çıkarıldı, alıntı kaynağa taşındı. B42: d geri alışı Charles'ın ölümünden sonraya açıkça koymuyor	
+M10	m-007706	data/olaylar_ok104.js	kaynak	kruya	kruya — TDV Kruya: 'Avlonya, Draç ve Kruya'yı yeniden aldı'	uygula	İç not çıkarıldı, alıntı kaynağa taşındı. B42: d geri alışı Charles'ın ölümünden sonraya açıkça koymuyor	
+M11	m-007919	data/olaylar_p0049.js	d	TDV'nin Bizans maddesine göre birlik 1303'te	Birlik 1303'te	uygula	Atıf kaynakta (bizans)	
+M12	m-007923	data/olaylar_ek5.js	d	Aydınoğulları tehdidi karşısında	Türk akınları tehdidi karşısında	uygula	Beylik henüz kurulmamıştı (kardeş kayıt 1308)	
+M13	m-007927	data/olaylar_ok104.js	d	 (Europange: 'The kingdom of Albania was re-established in 1304, when Philip of Taranto was able to restore the Angevin regime in Durazzo')		uygula	İngilizce alıntı ve iç not çıkarıldı; atıf kaynakta	
+M13	m-007927	data/olaylar_ok104.js	d	 Yalnız yılı biliniyor.		uygula	İngilizce alıntı ve iç not çıkarıldı; atıf kaynakta	
+M14	m-007960	data/olaylar_ek16.js	d	TDV'nin Aydınoğulları maddesine göre Mübârizüddin	Mübârizüddin	uygula	Atıf kaynakta (aydinogullari)	
+M14	m-007960	data/olaylar_ek16.js	d	hâkim oldu; Sonraki	hâkim oldu; sonraki	uygula	Atıf kaynakta (aydinogullari)	
+M15	m-949002	data/kronoloji_sinir_beylik3012.js	d	Kaynak yılı vermez; tarih, 1316'da başlayan altı yıllık valiliğin sonudur.	Satışın yılı kesin değildir; Asan'ın 1316'da başlayan valiliği altı yıl sürmüştü.	uygula	İç dil doğal cümleye çevrildi	
+M15	m-949002	data/kronoloji_sinir_beylik3012.js	ic_not		Kaynak (Miller) yılı vermez; tarih altı yıllık valiliğin sonu alınarak yazıldı.	uygula	İç dil doğal cümleye çevrildi	
+M16	m-008151	data/kronoloji_bizans.js	gun		Mayıs 1328	uygula	Kayıttaki Britannica alıntısı	
+M17	m-008180	data/kronoloji_sinir_komsu.js	d	TDV iki şehir için de yalnız yılı verir, olayı Velbujd Savaşı'nın ardına koyar. Madde yıl hassasiyetindedir; 1 Ocak tarihi birkaç ay erken olabilir.	Köprülü'nün alınışı 28 Temmuz 1330'daki Velbujd Savaşı'nın ardından gerçekleşti.	uygula	İç not çıkarıldı	
+M17	m-008180	data/kronoloji_sinir_komsu.js	ic_not		TDV iki şehir için yalnız yıl verir; t 1 Ocak, savaştan önceye düşer.	uygula	İç not çıkarıldı	
+M18	m-008223	data/kronoloji_sinir_komsu.js	b	 (geçiş yılı yaklaşık)		uygula	İç dil doğal cümle; uyarı ic_not	
+M18	m-008223	data/kronoloji_sinir_komsu.js	d	Manastır'ın Sırp'a geçtiği yıl kaynaklarda doğrulanamadı; 14. yüzyıl ilk yarısında Duşan fetihlerinden sonra Sırbistan'a katıldığı bilinir. 1334 yaklaşık değerdir.	Manastır'ın Sırp yönetimine geçtiği yıl kesin değildir; şehir 14. yüzyılın ilk yarısında, Duşan'ın fetihlerinin ardından Sırbistan'a katıldı.	uygula	İç dil doğal cümle; uyarı ic_not	
+M18	m-008223	data/kronoloji_sinir_komsu.js	ic_not		Manastır için 1334 yaklaşık değerdir; geçiş yılı kaynakta doğrulanamadı.	uygula	İç dil doğal cümle; uyarı ic_not	
+M19	m-008363	data/kronoloji_sinir_komsu.js	d	Madde yıl hassasiyetindedir (bir tıb kaydı Avlonya için 1340 der).	Avlonya için 1340 yılını veren bir kayıt da vardır.	uygula	İç dil çıkarıldı	
+M19	m-008363	data/kronoloji_sinir_komsu.js	ic_not		1340 kaydı TIB kaynaklıdır; yıl hassasiyeti.	uygula	İç dil çıkarıldı	
+M20	m-008372	data/kronoloji_bizans.js	gun		Nisan 1346	uygula	Kayıttaki Britannica alıntısı (taç giyme)	
+M21	m-008482	data/kronoloji_sinir_once1281_geriye.js	d	 Haritada bu kıyı 1329 yazından, Pelekanon Savaşı’nın ardından beri Osmanlı gösterilir.		uygula	Harita notu; 1329 bilgisi ic_not içinde zaten var	
+M22	m-008621	data/kronoloji_bizans.js	gun		Ağustos 1366	uygula	Kayıttaki TDV alıntısı	
+M23	m-009037	data/kronoloji_bizans.js	gun		1399 yılı sonu	uygula	Kayıttaki TDV alıntısı	
+M24	m-009100	data/kronoloji_sinir_once1281_geriye.js	b	Kadıköy: Osmanlı hâkimiyeti sona erdi — «1352’de Venedikliler’e yenilen Ceneviz donanmasına yardım amacıyla Kadıköy ve Üsküdar’a…»	Kadıköy'de Osmanlı hâkimiyeti sona erdi	uygula	Başlık alıntısı ve iç not temizlendi; cümle kaynaktaki alıntıdan	
+M24	m-009100	data/kronoloji_sinir_once1281_geriye.js	d	Kadıköy yerleşiminin Osmanlı doğrudan dönemi sınırı; gün/yıl hassasiyeti kaynaktaki gibidir.	Kadıköy ve çevresindeki Osmanlı denetimi 1402 Ankara bozgununa kadar sürdü.	uygula	Başlık alıntısı ve iç not temizlendi; cümle kaynaktaki alıntıdan	
+M25	m-009541	data/kronoloji_bizans.js	gun		Mart 1438	uygula	Kayıttaki kaynak cümlesi (heyetin Ferrara varışı)	
+M27	m-009706	data/kronoloji_sinir_ortadogu.js	d	Kaynak yalnız ayı verir; gün, hicrî ayın ilk günüdür. 31 Ağustos 1452 kronik geleneğidir ve ayrı maddededir.	Kronik geleneği ise tamamlanma günü olarak 31 Ağustos 1452'yi verir.	uygula	İç not çıkarıldı, uyarı ic_not	
+M27	m-009706	data/kronoloji_sinir_ortadogu.js	ic_not		Kitâbe yalnız ayı verir; gün hicrî ayın ilk günüdür.	uygula	İç not çıkarıldı, uyarı ic_not	
+M28	m-009728	data/kronoloji_sinir_once1281_geriye.js	b	Kadıköy: Osmanlı Devleti hâkimiyetine girdi — «29 Mayıs 1453»	Kadıköy Osmanlı Devleti'nin hâkimiyetine girdi	uygula	Başlık alıntısı ve iç not temizlendi	
+M28	m-009728	data/kronoloji_sinir_once1281_geriye.js	d	Kadıköy yerleşiminin Osmanlı doğrudan dönemi sınırı; gün/yıl hassasiyeti kaynaktaki gibidir.	Kadıköy'de Osmanlı dönemi İstanbul'un fethedildiği günden başlatılır.	uygula	Başlık alıntısı ve iç not temizlendi	
+M28	m-009728	data/kronoloji_sinir_once1281_geriye.js	ic_not		BEYANLI YAKLAŞIKLIK: Kadıköy için ayrı gün yok; İstanbul fetih günü alındı.	uygula	Başlık alıntısı ve iç not temizlendi	
+M31	m-018869	data/kronoloji_sinir_halef_1923_2000.js	d	Atlas rakip hükûmetlerde fiilî sona baktığı için şehirler bu günde Bosna-Hersek'e geçer. Bu olayda ilgili yerleşimler: Orašje, Posušje, Vitez, Çapljina (Čapljina).	Böylece Orašje, Posušje, Vitez ve Čapljina Federasyon yönetimine geçti.	uygula	İç dil doğal cümle; yer adları korundu	
+M31	m-018869	data/kronoloji_sinir_halef_1923_2000.js	ic_not	16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: LAB turunda okunmuş kaynak yok + OHR "Agreed Measures" (15 Ağustos 1996) belgesi: HVO'nun kontrolündeki idari düzenlemeler 31 Ağustos 1996'dan itibaren sona erecek (okundu). Teyit edilen olay: planlanan fesih günü (31 Ağustos 1996); fiili tüm kurumların kapanışı kademeli (OHR bülteni, uygulama takvimi) - okunmadı. [k2: OHR Arşivi, "Agreed Measures, Geneva 15/8/96": "Effective August 31, 1996 ... the Administrative Arrangements in the territory of the Federation under HVO control will cease to exist", https://www.ohr.int/ohr_archive/agreed-measures-geneva-15896/]	16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: LAB turunda okunmuş kaynak yok + OHR "Agreed Measures" (15 Ağustos 1996) belgesi: HVO'nun kontrolündeki idari düzenlemeler 31 Ağustos 1996'dan itibaren sona erecek (okundu). Teyit edilen olay: planlanan fesih günü (31 Ağustos 1996); fiili tüm kurumların kapanışı kademeli (OHR bülteni, uygulama takvimi) - okunmadı. [k2: OHR Arşivi, "Agreed Measures, Geneva 15/8/96": "Effective August 31, 1996 ... the Administrative Arrangements in the territory of the Federation under HVO control will cease to exist", https://www.ohr.int/ohr_archive/agreed-measures-geneva-15896/] · Rakip hükûmetlerde fiilî son esas alınır (KARARLAR gece-106 (3)).	uygula	İç dil doğal cümle; yer adları korundu	
+M33	m-009805	data/kronoloji_balkan.js	d	TDV, heretik Bosna Kilisesi mensuplarının sonraki fetihte toplu hâlde Osmanlı safına geçtiğine dair bir kayıt bulunmadığını özellikle belirtir.	Heretik Bosna Kilisesi mensuplarının sonraki fetihte toplu hâlde Osmanlı safına geçtiğini gösteren bir kayda ise rastlanmaz.	uygula	Atıf kaynakta	
+M34	m-009004	data/kronoloji_sinir_once1281_geriye.js	b	Preslav: ikinci bulgar imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)	Preslav'da İkinci Bulgar İmparatorluğu hâkimiyeti sona erdi	uygula	İç dil ve harf hatası düzeltildi	
+M34	m-009004	data/kronoloji_sinir_once1281_geriye.js	d	Preslav bu tarihte el değiştirdi: İkinci Bulgar İmparatorluğu → sahibi kaynakta belirsiz.	İkinci Bulgar İmparatorluğu'nun Preslav'daki hâkimiyeti bu tarihte sona erdi.	uygula	İç dil ve harf hatası düzeltildi	
+M34	m-009004	data/kronoloji_sinir_once1281_geriye.js	ic_not		Devralan yönetim kaynakta belirsiz (bkz. kaynak: boşluk beyanı).	uygula	İç dil ve harf hatası düzeltildi	
+M39	m-016921	data/kronoloji_sinir_komsu.js	d	 Yeni hattın koordinatı elde olmadığı için haritada çizgi olarak gösterilmez.		uygula	Harita iç notu	
+M40	m-017083	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Bulgarlar	Bulgarlar	uygula	Atıf kaynakta	
+M41	m-017092	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Ekim başında	Ekim başında	uygula	Atıf kaynakta	
+M42	m-017096	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Alman	Alman	uygula	Atıf kaynakta	
+M43	m-017257	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Bolşevik hükümeti	Bolşevik hükümeti	uygula	Atıflar kaynakta	
+M43	m-017257	data/kronoloji_cok_1dunya_A.js	d	mütareke yaptı. Doğu Cephesi makalesine göre mütareke 17 Aralık'ta	mütareke yaptı; mütareke 17 Aralık'ta	uygula	Atıflar kaynakta	
+M44	m-017511	data/kronoloji_sinir_komsu.js	d	 Tarih yalnız yıl düzeyindedir: antlaşmanın yürürlük günü okunabilir bir akademik kaynakta bulunamadı.		uygula	İç not ic_not'a	
+M44	m-017511	data/kronoloji_sinir_komsu.js	ic_not		Tarih yıl düzeyinde: antlaşmanın yürürlük günü okunabilir akademik kaynakta bulunamadı.	uygula	İç not ic_not'a	
+M45	m-018131	data/kronoloji_sinir_halef_1923_2000.js	d	 Eylül sonundaki fiilî devir günü bu kaynaklarda doğrulanmadı.		uygula	İç not ic_not'a	
+M45	m-018131	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Eylül sonundaki fiilî devir günü bu kaynaklarda doğrulanmadı.	uygula	İç not ic_not'a	
+M46	m-943240	data/kronoloji_sinir_halef_1923_2000.js	d	 Atlasta egemenlik antlaşmanın imza gününden işlenir.		uygula	İç not ic_not'a	
+M46	m-943240	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Egemenlik antlaşmanın imza gününden işlenir.	uygula	İç not ic_not'a	
+M47	m-018525	data/kronoloji_sinir_halef_1923_2000.js	b	Bulgaristan Krallik'ten Halk Cumhuriyeti'ne gecti: Buyuk Millet Meclisi cumhuriyeti ilan etti (Eski Zagra, Silistre, Kircaali, Petric)	Bulgaristan Krallık'tan Halk Cumhuriyeti'ne geçti: Büyük Millet Meclisi cumhuriyeti ilan etti (Eski Zağra, Silistre, Kırcaali, Petriç)	uygula	Türkçe karakterler	
+M47	m-018525	data/kronoloji_sinir_halef_1923_2000.js	d	8 Eylul 1946 referandumunda monarsi kaldirilmasi ~%95 oyla onaylandi; 15 Eylul 1946'da Ulusal Meclis cumhuriyeti ilan etti, Simeon II ulkeden ayrildi. Butun Bulgar topraklari yeni Halk Cumhuriyeti'ne gecti.	8 Eylül 1946 referandumunda monarşinin kaldırılması yaklaşık %95 oyla onaylandı; 15 Eylül 1946'da Ulusal Meclis cumhuriyeti ilan etti, II. Simeon ülkeden ayrıldı. Bütün Bulgar toprakları yeni Halk Cumhuriyeti'ne geçti.	uygula	Türkçe karakterler	
+M47	m-018525	data/kronoloji_sinir_halef_1923_2000.js	gun	15 Eylul 1946	15 Eylül 1946	atla	gun icin kaynak cumlesi gorulmedi	
+M48	m-016165	data/kronoloji_sinir_once1281_geriye.js	b	Preslav: bulgaristan prensliği hâkimiyeti başladı (öncesi kaynakta belirsiz)	Preslav Bulgaristan Prensliği'nin yönetimine girdi	uygula	İç dil ve harf hatası	
+M48	m-016165	data/kronoloji_sinir_once1281_geriye.js	d	Preslav bu tarihte el değiştirdi: sahibi kaynakta belirsiz → Bulgaristan Prensliği.	Preslav bu tarihte Bulgaristan Prensliği'nin yönetimine girdi.	uygula	İç dil ve harf hatası	
+M48	m-016165	data/kronoloji_sinir_once1281_geriye.js	ic_not		Önceki yönetim kaynakta belirsiz.	uygula	İç dil ve harf hatası	
+M50	m-016202	data/kronoloji_sinir_komsu.js	d	 Tarih yalnız yıl düzeyindedir; ay metindedir, gün bilinmiyor.		uygula	İç not çıkarıldı; ay aralığı metinde	
+M50	m-016202	data/kronoloji_sinir_komsu.js	gun		Ağustos-Eylül 1880	uygula	İç not çıkarıldı; ay aralığı metinde	
+M50	m-016202	data/kronoloji_sinir_komsu.js	ic_not		Nota değişiminin günü bilinmiyor; t yıl düzeyinde.	uygula	İç not çıkarıldı; ay aralığı metinde	
+M51	m-028261	data/devletler.js	gun		Ağustos 1886	uygula	Ay b metninde	
+M54	m-013217	data/kronoloji_cok_romanya.js	d	TDV'ye göre şikâyette	Şikâyette	uygula	Atıf kaynakta	
+M55	m-015428	data/kronoloji_cok_romanya.js	d	TDV'ye göre esasen	esasen	uygula	Atıf kaynakta	
+M56	m-024146	data/devletler.js	gun		Aralık 1384	uygula	Ay b metninde	
+M58	m-024459	data/devletler.js	gun		Temmuz 1429	uygula	Ay b metninde	
+M59	m-028730	data/devletler.js	gun		Ekim 1906	uygula	Ay b metninde	
+M60	m-024037	data/devletler.js	gun		9 Mayıs 1364	atla	gun icin kaynak cumlesi gorulmedi	
+M61	m-025695	data/devletler.js	gun		15 Kasım 1646	atla	gun icin kaynak cumlesi gorulmedi	
+M63	m-024656	data/devletler.js	gun		22 Mayıs 1466	atla	gun icin kaynak cumlesi gorulmedi	
+M64	m-018841	data/kronoloji_sinir_halef_1923_2000.js	d	 (ICTY Kordić ve Čerkez, Prlić ve diğerleri kararlarında doğrulanır)		uygula	Kaynak notu ve liste dili çıkarıldı; atıf kaynakta	
+M64	m-018841	data/kronoloji_sinir_halef_1923_2000.js	d	Yerler: Čapljina, Posušje, Vitez, Orašje. Bu olayda ilgili yerleşimler: Orašje, Posušje, Vitez, Çapljina (Čapljina).	Topluluk Čapljina, Posušje, Vitez ve Orašje'yi de kapsıyordu.	uygula	Kaynak notu ve liste dili çıkarıldı; atıf kaynakta	
+M68	m-010847	data/kronoloji_balkan.js	d	TDV'nin tasvir ettiği yönetim biçimi ('idareciler mahallî işlere fazlaca müdahale etmediler', 'Cetinje vladikası tedricen en yüksek otorite hâline geldi') tam bu dönemden itibaren gelişti.	İdarecilerin mahallî işlere pek karışmadığı, Çetine vladikasının zamanla en yüksek otorite hâline geldiği yönetim biçimi bu dönemden itibaren gelişti.	uygula	Atıf kaynağa taşındı	
+M68	m-010847	data/kronoloji_balkan.js	kaynak	 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]	 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · TDV İslâm Ansiklopedisi, «Karadağ»	uygula	Atıf kaynağa taşındı	
+M69	m-015643	data/kronoloji_balkan.js	d	Gün kaynaklar arasında tartışmalı (28 Nisan-1 Mayıs ya da 11-13 Mayıs); mevcut gömülü veri korundu.	Savaşın günü tartışmalıdır (28 Nisan-1 Mayıs ya da 11-13 Mayıs).	uygula	İç not çıkarıldı	
+M70	m-015760	data/kronoloji_balkan.js	d	 TDV bu hükümdarı 'II. Nikola' diye anıyor; yerel veri ve akademik konsensüs 'I. Nikola' der — Karadağ'da bu isimde ikinci bir hükümdar hiç olmadı, TDV'nin adlandırma tutarsızlığı not edilir, düzeltilmeden bırakılmadı.		uygula	İç not ic_not'a	
+M70	m-015760	data/kronoloji_balkan.js	ic_not		TDV `karadag` bu hükümdarı 'II. Nikola' diye anar; akademik kullanım 'I. Nikola'dır.	uygula	İç not ic_not'a	
+M72	m-016171	data/kronoloji_balkan.js	d	; TDV bu süreci 1912'ye kadar süren bir dizi olarak tarif ediyor.	; bu süreç 1912'ye kadar sürdü.	uygula	Atıf kaynakta	
+M73	m-016747	data/kronoloji_sinir_avrupa_orta.js	d	Gün TDV'ye göredir (7 Ekim); ilan beyannamesi 5 Ekim tarihli, 6 Ekim'de yayımlandı (5-6 Ekim olarak da verilir) — kaynak: TDV İslâm Ansiklopedisi, 'Bosna-Hersek' (7 Ekim 1908'de resmen A-M toprağı ilân edildi).	Bosna-Hersek 7 Ekim 1908'de resmen Avusturya-Macaristan toprağı ilan edildi; ilan beyannamesi 5 Ekim tarihliydi ve 6 Ekim'de yayımlandı. Bu yüzden ilhak 5 ya da 6 Ekim olarak da tarihlenir.	uygula	Kaynak notu okur cümlesine çevrildi; atıf kaynakta	
+M74	m-016909	data/kronoloji_sinir_avrupa_orta.js	d	 (gün bulunamadı)		uygula	İç not	
+M75	m-016934	data/kronoloji_sinir_avrupa_orta.js	d	Gün ikincil yayına dayanır (30 Ekim eski takvim).	Anlaşmanın eski takvime göre tarihi 30 Ekim'dir.	uygula	İç not çıkarıldı	
+M75	m-016934	data/kronoloji_sinir_avrupa_orta.js	ic_not		Gün ikincil yayına dayanır.	uygula	İç not çıkarıldı	
+M76	m-017101	data/kronoloji_cok_1dunya_A.js	d	 (Teslim gününü kaynaklar farklı veriyor: aynı makalede 16 ve 25 Ocak, zaman çizelgesinde 23 Ocak — bu yüzden gün yazılmadı.)		uygula	İç not ic_not'a	
+M76	m-017101	data/kronoloji_cok_1dunya_A.js	ic_not		Teslim günü kaynaklarda farklı: aynı makalede 16 ve 25 Ocak, zaman çizelgesinde 23 Ocak; gün yazılmadı.	uygula	İç not ic_not'a	
+M77	m-940114	data/kronoloji_sinir_balkan2_3012.js	d	Bir başka çalışma Karadağ birliklerinin 30 Ekim'de şehre girdiğini yazar.	Karadağ birliklerinin 30 Ekim'de şehre girdiği de aktarılır.	uygula	Kaynak karşılaştırma dili sadeleşti	
+M78	m-017409	data/kronoloji_sinir_avrupa_orta.js	d	Karadağ Bilimler Akademisi'nin sözlüğüne göre Sancak bugün de	Sancak bugün de	uygula	Atıf kaynakta (CANU)	
+M79	m-024398	data/devletler.js	gun		Ekim 1416	uygula	Kayıttaki TDV alıntısı	
+M80	m-029689	data/devletler.js	b	girişçıkış	giriş-çıkış	uygula	Yazım	
+M81	m-954006	data/olaylar_ek20.js	d	1391 dolayındaki listede ayakta kalan eski baronluklar arasında artık yoktur.	1391 dolayında düzenlenen bir listede, ayakta kalan eski baronluklar arasında Damala artık yer almaz.	uygula	Belirsiz ifade açıklandı	
+M82	m-032549	data/kronoloji_cok_roma_r5_mora.js	d	TDV'ye göre 1423'e kadar Osmanlılar ile Bizans arasında barış dönemi yaşandı.	Osmanlılar ile Bizans arasındaki barış dönemi 1423'e kadar sürdü.	uygula	Atıf kaynakta	
+M83	m-024531	data/devletler.js	gun		Aralık 1446	uygula	Ay b metninde	
+M84	m-029792	data/devletler.js	b	 (OZAK bitişi için kesin gün bulunamadı)		uygula	İç not ic_not'a	
+M84	m-029792	data/devletler.js	ic_not		OZAK bitişi için kesin gün bulunamadı.	uygula	İç not ic_not'a	
+M85	m-008028	data/kronoloji_rodos_sovalyeleri.js	d	bir devlet'e	bir devlete	uygula	Yazım	
+M86	m-008036	data/olaylar_ek16.js	d	TDV'nin İstanköy maddesine göre Saint Jean	Saint Jean	uygula	Atıf kaynakta (istankoy)	
+M87	m-010087	data/kronoloji_rodos_sovalyeleri.js	b	Saint Nicholas burcuna yapılan büyük hücumun kırılması	Yahudi mahallesi kesimine yapılan büyük hücumun kırılması	uygula	Başlık d ile aynı olayı anlatmalı	
+M88	m-010784	data/kronoloji_rodos_sovalyeleri.js	d	 Bu madde, tarikatın dosyasında bir 'sonrası' kaydıdır.		uygula	İç not	
+M90	m-015753	data/kronoloji_cok_romanya.js	d	Sultan Abdülmecid Cuza'yı	Babıâli Cuza'yı	uygula	Hükümdar adı 1862 öncesi ölümle çelişiyor; ad yazılmadan bırakıldı	
+M92	m-200199	data/olaylar_ok109.js	d	Haritada Erdel yerleşimlerinde bu günden itibaren Romen işgal taraması görünür; hukuken devir	Erdel yerleşimleri bu günden itibaren Romen işgali altındaydı; hukuken devir	uygula	Harita dili çıkarıldı	
+M93	m-017493	data/kronoloji_sinir_avrupa_orta.js	d	 Polonya'nın bölgeyi devraldığı gün kaynakta bulunamadı; tarih ikincil kaynağa dayanır.		uygula	İç not ic_not'a	
+M93	m-017493	data/kronoloji_sinir_avrupa_orta.js	ic_not		Polonya'nın bölgeyi devraldığı gün bulunamadı; tarih ikincil kaynağa dayanır.	uygula	İç not ic_not'a	
+M97	m-018114	data/kronoloji_sinir_halef_1923_2000.js	d	 Çernovitz'e özgü ayrıntı bu kaynaklarda yoktu.		uygula	İç not	
+M98	m-018188	data/kronoloji_sinir_halef_1923_2000.js	d	 Gün ikincil kaynaktan (Rotaru 2000/Trigg 2017 aktarımı); CIUS yalnız 'Temmuz 1941' der.		uygula	İç not ic_not'a	
+M98	m-018188	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Gün ikincil kaynaktan (Rotaru 2000 / Trigg 2017 aktarımı); CIUS yalnız 'Temmuz 1941' der.	uygula	İç not ic_not'a	
+M99	m-018193	data/kronoloji_sinir_halef_1923_2000.js	d	izledi ve 26 Temmuz'a kadar bütün bölge	izledi; Temmuz sonunda bütün bölge	uygula	Akkirman 28 Temmuz ile iç çelişki giderildi	
+M100	m-018316	data/kronoloji_sinir_halef_1923_2000.js	d	(Kişinev, Bender, Orhei?)	(Kişinev, Bender ve büyük olasılıkla Orhei)	uygula	İç dil doğal cümle	
+M100	m-018316	data/kronoloji_sinir_halef_1923_2000.js	d	Bălți (26 Mart), Soroca (Mart sonu), Hotin (Nisan 1944) günleri şehir bazında ZAYIF kaynaklıdır.	Bălți (26 Mart), Soroca (Mart sonu) ve Hotin (Nisan 1944) için verilen tarihler kesin değildir.	uygula	İç dil doğal cümle	
+M100	m-018316	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Bălți, Soroca, Hotin günleri şehir bazında zayıf kaynaklı.	uygula	İç dil doğal cümle	
+M101	m-018351	data/kronoloji_sinir_halef_1923_2000.js	d	Ağustos sonu: şehir günleri bulunamadı.	Ağustos sonunda alındı; kesin günleri bilinmiyor.	uygula	İç not	
+M102	m-018347	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Akkirman için Kili'nin tarihleri esas alındı (yaklaşık bilgi).	Akkirman için verilen tarih yaklaşıktır.	uygula	İç dil	
+M102	m-018347	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		Akkirman için Kili'nin tarihleri esas alındı.	uygula	İç dil	
+M103	m-018547	data/kronoloji_sinir_halef_1923_2000.js	b	Romanya Krali Mihail tahttan feragat etti, Romanya Halk Cumhuriyeti ilan edildi (Temesvar, Varad, Kostence, Suceava)	Romanya Kralı Mihail tahttan feragat etti, Romanya Halk Cumhuriyeti ilan edildi (Temeşvar, Varad, Köstence, Suçava)	uygula	Türkçe karakterler; şehir listesi doğal cümle olduğu için korundu	
+M103	m-018547	data/kronoloji_sinir_halef_1923_2000.js	d	Komunist hukumet baskisiyla Kral I. Mihail 30 Aralik 1947'de feragat etti ve ayni gun Romanya Halk Cumhuriyeti ilan edildi. Butun Romanya topraklari yeni rejime gecti.	Komünist hükümetin baskısıyla Kral I. Mihail 30 Aralık 1947'de feragat etti ve aynı gün Romanya Halk Cumhuriyeti ilan edildi. Bütün Romanya toprakları yeni rejime geçti.	uygula	Türkçe karakterler; şehir listesi doğal cümle olduğu için korundu	
+M103	m-018547	data/kronoloji_sinir_halef_1923_2000.js	gun	30 Aralik 1947	30 Aralık 1947	atla	gun icin kaynak cumlesi gorulmedi	
+M104	m-008381	data/olaylar_ek5.js	d	 (TDV: 1346-1475)		uygula	Atıf yerine doğal cümle	
+M104	m-008381	data/olaylar_ek5.js	d	mülkiyetine girdi.	mülkiyetine girdi; bu durum 1475'e kadar sürdü.	uygula	Atıf yerine doğal cümle	
+M105	m-010000	data/olaylar_ek5.js	d	TDV'ye göre ada	Ada	uygula	Atıf kaynakta (sisam)	
+M108	m-016947	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre bu olay	Bu olay	uygula	Atıf kaynakta	
+M109	m-017091	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre taarruzlar	Taarruzlar	uygula	Atıf kaynakta	
+M110	m-940113	data/kronoloji_sinir_balkan2_3012.js	d	 Kaynak şehre giriş gününü ayrıca yazmaz.		uygula	İç not ic_not'a	
+M110	m-940113	data/kronoloji_sinir_balkan2_3012.js	ic_not		Kaynak şehre giriş gününü ayrıca yazmaz.	uygula	İç not ic_not'a	
+M111	m-200195	data/olaylar_ok109.js	d	Haritada Orta Banat'ın yerleşimlerinde bu günden itibaren Sırp işgal taraması görünür; hukuken	Orta Banat'ın yerleşimleri bu günden itibaren Sırp işgali altındaydı; hukuken	uygula	Harita dili çıkarıldı	
+M111	m-200195	data/olaylar_ok109.js	d	Bu bir bölge günüdür, köy ve kasabalarda birkaç gün fark olabilir.	Tarih bölgenin bütünü içindir; köy ve kasabalarda birkaç gün fark olabilir.	uygula	Harita dili çıkarıldı	
+M112	m-008528	data/kronoloji_balkan.js	d	 TDV'nin karadag maddesi bu süreci XI. yüzyıldan (Zeta adının doğuşu, 1077 krallık, 1189 Sırp hâkimiyeti ve 'Crna Gora' adının ilk kullanımı) başlatıyor ama Balšić hanedanının kendisi hakkında ayrıntı vermiyor; hanedanın kuruluşu standart akademik kaynağa dayanıyor.		uygula	İç not ic_not'a; atıflar kaynakta	
+M112	m-008528	data/kronoloji_balkan.js	ic_not		TDV `karadag` Balšić hanedanı hakkında ayrıntı vermez; hanedanın kuruluşu Fine (1994)'e dayanır.	uygula	İç not ic_not'a; atıflar kaynakta	
+M113	m-028891	data/devletler.js	gun		1915 güz sonu	uygula	Kayıttaki Fundić cümlesi	
+M114	m-008735	data/kronoloji_sinir_komsu.js	d	Berat ve Hımara'nın bu yıllardaki akıbeti kendi kaynağında tarihlenemedi; bu yüzden onlar için bağlı oldukları merkez Avlonya'nın tarihi esas alındı (yaklaşık bilgi)	Berat ve Hımara'nın bu yıllarda tam ne zaman el değiştirdiği bilinmiyor; bağlı oldukları merkez Avlonya ile birlikte hareket ettikleri varsayılır	uygula	İç dil doğal cümle	
+M114	m-008735	data/kronoloji_sinir_komsu.js	d	ama yılı kaynakla bulunamadı. Tarih için yalnız yıl biliniyor.	ama yılı bilinmiyor.	uygula	İç dil doğal cümle	
+M114	m-008735	data/kronoloji_sinir_komsu.js	ic_not		ABİ MERKEZ: Avlonya — Berat ve Hımara için Avlonya'nın tarihi esas alındı (beyanlı yaklaşıklık).	uygula	İç dil doğal cümle	
+M115	m-014513	data/kronoloji_sirbistan.js	d	TDV maddesi şehirdeki Müslüman halka yönelik büyük bir katliama girişildiğini belirtiyor.	Şehirdeki Müslüman halka karşı büyük bir katliama girişildi.	uygula	Atıf kaynakta	
+M120	m-016143	data/kronoloji_cok_sirbistan.js	d	TDV'nin aktardığı İngiliz konsolos raporuna göre	bir İngiliz konsolos raporuna göre	uygula	Atıf kaynakta (TDV nis)	
+M124	m-009092	data/kronoloji_sirbistan.js	d	başkent önce Belgrad oldu	başkent sonradan Belgrad oldu	uygula	Belgrad 1403-1404te Sırplara bırakıldı (kardeş kayıt); 1402 yanlış izlenimi giderildi	
+M126	m-009427	data/olaylar_ek5.js	d	Macar kralı Sigismund ile varisi Georg Brankoviç arasında	Macar kralı Sigismund ile Stefan'ın varisi Georg Brankoviç arasında	uygula	Belirsiz iyelik düzeltildi	
+M127	m-009788	data/kronoloji_cok_sirbistan.js	d	iki yıl sonra oğlu Lazar'ın ölümüyle	ardından oğlu Lazar'ın ölümüyle	uygula	Hatalı 'iki yıl' çıkarıldı	
+M129	m-017592	data/kronoloji_sinir_avrupa_orta.js	d	; sonucun resmî ilan günü bulunamadı.	.	uygula	İç not ic_not'a	
+M129	m-017592	data/kronoloji_sinir_avrupa_orta.js	ic_not		Plebisit sonucunun resmî ilan günü bulunamadı.	uygula	İç not ic_not'a	
+M133	m-018303	data/kronoloji_cok_1923_1945.js	d	krallığa son verdiğini ve federatif bir Yugoslavya kurulduğunu ilân etti.	federatif Yugoslavya'nın temelini attı; monarşi resmen 29 Kasım 1945'te kaldırıldı.	uygula	Öteki kayıtla çelişki giderildi	
+M133	m-018303	data/kronoloji_cok_1923_1945.js	ic_not		TDV 'Yugoslavya' 29 Kasım 1943'te krallığa son verildiğini yazar; resmî kaldırılış 29 Kasım 1945.	uygula	Öteki kayıtla çelişki giderildi	
+M135	m-018503	data/kronoloji_sinir_halef_1923_2000.js	d	Kurucu Meclis 29 Kasim 1945'te monarsiyi kaldirip Federal Halk Cumhuriyeti'ni ilan etti; alti cumhuriyetten (Sirbistan, Hirvatistan, Slovenya, Bosna-Hersek, Karadag, Makedonya) olusan federal yapi kuruldu.	Kurucu Meclis 29 Kasım 1945'te monarşiyi kaldırıp Federal Halk Cumhuriyeti'ni ilan etti; altı cumhuriyetten (Sırbistan, Hırvatistan, Slovenya, Bosna-Hersek, Karadağ, Makedonya) oluşan federal yapı kuruldu.	uygula	Türkçe karakterler; şehir listesi doğal cümle	
+M135	m-018503	data/kronoloji_sinir_halef_1923_2000.js	gun	29 Kasim 1945	29 Kasım 1945	atla	gun icin kaynak cumlesi gorulmedi	
+M136	m-018821	data/kronoloji_sinir_halef_1923_2000.js	d	araculuğundaki	aracılığındaki	uygula	Yazım ve dönem adı; liste doğal cümle	
+M136	m-018821	data/kronoloji_sinir_halef_1923_2000.js	d	Pula, Fiume,	Pula, Rijeka (Fiume),	uygula	Yazım ve dönem adı; liste doğal cümle	
+M138	m-031610	data/devletler.js	gun		Mart 1992	uygula	Kayıttaki referandum günü (1 Mart) ve kardeş kayıt (3 Mart)	
+M140	m-018851	data/kronoloji_sinir_halef_1923_2000.js	d	Subotica, Varadin, Becskerek	Subotica, Varadin, Zrenjanin (Becskerek)	uygula	1992de şehrin adı Zrenjanin	
+M142	m-014986	data/kronoloji_balkan.js	d	Lord Byron'ın bir yıl önce burada ölmüş olması	Lord Byron'ın daha önce burada ölmüş olması	uygula	Byron 1824'te öldü; 'bir yıl önce' çıkarıldı	
+M143	m-015201	data/kronoloji_balkan.js	d	TDV yıl olarak 1833 veriyor; standart akademik kaynaklar 18 Eylül 1834'ü veriyor — bir yıllık fark not edilir, akademik gün kullanıldı.	Taşınma yılı 1833 olarak da verilir.	uygula	İç dil; atıf kaynakta	
+M143	m-015201	data/kronoloji_balkan.js	ic_not		TDV yıl olarak 1833 verir; akademik gün 18 Eylül 1834 kullanıldı.	uygula	İç dil; atıf kaynakta	
+M144	m-016869	data/kronoloji_cok_yunanistan.js	d	Taşoz maddesi aynı gün Semadirek'in de işgal edildiğini söyler; Semadirek maddesi ise bu adanın işgalini 1 Kasım 1912'ye koyar.	Semadirek'in işgali kimi kaynakta aynı güne, kimi kaynakta 1 Kasım 1912'ye tarihlenir.	uygula	İç dil	
+M145	m-940101	data/kronoloji_sinir_balkan2_3012.js	d	Belediye tarihçesi günü 7 Kasım 1912 (Jülyen) olarak verir; Gregoryen karşılığı 20 Kasım'dır.	Jülyen takvimiyle 7 Kasım 1912 olan bu gün, Gregoryen takvimde 20 Kasım'dır.	uygula	Atıf kaynakta	
+M146	m-016922	data/kronoloji_sinir_komsu.js	d	 IBS 79'daki 'June 1912' ifadesi kronolojiyle çeliştiği için kullanılmadı.		uygula	İç not ic_not'a	
+M146	m-016922	data/kronoloji_sinir_komsu.js	ic_not		IBS 79'daki 'June 1912' ifadesi kronolojiyle çeliştiği için kullanılmadı.	uygula	İç not ic_not'a	
+M147	m-016923	data/kronoloji_sinir_komsu.js	d	 ve koordinatı elde yok		uygula	İç not	
+M148	m-940103	data/kronoloji_sinir_balkan2_3012.js	d	Şehre giriş günü okunan kaynaklarda yoktur.	Birliklerin şehre hangi gün girdiği bilinmiyor.	uygula	İç dil	
+M150	m-017510	data/kronoloji_sinir_turkiye.js	d	Temmuz 1920'de (gün bilinmiyor; tarih alanı yıl hassasiyetindedir) Yunan	Temmuz 1920'de Yunan	uygula	İç not; ay d metninde ve TDV alıntısında	
+M150	m-017510	data/kronoloji_sinir_turkiye.js	gun		Temmuz 1920	uygula	İç not; ay d metninde ve TDV alıntısında	
+M151	m-017617	data/kronoloji_sinir_komsu.js	d	Bu yüzden hat fiilî (D) sayıldı. Gün bilinmiyor.	Bu yüzden hat o dönemde yalnız fiilî bir sınırdı.	uygula	İç dil	
+M152	m-017748	data/olaylar_2s_1114_d5.js	d	; bu iki adın kendisi Lozan'ın 12. maddesinde sayılmaz.	.	uygula	İç not ic_not'a	
+M152	m-017748	data/olaylar_2s_1114_d5.js	ic_not	KASA bulgusu 193 · duzelt-leh-3112	KASA bulgusu 193 · duzelt-leh-3112 · Bozbaba ve Fornoz Lozan md. 12'de adıyla sayılmaz.	uygula	İç not ic_not'a	
+M154	m-018738	data/kronoloji_sinir_halef_1923_2000.js	d	Basbakan Papadopoulos Kral II. Konstantinos'un monarsisinin kaldirildigini ilan edip kendini Cumhurbaskani yapti; 29 Temmuz 1973 referandumuyla onaylandi, 1974 Aralik'ta ikinci referandum monarsiyi kesin reddetti. Bu devirde el değiştiren yerleşimler:	Başbakan Papadopoulos, Kral II. Konstantinos'un monarşisinin kaldırıldığını ilan edip kendini cumhurbaşkanı yaptı; karar 29 Temmuz 1973 referandumuyla onaylandı, Aralık 1974'teki ikinci referandum monarşiyi kesin olarak reddetti. Cumhuriyet yönetimi şu yerleşimleri de kapsıyordu:	uygula	Türkçe karakterler ve iç dil; yer adları korundu	
+M155	m-030048	data/devletler.js	gun		Ağustos 1949	uygula	Ay b metninde ve alıntıda (30 Ağustos)	
+M156	m-008835	data/kronoloji_balkan.js	d	yaşandı; TDV bunu tek cümleyle geçiyor ama Osmanlı'nın	yaşandı. Bu, Osmanlı'nın	uygula	Atıf kaynakta (TDV karadag)	
+M157	m-010254	data/kronoloji_balkan.js	d	Gün hassasiyetli tarih kitabın kendi kolofonundan gelir.	Basım günü kitabın kendisinde kayıtlıdır.	uygula	İç dil	
+M159	m-031881	data/devletler.js	b	AB ve ABD'since tanınmadı	AB ile ABD tarafından tanınmadı	uygula	Bozuk ek	
+M161	m-029262	data/devletler.js	gun		Eylül 1921	uygula	Kayıttaki VLE alıntısı	
+M163	m-026015	data/devletler.js	b	 (yıl; gün bulunamadı)		uygula	İç not ic_not'a	
+M163	m-026015	data/devletler.js	ic_not		Gün bulunamadı; yıl düzeyi.	uygula	İç not ic_not'a	
+M164	m-026324	data/devletler.js	gun		Kasım 1764	uygula	Ay b metninde	
+M165	m-024254	data/devletler.js	gun		11 Ocak 1397	atla	gun icin kaynak cumlesi gorulmedi	
+M167	m-026380	data/devletler.js	b	 (gün bulunamadı)		uygula	İç not ic_not'a	
+M167	m-026380	data/devletler.js	ic_not		Gün bulunamadı.	uygula	İç not ic_not'a	
+M168	m-025736	data/devletler.js	gun		25 Ekim 1651	atla	gun icin kaynak cumlesi gorulmedi	
+M169	m-025764	data/devletler.js	gun		Ekim 1658	uygula	Ay b metninde	
+M170	m-025887	data/devletler.js	gun		10 Ocak 1682 (eski takvimle 31 Aralık 1681)	atla	gun icin kaynak cumlesi gorulmedi	
+M170	m-025887	data/devletler.js	ic_not		NDB: 31.12.1681 (eski takvim); Gregoryen karşılığı 10 Ocak 1682.	uygula	1582 sonrası gün Gregoryene çevrildi	
+M172	m-026585	data/devletler.js	b	Son dük Peter von Biron	son dük Peter von Biron	uygula	Yazım	
+M174	m-011882	data/kronoloji_lehistan.js	gun		Ekim 1596	uygula	Kayıttaki VLE alıntısı; takvimi belirsiz olduğu için ay	
+M175	m-012099	data/kronoloji_lehistan.js	d	Rus tarihyazımının "Karışıklıklar Devri" dediği bu iki yıl,	Rus tarihyazımının "Karışıklıklar Devri" dediği dönemin bu evresi,	uygula	Dönem iki yıl değil; 'bu iki yıl' çıkarıldı	
+M178	m-012522	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	; Hetman devleti haritada Kiev	; Hetman devletinin yönetimi Kiev	uygula	Harita notu doğal cümle; yer adları korundu	
+M178	m-012522	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	için başlar (Lehistan Antlaşmayı uygulamadı, ratifikasyon Ocak 1650).	gibi yerleri kapsadı (Lehistan antlaşmayı uygulamadı; onay Ocak 1650'de geldi).	uygula	Harita notu doğal cümle; yer adları korundu	
+M181	m-012838	data/kronoloji_lehistan.js	gun		Mart 1684	uygula	Kayıttaki TDV alıntısı	
+M183	m-013055	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	şehir 22 Eylül 1699'da teslim edildi, harita Kamaniçe, Bar ve Meciboj'u o gün Lehistan'a geçirir.	şehir 22 Eylül 1699'da teslim edildi; Kamaniçe, Bar ve Meciboj o gün Lehistan'a geçmiş sayılır.	uygula	Harita notu çıkarıldı	
+M183	m-013055	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Boğdandaki	Boğdan'daki	uygula	Harita notu çıkarıldı	
+M186	m-029071	data/devletler.js	b	Celgava	Jelgava	uygula	Yazım; ay VLE alıntısında	
+M186	m-029071	data/devletler.js	gun		Ocak 1919	uygula	Yazım; ay VLE alıntısında	
+M187	m-017594	data/kronoloji_sinir_avrupa_orta.js	d	 (gün bulunamadı)		uygula	İç not ic_not'a	
+M187	m-017594	data/kronoloji_sinir_avrupa_orta.js	ic_not		Kasım 1923 Tallinn anlaşmasının günü bulunamadı.	uygula	İç not ic_not'a	
+M188	m-017640	data/kronoloji_sinir_avrupa_orta.js	d	Hakem kararının günü kaynaklarda 20 ve 21 Mart olarak farklı geçer.	Hakem kararı 20 ya da 21 Mart 1921 olarak tarihlenir.	uygula	Kaynak notu okur cümlesine çevrildi	
+M189	m-017272	data/olaylar_lab19_2s.js	d	Aynı tarihte yeni devlete katılan yerleşimler: Kaunas, Šiauliai.	Kaunas ve Šiauliai de aynı tarihte yeni devletin parçası sayıldı.	uygula	Liste dili; yer adları korundu	
+M190	m-029110	data/devletler.js	b	 (Senn 1966)		uygula	Atıf kaynağa taşındı	
+M190	m-029110	data/devletler.js	kaynak	arandı)	arandı) · atıf: Senn 1966 (okunmadı)	uygula	Atıf kaynağa taşındı	
+M192	m-008602	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	için de Litvanya idaresi bu tarihten itibaren kabul edilmiştir.	Litvanya idaresinin de bu tarihte başladığı kabul edilir.	uygula	İç dil doğal cümle	
+M192	m-008602	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	doğu Podolya (Vinnitsa (Vinnytsia), Braslav) 	doğu Podolya'da (Vinnitsa (Vinnytsia), Braslav) 	uygula	İç dil doğal cümle	
+M194	m-025275	data/devletler.js	b	Büyük Üstat Philipp Schall von Bell	Philipp Schall von Bell	uygula	Şüpheli unvan çıkarıldı	
+M199	m-009203	data/kronoloji_sinir_avrupa_orta.js	d	Ugra, VLE'ye göre 16. yüzyıla kadar	Ugra, 16. yüzyıla kadar	uygula	Atıf kaynakta (VLE)	
+M200	m-009701	data/kronoloji_sinir_zincir_1281sonra_1024.js	d	dış işlerinde Moskova'ya tâbi oldu.	dış işlerinde Moskova'ya tâbi oldu. Kuruluş yılı kimi kaynaklarda 1445, kimilerinde 1452-1456 arası olarak verilir.	uygula	Tarih belirsizliği kayıttaki TDV alıntısından	
+M201	m-024787	data/devletler.js	b	şehir savaşmadan teslim olacak	şehir ardından savaşmadan teslim oldu	uygula	Kip tutarsızlığı	
+M204	m-024017	data/devletler.js	b	, damadı Dmitri Donskoy'dan Vladimir büyük knezliği unvanını aldı	 Vladimir büyük knezliği unvanını aldı	uygula	Kaynakta olmayan ve şüpheli ayrıntı çıkarıldı	
+M205	m-024135	data/devletler.js	b	Semyon'lar Moskova'nın teslimini sağladı	oğulları Moskova'nın teslim olmasını sağladı	uygula	Bozuk ifade	
+M206	m-024212	data/devletler.js	b	; kaynaklarda Nijni Novgorod'un ilhakı bu yıl veya 1393 olarak anılır	; Nijni Novgorod'un ilhakı 1392 ya da 1393'e tarihlenir	uygula	Kaynak dili sadeleşti	
+M207	m-018197	data/olaylar_ek16.js	d	Estonya sivil idaresi 5 Aralık 1941'de, Belarus'un	Estonya'da sivil idare 5 Aralık 1941'de kuruldu; Belarus'un	uygula	Eksik yüklem	
+M208	m-017457	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Haritada devir, Riga gününde (18 Mart 1921) değil fiilî tarihte gösterilir.	Böylece bölge, Riga Antlaşması'ndan (18 Mart 1921) önce fiilen Polonya'ya geçmişti.	uygula	Harita notu çıkarıldı; atıf kaynağa	
+M208	m-017457	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (Britannica/EU)		uygula	Harita notu çıkarıldı; atıf kaynağa	
+M208	m-017457	data/kronoloji_sinir_lehistan_ukrayna_1028.js	kaynak	'Volodymyr-Volynskyi'	'Volodymyr-Volynskyi' · Britannica	uygula	Harita notu çıkarıldı; atıf kaynağa	
+M209	m-017575	data/kronoloji_sinir_avrupa_orta.js	d	; bu yüzden o kesim 29 Ekim 1923'te hâlâ açıktı.	; 29 Ekim 1923'te bu kesim hâlâ çözülmemişti.	uygula	Harita kaydı dili	
+M210	m-017604	data/kronoloji_sinir_avrupa_orta.js	d	; tahdit komisyonunun bitiş günü bulunamadı.	.	uygula	İç not ic_not'a	
+M210	m-017604	data/kronoloji_sinir_avrupa_orta.js	ic_not		Tahdit komisyonunun bitiş günü bulunamadı.	uygula	İç not ic_not'a	
+M213	m-039250	data/kronoloji_polonya.js	d	29 Eylül'de Almanya ile Sovyetler	Eylül sonunda Almanya ile Sovyetler	uygula	28/29 Eylül tartışmalı gün yazılmadı	
+M214	m-018075	data/kronoloji_sinir_once1281_geriye.js	b	Haliç: polonya cumhuriyeti (ıı. cumhuriyet) hâkimiyeti sona erdi (devralan kaynakta belirsiz)	Haliç'te Polonya Cumhuriyeti (II. Cumhuriyet) hâkimiyeti sona erdi	uygula	İç dil ve harf hatası	
+M214	m-018075	data/kronoloji_sinir_once1281_geriye.js	d	Haliç bu tarihte el değiştirdi: Polonya Cumhuriyeti (II. Cumhuriyet) → sahibi kaynakta belirsiz.	Polonya Cumhuriyeti'nin Haliç'teki hâkimiyeti bu tarihte sona erdi.	uygula	İç dil ve harf hatası	
+M214	m-018075	data/kronoloji_sinir_once1281_geriye.js	ic_not		Devralan yönetim kaynakta belirsiz (bkz. kaynak: boşluk beyanı).	uygula	İç dil ve harf hatası	
+M215	m-018076	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Hukuki katılım 26 Ekim 1939; atlas Polonya'nın fiilî son günü 6 Ekim'i alır.	Hukuki katılım 26 Ekim 1939'da gerçekleşti; 6 Ekim ise Polonya'nın fiilî son günüdür.	uygula	İç dil; üç tarihin farkı artık açık	
+M217	m-008241	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (yalnız yılı doğrulanabildi; günü doğrulanamadı)		uygula	İç not; gün alanı zaten yalnız yıl diyor	
+M218	m-010280	data/kronoloji_cok_lehistan.js	d	"Kral Jan Olbracht için soyluluk yok oldu" sözü	"Kral Jan Olbracht zamanında soylular kırıldı" sözü	uygula	Bozuk çeviri	
+M220	m-018804	data/kronoloji_sinir_halef_1923_2000.js	b	Gdansk, Poznan, Breslau	Gdańsk, Poznań, Wrocław (Breslau)	uygula	Dönem adı ve yazım	
+M221	m-011301	data/olaylar_p0044.js	d	, TDV'nin ifadesiyle 'ilerisi için çok önemli sonuçlar doğuracak bir hamle' yaptı;	 ilerisi için çok önemli sonuçlar doğuracak bir hamle yaptı;	uygula	Atıf kaynakta	
+M222	m-011326	data/olaylar_gezginler.js	d	Aziz Nikola (Arhangelsk) →	Aziz Nikola (bugünkü Arhangelsk yöresi) →	uygula	Arhangelsk 1557de henüz yoktu	
+M224	m-011409	data/olaylar_p0068.js	d	Bu bir ittifak ve kale meselesidir, toprak el değiştirmesi değildir.	Söz konusu olan bir ittifak ve kale kurulmasıydı; bölge el değiştirmiş değildi.	uygula	İç dil sadeleşti	
+M227	m-011887	data/olaylar_p0051.js	d	uzanacak 300 kilometrelik Belgorod savunma hattının	kurulacak Belgorod savunma hattının	uygula	Şüpheli uzunluk rakamı çıkarıldı	
+M229	m-011914	data/kronoloji_rusya.js	d	sona erdi; Zemski Sobor,	sona erdi; ardından Zemski Sobor,	uygula	Seçim ölüm gününden sonra	
+M230	m-012493	data/olaylar_gezginler.js	d	Nijnekolimsk → Dejnev Burnu → Anadır.	Nijnekolimsk → Doğu Burnu (sonradan Dejnev Burnu adını aldı) → Anadır.	uygula	Sonradan verilen ad belirtildi	
+M233	m-940602	data/kronoloji_sinir_iskandinavya.js	d	Reval'in düştüğü 1710 yazında	Reval'in düştüğü 1710 yılında	uygula	Reval Eylül'de teslim oldu	
+M235	m-013334	data/kronoloji_rusya.js	d	Nadir Şah'ın İran'ıyla	Nadir'in yönetimindeki İran'la	uygula	Nadir 1736'da şah oldu	
+M236	m-013335	data/olaylar_ek7.js	d	TDV İslâm Ansiklopedisi'nin Derbend maddesine göre bu işgal,	Bu işgal,	uygula	Atıf kaynakta (derbend--dagistan)	
+M238	m-013358	data/olaylar_2s_0920.js	d	Rus Çarlığı'nın Sibirya yoluna	Rusya'nın Sibirya yoluna	uygula	1721'den beri İmparatorluk	
+M241	m-013433	data/kronoloji_sinir_komsu.js	d	Nâdir'in Ruslara karşı yürüttüğü mücadele sonunda 1732'de Reşt Antlaşması imzalandı. TDV dagistan maddesine göre bu antlaşmayla Dağıstan'ın güneyi, Derbend ve Bakü İran'a geçti. TDV derbend--dagistan ise Derbend ile Bakü'nün iadesini 1735 Gence Antlaşması'na bağlıyor. Çelişki çözülmedi. Antlaşma Şubat 1732’de imzalandı (Iranica); günü bilinmiyor.	Nâdir'in Ruslara karşı yürüttüğü mücadele sonunda Şubat 1732'de Reşt Antlaşması imzalandı; günü bilinmiyor. Antlaşmayla Astarâbâd ve Mâzenderan İran'a geri verildi, Rus kuvvetleri Gîlân ile Talış'ı boşaltmayı üstlendi. Dağıstan'ın güneyi ile Derbend ve Bakü'nün İran'a geçişi kimi kaynaklarda bu antlaşmaya, kimilerinde 1735 Gence Antlaşması'na bağlanır.	uygula	iç not ve TDV atfı okurdan kaldırıldı; içerik kayıt kaynağındaki Iranica alıntısına dayanır	
+M241	m-013433	data/kronoloji_sinir_komsu.js	ic_not		TDV dagistan: Dağıstan'ın güneyi, Derbend ve Bakü Reşt ile İran'a geçti; TDV derbend--dagistan: iade 1735 Gence. Çelişki çözülmedi.	uygula	iç not ve TDV atfı okurdan kaldırıldı; içerik kayıt kaynağındaki Iranica alıntısına dayanır	
+M242	m-013463	data/olaylar_ek7.js	d	TDV İslâm Ansiklopedisi'nin Derbend maddesine göre bu geri çekilme Rusya'nın	Bu geri çekilme, Rusya'nın	uygula	kaynak atfı ve harita notu dili sadeleştirildi (TDV kaynak alanında var)	
+M242	m-013463	data/olaylar_ek7.js	d	bu yerlerin günü kesin bilinmez, yaklaşık olarak antlaşma günü kabul edilir.	bu yerlerin boşaltılma günü kesin bilinmiyor.	uygula	kaynak atfı ve harita notu dili sadeleştirildi (TDV kaynak alanında var)	
+M244	m-013667	data/kronoloji_rusya.js	b	Moskova Devlet Üniversitesi	Moskova Üniversitesi	uygula	1755 için 'Devlet' sıfatı anakronik	
+M249	m-014257	data/olaylar_ek16.js	d	 (24 Ekim 1795 tarihi de verilir)		uygula	çelişki notu ic_not'a	
+M249	m-014257	data/olaylar_ek16.js	ic_not		Katılım için 24 Ekim 1795 tarihi de verilir.	uygula	çelişki notu ic_not'a	
+M251	m-014285	data/kronoloji_sinir_komsu.js	d	 Gün (21 Mayıs) yalnız ru.wikipedia ipucundadır.		uygula	iç not ic_not'a	
+M251	m-014285	data/kronoloji_sinir_komsu.js	ic_not		Gün (21 Mayıs) yalnız ru.wikipedia ipucundadır.	uygula	iç not ic_not'a	
+M252	m-014289	data/kronoloji_sinir_komsu.js	d	savaşmadan önce Bakü'ye	savaşmadan, önce Bakü'ye	uygula	virgül	
+M255	m-014675	data/kronoloji_rusya.js	d	neredeyse boş ve büyük bölümü yanmış bir başkent karşıladı	neredeyse boş bir başkent karşıladı; şehrin büyük bölümü de yandı	uygula	yangının girişten önce olduğu izlenimi giderildi, yeni olgu yok	
+M256	m-014676	data/kronoloji_rusya.js	d	kozak baskınları	Kazak baskınları	uygula	yazım	
+M257	m-014687	data/olaylar_bk_zincir_1024.js	d	Katleyarevski	Kotlyarevski	uygula	yazım tutarlılığı	
+M258	m-014707	data/kronoloji_sinir_komsu.js	d	1804–1813 Rus-İran savaşının sonunda imzalanan Gülistan Antlaşması (md. II) ile İran Gence, Şeki, Şirvan, Bakü, Karabağ, Derbend, Kuba ve Talış hanlıklarını Rusya'ya bıraktı (TDV azerbaycan ve feth-ali-sah birlikte). Revan ve Nahçıvan hanlıkları İran'da kaldı. İmza günü 24 Ekim 1813'tür: Encyclopaedia Iranica 29 Şevval 1228 / 24 Ekim 1813 veriyor ve IBS 25'in 12 Ekim'ini (Hurewitz) ayrıca anıyor — 12 Ekim Jülyen karşılığıdır (onay 15 Eylül 1814, Tiflis). TDV feth-ali-sah 24 Kasım 1813 diyor; bu fark çözülmedi. Hattın koordinatı elde yok. Bu antlaşmayla Dağıstan (Tarki, Agrahan), Şirvan hanlığı (Şamahı) ve Karabağ hanlığı (Şuşa, Berde) Rusya'ya bırakıldı. Haritada 1804’ten beri Rus garnizonunda olan Gümrü de bu günden Rusya’dadır.	1804–1813 Rus-İran savaşının sonunda imzalanan Gülistan Antlaşması (md. II) ile İran Gence, Şeki, Şirvan, Bakü, Karabağ, Derbend, Kuba ve Talış hanlıklarını Rusya'ya bıraktı. Revan ve Nahçıvan hanlıkları İran'da kaldı. Antlaşma 24 Ekim 1813'te imzalandı (Jülyen takvimiyle 12 Ekim). Bu antlaşmayla Dağıstan (Tarki, Agrahan), Şirvan hanlığı (Şamahı) ve Karabağ hanlığı (Şuşa, Berde) Rusya'ya bırakıldı. 1804'ten beri Rus garnizonunda olan Gümrü de bu günden itibaren Rusya'dadır.	uygula	araştırma ve harita notları ic_not'a; atıflar kaynakta var	
+M258	m-014707	data/kronoloji_sinir_komsu.js	ic_not		Iranica 29 Şevval 1228 / 24 Ekim 1813 verir; IBS 25 12 Ekim'i (Hurewitz, Jülyen) ayrıca anar; onay 15 Eylül 1814, Tiflis. TDV feth-ali-sah 24 Kasım 1813 diyor, fark çözülmedi. Hattın koordinatı elde yok.	uygula	araştırma ve harita notları ic_not'a; atıflar kaynakta var	
+M259	m-014831	data/kronoloji_sinir_komsu.js	d	Kabala ve Ereş Şeki arazisinde aynı zinciri izler. Gün kaynakta yoktur, yıl hassasiyetindedir.	Hanlık arazisindeki Kabala ve Ereş de Rus idaresine geçti. İlhakın günü bilinmiyor.	uygula	iç dil, yer adları korundu	
+M262	m-014902	data/kronoloji_sinir_komsu.js	d	Lağıv Kasım 1822’dedir; gün bilinmiyor.	Hanlığın lağvı Kasım 1822'ye rastlar; günü bilinmiyor.	uygula	yazım	
+M263	m-015011	data/kronoloji_sinir_komsu.js	d	Culfa ve Ordubad aynı hanlık arazisinde işgale bağlıdır.	Hanlık arazisindeki Culfa ve Ordubad da işgal altına girdi.	uygula	iç dil	
+M264	m-015028	data/kronoloji_sinir_komsu.js	d	TDV ve IBS 10 Şubat 1828 veriyor; bu Rus (Jülyen) takvimidir, 19. yüzyılda +12 gün ile Gregoryen 22 Şubat 1828 eder.	Antlaşma 22 Şubat 1828'de imzalandı (Rus takvimiyle 10 Şubat).	uygula	takvim hesabı ic_not'a	
+M264	m-015028	data/kronoloji_sinir_komsu.js	ic_not		TDV ve IBS 10 Şubat 1828 verir (Jülyen); +12 gün ile Gregoryen 22 Şubat 1828.	uygula	takvim hesabı ic_not'a	
+M267	m-015489	data/olaylar_avmac_b_1029.js	d	 (bkz. 16 Ağustos 1849)		uygula	iç gönderme	
+M269	m-015567	data/kronoloji_cok_ingiltere.js	d	Britanya 1815'ten sonra bir Avrupa devletiyle girdiği tek doğrudan savaşa Osmanlı'nın müttefiki olarak girdi.	Bu, Britanya'nın 1815 ile 1914 arasında bir Avrupa devletiyle doğrudan yaptığı tek savaştı.	uygula	'tek savaş' ifadesi 1914'e kadar sınırlandı; Osmanlı müttefikliği başlıkta ve önceki cümlede var	
+M271	m-015801	data/kronoloji_orta_asya.js	d	Semireçen, Siriderya	Semireçye, Sirderya	uygula	yazım	
+M273	m-015940	data/kronoloji_sinir_komsu.js	d	 Tarih IBS'te tek yazılmıştır, Jülyen olabilir.		uygula	araştırma notu ic_not'a	
+M273	m-015940	data/kronoloji_sinir_komsu.js	ic_not		Tarih IBS'te tek yazılmıştır, Jülyen olabilir.	uygula	araştırma notu ic_not'a	
+M275	m-016142	data/kronoloji_balkan.js	d	bu tarih beş yüz yılı aşkın Osmanlı idaresinin şehirde sona erişini işaretler	bu tarih şehirde Osmanlı idaresinin sona erişini işaretler	uygula	yanlış süre ifadesi çıkarıldı	
+M277	m-039133	data/kronoloji_ortaasya_a.js	d	1882'de yeni kurulan Transhazar vilayetinin başkenti yapılan	yeni kurulmuş Transhazar vilayetinin 1882'de başkenti yapılan	uygula	1882 başkent olma yılı, kuruluş yılı değil (Curzon cümlesine uygun)	
+M278	m-016425	data/kronoloji_rusya.js	d	genç Tolstoy	Tolstoy	uygula	yanlış sıfat çıkarıldı	
+M280	m-016673	data/kronoloji_rusya.js	d	çariçenin muhafızlarınca	çarın muhafızlarınca	uygula	açık yanlış	
+M281	m-016801	data/kronoloji_rusya.js	b	Stolıpin suikastle öldürüldü	Stolıpin suikasta uğradı	uygula	14 Eylül vurulma günü; metin ölümü aynı güne bağlamıyor	
+M281	m-016801	data/kronoloji_rusya.js	d	bir devrimci ajan tarafından vurularak öldürüldü;	bir devrimci ajan tarafından vuruldu ve aldığı yara yüzünden öldü;	uygula	14 Eylül vurulma günü; metin ölümü aynı güne bağlamıyor	
+M282	m-016955	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Osmanlı-Alman	Osmanlı-Alman	uygula	atıf kaynakta var	
+M283	m-016991	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Almanların	Almanların	uygula	atıf kaynakta var	
+M284	m-017009	data/kronoloji_cok_1dunya_B.js	d	TDV'ye göre Kafkas	Kafkas	uygula	atıf kaynakta var	
+M285	m-017010	data/kronoloji_cok_1dunya_B.js	d	TDV'ye göre Osmanlı Devleti böylece	Osmanlı Devleti böylece	uygula	atıf kaynakta var	
+M286	m-017041	data/kronoloji_cok_1dunya_B.js	d	TDV'ye göre 112.000	112.000	uygula	atıf kaynakta var	
+M287	m-017067	data/kronoloji_sinir_asya.js	d	Protokol nehir içindeki hattın talveg mi orta hat mı olduğunu belirtmiyor; işaretleme de anılmıyor.	Protokol, nehir içinde sınırın talvegden mi orta çizgiden mi geçtiğini belirtmedi.	uygula	kaynak boşluğu dili sadeleştirildi	
+M287	m-017067	data/kronoloji_sinir_asya.js	ic_not		IBS 64 işaretleme de anmıyor.	uygula	kaynak boşluğu dili sadeleştirildi	
+M288	m-017070	data/kronoloji_sinir_polonya_1915.js	d	Kaynaklar yalnız ayı veriyor; tarih ay düzeyinde, gün belirtilmemiştir.	İşgalin günü bilinmiyor.	uygula	iç dil	
+M289	m-017076	data/kronoloji_sinir_polonya_1915.js	d	 Kaynak yalnız ayı veriyor.		uygula	iç dil; gun alanı belirsizliği taşıyor	
+M290	m-017077	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (yalnız ayı doğrulanabildi; günü doğrulanamadı)		uygula	iç dil; gun alanı belirsizliği taşıyor	
+M291	m-017106	data/kronoloji_cok_1dunya_B.js	d	TDV'ye göre Muş	Muş	uygula	atıf kaynakta var	
+M292	m-017133	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre üç ay	Üç ay	uygula	atıf kaynakta var	
+M294	m-017147	data/kronoloji_cok_1dunya_B.js	d	TDV'ye göre 18 Şubat	18 Şubat	uygula	araştırma dili sadeleştirildi	
+M294	m-017147	data/kronoloji_cok_1dunya_B.js	d	Aynı madde şehrin 1 Mayıs 1917'de "kesin olarak" kurtarıldığını da yazıyor; arada ikinci bir Rus işgali olduğu anlaşılıyor ama TDV onun başlangıç gününü vermiyor.	Şehrin 1 Mayıs 1917'de kesin olarak kurtarıldığı da bildirilir; bu, arada ikinci bir Rus işgali yaşandığını düşündürür, ancak bu işgalin başlangıç günü bilinmiyor.	uygula	araştırma dili sadeleştirildi	
+M295	m-039418	data/kronoloji_sinir_halef_1923_2000.js	d	; Human Rights Watch şehrin savaşılmadan alındığını yazar.	; şehir savaşılmadan alındı.	uygula	atıf kaynakta var	
+M296	m-017219	data/kronoloji_cok_1dunya_A.js	d	TDV'ye göre Kerenski hükümeti	Kerenski hükümeti	uygula	atıf kaynakta var	
+M297	m-017223	data/kronoloji_cok_1dunya_A.js	d	kaynağa göre İtilâf'ın	kimi tarihçilere göre İtilâf'ın	uygula	iç atıf dili	
+M299	m-017240	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Haritada Geçici Hükümet'e bağlı Rusya toprakları bu günle Sovyet Rusya'ya geçer (St. Petersburg, Moskova, Kazan, Minsk, Harkov, Hacıbey (Odessa), Saratov, Tallinn (Reval) ve öteki 237 yerleşim; tarih ülke düzeyindedir, yer yer fiilî denetimin kurulması aylar sürdü — yaklaşık bilgi).	Geçici Hükümet'e bağlı St. Petersburg, Moskova, Kazan, Minsk, Harkov, Hacıbey (Odessa), Saratov, Tallinn (Reval) ve öteki yerlerde Sovyet iktidarının fiilen kurulması yer yer aylar sürdü; burada verilen tarih ülke ölçeğinde yaklaşık bir tarihtir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M300	m-017241	data/kronoloji_cok_rusya.js	d	\"Ekim Devrimi\"	"Ekim Devrimi"	uygula	kaçış ters bölüleri	
+M301	m-017245	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M302	m-017258	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Haritada Akkirman, Bender, Bolgrad (Bolhrad), Bălți, Hotin, Kahul (Cahul), Kişinev (Chișinău), Orhei, Soroka (Soroca), İsmail bu günle Moldova Demokratik Cumhuriyeti'ne geçer.	Akkirman, Bender, Bolgrad (Bolhrad), Bălți, Hotin, Kahul (Cahul), Kişinev (Chișinău), Orhei, Soroka (Soroca) ve İsmail de bu günden itibaren yeni cumhuriyetin toprağı sayıldı.	uygula	harita notu	
+M303	m-017262	data/kronoloji_sinir_avrupa_orta.js	d	 Günler belge çevirisine dayanır.		uygula	kaynak notu ic_not'a	
+M303	m-017262	data/kronoloji_sinir_avrupa_orta.js	ic_not		Günler belge çevirisine dayanır (histdoc.net).	uygula	kaynak notu ic_not'a	
+M305	m-017266	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 [EU maddeleri arasında 7-8 Şubat farkı var; 8 Şubat alındı]		uygula	iç not ic_not'a, harita notu doğallaştırıldı	
+M305	m-017266	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	iç not ic_not'a, harita notu doğallaştırıldı	
+M305	m-017266	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		EU maddeleri arasında 7-8 Şubat farkı var; 8 Şubat alındı.	uygula	iç not ic_not'a, harita notu doğallaştırıldı	
+M306	m-039203	data/kronoloji_rusya_sscb.js	d	Bu tarihten önceki Rus kaynak günleri Jülyen olabilir.	Bu nedenle daha önceki Rus olayları kimi kaynaklarda Jülyen takvimine göre tarihlenir.	uygula	iç dil	
+M307	m-017281	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (EU başka maddede 1 Mart yazar)		uygula	kaynak notu ic_not'a, harita notu doğallaştırıldı	
+M307	m-017281	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	kaynak notu ic_not'a, harita notu doğallaştırıldı	
+M307	m-017281	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		Encyclopedia of Ukraine başka maddede 1 Mart yazar.	uygula	kaynak notu ic_not'a, harita notu doğallaştırıldı	
+M308	m-017292	data/kronoloji_sinir_avrupa_orta.js	d	 (ikincil kaynak)		uygula	kaynak notu	
+M308	m-017292	data/kronoloji_sinir_avrupa_orta.js	ic_not		Avusturya-Macaristan onay teatisi günü (4 Temmuz 1918) ikincil kaynağa dayanır.	uygula	kaynak notu	
+M309	m-017298	data/kronoloji_sinir_avrupa_orta.js	d	27 Mart (Eski Takvim) / 9 Nisan 1918'de Romanya ile birleşme kararı aldı. IBS 43 birliği 8 Nisan 1918 tarihiyle verir.	27 Mart 1918'de (Eski Takvim) Romanya ile birleşme kararı aldı; kararın Yeni Takvim karşılığı kaynaklarda 8 veya 9 Nisan olarak geçer.	uygula	gün farkı okura doğal dille, atıf ic_not'a	
+M309	m-017298	data/kronoloji_sinir_avrupa_orta.js	ic_not		IBS 43 birliği 8 Nisan 1918 tarihiyle verir; önceki metin 9 Nisan diyordu.	uygula	gün farkı okura doğal dille, atıf ic_not'a	
+M312	m-017431	data/kronoloji_orta_asya.js	d	İç savaşın sona ermesinden sonra 1919'da	1919'da	uygula	yanlış zaman bağı çıkarıldı	
+M313	m-017441	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M315	m-017485	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Ağustos 1919'dan Şubat 1920'ye dek Denikin Odessa'yı elinde tuttu (yıl dönümünde Ukrayna Galiçya Ordusu artçısı kısa süre kaldı).	Denikin'in ordusu Ağustos 1919'da Odessa'yı aldı ve şehri Şubat 1920'ye dek elinde tuttu.	uygula	anlamsız parantez	
+M315	m-017485	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		Eski metindeki '(yıl dönümünde Ukrayna Galiçya Ordusu artçısı kısa süre kaldı)' ifadesi anlaşılmadığı için çıkarıldı; ESU Odesa'dan bakılmalı.	uygula	anlamsız parantez	
+M316	m-017494	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (EU gün vermez). Haritada bu dönem Beyaz idareye ait gösterildi (yaklaşık bilgi).	. Şehir bu dönemde Beyaz idare altında kaldı (yaklaşık bilgi).	uygula	iç notlar	
+M316	m-017494	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	iç notlar	
+M317	m-017508	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (EU Kızıl Ordu girişinin gününü ayrıca vermez)		uygula	kaynak notu ic_not'a	
+M317	m-017508	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		EU Kızıl Ordu girişinin gününü ayrıca vermez.	uygula	kaynak notu ic_not'a	
+M318	m-017509	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M319	m-017530	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Şubat 1920'ye dek Bolşevikler	Şubat 1920'de Bolşevikler	uygula	anlatım bozukluğu	
+M320	m-017537	data/kronoloji_sinir_avrupa_orta.js	d	Onay belgelerinin 30 Mart 1920'de değişildiği bilgisi ikincil kaynağa dayanır.	Onay belgeleri 30 Mart 1920'de değişildi.	uygula	kaynak notu ic_not'a	
+M320	m-017537	data/kronoloji_sinir_avrupa_orta.js	ic_not		Onay teatisi günü (30 Mart 1920) ikincil kaynağa dayanır.	uygula	kaynak notu ic_not'a	
+M322	m-039217	data/kronoloji_rusya_sscb.js	d	25 Nisan'da Kiev'e ilerledi	25 Nisan'da, 1919'dan beri süren savaşın yeni bir evresini açarak Kiev'e ilerledi	uygula	25 Nisan savaşın başı gibi görünmesin (kaydın ic_not'u: ilk çatışmalar Şubat 1919)	
+M323	m-232846	data/olaylar_p0057.js	d	 Kaynak gün vermez.		uygula	kaynak notu; gun alanı belirsizliği taşıyor	
+M324	m-017552	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Haritada bu dönem UNR'ye ait gösterildi; Polonya askerî varlığı ayrıca gösterilmedi (yaklaşık bilgi).	Şehir bu dönemde UNR yönetiminde sayılır; Polonya askerî varlığı da sürdü (yaklaşık bilgi).	uygula	harita notları	
+M324	m-017552	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notları	
+M325	m-017559	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M326	m-017576	data/olaylar_p0057.js	d	TDV'nin Nahçıvan maddesine göre Kızılordu	Kızılordu	uygula	atıf kaynak alanında (nahcivan) var	
+M327	m-017583	data/kronoloji_sinir_avrupa_orta.js	d	Antlaşmanın sınır maddesinin numarası ve yürürlük günü bu çalışmada bulunamadı; tarih imza günüdür.	Antlaşma 11 Ağustos 1920'de imzalandı.	uygula	araştırma notu ic_not'a; imza günü kaydın t'si	
+M327	m-017583	data/kronoloji_sinir_avrupa_orta.js	ic_not		Sınır maddesinin numarası ve yürürlük günü bulunamadı; tarih imza günüdür.	uygula	araştırma notu ic_not'a; imza günü kaydın t'si	
+M328	m-017627	data/kronoloji_cok_1dunya_B.js	d	TDV'ye göre Tebriz bu antlaşmayla İran'a bırakıldı.	Tebriz de bu antlaşmayla İran'da kaldı.	uygula	atıf çıkarıldı; depodaki TDV tebriz kopyası 'antlaşmasıyla İran'a bırakılan Tebriz' diyor	
+M330	m-232871	data/olaylar_p0057.js	d	 Bir başka kaynak kararnameyi 24 Nisan'a tarihler.		uygula	çelişki notu ic_not'a	
+M330	m-232871	data/olaylar_p0057.js	ic_not		Dzidzoev-Dzidzoev (2025) kararnameyi 24 Nisan'a tarihler.	uygula	çelişki notu ic_not'a	
+M332	m-017766	data/olaylar_ek8.js	d	TDV'nin Hârizm maddesi: '1924’te Hîve Hanlığı’nın doğu kesimleri Özbekistan Sovyet Sosyalist Cumhuriyeti’ne, batı tarafı da Türkmenistan Sovyet Sosyalist Cumhuriyeti’ne bırakıldı.' (madde yalnız yılı veriyor).	Bu paylaşım 1924'te yapıldı.	uygula	alıntı ve araştırma notu; bilgi önceki cümlede var	
+M332	m-017766	data/olaylar_ek8.js	ic_not		TDV harizm: '1924’te Hîve Hanlığı’nın doğu kesimleri Özbekistan SSC’ne, batı tarafı da Türkmenistan SSC’ne bırakıldı' (yalnız yıl).	uygula	alıntı ve araştırma notu; bilgi önceki cümlede var	
+M333	m-017778	data/kronoloji_sinir_asya_zincir_1024.js	d	TDV'ye göre 16 Eylül	16 Eylül	uygula	atıf kaynakta var	
+M334	m-017780	data/kronoloji_cok_1923_1945.js	d	Haritada Orta Asya'nın	Böylece Orta Asya'nın	uygula	harita notu	
+M336	m-017767	data/kronoloji_sinir_zincir_1281sonra_1024.js	d	topraklar Hârizm, Özbekistan, Türkmenistan ve Kara Kalpakistan arasında	topraklar Özbekistan, Türkmenistan ve Kara Kalpakistan arasında	uygula	lağvedilen cumhuriyet kendi toprağının alıcısı gibi görünmesin; başlıkla uyumlu	
+M336	m-017767	data/kronoloji_sinir_zincir_1281sonra_1024.js	ic_not		TDV hive-hanligi sayımda 'Hârizm'i de anar; lağvedilen cumhuriyetle karıştığı için metinden çıkarıldı (başlıkla uyumlu).	uygula	lağvedilen cumhuriyet kendi toprağının alıcısı gibi görünmesin; başlıkla uyumlu	
+M337	m-018068	data/kronoloji_sinir_halef_1923_2000.js	d	 Tek tek şehirlerin (Brest, Grodno vb.) teslim günleri bu kaynaklarla doğrulanmadı.		uygula	araştırma notu ic_not'a	
+M337	m-018068	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Tek tek şehirlerin (Brest, Grodno vb.) teslim günleri bu kaynaklarla doğrulanmadı.	uygula	araştırma notu ic_not'a	
+M338	m-018069	data/kronoloji_cok_1923_1945.js	d	Haritada Polonya'nın doğu yarısı	Böylece Polonya'nın doğu yarısı	uygula	harita notu	
+M339	m-018062	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (Generalgouvernement'ta DEĞİL, Sovyet Beyaz Rusya'sında).	. Białystok bu dönemde Alman Genel Hükûmeti'ne değil, Sovyet Beyaz Rusyası'na bağlıydı.	uygula	iç not dili	
+M340	m-018088	data/kronoloji_sinir_halef_1923_2000.js	d	Petsamo ise SSCB'nin savaşta işgal ettiği ve antlaşmayla Finlandiya'ya iade ettiği bölgedir, 1940'ta devredilmedi (Petsamo 1944'te el değiştirdi).	SSCB savaşta işgal ettiği Petsamo'yu ise antlaşmayla Finlandiya'ya geri verdi; bu bölge 1944'te el değiştirdi.	uygula	düzeltme notu tonu	
+M341	m-039258	data/kronoloji_rusya_sscb.js	d	 (ayrı madde mevcut: 6 Ağustos)		uygula	iç dil	
+M342	m-018125	data/kronoloji_sinir_halef_1923_2000.js	d	; kaynaklar 5-6 Ağustos arasında ayrışır.	.	uygula	kaynak notu ic_not'a	
+M342	m-018125	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Kabul günü kaynaklarda 5-6 Ağustos arasında ayrışır.	uygula	kaynak notu ic_not'a	
+M343	m-018183	data/olaylar_ek16.js	d	Doğu Cephesi: 1941 Barbarossa ve 1944 Bagration.	Alman ordusu, 1941 yazında Sovyetler Birliği'ne karşı başlattığı Barbarossa Harekâtı sırasında Grodno'yu işgal etti.	uygula	şablon metin olayla değiştirildi	
+M344	m-018184	data/olaylar_ek16.js	b	isgal etti	işgal etti	uygula	yazım ve şablon metin	
+M344	m-018184	data/olaylar_ek16.js	d	Doğu Cephesi: 1941 Barbarossa ve 1944 Bagration.	Alman ordusu, 1941 yazında Sovyetler Birliği'ne karşı başlattığı Barbarossa Harekâtı sırasında Brest-Litovsk'u işgal etti.	uygula	yazım ve şablon metin	
+M345	m-018186	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Haliç aynı zinciri izler.	Haliç için de yaklaşık olarak aynı yönetim değişikliği kabul edilebilir.	uygula	iç dil, yer adı korundu	
+M346	m-018190	data/olaylar_ek16.js	d	 Kaynak: Pskov şehir kronolojisi, memorialmuseums.org «Memorials in Pskov» (bilgi arama özetinden alınmıştır).		uygula	kaynak notu; atıf kaynak alanında var	
+M346	m-018190	data/olaylar_ek16.js	ic_not		Bilgi arama özetinden alınmıştır (Pskov şehir kronolojisi, memorialmuseums.org).	uygula	kaynak notu; atıf kaynak alanında var	
+M347	m-018204	data/kronoloji_sinir_iskandinavya.js	d	Terijoki'nin aynı dönemdeki zinciri (1941-08-31) ile uyumludur.	Karelya Berzahı'ndaki Terijoki de aynı günlerde yeniden Fin denetimine girdi.	uygula	iç dil, yer adı korundu	
+M347	m-018204	data/kronoloji_sinir_iskandinavya.js	ic_not		Terijoki kırılması atlasta 1941-08-31.	uygula	iç dil, yer adı korundu	
+M348	m-018207	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Temmuz-Ağustos 1941 askerî idare dilimlenmedi.	Sivil idare kurulmadan önce, Temmuz-Ağustos 1941'de bölge askerî idare altındaydı.	uygula	iç dil	
+M349	m-018336	data/olaylar_ek16.js	b	Kizil Ordu Grodno'yu Alman isgalinden kurtardi	Kızıl Ordu Grodno'yu Alman işgalinden kurtardı	uygula	yazım ve şablon metin	
+M349	m-018336	data/olaylar_ek16.js	d	Doğu Cephesi: 1941 Barbarossa ve 1944 Bagration.	Kızıl Ordu, 1944'teki Bagration Harekâtı sırasında Grodno'yu Alman işgalinden kurtardı.	uygula	yazım ve şablon metin	
+M350	m-018343	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Haliç aynı zinciri izler.	Haliç için de yaklaşık olarak aynı yönetim değişikliği kabul edilebilir.	uygula	iç dil, yer adı korundu	
+M351	m-018344	data/olaylar_ek16.js	b	Kizil Ordu Brest-Litovsk'u Alman isgalinden kurtardi	Kızıl Ordu Brest-Litovsk'u Alman işgalinden kurtardı	uygula	yazım ve şablon metin	
+M351	m-018344	data/olaylar_ek16.js	d	Doğu Cephesi: 1941 Barbarossa ve 1944 Bagration.	Kızıl Ordu, 1944'teki Bagration Harekâtı sırasında Brest-Litovsk'u Alman işgalinden kurtardı.	uygula	yazım ve şablon metin	
+M352	m-018374	data/kronoloji_sinir_halef_1923_2000.js	d	Devir günü olarak ateşkes imza günü esas alınmalı: 1947 Paris Barış Antlaşması (10 Şubat 1947 imza) 2. maddesinde 'Ateşkes Anlaşması uyarınca' Petsamo'nun iadesini yalnız onaylar.	10 Şubat 1947 tarihli Paris Barış Antlaşması'nın 2. maddesi, ateşkes uyarınca yapılan bu iadeyi onayladı.	uygula	iç yönerge ic_not'a	
+M352	m-018374	data/kronoloji_sinir_halef_1923_2000.js	ic_not		Devir günü olarak ateşkes imza günü (19 Eylül 1944) esas alındı.	uygula	iç yönerge ic_not'a	
+M353	m-018395	data/kronoloji_cok_1923_1945.js	d	yahudilere	Yahudilere	uygula	yazım	
+M354	m-018408	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (kaynaklı gün bulunamadı)	; günü bilinmiyor	uygula	iç dil	
+M355	m-018412	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (bir kaynak 31 Ocak der; resmî şehir tarihi 1 Şubat)		uygula	kaynak notu ic_not'a	
+M355	m-018412	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		Bir kaynak 31 Ocak der; resmî şehir tarihi 1 Şubat.	uygula	kaynak notu ic_not'a	
+M356	m-018440	data/kronoloji_sinir_halef_1923_2000.js	b	Bratislava'nin Sovyetlerce alinmasiyla Slovak Cumhuriyeti coktu, Slovakya Cekoslovakya'ya dondu (Kosice hukumeti)	Bratislava'nın Sovyetlerce alınmasıyla Slovak Cumhuriyeti çöktü, Slovakya Çekoslovakya'ya döndü (Košice hükûmeti)	uygula	Türkçe karakterler	
+M356	m-018440	data/kronoloji_sinir_halef_1923_2000.js	d	Kizil Ordu 4 Nisan 1945'te Bratislava'yi aldi; Kosice'de kurulan Benes hukumeti 5 Nisan'da programini ilan ederek Slovakya'yi Cekoslovak devletine geri bagladi. Komarno, Nitra, Levice, Presov gibi merkezler de Nisan'da Slovak Devleti'nin elinden cikti.	Kızıl Ordu 4 Nisan 1945'te Bratislava'yı aldı; Košice'de kurulan Beneš hükûmeti 5 Nisan'da programını ilan ederek Slovakya'yı Çekoslovak devletine geri bağladı. Komárno, Nitra, Levice, Prešov gibi merkezler de Nisan'da Slovak Devleti'nin elinden çıktı.	uygula	Türkçe karakterler	
+M357	m-018445	data/olaylar_avmac_c_1029.js	d	 (haritada Viyana zinciri 27 Nisan'da Almanya'dan II. Cumhuriyet'e döner)		uygula	harita notu	
+M358	m-018467	data/kronoloji_sinir_halef_1923_2000.js	b	Bohemya-Moravya Protektorasi sona erdi; Olomouc, Brno ve Cesky Tesin cevresi Cekoslovakya'ya dondu	Bohemya-Moravya Protektorası sona erdi; Olomouc, Brno ve Český Těšín çevresi Çekoslovakya'ya döndü	uygula	Türkçe karakterler	
+M358	m-018467	data/kronoloji_sinir_halef_1923_2000.js	d	Brno 26 Nisan, Olomouc 8 Mayis 1945'te Kizil Ordu'ca alindi; 8-9 Mayis'ta Alman teslimiyetiyle ve Prag'in kurtarilmasiyla Protektora yonetimi sona erdi, Cekoslovak Cumhuriyeti yeniden tum Bohemya-Moravya'ya egemen oldu.	Brno 26 Nisan'da, Olomouc 8 Mayıs 1945'te Kızıl Ordu'ca alındı; 8-9 Mayıs'ta Alman teslimiyetiyle ve Prag'ın kurtarılmasıyla Protektora yönetimi sona erdi, Çekoslovak Cumhuriyeti yeniden bütün Bohemya-Moravya'ya egemen oldu.	uygula	Türkçe karakterler	
+M360	m-018473	data/kronoloji_sinir_halef_1923_2000.js	b	Sovyetler Birligi-Cekoslovakya anlasmasiyla Karpat Ukraynasi (Ungvar, Munkac) SSCB'ye devredildi	Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi	uygula	başlık Türkçe karakter; d'de iç not yok	
+M361	m-018475	data/kronoloji_sinir_halef_1923_2000.js	b	Odra-Neisse dogusundaki Alman topraklari (Breslau, Stettin, Oppeln, Glatz, Gleiwitz, Elbing, Liegnitz) fiilen Polonya idaresine devredildi	Odra-Neisse doğusundaki Alman toprakları (Breslau, Stettin, Oppeln, Glatz, Gleiwitz, Elbing, Liegnitz) fiilen Polonya idaresine devredildi	uygula	Türkçe karakterler	
+M362	m-018476	data/olaylar_avmac_c_1029.js	d	Haritada eyaletlerdeki işgal bölgeleri taranır; dört gücün birlikte yönettiği Viyana taranmaz.	Eyaletler işgal bölgelerine ayrılırken Viyana'yı dört güç birlikte yönetti.	uygula	harita notu	
+M363	m-018489	data/kronoloji_sinir_nokta2.js	b	Sovyet Kızıl Ordusu Hsinking'i (Changchun) aldı ve bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı	bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı, Sovyet Kızıl Ordusu birkaç gün içinde Hsinking'e (Changchun) girdi	uygula	başlık-metin gün çelişkisi ve Japonca not	
+M363	m-018489	data/kronoloji_sinir_nokta2.js	d	 (解体)		uygula	başlık-metin gün çelişkisi ve Japonca not	
+M367	m-018505	data/kronoloji_sinir_adalar_dogu_asya.js	d	 Japonya Dışişleri Bakanlığı ve TASS aynı günü verir (çift teyit: bir Japon, bir Rus kaynak — ikisi de resmî yayın, akademik değil).		uygula	kaynak notu ic_not'a	
+M367	m-018505	data/kronoloji_sinir_adalar_dogu_asya.js	ic_not		Japonya Dışişleri Bakanlığı ve TASS aynı günü verir (ikisi de resmî/haber yayını, akademik değil).	uygula	kaynak notu ic_not'a	
+M368	m-018513	data/kronoloji_sinir_nokta2.js	d	24-28 Nisan arasında (kaynaklar ayrışır) denetime aldı	24-28 Nisan arasında denetime aldı; kesin gün tartışmalıdır	uygula	kaynak dili	
+M370	m-232973	data/kronoloji_sinir_lehistan_ukrayna_1028.js	b	 (İran hükümetinin bildirdiği gün)		uygula	başlıkta kaynak notu	
+M370	m-232973	data/kronoloji_sinir_lehistan_ukrayna_1028.js	ic_not		Gün İran hükümetinin bildirdiği gündür; Azerbaycan için tartışılmıştır.	uygula	başlıkta kaynak notu	
+M371	m-018608	data/kronoloji_sinir_halef_1923_2000.js	d	Bu bir birlik içi idarî sınır değişikliğidir: haritada birlik cumhuriyetleri ayrı renkte gösterilmediği için 1954'te renk değişmez. Ama Kırım	Bu, birlik içinde bir idarî sınır değişikliğiydi. Ancak Kırım	uygula	harita notu	
+M372	m-018625	data/olaylar_avmac_c_1029.js	d	 (Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20))		uygula	iç not	
+M373	m-018826	data/kronoloji_sinir_halef_1923_2000.js	d	Haritada bütün bu yerleşimlerin kırılma günü 24 Ağustos 1991'dir; SSCB'nin	SSCB'nin	uygula	harita notu; eski adlar yerleşim adlarıyla uyumlu, bırakıldı	
+M374	m-018829	data/kronoloji_sinir_halef_1923_2000.js	d	Haritada kırılma günü 25 Ağustos 1991'dir; SSCB'nin	SSCB'nin	uygula	harita notu	
+M375	m-018830	data/kronoloji_sinir_halef_1923_2000.js	d	Transdinyester Bender dahil kesimi Eylül 1990'da ayrılıkçı ilan etmiş, 1992 savaşıyla fiilen ayrı kalmıştır.	Transdinyester ise Eylül 1990'da ayrıldığını ilan etmişti; Bender'i de içine alan bu kesim 1992 savaşıyla fiilen ayrı kaldı.	uygula	anlatım bozukluğu	
+M376	m-018831	data/kronoloji_sinir_halef_1923_2000.js	d	Oş ve Balasagun (Kırgız SSC toprakları)	Oş ile Balasagun yöresi (Kırgız SSC toprakları)	uygula	ortaçağ kenti yaşayan yerleşim gibi anılmasın	
+M377	m-018837	data/kronoloji_sinir_halef_1923_2000.js	d	Revan, Norapat	Erivan (Revan), Norapat	uygula	1991 için güncel ad, eski ad korundu	
+M378	m-018839	data/kronoloji_sinir_halef_1923_2000.js	d	Nesâ ve Ebîverd (Türkmen SSC toprakları)	Nesâ ve Ebîverd yöreleri (Türkmen SSC toprakları)	uygula	ortaçağ kentleri	
+M379	m-018844	data/kronoloji_sinir_halef_1923_2000.js	d	Türkistan dahil 24 yerleşim (Kazak SSC) bağımsız	Türkistan dahil Kazak SSC toprakları bağımsız	uygula	sayım notu	
+M380	m-018847	data/kronoloji_sinir_halef_1923_2000.js	d	SSCB'nin devlet olarak sona ermesi ertesi günkü 142-N sayılı Bildiri iledir (1991-12-26); haritadaki toprak geçişleri (Viipuri, Petsamo, Moskova vd.) o güne yazılıdır.	SSCB'nin devlet olarak sona ermesi ise ertesi gün, 26 Aralık 1991'de 142-N sayılı Bildiri ile gerçekleşti; Viipuri, Petsamo ve Moskova gibi yerlerin SSCB'den Rusya Federasyonu'na geçişi de o güne rastlar.	uygula	harita notu, yer adları korundu	
+M382	m-010013	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Mankup ve limanı İnkirman (Kalamita) 1 Aralık 1475’e dek Teodoro'da kabul edildi, sonra Osmanlı idaresine geçti. (yalnız ay biliniyor; yaklaşık bilgi)	Mankup ve limanı İnkirman (Kalamita) Aralık 1475'te Osmanlı idaresine geçti; günü bilinmiyor, ay da yaklaşıktır.	uygula	iç dil ve yer tutucu gün	
+M384	m-018827	data/kronoloji_sinir_once1281_geriye.js	b	Haliç: ukrayna hâkimiyeti başladı (öncesi kaynakta belirsiz)	Haliç bağımsız Ukrayna'nın toprağı oldu	uygula	iç dil ve büyük harf	
+M384	m-018827	data/kronoloji_sinir_once1281_geriye.js	d	Haliç bu tarihte el değiştirdi: sahibi kaynakta belirsiz → Ukrayna.	Ukrayna'nın 24 Ağustos 1991'deki bağımsızlık ilanıyla Haliç bağımsız Ukrayna'nın toprağı oldu.	uygula	iç dil ve büyük harf	
+M384	m-018827	data/kronoloji_sinir_once1281_geriye.js	ic_not		Atlas zincirinde Haliç'in önceki sahibi kaynakta belirsiz.	uygula	iç dil ve büyük harf	
+M385	m-017307	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M386	m-017308	data/kronoloji_cok_ukrayna.js	d	TDV'ye göre Skoropadski	Skoropadski	uygula	atıf kaynakta var	
+M387	m-017415	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (yalnız ayı doğrulanabildi; günü doğrulanamadı)		uygula	iç dil; gun alanı belirsizliği taşıyor	
+M388	m-017420	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
+M389	m-017246	data/kronoloji_cok_ukrayna.js	d	17 Mart 1917'de toplanan Merkezî Rada, Üçüncü Üniversal ile	17 Mart 1917'de toplanan Merkezî Rada, 20 Kasım 1917'de Üçüncü Üniversal ile	uygula	tarihler karışmasın; 20 Kasım kaydın t'si	
+C1	m-024642	data/devletler.js	kayit	m-009857		silindi	aynı gün, aynı anlaşma; devletler listesi korunacak biçimde taraflar eklendi	
+C2	m-024754	data/devletler.js	kayit	m-024747		kalsin	iki ayrı künye, ayrı gün (1 Ocak yer tutucu / 25 Ocak antlaşma); silmek bir sekmeyi boşaltır	
+C3	m-023716	data/devletler.js	kayit	m-007997		kalsin	aynı olay ama U2 silinirse atina-dukaligi sekmesi kaybolur, kalan bizans dosyasında	
+C4	m-008066	data/olaylar_t5_1000b.js	kayit	m-008056		kalsin	iki kayıt da toprak:true, silinemez; aynı olay	
+C5	m-024467	data/devletler.js	kayit	m-009457		kalsin	bizans ve ahaya sekmeleri; kapsamlar farklı (U2 Arkadia'nın Centurione'ye kalışı)	
+C6	m-028110	data/devletler.js	kayit	m-028109		kalsin	iki ayrı künye (bosna-isgal / bosna-eyaleti), kalan devletler.js'te	
+C7	m-028111	data/devletler.js	kayit	m-016177		silindi	U1 aynı tamamlanma olayı. U2 kaldı: bosna-eyaleti künyesi 29 Temmuz 1878'de bitiyor, taraflar 20 Ekim kaydını o sekmeye indiremez	
+C7	m-028112	data/devletler.js	kayit	m-016177		kalsin	U1 aynı tamamlanma olayı. U2 kaldı: bosna-eyaleti künyesi 29 Temmuz 1878'de bitiyor, taraflar 20 Ekim kaydını o sekmeye indiremez	
+C8	m-008901	data/kronoloji_balkan.js	kayit	m-008899		kalsin	farklı taraf açısı (Bizans / Bosna kontenjanı)	
+C9	m-031852	data/devletler.js	kayit	m-018866		silindi	aynı imza töreni	
+C9	m-031853	data/devletler.js	kayit	m-018866		silindi	aynı imza töreni	
+C10	m-008687	data/kronoloji_balkan.js	kayit	m-008686		kalsin	farklı taraf açısı (Bizans / Bulgar knezlikleri)	
+C11	m-024225	data/devletler.js	kayit	m-008962		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C11	m-008963	data/kronoloji_balkan.js	kayit	m-008962		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C12	m-029243	data/devletler.js	kayit	m-029242		kalsin	iki ayrı künye; silmek sekme boşaltır	
+C13	m-029253	data/devletler.js	kayit	m-029252		kalsin	iki ayrı künye; anlatılan yön de farklı	
+C14	m-026478	data/devletler.js	kayit	m-014046		kalsin	U2 Avusturya'nın hükümdarlık tanıma önerisini anlatıyor; aynı olay olduğu kesin değil	
+C15	m-027598	data/devletler.js	kayit	m-015528		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C16	m-028786	data/devletler.js	kayit	m-016776		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C17	m-024398	data/devletler.js	kayit	m-032554		silindi	Arta'nın alınışı ile Epir'in birleşmesi aynı olay	
+C18	m-024138	data/devletler.js	kayit	m-008811		silindi	aynı olay, aynı künye; kalan bütün bilgiyi içeriyor	
+C19	m-024465	data/devletler.js	kayit	m-009468		silindi	aynı olay	
+C20	m-024078	data/devletler.js	kayit	m-008688		kalsin	farklı açı (Sırp yenilgisi / Prilep mirası Marko'ya), kalan sirbistan dosyasında	
+C21	m-024295	data/devletler.js	kayit	m-009092		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı; U2 ayrıca farklı künye	
+C22	m-026778	data/devletler.js	kayit	m-014466		kalsin	günler ayrı (14 Şubat / yıl yer tutucusu) ve kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C23	m-024616	data/devletler.js	kayit	m-009812		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C24	m-031980	data/devletler.js	kayit	m-018873		silindi	aynı karar	
+C25	m-029052	data/devletler.js	kayit	m-017417		silindi	U2 aynı ilan; U3 Yunanistan sınırı açısından ayrı kayıt, bırakıldı	
+C25	m-017413	data/kronoloji_sinir_komsu.js	kayit	m-017417		kalsin	U2 aynı ilan; U3 Yunanistan sınırı açısından ayrı kayıt, bırakıldı	
+C26	m-943203	data/kronoloji_sinir_komsu.js	kayit	m-009368		kalsin	iki kayıt da toprak:true, silinemez; mirasın bırakılışı ve ölüm	
+C27	m-029022	data/devletler.js	kayit	m-017376		silindi	aynı ilan	
+C28	m-024663	data/devletler.js	kayit	m-024661		kalsin	üç ayrı künye; kalan devletler.js'te	
+C28	m-024664	data/devletler.js	kayit	m-024661		kalsin	üç ayrı künye; kalan devletler.js'te	
+C29	m-025746	data/devletler.js	kayit	m-012560		kalsin	iki ayrı künye/sekme (lehistan / kazak-hetmanligi)	
+C30	m-029128	data/devletler.js	kayit	m-029127		kalsin	iki ayrı künye (letonya / estonya)	
+C31	m-029264	data/devletler.js	kayit	m-029263		kalsin	iki ayrı künye (estonya / letonya)	
+C32	m-029293	data/devletler.js	kayit	m-029262		kalsin	ayrı olaylar ve ayrı künyeler (Estonya / Letonya kabulü, günler farklı)	
+C33	m-031560	data/devletler.js	kayit	m-031559		kalsin	üç ayrı künye	
+C33	m-031562	data/devletler.js	kayit	m-031559		kalsin	üç ayrı künye	
+C34	m-017272	data/olaylar_lab19_2s.js	kayit	m-017270		kalsin	iki kayıt da toprak:true, silinemez; metinler neredeyse aynı	
+C35	m-024697	data/devletler.js	kayit	m-009956		silindi	aynı olay	
+C36	m-029356	data/devletler.js	kayit	m-200226		silindi	aynı ayaklanma	
+C37	m-029358	data/devletler.js	kayit	m-017735		silindi	aynı konferans kararı	
+C38	m-038521	data/kronoloji_rusya_knez.js	kayit	m-007886		kalsin	iki kayıt da toprak:true, silinemez; U1 ayrıca Serpuhov'u anlatıyor	
+C39	m-024212	data/devletler.js	kayit	m-008939		kalsin	U2 Litvanya ittifakını anlatıyor, aynı olay değil	
+C40	m-038764	data/kronoloji_polonya.js	kayit	m-011882		kalsin	iki ayrı bağlı dosya/sekme (lehistan / polonya), günler de farklı	
+C41	m-038822	data/kronoloji_polonya.js	kayit	m-025768		kalsin	silmek kazak-hetmanligi sekmesini boşaltır, kalan polonya bağlı dosyasında	
+C42	m-038936	data/kronoloji_polonya.js	kayit	m-026554		kalsin	günler ayrı (yıl yer tutucusu / 26 Eylül) ve iki sekme	
+C43	m-023751	data/devletler.js	kayit	m-008082		silindi	aynı taç giyme	
+C44	m-024160	data/devletler.js	kayit	m-024156		kalsin	iki ayrı künye	
+C45	m-024782	data/devletler.js	kayit	m-010143		kalsin	Kili ve Akkirman ayrı olay; U2 Tatar yerleşimini de anlatan ayrı künye kaydı	
+C45	m-010145	data/kronoloji_cok_lehistan.js	kayit	m-010143		kalsin	Kili ve Akkirman ayrı olay; U2 Tatar yerleşimini de anlatan ayrı künye kaydı	
+C46	m-010225	data/kronoloji_cok_rusya.js	kayit	m-010216		kalsin	ölüm/miras paylaşımı ile Aleksander'in Litvanya'da seçilişi ayrı açı	
+C47	m-039372	data/kronoloji_polonya.js	kayit	m-031200		kalsin	silmek polonya-halk sekmesini boşaltır, kalan polonya bağlı dosyasında	
+C48	m-039379	data/kronoloji_polonya.js	kayit	m-031247		kalsin	silmek polonya-halk sekmesini boşaltır	
+C49	m-039386	data/kronoloji_polonya.js	kayit	m-031437		kalsin	silmek polonya-halk sekmesini boşaltır	
+C50	m-039388	data/kronoloji_polonya.js	kayit	m-031441		kalsin	silmek polonya-halk sekmesini boşaltır	
+C51	m-025200	data/devletler.js	kayit	m-025199		kalsin	iki ayrı künye (rusya / moskova)	
+C52	m-011231	data/olaylar_dunya_bolge_1109.js	kayit	m-011230		kalsin	iki kayıt da toprak:true, silinemez; aynı olay	
+C53	m-017197	data/kronoloji_sinir_nokta2.js	kayit	m-017196		kalsin	iki kayıt da toprak:true, silinemez; aynı tahttan çekilme	
+C54	m-017276	data/kronoloji_cok_senkron_0930.js	kayit	m-017275		kalsin	iki kayıt da toprak:true, silinemez; aynı bildiri	
+C55	m-017533	data/olaylar_lab19_2s.js	kayit	m-017531		kalsin	iki kayıt da toprak:true, silinemez; aynı antlaşma	
+C56	m-017588	data/kronoloji_ozbek.js	kayit	m-017587		kalsin	iki kayıt da toprak:true, silinemez; metin neredeyse aynı	
+C57	m-018115	data/kronoloji_cok_1923_1945.js	kayit	m-018114		kalsin	iki kayıt da toprak:true, silinemez; aynı devir	
+C58	m-031604	data/devletler.js	kayit	m-018847		silindi	aynı olay; yeni_d, m-07 M380 düzeltmesini de içerir	
+C59	m-031605	data/devletler.js	kayit	m-018848		silindi	aynı 142-N bildirisi	
+C59	m-031606	data/devletler.js	kayit	m-018848		silindi	aynı 142-N bildirisi	
+C60	m-032230	data/devletler.js	kayit	m-032229		kalsin	iki ayrı künye (ukrayna / rusya-federasyonu)	
+C61	m-029031	data/devletler.js	kayit	m-029030		kalsin	iki ayrı künye (ukrayna-devleti-1918 / UNR)	

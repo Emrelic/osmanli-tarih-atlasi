@@ -95,7 +95,7 @@ window.KRONOLOJI_ORTAASYA_A = [
 { taraflar: ["rusya"], kimlik:"m-039133","toprak":false,  t:"1885-12-11", b:"Transhazar demiryolunun ilk treni Aşkabad'a ulaştı", tur:"bilim", onem:3, dunya:2, kapsam:"dis",
   etiket:["ekonomi","ulasim","turkmen","rus-ilerleyisi"],
   yer_id:"Aşkabad",
-  d:"Kızıl Arvat'tan 136 mil ilerleyen Transhazar hattının ilk treni, 1882'de yeni kurulan Transhazar vilayetinin başkenti yapılan Aşkabad'a vardı. Hat, 1884'te ilhak edilen Merv'e ve oradan Semerkant'a uzatılmak üzere sürdürüldü.",
+  d:"Kızıl Arvat'tan 136 mil ilerleyen Transhazar hattının ilk treni, yeni kurulmuş Transhazar vilayetinin 1882'de başkenti yapılan Aşkabad'a vardı. Hat, 1884'te ilhak edilen Merv'e ve oradan Semerkant'a uzatılmak üzere sürdürüldü.",
   kaynak:"G. N. Curzon, Russia in Central Asia in 1889 (1889): \"On December 11, 1885, the first train ran into Askabad (136 miles from Kizil Arvat), which had in 1882 been made the capital of the newly constituted province\"",
   ic_not:"Curzon Batı takvimiyle yazar; Rus resmî günü Jülyen ise 29 Kasım olurdu, bu okunmadı." },
 { taraflar: ["rusya"], kimlik:"m-039135","toprak":false,  t:"1886-07-14", b:"Transhazar demiryolu Merv'e ulaştı", tur:"bilim", onem:3, dunya:2, kapsam:"dis",

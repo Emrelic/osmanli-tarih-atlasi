@@ -127,14 +127,14 @@ window.OLAYLAR_OK109 = [
     kaynak: "birinci-dunya-savasi · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Terms of the Armistice with Austria-Hungary, signed November 3, 1918, md. 3 — FRUS, Paris Peace Conference 1919, vol. II, doc. 110 (history.state.gov/historicaldocuments/frus1919Parisv02/d110)"
   },
 
-  { taraflar: ["shs-devleti", "romanya-kralligi"], kimlik:"m-017417","toprak":true,  dunya:2, bolge_onem:5, puan_s:"v2", tur:"kurulus", bolge:3,
+  { taraflar: ["shs-devleti","romanya-kralligi","yugoslavya"], kimlik:"m-017417","toprak":true,  dunya:2, bolge_onem:5, puan_s:"v2", tur:"kurulus", bolge:3,
     t: "1918-12-01", k: "kurulus", etiket: ["siyaset", "toprak-kazanc", "konu-askeri", "konu-siyasi"],
     kapsam:"dis", onem:4, b: "Sırp-Hırvat-Sloven Krallığı ile Büyük Romanya'nın kuruluşu — aynı gün, iki devlet", odak_yer:["Belgrad","Zagreb","Saraybosna","Suçava (Suceava)","Çernovitz (Çernivtsi)"], kapsam_genis:true,
     gun: "1 Aralık 1918",
     yer: "Belgrad, Zagreb, Saraybosna, Erdel, Suçava, Çernovitz",
     kisiler: "Karadordević hânedanı, I. Ferdinand",
-    d: "Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleşmesi sonucu 1 Aralık 1918'de Sırp-Hırvat-Sloven Krallığı kuruldu; yaklaşık 250.000 km² toprak ve 12.000.000 nüfus. Temeli 20 Temmuz 1917 Korfu Bildirgesi'nde atılmış, 28 Ekim'de Bosna-Hersek, 25 Kasım'da Novi Sad, 26 Kasım'da Podgorica meclisleri katılma kararı almıştı. Aynı gün Transilvanya, Bukovina ve Besarabya'nın kendi halklarının kararıyla katılmasıyla Büyük Romanya oluştu. Haritada Sırbistan Krallığı toprakları Yugoslavya'ya geçer. Krallığın kuruluşuyla Sırbistan Krallığı'nın bütün toprakları (Niş, Üsküp, Manastır, Ohri, Priştine, Prizren, Peç vd.) Sırp-Hırvat-Sloven Krallığı'na geçti.", ic_not_d:"eski ifade: Atlasta otuz yerleşim Sırbistan Krallığı'ndan Yugoslavya'ya geçer.",
-    kaynak: "yugoslavya · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Yugoslavya', https://islamansiklopedisi.org.tr/yugoslavya"
+    d: "Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleşmesi sonucu 1 Aralık 1918'de Prens Naibi Aleksandar Belgrad'da Sırp-Hırvat-Sloven Krallığı'nı ilan etti; krallık yaklaşık 250.000 km² toprak ve 12.000.000 nüfusa sahipti. Temeli 20 Temmuz 1917 Korfu Bildirgesi'nde atılmış, 28 Ekim'de Bosna-Hersek, 25 Kasım'da Novi Sad, 26 Kasım'da Podgorica meclisleri katılma kararı almıştı. Aynı gün Transilvanya, Bukovina ve Besarabya'nın kendi halklarının kararıyla katılmasıyla Büyük Romanya oluştu. Krallığın kuruluşuyla Sırbistan Krallığı'nın bütün toprakları (Niş, Üsküp, Manastır, Ohri, Priştine, Prizren, Peç vd.) Sırp-Hırvat-Sloven Krallığı'na geçti.", ic_not_d:"eski ifade: Atlasta otuz yerleşim Sırbistan Krallığı'ndan Yugoslavya'ya geçer.",
+    kaynak: "yugoslavya · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Yugoslavya', https://islamansiklopedisi.org.tr/yugoslavya · Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: jugoslavija, https://www.enciklopedija.hr/clanak/jugoslavija (19.12.2026 okundu). Kaynağın verdiği: 1 Aralık 1918 (Sırbistan ve Karadağ krallıklarının birleşmesiyle SHS Krallığı)"
   },
 
   { taraflar: ["avusturya-cumhuriyet","italya"], kimlik:"m-017497","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 2→4 — Osmanlı'nın 1914-1918 müttefiki Avusturya-Macaristan'ın tasfiyesi; Sevr'in kardeş antlaşması",
@@ -383,7 +383,7 @@ window.OLAYLAR_OK109 = [
     kapsam:"dis", b: "Sırp ordusu Becskerek'e girdi — Orta Banat Sırp askerî idaresine geçti", yer_id:"Becskerek (Zrenjanin)",
     gun: "17 Kasım 1918",
     yer: "Becskerek (Zrenjanin), Banat",
-    d: "Son Alman birlikleri Becskerek'ten ayrıldıktan sonra Dragomir Ristić komutasındaki Sırp birlikleri 17 Kasım 1918'de şehre girdi. Haritada Orta Banat'ın yerleşimlerinde bu günden itibaren Sırp işgal taraması görünür; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Bu bir bölge günüdür, köy ve kasabalarda birkaç gün fark olabilir.",
+    d: "Son Alman birlikleri Becskerek'ten ayrıldıktan sonra Dragomir Ristić komutasındaki Sırp birlikleri 17 Kasım 1918'de şehre girdi. Orta Banat'ın yerleşimleri bu günden itibaren Sırp işgali altındaydı; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Tarih bölgenin bütünü içindir; köy ve kasabalarda birkaç gün fark olabilir.",
     kaynak: "M. Milin - D. Njegovan, 'Consiliile naționale și eliberarea Voivodinei', Analele Banatului XXII (2014), s.405 vd. (mnab.ro) · V. Neumann (haz.), Das Temeswarer Banat (De Gruyter 2023), Banat'ın 1918'de Sırp birliklerince denetime alınışı bölümü"
   },
 
@@ -410,7 +410,7 @@ window.OLAYLAR_OK109 = [
     kapsam:"dis", b: "Romen ordusu Kolozsvár'a (Cluj) girdi — Erdel Romen denetiminde", yer_id:"Erdel (Kaloşvar)",
     gun: "24 Aralık 1918",
     yer: "Kolozsvár (Cluj), Erdel",
-    d: "Demarkasyon hattını aşan Romen ordusu Aralık ortasında Maros boyunu tuttu ve 24 Aralık 1918'de Erdel'in merkezi Kolozsvár'a girdi. Haritada Erdel yerleşimlerinde bu günden itibaren Romen işgal taraması görünür; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Güneydeki kasabalarda denetim daha erkendir.",
+    d: "Demarkasyon hattını aşan Romen ordusu Aralık ortasında Maros boyunu tuttu ve 24 Aralık 1918'de Erdel'in merkezi Kolozsvár'a girdi. Erdel yerleşimleri bu günden itibaren Romen işgali altındaydı; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Güneydeki kasabalarda denetim daha erkendir.",
     kaynak: "L. Balogh Béni, 'Erdély 1918 őszén', 2025, s.22-23 (real.mtak.hu/231117) · A. Irimieș, 'Romanian Cluj heroes of the Great War (1914-1919)', Journal of Romanian Literary Studies 42/2025"
   },
 

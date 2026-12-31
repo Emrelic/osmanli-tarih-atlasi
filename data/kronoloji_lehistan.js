@@ -201,7 +201,7 @@ window.KRONOLOJI_LEHISTAN = [
   d:"İsveç Vasa hanedanından Zygmunt'un seçilmesiyle Osmanlı'nın desteklediği adayların seçtirilmesi dönemi sona erdi. Yeni kralın İsveç tahtı iddiası, Polonya'yı kuzeyde uzun bir savaş sarmalına sokacaktı.",
   kaynak:"polonya" },
 
-{ kimlik:"m-011882","toprak":false,  t:"1596-01-01", b:"Brest Birliği — Rutenya Ortodoksları Roma'ya bağlandı", tur:"siyaset",
+{ "gun": "Ekim 1596", kimlik:"m-011882","toprak":false,  t:"1596-01-01", b:"Brest Birliği — Rutenya Ortodoksları Roma'ya bağlandı", tur:"siyaset",
   onem:4, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
   
   d:"Doğu ayinini koruyan ama papaya bağlanan Uniat (Grek Katolik) kilisesi kuruldu. Karar Ukrayna topraklarında derin bir bölünme yarattı ve elli yıl sonra Kazak ayaklanmasının en güçlü gerekçelerinden biri oldu.",
@@ -228,7 +228,7 @@ window.KRONOLOJI_LEHISTAN = [
 { kimlik:"m-012099","toprak":false,  t:"1610-07-04", b:"Kluşino Muharebesi — Moskova yolu açıldı", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri"],
   yer_id:"",
-  d:"Żółkiewski'nin kuvvetleri kat kat büyük bir Rus-İsveç ordusunu bozguna uğrattı ve Polonya garnizonu Moskova Kremlin'ine girdi. Rus tarihyazımının \"Karışıklıklar Devri\" dediği bu iki yıl, Polonya anlatısında doğuda erişilen en uç noktadır.",
+  d:"Żółkiewski'nin kuvvetleri kat kat büyük bir Rus-İsveç ordusunu bozguna uğrattı ve Polonya garnizonu Moskova Kremlin'ine girdi. Rus tarihyazımının \"Karışıklıklar Devri\" dediği dönemin bu evresi, Polonya anlatısında doğuda erişilen en uç noktadır.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Klušino mūšis» https://www.vle.lt/straipsnis/klusino-musis/ — «Vyko 1610 07 04 prie Klušino» ; el-kitabi", yer_kon:[55.658,34.93] },
 
 { kimlik:"m-012174","toprak":true,  t:"1618-12-11", b:"Deulino Mütarekesi — Smolensk ve Çernigov kazanıldı", tur:"antlasma",
@@ -363,7 +363,7 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Kahlenberg tepelerinden inen birleşik ordunun başında Sobieski, tarihin en büyük süvari hücumlarından birini yönetti ve iki aydır süren kuşatma bir günde dağıldı. Polonya ulusal anlatısında Viyana, \"Avrupa'nın kalkanı\" iddiasının doruğudur ve kralın imparatora yazdığı \"geldik, gördük, Tanrı fethetti\" sözü hafızaya kazınmıştır. Aynı gün Osmanlı tarihyazımında bir felaket olarak anılır — bu fark tesadüf değil, iki milletin kendi anlatısıdır.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-012838","toprak":false,  t:"1684-01-01", b:"Kutsal İttifak'a katılım (Linz)", tur:"ittifak",
+{ "gun": "Mart 1684", kimlik:"m-012838","toprak":false,  t:"1684-01-01", b:"Kutsal İttifak'a katılım (Linz)", tur:"ittifak",
   onem:4, dunya:4, kapsam:"dis", etiket:["ittifak","diplomasi","konu-diplomasi"],
   yer_id:"",
   d:"Papalık öncülüğünde Avusturya, Venedik ve Polonya Osmanlı'ya karşı ittifak kurdu; Rusya 1686'da katıldı. Cumhuriyet on altı yıl sürecek bir savaşa girdi ve bu savaş onu Rusya ile aynı safta buluşturarak siyasî bağımlılığın kapısını araladı.",

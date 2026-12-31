@@ -161,7 +161,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"27 Ekim 1924 (TDV 'Türkmenistan')",
   yer:"Taşkent", yer_id:"Taşkent",
   yer_kon:[41.31, 69.24],
-  d:"Rus Komünist Partisi'nin 12 Haziran 1924'te ilân ettiği karar doğrultusunda Türkistan'ın sınır ayrımı 27 Ekim'de tamamlandı. Buhara ve Harezm halk cumhuriyetleri ortadan kalktı; yerlerinde Özbek ve Türkmen sosyalist cumhuriyetleri ile Kazak, Kırgız, Karakalpak ve Tacik birimleri ortaya çıktı. Haritada Orta Asya'nın eski hanlık/emirlik sınırları yerini Sovyet cumhuriyet sınırlarına bıraktı.",
+  d:"Rus Komünist Partisi'nin 12 Haziran 1924'te ilân ettiği karar doğrultusunda Türkistan'ın sınır ayrımı 27 Ekim'de tamamlandı. Buhara ve Harezm halk cumhuriyetleri ortadan kalktı; yerlerinde Özbek ve Türkmen sosyalist cumhuriyetleri ile Kazak, Kırgız, Karakalpak ve Tacik birimleri ortaya çıktı. Böylece Orta Asya'nın eski hanlık/emirlik sınırları yerini Sovyet cumhuriyet sınırlarına bıraktı.",
   kaynak:"TDV İslâm Ansiklopedisi 'Türkmenistan' https://islamansiklopedisi.org.tr/turkmenistan : \"Bu çalışmalar 27 Ekim'de tamamlandı ve Türkistan'da Özbek, Kazak, Kırgız, Karakalpak, Tacik gibi sosyalist cumhuriyetler ortaya çıktı.\" · TDV 'Özbekistan' https://islamansiklopedisi.org.tr/ozbekistan (özet: 1924'te Özbekistan SSC kuruldu, emirlik ve hanlıklar tasfiye edildi)",
   ic_not_d:"Alıntılar WebFetch özetleyicisinin aktardığı Türkçe cümlelerdir; kelimesi kelimesine TDV gövdesinden olduğu varsayıldı. Buhara ve Harezm künyeleri 1924-01-01'de kapanıyor (künye ucu); TDV tasfiyeyi 1924 ayrımına bağlıyor — künye sorunları notuna bakın." },
 
@@ -3639,7 +3639,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"17 Eylül 1939 (USHMM)",
   yer:"Brest-Litovsk", yer_id:"Brest-Litovsk",
   yer_kon:[52.1, 23.69],
-  d:"Almanya'nın 1 Eylül saldırısından on altı gün sonra Sovyetler Birliği doğu Polonya'yı işgal etti; Polonya hükûmeti aynı gün ülkeyi terk etti. 28 Eylül'de iki devlet Polonya'yı gizli protokol doğrultusunda Bug hattı boyunca paylaştı. Haritada Polonya'nın doğu yarısı Sovyet yönetimine geçti.",
+  d:"Almanya'nın 1 Eylül saldırısından on altı gün sonra Sovyetler Birliği doğu Polonya'yı işgal etti; Polonya hükûmeti aynı gün ülkeyi terk etti. 28 Eylül'de iki devlet Polonya'yı gizli protokol doğrultusunda Bug hattı boyunca paylaştı. Böylece Polonya'nın doğu yarısı Sovyet yönetimine geçti.",
   kaynak:"USHMM Holocaust Encyclopedia 'Invasion of Poland, Fall 1939' https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939 : \"The Soviet Union invaded eastern Poland\" (17 Eylül 1939)",
   ic_not_d:"Polonya künyesinin kapanışı (1939-10-06) ayrı madde olabilir; bu madde yalnız Sovyet işgalidir." },
 
@@ -5820,7 +5820,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kolombiya yelkenlisi Ruby'nin bir Alman denizaltısınca batırılması üzerine Kolombiya hükûmeti resmî bildiriyle Almanya'nın bir dizi kışkırtmasız savaş eylemiyle kendisini Kolombiya'ya karşı 'savaş hâli'ne soktuğunu açıkladı. Senato ve Temsilciler Meclisi bu tutumu onayladı.",
   kaynak:"FRUS 1943 v06, belge 15 (Kolombiya Maslahatgüzarı Vargas Nariño'dan, 11 Aralık 1943) https://history.state.gov/historicaldocuments/frus1943v06/d15 (özet) · LoC Country Studies http://countrystudies.us/colombia/20.htm (özet)" },
 
-{ kimlik:"m-018303","toprak":true,  t:"1943-11-29",
+{ "ic_not": "TDV 'Yugoslavya' 29 Kasım 1943'te krallığa son verildiğini yazar; resmî kaldırılış 29 Kasım 1945.", kimlik:"m-018303","toprak":true,  t:"1943-11-29",
   b:"Avnoj ikinci toplantısı: Tito yönetimi yeni Yugoslavya'nın temelini attı",
   tur:"rejim",
   onem:4,
@@ -5831,7 +5831,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"29 Kasım 1943 (TDV Yugoslavya)",
   yer:"Jajce",
   yer_kon:[44.34, 17.27],
-  d:"Tito önderliğindeki komünist direniş hareketi 29 Kasım 1943'te krallığa son verdiğini ve federatif bir Yugoslavya kurulduğunu ilân etti. Londra'daki sürgün kraliyet hükümeti Müttefiklerce tanınmaya devam etti; iki yönetim 1945'e kadar yan yana var oldu.",
+  d:"Tito önderliğindeki komünist direniş hareketi 29 Kasım 1943'te federatif Yugoslavya'nın temelini attı; monarşi resmen 29 Kasım 1945'te kaldırıldı. Londra'daki sürgün kraliyet hükümeti Müttefiklerce tanınmaya devam etti; iki yönetim 1945'e kadar yan yana var oldu.",
   kaynak:"TDV İA 'Yugoslavya': \"29 Kasım 1943’te krallığa son verilerek Federatif Yugoslavya Halk Cumhuriyeti ... ilân edildi\"",
   ic_not_d:"ÇELİŞKİ (künyede zaten bildirildi): TDV bu tarihte 'krallığa son verildi' der; Columbia Tito maddesi (encyclopedia.com) 'November 1945' der ('Tito proclaimed the area as the Federal People's Republic of Yugoslavia in November 1945'). Toplantı yeri Jajce açılan kaynakta YOK — yer_kon temsilî; kaynak bulunursa doğrulanmalı. Harita kimliği değiştirilmemeli; madde rejim beyanıdır." },
 
@@ -6401,7 +6401,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"2 Kasım 1944 (USHMM)",
   yer:"Budapeşte",
   yer_kon:[47.5, 19.04],
-  d:"Eylül'de Macar sınırını geçen Kızılordu Budapeşte'ye saldırıya başladı; 1944-45 kışında şehir kuşatıldı. Alman ve Macar kuvvetleri başkenti savunurken Ok-Haç milisleri yahudilere şiddeti sürdürdü.",
+  d:"Eylül'de Macar sınırını geçen Kızılordu Budapeşte'ye saldırıya başladı; 1944-45 kışında şehir kuşatıldı. Alman ve Macar kuvvetleri başkenti savunurken Ok-Haç milisleri Yahudilere şiddeti sürdürdü.",
   kaynak:"USHMM '1944 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1944-key-dates : \"November 2, 1944: Soviets Begin an Attack on Budapest\"" },
 
 { kimlik:"m-018403","toprak":false,  t:"1944-12-22",

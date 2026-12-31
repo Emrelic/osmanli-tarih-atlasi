@@ -50,10 +50,10 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"Bulgaristan'ın savaşa Osmanlı yanında girmesi öncesinde imzalanan sözleşme, 1913 İstanbul Antlaşması'nın Osmanlı-Bulgar sınırını düzeltti. Hattın Doğu Trakya kesimi 1921'de Neuilly komisyonunca işaretlendi ve Lozan'da teyit edildi.",
   kaynak:"IBS No. 49 Bulgaria–Turkey (1965) s.10-12 — 'signed at Sofia, August 24 (September 6), 1915'" },
 
-{ kimlik:"m-017510","toprak":true,  t:"1920-01-01", devlet:"yunanistan", taraflar:["yunanistan","bulgaristan-kralligi"], hat:"d1920-yunan-isgal-bg",
+{ "gun": "Temmuz 1920", kimlik:"m-017510","toprak":true,  t:"1920-01-01", devlet:"yunanistan", taraflar:["yunanistan","bulgaristan-kralligi"], hat:"d1920-yunan-isgal-bg",
   b:"Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf değişti", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Edirne",
   etiket:["isgal","sinir","konu-siyasi","konu-askeri"],
-  d:"Temmuz 1920'de (gün bilinmiyor; tarih alanı yıl hassasiyetindedir) Yunan ordusu Edirne dahil Doğu Trakya'yı işgal etti. Hukukî Osmanlı-Bulgar hattı değişmedi, ama hattın Türk yakasında fiilen Yunan idaresi kuruldu. Sevr Antlaşması hiç yürürlüğe girmediği için bu durum hukukî değil fiilîdir. İşgal Mudanya Mütarekesi'yle sona erdi.",
+  d:"Temmuz 1920'de Yunan ordusu Edirne dahil Doğu Trakya'yı işgal etti. Hukukî Osmanlı-Bulgar hattı değişmedi, ama hattın Türk yakasında fiilen Yunan idaresi kuruldu. Sevr Antlaşması hiç yürürlüğe girmediği için bu durum hukukî değil fiilîdir. İşgal Mudanya Mütarekesi'yle sona erdi.",
   kaynak:"TDV edirne (M. Tayyib Gökbilgin): 'Temmuz 1920'de Yunan işgaline uğradı' — gün vermiyor" },
 
 

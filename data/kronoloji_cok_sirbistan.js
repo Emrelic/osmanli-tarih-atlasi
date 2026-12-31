@@ -73,7 +73,7 @@ window.KRONOLOJI_COK_SIRBISTAN = [
 { kimlik:"m-009788","toprak":true,  t:"1458-01-01", b:"Resava, Bela Stena ve Avala kaleleri Osmanlılara geçti — despotluk ikiye bölündü", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kayip","bolunme","konu-askeri","konu-siyasi"],
   yer_id:"Semendire", devlet:"sirp-despotlugu", gun:"1458 ilkbaharı (TDV)",
-  d:"Aralık 1456'da Đurađ'ın, iki yıl sonra oğlu Lazar'ın ölümüyle despotluk Macar yanlıları ile Osmanlı yanlıları arasında bölündü. Osmanlılar 1458 ilkbaharında Bela Stena, Resava, Viševac ve Žrnov (Avala) kalelerini aldılar; Semendire ise bir süre daha elden çıkmadı.",
+  d:"Aralık 1456'da Đurađ'ın, ardından oğlu Lazar'ın ölümüyle despotluk Macar yanlıları ile Osmanlı yanlıları arasında bölündü. Osmanlılar 1458 ilkbaharında Bela Stena, Resava, Viševac ve Žrnov (Avala) kalelerini aldılar; Semendire ise bir süre daha elden çıkmadı.",
   kaynak:"TDV `semendire`: 'Osmanlılar 862 (1458) ilkbaharında Bela Stena, Resava, Viševac ve Žrnov (Avala) kalelerini aldılar.'" },
 
 // ───────────────────────── OSMANLI DOĞRUDAN İDARESİ (sirbistan-eyaleti)
@@ -222,7 +222,7 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"Sırbistan, savaş öncesi sınırlarına ve statüsüne dönen bir barış imzaladı; toprak kaybetmedi ama hiçbir şey de kazanamadı. Barış on ay sürdü: Rusya Osmanlı'ya savaş açınca Sırbistan Aralık 1877'de yeniden savaşa girecektir.",
   kaynak:"M. B. Petrovich, A History of Modern Serbia (1976)." },
 
-{"kimlik":"m-016143","toprak":false,"t":"1878-01-10","b":"Sırp ordusu yedi haftalık kuşatmadan sonra Niş'i aldı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["toprak-kazanc","kusatma","konu-askeri"],"yer_id":"Niş","devlet":"sirbistan-prensligi","gun":"10 Ocak 1878 (gün: Petrovich; TDV 'Ocak 1878')","d":"Osmanlı kuvvetlerinin büyük bölümü Plevne'de bağlıyken Sırplar Niş'i kuşatıp ele geçirdi. Şehir Berlin Kongresi'yle Sırbistan'a bırakıldı; TDV'nin aktardığı İngiliz konsolos raporuna göre Müslüman nüfus birkaç ay içinde 8300'den 300'e indi.","kaynak":"TDV `nis`: '1878 yılının Ocak ayında … yedi hafta süren kuşatmanın ardından Niş'i ele geçirdiler.' Gün: M. B. Petrovich (1976).","ic_not":"toprak:false: haritadaki kırılma 11 Ocak 1878’dir (m-958001, kalenin devri); bu madde kapitülasyon gününü anlatır · GEZI-OSMANLI6-3012"},
+{"kimlik":"m-016143","toprak":false,"t":"1878-01-10","b":"Sırp ordusu yedi haftalık kuşatmadan sonra Niş'i aldı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["toprak-kazanc","kusatma","konu-askeri"],"yer_id":"Niş","devlet":"sirbistan-prensligi","gun":"10 Ocak 1878 (gün: Petrovich; TDV 'Ocak 1878')","d":"Osmanlı kuvvetlerinin büyük bölümü Plevne'de bağlıyken Sırplar Niş'i kuşatıp ele geçirdi. Şehir Berlin Kongresi'yle Sırbistan'a bırakıldı; bir İngiliz konsolos raporuna göre Müslüman nüfus birkaç ay içinde 8300'den 300'e indi.","kaynak":"TDV `nis`: '1878 yılının Ocak ayında … yedi hafta süren kuşatmanın ardından Niş'i ele geçirdiler.' Gün: M. B. Petrovich (1976).","ic_not":"toprak:false: haritadaki kırılma 11 Ocak 1878’dir (m-958001, kalenin devri); bu madde kapitülasyon gününü anlatır · GEZI-OSMANLI6-3012"},
 
 // ───────────────────────── SIRBİSTAN KRALLIĞI
 

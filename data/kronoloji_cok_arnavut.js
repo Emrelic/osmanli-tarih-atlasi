@@ -78,11 +78,11 @@ window.KRONOLOJI_COK_ARNAVUT = [
   d:"İtalya'daki Napoli seferinden dönen İskender Bey, padişahın bizzat büyük bir orduyla harekete geçmesi üzerine yeniden boyun eğip bir antlaşma imzaladı. Barış aynı yazın sonuna kadar sürdü.",
   kaynak:"TDV `iskender-bey`: 'Ertesi bahar bizzat padişah büyük bir orduyla o tarafa hareket edince boyun eğerek 27 Nisan 1463'te bir anlaşma daha yaptı (Âşıkpaşazâde).'", ic_not_ikiz:"IKIZ-3112: devletler.js 1463-04-27 «İskender Bey ile Osmanlılar arasında yeni bir anlaşma yapıldı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey" },
 
-{ kimlik:"m-009857","toprak":false,  t:"1463-08-20", b:"İskender Bey Venedik'le anlaşıp Osmanlı-Venedik savaşına katıldı", tur:"ittifak",
+{ "taraflar": ["arnavutluk-iskenderbey","venedik"], kimlik:"m-009857","toprak":false,  t:"1463-08-20", b:"İskender Bey Venedik'le anlaşıp Osmanlı-Venedik savaşına katıldı", tur:"ittifak",
   onem:4, dunya:2, kapsam:"dis", etiket:["ittifak","savas","konu-diplomasi","konu-askeri"],
   yer_id:"", odak_yer:"Akçahisar", devletler:["arnavutluk-iskenderbey","venedik"],
   d:"Osmanlı-Venedik savaşının patlaması üzerine İskender Bey, Nisan'da yaptığı barışı bozarak Venedik'le ittifak kurdu. Bu adım Arnavut direnişini on altı yıl sürecek büyük Osmanlı-Venedik savaşının bir cephesine dönüştürdü; Venedik de İskender Bey'in ölümünden sonra onun mirasçısı olduğunu bu anlaşmaya dayanarak iddia edecektir.",
-  kaynak:"TDV `iskender-bey`: 'Ancak yazın Osmanlı-Venedik savaşı başlayınca İskender Bey Venedikliler'le anlaştı (20 Ağustos 1463).' · TDV `arnavutluk`: Venedik'in 1463 antlaşmasına dayanarak mirasçılık iddiası." },
+  kaynak:"TDV `iskender-bey`: 'Ancak yazın Osmanlı-Venedik savaşı başlayınca İskender Bey Venedikliler'le anlaştı (20 Ağustos 1463).' · TDV `arnavutluk`: Venedik'in 1463 antlaşmasına dayanarak mirasçılık iddiası. · TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey" },
 
 { kimlik:"m-009883","toprak":false,  t:"1466-01-01", b:"İlbasan Kalesi kuruldu — Kruya'ya karşı kalıcı Osmanlı üssü", tur:"idari",
   onem:4, dunya:1, kapsam:"dis", etiket:["idari","mimari","konu-askeri","konu-idari"],

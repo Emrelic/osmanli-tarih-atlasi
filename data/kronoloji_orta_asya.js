@@ -760,7 +760,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { taraflar: ["sovyet-rusya", "alas-ozerkligi"], kimlik:"m-017431","toprak":true,  t:"1919-01-01", b:"Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı", tur:"son", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","isgal","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Orenburg",
-  d:"İç savaşın sona ermesinden sonra 1919'da Kızılordu birlikleri Kazakistan'ı işgal ederek özerk Kazakistan'ın yerine 20 Ağustos 1920'de Kazak Özerk Sovyet Sosyalist Cumhuriyeti'ni kurdu. 1924'te yeni Sovyet cumhuriyetlerinin teşkili sırasında ilâve edilen topraklarla Kazakistan'ın bugünkü sınırları belirlendi.",
+  d:"1919'da Kızılordu birlikleri Kazakistan'ı işgal ederek özerk Kazakistan'ın yerine 20 Ağustos 1920'de Kazak Özerk Sovyet Sosyalist Cumhuriyeti'ni kurdu. 1924'te yeni Sovyet cumhuriyetlerinin teşkili sırasında ilâve edilen topraklarla Kazakistan'ın bugünkü sınırları belirlendi.",
   kaynak:"kazakistan (TDV) — gün YAKLAŞIK" },
 
 // === F) KIRGIZLAR ==========================================================
@@ -796,7 +796,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { taraflar: ["rusya"], kimlik:"m-015801","toprak":true,  t:"1864-01-01", b:"Kırgızlar Rus hâkimiyetine girdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"", odak_yer:["Narın (Naryn)", "Issık Göl havzası", "Oş"],
-  d:"Kâşgar'a giren Sâdık Bey 1864'te Ruslara tâbi oldu ve Kırgızların yaşadığı topraklar Rus idaresine geçti. Bu topraklar 1917'ye kadar Türkistan Genel Valiliği'nin Semireçen, Siriderya, Fergana ve Semerkant bölgelerine dahil edildi.",
+  d:"Kâşgar'a giren Sâdık Bey 1864'te Ruslara tâbi oldu ve Kırgızların yaşadığı topraklar Rus idaresine geçti. Bu topraklar 1917'ye kadar Türkistan Genel Valiliği'nin Semireçye, Sirderya, Fergana ve Semerkant bölgelerine dahil edildi.",
   kaynak:"kirgizlar (TDV)" },
 
 { taraflar: ["rusya"], kimlik:"m-016790","toprak":false,  t:"1911-01-01", b:"İlk Kırgızca kitaplar basıldı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
