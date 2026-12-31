@@ -47,7 +47,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Bu ve öteki Okyanusya yerleşim kuruluşları için başlıktaki ANA BULGU'ya bak. Kuruluşun hukukî/arazi ayrıntıları (satın alma vb.) bu maddeye BİLEREK alınmadı, kaynaktan sınanmadı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ (madde metni): Te Ara özetine göre yeni kasabanın inşası 15 Eylül 1840'ta başladı; başkentlik Mart 1841'den itibaren Auckland'dadır. 18 Eylül 1840 kuruluş töreni yalnız Vikipedi türevi sonuçta geçti; Te Ara'dan doğrulanmadı. Te Ara sayfaları 403/açılmadı. [k2: Te Ara 'capital city' (https://teara.govt.nz/en/capital-city; arama özeti)] ÖNERİ (uygulanmadı, karar KASA/Emre): b'deki 'başkenti olarak kurdu' ifadesi 18 Eyl 1840 günüyle uyumsuz: 'Auckland'ı kurdu' olarak daralt ya da başkentlik (Mart 1841) ayrı madde yap; gün için 15 Eyl inşa / 18 Eyl tören ayrımını beyan et." },
 
 { kimlik:"m-015789","toprak":true,  odak_yer:["Auckland"], t:"1863-07-12", b:"Yeni Zelanda ordusu Mangatawhiri'yi geçip Waikato'yu işgal etti", tur:"savas", onem:4, dunya:1, kapsam:"ic",
-  etiket:["savas","isgal","toprak-kazanc","konu-askeri","konu-siyasi","yeni-zelanda"], yer_id:"", taraflar:["yeni-zelanda"],
+  etiket:["savas","isgal","toprak-kazanc","konu-askeri","konu-siyasi","yeni-zelanda"], yer_id:"", taraflar:["yeni-zelanda","maori-kingitanga"],
   d:"Vali George Grey'in emriyle Korgeneral Cameron komutasındaki İngiliz ve koloni birlikleri Temmuz 1863'te Mangatawhiri Deresi'ni geçerek Maori Kīngitanga (Kral Hareketi) toprağı olan Waikato havzasını işgal etti. Sonraki aylarda savaş kuzeyden Waikato boyunca ilerledi, Aralık 1863'te çıkan Yeni Zelanda Yerleşim Yasası ile isyan eden kabilelerin toprakları müsadereye açıldı. Bu savaş, Kuzey Ada'nın iç kesimlerinin Yeni Zelanda hükümetinin denetimine girmesinin başlangıcıdır.",
   kaynak:"James Belich, The New Zealand Wars and the Victorian Interpretation of Racial Conflict (Auckland UP, 1986) · Te Ara, «Waikato War». Sayfa verilmedi (açılmadı).",
   ic_not_ham_gun:"12 Temmuz 1863 (Belich/Te Ara'da bilinen işgal başlangıcı; sayfa doğrulanmadı — hafızadan yazıldı, web'de ayrıca sınanmadı)", gun:"12 Temmuz 1863 (gün kesin değil)",
@@ -258,7 +258,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
 
 
 { kimlik:"m-015309","toprak":true,  t:"1840-02-06", b:"Waitangi Antlaşması: Birleşik Kabileler Konfederasyonu dönemi sona erdi, Kuzey Maori İngiliz egemenliğini tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","antlasma","toprak-kayip","yeni-zelanda"], yer_id:"Waitangi (Bay of Islands)", taraflar:["yeni-zelanda-birlesik-kabileler","yeni-zelanda","ingiltere"],
+  etiket:["konu-siyasi","antlasma","toprak-kayip","yeni-zelanda"], yer_id:"Waitangi (Bay of Islands)", taraflar:["yeni-zelanda-birlesik-kabileler","yeni-zelanda","ingiltere","maori-iwi"],
   d:"1835'te Waitangi'de bağımsızlık bildirisini imzalayan Kuzey Maori rangatira, 6 Şubat 1840'ta Waitangi Antlaşması ile İngiliz Tacı'nın egemenliğini tanıdı; 1835 konfederasyonu bu tarihte yerini Yeni Zelanda kolonisine bıraktı.",
   kaynak:"Atlasın mevcut kronoloji_ingiltere maddesi (6 Şubat 1840 Waitangi Antlaşması); DigitalNZ 32375930 (He Whakaputanga 28 Ekim 1835, Waitangi) — sayfa AÇILDI. Archives New Zealand antlaşma zaman çizelgesi sayfası boş döndü (açılamadı).",
   ic_not_ham_gun:"6 Şubat 1840 (mevcut atlas maddesi; Archives NZ sayfası açılamadı)", gun:"6 Şubat 1840",

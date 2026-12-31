@@ -207,3 +207,30 @@ G186	P294	m-028408	data/kronoloji_sinir_maddesiz3012.js	m-028409	data/devletler.
 G186	P295	m-028408	data/kronoloji_sinir_maddesiz3012.js	m-016457	data/kronoloji_cok_ince_gd_asya.js	silindi	aynı olay; özgün bilgi kalana eklendi; Hawaii Krallığı devrilen taraf	
 G187	P296	m-013944	data/olaylar_gezginler.js	m-013946	data/kronoloji_cok_okyanusya.js	silindi	aynı keşif; S1'in günleri eklendi, S2'de yeni bilgi yok	18/20 Ocak günü kurum sayfasına (NPS) dayanıyor, akademik kaynak değil; kalanın t'si 1778-01-01 kaldı — silinenin kaynak alanı — denenmedi
 G187	P297	m-013944	data/olaylar_gezginler.js	m-026432	data/devletler.js	silindi	aynı keşif; S1'in günleri eklendi, S2'de yeni bilgi yok	18/20 Ocak günü kurum sayfasına (NPS) dayanıyor, akademik kaynak değil; kalanın t'si 1778-01-01 kaldı — silinenin kaynak alanı — denenmedi
+G188	P298	m-013961	data/kronoloji_cok_okyanusya.js	m-026437	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	kalan, G189 kalanıyla (m-013962) aynı olay görünüyor — iki kayıt — denenmedi
+G189	P299	m-013962	data/olaylar_gezginler.js	m-026437	data/devletler.js	zaten-silindi	aynı olay; özgün bilgi kalana eklendi	kalan, G188 kalanıyla (m-013961) aynı olay görünüyor — iki kayıt — denenmedi
+G190	P301	m-018771	data/kronoloji_sinir_halef_1923_2000.js	m-031147	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	Tabai bilgisinin kaynağı belirli değil ('web araması') — silinenin kaynak alanı — denenmedi
+G191	P304	m-018718	data/kronoloji_sinir_halef_1923_2000.js	m-030763	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G192	P305	m-018752	data/kronoloji_sinir_halef_1923_2000.js	m-030994	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G193	P306	m-018530	data/kronoloji_sinir_halef_1923_2000.js	m-029946	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G194	P308	m-018797	data/kronoloji_sinir_halef_1923_2000.js	m-031376	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G195	P309	m-018798	data/kronoloji_sinir_halef_1923_2000.js	m-031379	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G196	P310	m-018799	data/kronoloji_sinir_halef_1923_2000.js	m-031378	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G197	P312	m-013331	data/olaylar_umit19_asiret_1119.js	m-026092	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G198	P313	m-016600	data/kronoloji_sinir_maddesiz3012.js	m-028617	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G199	P314	m-013783	data/kronoloji_cok_once1281_hint_amerika.js	m-026343	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G200	P316	m-014758	data/kronoloji_cok_once1281_hint_amerika.js	m-027032	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	savaş günü 12 Kasım 1815 (silinen) akademik kaynak cümlesiyle görülmüyor, yazılmadı — silinenin kaynak alanı — denenmedi
+G201	P317	m-039561	data/devletler.js	m-027440	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G202	P318	m-012437	data/olaylar_gezginler.js	m-025672	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G203	P320	m-018683	data/kronoloji_sinir_okyanusya.js	m-030559	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G204	P321	m-200211	data/kronoloji_sinir_halef_1923_2000.js	m-030559	data/devletler.js	zaten-silindi	aynı olay; silinen G203'te de aynı kayıt	
+G205	P324	m-018783	data/olaylar_2s_1114_d5.js	m-031197	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G206	P325	m-014968	data/kronoloji_cok_okyanusya.js	m-027186	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G207	P328	m-015667	data/kronoloji_cok_okyanusya.js	m-027707	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G208	P331	m-018782	data/kronoloji_cok_okyanusya.js	m-031197	data/devletler.js	zaten-silindi	aynı olay; silinen G205'te de aynı kayıt	
+G209	P333	m-015309	data/kronoloji_cok_okyanusya.js	m-027412	data/devletler.js	silindi	aynı olay, yeni bilgi yok; Maori iwileri antlaşmanın imzacısı	
+G210	P335	m-015789	data/kronoloji_cok_okyanusya.js	m-027788	data/devletler.js	silindi	aynı olay, yeni bilgi yok; Kīngitanga işgal edilen taraf	
+G211	P336	m-016722	data/kronoloji_cok_okyanusya.js	m-028745	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G212	P337	m-017054	data/kronoloji_cok_1dunya_B.js	m-028898	data/devletler.js	silindi	aynı olay, yeni bilgi yok; Avustralya çıkarmanın tarafı	
+G213	P338	m-018542	data/kronoloji_sinir_halef_1923_2000.js	m-029963	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G214	P339	m-018675	data/kronoloji_sinir_halef_1923_2000.js	m-030525	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
