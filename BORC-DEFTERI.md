@@ -4729,3 +4729,28 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] B-ORTAAVRUPA-3112-17 (işgal günü abi merkezden ya da alt/üst sınır): Hoogstraten 10 Ekim 1914 (Anvers'in günü, kent günü DENENMEDİ) · Čakovec Nisan 1941: KAPANDI (16 Nisan 1941, D. Kovačić, Polemos 13/2, 2010, PDF s. 3; m-959171 ve isg düzeltildi) · Worms 9 Aralık 1918 (Mainz'ın günü; Fransız garnizonu Landesarchivverwaltung Rheinland-Pfalz panolarıyla teyitli, giriş günü BULUNAMADI) ve 9-10 Temmuz 1945 (DENENMEDİ) · Kaiserslautern ve Speyer Kasım 1918 sonu (HLB yalnız ay verir) · Kaiserslautern ve Speyer'in Fransızlara devri Temmuz 1945 (gün Mainz'dan, DENENMEDİ).
 - [ ] B-ORTAAVRUPA-3112-18: Bavyera Konsey Cumhuriyeti künyesinin sonu ve m-029115 3 Mayıs 1919'dadır, kaynağı Vikipedi'dir; Münih noktası 2 Mayıs'a (LeMO) alındı. Künye günü Ç-MUNIH-1919 kapanınca düzeltilecek (Historisches Lexikon Bayerns «Räterepublik Baiern» DENENMEDİ).
 - [ ] B-ORTAAVRUPA-3112-19 (denetçi, 31.12.2026): m-959170 (Kumba, 1916) kaynağındaki Larousse, «Cameroun» maddesi doğrulanamadı (AÇILAMADI). Olgu Versay md. 119 ile ayakta, işgal günü üst sınır (bkz. B-ORTAAVRUPA-3112-12); akademik ikinci kaynak DENENMEDİ.
+
+## AFRIKA2-0101 (1 Ocak 2027, dal duzelt-afrika2-0101)
+
+- [ ] B-AFRIKA2-0101-01 (bulunamadı): Natalia'nın kuruluş günü ve Entoto/Addis Ababa çevresinin Şeva sahipliği. GHA'da yalnız yıl/bölge düzeyi.
+- [ ] B-AFRIKA2-0101-02 (açılamadı): Kansala: 24 Mayıs 1867 günü ve koordinat yalnız Vikipedi'de. Incipit kazı raporu açılamadı; koordinat yaklaşık. Kaabu başkentinin kuruluş yılı da bulunamadı.
+- [ ] B-AFRIKA2-0101-03 (denenmedi): Anyam-Godo'nun koordinatı ve bugünkü Agnam ile özdeşliği; Kane 2004 (The First Hijra) okunmadı.
+- [ ] B-AFRIKA2-0101-04 (bulunamadı): Birnin Kebbi'nin 1805'te düşüşü (13 ya da 15 Nisan): gün veren akademik kaynak bulunamadı, yıl yazıldı.
+- [ ] B-AFRIKA2-0101-05 (bulunamadı): Dendi: Lulami'nin yeri; 1901 yılı yalnız Vikipedi; 1591-1790 arası noktasız. Gaya'nın 1790 ve 1909 uçları zayıf.
+- [ ] B-AFRIKA2-0101-06 (denenmedi): Osu kalesi 1693 (m-025936) yalnız Vikipedi. Akyem ve Ga devletlerinin künyesi yok; Whydah 1702 teyitsiz.
+- [ ] B-AFRIKA2-0101-07 (bulunamadı): Surame'nin 1722-1805 sahibi (Zamfara mı Gobir mi). Debre Berhan ve Ankober'in abi merkez bağı coğrafî çıkarım.
+- [ ] B-AFRIKA2-0101-08 (bulunamadı): Zinder/Damagaram 1731, 1736 yılları yalnız Vikipedi ve künyeden (GHA «XVIII. yüzyıl başı»). 1899 yılı africanhistoryextra.com'dan; akademik teyit gerek.
+- [ ] B-AFRIKA2-0101-09 (bulunamadı): Solima'nın 1720 kuruluşu; Agadez Sultanlığı'nın 1405 kuruluşu (Minahan metni okunmadı).
+- [ ] B-AFRIKA2-0101-10 (denenmedi): Gao: GHA IV Tuareglerin 1433 dolayında «belki Gao'yu da» aldığını yazar; atlas 1464'e dek Mali. Danki savaşının 1549 yılı okunan GHA'da yok.
+- [ ] B-AFRIKA2-0101-11 (bulunamadı): Maryland (1834-1857) künyesi yok; Harper o arada Kru-Grebo görünür. Zwedru'nun 1857'de Liberya'ya geçişi yaklaşıklık (iç bölge fiilen daha geç).
+- [ ] B-AFRIKA2-0101-12 (açılamadı (TDV 403, 01.01.2027)): Dehlek: Habeş bağlılığının 1397 sonrası süresi ve Özdemir Paşa'nın adayı aldığı yıl. Atlas 1557 der, TDV «Dehlek» Yemen fethi sırasını (1555 öncesi) ima eder.
+- [ ] B-AFRIKA2-0101-13 (bulunamadı): Bunyoro: Rwengabi savaşının ayı (Şubat 1886) yalnız Vikipedi; Kasagama'nın Toro tahtına çıkışının ayı (Nisan 1891) yalnız gazete. İkisi de yıl yazıldı. Sidamo'nun 1891 yılı akademik teyitsiz (GHA: 12 Şubat 1893 öncesi).
+- [ ] B-AFRIKA2-0101-14 (bulunamadı): Ngoni: Zvangendaba'nın ölümü (1848) ve Zambezi geçişi (1835) GHA'da okunan sayfalarda yok; Songea ve Njombe 1848 bölge düzeyinde yaklaşıklık. Mankhamba 1800-1891 beyanlı boşluk.
+- [ ] B-AFRIKA2-0101-15 (denenmedi): Kazembe: IV. Kazembe 1805 yalnız Britannica. Bemba: Çiti Muluba göçü 1650 geleneğe dayanır. Matamba 1744 sonrası doğrudan Portekiz gösterilir, madde sözde bağlılık der: Emre/denetim kararı.
+- [ ] B-AFRIKA2-0101-16 (karar): Emîr Ali Bey seferleri (1585, 1589): Makdişu, Mombasa ve Pate'nin Osmanlı bağlılığı haritada yok. Kilve 1512 sonrası Portekiz'e bağlı emîr dönemi de doğrudan Portekiz. Varsayılan: değiştirilmedi. Ndongo'nun düşüş günü (29 Kasım 1671) yalnız EBSCO, yıl yazıldı.
+- [ ] B-AFRIKA2-0101-17 (bulunamadı): Fante Konfederasyonu (1868-1873) topraksız: Mankessim noktası yok, sınırını veren kaynak okunmadı (GHA VI yalnız meclis ve anayasayı anlatır).
+- [ ] B-AFRIKA2-0101-18 (bulunamadı): Beja Krallıkları topraksız: merkez ve tarihli sahiplik veren akademik kaynak yok (A. Paul 1954 okunmadı).
+- [ ] B-AFRIKA2-0101-19 (denenmedi): Eksik noktalar: Senudebou, Médine, Tidjikja, Barra, Bure (Siguiri), Sansanding, Osogbo, Birnin Zamfara, Alkalava, Lucena, Mbe (Tio başkenti), Zuurveld (Xhosa 1779-1812), Mutapa'nın Zambezi çekirdeği. Hosaena (Hadiya) 1281'den Habeşistan görünür, oysa 1894'e dek direndi.
+- [ ] B-AFRIKA2-0101-20 (bulunamadı): 1281 başlangıçlı künyelerden Tiv, Birom, Kel Adag, İvellemmedan, Kaonde-İla, kuzey Kenya halkları için GHA IV-V'te kuruluş/yerleşme yılı yok; madde metni «bilinmiyor» der.
+- [ ] B-AFRIKA2-0101-21 (denenmedi): Svaziland'ın İngiliz idaresine geçişi: archontology.org 25 Haziran 1903, SAHO 1906. Tanca sözleşmesinin günü (18 Aralık 1923) ve yürürlüğü (14 Mayıs 1924) akademik cümleyle görülmedi, 1923 yıl yazıldı.
+- [ ] B-AFRIKA2-0101-22 (denenmedi): denetim/TOPRAKSIZ-SINIF-0101.tsv'deki Afrika dışı «gerçek eksik adayı» künyeler elle sınanmadı; sınıf betik hükmüdür (Osmanlı toprağı gerçek eksik sanılabilir).

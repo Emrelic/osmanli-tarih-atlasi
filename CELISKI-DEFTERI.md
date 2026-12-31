@@ -3056,3 +3056,36 @@ LeMO, Chronik 1944: 6 Ekim · Somlyai - Karsai (1970): 23 Eylül, Battonya · Ma
 
 ## Ç-MACAR-KENTLERI-1944 — Peçuy, Mohaç, Košice ve Uyvar hangi gün alındı (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
 Peçuy: 28 Kasım (Somlyai - Karsai) / 29 Kasım (Magyarország a XX. században) · Mohaç: 28 / 27 Kasım (aynı kaynaklar) · Košice: 19 Ocak (Nesvadba 1970; Magyarország a XX. században) / 20 Ocak (Rýzner 1955) · Uyvar: 29 Mart (Nesvadba) / 30 Mart (Rýzner). KARAR: 28 Kasım, 28 Kasım, 19 Ocak, 29 Mart. DURUM: Košice KAPALI (iki kaynak), ötekiler AÇIK.
+
+## Ç-DENYANKE-KURULUS — Denyanke hanedanı ne zaman kuruldu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Barry): 1490'lar · UNESCO General History of Africa IV ve TDV: 1512. KARAR: 1512. DURUM: AÇIK.
+
+## Ç-AKWAMU-GA — Akwamu Ga başkentini ne zaman aldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Boahen, PDF s. 442): 1681 · Britannica: 1677 (kaynak sayılmaz). KARAR: 1681. DURUM: KAPALI.
+
+## Ç-KANTA-OLUM — Kebbi hükümdarı Kanta ne zaman öldü (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Okunan kayıtlarda 1554, 1556 ve 1561. DURUM: AÇIK.
+
+## Ç-KEBBI-KURUCU — Birnin Kebbi'yi kim kurdu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Lugard: 1544, başka bir hükümdar · UNESCO General History of Africa IV: Kanta. DURUM: AÇIK.
+
+## Ç-NATAL-1842 — Port Natal kuşatması ne zaman kaldırıldı ve Natal ne zaman ilhak edildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Kuşatma 24 ya da 26 Haziran 1842: AÇIK. İlhak 4 ya da 12 Mayıs 1843: KARAR 12 Mayıs, KAPALI.
+
+## Ç-NIORO-1855 — Nioro ve Kaarta el-Hâc Ömer'e ne zaman geçti (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «el-Hâc Ömer»: Kaarta 11 Kasım 1854 · UNESCO General History of Africa VI (Ly-Tall, PDF s. 641): Nioro'ya giriş 11 Nisan 1855 · Sow (IRD 2014): 1855. KARAR: 11 Nisan 1855 (TDV'ye karşı iki kaynak yılda birleşiyor; günü yalnız GHA verir). DURUM: KAPALI.
+
+## Ç-KONG-YIKIM — Kong'u kim, ne zaman yıktı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «Fildişi Sahili»: 1895, Fransızlar · UNESCO General History of Africa VII (PDF s. 151): Mayıs 1897, Samori. KARAR: Samori, Mayıs 1897. DURUM: AÇIK (ikinci bağımsız kaynak okunmadı).
+
+## Ç-MARYLAND-1857 — Maryland Liberya'ya ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «Liberya»: 1857 · UNESCO General History of Africa VI (Daget, PDF s. 108): 1856. KARAR: 1857 (TDV). DURUM: AÇIK.
+
+## Ç-JOLOF-DAGILMA — Jolof birliği ne zaman dağıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V: PDF s. 96 «1520'ye doğru», PDF s. 326 XVI. yüzyılın ikinci yarısı · atlas künyesi: Danki savaşı 1549. KARAR: 1549 kaldı. DURUM: AÇIK.
+
+## Ç-TIMBUKTU-1430 — Tuaregler Timbuktu'yu ne zaman aldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Atlas: 1430 · UNESCO General History of Africa IV (PDF s. 198): 1433 dolayı. KARAR: 1430 kaldı. DURUM: AÇIK.
+
+## Ç-SIDAMO-1891 — Sidamo Habeşistan'a ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
