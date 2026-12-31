@@ -226,6 +226,13 @@
    "alanlar": []
   },
   {
+   "kimlik": "m-024913",
+   "dosya": "data/devletler.js",
+   "t": "1507-05-20",
+   "eski_t": "1507-05-24",
+   "alanlar": []
+  },
+  {
    "kimlik": "m-024952",
    "dosya": "data/devletler.js",
    "t": "1512-01-01",
@@ -890,13 +897,11 @@
   {
    "kimlik": "m-010419",
    "dosya": "data/kronoloji_cok_orta_asya2.js",
-   "t": "1502-01-01",
-   "eski_t": "1505-01-01",
+   "t": "1505-01-01",
    "alanlar": [
     "d"
    ],
-   "gun": "1502",
-   "d": "Şeybânî Muhammed Han, Timurlu Hüseyin Baykara'nın vasallarının elindeki Harezm bölgesini (Ürgenç, Hîve, Hazarasp ve çevresi) 1502'de aldı. Fetih, aynı yılların Semerkant-Buhara-Herat fetihleriyle birlikte Timurlu Devleti'nin sonunu getirdi (Herat 1507). Harezm'in Özbek hâkimiyeti kısa sürdü; 1510'da Şeybânî'nin ölümünden sonra bölge Yadigâroğulları'nın (Hîve Hanlığı) eline geçti."
+   "d": "Şeybânî Muhammed Han, Timurlu Hüseyin Baykara'nın vasallarının elindeki Harezm bölgesini (Ürgenç, Hîve, Hazarasp ve çevresi) on ay süren bir kuşatmanın ardından 1505'te aldı. Fetih, bu yılların Semerkant-Buhara-Herat fetihleriyle birlikte Timurlu Devleti'nin sonunu getirdi (Herat 1507). Harezm'in Özbek hâkimiyeti kısa sürdü; 1510'da Şeybânî'nin ölümünden sonra bölge Yadigâroğulları'nın (Hîve Hanlığı) eline geçti."
   },
   {
    "kimlik": "m-014422",
@@ -1520,7 +1525,7 @@
   {
    "kimlik": "m-010444",
    "dosya": "data/kronoloji_ozbek.js",
-   "t": "1507-05-01",
+   "t": "1507-05-20",
    "eski_t": "1507-01-01",
    "alanlar": []
   },
@@ -2084,6 +2089,17 @@
    "eski_b": "IV. Henri'nin fermanıyla Foix Kontluğu ve Tarascon-sur-Ariège dahil kişisel mülkleri Fransa tacına bağlandı"
   },
   {
+   "kimlik": "m-018555",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1948-04-01",
+   "eski_t": "1948-03-12",
+   "alanlar": [
+    "d"
+   ],
+   "gun": "Nisan 1948",
+   "d": "Orchha, Nisan 1948'de kurulan Vindhya Pradeş birliğine Bundelkhand ve Baghelkhand'ın öteki prenslikleriyle birlikte katıldı."
+  },
+  {
    "kimlik": "m-008311",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1340-06-27",
@@ -2278,16 +2294,34 @@
     "d"
    ],
    "b": "Yâkub Beg Kuça'yı ele geçirdi; Kuça Hocaları (Râşidîn Hoca) yönetimi sona erdi",
-   "d": "Yâkub Beg 1866'da Hoten'i, 5 Haziran 1867'de Kuça'yı ele geçirdi; 1868'de Turfan ve Kumul'u kendine bağladı."
+   "d": "Yâkub Beg 1866'da Hoten'i, 5 Haziran 1867'de Kuça'yı ele geçirdi. Aksu ve Karaşehir de Kuça Hocaları'ndan onun yönetimine geçti. 1868'de Turfan ve Kumul'u kendine bağladı."
+  },
+  {
+   "kimlik": "m-010457",
+   "dosya": "data/kronoloji_timurlu.js",
+   "t": "1507-05-20",
+   "eski_t": "1507-05-24",
+   "alanlar": []
   },
   {
    "kimlik": "m-018622",
    "dosya": "data/olaylar_2s_1114_d5.js",
    "t": "1956-03-02",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "yer"
    ],
-   "d": "2 Mart 1956'da imzalanan bağımsızlık antlaşmasıyla 1912'den beri süren Fransız himayesi sona erdi; Selâ ve Rabat bağımsız Fas Krallığı'nın toprağı oldu. İspanya Fas'ın bağımsızlığını 7 Nisan 1956'da Madrid'de imzalanan ortak bildiriyle tanıdı (UNTS No. 22464). Bildiri 1912 Fez Antlaşması'nı geçersiz kıldı; Tanca Ekim 1956'da birleşti."
+   "b": "Fas'ın bağımsızlığı: Fransız himayesi sona erdi",
+   "d": "2 Mart 1956'da imzalanan antlaşmayla 1912'den beri süren Fransız himayesi sona erdi; Fransız bölgesindeki bütün şehirler (Rabat, Selâ, Fes, Merakeş, Miknâs, Dârülbeyzâ, Agadir, Safi, Tâze, Vecde, Tarûdant ve ötekiler) bağımsız Fas'ın toprağı oldu. Kuzeydeki İspanyol himaye bölgesi (Tıtvân, Arâiş, Kasrülkebîr, Şefşâven) bu antlaşmanın dışındaydı: İspanya bağımsızlığı 7 Nisan 1956'da Madrid'de imzalanan ortak bildiriyle tanıdı (UNTS No. 22464). Tanca Ekim 1956'da birleşti.",
+   "yer": "Rabat, Selâ, Fes, Merakeş, Miknâs, Dârülbeyzâ, Agadir, Vecde ve Fransız himayesindeki öteki şehirler"
+  },
+  {
+   "kimlik": "m-010456",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1507-05-20",
+   "eski_t": "1507-05-24",
+   "alanlar": []
   },
   {
    "kimlik": "m-010605",
