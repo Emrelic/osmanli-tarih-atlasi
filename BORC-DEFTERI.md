@@ -4409,3 +4409,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-210 (01.01.2027, HAVVA, harita gezisi): m-011285 (Bâbürlüler, 1555-1556): Pânipat 5 Kasım 1556'ya dek Sûrî, çevresi Bâbürlü; haritada kopuk ada kalıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-211 (01.01.2027, HAVVA, harita gezisi): m-945006 (Kunduz): madde Bâbür'ün aldığını söylüyor, veride Kunduz 1511-1584 arası beyanlı boşluk. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-212 (01.01.2027, HAVVA, harita gezisi): Kahmerd: yerleşim noktası veride yok. Eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-213 (01.01.2027, HAVVA, harita gezisi): m-025722 (Vendat, 1649): İrokua'nın yıktığı Huronia veride aynı gün Fransa'ya geçiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-214 (01.01.2027, HAVVA, harita gezisi): m-026592 (Miami, Greenville 1795): Miami ülkesinin tamamı ABD'ye geçiyor, aynı günün m-014263 maddesi yalnız Ohio'nun güney ve doğusunu söylüyor. Antlaşma metni denenmedi.
+- [ ] B-GEZI-HAVVA-3112-215 (01.01.2027, HAVVA, harita gezisi): m-026789 ve m-026777 (Sitka): aynı muharebe iki maddede, 1804-10-01 ve 1804-01-01. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-216 (01.01.2027, HAVVA, harita gezisi): m-027289 (Sauk, 1832): Mississippi'nin geçildiği yer Des Moines değil Iowa Irmağı ağzı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-217 (01.01.2027, HAVVA, harita gezisi): Şavni 1774-1795 (Chillicothe): doğu kenarında ince kama ve kuzeydoğu Ohio'da boyasız alan, orada yerleşim noktası yok. Eklenmedi.
