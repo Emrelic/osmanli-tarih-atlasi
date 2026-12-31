@@ -1,0 +1,10 @@
+devlet	madde	gün	görünen	veride olan	hüküm	dosya:satır
+isvec-birlik-oncesi	1397-06-17#2	1397-06-17	"Kalmar Birliği kuruldu" kartı, #1 ile aynı olay	devletler.js künye kronolojisi (#1) + m-009024	mükerrer	data\kronoloji_cok_isvec.js:27 ; data\devletler.js:1009
+isvec-birlik-oncesi	1434-01-01#2	1434-01-01	"Engelbrekt İsyanı başladı" kartı, #1 (Engelbrekt isyanı) ile aynı olay	m-009502 + m-024484	mükerrer	data\kronoloji_cok_isvec.js:32 ; data\devletler.js:1010
+isvec-birlik-oncesi	1434-01-01#2	1434-01-01	d: "İsyan bastırıldı ve Engelbrekt 1436'da öldürüldü"	aynı ibare; 1436-05-04 maddesi bastırmadan söz etmiyor, Engelbrekt'in bir kişi tarafından öldürüldüğünü ve Karl Knutsson'un iktidarı aldığını yazıyor	şüpheli	data\kronoloji_cok_isvec.js:35
+isvec-birlik-oncesi	1471-10-10#2	1471-10-10	Brunkeberg ikinci kart, #1 ile aynı olay	m-009966 + m-024705	mükerrer	data\kronoloji_cok_isvec.js:38 ; data\devletler.js:1013
+isvec-birlik-oncesi	1477-01-01#1	1477-01-01	d: "Jakob Ülvsson" (yazım; beklenen Ulvsson)	"Ülvsson"	metin	data\kronoloji_cok_isvec.js:46
+isvec-birlik-oncesi	1520-11-04#1	1520-11-04	d: "8 Kasım'daki Kanlı Düğün'e geçildi" (düğün yok; Kan Banyosu, "blodbad" yanlış çevrilmiş görünüyor)	"Kanlı Düğün"	metin	data\kronoloji_isvec_a.js:51
+isvec-birlik-oncesi	1520-11-08#2	1520-11-08	başlık "Stockholm Kanlı Düğünü" (aynı gün #1 "Stockholm Kan Banyosu" diyor)	"Stockholm Kanlı Düğünü"	metin	data\kronoloji_cok_isvec.js:49
+isvec-birlik-oncesi	1520-11-08#2	1520-11-08	Kan Banyosu ikinci kart, #1 ile aynı olay	m-010709 + m-025009	mükerrer	data\kronoloji_cok_isvec.js:49 ; data\devletler.js:1014
+isvec-birlik-oncesi	1523-06-06#2	1523-06-06	"Gustav Vasa İsveç kralı seçilir" kartı, #1 ile aynı olay (isvec 1523-06-06#1 de aynı olay, ayrı devlet)	m-010771 + m-025048	mükerrer	data\kronoloji_cok_senkron_0930.js:34 ; data\devletler.js:1015
