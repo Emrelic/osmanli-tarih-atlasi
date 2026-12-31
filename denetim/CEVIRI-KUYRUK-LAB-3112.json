@@ -29,6 +29,14 @@
    "b": "Mısır kuvvetleri Faysal b. Türkî'yi yakalayıp Mısır'a gönderdi, Necid'de yerine Hâlid b. Suûd'u emir yaptı."
   },
   {
+   "kimlik": "m-029418",
+   "dosya": "data/devletler.js",
+   "t": "1926-01-08",
+   "alanlar": [
+    "kesinlik"
+   ]
+  },
+  {
    "kimlik": "m-029378",
    "dosya": "data/devletler.js",
    "t": "1924-01-01",
@@ -422,6 +430,15 @@
     "b"
    ],
    "b": "Marengo sonrası Napolyon Sisalpin Cumhuriyeti'ni yeniden kurdu."
+  },
+  {
+   "kimlik": "m-030889",
+   "dosya": "data/devletler.js",
+   "t": "1973-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "1973'te, Arap-İsrail savaşının ardından Suudi Arabistan'ın da yer aldığı Arap OPEC üyeleri ABD ve Batı Avrupa'ya petrol ambargosu uyguladı, petrol fiyatları fırladı."
   },
   {
    "kimlik": "m-031174",
@@ -972,8 +989,10 @@
    "dosya": "data/kronoloji_bosluk1219_c.js",
    "t": "1508-01-01",
    "alanlar": [
-    "kesinlik"
-   ]
+    "kesinlik",
+    "d"
+   ],
+   "d": "1508'de Şah İsmâil'in komutanı Ustâclu Muhammed Han 2000 kişilik orduyla Cizre'ye saldırdı; hâkim Emîr Şeref bin Bedreddin el-Buxtî adamlarıyla karşı koydu ve Safevî ordusundan çok kişi öldü."
   },
   {
    "kimlik": "m-013684",
@@ -1097,8 +1116,10 @@
    "eski_t": "1933-01-01",
    "alanlar": [
     "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "Aralık 1933 (gün kesinleşmedi)"
   },
   {
    "kimlik": "m-018001",
@@ -1733,7 +1754,7 @@
     "d"
    ],
    "gun": "1920",
-   "d": "Temmuz 1920'de Beyrut-Şam arasında Han Meyselûn'da Fransızlar Suriyelileri ağır bir yenilgiye uğrattı; ardından Faysal dönemi sona erdi."
+   "d": "1920'de Beyrut-Şam arasında Han Meyselûn'da Fransızlar Suriyelileri ağır bir yenilgiye uğrattı; ardından Faysal dönemi sona erdi."
   },
   {
    "kimlik": "m-039260",
@@ -1851,9 +1872,11 @@
    "t": "1856-01-01",
    "alanlar": [
     "gun",
-    "kesinlik"
+    "kesinlik",
+    "d"
    ],
-   "gun": "1856"
+   "gun": "1856",
+   "d": "Herat'ı almaya çalışan İran'a karşı İngiltere 1856'da Buşehr'i işgal etti."
   },
   {
    "kimlik": "m-008138",
@@ -1881,9 +1904,11 @@
    "t": "1914-01-01",
    "alanlar": [
     "gun",
-    "kesinlik"
+    "kesinlik",
+    "d"
    ],
-   "gun": "1914"
+   "gun": "1914",
+   "d": "Trablusgarp kıyılarını ele geçiren İtalyanlar Fizan'a ancak 1914'te girebildi. Senûsî direnişi ve Birinci Dünya Savaşı yüzünden kısa sürede geri çekilmek zorunda kaldılar; Eylül 1914-Nisan 1915 arasında Trablusgarp çevresi ve Fizan'dan püskürtüldüler. Fizan ancak 1930'da yeniden işgal edildi."
   },
   {
    "kimlik": "m-017181",
@@ -4593,7 +4618,7 @@
     "d"
    ],
    "gun": "1858",
-   "d": "II. Bahadır Şah (Sirâceddin, 1837-1858) 1858 Aralığında Birmanya'da Rangun'a sürüldü ve 6 Kasım 1862'de orada öldü; Bâbürlü hânedanı fiilen sona erdi."
+   "d": "II. Bahadır Şah (Sirâceddin, 1837-1858) 1858'de Birmanya'da Rangun'a sürüldü ve 6 Kasım 1862'de orada öldü; Bâbürlü hânedanı fiilen sona erdi."
   },
   {
    "kimlik": "m-200138",
@@ -6229,6 +6254,15 @@
     "b"
    ],
    "b": "Ming komutanları Xuzhou’yu geri aldı"
+  },
+  {
+   "kimlik": "m-010453",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1507-05-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hüseyin Baykara'nın Kandehar valisi Zünnûn Argun bölgede bağımsızlığını ilân edip Kandehar'ı merkez edinmişti; Mayıs 1507'de Şeybânî Han'ın Özbekleri karşısında öldürülünce oğlu Şah Şücâ' Kandehar'da Argun idaresini sürdürdü (Şeybânîler'in hâkimiyetini tanıyarak)."
   },
   {
    "kimlik": "m-010753",

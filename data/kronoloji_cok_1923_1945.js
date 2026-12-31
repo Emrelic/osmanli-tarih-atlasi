@@ -195,7 +195,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk' https://islamansiklopedisi.org.tr/arnavutluk : \"Zogu 24 Aralık 1924’te Yugoslav desteği ile tekrar ülkesine döndü\" · LoC Country Study Albania 'Government and Politics' http://countrystudies.us/albania/27.htm : \"On December 13, 1924, Zogu's Yugoslav-backed army crossed into Albanian territory.\"",
   ic_not_d:"13 Aralık = sınırı geçiş (LoC), 24 Aralık = dönüş/iktidar (TDV) — çelişki değil, sürecin iki ucu. Noli ayaklanması LoC'de 'July 1924' (gün yok) — yazılmadı." },
 
-{ kimlik:"m-017783","toprak":false,  t:"1925-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Temmuz 1925 (gün TDV'de yok)", ic_not_t:"LAB-3112: t 1925-01-01 → 1925-07-01; dayanak: Temmuz 1925 · LAB-3112c (sayfa görülmedi, geri dönüş): t 1925-07-01 → 1925-01-01 (eski yıl günü); aday: Temmuz 1925; TDV/suriye açılamadı; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"", kesinlik:"yil",
+{ kimlik:"m-017783","toprak":false,  t:"1925-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Temmuz 1925 (gün TDV'de yok)", ic_not_t:"LAB-3112: t 1925-01-01 → 1925-07-01; dayanak: Temmuz 1925 · LAB-3112c (sayfa görülmedi, geri dönüş): t 1925-07-01 → 1925-01-01 (eski yıl günü); aday: Temmuz 1925; TDV/suriye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"", kesinlik:"yil",
   b:"Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı",
   tur:"ic-savas",
   onem:4,
@@ -446,7 +446,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 28.htm : \"Zogu resisted until an uprising in the northern mountains pressured the Albanian leader to conclude the First Treaty of Tiranë with the Italians in November 1926.\" · Columbia Encyclopedia 'Zog' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/zog (özet)",
   ic_not_d:"GÜN BULUNAMADI (Kasım 1926) — YYYY-01-01 kuralı. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1926-11-01" },
 
-{ kimlik:"m-017802","toprak":true,  t:"1926-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Şubat 1926 (gün bilinmiyor; TDV senusiyye) — TDV berka: 1927", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-02-01; dayanak: 1926 yılı Şubat ayında Cağbûb’u · LAB-3112c (sayfa görülmedi, geri dönüş): t 1926-02-01 → 1926-01-01 (eski yıl günü); aday: Şubat 1926; TDV/senusiyye açılamadı; TDV/berka 1927 der; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"", kesinlik:"yil",
+{ kimlik:"m-017802","toprak":true,  t:"1926-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Şubat 1926 (gün bilinmiyor; TDV senusiyye) — TDV berka: 1927", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-02-01; dayanak: 1926 yılı Şubat ayında Cağbûb’u · LAB-3112c (sayfa görülmedi, geri dönüş): t 1926-02-01 → 1926-01-01 (eski yıl günü); aday: Şubat 1926; TDV/senusiyye denenmedi (site 403 veriyor); TDV/berka 1927 der; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"", kesinlik:"yil",
   b:"İtalyanlar Senûsî merkezi Cağbûb'u ele geçirdi",
   tur:"toprak-kayip",
   onem:3,
@@ -1545,7 +1545,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1933'te petrol imtiyazı Amerikan şirketine verildi) · Saudi Aramco 'Our history' https://www.aramco.com/en/about-us/our-history (özet: 1933 imtiyaz antlaşması, SOCAL)",
   ic_not_d:"Gün hiçbir açılan kaynakta yok → YYYY-01-01. TDV Abdülazîz maddesi imtiyazları '1936 ve 1939' diye veriyor — TDV iki maddesi arasında çelişki (1933 imtiyaz, 1936/1939 ek imtiyazlar olabilir), bildirildi. İmza yeri (Cidde) kaynakta yok." },
 
-{ kimlik:"m-017889","toprak":false,  t:"1933-12-01", ic_not_t:"LAB-3112: t 1933-01-01 → 1933-12-01; dayanak: d: «Aralık 1933'te öldü»; gun alanı: «Aralık 1933 (gün açılan kaynakta yok)»", kesinlik:"ay",
+{ kimlik:"m-017889","toprak":false,  t:"1933-12-01", ic_not_t:"LAB-3112: t 1933-01-01 → 1933-12-01; dayanak: d: «Aralık 1933'te öldü»; gun alanı: «Aralık 1933 (gün açılan kaynakta yok)» · LAB-3112e: aday gün 17 Aralık 1933: dalailama.com «Chronology of Events» (sayfa görüldü 31.12.2026): «17 December 1933 / Thirteenth Dalai Lama Passes Away in Lhasa»; site akademik kaynak değil, gün yazılmadı. Önceki etiketteki «gün açılan kaynakta yok» yanlıştı", kesinlik:"ay",
   b:"13. Dalai Lama öldü; Reting Rinpoçe naip oldu",
   tur:"hanedan",
   onem:4,
@@ -1553,12 +1553,12 @@ window.KRONOLOJI_COK_1923_1945 = [
   kapsam:"ic",
   etiket:["hukumdar-olum", "naiplik", "konu-siyasi"],
   taraflar:["tibet-ganden-phodrang"],
-  gun:"Aralık 1933 (gün açılan kaynakta yok)",
+  gun:"Aralık 1933 (gün kesinleşmedi)",
   yer:"Lhasa", yer_id:"Lhasa",
   yer_kon:[29.65, 91.12],
   d:"Tibet'i fiilen bağımsız yöneten 13. Dalai Lama Thubten Gyatso Aralık 1933'te öldü. 1934'te Reting Manastırı'nın enkarne laması Reting Rinpoçe naip atandı ve yeni Dalai Lama bulunana dek yönetimi üstlendi.",
   kaynak:"Pitt Rivers Museum (Oxford), The Tibet Album, 'Reting Rinpoche Biography' https://tibet.prm.ox.ac.uk/biography_291.html : \"In 1934 after the death of the Dalai Lama he was appointed Regent.\" · Office of His Holiness the Dalai Lama, 'Chronology of Events' https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events (özet: 13. Dalai Lama Aralık 1933'te öldü) · PRM '13th Dalai Lama Biography' https://tibet.prm.ox.ac.uk/biography_336.html (ölüm yılı 1933)",
-  ic_not_d:"HASSASİYET: ay (Aralık) biliniyor, gün yalnız arama özetlerinde (17 Aralık 1933) — açılan sayfada yok. Kural gereği t=1933-01-01. Naip ataması 1934 (gün yok) aynı maddede. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1933-12-01" },
+  ic_not_d:"HASSASİYET: ay (Aralık) biliniyor, gün 17 Aralık 1933 yalnız dalailama.com kronolojisinde (sayfa görüldü; akademik değil). Kural gereği t=1933-01-01. Naip ataması 1934 (gün yok) aynı maddede. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1933-12-01" },
 
 { kimlik:"m-017890","toprak":false,  t:"1933-01-02",
   b:"ABD deniz piyadeleri Nikaragua'dan çekildi",

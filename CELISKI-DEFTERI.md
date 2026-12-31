@@ -2963,3 +2963,6 @@ ADB 6 «Ernst»: 26 Ağustos 1485 · Sächsische Biografie (Thieme 2004): 9 Kas�
 
 ## Ç-AMASYA-1393 — Amasya'nın Osmanlı'ya katılışı (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Bayezid I»: 1393 · TDV «Amasya»: 1398 · Zachariadou, OTAM 30 (2011): Bayezid-Burhâneddin çatışması 1391, 1392 ya da 1393. Koordinatör kararı: mevcut 1393 kalır. AÇIK.
+
+## Ç-LAB-3112-1 — Abdülazîz'in Hicaz kralı ilanı: 8 mi 10 Ocak 1926 (31 Aralık 2026, DUZELT-LAB-3112)
+Atlas m-029418: 8 Ocak (dayanağı kayıtta yok) · TDV «Abdülazîz b. Suûd» (m-017800 ve m-029418'deki alıntı; sayfa bu turda 403, okunmadı): 10 Ocak. Hakem kaynak aranmadı. `t` 8 Ocak'ta kaldı, okura yalnız «Ocak 1926» gösterilir (kesinlik ay); m-017800'ün metni 10 Ocak der. AÇIK.
