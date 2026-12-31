@@ -1,0 +1,653 @@
+[
+ {
+  "kimlik": "m-024750",
+  "dosya": "data/devletler.js",
+  "t": "1479-01-19",
+  "b": "II. Fernando'nun Aragon tahtına geçişi tacı Kastilya ile fiilen birleştirdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023870",
+  "dosya": "data/devletler.js",
+  "t": "1340-10-30",
+  "b": "Nasrî-Merînî müttefik kuvvetleri Río Salado'da Kastilya-Aragon-Portekiz ittifakına ağır yenildi; 1344'te Cezîretülhadrâ kaybedildi ve barış yapıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-029577",
+  "dosya": "data/devletler.js",
+  "t": "1939-01-15",
+  "b": "Tarragona düştü.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023612",
+  "dosya": "data/devletler.js",
+  "t": "1295-01-01",
+  "b": "Anagni Antlaşması krallığın II. Jaume'ye geri verilmesini öngördü.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026006",
+  "dosya": "data/devletler.js",
+  "t": "1707-01-01",
+  "b": "Krallık Luang Prabang ile Vientiane arasında bölündü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026386",
+  "dosya": "data/devletler.js",
+  "t": "1773-01-01",
+  "b": "Tay Sơn kardeşler Quy Nhơn'u aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-031379",
+  "dosya": "data/devletler.js",
+  "t": "1986-11-03",
+  "b": "Başkan Reagan'ın 5564 sayılı bildirisiyle Mikronezya Federe Devletleri'nde (Chuuk, Yap, Kosrae, Pohnpei) ABD vesayet idaresi sona erdi; Kuzey Mariana Adaları ABD'ye bağlı Commonwealth oldu.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-029878",
+  "dosya": "data/devletler.js",
+  "t": "1946-05-17",
+  "b": "Council Negri Sarawak'ın İngiliz Tacına devri tasarısını 19 oya karşı 16 oyla kabul etti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008313",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1340-10-30",
+  "b": "Río Salado Savaşı — Merînî-Nasrî ittifakının kesin yenilgisi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010529",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1512-07-25",
+  "b": "Navarra'nın güney (İber) kısmı İspanya'ya ilhak edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011303",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1556-01-16",
+  "b": "Şarlken'in tahttan çekilmesi — İspanya tacı II. Felipe'ye geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012199",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1621-04-09",
+  "b": "Hollanda ile On İki Yıllık Ateşkes sona erdi, savaş yeniden başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013213",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1713-07-13",
+  "b": "Utrecht Antlaşması — İspanya imparatorluğunun Avrupa'daki mirası bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011035",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1539-01-01",
+  "b": "Francisco de Vitoria'nın \"De Indis\" dersleri — uluslararası hukukun temeli",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010277",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1496-03-10",
+  "b": "Kolomb Isabela'dan İspanya'ya dönmek üzere ayrılıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010300",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1498-05-20",
+  "b": "Gama Hindistan'a, Kalikut açığına demirliyor",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010300",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1498-05-20",
+  "b": "Gama Hindistan'a, Kalküta açığına demirliyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010349",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1500-04-26",
+  "b": "Brezilya'da ilk Hristiyan ayini yapılıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015747",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1861-11-01",
+  "b": "Muntok (Bangka) - Palembang nehri ağzı - Palembang (Wallace 1861)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015068",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1829-11-03",
+  "b": "Wellington Valley – Murrumbidgee – Murray kavşağı – Lake Alexandrina (Sturt 1829-30)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038871",
+  "dosya": "data/kronoloji_ispanya_b.js",
+  "t": "1697-09-20",
+  "b": "Ryswick Barışı: İspanya Fransa ile barış imzaladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038976",
+  "dosya": "data/kronoloji_ispanya_b.js",
+  "t": "1812-07-22",
+  "b": "Salamanca Savaşı: Wellington Marmont'u yendi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038994",
+  "dosya": "data/kronoloji_ispanya_b.js",
+  "t": "1821-08-24",
+  "b": "Córdoba Antlaşmaları: İspanya Yeni İspanya'nın bağımsızlığını fiilen kabul etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018048",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1939-04-01",
+  "b": "Madrid: iç savaş bitti; İspanya'da II. Cumhuriyet'in toprak denetimi sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010274",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1495-10-25",
+  "b": "I. Manuel tahta çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010633",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1517-01-01",
+  "b": "Seylan'a ulaşıldı — tarçın adası",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014562",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1807-11-29",
+  "b": "Kraliyet ailesi Brezilya'ya kaçtı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010743",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1521-12-13",
+  "b": "I. Manuel öldü, III. João tahta çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013671",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1755-11-02",
+  "b": "Pombal, Lizbon'un yeniden inşasını üstlendi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038755",
+  "dosya": "data/kronoloji_portekiz_a.js",
+  "t": "1578-06-24",
+  "b": "Kral Sebastião Lizbon'dan Fas seferine çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039183",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1910-10-03",
+  "b": "Bombarda suikastı ve donanma isyanı — ordu devrimi bastırmayı reddetti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039363",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1975-04-25",
+  "b": "Kurucu Meclis seçimleri — devrimin ilk yıldönümünde ilk serbest seçim",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016241",
+  "dosya": "data/kronoloji_cok_dogu_asya.js",
+  "t": "1882-01-01",
+  "b": "Sarawak, Baram nehri havzasını Brunei'den aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010826",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1527-01-01",
+  "b": "Demak Sultanlığı'nın Majapahit'i yıkıp Cava kıyısına hâkim olması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013146",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1708-09-29",
+  "b": "Menorka'nın İngiltere-Hollanda kuvvetlerince ele geçirilişi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014758",
+  "dosya": "data/kronoloji_cok_once1281_hint_amerika.js",
+  "t": "1815-01-01",
+  "b": "II. Pomare Hristiyanlığı benimseyip rakip Tahiti hükümdarlarını yendi, adayı tek krallıkta topladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018675",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1962-01-01",
+  "b": "Batı Samoa, Yeni Zelanda vesayetinden çıkıp bağımsız Samoa oldu; Apia başkent olarak bağımsız devlete geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018636",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1958-04-01",
+  "b": "İspanya Cabo Juby (Tarfaya şeridi) bölgesini Fas'a devretti; Angra de Cintra Antlaşması",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018636",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1958-04-01",
+  "b": "Ispanya Cabo Juby (Tarfaya seridi) bolgesini Fas'a devretti; Angra de Cintra Antlasmasi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018507",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-04-01",
+  "b": "Malaya Birliği kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birliğe katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018507",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-04-01",
+  "b": "Malaya Birligi kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birlige katildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018522",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-07-04",
+  "b": "Filipinler bağımsızlığını kazandı: ABD ile Manila Antlaşması, Commonwealth yerine Filipinler Cumhuriyeti (Manila, Cebu, Jolo, Zamboanga)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018522",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-07-04",
+  "b": "Filipinler bagimsizligini kazandi: ABD ile Manila Antlasmasi, Commonwealth yerine Filipinler Cumhuriyeti (Manila, Cebu, Jolo, Zamboanga)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018549",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1948-01-04",
+  "b": "Burma İngiliz yönetiminden bağımsız oldu (Rangun, Mandalay, Pegu, Moulmein)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018549",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1948-01-04",
+  "b": "Burma Ingiliz yonetiminden bagimsiz oldu (Rangun, Mandalay, Pegu, Moulmein)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018508",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-04-01",
+  "b": "Malaya Birliği kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birliğe katıldı (Labuan zincirde hatalı)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018508",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-04-01",
+  "b": "Malaya Birligi kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birlige katildi (Labuan zincirde hatali)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018509",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-04-01",
+  "b": "Straits Settlements dağıtıldı; Singapur ayrı Taç Kolonisi oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018509",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-04-01",
+  "b": "Straits Settlements dagitildi; Singapur ayri Tac Kolonisi oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018551",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1948-02-01",
+  "b": "Malaya Birliği yerine Malaya Federasyonu kuruldu (Kuala Lumpur, Malaka, Penang, Johor, Kedah)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018551",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1948-02-01",
+  "b": "Malaya Birligi yerine Malaya Federasyonu kuruldu (Kuala Lumpur, Malaka, Penang, Johor, Kedah)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018728",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1970-10-09",
+  "b": "Kamboç Krallığı kaldırıldı, Khmer Cumhuriyeti ilan edildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018728",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1970-10-09",
+  "b": "Kamboc Kralligi kaldirildi, Khmer Cumhuriyeti ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018689",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1963-09-16",
+  "b": "Kuzey Borneo (Sabah: Kudat, Sandakan, Jesselton) Birleşik Krallık'tan Malezya Federasyonu'na katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018689",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1963-09-16",
+  "b": "Kuzey Borneo (Sabah: Kudat, Sandakan, Jesselton) Birlesik Krallik'tan Malezya Federasyonu'na katildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018521",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-07-01",
+  "b": "Sarawak, Brooke hanedanı yönetiminden İngiliz Taç Kolonisine devredildi (Kuching, Sibu, Bintulu, Limbang)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018521",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-07-01",
+  "b": "Sarawak, Brooke hanedani yonetiminden Ingiliz Tac Kolonisine devredildi (Kuching, Sibu, Bintulu, Limbang)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018641",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1959-06-03",
+  "b": "Singapur kolonisi iç özyönetimli Singapur Devleti'ne dönüştü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018641",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1959-06-03",
+  "b": "Singapur kolonisi ic ozyonetimli Singapur Devleti'ne donustu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018516",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-07-15",
+  "b": "Surakarta Özel Bölgesi dondurularak Surakarta (Solo) Endonezya Cumhuriyeti'nin doğrudan idaresine alındı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018498",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-09-05",
+  "b": "Yogyakarta Sultanı Hamengkubuwono IX Yogyakarta'nın Endonezya Cumhuriyeti'ne bağlı özel bölge olduğunu ilan etti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018729",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1970-10-10",
+  "b": "Fiji Britanya'dan bağımsız oldu (Suva, Levuka)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018729",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1970-10-10",
+  "b": "Fiji Britanya'dan bagimsiz oldu (Suva, Levuka)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018718",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1968-01-31",
+  "b": "Nauru vesayetten çıkıp bağımsız cumhuriyet oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018718",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1968-01-31",
+  "b": "Nauru vesayetten cikip bagimsiz cumhuriyet oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018530",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1947-07-18",
+  "b": "Eski Japon manda adaları (Saipan, Pohnpei, Jaluit) ABD yönetiminde BM Pasifik Adaları Vesayet Bölgesi oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018530",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1947-07-18",
+  "b": "Eski Japon manda adalari (Saipan, Pohnpei, Jaluit) ABD yonetiminde BM Pasifik Adalari Vesayet Bolgesi oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018542",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1947-11-01",
+  "b": "Nauru, Avustralya idaresinde BM vesayetine alındı (Yaren)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018542",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1947-11-01",
+  "b": "Nauru, Avustralya idaresinde BM vesayetine alindi (Yaren)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011345",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1558-04-02",
+  "b": "Bayinnaung Chiang Mai'yi aldı; Mekuti teslim oldu, Lan Na (Lamphun dahil) Toungoo'ya vasal oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011345",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1558-04-02",
+  "b": "Bayinnaung Chiang Mai'yi aldi; Mekuti teslim oldu, Lan Na (Lamphun dahil) Toungoo'ya vasal oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010921",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1533-11-15",
+  "b": "Pizarro İnka başkenti Cusco'yu aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012927",
+  "dosya": "data/olaylar_ek15.js",
+  "t": "1689-01-01",
+  "b": "Mevlây İsmâil'in el-Arâiş'i İspanyollardan geri alışı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016585",
+  "dosya": "data/kronoloji_cok_okyanusya.js",
+  "t": "1899-11-17",
+  "b": "İspanya Kuzey Mariana Adaları'nın idaresini Almanya'ya fiilen devretti (Saipan)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010545",
+  "dosya": "data/olaylar_ek13.js",
+  "t": "1514-01-01",
+  "b": "Mazagan kalesinin kurulması — Fas'ta en uzun kalacak Portekiz mevzii",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007831",
+  "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+  "t": "1297-01-01",
+  "b": "Yukarı Birmanya egemenliğine geçti — Halin",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018550",
+  "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+  "t": "1948-01-04",
+  "b": "Birmanya Birliği (Myanmar) egemenliğine geçti — Halin",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018550",
+  "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+  "t": "1948-01-04",
+  "b": "Birmanya Birligi (Myanmar) egemenliğine geçti — Halin",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011747",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1585-01-01",
+  "b": "Orta Cava'da Mataram Sultanlığı güçlü bir devlet olarak ortaya çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016458",
+  "dosya": "data/olaylar_ek8.js",
+  "t": "1893-02-18",
+  "b": "I. George Tupou'nun ölümü, II. George Tupou'nun tahta çıkışı (Tonga)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016577",
+  "dosya": "data/kronoloji_sinir_nokta3.js",
+  "t": "1899-02-12",
+  "b": "İspanya, Tinian'ın da içinde olduğu Kuzey Mariana Adaları'nı Almanya'ya sattı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016500",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1895-07-20",
+  "b": "İngiltere-Hollanda Sözleşmesi — Yeni Gine'de güney sınırının kesin tanımı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-016500",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1895-07-20",
+  "b": "Ingiltere-Hollanda Sozlesmesi — Yeni Gine'de guney sinirinin kesin tanimi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016709",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1906-09-01",
+  "b": "Papua Bölgesi Avustralya idaresine devredildi (Papua Kanunu 1905)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-016709",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1906-09-01",
+  "b": "Papua Bolgesi Avustralya idaresine devredildi (Papua Kanunu 1905)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016995",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1914-09-17",
+  "b": "Avustralya kuvvetleri Alman Yeni Ginesi'ni işgal etti (Rabaul/Toma kapitülasyonu)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-016995",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1914-09-17",
+  "b": "Avustralya kuvvetleri Alman Yeni Ginesi'ni isgal etti (Rabaul/Toma kapitulasyonu)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017610",
+  "dosya": "data/kronoloji_sinir_okyanusya.js",
+  "t": "1920-12-17",
+  "b": "Milletler Cemiyeti, eski Alman Yeni Ginesi'nin C-mandasını Avustralya'ya verdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008110",
+  "dosya": "data/kronoloji_cok_ispanya.js",
+  "t": "1324-01-01",
+  "b": "Eşkür (Huéscar) kuşatmasında top kullanıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008349",
+  "dosya": "data/kronoloji_cok_ispanya.js",
+  "t": "1344-03-26",
+  "b": "Cezîretülhadrâ kaybedildi, I. Yûsuf Kastilya ve Aragon ile barışa mecbur kaldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008596",
+  "dosya": "data/kronoloji_cok_ispanya.js",
+  "t": "1362-04-16",
+  "b": "V. Muhammed Gırnata'ya dönüp ikinci kez tahta çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008932",
+  "dosya": "data/kronoloji_cok_ispanya.js",
+  "t": "1391-01-17",
+  "b": "V. Muhammed öldü, oğlu II. Yûsuf tahta geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010287",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1497-09-17",
+  "b": "Melilla'nın alınması",
+  "alan": "d"
+ }
+]

@@ -4048,8 +4048,8 @@ BILINEN_AYRI = {
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
     ("Japonya Kore'deki teslim belgesini imzaladı; güney Kore (Seul, Pusan, Incheon) ABD Ordu Askerî Hükümeti idaresine geçti",
      "Kore'de Japon teslimiyeti: 38. paralelin kuzeyi (Pyongyang, Kaesong, Hamhung) Sovyet idaresinde"),
-    ("Malaya Birligi kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birlige katildi",
-     "Malaya Birligi kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birlige katildi (Labuan zincirde hatali)"),
+    ("Malaya Birliği kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birliğe katıldı",
+     "Malaya Birliği kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birliğe katıldı (Labuan zincirde hatalı)"),
     ("Ingiliz Hindistani bolundu: Hindistan Dominyonu (Delhi, Agra, Benares, Ahmedabad, Nagpur vb.) bagimsiz oldu",
      "Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)"),
     ("Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)",
@@ -4080,7 +4080,7 @@ BILINEN_AYRI = {
      "Trinidad ve Tobago, Birleşik Krallık'tan bağımsız oldu; Port of Spain ve St. Joseph bağımsız devlete geçti."),
     ("Uganda, Birleşik Krallık'tan bağımsız oldu; Buganda Krallığı'nın Mengo merkezi federal devlete katıldı.",
      "Uganda bağımsızlığıyla Gulu, Lira, Cinca, Hoima, Fort Portal ve Mbarara dahil İngiliz Uganda toprakları Uganda'ya geçti."),
-    ("Kuzey Borneo (Sabah: Kudat, Sandakan, Jesselton) Birlesik Krallik'tan Malezya Federasyonu'na katildi",
+    ("Kuzey Borneo (Sabah: Kudat, Sandakan, Jesselton) Birleşik Krallık'tan Malezya Federasyonu'na katıldı",
      "Sarawak, Kuzey Borneo ve Singapur ile birlikte Malezya Federasyonu'na katıldı; Kuching, Sibu, Bintulu ve Limbang Malezya'ya geçti."),
     ("Kenya, Birleşik Krallık'tan bağımsız oldu; Nairobi, Kisumu, Nakuru, Garissa ve Marsabit bağımsız devlete geçti.",
      "Malta, Birleşik Krallık'tan bağımsız oldu; Malta adası bağımsız devlete geçti."),
@@ -4659,7 +4659,7 @@ BILINEN_AYRI = {
     ("Filistin'de İngiliz sivil manda idaresi kuruldu — Osmanlı'dan alınan topraklarda askerî yönetimin sonu",
      "Filistin'de sivil manda yönetimi — Refah (1906) hattının Filistin yakası askerî idareden çıkıyor"),  # no 158 PARCA: Filistin sivil manda (genel / Refah hattı)
     ("Milletler Cemiyeti Konseyi Güneybatı Afrika'yı Güney Afrika Birliği'ne C-tipi manda olarak verdi",
-     "Milletler Cemiyeti, eski Alman Yeni Ginesi'nin C-mandasini Avustralya'ya verdi"),  # no 159 AYRI: Güneybatı Afrika / Yeni Gine mandaları
+     "Milletler Cemiyeti, eski Alman Yeni Ginesi'nin C-mandasını Avustralya'ya verdi"),  # no 159 AYRI: Güneybatı Afrika / Yeni Gine mandaları
     ('Mısır Krallığı ilan edildi — Sultan Ahmed Fuâd kral unvanını aldı',
      'Mısır Krallığı ilân edildi — Sudan kondominyumunun Mısır yakası krallığa geçti'),  # no 161 PARCA: Mısır Krallığı (şemsiye / Sudan yakası)
     ('Mısır Krallığı ilan edildi — Sultan Ahmed Fuâd kral unvanını aldı',

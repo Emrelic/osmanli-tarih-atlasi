@@ -86,7 +86,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-008313","toprak":false,  t:"1340-10-30", b:"Río Salado Savaşı — Merînî-Nasrî ittifakının kesin yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Kastilya, Aragon ve Portekiz müttefik kuvvetleri, Gırnata Emirliği ile onu destekleyen Fas Merînî ordusunu Río Salado'da ağır yenilgiye uğrattı. Yenilgi, Kuzey Afrika hanedanlarının İber yarımadasına asker çıkarmasının fiilen son örneğiydi ve Gırnata'yı 150 yıl boyunca dış yardımdan yoksun bıraktı.",
+  d:"Kastilya, Aragon ve Portekiz müttefik kuvvetleri, Gırnata Emirliği ile onu destekleyen Fas Merînî ordusunu Río Salado'da ağır yenilgiye uğrattı. Yenilgi, Kuzey Afrika hanedanlarının İber yarımadasına asker çıkarmasının fiilen son örneğiydi.",
   kaynak:"TDV `nasriler` maddesi · standart akademik kaynak (Kamen)", ic_not_kaynak:"(aynı olay `data/devletler.js` içindeki `granada` künyesinde de kayıtlı)", yer_kon:[36.05,-5.65] },
 
 { kimlik:"m-008839","toprak":true,  t:"1385-08-14", b:"Aljubarrota Savaşı — Portekiz bağımsızlığı Kastilya karşısında pekişti", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"",
@@ -187,7 +187,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-010529","toprak":true,  t:"1512-07-25", b:"Navarra'nın güney (İber) kısmı İspanya'ya ilhak edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", 
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Fernando, Papa'nın aforoz tehdidini gerekçe göstererek Navarra Krallığı'nın güney (bugünkü İspanyol) kısmını işgal edip Kastilya'ya kattı; kuzeydeki Béarn/Fransız kolu 1620'ye dek ayrı sürdü.", ic_not_d:"`data/devletler.js`teki `navarra` künyesinin `t:` alanı zaten bu tarihi taşıyordu.",
+  d:"Fernando, Papa'nın aforoz tehdidini gerekçe göstererek Navarra Krallığı'nın güney (bugünkü İspanyol) kısmını işgal etti; kuzeydeki Béarn/Fransız kolu 1620'ye dek ayrı sürdü.", ic_not_d:"`data/devletler.js`teki `navarra` künyesinin `t:` alanı zaten bu tarihi taşıyordu.",
   kaynak:"Mª Isabel Ostolaza Elizondo, 'La expedición de documentos reales en Navarra tras la conquista e incorporación a Castilla' (Huarte de San Juan. Geografía e Historia, Univ. Pública de Navarra), https://revista-hsj-historia.unavarra.es/article/download/3267/3763/8548 (19.12.2026 okundu). Kaynağın verdiği: 25 Temmuz 1512 (Pamplona'nın teslimi)", yer_id:"Pamplona" },
 
 { kimlik:"m-010533","toprak":false,  odak_yer:["Burgos","Santo Domingo"], t:"1512-12-27", b:"Burgos Kanunları — Amerika yerlilerine yönelik ilk kodifiye hukuk", tur:"hukuk", onem:3, dunya:3, kapsam:"dis", yer_id:"", kapsam_genis:true,
@@ -266,7 +266,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Ceneviz amirali Andrea Doria komutasındaki, İspanya'nın da donanma gücü verdiği Haçlı filosu, Barbaros Hayreddin Paşa karşısında Preveze'de bozguna uğradı. Yenilgi, doğu Akdeniz'de deniz üstünlüğünün otuz yıl boyunca Osmanlı'da kalmasını sağladı — İspanya'nın kendi Akdeniz cephesini de doğrudan zayıflattı.",
   kaynak:"Zoltán Korpás, 'History is Written by Victorious Battles: Glorious Lepanto (1571) and Forgotten Preveza (1538)', Tarih Dergisi 76 (2022), s.63-94, https://dergipark.org.tr/en/download/article-file/2314725 (19.12.2026 okundu). Kaynağın verdiği: 28 Eylül 1538" },
 
-{ kimlik:"m-011035","toprak":false,  t:"1539-01-01", b:"Francisco de Vitoria'nın \"De Indis\" derslerî — uluslararası hukukun temeli", tur:"felsefe", onem:4, dunya:3, kapsam:"ic", yer_id:"Valladolid",
+{ kimlik:"m-011035","toprak":false,  t:"1539-01-01", b:"Francisco de Vitoria'nın \"De Indis\" dersleri — uluslararası hukukun temeli", tur:"felsefe", onem:4, dunya:3, kapsam:"ic", yer_id:"Valladolid",
   etiket:["felsefe","hukuk","bilim","konu-bilim","konu-din","konu-hukuk"],
   d:"Salamanca Okulu'nun kurucu ismi Dominiken teolog Francisco de Vitoria, Amerika yerlilerinin doğal hukuk kapsamında hak sahibi olduğunu ve İspanyol fethinin sınırsız bir hak vermediğini savunan dersler verdi. Bu dersler, modern uluslararası hukukun (ius gentium) kurucu metinleri arasında sayılır.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, felsefe/hukuk bölümü)" },
@@ -283,7 +283,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-011303","toprak":false,  t:"1556-01-16", b:"Şarlken'in tahttan çekilmesi — İspanya tacı II. Felipe'ye geçti", tur:"hanedan", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["hanedan","konu-hanedan"],
-  d:"Şarlken, Brüksel'de düzenlenen törenle İspanya ve Hollanda tacını oğlu Felipe'ye devretti; imparatorluk unvanını ise kardeşi Ferdinand'a bıraktı. Bu ayrım, Habsburg hanedanının Avusturya ve İspanya kollarının bundan böyle ayrı yürüyeceğinin ilanıydı.",
+  d:"Şarlken, Brüksel'de düzenlenen törenle Alçak Ülkeler'i oğlu Felipe'ye devretti; imparatorluk unvanını ise kardeşi Ferdinand'a bıraktı. Bu ayrım, Habsburg hanedanının Avusturya ve İspanya kollarının bundan böyle ayrı yürüyeceğinin ilanıydı.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_kon:[50.8466,4.3528] },
 
 // ───────────────────────────────────────────────────────────────────
@@ -410,7 +410,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-012199","toprak":false,  t:"1621-04-09", b:"Hollanda ile On İki Yıllık Ateşkes sona erdi, savaş yeniden başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Amsterdam",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"1609'da imzalanan ateşkesin süresi dolunca İspanya-Hollanda savaşı (Seksen Yıl Savaşları'nın ikinci safhası) yeniden alevlendi; bu, Otuz Yıl Savaşları'nın da tam ortasına denk geliyordu ve İspanya'yı iki cephede birden yıprattı.",
+  d:"1609'da imzalanan ateşkesin süresi dolunca İspanya-Hollanda savaşı (Seksen Yıl Savaşları'nın ikinci safhası) yeniden alevlendi; bu, Otuz Yıl Savaşları sürerken oldu ve İspanya'yı iki cephede birden yıprattı.",
   kaynak:"standart akademik kaynak (Kamen)" },
 
 { kimlik:"m-012231","toprak":true,  t:"1625-06-05", b:"Breda'nın teslimi — Spínola'nın zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
@@ -495,7 +495,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-013213","toprak":true,  t:"1713-07-13", b:"Utrecht Antlaşması — İspanya imparatorluğunun Avrupa'daki mirası bölündü", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"Utrecht",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Veraset Savaşı'nı sona erdiren antlaşmalar dizisiyle V. Felipe'nin İspanya tahtı tanındı, ama Fransa ile taç birleşmesi kesin olarak yasaklandı; İspanya, Cebelitarık ve Menorca'yı İngiltere'ye, İtalyan ve Hollanda topraklarını Avusturya'ya bıraktı. Antlaşma, 18. yüzyıl Avrupa güçler dengesinin temel belgesi oldu ve sömürgeler arası ticaret imtiyazlarını (asiento) da düzenleyerek küresel etkili sayılır.",
+  d:"Veraset Savaşı'nı sona erdiren antlaşmalar dizisiyle V. Felipe'nin İspanya tahtı tanındı, ama Fransa ile taç birleşmesi kesin olarak yasaklandı; İspanya, Cebelitarık ve Menorca'yı İngiltere'ye, İtalyan topraklarının bir bölümünü ve Hollanda topraklarını Avusturya'ya bıraktı. Antlaşma, 18. yüzyıl Avrupa güçler dengesinin temel belgesi oldu ve sömürgeler arası ticaret imtiyazlarını (asiento) da düzenleyerek küresel etkili sayılır.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) — Avrupa dışı sömürge ticaretini de yeniden düzenleyen çok taraflı antlaşma" },
 
 

@@ -106,7 +106,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
 
 { taraflar: ["portekiz"], kimlik:"m-038755","toprak":false,  t:"1578-06-24", b:"Kral Sebastião Lizbon'dan Fas seferine çıktı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","fas","portekiz"], yer_id:"Lizbon",
-  d:"Sancağı 14 Haziran'da Lizbon katedralinde kutsandı; Kral Sebastião 24 Haziran 1578'de elli savaş gemisi ve yaklaşık dokuz yüz nakliye gemisinden oluşan donanmayla yola çıktı. Arzila'da kovulmuş sultan Mulai Ahmad ona katıldı. Sefer 4 Ağustos 1578'de Alcácer Quibir'de (atlasta mevcut) bitti.",
+  d:"Sancağı 14 Haziran'da Lizbon katedralinde kutsandı; Kral Sebastião 24 Haziran 1578'de elli savaş gemisi ve yaklaşık dokuz yüz nakliye gemisinden oluşan donanmayla yola çıktı. Arzila'da kovulmuş sultan ona katıldı. Sefer 4 Ağustos 1578'de Alcácer Quibir'de (atlasta mevcut) bitti.",
   kaynak:"Stephens, Portugal (1908): 'On the 24th of June, 1578, King Sebastian set sail with a fleet of fifty ships of war and about nine hundred transports'; EB1911 «Portugal»: 'At Arzila, where he landed, he was joined by Mulai Ahmad'.",
   ic_not:"Gün tek kaynakta (Stephens); EB1911 çıkış gününü vermez. Alcácer Quibir günü (4 Ağustos) ve Alcântara 1580 günü çelişkisine DOKUNULMADI. portekiz_a." },
 

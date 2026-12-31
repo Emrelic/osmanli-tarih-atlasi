@@ -9123,7 +9123,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "ava"
   ],
-  "b": "Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) egemenliğine geçti — Halin",
+  "b": "Yukarı Birmanya egemenliğine geçti — Halin",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9249,7 +9249,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "myanmar-birmanya",
    "ingiliz-burma"
   ],
-  "b": "Birmanya Birligi (Myanmar) egemenliğine geçti — Halin",
+  "b": "Birmanya Birliği (Myanmar) egemenliğine geçti — Halin",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9261,7 +9261,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi İngiliz Burması iken Birmanya Birligi (Myanmar) oldu. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.",
+  "d": "Halin yerleşiminin sahibi İngiliz Burması iken Birmanya Birliği (Myanmar) oldu. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «on 4 January 1948 Sir Hubert Rance formally handed over charge to the republic’s first president, a Shan chieftain, the Sawbwa of Yawnghwe, Sao Shwe Thaik» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Burma Independence Act 1947 (11 Geo. 6 c. 3), md. 1(1)-(3), King's Printer PDF (https://www.legislation.gov.uk/ukpga/Geo6/11-12/3/pdfs/ukpga_19470003_en.pdf)",
   "kesinlik": "gun",
   "sinir_id": []

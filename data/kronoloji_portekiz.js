@@ -141,7 +141,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-010274","toprak":false,  t:"1495-10-25", b:"I. Manuel tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-hanedan"],
-  d:"II. João'nun vârissiz ölümüyle uzak akrabası Manuel tahta çıktı; otuz yıl sürecek saltanatı boyunca Vasco da Gama'nın Hindistan yolu, Kalikut'tan Malaka'ya bütün Hint Okyanusu imparatorluğunun kuruluşu ve Manuelino sanat üslubunun altın çağı yaşandı — tarihyazımında bu dönem 'I. Manuel'in Altın Çağı' olarak anılır.",
+  d:"II. João'nun vârissiz ölümüyle uzak akrabası Manuel tahta çıktı; yirmi altı yıl sürecek saltanatı boyunca Vasco da Gama'nın Hindistan yolu, Kalikut'tan Malaka'ya bütün Hint Okyanusu imparatorluğunun kuruluşu ve Manuelino sanat üslubunun altın çağı yaşandı — tarihyazımında bu dönem 'I. Manuel'in Altın Çağı' olarak anılır.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Emanuel I.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Emanuel_I. (19.12.2026 okundu). Kaynağın verdiği: 1495 (EB); 25 Ekim EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010279","toprak":false,  t:"1496-12-05", b:"Yahudi ve Müslümanların sürgün fermanı", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
@@ -231,12 +231,12 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-010633","toprak":false,  t:"1517-01-01", b:"Seylan'a ulaşıldı — tarçın adası", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"", odak_yer:"Kolombo",
   etiket:["ticaret","toprak-kazanc","konu-askeri","konu-ekonomi"],
-  d:"Portekiz gemileri Seylan adasına ulaşıp Kotte Krallığı ile ticaret ayrıcalıkları içeren bir anlaşma yaptı; tarçın tekelini denetlemek için kısa süre sonra Colombo'da bir kale inşa edildi. Ada, Portekiz'in Hint Okyanusu ağının en doğu ucundaki kalıcı üssü oldu.",
+  d:"Portekiz gemileri Seylan adasına ulaşıp Kotte Krallığı ile ticaret ayrıcalıkları içeren bir anlaşma yaptı; tarçın tekelini denetlemek için kısa süre sonra Colombo'da bir kale inşa edildi. Ada, Portekiz'in Hint Okyanusu ağının kalıcı üslerinden biri oldu.",
   kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"", ic_not_kaynak:"Dikkat: yerleşim kaydı yok, `yer_id` boş bırakıldı" },
 
 { kimlik:"m-010743","toprak":false,  t:"1521-12-13", gun:"13 Aralık 1521 I. Manuel'in ölümü; III. João'nun aklamasyonu 19 Aralık", b:"I. Manuel öldü, III. João tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
-  d:"Hint Okyanusu imparatorluğunun kurucusu I. Manuel öldü; oğlu III. João, otuz altı yıl sürecek saltanatında imparatorluğu Brezilya'ya (donatary kaptanlıklar), Japonya'ya (Cizvit misyonları) ve Fas'a (Sa'dî mücadelesi) doğru genişletecek, aynı zamanda Portekiz Engizisyonu'nu kuracaktı.",
+  d:"Hint Okyanusu imparatorluğunun kurucusu I. Manuel öldü; oğlu III. João, otuz altı yıl sürecek saltanatında imparatorluğu Brezilya'ya (donatary kaptanlıklar) ve Japonya'ya (Cizvit misyonları) doğru genişletecek, Fas'ta ise Sa'dîlere karşı mevzi yitirecek, aynı zamanda Portekiz Engizisyonu'nu kuracaktı.",
   kaynak:"Encyclopaedia of Portuguese Expansion (FCSH-UNL), 'Dom Manuel I (1469-1521)' ve 'Dom João III (1502/1521-1557)'" },
 
 { kimlik:"m-010790","toprak":false,  odak_yer:["Cidde","Süveyş"], t:"1525-01-01", b:"Selman Reis'in raporu — Kızıldeniz savunma planı", tur:"reform", onem:2, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
@@ -386,7 +386,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-013671","toprak":false,  t:"1755-11-02", b:"Pombal, Lizbon'un yeniden inşasını üstlendi", tur:"reform", onem:5, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["reform","bilim","konu-bilim","konu-imar","konu-islahat","afet","afet-deprem"],
-  d:"Kral I. José'nin başbakanı Marquês de Pombal, depremin ertesinde şehri geniş caddeler, ızgara planlı bloklar ve deprem sarsıntısını sönümleyen ahşap iskelet yapılarla ('gaiola pombalina') yeniden inşa etti. Bu, dünyada bilimsel deprem mühendisliği ilkelerine dayanan ilk büyük şehir yeniden inşa projelerinden biri sayılır.",
+  d:"Kral I. José'nin başbakanı, sonradan Marquês de Pombal olacak devlet adamı, depremin ertesinde şehri geniş caddeler, ızgara planlı bloklar ve deprem sarsıntısını sönümleyen ahşap iskelet yapılarla ('gaiola pombalina') yeniden inşa etti. Bu, dünyada bilimsel deprem mühendisliği ilkelerine dayanan ilk büyük şehir yeniden inşa projelerinden biri sayılır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Pombal'ın yeniden inşa planı, ızgara sokak düzeni ve deprem dirençli yapı tekniği)" },
 
 { kimlik:"m-013712","toprak":false,  t:"1759-09-03", b:"Cizvitlerin Portekiz İmparatorluğu'ndan kovulması", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
@@ -415,7 +415,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-014562","toprak":false,  t:"1807-11-29", b:"Kraliyet ailesi Brezilya'ya kaçtı", tur:"kriz", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kriz","hanedan","konu-siyasi","konu-hanedan"],
-  d:"Napolyon'un Portekiz'i işgal emrini öğrenen Naip Prens João, İngiliz donanmasının koruması altında on bin kişilik kraliyet mensubu ve saray çevresiyle Lizbon'dan Brezilya'ya doğru yola çıktı; iki gün sonra Fransız birlikleri şehre girdi. Bu, bir Avrupa hanedanının denizaşırı bir sömürgeye tamamen taşındığı benzersiz bir olaydır.",
+  d:"Napolyon'un Portekiz'i işgal emrini öğrenen Naip Prens João, İngiliz donanmasının koruması altında on bin kişilik kraliyet mensubu ve saray çevresiyle Lizbon'dan Brezilya'ya doğru yola çıktı; ertesi gün Fransız birlikleri şehre girdi. Bu, bir Avrupa hanedanının denizaşırı bir sömürgeye tamamen taşındığı benzersiz bir olaydır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (kraliyet ailesinin 29 Kasım 1807'de yola çıkışı, Junot'nun 30 Kasım'da Lizbon'a girişi)" },
 
 { kimlik:"m-014568","toprak":false,  t:"1808-01-28", b:"Brezilya limanları dost uluslara açıldı", tur:"reform", onem:4, dunya:2, kapsam:"dis", yer_id:"Salvador (Bahia)",

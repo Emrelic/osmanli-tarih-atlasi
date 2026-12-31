@@ -65,7 +65,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010287","toprak":true,  odak_yer:["Melîle"], t:"1497-09-17", devlet:"ispanya", devletler:["ispanya","merini"], sinir_id:"dg5-es-ma-melilla",
   b:"Melilla'nın alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["konu-siyasi","ispanya","merini","fas"],
-  d:"Terk edilmiş ve yıkılmış Melilla, Medina Sidonia Dükü adına Pedro de Estopiñán tarafından çatışmasız alındı. Resmî gün 17 Eylül'dür, ancak bir akademik çalışma bu günün 18. yüzyıl yazarlarından gelen bir yaklaşım olduğunu, çağdaş kronikçinin yalnız 'eylül' dediğini belirtir. TDV'de Melilla'nın müstakil maddesi yoktur.",
+  d:"Terk edilmiş ve yıkılmış Melilla, Medina Sidonia Dükü adına Pedro de Estopiñán tarafından çatışmasız alındı. Geleneksel olarak 17 Eylül günü anılır.",
   ic_not:"[yalnız ay teyitli; gün teyitsiz] 17 Eylül 1497 gelenekseldir: Gozalbes Cravioto s. 325 «la fecha oficial más concreta del día 17 es una aproximación»; Bernáldez yalnız 'septiembre' der. Gün değiştirilmedi (KAYNAK-1223, hakem).",
   kaynak:"İspanya Kara Kuvvetleri Müzesi (resmî) · E. Gozalbes Cravioto, «La conquista cristiana de Melilla: un episodio de frontera», VI Estudios de Frontera (Jaén 2006), s. 325-340, https://medievalistas.es/wp-content/uploads/attachments/00315.pdf" },
 

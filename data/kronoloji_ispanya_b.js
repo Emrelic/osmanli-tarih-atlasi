@@ -53,7 +53,7 @@ window.KRONOLOJI_ISPANYA_B = [
 { taraflar: ["ispanya", "fransa"], kimlik:"m-038871", t:"1697-09-20", b:"Ryswick Barışı: İspanya Fransa ile barış imzaladı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis",
   etiket:["diplomasi","ispanya","fransa","ryswick"],
   yer_id:"Madrid",
-  d:"Dokuz Yıl Savaşları'nı bitiren Ryswick Barışı 20 Eylül 1697'de Fransa ile İngiltere, İspanya ve Hollanda arasında imzalandı; İmparatorluk bir süre daha dışarıda kaldı. İspanya zayıflamış olarak çıktı ve beş yıl sonra Carlos II'nin ölümüyle (1 Kasım 1700) açılacak veraset sorununa hazırlıksız girdi.",
+  d:"Dokuz Yıl Savaşları'nı bitiren Ryswick Barışı 20 Eylül 1697'de Fransa ile İngiltere, İspanya ve Hollanda arasında imzalandı; İmparatorluk bir süre daha dışarıda kaldı. İspanya zayıflamış olarak çıktı ve üç yıl sonra Carlos II'nin ölümüyle (1 Kasım 1700) açılacak veraset sorununa hazırlıksız girdi.",
   kaynak:"1911 Encyclopaedia Britannica, 'Ryswick, Treaty of' (en.wikisource.org): \"on the 20th of September 1697 a treaty of peace was signed between France and the three powers, England, Spain and Holland, the Empire still holding aloof\"",
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 { taraflar: ["ispanya"], kimlik:"m-038908","toprak":false,  t:"1746-07-09", b:"V. Felipe öldü, VI. Fernando tahta çıktı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
@@ -103,7 +103,7 @@ window.KRONOLOJI_ISPANYA_B = [
 { taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-038976","toprak":false,  t:"1812-07-22", b:"Salamanca Savaşı: Wellington Marmont'u yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","napolyon","yarimada-savasi"],
   yer_id:"Salamanca",
-  d:"Wellington, Marmont'un Fransız ordusunu Salamanca'da yendi ve Madrid'in yolunu açtı. Fransız Kralı Joseph Madrid'i terk etti; savaş Yarımada Savaşı'nın dönüm noktalarından biri oldu.",
+  d:"Wellington, Marmont'un Fransız ordusunu Salamanca'da yendi ve Madrid'in yolunu açtı. Kral Joseph Bonaparte Madrid'i terk etti; savaş Yarımada Savaşı'nın dönüm noktalarından biri oldu.",
   kaynak:"1911 Encyclopaedia Britannica, 'Peninsular War': \"On the 22nd of July 1812, which brought on the important battle of Salamanca (q.v.) in Which Wellington gained a decisive\"",
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. Joseph'in Madrid'den ayrılışı bu pasajda ('Wellington then brought up Hill to Madrid') ima edilir, ayrı tarihle okunmadı. İkinci akademik teyit bekler." },
 { taraflar: ["ingiltere", "fransa-cumhuriyet"], kimlik:"m-038980","toprak":false,  t:"1813-10-07", b:"Bidasoa geçişi: Wellington İspanya'dan Fransa'ya girdi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
@@ -116,7 +116,7 @@ window.KRONOLOJI_ISPANYA_B = [
 // === E) AMERİKA BAĞIMSIZLIK DÖNEMİ ve ARDILLARI (1821-1822) =========================
 { taraflar: ["ispanya", "yeni-ispanya"], kimlik:"m-038994", odak_yer:["Puebla de los Ángeles"],"toprak":true,  t:"1821-08-24", b:"Córdoba Antlaşmaları: İspanya Yeni İspanya'nın bağımsızlığını fiilen kabul etti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["diplomasi","meksika","bağımsızlık","yeni-ispanya"],
-  d:"İspanyol Genel Kaptanı Juan O'Donojú ile Meksika İmparatorluğu temsilcisi Agustín de Iturbide, Veracruz'un iç kesimindeki Córdoba kasabasında bir araya gelerek Meksika'nın bağımsızlığını tanıyan antlaşmaları imzaladı. Antlaşma Yeni İspanya Genel Valiliği'nin sonunu belgeler; Meksika İmparatorluğu İspanyol hanedanından bir prensin tahtına davet edilmesini öngörüyordu.",
+  d:"İspanyol Genel Kaptanı Juan O'Donojú ile Meksika tarafını temsil eden Agustín de Iturbide, Veracruz'un iç kesimindeki Córdoba kasabasında bir araya gelerek Meksika'nın bağımsızlığını tanıyan antlaşmaları imzaladı. Antlaşma Yeni İspanya Genel Valiliği'nin sonunu belgeler; Meksika İmparatorluğu İspanyol hanedanından bir prensin tahtına davet edilmesini öngörüyordu.",
   kaynak:"es.wikisource.org, 'Tratados de Córdoba' (Tratados celebrados en la villa de Córdoba el 24 del presente...): \"Verificóse la entrevista en la villa de Córdoba el 24 de Agosto de 1821\"",
   ic_not:"Birincil belge metninden gün okundu (24 Ağustos 1821; yer: Córdoba, Veracruz). Atlasın yeni-ispanya künyesi 1821-09-27'de kapanır; Córdoba günü künye ucundan 34 gün önce olup ±30 gün penceresinde değildir, künye ucu ayrı olayla (Mexico City'ye giriş) gerekçelendirilmelidir. Metnin içeriği (bağımsızlık tanınması, İspanyol prens daveti) yalnız giriş ve başlıktan okundu; tüm maddeler okunmadı." },
 
