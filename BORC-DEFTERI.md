@@ -4285,3 +4285,4 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] **KBK-3112-2** Şili kıyısı (-73..-72 / -42.7..-41.7) KBK'den bağımsız olarak 1950 ve 2000'de Arjantin boyalı (yaklaşık 1.738 km²). Sebep ölçülmedi, yerleşim kaynağı aranmadı.
 - [ ] **KBK-3112-3** Doğu Çukotka'nın çoğu boş, kıyısında dar ABD şeritleri var (KBK=0'da da). Çukotka kıyısı için yerleşim kaynağı aranmadı.
 - [ ] **KIRINTI-3112** `MOTOR_KIRINTI=0`: #465 ve #470 türü sınır kırıntıları bu koşuda kalır.
+- [ ] **KBK-3112-4** İkinci sınamada (1900, 1914, 1950, 2000; Çukotka ve Şili istisnalarıyla) 1900'de Orinoco deltasının 485 km²'si (-61.18..-60.69 / 8.60..8.89) İngiliz Guyanası'na gitti; KBK bu koşu için KESİN kapalı. Nokta istisnası her kesitte yeni hata çıkardı: yeniden denenecekse alıcıyı bağımsız sınayan bir koşul tasarlanmalı ve daha çok kesit ölçülmeli. Ayrıntı `denetim/BAYRAK-DUNYA-3112.md` EK 2.

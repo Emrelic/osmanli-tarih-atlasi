@@ -1825,3 +1825,20 @@ Sınama ağacı: veri `30cbfb126`; yalnız orada `KBK_ISTISNA_ADA`ya (-177.3, 66
 - **Şili: KALDI.** 1950 ve 2000 kesitlerinde (-72.6, -42.3) çevresinde 536 km² (bugünkü Şili) Arjantin'e veriliyor. Kuzeyindeki 1.073 ve güneyindeki 665 km² KBK=0'da da Arjantin boyalı; KBK bu eski hatayı büyütüyor. 1914'te aynı yer Şili'de.
 
 **Hüküm: geçmedi** (ölçüt: başka hiçbir yerde yanlış alıcı çıkmaması). `MOTOR_DOLGU_KBK=0` kalır, istisna girdiye alınmadı, ikinci deneme yapılmadı. `MOTOR_KIRINTI=0` kararı da sürüyor.
+
+## EK 2: KBK'nin ikinci ve son sınaması (31.12.2026)
+
+Yalnız sınama ağacında iki istisna vardı: Çukotka doğusu (`KBK_ISTISNA_ADA`) ve Şili kıyısındaki parça için yeni `KBK_ISTISNA_PARCA` (-72.6, -42.3). İkincisi ayrı yazıldı, çünkü anakaradaki bir nokta `KBK_ISTISNA_ADA`ya konursa bütün Amerika kıtası KBK dışında kalır. Bütün eklenen parçaların alıcısı sayıldı.
+
+| Kesit | Eklenen parça | km² | Yanlış alıcı |
+|---|---|---|---|
+| 1900 | 53 | 2.505.678 | **1** |
+| 1914 | 57 | 2.596.539 | 0 |
+| 1950 | 58 | 2.758.164 | 0 |
+| 2000 | 49 | 887.611 | 0 |
+
+- İki istisna da çalıştı: Çukotka'ya ve Şili'ye eklenen parça yok. KBK dışındaki dolguda fark 0.
+- **1900'de yeni yanlış alıcı:** Orinoco deltasında 485 km² (-61.18..-60.69 / 8.60..8.89) `ingiliz-guyanasi`ye gidiyor. 3 Ekim 1899 hakem kararı Orinoco ağzının bütününü Venezuela'ya verdi (ICJ, Guyana/Venezuela, 18.12.2020 kararı; arama özetinden, tam metin okunmadı). 1914'te bu parça yok. 1900 ilk sınamanın kesitleri arasında değildi.
+- "Yanlış alıcı 0" bugünkü sınırlar (Natural Earth) ve genel tarih bilgisiyle bakıştır; parçalar tek tek kaynakla sınanmadı.
+
+**Hüküm: geçmedi, kesin.** Koordinatörün ölçütü "bir tane bile kalırsa KBK=0"dı. `arac/dolgu.py` değişmedi. Yöntem dersi: her yeni kesit yeni bir hata çıkardı; ölçülmeyen günlerde de çıkabilir. Yeniden denenecekse nokta istisnası yerine alıcıyı bağımsız olarak sınayan bir koşul gerekir.
