@@ -34,14 +34,90 @@
   }
   // Anonim kişiye okunur ad: YALNIZ rastgele numaradan üretilir, kişi hakkında hiçbir şey söylemez.
   // Aynı numara hep aynı adı verir; ad çakışabilir, bu yüzden yanında numaranın ilk 4 harfi durur.
-  var SIFAT = ["Mavi", "Kızıl", "Yeşil", "Altın", "Gümüş", "Beyaz", "Kara", "Mor", "Turuncu", "Lacivert", "Bakır", "Sedef",
-    "Sakin", "Hızlı", "Uzak", "Eski", "Yeni", "Gezgin", "Sessiz", "Parlak", "Yüce", "Derin", "Çevik", "Sabırlı"];
-  var AD = ["Kadırga", "Pusula", "Kervan", "Kule", "Köprü", "Fener", "Liman", "Hisar", "Çınar", "Kartal", "Turna", "Ceylan",
-    "Aslan", "Lale", "Yelken", "Harita", "Usturlap", "Kandil", "Çeşme", "Sancak", "Nehir", "Dağ", "Ada", "Yıldız"];
+  // Şehirler bilerek ESKİ kentlerdir: "Bursa" ziyaretçinin gerçek yeri sanılırdı (telefon/bilgisayar da aynı nedenle yok).
+  // Kelime eklemek, çıkarmak ya da sırayı değiştirmek bütün takma adları değiştirir (numara değişmez).
+  var SIFAT = (
+    // renk
+    "Mavi Kızıl Yeşil Beyaz Kara Mor Turuncu Lacivert Sarı Pembe Bordo Turkuaz Eflatun Haki Bej Gri Kahverengi " +
+    "Zümrüt Yakut Safir " +
+    // malzeme
+    "Demir Bakır Çinko Gümüş Altın Kalay Çelik Tunç Mermer Kehribar Mercan Sedef Kristal Ahşap Bakalit Pirinç " +
+    "Kurşun Nikel Platin Granit Bazalt Obsidyen Oniks Yeşim Ametist Akik Çini Porselen Seramik Cam Kadife İpek " +
+    "Keten Yün Keçe Deri Hasır Mantar Kağıt Balmumu " +
+    // hareket
+    "Yavaş Hızlı Sakin Titrek Çevik Durgun Acele Ağırkanlı Kıvrak Aceleci Zıplayan Koşan Yüzen Uçan Süzülen " +
+    "Dönen Sallanan Yuvarlanan Tırmanan Gezgin Göçebe Yolcu Dolaşan Bekleyen Dinlenen Uyuyan Uyanık Fısıldayan " +
+    "Gülen Şarkıcı Islıkçı Esneyen Hapşıran Sekerek Usulca Ansızın Aheste " +
+    // huy
+    "Sabırlı Sessiz Uykulu Telaşlı Neşeli Dalgın Meraklı Cesur Utangaç Şakacı İnatçı Kurnaz Nazik Kibar " +
+    "Dikkatli Unutkan Becerikli Hayalci Vakur Ciddi Çalışkan Tembel Cömert Tutumlu Gururlu Alçakgönüllü Bilge " +
+    "Şaşkın Coşkulu Romantik Filozof Mucit Kaşif Şair Usta Çırak Mağrur Atılgan Temkinli Kararlı Kararsız " +
+    "Sadık Dürüst Güvenilir Konuşkan Suskun Hevesli Keyifli Dakik Tertipli Dağınık Titiz Afacan Haylaz Muzip " +
+    "Uslu Tatlısert Gizemli " +
+    // biçim
+    "Büyük Küçük Uzun Kısa İnce Geniş Yuvarlak Köşeli Eğri Düz Derin Yüksek Minik Dev Hafif Ağır Sivri Oval " +
+    "Üçgen Kare Kıvrımlı Dalgalı Burgulu Katlanır Çift Tek Yarım Üçlü Alçak Dolgun Oymalı Boncuklu Püsküllü " +
+    "Kanatlı Tekerlekli Kulplu Kapaklı Zincirli Çerçeveli Yamalı Düğmeli Cepli Şapkalı Gözlüklü Bıyıklı " +
+    "Sakallı " +
+    // hava ve zaman
+    "Sıcak Serin Ilık Buzlu Rüzgârlı Yağmurlu Güneşli Sisli Karlı Bulutlu Fırtınalı Ayaz Kırağılı Gölgeli " +
+    "Mehtaplı Yıldızlı Sabahçı Gececi İkindi Bahar Güz Yaz Kış Eski Yeni Antik Kadim Asırlık Ertelenmiş " +
+    "Erkenci Gecikmiş " +
+    // doku ve tat
+    "Parlak Mat Çizgili Benekli Tüylü Pürüzsüz Tatlı Ekşi Tuzlu Baharatlı Kokulu Acı Naneli Ballı Limonlu " +
+    "Tarçınlı Vanilyalı Susamlı Fıstıklı Köpüklü Kıtır Yumuşak Sert Esnek Kaygan Pütürlü Kareli Puantiyeli " +
+    "Desenli Simli Yaldızlı Cilalı Paslı Tozlu Islak Kuru " +
+    // yer ve hal
+    "Uzak Yakın Saklı Kayıp Şanslı Ünlü İsimsiz Yalnız Kalabalık Gizli Açık Kapalı Dağlı Ovalı Kıyılı Ormanlı " +
+    "Çöllü Adalı Göksel Denizci Yeraltı Kutuplu Tropik Nadir Sıradan Olağanüstü Efsanevi Masalsı Resmî " +
+    "Şenlikli Görkemli Sade Süslü Mütevazı Müzikli Çınlayan Yankılı Işıltılı Aydınlık Loş Alacalı " +
+    "").trim().split(" ");
+  var AD = (
+    // hayvan
+    "Kartal Turna Ceylan Aslan Baykuş Kirpi Sincap Yunus Zürafa Penguen Kaplumbağa Leylek Tilki Vaşak Karınca " +
+    "Deve Flamingo Pelikan Martı Şahin Bülbül Serçe Kırlangıç Saka Papağan Tavus Bıldırcın Albatros Balina Fok " +
+    "Ahtapot Yengeç Denizatı Denizyıldızı Mürekkepbalığı Kelebek Yusufçuk Arı Uğurböceği Ateşböceği Çekirge " +
+    "Salyangoz Tavşan Geyik Karaca Panda Koala Kanguru Lemur Gergedan Zebra Fil Kaplan Panter Jaguar Ayı " +
+    "Porsuk Samur Kunduz Lama Alpaka Bizon Bukalemun İguana Hamster " +
+    // bitki
+    "Çınar Lale Nar İncir Zeytin Papatya Ardıç Sümbül Defne Kiraz Badem Nilüfer Kekik Sedir Ihlamur Menekşe " +
+    "Karanfil Gelincik Zambak Orkide Yasemin Hanımeli Begonya Sardunya Kaktüs Kardelen Çiğdem Manolya Akasya " +
+    "Leylak Mimoza Servi Meşe Kayın Çam Söğüt Kavak Kestane Ceviz Fındık Ayva Armut Erik Kayısı Şeftali " +
+    "Portakal Limon Üzüm Kavun Karpuz Balkabağı Enginar Havuç Fesleğen Biberiye Lavanta Adaçayı Yonca Sarmaşık " +
+    "Bambu " +
+    // eski kent
+    "Truva Efes Babil Ninova Kartaca Petra Hattuşa Persepolis Palmira Ur Teb Sardes Gordion Perge Miken " +
+    "Knossos Bergama Milet Assos Zeugma Göbeklitepe Çatalhöyük Aspendos Patara Ksanthos Termessos Ugarit Ebla " +
+    "Mari Uruk Nippur Susa Memfis Pompei Olimpia Sparta Korint Harappa Angkor Tikal Karakurum Ani Afrodisias " +
+    "Hierapolis " +
+    // makine ve cihaz
+    "Daktilo Gramofon Teleskop Saat Dümen Kantar Matbaa Pusula Usturlap Değirmen Mikroskop Vinç Lokomotif " +
+    "Telgraf Radyo Projektör Dinamo Pervane Türbin Tulumba Körük Tezgâh Sarkaç Barometre Termometre Sekstant " +
+    "Dürbün Periskop Metronom Pikap Abaküs Çıkrık Kaldıraç Makara Dişli Pergel Terazi Kumsaati Güneşsaati " +
+    "Megafon Denizfeneri Sismograf Kronometre Robot Uydu Roket Denizaltı " +
+    // araç
+    "Kadırga Kervan Yelken Kayık Balon Kızak Fayton Uçurtma Kalyon Gondol Sandal Zeplin Planör Tramvay " +
+    "Teleferik Bisiklet Kağnı Karavan Vagon Sal Kano Feribot Paraşüt Kaykay " +
+    // eşya ve çalgı
+    "Kandil Fener Sandık Anahtar Çıngırak Davul Ney Kopuz Ud Kanun Kemençe Bağlama Zurna Klarnet Keman Piyano " +
+    "Flüt Akordeon Def Santur Semaver Cezve İbrik Fincan Çaydanlık Testi Şamdan Ayna Kilim Heybe Şemsiye " +
+    "Baston Yelpaze Tespih Mühür Kitap Kalem Hokka Defter Zarf Harita Mektup Satranç Topaç Misket Kukla Yorgan " +
+    "Minder Terlik Kaftan Kavuk Kalpak Çarık Düğme " +
+    // yer ve yapı
+    "Kule Köprü Liman Hisar Çeşme Nehir Dağ Ada Yıldız Vadi Şelale Kubbe Göl Volkan Orman Kumsal Kale Saray " +
+    "Kervansaray Hamam Bedesten Kemer Sütun Avlu Bahçe Merdiven Kapı Pencere Çatı Kuyu Mağara Kanyon Yayla Ova " +
+    "Tepe Zirve Burun Körfez Boğaz Lagün Buzul Vaha Kumul Patika Meydan " +
+    // gökyüzü
+    "Kuyrukluyıldız Meteor Gezegen Bulut Gökkuşağı Şimşek Rüzgâr Kasırga Kartanesi Hilal Dolunay Şafak " +
+    "Alacakaranlık Samanyolu Satürn Jüpiter Neptün Merih Zühre Galaksi Takımyıldız " +
+    // yiyecek
+    "Simit Baklava Lokum Helva Börek Çörek Pide Mantı Turşu Pekmez Reçel Kurabiye Muhallebi Aşure Boza Salep " +
+    "Şerbet Ayran Tarhana Leblebi " +
+    "").trim().split(" ");
   function takmaAd(no) {
-    var h = 2166136261, i;
+    var h = 2166136261, i, n = SIFAT.length, m = AD.length;
     for (i = 0; i < no.length; i++) { h ^= no.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
-    return SIFAT[h % 24] + " " + AD[Math.floor(h / 24) % 24] + " " + (10 + Math.floor(h / 576) % 90);
+    return SIFAT[h % n] + " " + AD[Math.floor(h / n) % m] + " " + (10 + Math.floor(h / n / m) % 90);
   }
   function anonimAdi(x) { return x.kullanici ? "@" + x.kullanici : takmaAd(String(x.kisi)); }
   function kisiAdi(x) { return cihazAdi(x.kisi) || anonimAdi(x); }
