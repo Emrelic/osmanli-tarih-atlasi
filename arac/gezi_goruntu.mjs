@@ -81,8 +81,13 @@ for (let i = 0; i < L.length; i++) {
     const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
   const ifade = `(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
-    document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
-    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`;
+    // YASLAMA (31.12.2026): renkler belgeli sınır hattına oturana dek ekranda HAM gövde durur (sahte dilim, kama). Hesap 1,2 sn
+    // boyunca boşta görülene kadar beklenir, en çok 90 sn; dolarsa kare HAM sayılır ve sınır biçimi bulgusuna dayanak olamaz.
+    const surer=()=>(typeof _atlama!=='undefined'&&!!_atlama)||(typeof _dYaslaIsi!=='undefined'&&!!_dYaslaIsi);
+    const yb=Date.now();let bos=Date.now();while(Date.now()-bos<1200&&Date.now()-yb<90000){await new Promise(r=>setTimeout(r,150));if(surer())bos=Date.now();}
+    const ham=surer(),yas=' · '+(ham?'HAM (yaslama 90 sn içinde bitmedi)':'yaslandı '+Math.round((Date.now()-yb)/1000)+' sn');if(!ham)await new Promise(r=>setTimeout(r,700));
+    document.getElementById('gz-yazi').textContent=(ham?'HAM · ':'')+${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
+    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz)+yas;})()`;
   // Yeni Chrome'un ilk karesi açılıştaki boyayla çıkıyordu (30.12.2026): madde bir kez kurulur, başka güne gidilip geri dönülür.
   if (i % TAZELE === 0) { await js(ifade); await js("(async()=>{tarihAyarla(gunIdx('1700-01-01'));await new Promise(r=>setTimeout(r,3500));return 1})()"); }
   const z = await js(ifade);
