@@ -3807,7 +3807,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - Açık gezi bulguları ve eksik kaynaklar: `denetim/KASA3-3012.md`.
 - Çeviri borcu: m-017283, m-017455, m-017642 metni değişti; m-943410..413 yeni (7 dil, koşturulmadı).
 - [x] B-KASA3-3012-HAWAII (30.12): Kauai ve Niihau'da yerleşim noktası yok; Waimea + Niihau noktası ve `hawaii-seflikleri` künyesi 1795→1810 gerekir (NPS Greene tam okunmadan yazılmaz). Ayrıntı: denetim/KASA3-3012.md ⑤. KAPANDI 30.12.2026: Waimea noktası ve künye 1810 yazıldı (e7e22e3fb); Niihau için ayrı nokta yok.
-- Bulunamadı: Eğriboz’un Yunanistan’a devir günü (TDV 1831, yalnız yıl); Modon’un 1715 teslim günü; Çuha’nın 1715 teslim günü; Ayamavra’nın 1716 ve 1810 alınış günleri; Butrint’in 1716 işgal günleri (dilim açılmadı); Semadirek 1656-57 için ayrı kaynak.
+- Bulunamadı: Eğriboz’un Yunanistan’a devir günü (TDV 1831, yalnız yıl); Modon’un 1715 teslim günü; Çuha’nın 1715 teslim günü; Ayamavra’nın 1716 ve 1810 alınış günleri; Butrint’in 1716 işgal günleri (dilim açılmadı); Semadirek 1656-57 için ayrı kaynak. · OSMANLI-0101, 1.01.2027: Modon 17 Ağustos 1715 bulundu (DBI 26, tek kaynak).
 - Okunmadı: Kıbrıs, Girne ve Larnaka 1192-1281 boşluğu için Cobham (Excerpta Cypria) ile Hackett; dolgu yapılmadı.
 - Yerleşim kaydı yok: Suda, Spinalonga, Granbosa (1669-1715 Venedik üsleri), Galata-Pera (künye 1267-1453). Eklenirse zincir kaynakları hazır: denetim/DENIZ-KOMSU-3012.tsv.
 - Dubrovnik: künye 1808-01-31’e kadar sürer, dilim 1806-05-27’de Fransa’ya geçer (m-014520). 1806-1808 Fransız işgali olarak gösterilmesi önerilir; bu iki yıl için kaynak okunmadı.
@@ -3906,7 +3906,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-BEYLIK-3012-25: okunacak kaynaklar. ① Teke iç kesimi 1402-1423 (Ç-ANTALYA-1402): Tekindağ 1977, Flemming 1964 s. 111-133; Alıç 2024 ve Kofoğlu 2019 Karaman der, harita beyanla Teke. ② Kadı Burhâneddin’in 782 tarihli sikkesi: Artuk II s. 826-827, Tevhid s. 442. ③ Acara 1535 (Ç-ACARA-1535): Shashikadze 2023’e ikinci kaynak. ④ Tarsus ve Adana’nın 1417-1419, 1456-1457, 1467-1471 ve 1485-1491 el değiştirmeleri: F. Y. Ayaz, İstem 18 (2011) s. 210-213 ve Tekindağ, Belleten XXXI/123 (1967) bulundu, işlenmedi.
 ### DENIZ-KOMSU-3012 (30 Aralık 2026, dal deniz-komsu-3012)
 
-- Bulunamadı: Eğriboz’un Yunanistan’a devir günü (TDV 1831, yalnız yıl); Modon’un 1715 teslim günü; Çuha’nın 1715 teslim günü; Ayamavra’nın 1716 ve 1810 alınış günleri; Butrint’in 1716 işgal günleri (dilim açılmadı); Semadirek 1656-57 için ayrı kaynak.
+- Bulunamadı: Eğriboz’un Yunanistan’a devir günü (TDV 1831, yalnız yıl); Modon’un 1715 teslim günü; Çuha’nın 1715 teslim günü; Ayamavra’nın 1716 ve 1810 alınış günleri; Butrint’in 1716 işgal günleri (dilim açılmadı); Semadirek 1656-57 için ayrı kaynak. · OSMANLI-0101, 1.01.2027: Modon 17 Ağustos 1715 bulundu (DBI 26, tek kaynak).
 - Okunmadı: Kıbrıs, Girne ve Larnaka 1192-1281 boşluğu için Cobham (Excerpta Cypria) ile Hackett; dolgu yapılmadı.
 - Yerleşim kaydı yok: Suda, Spinalonga, Granbosa (1669-1715 Venedik üsleri), Galata-Pera (künye 1267-1453). Eklenirse zincir kaynakları hazır: denetim/DENIZ-KOMSU-3012.tsv.
 - Dubrovnik: künye 1808-01-31’e kadar sürer, dilim 1806-05-27’de Fransa’ya geçer (m-014520). 1806-1808 Fransız işgali olarak gösterilmesi önerilir; bu iki yıl için kaynak okunmadı.
@@ -4059,7 +4059,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 
 - [ ] B-GEZI-OSMANLI8-3112-1: NOKTA/MOTOR: Akabe noktası var ama 1946'da başlıyor; 1906 karesinde Taba'nın peteği doğu yakasına taşıyor (m-016711). 1906-1946 sahip zinciri (Osmanlı, Hicaz, Ürdün mandası) kaynağı okununca geriye uzatılacak.
 - [x] B-GEZI-OSMANLI8-3112-2: Bozcaada ve İmroz 1913-1923: genel koordinatör kararıyla (30.12) Osmanlı + Yunan işgali yazıldı; uçlar değişmedi.
-- [ ] B-GEZI-OSMANLI8-3112-3: 1912 işgal günü okunmayan, beyanlı yazılan yerler: Mustafapaşa, Bozcaada, Hımara, Kavala, Pravişte, İskeçe, Nevrokop, Petriç, Doyran, Gevgili, Ferecik, Sofulu, Dimetoka, Távri, İpek, Taşlıca, Draç, Leş, Vize, Uzunköprü, Keşan, Malkara, Şarköy, İpsala, Enez ve sınır köyleri. Okunmadı: Erickson, Defeat in Detail; Hall; ATASE Balkan Harbi ciltleri. DergiPark 429, dlib.si (Leković 2018) ve army.gr açılmadı.
+- [ ] B-GEZI-OSMANLI8-3112-3: 1912 işgal günü okunmayan, beyanlı yazılan yerler: Mustafapaşa, Bozcaada, Hımara, Kavala, Pravişte, İskeçe, Nevrokop, Petriç, Doyran, Gevgili, Ferecik, Sofulu, Dimetoka, Távri, İpek, Taşlıca, Draç, Leş, Vize, Uzunköprü, Keşan, Malkara, Şarköy, İpsala, Enez ve sınır köyleri. Okunmadı: Erickson, Defeat in Detail; Hall; ATASE Balkan Harbi ciltleri. DergiPark 429, dlib.si (Leković 2018) ve army.gr açılmadı. · OSMANLI-0101, 1.01.2027: Bozcaada 7 Kasım 1912 (Özlü 2012, tek kaynak). Ötekiler açık.
 - [ ] B-GEZI-OSMANLI8-3112-4: Akçahisar ve Mat'ın 1912-13 Sırp işgali için yer adı geçen metin bulunamadı; yazılmadı. Sırp çekilmesi (Nisan 1913) yalnız makale özetinden.
 - [ ] B-GEZI-OSMANLI8-3112-5: KÜNYE: Kuzey Epir özerk yönetimi (Şubat-Ekim 1914) için künye ve renk yok; harita Arnavutluk gösterir.
 - [ ] B-GEZI-OSMANLI8-3112-6: Doğu Trakya'nın batısında hukukî sahip: Edirne ve Kırklareli 30.05-21/22.07.1913 arası Osmanlı + işgal, Dimetoka ile Kumçiftliği aynı aralıkta Bulgar toprağı. Eski kalıp korundu (Edirne İstanbul Antlaşması'yla Osmanlı'da kaldı).
@@ -4136,7 +4136,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 ## Rusya 1480-1914 gezisi düzeltmesi (duzelt-rus-3112, 30.12.2026)
 - [x] B-DUZELT-RUS-3112-1: Aynı olayın ikinci maddesi (silinmedi, karar mükerrer taramasında): Ugra m-024757/m-010091 · Vedroşa m-038656 ve ikizi · Pskov 1510 (3) · Ryazan 1521 (3) · çar ilanı 1547 (2) · Selenginsk m-943204 · Semipalatinsk m-013273 · Ust-Kamenogorsk m-013297 · imparatorluk m-013323 · Yekaterinburg m-013344/m-013358 · Küçük Kaynarca (3) · Zaporojye Seçi m-013912/m-013914 · Bükreş m-026942 · Edirne m-027230 · Alaska m-015889 · Kulca m-015969 · Hokand m-016088 · 93 Harbi m-028081. → 25 ikiz 18 kümede birleştirildi (30.12.2026, ic_not_birlesim); künye (devletler.js) satırları devlet panelini beslediği için duruyor, ana akışta ikiz görünmeleri js tarafında ölçülmedi.
 - [ ] B-DUZELT-RUS-3112-2: Orşa Savaşı m-038676 hâlâ 1514-01-01. VLE (orsos-musis) arama özetinde 8 Eylül 1514 görünüyor ama sayfa 403 verdi (okunmadı); okunan iki Litvanya akademik sayfası (Čiurinskas 2015, Saganoviç 2011) gün vermiyor.
-- [ ] B-DUZELT-RUS-3112-3: Sohum'da 1854-1856 Osmanlı varlığı haritada yok: giriş Mayıs 1854 (TDV), çıkış günü bulunamadı. Aday kaynak: Badem, The Ottoman Crimean War (Brill, OAPEN açık erişim); 30.12.2026'da sunucu 503 verdi, okunmadı.
+- [ ] B-DUZELT-RUS-3112-3: Sohum'da 1854-1856 Osmanlı varlığı haritada yok: giriş Mayıs 1854 (TDV), çıkış günü bulunamadı. Aday kaynak: Badem, The Ottoman Crimean War (Brill, OAPEN açık erişim); 30.12.2026'da sunucu 503 verdi, okunmadı. · OSMANLI-0101, 1.01.2027: Badem 2007 (tez) okundu, çıkış günü BULUNAMADI; ordu 1855 sonunda hâlâ Sohum’daydı.
 - [ ] B-DUZELT-RUS-3112-4: Hoy ayrı: rehin tutuldu, bitiş "yaz 1828" (Monteith s. 220) diye 1828-07-01, tahliye günü okunmadı. Tebriz, Merend, Erdebil ve Urmiye'nin 1828 tahliye günleri okunmadı; işgal bitişi Türkmençay günüyle beyanlı. Selmâs ve Merâga'nın işgali Monteith s. 150'de anılıyor, gün verilmediği için yazılmadı.
 - [ ] B-DUZELT-RUS-3112-5: Hîve 1873: Amu Derya'nın sağ kıyısı 24 Ağustos'ta Rusya'ya geçti; haritada Hîve gövdesi nehrin doğusunda sürüyor. Sağ kıyıda yerleşim noktası (Petro-Aleksandrovsk/Türtkül, Nukus) yok, nokta eklenmeli.
 - [ ] B-DUZELT-RUS-3112-6: Rusya içinde boyasız alanlar (Orta Sibirya, Amur kuzeyi 1858, Ussuri 1860, Üstyurt-Karaboğaz, Altay-Kobdo, Tuva 1914): yerleşim noktası eksiği ya da motorun dolgu sınırı; veriyle düzeltilmedi, ölçülmedi.
@@ -4237,7 +4237,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 
 - [ ] B-DUZELT-OSMANLI15-3112-1 (kamera, js): m-232846 (Karabağ), m-017551 (Bakü), m-017626 (Tiflis), m-017433 (Vilnius) karelerinde olay yeri sol kenarda, «İşgal altında» lejantının altında kalıyor. Yer bilgisi doğru (Şuşa `yer_kon`, ötekiler `yer_id`). Koddan okunan olası sebep: `otoKameraBul` (js/app.js) kareyi Sovyet Rusya gövdesine göre kurup olayı kenara koyuyor ve lejantın kapladığı alanı hesaba katmıyor. Tarayıcıda sınanmadı, kod değiştirilmedi.
 - [ ] B-DUZELT-OSMANLI15-3112-2 (Sibirya 1918): Tomsk, Semipalatinsk, Krasnoyarsk, İrkutsk'ta Sovyet dilimi doğru günde bitiyor; 18.11.1918'e dek beyanlı boşluk var, ama karede çevredeki Sovyet rengi görünüyor. Batı Sibirya Komiserliği / Geçici Sibirya Hükûmeti künyesi ve rengi yok; renk `renkler.py` ister (motor dosyası, dokunulmadı). Çelyabinsk'in 1918 yazındaki el değiştirme günü okunmadı; Tümen, Tobolsk ve Kurgan kayıtlarında 1918-1919 Beyaz dönemi hiç yok. **31.12.2026:** `sibirya-gecici-hukumeti` künyesi, rengi ve 18 yerin dilimi eklendi; bu veriyi içeren ilk tam koşuda görünür.
-- [ ] B-DUZELT-OSMANLI15-3112-3 (Adapazarı): 25 Mart 1921 yalnız TDV'ye dayanıyor. Z. Türkmen, AAMD 15/45 (1999) indirildi, PDF açılamadı; atamdergi.gov.tr yanıt vermedi, okunmadı.
+- [ ] B-DUZELT-OSMANLI15-3112-3 (Adapazarı): 25 Mart 1921 yalnız TDV'ye dayanıyor. Z. Türkmen, AAMD 15/45 (1999) indirildi, PDF açılamadı; atamdergi.gov.tr yanıt vermedi, okunmadı. · OSMANLI-0101, 1.01.2027: TÜBA böl. 5-6 okundu, işgal günü BULUNAMADI.
 - [x] B-DUZELT-OSMANLI15-3112-4 (Cluj, KAPANDI 30.12.2026): 24 Aralık 1918 doğru. Çelişki defterinde kapalı satır Ç-CLUJ-1918.
 - [ ] B-DUZELT-OSMANLI15-3112-5 (Beyrut kamerası): m-017347 karesi bütün Avrupa-Akdeniz'i gösteriyor; `yer_id` Beyrut doğru, sebep ölçülmedi.
 ## DUZELT-BIT-3112 (30 Aralık 2026)
@@ -4303,7 +4303,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 
 ## DUZELT-KAFKAS-HABSBURG-3112 (31 Aralık 2026, dal duzelt-kafkas-habsburg-3112)
 - [x] B-KAFKAS-3112-1 KAPANDI (Emre 31.12.2026: TDV ne diyorsa o; 13.09.2026 karar D geçersiz, dal duzelt-kirim-cerkez-3112): Soçi ve Tuapse 6 Haziran 1475'ten, Maykop ve Abin 1480'den Osmanlı himayesi; dördü 1484'ten 1774'e hukuken Kırım, 1774'ten 1829'a Osmanlı hakkı. Anapa 1479'a dek Ceneviz, sonra 1829'a dek doğrudan Osmanlı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
-- [ ] B-KAFKAS-3112-2 (kaynak gerekir): Abhazya prensliğinin başlangıcı ve toprağı (m-024635 Britannica’ya dayanır; KAS kitabı 410 verdi, okunmadı) · Kabartay 1557/1589 «himaye» nitelemesi (ikinci bağımsız kaynak) · Kuba 1735 (TDV «Kuba» 403, okunmadı) · Nahçıvan 26 Mayıs 1827 (tek dayanak yerel dizin) · Eçmiyadzin’in 1827’de alınış günü · Lori’yi Mayıs-Ekim 1918’de kimin tuttuğu · Sohum 1771-1774 günleri.
+- [ ] B-KAFKAS-3112-2 (kaynak gerekir): Abhazya prensliğinin başlangıcı ve toprağı (m-024635 Britannica’ya dayanır; KAS kitabı 410 verdi, okunmadı) · Kabartay 1557/1589 «himaye» nitelemesi (ikinci bağımsız kaynak) · Kuba 1735 (TDV «Kuba» 403, okunmadı) · Nahçıvan 26 Mayıs 1827 (tek dayanak yerel dizin) · Eçmiyadzin’in 1827’de alınış günü · Lori’yi Mayıs-Ekim 1918’de kimin tuttuğu · Sohum 1771-1774 günleri. · OSMANLI-0101, 1.01.2027: Nahçıvan 8 Temmuz 1827 (Baddeley 1908), m-027206 m-015011’e birleşti. Eçmiyadzin en geç 9 Mayıs 1827’de Rus elindeydi, alınış günü yine yok. Ötekiler açık.
 - [ ] B-KAFKAS-3112-3 (kaynak gerekir): Avusturya Alçak Ülkeleri’nin 1794’te şehir şehir Fransız işgaline geçiş günleri (Brüksel, Gent, Mons, Namur…); arandı, akademik gün bulunamadı. Harita 1 Ekim 1795’e dek işgalsiz.
 - [ ] B-KAFKAS-3112-4 (motor/nokta listesi): Ozurgeti (Guria) ve Radkersburg yerleşim noktaları; Salyan Sultanlığı künyesi ve boyası (Salyan, Mahmudâbâd 1747-1759 hâlâ Afşar).
 - [ ] B-KAFKAS-3112-5 (teyitsiz aday, silindi): m-026658 (Derbent 1799’da ayrı han) ve m-026717 (1802’de yeniden Kuba’ya bağlandı); yalnız ikincil sayfalara dayanıyordu.
@@ -4400,9 +4400,9 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (22 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
 
 ### Sayfası görülmeyen günler (3.-4. tur; TDV sitesi 403 veriyor: afganistan ve abdulaziz-b-suud bir kez denendi, ötekiler denenmedi; eski güne döndü, aday gün ve alıntı `ic_not_t`de)
-- [ ] LAB-GUN-10: m-017783 aday Temmuz 1925. TDV/suriye denenmedi (site 403 veriyor).
-- [ ] LAB-GUN-11: m-024063 aday Ağustos 1370. TDV/tekeogullari denenmedi (site 403 veriyor).
-- [ ] LAB-GUN-12: m-024294 aday Aralık 1402. TDV/izmir denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-10: m-017783 aday Temmuz 1925. TDV/suriye denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: BULUNAMADI, akademik metin okunmadı; yalnız Vikipedi ve popüler özet çıktı.
+- [ ] LAB-GUN-11: m-024063 aday Ağustos 1370. TDV/tekeogullari denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: BULUNAMADI, Amadi ve Strambaldi kronikleri okundu, gün vermiyor.
+- [x] LAB-GUN-12: m-024294 aday Aralık 1402. TDV/izmir denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: KAPANDI, Aralık 1402 (de Vaivre 2010; TDV «İzmir»).
 - [ ] LAB-GUN-13: m-027407 aday 15 Temmuz 1840. TDV/londra-antlasmasi denenmedi (site 403 veriyor).
 - [ ] LAB-GUN-14: m-028887 aday 30 Nisan 1915. Toynbee, Survey 1925 I, s. 274, 287 denenmedi (m-943336 «okundu» der); TDV/asir--suudi-arabistan denenmedi (site 403 veriyor).
 - [ ] LAB-GUN-15: m-029400 aday Kasım 1925. FRUS 1925 II belge 75: açılamadı (iki denemede yalnız cilt dizini geldi); Provence denenmedi.
@@ -4423,9 +4423,9 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [x] LAB-GUN-30: m-200055 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1607-02-01 geri yazıldı.
 - [ ] LAB-GUN-31: m-009005 aday Nisan 1396. TDV/nigbolu-savasi denenmedi (site 403 veriyor).
 - [ ] LAB-GUN-32: m-016821 aday Mart 1912. TDV/senusi-ahmed-serif denenmedi (site 403 veriyor).
-- [ ] LAB-GUN-33: m-016942 aday Ağustos 1914. TDV/fizan denenmedi (site 403 veriyor).
-- [ ] LAB-GUN-34: m-017181 aday Nisan 1917. TDV/senusiyye denenmedi (site 403 veriyor).
-- [ ] LAB-GUN-35: m-017802 aday Şubat 1926. TDV/senusiyye denenmedi (site 403 veriyor); TDV/berka 1927 der.
+- [ ] LAB-GUN-33: m-016942 aday Ağustos 1914. TDV/fizan denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: çelişki: Enciclopedia Italiana Murzuk 4 Mart 1914, TDV Ağustos 1914; CE-MURZUK-1227.
+- [x] LAB-GUN-34: m-017181 aday Nisan 1917. TDV/senusiyye denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: KAPANDI, Nisan 1917 (Enciclopedia Italiana; TDV).
+- [x] LAB-GUN-35: m-017802 aday Şubat 1926. TDV/senusiyye denenmedi (site 403 veriyor); TDV/berka 1927 der. · OSMANLI-0101, 1.01.2027: KAPANDI, Şubat 1926 (Desio 1933; TDV «Senûsiyye»).
 - [ ] LAB-GUN-36: m-023934 aday Mayıs 1348. Bowsky makalesi açılamadı (eClass giriş istiyor); Agnolo di Tura kroniği açılamadı (sunucu cevap vermiyor).
 - [ ] LAB-GUN-37: m-039054 aday Aralık 1856. TDV/nasirüddin-sah denenmedi (site 403 veriyor).
 - [ ] LAB-GUN-38: m-039215 aday Temmuz 1920. TDV/suriye denenmedi (site 403 veriyor).
@@ -4435,7 +4435,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] LAB-GUN-42: m-028961 aday 19 Ocak 1918 (6 Ocak Jülyen). Riasanovsky & Steinberg 2010 ve Cambridge History of Russia III (m-039201'in dayanağı) denenmedi.
 - [ ] LAB-GUN-43: m-949804 aday Ağustos 1584; 6 günü kaynaksız. TDV/kucum-han denenmedi (site 403 veriyor).
 - [ ] LAB-GUN-44: m-010453 aday 19 Mayıs 1507 (7 Muharrem 913). TDV/zunnun-argun denenmedi (site 403 veriyor).
-- [ ] LAB-GUN-45: m-029418 aday 10 Ocak 1926. TDV/abdulaziz-b-suud açılamadı (bir kez denendi, 403). ÇELİŞKİ: `t` 8 Ocak (dayanağı kayıtta yok) ↔ TDV 10 Ocak; Ç-LAB-3112-1, hakem bekliyor; site yalnız «Ocak 1926» gösterir.
+- [ ] LAB-GUN-45: m-029418 aday 10 Ocak 1926. TDV/abdulaziz-b-suud açılamadı (bir kez denendi, 403). ÇELİŞKİ: `t` 8 Ocak (dayanağı kayıtta yok) ↔ TDV 10 Ocak; Ç-LAB-3112-1, hakem bekliyor; site yalnız «Ocak 1926» gösterir. · OSMANLI-0101, 1.01.2027: QDL belgesi AÇILAMADI (403); Ç-LAB-3112-1 açık.
 - [ ] LAB-GUN-46: m-029256 aday 15 Mayıs 1921. MSU sayfası açıldı, 30 Nisan 1920 anayasasıdır, 1921'i vermez; Advantour açıldı («On 15 May 1921 in Khiva, the Second All Khorezm Kurultay was convened») ama gezi sitesidir, akademik dayanak değil.
 - [ ] LAB-GUN-47: m-030889 aday Ekim 1973. FRUS E-9/2 basın açıklaması açıldı: ambargoyu yalnız «1973–1974» diye tarihler, Ekim savaşın ayıdır.
 - [ ] LAB-GUN-48: m-017885 aday Kasım 1933. TDV/afganistan açılamadı (bir kez denendi, 403).
@@ -4457,7 +4457,7 @@ Kaynak dalların `denetim/` teslimlerinden betikle derlendi (Emre kuralı: açı
 - [ ] B-TOPLA-3112-9: m-027415 1840-05-11 · megrelya-prensligi — şüphe: V. Levan yönetimin tüm siyasi denetimini oğlu David'e devretti. (site gizliyor: güvensiz kaynak) · arandı: Royal Ark, Mingrelia genealogisi https://www.royalark.net/Georgia/mingrel7.htm · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
 - [ ] B-TOPLA-3112-10: m-027486 1846-07-30 · megrelya-prensligi — şüphe: David, babası V. Levan'ın ölümüyle Megrelya prensi oldu. (site gizliyor: güvensiz kaynak) · arandı: Royal Ark, Mingrelia genealogisi https://www.royalark.net/Georgia/mingrel7.htm · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
 - [ ] B-TOPLA-3112-11: m-027616 1853-09-11 · megrelya-prensligi — şüphe: David öldü, küçük oğlu Niko tahta çıktı; annesi Ketevan 1857'ye kadar naiplik yaptı. (site gizliyor: güvensiz kaynak) · arandı: Royal Ark, Mingrelia genealogisi https://www.royalark.net/Georgia/mingrel7.htm · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
-- [ ] B-TOPLA-3112-12: m-027623 1854-01-01 · megrelya-prensligi — şüphe: Kırım Harbi'nde Osmanlı kuvvetleri Megrelya'ya girip başkenti 1854-1856 arasında işgal etti. (site gizliyor: güvensiz kaynak) · arandı: Royal Ark, Mingrelia genealogisi https://www.royalark.net/Georgia/mingrel7.htm · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
+- [x] B-TOPLA-3112-12: m-027623 1854-01-01 · megrelya-prensligi — şüphe: Kırım Harbi'nde Osmanlı kuvvetleri Megrelya'ya girip başkenti 1854-1856 arasında işgal etti. (site gizliyor: güvensiz kaynak) · arandı: Royal Ark, Mingrelia genealogisi https://www.royalark.net/Georgia/mingrel7.htm · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112 · OSMANLI-0101, 1.01.2027: KAPANDI, Zugdidi 9 Kasım 1855 (Badem 2007, tek kaynak).
 - [ ] B-TOPLA-3112-13: m-026677 1800-01-01 · svaneti — şüphe: Nikolaoz (Tsiokh Bey) Dadeshkeliani prens oldu (1800-1841) (site gizliyor: güvensiz kaynak) · arandı: Royal Ark, Georgia/Svania https://royalark.net/Georgia/svania.htm · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
 - [ ] B-TOPLA-3112-14: m-027310 1833-11-26 · svaneti — şüphe: Svaneti Rusya ile himaye antlaşması imzaladı (site gizliyor: güvensiz kaynak) · arandı: Royal Ark https://royalark.net/Georgia/svania.htm ; Wikipedia 'Principality of Svaneti' (ikincil) · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
 - [ ] B-TOPLA-3112-15: m-027425 1841-01-01 · svaneti — şüphe: Konstantine Dadeshkeliani prens oldu (1841-1857; 1846'ya dek vasi Mikeli) (site gizliyor: güvensiz kaynak) · arandı: Royal Ark https://royalark.net/Georgia/svania.htm (Nikolaoz ölümü 1841-09, gün yok) · durum: akademik teyit denenmedi · dal: gezi-kafkas-3112
@@ -4937,7 +4937,7 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] LAB2-194: m-949034 ↔ m-008944 · ikiz maddelerde gün farkı 2373 gün çözülmedi: A 1398 yaklaşık (Karakök; KAREN), B 1392 (TDV 794/1392): çelişki, kaynak gerekir · durum: DENENMEDI
 - [ ] LAB2-195: m-008251 ↔ m-599001 · ikiz maddelerde gün farkı 23 gün çözülmedi: Değişmez 2: A m-008251 evrende değil (kronoloji_iran_ardillari.js, toprak=False); B m-599001 evrende (olaylar_2s_0919.js, toprak=True). B (Sutayoğullarının bölgesel hâkimiyeti, toprak:true) asıl sınır kırılmasını taşır; A Aladağ savaşının kendisidir. · durum: DENENMEDI
 - [ ] LAB2-196: m-014481 ↔ m-026807 (→ m-014481) · ikiz maddelerde gün farkı 63 gün çözülmedi: kaynak gerekir: A Mayıs 1805 (TDV hursid-ahmed-pasa gün vermez), B 3 Temmuz 1805 (TDV kavalali-mehmed-ali-pasa); çelişki ic_not'ta beyan edilir · durum: DENENMEDI
-- [ ] LAB2-197: m-017802 ↔ m-029419 (→ m-017802) · ikiz maddelerde gün farkı 31 gün çözülmedi: kaynak gerekir: TDV senusiyye yalnız Şubat 1926 der, gün yok; A'nın t=1926-01-01'i (gün yok kuralı) kalır, B'nin 1926-02-01'i ayın 1'i yaklaşıklığıdır · durum: DENENMEDI
+- [x] LAB2-197: m-017802 ↔ m-029419 (→ m-017802) · ikiz maddelerde gün farkı 31 gün çözülmedi: kaynak gerekir: TDV senusiyye yalnız Şubat 1926 der, gün yok; A'nın t=1926-01-01'i (gün yok kuralı) kalır, B'nin 1926-02-01'i ayın 1'i yaklaşıklığıdır · durum: DENENMEDI · OSMANLI-0101, 1.01.2027: KAPANDI, Şubat 1926 ay düzeyi.
 
 ### Uygulamada açılanlar (13)
 - [ ] LAB2-198: Stavoren, Leeuwarden: Frizya'nın öteki yerlerinde aynı 19 Mayıs 1515 satışına bağlı kırılma var mı taranmadı. · durum: DENENMEDİ
@@ -5418,3 +5418,12 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-FRANSA-0101-14 (eksik noktalar): Nice'in art ülkesinde (Sospel, Puget-Théniers) nokta yok, alan Monako rengine giriyor; Treccani sayfası boş geldi (AÇILAMADI), başka kaynak DENENMEDİ · Cuneo'nun batısındaki şerit ve Fransız Guyanası'nın iç kesimi DENENMEDİ.
 - [ ] B-FRANSA-0101-15 (geometri ve kamera): Haiti'deki boyasız parçalar, Cenevre çevresindeki sınır halkaları ve altı maddenin kamerası veriden açıklanamadı; tam koşudan ve kamera düzeltmesinden sonra yeniden bakılmalı. Sevilla (m-952037) da aynı turda.
 - [ ] B-FRANSA-0101-16 (Cezayir Sahrası): 1830'dan sonra Ağvât, Tuggurt, Vargla ve Sûf'un Osmanlı'ya tâbi gösterilmesinin dayanağı DENENMEDİ.
+
+### B-OSMANLI-0101 (1 Ocak 2027, DUZELT-OSMANLI-0101; dal duzelt-osmanli-0101)
+- [ ] B-OSMANLI-0101-1 (Ahıska 1919): 2 Mart işgal, Mart ortası geri alış, 7 Nisan yeniden işgal yalnız TÜBA bölümünde; ikinci kaynak DENENMEDİ. Ahılkelek, Zazalo ve Ts’q’altbila 4.12.1918-13.04.1919 hâlâ boşluk: Ahılkelek’i Ermeniler aldı (tek kaynak), iki köy için kaynak DENENMEDİ.
+- [ ] B-OSMANLI-0101-2 (AÇILAMADI, iki konu): m-029418 Hicaz krallığı ilanı, qdl.qa 403 · Taif Antlaşması 19/20 Mayıs 1934, un-ilibrary.org ve qdl.qa 403. researchgate.net de 403 (Kilis).
+- [ ] B-OSMANLI-0101-3 (DENENMEDİ, dört konu): m-027407 Londra Antlaşması günü · m-009005 Dijon toplanması 1396 · m-016821 Bingazi saldırısı 1912 · Posof 1551/1574 (Ç-KAFKAS-3112-1).
+- [ ] B-OSMANLI-0101-4 (Bitlis): 1469-1473 Akkoyunlu tâbiliği katmanı yazılmadı; Sümer 1986 ve Taşkıran 2020 destekler, uygulama DENENMEDİ.
+- [ ] B-OSMANLI-0101-5 (İzmir 1402 ikizleri): m-009121 (14 Aralık) ve m-009122 (15 Aralık) günlerinin dayanağı yok, kaynaklar yalnız Aralık der. m-009120 ve m-024294 aynı olaydır; dördü birleştirilmedi, DENENMEDİ.
+- [ ] B-OSMANLI-0101-6 (Kütahya 1180-1204, Behisni 1173-1186): sahip BULUNAMADI; yalnız popüler siteler çıktı, akademik metin DENENMEDİ.
+- [ ] B-OSMANLI-0101-7 (ikinci kaynak): Bozcaada 7.11.1912, Modon 17.08.1715, Nahçıvan 8.07.1827 ve Zugdidi 9.11.1855 tek akademik kaynakta; ikinci kaynak DENENMEDİ. Tâif’in 1924 günü BULUNAMADI.

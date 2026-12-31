@@ -379,11 +379,11 @@ window.KRONOLOJI_COK_LIBYA = [
   kaynak:"TDV `senusi-ahmed-serif`: \"Ancak İngilizler 24 Mart 1916’da Sellûm’u geri aldılar\"",
   gun:"24 Mart 1916" },
 
-{ kimlik:"m-017181", t:"1917-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\"", kesinlik:"yil", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-017181", t:"1917-04-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · OSMANLI-0101 (01.01.2027): t 1917-01-01 → 1917-04-01 (ay düzeyi, ayın ilk günü).", kesinlik:"ay", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","konu-diplomasi"], yer_id:"Tobruk", taraflar:["senusi","italya","ingiltere"],
   d:"Tarikatın başına geçen Muhammed İdrîs, Mısır'daki İngilizler ve İtalyanlarla görüşerek Tobruk yakınındaki Akrama'da bir antlaşma imzaladı. Bingazi ve çevresinin sahibi kabul edilen İdrîs, İtalyan işgalini kısmen tanımış oldu. Antlaşma Ahmed Şerîf ile İdrîs arasındaki ayrılığı açığa çıkardı.",
-  kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\"",
-  gun:"1917" },
+  kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · «Cirenaica», Enciclopedia Italiana, treccani.it: «el-Àcroma, aprile 1917» (ARASTIRMA-MAC-0101’de okundu)",
+  gun:"Nisan 1917" },
 
 { kimlik:"m-017332","toprak":false,  t:"1918-08-30", b:"Ahmed Şerîf es-Senûsî Libya'dan ayrılıp İstanbul'a geldi", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi"], yer_id:"", odak_yer:["Ecdâbiye","Sirte"], taraflar:["senusi"],
