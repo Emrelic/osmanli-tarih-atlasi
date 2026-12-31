@@ -51,7 +51,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   yer:"Budapeşte", yer_id:"Peşte", kisiler:"Béla Kun, Sándor Garbai",
   ic_not_ham_d:"Antant'ın Vix notası (20 Mart) Macar birliklerinin geri çekilmesini isteyince Károlyi hükûmeti çekildi; Sosyal Demokratlarla birleşen komünistler 21 Mart 1919'da Sovyet Cumhuriyeti'ni kurdu. Cumhuriyet 133 gün (TDV: 121 gün diyen ifade de var) sürdü; harita bu dönemde macaristan-naiplik kimliğini kullanır.", d:"Antant'ın Vix notası (20 Mart) Macar birliklerinin geri çekilmesini isteyince Károlyi hükûmeti çekildi; Sosyal Demokratlarla birleşen komünistler 21 Mart 1919'da Sovyet Cumhuriyeti'ni kurdu. Cumhuriyet 133 gün (TDV: 121 gün diyen ifade de var) sürdü; harita bu dönemde Macaristan (1918 Sonrası: Cumhuriyet → Naiplik) kimliğini kullanır.",
   ic_not:"SÜRE ÇELİŞKİSİ: TDV macaristan 'Kun rejimi 121 gün' der (21 Mart + 121 gün ≈ 20 Temmuz); Britannica 'Béla Kun' çöküşü 1 Ağustos'a koyar (133 gün). Atlas 1 Ağustos'u esas alıyor; fark nedeni bulunamadı (TDV başlangıç günü vermiyor).",
-  kaynak:"Britannica 'Béla Kun' (21 Mart 1919 / 1 Ağustos 1919) · TDV macaristan (121 gün)" },
+  kaynak:"Britannica 'Béla Kun' (21 Mart 1919 / 1 Ağustos 1919) · TDV macaristan (121 gün)", ic_not_ikiz:"IKIZ-3112: devletler.js 1919-03-21 «Béla Kun öncülüğünde komünist-sosyal demokrat hükûmet iktidarı alır, Macar Sovyet Cumhuriyeti kurulur.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-017487","toprak":true,  bolge:1, t:"1919-08-04",
   b:"Romanya ordusu Budapeşte'ye girdi — Kun'un kaçışının üç gün sonrası",
@@ -60,7 +60,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   yer:"Budapeşte", yer_id:"Peşte", kisiler:"Béla Kun",
   d:"Kun ve çevresi 1 Ağustos 1919'da Avusturya'ya kaçtı; Romanya ordusu üç gün sonra Budapeşte'yi işgal etti ve Kasım 1919 ortasına kadar şehirde kaldı.",
   ic_not:"Gün aralığı: TDV macaristan 'Kun ve çevresi Viyana’ya kaçtıktan üç gün sonra' der (= 4 Ağustos); Orange Files / Hungarian Conservative 4-6 Ağustos arası yazar. Romanya'nın şehirden çıkışı 14 Kasım 1919 (tek kaynak, ikinci kaynak bulunamadı). devletler.js macaristan-naiplik künye-içi kronolojisinde bu olay 1 Ağustos'ta yazılıydı (dosya başka oturumda kilitliydi, düzeltme önerilir).",
-  kaynak:"TDV macaristan (Kun'dan üç gün sonra) · https://theorangefiles.hu/the-horthy-era-1920-1944-long/" },
+  kaynak:"TDV macaristan (Kun'dan üç gün sonra) · https://theorangefiles.hu/the-horthy-era-1920-1944-long/", ic_not_ikiz:"IKIZ-3112: devletler.js 1919-08-04 «Romanya orduları Budapeşte'ye girdi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hungarian Revolution of 1919 (4 Ağustos)" },
 
 { kimlik:"m-017504","toprak":true,  bolge:1, t:"1919-11-16",
   b:"Horthy'nin Millî Ordusu Budapeşte'ye girdi — Romanya çekildikten sonra karşı-devrim iktidarı aldı",
@@ -136,7 +136,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   yer:"Budapeşte", yer_id:"Peşte", kisiler:"Mátyás Rákosi",
   ic_not_ham_d:"20 Ağustos 1949 tarihli anayasa Macaristan'ı Halk Cumhuriyeti yaptı. macaristan-halk künyesi (1946-1989) bu iki rejimi tek polity olarak tutar; harita boyası değişmez.", d:"20 Ağustos 1949 tarihli anayasa Macaristan'ı Halk Cumhuriyeti yaptı. Burada 1946-1989 arası bu iki rejim tek devlet olarak gösterilir; harita rengi değişmez.",
   ic_not:"TDV macaristan 1949 anayasasını anlatmaz (yalnız 'Macaristan 1949’da Komekon’un üyesi oldu'); gün Macar Dışişleri Bakanlığı tarih sayfasından alındı, ikinci kaynak bulunamadı.",
-  kaynak:"https://doha.mfa.gov.hu/eng/page/the-history-of-hungary (devletler.js macaristan-halk künyesinin kaynağı)" },
+  kaynak:"https://doha.mfa.gov.hu/eng/page/the-history-of-hungary (devletler.js macaristan-halk künyesinin kaynağı)", ic_not_ikiz:"IKIZ-3112: devletler.js 1949-08-20 «Sovyet modelli anayasa yürürlüğe girdi; devlet Macar Halk Cumhuriyeti adını aldı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: 1949. évi XX. törvény" },
 
 { kimlik:"m-018615","toprak":true,  bolge:1, t:"1955-05-15",
   b:"Avusturya Devlet Antlaşması Viyana'da imzalandı — dört güç işgali sona eriyor",
@@ -153,7 +153,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   etiket:["isyan","konu-askeri","konu-siyasi"],
   yer:"Budapeşte", yer_id:"Peşte", kisiler:"Imre Nagy, János Kádár",
   ic_not_ham_d:"Aşırı baskılar 23 Ekim 1956'da halk ayaklanmasına yol açtı; Sovyet birlikleri 4 Kasım'da müdahale etti. Toprak ve sınır değişmedi; rejim Kádár yönetiminde sürdü (macaristan-halk).", d:"Aşırı baskılar 23 Ekim 1956'da halk ayaklanmasına yol açtı; Sovyet birlikleri 4 Kasım'da müdahale etti. Toprak ve sınır değişmedi; rejim Kádár yönetiminde sürdü (Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)).",
-  kaynak:"TDV macaristan ('23 Ekim 1956 tarihinde halk ayaklanmasına yol açtı' · Sovyet müdahalesi 4 Kasım)" },
+  kaynak:"TDV macaristan ('23 Ekim 1956 tarihinde halk ayaklanmasına yol açtı' · Sovyet müdahalesi 4 Kasım)", ic_not_ikiz:"IKIZ-3112: devletler.js 1956-10-23 «Budapeşte'de 1956 Macar Devrimi başladı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://doha.mfa.gov.hu/eng/page/the-history-of-hungary" },
 
 { kimlik:"m-018863","toprak":false,  bolge:1, t:"1995-01-01",
   b:"Avusturya Avrupa Birliği'ne katıldı",
@@ -161,7 +161,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   etiket:["siyaset","konu-diplomasi"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"—",
   ic_not_ham_d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; avusturya-ikinci-cumhuriyet zinciri sürer.", d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; Avusturya Cumhuriyeti (II. Cumhuriyet) zinciri sürer.",
-  kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/austria_en (AB üyelik tarihi)" },
+  kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/austria_en (AB üyelik tarihi)", ic_not_ikiz:"IKIZ-3112: devletler.js 1995-01-01 «Avusturya, Finlandiya ve İsveç'le birlikte Avrupa Birliği üyesi oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://audiovisual.ec.europa.eu/en/album/M-009732" },
 
 { taraflar: ["macaristan-cumhuriyeti"], kimlik:"m-018881","toprak":false,  bolge:1, t:"2004-05-01",
   b:"Macaristan Avrupa Birliği'ne katıldı",

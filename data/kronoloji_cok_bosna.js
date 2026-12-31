@@ -87,14 +87,14 @@ window.KRONOLOJI_COK_BOSNA = [
 { kimlik:"m-016243","toprak":false,  t:"1882-01-01", b:"Avusturya idaresi reîsülulemâ makamını kurdu", tur:"din",
   onem:3, dunya:1, kapsam:"ic", etiket:["din","idari","konu-din","konu-idari"],
   yer_id:"Saraybosna", devlet:"bosna-isgal", gun:"1882 (TDV yalnız yıl verir)",
-  d:"İşgal yönetimi, Bosna Müslümanlarını İstanbul'daki şeyhülislâmlıktan koparıp kendi denetimine almak için Saraybosna'da bir reîsülulemâ makamı ve ulemâ meclisi kurdu. Kurum sonraki çeyrek yüzyıl boyunca Müslümanların dinî ve vakıf özerkliği mücadelesinin odağı oldu.",
-  kaynak:"TDV `bosna-hersek`: 'Müslüman dinî kurumları üzerinde kontrol sağlamak için hükümet 1882 yılında yüksek dinî başkan durumundaki reîsülulemâ makamını oluşturdu.'" },
+  d:"İşgal yönetimi, Bosna Müslümanlarını İstanbul'daki şeyhülislâmlıktan koparıp kendi denetimine almak için Saraybosna'da bir reîsülulemâ makamı ve ulemâ meclisi kurdu. Kurum sonraki çeyrek yüzyıl boyunca Müslümanların dinî ve vakıf özerkliği mücadelesinin odağı oldu. Aynı yıl Avusturya-Macaristan Maliye Bakanı Benjamin Kállay Bosna-Hersek'in yönetimini üstlendi; 1903'e kadar bölgede ortak bir Bosnalı kimliği oluşturmaya çalıştı.",
+  kaynak:"TDV `bosna-hersek`: 'Müslüman dinî kurumları üzerinde kontrol sağlamak için hükümet 1882 yılında yüksek dinî başkan durumundaki reîsülulemâ makamını oluşturdu.' · TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek", ic_not_ikiz:"IKIZ-3112: devletler.js 1882-01-01 «Maliye bakanı B. Kallay Bosna-Hersek'i yönetmeye başladı (1882-1903) ve Bosnalı bir kimlik oluşturmaya çalıştı; Müslüman dinî kurumları denetlemek için reîsülulemâ makamı kuruldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_b: (gün bilinmiyor)" },
 
 { kimlik:"m-016629","toprak":false,  t:"1902-01-01", b:"Müftü Ali Fehmi Câbiç'in Bosna'ya dönüşü yasaklandı", tur:"din",
   onem:2, dunya:1, kapsam:"dis", etiket:["din","siyaset","konu-din","konu-siyasi"],
   yer_id:"Mostar", devlet:"bosna-isgal", gun:"1902 (TDV yalnız yıl verir)",
   d:"Dinî-vakıf özerkliği hareketinin önderi Mostar müftüsü Câbiç, padişaha danışmak için İstanbul'a gidince Avusturya-Macaristan hükümeti onun Bosna'ya dönmesini yasakladı. Hareket 1906'dan sonra daha teşkilâtlı bir siyasî yapıya büründü.",
-  kaynak:"TDV `bosna-hersek`: 'Müftü Câbiç padişaha danışmak için İstanbul'a gittiğinde Avusturya-Macaristan hükümetince Bosna'ya geri dönmesi yasaklandı (1902).'" },
+  kaynak:"TDV `bosna-hersek`: 'Müftü Câbiç padişaha danışmak için İstanbul'a gittiğinde Avusturya-Macaristan hükümetince Bosna'ya geri dönmesi yasaklandı (1902).'", ic_not_ikiz:"IKIZ-3112: devletler.js 1902-01-01 «Ali Fehmi Câbiç İstanbul'a gittikten sonra Bosna'ya dönmesi yasaklandı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek ic_not_b: (gün bilinmiyor)" },
 
 // ───────────────────────── İLHAKTAN SONRA (habsburg)
 
@@ -152,7 +152,7 @@ window.KRONOLOJI_COK_BOSNA = [
   onem:4, dunya:1, kapsam:"ic", etiket:["idari","konu-idari"],
   yer_id:"Banaluka", devlet:"bosna-eyaleti",
   d:"Sokullu ailesinden Ferhad Bey'in sancakbeyliği sırasında Bosna, stratejik ve askerî önemi sebebiyle Rumeli'den ayrılarak bir beylerbeyilik hâline getirildi; Hersek, Kilis, İzvornik gibi sancaklar ona bağlandı. Bosna eyaleti 1866'da vilâyet olana kadar bu çerçevede yönetildi.",
-  kaynak:"TDV `bosna-eyaleti`: 'Sokullu ailesine mensup Ferhad Bey'in sancak beyliği (1 Safer 988 / 18 Mart 1580) sırasında Bosna … bir eyalet haline getirildi.'" },
+  kaynak:"TDV `bosna-eyaleti`: 'Sokullu ailesine mensup Ferhad Bey'in sancak beyliği (1 Safer 988 / 18 Mart 1580) sırasında Bosna … bir eyalet haline getirildi.'", ic_not_ikiz:"IKIZ-3112: devletler.js 1580-03-18 «Ferhad Bey'in sancak beyliği sırasında Bosna eyalet statüsüne yükseltildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 
 { kimlik:"m-012388","toprak":false,  t:"1639-01-01", b:"Eyalet merkezi Banaluka'dan Saraybosna'ya taşındı", tur:"idari",

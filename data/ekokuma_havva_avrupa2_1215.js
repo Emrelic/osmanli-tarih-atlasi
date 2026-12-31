@@ -38,7 +38,7 @@ window.EKOKUMA_HAVVA_AVRUPA2_1215 = [
   ic_not:"Tek kaynak (TDV), yalniz yil (hicri 822 = 1419); ikinci kaynak okunamadi. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Emecen, TDV İslâm Ansiklopedisi, Nakşa (daha önce okunmuş; 822/1419 antlaşması, haraç Osmanlı'ya) — 23.12 HAVVA teyit. Yıl düzeyinde; olay satırındaki Aydınoğulları ayrıntısı bu notta teyitsiz." },
 { id:"sebep-sonuc-naksa-barbaros-1537", tur:"sebep-sonuc",
   baslik:"Barbaros'un adalar seferi Nakşa'yı nasıl Osmanlı denetimine soktu?",
-  olay:["1537-11-01|Barbaros Hayreddin Paşa'nın Kiklad seferi — dukalığın haraca bağlanması"],
+  olay:["1537-01-01|Barbaros Hayreddin Paşa'nın Kiklad seferi — dukalığın haraca bağlanması"],
   kisa:"1537-1538 seferi ile adalar Osmanlı denetimine girdi; 1540 antlaşması bunu resmîleştirdi.",
   metin:"TDV'ye göre Nakşa ve civar adalar 944-945 (1537-1538) yıllarında Barbaros Hayreddin Paşa'nın adalar seferiyle Osmanlı kontrolü altına girdi. 1540'taki Osmanlı-Venedik antlaşmasıyla hâkimiyet hakkı resmen Osmanlılar'a devredildi. Başlangıçta Crispi hânedanı idarecileri statülerini korudu; 1518'de dük olan IV. Giovanni 1564'teki ölümüne kadar Osmanlı idaresi altında yöneticilik yaptı. Düklük 1566'da Yasef Nasi'ye verildi. Madde seferin ay ve gününü vermez.",
   kesinlik:"yaklasik",

@@ -527,7 +527,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-015972","toprak":true,  t:"1871-01-18", devlet:"almanya", b:"Alman İmparatorluğu'nun Versailles'de ilanı", tur:"kurulus", onem:5, dunya:5, kapsam:"ic", yer_id:"Paris", kapsam_genis:true,
   etiket:["siyaset","hanedan","kurulus","alman-imparatorlugu","konu-siyasi","konu-hanedan"],
   d:"Kuşatma altındaki Paris yakınındaki Versailles Sarayı'nın Aynalı Salonu'nda toplanan Alman prensler, Prusya Kralı I. Wilhelm'i \"Alman İmparatoru\" ilan etti. Sekiz asırlık dağınıklığın ardından ilk kez tek bir ulus devlette birleşen Almanya, Avrupa'nın güç dengesini kalıcı olarak değiştirdi.",
-  kaynak:"Blackbourn, History of Germany 1780-1918; devletler.js `almanya` künyesinin de kaydettiği 18 Ocak 1871 tarihi — standart ve tartışmasız" },
+  kaynak:"Blackbourn, History of Germany 1780-1918; devletler.js `almanya` künyesinin de kaydettiği 18 Ocak 1871 tarihi — standart ve tartışmasız", ic_not_ikiz:"IKIZ-3112: devletler.js 1871-01-18 «Alman İmparatorluğu ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: AÇILDI/OKUNDU: DHM LeMO Jahreschronik 1871, https://www.dhm.de/lemo/jahreschronik/1871 — «Im Spiegelsaal des Schlosses von Versailles wird König Wilhelm I. von Preußen zum Deutschen Kaiser ausgerufen» (18 Ocak); TDV «Almanya»: «(18 Ocak 1871)»" },
 
 { kimlik:"m-015981","toprak":false,  odak_yer:["Berlin"], t:"1871-04-16", devlet:"almanya", b:"Alman İmparatorluğu Anayasası'nın kabulü", tur:"anayasa", onem:4, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["idari","siyaset","alman-imparatorlugu","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],

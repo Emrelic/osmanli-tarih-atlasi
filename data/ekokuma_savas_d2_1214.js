@@ -740,7 +740,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "Mavi Sular: Kiev gerçekten tek bir muharebeyle mi Litvanya'ya geçti?",
  "olay": [
-  "1362-01-01|Mavi Sular"
+  "1362-01-01|Kiev Litvanya'ya geçti: Gediminoğulları'nın Kiev Knezliği (Volodymyr Olgerdoviç)"
  ],
  "kisa": "1362 (ya da 1363) sonbaharında Syniukha ırmağında Algirdas'ın Litvanya'sı Altın Orda'yı yendi; Kiev Knezliği Litvanya'ya bağlandı — ama savaşın kendisi tartışmalıdır.",
  "metin": "■ NE ZAMAN / NEREDE — Sonbahar 1362 ya da 1363 (24 Eylül–25 Aralık 1362 penceresi önerilir; konsensüs yok); Syniukha ırmağı (Torhovytsia yakını), Podolya; saha muharebesi.\n\n■ TARAFLAR — Litvanya Büyük Dükalığı ↔ Altın Orda (üç Tatar beyi anlatılır).\n\n■ KOMUTANLAR — Algirdas ↔ Tatar beyleri.\n\n■ KUVVET VE KAYIP — Kaynakta sayı bulunamadı.\n\n■ SEBEP — Altın Orda'daki ‘Büyük Zamyatnya’ iç karışıklığı ve Litvanya'nın Kiev/Podolya genişlemesi.\n\n■ SEYİR — Kısa anlatım yalnız Stryjkowski (1582) ve c.1430 ‘Podolya Ülkesi Hikâyesi’nde; çağdaş kaynak yok.\n\n■ SONUÇ — Litvanya Kiev Knezliği'ni elinde tuttu.\n\n■ HARİTADA — Kiev ve Orta Dnepr Litvanya'ya geçti; ancak muharebenin kendisi için ‘tarihsel efsane’ diyen akademik çalışma var.",

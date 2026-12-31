@@ -235,8 +235,8 @@ window.KRONOLOJI_COK_SIRBISTAN = [
 { kimlik:"m-016395","toprak":false,  t:"1889-03-06", b:"Kral Milan tahttan çekildi, oğlu I. Aleksandar kral oldu", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
   yer_id:"Belgrad", devlet:"sirbistan-kralligi",
-  d:"Slivnitsa yenilgisinin ve evlilik skandalının yıprattığı Milan, yeni anayasayı çıkardıktan kısa süre sonra reşit olmayan oğlu Aleksandar lehine tahttan çekildi. Aleksandar'ın 1903'teki öldürülmesiyle Obrenović hanedanı sona erecektir.",
-  kaynak:"M. B. Petrovich, A History of Modern Serbia (1976)." },
+  d:"Slivnitsa yenilgisinin ve evlilik skandalının yıprattığı Milan, yeni anayasayı çıkardıktan kısa süre sonra reşit olmayan oğlu Aleksandar lehine tahttan çekildi; ülkeyi bir vesayet heyeti yönetmeye başladı. Aleksandar'ın 1903'teki öldürülmesiyle Obrenović hanedanı sona erecektir.",
+  kaynak:"M. B. Petrovich, A History of Modern Serbia (1976). · Treccani, Enciclopedia Italiana, «Milan Obrenović»: «abdicò il 6 marzo 1889, affidando il governo a una reggenza», https://www.treccani.it/enciclopedia/milan-obrenovic-re-di-serbia_(Enciclopedia-Italiana)/ (30.12.2026 metni okundu)", ic_not_ikiz:"IKIZ-3112: devletler.js 1889-03-06 «I. Milan oğlu Aleksandar lehine tahttan çekildi; Aleksandar Mart 1889'da tahta çıktı ve vesayet heyeti kuruldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not: Gün kaynakta aynen var. Gregoryen." },
 
 { kimlik:"m-016699","toprak":false,  t:"1906-01-01", b:"'Domuz Savaşı' — Avusturya-Macaristan ile gümrük savaşı", tur:"ekonomi",
   onem:3, dunya:2, kapsam:"dis", etiket:["ekonomi","kriz","konu-ekonomi","konu-diplomasi"],

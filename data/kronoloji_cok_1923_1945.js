@@ -675,9 +675,9 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"15 Temmuz 1927 (Wien Geschichte Wiki)",
   yer:"Viyana (Adalet Sarayı)", yer_id:"Viyana",
   yer_kon:[48.21, 16.36],
-  d:"Schattendorf davasındaki beraat kararı Viyana'da kitlesel gösterilere yol açtı; göstericiler Adalet Sarayı'nı ateşe verdi, polis ateş açtı. Olay Avusturya'da sosyal demokratlarla sağ kamp arasındaki kutuplaşmayı keskinleştirdi.",
-  kaynak:"Wien Geschichte Wiki (Viyana Belediyesi) 'Justizpalastbrand' https://www.geschichtewiki.wien.gv.at/Justizpalastbrand : \"Das Urteil im Schattendorfer Prozess führte am 15. Juli 1927 zu Massendemonstrationen in Wien und schließlich zum Justizpalastbrand.\"",
-  ic_not_d:"Ölü sayısı kaynağın bu satırında yok; yazılmadı." },
+  d:"Schattendorf davasındaki beraat kararı Viyana'da kitlesel gösterilere yol açtı; göstericiler Adalet Sarayı'nı ateşe verdi, polis ateş açtı ve 89 kişi öldü. Olay Avusturya'da sosyal demokratlarla sağ kamp arasındaki kutuplaşmayı keskinleştirdi.",
+  kaynak:"Wien Geschichte Wiki (Viyana Belediyesi) 'Justizpalastbrand' https://www.geschichtewiki.wien.gv.at/Justizpalastbrand : \"Das Urteil im Schattendorfer Prozess führte am 15. Juli 1927 zu Massendemonstrationen in Wien und schließlich zum Justizpalastbrand.\" · Deutsches Historisches Museum, LeMO Jahreschronik 1927 https://www.dhm.de/lemo/jahreschronik/1927 — «15./16. 7. … Der Justizpalast wird in Brand gesteckt, 89 Menschen kommen ums Leben»",
+  ic_not_d:"Ölü sayısı kaynağın bu satırında yok; yazılmadı.", ic_not_ikiz:"IKIZ-3112: devletler.js 1927-07-15 «Schattendorf sanıklarının beraatı sonrası Temmuz Ayaklanması: Viyana'da polis ve ordu 89 kişiyi öldürdü, Adalet Sarayı yandı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-017821","toprak":false,  t:"1927-11-18",
   b:"Mevlây Yûsuf'un ölümü üzerine V. Muhammed Fas sultanı oldu",
@@ -1614,8 +1614,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"4 Mart 1933 (Avusturya Parlamentosu; hdgö)",
   yer:"Viyana (Parlamento)", yer_id:"Viyana",
   yer_kon:[48.21, 16.36],
-  d:"Bir oylamadaki usul hatası üzerine Millî Meclis'in üç başkanı da istifa etti ve oturum kesildi. Başbakan Dollfuss oturumun yeniden toplanmasını polisle engelleyerek parlamentosuz, kararnameyle yönetime geçti; Birinci Cumhuriyet diktatörlüğe dönüştü.",
-  kaynak:"Parlament Österreich '4. März 1933: Österreichs Parlament wird ausgeschaltet' https://www.parlament.gv.at/aktuelles/news/4.-Maerz-1933-Oesterreichs-Parlament-wird-ausgeschaltet : \"Bundeskanzler Engelbert Dollfuß nutzte eine Abstimmungspanne im Parlament aus und machte aus der Ersten Republik eine Diktatur.\" · Haus der Geschichte Österreich https://hdgoe.at/dsd_themensammlung : \"Alle drei Nationalratspräsidenten waren zurückgetreten\"" },
+  d:"Bir oylamadaki usul hatası üzerine Millî Meclis'in üç başkanı da istifa etti ve oturum kesildi. Başbakan Dollfuss oturumun yeniden toplanmasını polisle engelleyerek parlamentosuz, kararnameyle yönetime geçti; Birinci Cumhuriyet diktatörlüğe dönüştü. Dollfuss, Meclis Başkanı Renner'in istifasıyla başlayan krizde parlamentonun «kendini devre dışı bıraktığını» öne sürdü ve Birinci Dünya Savaşı'ndan kalma olağanüstü yetki yasasına dayandı.",
+  kaynak:"Parlament Österreich '4. März 1933: Österreichs Parlament wird ausgeschaltet' https://www.parlament.gv.at/aktuelles/news/4.-Maerz-1933-Oesterreichs-Parlament-wird-ausgeschaltet : \"Bundeskanzler Engelbert Dollfuß nutzte eine Abstimmungspanne im Parlament aus und machte aus der Ersten Republik eine Diktatur.\" · Haus der Geschichte Österreich https://hdgoe.at/dsd_themensammlung : \"Alle drei Nationalratspräsidenten waren zurückgetreten\" · https://audio.hdgoe.at/democracy/stops/8/", ic_not_ikiz:"IKIZ-3112: devletler.js 1933-03-04 «Meclis Başkanı Renner'in istifasıyla çıkan krizde Dollfuss parlamentonun 'kendini devre dışı bıraktığını' ilan etti ve 1. Dünya Savaşı kalıtı olağanüstü hal yasasıyla kararnameyle yönetmeye başladı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-017894","toprak":true,  t:"1933-03-04",
   b:"Japon ordusu Rehe (Jehol) başkenti Chengde'yi aldı; Rehe Mançukuo'ya katıldı",
@@ -1907,7 +1907,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[48.21, 16.37],
   d:"Yasaklı Cumhuriyetçi Koruma Birliği (Schutzbund) ile Dollfuss rejimi, ordu ve Heimwehr arasında Viyana ve sanayi kentlerinde silahlı çatışmalar çıktı. Birkaç günde bastırılan ayaklanmanın ardından Sosyal Demokrat Parti ve sendikaları yasaklandı.",
   kaynak:"Wien Geschichte Wiki 'Februarkämpfe 1934' https://www.geschichtewiki.wien.gv.at/Februark%C3%A4mpfe_1934 : \"die vom 12. bis zum 15. Februar 1934 andauerten und zu mehreren Hundert Toten führten\" · LoC Country Study Austria https://countrystudies.us/austria/36.htm (Linz'de silah araması, özet)",
-  ic_not_d:"Wiki'nin olay kutusu bitişi 14 Şubat, metni 15 Şubat diyor; başlangıç günü yazıldı." },
+  ic_not_d:"Wiki'nin olay kutusu bitişi 14 Şubat, metni 15 Şubat diyor; başlangıç günü yazıldı.", ic_not_ikiz:"IKIZ-3112: devletler.js 1934-02-12 «Sosyal Demokrat Schutzbund ile hükümet güçleri arasında Şubat Ayaklanması başladı (15 Şubat'a dek sürdü); Sosyal Demokrat Parti yasaklandı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://stadtgeschichte.linz.at/english/11198.php" },
 
 { kimlik:"m-017916","toprak":false,  t:"1934-02-21",
   b:"Sandino, Ulusal Muhafız tarafından kaçırılıp öldürüldü",
@@ -1949,8 +1949,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"12 Mart 1934 (LOC Estonia)",
   yer:"Tallinn", yer_id:"Tallinn (Reval)",
   yer_kon:[59.44, 24.75],
-  d:"1933 referandumuyla başkanlık sistemini getiren Kurtuluş Savaşı Gazileri Birliği'nin seçimi kazanıp faşist bir yönetim kurmasından çekinen geçici başbakan Konstantin Päts önleyici bir darbe yaptı. Estonya 1940'a kadar Päts'in otoriter yönetiminde kaldı; 1936'dan itibaren sınırlı bir serbestleşme ve yeni anayasa geldi.",
-  kaynak:"LOC Estonia 'Interwar Independence, 1918-40' http://countrystudies.us/estonia/2.htm : \"Alarmed by the prospect of a league victory and possible fascist rule, the caretaker prime minister, Konstantin Päts, organized a pre-emptive coup d'état on March 12, 1934.\"" },
+  d:"1933 referandumuyla başkanlık sistemini getiren Kurtuluş Savaşı Gazileri Birliği'nin seçimi kazanıp faşist bir yönetim kurmasından çekinen geçici başbakan Konstantin Päts, General Laidoner ile birlikte olağanüstü hâl ilan edip önleyici bir darbe yaptı. Bu döneme «Sessizlik Dönemi» denir. Estonya 1940'a kadar Päts'in otoriter yönetiminde kaldı; 1936'dan itibaren sınırlı bir serbestleşme ve yeni anayasa geldi.",
+  kaynak:"LOC Estonia 'Interwar Independence, 1918-40' http://countrystudies.us/estonia/2.htm : \"Alarmed by the prospect of a league victory and possible fascist rule, the caretaker prime minister, Konstantin Päts, organized a pre-emptive coup d'état on March 12, 1934.\" · Visuotinė lietuvių enciklopedija, «Estijos istorija» https://www.vle.lt/straipsnis/estijos-istorija/ — «K. Pätsas (su kariuomenės vyriausiuoju vadu J. Laidoneriu) 1934 03 12 paskelbė karo padėtį» · https://news.err.ee/120475/estonia-between-a-rock-and-a-hard-place-from-pats-coup-d-tat-to-soviet-occupation", ic_not_ikiz:"IKIZ-3112: devletler.js 1934-03-12 «Päts ve Laidoner Vaps hareketine karşı olağanüstü hâl ilan ederek darbe yaptı; 'Sessizlik Dönemi' otoriter rejimi başladı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-017920","toprak":false,  t:"1934-05-01",
   b:"Mayıs Anayasası: Avusturya otoriter korporatist devlete dönüştü",
@@ -1964,7 +1964,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Viyana", yer_id:"Viyana",
   yer_kon:[48.21, 16.37],
   d:"Rejim yeni bir anayasa ilan etti; demokrasi resmen sona erdi ve Vatan Cephesi tek yasal siyasî örgüt oldu. Devletin adı 'Avusturya Federal Devleti' olarak korporatist ve Katolik bir çerçeveye oturtuldu.",
-  kaynak:"Haus der Geschichte Österreich 'Die Dollfuß-Schuschnigg-Diktatur' https://hdgoe.at/dsd_themensammlung : \"Am 1. Mai 1934 erließ das Regime eine neue Verfassung. Mit dieser endete auch offiziell die Demokratie.\"" },
+  kaynak:"Haus der Geschichte Österreich 'Die Dollfuß-Schuschnigg-Diktatur' https://hdgoe.at/dsd_themensammlung : \"Am 1. Mai 1934 erließ das Regime eine neue Verfassung. Mit dieser endete auch offiziell die Demokratie.\"", ic_not_ikiz:"IKIZ-3112: devletler.js 1934-05-01 «Mayıs Anayasası tek partili 'meslek devleti'ni (Ständestaat) kurdu; ülkenin adı Avusturya Federal Devleti oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: AEIOU Österreich-Lexikon, «Maiverfassung» (https://austria-forum.org/af/AEIOU/Maiverfassung): 1 Mayıs 1934’te ilan edilen anayasayla ülke meslek temsiline dayalı federal devlet (Bundesstaat) oldu · https://stadtgeschichte.linz.at/english/11198.php" },
 
 { kimlik:"m-017921","toprak":false,  t:"1934-05-15",
   b:"Ulmanis darbesi: Letonya'da Saeima feshedildi, otoriter yönetim kuruldu",
@@ -1977,8 +1977,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"15 Mayıs 1934 (Letonya Saeima resmî sitesi)",
   yer:"Riga", yer_id:"Riga",
   yer_kon:[56.95, 24.11],
-  d:"Başbakan Kārlis Ulmanis yönetimi kendi eline aldı; 4. Saeima feshedildi ve yasama yetkisi Bakanlar Kurulu'na geçti, siyasî partilerin faaliyeti durduruldu. Letonya 1940'a kadar Ulmanis'in otoriter yönetiminde kaldı.",
-  kaynak:"Latvijas Republikas Saeima 'History of the legislature' https://www.saeima.lv/en/about-saeima/history-of-the-legislature : 4. Saeima \"was dissolved after the coup of 15 May 1934\" · LOC Latvia http://countrystudies.us/latvia/2.htm : \"Ulmanis, a centrist, to take the reins of power into his own hands in May 1934.\"" },
+  d:"Başbakan Kārlis Ulmanis, 15-16 Mayıs gecesi Savaş Bakanı Balodis'le birlikte darbe yapıp yönetimi eline aldı; 4. Saeima feshedildi ve yasama yetkisi Bakanlar Kurulu'na geçti, siyasî partilerin faaliyeti durduruldu. Letonya 1940'a kadar Ulmanis'in otoriter yönetiminde kaldı.",
+  kaynak:"Latvijas Republikas Saeima 'History of the legislature' https://www.saeima.lv/en/about-saeima/history-of-the-legislature : 4. Saeima \"was dissolved after the coup of 15 May 1934\" · LOC Latvia http://countrystudies.us/latvia/2.htm : \"Ulmanis, a centrist, to take the reins of power into his own hands in May 1934.\" · https://encyclopedia.1914-1918-online.net/article/ulmanis_karlis · https://oldlvi.lu.lv/lv/LVIZ_2018_files/3_numurs/U_Kreslins_15_May_LVIZ_2018_3.pdf", ic_not_ikiz:"IKIZ-3112: devletler.js 1934-05-15 «Başbakan Ulmanis, 15-16 Mayıs gecesi Savaş Bakanı Balodis'le darbe yaparak Saeima'yı ve partileri kapattı; otoriter rejim kuruldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-017922","toprak":false,  t:"1934-05-19",
   b:"Zveno ve askerler darbe yaptı, partiler kapatıldı",
@@ -2095,7 +2095,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Viyana (Başbakanlık)", yer_id:"Viyana",
   yer_kon:[48.21, 16.36],
   d:"Asker kılığındaki yasadışı Naziler devlet radyosunu ve Başbakanlık binasını bastı; Dollfuss ağır yaralanarak öldü. Darbe başarısız oldu, yerine Kurt von Schuschnigg başbakan oldu.",
-  kaynak:"Wien Geschichte Wiki 'Juliputsch' https://www.geschichtewiki.wien.gv.at/Juliputsch : \"Am 25. Juli 1934 versuchten die österreichischen Nationalsozialisten ... durch einen Putsch gegen die Regierung Dollfuß an die Macht zu kommen.\" · hdgö https://hdgoe.at/dsd_themensammlung (özet)" },
+  kaynak:"Wien Geschichte Wiki 'Juliputsch' https://www.geschichtewiki.wien.gv.at/Juliputsch : \"Am 25. Juli 1934 versuchten die österreichischen Nationalsozialisten ... durch einen Putsch gegen die Regierung Dollfuß an die Macht zu kommen.\" · hdgö https://hdgoe.at/dsd_themensammlung (özet)", ic_not_ikiz:"IKIZ-3112: devletler.js 1934-07-25 «Avusturyalı Naziler Temmuz Darbesi girişiminde Dollfuss'u öldürdü; yerine Schuschnigg geçti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Deutsches Historisches Museum, LeMO Jahreschronik 1934 https://www.dhm.de/lemo/jahreschronik/1934 — «25. 7. In Wien wird Bundeskanzler Dollfuß bei einem Putsch von Nationalsozialisten ermordet»" },
 
 { kimlik:"m-017930","toprak":false,  t:"1934-08-02",
   b:"Hindenburg öldü; Hitler cumhurbaşkanlığı yetkilerini de üstlendi",
@@ -5439,9 +5439,9 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"27 Mayıs 1942 (USHMM)",
   yer:"Prag (Libeň)", yer_id:"Prag",
   yer_kon:[50.11, 14.47],
-  d:"Londra'dan gönderilen Çekoslovak paraşütçüler Prag'da vekil Reich Protektörü Reinhard Heydrich'in arabasına saldırdı. Heydrich yarasından gelişen enfeksiyonla 4 Haziran 1942'de öldü; ardından Protektora'da kitlesel tutuklama ve infazlar başladı.",
-  kaynak:"USHMM 'Lidice' https://encyclopedia.ushmm.org/content/en/article/lidice : \"On May 27, 1942, two members of the Czechoslovak resistance mortally wounded Reinhard Heydrich, a top Nazi leader. Heydrich died on June 4, 1942.\" · LoC Country Study Czech Republic https://countrystudies.us/czech-republic/30.htm : \"On June 4, 1942, Heydrich died after being wounded by an assassin.\"",
-  ic_not_d:"USHMM ve LoC ölüm gününde uyuşuyor (ham metin)." },
+  d:"Londra'dan gönderilen Çekoslovak paraşütçüler Jozef Gabčík ve Jan Kubiš, Prag'da vekil Reich Protektörü Reinhard Heydrich'in arabasına saldırdı (Anthropoid Harekâtı). Protektora'da hemen sıkıyönetim ilan edildi. Heydrich yarasından gelişen enfeksiyonla 4 Haziran 1942'de öldü; ardından kitlesel tutuklama ve infazlar başladı.",
+  kaynak:"USHMM 'Lidice' https://encyclopedia.ushmm.org/content/en/article/lidice : \"On May 27, 1942, two members of the Czechoslovak resistance mortally wounded Reinhard Heydrich, a top Nazi leader. Heydrich died on June 4, 1942.\" · LoC Country Study Czech Republic https://countrystudies.us/czech-republic/30.htm : \"On June 4, 1942, Heydrich died after being wounded by an assassin.\" · USHMM Holocaust Encyclopedia, 'Reinhard Heydrich: In Depth' (https://encyclopedia.ushmm.org/content/en/article/reinhard-heydrich-in-depth)",
+  ic_not_d:"USHMM ve LoC ölüm gününde uyuşuyor (ham metin).", ic_not_ikiz:"IKIZ-3112: devletler.js 1942-05-27 «Gabčík ve Kubiš, Reich Koruyucusu Reinhard Heydrich'e Prag'da suikast düzenler (Anthropoid Harekâtı); Protektora'da sıkıyönetim ilan edilir.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-018252","toprak":false,  t:"1942-06-05",
   b:"Meksika Birleşmiş Milletler Beyannamesi'ne katıldı",
@@ -7023,7 +7023,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[48.21, 16.37],
   d:"Karl Renner'in geçici hükûmeti Anschluss'u hükümsüz ilan etti ve 1929 değişiklikli 1920 anayasasıyla bağımsız, demokratik Avusturya Cumhuriyeti'ni yeniden kurdu. Almanya henüz teslim olmamıştı; Batılı Müttefikler hükûmeti bir süre tanımadı.",
   kaynak:"LoC Country Study Austria 'Foundation of the Second Republic' https://countrystudies.us/austria/42.htm : \"On April 27, 1945, the provisional government issued a decree nullifying the Anschluss and reestablishing an independent, democratic Republic of Austria under the 1920 constitution as amended in 1929.\"",
-  ic_not_d:"Künye f=1945-04-01 'gün kaynaklarda çelişkili' notlu; LoC'nin ölçtüğü ilan günü 27 Nisan'dır — künye koordinatörce gözden geçirilebilir (kunye_sorunlari)." },
+  ic_not_d:"Künye f=1945-04-01 'gün kaynaklarda çelişkili' notlu; LoC'nin ölçtüğü ilan günü 27 Nisan'dır — künye koordinatörce gözden geçirilebilir (kunye_sorunlari).", ic_not_ikiz:"IKIZ-3112: devletler.js 1945-04-27 «Bağımsızlık bildirgesi yayımlandı, Renner geçici hükûmetiyle Avusturya yeniden kuruldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi 'Avusturya' (27 Nisan 1945 yeniden cumhuriyet) · BRIT Karl-Renner · parlament.gv.at (27 Nisan) ic_not: Gün çelişkisi çözüldü: 25 Nisan geçici hükûmet kuruluşu, 14 Mayıs Demokratik Cumhuriyet ilanı ayrı olaylardır; bağımsızlık bildirgesi/yeniden cumhuriyet günü 27 Nisan (TDV)." },
 
 { kimlik:"m-018456","toprak":false,  t:"1945-04-30",
   b:"Hitler Berlin'deki sığınağında intihar etti",
@@ -7037,7 +7037,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Berlin (Reich Şansölyeliği sığınağı)", yer_id:"Berlin",
   yer_kon:[52.51, 13.38],
   d:"Sovyet kuvvetleri Berlin'i kuşatmışken Hitler sığınağında intihar etti. Nazi rejiminin başı ortadan kalktı; bir hafta sonra Alman silahlı kuvvetleri koşulsuz teslim oldu.",
-  kaynak:"USHMM '1945: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1945-key-dates : \"April 30 Hitler commits suicide in his bunker in Berlin.\"" },
+  kaynak:"USHMM '1945: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1945-key-dates : \"April 30 Hitler commits suicide in his bunker in Berlin.\"", ic_not_ikiz:"IKIZ-3112: devletler.js 1945-04-30 «Hitler Berlin'de intihar etti; Dönitz devlet başkanı atandı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hitler'in vasiyeti ve Dönitz atamasi; gün ikinci kaynakla doğrulanmadı" },
 
 { kimlik:"m-018457","toprak":true,  t:"1945-04-30",
   b:"ABD kuvvetleri batıdan Avusturya'ya girmeye başladı",

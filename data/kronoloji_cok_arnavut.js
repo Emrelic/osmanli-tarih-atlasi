@@ -31,7 +31,7 @@ window.KRONOLOJI_COK_ARNAVUT = [
   onem:3, dunya:1, kapsam:"dis", etiket:["isyan","konu-askeri","konu-siyasi"],
   yer_id:"", odak_yer:"Akçahisar", devlet:"arvanid-sancagi", gun:"1432 (TDV yalnız yıl verir)",
   d:"Yeni bir tahrirle Osmanlı denetiminin sıkılaştığı sırada Orta Arnavutluk'ta nüfuzlu Andrea Topya bir Osmanlı birliğini yendi ve ayaklanma bölgeye yayıldı; 1435'te Evrenosoğlu Ali Bey'in kuvvetleri de âsilere yenildi. Buna rağmen 1432 tahrir defteri Hıristiyan ve Müslüman tımarlıların yerlerinde kaldığını gösterir: isyan Arvanid-ili idaresini çökertmedi.",
-  kaynak:"TDV `arnavutluk`: 'Andrea Topya, 1432'de bir Osmanlı kuvvetini mağlûp edince Osmanlılar'a karşı mukavemet hareketi başlamış oldu … Evrenos oğlu Ali Bey kumandasında bir Osmanlı ordusu âsilere yenildi (1435).'" },
+  kaynak:"TDV `arnavutluk`: 'Andrea Topya, 1432'de bir Osmanlı kuvvetini mağlûp edince Osmanlılar'a karşı mukavemet hareketi başlamış oldu … Evrenos oğlu Ali Bey kumandasında bir Osmanlı ordusu âsilere yenildi (1435).'", ic_not_ikiz:"IKIZ-3112: devletler.js 1432-01-01 «Andrea Topya'nın bir Osmanlı birliğini yenmesiyle Arnavutluk'ta Osmanlı hâkimiyetine karşı silâhlı direniş başladı; aynı yıl yeni bir tahrir defteri düzenlendi.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk ic_not_b: (gün bilinmiyor)" },
 
 // ───────────────────────── İSKENDER BEY DİRENİŞİ (arnavutluk-iskenderbey)
 
@@ -39,26 +39,26 @@ window.KRONOLOJI_COK_ARNAVUT = [
   onem:5, dunya:2, kapsam:"dis", etiket:["ittifak","isyan","konu-siyasi","konu-askeri"],
   yer_id:"Leş (Alessio)", devlet:"arnavutluk-iskenderbey",
   ic_not_ham_gun:"1 Mart 1444 (TDV `iskender-bey`) — dukagin künyesi 2 Mart diyor", gun:"1 Mart 1444",
-  d:"Venedik himayesindeki Leş'te toplanan Arnavut reisleri İskender Bey'in önderliğinde Osmanlı'ya karşı birleşme kararı aldı. Bu birlik, çeyrek yüzyıl sürecek direnişin siyasî ve askerî çatısını oluşturdu; ancak Venedik ile ilişkiler kısa sürede Dagno meselesi yüzünden gerilecektir.",
-  kaynak:"TDV `iskender-bey`: 'Venedik'in himayesi altında, diğer Arnavut reisleriyle 1 Mart 1444'te Leş'te (Alessio) düzenlenen bir toplantıda anlaştı.'" },
+  d:"Venedik himayesindeki Leş'te toplanan Arnavut reisleri İskender Bey'in önderliğinde Osmanlı'ya karşı birleşme kararı aldı; Osmanlılar bunu ihanet saydı. Bu birlik, çeyrek yüzyıl sürecek direnişin siyasî ve askerî çatısını oluşturdu; ancak Venedik ile ilişkiler kısa sürede Dagno meselesi yüzünden gerilecektir.",
+  kaynak:"TDV `iskender-bey`: 'Venedik'in himayesi altında, diğer Arnavut reisleriyle 1 Mart 1444'te Leş'te (Alessio) düzenlenen bir toplantıda anlaştı.' · TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey", ic_not_ikiz:"IKIZ-3112: devletler.js 1444-03-01 «İskender Bey Leş'te (Alessio) Venedik himayesindeki öteki Arnavut beyleriyle toplanıp anlaşma yaptı; Osmanlılar bunu ihanet saydı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_b: #580: b'den tasinan kaynak/calisma notu: (başka kaynaklarda 2 Mart)" },
 
 { kimlik:"m-009652", t:"1448-10-04", b:"İskender Bey ile Venedik arasında Dagno barışı", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"", odak_yer:"İşkodra", devletler:["arnavutluk-iskenderbey","venedik"],
   d:"Bir Arnavut beyinin öldürülüp Dagno'nun Venedik'çe işgal edilmesi üzerine İskender Bey 1447'de şehri kuşatmış ve Venedik'le savaşa girmişti. 4 Ekim 1448 anlaşmasıyla Dagno üzerindeki taleplerinden vazgeçti; iki cephede savaşmak yerine Osmanlı'ya karşı mücadeleye döndü.",
-  kaynak:"TDV `iskender-bey`: 'İskender Bey, 4 Ekim 1448'de imzaladığı anlaşma ile Dagno üzerindeki taleplerinden vazgeçti.'" },
+  kaynak:"TDV `iskender-bey`: 'İskender Bey, 4 Ekim 1448'de imzaladığı anlaşma ile Dagno üzerindeki taleplerinden vazgeçti.'", ic_not_ikiz:"IKIZ-3112: devletler.js 1448-10-04 «İskender Bey Venedik'le yaptığı anlaşmada Dagno üzerindeki iddialarından vazgeçti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey" },
 
 { kimlik:"m-009692","toprak":true,  t:"1451-03-26", b:"Gaeta anlaşması — İskender Bey Napoli Kralı Alfonso'nun tâbii oldu", tur:"ittifak",
   onem:4, dunya:2, kapsam:"dis", etiket:["ittifak","antlasma","konu-diplomasi"],
   yer_id:"", odak_yer:"Akçahisar", devletler:["arnavutluk-iskenderbey","napoli"],
-  d:"İskender Bey, Aragon-Napoli kralı V. Alfonso ile yaptığı anlaşmayla onun tâbiiyetini tanıdı; karşılığında yıllık 1500 duka tahsisat ve askerî yardım sözü aldı. Anlaşma direnişi İtalya'nın güney kıyısına bağladı: sonraki Napoli birlikleri ve İskender Bey'in 1461 İtalya seferi bu bağın sonucudur.",
-  kaynak:"TDV `iskender-bey`: 26 Mart 1451'de yapılan anlaşmaya göre İskender Bey kralın tâbii oldu. İskender Bey yılda 1500 duka tahsisat alacaktı." },
+  d:"İskender Bey, Aragon-Napoli kralı V. Alfonso ile yaptığı anlaşmayla onun tâbiiyetini tanıdı; karşılığında yıllık 1500 duka tahsisat ve askerî yardım sözü aldı. Haziran 1451'de Napoli askerleri Akçahisar'a yerleşti. Anlaşma direnişi İtalya'nın güney kıyısına bağladı: sonraki Napoli birlikleri ve İskender Bey'in 1461 İtalya seferi bu bağın sonucudur.",
+  kaynak:"TDV `iskender-bey`: 26 Mart 1451'de yapılan anlaşmaya göre İskender Bey kralın tâbii oldu. İskender Bey yılda 1500 duka tahsisat alacaktı. · TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey · ARNAVUTLUK maddesi", ic_not_ikiz:"IKIZ-3112: devletler.js 1451-03-26 «İskender Bey Napoli Kralı V. Alfonso'nun vasalı oldu (yılda 1500 düka); Haziran 1451'de Napoli askerleri Akçahisar'a yerleşti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-009761","toprak":false,  t:"1455-07-26", b:"Berat kuşatması bozgunla sona erdi", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","kusatma","konu-askeri"],
   yer_id:"Berat", devletler:["arnavutluk-iskenderbey","napoli"],
   d:"Napoli'den gelen bin kişilik yardımcı kuvvetle Berat'ı kuşatan İskender Bey, hızla yetişen Evrenosoğlu İsa Bey kumandasındaki Osmanlı ordusu karşısında bozguna uğradı; Napoli birlikleri ağır kayıp verdi. Direnişin en büyük yenilgilerinden biridir.",
-  kaynak:"TDV `iskender-bey`: '1455 yazında 1000 kişilik bir Napoli kuvvetinin de yardımıyla Berat'ı kuşattı. Evrenosoğlu Îsâ Bey … onları bozguna uğrattı … (26 Temmuz 1455).'" },
+  kaynak:"TDV `iskender-bey`: '1455 yazında 1000 kişilik bir Napoli kuvvetinin de yardımıyla Berat'ı kuşattı. Evrenosoğlu Îsâ Bey … onları bozguna uğrattı … (26 Temmuz 1455).'", ic_not_ikiz:"IKIZ-3112: devletler.js 1455-07-26 «Evrenosoğlu İsa Bey komutasındaki Osmanlı ordusu Berat'ta Arnavut-Napoli kuvvetlerini yendi.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey" },
 
 { kimlik:"m-009781","toprak":false,  t:"1457-01-01", b:"Albulena baskını — büyük Osmanlı ordusu Tumenişi'de dağıtıldı", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -76,7 +76,7 @@ window.KRONOLOJI_COK_ARNAVUT = [
   onem:2, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"", odak_yer:"Akçahisar", devlet:"arnavutluk-iskenderbey",
   d:"İtalya'daki Napoli seferinden dönen İskender Bey, padişahın bizzat büyük bir orduyla harekete geçmesi üzerine yeniden boyun eğip bir antlaşma imzaladı. Barış aynı yazın sonuna kadar sürdü.",
-  kaynak:"TDV `iskender-bey`: 'Ertesi bahar bizzat padişah büyük bir orduyla o tarafa hareket edince boyun eğerek 27 Nisan 1463'te bir anlaşma daha yaptı (Âşıkpaşazâde).'" },
+  kaynak:"TDV `iskender-bey`: 'Ertesi bahar bizzat padişah büyük bir orduyla o tarafa hareket edince boyun eğerek 27 Nisan 1463'te bir anlaşma daha yaptı (Âşıkpaşazâde).'", ic_not_ikiz:"IKIZ-3112: devletler.js 1463-04-27 «İskender Bey ile Osmanlılar arasında yeni bir anlaşma yapıldı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey" },
 
 { kimlik:"m-009857","toprak":false,  t:"1463-08-20", b:"İskender Bey Venedik'le anlaşıp Osmanlı-Venedik savaşına katıldı", tur:"ittifak",
   onem:4, dunya:2, kapsam:"dis", etiket:["ittifak","savas","konu-diplomasi","konu-askeri"],
@@ -87,15 +87,15 @@ window.KRONOLOJI_COK_ARNAVUT = [
 { kimlik:"m-009883","toprak":false,  t:"1466-01-01", b:"İlbasan Kalesi kuruldu — Kruya'ya karşı kalıcı Osmanlı üssü", tur:"idari",
   onem:4, dunya:1, kapsam:"dis", etiket:["idari","mimari","konu-askeri","konu-idari"],
   yer_id:"İlbasan (Elbasan)", devlet:"arnavutluk-iskenderbey", gun:"1466 (TDV yalnız yıl verir)",
-  d:"Kruya'yı alamayan Fâtih Sultan Mehmed, İskender Bey'in hareket alanını kesmek ve kuzeye giden yolları güvenceye almak için Shkumbin vadisinde İlbasan Kalesi'ni kurdurdu. Kale kısa sürede bir sancak merkezine ve Arnavutluk'ta Osmanlıların kurduğu en önemli şehirlerden birine dönüştü.",
+  d:"Kruya'yı alamayan Fâtih Sultan Mehmed, İskender Bey'in hareket alanını kesmek ve kuzeye giden yolları güvenceye almak için Shkumbin vadisinde İlbasan Kalesi'ni kurdurdu. Padişah ilkbaharda ülkeye girmiş, Akçahisar (Kruya) kuşatmasını Balaban Paşa'ya bırakmıştı; kale yirmi beş günde tamamlandı. Kale kısa sürede bir sancak merkezine ve Arnavutluk'ta Osmanlıların kurduğu en önemli şehirlerden birine dönüştü.",
   ic_not_d:"Fâtih'in 1466 seferi çekirdekte (olaylar_ek5.js 1466-06-01) Osmanlı gözüyle duruyor; bu madde yalnız kalenin kuruluşunu anlatır.",
-  kaynak:"TDV `ilbasan`: 'İlbasan, 1466'da Fâtih Sultan Mehmed tarafından Osmanlılar'a karşı isyan eden İskender Bey'in faaliyetlerini kontrol etmek … amacıyla bir kale olarak kurulmuştur.'" },
+  kaynak:"TDV `ilbasan`: 'İlbasan, 1466'da Fâtih Sultan Mehmed tarafından Osmanlılar'a karşı isyan eden İskender Bey'in faaliyetlerini kontrol etmek … amacıyla bir kale olarak kurulmuştur.' · TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey", ic_not_ikiz:"IKIZ-3112: devletler.js 1466-01-01 «II. Mehmed ilkbaharda Arnavutluk'a girdi, Akçahisar kuşatmasını Balaban Paşa'ya bırakıp İlbasan Kalesi'ni yirmi beş günde yaptırdı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_b: (gün bilinmiyor)" },
 
 { kimlik:"m-009896","toprak":false,  t:"1467-01-01", b:"Fâtih'in ikinci Arnavutluk seferi — Kruya yine düşmedi", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","kusatma","konu-askeri"],
   yer_id:"Akçahisar (Kruja)", devlet:"arnavutluk-iskenderbey", gun:"Haziran 1467 (TDV)",
-  d:"Roma ve Napoli'den yardım toplamak için İtalya'ya giden İskender Bey Nisan 1467'de döndü; Haziran'da padişah yeniden büyük bir orduyla Arnavutluk'a girdi. Ülke ağır tahribat gördü ama Kruya (Akçahisar) teslim olmadı; İskender Bey birkaç ay sonra ölecektir.",
-  kaynak:"TDV `iskender-bey`: 'II. Mehmed Haziran 1467'de büyük bir orduyla Arnavutluk'a girdi.' · TDV `kruya`: Kruya'nın 1466'da da alınamadığı." },
+  d:"Roma ve Napoli'den yardım toplamak için İtalya'ya giden İskender Bey Nisan 1467'de döndü; Haziran'da padişah yeniden büyük bir orduyla Arnavutluk'a girdi. Mahmud Paşa İşkodra çevresini yağmalayıp yaktı. Ülke ağır tahribat gördü ama Kruya (Akçahisar) teslim olmadı; İskender Bey birkaç ay sonra ölecektir.",
+  kaynak:"TDV `iskender-bey`: 'II. Mehmed Haziran 1467'de büyük bir orduyla Arnavutluk'a girdi.' · TDV `kruya`: Kruya'nın 1466'da da alınamadığı. · TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey", ic_not_ikiz:"IKIZ-3112: devletler.js 1467-01-01 «II. Mehmed Haziran 1467'de büyük orduyla yeniden Arnavutluk'a girdi; bu seferde Mahmud Paşa İşkodra çevresini yağmalayıp yaktı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_b: (gün bilinmiyor)" },
 
 { kimlik:"m-010055","toprak":true,  t:"1478-06-16", b:"Kruya (Akçahisar) teslim oldu — direnişin kalesi düştü", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","son","kusatma","konu-askeri"],
@@ -268,8 +268,8 @@ window.KRONOLOJI_COK_ARNAVUT = [
 { kimlik:"m-015116","toprak":true,  t:"1831-04-21", b:"Buşatlı Mustafa Paşa Babuna'da yenildi — Buşatlı paşalığının sonu", tur:"son",
   onem:4, dunya:1, kapsam:"ic", etiket:["son","isyan","konu-askeri","konu-siyasi"],
   yer_id:"İşkodra", devlet:"iskodra-pasaligi",
-  d:"Reformlara karşı ayaklanan Arnavut âyanının başındaki İşkodra mutasarrıfı Buşatlı Mustafa Paşa, Sadrazam Reşid Paşa'nın nizamiye kuvvetlerine Pirlepe yakınındaki Babuna'da yenildi. İşkodra Kalesi'ne kapanan paşa kuşatma sonunda eman diledi ve İstanbul'a gönderildi; Buşatlıların yetmiş beş yıllık hâkimiyeti sona erdi.",
-  kaynak:"TDV `mustafa-pasa-busatli`: 'Mehmed Reşid Paşa nizâmiye askeriyle Mustafa Paşa'nın üzerine yürüdü ve onu … Babuna'da … yendi (21 Nisan 1831)' · 'İşkodra Kalesi'ne kapandıysa da kale kuşatma altına alınınca çaresiz kalıp eman diledi.' · TDV `iskodra`: '1831'de Osmanlılar bu aileyi bölgeden çıkardılar.'" },
+  d:"Reformlara karşı ayaklanan Arnavut âyanının başındaki İşkodra mutasarrıfı Buşatlı Mustafa Paşa, Niş, Üsküp ve Sofya'yı aldıktan sonra Sadrazam Reşid Paşa'nın nizamiye kuvvetlerine Pirlepe yakınındaki Babuna'da yenildi. İşkodra Kalesi'ne kapanan paşa kuşatma sonunda eman diledi ve İstanbul'a gönderildi; Buşatlıların yetmiş beş yıllık hâkimiyeti sona erdi.",
+  kaynak:"TDV `mustafa-pasa-busatli`: 'Mehmed Reşid Paşa nizâmiye askeriyle Mustafa Paşa'nın üzerine yürüdü ve onu … Babuna'da … yendi (21 Nisan 1831)' · 'İşkodra Kalesi'ne kapandıysa da kale kuşatma altına alınınca çaresiz kalıp eman diledi.' · TDV `iskodra`: '1831'de Osmanlılar bu aileyi bölgeden çıkardılar.'", ic_not_ikiz:"IKIZ-3112: devletler.js 1831-04-21 «Mustafa Paşa Niş, Üsküp ve Sofya'yı aldıktan sonra Babuna'da yenildi; Buşatlı paşalığı sona erdi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 
 { kimlik:"m-016157","toprak":false,  t:"1878-06-10", b:"Prizren Arnavut Cemiyeti kuruldu", tur:"siyaset",
@@ -284,14 +284,14 @@ window.KRONOLOJI_COK_ARNAVUT = [
   onem:4, dunya:1, kapsam:"ic", etiket:["isyan","ozerklik","konu-siyasi","konu-askeri"],
   yer_id:"Prizren", devlet:"arnavutluk-osmanli", gun:"Ocak 1881 geçici hükümet · Nisan 1881 bastırılma (TDV)",
   d:"Özerklik talebine yönelen cemiyet, Ömer Prizreni başkanlığında geçici bir Arnavut hükümeti kurdu. Babıâli, Derviş Paşa kumandasında gönderdiği kuvvetlerle Nisan 1881'de Kosova'daki bölgeleri geri aldı ve cemiyeti dağıttı.",
-  kaynak:"TDV `prizren`: 'Nisan 1881’de Derviş Paşa kumandasındaki Osmanlı kuvvetleri Kosova’da Arnavut bağımsızlık yanlılarının eline geçen bölgeleri geri aldı.'" },
+  kaynak:"TDV `prizren`: 'Nisan 1881’de Derviş Paşa kumandasındaki Osmanlı kuvvetleri Kosova’da Arnavut bağımsızlık yanlılarının eline geçen bölgeleri geri aldı.'", ic_not_ikiz:"IKIZ-3112: devletler.js 1881-01-01 «Özerklik isteyen Prizren Birliği Osmanlı ordusuyla dağıtıldı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk ic_not_b: (gün bilinmiyor)" },
 
 
 { kimlik:"m-016728","toprak":false,  t:"1908-01-01", b:"Firzovik toplantısı — Arnavut toplulukları meşrutiyeti destekledi", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
   yer_id:"", odak_yer:"Priştine", devlet:"arnavutluk-osmanli", gun:"Temmuz 1908 (TDV yalnız yıl verir)",
-  d:"Firzovik'te (Ferizaj) toplanan kalabalık Arnavut topluluğunun II. Abdülhamid'e karşı aldığı tavır, meşrutiyetin ilanını hızlandıran etkenlerden biri oldu.",
-  kaynak:"TDV `arnavutluk`: '1908'de Frizevik toplantısında Abdülhamid'e karşı alınan tavır ihtilâlcilerin başarısına yardımcı oldu.'" },
+  d:"Firzovik'te (Ferizaj) toplanan kalabalık Arnavut topluluğunun II. Abdülhamid'e karşı aldığı tavır, meşrutiyetin ilanını hızlandıran etkenlerden biri oldu. Aynı yıl Manastır Kongresi sırasında silah toplanmasına karşı isyan çıktı.",
+  kaynak:"TDV `arnavutluk`: '1908'de Frizevik toplantısında Abdülhamid'e karşı alınan tavır ihtilâlcilerin başarısına yardımcı oldu.' · TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk", ic_not_ikiz:"IKIZ-3112: devletler.js 1908-01-01 «Frizevik toplantısında II. Abdülhamid'e karşı Arnavut muhalefeti örgütlendi; aynı yıl Manastır Kongresi sırasında silâh toplanmasına karşı isyan çıktı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_b: (gün bilinmiyor)" },
 
 
 { kimlik:"m-016749","toprak":false,  t:"1908-11-14", b:"Manastır Kongresi — Latin harfli Arnavut alfabesi kabul edildi", tur:"kultur",
@@ -306,6 +306,6 @@ window.KRONOLOJI_COK_ARNAVUT = [
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","ozerklik","konu-siyasi"],
   yer_id:"", odak_yer:"Priştine", devlet:"arnavutluk-osmanli",
   d:"1912 yazındaki Arnavut ayaklanmasının ardından iktidara gelen yeni Osmanlı hükümeti, Arnavutların özerklik isteklerini kabul etmek zorunda kaldı. Bir ay sonra patlayan Balkan Savaşı durumu kökten değiştirdi ve Kasım'da bağımsızlık ilan edildi.",
-  kaynak:"TDV `arnavutluk`: 'Nihayet 4 Eylül 1912'de başa gelen yeni Osmanlı hükümeti Arnavutluk'un otonom olma isteklerini kabul etmek zorunda kaldı; ancak Balkan Savaşı Balkanlar'daki durumu tamamen değiştirdi.'" },
+  kaynak:"TDV `arnavutluk`: 'Nihayet 4 Eylül 1912'de başa gelen yeni Osmanlı hükümeti Arnavutluk'un otonom olma isteklerini kabul etmek zorunda kaldı; ancak Balkan Savaşı Balkanlar'daki durumu tamamen değiştirdi.'", ic_not_ikiz:"IKIZ-3112: devletler.js 1912-09-04 «Yeni Osmanlı hükûmeti Arnavutların özerklik taleplerini kabul etti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk" },
 
 ];

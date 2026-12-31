@@ -113,25 +113,25 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"Üsküp",
   d:"Duşan kendini 'Sırpların ve Rumların çarı' ilan ederek Bizans'a rakip bir imparatorluk kurdu, başkentini Serez'e taşıdı. Taç giyme töreni 16 Nisan 1346 Paskalya günü Üsküp'te yapıldı.", ic_not_d:"TDV maddesi olayı '1345'te' verip gün belirtmiyor; taç giyme töreninin gününü (Paskalya, 16 Nisan 1346, Üsküp) standart akademik literatür kesinleştiriyor.",
-  kaynak:"TDV `sirbistan`: '1345'te kendisini Sırplar'ın ve Yunanlılar'ın çarı ve hükümdarı ilân etti.' Gün: akademik (J.V.A. Fine, The Late Medieval Balkans, 1994)", ic_not_kaynak:"devletler.js künyesiyle de örtüşüyor." },
+  kaynak:"TDV `sirbistan`: '1345'te kendisini Sırplar'ın ve Yunanlılar'ın çarı ve hükümdarı ilân etti.' Gün: akademik (J.V.A. Fine, The Late Medieval Balkans, 1994)", ic_not_kaynak:"devletler.js künyesiyle de örtüşüyor.", ic_not_ikiz:"IKIZ-3112: devletler.js 1346-04-16 «Üsküp'te resmî imparatorluk tacı giydi, başkenti Serez'e taşıdı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: stefan-dusan, https://www.enciklopedija.hr/clanak/stefan-dusan (19.12.2026 okundu). Kaynağın verdiği: 1346, Paskalya günü (Üsküp'te taç; Paskalya gününün takvim karşılığı kaynakta verilmiyor) · 30.12.2026 gün teyidi: Pravoslavnaya Entsiklopediya, «Serbskaya pravoslavnaya tserkov», https://www.pravenc.ru/text/2662564.html — 16 Nisan 1346 (Paskalya)" },
 
 { taraflar: ["sirbistan-nemanjic"], kimlik:"m-008523","toprak":true,  t:"1355-12-20", b:"Duşan'ın ani ölümü, imparatorluğun parçalanması başladı", tur:"bolunme",
   onem:4, dunya:2, kapsam:"ic", etiket:["olum","bolunme","konu-siyasi","konu-kisiler"],
   yer_id:"",
   d:"Duşan'ın beklenmedik ölümüyle güçlü merkezî otorite çöktü; imparatorluk bölgesel beyliklere (Vukašin Mrnjavčević, Lazar Hrebeljanović ve diğerleri) parçalanmaya başladı. Bu parçalanma on altı yıl sonra Çirmen'de, otuz dört yıl sonra Kosova'da Osmanlı karşısındaki toplu direnç zaafının temelini oluşturdu.",
-  kaynak:"TDV `sirbistan`: devletin '...Duşan'ın ölümüyle parçalandı'; gün akademik literatürle doğrulandı.", ic_not_kaynak:"(devletler.js `sirbistan-nemanjic` özeti)" },
+  kaynak:"TDV `sirbistan`: devletin '...Duşan'ın ölümüyle parçalandı'; gün akademik literatürle doğrulandı.", ic_not_kaynak:"(devletler.js `sirbistan-nemanjic` özeti)", odak_yer:["Serez"], ic_not_ikiz:"IKIZ-3112: devletler.js 1355-12-20 «Duşan'ın ani ölümüyle imparatorluk parçalanmaya başladı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: stefan-dusan, https://www.enciklopedija.hr/clanak/stefan-dusan · 30.12.2026: Pravoslavnaya Entsiklopediya «Nemaniçi» 20(?).12.1355 verir (soru işaretli) arandı, gün bulunamadı" },
 
 { taraflar: ["osmanli", "sirbistan-nemanjic"], kimlik:"m-008688", t:"1371-09-26", b:"Çirmen (Meriç) Savaşı — ağır yenilgi", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"Çirmen",
   d:"Parçalanmış Sırp beylikleri Vukašin ve Uglješa kardeşlerin ordusu, Meriç nehri kıyısında Osmanlı akıncı kuvvetlerine ağır bir yenilgiye uğradı; Makedonya'daki Sırp direnişinin belkemiği burada kırıldı ve Kosova'ya giden yol açıldı.",
-  kaynak:"TDV `sirbistan`: '1371 Çirmen ve 1389 Kosova savaşları ile Osmanlı ordularına karşı yenilgiye uğrayan Sırplar...' Gün akademik kaynaktan (26 Eylül 1371, standart tarih)." },
+  kaynak:"TDV `sirbistan`: '1371 Çirmen ve 1389 Kosova savaşları ile Osmanlı ordularına karşı yenilgiye uğrayan Sırplar...' Gün akademik kaynaktan (26 Eylül 1371, standart tarih).", ic_not_ikiz:"IKIZ-3112: devletler.js 1371-09-26 «Çirmen (Meriç) Savaşı'nda ağır yenilgi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { taraflar: ["osmanli", "sirbistan-nemanjic"], kimlik:"m-008902","toprak":true, yer_id:"Kosova Ovası (Kosovo Polje)",  t:"1389-06-15", b:"I. Kosova Savaşı — Sırp Krallığı Osmanlı tâbiiyetine girdi", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"],
   
-  d:"Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi.", ic_not_d:"Yenilgiyle Sırp Krallığı Osmanlı'ya haraca bağlandı ve bu tarih Sırp millî hafızasında (Kosova destanı, Vidovdan/Aziz Vitus günü anması) merkezi bir yer tutar. dunya puanı kronoloji_bizans.js'teki aynı olayla eşleştirildi.",
-  kaynak:"TDV `kosova`: 'Osmanlılar Balkanlar'da daha kalıcı olarak yerleşmiş ve Sırp Krallığı Osmanlı tâbiiyetine girmişti.'" },
+  d:"Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi. Sırp beyleri Osmanlı üstünlüğünü Çirmen yenilgisinden (1371) sonra zaten tanımıştı.", ic_not_d:"Yenilgiyle Sırp Krallığı Osmanlı'ya haraca bağlandı ve bu tarih Sırp millî hafızasında (Kosova destanı, Vidovdan/Aziz Vitus günü anması) merkezi bir yer tutar. dunya puanı kronoloji_bizans.js'teki aynı olayla eşleştirildi.",
+  kaynak:"TDV `kosova`: 'Osmanlılar Balkanlar'da daha kalıcı olarak yerleşmiş ve Sırp Krallığı Osmanlı tâbiiyetine girmişti.' · TDV kosova-savaslari (F. Emecen) https://islamansiklopedisi.org.tr/kosova-savaslari · TDV bayezid-i (H. İnalcık) https://islamansiklopedisi.org.tr/bayezid-i", ic_not_ikiz:"IKIZ-3112: devletler.js 1389-06-15 «I. Kosova Savaşı; Osmanlı hâkimiyeti daha Çirmen zaferinden sonra kabul edilmişti» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not: BALKAN-DUZELTME-1208: eski b: «I. Kosova Savaşı sonrası Osmanlı'ya haraca bağlandı». Yeni b yukarıda; t değişmedi (savaş günü). Gerekçe: TDV kosova-savaslari «Çirmen zaferinden sonra I. Murad’ın baskısı karşısında onun hâkimiyetini kabul etmek zorunda kaldı»; Stefan Lazareviç antlaşmasının günü verilmiyor (TDV bayezid-i), 15 Haziran'a bağlanamaz." },
 
 // ───────────────────────── SIRP DESPOTLUĞU (1402-1459)
 
@@ -139,7 +139,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
   yer_id:"",
   d:"Ankara Savaşı'nda (1402) Osmanlı yenilgisinin doğurduğu Fetret Devri'nden yararlanan Stefan Lazareviç, Bizans'tan 'despot' unvanını aldı ve Sırp Despotluğu'nu kurdu; başkent önce Belgrad oldu. Bu, Nemanjiç krallığının Osmanlı vasallığı altında dönüşmüş devamıdır.", ic_not_d:"(devletler.js `sirp-despotlugu` künyesi)",
-  kaynak:"TDV `sirbistan` genel anlatısı + akademik (Fine, The Late Medieval Balkans) — gün TDV'de verilmiyor, YYYY-01-01." },
+  kaynak:"TDV `sirbistan` genel anlatısı + akademik (Fine, The Late Medieval Balkans) — gün TDV'de verilmiyor, YYYY-01-01.", odak_yer:["Belgrad"], ic_not_ikiz:"IKIZ-3112: devletler.js 1402-01-01 «Stefan Lazarević tarafından kuruldu, Osmanlı vasalı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: stefan-lazarevic, https://www.enciklopedija.hr/clanak/stefan-lazarevic (19.12.2026 okundu). Kaynağın verdiği: Ankara (1402) sonrası despotluk; Osmanlı vasallığından çıktı, 1403/04'te Macar himayesi [olay teyitli; tarih teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Nemanjići» (yalnız 1402) arandı, gün bulunamadı" },
 
 { taraflar: ["sirp-despotlugu"], kimlik:"m-009432","toprak":false,  t:"1427-01-01", b:"Đurađ Branković despot oldu", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
@@ -151,13 +151,13 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","kusatma","konu-askeri"],
   yer_id:"Semendire",
   d:"II. Murad'ın kuşatmasıyla despotluğun başkenti Semendire ilk kez Osmanlı'ya düştü; Sırbistan geçici olarak doğrudan ilhak edildi. Beş yıl sonra Edirne-Segedin Antlaşması'yla iade edilecektir.", ic_not_d:"Gün devletler.js künyesinden alındı; olaylar_ek.js aynı olayı 1439-08-27 olarak veriyor — çelişki bildirildi (M-1021), düzeltme bu dosyanın kapsamı dışında.",
-  kaynak:"TDV `semendire` + devletler.js `sirp-despotlugu` künyesi (1439-08-18)." },
+  kaynak:"TDV `semendire` + devletler.js `sirp-despotlugu` künyesi (1439-08-18).", ic_not_ikiz:"IKIZ-3112: devletler.js 1439-08-27 «Semendire ilk kez Osmanlı'ya düştü» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV: semendire: 27 Ağustos 1439 (KRONO-BALKAN-B-0929 §2)" },
 
 { taraflar: ["sirp-despotlugu", "osmanli", "macaristan"], kimlik:"m-009613","toprak":true,  t:"1444-08-15", b:"Edirne-Segedin Antlaşması ile Semendire ve despotluk toprakları iade edildi", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"Semendire",
   d:"II. Murad ile Macar Kralı I. Ulászló arasındaki barışın bir parçası olarak Sırp Despotluğu'nun toprakları Đurađ Branković'e iade edildi; despotluk kısa bir soluklanma dönemine girdi. Bu barış aynı yıl sonunda Varna'da Macar tarafınca bozulacaktır.",
-  kaynak:"devletler.js `sirp-despotlugu` künyesi + TDV `semendire`." },
+  kaynak:"devletler.js `sirp-despotlugu` künyesi + TDV `semendire`.", ic_not_ikiz:"IKIZ-3112: devletler.js 1444-08-15 «Segedin Antlaşması ile Semendire ve despotluk toprakları geri verildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-009656","toprak":false,  yer_kon:[42.63,21.12], ic_not_odak:"ODAK-3112: II. Kosova savaş alanı · konum: atlasın m-009655 maddesi", taraflar:["sirp-despotlugu"], t:"1448-10-17", b:"II. Kosova Savaşı — despotluğun tarafsızlığı", tur:"savas",
   onem:2, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -169,7 +169,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","son","konu-askeri","konu-siyasi"],
   yer_id:"Semendire",
   d:"Fâtih Sultan Mehmed'in kuşatmasıyla Semendire teslim oldu ve Sırp Despotluğu ortadan kalktı; Sırbistan bir Osmanlı sancağı hâline geldi.", ic_not_d:"Bu tarihten 1804'e (Birinci Sırp Ayaklanması) kadar 345 yıl boyunca ayrı bir Sırp devleti YOKTUR — devletler.js'in kendi ifadesiyle 'modern Sırbistan'la 4 asırlık kopukluk var.'",
-  kaynak:"TDV `sirbistan`: '1459'da Smederevo'nun (Semendire) ele geçirilişiyle Sırp Despotluğu ortadan kaldırıldı.'", kunye:["sirp-despotlugu"] },
+  kaynak:"TDV `sirbistan`: '1459'da Smederevo'nun (Semendire) ele geçirilişiyle Sırp Despotluğu ortadan kaldırıldı.'", kunye:["sirp-despotlugu"], ic_not_ikiz:"IKIZ-3112: devletler.js 1459-06-20 «Smederevo'nun düşüşüyle despotluk sona erdi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: srbija, https://www.enciklopedija.hr/clanak/srbija (19.12.2026 okundu). Kaynağın verdiği: 1459 (Sırp Despotluğu'nun kalan toprakları Osmanlıca alındı; gün verilmiyor) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Smederevo» (yalnız 1459) arandı, gün bulunamadı ic_not: TDV teyit 30.12.2026 (KASA okudu): semendire — 20 Haziran 1459" },
 
 // ───────────────────────── OSMANLI DOĞRUDAN İDARESİ (1459-1804) — ayrı Sırp devleti YOK
 
@@ -204,7 +204,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["isyan","kurulus","konu-siyasi","konu-isyan"],
   
   d:"Belgrad sancağındaki yeniçeri (dahi) zorbalığına ve 'knezlerin katliamı'na (Seča knezova, Ocak 1804) tepki olarak Georgije Petrović (Kara Yorgi/Karadjordje) önderliğinde Orašac meclisinde ayaklanma ilan edildi.", ic_not_d:"Bu tarih devletler.js `sirbistan-prensligi` künyesinin f: tarihidir ve modern Sırp devlet sürekliliğinin başlangıcı sayılır.",
-  kaynak:"TDV `sirbistan`: '1804'te Karadjordje (Djordje Petkoviç) liderliğinde Sırp isyanı patlak verdi.' Gün: devletler.js künyesi + akademik (B. Jelavich, History of the Balkans, 1983)." },
+  kaynak:"TDV `sirbistan`: '1804'te Karadjordje (Djordje Petkoviç) liderliğinde Sırp isyanı patlak verdi.' Gün: devletler.js künyesi + akademik (B. Jelavich, History of the Balkans, 1983).", ic_not_ikiz:"IKIZ-3112: devletler.js 1804-02-14 «Birinci Sırp İsyanı (Kara Yorgi)» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: 30.12.2026: Larousse «Serbie : histoire», Hrvatska enciklopedija «Karađorđe», «Srpski ustanci» (yalnız 1804) arandı, gün bulunamadı · 30.12.2026: Treccani EI «Serbia» (Şubat 1804 Oraşaç toplantısı; 14 Şubat günü yok) — ay teyitli ic_not: TDV teyit 30.12.2026 (KASA okudu): sirbistan — 1804 (yıl)" },
 
 {"kimlik":"m-014513","toprak":true,"taraflar":["sirbistan-prensligi"],"t":"1807-01-01","b":"Belgrad'ın Sırp isyancılarca ele geçirilmesi","tur":"savas","onem":4,"dunya":2,"kapsam":"dis","etiket":["savas","toprak-kazanc","konu-askeri","konu-isyan"],"yer_id":"Belgrad","d":"Kara Yorgi'nin kuvvetleri Belgrad kalesini ele geçirdi; TDV maddesi şehirdeki Müslüman halka yönelik büyük bir katliama girişildiğini belirtiyor. Belgrad'ın alınışı isyanın zirvesini oluşturdu, ama Osmanlı-Rus savaşının (1806-1812) gölgesinde kaldı.","ic_not_d":"Eski 1806-01-01 kaynaksız yıl temsiliydi; Aslantaş «Ocak 1807», Ranke şehir 12 Aralık 1806 (m-948004) · GEZI-OSMANLI3-3012","kaynak":"TDV `sirbistan`: 'Belgrad'ı ele geçiren Sırp birlikleri şehirdeki müslümanlara karşı büyük katliama girişti.'"},
 
@@ -218,7 +218,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["isyan","konu-isyan"],
   
   d:"Knez Miloš Obrenović önderliğinde Takovo meclisinde ikinci ayaklanma ilan edildi. Birincinin aksine Miloš, tam bağımsızlık yerine müzakere yoluyla özerklik hedefledi; bu pragmatik çizgi 1830 fermanına giden yolu açtı ve Obrenović hanedanının temelini attı.",
-  kaynak:"TDV `sirbistan`: 'İkinci Sırp isyanı Miloş Obrenoviç isimli bir Sırp knezinin önderliğinde 1815 yılında patlak verdi.' Gün: devletler.js künyesi + akademik (Jelavich)." },
+  kaynak:"TDV `sirbistan`: 'İkinci Sırp isyanı Miloş Obrenoviç isimli bir Sırp knezinin önderliğinde 1815 yılında patlak verdi.' Gün: devletler.js künyesi + akademik (Jelavich).", ic_not_ikiz:"IKIZ-3112: devletler.js 1815-04-23 «İkinci Sırp İsyanı (Miloš Obrenović)» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: 30.12.2026: Hrvatska enciklopedija «Srpski ustanci» (yalnız 1815) arandı, gün bulunamadı ic_not: TDV teyit 30.12.2026 (KASA okudu): sirbistan — 1815 (yıl)" },
 
 { kimlik:"m-014998","toprak":false,  taraflar:["sirbistan-prensligi"], t:"1826-10-07", b:"Akkerman Sözleşmesi — Sırp haklarının genişletilmesi garanti edildi", tur:"antlasma",
   onem:2, dunya:2, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
@@ -236,7 +236,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","kurulus","konu-siyasi","konu-diplomasi"],
   yer_id:"",
   d:"Osmanlı Devleti'nin verdiği imtiyaz fermanıyla Sırbistan, Osmanlı'ya bağlı ama kendi prensi (Miloš Obrenović, kalıtsal unvanla) ve kendi idaresiyle yönetilen özerk bir prenslik hâline geldi.", ic_not_d:"⚠️ TARİH: devletler.js `sirbistan-prensligi` künyesi bu olayı `1830-08-30` olarak veriyor; TDV maddesinin kendi cümlesi '17 Ekim 1830' diyor. `CLAUDE.md §4` gereği TDV esas alındı, çelişki bildirildi (M-1021).",
-  kaynak:"TDV `sirbistan`: '17 Ekim 1830'da verilen bir imtiyaz fermanıyla Sırplar muhtar bir idare elde etti.'" },
+  kaynak:"TDV `sirbistan`: '17 Ekim 1830'da verilen bir imtiyaz fermanıyla Sırplar muhtar bir idare elde etti.'", odak_yer:["Belgrad"], ic_not_ikiz:"IKIZ-3112: devletler.js 1830-10-17 «Özerklik fermanla tanındı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV: sirbistan: 'Nihayet 17 Ekim 1830'da verilen bir imtiyaz fermanıyla Sırplar muhtar bir idare elde etti.'" },
 
 { kimlik:"m-015867","toprak":true,  taraflar:["sirbistan-prensligi"], t:"1867-01-01", b:"Osmanlı garnizonları Sırp kalelerinden çekildi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
@@ -260,7 +260,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","kurulus","konu-siyasi","konu-diplomasi"],
   yer_id:"Berlin",
   d:"Ayastefanos'un Avrupa güçlerince revize edilmesiyle imzalanan Berlin Antlaşması, Sırbistan'ın tam bağımsızlığını uluslararası düzeyde kesin biçimde tescil etti ve Niş ile Pirot şehirlerini Sırbistan'a bıraktı. Dört asır süren Osmanlı bağlılığı burada resmen sona erdi. dunya puanı dört ayrı kronoloji dosyasıyla (rusya, almanya, habsburg, ingiltere) eşleştirildi — dördü de 4'te birleşiyor.",
-  kaynak:"TDV `berlin-antlasmasi`: 'Sırbistan'ın bağımsızlığı tanınacak, kendisine Niş ve Pirot verilecekti.'" },
+  kaynak:"TDV `berlin-antlasmasi`: 'Sırbistan'ın bağımsızlığı tanınacak, kendisine Niş ve Pirot verilecekti.'", ic_not_ikiz:"IKIZ-3112: devletler.js 1878-07-13 «Berlin Kongresi'nde tam bağımsızlık tanındı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV sirbistan: Berlin Antlaşması Sırbistan ve Karadağ'ın bağımsızlığını tanıdı (gün TDV'de yok); Berlin Antlaşması md. 34, 13 Temmuz 1878 (AJIL Supplement 1908) ic_not_t: tür 'son' idi; künye t=1882-03-06 (krallık) olduğundan 'son' yalnız künye bitişine konur (kron-balkan, 28 Eki 2026)" },
 
 // ───────────────────────── SIRBİSTAN KRALLIĞI (1882-1918)
 
@@ -280,7 +280,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","hukumdar","darbe-askeri","konu-siyasi","konu-darbe","konu-hanedan"],
   yer_id:"Belgrad",
   d:"Bir grup subay Kral I. Aleksandar Obrenović ile eşi Kraliçe Draga'yı saray baskınında öldürdü; taht, Kara Yorgi'nin torunu I. Petar Karađorđević'e geçti. Darbe, Sırbistan'ın dış politikasını Avusturya-Macaristan'dan uzaklaştırıp Rusya'ya yaklaştıran bir dönüm noktası oldu.", ic_not_d:"TDV `sirbistan` bu olaydan bahsetmiyor — `CLAUDE.md §4` taneciklik kuralı gereği standart akademik kaynağa dayanıldı.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Servia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Servia (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1903 (EB Gregoryen; suikast gecenin ilk saatlerinde)" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Servia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Servia (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1903 (EB Gregoryen; suikast gecenin ilk saatlerinde) · E. Migliorini ve ötekiler, Treccani, Enciclopedia Italiana, «Serbia» (tarih bölümü): «Nella notte dal 10 all'11 giugno 1903 una congiura di ufficiali soppresse il re, la regina», https://www.treccani.it/enciclopedia/serbia_(Enciclopedia-Italiana)/ (30.12.2026 metni okundu)", ic_not_ikiz:"IKIZ-3112: devletler.js 1903-06-11 «Mayıs Darbesi: subaylar saraya girip Kral Aleksandar'ı ve Draga'yı öldürdü (Eski takvimle 29 Mayıs); ardından I. Petar kral seçildi.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Eski takvimle 29 Mayıs 1903. ic_not: Kaynak 10/11 Haziran gecesi der; 11 Haziran uyumlu. Gregoryen." },
 
 { taraflar: ["habsburg", "sirbistan-kralligi", "osmanli"], kimlik:"m-016746","toprak":true,  t:"1908-10-06", b:"Bosna-Hersek'in ilhakı — Sırbistan'ın savaş tehdidi", tur:"kriz",
   onem:5, dunya:4, kapsam:"dis", etiket:["kriz","diplomasi","konu-siyasi","konu-diplomasi"],
@@ -300,6 +300,6 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["kurulus","son","konu-siyasi"],
   yer_id:"Belgrad",
   d:"I. Dünya Savaşı'nın sonunda Sırbistan Krallığı, Avusturya-Macaristan'ın dağılmasından doğan Sloven-Hırvat-Sırp Devleti ile birleşerek Sırp-Hırvat-Sloven Krallığı'nı (sonradan Yugoslavya) kurdu; Sırbistan Krallığı bağımsız bir devlet olarak burada sona erdi.", ic_not_d:"Tarih devletler.js `sirbistan-kralligi` künyesinin t: tarihidir — bu dosyanın kapsamı burada kapanıyor.",
-  kaynak:"devletler.js `sirbistan-kralligi` künyesi (t:'1918-12-01') + TDV `sirbistan` genel anlatısı.", kunye:["sirbistan-kralligi"] },
+  kaynak:"devletler.js `sirbistan-kralligi` künyesi (t:'1918-12-01') + TDV `sirbistan` genel anlatısı.", kunye:["sirbistan-kralligi"], ic_not_ikiz:"IKIZ-3112: devletler.js 1918-12-01 «Sırp-Hırvat-Sloven Krallığı'nın kuruluşuyla birleşti» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: jugoslavija, https://www.enciklopedija.hr/clanak/jugoslavija (19.12.2026 okundu). Kaynağın verdiği: 1 Aralık 1918 (SHS Krallığı kuruldu)" },
 
 ];

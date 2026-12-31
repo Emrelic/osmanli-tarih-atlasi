@@ -318,7 +318,7 @@ window.OLAYLAR_EK20 = [
   yer_id:"Königsberg",
   kisiler:"I. Friedrich, İmparator I. Leopold",
   d:"Brandenburg Elektörü III. Friedrich, İmparator I. Leopold'un onayıyla Königsberg'de taç giyerek «Prusya'da Kral» unvanını aldı (18 Ocak 1701). Unvan Doğu Prusya'dan alınmıştı, çünkü orası Kutsal Roma İmparatorluğu'nun dışındaydı ve imparatora bağlı bir elektör ancak imparatorluk sınırları dışında kral olabilirdi. Hohenzollern hânedanının dağınık toprakları bu tarihten sonra tek bir devlet adıyla anılmaya başlandı.", ic_not_d:"Atlasta Königsberg, Memel, Berlin ve Magdeburg bu günden itibaren `prusya` kimliğiyle boyanır.",
-  kaynak:"prusya" },
+  kaynak:"prusya", ic_not_ikiz:"IKIZ-3112: devletler.js 1701-01-18 «I. Friedrich Königsberg'de taç giydi — Brandenburg-Prusya krallık oldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: AÇILDI/OKUNDU: DHM (Deutsches Historisches Museum), Ausstellung «Preußen 1701», https://www.dhm.de/archiv/ausstellungen/preussen1701/anlass1.htm — «am 18. Januar 1701, krönte sich der brandenburgische Markgraf und Kurfürst Friedrich III. in Königsberg zum König»" },
 
 { kimlik:"m-014558","toprak":true,  bolge:4, t:"1807-07-09",
   b:"Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu", yer_kon:[55.0864, 21.8892],

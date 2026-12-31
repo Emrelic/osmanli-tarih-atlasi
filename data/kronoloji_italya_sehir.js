@@ -354,8 +354,8 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis",
   etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"İstanbul",
-  d:"İstanbul düşerken Galata podestası Angelo Giovanni Lomellino, savaşmadan şehrin anahtarlarını Fâtih Sultan Mehmed'e teslim etti. Ceneviz gönüllüleri kuşatma boyunca surlarda Bizans safında çarpışmıştı — Giovanni Giustiniani Longo savunmanın komutanıydı — ama koloninin resmî tutumu tarafsızlıktı. İki yüz yıllık müstakil Ceneviz şehri, bir günde Osmanlı mahallesine dönüştü.",
-  kaynak:"TDV 'galata'; TDV 'ceneviz'" },
+  d:"İstanbul düşerken Galata podestası Angelo Giovanni Lomellino, savaşmadan şehrin anahtarlarını Fâtih Sultan Mehmed'e teslim etti; anahtarları padişah adına Zağanos Paşa aldı. Ceneviz gönüllüleri kuşatma boyunca surlarda Bizans safında çarpışmıştı — Giovanni Giustiniani Longo savunmanın komutanıydı — ama koloninin resmî tutumu tarafsızlıktı. İki yüz yıllık müstakil Ceneviz şehri, bir günde Osmanlı mahallesine dönüştü.",
+  kaynak:"TDV 'galata'; TDV 'ceneviz' · Mitler, 'The Genoese in Galata: 1453-1682', IJMES https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/genoese-in-galata-14531682/2FD7C9288E65958658C05D0A40DD89D2", ic_not_ikiz:"IKIZ-3112: devletler.js 1453-05-29 «Konstantiniyye'nin fethi günü Zağanos Paşa Galata'nın anahtarlarını alır; Ceneviz yönetimi biter.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-009736","toprak":false,  taraflar:["cenova"], t:"1453-06-01",
   b:"Galata ahidnâmesi — imtiyazların Osmanlı tarafından yenilenmesi",
@@ -600,7 +600,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Sakız",
   d:"Kaptanıderyâ Piyâle Paşa, haraç ödemekte geciken Maona idaresine son verip adayı çatışmasız zaptetti (24 Ramazan 973) ve müstakil sancak hâline getirdi. Cenova'nın Doğu Akdeniz'deki iki yüz yirmi yıllık varlığı böylece bitti. Cumhuriyet bir daha denizaşırı toprak sahibi olmadı; bundan sonraki serveti gemilerden değil kredilerden gelecekti.",
-  kaynak:"TDV 'sakiz-adasi'; TDV 'ceneviz'" },
+  kaynak:"TDV 'sakiz-adasi'; TDV 'ceneviz'", ic_not_ikiz:"IKIZ-3112: devletler.js 1566-04-14 «Kaptan-ı derya Piyale Paşa Sakız'ı savaşsız alır; Ceneviz Maona idaresi sona erer.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi 'Sakız Adası' ve 'Piyâle Paşa' (24 Ramazan 973 / 14 Nisan 1566)" },
 
 { kimlik:"m-011544","toprak":false,  taraflar:["cenova"], t:"1571-10-07",
   b:"İnebahtı'da Ceneviz filosunun sağ kanadı",
