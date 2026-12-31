@@ -1020,6 +1020,7 @@ Ceviri.ekle("vi","arayuz",{
 "Ekran görüntüsü alınamadı:":["Không chụp được màn hình:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Chuyển sang toàn màn hình.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Vẽ khung trên hình màn hình đã đóng băng; phần bên trong khung được thêm vào ghi chú", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Chúng tôi cũng ghi lại hạng kích thước màn hình của quý khách (hẹp, vừa, rộng) và, nếu quý khách kết nối từ Thổ Nhĩ Kỳ, tỉnh của quý khách được ước tính tại thời điểm đó từ địa chỉ IP.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Không thể dùng dấu trừ cùng với TCN/SCN (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Các vùng đổi chủ mang màu của chủ SAU", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Các vùng đổi chủ mang màu của chủ TRƯỚC", "a1cad029"],

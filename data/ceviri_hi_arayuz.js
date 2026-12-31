@@ -1040,6 +1040,7 @@ Ceviri.ekle("hi","arayuz",{
 "Ekran görüntüsü alınamadı:":["स्क्रीनशॉट नहीं लिया जा सका:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["स्क्रीन को पूर्ण स्क्रीन करता है।", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["स्क्रीन की स्थिर तस्वीर पर एक चौखटा बनाएँ; चौखटे के भीतर का भाग नोट में जुड़ जाता है", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["हम आपकी स्क्रीन के आकार की श्रेणी (सँकरी, मध्यम, चौड़ी) भी दर्ज करते हैं और, यदि आप तुर्की से जुड़ते हैं, तो उसी क्षण आपके IP पते से अनुमानित आपका प्रांत भी दर्ज करते हैं।", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["ऋण चिह्न के साथ ई.पू./ई. एक साथ नहीं लिखे जाते (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["हाथ बदलने वाले क्षेत्र बाद के स्वामियों के रंग में", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["हाथ बदलने वाले क्षेत्र पहले के स्वामियों के रंग में", "a1cad029"],

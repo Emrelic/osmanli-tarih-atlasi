@@ -857,6 +857,7 @@ Ceviri.ekle("hu","arayuz",{
 "Ekran görüntüsü alınamadı:":["Képernyőkép nem készíthető:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Teljes képernyőre vált.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Rajzolj keretet a képernyő befagyasztott képére; a kereten belüli rész a jegyzethez kerül", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Rögzítjük a képernyőd méretosztályát is (keskeny, közepes, széles), és ha Törökországból csatlakozol, az IP-címedből abban a pillanatban megbecsült tartományodat is.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["A mínusz jellel a Kr. e./Kr. u. együtt nem írható (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["A gazdát cserélő régiók az UTÓDOK színében", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["A gazdát cserélő régiók KORÁBBI birtokosaik színében", "a1cad029"],

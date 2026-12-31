@@ -1040,6 +1040,7 @@ Ceviri.ekle("fa","arayuz",{
 "Ekran görüntüsü alınamadı:":["گرفتن تصویر صفحه ممکن نشد:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["صفحه را تمام‌صفحه می‌کند.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["روی تصویر ثابت‌شدهٔ صفحه کادری بکشید؛ درون کادر به یادداشت افزوده می‌شود", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["همچنین ردهٔ اندازهٔ صفحه‌نمایش شما (باریک، متوسط، پهن) و، اگر از ترکیه متصل می‌شوید، استان شما را که در همان لحظه از روی نشانی IP شما تخمین زده می‌شود ثبت می‌کنیم.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["با علامت منفی پیش از میلاد/میلادی هم‌زمان نوشته نمی‌شود (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["مناطق دست‌به‌دست‌شده به رنگ مالکان پسین", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["مناطق دست‌به‌دست‌شده به رنگ مالکان پیشین", "a1cad029"],

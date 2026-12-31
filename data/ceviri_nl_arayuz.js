@@ -1038,6 +1038,7 @@ Ceviri.ekle("nl","arayuz",{
 "Ekran görüntüsü alınamadı:":["Schermafbeelding maken is mislukt:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Zet het scherm op volledig scherm.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Teken een kader op het bevroren schermbeeld; de inhoud van het kader wordt aan de notitie toegevoegd", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["We registreren ook de grootteklasse van uw scherm (smal, middelgroot, breed) en, als u verbinding maakt vanuit Turkije, uw provincie zoals die op dat moment op basis van uw IP-adres wordt geschat.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["v.Chr./n.Chr. worden niet samen met een minteken geschreven (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Gebieden die van eigenaar wisselden in de kleur van hun LATERE eigenaren", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Gebieden die van eigenaar wisselden in de kleur van hun VORIGE eigenaren", "a1cad029"],

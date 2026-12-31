@@ -1038,6 +1038,7 @@ Ceviri.ekle("az","arayuz",{
 "Ekran görüntüsü alınamadı:":["Ekran görüntüsü alınmadı:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Ekranı tam ekran edir.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Ekranın dondurulmuş kadrı üzərində çərçivə çəkin; çərçivənin içi qeydə əlavə olunur", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Ekranınızın ölçü sinfini (dar, orta, geniş) və Türkiyədən qoşulursunuzsa, IP ünvanınızdan həmin anda təxmin edilən ilinizi (vilayətinizi) də qeyd edirik.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Mənfi işarəsi ilə e.ə./b.e. birlikdə yazılmaz (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Əldən-ələ keçən bölgələr SONRAKI sahiblərinin rəngində", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Əldən-ələ keçən bölgələr ƏVVƏLKİ sahiblərinin rəngində", "a1cad029"],

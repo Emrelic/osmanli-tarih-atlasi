@@ -857,6 +857,7 @@ Ceviri.ekle("he","arayuz",{
 "Ekran görüntüsü alınamadı:":["לא ניתן ללכוד צילום מסך:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["מעביר למסך מלא.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["צרו מסגרת על גבי הפריים הקפוא של המסך; תוכן המסגרת מתווסף להערה", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["אנו רושמים גם את קטגוריית הגודל של המסך שלכם (צר, בינוני, רחב), ואם אתם מתחברים מטורקיה – גם את המחוז שלכם, כפי שהוא מוערך באותו רגע לפי כתובת ה-IP שלכם.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["לא כותבים יחד סימן מינוס ו-לפנה\"ס/לספירה (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["אזורים שהחליפו ידיים בצבע בעליהם הבאים", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["אזורים שהחליפו ידיים בצבע בעליהם הקודמים", "a1cad029"],

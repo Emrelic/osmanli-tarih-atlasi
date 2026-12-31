@@ -1017,6 +1017,7 @@ Ceviri.ekle("ko","arayuz",{
 "Ekran görüntüsü alınamadı:":["스크린샷을 찍지 못했습니다:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["화면을 전체 화면으로 전환합니다.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["정지된 화면 위에 테두리를 그리세요. 테두리 안쪽이 메모에 추가됩니다", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["또한 화면 크기 등급(좁음, 중간, 넓음)을 기록하며, 튀르키예에서 접속하시는 경우 그 순간 IP 주소로 추정한 도(道)도 기록합니다.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["마이너스 기호는 기원전/서기와 함께 쓸 수 없습니다 (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["주인이 바뀐 지역을 이후 소유자의 색으로 표시", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["주인이 바뀐 지역을 이전 소유자의 색으로 표시", "a1cad029"],

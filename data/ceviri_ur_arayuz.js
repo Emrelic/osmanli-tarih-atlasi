@@ -1038,6 +1038,7 @@ Ceviri.ekle("ur","arayuz",{
 "Ekran görüntüsü alınamadı:":["اسکرین شاٹ نہیں لیا جا سکا:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["اسکرین کو پوری اسکرین کر دیتا ہے۔", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["اسکرین کے ساکت فریم پر چوکھٹا بنائیں؛ چوکھٹے کے اندر کا حصہ نوٹ میں شامل ہو جاتا ہے", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["ہم آپ کی اسکرین کے سائز کا درجہ (تنگ، درمیانی، چوڑی) بھی ریکارڈ کرتے ہیں اور، اگر آپ ترکی سے منسلک ہوتے ہیں تو، اسی لمحے آپ کے IP پتے سے اندازہ کیا گیا آپ کا صوبہ بھی ریکارڈ کرتے ہیں۔", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["منفی نشان کے ساتھ ق م/عیسوی ساتھ نہیں لکھے جاتے (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["ہاتھ بدلنے والے علاقے بعد کے مالکوں کے رنگ میں", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["ہاتھ بدلنے والے علاقے پہلے کے مالکوں کے رنگ میں", "a1cad029"],
