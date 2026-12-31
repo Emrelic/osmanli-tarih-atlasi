@@ -4326,3 +4326,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-127 (01.01.2027, HAVVA, harita gezisi): m-023997 (Zeta): bağımsızlaşma 1356 mı 1360 mı; Bar/Leş ile İşkodra/Drivasto veride de ayrışıyor (Ç-BOS-1219-27 kayıtlı). Yeni kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-128 (01.01.2027, HAVVA, harita gezisi): m-943201 ve m-940643 (Drivast, 14.04.1396): antlaşmayla mı verildi, iki madde birleşmeli mi; ic_not'ta Premović/Papović çelişkisi yazılı. Yeni kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-129 (01.01.2027, HAVVA, harita gezisi): m-024959 (Zeta, 1514): "doğrudan Osmanlı sancağına dönüştürüldü" ifadesi, veride 1499'dan beri süren doğrudan sahiplikle uyuşmuyor; ayrı Karadağ sancağının kuruluşu mu kastediliyor? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-130 (01.01.2027, HAVVA, harita gezisi): m-024747 (İşkodra, 1479): madde 1 Ocak, veri 25 Ocak 1479. Gün için dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-131 (01.01.2027, HAVVA, harita gezisi): m-024846: "Osmanlı nüfuzu pekişti" 1499 ilhakını mı anlatıyor, TDV'nin 1514 sancağıyla ilişkisi ne? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-132 (01.01.2027, HAVVA, harita gezisi): m-024077 ve m-024082 (Dejanović): Osmanlı tâbiliği Çirmen günüyle mi (1371) başladı, sonra mı (1373)? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-133 (01.01.2027, HAVVA, harita gezisi): m-026607 ve m-014250: Kara Mahmud Paşa'nın ölümü bir maddede 1796, ötekinde 1795. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-134 (01.01.2027, HAVVA, harita gezisi): m-026604: Buşatlı Mehmed Paşa'nın ölüm yılı 1796 görünüyor, şüpheli (1775 dolayı olabilir). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-135 (01.01.2027, HAVVA, harita gezisi): m-025140 (Delvine): doğrudan yönetime geçiş günü 25 Ağustos 1537 veride kaynaksız, maddenin günü de yalnız yıl. Dış kaynak denenmedi.
