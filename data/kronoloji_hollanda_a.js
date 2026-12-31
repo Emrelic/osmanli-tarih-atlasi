@@ -107,9 +107,9 @@ window.KRONOLOJI_HOLLANDA_A = [
 { taraflar: ["yeni-hollanda"], kimlik:"m-038804","toprak":false,  t:"1647-05-11", b:"Peter Stuyvesant New Amsterdam'a vararak Yeni Hollanda direktörlüğünü devraldı", tur:"hukumdar", onem:3, dunya:3, kapsam:"dis",
   etiket:["kolonizasyon","wic","yeni-hollanda"],
   yer_id:"New Amsterdam (New York)",
-  d:"1645'te WIC tarafından Kieft'in yerine seçilen Stuyvesant, 11 Mayıs 1647'de New Amsterdam'a vardı ve büyük bir coşkuyla karşılandı. Eylül 1647'de kendi yönetimine yardımcı olacak bir meclis atandı; Stuyvesant 1664'te kolonin İngilizlere teslimine kadar yönetimde kaldı.",
+  d:"1645'te WIC tarafından Kieft'in yerine seçilen Stuyvesant, 11 Mayıs 1647'de New Amsterdam'a vardı ve büyük bir coşkuyla karşılandı. Eylül 1647'de kendi yönetimine yardımcı olacak bir meclis atandı; Stuyvesant 1664'te koloninin İngilizlere teslimine kadar yönetimde kaldı ve Yeni Hollanda'nın son genel direktörü oldu.",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Stuyvesant, Peter': \"He arrived in New Amsterdam (later New York) on the 11th of May 1647, and was received with great enthusiasm.\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. Atlasta yeni-hollanda künyesinde 1647 yalnız yıl düzeyinde (1647-01-01 'Stuyvesant, Kieft'in yerine'); bu madde gün düzeyini tamamlar." },
+  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. Atlasta yeni-hollanda künyesinde 1647 yalnız yıl düzeyinde (1647-01-01 'Stuyvesant, Kieft'in yerine'); bu madde gün düzeyini tamamlar.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-025702 «Peter Stuyvesant, Kieft'in yerine Yeni Hollanda'nın son genel direktörü oldu.» (1647-01-01); kaynağı: New Netherland Institute, The Dutch on the Delaware: https://www.newnetherlandinstitute.org/history-and-heritage/additional-resources/dutch-treats/the-dutch-on-the-delaware" },
 
 // === D) İNGİLİZ-HOLLANDA SAVAŞLARI (1652-1672) ========================================
 { taraflar: ["hollanda", "ingiltere"], kimlik:"m-038810","toprak":false,  t:"1652-05-29", b:"Goodwin Kumulları çarpışması: Tromp ile Blake tutuştu, İngiliz-Hollanda savaşı fiilen başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",

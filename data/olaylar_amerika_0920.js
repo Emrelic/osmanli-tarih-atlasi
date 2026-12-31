@@ -39,13 +39,13 @@
 window.OLAYLAR_AMERIKA0920 = [
 
 // ── 1511 · Küba ──────────────────────────────────────────────────────
-{ kimlik:"m-010516","toprak":true,  bolge:1, t:"1511-08-15", k:"fetih", onem:3, dunya:3, kapsam:"dis", yer_id:"Baracoa",
+{ kimlik:"m-010516","toprak":true,  bolge:1, t:"1511-01-01", k:"fetih", onem:3, dunya:3, kapsam:"dis", yer_id:"Baracoa",
   b:"Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası",
   gun:"1511", yer:"Baracoa", kisiler:"Diego Velázquez de Cuéllar",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Diego Velázquez de Cuéllar, Hispaniola'dan geçirdiği kuvvetle Küba'nın fethine 1511'de başladı ve adanın ilk İspanyol kasabası olan Nuestra Señora de la Asunción de Baracoa'yı kurdu. Baracoa, sonraki yirmi yılda Meksika'ya yönelecek seferlerin (Hernández de Córdoba, Grijalva, Cortés) üs bölgesi oldu.",
   kaynak:"Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · hassasiyet: YIL (1511)",
-  ic_not_d:"GÜN DOĞRULANAMADI: 15 Ağustos, kasabanın adındaki Asunción (Meryem'in Göğe Kabulü) yortusudur; geleneksel kuruluş günü olarak taşınır, basılı kaynaktan teyit edilmedi. Atlas kırılması 1511-08-15'te duruyor, madde o güne yazıldı; yıl kesin, gün geleneksel." },
+  ic_not_d:"GÜN DOĞRULANAMADI: 15 Ağustos, kasabanın adındaki Asunción (Meryem'in Göğe Kabulü) yortusudur; geleneksel kuruluş günü olarak taşınır, basılı kaynaktan teyit edilmedi. Atlas kırılması 1511-08-15'te duruyor, madde o güne yazıldı; yıl kesin, gün geleneksel.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-024938 «Diego Velázquez Baracoa'yı kurarak İspanyol Küba kolonisini başlatır.» (1511-01-01); kaynağı: SJSU Watkins 'Cuba' (https://www.sjsu.edu/faculty/watkins/cuba.htm)" },
 
 // ── 1519 · Tabasco ───────────────────────────────────────────────────
 { kimlik:"m-010685","toprak":true,  tur:"savas", bolge:1, t:"1519-03-25", k:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Potonchán (Santa María de la Victoria)",
@@ -132,7 +132,7 @@ window.OLAYLAR_AMERIKA0920 = [
   etiket:["siyasi","toprak-kayip","konu-siyasi"],
   d:"Meksika'daki Iguala Planı'nın ardından Guatemala'da toplanan meclis, Genel Kaptanlık'ın İspanya'dan bağımsızlığını ilân etti; genel kaptan Gabino Gaínza geçiş yönetiminin başında kaldı. Böylece bugünkü Guatemala, El Salvador, Honduras, Nikaragua ve Kosta Rika topraklarında İspanyol hâkimiyeti sona erdi. Bölge kısa süre Meksika İmparatorluğu'na katıldıktan sonra 1823'te Birleşik Orta Amerika Eyaletleri'ni kurdu.",
   kaynak:"Ralph Lee Woodward Jr., Central America: A Nation Divided (New York: Oxford University Press) — Orta Amerika bağımsızlığının standart genel tarihi · hassasiyet: GÜN",
-  ic_not_d:"15 Eylül 1821 Orta Amerika devletlerinin resmî millî günüdür, tarih yerleşiktir. Basılı sayfadan aynen alıntı yapılmadı." },
+  ic_not_d:"15 Eylül 1821 Orta Amerika devletlerinin resmî millî günüdür, tarih yerleşiktir. Basılı sayfadan aynen alıntı yapılmadı.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-027133 «Orta Amerika Bağımsızlık Bildirgesi ilan edildi; kaptanlık sona erdi.» (1821-09-15); kaynağı: Biblioteca Virtual Miguel de Cervantes, https://www.cervantesvirtual.com/portales/constituciones_hispanoamericanas/imagenes_guatemala/imagen/imagenes_guatemala_03-guatemala_acta_de_independencia_15_septiembre_1821_01/ — \"acta de independencia de Guatemala (15 septiembre 1821)\" | MUKERRER-3112, silinen mükerrer: m-027132 «Orta Amerika toprakları İspanya'dan bağımsızlığını ilan etti» (1821-09-15); kaynağı: history.state.gov/countries/central-american-federation (Office of the Historian) — «Central American territories declared independence from Spain on September 15, 1821». 🟡 Bu cümle sayfanın arama özetinden alındı; sayfanın kendi gövdesini ayrıca çekmedim." },
 
 // ── 1839 · Alta California ───────────────────────────────────────────
 { kimlik:"m-015271", tur:"kurulus", bolge:1, t:"1839-01-01", k:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Sutter's Fort (Sacramento)",
@@ -239,7 +239,7 @@ window.OLAYLAR_AMERIKA0920 = [
   etiket:["askeri","toprak-kazanc","konu-idari"],
   d:"Peru'dan güneye yürüyen Pedro de Valdivia, Mapocho vadisinde Santiago del Nuevo Extremo'yu kurdu. Kasaba aynı yılın eylülünde Michimalonco önderliğindeki yerli saldırısıyla yakıldı ve yeniden kuruldu; buna rağmen Şili'nin İspanyol fethi bu noktadan yürütüldü.",
   kaynak:"H. R. S. Pocock, The Conquest of Chile (New York: Stein and Day, 1967) · Pedro de Valdivia'nın Kral V. Carlos'a mektupları (Cartas de relación) çağdaş tanıklıktır · hassasiyet: GÜN",
-  ic_not_d:"Basılı sayfadan aynen alıntı yapılmadı; 12 Şubat 1541 standart kuruluş tarihi olarak yerleşiktir." },
+  ic_not_d:"Basılı sayfadan aynen alıntı yapılmadı; 12 Şubat 1541 standart kuruluş tarihi olarak yerleşiktir.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-025175 «Pedro de Valdivia Santiago'yu kurar.» (1541-02-12); kaynağı: Memoria Chilena (Biblioteca Nacional de Chile), https://www.memoriachilena.gob.cl/602/w3-article-634.html — \"12 de febrero de 1541 Pedro de Valdivia escogió asentarse\"" },
 
 // ── 1571 · Cochabamba ────────────────────────────────────────────────
 { kimlik:"m-011538","toprak":true,  tur:"kurulus", bolge:1, t:"1571-08-15", k:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Cochabamba (Villa de Oropesa)",
@@ -263,7 +263,7 @@ window.OLAYLAR_AMERIKA0920 = [
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Cuzco'nun 1533'te düşmesinden sonra Manco Inca ve ardılları Vilcabamba dağlarında kırk yıl süren bağımsız bir İnka devleti sürdürdüler. Genel Vali Francisco de Toledo'nun düzenlediği sefer, terk edilmiş başkenti ele geçirdi; kaçan son hükümdar Túpac Amaru yakalanarak Cuzco'ya getirildi ve orada idam edildi. And dünyasında dört asırlık İnka hanedanının siyasi varlığı böylece sona erdi.",
   kaynak:"John Hemming, The Conquest of the Incas (London: Macmillan, 1970) — Vilcabamba seferinin standart anlatımı · hassasiyet: GÜN",
-  ic_not_d:"Vilcabamba'nın ele geçirilişi (Haziran 1572) ile Túpac Amaru'nun Cuzco'da idamı (Eylül 1572) ayrı tarihlerdir; atlas kırılması ele geçirilişte duruyor. Basılı sayfadan aynen alıntı yapılmadı." },
+  ic_not_d:"Vilcabamba'nın ele geçirilişi (Haziran 1572) ile Túpac Amaru'nun Cuzco'da idamı (Eylül 1572) ayrı tarihlerdir; atlas kırılması ele geçirilişte duruyor. Basılı sayfadan aynen alıntı yapılmadı.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-025346 «Toledo Vilcabamba İnka devletine son verir; son İnka Túpac Amaru I Cuzco'da idam edilir.» (1572-01-01); kaynağı: https://www.cambridge.org/core/journals/americas/article/viceroy-francisco-de-toledo-and-the-just-titles-of-spain-to-the-inca-empire/903A478A3D03DFE81B7711C8D0FDEE0C ; https://en.wikipedia.org/wiki/Viceroyalty_of_Peru" },
 
 // ── 1619 · Maynas ────────────────────────────────────────────────────
 { kimlik:"m-012179","toprak":true,  tur:"kurulus", bolge:1, t:"1619-01-01", k:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Borja (Maynas)",

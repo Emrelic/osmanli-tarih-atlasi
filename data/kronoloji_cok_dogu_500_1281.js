@@ -18746,7 +18746,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "taraflar": [
    "natchez"
   ],
-  "d": "MDAH: Grand Village'ın höyükleri Plaquemine döneminde, yaklaşık 1350'den itibaren inşa edildi. Alanın yaklaşık 1680'den itibaren Natchez şefliğinin ana kasabası ve başkenti olduğu kaydedilir.",
+  "d": "Grand Village'ın höyükleri Plaquemine döneminde, yaklaşık 1350'den itibaren inşa edildi. Alanın yaklaşık 1680'den itibaren Natchez şefliğinin ana kasabası ve başkenti olduğu kaydedilir.",
   "kaynak": "Mississippi Department of Archives and History, «Grand Village (Natchez Tribal History Center)», trails.mdah.ms.gov/grandvillage (sayfa okundu): \"Archaeologists have determined that the mounds were built during the Plaquemine Period, beginning around AD 1350\" | Mississippi Department of Archives and History, «Grand Village (Natchez Tribal History Center)», trails.mdah.ms.gov/grandvillage (sayfa okundu): \"Beginning around AD 1680, the site was the principal town and capital of the Natchez chiefdom\"",
   "gun": "yaklaşık 1350 (höyük başlangıcı)",
   "kesinlik": "onyil",

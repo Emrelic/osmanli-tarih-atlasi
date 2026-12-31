@@ -4327,3 +4327,11 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-LISTELER-3112-8 (kaynak gerekir): Meksika'da Querétaro, Morelia, Guanajuato, San Luis Potosí, Aguascalientes, Toluca, Orizaba, Cuernavaca atlasta yok; Guadalajara'nın geri alınış günü akademik kaynakta BULUNAMADI.
 - [ ] B-LISTELER-3112-9: ikiz m-013115 / m-038872 (Rákóczi) ve 130 silme önerisi ayrı işte.
 - [ ] B-LISTELER-3112-10: çeviri kuyruğu denetim/CEVIRI-KUYRUK-LISTELER-3112.json (çeviri yapılmadı; günü taşınan maddelerin çeviri anahtarı eski günde). data/kaynakca.js de eski başlıkları taşır, yeniden üretilmeli.
+
+## DUZELT-AMERIKA-3112 (31 Aralık 2026, dal `duzelt-amerika-3112`)
+
+- [ ] B-AMERIKA-3112-1 (teyitsiz bilgi, denenmedi/yetersiz): silinen ikizlerin şu bilgileri kalan maddeye aktarılmadı, dayanakları yok ya da yalnız Britannica/Vikipedi/haber sitesi: m-015885 British North America Act adı (justice.gc.ca zaman aşımı) · m-027774 Prescott Arizona Toprağı'nın başkenti (nps.gov 404) · m-010736 Cortés'in fiilî hâkimiyeti ve Nahua şehir-devletlerinin sonu · m-018784 Belize'de kalan 1.500 İngiliz askeri · m-018740 Grenada'nın ortak devletlerden ilk bağımsız olanı · m-016384 Trinidad ve Tobago için 1888/1889 ihtilafı · m-013989 Túpac Amaru II'nin ailesiyle idamı ve isyanın öteki önderleri. Akademik kaynak bulunursa eklenir.
+- [ ] B-AMERIKA-3112-2 (gün bulunamadı): Brezno'nun 1944 Alman işgali, gün okunan iki ÚPN yayınında yok; `isg:` yazılmadı.
+- [ ] B-AMERIKA-3112-3 (denenmedi): Worms Ekim 1792'de Fransızlarca alındı (Treccani), atlasta `isg:` yok; gün ve bitiş araştırılmadı.
+- [ ] B-AMERIKA-3112-4 (yapılacak): `data/kaynakca.js` üretilmiş dosyadır, silinen ve taşınan maddeleri eski hâliyle taşır; yeniden üretilmeli. Çeviri kuyruğu `denetim/CEVIRI-KUYRUK-AMERIKA-3112.json`.
+- [ ] B-AMERIKA-3112-5 (karar): m-014338 ile m-026641 (Cenevre'nin 26 Nisan 1798 birleşmesi) aynı olaydır, görev kapsamında olmadığı için silinmedi; ikiz hükmü verilmeli.
