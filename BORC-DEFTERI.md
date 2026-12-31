@@ -4868,14 +4868,14 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] B-DUZELT-BALKAN-0101-134 (1.01.2027): m-031507 (data/devletler.js) — Dubăsari ilk silahlı çatışma 2 / 3 Kasım 1990 — UCA DADM — denenmedi
 - [ ] B-DUZELT-BALKAN-0101-135 (1.01.2027): m-018827 (data/kronoloji_sinir_once1281_geriye.js) — Haliç'in 1991 öncesi sahipliği (Ukrayna SSC) zincirde yok — denenmedi
 - [ ] B-DUZELT-BALKAN-0101-136 (1.01.2027): C3 m-007997+m-023716 — U1 t/gün: yalnız yıl teyitli, U2 15 Mart 1311 veriyor
-- [ ] B-DUZELT-BALKAN-0101-137 (1.01.2027): C4 m-008056+m-008066 — gerçek çift (m-008056 / m-008066): toprak bayrağı kararı gerekir
+- [x] B-DUZELT-BALKAN-0101-137 (1.01.2027): C4 m-008056+m-008066 — gerçek çift (m-008056 / m-008066): toprak bayrağı kararı gerekir — KAPANDI: m-008066 ile birleşti (BALKAN-HARITA-0101)
 - [ ] B-DUZELT-BALKAN-0101-138 (1.01.2027): C7 m-028111+m-028112+m-016177 — U2 (m-028112) çift ama sekme kaybı yüzünden bırakıldı
 - [ ] B-DUZELT-BALKAN-0101-139 (1.01.2027): C11 m-008962+m-024225+m-008963 — U2 (m-024225) ile U3 (m-008963) gerçek çift; app.js:20624 balkan dosyasını taraflar yoluyla indiriyor
 - [ ] B-DUZELT-BALKAN-0101-140 (1.01.2027): C15 m-015528+m-027598 — m-015528 / m-027598 gerçek çift; app.js:20624 balkan dosyasını taraflar yoluyla indiriyor
 - [ ] B-DUZELT-BALKAN-0101-141 (1.01.2027): C16 m-016776+m-028786 — m-016776 / m-028786 gerçek çift; aynı gerekçe
 - [ ] B-DUZELT-BALKAN-0101-142 (1.01.2027): C22 m-014466+m-026778 — m-026778 yıl kaydı, m-014466 ile aynı olay
 - [ ] B-DUZELT-BALKAN-0101-143 (1.01.2027): C23 m-009812+m-024616 — m-009812 / m-024616 aynı olay
-- [ ] B-DUZELT-BALKAN-0101-144 (1.01.2027): C26 m-009368+m-943203 — m-009368 / m-943203 çift; m-009368 t 1421-01-01 yer tutucu
+- [x] B-DUZELT-BALKAN-0101-144 (1.01.2027): C26 m-009368+m-943203 — m-009368 / m-943203 çift; m-009368 t 1421-01-01 yer tutucu — KAPANDI: m-943203 ile birleşti (BALKAN-HARITA-0101)
 - [ ] B-DUZELT-BALKAN-0101-145 (1.01.2027): C32 m-029262+m-029293 — m-029262 günü 01-01 yer tutucu; kaynak Eylül 1921 diyor
 - [ ] B-DUZELT-BALKAN-0101-146 (1.01.2027): C34 m-017270+m-017272 — gerçek çift (m-017270 / m-017272): toprak bayrağı kararı gerekir
 - [ ] B-DUZELT-BALKAN-0101-147 (1.01.2027): C35 m-009956+m-024697 — eklenen kaynak yalnız Vikipedi; kaynak alanında tek dayanak sayılmaz
@@ -4891,3 +4891,35 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] B-DUZELT-BALKAN-0101-157 (1.01.2027): C58 m-018847+m-031604 — m-018847: C58 yeni_d uygulanırsa M380'in d değişikliği ayrıca uygulanmamalı
 - [ ] B-DUZELT-BALKAN-0101-158 (1.01.2027): C4, C26, C34, C38, C52-C57 (denetim/DUZELTME-UYGULAMA-BALKAN-DOGU-0101.tsv) — gerçek çift adayı ama silinecek kayıt toprak:true, birleştirilmedi; C52'de 2/15 Ekim 1552 çelişkisi — karar gerekir — denenmedi
 - [ ] B-DUZELT-BALKAN-0101-159 (1.01.2027): C11, C15, C16, C22, C23 — çift adayı; sekme kaybı kuralı yüzünden birleştirilmedi (balkan/sirbistan dosyaları taraflar ile yayılabiliyorsa birleştirilebilir) — denenmedi
+
+## BALKAN-HARITA-0101 (1.01.2027, dal duzelt-balkan-harita-0101)
+
+- [ ] B-BALKAN-HARITA-0101-1 (1.01.2027): Menekşe 1394: Türklerin eline geçip geri alınması yalnız içindekiler özetinden; metin DENENMEDİ, harita değişmedi (satır 8)
+- [ ] B-BALKAN-HARITA-0101-2 (1.01.2027): Argos 1397: Bayezid kuvvetlerinin alışı geçici işgal mi akın mı; kaynak DENENMEDİ, işgal dilimi yazılmadı (satır 10)
+- [ ] B-BALKAN-HARITA-0101-3 (1.01.2027): Kalavrita 1400-1404: Rodos şövalyelerine fiilen devredildi mi; DENENMEDİ (satır 12)
+- [ ] B-BALKAN-HARITA-0101-4 (1.01.2027): Mora Despotluğu 1446-47 sonrası haraca bağlı: haritada bağlı dilim yok; haracın başladığı gün BULUNAMADI (satır 17); m-024531 ve m-032564 yıl düzeyinde kaldı, Aralık 1446 için okunmuş kaynak yok (satır 18)
+- [ ] B-BALKAN-HARITA-0101-5 (1.01.2027): m-024299: Süleyman'ın Rumeli hükümdarlığı 28 Temmuz 1402 (savaş günü), geçişi 20 Ağustos 1402 (m-009115); Gelibolu ve Rumeli dilimlerinin başı hangi gün olmalı, karar ister; kaynak «bulunamadı» (satır 22)
+- [ ] B-BALKAN-HARITA-0101-6 (1.01.2027): Timur'un Süleyman'a yarlığı: TDV İzmir'in alınışını yalnız Aralık 1402 der, 1403-01-01 yıl başıdır; yarlığın günü BULUNAMADI (satır 23)
+- [ ] B-BALKAN-HARITA-0101-7 (1.01.2027): EKSİK NOKTA: Novoberda (Novo Brdo), 14. yüzyıl Prilep (yalnız 1945 sonrası kaydı var; prilep-mrnjavcevic künyesinin toprağı yok), Glarentza, Galata. Kaynaklı sahip zinciri DENENMEDİ (satır 33, 89, 91, 112)
+- [ ] B-BALKAN-HARITA-0101-8 (1.01.2027): m-024040 Dubrovnik 1365 himayesi: Ç-RAGUSA-HIMAYE açık. TDV «Dubrovnik» depo önbelleğinde yok (AÇILAMADI, siteye istek yasak); 1358-1459 haritası Macar, madde yerinde bırakıldı (satır 36)
+- [ ] B-BALKAN-HARITA-0101-9 (1.01.2027): Hersek 1435 «doğu Bosna» ifadesi ve 1448 unvan gününün toprak kırılması sayılması: kaynak DENENMEDİ (satır 38, 39)
+- [ ] B-BALKAN-HARITA-0101-10 (1.01.2027): Drivast 1396: m-943201 antlaşmayla verildi der, m-940643 notu listede yok der; metin DENENMEDİ (satır 42)
+- [ ] B-BALKAN-HARITA-0101-11 (1.01.2027): İlbasan 1466: harita ve sefer 1466-06-01, kale maddesi 1466-01-01 (TDV yalnız 1466 ve «ilkbahar»); kalenin günü BULUNAMADI, iki gün ayrı kaldı (satır 56)
+- [ ] B-BALKAN-HARITA-0101-12 (1.01.2027): Delvine 1537: 25 Ağustos günü kaynaksız, TDV yalnız 1537 (Korfu seferi); gün BULUNAMADI (satır 60)
+- [ ] B-BALKAN-HARITA-0101-13 (1.01.2027): Dejanović tâbiliği: 1371 (savaş günü devralınmış) ile m-024082'nin 1373'ü; hangisi, DENENMEDİ (satır 64)
+- [ ] B-BALKAN-HARITA-0101-14 (1.01.2027): m-027111 «bölgeyi» hangi yerler: TDV «Mustafa Paşa, Buşatlı» önbellekte yok (AÇILAMADI) (satır 69)
+- [ ] B-BALKAN-HARITA-0101-15 (1.01.2027): Vonitsa 1294: madde çeyiz der, harita 1331'e dek Epir; Miller'da Vonitsa cümlesi DENENMEDİ (satır 71)
+- [ ] B-BALKAN-HARITA-0101-16 (1.01.2027): Symeon Uroş 1355-1359: Epir ve Tesalya idaresi haritada ayrı görünmüyor; künye/bölge kararı gerekir (satır 76)
+- [ ] B-BALKAN-HARITA-0101-17 (1.01.2027): Marko 1371 maddeleri Fine 1994'ü Vikipedi üzerinden ve Britannica'yı gösteriyor (m-024078); akademik metin DENENMEDİ (satır 92)
+- [ ] B-BALKAN-HARITA-0101-18 (1.01.2027): savaslar.js 1463 savaşı 1463-01-01, 1480 Rodos ve 1648 Kandiye kuşatmaları (1648-05-01) savaş dizisinde eski günleriyle duruyor; maddeler düzeltildi, savaslar.js'e dokunulmadı (satır 100, 117, B16)
+- [ ] B-BALKAN-HARITA-0101-19 (1.01.2027): Sakız haracı 1418 «İzmir kuşatmasında»: kuşatmanın yılı DENENMEDİ (satır 108)
+- [ ] B-BALKAN-HARITA-0101-20 (1.01.2027): Girit 1669: antlaşma 6 Eylül, fiilî teslim 27 Eylül (Ç-LAB-1216-18). İmza günü kuralı uygulanırsa Kandiye, Sitiye, İsfakiye 6 Eylül'e alınmalı; karar ister (satır 118)
+- [ ] B-BALKAN-HARITA-0101-21 (1.01.2027): Parga 1800-1807: 1800 sözleşmesindeki durumu; TDV «Yedi Ada Cumhuriyeti» önbellekte yok (AÇILAMADI) (satır 119)
+- [ ] B-BALKAN-HARITA-0101-22 (1.01.2027): Sırp Voyvodalığı 1849-1860 haritada yok: Temeşvar ve Voyvodina yerleşimlerine dilim gerekir; 18 Kasım 1849 patentinin metni okunmadı, kapsadığı ilçeler listesi DENENMEDİ (satır 122)
+- [ ] B-BALKAN-HARITA-0101-23 (1.01.2027): Karniola 1364 unvanı ve Privilegium Maius (1358/59) bağı: DENENMEDİ (satır 123)
+- [ ] B-BALKAN-HARITA-0101-24 (1.01.2027): Ljubljana'nın 1813'te Avusturya'ya döndüğü gün BULUNAMADI; harita 1813-01-01 yıl düzeyinde (satır 124)
+- [ ] B-BALKAN-HARITA-0101-25 (1.01.2027): Veligosti-Damala Baronluğu'nun bitişi 1300 mü 1380'ler mi: dayanak Vikipedi üzerinden; eser DENENMEDİ (satır 126)
+- [ ] B-BALKAN-HARITA-0101-26 (1.01.2027): Monemvasia 1460-1464 papalık boyası haritada görünmüyor: petek alansız olabilir, koşu 1231 sonrası bakılmalı (HAVVA-B satır 2)
+- [ ] B-BALKAN-HARITA-0101-27 (1.01.2027): Nasi dukalığı 1566-1579: Mikonos, Koçbaba, Namfi, Yamurgi ve Gozzadini adaları (Sifnos, Termiye, Kimolos, Folegandros) için Nasi'ye bağlılık cümlesi BULUNAMADI, doğrudan Osmanlı kaldı (HAVVA-B satır 14)
+- [ ] B-BALKAN-HARITA-0101-28 (1.01.2027): 1344 karesinde Aydın çevresinde Rodos renginde kopuk ada: veri doğru; eski boya mı motor kusuru mu, koşu 1231 sonrası bakılmalı (HAVVA-B satır 15)
+- [ ] B-BALKAN-HARITA-0101-29 (1.01.2027): Trablus 1551: «Turgut Reis bölgenin ilk yerel gücü» ifadesi; ilk beylerbeyinin kim olduğu DENENMEDİ (HAVVA-B satır 18)

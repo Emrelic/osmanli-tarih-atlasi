@@ -1,0 +1,477 @@
+[
+ {
+  "kimlik": "m-023685",
+  "dosya": "data/devletler.js",
+  "t": "1305-04-30",
+  "b": "Roger de Flor öldürüldü; Katalanlar Bizans'a karşı döndü, Trakya ve Makedonya'yı yağmaladı (\"Katalan İntikamı\")",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024758",
+  "dosya": "data/devletler.js",
+  "t": "1480-07-28",
+  "b": "Fatih'in kuşatması püskürtüldü",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1480-05-23"
+ },
+ {
+  "kimlik": "m-025299",
+  "dosya": "data/devletler.js",
+  "t": "1565-09-12",
+  "b": "Büyük Malta Kuşatması'nda Osmanlı ordusunu püskürttü",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1565-05-18"
+ },
+ {
+  "kimlik": "m-024370",
+  "dosya": "data/devletler.js",
+  "t": "1411-02-17",
+  "b": "Musa Çelebi Edirne'yi alıp Süleyman'ı öldürdü; Mehmed Çelebi'nin Rumeli'deki rakibi artık Musa oldu (22 Şevval 813).",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025967",
+  "dosya": "data/devletler.js",
+  "t": "1699-01-26",
+  "b": "Karlofça'da Knin, Sinj ve çevresi Venedik'e kaldı; Dubrovnik'e serbest giriş yolu Osmanlı'nın isteğiyle açıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024231",
+  "dosya": "data/devletler.js",
+  "t": "1394-01-01",
+  "b": "Osmanlı vasalı olan Sırp Prensi Konstantin Balšić Kruya'nın başına getirildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024753",
+  "dosya": "data/devletler.js",
+  "t": "1479-01-25",
+  "b": "İstanbul Antlaşması'yla İşkodra çevresi de Osmanlı'ya geçti; Dukagjin merkezi Leş bir yıl önce alınmıştı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024387",
+  "dosya": "data/devletler.js",
+  "t": "1415-01-01",
+  "b": "Osmanlılar 1415-1417'de Arnavutluk'un büyük bölümünü alıp Arvanid-ili (Arnavut-ili) sancağını kurdu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024657",
+  "dosya": "data/devletler.js",
+  "t": "1466-01-01",
+  "b": "Fâtih Sultan Mehmed'in yaptırdığı İlbasan Kalesi yeni bir sancağın merkezi oldu; Avlonya, Ohri ve İşkodra sancakları daha sonra ayrıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025140",
+  "dosya": "data/devletler.js",
+  "t": "1537-08-25",
+  "b": "Kanunî'nin Korfu (Pulya) seferi sırasında Ayas Paşa bölgedeki Arnavut isyanını bastırdı, Delvine alındı ve sancak merkezi yapıldı; Osmanlı egemenliği kesinleşti.",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1537-01-01"
+ },
+ {
+  "kimlik": "m-024146",
+  "dosya": "data/devletler.js",
+  "t": "1384-12-01",
+  "b": "Aralık 1384'te saray entrikasıyla Tomas öldü; dul eşi Maria Angelina, Esau Buondelmonti ile evlendi",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1384-01-01"
+ },
+ {
+  "kimlik": "m-024459",
+  "dosya": "data/devletler.js",
+  "t": "1429-07-01",
+  "b": "Temmuz 1429'da I. Carlo öldü, yeğeni II. Carlo geçti",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1429-01-01"
+ },
+ {
+  "kimlik": "m-024468",
+  "dosya": "data/devletler.js",
+  "t": "1430-10-09",
+  "b": "Yanya, Sinan Paşa'ya teslim oldu; despotluk Arta'da Tocco ailesinin elinde 1449'a kadar sürdü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024582",
+  "dosya": "data/devletler.js",
+  "t": "1453-05-29",
+  "b": "İstanbul'un fethinden sonra Limni, Taşoz ile birlikte haraç koşuluyla Midilli'deki Gattilusio ailesine bırakılır.",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1453-01-01"
+ },
+ {
+  "kimlik": "m-024601",
+  "dosya": "data/devletler.js",
+  "t": "1456-01-24",
+  "b": "Osmanlı kuvvetleri ocakta Enez'i, yıl içinde Taşoz'u, mayısta Limni'yi alır; Midilli'den gelen Gattilusio birliği Limnililere yenilir",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024292",
+  "dosya": "data/devletler.js",
+  "t": "1402-12-01",
+  "b": "Ankara Savaşı sonrası Timur İzmir'i alır; Maona Timur'a haraç ödemeye başlar.",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1402-01-01"
+ },
+ {
+  "kimlik": "m-024037",
+  "dosya": "data/devletler.js",
+  "t": "1364-01-01",
+  "b": "Venedik donanması isyancı Kandiye'yi teslim aldı; isyan 1364 ilkbaharında bastırıldı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026991",
+  "dosya": "data/devletler.js",
+  "t": "1814-05-30",
+  "b": "Paris Antlaşması, 1813'te Avusturya'ya dönmüş olan Karniola'yı hukuken Avusturya'ya bıraktı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-007970",
+  "dosya": "data/kronoloji_atina_dukaligi.js",
+  "t": "1308-10-05",
+  "b": "Brienne'li Gautier'nin duka olması",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-010072",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1479-01-25",
+  "b": "İşkodra Venedik'ten Osmanlı'ya geçti — Zeta'nın güney komşusu değişti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010276",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1496-01-01",
+  "b": "Đurađ Crnojević Venedik'e kaçtı, yerine kardeşi Stefan Osmanlı'nın onayıyla geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009124",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1403-02-01",
+  "b": "Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-009124",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1403-02-01",
+  "b": "Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1403-01-01"
+ },
+ {
+  "kimlik": "m-032554",
+  "dosya": "data/kronoloji_cok_roma_r5_epir.js",
+  "t": "1416-10-01",
+  "b": "Parçalanmış Epir'in yeniden birleştirilmesi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-032554",
+  "dosya": "data/kronoloji_cok_roma_r5_epir.js",
+  "t": "1416-10-01",
+  "b": "Parçalanmış Epir'in yeniden birleştirilmesi",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1416-01-01"
+ },
+ {
+  "kimlik": "m-009252",
+  "dosya": "data/kronoloji_cok_senkron_0930.js",
+  "t": "1411-02-17",
+  "b": "Süleyman Çelebi'nin ölümü: Musa Çelebi Edirne'yi alır",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009252",
+  "dosya": "data/kronoloji_cok_senkron_0930.js",
+  "t": "1411-02-17",
+  "b": "Süleyman Çelebi'nin ölümü: Musa Çelebi Edirne'yi alır",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009252",
+  "dosya": "data/kronoloji_cok_senkron_0930.js",
+  "t": "1411-02-17",
+  "b": "Süleyman Çelebi'nin ölümü: Musa Çelebi Edirne'yi alır",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-009248",
+  "dosya": "data/kronoloji_cok_yunanistan.js",
+  "t": "1411-02-01",
+  "b": "Yanya, Kefalonya lordu Carlo Tocco'nun yönetimine geçti",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1411-01-01"
+ },
+ {
+  "kimlik": "m-009727",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1453-06-01",
+  "b": "İstanbul'un fethi — Galata'nın (Pera) Osmanlı'ya bağlanması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010090",
+  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+  "t": "1480-08-03",
+  "b": "Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-010090",
+  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+  "t": "1480-08-03",
+  "b": "Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1480-08-17"
+ },
+ {
+  "kimlik": "m-010759",
+  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+  "t": "1522-12-21",
+  "b": "Rodos'un teslim şartlarının kabulü — 212 yıllık devletin sonu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-613033",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1349-01-01",
+  "b": "Stefan Duşan Arta ile Epir'in kalanını aldı",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-007998",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1311-03-15",
+  "b": "Katalanlar Atina Düklüğü'nü ele geçirdi",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-970154",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1579-08-01",
+  "b": "Yasef Nasi öldü; Nakşa Dukalığı doğrudan Osmanlı idaresine geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970154",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1579-08-01",
+  "b": "Yasef Nasi öldü; Nakşa Dukalığı doğrudan Osmanlı idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970154",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1579-08-01",
+  "b": "Yasef Nasi öldü; Nakşa Dukalığı doğrudan Osmanlı idaresine geçti",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-970154",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1579-08-01",
+  "b": "Yasef Nasi öldü; Nakşa Dukalığı doğrudan Osmanlı idaresine geçti",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-970153",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1378-01-01",
+  "b": "Navarra Kumpanyası İstefe (Tebai) ve Livadya'yı Katalanlardan aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970153",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1378-01-01",
+  "b": "Navarra Kumpanyası İstefe (Tebai) ve Livadya'yı Katalanlardan aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970153",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1378-01-01",
+  "b": "Navarra Kumpanyası İstefe (Tebai) ve Livadya'yı Katalanlardan aldı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-970153",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1378-01-01",
+  "b": "Navarra Kumpanyası İstefe (Tebai) ve Livadya'yı Katalanlardan aldı",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-970152",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1478-09-01",
+  "b": "Osmanlılar Drivasto'yu Venedik'ten aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970152",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1478-09-01",
+  "b": "Osmanlılar Drivasto'yu Venedik'ten aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970152",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1478-09-01",
+  "b": "Osmanlılar Drivasto'yu Venedik'ten aldı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-970152",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1478-09-01",
+  "b": "Osmanlılar Drivasto'yu Venedik'ten aldı",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-970150",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1393-01-01",
+  "b": "Akçahisar'ın hâkimi Barbadigo Osmanlı'ya bağlandı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970150",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1393-01-01",
+  "b": "Akçahisar'ın hâkimi Barbadigo Osmanlı'ya bağlandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970150",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1393-01-01",
+  "b": "Akçahisar'ın hâkimi Barbadigo Osmanlı'ya bağlandı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-970150",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1393-01-01",
+  "b": "Akçahisar'ın hâkimi Barbadigo Osmanlı'ya bağlandı",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-970151",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1437-01-01",
+  "b": "Gjon Kastrioti öldü; Osmanlılar Akçahisar'a Hasan Bey'i atadı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970151",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1437-01-01",
+  "b": "Gjon Kastrioti öldü; Osmanlılar Akçahisar'a Hasan Bey'i atadı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970151",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1437-01-01",
+  "b": "Gjon Kastrioti öldü; Osmanlılar Akçahisar'a Hasan Bey'i atadı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-970151",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1437-01-01",
+  "b": "Gjon Kastrioti öldü; Osmanlılar Akçahisar'a Hasan Bey'i atadı",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-012502",
+  "dosya": "data/kronoloji_venedik.js",
+  "t": "1648-01-01",
+  "b": "Kandiye kuşatmasının başlaması",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-012502",
+  "dosya": "data/kronoloji_venedik.js",
+  "t": "1648-01-01",
+  "b": "Kandiye kuşatmasının başlaması",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1648-05-01"
+ },
+ {
+  "kimlik": "m-008383",
+  "dosya": "data/olaylar_bk_zincir_1024.js",
+  "t": "1346-06-15",
+  "b": "Sakız Cenova Maona'sının idaresine girdi (Vignosi'nin çıkarması)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009236",
+  "dosya": "data/olaylar_ek3.js",
+  "t": "1410-06-15",
+  "b": "Kosmidion Savaşı: Emîr Süleyman Mûsâ Çelebi'yi yendi, Rumeli'yi geri aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009236",
+  "dosya": "data/olaylar_ek3.js",
+  "t": "1410-06-15",
+  "b": "Kosmidion Savaşı: Emîr Süleyman Mûsâ Çelebi'yi yendi, Rumeli'yi geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009236",
+  "dosya": "data/olaylar_ek3.js",
+  "t": "1410-06-15",
+  "b": "Kosmidion Savaşı: Emîr Süleyman Mûsâ Çelebi'yi yendi, Rumeli'yi geri aldı",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-009232",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1410-02-13",
+  "b": "Yanbolu Savaşı — Mûsâ Çelebi Edirne'ye girdi",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-011458",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1566-11-01",
+  "b": "Nakşa Dukalığı'nda Latin hâkimiyetinin sonu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012474",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1646-11-15",
+  "b": "Resmo'nun fethi — Girit'in ikiye bölünmesi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-012474",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1646-11-15",
+  "b": "Resmo'nun fethi — Girit'in ikiye bölünmesi",
+  "alan": "b",
+  "not": "yalnız t taşındı, eski t 1646-11-13"
+ },
+ {
+  "kimlik": "epir-despotlugu",
+  "dosya": "data/devletler.js",
+  "t": "1204-04-13",
+  "b": "Epir (Yanya) Despotluğu künyesi",
+  "alan": "ozet"
+ }
+]

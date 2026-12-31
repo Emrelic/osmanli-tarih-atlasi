@@ -3056,3 +3056,12 @@ LeMO, Chronik 1944: 6 Ekim · Somlyai - Karsai (1970): 23 Eylül, Battonya · Ma
 
 ## Ç-MACAR-KENTLERI-1944 — Peçuy, Mohaç, Košice ve Uyvar hangi gün alındı (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
 Peçuy: 28 Kasım (Somlyai - Karsai) / 29 Kasım (Magyarország a XX. században) · Mohaç: 28 / 27 Kasım (aynı kaynaklar) · Košice: 19 Ocak (Nesvadba 1970; Magyarország a XX. században) / 20 Ocak (Rýzner 1955) · Uyvar: 29 Mart (Nesvadba) / 30 Mart (Rýzner). KARAR: 28 Kasım, 28 Kasım, 19 Ocak, 29 Mart. DURUM: Košice KAPALI (iki kaynak), ötekiler AÇIK.
+
+## Ç-YANYA-1342 — Duşan Yanya'yı ne zaman aldı (1 Ocak 2027, BALKAN-HARITA-0101)
+TDV «Yanya» (M. Kiel): 1342 · W. Miller, The Latins in the Levant (1908), s. 280-281 (okundu): 1349, Epir'in kalanıyla birlikte; çizelgesi Epir için «Byzantine 1336-49, Serb 1349-56» · komşu Tesalya için TDV «Tesalya», Jireček (1911) ve Fine 1348. KARAR: haritadaki 1349 değiştirilmedi, madde aynı güne getirildi (m-613033). TDV'ye karşı Yanya'yı adıyla veren ikinci bağımsız kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-ISTEFE-1378 — Navarra Kumpanyası İstefe ve Livadya'yı ne zaman aldı (1 Ocak 2027, BALKAN-HARITA-0101)
+TDV «İstefe» ve «Livadya»: 1378 · iki atlas maddesi (Setton adıyla, metni okunmamış): 1379 · W. Miller 1908, s. 310-315 (okundu): 1380 dolayı; Livadya kısa süre sonra Katalanlara döndü, İstefe'deki Navarra garnizonu iki yıl daha sürdü. KARAR: TDV yılı 1378 (m-970153); Acciaiuoli'lere geçiş yılı bulunamadı, 1378'den sonrası beyanlı yaklaşıklık. DURUM: AÇIK.
+
+## Ç-RODOS-1480 — Rodos kuşatması hangi gün kalktı (1 Ocak 2027, BALKAN-HARITA-0101)
+TDV «Rodos»: son hücum 28 Temmuz, donanmanın ayrılışı 3 Ağustos 1480 · Treccani «Aubusson»: 8 Ağustos · eski atlas günü 17 Ağustos (dayanağı bulunamadı). KARAR: TDV (m-024758 28 Temmuz, m-010090 3 Ağustos). DURUM: KAPALI.
