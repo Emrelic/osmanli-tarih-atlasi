@@ -254,10 +254,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Francisco Pizarro'nun küçük müfrezesi, İnka İmparatoru Atahualpa'yı bir tuzakla Cajamarca'da yakaladı; on binlerce koruma yanındayken imparatorun ele geçirilmesi İnka devlet aygıtını felç etti. Fidye olarak muazzam miktarda altın-gümüş toplanmasına rağmen Atahualpa dokuz ay sonra idam edildi.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_id:"Cajamarca" },
 
-{ kimlik:"m-010921","toprak":true,  t:"1533-11-15", b:"Cuzco'nun ele geçirilmesi — İnka İmparatorluğu'nun fiilen sonu", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Cusco (Qosqo)",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Pizarro'nun kuvvetleri İnka başkenti Cuzco'ya girdi; Atahualpa'nın idamından üç ay sonraki bu giriş, dünyanın en büyük ön-Kolomb imparatorluklarından birinin fiilî sonu oldu. Direniş cepheleri (Vilcabamba) 1572'ye dek sürse de imparatorluğun merkezi otoritesi burada çöktü.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New) — gün hassasiyeti kaynaklar arası küçük farklarla (14-15 Kasım) verilir" },
 
 { kimlik:"m-010944","toprak":true,  t:"1534-09-22", b:"Barbaros Hayreddin Paşa Tunus'u ele geçirdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -361,10 +357,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Girit doğumlu ressam Domínikos Theotokópoulos (El Greco), Roma'dan Toledo'ya taşınarak İspanyol Altın Çağı resim sanatının en özgün isimlerinden biri hâline geldi; kalan otuz yedi yılını burada geçirdi.", ic_not_d:"Yıl kesin, ay/gün kaynaklarda net değil.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
-{ kimlik:"m-011691","toprak":true,  t:"1580-08-25", b:"Alcántara Savaşı — İspanya Portekiz'i fethetti", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["askeri","toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
-  d:"Portekiz kralı Kardinal Henrique'nin varissiz ölümüyle açılan veraset boşluğunda II. Felipe, ordusunu Portekiz'e sokarak Alcántara'da direnişi kırdı ve Lizbon'a girdi. Bu, İber yarımadasının 1640'a dek (altmış yıl) tek taç altında birleşmesinin (\"İberya Birliği\") başlangıcıydı.",
-  kaynak:"standart akademik kaynak (Elliott, Imperial Spain)" },
 
 { kimlik:"m-011702","toprak":true,  t:"1581-04-15", b:"Tomar Kortesleri — II. Felipe Portekiz kralı ilan edildi", tur:"birlesme", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["hanedan","antlasma","konu-siyasi","konu-diplomasi","konu-hanedan"],
@@ -475,10 +467,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"IV. Felipe'nin ölümüyle dört yaşındaki oğlu II. Carlos tahta çıktı; ağır fiziksel ve zihinsel sorunları olan kralın döneminde devlet fiilen naipler ve saray hizipleri tarafından yönetildi. Bu \"Büyülenmiş Kral\" (El Hechizado) dönemi, İspanya'nın Avrupa'daki güç kaybının en açık simgesiydi.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
-{ kimlik:"m-012703","toprak":true,  t:"1668-02-13", b:"Lizbon Antlaşması — Portekiz bağımsızlığı resmen tanındı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"İngiltere'nin arabuluculuğuyla imzalanan antlaşmayla İspanya, 1640'tan beri fiilen kaybettiği Portekiz'in bağımsızlığını yirmi sekiz yıl sonra resmen kabul etti. Bu, İberya Birliği'nin hukuki olarak da kapanışıydı.",
-  kaynak:"standart akademik kaynak (Kamen)" },
 
 { kimlik:"m-013076","toprak":false,  t:"1700-11-01", b:"II. Carlos'un ölümü — İspanya Habsburg hanedanı sona erdi", tur:"hanedan", onem:5, dunya:4, kapsam:"ic", yer_id:"Madrid",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -514,10 +502,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Veraset Savaşı'nı sona erdiren antlaşmalar dizisiyle V. Felipe'nin İspanya tahtı tanındı, ama Fransa ile taç birleşmesi kesin olarak yasaklandı; İspanya, Cebelitarık ve Menorca'yı İngiltere'ye, İtalyan ve Hollanda topraklarını Avusturya'ya bıraktı. Antlaşma, 18. yüzyıl Avrupa güçler dengesinin temel belgesi oldu ve sömürgeler arası ticaret imtiyazlarını (asiento) da düzenleyerek küresel etkili sayılır.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) — Avrupa dışı sömürge ticaretini de yeniden düzenleyen çok taraflı antlaşma" },
 
-{ kimlik:"m-013228","toprak":true,  t:"1714-09-11", b:"Barselona'nın düşüşü — Katalan direnişinin sonu", tur:"isyan", onem:5, dunya:3, kapsam:"ic", yer_id:"Barselona",
-  etiket:["isyan","toprak-kayip","askeri","konu-askeri","konu-isyan"],
-  d:"Utrecht'te müttefiklerince terk edilen Katalonya, Bourbon kuşatmasına karşı on dört ay tek başına direndi; Barselona'nın düşüşüyle direniş sona erdi. Bu tarih bugün Katalonya'nın millî günü (Diada) olarak anılır.",
-  kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans / Kamen)" },
 
 { kimlik:"m-013251","toprak":false,  t:"1716-01-16", b:"Katalonya için Nueva Planta Kararnamesi", tur:"reform", onem:5, dunya:2, kapsam:"ic", yer_id:"Barselona",
   etiket:["reform","idari","anayasa","konu-idari","konu-islahat","konu-hukuk"],
@@ -564,11 +548,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"İspanya ve Fransa Bourbon hanedanları, İngiltere'ye karşı karşılıklı askerî destek taahhüt eden bir ittifak imzaladı; bu antlaşma İspanya'yı Yedi Yıl Savaşları'na (1762) sürükleyecekti.",
   kaynak:"Gran Enciclopèdia Catalana, «pactes de Família» https://www.enciclopedia.cat/gran-enciclopedia-catalana/pactes-de-familia — «tercer pacte, 15 d’agost de 1761» ; standart akademik kaynak", yer_id:"Paris" },
 
-{ kimlik:"m-013738","toprak":true,  t:"1762-08-13", b:"Havana'nın İngilizler tarafından ele geçirilmesi", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Havana (La Habana)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Yedi Yıl Savaşları sırasında büyük bir İngiliz donanması, on haftalık kuşatmanın ardından Küba'nın başkenti Havana'yı ele geçirdi; kayıp, İspanya'nın Karayipler'deki savunma zafiyetini açıkça gösterdi ve 1763 Paris Antlaşması'nda toprak takaslarının gerekçesi oldu.",
-  kaynak:"standart akademik kaynak (Kamen)" },
-
 { kimlik:"m-013749","toprak":true,  t:"1763-02-10", b:"1763 Paris Antlaşması — Florida karşılığı Louisiana", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Yedi Yıl Savaşları'nı sona erdiren antlaşmayla İspanya, Havana'yı geri almak karşılığında Florida'yı İngiltere'ye bıraktı; buna karşılık müttefiki Fransa'dan Louisiana'yı devraldı. Kuzey Amerika'daki sömürge sınırlarının bu yeniden çizimi kıtasal dengeleri kalıcı biçimde değiştirdi.",
@@ -594,20 +573,12 @@ window.KRONOLOJI_ISPANYA = [
   d:"Devlet borcunu düzenlemek amacıyla kurulan banka, 1785'te faaliyete geçti ve 19. yüzyılda Banco de España'nın öncülü oldu; kuruluşu, Bourbon reformlarının malî modernleşme çabasının simgesiydi.",
   kaynak:"Gran Enciclopèdia Catalana, «Banco de España» https://www.enciclopedia.cat/gran-enciclopedia-catalana/banco-de-espana — «Fins el 1782 hom no aconseguí la fundació … el Banco de San Carlos» ; standart akademik kaynak", ic_not_t:"gün yalnız güvensiz kaynakta: 1782-06-02; güvenilir kaynağın tarihi: 1782; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-014001","toprak":true,  t:"1782-02-05", b:"Menorca'nın İngilizlerden geri alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Menorka (Mahon)",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Amerikan Bağımsızlık Savaşı'nın yan cephelerinden birinde İspanyol-Fransız kuvvetleri, yedi aylık kuşatmanın ardından 1713'ten beri İngiliz elinde olan Menorca'yı geri aldı. Ada 1798'de yeniden İngilizlerin eline geçti, 1802 Amiens Barışı'yla kesin olarak İspanya'da kaldı.",
-  kaynak:"J. Mena Sal, «Menorca entre las monarquías hispánica y británica en el siglo XVIII», eHumanista/IVITRA 29 (https://www.ehumanista.ucsb.edu/sites/default/files/sitefiles/ivitra/volume29/2.6.%20Mena.pdf): yıl; gün teyitsiz", ic_not:"POST-IT #614 (29.12.2026): eski metin 1802'ye kadar İspanya diyordu; 1798-1802 İngiliz dönemi eklendi. 5 Şubat günü okunan kaynakta yok." },
 
 { kimlik:"m-014016","toprak":false,  odak_yer:["Bacatá (Bogotá)"], t:"1783-01-01", b:"Yeni Granada Kraliyet Botanik Seferi'nin başlaması", tur:"bilim", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["bilim","konu-bilim"],
   d:"Botanikçi José Celestino Mutis öncülüğünde, bugünkü Kolombiya topraklarında geniş çaplı bir bitki örnekleme ve sınıflandırma seferi başlatıldı; sefer otuz yılı aşkın sürdü ve Aydınlanma çağı İspanyol biliminin en büyük doğa tarihi projelerinden biri oldu.",
   kaynak:"standart akademik kaynak (genel bilim tarihi)", kapsam_genis:true, ic_not:"16.12 EMRELIC K5-KALAN [teyit]: İki kaynak yıl olarak 1783'ü teyit eder (gün yok; atlas 1783-01-01 yıl hassasiyeti). Arama özetlerinde 23/29 Nis, 1 Kas, 21 Kas 1783 gibi çelişen günler var; 'başlama' tanımı belirsiz, yıl düzeyinde tutarlı. [k2: encyclopedia.com (Mutis girişi, okundu): sefer 1783 sonlarında başladı]" },
 
-{ kimlik:"m-014030","toprak":true,  t:"1783-09-03", b:"Paris/Versailles Antlaşması — Amerikan Bağımsızlık Savaşı sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Amerikan Bağımsızlık Savaşı'nı sona erdiren antlaşmalar dizisiyle İspanya, Fransa'nın yanında savaşmasının karşılığında Florida'yı (1763'te kaybettiği) ve Menorca'yı geri kazandı; buna karşılık Cebelitarık'ı geri alma hedefine bu kez de ulaşamadı.",
-  kaynak:"standart akademik kaynak (Kamen)", yer_kon:[48.8049,2.1204] },
 
 { kimlik:"m-014087","toprak":false,  t:"1788-12-14", b:"III. Carlos'un ölümü", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Madrid",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
@@ -673,10 +644,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"General Castaños komutasındaki İspanyol ordusu, Bailén'de bir Fransız kolordusunu kuşatıp teslim olmaya zorladı; bu, Napolyon'un Avrupa'daki yenilmezlik efsanesinin kırıldığı ilk büyük yenilgiydi ve kıta çapında direniş hareketlerine ilham verdi.",
   kaynak:"Encyclopaedia Britannica, 'Battle of Bailén': 19 Temmuz 1808; teslim antlaşması 22 Temmuz · C. J. Esdaile, The Peninsular War (2002)", yer_kon:[38.0956,-3.7789] },
 
-{ kimlik:"m-014618", t:"1810-05-25", b:"Buenos Aires'te Mayıs Devrimi — Amerika'da bağımsızlık sürecinin başlaması", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["isyan","toprak-kayip","konu-askeri","konu-isyan"],
-  d:"İspanya'nın Napolyon işgali altında meşruiyetinin sarsılmasından yararlanan Buenos Aires kreolleri, kraliyet valisini görevden alıp kendi geçici hükümetini kurdu; bu, sonraki on beş yılda bütün kıta Amerika'sının bağımsızlaşacağı sürecin ilk büyük kıvılcımıydı.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", yer_id:"Buenos Aires", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: 25 Mayıs 1810 ve cuntanın kurulması iki kaynakta uyumlu. [k2: encyclopedia.com, 'Buenos Aires', https://www.encyclopedia.com/places/latin-america-and-caribbean/south-american-political-geography/buenos-aires]" },
 
 { kimlik:"m-014629","toprak":false,  t:"1810-09-24", b:"Cádiz Kortesleri'nin toplanması", tur:"reform", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["reform","anayasa","konu-islahat","konu-hukuk"],
@@ -718,10 +685,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Agustín de Iturbide komutasındaki Üç Güvence Ordusu Meksika City'ye girerek üç asırlık İspanyol egemenliğini sona erdirdi; kayıp, İspanya'nın Kuzey Amerika'daki en büyük ve en zengin kolonisinin sonuydu.",
   kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-89) BULUNDU, tek kaynak, çift teyit YOK: 27 Eylül 1821; \"l'entrata trionfale ... il 27 settembre 1821\"; EI Messico, T messico_(Enciclopedia-Italiana)/" },
 
-{ kimlik:"m-014947","toprak":true,  t:"1824-12-09", b:"Ayacucho Savaşı — Güney Amerika'da İspanyol egemenliğinin fiilen sonu", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Antonio José de Sucre komutasındaki bağımsızlıkçı ordu, son büyük kraliyetçi orduyu Ayacucho'da yenilgiye uğrattı; bu zafer, üç asırlık İspanyol Güney Amerika imparatorluğunun fiilen sona ermesi anlamına geliyordu. Küba ve Porto Riko dışında bütün kıta Amerika kolonileri bu tarihe dek kaybedilmişti.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi) — bir kıtasal imparatorluğun sonu, dünya güçler dengesini kalıcı biçimde değiştirdi", yer_kon:[-13.1588,-74.2239], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-90) BULUNDU, tek kaynak, çift teyit YOK: 9 Aralık 1824; \"si venne a battaglia (9 dicembre 1824)\"; EI Ayacucho, T ayacucho_(Enciclopedia-Italiana)/" },
 
 // ───────────────────────────────────────────────────────────────────
 // VII. 19. YÜZYIL İÇ ÇATIŞMALARI VE SON (1833-1923)

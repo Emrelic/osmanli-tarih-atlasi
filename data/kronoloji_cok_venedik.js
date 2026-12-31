@@ -23,11 +23,7 @@ window.KRONOLOJI_COK_VENEDIK = [
   d:"Epir, Sicilya (1259) ve Napoli (1267) arasında el değiştiren Korfu 1386'da Venedik'e bağlandı ve 1797'ye kadar Venedik'in elinde kaldı.",
   kaynak:"TDV `korfu`: \"Bazan Epir, bazan Sicilya (1259), Napoli (1267) hâkimiyetine giren Korfu daha sonra Venedik'e bağlandı (1386).\"" },
 
-{ kimlik:"m-009195","toprak":true,  t:"1407-01-01", b:"İnebahtı Venedik'in eline geçti", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"ic", etiket:["toprak-kazanc","konu-siyasi","konu-askeri"],
-  yer_id:"İnebahtı", devlet:"venedik", gun:"1407 (TDV yalnız yıl verir)",
-  d:"İnebahtı, 1294'te kısa bir süre Anjou Frenk Prensliği'nin eline geçtikten sonra Arnavut Shpata Prensliği'nin hâkimiyetinde kalmıştı; 1407'de Venedikliler burayı aldı. Kasaba, Osmanlı'nın 1499'daki fethine kadar bir asra yakın Venedik elinde kaldı ve bu sürede surlarla tahkim edildi.",
-  kaynak:"TDV `inebahti`: \"1294'te kısa bir süre Anjou Frenk Prensliği'nin eline geçtiyse de 1407'de Venedikliler tarafından alınmaya kadar Arnavut Shpata Prensliği'nin hâkimiyeti altında kaldı.\"" },
+
 
 { kimlik:"m-009882","toprak":false,  t:"1466-01-01", b:"Osmanlı-Venedik Savaşı'nda Venedikliler Osmanlı hâkimiyetindeki Atina'yı yağmaladı", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -49,12 +45,6 @@ window.KRONOLOJI_COK_VENEDIK = [
   kaynak:"Hrvatska enciklopedija (LZMK) «Pag»: «dobrovoljno priznali vlast Mletačke Republike (1311–13., 1345–58)»; 1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada» · yalnız yıl teyitli; gün teyitsiz; tek kaynak",
   ic_not:"LAB21 22 Kasım 2026: Pag yerleşim penceresindeki venedik→macaristan kırılması (1313-01-01) için Değişmez 2 maddesi; 1313-1345 sahibi çıkarımdır (BEYANLI)." },
 
-{ kimlik:"m-008366","toprak":true,  t:"1345-01-01", kesinlik:"yil", b:"Pag yeniden Venedik hâkimiyetini tanıdı", tur:"toprak-kazanc",
-  onem:2, dunya:1, kapsam:"dis", etiket:["konu-siyasi"],
-  yer_id:"Pag (Pago)", devlet:"venedik", gun:"1345 (Hrvatska enciklopedija yalnız yıl verir)",
-  d:"Pag 1345'te ikinci kez Venedik Cumhuriyeti'nin hâkimiyetini tanıdı; bu dönem 1358'de Zadar Barışı ile sona erdi.",
-  kaynak:"Hrvatska enciklopedija (LZMK) «Pag»: «dobrovoljno priznali vlast Mletačke Republike (1311–13., 1345–58)»; 1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada» · yalnız yıl teyitli; gün teyitsiz; tek kaynak",
-  ic_not:"LAB21 22 Kasım 2026: Pag yerleşim penceresindeki macaristan→venedik kırılması (1345-01-01) için Değişmez 2 maddesi." },
 
 { kimlik:"m-011009","toprak":true,  t:"1538-01-01", b:"Venedikliler Dalmaçya'da Ostrovica, Obrovac ve Scardona'yı aldı, Osmanlı da Nadin'i ele geçirdi", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri","konu-siyasi"],
@@ -74,10 +64,6 @@ window.KRONOLOJI_COK_VENEDIK = [
   d:"1684'te Venedik donanması Ayamavra'yı topa tutup işgal etmiş, 1699 Karlofça Antlaşması'yla ada tamamen Venedik'e bırakılmıştı. Eylül 1715'te ada yeniden Osmanlı hâkimiyetine geçti ve derhal nüfus ve vergi tespiti yapıldı; 1718'de Pasarofça Antlaşması'yla Venedik'e terk edilerek 1797'ye kadar onların elinde kaldı.",
   kaynak:"TDV `ayamavra`: \"Eylül 1715'te burası yeniden Osmanlı hâkimiyetine geçti ve derhal adanın nüfus ve vergi tesbiti yapıldı. … 1718'de Pasarofça Antlaşması ile ada Venedik'e terkedildi ve 1797'ye kadar onların elinde kaldı.\"" },
 
-{ kimlik:"m-012889","toprak":true,  t:"1687-07-01", b:"İnebahtı, komşu kalelerle birlikte Venedik'e teslim oldu", tur:"toprak-kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
-  yer_id:"İnebahtı", devlet:"venedik", gun:"Temmuz 1687", ic_not_gun:"Temmuz 1687 (TDV `inebahti` ay verir, gün vermez) — atlasın 1687-08-06 kırılması TDV ile çelişir",
-  d:"Uzun süre direnen İnebahtı, 1683-1699 savaşları sırasında yanındaki diğer kalelerle birlikte 1687 Temmuzunda düştü. Kasaba, Venedik'in elinde Karlofça Antlaşması'ndan (1699) bir yıl sonrasına kadar kaldı.",
-  kaynak:"TDV `inebahti`: \"1683-1699 savaşları sırasında İnebahtı, uzun süre saldırılara direndiyse de sonunda yanındaki diğer kalelerle birlikte 1687 Temmuzunda düştü.\"" }
+{"kimlik":"m-012889","toprak":true,"t":"1687-07-01","b":"İnebahtı, komşu kalelerle birlikte Venedik'e teslim oldu","tur":"toprak-kayip","onem":3,"dunya":1,"kapsam":"dis","etiket":["toprak-kayip","savas","konu-askeri"],"yer_id":"İnebahtı","devlet":"venedik","gun":"Temmuz 1687","ic_not_gun":"Ay düzeyi: TDV ve Miller Temmuz 1687 der. Kentin kendi günü kaynakta yok; Patras muharebesi 24 Temmuz’daydı (Setton 1991, s. 299, not 39), İnebahtı ondan sonra boşaltıldı. GEZI-OSMANLI3-3012: K. M. Setton, Venice, Austria, and the Turks in the Seventeenth Century (1991), s. 299-300 (okundu 30.12.2026) (çıkarma 23, muharebe 24 Temmuz 1687; ardından Patras ve İnebahtı boşaltıldı) ve G. Finlay, The History of Greece under Othoman and Venetian Domination (1856; archive.org historyofgreeceu00finluoft, okundu), s. 219-220 (Patras, iki kale ve İnebahtı muharebenin ardından hemen boşaltıldı; donanma 22 Temmuz gecesi boğazdan geçti) · sıra: W. Miller, Essays on the Latin Orient (1921; archive.org essaysonlatinori00milluoft, okundu), s. 405.  · DENIZ-OSMANLI3-3012","d":"Uzun süre direnen İnebahtı, 1683-1699 savaşları sırasında yanındaki diğer kalelerle birlikte 1687 Temmuzunda düştü. Kasaba, Venedik'in elinde Karlofça Antlaşması'ndan (1699) bir yıl sonrasına kadar kaldı.","kaynak":"TDV `inebahti`: \"1683-1699 savaşları sırasında İnebahtı, uzun süre saldırılara direndiyse de sonunda yanındaki diğer kalelerle birlikte 1687 Temmuzunda düştü.\"","kesinlik":"ay"}
 
 ];

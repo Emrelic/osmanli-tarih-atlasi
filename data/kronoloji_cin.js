@@ -405,7 +405,7 @@ window.KRONOLOJI_CIN = [
   d:"Nurhaci'nin oğlu Hong Taiji, Moğol ve Han Çinli tebaayı da kapsayan genişlemiş devletine \"Qing\" (\"Berrak\") adını verdi. İlan, Mançu devletinin bölgesel bir hanlıktan Çin'i hedefleyen bir imparatorluğa dönüştüğünü gösteriyordu.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-012427","toprak":false,  taraflar:["ming-hanedani"], t:"1642-09-01", b:"Kaifeng sedleri bilerek yıkıldı — Sarı Nehir felaketi", tur:"savas",
+{ kimlik:"m-012427","toprak":false,  taraflar:["ming-hanedani"], ic_not:"GEZI AY-TAKVIMI 30.12.2026: atlas 1642-09-01 (ay takvimi 9. ayı Eylül sanılmıştı) idi. Mingshi q. 24: «九月壬午，賊決河灌開封» = 8 Ekim 1642 Gregoryen.", t:"1642-10-08", b:"Kaifeng sedleri bilerek yıkıldı — Sarı Nehir felaketi", tur:"savas",
   onem:3, dunya:1, kapsam:"ic", etiket:["askeri","salgin","konu-askeri","afet","afet-salgin","afet-sel"],
   yer_id:"Kaifeng",
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
@@ -460,11 +460,7 @@ window.KRONOLOJI_CIN = [
   d:"Qing'e fetihte yardım eden üç Han Çinli senyör (Wu Sangui başta), Kangxi'nin senyörlükleri kaldırma kararına karşı ayaklandı. Sekiz yıl süren isyan Kunming merkezliydi ve bastırılması Qing'in güneyi tam denetime alışının kesin dönüm noktası oldu.",
   kaynak:"bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı); dayanak: The Cambridge History of China, cilt 9 (Cambridge UP); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
-{ kimlik:"m-012826","toprak":true,  taraflar:["qing-hanedani"], t:"1683-08-01", b:"Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri","konu-hanedan"],
-  yer_id:"Tainan",
-  d:"Amiral Shi Lang komutasındaki Qing donanması Zheng ailesinin Tayvan direnişini çökertti; ada ilk kez doğrudan Çin imparatorluğu idaresine girdi. Fetih, Kangxi'nin güney sınırlarını tamamen sağlama alan son büyük hamlesiydi.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+
 
 { kimlik:"m-012857","toprak":false,  taraflar:["qing-hanedani"], t:"1685-01-01", b:"Dört gümrük limanı açıldı (Kanton · Xiamen · Ningbo · Şanghay)", tur:"ekonomi",
   onem:3, dunya:2, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
@@ -496,7 +492,7 @@ window.KRONOLOJI_CIN = [
   d:"Cizvitlerin Konfüçyüsçü ata kültü ve Konfüçyüs ayinlerine hoşgörülü tutumu, Dominikan ve Fransisken misyonerlerle Roma'yı karşı karşıya getirdi. Kangxi tartışmaya doğrudan müdahil oldu ve Papa'nın nihai kararını (1715 Ex Illa Die) Hıristiyanlığa karşı bir hakaret saydı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013139","toprak":false,  odak_yer:["Pekin (Hanbalık)","Kanton (Guangzhou)","Mukden (Şenyang)","Chengdu"], taraflar:["qing-hanedani"], t:"1708-01-01", b:"Kangxi Atlası için Cizvit haritalama seferi başladı", tur:"bilim",
+{ kimlik:"m-013139","toprak":false,  odak_yer:["Pekin (Hanbalık)","Kanton (Guangzhou)","Mukden (Şenyang)","Çengdu (Chengdu)"], taraflar:["qing-hanedani"], t:"1708-01-01", b:"Kangxi Atlası için Cizvit haritalama seferi başladı", tur:"bilim",
   onem:4, dunya:2, kapsam:"ic", etiket:["bilim","konu-bilim"],
   yer_id:"", odak_kimlik:["qing-hanedani"],
   d:"Kangxi, Cizvit bilginlere (Jean-Baptiste Régis başta) enlem-boylam ölçümüyle bütün imparatorluğu haritalama görevi verdi. On yıl süren çalışma, dönemin en hassas Çin haritası olan Huangyu Quanlan Tu'yu (Kangxi Atlası) doğurdu.",
@@ -514,11 +510,11 @@ window.KRONOLOJI_CIN = [
   d:"Kırk yedi bin küsur karakteri kapsayan Kangxi Zidian, imparatorun emriyle derlenip Çin sözlükçülüğünün standart referansı hâline geldi. Sözlüğün karakter sıralaması, yirminci yüzyıla dek Çince sözlüklerin temel çatısı olarak kullanıldı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013307","toprak":true,  taraflar:["qing-hanedani"], t:"1720-09-01", b:"Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı", tur:"toprak-kazanc",
+{ kimlik:"m-013307","toprak":true,  taraflar:["qing-hanedani"], t:"1720-09-24", ic_not:"AMDZ2-3012: gun 09-01 idi; Petech s.68: 23/VIII = 24 Eylul 1720 (okundu). Mukerrer: m-013309.", b:"Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Lhasa",
   d:"Cungarların Tibet'i işgaline karşılık Kangxi'nin gönderdiği ordu Lhasa'ya girip Cungarları kovdu. Qing bu tarihten sonra Tibet'te kalıcı bir himaye (amban valiliği) sistemi kurdu.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+  kaynak:"L. Petech, China and Tibet in the Early XVIIIth Century (2. bs., Brill 1972), s.68 (archive.org tam metin)" },
 
 { kimlik:"m-013340","toprak":false,  taraflar:["qing-hanedani"], t:"1722-12-20", b:"Kangxi öldü, Yongzheng tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -556,11 +552,7 @@ window.KRONOLOJI_CIN = [
   d:"Qianlong, Avrupalı tüccarların bütün deniz ticaretini yalnızca Kanton limanıyla ve tekelci hong tüccarları aracılığıyla sınırladı. Sistem, sekiz asır sürecek ve Batılı devletlerin serbest ticaret taleplerinin (Macartney'den Afyon Savaşı'na) odağı olacaktı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013704","toprak":true,  taraflar:["qing-hanedani"], t:"1759-01-01", b:"Doğu Türkistan (Altışehir) fethi tamamlandı", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Kaşgar",
-  d:"Cungarların çöküşünün ardından Qing orduları Tarım Havzası'ndaki müslüman Altışehir (Kaşgar başta) şehirlerini de ele geçirip bölgeyi \"Xinjiang\" (\"Yeni Sınır\") adıyla imparatorluğa kattı. Fetih, Qing'in tarihindeki en büyük tek toprak genişlemesiydi.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+{"kimlik":"m-013704","toprak":true,"taraflar":["qing-hanedani"],"t":"1759-08-23","b":"Doğu Türkistan (Altışehir) fethi tamamlandı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"yer_id":"Kaşgar","d":"Cungarların çöküşünün ardından Qing orduları Tarım Havzası'ndaki müslüman Altışehir (Kaşgar başta) şehirlerini de ele geçirip bölgeyi \"Xinjiang\" (\"Yeni Sınır\") adıyla imparatorluğa kattı. Fetih, Qing'in tarihindeki en büyük tek toprak genişlemesiydi.","kaynak":"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor","ic_not":"Gün: Kaşgar ve Yarkent’in teslimi (Qing shi gao, juan 12; m-013709), 23 Ağustos 1759. Eski gün 1759-01-01 yalnız yıldı; Hotan 1758-10-28, Keriya 1758-12-18, Taşkurgan 1759-10-13 kendi maddelerindedir · AY-TAKVIMI2-3012"},
 
 { kimlik:"m-013705","toprak":false,  taraflar:["qing-hanedani"], t:"1759-01-01", b:"Flint Olayı — ticaret kısıtlamaları sıkılaştırıldı", tur:"ekonomi",
   onem:2, dunya:2, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],

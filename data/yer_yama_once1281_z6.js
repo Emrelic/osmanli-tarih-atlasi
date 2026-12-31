@@ -2353,7 +2353,7 @@ window.YER_YAMA_ONCE1281_Z6 = [
    {
     "f": "1205-01-01",
     "t": "1456-06-04",
-    "d": "atinadukaligi",
+    "d": "atina-dukaligi",
     "kaynak": "f 1281-01-01'den geri çekildi — TDV atina: '1204’te Haçlılar tarafından ele geçirilen şehir, yeni kurulmuş olan Burgundiya (İng.' · kaynak 1204 der; atina-dukaligi künyesi 1205-01-01'de başladığından künye günü DEVRALINDI (1204-1205 arası Haçlı ordusu, künyesiz) — kaynaksız gün · ZAMAN-Z6-1008"
    },
    {
@@ -2372,7 +2372,7 @@ window.YER_YAMA_ONCE1281_Z6 = [
    "dayanak": [
     {
      "f": "1205-01-01",
-     "d": "atinadukaligi",
+     "d": "atina-dukaligi",
      "tur": "edinim",
      "tdv": "atina",
      "alinti": "1204’te Haçlılar tarafından ele geçirilen şehir, yeni kurulmuş olan Burgundiya (İng.",
@@ -2387,7 +2387,7 @@ window.YER_YAMA_ONCE1281_Z6 = [
    {
     "f": "1205-01-01",
     "t": "1456-06-04",
-    "d": "atinadukaligi",
+    "d": "atina-dukaligi",
     "kaynak": "f 1281-01-01'den geri çekildi — TDV istefe: '1204’te Kostantinopol’ün Haçlılar tarafından fethi ve Bizans İmparatorluğu’nun parçalanmasıyla Haçlı Prensi Othon de la Roche, Thebai ve ona bağlı yerleri ele geçirdi.' · kaynak 1204 der; künye günü devralındı — kaynaksız gün · ZAMAN-Z6-1008"
    },
    {
@@ -2401,7 +2401,7 @@ window.YER_YAMA_ONCE1281_Z6 = [
    "dayanak": [
     {
      "f": "1205-01-01",
-     "d": "atinadukaligi",
+     "d": "atina-dukaligi",
      "tur": "edinim",
      "tdv": "istefe",
      "alinti": "1204’te Kostantinopol’ün Haçlılar tarafından fethi ve Bizans İmparatorluğu’nun parçalanmasıyla Haçlı Prensi Othon de la Roche, Thebai ve ona bağlı yerleri ele geçirdi.",
@@ -2416,7 +2416,7 @@ window.YER_YAMA_ONCE1281_Z6 = [
    {
     "f": "1205-01-01",
     "t": "1456-06-04",
-    "d": "atinadukaligi",
+    "d": "atina-dukaligi",
     "kaynak": "f 1281-01-01'den geri çekildi — TDV livadya: '1204’te Haçlılar tarafından İstanbul’un zaptının ardından Haçlı Prens Othon de la Roche şehri ve çevresini ele geçirdi ve şehri Latin (Katolik) prensliğine dahil etti.' · kaynak 1204 der; künye günü devralındı. 1225 Nicolas de Saint Omer'e geçiş dukalık İÇİ (fief), sahip değişmez · ZAMAN-Z6-1008"
    },
    {
@@ -2430,7 +2430,7 @@ window.YER_YAMA_ONCE1281_Z6 = [
    "dayanak": [
     {
      "f": "1205-01-01",
-     "d": "atinadukaligi",
+     "d": "atina-dukaligi",
      "tur": "edinim",
      "tdv": "livadya",
      "alinti": "1204’te Haçlılar tarafından İstanbul’un zaptının ardından Haçlı Prens Othon de la Roche şehri ve çevresini ele geçirdi ve şehri Latin (Katolik) prensliğine dahil etti.",
@@ -3091,14 +3091,12 @@ window.YER_YAMA_ONCE1281_Z6 = [
    },
    {
     "f": "1340-01-01",
-    "t": "1411-01-01",
-    "d": "celayirli"
-   },
+    "t": "1431-11-09",
+    "d": "celayirli",kaynak:"TDV «Vâsıt»: 826 (1423) Celâyirli hâkimiyeti · Y. Delibalta, Ahbar 5 (2026) s.33-36: Döndü Hatun Vâsıt'ta 1416'ya, ardından Sultan Üveys (1421) ve Sultan Muhammed (1423) · son Celâyirli Sultan Hüseyin 9 Kasım 1431'de Hille'de düştü (ABİ MERKEZ: Hille) · BEYANLI YAKLAŞIKLIK: Vâsıt'ın el değiştirme günü bilinmiyor"},
    {
-    "f": "1411-01-01",
+    "f": "1431-11-09",
     "t": "1469-01-01",
-    "d": "karakoyunlu"
-   },
+    "d": "karakoyunlu",kaynak:"TDV «Vâsıt»: 826 (1423) Celâyirli hâkimiyeti · Y. Delibalta, Ahbar 5 (2026) s.33-36: Döndü Hatun Vâsıt'ta 1416'ya, ardından Sultan Üveys (1421) ve Sultan Muhammed (1423) · son Celâyirli Sultan Hüseyin 9 Kasım 1431'de Hille'de düştü (ABİ MERKEZ: Hille) · BEYANLI YAKLAŞIKLIK: Vâsıt'ın el değiştirme günü bilinmiyor"},
    {
     "f": "1469-01-01",
     "t": "1508-01-01",

@@ -41,7 +41,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"«Treaty of Utrecht», Encyclopedia of Western Colonialism since 1450 (Gale) via Encyclopedia.com https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/treaty-utrecht — Madde X, 13 Temmuz 1713, Cebelitarık; Hansard yazılı cevap 5 Tem. 1984 https://api.parliament.uk/historic-hansard/written-answers/1984/jul/05/treaty-of-utrecht — madde X Cebelitarık'a ilişkin, 'barış ve dostluk antlaşması 1713'",
   ic_not:"Gün (13 Temmuz 1713) Encyclopedia.com'da okundu; Hansard yalnız yıl veriyor. Doğrulama turu: Encyclopedia.com sayfası yeniden okundu: 'Article X, July 13, 1713' — Cebelitarık kasabası ve kalesinin 'full and entire propriety' ile Büyük Britanya Tacı'na bırakılması, 'much of eastern Canada' Fransa'dan alındı ('Menorka/Newfoundland' sayfada yok). Gün doğrulandı (tek kaynak). Aynı gün kronoloji_ispanya.js'te İspanya yönüyle kayıtlı. Menorka ve Newfoundland sayfada okunmadı, yazılmadı. Egemenlik yorumu İspanya-Britanya arasında tartışmalıdır; d:'de 'bırakıldı' denildi." },
 
-{ taraflar: ["ingiltere", "ispanya"], kimlik:"m-038896","toprak":false,  t:"1739-10-30", b:"Britanya İspanya'ya savaş ilan etti — Jenkins'in Kulağı Savaşı", tur:"savas",
+{ taraflar: ["ingiltere", "ispanya"], kimlik:"m-038896", odak_yer:["Londra"],"toprak":false,  t:"1739-10-30", b:"Britanya İspanya'ya savaş ilan etti — Jenkins'in Kulağı Savaşı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri","konu-ticaret"],
   yer_id:"",
   d:"Karayipler'deki kaçak ticaret ve İspanyol sahil muhafızlarının aramaları yüzünden Britanya-İspanya gerginliği Walpole'un kamuoyu ve Parlamento baskısına boyun eğmesiyle açık savaşa döndü. Amiral Vernon Kasım 1739'da Porto Bello'yu yağmaladı. Savaş sonra Avusturya Veraset Savaşı'na karıştı.",
@@ -69,12 +69,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"Avalon Project (Yale Law School), «Jay Treaty» https://avalon.law.yale.edu/18th_century/jay.asp — «Done at London, this Nineteenth Day of November, One thousand seven hundred and ninety Four»; Madde II: «This Evacuation shall take place on or before the first Day of June One thousand seven hundred and ninety six»",
   ic_not:"Gün metnin kendisinden okundu (birincil belge). 1582 sonrası; Britanya'da 1752'den beri Gregoryen, çevrim yok." },
 
-{ taraflar: ["ingiltere", "fransa-cumhuriyet"], kimlik:"m-038958","toprak":true,  t:"1802-03-25", b:"Amiens Barışı — Britanya Trinidad ve Seylan'ı aldı", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","ingiltere","konu-diplomasi"],
-  yer_id:"",
-  d:"Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Barış yalnız bir yıl sürdü.",
-  kaynak:"«Treaty of Amiens», Wikisource (metin) https://en.wikisource.org/wiki/Treaty_of_Amiens — «Done at Amiens, the 4th Germinal, in the year 10 (March 25, 1802)»; Madde IV (Trinidad), Madde V (Seylan), Madde X (Malta boşaltılacak)",
-  ic_not:"Gün metnin kapanış satırından okundu (25 Mart 1802 = 4 Germinal X). Bazı yayınlar 27 Mart verir (Britannica özetleri; sayfası açılmadı); metindeki gün seçildi. Aynı gün Fransa dosyasında var." },
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-038983","toprak":false,  t:"1814-12-24", b:"Gent Antlaşması — 1812 Britanya-ABD savaşı sona erdi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],

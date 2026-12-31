@@ -161,7 +161,6 @@ window.OLAYLAR_LAB19_2S_P1 = [
   kaynak:"Neue Deutsche Biographie, 'Lothar I.' (Schieffer 1987, deutsche-biographie.de/sfz54387.html): «dem jüngsten Sohne Karl die provenzalisch-burgund. Rhonelande mit Lyon»; «Am 23.9.855 ließ L. sich als Mönch in Prüm aufnehmen und starb dort sechs Tage später.» · hassasiyet: GÜN",
   kesinlik:"gun",
   hassasiyet:"gun" },
-];
 // =====================================================================
 // OLAYLAR_LAB19_2S_P2 — LAB 19 Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 27-52, B tipi)
 // 19 Kasım 2026 · alt ajan · yalnız bu oturumda OKUNAN kaynağa dayanır (TDV katade-b-idris, belgrad,
@@ -170,7 +169,6 @@ window.OLAYLAR_LAB19_2S_P1 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P2. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P2 = [
 { taraflar: ["mekke-serifligi"], kimlik:"m-006325","toprak":true,  t:"1200-05-13",
   kesinlik:"gun",
   hassasiyet:"gun",
@@ -250,24 +248,7 @@ window.OLAYLAR_LAB19_2S_P2 = [
   ic_not_d:"ayna: data/kronoloji_cok_ispanya.js (t 1324-06-19, GEC). Pisa kaleyi 1326'ya (9 Haziran 1326 tam teslim) dek kral tımarı olarak elinde tuttu; yerleşim kaydı sahibi 1324-06-19'da Aragon'a çevirir — bu madde ile aynı gün, tımar ayrıntısı d'dedir.",
   kaynak:"Gran Enciclopèdia Catalana, `conquesta-de-sardenya`; `alfons-iii-de-catalunya` (asıl madde kaydında 14.11.2026 GEC tam metin okundu: \"El castell es rendí finalment el 19 de juny\"; yeniden açılmadı)" },
 
-{ taraflar: ["macaristan"], kimlik:"m-008524","toprak":true,  t:"1355-12-20",
-  kesinlik:"gun",
-  hassasiyet:"gun",
-  k:"siyasi",
-  tur:"toprak-kayip",
-  onem:3,
-  dunya:2,
-  bolge_onem:4,
-  kapsam:"dis",
-  yer_id:"Belgrad",
-  odak_yer:["Belgrad"],
-  yer:"Belgrad",
-  b:"Duşan'ın ölümüyle Belgrad yeniden Macar idaresine geçti",
-  gun:"20 Aralık 1355 (Duşan'ın ölüm günü)",
-  etiket:["toprak-kayip","konu-siyasi"],
-  d:"Stefan Duşan'ın ani ölümüyle Sırp İmparatorluğu parçalanmaya başladı; 1354'te Duşan'ın zaptettiği Belgrad onun ölümünden sonra tekrar Macar idaresine girerek Maçva eyaletine bağlandı.",
-  ic_not_d:"TDV belgrad Macar dönüşünün günü/ayını vermez; 20 Aralık 1355 yalnız Duşan'ın ölüm günüdür (kronoloji_sirbistan.js / kronoloji_bizans.js maddelerinden, gün komşudan) — dönüş ölümden sonra, tam günü bilinmiyor. BEYANLI YAKLAŞIKLIK; yıl hassasiyetine yakın.",
-  kaynak:"TDV İslâm Ansiklopedisi «Belgrad» (https://islamansiklopedisi.org.tr/belgrad, 19.11.2026 okundu): «1354'te Sırp Kralı Stefan Duşan tarafından zaptedilen Belgrad … onun ölümünden sonra tekrar Macar idaresine girerek Maçva eyaletine bağlandı» · gün: Duşan'ın ölümü 20 Aralık 1355 (kronoloji_sirbistan.js, komşu madde)" },
+
 
 { taraflar: ["osmanli"], kimlik:"m-009116","toprak":true,  t:"1402-08-20",
   kesinlik:"gun",
@@ -287,8 +268,7 @@ window.OLAYLAR_LAB19_2S_P2 = [
   kisiler:"Emîr Süleyman Çelebi",
   d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı. Devlet hazinesini ve arşivini Rumeli'ye taşıyan Süleyman, Edirne'de hükümdarlığını ilân etti; böylece Osmanlı ağırlık merkezi bir süre Balkanlar'a kaydı.",
   ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin suleyman-celebi dilimi f'si kayıtlarda 1402-07-28 (Ankara günü) yazılıdır; bu madde 08-20'dir — dilim ucu yerleşim ucunda (UMIT) düzeltilecektir.",
-  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" }
-];
+  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P3 — LAB19 Değişmez 2s kapsam borcu, parti 3
 // (denetim/LAB19-2s-acik-157.txt satır 53-78) · 21 Kasım 2026 · alt ajan (Sonnet)
@@ -296,7 +276,6 @@ window.OLAYLAR_LAB19_2S_P2 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P3. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P3 = [
 { kimlik:"m-009697","toprak":true,  t:"1451-06-30",
   k:"fetih",
   onem:4,
@@ -314,8 +293,7 @@ window.OLAYLAR_LAB19_2S_P3 = [
   hassasiyet:"gun",
   d:"VII. Charles'ın komutanı Dunois 1451 baharında Gaskonya'ya girdi; Bordeaux şehri ve Gaskon soyluları 12 Haziran'da, İngiltere'den yardım gelmezse teslim olmayı öngören bir antlaşma imzaladı. Yardım gelmeyince Fransız kuvvetleri 30 Haziran 1451'de şehre girdi ve üç yüz yıllık İngiliz Gaskonya'sı fiilen sona erdi; şehir Ekim 1452'de Talbot'a yeniden açılacaktı.",
   ic_not_d:"ayna: data/kronoloji_cok_fransa.js (satır 22; ikinci kopya data/kronoloji_cok_senkron_0930.js satır 328) — LAB19-2s satır 59: o dosyalar Değişmez 2 evreninde olmadığı için Bordo'nun 1451-06-30 kırılması (İngiltere→Fransa) ±30 günde madde bulamıyordu. 12 Haziran antlaşması günü yalnız Vale (English Gascony 1399-1453) atfıyla, kaynak açılmadı. Bordo 1452-10-23'te yeniden el değiştirir (ayrı kırılma, bu madde kapsamaz).",
-  kaynak:"Royal Historical Society, Transactions of the RHS, «The Last Years of English Gascony, 1451-1453» (Cambridge Core), dipnot: «Dunois' entry into Bordeaux on 30 June 1451» (Escouchy, Chronique, ed. Beaucourt, I, s. 356-58 atfıyla) · A. Curry, «The Gascon Rolls and the end of English Gascony 1451-1453», Gascon Rolls Project (gasconrolls.org): Bordeaux 30 Haziran 1451'de VII. Charles'a düştü · çift teyit: iki bağımsız kaynak 30 Haziran'da birleşir (okuma: kronoloji_cok_fransa.js maddesi, 14.11.2026) · hassasiyet: GÜN" }
-];
+  kaynak:"Royal Historical Society, Transactions of the RHS, «The Last Years of English Gascony, 1451-1453» (Cambridge Core), dipnot: «Dunois' entry into Bordeaux on 30 June 1451» (Escouchy, Chronique, ed. Beaucourt, I, s. 356-58 atfıyla) · A. Curry, «The Gascon Rolls and the end of English Gascony 1451-1453», Gascon Rolls Project (gasconrolls.org): Bordeaux 30 Haziran 1451'de VII. Charles'a düştü · çift teyit: iki bağımsız kaynak 30 Haziran'da birleşir (okuma: kronoloji_cok_fransa.js maddesi, 14.11.2026) · hassasiyet: GÜN" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P4 — LAB 19 Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 79-105)
 // 19 Kasım 2026 · alt ajan (Sonnet) · yalnız kaynakta OKUNMUŞ ve gün/yıl hassasiyeti teyitli maddeler.
@@ -323,7 +301,6 @@ window.OLAYLAR_LAB19_2S_P3 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P4. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P4 = [
 { kimlik:"m-013495","toprak":true,  t:"1736-09-13",
   k:"kurulus",
   onem:2,
@@ -374,8 +351,7 @@ window.OLAYLAR_LAB19_2S_P4 = [
   ic_not_d:"ayna: data/kronoloji_cok_fransa.js (aynı madde, t 1833-07-28). Yer adı yazımı farklıdır (Mustagānim / Müstegānim); eşleştirme için ikisi de yer alanında.",
   ikiz_cekirdek:"data/kronoloji_cok_fransa.js",
   kaynak:"TDV `musteganim`: «28 Temmuz 1833'te Müstegānim'in Türk beyi İbrâhim … Desmichels'in yanına gitti» · ANOM geo 'Mostaganem' (commissariat civil 30 Mayıs 1841) · hassasiyet: GÜN",
-  hassasiyet:"gun" }
-];
+  hassasiyet:"gun" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P5 — Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 106-131)
 // 19 Kasım 2026 · alt ajan (Sonnet) · EVREN AYNALARI: aynı olay kronoloji_cok_*.js'te zaten vardı
@@ -384,7 +360,6 @@ window.OLAYLAR_LAB19_2S_P4 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P5. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P5 = [
 { kimlik:"m-015280","toprak":true,  t:"1839-05-13",
   k:"isgal",
   tur:"isgal",
@@ -499,7 +474,6 @@ window.OLAYLAR_LAB19_2S_P5 = [
   ikiz_cekirdek:"kronoloji_cok_fransa.js",
   ic_not_d:"ayna: kronoloji_cok_fransa.js (t 1918-10-07). Sûr ve Deyrülkamer: zincir Beyrut'tan devralındı — BEYANLI YAKLAŞIKLIK (yerleşim kaydı 1918-10-08, düzeltme UMIT'te). Trablusşam: TDV yalnız 'Ekim 1918' der, 13 Ekim günü kaynaksızdır; bu maddede gün iddiasına bağlanmadı. Sayda'yı TDV'ye göre ilk İngilizler aldı. OETA West 23 Ekim kuruluşu arama özetinde görüldü, akademik metin açılmadı. Ba'lebek bu maddeye BAĞLANMADI.",
   kaynak:"TDV 'beyrut' — '7 Ekim 1918'de Fransız kuvvetlerinin bölgeyi işgal etmelerine kadar' · TDV 'trablussam' — 'Trablusşam 1918 Ekiminde Fransızlar tarafından işgal edildi' · TDV 'sayda' — 'Ekim 1918 başında İngilizler tarafından işgal edildi' · hassasiyet: GÜN" },
-];
 // =====================================================================
 // OLAYLAR_LAB19_2S_P6 — Değişmez 2s AÇIK borcu (denetim/LAB19-2s-acik-157.txt satır 132-157)
 // 19 Kasım 2026 · alt ajan (Sonnet) · EVREN AYNALARI + YENİ MADDELER: kaynak bu oturumda açılıp okundu;
@@ -509,7 +483,6 @@ window.OLAYLAR_LAB19_2S_P5 = [
 // 132, 133, 147, 148, 149, 151, 152, 154, 155 — bkz. oturum raporu.
 // =====================================================================
 
-window.OLAYLAR_LAB19_2S_P6 = [
 { taraflar: ["estonya", "sovyet-rusya"], kimlik:"m-017533","toprak":true,  t:"1920-02-02",
   k:"antlasma",
   tur:"antlasma",
@@ -546,23 +519,7 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"ayna: devletler.js ispanya-milliyetci künyesi kronoloji listesi (odak_yer Sevilla, Valladolid, Burgos; t 1936-07-18). GEC «el Divuit de Juliol» bu oturumda okundu: «el 18 tingueren lloc els de Canàries, Sevilla —pern de la revolta a Andalusia—, Valladolid i Burgos». Kaynak 'ayaklanma' der; şehrin denetiminin kesinleştiği saat/gün ayrıca verilmez — atlas dönemi (ispanya → ispanya-milliyetci 1936-07-18) ayaklanma gününe bağlanmıştır.",
   kaynak:"Gran Enciclopèdia Catalana, «el Divuit de Juliol» (https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-divuit-de-juliol), 19 Kasım 2026 okundu: «el 18 tingueren lloc els de Canàries, Sevilla —pern de la revolta a Andalusia—, Valladolid i Burgos» · hassasiyet: GÜN" },
 
-{ kimlik:"m-017971","toprak":true,  t:"1936-07-19",
-  k:"siyasi",
-  tur:"toprak-kazanc",
-  onem:3,
-  dunya:3,
-  bolge_onem:2,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["savas","siyaset","konu-askeri"],
-  yer_id:"Mayorka (Palma)",
-  b:"Zaragoza, Pamplona, Oviedo, Salamanca ve Palma'da ayaklanma: şehirler Milliyetçilerin eline geçti",
-  gun:"19 Temmuz 1936",
-  yer:"Zaragoza, Pamplona, Oviedo, Salamanca, Mayorka (Palma)",
-  d:"Askerî ayaklanma 19 Temmuz 1936'da Zaragoza'da, Pamplona'da, Vitoria'da, Oviedo'da, Salamanca'da ve Palma'da (Mayorka) patlak verdi. Gran Enciclopèdia Catalana bu şehirleri 19 Temmuz ayaklanmaları arasında sayar. Mayorka (Palma) bu tarihten itibaren Milliyetçi yönetime geçer.",
-  ikiz_cekirdek:"devletler.js",
-  ic_not_d:"ayna: devletler.js ispanya-milliyetci künyesi kronoloji listesi (t 1936-07-19). GEC «el Divuit de Juliol» bu oturumda okundu: «el 19, els de Saragossa, Pamplona, Vitòria, Oviedo, Salamanca i Palma». Kaynak 'ayaklanma' der; Palma'nın denetiminin kesinleştiği gün ayrıca verilmez (atlas dönemi ayaklanma gününe bağlı). Vitoria kaynakta var, atlas künye listesinde yok — buraya yazılmadı.",
-  kaynak:"Gran Enciclopèdia Catalana, «el Divuit de Juliol» (https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-divuit-de-juliol), 19 Kasım 2026 okundu: «el 19, els de Saragossa, Pamplona, Vitòria, Oviedo, Salamanca i Palma» · hassasiyet: GÜN" },
+{"kimlik":"m-017971","toprak":true,"t":"1936-07-19","k":"siyasi","tur":"toprak-kazanc","onem":3,"dunya":3,"bolge_onem":2,"puan_s":"v2","kapsam":"dis","etiket":["savas","siyaset","konu-askeri"],"yer_id":"Mayorka (Palma)","b":"Zaragoza, Pamplona, Oviedo, Salamanca ve Palma'da ayaklanma: şehirler Milliyetçilerin eline geçti","gun":"19 Temmuz 1936","yer":"Zaragoza, Pamplona, Oviedo, Salamanca, Mayorka (Palma)","d":"Askerî ayaklanma 19 Temmuz 1936'da Zaragoza'da, Pamplona'da, Vitoria'da, Oviedo'da, Salamanca'da ve Palma'da (Mayorka) patlak verdi. Gran Enciclopèdia Catalana bu şehirleri 19 Temmuz ayaklanmaları arasında sayar. Mayorka (Palma) bu tarihten itibaren Milliyetçi yönetime geçer.","ikiz_cekirdek":"devletler.js","ic_not_d":"ayna: devletler.js ispanya-milliyetci künyesi kronoloji listesi (t 1936-07-19). GEC «el Divuit de Juliol» bu oturumda okundu: «el 19, els de Saragossa, Pamplona, Vitòria, Oviedo, Salamanca i Palma». Kaynak 'ayaklanma' der; Palma'nın denetiminin kesinleştiği gün ayrıca verilmez (atlas dönemi ayaklanma gününe bağlı). Vitoria kaynakta var, atlas künye listesinde yok — buraya yazılmadı.","kaynak":"Gran Enciclopèdia Catalana, «el Divuit de Juliol» (https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-divuit-de-juliol), 19 Kasım 2026 okundu: «el 19, els de Saragossa, Pamplona, Vitòria, Oviedo, Salamanca i Palma» · hassasiyet: GÜN","odak_yer":["Mayorka (Palma)","Zaragoza","Pamplona","Oviedo","Salamanca","Teruel","Albarrasin (Albarracín)"],"taraflar":["ispanya-milliyetci","ispanya"]},
 
 { kimlik:"m-018025","toprak":true,  t:"1938-10-10",
   k:"antlasma",
@@ -600,41 +557,9 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"ayna: devletler.js ispanya-milliyetci künyesi kronoloji listesi (t 1939-03-30). GEC «Guerra civil espanyola» bu oturumda okundu: «el 28 entraren a Madrid i el 30 a València»; «Guerra civil iniciada el 18-19 de juliol de 1936 i acabada l'1 d'abril de 1939».",
   kaynak:"Gran Enciclopèdia Catalana, «Guerra civil espanyola» (https://www.enciclopedia.cat/gran-enciclopedia-catalana/guerra-civil-espanyola), 19 Kasım 2026 okundu: «el 28 entraren a Madrid i el 30 a València» · hassasiyet: GÜN" },
 
-{ taraflar: ["sirbistan-nedic", "almanya"], kimlik:"m-018205","toprak":true,  t:"1941-08-29",
-  k:"siyasi",
-  tur:"siyaset",
-  onem:3,
-  dunya:2,
-  bolge_onem:3,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["siyaset","isgal","konu-siyasi"],
-  yer_id:"Belgrad",
-  b:"Alman komutanlığı Nedić başkanlığında Millî Kurtuluş Hükûmeti'ni kurdu",
-  gun:"29 Ağustos 1941",
-  yer:"Belgrad, Belgrad Kalesi (Kalemegdan), Hisarcık",
-  d:"Alman işgalindeki Sırbistan'da 29 Ağustos 1941'de Milan Nedić başkanlığında bir Millî Kurtuluş (Millî Selâmet) Hükûmeti kuruldu. Hükûmet Alman askerî komutanlığına bağlı bir işbirlikçi yönetimdi; Belgrad bu tarihten Nedić Sırbistanı'nın başkenti sayılır.",
-  ikiz_cekirdek:"devletler.js",
-  ic_not_d:"ayna: devletler.js sirbistan-nedic künyesi kronoloji listesi (t 1941-08-29). Belgrad Şehir Arşivi sayfası bu oturumda okundu: 'on August 29, 1941 a National Salvation Government was formed'. Nedić'in adı ve başkanlığı atlasın künye kaydından (archontology.org) alınmıştır; archontology sayfasında yalnız bitiş (6 Ekim 1944) okundu. Belgrad Kalesi ve Hisarcık BEYANLI YAKLAŞIKLIK (ikiz yerleşimler, ülke geneli kırılma).",
-  kaynak:"Belgrad Şehir Arşivi, 'Collaboration Government' (https://stalnapostavka.arhiv-beograda.org/en/chapters/20th-century-century-of-mass-suffering/collaboration-government.html), 19 Kasım 2026 okundu: 'on August 29, 1941 a National Salvation Government was formed' · archontology.org/nations/serbia/00_1941_44_s.php · hassasiyet: GÜN" },
+{"taraflar":["sirbistan-nedic","almanya"],"kimlik":"m-018205","toprak":true,"t":"1941-08-29","k":"siyasi","tur":"siyaset","onem":3,"dunya":2,"bolge_onem":3,"puan_s":"v2","kapsam":"dis","etiket":["siyaset","isgal","konu-siyasi"],"yer_id":"Belgrad","b":"Alman komutanlığı Sırbistan'da Nedić başkanlığında Millî Kurtuluş Hükûmeti'ni kurdu","gun":"29 Ağustos 1941","yer":"Belgrad, Belgrad Kalesi (Kalemegdan), Hisarcık","d":"Alman işgalindeki Sırbistan'da 29 Ağustos 1941'de Milan Nedić başkanlığında bir Millî Kurtuluş (Millî Selâmet) Hükûmeti kuruldu. Hükûmet Alman askerî komutanlığına bağlı bir işbirlikçi yönetimdi; Belgrad bu tarihten Nedić Sırbistanı'nın başkenti sayılır.","ikiz_cekirdek":"devletler.js","ic_not_d":"ayna: devletler.js sirbistan-nedic künyesi kronoloji listesi (t 1941-08-29). Belgrad Şehir Arşivi sayfası bu oturumda okundu: 'on August 29, 1941 a National Salvation Government was formed'. Nedić'in adı ve başkanlığı atlasın künye kaydından (archontology.org) alınmıştır; archontology sayfasında yalnız bitiş (6 Ekim 1944) okundu. Belgrad Kalesi ve Hisarcık BEYANLI YAKLAŞIKLIK (ikiz yerleşimler, ülke geneli kırılma).","kaynak":"Belgrad Şehir Arşivi, 'Collaboration Government' (https://stalnapostavka.arhiv-beograda.org/en/chapters/20th-century-century-of-mass-suffering/collaboration-government.html), 19 Kasım 2026 okundu: 'on August 29, 1941 a National Salvation Government was formed' · archontology.org/nations/serbia/00_1941_44_s.php · hassasiyet: GÜN"},
 
-{ taraflar: ["sirbistan-nedic"], kimlik:"m-018381","toprak":true,  t:"1944-10-06",
-  k:"siyasi",
-  tur:"siyaset",
-  onem:2,
-  dunya:2,
-  bolge_onem:3,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["siyaset","isgal","konu-siyasi"],
-  yer_id:"Belgrad",
-  b:"Nedić Belgrad'dan ayrıldı; işbirlikçi hükûmet fiilen sona erdi",
-  gun:"6 Ekim 1944",
-  yer:"Belgrad",
-  d:"Milan Nedić 6 Ekim 1944'te Belgrad'ı ve Sırbistan topraklarını terk etti; Başbakanlığa atanan Ivan Petković görevi fiilen hiç üstlenmedi. Şehir 20 Ekim 1944'te Partizanlarca kurtarılana kadar Alman askerî denetiminde kaldı.",
-  ikiz_cekirdek:"devletler.js",
-  ic_not_d:"ayna: devletler.js sirbistan-nedic künyesi kronoloji listesi (t 1944-10-06). archontology.org sayfası bu oturumda okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944'; Petković 'apparently never took office'. Atlas yerleşim kaydında Belgrad dönemi sirbistan-nedic→yugoslavya 1944-10-06'da kırılıyor; şehir fiilen 20 Ekim 1944'te geçtiği için bu kırılma 14 gün erkendir (UMIT'e C önerisi: 1944-10-20).",
-  kaynak:"archontology.org, 'Serbia: Government of National Salvation 1941-1944' (https://archontology.org/nations/serbia/00_1941_44_s.php), 19 Kasım 2026 okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944' · hassasiyet: GÜN", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-39) KISMEN, tek kaynak, çift teyit YOK: Ekim 1944 başı (6'sı görülmedi); \"In early October 1944 ... government of general Nedić\"; N. Stambolija, Istorija 20. veka 2022/2, https://istorija20veka.rs/wp-content/uploads/2022/07/2022_2_3_sta_323-344.pdf s.339 dolayı (pdf s.17) [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
+{"taraflar":["sirbistan-nedic"],"kimlik":"m-018381","toprak":true,"t":"1944-10-06","k":"siyasi","tur":"siyaset","onem":2,"dunya":2,"bolge_onem":3,"puan_s":"v2","kapsam":"dis","etiket":["siyaset","isgal","konu-siyasi"],"yer_id":"Belgrad","b":"Nedić Belgrad'dan ayrıldı; Sırbistan'daki işbirlikçi hükûmet fiilen sona erdi","gun":"6 Ekim 1944","yer":"Belgrad","d":"Milan Nedić 6 Ekim 1944'te Belgrad'ı ve Sırbistan topraklarını terk etti; Başbakanlığa atanan Ivan Petković görevi fiilen hiç üstlenmedi. Şehir 20 Ekim 1944'te Partizanlarca kurtarılana kadar Alman askerî denetiminde kaldı.","ikiz_cekirdek":"devletler.js","ic_not_d":"ayna: devletler.js sirbistan-nedic künyesi kronoloji listesi (t 1944-10-06). archontology.org sayfası bu oturumda okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944'; Petković 'apparently never took office'. Atlas yerleşim kaydında Belgrad dönemi sirbistan-nedic→yugoslavya 1944-10-06'da kırılıyor; şehir fiilen 20 Ekim 1944'te geçtiği için bu kırılma 14 gün erkendir (UMIT'e C önerisi: 1944-10-20).","kaynak":"archontology.org, 'Serbia: Government of National Salvation 1941-1944' (https://archontology.org/nations/serbia/00_1941_44_s.php), 19 Kasım 2026 okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944' · hassasiyet: GÜN","ic_not":"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-39) KISMEN, tek kaynak, çift teyit YOK: Ekim 1944 başı (6'sı görülmedi); \"In early October 1944 ... government of general Nedić\"; N. Stambolija, Istorija 20. veka 2022/2, https://istorija20veka.rs/wp-content/uploads/2022/07/2022_2_3_sta_323-344.pdf s.339 dolayı (pdf s.17) [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]"},
 
 { taraflar: ["yugoslavya", "sovyet-rusya", "almanya"], kimlik:"m-018390","toprak":true,  t:"1944-10-20",
   k:"fetih",
@@ -653,25 +578,9 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"Sırp Savunma Bakanlığı sayfası bu oturumda okundu: 'Belgrade was liberated on 20 October 1944'; 'members of the People's Liberation Army of Yugoslavia, supported by the forces of the Red Army'. UMIT yerleşim kırılmasını 1944-10-20'ye çekti (almanya→yugoslavya); 6-20 Ekim d:almanya. İkinci bağımsız akademik kaynak aranmadı.",
   kaynak:"Sırbistan Cumhuriyeti Savunma Bakanlığı, 'Marking the 74th Anniversary of the Liberation of Belgrade in the Second World War' (https://www.mod.gov.rs/eng/13190/obelezavanje-74-godisnjice-od-oslobodjenja-beograda-u-drugom-svetskom-ratu-13190), 19 Kasım 2026 okundu: 'Belgrade was liberated on 20 October 1944' · hassasiyet: GÜN" },
 
-{ taraflar: ["yugoslavya"], kimlik:"m-018469","toprak":true,  t:"1945-05-09",
-  k:"fetih",
-  tur:"toprak-kazanc",
-  onem:2,
-  dunya:2,
-  bolge_onem:2,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["savas","toprak-kazanc","konu-askeri"],
-  yer_id:"Ljubljana",
-  b:"Slovenya Partizanları Ljubljana'yı kurtardı",
-  gun:"9 Mayıs 1945",
-  yer:"Ljubljana",
-  d:"Slovenya Partizan Ordusu'nun 29. Tümeni ve 7. Kolordu birlikleri 9 Mayıs 1945'te Ljubljana'ya girip şehri kurtardı. Alman Adriyatik Kıyı Harekât Bölgesi (OZAK) idaresi böylece sona erdi.",
-  ikiz_cekirdek:"devletler.js",
-  ic_not_d:"ayna: devletler.js ozak künyesi kronoloji listesi (t 1945-05-09). RTV SLO sayfası bu oturumda okundu: 29. tümen ve 7. kolordu birlikleri Ljubljana'ya girip şehri kurtardı. RTV SLO bir yayın kuruluşudur, akademik kaynak değildir; ikinci akademik kaynak (Hrvatska enciklopedija «Ljubljana») okunmadı. OZAK'ın bitiş günü bu sayfadan değil künye kaydındandır (kesin gün bulunamadı beyanı sürüyor).",
-  kaynak:"RTV SLO, '9. maj 1945 – Ljubljana svobodna in v cvetju' (https://www.rtvslo.si/slovenija/9-maj-1945-ljubljana-svobodna-in-v-cvetju/99883), 19 Kasım 2026 okundu: '29. divizije in 7. korpusa slovenske partizanske vojske … osvobodile mesto' · hassasiyet: GÜN" },
+{"taraflar":["yugoslavya"],"kimlik":"m-018469","toprak":true,"t":"1945-05-09","k":"fetih","tur":"toprak-kazanc","onem":2,"dunya":2,"bolge_onem":2,"puan_s":"v2","kapsam":"dis","etiket":["savas","toprak-kazanc","konu-askeri"],"yer_id":"Ljubljana","b":"Slovenya Partizanları Ljubljana'yı kurtardı: Adriyatik Kıyı Harekât Bölgesi sona erdi","gun":"9 Mayıs 1945","yer":"Ljubljana","d":"Slovenya Partizan Ordusu'nun 29. Tümeni ve 7. Kolordu birlikleri 9 Mayıs 1945'te Ljubljana'ya girip şehri kurtardı. Alman Adriyatik Kıyı Harekât Bölgesi (OZAK) idaresi böylece sona erdi.","ikiz_cekirdek":"devletler.js","ic_not_d":"ayna: devletler.js ozak künyesi kronoloji listesi (t 1945-05-09). RTV SLO sayfası bu oturumda okundu: 29. tümen ve 7. kolordu birlikleri Ljubljana'ya girip şehri kurtardı. RTV SLO bir yayın kuruluşudur, akademik kaynak değildir; ikinci akademik kaynak (Hrvatska enciklopedija «Ljubljana») okunmadı. OZAK'ın bitiş günü bu sayfadan değil künye kaydındandır (kesin gün bulunamadı beyanı sürüyor).","kaynak":"RTV SLO, '9. maj 1945 – Ljubljana svobodna in v cvetju' (https://www.rtvslo.si/slovenija/9-maj-1945-ljubljana-svobodna-in-v-cvetju/99883), 19 Kasım 2026 okundu: '29. divizije in 7. korpusa slovenske partizanske vojske … osvobodile mesto' · hassasiyet: GÜN"},
 
-{ taraflar: ["idrisi-asir", "aiz"], kimlik:"m-017439","toprak":true,  t:"1919-02-01",
+{ taraflar: ["idrisi-asir", "aiz"], kimlik:"m-017439","toprak":false,  t:"1919-02-01",
   kesinlik:"ay",
   k:"siyaset",
   tur:"siyaset",
@@ -682,14 +591,15 @@ window.OLAYLAR_LAB19_2S_P6 = [
   kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],
   yer_id:"Ebha (Asir)",
-  b:"Asîr'de Osmanlı'nın çekilmesinden sonra Âiz hâkimiyetinin yerini Muhammed b. Ali el-İdrîsî aldı",
+  b:"Asîr'de Osmanlı'nın çekilmesinden sonra otorite boşluğu: dağlık kesimde Âiz ailesi, kıyıda Muhammed b. Ali el-İdrîsî",
   ic_not_ham_gun:"Şubat 1919 (ay hassasiyeti; geçiş günü kaynakta yok)", gun:"Şubat 1919 (günü bilinmiyor)",
   yer:"Ebhâ (Asîr)",
-  d:"Osmanlı kuvvetleri Asîr'den Ekim 1918 ile Şubat 1919 arasında çekilince bölgede bir otorite boşluğu doğdu; önce eski Âiz ailesi hâkimiyeti ele geçirdiyse de hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu.",
+  d:"Osmanlı kuvvetleri Asîr'den Ekim 1918 ile Şubat 1919 arasında çekilince bölgede bir otorite boşluğu doğdu. Dağlık kesimde eski Âiz ailesi hâkimiyeti ele geçirdi; kıyıdaki Muhammed b. Ali el-İdrîsî ile çekişmesi 1920'deki Suûdî seferine yol açtı.",
   ic_not_d:"LAB19 (UMIT'in Ebha yerleşim kırılması 1919-02-01 için): TDV 'Ebhâ' maddesi geçişi yalnız aralık olarak verir (Ekim 1918-Şubat 1919); geçiş günü kaynakta yoktur, aralığın sonu (Şubat 1919, ayın ilk günü) alınmıştır, ay hassasiyeti. İkinci akademik kaynak okunmadı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Önce eski Âiz ailesi hâkimiyeti ele geçirdiyse de hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu»; Osmanlı çekilişi Ekim 1918-Şubat 1919 · hassasiyet: AY" },
+  ic_not_1230:"ÇELİŞKİ (CELISKI-DEFTERI): TDV Ebhâ İdrîsî'nin bölgeye hemen hâkim olduğunu yazar; Philby ve Survey 1925 Âiz ailesinin 1920'ye dek iç kesimde kaldığını yazar. Harita ikincisini izler · gezi-arap4 30.12.2026",
+  kaynak:"Philby, Arabia (Londra, 1930), s. 276; Toynbee, Survey of International Affairs 1925, c. I, s. 288 (OKUNDU) · önceki: TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Önce eski Âiz ailesi hâkimiyeti ele geçirdiyse de hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu»; Osmanlı çekilişi Ekim 1918-Şubat 1919 · hassasiyet: AY" },
 
-{ taraflar: ["suud-ucuncu", "idrisi-asir"], kimlik:"m-017681","toprak":true,  t:"1922-01-01",
+{ taraflar: ["suud-ucuncu", "aiz"], kimlik:"m-017681","toprak":true,  t:"1920-06-21",
   kesinlik:"yil",
   k:"fetih",
   tur:"toprak-kazanc",
@@ -700,12 +610,13 @@ window.OLAYLAR_LAB19_2S_P6 = [
   kapsam:"dis",
   etiket:["toprak-kazanc","konu-siyasi"],
   yer_id:"Ebha (Asir)",
-  b:"Suûdîler Asîr'de Ebhâ'da hâkimiyetlerini ilân etti: İdrîsî hâkimiyeti sona erdi",
-  ic_not_ham_gun:"1922 [yalnız yıl teyitli; gün teyitsiz]", gun:"1922 (yalnız yıl biliniyor)",
+  b:"Suûdîler Ebhâ'yı ve dağlık Asîr'i aldı: Âiz ailesinin hâkimiyeti sona erdi",
+  ic_not_ham_gun:"1922 [yalnız yıl teyitli; gün teyitsiz]", gun:"1920 yazı (günü bilinmiyor)",
   yer:"Ebhâ (Asîr)",
-  d:"Suûdî emîri Abdülazîz, oğlu Faysal'ı Asîr bölgesine göndererek Ebhâ üzerinde hâkimiyetini ilân etti; Muhammed b. Ali el-İdrîsî'nin Asîr'deki hâkimiyeti böylece sona erdi.",
+  d:"Osmanlı'nın çekilmesinden sonra Asîr'in dağlık kesimini yöneten Âiz ailesi, İdrîsî ile çekişmesinde İbn Suûd'a başvurmuştu. İbn Suûd'un oğlu Faysal 1920 yazında bir seferle Ebhâ'yı ve çevresini Necid'e kattı; kıyıdaki İdrîsî emirliği yerinde kaldı.",
   ic_not_d:"LAB19 (UMIT'in Ebha yerleşim kırılması 1922-01-01 için): TDV yalnız yıl verir (1922), 1 Ocak yıl-temsili uçtur. Asîr'in kesin Suûdî ilhakı 1934 Taif Antlaşması'ndadır; bu madde Ebhâ'da hâkimiyet ilânını anlatır. İkinci akademik kaynak okunmadı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Suûdîler'in emîri Abdülazîz, oğlu Faysal'ı bölgeye göndererek hâkimiyetini ilân etti (1922)» · hassasiyet: YIL" },
+  ic_not_1230:"gün 1922-01-01 → 1920-06-21 (yalnız 'yaz 1920'; gün temsilî). TDV Ebhâ 1922 verir (CELISKI-DEFTERI) · gezi-arap4 30.12.2026",
+  kaynak:"Philby, Arabia (Londra, 1930), s. 276; Toynbee, Survey of International Affairs 1925, c. I, s. 288 (OKUNDU) · önceki: TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Suûdîler'in emîri Abdülazîz, oğlu Faysal'ı bölgeye göndererek hâkimiyetini ilân etti (1922)» · hassasiyet: YIL" },
 
 { taraflar: ["eyyubi"], kimlik:"m-007066","toprak":true,  t:"1244-07-11",
   kesinlik:"gun",
@@ -797,23 +708,7 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"LAB19 (19 Kasım 2026): TDV 'Şerîf Hüseyin' (Azmi Özcan, c. 38, s. 585-586) «16 Haziran’da Cidde, 17 Eylül’de Tâif düştü» cümlesinde yıl yazmaz, önceki cümledeki «Haziran 1916’da Mekke’de isyanı başlattı» bağlamından 1916 alınmıştır; TDV 'Cidde' (Mustafa L. Bilge) ele geçirme gününü vermez. Râbiğ için ayrı kaynak bulunamadı (atlas yerleşim kaydı Cidde gününü Râbiğ'e uygulamış, bkz. 2s belirsiz listesi). 20 Kasım 2026 EK: 16 Haziran CİDDE günüdür, Râbiğ'in değil — George Antonius, The Arab Awakening (1938) s.199: Cidde garnizonu «surrendered on the 16th of June» (EMRELİC arşiv turu; bu oturumda ayrıca okunmadı). Râbiğ'in kendi günü bulunamadı (ikincil kaynaklar 'Temmuz sonu'); Râbiğ yerleşim kırılması ay hassasiyetine (Temmuz 1916) alınır.",
   kaynak:"TDV İslâm Ansiklopedisi, «Şerîf Hüseyin» (https://islamansiklopedisi.org.tr/serif-huseyin; 19.11.2026 okundu): «16 Haziran’da Cidde, 17 Eylül’de Tâif düştü.» · hassasiyet: GÜN" },
 
-{ taraflar: ["hicaz-kralligi", "osmanli"], kimlik:"m-017164","toprak":true,  t:"1916-09-17",
-  kesinlik:"gun",
-  k:"isyan",
-  tur:"toprak-kayip",
-  onem:3,
-  dunya:2,
-  bolge_onem:4,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["toprak-kayip","isyan","konu-askeri"],
-  yer_id:"Tâif",
-  b:"Tâif Şerif Hüseyin'in eline geçti",
-  gun:"17 Eylül 1916",
-  yer:"Tâif",
-  d:"I. Dünya Savaşı sırasında Osmanlı yönetimine karşı ayaklanan Şerîf Hüseyin'in kuvvetleri 17 Eylül 1916'da Tâif'i ele geçirdi; şehir, Osmanlıların 30 Ekim 1918'de Hicaz'dan çekilmesine kadar Hâşimî idaresinde kaldı.",
-  ic_not_d:"LAB19 (19 Kasım 2026): TDV 'Tâif' (M. S. Küçükaşcı, c. 39, s. 443-447) «Şerîf Hüseyin’in eline geçti (17 Eylül 1916)»; TDV 'Şerîf Hüseyin' «17 Eylül’de Tâif düştü». 23 Eylül hiçbir TDV sayfasında yoktur (ikincil kaynaklardaki 22/23 Eylül günleri TDV'ye aykırıdır, TDV esas). TDV 'Tâif'te 30 Ekim 1918 Osmanlıların Hicaz'dan çekilişidir, Tâif'in ele geçiriliş günü değildir.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Tâif» (https://islamansiklopedisi.org.tr/taif; 19.11.2026 okundu): «Şerîf Hüseyin’in eline geçti (17 Eylül 1916)» · TDV «Şerîf Hüseyin» (https://islamansiklopedisi.org.tr/serif-huseyin): «16 Haziran’da Cidde, 17 Eylül’de Tâif düştü.» · hassasiyet: GÜN" },
+{"taraflar":["hicaz-kralligi","osmanli"],"kimlik":"m-017164","toprak":true,"t":"1916-09-22","kesinlik":"gun","k":"isyan","tur":"toprak-kayip","onem":3,"dunya":2,"bolge_onem":4,"puan_s":"v2","kapsam":"dis","etiket":["toprak-kayip","isyan","konu-askeri"],"yer_id":"Tâif","b":"Tâif Şerif Hüseyin'in eline geçti","gun":"22 Eylül 1916","yer":"Tâif","d":"Osmanlı yönetimine karşı ayaklanan Şerîf Hüseyin’in kuvvetleri haziran ayında Tâif’i kuşattı. Hicaz valisi Galip Paşa şehri 22 Eylül 1916’da teslim etti; Tâif Hâşimî idaresine geçti.","ic_not_d":"TDV «Tâif» ve «Şerîf Hüseyin» 17 Eylül 1916 der. Üç hakemli makale 22 Eylül’de birleşir; A. P. Wavell (The Palestine Campaigns) günsüz «third week in September» yazar. 22 Eylül seçildi. Rumî-Mîlâdî farkı (13 gün) iki gün arasındaki farkı açıklamaz. m-017163 aynı olaydı, buraya katıldı. · SUPHELI3-3012","kaynak":"U. Akcakaya - E. Aydoğan, «Hatıralar Işığında Şerif Hüseyin İsyanı ve Hicaz Cephesi», Atatürk Araştırma Merkezi Dergisi (2022), PDF s. 20: «Galip Paşa ise 22 Eylül 1916’da şehri teslim etmiştir» · M. Bostancı, Akademik Bakış 7/14 (2014), PDF s. 10: «22 Eylül’de de Taif’e girdiler» · E. J. Erickson, British Journal for Military History, «Wasp or Mosquito? The Arab Revolt in Turkish Military History», PDF s. 9: «falling on 22 September 1916» (üçü de 30.12.2026 okundu) · TDV «Tâif» ve «Şerîf Hüseyin» (19.11.2026 okundu; 17 Eylül)","odak_yer":["Tâif"]},
 
 { taraflar: ["cezayir-fransiz", "abdulkadir"], kimlik:"m-015339","toprak":true,  t:"1841-05-30",
   kesinlik:"gun",
@@ -830,9 +725,9 @@ window.OLAYLAR_LAB19_2S_P6 = [
   gun:"30 Mayıs 1841",
   yer:"Muaskar (Mascara)",
   kisiler:"Bugeaud, Abdülkādir",
-  d:"Mareşal Bugeaud komutasındaki Fransız ordusu 1841 seferinde Takdemt'in ardından 30 Mayıs'ta Muaskar'a girdi; Abdülkādir şehri ciddi biçimde savunmaya çalışmadı.",
+  d:"Mareşal Bugeaud komutasındaki Fransız ordusu 1841 seferinde Takdemt'in ardından 30 Mayıs'ta Muaskar'a girdi; Abdülkādir şehri ciddi biçimde savunmaya çalışmadı. Darphanesi, barut imalâthanesi ve tahıl ambarlarıyla Muaskar, Emîr'in devletinin gerçek başkentiydi; Abdülkādir bundan sonra sabit bir merkez tutmaktan vazgeçip ordusunu 'smala' denen göçer kampa çevirdi.",
   ic_not_d:"LAB19 (19 Kasım 2026): gün Rousset'nin neşrinde açık («L'armée y arriva le 30 mai»); sayfada yıl yazmaz, 1841 bölüm bağlamından (Bugeaud'nun 1841 seferi, Takdemt'ten sonra) alınmıştır. TDV'de 'Muaskar' maddesi yok. Archive.org tam metni ajan okudu, sayfa görüntüsü ayrıca teyit edilmedi; ikinci bağımsız akademik kaynak aranmadı, 'çift teyit' yazılmaz. Atlas yerleşim kırılması aynı günde (Muaskar abdulkadir→fransa-cumhuriyet 1841-05-30).",
-  kaynak:"Camille Rousset, La Conquête de l'Algérie 1841-1857, t. I, Paris, Plon, 1889, s. 35 (archive.org/stream/laconqutedelal01rous/laconqutedelal01rous_djvu.txt): «Il ne tenta pas plus sérieusement de défendre Mascara qu'il n'avait défendu Takdemt. L'armée y arriva le 30 mai.» · hassasiyet: GÜN" },
+  kaynak:"Camille Rousset, La Conquête de l'Algérie 1841-1857, t. I, Paris, Plon, 1889, s. 35 (archive.org/stream/laconqutedelal01rous/laconqutedelal01rous_djvu.txt): «Il ne tenta pas plus sérieusement de défendre Mascara qu'il n'avait défendu Takdemt. L'armée y arriva le 30 mai.» · hassasiyet: GÜN · Başkent anlatısı: TDV «Cezayir» (kaldırılan yıllık kopya m-015329'dan)" },
 
 { taraflar: ["magrave-fas"], kimlik:"m-004434","toprak":true,  t:"1037-01-01",
   kesinlik:"yil",
@@ -889,27 +784,10 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"LAB19 (19 Kasım 2026): DOLAYLI TANIK, BEYANLI YAKLAŞIKLIK: Vladimir Šumanović (ČSP 50/1, 2018, s. 143-161, DOI 10.22586/csp.v50i1.38) Mostar'ın alınmasını doğrudan 'şu gün' diye yazmaz: «Nakon zauzimanja Mostara, odnosno nakon 14. veljače likvidirano je sedam mostarskih franjevaca» (s. 145) ve «Zauzimanjem Drežnice 16. veljače 1945. završena je Mostarska operacija» (s. 143); 14 Şubat alt sınırdır. Blagay Mostar'ın hemen güneydoğusunda olup abi merkez Mostar'a bağlıdır (BEYANLI YAKLAŞIKLIK; Blagay'a özgü cümle yok). Hrvatska enciklopedija 'Mostar' maddesi kurtuluşu 1944 diye yazıyormuş (yıl çelişkisi, UMIT ic_not'unda): bu madde Šumanović'e dayanır. Atlasın NDH-çöktü 1945-05-06 maddesi Mostar'dan ayrılmıştır.",
   kaynak:"Vladimir Šumanović, «Pitanje autentičnosti izvješća 8. dalmatinskog korpusa Generalštabu Jugoslavenske armije od 25. veljače 1945. o Mostarskoj operaciji», Časopis za suvremenu povijest 50/1 (2018), s. 143-161, DOI 10.22586/csp.v50i1.38, https://hrcak.srce.hr/file/295135: «Nakon zauzimanja Mostara, odnosno nakon 14. veljače» · «Zauzimanjem Drežnice 16. veljače 1945. završena je Mostarska operacija» · hassasiyet: GÜN (dolaylı)" },
 
-{ taraflar: ["umman", "portekiz"], kimlik:"m-012532","toprak":true,  t:"1650-01-01",
-  kesinlik:"yil",
-  k:"fetih",
-  tur:"toprak-kayip",
-  onem:2,
-  dunya:1,
-  bolge_onem:3,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Maskat",
-  b:"Ya'rubîler Maskat'ı Portekizliler'den geri aldı",
-  ic_not_ham_gun:"1650 [yalnız yıl teyitli; gün teyitsiz]", gun:"1650 (yalnız yıl biliniyor)",
-  yer:"Maskat",
-  kisiler:"Nâsır b. Mürşid",
-  d:"Umman'ın Ya'rubî hânedanı lideri Nâsır b. Mürşid 1650'de Maskat'ı Portekizliler'den geri aldı; Portekiz'in 1507'den beri tuttuğu bu Umman limanı Ya'rubîler'e geçti.",
-  ic_not_d:"LAB19 (19 Kasım 2026): TDV «Basra Körfezi» (Mustafa L. Bilge, c.5, s.114-117; gövdeden okundu) «Ya‘rubîler’in lideri Nâsır b. Mürşid de 1643’te Suhâr’ı ve 1650’de Maskat’ı Portekizliler’den geri aldı.» der; TDV «Uman» (Bilge, c.42, s.140-144) aynı olayı «(1029/1620)» ile yazar: TDV iç çelişkisi, 1650 esas alındı (TDV Basra Körfezi açık yıl). Gün hiçbir TDV maddesinde yok; atlasın eski 26 Ocak 1650 günü kaynaksızdı, yıl-temsili 1650-01-01 yazıldı. Ya'rubîler için TDV'de ayrı madde yok.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Basra Körfezi» (https://islamansiklopedisi.org.tr/basra-korfezi; 19.11.2026 okundu): «Ya‘rubîler’in lideri Nâsır b. Mürşid de 1643’te Suhâr’ı ve 1650’de Maskat’ı Portekizliler’den geri aldı.» · hassasiyet: YIL" },
+{"taraflar":["umman","portekiz"],"kimlik":"m-012532","toprak":true,"t":"1650-01-23","kesinlik":"gun","k":"fetih","tur":"toprak-kayip","onem":4,"dunya":2,"bolge_onem":3,"puan_s":"v2","kapsam":"dis","etiket":["toprak-kayip","konu-askeri"],"yer_id":"Maskat","b":"Ya'rubîler Maskat'ı Portekizliler'den geri aldı","gun":"23 Ocak 1650","yer":"Maskat","kisiler":"Sultân b. Seyf","d":"Umman’ın Ya’rubî imamı Sultân b. Seyf 1649 sonunda Maskat’ı kuşattı. Küçük bir Arap birliği gece kente girdi. Kale 23 Ocak 1650’de, Portekizlilerin son mevzii olan ticaret evi 26 Ocak’ta teslim oldu. Portekiz’in 1507’den beri tuttuğu liman Ya’rubîler’e geçti.","ic_not_d":"FETHEDEN: TDV «Basra Körfezi» Nâsır b. Mürşid der; Miles (s. 203 ve 210) ile Badger onun 1649’da öldüğünü, Maskat’ı halefi Sultân b. Seyf’in aldığını yazar. Birbirinden ayrı iki eser TDV’ye karşı birleştiği için Sultân b. Seyf seçildi. GÜN: Miles kalenin teslimini 28 Ocak’a koyar, Lorimer 23 Ocak’a (ticaret evi 26 Ocak); Lorimer iki aşamayı ayrı ayrı günlediği için seçildi. Badger yılı 1651-52 tahmin eder, seçilmedi. m-012534 ve m-012535 aynı olaydı, buraya katıldı. · SUPHELI3-3012","kaynak":"Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 402: kale 23 Ocak 1650’de, ticaret evi (factory) üç gün sonra teslim oldu (OKUNDU) · S. B. Miles, The Countries and Tribes of the Persian Gulf I (1919), s. 210-211 (OKUNDU): imam seçilen «Sultan bin Saif bin Malik» 1649 sonunda son sefere çıktı; garnizon komutanı kalede teslim oldu · G. P. Badger, History of the Imâms and Seyyids of ’Omân (1871), giriş s. xxvi (OKUNDU): Nâsır b. Mürşid 1649’da öldü, Maskat’ı yerine geçen Sultân b. Seyf aldı · yıl: TDV «Basra Körfezi» (19.11.2026 okundu)","odak_yer":["Maskat"]},
 
-{ taraflar: ["umman", "portekiz"], kimlik:"m-012436","toprak":true,  t:"1643-01-01",
-  kesinlik:"yil",
+{ taraflar: ["umman", "portekiz"], kimlik:"m-012436","toprak":true,  t:"1643-11-07",
+  kesinlik:"gun",
   k:"fetih",
   tur:"toprak-kayip",
   onem:2,
@@ -920,12 +798,12 @@ window.OLAYLAR_LAB19_2S_P6 = [
   etiket:["toprak-kayip","konu-askeri"],
   yer_id:"Suhâr",
   b:"Ya'rubîler Suhâr'ı Portekizliler'den geri aldı",
-  ic_not_ham_gun:"1643 [yalnız yıl teyitli; gün teyitsiz]", gun:"1643 (yalnız yıl biliniyor)",
+  ic_not_ham_gun:"1643 [yalnız yıl teyitli; gün teyitsiz]", gun:"7 Kasım 1643",
   yer:"Suhâr (Sohar)",
   kisiler:"Nâsır b. Mürşid",
-  d:"Umman'ın Ya'rubî hânedanı lideri Nâsır b. Mürşid 1643'te Suhâr'ı Portekizliler'den geri aldı.",
+  d:"Umman'ın Ya'rubî hânedanı lideri Nâsır b. Mürşid 7 Kasım 1643'te Suhâr'ı Portekizliler'den aldı. Garnizonun bir bölümü öldürüldü, kalanı esir düştü.",
   ic_not_d:"LAB19 (19 Kasım 2026): TDV «Basra Körfezi» (Mustafa L. Bilge, c.5, s.114-117): «1643’te Suhâr’ı». TDV «Uman» Suhâr'ın alınış tarihini vermez. Gün TDV'de yok. Sûr için TDV'de yıl bulunamadı (atlas yerleşim kaydı beyanlı kaldı).",
-  kaynak:"TDV İslâm Ansiklopedisi, «Basra Körfezi» (https://islamansiklopedisi.org.tr/basra-korfezi; 19.11.2026 okundu): «Ya‘rubîler’in lideri Nâsır b. Mürşid de 1643’te Suhâr’ı ve 1650’de Maskat’ı Portekizliler’den geri aldı.» · hassasiyet: YIL" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Basra Körfezi» (https://islamansiklopedisi.org.tr/basra-korfezi; 19.11.2026 okundu): «Ya‘rubîler’in lideri Nâsır b. Mürşid de 1643’te Suhâr’ı ve 1650’de Maskat’ı Portekizliler’den geri aldı.» · hassasiyet: YIL · gün: Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 401: Suhâr 7 Kasım 1643'te Araplarca alındı (OKUNDU) · gezi-arap4 30.12.2026" },
 
 { taraflar: ["yunanistan", "osmanli"], kimlik:"m-015055","toprak":true,  t:"1829-05-14",
   kesinlik:"gun",
@@ -981,3 +859,4 @@ window.OLAYLAR_LAB19_2S_P6 = [
   ic_not_d:"LAB19 (19 Kasım 2026): Moberly, The Campaign in Mesopotamia, vol. IV (HMSO 1927), s. 321: «Early that day General Lewin's column occupied Altun Kopri without opposition» (bağlam: 31 Ekim 1918; Mondros mütarekesi 31 Ekim öğle yürürlüğe girdi). Atlasın eski 30 Ekim günü kaynaksızdı (Kerkük zincirinden devralma). Babū ve Cumai Moberly'de adıyla yok, bu iki yerin günü beyanlı kaldı.",
   kaynak:"F. J. Moberly, The Campaign in Mesopotamia 1914-1918, vol. IV (London: HMSO, 1927), s. 321 (https://archive.org/details/in.ernet.dli.2015.210669): «Early that day General Lewin's column occupied Altun Kopri without opposition.» · hassasiyet: GÜN" },
 ];
+// P2-P6 dizileri P1 ile tek dizide birlestirildi (MADDESIZ-3012): denetle.py dosya basina yalniz ILK pencereyi okuyordu.

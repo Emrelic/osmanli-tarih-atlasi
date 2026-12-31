@@ -37,13 +37,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `karaferye` — AYNEN: \"Diğer Yunan kaynakları ise şehrin Türkler tarafından alınmasının 8 Mayıs 1387'de olduğunu yazar.\" · hassasiyet: GÜN · NOT: TDV aynı maddede ÇELİŞKİLİ iki tarih daha verir (Meteora yazmasına göre 1385-86; Aya Yorgi kitâbesine göre 9 Nisan 1433) ve bunları kendisi 'zihin karıştıran' diye niteler — atlas verisi 8 Mayıs 1387'yi taşıdığı için o gün alındı" },
 
 // ── 1552 · Lugoş ─────────────────────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-011223","toprak":true,  t:"1552-08-01", k:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Lugos (Lugoj)",
-  b:"Lugoş (Lugoj) ve Karánşebeş kalelerinin fethi — Temeşvar seferinin devamı",
-  gun:"Ağustos 1552", yer:"Lugos (Lugoj), Karánşebeş (Caransebeş), Banat",
-  kisiler:"Kara Ahmed Paşa", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Temeşvar kalesi üç haftalık direnişten sonra 26 Temmuz 1552'de teslim oldu. Ağustosta Lugoş ve Karánşebeş kaleleri de alındı; Mureş vadisi boyunca on beş kale ele geçirildi ve merkezi Temeşvar olan yeni bir beylerbeyilik kuruldu.",
-  kaynak:"TDV `timisvar` (`temesvar` yönlendirme gövdesi döndürür) — AYNEN: \"Üç haftalık direnişten sonra 4 Şâban 959'da (26 Temmuz 1552) kale garnizonu teslim oldu.\" ve \"Ağustosta Lugoş (Lugoj) ve Karánşebeş (Caransebeş) kaleleri fethedildi. Mureş vadisi boyunca on beş kale ele geçirildi.\" · hassasiyet: AY (Ağustos 1552)",
-  ic_not_d:"Atlas kırılması 1552-08-06'da duruyor; TDV yalnız 'Ağustosta' der, gün vermez. Tarih kaynağın hassasiyetinde (ay) yazıldı, kırılmanın gününe ÇEKİLMEDİ — fark 5 gün, pencere içinde." },
+{"taraflar":["osmanli"],"kimlik":"m-011223","toprak":true,"t":"1552-08-06","k":"fetih","onem":2,"dunya":2,"kapsam":"ic","yer_id":"Lugos (Lugoj)","b":"Lugoş (Lugoj) ve Karánşebeş kalelerinin fethi — Temeşvar seferinin devamı","gun":"6 Ağustos 1552 (TDV: Ağustos)","yer":"Lugos (Lugoj), Karánşebeş (Caransebeş), Banat","kisiler":"Kara Ahmed Paşa","etiket":["askeri","toprak-kazanc","konu-askeri"],"d":"Temeşvar kalesi üç haftalık direnişten sonra 26 Temmuz 1552'de teslim oldu. Ağustosta Lugoş ve Karánşebeş kaleleri de alındı; Mureş vadisi boyunca on beş kale ele geçirildi ve merkezi Temeşvar olan yeni bir beylerbeyilik kuruldu.","kaynak":"TDV `timisvar` (`temesvar` yönlendirme gövdesi döndürür) — AYNEN: \"Üç haftalık direnişten sonra 4 Şâban 959'da (26 Temmuz 1552) kale garnizonu teslim oldu.\" ve \"Ağustosta Lugoş (Lugoj) ve Karánşebeş (Caransebeş) kaleleri fethedildi. Mureş vadisi boyunca on beş kale ele geçirildi.\" · hassasiyet: AY (Ağustos 1552)","ic_not_d":"Atlas kırılması 1552-08-06'da duruyor; TDV yalnız 'Ağustosta' der, gün vermez. Tarih kaynağın hassasiyetinde (ay) yazıldı, kırılmanın gününe ÇEKİLMEDİ — fark 5 gün, pencere içinde.","ic_not":"t ay başından 6 Ağustos'a: Lugos ve Karánsebes kayıtlarının günü (Bánlaky 13. cilt, depodaki okuma); TDV yalnız «Ağustosta» der · GEZI-OSMANLI3-3012"},
 
 /* ═══════════════════════════════════════════════════════════════════
    🔴 BEŞ MADDE YAZILDI VE GERİ ÇEKİLDİ (20 Eylül 2026, aynı oturum)
@@ -117,7 +111,7 @@ window.OLAYLAR_2S0920 = [
 
 // ── 1913 · Bükreş ────────────────────────────────────────────────────
 { kimlik:"m-016926","toprak":true,  tur:"antlasma", bolge:4, t:"1913-08-10", k:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Kavala",
-  b:"Bükreş Antlaşması — Batı Trakya ve Kavala havzası Bulgaristan'dan Yunanistan'a geçti",
+  b:"Bükreş Antlaşması — Kavala, Drama ve Serez havzası Bulgaristan'dan Yunanistan'a geçti",
   gun:"10 Ağustos 1913", yer:"Kavala, Drama, Serez, Praviște (Eleftheroupoli), Makedonya",
   kisiler:"Bulgaristan, Sırbistan, Yunanistan ve Karadağ murahhasları",
   etiket:["antlasma","toprak-kaybi","konu-siyasi"],
@@ -164,12 +158,12 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `azerbaycan` — AYNEN: \"28 Mayıs 1918'de Azerbaycan Demokratik Cumhuriyeti ilân edildi\" · hassasiyet: GÜN · Revan/Ermenistan kolu için TDV kaynağı BULUNAMADI: `ermenistan` slug'ı ÖLÜ (302) ve `gurcistan` maddesi Ermenistan ile Azerbaycan'ın ilân tarihlerini vermiyor. Aynı gün ilânı metinde yazıldı, TDV'ye DAYANDIRILMADI · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Azerbaycan' (islamansiklopedisi.org.tr/azerbaycan)" },
 
 // ── 1918 · Halep ─────────────────────────────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-017354","toprak":true,  tur:"isgal", t:"1918-10-27", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Halep",
+{ taraflar: ["osmanli"], kimlik:"m-017354","toprak":true,  tur:"isgal", t:"1918-10-26", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Halep",
   b:"Halep'in Arap ve İngiliz kuvvetlerince işgali",
-  gun:"27 Ekim 1918", yer:"Halep", kisiler:"Arap kuvvetleri, İngiliz ordusu",
+  gun:"26 Ekim 1918", yer:"Halep", kisiler:"Arap kuvvetleri, İngiliz ordusu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
-  d:"Filistin cephesinin çökmesinin ardından kuzeye ilerleyen kuvvetler Halep'e girdi; şehir önce Arap, ardından İngiliz birliklerinin eline geçti. Mondros Mütarekesi'nden üç gün önce gerçekleşen bu işgal, Osmanlı Devleti'nin Suriye'deki dört asırlık idaresini fiilen bitirdi.",
-  kaynak:"TDV `halep` — AYNEN: \"şehir önce Arap kuvvetleri, ardından da İngilizler tarafından işgal edildi (27 Ekim 1918)\" · hassasiyet: GÜN" },
+  d:"Filistin cephesinin çökmesinin ardından kuzeye ilerleyen kuvvetler Halep'e girdi; şehir önce Arap, ardından İngiliz birliklerinin eline geçti. Mondros Mütarekesi'nden dört gün önce gerçekleşen bu işgal, Osmanlı Devleti'nin Suriye'deki dört asırlık idaresini fiilen bitirdi.",
+  kaynak:"TDV `halep` — AYNEN: \"şehir önce Arap kuvvetleri, ardından da İngilizler tarafından işgal edildi (27 Ekim 1918)\" · hassasiyet: GÜN · Allenby raporu 31.10.1918, London Gazette 31087 (30.12.1918), s. 15190: Arap müfrezesi 25-26 Ekim gecesi şehre girdi, 26 Ekim sabahı süvari şehri dolandı · gün rapordan, TDV 27 Ekim der (birleşik tur 6)" },
 
 // ── 1920 · Bakü ──────────────────────────────────────────────────────
 { kimlik:"m-017551","toprak":true,  tur:"isgal", bolge:4, ic_not_bolge:"KRON-DUNYA-BOLGE-1109: 3→4 — doğrudan komşunun yıkılışı (ölçüt 4); Ankara-Moskova kara bağlantısını açtı.", t:"1920-04-27", k:"isgal", onem:3, dunya:3, kapsam:"dis", yer_id:"Bakü",
@@ -208,9 +202,9 @@ window.OLAYLAR_2S0920 = [
   kaynak:"HLB (Historisches Lexikon Bayerns), Immler, 'Wittelsbachische Primogeniturordnung (1506)', https://www.historisches-lexikon-bayerns.de/Lexikon/Wittelsbachische_Primogeniturordnung_(1506) · Bayerisches Hauptstaatsarchiv, Bayerische Landschaft Urkunden 1506 VII 8", duygu:["📜"] },
 { taraflar: ["tahiri"], kimlik:"m-010659","toprak":true,  bolge:4, t:"1517-04-15", k:"kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Taiz",
   etiket:["siyaset","konu-siyasi","konu-askeri","toprak-kayip"],
-  b:"II. Âmir San'a yakınında öldürüldü — Tâhirî Hânedanı'nın sonu",
+  b:"II. Âmir San'a yakınında öldürüldü — Tâhirî Devleti çöktü, Aden kolu sürdü",
   gun:"15 Nisan 1517 (23 Rebîülevvel 923)", yer:"San'a yakını, Taiz", kisiler:"el-Melikü'z-Zâfir II. Âmir",
-  d:"Tâhirîler'in son hükümdarı II. Âmir, Memlük donanmasıyla bozulan ilişkiler yüzünden başlayan savaşta, Yemen kabilelerinin ve Zeydîler'in Memlükler'i desteklemesiyle önce Zebîd yakınında yenildi (Kasım 1516), ardından San'a yakınındaki savaşta öldü. 1454'ten beri Yemen'e hükmeden Tâhirî hânedanı böylece sona erdi; hânedanın şehirleri (Taiz dahil) artık Tâhirî hükümdarlığına bağlı değildi.",
+  d:"Tâhirîler'in son hükümdarı II. Âmir, Memlük donanmasıyla bozulan ilişkiler yüzünden başlayan savaşta, Yemen kabilelerinin ve Zeydîler'in Memlükler'i desteklemesiyle önce Zebîd yakınında yenildi (Kasım 1516), ardından San'a yakınındaki savaşta öldü. 1454'ten beri Yemen'e hükmeden Tâhirî devleti böylece çöktü; Taiz dahil iç şehirler artık bir Tâhirî hükümdarına bağlı değildi. Hânedanın Aden kolu ise tutundu: 1521'de Aden'de yönetimi ele alan Âmir b. Dâvûd, 1538'de Hadım Süleyman Paşa tarafından idam ettirildi.",
   ic_not_d:"D2s-ACIK-1114 (Taiz 1517-04-15, tahiri→yemen-zeydi): TDV 'Tâhirîler' ölüm günü 23 Rebîülevvel 923 (15 Nisan 1517) verir ve kimin öldürdüğünü yazmaz; Taiz'in 1517 sonrası sahibini TDV tahiriler maddesi VERMEZ — atlas kaydı yemen-zeydi (devralma TDV taiz 'Taiz'in fethi' 1547 öncesi) BEYANLI YAKLAŞIKLIK, bu maddede Taiz'in yeni sahibi iddia edilmedi.",
   kaynak:"TDV 'Tâhirîler' (tahiriler--yemen): «II. Âmir ... 23 Rebîülevvel 923 (15 Nisan 1517)» · TDV 'Resûlîler' (Tâhirî ele geçirişi 858/1454)", duygu:["😔"] },
 

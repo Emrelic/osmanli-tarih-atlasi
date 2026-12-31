@@ -104,15 +104,15 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   ic_not_ham_d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti (bkz. [[zeyyani]]).", d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti.",
   kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi" },
 
-{ kimlik:"m-008396","toprak":true,  taraflar:["merini"], t:"1347-01-01", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-008396","toprak":true,  taraflar:["merini"], t:"1347-09-15", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Ebü'l-Hasan Ali'nin ordusu Tunus'a girerek Hafsîlerin topraklarını (Tunus, Bicâye, Kostantîne) ele geçirdi; Merînî gücü kısa süreliğine bütün Mağrib'e yayıldı.",
-  kaynak:"TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 291-292 (OKUNDU; İbn Haldûn'a dayanır): Ebü'l-Hasan yazın Bicâye ve Kostantîne'yi aldı, 15 Eylül 1347'de Tunus'a girdi; Biskra ve Cerîd şeyhleri de bağlılık bildirdi. İki şehrin alınış günü metinde yok, Tunus'un günüyle yazıldı · gezi-arap5 30.12.2026 · önceki: TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı","gun":"15 Eylül 1347","kesinlik":"gun"},
 
-{ kimlik:"m-008419","toprak":true,  taraflar:["merini"], t:"1348-01-01", b:"Merînîler on yıllık Tilimsan hâkimiyetini kaybetti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008419","toprak":true,  taraflar:["merini"], t:"1348-09-01", b:"Merînîler on yıllık Tilimsan hâkimiyetini kaybetti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],
   d:"Abdülvâdîler Tilimsan'ı geri alarak on yıllık Merînî hâkimiyetine son verdi.",
-  kaynak:"TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · gezi-arap5 30.12.2026 · önceki: TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"","kesinlik":"ay","gun":"Eylül 1348 sonu"},
 
 { kimlik:"m-008485","toprak":true,  taraflar:["merini"], t:"1352-01-01", b:"Ebû İnân Tilimsan'a girdi, Abdülvâdîlerin ikinci hükümranlığı sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -134,20 +134,17 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Hafsî sultanının Fas üzerine yürümesiyle Merînîler fiilî bağımsızlığını kaybetti; hanedan artık bir Hafsî nüfuz alanına dönüştü. On yıllar süren taht kavgaları ve vezir saltanatları döneminin (Vattâsîler) zemini burada atıldı.",
   kaynak:"TDV `meriniler`: 812/1409'da Hafsî sultanının Fas üzerine yürüyüşü; Merînîler istiklâlini kaybetti" },
 
-{ taraflar: ["portekiz", "merini"], kimlik:"m-009297","toprak":true,  t:"1415-01-01", b:"Portekiz Sebte'yi işgal etti", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"Sebte (Ceuta)",
-  etiket:["toprak-kayip","konu-askeri"],
-  d:"Portekiz Kralı I. Jean, Sebte'yi işgal ederek Fas kıyısındaki ilk Avrupa kolonizasyon hamlesini başlattı — Portekiz'in Fas sahillerini adım adım ele geçireceği bir asrın ilk halkası ve Avrupa'nın deniz aşırı yayılma çağının erken işaretlerinden biri.",
-  kaynak:"TDV `meriniler`: \"818 (1415) yılında Sebte altın, köle ve baharat yolu ticaretini eline geçirmeyi hedefleyen Portekiz Kralı I. Jean tarafından işgal edildi.\"" },
+/* m-009297 mükerrer, silindi: m-009303 ile aynı olay (Sebte 21.8.1415) (30.12.2026) */
 
 { kimlik:"m-009791","toprak":true,  taraflar:["merini"], t:"1458-01-01", b:"Kasrüssagīr Portekizlilerin eline geçti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["toprak-kayip","konu-askeri"],
   d:"Portekiz kıyı işgallerini sürdürerek Kasrüssagīr'i ele geçirdi.",
   kaynak:"TDV `meriniler`: \"Kasrüssagīr (Kasrımasmûde) şehri (862/1458) ve Tanca (869/1465) Portekizliler’in eline geçti.\"", yer_kon:[35.8494,-5.5667] },
 
-{ kimlik:"m-009874","toprak":true,  taraflar:["merini"], t:"1465-01-01", b:"Tanca Portekiz'e düştü, son Merînî sultanı öldürülerek hanedan sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
+{ kimlik:"m-009874","toprak":true,  taraflar:["merini"], t:"1465-01-01", b:"Son Merînî sultanı Abdülhak öldürüldü, hanedan sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["toprak-kayip","hanedan","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"Tanca'nın da Portekiz'in eline geçmesiyle aynı yıl son Merînî sultanı Abdülhak öldürüldü ve iki buçuk asırlık hanedan sona erdi; iktidar fiilen eski Merînî vezirleri Vattâsîlere geçti.",
-  kaynak:"TDV `meriniler`: 869/1465'te Tanca Portekizliler tarafından işgal edildi · \"869/1465'te Merînî Sultanı Abdülhak öldürülerek Merînîler Devleti sona erdi\"" },
+  d:"Fas'ta çıkan ayaklanmada son Merînî sultanı Abdülhak öldürüldü ve hanedan sona erdi. Şehri altı yıl kadar şerif Muhammed b. İmrân yönetti; sonra iktidar eski Merînî vezirleri Vattâsîlere geçti.",
+  kaynak:"TDV `meriniler`: \"869/1465'te Merînî Sultanı Abdülhak öldürülerek Merînîler Devleti sona erdi\" · M. García-Arenal, «The revolution of Fās in 869/1465 and the death of Sultan 'Abd al-ḥaqq al-Marīnī», BSOAS 41 (1978), dipnotlar (Cambridge sayfasında okundu; gövde okunmadı)", ic_not:"[yalnız yıl teyitli; gün teyitsiz] Aynı TDV maddesi Tanca'nın işgalini de 1465'e koyar; Tanca 28 Ağustos 1471'de geçti (m-009965), bu cümle 30.12.2026'da maddeden çıkarıldı." },
 
 { kimlik:"m-007860", taraflar:["merini"], t:"1299-01-01", b:"Mansûre şehri kuruldu (Tilimsan kuşatması karargâhı)", tur:"kultur", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["mimari","kurum","imar","konu-burokrasi","konu-kultur","konu-imar"],
@@ -178,16 +175,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Hanedanın kurucusu Muhammed'in vefatının ardından oğlu Ahmed el-A'rec tahta geçti.",
   kaynak:"TDV `sadiler`: 923/1517'de Muhammed'in vefatı; Ahmed el-A'rec'in tahta geçmesi" },
 
-{ kimlik:"m-010782","toprak":true,  taraflar:["sadi"], t:"1524-01-01", b:"Merakeş'e girilip başşehir yapıldı", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Merakeş",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Sâdîler Merakeş'e girerek şehri başşehir yaptı; Sûs'taki yerel bir cihad hareketi artık bölgesel bir devletin merkezine sahipti.",
-  kaynak:"TDV `sadiler`: 930/1524'te Merakeş'e girerek başşehir yapılması" },
-
-{ kimlik:"m-010979","toprak":true,  odak_yer:["Fas"], taraflar:["sadi"], t:"1536-01-01", b:"Ukbâ savaşı sonrası Vattâsîlerle sınır antlaşması", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"Ukbâ savaşının ardından Sâdîler ile eski Merînî vezirleri Vattâsîler arasında egemenlik alanlarını belirleyen bir antlaşma yapıldı — ülke fiilen ikiye bölünmüş durumdaydı.",
-  kaynak:"TDV `sadiler`: 943/1536'da Ukbâ savaşından sonra Vattâsîler ile egemenlik alanları belirleme antlaşması" },
-
 { kimlik:"m-010995","toprak":false,  odak_yer:["Fas"], taraflar:["sadi"], t:"1537-01-01", b:"Portekiz ile üç yıllık antlaşma", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
   d:"Sâdîler, kıyı kalelerini elinde tutan Portekiz ile üç yıllık bir antlaşma imzaladı.",
@@ -198,15 +185,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Sâdîler Agadir'i ele geçirdi ve Safî kalesini kuşattı; baskı altındaki Portekiz, Safî ve Azemmûr limanlarını tahliye etti — Fas kıyısındaki bir asırlık Portekiz varlığının geri çekilişi başladı.",
   kaynak:"TDV `sadiler`: \"1541'de Agādîr'in ele geçirilmesi\" · \"1541'de Safî Kalesi kuşatılması; Portekizlilerin Safî ve Azemmûr'u terketmesi\"" },
 
-{ taraflar: ["sadi", "merini"], kimlik:"m-011166","toprak":true,  t:"1549-01-01", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
+{ taraflar: ["sadi", "merini"], kimlik:"m-011166","toprak":true,  t:"1549-01-31", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Muhammed eş-Şeyh, Fas şehrine girerek Vattâsî hâkimiyetine son verdi; Sâdîler artık bütün Fas'ın tek hâkimiydi. bkz. [[fas]] (ülke şemsiye kimliği bu tarihte başlıyor).",
-  kaynak:"TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
-
-{ kimlik:"m-011254","toprak":true,  taraflar:["sadi"], t:"1554-01-01", b:"Osmanlı ordusu Sâdîleri Fas'tan çıkardı, Ebû Hassûn'u tahta oturttu", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Osmanlı-destekli bir sefer Fas şehrini ele geçirip Sâdîleri geçici olarak çıkardı ve eski Vattâsî hanedanından Ebû Hassûn'u tahta oturttu — Osmanlı'nın Fas'a ilk ve tek doğrudan askerî müdahalesi. Aynı yıl Muhammed eş-Şeyh Ebû Hassûn'u yenip öldürerek Fas'ı geri aldı.",
-  kaynak:"TDV `sadiler`: 961/1554'te Osmanlı ordusu tarafından Fas'tan çıkarılması; Ebû Hassûn'un iktidarı · \"Aynı yıl Muhammed eş-Şeyh tarafından Ebû Hassûn'un yenilgisi ve ölümü\"" },
+  kaynak: "TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
 
 { kimlik:"m-011318","toprak":false,  odak_yer:["Fas"], taraflar:["sadi"], t:"1557-01-01", b:"Muhammed eş-Şeyh Osmanlı ordusunca öldürüldü, Abdullah tahta geçti", tur:"olum", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["hanedan","konu-kisiler","konu-hanedan","konu-din"],
@@ -368,10 +350,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Merînî hükümdarı Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine on yıl sürecek bir ara verdi. bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı.",
   kaynak:"TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`" },
 
-{ kimlik:"m-008420","toprak":true,  taraflar:["zeyyani"], t:"1348-01-01", b:"Abdülvâdîler Tilimsan'ı geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008420","toprak":true,  taraflar:["zeyyani"], t:"1348-09-01", b:"Abdülvâdîler Tilimsan'ı geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"On yıllık Merînî ilhakının ardından Abdülvâdîler Tilimsan'ı geri aldı. bkz. [[merini]].",
-  kaynak:"TDV `tilimsan` · TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · gezi-arap5 30.12.2026 · önceki: TDV `tilimsan` · TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"","kesinlik":"ay","gun":"Eylül 1348 sonu"},
 
 { kimlik:"m-008486","toprak":true,  taraflar:["zeyyani"], t:"1352-01-01", b:"Merînîler Tilimsan'ı ikinci kez aldı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],

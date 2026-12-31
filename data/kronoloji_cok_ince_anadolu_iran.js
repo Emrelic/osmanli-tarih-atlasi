@@ -71,9 +71,9 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   kaynak:"TDV: taceddinogullari ('1379 ilkbaharında Niksar'a saldıran Kadı Burhâneddin ile Eretna Beyi Alâeddin Ali'nin kuvvetlerini bozan Tâceddin Bey, Eretna Beyliği'ne vergi vermeyi kesti; 781'den (1379) itibaren de bağımsız hareket etmeye başladı')",
   taraflar:["taceddin","eretna"], etiket:["siyaset","konu-siyasi"] },
 
-{ kimlik:"m-008777","toprak":false,  t:"1381-01-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008777","toprak":false,  t:"1381-11-19", kesinlik:"ay", ic_not_t:"GEZI-BEYLIK-3012: Şadgeldi’nin öldüğü Dânişmendiye savaşı, Ramazan 783 (Uzunçarşılı, Belleten XXXII/126, 1968, s. 199); ayın ilk günü yazıldı", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   b:"Tâceddin Bey Dânişmendiye'de Kadı Burhâneddin'e yenildi",
-  gun:"783 (1381) — TDV taceddinogullari; gün yok",
+  gun:"Ramazan 783 (Kasım-Aralık 1381)",
   yer_id:"", odak_yer:"Tokat", ic_not_odak:"savaş Tokat'ın Dânişmendiye köyü yakınında — köyün atlas noktası yok", d:"Tâceddin Bey, Hacı Şadgeldi ile birlikte Kadı Burhâneddin'e karşı Tokat yakınındaki Dânişmendiye köyünde savaştı ve yenildi. Sivas'ta yeni kurulan Kadı Burhâneddin devleti, Canik beylikleri üzerindeki üstünlüğünü bu zaferle kurmaya başladı.",
   kaynak:"TDV: taceddinogullari ('Kadı Burhâneddin'e karşı Hacı Şadgeldi ile birlikte Tokat'ın Dânişmendiye köyü yakınında yaptığı savaşı kaybetti (783/1381)')",
   taraflar:["taceddin","burhaneddin"], etiket:["savas","konu-askeri"] },

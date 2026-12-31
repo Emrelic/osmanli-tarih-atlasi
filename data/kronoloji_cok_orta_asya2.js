@@ -54,12 +54,7 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   gun:"1382", ic_not_gun:"1382 (yıl; «1382'de bağımsız yönetmeye başladı» — gün bulunamadı)",
   ic_not_d:"Burhânpûr'un kuruluşu (haritada 1398-01-01, «—»→Fârûkî) YERLEŞİM KURULUŞUDUR (kur:1398); toprak devri değil, madde YAZILMADI. Kuruluş yılı 1398-1400 arası tartışmalı görünüyor — ölçülemedi." },
 
-{ kimlik:"m-010400","toprak":true,  t:"1503-06-01", b:"Şeybânî Muhammed Han Aksı'da Moğul Mahmud Han'ı yendi — Fergana ve Taşkent Özbek eline geçti", tur:"savas", onem:4, dunya:2, kapsam:"dis",
-  etiket:["savas","toprak-kazanc","konu-askeri","konu-siyasi","maveraunnehir"], yer_id:"Taşkent", taraflar:["buhara","mogulistan"],
-  d:"Semerkant'ı 1501'de alan Şeybânî Muhammed Han, Moğulistan hanı Mahmud Han'ı Fergana'daki Aksı yakınında yenerek hem Fergana'yı hem Taşkent'i ele geçirdi. Böylece Aşağı Sirderya-Fergana hattı Moğul hanlarının elinden çıktı ve Şeybânîler Mâverâünnehir'in kuzey-doğusunda kesin üstünlük kurdular. Bâbür Fergana'dan sürülen bu dönemin mağdurlarındandır.",
-  kaynak:"Britannica, «Muḥammad Shaybani» · Encyclopaedia of Islam², «Shībānids». Sayfa verilmedi (madde sayfaları açılmadı; web özeti okundu).",
-  gun:"Haziran 1503", ic_not_gun:"Haziran 1503 (web özeti (çoğunlukla Vikipedi); gün bulunamadı). Atlasın Taşkent 1503-01-01 kırılması yıl temsilîdir.",
-  ic_not_d:"Haritadaki Taşkent 1503-01-01 (timurlu→buhara) kaydında ESKİ sahip `timurlu` — oysa Taşkent bu tarihte Moğul Mahmud Han'ındı (timurlu değil): harita eski sahibi yanlış gösteriyor; YERLESIM-ONERI.md'ye yazıldı." },
+
 
 { kimlik:"m-010419","toprak":true,  t:"1505-01-01", b:"Şeybânî Muhammed Han Harezm'i Timurlu valilerinden aldı", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
   etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","harezm"], yer_id:"Köhne Ürgenç (Gürgenç)", taraflar:["buhara","timurlu"],
@@ -68,12 +63,6 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   gun:"1505", ic_not_gun:"1505 (yıl; gün bulunamadı)",
   ic_not_d:"Haritadaki Hazarasp · Hîve · Köhne Ürgenç · Küngrat 1502-01-01 (yil_temsili, timurlu→buhara) kırılması ÜÇ YIL ERKEN görünüyor (kaynak 1505); YERLESIM-ONERI.md. Mevcut «Yadigâroğulları Harzem'i fethetti 1512» maddesiyle çelişmez: Şeybânî hâkimiyeti 1505-1510, Hîve Hanlığı 1512. Hîve künyesinin f:1512 günü de KUNYE.md'de.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl düzeyi): Britannica/EI² + Babur-nama; [yalnız yıl teyitli; gün teyitsiz] Babur olayı 911 AH bölümüne koyar (4 Haziran 1505-24 Mayıs 1506); on aylık kuşatma ve Çin Sûfî'nin ölümü anlatılır. Hicrî 911 ∩ 1505 = 4 Haziran 1505 sonrası; 1 Ocak 1505 bu pencerenin dışındadır, ancak olayın 1506'nın ilk aylarına (911'in kalanı) düşmesi de Babur'dan dışlanmaz. Bu yüzden düzeltme değil uyarı: sınıra bağlıysa ikinci kaynakla (Barthold/EI²) pencere daraltılmalı. EI² tam metni okunmadı. [k2: Babur-nama, çev. A. S. Beveridge (London 1921), s. 255-256 (911 AH bölümü, «This year Shaibaq Khan took Khwarizm after besieging Chin Sufi in it for ten months»); dizin: «given Khwarizm by Shaibani (911)» — https://archive.org/details/babur-nama-english_202508]" },
 
-{ kimlik:"m-010431","toprak":true,  t:"1506-01-01", b:"Şeybânî Muhammed Han Belh'i aldı", tur:"fetih", onem:3, dunya:1, kapsam:"dis",
-  etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","horasan"], yer_id:"Belh", taraflar:["buhara","timurlu"],
-  d:"Hüseyin Baykara'nın Mayıs 1506'daki ölümünden sonra Timurlu devleti oğulları arasında paylaşıldı ve Şeybânî Muhammed Han kuzeydeki Belh'i aldı. Bu, ertesi yıl Herat'ın düşmesini hazırladı. Belh, Amuderya'nın güneyindeki Horasan'ın kuzey kapısıdır.",
-  kaynak:"Britannica, «Muḥammad Shaybani» · Encyclopaedia of Islam², «Shībānids». Sayfa verilmedi (web özeti okundu).",
-  gun:"1506", ic_not_gun:"1506 (yıl; gün bulunamadı). Hüseyin Baykara'nın ölümü zaten Timurlu kronolojisinde 1506-05-04.",
-  ic_not_d:"Haritadaki Belh 1506-01-01 (timurlu→buhara) yıl temsilîdir; 1506 içinde sıralama ölçülemedi.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl düzeyi, zayıf): Britannica/EI² + Babur-nama; [yalnız yıl teyitli; gün teyitsiz] Babur Belh kuşatmasını 912 AH (24 Mayıs 1506-13 Mayıs 1507) bölümünde anlatır; düşüşün kendisi bu okunan sayfada net değil, bu yüzden 1506 ile uyumlu ama 1507'ye de kayabilir. Hicrî 912 ∩ 1506 = 24 Mayıs 1506'dan itibaren; 1506-01-01 bu pencerenin dışında. [k2: Babur-nama, çev. A. S. Beveridge (London 1921), s. 294-295 (912 AH bölümü: Şeybânî Belh'i kuşatmış, Sultan Kul-i-nachaq içeride; Bedahşan'a sultanlar gönderilmiş) — https://archive.org/details/babur-nama-english_202508] ÖNERİ (uygulanmadı, karar KASA/Emre): Sınıra bağlı değilse t:1506-01-01 kalır; Belh'in düşüş yılı için ikinci kaynak (Barthold, Bosworth) okunmadı." },
 
 { kimlik:"m-011737","toprak":true,  t:"1584-01-01", b:"II. Abdullah Han Bedahşan'ı Buhara Hanlığı'na kattı", tur:"fetih", onem:3, dunya:1, kapsam:"dis",
   etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","bedahsan"], yer_id:"Feyzâbâd (Bedahşan)", taraflar:["buhara"],
@@ -82,12 +71,7 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   gun:"1584", ic_not_gun:"1584 (yıl; ay/gün bulunamadı)",
   ic_not_d:"«17. yüzyıl ortasında koptu» ayrıntısı hafızadan (haritadaki Feyzâbâd 1657-01-01 buhara→boşluk kırılması yıl temsilî); kaynaktan sınanmamıştır — ölçülemedi.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): EI²/EIr + UNESCO c.V (üç ayrı bölüm, farklı yazarlar); [yalnız yıl teyitli; gün teyitsiz]. Şahruh (Timurlu, ö. 1607) Hindistan'a kaçtı. Konvansiyon: yıl bilindiği için 1584-01-01. [k2: History of Civilizations of Central Asia, V (UNESCO, Paris 2003; ed. C. Adle & I. Habib), Özbek/Şeybânî bölümleri: «In 1584 he expelled the Timurid ruler Shāhrukh from Badakhshan»; «in 1584, Badakhshan was overrun by the Uzbeks»; «seized most of Badakhshan in 1584» — https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure (djvu.txt okundu; üç ayrı bölümde aynı yıl)]" },
 
-{ kimlik:"m-014793","toprak":true,  t:"1816-01-01", b:"Hokand Hanı Ömer Türkistan şehrini Buhara'dan aldı — Hokand Sirderya boyuna yerleşti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
-  etiket:["toprak-kazanc","konu-askeri","konu-siyasi","sirderya"], yer_id:"Türkistan (Yesi)", taraflar:["hokand","buhara","kazak-hanligi"],
-  d:"Âlim Han'ın (1800-09) Taşkent, Şımkent ve Sayram'ı alıp kalıcı kılamadığı Sirderya boyunu, Ömer Han (1809/10-22) yeniden ele geçirdi ve pekiştirdi; Türkistan şehri 1816'da Buhara Emirliği'nden alındı. Hokand bu kuşakta Kazak Orta Cüz'ün güney bozkırına kadar uzanan sınır kaleleri (Ak-Meçit gibi) kurdu ve en geniş sınırlarına doğru ilerledi.",
-  kaynak:"Encyclopaedia Iranica, «Kokand Khanate» (Scott C. Levi & Timur K. Beisembiev) — web özeti okundu; madde sayfası açılmadı.",
-  gun:"1816 (Türkistan şehrinin ilhakı)", ic_not_gun:"1816 (yıl; Türkistan şehrinin ilhakı). Şımkent · Sayram · Çimkent'in alınış/yeniden alınış tarihleri ayrı ve ölçülemedi. Atlasın 1815-01-01 kırılması yıl temsilîdir.",
-  ic_not_d:"Haritadaki Ak-Meçit · Sayram · Taraz · Türkistan · Çimkent 1815-01-01 (kazak-hanligi→hokand) ve Balasagun · Issık Göl · Narın 1825-01-01 kırılmalarını bu madde YALNIZ Türkistan için kapatır; Kırgız bölgesi (Issık Göl · Narın, 1825) için kaynak bulunamadı — ölçülemedi." },
+
 
 { kimlik:"m-015662","toprak":true,  t:"1859-05-01", b:"Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı", tur:"fetih", onem:3, dunya:1, kapsam:"dis",
   etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","afganistan"], yer_id:"Feyzâbâd (Bedahşan)", taraflar:["afganistan","kunduz-hanligi"],

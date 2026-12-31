@@ -42,11 +42,11 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `oruc-reis`: \"Don Diego kumandasında 140 parça gemiden oluşan bir donanma 15.000 kişilik kuvvetle Cezayir’e gönderildi (922/1516)\"",
   gun:"922/1516 (TDV gün vermez)" },
 
-{ kimlik:"m-010635","toprak":true,  t:"1517-01-01", b:"Tenes'in zaptı", tur:"fetih", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-010635","toprak":true,  t:"1517-06-01", b:"Tenes'in zaptı", tur:"fetih", onem:3, dunya:1, kapsam:"ic",
   etiket:["askeri","konu-askeri"], yer_id:"Tenes", taraflar:["cezayir-ocagi"],
   d:"İspanyollarla iş birliği yapan yerli kabileler cezalandırıldıktan sonra Cezayir'in batısındaki Tenes, Hızır Reis'in de katıldığı harekâtla alındı. Böylece Cezayir ile Tilimsân arasındaki kıyı şeridi Barbarosların eline geçti.",
-  kaynak:"TDV `oruc-reis`: \"Hızır Reis’in katılımıyla Cezayir yakınlarındaki Tenes zaptedildi (1517)\"",
-  gun:"1517 (TDV gün vermez)" },
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale III (1891; OKUNDU), s. 18: Oruç Reis Haziran-Temmuz 1517'de Metîce'yi geçip Tenes'e girdi, Hızır Reis'in gemileri Dellîs'i aldı, ova ve ilk dağlar boyun eğip vergi verdi · H.-D. de Grammont, Histoire d'Alger sous la domination turque (1887; OKUNDU), s. 24: önce Medea ve Milyâne'yi aldı, savaş Blida yakınında Oued Djer'de oldu. Ay düzeyi (BEYANLI) · gezi-arap7 30.12.2026 · önceki: TDV `oruc-reis`: \"Hızır Reis’in katılımıyla Cezayir yakınlarındaki Tenes zaptedildi (1517)\"",
+  gun:"Haziran-Temmuz 1517","kesinlik":"ay"},
 
 { kimlik:"m-010675","toprak":false,  t:"1518-01-01", b:"Oruç Reis Tilimsân'dan çıkışta şehid düştü", tur:"olum", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri","konu-hanedan"], yer_id:"Tilimsan", taraflar:["cezayir-ocagi"],
@@ -60,12 +60,7 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `barbaros-hayreddin-pasa`: \"seksen gemiden oluşan bir filonun 1519 Ağustosunda Harras bölgesine yaptığı çıkartma Hızır Reis tarafından püskürtüldü\"",
   gun:"Ağustos 1519 (TDV gün vermez)" },
 
-{ kimlik:"m-010679","toprak":true,  t:"1519-01-01", b:"Kostantîne Hasan Ağa tarafından zaptedildi", tur:"fetih", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","konu-askeri"], yer_id:"Konstantin", taraflar:["cezayir-ocagi"],
-  d:"Barbaros Hayreddin'in adamlarından Hasan Ağa doğu Cezayir'in iç kesimindeki Kostantîne'yi Hafsîlerden aldı. Şehir sonraki on beş yılda el değiştirdi; kalıcı Osmanlı hâkimiyeti ancak 1533-34'te kuruldu.",
-  kaynak:"TDV `kostantine`: \"Kostantîne, 1519 veya 1520 yılında Osmanlılar’ın Cezayir beyi Barbaros Hayreddin Paşa’nın adamlarından Hasan Ağa tarafından zaptedildi\"",
-  gun:"1519 veya 1520 (TDV, E. Mercier'e atfen; gün vermez)",
-  ic_not_d:"Harita Konstantin'i 1519-09-01'den 1830'a kesintisiz Osmanlı çiziyor; TDV 1526 Hafsî geri alışını ve 1533-34 garnizonunu ayrıca veriyor (aşağıdaki iki madde)." },
+{"kimlik":"m-010679","toprak":true,"t":"1520-01-01","b":"Kostantîne Hasan Ağa tarafından zaptedildi","tur":"fetih","onem":3,"dunya":2,"kapsam":"dis","etiket":["askeri","konu-askeri"],"yer_id":"Konstantin","taraflar":["cezayir-ocagi"],"d":"Barbaros Hayreddin’in adamlarından Hasan Ağa, doğu Cezayir’in iç kesimindeki Kostantîne’yi Hafsîlerden aldı. Yeni bir çalışma alınışı 1522’ye, Hayreddin’in Cicel’de oturduğu yıllara koyar. Şehir sonraki yıllarda el değiştirdi; kalıcı Osmanlı hâkimiyeti ancak 1533-34’te kuruldu.","kaynak":"TDV `kostantine`: \"Kostantîne, 1519 veya 1520 yılında Osmanlılar’ın Cezayir beyi Barbaros Hayreddin Paşa’nın adamlarından Hasan Ağa tarafından zaptedildi\" · A. E. Taş, İslam Medeniyeti Araştırmaları Dergisi 5/2 (2020), s. 253 (okundu; 1522)","gun":"1519 ya da 1520 (TDV, E. Mercier’den); Taş 2020’ye göre 1522","ic_not_d":"Yıl TDV’nin (1519 ya da 1520); şehir mektubundan (1519 sonu) sonraya, 1520’ye yazıldı. Taş 2020 s. 253 (okundu, Derradj tezinden aktarır) 1522 der; tek kaynak olduğu için TDV yılı kaldı (Ç-GUN-3112-6) · GUN-BEYAN-3112","kesinlik":"yil"},
 
 { kimlik:"m-010779","toprak":true,  t:"1524-01-01", b:"Barbaros Hayreddin Cezayir'i bırakıp Cicelli'ye çekildi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
@@ -75,12 +70,7 @@ window.KRONOLOJI_COK_CEZAYIR = [
   celiski:"TDV `garp-ocaklari`: \"1525’te Cezayir’in kesin olarak zaptından sonra Cezayir ve Cicelli sultanı ilân edilen Hızır Reis’in\" || `cezayir` ve `kabiliye` dönüşü 1524'ten 'üç yıl sonra' verir; `garp-ocaklari` kesin zaptı 1525'e koyar.",
   ic_not_d:"Harita 1524-1527 arasında Cezayir şehrini Osmanlı gösteriyor; TDV bu aralıkta şehrin Ahmed b. Kādî'de olduğunu söyler (yıl kesin değil)." },
 
-{ kimlik:"m-010804","toprak":true,  t:"1526-01-01", b:"Hafsîler Kostantîne'yi geri aldı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis",
-  etiket:["askeri","konu-askeri"], yer_id:"Konstantin", taraflar:["cezayir-ocagi"],
-  d:"Hasan Ağa'nın aldığı Kostantîne Hafsîlerce geri alındı. Şehir bir yıl sonra yeniden Türklerin eline geçti ama bu kez de kalıcı bir garnizon kurulmadı.",
-  kaynak:"TDV `kostantine`: \"Hafsîler’in 1526’da geri aldığı şehir bir yıl sonra tekrar Osmanlılar’ın eline geçtiyse de\"",
-  gun:"1526 (TDV gün vermez)",
-  ic_not_d:"Harita bu kaybı göstermiyor (Konstantin 1519-09-01'den beri kesintisiz OSMANLI)." },
+{"kimlik":"m-010804","toprak":true,"t":"1526-01-01","b":"Hafsîler Kostantîne'yi geri aldı","tur":"toprak-kayip","onem":2,"dunya":1,"kapsam":"dis","etiket":["askeri","konu-askeri"],"yer_id":"Konstantin","taraflar":["cezayir-ocagi"],"d":"Hasan Ağa'nın aldığı Kostantîne Hafsîlerce geri alındı. Şehir bir yıl sonra yeniden Türklerin eline geçti ama bu kez de kalıcı bir garnizon kurulmadı.","kaynak":"TDV `kostantine`: \"Hafsîler’in 1526’da geri aldığı şehir bir yıl sonra tekrar Osmanlılar’ın eline geçtiyse de\"","gun":"1526 (TDV gün vermez)","ic_not_d":"Harita 1526-27 arasını Hafsî gösterir · GUN-BEYAN-3112"},
 
 { kimlik:"m-010878","toprak":true,  t:"1530-01-01", b:"Penyon (Adakale) İspanyollardan alındı, Cezayir limanı kuruldu", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
@@ -335,6 +325,22 @@ window.KRONOLOJI_COK_CEZAYIR = [
   etiket:["siyasi","konu-siyasi"], yer_id:"Cezayir", taraflar:["cezayir-fransiz"],
   d:"Emîr Abdülkādir'in torunu Emîr Hâlid, haklarda eşitlik, İslâmî kimliğin korunması ve yerli halka seçme hakkı talep eden bir teşkilât kurdu. Emîr Hâlid'in üç yıl sonra sürgüne gönderilmesiyle dağıldı ama Cezayir millî hareketinin ilk örgütlü adımlarından biri oldu.",
   kaynak:"TDV `cezayir`: \"Emîr Abdülkādir’in torunu Emîr Hâlid önderliğinde 1920 yılında kurulan Jeune Algérien adlı milliyetçi ve reformcu teşkilâtın\"",
-  gun:"1920 (TDV gün vermez)" }
+  gun:"1920 (TDV gün vermez)" },
+{ kimlik:"m-943180","toprak":true,  t:"1840-03-15", b:"Fransızlar Şerşel'i kalıcı olarak işgal etti", tur:"isgal", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-askeri"], yer_id:"Şerşel (Cherchell)", devlet:"fransa-cumhuriyet", taraflar:["fransa-cumhuriyet","abdulkadir"],
+  d:"Bir Fransız ticaret gemisinin Şerşel limanına çekilip yağmalanması üzerine Vali Mareşal Valée karadan ve denizden bir sefer düzenledi. Birlikler 12 Mart'ta Kolea ve Blida'dan çıktı, 15 Mart 1840'ta halkının boşalttığı şehre çatışmasız girdi.",
+  kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
+  ic_not:"#716. Tek ciddi kaynak, çağdaş anlatı; ikinci akademik teyit okunmadı." },
 
+{ kimlik:"m-943181","toprak":true,  t:"1840-05-17", b:"Fransızlar Medea'yı kalıcı olarak aldı", tur:"isgal", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-askeri"], yer_id:"Medea (Titteri)", devlet:"fransa-cumhuriyet", taraflar:["fransa-cumhuriyet","abdulkadir"],
+  d:"Mareşal Valée'nin ordusu Müzâye geçidini zorladıktan sonra 17 Mayıs 1840'ta Medea'ya girdi. Emîr Abdülkādir çekilirken halkı da şehirden çıkarmıştı. Şehre 1830'da giren Fransızlar orada kalmamıştı.",
+  kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
+  ic_not:"#716. Tek ciddi kaynak, çağdaş anlatı; ikinci akademik teyit okunmadı." },
+
+{ kimlik:"m-943182","toprak":true,  t:"1840-06-08", b:"Fransızlar Miliana'yı aldı", tur:"isgal", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-askeri"], yer_id:"Miliana", devlet:"fransa-cumhuriyet", taraflar:["fransa-cumhuriyet","abdulkadir"],
+  d:"Medea'nın alınmasından sonra Fransız ordusu 5 Haziran 1840'ta Miliana üzerine yürüdü. Emîr Abdülkādir şehri ateşe verip çekildi; Fransızlar yangını söndürüp surları onardı ve bir garnizon bıraktı.",
+  kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
+  ic_not:"#716. Gün yürüyüş sayımından: çıkış 5 Haziran, iki gün yürüyüş, geçit, ertesi gün varış. Metinde varış günü açık yazılı değil (BEYANLI)." },
 ];

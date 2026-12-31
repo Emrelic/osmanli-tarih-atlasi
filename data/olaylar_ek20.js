@@ -215,16 +215,7 @@ window.OLAYLAR_EK20 = [
 //       girince papa Vatikan'a çekildi."
 //      "1870'te Roma'yı da birliğe katan İtalya Krallığı, böylece siyasî bir
 //       güç olarak yeniden Avrupa ve dünya sahnesine çıkmış oluyordu."
-{ kimlik:"m-015960","toprak":true,  bolge:2, t:"1870-09-20",
-  b:"İtalyan birlikleri Roma'ya girdi — Papalık Devleti'nin sonu ve İtalyan birliğinin tamamlanması",
-  tur:"savas",
-  onem:3, dunya:3, kapsam:"dis",
-  etiket:["toprak-kayip","devlet-sonu","konu-askeri","konu-siyasi"],
-  yer:"Roma",
-  yer_id:"Roma",
-  kisiler:"",
-  ic_not_ham_d:"Fransa-Prusya Savaşı'nda III. Napolyon'un devrilmesi, Roma'yı koruyan Fransız garnizonunu geri çekince İtalyan birlikleri şehre girdi ve papa Vatikan'a çekildi. Böylece bin yılı aşkın süredir varlığını sürdüren Papalık Devleti sona erdi ve Roma'yı da birliğe katan İtalya Krallığı siyasî bir güç olarak Avrupa ve dünya sahnesine çıktı. Bu, atlasın son yarım yüzyılı için doğrudan sonuç doğuran bir olaydır: birleşmiş İtalya, 1911'de Trablusgarp'ı ve Oniki Ada'yı Osmanlı'dan alacak devlettir.", d:"Fransa-Prusya Savaşı'nda III. Napolyon'un devrilmesi, Roma'yı koruyan Fransız garnizonunu geri çekince İtalyan birlikleri şehre girdi ve papa Vatikan'a çekildi. Böylece bin yılı aşkın süredir varlığını sürdüren Papalık Devleti sona erdi ve Roma'yı da birliğe katan İtalya Krallığı siyasî bir güç olarak Avrupa ve dünya sahnesine çıktı. Bu, sonraki yarım yüzyıl için doğrudan sonuç doğuran bir olaydır: birleşmiş İtalya, 1911'de Trablusgarp'ı ve Oniki Ada'yı Osmanlı'dan alacak devlettir.", ic_not_d:"TDV maddesi yılı veriyor, günü vermiyor; 20 Eylül (Porta Pia gediği) standart akademik anlatıdandır.",
-  kaynak:"italya" },
+{"kimlik":"m-015960","toprak":true,"bolge":2,"t":"1870-09-20","b":"İtalyan birlikleri Roma'ya girdi — Papalık Devleti'nin sonu ve İtalyan birliğinin tamamlanması","tur":"savas","onem":5,"dunya":5,"kapsam":"dis","etiket":["toprak-kayip","devlet-sonu","konu-askeri","konu-siyasi","papalik","milliyetcilik"],"yer":"Roma","yer_id":"Roma","kisiler":"","ic_not_ham_d":"Fransa-Prusya Savaşı'nda III. Napolyon'un devrilmesi, Roma'yı koruyan Fransız garnizonunu geri çekince İtalyan birlikleri şehre girdi ve papa Vatikan'a çekildi. Böylece bin yılı aşkın süredir varlığını sürdüren Papalık Devleti sona erdi ve Roma'yı da birliğe katan İtalya Krallığı siyasî bir güç olarak Avrupa ve dünya sahnesine çıktı. Bu, atlasın son yarım yüzyılı için doğrudan sonuç doğuran bir olaydır: birleşmiş İtalya, 1911'de Trablusgarp'ı ve Oniki Ada'yı Osmanlı'dan alacak devlettir.","d":"Fransa-Prusya Savaşı'nda III. Napolyon'un devrilmesi, Roma'yı koruyan Fransız garnizonunu geri çekince İtalyan birlikleri şehre girdi ve papa Vatikan'a çekildi. Böylece bin yılı aşkın süredir varlığını sürdüren Papalık Devleti sona erdi ve Roma'yı da birliğe katan İtalya Krallığı siyasî bir güç olarak Avrupa ve dünya sahnesine çıktı. Bu, sonraki yarım yüzyıl için doğrudan sonuç doğuran bir olaydır: birleşmiş İtalya, 1911'de Trablusgarp'ı ve Oniki Ada'yı Osmanlı'dan alacak devlettir.","ic_not_d":"Gün 20 Eylül 1870: Treccani Dizionario di Storia «Questione romana» (m-015961 ile birleştirildi).","kaynak":"Treccani, Dizionario di Storia, 'Questione romana': \"Il 20 sett. 1870 le truppe italiane entrarono a Roma\"","devletler":["papalik","italya"],"ic_not":"Birleştirildi: m-015961 bu maddeye alındı (yinelenen kayıt)."},
 
 // ⑬ 1720-02-24 — veri: Kalyari (Cagliari) · Sasari (Sassari)  ispanya → sardinya
 //    🔴 KAYNAK BULUNAMADI — VE BU BİR SONUÇTUR, UYDURMADAN YEĞDİR (§7.1 ④).
@@ -391,7 +382,7 @@ window.OLAYLAR_EK20 = [
   kaynak:"dulkadirogullari — R. Yinanç, c.9 (cümleyi Antigravity okudu) · R1: DergiPark article-file/183340, s.4 ve s.8 (R. Yinanç 1989: 9-10; Sümer 1970: 103 atfıyla) · R2: DergiPark article-file/1778218, s.2 (Gökhan 2011: 89 atfıyla)" },
 
 // #624: Ramazanoğlu ve Teke kırılmalarının maddeleri
-{ kimlik:"m-624002","toprak":true,  bolge:3, t:"1352-02-18", gun:"1352 (753 H.; gün bilinmiyor)", kesinlik:"yil", taraflar:["ramazanoglu","memluk"],
+{ kimlik:"m-624002","toprak":false,  bolge:3, t:"1352-02-18", gun:"1352 (753 H.; gün bilinmiyor)", kesinlik:"yil", taraflar:["ramazanoglu","memluk"],
   b:"Ramazan Bey Memlüklere bağlı Türkmen emirliğine atandı",
   tur:"kurulus",
   onem:2, dunya:1, kapsam:"dis",
@@ -400,7 +391,7 @@ window.OLAYLAR_EK20 = [
   yer_id:"Adana",
   kisiler:"Ramazan Bey",
   d:"İsyana katılan Karaca Bey Türkmen emirliğinden azledilince bu göreve Ramazan Bey getirildi; Ramazanoğulları Beyliği'nin başlangıcı sayılır. Ramazan Bey öldükten sonra 1354'te emirlik oğluna verildi.",
-  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana'nın bu günden gösterilmesi beyanlı yaklaşıklıktır.",
+  ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana haritada 1360 fethinden sonra beyliğe geçer (m-624004, GEZI-BEYLIK-3012).",
   kaynak:"ramazanogullari" },
 { kimlik:"m-624003","toprak":true,  bolge:3, t:"1321-01-01", gun:"1321 (yörenin anıldığı yıl)", kesinlik:"yil", taraflar:["teke","hamid"],
   b:"Antalya yöresi Hamîdoğullarının Teke kolunda",
@@ -414,16 +405,16 @@ window.OLAYLAR_EK20 = [
   kaynak:"tekeogullari" },
 
 // #624: Tarsus'un Memlüklere geçişi (yalnız yıl)
-{ kimlik:"m-624004","toprak":true,  bolge:3, t:"1360-01-01", gun:"1360 (761 H.)", kesinlik:"yil", taraflar:["memluk","kilikya-ermeni"],
-  b:"Memlükler Tarsus'u aldı",
+{ kimlik:"m-624004","toprak":true,  bolge:3, t:"1360-07-16", gun:"Ramazan 761 (Temmuz-Ağustos 1360)", kesinlik:"ay", taraflar:["memluk","kilikya-ermeni"], odak_yer:["Adana","Tarsus","Misis (Yakapınar)"],
+  b:"Memlükler Adana, Misis ve Tarsus'u aldı",
   tur:"fetih",
   onem:2, dunya:1, kapsam:"dis",
   etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
   yer:"Tarsus",
   yer_id:"Tarsus",
   kisiler:"Seyfeddin Begtemür el-Hârizmî",
-  d:"Memlüklerin Halep valisi Seyfeddin Begtemür el-Hârizmî Tarsus'u fethetti; Ermeni hâkimiyetindeki Çukurova'nın batı kapısı Memlüklere geçti.",
-  ic_not_d:"TDV tarsus yalnız yıl verir (761/1360).",
+  d:"Memlüklerin Halep valisi Seyfeddin el-Hârizmî, Türkmenlerin desteğiyle Ermeni Krallığı üzerine yürüdü; Adana, Misis ve Tarsus alındı, sultan adına hutbe okundu. Tarsus ile Adana'ya birer nâib atandı; Adana sonraki yıllarda Ramazanoğullarının elinde görülür.",
+  ic_not_d:"TDV tarsus yalnız yıl verir (761/1360). Ay: F. Akkuş Yiğit, «Ramazanoğulları Beyliği’nin Kuruluşu», Akademik Bakış 7/13 (2013), s.220. 1 Ramazan 761 = 16 Temmuz 1360. GEZI-BEYLIK-3012",
   kaynak:"tarsus" },
 
 { kimlik:"m-624005","toprak":true,  bolge:3, t:"1310-10-03", taraflar:["memluk","eyyubi-hama"],
@@ -473,4 +464,90 @@ window.OLAYLAR_EK20 = [
   ic_not_d:"K. M. Setton (ed.), A History of the Crusades III (1975) s.252 (27.05.1394 Modon antlaşması; 11.06.1394 Argos teslim edildi)",
   kaynak:"Setton III s.252 · Miller 1908 s.342" },
 
+// gezi-b 30.12.2026: Bremen-Verden
+{ kimlik:"m-930101","toprak":true, bolge:2, t:"1645-01-01", gun:"1645", kesinlik:"yil", taraflar:["isvec", "almanya"],
+  b:"İsveç Bremen Başpiskoposluğu ile Verden Piskoposluğu topraklarını işgal etti",
+  tur:"savas", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-askeri", "konu-siyasi"],
+  yer:"Stade ve Verden", yer_id:"Stade",
+  d:"Otuzyıl Savaşı'nın son yıllarında, 1645 ilkbaharında İsveç ordusu Bremen Başpiskoposluğu ile Verden Piskoposluğu topraklarını ele geçirdi ve Stade'de bir hükümet kurdu.",
+  kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
+
+{ kimlik:"m-930102","toprak":true, bolge:2, t:"1712-01-01", gun:"1712", kesinlik:"yil", taraflar:["isvec", "danimarka"],
+  b:"Danimarka Bremen ve Verden dükalıklarını İsveç'ten aldı",
+  tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis",
+  etiket:["toprak-kayip", "konu-askeri"],
+  yer:"Stade ve Verden", yer_id:"Stade",
+  d:"Büyük Kuzey Savaşı'nda Danimarka 1712 yazında Elbe ile Weser arasını ele geçirdi; İsveç'in Stade'deki yönetimi sona erdi.",
+  kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
+
+{ kimlik:"m-930103","toprak":true, bolge:2, t:"1715-01-01", gun:"1715", kesinlik:"yil", taraflar:["danimarka", "hannover"],
+  b:"Danimarka Bremen ve Verden'i bedel karşılığında Hannover'e bıraktı",
+  tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-diplomasi", "konu-siyasi"],
+  yer:"Stade ve Verden", yer_id:"Stade",
+  d:"Üç yıllık yönetimin ardından Danimarka 1715'te Bremen ve Verden dükalıklarını para karşılığında Hannover Elektörlüğü'ne devretti. İsveç devri 1719'da Hannover ile yaptığı barışla kabul etti.",
+  kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
+// gezi-b 30.12.2026: Batı Cava
+{ kimlik:"m-930104","toprak":true, bolge:3, t:"1579-01-01", gun:"1579", kesinlik:"yil", taraflar:["sunda-pajajaran", "banten-sultanligi"],
+  b:"Banten Pakuan'ı aldı; Sunda (Pajajaran) Krallığı sona erdi",
+  tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-siyasi"],
+  yer:"Bandung", yer_id:"Bandung",
+  d:"Banten hükümdarı Molana Yusuf 1579 dolaylarında Pajajaran'ın başkentini aldı; Sunda Krallığı ortadan kalktı. Priangan yaylasında Sumedang Larang beyliği kaldı.",
+  kaynak:"devletler.js sunda-pajajaran künyesi (Ricklefs, A History of Modern Indonesia since c.1200; TDV bentem)" },
+
+{ kimlik:"m-930105","toprak":true, bolge:3, t:"1620-01-01", gun:"1620", kesinlik:"yil", taraflar:["mataram-sultanligi"],
+  b:"Sumedang hükümdarı Mataram'a tabi oldu; Priangan Mataram'a bağlandı",
+  tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-siyasi"],
+  yer:"Bandung", yer_id:"Bandung",
+  d:"Sumedang hükümdarı Raden Suriadiwangsa 1620'de Sultan Agung'a tabi oldu. Bandung'dan Tasikmalaya'ya uzanan Priangan yaylası böylece Mataram Sultanlığı'na bağlandı.",
+  kaynak:"AMERTA (BRIN) 40/2, 2022, s.179-192 (ejournal.brin.go.id/amerta/article/download/119/569/4060): Priangan'da Mataram devri Sumedang hükümdarı Suriadiwangsa'nın 1620'de Sultan Agung'a tabi olmasıyla başlar" },
+
+{ kimlik:"m-930106","toprak":true, bolge:3, t:"1677-01-01", gun:"1677", kesinlik:"yil", taraflar:["mataram-sultanligi", "hollanda-dogu-hint"],
+  b:"Mataram, Batı ve Orta Priangan'ı antlaşmayla VOC'a bıraktı",
+  tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-siyasi"],
+  yer:"Bandung", yer_id:"Bandung",
+  d:"Mataram ile Hollanda Doğu Hint Kumpanyası (VOC) arasındaki 1677 antlaşmasıyla Priangan yaylasının batı ve orta kesimi Kumpanya toprağı oldu.",
+  kaynak:"Atsuko Ohashi, \"The Genesis of Local Dutch East Indian Administration\", Forum of International Development Studies 50-1 (2019), pdf s.3: 1677 antlaşmasıyla Batı ve Orta Priangan VOC toprağı; Mataram'ın bağlı hanedanı Cirebon 1681'de VOC himayesine girdi; 1705 antlaşmasıyla bütün Priangan VOC'a" },
+
+{ kimlik:"m-930107","toprak":true, bolge:3, t:"1681-01-01", gun:"1681", kesinlik:"yil", taraflar:["mataram-sultanligi", "hollanda-dogu-hint"],
+  b:"Cirebon VOC himayesine girdi",
+  tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-siyasi"],
+  yer:"Cirebon", yer_id:"Cirebon",
+  d:"Mataram'a bağlı Cirebon hanedanı 1681'de Hollanda Doğu Hint Kumpanyası'nın himayesini kabul etti.",
+  kaynak:"Atsuko Ohashi, \"The Genesis of Local Dutch East Indian Administration\", Forum of International Development Studies 50-1 (2019), pdf s.3: 1677 antlaşmasıyla Batı ve Orta Priangan VOC toprağı; Mataram'ın bağlı hanedanı Cirebon 1681'de VOC himayesine girdi; 1705 antlaşmasıyla bütün Priangan VOC'a" },
+
+{ kimlik:"m-930108","toprak":true, bolge:3, t:"1705-01-01", gun:"1705", kesinlik:"yil", taraflar:["mataram-sultanligi", "hollanda-dogu-hint"],
+  b:"Mataram bütün Priangan'ı VOC'a bıraktı",
+  tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
+  etiket:["konu-siyasi"],
+  yer:"Tasikmalaya", yer_id:"Tasikmalaya",
+  d:"1705 antlaşmasıyla Mataram, doğu kesimi de dahil bütün Priangan yaylasını Hollanda Doğu Hint Kumpanyası'na bıraktı.",
+  kaynak:"Atsuko Ohashi, \"The Genesis of Local Dutch East Indian Administration\", Forum of International Development Studies 50-1 (2019), pdf s.3: 1677 antlaşmasıyla Batı ve Orta Priangan VOC toprağı; Mataram'ın bağlı hanedanı Cirebon 1681'de VOC himayesine girdi; 1705 antlaşmasıyla bütün Priangan VOC'a" },
+
+// abi-osmanli3-3012 (30.12.2026): Argos 1463, Kastri 1479 ve 1537
+
+{ kimlik:"m-954002","toprak":true, bolge:3, t:"1479-01-25", gun:"1479 (barış 25 Ocak; sınır komisyonu sonra)", kesinlik:"yil", taraflar:["osmanli","venedik"],
+  tur:"antlasma", onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Kastri (Ermiyoni), Thermisi", yer_id:"Ermiyoni (Hermione)",
+  b:"Kastri ve Thermisi Venedik'in Anabolu ülkesine bırakıldı",
+  d:"On altı yıllık savaşı bitiren barıştan sonra Mora'daki sınırı bir komisyon çizdi. Uzun görüşmelerin ardından Hidra adasının karşısındaki Thermisi kalesi ve tuzlası, yanındaki Kastri (bugünkü Ermiyoni) ve Kiveri, Venedik'in Anabolu ülkesinde kaldı.",
+  ic_not_d:"Komisyonun günü kaynakta yok; t barışın imza günüdür. Barış maddeleri: m-010070, m-010071 (ayrı olay: bu madde Argolis sınırını anlatır).",
+  kaynak:"W. Miller, The Latins in the Levant (1908; archive.org, okundu) s. 465-467, 481 (Miklosich-Müller, Acta III 293-309'a dayanır): 1479 barışından sonra sınır komisyonu, Hidra'nın karşısındaki Thermisi ile yanındaki Kastri'yi Venedik'in Anabolu ülkesine bıraktı. W. M. Leake, Travels in the Morea II (1830; okundu) s. 460-462: Hermione'nin yeri \"Kastri\" adını taşır (ABI3-OSMANLI3-3012)" },
+
+{ kimlik:"m-954003","toprak":true, bolge:3, t:"1537-09-14", gun:"Eylül 1537 ve sonrası", kesinlik:"ay", taraflar:["osmanli","venedik"],
+  tur:"fetih", onem:2, dunya:1, kapsam:"dis",
+  etiket:["konu-siyasi","konu-askeri"],
+  yer:"Kastri (Ermiyoni), Thermisi", yer_id:"Ermiyoni (Hermione)",
+  b:"Kasım Paşa Kastri ve Thermisi kalelerini aldı",
+  d:"Osmanlı birlikleri 14 Eylül 1537'de Venedik'in Mora'daki merkezi Anabolu'nun önünde harekâta başladı. Şehir dayandı, ama dıştaki iki kale düştü: Kastri alındı ve kalenin sahibi dört Palaiologos Argos'ta idam edildi, ardından Thermisi teslim oldu. Anabolu 1540'taki barışa kadar Venedik'te kaldı.",
+  ic_not_d:"Kalelerin düştüğü gün kaynakta yok; t Anabolu önündeki harekâtın başlangıcıdır. Jülyen.",
+  kaynak:"Miller 1908 s. 508: Anabolu önündeki harekât 14 Eylül 1537'de başladı; Kasım Paşa Kastri'yi aldı, ardından Thermisi teslim oldu (ABI3-OSMANLI3-3012)" },
+{ bolge:6, kimlik:"m-954004", "toprak":true, t:"1360-01-01", gun:"1360 (761 H.)", kesinlik:"yil", taraflar:["celayirli","cobaniler"], tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", etiket:["konu-siyasi","konu-askeri"], yer:"Gence, Berde, Karabağ", yer_id:"Gence", b:"Celâyirli Üveys Ahicuk'u ortadan kaldırıp Arran'ı aldı", d:"Melik Eşref'in 1357'de öldürülmesinden sonra Çobanlı emirlerinden Ahicuk, ailenin taraftarlarını toplayarak Arran ve Nahçıvan'da tutundu. Şeyh Üveys Ağustos 1358'de Tebriz'e girdi, ama gönderdiği ordu Karabağ kuvvetlerinin de katıldığı Ahicuk'a 28 Ocak 1359'da yenildi ve Üveys Bağdat'a çekildi. Aynı yıl Tebriz'i kısa süre Muzafferîler aldı. Üveys geri döndü, Ahicuk'u yakalatıp idam ettirdi; 1360'ta Azerbaycan ve Arran Celâyirli idaresindeydi.", ic_not_d:"Hakemli karar Ç-ARRAN-1358-3012. Savaş günü: Wing 27 Safer 760 / 28 Ocak 1359, Nesirov 29 Ocak 1359. Arran'ın el değiştirdiği gün yok, yıl 761/1360.", kaynak:"P. Wing, The Jalayirids: Dynastic State Formation in the Mongol Middle East (Edinburgh University Press, 2016; CC BY-NC) s. 105-106 · E. Nesirov, SUTAD 42 (2017) s. 428 (ABI3-OSMANLI3-3012)" },
+{ bolge:3, kimlik:"m-954006", "toprak":true, t:"1391-01-01", gun:"1382 sonrası, en geç 1391 dolayı", kesinlik:"yil", taraflar:["mora-despotlugu","ahaya-prinkepsligi"], tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", etiket:["konu-siyasi"], yer:"Damala (Troizen)", yer_id:"Damala (Troizen)", b:"Damala baronluğu Ahaya'nın elinden çıktı", d:"Argolis kıyısındaki Damala, 13. yüzyıldan beri Ahaya'ya bağlı bir Frank baronluğuydu. Önce De la Roche ailesinin Veligosti-Damala kolu, bu kol 1311'de sönünce Cenevizli Zaccaria ailesi yönetti; Martino Zaccaria burada kendi adına para bastırdı. 14. yüzyılın sonunda baronluk Mora Despotluğu'na geçti. 1391 dolayındaki listede ayakta kalan eski baronluklar arasında artık yoktur.", ic_not_d:"Geçişin yılı ve kime geçtiği kaynakta açıkça yok: künye '1382 sonrası' der, Miller s. 343-344 listesinde yalnız Arkadia, Chalandritza ve Patras sayılır. 1391 en geç sınırdır; Mora Despotluğu, 1450'lerde kalenin Rum beylerde oluşundan (Miller s. 430-431) çıkarılmıştır. BEYANLI YAKLAŞIKLIK.", kaynak:"W. Miller, The Latins in the Levant (1908) s. 269-270, 343-344, 430-431 · R. Rodd, The Princes of Achaia II (1907) s. 160, 253 (ABI3-OSMANLI3-3012)" },
 ];

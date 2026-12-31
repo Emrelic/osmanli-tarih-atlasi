@@ -49,12 +49,7 @@ window.KRONOLOJI_COK_DOGU_ASYA = [
   gun:"1659", ic_not_gun:"1659 (gün bulunamadı; ay bile doğrulanamadı — sefer 1658 sonu–1659 başı)",
   ic_not_d:"Haritadaki Chuxiong · Jingdong · Kaihua · Lijiang · Lin'an · Mengzi (1659-01-07) ve Shunning · Tengchong · Baoshan (1659-04-22) kırılmalarını kapatır; iki ayrı günün ikisi de bu tek olaydan türer. 1646-48 arası Güney Ming'den Qing'e geçen Ganzhou · Hengyang · Chenzhou · Ji'an günleri kaynaksız kaldı — ölçülemedi." },
 
-{ kimlik:"m-012813","toprak":true,  t:"1681-10-01", b:"Qing orduları Kunming'e girdi — Üç Vasal İsyanı'nın son kalesi düştü", tur:"fetih", onem:4, dunya:2, kapsam:"ic",
-  etiket:["fetih","isyan","konu-askeri","konu-siyasi","yunnan"], yer_id:"Kunming", taraflar:["san-fan","qing-hanedani"],
-  d:"Wu Sangui'nin 1678'de ölümünden sonra torunu Wu Shifan Yunnan'a sıkışmış, Qing orduları üç yönden Kunming'i kuşatmıştı. Şehir 1681 sonbaharında düştü ve Wu Shifan yakalanmadan kendi canına kıydı; sekiz yıllık isyan bu düşüşle fiilen sona erdi, Yunnan doğrudan Qing yönetimine girdi. İsyanın başlangıcı (1673) ayrı bir maddedir.",
-  kaynak:"Robert Kessler, K'ang-hsi and the Consolidation of Ch'ing Rule, 1661–1684 (Chicago, 1976) · Britannica, «Revolt of the Three Feudatories». Sayfa verilmedi (açılmadı).",
-  gun:"Ekim 1681", ic_not_gun:"Ekim 1681 (gün bulunamadı). Wu Shifan'ın ölümü tek kaynakta 7 Aralık 1681 diye geçiyor (künye `san-fan`ın t:1681-12-07 günüyle aynı) ama şehir Ekim'de kırılmış görünüyor: iki tarih birbirine oturmuyor — çapraz doğrulanamadı.",
-  ic_not_d:"Haritadaki Lijiang 1681-07-14 kırılması bu maddeye bağlanamaz (3 ay önce; Yunnan'ın kuzey kesiminde ayrı bir Qing ilerlemesi olabilir) — ölçülemedi." },
+
 
 { kimlik:"m-013409","toprak":true,  t:"1729-01-01", b:"Ortai'nin «toprak yönetimine geçiş» reformu — Yunnan sınırındaki yerel beylikler kaldırıldı, Pu'er (Ning'er) vilayeti kuruldu", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","reform","konu-idari","konu-siyasi","yunnan"], yer_id:"Ning'er (Pu'er)", taraflar:["qing-hanedani","san-devletleri"],

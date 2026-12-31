@@ -169,7 +169,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["hukumdar","hanedan","konu-kisiler","konu-hanedan"],
   yer_id:"",
   d:"Lajos'un erkek varisi olmadan ölümü, kızı Mária'nın tahta çıkışıyla birlikte bir veraset krizini ve soylu isyanlarını (Horvátiler) tetikledi; Lehistan birliği de bu ölümle bitti.",
-  kaynak:"akademik: Engel (2001), s. 195-197", yer_kon:[48.3709,17.5886] },
+  kaynak:"akademik: Engel (2001), s. 195-197 · «ANŽUVINCI», Hrvatski biografski leksikon, https://hbl.lzmk.hr/clanak/787: «poslije njegove smrti (11. IX 1382)» · Th. Lindner, «Sigismund», ADB 34 (1892), https://www.deutsche-biographie.de/sfz56308.html: «als Ludwig am 11. September 1382 starb» (ikisi de 30.12.2026 okundu)", ic_not:"İkiz madde m-038555 bu kayıtla birleştirildi (30.12.2026). Gün HBL ve ADB'den; NDB 24 (Schlotheuber) yalnız 1382 der. Engel bu turda yeniden okunmadı. MÉL ve EB1911 10 Eylül der.", yer_kon:[48.3709,17.5886] },
 
 // ══════════════════════════════════════════════════════════════════
 // II. LUXEMBURGLU ZSIGMOND VE OSMANLI TEHDİDİNİN BAŞLANGICI (1387-1437)
@@ -327,11 +327,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Beatrice'in beraberinde getirdiği İtalyan sanatçı, mimar ve bilgin çevresi, Budin sarayını Alpler'in kuzeyindeki ilk büyük Rönesans merkezlerinden birine dönüştürdü; saray mimarîsi, bahçeler ve kütüphane bu evlilikten sonra hızla genişledi.",
   kaynak:"akademik: Engel (2001), s. 320-322" },
 
-{ kimlik:"m-010154","toprak":true,  t:"1485-06-01", devlet:"macaristan", b:"Mátyás'ın Viyana'yı ele geçirmesi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Viyana",
-  d:"Habsburglu III. Frederick'e karşı yürüttüğü seferde Mátyás, Fekete Ordu'suyla Viyana'yı kuşatıp ele geçirdi ve ölümüne kadar (1490) burayı fiilî ikinci başkenti olarak kullandı; Avusturya'nın büyük bölümü de bu dönemde Macar denetimine girdi. Bu, bir Macar kralının Habsburg başşehrini işgal ettiği tek dönemdi.",
-  kaynak:"akademik: Engel (2001), s. 325-328" },
 
 { kimlik:"m-010181","toprak":false,  t:"1489-01-01", devlet:"macaristan", b:"Bibliotheca Corviniana'nın Avrupa'nın önde gelen Rönesans kütüphanelerinden biri hâline gelmesi", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["kultur","bilim","konu-bilim","konu-kultur"],

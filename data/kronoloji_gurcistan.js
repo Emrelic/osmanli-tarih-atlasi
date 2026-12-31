@@ -120,7 +120,7 @@ window.KRONOLOJI_GURCISTAN = [
   kaynak:"gurcistan (TDV, madde: gurcistan)" },
 
 // === C) BÖLÜNME VE OSMANLI-SAFEVİ REKABETİ (1479-1736) =======================
-{ kimlik:"m-010063","toprak":true,  t:"1479-01-01", b:"Acaristan (Batum ve çevresi) Osmanlı tarafından fethedildi", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-010063","toprak":true,  t:"1479-01-01", ic_not_yer:"ÇELİŞKİ Ç-BATUM-1564: TDV gurcistan 1479 der; Shashikadze 2023 ve Kazdal 2022 Batum’u 1546’da ve 1556’da Güryel elinde gösterir. Harita ikisine uyar, 1479’da değişim göstermez (GEZI-BEYLIK-3012)", b:"Acaristan (Batum ve çevresi) Osmanlı tarafından fethedildi", tur:"fetih", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Batum",
   d:"Osmanlı Devleti, Gürcistan Krallığı'nın parçalanma sürecindeyken Karadeniz kıyısındaki Acaristan bölgesini (Batum ve çevresi) fethetti; bu, Osmanlı'nın Gürcü topraklarındaki ilk kalıcı kazanımıdır ve bir yüzyıl sonraki Çıldır Eyaleti genişlemesinin öncüsüdür.",
@@ -135,7 +135,7 @@ window.KRONOLOJI_GURCISTAN = [
 
 { kimlik:"m-010201","toprak":true,  t:"1490-01-01", b:"Samçhe (Meskheti) Atabekliği'nin tam bağımsızlaşması", tur:"bolunme", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","bolunme","konu-siyasi"],
-  yer_id:"Ahıska",
+  yer_id:"Ahıska", yer:"Ahıska, Ahılkelek, Artvin, Borçka, Hanak, Hopa, Makhalak’auri, Posof, Sarp, Şavşat", odak_yer:["Artvin","Borçka","Hopa","Sarp","Makhalak’auri"],
   d:"1268'den beri yarı özerk statüde olan Samçhe (Meskheti) Atabekliği, krallığın üçe bölünmesiyle aynı süreçte tam bağımsız bir siyasi birim hâline geldi. Merkezi Ahıska olan bu atabeklik, bir asır sonra Osmanlı'nın Çıldır Eyaleti'nin çekirdeğini oluşturacaktı.",
   kaynak:"ahiska (TDV — atabegler 1268-1578 arası yarı özerk statüde) + gurcistan (TDV)" },
 
@@ -256,11 +256,6 @@ window.KRONOLOJI_GURCISTAN = [
   d:"Nadir Şah'ın onayıyla Teimuraz II Kaheti tahtına, oğlu Erekle (II. Herakli) ise Kartli tahtına oturdu; baba-oğul bu ortak hâkimiyet, on sekiz yıl sonraki Kartli-Kaheti birleşmesinin siyasi temelini attı.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Gürcistan' maddesi, https://islamansiklopedisi.org.tr/gurcistan — 1735-1744 isyanlarından sonra Nâdir Şah II. Teymuraz'ı Kartli'nin, oğlu Irakli'yi Kahet'in çarı tanıdı" },
 
-{ kimlik:"m-013733","toprak":true,  t:"1762-01-08", b:"II. Herakli, Kartli ve Kaheti'yi tek idare altında birleştirdi", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
-  etiket:["siyaset","birlesme","konu-siyasi"],
-  yer_id:"Tiflis",
-  d:"Babası Teimuraz II'nin ölümü üzerine II. Herakli (Erekle), zaten hüküm sürdüğü Kaheti'ye Kartli'yi de katarak iki doğu Gürcü krallığını üç asırdır ilk kez tek idare altında birleştirdi. Bu birleşme, 1801'deki Rus ilhakına kadar sürecek son bağımsız Gürcü devletinin temelidir.",
-  kaynak:"gurcistan (TDV, madde: gurcistan — '1762 yılında Irakli, Kartli ve Kahet'i bir idare altında birleştirdi')" },
 
 { kimlik:"m-014025","toprak":true,  t:"1783-08-04", b:"Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"],

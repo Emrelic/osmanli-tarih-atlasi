@@ -1218,7 +1218,7 @@
         l.forEach(function (c) {
           var claude = /^\s*(🤖|\*\*Claude)/.test(c.body || "");
           var y = el("div", "gn-metin " + (claude ? "gn-claude" : "gn-emre"));
-          y.appendChild(el("div", "gn-yazan", (claude ? "Claude" : c.user.login) + " · " + c.created_at.slice(0, 16).replace("T", " ")));
+          y.appendChild(el("div", "gn-yazan", (claude ? "Claude" : /^\s*🔎 DENETÇİ/.test(c.body || "") ? "Denetçi" : c.user.login) + " · " + c.created_at.slice(0, 16).replace("T", " ")));
           metinYaz(y, (c.body || "").replace(/^\s*🤖\s*/, ""));
           yorumlar.appendChild(y);
         });

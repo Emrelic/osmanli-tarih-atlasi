@@ -51,17 +51,12 @@ window.OLAYLAR_OK104 = [
   d:"1271-1272'de Anjou'lu Charles'ın aldığı Draç ve Kruja, Charles'ın ölümünün ardından Bizans İmparatoru II. Andronikos tarafından yeniden alındı (TDV Kruya: 'Avlonya, Draç ve Kruya'yı yeniden aldı'). Yalnız yılı biliniyor.",
   kaynak:"kruya", duygu:["😐"] },
 { kimlik:"m-008355","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:2, t:"1344-01-01", k:"siyaset", etiket:["toprak-kazanc","savas","konu-askeri","konu-siyasi"],
-  b:"Sırplar Kruja'yı (Akçahisar), Berat'ı ve Avlonya'yı ele geçirdi",
+  b:"Sırplar Kruja'yı (Akçahisar) ele geçirdi",
   gun:"1344", yer:"Akçahisar (Kruja)", yer_id:"Akçahisar (Kruja)",
   kisiler:"Stefan Duşan",
-  d:"TDV Kruya: '1344'te Sırplar Kruya, Berat ve Avlonya'yı ele geçirdi'. TDV Arnavutluk, Duşan'ın Arnavutluk'u 1343-1346 arasında işgal ettiğini, 1355'te imparatorluğunun çöküşüyle yerel beylerin güçlendiğini söyler. Yalnız yılı biliniyor.",
+  d:"TDV Kruya: '1344'te Sırplar Kruya, Berat ve Avlonya'yı ele geçirdi'. TDV Arnavutluk, Duşan'ın Arnavutluk'u 1343-1346 arasında işgal ettiğini, 1355'te imparatorluğunun çöküşüyle yerel beylerin güçlendiğini söyler. Yalnız yılı biliniyor. Atlas Berat ve Avlonya için TIB Balkan'ın verdiği 1345 yılını esas alır.",
   kaynak:"kruya", duygu:["😐"] },
-{ taraflar: ["osmanli"], kimlik:"m-009600","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1443-01-01", k:"siyaset", etiket:["toprak-kazanc","savas","konu-askeri","konu-siyasi"],
-  b:"İskender Bey Kruja'yı (Akçahisar) ele geçirdi — Arnavut direnişi başlıyor",
-  gun:"1443 (847)", yer:"Akçahisar (Kruja)", yer_id:"Akçahisar (Kruja)",
-  kisiler:"İskender Bey",
-  ic_not_ham_d:"İzladi yenilgisinin ardından (TDV Kruya: 847/1443) İskender Bey Kruja'yı işgal etti. 1437'de babası Gjon Kastrioti'nin ölümünden sonra Osmanlılar şehri ona değil atadıkları Hasan Bey'e vermişti. Yalnız yıl bilinir; gün teyitsizdir.", d:"İzladi yenilgisinin ardından (TDV Kruya: 847/1443) İskender Bey Kruja'yı işgal etti. 1437'de babası Gjon Kastrioti'nin ölümünden sonra Osmanlılar şehri ona değil atadıkları Hasan Bey'e vermişti. Yalnız yıl bilinir; günü doğrulanamadı.",
-  kaynak:"kruya", duygu:["😐"] },
+{"taraflar":["osmanli"],"kimlik":"m-009600","toprak":true,"onem":3,"dunya":2,"bolge_onem":3,"puan_s":"v2","kapsam":"ic","t":"1443-11-28","k":"siyaset","etiket":["toprak-kazanc","savas","konu-askeri","konu-siyasi"],"b":"İskender Bey Kruja'yı (Akçahisar) ele geçirdi — Arnavut direnişi başlıyor","gun":"Kasım-Aralık 1443 (847)","yer":"Akçahisar (Kruja)","yer_id":"Akçahisar (Kruja)","kisiler":"İskender Bey","ic_not_ham_d":"İzladi yenilgisinin ardından (TDV Kruya: 847/1443) İskender Bey Kruja'yı işgal etti. 1437'de babası Gjon Kastrioti'nin ölümünden sonra Osmanlılar şehri ona değil atadıkları Hasan Bey'e vermişti. Yalnız yıl bilinir; gün teyitsizdir.","d":"Haçlı ordusu karşısındaki Osmanlı yenilgilerinin ardından (TDV Kruya: 847/1443) İskender Bey Kruja'yı ele geçirdi. 1437'de babası Gjon Kastrioti'nin ölümünden sonra Osmanlılar şehri ona değil atadıkları Hasan Bey'e vermişti. Kaynak yalnız yıl verir; Haçlı zaferleri kasım-aralık aylarında olduğu için olay yılın sonuna konmuştur.","kaynak":"kruya","duygu":["😐"],"ic_not":"1443-01-01 → 11-28: TDV kruya (847/1443) işgali Haçlı seferindeki yenilginin ardına koyar; yenilgiler 3 Kasım ve 12 Aralık 1443'tedir (Babinger çev., Harp Tarihi Dergisi 7, s. 179-180, okundu). 28 Kasım künye maddesinin (m-024523) günüdür, akademik kaynakta okunmadı: AY düzeyi, BEYANLI YAKLAŞIKLIK · GEZI-OSMANLI3-3012"},
 
 // ── POST-IT #4 · Draç 1392 — Venedik. Yıl: Sufflay (Medieval Albania) + Men of Empire (Venedik tarafı);
 // TDV drac yılsız. Gün teyitsiz → 1392-01-01.

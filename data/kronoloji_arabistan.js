@@ -176,11 +176,7 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Vezir ve serasker Kansu Paşa'nın kethüdâsı kuşatılıp zor durumda kalınca, Muharrem 1040'ta (Ağustos 1630) İmam Müeyyed ile geçici bir anlaşma yapıldı; ancak barış üç yıl sonra (1633) yeniden bozulacaktı — Osmanlı çekilişinin artık kaçınılmaz olduğunun işareti.",
   kaynak:"TDV `yemen`: 'Muharrem 1040 (Ağustos 1630): Kansu Paşa İmam Müeyyed ile anlaşma yaptı.' · '1043/1633: Anlaşma bozuldu.'", odak_kimlik:["yemen-zeydi"], kapsam_genis:true },
 
-{ kimlik:"m-012347","toprak":true,  taraflar:["yemen-zeydi"], t:"1635-10-22", b:"Osmanlı çekilişi tamamlandı — imamet bağımsızlığını kazandı", tur:"son",
-  onem:5, dunya:3, kapsam:"dis", etiket:["bagimsizlik","savas","konu-askeri","konu-siyasi"],
-  yer_id:"",
-  d:"Mustafa Bey'in Muhâ (Moha) limanından ayrılışıyla, doksan yedi yıl süren birinci Osmanlı hâkimiyeti fiilen sona erdi; San'a ve Zebîd'deki son birlikler de aynı yıl Yemen'i tahliye etti. Kızıldeniz'in doğu kıyısı, 1849'daki ikinci Osmanlı dönüşüne kadar 214 yıl boyunca Zeydî imametin bağımsız denetiminde kaldı.", ic_not_d:"Tarih yerlesimler.js'teki Moha kaydıyla (1635-10-22) GÜN GÜNÜNE örtüşüyor — Osmanlı'nın kendi kaynağının (TDV) Hicri tarihi (10 Cemâziyelevvel 1045) atlasın kendi verisiyle birebir çakışıyor.",
-  kaynak:"TDV `yemen`: 'Mustafa Bey, 10 Cemâziyelevvel 1045’te (22 Ekim 1635) kendisiyle birlikte kalan askerlerle bütün top, tüfek ve cephaneleri alarak bir Hint kalyonuyla Süveyş’e gitmek üzere Muhâ’dan ayrıldı; Hasan b. Kāsım da Zebîd ve Muhâ’ya kendi adamlarını tayin etti.' — data/yerlesimler.js Moha kaydıyla (1635-10-22) birebir doğrulandı", ic_not_kaynak:"ayrıca bkz. data/olaylar_ek6.js aynı olayı Osmanlı tarafından anlatıyor.", yer_id:"Moha" },
+{"kimlik":"m-012347","toprak":true,"taraflar":["yemen-zeydi"],"t":"1635-10-22","b":"Osmanlı çekilişi tamamlandı — imamet bağımsızlığını kazandı","tur":"son","onem":5,"dunya":3,"kapsam":"dis","etiket":["bagimsizlik","savas","konu-askeri","konu-siyasi"],"yer_id":"Moha","d":"Mustafa Bey'in Muhâ (Moha) limanından ayrılışıyla, doksan yedi yıl süren birinci Osmanlı hâkimiyeti fiilen sona erdi; Zebîd'deki son birlikler de aynı yıl Yemen'i tahliye etti (San'a 1629'da bırakılmıştı). Kızıldeniz'in doğu kıyısı, 1849'daki ikinci Osmanlı dönüşüne kadar 214 yıl boyunca Zeydî imametin bağımsız denetiminde kaldı.","ic_not_d":"Tarih yerlesimler.js'teki Moha kaydıyla (1635-10-22) GÜN GÜNÜNE örtüşüyor — Osmanlı'nın kendi kaynağının (TDV) Hicri tarihi (10 Cemâziyelevvel 1045) atlasın kendi verisiyle birebir çakışıyor.","kaynak":"TDV `yemen`: 'Mustafa Bey, 10 Cemâziyelevvel 1045’te (22 Ekim 1635) kendisiyle birlikte kalan askerlerle bütün top, tüfek ve cephaneleri alarak bir Hint kalyonuyla Süveyş’e gitmek üzere Muhâ’dan ayrıldı; Hasan b. Kāsım da Zebîd ve Muhâ’ya kendi adamlarını tayin etti.' — data/yerlesimler.js Moha kaydıyla (1635-10-22) birebir doğrulandı","ic_not_kaynak":"ayrıca bkz. data/olaylar_ek6.js aynı olayı Osmanlı tarafından anlatıyor."},
 
 { kimlik:"m-012447","toprak":false,  taraflar:["yemen-zeydi"], t:"1644-01-01", b:"Mütevekkil İsmâil b. Kāsım tahta çıktı — Kāsımî imametin altın çağı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
@@ -210,11 +206,7 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Osmanlı, 214 yıl aradan sonra Yemen'e döndü ve kıyı şeridini (Hudeyde dahil) yeniden ele geçirdi; ama TDV'nin kendi ifadesiyle San'a'yı ele geçirme çabası bu ilk yılda başarısız oldu — iç yayla imametin elinde kalmaya devam etti, tam fetih ancak 1872'de tamamlanacaktı.", ic_not_d:"Tarih yerlesimler.js'teki Hudeyde kaydıyla (1849-01-01) birebir örtüşüyor.",
   kaynak:"TDV `yemen`: 1849: San'a ele geçirme çabası başarısız oldu. — data/yerlesimler.js Hudeyde kaydıyla (1281-1849 'yemen', sonra kayıt yok) çapraz doğrulandı." },
 
-{ kimlik:"m-016012","toprak":true,  taraflar:["yemen-zeydi"], t:"1872-04-01", b:"Ahmed Muhtar Paşa San'a'yı aldı — Yemen vilâyeti kuruldu", tur:"toprak-kayip",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","savas","idari","konu-askeri","konu-idari"],
-  yer_id:"Sana",
-  d:"Ahmed Muhtar Paşa'nın seferiyle San'a bu kez kesin olarak Osmanlı'nın eline geçti ve 1864 Tanzimat vilâyet düzenine göre bir Yemen vilâyeti kuruldu — imamet, 1918'e kadar sürecek 46 yıllık ikinci ve son doğrudan Osmanlı hâkimiyeti dönemine girdi.", ic_not_d:"Tarih yerlesimler.js'teki San'a kaydıyla (1872-04-01) birebir örtüşüyor.",
-  kaynak:"TDV `yemen`: 1871: Ahmed Muhtar Paşa San'a'yı aldı, vilâyet düzeni kurdu. — data/yerlesimler.js Sana kaydıyla (1872-04-01) çapraz doğrulandı; bir yıllık fark TDV'nin sefer başlangıcı/şehrin düşüşü ayrımından kaynaklanıyor olabilir, ÇÖZÜLMEDİ." },
+{"kimlik":"m-016012","toprak":true,"taraflar":["yemen-zeydi"],"t":"1872-04-25","b":"Ahmed Muhtar Paşa San'a'yı aldı — Yemen vilâyeti kuruldu","tur":"toprak-kayip","onem":5,"dunya":3,"kapsam":"dis","etiket":["toprak-kayip","savas","idari","konu-askeri","konu-idari"],"yer_id":"Sana","d":"Ahmed Muhtar Paşa'nın seferiyle San'a bu kez kesin olarak Osmanlı'nın eline geçti ve 1864 Tanzimat vilâyet düzenine göre bir Yemen vilâyeti kuruldu — imamet, 1918'e kadar sürecek 46 yıllık ikinci ve son doğrudan Osmanlı hâkimiyeti dönemine girdi.","ic_not_d":"Gün yerlesimler.js’teki San’a kaydıyla aynı (1872-04-25).","kaynak":"TDV `yemen`: 1871: Ahmed Muhtar Paşa San'a'yı aldı, vilâyet düzeni kurdu. — data/yerlesimler.js Sana kaydıyla (1872-04-01) çapraz doğrulandı; bir yıllık fark TDV'nin sefer başlangıcı/şehrin düşüşü ayrımından kaynaklanıyor olabilir, ÇÖZÜLMEDİ.","kesinlik":"ay","ic_not_gun":"San’a’nın alındığı 25 Nisan 1872’de bildirildi (Akgül, Sabancı Üniversitesi tezi 2014, s. 67, okundu). 8 Nisan tarihli rapor, 24 Mart gecesi yola çıkan taburun Münfak Kalesi’ni aldığını ve şehre 8 saat kaldığını anlatır (Akalın ve Şimşek, ÇTTAD XVII/34, 2017, s. 29, okundu); 8 Nisan haberin günüdür. Giriş Münfak’tan sonradır, 25 Nisan en geç uçtur · GUN-BEYAN-3112"},
 
 { kimlik:"m-016386","toprak":false,  odak_yer:["Sana","Sa'de"], taraflar:["yemen-zeydi"], t:"1889-01-01", b:"Zeydîler isyan etti", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["isyan","konu-isyan"],
@@ -268,15 +260,15 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["portekiz", "nebhani-umman"], kimlik:"m-010446","toprak":true,  t:"1507-01-01", b:"Portekiz, Uman kıyı şehirlerini işgale başladı", tur:"isgal",
   onem:3, dunya:2, kapsam:"dis", etiket:["isgal","savas","konu-askeri"],
-  yer_id:"",
+  yer_id:"Maskat",
   d:"Afonso de Albuquerque komutasındaki Portekiz donanması, Hint Okyanusu ticaret yolunu denetlemek amacıyla Uman'ın kıyı şehirlerini (Maskat dahil) ele geçirmeye başladı; yerli Nebhânî hâkimiyeti bu baskı altında sarsıldı ve bir asırdan uzun sürecek Portekiz varlığının önü açıldı.",
   kaynak:"TDV `uman`: 1507: Portekizli general Portekiz baskısı başladı. (madde metninde Portekiz kıyı işgalinin başlangıcı olarak 1507 veriliyor)", kapsam_genis:true },
 
-{ taraflar: ["nebhani-umman"], kimlik:"m-012187","toprak":true,  t:"1620-01-01", b:"Nâsır b. Mürşid'e biat edildi — Ya'rubî imameti kuruldu", tur:"kurulus",
+{ taraflar: ["nebhani-umman"], kimlik:"m-012187","toprak":true,  t:"1624-01-01", b:"Nâsır b. Mürşid'e biat edildi — Ya'rubî imameti kuruldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","din","konu-siyasi","konu-din"],
-  yer_id:"",
+  yer_id:"Nizva",
   d:"İç karışıklıklar arasında bölge ileri gelenlerinin ortak biatıyla Nâsır b. Mürşid imam seçildi ve İbâdî Ya'rubî hanedanını kurdu. İmamet kısa sürede Portekiz'e karşı örgütlü direnişin merkezi oldu.", ic_not_d:"Kuruluş için TDV'nin `yarubiler` maddesi 1615, `uman` maddesi ve devletler.js künyesi 1624 tarihini kullanıyor (iki yıl gün farkı, 1034/1024 hicri karışıklığından kaynaklanabilir — devletler.js'in f: alanı (1624) korunuyor, çelişki not düşüldü).",
-  kaynak:"TDV `yarubiler`: 1615 - Ya'rubîler hanedanı kuruldu... Alternatif kuruluş tarihi 1624 (1034 hicrî). · TDV `uman`: '1624: Nâsır b. Mürşid... Ya'rubî hânedanını kurdu.'", yer_kon:[23.39,57.42] },
+  kaynak:"S. B. Miles, The Countries and Tribes of the Persian Gulf I (1919; OKUNDU), Ya'rubî bölümü: Nâsır b. Mürşid 1624'te imam seçildi; TDV uman da 1624. Harita ve künye bu yılda döner; önceki 1620 kaynaksızdı · gezi-arap6 30.12.2026 · önceki: TDV `yarubiler`: 1615 - Ya'rubîler hanedanı kuruldu... Alternatif kuruluş tarihi 1624 (1034 hicrî). · TDV `uman`: '1624: Nâsır b. Mürşid... Ya'rubî hânedanını kurdu.'", yer_kon:[23.39,57.42] },
 
 { kimlik:"m-012276","toprak":false,  taraflar:["umman"], t:"1630-01-01", b:"Portekiz ile barış antlaşması", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
@@ -290,11 +282,7 @@ window.KRONOLOJI_ARABISTAN = [
   d:"İmamet kuvvetleri, Basra körfezi girişindeki Culfâr'da İran birliklerine karşı başarılı bir operasyon düzenleyerek bölgedeki artan nüfuzunu bir kez daha kanıtladı.",
   kaynak:"TDV `yarubiler`: 'Nâsır’ın Culfâr’daki (Re’sülhayme) İran birliklerine karşı 1633’te Ali b. Ahmed komutasında gönderdiği ordu da başarılı oldu.'", yer_kon:[25.8,55.95] },
 
-{ taraflar: ["umman", "portekiz"], kimlik:"m-012535","toprak":true,  t:"1650-01-26", b:"Maskat, Portekiz'den geri alındı", tur:"toprak-kazanc",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
-  yer_id:"Maskat",
-  d:"Sultân b. Seyf komutasındaki Ya'rubî kuvvetleri, Portekiz'in 143 yıldır elinde tuttuğu Maskat'ı geri aldı — Uman'ın kendi başkentini Avrupa sömürgeciliğinden kurtardığı dönüm noktası ve bölgedeki Portekiz varlığının fiilen sonu.", ic_not_d:"Tarih data/yerlesimler.js Maskat kaydıyla (1650-01-26) birebir örtüşüyor.",
-  kaynak:"TDV `uman`: '1650, 26 Ocak: Maskat, Portekiz'den alındı.'", ic_not_kaynak:"data/yerlesimler.js Maskat kaydıyla çapraz doğrulandı." },
+
 
 { kimlik:"m-012799","toprak":false,  taraflar:["umman"], t:"1680-01-01", b:"I. Sultân b. Seyf'in ölümü, Bel'arab yönetimi devraldı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -379,12 +367,6 @@ window.KRONOLOJI_ARABISTAN = [
   yer_id:"",
   d:"Saîd b. Sultân, fildişi ve köle ticaretinin merkezi olan Zengibar'ın stratejik önemini fark ederek burada uzun süreli ikamete başladı — hanedanın ağırlık merkezinin Arap yarımadasından Doğu Afrika'ya kaymasının başlangıcı.",
   kaynak:"TDV `said-b-sultan`: 1828 - Zengibar'a taşındı, fildişi ve köle ticareti için önemli bir merkez olarak tanıdı.", yer_id:"Zanzibar (Zengibar)" },
-
-{ kimlik:"m-015230","toprak":true,  taraflar:["umman"], t:"1837-01-01", b:"Mombasa, Mazrui hanedanından alındı", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri","konu-hanedan"],
-  yer_id:"",
-  d:"Yıllar süren çatışmanın ardından Saîd b. Sultân, Doğu Afrika kıyısındaki önemli liman kenti Mombasa'yı rakip Mazruî hanedanından aldı — Uman'ın Afrika kıyısındaki hâkimiyetinin doruk noktalarından biri.",
-  kaynak:"TDV `said-b-sultan`: 1837 - Mazruî hanedanını yenerek Mombasa'yı fethetti.", yer_id:"Mombasa" },
 
 { kimlik:"m-015303","toprak":false,  taraflar:["umman"], t:"1840-01-01", b:"Zengibar resmen başkent ilan edildi", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"dis", etiket:["idari","siyaset","konu-siyasi","konu-idari","konu-hanedan"],

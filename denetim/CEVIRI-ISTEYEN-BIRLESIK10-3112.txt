@@ -1,0 +1,232 @@
+# birlesik10-3112: ceviri isteyen maddeler ve kunyeler, 639175233 ile metin karsilastirmasi (denetle/ceviri kosturulmadi)
+# kimlik	ne	t	dosya	baslik
+m-005652	b+d+yer	1147-10-24	kronoloji_sinir_iberya3012.js	Afonso Henriques Lizbon'u (Üşbûne) aldı
+m-007125	d+gun+yer+kisiler	1249-01-01	kronoloji_sinir_iberya3012.js	III. Afonso Algarve'nin fethini tamamladı: Portekiz'in güney sınırı çizildi
+m-007980	b+d+gun+yer	1309-09-12	kronoloji_sinir_iberya3012.js	Kastilya Cebelitarık'ı aldı
+m-008184	b+d	1330-07-28	kronoloji_sinir_komsu.js	Velbujd Savaşı: Sırplar Bulgarları yendi, Bulgar Çarı Mihail öldü
+m-008207	b+d+gun+yer	1333-06-21	kronoloji_sinir_iberya3012.js	Merînîler Cebelitarık'ı geri aldı
+m-008349	gun	1344-03-26	kronoloji_cok_ispanya.js	Cezîretülhadrâ kaybedildi, I. Yûsuf Kastilya ve Aragon ile barışa mecbur kaldı
+m-008653	gun+yer	1369-07-21	kronoloji_sinir_iberya3012.js	Cezîretülhadrâ, Merînî donanması desteğiyle Kastilya'dan geri alındı
+m-008690	yer	1371-11-01	olaylar_2s_0919.js	Selanik despotu Manuel, Serez ve Drama bölgesini Bizans idaresine aldı
+m-008905	d	1390-01-01	olaylar_ek.js	Batı Anadolu beyliklerinin ilhakı: Saruhan, Aydın, Menteşe
+m-008966	gun	1393-09-01	olaylar_ek.js	Dobruca'nın katılışı
+m-008967	gun	1393-09-01	olaylar_ek5.js	Karadeniz kıyısında Varna'nın alınışı
+m-009119	d+yer	1402-09-15	olaylar_ek5.js	Timur Anadolu beyliklerini yeniden kurdu — Türk birliği dağıldı
+m-009392	d	1423-02-09	olaylar_ek5.js	Karamanoğlu Mehmed Bey Antalya önünde öldü, Teke ili bütünüyle Osmanlı'ya geçti
+m-009772	d	1456-06-04	olaylar_ek.js	Atina'nın fethi
+m-009826	b+d+gun	1461-08-15	kronoloji_akkoyunlu.js	Uzun Hasan Trabzon’un fethini engelleyemedi
+m-009838	b+d+gun+yer	1462-08-20	kronoloji_sinir_iberya3012.js	Kastilya Cebelitarık'ı kesin olarak aldı
+m-009874	b+d	1465-01-01	kronoloji_kuzeyafrika.js	Son Merînî sultanı Abdülhak öldürüldü, hanedan sona erdi
+m-009964	d	1471-08-24	olaylar_ek13.js	Arzila'nın Portekiz tarafından alınışı — Fas kıyısında ikinci köprübaşı
+m-009965	d	1471-08-28	kronoloji_portekiz.js	Tanca'nın fethi
+m-010020	d	1476-03-01	kronoloji_cok_ispanya.js	Toro Savaşı — Kastilya veraset savaşında İsabel tarafı üstün geldi
+m-010201	yer	1490-01-01	kronoloji_gurcistan.js	Samçhe (Meskheti) Atabekliği'nin tam bağımsızlaşması
+m-010391	b+d+yer	1503-09-01	kronoloji_sinir_iberya3012.js	Portekizliler Koçin'de Hindistan'daki ilk kalelerini kurmaya başladı
+m-010393	b+d+yer	1503-01-01	kronoloji_sinir_iberya3012.js	Portekizliler Kolam'da fabrika kurdu
+m-010617	b+d	1516-08-28	olaylar_ek5.js	Halep ve Rakka'nın Osmanlı hâkimiyetine girişi
+m-010953	b+yer	1535-01-01	kronoloji_cok_gurcistan.js	Güryel, Acara ve Çaneti'yi Samtshe atabekliğinden geri aldı
+m-010969	b+d	1535-09-22	olaylar_ek6.js	Van’ın Tahmasb’ın eline düşmesi (Osmanlı tutumu 1534-35’te sona erdi)
+m-011058	b	1540-10-03	olaylar_ek5.js	Anabolu (Nauplion) ve Benefşe'nin (Monemvasia) antlaşmayla devralınması
+m-011131	b+d+yer	1547-01-01	olaylar_ek6.js	Bayezid ve Erciş’in Safevî hâkimiyetine geçmesi
+m-011190	yer	1551-01-01	olaylar_ek5.js	Ardahan ve Çıldır havzasının alınması
+m-011334	d	1558-01-01	kronoloji_sinir_dogu_500_1281.js	Portekiz Maldivleri (Malé) işgal etti
+m-011571	d	1573-05-03	kronoloji_sinir_dogu_500_1281.js	Portekizliler Maldivlerden çıkarıldı (Malé)
+m-011731	b+d+gun	1583-08-01	olaylar_ek5.js	Bakü’nün alınışı
+m-011999	b+d+yer	1603-01-01	olaylar_p0049.js	Şah Abbas Tiflis'i geri aldı — Kartli'de Osmanlı idaresinin sonu
+m-012334	d	1635-01-01	olaylar_ek6.js	Yemen'in kaybı — Kāsımî imamlarının hâkimiyeti
+m-012347	d	1635-10-22	kronoloji_arabistan.js	Osmanlı çekilişi tamamlandı — imamet bağımsızlığını kazandı
+m-012595	gun	1657-11-12	olaylar_ek8.js	Limni ve Semadirek'in geri alınışı
+m-012704	b+d+yer	1668-02-13	kronoloji_sinir_iberya3012.js	Lizbon Antlaşması: İspanya Portekiz'in bağımsızlığını tanıdı
+m-012893	d+gun	1687-07-24	olaylar_ek6.js	Balyabadra'nın (Patras) kaybı — Mora'nın kuzey kapısı
+m-012919	d	1688-06-22	olaylar_ek5.js	Lipova (Lippa) Caraffa'ya teslim oldu — Avusturya eline geçti
+m-012964	b+d+gun+yer	1691-11-05	olaylar_senusi_0919.js	Lugos ve Karánşebeş Habsburg işgaline girdi (1691-1695)
+m-013003	b+d	1695-01-01	kronoloji_sinir_nokta3.js	İspanyol valisi Quiroga Tinian'ı boyun eğdirdi, adanın Chamorro halkını Guam'a sürdü.
+m-013021	d	1696-08-06	olaylar_ek3.js	Azak Kalesi'nin kaybı
+m-013142	b+d+gun	1708-01-20	olaylar_ek5.js	Vahran'ın (Oran) İspanyollardan alınışı
+m-013228	b+d+yer	1714-09-11	kronoloji_sinir_iberya3012.js	Barselona'nın düşüşü: Katalan direnişinin sonu
+m-013233	d+gun	1715-09-25	olaylar.js	Suda ve Spinalonga kalelerinin fethi — Girit'te son Venedik izinin silinmesi
+m-013236	d+gun	1715-07-03	olaylar_ek6.js	Gördüs'ün (Korint) geri alınışı
+m-013238	d	1715-07-01	olaylar_ek.js	Mora'nın geri alınışı
+m-013269	d	1717-08-18	olaylar_ek.js	Belgrad'ın ikinci kez kaybı — Prens Eugen'in kuşatması
+m-013354	d	1723-08-06	olaylar_p0917kosu13.js	Rus kuvvetlerinin Bakü'yü alması
+m-013397	d	1727-07-05	olaylar_ek2.js	İlk Osmanlı matbaası kuruldu
+m-013442	d	1733-05-01	olaylar_ek5.js	Humbaracı Ocağı'nın Avrupa usulünde ıslahı ve Humbarahâne'nin kurulması
+m-013454	d	1734-05-31	olaylar_p0063.js	Nâdir'in Rus elçisi Golitsın'a tehdidi: Hazar eyaletleri ve Derbend verilmezse Osmanlı ile anlaşacak
+m-013487	d	1736-06-19	olaylar_p0063.js	Kılburun Kalesi'nin Leontiev'e teslimi
+m-013586	d	1744-01-01	olaylar_ek5.js	Dir'iye İttifakı — Necid'de ilk Suûdî Emirliği'nin kuruluşu
+m-013833	d+gun	1770-08-30	olaylar_p0917kosu13.js	Kili Kalesi'nin Repnin'e teslimi
+m-013835	d	1770-09-27	olaylar_ek6.js	Bender'in Ruslara kaybı
+m-013836	gun	1770-10-01	olaylar_p0917kosu13.js	Dinyester ağzında Akkirman Kalesi düştü
+m-014115	d+gun	1789-11-09	olaylar_p0917kosu13.js	Avusturya ordusunun (Coburg) Bükreş'i işgali
+m-014141	d+gun+kisiler	1790-10-01	olaylar_p0917kosu13.js	Kili Kalesi'nin Ruslara teslimi
+m-014356	b+d	1798-12-09	kronoloji_italya.js	Savoya kralı Piyemonte'den çekildi: Fransız işgali altında geçici hükümet
+m-014537	b	1806-12-25	olaylar_p0056.js	Miloradoviç’in Bükreş önüne varması: Eflak’ın Rus işgali
+m-014625	d	1810-07-11	olaylar_ek6.js	Sohum'un Ruslara kaybı — Doğu Karadeniz kıyısının açılması
+m-014707	d	1813-10-24	kronoloji_sinir_komsu.js	Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı
+m-014869	b+d+gun+yer	1821-09-16	olaylar_0073_iran_yanya.js	Osmanlı-İran savaşı: İran ordusu sınırı geçip Bayezid’e yürüdü
+m-014870	b+d+gun+yer	1821-10-23	olaylar_0073_iran_yanya.js	Süleymaniye’nin İran işgali: Bağdat eyaletine yürüyüş
+m-015703	d	1860-08-23	kronoloji_sinir_asya.js	Lizbon Antlaşması yürürlükte — Timor'da ilk Hollanda–Portekiz sınırı
+m-016577	b	1899-02-12	kronoloji_sinir_nokta3.js	İspanya, Tinian'ın da içinde olduğu Kuzey Mariana Adaları'nı Almanya'ya sattı.
+m-017642	d	1921-06-01	olaylar_p0049.js	İtalyanlar Antalya'yı boşaltmaya başladı
+m-023056	b	1214-11-02	devletler.js#trabzon-rum	Anadolu Selçuklu Sultanı I. İzzeddin Keykâvus Sinop'u aldı; Trabzon batı topraklarını yitirdi ve 1243'e kadar Selçuklu tâbiliği sürdü.
+m-024071	b	1388-01-01	devletler.js#vidin-carligi	İvan Sracimir Osmanlı üst hâkimiyetini tanıdı; Vidin tâbi çarlık oldu
+m-024302	b	1402-07-28	devletler.js#taceddin	Ankara Savaşı’ndan sonra Timur’un himayesinde yeniden bağımsız davrandı
+m-024467	b	1430-01-01	devletler.js#ahaya-prinkepsligi	Patras ve prinkepsliğin toprakları Mora Despotluğu'na geçti; Prens Centurione'ye yalnız Arkadia (Kyparissia) kaldı
+m-038421	b+d+yer	1158-06-28	kronoloji_sinir_iberya3012.js	Afonso Henriques Alcácer do Sal'ı aldı
+m-038438	b+d+yer	1189-09-03	kronoloji_sinir_iberya3012.js	I. Sancho Silves'i aldı
+m-038445	b+d+yer	1191-01-01	kronoloji_sinir_iberya3012.js	Muvahhidler Silves'i ve Alcácer do Sal'ı geri aldı
+m-038466	b+d+yer	1230-01-01	kronoloji_sinir_iberya3012.js	Elvas kesin olarak Portekiz'e geçti
+m-038576	b+d+yer	1420-01-01	kronoloji_sinir_iberya3012.js	Madeira ve Porto Santo'da Portekiz iskânı başladı
+m-038705	b+d	1531-01-01	kronoloji_portekiz_c.js	Kral, Martim Afonso de Sousa'yı Brezilya'ya gönderdi
+m-038797	b+d+yer	1641-08-01	kronoloji_sinir_iberya3012.js	Hollandalılar Luanda'yı ve Benguela kıyısını ele geçirdi
+m-038806	b+d+yer	1648-08-18	kronoloji_sinir_iberya3012.js	Brezilya'dan gelen Portekiz seferi Luanda'yı geri aldı
+m-038831	b+d+yer	1663-06-08	kronoloji_sinir_iberya3012.js	Ameixial Savaşı: Portekiz İspanyol ordusunu yendi, Évora'nın yolu açıldı
+m-038874	b+d+yer	1706-07-02	kronoloji_sinir_iberya3012.js	Portekiz-İngiliz ordusu Madrid'e girdi
+m-940671	b+d	1772-09-13	kronoloji_sinir_komsu.js	I. Polonya taksimi: Prusya komisyonu Pomeranya voyvodalığını fiilen teslim aldı
+m-944001	YENI	1460-01-01	kronoloji_atina_dukaligi.js	Franco Acciaiuoli öldürüldü; İstefe (Tebai) ve Livadya doğrudan Osmanlı idaresine geçti
+m-944002	YENI	1335-01-01	kronoloji_sinir_komsu.js	III. Andronikos Epir garnizonlarını Tesalya'dan çıkardı; Tırhala ve Kalabaka Bizans'a bağlandı
+m-948013	YENI	1689-10-21	olaylar_ek5.js	Avusturya kuvvetleri Priştine'de — Kosova'nın işgali
+m-948014	YENI	1689-10-26	olaylar_ek5.js	Piccolomini Üsküp'ü yaktırdı
+m-948015	YENI	1689-11-06	olaylar_ek5.js	Piccolomini Prizren'e girdi
+m-948016	YENI	1690-01-02	olaylar_ek5.js	Kaçanik zaferi — Kosova geri alındı
+m-948017	YENI	1690-08-12	olaylar_ek5.js	Benefşe'nin (Monemvasia) Venedik'e kaybı — Mora'daki son kale
+m-948018	YENI	1715-09-07	olaylar_ek5.js	Benefşe'nin (Monemvasia) geri alınışı
+m-948019	YENI	1821-08-03	olaylar_ek5.js	Benefşe'nin (Monemvasia) Yunan isyancılara teslimi
+m-949033	YENI	1386-10-24	kronoloji_sinir_beylik3012.js	Niksar Kadı Burhâneddin’e teslim oldu
+m-949034	YENI	1398-07-01	kronoloji_sinir_beylik3012.js	Tâceddinoğulları Osmanlı’yı metbû tanıdı
+m-949035	YENI	1456-01-01	kronoloji_sinir_beylik3012.js	Karamanoğlu İbrahim Bey Tarsus’u ele geçirdi
+m-949036	YENI	1457-01-01	kronoloji_sinir_beylik3012.js	Memlükler Tarsus’u Karamanoğulları’ndan geri aldı
+m-949037	YENI	1467-08-02	kronoloji_sinir_beylik3012.js	Dulkadiroğulları Tarsus’u aldı
+m-949038	YENI	1471-06-20	kronoloji_sinir_beylik3012.js	Emîr Yeşbek Tarsus’u Dulkadiroğulları’ndan geri aldı
+m-949039	YENI	1485-05-16	kronoloji_sinir_beylik3012.js	Karagöz Paşa Adana ve Tarsus’u aldı
+m-949040	YENI	1486-01-07	kronoloji_sinir_beylik3012.js	Memlükler Adana ve Tarsus’u geri aldı
+m-949041	YENI	1488-04-01	kronoloji_sinir_beylik3012.js	Hadım Ali Paşa Adana ve Tarsus’a yeniden girdi
+m-949042	YENI	1488-11-06	kronoloji_sinir_beylik3012.js	Adana kalesi Memlüklere teslim oldu
+m-949043	YENI	1402-09-15	kronoloji_sinir_beylik3012.js	Antalya dışındaki Teke ili Karamanoğulları’na geçti
+m-949045	YENI	1605-03-12	kronoloji_sinir_beylik3012.js	Kaheti Osmanlı tâbiliğinden çıkıp Safevîlere bağlandı
+m-949046	YENI	1549-12-15	kronoloji_sinir_beylik3012.js	Gonio kalesi Batum sancakbeyinin merkezi oldu; Hopa kıyısı Osmanlı’da
+m-952095	YENI	1411-01-01	kronoloji_sinir_iberya3012.js	Cebelitarık Gırnata'ya başkaldırıp Merînîlere bağlandı
+m-952096	YENI	1414-01-01	kronoloji_sinir_iberya3012.js	Gırnata Cebelitarık'ı geri aldı
+m-952097	YENI	1217-10-18	kronoloji_sinir_iberya3012.js	Portekiz Alcácer do Sal'ı geri aldı
+m-952098	YENI	1657-01-01	kronoloji_sinir_iberya3012.js	İspanyollar Olivença'yı aldı
+m-952099	YENI	1801-06-06	kronoloji_sinir_iberya3012.js	Badajoz Antlaşması: Olivença İspanya'ya geçti
+m-952100	YENI	1808-11-01	kronoloji_sinir_iberya3012.js	Fransızlar Bilbao'yu aldı
+m-952101	YENI	1808-11-16	kronoloji_sinir_iberya3012.js	Soult Santander'e girdi
+m-952102	YENI	1809-01-06	kronoloji_sinir_iberya3012.js	Napoleon karargâhını Valladolid'e taşıdı
+m-952103	YENI	1810-01-23	kronoloji_sinir_iberya3012.js	Sebastiani Jaén'i aldı
+m-952104	YENI	1810-02-05	kronoloji_sinir_iberya3012.js	Sebastiani Málaga'yı aldı
+m-952105	YENI	1812-07-30	kronoloji_sinir_iberya3012.js	Fransızlar Valladolid'i boşalttı
+m-952106	YENI	1812-08-03	kronoloji_sinir_iberya3012.js	Santander kurtuldu
+m-952107	YENI	1812-08-13	kronoloji_sinir_iberya3012.js	Bilbao iki haftalığına İspanyollara geçti
+m-952108	YENI	1812-09-03	kronoloji_sinir_iberya3012.js	Fransızlar Málaga ve Antequera'dan çekildi
+m-952109	YENI	1812-09-07	kronoloji_sinir_iberya3012.js	Wellington Valladolid'e girdi
+m-952110	YENI	1812-09-17	kronoloji_sinir_iberya3012.js	Fransızlar Jaén'den çekildi
+m-952111	YENI	1812-10-29	kronoloji_sinir_iberya3012.js	Fransızlar Valladolid'e döndü
+m-952112	YENI	1813-06-03	kronoloji_sinir_iberya3012.js	Fransızlar Valladolid'i son kez boşalttı
+m-952113	YENI	1813-06-23	kronoloji_sinir_iberya3012.js	Fransızlar Bilbao'dan çekildi
+m-952114	YENI	1809-01-01	kronoloji_sinir_iberya3012.js	Lapisse'in tümeni Salamanca'ya yerleşti
+m-952115	YENI	1809-10-24	kronoloji_sinir_iberya3012.js	Fransızlar Salamanca'yı kısa süre için boşalttı
+m-952116	YENI	1809-11-20	kronoloji_sinir_iberya3012.js	Del Parque Salamanca'ya yeniden girdi
+m-952117	YENI	1812-06-17	kronoloji_sinir_iberya3012.js	Wellington Salamanca'ya girdi
+m-952118	YENI	1812-11-15	kronoloji_sinir_iberya3012.js	Fransızlar Salamanca'yı geri aldı
+m-952119	YENI	1813-05-26	kronoloji_sinir_iberya3012.js	Fransızlar Salamanca'dan son kez çıkarıldı
+m-952120	YENI	1808-12-11	kronoloji_sinir_iberya3012.js	Fransızlar Toledo'ya girdi
+m-952121	YENI	1810-10-01	kronoloji_sinir_iberya3012.js	Masséna'nın ordusu Coimbra'ya girdi
+m-952122	YENI	1812-08-14	kronoloji_sinir_iberya3012.js	Fransızlar Toledo'yu boşalttı
+m-952123	YENI	1812-12-01	kronoloji_sinir_iberya3012.js	Soult karargâhını Toledo'da kurdu
+m-952124	YENI	1813-05-21	kronoloji_sinir_iberya3012.js	Son Fransız kolu Toledo'dan çekildi
+m-952125	YENI	1512-01-01	kronoloji_sinir_iberya3012.js	Portekiz Kilve'deki kalesini boşalttı
+m-952126	YENI	1663-05-22	kronoloji_sinir_iberya3012.js	İspanyol ordusu Évora'ya girdi
+m-952127	YENI	1505-10-18	kronoloji_sinir_iberya3012.js	Portekiz Kannûr'da kale kurdu
+m-952128	YENI	1505-09-04	kronoloji_sinir_iberya3012.js	Portekiz Sofala'ya yerleşti
+m-952129	YENI	1505-07-24	kronoloji_sinir_iberya3012.js	Portekizliler Kilve'yi aldı
+m-952130	YENI	1521-01-01	kronoloji_sinir_iberya3012.js	Portekiz Çaul'da kale kurdu
+m-954004	YENI	1360-01-01	olaylar_ek20.js	Celâyirli Üveys Ahicuk'u ortadan kaldırıp Arran'ı aldı
+m-954006	YENI	1391-01-01	olaylar_ek20.js	Damala baronluğu Ahaya'nın elinden çıktı
+m-954007	YENI	1432-01-01	devletler.js#ahaya-prinkepsligi	Son prens Centurione Zaccaria öldü; Arkadia (Kyparissia) da Mora Despotluğu'na geçti
+m-954008	YENI	1360-01-01	devletler.js#cobaniler	Çobanlı emiri Ahicuk idam edildi; Arran Celâyirlilere geçti
+m-956001	YENI	1324-01-01	kronoloji_sinir_avrupa_bati.js	Gravinalı John Orsini kontlarını Kefalonya ve Zaklise’den çıkardı
+m-956002	YENI	1357-01-01	kronoloji_sinir_avrupa_bati.js	Leonardo Tocco Kefalonya kontu oldu
+m-956003	YENI	1362-01-01	kronoloji_sinir_avrupa_bati.js	Ayamavra ile Vonitsa Leonardo Tocco’ya geçti
+m-956004	YENI	1331-01-01	kronoloji_sinir_avrupa_bati.js	Brienne’li Walter Ayamavra ile Vonitsa’yı aldı
+m-956005	YENI	1300-01-01	kronoloji_sinir_avrupa_bati.js	Ayamavra Orsini ailesine geçti
+m-956006	YENI	1481-01-01	kronoloji_sinir_avrupa_bati.js	Antonio Tocco Kefalonya ile Zaklise’yi geri aldı
+m-956007	YENI	1483-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Kefalonya’yı aldı
+m-956008	YENI	1485-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Kefalonya’yı Osmanlı’ya bıraktı
+m-956009	YENI	1502-08-30	kronoloji_sinir_avrupa_bati.js	Venedik Ayamavra’yı ele geçirdi
+m-956010	YENI	1503-08-31	kronoloji_sinir_avrupa_bati.js	Ayamavra Osmanlı’ya geri verildi
+m-956011	YENI	1716-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Ayamavra’yı yeniden aldı
+m-956012	YENI	1717-10-01	kronoloji_sinir_avrupa_bati.js	Venedik Preveze ile Vonitsa’yı aldı
+m-956020	YENI	1798-10-06	kronoloji_sinir_avrupa_bati.js	Rus-Osmanlı donanması İyon adalarını Fransızlardan almaya başladı
+m-956021	YENI	1799-03-05	kronoloji_sinir_avrupa_bati.js	Korfu’daki Fransız garnizonu Rus-Osmanlı donanmasına teslim oldu
+m-956022	YENI	1809-10-02	kronoloji_sinir_avrupa_bati.js	İngilizler Zaklise’yi Fransızlardan aldı
+m-956023	YENI	1814-03-22	kronoloji_sinir_avrupa_bati.js	Parga halkı kasabayı İngilizlere teslim etti
+m-956024	YENI	1814-05-01	kronoloji_sinir_avrupa_bati.js	Fransızlar Korfu’yu İngilizlere bıraktı
+m-956030	YENI	1456-05-01	kronoloji_sinir_avrupa_bati.js	Limni halkı Osmanlı valisini kabul etti
+m-956031	YENI	1456-09-01	kronoloji_sinir_avrupa_bati.js	Papalık donanması Limni, Semadirek ve Taşoz’u aldı
+m-956032	YENI	1459-01-01	kronoloji_sinir_avrupa_bati.js	Limni yeniden Osmanlı idaresine girdi
+m-956033	YENI	1459-09-01	kronoloji_sinir_avrupa_bati.js	Osmanlı donanması Taşoz ile Semadirek’i geri aldı
+m-956034	YENI	1464-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Limni’yi aldı
+m-956035	YENI	1466-01-01	kronoloji_sinir_avrupa_bati.js	Venedik İmroz, Taşoz ve Semadirek’i aldı
+m-956036	YENI	1470-06-01	kronoloji_sinir_avrupa_bati.js	Osmanlı donanması İmroz’u geri aldı
+m-956037	YENI	1479-01-25	kronoloji_sinir_avrupa_bati.js	Venedik Limni, Taşoz ve Semadirek’i Osmanlı’ya bıraktı
+m-956040	YENI	1460-09-01	kronoloji_sinir_avrupa_bati.js	Monemvasia papalığın himayesine girdi
+m-956041	YENI	1464-01-01	kronoloji_sinir_avrupa_bati.js	Monemvasia Venedik idaresine geçti
+m-956045	YENI	1309-01-01	kronoloji_sinir_avrupa_bati.js	Çuha Adası Venier ailesine döndü
+m-956046	YENI	1378-01-01	kronoloji_sinir_avrupa_bati.js	Arnavut beyi Ghin Boua Spata İnebahtı’yı aldı
+m-956047	YENI	1296-01-01	kronoloji_sinir_avrupa_bati.js	Bonifacio da Verona Karistos’u Bizans’tan geri aldı
+m-956048	YENI	1365-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Karistos baronluğunu satın aldı
+m-956049	YENI	1252-01-01	kronoloji_sinir_avrupa_bati.js	Venedik Girit’in batısında Hanya’yı kurdu
+m-956050	YENI	1532-01-01	kronoloji_sinir_avrupa_bati.js	Andrea Doria Koron’u ele geçirdi
+m-956051	YENI	1534-01-01	kronoloji_sinir_avrupa_bati.js	İspanyollar Koron’u boşalttı
+m-956052	YENI	1798-11-17	kronoloji_sinir_avrupa_bati.js	Ayamavra Rus-Osmanlı donanmasına teslim oldu
+m-956053	YENI	1810-01-01	kronoloji_sinir_avrupa_bati.js	İngilizler Ayamavra’yı Fransızlardan aldı
+m-957001	YENI	1821-11-08	olaylar_ek5.js	İran ordusu Van Gölü çevresini işgal etti: Erciş, Bitlis, Muş ve Ahlat
+m-957002	YENI	1822-05-05	olaylar_ek5.js	Süleymaniye cephesinde İran yanlısı Abdullah Paşa yenildi
+m-957003	YENI	1804-07-01	olaylar_bk_zincir_1024.js	Ruslar Gümrü’de garnizon kurdu
+m-957004	YENI	1821-04-13	olaylar_ek5.js	İstefe ve Livadya Yunan isyancıların eline geçti
+m-957005	YENI	1821-06-21	olaylar_ek5.js	Osmanlı kuvvetleri Livadya ve İstefe’yi geri aldı
+m-957006	YENI	1821-10-22	olaylar_ek5.js	Osmanlı kuvvetleri İstefe ve Livadya’dan çekildi
+m-957007	YENI	1826-06-28	olaylar_ek5.js	Reşid Paşa Doğu Yunanistan’a girdi: İstefe ve Livadya Osmanlı garnizonunda
+m-957008	YENI	1828-10-05	olaylar_ek5.js	Yunan kuvvetleri Livadya ve İstefe’yi aldı
+m-957009	YENI	1690-11-01	olaylar_ek5.js	Osmanlı Banat kalelerini geri aldı: Lipova, Lugos ve Karánşebeş
+m-957010	YENI	1691-09-12	olaylar_ek5.js	Lipova yeniden Avusturya’ya geçti
+m-991260	YENI	1708-04-03	olaylar_ek5.js	Mersalkebîr'in İspanyollardan alınışı
+# KUNYE
+cobaniler	ozet		devletler.js	Çobânîler (Çûbânîler)
+dobruca-despotlugu	ozet		devletler.js	Dobruca Prensliği (Dobrotiç Devleti)
+kartli-kralligi	ozet		devletler.js	Kartli Krallığı
+taceddin	ozet		devletler.js	Tâceddinoğulları (Canik)
+teke	ozet		devletler.js	Tekeoğulları
+# SILINEN (cevirisi dusecek)
+m-004818
+m-005496
+m-005592
+m-005651
+m-008205
+m-008426
+m-010493
+m-010954
+m-011337
+m-011572
+m-012265
+m-012703
+m-013312
+m-013396
+m-013444
+m-013590
+m-014410
+m-017824
+m-017825
+m-017860
+m-017879
+m-024906
+m-025715
+m-038415
+m-038518
+m-038557
+m-038562
+m-038629
+m-038636
+m-038756
+m-038830

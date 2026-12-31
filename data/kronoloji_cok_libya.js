@@ -42,6 +42,18 @@
 
 window.KRONOLOJI_COK_LIBYA = [
 
+{ kimlik:"m-943179","toprak":true,  t:"1350-01-01", b:"Kanem'in Fizan'daki denetimine ilişkin son tanıklık (yaklaşık yıl)", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-siyasi"], yer_id:"Zilla (Zella)", devlet:"kanem-bornu", taraflar:["kanem-bornu"],
+  d:"On dördüncü yüzyıl ortasında el-Ömerî, Kanem ülkesinin Mısır yönünde Fizan'ın kuzeydoğusundaki Zella'da başladığını yazdı. Bu tarihten sonra Kanem'in Fizan'ı denetlediğini gösteren tanık yoktur; bölgede bağımsız devletler vardı, adları bilinmediğinden harita Osmanlı ya da Evlâd-ı Muhammed dönemine kadar boş bırakılır.",
+  kaynak:"UNESCO General History of Africa IV (1984), D. Lange, «The kingdoms and peoples of Chad», s. 251-252 (tam metin okundu) · B. G. Martin, JAH 10 (1969), yayıncı özeti (bağımsız devletler)",
+  ic_not:"1350 yılı yaklaşıktır: metin 'XIV. yüzyıl ortası' der. Gün ve yıl uydurulmadı, yüzyıl ortası yıl düzeyinde yazıldı." },
+
+{ kimlik:"m-943177","toprak":true,  t:"1550-01-01", b:"Fizan'da Evlâd-ı Muhammed sultanlığı (yaklaşık yıl)", tur:"kurulus", onem:2, dunya:1, kapsam:"ic",
+  etiket:["siyasi","konu-siyasi"], yer_id:"Murzuk (Fizan)", devlet:"fezzan", taraflar:["fezzan"],
+  d:"Fizan'da Murzuk merkezli Evlâd-ı Muhammed (Fasîler) hanedanı hâkim oldu. Kuruluş yılı kesin değildir; yaklaşık 1550 gösterilir.",
+  kaynak:"UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler; YIL VERMEZ. 1550 yılı fezzan künyesinden alınmıştır, akademik metinde okunmadı.",
+  ic_not:"BEYANLI YAKLAŞIKLIK: 1550 hiçbir okunmuş akademik metinde yoktur (künye konvansiyonu). Martin, JAH 10 (1969) metni kapalı, özetinde ne yıl ne hanedan adı var. TDV fizan Evlâd-ı Muhammed'i XVI. yy başına koyar (devletler.js künyesindeki alıntı; bu oturumda okunmadı); çelişki açık." },
+
 { kimlik:"m-010681","toprak":true,  t:"1519-01-01", b:"Tâcûrâ heyeti İstanbul'da — Hadım Murad Ağa beylerbeyi unvanıyla gönderildi", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi","konu-siyasi"], yer_id:"Trablus", taraflar:["ispanya"],
   d:"İspanyol işgalinden kaçıp Tâcûrâ'ya sığınan Trablus halkı İstanbul'a heyet göndererek yardım istedi. Divân-ı Hümâyun, Hadım Murad Ağa'yı bir filo ve askerle beylerbeyi unvanıyla bölgeye yolladı; birlikler Tâcûrâ'da toplandı. Böylece Trablus'un 1551 fethine uzanan Osmanlı varlığı İspanyol kalesinin kapısında kurulmuş oldu.",
@@ -342,12 +354,12 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"Ağustos 1914 (TDV gün vermez)",
   ic_not_d:"Harita 1912-10-18'den beri Fizan'ı italya gösteriyor — CAKISMA." },
 
-{ kimlik:"m-017039","toprak":true,  t:"1915-01-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+{ kimlik:"m-017039","toprak":true,  t:"1915-11-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Sellûm", taraflar:["senusi","ingiltere"],
   d:"Osmanlı ve Alman subaylarının ısrarıyla Ahmed Şerîf, Mısır'daki İngilizlere saldırı emri verdi; Nûri Bey Alman denizaltısıyla gelmişti. Başlangıçta başarılı olan Osmanlı-Senûsî kuvvetleri Kasım 1915'te sınırdaki Sellûm'u ele geçirdi. Hedef Süveyş'i tehdit ederek İngiliz ordusunu iki ateş arasında bırakmaktı.",
-  kaynak:"TDV `senusi-ahmed-serif`: \"Osmanlı-Senûsî kuvvetleri başlangıçta başarılı oldu, 1915 Kasımında Sellûm ele geçirildi\"",
+  kaynak:"A. P. Wavell, The Palestine Campaigns (1928), s. 36: çatışma Kasım 1915'te başladı, Sellûm boşaltıldı (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `senusi-ahmed-serif`: \"Osmanlı-Senûsî kuvvetleri başlangıçta başarılı oldu, 1915 Kasımında Sellûm ele geçirildi\"",
   gun:"Kasım 1915 (TDV gün vermez)",
-  ic_not_d:"Brif kuralı gereği t yıl başı; olay Kasım 1915 (1915-04-29 maddesinden SONRA). Harita Sellûm'u bu dönemde Senûsî göstermiyor — CAKISMA." },
+  ic_not_d:"Haritada Sellûm Senûsî işgali olarak yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür","kesinlik":"ay"},
 
 { kimlik:"m-017056","toprak":false,  t:"1915-04-29", b:"Sirt yönünde ilerleyen İtalyan ordusu ağır yenilgiye uğradı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Sirte", taraflar:["senusi","italya"],

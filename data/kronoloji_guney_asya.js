@@ -323,15 +323,11 @@ window.KRONOLOJI_GUNEY_ASYA = [
 // künye: racput  ·  1281-01-01 → 1923-10-29  ·  642 yıl
 // ═══════════════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-007888","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1301-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 700/1301 — yalnız yıl; eski gün 1301-07-11 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-007888","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1301-07-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 700/1301 — yalnız yıl; eski gün 1301-07-11 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri","konu-kisiler"], yer_id:"",
   d:"[Racput — Çevhân] Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu.", ic_not_d:"yer_id boş: Ranthambor atlasın yerleşim kayıtlarında yok.",
-  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\"" },
+  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\" · TARİH (30.12.2026 HAVVA, ay düzeyi): Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301" },
 
-{ kimlik:"m-007916","toprak":true,  taraflar:["racput"], t:"1303-08-26", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 703/1303 — yıl teyitli; gün sınıra bağlı (yerleşim kırılması) olduğu için korunur (KASA SALI kuyruğu, KASA 4 Kasım 2026)", b:"Çitor Kalesi Alâeddin Halacî'nin eline geçti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","kusatma","toprak-kayip","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
-  d:"[Racput — Guhila/Mevâr] Racputana'nın en güçlü kalesi, aylarca süren kuşatmanın sonunda düştü ve sultan kaleyi oğlu Hızır Han'a verdi. Çitor'un ilk düşüşü, Mevâr'ın siyasî merkezini kaybettiği ve yeniden kuruluşunu dağlarda arayacağı uzun bir dönemi başlattı.",
-  kaynak:"V. A. Smith, The Oxford History of India (1919), https://archive.org/details/oxfordhistoryofi00smituoft · J. Tod, Annals and Antiquities of Rajasthan, c. I (ed. W. Crooke, 1920), https://archive.org/details/annalsantiquitie01todj (19.12.2026 okundu). Kaynağın verdiği: 1303 [yalnız yıl teyitli; gün teyitsiz]", ic_not_kaynak:"(`citor` 302)" },
 
 { kimlik:"m-007994","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1311-01-01", b:"Calor'un düşmesiyle Racputana'nın batı direnişi kırıldı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"",
@@ -383,10 +379,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Racput — Mevâr] Çitor'un savunulamayacağını gören rânâ, Aravalli dağlarının içinde göl kenarında yeni bir başşehir kurdu. Coğrafyayı savunma stratejisine çeviren bu tercih, Mevâr'ın Bâbürlü baskısı altında varlığını sürdürmesini sağladı.",
   kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 (Udaipur State, History) s.89: \"Udai Singh (1537-72). He founded Udaipur city in 1559\"; archive.org/details/imperialgazettee24grea" },
 
-{ kimlik:"m-011605","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1576-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] C. Talbot, The Last Hindu Emperor (CUP 2015) böl.5; JESHO 55 (2012): 1576 — yalnız yıl; eski gün 06-18 okunmadı (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Haldigâtî Muharebesi: Mahârânâ Pratap ile Bâbürlü ordusu çarpıştı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-011605","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1576-06-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] C. Talbot, The Last Hindu Emperor (CUP 2015) böl.5; JESHO 55 (2012): 1576 — yalnız yıl; eski gün 06-18 okunmadı (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Haldigâtî Muharebesi: Mahârânâ Pratap ile Bâbürlü ordusu çarpıştı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","direnis","konu-askeri","konu-isyan"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr / Bâbürlü] Ekber'in Racput kumandanı Man Singh'in yönettiği ordu ile Mahârânâ Pratap'ın kuvvetleri dar bir dağ geçidinde karşılaştı. Muharebe Bâbürlü lehine bitse de Pratap ele geçirilemedi ve dağlarda yirmi yıl süren bir gerilla direnişi başlattı — Racputların Racputlarla savaştığı bu meydan, imparatorluğun hem gücünün hem çelişkisinin resmidir. (Haldigâtî geçidi Udeypûr'un kuzeyindedir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.90: \"suffered a severe defeat at Haldighat in 1576\"; Tod, Annals and Antiquities of Rajasthan (Bundi bölümü): S.1632 = 1576 \"Rana Pertap fought the battle of Huldighat against Sultan Selim\"" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.90: \"suffered a severe defeat at Haldighat in 1576\"; Tod, Annals and Antiquities of Rajasthan (Bundi bölümü): S.1632 = 1576 \"Rana Pertap fought the battle of Huldighat against Sultan Selim\" · TARİH (30.12.2026 HAVVA, ay düzeyi): G.N. Sharma, Mewar and the Mughal Emperors (1954); HCIP VII: Haziran 1576" },
 
 { kimlik:"m-011899","toprak":false,  taraflar:["racput"], t:"1597-01-19", b:"Mahârânâ Pratap öldü", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["olum","hukumdar","konu-kisiler","konu-hanedan"], yer_id:"Udeypûr (Udaipur)",
@@ -538,10 +534,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Travankur — Venâd] Pândya taht kavgasından yararlanan Venâd kralı Madurai'yi ve ardından Kançipuram'ı aldı; kendini bütün Güney Hindistan'ın hükümdarı ilân etti. Zafer kalıcı olmadı — birkaç yıl içinde Delhi Sultanlığı'nın Dekken seferleri bölgenin bütün dengelerini alt üst etti.", ic_not_d:"yer_id boş: Kançipuram atlasın yerleşim kayıtlarında yok.",
   kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part III-IV (Ravi Varma Kulasekhara, sayfa kaydedilmedi): '46 yaşında, yani 1312 veya 1313'te, Vegavati kıyısında Kançipuram'da taç giydi'" },
 
-{ kimlik:"m-010393","toprak":false,  taraflar:["travankur"], t:"1503-01-01", b:"Portekizliler Kolam'da ticaret merkezi kurdu", tur:"ekonomi", onem:4, dunya:3, kapsam:"dis",
-  etiket:["ticaret","somurge","baharat","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
-  d:"[Travankur — Venâd] Karabiber ticaretinin merkezlerinden Kolam'da açılan Portekiz acentesi, Avrupa'nın Malabar sahiline ilk kalıcı yerleşmesidir. Venâd, komşu Koçin ve Kalikut arasındaki Portekiz rekabetinde denge siyaseti yürütmeyi tercih etti.",
-  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Kollam (Quilon) kasaba maddesi (sayfa kaydedilmedi): '1503'te Portekizliler fabrika ve kale kurdu; 150 yıl sonra Hollandalılar aldı'" },
 
 { kimlik:"m-012633","toprak":true,  taraflar:["travankur"], t:"1661-01-01", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["deniz","somurge","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
@@ -668,10 +660,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Manipûr — Ningthouca] Manipûr'un doğusundaki verimli vadi, İngiliz hakemliğiyle Burma'ya devredildi ve karşılığında krallığa yıllık ödeme bağlandı. Sınır çizen tarafın kendisi olmadığı bir kararla toprak kaybetmek, tâbi devlet olmanın bedeliydi.", ic_not_d:"yer_id boş: Kabav vadisi atlasın kayıtlarında yok.",
   kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Cession of Kabaw Valley, 1834': Grant ve Pemberton 9 Ocak 1834'te Kabaw'i Ava'ya devretti" },
 
-{ kimlik:"m-016434","toprak":false,  taraflar:["manipur"], t:"1891-03-24", b:"Saray darbesi İngiliz müdahalesini tetikledi", tur:"kriz", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-016434","toprak":false,  taraflar:["manipur"], t:"1891-03-24", b:"İngiliz birliklerinin İmphâl baskını Manipûr Savaşı'nı başlattı", tur:"kriz", onem:4, dunya:2, kapsam:"ic",
   etiket:["darbe","kriz","darbe-siyasi","konu-siyasi","konu-darbe","konu-imar"], yer_id:"İmphâl (Manipûr)",
-  d:"[Manipûr — Ningthouca] Tikendracît Singh'in kardeşi Surçandra'yı tahttan indirmesi üzerine İngiliz mukimi duruma el koymak istedi; görüşme çatışmaya döndü ve baş komiser dahil beş İngiliz görevlisi öldürüldü. Küçük bir saray meselesi, bir savaşa dönüştü.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Manipur», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Manipur (19.12.2026 okundu). Kaynağın verdiği: Mart 1891: Quinton Manipur'a yürüdü, Quinton ve dört görevli öldürüldü; saray darbesi 1890 [yalnız yıl ve ay teyitli; gün teyitsiz]" },
+  d:"[Manipûr — Ningthouca] Eylül 1890'daki saray darbesinde Mihrace Surçandra tahtını bırakıp ülkeden ayrıldı, kardeşi Kulaçandra tahta geçti. İngilizler darbenin güçlü adamı veliaht Tikendracît Singh'i tutuklayıp sürmek istedi ve 24 Mart 1891 sabahı evini bastı. Gün boyu süren çatışmanın ardından Assam Baş Komiseri Quinton ve yanındaki İngiliz görevliler sarayda öldürüldü.",
+  kaynak:"Jyotirmoy Roy, History of Manipur (Calcutta: Firma K. L. Mukhopadhyay, 1958), s.120-121 (Eylül 1890 darbesi), s.134-138 (24 Mart 1891 baskını ve idamlar)" },
 
 { kimlik:"m-016435","toprak":true,  taraflar:["manipur"], t:"1891-04-23", b:"Khongcom Muharebesi: Manipûr direnişi kırıldı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"İmphâl (Manipûr)",
@@ -821,10 +813,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"[Travankur] Svâti Tirunal'in himayesinde John Caldecott tarafından kurulan rasathane, yer manyetizması ve meteoroloji ölçümleriyle uluslararası ağlara veri sağladı. Bir Hint prensliğinin kendi parasıyla kurduğu ilk modern bilim kurumlarındandır.",
   kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog · Encyclopaedia Britannica 11. baskı (1911) «Trivandrum», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Trivandrum (19.12.2026 okundu). Kaynağın verdiği: Rasathane Trivandrum'da kuruldu, başına Caldecott geçti; okunan pasajda yıl yok [olay teyitli; tarih teyitsiz]" },
 
-{ kimlik:"m-015400","toprak":false,  taraflar:["travankur"], t:"1846-01-01", b:"Svâti Tirunal'in ölümüyle Karnatik müziğinde bir dönem kapandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-015400","toprak":false,  taraflar:["travankur"], t:"1846-12-01", b:"Svâti Tirunal'in ölümüyle Karnatik müziğinde bir dönem kapandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["muzik","kultur","olum","konu-kisiler","konu-sanat","konu-kultur"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Kendisi de dört yüzü aşkın eser besteleyen kral, Tanjavur'dan gelen müzisyenleri sarayında toplayarak Travankur'u Güney Hindistan müziğinin merkezlerinden biri yaptı. Hükümdarın bizzat besteci olması, prenslik saraylarının sanat hâmiliğinde ne kadar ileri gidebildiğini gösterir.",
-  kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog (19.12.2026 okundu). Kaynağın verdiği: Mihrace 1846'da öldü; son hastalık günü 25 Aralık 1846 [yalnız yıl teyitli; gün teyitsiz]" },
+  kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog (19.12.2026 okundu). Kaynağın verdiği: Mihrace 1846'da öldü; son hastalık günü 25 Aralık 1846 [yalnız yıl teyitli; gün teyitsiz] · TARİH (30.12.2026 HAVVA, ay düzeyi): P. Shungoonny Menon, A History of Travancore (1878), s. 437-440: Aralik 1846" },
 
 // ── MANİPUR ────────────────────────────────────────────────────────────────
 

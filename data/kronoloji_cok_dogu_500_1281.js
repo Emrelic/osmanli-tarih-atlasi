@@ -7688,7 +7688,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1266 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007648","toprak":false,  "odak_yer":["Pekin"], 
+ { "kimlik":"m-007648","toprak":false,  "odak_yer":["Vijaya (Quy Nhơn)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -9874,7 +9874,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 78 aritmetik sivil takvimle 697-03-30…698-03-19 (±2 gün); miladî 697 ile kesişimin ilk günü alındı. Majumdar sefer yılını Haccâc'ın valiliğinin (695) hemen sonrası verir.",
   "ic_not_takvim": "hicrî 78 = 697-03-30…698-03-19 (aritmetik, ±2 gün); kesişimin ilk günü 0697-03-30"
  },
- { "kimlik":"m-002397","toprak":true,  "odak_yer":["Haydarâbâd"], 
+ { "kimlik":"m-002397","toprak":true,  "odak_yer":["Haydarâbâd (Sind)"], 
   "t": "0700-01-01",
   "b": "Dahar tüm Sind'in tek hükümdarı oldu (c.700)",
   "tur": "hukumdar",
@@ -12185,7 +12185,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere dışı (1281 sonrası) ama Karnata künyesi t=1324'ü destekler."
  },
- { "kimlik":"m-008469","toprak":true,  "odak_yer":["Haydarâbâd"], 
+ { "kimlik":"m-008469","toprak":true,  "odak_yer":["Haydarâbâd (Sind)"], 
   "t": "1351-01-01",
   "b": "Sind Hindu Semmî (Samma) kabilesince zaptedildi; Sumra egemenliği bitti",
   "tur": "son",
@@ -13560,50 +13560,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1527 başı ve 1529 (Majumdar VI)",
   "kesinlik": "yil",
   "ic_not": "İlk ayaklanmanın yılı alındı."
- },
- { "kimlik":"m-011337","toprak":true,  "odak_yer":["Lizbon"], 
-  "t": "1558-01-01",
-  "b": "Portekiz Maldivleri işgal etti (965-981 / 1558-1573)",
-  "tur": "isgal",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Malé",
-  "taraflar": [
-   "portekiz",
-   "maldivler-sultanligi"
-  ],
-  "d": "Sultan Ali b. Abdurrahman Portekizlilerle çarpışmada öldürüldü (965/1558, 'eş-Şehîd'); adalar Portekiz kuvvetleri kumandanı Adiri Adiri'nin yönetimine verildi. Maldivli müslümanlar Muhammed el-Hatîb Takurufânu ve kardeşleri liderliğinde direndi.",
-  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"Maldivler 965-981 (1558-1573) yılları arasında Portekiz işgali altında kaldı\"",
-  "gun": "965/1558 (TDV)",
-  "kesinlik": "yil",
-  "ic_not": "Gün yok; hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1558: kesişimin ilk günü 1558-01-01 alındı.",
-  "ic_not_takvim": "Hicrî 965 yılı (1557-10-24 … 1558-10-13 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1558: kesişimin ilk günü 1558-01-01."
- },
- { "kimlik":"m-011572","toprak":true,  "odak_yer":["Lizbon"], 
-  "t": "1573-05-03",
-  "b": "Portekizliler Maldivlerden çıkarıldı; Muhammed Takurufânu sultan ilân edildi",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Malé",
-  "taraflar": [
-   "maldivler-sultanligi",
-   "portekiz"
-  ],
-  "d": "Maldivliler 981/1573'te Portekizlileri adalardan çıkardı ve Muhammed Takurufânu 'el-Kebîr' unvanıyla sultan ilân edildi; saltanatı (1573-1585) Maldivlerin en huzurlu dönemlerinden biri sayılır.",
-  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"981’de (1573) Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi\"",
-  "gun": "981/1573 (TDV)",
-  "kesinlik": "yil",
-  "ic_not": "Gün yok; hicrî 981 yılının ilk günü 1573-05-03 (milâdî 1573 ile kesişimin ilk günü), aritmetik sivil takvim ±2 gün.",
-  "ic_not_takvim": "Hicrî 981 yılı (1573-05-03 … 1574-04-22 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1573: kesişimin ilk günü 1573-05-03."
  },
  { "kimlik":"m-016352","toprak":true,  "odak_yer":["Londra"], 
   "t": "1887-01-01",

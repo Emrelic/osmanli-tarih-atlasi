@@ -1,4 +1,6 @@
-// Osmanlı padişahları — saltanat aralıkları (YYYY-AA hassasiyetinde, ay yaklaşık)
+// Osmanlı padişahları — saltanat aralıkları. Uç = cülûs günü (TDV maddesi, 1413-1574 okundu 30.12.2026);
+// bir padişahın `to:` ucu ardılının cülûs günüdür (ölüm günü `olum:` alanındadır). Gün yazılmayan uçlar
+// YYYY-AA hassasiyetinde, ay yaklaşıktır.
 // Portre görseli: assets/portreler/<id>.jpg (yoksa baş harfli rozet gösterilir)
 window.PADISAHLAR = [
   { id: "osman1",      ad: "Osman Gazi (I. Osman)",        from: "1299-01", to: "1324-03",
@@ -107,8 +109,8 @@ window.PADISAHLAR = [
     + "askerî-siyasi üstünlüğünü (beyleri kendi safına çekmesini) öne "
     + "çıkarır.",
     kaynak:"TDV: bayezid-i" },
-  { id: "fetret",      ad: "Fetret Devri (taht mücadelesi)", from: "1402-07", to: "1413-07", ozel: true },
-  { id: "mehmed1",     ad: "I. Mehmed (Çelebi)",           from: "1413-07", to: "1421-06",
+  { id: "fetret",      ad: "Fetret Devri (taht mücadelesi)", from: "1402-07", to: "1413-07-05", ozel: true },
+  { id: "mehmed1",     ad: "I. Mehmed (Çelebi)",           from: "1413-07-05", to: "1421-06-25",
     ic_not_to:"eski to 1421-05 (Mayıs) TDV ile çelişiyordu: TDV «Mehmed I» ve «Murad II» ölüm ve cülûsu 23 Cemâziyelâhir 824 / 25 Haziran 1421 verir (ham metin 14 Ekim 2026 okundu); murad2.from 1421-06 ile bitiştirildi — TEYIT-KARAR-1014, Emre kararı.",
     dogum:"788 (1386) veya 789 (1387) (iki rivayet)", ic_not_dogum:"eski: — TDV iki rivayeti de veriyor",
     dogum_yer:"", ic_not_dogum_yer:"eski dogum_yer: bulunamadı — TDV maddesi doğum yeri belirtmiyor",
@@ -142,7 +144,7 @@ window.PADISAHLAR = [
     + "dönemi basit bir toparlanma değil, Osmanlı merkezî kurumlarının "
     + "(tımar, tahrir) yeniden inşası olarak okur.",
     kaynak:"TDV: mehmed-i" },
-  { id: "murad2",      ad: "II. Murad",                    from: "1421-06", to: "1444-08",
+  { id: "murad2",      ad: "II. Murad",                    from: "1421-06-25", to: "1444-08",
     dogum:"1404-06 dolayı",
     dogum_yer:"Amasya",
     olum:"1451-02-03",
@@ -216,7 +218,7 @@ window.PADISAHLAR = [
     + "okur — İstanbul'u fethetme ve merkezî otoriteyi (Çandarlı'ya "
     + "karşı) güçlendirme kararı burada oluşmuştur.",
     kaynak:"TDV: mehmed-ii" },
-  { id: "murad2",      ad: "II. Murad (2. saltanatı)",     from: "1446-05", to: "1451-02",
+  { id: "murad2",      ad: "II. Murad (2. saltanatı)",     from: "1446-05", to: "1451-02-18",
     ic_not_from:"eski: 1446-09 — TDV murad-ii: 8 Safer 850 (5 Mayıs 1446) Manisa'dan acele yola çıktı (Buçuktepe Vak'ası).",
     dogum:"1404-06 dolayı",
     dogum_yer:"Amasya",
@@ -253,7 +255,7 @@ window.PADISAHLAR = [
     + "hâkimiyeti burada 'sarsılmaz' hale geldi ve bu da 1453 fethinin "
     + "önünü açtı.",
     kaynak:"TDV: murad-ii" },
-  { id: "mehmed2",     ad: "II. Mehmed (Fatih)",           from: "1451-02", to: "1481-05",
+  { id: "mehmed2",     ad: "II. Mehmed (Fatih)",           from: "1451-02-18", to: "1481-05-22",
     dogum:"1432-03-30",
     dogum_yer:"Edirne",
     olum:"1481-05-03",
@@ -287,7 +289,7 @@ window.PADISAHLAR = [
     + "siyasi/insani bedelini (III. Mehmed'in 19 kardeşi gibi) onun "
     + "kararına bağlar.",
     kaynak:"TDV: mehmed-ii" },
-  { id: "bayezid2",    ad: "II. Bayezid (Velî)",           from: "1481-05", to: "1512-04",
+  { id: "bayezid2",    ad: "II. Bayezid (Velî)",           from: "1481-05-22", to: "1512-04-24",
     dogum:"1448",
     dogum_yer:"Dimetoka",
     olum:"1512-06-10",
@@ -321,7 +323,7 @@ window.PADISAHLAR = [
     + "yeni araştırmalar mâlî ve denizcilik reformlarının Yavuz'un "
     + "seferlerini finanse ettiğini savunur.",
     kaynak:"TDV: bayezid-ii" },
-  { id: "selim1",      ad: "I. Selim (Yavuz)",             from: "1512-04", to: "1520-09",
+  { id: "selim1",      ad: "I. Selim (Yavuz)",             from: "1512-04-24", to: "1520-09-30",
     dogum:"1470 dolayı (rivayetler 1467-68 ya da 1470 der)", ic_not_dogum:"eski dogum: 1470 (dolayı — TDV iki rivayet verir: 1467-68 ya da 1470)",
     dogum_yer:"Amasya",
     olum:"1520-09-21",
@@ -350,7 +352,7 @@ window.PADISAHLAR = [
     + "rakamlarını ve halifelik efsanesinin ne zaman/nasıl oluştuğunu "
     + "sorgulayarak popüler anlatıyı düzeltir.",
     kaynak:"TDV: selim-i" },
-  { id: "suleyman1",   ad: "I. Süleyman (Kanunî)",         from: "1520-09", to: "1566-09",
+  { id: "suleyman1",   ad: "I. Süleyman (Kanunî)",         from: "1520-09-30", to: "1566-09-24",
     dogum:"1494-11-06",
     dogum_yer:"Trabzon",
     olum:"1566-09-07",
@@ -383,7 +385,7 @@ window.PADISAHLAR = [
     + "(Mustafa krizi, taşra huzursuzluğu) 17. yüzyıl bunalımının erken "
     + "belirtisi olarak okur.",
     kaynak:"TDV: suleyman-i" },
-  { id: "selim2",      ad: "II. Selim",                    from: "1566-09", to: "1574-12",
+  { id: "selim2",      ad: "II. Selim",                    from: "1566-09-24", to: "1574-12-22",
     dogum:"1524-05-30",
     dogum_yer:"Topkapı Sarayı, İstanbul",
     olum:"1574-12-13",
@@ -415,7 +417,7 @@ window.PADISAHLAR = [
     + "devletin bu dönemde kurumsal istikrarını (Kıbrıs fethi, imar "
     + "faaliyeti) padişahın kişiliğinden bağımsız değerlendirir.",
     kaynak:"TDV: selim-ii" },
-  { id: "murad3",      ad: "III. Murad",                   from: "1574-12", to: "1595-01",
+  { id: "murad3",      ad: "III. Murad",                   from: "1574-12-22", to: "1595-01",
     dogum:"1546-07-04",
     dogum_yer:"Bozdağ yaylağı (Manisa yakını)",
     olum:"1595-01-17", ic_not_olum:"KUTU-P1-1015: eski 1595-01-16. TDV murad-iii (Bekir Kütükoğlu): '6 Cemâziyelevvel 1003 / 17 Ocak 1595'.",

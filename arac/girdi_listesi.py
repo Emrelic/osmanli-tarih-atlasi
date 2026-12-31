@@ -812,6 +812,7 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_487_524.js",
     "yerlesimler_postit_402.js",
     "yerlesimler_postit_496_507.js",
+    "yerlesimler_postit_661.js",  # post-it #661 Sundgau (HAVVA, 30.12.2026)
     # BOSLUK-2000 (26 Aralik 2026): post-it #412 Sibirya, #417 guney Afrika, #418 Yukon, #427 Etiyopya-Kenya (24)
     "yerlesimler_postit_412.js",
     "yerlesimler_postit_417.js",

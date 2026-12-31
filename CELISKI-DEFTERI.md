@@ -23,6 +23,11 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 5. Karar atlas verisine de işlenir: `ic_not`ta çelişen kaynaklar + teyit edenler + seçilen değer (CLAUDE.md).
 6. Defter `main`e yalnız KASA kapısından girer.
 
+## Ç-KASA-3012-AZAK (30.12.2026) — Belgrad 1739: Azak Rusya'ya mı, boş ara bölgeye mi — HAKEM SONUCU VAR
+- Ahidnâme md. 3 (BOA A.DVN.DVE.d 83/1; Kurtaran 2014 s. 224) + Engin-Keçeci (HÜEF Dergisi 43/1, 2026): kale yıkılır, arazi iki devletin tasarrufundan çıkar, boş kalır.
+- TDV azak: «yıkılmak şartıyla Rusya'ya terk». Stoyanov (Leiden tezi 2017, s. 238): «Azov was kept». İkisi de boş bölgeden söz etmiyor.
+- Karar: `__BOSLUK__` (Azak 1739-09-18 → 1769-03-01; Taganrog → 1769-04-01). Gerekçe: antlaşma metni + bağımsız çalışma. Okunmadı: Savaş, Belgeler 16/20 (yalnız aktarımından), Davies (Empire and Military Revolution), BRE (401), cyberleninka (403).
+
 ## Açık çelişkiler
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
@@ -86,6 +91,14 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-ROMA-1217-1 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Trasimenus savaşının günü (MÖ 217; kronoloji_cok_roma_savas_r1r2) | Livius.org «Lake Trasimene» (atlas kaydının dayanağı) / Ovidius, Fasti 6.763-768 (thelatinlibrary, theoi; okundu) | atlas 24 Haziran / Ovidius: ay sonundan 10. gün (yaklaşık 21-22 Haziran; Roma takvimi) | ARAŞTIRILMADI (hakemli modern kaynak okunmadı) | atlas günü değişmedi |
 | Ç-ROMA-1217-2 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Allia savaşının yılı (olaylar_antik_akdeniz) | Livius 6.1.11 (Varro düzeni) / Polybios 1.6.1-2 (okundu) | atlas MÖ 389 / Varro 390 / Polybios 387-386 | SÜRÜYOR (Varro yılı atlasın 753/509 düzeniyle uyumlu; düzeltme Emre onayında) | atlas değişmedi |
 | Ç-ROMA-1217-3 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Zenobia'nın Mısır'ı alışı | B. Nakamura, GRBS (kısmen okundu); Livius.org «Zenobia» / atlasın iki maddesi | 270 / 269 (atlasta ikisi de var) | SÜRÜYOR (269 diyen kaynak okunmadı) | atlas değişmedi |
+| Ç-MAC-3012-1 | 30.12 | MAC künye teyidi | Lehistan ikinci paylaşım antlaşmasının günü (m-026558) | atlas · encyclopedia.com (Gale) «Partitions of Poland» | atlas 23.01.1793 · Gale 4.01.1793 | SÜRÜYOR (üçüncü kaynak aranmadı) | gün değiştirilmedi |
+| Ç-MAC-3012-2 | 30.12 | MAC künye teyidi | İstanbul'un 1204'te düşüşü (m-022983, Venedik) | Treccani, Storia di Venezia «La Romània veneziana» · atlasta TDV bizans (13 Nisan, 9.12 notu) | 12.04.1204 · 13.04.1204 | SÜRÜYOR | gün değiştirilmedi |
+| Ç-MAC-3012-3 | 30.12 | MAC künye teyidi | Malta deniz savaşı günü (m-023543) | Treccani DBI «Ruggero di Lauria» (Ceneviz yıllıkları; Bartolomeo da Neocastro) | 5-6.07.1283 · 7-8.06.1283 (atlas 8.06) | SÜRÜYOR | gün değiştirilmedi |
+| Ç-MAC-3012-4 | 30.12 | MAC künye teyidi | Rodos'un 1522'de teslimi (m-025043) | Treccani EI «Malta, Ordine di» · atlas | 24.12.1522 (Noel arifesi) · 25.12.1522 | SÜRÜYOR | gün değiştirilmedi |
+| Ç-MAC-3012-T1 | 30.12 | MAC teyit turu | İbn Merdenîş'in Belensiye'de iktidar yılı (m-005637, Valensiya kırılması) | TDV «Belensiye» (atlas kaydındaki nakil, bu turda okunmadı) · Gran Enciclopèdia Catalana «València» (okundu) | 1147 ↔ 1148'den itibaren | ARAŞTIRILMADI (üçüncü kaynak okunmadı) | atlas 1147 kaldı |
+| Ç-MAC-3012-T2 | 30.12 | MAC teyit turu | Pliska'nın Bizans'a geçiş/yıkım yılı (m-003884) | TDV «Bulgaristan» (atlas nakli) · Treccani «Pliska» | 971 ↔ 972 (yıkım) | iki olay ayrı olabilir; hakemli araştırma yapılmadı | atlas 971 kaldı |
+| Ç-MAC-3012-T3 | 30.12 | MAC teyit turu | Portekizlilerin Japonya'ya ilk varışı (m-038717 ↔ m-011109) | EB1911 «Portugal» (yasak kaynak) · NAOJ çevirisi (m-011109, Teppōki günü) | 1542 ↔ 1543 | tartışma biliniyor; hakemli metin okunmadı | iki madde de değiştirilmedi; m-038717 mükerrer adayı |
+| Ç-MAC-3012-T4 | 30.12 | MAC teyit turu | Portekiz'in Tanca'ya giriş günü (Tanca kırılması 1471-08-28) | atlas kaydı · P. M. Dias, Estratégica 5 (okundu) | 28 Ağustos ↔ Eylül 1471 | ARAŞTIRILMADI (ikinci kaynak okunmadı) | kırılma değiştirilmedi |
 
 | SEVR-BOLGE-1217 | 17.12 | MAC yan (himaye) | Sevr'deki Fransız/İtalyan nüfuz bölgelerini hangi metin verir, niteliği | Tripartite Agreement, AJIL 15 Suppl. 1921 s.153-159 · Y. Güçlü, Belleten 65/244 (2001) · M. Çelebi, Belleten 62/233 (1998) | Metin: ayrı Üçlü Anlaşma, yalnız özel çıkar, egemenlik devri yok. Güçlü: bölgeleri Sevr Antlaşması'nın verdiği biçiminde anlatıyor (alt ajan okuması) | HAKEM SONUCU VAR (birincil metin) | Antlaşma metni esas |
 | Ç-KASA-1223-1 | 23.12 | KASA (g9) | Fas'ın Muvahhidlerce alınışı (g9, m-005630 / m-005629) | TDV «Abdülmü'min el-Kûmî» (kayıttan) ↔ TDV «Fas» (şehir); CSIC bölümü (digital.csic.es, arama özeti; bot koruması, okunamadı) | 28 Nisan 1146 ↔ hicrî 541 (13 Haziran 1146'dan sonra başlar); CSIC özeti 540/1146 | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
@@ -102,9 +115,9 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-MAC-1228-1 | 28.12 | MAC postit-mac-gece-2812 (#587) | Kars'ın Gürcülere geçişi | İbnü'l-Esîr, Kırzıoğlu, Ateş 2017 (s. 380) ↔ Vardan, Ebü'l-Ferec, Lordkipanidze ↔ Brosset ↔ Allen (Gümüş 2006 s. 213 ve Ateş 2017 s. 380 aktarımıyla; asılları okunmadı) | 1207 ↔ 1206 ↔ 1207-1208 ↔ 1209 | Seçilen 1207: hicrî 603 iki yılı da kapsar, okunan son makale 1207 der | kapandı (yıl hassasiyeti) |
 | Ç-KASA-1223-12 | 23.12 | KASA (g2) | Sicilya'nın Vandallara geçişi 440 (g2; 7 madde) | TDV «Sicilya» (maddedeki alıntı) ↔ I. Gelarda, «Lilibeo e i Vandali», JÖB 61 (2011) s.141 (tek bağımsız akademik kaynak; ikincisi gerekir) | 440'ta Vandallar adayı aldı ↔ 440 bir akın; ada 468 öncesinde hiç tümüyle Vandal denetiminde olmadı, egemenlik 468'den sonra | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
 | Ç-KASA-1223-13 | 23.12 | KASA (g2) | Haç'ın Kudüs'e dönüşü / şehrin geri alınışı (g2) | TDV «Kudüs» ↔ Y. Stoyanov, Defenders and Enemies of the True Cross (ÖAW 2011) s.7; Zuckerman (TM 17, 2013) okunmadı | 629 ↔ Mart 630 («reportedly»); 21 Mart günü akademik metinden doğrulanmadı | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
-| Ç-KASA-1223-14 | 23.12 | KASA (g2) | Berat'ın alınışı (g2, OLAYLAR_2S_0919[87]) | Nicol s.127 (madde ve zincir aynı sayfaya dayanıyor) | madde 1343 («may have fallen by 1343») ↔ zincir/harita 1345-01-01 | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
+| Ç-KASA-1223-14 | 23.12 | KASA (g2) | Berat'ın alınışı (g2, OLAYLAR_2S_0919[87]) | Nicol s.127 (madde ve zincir aynı sayfaya dayanıyor) | madde 1343 («may have fallen by 1343») ↔ zincir/harita 1345-01-01 | KAPANDI 30.12: 1345 (TIB Balkan «Berat and Kanina», kayıttaki alıntı; bu turda TIB sitesine ulaşılamadı. TDV «Kruya» yalnız geçerken 1344 der, TDV «Berat» yıl vermez). 1343/1344 maddeleri buna göre yumuşatıldı (gezi-kurulus-3012) | kapalı |
 | Ç-KASA-1223-15 | 23.12 | KASA (g2) | Debre'nin alınışı (g2, KOMSU[27]) | TDV; Popović & Zervan 2022 (maddedeki alıntı; bağlantı 404, yeniden okunmadı) | TDV 1283 ↔ Popović & Zervan 1284 (bir başka kaynak 1282, maddede beyanlı) | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
-| Ç-KASA-1223-16 | 23.12 | KASA (g6) | Belgrad 1354-55'te kimin elindeydi (g6, m-008524) | TDV «Belgrad» (kayıttan) ↔ J. Kalić, Balcanica XLV (2014) s.79 ve öncesi (PDF okundu) | 1354'te Duşan aldı, ölümünden sonra Macar ↔ 1319'dan Macar; Duşan durumu kayda değer ölçüde değiştiremedi (atlas zinciri Kalić ile uyumlu) | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
+| Ç-KASA-1223-16 | 23.12 | KASA (g6) | Belgrad 1354-55'te kimin elindeydi (g6, m-008524) | TDV «Belgrad» (kayıttan) ↔ J. Kalić, Balcanica XLV (2014) s.79 ve öncesi (PDF okundu) | 1354'te Duşan aldı, ölümünden sonra Macar ↔ 1319'dan Macar; Duşan durumu kayda değer ölçüde değiştiremedi (atlas zinciri Kalić ile uyumlu) | ARAŞTIRILMADI (hakem araştırması yapılmadı) | KAPALI 30.12.2026 (SUPHELI3-3012): Jireček, Geschichte der Serben I, s. 392 ve 410: Kral Lajos 16 Haziran 1354’te Belgrad’da belge verdi; Kalić ile birlikte Macar idaresi. Duşan’ın Belgrad’ı Berat’tır (güz 1345, s. 385; TIB Belogradum/Berat). m-008524 silindi · 30.12 ek okuma: DergiPark article-file/2171873 (2021, s.335-351) de 1354 Duşan der (TDV ile aynı yönde); Kalić s.79 ne Duşan ne Lazar döneminde durumun pek değiştiğini söyler. 1354-55 aralığı için veri değişmedi |
 | Ç-KASA-1223-17 | 23.12 | KASA (g6-8-10) | 's-Hertogenbosch'un Fransızlardan alınışı 1814 (g10, m-014741) | P.J. Blok, Geschiedenis van het Nederlandsche volk IV (DBNL, okundu) ↔ arama özeti (sayfa okunmadı) | 27 Ocak ↔ 26 Ocak 1814 | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
 | Ç-KASA-1223-18 | 23.12 | KASA (g6-8-10) | Kamerun 1916 (g8, m-017105) | madde (gün dayanağı Vikipedi) ↔ Yaunde/Duala zincirleri (dayanağı raporda yok); Mora'nın teslimi ile birlikte anılıyor | 18 Şubat ↔ 16 Şubat 1916 | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
 | Ç-KASA-1223-19 | 23.12 | KASA (g6-8-10) | Schirgiswalde'nin Saksonya'ya devri (g6, m-015436) | madde (1848 antlaşmasına bağlıyor) ↔ M. Donath, Sächsische Heimatblätter 2018/2 (PDF okundu) | 1848 ↔ 4 Temmuz 1845 (5 Mart 1848 resesi başka yerleri düzenler) | ARAŞTIRILMADI (hakem araştırması yapılmadı) | hakem bekliyor |
@@ -128,6 +141,8 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 
 | No | Kapanış | Konu | Kaynaklar | Karar ve gerekçe | Kanıt (commit/dal) |
 |---|---|---|---|---|---|
+| Ç-LAB-3012-1 | 30.12 (LAB, gezi-lab2-3012) | Kadı Burhâneddin'in sultanlık ilanı / Eretnaoğulları'nın sonu (13 yer) | TDV «Kâdî Burhâneddin» (künye alıntısı: «783/1381») · Z. Günal Öden, Belleten LXIV (dergipark 1545942) · İ. H. Uzunçarşılı, «Sivas-Kayseri ve Dolaylarında Eretna Devleti», Belleten XXXII s. 186 (belleten.gov.tr/tam-metin-pdf/3137) | **1381-02-09**: iki bağımsız akademik kaynak TDV'nin hicrî 783'üne karşı Zilkade 782 verir — Öden «14 Zilkâde 782 / 9 Şubat 1381'de sultanlığını ilân etti», Uzunçarşılı «(782 Zilkade = 1381 Ocak)» (ay; çevirisi gevşek, Zilkade 782 ≈ 27 Ocak'ta başlar). Gün Öden'den. Kayıtlar (14), künye eretna t / burhaneddin f ve m-940642 bu güne çekildi. **DÜŞTÜ: aşağıdaki «Ç-LAB-3012-1 — YENİDEN KARAR» geçerli (1381-12-01)**. 30.12.2026 AKŞAM: o karar da döndü, bu satırın 1381-02-09 günü GEÇERLİ | gezi-lab2-3012 |
+| Ç-ADILSAHI-1490 | 30.12 | Âdilşâhî (Bîcâpûr) bağımsızlık yılı (m-024801, m-010183; #715) | TDV «Behmenîler»: 1489 ↔ Cambridge History of India III (Haig 1928) s. 425-426: 1490 · R. M. Eaton, *Sufis of Bijapur* (1978): 1490-1686 · H. K. Sherwani, *The Bahmanis of the Deccan*: 1490 | **1490** (yalnız yıl). Üç bağımsız akademik kaynak TDV'ye karşı; üçünün de metni okundu. Kalyani zinciri, künye ve maddeler 1490'a getirildi | dal gezi-dogu-asya2-3012 |
 | Ç-TUNUS-1534 | 28.12 | Barbaros'un Tunus'u alış günü 1534 (m-010941, m-010943, m-010944, m-025120; post-it #574) | TDV `barbaros-hayreddin-pasa` (Ş. Turan, c. 5, s. 65-67; UMIT okudu): "Mevlây Hasan'ın terkettiği şehri ele geçirdi (22 Eylül)", hicrî gün ve dipnot yok ↔ Naki, OTAM 40 (2016), s. 131: 15 Ağustos Bizerte + üç gün = 18 Ağustos; cümlede dipnot yok, paragraf sonu dn. 5 Hess, *Unutulmuş Sınırlar*, s. 107 ↔ Kavas, SBFD I/1 (2016): gün yok, "10 ay 24 gün" (21.07.1535'ten geriye ağustos sonu; çıkarım) | **22 Eylül 1534 kalır** (TDV). TDV'ye karşı aynı günü veren iki bağımsız kaynak yok. Hess okunmadı: archive.org'daki tek kopya kısıtlı ödünç, açık nüsha bulunamadı. Hess okunursa yalnız o karşılaştırılır | postit-mac-tur3 |
 | Ç-HAVVA-1223-MENELIK-OLUM | 23.12 | II. Menelik'in ölüm günü (m-016891) | UNESCO GHA VII (Aralık 1913, ay) ↔ atlas 1913-01-02; L. de Coppet 1930-31 + Bairu Tafla (bağımsız) | **1913-12-12**. İki bağımsız kaynak günü verir, GHA VII ayı teyit eder. Veri önerisi: kronoloji_dogu_afrika.js:738 → 1913-12-12 (uygulanmadı, veri işi) | HAVVA hakemi denetim/CELISKI-HAKEM-HAVVA-1223.md (kisi-kart-havva-1223-k3 f0ea541e2) |
 | Ç-HAVVA-1223-ATAHUALPA (+ Ç-TEYIT2-1216-1 ile aynı konu) | 23.12 | Atahualpa'nın idam günü (m-010920) | Prescott, *Conquest of Peru* (1847) + EB 1911: 29.08.1533 ↔ J. H. Rowe, *Histórica* 2/1 (PUCP 1978; Loredo 1958'e dayanır) + A. Kolata, *Ancient Inca* (Cambridge 2013) + Cook (ELAHC) + Hemming (1970): 26.07.1533 | **26.07.1533** (Jülyen). Prescott'un 29.08'i reddedildi. Beyan: Rowe ile Kolata'nın ortak soydan gelmesi olası (Kolata'nın dayanağı okunmadı). Atlas m-010920 zaten 26 Temmuz, veri değişikliği yok | HAVVA hakemi 23.12 (kisi-kart-havva-1223); defter-kasa-1223 |
@@ -618,8 +633,8 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-OZ-1219-2 | 19.12 | HAVVA (#193) | m-011688 (kronoloji_ispanya.js, 1580-06-01: Osmanlı ile fiilî ateşkes) | atlas günü değişmedi | Kaynak: 7 Şubat 1578 (İspanya-Osmanlı ateşkes antlaşması) (Emrah Naki, '1574 Tunus Seferi Sonrası İspanya-Osmanlı İlişkileri ve Osmanlı Sarayındaki Gayri Resmi Müzakereci Jaime de Losada', Avrasya İncelemeleri Dergisi 7(1) (2018), s.53-90) | AÇIK: ilk ateşkes 1578, Mart 1580 ve 1581'de yenilendi (Ágoston 2022); madde hangisini anlatıyorsa ona göre yazılmalı |
 | Ç-OZ-1219-3 | 19.12 | HAVVA (#193) | m-014518 (kronoloji_italya.js, 1806-03-30: Joseph Bonaparte Napoli kralı oldu) | atlas günü değişmedi | Kaynak: Napolyon'un tacı 31 Mart 1806 (Tulard); Joseph 15 Şubat'ta Napoli'ye girdi, krallığa ilanı haberi 11 Mart'ta ulaştı (DBI) (Jean Tulard, 'Bonaparte, Joseph', Fondation Napoléon (Dictionnaire Napoléon, 1999)) | AÇIK: 19.12'de bağımsız kaynak arandı, bulunamadı |
 | Ç-OZ-1219-4 | 19.12 | HAVVA (#193) | m-009681 (kronoloji_italya.js, 1450-03-25: Francesco Sforza'nın dük olması) | atlas günü değişmedi | Kaynak: DBI: 3 Mart 1450 ducal gücün devri, 22 Mart tören/biat, 24 Mart Milano'ya kalıcı dönüş; 25 Mart geçmiyor (Dizionario Biografico degli Italiani, 'Francesco I Sforza, duca di Milano' (Treccani)) | AÇIK: Storia di Venezia dük ilanını 26 Mart 1450 verir; 25 Mart hiçbir kaynakta yok |
-| Ç-OZ-1219-5 | 19.12 | HAVVA (#193) | m-015688 (kronoloji_italya.js, 1860-03-22: Halkoylamasıyla Sardinya-Piyemonte'ye katılım) | atlas günü değişmedi | Kaynak: Plebisit 11-12 Mart 1860 (EI) / 15 Mart 1860 (Dizionario di Storia); 22 Mart görülmedi (Dizionario di Storia (2010), 'Toscana' (Treccani)) | KAPANDI 19.12: atlas tarihi kaldı; plebisit 11-12 Mart, kralın kabulü 22 Mart 1860 (ansiklopedi düzeyi) |
-| Ç-OZ-1219-6 | 19.12 | HAVVA (#193) | m-017454 (kronoloji_italya.js, 1919-04-28: Antalya ve çevresinin işgali) | atlas günü değişmedi | Kaynak: 28 Mart 1919 (Regina Elena'dan çıkarma) (Mevlüt Çelebi, 'Atatürk Dönemi ve Sonrasında Türkiye-İtalya İlişkilerini Etkileyen Faktörler' (Bahar 2015)) | KAPANDI 19.12: 1919-04-28 → 1919-03-28; iki akademik kaynak (Çelebi 2015, Çeltikci) 28 Mart 1919 verir; künye ve harita da bu gündedir |
+| Ç-OZ-1219-5 | 19.12 | HAVVA (#193) | m-015687 (kronoloji_italya.js, 1860-03-22: Halkoylamasıyla Sardinya-Piyemonte'ye katılım) | atlas günü değişmedi | Kaynak: Plebisit 11-12 Mart 1860 (EI) / 15 Mart 1860 (Dizionario di Storia); 22 Mart görülmedi (Dizionario di Storia (2010), 'Toscana' (Treccani)) | KAPANDI 19.12: atlas tarihi kaldı; plebisit 11-12 Mart, kralın kabulü 22 Mart 1860 (ansiklopedi düzeyi) |
+| Ç-OZ-1219-6 | 19.12 | HAVVA (#193) | m-017454 (kronoloji_italya.js, 1919-04-28: Antalya ve çevresinin işgali) | atlas günü değişmedi | Kaynak: 28 Mart 1919 (Regina Elena'dan çıkarma) (Mevlüt Çelebi, 'Atatürk Dönemi ve Sonrasında Türkiye-İtalya İlişkilerini Etkileyen Faktörler' (Bahar 2015)) | KAPANDI 19.12: 1919-04-28 → 1919-03-28; iki akademik kaynak (Çelebi 2015, Çeltikci) 28 Mart 1919 verir; künye ve harita da bu gündedir · 30.12 (EMRELIC): yerleşim işgal dilimi de 29.04 → 28.03 (Çelebi, Belleten 62/233; Dayar, Erdem 75). TDV 29.04 hakemli metinlerde doğrulanmadı. |
 | Ç-K5-1216-K9-4 | 16.12 | EMRELIC 16 ARALIK (K5 Mac okuyucu) | m-008442 (olaylar_fransa_kontrol_1027.js) [celiski] | Tören yeri LYON (Delachenal, 16 Temmuz 1349), atlas maddesi Grenoble diyor: yer düzeltmesi KASA/Emre kararı; gün 16 Temmuz kaynakla uyumlu | k2:  | 17.12 P6 (HAVVA): KAPANDI: gün uyumlu (16 Temmuz 1349); maddenin d metni törenin Lyon'da olduğunu zaten yazıyor, başlıktaki «Grenoble» devredilen Dauphiné'nin merkez etiketi. Değişiklik yok. |
 | Ç-K5-1216-K9-5 | 16.12 | EMRELIC 16 ARALIK (K5 Mac okuyucu) | m-014745 (olaylar_napolyon_italya_1028.js) [celiski] | atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt | k2:  | TEYİTSİZ KALDI (MAC hakem 16.12): DBI 15 Temmuz (giriş) ↔ Enciclopedia Italiana 19 Temmuz (karşılama); mutabakat yok · KARAR: değişmedi · önceki: AÇIK: tarih/alan değişmedi; ic_not'ta beyanlı; Değişmez 2 etkisi ölçülmeden değiştirilmez · main notu (teyit/P6): 17.12 P6 (HAVVA): AÇIK: 15 Temmuz tek kaynak (DBI, şehre giriş); Modena s: kırılması 1814-07-14 (birlikte taşınmalı). |
 | Ç-K5-1216-K9-6 | 16.12 | EMRELIC 16 ARALIK (K5 Mac okuyucu) | m-010852 (kronoloji_italya.js) [celiski] | atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt | k2:  | TEYİTSİZ KALDI (MAC hakem 16.12): EI 'Genova' 13 ↔ EI 'Andrea Doria' 9 Eylül; DBI gün vermiyor; 1528-09-12 kalır · KARAR: değişmedi · önceki: AÇIK: tarih/alan değişmedi; ic_not'ta beyanlı; Değişmez 2 etkisi ölçülmeden değiştirilmez · main notu (teyit/P6): 17.12 P6 (HAVVA): AÇIK: 9/12/13 Eylül için ikinci bağımsız kaynak yok (DBI Andrea Doria gün vermiyor). |
@@ -824,7 +839,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-K6-T2L-37 | 16.12 | HAVVA 16 ARALIK | K6 kartı tartisma-ala-halihi-ilkesi | Vasvar imza günü: kart/TDV 9 Ağustos 1664; Kolçak 2025 (Osmanlı Araştırmaları, Kara Mehmed Paşa makalesi giriş) 10 Ağustos 1664. Vasvar'da ilke Kolçak'ta anılmıyor. | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2L-1216.md |
 | Ç-K6-T2L-38 | 16.12 | HAVVA 16 ARALIK | K6 kartı rusiran-hazar-seferi-1722 | Gün farkları: Bakü 1723 girişi Çaycıoğlu 28 Temmuz, kart 26 Temmuz (Rus takvimi); Terek/Agrahan çıkarma günü Çaycıoğlu 4 Ağustos, kart 8 Ağustos (Gregoryen). Çaycıoğlu iki takvimi karıştırıyor olabilir; çözülmedi | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2L-1216.md |
 | Ç-K6-T2L-39 | 16.12 | HAVVA 16 ARALIK | K6 kartı rusiran-iran-paylasimi-1724-neden | Antlaşma günü: kart/TDV/Çaycıoğlu (Vakanüvis 2017) 24 Haziran 1724 (2 Şevval 1136) — Akbulut (Boğaziçi YL 2015, s. 59 dn. 143) 24 Temmuz 1724 (Bonnac, Hurmuzaki ve Venedik elçi raporlarına dayanır; Âsım 9 Temmuz; onay Aralık 1724-Ocak 1725). Ayrıca Tiflis: Akbulut Mayıs 1723'te Muhammed Kulu Han'ın şehri yağmalayıp Osmanlı'nın yaz başında girdiğini yazar (kart 1723 baharı). Hakemli karar bekliyor | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2L-1216.md |
-| Ç-K6-T2M-1 | 16.12 | HAVVA 16 ARALIK | K6 kartı portekiz-d-malaka-1511-uc-deniz-kapisi | TDV «Malaka»: 10 Ağustos 1511 ele geçirildi; Cajani (Didactica Historica 7, 2021, s. 172, Diffie-Winius'a dayanarak): ilk saldırı 25 Temmuz, şehir 24 Ağustos 1511'de teslim oldu. Hakem için üçüncü bağımsız akademik kaynak okunmadı. | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2M-1216.md |
+| Ç-K6-T2M-1 | 16.12 | HAVVA 16 ARALIK | K6 kartı portekiz-d-malaka-1511-uc-deniz-kapisi | TDV «Malaka»: 10 Ağustos 1511 ele geçirildi; Cajani (Didactica Historica 7, 2021, s. 172, Diffie-Winius'a dayanarak): ilk saldırı 25 Temmuz, şehir 24 Ağustos 1511'de teslim oldu. Hakem için üçüncü bağımsız akademik kaynak okunmadı. | — | KAPALI 30.12.2026 (bkz. Ç-MALAKA-1511); kaynak denetim/K6-TEYIT-T2M-1216.md |
 | Ç-K6-T2M-2 | 16.12 | HAVVA 16 ARALIK | K6 kartı r5-1204-bolunmesi | Partitio tarihi: Carile 14 Eylül 1204 (4/5-20 Eylül), Heyd Ekim başı, Zakythenos 16 Mayıs-Eylül sonu, Oikonomides 12 Nisan-9 Mayıs 1204 (Rek 1989, s. 69-70 aktarır). Kart Eylül görüşünü izler. | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2M-1216.md |
 | Ç-K6-T2M-3 | 16.12 | HAVVA 16 ARALIK | K6 kartı r5-iznik-diplomasisi | Constance-Anna evliliği: kart 1241 ya da 1244; Radošević 1244 (hakem için üçüncü kaynak okunmadı). | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2M-1216.md |
 | Ç-K6-T2M-4 | 16.12 | HAVVA 16 ARALIK | K6 kartı rusiran-nadir-ruslari-cikardi | Rus kayıpları: Iranica yaklaşık 100000 (karta işlenmiş) vs Lockhart 1938 s.86 en az 130000 Rus askeri (Solovyov/Butkov'a atfla). Gün çelişkisi yok. | — | AÇIK: hakem gerekir; kaynak denetim/K6-TEYIT-T2M-1216.md |
@@ -1311,7 +1326,7 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-UMIT-GUN-1915-11-11 | 17.12 | UMIT 17 ARALIK |  | atlas 1915-11-11 / kaynak ?: IBGE yılı 1911 veriyor, atlas 1915. Arama parçalarında 11 Haziran 1915 de geçiyor (açılmadı). Kanun metni okunmadı. tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1916-03-08 | 17.12 | UMIT 17 ARALIK | Rize'nin Rus işgali: Doğu Karadeniz kıyısının düşüşü | atlas 1916-03-08 / kaynak 1916-03-05: 8 Mart Rize'nin günü; Çayeli 5 Mart'ta işgal edildi. Rize için arama parçalarında 6 ve 7 Mart da var (açılmadı). tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1916-07-18 | 17.12 | UMIT 17 ARALIK | Kunfüze'nin İngiliz gemilerine teslimi | atlas 1916-07-18 / kaynak ?: Naval Review teslimi 7 Temmuz harekâtına bağlıyor, atlas 18 Temmuz. 18 Temmuz bombardımanı yalnız arama parçasında (QDL, qdl.qa 403). Cümle küçük model aktarımından. tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
-| Ç-UMIT-GUN-1916-09-17 | 17.12 | UMIT 17 ARALIK | Tâif Şerif Hüseyin'in kuvvetlerine geçti / Tâif Şerif Hüseyin'in eline geçti / Tâif'in Şer | atlas 1916-09-17 / kaynak 1916-09-22: ATAM Dergisi Taif'in teslimini 22 Eylül'e koyuyor, atlas 17 Eylül. tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
+| Ç-UMIT-GUN-1916-09-17 | 17.12 | UMIT 17 ARALIK | Tâif Şerif Hüseyin'in kuvvetlerine geçti / Tâif Şerif Hüseyin'in eline geçti / Tâif'in Şer | atlas 1916-09-17 / kaynak 1916-09-22: ATAM Dergisi Taif'in teslimini 22 Eylül'e koyuyor, atlas 17 Eylül. tek kaynak | KARAR 22 Eylül 1916: AAMD 2022, Bostancı 2014 ve Erickson (BJMH) okundu, TDV 17 Eylül’e karşı üçü birleşir (SUPHELI3-3012) | KAPALI |
 | Ç-UMIT-GUN-1918-01-31 | 17.12 | UMIT 17 ARALIK | Bolşevik kuvvetleri Türkistan (Hokand) Muhtariyeti'ni dağıttı. / Bolşevik kuvvetleri Türki | atlas 1918-01-31 / kaynak ?: Kaynak yenilgiyi Şubat 1918'e koyuyor, atlas 31 Ocak; Ocak sonu yalnız çatışmanın başlangıcı. Gün okunmadı. tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1918-03-01 | 17.12 | UMIT 17 ARALIK | Alman-Avusturya kuvvetleri Odessa'yı işgal etti | atlas 1918-03-01 / kaynak 1918-03-13: Ukrayna Tarih Ansiklopedisi Avusturya-Alman işgalini 13 Mart'a koyuyor, atlas 1 Mart. tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1918-04-01 | 17.12 | UMIT 17 ARALIK | Tuz Hurmatu bozgunu — Osmanlı birlikleri Kerkük'e çekildi | atlas 1918-04-01 / kaynak 1918-04-29: Tuz Hurmatu muharebesi 29 Nisan 1918, atlas 1 Nisan. QDL harita başlığı da 29 Nisan (arama parçası, açılmadı). tek kaynak | HAKEM GEREKİR (atlas günü değişmedi) | açık |
@@ -1330,7 +1345,7 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-UMIT-GUN-1924-10-16 | 17.12 | UMIT 17 ARALIK | Mekke Suudiler'e geçti, Şerif Hüseyin'in krallığı sona erdi | atlas 1924-10-16 / kaynak 1924-10-14: Makale İhvan'ın Mekke'ye girişini 14 Ekim veriyor, atlas 16. Tek akademik kaynak; akademik olmayan sayfalarda 13 Ekim. TDV açılamadı (403). | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1929-02-11 | 17.12 | UMIT 17 ARALIK | Laterano Antlaşmaları: İtalya Vatikan Şehri Devleti'nin egemenliğini tanıdı / Lateran Antl | atlas 1929-02-11 / kaynak 1929-06-07: 11 Şubat imza; antlaşma 7 Haziran 1929 onay teatisiyle yürürlüğe girdi. Atlasın ikinci maddesi onay teatisini anlatıyor. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1933-06-23 | 17.12 | UMIT 17 ARALIK | Milletler Cemiyeti komisyonu Leticia'nın yönetimini devraldı | atlas 1933-06-23 / kaynak 1933-06-25: 23 Haziran Komisyonun planlanan varışı; FRUS teslimi 25 Haziran veriyor. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
-| Ç-UMIT-GUN-1934-03-21 | 17.12 | UMIT 17 ARALIK | Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine dön | atlas 1934-03-21 / kaynak 1934-02-06: Hükûmet Kaşgar'ı 21 Mart'ta değil 5/6 Şubat 1934 gecesi terk etti. SUTAD 2019 (Tuncer, Tarım hatıratından); tek kaynak; yıl metindeki 8 Ocak 1934 ziyaretinden. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
+| Ç-UMIT-GUN-1934-03-21 | 17.12 | UMIT 17 ARALIK | Doğu Türkistan İslâm Cumhuriyeti Kaşgar'dan çekildi: Kaşgar Çin Cumhuriyeti yönetimine dön | atlas 1934-03-21 / kaynak 1934-02-06: Hükûmet Kaşgar'ı 21 Mart'ta değil 5/6 Şubat 1934 gecesi terk etti. SUTAD 2019 (Tuncer, Tarım hatıratından); tek kaynak; yıl metindeki 8 Ocak 1934 ziyaretinden. | HAKEM: UNESCO HCCA VI, s.384 (6 Şubat 1934) ile Forbes 1986, s.122-123 (5/6 Şubat) bağımsız ve aynı günü verir | KAPANDI 30.12 (GEZI-ALTINORDA-3012): 1934-02-06 |
 | Ç-UMIT-GUN-1938-01-07 | 17.12 | UMIT 17 ARALIK | Teruel Cumhuriyetçilere teslim oldu (22 Şubat 1938'de geri alınacak) | atlas 1938-01-07 / kaynak 1938-01-08: Hakemli makale teslimi 8 Ocak'a koyuyor, atlas 7 Ocak. RAH biyografisinin 7 Ocak imza tarihi verdiği aramada görüldü, sayfa okunamadı; tek kaynak. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1938-04-04 | 17.12 | UMIT 17 ARALIK | Milliyetçi birlikler Lleida'yı aldı | atlas 1938-04-04 / kaynak 1938-04-03: Lleida 3 Nisan 1938'de alındı, atlas 4 Nisan. Segre'nin sol yakası 1939'a dek alınmadı (arama özeti). | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1941-06-01 | 17.12 | UMIT 17 ARALIK | Alman ordusu Białystok'u işgal etti (Bezirk Bialystok, Doğu Prusya'ya bağlı) | atlas 1941-06-01 / kaynak 1941-06-27: Almanlar Białystok'a 27 Haziran'da girdi; 1 Haziran savaş başlamadan önce. tek kaynak (IPN portalı, P. Kornacki); Bezirk yönetimi 1 Ağustos ayrı olay | HAKEM GEREKİR (atlas günü değişmedi) | açık |
@@ -1625,7 +1640,7 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 | Ç-HAVVA-2312-SV6 | 23.12 | HAVVA (celiski-savas) | Kağaverd 1745 (10 / 21 Ağustos; Yeğen ölümü 14 Ağustos) | Demlikoğlu, Mukaddime 16/1 (2025) s.83-112; TDV Nâdir Şah (21 Ağustos = 23 Receb 1158, özetten); TDV Yeğen Mehmed (ölüm 16 Receb = 14 Ağustos, Hammer'e göre, özetten) | Demlikoğlu 10 Ağustos (12 Receb) çatışma başlangıcı, bozgun günü yazmaz ↔ atlas 21 Ağustos; TDV'nin iki maddesi arasında 7 gün | Hammer, İzzî, Ateş okunmadı; bozgun gününü veren ikinci bağımsız kaynak yok | AÇIK — atlas günü 21 korunur |
 | Ç-HAVVA-2312-SV7 | 23.12 | HAVVA (celiski-savas) | Korfu kuşatmasının kaldırılması 1716 (20 / 22 Ağustos) | Özçelik, Istranca TAD 3/2 (2025); TDV Korfu (atlas kaynağı); RCT harita kayıtları (okunamadı) | Özçelik: 20 Ağustos Venedik saldırı girişimi, kuşatmayı kaldırma kararı 22 Ağustos 1716 (4 Ramazan 1128) ↔ atlas 20 Ağustos | Tek okunmuş kaynak Özçelik; Hatzopoulos, Candiani, Rivista Militare okunamadı | AÇIK — atlas/TDV günü 20 korunur; 22 adayı |
 | Ç-HAVVA-2312-SV8 | 23.12 | HAVVA (celiski-savas) | Bağdat 1638 aman/teslim günü (24 / 25 / 26 Aralık) | Gökçek, Mavi Atlas 14/1 (2026) s.32-55 (Kâdîzâde); Gökçek, TAED 61 (2018) s.269-296 (Feth-i Bağdâd Kıssası); TDV (atlas) | Atlas 24 ↔ Kâdîzâde: aman talebi 18 Şaban 1048 = 25 Aralık ↔ Kıssa: umumî hücum ve aman 26 Aralık «26 Aralık 1638'de vire ile fethedildi» | İki bağımsız birincil dayanak farklı gün veriyor; Müteferrika, Hallâk, Kuzdede, TDV okunmadı | AÇIK — atlas/TDV günü 24 korunur |
-| Ç-HAVVA-2312-SV9 | 23.12 | HAVVA (celiski-savas) | Malaka'nın Portekizlilerce alınışı 1511 (10 / 15 / 24 Ağustos) | TDV Malaka (10); Commentaries of Dalboquerque III (Birch 1880: 25 Temmuz ilk saldırı, +16 gün ikinci saldırı); Stephens 1892; Resende, Livro do Estado (15 Ağustos, Cambridge ek); Marinha Museu (24); Cajani 2021 (okunmadı) | TDV 10 ↔ Resende 15 ↔ Marinha/Cajani 24; atlas içinde de 10 (m-010514/-15) ve 24 (m-024943, künye) | Cajani, Barros, Correia, Diffie-Winius okunmadı; günler farklı olayları (saldırı, kale, teslim) anlıyor olabilir | AÇIK — TDV günü 10 korunur; olay ayrıştırılmalı |
+| Ç-HAVVA-2312-SV9 | 23.12 | HAVVA (celiski-savas) | Malaka'nın Portekizlilerce alınışı 1511 (10 / 15 / 24 Ağustos) | TDV Malaka (10); Commentaries of Dalboquerque III (Birch 1880: 25 Temmuz ilk saldırı, +16 gün ikinci saldırı); Stephens 1892; Resende, Livro do Estado (15 Ağustos, Cambridge ek); Marinha Museu (24); Cajani 2021 (okunmadı) | TDV 10 ↔ Resende 15 ↔ Marinha/Cajani 24; atlas içinde de 10 (m-010514/-15) ve 24 (m-024943, künye) | Cajani, Barros, Correia, Diffie-Winius okunmadı; günler farklı olayları (saldırı, kale, teslim) anlıyor olabilir | KAPALI 30.12.2026 — bkz. Ç-MALAKA-1511 |
 | Ç-HAVVA-2312-SV10 | 23.12 | HAVVA (celiski-savas) | Sennâr'a giriş 1821 (13 / 14 Haziran) | Bešká, Asian and African Studies 28/1 (2019) (13 veya 14; Hill/Macmichael/Holt dipnotlu); English, Narrative (1822) (1 Ramazan 1236 + 13 gün); Holt-Daly (okunmadı) | Atlas/kart 14 Haziran ↔ Holt-Daly «muhtemelen 13 Haziran»; Bešká 13 veya 14; hicrî tablo 14 Haziran, ±1 gün | Hill 1959, Holt-Daly, Macmichael okunmadı; hiçbir kaynak tek gün vermiyor | AÇIK — atlas günü 14 korunur |
 | Ç-EMRELIC-1223-IST1 | 23.12 | EMRELİC (istanbul-isgal) | İspanyol Oran'ı (ispanyol-oran-2) künye bitişi 1792-09-12 ile atlas kayıtları çelişiyor | TDV (HAVVA okuması, BORC-DEFTERI C-UMIT-2312-kunye4); atlas yerleşim/kronoloji kayıtları | Künye t 1792-09-12 (TDV ile teyitli) ↔ kayıtlar bu uçla uyuşmuyor (koordinatör bildirimi; bu oturumda ikinci kaynak okunmadı) | ARAŞTIRILMADI | AÇIK — künyeye dokunulmadı |
 | Ç-KASA-1223-M1 | 23.12 | MACAIR (borc-kolay-1223 araştırması; KASA işledi) | Descartes'ın ölüm günü 1650-02-11: takvim stili | MACAIR aday bildirimi | Gregoryen 11 Şubat 1650 ↔ Jülyen/İsveç günü; stil beyanı gerekli | Teyitsiz, kuyrukta (hakemli araştırma yapılmadı) | Açık |
@@ -1748,7 +1763,7 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 ## Drama / Nevrokop / Köstendil / Petriç: doğrudan Osmanlı'ya geçiş (post-it #565, 27.12.2026)
 - m-008704 (1374-01-01): dört yer doğrudan Osmanlı yönetimine alındı (kaynak TDV `serez`). m-008816 (1383-09-19) ayrıntısı: bu hat 1383'te henüz doğrudan katılmamıştı.
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti). Veri değişmedi. AÇIK.
-| Ç-TIFLIS-1603 | 27.12 | postit-yurutucu-mac5 (#582) | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | İki makale cümlesi okundu; TDV bu turda okunmadı (atlastaki alıntı) | 1603 tutuldu; m-012038 yalnız Gence'ye çekildi; fark iki maddenin ic_not'unda |
+| Ç-TIFLIS-1603 | 27.12, 30.12 | postit-yurutucu-mac5 (#582); gezi-beylik | Tiflis'in Safevîlere geçişi | Bilgili, TKİD 21 (2009) s.29 ve TDV «tiflis» ↔ Küpeli, Cihannüma I/1 (2015) s.99 | 1603 ↔ 1606 başı | Bilgili, Küpeli ve Soofizadeh (OTAM 43, 2018, s.173) okundu; Soofizadeh Tiflis'e yıl vermez, 1606'sı Kartli kralı II. Luarsab'ın Safevî hâkimiyetine geçişidir. TDV açılmadı (atlastaki alıntı). Aday: Kütükoğlu 1993, okunmadı | **AÇIK**; harita 1603 (koordinatör, 30.12.2026). Kartli künyesinde Safevî tâbiliği 1606, beyanlı. Kaheti ayrı: 12 Mart 1605 (Soofizadeh s.173, tek kaynak) |
 - TDV Mac'ten engelli; web aramasında 1373/1383 gününü Drama için veren hakemli metin bulunamadı (sonuçlar okunmadı, yalnız arama özeti).
 - KAPANDI (Drama, Nevrokop, Köstendil; 27.12, postit-opus-mac4): TDV `drama` Eylül 1383 der, Drama 1374'ten 1383-09-19'a taşındı. TDV `nevrekop` 1374-1383 aralığı verir, aralığın başı kaldı. Köstendil 1374 maddesinden çıkarıldı (kaydı 1371/1395). AÇIK: Petriç (kaynak okunmadı); Kavala: TDV `drama` 1383, atlas 1387-04-09.
 | Ç-KARDLA-1941 | 27.12 | HAVVA 27 ARALIK (post-it #496) | Almanların Kärdla'yı aldığı gün | Estonya Savaş Müzesi (esm.ee, sõjasuvi 1941, Hiiumaa) ↔ mil.hiiumaa.ee (iki yazı; biri 1943 takvim kitabına dayanıyor) | 16.10.1941 ↔ 18.10.1941 | Yalnız bu kaynaklar okundu (alt ajan, özet okuma); hakemli yayın aranmadı/okunmadı | 16.10 (kurumsal müze); veri böyle yazıldı |
@@ -1828,6 +1843,67 @@ Treccani (Enciclopedia Italiana, «Pietro I»): senato 20 Ekim'de unvanı verdi 
 
 Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di Storia: «l. 22 dic. 1816». Atlas 8 Aralık. Üçüncü kaynak okunmadı.
 
+## Ç-SANA-1567 — San'a'nın Zeydîlere düşüşü: Haziran ↔ Ağustos 1567 (MAC gezi, 30.12.2026)
+
+C. Edens, "Finding Ottomans in the Great Mosque of Ṣanʿāʾ" (TTK), s.220: Safer 975-Safer 977 / Ağustos 1567-Temmuz 1569 · Ö.E. Akgül, Sabancı tezi, s.54 (H. Yavuz'a dayanarak): Ağustos 1567 · J.W. Hackett 2025 (interpopulum.org; Blackburn'e atıf): Haziran 1567. Atlas 1567-08-07 (ay hassasiyeti). Blackburn'ün kendisi okunmadı; TDV okunmadı. Durum: SÜRÜYOR.
+
+## Ç-CANBOLAT-AMCA — Canbolatoğlu Hüseyin Paşa'nın idamı: 1604 ↔ Eylül 1605 (MAC gezi, 30.12.2026)
+
+Atlas kartı `ekokuma_celali`: 1604 · A. Gül, "Kuyucu Murad Paşa" (Atatürk Ü. YL tezi, 2015): Eylül 1605. Üçüncü kaynak okunmadı. Durum: ARAŞTIRILMADI.
+
+## Ç-BIHAC-1527 — Bihaç 1527'de kısa süre Osmanlı mı? (MAC-3012, 30.12.2026)
+
+TDV «Bihaç»: «Mohaç Savaşı'nı (1526) izleyen yılda Yayça Kalesi'nin alınmasından sonra Bihaç kısa bir süre için yeniden
+Osmanlılar'ın idaresine geçti» · Hrvatska enciklopedija «Bihać» (enciklopedija.hr/clanak/bihac-grad): 1527'de Yayça
+banlığının düşüşünden sonra Bihać Osmanlılara karşı başlıca dayanak; 1528'den itibaren kendi kapetanları; Osmanlı yönetimi
+19 Haziran 1592'den başlar (ara bir Osmanlı dönemi anmaz). Üçüncü kaynak okunmadı. Atlas: madde m-010835 duruyor
+(TDV), yerleşimde dönem yok (bitiş günü hiçbir kaynakta yok). Durum: TEYİTSİZ, ARAŞTIRMA SÜRÜYOR.
+
+## Ç-BERKA-1517 — Berka 1517'den sonra Mısır idaresine bağlandı mı? (MAC-3012, 30.12.2026)
+
+TDV «Berka»: bölge Mısır'ın Osmanlılar tarafından fethinden sonra o idareye bağlandı · TDV «Bingazi»: Berka 1551
+Trablusgarp seferi sırasında Osmanlı hâkimiyetine girdi. Atlas 1551-08-15 (Bingazi, Derne, Merc boşluk). İkinci akademik
+kaynak okunmadı. `bos_metin.js` «TDV berka egemen vermiyor» notu bu cümleyle de sınanmalı. Durum: ARAŞTIRILMADI.
+
+## Ç-ISFAHAN-1722 — İsfahan'ın Mahmud Hotakî'ye geçiş günü (gezi-c, 30.12.2026)
+
+Matthee, Iranica «SOLṬĀN ḤOSAYN»: 21 Ekim teslim, 25 Ekim Mahmud şehre girdi (Floor) · Iranica «ISFAHAN vii»: 23 Ekim düştü (IOR G/29/15) · atlas künye notu: TDV «safeviler» 10 Kasım (bu oturumda 403, okunmadı). Seçilen: 25 Ekim (m-013337 ile aynı). 21/23 farkı olayın hangi aşaması olduğuna bağlı. **Yerini Ç-ISFAHAN-1722-B aldı: 1722-11-10.**
+
+## Ç-GILAN-1920 — Gîlân Sovyet Cumhuriyeti'nin ilanı: 4 / 5 / 9 Haziran 1920 (B-GEZI-IRAN-3012-14, 30.12.2026) — 5 Haziran
+DergiPark article-file/3141119 (Küçük Han biyografisi): 4 Haziran; aynı metin hükûmet beyannamesi için 8 Haziran der · K. A. Nejad, Slavic Review 82/2 (2023): 9 Haziran 1920. Künye ve harita 5 Haziran (künyenin Iranica atfı, bu turda okunmadı). Gün değiştirilmedi.
+
+## Ç-SIRAZ-1724 — Şiraz'ın Galzay eline geçişi: 1723 / 1724 (B-GEZI-IRAN-3012, 30.12.2026) — 1724 (TDV), AÇIK
+TDV «Şîraz»: 1137 (1724) · M. Y. Akbulut, The Scramble for Iran (Boğaziçi YL tezi, 2015) s.94: Nasrullah Han Şiraz'ı aldı ve Ağustos 1723'te orada öldü (aynı sayfa «early 1724 … defeat in Qazvin and Shiraz» de der). İki bağımsız akademik tanık çıkmadığı için TDV yılı yazıldı (hicrî kuralla 20.09.1724). Lockhart okunmadı.
+
+## Ç-KIRMAN-1722 — Kirman 1722-1729 Afgan elinde miydi (B-GEZI-IRAN-3012, 30.12.2026) — AÇIK
+A. Sadat (DergiPark 290564) ve DergiPark 3755432: Afganlar Kirman'ı elde tuttu · B-GEZIC-HOTAKI kaydındaki Iranica özeti: 1722'den sonra geri alınamadı (bu turda okunmadı, 403). Gün hiçbirinde yok; atlas safevi bıraktı.
+Ek (TDV «Kirman», TDV okuması HAVVA 30.12.2026 (denetim/TDV-IRAN-3012.md, dal postit-havva-3012)): Afganlar 1132’de (1720) ve tekrar 1134’te (1722) girdi; çıkış yılı yok.
+
+## Ç-TAHRAN-MIHMANDUST — Mihmândûst savaşı: 1141 (1728) ↔ 1729 (B-GEZI-IRAN-3012-15, 30.12.2026) — AÇIK
+TDV «Tahran»: 1141 (1728) yenilgisinden sonra Afganlar Tahran'da katliam yapıp İsfahan'a döndü · A. Sadat (Vakanüvis 2017, DergiPark 290564) ve genel kronoloji: 1729. Atlas verisine gün yazılmadı.
+
+## Ç-GEZID-TIRNOVA — Rusların Tırnova'yı alış günü (30.12.2026)
+
+F. V. Greene, Report on the Russian Army and its Campaigns in Turkey (1879): 7 Temmuz 1877 · A. Taşdemir, Harp Tarihi Dergisi 1 (2020), ATASE: 8 Temmuz · atlasın eski metni (kaynak `doksanuc-harbi`, TDV — bu turda okunmadı): 1 Temmuz. Seçilen: 7 Temmuz (dönem raporu; Jülyen 25 Haziran'ın karşılığı). Hakemli ikinci teyit aranmadı. AÇIK.
+
+- [ ] Ç-GEZID-LIENZ: Lienz’in Fransız İlirya’sına geçişi. (a) `olaylar_avmac_b_1029.js` Schönbrunn maddesi: 14 Ekim 1809’da Lienz Avusturya’dan ayrıldı (dayanağı ic_not’ta en.wikipedia). (b) Tirol-Atlas F10 (Univ. Innsbruck): Lienz Bavyera Tirol’ündeydi, 28 Şubat 1810 Fransa-Bavyera antlaşması + 7 Haziran 1810 protokolü ile İlirya’ya. Seçilen: 1810-02-28 (okunmuş metin). Schönbrunn maddesinin Lienz cümlesi DÜZELTİLMEDİ (madde sahibi makineye). Dönem sonu 1813 (yıl) Villach’tan beyanlı.
+
+## Ç-TEYITK-1 — Künye madde günleri (teyit-kunye-3012, 30.12.2026)
+
+Atlas günü değiştirilmedi; hakem sonucu yok. Durum: TEYİTSİZ.
+
+- Vasco da Gama Kalikut (m-024842): Treccani EI 18 Mayıs 1498 · Hrvatska enciklopedija 20 Mayıs 1498 · atlas 1 Mayıs (ay temsilî).
+- Malakka (m-024943): encyclopedia.com «Albuquerque» Temmuz 1511 · NLB (yalnız arama özeti) Ağustos 1511 · atlas 24 Ağustos.
+- Gimri (m-027296): CyberLeninka folklor makalesi «10 Ekim 1832» (takvim belirsiz) · atlas 29 Ekim (O.S. 17 Ekim).
+- Bakü (m-026849): CyberLeninka «3 October 1806» (büyük olasılıkla eski takvim = 15 Ekim Gregoryen) · atlas 3 Ekim.
+- Alaş (m-028958): e-history.kz kurultay 5-12 Aralık (eski) = en geç 25 Aralık · atlas 26 Aralık (13 Aralık eski).
+- İkinci Paylaşım (m-026558): zpe.gov.pl 23 Ocak 1793 (atlasla aynı) · encyclopedia.com 4 Ocak 1793.
+- Kelbî emirliği başlangıcı (m-021418): TDV «Kelbîler» 335/947 · Treccani EI «Sicilia» 948; atlas 947 kaldı. TEYİTSİZ.
+
+## Ç-BIT-XIAN-1643 — Li Zicheng'in Xi'an'ı alışı (30 Aralık 2026)
+
+Atlas kayıtları 1643-10-11 · Ming shi j.24: Chongzhen 16, 10. ay («冬十月…壬申，李自成陷西安»), Gregoryen Kasım 1643'e düşer. Kamerî tarih Gregoryen sanılmış olabilir. Takvim tablosu okunmadı; atlas günü değiştirilmedi.
+
 ## Ç-ORKNEY-1158 — Rögnvald Kali'nin ölüm günü: 20 ↔ 25 Ağustos 1158 (m-039651, HAVVA 30.12.2026) — AÇIK
 - Orkneyinga Saga hesabı (Anderson neşri, 1873): 20 Ağustos. Store norske leksikon (snl.no): 25 Ağustos.
 - Hakem kaynak bulunmadı. Atlas: 1158-08-01 (yalnız ay teyitli). İkinci bağımsız akademik kaynak çıkarsa gün yazılır.
@@ -1835,3 +1911,860 @@ Treccani Enciclopedia Italiana: 8 Aralık 1816 unvanı · Treccani Dizionario di
 ## Ç-AGRA-1504 — Sikender Lûdî'nin başkenti Agra'ya taşıması: 1504 ↔ 1506 (m-038665, HAVVA 30.12.2026) — AÇIK
 - HCIP VI: 1504. Atlas: 1506 (atlasın kendi dayanağı bu satırda yeniden okunmadı).
 - İkinci bağımsız akademik kaynak aranmalı; çıkana kadar atlas değişmedi.
+
+## Ç-TEYITAVR-1800 — Cisalpin’in yeniden kuruluşu: 4 ↔ 17 Haziran 1800
+
+Treccani DBI «Marescalchi»: 17 Haziran 1800 · İtalyan Devlet Arşivleri rehberi (CAI2300, yalnız arama özetinde görüldü, sayfa açılamadı): 4 Haziran. Atlas 4 Haziran (m-026689 ve yerleşim uçları) DEĞİŞMEDİ. Üçüncü kaynak okunmadı.
+
+## Ç-TEYITAVR-1814 — Lombardiya’nın Avusturya’ya geçişi: 16 ↔ 28 Nisan 1814 (KAPANDI: 28 Nisan)
+
+16 Nisan Schiarino-Rizzino mütarekesi Adige’yi sınır yaptı (DBI «Beauharnais»), Milano’ya Avusturya 28 Nisan’da girdi (DBI «Porta»; Treccani EI «Mantova»: Fransız devri 28 Nisan 1814’e dek).
+
+## Ç-TEYITAVR-1946 — Macaristan cumhuriyet ilanı: Ocak ↔ 1 Şubat 1946
+
+Treccani Dizionario di Storia «Ungheria»: «genn. 1946». Atlas 1 Şubat 1946. İkinci kaynak okunmadı; atlas günü değişmedi.
+
+## Ç-TEYITAVR-1946 — KAPANDI (30.12.2026): 1 Şubat 1946 kalır
+
+1946. évi I. törvénycikk metni «Kelt Budapesten ... január hó harmincegyedik napján» (31 Ocak 1946; https://jogkodex.hu/jsz/1946_1_torveny_6662628) ve Nemzetgyűlés’te ilanla yürürlüğe girer (19. §); Országos Törvénytár’da 20 Şubat 1946’da basıldı, ilk cumhurbaşkanının yemini 1 Şubat 1946 (Magyar Közlöny 1946/22; http://www.rev.hu/sulinet45/szerviz/dokument/torvenycikk1.htm dipnotları). Horváth Attila, Acta Humana 2017/1: ülke 1 Şubat 1946’dan itibaren cumhuriyet. Atlas günü doğru; Treccani «genn. 1946» metin tarihini yansıtır.
+
+## Ç-TEYITAVR-1526 — Ferdinand’ın Bohemya ve Macar seçim günleri
+
+Bohemya: atlas 23.10.1526 (Habsburger.net atıflı); NDB «Ferdinand I.» 22.10.1526; Treccani «Boemia» 29.10.1526. İkinci akademik teyit okunmadı; atlas günü değişmedi.
+Macaristan: atlas 17.12.1526; NDB ve Pálffy Géza, Turul 84/1 (2011) (https://real-j.mtak.hu/20284/1/turul_2011_84_1_.pdf) 16.12.1526. Karar zaten verilmiş (devletler.js `macaristan-habsburg` ic_not, MACAIR 9.12.2026: 16 Aralık; TAŞIMA BEKLİYOR); bu turda taşınmadı.
+
+## Ç-ISFAHAN-1722-B — tek karar (gezi-iran2, 30.12.2026)
+İsfahan'ın Mahmud'a geçişi: TDV safeviler 10 Kasım (30 Muharrem 1135; m-013339) · CHI 7 25 Ekim (takvim belirsiz; okundu, 16.12) · Iranica 21/23/25 Ekim (403, okunmadı). KARAR: 16.12 hakem kararı geçerli, **1722-11-10** (TDV'ye karşı okunmuş ikinci bağımsız akademik kaynak yok). gezi-c-3012'deki `1722-10-25` galzay başlangıcı birleştirmede 1722-11-10'a çekilmeli; ikinci kaynak okunursa yeniden açılır.
+
+## Ç-YANBOLU-1369 — Yanbolu'nun alınışı: 1368 / 1369 / 1373 (gezi-kurulus-3012, 30.12.2026) — AÇIK
+TDV «Murad I» / «Timurtaş Paşa»: 1369 (madde) · Trakya Üniv. yayını (DergiPark 2275470, okundu): 1373 «muhtemel»; veri 1373'ü beyanlı taşıyor · Kiel (Belleten): yaklaşık 1368 (yalnız arama özeti; OKUNMADI). Değişiklik yapılmadı.
+
+## Ç-KAYNARCA-1774 (gezi-balkan, 30.12.2026) — KAPANDI
+KARAR: 21 Temmuz 1774. TDV `kucuk-kaynarca-antlasmasi` gövdesi 12 Cemâziyelevvel 1188 = 21 Temmuz (yalnız ilk cümle 26 der; KASA okudu) · Davison, Slavic Review 35/3 (1976), s. 463: 21 Temmuz. m-013892 taşındı (etkilenen kayıt 1; `s:`/`v:` kırılması yok).
+
+## Ç-MOSKOVA-LITVANYA-1503 — mütareke günü: 25 Mart ↔ 2 Nisan 1503 (UMIT 30.12.2026) — ÇÖZÜLDÜ
+
+Jülyen/Gregoryen farkı DEĞİL (1503'te fark 9-10 gün olurdu ve kaynaklar Jülyen yazar). Birincil neşir Sbornik RIO t. 35 (1882), s. 396-407: 25 Mart (Cumartesi) elçilerle metin taslağı görüşüldü; 1 Nisan taslaklar gösterildi; 2 Nisan (Pazar) III. İvan ve elçiler antlaşma üzerine haç öptü. Antlaşma süresi 'Благовещенье 7011' (25 Mart 1503) gününden 7017'ye sayılır. Piçeta ve Živopisnaya Rossiya'nın 25 Mart'ı süre başlangıcıdır. Atlas günü 1503-04-02 (bağlanma) kaldı; mükerrer m-038662 silindi, atıfları m-010398'e taşındı.
+
+## Ç-GDANSK-1281 — Gdańsk 1281-1295: Polonya ↔ Pomerelya Dükalığı (MAC 30.12.2026) — KARAR: Pomerelya Dükalığı
+
+M. Smoliński, Studia Maritima XXXIII (2020), DOI 10.18276/sm.2020.33-03: 1282 Kępno antlaşması II. Mestwin'in ölümünden sonrası için miras hakkı verdi; II. Przemysł dükalığı onun ölümüyle aldı. Enciclopedia Italiana «Pomerania»: Pomerelya dük kolu 1295'te Mestwin'le söndü, Przemysł unvanı 1295-96'da taşıdı. İki bağımsız kaynak aynı yönde: 1282 egemenlik değişimi değildir. Ölüm yılı 1294 (Śliwiński'nin kitap adı) ↔ 1295 (Treccani); günü okunmadı. Atlas dilimi künye gelene dek polonya-erken, beyanlı (B-MAC-3012-POMERELYA).
+
+## Ç-DAUGAVPILS-1281 — Dünaburg 1281-1313: Litvanya ↔ Livonya Tarikatı (MAC 30.12.2026) — KARAR: Litvanya (atlas doğru)
+
+VLE «Daugpilis» ve «Naujinis»: 1281-1313 Litvanya, Jersika karşılığı. E. Strehlke, Scriptores rerum Prussicarum II (1863), s. 56 n. 7: 1305'te başpiskopos kalenin paganlara satıldığını, Tarikat vekili zapt edilip yıkıldığını, 1312 tanığı Tarikat'ın yıkıp para aldığını söyler; 1313'te yeniden yapıldı. Üç anlatım da kalenin 1313 öncesinde Tarikat'ta olmadığında birleşir. lex.dk'nin 1275'i kuruluş yılıdır, sonrasını söylemez. 1281 yılı yalnız VLE'de.
+
+## Ç-BACIRGE-1932 — 1932'de Bacirge toprağının yönü: İran'a ↔ Türkiye'ye (#379, MAC 30.12.2026) — KARAR: Türkiye'den İran'a
+
+İran hükûmetinin 3 Behmen 1310 (23.1.1932) resmî duyurusu (historydocuments.ir, no 4250'de alıntı): Türkiye Bacirge'de toprağının bir kısmını İran'a verdi. IBS 28 (1964): İran lehine. Antlaşma md. 1 (TBMM metni: E. As, dergipark 20513; Meclis-i Şûrâ metni: rc.majlis.ir 92409): Alosan ve Mazbişo İran'a kalır. Karşı görüş yalnız Iranica'nın arama özetinde (site 403, okunmadı). Bacirge köyü iki hatta da Osmanlı/Türkiye tarafında.
+
+## KASA 30.12.2026 — Nusaybin 1918-1921 işgali (post-it #660)
+
+- TDV `nusaybin`: 'Mütareke döneminde önce İngiliz, ardından Fransız kuvvetleri tarafından işgal edilen şehir' (gün yok).
+- BELLEK Uluslararası Tarih ve Kültür Araştırmaları Dergisi 4/2 (2022), s.174 çevresi (PDF s.7): Nisan 1919'da İngiliz Mısır Başkomutanlığı Tel Abyad'ın doğusunu işgal edemeyeceğini bildirdi; 'Nusaybin'in işgal edilmemesi'. https://dergipark.org.tr/en/download/article-file/2624838 (yalnız ilgili bölümler okundu; yazar adı çıkarılmadı).
+- Atlas: isg fransa 1918-10-30..1921-10-20, kaynağı 'veriden devralındı — kaynaksız'. Veri DEĞİŞTİRİLMEDİ; gün veren akademik kaynak bulunamadı. AÇIK.
+
+## Ç-AGRA-BASKENT — Delhi Sultanlığı başkentinin Agra'ya taşınma yılı (30 Aralık 2026, HAVVA, #653)
+
+HCIP VI s.145: 1504 · Cambridge History of India III s.241-242: yıl vermeden 1502 seferi dönüşü · TDV delhi-sultanligi: 1506 · Encyclopaedia Iranica «Agra» (Antigravity açtı): yeni kalenin temeli 911/1505. Atlas 1506 (m-038665) korundu; hakem sonucu yok, AÇIK.
+
+## Ç-FRANSKONTE-1556 — Franş-Konte'nin İspanyol koluna geçiş yılı (30 Aralık 2026, HAVVA, #665)
+
+1555/1556/1558 adayları; atlas 1556 (m-980668: Universalis «Franche-Comté», M. Weis). Kaynakların hangisinin hangi yılı verdiği m-980668 kaynağı dışında kayda geçmedi; hakem sonucu yok, AÇIK.
+
+## Ç-BALKAN2-3012 — Korçë ve Elbasan işgalleri (30 Aralık 2026, HAVVA, dal gezi-balkan2-3012)
+
+- Korçë'den Fransız çekilişi: KAPANDI — Guy (Durham tezi 2008, İngiliz FO belgeleri) 21 Haziran 1920 ve Treccani Haziran 1920; Begolli 24 Mayıs elendi. Atlasa 1920-06-21.
+- Korçë'den 1914 Yunan çekilişi: Begolli 1 Mart 1914; atlastaki mevcut kayıt (Ago-Venxha) Mart 1914, taahhüt 31 Mart. Mevcut kayıt değiştirilmedi; AÇIK.
+- Elbasan 1916 işgalcisi: KAPANDI — Avusturya resmî harp tarihi c.IV: Avusturya-Macaristan müfrezesi 13 Şubat 1916, Bulgarlar Nisan ortasında çekildi.
+- Korçë'ye Fransız girişi: Ago-Venxha 22 Ekim 1916 (bu turda açılamadı); Begolli Ekim 1916; Falls c.2 Ağustos 1916. Ay hassasiyeti yazıldı; AÇIK.
+
+## Ç-VASIT-1411-1423 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Vâsıt»: 1393 Timur; 826 (1423) Celâyirli hâkimiyeti. Atlas: Vâsıt 1411-01-01'den Karakoyunlu. İkinci bağımsız akademik kaynak aranmadı; veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM (tdv-uygula 30.12.2026): Vâsıt 1411'de Karakoyunlu'ya geçmedi. TDV «Vâsıt» (826/1423 Celâyirli) + Y. Delibalta, Ahbar 5 (2026) s.33-36 (tam metin okundu: Döndü Hatun 1416'ya dek, Sultan Üveys 1421, Sultan Muhammed 1423). Celâyirli 1340 – 9 Kasım 1431 (son uç ABİ MERKEZ Hille, BEYANLI), sonra Karakoyunlu. Veri değiştirildi.
+
+## Ç-BOLU-1402-1461 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Bolu»: Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok). Atlas: Bolu ve çevresi 1402-07-28..1461-06-01 `candar` (yalnız DEVRALMA beyanı). TDV «Candaroğulları» Bolu sancağının Osmanlılarca tevcih edildiğini de yazar. Yıl veren kaynak bulunmadan veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM (tdv-uygula 30.12.2026): Candar dönemi 1461'e sürmez. TDV «Bolu» (Çelebi Mehmed geri aldı) + Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 + S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050 (Ilgaz'a kadar) + M. Albayrak, SKAD 4/7 (2018) s.93-94 (1416-17), dördü de okundu (TDV KASA'da). Geri alış yılı hiçbirinde açık yok: 1417-01-01 EN GEÇ uç, BEYANLI (madde m-945201). Bolu, Mudurnu, Konurapa, Akçakoca, Kdz. Ereğli, Devrek. Bartın değişmedi (15. yy Bolu nahiye listesinde yok).
+
+## Ç-BOGDAN-1455-1456 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Boğdan»: Petru Aron 1455 Eylülünden itibaren yıllık haraç veriyor. Atlas ucu 1456-06-01; neyi tarihlediği ve kaynağı bu turda ölçülmedi. Veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM: konu 13.11.2026'da ÇELİŞKİ-1113 E1 ile karara bağlanmıştı (devletler.js bogdan `ic_not_tabi`): TDV'ye karşı iki bağımsız kaynak aynı günü vermiyor; atlas 1456-06-01 kalır (9 Haziran 1456 nişanıyla ay düzeyinde örtüşür), TDV 1455 Eylülü beyanlı alternatif. Veri değişmedi.
+
+## Ç-GIMRI-1832 (30.12.2026, tdv-uygula) — KAPALI
+
+m-027296, Gazi Muhammed'in ölümü. TDV «Şeyh Şâmil» 20 Kasım 1832, TDV «Müridizm» 29 Kasım 1832. J. F. Baddeley, The Russian Conquest of the Caucasus (1908) s.279-281 (archive.org tam metin okundu): Gimri 17 Ekim 1832 O.S. (= 29 Ekim), Velyaminov'un 21 Ekim 1832 raporuna atıfla. I. Arreguín-Toft (CUP 2005): Ekim 1832. HÜKÜM: atlas 1832-10-29 kalır; TDV günleri kendi içinde çelişik ve 21 Ekim raporuyla bağdaşmaz.
+
+## Ç-MALAKA-1511 (30.12.2026, tdv-uygula) — KAPALI (Ç-K6-T2M-1 ve Ç-HAVVA-2312-SV9 satırları)
+
+HÜKÜM: 16.12 HAKEM uygulandı. Şehrin düşüşü (sahiplik kırılması) 24 Ağustos 1511 (Cajani 2021; Tew Yen Hong vd. 2025); TDV'nin 10 Ağustos'u ikinci ve kesin saldırının günüdür (Dalboquerque Commentaries III ile uyumlu). Atlas içi 10/24 ikiliği kaldırıldı: yerleşim dilimleri, künyeler, m-010514, m-010515, m-024941, m-024942.
+
+## Ç-CELAYIR-1340 (30.12.2026, tdv-uygula) — KAPALI
+
+m-008294 «İlhanlı sonrası Azerbaycan» ↔ TDV «Celâyirliler» (1340 Bağdat; Azerbaycan ve Tebriz 1358). Madde Irak'a çevrildi; Revan, Urmiye ve Aras çevresi 14 yerleşim Tebriz zincirine (Çobanlı 1338 – Altın Orda 1357 – Celâyirli 1358) alındı; m-008514 1355 → 1357 (Iranica 'Chobanids'; TDV «İran» 758/1357).
+
+## Ç-AMDZ-3012-1 (30.12.2026, amerika-duzelt) — Konfedere hükümetin sonu — KAPALI
+
+NPS Appomattox ("Surrender Events After Appomattox") ve Dickinson College House Divided (node/43983): 5 Mayıs 1865. New Georgia Encyclopedia ("Capture of Jefferson Davis"): Davis 3 Mayıs'ta vardı, son toplantı ertesi gün (4 Mayıs). Karar 1865-05-05: iki kaynak ve künye sonu aynı günü verir. Bütün dilimler ve m-015832 bu güne alındı.
+
+## Ç-AMDZ-3012-2 (30.12.2026, amerika-duzelt) — Mexico City'de Fransız işgalinin başı — KAPALI
+
+García Bahena (UNAM tezi, 2018): öncü birlik 5 Haziran, Forey'in girişi ve işgalin başı 10 Haziran 1863. UNAM IIH DJM018: Bazaine 7 Haziran, Forey iki gün sonra. Karar 1863-06-10: tez konunun özel çalışmasıdır ve m-015786 ile aynı gündür.
+
+## Ç-VIKI-BATI-3012-1 (30.12.2026, viki-bati) — Pomeranya dükü XIV. Bogislaw'ın ölüm günü (takvim) — AÇIK
+
+NDB 2 (1955) ve ADB 3 (1876) 10 Mart 1637 verir, takvimi belirtmez. Pomeranya o tarihte Jülyen kullandığından Gregoryen karşılığı 20 Mart 1637 olur (hesap; kaynakta okunmadı). Atlas (m-025630, künye sonu, yerleşim kırılmaları) 1637-03-10. Gün değiştirilmedi; takvimi açık yazan bir akademik kaynak bulunursa birlikte taşınır. Araştırma durumu: TEYİTSİZ KALDI.
+
+## Ç-VIKI-BATI-3012-2 (30.12.2026, viki-bati) — Nassau-Usingen dükü Friedrich August'un ölüm günü — AÇIK
+
+ADB 43 (1898), 'Wilhelm, Herzog zu Nassau': 23 Mart 1816. Atlas (m-027037) ve Vikipedi: 24 Mart 1816. İkinci bağımsız akademik kaynak okunmadı; gün ve kaynak değiştirilmedi. Araştırma durumu: SÜRÜYOR.
+
+## Ç-VIKI-BATI-3012-3 (30.12.2026, viki-bati) — Hainaut kontesi Jacqueline'in ölüm günü — AÇIK
+
+NDB 10 (1974): 9 Ekim 1436. Atlas (m-024496) ve Vikipedi: 8 Ekim 1436. İkinci bağımsız akademik kaynak okunmadı; gün ve kaynak değiştirilmedi. Araştırma durumu: SÜRÜYOR.
+
+
+## Ç-VIKI-3012-1 (30.12.2026, viki-osmanli) — Andrusovo Ateşkesi günü — KAPANDI: 9 Şubat 1667 (Gregoryen)
+
+Atlas 1667-01-30 (yer_yama/kronoloji_rusya). Internet Encyclopedia of Ukraine "Andrusovo, Treaty of" (1984): "signed 13 January 1667" (takvim belirtilmiyor; Jülyen ise Gregoryen 23 Ocak). Treccani "Polonia": yalnız 1667. İki bağımsız kaynak yok; gün değiştirilmedi.
+SONUÇ (30.12.2026): Europe 1450-1789 (encyclopedia.com) «protocol signed on 30 January 1667» (Jülyen) + atlasın önceki takvim kararı (m-012696; VE Sytin, eski takvim) = 9 Şubat Gregoryen. BRE (bigenc.ru) 401, okunmadı. IEU'nun 13 Ocak'ı azınlıkta. m-012693, m-012694 ve yer_yama satırları 1667-02-09'a taşındı.
+
+## Ç-VIKI-3012-2 (30.12.2026, viki-osmanli) — Lombardiya-Venedik Krallığı'nın kuruluş günü — KAPANDI: 7 Nisan 1815
+
+m-027024: 1815-06-09. Treccani (Dizionario di Storia 2010 ve "Lombardo-Veneto, Regno"): krallık 7 Nisan 1815'te kuruldu. 9 Haziran Viyana Nihai Senedi günü olabilir (okunan kaynakta teyit edilmedi). Madde değiştirilmedi.
+SONUÇ (30.12.2026): Patente Imperiale 7 Nisan 1815 (birincil metin neşri, dircost.unito.it) Treccani'yi teyit etti. m-027024 ve lombardiya-venedik künye f 1815-04-07.
+
+## Ç-VIKI-3012-3 (30.12.2026) — Beust'un başbakanlığı (m-039080) — AÇIK
+Atlas 1867-02-07. ADB 55 (Fischel, «Taaffe», 1910): 7 Şubat 1867. NDB 2 (Rößler, «Beust», 1955): 1.2.1867. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-4 (30.12.2026) — Körber hükümetinin düşüşü (m-039168) — AÇIK
+Atlas 1904-12-31. ÖBL «Koerber»: 31.12.1904 görevden af. NDB 12 (Rieckenberg, 1980): istifa 27.12.1904. İstifa/kabul farkı olabilir (teyit edilmedi). Gün değiştirilmedi.
+
+## Ç-VIKI-3012-5 (30.12.2026) — Brüksel Antlaşması 1516 (m-038682) — AÇIK
+Atlas 1516-12-04 (yalnız Britannica). Treccani, Enciclopedia Italiana «Massimiliano I»: 3 Aralık. İkinci akademik kaynak okunmadı; gün değiştirilmedi.
+
+## Ç-VIKI-3012-6 (30.12.2026) — Karl Albrecht'in Prag töreni (m-038900) — AÇIK
+Atlas 1741-12-17 "Bohemya kralı olarak taç giydi" (yalnız Britannica). NDB 11 «Karl VII.»: 19.12.1741 Prag'da Bohemya kralı olarak biat (Huldigung) edildi; taç giymeden söz etmiyor. İkinci kaynak yok; gün ve metin değiştirilmedi.
+
+## Ç-VIKI-3012-7 (30.12.2026) — Andrássy'nin Dışişleri Bakanlığı (m-039091) — AÇIK
+Atlas 1871-11-06 (Beust'un düşüşü ve ardılı tek maddede). ÖBL «Andrassy»: 13.11.1871 (Beust'tan sonra bakan). ÖBL 6 Kasım'ı vermiyor; ikinci kaynak okunmadı. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-8 (30.12.2026) — I. Lajos'un ölümü (m-038555) — AÇIK
+Atlas 1382-09-10. NDB 24 «Sigismund»: 11 Eylül 1382. İkinci kaynak okunmadı; gün değiştirilmedi.
+
+## Ç-VIKI-3012-9 (30.12.2026) — Andrássy'nin istifası (m-039122) — AÇIK
+Atlas 1879-10-08. ÖBL: istifa 22.9.1879, imparatorca 7.10.1879 ittifak imzasından sonra kabul. 8 Ekim kaynakta yok. Gün değiştirilmedi.
+
+## Ç-VIKI-3012-10 (30.12.2026) — Berdychiv: 1482 kuruluş ↔ 1545 ilk anılış — AÇIK
+sehir_tarihce_onpr_r3a: 1482 "kurulus" (yalnız Britannica). Internet Encyclopedia of Ukraine «Berdychiv»: ilk belge kaydı 1545 (1482'den söz etmiyor). İkinci kaynak okunmadı; kayıt değiştirilmedi.
+
+## Ç-VIKI-3012-11 (30.12.2026) — Hafâir anlaşması: 1910 ↔ 1909 sonu (m-028773) — AÇIK
+Atlas 1910 (yıl; yalnız Vikipedi: Ocak 1910 onaylı). Alamer, Nationalities Papers 2024 (doi:10.1017/nps.2024.57): Osmanlı elçisi Ekim 1909'da gönderildi, görüşme kaymakamlık anlaşmasıyla bitti. Marmara Üniv. açık erişim kaydı «Osmanlı belgelerine göre Asir bölgesinde Seyyid İdrisi isyanı» (yalnız özet okundu): ilk isyan 1909 sonlarında anlaşmayla bastırıldı. Onay tarihi (Ocak 1910) okunan akademik kaynakta yok; kayıt değiştirilmedi. Anne K. Bang 1996 okunmadı.
+
+## Ç-ABOMEY-1892 — Dahomey'in Fransızlara geçişi (30 Aralık 2026, MAC, dal gezi-afrika-3012, #729)
+
+TDV «Benin»: Fransız birlikleri 1893'te Abomey'e girdi. General Dodds'un bildirisi (Porto-Novo, 3 Aralık 1892; metin Digithèque MJP, Université de Perpignan, bj1841.htm, okundu): Béhanzin tahttan indirildi, krallık himayeye alındı, kıyı ilhak edildi. Kıyı noktaları (Allada, Ouidah) 1892-12-03; Abomey, ikinci bağımsız akademik kaynak okunmadığı için TDV'nin yılında (1893-01-01) bırakıldı. AÇIK.
+
+## Ç-KWAHU-1888 — Kwahu'nun İngiliz himayesine girişi (30 Aralık 2026, MAC, dal gezi-afrika-3012)
+
+Basel Mission Archives kataloğu: antlaşma D-01.49.IV.69 günü 8 Şubat 1888; koloniye kabul raporu D-01.49.V.85 günü 12 Mayıs 1888. Belgelerin kendisi okunmadı. Atlas antlaşma gününü kullanır (m-945124). AÇIK.
+
+## Ç-LABUAN-1841 — Labuan'ın İngiltere'ye geçişi (30 Aralık 2026, gezi-dogu-asya2, m-027427)
+
+TDV bruney: 1841 · D. G. E. Hall (1981) bl. 31: 1844 önerisi, 1846 antlaşması · IBS No. 45 s. 5: 1847. Hall ve IBS bağımsız; atlas 1847-01-01 seçti (noktanın kırılmasıyla aynı). KAPANDI.
+
+## Ç-AMIENS-1802 — Amiens Antlaşması 25 mi 27 Mart mı (30 Aralık 2026, gezi-dogu-asya2, m-026727)
+
+Okunan kaynaklar iki günü de veriyor (ön imza ve imza ayrımı olabilir); hakem sonucu yok, AÇIK.
+
+## Ç-AYUTTHAYA-1569 — Ayutthaya'nın düştüğü gün (30 Aralık 2026, gezi-dogu-asya2)
+
+W. A. R. Wood (1924): 30 Ağustos Pazar; takvimde 30 Ağustos 1569 Salı. Hall (1981): Ağustos 1569. Atlas ay düzeyinde 1569-08-01; hakem sonucu yok, AÇIK.
+
+## Ç-PESVA-1818 — Peşva II. Baji Rao'nun teslim günü (30 Aralık 2026, gezi-dogu-asya2)
+
+Cambridge History of India V: 18 Haziran 1818 · atlas (maratha künyesinin sonu): 3 Haziran 1818. Hakem sonucu yok, AÇIK.
+
+## Ç-CAVA-1811 — Cava kapitülasyonunun günü (30 Aralık 2026, gezi-dogu-asya2, m-944138)
+
+D. G. E. Hall (1981), s. 522: 17 Eylül 1811 · M. C. Ricklefs (2001): 18 Eylül. Atlas 17 Eylül; hakem sonucu yok, AÇIK.
+
+## Ç-SARAWAK-1946 — Sarawak'ın Tâc'a devrinin günü (30 Aralık 2026, gezi-gda3)
+
+F. S. V. Donnison (HMSO 1956), bl. 10: 1 Haziran 1946 · künye ve eyalet sitesi: 1 Temmuz 1946. Atlas 1 Temmuz; hakem sonucu yok, AÇIK.
+
+## Ç-GOWA-ISLAM — Gowa-Tallo'nun İslâm'a girişi (30 Aralık 2026, gezi-gda3)
+
+TDV ve D. G. E. Hall (1981): 1603 · Andaya ve Noorduyn: 1605. Atlas TDV yılını korur; hakem sonucu yok, AÇIK.
+
+## Ç-DTIMOR-1976 — Doğu Timor'un 27. eyalet sayılması (30 Aralık 2026, gezi-gda3, m-031043)
+
+Indonesia: A Country Study (LoC 1993), bl. 1: 15 Temmuz 1976 · eski kayıt: 17 Temmuz (dayanağı okunmadı). Atlas ay düzeyinde bırakıldı; AÇIK.
+
+## Ç-COCHINCHINA-1867 — Üç batı eyaletinin alınışı (30 Aralık 2026, gezi-gda3, m-944523)
+
+Vietnam: A Country Study (LoC 1989), bl. 1: Haziran 1867 · D. G. E. Hall (1981), s. 694: Haziran 1866. Atlas Haziran 1867 (ay düzeyi); üçüncü kaynak okunmadı, AÇIK.
+
+## Ç-TRINH-NGUYEN — Trịnh-Nguyễn savaşının başı (30 Aralık 2026, gezi-gda3, m-025573, m-025576)
+
+D. G. E. Hall (1981), bl. 24: 1620-1674 · eski kayıt (Britannica): 1627-1673. Atlas günü değişmedi, çelişki maddede yazılı; AÇIK.
+
+## Ç-PHUYEN — Phú Yên'in Vietnam'a geçişi (30 Aralık 2026, gezi-gda3)
+
+D. G. E. Hall (1981), Çampa bölümü: 1471'de Varella Burnu'na kadar ilhak · atlas maddesi: 1611. Phú Yên için nokta yok, harita bu maddede değişmiyor; AÇIK.
+
+## Ç-BLAMBANGAN-1639 — Mataram 1639'da Blambangan'ı aldı mı (30 Aralık 2026, gezi-gda3, m-944506)
+
+D. G. E. Hall (1981) kendi içinde çelişir: bir yerde Blambangan'ın 1639 seferine direndiğini, başka yerde (s. 338) Agung'un orayı 1639'da aldığını yazar · S. Margana (2007), s. 25: 18 Aralık 1639 tarihli Hollanda raporu yeni bir sefer bildirir. Atlas 1639'da alındığını yazar, sonucu beyanlıdır; AÇIK.
+
+## Ç-BRUNEI-1962 — Brunei ayaklanmasının günü (30 Aralık 2026, gezi-gda3, m-030573)
+
+D. G. E. Hall (1981), s. 932: 7 Aralık 1962 · Avustralya Gazi İşleri sitesi: 8 Aralık 1962. Atlas 8 Aralık; AÇIK.
+## Ç-EXMOUTH-TUNUS-1816 — Exmouth filosu 1816'da Tunus'u bombaladı mı (30 Aralık 2026, gezi-arap4, m-014794)
+
+TDV «huseyniler»: "1816 ve 1819'da Tunus şehirlerini bombaladı" (m-014794 buna dayanıyor). Aynı günlü m-014792 (Cezayir bombardımanı) ayrıca var. Karşı iddia (Tunus'ta 1816'da bombardımansız antlaşma) akademik kaynaktan OKUNMADI; yalnız şüphe. Metin değişmedi, AÇIK.
+
+## Ç-PENON-CEZAYIR — Peñón (Adakale) 1529 mu 1530 mu (30 Aralık 2026, gezi-arap4)
+
+m-025093 (devletler.js künye) 1529, TDV «cezayir--cezayir»; m-010878 (kronoloji_cok_cezayir) 1530, TDV «cezayir» ve «barbaros-hayreddin-pasa» (madde "1529 değil" notlu). Aynı olay iki madde. Bağımsız akademik kaynak OKUNMADI; veri değişmedi, AÇIK.
+
+## Ç-TUNUS-1569 / 1573 / 1574 ve Ç-FIZAN-1577 (30 Aralık 2026, gezi-arap4)
+
+- 1569: «Tunus Savaşı (1574)», Siyasal Bilgiler Fak. Dergisi I/1 (2016) s. 8, 19: 1569 (aynı makale s. 39: Kâtip Çelebi Mart 1570 der) · Naki, OTAM 40 (2016) s. 133: Ocak 1570. Atlas 1569 (yıl) kaldı. AÇIK.
+- 1573: aynı SBF makalesi s. 22: 10 Ekim · Naki s. 129: 11 Ekim. Atlas 10 Ekim (TDV) kaldı; eşitlikte TDV.
+- 1574: SBF s. 35: 12 Eylül (25 Cemaziyelevvel 982) · Naki s. 129: 13 Eylül. Atlas 12 Eylül kaldı; eşitlikte TDV.
+- Fizan'ın Osmanlı'ya geçişi: atlas 1577 (TDV fizan/libya alıntıları) · S. Flynn, Bilkent yüksek lisans tezi (2015) s. 87: '1551 ile 1574 arasında bir zaman' (tahrir/vergi ve sancak beyi 1574'te var); Barkindo, UNESCO GHA V bl. 17: Bornu elçiliği yaklaşık 1574, cevap 5 Mayıs 1577. 1577 büyük olasılıkla geç uçtur; kesin yıl yok, veri değişmedi. AÇIK.
+
+## Ç-HALEP-1918 (30 Aralık 2026, gezi-arap4)
+- Halep: TDV halep 27 Ekim 1918 · Allenby raporu 31.10.1918 (London Gazette 31087, s. 15190, okundu): Arap müfrezesi 25-26 Ekim gecesi, süvari 26 Ekim sabahı · Demirel s. 73: 23 Ekim. m-029008 23 Ekim → 27 Ekim (TDV) → 26 Ekim (birleşik tur 6, KASA notu). Gerekçe: TDV'nin iki bölümü birbirini tutmuyor (23 ve 27 Ekim), harekât komutanının raporu birincil belge. Halep, Bâlis, Muhambal ile m-017353, m-017354, m-029008 aynı günde. İkinci bağımsız kaynak okunmadı.
+- Humus ve Hama: atlas 1 Ekim → 15 ve 20 Ekim 1918 (aynı rapor). TDV bu iki şehir için gün vermiyor. KAPALI.
+
+## Ç-OETA-1918 — işgal topraklarının üç bölgeye ayrıldığı gün (30 Aralık 2026, levant-3012)
+TDV «Suriye»: 23 Ekim 1918 · Allenby raporu 28.6.1919, London Gazette 31498 s. 10191 (okundu): 22 Ekim 1918. İkinci bağımsız kaynak bulunamadı; TDV günü tutuldu, Levant'taki bütün 23 Ekim uçlarına beyan yazıldı. AÇIK.
+
+## Ç-URDUN-1921 — Abdullah'ın Şerîa ötesinde yönetime geçişi (30 Aralık 2026, levant-3012)
+TDV urdun: Şubat 1921 (gün yok; künye 1921-02-01) · Samuel ara raporu, Milletler Cemiyeti 30.7.1921, bl. X (okundu): Kasım 1920'de Maan, 2 Mart 1921'de Amman; Mart 1921 Kudüs görüşmesinden sonra yüksek komisere bağlı idare. Künye günü değişmedi. AÇIK.
+
+## Ç-CEBELDURZI-1922 — Cebel Dürzî'nin ayrı birim oluşu (30 Aralık 2026, levant-3012)
+Demirel s. 77: 5 Nisan 1922 (Süveyde'de ilan; künye) · Archontology (BOAAHC'ye dayanır): 24 Ekim 1922 örgütlenme · Statesman's Year-Book 1922 (okundu) saymaz, 1923 baskısı s. 932 (okundu) beşinci birim sayar. 5 Nisan tutuldu. AÇIK.
+
+## Ç-HALEP-1918'e ek (30 Aralık 2026, levant-3012)
+G. Antonius, The Arab Awakening (1938; okundu): Arap kuvvetleri 25 Ekim öğleden sonra girdi, İngiliz süvarisi ve Arap nizamî birlikleri 26 Ekim sabahı. Allenby raporuyla aynı gün; ama Antonius'un rapora dayanıp dayanmadığı belli değil, bağımsızlık gösterilemedi. 27 Ekim (TDV) kaldı. Aday: 26 Ekim. AÇIK.
+
+## Ç-ARABISTAN-1920-25 (30 Aralık 2026, gezi-arap4)
+- Mekke'nin Suûdîlere geçişi: TDV Abdülazîz b. Suûd ve Şerîf Hüseyin 16 Ekim 1924 · Toynbee, Survey 1925 I s. 300 ve Chronology s. 6: 13 Ekim · Philby 1930: Ekim ortası · B.R. 527: Ekim. 13 Ekim'i veren tek bağımsız yazar var; TDV günü kaldı. AÇIK.
+- Ebhâ: TDV Ebhâ İdrîsî 1919, Suûdî 1922 · Philby 1930 s. 276 yaz 1920, Âiz ailesinden · B.R. 527 s. 301: 1920 · Survey 1925 I s. 288: iç kesimde Âiz ailesi. Seçilen: yaz 1920 (1920-06-21 temsilî). KAPALI.
+- Medine: Survey 1925 I s. 306 ve TDV 5 Aralık 1925 · Chronology eki 6 Aralık. Seçilen: 5 Aralık. KAPALI.
+- Cevf: TDV 1921 · Philby 1930 s. 287: 1922 yazından sonra. TDV yılı kaldı. AÇIK.
+- Tâif Antlaşması: atlas künyesi 14 Haziran 1934 · B.R. 527 s. 302: Mayıs 1934. UNTC kaydı 20 Mayıs 1934. Necran ve m-017923 20 Mayıs'a çekildi; künye 14 Haziran'da kaldı. AÇIK.
+- Tâif'in alınışı: TDV 8 Eylül 1924 · Survey 1925 5 Eylül. TDV günü kaldı. AÇIK.
+- Kasîm'de Mısır işgalinin sonu: Lorimer s. 1174: 1842 baharından sonra; Necid'in kalanı Mayıs 1840. Seçilen: 1842, 1 Haziran yaklaşık. KAPALI.
+- Mısır'ın Kasîm'den ilk çıkışı: Lorimer s. 1174 Mısır askerinin Necid'den çıkışını 1824'e koyar, Kasîm'i sonra büyük olasılıkla bağımsız sayar, Suûdî dönüşünü 1835 dolayına yazar · Philby 1930: Türkî 1827'de Kasîm'i aldı. Atlas Philby'yi izler (Mısır 1827'ye kadar, sonra Suûdî); veri değişmedi. AÇIK.
+## Ç-YEMEN-UMMAN-FAS (30 Aralık 2026, gezi-arap4)
+- San'a'nın Osmanlı elinden çıkışı: atlas 1635 (TDV yemen, bütün eyalet) · B.R. 527 s. 255-256: 1629. Şehir için 1629, kıyı için 1635 yazıldı. KAPALI.
+- Maskat'ın Portekiz'den alınışı: TDV yıl düzeyinde ayrışır (1620/1650) · Lorimer I/1 s. 402: 23 Ocak 1650. Seçilen: 1650-01-23. KAPALI.
+- Zebîd'in Memlüklere geçişi: TDV Tâhirîler Şevval 922 (Kasım 1516) · m-010605 hakemliği 20 Haziran 1516. Künye maddesi m-024977 hakemli güne çekildi. KAPALI.
+- Merakeş'in Sa'dîlere geçişi: TDV 1524 · Meakin s. 117: 1519 · el-Ufrânî (Houdas 1889) 930 / 1523-24 · Castries, Espagne I: Haziran 1527'den üç yıl önce. 1524 doğrulandı. KAPALI.
+- Fas'ın Sa'dîlerce geri alınışı: TDV aynı yıl (1554) · Grammont s. 82: Bicâye seferi (1555) sürerken. TDV Fas 23 Eylül 1554, TDV Vattâsîler 22 Eylül 1554 verir; TDV günü (23 Eylül) yazıldı. KAPALI.
+- Ebû Hassûn'un Fas'a girişi: el-Ufrânî ve Castries 9 Ocak 1554 · Cour 6 Ocak. Seçilen: 9 Ocak. KAPALI.
+- Bû Ukbe savaşı: el-Ufrânî s. 39 8 Safer 943 Cuma / 28 Temmuz 1536 (haftanın günü tutuyor) · Castries 24 Temmuz. Seçilen: 28 Temmuz; paylaşım antlaşmasının günü yok. Eski 19 Haziran 1536 savaştan önceydi. KAPALI.
+- Vâdidernâ savaşı ve Miknâs'ın alınışı: kaynaklar 1544/1545 ve 1547/1548 diye ayrışır. Castries'in belgeleri izlendi: Eylül 1545, 20 Ağustos 1547 (Miknâs için en geç gün). KAPALI.
+- Maskat: Lorimer I/1 s. 402: 23 Ocak 1650 kale (m-012532), 26 Ocak 1650 ticaret evi (m-012534 ve m-012535, aynı olay). m-012532 imamı Nâsır b. Mürşid yazar, Lorimer Sultân b. Seyf dönemini verir. KAPALI 30.12.2026 (SUPHELI3-3012): Miles s. 203, 210-211 ve Badger s. xxvi: Nâsır 1649’da öldü, fetheden Sultân b. Seyf. Miles kale için 28 Ocak der, Lorimer 23 Ocak seçildi. m-012534 ve m-012535 m-012532’ye katıldı.
+- Berber'in Mehdîlere geçişi: Gleichen 1905 s. 249 ve Wingate 1891 bir yerde 20 Mayıs 1884 · Gleichen'in Berber maddesi ve Wingate'in tanık anlatısı 26 Mayıs. Atlas 20 Mayıs'ta kaldı. AÇIK.
+- Ubeyyid'in teslimi: TDV 19 Ocak 1883 · Gleichen s. 246-247: 17 Ocak. TDV günü kaldı. AÇIK.
+- Bahreyn'in Umman'ca alınışı: Lorimer 1717 · öteki anlatılar 1718. Veri yazılmadı. AÇIK.
+
+## Ç-HAREZM-1511 — Safevî garnizonlarının Hârizm'den çıkışı ve Arabşahîler (30 Aralık 2026, gezi-orta-asya)
+
+UNESCO HCCA V, s. 65-66: 1511 · atlas (hive künyesi, TDV'ye dayanır): 1512. Hakem sonucu yok, atlas 1512'de kaldı, AÇIK.
+
+## Ç-SEMERKANT-1511 — Babür'ün Semerkant'a son girişi (30 Aralık 2026, gezi-orta-asya)
+
+Mirza Haydar, Tarikh-i-Rashidi, s. 246: Receb 917 ortası (8 Ekim 1511) · UNESCO HCCA V, s. 40: 1512. Çağdaş tanık seçildi (1511-10-08). İkinci bağımsız kaynak bu gezide okunmadı, AÇIK.
+
+## Ç-TASKENT-1809 — Hokand'ın Taşkent'i alışı (30 Aralık 2026, gezi-orta-asya)
+
+Çehoviç: 1808 · UNESCO HCCA VI: 1809 · Bartol'd: 1810'dan az önce. Atlas 1809'da kaldı, AÇIK.
+
+## Ç-TURKISTAN-OSSC-1924 — Türkistan ÖSSC'nin sonu (30 Aralık 2026, gezi-orta-asya)
+
+TDV «Türkistan»: 16 Eylül 1924 (karar) · UNESCO HCCA VI, s. 176, 313: onay 14 ve 27 Ekim 1924. Atlas TDV gününde kaldı, AÇIK.
+
+## Ç-DURRANI-1747 — Ahmed Şah'ın tahta çıkışı (30 Aralık 2026, gezi-orta-asya)
+
+Atlas künyesi (TDV'ye dayanır): Ekim 1747 · UNESCO HCCA V, s. 289: Temmuz 1747. Atlas değişmedi, AÇIK.
+
+## Ç-ALAS-1917 — Alaş özerkliğinin ilan günü (30 Aralık 2026, gezi-orta-asya)
+
+UNESCO HCCA VI, s. 161, 249: kurultay 5-13 Aralık 1917 (eski takvim) · e-history.kz: 5-12 Aralık. İki madde de 26 Aralık 1917'de (13 Aralık eski takvim), ilanın kendi günü iki kaynakta da yok, AÇIK.
+
+## Ç-DARVAZ-1878 — Buhara'nın Darvaz'ı alışı (30 Aralık 2026, gezi-orta-asya)
+
+Iranica «DARVĀZ» (atlasın eski kaydındaki alıntı, bu oturumda okunmadı): 1290/1873 · UNESCO HCCA V, s. 231-232: 1877-1878 kışı, ilhak 1878. Atlas 1878'e alındı (kayıt ve m-945037), Iranica yeniden okununca kesinleşir, AÇIK.
+
+## Ç-BELH-1841 — Belh'in Afganlara dönüşü (30 Aralık 2026, gezi-orta-asya)
+
+TDV (atlasın eski kaydındaki alıntı): 1841 · Imperial Gazetteer, Afghanistan and Nepal (1908), s. 83, 85: 1850 · UNESCO HCCA V, s. 60: 1851. İki kaynak TDV'ye karşı ama aynı yılı vermiyor; atlas 1841'de kaldı, AÇIK.
+
+## Ç-OS-1710 — Oş'un Hokand'a geçişi (30 Aralık 2026, gezi-orta-asya)
+
+Atlas (Hokand künyesinin günü): 1710 · UNESCO HCCA V, s. 119-120: güney Kırgız yurduna yönelik girişimler 1762'de başladı, yaklaşık 60 yıl sonuç vermedi, fetih Madali Han (1822-1842) devrinde tamamlandı · Keserci-Qasımov 2026 ile Levi 2017 vadinin tamamı için 1770-1799 der. Oş, Kızıl-Kıya ve Batken'e beyan yazıldı, dönem değişmedi, AÇIK.
+
+## Ç-TUVA-1921 (30.12.2026, EMRELIC viki-dunya) — AÇIK DEĞİL: gün kaldı
+Tannu Tuva ilanı: hural protokolü (TİGİ) ve Averçenko 2011 → 14 Ağustos 1921 ↔ Treccani, Enciclopedia Italiana 1937 → 23 Eylül. Seçilen 14 Ağustos (iki bağımsız kaynak).
+
+## Ç-SERAMPORE-1801 (30.12.2026, EMRELIC viki-dunya) — gün teyitsiz
+Serampore'un İngilizlerce işgali (m-026703): olay Danimarka Ulusal Müzesi 2010 ve lex.dk ile teyitli (1801); 8 Mayıs günü akademik metinde bulunamadı. Gün yerinde, ic_not beyanlı.
+
+## Ç-TIMOR-1942 (30.12.2026, EMRELIC viki-dunya) — KAPALI
+Atlas 24 Şubat (Britannica, «en geç») ↔ ADB «Leggatt» ve AWM (Manera) 23 Şubat. m-029690 23 Şubat'a alındı.
+
+## Ç-TETUAN-1956 (30.12.2026, EMRELIC viki-dunya; karar viki-dunya2) — KAPALI: 7 Nisan
+İspanyol Fas himayesinin sonu. TDV «Fas»: 5 Nisan 1956 (önceki oturumun aktarması). Karşı: İspanya-Fas Ortak Bildirisi, Madrid 7 Nisan 1956 (UNTS No. 22464, c.1339 s.144-145; İngilizce/Fransızca, birincil) ve D. Kovács, «Marokkó a függetlenség útján», Acta Historica Szeged (Macarca, dönemin İspanyol basını: sultan 4 Nisan'da Madrid'e geldi, bildiri 7'si şafakta imzalandı). Hakemli karar: iki bağımsız kaynak, gün 7 Nisan; harita dilimleri, künye, m-018624 ve metinler aynı gün. 5 Nisan'da bir tanıma işlemi okunan kaynaklarda yok; Tetuan törenleri aranıp teyit edilemedi.
+
+## Ç-AOI-1941 (30.12.2026, EMRELIC viki-dunya) — KAPALI: Masavva 8.04, Kerene 27.03, Cilib 22.02 (Playfair + LG 37645); Berâve tek kaynak, gün kaldı
+Italyan Doğu Afrikası dilim sonları (1941-04-01 / 02-25): okunan kaynakta Masavva 8 Nisan, Kerene 27 Mart, Cilib 22 Şubat, Berâve en geç 24 Şubat. İlgili kayıtların kaynak alanında beyanlı; gün değiştirilmedi.
+
+## Ç-VIKI2-3012 (30.12.2026, EMRELIC viki-dunya) — KISMEN KAPALI
+Federation of Malaya Order in Council 1948: appointed day 1 Şubat ↔ atlas 31 Ocak 1948 (11 nokta). Huda (UII): Surakarta yönetimi 15 Temmuz 1946 ↔ atlas 16 Haziran. HuTime/Kotobank: Fujiwara no Mototsune ölümü 24 Şubat 891 ↔ atlas 25 (m-003235). 1923-10-29 başlangıçlı dilimler (Yogyakarta, Tidore, Asâyita) dayanaksız, veri artığı görünüyor. Bhopâl 1956-11-01 yasa metninden okunamadı.
+Sonuç (30.12): Malaya 1 Şubat 1948 (SI 1948/108; Sopiee 1973) — düzeltildi. Surakarta 15 Temmuz 1946 (Huda, UII; Maryanto vd. 2025; kararın aslı görülmedi) — düzeltildi. Mototsune 24 Şubat: iki bağımsız Batı tarihi yok — 25'te kaldı. 1923-10-29 artıkları listelendi, dokunulmadı.
+Ek (viki-dunya2): Malaya için okunan dayanak Hansard 4.02.1948, London Gazette 38198 s.898 ve NLB Singapore; SI 1948/108 metni ve Sopiee bu turda OKUNMADI. Surakarta: künye, m-029886 ve m-018516 de 15 Temmuz'a alındı.
+
+## Ç-SERAMPORE-1801 eki (30.12.2026, viki-dunya2)
+m-026703 günü (8 Mayıs, yalnız Vikipedi) yıl hassasiyetine indirildi: 1801-01-01.
+
+<!-- GEZI-ALTINORDA-3012-BAS -->
+## Ç-ASTRAHAN-1466 — Astarhan Hanlığı'nın başlangıcı (30 Aralık 2026, gezi-altinorda)
+
+Atlas (TDV): 1466 · İ. V. Zaytsev ve Trepavlov 2016: ayrı bir hanlık ancak Büyük Orda'nın 1502'de dağılmasından sonra. Künye TDV'de kaldı; hanlığın kuzeye uzantısı 1502'ye dek Altın Orda yazıldı. AÇIK.
+
+## Ç-TUMEN-1586 — Tümen kalesinin kuruluş günü (30 Aralık 2026, gezi-altinorda)
+
+TDV (atlastaki m-011761): 29 Temmuz 1586 · G. F. Miller, İstoriya Sibiri I, bölüm 3, §3: voyvodalar 29 Haziran 7094’te (1586) geldi. TDV günü kaldı. AÇIK.
+
+## Ç-YAYIK-HAKNAZAR — Yayık'ın sol yakası, 1550-1580 (30 Aralık 2026, gezi-altinorda)
+
+UNESCO HCCA V: Haknazar Han Yayık'ın sol yakasına dek uzandı · Trepavlov 2016: aynı yıllarda bozkır Nogay Ordası'nındı. Kaynağı belgeye dayanan Trepavlov izlendi, harita Nogay. AÇIK.
+
+## Ç-BASKURT-1555 — Başkurt ilinin Rusya’ya geçişi (30 Aralık 2026, gezi-altinorda)
+
+İki tarih iki ayrı olaydır. Bağlılık andı: Kuzeyev, Sovetskaya Etnografiya 1957/4, s.9-12 (batı boyları 1554-1555, Min 1555, güneydoğu 1555 ya da 1556 başı, beratlar 1556-1557) → m-946029, harita değişmez. Fiilî geçiş: Trepavlov 2016, s.329-330 (Nogaylar 1570’lerde çekildi, Rus garnizonu yerleşti) ve Vitevskiy 1897, s.127 (Ufa’nın temeli 1574) → m-946026, harita 1574. KAPANDI.
+
+## Ç-KALMUK-1771 — Kalmuk göçünün günü (30 Aralık 2026, gezi-altinorda)
+
+5 Ocak 1771 Jülyen = 16 Ocak 1771 Gregoryen. Çelişki takvim farkıdır; atlas günü 1771-01-16. KAPANDI.
+
+## Ç-TEREK-1567 — Terek kalesinin kuruluşu (30 Aralık 2026, gezi-altinorda)
+
+Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıldı, 1578-1580 yeniden, 1589'da kalıcı · Baddeley 1908: 1588 · TDV (atlastaki madde): 1563 ve 1574. İlki seçildi: dört aşamayı ayrı ayrı tarihler, Baddeley yalnız sonuncuyu anlatır. TDV günlü iki madde (cerkez, 1563 ve 1574) yerinde kaldı. AÇIK.
+
+## Ç-FAS-MISIR-KORFEZ (30 Aralık 2026, gezi-arap5; sayfalar maddelerin `kaynak` alanında)
+- Fas şehrinin Alevîlere geçişi: TDV ve Nozhet-Elhâdi 1666 · Cour ve Mercier III 1667. Seçilen: TDV günü 6 Haziran 1666. KAPALI.
+- Merakeş'in Alevîlere geçişi: TDV 1080/1669 · Mercier III s. 270-271 ve Meakin s. 138 1668 · Nozhet 1079 H. (11.06.1668-31.05.1669), Dilâ'nın alınışından hemen sonra. Karar (koordinatör, 30.12.2026): 1668. Gün ve ay bulunamadı; yazılan 1668-07-01 Dilâ'nın teslimini (24 Haziran, Mercier) izleyen ilk ay başıdır, beyanlı. Karşı kayıt: Mercier Nozhet'i kullanır, bağımsızlıkları tam değildir. KAPALI.
+- Der'a (Zâgûre, Verzâzât) 1659 sonrası: Nozhet böl. 78 ve onu kullanan Mercier III s. 246 Filâlîlerde · Cour (1904) böl. 10: Reşîd Fas'ı aldığında Sûs ile Der'a Ebû Hassûn'daydı. Üçüncü bağımsız kaynak okunmadı. Filâlî sahipliği kaldı, kayıtta beyanlı. AÇIK.
+- Dilâ zâviyesinin düşüşü: TDV ve Cour 18 Haziran 1668 (savaş günü) · Mercier III s. 270: 24 Haziran teslim. Madde savaş gününde kaldı; çevredeki dört noktada beyanlı. KAPALI.
+- Tâze: Cour ve Meakin 1664 · Mercier III Nisan 1666. AÇIK (seçim yerleşim kaydında beyanlı).
+- Vecde'nin Fas'a dönüşü: TDV 1797 · Cour ve Mercier 1795. TDV yılı kaldı. AÇIK.
+- Arzila'nın Alevîlere geçişi: TDV 1691 · Cour ve Mercier Merakeş seferinden sonra/1673. Yazılan 1668-07-01 (Merakeş seferinin ucu), beyanlı. AÇIK.
+- Dârülbeyzâ işgali: TDV 30 Temmuz 1907 · Bernard (1916) s. 336: 30 Temmuz cinayetin günü, çıkarma 5 Ağustos. Seçilen 5 Ağustos. KAPALI.
+- Sellûm'un geri alınışı: TDV 24 Mart 1916 · Wavell (1928) 14 Mart 1916. AÇIK.
+- Süveyş'ten İngiliz çekilmesi: CVCE metni 18 Haziran 1955 · Bar-On Haziran 1956. Kanal bölgesindeki İngiliz üssü haritada gösterilmiyor; veri yazılmadı. AÇIK.
+- Sokotra'nın boşaltılması: Mahra künyesi 1511 · Miles I 1512'ye kadar uzayabilir. KARAR (gezi-arap6): Commentaries of Dalboquerque III s. 28-29, yıkım birliği Goa'nın alınışından sonra, Malaka seferinden önce gönderildi; 1511 (yıl) kaldı. KAPALI.
+- Buraymî'nin boşaltılması: 25 Ekim 1955 anlatısı · FRUS 1955-57 XIII belge 183: 26 Ekim. Seçilen 26 Ekim. KAPALI.
+- Tilimsan'dan Merînî çekilişi: 1359 · 1360 (Mercier II). AÇIK.
+- Maskat'ın İranlılarca alınışı (m-943342, gezi-arap4 kaydı): Lorimer I/1 s. 406 1737-38 · Miles I s. 257-259: ilk sefer 1737'de döndü, Maskat ancak 1743'te (Ocak-Mayıs) düştü (Otter'in günlüğüne dayanır). KARAR (gezi-arap6): iki ayrı sefer. 1737 seferi Maskat'ı almadı (m-943813), şehir 1743'te düştü (m-943342, `isg:` 1743-1744). Lorimer'in kendi metninde imamın 1741'de donanması duruyor. KAPALI.
+- Mombasa'dan son Portekiz çekilişi: Boxer-Azevedo başlığı 1729 · Miles I s. 249-252 1731-32. Yazılan 1729 (yıl). AÇIK (Boxer metni okunmadı).
+
+## Ç-ISKODRA-3012 (30.12.2026) — İşkodra/Drivast, Osmanlı ilk dönemi: 1392/1393 – 1395/1396 — HAKEM SONUCU VAR
+Hrvatska enciklopedija «Skadar»: Balšić 1361-1392, Osmanlı 1392-1396, Venedik 1396. TDV iskodra (depodaki alıntı): Osmanlı 1393-1396. Premović, Radovi HAZU Zadar 60 (2018) s.109-110: Osmanlı 1393-1395, geri alış Eylül / Ekim 1395 başı, Venedik 14.04.1396. Hrv. enc. «Balšići»: teslim 1392, geri alış 1395. Malaj, Studime Historike 2024/2 (özet): 1393-1395. Karar: 1393-01-01 → 1395-09-01 Osmanlı; 1396 öncesi Osmanlı, 1360-96'nın tamamı değil. Başlangıç TDV = Premović; bitişte iki bağımsız akademik kaynak (Premović, Hrv. enc. Balšići) 1395.
+
+## Ç-DOMEKE-3012 (30.12.2026) — Dömeke 1388-1394 sahibi — AÇIK
+Atlas: Katalan 1318 → 02.05.1388, sonra Bizans, Osmanlı 01.01.1394. W. Miller, The Latins in the Levant (1908), s.346: 1393’te Bayezid kaleyi Meteora «Kralı Joseph» adına vali olan Sırp Stephen Doukas Chlapen’den aldı. Hakemli araştırma: yapılmadı (B-ABI-OSMANLI-3012-6).
+Ç-3012 turu: ikinci kaynak okunamadı. Okunmayan: Oxford tezi «Thessaly 1266-1393» (ora.ox.ac.uk, 403), TIB 1, Loenertz. Kayıt kaldı.
+
+## Ç-TEBRIZ-3012 (30.12.2026) — Tebriz 1747-1763 sahibi — AÇIK
+Atlas: Afşar. dergipark article-file/3645251: 1750 sonundan Azad Han Afgan, 1757-1759 Kaçar Muhammed Hasan Han, 1763 Kerim Han. İkinci bağımsız kaynak okunmadı.
+Ç-3012 turu: ikinci bağımsız akademik kaynak okunamadı. Okunan: Bakihanov text5 (yalnız genel: Azerbaycan Muhammed Hasan Han'a geçti, gün/yıl Tebriz için yok). Okunmayan: Perry 1979 (ücretli), Ghasemi 2021 (hsow.journal.araku.ac.ir), article-file/3645251 (bu turda 429). Kayıt kaldı.
+
+## Ç-BEHISNI-3012 (30.12.2026) — Behisni 1155-1186 — AÇIK
+Atlas: Zengî 1155-1173, boşluk 1173-1186. M. Alican, MKÜ SBE 11/27 (2014): 1156 Selçuklu geri aldı, 1157-1166 el değiştirdi, Nûreddîn 1172-73'te kalıcı aldı, sonra Eyyûbî. İkinci kaynak okunmadı.
+Ç-3012 turu: Çağatay Gençtürk, GTTAD 1/1 (2019) (article-file/630034, okundu): Nûreddîn Behisni'yi aldı, Kılıç Arslan 1165'ten sonra geri aldı, Nûreddîn 1173 te yeniden aldı. M. Alican'ın (önceki turda okunan) 1172-73 kalıcı Zengî alışıyla birlikte 1173-1186 boşluğunun başı sınanmalı; 1174 sonrasının sahibini gösteren ikinci kaynak okunmadı. Kayıt başka turda düzeltmede olduğu için veriye dokunulmadı.
+Alican 2014 yeniden okundu (article-file/183368): 562/1166'da Zengîler alıp geri verdi, Selçuklu 1172-73'e dek; sonra Zengî, «bir süre sonra» Eyyûbî. Gençtürk 1165 sonrası Selçuklu geri alışını yıl vermeden anar; 1173-1186 arası sahibin yılı iki kaynakta yok. Veri değişmedi.
+
+## Ç-KUTAHYA-3012 (30.12.2026) — Kütahya 1180/1182 ve 1182-1204 — AÇIK
+Atlas: Selçuklu 28.05.1180-1182, boşluk 1182-1204. A. Kolay, DPÜ SBD 73 (2022): Selçuklu fethi 1182, 1196'ya dek; sonra Bizans. İkinci kaynak okunmadı.
+Ç-3012 turu: ikinci kaynak okunamadı. F. İnce 2019 (article-file/854375) açıldı, 1180-1196 için Kütahya bilgisi yok; article-file/543384 ve 4193225 429 verdi. Kayıt kaldı.
+
+## Ç-CIZRE-3012 (30.12.2026) — Cizre 1085-1108 sahibi — KISMEN: 1085-1092 Selçuklu uygulandı; 1093-1108 AÇIK
+Atlas: boşluk. İbn Şeddâd (çev. H. Güneş, 2011): 1085-1092 Selçuklu, 1092-1094 Mervânî, 1094-1107 Çökermiş. İkinci bağımsız kaynak okunmadı.
+Ç-3012 turu: 1085 Selçuklu alışı iki bağımsız okunmuş kaynakta: A. Yaz 2021 (dergipark article-file/1609299: kuşatma sonunda Âmid, Meyyâfârikîn, Cizre düştü) ve S. Sâbân, çev. H. Güneş (article-file/116882: Melikşah zamanında 1085). Aynı Yaz: 1093'te son Mervânî Mansûr Cizre'ye döndü, ölümüne (486 ya da 489) dek orada kaldı; Çökürmüş'ün alış yılı ikinci kaynakta okunmadı. ÖNERİ: 1085-01-01 → en az 1092 buyuk-selcuklu. Kayıt başka turda düzeltmede olduğu için veriye dokunulmadı.
+UYGULANDI: 1085-01-01 → 1093-01-01 buyuk-selcuklu (Cizre ve 4 abi dilimi; m-943251, m-943252): İbn Şeddâd (çev. Güneş) + Yaz 2021 + Sâbân, üçü okundu. AÇIK: 1093'te Mansûr Cizre'de (iki kaynak) ama mervani künyesi 1085'te bitiyor; 1094 Çökürmüş yalnız İbn Şeddâd'da. 1093-1108 boşluk kaldı.
+
+## Ç-URFA-3012 (30.12.2026) — Urfa 1095-1098 ve 1250-1260 — KAPANDI
+Atlas: büyük Selçuklu 1087-1098; Eyyûbî 1182-30.04.1250, boşluk 1250-1260. Kültür Araştırmaları D. 12 (2022): 1095-1098 Ermeni Thoros. İbn Şeddâd (çev. Güneş): 1251 sıralarında Ruha Halep Eyyûbîsinde. İkinci bağımsız kaynak okunmadı.
+HAKEM (dal celiski-osmanli-3012). ① 1095-02-26 → 1098-03-10 urfa-toros-beyligi: TDV sanliurfa (künye alıntısı, 488'den itibaren) + Deveci Bozkuş-Güler, Kültür Araştırmaları D. 12 (2022) (okundu). Gün Tutuş'un ölümüne bağlandı (BEYANLI). Madde: m-022252 (künye kronolojisinden Değişmez 2 evrenine, olaylar_ortacag_ortadogu.js’ye taşındı; aynı turda eklenen ikizi m-943250 geri alındı). ② 1250-04-30 → 1260-01-01 eyyubi-halep: İbn Şeddâd (çev. Güneş, article-file/622938, okundu: Nâsır'ın elindeki yerler arasında Ruha) + İ. Güneş, Tarih ve Gelecek D. 7/2 (2021) (okundu; Cûzcânî, İbn Bîbî, Ebu'l-Ferec atfıyla). Urfa ve ona bağlı abi dilimleri birlikte (1095: 6, 1250: 5 dönem). Okunmayan: Humphreys 1977 (403), Segal 1970.
+
+## Ç-AHISKA-3012 (30.12.2026) — Ahıska, Gürcü işgali günü — AÇIK
+Atlas: boşluk 30.10.1918-13.04.1919. S. Kurt, Karadeniz Araştırmaları 58 (2018): 05.12.1918. İkinci kaynak okunmadı.
+Ç-3012 turu: Gürcü işgali günü için ikinci kaynak aranmadı (Ahıska kayıtları aynı gün başka turda düzeltiliyordu). Kayıt kaldı.
+TÜBA kitap bölümü (TUBA-978-625-8352-71-9_ch04, okundu): Türk birlikleri 4 Aralık 1918'de çekildi, ardından Gürcüler Ahıska'yı işgal etti (Kurt'un 05.12.1918 günüyle uyumlu, ama günü ayrıca yazmıyor). Aynı bölüm: 2 Şubat 1919'da Müslümanlar geri aldı, 2 Mart işgal, Mart ortası geri alış, 7 Nisan işgal (tek kaynak). Veri değişmedi; işgal dilimleri için ikinci bağımsız kaynak gerekli.
+
+## Ç-AVLONYA-3012 (30.12.2026) — Avlonya 1282-1417 — 1284 AÇIK (atlas TDV yılında)
+Atlas: Napoli 1282-1284, Bizans 1284-1345, Sırp 1345-1378, Zeta 1378-1417. Treccani «Valona»: 1314 Bizans, 1337 Sırp, 1414 Osmanlı. Hrv. enc. «Vlora»: 1414 Osmanlı. Cahiers balkaniques ceb/3520: 1273-1297 Angevin, 1297-1345 Bizans, Temmuz 1417 Osmanlı. 1417/1414 ucu dahil hakem yapılmadı; değiştirilmedi.
+HAKEM (dal celiski-osmanli-3012): 1417: TDV avlonya + Cahiers balkaniques ceb/3520 (yeniden okundu, Temmuz 1417) ↔ Treccani + Hrv. enc. 1414: ikiye iki, TDV yılı kalır. 1345: ceb Sırp dönemini 1345'ten başlatır, kayıttaki TIB ile aynı; Treccani 1337 tek. AÇIK: Bizans dönüşü atlas 1284 (TDV kruya) ↔ ceb 1297 ↔ Treccani 1314: iki karşı kaynak aynı yılı vermiyor, atlas kalır. Okunmayan: Ducellier; Kiesewetter 2015 (yalnız kayıttaki alıntı). Veri değişmedi.
+Kiesewetter 2015 bu kez tam metinden okundu (ese-journals.unisalento.it, s.294): Draç, Avlonya ve Kanina «büyük olasılıkla 1285 başında» Bizans'a geçti. ceb 1297 ve Treccani 1314 ile birlikte üç karşı kaynak üç ayrı yıl veriyor; TDV 1284 kaldı.
+
+## Ç-MORA-3012 (30.12.2026) — Mora despotluğunun başı — KAPANDI: 1349 (atlas kalır)
+Atlas 1349. Treccani «Mistra»: 1348. Tek kaynak.
+HAKEM (dal celiski-osmanli-3012): TDV mora 1349 (kayıttaki alıntı) + École française d'Athènes, «Architecture et pouvoir» (books.openedition.org/efa/15052, okundu): Manuel Mistra'ya 1349'da yerleşti, despotluk yılları 1349-1355 diye sayılır. Treccani 1348 tek kaldı. Veri değişmedi.
+
+## Ç-SAMAHI-3012 (30.12.2026) — Nâdir'in Şemâhî'yi alışı — KAPANDI: 29.08.1734
+Atlas ve TDV sirvan alıntısı: 17.08.1733 (m-013446). dergipark article-file/235371: 24.08.1734. article-file/2565971: 1734 (gün yok). Yıl için iki kaynak 1734; gün tek kaynakta. Değiştirilmedi.
+HAKEM (Ç-3012 turu, dal celiski-osmanli-3012): iki ayrı olay. 1146/1733 Bağdat uzlaşması (Nâdir-Ahmed Paşa) iade şartıdır; şehrin fiilen alınışı 1734 yazıdır (Lockhart: görünürde direnişsiz; önceki «Surhay Han’dan savaşla» ifadesi geri alındı). DÜZELTME (denetçi raporu denetim/ORNEK-CELISKI-3012.md): 17 Ağustos Gregoryen olamaz, Lockhart 1938 s. 83’e göre Nâdir Kura’ya 21 Ağustos’ta vardı. Seçilen gün 29.08.1734 = 29 Rebîülevvel 1147 (Mirza Mehdi Han, Jones çevirisi 1770; tablo hicrî hesabı, ±1 gün). Öteki iddialar: Yörük-Valiyev SUTAD 40 (2016) ve Adıgüzel-Yıldırım (2017) 24.08.1734 (denetçinin önerisi de 24); Bakihanov «17 ağustos 1147 (1734)», eski takvimse Gregoryen 28 (ÇIKARIM); TDV 17.08.1733. Lockhart ve Mirza Mehdi Han denetçi okumasından aktarıldı, bu turda yeniden okunmadı. m-013446 ve Şamahı, Kabala, Ereş, Kuba, Şeki d: uçları 29.08.1734. m-013446 çevirileri bayat. Bağdat uzlaşması için madde eklenmedi (tek okunmuş kaynak, gün yok).
+
+## Ç-YIL-3012 (30.12.2026) — TDV alıntısı ile ikinci kaynağın yılı — AÇIK
+Kütahya fethi: TDV kutahya «1080 yılına doğru» / Kolay 2022: 1075-1078. Behisni: TDV besni 1084 / Alican 2014: 477/1085. Cizre: TDV cizre 1108 / İbn Şeddâd (çev. Güneş): 501/1107. İzmit: TDV izmit MÖ 75 / Treccani «Bitinia»: MÖ 74. Her biri tek karşı kaynak: TDV günü kaldı, etiketler KISMEN.
+
+## Ç-KAVALALI-KORFEZ (30 Aralık 2026, gezi-arap6; sayfalar maddelerin `kaynak` alanında)
+- Mısır'ın Suriye'den çekilişi: TDV «Şubat 1841» · Correspondence, Levant III (1841) ve Napier (1842) şehir şehir gün verir: Trablus 18 Ekim, Kudüs 8 Kasım, Şam 29 Aralık 1840, Gazze 19 Şubat 1841. TDV günü son birliğin çıkışıyla uyuşur; şehirler kendi gününde. KAPALI.
+- Mısır'ın Somali kıyısından çekilişi: TDV somali 1883 · Cromer II s. 49, Swayne (1903) ve Peace Handbook no. 97 1884. Üç kaynak uyuşuyor: 1884. KAPALI.
+- Harar'ın Mısır'a geçişi: TDV harar 11 Ekim 1875 ve Paulitschke (1888) güz 1875 · Cromer II s. 51 emirin ölümünü 1874'e koyar. Seçilen 1875. KAPALI.
+- Zeyla'nın İngiliz idaresine geçişi: atlas 1 Ocak 1884 (dayanağı ilgisizdi) · Cromer II s. 53-54: 24 Ağustos 1884. KAPALI.
+- Mısır'ın Lahsa'dan çekilişi: m-015342 1 Ekim 1841 (kaynaksız gün) · Lorimer I/1 s. 1103-1105 Mayıs 1840. KAPALI.
+- Hürmüz'ün Bahreyn'i alışı: Iranica (hormuz ii) yaklaşık 1320 · Teixeira, Kings of Harmuz (1902) s. 173: 1319'dan on yıl sonra, 1329 dolayı · Potts, A Companion to the Achaemenid Persian Empire I (2021), Persian Gulf bölümü: 1331/2. İki kaynak 1320'ye karşı birleşiyor; seçilen 1331 (yalnız yıl). KAPALI.
+- Cezayir şehrinin Zeyyânî elinden çıkışı: Mercier II s. 400 giriş Ocak, ölüm Aralık 1438 · Tenesî (Bargès çev. 1852, s. 131-132) 19 Receb ve 2 Şevval 842, yani 5 Ocak ve 18 Mart 1439. Mercier Tenesî'ye dayanır; birincil kaynağın hicrî günü seçildi. KAPALI.
+- İbrâhim Paşa'nın Kütahya'dan ayrılışı: Gencer (2016) s. 655 Mayıs 1833 başı · Uzunçarşılı (1983) mayıs ortası, 14 Mayıs'ta Aydın mütesellimi hâlâ Kütahya'ya çağrılıyor. Seçilen mayıs ortası (ay düzeyi). KAPALI.
+- İzmir, 19 Şubat-11 Mart 1833: Uzunçarşılı ve Auriant Mısır idaresi sayar · Tahir Bey'in kendi yazısı şehirden çıkmadığını söyler. Haritaya işgal yazılmadı, iki madde toprak:false. KAPALI.
+- Mehdî devletinin sonu: künye 2 Eylül 1898 (Omdurman) · Gleichen (1905): Halîfe 24 Kasım 1899'da Kordofan'da öldürüldü, Ubeyyid 17 Aralık 1899'da işgal edildi. Künye ve Kordofan noktaları 24 Kasım 1899'a uzatıldı. KAPALI.
+- Ya'rubî imametinin kuruluşu: m-012187 1620 (kaynaksız) · TDV uman ve Miles I 1624 · Lorimer I/1 s. 400 1625. Seçilen 1624. KAPALI.
+- Cebrî hânedanının sonu: künye 1 Ocak 1524 · TDV cebriler 931 H. (29 Ekim 1524'te başlar). Hicrî yıl kuralıyla 29 Ekim 1524. KAPALI.
+- Portekiz'in Bahreyn'i alışı: atlas 1521 (yıl) · Castanheda V, bl. 59 ve Barros, Ásia III/6, bl. 4-5: çıkarma ve şehrin alınışı 27 Temmuz 1521 cumartesi, Emîr Mukrin dört beş gün sonra öldü · TDV cebriler ölümü 27 Temmuz'a, savaşı üç gün öncesine koyar. Seçilen 27 Temmuz 1521. KAPALI.
+- Mısır ordusunun Konya'ya girişi: atlas 21 Kasım 1832 (Shaw) · S. Kış, SÜ Edebiyat Fakültesi Dergisi 23 (2010) s. 148-149, BOA HH 20145-D ve 19835: 18 Kasım; Shaw'ın günü orada gerekçesiyle reddedilir. Gencer (2016) da 18 Kasım der ama Kış'a dayanır. Seçilen 18 Kasım. KAPALI.
+- Berbera'nın İngiliz yönetimine geçişi: atlas 18 Temmuz 1884 (dayanaksız) · Hansard 17 Temmuz 1884: Mısır birlikleri hâlâ orada, ilhak yok · Cromer II s. 49-51: yönetim Ekim 1884'te İngiliz görevlisine geçti. Seçilen Ekim 1884; Zeyla ayrı, 24 Ağustos 1884. KAPALI.
+- San'a'nın Eyyûbîlere geçişi: TDV hemdaniler 569 H. (1174) · künye maddesi 1175. Seçilen 1174. KAPALI.
+## Ç-BALKAN2-3012 — Korçë ve Elbasan işgalleri (30 Aralık 2026, HAVVA, dal gezi-balkan2-3012)
+
+- Korçë'den Fransız çekilişi: KAPANDI — Guy (Durham tezi 2008, İngiliz FO belgeleri) 21 Haziran 1920 ve Treccani Haziran 1920; Begolli 24 Mayıs elendi. Atlasa 1920-06-21.
+- Korçë'den 1914 Yunan çekilişi: Begolli 1 Mart 1914; atlastaki mevcut kayıt (Ago-Venxha) Mart 1914, taahhüt 31 Mart. Mevcut kayıt değiştirilmedi; AÇIK.
+- Elbasan 1916 işgalcisi: KAPANDI — Avusturya resmî harp tarihi c.IV: Avusturya-Macaristan müfrezesi 13 Şubat 1916, Bulgarlar Nisan ortasında çekildi.
+- Korçë'ye Fransız girişi: Ago-Venxha 22 Ekim 1916 (bu turda açılamadı); Begolli Ekim 1916; Falls c.2 Ağustos 1916. Ay hassasiyeti yazıldı; AÇIK.
+
+## Ç-VASIT-1411-1423 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Vâsıt»: 1393 Timur; 826 (1423) Celâyirli hâkimiyeti. Atlas: Vâsıt 1411-01-01'den Karakoyunlu. İkinci bağımsız akademik kaynak aranmadı; veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM (tdv-uygula 30.12.2026): Vâsıt 1411'de Karakoyunlu'ya geçmedi. TDV «Vâsıt» (826/1423 Celâyirli) + Y. Delibalta, Ahbar 5 (2026) s.33-36 (tam metin okundu: Döndü Hatun 1416'ya dek, Sultan Üveys 1421, Sultan Muhammed 1423). Celâyirli 1340 – 9 Kasım 1431 (son uç ABİ MERKEZ Hille, BEYANLI), sonra Karakoyunlu. Veri değiştirildi.
+
+## Ç-BOLU-1402-1461 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Bolu»: Fetret'te Candaroğulları, ardından Çelebi Mehmed yeniden Osmanlı idaresine aldı (yıl yok). Atlas: Bolu ve çevresi 1402-07-28..1461-06-01 `candar` (yalnız DEVRALMA beyanı). TDV «Candaroğulları» Bolu sancağının Osmanlılarca tevcih edildiğini de yazar. Yıl veren kaynak bulunmadan veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM (tdv-uygula 30.12.2026): Candar dönemi 1461'e sürmez. TDV «Bolu» (Çelebi Mehmed geri aldı) + Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 + S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050 (Ilgaz'a kadar) + M. Albayrak, SKAD 4/7 (2018) s.93-94 (1416-17), dördü de okundu (TDV KASA'da). Geri alış yılı hiçbirinde açık yok: 1417-01-01 EN GEÇ uç, BEYANLI (madde m-945201). Bolu, Mudurnu, Konurapa, Akçakoca, Kdz. Ereğli, Devrek. Bartın değişmedi (15. yy Bolu nahiye listesinde yok).
+
+## Ç-BOGDAN-1455-1456 (KASA 30.12.2026, TDV okuması) — KAPALI (30.12.2026)
+
+TDV «Boğdan»: Petru Aron 1455 Eylülünden itibaren yıllık haraç veriyor. Atlas ucu 1456-06-01; neyi tarihlediği ve kaynağı bu turda ölçülmedi. Veri DEĞİŞTİRİLMEDİ.
+
+HÜKÜM: konu 13.11.2026'da ÇELİŞKİ-1113 E1 ile karara bağlanmıştı (devletler.js bogdan `ic_not_tabi`): TDV'ye karşı iki bağımsız kaynak aynı günü vermiyor; atlas 1456-06-01 kalır (9 Haziran 1456 nişanıyla ay düzeyinde örtüşür), TDV 1455 Eylülü beyanlı alternatif. Veri değişmedi.
+
+## Ç-GIMRI-1832 (30.12.2026, tdv-uygula) — KAPALI
+
+m-027296, Gazi Muhammed'in ölümü. TDV «Şeyh Şâmil» 20 Kasım 1832, TDV «Müridizm» 29 Kasım 1832. J. F. Baddeley, The Russian Conquest of the Caucasus (1908) s.279-281 (archive.org tam metin okundu): Gimri 17 Ekim 1832 O.S. (= 29 Ekim), Velyaminov'un 21 Ekim 1832 raporuna atıfla. I. Arreguín-Toft (CUP 2005): Ekim 1832. HÜKÜM: atlas 1832-10-29 kalır; TDV günleri kendi içinde çelişik ve 21 Ekim raporuyla bağdaşmaz.
+
+## Ç-MALAKA-1511 (30.12.2026, tdv-uygula) — KAPALI (Ç-K6-T2M-1 ve Ç-HAVVA-2312-SV9 satırları)
+
+HÜKÜM: 16.12 HAKEM uygulandı. Şehrin düşüşü (sahiplik kırılması) 24 Ağustos 1511 (Cajani 2021; Tew Yen Hong vd. 2025); TDV'nin 10 Ağustos'u ikinci ve kesin saldırının günüdür (Dalboquerque Commentaries III ile uyumlu). Atlas içi 10/24 ikiliği kaldırıldı: yerleşim dilimleri, künyeler, m-010514, m-010515, m-024941, m-024942.
+
+## Ç-CELAYIR-1340 (30.12.2026, tdv-uygula) — KAPALI
+
+m-008294 «İlhanlı sonrası Azerbaycan» ↔ TDV «Celâyirliler» (1340 Bağdat; Azerbaycan ve Tebriz 1358). Madde Irak'a çevrildi; Revan, Urmiye ve Aras çevresi 14 yerleşim Tebriz zincirine (Çobanlı 1338 – Altın Orda 1357 – Celâyirli 1358) alındı; m-008514 1355 → 1357 (Iranica 'Chobanids'; TDV «İran» 758/1357).
+- Rabat ve Selâ'nın Fransızlarca işgali: atlas 19 Temmuz 1911 (TDV rabat) · Augustin Bernard, Le Maroc (3. bs., 1916), s. 349: General Moinier 9 Temmuz 1911'de Rabat'a döndü, yani Fransızlar bu tarihten önce oradaydı. İkinci bağımsız kaynak aranmadı, TDV günü kaldı (m-016799). AÇIK.
+
+## Ç-VIKI2-3012-1 (30.12.2026) — Bocskai'nin Erdel prensliğine seçilmesi (m-038766) — Ç-K6-T2I-6 ile tek karşılaştırma, KAPANDI: 21 Şubat 1605
+Ç-K6-T2I-6 hakemi 20 Nisan 1605 (Szerencs) demişti. Yeni kaynaklar: Belvedere Meridionale 24/3 (2012) 6-16 ve History of Transylvania (MEK 03407/119): Erdel prensi seçimi 21 Şubat 1605 (Nyárádszereda); 20 Nisan Szerencs ilanı MACARİSTAN prensliğidir. Madde 21 Şubat'a taşındı. K6 kartı (ekokuma_macaristan) değiştirilmedi.
+
+## Ç-VIKI2-3012-2 (30.12.2026) — Báthory Gábor'un seçilmesi (m-038768) — KAPANDI: 7 Mart 1608
+EB1911: 11 Kasım 1608. Erdélyi Országgyűlési Emlékek VI ve Erdély története: 7 Mart 1608. Madde taşındı.
+
+## Ç-VIKI2-3012-3 (30.12.2026) — Kraliçe Elisabeth'in ölümü (m-038602) — KAPANDI: 19 Aralık 1442
+EB1911: 13 Aralık 1443. NDB 4 ve ADB 6 «Elisabeth»: 19 Aralık 1442. Madde taşındı.
+
+## Ç-VIKI2-3012-4 (30.12.2026) — Linz Barışı (m-038802) — KAPANDI
+EB1911: 16.09.1645. Hengerer, Ferdinand III. (2012): «Linzer Vertrag vom 16. November 1645». FriVer+ pa000299-1974: 16.12.1645 ön güvence belgesinin onayı (noktalar Ağustos). Hámori Nagy, Világtörténet 2012/1-2, s. 3: 16.12.1645. HAKEMLİ KARAR (30.12.2026, koordinatör): 16.12.1645; Hengerer'in günü tek kalır, EB1911 kaynak sayılmaz. KAPANDI.
+
+## Ç-VIKI2-3012-5 (30.12.2026) — II. Rákóczi Ferenc'in Erdel prensi seçilmesi (m-038872) — AÇIK
+Köpeczi (2007): 6 Temmuz 1704. History of Transylvania (MEK 03407/254): diyet 7 Temmuz'da açıldı (seçim günü vermiyor). Keresztény Magvető 2004/3 (epa 02190/00199): diyet 7-12 Temmuz. Gün değiştirilmedi. Ayrıca madde «Macar sınıfları» der; seçen Erdel zümreleridir.
+
+## Ç-VIKI2-3012-6 (30.12.2026) — Kandiye kuşatmasının başlangıcı (m-025710) — AÇIK
+DBI «Villa, Ghiron Francesco»: kuşatma 1648-69. Treccani Dizionario di Storia «Candia, guerra di»: 1649'dan. Yıl değiştirilmedi.
+
+## Ç-VIKI2-3012-7 (30.12.2026) — Lekë Dukagjini'nin 1468 sonrası rolü (m-024679) — AÇIK
+Atlas/Vikipedi: direnişin önderliğini üstlendi. Enciclopedia Italiana «Lek, Ducagin»: İskender Bey'in ölümünden (1467 der) sonra Venedik'e tâbi oldu; önderlikten söz etmez. Metin değiştirilmedi.
+
+## Ç-VIKI2-3012-8 (30.12.2026) — III. Friedrich'in Macar kralı ilanı (m-038626) — AÇIK
+EB1911: 4 Mart 1459 Wiener Neustadt'ta taç giydirildi. NDB «Matthias I. Corvinus»: 17.2.1459'da seçildi (4 Mart'tan söz etmez). Gün değiştirilmedi.
+
+## Ç-VIKI2-3012-9 (30.12.2026) — Carol I'in yemini ve anayasa (m-039074, m-039075) — AÇIK
+EB1911: 22 Mayıs 1866 yemin; anayasa 11 Temmuz'da oybirliğiyle. Enciclopedia Italiana «Carlo I re di Romania»: 22 Mayıs giriş; «12 giugno» anayasayı ilan etti ve ona yemin etti. Gün değiştirilmedi.
+
+## Ç-VIKI2-3012-10 (30.12.2026) — I. Lajos'un ölümü (m-038555) — Ç-VIKI-3012-8 KAPANDI: 11 Eylül 1382
+10 Eylül: EB1911, Magyar Életrajzi Lexikon. 11 Eylül: Hrvatski biografski leksikon «Anžuvinci», NDB 24 «Sigismund», Engel 2001 (m-008805). Madde 11 Eylül'e taşındı. m-038555 ile m-008805 aynı olaydır (mükerrer).
+
+## Ç-VIKI2-3012-11 (30.12.2026) — Wekerle koalisyon hükûmeti (m-039173) — KAPANDI: 8 Nisan 1906
+EB1911: 9 Nisan (atama duyurusu). Kárbin Ákos, «A második Wekerle-kormány megalakulása» ve Korunk 2007/12: atama 8 Nisan. Madde 8 Nisan'a taşındı.
+
+## Ç-VIKI2-3012-12 (30.12.2026) — Beust / Andrássy (m-039091, Ç-VIKI-3012-7'ye ek) — AÇIK
+Beust'un düşüşü: EB1911 6.11.1871; ADB «Beust»: 8.11.1871; NDB 2 «Beust»: Reichskanzler 6.10.1871'e dek. Andrássy'nin atanması: ADB ve ÖBL 13.11.1871. Gün değiştirilmedi.
+
+## Ç-TASKENT-1808 — Hokand'ın Taşkent'i alışı (30 Aralık 2026, gezi-orta-asya2)
+
+TDV (m-014566): 1808 · İvanov 1939 (ZIV VII, s.124): Âlim Han'ın ölümünden (1809 baharı) bir yıl önce, 1808 · UNESCO HCCA VI (2005): 1809. İki bağımsız kaynak 1808 der; 1808 seçildi. KAPANDI.
+
+## Ç-TURKISTAN-1816 — Hokand'ın Türkistan (Yesi) şehrini alışı (30 Aralık 2026, gezi-orta-asya2)
+
+Encyclopaedia Iranica özeti: 1816 · Nalivkin (Fr. 1889, s.134-135): 1235 H. baharı (1819) · UNESCO HCCA V s.76: yıl vermez, Ömer Han devri (1810-1822) · İvanov 1939 Nalivkin'in bu yıllardaki tarihlerine güvenmez. 1816 tutuldu; daldaki 1815 maddesinin kaynağı yoktu, silindi. Iranica'nın tam metni okunmadı. AÇIK.
+
+## Ç-HIVE-1645 — Ebülgazi'nin Hîve'yi alışı (30 Aralık 2026, gezi-orta-asya2)
+
+TDV ve Desmaisons çevirisi (s.343, 1055 H.): 1645 · Howorth II/2 s.901: 1644. 1645 tutuldu. KAPANDI.
+
+<!-- GEZI-ORTAASYA2-3012-BAS -->
+## Ç-KASGAR-1680 — Galdan'ın Kaşgar ve Yarkent'i bağlaması (30 Aralık 2026, gezi-orta-asya2)
+
+- UNESCO HCCA V, s.157 ve 193: 1680; s.193 dn.39 tarihlerin 1678 ile 1683 arasında değiştiğini, çoğunluğun 1680'i kabul ettiğini söyler. TDV'ye dayanan m-012815: 1682.
+- Karar: harita ve madde değişmedi, çelişki m-012815'te yazılı. İkinci bağımsız akademik kaynak okunmadı.
+- Durum: AÇIK.
+<!-- GEZI-ORTAASYA2-3012-SON -->
+
+## Ç-IZMIT-1920 — İzmit bölgesinin İngilizlerden Yunanlara geçişi (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Eylül 1920 · aynı yazarlar ch05 §5.3: Ağustos 1920. Atlas 26.09.1920 (günü veren), AÇIK.
+
+## Ç-YALOVA-1920 — Yalova'da üçüncü Yunan işgalinin başlangıcı (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 §8.2: 23 Şubat 1921. Atlas 15.09.1920 (Yalova'ya özgü bölüm), AÇIK.
+
+## Ç-IZMIT-ISGAL — İzmit’te İngiliz işgalinin başlangıç günü (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen işgal) · aynı yazarlar ch04: 16 Mart 1920 (İstanbul ile birlikte fiilen) · TDV izmit (atlas kaydındaki alıntı, bu turda okunmadı): 6 Temmuz 1920 (ch05’e göre o gün İzmit’e yeni İngiliz kuvveti sevk edildi). Atlas isg: ve m-943291 26.04.1920; bağımsız ikinci akademik kaynak aranmadı. TEYİTSİZ KALDI (AÇIK).
+
+## Ç-IZNIK-1920 — İznik’in ilk Yunan işgalinden kurtuluş günü (30 Aralık 2026, ISTANBUL-1922-3012)
+
+Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch05 s. 332 metni: 30 Eylül 1920 · aynı sayfanın dipnotu («Harp Mıntıkaları…» adlı eserden, okunmadı): 6 Ekim. Atlas 30.09.1920. AÇIK.
+
+## Ç-ADANA-1918 — Adana’nın Fransız işgali günü (30.12.2026, KASA3-3012)
+
+N. Günay, TÜBA Yerel Tarih ch09: 21 Aralık 1918 · İ. Bozkurt, Atatürk Üni. SBE Dergisi 22/1 (2018): 21 Aralık · T. İdem, ATAM Dergisi S. 102 (2020): girişte 19, ileride 21 Aralık · atlasın eski günü (TDV adana diye kayıtlı, bu turda okunmadı): 24 Aralık. KAPANDI: hakem 21.12.1918 (iki bağımsız akademik kaynak); atlas isg: ve m-943420 bu günde.
+
+## Ç-ANTEP-1919 — Antep’te Fransız devralma günü (30.12.2026, KASA3-3012)
+
+M. Can, TÜBA ch05: 25 Ekim (ilk subaylar), 27 ve 29 Ekim (birlikler), 1 Kasım (resmî devir) · C. Pekdoğan (2024), M. Çabuk (2024), Atatürk Yolu 76 (2025): 5 Kasım 1919. KAPANDI: 05.11.1919 kalır (geliş 29 Ekim’e dek, resmî devir 5 Kasım).
+
+## Ç-KILIS-1921 — Kilis’ten Fransız çekilişi (30.12.2026, KASA3-3012)
+
+M. Can, TÜBA ch04: 7 Aralık 1921 · atlas (TDV `kilis` diye kayıtlı, bu turda okunmadı): 23 Aralık. İkinci bağımsız okunmuş kaynak yok; atlas günü KALDI (AÇIK).
+
+## Ç-IKARYA-1912 — Yunanistan’ın İkarya’yı ele geçirdiği gün (30.12.2026, KASA3-3012)
+
+Ş. Turan, Belleten 29/113 (1965): 17 Kasım 1912 · H. Özcan, CTAD 20/40 (2024) s.72-73 metni: İmroz, Taşöz, Strati ve Nikarya 31 Ekim (cümle s. 72’den 73’e sürer; Nikarya’yı açıkça 31 Ekim’e bağlar). Atlas 17.11.1912 (Turan). AÇIK.
+
+- Gördüs 1715: TDV Haziran · Finlay s. 265-267: 25 Haziran kıstak, 28 Haziran siper, «3d August» sabahı düşüş (ay adı dizgi hatası; dipnotta Brue «July 4») · Setton 1991, s. 428: beş günlük bombardıman, gün yok. Seçilen 3 Temmuz 1715; günü taşıyan tek kaynak Finlay’dir. AÇIK (ikinci gün kaynağı aranabilir).
+- Balyabadra 1687: TDV Ağustos · Setton 1991, s. 299, not 39: muharebe 24 Temmuz, kent hemen ardından alındı · Finlay s. 219-220: yalnız «22 Temmuz gecesi» ve hemen boşaltma, 24 Temmuz’u vermez. Seçilen 24 Temmuz 1687 (gün yalnız Setton’da; Finlay ayı doğrular). KAPALI.
+- Limni 1656-57: TDV Temmuz 1656 ve Kasım 1657 · Setton 1991 20 Ağustos 1656 ve 12 Kasım 1657. Bitiş 12 Kasım (TDV ayıyla uyumlu); başlangıç TDV ayında kaldı, ikinci bağımsız kaynak yok. AÇIK.
+- Bozcaada 1656-57: TDV 13 Temmuz 1656, 25 Ağustos 1657 · Setton 1991 8 Temmuz 1656, 31 Ağustos 1657. TDV kaldı. AÇIK.
+- İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
+- Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
+- Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921, s. 239 1463-1464, «The actual date is uncertain»; Senato kararı 21 Eylül 1464. Atlasa 1464 (yıl) yazıldı: Setton II’nin yasal açık kopyasını denetçi bulamadı. AÇIK.
+- Monemvasia 1821: Gordon 3 Ağustos · Prokesch-Osten I (1867), s. 100 3 Ağustos · isyancı bildirisi 22 Temmuz Jülyen (Pouqueville III) · Finlay 1861, s. 260-261 5 Ağustos · Jervis ağustos sonu. Seçilen 3 Ağustos 1821. Prokesch-Osten’in Gordon’dan bağımsızlığı gösterilemedi; çift teyit sayılmaz. KAPALI.
+- Monemvasia 1540: antlaşma 3 Ekim · fiilî devir Kasım (Miller 1908, böl. XIV). Dilim Kasım, ortak madde m-011058 antlaşma günü. KAPALI.
+- Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
+- Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
+- Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
+- Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
+- Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
+## Ç-OSMANLI3-3012-1 — Azak'ın kaybı, 1696 (30 Aralık 2026, gezi-osmanli3)
+
+TDV (depodaki alıntı): 7 Muharrem 1108 = 6 Ağustos 1696 · Rus anlatısı: 18-19 Temmuz Jülyen = 28-29 Temmuz Gregoryen · Kurtaran, Belleten: 26 Temmuz · bir DergiPark makalesi: 19 Temmuz · bir Balıkesir Üniversitesi makalesi: 6 Ağustos. Son üçü yalnız arama özetinde görüldü, okunmadı. Atlasın dört ayrı günü TDV gününde birleşti (1696-08-06), AÇIK.
+
+## Ç-OSMANLI3-3012-2 — Alacahisar (Kruševac) 1444-1458 (30 Aralık 2026, gezi-osmanli3)
+
+TDV alacahisar ile TDV leskofca birbirini tutmuyor (depodaki alıntılar): biri Segedin'den sonra Sırp Despotluğu'na dönüş, öteki Alacahisar, Dubočica ve Toplice'yi Ağustos 1445, Ekim 1446 ve Mart 1447'de Osmanlı tahririnde gösterir. Veri değişmedi, AÇIK.
+
+## Ç-OSMANLI3-3012-3 — Böğürdelen'in (Šabac) Kara Yorgi'ye teslimi (30 Aralık 2026, gezi-osmanli3)
+
+TDV bogurdelen: 26 Ocak 1806 · Ranke, History of Servia (1848 çevirisi), IX. bölüm: Şubat 1807, Belgrad'dan sonra; Ağustos 1806 Mişar savaşında kale hâlâ Türklerdeydi. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1806-01-26'da kaldı, AÇIK. İkinci kaynak adayı: Tošković, O padu Beograda i Šapca (1930), okunmadı.
+
+## Ç-OSMANLI3-3012-4 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli3)
+
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Azap 2022, s. 217 (okundu) İran'ın Eylül 1820'den itibaren Osmanlı topraklarına «Bayezid ile Kars üzerinden» saldırdığını da yazar; Kars'ın işgalinden söz etmez. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-5 — Kars'ın Ruslara teslim günü, 1828 (30 Aralık 2026, gezi-osmanli3)
+
+Chesney (1854), s. 149 ve Monteith (1856), s. 163-166: 23 Haziran Jülyen = 5 Temmuz · Saygılı (DergiPark 1127215; Ahmed Muhtar Paşa 1928'den): 7 Temmuz. Olaya en yakın iki anlatı seçildi (1828-07-05). Saygılı'nın bütün dizisi iki gün kayıktır; ayrı bir tanık sayılmaz. KAPANDI: 5 Temmuz 1828.
+
+## Ç-OSMANLI3-3012-6 — Nakşa 1821 isyanına katıldı mı (30 Aralık 2026, gezi-osmanli3)
+
+Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonraki baskılarla Yunan devletinin parçası oldu · Gordon (1832), s. 350 ve 371: 1822'de donanmaya direnmeye hazırlandı, Yunan idaresinin valisi vardı · Finlay: Türk esirler adada öldürüldü. Harita fiilî idareyi izler: 1821 Mayıs'tan Yunanistan. AÇIK. Okunamayan: Kousouris ve Gekas, Historein (site bot denetimi koydu).
+
+## Ç-IBERYA2-3012 — Memlûk ve İberya gezisinin çelişkileri (30 Aralık 2026, gezi-iberya2-3012)
+
+- Adana'nın Memlûk/Ramazanoğlu geçişi: atlas 1352-02-18 · Akkuş Yiğit 2015 fetih için 1360. Atlas değişmedi, AÇIK.
+- m-624004 (Misis 1360): kumandan adı Begtemür ile Baydemir arasında değişiyor. AÇIK.
+- Sûr'un düşüşü 1291: atlas 14 Temmuz · Stevenson 1907: 19 Mayıs. AÇIK.
+- Barselona 1652: GEC «guerra dels Segadors» nisan der · atlas ve öteki okunan anlatı 13 Ekim. 13 Ekim kaldı.
+- Girona 1809: 10 ya da 11 Aralık; Badajoz 1811: 10 ya da 11 Mart. Oman'ın günü (11) yazıldı.
+- Montevideo'nun boşaltılması 1807: HMS Medusa defteri 8 Eylül · Roldán Oquendo'nun aktardığı bildirim 9 Eylül. 8 Eylül yazıldı.
+- Lleida 1707: Parnell (1888) şehir için 14-15 Ekim, iç kale için kasım · GEC şehir için 2 Kasım. 15 Ekim yazıldı.
+- Madrid 1706: Parnell giriş 27 Haziran, ilan 2 Temmuz · Morse Stephens 2 Temmuz. 2 Temmuz kaldı.
+- Cebelitarık 1462: 16 ya da 20 Ağustos; akademik gün okunmadı. AÇIK.
+
+## Ç-ARRAN-1358-3012 ve Ç-ARGOS-1463-3012 (30 Aralık 2026, abi-osmanli3)
+- Ç-ARRAN-1358-3012, Arran (Gence, Berde): atlas Celâyirli 1358 (yıl) · E. Nesirov, SUTAD 42 (2017) s. 428: Çobanî emiri Ahicuk Arran'ı tutuyordu, Celâyirli ordusu 29 Ocak 1359'da yenildi. İkinci bağımsız kaynak yok; atlas değişmedi. AÇIK.
+- Ç-ARGOS-1463-3012, Argos'un Osmanlı'ya geçişi: atlas 1540-11-01 (Anabolu'nun günü) · İlk işgal: Miller 1908 (s. 465 dolayı) Kasım 1462'deki İnebahtı akınıyla birlikte, Malipiero s. 12-13 kenar yılı 1462, Finlay 1856 s. 73 1463 · Ağustos 1463 Venedik geri aldı, güz 1463 Osmanlı yeniden aldı (Romanin IV s. 314-316). Seçilen: 1463 (yıl, kalıcı kayıp); ilk işgal m-948002'de anlatılır. KAPALI.
+- Ç-DAMALA-1281-3012, Damala (Troizen) 1281-1460 ve Arkadia (Kyparissia) 1281-1460: atlas Bizans, sonra Mora Despotluğu · Miller 1908 (s. 147-164, 269-270, 343, 391-392), Rodd 1907 (II s. 121, 160, 253, 262-263) ve Finlay 1851 (s. 288): Ahaya'ya bağlı Frank baronlukları (Damala: De la Roche, sonra Zaccaria; Arkadia: d'Aunoy, Lenoir, Zaccaria). Düzeltme ayrı commit'te. AÇIK.
+
+## SUPHELI3-3012 (30 Aralık 2026)
+
+- Li Zicheng’in ölümü: Qing shi gao 4: 1645 artık 6. ay (rapor 26 Temmuz) · Ming shi 309: 1645, 9. ay. Seçilen: 1645-07-26 (rapor günü; ölüm bundan sonra olamaz). KAPALI.
+- Chengdu 1652: Xu Ming jishi benmo 11 Qing alışını 1. aya, Li Tingfang’ın elinden koyar; Qing shi gao 5 günlü kaydı seçildi. Şehir sonbaharda yine Ming’e geçti, 1659’un 6. ayında teslim oldu. Qing shi gao 5: Liu Wenxiu teslim oldu · Qing shi gao 474: kenti bırakıp gitti. Qing’e geçiş günü aynı (21 Ağustos 1652). KAPALI.
+- Siçuan 1647: Qing shi gao 4: «四川平» (15 Eylül 1647) · Shubi: Qing ordusu çekildi, bütün Siçuan Güney Ming’e bağlandı. Seçilen: Güney Ming; Qing listesi Chengdu, Chongqing, Xuzhou ve Luzhou’yu saymaz. DÜZELTME (örneklem, 30.12.2026): Chengdu’da Xu Ming jishi benmo 11 Qing yönetimini açıkça yazar; şehir 2 Ocak – 26 Aralık 1647 Qing, sonra Güney Ming. KAPALI.
+- Berat’ın Sırplara geçişi: atlas 1345 (yıl) · Jireček I s. 385: güz 1345. Yıl aynı, dilim değişmedi.
+
+## Ç-ANTALYA-1402 — Antalya'nın 1402-1423 sahibi, YENİDEN AÇIK (30 Aralık 2026, gezi-beylik)
+
+TDV tekeogullari (m-009392'deki aktarım): beylik Ankara'dan sonra yeniden kuruldu, Antalya 1423'te alındı · S. Alıç, MJH XIV (2024), s. 146: Osman Çelebi İstanos'taydı, Antalya'yı Firuz Bey'in ölümünden sonra atanan Hamza Bey yönetiyordu · Y. Başkan (doktora tezi, 2007): Antalya kalesi Osmanlı'nın elindeydi, muhafızı Firuz Bey oğlu Hamza Bey'di. Son iki kaynak 1422-1423'teki durumu gösterir, 1402-1413 için gün vermez. Harita değişmedi, AÇIK.
+
+Karar (30.12.2026, not #741): kale Osmanlı muhafızında (Firuz Bey, sonra Hamza Bey: Alıç 2024 s. 146-147; Başkan 2007). Kesintisizlik 1402’den beri beyanlı yaklaşıklıktır. Şehir için karar geçerli.
+
+İç kesim (Elmalı, Finike, Kaş, İstanos) AÇIK: Alıç 2024 s. 146 «Antalya ve Alâiye dışında kalan bütün Teke-ili» Karaman der (Tekindağ 1974’ten); Kofoğlu, SEMA 4 (2019) s. 43 güney kıyısını 1402-1415 arasında Karamanoğlu’na verir; Başkan 2007 s. 35 «sıhhatli bilgi veren bir kaynak mevcut değildir», yalnız nüfuz sahası der, Osman Bey’i Korkuteli’de hüküm sürer gösterir. Koordinatör kararı: Teke kalır, beyanla. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133. Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Ocak 1423 kuşatmanın başlangıcıdır; Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
+İç kesim (Elmalı, Finike, Kaş; atlasta İstanos noktası yok): 1402-09-15 - 1423-02-09 Karaman, beyanla (KARAR: koordinatör, 30.12.2026, bağımsız denetimden sonra). Dayanak: Kofoğlu 2019 s. 43 (1402-1415), Alıç 2024 s. 145 (Timur’un tevcihi). 1415 sonrası için okunan kaynak yok, zincir sürdürüldü. Karşı: Başkan 2007 s. 35 yalnız nüfuz sahası der. Alıç s. 146’daki «bütün Teke-ili» cümlesi Tekindağ 1974’e atıftır; Erdoğru 1995 s. 92 de Tekindağ’a dayanır, dayanak sayılmadı. OKUNMADI: Tekindağ 1977, Flemming 1964 s. 111-133, Turan (Tarihî Takvimler). Bitiş 9 Şubat 1423 (27 Safer 826 Salı, Başkan s. 39); Âşıkpaşazâde 831, Neşrî 830 der. Şehir için karşı ipuçları: Başkan s. 35 «kaptırmıştır», Şikârî Firuz Bey’e beyliği Sultan Mehmed’in verdiğini söyler.
+
+## Ç-ALASEHIR-1391 — Alaşehir'in alınışı (30 Aralık 2026, gezi-beylik)
+
+TDV alasehir (depodaki alıntı): 1391 · H. A. Gibbons 1916, s. 154, 197: 1379; Hammer 1391. TDV yılı tutuldu, AÇIK.
+
+## Ç-AYASULUK-1304 — Ayasuluk'un Sasa Bey'e geçişi (30 Aralık 2026, gezi-beylik)
+
+Düstûrnâme: 1308 · Z. Arıkan, Belleten 54/209 (1990): şehirdeki kâtibin günlüğü 24 Ekim 1304. Çağdaş tanık seçildi, harita ve m-949006 1304-10-24. KAPANDI.
+
+## Ç-SEVLI-1398 — Dulkadirli Sevli Bey'in ölümü (30 Aralık 2026, gezi-beylik)
+
+Atlas (m-008991): 1395 · Alıç 2020: Mayıs 1398 · A. Kılıç 2021 (dipnot): 1399. İki kaynak aynı günü vermiyor; madde değişmedi, AÇIK.
+
+## Ç-BODRUM-1408 — Şövalyelerin Bodrum'a yerleşmesi (30 Aralık 2026, gezi-beylik)
+
+Atlas haritası 1402-01-01, m-009205 ise 1408 idi · restorasyon makalesi (Türk Arkeoloji ve Etnografya Dergisi 82, 2021, Diler'den): 1402 · T. Karaduman 2019 ve TDV bodrum (kayıttaki alıntı): 1415, Çelebi Mehmed'in izniyle · Ş. Çeler 2024: İzmir'in kaybından sonra, Menteşe'ye rağmen. İzmir Aralık 1402'de düştüğü için 1402 başı olamaz. Harita maddeye uyduruldu (1408); Luttrell okunmadı, AÇIK.
+
+## Ç-SARUHAN-1410 — Saruhanoğulları'nın sonu ve Manisa'nın sahibi (30 Aralık 2026, gezi-beylik)
+
+TDV saruhanogullari: 1411'den sonra, 1415'ten önce · H. Acun (DergiPark 1984026, s. 479-480, okundu): 1410'da Çelebi Mehmed son verdi · Ceylan 2013 (künyedeki kayıt; bugün okunmadı): Hızır Şah 1402-1410. İki kaynak 1410 verdiği için Manisa, Akhisar ve Sart 1410'da Çelebi Mehmed'e geçti; 1410-1415 boşluğu kalktı. KAPANDI.
+
+## Ç-SAMSUN-1420 — Samsun’un Candaroğulları’ndan Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik)
+
+S. Eğilmez vd. (Tarih İncelemeleri Dergisi 36/2, 2021, özet): önce Simisso, 1419’da Müslüman Samsun; 1420’de Simisso’nun surları yıkıldı · M. Albayrak (SKAD 4/7, 2018, s. 92-93): Hızır Bey 1420’de teslim etti · TDV samsun (arama özeti, madde bugün açılmadı): 823 / 1420. Harita 1420-01-17 (hicrî 823’ün 1420’deki ilk günü). AÇIK.
+
+## Ç-BATUM-1564 — Batum’un Osmanlı’ya geçişi (30 Aralık 2026, gezi-beylik, not #743)
+
+TDV gurcistan: Acaristan 1479 · Kazdal 2022 (s. 215): 1546’da Osmanlı kuvvetleri Güril’in şehri Batum’a yerleşti · Shashikadze 2023 (s. 36-43): 1547 çıkarması püskürtüldü, 1549 sancağı kâğıt üstünde, 1556’da sınır Çoruh, 1564 belgesinde Osmanlı, 1609 ve 1660’larda yine Güryel, kesin alınış 1703 · atlas: 1578 idi. Harita Shashikadze’ye göre düzeldi.
+
+Üçüncü kaynak turu (30.12.2026): S. Oreshkova, Review of Armenian Studies 32 (2015), s. 211: Batum 1555’ten sonra alındı ve Trabzon’a bağlandı · N. Gümüş, AKADEMİK-US 4/1 (2020), s. 2: Gönye 1556’da Batum sancağına bağlı; Batum 1568-1574’te Erzurum’un sancağı, Acara ayrı sancak · karşı: N. Yıldırım, ATAD 7 (2022), s. 153: 1545’te alındı ve bir daha çıkmadı (Bilge ve Aydın 1998’e dayanarak).
+
+Karar: 1564-12-11 kalır, BEYANLI YAKLAŞIKLIK (iki bağımsız kaynak 1555 sonrası ile 1568 arasını gösterir). 1479 ve 1545 kalıcı idare sayılmadı. KAPANDI. 1609-1617 ve 1660-1703 Güryel dönemleri tek kaynaklıdır, borçta.
+
+## Ç-SOHUM-1454 — Sohum’un ilk Osmanlı dönemi (30 Aralık 2026, gezi-beylik)
+
+C. Fedakar (Vakanüvis 2, 2017, s. 166): Haziran 1454’te donanma aldı · Beradze vd.: XV. ve XVI. yüzyılda Odişi (Megrelya) içinde · atlas: 1578. Üçüncü kaynak turu (30.12.2026): S. Oreshkova, Review of Armenian Studies 32 (2015), s. 211: donanma 1454’te yalnız uğradı, 1578 sonrasında da kıyı kalelerinde sürekli garnizon yoktu · R. Agrba, Abkhazia and the Sublime Porte, I. bölüm (İngilizce çeviri, PDF s. 7-8): şehir Haziran 1454’te yakıldı, Abhazlar Kasım 1454’te geri aldı.
+
+Karar: 1454 bir baskındır, haritaya dönem yazılmaz; m-009753 («donanma Sohum’u vurdu») doğru. KAPANDI.
+
+Yan çelişki, AÇIK: 1555-1578 sahibi. Beradze vd. Odişi (Megrelya) der; Agrba 1454’te Şervaşidze (Abhaz) elinde gösterir; H. Şogan’ın 1566 tarihli mühimme kaydı Abhazları Dadyan ülkesinin ötesine koyar. Harita Megrelya’da kaldı.
+
+## Ç-LAB-3012-1 — YENİDEN KARAR: Kadı Burhâneddin’in nâibliği ve sultanlığı (30 Aralık 2026, gezi-beylik)
+
+Önceki karar (1381-02-09, sultanlık) düştü. İki ayrı olay var:
+
+- **9 Şubat 1381 / 14 Zilkade 782: nâiblik.** E. Kılınç, Hacettepe tezi (2017), s. 48 (Esterâbâdî s. 172-219, Yücel s. 65-74, 258): toplantı onu çocuk hükümdar Mehmed’e nâib seçti. İ. Turan, Ortaçağ Araştırmaları Dergisi 6/2 (2023), s. 458: «emirlik makamına geçtikten sonra».
+- **Aralık 1381 / Ramazan-Şevval 783: sultanlık.** Kılınç s. 60 (Esterâbâdî s. 243-248, Yücel s. 84-87): Şadgeldi yenilgisinin ardından hutbe, sikke, ilan. Turan s. 456 aynı sırayı verir (Yücel, Anadolu Beylikleri, s. 59). TDV: 783/1381.
+
+Karşı tanıklar: Z. G. Öden (Belleten, 2000) 9 Şubat’a «sultanlığını ilân etti» der. İ. H. Uzunçarşılı iki makalesinde de hükümdarlığı Zilkade 782’ye koyar (Belleten XXXII, s. 186 ve s. 198), ama hutbe ve sikkeyi Şadgeldi zaferinin ardına yazar (s. 199). M. Çayırdağ (Belleten, Eretna paraları): 1381 başında yönetimi ele aldı.
+
+Bağımsızlık: Kılınç bu konuda Uzunçarşılı’dan değil Esterâbâdî ile Yücel’den aktarıyor. Turan da Yücel’e dayanıyor; ikisi tam bağımsız iki tanık sayılmaz. Hepsinin kökü Bezm u Rezm’dir. Esterâbâdî ve Yücel’in kendisi okunmadı; 1381 sonuna tarihli sikke görülmedi.
+
+Karar: TDV’nin 783’ü kalır, ay Kılınç’tan: **1381-12-01 (ay hassasiyeti)**. Şadgeldi savaşı Ramazan 783 (m-024124, m-008777: 1381-11-19).
+
+SON KARAR (30.12.2026, koordinatör, bağımsız örneklem bulgusu): Aralık kararı DÜŞTÜ, **1381-02-09 sultanlık**. Dayanak: Öden 2000 s. 860 (gün), Uzunçarşılı 1968 s. 198 (Zilkade 782 hükümdarlık), Çayırdağ s. 452 dn. 36 (adına 782 tarihli sikkeler; 782 yılı 27 Mart 1381’de biter). Sikke okuması ikinci eldendir; Artuk II s. 826-827 ve Tevhid s. 442 açılmadı. TDV 783 ile Kılınç’ın Aralık 1381’i karşı tanık olarak kayıtta. 16 yer, Kırşehir, iki künye, m-940642, m-008781, m-024122, m-024126 ve m-949032 bu güne çekildi. KAPANDI.
+
+## Ç-ACARA-1535 — Acara’nın 1535’teki sahibi (30 Aralık 2026, gezi-beylik)
+
+TDV acara (kayıttaki alıntı; bugün açılmadı): fetih 1535, Osmanlı · TDV gurcistan: 1479 · Z. Shashikadze, Herald of Oriental Studies 6/2 (2023), s. 36: Ağustos 1535 zaferinden sonra Güryel’e; s. 48 dn. 24: 1574 tarihli Osmanlı defteri. Harita ve m-010953 Shashikadze’yi izler; ikinci bağımsız kaynak okunmadı. AÇIK.
+
+## Ç-ELVIYE-1918 — Artvin, Şavşat, Borçka, Batum, Hulo, Makhalak'auri, Murvaneti, Sarp'ın 1918-1920 hukukî sahibi (30 Aralık 2026)
+
+Fiilî durum: İngiliz işgali (Aralık 1918 - Nisan/Temmuz 1920), haritada `isg:`. Hukukî sahip için açık hüküm veren kaynak okunmadı; M. Sarı (TÜBA 2022) 1918 ilhakını anlatır. KARAR (koordinatör): 1918 ilhakı İngiliz devrine dek sürüyor sayıldı, sahip Osmanlı (beyanlı yaklaşıklık). Mütareke işgali egemenlik değildir.
+
+## Ç-BILECIK-1921 — Bilecik'in üçüncü Yunan işgali (30 Aralık 2026)
+
+TDV bilecik (kayıttaki alıntı): 22 Temmuz 1921 · Sofuoğlu-Bilgin, TÜBA 2022, s. 383: 15-16 Temmuz 1921 gecesi. Harita 22 Temmuz'da; üçüncü kaynak aranmadı. AÇIK.
+
+## Ç-TRAKYA-1920 — Doğu Trakya işgal ve devir günleri (30 Aralık 2026)
+
+Malkara: Mert 2016 24 Temmuz 1920 (Malkara-Keşan hattı) · Çetin (Tekirdağ, TÜBA 2022, s. 237) 26 Temmuz: Çetin seçildi. Vize 1922: Mert 30 Ekim · Çetin s. 250 2 Kasım (seçilen). Çorlu 1922: Mert 30 Ekim (seçilen) · Çetin s. 250 31 Ekim. Üçüncü kaynak aranmadı. AÇIK.
+
+## Ç-NADIR-1736 — Nâdir Şah'ın taç giyişi, Tebriz'in Afşar dilimi (30 Aralık 2026)
+
+Atlas 8 Mart 1736 · DergiPark 3645251 (denetçi okudu): 22 Şevval 1148 = 6 Mart 1736, Mugan kurultayı. Gün değiştirilmedi. AÇIK.
+## Ç-DENIZ-KOMSU-3012 — Osmanlı’nın deniz komşuları (30 Aralık 2026, dal deniz-komsu-3012)
+
+Kısaltmalar: Setton 1991 (Venice, Austria, and the Turks), Setton II (Papacy and the Levant II), Miller 1908 (Latins in the Levant), Miller 1921 (Essays), Finlay 1856. Hepsi okundu. TDV günleri atlas kaydındaki alıntıdan alındı, bu turda açılmadı.
+
+- Gördüs 1715: TDV Haziran · Finlay 25-28 Haziran kuşatma, ayın 3’ünde düşüş; Setton beş günlük bombardıman. Seçilen 3 Temmuz 1715. KAPALI.
+- Balyabadra 1687: TDV Ağustos · Setton 1991 ve Finlay 24 Temmuz. Seçilen 24 Temmuz 1687. KAPALI.
+- Limni 1656-57: TDV Temmuz 1656 ve Kasım 1657 · Setton 1991 20 Ağustos 1656 ve 12 Kasım 1657. Bitiş 12 Kasım (TDV ayıyla uyumlu); başlangıç TDV ayında kaldı, ikinci bağımsız kaynak yok. AÇIK.
+- Bozcaada 1656-57: TDV 13 Temmuz 1656, 25 Ağustos 1657 · Setton 1991 8 Temmuz 1656, 31 Ağustos 1657. TDV kaldı. AÇIK.
+- İmroz ilk alınış: TDV (mehmed-ii) 1455 · Miller 1921 Enez seferinden sonra, 1456 başı. TDV kaldı. AÇIK.
+- Sakız 1694 alınışı: TDV 21 Eylül · Setton 1991 6-18 Eylül. TDV kaldı. AÇIK.
+- Monemvasia’nın Venedik’e geçişi: Setton II 1462 (Senato belgesi 12 Ağustos 1462) · Miller 1921 1463-1464, «uncertain». Belgeye dayanan 1462 en geç sınır olarak yazıldı. AÇIK.
+- Koron 1715: TDV 16 Ağustos · Finlay kale 11 Ağustos’tan önce Venediklilerce boşaltılmıştı. TDV kaldı. AÇIK.
+- Ayamavra 1715: TDV Eylül · Finlay ve Miller 1921 Venedik adayı «yıl sonundan önce» boşalttı. TDV kaldı. AÇIK.
+- Anabolu 1686: atlas 30 Ağustos · Setton 1991 29 Ağustos · Finlay 3 Eylül. Atlas kaldı. AÇIK.
+- Modon 1500: atlas dilimi 10 Ağustos (m-010355), m-010354 9 Ağustos · Miller 1908 9 Ağustos. Dilim değişmedi. AÇIK.
+- Zaklise’nin Fransızlardan alınışı: TDV «Yedi Ada» 1799 · Kirkwall ve Jervis 1798 sonbaharı. Seçilen Ekim 1798 (ay). KAPALI.
+## Ç-OSMANLI3-3012-7 — Kili'nin Ruslara düşüşü, 1770 (30 Aralık 2026, gezi-osmanli3)
+
+Iorga, GOR IV (1911), s. 497: 30 Ağustos · Sytin askerî ansiklopedisi «Килия»: 21 Ağustos Jülyen = 1 Eylül. Akademik monografinin günü seçildi (1770-08-30); üçüncü kaynak okunmadı, AÇIK.
+
+## Ç-OSMANLI3-3012-8 — Vidin'in Avusturya'ya düşüşü, Ekim 1689 (30 Aralık 2026, gezi-osmanli3)
+
+TDV vidin (depodaki alıntı): Ekim 1689, savaşmadan · Röder (depodaki alıntı): varoş 15, iç kale 19 Ekim · Iorga, GOR IV (1911), s. 246: 29 Ekim, çetin bir savaştan sonra. Üçü de Ekim der; veri ay düzeyinde (1689-10-01) bırakıldı, AÇIK.
+
+## Ç-OSMANLI3-3012-9 — Patras ve İnebahtı'nın boşaltılması, 1687 (30 Aralık 2026, gezi-osmanli3)
+
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: muharebenin ardından ikisi de hemen boşaltıldı; 24 Temmuz günü yalnız Setton'dadır (s. 299, not 39). Atlasta Patras 24 Temmuz 1687, İnebahtı ile Missolonghi Temmuz 1687 (ay düzeyi; DENETIM-DENIZ-3012). KAPANDI.
+TDV balyabadra: Ağustos 1687 · TDV inebahti: Temmuz 1687 (depodaki alıntılar) · Setton 1991, s. 299-300 ve Finlay 1856, s. 219-220: 24 Temmuz muharebesinin ardından ikisi de hemen boşaltıldı. Atlasta İnebahtı Patras'tan önce düşüyordu; ikisi de 24 Temmuz 1687 oldu. KAPANDI.
+
+## Ç-OSMANLI5-3012-1 — Kars 1821'de İran'ın eline geçti mi (30 Aralık 2026, gezi-osmanli5; Ç-OSMANLI3-3012-4'ün devamı)
+
+TDV iran: Kars ve Bayazıt vilâyetleri ele geçirildi · Keçeci (LSE tezi, 2016), s. 173-176 işgal edilen yerleri tek tek sayar, Kars yoktur · Azap 2020 ve 2022: Kars'ın işgalinden söz etmez. Birbirinden bağımsız iki akademik kaynak TDV'nin özet cümlesine karşıdır; Kars haritada ve m-014869'da Osmanlı kaldı. KAPANDI.
+
+## Ç-OSMANLI5-3012-2 — Bağdat 1821'de işgal edildi mi (30 Aralık 2026, gezi-osmanli5)
+
+TDV iran: Süleymaniye ve Bağdat işgal edildi · TDV bagdat: işgali anmaz · Keçeci, s. 180-182: şehzade Bağdat'a yürüdü, Dâvud Paşa'yla anlaşıp çekildi. Bağdat işgal edilmedi; m-014870 düzeltildi. Keçeci şehzadenin ölümünü 22 Kasım 1822 yazar, olay sırası 1821'i gösterir. KAPANDI.
+
+## Ç-OSMANLI5-3012-3 — Erciş'in Safevîlere geçişi: 1535 mi 1547 mi (30 Aralık 2026, gezi-osmanli5)
+
+Karataş 2025 (depodaki alıntı): Van 22 Eylül 1535 · TDV irakeyn-seferi: 1535'te Erciş kuşatması kaldırıldı · Kaya 2017: Erciş 1547'de Bayezid'le birlikte geçti. 1547 seçildi (yıl düzeyi). Kaya Van'ı da 1547'de sayar; Van için TDV ve Karataş geçerli kaldı. KAPANDI.
+
+## Ç-OSMANLI5-3012-4 — Doyran 1371-1395 Dejanović toprağı mıydı (30 Aralık 2026, gezi-osmanli5)
+
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili Dejanović'e bağlanmadı; Selanik zinciri de kaynaksız kaldığı için geri alındı. AÇIK.
+
+## Ç-OSMANLI5-3012-5 — Lipova 1695: 7 mi 8 Eylül mü (30 Aralık 2026, gezi-osmanli5)
+
+- TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
+- Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
+- Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
+## Ç-TARSUS-1488 — Tarsus ve Adana'nın ikinci Osmanlı arası (30 Aralık 2026, gezi-beylik)
+
+TDV tarsus (kayıttaki alıntı; bugün açılmadı): 1487-1491 · Tekindağ, Belleten XXXI/123 (1967), s. 362-366: Nisan 1488 - Zilhicce 893 (Kasım 1488). Harita Tekindağ'ı izler, AÇIK.
+
+## Ç-ARTVIN-1536 — Artvin ve Livane'nin Osmanlı'ya geçişi (30 Aralık 2026, gezi-beylik)
+
+Atlas: Artvin ve Borçka 1551 (m-011190; TDV alıntısı) · Shashikadze 2023, s. 36-37: Erzurum beylerbeyi 4 Temmuz 1536'da Livane vadisini aldı, bazı araştırmacılar Osmanlı idaresini buradan başlatır; III. Bagrat yöreyi bir süre geri aldı. Harita değişmedi, AÇIK.
+
+## Ç-SINOP-1214 — Sinop'un fethi günü (30 Aralık 2026, denetim bulgusu)
+
+İbn Bîbî: 26 Cemâziyelâhir 611 (2 Kasım 1214) · kitabe: 1 Kasım 1214 (ikisi M. Demir, Belleten 90/318, 2026'dan; denetçi okudu). Atlas 2 Kasım, AÇIK.
+- Ç-ARRAN-1358-3012, Arran (Gence, Berde): atlas Celâyirli 1358 (yıl) · E. Nesirov, SUTAD 42 (2017) s. 428: Çobanlı emiri Ahicuk Arran'ı tutuyordu, Celâyirli ordusu 29 Ocak 1359'da yenildi · üçüncü kaynak P. Wing, The Jalayirids (2016, açık erişim) s. 105-106: Üveys Ağustos 1358'de Tebriz'e girdi, Karabağ kuvvetleri Ahicuk'a katıldı, yenilgi 28 Ocak 1359, kesin alış 761/1360. Seçilen: Arran 1358-1360 Çobanlı (Ahicuk), 1360'tan Celâyirli (m-954004); çobanlı künyesi 1360'a uzatıldı. Tebriz 1358 değişmedi. KAPALI.
+- Ç-ARGOS-1463-3012, Argos'un Osmanlı'ya geçişi: atlas 1540-11-01 (Anabolu'nun günü) · İlk işgal: Miller 1908 (s. 465 dolayı) Kasım 1462'deki İnebahtı akınıyla birlikte, Malipiero s. 12-13 kenar yılı 1462, Finlay 1856 s. 73 1463 · Ağustos 1463 Venedik geri aldı, güz 1463 Osmanlı yeniden aldı (Romanin IV s. 314-316). Seçilen: 1463 (yıl, kalıcı kayıp); ilk işgal m-954001'de anlatılır. KAPALI.
+- Ç-DAMALA-1281-3012, Damala (Troizen) ve Arkadia (Kyparissia) 1281-1460: atlas Bizans, sonra Mora Despotluğu · Miller 1908 (s. 147-164, 269-270, 343-344, 391-392), Rodd 1907 (II s. 121, 160, 253, 262-263) ve Finlay 1851 (s. 277, 288): Ahaya'ya bağlı Frank baronlukları. Seçilen: Arkadia 1432'ye, Damala en geç 1391'e kadar Ahaya (m-949005, m-954006). TDV mora 1430'u Patras ve ana toprak için geçerli kaldı; Ahaya künyesi 1432'ye uzatıldı. Damala'nın bitiş yılı yaklaşık. KAPALI.
+- Ç-KAPAN-1724-3012, Kapan livası (Kapan, Meğri, Zengezur) 1724-1735: atlas Safevî, not "Davit Bek direnişi" (kaynaksız) · Bilgili 2016 s. 120 ve Özgüdenli 2003 s. 88: Mayıs 1724'te alındı, 1728'de Osmanlı livası olarak yazıldı (TD 911, 12 nahiye, 282 köy). Seçilen: Osmanlı 1724-05-06 ile 1735-06-19 (bitiş Nahçıvan'dan). Direnişin süresi ve Osmanlı'nın Kapan'dan çıkış günü akademik kaynakta aranmalı. AÇIK.
+- Cebelitarık 1462: 16 ya da 20 Ağustos · López Fernández 2009 ve Ortega Espinosa 2023: 20 Ağustos. 20 Ağustos yazıldı.
+- Cebelitarık 1333: Ortega Espinosa 17 Haziran (teslim anlaşması) · López Fernández 21 Haziran. 21 Haziran yazıldı.
+- Cebelitarık'ın Merînîlere bağlanması: López Fernández 1411 · Lane ve ötekiler ile Treccani 1410. 1411 yazıldı. Merînîlerin bırakması: 1374 · Gómez de Avellaneda 1375. 1374 kaldı.
+- Timor antlaşmasının (20 Nisan 1859) onay değişimi: Deeley (IBRU) 13 Ağustos 1860 · Marques dos Santos (Lizbon Üniversitesi, Galvão Teles'ten) 23 Ağustos 1860 · 1914 hakem kararı yalnız «1860 yazı». Haritadaki kırılma 23 Ağustos'taydı, m-015703 ona hizalandı. HAKEM BEKLİYOR.
+- Elvas'ın Portekiz'e geçişi: Stephens ve Treccani 1226 · Évora tezi 1229-1230 (yalnız içindekiler okundu). 1230 yazıldı.
+- Maskat 1650: TDV Nâsır b. Mürşid der, silinen iki ikiz Sultân b. Seyf diyordu. TDV kaldı.
+- Tortosa 1650: 3 ya da 5 Aralık. GEC'in günü (3) yazıldı.
+- Luanda'nın geri alınışı 1648: Oliveira Pinto (África-USP 29-30) teslim 18 Ağustos · EBSCO özeti 24 Ağustos (varış cümlesi, dayanak sayılmadı) · LoC Country Study Mayıs 1648 · Boxer yalnız Ağustos. 18 Ağustos yazıldı.
+- Toro sonrası antlaşma: EB1911 ve Stephens Alcântara 1478 · atlas Alcáçovas 4 Eylül 1479 (EVE). 1479 kaldı; iki ayrı antlaşma olabilir. HAKEM BEKLİYOR.
+- V. Afonso'nun ikinci Fas seferi: EB1911 1461 · Stephens 1464. 1464 yalnız notta. AÇIK.
+- Tanca 1471: TDV 28 Ağustos · Dias (Estratégica 5) Eylül 1471. TDV kaldı.
+m-014869 (TDV iran): Kars ve Bayazıt vilâyetleri ele geçirildi · Azap, Hazine-i Evrak 2/2 (2020) ve Tarih Dergisi 77 (2022): Bayezid, Eleşkirt ve Hamur işgal edildi; 1822'de önlem Kars'ın işgalini engellemek için alındı. Haritaya yalnız Doğubayazıt işgali yazıldı, AÇIK.
+
+## Ç-BALKAN2-3012-1 — Vidin çarı Sracimir ne zaman Osmanlı tâbii oldu (30 Aralık 2026, gezi-balkan) — KAPANDI
+
+TDV vidin (Kiel; alıntı depodan): 1371 Çirmen'den sonra · Jireček, Geschichte der Bulgaren (1876) s. 342: 1388 seferinden sonra, «belki daha önce» · Treccani, Enciclopedia Italiana «Bulgaria»: 1388. İki kaynak 1388 verdiği için 1388 seçildi (yıl). Jireček'in kaydı daha erken bir tâbiliği dışlamaz.
+
+## Ç-BALKAN2-3012-2 — Hodidjed'in Osmanlı'ya geçişi (30 Aralık 2026, gezi-balkan)
+
+TDV saraybosna (m-009646): 852 (1448) · Hrvatska enciklopedija «Sarajevo»: 1451'de kesin olarak. Bir bağımsız kaynak TDV'yi değiştirmeye yetmez; atlas 1448'de kaldı, AÇIK.
+## Ç-BYDGOSZCZ-1343 — Lehistan'a dönüş yılı (30 Aralık 2026, NOT679-3012)
+
+Atlas 1343 (akademik kaynağı yok) · OME-Lexikon «Bromberg/Bydgoszcz»: 1337. Tek tanık; atlas 1343, AÇIK.
+
+## Ç-PIYEMONTE-ILHAK — Fransa'ya ilhak günü (30 Aralık 2026, NOT679-3012)
+
+Cavicchioli 2002 ve Enciclopedia Italiana «Napoleone I»: 11 Eylül 1802 · DBI «Carlo Emanuele IV»: 12 Nisan 1801 («decretò l'annessione»). Atlas 11.09.1802.
+
+## Ç-MARENGO-1800 — Alessandria sözleşmesi günü (30 Aralık 2026, NOT679-3012)
+
+Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana «Napoleone I»: Melas 16 Haziran'da teslim oldu. Atlas 15.06, AÇIK.
+
+## Ç-GEZI-OSMANLI6-3012 (30 Aralık 2026, gezi-osmanli6)
+
+- Sofya 1878: TDV 3 Ocak · Greene 1879, s. 336 4 Ocak. Dilim ve madde 4 Ocak'ta kaldı. AÇIK (iki kaynak, eşit).
+- Sellûm 1882-1911: atlas Mısır (`v:`) sayar · Osmanlılar sınırı 27°54′ doğuda görüyordu, Mısır 25°12′ istiyordu; Mısır kuvveti Kasım 1911'de geldi (Peace Handbooks no. 127, s. 1-2). İngiliz işgali 1911-11'e alındı, sahiplik AÇIK.
+- Nikarya 1912: Turan (Belleten 1965) ve Özlü (ÇTTAD 2012, s. 21) 17 Kasım · Özcan (CTAD 20/40, 2024, s. 72-73) Ekim sonu. İki kaynakla 17 Kasım seçildi (bkz. Ç-IKARYA-1912, birlesik9). KAPALI.
+- Rus tahliyesi, son birlik: Hansard 8 Ağustos 1879 «14th of August» basar; oturumdan sonraya düştüğü için 4 Ağustos okundu. Tek kaynak, tashihli okuma; Ayrapetov (2025) son günü vermez, tanık sayılmadı. AÇIK.
+- Kafkasya'da dokuz yer: Ayastefanos (3 Mart 1878) · Berlin (13 Temmuz 1878). Emre kararı #12 ile Berlin seçildi. KAPALI.
+
+## Ç-NOTDUZELT-3112 — Not denetimi düzeltmelerinde çıkan çelişkiler (30 Aralık 2026)
+
+- Petrópolis Antlaşması (#694): Decreto 5.161 (10.3.1904) 17 Kasım 1903 · Moniz Bandeira (RBPI) 18 Kasım 1903. Seçilen 17 Kasım (resmî metin). KAPANDI.
+- Namur 1914 (#680): 21 Ağustos (OpenEdition Septentrion) bombardımanın başıdır; 23 Ağustos kentin düşüşüdür (Edmonds 1914 I s. 35-36; Belçika Genelkurmayı bl. IV). Seçilen 23 Ağustos. KAPANDI.
+- 's-Hertogenbosch 1944 (#676): Stacey s. 390 giriş 24 Ekim, MacDonald (Siegfried Line) taarruzdan iki gün sonra · belediye 27 Ekim (temizliğin sonu). Seçilen 24 Ekim. KAPANDI.
+- Brezno 1945 (#507): Rýzner 1955 ve Duţu 1998 31 Ocak · Vojenské rozhledy 1955/2'deki iki başka yazı 30 Ocak. 31 Ocak kaldı. Üçüncü bağımsız kaynak aranmadı. AÇIK.
+- Ç-BIRLESIK10-3112-1, Tesalya’nın Sırplarca alınışı: Miller 1908 (s. 280) 1349 · Fine 1987 (s. 320) ve Jireček 1911 (s. 394-395) Kasım 1348. HAKEMLİ KARAR (31.12.2026, Fable; denetim/DENETIM-BIRLESIK10-3112.md): 1348, yıl düzeyi. Devamı: 1356 Epir, 1359 Simeon Uroş, 1373 yerel beyler, 1382 Bizans metbûluğu, 1394 Osmanlı. KAPANDI.
+
+## Ç-GUN-3112-1 — Sofya 1383 mü 1385 mi (30 Aralık 2026, gun-beyan)
+
+- TDV sofya: 785 (1383), «ileri sürülür» kaydıyla. TDV murad-i: 1383. İkisi depodaki önbellekten okundu.
+- Atlas 1385 diyordu; dayandığı kaynak bulunamadı. 1382 ve 1385 diyen akademik eser okunmadı.
+- Karar: TDV yılı seçildi (1383-03-06, hicrî 785'in ilk günü). AÇIK.
+
+## Ç-GUN-3112-2 — Gelibolu'nun iadesi 1376 mı 1377 mi (30 Aralık 2026, gun-beyan)
+
+- TDV gelibolu: 1376. TDV murad-i: 779 (1377). İkisi önbellekten okundu.
+- Karar: atlas günü (1376-09-01) kaldı, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-3 — İzmir ve Aydın ili: 1414/1415 ve 1424-1426 (30 Aralık 2026, gun-beyan)
+
+- İlk alınış: TDV izmir 1415; TDV mehmed-i ve aydinogullari 817 (1414); Adak, Tarih Araştırmaları Dergisi 41/71 (2022) 1414. Bağımsız tanık Adak s. 257’dir (İzmir kuşatması, dn. 69: Neşrî, Danişmend, Zinkeisen, Kastritsis); s. 258’deki sancak cümlesi İnalcık’a dayanır (dn. 73), TDV mehmed-i ile aynı kök. Karar: 1414 (1414-03-23). KAPANDI.
+- İkinci ilhak: TDV izmir 1424, murad-ii 1425 öncesi, aydinogullari 829 (1425-26), cuneyd-bey 1426. TDV tire 1423, ayasuluk 1425, aydin 1426. Karar: Tire 1423, Aydın 1426 (kendi maddeleri); öteki altı yer 1425’te, yıl beyanlı. AÇIK.
+
+## Ç-GUN-3112-4 — Suçava divanı 18 mi 21 Eylül 1538 mi (30 Aralık 2026, gun-beyan)
+
+- Sefer günlüğü (Erdoğru, Tarih İncelemeleri Dergisi 29/2, 2014): divan 27 Rebîülâhir 945 (21 Eylül), dönüş 22 Eylül. Aynı makalenin anlatı bölümü ayrılışı 16 Eylül'e koyar.
+- Guboğlu (Belleten): Romen tarihçilerine göre 18 Eylül.
+- Karar: günlüğün günü (1538-09-21), ay düzeyinde. AÇIK.
+
+## Ç-GUN-3112-5 — Kılkış 1371 sonrası: Bogdan mı, Bizans mı (30 Aralık 2026, gun-beyan)
+
+- Halkokondiles (Maps of Power kaydından okundu): Serez-Vardar arasının beyi Bogdan savaştan sonra I. Murad’a tâbi oldu.
+- Tanıtım siteleri: Manuel Palaiologos 1371’de Gynaikokastron’u Bizans’a aldı, Evrenos 1373-74’te ele geçirdi. Akademik kaynağı görülmedi, sayılmadı (kazı raporları açılmadı: grissh.gr 502).
+- Aleksić (tez, 2012) s. 155: Bogdan Selanik ile Serez arasındaki dağlıkta tutundu, 15. yüzyıl başında siyasette öne çıktı. Bitiş 1383’ten geç olabilir.
+- Karar: Bogdan’ın tâbi beyliği 1383’e dek; bitiş Serez’in gününden, yıl düzeyinde. AÇIK.
+
+## Ç-GUN-3112-6 — Konstantin ve Annaba’nın alınışı (30 Aralık 2026, gun-beyan)
+
+- Konstantin: Taş 2020 s. 253 (Derradj tezinden) 1522; TDV kostantine, E. Mercier’den 1519 ya da 1520, Vayssettes’ten 1517 teşebbüsü. İkinci bağımsız kaynak okunmadı.
+- Annaba: Taş aynı cümlede 1522; atlas Tunus’un gününü (22 Eylül 1534) kullanıyordu, yerin kendi kaynağı yoktu. TDV bune bugün okunmadı.
+- Karar: Konstantin 1520 (TDV yılı; Taş tek kaynak ve aktarma, hakem kuralı iki bağımsız kaynak ister). Annaba 1522, tek kaynak beyanıyla. İkisi de yıl düzeyi. AÇIK.
+- Ç-BIRLESIK10-3112-2, Lofça 1877: TDV 5 Haziran, 15 Haziran, 23 Ağustos (takvim belirtmez) · Greene 1879 ve Maurice 1905: 17 Temmuz giriş, 26 Temmuz geri alış, 3 Eylül kesin alış (Gregoryen). Seçilen: Greene ve Maurice. KAPANDI.
+- Ç-BIRLESIK10-3112-3, Van’ın Safevîlere geçişi: Karataş 2025 22 Eylül 1535 (künyesiz, açılamadı) · TDV irakeyn-seferi: Kanûnî’nin 23 Eylül 1535’te Ahlat’a varışından sonra, gün yok · TDV van: 1536 başı. Seçilen: 1535 sonbaharı, yıl düzeyi (madde ve dilim 1535-10-01, sıra işareti). AÇIK (gün veren ikinci kaynak yok).

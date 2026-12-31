@@ -314,11 +314,11 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Kral İsveç tahtı üzerindeki iddiasından vazgeçti, Livonya'nın kuzeyi İsveç'te kaldı. Ülke işgalden kurtuldu ama nüfusunun ve servetinin büyük bölümünü yitirmiş hâldeydi.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Olyvos taika» https://www.vle.lt/straipsnis/olyvos-taika/ — «1660 05 03 sutartis tarp Abiejų Tautų Respublikos (ATR) ir Švedijos» ; el-kitabi" },
 
-{ kimlik:"m-012694","toprak":true,  t:"1667-01-30", b:"Andrusovo Mütarekesi — Ukrayna Dinyeper'den ikiye bölündü", tur:"antlasma",
+{ kimlik:"m-012694","toprak":true,  t:"1667-02-09", b:"Andrusovo Mütarekesi — Ukrayna Dinyeper'den ikiye bölündü", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"",
   d:"Smolensk, Çernigov ve Dinyeper'in sol yakası ile Kiev Moskova'ya bırakıldı. Polonya için bu, doğudaki üstünlüğün kesin olarak Rusya'ya geçtiği belgedir; Deulino'da çizilen sınır kalıcı biçimde geri alındı.",
-  kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Andrusovo paliaubos» https://www.vle.lt/straipsnis/andrusovo-paliaubos/ — «paliaubų su Rusija sutartis, sudaryta 1667 01 30» ; el-kitabi", yer_kon:[54.2906,31.5092] },
+  kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Andrusovo paliaubos» https://www.vle.lt/straipsnis/andrusovo-paliaubos/ — «paliaubų su Rusija sutartis, sudaryta 1667 01 30» ; el-kitabi · gün: «Andrusovo, Truce of (1667)», Europe, 1450 to 1789: Encyclopedia of the Early Modern World: «the protocol signed on 30 January 1667», https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/andrusovo-truce-1667 (30.12.2026 metni okundu)", ic_not_takvim:"Kaynak günü 30 Ocak 1667 (Jülyen, Rus takvimi) = 9 Şubat 1667 (Gregoryen); atlas günü Gregoryen (CLAUDE.md takvim kuralı; olaylar m-012696 ile aynı). IEU 13 Ocak 1667 verir (CELISKI-DEFTERI Ç-VIKI-3012-1).", yer_kon:[54.2906,31.5092] },
 
 { kimlik:"m-012711","toprak":false,  t:"1668-09-16", b:"II. Jan Kazimierz tahttan çekildi — çöküş uyarısı", tur:"son",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"],

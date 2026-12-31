@@ -1,0 +1,375 @@
+sira	dosya	yer	dilim_turu	f	t	sahip_eski	sinif	gerekce	islem	not
+1	yerlesimler.js	İbrail	s	1402-07-28	1417-01-01	eflak	BEYAN-EKSİK	kaynak 1368 ilk tanığını anlatıyor; 1402-1417 devralma yazılmamıştı	beyan eklendi	
+2	yerlesimler.js	Şiraz	s	1729-12-01	1736-03-08	safevi	YANLIŞ	kaynak 1503 fethini anlatıyor	depodaki 1729 (Sadat) ve 1736 (Nâdir) kaynağı bağlandı	
+3	yerlesimler.js	Yergöğü (Giurgiu)	v	1427-01-01	1450-01-01	osmanli	YANLIŞ	kaynak 1396/1417 uçlarını anlatıyor	TDV yergogu (depodaki alıntı) bağlandı	
+4	yerlesimler_a78_asya.js	Baram (bölge)	isg	1941-12-16	1945-07-17	meiji-japonya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+5	yerlesimler_a78_asya.js	Limbang	isg	1941-12-24	1945-06-18	meiji-japonya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+6	yerlesimler_asya.js	Una	s	1281-01-01	1472-01-01	racput	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+7	yerlesimler_asya.js	Una	s	1472-01-01	1573-02-26	gucerat-sultanligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+8	yerlesimler_asya.js	Una	s	1573-02-26	1748-01-01	babur-imparatorlugu	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+9	yerlesimler_asya.js	Una	s	1947-11-09	2000-12-31	hindistan-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+10	yerlesimler_avrupa.js	Harlech	s	1283-01-01	1404-01-01	ingiltere	UYGUN	Harlech ve I. Edward yapısını anlatıyor	-	kaynak Britannica (yasak liste): akademik teyit borcu
+11	yerlesimler_avrupa.js	Sligo	s	1281-01-01	1603-04-09	irlanda	YANLIŞ	kaynak 13. yy kale/manastır kuruluşu (1252); sahipliği göstermez	kaynağı doğrulanmadı beyanı + borç	
+12	yerlesimler_avrupa.js	Athlone	s	1281-01-01	1603-04-09	irlanda	YANLIŞ	kaynak 1210 İngiliz justiciar kalesi; başka sahip/yıl	kaynağı doğrulanmadı beyanı + borç	
+13	yerlesimler_avrupa.js	Donegal	s	1281-01-01	1603-04-09	irlanda	UYGUN	O'Donnell kalesi: sahipliği destekliyor	-	kaynak Britannica (yasak liste): akademik teyit borcu
+14	yerlesimler_avrupa.js	Tralee	s	1281-01-01	1603-04-09	irlanda	YANLIŞ	kaynak 1213 manastır kuruluşu; sahipliği göstermez	kaynağı doğrulanmadı beyanı + borç	
+15	yerlesimler_avrupa.js	Brüj (Brugge)	s	1516-01-23	1581-07-26	ispanya	UYGUN	İspanyol Hollandası TDV belcika ile; uçların doğrulanmadığı beyanlı	-	
+16	yerlesimler_avrupa.js	Gent	s	1516-01-23	1581-07-26	ispanya	UYGUN	İspanyol Hollandası TDV belcika ile; uçların doğrulanmadığı beyanlı	-	
+17	yerlesimler_avrupa.js	Anvers (Antwerpen)	s	1516-01-23	1581-07-26	ispanya	UYGUN	İspanyol Hollandası TDV belcika ile; uçların doğrulanmadığı beyanlı	-	
+18	yerlesimler_avrupa.js	Wolgast	s	1648-10-24	1815-10-23	isvec	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+19	yerlesimler_avrupa.js	Greifswald	s	1648-10-24	1815-10-23	isvec	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+20	yerlesimler_avrupa.js	Neubrandenburg	s	1281-01-01	1348-07-08	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+21	yerlesimler_avrupa.js	Prenzlau	s	1281-01-01	1701-01-18	almanya	YANLIŞ	Rostock (Mecklenburg) zinciri; Prenzlau Uckermark/Brandenburg	NDB okundu; almanya -> brandenburg-markgrafligi/brandenburg-prusya	
+22	yerlesimler_avrupa.js	Saarbrücken	s	1871-01-18	1920-01-10	almanya	BEYAN-EKSİK	kaynak 1793-1815 boşluğunu anlatıyor; 1871-1920 devralma yazılmamış	beyan yazıldı	
+23	yerlesimler_avrupa.js	Altdorf (Uri)	s	1281-01-01	1291-08-01	almanya	UYGUN	HLS yeri anlatıyor	-	
+24	yerlesimler_avrupa.js	Schwyz	s	1281-01-01	1291-08-01	almanya	UYGUN	HLS yeri anlatıyor	-	
+25	yerlesimler_avrupa.js	Enschede	s	1813-11-30	2000-12-31	hollanda	YANLIŞ	kaynak 1597 seferini anlatıyor	depodaki 1813 kaynağı bağlandı; 1597 metni 1597-1795 dilimine	
+26	yerlesimler_ek29.js	Kurşunlu (Kuršumlija)	s	1281-01-01	1390-01-01	sirbistan-nemanjic	UYGUN	bölge -> kasaba taşıması beyanlı	-	
+27	yerlesimler_ek29.js	Kule (Turnu Măgurele)	s	1402-07-28	1417-01-01	eflak	BEYAN-EKSİK	kaynak 1330 cümlesini anıyor; 1402-1417 devralma yazılmamış	beyan eklendi	
+28	yerlesimler_ek29.js	Zimnicea	s	1402-07-28	1417-01-01	eflak	UYGUN	bölge sahibi beyanı yazılı	-	
+29	yerlesimler_ek29.js	Roșiori de Vede	s	1402-07-28	1417-01-01	eflak	UYGUN	bölge sahibi beyanı yazılı	-	
+30	yerlesimler_ek29.js	Călărași	s	1330-01-01	1396-09-25	eflak	UYGUN	bölge sahibi beyanı yazılı	-	bölge beyanı; ayrıca Britannica atfı
+31	yerlesimler_ek29.js	Călărași	s	1402-07-28	1417-01-01	eflak	UYGUN	bölge sahibi beyanı yazılı	-	bölge beyanı; ayrıca Britannica atfı
+32	yerlesimler_gdasya.js	Pahang (Pekan)	isg	1941-12-30	1945-09-12	meiji-japonya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+33	yerlesimler_halef_1946.js	Metković	s	1797-10-17	1806-02-01	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+34	yerlesimler_halef_1946.js	Metković	s	1806-02-01	1809-10-14	italya-napolyon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+35	yerlesimler_halef_1946.js	Metković	s	1809-10-14	1813-01-01	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+36	yerlesimler_halef_1946.js	Metković	s	1813-01-01	1918-10-29	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+37	yerlesimler_halef_1946.js	Metković	s	1918-12-01	1945-11-29	yugoslavya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+38	yerlesimler_halef_1946.js	Metković	s	1945-11-29	1991-06-25	yugoslavya-federal	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+39	yerlesimler_halef_1946.js	Imotski	s	1797-10-17	1806-02-01	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+40	yerlesimler_halef_1946.js	Imotski	s	1806-02-01	1809-10-14	italya-napolyon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+41	yerlesimler_halef_1946.js	Imotski	s	1809-10-14	1813-01-01	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+42	yerlesimler_halef_1946.js	Imotski	s	1813-01-01	1918-10-29	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+43	yerlesimler_halef_1946.js	Imotski	s	1918-12-01	1945-11-29	yugoslavya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+44	yerlesimler_halef_1946.js	Imotski	s	1945-11-29	1991-06-25	yugoslavya-federal	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+45	yerlesimler_harita_a_1220.js	Tutong	isg	1941-12-22	1945-06-16	meiji-japonya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+46	yerlesimler_kamerika.js	Mission San Luis (Apalaçi)	s	1821-07-10	1861-02-08	abd	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+47	yerlesimler_ms1_1281_yeni.js	Saluzzo	s	1720-08-02	1798-12-09	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+48	yerlesimler_odak_yedek_1023.js	Xianyang	s	1368-04-01	1643-10-11	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+49	yerlesimler_odak_yedek_1023.js	Xianyang	s	1643-10-11	1645-01-18	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+50	yerlesimler_odak_yedek_1023.js	Xianyang	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+51	yerlesimler_odak_yedek_1023.js	Xianyang	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+52	yerlesimler_odak_yedek_1023.js	Chengdu	s	1368-01-23	1644-09-09	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+53	yerlesimler_odak_yedek_1023.js	Chengdu	s	1644-09-09	1644-12-04	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+54	yerlesimler_odak_yedek_1023.js	Chengdu	s	1644-12-04	1647-01-02	daxi-zhang	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+55	yerlesimler_odak_yedek_1023.js	Chengdu	s	1647-01-02	1673-12-28	qing-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+56	yerlesimler_odak_yedek_1023.js	Chengdu	s	1673-12-28	1680-02-01	san-fan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+57	yerlesimler_odak_yedek_1023.js	Chengdu	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+58	yerlesimler_odak_yedek_1023.js	Chengdu	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+59	yerlesimler_odak_yedek_1023.js	Jingzhou (Jiangling)	s	1368-01-23	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+60	yerlesimler_odak_yedek_1023.js	Jingzhou (Jiangling)	s	1644-04-25	1645-06-08	guney-ming	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+61	yerlesimler_odak_yedek_1023.js	Jingzhou (Jiangling)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+62	yerlesimler_odak_yedek_1023.js	Jingzhou (Jiangling)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+63	yerlesimler_odak_yedek_1023.js	Cheorwon	s	1392-08-05	1910-08-29	joseon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+64	yerlesimler_odak_yedek_1023.js	Cheorwon	s	1910-08-29	1945-09-09	japon-kore	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+65	yerlesimler_odak_yedek_1023.js	Cheorwon	s	1945-09-09	1948-08-15	abd-ordu-askeri-hukumeti-kore	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+66	yerlesimler_odak_yedek_1023.js	Cheorwon	s	1948-08-15	2000-12-31	guney-kore	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+67	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1368-09-14	1382-01-06	kuzey-yuan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+68	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1382-01-06	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+69	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1644-04-25	1659-01-30	guney-ming	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+70	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1659-01-30	1673-12-28	qing-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+71	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1673-12-28	1681-12-07	san-fan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+72	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1856-01-01	1873-01-15	pingnan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+73	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1873-01-15	1912-02-12	qing-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+74	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+75	yerlesimler_odak_yedek_1023.js	Dali Eski Kenti	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+76	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	s	1792-01-01	1818-09-09	suud-birinci	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+77	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	s	1819-08-13	1824-06-01	__BOSLUK__	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+78	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	s	1824-06-01	1838-01-01	suud-ikinci	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+79	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	s	1840-01-01	1891-01-24	suud-ikinci	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+80	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	s	1891-01-24	1902-01-15	sammar	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+81	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	s	1932-09-18	2000-12-31	suudi-arabistan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+82	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	v	1818-09-09	1819-08-13	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+83	yerlesimler_odak_yedek_1023.js	Al-Kharj (Yemâme)	v	1838-01-01	1840-01-01	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+84	yerlesimler_odak_yedek_1023.js	Takht-e Soleymān	s	1281-01-01	1338-07-16	ilhanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+85	yerlesimler_odak_yedek_1023.js	Wagang (Hua ilçesi)	s	1368-09-14	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+86	yerlesimler_odak_yedek_1023.js	Wagang (Hua ilçesi)	s	1644-04-25	1644-06-06	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+87	yerlesimler_odak_yedek_1023.js	Wagang (Hua ilçesi)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+88	yerlesimler_odak_yedek_1023.js	Wagang (Hua ilçesi)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+89	yerlesimler_odak_yedek_1023.js	Fengxiang (Baoji)	s	1368-04-01	1643-10-11	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+90	yerlesimler_odak_yedek_1023.js	Fengxiang (Baoji)	s	1643-10-11	1645-01-18	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+91	yerlesimler_odak_yedek_1023.js	Fengxiang (Baoji)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+92	yerlesimler_odak_yedek_1023.js	Fengxiang (Baoji)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+93	yerlesimler_odak_yedek_1023.js	Iksan	s	1392-08-05	1910-08-29	joseon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+94	yerlesimler_odak_yedek_1023.js	Iksan	s	1910-08-29	1945-09-09	japon-kore	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+95	yerlesimler_odak_yedek_1023.js	Iksan	s	1945-09-09	1948-08-15	abd-ordu-askeri-hukumeti-kore	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+96	yerlesimler_odak_yedek_1023.js	Iksan	s	1948-08-15	2000-12-31	guney-kore	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+97	yerlesimler_odak_yedek_1023.js	Riyad (Hajr al-Yamama yeri)	s	1773-01-01	1818-09-09	suud-birinci	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+98	yerlesimler_odak_yedek_1023.js	Riyad (Hajr al-Yamama yeri)	s	1824-06-01	1891-01-01	suud-ikinci	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+99	yerlesimler_odak_yedek_1023.js	Riyad (Hajr al-Yamama yeri)	s	1891-01-01	1902-01-15	sammar	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+100	yerlesimler_odak_yedek_1023.js	Riyad (Hajr al-Yamama yeri)	s	1902-01-15	1932-09-18	suud-ucuncu	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+101	yerlesimler_odak_yedek_1023.js	Riyad (Hajr al-Yamama yeri)	s	1932-09-18	2000-12-31	suudi-arabistan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+102	yerlesimler_odak_yedek_1023.js	Riyad (Hajr al-Yamama yeri)	v	1818-09-09	1824-06-01	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+103	yerlesimler_odak_yedek_1023.js	Xuzhou (Pengcheng)	s	1368-01-23	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+104	yerlesimler_odak_yedek_1023.js	Xuzhou (Pengcheng)	s	1644-04-25	1645-06-08	guney-ming	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+105	yerlesimler_odak_yedek_1023.js	Xuzhou (Pengcheng)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+106	yerlesimler_odak_yedek_1023.js	Xuzhou (Pengcheng)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+107	yerlesimler_odak_yedek_1023.js	Feiqiu (Xingping)	s	1368-04-01	1643-10-11	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+108	yerlesimler_odak_yedek_1023.js	Feiqiu (Xingping)	s	1643-10-11	1645-01-18	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+109	yerlesimler_odak_yedek_1023.js	Feiqiu (Xingping)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+110	yerlesimler_odak_yedek_1023.js	Feiqiu (Xingping)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+111	yerlesimler_odak_yedek_1023.js	Qi İlçesi (Zhaoge)	s	1368-04-01	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+112	yerlesimler_odak_yedek_1023.js	Qi İlçesi (Zhaoge)	s	1644-04-25	1645-01-18	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+113	yerlesimler_odak_yedek_1023.js	Qi İlçesi (Zhaoge)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+114	yerlesimler_odak_yedek_1023.js	Qi İlçesi (Zhaoge)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+115	yerlesimler_odak_yedek_1023.js	Huangzhou (Zhu)	s	1368-01-23	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+116	yerlesimler_odak_yedek_1023.js	Huangzhou (Zhu)	s	1644-04-25	1645-06-08	guney-ming	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+117	yerlesimler_odak_yedek_1023.js	Huangzhou (Zhu)	s	1911-10-10	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+118	yerlesimler_odak_yedek_1023.js	Huangzhou (Zhu)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+119	yerlesimler_odak_yedek_1023.js	Tartus	s	1923-07-24	1936-01-01	alevi-devleti-lazkiye	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+120	yerlesimler_odak_yedek_1023.js	Tartus	s	1936-01-01	1946-04-17	suriye-lubnan-mandasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+121	yerlesimler_odak_yedek_1023.js	Tartus	s	1946-04-17	1958-02-22	suriye-cumhuriyeti-1946	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+122	yerlesimler_odak_yedek_1023.js	Tartus	s	1958-02-22	1961-09-28	birlesik-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+123	yerlesimler_odak_yedek_1023.js	Tartus	s	1961-09-28	2000-12-31	suriye-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+124	yerlesimler_odak_yedek_1023.js	Tartus	d	1516-09-26	1923-07-24	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+125	yerlesimler_odak_yedek_1023.js	Tartus	v	1832-06-15	1840-10-10	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+126	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	s	1914-12-18	1922-03-15	misir-sultanligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+127	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	s	1922-03-15	1953-06-18	misir-kralligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+128	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	s	1953-06-18	1958-02-22	misir-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+129	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	s	1958-02-22	1971-09-11	birlesik-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+130	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	s	1971-09-11	2000-12-31	misir-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+131	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	d	1517-01-24	1805-07-03	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+132	yerlesimler_once1281_yt_afrika_levant.js	Eski Kahire (Babilon Kalesi)	v	1805-07-03	1914-12-18	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+133	yerlesimler_once1281_yt_anadolu_kafkas.js	Bâlis (Maskanah)	s	1281-01-01	1516-08-28	memluk	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+134	yerlesimler_once1281_yt_anadolu_kafkas.js	Bâlis (Maskanah)	s	1923-07-24	1946-04-17	suriye-lubnan-mandasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+135	yerlesimler_once1281_yt_anadolu_kafkas.js	Bâlis (Maskanah)	s	1946-04-17	1958-02-22	suriye-cumhuriyeti-1946	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+136	yerlesimler_once1281_yt_anadolu_kafkas.js	Bâlis (Maskanah)	s	1958-02-22	1961-09-28	birlesik-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+137	yerlesimler_once1281_yt_anadolu_kafkas.js	Bâlis (Maskanah)	s	1961-09-28	2000-12-31	suriye-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+138	yerlesimler_once1281_yt_anadolu_kafkas.js	Bâlis (Maskanah)	v	1832-07-15	1841-02-25	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+139	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1281-01-01	1299-01-01	eyyubi-hama	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+140	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1299-01-01	1310-10-03	memluk	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+141	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1310-10-03	1342-01-01	eyyubi-hama	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+142	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1342-01-01	1516-09-19	memluk	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+143	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1923-07-24	1946-04-17	suriye-lubnan-mandasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+144	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1946-04-17	1958-02-22	suriye-cumhuriyeti-1946	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+145	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1958-02-22	1961-09-28	birlesik-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+146	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	s	1961-09-28	2000-12-31	suriye-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+147	yerlesimler_once1281_yt_anadolu_kafkas.js	Mısyâf (Maşyāf)	v	1832-07-08	1841-02-25	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+148	yerlesimler_once1281_yt_avrupa.js	Asti	s	1720-08-02	1798-12-09	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+149	yerlesimler_once1281_yt_avrupa.js	Asti	s	1798-12-09	1814-05-20	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+150	yerlesimler_once1281_yt_avrupa.js	Asti	s	1814-05-20	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+151	yerlesimler_once1281_yt_avrupa.js	Asti	s	1861-03-17	1943-09-23	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+152	yerlesimler_once1281_yt_avrupa.js	Asti	s	1943-09-23	1945-04-28	salo-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+153	yerlesimler_once1281_yt_avrupa.js	Asti	s	1945-04-28	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+154	yerlesimler_once1281_yt_avrupa.js	Asti	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+155	yerlesimler_once1281_yt_avrupa.js	Thasos	s	1307-01-01	1313-01-01	ceneviz	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+156	yerlesimler_once1281_yt_avrupa.js	Thasos	s	1313-01-01	1429-01-01	bizans	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+157	yerlesimler_once1281_yt_avrupa.js	Thasos	s	1429-01-01	1455-01-01	gattilusio	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+158	yerlesimler_once1281_yt_avrupa.js	Thasos	s	1923-07-24	1973-06-01	yunanistan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+159	yerlesimler_once1281_yt_avrupa.js	Thasos	s	1973-06-01	2000-12-31	yunanistan-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+160	yerlesimler_once1281_yt_avrupa.js	Thasos	d	1455-01-01	1923-07-24	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+161	yerlesimler_once1281_yt_avrupa.js	Aquileia	s	1797-05-12	1797-10-17	fransa-cumhuriyet	YANLIŞ	Udine zinciri Aquileia için yanlış: 1509-1915 Avusturya (Treccani)	Treccani okundu; Gradisca zinciri bağlandı	
+162	yerlesimler_once1281_yt_avrupa.js	Aquileia	s	1797-10-17	1805-12-26	avusturya	YANLIŞ	Udine zinciri Aquileia için yanlış: 1509-1915 Avusturya (Treccani)	Treccani okundu; Gradisca zinciri bağlandı	
+163	yerlesimler_once1281_yt_avrupa.js	Aquileia	s	1805-12-26	1814-04-16	italya-napolyon	YANLIŞ	Udine zinciri Aquileia için yanlış: 1509-1915 Avusturya (Treccani)	Treccani okundu; Gradisca zinciri bağlandı	
+164	yerlesimler_once1281_yt_avrupa.js	Aquileia	s	1814-04-16	1866-10-03	avusturya	YANLIŞ	Udine zinciri Aquileia için yanlış: 1509-1915 Avusturya (Treccani)	Treccani okundu; Gradisca zinciri bağlandı	
+165	yerlesimler_once1281_yt_avrupa.js	Aquileia	s	1866-10-03	1946-06-18	italya	YANLIŞ	Udine zinciri Aquileia için yanlış: 1509-1915 Avusturya (Treccani)	Treccani okundu; Gradisca zinciri bağlandı	
+166	yerlesimler_once1281_yt_avrupa.js	Aquileia	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+167	yerlesimler_once1281_yt_avrupa.js	Santarém (Şenterîn)	s	1580-08-25	1640-12-01	ispanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+168	yerlesimler_once1281_yt_avrupa.js	Santarém (Şenterîn)	s	1640-12-01	2000-12-31	portekiz	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+169	yerlesimler_once1281_yt_avrupa.js	Dole	s	1792-09-22	1940-07-10	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+170	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1798-02-15	1799-09-30	roma-cumhuriyeti-1798	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+171	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1799-09-30	1809-05-17	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+172	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1809-05-17	1814-05-24	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+173	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1814-05-24	1849-02-09	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+174	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1849-02-09	1849-07-03	roma-cumhuriyeti-1849	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+175	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1849-07-03	1870-09-20	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+176	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1870-09-20	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+177	yerlesimler_once1281_yt_avrupa.js	Tarquinia	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+178	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1798-02-15	1799-09-30	roma-cumhuriyeti-1798	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+179	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1799-09-30	1809-05-17	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+180	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1809-05-17	1814-05-24	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+181	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1814-05-24	1849-02-09	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+182	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1849-02-09	1849-07-03	roma-cumhuriyeti-1849	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+183	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1849-07-03	1870-09-20	papalik	YANLIŞ	Roma zinciri (1870) Spoleto için yanlış: 1860 (Treccani)	Treccani okundu; Perugia günü 1860-09-14	
+184	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1870-09-20	1946-06-18	italya	YANLIŞ	Roma zinciri (1870) Spoleto için yanlış: 1860 (Treccani)	Treccani okundu; Perugia günü 1860-09-14	
+185	yerlesimler_once1281_yt_avrupa.js	Spoleto	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+186	yerlesimler_once1281_yt_avrupa.js	Volterra	s	1532-04-27	1807-12-10	toskana	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+187	yerlesimler_once1281_yt_avrupa.js	Volterra	s	1807-12-10	1814-05-01	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+188	yerlesimler_once1281_yt_avrupa.js	Volterra	s	1814-05-01	1860-03-22	toskana	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+189	yerlesimler_once1281_yt_avrupa.js	Volterra	s	1860-03-22	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+190	yerlesimler_once1281_yt_avrupa.js	Volterra	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+191	yerlesimler_once1281_yt_avrupa.js	Volterra	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+192	yerlesimler_once1281_yt_avrupa.js	Kroton (Crotone)	s	1861-02-13	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+193	yerlesimler_once1281_yt_avrupa.js	Kroton (Crotone)	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+194	yerlesimler_once1281_yt_avrupa.js	Kroton (Crotone)	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+195	yerlesimler_once1281_yt_avrupa.js	Gela	s	1816-12-01	1861-02-13	napoli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+196	yerlesimler_once1281_yt_avrupa.js	Gela	s	1861-02-13	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+197	yerlesimler_once1281_yt_avrupa.js	Gela	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+198	yerlesimler_once1281_yt_avrupa.js	Gela	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+199	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1311-07-13	1395-05-11	visconti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+200	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1714-03-07	1796-05-15	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+201	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1796-05-15	1797-07-09	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+202	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1797-07-09	1799-04-27	italya-napolyon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+203	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1799-04-27	1800-06-04	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+204	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1800-06-04	1814-04-28	italya-napolyon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+205	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1814-04-28	1859-06-04	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+206	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1859-06-04	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+207	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1861-03-17	1943-09-23	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+208	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1943-09-23	1945-04-28	salo-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+209	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1945-04-28	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+210	yerlesimler_once1281_yt_avrupa.js	Cremona	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+211	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1720-08-02	1798-12-09	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+212	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1798-12-09	1814-05-20	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+213	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1814-05-20	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+214	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1861-03-17	1943-09-23	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+215	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1943-09-23	1945-04-28	salo-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+216	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1945-04-28	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+217	yerlesimler_once1281_yt_avrupa.js	Ivrea	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+218	yerlesimler_once1281_yt_avrupa.js	Aversa	s	1799-01-23	1799-06-13	partenopea-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+219	yerlesimler_once1281_yt_avrupa.js	Aversa	s	1799-06-13	1861-02-13	napoli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+220	yerlesimler_once1281_yt_avrupa.js	Aversa	s	1861-02-13	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+221	yerlesimler_once1281_yt_avrupa.js	Aversa	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+222	yerlesimler_once1281_yt_avrupa.js	Aversa	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+223	yerlesimler_once1281_yt_avrupa.js	Arkadia (Kyparissía)	s	1821-04-02	1973-06-01	yunanistan	BEYAN-EKSİK	başlangıç günü 1821-04-02 merkezin günü değil	beyan eklendi (gün doğrulanmadı) + borç	
+224	yerlesimler_once1281_yt_avrupa.js	Arkadia (Kyparissía)	s	1973-06-01	2000-12-31	yunanistan-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+225	yerlesimler_once1281_yt_avrupa.js	Arkadia (Kyparissía)	v	1825-06-22	1828-10-05	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+226	yerlesimler_once1281_yt_avrupa.js	Amalfi	s	1799-01-23	1799-06-13	partenopea-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+227	yerlesimler_once1281_yt_avrupa.js	Amalfi	s	1799-06-13	1861-02-13	napoli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+228	yerlesimler_once1281_yt_avrupa.js	Amalfi	s	1861-02-13	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+229	yerlesimler_once1281_yt_avrupa.js	Amalfi	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+230	yerlesimler_once1281_yt_avrupa.js	Amalfi	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+231	yerlesimler_once1281_yt_avrupa.js	Akragas (Agrigento)	s	1816-12-01	1861-02-13	napoli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+232	yerlesimler_once1281_yt_avrupa.js	Akragas (Agrigento)	s	1861-02-13	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+233	yerlesimler_once1281_yt_avrupa.js	Akragas (Agrigento)	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+234	yerlesimler_once1281_yt_avrupa.js	Akragas (Agrigento)	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+235	yerlesimler_once1281_yt_avrupa.js	Leontinoi (Lentini)	s	1816-12-01	1861-02-13	napoli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+236	yerlesimler_once1281_yt_avrupa.js	Leontinoi (Lentini)	s	1861-02-13	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+237	yerlesimler_once1281_yt_avrupa.js	Leontinoi (Lentini)	s	1861-03-17	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+238	yerlesimler_once1281_yt_avrupa.js	Leontinoi (Lentini)	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+239	yerlesimler_once1281_yt_avrupa.js	Cividale	s	1797-05-12	1797-10-17	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+240	yerlesimler_once1281_yt_avrupa.js	Cividale	s	1797-10-17	1805-12-26	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+241	yerlesimler_once1281_yt_avrupa.js	Cividale	s	1805-12-26	1814-04-16	italya-napolyon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+242	yerlesimler_once1281_yt_avrupa.js	Cividale	s	1814-04-16	1866-10-03	avusturya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+243	yerlesimler_once1281_yt_avrupa.js	Cividale	s	1866-10-03	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+244	yerlesimler_once1281_yt_avrupa.js	Cividale	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+245	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1798-02-15	1799-09-30	roma-cumhuriyeti-1798	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+246	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1799-09-30	1809-05-17	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+247	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1809-05-17	1814-05-24	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+248	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1814-05-24	1849-02-09	papalik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+249	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1849-02-09	1849-07-03	roma-cumhuriyeti-1849	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+250	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1849-07-03	1870-09-20	papalik	YANLIŞ	Roma zinciri (1870) Senigallia için yanlış: 1860 (Treccani)	Treccani okundu; Ancona günü 1860-09-29	
+251	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1870-09-20	1946-06-18	italya	YANLIŞ	Roma zinciri (1870) Senigallia için yanlış: 1860 (Treccani)	Treccani okundu; Ancona günü 1860-09-29	
+252	yerlesimler_once1281_yt_avrupa.js	Sena Gallica (Senigallia)	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+253	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1395-05-11	1535-11-01	milano-dukaligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+254	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1720-08-02	1798-12-09	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+255	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1798-12-09	1814-05-20	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+256	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1814-05-20	1861-03-17	sardinya-piyemonte	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+257	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1861-03-17	1943-09-23	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+258	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1943-09-23	1945-04-28	salo-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+259	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1945-04-28	1946-06-18	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+260	yerlesimler_once1281_yt_avrupa.js	Alessandria	s	1946-06-18	2000-12-31	italya-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+261	yerlesimler_once1281_yt_avrupa.js	Melk	s	1918-11-12	1938-03-13	avusturya-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+262	yerlesimler_once1281_yt_avrupa.js	Melk	s	1938-03-13	1945-04-27	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+263	yerlesimler_once1281_yt_avrupa.js	Melk	s	1945-04-27	2000-12-31	avusturya-ikinci-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+264	yerlesimler_once1281_yt_avrupa.js	Klosterneuburg	s	1918-11-12	1938-03-13	avusturya-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+265	yerlesimler_once1281_yt_avrupa.js	Klosterneuburg	s	1938-03-13	1945-04-27	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+266	yerlesimler_once1281_yt_avrupa.js	Klosterneuburg	s	1945-04-27	2000-12-31	avusturya-ikinci-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+267	yerlesimler_once1281_yt_avrupa.js	Brandenburg an der Havel	s	1701-01-18	1871-01-18	prusya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+268	yerlesimler_once1281_yt_avrupa.js	Brandenburg an der Havel	s	1871-01-18	1945-06-05	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+269	yerlesimler_once1281_yt_avrupa.js	Brandenburg an der Havel	s	1945-06-05	1949-10-07	almanya-muttefik-isgali	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+270	yerlesimler_once1281_yt_avrupa.js	Brandenburg an der Havel	s	1949-10-07	1990-10-03	almanya-demokratik-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+271	yerlesimler_once1281_yt_avrupa.js	Brandenburg an der Havel	s	1990-10-03	2000-12-31	almanya-birlesik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+272	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1569-07-01	1793-01-23	lehistan	YANLIŞ	Toruń zinciri (1793) Chełmno için yanlış: 1772	zpe.gov.pl okundu; Elbing günü 1772-08-05 + borç (kaynak Chełmno adını anmaz)	
+273	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1793-01-23	1807-07-09	prusya	YANLIŞ	Toruń zinciri (1793) Chełmno için yanlış: 1772	zpe.gov.pl okundu; Elbing günü 1772-08-05 + borç (kaynak Chełmno adını anmaz)	
+274	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1807-07-09	1815-06-09	varsova-dukaligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+275	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1815-06-09	1871-01-18	prusya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+276	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1871-01-18	1920-01-18	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+277	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1920-01-18	1939-10-06	polonya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+278	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1939-10-06	1945-02-01	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+279	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1945-02-01	1989-12-31	polonya-halk	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+280	yerlesimler_once1281_yt_avrupa.js	Kulm (Chełmno)	s	1989-12-31	2000-12-31	polonya-iii-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+281	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1138-01-01	1281-01-01	buyuk-polonya-dukaligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+282	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1314-01-01	1569-07-01	polonya-erken	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+283	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1569-07-01	1793-01-23	lehistan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+284	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1793-01-23	1807-07-09	prusya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+285	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1807-07-09	1815-06-09	varsova-dukaligi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+286	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1815-06-09	1871-01-18	prusya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+287	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1871-01-18	1918-12-27	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+288	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1918-12-27	1939-10-06	polonya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+289	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1939-10-06	1945-02-23	almanya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+290	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1945-02-23	1989-12-31	polonya-halk	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+291	yerlesimler_once1281_yt_avrupa.js	Gnezno (Gniezno)	s	1989-12-31	2000-12-31	polonya-iii-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+292	yerlesimler_once1281_yt_avrupa.js	Vienne	s	1792-09-22	1940-07-10	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+293	yerlesimler_once1281_yt_avrupa.js	Vienne	s	1940-07-10	1944-08-20	vichy-fransasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+294	yerlesimler_once1281_yt_avrupa.js	Vienne	s	1944-08-20	2000-12-31	fransa-cumhuriyet	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+295	yerlesimler_once1281_yt_dogu3.js	Linzi	s	1368-09-14	1644-06-06	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+296	yerlesimler_once1281_yt_dogu3.js	Linzi	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+297	yerlesimler_once1281_yt_dogu3.js	Linzi	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+298	yerlesimler_once1281_yt_dogu3.js	Xinzheng	s	1368-04-01	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+299	yerlesimler_once1281_yt_dogu3.js	Xinzheng	s	1644-04-25	1645-01-18	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+300	yerlesimler_once1281_yt_dogu3.js	Xinzheng	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+301	yerlesimler_once1281_yt_dogu3.js	Xinzheng	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+302	yerlesimler_once1281_yt_dogu3.js	Pingyang (Linfen)	s	1368-09-14	1644-03-16	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+303	yerlesimler_once1281_yt_dogu3.js	Pingyang (Linfen)	s	1644-03-16	1644-10-01	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+304	yerlesimler_once1281_yt_dogu3.js	Pingyang (Linfen)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+305	yerlesimler_once1281_yt_dogu3.js	Pingyang (Linfen)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+306	yerlesimler_once1281_yt_dogu_gd_asya.js	Jolbon (Huanren)	s	1912-02-12	1932-03-09	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+307	yerlesimler_once1281_yt_dogu_gd_asya.js	Jolbon (Huanren)	s	1932-03-09	1945-08-17	mancukuo	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+308	yerlesimler_once1281_yt_dogu_gd_asya.js	Jolbon (Huanren)	s	1945-08-17	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+309	yerlesimler_once1281_yt_dogu_gd_asya.js	Jolbon (Huanren)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+310	yerlesimler_once1281_yt_dogu_gd_asya.js	Handan	s	1368-09-14	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+311	yerlesimler_once1281_yt_dogu_gd_asya.js	Handan	s	1644-04-25	1644-06-06	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+312	yerlesimler_once1281_yt_dogu_gd_asya.js	Handan	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+313	yerlesimler_once1281_yt_dogu_gd_asya.js	Handan	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+314	yerlesimler_once1281_yt_dogu_gd_asya.js	Leidu (Nianbo)	s	1368-04-01	1636-01-01	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+315	yerlesimler_once1281_yt_dogu_gd_asya.js	Leidu (Nianbo)	s	1636-01-01	1724-01-01	hosut	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+316	yerlesimler_once1281_yt_dogu_gd_asya.js	Leidu (Nianbo)	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+317	yerlesimler_once1281_yt_dogu_gd_asya.js	Leidu (Nianbo)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+318	yerlesimler_once1281_yt_dogu_gd_asya.js	Daming	s	1368-09-14	1644-04-25	ming-hanedani	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+319	yerlesimler_once1281_yt_dogu_gd_asya.js	Daming	s	1644-04-25	1644-06-06	dashun	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+320	yerlesimler_once1281_yt_dogu_gd_asya.js	Daming	s	1912-02-12	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+321	yerlesimler_once1281_yt_dogu_gd_asya.js	Daming	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+322	yerlesimler_once1281_yt_iran_orta_asya.js	Tirmiz	s	1370-04-09	1500-01-01	timurlu	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+323	yerlesimler_once1281_yt_iran_orta_asya.js	Tirmiz	s	1500-01-01	1920-09-02	buhara	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+324	yerlesimler_once1281_yt_iran_orta_asya.js	Tirmiz	s	1920-09-02	1920-10-08	sovyet-rusya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+325	yerlesimler_once1281_yt_iran_orta_asya.js	Tirmiz	s	1920-10-08	1924-10-27	buhara-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+326	yerlesimler_once1281_yt_iran_orta_asya.js	Tirmiz	s	1924-10-27	1991-08-31	sovyet-rusya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+327	yerlesimler_once1281_yt_iran_orta_asya.js	Tirmiz	s	1991-08-31	2000-12-31	ozbekistan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+328	yerlesimler_once1281_yt_iran_orta_asya.js	Bagram	s	1526-04-21	1738-06-01	babur-imparatorlugu	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+329	yerlesimler_once1281_yt_iran_orta_asya.js	Bagram	s	1738-06-01	1747-06-20	afsar	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+330	yerlesimler_once1281_yt_ortadogu.js	Krak des Chevaliers	s	1281-01-01	1516-09-21	memluk	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+331	yerlesimler_once1281_yt_ortadogu.js	Krak des Chevaliers	s	1923-07-24	1946-04-17	suriye-lubnan-mandasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+332	yerlesimler_once1281_yt_ortadogu.js	Krak des Chevaliers	s	1946-04-17	1958-02-22	suriye-cumhuriyeti-1946	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+333	yerlesimler_once1281_yt_ortadogu.js	Krak des Chevaliers	s	1958-02-22	1961-09-28	birlesik-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+334	yerlesimler_once1281_yt_ortadogu.js	Krak des Chevaliers	s	1961-09-28	2000-12-31	suriye-arap-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+335	yerlesimler_once1281_yt_ortadogu.js	Krak des Chevaliers	v	1832-07-08	1841-02-25	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+336	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1885-02-05	1936-06-01	italya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+337	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1936-06-01	1941-04-01	italyan-dogu-afrikasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+338	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1941-04-01	1952-09-15	eritre-ingiliz-askeri-idaresi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+339	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1952-09-15	1962-11-14	eritre-federasyon	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+340	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1962-11-14	1974-09-12	habesistan	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+341	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1974-09-12	1991-05-29	etiyopya-derg	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+342	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1991-05-29	1993-04-27	etiyopya-gecis-hukumeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+343	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	s	1993-04-27	2000-12-31	eritre	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+344	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	d	1557-04-02	1865-01-01	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+345	yerlesimler_once1281_yt_yer3.js	Dehlek-i Kebîr	v	1865-01-01	1885-02-05	osmanli	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+346	yerlesimler_postit_363.js	Kapsama 345 · Yukarı Mazaruni	s	1966-05-26	2000-12-31	guyana	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+347	yerlesimler_postit_363.js	Kapsama 345 · Yukarı Essequibo	s	1966-05-26	2000-12-31	guyana	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+348	yerlesimler_postit_363.js	Kapsama 339 · Tete batısı	s	1974-09-20	1975-06-25	mozambik-gecis-hukumeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+349	yerlesimler_postit_363.js	Kapsama 339 · Tete batısı	s	1975-06-25	2000-12-31	mozambik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+350	yerlesimler_postit_363.js	Kapsama 339 · Tete güneyi	s	1974-09-20	1975-06-25	mozambik-gecis-hukumeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+351	yerlesimler_postit_363.js	Kapsama 339 · Tete güneyi	s	1975-06-25	2000-12-31	mozambik	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+352	yerlesimler_postit_363.js	Kangding (Dartsedo)	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+353	yerlesimler_postit_363.js	Kapsama 357 · Litang çevresi	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+354	yerlesimler_postit_363.js	Kapsama 357 · Daocheng çevresi	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+355	yerlesimler_postit_363.js	Kapsama 357 · Danba çevresi	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+356	yerlesimler_postit_363.js	Kapsama 357 · Xinlong çevresi	s	1949-10-01	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+357	yerlesimler_postit_363.js	Kapsama 357 · Markam çevresi	s	1951-05-23	2000-12-31	cin-halk-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+358	yerlesimler_postit_404.js	Tonghua	s	1912-02-12	1932-03-09	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+359	yerlesimler_postit_404.js	Tonghua	s	1932-03-09	1945-08-17	mancukuo	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+360	yerlesimler_postit_404.js	Tonghua	s	1945-08-17	1949-10-01	cin-cumhuriyeti	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+361	yerlesimler_postit_417.js	Mount Darwin	s	1953-08-01	1963-12-31	rodezya-nyasaland-federasyonu	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+362	yerlesimler_postit_417.js	Mount Darwin	s	1963-12-31	1965-11-11	ingiliz-guney-rodezya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+363	yerlesimler_postit_417.js	Mount Darwin	s	1965-11-11	1979-06-01	rodezya-udi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+364	yerlesimler_postit_417.js	Mount Darwin	s	1979-06-01	1979-12-12	zimbabve-rodezya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+365	yerlesimler_postit_417.js	Mount Darwin	s	1979-12-12	1980-04-18	ingiltere	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+366	yerlesimler_postit_417.js	Mutoko	s	1953-08-01	1963-12-31	rodezya-nyasaland-federasyonu	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+367	yerlesimler_postit_417.js	Mutoko	s	1963-12-31	1965-11-11	ingiliz-guney-rodezya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+368	yerlesimler_postit_417.js	Mutoko	s	1965-11-11	1979-06-01	rodezya-udi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+369	yerlesimler_postit_417.js	Mutoko	s	1979-06-01	1979-12-12	zimbabve-rodezya	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+370	yerlesimler_postit_417.js	Mutoko	s	1979-12-12	1980-04-18	ingiltere	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+371	yerlesimler_postit_661.js	Altkirch	s	1940-07-10	1944-08-20	vichy-fransasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+372	yerlesimler_postit_661.js	Ensisheim	s	1940-07-10	1944-08-20	vichy-fransasi	UYGUN	merkez/komşu devralma beyanı yazılı; merkez zinciri betikle karşılaştırıldı	-	
+373	yerlesimler_sahne1108.js	Kosova Ovası (Kosovo Polje)	s	1281-01-01	1392-11-01	sirbistan-nemanjic	UYGUN	merkez devralması ve "kaynak okunmadı" beyanı doğru	-	
+374	yerlesimler_sahne1108.js	Takova (Takovo)	s	1281-01-01	1390-01-01	sirbistan-nemanjic	UYGUN	merkez devralması ve "kaynak okunmadı" beyanı doğru	-	

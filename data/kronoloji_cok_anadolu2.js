@@ -26,13 +26,6 @@
 
 window.KRONOLOJI_COK_ANADOLU2 = [
 
-{ kimlik:"m-007872","toprak":true,  t:"1300-01-01", devlet:"germiyan", devletler:["germiyan"],
-  b:"Germiyanoğulları Yâkub Bey idaresinde bağımsızlaştı", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi"],
-  yer_id:"Kütahya", gun:"'1300 yıllarında' (TDV germiyanogullari) — gün ve kesin yıl yok",
-  d:"Kütahya merkezli Germiyan Türkmenleri, Selçuklu hâkimiyetini tanıdıkları uzun bir uç beyliği döneminden sonra Yâkub Bey zamanında bağımsız bir beylik hâline geldi. Yâkub Bey devri (1300-1340) beyliğin en güçlü dönemidir; kaynaklar hâkim olduğu toprakları 'Yâkub-ili' diye anar.",
-  ic_not_d:"Harita aynı gün Alaşehir, Emet, Simav, Sivrihisar, Tavşanlı, Uşak ve Kütahya'yı selcuklu→germiyan çeviriyor (yıl temsilî). Künye germiyan f:1300-01-01 aynı yıl hassasiyetini taşıyor.",
-  kaynak:"TDV germiyanogullari ('Beyliğin ilk müstakil idarecisi olan Yâkub Bey devri (1300-1340) Germiyanoğulları'nın en güçlü dönemini oluşturur'; '1300 yıllarında bağımsızlığını kazandığı anlaşılan Yâkub Bey')" },
 
 { kimlik:"m-008276","toprak":true,  t:"1338-01-01", devlet:"dulkadir", devletler:["dulkadir","eretna"],
   b:"Dulkadiroğulları Karaca Bey Darende'yi Eretna Beyliği'nden aldı", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
@@ -58,13 +51,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"TDV genişlemenin hangi kaleleri kapsadığını saymıyor; harita aynı gün Gölköy, Mesudiye ve Reşadiye'yi trabzon-rum→haciemir çeviriyor — tek tek yerleşim ÖLÇÜLEMEDİ.",
   kaynak:"TDV ordu--sehir ('Ordu çevresinde Bayram Bey idaresinde bir Türkmen beyliği kuruldu, oğlu Hacı Emîr 1350 yıllarında beyliği genişletti'; '1270-1380 sürecinde … özellikle Hacı Emîroğulları'nın mücadeleleri neticesinde Türkler tarafından fethedildi'; 'Hacıemîroğulları Beyliği 1427'de Osmanlılar tarafından ilhak edildi')" },
 
-{ kimlik:"m-009031","toprak":true,  t:"1398-06-01", devlet:"haciemir", devletler:["haciemir","osmanli"],
-  b:"Hacıemîroğulları (Ordu emîri Süleyman) Yıldırım Bayezid'e tâbi oldu — Ordu, Ünye ve çevre kaleleri Osmanlı tâbiliğine girdi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Ordu (Bayramlı)", ic_not_ham_gun:"'800 (1398) baharında' (TDV ordu--sehir) — gün yok; 06-01 ay kodudur [yalnız yıl/mevsim teyitli; gün teyitsiz]", gun:"800 (1398) baharı (günü bilinmiyor)",
-  d:"I. Bayezid 1398 baharında büyük bir orduyla Canik bölgesine girince, diğer bazı emîrlerle birlikte Ordu yöresi emîri Süleyman da ona tâbi oldu. Beylik toprağını korudu ama Osmanlı'ya bağlı vassal oldu (haritada Ordu, Ünye, Mesudiye, Gölköy ve Reşadiye bu dönemde 'Osmanlı tâbiî'); 1402 Ankara Savaşı'na kadar sürdü, beylik 1427'de ilhak edilecekti.",
-  ic_not_d:"TDV Ordu emîri Süleyman'ın tâbiliğini söylüyor; Mesudiye, Gölköy, Reşadiye'yi bu olayda adıyla saymıyor — atlas bunları beyliğin kaleleri olarak aynı tâbilik penceresine koyuyor (yerleşim kayıtları TDV ordu--sehir kale adlarına dayanıyor). Mevsim 'bahar' → 06-01 seçildi; Samsun maddesi 1398-07-01.",
-  kaynak:"TDV ordu--sehir ('I. Bayezid 800 (1398) baharında büyük bir orduyla Canik bölgesine girince … Ordu yöresi emîri Süleyman da ona tâbi oldu'; 'Hacıemîroğulları Beyliği 1427'de Osmanlılar tarafından ilhak edildi')" },
+{"kimlik":"m-009031","toprak":true,"t":"1398-06-01","devlet":"haciemir","devletler":["haciemir","osmanli"],"b":"Hacıemîroğulları (Ordu emîri Süleyman) Yıldırım Bayezid'e tâbi oldu — Ordu, Ünye ve çevre kaleleri Osmanlı tâbiliğine girdi","tur":"toprak-kazanc","onem":4,"dunya":1,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"yer_id":"Ordu (Bayramlı)","ic_not_ham_gun":"'800 (1398) baharında' (TDV ordu--sehir) — gün yok; 06-01 ay kodudur [yalnız yıl/mevsim teyitli; gün teyitsiz]","gun":"800 (1398) baharı (günü bilinmiyor)","d":"I. Bayezid 1398 baharında büyük bir orduyla Canik bölgesine girince, diğer bazı emîrlerle birlikte Ordu yöresi emîri Süleyman da ona tâbi oldu. Beylik toprağını korudu ama Osmanlı'ya bağlı vassal oldu (haritada Ordu, Ünye, Mesudiye, Gölköy ve Reşadiye bu dönemde 'Osmanlı tâbiî'); 1402 Ankara Savaşı'na kadar sürdü, beylik 1427'de ilhak edilecekti.","ic_not_d":"TDV ordu--sehir yörenin kalelerini sayarken İskefsir (Reşadiye), Milas (Mesudiye) ve Habsamana’yı (Gölköy) adıyla anar; tâbilik cümlesi emîr Süleyman’ındır, kaleler onun toprağı sayıldı. Mevsim «bahar»; 1 Haziran gün değil, sıra işaretidir. · GUN-BEYAN-3112","kaynak":"TDV ordu--sehir ('I. Bayezid 800 (1398) baharında büyük bir orduyla Canik bölgesine girince … Ordu yöresi emîri Süleyman da ona tâbi oldu'; 'Hacıemîroğulları Beyliği 1427'de Osmanlılar tarafından ilhak edildi')","kesinlik":"yil"},
 
 { kimlik:"m-008927","toprak":true,  t:"1391-01-01", devlet:"hamid", devletler:["hamid"],
   b:"Hamîdoğulları Beyliği sona erdi — Eğirdir, Isparta, Burdur ve Uluborlu Osmanlı'ya geçti", tur:"son", onem:5, dunya:1, kapsam:"dis",

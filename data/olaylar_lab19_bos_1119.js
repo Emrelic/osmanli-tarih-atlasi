@@ -42,24 +42,6 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV iç çelişkisi BEYANLI: «Dir‘iye» maddesi 1726; «Riyad» maddesi «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti» der. Dir'iye maddesi yerin kendi maddesi olduğundan 1726 esas alındı; 1724-1727 aralığı açıktır. Gün yok.",
   kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1726’da … Muhammed b. Suûd, Dir‘iye ve çevresinde bağımsız bir emîr olarak hükmetmeye başladı.» ‖ TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti.» · dil: Türkçe · hassasiyet: YIL" },
 
-{ taraflar: ["suud-birinci"], kimlik:"m-013590","toprak":false,  t:"1744-01-01",
-  kesinlik:"yil",
-  k:"siyaset",
-  tur:"siyaset",
-  onem:3,
-  dunya:1,
-  bolge_onem:2,
-  puan_s:"v2",
-  kapsam:"dis",
-  etiket:["konu-siyasi"],
-  yer_id:"Dir'iye (Necid)",
-  b:"Muhammed b. Abdülvehhâb Uyeyne'den çıkarılıp Dir'iye'de Muhammed b. Suûd'un yanına geldi: Vehhâbî-Suûdî ittifakının zemini",
-  ic_not_ham_gun:"1744 [yalnız yıl teyitli; gün teyitsiz]", gun:"1744 (yalnız yıl biliniyor)",
-  yer:"Dir'iye (Necid)",
-  kisiler:"Muhammed b. Suûd, Muhammed b. Abdülvehhâb",
-  d:"1744'te Uyeyne'de Temîmîler'in reisi Osman b. Ahmed Âl-i Muammer'in himayesindeki Muhammed b. Abdülvehhâb şehirden çıkarılınca Dir'iye'ye Muhammed b. Suûd'un yanına geldi; ikisi dinî-siyasî bir güç oluşturdu.",
-  ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV içinde yıl farkı BEYANLI: «Dir‘iye» maddesi 1744; «Muhammed b. Suûd» maddesinin alt başlığı Suûdî hânedanının kurucusu için «(1745-1765)» yazar. 1744 yerin kendi maddesinden alındı; gün yok.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1744’te Uyeyne’de … Şeyh Muhammed b. Abdülvehhâb şehirden çıkarılması üzerine Dir‘iye’ye Muhammed b. Suûd’un yanına geldi.» · dil: Türkçe · hassasiyet: YIL" },
 
 { taraflar: ["suud-birinci"], kimlik:"m-013774","toprak":false,  t:"1765-09-16",
   kesinlik:"gun",
@@ -135,7 +117,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): BEYANLI YAKLAŞIKLIK: kaynak kesin yıl vermez, «tahmin edilmektedir» der; 1470 bir tahmin merkezidir. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Şehrin tekrar bir yerleşim merkezi olarak ortaya çıkmasının 1470 yıllarına rastladığı tahmin edilmektedir.» · dil: Türkçe · hassasiyet: YIL (tahmin)" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011194","toprak":true,  t:"1551-01-01",
+{ taraflar: ["osmanli"], kimlik:"m-011194","toprak":true,  t:"1551-08-15",
   kesinlik:"yil",
   k:"fetih",
   tur:"fetih",
@@ -150,7 +132,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_ham_gun:"1551 [yalnız yıl teyitli; gün teyitsiz]", gun:"1551 (yalnız yıl biliniyor)",
   yer:"Bingazi, Berka",
   d:"1551 Trablusgarp seferi sırasında Berka bölgesi Osmanlı hâkimiyetine girdi.",
-  ic_not_d:"LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
+  ic_not_d:"MAC-3012 (30.12.2026): t 1551-01-01 → 1551-08-15 [yalnız yıl teyitli; gün teyitsiz]. Madde sınıra bağlıdır (Bingazi, Derne, Merc 1551-08-15); gün komşudan: Trablus un fethi, TDV trablusgarp «12 Şâban 958/15 Ağustos 1551». ÇELİŞKİ: TDV berka, bölgenin Mısır ın Osmanlılar tarafından fethinden sonra o idareye bağlandığını yazar (CELISKI-DEFTERI) · LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578).» · dil: Türkçe · hassasiyet: YIL" },
 
 { taraflar: ["osmanli"], kimlik:"m-011641","toprak":true,  t:"1578-01-01",
@@ -170,5 +152,5 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   d:"Berka'nın 1551'de Osmanlı hâkimiyetine girmesinden sonra Bingazi 1578'de kesin olarak Osmanlı yönetimine katıldı; sonra Trablusgarp eyaletinin bir sancağı olarak XVII. yüzyılda dayıların, XVIII. yüzyılda Karamanlı ailesinin idaresinde kaldı.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Gün yok; atlas yerleşim kaydındaki Bingazi Osmanlı günü (1551-08-15) bu maddeyle çelişir: UMIT yerleşim tarafı bu TDV «kesin katılım 1578» yılıyla karşılaştırmalıdır (yerleşim kaydında seçim yorumu mevcut). Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578). Bu tarihten itibaren … XVII. yüzyılda dayıların, XVIII. yüzyılda da Karamanlı ailesinin idaresinde kaldı.» · dil: Türkçe · hassasiyet: YIL" },
-
+  { "kimlik":"m-991004","taraflar": ["suud-birinci"], "toprak": true, "t": "1773-01-01", "kesinlik": "yil", "k": "diger", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "bolge_onem": 2, "puan_s": "v2", "kapsam": "dis", "etiket": ["konu-siyasi", "toprak-kazanc"], "yer_id": "Riyad", "yer": "Riyad (Necid)", "b": "Riyad Suûdîler'in eline geçti", "gun": "1773 (yalnız yıl biliniyor)", "kisiler": "Dehhâm b. Devvâs", "d": "Riyad emîri Dehhâm b. Devvâs ile Dir‘iye'deki Suûdîler arasında 1746'dan beri süren mücadele sona erdi ve Riyad Suûdî devletine katıldı.", "kaynak": "TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 okuması, bkz. 1746 maddesi): «…1746-1773 yılları arasında otuz beş defa karşı karşıya geldikleri mücadelenin sonunda Riyad Suûdîler’in eline geçti.» · hassasiyet: YIL"},
 ];

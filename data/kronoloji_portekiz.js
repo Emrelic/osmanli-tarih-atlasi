@@ -88,10 +88,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"João'nun (I. João) komutasındaki Portekiz ordusu, İngiliz okçularının da desteğiyle, sayıca çok daha kalabalık bir Kastilya ordusunu Aljubarrota'da ağır bir yenilgiye uğrattı. Zafer Aviz hanedanının tahtını kesinleştirdi ve Portekiz'in iki asır sürecek bağımsızlığını güvenceye aldı; İngiltere ile ittifak (1386 Windsor Antlaşması) bu zaferin doğrudan mirasıdır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama: Britannica 'Battle of Aljubarrota' (14 Ağustos 1385)" },
 
-{ kimlik:"m-009303","toprak":true,  t:"1415-08-21", b:"Ceuta'nın fethi — sömürge çağının açılışı", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Sebte (Ceuta)",
-  etiket:["askeri","toprak-kazanc","din","konu-askeri","konu-din"],
-  d:"I. João komutasındaki bir Portekiz donanması, Cebelitarık Boğazı'nın Afrika yakasındaki Ceuta'yı Merînî hâkimiyetinden aldı. Bu, bir Avrupa devletinin Afrika kıtasında kurduğu ilk kalıcı üstü ve Portekiz'in yüzyıllar sürecek denizaşırı genişlemesinin başlangıç noktasıdır; seferde genç şehzade Henrique de yer aldı.",
-  kaynak:"TDV `portekiz`: 1415: Ceuta fethi sömürge dönemini açtı" },
+/* m-009303 -> kronoloji_sinir_iberya3012.js (30.12.2026) */
 
 // ══════════════════════════════════════════════════════════════════
 // II. KEŞİFLER ÇAĞI — AFRİKA KIYISI VE OKYANUS YOLU (1419-1497)
@@ -119,8 +116,8 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-009965","toprak":true,  t:"1471-08-28", gun:"28 Ağustos 1471 (TDV); 24 Ağustos Arzila'nın alınışıdır", b:"Tanca'nın fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tanca",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"I. Afonso döneminde Portekiz, Cebelitarık Boğazı'nın kilit limanı Tanca'yı ele geçirdi; Ceuta ile birlikte boğazın Afrika yakasında iki kalıcı üs kuruldu. Fas kıyısındaki bu ağ, sonraki yüzyılda Sa'dî hanedanına karşı sürdürülecek uzun mücadelenin zeminini oluşturdu.",
-  kaynak:"TDV `tanca`: Portekizliler \"Tanca'yı 28 Ağustos 1471'de işgal ettiler\"" },
+  d:"V. Afonso döneminde Portekiz, Cebelitarık Boğazı'nın kilit limanı Tanca'yı ele geçirdi; Ceuta ile birlikte boğazın Afrika yakasında iki kalıcı üs kuruldu. Fas kıyısındaki bu ağ, sonraki yüzyılda Sa'dî hanedanına karşı sürdürülecek uzun mücadelenin zeminini oluşturdu.",
+  kaynak:"TDV `tanca`: Portekizliler \"Tanca'yı 28 Ağustos 1471'de işgal ettiler\" · TDV «Portekiz»: «'Afrikalı' lakaplı V. Alfons zamanında (1438-1481) Tanger (Tanca) zaptedildi (1471)» · H. Morse Stephens, Portugal (1891): 1471, üçüncü sefer", ic_not:"30.12.2026: metindeki «I. Afonso» V. Afonso olarak düzeltildi. Dias (Estratégica 5) Tanca için Eylül 1471 der; TDV günü kaldı (silinen m-038629 kaydından)." },
 
 { kimlik:"m-010121","toprak":true,  t:"1482-01-19", b:"São Jorge da Mina (Elmina) kalesi inşa edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Elmina (São Jorge da Mina)",
   etiket:["ekonomi","toprak-kazanc","konu-askeri","konu-ekonomi","konu-imar"],
@@ -206,11 +203,11 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Afonso de Albuquerque, Bicapur Sultanlığı'ndan Goa'yı ele geçirdi; şehir kısa sürede Portekiz'in Asya'daki bütün topraklarının (Estado da Índia) başkenti ve dört buçuk asır sürecek bir sömürge merkezi oldu. Goa'nın limanı ve tersanesi, Hint Okyanusu filolarının ana üssüne dönüştü.",
   kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"" },
 
-{ kimlik:"m-010514","toprak":true,  t:"1511-08-10", b:"Malaka'nın fethi — baharat yolunun boğazı ele geçirildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Malaka",
+{ kimlik:"m-010514","toprak":true,  t:"1511-08-24", b:"Malaka'nın fethi — baharat yolunun boğazı ele geçirildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Malaka",
   etiket:["askeri","toprak-kazanc","ticaret","konu-askeri","konu-ekonomi"],
   d:"Albuquerque, Malaka Boğazı'nı denetleyen zengin liman şehri Malaka'yı Malaka Sultanlığı'ndan aldı. Boğaz, Hint Okyanusu ile Güneydoğu Asya baharat adaları arasındaki tek deniz geçidiydi; onun ele geçirilmesi Portekiz'e baharat ticaretinin kaynağına doğrudan erişim sağladı.",
   kaynak:"TDV `portekiz`: \"1511: Malezya zaptedildi\" (Malaka Sultanlığı kastediliyor)",
-  ic_not:"UMIT-1115 maritim: gün 10 Ağustos 1511 — ÇİFT TEYİT: TDV malaka («10 Ağustos 1511 tarihinde Alfonso de Albuquerque tarafından ele geçirildi») ve TDV malezya (aynı gün) + Coedès, The Indianized States of Southeast Asia (1968, archive.org tam metin): «he seized it on August 10, 1511». Vikipedi'nin 15 Ağustos'u dayanak sayılmadı; Ricklefs (3. bs.) gün vermez ('Temmuz ve Ağustos başı çatışmalar')." },
+  ic_not:"UMIT-1115 maritim: gün 10 Ağustos 1511 — ÇİFT TEYİT: TDV malaka («10 Ağustos 1511 tarihinde Alfonso de Albuquerque tarafından ele geçirildi») ve TDV malezya (aynı gün) + Coedès, The Indianized States of Southeast Asia (1968, archive.org tam metin): «he seized it on August 10, 1511». Vikipedi'nin 15 Ağustos'u dayanak sayılmadı; Ricklefs (3. bs.) gün vermez ('Temmuz ve Ağustos başı çatışmalar'). · HAKEM Ç-K6-T2M-1 (16.12) uygulandı 30.12.2026: şehrin düşüşü 24 Ağustos 1511 (Cajani, Didactica Historica 7, 2021; Tew Yen Hong vd., J. of Al-Tamaddun 20/1, 2025). TDV «Malaka» 10 Ağustos verir (ikinci ve kesin saldırı)." },
 
 { kimlik:"m-010520","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","konu-islahat","konu-hukuk"],
@@ -371,10 +368,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Marquês de Marialva komutasındaki Portekiz-İngiliz birleşik ordusu, Vila Viçosa yakınında İspanyol ordusunu ağır bir yenilgiye uğrattı; bu, Restorasyon Savaşı'nın en büyük ve son büyük muharebesiydi. Zafer, İspanya'nın Portekiz'i yeniden ilhak etme umudunu fiilen bitirdi ve üç yıl sonraki Lizbon Antlaşması'nın yolunu açtı.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Battle of Montes Claros, 17 Haziran 1665)" },
 
-{ kimlik:"m-012704","toprak":false,  t:"1668-02-13", b:"Lizbon Antlaşması — İspanya bağımsızlığı resmen tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"İngiltere'nin arabuluculuğuyla imzalanan Lizbon Antlaşması ile İspanya, yirmi sekiz yıllık savaşın ardından Bragança hanedanının egemenliğini ve Portekiz'in bağımsızlığını resmen tanıdı; Ceuta hariç bütün sömürgeler Portekiz'e bırakıldı. Bu antlaşma, Portekiz'in modern çağa kadar sürecek bağımsız devlet statüsünü hukuken kesinleştirdi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Treaty of Lisbon, 13 Şubat 1668) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): İspanya’ya kabul ettirme İngiltere yardımıyla sağlandı (1668)" },
 
 { kimlik:"m-012987","toprak":false,  t:"1693-01-01", b:"Minas Gerais'te altın bulundu — Brezilya altın çağı başladı", tur:"ekonomi", onem:5, dunya:3, kapsam:"dis", yer_id:"", odak_yer:"Ouro Preto",
   etiket:["ekonomi","konu-ekonomi"],

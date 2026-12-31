@@ -78,19 +78,13 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"...fixed his headquarters at Angostura on the Orinoco. At the opening of the congress which assembled in that city on the 15th February 1819 he submitted an elaborate exposition of his views on government, and concluded by surrendering his authority into the hands of congress.\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. 'Yeniden başkomutan seçildi' ifadesi EB'nin 'Being, however...' devam cümlesinden çıkarım (cümlenin kalanı okunmadı), d:'de ana olgu değil. Atlasın 1819-12-17 maddesiyle birlikte okunur." },
 
-{ taraflar: ["gran-kolombiya", "ispanya"], kimlik:"m-038989","toprak":false,  t:"1820-11-25", b:"Trujillo ateşkesi: Bolívar ve Morillo altı aylık mütareke yaptı", tur:"antlasma", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["gran-kolombiya", "ispanya"], kimlik:"m-038989", odak_yer:["Mérida (Venezuela)"],"toprak":false,  t:"1820-11-25", b:"Trujillo ateşkesi: Bolívar ve Morillo altı aylık mütareke yaptı", tur:"antlasma", onem:3, dunya:1, kapsam:"ic",
   etiket:["bagimsizlik","bolivar","ateskes"],
   yer_id:"",
   d:"İspanya'da 1820 liberal darbesi sonrası Bolívar'ın hamlesiyle 25 Kasım 1820'de Trujillo'da altı aylık bir mütareke imzalandı. Bolívar, İspanyolların uzlaşmaya yanaşabileceğini umuyordu; ateşkes bu yüzden bir Bolívar kazanımıdır ve Carabobo'ya (24 Haziran 1821) giden yolu hazırladı.",
   kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"...on the 25th of November 1820 concluded at Truxillo an armistice of six months, probably in the hope that the Spaniards would come to terms...\"",
   ic_not:"Tek kaynak (EB1911), gün ve süre cümlede okundu; 'Morillo'nun karşı taraf olduğu' EB cümlesinde adıyla bu pasajda okunmadı, bu yüzden başlıktaki 'Morillo' yargısı Trujillo mütarekesinin bilinen tarafıdır (bağımsız teyit okunmadı). Trujillo yerleşimi Venezuela'dakiyle atlasta tanımlı olmadığından yer_id boş." },
 
-{ taraflar: ["gran-kolombiya", "ispanya"], kimlik:"m-038992","toprak":true,  t:"1821-06-29", b:"Bolívar Carabobo zaferinin ardından Caracas'a girdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
-  etiket:["bagimsizlik","bolivar","venezuela"],
-  yer_id:"Caracas (Santiago de León de Caracas)",
-  d:"24 Haziran 1821'deki Carabobo Muharebesi'nin ardından Bolívar 29 Haziran 1821'de Caracas'a girdi; yıl sonuna kadar yalnız Puerto Cabello dışında İspanyollar Venezuela eyaletinin her yerinden sürüldü. Carabobo savaşı bu bölgede savaşı fiilen bitirmiş sayılır.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"The battle of Carabobo may be considered as having put an end to the war in Venezuela. On the 29th of June 1821 Bolivar entered Caracas, and by the close of the year the Spaniards were driven from every part of the province except Puerto Cabello.\"",
-  ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Carabobo gününü (24 Haziran 1821) atlas zaten taşır; bu madde onun gün-hassas devamıdır." },
 
 { "taraflar": ["peru-cumhuriyeti"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: peru-cumhuriyeti (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038998","toprak":false,  t:"1822-09-20", b:"San Martín Peru'daki Koruyucu yetkilerinden çekildi, ilk Peru Kongresi egemen güç oldu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["bagimsizlik","san-martin","peru"],
@@ -137,7 +131,7 @@ window.KRONOLOJI_AMERIKA_A = [
 { taraflar: ["ispanya", "venezuela-cumhuriyeti"], kimlik:"m-039029","toprak":true,  t:"1845-03-30", b:"Madrid Antlaşması: İspanya Venezuela'nın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:1, kapsam:"dis",
   etiket:["venezuela","antlasma","tanima"],
   yer_id:"Madrid",
-  d:"On yıldan uzun süren bağımsızlık savaşının (1810-1821) bitiminden çok sonra, 30 Mart 1845'te Madrid Antlaşması'yla İspanya Venezuela Cumhuriyeti'nin bağımsızlığını resmen tanıdı. (İspanya Arjantin'i 1842'de tanıdı; EB.)",
+  d:"On yıldan uzun süren bağımsızlık savaşının (1810-1821) bitiminden çok sonra, 30 Mart 1845'te Madrid Antlaşması'yla İspanya Venezuela Cumhuriyeti'nin bağımsızlığını resmen tanıdı.",
   kaynak:"1911 Encyclopaedia Britannica, 'Venezuela': \"It was not till the 30th of March 1845 that the independence of the republic was recognized by Spain in the treaty of Madrid.\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Parantezdeki 'Arjantin 1842' EB 'Argentina' maddesinde 'formally acknowledge... until the year 1842' cümlesinden (yıl); d:'nin ana olgusu değildir." },
 
@@ -191,12 +185,16 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Mexico': \"...the Congress elected him emperor. He was crowned on the 21st of July 1822. Fresh conflicts broke out between him and the Congress, and Antonio Lopez de Santa Anna, captain-general of Vera Cruz, proclaimed a republic...\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Seçim günü bu cümlede yoktur (yalnız taç giyme günü okundu). 'Bir yıl dolmadan devrildi' hesabı EB'nin 1823 tarihlerinden (abdikasyon günü EB'de 19 Nisan 1823, standart 19 Mart 1823; bkz. dosya başı YAZILMAYAN) çıkarımdır, günsüz yılsal ifade. Atlasın 1821-09-27 künyesindeki 'kısa ömürlü I. Meksika İmparatorluğu (Iturbide)' ifadesinin gün-hassas karşılığı." },
 
-{ taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-039067","toprak":false,  t:"1861-10-31", b:"Londra Sözleşmesi: Britanya, Fransa ve İspanya Meksika'ya ortak müdahale kararı aldı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-039067", odak_yer:["Londra"],"toprak":false,  t:"1861-10-31", b:"Londra Sözleşmesi: Britanya, Fransa ve İspanya Meksika'ya ortak müdahale kararı aldı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
   etiket:["meksika","fransa","mudahale"],
   yer_id:"",
   d:"Meksika'nın dış borçlarını ödemeyi askıya almasının ve yabancılara karşı işlenen suçların gerekçesiyle Britanya, Fransa ve İspanya 31 Ekim 1861'de Londra'da ortak müdahale sözleşmesi imzaladı. Britanya ve İspanya Mart 1862'de çekildi; Fransa tek başına müdahaleyi sürdürüp II. Meksika İmparatorluğu'nu kurdu.",
   kaynak:"1911 Encyclopaedia Britannica, 'Mexico': \"A convention between Great Britain, France and Spain for joint interference in Mexico was signed in London on the 31st of October 1861... Great Britain and Spain withdrew their forces in March 1862. More troops were sent from France.\"",
-  ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Atlasın 1862-05-05 (Puebla) ve 1863/1864 (Maximilian) maddeleriyle sıralı; Londra yerleşim kaydı atlasta yer_id olarak okunmadı, boş." }
-
+  ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Atlasın 1862-05-05 (Puebla) ve 1863/1864 (Maximilian) maddeleriyle sıralı; Londra yerleşim kaydı atlasta yer_id olarak okunmadı, boş." },
+// Gezi Amerika 30.12.2026 (haritaya bakarak): Florida devri, Fort Ross, Vincennes, Haiti ve Dominik işgalleri
+{"kimlik": "m-942004", "toprak": true, "t": "1778-08-01", "devlet": "abd", "devletler": ["abd", "ingiltere"], "b": "Yüzbaşı Helm Vincennes'teki Fort Sackville'i Virginia adına aldı", "tur": "toprak-kazanc", "onem": 3, "dunya": 2, "kapsam": "dis", "yer_id": "Vincennes (Poste Vincennes)", "odak_yer": ["Vincennes (Poste Vincennes)"], "etiket": ["konu-siyasi"], "d": "Kaskaskia'nın alınmasından sonra Vincennes halkı Amerikalıları destekledi; Yüzbaşı Leonard Helm Ağustos 1778'de boş kaleyi Amerikalılar adına aldı.", "kaynak": "NPS, Fort Sackville (nps.gov/places/fort-sackville.htm): 'In August 1778, Captain Leonard Helm took several men to the abandoned fort and claimed it for the Americans.' Gün yok; ayın 1'i yazıldı.", "gun": "Ağustos 1778"},
+{"kimlik": "m-942005", "toprak": true, "t": "1915-07-28", "devlet": "haiti", "devletler": ["haiti", "abd"], "b": "ABD deniz piyadeleri Port-au-Prince'e çıktı — Haiti işgali başladı", "tur": "isgal", "onem": 3, "dunya": 2, "kapsam": "dis", "yer_id": "Port-au-Prince", "odak_yer": ["Port-au-Prince"], "etiket": ["konu-siyasi"], "d": "Cumhurbaşkanının öldürülmesinin ardından ilk Amerikan denizci ve deniz piyadeleri 28 Temmuz 1915'te Port-au-Prince'e çıktı; işgal 1934 Ağustos'una kadar sürdü.", "kaynak": "LoC Country Study Haiti (countrystudies.us/haiti/14.htm)."},
+{"kimlik": "m-942006", "toprak": true, "t": "1916-11-29", "devlet": "dominik-cumhuriyeti", "devletler": ["dominik-cumhuriyeti", "abd"], "b": "Dominik Cumhuriyeti'nde ABD askerî hükümeti ilan edildi", "tur": "isgal", "onem": 3, "dunya": 2, "kapsam": "dis", "yer_id": "Santiago de los Caballeros", "odak_yer": ["Santiago de los Caballeros"], "etiket": ["konu-siyasi"], "d": "29 Kasım 1916 tarihli bildiriyle ülke ABD askerî yönetimi altına alındı; egemenlik devri yoktur, gösterim işgaldir.", "kaynak": "FRUS 1916 belge 265 (history.state.gov/historicaldocuments/frus1916/d265)."},
+{"kimlik": "m-942007", "toprak": true, "t": "1924-09-18", "devlet": "dominik-cumhuriyeti", "devletler": ["dominik-cumhuriyeti", "abd"], "b": "ABD işgal kuvvetleri Dominik Cumhuriyeti'nden ayrıldı", "tur": "kurtulus", "onem": 3, "dunya": 2, "kapsam": "dis", "yer_id": "Santo Domingo", "odak_yer": ["Santo Domingo"], "etiket": ["konu-siyasi"], "d": "Boşaltma planı tamamlandı; 18 Eylül 1924 itibarıyla bütün işgal kuvvetleri ülkeden ayrılmıştı.", "kaynak": "FRUS 1924 c.I belge 595 (history.state.gov/historicaldocuments/frus1924v01/d595)."}
 ];
 // YAZILMADI / OKUNMADI özeti: bkz. dosya başı. Okunamayan URL yok (hepsi açıldı; Britannica.com ve Vikipedi hiç denenmedi).

@@ -118,7 +118,7 @@ window.OLAYLAR_EK13 = [
   kapsam:"dis", b:"Arzila'nın Portekiz tarafından alınışı — Fas kıyısında ikinci köprübaşı",
   gun:"24 Ağustos 1471", yer:"Arzila (Asîlâ) — Fas",
   kisiler:"V. Afonso (Portekiz kralı)",
-  d:"V. Afonso 30.000 kişilik bir kuvvet ve 400 parçalık donanmayla bizzat Fas kıyısına çıktı ve Vattâsî idaresindeki Arzila'yı 24 Ağustos 1471'de aldı. Şehrin düşmesi Tanca'nın direncini kırdı; Tanca dört gün sonra, 28 Ağustos'ta savaşsız teslim oldu. Portekiz böylece Sebte (1415) ve Kasrüssagīr'den (1458) sonra Fas'ın Atlas kıyısında üçüncü ve dördüncü mevziisini kurdu; kral bu seferden sonra unvanına \"Afrika'nın efendisi\" ibaresini ekletti.", duygu:["🎉"], yer_id:"Arzila (Asilah)", kaynak:"Les croisades marocaines, frontières d’outre-mer de la Reconquista, OpenEdition Books (IHEAL), bölüm 2 (books.openedition.org/iheal/2154) — «Arzila tomba le 24 août.»", ic_not_d:"DUNYA-1102 hücre 15-16 (KASA, 2 Kasım 2026): teyit tek kaynak (yıl bağlamı bölüm içeriğinden; Tanca 28 Ağustos: «pénétrèrent dans la ville sans défense le 28 août»). Gün 24 Ağustos 1471 doğrulandı (yalnız bu kaynakta). İkinci kaynak (Portekiz hakemli) açılamadı: run.unl.pt Anubis bot kontrolü verdi, aşılmaya çalışılmadı. 'İkinci köprübaşı' ifadesi (Ceuta 1415 sonrası) kaynakta okunmadı." },
+  d:"V. Afonso 30.000 kişilik bir kuvvet ve 400 parçalık donanmayla bizzat Fas kıyısına çıktı ve Vattâsî idaresindeki Arzila'yı 24 Ağustos 1471'de aldı. Şehrin düşmesi Tanca'nın direncini kırdı; Tanca dört gün sonra, 28 Ağustos'ta savaşsız teslim oldu. Portekiz böylece Sebte (1415) ve Kasrüssagīr'den (1458) sonra Fas'ın Atlas kıyısında üçüncü ve dördüncü mevziisini kurdu; kral bu seferden sonra unvanına \"Afrika'nın efendisi\" ibaresini ekletti. Bu, V. Afonso'nun üçüncü Fas seferiydi; Stephens'a göre aynı seferde Anafe de alındı.", duygu:["🎉"], yer_id:"Arzila (Asilah)", kaynak:"Les croisades marocaines, frontières d’outre-mer de la Reconquista, OpenEdition Books (IHEAL), bölüm 2 (books.openedition.org/iheal/2154) — «Arzila tomba le 24 août.» · H. Morse Stephens, Portugal (1891): «in the third, in 1471, he took Anafe, Tangier, and Arzila» · Paulo M. Dias, «O assalto anfíbio a Arzila (1471)», Estratégica 5: 24 Ağustos 1471 (silinen m-038629 kaydından)", ic_not_d:"DUNYA-1102 hücre 15-16 (KASA, 2 Kasım 2026): teyit tek kaynak (yıl bağlamı bölüm içeriğinden; Tanca 28 Ağustos: «pénétrèrent dans la ville sans défense le 28 août»). Gün 24 Ağustos 1471 doğrulandı (yalnız bu kaynakta). İkinci kaynak (Portekiz hakemli) açılamadı: run.unl.pt Anubis bot kontrolü verdi, aşılmaya çalışılmadı. 30.12.2026 (silinen m-038629'dan): seferler 1458, 1464 (Stephens; EB1911 1461 der) ve 1471; Dias Tanca'yı Eylül 1471'e koyar. 'İkinci köprübaşı' ifadesi (Ceuta 1415 sonrası) kaynakta okunmadı." },
 
 // ---------------------------------------------------------------------------
 // A-4 — Safi   ⚠️ BAŞLANGIÇ TARİHİNDE KAYNAKLAR AYRIŞIYOR
@@ -247,13 +247,13 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-13 — Portekiz'in Bahreyn'i alışı
 // ---------------------------------------------------------------------------
-{ kimlik:"m-010711","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:2, t:"1521-01-01", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-010711","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", bolge:2, t:"1521-07-27", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", onem:4, b:"Portekiz'in Bahreyn'i alışı — Cebrî hâkimiyetinin sonu",
-  gun:"1521", ic_not_gun:"(TDV: \\\"Portekizliler, 1521'de Bahreyn'i ele geçirdiler\\\"; ay ve gün yok)",
+  gun:"27 Temmuz 1521", ic_not_gun:"Hakemli karar: Castanheda ve Barros 27 Temmuz'u çıkarma günü verir (o gün cumartesidir, hesapla doğrulandı). TDV cebriler aynı günü Mukrin'in ölümüne koyar; Barros ölümü savaştan dört beş gün sonra anlatır.",
   yer:"Bahreyn (Evâl adaları)",
   kisiler:"António Correia, Mukrin b. Zâmil (Cebrî hükümdarı)",
   d:"Cebrî hükümdarı Mukrin b. Zâmil'in Hürmüz'e vergi ödemeyi reddetmesi üzerine Portekiz donanması ile Portekiz'e tâbi Hürmüz Krallığı'nın kuvvetleri adaya çıktı; Mukrin savaşta yenildi ve Bahreyn 1521'de Portekiz idaresine girdi. Ada bundan sonra seksen yıl boyunca Hürmüz üzerinden, çoğunlukla Sünnî İranlı valiler eliyle yönetildi. Bahreyn'in incisi ve stratejik konumu, adayı körfezdeki Osmanlı-Portekiz çekişmesinin doğrudan hedefi hâline getirecekti.",
-  kaynak:"bahreyn", duygu:["😔"], yer_id:"Manama (Bahreyn)" },
+  kaynak:"F. L. de Castanheda, História da Índia V, bl. 59 ve J. de Barros, Ásia III/6, bl. 4-5 (ikisi de OKUNDU): Portekiz-Hürmüz donanması 27 Temmuz 1521 cumartesi sabahı karaya çıktı ve şehri o gün aldı; Emîr Mukrin birkaç gün sonra yarasından öldü · gezi-arap7 30.12.2026 · önceki: bahreyn", duygu:["😔"], yer_id:"Manama (Bahreyn)","ic_not_sahip":"SAHİP BEYANI: Castanheda V, bl. 60 ve Barros III/6, bl. 5 (ikisi de OKUNDU): ada Hürmüz şahının itaatine girdi, Hürmüz veziri Reis Şeref'e bırakıldı, vali Arap Bucar oldu; Hürmüz şahı Portekiz'e bağlıydı. Harita Hürmüz Adası, Kişm ve Bender Abbas'ı 1515'ten sonra Portekiz gösterir (Hürmüz künyesi 1515'te biter); Bahreyn de aynı emsale uyar"},
 
 // ---------------------------------------------------------------------------
 // A-14 — 1559 Osmanlı seferi   🔴 TDV ile BATI LİTERATÜRÜ ÇELİŞİYOR
@@ -316,20 +316,20 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-18 — Âl-i Halîfe'nin fethi   🔴 RENK KİMLİĞİ YOK (ilerleme dosyası §İŞ ③)
 // ---------------------------------------------------------------------------
-{ kimlik:"m-014015","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1783-01-01", k:"siyaset", etiket:["siyaset","konu-siyasi","konu-hanedan"],
+{ kimlik:"m-014015","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1783-07-28", k:"siyaset", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   kapsam:"dis", b:"Âl-i Halîfe'nin Bahreyn'i fethi — bugüne kadar süren hanedanın kuruluşu",
-  gun:"1783", ic_not_gun:"(TDV: \\\"Bahreyn 1783 yılında Utûb kabilesinden Âl-i Halîfe'nin hâkimiyetine girdi\\\"; ay ve gün yok)",
+  gun:"28 Temmuz 1783", ic_not_gun:"(TDV: \\\"Bahreyn 1783 yılında Utûb kabilesinden Âl-i Halîfe'nin hâkimiyetine girdi\\\"; ay ve gün yok)",
   yer:"Bahreyn (Evâl adaları), Zübâre — Katar yarımadası",
   kisiler:"Ahmed b. Muhammed b. Halîfe, Nasr Âl-i Mezkûr",
   d:"Zend idaresinin Bahreyn valisi Nasr Âl-i Mezkûr, Katar yarımadasındaki Zübâre'yi kuşattı; Ahmed b. Muhammed b. Halîfe kumandasındaki Utûb kuvvetleri kuşatmayı kırdı ve karşı taarruza geçerek aynı yıl Bahreyn'i aldı. TDV'nin kaydı kısadır: \"Bahreyn 1783 yılında Utûb kabilesinden Âl-i Halîfe'nin hâkimiyetine girdi.\" Ahmed b. Muhammed bu zaferden sonra \"el-Fâtih\" lakabıyla anıldı ve kurduğu hanedan adada bugüne kadar hüküm sürdü.",
-  kaynak:"bahreyn", duygu:["🏛"], yer_id:"Manama (Bahreyn)", odak_yer:["Manama (Bahreyn)","Katar Yarımadası (iç, dolgu)"] },
+  kaynak:"bahreyn | gün: Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 839-840: İran garnizonu 28 Temmuz 1783'te teslim oldu (OKUNDU) · gezi-arap4 30.12.2026", duygu:["🏛"], yer_id:"Manama (Bahreyn)", odak_yer:["Manama (Bahreyn)","Katar Yarımadası (iç, dolgu)"] },
 
 // ---------------------------------------------------------------------------
 // A-19 — İngiltere ile antlaşma   ⚠️ TDV 21 MAYIS, ATLAS 31 MAYIS
 // ---------------------------------------------------------------------------
 // Manama kaydındaki mevcut dönem: `ingiltere 1861-05-31 → 1923-10-29`.
 // TDV `bahreyn` ise 21 Mayıs 1861 diyor. On günlük fark; İKİSİ DE yazıldı.
-{ kimlik:"m-015739","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", tur:"antlasma", bolge:2, t:"1861-05-21", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
+{ kimlik:"m-015739","toprak":false,  dunya:2, bolge_onem:3, puan_s:"v2", tur:"antlasma", bolge:2, t:"1861-05-21", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
   kapsam:"dis", onem:3, b:"Bahreyn'in İngiltere ile antlaşması — körfezde himaye düzenine giriş",
   gun:"21 Mayıs 1861", ic_not_gun:"KUTU-H1-1015: TDV bahreyn '21 Mayıs 1861’de' — TDV birincil, gün buna alındı (eski t 1861-05-31). İngiliz belgelerinde (Perpetual Truce of Friendship and Peace) 31 Mayıs 1861; fark beyan.",
   yer:"Bahreyn (Evâl adaları)",

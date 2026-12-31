@@ -4021,8 +4021,6 @@ BILINEN_AYRI = {
     # ister ⇒ birleştirilemez. Başlık DEĞİŞTİRİLMEDİ (ölçütü atlatmak sayacı kör eder).
     ('Gülek Boğazı düştü — İçil sahili (Mersin, Silifke) Mısır denetimine girdi',
      'Konya Ereğlisi Mısır işgalinde — Konya–Adana yolunun Toros ağzı'),
-    ('Maraş Mısır işgaline uğradı',
-     'Karahisâr-ı Sâhib (Afyon) Mısır işgaline uğradı — Konya–Kütahya yolu'),
     ("Kâzım Karabekir'in kış harekâtı: Erzurum ile birlikte Hasankale (Pasinler) geri alındı",
      "Erzurum'un kurtuluşu"),
     # ⭐ SUMER-2000 / KURULUŞ-BİTİŞ-DEVİR MADDELERİ (dalga 2) — 13 Ekim 2026.
@@ -4050,8 +4048,6 @@ BILINEN_AYRI = {
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
     ("Letonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Riga, Daugavpils, Cēsis, Rēzekne)",
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
-    ("İngiliz kuvvetleri Mogadişu'yu aldı; Güney Somali (Mogadişu, Merka, Baydoa vd.) İngiliz askerî idaresine girdi",
-     "İngiliz ilerleyişi İtalyan Somalisi'nin kuzey ve orta kesimlerini (Obbiya, Galkayo, Bosaso, Kısmayu, Dusa Mareb vd.) askerî idareye kattı"),
     ("Japonya Kore'deki teslim belgesini imzaladı; güney Kore (Seul, Pusan, Incheon) ABD Ordu Askerî Hükümeti idaresine geçti",
      "Kore'de Japon teslimiyeti: 38. paralelin kuzeyi (Pyongyang, Kaesong, Hamhung) Sovyet idaresinde"),
     ("Malaya Birligi kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birlige katildi",
@@ -4229,7 +4225,6 @@ BILINEN_AYRI = {
     #          "Rus işgali (1 Mart 1916 - 8 Ağustos 1916)") — bir dönemin İKİ UCU
     #   Yenbu 1916-07-27 ↔ Tâif 1916-09-17 — Arap isyanında AYRI şehirler (TDV taif)
     ("Bitlis'in Rus işgali", "Bitlis'in Rus işgalinden kurtarılması"),
-    ("Yenbu'nun Şerif Hüseyin kuvvetlerine kaybı", "Tâif'in Şerif Hüseyin kuvvetlerine geçmesi"),
     # ⭐ "AYNI YIL YUVARLAMASI, AYRI KARAKOL" SINIFI — 3 Eylül 2026.
     # `DUNYA-KAMERIKA-0903`un 11 maddesi inince ALTI şüpheli çift doğdu.
     # Altısı da yanlış pozitif ve sebebi tek: gün bilinmediği için `§4`e
@@ -4406,7 +4401,8 @@ BILINEN_AYRI = {
     #    Barbaros'un Kuzey Ege seferi: İskiros ve Kuzey Sporadlar'ın   ↔  Barbaros'un Ege seferi: Venedik'in doğrudan yönettiği adalar
     # 🗑 SİLİNDİ 5 Eki 2026 (UMIT-W11-OLCUT-1006b) — ÖLÜ İSTİSNA, eski ölçütte de ölüydü:
     #    Kadızadeliler hareketinin Köprülü Mehmed Paşa tarafından bas  ↔  Köprülü Mehmed Paşa'nın şartlı kabulle sadrazamlığa atanması
-    ("Sofya'nın fethi", "Niş'in fethi"),
+    # 🗑 SİLİNDİ 31 Ara 2026 (birlesik10-3112) — ÖLÜ İSTİSNA: Sofya'nın günü 1385-09-01 → 1383-03-06 taşındı (GUN-BEYAN-3112):
+    #    Sofya'nın fethi  ↔  Niş'in fethi
     ("Kudüs'ün kaybı", "Şam'ın kaybı"),
 
     # ⭐ "AYNI OLGU, AYNI SÖZLER" SINIFI — 7 Eylül 2026, `SINAV-KOSU8-0907`.
@@ -4588,8 +4584,6 @@ BILINEN_AYRI = {
      'Mazara del Vallo, Taormina: sicilya krallığı (aragon/trinacria) hâkimiyeti başladı (öncesi kaynakta belirsiz)'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
-    ("Portekiz'in Bahreyn'i alışı — Cebrî hâkimiyetinin sonu",
-     "Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu"),  # no 102 AYRI: Bahreyn / Açe
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
      "Portekizliler Pasai'yi aldı, Samudra-Pasai Sultanlığı sona erdi"),  # no 103 AYRI: Açe / Pasai
     ('Ovambo krallıkları teşekkül etti',
@@ -4604,16 +4598,12 @@ BILINEN_AYRI = {
      "Evliya Bahçesaray'da kışladı, Azak fethine katıldı, İstanbul'a döndü"),  # no 113 AYRI: Evliya 1641 iki aşama
     ('Karlofça Antlaşması — ilk büyük toprak kaybı',
      "Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü"),  # no 115 PARCA: Karlofça (parça: Lehistan)
-    ('Ayutthaya Krallığı (Siyam) egemenliği sona erdi; yerin sahibi belirsiz — Nakhon Pathom',
-     'Thonburi Krallığı (Siyam) egemenliğine geçti — Nakhon Pathom'),  # no 118 AYRI: Ayutthaya sonu / Thonburi (177 gün)
     ("Endeavour, Venüs geçişini gözlemek için Plymouth'tan ayrılıyor",
      "Tahiti'de Venüs geçişi gözlemleniyor"),  # no 119 AYRI: Endeavour çıkış / Tahiti gözlemi
     ('Habeş yaylası (Masavva – Adua – Aksum)',
      'Habeş yaylası (Aksum – Gondar)'),  # no 120 AYRI: Habeş yaylası iki güzergâh parçası
     ("İngilizler Wilmington'ı (Kuzey Karolina) işgal etti",
      "İngilizler Wilmington'ı tahliye etti"),  # no 121 AYRI: Wilmington işgal / tahliye
-    ('Verdun: Fransa Krallığı → Prusya Krallığı',
-     'Verdun: Prusya Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)'),  # no 123 AYRI: Verdun iki ayrı el değiştirme
     ("Osmanlı-Rus Savunma İttifakı — Fransa'ya karşı ortak savunma",
      "Osmanlı-İki Sicilya (Napoli) Savunma İttifakı — Fransa'ya karşı ortak dava"),  # no 124 AYRI: Rus ittifakı / Napoli ittifakı
     ('Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu',
