@@ -1733,7 +1733,7 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
-| Ç-BUHARA-1920-10 | 27.12 | postit-519-535-kaynakli | Buhara Halk Cumhuriyeti'nin ilan günü | TDV Buhara; Avşar, Anemon 11/2 (2023) s.1; Çetin, IJAR 10/19 (2025) s.4; Hatunoğlu, TTAD 1/1 (2016) s.122 | 6 Ekim 1920 (TDV: hanlığın ilgası; Avşar: ilan) ↔ 8 Ekim 1920 (Çetin) · Hatunoğlu: kurultay 6-8 Ekim | Üç hakemli makale okundu (TDV bu turda açılmadı); fark aynı kurultayın ilk/son günüyle açıklanabilir (yorum) | 8 Ekim korundu, beyanlı |
+| Ç-BUHARA-1920-10 | 27.12 | postit-519-535-kaynakli | Buhara Halk Cumhuriyeti'nin ilan günü | TDV Buhara; Avşar, Anemon 11/2 (2023) s.1; Çetin, IJAR 10/19 (2025) s.4; Hatunoğlu, TTAD 1/1 (2016) s.122 | 6 Ekim 1920 (TDV: hanlığın ilgası; Avşar: ilan) ↔ 8 Ekim 1920 (Çetin) · Hatunoğlu: kurultay 6-8 Ekim | Üç hakemli makale okundu (TDV bu turda açılmadı); fark aynı kurultayın ilk/son günüyle açıklanabilir (yorum) | 8 Ekim korundu, beyanlı · **YENİ KARAR (31.12.2026): 6 Ekim 1920**, bkz. Ç-LAB2-BUHARA-1920-EK |
 | Ç-NAHCIVAN-1919 | 27.12 | postit-519-535-kaynakli | Ermeni kuvvetlerinin Nahçıvan'dan çıkarılışı (1919) | Arslan, ATAM Dergisi; Rahımlı 2023; ETÜT 5 (2022) | 19/20 Temmuz (Arslan) ↔ 18-25 Temmuz (Rahımlı) ↔ 30 Ağustos (ETÜT) | Üç hakemli makale okundu; iki bağımsızı Temmuz 3. haftasında birleşiyor | 20 Temmuz 1919 |
 | Ç-OMSK-1919 | 27.12 | postit-519-535-kaynakli | Omsk'un Kızıl Ordu'ya geçiş günü | ОГОНБ kataloğu 2022; FRUS 1919 Russia 236 | 14 Kasım (istasyon alındı; katalog iki yerde 14 der) ↔ 15 Kasım (şehrin tamamı; FRUS «akşam 7») | İkisi okundu; aynı olayın başı/sonu | 14 Kasım, beyanlı |
 | Ç-ZAKAVKOM-1917 | 27.12 | postit-519 (ajan) | Transkafkasya Komiserliği kuruluş günü | İmanbeyli (AVİD IV/2, 2015, s.230): 11.11.1917 toplantısından dört gün sonra hükûmet ↔ Ekici (Vakanüvis 5/1, 2020, s.131): 28.11.1917 ilan (eski takvim 15.11 = yeni 28.11 eşlemesi bizim çıkarımımız) | 15.11 (hangi takvim?) ↔ 28.11 | Madde 28.11 (m-017248); künye ve 38 noktanın 7.11 günü DEĞİŞTİRİLMEDİ (BORC #519) |
@@ -3008,7 +3008,7 @@ TDV «Yâkub Beg» 16 Mayıs 1877 (kayıttaki aktarım) · Hodong Kim, Holy War 
 Iranica «ʿAlī-qolī Khan Šāmlū» ve «Khorasan x»: Rebîülevvel 997 / Şubat 1589 · Iranica «ʿAbdallāh Khan b. Eskandar»: 996 / 1588. TDV «Abdullah Han» açılamadı (403). Harita ve madde değişmedi. AÇIK.
 
 ## Ç-LAB2-BUHARA-1920-EK — Buhara Halk Cumhuriyeti'nin ilanı (m-017591) (31 Aralık 2026, DUZELT-LAB2-3112)
-Ç-BUHARA-1920-10 kararı 8 Ekim · yeni kanıt: S. Becker, Russia's Protectorates in Central Asia (1968), s. 294-295 ve UNESCO HCCA VI (2005), s. 312: 6 Ekim 1920; TDV «Buhara» (önbellekte okundu) hanlığın ilgasını 6 Ekim'e koyar. Kanıt 6 Ekim'i destekliyor; kapanmış karar ve bağlı yaklaşık 15 kırılma tek başına değiştirilmedi. Karar yeniden açılsın. AÇIK.
+HAKEMLİ KARAR: 6 Ekim 1920. TDV «Buhara» (hanlığın ilgası), UNESCO HCCA VI (2005) s. 312, Belleten 85/302 (I. Kurultay), S. Becker (1968) s. 294-295 ve Avşar (Anemon 11/2, 2023) 6 Ekim; Çetin (IJAR 10/19, 2025) ve TDV «Tacikistan» 8 Ekim. Hatunoğlu (2016) s. 122: kurultay 6-8 Ekim. Madde m-017591, m-029231, künye ve 14 yerin kırılması 6 Ekim'e alındı. KAPALI.
 
 ## Ç-LAB2-FARUKI-1370 — Fârûkîler'in kuruluşu (m-008664, m-008792) (31 Aralık 2026, DUZELT-LAB2-3112)
 TDV «Fârûkīler»: 772/1370 · The Cambridge History of India III (1928): 1382. İki aşama mı aynı olay mı ayrılmadı. 1370-07-26 yazıldı. AÇIK.
@@ -3042,3 +3042,9 @@ TDV «Hârizm»: 1502 · Bâbur-nâme (Beveridge 1921, s. 255-256): 911 / 1505-0
 
 ## Ç-LAB2-HOKAND-1709 — Hokand'ın Buhara'dan kopuşu (m-013167) (31 Aralık 2026, LAB2-3112 denetimi)
 TDV «Hokand Hanlığı»: 1710 · UNESCO HCCA V s. 74 ve Iranica «Kokand Khanate»: 1709. İki bağımsız kaynak 1709 der; madde ve yedi yerin kırılması 1709. KAPALI.
+
+## Ç-LAB2-TAIF-1916 — Tâif'in teslimi (m-017164) (31 Aralık 2026, Hicaz kararı)
+TDV «Tâif» ve «Şerîf Hüseyin»: 17 Eylül 1916 · Akcakaya – Aydoğan (AAMD 38/106, 2022, s. 368), Erickson (BJMH, PDF s. 9), Bostancı (Akademik Bakış 7/14, 2014, s. 126), Beyoğlu (AAMD 26/78, 2010, PDF s. 5): 22 Eylül. HAKEMLİ KARAR: 22 Eylül. KAPALI.
+
+## Ç-LAB2-YENBU-1916 — Yenbu'nun Osmanlı elinden çıkışı (m-017148) (31 Aralık 2026, Hicaz kararı)
+Admiralty, Western Arabia and the Red Sea (1946), s. 293: Eylül 1916'dan önce teslim · TDV «Yenbu‘»: 1917'de İngiliz işgali · 27 Temmuz yalnız Vikipedi. 1916 (yıl) yazıldı. AÇIK.

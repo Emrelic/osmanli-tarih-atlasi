@@ -328,6 +328,13 @@
    "b": "Mançu-Han orduları altı ay süren kuşatmanın ardından Dali'yi aldı; Du Wenxiu'nun on sekiz yıllık yönetimi sona erdi"
   },
   {
+   "kimlik": "m-029231",
+   "dosya": "data/devletler.js",
+   "t": "1920-10-06",
+   "eski_t": "1920-10-08",
+   "alanlar": []
+  },
+  {
    "kimlik": "m-029255",
    "dosya": "data/devletler.js",
    "t": "1921-11-08",
@@ -902,6 +909,14 @@
     "d"
    ],
    "d": "Şeybânî Muhammed Han, Timurlu Hüseyin Baykara'nın vasallarının elindeki Harezm bölgesini (Ürgenç, Hîve, Hazarasp ve çevresi) on ay süren bir kuşatmanın ardından 1505'te aldı. Fetih, bu yılların Semerkant-Buhara-Herat fetihleriyle birlikte Timurlu Devleti'nin sonunu getirdi (Herat 1507). Harezm'in Özbek hâkimiyeti kısa sürdü; 1510'da Şeybânî'nin ölümünden sonra bölge Yadigâroğulları'nın (Hîve Hanlığı) eline geçti."
+  },
+  {
+   "kimlik": "m-017149",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1916-06-10",
+   "eski_t": "1916-07-27",
+   "alanlar": [],
+   "gun": "1916 (Eylül'den önce; günü bilinmiyor)"
   },
   {
    "kimlik": "m-014422",
@@ -2277,6 +2292,20 @@
    "d": "Marchand'ın kolu Bahrülgazâl havzasında on merkezi tutuyordu: Tembura, Kojali, Rapides, Fort Desaix (Vav), Meşra er-Rek, Bahrülarab, Rumbek, Jur Ghattas, M'Bia ve Ayak."
   },
   {
+   "kimlik": "m-991401",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1840-07-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "gun": "1840 (günü bilinmiyor)",
+   "b": "Hicaz Mısır idaresinden çıktı: Mekke, Medine ve Tâif doğrudan Bâbıâli'ye bağlandı",
+   "d": "1813'ten beri Mehmed Ali Paşa'nın yönettiği Hicaz, Mısır meselesinin büyük devletlerin araya girmesiyle çözülmesi üzerine 1840'ta yeniden doğrudan Bâbıâli'ye bağlandı. Medine şeyhülharemi Osman Paşa Cidde valiliğine getirildi. Mekke emirliği kaldırılmadı: şerifler soyundan gelen emîr de vali gibi padişahça atanıyor, yetkiyi valiyle paylaşıyordu. Medine'yi şeyhülharemliği de yürüten bir muhafız yönetti.",
+   "yer": "Mekke, Medine, Tâif"
+  },
+  {
    "kimlik": "m-016456",
    "dosya": "data/kronoloji_sinir_sehir_yakin_dogu_balkan_1116.js",
    "t": "1893-01-01",
@@ -2304,6 +2333,16 @@
    "alanlar": []
   },
   {
+   "kimlik": "m-017135",
+   "dosya": "data/olaylar.js",
+   "t": "1916-06-10",
+   "alanlar": [
+    "d"
+   ],
+   "gun": "10 Haziran 1916",
+   "d": "Mekke Emiri Şerif Hüseyin, İngilizlerle yürüttüğü gizli yazışmaların ardından bağımsız Arap krallığı vaadiyle ayaklandı; Hicaz demiryolu akınlara hedef oldu. Mekke 10 Haziran'da başlayan ayaklanmada isyancıların eline geçti, Ecyad Kalesi'ndeki son garnizon 7 Temmuz'a kadar dayandı; Tâif'teki Osmanlı garnizonu 22 Eylül'e, Medine'deki 10 Ocak 1919'a kadar dayandı. Fahreddin Paşa'nın Medine'yi mütarekeden sonrasına dek süren efsanevî savunması direnişin simgesi olarak kaldıysa da isyan, Filistin cephesindeki İngiliz ilerleyişiyle birleşerek Arap vilayetlerindeki Osmanlı hâkimiyetinin çözülüşünü hızlandırdı. Aynı tarihte elden çıkan diğer yerleşimler: Hurma, Türabe."
+  },
+  {
    "kimlik": "m-018622",
    "dosya": "data/olaylar_2s_1114_d5.js",
    "t": "1956-03-02",
@@ -2322,6 +2361,15 @@
    "t": "1507-05-20",
    "eski_t": "1507-05-24",
    "alanlar": []
+  },
+  {
+   "kimlik": "m-015337",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1841-05-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz'ın idaresi bir yıl önce Bâbıâli'ye geri dönmüştü. Aynı tarihte tâbi katmandan doğrudan katmana dönen diğer yerleşimler: Cidde, Yenbu."
   },
   {
    "kimlik": "m-010605",
@@ -2350,6 +2398,25 @@
    ],
    "b": "Eşref Han Şîraz yakınında yenildi, Afgan hâkimiyeti İran'da sona erdi",
    "d": "Mûrçehor yenilgisinden sonra Şîraz'a çekilen Galzay hükümdarı Eşref Han Aralık 1729'da burada da yenildi ve İran'dan çıkarıldı; Afgan egemenliği sona erdi. Şehir yeniden Safevî hükümdarı II. Tahmasb adına alındı."
+  },
+  {
+   "kimlik": "m-017148",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1916-06-10",
+   "eski_t": "1916-07-27",
+   "alanlar": [],
+   "gun": "1916 (Eylül'den önce; günü bilinmiyor)"
+  },
+  {
+   "kimlik": "m-017591",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1920-10-06",
+   "eski_t": "1920-10-08",
+   "alanlar": [
+    "d"
+   ],
+   "gun": "6 Ekim 1920",
+   "d": "Kızıl Ordu'nun 28-31 Ağustos 1920'de Buhara Emirliği'ni yıkıp Emir Alim Han'ı Doğu Buhara'ya kaçırmasının ardından, 6 Ekim'de toplanan kurultay hanlığı kaldırdı; Feyzullah Hocayev başkanlığında Buhara Halk Sovyet Cumhuriyeti ilân edildi."
   },
   {
    "kimlik": "m-008218",
