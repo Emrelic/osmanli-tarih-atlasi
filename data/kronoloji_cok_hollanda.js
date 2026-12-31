@@ -301,12 +301,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   ic_not_ham_d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi; atlasta ayrı künyesi yoktur.", d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi.",
   kaynak:"Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak" },
 
-{ kimlik:"m-014240","toprak":true,  t:"1794-06-26", odak_yer: ["Namur"], b:"Fleurus Muharebesi — Fransa Belçika'yı Avusturya'dan aldı", tur:"savas",
+{ kimlik:"m-014240","toprak":true,  t:"1794-06-26", odak_yer: ["Namur"], b:"Fleurus Muharebesi — Avusturya Alçak Ülkeleri Fransız işgaline girdi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","avusturya-hollandasi"], yer_id:"",
   gun:"26 Haziran 1794",
   d:"Jourdan'ın Sambre-et-Meuse Ordusu 26 Haziran 1794'te Fleurus'ta Koburg Prensi'nin Avusturya-Hollanda ordusunu yendi; Avusturya Hollandası ve Liège Prens-Piskoposluğu Fransız eline geçti (resmî ilhak 1 Ekim 1795).",
-  kaynak:"Britannica «Battle of Fleurus (1794)»; Wikipedia «Battle of Fleurus (1794)» · ikincil kaynak" },
+  kaynak:"Treccani, Enciclopedia Italiana, «Belgio» (Storia), https://www.treccani.it/enciclopedia/belgio_%28Enciclopedia-Italiana%29/", taraflar:["fransa-cumhuriyet","avusturya-hollandasi"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-026570 1794-06-26 «Fleurus Savaşı sonrası Avusturya Alçak Ülkeler'i Fransa'ya bıraktı.» (devletler.js)", ic_not_kaynak:"GEZI-HABSBURG-KALAN2-3112: eski dayanak Britannica ve Wikipedia idi. İlhak 1 Ekim 1795 (m-014268); başlık «aldı» yerine «işgal»" },
 
 { kimlik:"m-015117","toprak":true,  t:"1831-07-21", b:"I. Leopold Brüksel'de Belçikalıların Kralı olarak yemin etti", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],

@@ -100,10 +100,5 @@ window.KRONOLOJI_ALMAN_HABSBURG_EK = [
   kaynak:"AÇILDI/OKUNDU: Austria-Forum AEIOU «Sixtus-Affäre» (EN) (austria-forum.org/af/AEIOU/Sixtus-Aff%C3%A4re/Sixtus-Aff%C3%A4re_english) — 'published Emperor Karl´s letter of March 24, 1917 on April 12, 1918'; NDB 11 «Karl I.» (Nisan 1918 'Czernin-Provokation' sonrası Sixtus-Briefe'nin yayımı)",
   ic_not:"Gün tek kaynakta (AEIOU) okundu; NDB yalnız 'Nisan 1918' der. Bir arama sonucu başka bir sayfada 15 Nisan 1918 görüldü; sayfa açılmadı, hakemli karar verilmedi. Çelişki ihtimali: 12 Nisan (AEIOU, açıldı) / 15 Nisan (açılmadı). Yayımlayanın kim olduğu açılan sayfa alıntısında okunmadığı için maddeye yazılmadı." },
 
-{ kimlik:"m-039208","toprak":false,  t:"1918-10-16", devlet:"habsburg", b:"Karl'ın 'Völkermanifest' (halklara manifesto) yayımlaması", tur:"kanun", onem:4, dunya:3, kapsam:"ic", yer_id:"Viyana",
-  etiket:["siyaset","konu-siyasi"],
-  d:"İmparator Karl 16 Ekim 1918'de bir ulusal manifesto yayımladı.",
-  kaynak:"AÇILDI/OKUNDU: habsburger.net «Emperor Karl I and the collapse of the Monarchy» (habsburger.net/de/printpdf/node/9924) — 'Emperor Karl thereupon published a national manifesto on 16 October'",
-  ic_not:"Sayfa yılı metinde 'Ekim' diye verir; yıl bölüm bağlamından (1918) alındı — hafif belirsizlik. Arama sonuçlarında Wiener Zeitung özel baskısı 17 Ekim 1918 akşamı görüldü (ORF); sayfa açılmadı: yayın günü 16/17 ayrımı okunmadı. Manifesto içeriği (federal devlet) açılan sayfada yok; d:'ye yazılmadı." },
 
 ];
