@@ -5068,7 +5068,7 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-BALKAN-0101-4 (1.01.2027): m-031526 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
 - [ ] B-DUZELT-BALKAN-0101-5 (1.01.2027): m-016214 (data/kronoloji_cok_arnavut.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
 - [ ] B-DUZELT-BALKAN-0101-6 (1.01.2027): m-016728 (data/kronoloji_cok_arnavut.js) — Temmuz 1908 için okunmuş kaynak yok, t yıl başı — kayıt — denenmedi
-- [ ] B-DUZELT-BALKAN-0101-7 (1.01.2027): m-025146 (data/devletler.js) — 1537-08-25 kaynaksız — devletler.js — denenmedi
+- [x] B-DUZELT-BALKAN-0101-7 (1.01.2027): m-025146 (data/devletler.js) — 1537-08-25 kaynaksız — devletler.js — denenmedi · KAPANDI (BIRLESIK16, 1.01.2027): madde, `arvanid-sancagi` sonu ve ardışık `arnavutluk-osmanli` başı 1537-01-01, yalnız yıl; sancağın bitiş günü BULUNAMADI.
 - [ ] B-DUZELT-BALKAN-0101-8 (1.01.2027): m-009773 (data/kronoloji_atina_dukaligi.js) — 4 Haziran 1456 ile TDV 'Mayıs 1456' çelişkisi; Turahanoğlu Ömer mi Turahan Bey mi — kayıt — denenmedi
 - [ ] B-DUZELT-BALKAN-0101-9 (1.01.2027): m-008151 (data/kronoloji_bizans.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
 - [ ] B-DUZELT-BALKAN-0101-10 (1.01.2027): m-008180 (data/kronoloji_sinir_komsu.js) — İştip/Köprülü t 1330-01-01, başlıktaki 'Velbujd'un ardından' ile çelişir; savaş sonrasına taşınmalı — TDV alıntıları — denenmedi

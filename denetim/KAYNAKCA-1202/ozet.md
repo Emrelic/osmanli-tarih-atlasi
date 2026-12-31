@@ -2,22 +2,22 @@
 
 ```
 {
- "toplam": 22405,
+ "toplam": 22400,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 51,
- "taninmayan": 3625,
- "guvenli": 14234,
- "ikincil": 4406,
+ "taninmayan": 3630,
+ "guvenli": 14222,
+ "ikincil": 4408,
  "kaynakliMadde": 0,
- "madde": 21961,
- "kaynak": 16770,
+ "madde": 21959,
+ "kaynak": 16789,
  "hashCarpisma": 1,
  "cipak": 894,
- "tdv": 1524,
- "okunmadi": 226,
+ "tdv": 1526,
+ "okunmadi": 227,
  "kaynaksizBorc": 342
 }
 ```
@@ -29,13 +29,13 @@ En çok geçen 25 kaynak:
 3. MADDESIZ 30.12.2026 — 162 parça
 4. Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968) — 144 parça
 5. Riasanovsky & Steinberg, A History of Russia — 144 parça
-6. TDV İslâm Ansiklopedisi, «bizans» — 138 parça
+6. TDV İslâm Ansiklopedisi, «bizans» — 137 parça
 7. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 — 117 parça
 8. Cambridge Medieval History III (1922), Germany and the Western Empire — 99 parça
 9. TDV İslâm Ansiklopedisi, «karakoyunlular» — 82 parça
 10. The Cambridge Medieval History, IV: The Byzantine Empire, Part I: Byzantium and its Neighbours — 74 parça
 11. TDV İslâm Ansiklopedisi, «gurcistan» — 73 parça
-12. TDV İslâm Ansiklopedisi, «bulgaristan» — 70 parça
+12. TDV İslâm Ansiklopedisi, «bulgaristan» — 69 parça
 13. Kontler (2002) — 67 parça
 14. archive.org/details/cambridgemedieva0004unse_l9b3 — 67 parça
 15. TDV İslâm Ansiklopedisi, «birinci-dunya-savasi» — 66 parça

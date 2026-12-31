@@ -3077,7 +3077,7 @@ TDV «Rodos»: son hücum 28 Temmuz, donanmanın ayrılışı 3 Ağustos 1480 ·
 TDV kruya: 1415'ten sonra Gjon Kastrioti Osmanlı vasalı olarak yönetti; 835 (1431-32) tahririnde kasaba yazılı ve kadısı var; 1437'de Gjon ölünce Hasan Bey atandı. KARAR: en geç 9 Eylül 1431 (835 başı) doğrudan, beyanlı alt sınır. DURUM: AÇIK (İnalcık neşri okunmadı).
 
 ## Ç-RESMO-1646 — Resmo kalesi hangi gün teslim oldu (1 Ocak 2027, BALKAN-HARITA2-0101)
-TDV resmo: 6 Şevval 1056 / 15 Kasım 1646 · Setton 1991 s. 141: şehir 20 Ekim, kale 13 Kasım · Hammer III s. 286-287: 14 Kasım. İki bağımsız kaynak TDV'ye karşı aynı günü vermiyor. KARAR: 15 Kasım kaldı. DURUM: KAPALI.
+TDV resmo: 6 Şevval 1056 / 15 Kasım 1646 · Setton 1991 s. 141: şehir 20 Ekim, kale 13 Kasım · Hammer III s. 286-287: 14 Kasım. İki bağımsız kaynak TDV'ye karşı aynı günü vermiyor. KARAR: 15 Kasım kaldı; iki kayıt (m-025695, m-012474) m-012474'te birleşti. DURUM: KAPALI.
 
 ## Ç-YANYA-1411 — Esau'nun ölümü ve Tocco'nun başa geçişi (1 Ocak 2027, BALKAN-HARITA2-0101)
 Osswald 2018 s. 25, 55-56: Esau 6 Şubat 1411'de öldü, Tocco 1 Nisan 1411'de despot oldu · TDV yanya: Şubat 1411 · Miller 1908: 1408. KARAR: Osswald (tek kaynak, beyanlı). DURUM: KAPALI.
@@ -3199,9 +3199,6 @@ UNESCO General History of Africa V (Laya, PDF s. 490): XVIII. yüzyıl başı ·
 
 ## Ç-KILVE-1512 — Portekizliler Kilve'den ne zaman çekildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
 Saad 1979 (özet) ve UNESCO General History of Africa V (Salim, PDF s. 785): 1512 · TDV «Kilve»: 1513'te adayı harabeye çevirip ayrıldılar. KARAR: 1512 (iki kaynak). DURUM: KAPALI.
-
-## Ç-RESMO-1646 — Resmo'nun teslim günü (1 Ocak 2027, BIRLESIK16)
-TDV «Resmo»: 6 Şevval 1056 (15 Kasım 1646), emanla teslim; m-025695 bu günü taşır · atlasın m-012474 maddesi ve Girit (Resmo) noktası 13 Kasım 1646 der, `kaynak`ı yalnız TDV «girit». Başka kaynak aranmadı (DENENMEDİ); m-012474 ile m-025695 aynı olay, birleştirilmedi. DURUM: AÇIK.
 
 ## Ç-FRANSA-0101-1 — Almanlar Rennes'e hangi gün girdi (1 Ocak 2027, DUZELT-FRANSA-0101)
 C. Bougeard, «Lieux de mémoire et traces de la Seconde Guerre mondiale en Bretagne» (PUP; books.openedition.org/pup/43525, okundu): 18 Haziran 1940 · aynı yazarın 1985 makalesi: 17 Haziran. KARAR: 18 Haziran, yazarın sonraki çalışması. DURUM: KAPALI.
