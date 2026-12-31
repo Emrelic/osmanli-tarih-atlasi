@@ -19,3 +19,6 @@ eve-notse	1281-01-01#1	2026-12-31
 eve-notse	1700-01-01#1	2026-12-31
 eve-notse	1884-07-05#1	2026-12-31
 gambiya-mandinka	1281-01-01#1	2026-12-31
+gambiya-mandinka	1826-01-01#1	2026-12-31
+gambiya-mandinka	1831-01-01#1	2026-12-31
+gambiya-mandinka	1889-08-10#1	2026-12-31
