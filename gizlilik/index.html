@@ -20,7 +20,7 @@
 <body>
 <p><a href="../">← Haritaya dön</a></p>
 <h1>Aydınlatma Metni ve Gizlilik Politikası</h1>
-<p class="taslak">Sürüm 2026-11-24 (§8 ziyaret istatistiği: 2026-12-11). Bu metin üyelik özelliği için hazırlanmış taslaktır; hukukî gözden geçirme beklemektedir.</p>
+<p class="taslak">Sürüm 2026-11-24 (§8 ziyaret istatistiği: 2026-12-31). Bu metin üyelik özelliği için hazırlanmış taslaktır; hukukî gözden geçirme beklemektedir.</p>
 
 <h2>1. Veri sorumlusu</h2>
 <p>KRONOATLAS (kronoatlas.com). Veri sorumlusu: <strong>Emre Gökmen — Fatih Mah. Velioğlu Cad. No:82/B Bağcılar / İstanbul</strong>.
@@ -68,22 +68,23 @@ diyorsa sunucuya hiçbir şey kaydedilmez ve numara bile üretilmez (tarayıcın
 <tr><th>Ne saklanır?</th><th>Nasıl?</th></tr>
 <tr><td>Tarayıcınızda üretilen <strong>rastgele takma numara</strong></td><td>Sizin tarayıcınızda (localStorage) durur; kimliğinizle ilgisi yoktur. Tarayıcı verisini silerseniz ya da başka tarayıcıdan gelirseniz yeni kişi sayılırsınız.</td></tr>
 <tr><td>Baktığınız kronoloji maddesinin <strong>başlığı ve tarihi</strong> (oynatma sırasında kendiliğinden geçen maddeler sayılmaz), oynat düğmesine basıp basmadığınız, seçili uçuş kipi, sayfa dili, sitede kalma süresi, cihaz türü (bilgisayar/telefon/tablet), <strong>tarayıcınızın ve işletim sisteminizin adı</strong> (ör. Safari, Windows; sürümü ve telefon modeli alınmaz)</td><td>Olay olarak, takma numarayla birlikte.</td></tr>
+<tr><td><strong>Ekran boyutu sınıfı</strong> (dar, orta ya da geniş)</td><td>Olay olarak, takma numarayla birlikte. Ekranınızın tam ölçüsü kaydedilmez.</td></tr>
 <tr><td><strong>Tıklamalar:</strong> haritada tıkladığınız yerin o tarihteki devleti ve yakınındaki şehrin adı; bastığınız düğmenin teknik kimliği</td><td>Olay olarak, takma numarayla birlikte. Tıklamanın koordinatı ve düğmenin yazısı kaydedilmez.</td></tr>
 <tr><td><strong>Hangi siteden geldiğiniz</strong></td><td>Yalnız alan adı (ör. google.com) ya da paylaşılan bağlantıdaki kaynak etiketi. Geldiğiniz sayfanın tam adresi ve orada ne aradığınız kaydedilmez.</td></tr>
 <tr><td><strong>Sonuç vermeyen aramalarınız</strong></td><td>Atlastaki arama ve tarih kutularına yazıp sonuç bulamadığınız metin (en çok 60 karakter), eksiklerimizi görmek için. Sonuç veren aramalar ve başka yere yazdığınız metinler kaydedilmez; “@” ya da uzun numara içeren metin gönderilmez. Lütfen arama kutularına kişisel bilgi yazmayın.</td></tr>
 <tr><td><strong>Sayfa hataları</strong></td><td>Sayfada oluşan teknik hatanın kısa iletisi, dosya adı ve satırı; adresler ve e-postalar iletiden silinir.</td></tr>
 <tr><td>Rastgele <strong>oturum numarası</strong></td><td>Yalnız o sekme açıkken tarayıcınızda durur (sessionStorage); aynı ziyaretteki olayları birleştirmek içindir.</td></tr>
-<tr><td>Kaba ülke (iki harf, ör. TR)</td><td>Sunucunun bağlantıdan türettiği ülke kodu; <strong>IP adresiniz ve şehriniz tablolarımıza yazılmaz</strong>. Barındırma altyapısı (Supabase, Cloudflare) bağlantıyı yönlendirirken kendi teknik günlüklerinde IP adresi görebilir; biz bunu istatistik için kullanmayız.</td></tr>
+<tr><td>Ülke (iki harf, ör. TR) ve <strong>yaklaşık şehir</strong></td><td>Sunucu, bağlantı anında IP adresinizden çıkarır; <strong>IP adresiniz tablolarımıza yazılmaz</strong>. Şehir bir tahmindir, yanlış olabilir (ör. cep telefonu bağlantısında ya da VPN'de); bulunamazsa boş kalır. Tarayıcınızdan konum izni istenmez; semtiniz ve kesin konumunuz alınmaz. Olay olarak, takma numarayla birlikte saklanır ve yalnız yönetici görür. Barındırma altyapısı (Supabase, Cloudflare) bağlantıyı yönlendirirken kendi teknik günlüklerinde IP adresi görebilir; biz bunu istatistik için kullanmayız.</td></tr>
 <tr><td>Tarayıcınızda tutulanlar</td><td>Tercihiniz (“evet” ya da “hayır”), takma numara ve son kullandığınız dil. Siz silmedikçe orada kalır.</td></tr>
 <tr><td>Giriş yaptıysanız</td><td>Aynı olaylar hesabınıza (kullanıcı adınıza) bağlanır; aynı tarayıcıdaki giriş yapmadan önceki ziyaretleriniz de aynı numarayla birlikte görünür. Yalnız yönetici görür; yönetici panelinde hesabınızın e-posta adresi de bu kayıtların yanında gösterilir (kayıtların içine yazılmaz). Hesabınızı sildiğinizde hesabınıza bağlı olaylar da silinir.</td></tr>
 </table>
-<p><strong>Saklanmayanlar:</strong> adınız, e-postanız, telefonunuz, IP adresiniz, makine adınız, parmak izi.
+<p><strong>Saklanmayanlar:</strong> adınız, e-postanız, telefonunuz, IP adresiniz, makine adınız, semtiniz ve kesin konumunuz, telefon modeliniz, parmak izi.
 Reklam amaçlı kullanılmaz, kimseyle paylaşılmaz ya da satılmaz; veriyi yalnız site yöneticisi görür.</p>
 <p><strong>Hukukî sebep:</strong> açık rızanız (bildirimde “Kabul”; KVKK m.5/1, GDPR m.6/1-a). Rızayı istediğiniz an
 geri alabilirsiniz: <a href="../?cerez=sifirla">tercihimi sıfırla</a> bildirimi yeniden açar; orada <strong>“Reddet”</strong>
 derseniz bu tarayıcıdaki numaranıza ait kayıtlar da silinir ve numara bırakılır.</p>
-<p><strong>Saklama:</strong> ayrıntılı olay kaydı <strong>12 ay</strong> tutulur; sonra silinir. Yalnız
-“hangi gün kaç kişi” gibi kişi numarası içermeyen günlük özet kalabilir.</p>
+<p><strong>Saklama:</strong> ayrıntılı olay kaydı (yaklaşık şehir ve ekran sınıfı dahil) <strong>12 ay</strong> tutulur; sonra silinir. Yalnız
+“hangi gün kaç kişi” gibi kişi numarası ve şehir içermeyen günlük özet kalabilir.</p>
 <p><strong>Silme / itiraz:</strong> bu tarayıcıdaki numaranıza ait kayıtları şu bağlantıyla anında silersiniz:
 <a href="../?verilerimi_sil=1">verilerimi sil</a>. Giriş yaptıysanız aynı bağlantı hesabınıza bağlı
 kayıtları da siler. Başka yolla silme için: <a href="mailto:iletisim.kronoatlas@gmail.com">iletisim.kronoatlas@gmail.com</a>

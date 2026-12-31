@@ -3,6 +3,9 @@
 Emre'nin sorusu: ziyaretçi hakkında daha fazla ne bilinebilir?
 Bu belge yalnız öneridir. Kod yazılmadı; Emre seçmeden yeni veri toplanmaz.
 
+> **Sonuç (31 Aralık 2026):** Emre yaklaşık şehri istedi; ekran sınıfıyla birlikte ayrı dalda yazıldı.
+> Ayrıntı ve bekleyen ölçüm: `denetim/YONETIM-KARAR-1124.md`, "4. aşama". Aşağısı seçimden önceki öneridir.
+
 ## Kısa cevap
 
 **Şimdilik hiçbir şey eklemeyelim.** "Bu ben miyim, yabancı mı?" sorusunu yeni eklenen cihaz adları çözer:
