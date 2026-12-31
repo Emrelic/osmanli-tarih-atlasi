@@ -17132,21 +17132,14 @@ var PANEL_BASLIK = {
   kapali: "Panel kapali — tikla, GENISLESIN"
 };
 var btnPanel = document.getElementById("btn-panel");
-// 22 Kasım 2026 — Emre (telefon): "Daralt/Genişlet düğmesi alakasız yerde duruyor." Telefonda panel
-// alta yığılır, "daralt" diye bir şey yoktur: düğme KRONOLOJİYİ gizle/göster olur (iki kademe) ve adını
-// taşır ("▾ Kronoloji" açıkken · "▴ Kronoloji" gizliyken) — neyi yönettiği yazıdan anlaşılsın.
-var PANEL_DOKUNMATIK = false;
-PANEL_DOKUNMATIK = !!window.ATLAS_TELEFON;   // görünüm ayarı (index.html başı): telefon görünümü
+// 31 Aralık 2026 — Emre (telefon): düğme, harita ile kronoloji arasındaki sürüklenen çizginin TUTAMAĞI oldu
+// (js/telefon_duzen.js; üç durak orada). Yazısı yok; adı ekran okuyucuya aria-label ile söylenir.
+var PANEL_DOKUNMATIK = !!window.ATLAS_TELEFON;   // görünüm ayarı (index.html başı): telefon görünümü
 if (PANEL_DOKUNMATIK) {
-  PANEL_ETIKET = { genis: "▾ Kronoloji", dar: "▾ Kronoloji", kapali: "▴ Kronoloji" };
+  PANEL_ETIKET = { genis: "", dar: "", kapali: "" };
   PANEL_BASLIK = { genis: "Kronolojiyi gizle (haritayı büyüt)", dar: "Kronolojiyi gizle (haritayı büyüt)", kapali: "Kronolojiyi göster" };
 }
 
-// Yatay telefon = css/telefon.css'teki yatay kuralla AYNI sorgu (kısa ekran, yatay).
-var TELEFON_YATAY_SORGU = "(orientation: landscape) and (max-height: 520px)";
-function telefonYatayMi() {
-  try { return !!(window.matchMedia && window.matchMedia(TELEFON_YATAY_SORGU).matches); } catch (e) { return false; }
-}
 function panelKademeUygula(kademe, tuvaliTazele) {
   if (PANEL_KADEMELER.indexOf(kademe) === -1) kademe = "genis";
   if (PANEL_DOKUNMATIK && kademe === "dar") kademe = "genis";
@@ -17156,6 +17149,7 @@ function panelKademeUygula(kademe, tuvaliTazele) {
   yp.classList.toggle("dar", kademe === "dar");
   btnPanel.textContent = PANEL_ETIKET[kademe];
   btnPanel.title = PANEL_BASLIK[kademe];
+  if (PANEL_DOKUNMATIK) btnPanel.setAttribute("aria-label", PANEL_BASLIK[kademe]);
   btnPanel.setAttribute("aria-expanded", String(!katli));
   // p2/H-0006: panel katlaninca kronoloji tamamen kaybolmasin diye alttaki
   // ozet serit aciliyor; panel geri acilinca serit gereksiz, kapaniyor.
@@ -17173,38 +17167,23 @@ function panelKademeUygula(kademe, tuvaliTazele) {
 // bir tarayici "dar" kademesiyle acilir. Eski anahtar SILINMIYOR: geri
 // alinmasi gerekirse tercih hala orada duruyor.
 (function () {
+  if (PANEL_DOKUNMATIK) return;   // telefonda durağı js/telefon_duzen.js seçer ve hatırlar
   var k = localStorage.getItem("panelKademe");
   if (!k) {
     k = (localStorage.getItem("panelDar") === "1") ? "dar" : "genis";
     localStorage.setItem("panelKademe", k);
   }
-  // 25 Kasım 2026 — Emre: "mobil görünümde site açılınca kronoloji maddeleri sağda görünecek şekilde
-  // varsayılan olarak başlasın; kronoloji düğmesine basınca kapansın, tam ekran harita olsun."
-  // Telefonda açılış HER ZAMAN açık kronolojiyle; düğmeyle kapatmak yalnız o ziyaret içindir.
-  if (PANEL_DOKUNMATIK) k = "genis";
-  // 21 Aralık 2026 — Emre: telefonda YATAY tutuşta site önce tam sayfa harita olarak açılsın; kronoloji
-  // (solda, yan panel) "▴ Kronoloji" düğmesine basınca açılsın. Dikey davranış aynen kalır.
-  if (PANEL_DOKUNMATIK && telefonYatayMi()) k = "kapali";
   panelKademeUygula(k, k !== "genis");
-  // Çevirince: dikeyden yataya geçişte kronoloji kapanır (harita tam), yataydan dikeye geçişte açılır.
-  if (PANEL_DOKUNMATIK && window.matchMedia) {
-    try {
-      var yatayMq = window.matchMedia(TELEFON_YATAY_SORGU);
-      var yatayDegisti = function () { panelKademeUygula(yatayMq.matches ? "kapali" : "genis"); };
-      if (yatayMq.addEventListener) yatayMq.addEventListener("change", yatayDegisti);
-      else if (yatayMq.addListener) yatayMq.addListener(yatayDegisti);
-    } catch (e) { /* medya sorgusu yok */ }
-  }
 })();
 
 btnPanel.addEventListener("click", function () {
+  if (PANEL_DOKUNMATIK) return;   // js/telefon_duzen.js
   var yp = document.getElementById("yanpanel");
   var simdiki = yp.classList.contains("katli") ? "kapali"
               : (yp.classList.contains("dar") ? "dar" : "genis");
   var sonraki = PANEL_KADEMELER[(PANEL_KADEMELER.indexOf(simdiki) + 1) % 3];
-  if (PANEL_DOKUNMATIK) sonraki = (simdiki === "kapali") ? "genis" : "kapali";
   panelKademeUygula(sonraki);
-  if (!PANEL_DOKUNMATIK) localStorage.setItem("panelKademe", sonraki);
+  localStorage.setItem("panelKademe", sonraki);
 });
 
 // Otomatik yakınlaştırma düğmesi
