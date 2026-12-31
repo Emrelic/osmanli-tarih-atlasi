@@ -365,7 +365,7 @@ window.OLAYLAR_EK16 = [
   yer:"Cenova",
   yer_id:"Cenova", kisiler:"Napolyon Bonapart",
   d:"İtalya seferindeki Napolyon'un baskısıyla Haziran 1797 başında geçici bir yönetime devredilen Cenova Cumhuriyeti'nin yerine, 14 Haziran 1797'de Fransız modelinde bir anayasayla 'Ligurya Cumhuriyeti' ilan edildi; asırlık Cenova devleti fiilen Fransa'nın uydu devletlerinden birine dönüştü. Cumhuriyet 1805'te doğrudan Fransa'ya ilhak edilecek, 1815 Viyana Kongresi'yle de Sardinya-Piyemonte Krallığı'na bırakılacaktı.",
-  kaynak:"Treccani, Genova (Enciclopedia Italiana) (https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/) — «nuovo governo democratico installato il 14 giugno» (KASA SALI kuyruğu 35; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak: standart akademik kaynak (Ligurian Republic 1797 tarihyazımı)", ic_not_osmanli3112:"d değişti; dayanak: kayit ici (maddenin başlığı)", duygu:["😔"] },
+  kaynak:"Treccani, Genova (Enciclopedia Italiana) (https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/) — «nuovo governo democratico installato il 14 giugno» (KASA SALI kuyruğu 35; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak: standart akademik kaynak (Ligurian Republic 1797 tarihyazımı)", ic_not_osmanli3112:"d değişti; dayanak: kaydın Treccani «Genova» kaynağı ve başlığı (cumhuriyet; 'dukalık' değil).", duygu:["😔"] },
 
 { kimlik:"m-014394","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", bolge:3, t:"1800-09-05", k:"fetih", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", b:"Malta'nın İngiltere'ye teslimi — iki yıllık Fransız kuşatmasının sonu",

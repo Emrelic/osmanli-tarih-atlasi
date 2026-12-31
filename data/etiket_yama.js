@@ -2207,7 +2207,7 @@ window.ETIKET_YAMA = {
    "guven": "KESIN"
   },
   {
-   "t": "1864-11-08",
+   "t": "1864-11-07",
    "b": "1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi sisteminin düzenlenmesi",
    "kume": "ANA",
    "mevcut_k": "sosyoloji",

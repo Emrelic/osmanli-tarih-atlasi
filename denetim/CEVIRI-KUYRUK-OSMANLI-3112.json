@@ -278,12 +278,16 @@
   {
    "kimlik": "m-009044",
    "dosya": "data/olaylar_2s_0919.js",
-   "t": "1399-02-13",
+   "t": "1399-02-19",
+   "eski_t": "1399-02-13",
    "alanlar": [
+    "t",
+    "gun",
     "d",
     "yer"
    ],
-   "d": "Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'ye bıraktı. Piombino, Suvereto, Scarlino ile Elba, Pianosa ve Montecristo adalarından oluşan Piombino senyörlüğünü kendine ayırdı. Pisa 1399-1402 yıllarında Milano Dükalığı'na bağlı kaldı.",
+   "gun": "19 Şubat 1399",
+   "d": "Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'ye bıraktı. Anlaşma 13 Şubat 1399'da yapıldı, şehir 19 Şubat'ta Milano temsilcisi Antoniolo Porro'ya teslim edildi. Appiani; Piombino, Suvereto, Scarlino ile Elba, Pianosa ve Montecristo adalarından oluşan Piombino senyörlüğünü kendine ayırdı. Pisa 1399-1402 yıllarında Milano Dükalığı'na bağlı kaldı.",
    "yer": "Pisa, Piombino, Elba"
   },
   {
@@ -461,7 +465,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Crnojevići soyundan gelen ve daha önce İstanbul'da İslam'a girip İskender adını almış olan Stanko Crnojević, Zeta'dan daha küçük bir alanı kapsayan Karadağ Sancağı'nın ilk sancakbeyi oldu. Crnojević hanedanının bağımsız hükümdarlığı ise daha 1496'da sona ermişti."
+   "d": "Crnojevići soyundan gelen ve daha önce İstanbul'da İslam'a girip İskender adını almış olan Stanko Crnojević, Zeta'dan daha küçük bir alanı kapsayan Karadağ Sancağı'nın ilk sancakbeyi oldu. Bölge, Crnojević ailesinin direnme gücü tükenince daha önce İşkodra sancağının bir parçası hâline getirilmişti."
   },
   {
    "kimlik": "m-009175",
@@ -879,7 +883,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "93 Harbi'nin ilânından yaklaşık dört hafta sonra Romanya Prensliği bağımsızlığını ilân etti ve savaşa Rusya'nın yanında girdi; Plevne kuşatmasındaki payı Osmanlı yenilgisinde belirleyici oldu. Dört yüz yılı aşkın Eflak ve Boğdan tâbiliği böylece fiilen sona erdi; bağımsızlık Berlin Kongresi'nde (1878) uluslararası tanıma kazandı. Harita bu tarihten itibaren Romanya'yı tâbi değil kendi rengiyle bağımsız devlet olarak gösterir. Bağımsızlık ilanıyla Eflak ve Boğdan'ın tamamı (Yaş, Kalas, İbrail, Yergöğü, Calafat, Botoşani vd.) bağımsız Romanya oldu."
+   "d": "93 Harbi'nin ilânından yaklaşık dört hafta sonra Romanya Prensliği bağımsızlığını ilân etti ve savaşa Rusya'nın yanında girdi; Plevne kuşatmasındaki payı Osmanlı yenilgisinde belirleyici oldu. Dört yüz yılı aşkın Eflak ve Boğdan tâbiliği böylece fiilen sona erdi; bağımsızlık Berlin Kongresi'nde (1878) uluslararası tanıma kazandı. Bağımsızlık ilanıyla Eflak ve Boğdan'ın tamamı (Yaş, Kalas, İbrail, Yergöğü, Calafat, Botoşani vd.) bağımsız Romanya oldu."
   },
   {
    "kimlik": "m-015130",
@@ -906,7 +910,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Osmanlı Şark Ordusu 23 Ekim 1912'de kendisinden üç kat kalabalık Bulgar ordusuna yenildi; Lüleburgaz muharebesinin de kaybedilmesiyle Kasım başında İstanbul'un otuz kilometre batısındaki Çatalca hattına kadar çekildi; başşehir savaşın ilk ayında doğrudan tehdit altına girdi. Aynı günlerde Garp Ordusu 23-24 Ekim'de Kumanova'da Sırplar'a yenildi. Tahsin Paşa da 8 Kasım'da 35.000 kişilik ordusuyla Selânik'te Yunanlılar'a teslim oldu. Bu bozgunlar üzerine 29 Ekim'de Gazi Ahmed Muhtar Paşa kabinesi istifa etti; Selânik'te sürgün hayatı süren II. Abdülhamid 1 Kasım'da İstanbul'a nakledildi. Çatalca hattı savaşın sonuna kadar tutuldu — Rumeli'nin beş yüz yıllık Osmanlı coğrafyası birkaç hafta içinde bu dar şeride indi."
+   "d": "Osmanlı Şark Ordusu 23 Ekim 1912'de kendisinden üç kat kalabalık Bulgar ordusuna yenildi; Lüleburgaz'ın da kaybedilmesiyle İstanbul'un otuz kilometre batısındaki Çatalca hattına kadar çekildi; başşehir savaşın ilk ayında doğrudan tehdit altına girdi. Aynı günlerde Garp Ordusu 23-24 Ekim'de Kumanova'da Sırplar'a yenildi. Tahsin Paşa da 8 Kasım'da 35.000 kişilik ordusuyla Selânik'te Yunanlılar'a teslim oldu. Bu bozgunlar üzerine 29 Ekim'de Gazi Ahmed Muhtar Paşa kabinesi istifa etti; Selânik'te sürgün hayatı süren II. Abdülhamid 1 Kasım'da İstanbul'a nakledildi. Çatalca hattı savaşın sonuna kadar tutuldu — Rumeli'nin beş yüz yıllık Osmanlı coğrafyası birkaç hafta içinde bu dar şeride indi."
   },
   {
    "kimlik": "m-009307",
@@ -1041,15 +1045,6 @@
    ]
   },
   {
-   "kimlik": "m-013000",
-   "dosya": "data/olaylar_ek14.js",
-   "t": "1695-02-06",
-   "eski_t": "1695-01-01",
-   "alanlar": [
-    "t"
-   ]
-  },
-  {
    "kimlik": "m-015505",
    "dosya": "data/olaylar_ek14.js",
    "t": "1850-06-01",
@@ -1061,13 +1056,13 @@
   {
    "kimlik": "m-015805",
    "dosya": "data/olaylar_ek14.js",
-   "t": "1864-11-08",
+   "t": "1864-11-07",
    "eski_t": "1864-06-01",
    "alanlar": [
     "t",
     "gun"
    ],
-   "gun": "8 Kasım 1864"
+   "gun": "7 Kasım 1864"
   },
   {
    "kimlik": "m-012927",
@@ -1330,8 +1325,8 @@
     "yer"
    ],
    "gun": "10 Kasım 1467'den sonra (yerlerin günü bilinmiyor)",
-   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasıyla Van gölü havzası — Van, Bitlis, Bargiri (Muradiye), Hoşap ve Kotur — Karakoyunlu'dan Akkoyunlu idaresine geçti. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu. Aynı değişimle Erciş, Çaldıran, Özalp, Muş, Malazgirt, Erzurum, Pasinler, Aşkale, Kars, Sarıkamış, Çölemerik, Kilise ve Gümüşhane de Akkoyunlu idaresine girdi; Ardahan Samtshe atabeglerine kaldı. Bu yerlerin tek tek alınış günleri bilinmiyor; Cihan Şah'ın ölüm günü en erken gündür.",
-   "yer": "Van, Bitlis, Muradiye (Bargiri), Hoşap, Kotur, Erciş, Çaldıran, Özalp, Muş, Malazgirt, Erzurum, Pasinler, Aşkale, Kars, Sarıkamış, Çölemerik, Kilise, Gümüşhane, Ardahan"
+   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasının ardından Van ve çevresi (Erciş, Kotur) Karakoyunlu'dan Akkoyunlu idaresine geçti; Uzun Hasan aynı yıl Erzurum'u da aldı ve yakınındaki Aşkale de onunla el değiştirdi. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu. Şehirlerin alındığı günler bilinmiyor.",
+   "yer": "Van, Erciş, Kotur, Erzurum, Aşkale"
   },
   {
    "kimlik": "m-013794",
@@ -1764,6 +1759,15 @@
    "d": "Akkoyunlu hükümdarı Karayülük Osman Bey'e esir düşen Kadı Burhâneddin, Sivas'ın teslimi karşılığında serbest bırakılmayı teklif ettiyse de şehir halkı direndi ve sultan surların önünde idam edildi. Sivas ileri gelenleri oğlu Alâeddin Ali Çelebi'yi başa geçirdilerse de Akkoyunlu baskısı karşısında Yıldırım Bayezid'den yardım istediler; Süleyman Çelebi kumandasındaki Osmanlı kuvvetleri Karayülük'ü yenerek şehre hâkim oldu. Böylece Kadı Burhâneddin Devleti tarihe karıştı ve Sivas, Tokat, Niksar ile Kayseri Osmanlı topraklarına katıldı. Aynı tarihte katılan öteki yerler: Kırşehir."
   },
   {
+   "kimlik": "m-009902",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1467-11-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Uzun Hasan üzerine çıktığı seferden kışın bastırması yüzünden dönerken baskına uğrayan Karakoyunlu hükümdarı Cihan Şah, Bingöl ile Kiğı arasında kaçarken öldürüldü. Bu darbeden sonra devlet toparlanamadı; son hükümdar Hasan Ali 1469'da Uzun Hasan'ın oğlu Uğurlu Mehmed tarafından esir alınıp öldürüldü. Doğu Anadolu, Azerbaycan ve Irak'ta bir asra yakın hüküm süren Karakoyunlu hâkimiyeti böylece Akkoyunlulara geçti. Bitlis ise yerel beylerin elinde kaldı ve ancak 1473'te Akkoyunlular'a geçti."
+  },
+  {
    "kimlik": "m-008508",
    "dosya": "data/olaylar_ek5.js",
    "t": "1354-03-02",
@@ -1899,7 +1903,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "28 Mart 1635'te İstanbul'dan hareket eden IV. Murad, 28-29 Temmuz'da Revan'ı kuşattı ve 8 Ağustos'ta kaleyi teslim aldı; ardından boşaltılmış Tebriz'e girerek şehri tahrip ettirdi. Padişah, zaferin anısına Topkapı Sarayı'nda Revan Köşkü'nü inşa ettirdi. Bu sefer, Kanûnî'nin Nahçıvan seferinden sonra bir padişahın bizzat kumanda ettiği ilk büyük doğu harekâtıydı."
+   "d": "28 Mart 1635'te İstanbul'dan hareket eden IV. Murad, 28-29 Temmuz'da Revan'ı kuşattı ve 8 Ağustos'ta kaleyi teslim aldı; ardından boşaltılmış Tebriz'e girerek şehri tahrip ettirdi. Padişah, zaferin anısına Topkapı Sarayı'nda Revan Köşkü'nü inşa ettirdi. Seferde orduya padişahın kendisi kumanda etti."
   },
   {
    "kimlik": "m-012627",
@@ -2450,7 +2454,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Pojun Antlaşması'yla (1805) Dalmaçya'yı alan Fransızlar, 27 Mayıs 1806'da Dubrovnik'i zaptederek küçük tüccar cumhuriyetine son verdi. Böylece 1458'den beri Osmanlı'ya haraç ödeyerek özerkliğini ve ticaret imtiyazlarını koruyan Dubrovnik'in üç buçuk asırlık tâbi statüsü sona erdi; şehir ve cumhuriyetin Mliyet (Mljet) adası haritada doğrudan Fransız idaresine geçer."
+   "d": "Pojun Antlaşması'yla (1805) Dalmaçya'yı alan Fransızlar, 27 Mayıs 1806'da Dubrovnik'i zaptederek küçük tüccar cumhuriyetine son verdi. Böylece 1458'den beri Osmanlı'ya haraç ödeyerek özerkliğini ve ticaret imtiyazlarını koruyan Dubrovnik'in üç buçuk asırlık tâbi statüsü sona erdi; şehir ve cumhuriyetin Mliyet (Mljet) adası doğrudan Fransız idaresine geçti."
   },
   {
    "kimlik": "m-014923",
@@ -2683,17 +2687,6 @@
    "d": "Kızıl Ordu 2 Eylül 1920'de Buhara şehrine girdi ve son Mangıt emiri Âlim Han tahttan uzaklaştırıldı. Emir ülkenin doğusuna, Düşenbe'ye çekildi ve yarım yıl oradan Sovyetlerle mücadeleyi yönetti; Kızıl Ordu Düşenbe'yi 21 Şubat 1921'de aldı, emir daha doğuya ve oradan Afganistan'a geçti. Hanlık resmen 6 Ekim 1920'de ilga edildi."
   },
   {
-   "kimlik": "m-015358",
-   "dosya": "data/olaylar_ek9.js",
-   "t": "1843-04-01",
-   "eski_t": "1843-01-01",
-   "alanlar": [
-    "t",
-    "gun"
-   ],
-   "gun": "Nisan 1843"
-  },
-  {
    "kimlik": "m-016239",
    "dosya": "data/olaylar_ek9.js",
    "t": "1882-11-30",
@@ -2738,7 +2731,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "X. Louis 1316'da öldü; regent V. Philippe, ölümünden 4 gün sonra ölen babasının ölümünden sonra doğan oğul I. Jean'dan sonra kendini kral ilan etti ve 9 Ocak 1317'de Reims'te taç giydi. İlan günü kaynakta yok; burada taç giyme günü esas alınmıştır."
+   "d": "X. Louis 1316'da öldü ve kardeşi Philippe ülkeyi naip olarak yönetmeye başladı. Louis'nin ölümünden sonra doğan oğlu I. Jean yalnız birkaç gün yaşadı. Bunun üzerine Philippe kendini kral ilan etti ve 9 Ocak 1317'de Reims'te taç giydi."
   },
   {
    "kimlik": "m-012098",
@@ -2757,17 +2750,6 @@
     "d"
    ],
    "d": "Troyes Antlaşması'ndan (21 Mayıs 1420) sonra Aralık 1420'de Paris İngiliz-Burgonya hakimiyetine girdi; şehir Nisan 1436'ya dek İngiliz-Burgonya yönetiminde kaldı (1422'den sonra VI. Henry adına). Aynı tarihte elden çıkan diğer yerleşimler: Sevr, Fontainebleau, Saint-Germain-en-Laye, Versailles, Neuilly-sur-Seine (Paris'in çevresi)."
-  },
-  {
-   "kimlik": "m-010032",
-   "dosya": "data/olaylar_fransa_kontrol_1027.js",
-   "t": "1477-01-05",
-   "eski_t": "1477-01-01",
-   "alanlar": [
-    "t",
-    "gun"
-   ],
-   "gun": "5 Ocak 1477'den sonra (yıl teyitli)"
   },
   {
    "kimlik": "m-012812",
@@ -2805,18 +2787,6 @@
     "d"
    ],
    "d": "Fransa ile İspanya arasında Bidasoa'daki Sülün Adası'nda (île des Faisans) 7 Kasım 1659'da imzalanan Pireneler Antlaşması, Roussillon ile Kuzey Cerdagne'ı ve Artois'yı Fransa'ya bıraktı. Perpignan 1642'den, Arras 1640'tan beri fiilen Fransız işgalindeydi; egemenlik ise hukuken antlaşma günüyle el değiştirdi."
-  },
-  {
-   "kimlik": "m-007808",
-   "dosya": "data/olaylar_gezginler.js",
-   "t": "1295-01-01",
-   "eski_b": "Polo'lar yirmi altı yıl sonra Venedik'e dönüyor",
-   "alanlar": [
-    "b",
-    "d"
-   ],
-   "b": "Polo'lar yirmi dört yıl sonra Venedik'e dönüyor",
-   "d": "Trabzon, İstanbul ve Eğriboz üzerinden Venedik'e dönen Polo'lar yirmi dört yılı bulan yolculuğun ardından evlerine varır. Seyahat kitabı sonradan Genova hapsinde yazdırılır."
   },
   {
    "kimlik": "m-010165",

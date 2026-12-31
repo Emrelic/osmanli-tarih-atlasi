@@ -52,11 +52,11 @@ window.OLAYLAR_EK9 = [
 // kırılmalarına yuvarlamıştı. Aşağıdaki maddeler yazıldıktan sonra
 // yerlesimler_afrika.js'te gerçek tarihlerine çekildiler.
 
-{ kimlik:"m-015358","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1843-04-01", kesinlik:"ay", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-015358","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1843-01-01", kesinlik:"ay", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Şelif vadisi ve Tenes'in işgali — Orléansville'in kurulması",
-  gun:"Nisan 1843", yer:"Şelif vadisi, Tenes, Dahra", kisiler:"Mareşal Bugeaud",
+  gun:"1843 (Nisan)", yer:"Şelif vadisi, Tenes, Dahra", kisiler:"Mareşal Bugeaud",
   d:"Abdülkādir'i takip edebilmek için Fransızlar 1843 Nisanında Şelif vadisinin ortasında Orléansville adlı yeni bir şehir kurdular; aynı yıl kıyıdaki Tenes limanı da işgal edildi. Böylece Cezayir ile Vehrân arasındaki iç koridor Fransız denetimine girdi ve Dahra dağlarındaki direniş kuşatıldı. Aynı yılın 16 Mayısında Abdülkādir'in göçer kampı 'smala' tesadüfen bulunup dağıtıldı.", ic_not_d:"Ayı bilinmekle birlikte günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
-  kaynak:"cezayir", ic_not_osmanli3112:"t 1843-01-01 → 1843-04-01: TDV cezayir Orléansville'in kuruluşunu 1843 Nisanına koyar; Tenes'in günü yok ('aynı yıl'), Şelif günüyle birlikte BEYANLI YAKLAŞIKLIK. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", duygu:["😔"], yer_id:"Şelif" },
+  kaynak:"tenes · cezayir", ic_not_osmanli3112:"Nisan 1843'e taşıma geri alındı: okunabilen TDV cezayir metninde Orléansville'in kuruluşu ve ayı bulunamadı; TDV tenes yalnız «1843 yılında Fransa tarafından işgal edildi» der.", duygu:["😔"], yer_id:"Şelif" },
 
 { kimlik:"m-015365","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1843-06-12", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Sîdî Bel Abbès müstahkem kampının kurulması",

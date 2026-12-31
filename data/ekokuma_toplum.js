@@ -93,7 +93,7 @@ window.EKOKUMA_TOPLUM = [
   metin:"Osmanlı şehir idaresi merkezî bir polis/belediye teşkilatına dayanmıyordu; günlük düzen mahalle ölçeğinde, sultan fermanıyla atanan imamın sorumluluğundaydı — imam doğum/ölüm/evlilik kaydı tutar, vergiyi dağıtıp toplar, ikamet izni verirdi. Sistemin en çarpıcı yanı kollektif kefaletti: TDV'nin ifadesiyle mahalle halkı birbirine 'müteselsilen kefil'di, bir olayın zararı bütün mahalleye paylaştırılırdı — bu, devlet gözetimi yerine mahalle içi dayanışmayı güçlendiren bir mekanizmaydı. Bu yapı 1820'lere kadar sürdü; nüfus sayımı ve askere alma kontrolünün sıkılaştığı 1827 sonrasında ikili muhtarlık (biri Müslüman, biri gayrimüslim mahalleler için) uygulaması başladı, muhtarlar zamanla güvenlik/belediye konularında imamın önüne geçti ve 1864 Vilâyet Nizamnâmesi mahalleleri en az elli haneli resmî birimler olarak tanımladı.",
   not:"Bu kurumun kesin kuruluş tarihi TDV'de verilmiyor — İslam/Osmanlı şehirlerinde uzun süredir yerleşik bir gelenek olarak anlatılıyor, tek bir kuruluş ânı yok. `olay:` bu yüzden yalnız dönüşüm maddesine bağlandı: 1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi düzeni (kronolojide 1864 maddesi). Önceki bağ (1827-02-01) o gündeki 'Tımar sisteminin tasfiyesi' maddesine düşüyordu; mahalleyle ilgisi yoktu.",
   kesinlik:"kesin",
-  olay:["1864-11-08|muhtarlık"],
+  olay:["1864-11-07|muhtarlık"],
   kaynak:"TDV: mahalle",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV mahalle + Onur Aydoğdu ve Aziz Tuncer, Tanzimat Sürecinin Dönüştürücü Etkisi ve Mahalle Muhtarlıklarının Kurulması (DergiPark article-file/473750): imam mahalleye yerleşenlerin müteselsil sorumluluğunda mahalleye kefil olurdu; muhtarlık 1829'da İstanbul'da kuruldu, gayrimüslim mahallelerde 1864 Vilayet Nizamnamesi'ne kadar eski yöneticiler görevde kaldı." },
 
@@ -232,7 +232,7 @@ window.EKOKUMA_TOPLUM = [
   metin:"Hat sanatının Osmanlı'daki gelişimi, tek bir 'en iyi' üslûbun değil, birbirini aşan ustaların zincirinin tarihidir — her büyük hattat bir öncekinin üslûbunu öğrenip aşarak kendi ekolünü kurdu.",
   kesinlik:"kesin",
   zincir:[],
-  olay:["1520-01-01|Hamdullah","1695-02-06|Hâfız Osman"],
+  olay:["1520-01-01|Hamdullah","1695-01-01|Hâfız Osman"],
   kaynak:"TDV: hat",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV hat + Hasan ADSAN (yazım pdftotext çıktısında bozuk), Hattat Yahyâ Hilmî Efendi ve Eserleri (DergiPark article-file/1713066, 2021): Şeyh Hamdullah ölümü 926/1520, Hâfız Osman ölümü 1110/1698; kartın 1695 olayı bu kaynakta yoktur." },
 
