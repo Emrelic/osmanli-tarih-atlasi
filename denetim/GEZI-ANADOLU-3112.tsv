@@ -106,3 +106,18 @@ ramazanoglu	1485-05-16#1	1485-05-16	Adana ve Tarsus hâlâ Ramazanoğulları/Mem
 ramazanoglu	1485-05-16#2	1485-05-16	Adana ve Tarsus Osmanlı renginde değil (sefer oku var)	d: 1485-05-16..1486-01-07	eski koşu	data\yerlesimler.js:356
 ramazanoglu	1485-05-16#2	1485-05-16	Adana'nın Osmanlı'ca alınışı aynı gün iki kart (#1 ve #2)	devletler.js:537 ve kronoloji_sinir_beylik3012.js:47	mükerrer	data\kronoloji_sinir_beylik3012.js:47
 ramazanoglu	1488-04-01#1	1488-04-01	Adana ve Tarsus Osmanlı renginde değil	d: 1488-04-01..1488-11-06	eski koşu	data\yerlesimler.js:356
+ramazanoglu	1516-08-24#1	1516-08-24	Adana düz Osmanlı kırmızısı; Ramazanoğulları/tâbi etiketi yok, oysa madde beyliğin Mahmud Bey'e verildiğini söylüyor	Adana 1516-08-24'ten itibaren doğrudan Osmanlı (d:), Ramazanoğlu için v: tâbilik kaydı yok	hata	yerlesimler.js:356
+ramazanoglu	1517-01-22#2	1517-01-22	Adana doğrudan Osmanlı; 'Osmanlı tâbiliğine geçti' değişimi görünmüyor	Adana'da tâbilik (v:) yok; 1516-08-24'ten beri d:	hata	yerlesimler.js:356
+ramazanoglu	1517-01-22#2	1517-01-22	Kart tâbiliği 1517'ye koyuyor, 1516-08-24#1 kartı ise beyliğin 1516'da Selim tarafından verildiğini söylüyor	Maddenin ic_not'u da 1516 diyen kaynakları anıyor	şüpheli	devletler.js:539
+ramazanoglu	1608-01-01#1	1608-01-01	'Doğrudan Osmanlı eyaletine dönüştürüldü' deniyor; haritada değişim yok	Adana 1516'dan beri doğrudan Osmanlı; 1608'de kırılma yok	hata	yerlesimler.js:356
+karesi	1330-01-01#1	1330-01-01	'Demirhan Bey tahta çıktı' (1330)	1328 kartında Demirhan zaten bey	şüpheli	devletler.js:550
+karesi	1345-01-01#2	1345-01-01	Çanakkale yöresi de Osmanlı kırmızısı	Çanakkale 1359-01-01'e dek karesi	eski koşu	yerlesimler.js:160
+kibris-krallik	1291-05-18#1	1291-05-18	Akka'nın düşüşü anlatılıyor; kamera Kıbrıs'ta, Akka kadraj dışı	-	kamera	devletler.js:1251
+kibris-krallik	1365-10-09#2	1365-10-09	İskenderiye yağması aynı gün iki ayrı kart (#1 ve #2)	İki ayrı dosyada aynı olay	mükerrer	kronoloji_memluk.js:151
+kibris-krallik	1373-01-01#1	1373-01-01	'Cenevizliler Magosa'ya girdi' (01-01 yer tutucu); Magosa bu gün Kıbrıs boyalı	Magosa Ceneviz'e 1373-10-01'de geçiyor; kart günü kırılmadan 9 ay önce	şüpheli	yerlesimler.js:625
+kibris-krallik	1374-01-01#1	1374-01-01	Magosa Kıbrıs boyalı	Magosa 1373-10-01..1464-01-20 cenova	eski koşu	yerlesimler.js:625
+kibris-krallik	1374-01-01#1	1374-01-01	'Girne ve Magosa'nın kalanı Ceneviz egemenliğine girdi'; Girne Kıbrıs boyalı	Girne 1281-01-01..1489-02-26 kibris-krallik (madde metni de şüpheli olabilir)	hata	yerlesimler.js:1974
+kibris-krallik	1426-07-07#1	1426-07-07	Janus'un esareti ikinci kez kart; 06-01#1 kartı Lefkoşa'nın düşüşü ve esareti Haziran'da anlatıyor	Aynı olay iki kart, günleri farklı (06-01 / 07-07)	mükerrer	kronoloji_memluk.js:245
+kibris-krallik	1464-01-01#1	1464-01-01	James/Jacques'ın Charlotte'un yerini alması 1460 kartında 'bertaraf etti', burada 1464 (Charlotte 1463'te kaçtı)	İki kart aynı taht değişimini farklı yıla koyuyor	şüpheli	devletler.js:1257
+kibris-krallik	1464-01-20#1	1464-01-20	Magosa'nın iadesi: öncesinde haritada Magosa hiç Ceneviz görünmedi	Magosa 1373-10-01..1464-01-20 cenova	eski koşu	yerlesimler.js:625
+kibris-krallik	1468-07-30#1	1468-07-30	Kamera z3.2: bütün Avrupa-Afrika; Kıbrıs seçilmiyor	odak_yer yalnız Venedik	kamera	devletler.js:1258
