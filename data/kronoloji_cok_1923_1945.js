@@ -480,7 +480,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   b:"Mayıs Darbesi: Piłsudski yönetimi ele geçirdi",
   tur:"rejim",
   onem:4,
-  dunya:3,
+  dunya:2,
   kapsam:"ic",
   etiket:["darbe", "rejim", "konu-siyasi"],
   taraflar:["polonya"],

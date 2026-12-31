@@ -19,12 +19,12 @@ window.OLAYLAR_AVMAC_C_1029 = [
 
 { kimlik:"m-017385","toprak":true,  bolge:3, t:"1918-11-11",
   b:"İmparator I. Karl devlet işlerine katılmaktan vazgeçtiğini bildirdi (Avusturya için)",
-  tur:"hukumdar", onem:5, dunya:3, kapsam:"dis",
+  tur:"hukumdar", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"İmparator I. Karl",
   d:"Karl, Avusturya'daki devlet işlerine katılmaktan vazgeçtiğini 11 Kasım 1918'de bildirdi; tahttan açıkça feragat etmedi. Ertesi gün Geçici Millî Meclis cumhuriyet biçimini ilân etti. Macaristan için ayrı bildiri (Eckartsau) 13 Kasım tarihlidir. Savaşın kaybıyla imparatorluk halklarına ayrıldı; 1526'da Mohaç'tan sonra kurulan miras dört yüzyıla yakın bir süre sonra dağıldı.",
   ic_not:"TARİH ÇELİŞKİSİ: Parlament Österreich 'Geburt der Republik' 11 Kasım 1918 der; TDV avusturya aynı çekilişi 18 Kasım diye verir ('İmparatorun 18 Kasım’da devlet işlerinden çekildiğini açıklamasıyla'). Parlamento kaynağı olay günüdür, esas alındı; TDV'nin 18 Kasım'ı burada beyan edilir (TDV esas ilkesi: çelişki iki kaynağıyla görünür kalır).",
-  kaynak:"Parlament Österreich 'Geburt der Republik' (parlament.gv.at/verstehen/historisches/1918-1945/geburt-der-republik) · TDV avusturya (18 Kasım) · Der Erste Weltkrieg / Die Welt der Habsburger: \"In November 1918, the Habsburg monarchy came to an end\" · TDV `avusturya`: \"Savaş her iki imparatorluğun da yıkılması ile sonuçlanmış\" · Dikkat: GÜN DOĞRULANMADI", ic_not_ikiz:"IKIZ-3112: kronoloji_habsburg.js 1918-11-11 «I. Karl'ın devlet işlerinden çekilmesi ve monarşinin sonu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_kaynak: (mevcut künyenin tarihi korundu)", ic_not_puan:"SART-3112: dunya 3, bağımsız denetim kararı; «ikisinin büyüğü» kuralının istisnası. Silinen kayıt (dunya 5) monarşinin sonunu, bu madde Karl'ın çekilme bildirisini anlatır." },
+  kaynak:"Parlament Österreich 'Geburt der Republik' (parlament.gv.at/verstehen/historisches/1918-1945/geburt-der-republik) · TDV avusturya (18 Kasım) · Der Erste Weltkrieg / Die Welt der Habsburger: \"In November 1918, the Habsburg monarchy came to an end\" · TDV `avusturya`: \"Savaş her iki imparatorluğun da yıkılması ile sonuçlanmış\" · Dikkat: GÜN DOĞRULANMADI", ic_not_ikiz:"IKIZ-3112: kronoloji_habsburg.js 1918-11-11 «I. Karl'ın devlet işlerinden çekilmesi ve monarşinin sonu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_kaynak: (mevcut künyenin tarihi korundu)", ic_not_puan:"SART-3112: dunya 3, bağımsız denetim kararı. Silinen kayıt (dunya 5) monarşinin sonunu, bu madde Karl'ın çekilme bildirisini anlatır." },
 
 { kimlik:"m-017392","toprak":true,  bolge:2, t:"1918-11-13",
   b:"Karl'ın Eckartsau bildirisi: Macaristan devlet işlerine katılmaktan vazgeçti, memurları bağlılık yeminlerinden çözdü",
@@ -114,7 +114,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
 
 { taraflar: ["sovyet-rusya", "almanya"], kimlik:"m-018445","toprak":true,  bolge:1, t:"1945-04-13",
   b:"Kızıl Ordu Viyana'yı ele geçirdi — Viyana Savaşı sona erdi",
-  tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+  tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"Fyodor Tolbukhin",
   d:"30 Mart'ta Avusturya topraklarına giren Kızıl Ordu 5 Nisan 1945'te Viyana'nın batı kenarına ulaştı; 13 Nisan saat 14'te Sovyet komutanlığı çatışmanın bittiğini bildirdi. Renner'in geçici hükûmeti iki hafta sonra, 27 Nisan'da Avusturya'nın bağımsızlığını ilân etti (haritada Viyana zinciri 27 Nisan'da Almanya'dan II. Cumhuriyet'e döner). Ülkenin doğusu da Sovyet denetimindeydi.",

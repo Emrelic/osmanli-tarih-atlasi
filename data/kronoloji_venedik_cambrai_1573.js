@@ -48,7 +48,7 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Korfu» (islamansiklopedisi.org.tr/korfu) — «18 Rebîülevvel 944’te (25 Ağustos 1537) Korfu adasına asker ve top çıkardı» · «kuşatma kaldırıldı (30 Rebîülevvel / 6 Eylül)»",
   ic_not:"Hicrî 30 Rebîülevvel 944 ↔ 6 Eylül 1537 (TDV, Jülyen). Tek akademik kaynak. Kuşatmanın başı atlasta m-011002 (1537-08-25)." },
 
-{ kimlik:"m-038732","toprak":true,  t:"1566-11-01", kesinlik:"ay", devlet:"naksa-dukaligi", devletler:["naksa-dukaligi","osmanli"], b:"Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti", tur:"hukumdar", onem:5, dunya:2, kapsam:"dis", yer_id:"Nakşa",
+{ kimlik:"m-038732","toprak":true,  t:"1566-11-01", kesinlik:"ay", devlet:"naksa-dukaligi", devletler:["naksa-dukaligi","osmanli"], b:"Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti", tur:"hukumdar", onem:4, dunya:2, kapsam:"dis", yer_id:"Nakşa",
   etiket:["siyaset","konu-siyasi"],
   d:"Son Crispo dükü IV. Giacomo, tebaasının şikâyetleri üzerine azledildi ve Kasım 1566'da adadan ayrıldı. Düklük, Kiklad adalarıyla birlikte II. Selim'in gözdesi Portekiz asıllı Yahudi sarraf Yasef Nasi'ye verildi. Nasi adaya hiç ayak basmadı, vekili Francesco Coronello aracılığıyla yönetti. Naksa'daki 359 yıllık Latin siyasî varlığı böylece fiilen bitti.",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Nakşa» (islamansiklopedisi.org.tr/naksa) — «Cemâziyelevvel 974’te (Kasım 1566)»; «düklük Yasef Nasi’ye verildi (974/1566)» · W. Miller, The Latins in the Levant (1908), s. 635-637 (okundu 31.12.2026) · Jewish Encyclopedia, 'Nasi, Joseph, Duke of Naxos', https://www.jewishencyclopedia.com/articles/11333-nasi-joseph-duke-of-naxos (yıl; gün yok)",

@@ -59,7 +59,7 @@ window.OLAYLAR_P0050 = [
   kaynak:"dubrovnik + F. Bona, Kolo 2/2008 (Matica hrvatska) + Državni arhiv u Dubrovniku HR-DADU-310" },
 
 // ── Sırbistan Krallığı 1882 ───────────────────────────────────────
-{ kimlik:"m-016245","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", bolge:4, t:"1882-03-06", k:"siyaset", kapsam:"dis", etiket:["siyaset","konu-siyasi"],
+{ kimlik:"m-016245","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", bolge:4, t:"1882-03-06", k:"siyaset", kapsam:"dis", etiket:["siyaset","konu-siyasi"],
   b:"Sırbistan Krallığı'nın ilânı — eski Osmanlı tâbii prenslik krallığa dönüştü",
   gun:"6 Mart 1882 (Sırp takvimiyle 22 Şubat)",
   yer:"Belgrad, Niş, Semendire, Kragujevac", yer_id:"Belgrad",

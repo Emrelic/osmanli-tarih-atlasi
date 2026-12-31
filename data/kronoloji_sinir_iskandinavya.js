@@ -29,7 +29,7 @@ window.KRONOLOJI_SINIR_ISKANDINAVYA = [
   ic_not_d:"Seçim günü 2 Mart, belge günü 5 Mart 1460; Ribebrevet'in günü alındı. Holstein 1474'e dek kontluk, o yıl dukalığa yükseldi. Önceki zincir Kiel'i 1281'den almanya'da, Flensburg'u danimarka'da tutuyordu.",
   kaynak:"Danmarkshistorien (lex.dk), «Ribebrevet, 5. marts 1460» https://danmarkshistorien.lex.dk/Ribebrevet,_5._marts_1460 ; «De danske konger som hertuger af Slesvig og Holsten 1460-1864» https://danmarkshistorien.lex.dk/De_danske_konger_som_hertuger_af_Slesvig_og_Holsten_1460-1864" },
 { kimlik:"m-013583","toprak":true,  odak_yer:["Lappeenranta"], t:"1743-08-18", devlet:"rusya", devletler:["rusya","isvec"],
-  b:"Åbo Antlaşması — Lappeenranta ve Kymi nehri doğusu Rusya'ya geçti", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Lappeenranta",
+  b:"Åbo Antlaşması — Lappeenranta ve Kymi nehri doğusu Rusya'ya geçti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Lappeenranta",
   etiket:["sinir","antlasma","toprak-kazanc","konu-siyasi","isvec","rusya"],
   d:"1741'de Villmanstrand'da yenilen İsveç, Åbo Antlaşması'yla güneydoğu Finlandiya'da Kymi nehrinin doğusundaki toprakları (Lappeenranta dahil) Rusya'ya bıraktı. Nystad (1721) Lappeenranta'yı İsveç'te bırakmıştı; kasaba 1743'ten Rusya'ya aittir. Yenilgi, savaşı kışkırtan Şapkalar partisini iç siyasette zor durumda bıraktı.",
   ic_not_d:"Önceki zincir Lappeenranta'yı 1721-08-30'da (Nystad'ın Jülyen günü) Rusya'ya veriyordu; Nystad yalnız Viipuri ve Käkisalmi çevresini devretti. Düzeltildi.",

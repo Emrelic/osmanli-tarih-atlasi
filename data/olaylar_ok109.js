@@ -230,9 +230,9 @@ window.OLAYLAR_OK109 = [
   },
 
   // ── ONCE1281-EISENSTADT-1005 (M-5834 ②) — Burgenland'ın fiilî devri ──────────
-  { kimlik:"m-017669","toprak":true,  dunya:2, bolge_onem:3, puan_s:"v2", tur:"toprak-kazanc", bolge:2,
+  { kimlik:"m-017669","toprak":true,  dunya:1, bolge_onem:3, puan_s:"v2", tur:"toprak-kazanc", bolge:2,
     t: "1921-11-13", k: "toprak-kazanc", etiket: ["siyaset", "toprak-kazanc", "konu-askeri", "konu-siyasi"],
-    kapsam:"dis", onem:4, b: "Avusturya Bundesheer'i Burgenland'a girdi — Trianon'un Avusturya'ya bıraktığı toprak fiilen devralındı", yer_id:"Eisenstadt (Kismarton)",
+    kapsam:"dis", onem:3, b: "Avusturya Bundesheer'i Burgenland'a girdi — Trianon'un Avusturya'ya bıraktığı toprak fiilen devralındı", yer_id:"Eisenstadt (Kismarton)",
     gun: "13 Kasım 1921",
     yer: "Eisenstadt, Burgenland",
     d:"Trianon (1920) ve Saint-Germain (1919) Batı Macaristan'ın Almanca konuşulan şeridini Avusturya'ya bırakmıştı; 28 Ağustos 1921'deki ilk devralma denemesi, bölgeyi aylarca elinde tutan Macar gönüllü birliklerinin direnişiyle başarısız oldu. Venedik Protokolü'nden (13 Ekim 1921) sonra Müttefik Genel Komisyonu 11 Kasım'da Bundesheer'in girişini onayladı ve kuzey Burgenland iki gün sonra devralınmaya başlandı; devir 3 Aralık 1921'de tamamlandı, Sopron bölgesi halk oylamasıyla Macaristan'da kaldı. Bölgenin merkezi Eisenstadt Avusturya'da kaldı.", ic_not_d:"Trianon (1920) ve Saint-Germain (1919) Batı Macaristan'ın Almanca konuşulan şeridini Avusturya'ya bırakmıştı; 28 Ağustos 1921'deki ilk devralma denemesi Macar düzensiz birliklerinin direnişiyle başarısız oldu. Venedik Protokolü'nden (13 Ekim 1921) sonra Müttefik Genel Komisyonu 11 Kasım'da Bundesheer'in girişini onayladı ve kuzey Burgenland iki gün sonra devralınmaya başlandı; güney 6 Aralık 1921'de devralındı, Sopron bölgesi halk oylamasıyla Macaristan'da kaldı. Gün bölge günüdür; Eisenstadt'a özgü giriş günü bulunamadı.",
@@ -344,7 +344,7 @@ window.OLAYLAR_OK109 = [
 
   { taraflar: ["yugoslavya", "macaristan-naiplik"], kimlik:"m-017492","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
     t: "1919-08-12", k: "isgal", etiket: ["isgal", "konu-askeri"],
-    kapsam:"dis", onem:3, b: "SHS ordusu Prekmurje'ye girdi — Murska Sobota ve Lendava Macar idaresinden çıktı", yer_id:"Murska Sobota",
+    kapsam:"dis", onem:2, b: "SHS ordusu Prekmurje'ye girdi — Murska Sobota ve Lendava Macar idaresinden çıktı", yer_id:"Murska Sobota",
     gun: "12 Ağustos 1919",
     yer: "Murska Sobota, Lendava (Alsólendva)",
     d: "Sırp-Hırvat-Sloven Krallığı birlikleri 12 Ağustos 1919'da Mura nehrinin ötesindeki Prekmurje'ye girdi; bölgede Macar idaresi o gün sona erdi. Hukukî devir 1920 Trianon Antlaşması ile gerçekleşti. Harekât, Macar Sovyet Cumhuriyeti'nin çöküşünün hemen ardından geldi.",
