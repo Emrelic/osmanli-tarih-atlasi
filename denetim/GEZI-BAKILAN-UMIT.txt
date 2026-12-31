@@ -106,3 +106,17 @@ tubu-tibesti	1890-08-05#1	2026-12-31
 tubu-tibesti	1899-01-01#1	2026-12-31
 tubu-tibesti	1899-03-21#1	2026-12-31
 tuareg-ivellemmedan	1281-01-01#1	2026-12-31
+tuareg-ivellemmedan	1826-01-01#1	2026-12-31
+tuareg-ivellemmedan	1893-01-01#1	2026-12-31
+tuareg-ivellemmedan	1896-01-01#1	2026-12-31
+tuareg-ivellemmedan	1899-01-01#1	2026-12-31
+tuareg-air	1405-01-01#1	2026-12-31
+tuareg-air	1461-01-01#1	2026-12-31
+tuareg-air	1850-01-01#1	2026-12-31
+tuareg-air	1906-01-01#1	2026-12-31
+tuareg-adag	1281-01-01#1	2026-12-31
+tuareg-adag	1894-01-01#1	2026-12-31
+tuareg-adag	1899-01-01#1	2026-12-31
+tsvana	1700-01-01#1	2026-12-31
+tsvana	1800-01-01#1	2026-12-31
+tsvana	1852-08-28#1	2026-12-31
