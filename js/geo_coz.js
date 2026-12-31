@@ -545,7 +545,12 @@
       PD[h].erken = true;
       pKuyruk = pKuyruk.concat(pGerekenler(PD[h], Math.floor(yil)));
     }
+    // Hepsi birden: app.js çalışırken ana iş parçacığı dolu, hat boştur; sırayla istense
+    // sonraki dilimler haritanın kurulmasını beklerdi.
+    var eszaman = P_ESZAMAN;
+    P_ESZAMAN = pUcta + pKuyruk.length;
     pPompala();
+    P_ESZAMAN = eszaman;
     return true;
   };
   kok.parcaBirak = function () {
@@ -597,7 +602,17 @@
       kok.addEventListener("load", function () { ilkKareSonra(pBasla); });
       // app.js ilk haritayı doğrudan bu günle kurar (1281'i kurup atmaz).
       var gAcilis = acilisGunu();
-      if (gAcilis && kok.parcaErken(parseInt(gAcilis, 10))) kok.ACILIS_ILK_GUN = gAcilis;
+      if (gAcilis && kok.parcaErken(parseInt(gAcilis, 10))) {
+        kok.ACILIS_ILK_GUN = gAcilis;
+        // app.js'in ilk harita için isteyeceği dosyalar (nehirler; tâbi hatları) aynı adresle öne alınır.
+        var yG = parseInt(gAcilis, 10), one = ["altlik_nehir"];
+        if (yG >= 1300 && yG < 1923) one.push("petek_govde_ust", "petek_govde_parca");
+        one.forEach(function (ad) {
+          var l = kok.document.createElement("link");
+          l.rel = "preload"; l.as = "script"; l.href = "data/" + ad + ".js" + surumEki();
+          kok.document.head.appendChild(l);
+        });
+      }
     } else {
       pBasla();
     }
