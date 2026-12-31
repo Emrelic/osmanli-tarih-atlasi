@@ -18,6 +18,9 @@ Danzig'in peteği bütün Baltık kıyısını kaplıyor, Polonya denize çıkm�
 Puck · Kartuzy · Tczew · Wejherowo · Gdynia (yalnız var olduğu yıllar; kuruluş günü kaynaktan).
 Nokta eklendiğinde etkisi koşu 1231'den sonraki ilk tam koşuda görünür. Almanca adlarla (Putzig, Karthaus, Dirschau, Neustadt) mükerrer taraması eklemeden önce yapılmalı.
 
+**Weimar ve Wiesbaden** da veride yok (ad araması, 31.12.2026). Bu yüzden Saksonya-Weimar ve Nassau haritada hiç görünmüyor;
+nokta eklenirken iki künyenin `d:` dönemleri de yazılmalı.
+
 ## 3. Hilal biçimli dilimler: HÜKÜM BEKLİYOR
 
 | Gün | Yer | Görüntü |
