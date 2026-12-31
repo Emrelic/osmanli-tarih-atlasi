@@ -637,9 +637,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Encyclopedie van Zeeland «Terneuzen» ve «Hulst»" },
 
 { kimlik:"m-014720","toprak":true,  t:"1814-02-02", devlet:"hollanda", devletler:["hollanda","fransa-cumhuriyet"], sinir_id:"",
-  b:"Terneuzen'de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
+  b:"Terneuzen’de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
   etiket:["konu-siyasi","hollanda","fransa-cumhuriyet"],
-  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.",
+  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794’ten beri süren Fransız yönetimi 2 Şubat 1814’te bitti, Terneuzen yeniden kurulan Hollanda devletinin denetimine girdi. Bölgenin Hollanda’ya verilmesi 30 Mayıs 1814 Paris Antlaşması’yla kesinleşti.",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
 

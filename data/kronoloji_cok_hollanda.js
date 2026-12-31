@@ -146,13 +146,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   kaynak:"Parlement.com (Universiteit Leiden, PDC), 'Hoofdstuk I Proloog: het einde van de oude Republiek': \"de Pruisische interventie van 1787\"; Willem V'in \"in 1787\" Lahey'e dönüşü",
   celiski:"TDV `hollanda`: \"Prusya, Felemenk Cumhuriyeti’ni işgal etti (1786)\" ↔ Parlement.com: \"Pruisische interventie van 1787\". Tarih alanında akademik Hollanda kaynağının yılı kullanıldı; TDV'nin yılı burada beyan edildi, silinmedi." },
 
-{ kimlik:"m-014259","toprak":true,  t:"1795-05-16", b:"Lahey Antlaşması — Batav Cumhuriyeti Fransa'nın nüfuzuna girdi", tur:"antlasma",
-  onem:4, dunya:2, kapsam:"dis", etiket:["antlasma","ittifak","konu-diplomasi"],
-  devlet:"batav-cumhuriyeti", devletler:["batav-cumhuriyeti","fransa-cumhuriyet"], yer_id:"",
-  gun:"16 Mayıs 1795 (Parlement.com)",
-  yer_kon:[52.0799,4.3133],
-  d:"Aralık 1794 - Ocak 1795 kışında donmuş nehirleri geçen Fransız ordusu ülkeyi işgal etmiş, V. Willem 18 Ocak'ta İngiltere'ye kaçmıştı. Lahey Antlaşması'yla yeni Batav Cumhuriyeti Fransa'ya bağlandı ve ülke fiilen Fransız nüfuzuna girdi.",
-  kaynak:"Parlement.com, 'Bestuur in de Bataafs-Franse tijd (1795-1813)': \"Door het Haags Verdrag van 16 mei 1795 kwamen de Nederlanden onder Franse invloed\"; Fransız işgali \"december 1794\"; V. Willem'in \"18 januari 1795\" kaçışı" },
 
 { kimlik:"m-014328","toprak":false,  t:"1798-01-01", b:"Batav Cumhuriyeti'nin Mısır seferini desteklemesi — Osmanlı ilişkileri kesildi", tur:"diplomasi",
   onem:3, dunya:1, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
