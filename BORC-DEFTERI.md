@@ -4197,3 +4197,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-NAMUR-3112-2: Namur şehrinin 5 Haziran 1692 günü tek kaynaktan (Dangeau, IV, s. 97-98). M. Virol, «Le siège de Namur de 1692», XVIIe siècle 2005/3 Cairn’de 403 verdi, okunmadı. Mons’un 1697’de boşaltıldığı gün de okunmadı; dilim Ryswick imzasında (20 Eylül 1697) bitiyor.
 - [ ] B-DUZELT-NAMUR-3112-3: B-KASA-1223-2’nin m-012967 ve m-012986 satırları çözüldü (akademik kaynak yazıldı); o borçta kalanlar m-012264, m-012707, m-012786, m-012851.
 - [ ] B-KAMERA-LEJANT-3112-DIL (31.12.2026, js): yabancı dilde lejant yüksekliği Türkçe metinle ölçülüyor; çeviride satır kırılırsa kamera kaçışı yaklaşık 15 px eksik kalır.
+
+## KASA 31.12.2026 — post-it #709 #726 #738 #674 #663 #744 (dal gezi-kafkas-3112)
+
+- [ ] B-POSTIT-KASA-3112-1 (#738 Zemâr): 1338-1389 sahibi ve 1454-1517 Tâhirî dönemi için Zemâr'ı adıyla anan kaynak BULUNAMADI; 1547 sonrası günler San'a'dan devralındı (beyanlı). TDV «Zemâr», «Tâhirîler», «Resûlîler» OKUNMADI (KASA'da 403).
+- [ ] B-POSTIT-KASA-3112-2 (#709 Misiones): 1876-1919 arası kuzeydoğuda kaynaklı yerleşim BULUNAMADI. San Pedro, Bernardo de Irigoyen (11.07.1921) ve Puerto Iguazú (1901/1902) teyitsiz aday: yalnız haber ve turizm siteleri.
+- [ ] B-POSTIT-KASA-3112-3 (#726 Trat): 1907 fiilî teslim günü (6 Temmuz adayı, yalnız popüler kaynak) ve 1822 öncesi varlık için akademik kaynak BULUNAMADI. Kasetsart J. Soc. Sci. 6/1 (1985) taranmış görüntü, OKUNAMADI.
+- [ ] B-POSTIT-KASA-3112-4 (#674): Marijampolė işgalinin bitiş günü ve 1914 sonbaharındaki ilk işgal (aday 16.09-3.10.1914, kişisel site) hakemli kaynakta BULUNAMADI.
+- [ ] B-POSTIT-KASA-3112-5 (MOTOR LİSTESİ, genel koordinatörde): Menorka emirliği (#663) · Tokat, Şeyh Necib 1381-1385 ve Kayseri, Ömeroğlu Cüneyd 1381-1384 (#744) · Lübeck'in 1806 sonrası adı.
+- [ ] B-POSTIT-KASA-3112-6: bu altı notun verisi için `denetle` KOŞTURULMADI (kapı bekletiliyor, bellek çekimde); KASA kapısında ölçülecek.
