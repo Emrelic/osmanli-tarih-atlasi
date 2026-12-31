@@ -1,0 +1,243 @@
+bulgu_no	hukum	gerekce	dosya_satir
+S1	yanlis-alarm	Kaynak yalnız ay veriyor (Ağustos 1863) ve madde kesinlik=yil beyanlı.	
+S2	yanlis-alarm	Kaynak yalnız ay veriyor (Nisan 1415); d yıl düzeyini açıkça beyan ediyor.	
+S3	kaynak-gerekir	d 'on ikiye (fiilen on)' diyor, başlık 'on çevre'; kendi kaynak alanı bu ayrıntının EB'de olmadığını yazıyor.	
+S4	kaynak-gerekir	8 Mayıs belgenin taşıdığı tarih, 25 Mayıs fiilî çıkarılış olabilir; m-033781 ic_not 25 Mayıs'ın teyidini açık bırakıyor.	
+S5	yanlis-alarm	Aday gün 25 Haziran okunmamış; yıl yer tutucusu ic_not'ta beyanlı.	
+S6	dogru	1849'dan 1871 birleşmesine 22 yıl var.	kronoloji_almanya.js:479
+S7	yanlis-alarm	Temmuz ay hassasiyeti; 14 Temmuz yalnız ikincil kaynaklı olduğu için bilerek yazılmamış.	
+S8	dogru	Tahta çıkış 15 Haziran 1888, ziyaret 1889; 'altı ay sonra' tutmuyor.	kronoloji_almanya.js:589
+S9	kaynak-gerekir	TDV bagdat-demiryolu esas imtiyazı 21 Ocak 1902'ye, TDV almanya 5 Mart 1903 antlaşmasını anıyor; 1903 metninin niteliği veriden anlaşılmıyor.	
+S10	yanlis-alarm	Kaynak yalnız ayı veriyor, yıl başı damgası proje kuralına uygun bilinçli yer tutucu.	
+S11	dogru	'Elli asırlık' beş bin yıl demektir; imparatorluk 1871-1918 arası yaklaşık yarım asır.	kronoloji_almanya.js:688
+S12	dogru	11 Ağustos Meclis kabulü değil imza günü; kabul 31 Temmuz maddesinde.	kronoloji_almanya.js:696
+S13	dogru	Jeseník Ekim 1938'de Südet bölgesiyle Almanya'ya geçmişti, Protektoraya girmedi.	kronoloji_sinir_halef_1923_2000.js:20
+S14	dogru	Güney Dobruca 1940'ta kazanıldı, '1941-44 kazanımları' içinde değil.	kronoloji_cok_1923_1945.js:3876
+S15	yanlis-alarm	Gün alanı yalnız Nisan 1941 (yıl başı bilinçli); yerleşimdeki 20 Nisan yalnız Trakya kaydını tarihliyor.	
+S16	dogru	Atlas hakem kararıyla Bagration başlangıcını 23 Haziran almış, bu d 22 diyor.	olaylar_ek16.js:526
+S17	dogru	Parantez ('Königsberg hariç ... dahil') anlaşılmaz ve '1937 sınırları içindeki bütün Almanya' ile çelişiyor.	kronoloji_sinir_halef_1923_2000.js:54
+S18	dogru	Atlasta yürürlük 16 Temmuz 1920 (Britannica) olarak var; 'bulunamadı' beyanı geçersiz.	kronoloji_sinir_avrupa_bati.js:370
+S19	dogru	Eş madde Jedlicka'ya dayanarak devri 3 Aralık veriyor; 6 Aralık'ın dayanağı kayıtta yok.	olaylar_ok109.js:238
+S20	dogru	Askanier hattı 1415'teki Hohenzollern devrinden önce bitmişti; 1701 sonu Askanier sayılamaz.	devletler.js:26112
+S21	yanlis-alarm	Gün alanı Mart 1939 (yıl başı bilinçli); atlastaki 16 Mart yalnız ikincil kaynaklı işgal günü.	
+S22	dogru	15 Nisan kaynakta yalnız işgal (besetzt); ilhak antlaşması ayrı maddede 26 Nisan.	devletler.js:18738
+S23	dogru	Budin beylerbeyiliği 1541'de kuruldu; János'un ölüm yılına bağlanamaz.	devletler.js:12626
+S24	yanlis-alarm	Diploma 16 Ekim 1690'da çıkarıldı (kronoloji_cok_habsburg MKL alıntısı), 4 Aralık 1691 kabul günü.	
+S25	dogru	Rudolf II. Albrecht'in babası değil; cümle kendi '1308'den sonra' notuyla çelişiyor.	kronoloji_habsburg_a.js:61
+S26	yanlis-alarm	Ay bilindiği hâlde yıl başı yazıldığı ic_not_d'de gerekçeli beyanlı.	
+S27	kaynak-gerekir	6 Kasım + dokuz gün 5 Aralık etmiyor; TDV alıntısı iki sayıyı birlikte taşıyor.	
+S28	yanlis-alarm	1648'de Magdeburg için yalnız veraset beklentisi doğru; düzelecek olan öteki madde (S56).	
+S29	kaynak-gerekir	Venedik/Habsburg kayıtları 5 Mart, kaynak alanı 27 Mart diyor; lehistan ic_not 5 Mart'ı güvensiz sayıyor.	
+S30	dogru	145 yıl Osmanlı yönetiminin süresi, Macar başkentliğinin değil.	olaylar_ek3.js:42
+S31	yanlis-alarm	Ada 1717'de İspanya'ca geri alınmıştı (Cagliari isg kaydı), 1720'de İspanyol işgalinden devredildi.	
+S32	kaynak-gerekir	İki atlas kaydı 13 Eylül, kaynak alanındaki Wien Wiki alıntısı 13 Ağustos; 13 Eylül'ü taşıyan okunmuş kaynak kayıtta yok.	
+S33	dogru	Kaynak patentin gününü (6 Aralık 1774, Gregoryen) veriyor, olay bu nizamnâmenin kendisi.	kronoloji_habsburg.js:421
+S34	yanlis-alarm	Ekim 1813 yalnız İstriya'yı tarihliyor; madde yıl hassasiyeti beyanlı.	
+S35	yanlis-alarm	7 Mart 1821 yalnız Napoli (Rieti) yenilgisi, Piyemonte dahil bastırmanın günü değil.	
+S36	dogru	Kendi kaynak alıntısı 40.000 diyor, d 50.000.	olaylar_avmac_b_1029.js:91
+S37	yanlis-alarm	6 Kasım Beust'un düşüşü; atamanın 13 Kasım olduğu beyanlı.	
+S38	yanlis-alarm	7 Ekim TDV+Hrvatska enciklopedija çift teyitli karar (devletler.js:1606); d farkı beyan ediyor.	
+S39	kaynak-gerekir	28 Ekim-9 Kasım 12 gün; 42 günün neyden sayıldığı (giriş ayı mı yanlış) veriden anlaşılmıyor.	
+S40	yanlis-alarm	4 Eylül komutanlık emrinin günü, devir günü değil (ic_not beyanlı).	
+S41	dogru	Atlas Çekoslovakya ilanını 28 Ekim (11/1918 sayılı yasa) veriyor.	olaylar_ok109.js:105
+S42	dogru	30 Ekim devletin kuruluşu, cumhuriyet 12 Kasım'da ilan edildi (kendi ic_not'u).	olaylar_ok109.js:101
+S43	dogru	1 Kasım iktidarın alınışı; cumhuriyetin resmî ilanı 9 Kasım.	kronoloji_sinir_once1281_geriye.js:328
+S44	dogru	1526'dan 1918'e 392 yıl.	kronoloji_habsburg.js:684
+S45	dogru	Atlasta yürürlük 16 Temmuz 1920 olarak var; 'bulunamadı' beyanı geçersiz.	kronoloji_sinir_avrupa_bati.js:376
+S46	dogru	1301 Ocak'tan 1308 Kasım genel kabulüne yaklaşık sekiz yıl var.	kronoloji_macaristan.js:123
+S47	dogru	V. László babasının ölümünden sonra 1440'ta doğdu, 1439'da on yaşında olamaz.	kronoloji_macaristan.js:218
+S48	dogru	1441'den 1456'ya on beş yıl.	kronoloji_macaristan.js:234
+S49	kaynak-gerekir	Bozgun mu durdurma mı: kayıtlar TDV izladi ve TDV murad-ii arasında ayrışıyor.	
+S50	dogru	Eylül 1848'den Ağustos 1849'a on bir ay.	kronoloji_macaristan.js:718
+S51	dogru	637 yıl atlasın 1281 başlangıcından sayılmış; krallık geleneği d'de bin yıllık.	kronoloji_macaristan.js:879
+S52	dogru	6 Temmuz Köpeczi alıntısıyla kaynaklı; 8 Temmuz maddesinin gün dayanağı gösterilmemiş.	kronoloji_macaristan.js:545
+S53	yanlis-alarm	Kaynak yalnız ayı veriyor, yıl başı damgası proje kuralına uygun bilinçli yer tutucu.	
+S54	dogru	1541 çekilişi arazi/saraydan; Albrecht 1545'e kadar başpiskopos kaldı.	kronoloji_bosluk1219_b.js:64
+S55	yanlis-alarm	Kaynak yalnız ayı veriyor, yıl başı damgası proje kuralına uygun bilinçli yer tutucu.	
+S56	dogru	1648'de yalnız veraset hakkı doğdu; August 1680'e kadar yönetti.	devletler.js:18531
+S57	dogru	Hakemli karar 3 Ekim 1866; künye maddesi yalnız DHM'den 1 Ekim taşıyor.	devletler.js:14599
+S58	yanlis-alarm	Kaynak yalnız ayı veriyor, yıl başı damgası proje kuralına uygun bilinçli yer tutucu. (bulgudaki satır Leeuwarden kaydı; Stavoren kronoloji_sinir_nokta2.js:29).	
+S59	yanlis-alarm	Kaynak yalnız ayı veriyor, yıl başı damgası proje kuralına uygun bilinçli yer tutucu.	
+S60	yanlis-alarm	Kaynak yalnız ayı veriyor, yıl başı damgası proje kuralına uygun bilinçli yer tutucu.	
+S61	dogru	Bu satır doğru çevrilmiş; eş madde Jülyen 16 Temmuz'u çevirmeden taşıyor.	olaylar_ek16.js:672
+S62	dogru	1611'den 1632'deki ölümüne yirmi bir yıl.	kronoloji_isvec.js:139
+S63	dogru	Ne Kristina'nın ne Vasa kolunun süresi otuz yıl.	kronoloji_isvec.js:199
+S64	dogru	27 Mayıs Jülyen; atlas Gregoryen 6 Haziran kullanıyor.	kronoloji_sinir_iskandinavya.js:46
+S65	yanlis-alarm	Geçici feragat; d Senato'nun boyun eğdiğini yazıyor, 1771'de kral olarak ölmesiyle çelişmiyor.	
+S66	dogru	Birlik 4 Kasım 1814'te kuruldu; Kiel'den (Ocak) beri sürmedi.	olaylar_ek16.js:182
+S67	yanlis-alarm	1262 bağlılık yemini, 1281 Jónsbók ile hukuken tamamlanma (devletler.js:8262).	
+S68	kaynak-gerekir	EB1911 1786, Gunnarsson 1787 diyor; veriden seçilemiyor.	
+S69	dogru	Aynı oylama için 'evet' sayısı uyuşmuyor; kesin rakam snl kaynaklı maddede.	olaylar_ek16.js:182
+S70	kaynak-gerekir	USHMM 'until June 9', öteki madde 10 Haziran'a dek; teslim günü için ayrı kaynak yok.	
+I1	ikiz		kronoloji_sinir_benelux.js:31 | kronoloji_cok_senkron_0930.js:279
+I2	ikiz	B ADB; Stavoren bilgisi A'dan korunmalı	devletler.js:18399 | kronoloji_sinir_benelux.js:32
+I3	ikiz		devletler.js:1861 | kronoloji_almanya.js:527
+I4	ikiz	yer listesi (Eupen) A'da	devletler.js:1861 | kronoloji_almanya.js:527
+I5	ikiz		kronoloji_cok_senkron_0930.js:87 | kronoloji_almanya.js:527
+I6	ikiz		kronoloji_sinir_benelux.js:73 | kronoloji_cok_1dunya_A.js:23
+I7	ikiz	Tinian bilgisi A'da	kronoloji_sinir_nokta3.js:21 | kronoloji_cok_1dunya_B.js:18
+I8	ikiz		olaylar_ek16.js:668 | kronoloji_cok_1dunya_A.js:68
+I9	ikiz		kronoloji_cok_senkron_0930.js:193 | kronoloji_cok_lehistan.js:298
+I10	ikiz	aynı imza; Alsas md.51 A'da	olaylar_ok109.js:212 | kronoloji_almanya.js:691
+I11	ikiz		kronoloji_cok_senkron_0930.js:199 | kronoloji_sinir_komsu.js:61
+I12	ikiz		olaylar_avmac_c_1029.js:91 | ?
+I13	ikiz		kronoloji_cok_1923_1945.js:3183 | kronoloji_sinir_halef_1923_2000.js:17
+I14	ikiz		olaylar_ek16.js:567 | ?
+I15	ikiz		kronoloji_rusya_sscb.js:25 | kronoloji_rusya_sscb.js:25
+I16	ikiz	gün farklı: 26 Eki (A, yürürlük) / B t=6 Eki, d 8 Eki kararnamesi: B günü tutarsız	kronoloji_cok_1923_1945.js:3806 | kronoloji_sinir_lehistan_ukrayna_1028.js:104
+I17	ikiz	küme 502/503/504: en iyi #504	kronoloji_cok_hollanda.js:318 | kronoloji_sinir_benelux.js:76
+I18	ikiz	küme: #504 kalsın	kronoloji_hollanda_b.js:76 | kronoloji_sinir_benelux.js:76
+I19	ikiz	B'nin kent listesi korunmalı	kronoloji_cok_hollanda.js:325 | kronoloji_sinir_benelux.js:77
+I20	ikiz	B'nin kent listesi korunmalı	kronoloji_cok_hollanda.js:332 | kronoloji_sinir_benelux.js:81
+I21	ikiz		kronoloji_rusya_sscb.js:32 | ?
+I22	ikiz	gün farklı: A 6 Ara, B 5 Ara	kronoloji_cok_1923_1945.js:4992 | kronoloji_rusya_sscb.js:33
+I23	ikiz		kronoloji_rusya_sscb.js:34 | kronoloji_rusya_sscb.js:34
+I24	ikiz		kronoloji_cok_hollanda.js:339 | kronoloji_sinir_benelux.js:83
+I25	ikiz		kronoloji_cok_1923_1945.js:6353 | kronoloji_sinir_benelux.js:88
+I26	ikiz		olaylar_avmac_c_1029.js:108 | ?
+I27	ikiz		kronoloji_cok_1923_1945.js:7029 | devletler.js:1868
+I28	ikiz		kronoloji_sinir_halef_1923_2000.js:113 | devletler.js:16413
+I29	ikiz		kronoloji_rusya_sscb.js:45 | devletler.js:16419
+I30	ikiz		kronoloji_alman_1945_2000.js:205 | devletler.js:16410
+I31	supheli	Aynı Potsdam; biri toprak, öteki işgal yönetimi: birleştirilebilir.	kronoloji_cok_1923_1945.js:7192 | devletler.js:11470
+I32	ikiz		kronoloji_sinir_almanya_1919_1949.js:24 | kronoloji_sinir_halef_1923_2000.js:107
+I33	ikiz	ad/Anschluss yasağı bilgisi B'den taşınmalı	devletler.js:3002 | devletler.js:3002
+I34	ikiz		kronoloji_sinir_avrupa_orta.js:70 | devletler.js:5369
+I35	ikiz		olaylar_ok109.js:235 | kronoloji_cok_habsburg.js:84
+I36	ikiz		kronoloji_cok_1923_1945.js:668 | devletler.js:5370
+I37	ikiz		kronoloji_cok_1923_1945.js:1607 | devletler.js:5372
+I38	ikiz		kronoloji_cok_1923_1945.js:1898 | devletler.js:5373
+I39	ikiz		kronoloji_cok_1923_1945.js:1956 | devletler.js:5374
+I40	ikiz		kronoloji_cok_1923_1945.js:2087 | devletler.js:5375
+I41	ikiz		kronoloji_cok_1923_1945.js:7014 | devletler.js:11282
+I42	ikiz		devletler.js:11286 | devletler.js:11286
+I43	ikiz		olaylar_avmac_c_1029.js:159 | devletler.js:11290
+I44	ikiz		olaylar_2s_0920.js:162 | devletler.js:10598
+I45	ayri	Aynı gün iki ayrı olay: başarısız darbe ve KPD iktidarı.	devletler.js:17915 | devletler.js:17914
+I46	ikiz		kronoloji_sinir_almanya_1866.js:49 | devletler.js:17843
+I47	ikiz		kronoloji_sinir_halef_1923_2000.js:103 | devletler.js:16441
+I48	ikiz		kronoloji_bohemya_a.js:71 | devletler.js:2571
+I49	ikiz	gün: A 27 May, B 1 Oca	kronoloji_bohemya_a.js:96 | devletler.js:2572
+I50	ikiz		kronoloji_cok_1923_1945.js:5432 | devletler.js:11322
+I51	ayri	Ölüm (4 Haz) ile suikast (27 May) ayrı; suikast maddesi ölümü de anıyor.	devletler.js:11323 | ?
+I52	ikiz		olaylar_alm_1115b.js:65 | devletler.js:17869
+I53	ikiz		kronoloji_rusya_sscb.js:39 | kronoloji_sinir_halef_1923_2000.js:55
+I54	ikiz	gün: A 21 Ağu, B 20 Ağu	devletler.js:3008 | kronoloji_rusya_sscb.js:47
+I55	ikiz		olaylar_napolyon_italya_1028.js:39 | devletler.js:18734
+I56	ikiz		olaylar_napolyon_italya_1028.js:40 | devletler.js:18739
+I57	ikiz	#1034 ile de ikiz	kronoloji_cok_habsburg.js:33 | kronoloji_sinir_nokta3.js:7
+I58	ikiz	küme 1032/1033/1034: tek madde kalmalı	olaylar_avmac_a_1029.js:24 | kronoloji_sinir_nokta3.js:7
+I59	ikiz		kronoloji_cok_habsburg.js:40 | kronoloji_cok_habsburg.js:40
+I60	supheli	1375 satış / 1379 devir; #1044 ikisini de anlatıyor.	olaylar_avmac_a_1029.js:26 | ?
+I61	ikiz		olaylar_avmac_a_1029.js:27 | ?
+I62	ikiz		kronoloji_cok_senkron_0930.js:46 | kronoloji_habsburg.js:103
+I63	ikiz		devletler.js:244 | devletler.js:244
+I64	ikiz		olaylar_ek.js:67 | devletler.js:12621
+I65	ikiz		olaylar_avmac_b_1029.js:17 | devletler.js:12622
+I66	ikiz		olaylar.js:87 | devletler.js:246
+I67	ikiz		olaylar_avmac_b_1029.js:36 | kronoloji_habsburg.js:193
+I68	ikiz		olaylar_ek20.js:335 | kronoloji_habsburg.js:242
+I69	ikiz		olaylar.js:117 | devletler.js:249
+I70	ikiz	küme: #1156 de var	kronoloji_cok_romanya.js:76 | kronoloji_habsburg.js:322
+I71	ikiz	küme: #1156 kalsın	olaylar_avmac_final_1029.js:4 | kronoloji_habsburg.js:322
+I72	ikiz		olaylar_avmac_b_1029.js:42 | kronoloji_habsburg.js:327
+I73	ikiz		kronoloji_venedik.js:499 | devletler.js:250
+I74	ikiz		devletler.js:251 | devletler.js:251
+I75	ayri	1746 Avusturya'ya geçiş, 1748 Parma'ya katılış.	kronoloji_sinir_avrupa_bati.js:814 | ?
+I76	ikiz	gün: A 5 Ağu, B 1 Oca	kronoloji_sinir_lehistan_ukrayna_1028.js:84 | kronoloji_habsburg.js:416
+I77	ikiz		olaylar_ek16.js:143 | kronoloji_habsburg.js:479
+I78	ikiz		olaylar_avmac_b_1029.js:54 | devletler.js:252
+I79	ikiz		devletler.js:10584 | kronoloji_sinir_avrupa_orta.js:32
+I80	ikiz	A daha kapsamlı (Salzburg)	olaylar_avmac_b_1029.js:60 | kronoloji_sinir_avrupa_orta.js:32
+I81	ikiz	İtalya'ya geçen yerler A'dan taşınmalı	olaylar_napolyon_italya_1028.js:45 | devletler.js:10584
+I82	ikiz		olaylar_avmac_b_1029.js:66 | devletler.js:1860
+I83	ikiz		kronoloji_cok_senkron_0930.js:121 | ?
+I84	supheli	Schönbrunn; Fiume ayrı yer maddesi.	olaylar_2s_0918.js:238 | ?
+I85	supheli	Schönbrunn; yer listeleri kısmen örtüşüyor (Villach, Tarvis).	olaylar_avmac_b_1029.js:72 | ?
+I86	ikiz		kronoloji_sinir_benelux.js:64 | devletler.js:14554
+I87	ikiz		olaylar_avmac_b_1029.js:96 | kronoloji_habsburg.js:558
+I88	ikiz		olaylar_avmac_b_1029.js:102 | kronoloji_habsburg.js:563
+I89	ikiz		kronoloji_cok_senkron_0930.js:145 | ?
+I90	ikiz		kronoloji_habsburg_a.js:154 | kronoloji_alman_habsburg_ek.js:49
+I91	ikiz		kronoloji_habsburg_a.js:159 | kronoloji_alman_habsburg_ek.js:55
+I92	ikiz		olaylar_avmac_final_1029.js:5 | kronoloji_habsburg.js:600
+I93	ikiz	#1299 ile de ikiz	kronoloji_sinir_avrupa_bati.js:588 | kronoloji_habsburg.js:605
+I94	ikiz	küme: #1297 kalsın	kronoloji_cok_senkron_0930.js:157 | kronoloji_habsburg.js:605
+I95	ikiz		devletler.js:805 | kronoloji_habsburg.js:614
+I96	ikiz		olaylar_dunya_bolge_1109.js:45 | kronoloji_habsburg.js:643
+I97	ikiz		olaylar_dunya_bolge_1109.js:47 | kronoloji_alman_habsburg_ek.js:67
+I98	ikiz		kronoloji_sirbistan.js:285 | kronoloji_habsburg.js:662
+I99	ikiz	gün: A 7 Eki, B 6 Eki (atlasta açık çelişki)	kronoloji_sinir_avrupa_orta.js:44 | kronoloji_habsburg.js:662
+I100	supheli	11 Oca Lovćen / 13 Oca Cetinje; #1366 ikisini de anlatıyor.	kronoloji_sinir_avrupa_bati.js:844 | kronoloji_cok_1dunya_A.js:45
+I101	ikiz	ölüm ve tahta çıkış aynı halef olayı	kronoloji_alman_habsburg_ek.js:79 | kronoloji_habsburg.js:677
+I102	ikiz		kronoloji_habsburg_b.js:89 | kronoloji_cok_1dunya_A.js:74
+I103	ikiz		kronoloji_habsburg_b.js:94 | kronoloji_alman_habsburg_ek.js:103
+I104	ikiz		kronoloji_italya.js:979 | ?
+I105	ikiz		olaylar_avmac_c_1029.js:21 | kronoloji_habsburg.js:682
+I106	supheli	Aynı gün anayasa/ilan; biri yeni kantonlara odaklı.	kronoloji_sinir_avrupa_bati.js:769 | devletler.js:17672
+I107	ikiz		devletler.js:17680 | devletler.js:17671
+I108	ikiz		olaylar_avmac_c_1029.js:48 | devletler.js:17926
+I109	ikiz		kronoloji_balkan.js:419 | kronoloji_macaristan.js:179
+I110	ikiz		kronoloji_balkan.js:433 | kronoloji_macaristan.js:243
+I111	ikiz		olaylar_dunya_bolge_1109.js:18 | devletler.js:785
+I112	ikiz		devletler.js:16514 | devletler.js:16514
+I113	ikiz		olaylar_avmac_c_1029.js:133 | devletler.js:16504
+I114	ikiz		olaylar_avmac_c_1029.js:151 | devletler.js:16506
+I115	ikiz		kronoloji_rusya_sscb.js:44 | devletler.js:16507
+I116	ikiz		olaylar_avmac_c_1029.js:57 | devletler.js:5391
+I117	ikiz		kronoloji_cok_sirbistan.js:249 | kronoloji_cok_sirbistan.js:249
+I118	ikiz		kronoloji_cok_1dunya_A.js:105 | devletler.js:5393
+I119	ikiz		kronoloji_sinir_halef_1923_2000.js:63 | devletler.js:16500
+I120	ikiz		olaylar_alm_1115b.js:97 | devletler.js:22629
+I121	ayri	1375 veraset ile 1376 lehn verme ayrı.	kronoloji_bosluk1219_b.js:80 | kronoloji_bosluk1219_b.js:79
+I122	ikiz		olaylar_alm_1115b.js:109 | devletler.js:17692
+I123	ikiz		olaylar_ek20.js:313 | devletler.js:5115
+I124	ikiz		olaylar_ek16.js:194 | devletler.js:5117
+I125	ikiz		kronoloji_cok_lehistan.js:293 | kronoloji_cok_lehistan.js:293
+I126	supheli	7 Tem (Rusya ile) ve 9 Tem (Prusya ile) iki Tilsit antlaşması.	devletler.js:5119 | kronoloji_cok_lehistan.js:207
+I127	ikiz		kronoloji_almanya.js:378 | devletler.js:5119
+I128	ikiz		kronoloji_sinir_almanya_1866.js:15 | devletler.js:17738
+I129	ikiz		olaylar_sessiz_borc_0919.js:25 | devletler.js:10530
+I130	supheli	8 Nis antlaşma / 10 Nis biat; #1905 biatı da anlatıyor.	devletler.js:10531 | olaylar_sessiz_borc_0919.js:25
+I131	ikiz	iki yer maddesi; Leeuwarden listesi korunmalı	kronoloji_sinir_benelux.js:34 | kronoloji_sinir_benelux.js:34
+I132	ikiz		kronoloji_sinir_avrupa_orta.js:95 | devletler.js:14551
+I133	ikiz		kronoloji_sinir_lehistan_ukrayna_1028.js:108 | devletler.js:14200
+I134	ikiz		kronoloji_cok_lehistan.js:125 | devletler.js:14203
+I135	ikiz	gün: A 6 Mar, B 1 Oca	kronoloji_sinir_lehistan_ukrayna_1028.js:140 | devletler.js:14193
+I136	ikiz		olaylar_ek16.js:360 | devletler.js:14205
+I137	ikiz		kronoloji_sinir_avrupa_bati.js:858 | devletler.js:7328
+I138	ikiz	gün: A 1537-01-01, B 30 Eki 1536	olaylar_ek16.js:136 | kronoloji_sinir_maddesiz3012.js:24
+I139	ikiz		kronoloji_sinir_halef_1923_2000.js:95 | devletler.js:17062
+I140	ikiz		kronoloji_sinir_avrupa_bati.js:395 | kronoloji_sinir_avrupa_orta.js:74
+I141	ikiz		kronoloji_rusya_sscb.js:28 | ?
+I142	ikiz		kronoloji_cok_1923_1945.js:3896 | kronoloji_rusya_sscb.js:29
+I143	ikiz		kronoloji_rusya_sscb.js:29 | kronoloji_rusya_sscb.js:29
+I144	ikiz		kronoloji_cok_1923_1945.js:6412 | kronoloji_sinir_halef_1923_2000.js:46
+I145	ikiz		devletler.js:18648 | kronoloji_sinir_nokta3.js:26
+I146	ikiz		olaylar_2s_1019.js:205 | kronoloji_isvec.js:75
+I147	ikiz	gün: A 26 Tem (Gregoryen), B 16 Tem (Jülyen)	kronoloji_isvec_a.js:62 | olaylar_ek16.js:672
+I148	ikiz		kronoloji_isvec.js:146 | kronoloji_isvec.js:146
+I149	ikiz		kronoloji_sinir_komsu.js:113 | kronoloji_isvec.js:151
+I150	ayri	Lützen ölümü (madde 154) ile naiplik ayrı konu.	kronoloji_isvec.js:182 | kronoloji_isvec.js:175
+I151	ikiz		kronoloji_sinir_sehir_kuzey_avrupa_1116.js:17 | ?
+I152	ikiz	habsburg/genel Vestfalya maddeleri de var (162, 1129)	olaylar_ek20.js:335 | kronoloji_isvec.js:187
+I153	supheli	Roskilde; Trondheim ayrı toprak maddesi.	kronoloji_sinir_avrupa_bati.js:874 | kronoloji_isvec.js:210
+I154	ikiz		kronoloji_isvec.js:210 | kronoloji_isvec.js:210
+I155	ikiz		kronoloji_rusya.js:293 | kronoloji_isvec.js:326
+I156	ikiz		kronoloji_sinir_iskandinavya.js:32 | kronoloji_isvec.js:375
+I157	ikiz		olaylar_ek16.js:146 | devletler.js:18022
+I158	ikiz		kronoloji_isvec.js:488 | kronoloji_isvec.js:488
+I159	ikiz		kronoloji_sinir_zincir_1281sonra_1024.js:33 | kronoloji_isvec.js:492
+I160	ikiz		olaylar_ek16.js:178 | kronoloji_isvec.js:526
+I161	ikiz		kronoloji_sinir_avrupa_bati.js:335 | kronoloji_isvec.js:530
+I162	ikiz		kronoloji_sinir_avrupa_bati.js:341 | devletler.js:5237
+I163	ikiz		devletler.js:1009 | devletler.js:1009
+I164	ikiz		kronoloji_cok_isvec.js:32 | devletler.js:1010
+I165	ikiz		kronoloji_cok_isvec.js:38 | devletler.js:1013
+I166	ikiz		kronoloji_cok_isvec.js:49 | devletler.js:1014
+I167	ikiz		kronoloji_cok_senkron_0930.js:34 | devletler.js:1015
+I168	ikiz		devletler.js:18337 | devletler.js:8265
+I169	ikiz		kronoloji_cok_iskandinavya.js:26 | kronoloji_cok_iskandinavya.js:26
+I170	ikiz		devletler.js:18325 | devletler.js:18325
+I171	ikiz	B kral seçimini de içeriyor	devletler.js:18326 | devletler.js:18325
+I172	ikiz		devletler.js:18329 | kronoloji_sinir_zincir_1281sonra_1024.js:31
