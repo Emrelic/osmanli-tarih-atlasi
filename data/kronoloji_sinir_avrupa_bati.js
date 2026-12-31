@@ -193,19 +193,19 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 {"kimlik":"m-014399","toprak":true,"odak_yer":["Paris"],"t":"1801-02-09","devlet":"fransa-cumhuriyet","devletler":["fransa-cumhuriyet","almanya"],"sinir_id":"dg5-fr-de-2","b":"Lunéville Antlaşması: Almanya İmparatorluğu Ren'in sol yakasını Fransa'ya bıraktı","tur":"antlasma","onem":5,"dunya":4,"kapsam":"dis","yer_id":"","etiket":["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","almanya","habsburg"],"d":"Fransa ile Kutsal Roma İmparatorluğu arasındaki Lunéville Antlaşması, Ren'in sol yakasını Fransa'ya bıraktı ve Fransa–Almanya sınırını Ren nehrine taşıdı. Bu hat 1814'e kadar sürdü; bugünkü sınırın yalnız Alsas kesimindeki Ren parçası onunla çakışır, geri kalanının koordinatı haritada yoktur. Bu antlaşmayla Ren'in sol yakası (Köln, Aachen, Koblenz, Trier) Fransa'ya geçti.","kaynak":"Lunéville Antlaşması metni (Digithèque MJP, 1801luneville) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Traité de Lunéville, 9 février 1801, md. VI — Digithèque MJP (mjp.univ-perp.fr/traites/1801luneville.htm)"},
 
 
-{ kimlik:"m-014431","toprak":true,  odak_yer:["Paris"], t:"1802-09-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","sardinya-piyemonte"], sinir_id:"dg5-it-ch-3",
+{ kimlik:"m-014431","toprak":true,  odak_yer:["Torino"], ic_not_odak:"ODAK-3112: Piyemonte'nin merkezi", t:"1802-09-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","sardinya-piyemonte"], sinir_id:"dg5-it-ch-3",
   b:"Piyemonte'nin Fransa'ya ilhakı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","sardinya-piyemonte","isvicre"],
   d:"Piyemonte kesin olarak Fransa'ya katıldı. Piyemonte'nin İsviçre ile olan sınırı böylece Fransa'nın sınırı oldu.",
   kaynak:"S. Cavicchioli, Italies 6 (2002)" },
 
-{ kimlik:"m-014622","toprak":true,  odak_yer:["Paris"], t:"1810-07-09", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"dg5-nl-de",
+{ kimlik:"m-014622","toprak":true,  odak_yer:["Amsterdam","Rotterdam","Lahey (Den Haag)","Utrecht","Groningen","Leeuwarden","Enschede"], ic_not_odak:"ODAK-3112: ilhak edilen kentler detayda sayılıyor", t:"1810-07-09", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"dg5-nl-de",
   b:"Holland Krallığı'nın Fransa'ya ilhakı (Rambouillet Kararnamesi)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","hollanda","almanya"],
   d:"Rambouillet Kararnamesi'yle Holland Krallığı Fransa'ya katıldı. Hollanda'nın Alman devletleriyle olan sınırı böylece Fransa'nın sınırı oldu. Rambouillet Kararnamesi'yle Amsterdam, Rotterdam, Lahey, Utrecht, Haarlem, Dordrecht, Groningen, Leeuwarden ve Enschede (Holland Krallığı) Fransa'ya ilhak edildi.",
   kaynak:"parlement.com 'Koninkrijk Holland (1806-1810)' (Montesquieu Instituut) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Parlement.com (Montesquieu Instituut), 'Koninkrijk Holland (1806-1810)', https://www.parlement.com/id/vh8lnhrp8wtc/koninkrijk_holland_1806_1810" },
 
-{ kimlik:"m-014633","toprak":true,  odak_yer:["Paris"], t:"1810-11-12", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"dg5-sa-ch-3",
+{ kimlik:"m-014633","toprak":true,  odak_yer:["Sion (Sitten)"], ic_not_odak:"ODAK-3112: Valais'nin merkezi", t:"1810-11-12", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"dg5-sa-ch-3",
   b:"Valais'nin Simplon departmanı olarak Fransa'ya katılması", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","isvicre"],
   d:"Valais, Simplon departmanı adıyla Fransa'ya katıldı ve Aralık 1813'e kadar Fransız kaldı. Savoy ile Valais arasındaki sınır bu dönemde bir Fransız iç sınırıydı; Valais 1815'te İsviçre Konfederasyonu'na katıldı.",

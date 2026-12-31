@@ -223,3 +223,227 @@ m-944106	odak_yer: Katmandu	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da bi
 m-014266	odak_yer: Viyana	odak_yer: Brüksel	DÜZELT	ilhak edilen Avusturya Hollandası'nın merkezi
 m-026650	odak_yer: Kahire	odak_yer: Ebûkîr	DÜZELT	Ebûkir deniz savaşı
 m-026660	odak_yer: Bîdar	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-026665	odak_yer: Milano	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026672	odak_yer: Kahire	odak_yer: Ebûkîr	DÜZELT	Ebûkir kara savaşı
+m-026703	odak_yer: Tranquebar	odak_yer: Serampore	DÜZELT	Serampore işgali
+m-026700	odak_yer: Parma	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-014431	odak_yer: Paris	odak_yer: Torino	DÜZELT	Piyemonte'nin merkezi
+m-014434	odak_yer: Kutaisi	odak_yer: Zugdidi (Megrelya/Odişi merkezi)	DÜZELT	Megrelya'nın merkezi
+m-026767	odak_yer: Cap-Français	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026786	odak_yer: Sokoto	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-026789	odak_yer: Klukwan	odak_yer: Novoarkhangelsk (Sitka)	DÜZELT	Sitka muharebesi
+m-026795	odak_yer: Abeşe	odak_yer: Massenya	DÜZELT	Bagirmi'nin merkezi
+m-026811	odak_yer: Moundville	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-026825	odak_yer: Abeşe	odak_yer: Massenya	DÜZELT	Masinya ele geçirildi
+m-026833	odak_yer: Dubrovnik	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026871	odak_yer: Düsseldorf	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-026872	odak_yer: Sokoto	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-026880	odak_yer: Tranquebar	odak_yer: Serampore	DÜZELT	Serampore işgali
+m-026885	odak_yer: Milano	odak_yer: Ancona	DÜZELT	Marche'nin merkezi
+m-026891	odak_yer: Mahabo	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026894	odak_yer: Sokoto	odak_yer: Birni N'gazargamu	DÜZELT	Bornu'nun merkezi (vekil nokta)
+m-026901	odak_yer: Ljubljana	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026906	odak_yer: Fianarantsoa	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-014622	odak_yer: Paris	odak_yer: Amsterdam + Rotterdam + Lahey (Den Haag) + Utrecht + Groningen + Leeuwarden + Enschede	DÜZELT-GENİŞ	ilhak edilen kentler detayda sayılıyor
+m-014633	odak_yer: Paris	odak_yer: Sion (Sitten)	DÜZELT	Valais'nin merkezi
+m-026919	odak_yer: Port Louis	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026920	odak_yer: Kassel	odak_yer: Stade + Lüneburg	DÜZELT-GENİŞ	Nord ve Niederelbe departmanlarının merkezleri
+m-026921	odak_yer: Düsseldorf	odak_yer: Münster	DÜZELT	Berg'in Lippe kuzeyi (vekil nokta)
+m-026922	odak_yer: Frankfurt	yer_kon: 53.14039,8.21479	DÜZELT	ilhak edilenlerden Oldenburg · GeoNames #2857458
+m-026923	odak_yer: Asunción	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-026925	odak_yer: Kahire	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-026932	odak_yer: Murzuk	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-014644	odak_yer: Montevideo	(aynı)	BAŞKENT DOĞRU	olay yeri merkeze yakın (yaklaşık 45 km içinde); kamera karesinde kalıyor
+m-026943	odak_yer: Quebec	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-026951	odak_yer: Lübeck	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026952	odak_yer: Bremen	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-026953	odak_yer: Surakarta	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027040	odak_yer: Batoche	odak_yer: Fort Garry (Kızıl Irmak Kolonisi)	DÜZELT	Seven Oaks, Fort Garry'nin kuzey yanında ≈
+m-944139	odak_yer: Batavia (Cakarta)	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027064	odak_yer: Hâil	odak_yer: Dir'iye (Necid) + Hâil	DÜZELT-GENİŞ	Dir'iyye alındı, Cebel Şemmer elden çıktı
+m-027065	odak_yer: Bondugu	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027077	odak_yer: Santiago	(aynı)	BAŞKENT DOĞRU	olay yeri merkeze yakın (yaklaşık 45 km içinde); kamera karesinde kalıyor
+m-027085	odak_yer: İmphâl	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027101	odak_yer: Lobamba	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027110	odak_yer: Mahabo	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027115	odak_yer: Moundville	yer_kon: 32.71263,-89.81591	DÜZELT	Doak's Stand antlaşma yeri · GeoNames #4424491
+m-027120	odak_yer: Tahran	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027119	odak_yer: Hartum	odak_yer: Sennar	DÜZELT	Sinnâr boyun eğdi
+m-027129	odak_yer: Caracas	odak_yer: Valencia (Venezuela)	DÜZELT	Carabobo, Valencia'nın güneybatısında ≈
+m-027160	odak_yer: Kumasi	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-027177	odak_yer: Şinkît	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-027187	odak_yer: Hobart	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027192	odak_yer: Kumasi	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-014986	odak_yer: Atina	odak_yer: Missolonghi	DÜZELT	Missolonghi düştü
+m-027207	odak_yer: Nahçıvan	(aynı)	BAŞKENT DOĞRU	olay yeri merkeze yakın (yaklaşık 45 km içinde); kamera karesinde kalıyor
+m-027210	odak_yer: Atina	yer_kon: 36.913,21.696	DÜZELT	Navarin koyu · atlas maddesi m-015018
+m-027224	odak_yer: Santiago	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-027234	odak_yer: Bethanie	odak_yer: Vindhuk (Windhoek)	DÜZELT	Windhoek'e yerleşti
+m-027244	odak_yer: Surakarta	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027277	odak_yer: Kahire	odak_yer: Akkâ + Şam + Halep	DÜZELT-GENİŞ	Suriye'nin işgali
+m-027286	odak_yer: Quito	odak_yer: Puerto Baquerizo Moreno (San Cristóbal, Galápagos)	DÜZELT	Galápagos ilhakı
+m-027290	odak_yer: Saukenuk	yer_kon: 42.10725,-89.17927	DÜZELT	Stillman's Run = Stillman Valley · GeoNames #4912566
+m-027291	odak_yer: Şam	odak_yer: Akkâ	DÜZELT	Akka alındı
+m-027292	odak_yer: Saukenuk	yer_kon: 43.27082,-89.72207	DÜZELT	Wisconsin Heights, Sauk City yanı ≈ · GeoNames #5272227
+m-027293	odak_yer: Saukenuk	yer_kon: 43.48553,-91.21263	DÜZELT	Bad Axe ağzı, Victory yanı ≈ · GeoNames #5277185
+m-027313	odak_yer: Knife River	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027336	odak_yer: Trablus	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027337	odak_yer: Cezayir	yer_kon: 35.77088,-0.11682	DÜZELT	Macta'da savaş · GeoNames #2491084
+m-027352	odak_yer: Riyad	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027365	odak_yer: Cezayir	odak_yer: Konstantin	DÜZELT	Kasantina düştü
+m-027384	odak_yer: Ulundi	yer_kon: -28.1,30.53333	DÜZELT	Kan Nehri savaş anıtı · GeoNames #1018598
+m-027392	odak_yer: Şam	odak_yer: Nizip	DÜZELT	Nizip'te savaş
+m-027398	odak_yer: Frankfurt	odak_yer: Roermond	DÜZELT	Limburg Dükalığı (vekil nokta)
+m-027406	odak_yer: Ulundi	yer_kon: -27.67908,31.60317	DÜZELT	Maqongqo tepesi · GeoNames #979065
+m-027420	odak_yer: Şam	odak_yer: Akkâ	DÜZELT	Akka bombardımanı
+m-027437	odak_yer: Pietermaritzburg	odak_yer: Durban	DÜZELT	Port Natal = Durban
+m-027438	odak_yer: Pietermaritzburg	odak_yer: Durban	DÜZELT	Port Natal = Durban
+m-027449	odak_yer: Honolulu	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027454	odak_yer: Cezayir	yer_kon: 34.89694,2.30917	DÜZELT	Smala'nın alındığı Taguin (metinde yer adı yok) ≈ · GeoNames #2478623
+m-027459	odak_yer: Tenggarong	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027467	odak_yer: Cezayir	odak_yer: Vecde (Oujda)	DÜZELT	Isly ırmağı, Vecde'nin yanında ≈
+m-027468	odak_yer: Srinagar	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-027470	odak_yer: Deyrülkamer	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-015411	odak_yer: Krakov	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027498	odak_yer: Cizre	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-027524	odak_yer: Torino	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027528	odak_yer: Kiel	odak_yer: Padborg	DÜZELT	Bov, Padborg'a bitişik ≈
+m-027541	odak_yer: Sana	odak_yer: Hudeyde + Moha	DÜZELT-GENİŞ	Tihâme kıyısı
+m-027546	odak_yer: Kiel	yer_kon: 54.46854,9.83824	DÜZELT	Eckernförde'de savaş · GeoNames #2933627
+m-027547	odak_yer: Roma	yer_kon: 42.09325,11.79674	DÜZELT	Civitavecchia'ya çıkış · GeoNames #3178587
+m-027558	odak_yer: Kasama	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-027573	odak_yer: Kiel	yer_kon: 54.586,9.51113	DÜZELT	Idstedt'te savaş · GeoNames #2896739
+m-027589	odak_yer: Luanda	yer_kon: -9.71032,17.22563	DÜZELT	Talla Mungongo bölgesi · GeoNames #2236881
+m-027603	odak_yer: Şoşong	yer_kon: -24.76199,25.63035	DÜZELT	Dimawe Tepesi · GeoNames #7745669
+m-027622	odak_yer: Uncompahgre	yer_kon: 38.25445,-104.60914	DÜZELT	Fort Pueblo = Pueblo · GeoNames #5435464
+m-039053	odak_yer: Bahçesaray	yer_kon: 44.84563,33.594	DÜZELT	Alma ırmağının ağzı ≈ · GeoNames #713523
+m-027629	odak_yer: Segu	odak_yer: Nioro (Kaarta)	DÜZELT	Kaarta'nın merkezi
+m-027630	odak_yer: Segu	odak_yer: Nioro (Kaarta)	DÜZELT	Kaarta'nın merkezi
+m-027645	odak_yer: Nder	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-015600	odak_yer: Kutaisi	odak_yer: Mestia	DÜZELT	Svaneti'nin merkezi
+m-027654	odak_yer: Ulundi	yer_kon: -29.14691,31.41403	DÜZELT	Ndondakusuka, Mandeni yanı ≈ · GeoNames #8063456
+m-027663	odak_yer: Bulebane	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027686	odak_yer: Thaba Bosiu	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027689	odak_yer: Cetinje	yer_kon: 42.68778,18.61139	DÜZELT	Grahovac savaş alanı · GeoNames #3199671
+m-027694	odak_yer: Bella Coola (Nuxalk)	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027708	odak_yer: Brisbane	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027711	odak_yer: Torino	odak_yer: Milano	DÜZELT	kazanılan Lombardiya'nın merkezi
+m-027719	odak_yer: Lobamba	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027755	odak_yer: Kasance	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-027788	odak_yer: Ngāruawāhia	yer_kon: -37.21529,175.12293	DÜZELT	Mangatawhiri geçişi ≈ · GeoNames #2187528
+m-027796	odak_yer: Uncompahgre	yer_kon: 37.08835,-106.01974	DÜZELT	Conejos'ta antlaşma · GeoNames #5417805
+m-027805	odak_yer: Montevideo	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027806	odak_yer: Ngāruawāhia	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-015808	odak_yer: Atina	odak_yer: Korfu + Kefalonya	DÜZELT-GENİŞ	İyon Adaları
+m-027819	odak_yer: Frankfurt	odak_yer: Flensburg + Kiel	DÜZELT-GENİŞ	bırakılan Schleswig ve Holstein
+m-027822	odak_yer: Thaba Bosiu	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027827	odak_yer: Santo Domingo	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027831	odak_yer: Buenos Aires	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027832	odak_yer: Asunción	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027849	odak_yer: Frankfurt	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-027865	odak_yer: Asunción	yer_kon: -27.11156,-58.57391	DÜZELT	Curupayty'de savaş · GeoNames #3438770
+m-027876	odak_yer: Dzata	yer_kon: -23.01795,29.72552	DÜZELT	yakılan kasaba Schoemansdal (metinde yer adı yok) · GeoNames #957179
+m-027892	odak_yer: Diahav	(aynı)	BAŞKENT DOĞRU	olay yeri merkeze yakın (yaklaşık 45 km içinde); kamera karesinde kalıyor
+m-027893	odak_yer: Iglulik	odak_yer: Novoarkhangelsk (Sitka)	DÜZELT	Alaska'nın devri Sitka'da yapıldı
+m-027895	odak_yer: Klukwan	odak_yer: Novoarkhangelsk (Sitka)	DÜZELT	Alaska'nın devri Sitka'da yapıldı
+m-027908	odak_yer: Rio de Janeiro	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-027910	odak_yer: Montevideo	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027934	odak_yer: Hakodate	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027945	odak_yer: Bunkeya	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-027954	odak_yer: Asunción	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-027958	odak_yer: Batoche	odak_yer: Fort Garry (Kızıl Irmak Kolonisi)	DÜZELT	Manitoba'nın merkezi
+m-027959	odak_yer: York Factory	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027961	odak_yer: Torino	odak_yer: Roma	DÜZELT	Roma alındı
+m-027970	odak_yer: Tabora	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027971	odak_yer: Prescott / Yavapai	yer_kon: 34.56364,-111.85432	DÜZELT	Rio Verde Rezervi, Camp Verde yöresi ≈ · GeoNames #5288261
+m-027974	odak_yer: Riyad	odak_yer: Lahsa	DÜZELT	Lahsâ ele geçirildi
+m-027988	odak_yer: Quebec	odak_yer: Victoria (Fort Victoria)	DÜZELT	Britanya Kolombiyası'nın merkezi
+m-027994	odak_yer: Maseru	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-027996	odak_yer: Hoima	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-028000	odak_yer: Kasama	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028007	odak_yer: Fort Klamath / Klamath Bataklığı	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028008	odak_yer: Prescott / Yavapai	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028016	odak_yer: Prescott / Yavapai	yer_kon: 34.56364,-111.85432	DÜZELT	Rio Verde Rezervi, Camp Verde yöresi ≈ · GeoNames #5288261
+m-028035	odak_yer: Hartum	odak_yer: El-Fâşir	DÜZELT	Dârfûr'un merkezi
+m-028065	odak_yer: Fort Portal	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028067	odak_yer: Tjate	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-016096	odak_yer: Belgrad	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028084	odak_yer: Lapwai	yer_kon: 45.76155,-116.3007	DÜZELT	White Bird Kanyonu · GeoNames #5612206
+m-028085	odak_yer: Lapwai	yer_kon: 46.07656,-115.97514	DÜZELT	Clearwater savaş alanı · GeoNames #5589003
+m-028086	odak_yer: Lapwai	yer_kon: 45.64647,-113.64584	DÜZELT	Big Hole savaş alanı · GeoNames #5639958
+m-028087	odak_yer: Lapwai	yer_kon: 48.37722,-109.21045	DÜZELT	Bear Paw savaş alanı · GeoNames #5638987
+m-028097	odak_yer: Lefkoşa	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028109	odak_yer: Saraybosna	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-016177	odak_yer: Saraybosna	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028111	odak_yer: Saraybosna	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028112	odak_yer: Saraybosna	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028113	odak_yer: Pietermaritzburg	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028120	odak_yer: Ulundi	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028121	odak_yer: Ulundi	yer_kon: -28.35,30.66667	DÜZELT	Isandlwana'da savaş · GeoNames #994528
+m-028125	odak_yer: Sucre	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028134	odak_yer: Tjate	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028137	odak_yer: Tabora	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028148	odak_yer: Bisandugu	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-028162	odak_yer: Maseru	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028196	odak_yer: Hartum	odak_yer: Kordofan (Ubeyyid)	DÜZELT	Şeykan, Ubeyyid'in güneyinde ≈
+m-016283	odak_yer: Port Moresby	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-028200	odak_yer: Ondangva	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028203	odak_yer: Zinder	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028205	odak_yer: Okahandja	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028208	odak_yer: Sucre	odak_yer: Antofagasta	DÜZELT	Şili'ye bırakılan Pasifik kıyısı
+m-028215	odak_yer: Maseru	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028247	odak_yer: Sofya	odak_yer: Filibe	DÜZELT	Doğu Rumeli'nin merkezi
+m-016341	odak_yer: Belgrad	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028252	odak_yer: Belgrad	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028254	odak_yer: Sofya	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028259	odak_yer: Hoima	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028260	odak_yer: Rangun	odak_yer: Mandalay	DÜZELT	Üst Burma'nın merkezi
+m-028300	odak_yer: Karonga	(aynı)	BAŞKENT DOĞRU	olay yeri merkeze yakın (yaklaşık 45 km içinde); kamera karesinde kalıyor
+m-028340	odak_yer: Bailundo	odak_yer: Kuito (Bié)	DÜZELT	Bié Krallığı işgal edildi
+m-028328	odak_yer: Salisbury	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028365	odak_yer: Hoima	odak_yer: Hoima (Bunyoro) + Fort Portal (Toro)	DÜZELT-GENİŞ	güney Bunyoro ve Toro
+m-028367	odak_yer: Bisandugu	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-028369	odak_yer: Hâil	yer_kon: 26.33514,43.57773	DÜZELT	Müleyde'de savaş · GeoNames #109066
+m-028379	odak_yer: Kalenga	yer_kon: -7.6952,35.96142	DÜZELT	Lugalo'da baskın · GeoNames #11004334
+m-028383	odak_yer: Boma	odak_yer: Kasongo	DÜZELT	Tippu Tip devletinin merkezi (vekil nokta)
+m-028396	odak_yer: Massenya	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028397	odak_yer: Dikva	odak_yer: Massenya	DÜZELT	yıkılan Bagirmi başkenti
+m-028399	odak_yer: Dikva	odak_yer: Kukava (Kukawa)	DÜZELT	Kukawa yağmalandı
+m-028404	odak_yer: Kasama	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028410	odak_yer: Bethanie	(aynı)	BELİRSİZ	yer adı metinde var ama kesin konumu doğrulanamadı
+m-028413	odak_yer: Saygon	odak_yer: Vientiane + Luang Prabang	DÜZELT-GENİŞ	Fransız Çinhindi'ne katılan Laos
+m-028414	odak_yer: Bulavayo	yer_kon: -19.98905,28.92672	DÜZELT	Bembesi'de savaş · GeoNames #895208
+m-028420	odak_yer: Boma	odak_yer: Kasongo	DÜZELT	çöken Tippu Tip devletinin merkezi (vekil nokta)
+m-028428	odak_yer: Hoima	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-028457	odak_yer: Vohipeno	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028451	odak_yer: Antananarivo	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028479	odak_yer: Mvembe	odak_yer: Mangoçi	DÜZELT	Mangochi ≈
+m-028480	odak_yer: Lourenço Marques	yer_kon: -24.61806,33.91556	DÜZELT	Coolela'da savaş · GeoNames #1098137
+m-028481	odak_yer: Mvembe	odak_yer: Kilwa Kisiwani (Kilve)	DÜZELT	Kilwa'da asıldı
+m-028482	odak_yer: Zomba	odak_yer: Karonga	DÜZELT	Mlozi'nin kalesi Karonga yanında
+m-028483	odak_yer: Lourenço Marques	yer_kon: -24.65583,33.31583	DÜZELT	Chaimite'de yakalandı · GeoNames #1050528
+m-028486	odak_yer: Fada Ngurma	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028488	odak_yer: Asmara	odak_yer: Adua	DÜZELT	Adwa'da savaş
+m-028503	odak_yer: Freetown	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-028507	odak_yer: Zomba	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
+m-028517	odak_yer: Bonga	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028520	odak_yer: Nyanza	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028538	odak_yer: Atina	odak_yer: Dömeke	DÜZELT	Dömeke savaşı
+m-016542	odak_yer: Atina	odak_yer: Dömeke	DÜZELT	Dömeke savaşı
+m-028549	odak_yer: Yola	odak_yer: Ngaunder (Ngaoundéré) + Tibati	DÜZELT-GENİŞ	Güney Adamava
+m-028594	odak_yer: Dikva	yer_kon: 9.70333,17.82062	DÜZELT	Togbao, Niellim yanı ≈ · GeoNames #2426842
+m-028599	odak_yer: Dikva	yer_kon: 9.84573,17.66072	DÜZELT	Kouno'da savaş · GeoNames #2429577
+m-028618	odak_yer: Mao	odak_yer: Kuseri (Kousséri)	DÜZELT	Kusseri'de savaş
+m-028621	odak_yer: Abeşe	odak_yer: Kuseri (Kousséri)	DÜZELT	Kusseri'de savaş
+m-028630	odak_yer: Kumasi	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028631	odak_yer: Mao	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028634	odak_yer: Abeşe	odak_yer: Massenya	DÜZELT	Bagirmi'nin merkezi
+m-028642	odak_yer: Aroçukvu	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028644	odak_yer: Aroçukvu	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın kendisinde, ya da devletin bütününü ilgilendiriyor; kamera doğru bölgede
+m-028657	odak_yer: Mombasa	odak_yer: Kisumu	DÜZELT	devredilen Uganda Doğu Eyaleti (vekil nokta)
+m-028658	odak_yer: Tamanrasset	yer_kon: 22.9653,5.19702	DÜZELT	Tit'te savaş · GeoNames #2475838
+m-028682	odak_yer: Taleh	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-028689	odak_yer: Taleh	yer_kon: 9.98333,47.16667	DÜZELT	Jidballi'de savaş · GeoNames #56260
+m-028692	odak_yer: Zomba	yer_kon: -11.9,33.6	DÜZELT	Kuzey Ngoni ülkesi, Mzimba (vekil nokta) · GeoNames #925498
+m-028694	odak_yer: Abeşe	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
+m-028707	odak_yer: Pago Pago	yer_kon: -14.23361,-169.51444	DÜZELT	Manu'a'nın ana adası Ta'ū · GeoNames #5881165
