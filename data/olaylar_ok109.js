@@ -463,7 +463,7 @@ window.OLAYLAR_OK109 = [
     t: "1918-11-19", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
     kapsam:"dis", b: "Alman makamları Estonya'da yetkiyi Geçici Hükûmet'e devretti", yer_id:"Tallinn (Reval)",
     gun: "19 Kasım 1918",
-    yer: "Tallinn, Riga",
+    yer: "Tallinn, Riga, Saaremaa (Ösel), Kärdla",
     d: "Almanya'nın mütarekesinden sonra Konstantin Päts başkanlığındaki Geçici Hükûmet ülkede idareyi eline aldı; Alman temsilcisi 19 Kasım 1918'de Riga'da imzalanan anlaşmayla yetkiyi resmen devretti. Şubat 1918'den beri süren Alman işgali sona erdi.",
     kaynak: "K. Tooming, Estonya Ulusal Arşivi, 2018 (blog.ra.ee) · K. Brüggemann - H. Rifk, Zapiski Historyczne 89/2 (2024), s.94: 11 Kasım mütarekesinden sonra ülkeyi Geçici Hükûmet devraldı · https://archontology.org/nations/estonia/00_1918_19_pg.php · https://uca.edu/politicalscience/dadm-project/europerussiacentral-asia-region/russiaestonia-1905-1920", ic_not_ikiz:"IKIZ-3112: devletler.js 1918-11-19 «Almanya yenilgisi sonrası Alman makamları iktidarı Päts başkanlığındaki Estonya Geçici Hükûmeti'ne resmen devretti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi."
   },

@@ -101,6 +101,15 @@
    "d": "Pfalz Elektörü V. Friedrich, Habsburg'a isyan eden Bohemya Meclisi'nin sunduğu krallık tacını kabul ederek İmparator'a açıkça meydan okudu. Yalnızca bir kış süren saltanatı, ertesi yıl Beyaz Dağ'daki yenilgiyle sona erdi; Friedrich hem Bohemya tacını hem de kalıtsal Pfalz topraklarını kaybederek ömrünün geri kalanını sürgünde geçirdi."
   },
   {
+   "kimlik": "m-012472",
+   "dosya": "data/olaylar_alm_1115b.js",
+   "t": "1646-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İmparator III. Ferdinand 1 Haziran 1646'da Linz'de verdiği diplomayla Bremen'e özgür imparatorluk şehri imtiyazlarını tanıdı; İsveç buna karşı çıktı ve 1666'da şehre silahla boyun eğdirmeye çalışıp başarısız oldu. Hannover seçmeni başpiskoposluğu alınca (1720) Bremen'i özgür şehir olarak tanıdı."
+  },
+  {
    "kimlik": "m-012915",
    "dosya": "data/olaylar_ek17.js",
    "t": "1688-01-17",
@@ -293,7 +302,7 @@
   },
   {
    "kimlik": "m-017427",
-   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1918-12-27",
    "alanlar": [
     "b"
@@ -330,6 +339,13 @@
    "d": "20 Mart 1921 plebisitinin ardından Milletler Cemiyeti Konseyi'nin önerisini Büyükelçiler Konferansı Ekim 1921'de kabul etti. 15 Mayıs 1922'de imzalanan Cenevre Sözleşmesi 3 Haziran 1922'de yürürlüğe girdi ve Yukarı Silezya Almanya ile Polonya arasında bölündü."
   },
   {
+   "kimlik": "m-023939",
+   "dosya": "data/devletler.js",
+   "t": "1348-07-08",
+   "silindi": true,
+   "kalan": "m-950106"
+  },
+  {
    "kimlik": "m-024033",
    "dosya": "data/devletler.js",
    "t": "1363-01-26",
@@ -342,6 +358,13 @@
    "t": "1471-01-01",
    "silindi": true,
    "kalan": "m-009954"
+  },
+  {
+   "kimlik": "m-025058",
+   "dosya": "data/devletler.js",
+   "t": "1525-04-08",
+   "silindi": true,
+   "kalan": "m-010798"
   },
   {
    "kimlik": "m-025068",
@@ -519,11 +542,24 @@
    "eski_t": "1815-01-01"
   },
   {
+   "kimlik": "m-027014",
+   "dosya": "data/devletler.js",
+   "t": "1815-06-17",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1815-01-01"
+  },
+  {
    "kimlik": "m-027534",
    "dosya": "data/devletler.js",
    "t": "1848-07-12",
-   "silindi": true,
-   "kalan": "m-034158"
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bundesversammlung yetkilerini Arşidük Johann'a devredip dağıldı",
+   "d": "Alman devletlerinin elçiler meclisi, Reichsverweser Johann'ın Ulusal Meclis'te göreve başladığı gün son oturumunu yaptı. Yetkilerini hükûmetler adına geçici merkezî yönetime bıraktı."
   },
   {
    "kimlik": "m-027793",
@@ -626,6 +662,15 @@
     "d"
    ],
    "d": "Napolyon, Tilsit'ten sonra eline geçen toprakları Berg'e ekledi. Mark Kontluğu, Dortmund ve Münster Piskoposluğu'nun bir parçası büyük dükalığa katıldı; Berg'in yüzölçümü neredeyse iki katına çıktı ve en geniş sınırına ulaştı."
+  },
+  {
+   "kimlik": "m-613016",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1810-12-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa, Lippe ağzından Lauenburg'a çekilen hattın kuzeyini kendine kattı. Westfalya Osnabrück ile Minden'i, Berg de Münster'i yitirdi."
   },
   {
    "kimlik": "m-940303",
@@ -875,8 +920,8 @@
     "b",
     "d"
    ],
-   "b": "Nassau Dükalığı kuruldu, başkenti Wiesbaden oldu",
-   "d": "Nassau-Usingen ve Nassau-Weilburg, Napolyon'un kurdurduğu Ren Konfederasyonu içinde tek dükalıkta birleşti. Dükalık 1866'da Prusya'ya katıldı.",
+   "b": "Nassau Dükalığı kuruldu",
+   "d": "Nassau-Usingen ve Nassau-Weilburg, Napolyon'un kurdurduğu Ren Konfederasyonu içinde tek dükalıkta birleşti. Wiesbaden 1809'da dükalığın başkenti oldu. Dükalık 1866'da Prusya'ya katıldı.",
    "yeni": true
   },
   {
@@ -929,6 +974,448 @@
    ],
    "b": "Macar birlikleri Hust'u aldı: Karpat-Ukrayna sona erdi",
    "d": "Karpat-Ukrayna Diyeti 15 Mart'ta Hust'ta bağımsızlık ilan etmişti. Karpat Siçi birlikleri ilerleyen Macar ordusuna karşı koyamadı ve kent Macar idaresine geçti. Bu idare Ekim 1944'e dek sürdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959122",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-09-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Güney Afrika birlikleri Lüderitz'e çıktı",
+   "d": "Alman Güneybatı Afrikası'na karşı sefer denizden başladı. Almanlar limanı savaşmadan bırakıp iç bölgeye çekildi, elektrik santralini de çalışmaz hâle getirdi. Birlikler ay sonunda demiryolu boyunca doğuya ilerlemeye başladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959123",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-09-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Britanya polisi Caprivi Şeridi'ni işgal etti",
+   "d": "Alman Güneybatı Afrikası'nın Zambezi'ye uzanan dar şeridi, idare merkezi Schuckmannsburg'la birlikte Britanya Güney Afrika Polisi'nin eline geçti. Şeridi önce Kuzey Rodezya polisi, sonra Beçuanaland Himayesi yönetti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959124",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-01-15",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Güney Afrika birlikleri Swakopmund'u işgal etti",
+   "d": "Almanlar liman kentini 30 Eylül 1914'te boşaltmıştı. Kent, Windhoek'e yürüyen kuzey kolunun üssü oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959125",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-03-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Aus ve Warmbad'ı boşalttı",
+   "d": "Güneyden ve Lüderitz'den ilerleyen Güney Afrika kolları karşısında Alman birlikleri Mart 1915'te Warmbad'dan, 24 Mart'ta da Aus'taki mevzilerden çekildi. 19 Nisan'da Keetmanshoop da bırakıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959126",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-04-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Keetmanshoop'tan çekildi",
+   "d": "Güneydeki en büyük kenti bırakan Alman birliği kuzeye çekildi. Güney Alman Güneybatı Afrikası böylece Güney Afrika Birliği'nin eline geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959127",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-05-12",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Güney Afrika birlikleri Windhoek'i aldı",
+   "d": "Swakopmund'dan ilerleyen kol 30 Nisan'da Otjimbingwe'yi, 7 Mayıs'ta Okahandja'yı aldı ve sömürgenin başkentine girdi. Alman kuvvetleri kuzeye çekildi ve 9 Temmuz'da teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959128",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Anholt adasını işgal etti",
+   "d": "Danimarka'nın Kattegat'taki küçük adası Napolyon Savaşları sırasında İngilizlerin eline geçti ve 1814'e dek onların elinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959129",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1512-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsviçre kantonları Neuchâtel kontluğunu işgal etti",
+   "d": "Kontluğun sahibi Orléans-Longueville hanedanı Fransa kralına bağlıydı; konfederasyon Fransa'yla savaş sırasında ülkeye el koydu ve valilerle yönetti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959130",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1529-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsviçre kantonları Neuchâtel'i kontlarına geri verdi",
+   "d": "On yedi yıllık ortak işgal yönetimi sona erdi ve kontluk Orléans-Longueville hanedanına döndü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959131",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-11-15",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Buea'yı aldı",
+   "d": "Kamerun Dağı'nın yamacındaki eski sömürge başkenti, Soppo ve Victoria limanıyla birlikte üç koldan ilerleyen birliklerin eline geçti. Almanlar ağır kayıp verdi, İngilizlerin kaybı azdı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959132",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-10-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Bamenda'yı aldı",
+   "d": "Ossidinge'den ilerleyen Binbaşı Crookenden'ın kolu kısa ve sert bir çatışmadan sonra yüksek yayladaki Alman istasyonuna girdi. 6 Kasım'da Dschang da düştü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959133",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1329-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Töton Tarikatı Dobrzyń toprağını Polonya'dan aldı",
+   "d": "Bohemya kralı Jan ile anlaşan tarikat, Vistül'ün sağ kıyısındaki toprağı ele geçirdi. Üç yıl sonra karşı kıyıdaki Kujawy da düştü. Polonya ikisini de 1343'te geri aldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959134",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1332-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Töton Tarikatı Kujawy'yi Polonya'dan aldı",
+   "d": "Płowce'deki sonuçsuz savaşın ertesi yılı tarikat, Polonya krallarının öz toprağı sayılan Kujawy'yi zapt etti. Aynı yılın ağustosunda ateşkes yapıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959135",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1343-07-08",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kalisz Barışı: Kujawy ve Dobrzyń toprağı Polonya'ya döndü",
+   "d": "III. Kazimierz, 1329-1332 arasında kaybedilen iki toprağı geri aldı. Karşılığında Gdansk Pomeranyası ile Chełmno toprağını tarikata bıraktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959136",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1917-10-16",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Saaremaa'yı aldı",
+   "d": "12 Ekim'de çıkarma yapan birlikler dört günde bütün adayı kuşattı; ardından Hiiumaa da düştü. Riga Körfezi'nin girişi Almanların eline geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959137",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-02-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Saaremaa ve Hiiumaa bağımsız Estonya'nın sayıldı, Alman işgali sürdü",
+   "d": "Tallinn'de ilan edilen cumhuriyet adaları da kapsıyordu. Adalar Ekim 1917'den beri Alman denetimindeydi ve yetki ancak Kasım 1918'de Estonya'ya geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959138",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1629-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lübeck Barışı: imparator Jutland'ı Danimarka'ya geri verdi",
+   "d": "IV. Christian Alman savaşından çekilmeyi kabul etti. Wallenstein'ın birlikleri iki yıldır tuttukları yarımadayı boşalttı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959139",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1657-11-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsveçliler Frederiksodde'yi alıp Jutland'a yerleşti",
+   "d": "X. Karl Gustav'ın ordusu Küçük Belt kıyısındaki kaleyi hücumla aldı. Kışın donan boğazı yürüyerek geçip adalara ilerledi. (Danimarka takviminde 24 Ekim.)",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959140",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1659-11-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fyn'deki İsveç ordusu Nyborg'da teslim oldu",
+   "d": "Danimarkalılarla müttefikleri adaya çıkarma yaptı ve İsveçlileri doğu kıyısına sıkıştırdı. Savaşı ertesi yıl Kopenhag Barışı bitirdi. (Danimarka takviminde 14 Kasım.)",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959141",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-10-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransız devrim orduları Ren'in sol kıyısını aldı",
+   "d": "Birlikler Ekim 1794'te Köln, Bonn, Kleve ve Koblenz'e girdi. Bölge 1801'deki Lunéville Antlaşması'na dek işgal altında yönetildi, sonra Fransa'ya katıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959142",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1797-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Worms'u yeniden aldı",
+   "d": "Kent, birinci işgalin 1795'te sona ermesinden iki yıl sonra yeniden Fransızların eline geçti. 1801'deki Lunéville Antlaşması'yla Fransa'da kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959143",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-09-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Rus ordusu Lviv'i aldı",
+   "d": "Avusturya-Macaristan Galiçya'nın başkentini savaşın ikinci ayında kaybetti. Kent dokuz ay Rus idaresinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959144",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-06-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avusturya-Macaristan Lviv'i geri aldı",
+   "d": "İkinci Avusturya ordusu, mayısta başlayan genel ilerleyiş sırasında Galiçya'nın başkentine girdi. Rus idaresi sona erdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959145",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-10-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Brugge'e girdi",
+   "d": "Anvers düştükten sonra kıyıya yürüyen III. Yedek Kolordu Brugge-Gent hattına ulaştı. Kent Ekim 1918'e dek işgalde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959146",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-11-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avustralyalılar Lorengau'yu aldı",
+   "d": "19 Kasım'da Rabaul'dan ayrılan sefer kolu Manus adasındaki Alman istasyonuna bayrak çekti. Kaynakta gün 18-21 Kasım arasında kalıyor.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959147",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-12-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avustralyalılar Kieta'yı aldı",
+   "d": "Watson'ın birliği Bougainville adasındaki Alman istasyonuna öğle vakti ulaştı ve Alman bayrağını indirdi. Ada savaşın sonuna dek işgal altında kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959148",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-02-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Płock'u aldı",
+   "d": "Ocak ortasında Rus idaresi sürüyordu; mart ortasında kentte Alman denetiminde bir Lejyon bürosu çalışıyordu. Kentin düşüşü bu iki tarih arasındadır.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959149",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1919-04-07",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Münih'te Bavyera Konsey Cumhuriyeti ilan edildi",
+   "d": "Eyalet hükûmeti Bamberg'e çekildi. Kentin denetimi bir ay kadar konsey yönetiminde kaldı, Bavyera hukuken Almanya'nın parçası olmayı sürdürdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959150",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1919-05-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Hükûmet birlikleri Münih'i geri aldı",
+   "d": "Freikorps ve Reichswehr kuvvetleri kente girdi ve Konsey Cumhuriyeti dağıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959151",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1941-04-16",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Prekmurje'yi Macaristan'a devretti",
+   "d": "Yugoslavya'nın işgalinden on gün sonra Murska Sobota'daki törenle bölge Macar idaresine geçti. Macar idaresi 1945 ilkbaharına dek sürdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959152",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-10-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Macaristan'a girdi",
+   "d": "Mart ayından beri Alman işgalindeki ülke cephe oldu. Budapeşte'deki Alman birlikleri ancak Şubat 1945'te teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959153",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-07-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Pfalz'daki işgal bölgesini devraldı",
+   "d": "Kaiserslautern ile Speyer, güneybatıda oluşturulan Fransız işgal bölgesinde kaldı. Bölge 1949'da Federal Almanya'ya katıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959154",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1815-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Saksonya-Weimar büyük dükalık oldu",
+   "d": "Dük Karl August 1815'ten sonra büyük dük unvanını taşıdı. Ülkenin başkenti Weimar'dı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959155",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1741-11-25",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bavyera, Fransız ve Sakson birlikleri Prag'ı aldı",
+   "d": "Kent 25 Kasım gecesi hücumla düştü ve Bohemya tacının yolu Bavyera elektörüne açıldı. Fransız garnizonu ertesi yılın sonunda kenti boşalttı.",
    "yeni": true
   }
  ]

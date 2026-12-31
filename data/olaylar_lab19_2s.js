@@ -495,7 +495,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer_id:"Tallinn (Reval)",
   b:"Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı",
   gun:"2 Şubat 1920",
-  yer:"Tartu, Petseri (Peçori)",
+  yer:"Tartu, Petseri (Peçori), Saaremaa (Ösel), Kärdla",
   d:"Estonya Kurtuluş Savaşı'nı bitiren antlaşmayla Sovyet Rusya Estonya'nın bağımsızlığını tanıdı. Çizilen sınır bugünkü sınırın bir miktar doğusundan geçti ve güneydoğuda Petseri'yi (Pechory) Estonya'da bıraktı.",
   ikiz_cekirdek:"kronoloji_cok_senkron_0930.js",
   ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1920-02-02). Aslın kaynağı Raun, Estonia and the Estonians (Stanford 2001) okunmadı. Bu oturumda ERR (news.err.ee/1608872618) okundu: imza 'February 2, 1920', sınır Petseri'yi içerir. Yürürlük 30 Mart 1920 (belge değişimi, arama özeti) — bu madde imza gününü taşır. Narva doğusu ERR sayfasında anılmadığından yer alanına yazılmadı.",

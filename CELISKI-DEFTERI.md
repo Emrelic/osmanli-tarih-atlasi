@@ -2973,3 +2973,15 @@ TDV «Nakşa»: 944-945 (1537-1538), gün yok · Miller 1908, s. 627 (okundu): 1
 
 ## Ç-KOSOVA-TABILIK — Sırp beyleri Osmanlı'ya ne zaman tâbi oldu (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Kosova»: I. Kosova Savaşı'yla (1389) · TDV «Kosova Savaşları» (F. Emecen): Çirmen'den (1371) sonra, I. Murad'ın baskısıyla. KARAR: m-008902'nin başlığından tâbiiyet çıktı, gövde Emecen'i izler; iki ifade ic_not_b'de. Üçüncü kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-ALSAS-1918 — Alsas-Loren ne zaman Fransız oldu (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+Versay Antlaşması md. 51 (avalon.law.yale.edu, okundu): toprak 11 Kasım 1918 mütarekesinden geçerli olarak Fransa'ya döndü; KASA gezisi 11 Kasım'ı önerdi · Atlasın kararlı kuralı: şehirlere giriş günleri 17-21 Kasım 1918. KARAR: Alsas-Loren beyanlı istisnadır, veri değişmedi. DURUM: KAPALI (koordinatör kararı).
+
+## Ç-MINDEN-1810 — Minden 1810-1813'te Fransa mı Vestfalya mı (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+Treccani «Minden»: 1807-1814 arasında Vestfalya Krallığı · H. Stubbe da Luz, S. Naumann (Helmut-Schmidt-Universität, 2013, okundu): kent Yukarı Ems departmanındaydı, Fransız mahkemesi ve belediye başkanı vardı. KARAR: 13 Aralık 1810 - Kasım 1813 Fransa; özel çalışma genel maddeden ayrıntılı. İkinci bağımsız kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-BONN-1794 — Bonn'un Fransız işgali (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+Treccani «Bonn»: 1792'den beri · Köln Başpiskoposluğu, «Aufbruch in die Neuzeit» (okundu): Ekim 1794'te Köln, Bonn, Kleve ve Koblenz'e girildi. KARAR: Ekim 1794; Köln ve Koblenz'in düşüşüyle uyumlu. DURUM: AÇIK (üçüncü kaynak okunmadı).
+
+## Ç-KARTUZY-1380 — Kartuzy manastırının kuruluşu (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+K. Nierzwicki (UMK, okundu): keşişler 1380'de geldi, genel meclis iki yıl sonra onayladı · 1381: başka anlatılar (okunmadı). KARAR: 1380, yıl hassasiyeti. DURUM: AÇIK.

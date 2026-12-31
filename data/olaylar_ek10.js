@@ -362,7 +362,7 @@ window.OLAYLAR_EK10 = [
   b:"Mecklenburg imparatorluk dükalığı oldu — Stargard toprağı dahil",
   yer:"Neubrandenburg", yer_id:"Neubrandenburg",
   d:"IV. Karl, Prag’da II. Albrecht ile I. Johann’ı dük ve imparatorluk prensi yaptı; Neubrandenburg’un bulunduğu Stargard toprağı 1352 bölüşümünde Johann’ın payı oldu.",
-  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): «am 8. Juli 1348 zu Herzogen erhob»; Stargard 25 Kasım 1352 bölüşümüyle Johann’a", yer_kon:[53.557,13.261] },
+  kaynak:"ADB «Albrecht II.» (deutsche-biographie.de/sfz56550.html): «am 8. Juli 1348 zu Herzogen erhob»; Stargard 25 Kasım 1352 bölüşümüyle Johann’a · ADB, 'Albrecht II.' (https://www.deutsche-biographie.de/sfz56550.html): 'am 8. Juli 1348'", yer_kon:[53.557,13.261], ic_not_ikiz:"ORTAAVRUPA-3112, silinen ikiz: m-023939 1348-07-08 «IV. Karl, Prag'da Albrecht II ve Johann I'i dük ve imparatorluk prensi yaptı; Mecklenburg doğrudan imparatorluk dükalığı oldu.» (data/devletler.js)" },
 
 { taraflar:["wurttemberg", "baden"], kimlik:"m-950107","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1806-07-12", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Biberach Baden’den Württemberg’e geçti (Rheinbund Senedi)",

@@ -336,7 +336,7 @@ window.OLAYLAR_EK20 = [
   tur:"antlasma",
   onem:2, dunya:5, kapsam:"dis",
   etiket:["siyaset","diplomasi","antlasma","konu-siyasi","konu-diplomasi"],
-  yer:"Münster ve Osnabrück, Halberstadt, Minden, Köslin (Koszalin), Marburg, Wismar",
+  yer:"Münster ve Osnabrück, Halberstadt, Minden, Köslin (Koszalin), Marburg, Wismar, Heidelberg, Mannheim",
   kisiler:"III. Ferdinand, Kraliçe Christina, XIV. Louis",
   d:"Otuzyıl savaşlarını (1618-1648) bitiren antlaşmalar Münster ve Osnabrück'te aynı gün imzalandı (24 Ekim 1648). Kutsal Roma İmparatorluğu'nun üç yüz kadar prensliği kendi dış siyasetini yürütme hakkı kazandı; imparatorluk bir devlet olmaktan çıkıp bir çatıya dönüştü. İsveç Batı Pomeranya'yı ve Stettin'i aldı, Brandenburg Doğu Pomeranya ile Magdeburg başpiskoposluğunun beklentisini kazandı — Hohenzollern'in 1701'de krallığa yürüyecek toprak birikimi burada başlar. Hollanda ve İsviçre'nin bağımsızlığı resmen tanındı. Osmanlı açısından önemi dolaylı ama büyüktür: Habsburglar batı cephesinden çekilince Orta Avrupa'da yeniden doğuya dönebilecek bir güç doğdu.", ic_not_d:"TDV `almanya` maddesi barışı ve parçalanmayı anlatır («Almanya 300'e yakın devlete bölündü») ama toprak ayrıntısına girmez; toprak devri standart akademik anlatıya dayanır.",
   kaynak:"almanya" },
