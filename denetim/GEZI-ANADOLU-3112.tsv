@@ -1,0 +1,13 @@
+devlet	madde	gün	görünen	veride olan	hüküm	dosya:satır
+karaman	1286-01-01#1	1286-01-01	Lârende (Karaman) 1281'de de 1286'da da Karamanoğlu boyalı; madde 1286'da ele geçirildi diyor, haritada değişim yok	Karaman s: karaman 1256-01-01→1397-07-01	hata	yerlesimler.js:198
+karaman	1300-04-17#1	1300-04-17	Alanya Alâiye Beyliği boyalı; metin Güneri Bey'in toprakları Alâiye'yi kapsıyordu diyor	Alanya s: alaiye 1293-01-01→1471-01-01	şüpheli	yerlesimler.js:218
+karaman	1328-11-05#1	1328-11-05	Beyşehir Hamîdoğulları boyalı; madde Karamanlılar yeniden aldı diyor	Beyşehir s: karaman 1328-11-05→1340-06-01	eski koşu	yerlesimler.js:1728
+karaman	1336-01-01#1	1336-01-01	Aksaray Eretna boyalı; Karaman kartı medreseyi beyliğin yapısı olarak anlatıyor	Aksaray s: eretna 1335-11-30→1366-01-01	şüpheli	yerlesimler.js:2902
+karaman	1356-01-05#1	1356-01-05	Metin: Karamanoğulları'nın elindeki Sivrihisar Osmanlı'ya geçti	Sivrihisar s: germiyan 1300-01-01→1356-01-05 (karaman değil)	hata	yerlesimler.js:1743
+karaman	1362-03-01#1	1362-03-01	Sivrihisar Osmanlı boyalı; madde Karamanoğulları aldı diyor	Sivrihisar s: karaman 1362-03-01→1363-03-21	eski koşu	yerlesimler.js:1743
+karaman	1366-01-01#2	1366-01-01	Aynı gün aynı olay iki kart (#1 "Konya'yı ele geçirdi", #2 "Konya'yı kalıcı olarak ele geçirip başkent yaptı")	devletler.js m-024047 ic_not: "kalıcı ... başkent yaptı" kaynaksız diye çıkarılmış (başkent 1448); kronoloji_anadolu.js m-008626 hâlâ taşıyor	mükerrer	kronoloji_anadolu.js:241
+karaman	1375-01-01#1	1375-01-01	Başlık "Çukurova'ya doğru genişledi" (toprak kazancı); haritada Çukurova'da değişim yok	Tarsus s: memluk 1360-07-16→1413-04-03	şüpheli	yerlesimler.js:357
+karaman	1375-01-01#2	1375-01-01	Başlık "Ürgüp, Kayseri ile birlikte Karamanoğlu idaresine girdi"; Kayseri haritada Karaman değil	Kayseri s: eretna 1339-01-01→1381-02-09, sonra burhaneddin (1375'te karaman yok)	hata	yerlesimler.js:224
+karaman	1386-01-01#1	1386-01-01	Madde Karaman'ın Beyşehir'i 1386'da Osmanlı'ya kaybettiğini söylüyor; Beyşehir 1381'den beri Osmanlı boyalı, değişim yok	Beyşehir: s: hamid 1340-06-01→1381-06-01; d: (Osmanlı) 1381-06-01→1389-07-01	hata	yerlesimler.js:1728
+karaman	1387-01-01#1	1387-01-01	Evlilik kartı 1387; 1381 kartı Nefîse Sultan'ı zaten Alâeddin'in eşi olarak anıyor. "(sık sık bozuldu)" ifadesi bozuk	devletler.js ic_not: evlilik 1381 öncesi, 1387 olamaz (tarih değiştirilmemiş)	şüpheli	devletler.js:431
+karaman	1389-07-01#1	1389-07-01	Beyşehir hâlâ Osmanlı boyalı; madde Karaman geri aldı diyor	Beyşehir s: karaman 1389-07-01→1391-01-01	eski koşu	yerlesimler.js:1728
