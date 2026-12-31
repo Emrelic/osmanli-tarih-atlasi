@@ -1017,6 +1017,7 @@ Ceviri.ekle("uk","arayuz",{
 "Ekran görüntüsü alınamadı:":["Не вдалося зробити знімок екрана:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Перемикає на повноекранний режим.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Намалюйте рамку на застиглому кадрі екрана; вміст рамки буде додано до нотатки", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Ми також записуємо клас розміру вашого екрана (вузький, середній, широкий) і, якщо ви під'єднуєтеся з Туреччини, вашу провінцію, приблизно визначену в цей момент за вашою IP-адресою.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Знак мінуса не можна поєднувати з позначенням до н. е./н. е. (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Території, що перейшли з рук у руки, — кольором НАСТУПНИХ власників", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Території, що перейшли з рук у руки, — кольором ПОПЕРЕДНІХ власників", "a1cad029"],

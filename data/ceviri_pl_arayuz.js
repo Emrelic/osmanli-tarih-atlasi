@@ -1038,6 +1038,7 @@ Ceviri.ekle("pl","arayuz",{
 "Ekran görüntüsü alınamadı:":["Nie udało się wykonać zrzutu ekranu:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Włącza tryb pełnoekranowy.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Narysuj ramkę na zatrzymanym obrazie ekranu; zawartość ramki zostanie dodana do notatki", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Zapisujemy również klasę wielkości ekranu (wąski, średni, szeroki) oraz, w przypadku połączenia z Turcji, prowincję oszacowaną w danej chwili na podstawie adresu IP.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Ze znakiem minus nie pisze się razem p.n.e./n.e. („", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Zmieniające właściciela regiony w kolorze NASTĘPNYCH właścicieli", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Zmieniające właściciela regiony w kolorze POPRZEDNICH właścicieli", "a1cad029"],

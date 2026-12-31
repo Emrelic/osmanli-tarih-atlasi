@@ -857,6 +857,7 @@ Ceviri.ekle("ro","arayuz",{
 "Ekran görüntüsü alınamadı:":["Captura de ecran nu a putut fi făcută:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Trece ecranul în modul ecran complet.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Desenează un cadru pe imaginea înghețată a ecranului; interiorul cadrului se adaugă la notă", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Înregistrăm, de asemenea, clasa de dimensiune a ecranului dvs. (îngust, mediu, lat) și, dacă vă conectați din Turcia, provincia dvs., estimată în acel moment pe baza adresei dvs. IP.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Semnul minus și î.Hr./d.Hr. nu se scriu împreună (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Regiunile care au schimbat stăpânul apar în culoarea stăpânilor URMĂTORI", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Regiunile care au schimbat stăpânul apar în culoarea stăpânilor ANTERIORI", "a1cad029"],

@@ -1038,6 +1038,7 @@ Ceviri.ekle("el","arayuz",{
 "Ekran görüntüsü alınamadı:":["Δεν ήταν δυνατή η λήψη στιγμιότυπου οθόνης:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Εμφανίζει την οθόνη σε πλήρη οθόνη.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Σχεδιάστε ένα πλαίσιο πάνω στο παγωμένο καρέ της οθόνης· το εσωτερικό του πλαισίου προστίθεται στη σημείωση", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Καταγράφουμε επίσης την κατηγορία μεγέθους της οθόνης σας (στενή, μεσαία, πλατιά) και, αν συνδέεστε από την Τουρκία, την επαρχία σας, όπως εκτιμάται εκείνη τη στιγμή από τη διεύθυνση IP σας.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Με το σύμβολο μείον δεν γράφονται μαζί π.Χ./μ.Χ. (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Οι περιοχές που άλλαξαν χέρια στο χρώμα των ΕΠΟΜΕΝΩΝ ιδιοκτητών τους", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Οι περιοχές που άλλαξαν χέρια στο χρώμα των ΠΡΟΗΓΟΥΜΕΝΩΝ ιδιοκτητών τους", "a1cad029"],

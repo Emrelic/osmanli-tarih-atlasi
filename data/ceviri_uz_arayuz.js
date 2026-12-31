@@ -857,6 +857,7 @@ Ceviri.ekle("uz","arayuz",{
 "Ekran görüntüsü alınamadı:":["Ekran surati olinmadi:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Ekranni toʻliq ekran qiladi.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Ekranning qotirilgan kadri ustida ramka chiz; ramka ichi qaydga qoʻshiladi", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Ekraningizning oʻlcham sinfini (tor, oʻrta, keng) va Turkiyadan ulanayotgan boʻlsangiz, shu paytda IP manzilingizdan taxmin qilingan viloyatingizni ham qayd etamiz.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Minus belgisi bilan m.av./milodiy birga yozilmaydi (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Qoʻldan qoʻlga oʻtgan hududlar KEYINGI egalarining rangida", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Qoʻldan qoʻlga oʻtgan hududlar OLDINGI egalarining rangida", "a1cad029"],

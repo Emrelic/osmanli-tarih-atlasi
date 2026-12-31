@@ -1038,6 +1038,7 @@ Ceviri.ekle("sw","arayuz",{
 "Ekran görüntüsü alınamadı:":["Imeshindikana kupiga picha ya skrini:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Huonyesha skrini nzima.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Chora fremu juu ya picha iliyogandishwa ya skrini; kilicho ndani ya fremu huongezwa kwenye dokezo", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Pia tunarekodi daraja la ukubwa wa skrini yako (nyembamba, ya wastani, pana) na, ikiwa unaunganisha kutoka Uturuki, mkoa wako unaokadiriwa wakati huo kutokana na anwani yako ya IP.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Alama ya kutoa haiandikwi pamoja na KK/BK (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Kanda zilizobadilisha mikono katika rangi ya wamiliki WA BAADAYE", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Kanda zilizobadilisha mikono katika rangi ya wamiliki WA AWALI", "a1cad029"],

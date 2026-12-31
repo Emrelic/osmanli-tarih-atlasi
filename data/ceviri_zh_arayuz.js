@@ -1040,6 +1040,7 @@ Ceviri.ekle("zh","arayuz",{
 "Ekran görüntüsü alınamadı:":["无法截取屏幕:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["将屏幕切换为全屏。", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["在定格的屏幕画面上画框;框内内容将添加到笔记", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["我们还会记录您屏幕的尺寸类别（窄、中、宽）；如果您从土耳其连接，还会记录当时根据您的IP地址估算的省份。", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["负号不能与公元前/公元同时书写（“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["易手的地区以后来所有者的颜色显示", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["易手的地区以先前所有者的颜色显示", "a1cad029"],

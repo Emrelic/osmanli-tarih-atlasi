@@ -1038,6 +1038,7 @@ Ceviri.ekle("id","arayuz",{
 "Ekran görüntüsü alınamadı:":["Tangkapan layar gagal diambil:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Menjadikan layar penuh.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Gambar bingkai di atas gambar layar yang dibekukan; isi bingkai ditambahkan ke catatan", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Kami juga mencatat kelas ukuran layar Anda (sempit, sedang, lebar) dan, jika Anda terhubung dari Turki, provinsi Anda yang diperkirakan saat itu dari alamat IP Anda.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Dengan tanda minus, SM/M tidak ditulis bersamaan (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Wilayah yang berpindah tangan dalam warna pemilik SELANJUTNYA", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Wilayah yang berpindah tangan dalam warna pemilik SEBELUMNYA", "a1cad029"],

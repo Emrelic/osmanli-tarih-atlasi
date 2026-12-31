@@ -1080,6 +1080,7 @@ Ceviri.ekle("ar","arayuz",{
 "Ekran görüntüsü alınamadı:":["تعذّر التقاط صورة للشاشة:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["يجعل الشاشة بملء الشاشة.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["ارسم إطارًا على صورة الشاشة المجمّدة؛ يُضاف ما بداخل الإطار إلى الملاحظة", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["نسجّل أيضًا فئة حجم شاشتكم (ضيقة، متوسطة، عريضة)، وإذا كنتم تتصلون من تركيا فنسجّل ولايتكم المقدَّرة لحظة الاتصال من عنوان IP الخاص بكم.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["لا تُكتب إشارة السالب مع ق.م/م معًا (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["المناطق المتبدلة بلون مالكيها اللاحقين", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["المناطق المتبدلة بلون مالكيها السابقين", "a1cad029"],

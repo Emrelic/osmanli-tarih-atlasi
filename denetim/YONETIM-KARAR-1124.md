@@ -69,3 +69,30 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   "Kendi cihazlarım hariç" sayıları (kişi listesinden, en çok 1000 kişi). Tablo yokken sayfa eskisi gibi çalışır.
 - Yalnız yöneticinin kendi cihazları içindir: başka üyenin hesabına bağlı numarada ad verme düğmesi çıkmaz.
 - SQL henüz Supabase'te koşturulmadı. Yeni veri toplama seçenekleri: `denetim/ZIYARETCI-TANIMA-ONERI-3112.md`.
+
+## Ek (31 Aralık 2026): 4. aşama, yaklaşık şehir + ekran sınıfı (yazıldı, YAYINA HAZIR DEĞİL)
+- Emre, genel koordinatör ekranında: "evet şehir bilgisini ekleyelim senin önerilerime göre yapalım" (koordinatör aktardı).
+  24 Kasım kararındaki "şehir YOK" bununla değişti; IP saklama, parmak izi, semt, konum izni, telefon modeli yine yok.
+- `IZIN_SURUM` 4: eski "Kabul"ler yeniden sorulur. Sunucu şehri yalnız `p_ekran` gönderen yeni sayfadan yazar;
+  önbellekteki eski sayfanın izni şehri kapsamadığı için ondan yazılmaz.
+- Şehir `ziyaret_sehir_bul()` içinde `cf-ipcity` başlığından okunur. **Bu başlığın Supabase'e geldiği ÖLÇÜLMEDİ**; Cloudflare
+  onu yalnız site sahibi "visitor location headers" ayarını açarsa ekler, `supabase.co` için ayar bizde değildir.
+  Ölçüm: `supabase/olcum_sehir_basligi.sql` (Emre bir kez çalıştırır). Başlık gelmiyorsa bu dal yayına alınmaz, yoksa
+  hiç toplanamayan bir veri için herkese yeniden izin sorulur.
+- **ÖLÇÜLDÜ (31 Aralık 2026, Mac'ten anon çağrı; işlevi Emre kurdu): `cf-ipcity` GELMİYOR.** Gelenler: `cf-ipcountry` (TR),
+  `cf-connecting-ip`, `x-forwarded-for`, `sb-forwarded-for`. Yani bu dal bugünkü hâliyle şehri hep boş yazar; yayına alınmaz.
+- Başlık gelmediği için yollar: (a) Supabase içinde yerel IP-şehir tablosu, yalnız Türkiye satırları: IP dışarı gitmez; tablonun boyutu,
+  lisansı ve isabeti ölçülmedi, ayda bir elle yenilenir. (b) Emre'nin Cloudflare hesabında küçük bir Worker: kolay, ama
+  ziyaretçinin tarayıcısı ayrıca Cloudflare'e bağlanır; Emre'nin açık onayı gerekir. (c) ipinfo gibi hizmete IP göndermek: YAPILMAZ.
+- **Yerel tablo ölçümü (31 Aralık 2026, Mac; Emre indirmeyi onayladı):** DB-IP City Lite 2026-12 (CC BY 4.0, sonucu gösteren sayfada
+  db-ip.com bağlantısı şart; 85 MB, 7.524.275 satır). Türkiye: 45.593 IPv4 + 10.391 IPv6 satır; ile göre birleştirilince
+  30.379 + 7.827 aralık, yani boyut sorun değil. "Şehir" sütunu İstanbul'da çoğunlukla İLÇE/SEMT verir (Esenyurt, Beyoğlu, Acıbadem…):
+  semt alınmayacağı için kullanılırsa yalnız **il** sütunu alınmalı. Türkiye IPv4 adreslerinin %54,5'i İstanbul görünüyor;
+  İstanbul dışındakilerin de İstanbul çıkması beklenir (isabet ölçülmedi). Bu Mac'in bağlantısı: İstanbul, doğruluğu Emre'ye soruldu.
+  Supabase'e hiçbir şey yüklenmedi.
+- **İki bağlantıda sınandı (31 Aralık 2026):** sabit internet ve Samsung'un mobil erişim noktası (IPv4 + IPv6) → ikisi de İstanbul;
+  Emre: Mac İstanbul'da, yani il düzeyinde 2/2 doğru. İstanbul dışında SINANMADI. Emre'den beklenen: il eklensin mi, vazgeçilsin mi.
+- **Emre seçti (31 Aralık 2026, kendi ekranında): "Şimdi ekle".** Uygulanan: Supabase içinde `ip_il` tablosu, yalnız Türkiye, yalnız il
+  (`arac/uret_ip_il.py`; DB-IP bağlantısı `yonetim/` altında). Yukarıdaki `cf-ipcity` yolu ve "şehir" alanı kaldırıldı, alan adı `il`.
+  Sıra: ① metinleri Emre onaylar ② izin cümlesi 34 dile çevrilir ③ Emre `gunluk_g1.sql`i koşar ④ `ip_il` CSV'si yüklenir ⑤ yayın.
+  SQL koşmadan yayına girerse kayıt sürer (404'te eski biçimle yeniden dener) ama il ve ekran sınıfı yazılmaz.
