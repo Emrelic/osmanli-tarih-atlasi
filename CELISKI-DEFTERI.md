@@ -1825,6 +1825,7 @@ Gün yazılmadı (yıl düzeyi). Ç-255-SVANETI bu kayıtla kapandı.
 
 TDV «eyyubiler» 1342 (yalnız yıl). Th. Bauer, Mamlūk Studies Review 12.1 (2008) s.26: el-Efdal 742 Rebîülâhir'de (14 Eylül – 12 Ekim 1341) azledildi.
 İkinci bağımsız akademik kaynak okunamadı; 1342 kaldı.
+Ek (1 Ocak 2027, DUZELT-IRAN-0101): EI1 «Hamat» (1927) olayı 742'ye (17 Haziran 1341 – 5 Haziran 1342) koyar, ay vermez; Bauer'le uyumlu ama 1342'yi dışlamaz. 1341'i açıkça veren tek kaynak Bauer. 1342 kaldı, AÇIK.
 
 ## Ç-GURCISTAN-BOLUNME — Kartli / Kaheti / İmereti ayrılışı: 1466-1492 (#631, EMRELIC 29.12.2026) — 1490
 
@@ -2535,7 +2536,7 @@ Belleten 268 (2009), 1720 tahriri makalesi: ada halkı isyana katılmadı, sonra
 
 - Adana'nın Memlûk/Ramazanoğlu geçişi: atlas 1352-02-18 · Akkuş Yiğit 2015 fetih için 1360. Atlas değişmedi, AÇIK.
 - m-624004 (Misis 1360): kumandan adı Begtemür ile Baydemir arasında değişiyor. AÇIK.
-- Sûr'un düşüşü 1291: atlas 14 Temmuz · Stevenson 1907: 19 Mayıs. AÇIK.
+- Sûr'un düşüşü 1291: atlas 14 Temmuz · Stevenson 1907: 19 Mayıs. KAPANDI: 19 Mayıs (Ç-IRAN-0101-1).
 - Barselona 1652: GEC «guerra dels Segadors» nisan der · atlas ve öteki okunan anlatı 13 Ekim. 13 Ekim kaldı.
 - Girona 1809: 10 ya da 11 Aralık; Badajoz 1811: 10 ya da 11 Mart. Oman'ın günü (11) yazıldı.
 - Montevideo'nun boşaltılması 1807: HMS Medusa defteri 8 Eylül · Roldán Oquendo'nun aktardığı bildirim 9 Eylül. 8 Eylül yazıldı.
@@ -2958,6 +2959,7 @@ Hrvatska enciklopedija «Bodin»: 1108 · Fine 1991 (Vikipedi atfıyla, okunmad�
 ## Ç-VIKI-MADDE-3112-5 — Bedirhan Bey'in teslimi 1847 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
 Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğan'da Han Mahmud'un teslim günü) · cizre-botan künyesi: 29 Temmuz (TDV «Kürtler» atfıyla; bu turda okunmadı). Karar: 30 Haziran. Künye ucu açık. AÇIK.
 OSMANLI-0101, 1.01.2027: Çadırcı (Belleten): Temmuz 1847’de Girit’e sürüldü; 29 Temmuz teslim günü olamaz, 30 Haziran uyumlu. Künye ucu duzelt-iran-0101 dalında düzeltildi, bu dalda dokunulmadı.
+Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğan'da Han Mahmud'un teslim günü) · cizre-botan künyesi: 29 Temmuz (TDV «Kürtler» atfıyla; bu turda okunmadı). Saydam 2023 s. 16: 29 Haziran (kayıtlı alıntı). Karar: 30 Haziran; iki arşivli çalışma Haziran'da birleşir, TDV'nin ayı elendi. İki künyenin ucu 1847-06-30'a çekildi, dört madde m-039725'te birleşti (DUZELT-IRAN-0101, 1 Ocak 2027). KAPANDI (Saydam ile bir gün fark).
 ## Ç-KAFKAS-3112-1 — Posof: 1551 mi, 1574'ten sonra mı Osmanlı (31 Aralık 2026, DUZELT-KAFKAS-HABSBURG-3112)
 Atlas Posof'u 1551'den Osmanlı gösterir (dayanağı TDV «Çıldır Eyaleti»); aynı madde Tahmasb'ın 1574'te Hırtıs, Çıldır, Ahıska ve Posof'u alıp Varaza Bey'in oğlu Mahmud Han'a verdiğini de yazar. Üçüncü kaynak okunmadı. Posof değişmedi; Samtshe künyesine 1574-1578 Safevî tâbiliği yazıldı. AÇIK.
 OSMANLI-0101-2, 1.01.2027: Bekadze 2015 (Karadeniz Uluslararası Bilimsel Dergi 28; yalnız özet okundu, tam metin dergipark’ta kapalı) Posof’un Güney nahiyesini 9 Ağustos 1578 Çıldır Savaşı sonrasına koyar. Tek kaynak ve özet: 1551 kaldı, aday 9 Ağustos 1578. AÇIK.
@@ -3199,3 +3201,14 @@ Mantran 1975: 1577 · Dewière 2017: en olası 1574; garnizon 1582-1585 arasınd
 
 ## Ç-SULEYMANIYE-1842 — Süleymaniye’nin İran işgali (1 Ocak 2027, DUZELT-OSMANLI-0101)
 TDV: 1842 işgali · Longrigg 1925, s. 287: 1842 seferi başarısız; İran garnizonu 1831-1834’te kentteydi, 1840’ta Mahmud Paşa bir yıllığına geri geldi. KARAR: TDV yılı kaldı (m-027435; İran dalında B-IRAN-0101-9). DURUM: AÇIK.
+## Ç-IRAN-0101-1 — Sûr'un düşüşü 1291: 19 Mayıs / 14 Temmuz (1 Ocak 2027, DUZELT-IRAN-0101)
+TDV «Sûr (Lübnan)»: 14 Temmuz · Stevenson 1907 s. 354-355: 19 Mayıs · Runciman (Setton II s. 598): 19 Mayıs; 14 Temmuz Sayda Deniz Kalesi'nin günü · Kılıç 2010 s. 152 (kayıtlı alıntı): 18 Cemâziyelevvel (19 Mayıs). KARAR: 19 Mayıs (m-007775 ve Sûr dilimi). KAPANDI.
+
+## Ç-IRAN-0101-2 — Beyrut'un düşüşü 1291: 21, 22 ya da 31 Temmuz (1 Ocak 2027, DUZELT-IRAN-0101)
+Kılıç 2010 s. 153: 23 Receb (22 Temmuz) · Stevenson 1907: 21 Temmuz (aynı 23 Receb'e dayanır) · Runciman (Setton II s. 598): 31 Temmuz. KARAR: 22 Temmuz kaldı (iki kaynak aynı hicrî gün). AÇIK (Runciman'ın dayanağı okunmadı).
+
+## Ç-IRAN-0101-3 — Huzistan'ın Osmanlı'ya geçişi: 1722 mi 1727 mi (1 Ocak 2027, DUZELT-IRAN-0101)
+TDV «Müşa'şa'lar»: ilhak 1135'te İsfahan'ın düşüşüyle birlikte anılır · EI1 Suppl. (1938) s. 160-162: 1140/1727 Eşref barışı bütün Huzistan'ı Osmanlı'ya verdi, Nâdir 1142'de geri aldı · Longrigg 1925 s. 132: 1727'de geçen yerler arasında Huzistan yok; s. 134-136: Ocak 1732 antlaşması Hüveyze'yi Şah'a bıraktı. KARAR: Havîza 4 Ekim 1727 – 1730 Osmanlı'ya bağlı Müşa'şa' valiliği; Huzistan'ın öteki yerleri değişmedi. DURUM: AÇIK (Longrigg'in listesi ve geri dönüş yılı).
+
+## Ç-IRAN-0101-4 — Zâhir el-Ömer'in Osman Paşa'ya karşı zaferi: 1765 / 1771 (1 Ocak 2027, DUZELT-IRAN-0101)
+TDV «Zâhir el-Ömer» (önbellek, okundu): oğlu Ali ile birleşip Şam valisi Osman Paşa'nın birliklerini püskürttü (1765) · Volney II (1787) s. 105-114: iki zafer de 1771'de (Şam önü, Hula gölü); 1765'i yalnız idarî bağlama yılı sayar. KARAR: m-026331 1765'te kaldı; TDV bu çarpışmayı ayrı bir olay olarak verir, Volney'in 1771 baskını ayrı olaydır (borçta). AÇIK.
