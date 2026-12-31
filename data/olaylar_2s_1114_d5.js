@@ -21,7 +21,7 @@ window.OLAYLAR_2S1114D5 = [
   d:"2885 sayılı yasayla Dersim bölgesinde Tunceli adlı yeni bir vilâyet kurulması kararlaştırıldı; vilâyetin idarî merkezi Kalan yerleşimi oldu ve yerleşim sonradan Tunceli adını aldı. Bölge Türkiye Cumhuriyeti içinde kaldı; değişen şey idarî statü ve adıdır.",
   kaynak:"TDV `tunceli` — \"25 Aralık 1935 tarihinde kabul edilen 2885 sayılı yasa ile (Düstur, Üçüncü tertip, XVII, 171) Tunceli adlı yeni bir vilâyet kurulması kararlaştırıldı\" (okundu; Kalan merkez bilgisi aynı madde) · hassasiyet: GÜN" },
 
-{ taraflar: ["fas-krallik", "fransa-cumhuriyet"], kimlik:"m-018622","toprak":true,  t:"1956-03-02",
+{ taraflar: ["fas-krallik","fransa-cumhuriyet","fas-fransiz-himayesi"], kimlik:"m-018622","toprak":true,  t:"1956-03-02",
   k:"kurulus",
   onem:4,
   dunya:3,
@@ -31,9 +31,9 @@ window.OLAYLAR_2S1114D5 = [
   gun:"2 Mart 1956",
   yer:"Selâ, Rabat",
   etiket:["bagimsizlik","konu-siyasi"],
-  d:"2 Mart 1956'da imzalanan bağımsızlık antlaşmasıyla 1912'den beri süren Fransız himayesi sona erdi; Selâ ve Rabat bağımsız Fas Krallığı'nın toprağı oldu. İspanya Fas'ın bağımsızlığını 7 Nisan 1956'da Madrid'de imzalanan ortak bildiriyle tanıdı (UNTS No. 22464).",
+  d:"2 Mart 1956'da imzalanan bağımsızlık antlaşmasıyla 1912'den beri süren Fransız himayesi sona erdi; Selâ ve Rabat bağımsız Fas Krallığı'nın toprağı oldu. İspanya Fas'ın bağımsızlığını 7 Nisan 1956'da Madrid'de imzalanan ortak bildiriyle tanıdı (UNTS No. 22464). Bildiri 1912 Fez Antlaşması'nı geçersiz kıldı; Tanca Ekim 1956'da birleşti.",
   ic_not_d:"TDV metni antlaşmanın taraflarını adıyla vermez; 'Fransız himayesinin sonu' bağlamdan okunur. Ortak bildiri (Fransa-Fas) ifadesi TDV'de geçmez, uca.edu DADM atfı bu oturumda okunmadı.",
-  kaynak:"TDV `fas` — \"2 Mart 1956 tarihinde bağımsızlık antlaşması imzalandı\" (okundu; maddenin son ~21 bin karakteri okunmadı) · hassasiyet: GÜN" },
+  kaynak:"TDV «fas» — \"2 Mart 1956 tarihinde bağımsızlık antlaşması imzalandı\" (maddenin son ~21 bin karakteri okunmadı) · US Office of the Historian, Morocco (history.state.gov/countries/morocco) — «statement of congratulations regarding the Franco-Moroccan declaration of March 2 ... wherein France had recognized Moroccan independence»", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_sinir_halef_1923_2000.js dosyasındaki 1956-03-02 «Fransa-Fas ortak bildirisi Fas'ın bağımsızlığını tanır; Fransız himayesi sona erer» kaydı aynı olaydı, buraya alındı. ic_not_d: DUNYA-1102 hücre 18 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Encyclopaedia Britannica, 'Morocco: Independence'; Library of Congress Country S) dayanak olamaz, değiştirildi. 2 Mart 1956 Fransız-Fas bildirisinin kendisi (7 Mart ABD tanıması ayrı olay). Doğru. · LAB2-3112 d’den taşındı: Bu devirde el değiştiren yerleşimler: Agadir, Arzila (Asilah), Azemmûr, Benî Mellâl, Debdû, Dârülbeyzâ (Anfa), Fas (Fez), Fîgîg (Figuig), Hunayfire (Khenifra), Kasrülkebîr, Mamûra (Mehdiye), Mazagan (El Jadida), Merakeş, Miknâs (Meknes), Rabat, Safi (Asfi), Sefrû, Sicilmâse (Tâfilelt), Sûvayra (Mogador), Tanca, Tarûdant, Tinğîr, Tâtâ, Tâze (Taza), Tîznît, Tıtvân (Tetuan), Vecde (Oujda), Verzâzât, Vezzân (Ouezzane), Zâgûre (Dr'a), el-Arâiş (Larache), Îfnî (Sîdî İfnî), Ğulmîm (Vâdî Nûn). ic_not_b: LAB2-3112 b’den taşındı: , Rabat, Fez, Merakeş", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV `fas` — \"2 Mart 1956 tarihinde bağımsızlık antlaşması imzalandı\" (okundu; maddenin son ~21 bin karakteri okunmadı) · hassasiyet: GÜN · US Office of the Historian, Morocco (history.state.gov/countries/morocco) — «statement of congratulations regarding the Franco-Moroccan declaration of March 2 ... wherein France had recognized Moroccan independence»" },
 
 { taraflar: ["vanuatu"], kimlik:"m-018783","toprak":true,  t:"1980-07-30",
   k:"kurulus",

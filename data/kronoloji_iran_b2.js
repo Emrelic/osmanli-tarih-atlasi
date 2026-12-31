@@ -135,7 +135,7 @@ window.KRONOLOJI_IRAN_B2 = [
   etiket:["idari","mimari","konu-idari"], yer_id:"Sultâniye",
   d:"Olcaytu, İlhanlı başkentini Sultâniye'ye taşımak üzere şehrin inşasını başlattı; çalışmalar 1313'e kadar sürdü. Sultâniye'deki Olcaytu Türbesi İlhanlı mimarisinin başlıca anıtı sayılır. Devlet merkezi sonradan buraya taşındı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Olcaytu Han» md., https://islamansiklopedisi.org.tr/olcaytu-han — Sultâniye'nin inşası «(1305-1313)»; TDV «İlhanlılar» md. — «Olcaytu's tomb at Sultaniye»",
-  ic_not:"yalnız yıl teyitli (inşa aralığı 1305-1313); başlangıç yılı YYYY-01-01. Atlasta 1313-01-01 'Olcaytu Türbesi yapıldı' kaydı ayrıdır." },
+  ic_not:"yalnız yıl teyitli (inşa aralığı 1305-1313); başlangıç yılı YYYY-01-01. Atlasta 1313-01-01 'Olcaytu Türbesi yapıldı' kaydı ayrıdır.", ic_not_ikiz:"LAB2-3112 birleştirme: ilhanli künyesindeki 1305-01-01 «Olcaytu Sultâniye'yi büyütüp başkent yaptı» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: EI¹ 'Sultaniya' (Olcaytu 705 H'de büyüttü ve başkent yaptı); başkent zinciri Merâga → Tebriz → Sultâniye (EI¹ + Grousset) — UMIT TOP100-1103 EK-cift-teyit §2a B13. ic_not: Eski madde 1304'te tahta çıkış ile başkent yapılışını birleştiriyordu; başkent 1305'e ayrıldı (KASA 4 Kasım 2026). 705 H = 1305-07-24/1306-07-13; kaynak mîlâdî 1305 dediği için yıl hassasiyeti, yerleşim f ucuyla aynı." },
 { taraflar: ["ilhanli"], kimlik:"m-038525","toprak":true,  t:"1307-06-01", b:"Olcaytu Gîlân'ı zaptetti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
   etiket:["savas","toprak-kazanc","konu-askeri"], yer_id:"Reşt",
   d:"Olcaytu'nun orduları Hazar kıyısındaki Gîlân bölgesini ele geçirdi. Bu zapt, İlhanlı egemenliğinin kuzey İran'daki Hazar sahiline genişlemesidir.",

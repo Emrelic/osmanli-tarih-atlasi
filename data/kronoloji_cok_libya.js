@@ -254,7 +254,7 @@ window.KRONOLOJI_COK_LIBYA = [
   etiket:["olum","konu-din","konu-hanedan"], yer_id:"Cağbûb", taraflar:["senusi"],
   d:"Yirmi iki yıllık irşad faaliyetinden sonra tarikatın kurucusu Cağbûb'da öldü ve oradaki zâviyeye gömüldü. Yerine henüz on altı yaşındaki oğlu Muhammed Mehdî ikinci postnişin oldu. Mehdî döneminde tarikat Büyük Sahrâ'ya ve Çad havzasına yayıldı.",
   kaynak:"TDV `senusi-muhammed-b-ali`: \"9 Safer 1276’da (7 Eylül 1859) Cağbûb’da vefat eden Muhammed b. Ali es-Senûsî buradaki zâviyeye defnedildi\"",
-  gun:"7 Eylül 1859" },
+  gun:"7 Eylül 1859", ic_not_ikiz:"LAB2-3112 birleştirme: senusi künyesindeki 1859-01-01 «Kurucu Muhammed b. Ali es-Senûsî ölür (1276 h.); tarikatın başına oğlu Mehdî es-Senûsî geçer.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın günü 1859-01-01 idi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, SENÛSİYYE https://islamansiklopedisi.org.tr/senusiyye." },
 
 { kimlik:"m-015752","toprak":false,  t:"1862-01-01", b:"Fizan'da ticaret vergisi %12'den %2'ye indirildi — Sahrâ ticareti Trablus'ta tutuldu", tur:"ekonomi", onem:2, dunya:2, kapsam:"dis",
   etiket:["ekonomi","konu-ekonomi"], yer_id:"Murzuk (Fizan)", taraflar:["trablusgarp-ocagi"],
@@ -371,7 +371,7 @@ window.KRONOLOJI_COK_LIBYA = [
   etiket:["savas","konu-askeri"], yer_id:"Cânet (Djanet)", taraflar:["senusi","fransa-cumhuriyet"],
   d:"Birinci Dünya Savaşı'nda Senûsî mücadelesi en yüksek noktasına çıktı. Güneyden ilerleyen Fransızların işgal ettiği ve bir zamanlar Osmanlı kazası olan Canet kasabası geri alındı. Aynı dönemde Avrupalı seyyah ve misyonerler Senûsî nüfuz bölgelerine giremez oldu.",
   kaynak:"TDV `senusiyye`: \"Büyük Sahrâ’dan kuzeye doğru ilerleyen Fransızlar’ın işgalindeki Canet kasabası 2 Mart 1916’da geri alındı\"",
-  gun:"2 Mart 1916" },
+  gun:"2 Mart 1916", ic_not_ikiz:"LAB2-3112 birleştirme: senusi künyesindeki 1916-03-02 «Senûsîler Cânet'i Fransızlardan geri alır.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, SENÛSİYYE https://islamansiklopedisi.org.tr/senusiyye." },
 
 { kimlik:"m-017118","toprak":true,  t:"1916-03-24", b:"İngilizler Sellûm'u geri aldı — Senûsî gücü kırıldı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Sellûm", taraflar:["senusi","ingiltere"],

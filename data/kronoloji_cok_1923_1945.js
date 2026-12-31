@@ -459,7 +459,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[29.74, 24.52],
   d:"Faşist İtalya'nın Libya'daki yeniden fetih harekâtında Senûsiyye'nin kutsal merkezlerinden Cağbûb İtalyan kuvvetlerince alındı. Senûsî direnişi Berka'nın iç kesimine ve Kufra'ya çekildi.",
   kaynak:"TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"",
-  ic_not_d:"Kaynak yalnız AY veriyor (Şubat 1926); kural gereği t=1926-01-01. ÇELİŞKİ (TDV içi): 'BERKA' maddesi \"Senûsî merkezlerinden Cağbûb ve Câlû’yu 1927’de işgal ettiler\" [TDV: berka] der." },
+  ic_not_d:"Kaynak yalnız AY veriyor (Şubat 1926); kural gereği t=1926-01-01. ÇELİŞKİ (TDV içi): 'BERKA' maddesi \"Senûsî merkezlerinden Cağbûb ve Câlû’yu 1927’de işgal ettiler\" [TDV: berka] der.", ic_not_ikiz:"LAB2-3112 birleştirme: senusi künyesindeki 1926-02-01 «İtalyanlar Senûsî merkezi Cağbûb'u ele geçirir.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın günü 1926-02-01 idi." },
 
 { kimlik:"m-017803","toprak":false,  t:"1926-01-01",
   b:"Yemen İtalya ile dostluk ve ticaret antlaşması imzaladı",

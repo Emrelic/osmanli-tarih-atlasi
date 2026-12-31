@@ -325,19 +325,7 @@ window.KRONOLOJI_COK_FAS = [
   kaynak:"TDV `abdulaziz-el-alevi`: \"Bunun üzerine Kazablanka’ya sığındı; ulemânın da baskısıyla 21 Ağustos 1908’de tahtını bıraktı.\"",
   gun:"21 Ağustos 1908" },
 
-{ kimlik:"m-016783","toprak":true,  t:"1911-05-21", b:"Fransız kuvvetleri kuşatılan Fas şehrini kurtarıp Miknâs dahil şehirleri işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
-  etiket:["isgal","konu-askeri"], yer_id:"Fas (Fez)", taraflar:["fas"],
-  d:"Ağır vergilere ve yabancı nüfuzuna karşı ayaklanan kabileler başşehre kadar ilerleyince Abdülhafîz Fransa'dan yardım istedi. General Moinier komutasındaki kuvvetler Fas şehrini muhasaradan kurtardı ve Miknâs gibi şehirleri işgal etti; bu harekât İkinci Fas (Agadir) Krizi'ni tetikledi.",
-  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 349: General Moinier 21 Mayıs 1911'de Fas'a girdi, 8 Haziran'da Miknâs'ı aldı (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `fas`: \"Fransa yabancıların hayatını koruma bahanesiyle Fas’a asker çıkardı ve sultanı isyancılardan kurtardıktan sonra bazı şehirleri de işgal etti (Nisan 1911).\"",
-  gun:"21 Mayıs 1911",
-  ic_not_d:"işgal katmanı bu dalda yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür" },
 
-{ kimlik:"m-016784","toprak":true,  t:"1911-06-08", b:"İspanya Arâiş ve el-Kasr'a asker çıkardı", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
-  etiket:["isgal","konu-askeri"], yer_id:"el-Arâiş (Larache)", taraflar:["fas"],
-  d:"Fransızların Fas şehrine girmesi üzerine İspanya, 1904 antlaşmasına dayanarak kuzeye asker soktu ve Arâiş (Larache) ile el-Kasr'a yerleşti. Böylece gelecekteki İspanyol himaye bölgesinin Atlas kıyısı fiilen tutulmuş oldu.",
-  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 350: İspanyollar 8 Haziran 1911'de Arâiş'e çıktı, şehri ve el-Kasr'ı işgal etti (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `fas`: \"İspanya da benzer bir bahaneyle Haziran 1911’de ülkenin kuzeyine asker soktu ve Lahsen ile el-Kasr’a girdi.\"",
-  gun:"8 Haziran 1911",
-  ic_not_d:"işgal katmanı bu dalda yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür" },
 
 { kimlik:"m-016799","toprak":true,  t:"1911-07-19", b:"Fransız kuvvetleri Rabat ve Selâ'yı işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"], yer_id:"Rabat", taraflar:["fas"],
