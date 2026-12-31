@@ -4371,3 +4371,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-172 (01.01.2027, HAVVA, harita gezisi): m-027435 (Süleymaniye, 1842): İran işgali veride işgal olarak yok, madde günü de veriyle tutmuyor; işgal teyit ister. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-173 (01.01.2027, HAVVA, harita gezisi): m-025574 (Cizre): "son Cizre beyi 1627" ifadesi, 1821-1847 Cizre-Botan künyeleriyle çelişiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-174 (01.01.2027, HAVVA, harita gezisi): Bâbân, Cizre ve Bohtan emirlikleri künyede boya istiyor, ama maddelerin anlattığı yıllarda haritada boyaları görünmüyor. Eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-175 (01.01.2027, HAVVA, harita gezisi): m-027498 ve m-027501 (Bohtan, 1847): Bedirhan'ın teslimi 29 Haziran mı (Saydam; Doğan 30 Haziran), 29 Temmuz mu (TDV)? Hangi madde kalacak belirsiz. Bu turda yeni kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-176 (01.01.2027, HAVVA, harita gezisi): m-025504 (Afrâsiyâbîler, 1612): künye boya istiyor, Basra'da Afrâsiyâb dönemi haritada görünmüyor; ocaklık ayrı gösterilmeli mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-177 (01.01.2027, HAVVA, harita gezisi): m-015204 (Cebel Şemmer, 1835): Nefûd çölü veride 1836-01-01'de, bir yıl sonra geçiyor. Dış kaynak denenmedi.
