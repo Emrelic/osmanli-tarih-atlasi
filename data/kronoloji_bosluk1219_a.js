@@ -306,9 +306,9 @@ window.KRONOLOJI_BOSLUK1219_A = [
 { kimlik:"m-039611", t:"1795-01-01", devlet:"nri",
   b:"Eze Nri Enweleana tahta çıktı (c. 1795-1888); Nri hegemonyası köle ticareti altında daraldı", tur:"hukumdar", onem:2, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1,
   yer_id:"Nri (Agukwu Nri)", etiket:["hukumdar", "konu-siyasi"], gun:"yaklaşık 1795", kesinlik:"onyil",
-  d:"Table 1'e göre Ewenetem'den sonra c. 1795-1888 arasında hüküm süren Eze Nri (Enweleana) Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; sonradan 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı. Enweleana'nın saltanat eşyaları İç Savaş sonrası bulunup Nri'deki Odinani Müzesi'nde korunur.",
+  d:"Ewenetem'den sonra c. 1795-1888 arasında hüküm süren Eze Nri (Enweleana), Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı. Enweleana'nın saltanat eşyaları İç Savaş sonrası bulunup Nri'deki Odinani Müzesi'nde korunur.",
   kaynak:"M. Angulu Onwuejeogwu, An Igbo Civilization: Nri Kingdom and Hegemony, Ethnographica / Ethiope, London-Benin City 1981 (archive.org: an-igbo-civilization-nri-kingdom-and-hegemony, tam metin okundu), ch. 2, ss. 27-28 ve Table 1: «A.D. 1795-1888»; «Eze Nri Enweleana» (Obalike'nin selefi, Odinani müzesi)",
-  ic_not:"ONYIL. Table 1'deki satırda isim okunmadı; Enweleana adı aynı bölümde 'Obalike'nin selefi' olarak geçer (isim-tarih eşlemesi çıkarımdır): a_borc.md'de listeli. Mevcut 1889 maddesi sonraki Eze Nri Obalike'dir." },
+  ic_not:"ONYIL. Table 1'deki satırda isim okunmadı; Enweleana adı aynı bölümde 'Obalike'nin selefi' olarak geçer (isim-tarih eşlemesi çıkarımdır): a_borc.md'de listeli. Mevcut 1889 maddesi sonraki Eze Nri Obalike'dir.", ic_not_d:"AFRIKA-3112: metinden çıkarılan ya da değiştirilen: «Table 1'e göre Ewenetem'den sonra c. 1795-1888 arasında hüküm süren Eze Nri (Enweleana) Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; sonradan 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı.»." },
 
 // ---- maldivler-sultanligi ----
 { kimlik:"m-200052", t:"1343-01-01", devlet:"maldivler-sultanligi",

@@ -2490,8 +2490,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"31 Mart 1936 (LoC Country Study)",
   yer:"Maychew",
   yer_kon:[12.78, 39.54],
-  d:"Habeş ordusu Maychew'de ana İtalyan kuvvetine saldırdı ve yenildi. Nisan başında İtalyanlar kuzeyde Dese'ye, doğuda Harar'a ulaştı.",
-  kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 31 Mart 1936 Maychew karşı saldırısı ve yenilgi; Nisan başı Dese ve Harar)" },
+  d:"Habeş ordusu Maychew'de ana İtalyan kuvvetine saldırdı ve yenildi.",
+  kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 31 Mart 1936 Maychew karşı saldırısı ve yenilgi; Nisan başı Dese ve Harar)", ic_not_d:"AFRIKA-3112: metinden çıkarılan ya da değiştirilen: «Nisan başında İtalyanlar kuzeyde Dese'ye, doğuda Harar'a ulaştı.»." },
 
 { kimlik:"m-017960","toprak":false,  t:"1936-05-02",
   b:"Hâile Selâsiye Addis Ababa'dan ayrılıp sürgüne gitti",
