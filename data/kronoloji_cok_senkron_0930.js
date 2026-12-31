@@ -186,12 +186,6 @@ window.KRONOLOJI_COK_SENKRON_0930 = [
     kaynak:"Murray Last, The Sokoto Caliphate (London 1967)",
     taraflar:["sokoto","ingiltere"], yer_id:"Kano", etiket:["konu-savas"],
     ic_not_t:"Veri 15 Ocak 1903; Kano'nun alınışı 3 Şubat 1903 (19 gün).", ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
-  { kimlik:"m-009696","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", odak_yer:["Bordo"], t:"1451-06-30", k:"siyasi", b:"Bordeaux Fransa'ya teslim olur: İngiltere Gaskonya'yı kaybeder",
-    gun:"30 Haziran 1451", yer:"Bordeaux", kisiler:"VII. Charles",
-    d:"Yüz Yıl Savaşı'nın son evresinde Fransız ordusu Gaskonya'ya girdi; Bordeaux teslim oldu ve üç asırlık İngiliz hâkimiyeti (1452-1453 kısa dönüşüne kadar) sona erdi.",
-    kaynak:"Jonathan Sumption, The Hundred Years War, V: Triumph and Illusion (London 2023)",
-    taraflar:["ingiltere","fransa"], odak_kimlik:"fransa", etiket:["konu-savas"],
-    ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
   // ── PARTİ 4 ──
   { kimlik:"m-017136","toprak":false,  onem:5, dunya:3, bolge_onem:5, puan_s:"v2", t:"1916-06-10", k:"siyasi", b:"Hicaz'da Arap İsyanı: Şerif Hüseyin Mekke'de Osmanlı'ya karşı ayaklanır",
     gun:"10 Haziran 1916", yer:"Mekke", kisiler:"Şerif Hüseyin",

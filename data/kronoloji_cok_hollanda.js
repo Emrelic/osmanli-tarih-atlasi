@@ -259,12 +259,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Maurits van Nassau'nun Flandre kıyısında Nieuwpoort'ta Arşidük Albert'in İspanyol-Güney Hollanda ordusunu yenmesi; Hollanda ordusunun Maurits reformlarının ilk büyük açık meydan zaferi ama güney Flandre'ın fethine yol açmadı.",
   kaynak:"Britannica «Maurice of Nassau, prince of Orange»; Wikipedia «Battle of Nieuwpoort (1600)» · ikincil kaynak" },
 
-{ kimlik:"m-012781","toprak":false,  t:"1678-08-10", b:"Nijmegen Barışı — Fransa–Hollanda Savaşı sona erdi", tur:"antlasma",
-  onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-siyasi","benelux"],
-  devlet:"hollanda", devletler:["hollanda","fransa"], yer_id:"Nijmegen",
-  gun:"10 Ağustos 1678",
-  d:"10 Ağustos 1678'de Nijmegen'de Fransa ile Hollanda Cumhuriyeti arasında barış imzalandı; Fransa, işgal ettiği Maastricht dâhil Hollanda topraklarını boşalttı. İspanya ile antlaşma Eylül 1678'de ayrıca imzalandı.",
-  kaynak:"Britannica «Treaties of Nijmegen»; Wikipedia «Treaties of Nijmegen» · ikincil kaynak" },
 
 { kimlik:"m-013246","toprak":true,  t:"1715-11-15", b:"Bariyer Antlaşması — Hollanda güney Alçak Ülkeler'de kale garnizonları kazandı", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-siyasi","benelux"],
@@ -431,12 +425,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   kaynak:"Britannica «Spanish Fury»; Wikipedia «Spanish Fury» · ikincil" },
 
 
-{ kimlik:"m-013124","toprak":true,  t:"1706-05-23", b:"Ramillies Muharebesi — Marlborough Güney Hollanda'yı aldı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"ispanya", devletler:["ispanya","ingiltere","hollanda"], yer_id:"Leuven",
-  gun:"23 Mayıs 1706",
-  d:"23 Mayıs 1706'da Marlborough Brabant'ta Ramillies'te Fransa–Bourbon İspanya ordusunu yendi; Brüksel, Anvers ve Gent Müttefik denetimine girdi (Habsburg adayı III. Carlos adına).",
-  kaynak:"Britannica «Battle of Ramillies» · ikincil" },
 
 { kimlik:"m-013143","toprak":false,  t:"1708-07-11", b:"Oudenaarde Muharebesi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
@@ -452,12 +440,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"11 Eylül 1709'da Hainaut'da Mons yakınındaki Malplaquet'te Müttefikler Fransızları çok ağır kayıpla yendi (Tournai'nin 3 Eylül'de düşmesinden sonra); Mons Ekim'de Müttefik eline geçti.",
   kaynak:"Britannica «Battle of Malplaquet» · ikincil" },
 
-{ kimlik:"m-013594","toprak":true,  t:"1745-05-11", b:"Fontenoy Muharebesi — Fransa Avusturya Hollandası'na girdi", tur:"savas",
+{ kimlik:"m-013594","toprak":true,  t:"1745-05-11", b:"Fontenoy Muharebesi: Fransa Avusturya Hollandası’nı işgale başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi","fransa"], yer_id:"Tournai",
   gun:"11 Mayıs 1745",
-  d:"11 Mayıs 1745'te Tournai yakınında Fontenoy'da Fransa Saksonya Mareşali komutasında Pragmatik Ordu'yu (İngiliz-Hollanda-Hannover) yendi; Fransızlar Avusturya Hollandası'nın büyük kısmını 1748'e dek işgal etti.",
-  kaynak:"Britannica «Battle of Fontenoy» · ikincil" },
+  d:"Fransa, Tournai yakınındaki Fontenoy’da İngiliz, Hollanda, Hannover ve Avusturya birliklerinden oluşan orduyu yendi. İzleyen iki yılda Avusturya Hollandası’nın büyük bölümünü işgal etti ve 1749 başına kadar elinde tuttu.",
+  kaynak:"H. Pirenne, Geschiedenis van België, V (dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0010.php) · Comte Pajol, Les guerres sous Louis XV, c. III (Paris 1884; archive.org/details/guerressouslouis03pajo)" },
 
 { kimlik:"m-015119","toprak":false,  t:"1831-08-02", b:"On Gün Seferi — Hollanda Belçika'ya girdi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
