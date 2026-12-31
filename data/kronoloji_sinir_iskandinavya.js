@@ -65,7 +65,7 @@ window.KRONOLOJI_SINIR_ISKANDINAVYA = [
 { kimlik:"m-940602","toprak":true,  odak_yer:["Saaremaa (Ösel)"], t:"1710-08-25", devlet:"rusya", devletler:["rusya","isvec"],
   b:"Rus kuvvetleri Arensburg'u aldı — Ösel adası İsveç'ten Rusya'ya geçti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Saaremaa (Ösel)",
   etiket:["sinir","toprak-kazanc","konu-askeri","rusya","isvec","buyuk-kuzey-savasi"],
-  d:"Büyük Kuzey Savaşı'nda Riga ve Reval'in düştüğü 1710 yazında Binbaşı Orngeim'ın müfrezesi Ösel adasındaki Arensburg (Kuressaare) kalesini ele geçirdi; ada o tarihten sonra Rusya'da kaldı ve 1721 Nystad Barışı'yla hukuken Rusya'ya bırakıldı.",
+  d:"Büyük Kuzey Savaşı'nda Riga ve Reval'in düştüğü 1710 yılında Binbaşı Orngeim'ın müfrezesi Ösel adasındaki Arensburg (Kuressaare) kalesini ele geçirdi; ada o tarihten sonra Rusya'da kaldı ve 1721 Nystad Barışı'yla hukuken Rusya'ya bırakıldı.",
   ic_not_t:"TAKVİM: kaynak 14.08.1710 der, takvim belirtmez; Rusya o dönem Jülyen kullanırdı ⇒ Gregoryen 25.08.1710 (atlasın 18. yy zinciri Gregoryen; Nystad 10.9.1721). Aynı kaynak 16.09.1710'da 'haber alındı' kaydını verir. Teslimin kesin günü Estonca akademik kaynakta (ESBL / Eesti Entsüklopeedia) teyit edilmeli — bu makineden açılamadı.",
   kaynak:"HSE St Petersburg, Itinera Petri — Биохроника Петра Великого, 14.08.1710 https://spb.hse.ru/humart/history/peter/biochronic/228384953 — «Отряд майора Орнгейма овладел крепостью Аренсбург на острове Эзель» · Военная энциклопедия (Sytin) т. 3, с. 16-17 «Аренсбург» — «в 1710 г. … Эзель был занят русскими … Окончательное же его присоединение произошло лишь в 1721 г. по заключении Ништадтского мира» · Store norske leksikon «Saaremaa» https://snl.no/Saaremaa — «oppgav svenskene Ösel til russerne i 1710»" }
 ];

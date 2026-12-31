@@ -193,7 +193,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
 { kimlik:"m-010280","toprak":false,  t:"1497-01-01", b:"Bukovina seferi ve Kozmin bozgunu", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"",
-  d:"Karadeniz limanlarını geri almak için çıkılan sefer felaketle bitti ve Polonya Osmanlı üstünlüğünü fiilen tanıdı. \"Kral Jan Olbracht için soyluluk yok oldu\" sözü bu seferin hafızasıdır.",
+  d:"Karadeniz limanlarını geri almak için çıkılan sefer felaketle bitti ve Polonya Osmanlı üstünlüğünü fiilen tanıdı. \"Kral Jan Olbracht zamanında soylular kırıldı\" sözü bu seferin hafızasıdır.",
   kaynak:"polonya", yer_kon:[48.15,25.85],
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
 {"kimlik":"m-010418","toprak":false,"t":"1505-01-01","b":"Nihil novi — kral tek başına kanun koyamaz","tur":"siyaset","onem":5,"dunya":2,"kapsam":"ic","etiket":["siyaset","konu-siyasi","konu-hukuk"],"yer_id":"Radom (Polonya)","kapsam_genis":true,"d":"Radom sejminde kabul edilen anayasa, kralın senato ve soylu meclisin onayı olmadan yeni kanun çıkarmasını yasakladı. Polonya tarihyazımı bunu \"soylu demokrasisi\"nin (Rzeczpospolita szlachecka) doğum belgesi sayar: egemenlik hukuken taçtan meclise geçti.","kaynak":"el-kitabi","devlet":"polonya-erken","tasindi":"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)"},

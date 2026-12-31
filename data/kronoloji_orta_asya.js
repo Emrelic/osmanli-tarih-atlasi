@@ -801,7 +801,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 { taraflar: ["rusya"], kimlik:"m-015801","toprak":true,  t:"1864-01-01", b:"Kırgızlar Rus hâkimiyetine girdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"", odak_yer:["Narın (Naryn)", "Issık Göl havzası", "Oş"],
-  d:"Kâşgar'a giren Sâdık Bey 1864'te Ruslara tâbi oldu ve Kırgızların yaşadığı topraklar Rus idaresine geçti. Bu topraklar 1917'ye kadar Türkistan Genel Valiliği'nin Semireçen, Siriderya, Fergana ve Semerkant bölgelerine dahil edildi.",
+  d:"Kâşgar'a giren Sâdık Bey 1864'te Ruslara tâbi oldu ve Kırgızların yaşadığı topraklar Rus idaresine geçti. Bu topraklar 1917'ye kadar Türkistan Genel Valiliği'nin Semireçye, Sirderya, Fergana ve Semerkant bölgelerine dahil edildi.",
   kaynak:"kirgizlar (TDV)" },
 
 { taraflar: ["rusya"], kimlik:"m-016790","toprak":false,  t:"1911-01-01", b:"İlk Kırgızca kitaplar basıldı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",

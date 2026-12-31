@@ -733,5 +733,712 @@
   "t": "1912-11-20",
   "b": "Yunan ordusu Florina'ya girdi",
   "alan": "d"
+ },
+ {
+  "kimlik": "m-016922",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1913-08-10",
+  "b": "Bükreş Antlaşması: Yunanistan–Sırbistan sınırı doğdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016923",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1913-08-10",
+  "b": "Bükreş Antlaşması: Yunanistan–Bulgaristan sınırı Belasica'dan Rodoplar'a çizildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940103",
+  "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+  "t": "1914-10-27",
+  "b": "Yunanistan güney Arnavutluk'u yeniden işgal ettiğini ilan etti; Korçë Yunan elinde",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017510",
+  "dosya": "data/kronoloji_sinir_turkiye.js",
+  "t": "1920-01-01",
+  "b": "Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf değişti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017510",
+  "dosya": "data/kronoloji_sinir_turkiye.js",
+  "t": "1920-01-01",
+  "b": "Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf değişti",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-017617",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1921-01-01",
+  "b": "Batı Trakya'da Yunan–Bulgar sınırı işaretlendi (fiilî hat)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017748",
+  "dosya": "data/olaylar_2s_1114_d5.js",
+  "t": "1923-07-24",
+  "b": "Lozan Antlaşması — Patmos İtalya'ya bırakıldı, Ege adalarında Yunan egemenliği teyit edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018738",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1973-06-01",
+  "b": "Yunanistan'da cunta krallığı kaldırıp cumhuriyet ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-030048",
+  "dosya": "data/devletler.js",
+  "t": "1949-01-01",
+  "b": "Grammos-Vitsi'de Pyrsos Harekâtı: Ulusal Ordu saldırısı, 30 Ağustos'a dek",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-008835",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1385-01-01",
+  "b": "Osmanlı ile ilk çarpışma",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010254",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1494-01-04",
+  "b": "İlk basılı kitap: Oktoih (Osmoglasnik)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-031881",
+  "dosya": "data/devletler.js",
+  "t": "1996-11-24",
+  "b": "Anayasa referandumu cumhurbaşkanının yetkilerini genişletti; sonuçlar AB ile ABD tarafından tanınmadı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-029262",
+  "dosya": "data/devletler.js",
+  "t": "1921-01-01",
+  "b": "Estonya, Letonya ve Litvanya ile birlikte Milletler Cemiyeti'ne kabul edildi.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-026015",
+  "dosya": "data/devletler.js",
+  "t": "1709-01-01",
+  "b": "Mazepa İsveç ile ittifak kurdu, Poltava'da Rusya kazandı ve Mazepa'nın bağımsızlık umudu bitti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026324",
+  "dosya": "data/devletler.js",
+  "t": "1764-01-01",
+  "b": "Rusya hetmanlık makamını kaldırdı (Rozumovski istifası, Kasım 1764); Küçük Rusya Koleji yetkiyi devraldı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-026380",
+  "dosya": "data/devletler.js",
+  "t": "1772-01-01",
+  "b": "I. Bölüşüm'de Prusya, Gdańsk ve Toruń hariç Kraliyet Prusyası'nı aldı ve Batı Prusya eyaletini kurdu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025764",
+  "dosya": "data/devletler.js",
+  "t": "1658-01-01",
+  "b": "İsveç kuvvetleri Mitau'yu işgal etti ve Dük Jacob'u esir alıp İvangorod kalesine götürdü (işgal Ekim 1658).",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-026585",
+  "dosya": "data/devletler.js",
+  "t": "1795-03-28",
+  "b": "III. Polonya Bölüşümü'nde son dük Peter von Biron çekildi, Kurland Rusya'ya katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011882",
+  "dosya": "data/kronoloji_lehistan.js",
+  "t": "1596-01-01",
+  "b": "Brest Birliği — Rutenya Ortodoksları Roma'ya bağlandı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-012099",
+  "dosya": "data/kronoloji_lehistan.js",
+  "t": "1610-07-04",
+  "b": "Kluşino Muharebesi — Moskova yolu açıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012522",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1649-08-18",
+  "b": "Zboriv Antlaşması: Kiev, Bratslav ve Çernigov voyvodalıkları Kazak Hetmanlığı'na bırakıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012838",
+  "dosya": "data/kronoloji_lehistan.js",
+  "t": "1684-01-01",
+  "b": "Kutsal İttifak'a katılım (Linz)",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-013055",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1699-01-26",
+  "b": "Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-029071",
+  "dosya": "data/devletler.js",
+  "t": "1919-01-01",
+  "b": "Kızıl Ordu Letonlu tüfekçileri Riga'ya girdi; Ulmanis hükûmeti 2 Ocak'ta Jelgava üzerinden Liepāja'ya çekilmişti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-029071",
+  "dosya": "data/devletler.js",
+  "t": "1919-01-01",
+  "b": "Kızıl Ordu Letonlu tüfekçileri Riga'ya girdi; Ulmanis hükûmeti 2 Ocak'ta Jelgava üzerinden Liepāja'ya çekilmişti.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-017594",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1920-10-19",
+  "b": "Estonya–Letonya sınır sözleşmesi: Valga ikiye bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017640",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1921-05-14",
+  "b": "Letonya–Litvanya sınır sözleşmesi: Palanga Litvanya'ya",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017272",
+  "dosya": "data/olaylar_lab19_2s.js",
+  "t": "1918-02-16",
+  "b": "Litvanya Konseyi (Taryba) Vilnius'ta bağımsızlık senedini imzaladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-029110",
+  "dosya": "data/devletler.js",
+  "t": "1919-04-19",
+  "b": "Polonya kuvvetleri Wilno'yu (Vilnius) Sovyet Rusya'dan alıp doğrudan Litvanya ordusuyla temasa geçti; 1920 sonuna kadar sürecek Polonya-Litvanya sınır çatışmalarının fiilî başlangıcı oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008602",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1363-01-01",
+  "b": "Algirdas orta Podolya’yı aldı (Kamaniçe, Bar, Meciboj)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-025275",
+  "dosya": "data/devletler.js",
+  "t": "1560-08-02",
+  "b": "Ergeme (Ermes) Muharebesi: Rus ordusu Livonya kuvvetlerini ezdi; Philipp Schall von Bell esir alınıp Moskova'da idam edildi.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009203",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1408-09-01",
+  "b": "Ugra barışı: Litvanya-Moskova sınırı Ugra ırmağı oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009701",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1452-01-01",
+  "b": "Kāsım Hanlığı Moskova topraklarında Oka kıyısında kuruldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024787",
+  "dosya": "data/devletler.js",
+  "t": "1485-09-08",
+  "b": "III. İvan Tver'i kuşattı; şehir ardından savaşmadan teslim oldu.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024017",
+  "dosya": "data/devletler.js",
+  "t": "1360-01-01",
+  "b": "Dmitri Konstantinoviç Vladimir büyük knezliği unvanını aldı (1360-1363).",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024135",
+  "dosya": "data/devletler.js",
+  "t": "1382-01-01",
+  "b": "Toktamış ordusu Nijni Novgorod'a yaklaşınca Dmitri oğulları Vasili ve Semyon'u Han'a gönderdi; oğulları Moskova'nın teslim olmasını sağladı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024212",
+  "dosya": "data/devletler.js",
+  "t": "1392-01-01",
+  "b": "I. Vasili Litvanya ile ittifak yaptı (Sophia ile evlilik); Nijni Novgorod'un ilhakı 1392 ya da 1393'e tarihlenir",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018197",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1941-07-28",
+  "b": "Reichskommissariat Ostland kuruldu — Baltık ülkeleri ve Belarus Alman sivil idaresine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017457",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1919-05-16",
+  "b": "Polonya ordusu Lutsk'u Ukrayna Kholm Tümeni'nden aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017575",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1920-07-28",
+  "b": "Büyükelçiler Konferansı Cieszyn, Spiş ve Orava'yı paylaştırdı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017604",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1920-11-15",
+  "b": "Danzig Serbest Şehri kuruldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039250",
+  "dosya": "data/kronoloji_polonya.js",
+  "t": "1939-09-17",
+  "b": "Sovyetler Birliği Polonya'ya doğudan girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018075",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1939-10-06",
+  "b": "Haliç'te Polonya Cumhuriyeti (II. Cumhuriyet) hâkimiyeti sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018075",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1939-10-06",
+  "b": "Haliç'te Polonya Cumhuriyeti (II. Cumhuriyet) hâkimiyeti sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018076",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1939-10-06",
+  "b": "Poznań, Łódź ve Toruń Alman Reich'ına katıldı (Wartheland / Danzig-Batı Prusya), Generalgouvernement'a bağlanmadı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008241",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1335-08-24",
+  "b": "Silezya Bohemya Tacı'na verildi: Breslau (Wrocław), Liegnitz (Legnica), Oppeln (Opole), Gleiwitz (Gliwice) Piast döneminden çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010280",
+  "dosya": "data/kronoloji_cok_lehistan.js",
+  "t": "1497-01-01",
+  "b": "Bukovina seferi ve Kozmin bozgunu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018804",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1989-12-31",
+  "b": "Polonya Halk Cumhuriyeti adı Polonya Cumhuriyeti (III. Cumhuriyet) olarak değiştirildi; Varşova, Gdańsk, Poznań, Wrocław (Breslau) ve öteki şehirler yeni cumhuriyete geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011301",
+  "dosya": "data/olaylar_p0044.js",
+  "t": "1556-01-01",
+  "b": "Moskova Çarlığı Astarhan'ı aldı — Aşağı Volga Rus denetimine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011326",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1557-07-12",
+  "b": "Aziz Nikola Körfezi – Kholmogory – Ustyug – Vologda – Moskova (Jenkinson, 1557)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011409",
+  "dosya": "data/olaylar_p0068.js",
+  "t": "1563-01-01",
+  "b": "Rusya'nın Kafkasya'daki ilk kalesi: Terek",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011887",
+  "dosya": "data/olaylar_p0051.js",
+  "t": "1596-01-01",
+  "b": "Moskova'nın Belgorod, Oskol ve Kursk'u bozkırda ileri garnizon olarak kurması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011914",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1598-01-17",
+  "b": "Rurik hanedanı sona erdi, Boris Godunov çar seçildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012493",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1648-01-01",
+  "b": "Nijnekolimsk – Doğu Burnu (Dejnev Burnu) – Anadır (Dejnev seferi, deniz yolu)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940602",
+  "dosya": "data/kronoloji_sinir_iskandinavya.js",
+  "t": "1710-08-25",
+  "b": "Rus kuvvetleri Arensburg'u aldı — Ösel adası İsveç'ten Rusya'ya geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013334",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1722-07-29",
+  "b": "İran (Hazar) seferi başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013335",
+  "dosya": "data/olaylar_ek7.js",
+  "t": "1722-09-03",
+  "b": "Rus kuvvetlerinin Derbend'i alması: I. Petro'nun Hazar seferi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013358",
+  "dosya": "data/olaylar_2s_0920.js",
+  "t": "1723-11-18",
+  "b": "Yekaterinburg demir fabrikası-kalesi kuruldu — Ural'ın maden bölgesinin merkezi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013433",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1732-02-01",
+  "b": "Reşt Antlaşması: Rusya Hazar kıyısındaki toprakların bir kısmını İran'a iade etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013463",
+  "dosya": "data/olaylar_ek7.js",
+  "t": "1735-03-21",
+  "b": "Gence Antlaşması: Derbend ve Bakü'nün İran'a iadesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013667",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1755-01-23",
+  "b": "Moskova Üniversitesi kuruldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014257",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1795-03-28",
+  "b": "Kurland ve Semigallia Dükalığı Rusya'ya katıldı — son dük Peter von Biron vazgeçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014285",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1796-05-21",
+  "b": "Zubov seferi: Rus kuvvetleri Derbend'i işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014289",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1796-06-26",
+  "b": "Zubov seferi: Rus kuvvetleri Bakü ve Kuba'ya girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014675",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1812-09-14",
+  "b": "Moskova'nın tahliyesi ve yangını",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014676",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1812-10-19",
+  "b": "Napoleon'un Moskova'dan geri çekilişi başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014687",
+  "dosya": "data/olaylar_bk_zincir_1024.js",
+  "t": "1813-01-13",
+  "b": "Ruslar Lenkeran'ı aldı: Talış Hanlığı'nın merkezi Rus eline geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014707",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1813-10-24",
+  "b": "Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014831",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1819-01-01",
+  "b": "Şeki Hanlığı Rusya'ya ilhak edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014902",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1822-11-01",
+  "b": "Karabağ Hanlığı çar fermanıyla lağvedildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015011",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1827-07-08",
+  "b": "Paskeviç Nahçıvan'a girdi — Nahçıvan Rus işgaline girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015028",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1828-02-22",
+  "b": "Türkmençay Antlaşması: Revan ve Nahçıvan Rusya'ya, Aras sınır oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015489",
+  "dosya": "data/olaylar_avmac_b_1029.js",
+  "t": "1849-08-13",
+  "b": "Világos'ta Macar ordusu Ruslara teslim oldu — Macar Devrimi bastırıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015567",
+  "dosya": "data/kronoloji_cok_ingiltere.js",
+  "t": "1854-03-28",
+  "b": "Britanya Rusya'ya savaş ilân etti — Kırım Savaşı'na Osmanlı'nın yanında girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015801",
+  "dosya": "data/kronoloji_orta_asya.js",
+  "t": "1864-01-01",
+  "b": "Kırgızlar Rus hâkimiyetine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015940",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1869-12-13",
+  "b": "Rus-İran anlaşması: aşağı Atrek nehri Hazar doğusunda sınır sayıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016142",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1878-01-04",
+  "b": "Sofya Rus kuvvetlerince işgal edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039133",
+  "dosya": "data/kronoloji_ortaasya_a.js",
+  "t": "1885-12-11",
+  "b": "Transhazar demiryolunun ilk treni Aşkabad'a ulaştı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016425",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1891-01-01",
+  "b": "1891-92 kıtlığı — Volga bölgesi büyük açlık",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016673",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1905-01-22",
+  "b": "Kanlı Pazar",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016801",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1911-09-14",
+  "b": "Stolıpin suikasta uğradı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-016801",
+  "dosya": "data/kronoloji_rusya.js",
+  "t": "1911-09-14",
+  "b": "Stolıpin suikasta uğradı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016955",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1914-08-01",
+  "b": "Almanya Rusya'ya savaş ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016991",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1914-09-07",
+  "b": "Birinci Mazurya Gölleri Muharebesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017009",
+  "dosya": "data/kronoloji_cok_1dunya_B.js",
+  "t": "1914-11-01",
+  "b": "Rus Kafkas ordusu sınırı aşıp Erzurum yönünde taarruza geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017010",
+  "dosya": "data/kronoloji_cok_1dunya_B.js",
+  "t": "1914-11-02",
+  "b": "Rusya Osmanlı Devleti'ne savaş ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017041",
+  "dosya": "data/kronoloji_cok_1dunya_B.js",
+  "t": "1915-01-04",
+  "b": "Sarıkamış'ta Rus Kafkas Ordusu'nun zaferi — Osmanlı taarruzu çöktü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017067",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1915-06-12",
+  "b": "Horgos nehri boyunca Rus–Çin sınırlandırma protokolü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017070",
+  "dosya": "data/kronoloji_sinir_polonya_1915.js",
+  "t": "1915-07-01",
+  "b": "Radom Avusturya birliklerince işgal edildi (Temmuz 1915)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017076",
+  "dosya": "data/kronoloji_sinir_polonya_1915.js",
+  "t": "1915-08-01",
+  "b": "Ruslar çekildi, Avusturya birlikleri Chełm'e girdi (Ağustos 1915)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017077",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1915-08-01",
+  "b": "Lublin Avusturya-Macaristan Askerî Genel Valiliği (MGG Lublin) idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017106",
+  "dosya": "data/kronoloji_cok_1dunya_B.js",
+  "t": "1916-02-18",
+  "b": "Rus kuvvetleri Muş'u işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017133",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1916-06-04",
+  "b": "Brusilov Taarruzu başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017147",
+  "dosya": "data/kronoloji_cok_1dunya_B.js",
+  "t": "1916-07-26",
+  "b": "Muş Rus işgalinden geri alındı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039418",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1999-11-12",
+  "b": "Rus kuvvetleri Çeçenistan'ın ikinci büyük şehri Gudermes'i aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017219",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1917-07-01",
+  "b": "Kerenski Taarruzu başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017223",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1917-07-24",
+  "b": "Mărăşti ve Mărăşeşti muharebeleri — Rumen-Rus yaz taarruzu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017240",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1917-11-07",
+  "b": "Ekim Devrimi: Bolşevikler Petrograd'da iktidarı ele geçirdi, Geçici Hükümet düştü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017241",
+  "dosya": "data/kronoloji_cok_rusya.js",
+  "t": "1917-11-07",
+  "b": "Ekim Devrimi — Bolşevikler Rusya Geçici Hükûmeti'ni devirdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017245",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1917-11-20",
+  "b": "Üçüncü Üniversal: Ukrayna Halk Cumhuriyeti ilan edildi, Kiev UNR idaresinde",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017258",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1917-12-15",
+  "b": "Sfatul Țării Moldova Demokratik Cumhuriyeti'ni ilan etti (Besarabya)",
+  "alan": "d"
  }
 ]

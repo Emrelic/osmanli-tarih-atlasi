@@ -450,7 +450,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   b:"Litvanya Konseyi (Taryba) Vilnius'ta bağımsızlık senedini imzaladı",
   ic_not_ham_gun:"16 Şubat 1918 (Gregoryen)", gun:"16 Şubat 1918",
   yer:"Vilnius, Kaunas, Šiauliai",
-  d:"1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Aynı tarihte yeni devlete katılan yerleşimler: Kaunas, Šiauliai.",
+  d:"1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Kaunas ve Šiauliai de aynı tarihte yeni devletin parçası sayıldı.",
   devletler:["litvanya"],
   ikiz_cekirdek:"kronoloji_cok_rusya.js",
   ic_not_d:"ayna: kronoloji_cok_rusya.js (t 1918-02-16) ve kronoloji_cok_senkron_0930.js. BEYANLI YAKLAŞIKLIK: bildiri günüdür, fiilî egemenlik değil (madde kendisi Kasım 1918'i söyler); Kaunas ve Šiauliai bu güne bildiri kapsamı olarak bağlandı. Kaynaklar (EBSCO, Britannica) arama özetinden okundu, sayfaları açılamadı.",

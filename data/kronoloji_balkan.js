@@ -87,7 +87,7 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar: ["zeta", "osmanli"], kimlik:"m-008835","toprak":false,  t:"1385-01-01", b:"Osmanlı ile ilk çarpışma", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"], yer_id:"", kapsam_genis:true,
-  d:"Osmanlı akıncı kuvvetleriyle Zeta arasındaki ilk çatışma bu yılda yaşandı; TDV bunu tek cümleyle geçiyor ama Osmanlı'nın Balkanlar'daki genişlemesinin Zeta'ya ilk kez fiilen değdiği an olarak önemlidir.",
+  d:"Osmanlı akıncı kuvvetleriyle Zeta arasındaki ilk çatışma bu yılda yaşandı. Bu, Osmanlı'nın Balkanlar'daki genişlemesinin Zeta'ya ilk kez fiilen değdiği an olarak önemlidir.",
   kaynak:"TDV `karadag`: 'Osmanlılar'la ilk çarpışma 1385'te gerçekleşti.'", odak_yer:["Cetinje"], ic_not_ikiz:"IKIZ-3112: devletler.js 1385-01-01 «Osmanlı ile ilk çatışma yaşandı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: balsici, https://www.enciklopedija.hr/clanak/balsici (19.12.2026 okundu). Kaynağın verdiği: 1385 (Balša II Osmanlılara karşı savaşta öldü; 'ilk çatışma' ifadesi doğrulanmadı) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Zeta» (gün bulunamadı) arandı, gün bulunamadı" },
 
 { kimlik:"m-009368","toprak":true,  taraflar:["zeta"], t:"1421-01-01", b:"Son Balšić hükümdarı Zeta'yı Sırp despotuna miras bıraktı", tur:"bolunme",
@@ -137,7 +137,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-010254","toprak":false,  taraflar:["zeta"], t:"1494-01-04", b:"İlk basılı kitap: Oktoih (Osmoglasnik)", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","kultur","konu-siyasi","konu-bilim","konu-kultur"], yer_id:"Cetinje",
-  d:"Crnojević Matbaası'nın ilk ürünü olan Oktoih Prvoglasnik, Kilise Slavcası'nın Sırp redaksiyonuyla basılan ilk kitaptı. Gün hassasiyetli tarih kitabın kendi kolofonundan gelir.",
+  d:"Crnojević Matbaası'nın ilk ürünü olan Oktoih Prvoglasnik, Kilise Slavcası'nın Sırp redaksiyonuyla basılan ilk kitaptı. Basım günü kitabın kendisinde kayıtlıdır.",
   kaynak:"Pavlović 2003, dn. 61 (archive.org/details/micro_IA41152704_0289, tam metin okundu): 'Oktoih Prvoglasnik (according to its first page) was printed on January 4, 1494' (J. Jovanović, Istorija Crne Gore 1995, s.52); 'Montenegro' (2004) archive.org/details/montenegro0000unse: 'Oktoih prvoglasnik (completed 4th January 1494), Oktoih petoglasnik (dated 1494)' — okunan: 1494-01-04 (Jülyen)" },
 
 { kimlik:"m-010276","toprak":true,  odak_yer:["Cetinje","Venedik"], taraflar:["zeta"], t:"1496-01-01", b:"Đurađ Crnojević Venedik'e kaçtı, kardeşi Stefan Osmanlı'nın eline geçti", tur:"hukumdar",
@@ -461,7 +461,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["rusya", "osmanli"], kimlik:"m-016142","toprak":true,  t:"1878-01-04", b:"Sofya Rus kuvvetlerince işgal edildi", tur:"toprak-kayip",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"Sofya",
-  d:"Rus ordusu Sofya'yı işgal etti; bu tarih beş yüz yılı aşkın Osmanlı idaresinin şehirde sona erişini işaretler ve bir yıl sonra (1879) Sofya'nın yeni kurulan Bulgaristan Prensliği'nin başkenti seçilmesinin önünü açtı.", ic_not_d:"Tarih yerlesimler.js'teki Sofya kaydıyla (d: bulgaristan biter 1878-01-04) birebir eşleşiyor.",
+  d:"Rus ordusu Sofya'yı işgal etti; bu tarih şehirde Osmanlı idaresinin sona erişini işaretler ve bir yıl sonra (1879) Sofya'nın yeni kurulan Bulgaristan Prensliği'nin başkenti seçilmesinin önünü açtı.", ic_not_d:"Tarih yerlesimler.js'teki Sofya kaydıyla (d: bulgaristan biter 1878-01-04) birebir eşleşiyor.",
   kaynak:"TDV `sofya`: Rus kuvvetlerinin şehri 3 Ocak 1878'de işgal ettiği belirtiliyor — gün yerlesimler.js kaydıyla (1878-01-04) karşılaştırıldı, bir günlük fark not edildi, yerlesimler.js'teki tarih esas alındı." },
 
 // ═══════════════════════════════════════════════════════════════════

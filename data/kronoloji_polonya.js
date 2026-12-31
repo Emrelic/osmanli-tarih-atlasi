@@ -117,7 +117,7 @@ window.KRONOLOJI_POLONYA = [
 { kimlik:"m-039250","toprak":true,  t:"1939-09-17", b:"Sovyetler Birliği Polonya'ya doğudan girdi", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","sovyet","polonya","dunya-savasi"],
   yer_id:"Lvov",
-  d:"Polonya batıdan Alman saldırısı altındayken Sovyetler Birliği 17 Eylül 1939'da doğudan istila etti ve Polonya'nın kaderini mühürledi. Riga Barışı sınırı fiilen kalktı; 29 Eylül'de Almanya ile Sovyetler Polonya'yı Bug nehri hattında paylaştı.",
+  d:"Polonya batıdan Alman saldırısı altındayken Sovyetler Birliği 17 Eylül 1939'da doğudan istila etti ve Polonya'nın kaderini mühürledi. Riga Barışı sınırı fiilen kalktı; Eylül sonunda Almanya ile Sovyetler Polonya'yı Bug nehri hattında paylaştı.",
   kaynak:"USHMM Encyclopedia, 'Invasion of Poland, Fall 1939': \"On September 17, 1939, the Soviet Union invaded eastern Poland, sealing Poland's fate\"; USHMM 'German-Soviet Pact': \"Germany and the Soviet Union partitioned Poland on September 29, 1939. The demarcation line was along the Bug River\"; Library of Congress Poland study: \"invading from the east on September 17\"; Encyclopedia of Ukraine 'Riga, Peace Treaty of': Riga sınırı \"remained valid until 17 September 1939\"",
   ic_not:"ÇİFT/ÜÇLÜ TEYİT: USHMM + LoC + Encyclopedia of Ukraine (17 Eylül 1939). yer_id Lviv simgeseldir (doğu Galiçya); asıl alan Batı Ukrayna/Batı Belarus." },
 

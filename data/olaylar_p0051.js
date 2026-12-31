@@ -46,7 +46,7 @@ window.OLAYLAR_P0051 = [
   gun:"1596", kesinlik:"yil",
   yer:"Belgorod, Oskol, Kursk — Sloboda Ukrayna bozkırı",
   yer_id:"Belgorod",
-  d:"Moskova hükümeti Kırım akınlarına karşı güney sınırını ileri taşıyarak 1596'da Belgorod, Oskol ve Kursk'u vahşi bozkırda garnizon noktaları olarak kurdu. Belgorod bu tarihten itibaren bir kale kasabası oldu ve sonraki yüzyılda uzanacak 300 kilometrelik Belgorod savunma hattının merkezi hâline geldi.",
+  d:"Moskova hükümeti Kırım akınlarına karşı güney sınırını ileri taşıyarak 1596'da Belgorod, Oskol ve Kursk'u vahşi bozkırda garnizon noktaları olarak kurdu. Belgorod bu tarihten itibaren bir kale kasabası oldu ve sonraki yüzyılda kurulacak Belgorod savunma hattının merkezi hâline geldi.",
   ic_not_gun:"IEU 'Slobidska Ukraine' ('Belgorod, Oskol, and Kursk (1596)') ve IEU 'Belgorod' ('From 1596 it was a fortress town…') yalnız yıl verir; gün bulunamadı, §4 gereği 1596-01-01.",
   ic_not_d:"IEU 'Belgorod' şehrin ilk anılışını 1237'ye koyuyor; 1441-1596 arası yerleşim sürekliliği ÖLÇÜLEMEDİ. Kursk atlasta ayrı zincir taşıyor (litvanya → moskova), bu madde onun kırılmasını tarihlemez. TDV belgorod 302 ÖLÜ.",
   kaynak:"Internet Encyclopedia of Ukraine (CIUS), maddeler 'Slobidska Ukraine' ve 'Belgorod'" },
