@@ -433,7 +433,7 @@ window.OLAYLAR_EK20 = [
   b:"Memlüklere tâbi Hama Eyyûbî emirliği yeniden kuruldu",
   d:"Memlük sultanı tarihçi Ebü'l-Fidâ'yı Hama'ya nâib tayin etti (8 Cemâziyelevvel 710). Ebü'l-Fidâ 1312'de melik unvanını aldı; emirlik Memlük Sultanlığı'na bağlıydı.",
   ic_not_d:"Harita dilimi atama gününden başlar (o gün nâib; meliklik 30.08.1312). TDV ebul-fida, hama.",
-  kaynak:"ebul-fida · hama", ic_not_osmanli3112:"IKIZ-OSMANLI-3112: m-007990 «Tarihçi Ebü'l-Fidâ Memlük sultanı tarafından Hama nâibi tayin edildi (8 Cemâziyelevvel 710).» (1310-10-03, olaylar_ortacag_ortadogu.js) aynı olaydı, buraya birleştirildi; kaynağı: TDV İslâm Ansiklopedisi, 'Hama' maddesi (3 Ekim 1310)" },
+  kaynak:"ebul-fida · hama", ic_not_osmanli3112:"IKIZ-OSMANLI-3112: m-007990 «Tarihçi Ebü'l-Fidâ Memlük sultanı tarafından Hama nâibi tayin edildi (8 Cemâziyelevvel 710).» (1310-10-03, olaylar_ortacag_ortadogu.js) aynı olaydı, buraya birleştirildi; kaynağı: TDV İslâm Ansiklopedisi, 'Hama' maddesi (3 Ekim 1310)",ic_not_birlesim:"IRAN-0101 (01.01.2027), aynı olayın ikiz maddeleri birleştirildi; silinen: m-023710 1310-10-03 «Tarihçi Ebü'l-Fidâ Memlük sultanı tarafından Hama nâibi tayin edildi (8 Cemâziyelevvel 710).» (devletler.js; kaynağı: TDV İslâm Ansiklopedisi, 'Hama' maddesi (3 Ekim 1310))"},
 
 { kimlik:"m-624006","toprak":true,  bolge:3, t:"1342-01-01", gun:"1342", kesinlik:"yil", taraflar:["memluk","eyyubi-hama"],
   tur:"son",
@@ -444,8 +444,8 @@ window.OLAYLAR_EK20 = [
   kisiler:"el-Efdal Muhammed",
   b:"Hama Eyyûbî emirliği sona erdi, şehir doğrudan Memlük valilerine geçti",
   d:"Ebü'l-Fidâ'nın oğlu el-Efdal Muhammed Memlük sultanıyla anlaşmazlığa düşüp Dımaşk'a gönderildi; Hama bundan sonra doğrudan Memlük valilerince yönetildi.",
-  ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
-  kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26", ic_not_osmanli3112:"IKIZ-OSMANLI-3112: m-008333 «Hama Eyyûbî beyliği sona erdi» (1342-01-01, olaylar_ortacag_ortadogu.js) aynı olaydı, buraya birleştirildi; kaynağı: TDV: eyyubiler" },
+  ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı. · IRAN-0101: EI1 «Hamat» (1927) azli 742 (17.6.1341–5.6.1342) içinde verir, ay vermez; 1341’i açıkça yalnız Bauer verir, TDV yılı kaldı (Ç-HAMA-SON).",
+  kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26", ic_not_osmanli3112:"IKIZ-OSMANLI-3112: m-008333 «Hama Eyyûbî beyliği sona erdi» (1342-01-01, olaylar_ortacag_ortadogu.js) aynı olaydı, buraya birleştirildi; kaynağı: TDV: eyyubiler",ic_not_birlesim:"IRAN-0101 (01.01.2027), aynı olayın ikiz maddeleri birleştirildi; silinen: m-023884 1342-01-01 «Hama Eyyûbî beyliği sona erdi» (devletler.js; kaynağı: TDV: eyyubiler)"},
 
 { kimlik:"m-635001","toprak":true,  bolge:3, t:"1388-01-01", gun:"1388", kesinlik:"yil", taraflar:["atina-dukaligi","mora-despotlugu","venedik"],
   tur:"fetih",

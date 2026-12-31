@@ -303,7 +303,7 @@ window.OLAYLAR_P0057 = [
   ic_not_gun:"TDV musasalar kendi mîlâdî karşılığını veriyor (çevirme yapılmadı). Yerleşim: Havîza s:musasa. KUTU-F2-1014 (0088/H-0013).",
   yer:"Havîza", yer_id:"Havîza", kisiler:"Muhammed b. Felâh",
   d:"Mehdîlik iddiasıyla ortaya çıkan Muhammed b. Felâh, Meâdî aşiretleri arasında tutunduktan sonra Timurlular'ın denetimindeki Havîza'ya yerleşmeyi başardı. Şehir, Huzistan'da hüküm sürecek Müşa'şa'î hânedanının merkezi oldu.",
-  kaynak:"musasalar" },
+  kaynak:"musasalar",taraflar:["musasa","timurlu"],ic_not_birlesim:"IRAN-0101 (01.01.2027), aynı olayın ikiz maddeleri birleştirildi; silinen: m-024511 1441-01-01 «Muhammed b. Felâh'ın Müşa'şa'î hareketi Hüveyze'yi ele geçirir ve devlet merkezi yapar.» (devletler.js; kaynağı: https://en.wikishia.net/view/Musha%27sha%27iyya ; https://en.wikipedia.org/wiki/Musha%27sha%27)"},
 
 { kimlik:"m-010468","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:3, t:"1508-05-02", k:"siyaset", etiket:["siyaset","konu-siyasi"],
   b:"Şah İsmâil Havîza'yı bağladı — Müşa'şa'îler Safevî'ye tâbi valiler oldu",
@@ -311,7 +311,7 @@ window.OLAYLAR_P0057 = [
   ic_not_gun:"TDV musasalar: 'bölgeyi kendi idaresine bağladı (914/1508-1509)'. Hicrî 914 = 1508-05-02 → 1509-04-20 (tablolu takvim, Jülyen) ∩ mîlâdî 1508-1509 ⇒ kesişimin ilk günü 1508-05-02; ay kaynakta yok. Yerleşim: Havîza s:musasa → safevi. KUTU-F2-1014 (0088/H-0013).",
   yer:"Havîza", yer_id:"Havîza", kisiler:"Şah İsmâil",
   d:"Şah İsmâil, zındıklıkla itham ettiği Müşa'şa' hânedanı üyelerinden bazılarını öldürttü ve Havîza bölgesini kendi idaresine bağladı. Müşa'şa' reisleri bundan sonra varlıklarını Safevîler'e tâbi valiler olarak sürdürdüler.",
-  kaynak:"musasalar" },
+  kaynak:"musasalar",taraflar:["musasa","safevi"],ic_not_birlesim:"IRAN-0101 (01.01.2027), aynı olayın ikiz maddeleri birleştirildi; silinen: m-024917 1508-01-01 «Safevî Şahı İsmâil bağımsız Müşa'şa'î yönetimine son verir; sülale Safevî valisi olarak sürer.» (devletler.js; kaynağı: https://en.wikipedia.org/wiki/Musha%27sha%27 ; https://www.britannica.com/place/Hoveyzeh)"},
 
 { taraflar: ["osmanli"], kimlik:"m-010932","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1534-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Pasin, Şüregel ve Oltu kaleleri Safevîlerden alındı — Erzurum-Kars arası",
