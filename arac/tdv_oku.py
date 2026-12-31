@@ -9,10 +9,14 @@ KULLANIM
 KURALLAR (CLAUDE.md "Engel aşma yasağı"): tek, sabit, dürüst kimlik dizgisi kullanılır;
 403/429/5xx alınırsa kimlik DEĞİŞTİRİLMEZ, yeniden denenmez, "OKUNAMADI" basılır (çıkış 3).
 İstekler arası ≥2 sn; her sayfa önbelleğe yazılır, aynı sayfa ikinci kez çekilmez.
-ÇIKIŞ 0 bulundu · 1 sayfa var ama kelime geçmedi · 3 okunamadı
+Eşleştirme büyük/küçük harf ve şapka duyarsızdır (İ/i/ı/I, â/a, î/i, û/u aynı sayılır); HTML varlıkları çözülür.
+Kelimeler önce aynı cümlede, bulunamazsa ardışık 3 cümlelik pencerede aranır ("[komşu cümleler]").
+ÇIKIŞ 0 bulundu · 1 sayfada geçmeyen kelime var · 3 okunamadı · 4 hepsi sayfada ama aynı yerde değil
 """
+import html
 import os
 import re
+import unicodedata
 import sys
 import time
 import urllib.parse
@@ -46,11 +50,20 @@ def sayfa_al(slug, onbellek):
 
 def temizle(h):
     h = re.sub(r"<script.*?</script>|<style.*?</style>", " ", h, flags=re.S)
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
+    h = html.unescape(re.sub(r"<[^>]+>", " ", h))
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", h))
+
+
+def katla(s):
+    """Eşleştirme anahtarı: İ/I/ı/i ve şapkalı harfler tek biçime ("İ".lower() iki kod noktası verir)."""
+    s = unicodedata.normalize("NFC", s).replace("İ", "i").replace("I", "ı").lower().replace("ı", "i")
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
+    return re.sub(r"[’‘`´]", "'", s)
 
 
 YAZAR = re.compile(r'<span class="part-authors"[^>]*>(.*?)</span>', re.S)
-BOLUM = re.compile(r"Maddenin bu bölümü TDV İslâm Ansiklopedisi’nin (\d{4}) yılında ([^\s]+?)’da basılan (\d+)\. cildinde, ([\d\-–]+) numaralı sayfalarda")
+# Çok bölümlü maddede "Maddenin bu bölümü ...", tek bölümlüde "Bu madde ..." (ör. kazan-hanligi).
+BOLUM = re.compile(r"(?:Maddenin bu bölümü|Bu madde) TDV İslâm Ansiklopedisi’nin (\d{4}) yılında ([^\s]+?)’da basılan (\d+)\. cildinde, ([\d\-–]+) numaralı sayfalarda")
 
 
 def ad_duzelt(ad):
@@ -95,22 +108,41 @@ def main(a):
     bolumler = list(BOLUM.finditer(metin))
     print("YAZARLAR (sayfa sırasıyla):", "; ".join(yazarlar) or "-")
     print("BÖLÜM KÜNYELERİ:", "; ".join(f"c. {m.group(3)}, {m.group(2)} {m.group(1)}, s. {m.group(4)}" for m in bolumler) or "-")
-    bulundu = False
-    cumleler = re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜÂÎÛ“\"(])", metin)
-    pos = 0
+    kk = [katla(k) for k in kelimeler]
+    yok = [k for k, a in zip(kelimeler, kk) if a not in katla(metin)]
+    if yok:
+        print("KELİME GEÇMEDİ:", yok, "(sayfanın tamamında; katlanmış eşleştirme)")
+        return 1
+    cumleler = re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜÂÎÛ“\"(0-9])", metin)
+    konum, pos = [], 0
     for c in cumleler:
         i = metin.find(c, pos)
+        konum.append(i)
         pos = max(pos, i)
-        if all(k.lower() in c.lower() for k in kelimeler):
-            sonraki = next((m for m in bolumler if m.start() >= i), None)
-            k = bolumler.index(sonraki) if sonraki else -1
-            yz = yazarlar[k] if (sonraki and len(yazarlar) == len(bolumler)) else "yazar eşleşmedi"
-            kn = f"{yz}, c. {sonraki.group(3)}, {sonraki.group(2)} {sonraki.group(1)}, s. {sonraki.group(4)}" if sonraki else "bölüm künyesi bulunamadı"
-            print(f"- [{kn}] {c[:300]}")
+
+    def kunye(i):
+        sonraki = next((m for m in bolumler if m.start() >= i), None)
+        k = bolumler.index(sonraki) if sonraki else -1
+        yz = yazarlar[k] if (sonraki and len(yazarlar) == len(bolumler)) else "yazar eşleşmedi"
+        return f"{yz}, c. {sonraki.group(3)}, {sonraki.group(2)} {sonraki.group(1)}, s. {sonraki.group(4)}" if sonraki else "bölüm künyesi bulunamadı"
+
+    bulundu = False
+    for c, i in zip(cumleler, konum):
+        if all(a in katla(c) for a in kk):
+            print(f"- [{kunye(i)}] {c[:300]}")
             bulundu = True
+    if not bulundu and len(kk) > 1:
+        for j in range(len(cumleler)):
+            pencere = " ".join(cumleler[j:j + 3])
+            if all(a in katla(pencere) for a in kk) and not all(a in katla(" ".join(cumleler[j + 1:j + 3])) for a in kk):
+                print(f"- [{kunye(konum[j])}] [komşu cümleler] {pencere[:450]}")
+                bulundu = True
     if not bulundu:
-        print("KELİME GEÇMEDİ:", kelimeler)
-        return 1
+        print("HEPSİ SAYFADA AMA AYNI YERDE DEĞİL:", kelimeler)
+        for k, a in zip(kelimeler, kk):
+            j = katla(metin).find(a)
+            print(f"  {k}: …{metin[max(0, j - 80):j + 120]}…")
+        return 4
     return 0
 
 
