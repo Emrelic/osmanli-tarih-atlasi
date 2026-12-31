@@ -517,7 +517,7 @@ window.OLAYLAR_2S1019 = [
   kaynak:"TDV `mehmed-ii` — AYNEN: \"Dört günlük muhasaradan sonra Kefe şehri Ahmed Paşa’ya teslim oldu (1 Safer 880 / 6 Haziran 1475).\" · TDV `kirim` — AYNEN: \"Ahmed Paşa ile bir anlaşma yaparak Osmanlı sultanının tâbiliğini kabul etti.\" · \"Daha güneyde Kabartay’da Çerkez kabileleri de Kırım hanlarını metbû tanırlardı.\" (tarihsiz) · hassasiyet: GÜN (Kefe); Çerkezya kıyısı BEYANLI YAKLAŞIKLIK" },
 { taraflar: ["kastilya","merini","granada","aragon"], kimlik:"m-008356","toprak":true,  bolge:1, t:"1344-03-26",
   k:"fetih",
-  onem:2,
+  onem:4,
   dunya:2,
   kapsam:"dis",
   yer_id:"Cezîretülhadrâ (Algeciras)", odak_yer:["Cezîretülhadrâ (Algeciras)"],

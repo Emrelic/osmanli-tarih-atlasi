@@ -134,7 +134,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Bartolomeu Dias komutasındaki üç gemilik filo, Afrika'nın güney ucunu dolaşarak Hint Okyanusu'na açıldı; kıyı boyunca dönüş yolunda burnu 'Fırtınalar Burnu' diye adlandırdı, kral II. João ise umut dolu bir isim tercih ederek 'Ümit Burnu' dedi. Bu, Avrupa'dan Hindistan'a doğrudan deniz yolunun teknik olarak mümkün olduğunu kanıtladı.",
   kaynak:"TDV `portekiz`: \"1486: Bartolomeu Diaz Ümitburnu'nu dolaştı\" · standart akademik kronoloji yılı 1488 olarak teyit eder (varış tarihi)" },
 
-{ kimlik:"m-010258", t:"1494-06-07", b:"Tordesillas Antlaşması — dünya iki devlet arasında bölüşüldü", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"", odak_yer:"Valladolid",
+{ "taraflar": ["ispanya"], kimlik:"m-010258", t:"1494-06-07", b:"Tordesillas Antlaşması — dünya iki devlet arasında bölüşüldü", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"", odak_yer:"Valladolid",
   etiket:["diplomasi","antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Papa'nın hakemliğiyle Portekiz ve Kastilya-Aragon, Yeşil Burun Adaları'nın 370 fersah batısından geçen bir hat boyunca dünyayı iki nüfuz alanına böldü: Portekiz hattın doğusunu (Afrika, Hindistan yolu, sonradan Brezilya'nın bir kısmı), Kastilya batısını aldı. Bu, Avrupa dışı dünyanın iki güç tarafından resmen paylaşıldığı ilk antlaşmadır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (EHNE, 'Treaty of Tordesillas, June 7, 1494'; Britannica)" },
@@ -319,7 +319,7 @@ window.KRONOLOJI_PORTEKIZ = [
 // ══════════════════════════════════════════════════════════════════
 
 
-{ kimlik:"m-012407","toprak":false,  t:"1640-12-01", b:"Bragança Hanedanı'nın restorasyonu — bağımsızlık geri alındı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
+{ "taraflar": ["ispanya"], kimlik:"m-012407","toprak":false,  t:"1640-12-01", b:"Bragança Hanedanı'nın restorasyonu — bağımsızlık geri alındı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","isyan","konu-siyasi","konu-isyan","konu-hanedan"],
   d:"Lizbon'daki bir saray darbesiyle Bragança Dükü, IV. João unvanıyla kral ilan edildi; altmış yıllık İspanya birliği fiilen sona erdi. Ayaklanma, otuz yıllık bir bağımsızlık savaşını (1640-1668) başlattı ve Portekiz sömürge imparatorluğunun (Ceuta hariç) neredeyse tamamını yeni hanedana devretti.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Encyclopedia.com, 'Restoration, Portuguese War of'; 1 Aralık 1640 darbesi)" },

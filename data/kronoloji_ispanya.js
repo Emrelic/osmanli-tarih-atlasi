@@ -142,6 +142,10 @@ window.KRONOLOJI_ISPANYA = [
   etiket:["bilim","kultur","konu-bilim","konu-kultur"],
   d:"Antonio de Nebrija'nın *Gramática de la lengua castellana*'sı, modern bir Avrupa halk dilinin ilk sistemli dilbilgisi kitabı olarak Gırnata'nın düşüşüyle aynı yıl basıldı. Nebrija, kraliçeye sunumunda dilin \"imparatorluğun arkadaşı\" olduğunu yazdı — Kastilyanca'nın yeni fethedilen topraklarda idarî dil olacağının ilk işaretiydi.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, kültür bölümü)", yer_id:"Salamanca" },
+    { kimlik:"m-010257","toprak":true,  t:"1494-06-07", b:"Tordesillas Antlaşması — dünyanın İspanya ve Portekiz arasında paylaşımı", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"",
+  etiket:["antlasma","kesif","konu-diplomasi","konu-kesif"],
+  d:"Papa'nın onayladığı bir hatla, Yeşil Burun Adaları'nın batısındaki topraklar İspanya ile Portekiz arasında paylaşıldı; hattın doğusu Portekiz'e (bu sayede Brezilya), batısı İspanya'ya kaldı. Antlaşma, Avrupa dışı dünyanın iki Katolik güç arasında resmî olarak bölüştürülmesinin ilk örneğiydi.",
+  kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_kon:[41.501,-5.0003] },
 
 
 { kimlik:"m-010309","toprak":false,  t:"1499-01-01", b:"Alcalá de Henares Üniversitesi'nin kuruluşu", tur:"bilim", onem:3, dunya:2, kapsam:"ic", yer_id:"",
@@ -400,6 +404,10 @@ window.KRONOLOJI_ISPANYA = [
   etiket:["isyan","kriz","konu-siyasi","konu-isyan"],
   d:"Barselona'da Corpus Christi bayramında kraliyet askerlerine karşı patlak veren şiddet, hızla Katalonya genelinde bir isyana dönüştü; Katalanlar geçici olarak Fransa'nın himayesine girdi. İsyan, on iki yıl sürecek ve 1652'de ancak İspanya'nın Katalan özerk kurumlarını (Generalitat) tanımasıyla sona erecekti.",
   kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-84) BULUNDU, tek kaynak, çift teyit YOK: 7 Haziran 1640; \"El dia 7 de juny, a les 8 del matí\"; Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang" },
+    { kimlik:"m-012406","toprak":false,  t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
+  etiket:["isyan","toprak-kayip","hanedan","konu-askeri","konu-isyan","konu-hanedan"],
+  d:"Portekizli soylular Lizbon'da saraya baskın düzenleyip İspanyol valiyi devirdi ve Braganza Dükü'nü IV. João unvanıyla kral ilan etti. Altmış yıllık İberya Birliği böylece fiilen sona erdi; İspanya bağımsızlığı ancak 1668'de resmen tanıyacaktı.",
+  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
 
 { kimlik:"m-012440","toprak":false,  t:"1643-05-19", b:"Rocroi Savaşı — İspanyol piyadesinin efsanesi kırıldı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",

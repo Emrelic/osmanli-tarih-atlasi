@@ -1,13 +1,13 @@
 grup	cift	kalan_kimlik	kalan_dosya	sil_kimlik	sil_dosya	karar	neden	borc
 G1	P1	m-008313	data/kronoloji_ispanya.js	m-023870	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
-G2	P2	m-010064	data/kronoloji_ispanya.js	m-024750	data/devletler.js	silindi	S1 ve S3 aynı olay, yeni bilgi yok (aragon, kastilya zaten taraf). S2 Vic noktasının ayrı yer kaydı ve sınır kronolojisinde; kalan o kümede değil: kalsın	
+G2	P2	m-010064	data/kronoloji_ispanya.js	m-024750	data/devletler.js	kalsin	geri alindi: gercek taraf sekmesi kaybolurdu, kalan kayit baska sekmeye yayilamiyor	
 G2	P3	m-010064	data/kronoloji_ispanya.js	m-010065	data/kronoloji_sinir_nokta2.js	kalsin	S1 ve S3 aynı olay, yeni bilgi yok (aragon, kastilya zaten taraf). S2 Vic noktasının ayrı yer kaydı ve sınır kronolojisinde; kalan o kümede değil: kalsın	
-G2	P46	m-010064	data/kronoloji_ispanya.js	m-024751	data/devletler.js	silindi	S1 ve S3 aynı olay, yeni bilgi yok (aragon, kastilya zaten taraf). S2 Vic noktasının ayrı yer kaydı ve sınır kronolojisinde; kalan o kümede değil: kalsın	
+G2	P46	m-010064	data/kronoloji_ispanya.js	m-024751	data/devletler.js	kalsin	geri alindi: gercek taraf sekmesi kaybolurdu, kalan kayit baska sekmeye yayilamiyor	
 G3	P6	m-010219	data/olaylar_ek16.js	m-024821	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi; Nasrîler teslim eden taraf (granada)	
 G3	P7	m-010219	data/olaylar_ek16.js	m-010220	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi; Nasrîler teslim eden taraf (granada)	
 G4	P8	m-010229	data/olaylar_gezginler.js	m-010228	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
 G5	P9	m-010234	data/olaylar_gezginler.js	m-010232	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
-G6	P10	m-010256	data/kronoloji_sinir_guney_g8.js	m-010257	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	'Papa'nın onayladığı hat' ifadesi (silinen) ile kalandaki 'Inter caetera'nın yerini aldı' anlatımı uyum sorunu; onay ifadesi eklenmedi — iki kayıt — denenmedi
+G6	P10	m-010256	data/kronoloji_sinir_guney_g8.js	m-010257	data/kronoloji_ispanya.js	kalsin	geri alindi: gercek taraf sekmesi kaybolurdu, kalan kayit baska sekmeye yayilamiyor	'Papa'nın onayladığı hat' ifadesi (silinen) ile kalandaki 'Inter caetera'nın yerini aldı' anlatımı uyum sorunu; onay ifadesi eklenmedi — iki kayıt — denenmedi
 G7	P11	m-010304	data/kronoloji_cok_guney_amerika.js	m-010305	data/olaylar_gezginler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
 G8	P12	m-038661	data/kronoloji_ispanya_a.js	m-010375	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
 G9	P15	m-010695	data/olaylar_gezginler.js	m-010694	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
@@ -16,7 +16,7 @@ G11	P17	m-010754	data/olaylar_gezginler.js	m-010752	data/kronoloji_ispanya.js	si
 G12	P19	m-010966	data/olaylar_ek5.js	m-025125	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
 G13	P21	m-011706	data/olaylar_ek16.js	m-011707	data/kronoloji_sinir_nokta2.js	silindi	aynı olay; özgün bilgi kalana eklendi; üç devlet bildirgenin tarafı	
 G14	P22	m-012232	data/kronoloji_sinir_benelux.js	m-012231	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
-G15	P23	m-012404	data/olaylar_ek11.js	m-012406	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G15	P23	m-012404	data/olaylar_ek11.js	m-012406	data/kronoloji_ispanya.js	kalsin	geri alindi: gercek taraf sekmesi kaybolurdu, kalan kayit baska sekmeye yayilamiyor	
 G16	P24	m-012567	data/kronoloji_cok_orta_amerika.js	m-940641	data/kronoloji_sinir_karayip_adalar.js	kalsin	silinen, 1655-05-20 sahip değişiminin sınır kronolojisindeki tek kaydı; kalan o kümede değil: kalsın	çıkarma günü ile teslim antlaşması (17 Mayıs Jülyen) ayrı aşama; birleştirme için kalanın sınır kümesine alınması gerekir — kayıtlar ve olaylar*/kronoloji_sinir* taraması — denenmedi
 G17	P25	m-012617	data/olaylar_fransa_kontrol_1027.js	m-012616	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
 G18	P26	m-012707	data/kronoloji_sinir_benelux.js	m-012706	data/kronoloji_sinir_avrupa_bati.js	silindi	aynı olay; özgün bilgi kalana eklendi	

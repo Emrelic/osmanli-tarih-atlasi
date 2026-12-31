@@ -1,0 +1,15 @@
+grup	kalan_kimlik	dosya	alan	eski	yeni	gerekce
+G2	m-010064	data/kronoloji_ispanya.js	taraflar	aragon,kastilya,ispanya	aragon,kastilya,ispanya	silinen ikizin gerçek tarafı
+G4	m-010229	data/olaylar_gezginler.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G5	m-010234	data/olaylar_gezginler.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G17	m-012617	data/olaylar_fransa_kontrol_1027.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G22	m-016027	data/kronoloji_sinir_iberya_1115c.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G23	m-016061	data/kronoloji_sinir_iberya_1115c.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G28	m-008356	data/olaylar_2s_1019.js	onem	2	4	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G36	m-010258	data/kronoloji_portekiz.js	taraflar		ispanya	silinen ikizin gerçek tarafı
+G37	m-010300	data/olaylar_gezginler.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G38	m-010348	data/olaylar_gezginler.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G47	m-012407	data/kronoloji_portekiz.js	taraflar		ispanya	silinen ikizin gerçek tarafı
+G50	m-016780	data/kronoloji_sinir_iberya_1115c.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G51	m-017808	data/kronoloji_sinir_iberya_1115c.js	onem	3	5	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur
+G122	m-232867	data/olaylar_p0057.js	onem	2	4	aynı olayın silinen kopyası daha yüksek puanlıydı (fark >=2); dunya korunur

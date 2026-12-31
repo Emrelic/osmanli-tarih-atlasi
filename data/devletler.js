@@ -7028,6 +7028,7 @@ window.DEVLETLER = [
     { kimlik:"m-023148", odak_yer:["Toledo"], t:"1230-09-24", tur:"birlesme", b:"III. Fernando, Kastilya ve León taçlarını kalıcı olarak birleştirdi" },
     { kimlik:"m-023871", odak_yer:["Cezîretülhadrâ (Algeciras)","Cebelitarık (Gibraltar)"], t:"1340-10-30", tur:"savas", b:"Río Salado Savaşı'nda Merînî-Gırnata ittifakını yendi" },
     { kimlik:"m-024687", odak_yer:["Toledo"], t:"1469-10-19", tur:"birlesme", b:"İsabel, Aragon veliaht prensi Fernando ile evlendi" },
+    { kimlik:"m-024751", odak_yer:["Toledo"], t:"1479-01-19", tur:"son", ic_not_ham_b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti (bkz. [[aragon]], [[ispanya]])", b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
     { kimlik:"m-021863", odak_yer:["Toledo"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle I. Fernando Kastilya kralı unvanını aldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Kastilja», «Aragonija» (yalnız 1035) arandı, gün bulunamadı · 30.12.2026: Hrvatska enciklopedija «Kastilja», https://www.enciklopedija.hr/clanak/kastilja — I. Fernando 1035-65 [yıl teyitli]" }
   ]
 },
@@ -7038,6 +7039,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-022704", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"II. Alfonso, Aragon Krallığı ile Barselona Kontluğu'nu birleştirdi" },
     { kimlik:"m-023525", odak_yer:["Palermo"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
+    { kimlik:"m-024750", odak_yer:["Zaragoza"], t:"1479-01-19", tur:"son", b:"II. Fernando'nun Aragon tahtına geçişi tacı Kastilya ile fiilen birleştirdi", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
     { kimlik:"m-021860", odak_yer:["Jaca"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Aragonija» (yalnız 1035) arandı, gün bulunamadı · 30.12.2026: Hrvatska enciklopedija «Aragon», https://www.enciklopedija.hr/clanak/aragon — I. Ramiro 1035-63 [yıl teyitli]" }
   ]
 },
