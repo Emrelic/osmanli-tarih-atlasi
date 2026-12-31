@@ -1,3 +1,35 @@
+## 31.12.2026 ek kararlar ve bekleyen iş
+- ODAK işi: KASA dalı f60b09ced6 (yerel) denetim/ODAK-ADAY-3112.tsv: 1.182 savaş/işgal/toprak + 4.506; origin'e çıkınca MAC'te Opus, metin okuyarak düzeltir (ölçüt isabeti %65).
+- Koşu 1231 inince ÖNCE bak: 1920-22 Zittau ve Jeseník-Olomouc hilal biçimli sahte dilimler (D hattı yaslaması şüphesi).
+- Eksik nokta: Puck, Kartuzy, Tczew, Gdynia, Wejherowo (Danzig bütün kıyıyı kaplıyor).
+- Versay: Alsas-Loren istisna (md. 51, 11.11.1918'den); Poznan isg: Polonya + d: 28.06.1919; Eupen günü ayrıca okunacak.
+- Kart: 1945-55 Avusturya işgal bölgeleri, Abhazya, zakafkasya-sfsc, Derbent 1759-1806, Samoa 1914, Travemünde.
+
+## 31.12.2026 15:00 durumu (MACAIR 27 ARALIK-B)
+- YAYIN: main 3aac5cfad (yayin-0101 paketi + yönetimde "bu cihaz benim" + yeni takma adlar). Canlı doğrulandı.
+- KOŞU 1231: MAC, 13:57'de başladı (taban 30cbfb126, ~/atlas-kosu-1231.noindex), beklenen bitiş 01.01 ~14:15. Bitince KOSU-YAYIN iniş zinciri hemen. KBK=0, KIRINTI=0.
+- DENETİM DÜZENİ (Emre): Sonnet gezer, Opus düzeltir, ayrı temiz Opus denetler, Fable yalnız kritikte. Dal gezi-dokum-2912 (24f788632): DENETIM-ANAYASASI + GEZI-DOKUM-3112.csv + GEZI-DEVLETLER-3112.tsv.
+- GEZİ PAYI: KASA Kafkasya bitti (80 kesin), Habsburg kalanı bitti (21), Orta Avrupa sürüyor · EMRELIC anadolu, kuzey-avrupa, guneydogu-asya, okyanusya · HAVVA 19:06'dan sonra İberya/Balkan/İran/Arap/Amerika · UMIT 19:12'de "başla" bekler (Afrika, 1366 madde) · LAB metin: orta-asya+sibirya okundu, sonra guney-asya+dogu-asya. Listeler yerel; itme onayı Emre'den kendi ekranlarında.
+- KARAR: Trento/Trieste/Pula/Zadar: Kasım 1918'den antlaşma imzasına kadar isg: İtalya, d: antlaşma gününde.
+- SÜREN: açılış hızı (dal acilis-hizi-3112, ~/atlas-acilis-3112, yayın Emre'ye sorulacak) · şehir bilgisi (dal claude/ziyaret-sehir-3112; Emre'nin ölçüm SQL'i ve gizlilik metni onayı bekleniyor).
+- SONRAKİ PAKET: duzelt-viki-dilim-3112 + duzelt-viki-madde-3112 (çeviri + tam denetle), gezi düzeltmeleri.
+
+## 31.12.2026 00:15 - GECE YAYINI CIKTI (MACAIR 27 ARALIK-B)
+
+- **YAYINDA:** main 5a5515234 (birlesik10); kronoatlas.com main ile ayni, 00:12. Canli goz kontrolu a0f377 ajaninda.
+- **SIRADA:** birlesik12-3112 67028feff KAPANDI (kapidan once uretim demeti + denetle_yayin; origin/main birlestirilecek). birlesik13-3112 b15bc7736 ustune duzelt-isvec-3112 331f9d760 + kamera-lejant-3112 5feb5a1ad aliniyor, tam denetle sonra ceviri (26+9 madde) ve Fable (kamera kodu).
+- Fable not hukumleri notlara yaziliyor (a821 ajani). Haftalik hak sifirlandi (%0; Persembe tavani %25). KOSU ONAYI henuz SORULMADI.
+
+## 30.12.2026 22:00 - gece yayini hazir, birlesik12 kapandi (MACAIR 27 ARALIK-B)
+
+- **GECE YAYINI (00:04):** yerel dal yayin-3112 4ac57f428, ~/atlas-yayin-3112 (birlesik10 5df9172fd + uretilenler; kuru kapi 0; origin/main'den 0 geride). Komut: `cd ~/atlas-yayin-3112; PATH=$HOME/atlas-venv/bin:$PATH ~/atlas-venv/bin/python3 arac/push_kapisi.py --kim "MACAIR 27-B" --uretilen-onay "yayin-3112: devirler.js uret_devirler ile veriden tazelendi"`. Yayindan sonra 11 kasif guzergahinin kamerasi gozle bakilacak.
+- **SONRAKI PAKET: birlesik12-3112 67028feff (origin'de, KAPANDI; birlesik11'i icerir).** Osmanli 1878-1923 (ilk 60 kare), Mora, Macar/Ceneviz, Rusya, Lehistan, Kirim/Orda, Iberya. Tam denetle 0 (476b34848'de; ustune yalniz ceviri girdi), 29 dil ceviri borcu 0, hepsi Fable'dan gecti. Kapidan once: uretim demeti (petek_govde coz-c -> devirler -> kronoloji_sira -> paketle yenile -> damga; topla KOSULMAZ) + denetle_yayin.
+- **birlesik13-3112 13a95c83e (origin'de, acik):** yer isareti (js/app.js, bagli yer 1368 -> 0; Fable GIRER). birlesik12'nin cevirili ucunu almasi gerek. Siradaki: duzelt-fransa-3112 (Opus yaziyor), Osmanli 1914-1923'un kalan ~200 karesi (scratchpad/osmanli6), Isvec/Hollanda/Papalik (HAVVA, gezi-isvec-3112).
+- **Kosu girdisi:** paris1947-3112 5d7ff94ba (yerel; origin'de 2b6498a71). birlesik12 icinde. denetle 2: yalniz D8 korluk 18 hat (kosudan sonra olculur), ihlal yok. KOSU ONAYI YOK, yayindan sonra Emre'ye sorulacak.
+- **Notlar:** 45 not hukmu nota yazilmadi (yayindan sonra not.py denetci-hukum; DENETIM-KUYRUK.md).
+- **Gezilmedi:** Gurcu kralliklari ve Kafkas'in kalani; yayinda olmayan maddeler (Iberya 160, Macar 16, Mora 11, Fransa/Britanya: gezi-fransa-3112 denetim/ listeleri); somurgeler.
+- **Emre'de:** denetim raporu dallarini itme izni (yerel: ~/atlas-denetim1..7); kosu girdisinin yeni ucu (Yurutucu MAC Opus ekrani); KASA 6 not alma izni (KASA ekrani); kosu onayi.
+
 ## 31.12.2026 15:00 durumu (MACAIR 27 ARALIK-B)
 - YAYIN: main 3aac5cfad (yayin-0101 paketi + yönetimde "bu cihaz benim" + yeni takma adlar). Canlı doğrulandı.
 - KOŞU 1231: MAC, 13:57'de başladı (taban 30cbfb126, ~/atlas-kosu-1231.noindex), beklenen bitiş 01.01 ~14:15. Bitince KOSU-YAYIN iniş zinciri hemen. KBK=0, KIRINTI=0.
