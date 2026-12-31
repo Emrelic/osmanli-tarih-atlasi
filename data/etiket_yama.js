@@ -4353,7 +4353,7 @@ window.ETIKET_YAMA = {
     ]
    },
    {
-    "t": "1545-05-22",
+    "t": "1545-01-01",
     "b": "Şîr Şah Sûrî'nin türbesi Sâsârâm'da tamamlandı",
     "kume": "YAB",
     "etiket_ekle": [
@@ -4601,7 +4601,7 @@ window.ETIKET_YAMA = {
     ]
    },
    {
-    "t": "1339-01-23",
+    "t": "1339-08-23",
     "b": "Duomo Nuovo'nun başlaması — Hıristiyan âleminin en büyük katedrali iddiası",
     "kume": "YAB",
     "etiket_ekle": [
@@ -6959,7 +6959,7 @@ window.ETIKET_YAMA = {
    {
     "dosya": "kronoloji_memluk.js",
     "t": "1403-01-01",
-    "b": "1403 kıtlığı",
+    "b": "Kıtlık ve veba Kahire nüfusunun üçte ikisini yok etti",
     "etiket_oneri": [
      "afet-kitlik"
     ]

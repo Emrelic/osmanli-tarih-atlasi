@@ -114,16 +114,13 @@ window.OLAYLAR_ARKEOLOJI_D2_CIN_DOGU_ASYA = [
   "k": "kayip",
   "b": "Xia hanedanı (yazılı gelenek / Dönemlendirme Projesi kronolojisi — arkeolojik tarih DEĞİL): Xia sona erer, Shang başlar (yazılı gelenek)",
   "gun": "MÖ 1600",
-  "yer": "夏 (夏商周断代工程年表) / Dholavira / Rakhigarhi",
+  "yer": "夏 (夏商周断代工程年表)",
   "d": "Geleneksel dönemlendirmede Xia ~2070–1600 MÖ (471 yıl). Bu tarih Shiji/Zhushu Jinian benzeri yazılı geleneğin ve proje hesabının ürünüdür; çağdaş yazılı belge yoktur.",
   "kaynak": "Aynı (Xia–Shang sınırı ~1600) · https://epaper.gmw.cn/gmrb/html/2022-08/24/nw.D110000gmrb_20220824_1-09.htm",
   "kesinlik": "yil",
   "kaynak_turu": "yazili",
   "ic_not_d": "YAZILI KAYIT (kronoloji okulu/kaynak bkz. kaynak alanı); kaynak tek yıl verir. Kaynak sınıfı: akademik-ikincil (birincil kazı yayını okunmadı). Kaynaktan okunan: «夏为公元前2070年至公元前1600年». YAZILI GELENEK ≠ ARKEOLOJİ (ayrı yazıldı). Arkeolojik tarafta Xia'yı doğrudan tarihleyen yazıt yoktur. Erlitou I'in 14C tarihi 1750 MÖ'den eski değildir (bkz. erlitou kaydı); CASS'tan Dong Xiaolei (CSSN 16.08.2024) bunu şöyle özetler: 'Erlitou I'in 14C tarihlerinin en erkeni ancak MÖ 18. yy başında; Xia başlangıcı ile arada belirgin boşluk'. Chen Minzhen'e göre Erlitou kültürü 200 küsur yıl sürer ve 471 yıllık Xia'yı dolduramaz. Lee vd. 2007 (PNAS) Xia'yı 'ca. 2100–1600 B.C.' diye yazar (gelenek). Bu iki değer birbirinden bağımsız doğrulama DEĞİLDİR; ikisi de proje kronolojisine dayanır. Projenin kendisi yöntem olarak yazılı kral yıllarını referans çerçeve almış olduğundan eleştirilir (Nanjing Üniv. Zhou Xiaolu, 2014 konferansı; 1046 MÖ vb. sonuçlar yurtiçi/yurtdışı eleştirmişti).",
-  "odak_yer": [
-   "Dholavira",
-   "Rakhigarhi"
-  ]
+  "odak_yer": ["Erlitou"]
  },
  { kimlik:"m-000274","toprak":false,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1, 
   "odak_yer": [

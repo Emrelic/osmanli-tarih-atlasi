@@ -140,11 +140,11 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Yerel lider Mutahhar b. Şerefeddin'in başlattığı geniş çaplı ayaklanma, Osmanlı idaresini Yemen'in büyük kısmından sürdü; ülke fiilen Osmanlı'nın elinde kalan bölge ile isyancıların denetimindeki bölge olarak ikiye ayrıldı. Bu, imamet çevresindeki direnç ağının Osmanlı'ya karşı ilk büyük başarısıydı.",
   kaynak:"TDV `yemen`: 1567: Mutahhar isyan etti, Yemen ikiye bölündü.", odak_kimlik:["yemen-zeydi"], kapsam_genis:true },
 
-{ kimlik:"m-011530","toprak":true,  taraflar:["yemen-zeydi"], t:"1571-03-01", b:"Sinan Paşa'nın büyük seferiyle isyan bastırıldı, eyalet yeniden birleşti", tur:"savas",
+{ kimlik:"m-011530","toprak":true,  taraflar:["yemen-zeydi"], t:"1571-03-01", b:"Yemen fâtihi Sinan Paşa isyanı bastırıp düzeni sağladıktan sonra Yemen'den ayrıldı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri","konu-idari","konu-isyan"],
   yer_id:"",
   d:"Koca Sinan Paşa'nın sevkiyle gönderilen büyük Osmanlı ordusu isyanı ağır biçimde bastırdı; Mart 1568'de bölünmüş eyalet yeniden birleştirilmiş, Sinan Paşa 1 Mart 1571'de (4 Şevval 978) Yemen'den ayrılmıştı. Mutahhar 1573'te öldürüldü ve dört oğlu İstanbul'a sürgün edildi (1586) — imamet hattının bu koluna ağır bir darbe.",
-  kaynak:"TDV `yemen`: 'Mart 1568’de iki eyalet birleştirilerek merkezi Zebîd olan Yemen beylerbeyiliği kuruldu, yönetimi de Hasan Paşa’ya verildi.' · '4 Şevval 978 (1 Mart 1571): Sinan Paşa Yemen'den ayrıldı.' · '1573: Mutahhar öldürüldü.' · '994/1586: Mutahhar'ın dört oğlu İstanbul'a gönderildi.'", yer_kon:[15.5,43.9] },
+  kaynak:"TDV `yemen`: 'Mart 1568’de iki eyalet birleştirilerek merkezi Zebîd olan Yemen beylerbeyiliği kuruldu, yönetimi de Hasan Paşa’ya verildi.' · '4 Şevval 978 (1 Mart 1571): Sinan Paşa Yemen'den ayrıldı.' · '1573: Mutahhar öldürüldü.' · '994/1586: Mutahhar'ın dört oğlu İstanbul'a gönderildi.'", yer_kon:[15.5,43.9], ic_not_b:"LAB2-3112 düzeltme: önceki «Sinan Paşa'nın büyük seferiyle isyan bastırıldı, eyalet yeniden birleşti»; dayanak: Tek kaynak (TDV Yemen, c.43): 1 Mart 1571 (4 Şevval 978) Sinan Paşa'nın Yemen'den ayrılışıdır; eyaletlerin birleşmesi Mart 1568'dir (Sinan Paşa'nın serdar tayininden önce) ve bu madde onu tarihlemez. Kesin fetih basamakları (Kahire Kalesi 976/1569, Aden, Kevkebân) TDV'de gün almaz." },
 
 { kimlik:"m-012069","toprak":false,  odak_yer:["Şehâre","Sana"], taraflar:["yemen-zeydi"], t:"1608-01-01", b:"İmam Kāsım b. Muhammed ile on yıllık antlaşma", tur:"antlasma",
   onem:3, dunya:1, kapsam:"ic", etiket:["antlasma","konu-diplomasi"],

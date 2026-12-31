@@ -120,8 +120,8 @@ konstantin-beyligi	Konstantin Beyliği (Ahmed Bey)	kuzey-afrika		toprak başka k
 sabah-emirligi	Sabah Emirliği (Kuveyt)	arabistan		gerçek eksik adayı	betik	1795-04-01..1914-11-22	tur=undefined		4
 misir-eyaleti	Osmanlı Mısır Eyaleti	misir-sudan	eyalet	toprak başka kimlikte (alt dönem/ikiz künye)	elle	1517-04-13..1805-07-03	Osmanlı toprağı; idarî alt birim		4
 sirbistan-eyaleti	Osmanlı Sırbistan'ı (Doğrudan İdare Dönemi)	balkanlar	eyalet	gerçek eksik adayı	betik	1459-06-20..1804-02-14	tur=eyalet		3
-suve-emirligi	Şüve (Shoa) Mahzûmî Emirliği	dogu-afrika	beylik	artık topraklı	betik	0896-01-01..1285-01-01	yerleşim dilimi: 1 (30.12-01.01 düzeltmeleriyle)	Doğu Şüve (kaynakta şehir adı yok)	4
-tanca-uluslararasi-bolge	Tanca Uluslararası Bölgesi	kuzey-afrika	uluslararasi-idare	gerçek eksikti, işlendi	elle	1923-01-01..1956-10-29	Tanca 1923-1956	Tanca	1
+suve-emirligi	Şüve (Shoa) Mahzûmî Emirliği	dogu-afrika	beylik	artık topraklı	betik	0896-01-01..1285-01-01	yerleşim dilimi: 2 (30.12-01.01 düzeltmeleriyle)	Doğu Şüve (kaynakta şehir adı yok)	4
+tanca-uluslararasi-bolge	Tanca Uluslararası Bölgesi	kuzey-afrika	uluslararasi-idare	gerçek eksikti, işlendi	elle	1923-12-18..1956-10-29	Tanca 1923-1956	Tanca	1
 arap-cumhuriyetleri-federasyonu	Arap Cumhuriyetleri Federasyonu (Mısır-Libya-Suriye, nominal)	misir-sudan	federasyon	bilinçli: çatı/birlik/dönem	betik	1972-01-01..1977-11-19	tur=federasyon	Kahire	4
 madagaskar-fransiz	Fransız Madagaskarı	dogu-afrika	somurge	toprak başka kimlikte (alt dönem/ikiz künye)	betik	1896-08-06..1960-06-26	Antananarivo: fransa-cumhuriyet (1896-08-06..1960-06-26)	Antananarivo	3
 svalbard	Svalbard (Norveç egemenliği)	kuzey-avrupa	bagimlilik	gerçek eksik adayı	betik	1925-08-14..sürüyor	tur=bagimlilik	Longyearbyen	4
@@ -147,8 +147,8 @@ italyan-eritre	İtalyan Eritresi	dogu-afrika	somurge	toprak başka kimlikte (alt
 gambiya-kolonisi	İngiliz Gambiyası	bati-afrika	somurge	toprak başka kimlikte (alt dönem/ikiz künye)	betik	1816-08-23..1965-02-18	Bathurst (Banjul): ingiltere (1816-08-23..1965-02-18)	Bathurst (Banjul)	4
 natalia	Natalia (Boer) Cumhuriyeti	guney-afrika	cumhuriyet	artık topraklı	betik	1839-01-01..1843-05-12	yerleşim dilimi: 2 (30.12-01.01 düzeltmeleriyle)	Pietermaritzburg	1
 oranj-nehri-kolonisi	Orange Nehri Kolonisi	guney-afrika	somurge	toprak başka kimlikte (alt dönem/ikiz künye)	elle	1902-05-31..1910-05-31	ingiltere (sömürge); Bloemfontein noktası ada göre bulunamadı, elle bakılmalı	Bloemfontein	4
-akwamu	Akwamu Devleti	bati-afrika	devlet	artık topraklı	betik	1600-01-01..1731-01-01	yerleşim dilimi: 2 (30.12-01.01 düzeltmeleriyle)	Nyanoase	2
-kebbi	Kebbi Krallığı	bati-afrika	krallik	artık topraklı	betik	1516-01-01..1805-01-01	yerleşim dilimi: 2 (30.12-01.01 düzeltmeleriyle)	Surame, sonra Birnin Kebbi	2
+akwamu	Akwamu Devleti	bati-afrika	devlet	artık topraklı	betik	1600-01-01..1731-01-01	yerleşim dilimi: 2 (30.12-01.01 düzeltmeleriyle)	Nyanoase	1
+kebbi	Kebbi Krallığı	bati-afrika	krallik	artık topraklı	betik	1516-01-01..1808-01-01	yerleşim dilimi: 2 (30.12-01.01 düzeltmeleriyle)	Surame, sonra Birnin Kebbi	2
 yeni-fransa	Yeni Fransa (Nouvelle-France)	kuzey-amerika	somurge	toprak başka kimlikte (alt dönem/ikiz künye)	betik	1534-07-24..1763-02-10	Quebec: fransa (1608-07-03..1763-02-10)	Quebec	4
 ispanyol-kuba	İspanyol Küba	orta-amerika-karayip	somurge	toprak başka kimlikte (alt dönem/ikiz künye)	betik	1511-01-01..1898-12-10	Havana (La Habana): ispanya (1519-11-16..1898-12-10)	Havana	3
 fiji-cakobau	Fiji Krallığı (Cakobau)	okyanusya	krallik	gerçek eksik adayı	betik	1871-01-01..1874-10-10	tur=krallik	Levuka	4

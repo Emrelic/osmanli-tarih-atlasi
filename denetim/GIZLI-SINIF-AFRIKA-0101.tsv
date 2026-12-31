@@ -22,7 +22,7 @@ m-028014	mangbetu	1873-01-01	Yangala, Azande ve Nil tüccarlarından oluşan bir
 m-028387	mangbetu	1892-01-01	Kongo Serbest Devleti askerî kolu Yangala'nın başkentine varır; Yangala sınırlı yetkiyi korumak için Belçikalılara boyun eğer.	gorunmeli-kaynak-ister		Mangbetu'nun bağımsızlığını yitirmesi
 m-028459	mangbetu	1895-01-01	Yangala ölür; Belçikalılar halefi Mambanga'yı (1895-1902) seçer.	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
 m-026387	ovimbundu	1773-01-01	Mbailundu Savaşı (1773-1776) başlar; Portekiz kuvvetleri Bailundo'yu yener, Kral Chingui yakalanıp ömür boyu hapsedilir.	gorunmeli-kaynak-ister		Mbailundu Savaşı; görünür eşi yok
-m-028428	bunyoro	1894-01-01	İngilizler Bunyoro'ya savaş ilan etti; Kabalega Acholi'ye çekilip gerilla savaşıyla (Nyangire direnişi) beş yıla yakın direndi.	es-var	m-016468	1894 İngiliz savaşı / Kabarega'nın düşürülmesi; anlatım farklı
+m-028428	bunyoro	1894-01-01	İngilizler Bunyoro'ya savaş ilan etti; Kabalega Acholi'ye çekilip gerilla savaşıyla (Nyangire direnişi) beş yıla yakın direndi.	es-var	m-016468	1894 İngiliz savaşı / Kabarega'nın düşürülmesi; anlatım farklı; yıl farkı borçta (B-BIRLESIK16-2)
 m-025965	nkore	1699-01-01	Ntare IV Kitabanyoro Mugabe oldu (yaklaşık 1699-1727); Nkore'nin en ünlü savaşçı Iru'ları onun döneminde anılır.	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
 m-027875	nkore	1867-01-01	Ntare V Mugabe oldu (yaklaşık 1867-1895).	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
 m-028454	nkore	1895-01-01	Ntare V'in ölümünün ardından Kahaya II Mugabe oldu (1895-1944).	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
@@ -86,7 +86,7 @@ m-025398	ndongo	1585-01-01	Ağustos 1585'te Kasikola (Casicola) savaşında Port
 m-028207	lunda-imparatorlugu	1884-01-01	Sömürge çağının başında Lunda'nın merkez bölgesi Portekiz Angolası, Kongo Serbest Devleti ve İngiliz Kuzeybatı Rodezyası arasında paylaşılır.	onemsiz		genel özet; 016284 kısmen karşılar
 m-027758	buganda	1862-01-01	Speke ve Grant, Buganda ile ilk doğrudan Avrupa temasını kurdu; Kabaka Mutesa I onları Banda Tepesi'ndeki sarayında ağırladı.	es-var	m-015756	Speke-Grant Buganda ziyareti (güzergâh maddesi)
 m-030473	guney-afrika-birligi	1960-10-05	Beyaz seçmenler referandumla Birliğin cumhuriyete dönüşmesini onayladı.	es-var	m-018668	referandum görünür maddenin açıklamasında anlatılıyor
-m-029919	fransiz-kamerun-mandasi	1946-12-13	Fransız Kamerunu Milletler Cemiyeti mandasından BM vesayet bölgesine dönüştü.	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
+m-029919	fransiz-kamerun-mandasi	1946-12-13	Fransız Kamerunu Milletler Cemiyeti mandasından BM vesayet bölgesine dönüştü.	gorunmeli-kaynak-ister		mandadan BM vesayetine geçiş (statü değişimi); aynı günün öteki Kamerun kaydı m-029918, birlikte ele alınmalı
 m-028375	ingiliz-becuanaland	1891-05-09	Protektoranın idaresi Güney Afrika Yüksek Komiserliği'ne devredildi; Tsvana şeflerinin fiilî bağımsızlığı sona erdi.	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
 m-024909	portekiz-mozambik	1507-01-01	Portekizliler Mozambik adasında liman ve deniz üssü kurdu; ada sonraki yüzyıllarda sömürgenin merkezi oldu.	gorunmeli-kaynak-ister		Mozambik adasında üs kuruluşu
 m-025486	portekiz-mozambik	1607-01-01	Mozambik adası 1607 ve 1608'de Hollanda saldırılarına karşı Dom Estêvão de Ataíde komutasında savunuldu.	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
@@ -194,7 +194,7 @@ m-030980	yesilburun	1975-06-30	Ulusal Meclis seçimi: PAIGC 56 sandalyenin tamam
 m-030436	kamerun	1960-05-05	Ahidjo cumhurbaşkanı olur	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
 m-030873	kamerun	1972-06-02	Federasyon kaldırılır, Birleşik Kamerun Cumhuriyeti kurulur	gorunmeli-kaynak-ister		federasyonun kaldırılması
 m-031285	kamerun	1982-11-06	Paul Biya cumhurbaşkanı olur	es-var	m-031284	Ahidjo'nun istifası; Biya'nın göreve başlaması ayrıca yazılı değilse eksik kalır
-m-029918	ingiliz-kamerun	1946-12-13	İngiliz Kamerunu BM vesayet bölgesi olur	onemsiz		ayrıntı / olağan görev değişimi; eksikliği zinciri bozmaz
+m-029918	ingiliz-kamerun	1946-12-13	İngiliz Kamerunu BM vesayet bölgesi olur	gorunmeli-kaynak-ister		mandadan BM vesayetine geçiş (statü değişimi); aynı günün öteki Kamerun kaydı m-029919, birlikte ele alınmalı
 m-030491	ingiliz-kamerun	1961-06-01	Kuzey İngiliz Kamerunu Nijerya'ya katılır	gorunmeli-kaynak-ister		Kuzey Kamerun'un Nijerya'ya katılışı (toprak); plebisit görünür, devir günü değil
 m-030510	ingiliz-kamerun	1961-10-01	Güney İngiliz Kamerunu Kamerun'a katılır, federasyon kurulur	es-var	m-018671	görünür maddede aynı olay
 m-030691	orta-afrika-cumhuriyeti	1966-01-01	Albay Jean-Bédel Bokassa gece darbesiyle Dacko'yu devirip yönetime el koydu, 1959 anayasasını ve meclisi kaldırdı.	gorunmeli-kaynak-ister		Bokassa darbesi

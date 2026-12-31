@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""D5-ASYA — data/kronoloji_sinir_asya.js ÜRETİR (window.KRONOLOJI_SINIR_ASYA).
+"""EMEKLİ (1 Ocak 2027): çıktı elle bakılıyor, koşturma.
+
+D5-ASYA — data/kronoloji_sinir_asya.js ÜRETİR (window.KRONOLOJI_SINIR_ASYA).
 
 Şartname: oturumlar/GERIYE-SARMA-0916.md ADIM 3 · M-4153 ("taraflar[] iki id").
 Biçim data/kronoloji_almanya.js ile aynı; ek alanlar: taraflar:[a,b] (devletler: aynı, geriye uyum) · sinir_kaydi.
@@ -7,6 +9,8 @@ Her madde yalnız OKUNMUŞ kaynağa dayanır (denetim/D5-ASYA-0916.md). Atlas da
 Hanedan/devlet geçişleri (1910 · 1911 · 1917) SINIR olayı sayılmaz, yazılmaz.
 Sınav: node denetim/ARAC-D5-ASYA-SINA-0916.js
 """
+import sys
+sys.exit("EMEKLİ: data/kronoloji_sinir_asya.js artık elle bakılıyor, bu betiği koşturma (üzerine yazar).")
 import io, os, json
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(KOK)

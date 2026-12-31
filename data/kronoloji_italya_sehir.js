@@ -323,8 +323,8 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"isyan", onem:5, dunya:1, kapsam:"ic",
   etiket:["isyan","siyaset","konu-siyasi","konu-isyan"],
   yer_id:"Cenova",
-  d:"Ponza esirlerinin elden çıkmasına öfkelenen Cenovalılar Visconti valisini kovdu ve cumhuriyeti yeniden kurdu. Bu, Cenova'nın kendi zaferinin meyvesini yiyemediği için isyan ettiği tek örnektir. Bağımsızlık bu kez yirmi altı yıl sürecekti.",
-  kaynak:"Epstein, Genoa and the Genoese" },
+  d:"Ponza esirlerinin elden çıkmasına öfkelenen Cenovalılar Visconti valisini kovdu ve cumhuriyeti yeniden kurdu. Bu, Cenova'nın kendi zaferinin meyvesini yiyemediği için isyan ettiği tek örnektir. Bağımsızlık bu kez yirmi iki yıl sürecekti.",
+  kaynak:"Epstein, Genoa and the Genoese · Treccani DBI «Fregoso (Campofregoso), Pietro» (G. Olgiati): 11 Mayıs 1458 Fransa'ya bağlılık yemini", ic_not_d:"LAB2-3112 düzeltme: önceki «altı»; dayanak: Süre DBI «Fregoso, Pietro»dan hesaplandı: Visconti'nin kovuluşu (1435 sonu / DBI: 1436), Fransa'ya bağlılık yemini 11 Mayıs 1458; aralık ~22 yıl. 'Yirmi altı yıl' hiçbir kaynakta yok. Tek kaynak." },
 
 { kimlik:"m-009645","toprak":true,  taraflar:["cenova"], t:"1447-08-13",
   b:"Ambrosian Cumhuriyeti'nin ilanı sırasında Cenova'nın Milano'dan kopması",
@@ -352,12 +352,12 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   kaynak:"TDV 'galata'; TDV 'ceneviz'" },
 
 { kimlik:"m-009738","toprak":false,  taraflar:["cenova"], t:"1453-06-28",
-  b:"Podestalığın resmen sona ermesi — Franco Giustiniani'nin görevinin bitişi",
+  b:"Podestalığın sonu: Cenova'nın gönderdiği Franco Giustiniani Pera'ya ulaşamadı",
   tur:"son", onem:4, dunya:2, kapsam:"dis",
   etiket:["osmanli","idari","koloni","konu-siyasi","konu-idari"],
   yer_id:"İstanbul",
-  d:"Galata'nın son podestası Franco Giustiniani'nin görev süresi resmen sona erdi ve yerine kimse atanmadı. Böylece 1267'den beri süren müstakil Ceneviz idaresi kâğıt üzerinde de bitti. Osmanlı, kurumu kaldırırken cemaati korudu.",
-  kaynak:"TDV 'ceneviz'" },
+  d:"Cenova, son podesta Angelo Giovanni Lomellino'nun yerine 28 Haziran 1453'te Franco Giustiniani'yi gönderdi. Giustiniani Sakız'a vardığında Pera'ya ulaşamayacağını anladı; Pera'yı Cenova'ya bağlayan son sembolik bağ da böylece koptu ve 1267'den beri süren müstakil Ceneviz idaresi bitti.",
+  kaynak:"TDV 'ceneviz'", ic_not_b:"LAB2-3112 düzeltme: önceki «resmen sona ermesi — Franco Giustiniani'nin görevinin bitişi»; dayanak: TDV «Ceneviz» (A. Gallotta), önbellekte okundu", ic_not_d:"LAB2-3112 düzeltme: önceki «Galata'nın son podestası Franco Giustiniani'nin görev süresi resmen sona erdi ve yerine kimse atanmadı. Böylece 1267'den beri süren müstakil Ceneviz idaresi kâğıt üzerinde de bitti. Osmanlı, kurumu kaldırırken cemaati korudu»; dayanak: TDV «Ceneviz» (A. Gallotta), önbellekte okundu" },
 
 { kimlik:"m-009742","toprak":true,  taraflar:["cenova"], t:"1453-11-15",
   b:"Karadeniz kolonilerinin Banco di San Giorgio'ya devredilmesi",
@@ -1311,8 +1311,8 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"son", onem:5, dunya:2, kapsam:"ic",
   etiket:["son","birlesme","konu-siyasi"],
   yer_id:"Modena",
-  d:"II. Bağımsızlık Savaşı'nda Avusturya ordusu geri çekilince Dük V. Francesco başkenti terk etti ve geçici hükümet kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Altı yüz on dokuz yıllık Este hâkimiyeti böylece bitti. Aile, İtalya dışında hânedan unvanını taşımayı sürdürdü.",
-  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1859 (Dük V. Francesco Modena'dan çekildi/Mantova'ya gitti); Mart 1860 plebisiti" },
+  d:"II. Bağımsızlık Savaşı'nda Avusturya ordusu geri çekilince Dük V. Francesco başkenti terk etti ve geçici hükümet kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Este ailesinin Modena'da 1288'de başlayan, 1306-1336 arasında kesintiye uğrayan hâkimiyeti böylece bitti. Aile, İtalya dışında hânedan unvanını taşımayı sürdürdü.",
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/. 11 Haziran 1859 (Dük V. Francesco Modena'dan çekildi/Mantova'ya gitti); Mart 1860 plebisiti", ic_not_d:"LAB2-3112 düzeltme: önceki «Altı yüz on dokuz yıllık Este»; dayanak: '619 yıl' 1240'tan (Ferrara'nın alınışı, DBI «Este, Azzo d'») sayılmış; bu Ferrara başlangıcıdır ve DBI gerçek signoria'nın daha sonra kurulduğunu söyler. Modena'da Este signoria'sı 1288'de başlar, 1306-1336 arası kesilir (EI «Modena»).", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1859 (Dük V. Francesco Modena'dan çekildi/Mantova'ya gitti); Mart 1860 plebisiti" },
 
 /* ════════════════════════════════════════════════════════════════════════════
  * TUR 2b — SİENA CUMHURİYETİ  (künye `siena`, 1125-01-01 → 1555-04-17)
@@ -1379,13 +1379,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Ambrogio Lorenzetti, Dokuzlar'ın toplandığı odanın üç duvarına iyi yönetimin ve zorbalığın sonuçlarını resmetti: bir yanda ekilen tarlalar, dans eden şehirliler, güvenli yollar; öbür yanda yakılmış köyler ve zincirlenmiş Adalet. Ortaçağın en kapsamlı seküler fresk programıdır ve bir yönetim kurulunun kendi kendine astığı uyarı levhasıdır. Siyasal düşünce tarihinin görsel başyapıtı sayılır.",
   kaynak:"Dizionario Biografico degli Italiani «LORENZETTI, Ambrogio», https://www.treccani.it/enciclopedia/ambrogio-lorenzetti_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Şubat-Nisan 1338 ilk ödeme; ödemeler Mayıs 1339'a dek [yalnız yıl ve ay teyitli; gün teyitsiz] · 30.12.2026: DBI «Lorenzetti, Ambrogio» (ilk ödeme Şubat-Nisan 1338) arandı, gün bulunamadı" },
 
-{ kimlik:"m-008289","toprak":false,  taraflar:["siena"], t:"1339-01-23",
+{ kimlik:"m-008289","toprak":false,  taraflar:["siena"], t:"1339-08-23",
   b:"Duomo Nuovo'nun başlaması — Hıristiyan âleminin en büyük katedrali iddiası",
   tur:"mimari", onem:4, dunya:2, kapsam:"ic",
   etiket:["mimari","din","sehircilik","imar","konu-din","konu-imar"],
   yer_id:"Siena",
-  d:"Siena, mevcut katedrali yeni bir devasa yapının yalnızca yan kanadı yapacak bir genişletmeye girişti; amaç Floransa'yı geçmekti. Kara Ölüm ve yapısal hesap hataları yüzünden inşaat 1357'de durdu ve yarım kalan duvarlar bugün de ayakta. Bitirilememiş bu iskelet, bir şehir devletinin gücünün sınırını taş üzerinde gösteren en açık anıttır.",
-  kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ (19.12.2026 okundu). Kaynağın verdiği: 1339 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena» arandı, gün bulunamadı" },
+  d:"Siena, mevcut katedrali yeni bir devasa yapının yalnızca yan kanadı yapacak bir genişletmeye girişti; amaç Floransa'yı geçmekti. İnşaat 1348'deki veba salgınıyla kesildi, yapısal hesap hataları yüzünden 1357'de kesin olarak bırakıldı; yarım kalan duvarlar bugün de ayakta. Bitirilememiş bu iskelet, bir şehir devletinin gücünün sınırını taş üzerinde gösteren en açık anıttır.",
+  kaynak:"Treccani, Enciclopedia dell'Arte Medievale, «Giovanni d'Agostino»: «deliberazione (23 agosto 1339)»; «Siena»: 1357 kararı", ic_not_t:"LAB2-3112: t 1339-01-23 → 1339-08-23; dayanak: [gün tek kaynak] Duomo Nuovo genişlemesi 23 Ağustos 1339'da karara bağlandı (EAM «Giovanni d'Agostino»). Çalışmalar 1348 vebasıyla kesildi, 1357'de kesin olarak durdurulup tehlikeli kısımların yıkılmasına karar verildi (EAM «Siena»). DBI «Lando di Pietro»: 3 Aralık 1339'da Lando işin başına çağrıldı.", ic_not_d:"LAB2-3112 düzeltme: önceki «Kara Ölüm ve yapısal hesap hataları yüzünden inşaat 1357'de durdu ve»; dayanak: t notunda", ic_not_kaynak:"LAB2-3112: önceki kaynak alanı: Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ (19.12.2026 okundu). Kaynağın verdiği: 1339 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena» arandı, gün bulunamadı" },
 
 { kimlik:"m-008429","toprak":false,  taraflar:["siena"], t:"1348-06-01",
   b:"Kara Ölüm'ün Siena'yı vurması — Dokuzlar rejiminin can damarının kesilmesi",
@@ -1416,8 +1416,8 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"idari", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","isgal","konu-askeri","konu-siyasi","konu-idari"],
   yer_id:"Siena",
-  d:"Floransa baskısından bunalan Siena, kendi kendini yönetmekten vazgeçip Milano dükünün himayesine girdi. Visconti'nin 1402'de ölmesiyle şehir bağımsızlığını geri aldı. Küçük cumhuriyetlerin büyük bir efendi seçerek hayatta kalma taktiği Cenova'da olduğu gibi burada da denendi.",
-  kaynak:"Dizionario Biografico degli Italiani «GIAN GALEAZZO Visconti», https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 6 Eylül 1399" },
+  d:"Floransa baskısından bunalan Siena, kendi kendini yönetmekten vazgeçip Milano dükünün himayesine girdi. Visconti 1402'de ölünce Siena onun haleflerine bağlı kaldı; 1404'te yeni bir hükümet kurup kendi yönetimine döndü. Küçük cumhuriyetlerin büyük bir efendi seçerek hayatta kalma taktiği Cenova'da olduğu gibi burada da denendi.",
+  kaynak:"Dizionario Biografico degli Italiani «GIAN GALEAZZO Visconti», https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/. 6 Eylül 1399 · Treccani Enciclopedia Italiana «Siena»", ic_not_d:"LAB2-3112 düzeltme: önceki «Visconti'nin 1402'de ölmesiyle şehir bağımsızlığını geri aldı»; dayanak: Treccani EI «Siena»: Visconti öldükten sonra Siena halefleri altında 1404'e dek kaldı, 1404'te yeni Balìa hükümeti kuruldu. İki Treccani metni aynı yayınevinden: tek kaynak.", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: Dizionario Biografico degli Italiani «GIAN GALEAZZO Visconti», https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 6 Eylül 1399 · Treccani Enciclopedia Italiana «Siena»" },
 
 { kimlik:"m-009342","toprak":false,  taraflar:["siena"], t:"1419-10-20",
   b:"Jacopo della Quercia'nın Fonte Gaia'sı — Campo'nun anıtsal çeşmesi",

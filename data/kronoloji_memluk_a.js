@@ -77,9 +77,9 @@ window.KRONOLOJI_MEMLUK_A = [
 { taraflar: ["memluk"], kimlik:"m-038516","toprak":false,  t:"1291-04-05", b:"Halîl Akkâ kuşatma ordugâhına katıldı: doksan iki kuşatma makinesi surları dövmeye başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","hacli","memluk"],
   yer_id:"Akkâ",
-  d:"Sultan el-Eşref Halîl, babası Kalavun'un mirası olan Akkâ seferine Mısır ordusuyla 5 Nisan'da katıldı; bir hafta içinde doksan iki kuşatma makinesi surları ve dış tabyaları dövüyordu. Suriye emirlerine yüz öküz arabası dolusu kuşatma malzemesi ile birlikleriyle Akkâ ovasına gelmeleri emredilmişti. Şehir 18 Mayıs'ta düştü (atlasta var).",
+  d:"Sultan el-Eşref Halîl, babası Kalavun'un mirası olan Akkâ seferine Mısır ordusuyla 5 Nisan'da katıldı; bir hafta içinde doksan iki kuşatma makinesi surları ve dış tabyaları dövüyordu. Suriye emirlerine yüz öküz arabası dolusu kuşatma malzemesi ile birlikleriyle Akkâ ovasına gelmeleri emredilmişti. Şehir 18 Mayıs'ta düştü.",
   kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 286: \"Khalil with the army of Egypt joined the camp on April 5, and in a week, ninety-two siege engines were playing upon the walls\"",
-  ic_not:"Tek kaynak (Lane-Poole). Yıl 1291 bağlamdan (aynı bölümde Akkâ fethi); sayfada rakam OCR'da bozuk. 1291-05-18 düşüş günü atlasta (kronoloji_memluk.js) var." },
+  ic_not:"Tek kaynak (Lane-Poole). Yıl 1291 bağlamdan (aynı bölümde Akkâ fethi); sayfada rakam OCR'da bozuk. 1291-05-18 düşüş günü atlasta (kronoloji_memluk.js) var.", ic_not_d:"LAB2-3112 d’den taşındı: (atlasta var)" },
 
 // === C) MEMLÜK SULTANLARI VE HANEDAN GEÇİŞLERİ (1259-1501) ===================================
 { taraflar: ["memluk"], kimlik:"m-038492","toprak":false,  t:"1259-11-05", b:"Kutuz Moğol tehdidi üzerine sultan ilân edildi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
@@ -115,9 +115,9 @@ window.KRONOLOJI_MEMLUK_A = [
 { taraflar: ["memluk"], kimlik:"m-038579","toprak":false,  t:"1421-11-30", b:"Sultan Tatar öldü — Barsbay naiplikle öne çıktı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["memluk","hukumdar"],
   yer_id:"Kahire",
-  d:"Sultan Tatar 30 Kasım 1421'de ölünce küçük oğlu Muhammed tahta geçti; kısa süre önce Muhammed adına nâib tayin edilen Barsbay fiilen devleti yönetmeye başladı. Barsbay 1 Nisan 1422'de Muhammed'i indirip sultan oldu (atlasta var).",
+  d:"Sultan Tatar 30 Kasım 1421'de ölünce küçük oğlu Muhammed tahta geçti; kısa süre önce Muhammed adına nâib tayin edilen Barsbay fiilen devleti yönetmeye başladı. Barsbay 1 Nisan 1422'de Muhammed'i indirip sultan oldu.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Barsbay': \"30 Kasım 1421: Sultan Tatar dies\"", ic_not_kaynak:"(WebFetch özetinden)",
-  ic_not:"TDV tek kaynak. Lane-Poole'un kenar notlarında (1421 Jan / Aug 29 / Nov / 1422 Apr 1) belirsiz ay-gün işaretleri okunamadı; çift teyit YOK." },
+  ic_not:"TDV tek kaynak. Lane-Poole'un kenar notlarında (1421 Jan / Aug 29 / Nov / 1422 Apr 1) belirsiz ay-gün işaretleri okunamadı; çift teyit YOK.", ic_not_d:"LAB2-3112 d’den taşındı: (atlasta var)" },
 { taraflar: ["memluk"], kimlik:"m-038651","toprak":false,  t:"1498-10-31", b:"Kayıtbay'ın oğlu en-Nâsır Muhammed'in saltanatı sona erdi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["memluk","hukumdar","burci"],
   yer_id:"Kahire",
@@ -147,9 +147,9 @@ window.KRONOLOJI_MEMLUK_A = [
 { taraflar: ["memluk"], kimlik:"m-038684","toprak":false,  t:"1517-01-20", b:"Osmanlı ordusu Birketülhâc'a ulaştı — Kahire'nin kapısına dayandı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","osmanli","memluk"],
   yer_id:"Kahire",
-  d:"Arîş'ten Salihiyye ve Bilbeys üzerinden hiç engelle karşılaşmadan ilerleyen Osmanlı ordusu 20 Ocak 1517'de Kahire'ye birkaç saatlik mesafedeki Birketülhâc'a ulaştı. Tumanbay Salihiyye'de karşılama kararından vazgeçip Ridâniyye'de siper kazdırmıştı; iki gün sonra (22 Ocak) Ridâniyye Savaşı oldu (atlasta var).",
+  d:"Arîş'ten Salihiyye ve Bilbeys üzerinden hiç engelle karşılaşmadan ilerleyen Osmanlı ordusu 20 Ocak 1517'de Kahire'ye birkaç saatlik mesafedeki Birketülhâc'a ulaştı. Tumanbay Salihiyye'de karşılama kararından vazgeçip Ridâniyye'de siper kazdırmıştı; iki gün sonra (22 Ocak) Ridâniyye Savaşı oldu.",
   kaynak:"W. Muir, The Mameluke or Slave Dynasty of Egypt 1260-1517 (London 1896), s. 205: \"on the 20th January reached Birkat al Hajj, a few hours from the Capital. Two days later the main body confronted the Egyptian entrenchment\" (22 Jan)",
-  ic_not:"Tek kaynak (Muir); Lane-Poole 22 Ocak ile uyumlu (Ridâniyye günü atlasta 1517-01-22). Yıl Muir'in sayfa başlığı 'A.D. 1517' ve metin bağlamından."}
+  ic_not:"Tek kaynak (Muir); Lane-Poole 22 Ocak ile uyumlu (Ridâniyye günü atlasta 1517-01-22). Yıl Muir'in sayfa başlığı 'A.D. 1517' ve metin bağlamından.", ic_not_d:"LAB2-3112 d’den taşındı: (atlasta var)"}
 
 ];
 

@@ -332,11 +332,11 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"1299 yılında Baycu Noyan'ın torunu Sülemiş Anadolu'da ayaklandı ve isyan bastırıldı. Baltu ile birlikte bu ikinci ayaklanma, İlhanlı'nın Anadolu üzerindeki denetiminin merkezden değil yerel ittifaklardan geçtiğini ve o ittifakların artık Türkmen beylerine kaydığını gösterir.",
   kaynak:"ilhanlilar" },
 
-{ kimlik:"m-007866","toprak":true,  taraflar:["ilhanli"], t:"1299-12-22", b:"Vâdilhâzindâr Savaşı — Moğol ordusu Dımaşk'a girdi", tur:"savas",
+{ kimlik:"m-007866","toprak":true,  taraflar:["ilhanli"], t:"1299-12-22", b:"Vâdilhâzindâr Savaşı — Moğol ordusu Memlükleri yendi", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak","konu-askeri"],
   yer_id:"", odak_yer:["Hama","Humus"],
   d:"Memlük Sultanı Kalavun'un halefi 1299 Eylülünde Mısır'dan hareket etti; Hama-Humus arasındaki Vâdilhâzindâr'da meydana gelen savaşı Moğol ordusu kazandı (22 Aralık 1299) ve ileri harekâta devam ederek Ocak 1300'de Dımaşk'a girdi. Aynicâlût'tan otuz dokuz yıl sonra Moğol ordusunun Suriye'ye girdiği tek andır; ama işgal birkaç ay sürecektir.", ic_not_d:"⚠️ YER HAKKINDA: Vâdilhâzindâr veride kayıtlı değildir.",
-  kaynak:"gazan-han" },
+  kaynak:"gazan-han", ic_not_b:"LAB2-3112 düzeltme: «Dımaşk'a gir» yerine «Memlükleri yen»; dayanak: DOGRU: t=1299-12-22 savaş günü; detay Dımaşk'a girişi Ocak 1300'e koyar (başlık t ile uyumsuz). Düzeltme detayın kendi içeriğinden: savaşı Moğol ordusu kazandı (22 Aralık 1299). Başlık değişir; alternatif ayrı 'Dımaşk'a " },
 
 { kimlik:"m-007889","toprak":false,  taraflar:["ilhanli"], t:"1301-01-01", b:"Altın Orda Hanı Taktaga'nın Kuzey Azerbaycan teşebbüsü boşa çıktı", gun:"1301", ic_not_gun:"1301 — yıl hassasiyeti · TDV `gazan-han`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak","konu-askeri"],
@@ -485,7 +485,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","olum","konu-siyasi","konu-kisiler"],
   yer_id:"Şiraz",
   d:"Ebû Said Bahadır Han döneminde Şîraz'ı ve hemen hemen bütün Fars'ı hâkimiyeti altına almış olan İncûlu Şerefeddin Mahmud Şah, yeni ilhan Arpa Han tarafından öldürtüldü (736/1336). Fars'ta dört oğlu arasında başlayan iktidar mücadelesi, İran'ın güneyindeki fetretin başlangıcıdır.",
-  kaynak:"inculular" },
+  kaynak:"inculular", ic_not_ikiz:"LAB2-3112 birleştirme: incu künyesindeki 1336-01-01 «İlhanlı Arpa Han, Şerefeddin Mahmud Şah İncû'yu öldürttü; dört oğlu arasında iktidar mücadelesi başladı (736 h./1336).» kaydı aynı olaydı, buraya alındı. Yön ters: kalan kaydın anlatımı var, künye kaydının yok. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «İNCÛLULAR» https://islamansiklopedisi.org.tr/inculular — «Arpa Han tarafından öldürtülünce (736/1336)» … «dört oğlu arasında iktidar mücadelesi başladı» · https://kureansiklopedi.com/tr/detay/inculular-2 (İncûlular maddesi)." },
 
 { taraflar: ["ilhanli"], kimlik:"m-008251","toprak":false,  t:"1336-07-24", b:"Aladağ Savaşı — Hasan-ı Büzürg, Uyrat Ali Pâdişah'ı yendi", gun:"1336", ic_not_gun:"1336 — yıl hassasiyeti · eski t 1336-07-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"savas",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","ic-savas","siyaset","konu-askeri","konu-siyasi","konu-isyan"],
@@ -533,7 +533,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:5, dunya:3, kapsam:"ic", etiket:["kurulus","siyaset","hanedan","konu-siyasi","konu-hanedan"],
   yer_id:"Bağdat",
   d:"Hasan-ı Büzürg 1340'ta Bağdat'ta, büyük dedesi İlkân Noyan'a nisbetle İlkânlılar, kabilesine nisbetle Celâyirliler adıyla anılan bağımsız bir devlet kurdu. Devletin idarî teşkilâtı doğrudan İlhanlı modelinden alınmıştır: dîvân-ı saltanat, dîvân-ı vezâret, dîvân-ı istîfâ, dîvân-ı işrâf, dîvân-ı uluğ bitikçi, dîvân-ı nazar, dîvân-ı kazâ ve dîvân-ı inşâ. Bağdat, Moğol istilâsından beri içinde bulunduğu siyasî ve iktisadî çöküntüden bu devlet sayesinde çıkmıştır.",
-  kaynak:"celayirliler" },
+  kaynak:"celayirliler", ic_not_ikiz:"LAB2-3112 birleştirme: celayirli künyesindeki 1340-01-01 «Hasan-ı Büzürg, İlhanlı otoritesinin dağılması üzerine Bağdat'ta bağımsızlığını ilan etti» kaydı aynı olaydı, buraya alındı." },
 
 { taraflar: ["celayirli", "memluk"], kimlik:"m-008303","toprak":false,  t:"1340-01-01", b:"Celâyirliler Memlük sultanı adına hutbe okutup sikke kestirdi", gun:"1340", ic_not_gun:"1340 — yıl hassasiyeti · eski t 1340-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"diplomasi",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","ittifak","mali","konu-diplomasi","konu-ekonomi"],
@@ -545,7 +545,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:4, dunya:1, kapsam:"dis", etiket:["askeri","toprak","ic-savas","konu-askeri","konu-isyan"],
   yer_id:"Şiraz",
   d:"Çobanîler'den Pîr Hüseyin'in desteğiyle hapisten kurtulan İncûlu Şemseddin Muhammed, Pîr Hüseyin ile birlikte Şîraz üzerine yürüdü; zor durumda kalan Mesud Şah şehri terketti (740/1340). Ancak Pîr Hüseyin şehirde idareyi ele geçirince müttefiki Şemseddin Muhammed'i öldürttü.", ic_not_d:"🔴 Çobanlılar'ın nüfuzunun yalnız Azerbaycan'da değil FARS'ta da olduğunun kanıtıdır.",
-  kaynak:"inculular" },
+  kaynak:"inculular", ic_not_ikiz:"LAB2-3112 birleştirme: incu künyesindeki 1340-01-01 «Çobanî Pîr Hüseyin, kurtulan Şemseddin Muhammed adına Şîraz'ı ele geçirdi ve onu öldürttü (740 h./1340).» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «İNCÛLULAR» https://islamansiklopedisi.org.tr/inculular — «Zor durumda kalan Mesud Şah şehri terketti (740/1340)» … «Pîr Hüseyin … Şemseddin Muhammed’i öldürttü» · https://kureansiklopedi.com/tr/detay/inculular-2 (İncûlular maddesi)." },
 
 { taraflar: ["incu"], kimlik:"m-008321","toprak":true,  t:"1341-01-01", b:"Ebû İshak, Melik Eşref'in yardımıyla Şîraz'ı geri aldı", gun:"1341", ic_not_gun:"1341 — yıl hassasiyeti · TDV `inculular`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",
   onem:4, dunya:1, kapsam:"ic", etiket:["askeri","toprak","ittifak","konu-askeri","konu-diplomasi"],
@@ -557,7 +557,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:3, dunya:1, kapsam:"ic", etiket:["olum","ic-savas","taht-kavgasi","konu-askeri","konu-siyasi","konu-kisiler","konu-isyan","konu-hanedan"],
   yer_id:"Şiraz",
   d:"Şîraz'dan sürülen Mesud Şah Luristan'a gidip Melik Eşref'in kardeşi Yağıbastı ile ittifak yaptı ve onun desteğiyle Şîraz'a girdiyse de 743 (1343) yılında öldürüldü. Şerefeddin Mahmud Şah'ın dört oğlundan geriye yalnız Ebû İshak kalmıştı; Fars artık tek elde toplanmıştı.",
-  kaynak:"inculular" },
+  kaynak:"inculular", ic_not_ikiz:"LAB2-3112 birleştirme: incu künyesindeki 1343-01-01 «Mesud Şah, Yağıbastı'nın desteğiyle Şîraz'a girdi ancak öldürüldü; Şîraz'da Ebû İshak'ın hâkimiyeti pekişti (743 h./1343).» kaydı aynı olaydı, buraya alındı. Yön ters: kalan kaydın anlatımı var, künye kaydının yok. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «İNCÛLULAR» https://islamansiklopedisi.org.tr/inculular — «Yağıbastı’nın desteğiyle Şîraz’a giren Mesud Şah 743 (1343) yılında öldürüldü» · https://kureansiklopedi.com/tr/detay/inculular-2 (İncûlular maddesi)." },
 
 { taraflar: ["ilhanli"], kimlik:"m-008344","toprak":false,  t:"1343-01-01", b:"Hasan-ı Kûçek öldü — Melik Eşref Çobanlıların başına geçti", gun:"1343", ic_not_gun:"1343 — yıl hassasiyeti · eski t 1343-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `hasan-i-buzurg`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","olum","siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -580,8 +580,8 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 { taraflar: ["serbedariler"], kimlik:"m-008502","toprak":true,  t:"1353-12-13", b:"Toğa Timur öldürüldü — Cengiz soyunun İran'daki saltanatı bitti", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["olum","hukumdar","son","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Esterâbâd (Gürgân)",
-  d:"Serbedârî hükümdarı Yahyâ Kerrâbî, ordusu veba salgını yüzünden zayıflayan Toğa Timur ile önce istemeyerek bir barış yaptı, ardından onu karargâhında öldürttü (16 Zilkade 754 / 13 Aralık 1353). TDV'nin ifadesiyle 'Toğa Timur'un ölümüyle Cengiz Han soyundan gelenlerin bölgedeki saltanatı sona ermiş oldu.'", ic_not_d:"🔴 Yüz yıllık Moğol hânedan iddiası bir Şiî halk hareketinin elinde biter — İran fetretinin kapanış maddesi budur.",
-  kaynak:"serbedariler" },
+  d:"Serbedârî hükümdarı Yahyâ Kerrâbî, ordusu veba salgını yüzünden zayıflayan Toğa Timur ile önce istemeyerek bir barış yaptı, ardından onu karargâhında öldürttü (16 Zilkade 754 / 13 Aralık 1353). Toğa Timur'un ölümüyle Cengiz Han soyundan gelenlerin bölgedeki saltanatı sona ermiş oldu.", ic_not_d:"🔴 Yüz yıllık Moğol hânedan iddiası bir Şiî halk hareketinin elinde biter — İran fetretinin kapanış maddesi budur. · LAB2-3112 d’den taşındı: DV'nin ifadesiyle 'Toğa Timur'un ölümüyle Cengiz Han soyundan gelenlerin bölgedeki saltanatı sona ermiş oldu.'",
+  kaynak:"serbedariler", ic_not_ikiz:"LAB2-3112 birleştirme: serbedariler künyesindeki 1353-12-13 «Yahyâ, barış yaptığı Togay Timur'u karargâhında öldürttü; Cengiz soyunun bölgedeki hâkimiyeti sona erdi (13 Aralık 1353).» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://kureansiklopedi.com/tr/detay/serbedariler-2 (Serbedârîler maddesi) · https://islamansiklopedisi.org.tr/serbedariler (TDV, Serbedârîler)." },
 
 {"taraflar":["altinorda","cobaniler"],"kimlik":"m-008514","toprak":true,"t":"1357-01-01","b":"Canı Beg Tebriz’i aldı, Çobanlıların Azerbaycan hâkimiyeti sona erdi","gun":"1357","ic_not_gun":"1357 — yıl hassasiyeti. TDV-UYGULA 30.12.2026: eski t 1355 (TDV `hasan-i-buzurg`); Iranica 'Chobanids' 758/1357 ve TDV `İran` (Melik Eşref'in ölümü 758/1357) ile 1357; Tebriz zinciri (m-588005) buna bağlı","tur":"son","onem":5,"dunya":2,"kapsam":"dis","etiket":["son","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-hanedan"],"yer_id":"Tebriz","d":"Hasan-ı Kûçek'in kardeşi Melik Eşref'in 1343'te başlayan Azerbaycan hâkimiyeti 1357'de Altın Orda hanı Canı Beg'in Tebriz'i almasıyla sona erdi; Çobanlılar'ın Tebriz idaresi böylece kapandı.","ic_not_d":"TDV `tebriz` maddesi şehrin el değiştirme sırasını doğrudan veriyor: 'İlhanlılar'ın ardından Çobanlı, Altın Orda, Muzafferîler ve Celâyirliler'in hâkimiyetine girdi.' ⚠️ Melik Eşref'in sonu için TDV `hasan-i-buzurg` maddesi 1355'i veriyor; Altın Orda Hanı Cânî Beg'in Tebriz'e girişi için ayrı bir gün ARANMADI, bu dosyanın kapsamı dışındadır.","kaynak":"hasan-i-buzurg","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-588005 1357-01-01 «Altın Orda hükümdarı Canı Beg Tebriz’e girdi» (olaylar_postit_596.js); metni: «1357’de Canı Beg Azerbaycan’a yürüyüp Tebriz’i aldı; Çobanlı Melik Eşref’in hâkimiyeti sona erdi. Gün bilinmiyor.»; kaynağı: POSTIT-596: Iranica 'Chobanids'; E. Nesirov, SUTAD 42 s.428","odak_yer":["Tebriz"],"kesinlik":"yil"},
 
@@ -767,8 +767,8 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 { taraflar: ["muzafferi"], kimlik:"m-008552","toprak":true,  t:"1358-01-01", b:"Mübârizüddin Tebriz'i istilâ etti ama elinde tutamadı", gun:"1358", ic_not_gun:"1358 — yıl hassasiyeti · TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak","toprak-kayip","konu-askeri"],
   yer_id:"Tebriz",
-  ic_not_ham3_d:"Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. TDV `tebriz` maddesinin verdiği el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır.", d:"Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. TDV maddesinin verdiği el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır.",
-  kaynak:"muzafferiler" },
+  ic_not_ham3_d:"Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. TDV `tebriz` maddesinin verdiği el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır.", d:"Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. Tebriz'in el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır.",
+  kaynak:"muzafferiler", ic_not_d:"LAB2-3112 d’den taşındı: DV maddesinin verdiği" },
 
 { taraflar: ["muzafferi"], kimlik:"m-008553","toprak":false,  t:"1358-01-01", b:"Şah Şücâ' babasını hal'edip gözlerine mil çektirdi", gun:"H. 759 / 1358", ic_not_gun:"H. 759 / 1358 — yıl hassasiyeti · eski t 1358-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"hukumdar",
   onem:5, dunya:1, kapsam:"ic", etiket:["hukumdar","ic-savas","siyaset","taht-kavgasi","konu-askeri","konu-siyasi","konu-isyan","konu-hanedan"],
@@ -791,7 +791,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 { kimlik:"m-008575","toprak":false,  taraflar:["muzafferi"], t:"1360-01-01", b:"Muzafferî mimarisi: Kirman, Yezd ve Meybüz'de cami ve medreseler", gun:"1360", ic_not_gun:"1360 — yıl hassasiyeti · TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"mimari",
   onem:2, dunya:2, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar","konu-egitim"],
   yer_id:"Kirman",
-  d:"Kirman'daki Mescid-i Câmi' ile Mescid-i Pâminâr, Yezd'deki Mescid-i Ya'kūbî ve Meybüz'deki Medrese-i Alâ (Muzafferiyye) bu dönemin başlıca mimarî eserleridir. TDV, Muzafferî döneminin daha çok hânedan içi kavgalarla geçtiğini ve ilim ile sanatta önemli sayılabilecek ilerleme kaydedilemediğini açıkça yazar — bu yapılar bir yükselişin değil, bir sürekliliğin işaretidir.", ic_not_d:"⚠️ TARİH HAKKINDA: kaynak yapım yıllarını vermiyor; madde dönemin ortasına konuldu.",
+  d:"Kirman'daki Mescid-i Câmi' ile Mescid-i Pâminâr, Yezd'deki Mescid-i Ya'kūbî ve Meybüz'deki Medrese-i Alâ (Muzafferiyye) bu dönemin başlıca mimarî eserleridir. Muzafferî dönemi daha çok hânedan içi kavgalarla geçti ve ilim ile sanatta önemli sayılabilecek ilerleme kaydedilemedi — bu yapılar bir yükselişin değil, bir sürekliliğin işaretidir.", ic_not_d:"⚠️ TARİH HAKKINDA: kaynak yapım yıllarını vermiyor; madde dönemin ortasına konuldu. · LAB2-3112 d’den taşındı: TDV, Muzafferî döneminin daha çok hânedan içi kavgalarla geçtiğini ve ilim ile sanatta önemli sayılabilecek ilerleme kaydedilemediğini açıkça yazar",
   kaynak:"muzafferiler" },
 
 { kimlik:"m-008592","toprak":false,  taraflar:["muzafferi"], t:"1362-01-01", b:"Hâcû-yi Kirmânî eserlerini Mübârizüddin'e ithaf etti", gun:"1362", ic_not_gun:"1362 — yıl hassasiyeti · TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kultur",
@@ -816,7 +816,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","yikim","isgal","konu-askeri"],
   yer_id:"Isfahan",
   d:"Timur'un memurları para toplamak amacıyla İsfahan'a geldiklerinde halk tarafından öldürülünce Timur intikam duygusuyla şehirde yaklaşık 200.000 kişiyi kılıçtan geçirdi ve Semerkant'ta çıkan bir isyanı bastırmak için bölgeden ayrıldı. İran şehir tarihinin en ağır kıyımlarından biridir ve İsfahan'ın toparlanması bir buçuk asır sürmüştür.",
-  kaynak:"muzafferiler · isfahan (TDV: \"6 Zilkade 789'da (18 Kasım 1387)\")" },
+  kaynak:"muzafferiler · isfahan (TDV: \"6 Zilkade 789'da (18 Kasım 1387)\")", ic_not_ikiz:"LAB2-3112 birleştirme: muzafferi künyesindeki 1387-01-01 «Timur İsfahan'ı ele geçirip yaklaşık 200.000 kişiyi kılıçtan geçirdi; hanedan onun tâbiiyetine girdi (789)» kaydı aynı olaydı, buraya alındı. Birleşen kaydın günü 1387-01-01 idi." },
 
 { kimlik:"m-008930","toprak":false,  taraflar:["muzafferi"], t:"1391-01-01", b:"Şah Mansûr, Zeynelâbidîn'i Rey'de yakalatıp gözlerine mil çektirdi", gun:"H. 793 / 1391", ic_not_gun:"H. 793 / 1391 — yıl hassasiyeti · TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"ic-savas",
   onem:4, dunya:1, kapsam:"ic", etiket:["ic-savas","siyaset","konu-askeri","konu-siyasi","konu-isyan"],
@@ -856,8 +856,8 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 { kimlik:"m-008280","toprak":false,  taraflar:["incu"], t:"1338-01-01", b:"Gıyâseddin Keyhusrev'in ölümüyle kardeş kavgası bir aşama kapandı", gun:"H. 739 / 1338", ic_not_gun:"H. 739 / 1338 — yıl hassasiyeti · TDV `inculular`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"ic-savas",
   onem:3, dunya:1, kapsam:"ic", etiket:["ic-savas","hukumdar","konu-askeri","konu-kisiler","konu-isyan","konu-hanedan"],
   yer_id:"Şiraz",
-  d:"Babasının öldürülmesinden sonra Celâleddin Mesud, Gıyâseddin Keyhusrev, Şemseddin Muhammed ve Cemâleddin Ebû İshak adlı dört oğul arasında iktidar mücadelesi başlamıştı. Şîraz'ı babasının sağlığında yönetmeye başlayan Mesud hükümdarlığını ilân etti; kardeşi Ebû İshak ile Fars'a gitmesini fırsat bilen Gıyâseddin Keyhusrev iktidarı ele geçirdi. Kardeşler arasındaki mücadele Gıyâseddin Keyhusrev'in 739'da (1338-39) ölümüyle sona erdi.",
-  kaynak:"inculular" },
+  d:"Babasının öldürülmesinden sonra Celâleddin Mesud, Gıyâseddin Keyhusrev, Şemseddin Muhammed ve Cemâleddin Ebû İshak adlı dört oğul arasında iktidar mücadelesi başlamıştı. Şîraz'ı babasının sağlığında yönetmeye başlayan Mesud hükümdarlığını ilân etti; kardeşi Ebû İshak ile Fars'a gitmesini fırsat bilen Gıyâseddin Keyhusrev iktidarı ele geçirdi. Kardeşler arasındaki mücadele Gıyâseddin Keyhusrev'in 739'da (1338-39) ölümüyle sona erdi. Mesud, öteki kardeşi Şemseddin Muhammed'i Kal'a-i Sefîd'de hapsetti.",
+  kaynak:"inculular · TDV İslâm Ansiklopedisi, «İncûlular» md.", ic_not_ikiz:"LAB2-3112 birleştirme: incu künyesindeki 1338-01-01 «Kardeşler arasındaki mücadelede Gıyâseddin Keyhusrev öldü; Mesud, Şemseddin Muhammed'i Kal'a-i Sefîd'de hapsetti (739 h., mîlâdî yıl 1338-39).» kaydı aynı olaydı, buraya alındı. Yön ters: kalan kaydın anlatımı var. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «İNCÛLULAR» https://islamansiklopedisi.org.tr/inculular — «Kardeşler arasındaki mücadele Gıyâseddin Keyhusrev’in 739’da (1338-39) ölümüyle sona erdi» … «Mesud, Şemseddin Muhammed’i Kal‘a-i Sefîd’de hapsetti» · https://kureansiklopedi.com/tr/detay/inculular-2 (İncûlular maddesi). ic_not_t: gün yalnız güvensiz kaynakta: 1338-07-20; güvenilir kaynağın tarihi: 1338; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014) ic_not_b: LAB2-3112 b’den taşındı: ; hicrî yılın ilk günü alındı" },
 
 { kimlik:"m-008345","toprak":true,  taraflar:["incu"], t:"1343-01-01", b:"Ebû İshak Fars'ın tamamına hâkim oldu", gun:"1343", ic_not_gun:"1343 — yıl hassasiyeti · eski t 1343-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `inculular`, `ilhanlilar`, `celayirliler`, `muzafferiler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"ic", etiket:["toprak","siyaset","konu-askeri","konu-siyasi"],
@@ -1021,7 +1021,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:3, dunya:1, kapsam:"dis", etiket:["isyan","son","konu-siyasi","konu-isyan"],
   yer_id:"Herat",
   d:"Hâce Ali'nin bir akrabası olan Sultan Ali, Timur'un ölümü (807/1405) üzerine ayaklanarak hânedanı ihya etme teşebbüsünde bulunduysa da yakalanıp Herat'ta öldürüldü. Serbedârî adının son siyasî görünüşüdür.", ic_not_d:"📌 Timur'un ölüm yılı için `dunya:2` değeri `data/kronoloji_iran.js`te kayıtlıdır; bu madde ayrı bir olaydır ve kendi puanını taşır.",
-  kaynak:"serbedariler" },
+  kaynak:"serbedariler", ic_not:"LAB2-3112: Sultan Ali'nin ayaklanması Timur'un ölümü üzerinedir (TDV serbedariler: 807/1405, gün yok). Timur 17 Şâban 807 / 18 Şubat 1405'te Otrar'da öldü (E. Rossi, Enc. Italiana 'Tamerlano'). Hicrî kural: 807 (10 Temmuz 1404 – 28 Haziran 1405) ∩ 1405 ∩ Timur'un ölümünden sonra → en erken uç 18 Şubat 1405; beyanlı yaklaşıklık." },
 
 { kimlik:"m-008516","toprak":false,  taraflar:["serbedariler"], t:"1355-01-01", b:"Serbedârî bayındırlık işleri: Tûs su kanalları ve Sebzevâr Mescid-i Câmi'i", gun:"Yahyâ Kerrâbî ve Hâce Ali devirleri", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["mimari","tarim","sehircilik","imar","konu-imar","konu-ulastirma","konu-sanayi"],
@@ -1150,7 +1150,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 { taraflar: ["lur-i-buzurg"], kimlik:"m-009407","toprak":true,  t:"1424-01-01", b:"Lur-ı Büzürg Atabegliği sona erdi", gun:"1424", ic_not_gun:"1424 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son",
   onem:5, dunya:1, kapsam:"ic", etiket:["son","hanedan","konu-siyasi","konu-hanedan"],
   yer_id:"Şüşter",
-  d:"TDV'nin Luristan maddesinin verdiği aralığa göre Lur-ı Büzürg (Hazaraspî) atabegliği 1424'te sona erdi. İki yüz altmış dokuz yıllık hânedanın sonu, Timurlu Şahruh'un Fars ve Hûzistan'ı merkezî idareye bağladığı yıllara denk gelir.", ic_not_d:"🔴 KAYNAK SINIRI: TDV bu tarihin nasıl gerçekleştiğini ANLATMIYOR, yalnız aralığı veriyor — hânedanın sonunun ayrıntısı bu turda BULUNAMADI. · `devletler.js` künyesinin `t:1424-01-01` tarihi buna dayanır.",
+  d:"Lur-ı Büzürg (Hazaraspî) atabegliği 1424'te sona erdi. İki yüz altmış dokuz yıllık hânedanın sonu, Timurlu Şahruh'un Fars ve Hûzistan'ı merkezî idareye bağladığı yıllara denk gelir.", ic_not_d:"🔴 KAYNAK SINIRI: TDV bu tarihin nasıl gerçekleştiğini ANLATMIYOR, yalnız aralığı veriyor — hânedanın sonunun ayrıntısı bu turda BULUNAMADI. · `devletler.js` künyesinin `t:1424-01-01` tarihi buna dayanır. · LAB2-3112 d’den taşındı: TDV'nin Luristan maddesinin verdiği aralığa göre",
   kaynak:"luristan" },
 
 { kimlik:"m-011797","toprak":true,  taraflar:["lur-i-kucek"], t:"1590-01-01", b:"İstanbul Antlaşması'yla Luristan Osmanlı idaresine bağlandı", gun:"H. 998 / 1590", ic_not_gun:"H. 998 / 1590 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"antlasma",

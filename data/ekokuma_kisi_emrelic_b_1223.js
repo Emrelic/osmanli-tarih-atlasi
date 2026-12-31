@@ -1620,7 +1620,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Feth Ali Şah kimdir?",
   "olay": [
    "1797-01-01|Feth Ali Şah tahta çıktı (Kaçar saltanatı 1797-1834)",
-   "1834-01-01|Feth Ali Şah öldü; torunu Muhammed Şah tahta çıktı"
+   "1834-10-01|Feth Ali Şah öldü; torunu Muhammed Şah tahta çıktı"
   ],
   "kisa": "Kaçarların ikinci hükümdarı; İran'da askerî modernleşmeyi başlatan şah.",
   "metin": "Feth Ali Şah, Kaçar hanedanının kurucusu Ağa Muhammed'den sonra tahta geçti ve 1797-1834 arasında hüküm sürdü. Rusya karşısında sınırların tehlikeye girmesi üzerine modern ordulardan yararlanmak gerektiğine kanaat getirildi. Süreç 1807'de Fransız General Gardane başkanlığındaki heyetin Tahran'a gelişiyle başladı, sonra İngilizlerden destek alındı; reformun öncüsü veliaht Abbas Mirza'ydı. Osmanlı ile yapılan savaşta yeni eğitilmiş askerler Bağdat cephesinde başarı gösterdi; Rusya'ya karşı ise İran yenildi ve büyük toprak kaybetti.",
@@ -1635,7 +1635,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Feth Ali Şah'ın reformu nasıl değerlendirildi?",
   "olay": [
    "1797-01-01|Feth Ali Şah tahta çıktı (Kaçar saltanatı 1797-1834)",
-   "1834-01-01|Feth Ali Şah öldü; torunu Muhammed Şah tahta çıktı"
+   "1834-10-01|Feth Ali Şah öldü; torunu Muhammed Şah tahta çıktı"
   ],
   "kisa": "Başlatılan ama tamamlanamayan bir modernleşme.",
   "metin": "Azap'a göre İran düzenli, modern tarzda bir orduya geçişi Feth Ali Şah döneminde başlattı; bu onun bıraktığı en önemli izdir. Ancak Fransa, İngiltere ve Rusya arasındaki rekabet süreci sekteye uğrattı; yabancı askerî heyetler etkili bir ıslahat yapacak kadar uzun kalamadı. Rusya ile yapılan bütün savaşlarda yenilgi alındı ve İran topraklarının büyük bir kısmını bırakmak zorunda kaldı. Yazar, Osmanlı-İran savaşı dışında reformdan beklenen faydanın görülemediği sonucuna varır.",

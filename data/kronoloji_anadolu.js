@@ -290,7 +290,7 @@ window.KRONOLOJI_ANADOLU = [
   onem:4, dunya:1, kapsam:"ic", etiket:["kurulus","ittifak","konu-siyasi","konu-diplomasi"],
   yer_id:"",
   d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.",
-  kaynak:"karamanogullari", kapsam_genis:true },
+  kaynak:"karamanogullari", kapsam_genis:true, ic_not:"LAB2-3112: Tek kaynak (TDV Karamanoğulları, F. Sümer, c.24): iade 'Ankara Savaşı’ndan (1402) sonra' — gün/ay yok. t 1402-07-28 Ankara Savaşı günüdür, en erken sınır olarak seçildi (BEYANLI YAKLAŞIKLIK); gerçek iade Timur'un Anadolu'dan çekilmesinden (1403) önce, 1402 sonbaharı-kışına düşebilir." },
 
 { kimlik:"m-009270","toprak":true,  taraflar:["karaman"], t:"1413-04-03", kesinlik:"yil", b:"II. Mehmed Bey Bursa'yı kuşattı, Memlüklerden Tarsus'u aldı", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -313,8 +313,8 @@ window.KRONOLOJI_ANADOLU = [
 { kimlik:"m-009367","toprak":false,  taraflar:["karaman"], t:"1421-01-01", b:"Memlük sultanının ölümüyle Mehmed Bey serbest kalıp döndü", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"dis", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
   
-  d:"824 (1421) yılında Memlük Sultanı el-Melikü'n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve beyliğine döndü.",
-  kaynak:"karamanogullari", yer_id:"Kahire" },
+  d:"824 (1421) yılında Memlük Sultanı el-Melikü'l-Müeyyed Şeyh'in ölümünden sonra tahta geçen Tatar, II. Mehmed Bey'i serbest bıraktı ve Mehmed Bey beyliğine döndü.",
+  kaynak:"karamanogullari · Yahya Bakan, Orta Anadolu'da Hâkimiyet Mücadelesi (1400-1500), doktora tezi, İstanbul Üniversitesi 2007, s. 33-34", yer_id:"Kahire", ic_not_d:"LAB2-3112 düzeltme: önceki «n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve»; dayanak: Mehmed Bey'i Kahire'de tutan Memlük sultanı el-Müeyyed Şeyh'tir; onun ölümünden sonra tahta geçen Tatar Mehmed Bey'i serbest bıraktı (Bakan 2007, s. 33-34; Makrîzî ve İbn Tağrîberdî'ye dayanır). 'el-Melikü'n-Nâsır' adı yanlıştır. Tek kaynak." },
 
 { kimlik:"m-009395","toprak":false,  taraflar:["karaman"], t:"1423-02-09", b:"II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü", tur:"son",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -384,11 +384,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"1474 seferiyle Osmanlı, Karamanoğulları'nın hâlâ direniş gösterdiği dağlık ve kıyı bölgelerini de tam denetim altına aldı.",
   kaynak:"karamanogullari", kapsam_genis:true },
 
-{ kimlik:"m-009996","toprak":true,  odak_yer:["Kayseri"], taraflar:["karaman"], t:"1474-01-01", b:"Gedik Ahmed Paşa Karamanoğulları'nı sona erdirdi; Kayseri'de Osmanlı idaresi kuruldu", tur:"toprak-kayip",
+{ kimlik:"m-009996","toprak":true,  odak_yer:["Kayseri"], taraflar:["karaman"], t:"1474-01-01", b:"Gedik Ahmed Paşa'nın 1474 seferiyle Karaman Beyliği tam anlamıyla kontrol altına alındı; Kayseri'de Osmanlı idaresi kuruldu", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
   yer_id:"Kayseri",
-  d:"15. yüzyılda Dulkadıroğulları, Ramazanoğulları ve Karamanoğulları arasında birkaç kez el değiştiren Kayseri, 879/1474'te Gedik Ahmed Paşa'nın Karamanoğulları'nı sona erdirmesiyle Osmanlı idaresine girdi ve Karaman beylerbeyiliğine bağlı sancak merkezi oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Kayseri» https://islamansiklopedisi.org.tr/kayseri (879/1474) ; «Karamanoğulları» https://islamansiklopedisi.org.tr/karamanogullari", ic_not_t:"TDV yalnız yıl verir (879/1474); 1474-01-01 yıl hassasiyeti" },
+  d:"15. yüzyılda Dulkadıroğulları, Ramazanoğulları ve Karamanoğulları arasında birkaç kez el değiştiren Kayseri, 879/1474'te Gedik Ahmed Paşa'nın Karaman Beyliği'ni kontrol altına almasıyla Osmanlı idaresine girdi ve Karaman beylerbeyiliğine bağlı sancak merkezi oldu.",
+  kaynak:"TDV İslâm Ansiklopedisi, «Kayseri» https://islamansiklopedisi.org.tr/kayseri (879/1474) ; «Karamanoğulları» https://islamansiklopedisi.org.tr/karamanogullari", ic_not_t:"TDV yalnız yıl verir (879/1474); 1474-01-01 yıl hassasiyeti", ic_not_b:"LAB2-3112 düzeltme: önceki «Paşa Karamanoğulları'nı sona erdirdi»; dayanak: Tek kaynak (TDV Karamanoğulları, F. Sümer): 1474 seferi beyliği 'tam anlamıyla kontrol altına aldı'; hânedan sona ermedi — Kasım Bey II. Bayezid'e tâbi Silifke'de yaşadı, 1483'te öldü; İç İl'de Turgutoğlu Mahmud 1487'ye, Mustafa Bey 1500-1501 isyanına kadar hânedan iddiası sürdü. 'sona erdirdi' ifadesi kaldırıldı.", ic_not_d:"LAB2-3112 düzeltme: önceki «Karamanoğulları'nı sona erdirmesiyle»; dayanak: Tek kaynak (TDV Karamanoğulları, F. Sümer): 1474 seferi beyliği 'tam anlamıyla kontrol altına aldı'; hânedan sona ermedi — Kasım Bey II. Bayezid'e tâbi Silifke'de yaşadı, 1483'te öldü; İç İl'de Turgutoğlu Mahmud 1487'ye, Mustafa Bey 1500-1501 isyanına kadar hânedan iddiası sürdü. 'sona erdirdi' ifadesi kaldırıldı." },
 
 { kimlik:"m-010133","toprak":false,  odak_yer:["Ermenek","Silifke"], taraflar:["karaman"], t:"1483-01-01", b:"Kasım Bey öldü; İç İl'de Turgutoğlu Mahmud bey seçildi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -1325,8 +1325,8 @@ window.KRONOLOJI_ANADOLU = [
 { kimlik:"m-009594","toprak":false,  taraflar:["dulkadir"], t:"1442-06-01", b:"Maraş Ulucami'nin inşasına başlandı", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["cami","mimari","Ulucami","imar","konu-imar"],
   yer_id:"Maraş",
-  d:"Süleyman Bey döneminde Maraş'ta Ulucami'nin inşasına başlandı; yapı 1442-1454 yılları arasında tamamlandı. Cami, beyliğin başkenti Maraş'taki en önemli erken dönem eserlerinden biri oldu.",
-  kaynak:"kahramanmaras" },
+  d:"Süleyman Bey döneminde Maraş'ta Ulucami'nin inşasına başlandı; yapı 1442-1454 yılları arasında tamamlandı. Cami, beyliğin önemli şehri Maraş'taki en önemli erken dönem eserlerinden biri oldu.",
+  kaynak:"kahramanmaras", ic_not_d:"LAB2-3112 düzeltme: önceki «başkent»; dayanak: 1442'de Dulkadir merkezi Elbistan'dı; Maraş'ın merkez oluşu sonradır (atlas m-010421, 1505). Özkarcı 2003: 'Elbistan uzun yıllar beyliğin merkezi olmuştur' (taşınma yılını vermez)." },
 
 { kimlik:"m-009677","toprak":false,  odak_yer:["Elbistan","Edirne"], taraflar:["dulkadir"], t:"1450-01-01", b:"Sitti Hatun, Şehzade Mehmed ile evlendirildi", tur:"ittifak",
   onem:5, dunya:1, kapsam:"dis", etiket:["evlilik", "Osmanlı", "Sitti Hatun", "Şehzade Mehmed", "konu-diplomasi", "konu-hanedan"],

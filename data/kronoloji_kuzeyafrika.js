@@ -99,10 +99,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Ebû Ya'kūb Yûsuf'un Tilimsan kuşatması sekiz yıl üç ay sürdü, şehir teslim edilmedi; kuşatma sırasında sultan suikaste kurban gitti.",
   kaynak:"TDV `meriniler`: 706/1306-1307'de Tilimsan kuşatması 8 yıl 3 ay sürdü; suikasta uğrayıp öldü" },
 
-{ kimlik:"m-008264","toprak":true,  taraflar:["merini"], t:"1337-01-01", b:"Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti (geçici) sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008264","toprak":true,  taraflar:["merini","zeyyani"], t:"1337-01-01", b:"Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti (geçici) sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   ic_not_ham_d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti (bkz. [[zeyyani]]).", d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti.",
-  kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi" },
+  kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_kuzeyafrika.js dosyasındaki 1337-01-01 «Merînîler Tilimsan'ı ele geçirdi» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`. ic_not_d: LAB2-3112 d’den taşındı: bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı." },
 
 { kimlik:"m-008396","toprak":true,  taraflar:["merini"], t:"1347-09-15", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -168,7 +168,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 { taraflar: ["sadi"], kimlik:"m-010510","toprak":false,  t:"1511-01-01", b:"Muhammed b. Abdurrahman es-Sa'dî Sûs'ta cihad emîri ilân edildi", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["hanedan","konu-siyasi","konu-hanedan"],
   d:"Muhammed b. Abdurrahman es-Sa'dî, Sûs bölgesinde elli kadar kabile reisinden biat alarak cihad emîri oldu — İber yarımadası ve Portekiz'in kıyı işgallerine karşı direniş söylemiyle yükselen Sâdî hanedanının başlangıcı.",
-  kaynak:"TDV `sadiler`: 916/1511'de Muhammed b. Abdurrahman es-Sa'dî, Sûs bölgesinde cihad emîri olarak atandı", kapsam_genis:true },
+  kaynak:"TDV `sadiler`: 916/1511'de Muhammed b. Abdurrahman es-Sa'dî, Sûs bölgesinde cihad emîri olarak atandı", kapsam_genis:true, odak_yer:["Tarûdant"], ic_not_ikiz:"LAB2-3112 birleştirme: sadi künyesindeki 1511-01-01 «Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı (dayanak sayılmadı): yıl künyeden: TDV «Sa'dîler»: 916/1511 [yalnız yıl teyitli; gün teyitsiz]", ic_not:"LAB2-3112 (denetim): odak_yer Fas → Tarûdant: olay Sûs bölgesindedir, Tarûdant bölgenin atlastaki noktasıdır." },
 
 { kimlik:"m-010638","toprak":false,  odak_yer:["Fas"], taraflar:["sadi"], t:"1517-01-01", b:"Kurucunun vefatı, Ahmed el-A'rec tahta geçti", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
@@ -187,8 +187,8 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 
 { taraflar: ["sadi", "merini"], kimlik:"m-011166","toprak":true,  t:"1549-01-31", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Muhammed eş-Şeyh, Fas şehrine girerek Vattâsî hâkimiyetine son verdi; Sâdîler artık bütün Fas'ın tek hâkimiydi. bkz. [[fas]] (ülke şemsiye kimliği bu tarihte başlıyor).",
-  kaynak: "TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
+  d:"Muhammed eş-Şeyh, Fas şehrine girerek Vattâsî hâkimiyetine son verdi; Sâdîler artık bütün Fas'ın tek hâkimiydi.",
+  kaynak: "TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 · TDV «sadiler»: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi", ic_not_d:"LAB2-3112 d’den taşındı: bkz. [[fas]] (ülke şemsiye kimliği bu tarihte başlıyor).", ic_not_ikiz:"LAB2-3112 birleştirme: sadi künyesindeki 1549-01-31 «Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)» kaydı aynı olaydı, buraya alındı.", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV «Vattâsîler»: 2 Muharrem 956 / 31 Ocak 1549; Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 144-146, 155 n. 1: Yeni Fas 31 Ocak, Eski Fas 28 Ocak 1549 (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
 
 { kimlik:"m-011318","toprak":false,  odak_yer:["Fas"], taraflar:["sadi"], t:"1557-01-01", b:"Muhammed eş-Şeyh Osmanlı ordusunca öldürüldü, Abdullah tahta geçti", tur:"olum", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["hanedan","konu-kisiler","konu-hanedan","konu-din"],
@@ -242,8 +242,8 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 
 { taraflar: ["sadi"], kimlik:"m-012611","toprak":true,  t:"1659-01-01", b:"Ahmed el-Abbas öldürülerek Sâdî hanedanı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Merakeş",
   etiket:["hanedan","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"Son Sâdî hükümdarı Ahmed el-Abbas, Şebbâne liderleri tarafından öldürüldü; bir buçuk asırlık hanedan sona erdi. İktidar, Sûs'tan yükselen yeni bir şerif ailesine, Alevîlere (Filalîlere) geçecekti — bkz. [[fas]].",
-  kaynak:"TDV `sadiler`: 1069/1659'da Ahmed el-Abbas'ın Şebbâne liderleri tarafından öldürülmesi; Sâdîler hânedanının sona ermesi" },
+  d:"Son Sâdî hükümdarı Ahmed el-Abbas, Şebbâne liderleri tarafından öldürüldü; bir buçuk asırlık hanedan sona erdi. İktidar, Sûs'tan yükselen yeni bir şerif ailesine, Alevîlere (Filalîlere) geçecekti.",
+  kaynak:"TDV `sadiler`: 1069/1659'da Ahmed el-Abbas'ın Şebbâne liderleri tarafından öldürülmesi; Sâdîler hânedanının sona ermesi", ic_not_d:"LAB2-3112 d’den taşındı: — bkz. [[fas]]", ic_not_ikiz:"LAB2-3112 birleştirme: sadi künyesindeki 1659-01-01 «İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı (dayanak sayılmadı): yıl künyeden: TDV «Sa'dîler» (1511-1659) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011682","toprak":false,  odak_yer:["Merakeş","Fas (Fez)"], taraflar:["sadi"], t:"1580-01-01", b:"Osmanlı ordu teşkilâtı örnek alınarak reform", tur:"idari", onem:3, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["reform","konu-idari","konu-islahat"],
@@ -341,25 +341,21 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"I. Ebû Taşfin'in hükümdarlığı (1318-1337) döneminde beş saray inşa edildi; Zeyyânî mimarisinin altın çağı.",
   kaynak:"TDV `tilimsan`: \"I. Ebû Tâşfîn Dönemi — beş saray ve mimari gelişme\" (1318-1337)" },
 
-{ taraflar: ["merini", "zeyyani"], kimlik:"m-008265","toprak":true,  t:"1337-01-01", b:"Merînîler Tilimsan'ı ele geçirdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
-  etiket:["toprak-kayip","konu-askeri"],
-  d:"Merînî hükümdarı Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine on yıl sürecek bir ara verdi. bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı.",
-  kaynak:"TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`" },
 
 { kimlik:"m-008420","toprak":true,  taraflar:["zeyyani"], t:"1348-09-01", b:"Abdülvâdîler Tilimsan'ı geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"On yıllık Merînî ilhakının ardından Abdülvâdîler Tilimsan'ı geri aldı. bkz. [[merini]].",
-  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · gezi-arap5 30.12.2026 · önceki: TDV `tilimsan` · TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"","kesinlik":"ay","gun":"Eylül 1348 sonu"},
+  d:"Osman ve kardeşi Ebû Sâbit önderliğindeki Abdülvâdîler (Zeyyânîler), on yıllık Merînî ilhakının ardından Tilimsan'ı geri aldı ve hânedanı yeniden kurdu.",
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · TDV «tilimsan» · TDV «meriniler»: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\" · TDV: abdulvadiler — 'Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348)'","kesinlik":"ay","gun":"Eylül 1348 sonu", "ic_not_d":"LAB2-3112 d’den taşındı: bkz. [[merini]].", "kisiler":"Osman (1348-1352) · Ebû Sâbit", "ic_not_ikiz":"LAB2-3112 birleştirme: kronoloji_cok_ince_misir_orta_asya.js dosyasındaki 1348-09-01 «Zeyyânîler Merinî hâkimiyetinden kurtulup Tilimsân'ı yeniden ele aldı» kaydı aynı olaydı, buraya alındı. ic_not_t: TDV yalnız yıl verir.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · gezi-arap5 30.12.2026 · önceki: TDV `tilimsan` · TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\" · önceki: TDV: abdulvadiler — 'Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348)'"},
 
 { kimlik:"m-008486","toprak":true,  taraflar:["zeyyani"], t:"1352-01-01", b:"Merînîler Tilimsan'ı ikinci kez aldı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],
-  d:"Merînî hükümdarı Ebû İnân, Tilimsan'ı ikinci kez ele geçirerek Abdülvâdîlerin ikinci hükümranlık dönemine son verdi. bkz. [[merini]].",
-  kaynak:"TDV `tilimsan` · TDV `meriniler`: \"759/1358'de Ebû İnân Tilimsân'a girdi\"" },
+  d:"Merînî hükümdarı Ebû İnân, Tilimsan'ı ikinci kez ele geçirerek Abdülvâdîlerin ikinci hükümranlık dönemine son verdi. Abdülvâdî (Zeyyânî) devletinde böylece ikinci bir fetret devri başladı.",
+  kaynak:"TDV «Tilimsân» · TDV «Merînîler»: \"759/1358'de Ebû İnân Tilimsân'a girdi\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1352", ic_not_d:"LAB2-3112 d’den taşındı: bkz. [[merini]].", kisiler:"Ebû İnân", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_cok_ince_misir_orta_asya.js dosyasındaki 1352-01-01 «Merinî Ebû İnân Tilimsân'ı yeniden aldı — ikinci fetret» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV: abdulvadiler — 'Merînîler'den Ebû İnân tarafından 1352'de Tilimsân'ın tekrar zaptedilmesi ile Abdülvâdîler Devleti'nde ikinci bir fetret devri başladı.'. ic_not_t: TDV yalnız yıl verir.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `tilimsan` · TDV `meriniler`: \"759/1358'de Ebû İnân Tilimsân'a girdi\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1352" },
 
 { kimlik:"m-008576","toprak":true,  taraflar:["zeyyani"], t:"1360-01-01", b:"Merînî harekâtı başarısız kaldı, Abdülvâdîler kalıcı bağımsızlığını kazandı", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Ebû İnân'ın ölümünden sonra Merînîlerin Mağrib-i Evsat'taki (Orta Mağrib) yeni harekâtından sonuç alınamadı; Abdülvâdîler bu kez kalıcı olarak bağımsızlığını kazandı ve hanedan bir asır daha (1554'e kadar) sürecekti. bkz. [[merini]].",
-  kaynak:"TDV `tilimsan` · TDV `meriniler`: \"Ebû Sâlim, 761 (1360) yılında Mağrib-i Evsat’ta gerçekleştirdiği harekâttan bir netice alamadı ve Abdülvâdîler’in toprakları Merînî hâkimiyetinden çıktı.\"" },
+  d:"Ebû İnân'ın ölümünden sonra Merînîlerin Mağrib-i Evsat'taki (Orta Mağrib) yeni harekâtından sonuç alınamadı; Abdülvâdîler bu kez kalıcı olarak bağımsızlığını kazandı ve hanedan bir asır daha (1554'e kadar) sürecekti.",
+  kaynak:"TDV `tilimsan` · TDV `meriniler`: \"Ebû Sâlim, 761 (1360) yılında Mağrib-i Evsat’ta gerçekleştirdiği harekâttan bir netice alamadı ve Abdülvâdîler’in toprakları Merînî hâkimiyetinden çıktı.\"", ic_not_d:"LAB2-3112 d’den taşındı: bkz. [[merini]]." },
 
 { kimlik:"m-009467","toprak":false,  taraflar:["zeyyani"], t:"1430-01-01", b:"İç kale surları yeniden yaptırıldı", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Tilimsan",
   etiket:["mimari","imar","konu-kultur","konu-imar"],
@@ -373,8 +369,8 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 
 { kimlik:"m-010639","toprak":true,  taraflar:["zeyyani"], t:"1517-01-01", b:"Oruç Reis şehri İspanyol işgalinden kurtardı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","konu-askeri"],
-  d:"Osmanlı hizmetindeki denizci Oruç Reis (Barbaros'un ağabeyi), Tilimsan'ı İspanyol işgalinden kurtardı — Osmanlı korsan-denizcilerinin Orta Mağrib'e ilk büyük müdahalesi ve Cezayir Ocaklığı'nın doğuşuna giden sürecin bir parçası.",
-  kaynak:"TDV `tilimsan`: \"923'te (1517) şehri İspanyol işgalinden kurtardı\"" },
+  d:"Osmanlı hizmetindeki denizci Oruç Reis (Barbaros'un ağabeyi), Tilimsan'ı İspanyol işgalinden kurtardı — Osmanlı korsan-denizcilerinin Orta Mağrib'e ilk büyük müdahalesi ve Cezayir Ocaklığı'nın doğuşuna giden sürecin bir parçası. Halk onu coşkuyla karşıladı.",
+  kaynak:"TDV «Tilimsân»: \"923'te (1517) şehri İspanyol işgalinden kurtardı\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1517", kisiler:"Oruç Reis", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_cok_ince_misir_orta_asya.js dosyasındaki 1517-01-01 «Oruç Reis Tilimsân'ı zaptetti» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV: abdulvadiler — '…1517'de Tilimsân'ı zaptetti.' · TDV: tilimsan — 'Oruç Reis 923'te (1517) şehri İspanyol işgalinden kurtardı…'. ic_not_t: TDV yalnız yıl verir. ic_not_d: LAB2-3112 d’den taşındı: TDV Tilimsân maddesine göre", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `tilimsan`: \"923'te (1517) şehri İspanyol işgalinden kurtardı\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1517" },
 
 { kimlik:"m-010862","toprak":true,  taraflar:["zeyyani"], t:"1529-01-01", b:"Hızır Reis (Barbaros) şehri zaptedip yerel hanedana bıraktı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","konu-askeri","konu-hanedan"],

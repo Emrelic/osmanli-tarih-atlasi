@@ -2946,7 +2946,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "langkasuka",
    "kedah-kadaram"
   ],
-  "b": "Patani: Langkasuka künyesinden Malay sultanlıkları zincirine geçiş (1281 epok sınırı)",
+  "b": "Patani: Langkasuka'dan Malay sultanlıklarına geçiş",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -2958,7 +2958,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar — gerçek bir sahip değişimi günü yok. ‖ 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar.", "d": "Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar; haritada 1281'den itibaren Malay sultanlıkları gösterilir — gerçek bir sahip değişimi günü yok. ‖ 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu; haritada 1281'den itibaren Malay sultanlıkları gösterilir.",
+  "ic_not_ham_d":"Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar — gerçek bir sahip değişimi günü yok. ‖ 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar.", "d": "Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar. 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-7: «Marco Polo speaks of the kingdom of Lochac, that is, Langkasuka on the Malay Peninsula. “They pay tribute to no one» ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XIII-4: «in the thirteenth century Pasai, neighbor of Samudra, had replaced Kedah (on the peninsula) as the commercial center of the area»",
   "gun": "13. yy sonu; 1281 epok sınırı",
   "kesinlik": "yuzyil",
@@ -2972,7 +2972,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "sukhothai",
    "angkor-kmer"
   ],
-  "ic_not_ham_b":"Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); mevcut atlas zinciri 1281'de 'sukhothai'", "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); haritada 1281'de Sukhothai",
+  "ic_not_ham_b":"Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); mevcut atlas zinciri 1281'de 'sukhothai'", "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu)",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -2984,7 +2984,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Coedès: Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur — mevcut atlas zinciri Lopburi'yi 1281'de Sukhothai'ye bağlar, bu Coedès ile çelişir (öneri: 'lavo').", "d": "Coedès: Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur — haritada Lopburi 1281'de Sukhothai'ye bağlı gösterilir, bu Coedès ile çelişir.",
+  "ic_not_ham_d":"Coedès: Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur — mevcut atlas zinciri Lopburi'yi 1281'de Sukhothai'ye bağlar, bu Coedès ile çelişir (öneri: 'lavo').", "d": "Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-8: «Later, the country of Lavo seems also to have become detached from Cambodia, for from 1289 to 1299 we see it sending embassies to China.» · «with the exception of Lavo (Lopburi), which was not named in the inscription and which sent a series of embassies to China from 1289 to 1299»",
   "gun": "13. yy sonu; 1281 epok sınırı",
   "kesinlik": "yuzyil",
@@ -9012,7 +9012,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Nakhon Pathom yerleşiminin sahibi boşluk (sahipsiz) iken Ayutthaya Krallığı (Siyam) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Nakhon Pathom, Ayutthaya Krallığı (Siyam) egemenliğine geçti.",
   "kaynak": "G. Coedès, The Indianized States of Southeast Asia (East-West Center Press, Honolulu 1968; archive.org george-coedes-the-indianized-states-of-southeast-asia-east-west-center-press-1968; açıldı, okundu): «Ayutthaya … founded in 1350, and Bangkok, founded in 1782. We will see later that Ayutthaya was founded following the abandonment of a town situated in the region of Suphan»; W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi), Ayutthaya’nın düşüşü: «on Tuesday, April 7th, 1767, a tremendous effort was made by the besiegers … the Burmese fought their way in, and the city fell into their hands» | BEYANLI YAKLAŞIKLIK: Nakhon Pathom için 1350–1767 yer-özgü tanık yok; Coedès’deki gelenek Phra Pathom’u U Thong/Ayutthaya kurucusunun akrabalık çevresine bağlar; Ayutthaya çekirdek bölgesi sayıldı.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9062,7 +9062,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Birmanya Thonburi'ye bir vali atadı ve Ayutthaya yakınında ordugâh kurdu; Taksin ikisini de Ekim 1767'de yendi.",
+  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Birmanya Thonburi'ye bir vali atadı ve Ayutthaya yakınında ordugâh kurdu; Taksin ikisini de Ekim 1767'de yendi. Konbaung orduları başkenti yakıp yıktı.",
   "kaynak": "W. A. R. Wood, A History of Siam (1924, okundu): 7 Nisan 1767; D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 480-481: Birmanya işgali",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -9086,7 +9086,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Nakhon Pathom yerleşiminin sahibi boşluk (sahipsiz) iken Thonburi Krallığı (Siyam) oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Nakhon Pathom, Thonburi Krallığı (Siyam) egemenliğine geçti.",
   "kaynak": "W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi): «P’ya Taksin … speedily took T’anaburi (Bangkok)» (Ekim–Kasım 1767); «In 1767 he was a mere guerilla leader, with only five hundred followers. When he was executed, only fifteen years later, his dominions embraced the whole of the former Kingdom of Ayut’ia with the exception of Tavoy and Tenasserim» | BEYANLI YAKLAŞIKLIK: Nakhon Pathom Thonburi çekirdek bölgesinde sayıldı (yer-özgü tanık yok); başlangıç «October … 1767» (gün yok), künye f=1767-12-28 ile 3 ay fark: künye düzeltme önerisi.",
   "kesinlik": "ay",
   "sinir_id": [],
@@ -9123,7 +9123,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "ava"
   ],
-  "b": "Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) egemenliğine geçti — Halin",
+  "b": "Yukarı Birmanya egemenliğine geçti — Halin",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9135,7 +9135,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi boşluk (sahipsiz) iken Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Halin, Yukarı Birmanya egemenliğine geçti.",
   "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu): «in 1297 sent his eldest son to receive investiture from the Emperor himself, not as king of Burma … but as prince of the Upper Burma state. This state lasted till 1555 and ran from Myedu in Shwebo district and Bangyi in Monyua district to below Prome»; Halin: «Halin [in Shwebo district]» | BEYANLI YAKLAŞIKLIK: «sometimes its authority was real in this area, but sometimes it was not» (Harvey); Pinya (1312) / Sagaing (1315) / Ava (1364) kolları ve 1527 Mohnyin Shan egemenliği hanedan düzeyi içinde yazıldı.", "ic_not_kaynak":"(künye ava)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9186,7 +9186,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) iken Toungoo Hanedanı (Birmanya) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Halin, Yukarı Birmanya'dan (Pinya, Sagaing, Ava Krallığı) Toungoo Hanedanı'na geçti.",
   "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu): «In 1555 Bayinnaung advanced on Ava. … Ava fell at the first blow»; kronoloji: «Bayinnaung annexes Upper Burma and the Shan states»; Toungoo dönemi: «VI. THE TOUNGOO DYNASTY 1531–1752»",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9211,7 +9211,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi Toungoo Hanedanı (Birmanya) iken Konbaung Hanedanı (Birmanya) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Halin, Toungoo Hanedanı'ndan Konbaung Hanedanı'na (Birmanya) geçti.",
   "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu), «VII. THE ALAUNGPAYA DYNASTY 1752–1824»; Alaungpaya Halin çevresinde: «He went out and met those Talaings in the scrub jungle south of Halin in Shwebo district.»; son: D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Operations began on 14 November, and a fortnight later, after an almost bloodless campaign, Mandalay was occupied and Thibaw surrendered.»; «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions» | BEYANLI YAKLAŞIKLIK: 1752 yılı içinde gün bulunamadı.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9249,7 +9249,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "myanmar-birmanya",
    "ingiliz-burma"
   ],
-  "b": "Birmanya Birligi (Myanmar) egemenliğine geçti — Halin",
+  "b": "Birmanya Birliği (Myanmar) egemenliğine geçti — Halin",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9261,7 +9261,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi İngiliz Burması iken Birmanya Birligi (Myanmar) oldu. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.",
+  "d": "Halin yerleşiminin sahibi İngiliz Burması iken Birmanya Birliği (Myanmar) oldu. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «on 4 January 1948 Sir Hubert Rance formally handed over charge to the republic’s first president, a Shan chieftain, the Sawbwa of Yawnghwe, Sao Shwe Thaik» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Burma Independence Act 1947 (11 Geo. 6 c. 3), md. 1(1)-(3), King's Printer PDF (https://www.legislation.gov.uk/ukpga/Geo6/11-12/3/pdfs/ukpga_19470003_en.pdf)",
   "kesinlik": "gun",
   "sinir_id": []
@@ -9738,7 +9738,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Thane yerleşiminin sahibi Gucerat Sultanlığı iken Portekiz oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Thane, Gucerat Sultanlığı'ndan Portekiz'e geçti.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “In 1534, when Bassein and Salsette were ceded to the Portuguese” ; “On their transfer to the Portuguese in 1534, the Thana coast was made a separate charge” ; H. H. Dodwell (ed.), The Cambridge History of India, vol. V: British India 1497-1858, Cambridge 1929 (archive.org cambridgehistory035098mbp), Portekiz bölümü: “He had already, in 1534, made considerable concessions, ceding the island of Bassein with all its dependencies and revenues to the Portuguese.” | BEYANLI YAKLAŞIKLIK: Gazetteer aynı bölümde antlaşmayı '(1533)' diye de yazar, dipnotta 'Faria gives 1534'; gün (23 Aralık) açılan akademik kaynakta okunmadı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10176,7 +10176,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Phayao yerleşiminin sahibi Phayao iken Lan Na oldu. Tarih yüzyıl hassasiyetindedir.",
+  "d": "Phayao, Lan Na egemenliğine geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): Siyam kuvveti 1411'de “attacked the city of P’ayao, once an independent T’ai state, away to the north-west” (Chiengmai veraset savaşı sırasında) ; G. E. Harvey, History of Burma, London 1925 (archive.org historyofburmafr00harv): “In three campaigns, 1556-9, he reduced the Shan states ... and some which are now in Siam—Chiengmai and Linzin (Viengchang).” | BEYANLI YAKLAŞIKLIK: başlangıç 1338 doğrulanamadı (kesinlik yüzyıl düşürüldü): Hall'a göre Phayao 1411'de artık bağımsız değildir; Chiengmai krallığı içinde sayıldı",
   "kesinlik": "yuzyil",
   "sinir_id": [],
@@ -10214,7 +10214,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "toungoo"
   ],
-  "b": "Phayao: Toungoo hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Phayao",
+  "b": "Phayao: Toungoo hâkimiyeti sona erdi — Phayao",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10227,7 +10227,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao: Toungoo yönetiminden sonra yerin sahibi kaynakta bulunamadı; harita bu dönemi boş gösterir. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao'da Toungoo yönetimi sona erdi; sonraki dönemde yerin kime bağlı olduğu bilinmiyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Phayao'nun 1727-1764 arası sahibi. D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): Chiengmai “ten years earlier had rebelled against Burma” ve 1728'de Birmanya ordusunu yendi (bağımsız Chiengmai); atlasta 1727-1764 Chiengmai/Lan Na kimliği yok (lan-na künyesi t=1558); Phayao'nun yerel statüsü açılan kaynakta yok",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10239,7 +10239,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "konbaung"
   ],
-  "b": "Phayao: boşluktan sonra Konbaung hâkimiyeti — Phayao",
+  "b": "Phayao: Konbaung hâkimiyeti — Phayao",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10252,7 +10252,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Phayao yerleşimi beyanlı boşluktan sonra Konbaung hâkimiyetine girdi. Tarih yıl hassasiyetindedir.", "d": "Phayao, haritadaki boş dönemden sonra Konbaung hâkimiyetine girdi. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Phayao yerleşimi beyanlı boşluktan sonra Konbaung hâkimiyetine girdi. Tarih yıl hassasiyetindedir.", "d": "Phayao, Konbaung hâkimiyetine girdi.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): “Hence in 1764 the war began with campaigns which resulted in the conquest of Chiengmai and Vien Chang (Vientiane).” ; G. E. Harvey, History of Burma, London 1925 (archive.org historyofburmafr00harv): “An expedition reduced Chiengmai to submission” (Hsinbyushin dönemi, 1762-65 arası) | BEYANLI YAKLAŞIKLIK: Phayao adıyla anılmıyor; Chiengmai krallığı üzerinden",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10304,7 +10304,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Phayao yerleşiminin sahibi Thonburi iken Siyam (Chakri) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Phayao, Thonburi'den Siyam'a (Chakri) geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): “Chakri was at once hailed with joy by the populace ... Chakri was elevated to the throne with the title of Rama T’ibodi. King Rama I (1782-1809) was the founder of the present reigning dynasty at Bangkok.” | BEYANLI YAKLAŞIKLIK: gün (6 Nisan) açılan akademik kaynakta yok, Hall 'April 1782' der; gün tonburi künyesi t=1782-04-06'dan alındı (gün komşudan); Phayao'nun 1782-2000 arası Siyam/Tayland egemenliği Lan Na prensliği üzerinden yazıldı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10394,7 +10394,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "tunus-ocagi",
    "hafsi"
   ],
-  "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti — Kartaca",
+  "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10406,11 +10406,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Hafsîler (Tunus) iken Tunus Ocağı (Hüseynî Hanedanı) oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus",
+  "d": "Kartaca, Hafsîler'in elinden çıkıp Tunus Ocağı'na geçti.",
+  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir."
+  "ic_not": "ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir.", "ic_not_b":"LAB2-3112 b’den taşındı: — Kartaca", "ic_not_d":"LAB2-3112 d’den taşındı: yerleşiminin sahibi Hafsîler (Tunus) iken Tunus Ocağı (Hüseynî Hanedanı) oldu", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus"
  },
  { "kimlik":"m-016223","toprak":true, 
   "t": "1881-05-12",
@@ -10431,10 +10431,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Tunus Ocağı (Hüseynî Hanedanı) iken Tunus Beyliği (Fransız Himayesi Dönemi) oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular»",
+  "d": "Tunus beyi 12 Mayıs 1881'de Fransa ile Bardo Antlaşması'nı imzaladı ve beylik Fransız himayesine girdi. Kartaca da beyliğin toprağıydı.",
+  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular» · TDV: tunus",
   "kesinlik": "gun",
-  "sinir_id": []
+  "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-beyligi-fransiz künyesindeki 1881-05-12 «Bardo Antlaşması ile Tunus Fransız himayesine girdi» kaydı aynı olaydı, buraya alındı.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular» · TDV: tunus"
  },
  { "kimlik":"m-018623","toprak":true, 
   "t": "1956-03-20",
@@ -10455,10 +10455,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Tunus Beyliği (Fransız Himayesi Dönemi) iken Tunus Krallığı (Hüseynî) oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu»",
+  "d": "20 Mart 1956'da Tunus Fransız himayesinden çıkıp Hüseynî hânedanı yönetiminde bağımsız bir krallık oldu. Kartaca da bu krallığın toprağıydı.",
+  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present",
   "kesinlik": "gun",
-  "sinir_id": []
+  "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-krallik künyesindeki 1956-03-20 «Fransa-Tunus protokolü: Bardo Antlaşması feshedildi, Tunus bağımsız krallık oldu.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/tunisia-1956-present.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present"
  },
  { "kimlik":"m-018630","toprak":true, 
   "t": "1957-07-27",

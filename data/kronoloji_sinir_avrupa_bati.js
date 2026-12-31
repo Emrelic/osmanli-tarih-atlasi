@@ -47,7 +47,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-007839","toprak":true,  odak_yer:["Olivenza (Olivença)"], t:"1297-09-12", devlet:"portekiz", devletler:["portekiz","kastilya"], sinir_id:"",
   b:"Alcañices Antlaşması — Portekiz–Kastilya sınırının temeli", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","portekiz","kastilya","ispanya"],
-  d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi; bu dönemin sınır hattının koordinatı haritada yoktur.",
+  d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi.",
   kaynak:"M. V. Magro, Porto Üniversitesi yüksek lisans tezi (2011) · F. J. Pizarro Gómez, Quintana 9 (2010), s. 75-101 (okundu)" },
 
 { kimlik:"m-009290","toprak":true,  yer_kon:[47.39254,8.04422], ic_not_odak:"ODAK-3112: Aargau'nun fethi; alınan kentlerden Aarau · konum: GeoNames #2661881", t:"1415-01-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
@@ -65,9 +65,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010287","toprak":true,  odak_yer:["Melîle"], t:"1497-09-17", devlet:"ispanya", devletler:["ispanya","merini"], sinir_id:"dg5-es-ma-melilla",
   b:"Melilla'nın alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["konu-siyasi","ispanya","merini","fas"],
-  d:"Terk edilmiş ve yıkılmış Melilla, Medina Sidonia Dükü adına Pedro de Estopiñán tarafından çatışmasız alındı. Resmî gün 17 Eylül'dür, ancak bir akademik çalışma bu günün 18. yüzyıl yazarlarından gelen bir yaklaşım olduğunu, çağdaş kronikçinin yalnız 'eylül' dediğini belirtir. TDV'de Melilla'nın müstakil maddesi yoktur.",
+  d:"Terk edilmiş ve yıkılmış Melilla, Medina Sidonia Dükü adına Pedro de Estopiñán tarafından çatışmasız alındı. Resmî gün 17 Eylül'dür; bu gün 18. yüzyıl yazarlarından gelir, çağdaş kronikçi yalnız eylül der.",
   ic_not:"[yalnız ay teyitli; gün teyitsiz] 17 Eylül 1497 gelenekseldir: Gozalbes Cravioto s. 325 «la fecha oficial más concreta del día 17 es una aproximación»; Bernáldez yalnız 'septiembre' der. Gün değiştirilmedi (KAYNAK-1223, hakem).",
-  kaynak:"İspanya Kara Kuvvetleri Müzesi (resmî) · E. Gozalbes Cravioto, «La conquista cristiana de Melilla: un episodio de frontera», VI Estudios de Frontera (Jaén 2006), s. 325-340, https://medievalistas.es/wp-content/uploads/attachments/00315.pdf" },
+  kaynak:"İspanya Kara Kuvvetleri Müzesi (resmî) · E. Gozalbes Cravioto, «La conquista cristiana de Melilla: un episodio de frontera», VI Estudios de Frontera (Jaén 2006), s. 325-340, https://medievalistas.es/wp-content/uploads/attachments/00315.pdf", ic_not_d:"LAB2-3112 d’den taşındı: , ancak bir akademik çalışma bu günün 18. yüzyıl yazarlarından gelen bir yaklaşım olduğunu, çağdaş kronikçinin yalnız 'eylül' dediğini belirtir. TDV'de Melilla'nın müstakil maddesi yoktu" },
 
 { kimlik:"m-010321","toprak":false,  odak_yer:["Basel"], t:"1499-09-22", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
   b:"Basel Barışı — Svabya Savaşı'nın sonu", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
@@ -136,11 +136,6 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Pireneler Antlaşması Cerdanya'nın köylerini Fransa'ya bırakmıştı. Llívia'da imzalanan sözleşme Llívia'yı bu devrin dışında tuttu; Llívia o günden beri Fransız toprağıyla çevrili bir İspanyol anklavıdır. Çevresi 1866 Bayonne Antlaşması'yla ayrıntılı olarak tarif edildi.",
   kaynak:"Pireneler Antlaşması ve Llívia sözleşmesi metni (Digithèque MJP, Perpignan Üniversitesi) · UNTS c.1288 No. 907 (Bayonne 1866 md. XVI)" },
 
-{ kimlik:"m-012706","toprak":true,  t:"1668-05-02", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-guneyhol-fr-1",
-  b:"Aachen Barışı — Fransa ile İspanya arasında İspanyol Hollandası sınırının değişmesi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Lille",
-  etiket:["sinir","antlasma","konu-siyasi","fransa","ispanya"],
-  d:"Fransa ile İspanya arasında imzalanan Aachen Barışı İspanyol Hollandası ile Fransa arasındaki sınırı değiştirdi. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti.", ic_not_d:"LAB-3112 d’den taşındı: değişti; bu hatların koordinatı haritada yoktur.",
-  kaynak:"Aachen Antlaşması metni (Digithèque MJP, 1668aix)" },
 
 { kimlik:"m-012785","toprak":true,  t:"1678-09-17", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-fr-ch-jura-1",
   b:"Nijmegen Barışı (Fransa–İspanya) — Franş-Konte Fransa'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Besançon",
@@ -197,13 +192,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Piyemonte'nin Fransa'ya ilhakı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","sardinya-piyemonte","isvicre"],
   d:"Piyemonte kesin olarak Fransa'ya katıldı. Piyemonte'nin İsviçre ile olan sınırı böylece Fransa'nın sınırı oldu.",
-  kaynak:"S. Cavicchioli, Italies 6 (2002)" },
+  kaynak:"S. Cavicchioli, Italies 6 (2002)", yer:"Torino, Aosta" },
 
 { kimlik:"m-014622","toprak":true,  odak_yer:["Amsterdam","Rotterdam","Lahey (Den Haag)","Utrecht","Groningen","Leeuwarden","Enschede"], ic_not_odak:"ODAK-3112: ilhak edilen kentler detayda sayılıyor", t:"1810-07-09", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"dg5-nl-de",
-  b:"Holland Krallığı'nın Fransa'ya ilhakı (Rambouillet Kararnamesi)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+  b:"Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","hollanda","almanya"],
-  d:"Rambouillet Kararnamesi'yle Holland Krallığı Fransa'ya katıldı. Hollanda'nın Alman devletleriyle olan sınırı böylece Fransa'nın sınırı oldu. Rambouillet Kararnamesi'yle Amsterdam, Rotterdam, Lahey, Utrecht, Haarlem, Dordrecht, Groningen, Leeuwarden ve Enschede (Holland Krallığı) Fransa'ya ilhak edildi.",
-  kaynak:"parlement.com 'Koninkrijk Holland (1806-1810)' (Montesquieu Instituut) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Parlement.com (Montesquieu Instituut), 'Koninkrijk Holland (1806-1810)', https://www.parlement.com/id/vh8lnhrp8wtc/koninkrijk_holland_1806_1810" },
+  d:"Kıta Ablukası’nı gevşek uygulayan Louis Bonaparte ağabeyiyle çatışınca 1 Temmuz 1810’da tahtı bıraktı ve ülkeden ayrıldı. Napolyon 9 Temmuz’da Rambouillet’de imzaladığı kararnameyle krallığı doğrudan imparatorluğa kattı; Hollanda’nın Alman sınırı Fransa’nın sınırı oldu.",
+  kaynak:"parlement.com 'Koninkrijk Holland (1806-1810)' (Montesquieu Instituut) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Parlement.com (Montesquieu Instituut), 'Koninkrijk Holland (1806-1810)', https://www.parlement.com/id/vh8lnhrp8wtc/koninkrijk_holland_1806_1810 · Parlement.com «Koninkrijk Holland 1806-1810»: 9 Temmuz 1810 Rambouillet Kararnamesi · ikincil · SINIR-BENELUX · Parlement.com, 'Bestuur in de Bataafs-Franse tijd': \"Op 9 juli 1810 werd Holland ingelijfd bij het Franse keizerrijk\" ve 'De eerste koning': \"Op 2 juli 1810 vertrok Lodewijk Napoleon voorgoed uit Holland\" · TDV `hollanda`: ilhak \"(1810)\" ve ilişkilerin \"tekrar kesil\"mesi", taraflar:["fransa-cumhuriyet", "hollanda", "batav-cumhuriyeti"], ic_not_ikiz:"FRANSA-0101, silinen ikiz: m-014623 1810-07-09 «Leiden, Delft ve Arnhem Napoléon'un imparatorluk yönetimine girdi» (data/kronoloji_sinir_benelux.js) || FRANSA-0101, silinen ikiz: m-014624 1810-07-09 «Holland Krallığı Fransız İmparatorluğu'na ilhak edildi» (data/kronoloji_cok_hollanda.js)", yer:"Amsterdam, Rotterdam, Lahey (Den Haag), Utrecht, Groningen, Leeuwarden, Enschede, Haarlem, Dordrecht, Leiden, Delft, Arnhem" },
 
 { kimlik:"m-014633","toprak":true,  odak_yer:["Sion (Sitten)"], ic_not_odak:"ODAK-3112: Valais'nin merkezi", t:"1810-11-12", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"dg5-sa-ch-3",
   b:"Valais'nin Simplon departmanı olarak Fransa'ya katılması", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"",
@@ -267,7 +262,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015693","toprak":true,  odak_yer:["Sebte (Ceuta)"], t:"1860-04-26", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-ceuta",
   b:"Wad-Ras Antlaşması — Ceuta'nın sınırı genişletildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; akademik bir rapora göre Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
+  d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
   kaynak:"Bermejo García vd., Ceuta y Melilla, frontera terrestre (Observatorio de Ceuta y Melilla, 2020)" },
 
 { kimlik:"m-015731","toprak":true,  odak_yer:["Torino","Nice"], t:"1861-03-07", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","fransa-cumhuriyet"], sinir_id:"dg4-sa-fr-1861",
@@ -279,8 +274,8 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015766","toprak":true,  odak_yer:["Melîle (Melilla)","Tanca"], t:"1862-06-21", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"dg3-es-ma-melilla-1894-oncesi",
   b:"Tanca demarkasyon akdi — Melilla sınırı işaretlendi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"1859 Tetuan Sözleşmesi ve 1861 Madrid Antlaşması'nın genişlettiği Melilla sınırı Tanca'da imzalanan demarkasyon akdiyle yerinde işaretlendi. Akdin günü kaynaklar arasında çelişkilidir: İspanya hükümeti 21 Haziran, basın 26 Haziran 1862 veriyor.",
-  kaynak:"İspanya hükümetinin Kongre'ye yazılı cevabı, 18 Kasım 2022" },
+  d:"1859 Tetuan Sözleşmesi ve 1861 Madrid Antlaşması'nın genişlettiği Melilla sınırı Tanca'da imzalanan demarkasyon akdiyle yerinde işaretlendi. İspanya hükümeti belgeleri akdi 21 Haziran, dönemin basını 26 Haziran 1862'ye tarihler.",
+  kaynak:"İspanya hükümetinin Kongre'ye yazılı cevabı, 18 Kasım 2022", ic_not_d:"LAB2-3112 d’den taşındı: Akdin günü kaynaklar arasında çelişkilidir: İspanya hükümeti 21 Haziran, basın 26 Haziran 1862 veriyo" },
 
 { kimlik:"m-015772","toprak":true,  odak_yer:["Paris"], t:"1862-12-08", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"d1923-fr-ch-dappes",
   b:"Dappes Antlaşması — Fransa ile İsviçre arasında toprak takası", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
@@ -297,8 +292,8 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015818","toprak":true,  odak_yer:["Danimarka","Viyana"], t:"1864-10-30", devlet:"danimarka", devletler:["danimarka","almanya"], sinir_id:"d1864-dk-de-kongea",
   b:"Viyana Antlaşması — Danimarka Schleswig, Holstein ve Lauenburg'u bıraktı, sınır Kongeå'ya çekildi", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","danimarka","almanya","habsburg"],
-  d:"İkinci Schleswig Savaşı'nı bitiren Viyana Antlaşması'yla Danimarka üç düklük üzerindeki bütün haklarını Prusya ile Avusturya'ya bıraktı. Danimarka–Alman sınırı Elbe'den kuzeye, Ribe'nin kuzeyindeki Kongeå nehrine taşındı. Bu hat 1920'deki halk oylamalarına kadar sürdü.",
-  kaynak:"IBS No. 81 Denmark–Germany (Viyana 30 Ekim 1864, BFSP c.54)" },
+  d:"İkinci Schleswig Savaşı'nı bitiren Viyana Antlaşması'yla Danimarka üç düklük üzerindeki bütün haklarını Prusya ile Avusturya'ya bıraktı. Danimarka–Alman sınırı Elbe'den kuzeye, Ribe'nin kuzeyindeki Kongeå nehrine taşındı. Bu hat 1920'deki halk oylamalarına kadar sürdü. Savaşta işgal edilen Flensburg, Niebüll, Tønder, Aabenraa, Haderslev ve Sønderborg, güneyde de Kiel, Lauenburg ve Ratzeburg böylece Danimarka tacından ayrıldı. Jutland'daki işgal ise sona erdi: Kolding, Ribe, Esbjerg, Varde, Nymindegab, Hvide Sande, Skjern, Tarm, Videbæk, Ulfborg, Holstebro, Viborg, Aarhus ve Aalborg Danimarka'da kaldı.",
+  kaynak:"IBS No. 81 Denmark–Germany (Viyana 30 Ekim 1864, BFSP c.54)", ic_not:"KUZEY-0101: işgalin bitiş günü olarak antlaşma günü alındı; birliklerin yerlerinden çekiliş günleri okunmadı" },
 
 { kimlik:"m-015915","toprak":true,  odak_yer:["Bayonne","İspanya"], t:"1868-07-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","ispanya"], sinir_id:"d1923-fr-es-dogu",
   b:"Bayonne Nihaî Akdi — Fransa–İspanya sınırının delimitasyonu tamamlandı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
@@ -322,8 +317,8 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-016473","toprak":true,  odak_yer:["Melîle (Melilla)"], t:"1894-03-05", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-melilla",
   b:"Merakeş Sözleşmesi — Melilla sınırı ve tarafsız bölge", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"İspanya ile Fas, Melilla çevresindeki sınır ve tarafsız bölge düzenini Merakeş'te imzalanan sözleşmeyle bağladı. Hattın dayanağı 1859 Tetuan Sözleşmesi, 1862 Tanca demarkasyon akdi ve 1891 yeniden işaretleme akdidir; İspanya hükümeti bugünkü sınırı bu belgelerin tamamına dayandırıyor. 1894 sözleşmesinin hattı değiştirip değiştirmediği ölçülmedi.",
-  kaynak:"İspanya hükümetinin Kongre'ye yazılı cevabı, 18 Kasım 2022 (congreso.es)" },
+  d:"İspanya ile Fas, Melilla çevresindeki sınır ve tarafsız bölge düzenini Merakeş'te imzalanan sözleşmeyle bağladı. Hattın dayanağı 1859 Tetuan Sözleşmesi, 1862 Tanca demarkasyon akdi ve 1891 yeniden işaretleme akdidir; İspanya hükümeti bugünkü sınırı bu belgelerin tamamına dayandırıyor.",
+  kaynak:"İspanya hükümetinin Kongre'ye yazılı cevabı, 18 Kasım 2022 (congreso.es)", ic_not_d:"LAB2-3112 d’den taşındı: 1894 sözleşmesinin hattı değiştirip değiştirmediği ölçülmedi." },
 
 { kimlik:"m-016596","toprak":true,  odak_yer:["Kopenhag"], t:"1900-02-12", devlet:"danimarka", devletler:["danimarka","almanya"], sinir_id:"d1864-dk-de-kongea",
   b:"Kopenhag Sınır Sözleşmesi — Kongeå hattında iki küçük düzeltme", tur:"antlasma", onem:1, dunya:1, kapsam:"dis", yer_id:"",
@@ -633,13 +628,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014243","toprak":true,  t:"1794-10-23", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"",
   b:"Fransız Cumhuriyeti ordusu Terneuzen ve Hulst'u işgal etti", tur:"isgal", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
   etiket:["konu-siyasi","fransa-cumhuriyet","hollanda"],
-  d:"Devrim savaşlarında Fransız birlikleri 23 Ekim 1794'te Terneuzen ve Hulst'a girdi. 1795 Lahey Antlaşması Staats-Vlaanderen'i Fransa'ya bıraktı; işgal 2 Şubat 1814'e kadar sürdü.",
-  kaynak:"Encyclopedie van Zeeland «Terneuzen» ve «Hulst»" },
+  d:"Devrim savaşlarında Fransız birlikleri 23 Ekim 1794'te Terneuzen ve Hulst'a girdi. 1795 Lahey Antlaşması Staats-Vlaanderen'i Fransa'ya bıraktı; Terneuzen'deki işgal 2 Şubat 1814'e kadar sürdü.",
+  kaynak:"Encyclopedie van Zeeland «Terneuzen» ve «Hulst»", ic_not_d:"LAB2-3112 düzeltme: önceki «»; dayanak: EvZ 2 Şubat 1814'ü yalnız Terneuzen için verir; EvZ «Hulst» maddesinde 1813/1814 geçmez. Staats-Vlaanderen'in hukukî dönüşü 29 Mart 1814 Anayasası md. 54 (EvZ «Zeeuws-Vlaanderen»); Hulst'taki fiilî tahliye günü bulunamadı. Tek kaynak (Encyclopedie van Zeeland)." },
 
 { kimlik:"m-014720","toprak":true,  t:"1814-02-02", devlet:"hollanda", devletler:["hollanda","fransa-cumhuriyet"], sinir_id:"",
-  b:"Terneuzen'de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
+  b:"Terneuzen’de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
   etiket:["konu-siyasi","hollanda","fransa-cumhuriyet"],
-  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst 30 Mayıs 1814 Paris Barışı ile Hollanda'ya döndü.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
+  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794’ten beri süren Fransız yönetimi 2 Şubat 1814’te bitti, Terneuzen yeniden kurulan Hollanda devletinin denetimine girdi. Bölgenin Hollanda’ya verilmesi 30 Mayıs 1814 Paris Antlaşması’yla kesinleşti.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
 
@@ -658,7 +653,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010846","toprak":true,  t:"1528-01-01", kesinlik:"yil", devlet:"ispanya", devletler:["ispanya","almanya"], sinir_id:"",
   b:"Utrecht piskoposu Overijssel'i (Twente, Enschede) V. Karl'a devretti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Enschede",
   etiket:["konu-siyasi","ispanya","almanya"],
-  d:"Utrecht Prens-Piskoposu Bavyeralı Heinrich, 1528'de Overijssel (Oversticht) üzerindeki dünyevî yetkisini V. Karl'a devretti; Twente ve Enschede Habsburg Hollandası'na katıldı. Devrin günü kaynaklarda çelişkili olduğundan yalnız yıl yazıldı.",
+  d:"Utrecht Prens-Piskoposu Bavyeralı Heinrich, 1528'de Overijssel (Oversticht) üzerindeki dünyevî yetkisini V. Karl'a devretti; Twente ve Enschede Habsburg Hollandası'na katıldı.",
   kaynak:"DBNL Van der Aa «Johan van Breda» (25 Şubat; başka kaynaklar 20 Ekim)" },
 
 { kimlik:"m-011897","toprak":true,  t:"1597-01-01", kesinlik:"yil", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
@@ -788,7 +783,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-013127","toprak":true,  t:"1707-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","ispanya"], sinir_id:"",
   b:"Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","avusturya","ispanya"],
-  d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu. Kaynak yılı veriyor.",
+  d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu.",
   kaynak:"Treccani «Stato dei Presidi»" },
 
 { kimlik:"m-013477","toprak":true,  t:"1736-01-01", kesinlik:"yil", devlet:"napoli", devletler:["napoli","habsburg"], sinir_id:"",

@@ -1,0 +1,678 @@
+{
+ "not": "DUZELT-KUZEY-0101: metni, günü değişen ya da yeni maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "maddeler": [
+  {
+   "kimlik": "m-009888",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1466-10-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Prusya Konfederasyonu'nun 1454'te Töton Şövalyeleri'nin yönetimine karşı ayaklanmasıyla başlayan On Üç Yıl Savaşı, 19 Ekim 1466'da imzalanan İkinci Toruń Barışı'yla bitti. Tarikat Gdańsk'ı içeren Pomerelya'yı, Elbląg ve Malbork'u, Kulm (Chełmno) ülkesini ve Warmia'yı Polonya'ya bıraktı; bu topraklar Kraliyet Prusyası adını aldı. 1454'ten beri fiilen kralın yanında olan Gdańsk, Toruń ve Elbląg böylece hukuken de Polonya'ya geçti. Polonya, 1308'de kaybettiği Baltık kapısını 158 yıl sonra geri almış oldu ve Vistül üzerinden tahıl ihracatının yolu açıldı. Doğu Prusya, güneydeki Mazurya ile birlikte (Bartoszyce, Kętrzyn, Szczytno, Giżycko, Ełk ve Gołdap kesimi) Polonya tacına bağlı olarak 1525'e kadar Tarikat'ta kaldı."
+  },
+  {
+   "kimlik": "m-015818",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1864-10-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İkinci Schleswig Savaşı'nı bitiren Viyana Antlaşması'yla Danimarka üç düklük üzerindeki bütün haklarını Prusya ile Avusturya'ya bıraktı. Danimarka–Alman sınırı Elbe'den kuzeye, Ribe'nin kuzeyindeki Kongeå nehrine taşındı. Bu hat 1920'deki halk oylamalarına kadar sürdü. Savaşta işgal edilen Flensburg, Niebüll, Tønder, Aabenraa, Haderslev ve Sønderborg, güneyde de Kiel, Lauenburg ve Ratzeburg böylece Danimarka tacından ayrıldı. Jutland'daki işgal ise sona erdi: Kolding, Ribe, Esbjerg, Varde, Nymindegab, Hvide Sande, Skjern, Tarm, Videbæk, Ulfborg, Holstebro, Viborg, Aarhus ve Aalborg Danimarka'da kaldı."
+  },
+  {
+   "kimlik": "m-018471",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-06-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD, Ingiltere, SSCB ve Fransa temsilcileri 5 Haziran 1945'te Berlin Bildirgesi ile Alman hukumetinin yerine gecerek Almanya'da en yuksek otoriteyi ustlendi; ulke dort isgal bolgesi ve Berlin'in dort sektore bolunmesi kararlastirildi. Bu bildirgeyle 31 Aralık 1937 sınırları içindeki bütün Almanya (Hamburg, Münih, Dresden gibi Batı ve Doğu Alman şehirleri dahil) Müttefik işgal yönetimine geçti. Kapsam içindeki yerler arasında batıda Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Landshut, Marburg, Minden, Straubing, Wiesbaden ve Xanten; doğuda Görlitz, Halberstadt, Salzwedel, Stendal, Wartburg, Weimar, Wismar ve Köslin (Koszalin) vardı. İngiliz bölgesi kuzeybatıyı kapladı; Oldenburg, Delmenhorst, Lauenburg ve Ratzeburg da bu bölgedeydi."
+  },
+  {
+   "kimlik": "m-018475",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-07-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Wroclaw 6 Mayıs 1945'te teslim olduktan sonra Mayıs ortasında Polonya idaresi kurulmaya başladı; Szczecin Sovyetlerce 5 Temmuz 1945'te kalıcı olarak Polonya idaresine verildi. Bu bölgeler 2 Ağustos 1945 Potsdam Antlaşması ile bir barış düzenlemesine kadar Polonya idaresine konuldu. Doğu Prusya'nın güneyi, yani Varmiya ve Mazurya (Olsztyn, Braniewo, Bartoszyce, Kętrzyn, Szczytno, Giżycko, Ełk, Gołdap) da Kızıl Ordu işgalinden Polonya idaresine geçti."
+  },
+  {
+   "kimlik": "m-018576",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Parlamenter Konsey, Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da Bonn'da ilan etti ve ABD, Britanya, Fransa işgal bölgeleri üzerinde Federal Almanya Cumhuriyeti doğdu; Occupation Statute ile yetkiler kademeli devredildi. Sovyet bölgesindeki Dresden, Leipzig, Magdeburg, Rostock gibi yerler (7 Ekim 1949'da DDR) bu devre dahil değildir. Temel Yasa'nın ilanıyla Hamburg, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Stuttgart ve öteki Batı işgal bölgesi şehirleri Federal Almanya Cumhuriyeti'ne geçti. Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Kaiserslautern, Landshut, Marburg, Minden, Speyer, Straubing, Wiesbaden ve Xanten de bunların arasındaydı. Kuzeybatıdaki İngiliz bölgesi (Oldenburg, Delmenhorst, Lauenburg ve Ratzeburg dahil) yeni devletin parçası oldu."
+  },
+  {
+   "kimlik": "m-023523",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Jónsbók hukuk kitabı Althing'de kabul edildi",
+   "d": "Norveç kralının gönderdiği yeni kanun kitabı büyük direnişten sonra onaylandı ve on yıl önceki Járnsíða'nın yerini aldı. İzlanda 1262-64'ten beri zaten Norveç tacına bağlıydı. Jónsbók yüzyıllar boyunca adanın temel hukuku oldu."
+  },
+  {
+   "kimlik": "m-024622",
+   "dosya": "data/devletler.js",
+   "t": "1460-03-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çocuksuz ölen VIII. Adolf'un yerine dukalıkların soyluları Ribe'de Danimarka kralını seçti. I. Christian karşılığında iki ülkenin ayrıcalıklarını ve birlikte kalmalarını güvenceye alan belgeyi verdi. Bu söz dört yüzyıl sonra Schleswig-Holstein davasının dayanağı oldu."
+  },
+  {
+   "kimlik": "m-025465",
+   "dosya": "data/devletler.js",
+   "t": "1602-04-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Danimarka Kralı IV. Christian İzlanda ticaretini Danimarkalı tüccarların tekeline verdi",
+   "d": "Ada, tekelin 1786'da kaldırılıp serbest ticaretin 1787'de başlamasına kadar yalnız izinli Danimarka tüccarlarıyla alışveriş yapabildi.",
+   "eski_t": "1602-04-20"
+  },
+  {
+   "kimlik": "m-026986",
+   "dosya": "data/devletler.js",
+   "t": "1814-05-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kiel Antlaşması'yla İsveç'e bırakılmayı reddeden Norveçliler Eidsvoll'da kurucu meclis topladı. Anayasa 17 Mayıs'ta tarihlenip imzalandı."
+  },
+  {
+   "kimlik": "m-026987",
+   "dosya": "data/devletler.js",
+   "t": "1814-05-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Danimarka tahtının varisi olan Norveç valisi Christian Frederik, anayasanın imzalandığı gün kurucu mecliste kral seçildi. Tahtta yalnız birkaç ay kaldı."
+  },
+  {
+   "kimlik": "m-026992",
+   "dosya": "data/devletler.js",
+   "t": "1814-07-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İsveç veliahdı Karl Johan Norveç'e saldırdı",
+   "d": "Kiel Antlaşması'nı tanımayıp kendi kralını seçen Norveç'e karşı İsveç ordusu 26 Temmuz'da harekete geçti. Fredriksten kalesi kuşatıldı, Kjølberg köprüsünde çarpışıldı. Savaş 14 Ağustos'taki Moss Sözleşmesi'yle bitti."
+  },
+  {
+   "kimlik": "m-026997",
+   "dosya": "data/devletler.js",
+   "t": "1814-08-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moss'ta imzalanan ateşkesle Norveç kralı Christian Frederik tahttan çekilmeyi kabul etti. İsveç de Eidsvoll anayasasını birliğe uygun değişikliklerle tanıdı. Sözleşme Kasım 1814'te kurulan şahsî birliğin yolunu açtı."
+  },
+  {
+   "kimlik": "m-027001",
+   "dosya": "data/devletler.js",
+   "t": "1814-11-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moss Sözleşmesi uyarınca Christiania'da toplanan Storting anayasayı birliğe göre değiştirdi ve İsveç Kralı XIII. Karl'ı Norveç kralı seçti. İki ülke 1905'e kadar tek kral altında, ayrı anayasalarla kaldı."
+  },
+  {
+   "kimlik": "m-027525",
+   "dosya": "data/devletler.js",
+   "t": "1848-03-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Danimarka'nın Schleswig'i krallığa bağlama planına karşı çıkan önderler yönetimi üstlendi. Hükûmet dukalıkların Almanya'yla birleşmesini istedi ve Prusya'dan yardım aldı."
+  },
+  {
+   "kimlik": "m-027526",
+   "dosya": "data/devletler.js",
+   "t": "1848-03-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ayaklananlar dukalıkların demokratik bir anayasa almasını ve Almanya'ya katılmasını istiyordu. Danimarka'nın Schleswig'i krallığa bağlama girişimiyle başlayan savaş, aralıklarla 1851'e kadar sürdü."
+  },
+  {
+   "kimlik": "m-027539",
+   "dosya": "data/devletler.js",
+   "t": "1848-08-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Avrupa devletlerinin baskısıyla Prusya savaşı durdurdu, ama dava çözülmedi. Çarpışmalar ertesi bahar yeniden başladı."
+  },
+  {
+   "kimlik": "m-027540",
+   "dosya": "data/devletler.js",
+   "t": "1848-08-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ateşkes Kiel'deki geçici hükûmetin yerine iki tarafın birlikte belirlediği bir yönetim getirdi. Çarpışmalar 1849 baharında yeniden başladı."
+  },
+  {
+   "kimlik": "m-027818",
+   "dosya": "data/devletler.js",
+   "t": "1864-10-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Barışın üçüncü maddesiyle IX. Christian üç dükalık üzerindeki bütün haklarından Prusya Kralı ve Avusturya İmparatoru lehine vazgeçti. Danimarka krallarının 1460'ta Ribe'de başlayan dükalık egemenliği sona erdi."
+  },
+  {
+   "kimlik": "m-027819",
+   "dosya": "data/devletler.js",
+   "t": "1864-10-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Dukalıkları iki güç birlikte devraldı. Ortak yönetim anlaşmazlık doğurdu; 1865'te Gastein Sözleşmesi'yle Schleswig Prusya'ya, Holstein Avusturya'ya bırakıldı. Bu bölüşme 1866 savaşına giden yolu açtı."
+  },
+  {
+   "kimlik": "m-038978",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1813-03-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere, isteksizce de olsa Norveç ile İsveç'in tek kral altında birleşmesine göz yummayı söz verdi; Rusya aynı güvenceyi 23 Nisan'da verdi. Bunun karşılığında Bernadotte'un İsveç ordusu Napolyon'a karşı Almanya'ya yöneldi. Danimarka ertesi yıl Kiel Antlaşması'yla Norveç'i bıraktı."
+  },
+  {
+   "kimlik": "m-039659",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1271-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Járnsíða kanunu İzlanda'ya getirildi",
+   "d": "1262-64'te Norveç kralının egemenliğini kabul eden İzlanda'ya, Kral Magnus'un hazırlattığı Járnsíða («Demir Yan») kanunu gönderildi. Althing 1271 ile 1273 arasında kanunu bölüm bölüm kabul etti; böylece bağımsızlık döneminin Grágás hukuku yürürlükten kalktı. Yerini 1281'de Jónsbók aldı."
+  },
+  {
+   "kimlik": "m-039667",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1380-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İzlanda Norveç'le birlikte Danimarka krallarının yönetimine girdi",
+   "d": "Danimarka Kralı Oluf, babası Haakon'un ölümüyle Norveç tahtına da geçti. Norveç'e bağlı olan İzlanda da böylece ortak kralın ülkesi oldu. Adanın statüsü o yıl değişmedi, Norveç tacına bağlı kalmayı sürdürdü; ağırlık zamanla Kopenhag'a kaydı."
+  },
+  {
+   "kimlik": "m-039692",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1602-04-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Danimarka İzlanda ticaretini tekeline aldı",
+   "d": "Adanın dış ticareti önce İngilizlerin, sonra Hansa tüccarlarının elindeydi; Kral IV. Christian onu Danimarkalı tüccarlara verdi. Yüksek tahıl, düşük balık fiyatları İzlanda'yı yoksullaştırdı. Tekel 1786'da kaldırıldı, karar 1787'de yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-039713",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1773-06-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Danimarka Oldenburg ve Delmenhorst'u bıraktı, karşılığında Holstein'daki Gottorp topraklarını aldı",
+   "d": "Reşit olan Rus veliahdı Pavel, Tsarskoye Selo'da annesi II. Katerina'nın 1767'de vardığı anlaşmayı onayladı: Gottorp hanedanının Schleswig ve Holstein üzerindeki haklarından vazgeçti. Danimarka da Oldenburg ile Delmenhorst'u bıraktı. Pavel iki kontluğu akrabası Lübeck piskoposu Friedrich August'a verdi, ülke 1774'te dükalık oldu."
+  },
+  {
+   "kimlik": "m-039714",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1786-08-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İzlanda ticaretindeki Danimarka tekeli kaldırıldı",
+   "d": "Danimarka yönetimi 18 Ağustos 1786'da tekeli kaldırdığını ilan etti. Kasımda altı kente ticaret ayrıcalığı verildi, 13 Haziran 1787 kararnamesiyle ticaret bütün Danimarka uyruklarına açıldı. Yabancı gemiler ancak 1850'lerde kabul edildi."
+  },
+  {
+   "kimlik": "m-039721",
+   "dosya": "data/kronoloji_bosluk1219_d.js",
+   "t": "1815-06-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Holstein Alman Konfederasyonu'na katıldı",
+   "d": "Danimarka kralı, Holstein dükü sıfatıyla Konfederasyon'un kurucu üyelerinden biri oldu. Schleswig dışarıda kaldı; kuşaklardır birlikte yönetilen iki dükalığın bu farkı, 1848 ve 1864 savaşlarına varan anlaşmazlığı besledi. Danimarka'nın 1816'da aldığı Lauenburg da sonradan Konfederasyon içinde sayıldı."
+  },
+  {
+   "kimlik": "m-039728",
+   "dosya": "data/kronoloji_bosluk1219_d.js",
+   "t": "1852-05-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Avusturya, Fransa, Büyük Britanya, Prusya, Rusya, İsveç-Norveç ve Danimarka, monarşinin Schleswig ve Holstein'la birlikte bölünmeden kalmasını Avrupa'nın çıkarına saydı. Çocuksuz VII. Frederik'in ardından tahtın bütün ülkelerle birlikte Glücksburglu Christian'a geçmesi kabul edildi."
+  },
+  {
+   "kimlik": "m-039729",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1854-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tekelin son kalıntısı da kalktı, İzlanda limanları Danimarka dışından gelen gemilere açıldı. Aynı yıllarda Jón Sigurðsson'un önderlik ettiği Althing daha geniş özerklik istiyordu."
+  },
+  {
+   "kimlik": "m-612001",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "d": "Viyana Kongresi'nin Nihai Senedi Frankfurt'u 1803'teki topraklarıyla serbest şehir ilan etti ve Alman Konfederasyonu'na üye yaptı. Kent ertesi yıldan 1866'ya kadar Konfederasyon Meclisi'ne ev sahipliği yaptı.",
+   "eski_t": "1815-07-09"
+  },
+  {
+   "kimlik": "m-959300",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1704-07-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Rus ordusu Tartu'yu (Dorpat) aldı",
+   "d": "Kuşatılan İsveç garnizonu teslim oldu. Kent 1721'deki Nystad Antlaşması'na kadar hukuken İsveç'in, fiilen Rusya'nın elinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959301",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1704-08-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Rus ordusu Narva'yı hücumla aldı",
+   "d": "I. Petro 1700'de önünde ağır yenilgiye uğradığı kaleyi bu kez hücumla ele geçirdi. Narva bundan sonra Rusya'nın Baltık kıyısındaki dayanaklarından biri oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959302",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1710-06-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Viborg Ruslara teslim oldu",
+   "d": "Karelya'nın kilit kalesi kuşatmanın ardından teslim oldu. Böylece St. Petersburg'un kuzeyi güvene alındı; kent 1721'de antlaşmayla Rusya'ya bırakıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959303",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1710-07-15",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Riga Rus ordusuna teslim oldu",
+   "d": "Kent ve Livonya şövalyeliği teslim belgelerini Mareşal Şeremetev'le imzaladı. Livonya'nın iç kesimi, bu arada Cēsis çevresi de Rus idaresine girdi. İsveç bölgeyi 1721'de Nystad Antlaşması'yla resmen bıraktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959304",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1710-08-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Pärnu'daki İsveç garnizonu teslim oldu",
+   "d": "Riga'nın düşmesinden beş hafta sonra Pernau (Pärnu) garnizonu da teslim belgesini imzaladı. Livonya'da İsveç elinde kale kalmadı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959305",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1710-10-10",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Reval (Tallinn) Ruslara teslim oldu",
+   "d": "Teslim şartları General Bauer'le Harku'da imzalandı. İsveç'in Baltık'ın doğu kıyısındaki egemenliği fiilen sona erdi; hukukî devir 1721'de Nystad Antlaşması'yla geldi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959306",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-03-02",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Rus birlikleri Helsinki'ye girdi",
+   "d": "Şubatta sınırı geçen Rus ordusunun öncüleri kente girdi, körfezdeki Sveaborg (Suomenlinna) kalesi kuşatıldı. 7 Mart'ta Hämeenlinna, 15 Mart'ta Kuopio, ayın ikinci yarısında Turku, 26 Mart'ta da Vaasa Rusların eline geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959307",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-11-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Olkijoki Sözleşmesi: İsveç ordusu Finlandiya'yı boşalttı",
+   "d": "Raahe yakınındaki Olkijoki'de imzalanan ateşkesle İsveç ordusu Kemi'nin gerisine çekilmeyi kabul etti. Pori, Tampere, Vaasa, Kokkola, Jyväskylä, Mikkeli, Kuopio, Iisalmi ve Nurmes dahil güneydeki bütün Finlandiya Rus elinde kaldı. Oulu 29 Kasım'a kadar boşaltıldı, Ruslar ertesi gün kente girdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959308",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-03-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Rus birlikleri Tornio'ya girdi",
+   "d": "Finlandiya'nın kuzeybatı ucundaki kent de işgal edildi ve savaş İsveç'in kendi topraklarına, Västerbotten'e geçti. Eylülde imzalanan Hamina Antlaşması sınırı Tornio ve Muonio nehirlerine çekti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959309",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1864-02-07",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Prusya ve Avusturya Schleswig'i işgal etti",
+   "d": "Danimarka ordusu 5-6 Şubat gecesi Danevirke hattını bırakıp kuzeye çekildi, artçılar Sankelmark'ta Avusturyalılarla çarpıştı. Mareşal Wrangel karargâhını Flensburg'da kurdu. Birlikler birkaç gün içinde Niebüll, Tønder, Aabenraa ve Haderslev çevresini de tuttu. Danimarka'nın Schleswig'de elinde Dybbøl siperleriyle Als adası kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959310",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1864-02-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Prusya birlikleri Kolding'i aldı, savaş Danimarka Krallığı'na sıçradı",
+   "d": "Birlikler Kongeå'yı geçip dukalıkların dışına, Jutland'a girdi. Bu adım Paris ve Londra'da tepki uyandırdı, Avusturya'nın onayı ancak haftalar süren görüşmelerle alındı. Vejle martta, Fredericia nisan sonunda işgal edildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959311",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1864-07-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Ateşkes: bütün Jutland Prusya ve Avusturya işgalinde",
+   "d": "Als adası düşünce Danimarka son birliklerini Jutland'dan çekti; son çarpışma 3 Temmuz'da Aalborg'un güneyindeki Lundby'de oldu. Silahlar 20 Temmuz'da sustuğunda yarımadanın tamamı işgal altındaydı: güneybatıda Ribe, Esbjerg ve Varde, batı kıyısında Nymindegab, Hvide Sande, Skjern, Tarm, Videbæk, Ulfborg ve Holstebro kesimi, doğuda Aarhus, kuzeyde Viborg ve Aalborg.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959312",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1667-06-29",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Oldenburg ve Delmenhorst Danimarka'ya geçti",
+   "d": "Kont Anton Günther yasal mirasçı bırakmadan ölünce kontluk, aynı hanedanın Danimarka tahtındaki koluna kaldı. Danimarka kralları burayı bir yüzyıl boyunca valilerle yönetti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959313",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1689-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lauenburg Braunschweig-Lüneburg düklerine geçti",
+   "d": "Sachsen-Lauenburg'daki Askan soyu tükendi. Miras için yarışanlar arasında Braunschweig-Lüneburg dükü üstün geldi, küçük dükalık sonra Hannover'in parçası oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959314",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1810-12-13",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransa Oldenburg ve Lauenburg'u ilhak etti",
+   "d": "Napolyon, Britanya'ya karşı ablukayı sıkılaştırmak için Kuzey Denizi kıyısını Elbe'ye kadar imparatorluğa kattı. Oldenburg dükü ülkesini yitirdi, Lauenburg Hannover'den koparıldı. İkisi de Napolyon'un yenilgisinden sonra eski sahiplerine döndü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959315",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1816-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lauenburg Danimarka kralına geçti",
+   "d": "Viyana Kongresi Elbe'nin sağ kıyısındaki dükalığı Hannover'den alıp Prusya'ya vermişti. Prusya da burayı Norveç'i yitiren Danimarka kralına bıraktı. Lauenburg kendi idaresini koruyarak Holstein'la birlikte yönetildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959316",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1337-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Töton Tarikatı Inowrocław'ı Polonya'ya geri verdi",
+   "d": "Tarikat 1332'de aldığı Kujawy'nin batı kesimini, Inowrocław ile Kruszwica'yı beş yıl sonra bıraktı. Brześć ve Włocławek'in bulunduğu doğu kesimi 1343'teki Kalisz Barışı'na kadar elinde tuttu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959317",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1348-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Olsztyn kuruldu",
+   "d": "Töton Tarikatı topraklarında kurulan Allenstein, Ermland (Varmiya) piskoposluk toprağının güneyindeki başlıca kent oldu. 1466'da Varmiya'yla birlikte Polonya'ya bağlandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959318",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lauenburg ve Oldenburg'da Fransız idaresi sona erdi",
+   "d": "Napolyon'un Almanya'daki düzeni çökünce Lauenburg yeniden Hannover'e bağlandı. Oldenburg dükü ülkesine döndü; dönüş 1815'te Viyana Kongresi'nde grandük unvanıyla tanındı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959319",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1606-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Arvidsjaur'da kilise ve pazar yeri kuruldu",
+   "d": "IX. Karl, Sami göç alanını kiliseler ve yıllık pazarlar yoluyla devlete bağlamaya girişti. Arvidsjaur'daki kilise ve pazar yeri bu düzenin ilk duraklarındandı; çevresinde bugün de ayakta duran Lappstaden gelişti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959320",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1607-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lycksele'de ilk kilise yapıldı",
+   "d": "Ume nehri boyundaki kilise ve pazar yeri, Güney Laponya'da İsveç idaresinin yerleştiği merkez oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959321",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1640-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Arjeplog ayrı kilise bölgesi oldu",
+   "d": "Pite Laponyası'nda dört papazlık kuruldu: Arjeplog, Arvidsjaur ile gümüş ocaklarının bulunduğu Nasafjäll ve Silbojokk. İsveç idaresi böylece dağ kuşağına ulaştı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959322",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1648-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Åsele cemaati kuruldu",
+   "d": "Ångerman Laponyası Lycksele'den ayrılıp kendi kilisesine kavuştu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959323",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1674-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Sorsele cemaati kuruldu",
+   "d": "Vindel nehrinin yukarı kesimindeki Jillesnåle'de kurulan cemaat, Lycksele'nin kuzeybatısındaki dağ köylerini kilise düzenine bağladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959324",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1839-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Vilhelmina kilise kenti çizildi",
+   "d": "Uzak köylerden ayine ve pazara gelenlerin konaklaması için kilise çevresinde düzenli bir kilise kenti planlandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959325",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1667-06-25",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransa Tournai'yi aldı",
+   "d": "XIV. Louis, karısının miras hakkını öne sürerek İspanyol Hollandası'na girdi. Kral 21 Haziran'da kent önüne geldi, kent dört gün sonra teslim oldu ve 1668'deki Aachen Barışı'yla Fransa'da kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959326",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1919-01-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Polonyalı ayaklanmacılar Inowrocław'ı aldı",
+   "d": "2 Ocak'taki ilk girişim silah yokluğundan sonuçsuz kalmıştı. 5 Ocak'ta 900 kadar ayaklanmacı ile Radziejów'dan gelen Polonya askerleri istasyonları ve kışlaları kuşattı, sokak çarpışmalarının ardından Alman garnizonu teslim oldu. Versay Antlaşması kenti Polonya'ya bıraktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959327",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-05-12",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsveç birlikleri Kuopio'yu geri aldı",
+   "d": "Yüzbaşı Malm, ayaklanan köylülerin de desteğiyle kente girdi, 300 esirle büyük bir erzak deposu ele geçirdi. Sandels'in tugayı ay sonuna kadar Savo'nun büyük bölümünü geri aldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959328",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-07-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lapua Savaşı: Rus ordusu Pohjanmaa'dan geri çekildi",
+   "d": "İsveç ordusunun yaz ilerleyişinde Rus ana gücü Lapua'da yenilip güneye sürüldü. Vaasa kıyısı iki ay kadar yeniden İsveç elinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959329",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-09-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Oravais Savaşı: İsveç ordusu Finlandiya'yı yitirdi",
+   "d": "Vaasa'nın kuzeyindeki Oravais'te yenilen İsveç ordusu kıyı boyunca kuzeye çekildi, kent yeniden Rusların eline geçti. Doğuda da Sandels 30 Eylül'de Toivola geçidini bıraktı; Kuopio ve Savo Rus denetiminde kaldı.",
+   "yeni": true
+  }
+ ]
+}

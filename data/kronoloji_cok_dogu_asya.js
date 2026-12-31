@@ -42,12 +42,12 @@ window.KRONOLOJI_COK_DOGU_ASYA = [
   gun:"6 Ocak 1382", ic_not_gun:"6 Ocak 1382 = Basalawarmi'nin intiharı (web özetlerinde (çoğunlukla Vikipedi); Dreyer/Yang'dan doğrudan doğrulanmadı). Dali'nin düştüğü ay kaynaklarda Ocak/Nisan diye ayrışıyor — ölçülemedi.",
   ic_not_d:"Haritadaki 13 Yunnan yerleşiminin 1382-01-15…04-14 arası kırılmasını (Chuxiong · Lin'an · Mengzi · Lijiang · Tengchong · Baoshan …) TEK madde kapatır; her şehrin kendi günü ölçülemedi." },
 
-{ kimlik:"m-012607","toprak":true,  t:"1659-01-01", b:"Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti", tur:"fetih", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-012607","toprak":true,  t:"1659-01-25", b:"Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti", tur:"fetih", onem:4, dunya:2, kapsam:"ic",
   etiket:["fetih","konu-askeri","konu-siyasi","yunnan"], yer_id:"Kunming", taraflar:["qing-hanedani","guney-ming"],
   d:"Qing, Güney Ming direnişinin sığındığı Yunnan'a 1658-59 kışında üç koldan girdi; Ming'den dönme general Wu Sangui bölgeyi ele geçirip sonradan buranın vasal prensi oldu. Yongli İmparatoru sınırı aşıp Birmanya'ya kaçtı; Wu 1661'de peşinden gidip onu getirtti (idamı 1662'de ayrı maddededir). Böylece Çin'in içinde Ming adına tutunan son toprak parçası Qing'e geçti.",
-  kaynak:"Lynn A. Struve, The Southern Ming, 1644–1662 (Yale UP, 1984) · Frederic Wakeman Jr., The Great Enterprise (California UP, 1985). Sayfa verilmedi (açılmadı).",
-  gun:"1659", ic_not_gun:"1659 (gün bulunamadı; ay bile doğrulanamadı — sefer 1658 sonu–1659 başı)",
-  ic_not_d:"Haritadaki Chuxiong · Jingdong · Kaihua · Lijiang · Lin'an · Mengzi (1659-01-07) ve Shunning · Tengchong · Baoshan (1659-04-22) kırılmalarını kapatır; iki ayrı günün ikisi de bu tek olaydan türer. 1646-48 arası Güney Ming'den Qing'e geçen Ganzhou · Hengyang · Chenzhou · Ji'an günleri kaynaksız kaldı — ölçülemedi." },
+  kaynak:"Lynn A. Struve, The Southern Ming, 1644–1662 (Yale UP, 1984) · Frederic Wakeman Jr., The Great Enterprise (California UP, 1985). · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943), s. 193-194: «On January 25 Yunnanfu also fell to the Manchus»",
+  gun:"25 Ocak 1659", ic_not_gun:"1659 (gün bulunamadı; ay bile doğrulanamadı — sefer 1658 sonu–1659 başı) · LAB2-3112: önceki gün etiketi «1659»",
+  ic_not_d:"Haritadaki Chuxiong · Jingdong · Kaihua · Lijiang · Lin'an · Mengzi (1659-01-07) ve Shunning · Tengchong · Baoshan (1659-04-22) kırılmalarını kapatır; iki ayrı günün ikisi de bu tek olaydan türer. 1646-48 arası Güney Ming'den Qing'e geçen Ganzhou · Hengyang · Chenzhou · Ji'an günleri kaynaksız kaldı — ölçülemedi.", ic_not_t:"LAB2-3112: t 1659-01-01 → 1659-01-25; dayanak: Tek kaynak: Hummel I (1943) «Chu Yu-lang» s. 193-194 — Ch'ü-ching 25 Aralık 1658, Yunnanfu 25 Ocak 1659, Tali 7 Mart 1659 Qing eline geçti; Yongli ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Struve 1984 ve Wakeman 1985 sayfaları açılmadı.", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: Lynn A. Struve, The Southern Ming, 1644–1662 (Yale UP, 1984) · Frederic Wakeman Jr., The Great Enterprise (California UP, 1985). Sayfa verilmedi (açılmadı). · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943), s. 193-194: «On January 25 Yunnanfu also fell to the Manchus»" },
 
 
 
@@ -81,7 +81,7 @@ window.KRONOLOJI_COK_DOGU_ASYA = [
 
 { kimlik:"m-016241","toprak":true,  t:"1882-01-01", b:"Sarawak, Baram nehri havzasını Brunei'den aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["toprak-kazanc","toprak-kayip","konu-siyasi","borneo","sarawak"], yer_id:"Baram (bölge)", taraflar:["sarawak-brooke","brunei-sultanligi"],
-  d:"Rajah Charles Brooke, Baram vadisinin tamamını Brunei Sultanı'ndan yıllık bir ödeme karşılığı elde etti. Brunei bu kayıp ve 1890'daki Limbang ilhakıyla kıyı Borneo'daki gelir kaynaklarının çoğunu yitirdi; ardından İngiltere 1888'de sultanlığı himayesine aldı. Baram'ın alınması, Sarawak'ın Brunei'yi iki parçaya bölen hattı tamamlama yolundaki ikinci büyük adımıdır.",
+  d:"Rajah Charles Brooke, Baram vadisinin tamamını Brunei Sultanı'ndan yıllık bir ödeme karşılığı elde etti. Brunei bu kayıp ve 1890'daki Limbang ilhakıyla kıyı Borneo'daki gelir kaynaklarının çoğunu yitirdi; İngiltere ise sultanlığı 1888'de himayesine almıştı. Baram'ın alınması, Sarawak'ın Brunei'yi iki parçaya bölen hattı tamamlama yolundaki ikinci büyük adımıdır.",
   kaynak:"Steven Runciman, The White Rajahs (Cambridge UP, 1960) · Nicholas Tarling, Britain, the Brookes and Brunei (Oxford UP, Kuala Lumpur, 1971). Sayfa verilmedi (açılmadı).",
   gun:"1882", ic_not_gun:"1882 (yıl; kaynak «1882» der, gün bulunamadı). Atlasın haritadaki 1882-06-13 günü bir DAYANAK değildir — çelişkide atlas düzelir.",
   ic_not_d:"Haritadaki Baram (bölge) · Niah kıyısı (bölge) 1882-06-13 kırılmasını kapatır; günün doğruluğu ölçülemedi (yıl eşleşiyor). «1888 himaye» ayrıntısı hafızadan; sınanmamıştır." },

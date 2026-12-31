@@ -82,7 +82,7 @@ window.KRONOLOJI_BALKAN = [
 
 { "ic_not": "TDV `karadag` Balšić hanedanı hakkında ayrıntı vermez; hanedanın kuruluşu Fine (1994)'e dayanır.", taraflar: ["zeta", "sirbistan-nemanjic"], kimlik:"m-008528","toprak":true,  t:"1356-01-01", b:"Balšić ailesi Sırp Krallığı'nın dağılmasında bağımsızlaştı", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"], yer_id:"", kapsam_genis:true,
-  d:"Sırp Krallığı'nın 1355'te Stefan Duşan'ın ölümüyle çözülmeye başlamasından yararlanan Balšić ailesi, Zeta bölgesinde bağımsız bir hâkimiyet kurdu.",
+  d:"Sırp Krallığı'nın 1355'te Stefan Duşan'ın ölümüyle çözülmeye başlamasından yararlanan Balšić ailesi, Zeta bölgesinde bağımsız bir hâkimiyet kurdu. Zeta 1077'de krallık olmuş, 1189'da Sırp hâkimiyetine girmişti.",
   kaynak:"TDV `karadag`: '1189 yılında Sırbistan hâkimiyetini sağlamlaştırdı... Sırbistan XIII. yüzyılın ikinci yarısında çözülmeye başladığında Zeta büyük oranda bağımsızlığını elde etti.' Balšić hanedanının kuruluş tarihi: J.V.A. Fine, The Late Medieval Balkans, University of Michigan Press, 1994.", odak_yer:["Cetinje"], ic_not_ikiz:"IKIZ-3112: devletler.js 1356-01-01 «Balšić ailesi Sırp Krallığı'nın çözülüşünde Zeta'da bağımsızlaştı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: balsici, https://www.enciklopedija.hr/clanak/balsici (19.12.2026 okundu). Kaynağın verdiği: 1360 (Balšić kardeşler Zeta'nın efendileri olarak 1360'ta anılıyor; 1356 doğrulanmadı) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { taraflar: ["zeta", "osmanli"], kimlik:"m-008835","toprak":false,  t:"1385-01-01", b:"Osmanlı ile ilk çarpışma", tur:"savas",

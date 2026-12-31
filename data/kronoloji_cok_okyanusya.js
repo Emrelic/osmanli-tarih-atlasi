@@ -47,7 +47,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Bu ve öteki Okyanusya yerleşim kuruluşları için başlıktaki ANA BULGU'ya bak. Kuruluşun hukukî/arazi ayrıntıları (satın alma vb.) bu maddeye BİLEREK alınmadı, kaynaktan sınanmadı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ (madde metni): Te Ara özetine göre yeni kasabanın inşası 15 Eylül 1840'ta başladı; başkentlik Mart 1841'den itibaren Auckland'dadır. 18 Eylül 1840 kuruluş töreni yalnız Vikipedi türevi sonuçta geçti; Te Ara'dan doğrulanmadı. Te Ara sayfaları 403/açılmadı. [k2: Te Ara 'capital city' (https://teara.govt.nz/en/capital-city; arama özeti)] ÖNERİ (uygulanmadı, karar KASA/Emre): b'deki 'başkenti olarak kurdu' ifadesi 18 Eyl 1840 günüyle uyumsuz: 'Auckland'ı kurdu' olarak daralt ya da başkentlik (Mart 1841) ayrı madde yap; gün için 15 Eyl inşa / 18 Eyl tören ayrımını beyan et." },
 
 { kimlik:"m-015789","toprak":true,  odak_yer:["Auckland"], t:"1863-07-12", b:"Yeni Zelanda ordusu Mangatawhiri'yi geçip Waikato'yu işgal etti", tur:"savas", onem:4, dunya:1, kapsam:"ic",
-  etiket:["savas","isgal","toprak-kazanc","konu-askeri","konu-siyasi","yeni-zelanda"], yer_id:"", taraflar:["yeni-zelanda"],
+  etiket:["savas","isgal","toprak-kazanc","konu-askeri","konu-siyasi","yeni-zelanda"], yer_id:"", taraflar:["yeni-zelanda","maori-kingitanga"],
   d:"Vali George Grey'in emriyle Korgeneral Cameron komutasındaki İngiliz ve koloni birlikleri Temmuz 1863'te Mangatawhiri Deresi'ni geçerek Maori Kīngitanga (Kral Hareketi) toprağı olan Waikato havzasını işgal etti. Sonraki aylarda savaş kuzeyden Waikato boyunca ilerledi, Aralık 1863'te çıkan Yeni Zelanda Yerleşim Yasası ile isyan eden kabilelerin toprakları müsadereye açıldı. Bu savaş, Kuzey Ada'nın iç kesimlerinin Yeni Zelanda hükümetinin denetimine girmesinin başlangıcıdır.",
   kaynak:"James Belich, The New Zealand Wars and the Victorian Interpretation of Racial Conflict (Auckland UP, 1986) · Te Ara, «Waikato War». Sayfa verilmedi (açılmadı).",
   ic_not_ham_gun:"12 Temmuz 1863 (Belich/Te Ara'da bilinen işgal başlangıcı; sayfa doğrulanmadı — hafızadan yazıldı, web'de ayrıca sınanmadı)", gun:"12 Temmuz 1863 (gün kesin değil)",
@@ -89,24 +89,12 @@ window.KRONOLOJI_COK_OKYANUSYA = [
 
 { kimlik:"m-012040","toprak":false,  t:"1606-01-01", b:"Hollandalı Willem Janszoon (Duyfken) Cape York kıyısına çıktı — Avustralya'nın belgelenmiş ilk Avrupa teması", tur:"olay", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kesif","hollanda-dogu-hint"], yer_id:"", odak_yer:["Cape York Yarımadası"], taraflar:["hollanda-dogu-hint"],
-  d:"VOC gemisi Duyfken'in kaptanı Willem Janszoon 1606'da (kaynağa göre muhtemelen Mart ayında) Carpentaria Körfezi'nin doğu kıyısında Pennefather Nehri yakınına çıkarak Avustralya anakarasının Avrupalılarca belgelenen ilk kıyı teması ve haritalamasını yaptı. Hollandalılar kıtayı sahiplenmedi; kıyı 'Nieuw Holland' adıyla haritalara girdi.",
+  d:"VOC gemisi Duyfken'in kaptanı Willem Janszoon 1606'da (muhtemelen Mart ayında) Carpentaria Körfezi'nin doğu kıyısında Pennefather Nehri yakınına çıkarak Avustralya anakarasının Avrupalılarca belgelenen ilk kıyı teması ve haritalamasını yaptı. Hollandalılar kıtayı sahiplenmedi; kıyı 'Nieuw Holland' adıyla haritalara girdi.",
   kaynak:"Project Gutenberg Australia, «Australian Discovery» (gutenberg.net.au/aust-discovery.html) — sayfa açıldı: Janszoon'un Duyfken ile Cape York batı kıyısındaki ilk belgelenmiş inişi «Mart 1606»; Serle'nin Dictionary of Australian Biography maddesine atıfla Pennefather Nehri, «muhtemelen Mart 1606».",
   gun:"1606 yılı — açılan kaynak kesin gün vermez (Mart 1606, «muhtemelen»); YYYY-01-01 yıl işaretidir, ay/gün iddiası değildir",
   ic_not_d:"Doğrulama 28 Ekim 2026: yıl doğrulandı, GÜN DOĞRULANAMADI. Bazı ikincil özetlerde 26 Şubat 1606 geçer; açılan akademik kaynakta gün yok, o yüzden yıl işareti korundu (CLAUDE.md §4 tarih uydurma yasağı). Britannica/NLA sayfaları açılmadı, kaynak alanından çıkarıldı." },
 
-{ kimlik:"m-012428","toprak":false,  t:"1642-11-24", b:"Abel Tasman Tazmanya kıyısını gördü (Van Diemen's Land)", tur:"olay", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","hollanda-dogu-hint"], yer_id:"", odak_yer:["Tazmanya (Aborijin Tazmanyalılar)"], taraflar:["hollanda-dogu-hint"],
-  d:"VOC için Batavya'dan yola çıkan Abel Tasman 24 Kasım 1642'de adanın batı kıyısını gördü, Genel Vali Anthony van Diemen'in adını verdi ve Aralık başında karaya çıkıp Hollanda adına bayrak diktiğini bildirdi. Ada, 1856'ya dek 'Van Diemen's Land' diye anıldı.",
-  kaynak:"Abel Janszoon Tasman's Journal of his Discovery of Van Diemen's Land and New Zealand in 1642 (ed. J. E. Heeres, Amsterdam 1898), Project Gutenberg Australia gutenberg.net.au/ebooks06/0600571h.html (seyir defteri sayfası başlığı «24 Nov. 1642 — First sighting of Van Diemen's Land») · The Voyage of Captain Abel Jansen Tasman in the year 1642, gutenberg.net.au/ebooks06/0600611h.html — «The 24th ... about four o'clock, we saw land». Her iki sayfa AÇILIP okundu.",
-  gun:"24 Kasım 1642 (Tasman'ın seyir defteri; VOC/Hollanda günlüğü — takvim türü kaynakta ayrıca belirtilmiyor)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün seyir defteriyle doğrulandı (öğleden sonra ~16:00'da kara görüldü). Takvim: defter Hollanda Gregoryen takvimiyle tutulmuş kabul edildi (genel bilgi; sayfada açık ifade yok). Eski kaynak alanındaki Britannica/ADB sayfaları açılmadığı için çıkarıldı." },
 
-{ kimlik:"m-012431","toprak":false,  t:"1642-12-13", b:"Tasman Yeni Zelanda'nın Güney Adası kıyısını gördü", tur:"olay", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","yeni-zelanda"], yer_id:"", odak_yer:["Nelson (Yeni Zelanda)"], taraflar:["hollanda-dogu-hint"],
-  d:"Tasman 13 Aralık 1642'de Güney Ada'nın batı kıyısını gördü; Golden Bay'de (Murderers' Bay) Maori ile ilk temas ölümlü bir çatışmayla sonuçlandı ve karaya çıkılmadı. Avrupalılar adaya bir daha 1769'da, Cook ile geldi.",
-  kaynak:"Tasman'ın seyir defteri: «State_land ontdekt den 13 December 1642» (The Voyage of Captain Abel Jansen Tasman in the year 1642, gutenberg.net.au/ebooks06/0600611h.html) ve Heeres 1898 baskısı haritası «Staete landt ... A.D. 1642, the 13th of December» (gutenberg.net.au/ebooks06/0600571h.html). Her iki sayfa AÇILIP okundu.",
-  gun:"13 Aralık 1642 (Tasman'ın seyir defteri ve haritası)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün birincil belgeyle (seyir defteri/harita yazısı) doğrulandı. Te Ara/Britannica sayfaları açılamadı (403), kaynak alanından çıkarıldı." },
 
 { kimlik:"m-013818","toprak":false,  t:"1769-10-09", b:"James Cook Poverty Bay'e (Gisborne) çıktı — Yeni Zelanda'da Avrupalıların ilk karaya çıkışı Cook ile", tur:"olay", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kesif","ingiltere","yeni-zelanda"], yer_id:"Gisborne", taraflar:["ingiltere"],
@@ -129,12 +117,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"22 Ağustos 1770 (Cook'un seyir defteri; gemi günlüğü tarihi)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün seyir defteriyle doğrulandı. Not: defterin Wharton metninde ad «New Wales»; Amirallik nüshası «New South Wales» der (Wharton dipnotu). Adanın adı Cook'un haritasında Possession Island." },
 
-{ kimlik:"m-013946","toprak":false,  t:"1778-01-18", b:"James Cook Hawaii adalarını gördü — Avrupa ile ilk temas (Oʻahu, ardından Kauaʻi)", tur:"olay", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","hawaii-seflikleri"], yer_id:"Honolulu", taraflar:["hawaii-seflikleri"],
-  d:"HMS Resolution ve Discovery 18 Ocak 1778'de Oʻahu'yu gördü, 20 Ocak'ta Kauaʻi'de Waimea'ya çıktı; Cook adalara Sandwich Adaları adını verdi. Hawaii, bu temasa dek Avrupa dünyasınca bilinmiyordu.",
-  kaynak:"US National Park Service, «Cook Landing Site, HI» (nps.gov/places/cook-landing-site.htm) — sayfa AÇILDI: «On January 18, 1778 ... an unknown mountainous island» (Oʻahu); Kauaʻi görülüp 20 Ocak 1778'de Waimea Nehri ağzında karaya çıkıldı.",
-  gun:"18 Ocak 1778 (NPS; Oʻahu'nun görülmesi) — Kauaʻi/Waimea çıkarması 20 Ocak 1778",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün NPS sayfasıyla doğrulandı. Hawaii State Archives/Britannica açılmadı, çıkarıldı. «Sandwich Adaları» adının verilişi bu sayfada okunmadı (maddenin yardımcı cümlesi, sınanmadı)." },
 
 { kimlik:"m-013961","toprak":false,  t:"1779-02-14", b:"Cook Kealakekua Körfezi'nde Hawaiilerle çatışmada öldürüldü", tur:"olum", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","olum","hawaii-seflikleri"], yer_id:"", odak_yer:["Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)"], taraflar:["hawaii-seflikleri"],
@@ -186,7 +168,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Doğrulama 28 Ekim 2026: 6 Haziran 1859 Letters Patent günü olarak doğrulandı (MoAD bunu «proclaimed» diye anar, QSA ayrıntı verir: yerel ilan 10 Aralık 1859). Madde, kurumsal Queensland Günü'nü esas alır." },
 
 { kimlik:"m-016055","toprak":true,  t:"1874-10-10", b:"Fiji, Cakobau'nun imzaladığı Devir Senedi ile Britanya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Levuka", taraflar:["ingiltere","fiji-kolonisi"],
+  etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Levuka", taraflar:["ingiltere","fiji-kolonisi","fiji-cakobau"],
   d:"Fiji'nin yarı bağımsız Cakobau Krallığı, 10 Ekim 1874'te Nasova'da (Levuka) Devir Senedi'ni imzalayarak adaları Kraliçe Victoria'ya devretti; koloninin ilk yıllarında Levuka merkezdi, Suva 1882'de başkent oldu.",
   kaynak:"ANU Press, «Paramountcy, Parity, Privilege» (press-files.anu.edu.au/downloads/press/p22441/mobile/ch02.html) — sayfa AÇILDI: Cakobau önderliğindeki şefler Fiji'yi Devir Senedi ile 10 Ekim 1874'te Birleşik Krallık'a devretti.",
   gun:"10 Ekim 1874 (Devir Senedi günü — ANU Press)",
@@ -276,7 +258,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
 
 
 { kimlik:"m-015309","toprak":true,  t:"1840-02-06", b:"Waitangi Antlaşması: Birleşik Kabileler Konfederasyonu dönemi sona erdi, Kuzey Maori İngiliz egemenliğini tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","antlasma","toprak-kayip","yeni-zelanda"], yer_id:"Waitangi (Bay of Islands)", taraflar:["yeni-zelanda-birlesik-kabileler","yeni-zelanda","ingiltere"],
+  etiket:["konu-siyasi","antlasma","toprak-kayip","yeni-zelanda"], yer_id:"Waitangi (Bay of Islands)", taraflar:["yeni-zelanda-birlesik-kabileler","yeni-zelanda","ingiltere","maori-iwi"],
   d:"1835'te Waitangi'de bağımsızlık bildirisini imzalayan Kuzey Maori rangatira, 6 Şubat 1840'ta Waitangi Antlaşması ile İngiliz Tacı'nın egemenliğini tanıdı; 1835 konfederasyonu bu tarihte yerini Yeni Zelanda kolonisine bıraktı.",
   kaynak:"Atlasın mevcut kronoloji_ingiltere maddesi (6 Şubat 1840 Waitangi Antlaşması); DigitalNZ 32375930 (He Whakaputanga 28 Ekim 1835, Waitangi) — sayfa AÇILDI. Archives New Zealand antlaşma zaman çizelgesi sayfası boş döndü (açılamadı).",
   ic_not_ham_gun:"6 Şubat 1840 (mevcut atlas maddesi; Archives NZ sayfası açılamadı)", gun:"6 Şubat 1840",
@@ -291,7 +273,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
 
 { kimlik:"m-016585","toprak":true,  t:"1899-11-17", b:"İspanya Kuzey Mariana Adaları'nın idaresini Almanya'ya fiilen devretti (Saipan)", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","toprak-kazanc","almanya"], yer_id:"Garapan (Saipan)", taraflar:["ispanya","almanya"],
-  d:"İspanya, 12 Şubat 1899 tarihli İspanyol-Alman Antlaşması'yla Karolin, Marshall'ın bir kısmı ve Kuzey Marianalar'ı Almanya'ya satmıştı; Saipan'da idare 17 Kasım 1899'da resmen Almanlara devredildi. Aynı süreçte Tinian ve Rota da Alman idaresine geçti.",
+  d:"İspanya, 12 Şubat 1899 tarihli İspanyol-Alman Antlaşması'yla Karolin ve Kuzey Marianalar'ı Almanya'ya satmıştı; Saipan'da idare 17 Kasım 1899'da resmen Almanlara devredildi. Aynı süreçte Tinian ve Rota da Alman idaresine geçti.",
   kaynak:"D.H.R. Spennemann (Charles Sturt University), «Introduction», CNMI Bibliography (marshall.csu.edu.au/CNMI/CNMIBIB/Introduction.html): «On 17 November 1899 at four in the afternoon, the Spanish government formally handed the reigns of administration» (Saipan kaydındaki alıntı; sayfa yeniden açılmadı).",
   gun:"17 Kasım 1899 (Spennemann)",
   ic_not_d:"Doğrulama 29 Ekim 2026: gün Garapan kaydındaki alıntıdan devralındı. Antlaşma imza günü 12 Şubat 1899 kronoloji_sinir_nokta3'te ayrı maddedir (satış kararı); bu madde fiilî devri anlatır. «Tinian ve Rota da geçti» cümlesi kaynakta ayrıca okunmadı (aynı idarenin kapsamı)." },

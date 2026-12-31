@@ -194,9 +194,9 @@ window.KRONOLOJI_TIMURLU = [
   d:"Otuz yedi yıl süren saltanatı boyunca Herat'ı bir kültür başkentine dönüştüren Hüseyin Baykara öldü; oğulları arasındaki taht kavgası, kuzeyden yaklaşan Özbek tehdidine karşı ortak bir savunma kurulmasını imkânsız kıldı. Bir yıl içinde hanedan tamamen çökecekti.",
   kaynak:"TDV `timurlular`: Hüseyin Baykara'nın ölümünün ardından oğullarının Şeybânî Han'ın istilasına direnemediği anlatılıyor — gün DOĞRULANMADI, dayanak: standart akademik kronoloji" },
 
-{ kimlik:"m-010457","toprak":true,  t:"1507-05-24", b:"Şeybânî Han, Herat'ı aldı — Timurlu Devleti sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Herat",
+{ kimlik:"m-010457","toprak":true,  t:"1507-05-20", b:"Şeybânî Han, Herat'ı aldı — Timurlu Devleti sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Herat",
   etiket:["askeri","toprak-kayip","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Özbek hükümdarı Şeybânî Han, Hüseyin Baykara'nın birbiriyle çekişen oğullarının direnişini kırıp Herat'ı ele geçirdi; Timurlu hanedanının Mâverâünnehir-Horasan kolu böylece resmen sona erdi. Hanedanın soyu yalnız Bâbür'ün Hindistan'da kurduğu Bâbürlü İmparatorluğu'nda devam edecekti— bir devlet Orta Asya'da ölüp Hindistan'da yeniden doğdu.", ic_not_d:"(1526, `kronoloji_hindistan.js:177`, dunya:4)",
-  kaynak:"TDV `timurlular`: Özbekler Mayıs 1507'de Herat'ı ele geçirdi, Timurlu hâkimiyeti sona erdi — Dikkat: gün TDV'de yok, ay standart akademik kronolojiyle teyitli" }
+  kaynak:"TDV İslâm Ansiklopedisi, «Timurlular» md.: Mayıs 1507 · Encyclopaedia Iranica, «Khorasan x. History in the Safavid and Afsharid Periods»: 8 Muharrem 913 / 20 Mayıs 1507", ic_not_t:"LAB2-3112: t 1507-05-24 → 1507-05-20; dayanak: Iranica cümlesi: «Herat fell to the Uzbeks on 8 Moḥarram 913/20 May 1507» (cümle arama dizininde görüldü; sayfanın kendisi 403). Uyum: Bâbur-nâme (Beveridge s. 328 dn. 2) Herat'ta ilk hutbe Muharrem 913, 27 Mayıs 1507; TDV «Timurlular» Mayıs 1507. 24 Mayıs hiçbir kaynakta yoktu", ic_not_kaynak:"LAB2-3112: önceki kaynak alanı: TDV `timurlular`: Özbekler Mayıs 1507'de Herat'ı ele geçirdi, Timurlu hâkimiyeti sona erdi — Dikkat: gün TDV'de yok, ay standart akademik kronolojiyle teyitli" }
 
 ];
