@@ -1803,3 +1803,25 @@ Eksklav yakınında silinen, 1 km² ve üstü parçalar:
 | 1900 | fransa-cumhuriyet | portekiz-gine (kirinti) | 1 | 12.563, -15.85 | Sedhiou |
 | 1930 | fransa-cumhuriyet | portekiz-gine (kirinti) | 1 | 12.563, -15.85 | Sedhiou |
 | 2000 | kenya | tanzanya (kirinti) | 1 | -4.646, 38.149 | Tanga |
+
+## EK: KBK, Çukotka istisnasıyla (31.12.2026)
+
+Sınama ağacı: veri `30cbfb126`; yalnız orada `KBK_ISTISNA_ADA`ya (-177.3, 66.8) eklendi. KBK=0 ile KBK=1 aynı veriyle karşılaştırıldı (öteki bayraklar: MERKEZ=1, BIT=1, KIRINTI=0, YAY=8). Araç: `denetim/ARAC-KBK-FARK-3112.py <çıktı klasörü>`.
+
+| Kesit | Eklenen parça | km² |
+|---|---|---|
+| 1800 | 0 | 0 |
+| 1850 | 0 | 0 |
+| 1914 | 57 | 2.596.539 |
+| 1950 | 59 | 2.758.797 |
+| 2000 | 50 | 888.113 |
+
+1800 ve 1850 KBK için gerçek bir sınama değildir: kural 1884-01-01 öncesinde çalışmaz.
+
+- **Çukotka: geçti.** KBK bölgeye hiçbir şey eklemiyor; KBK=0 hâli aynen kalıyor (kıyıdaki eski ABD şeritleri de; onlar KBK kusuru değil).
+- **Alaska: geçti.** 1914, 1950 ve 2000'de yalnız ABD alanı ekleniyor.
+- **Grönland, Svalbard:** eklenen parça yok. **Kanada Arktik adaları:** alıcı hep Kanada.
+- KBK dışındaki dolgu cinslerinde fark 0. Eklenen her parçanın bugünkü ülkesi (Natural Earth) çıkarıldı; en büyük 20 parçada yanlış alıcı görülmedi. Bu bir makullük bakışıdır, parçalar kaynakla sınanmadı.
+- **Şili: KALDI.** 1950 ve 2000 kesitlerinde (-72.6, -42.3) çevresinde 536 km² (bugünkü Şili) Arjantin'e veriliyor. Kuzeyindeki 1.073 ve güneyindeki 665 km² KBK=0'da da Arjantin boyalı; KBK bu eski hatayı büyütüyor. 1914'te aynı yer Şili'de.
+
+**Hüküm: geçmedi** (ölçüt: başka hiçbir yerde yanlış alıcı çıkmaması). `MOTOR_DOLGU_KBK=0` kalır, istisna girdiye alınmadı, ikinci deneme yapılmadı. `MOTOR_KIRINTI=0` kararı da sürüyor.

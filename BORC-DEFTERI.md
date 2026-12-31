@@ -4278,3 +4278,10 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-DUZELT-VIKI-3112-5: Koşu 1228'e yetişmeyen dilim uçları (1228'den sonraki ilk tam koşuda görünür): Novgorod, Porkhov, Staraya Russa, Eski Ladoga (26.07.1611 / 09.03.1617) · Ypres ve Huy 06.09.1944 · Mons 03.09.1944 · Hasselt 09.09.1944 · Winschoten 15.04.1945 · Delfzijl 01.05.1945 · Gent 11.11.1918 · Anvers 19.11.1918.
 - [ ] B-DUZELT-VIKI-3112-6: ZAYIF KAYNAK, tek dayanak akademik değil (akademik ikinci kaynak 31.12.2026'da arandı, bulunamadı): Winschoten 15.04.1945 · Enschede 01.04.1945 · Hasselt 21.09.1366 · Brüksel 17.05.1940 · Gent 11.11.1918 (Ç-VIKI-3112-7) · Anvers 19.11.1918. Tarvisio 1813 yalnız bölge düzeyinde. Kapananlar: Kolomna 1301 (Özcan 2020), St. Vith 18.05.1940 (Brüll), Görz 06.10.1813 (Czoernig). Okunamayan: Heidelberg dergi sunucusu (robot engeli), chemins de mémoire (yanıt yok), UvA tezi (şifreli PDF), Lille dosyası (indirilemedi).
 - [ ] B-DUZELT-VIKI-3112-7: Çevirisi yenilenecek maddeler: m-012112, m-012158, m-014680, m-977001; yeni m-977004 (Görz 06.10.1813). Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür: Görz 06.10.1813.
+
+### KBK ve KIRINTI kapalı koşuya giriyor (31.12.2026, Mac Opus yürütücüsü)
+
+- [ ] **KBK-3112-1** `MOTOR_DOLGU_KBK=0`: 1914, 1950 ve 2000 kesitlerinde KBK'nin dolduracağı 0,9-2,8 milyon km² (çoğu Sibirya, sonra Kanada) boş kalır. Çukotka istisnası çalıştı, ama Şili kıyısında 536 km² (-72.6, -42.3; 1950 ve 2000) Arjantin'e gitti. Sonraki iş: KBK-3112-2 düzelince istisna satırıyla yeniden sına. Ayrıntı `denetim/BAYRAK-DUNYA-3112.md` EK.
+- [ ] **KBK-3112-2** Şili kıyısı (-73..-72 / -42.7..-41.7) KBK'den bağımsız olarak 1950 ve 2000'de Arjantin boyalı (yaklaşık 1.738 km²). Sebep ölçülmedi, yerleşim kaynağı aranmadı.
+- [ ] **KBK-3112-3** Doğu Çukotka'nın çoğu boş, kıyısında dar ABD şeritleri var (KBK=0'da da). Çukotka kıyısı için yerleşim kaynağı aranmadı.
+- [ ] **KIRINTI-3112** `MOTOR_KIRINTI=0`: #465 ve #470 türü sınır kırıntıları bu koşuda kalır.
