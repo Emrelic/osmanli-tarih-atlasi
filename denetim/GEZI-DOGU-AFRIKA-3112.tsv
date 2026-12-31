@@ -3,3 +3,5 @@ S-2	yao	1899-01-01#1	kamera	Madde İngiliz Nyasaland idaresine girişi anlatıyo
 S-3	vollayta-kralligi	1891-01-01#1	kuşku	Madde Badawacho Hadiya'sının Menelik'e 1894'e dek direndiğini söylüyor, harita Hadiya ülkesini (Hosaena) 1890-1891'de Habeşistan gösteriyor (veride Hosaena ve Arba Minç 1281'den beri habesistan).
 S-6	uganda-protektorasi	1894-06-18#1	kamera	Uganda himayesinin ilanında kamera İngiltere'ye (53.93K, 2.49B; Manchester-York) gidiyor; Uganda hiç görünmüyor.
 S-6	uganda-protektorasi	1900-03-10#1	kuşku	Aynı himayenin parçası Bunyoro (Hoima, Masindi) "Britanya" adıyla ayrı turuncu boyalı, Buganda ise "Uganda Himayesi"; veride Hoima 1896-06-30'dan ingiliz-uganda-himayesi, iki boya/etiket tutarsız görünüyor.
+S-8	toro	1876-01-01#1	kesin	Madde "Toro, Bunyoro'ya yeniden katıldı (ilhak)" diyor; harita Toro'yu ayrı krallık olarak göstermeyi sürdürüyor (veri: Fort Portal 1830-01-01..1896-06-30 kesintisiz d:toro).
+S-8	toro	1900-06-26#1	kuşku	Himaye maddesi 1900'de, oysa Toro 1896-06-30'dan beri İngiliz boyalı (veri: Fort Portal ingiliz-uganda-himayesi f 1896-06-30); ayrıca Toro "Britanya", Buganda "Uganda Himayesi" etiketli (HAM kare).
