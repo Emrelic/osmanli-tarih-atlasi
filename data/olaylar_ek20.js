@@ -366,7 +366,7 @@ window.OLAYLAR_EK20 = [
   gun:"7 Mayıs 1804 (Jülyen 25 Nisan)",
   d:"İmereti Kralı II. Solomon, Elaznauri Antlaşması ile ülkesinin Rus himayesine girmesini kabul etti. Krallık 1810'daki ilhaka kadar adıyla sürdü.",
   ic_not_takvim:"Jülyen 25 Nisan 1804 sayıldı = Gregoryen 7 Mayıs 1804 (makaleler takvimi belirtmiyor; Rus eski takvimi kabulü, BEYANLI)",
-  kaynak:"H. Ertürk, «1806-1812 Osmanlı-Rus Savaşı Sırasında İmereti Krallığı'nın Siyasi Durumu», Dünya İnsan Bilimleri Dergisi 2025/2, s.270 (Tsurtsumia 2018: 75 atfıyla), https://dergipark.org.tr/tr/download/article-file/4890805 · N. Gümüş, «Son Gürcü Kralı II. Solomon'un Ruslara Karşı Mücadelesi ve Osmanlı Devleti ile İlişkileri», SÜİFD 22 (2006), s.106, https://dergipark.org.tr/tr/download/article-file/184344" },
+  kaynak:"H. Ertürk, «1806-1812 Osmanlı-Rus Savaşı Sırasında İmereti Krallığı'nın Siyasi Durumu», Dünya İnsan Bilimleri Dergisi 2025/2, s.270 (Tsurtsumia 2018: 75 atfıyla), https://dergipark.org.tr/tr/download/article-file/4890805 · N. Gümüş, «Son Gürcü Kralı II. Solomon'un Ruslara Karşı Mücadelesi ve Osmanlı Devleti ile İlişkileri», SÜİFD 22 (2006), s.106, https://dergipark.org.tr/tr/download/article-file/184344", ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-026781 1804-05-07 «Elaznauri Antlaşması ile Rus himayesine girdi» (devletler.js)" },
 
 // #624: 1337 Maraş/Elbistan/Göksun -> dulkadir kırılmasının maddesi (yalnız yıl)
 { kimlik:"m-624001","toprak":true,  bolge:3, t:"1337-01-01", gun:"1337", kesinlik:"yil", taraflar:["dulkadir","memluk"],

@@ -764,11 +764,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"1849'da idam edilmiş bir Kuruc önderinin torunu ve gıyaben idama mahkûm edilmiş bir sürgün olan Andrássy, Ausgleich müzakerelerinin sonuçlanmasından hemen önce ilk anayasal Macar hükümetinin başına geçti; atanması, uzlaşmanın artık fiilen kesinleştiğinin işaretiydi.",
   kaynak:"akademik: Kontler (2002), s. 239-240" },
 
-{ kimlik:"m-015875","toprak":true,  t:"1867-05-29", devlet:"macaristan-habsburg", b:"Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
-  etiket:["bolunme","reform","kanun","konu-siyasi","konu-islahat","konu-hukuk"],
-  
-  d:"Deák'ın formülü üzerine kurulan uzlaşma, Macaristan'ı ortak hükümdar, ortak dışişleri-savunma-maliye altında ama kendi meclisi, hükümeti ve iç idaresiyle Avusturya'nın tam eşit ortağı yaptı; on sekiz yıllık mutlakiyetçi ilhaktan sonra Macaristan tarihinin en köklü dönüşümlerinden biri gerçekleşti.",
-  kaynak:"akademik: Kontler (2002), s. 240-241", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:2 (BİREBİR aynı)", yer_id:"Viyana" },
 
 { kimlik:"m-015878","toprak":false,  t:"1867-06-08", devlet:"macaristan-habsburg", b:"I. Ferenc József'in Budin'de Macar kralı olarak taç giymesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
@@ -876,10 +871,10 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Savaş yorgunluğu ve cephe çöküşü içinde Budapeşte sokaklarına dökülen kalabalık, askerlerin şapkalarına aster çiçeği takmasıyla simgelenen barışçıl bir devrimle liberal-pasifist Károlyi Mihály'yi iktidara getirdi; bu, Avusturya-Macaristan'ın dağılma sürecinde Macaristan'ın kendi ayrı yolunu çizmeye başladığı andı.",
   kaynak:"akademik: Kontler (2002), s. 271-272" },
 
-{ kimlik:"m-017395","toprak":true,  t:"1918-11-16", devletler:["macaristan-habsburg","macaristan-naiplik"], b:"Macaristan Halk Cumhuriyeti'nin ilanı — 637 yıllık krallık geleneğinin fiilen kesintiye uğraması", tur:"son", onem:5, dunya:4, kapsam:"ic",
+{ kimlik:"m-017395","toprak":true,  t:"1918-11-16", devletler:["macaristan-habsburg","macaristan-naiplik"], b:"Macaristan Halk Cumhuriyeti'nin ilanı — bin yıllık krallık geleneğinin fiilen kesintiye uğraması", tur:"son", onem:5, dunya:4, kapsam:"ic",
   etiket:["son","kurulus","konu-siyasi"],
   yer_id:"Peşte",
   d:"Károlyi hükümeti, Avusturya-Macaristan'ın resmen dağılmasının ardından bağımsız Macaristan Halk Cumhuriyeti'ni ilan etti; bin yıllık Macar krallık geleneği (kısa aralıklarla, 1920'de kralsız bir 'krallığa' dönüşerek) fiilen sona erdi.", ic_not_d:"Bu dosyanın kapsadığı 1281-1918 arası anlatı burada kapanır — devamı `macaristan-naiplik` (bkz. `data/devletler.js`) ve olası bir sonraki kronoloji turudur.",
-  kaynak:"akademik: Kontler (2002), s. 272-273 — dünya değeri Habsburg dosyasının 1918-11-11 (imparatorluğun tam sonu, dunya:5) maddesinden BİLEREK farklı: bu, Macaristan'ın KENDİ cumhuriyet ilanı, beş gün sonra ve ayrı bir olay" },
+  kaynak:"akademik: Kontler (2002), s. 272-273 — dünya değeri Habsburg dosyasının 1918-11-11 (imparatorluğun tam sonu, dunya:5) maddesinden BİLEREK farklı: bu, Macaristan'ın KENDİ cumhuriyet ilanı, beş gün sonra ve ayrı bir olay", taraflar:["macaristan-habsburg","macaristan-naiplik"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-029040 1918-11-16 «I. Dünya Savaşı sonrası cumhuriyet ilan edildi» (devletler.js) · gün DHM LeMO 1918 ile de teyitli", ic_not_b:"GEZI-HABSBURG-KALAN2-3112: 637 = 1918-1281, atlasın başlangıç yılından türemişti" },
 
 ];

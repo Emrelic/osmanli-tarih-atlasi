@@ -1,0 +1,259 @@
+{
+ "not": "Türkçe metni değişen maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-029002",
+   "dosya": "data/devletler.js",
+   "t": "1918-09-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Osmanlı-Azerbaycan İslâm Ordusu Bakü’yü ele geçirdi"
+  },
+  {
+   "kimlik": "m-029066",
+   "dosya": "data/devletler.js",
+   "t": "1918-12-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İngiliz askerî temsilcisi Kars Hükûmeti’ni tanıyacaklarını bildirdi; idarenin kapsamı genişledi."
+  },
+  {
+   "kimlik": "m-026374",
+   "dosya": "data/devletler.js",
+   "t": "1771-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Abhaz isyancılar Sohum Kalesi’ni ele geçirdi; Osmanlılar kaleyi geri aldı, yaklaşık üç yıl sonra terk etti."
+  },
+  {
+   "kimlik": "m-026511",
+   "dosya": "data/devletler.js",
+   "t": "1789-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bakü'yü ve komşu hanlıkları etkisi altında tutan Quba Hanı Fethali Han Bakü'de öldü; bölgedeki Quba üstünlüğü çözüldü."
+  },
+  {
+   "kimlik": "m-017321",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1918-06-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Feth Ali Han başkanlığındaki ilk Azerbaycan hükümeti 4 Haziran 1918'de Batum'da Osmanlı Devleti ile bir antlaşma yaptı. Aynı gün Gürcistan ve Ermenistan ile de antlaşma imzalandı."
+  },
+  {
+   "kimlik": "m-010976",
+   "dosya": "data/kronoloji_cok_gurcistan.js",
+   "t": "1536-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İmereti Kralı III. Bagrat Safevî ittifakıyla Samçhe atabekliğini çiğnedi",
+   "d": "Açıkbaş (İmereti) Kralı III. Bagrat, Şah Tahmasb ile ittifak yapıp Çıldır yöresini de kapsayan Samçhe atabeklik topraklarını zaptetti ve atabeği öldürdü. Atabeğin oğlu II. Keyhusrev Osmanlı'dan yardım istedi; aynı yıl Erzurum Beylerbeyi Oltu ve Penek kalelerini alarak bölgeye ilk kez yerleşti. Gürcü beylikleri arasındaki bu kavga, Osmanlı-Safevî rekabetini doğrudan Güney Gürcistan'a taşıdı."
+  },
+  {
+   "kimlik": "m-014240",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1794-06-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fleurus Muharebesi — Avusturya Alçak Ülkeleri Fransız işgaline girdi"
+  },
+  {
+   "kimlik": "m-039209",
+   "dosya": "data/kronoloji_habsburg_b.js",
+   "t": "1918-10-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İmparator Karl 16 Ekim 1918’de bir ulusal manifesto yayımladı."
+  },
+  {
+   "kimlik": "m-017395",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1918-11-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Macaristan Halk Cumhuriyeti'nin ilanı — bin yıllık krallık geleneğinin fiilen kesintiye uğraması"
+  },
+  {
+   "kimlik": "m-039417",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1858-07-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Temmuz 1858 başı (gün kaynakta yok)"
+  },
+  {
+   "kimlik": "m-017512",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1920-07-16",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Saint-Germain Antlaşması yürürlüğe girdi — Güney Tirol ve Tarvis’in İtalya’ya geçişi kesinleşti",
+   "d": "10 Eylül 1919'da imzalanan Saint-Germain Antlaşması'nın 27(2). maddesi Avusturya–İtalya sınırını Reschen, Brenner ve Karn Alpleri boyunca çizdi; Güney Tirol ile Tarvis İtalya'ya geçti. Büyükelçiler Konferansı 22 Temmuz 1920'de demarkasyon talimatını verdi, işaretleme 1924'te bitti. Metnin 'yerinde belirlenecek' dediği üç alt kesim (Reschen, Drava geçişi, Thörl) 1923'te henüz kesinleşmemişti. Antlaşma 16 Temmuz 1920’de yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-030255",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1955-07-27",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "b": "Avusturya Devlet Antlaşması yürürlüğe girdi; dört güç işgali hukuken sona erdi",
+   "gun": "27 Temmuz 1955"
+  },
+  {
+   "kimlik": "m-013711",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1759-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Derbend, 1759 sonbaharında Kuba Hanı Feth Ali Han'ın idaresi altına girdi; Nâdir Şah'ın ölümünden (1747) sonra kurulan müstakil Derbend Hanlığı sona erdi ve şehir 1796'ya kadar Kuba hanlarının hâkimiyetinde kaldı."
+  },
+  {
+   "kimlik": "m-014434",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1803-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Megrelya (Dadyan prensliği) Rus himayesine girdi — Osmanlı tâbiliği sona erdi"
+  },
+  {
+   "kimlik": "m-013589",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1744-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Nâdir Şah II. Teymuraz’ı Kartli, oğlu II. Erekle’yi (Irakli) Kaheti kralı tanıdı",
+   "d": "Nâdir Şah, 1735-1744 isyanlarının sonunda II. Teymuraz’ı Kartli, oğlu II. Erekle’yi Kaheti kralı olarak tanıdı. Baba ile oğul Nâdir’e bağlı kaldı; Nâdir’in 1747’de öldürülmesiyle bu bağ çözüldü, iki krallık 1762’de birleşti."
+  },
+  {
+   "kimlik": "m-026187",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1743-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Hacı Çelebi Nâdir Şah’a karşı Şeki Hanlığı’nı kurdu",
+   "d": "Hacı Çelebi, Nâdir Şah’ın Şeki’deki adamı Melik Necef’i 1743’te ortadan kaldırıp yönetimi aldı. Nâdir 1744-1745 seferinde Şeki’yi alamadı; Hacı Çelebi 1746’da onun hâkimiyetini tanıdı ve han atandı. 1747’de Nâdir’in öldürülmesiyle hanlık tamamen bağımsız oldu.",
+   "gun": "1743 (kaynak yıl verir)"
+  },
+  {
+   "kimlik": "m-026156",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1736-03-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Talış Hanlığı kuruldu: Nâdir Şah Seyyid Abbas’ı Talış hanı ilan etti",
+   "d": "Erdebilli Seyyid Abbas, İran’daki karışıklıklar sırasında Talış’ta güç kazandı ve Nâdir Şah’ın hâkimiyetini tanıdı. Nâdir de onu fermanla Talış hanı ilan etti. Hanlığın merkezi önce Astara, sonra Lenkeran oldu; oğlu Cemal 1747’de başa geçince hanlık bağımsız davrandı.",
+   "gun": "1736 (kaynak yıl verir)"
+  },
+  {
+   "kimlik": "m-029041",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1918-11-17",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "17 Kasım 1918"
+  },
+  {
+   "kimlik": "m-029073",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1919-08-01",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "b": "İngiliz birlikleri Bakü’den ve Azerbaycan’dan çekildi",
+   "gun": "Ağustos 1919 (gün kaynakta yok)"
+  },
+  {
+   "kimlik": "m-017687",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1922-03-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Gürcistan, Ermenistan ve Azerbaycan Sovyet cumhuriyetleri Zakafkasya Federasyonu’nu kurdu",
+   "d": "Gürcistan, Ermenistan ve Azerbaycan SSC'leri 12 Mart 1922'de Zakafkasya Federasyonu anlaşmasını imzaladı; federasyon 30 Aralık 1922'de SSCB'nin kurucu üyesi Zakafkasya SFSC olarak yeniden düzenlendi. Gürcistan toprakları bu çatı altında yönetildi. Haritada Güney Kafkasya bu dönemde tek Sovyet rengindedir."
+  },
+  {
+   "kimlik": "m-017373",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1918-11-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mondros sonrası Kars ve çevresini Ermeni ve Gürcü saldırılarına karşı korumak için Karslılar 5 Kasım 1918'de Kars İslâm Şûrası'nı kurdu; Şûra 17-18 Ocak 1919'da Cenûb-ı Garbî Kafkas Hükûmet-i Muvakkate-i Milliyesi adını aldı. Mondros’tan sonra Ahıska ve Ahılkelek sancakları da merkezi Kars olan bu yönetime katıldı."
+  },
+  {
+   "kimlik": "m-018476",
+   "dosya": "data/olaylar_avmac_c_1029.js",
+   "t": "1945-07-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İşgal bölgeleri (Besatzungszonen) ve Viyana şehrinin idaresine ilişkin anlaşma 9 Temmuz 1945 tarihlidir; ABD, Britanya ve Fransa güçleri sektörlerine 1 Eylül 1945'te geldi, Müttefik Konseyi 11 Eylül'de toplandı. Dört güç denetimi 1955'e dek sürdü. Haritada eyaletlerdeki işgal bölgeleri taranır; dört gücün birlikte yönettiği Viyana taranmaz."
+  },
+  {
+   "kimlik": "m-017497",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1919-09-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Savaştan sonra Avusturya müttefiklerle Saint-Germain Barış Antlaşması'nı imzaladı. Antlaşmaya göre Avusturya Macaristan, Çekoslovakya ve Yugoslavya'nın bağımsızlığını tanıyor; Milletler Cemiyeti'nin muvafakati olmadan Almanya ile birleşmemeyi, mecburi askerliği kaldırmayı ve orduyu 30.000 kişiyle sınırlandırmayı kabul ediyordu. Çekoslovakya'nın milletlerarası hukuktaki yerini kazandığı belge de budur. Kasım 1918’den beri İtalyan işgalinde olan Trento, Trieste, Güney Tirol, Görz ve Tarvis bu antlaşmayla İtalya’ya bırakıldı. Bu antlaşmayla Lvov, Yazlofça, Karviná ile Dalmaçya kıyısı ve adaları (Krk, Cres, Lošinj, Rab, Pag, Hvar, Korçula, Vis, Zadar, Şibenik, Knin) Avusturya'dan Başlıca Müttefik Devletler'in tasarrufuna; Ungvár ve Munkács (Karpat Rutenyası) Çekoslovakya'ya geçti."
+  },
+  {
+   "kimlik": "m-345018",
+   "dosya": "data/olaylar_postit_589.js",
+   "t": "1919-04-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mondros’tan sonra Ahıska ve Ahılkelek sancakları merkezi Kars’ta olan yerli geçici hükûmete katılmıştı. İngilizler Nisan 1919’da Kars’ı işgal edip bu hükûmeti dağıtınca Ahıska Gürcistan tarafından işgal edildi."
+  }
+ ],
+ "kunye": [
+  {
+   "kunye": "cenub-i-garbi-kafkas",
+   "ad": "Kars İslâm Şûrası"
+  },
+  {
+   "kunye": "avusturya-cumhuriyet",
+   "ad": "Alman-Avusturya Cumhuriyeti"
+  },
+  {
+   "kunye": "avusturya-cumhuriyet",
+   "ad": "Avusturya Federal Devleti"
+  },
+  {
+   "kunye": "svaneti",
+   "yazi": "Rusya’ya tâbi"
+  }
+ ]
+}

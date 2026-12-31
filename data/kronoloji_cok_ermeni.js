@@ -64,13 +64,6 @@ window.KRONOLOJI_COK_ERMENI = [
   d:"1724'ten beri Osmanlı elindeki Revan'ı Safevî Şahı II. Tahmasb Mart 1731'de kuşattı ama alamadı. 1732'de imzalanan kısa ömürlü antlaşma Revan'ın Osmanlı toprağı içinde kaldığını tescil etti; şehir ancak 1735'te Nâdir'e geçecekti.",
   kaynak:"TDV revan (Şah Tahmasb 1731 Martında Revan'ı kuşattıysa da alamadı. 1732'de imzalanan, ancak kısa süren anlaşma ile Revan'ın Osmanlı toprağı içinde kaldığı tescil edildi)" },
 
-{ kimlik:"m-013608","toprak":true,  t:"1747-01-01", devlet:"revan-hanligi", devletler:["revan-hanligi"],
-  b:"Revan Hanlığı müstakil hâle geldi", tur:"kurulus", onem:4, dunya:1, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi"],
-  yer_id:"Revan", gun:"1747 (TDV revan gün vermez)",
-  d:"Nâdir Şah'ın atadığı Revan hanı Pîr Mahmud Han 1747'de öldürülünce Mîr Mehdî müstakil bir Revan Hanlığı kurdu. Hanlık 1828'e kadar yaşayacak; bu süre içinde Karabağ hanı, Gürcü krallığı ve Kaçar hanedanı arasında sıkışacaktı.",
-  ic_not_d:"Revan Hanlığı künyesi bugün YOK; M-5416 (3) gereği önerilen id `revan-hanligi` yazıldı (denetim/KRONO-KAFKAS-0929-KUNYE.md). Harita Revan'ı 1747-06-20'den itibaren zend boyuyor, zend künyesi ise 1751-01-01'de başlıyor (denetle.py künye aşımı listesinde −3,5 yıl) — DUZELTME dosyasında.",
-  kaynak:"TDV revan ('Pîr Mahmud Han, Revan hanı tayin edilmişti; 1747'de öldürülünce Mîr Mehdî müstakil bir Revan Hanlığı oluşturdu')" },
 
 // === 19. YÜZYIL ===========================================================
 { kimlik:"m-014564","toprak":false,  t:"1808-01-01", devlet:"revan-hanligi", devletler:["revan-hanligi","kacar","rusya"],
@@ -95,7 +88,7 @@ window.KRONOLOJI_COK_ERMENI = [
   yer_id:"Revan", gun:"2 Nisan 1828 (TDV revan: 'çarın 2 Nisan 1828 tarihli emri') — takvim belirtilmemiş",
   d:"Türkmençay'dan hemen sonra çarın emriyle Revan ve Nahçıvan hanlıkları kaldırıldı, Ordubad da eklenerek 'Ermeni vilayeti' adıyla yeni bir idari birim oluşturuldu. Bu vilayete hem Osmanlı'dan hem İran'dan önemli sayıda Ermeni göç etti; bölgenin nüfus dengesi bu göçle kalıcı olarak değişmeye başladı. Vilayet 1840'a kadar bu adla anıldı.",
   ic_not_d:"Göç konusunda TDV'nin dayandığı çalışma: Kemal Beydilli, '1828-1829 Osmanlı-Rus Savaşında Doğu Anadolu'dan Rusya'ya Göçürülen Ermeniler' [TDV: belgeler], TTK Belgeler XIII/17 (1988). Rus sayımına göre 1829-1832'de Revan şehrinde 7331 Müslüman, 3937 Ermeni (TDV revan).",
-  kaynak:"TDV revan ('çarın 2 Nisan 1828 tarihli emriyle Nahcıvan ve Revan hanlıkları ilga edildi, Ordubâd bu iki hanlığın topraklarına eklenerek Ermeni vilâyeti oluşturuldu. Bölge 1840 yılına kadar bu adla anıldı')" },
+  kaynak:"TDV revan ('çarın 2 Nisan 1828 tarihli emriyle Nahcıvan ve Revan hanlıkları ilga edildi, Ordubâd bu iki hanlığın topraklarına eklenerek Ermeni vilâyeti oluşturuldu. Bölge 1840 yılına kadar bu adla anıldı')", taraflar:["rusya","revan-hanligi"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-027218 1828-04-02 «Çarın emriyle Revan ve Nahçıvan hanlıkları ilga edildi.» (devletler.js)" },
 
 { kimlik:"m-015499","toprak":true,  t:"1850-01-01", devlet:"rusya", devletler:["rusya"],
   b:"Revan (Erivan) guberniyası Kafkasya Genel Valiliği'ne katıldı", tur:"idari", onem:3, dunya:1, kapsam:"ic",

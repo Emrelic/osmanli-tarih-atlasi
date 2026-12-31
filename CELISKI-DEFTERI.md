@@ -2917,3 +2917,5 @@ Hrvatska enciklopedija «Bodin»: 1108 · Fine 1991 (Vikipedi atfıyla, okunmad�
 
 ## Ç-VIKI-MADDE-3112-5 — Bedirhan Bey'in teslimi 1847 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
 Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğan'da Han Mahmud'un teslim günü) · cizre-botan künyesi: 29 Temmuz (TDV «Kürtler» atfıyla; bu turda okunmadı). Karar: 30 Haziran. Künye ucu açık. AÇIK.
+## Ç-KAFKAS-3112-1 — Posof: 1551 mi, 1574'ten sonra mı Osmanlı (31 Aralık 2026, DUZELT-KAFKAS-HABSBURG-3112)
+Atlas Posof'u 1551'den Osmanlı gösterir (dayanağı TDV «Çıldır Eyaleti»); aynı madde Tahmasb'ın 1574'te Hırtıs, Çıldır, Ahıska ve Posof'u alıp Varaza Bey'in oğlu Mahmud Han'a verdiğini de yazar. Üçüncü kaynak okunmadı. Posof değişmedi; Samtshe künyesine 1574-1578 Safevî tâbiliği yazıldı. AÇIK.
