@@ -380,3 +380,72 @@ M386	m-017308	data/kronoloji_cok_ukrayna.js	d	TDV'ye göre Skoropadski	Skoropads
 M387	m-017415	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	 (yalnız ayı doğrulanabildi; günü doğrulanamadı)		uygula	iç dil; gun alanı belirsizliği taşıyor	
 M388	m-017420	data/kronoloji_sinir_lehistan_ukrayna_1028.js	d	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi).	Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak Kiev'le aynı yönetim değişikliği kabul edilebilir.	uygula	harita notu doğal dile çevrildi, yer adları korundu	
 M389	m-017246	data/kronoloji_cok_ukrayna.js	d	17 Mart 1917'de toplanan Merkezî Rada, Üçüncü Üniversal ile	17 Mart 1917'de toplanan Merkezî Rada, 20 Kasım 1917'de Üçüncü Üniversal ile	uygula	tarihler karışmasın; 20 Kasım kaydın t'si	
+C1	m-024642	data/devletler.js	kayit	m-009857		silindi	aynı gün, aynı anlaşma; devletler listesi korunacak biçimde taraflar eklendi	
+C2	m-024754	data/devletler.js	kayit	m-024747		kalsin	iki ayrı künye, ayrı gün (1 Ocak yer tutucu / 25 Ocak antlaşma); silmek bir sekmeyi boşaltır	
+C3	m-023716	data/devletler.js	kayit	m-007997		kalsin	aynı olay ama U2 silinirse atina-dukaligi sekmesi kaybolur, kalan bizans dosyasında	
+C4	m-008066	data/olaylar_t5_1000b.js	kayit	m-008056		kalsin	iki kayıt da toprak:true, silinemez; aynı olay	
+C5	m-024467	data/devletler.js	kayit	m-009457		kalsin	bizans ve ahaya sekmeleri; kapsamlar farklı (U2 Arkadia'nın Centurione'ye kalışı)	
+C6	m-028110	data/devletler.js	kayit	m-028109		kalsin	iki ayrı künye (bosna-isgal / bosna-eyaleti), kalan devletler.js'te	
+C7	m-028111	data/devletler.js	kayit	m-016177		silindi	U1 aynı tamamlanma olayı. U2 kaldı: bosna-eyaleti künyesi 29 Temmuz 1878'de bitiyor, taraflar 20 Ekim kaydını o sekmeye indiremez	
+C7	m-028112	data/devletler.js	kayit	m-016177		kalsin	U1 aynı tamamlanma olayı. U2 kaldı: bosna-eyaleti künyesi 29 Temmuz 1878'de bitiyor, taraflar 20 Ekim kaydını o sekmeye indiremez	
+C8	m-008901	data/kronoloji_balkan.js	kayit	m-008899		kalsin	farklı taraf açısı (Bizans / Bosna kontenjanı)	
+C9	m-031852	data/devletler.js	kayit	m-018866		silindi	aynı imza töreni	
+C9	m-031853	data/devletler.js	kayit	m-018866		silindi	aynı imza töreni	
+C10	m-008687	data/kronoloji_balkan.js	kayit	m-008686		kalsin	farklı taraf açısı (Bizans / Bulgar knezlikleri)	
+C11	m-024225	data/devletler.js	kayit	m-008962		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C11	m-008963	data/kronoloji_balkan.js	kayit	m-008962		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C12	m-029243	data/devletler.js	kayit	m-029242		kalsin	iki ayrı künye; silmek sekme boşaltır	
+C13	m-029253	data/devletler.js	kayit	m-029252		kalsin	iki ayrı künye; anlatılan yön de farklı	
+C14	m-026478	data/devletler.js	kayit	m-014046		kalsin	U2 Avusturya'nın hükümdarlık tanıma önerisini anlatıyor; aynı olay olduğu kesin değil	
+C15	m-027598	data/devletler.js	kayit	m-015528		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C16	m-028786	data/devletler.js	kayit	m-016776		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C17	m-024398	data/devletler.js	kayit	m-032554		silindi	Arta'nın alınışı ile Epir'in birleşmesi aynı olay	
+C18	m-024138	data/devletler.js	kayit	m-008811		silindi	aynı olay, aynı künye; kalan bütün bilgiyi içeriyor	
+C19	m-024465	data/devletler.js	kayit	m-009468		silindi	aynı olay	
+C20	m-024078	data/devletler.js	kayit	m-008688		kalsin	farklı açı (Sırp yenilgisi / Prilep mirası Marko'ya), kalan sirbistan dosyasında	
+C21	m-024295	data/devletler.js	kayit	m-009092		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı; U2 ayrıca farklı künye	
+C22	m-026778	data/devletler.js	kayit	m-014466		kalsin	günler ayrı (14 Şubat / yıl yer tutucusu) ve kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C23	m-024616	data/devletler.js	kayit	m-009812		kalsin	kalan adayı kronoloji_balkan/sirbistan'da (olaylar/sinir/cok değil) olduğundan görev kuralı gereği bırakıldı	
+C24	m-031980	data/devletler.js	kayit	m-018873		silindi	aynı karar	
+C25	m-029052	data/devletler.js	kayit	m-017417		silindi	U2 aynı ilan; U3 Yunanistan sınırı açısından ayrı kayıt, bırakıldı	
+C25	m-017413	data/kronoloji_sinir_komsu.js	kayit	m-017417		kalsin	U2 aynı ilan; U3 Yunanistan sınırı açısından ayrı kayıt, bırakıldı	
+C26	m-943203	data/kronoloji_sinir_komsu.js	kayit	m-009368		kalsin	iki kayıt da toprak:true, silinemez; mirasın bırakılışı ve ölüm	
+C27	m-029022	data/devletler.js	kayit	m-017376		silindi	aynı ilan	
+C28	m-024663	data/devletler.js	kayit	m-024661		kalsin	üç ayrı künye; kalan devletler.js'te	
+C28	m-024664	data/devletler.js	kayit	m-024661		kalsin	üç ayrı künye; kalan devletler.js'te	
+C29	m-025746	data/devletler.js	kayit	m-012560		kalsin	iki ayrı künye/sekme (lehistan / kazak-hetmanligi)	
+C30	m-029128	data/devletler.js	kayit	m-029127		kalsin	iki ayrı künye (letonya / estonya)	
+C31	m-029264	data/devletler.js	kayit	m-029263		kalsin	iki ayrı künye (estonya / letonya)	
+C32	m-029293	data/devletler.js	kayit	m-029262		kalsin	ayrı olaylar ve ayrı künyeler (Estonya / Letonya kabulü, günler farklı)	
+C33	m-031560	data/devletler.js	kayit	m-031559		kalsin	üç ayrı künye	
+C33	m-031562	data/devletler.js	kayit	m-031559		kalsin	üç ayrı künye	
+C34	m-017272	data/olaylar_lab19_2s.js	kayit	m-017270		kalsin	iki kayıt da toprak:true, silinemez; metinler neredeyse aynı	
+C35	m-024697	data/devletler.js	kayit	m-009956		silindi	aynı olay	
+C36	m-029356	data/devletler.js	kayit	m-200226		silindi	aynı ayaklanma	
+C37	m-029358	data/devletler.js	kayit	m-017735		silindi	aynı konferans kararı	
+C38	m-038521	data/kronoloji_rusya_knez.js	kayit	m-007886		kalsin	iki kayıt da toprak:true, silinemez; U1 ayrıca Serpuhov'u anlatıyor	
+C39	m-024212	data/devletler.js	kayit	m-008939		kalsin	U2 Litvanya ittifakını anlatıyor, aynı olay değil	
+C40	m-038764	data/kronoloji_polonya.js	kayit	m-011882		kalsin	iki ayrı bağlı dosya/sekme (lehistan / polonya), günler de farklı	
+C41	m-038822	data/kronoloji_polonya.js	kayit	m-025768		kalsin	silmek kazak-hetmanligi sekmesini boşaltır, kalan polonya bağlı dosyasında	
+C42	m-038936	data/kronoloji_polonya.js	kayit	m-026554		kalsin	günler ayrı (yıl yer tutucusu / 26 Eylül) ve iki sekme	
+C43	m-023751	data/devletler.js	kayit	m-008082		silindi	aynı taç giyme	
+C44	m-024160	data/devletler.js	kayit	m-024156		kalsin	iki ayrı künye	
+C45	m-024782	data/devletler.js	kayit	m-010143		kalsin	Kili ve Akkirman ayrı olay; U2 Tatar yerleşimini de anlatan ayrı künye kaydı	
+C45	m-010145	data/kronoloji_cok_lehistan.js	kayit	m-010143		kalsin	Kili ve Akkirman ayrı olay; U2 Tatar yerleşimini de anlatan ayrı künye kaydı	
+C46	m-010225	data/kronoloji_cok_rusya.js	kayit	m-010216		kalsin	ölüm/miras paylaşımı ile Aleksander'in Litvanya'da seçilişi ayrı açı	
+C47	m-039372	data/kronoloji_polonya.js	kayit	m-031200		kalsin	silmek polonya-halk sekmesini boşaltır, kalan polonya bağlı dosyasında	
+C48	m-039379	data/kronoloji_polonya.js	kayit	m-031247		kalsin	silmek polonya-halk sekmesini boşaltır	
+C49	m-039386	data/kronoloji_polonya.js	kayit	m-031437		kalsin	silmek polonya-halk sekmesini boşaltır	
+C50	m-039388	data/kronoloji_polonya.js	kayit	m-031441		kalsin	silmek polonya-halk sekmesini boşaltır	
+C51	m-025200	data/devletler.js	kayit	m-025199		kalsin	iki ayrı künye (rusya / moskova)	
+C52	m-011231	data/olaylar_dunya_bolge_1109.js	kayit	m-011230		kalsin	iki kayıt da toprak:true, silinemez; aynı olay	
+C53	m-017197	data/kronoloji_sinir_nokta2.js	kayit	m-017196		kalsin	iki kayıt da toprak:true, silinemez; aynı tahttan çekilme	
+C54	m-017276	data/kronoloji_cok_senkron_0930.js	kayit	m-017275		kalsin	iki kayıt da toprak:true, silinemez; aynı bildiri	
+C55	m-017533	data/olaylar_lab19_2s.js	kayit	m-017531		kalsin	iki kayıt da toprak:true, silinemez; aynı antlaşma	
+C56	m-017588	data/kronoloji_ozbek.js	kayit	m-017587		kalsin	iki kayıt da toprak:true, silinemez; metin neredeyse aynı	
+C57	m-018115	data/kronoloji_cok_1923_1945.js	kayit	m-018114		kalsin	iki kayıt da toprak:true, silinemez; aynı devir	
+C58	m-031604	data/devletler.js	kayit	m-018847		silindi	aynı olay; yeni_d, m-07 M380 düzeltmesini de içerir	
+C59	m-031605	data/devletler.js	kayit	m-018848		silindi	aynı 142-N bildirisi	
+C59	m-031606	data/devletler.js	kayit	m-018848		silindi	aynı 142-N bildirisi	
+C60	m-032230	data/devletler.js	kayit	m-032229		kalsin	iki ayrı künye (ukrayna / rusya-federasyonu)	
+C61	m-029031	data/devletler.js	kayit	m-029030		kalsin	iki ayrı künye (ukrayna-devleti-1918 / UNR)	

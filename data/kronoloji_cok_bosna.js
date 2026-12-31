@@ -72,11 +72,11 @@ window.KRONOLOJI_COK_BOSNA = [
   d:"Berlin Kongresi'nin verdiği işgal yetkisiyle 29 Temmuz'da sınırı geçen Avusturya-Macaristan ordusu, yerli Müslümanların örgütlediği direnişi sokak çatışmalarıyla kırarak Saraybosna'ya girdi. Direniş başkentin düşüşünden sonra da iki ay sürdü.",
   kaynak:"N. Malcolm, Bosnia: A Short History (1994) — 19 Ağustos 1878. TDV `bosna-hersek`: 'Bosna müslümanları Avusturya-Macaristan'ın işgaline karşı koydular.'" },
 
-{ kimlik:"m-016177","toprak":true,  t:"1878-10-20", b:"Bosna-Hersek'in işgali tamamlandı", tur:"isgal",
+{ "taraflar": ["bosna-isgal","habsburg"], kimlik:"m-016177","toprak":true,  t:"1878-10-20", b:"Bosna-Hersek'in işgali tamamlandı", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-askeri"],
   yer_id:"", odak_yer:"Saraybosna", devletler:["bosna-isgal","habsburg"],
   d:"Üç ay süren çatışmalardan sonra son direniş odakları da bastırıldı ve Avusturya-Macaristan bütün Bosna-Hersek'i denetimine aldı. Hukuken Osmanlı egemenliği 1908 ilhakına kadar sürdü; fiilî idare ise Viyana'ya geçmişti.",
-  kaynak:"TDV `bosna-hersek`: '29 Temmuz'da başlayan işgal 20 Ekim 1878'de tamamlandı.'" },
+  kaynak:"TDV `bosna-hersek`: '29 Temmuz'da başlayan işgal 20 Ekim 1878'de tamamlandı.' · TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek" },
 
 { kimlik:"m-016184","toprak":true,  t:"1879-04-21", b:"İstanbul Sözleşmesi — işgalin şartları ve Yenipazar garnizonları", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
