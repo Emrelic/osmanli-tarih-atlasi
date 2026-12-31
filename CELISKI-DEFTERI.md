@@ -3155,3 +3155,6 @@ UNESCO General History of Africa V (Laya, PDF s. 490): XVIII. yüzyıl başı ·
 
 ## Ç-KILVE-1512 — Portekizliler Kilve'den ne zaman çekildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
 Saad 1979 (özet) ve UNESCO General History of Africa V (Salim, PDF s. 785): 1512 · TDV «Kilve»: 1513'te adayı harabeye çevirip ayrıldılar. KARAR: 1512 (iki kaynak). DURUM: KAPALI.
+
+## Ç-RESMO-1646 — Resmo'nun teslim günü (1 Ocak 2027, BIRLESIK16)
+TDV «Resmo»: 6 Şevval 1056 (15 Kasım 1646), emanla teslim; m-025695 bu günü taşır · atlasın m-012474 maddesi ve Girit (Resmo) noktası 13 Kasım 1646 der, `kaynak`ı yalnız TDV «girit». Başka kaynak aranmadı (DENENMEDİ); m-012474 ile m-025695 aynı olay, birleştirilmedi. DURUM: AÇIK.
