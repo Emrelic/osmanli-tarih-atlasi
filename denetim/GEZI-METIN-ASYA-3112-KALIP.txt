@@ -1,0 +1,399 @@
+kronoloji_hindistan.js:473	1565-01-05	Talikota Savaşı: Dekken sultanlıkları ittifakı Vijayanagara'
+kronoloji_sinir_nokta2.js:97	1565-01-05	Talikota (Rakşasi-Tangadi) Savaşı: Dekken sultanlıkları itti
+kronoloji_hindistan.js:483	1595-01-01	Ahmednagar Sultanlığı, Çand Bîbî önderliğinde Bâbürlü kuşatm
+kronoloji_sinir_dogu_500_1281.js:10038	1523-01-01	Ahom Krallığı Sadiya'yi Chutiya'dan devraldı — Sadiya
+kronoloji_japonya.js:136	1568-10-16	Oda Nobunaga Kyoto'ya girdi, birleşme süreci başladı
+kronoloji_japonya.js:141	1571-09-30	Nobunaga, Enryaku-ji manastırını yakıp yıktı
+kronoloji_sinir_nokta2.js:31	1573-01-01	Nobunaga, Makishima'da Ashikaga Yoshiaki'yi surgun ederek Mu
+kronoloji_japonya.js:146	1575-06-29	Nagashino Savaşı: Nobunaga'nın tüfekli piyadesi Takeda süvar
+kronoloji_japonya.js:151	1582-02-20	Tenshō Elçilik Heyeti dört genç Hıristiyan samurayı Avrupa'y
+kronoloji_japonya.js:156	1582-06-21	Honnō-ji Vakası: Nobunaga suikaste kurban gitti
+kronoloji_japonya.js:?	1588-08-29	Hideyoshi "Kılıç Avı" fermanını çıkardı
+kronoloji_japonya.js:166	1592-05-23	Hideyoshi Kore'yi işgal etti — Ming müdahale etti (Imjin Sav
+kronoloji_japonya.js:176	1598-09-18	Hideyoshi öldü, Kore'den çekilme başladı
+kronoloji_hindistan.js:172	1526-04-21	Birinci Pânipat Savaşı: Bâbür, Delhi Sultanlığı'na son verdi
+kronoloji_guney_asya.js:357	1527-03-16	Hânüvâ Meydan Savaşı: Bâbür, Rânâ Sangâ'yı bozguna uğrattı
+kronoloji_hindistan.js:177	1527-03-16	Bâbür, Khanwa'da Racput ittifakını yendi
+kronoloji_hindistan.js:182	1530-12-26	Bâbür öldü, Hümâyun tahta çıktı
+kronoloji_hindistan.js:187	1539-06-26	Çausa Savaşı'nda Şîr Şah Sûrî Hümâyun'u yendi
+kronoloji_hindistan.js:192	1540-05-17	Kannauc Savaşı: Şîr Şah Sûrî Hindistan'a hâkim oldu, Hümâyun
+kronoloji_guney_asya.js:95	1541-01-01	Hümâyun, Şîr Şah'a yenildikten sonra Sind'e sığındı
+kronoloji_guney_asya.js:100	1542-10-14	Ekber Şah, Sind'deki Ömerkût Kalesi'nde doğdu
+kronoloji_hindistan.js:202	1555-07-23	Hümâyun, Safevî desteğiyle Delhi'yi geri aldı
+kronoloji_hindistan.js:207	1556-01-27	Hümâyun kütüphane merdiveninden düşerek öldü, Ekber tahta çı
+kronoloji_hindistan.js:212	1556-11-05	İkinci Pânipat Savaşı: Bayram Han, Hemu'yu yenip Delhi'yi ku
+kronoloji_hindistan.js:672	1562-01-01	Müzisyen Tansen, Ekber Şah'ın sarayına katıldı
+kronoloji_hindistan.js:217	1564-01-01	Ekber Şah gayrimüslimlerden alınan cizyeyi kaldırdı
+kronoloji_guney_asya.js:372	1568-02-23	Ekber Şah Çitor'u fethetti
+kronoloji_hindistan.js:222	1568-02-23	Ekber Şah Çitor Kalesi'ni fethetti
+kronoloji_hindistan.js:677	1570-01-01	Hümâyun'un Türbesi Delhi'de tamamlandı
+kronoloji_hindistan.js:227	1571-01-01	Ekber Şah yeni başkent Fetihpûr Sikri'yi kurmaya başladı
+kronoloji_guney_asya.js:120	1573-01-01	Ekber Şah, merkezi Bakkar olan Yukarı Sind'i Bâbürlü toprakl
+kronoloji_hindistan.js:238	1573-08-20	Ekber Şah Gucerât'ı fethetti
+kronoloji_hindistan.js:682	1574-01-01	Tulsîdâs, Râmçeritmânas'ı yazmaya başladı
+kronoloji_hindistan.js:243	1575-01-01	Ekber Şah Fetihpûr Sikri'de İbâdethâne'yi kurdu
+kronoloji_hindistan.js:248	1576-04-03	Ekber Şah Bengal Sultanlığı'na son verdi
+kronoloji_guney_asya.js:382	1576-06-01	Haldigâtî Muharebesi: Mahârânâ Pratap ile Bâbürlü ordusu çar
+kronoloji_sinir_nokta2.js:33	1576-07-12	Rajmahal Savasi: Babur Imparatorlugu (Akbar) Karrani Bengal
+kronoloji_hindistan.js:253	1579-06-22	Ekber Şah Mahzar Fermanı'nı yayımladı
+kronoloji_hindistan.js:258	1582-01-01	Ekber Şah Dîn-i İlâhî'yi ilan etti
+kronoloji_hindistan.js:268	1586-01-01	Ekber Şah Keşmir'i ilhak etti
+kronoloji_hindistan.js:263	1590-01-01	Ebü'l-Fazl, Âîn-i Ekberî'yi tamamladı
+kronoloji_hindistan.js:742	1590-01-01	Jahangir döneminde Bâbürlü minyatür resim okulu doğa gözlemi
+kronoloji_guney_asya.js:125	1591-01-01	Aşağı Sind (Tatta) Bâbürlü topraklarına katıldı
+kronoloji_guney_asya.js:703	1592-01-01	Tatta, Bâbürlü döneminde bir ilim ve tercüme merkezi hâline
+kronoloji_hindistan.js:273	1601-01-10	İngiliz Doğu Hindistan Şirketi Londra'da imtiyaz fermanıyla
+kronoloji_hindistan.js:278	1604-08-16	Guru Arjan, Altın Tapınak'ta Âdi Grânth'ı tamamladı
+kronoloji_hindistan.js:825	1605-10-21	Cihangir, Agra'da Bâbürlü tahtına oturdu
+kronoloji_hindistan.js:283	1605-10-27	Ekber Şah öldü, Cihangir tahta çıktı
+kronoloji_hindistan.js:288	1611-05-25	Cihangir, Nur Cihan ile evlendi
+kronoloji_hindistan.js:687	1613-01-11	İngiliz Doğu Hindistan Şirketi Sûrat'ta ilk ticaret fabrikas
+kronoloji_hindistan.js:692	1615-01-10	Sir Thomas Roe, Cihangir'in sarayına İngiliz elçisi olarak k
+kronoloji_guney_asya.js:397	1615-02-05	Mevâr, Cihangir'le antlaşma yaparak Bâbürlü üstünlüğünü kabu
+kronoloji_hindistan.js:841	1617-01-01	Hürrem (Şah Cihan), Melik Anber'e karşı Dekken'de başarılı s
+kronoloji_guney_asya.js:708	1620-01-01	Deniz İpek yolu Sind limanlarını Basra körfezine bağladı
+kronoloji_hindistan.js:293	1622-06-01	Safevîler Kandehar'ı Bâbürlülerden geri aldı
+kronoloji_hindistan.js:298	1627-11-08	Cihangir öldü, Şah Cihan tahta çıktı
+kronoloji_hindistan.js:697	1628-01-01	İtimâdüddevle Türbesi Agra'da tamamlandı
+kronoloji_hindistan.js:702	1630-01-01	Dekken'de büyük kıtlık başladı
+kronoloji_hindistan.js:303	1631-06-17	Mümtaz Mahal doğumda öldü
+kronoloji_hindistan.js:308	1632-01-01	Tâc Mahal'in inşaatı başladı
+kronoloji_hindistan.js:313	1638-01-01	Şah Cihan başkenti Şahcihanâbâd'a (Yeni Delhi) taşımaya kara
+kronoloji_guney_asya.js:497	1639-01-01	Keşmir valisi Zafer Han'ın seferi Ladakh'ı Bâbürlü tâbiiyeti
+kronoloji_guney_asya.js:130	1643-01-01	Tatta'da Cami-i Mescid'in inşasına başlandı
+kronoloji_hindistan.js:318	1648-04-19	Şah Cihan sarayını Şahcihanâbâd'a (Kızıl Kale) taşıdı
+kronoloji_hindistan.js:847	1656-02-01	Dekken valisi Evrengzîb Gûlkünde'yi kuşattı
+kronoloji_hindistan.js:852	1657-01-01	Evrengzîb Bîcâpûr topraklarına hücum etti
+kronoloji_hindistan.js:323	1657-09-06	Şah Cihan'ın hastalığı üzerine oğulları arasında taht mücade
+kronoloji_hindistan.js:330	1658-07-31	Evrengzîb Delhi'de tahta çıktı, babasını hapsetti
+kronoloji_guney_asya.js:402	1659-03-23	Dârâ Şükûh, Ecmîr yakınlarındaki Deorâî'de bozguna uğradı
+kronoloji_hindistan.js:335	1659-08-30	Evrengzîb kardeşi Dârâ Şükûh'u idam ettirdi
+kronoloji_hindistan.js:732	1666-01-01	Dakka muslini Avrupa pazarlarında 'dokunmuş hava' olarak ün
+kronoloji_hindistan.js:340	1666-01-22	Şah Cihan Agra Kalesi'nde hapiste öldü
+kronoloji_hindistan.js:345	1669-09-02	Evrengzîb, Benâres'teki Vişvanâth Tapınağı'nın yıkılmasını e
+kronoloji_guney_asya.js:412	1679-01-01	Mârvâr'ın ilhakı üzerine Bâbürlü-Racput Savaşı başladı
+kronoloji_guney_asya.js:407	1679-04-02	Evrengzîb cizyeyi yeniden koydu
+kronoloji_hindistan.js:350	1679-04-02	Evrengzîb gayrimüslimlerden cizyeyi yeniden koydu
+kronoloji_guney_asya.js:417	1681-01-01	Evrengzîb, Rânâ Râc Singh'le barış antlaşması imzaladı
+kronoloji_hindistan.js:355	1681-01-01	Evrengzîb, Dekken seferine bizzat çıktı
+kronoloji_guney_asya.js:507	1683-01-01	Bâbürlü yardımı Basgo kuşatmasını kaldırdı
+kronoloji_hindistan.js:360	1686-09-22	Evrengzîb Bîcâpur Sultanlığı'nı ilhak etti
+kronoloji_sinir_dogu_500_1281.js:9625	1686-09-22	Bâbürlü İmparatorluğu Kalyani'yi Âdilşâhî (Bîcâpûr)'dan devr
+kronoloji_hindistan.js:366	1687-09-21	Evrengzîb Golkonda Sultanlığı'nı ilhak etti
+kronoloji_hindistan.js:371	1689-03-11	Evrengzîb, Şivâcî'nin oğlu Sambâjî'yi idam ettirdi
+kronoloji_hindistan.js:712	1690-08-24	Job Charnock, Kalküta'yı İngiliz ticaret yerleşimi olarak ku
+kronoloji_hindistan.js:376	1699-04-13	Guru Gobind Singh, Khalsa'yı kurdu
+kronoloji_hindistan.js:717	1700-01-01	Velî Deccanî, Urduca gazeller yazarak dîvân oluşturdu
+kronoloji_sinir_dogu_500_1281.js:9858	1707-01-01	Maratha Wadhwan'yi Bâbürlü İmparatorluğu'dan devraldı — Wadh
+kronoloji_hindistan.js:381	1707-03-03	Evrengzîb öldü
+kronoloji_hindistan.js:386	1719-02-28	Seyyid Kardeşler İmparator Ferruhsiyer'i tahttan indirip öld
+kronoloji_hindistan.js:391	1724-01-01	Nizamülmülk Haydarâbâd Nizamlığı'nı fiilen bağımsız kurdu
+kronoloji_hindistan.js:722	1724-01-01	Racâ Jai Singh II, Delhi'de Jantar Mantar rasathanesini kurd
+kronoloji_sinir_dogu_500_1281.js:9936	1736-01-01	Maratha Dholka'yi Bâbürlü İmparatorluğu'dan devraldı — Dholk
+kronoloji_hindistan.js:396	1739-03-13	Nadir Şah Delhi'yi işgal edip yağmaladı
+kronoloji_sinir_dogu_500_1281.js:9962	1741-01-01	Bâbürlü İmparatorluğu Dholka'yi Maratha'dan devraldı — Dholk
+kronoloji_hindistan.js:401	1757-06-23	Plasi Savaşı: İngiliz Doğu Hindistan Şirketi Bengal'e hâkim
+kronoloji_hindistan.js:411	1764-10-23	Buksar Savaşı: İngilizler, Bâbürlü-Avad-Bengal ittifakını ye
+kronoloji_hindistan.js:416	1765-08-12	Allahâbâd Antlaşması: Şirket, Bengal-Bihar-Orissa'nın vergi
+kronoloji_hindistan.js:737	1770-01-01	Büyük Bengal Kıtlığı başladı
+kronoloji_hindistan.js:431	1793-01-01	Bengal'de Daimi Arazi Tesviyesi (Permanent Settlement) uygul
+kronoloji_hindistan.js:443	1347-08-03	Alâeddin Hasan Behmen Şah, Behmenî Sultanlığı'nı kurdu
+kronoloji_hindistan.js:448	1425-01-01	Behmenî başkenti Gülberge'den Bîdar'a taşındı
+kronoloji_hindistan.js:453	1481-04-05	Behmenî veziri Mahmud Gâvân idam edildi
+kronoloji_hindistan.js:458	1490-01-01	Behmenî valileri Bîcâpur, Ahmednagar ve Berâr'da fiilen bağımsızlaştı
+kronoloji_sinir_dogu_500_1281.js:9573	1490-01-01	Âdilşâhî (Bîcâpûr) Kalyani'yi Behmenî Sultanlığı'ndan devraldı — Kalyani
+kronoloji_hindistan.js:774	1527-01-01	Behmenî hânedanı tarihe karıştı; ülke beş mahallî hânedan arasında paylaşıldı
+kronoloji_sinir_nokta2.js:46	1757-06-23	Plassey Muharebesi: Bengal Nevabı Siraceddevle, Doğu Hindistan Şirketi'ne yenildi
+kronoloji_sinir_nokta2.js:22	1338-01-01	Delhi Sultanlığı'nın Bengal valisi komutanı Fahreddin Mübarek Şah Sonargaon'da bağımsızlık ilan etti
+kronoloji_hindistan.js:540	1414-01-01	Racâ Ganeş, Bengal Sultanlığı'nda kısa süreliğine iktidarı ele geçirdi
+kronoloji_hindistan.js:545	1442-01-01	Bengal Sultanı Gıyâsüddin Âzam Şah, Çin ve Mekke ile elçi teatisinde bulundu
+kronoloji_hindistan.js:550	1538-04-06	Şîr Şah Sûrî, Bengal Sultanlığı'nı fethetti
+olaylar_gezginler.js:151	1783-01-01	Tashichho Dzong (Thimphu) – Paro – Gyantse – Shigatse (Samuel Turner elçiliği)
+kronoloji_hindistan.js:488	1656-01-01	Bîcâpur'da Gol Gumbaz'ın inşası tamamlandı
+kronoloji_sinir_dogu_500_1281.js:9151	1297-01-01	Delhi Sultanlığı Wadhwan'yi Çaulukya'dan devraldı — Wadhwan
+kronoloji_sinir_nokta2.js:86	1945-08-18	Sovyet hava indirme birliği Harbin'e indi; Kızıl Ordu'nun Harbin işgali
+kronoloji_sinir_nokta2.js:87	1945-08-19	Kızıl Ordu Mukden, Cilin, Tsitsihar ve Sansing'i aldı; Puyi Mukden
+kronoloji_sinir_nokta2.js:88	1945-08-20	Aihun istihkâm bölgesi Kızıl Ordu'ya teslim oldu; Nencheng ve Peian
+kronoloji_sinir_nokta2.js:89	1946-03-12	Sovyet ordusu Mukden'i boşalttı
+kronoloji_sinir_nokta2.js:90	1946-04-14	Sovyet ordusu Changchun ve Cilin'den çekildi
+kronoloji_sinir_nokta2.js:91	1946-04-25	Sovyet ordusu Harbin'den çekildi; Tsitsihar da aynı günlerde boşaltıldı
+kronoloji_sinir_nokta2.js:95	1959-03-28	Çin Devlet Konseyi Tibet yerel hükümetini (Ganden Phodrang) feshetti
+kronoloji_hindistan.js:657	1499-01-01	Guru Nanak, Sihizm'in temellerini attı
+kronoloji_hindistan.js:662	1518-01-01	Bhaktî şairi Kabîr öldü
+kronoloji_hindistan.js:70	1290-06-13	Celâlüddin Fîrûz Halacî, Delhi'de Halacî hanedanını kurdu
+kronoloji_hindistan.js:75	1296-01-01	Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti
+kronoloji_hindistan.js:85	1303-01-01	Moğol ordusu Delhi'yi kuşattı, Alâeddin şehri savundu
+kronoloji_hindistan.js:90	1305-01-01	Alâeddin Halacî Mâlvâ'yı fethetti
+kronoloji_hindistan.js:95	1310-02-26	Malik Kâfûr Dekken'de Varangal'ı (Kakatiya) kuşatıp haraca bağladı
+kronoloji_hindistan.js:100	1311-04-01	Malik Kâfûr'un Dekken seferi Mâbâr'a (Pandya) kadar ulaştı
+kronoloji_hindistan.js:105	1316-01-04	Alâeddin Halacî öldü, iktidar mücadelesi başladı
+kronoloji_hindistan.js:110	1320-09-06	Gıyâsüddin Tuğluk tahta çıktı, Tuğluk hanedanı kuruldu
+kronoloji_hindistan.js:652	1325-04-03	Sûfî şeyhi Nizâmeddin Evliyâ öldü
+kronoloji_hindistan.js:130	1325-10-18	Şair Emîr Hüsrev-i Dihlevî öldü
+kronoloji_hindistan.js:115	1327-01-01	Muhammed b. Tuğluk başkenti Devagiri'ye (Devletâbâd) taşıdı
+kronoloji_hindistan.js:120	1329-01-01	Muhammed b. Tuğluk bakır/pirinç sikkeyi gümüş değerinde tedavüle soktu
+kronoloji_hindistan.js:125	1334-01-01	İbn Battûta Delhi'ye geldi, Muhammed b. Tuğluk onu kadı tayin etti
+kronoloji_hindistan.js:135	1334-01-01	Mâbâr (Madurai) Sultanlığı Delhi'den bağımsızlığını ilan etti
+kronoloji_guney_asya.js:50	1351-03-20	Sultan Muhammed b. Tuğluk, Semmâ isyanını bastırmak için ... öldü
+kronoloji_hindistan.js:145	1356-01-01	Fîrûz Şah, Topra ve Meerut'taki Aşoka sütunlarını Delhi'ye taşıttı
+kronoloji_hindistan.js:150	1398-12-17	Timur Delhi'yi işgal edip yağmaladı
+kronoloji_hindistan.js:155	1414-05-28	Hızır Han Seyyid hanedanını kurdu
+kronoloji_hindistan.js:160	1451-04-19	Behlûl Lûdî Delhi'de Lûdî hanedanını kurdu
+kronoloji_hindistan.js:165	1504-01-01	Sultan İskender Lûdî Agra şehrini kurdu
+kronoloji_hindistan.js:768	1506-01-01	Delhi Sultanlığı'nın merkezi Delhi'den Agra'ya taşındı (İskender-i Lûdî)
+kronoloji_sinir_dogu_500_1281.js:9910	1299-01-01	Delhi Sultanlığı Dholka'yi Vaghela'dan devraldı — Dholka
+kronoloji_sinir_dogu_500_1281.js:9547	1318-01-01	Delhi Sultanlığı Kalyani'yi Yadava Hanedanı'ndan devraldı — Kalyani
+kronoloji_sinir_dogu_500_1281.js:9806	1407-01-01	Gucerat Sultanlığı Wadhwan'yi Delhi Sultanlığı'ndan devraldı — Wadhwan
+kronoloji_japonya.js:188	1603-03-24	Tokugawa Ieyasu, Edo'da şogunluğunu kurdu
+kronoloji_japonya.js:193	1614-01-28	Tokugawa şogunluğu Hıristiyanlığı tamamen yasakladı
+kronoloji_japonya.js:198	1615-06-04	Osaka Kalesi düştü, Toyotomi hanesi tükendi
+kronoloji_japonya.js:203	1635-08-03	Sankin-kōtai (dönüşümlü ikamet) sistemi resmileştirildi
+kronoloji_japonya.js:208	1637-12-11	Shimabara İsyanı patlak verdi
+kronoloji_japonya.js:?	1639-08-04	"Sakoku" fermanıyla ülke neredeyse tamamen dışa kapatıldı
+kronoloji_japonya.js:218	1641-06-25	Hollanda ticaret istasyonu Nagazaki'deki Dejima adacığına taşındı
+kronoloji_japonya.js:223	1657-03-02	Meireki Büyük Yangını Edo'yu kül etti
+kronoloji_japonya.js:?	1689-05-16	Matsuo Bashō, "Oku no Hosomichi" yolculuğuna çıktı
+kronoloji_japonya.js:233	1703-03-20	47 Ronin'in intikamı — Akō Vakası sona erdi
+kronoloji_japonya.js:238	1720-01-01	Şogun Yoshimune, Hıristiyanlık dışı Batı kitaplarının ithal yasağını
+kronoloji_japonya.js:?	1774-01-01	Sugita Genpaku, "Kaitai Şinşo"yu yayımladı
+kronoloji_japonya.js:248	1782-01-01	Tenmei Kıtlığı başladı
+kronoloji_japonya.js:?	1798-01-01	Motoori Norinaga, "Kojiki-den"i tamamladı
+kronoloji_japonya.js:?	1831-01-01	Katsushika Hokusai, "Fuji Dağı'nın Otuz Altı Manzarası" serisini
+kronoloji_japonya.js:263	1837-03-25	Ōşio Heihaçirō, Osaka'da ayaklandı
+kronoloji_japonya.js:?	1853-07-08	Komodor Perry'nin "Kara Gemileri" Uraga'ya demirledi
+kronoloji_japonya.js:?	1858-07-29	ABD ile "eşitsiz" Ansei Ticaret Antlaşması imzalandı
+kronoloji_japonya.js:280	1860-03-24	Şogunluk baş danışmanı Ii Naosuke suikaste kurban gitti
+kronoloji_japonya.js:285	1866-03-07	Satsuma-Chōshū İttifakı gizlice kuruldu
+kronoloji_japonya.js:290	1867-11-09	Şogun Yoshinobu iktidarı imparatora iade etti (Taisei Hōkan)
+kronoloji_sinir_nokta2.js:68	1868-01-03	Meiji Restorasyonu: Edo bakufu'nun yerine imparatorluk yönetimi ilan
+olaylar_gezginler.js:128	1691-01-01	Tōkaidō — Kaempfer'in Edo seyahati (Miaco/Kyoto – Oitz/Otsu – Seki
+kronoloji_sinir_adalar_dogu_asya.js:17	1799-01-01	Edo Bakufu'su Doğu Ezo'yu (Etorofu ve Kunashiri dahil) doğrudan
+kronoloji_hindistan.js:707	1674-07-04	Fransızlar Pondişeri'yi kurdu
+kronoloji_hindistan.js:463	1518-01-01	Kutbülmülk, Golkonda Kutubşâhî Sultanlığı'nı kurdu
+kronoloji_hindistan.js:468	1591-01-01	Muhammed Kulî Kutub Şah, Haydarâbâd şehrini kurdu
+kronoloji_hindistan.js:727	1651-01-01	Fransız gezgin Tavernier, Golkonda elmas madenlerini ziyaret etti
+kronoloji_hindistan.js:505	1407-01-01	Zafer Han (I. Muzaffer Şah), bağımsız Gucerât Sultanlığı'nı kurdu
+kronoloji_hindistan.js:510	1411-01-01	Ahmed Şah, Ahmedâbâd şehrini kurdu
+kronoloji_hindistan.js:515	1509-02-03	Diu deniz savaşı: Portekiz, Gucerât-Memlûk-Kalikut donanmasını yendi
+kronoloji_hindistan.js:535	1531-01-01	Gucerât Sultanı Bahadır Şah, Mâlvâ'yı ilhak etti
+kronoloji_sinir_dogu_500_1281.js:9728	1534-01-01	Portekiz Thane'yi Gucerat Sultanlığı'ndan devraldı — Thane
+kronoloji_hindistan.js:520	1538-09-04	Osmanlı-Gucerât ittifakı Diu'yu kuşattı
+kronoloji_sinir_nokta2.js:96	1975-05-16	Sikkim Krallığı Hindistan'ın 22. eyaleti olarak birleştirildi
+kronoloji_sinir_nokta2.js:38	1642-08-26	Hollanda, Keelung'daki İspanyol San Salvador Kalesi'ni ele geçirdi
+olaylar_gezginler.js:127	1679-01-01	Kandy – Anuradhapura – Arippu – Mannar (Robert Knox'un firarı)
+kronoloji_sinir_dogu_500_1281.js:4752	1305-01-01	Hoysala Hanedanı egemenliğine geçti — Banavasi
+kronoloji_sinir_dogu_500_1281.js:9884	1807-01-01	İngiliz Hindistanı Wadhwan'yi Maratha'dan devraldı — Wadhwan
+kronoloji_sinir_dogu_500_1281.js:9472	1799-01-01	İngiliz Hindistanı (Şirket ve Taç Dönemi) egemenliğine geçti — Banavasi
+kronoloji_hindistan.js:436	1799-05-04	Dördüncü Anglo-Mysore Savaşı: Seringapatam düştü, Tîpû Sultan savaşarak öldü
+kronoloji_guney_asya.js:568	1805-01-01	Travankur İngilizler'le tâbilik antlaşması imzaladı
+kronoloji_guney_asya.js:285	1816-03-04	Sugauli Antlaşması onaylandı; Terai'nin büyük kısmı İngilizler'e geçti
+kronoloji_guney_asya.js:175	1843-02-17	Miyânî Muharebesi: Talpur ordusu Napier karşısında bozguna uğradı
+kronoloji_guney_asya.js:180	1843-03-24	Dubba Muharebesi Sind'in fethini tamamladı
+kronoloji_hindistan.js:614	1846-03-09	Birinci Anglo-Sih Savaşı, Lahor Antlaşması'yla sona erdi
+kronoloji_guney_asya.js:713	1853-01-01	Sindî için Arap alfabesine dayalı resmî yazı düzeni kabul edildi
+kronoloji_sinir_nokta2.js:61	1853-12-11	Nagpur Bhonsle Racası III. Raghuji'nin varissiz ölümüyle Nagpur Devleti
+olaylar_gezginler.js:210	1855-08-11	Rangoon – Prome – Thayetmyo – Yenangyaung – Pagan – Amarapura
+kronoloji_guney_asya.js:673	1891-08-13	Tikendracît Singh ve Thangal General idam edildi
+olaylar_gezginler.js:252	1904-07-14	Gyantse – Nangartse – Chaksam – Lhasa (Younghusband Heyeti, 1904)
+kronoloji_sinir_nokta3.js:16	1796-02-15	Ingilizler, Colombo'nun teslimiyle Kotte (Sri Jayawardenapur
+kronoloji_japonya.js:405	1910-08-29	Japonya Kore'yi ilhak etti
+kronoloji_sinir_nokta2.js:70	1895-04-17	Şimonoseki Antlaşması ile Qing Hanedanı Tayvan'ı ve Penghu'y
+kronoloji_sinir_halef_1923_2000.js:236	1972-05-15	Ryukyu Adaları ABD idaresinden Japonya'ya iade edildi (Naha,
+kronoloji_sinir_nokta2.js:94	1948-03-27	Kalat Han'ı Ahmed Yar Han, Kalat'ı Pakistan'a bağlayan katıl
+kronoloji_japonya.js:82	1297-01-01	Kamakura Şogunluğu, samuraylar için borç affı (Tokusei-rei)
+kronoloji_japonya.js:87	1333-07-04	Kamakura Şogunluğu yıkıldı, İmparator Go-Daigo doğrudan ikti
+kronoloji_sinir_nokta2.js:20	1333-07-04	Kamakura kuşatması sona erdi: Nitta Yoshisada Kamakura'yı al
+kronoloji_hindistan.js:495	1339-01-01	Şah Mîr, Keşmir Sultanlığı'nı kurdu
+kronoloji_hindistan.js:500	1420-01-01	Zeynelâbidin, Keşmir'de tahta çıktı
+kronoloji_guney_asya.js:467	1281-01-01	Ladakh, Maryul krallığı olarak Batı Tibet hânedanının elinde
+kronoloji_guney_asya.js:472	1460-01-01	Lhaçen Bhagan Namgyal hânedanını kurdu
+kronoloji_guney_asya.js:477	1532-01-01	Mirza Haydar Duglat'ın seferi Ladakh'ı yağmaladı
+kronoloji_guney_asya.js:482	1600-01-01	Skardu emîri Ali Mîr Şîr Han Ladakh'ı yendi; Camyang Namgyal
+kronoloji_guney_asya.js:487	1616-01-01	Senge Namgyal tahta çıktı
+kronoloji_guney_asya.js:492	1630-01-01	Hemis Manastırı kuruldu
+kronoloji_guney_asya.js:747	1650-01-01	Ladakh, Tibet yünü ile Keşmir şal sanayii arasındaki tekeli
+kronoloji_guney_asya.js:752	1666-01-01	Leh'te Cuma Camii yapıldı
+kronoloji_guney_asya.js:502	1679-01-01	Tibet-Ladakh-Bâbürlü Savaşı başladı
+kronoloji_guney_asya.js:512	1684-01-01	Tingmosgang Antlaşması Ladakh-Tibet sınırını çizdi
+kronoloji_guney_asya.js:517	1834-01-01	Zorâver Singh'in Dogra ordusu Ladakh'ı fethetti
+kronoloji_hindistan.js:530	1401-01-01	Dilâver Han, Mâlvâ Sultanlığı'nı kurdu
+kronoloji_guney_asya.js:603	1281-01-01	Manipûr vadisi Ningthouca hânedanının idaresindeydi
+kronoloji_guney_asya.js:608	1467-01-01	Kyamba tahta çıktı
+kronoloji_guney_asya.js:613	1470-01-01	Manipûr ile Pong (Şan) krallığı Kyang Khampat'ı birlikte ald
+kronoloji_guney_asya.js:618	1606-01-01	Khagemba doğudan gelen istilâyı püskürttü; müslüman esirler
+kronoloji_guney_asya.js:623	1709-01-01	Pamheiba (Garîb Nevâz) tahta çıktı
+kronoloji_guney_asya.js:628	1717-01-01	Garîb Nevâz Vaişnava Hinduizmini devlet dini yaptı
+kronoloji_guney_asya.js:633	1738-01-01	Manipûr ordusu Burma başşehri Ava'nın önlerine kadar ilerled
+kronoloji_guney_asya.js:638	1758-01-01	Konbaung hânedanının karşı seferleri Manipûr'u yıprattı
+kronoloji_guney_asya.js:643	1762-09-14	Manipûr, İngilizler'le ilk antlaşmasını imzaladı
+kronoloji_guney_asya.js:823	1779-01-01	Bhâgyaçandra Ras Lîlâ dansını oluşturdu: Manipûrî klasik dan
+kronoloji_guney_asya.js:648	1819-01-01	Yedi Yıllık Yıkım (Çahi Taret Khuntakpa) başladı: Burma işga
+kronoloji_guney_asya.js:653	1826-02-24	Yandabo Antlaşması Manipûr'un bağımsızlığını tanıdı
+kronoloji_guney_asya.js:658	1834-01-01	Kabav vadisi İngiliz hakemliğiyle Burma'ya bırakıldı
+kronoloji_guney_asya.js:828	1859-01-01	Manipûr'un Sagol Kangcei oyunu modern poloya kaynaklık etti
+kronoloji_guney_asya.js:833	1891-01-01	Çeitharol Kumbaba vakayinâmesi kesintisiz kaydını sürdürdü
+kronoloji_guney_asya.js:663	1891-03-24	İngiliz birliklerinin İmphâl baskını Manipûr Savaşı'nı başla
+kronoloji_guney_asya.js:668	1891-04-23	Khongcom Muharebesi: Manipûr direnişi kırıldı
+kronoloji_guney_asya.js:678	1904-10-01	Birinci Nupi Lan: kadınların angarya isyanı
+kronoloji_guney_asya.js:683	1917-01-01	Kuki ayaklanması başladı
+kronoloji_hindistan.js:562	1674-06-06	Şivâcî, Raygad'da kral olarak taç giydi
+kronoloji_hindistan.js:572	1707-01-01	Maratha gücü Peşvalar önderliğinde gevşek bir konfederasyona
+kronoloji_hindistan.js:577	1737-03-29	Marathalar Delhi'ye akın düzenledi
+kronoloji_hindistan.js:406	1761-01-14	Üçüncü Pânipat Savaşı: Ahmed Şah Dürrânî Marathaları bozguna
+kronoloji_hindistan.js:587	1775-01-01	Birinci Anglo-Maratha Savaşı başladı
+kronoloji_japonya.js:295	1868-01-03	Meiji Restorasyonu ilan edildi, şogunluk kaldırıldı
+kronoloji_japonya.js:300	1868-04-06	Beş Maddelik Yemin (Charter Oath) ilan edildi
+kronoloji_japonya.js:330	1871-08-29	Han sistemi kaldırılıp vilayetler (ken) kuruldu
+kronoloji_japonya.js:335	1871-12-23	Iwakura Heyeti, Batı'yı incelemek üzere yola çıktı
+kronoloji_japonya.js:305	1872-09-05	Gakusei (Eğitim Sistemi) fermanıyla zorunlu ilköğretim getir
+kronoloji_japonya.js:340	1872-10-14	Japonya'nın ilk demiryolu (Tokyo-Yokohama) açıldı
+kronoloji_japonya.js:310	1872-11-04	Tomioka İpek Fabrikası açıldı
+kronoloji_japonya.js:345	1873-01-10	Askerlik yasası ile evrensel zorunlu askerlik getirildi
+kronoloji_japonya.js:350	1877-02-15	Satsuma İsyanı: Saigō Takamori son samuray direnişini başlat
+kronoloji_japonya.js:355	1877-04-12	Tokyo İmparatorluk Üniversitesi kuruldu
+kronoloji_japonya.js:?	1885-03-16	Fukuzawa Yukichi, "Datsu-A Ron" (Asya'dan Çıkış) makalesini
+kronoloji_japonya.js:320	1889-02-05	Tokyo Sanat Okulu (bugünkü Tokyo Sanat Üniversitesi) kuruldu
+kronoloji_japonya.js:365	1890-09-16	Ertuğrul Fırkateyni Kuşimoto açıklarında battı
+kronoloji_japonya.js:370	1892-01-01	Yamada Torajirō, Ertuğrul yardım bağışlarını İstanbul'a götü
+kronoloji_japonya.js:375	1894-07-25	Birinci Çin-Japon Savaşı başladı
+kronoloji_japonya.js:380	1895-04-17	Şimonoseki Antlaşması imzalandı — Tayvan Japonya'ya geçti
+kronoloji_japonya.js:385	1902-01-30	İngiliz-Japon İttifakı imzalandı
+kronoloji_japonya.js:395	1905-05-27	Tsushima Deniz Muharebesi: Rus Baltık Filosu yok edildi
+kronoloji_japonya.js:410	1911-02-21	ABD ile yeni antlaşmayla gümrük özerkliği geri kazanıldı
+kronoloji_japonya.js:415	1912-07-30	Meiji İmparatoru öldü, Taishō dönemi başladı
+kronoloji_japonya.js:420	1914-08-23	Japonya, İtilaf Devletleri yanında I. Dünya Savaşı'na girdi
+kronoloji_japonya.js:425	1918-08-03	Pirinç Ayaklanmaları ülke çapına yayıldı
+kronoloji_japonya.js:430	1919-04-11	Japonya, Paris Barış Konferansı'nda ırksal eşitlik önergesin
+kronoloji_hindistan.js:626	1761-05-01	Haydar Ali, Meysûr'da fiilî iktidarı ele geçirdi
+kronoloji_sinir_dogu_500_1281.js:9447	1763-01-01	Meysûr Sultanlığı (Haydar Ali / Tipu Sultan) egemenliğine ge
+kronoloji_hindistan.js:641	1780-01-01	Tîpû Sultan'ın ordusunda roket topçuluğu (Mysore roketleri)
+kronoloji_hindistan.js:631	1780-09-10	İkinci Anglo-Mysore Savaşı'nda Haydar Ali, İngilizlere ağır
+kronoloji_hindistan.js:636	1782-12-07	Haydar Ali öldü, yerine oğlu Tîpû Sultan geçti
+kronoloji_guney_asya.js:563	1789-12-29	Tipu Sultan'ın ordusu Nedumkotta hattına saldırdı
+kronoloji_hindistan.js:426	1792-03-18	Üçüncü Anglo-Mysore Savaşı, Seringapatam Antlaşması'yla sona
+kronoloji_japonya.js:92	1336-12-10	Ashikaga Takauji, Muromachi Şogunluğu'nu kurdu — Nanboku-chō
+kronoloji_japonya.js:99	1392-11-19	Nanboku-chō bölünmesi sona erdi, saraylar birleşti
+kronoloji_japonya.js:104	1397-01-01	Yoshimitsu, Kinkaku-ji'yi (Altın Köşk) inşa ettirdi
+kronoloji_japonya.js:109	1401-01-01	Yoshimitsu, Ming Çin'iyle mühürlü tabaka (kangō) ticaretini
+kronoloji_japonya.js:114	1467-06-27	Ōnin Savaşı başladı — Sengoku (Savaşan Beylikler) dönemi açı
+kronoloji_japonya.js:119	1489-01-01	Yoshimasa, Ginkaku-ji'yi (Gümüş Köşk) inşa ettirdi
+kronoloji_japonya.js:124	1543-09-23	Portekizliler Tanegaşima'ya ulaşıp ateşli silahı Japonya'ya
+kronoloji_japonya.js:129	1549-08-15	Francis Xavier, Kagoşima'ya ulaşıp Hıristiyan misyonerliğini
+kronoloji_guney_asya.js:190	1300-01-01	Nepal, Alâeddin Halacî döneminde Delhi Sultanlığı'nın himaye
+kronoloji_guney_asya.js:200	1360-01-01	Nepal, III. Fîrûz Şah Tuğluk'un hâkimiyetini kabul etti
+kronoloji_guney_asya.js:205	1382-01-01	Cayasthiti Malla vadinin tek hükümdarı oldu
+kronoloji_guney_asya.js:210	1390-01-01	Cayasthiti Malla kast ve hukuk düzenini kanunlaştırdı
+kronoloji_guney_asya.js:215	1428-01-01	Yakşa Malla tahta çıktı; Nepal en geniş sınırlarına ulaştı
+kronoloji_guney_asya.js:220	1482-01-01	Yakşa Malla'nın ölümüyle vadi üç bağımsız krallığa bölündü
+kronoloji_guney_asya.js:225	1500-01-01	Müslüman tüccarlar Katmandu'ya yerleşmeye başladı
+kronoloji_guney_asya.js:230	1600-01-01	Bâbürlü etkisi Nepal sarayının kılık kıyafet ve âdetlerine g
+kronoloji_guney_asya.js:235	1641-01-01	Pratap Malla Katmandu tahtına çıktı
+kronoloji_guney_asya.js:240	1650-01-01	Nepal-Tibet ticaret ve darphane antlaşması
+kronoloji_guney_asya.js:759	1702-01-01	Bhaktapur'da Nyatapola Tapınağı tamamlandı
+kronoloji_guney_asya.js:250	1767-01-01	Kinloch kumandasındaki İngiliz seferi Gorkha kuvvetleri karş
+kronoloji_guney_asya.js:255	1768-09-25	Pritvi Narayan Şah Katmandu'yu ele geçirdi
+kronoloji_guney_asya.js:260	1769-01-01	Patan ve Bhaktapur da alındı; vadi tek yönetimde birleşti
+kronoloji_guney_asya.js:265	1788-01-01	Nepal-Tibet savaşı başladı
+kronoloji_guney_asya.js:270	1792-10-02	Betravati Antlaşması: Çin ordusu Nepal'i barışa zorladı
+kronoloji_guney_asya.js:275	1806-04-01	Bhimsen Thapa muhtâr (başvezir) olarak iktidarı ele aldı
+kronoloji_guney_asya.js:280	1814-11-01	İngiliz-Nepal (Gorkha) Savaşı başladı
+kronoloji_guney_asya.js:290	1846-09-14	Kot Katliamı: Jung Bahadur Rana iktidarı ele geçirdi
+kronoloji_guney_asya.js:295	1854-01-01	Muluki Ain: Nepal'in ilk genel kanunnâmesi yürürlüğe girdi
+kronoloji_guney_asya.js:764	1854-06-01	Durbar Okulu açıldı: Nepal'de modern eğitimin başlangıcı
+kronoloji_guney_asya.js:300	1856-03-24	Thapathali Antlaşması Nepal-Tibet savaşını bitirdi
+kronoloji_guney_asya.js:305	1857-12-01	Nepal birlikleri Hindistan ayaklanmasında İngilizler'in yanı
+kronoloji_guney_asya.js:769	1889-01-01	Bîr Hastahanesi kuruldu: Nepal'in ilk modern hastahanesi
+kronoloji_guney_asya.js:774	1901-05-06	Gorkhapatra gazetesi çıkmaya başladı
+kronoloji_guney_asya.js:310	1901-06-26	Dev Şemşer'in devrilmesiyle Rana idaresinde reform denemesi
+kronoloji_guney_asya.js:779	1918-01-01	Tri-Chandra Koleji açıldı: Nepal'in ilk yüksek öğretim kurum
+kronoloji_guney_asya.js:784	1920-07-01	Nepal'de sati (dul yakma) yasaklandı
+kronoloji_guney_asya.js:315	1923-10-29	Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı m
+olaylar_gezginler.js:195	1845-11-15	Kokonor – Tanggula – Nagchu – Lhasa (Huc ve Gabet)
+olaylar_gezginler.js:198	1846-03-15	Lhasa – Chamdo – Batang – Litang – Dartsedo (Pekin-Lhasa Amban yol
+olaylar_gezginler.js:209	1855-01-01	Bhamo – Momein (Tengyue) – Tali – Yunnan (Kunming) kervan yolu
+olaylar_gezginler.js:226	1870-11-29	Kyakhta – Urga – Kalgan (Gobi kervan yolu; Przhevalsky)
+olaylar_gezginler.js:227	1871-03-09	Pekin – Gubeikou – Dolon-nor – Dalai-nor (Przhevalsky, ön gezi)
+olaylar_gezginler.js:228	1871-05-15	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)
+olaylar_gezginler.js:231	1873-07-26	Dingyuanying – Galpin Gobi – Urga – Kyakhta (Alashan'dan Gobi geç
+kronoloji_sinir_halef_1923_2000.js:50	1945-04-01	ABD kuvvetleri Okinawa'ya çıkıp Nimitz Bildirisi ile Japon yürütme
+kronoloji_guney_asya.js:326	1301-07-01	Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü
+kronoloji_guney_asya.js:332	1311-01-01	Calor'un düşmesiyle Racputana'nın batı direnişi kırıldı
+kronoloji_guney_asya.js:337	1326-01-01	Hammîr Singh Çitor'u geri alarak Sisodiya hânedanını kurdu
+kronoloji_guney_asya.js:342	1437-01-01	Rânâ Kumbha, Mâlvâ sultanını Sârangpûr'da yendi
+kronoloji_guney_asya.js:347	1448-01-01	Çitor'da Vijaya Stambha (Zafer Kulesi) tamamlandı
+kronoloji_guney_asya.js:720	1488-01-01	Rao Bîka Bîkâner'i kurdu
+kronoloji_guney_asya.js:352	1509-01-01	Rânâ Sangâ Mevâr tahtına çıktı
+kronoloji_guney_asya.js:362	1535-01-01	Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevh
+kronoloji_guney_asya.js:725	1547-01-01	Mîrâ Bâî'nin bhakti şiiri Racputana'da yayıldı
+kronoloji_guney_asya.js:377	1559-01-01	Rânâ Udey Singh Udeypûr'u kurdu
+kronoloji_guney_asya.js:367	1562-01-01	Amber Racası Bhâra Mel kızını Ekber Şah'a vererek Bâbürlü it
+kronoloji_guney_asya.js:730	1592-01-01	Man Singh Amber Sarayı'nı inşa ettirdi
+kronoloji_guney_asya.js:387	1597-01-19	Mahârânâ Pratap öldü
+kronoloji_guney_asya.js:392	1605-01-01	Çâvend'de Râgamâlâ dizisi resmedildi; Mevâr minyatür ekolü d
+kronoloji_guney_asya.js:422	1707-01-01	Acît Singh Codhpûr'u geri aldı
+kronoloji_guney_asya.js:427	1708-01-01	Mevâr, Mârvâr ve Amber üçlü Racput ittifakını kurdu
+kronoloji_guney_asya.js:432	1724-01-01	Savâî Cey Singh II Delhi'de ilk rasathanesini kurdu
+kronoloji_guney_asya.js:437	1727-11-29	Caypûr şehri kuruldu
+kronoloji_guney_asya.js:442	1732-01-01	Zîc-i Muhammed Şâhî tamamlandı
+kronoloji_guney_asya.js:447	1734-07-17	Hurda Konferansı: Racput devletleri Maratha baskısına karşı
+kronoloji_guney_asya.js:735	1760-01-01	Kişangarh ekolünde Bani Thani üslûbu doğdu
+kronoloji_guney_asya.js:452	1818-01-06	Mevâr İngilizler'le tâbilik antlaşması imzaladı
+kronoloji_guney_asya.js:457	1857-06-01	Racput devletleri Hindistan ayaklanmasında İngiliz idaresine
+kronoloji_guney_asya.js:740	1868-01-01	Racputana'da büyük kıtlık yaşandı
+kronoloji_sinir_dogu_500_1281.js:8954	1354-01-01	Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti
+kronoloji_hindistan.js:599	1801-04-12	Rançit Singh, Mahâracâ unvanıyla taç giydi
+kronoloji_hindistan.js:604	1830-01-01	Rançit Singh, Altın Tapınak'ı altın kaplattı
+kronoloji_hindistan.js:609	1839-06-27	Rançit Singh öldü
+kronoloji_hindistan.js:594	1799-01-01	Rançit Singh Lahor'u ele geçirdi
+olaylar_gezginler.js:238	1881-11-07	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chand
+kronoloji_guney_asya.js:40	1298-01-01	Sind üzerinden gelen Moğol akınları Delhi Sultanlığı'nı zorl
+kronoloji_guney_asya.js:45	1333-09-12	İbn Battûta İndus'u geçerek Sind'e girdi
+kronoloji_guney_asya.js:55	1351-01-01	Semmâ hânedanı Sind'de hâkimiyeti ele geçirdi
+kronoloji_guney_asya.js:60	1362-01-01	Fîrûz Şah Tuğluk'un birinci Sind seferi başarısızlıkla sonuç
+kronoloji_guney_asya.js:65	1367-01-01	İkinci sefer sonunda Semmâ Câmı Delhi'nin üstünlüğünü kabul
+kronoloji_guney_asya.js:70	1398-01-01	Timur'un Hindistan seferi Sind'i Delhi'nin denetiminden büsb
+kronoloji_guney_asya.js:75	1461-01-01	Câm Nizâmeddin (Câm Nindo) Semmâ tahtına çıktı
+kronoloji_guney_asya.js:80	1508-01-01	Câm Nizâmeddin öldü, Semmâ hânedanı çözülmeye başladı
+kronoloji_guney_asya.js:698	1509-01-01	Makli nekropolü Semmâ döneminde büyük anıt mezarlarla genişl
+kronoloji_guney_asya.js:85	1520-01-01	Şah Beg Ergun Tatta'yı ele geçirdi; Sind Türk asıllı Ergun h
+kronoloji_guney_asya.js:90	1524-01-01	Şah Beg Ergun öldü, yerine oğlu Şah Hasan geçti
+kronoloji_guney_asya.js:105	1554-01-01	Mirza Îsâ Han Tarhan Sind'de idareyi ele aldı
+kronoloji_hindistan.js:555	1554-01-01	Erguniler yıkılıp Sind'de Tarhan hanedanı kuruldu
+kronoloji_guney_asya.js:110	1555-01-01	Portekiz filosu Tatta'yı yağmalayıp yaktı
+kronoloji_guney_asya.js:115	1558-01-01	Tatta'da Dabgîr Camii inşa edildi
+kronoloji_guney_asya.js:135	1701-01-01	Kalhora hânedanı Sind'de fiilî iktidara yükseldi
+kronoloji_guney_asya.js:140	1740-01-01	Nâdir Şah Sind'i hâkimiyeti altına aldı
+kronoloji_guney_asya.js:145	1752-01-01	Sindî şairi Şah Abdüllatîf Bhitâî öldü
+kronoloji_guney_asya.js:150	1754-01-01	Ahmed Şah Dürrânî Sind'i ele geçirdi
+kronoloji_guney_asya.js:155	1772-01-01	İngiliz Doğu Hindistan Şirketi Sind'de ilk fabrikasını kurdu
+kronoloji_guney_asya.js:160	1783-01-01	Talpur sülâlesinden Mîr Feth Ali Han Sind'e hâkim oldu
+kronoloji_guney_asya.js:165	1827-01-01	Sindî şairi Sachal Sarmast öldü
+kronoloji_guney_asya.js:170	1839-02-01	İngiliz kuvvetleri Karaçi'yi işgal etti
+kronoloji_hindistan.js:197	1542-01-01	Şîr Şah Sûrî Delhi-Bengal karayolunu (bugünkü Grand Trunk Ro
+kronoloji_hindistan.js:667	1545-05-22	Şîr Şah Sûrî'nin türbesi Sâsârâm'da tamamlandı
+kronoloji_hindistan.js:831	1545-05-23	Şîr Şah Sûr, Kālincar kuşatması sırasında öldürüldü
+kronoloji_sinir_halef_1923_2000.js:225	1969-07-28	Swat Devleti Pakistan'a katıldı, Saidu Sharif, Madyan ve Kal
+olaylar_gezginler.js:143	1774-10-28	Phari – Gyantse – Tashilhunpo (Bogle, 1774)
+olaylar_gezginler.js:162	1811-11-05	Phari – Gyantse – Lhasa (Manning, 1811)
+olaylar_gezginler.js:239	1882-05-14	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)
+olaylar_gezginler.js:251	1891-06-14	Leh – Pangong – Tengri Nor – Kiating (Bower, Tibet'i kuzeyde
+kronoloji_guney_asya.js:527	1299-01-01	Ravi Varma Kulaşekhara Venâd tahtına çıktı
+kronoloji_guney_asya.js:532	1312-01-01	Ravi Varma Kulaşekhara Kançi'de imparatorluk tacını giydi
+kronoloji_guney_asya.js:791	1601-01-01	Padmanâbhapuram Sarayı'nın ahşap yapıları yükseldi
+kronoloji_guney_asya.js:796	1650-01-01	Kottârakkara'da Râmanâttam doğdu: Kathakali'nin başlangıcı
+kronoloji_guney_asya.js:538	1661-01-01	Hollandalılar Kolam'ı Portekizliler'den aldı
+kronoloji_guney_asya.js:543	1729-01-01	Marthanda Varma tahta çıktı; Travankur Krallığı kuruldu
+kronoloji_guney_asya.js:548	1741-08-10	Kolaçel Muharebesi: Travankur, Hollanda Doğu Hindistan Şirke
+kronoloji_guney_asya.js:553	1745-01-01	De Lannoy Travankur ordusunu Avrupa usulünde yeniden düzenle
+kronoloji_guney_asya.js:558	1750-01-03	Trippadidânam: kral ülkeyi Padmanâbha tapınağına bağışladı
+kronoloji_guney_asya.js:573	1809-01-11	Velu Thampi Dalavâ Kundara Bildirisi'ni okuyarak İngilizler'
+kronoloji_guney_asya.js:801	1813-01-01	Travankur'da çiçek aşısı uygulaması başladı
+kronoloji_guney_asya.js:578	1817-06-01	Rani Gouri Parvati Bai eğitim fermanını ilân etti
+kronoloji_guney_asya.js:806	1821-10-01	Kottayam'da matbaa kuruldu; Malayalam basılı kitapla tanıştı
+kronoloji_guney_asya.js:811	1837-01-01	Trivandrum Rasathanesi kuruldu
+kronoloji_guney_asya.js:816	1846-12-01	Svâti Tirunal'in ölümüyle Karnatik müziğinde bir dönem kapan
+kronoloji_guney_asya.js:583	1859-07-26	Çannâr Bildirisi: alt kastlı kadınlara üst beden örtünme hak
+kronoloji_guney_asya.js:588	1888-01-01	Travankur Kanun Meclisi kuruldu
+kronoloji_guney_asya.js:593	1891-01-01	Malayâlî Muhtırası devlet görevlerinde yerli halka pay isted
+kronoloji_sinir_dogu_500_1281.js:9398	1347-01-01	Vijayanagara İmparatorluğu egemenliğine geçti — Banavasi
+kronoloji_hindistan.js:478	1509-01-01	Krişnadevarâya, Vijayanagara tahtına çıktı

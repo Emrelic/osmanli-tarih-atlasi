@@ -35,4 +35,15 @@ konmuş olabilir — **karar Emre'nin**; kesin 97 açık iç nottur ("Gün kayna
 | 9 | 1923-10-29 Nepal (kronoloji_guney_asya.js:315) | DOĞRU | b "müzakere ediyordu", d "imzalandı (21 Aralık 1923)" — ikisi de görünür |
 | 10 | 1555-07-23 Hümâyun Delhi'yi aldı (kronoloji_hindistan.js:202) | DOĞRU | d "kesintiden bir yıl sonra"; kesinti 1540-1555 |
 
+## Site ölçümü (genel koordinatör isteği, 31.12) — kod okundu, tarayıcı açılmadı
+- **Köşeli etiket görünür:** `js/app.js` detayı `paragrafla(o.d)` ile `textContent`e basar, başta `[..]` temizleyen
+  kod yok (`js/*.js`, `arac/paketle.py` tarandı); `data/paket_09.js` "[Bâbürlü]"yü taşır ⇒ sitede görünür.
+  399 kalıp satırı (köşeli etiket, "ilgili yerleşimler", "yıl hassasiyetinde", "seyahat çizgisi") TSV'de
+  **tek sistematik bulgu** (`ic-not-gorunur-sistematik`); satır listesi `GEZI-METIN-ASYA-3112-KALIP.txt`.
+  Kalan `ic-not-gorunur?` 38 kalıp dışıdır.
+- **app'in tekilleştirdiği çiftler:** `derinKronolojiBindir` künye maddesini `KRONOLOJI_<id>` dosyasında aynı gün
+  ya da ±30 gün içinde madde varsa gizler (28 dosya, 173 künye maddesi); `cokTarafliKronolojiEkle` yalnız
+  aynı t+b'yi atlar. Bu kuralla `cift-ayni-devlet`ten ayrılan `cift-app-gizler`: Asya 6, Orta Asya 7.
+  Yani çiftlerin ezici çoğunluğu sitede GÖRÜNÜR: Asya 299 (+29 ?), Orta Asya 128 (+14 ?).
+
 Orta Asya örneklemi 7/10 idi; ikisi birlikte 16/20. `?` olanlar sınanmadı.
