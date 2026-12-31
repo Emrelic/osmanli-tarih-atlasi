@@ -1,8 +1,10 @@
 {
  "not": "DUZELT-FRANSA-0101: metni, günü değişen ya da yeni maddeler; ceviri_* dosyalarına dokunulmadı.",
  "silinen": [
+  "m-014521",
   "m-014623",
   "m-014624",
+  "m-038961",
   "m-039090"
  ],
  "maddeler": [
@@ -47,7 +49,7 @@
     "d"
    ],
    "b": "Louis Bonaparte Hollanda kralı oldu: Batav Cumhuriyeti’nin yerini Hollanda Krallığı aldı",
-   "d": "Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti. Louis 5 Haziran 1806’da kral ilan edildi. Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
+   "d": "Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti; 5 Haziran 1806’da Paris’te onu kral atadı ve Batav Cumhuriyeti krallığa dönüştü. İmparatorluğa bağlı krallık Kasım’da Kıta Ablukası’na katıldı, ama Louis’nin Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
    "eski_t": "1806-03-11"
   },
   {
@@ -121,7 +123,7 @@
     "d"
    ],
    "b": "Viyana Nihai Senedi: Huy ve Dinant Birleşik Hollanda Krallığı’nda",
-   "d": "9 Haziran 1815 Viyana Kongresi Nihai Senedi, Paris Antlaşması’nın açık bıraktığı Meuse boyunu da Hollanda Kralı I. Willem’e verdi. Huy, Dinant, Maastricht ve Roermond yeni krallığa katıldı."
+   "d": "9 Haziran 1815 Viyana Kongresi Nihai Senedi, Paris Antlaşması’nın açık bıraktığı Meuse boyunu da Hollanda Kralı I. Willem’e verdi. Huy, Dinant ve Roermond yeni krallığa katıldı."
   },
   {
    "kimlik": "m-015984",
@@ -399,7 +401,7 @@
     "d"
    ],
    "b": "Languedoc kurtuldu: Montpellier, Béziers ve Nîmes",
-   "d": "Alman 19. Ordusu Rhône’a doğru çekilirken Akdeniz kıyısındaki kentler birbiri ardına boşaldı. Montpellier ve Béziers 22, Nîmes 24 Ağustos’ta kurtuldu; Gard ilinin tamamı 28 Ağustos’ta boşaldı.",
+   "d": "Alman 19. Ordusu Rhône’a doğru çekilirken Akdeniz kıyısındaki kentler birbiri ardına boşaldı. Montpellier 21, Béziers 22, Nîmes 24 Ağustos’ta kurtuldu; Gard ilinin tamamı 28 Ağustos’ta boşaldı.",
    "yeni": true
   },
   {
@@ -894,6 +896,32 @@
    ],
    "b": "Napolyon Bard Kalesi’ni aldı: Aosta Vadisi yeniden Fransızların",
    "d": "Vadinin girişini tutan kale Fransız ordusunu durdurmuştu. Askerler dağ yolundan dolaştı, toplar gece kalenin altındaki yoldan geçirildi; kale 1 Haziran’da düştü ve yıkıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959756",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-05-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İspanyollar Santiago’yu geri aldı",
+   "d": "Carrera ile Morillo’nun on bin kişilik gücü Maucune’ün tümenini kentin dışındaki Campo de Estrella’da yendi ve Fransızları sokaklardan geçerek kovaladı. Ney Haziran başında kente bir kez daha girecek, ay bitmeden Galiçya’yı bırakacaktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959757",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-05-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Maastricht’i Hollanda birliklerine teslim etti",
+   "d": "Fransızlar Ocak’ta bölgeden çekilmiş, yalnız Maastricht ve Venlo kalelerini ellerinde tutmuştu. Müttefiklerin kuşattığı kaleler Mayıs başında hasar görmeden Hollanda birliklerine geçti.",
    "yeni": true
   }
  ]

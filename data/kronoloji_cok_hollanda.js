@@ -165,9 +165,9 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:4, dunya:2, kapsam:"dis", etiket:["hukumdar","siyaset","konu-siyasi"],
   devlet:"batav-cumhuriyeti", devletler:["batav-cumhuriyeti","fransa-cumhuriyet"], yer_id:"Amsterdam",
   gun:"5 Haziran 1806",
-  d:"Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti. Louis 5 Haziran 1806’da kral ilan edildi. Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
-  kaynak:"Parlement.com, 'De eerste koning: Koning Lodewijk Napoleon 1806-1810': \"Op 11 maart 1806 nam keizer Napoleon het besluit dat zijn broer, Louis, koning zou worden van Holland\" · TDV `hollanda`: Holland Krallığı'nın kuruluşu \"(1806)\" · Nationaal Archief, 2.01.01.07 Staatssecretarie Lodewijk Napoleon dizini: «Op 5 juni 1806 werd Lodewijk Napoleon Bonaparte … tot koning van het Koninkrijk Holland gekroond»",
-  ic_not_d:"Künye önerisi batav-cumhuriyeti 1795-1810'u (Holland Krallığı dahil) tek künye sayar (KUNYE-DUNYA-0929 önerisi). Ayrı künye açılırsa bu madde ona taşınmalı." },
+  d:"Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti; 5 Haziran 1806’da Paris’te onu kral atadı ve Batav Cumhuriyeti krallığa dönüştü. İmparatorluğa bağlı krallık Kasım’da Kıta Ablukası’na katıldı, ama Louis’nin Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
+  kaynak:"Parlement.com, 'De eerste koning: Koning Lodewijk Napoleon 1806-1810': \"Op 11 maart 1806 nam keizer Napoleon het besluit dat zijn broer, Louis, koning zou worden van Holland\" · TDV `hollanda`: Holland Krallığı'nın kuruluşu \"(1806)\" · Nationaal Archief, 2.01.01.07 Staatssecretarie Lodewijk Napoleon dizini: «Op 5 juni 1806 werd Lodewijk Napoleon Bonaparte … tot koning van het Koninkrijk Holland gekroond» · Canon van Nederland, 'Lodewijk Napoleon wordt ingehuldigd als vorst van het koninkrijk Holland' (canonvannederland.nl/nl/kalender/06/1806-06-05): «Zo wordt Lodewijk Napoleon op 5 juni 1806 in Parijs benoemd tot vorst van het Koninkrijk Holland.»; Parlement.com 'Koninkrijk Holland (1806-1810)': benoemt hij in 1806 zijn broer Lodewijk tot koning; «In november 1806 wordt het Continentaal Stelsel ingevoerd»",
+  ic_not_d:"Künye önerisi batav-cumhuriyeti 1795-1810'u (Holland Krallığı dahil) tek künye sayar (KUNYE-DUNYA-0929 önerisi). Ayrı künye açılırsa bu madde ona taşınmalı.", ic_not_ikiz:"FRANSA-0101, silinen ikiz: m-014521 1806-06-05 «Louis Bonaparte Holland Kralı oldu» (data/kronoloji_cok_hollanda.js) || FRANSA-0101, silinen ikiz: m-038961 1806-06-05 «Lodewijk Napoleon Holland Krallığı'nın kralı oldu» (data/kronoloji_hollanda_b.js)" },
 
 
 { kimlik:"m-014712","toprak":true,  t:"1813-11-30", b:"Willem Frederik Scheveningen'e çıktı — Fransız idaresinin sonu", tur:"hukumdar",
@@ -459,12 +459,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"11 Mayıs 1745'te Tournai yakınında Fontenoy'da Fransa Saksonya Mareşali komutasında Pragmatik Ordu'yu (İngiliz-Hollanda-Hannover) yendi; Fransızlar Avusturya Hollandası'nın büyük kısmını 1748'e dek işgal etti.",
   kaynak:"Britannica «Battle of Fontenoy» · ikincil" },
 
-{ kimlik:"m-014521","toprak":true,  t:"1806-06-05", b:"Louis Bonaparte Holland Kralı oldu", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],
-  devlet:"batav-cumhuriyeti", devletler:["batav-cumhuriyeti"], yer_id:"Lahey (Den Haag)",
-  gun:"5 Haziran 1806",
-  d:"Napolyon'un kardeşi Louis, 5 Haziran 1806'da Lahey'de Holland Krallığı tacını kabul etti; Batav Cumhuriyeti krallığa dönüştü (1810'a dek).",
-  kaynak:"Britannica «Louis Bonaparte» · ikincil" },
 
 { kimlik:"m-015119","toprak":false,  t:"1831-08-02", b:"On Gün Seferi — Hollanda Belçika'ya girdi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
