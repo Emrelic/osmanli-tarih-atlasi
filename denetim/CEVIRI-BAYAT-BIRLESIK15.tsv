@@ -1,0 +1,619 @@
+durum	kimlik	ceviri_id	alanlar	kuyrukta	baslik
+BAYAT	m-008256	OLAYLAR:1337-01-01:0	d	E	İzmit'in fethi
+BAYAT	m-009096	OLAYLAR:1402-07-28:0	d	E	Ankara Savaşı — Fetret Devri başladı
+BAYAT	m-009615	OLAYLAR:1444-11-10:0	d	E	Varna Zaferi
+BAYAT	m-009724	OLAYLAR:1453-05-29:0	d	E	İstanbul'un Fethi
+BAYAT	m-010005	OLAYLAR:1475-06-06:0	d	E	Kırım'ın Osmanlı himayesine girişi
+BAYAT	m-010562	OLAYLAR:1514-08-23:0	d	E	Çaldıran Zaferi
+BAYAT	m-010641	OLAYLAR:1517-01-22:0	d	E	Ridaniye — Mısır'ın fethi ve hilâfet
+BAYAT	m-011025	OLAYLAR:1538-09-28:0	d	E	Preveze Deniz Zaferi
+BAYAT	m-011463	OLAYLAR:1566-09-07:0	d	E	Zigetvar — Kanunî'nin vefatı
+BAYAT	m-012719	OLAYLAR:1669-09-06:0	d	E	Girit'in fethi tamamlandı
+BAYAT	m-013049	OLAYLAR:1699-01-26:0	d	E	Karlofça Antlaşması — ilk büyük toprak kaybı
+BAYAT	m-013536	OLAYLAR:1739-09-18:0	d	E	Belgrad Antlaşması — Belgrad, Semendire ve kuzey Sırbistan'ın geri alınışı
+BAYAT	m-013887	OLAYLAR:1774-07-21:0	d	E	Küçük Kaynarca Antlaşması
+BAYAT	m-014021	OLAYLAR:1783-04-19:0	d	E	Kırım'ın Rusya'ya ilhakı
+BAYAT	m-014340	OLAYLAR:1798-06-12:0	d	E	Malta şövalyelerinin tasfiyesi — Fransız donanmasının yoldaki durağı
+BAYAT	m-014881	OLAYLAR:1821-04-02:0	d	E	Mora'da ilk silahlı ayaklanma
+BAYAT	m-016116	OLAYLAR:1877-04-24:0	d	E	93 Harbi (1877–78 Osmanlı-Rus Savaşı)
+BAYAT	m-016158	OLAYLAR:1878-07-13:0	d	E	Berlin Antlaşması
+BAYAT	m-017357	OLAYLAR:1918-10-30:0	d	E	Mondros Mütarekesi
+BAYAT	m-943282	OLAYLAR:1922-11-04:0	d	E	Refet Paşa İstanbul’un yönetimini TBMM adına devraldı
+BAYAT	m-943283	OLAYLAR:1922-11-10:0	d	E	Lüleburgaz, Babaeski ve Kırklareli’de idare devri
+BAYAT	m-943286	OLAYLAR:1922-11-25:0	d	E	Edirne’de devir teslim protokolü
+BAYAT	m-943287	OLAYLAR:1922-11-26:0	d	E	İtilaf kuvvetleri Gelibolu’yu devretti
+BAYAT	m-008107	OLAYLAR_EK:1324-01-01:0	d	E	Akyazı ve İmralı Adası Osmanlı eline geçti (yılı bilinmiyor)
+BAYAT	m-008220	OLAYLAR_EK:1334-01-01:0	d	E	Gemlik (Kios)'in fethi
+BAYAT	m-008695	OLAYLAR_EK:1372-06-01:0	d	E	Filibe ve Eski Zağra'nın fethi
+BAYAT	m-008845	OLAYLAR_EK:1386-01-01:0	d	E	Niş'in fethi
+BAYAT	m-008874	OLAYLAR_EK:1387-04-09:0	d	E	Selanik'in ilk teslimi
+BAYAT	m-008877	OLAYLAR_EK:1387-06-08:0	d	E	Osmanlı-Ceneviz ahidnâmesi — 1352 antlaşmasının yenilenmesi
+BAYAT	m-008773	OLAYLAR_EK:1381-01-01:0	d	E	Germiyan çeyizi: Kütahya'nın katılışı
+BAYAT	m-008938	OLAYLAR_EK:1392-01-01:0	d	E	Teke ilinin ilhakı: Antalya'nın katılışı
+BAYAT	m-008950	OLAYLAR_EK:1392-11-01:0	d	E	Kastamonu'nun ilhakı
+BAYAT	m-009033	OLAYLAR_EK:1398-07-01:0	d	E	Canik kıyılarının katılışı: Samsun
+BAYAT	m-009419	OLAYLAR_EK:1425-06-01:0	d	E	Batı Anadolu beyliklerinin yeniden ilhakı: Menteşe ve Aydın
+BAYAT	m-009808	OLAYLAR_EK:1459-06-20:0	d	E	Sırbistan'ın ilhakı (Semendire'nin düşüşü)
+BAYAT	m-009831	OLAYLAR_EK:1461-06-01:0	d	E	Sinop'un katılışı
+BAYAT	m-009854	OLAYLAR_EK:1463-06-01:0	d	E	Bosna Krallığı'nın yıkılışı — Fâtih'in Bosna seferi
+BAYAT	m-009908	OLAYLAR_EK:1468-01-01:0	d	E	Karaman'ın kesin ilhakı
+BAYAT	m-009951	OLAYLAR_EK:1471-01-01:0	b,d	E	Alanya ve Anamur'un (İçel kıyısı) ilhakı
+BAYAT	m-010070	OLAYLAR_EK:1479-01-25:0	d	E	İstanbul Antlaşması — Arnavutluk ve İşkodra
+BAYAT	m-010821	OLAYLAR_EK:1526-11-10:0	b,d	E	János Szapolyai Macar kralı seçildi
+BAYAT	m-010824	OLAYLAR_EK:1526-12-17:0	d	E	I. Ferdinand Macar kralı ilân edildi — Batı ve Kuzey Macaristan Habsburg tacına
+BAYAT	m-013269	OLAYLAR_EK:1717-08-18:0	d	E	Belgrad'ın ikinci kez kaybı — Prens Eugen'in kuşatması
+BAYAT	m-014665	OLAYLAR_EK:1812-05-28:0	d	E	Bükreş Antlaşması — Besarabya'nın kaybı
+BAYAT	m-015059	OLAYLAR_EK:1829-09-14:0	d	E	Edirne Antlaşması
+BAYAT	m-016228	OLAYLAR_EK:1881-07-02:0	d	E	Teselya'nın Yunanistan'a bırakılması
+BAYAT	m-016739	OLAYLAR_EK:1908-10-05:0	d	E	Bulgaristan'ın bağımsızlığı ve Bosna'nın ilhakı
+BAYAT	m-017191	OLAYLAR_EK:1917-03-11:0	d	E	Bağdat'ın kaybı
+BAYAT	m-017462	OLAYLAR_EK:1919-05-15:0	d	E	İzmir'in işgali
+BAYAT	m-008984	OLAYLAR_EK:1394-10-10:0	d	E	Rovine Savaşı — Eflak seferi
+BAYAT	m-009562	OLAYLAR_EK:1439-08-27:0	d	E	Semendire'nin ilk alınışı
+BAYAT	m-009605	OLAYLAR_EK:1443-12-12:0	b	E	İzladi Geçidi savunması — 'Uzun Sefer'
+BAYAT	m-009612	OLAYLAR_EK:1444-08-15:0	d	E	Semendire ve Sırp kalelerinin Sırbistan'a iadesi
+BAYAT	m-016278	OLAYLAR_EK2:1884-01-01:0	d	E	Reji İdaresi kuruldu (tütün tekeli)
+BAYAT	m-008916	OLAYLAR_EK2:1390-01-15:0	d	E	Yıldırım Bayezid – Despina Hatun evliliği
+BAYAT	m-009771	OLAYLAR_EK2:1456-06-01:0	d	E	Boğdan'ın haraca bağlanışı
+BAYAT	m-011729	OLAYLAR_EK2:1583-05-09:0	d	E	Meşaleler Savaşı — Şirvan kesin olarak Osmanlı'da
+BAYAT	m-009111	OLAYLAR_EK3:1402-08-01:0	d	E	Şehzadeler arasında ülkenin bölünmesi
+BAYAT	m-009187	OLAYLAR_EK3:1406-06-01:0	d	E	İsa Çelebi'nin ortadan kalkması
+BAYAT	m-009234	OLAYLAR_EK3:1410-05-06:0	d	E	Çelebi Mehmed Bursa ve Ankara'yı yeniden aldı — Anadolu payı Süleyman Çelebi'den çıktı
+BAYAT	m-009236	OLAYLAR_EK3:1410-06-15:0	d	E	Kosmidion Savaşı
+BAYAT	m-009251	OLAYLAR_EK3:1411-02-17:0	d	E	Emîr Süleyman'ın ölümü — Musa Rumeli'ye hâkim
+BAYAT	m-009272	OLAYLAR_EK3:1413-07-05:0	d	E	Çamurlu Savaşı — birliğin yeniden kurulması
+BAYAT	m-012824	OLAYLAR_EK3:1683-07-14:0	d	E	II. Viyana Kuşatması başladı — ordu Viyana önlerinde
+BAYAT	m-012877	OLAYLAR_EK3:1686-09-02:0	b,d	E	Budin'in kaybı — 145 yıl Osmanlı elinde kalan Macar başkenti
+BAYAT	m-012896	OLAYLAR_EK3:1687-08-12:0	b	E	İkinci Mohaç (Harşan) bozgunu
+BAYAT	m-012921	OLAYLAR_EK3:1688-09-06:0	d	E	Belgrad'ın ilk kez kaybı — Kutsal İttifak kuşatması
+BAYAT	m-012942	OLAYLAR_EK3:1689-09-24:0	d	E	Niş'in kaybı — Habsburg (Macaristan Krallığı tacı) ilerleyişi, en kritik yıl
+BAYAT	m-012935	OLAYLAR_EK3:1689-08-01:0	d	E	Baden Pasarofça önünde Morava'yı geçti — Pasarofça Avusturya'ya düştü
+BAYAT	m-012944	OLAYLAR_EK3:1689-10-25:0	d	E	Orsova ve Fethülislâm Avusturya garnizonuna alındı
+BAYAT	m-012957	OLAYLAR_EK3:1690-09-27:0	d	E	Niş yeniden Osmanlı'da
+BAYAT	m-012958	OLAYLAR_EK3:1690-10-01:0	d	E	Semendire'de Avusturya birlikleri teslim oldu
+BAYAT	m-012959	OLAYLAR_EK3:1690-10-08:0	d	E	Belgrad geri alındı
+BAYAT	m-013014	OLAYLAR_EK3:1695-09-22:0	d	E	Lugoş zaferi — II. Mustafa'nın birinci Avusturya seferi
+BAYAT	m-014451	OLAYLAR_EK4:1803-05-01:0	d	E	Arnavut askerleri Mısır valisini devirdi
+BAYAT	m-014490	OLAYLAR_EK4:1805-07-03:0	d	E	Bâbıâli oldubittiyi kabul etti: Mısır valiliği fermanı
+BAYAT	m-014690	OLAYLAR_EK4:1813-01-23:0	d	E	Mekke geri alındı — hac yolu açıldı
+BAYAT	m-014762	OLAYLAR_EK4:1815-01-20:0	d	E	Bisel Muharebesi: Suûdî kuvvetleri bozguna uğradı
+BAYAT	m-014828	OLAYLAR_EK4:1818-09-09:0	d	E	Dir'iye düştü — ilk Suûdî Devleti sona erdi
+BAYAT	m-014861	OLAYLAR_EK4:1820-11-01:0	d	E	Dongola şiddetsiz Mısır ordusuna geçti (Memlükler Haziran 1820'de terk etmişti)
+BAYAT	m-014887	OLAYLAR_EK4:1821-06-14:0	d	E	Sennâr (Fûnc) Sultanlığı teslim oldu
+BAYAT	m-014957	OLAYLAR_EK4:1825-06-22:0	d	E	Tripoliçe geri alındı — Mora'nın merkezi düştü
+BAYAT	m-015337	OLAYLAR_EK4:1841-05-24:0	d	E	Ferman: Mısır valiliği Kavalalı ailesine irsî bırakıldı
+BAYAT	m-008782	OLAYLAR_EK5:1381-04-01:0	d	E	Timur Herat'ı aldı: Kert hânedanının sonu ve Horasan'ın Timurlu'ya geçişi
+BAYAT	m-008175	OLAYLAR_EK5:1329-06-01:0	b,d	E	Pelekanon (Maltepe) Savaşı ve Kocaeli kıyılarının alınması
+BAYAT	m-008361	OLAYLAR_EK5:1345-01-01:0	d	E	Karesi Beyliği'nin ilhakı: Balıkesir, Bergama, Biga, Edremit ve Erdek
+BAYAT	m-009119	OLAYLAR_EK5:1402-09-15:0	d	E	Timur Anadolu beyliklerini yeniden kurdu — Türk birliği dağıldı
+BAYAT	m-540001	OLAYLAR_EK5:1402-11-01:0	d	E	Îsâ Çelebi Marmara'nın güneyinde hâkimiyet kurdu
+BAYAT	m-009123	OLAYLAR_EK5:1402-12-20:0	d	E	Îsâ Çelebi Karesi'yi ve Bursa'yı aldı
+BAYAT	m-009138	OLAYLAR_EK5:1403-03-15:0	d	E	Timur'un Anadolu'dan çekilmesi
+BAYAT	m-009153	OLAYLAR_EK5:1404-03-01:0	d	E	Emîr Süleyman Anadolu'ya geçti: Bursa onun eline geçti
+BAYAT	m-008697	OLAYLAR_EK5:1373-01-01:0	b,d	E	Filibe'nin batısı: Tatarpazarcığı yöresi ve İhtiman'ın katılışı
+BAYAT	m-008704	OLAYLAR_EK5:1374-01-01:0	d	E	Struma ve Mesta vadileri: Petriç ve Nevrokop Osmanlı'ya bağlandı
+BAYAT	m-008831	OLAYLAR_EK5:1385-01-01:0	d	E	Makedonya'nın içine ilerleyiş: Manastır ve Ohri'nin fethi
+BAYAT	m-010059	OLAYLAR_EK5:1479-01-01:0	b	E	Taman yarımadası ile Anapa'nın katılışı
+BAYAT	m-010629	OLAYLAR_EK5:1516-12-28:0	d	E	Şeria'nın doğusu: Amman'ın Osmanlı idaresine girişi
+BAYAT	m-007674	OLAYLAR_EK5:1282-03-30:0	d	E	Sicilya Akşamı — Anjou hânedanı Sicilya adasını kaybetti
+BAYAT	m-009034	OLAYLAR_EK5:1398-07-15:0	d	E	Kadı Burhâneddin Devleti'nin yıkılışı
+BAYAT	m-009902	OLAYLAR_EK5:1467-11-10:0	d	E	Karakoyunlu Devleti'nin çöküşü: Cihan Şah'ın öldürülmesi
+BAYAT	m-008508	OLAYLAR_EK5:1354-03-02:0	d	E	Gelibolu'nun alınışı — Rumeli'de kalıcı köprübaşı
+BAYAT	m-008844	OLAYLAR_EK5:1385-09-18:0	d	E	Savra Savaşı — Arnavutluk kapılarının açılması
+BAYAT	m-008959	OLAYLAR_EK5:1393-06-01:0	d	E	Amasya'nın Osmanlı topraklarına katılması
+BAYAT	m-009756	OLAYLAR_EK5:1456-01-01:0	b,d	E	Kuzey Ege adalarının alınışı: İmroz ve Taşoz
+BAYAT	m-009759	OLAYLAR_EK5:1455-06-01:0	b,d	E	Kosova'nın fethi: Priştine'nin ve Yenipazar yöresinin alınması
+BAYAT	m-010211	OLAYLAR_EK5:1491-05-01:0	d	E	Osmanlı-Memlük barışı — Tunus arabuluculuğu
+BAYAT	m-010609	OLAYLAR_EK5:1516-08-02:0	d	E	Aden kuşatmasının başarısızlığı: Portekiz'e karşı ilk Kızıldeniz teşebbüsü
+BAYAT	m-010664	OLAYLAR_EK5:1517-07-06:0	d	E	Hicaz'ın savaşsız katılışı: Mekke Şerifi'nin oğlu Ebû Nümeyy'in bîatı
+BAYAT	m-010564	OLAYLAR_EK5:1514-09-06:0	d	E	Yavuz Sultan Selim'in Tebriz'e girişi
+BAYAT	m-010671	OLAYLAR_EK5:1518-01-01:0	d	E	Erzurum Osmanlı idaresine katıldı — Doğu Anadolu'da Safevî nüfuzu kırıldı
+BAYAT	m-011375	OLAYLAR_EK5:1560-05-14:0	d	E	Cerbe Deniz Zaferi
+BAYAT	m-011595	OLAYLAR_EK5:1574-12-22:0	d	E	II. Selim'in ölümünün ilânı ve III. Murad'ın cülûsu
+BAYAT	m-012345	OLAYLAR_EK5:1635-08-08:0	d	E	IV. Murad'ın Revan'ı fethi
+BAYAT	m-012627	OLAYLAR_EK5:1660-08-27:0	d	E	Varad'ın (Oradea) fethi
+BAYAT	m-012658	OLAYLAR_EK5:1664-08-01:0	d	E	Sen Gotar (St. Gotthard) Muharebesi
+BAYAT	m-012972	OLAYLAR_EK5:1691-06-23:0	d	E	II. Ahmed'in tahta çıkışı
+BAYAT	m-013192	OLAYLAR_EK5:1711-07-21:0	d	E	Prut Antlaşması — Azak ve Taygan'ın geri alınması
+BAYAT	m-013211	OLAYLAR_EK5:1713-06-24:0	d	E	Rusya ile Edirne Antlaşması
+BAYAT	m-013258	OLAYLAR_EK5:1716-10-13:0	d	E	Temeşvar'ın (Timişvar) Avusturya'ya kaybı
+BAYAT	m-013260	OLAYLAR_EK5:1716-11-16:0	d	E	Haram (Yeni Palanka) kalesinin Avusturya'ya teslimi — Banat'ın Tuna kıyısı elden çıktı
+BAYAT	m-013368	OLAYLAR_EK5:1724-06-24:0	d	E	İstanbul Mukāsemenâmesi — İran'ın Rusya ile paylaşılması
+BAYAT	m-013435	OLAYLAR_EK5:1732-01-08:0	d	E	Ahmed Paşa Antlaşması — Batı İran'ın büyük bölümünün iadesi
+BAYAT	m-013502	OLAYLAR_EK5:1737-07-11:0	d	E	Özi (Ochakov) Kalesi'nin Ruslara düşüşü
+BAYAT	m-013663	OLAYLAR_EK5:1754-12-13:0	d	E	I. Mahmud'un ölümü ve III. Osman'ın cülûsu
+BAYAT	m-013908	OLAYLAR_EK5:1775-05-07:0	d	E	Bukovina'nın (Kuzey Boğdan) Avusturya'ya terki
+BAYAT	m-014159	OLAYLAR_EK5:1791-08-04:0	d	E	Ziştovi Antlaşması — Avusturya cephesinin kapanması
+BAYAT	m-014179	OLAYLAR_EK5:1792-01-10:0	d	E	Yaş Antlaşması — Kırım'ın kesin kaybı ve Turla sınırı
+BAYAT	m-015461	OLAYLAR_EK5:1849-01-01:0	d	E	Tihâme sahiline dönüş: Hudeyde, Zebîd ve Moha'nın alınması
+BAYAT	m-015821	OLAYLAR_EK5:1865-01-01:0	d	E	Sevâkin, Masavva ve Dahlak'ın Mısır'a bağlanması
+BAYAT	m-015873	OLAYLAR_EK5:1867-04-18:0	d	E	Belgrad ve Sırbistan kalelerindeki son Osmanlı garnizonlarının çekilmesi
+BAYAT	m-015904	OLAYLAR_EK5:1868-01-04:0	d	E	Girit Nizamnâmesi: adaya geniş idarî imtiyazlar
+BAYAT	m-016141	OLAYLAR_EK5:1878-01-04:0	d	E	Sofya'nın Rus kuvvetlerince işgali
+BAYAT	m-016760	OLAYLAR_EK5:1909-04-27:0	d	E	Hareket Ordusu ve II. Abdülhamid'in hal'i: V. Mehmed Reşad'ın cülûsu
+BAYAT	m-016850	OLAYLAR_EK5:1912-10-18:0	d	E	Uşi Antlaşması: Trablusgarp ve Bingazi'nin İtalya'ya terki
+BAYAT	m-016929	OLAYLAR_EK5:1913-09-29:0	d	E	İstanbul Antlaşması: Bulgaristan ile barış ve Edirne'nin tescili
+BAYAT	m-017005	OLAYLAR_EK5:1914-10-29:0	d	E	Karadeniz Baskını: Osmanlı donanmasının Rus limanlarını bombalaması
+BAYAT	m-017269	OLAYLAR_EK5:1918-02-10:0	d	E	II. Abdülhamid'in Beylerbeyi Sarayı'nda vefatı
+BAYAT	m-017663	OLAYLAR_EK5:1921-10-20:0	d	E	Ankara İtilâfnâmesi: Fransa ile barış ve güney cephesinin kapanması
+BAYAT	m-017714	OLAYLAR_EK5:1922-10-11:0	d	E	Mudanya Mütarekesi: İstanbul ve Boğazlar'ın savaşsız devri
+BAYAT	m-010936	OLAYLAR_EK5:1534-06-01:0	d	E	Kars'ın alınması ve kuzeydoğu sınırının açılması
+BAYAT	m-011058	OLAYLAR_EK5:1540-10-03:0	d	E	Anabolu (Nauplion) ve Benefşe'nin (Monemvasia) antlaşmayla devralınması
+BAYAT	m-011113	OLAYLAR_EK5:1544-09-01:0	b,d	E	Budin'in kuzey savunma kuşağı: Vaç ve Hatvan
+BAYAT	m-946230	OLAYLAR_EK5:1543-01-01:0	b,d	E	Baç'a Osmanlı garnizonu yerleşti
+BAYAT	m-011152	OLAYLAR_EK5:1548-07-27:0	d	E	İkinci İran Seferi ve Tebriz'in yeniden alınması
+BAYAT	m-011270	OLAYLAR_EK5:1555-01-01:0	d	E	İbrim ve Nübye sınırının güneye taşınması
+BAYAT	m-011287	OLAYLAR_EK5:1555-09-27:0	d	E	Bicâye'nin (Bougie) İspanyollardan alınması
+BAYAT	m-010115	OLAYLAR_EK5:1482-01-01:1	d	E	Zaklise'nin (Zakynthos) yıllık haraç karşılığı Venedik'e bırakılması
+BAYAT	m-010357	OLAYLAR_EK5:1500-12-24:0	d	E	Kefalonya ve İthaki'nin kaybı
+BAYAT	m-010749	OLAYLAR_EK5:1522-05-29:0	d	E	Knin'in fethi
+BAYAT	m-013239	OLAYLAR_EK5:1715-07-20:0	d	E	Anabolu'nun fethi — Mora'nın kilit kalesi
+BAYAT	m-013241	OLAYLAR_EK5:1715-08-16:0	d	E	Koron'un teslimi — Mora seferinin tamamlanması
+BAYAT	m-013244	OLAYLAR_EK5:1715-09-07:0	d	E	Çuha Adası'nın (Kythira) alınışı
+BAYAT	m-013278	OLAYLAR_EK5:1718-07-21:0	d	E	Pasarofça Antlaşması — Mora kazanıldı, Belgrad ve Banat kaybedildi
+BAYAT	m-013371	OLAYLAR_EK5:1724-08-31:0	d	E	Hemedan'ın fethi
+BAYAT	m-014183	OLAYLAR_EK5:1792-02-12:0	d	E	Vehrân'ın (Oran) İspanyollarca boşaltılması ve Cezayir'e devri
+BAYAT	m-011205	OLAYLAR_EK5:1551-11-06:0	d	E	Lipova (Lippa) şehri Castaldo'nun Avusturya ordusunun eline geçti — kale 5 Aralık'ta teslim oldu
+BAYAT	m-012919	OLAYLAR_EK5:1688-06-22:0	d	E	Lipova (Lippa) Caraffa'ya teslim oldu — Avusturya eline geçti
+BAYAT	m-016883	OLAYLAR_EK5:1912-11-25:0	d	E	Sakız'a Yunan çıkarması
+BAYAT	m-016868	OLAYLAR_EK5:1912-10-30:0	d	E	Taşoz'un Yunanistan'ca işgali
+BAYAT	m-970107	OLAYLAR_EK5:1729-12-01:0	d	E	Nâdir Galzayları Şiraz’dan çıkardı
+BAYAT	m-013418	OLAYLAR_EK6:1730-08-12:0	b,d	E	Nâdir'in taarruzu: Tebriz, Hemedan, Kirmanşah, Merâga ve Kasr-ı Şîrîn'in kaybı
+BAYAT	m-008118	OLAYLAR_EK6:1325-01-01:0	d	E	Konuralp'in Bolu yöresini fethi — Mudurnu, Konurapa ve Bolu
+BAYAT	m-008221	OLAYLAR_EK6:1334-01-01:0	d	E	Marmara'nın güneyindeki Bizans kasabalarının alınışı — Mihaliç, Kirmasti, Gölyazı
+BAYAT	m-010308	OLAYLAR_EK6:1499-01-01:0	d	E	Karadağ'ın Osmanlı idaresine bağlanması — Cetinje
+BAYAT	m-012019	OLAYLAR_EK6:1604-06-08:0	d	E	Revan'ın Şah Abbas'a kaybı
+BAYAT	m-012722	OLAYLAR_EK6:1670-01-01:0	d	E	Lahsa'nın Benî Hâlid Emirliği'ne kaybı
+BAYAT	m-012855	OLAYLAR_EK6:1684-09-29:0	d	E	Preveze ve Vonitsa'nın Venedik'e kaybı — Epir kıyısının açılışı
+BAYAT	m-012875	OLAYLAR_EK6:1686-07-10:0	d	E	Modon'un Venedik'e kaybı
+BAYAT	m-012885	OLAYLAR_EK6:1686-10-23:0	d	E	Segedin'in kaybı
+BAYAT	m-012909	OLAYLAR_EK6:1687-12-17:0	d	E	Eğri'nin kaybı
+BAYAT	m-012931	OLAYLAR_EK6:1689-02-03:0	d	E	Zigetvar'ın kaybı
+BAYAT	m-014520	OLAYLAR_EK6:1806-05-27:0	d	E	Dubrovnik Cumhuriyeti'nin sonu — Fransız işgali
+BAYAT	m-014923	OLAYLAR_EK6:1822-12-12:0	d	E	Anabolu'nun (Nauplion) isyancılara kaybı
+BAYAT	m-015087	OLAYLAR_EK6:1830-07-05:0	d	E	Cezayir'in Fransız işgali — üç yüz yıllık ocağın sonu
+BAYAT	m-015580	OLAYLAR_EK6:1854-12-02:0	b,d	E	Tuggurt'un işgali — Fransız işgali Sahra vahalarında
+BAYAT	m-016322	OLAYLAR_EK6:1885-02-05:0	d	E	Masavva'nın İtalyan işgali — Kızıldeniz'in batı kıyısının kaybı
+BAYAT	m-016834	OLAYLAR_EK6:1912-05-12:0	d	E	Onikiada'nın İtalyan işgali
+BAYAT	m-016894	OLAYLAR_EK6:1913-03-06:0	d	E	Yanya'nın düşüşü — Epir'in ve Parga'nın kaybı
+BAYAT	m-017553	OLAYLAR_EK6:1920-05-27:0	d	E	Gümülcine'nin işgali — Batı Trakya'nın kaybı
+BAYAT	m-009801	OLAYLAR_EK6:1458-08-06:0	d	E	Gördüs'ün (Korint) fethi
+BAYAT	m-930204	OLAYLAR_EK6:1815-01-07:0	d	E	Cenova Sardinya-Piyemonte Krallığı'na devredildi
+BAYAT	m-014507	OLAYLAR_ILIRYA0072:1806-01-01:0	d	E	Kvarner adalarının Napolyon İtalya Krallığı'na, Boka Kotorska'nın Rus idaresine geçişi
+BAYAT	m-014680	OLAYLAR_ILIRYA0072:1813-01-01:0	d	E	Avusturya'nın İlirya Eyaletleri'ni ve Dalmaçya'yı geri alması — Napolyon idaresinin sonu
+BAYAT	m-013955	OLAYLAR_ILIRYA0072:1779-01-01:0	d	E	Suûdî-Vehhâbî güçlerinin Hâil emirliğini ele geçirmesi — yönetim Abde aşiretinden İbn Ali ailesindeydi
+BAYAT	m-011553	OLAYLAR_EK7:1572-06-13:0	d	E	Kılıç Ali Paşa'nın yeniden kurduğu donanma denize indi
+BAYAT	m-012214	OLAYLAR_EK7:1622-05-20:1	d	E	I. Mustafa'nın ikinci kez tahta çıkarılması
+BAYAT	m-014578	OLAYLAR_EK7:1808-07-28:1	d	E	II. Mahmud tahta çıktı
+BAYAT	m-017544	OLAYLAR_EK7:1920-04-23:0	d	E	Türkiye Büyük Millet Meclisi'nin açılışı
+BAYAT	m-008863	OLAYLAR_EK7:1387-01-01:0	d	E	Timur'un İran'ın büyük bölümünü hakimiyeti altına alması
+BAYAT	m-010367	OLAYLAR_EK7:1501-07-01:0	d	E	Şah İsmail'in Tebriz'i alması: Safevî Devleti'nin kuruluşu
+BAYAT	m-013463	OLAYLAR_EK7:1735-03-21:0	d	E	Gence Antlaşması: Derbend ve Bakü'nün İran'a iadesi
+BAYAT	m-016634	OLAYLAR_EK7:1902-01-15:0	d	E	Abdülazîz b. Suûd'un Riyad'ı Reşîdîler'den geri alması
+BAYAT	m-011265	OLAYLAR_EK8:1554-08-22:0	d	E	Şehrizor'un fethi — Zalm Kalesi'nin alınışı
+BAYAT	m-011754	OLAYLAR_EK8:1586-01-01:0	d	E	Nahçıvan ve Ordubad'ın Osmanlı idaresine girmesi
+BAYAT	m-012000	OLAYLAR_EK8:1603-03-01:0	d	E	Deli Hasan Paşa isyanı ve Bosna beylerbeyiliğiyle yatıştırılması
+BAYAT	m-012595	OLAYLAR_EK8:1657-11-12:0	d	E	Limni ve Semadirek'in geri alınışı
+BAYAT	m-015079	OLAYLAR_EK8:1830-02-03:0	d	E	Londra Protokolü — Yunanistan'ın bağımsızlığının tanınması
+BAYAT	m-017579	OLAYLAR_EK8:1920-08-10:0	d	E	Sevr Antlaşması — imparatorluğun paylaşım metni
+BAYAT	m-016458	OLAYLAR_EK8:1893-02-18:0	d	E	I. George Tupou'nun ölümü, II. George Tupou'nun tahta çıkışı (Tonga)
+BAYAT	m-017587	OLAYLAR_EK8:1920-09-02:0	d	E	Kızıl Ordu Buhara şehrine girdi — son emir Âlim Han tahttan uzaklaştırıldı
+BAYAT	m-016274	OLAYLAR_EK9:1883-11-05:0	d	E	Şeykan bozgunu — Hicks Paşa ordusunun yok edilişi
+BAYAT	m-016279	OLAYLAR_EK9:1884-01-01:0	d	E	Zeyla ve Somali sahilinin İngiliz idaresine geçişi
+BAYAT	m-010073	OLAYLAR_EK10:1479-08-01:0	d	E	İyon adalarının fethi — Tocco düklüğünün sonu: Ayamavra, Kefalonya, Zaklise, İthaki
+BAYAT	m-010116	OLAYLAR_EK10:1482-01-01:0	d	E	Crnojeviç Zetası'nın tâbiiyeti ve Cetinje'nin merkez oluşu
+BAYAT	m-010146	OLAYLAR_EK10:1484-08-04:0	d	E	Akkirman'ın fethi — Dinyester ağzı ve Boğdan'ın Karadeniz kapısının kapanışı
+BAYAT	m-010319	OLAYLAR_EK10:1499-08-26:0	d	E	İnebahtı'nın teslimi — Korint körfezinin ağzı Venedik'ten alınıyor
+BAYAT	m-011862	OLAYLAR_EK10:1594-08-28:0	d	E	Boğdan ve Erdel Kutsal İttifak'a yöneldi — Erdel'de Osmanlı yanlısı beyler tasfiye edildi
+BAYAT	m-013212	OLAYLAR_EK10:1713-06-24:0	d	E	Hotin'in Boğdan'dan koparılması — voyvodalığın ortasında doğrudan Osmanlı sancağı
+BAYAT	m-009491	OLAYLAR_EK10:1433-01-01:0	d	E	Toplice bölgesi (Kurşunlu, Ürküp) Osmanlı hâkimiyetine girdi
+BAYAT	m-016122	OLAYLAR_EK10:1877-05-21:0	d	E	Romanya'nın bağımsızlığını ilân etmesi — Eflak-Boğdan tâbiliğinin sonu
+BAYAT	m-015130	OLAYLAR_EK10:1832-01-01:0	d	E	İzdin (Lamia) Yunanistan sınırları içinde kaldı — Arta-Volos hattı
+BAYAT	m-016843	OLAYLAR_EK10:1912-10-08:0	d	E	I. Balkan Savaşı'nın başlaması — Karadağ'ın savaş ilânı
+BAYAT	m-016858	OLAYLAR_EK10:1912-10-23:0	d	E	Şark Ordusu'nun bozgunu ve Çatalca hattına çekiliş — Kumanova yenilgisi
+BAYAT	m-009307	OLAYLAR_EK10:1416-01-01:0	d	E	Babadağı ve çevresinin Osmanlı'ya geçişi — Mircea ile oğlu Mihail yenildi
+BAYAT	m-009344	OLAYLAR_EK10:1420-01-01:0	d	E	Aşağı Tuna'nın kapanması — Yergöğü ve Turnu'nun ilhakı
+BAYAT	m-010371	OLAYLAR_EK11:1502-01-01:0	d	E	Erzurum ve Van havzası Safevî'ye geçti — Akkoyunlu'nun kuzey kanadı çöktü
+BAYAT	m-010386	OLAYLAR_EK11:1503-01-01:0	d	E	Murad Bey'in Hemedan yenilgisi: Irâk-ı Acem ve Fars Safevî'ye geçti
+BAYAT	m-012404	OLAYLAR_EK11:1640-12-01:0	d	E	Restauração: Portekiz bağımsızlığını geri aldı
+BAYAT	m-013611	OLAYLAR_EK11:1747-06-20:0	d	E	Nâdir Şah'ın öldürülmesi — Afşar hâkimiyetinin dağılışı
+BAYAT	m-014274	OLAYLAR_EK11:1796-01-01:0	d	E	Kaçar hânedanının İran'a hâkim oluşu
+BAYAT	m-009319	OLAYLAR_EK13:1417-01-01:0	d	E	Bahreyn adalarının Cebrîler'in eline geçmesi
+BAYAT	m-011354	OLAYLAR_EK13:1559-01-01:0	d	E	Osmanlı'nın Bahreyn seferi — körfezde Portekiz'e karşı son büyük hamle
+BAYAT	m-015739	OLAYLAR_EK13:1861-05-21:0	d	E	Bahreyn'in İngiltere ile antlaşması — körfezde himaye düzenine giriş
+BAYAT	m-011918	OLAYLAR_EK14:1598-04-09:0	d	E	Yeni Cami'nin (Eminönü) temelinin atılması
+BAYAT	m-011619	OLAYLAR_EK14:1577-01-01:1	d	E	Azapkapı (Sokullu Mehmed Paşa) Camii'nin yaptırılması
+BAYAT	m-015505	OLAYLAR_EK14:1850-06-01:0	d	E	1850 Ticaret Kanunnâmesi'nin kabulü
+BAYAT	m-012927	OLAYLAR_EK15:1689-01-01:0	d	E	Mevlây İsmâil'in el-Arâiş'i İspanyollardan geri alışı
+BAYAT	m-007960	OLAYLAR_EK16:1308-01-01:0	d	E	Aydınoğulları Beyliği'nin kuruluşu — İzmir, Ayasuluk, Tire'nin alınışı
+BAYAT	m-008036	OLAYLAR_EK16:1315-01-01:0	d	E	İstanköy'ün (Kos) Saint Jean şövalyelerince alınması
+BAYAT	m-945201	OLAYLAR_EK16:1417-01-01:0	d	E	Çelebi Mehmed Ilgaz'a kadar ilerledi — Bolu yöresi Osmanlı'da
+BAYAT	m-009540	OLAYLAR_EK16:1438-01-01:0	d	E	Kazan Hanlığı'nın kuruluşu — Uluğ Muhammed Han'ın Altınorda'dan ayrılışı
+BAYAT	m-010989	OLAYLAR_EK16:1537-01-01:0	d	E	Norveç'in Danimarka tacına bağlı bir eyalete indirgenmesi
+BAYAT	m-014323	OLAYLAR_EK16:1797-10-17:0	d	E	Campo Formio Antlaşması — Venedik'in Avusturya ve Fransa arasında paylaşılması
+BAYAT	m-016681	OLAYLAR_EK16:1905-06-07:0	d	E	Norveç-İsveç Birliği'nin feshi — Storting'in tek taraflı bağımsızlık ilânı
+BAYAT	m-010597	OLAYLAR_EK16:1516-01-23:0	d	E	Alçak Ülkeler'in İspanya tacına bağlanması — Ferdinand'ın ölümü, Şarlken'in tahta çıkışı
+BAYAT	m-014216	OLAYLAR_EK16:1793-01-23:0	d	E	İkinci Taksim: Rusya Minsk, Kamaniçe ve Sağ Yaka Ukrayna'yı, Prusya Gdańsk, Toruń ve Poznań'ı aldı
+BAYAT	m-016303	OLAYLAR_EK16:1884-07-14:0	d	E	Britanya'nın kuzey Somali kıyısında himaye kurması — Somaliland'ın başlangıcı
+BAYAT	m-016668	OLAYLAR_EK16:1905-01-01:0	d	E	İtalyan Somalisi'nin doğrudan devlet yönetimine geçişi — Benadir Şirketi'nin tasfiyesi
+BAYAT	m-011393	OLAYLAR_EK16:1561-11-28:0	d	E	Vilnius Antlaşması — Livonya Konfederasyonu dağıldı, Kurland ve Livonya Lehistan-Litvanya'ya bağlandı (Riga şehri dışında)
+BAYAT	m-012158	OLAYLAR_EK16:1617-03-09:0	d	E	Stolbova Antlaşması — Rusya Baltık kıyısını (İngriya) İsveç'e kaybetti
+BAYAT	m-012172	OLAYLAR_EK16:1618-12-11:0	d	E	Deulino Mütarekesi — Smolensk, Çernigov ve Novgorod-Seversk Lehistan'a bırakıldı
+BAYAT	m-012558	OLAYLAR_EK16:1654-01-18:0	d	E	Pereyaslav Radası — Zaporojye Kazakları Rus çarına bağlılık yemini etti
+BAYAT	m-013103	OLAYLAR_EK16:1703-05-27:0	d	E	St. Petersburg'un kuruluşu — Rusya'nın Batı'ya açılan penceresi
+BAYAT	m-014314	OLAYLAR_EK16:1797-06-14:0	d	E	Cenova Cumhuriyeti'nin sonu — Napolyon Ligurya Cumhuriyeti'ni kurdu
+BAYAT	m-014614	OLAYLAR_EK16:1810-03-04:0	d	E	İmereti Krallığı'nın ilhakı — Kral II. Solomon tahttan indirildi
+BAYAT	m-008371	OLAYLAR_EK16:1346-01-01:0	d	E	Danimarka Kuzey Estonya'yı (Reval ve Narva) Livonya Tarikatı'na sattı
+BAYAT	m-010548	OLAYLAR_EK16:1514-07-31:0	d	E	Smolensk Moskova'ya teslim oldu — III. Vasili şehre girdi
+BAYAT	m-008315	OLAYLAR_EK16:1341-01-01:0	b,d	E	Nijni Novgorod-Suzdal Büyük Knezliği kuruldu — Altın Orda, Nijni Novgorod'u Konstantin Vasilyeviç'e verdi
+BAYAT	m-018333	OLAYLAR_EK16:1944-07-03:0	d	E	Kızıl Ordu Minsk'i geri aldı — Bagration Harekâtı
+BAYAT	m-014257	OLAYLAR_EK16:1795-03-28:0	d	E	Kurland ve Semigallia Dükalığı Rusya'ya katıldı — son dük Peter von Biron vazgeçti
+BAYAT	m-017452	OLAYLAR_EK16:1919-04-21:0	d	E	Polonya kuvvetleri Vilnius'u (Wilno) Sovyetlerden aldı
+BAYAT	m-018042	OLAYLAR_EK16:1939-03-22:0	d	E	Litvanya Alman ültimatomunu kabul etti — Memel Bölgesi Almanya'ya devredildi
+BAYAT	m-007951	OLAYLAR_EK16:1307-01-01:0	d	E	Polotsk Knezliği Litvanya Büyük Dükalığı'na geçti
+BAYAT	m-017228	OLAYLAR_EK16:1917-09-03:0	d	E	Riga Alman 8. Ordusu'nca alındı
+BAYAT	m-017685	OLAYLAR_EK16:1922-02-28:0	d	E	İngiltere Mısır üzerindeki himayeyi kaldırıp Mısır'ı bağımsız ilân etti
+BAYAT	m-012162	OLAYLAR_EK17:1617-11-22:0	d	E	Yeni padişah I. Mustafa: solgun çehreli, dalgın bakışlı bir 'kafes' mahpusu tahtta
+BAYAT	m-012385	OLAYLAR_EK17:1638-12-24:0	d	E	Kemankeş Kara Mustafa Paşa sadrazam oldu — mali ıslahat dönemi başladı
+BAYAT	m-013375	OLAYLAR_EK17:1725-01-01:0	d	E	Otuz iki kişilik ilim/tercüme heyeti kuruldu
+BAYAT	m-011312	OLAYLAR_EK17:1557-01-01:0	b	E	Habeş Eyaleti'nde Kızıldeniz kıyısının Osmanlı idaresine girişi (eyalet 1555'te kuruldu)
+BAYAT	m-013517	OLAYLAR_EK17:1738-08-01:0	d	E	Semendire'nin Habsburg (Macaristan Krallığı tacı) elinden geri alınışı — 1737-39 Savaşı
+BAYAT	m-012915	OLAYLAR_EK17:1688-01-17:0	b,d	E	Munkács (Mukacheve) kalesinin iki yılı aşkın kuşatma sonrası Avusturya'ya teslimi
+BAYAT	m-008358	OLAYLAR_EK20:1344-10-28:0	d	E	İzmir Limanı'nın Haçlı donanmasına kaybı — Aydınoğulları'nın deniz gücü kırıldı
+BAYAT	m-008620	OLAYLAR_EK20:1366-01-01:0	d	E	Karamanoğlu Alâeddin Bey Konya, Aksaray ve Niğde'yi Karaman topraklarına kattı
+BAYAT	m-991320	OLAYLAR_EK20:1467-01-01:0	b,d	E	Uzun Hasan Kars'ı aldı
+BAYAT	m-010884	OLAYLAR_EK20:1530-03-24:0	d	E	Malta ve Trablus Saint Jean şövalyelerine verildi — Rodos'tan sürülen tarikatın yeni üssü
+BAYAT	m-013794	OLAYLAR_EK20:1768-05-15:0	d	E	Korsika Ceneviz'den Fransa'ya satıldı — Versailles Antlaşması
+BAYAT	m-010189	OLAYLAR_EK20:1489-03-04:0	d	E	Cem Sultan Roma'ya getirildi — rehin diplomasisi ve yıllık 40.000 duka
+BAYAT	m-014558	OLAYLAR_EK20:1807-07-09:0	d	E	Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu
+BAYAT	m-012510	OLAYLAR_EK20:1648-10-24:0	d	E	Vestfalya Barışı — Otuzyıl savaşları sona erdi, Kutsal Roma'nın birliği çözüldü
+BAYAT	m-014641	OLAYLAR_EK21:1811-04-01:0	d	E	Niğbolu'nun geri alınışı — altı aylık Rus işgali sona erdi
+BAYAT	m-014643	OLAYLAR_EK21:1811-05-01:0	d	E	Silistre'nin tahliyesi — Tuna'nın orta kalesi surları yıkılarak bırakıldı
+BAYAT	m-010473	OLAYLAR_EK21:1509-01-01:0	d	E	Şah İsmâil'in Derbend'i alışı — Safevî hâkimiyeti Kafkas kapısına ulaştı
+BAYAT	m-010990	OLAYLAR_EK21:1537-01-01:0	d	E	Kars'ın Osmanlı topraklarına kesin katılışı — doğu serhaddinin çivisi
+BAYAT	m-009077	OLAYLAR_SENKRON_0930:1401-01-01:0	d	E	Divriği, Timur tehlikesi yüzünden yeniden Memlükler'e verildi
+BAYAT	m-009525	OLAYLAR_SENKRON_0930:1436-01-01:0	d	E	Memlükler Antep'te Dulkadırlılar'ı yendi; Besni Memlük idaresine döndü (yaklaşık)
+BAYAT	m-012186	OLAYLAR_SENKRON_0930:1619-11-01:0	d	E	Bethlen Gábor Szatmár ilini denetimine aldı
+BAYAT	m-012770	OLAYLAR_SENKRON_0930:1676-09-19:0	d	E	Doroşenko Çehrin'i Samoyloviç'e teslim etti
+BAYAT	m-011506	OLAYLAR_2S_0918:1569-07-01:0	d	E	Lublin Birliği — Polonya ile Litvanya tek devlette birleşti (Rzeczpospolita)
+BAYAT	m-010577	OLAYLAR_2S_0918:1515-04-01:0	d	E	Portekiz, Hürmüz Boğazı kıyılarındaki hâkimiyetini tamamladı
+BAYAT	m-016220	OLAYLAR_2S_0918:1881-03-26:0	d	E	Romanya Krallığı ilan edildi — Prenslik Krallığa dönüştü
+BAYAT	m-009841	OLAYLAR_2S_0918:1462-01-01:0	d	E	Akkoyunlu Uzun Hasan, Hısnıkeyfâ Eyyûbî kolunu ortadan kaldırdı
+BAYAT	m-009204	OLAYLAR_2S_0918:1408-01-01:0	d	E	Erzurum ve Aşkale bölgesi Karakoyunlu-Timurlu çekişmesinde el değiştirdi
+BAYAT	m-008096	OLAYLAR_2S_0918:1322-01-01:0	b,d	E	Gazi Çelebi'nin ölümünden sonra Sinop Candaroğulları'na geçti
+BAYAT	m-008921	OLAYLAR_2S_0918:1390-06-01:0	d	E	I. Tvrtko Dalmaçya kıyı şehirlerinin (Šibenik dahil) hâkimiyetini aldı
+BAYAT	m-008559	OLAYLAR_2S_0918:1358-05-27:0	d	E	Višegrad Ayrıcalığı — Dubrovnik Macar kralı I. Lajos'a bağlandı
+BAYAT	m-014795	OLAYLAR_ORTADOGU_0919:1816-01-01:0	d	E	Mısır garnizonları güney Hicaz'da Türabe, Bîşe ve Rânye'den çekildi
+BAYAT	m-010748	OLAYLAR_2S_0919:1522-01-01:0	d	E	Bagirmi Sultanlığı kuruldu
+BAYAT	m-011342	OLAYLAR_2S_0919:1558-01-01:0	d	E	Rusya Livonya'yı istilâ etti, Dorpat düştü
+BAYAT	m-011687	OLAYLAR_2S_0919:1580-04-10:0	d	E	Zamość'ın kuruluş (lokasyon) belgesi
+BAYAT	m-013634	OLAYLAR_2S_0919:1750-01-01:1	d	E	Kaçar Muhammed Hasan Han bağımsızlığını ilân etti; Mâzenderan ve Gîlân'ı aldı
+BAYAT	m-599001	OLAYLAR_2S_0919:1336-07-01:0	d	E	Sutayoğulları Diyarbekir, Musul ve Erzurum arasında hâkimiyet kurdu
+BAYAT	m-016612	OLAYLAR_2S_0919:1901-09-02:0	d	E	İngilizler Yola'yı aldı — Adamava'nın batısı Kuzey Nijerya'ya katıldı
+BAYAT	m-016905	OLAYLAR_2S0920:1913-05-14:0	d	E	Karadağ İşkodra'yı boşalttı; büyük devletlerin uluslararası kolordusu şehre girdi
+BAYAT	m-016916	OLAYLAR_2S0920:1913-05-05:0	d	E	İbn Suud Lahsa'yı aldı — Osmanlı'nın Körfez kıyısındaki hâkimiyetinin sonu
+BAYAT	m-012912	OLAYLAR_SENUSI_0919:1688-01-01:0	d	E	Orsova'nın Veterani komutasındaki Avusturya kuvvetlerince işgali
+BAYAT	m-009649	OLAYLAR_SESSIZBORC0919:1448-01-01:0	d	E	Stjepan Vukčić-Kosača 'St. Sava Dükü' — Hersek'in doğuşu
+BAYAT	m-009769	OLAYLAR_P0043A:1456-01-01:0	d	E	Şehirköy Osmanlı hâkimiyetine döndü — Curac Brankoviç'in ölümü
+BAYAT	m-014158	OLAYLAR_P0043KIRIM:1791-07-26:0	d	E	Anapa'nın Ruslar tarafından işgali (üçüncü kuşatma)
+BAYAT	m-011301	OLAYLAR_P0044:1556-01-01:0	b,d	HAYIR	Moskova Çarlığı Astarhan'ı aldı — Aşağı Volga Rus denetimine girdi
+BAYAT	m-011830	OLAYLAR_P0048:1592-01-01:0	d	E	Luristan hâkimi Şâhverdi'nin Şah Abbas'a bağlılık bildirmesi
+BAYAT	m-011282	OLAYLAR_P0049:1555-05-29:0	d	E	Megrelya (Dadyan) beyliği Osmanlı nüfuz bölgesine bırakıldı
+BAYAT	m-017631	OLAYLAR_P0049:1921-03-16:0	d	E	Moskova Antlaşması — TBMM ile Sovyet Rusya doğu sınırını belirledi
+BAYAT	m-013367	OLAYLAR_P0049:1724-05-06:0	d	E	Hoy, Kapan ve Karadağ yöresi yeniden Osmanlı idaresine geçti
+BAYAT	m-012229	OLAYLAR_P0053:1625-01-01:0	d	E	Musul'un Safevîlerden kurtarılması — Hâfız Ahmed Paşa'nın Bağdat seferi
+BAYAT	m-008689	OLAYLAR_P0055:1371-09-26:0	d	E	Dejanoviç Prensliği (Kostadin-ili) Osmanlı vasalı oldu
+BAYAT	m-011013	OLAYLAR_P0055:1538-10-27:0	d	E	Herseknovi (Castelnuovo) müttefiklerce zaptedildi
+BAYAT	m-008654	OLAYLAR_P0055:1369-01-01:0	d	E	Timurtaş Bey Tunca vadisinde Kızılcaağaç Yenicesi (Elhova) ve Yanbolu'yu aldı
+BAYAT	m-017461	OLAYLAR_P0057:1919-05-11:0	d	E	İtalyanların Güneybatı Anadolu kıyılarına çıkışı — Marmaris, Bodrum, Kuşadası
+BAYAT	m-017638	OLAYLAR_P0057:1921-04-07:0	d	E	Afyon'un geri alınışı — Aslıhanlar muharebeleri
+BAYAT	m-017704	OLAYLAR_P0057:1922-08-27:0	d	E	Afyon'un kurtuluşu
+BAYAT	m-017618	OLAYLAR_P0057:1921-01-01:0	d	E	Burdur'un İtalyan işgalinin sona ermesi
+BAYAT	m-009592	OLAYLAR_P0057:1442-01-16:0	d	E	Müşa'şa'îler Havîza'ya yerleşti — Huzistan'da Müşa'şa' idaresi başladı
+BAYAT	m-232870	OLAYLAR_P0057:1941-03-01:0	d	E	Özgür Fransız birlikleri Kufra'yı İtalyanlardan aldı
+BAYAT	m-232879	OLAYLAR_P0057:1937-08-26:0	d	E	Japon kuvvetleri Kalgan'ı aldı
+BAYAT	m-008577	OLAYLAR_P0058:1360-01-01:0	d	E	Dulkadirli Halil Bey sınırlarını Zamantı'ya kadar genişletti
+BAYAT	m-007707	OLAYLAR_SEHIR_ILK:1284-03-20:0	b,d	E	Bilecik Bizans sınırında anılıyor — Bizans ile sınır Bilecik'te başlıyordu
+BAYAT	m-014692	OLAYLAR_SEHIR_ILK:1813-03-06:0	d	E	Vâdî Halfâ Burckhardt'ın Nubia yolculuğunda kaydedilir
+BAYAT	m-017355	OLAYLAR_OK109:1918-10-28:0	d	E	Çekoslovakya'nın bağımsızlık ilânı — Habsburg mirasından ilk ardıl devlet
+BAYAT	m-017356	OLAYLAR_OK109:1918-10-29:0	d	E	Sloven-Hırvat-Sırp Devleti'nin ilânı — Hırvat Saboru Habsburg bağlarını kopardı
+BAYAT	m-017363	OLAYLAR_OK109:1918-10-30:0	b,d	E	Alman-Avusturya Devleti'nin kuruluşu — Habsburg mirasının Alman çekirdeği
+BAYAT	m-017371	OLAYLAR_OK109:1918-11-03:0	d	E	Villa Giusti Mütarekesi — Avusturya-Macaristan silâh bıraktı, Trento ve Trieste İtalya'ya geçti
+BAYAT	m-017417	OLAYLAR_OK109:1918-12-01:0	d	E	Sırp-Hırvat-Sloven Krallığı ile Büyük Romanya'nın kuruluşu — aynı gün, iki devlet
+BAYAT	m-017497	OLAYLAR_OK109:1919-09-10:0	d	E	Saint-Germain Antlaşması — Avusturya'nın küçülüşü hukuka geçti
+BAYAT	m-017507	OLAYLAR_OK109:1919-11-27:0	d	E	Neuilly Antlaşması — Bulgaristan Batı Trakya'yı ve Ege kıyısını kaybetti
+BAYAT	m-017669	OLAYLAR_OK109:1921-11-13:0	d	E	Avusturya Bundesheer'i Burgenland'a girdi — Trianon'un Avusturya'ya bıraktığı toprak fiilen devralındı
+BAYAT	m-017384	OLAYLAR_OK109:1918-11-11:0	d	E	Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi
+BAYAT	m-017492	OLAYLAR_OK109:1919-08-12:0	d	E	SHS ordusu Prekmurje'ye girdi — Murska Sobota ve Lendava Macar idaresinden çıktı
+BAYAT	m-200196	OLAYLAR_OK109:1918-11-19:1	d	E	Alman makamları Estonya'da yetkiyi Geçici Hükûmet'e devretti
+BAYAT	m-013102	OLAYLAR_OK106:1703-05-17:0	d	E	Yenikale'nin inşası — Kerç Boğazı'nın kilitlenmesi
+BAYAT	m-008606	OLAYLAR_T5_1000B:1363-01-01:0	d	E	Charles Thopia Kruya'ya hâkim oldu
+BAYAT	m-008519	OLAYLAR_BK_ZINCIR_1024:1355-01-01:0	d	E	Midilli ve Enez Gattilusio ailesinin idaresine geçti
+BAYAT	m-008210	OLAYLAR_ORTACAG_BIZANS_BALKAN:1333-01-01:0	d	E	Dubrovnik Cumhuriyeti Pelješac'ı Ston'la birlikte Sırp Kralı Dušan'dan satın aldı
+BAYAT	m-010616	OLAYLAR_2S1019:1516-08-24:0	d	E	Bıyıklı Mehmed Paşa Musul, Sincar ve İmâdiye'yi Safevî'den aldı
+BAYAT	m-010773	OLAYLAR_2S1019:1523-06-06:0	d	E	Gustav Vasa Strängnäs'te kral seçildi — İsveç Krallığı Kalmar Birliği'nden ayrıldı
+BAYAT	m-017748	OLAYLAR_2S1114D5:1923-07-24:0	d	E	Lozan Antlaşması — Patmos İtalya'ya bırakıldı, Ege adalarında Yunan egemenliği teyit edildi
+BAYAT	m-018859	OLAYLAR_2S1114D5:1994-03-01:0	d	E	Güney Afrika Valvis Körfezi'ni (Walvis Bay) Namibya'ya devretti
+BAYAT	m-012472	OLAYLAR_ALM1115B:1646-01-01:0	d	E	III. Ferdinand Bremen'e özgür imparatorluk şehri imtiyazlarını verdi
+BAYAT	m-016526	OLAYLAR_LAB19_2S_P1:1896-09-01:0	d	E	Fransa Vagadugu'yu aldı: Mossi Krallığı Fransız hâkimiyetine girdi
+BAYAT	m-010555	OLAYLAR_DEVLETSIZ_1217:1514-01-01:0	d	E	İskender Bey yönetiminde Karadağ ayrı bir sancak olarak kuruldu — Zeta'nın sonu
+BAYAT	m-013061	OLAYLAR_KI117:1699-09-22:0	d	E	Kamaniçe'nin Lehistan'a teslimi
+BAYAT	m-007684	OLAYLAR_AVMAC_A_1029:1282-12-27:0	d	E	Augsburg'da Kral Rudolf oğulları Albrecht ve Rudolf'u Avusturya ve Stiria dükü yaptı: Viyana, Graz, Linz, Freistadt, Gmünd, Maribor, Hartberg ve Wiener Neustadt Habsburg lehninde
+BAYAT	m-008608	OLAYLAR_AVMAC_A_1029:1363-01-26:0	d	E	Margarete Maultasch Tirol'ü Habsburglara devretti: Innsbruck ve Landeck Habsburg toprağı oldu
+BAYAT	m-010820	OLAYLAR_AVMAC_B_1029:1526-10-23:0	d	E	I. Ferdinand Bohemya kralı seçildi — Habsburg Bohemya tacını aldı
+BAYAT	m-010844	OLAYLAR_AVMAC_B_1029:1527-11-03:0	d	E	I. Ferdinand İstolni Belgrad'da Macar kralı olarak taç giydi
+BAYAT	m-012048	OLAYLAR_AVMAC_B_1029:1606-06-23:0	d	E	Viyana Barışı — Bocskai ayaklanması sona erdi, Erdel prensi tanındı
+BAYAT	m-013188	OLAYLAR_AVMAC_B_1029:1711-04-29:0	d	E	Szatmár Barışı — Rákóczi hürriyet savaşı sona erdi, Erdel Habsburg idaresine geçti
+BAYAT	m-014605	OLAYLAR_AVMAC_B_1029:1809-10-14:0	d	E	Schönbrunn Barışı'nın yer ayrıntısı: Salzburg ve Yukarı Karintiya (Villach, Tarvis, Lienz) Avusturya'dan ayrıldı
+BAYAT	m-015453	OLAYLAR_AVMAC_B_1029:1848-09-11:0	d	E	Jelačić'in Hırvat ordusu Drava'yı geçti — Macar bağımsızlık savaşı başladı
+BAYAT	m-015477	OLAYLAR_AVMAC_B_1029:1849-04-14:0	d	E	Debrecen Bağımsızlık Bildirgesi — Habsburg hanedanı tahttan indirildi, Kossuth devlet başkanı
+BAYAT	m-015489	OLAYLAR_AVMAC_B_1029:1849-08-13:0	d	E	Világos'ta Macar ordusu Ruslara teslim oldu — Macar Devrimi bastırıldı
+BAYAT	m-017385	OLAYLAR_AVMAC_C_1029:1918-11-11:0	d	E	İmparator I. Karl devlet işlerine katılmaktan vazgeçtiğini bildirdi (Avusturya için)
+BAYAT	m-017392	OLAYLAR_AVMAC_C_1029:1918-11-13:0	d	E	Karl'ın Eckartsau bildirisi: Macaristan devlet işlerine katılmaktan vazgeçti, memurları bağlılık yeminlerinden çözdü
+BAYAT	m-017396	OLAYLAR_AVMAC_C_1029:1918-11-16:0	d	E	Macar Millî Konseyi Macaristan Halk Cumhuriyeti'ni ilân etti — Károlyi önderliğinde monarşi resmen kalktı
+BAYAT	m-017443	OLAYLAR_AVMAC_C_1029:1919-03-21:0	d	E	Béla Kun hükûmeti Macar Sovyet Cumhuriyeti'ni ilân etti
+BAYAT	m-017671	OLAYLAR_AVMAC_C_1029:1921-12-14:0	d	E	Sopron plebisiti başladı — oyların yaklaşık yüzde 65'i Macaristan'dan yana çıktı
+BAYAT	m-018443	OLAYLAR_AVMAC_C_1029:1945-04-04:0	d	E	Sovyet ordusu Macaristan'ı Alman denetiminden çıkardı — son Alman birlikleri ülkeden atıldı
+BAYAT	m-018445	OLAYLAR_AVMAC_C_1029:1945-04-13:0	d	E	Kızıl Ordu Viyana'yı ele geçirdi — Viyana Savaşı sona erdi
+BAYAT	m-018476	OLAYLAR_AVMAC_C_1029:1945-07-09:0	d	E	Viyana'nın dört bölgeye ayrılması anlaşması — Batılı müttefikler 1 Eylül'de sektörlerine yerleşti
+BAYAT	m-013098	OLAYLAR_AVMAC_FINAL_1029:1703-01-01:0	d	E	II. Ferenc Rákóczi önderliğinde Habsburg karşıtı Kuruc ayaklanması başladı
+BAYAT	m-015852	OLAYLAR_AVMAC_FINAL_1029:1866-07-03:0	d	E	Königgrätz (Sadowa) Muharebesi: Prusya Avusturya ve Saksonya'yı yendi
+BAYAT	m-015855	OLAYLAR_AVMAC_FINAL_1029:1866-08-23:0	d	E	Prag Barışı: Avusturya Venedik dışındaki topraklarını korudu, Prusya Schleswig-Holstein'ı aldı
+BAYAT	m-011216	OLAYLAR_FRANSA_KONTROL_1027:1552-01-01:0	d	E	II. Henri'nin Üç Piskoposluk seferi: Toul Fransa'ya katıldı
+BAYAT	m-008049	OLAYLAR_FRANSA_KONTROL_1027:1317-01-09:0	d	E	V. Philippe Reims'te taç giydi (X. Louis'nin ölümünden sonra regent iken, yeğeni I. Jean'ın ölümüyle kendini kral ilan etmişti)
+BAYAT	m-012098	OLAYLAR_FRANSA_KONTROL_1027:1610-05-14:0	d	E	IV. Henri'nin saltanatı sona erdi; XIII. Louis kral oldu
+BAYAT	m-009366	OLAYLAR_FRANSA_KONTROL_1027:1420-12-01:0	d	E	Henry V Paris'e girdi: İngiliz-Burgonya rejimi başladı
+BAYAT	m-012812	OLAYLAR_FRANSA_KONTROL_1027:1681-09-30:0	d	E	Strazburg XIV. Louis'nin ordusuna kapitüle etti: Fransa'ya katıldı
+BAYAT	m-012438	OLAYLAR_FRANSA_KONTROL_1027:1643-05-14:0	b	E	XIII. Louis öldü; dört yaşındaki XIV. Louis kral oldu (naiplik: Anne d'Autriche, Mazarin)
+BAYAT	m-009359	OLAYLAR_FRANSA_KONTROL_1027:1420-05-21:0	d	E	Troyes Antlaşması: V. Henry Fransa naibi ve vârisi oldu, Şampanya İngiliz-Burgonya idaresine girdi: Troyes, Reims
+BAYAT	m-012617	OLAYLAR_FRANSA_KONTROL_1027:1659-11-07:0	d	E	Pireneler Antlaşması: Roussillon ve Artois Fransa'ya geçti: Perpignan, Arras
+BAYAT	m-015483	OLAYLAR_NAPOLYON_ITALYA_1028:1849-07-03:0	d	E	Fransız ordusu Roma'ya girdi: Roma Cumhuriyeti sona erdi, Papalık yönetimi geri geldi
+BAYAT	m-015491	OLAYLAR_NAPOLYON_ITALYA_1028:1849-08-22:0	d	E	Venedik Avusturya'ya teslim oldu: San Marco Cumhuriyeti sona erdi
+BAYAT	m-010984	OLAYLAR_NAPOLYON_ITALYA_1028:1536-05-21:0	d	E	Cenevre Reformu oyladı: piskopos ve Savoy hâkimiyeti sona erdi, Cenevre Cumhuriyeti doğdu
+BAYAT	m-014338	OLAYLAR_NAPOLYON_ITALYA_1028:1798-04-26:0	d	E	Cenevre Fransa'ya ilhak edildi: Cenevre Cumhuriyeti sona erdi, Léman departmanı kuruldu
+BAYAT	m-007693	OLAYLAR_NAPOLYON_ITALYA_1028:1283-01-01:0	d	E	Reggio Calabria Anjou'dan Aragon-Sicilya'ya geçti (III. Pedro Kalabriya'ya çıktı)
+BAYAT	m-009118	OLAYLAR_NAPOLYON_ITALYA_1028:1402-09-03:0	d	E	Gian Galeazzo Visconti öldü: Pisa Milano'dan ayrılıp Gabriele Maria Visconti altında bağımsız kaldı
+BAYAT	m-014701	OLAYLAR_NAPOLYON_ITALYA_1028:1813-10-13:0	d	E	Avusturya Trieste'ye döndü: İlirya Eyaletleri'nde Fransız yönetimi sona erdi
+BAYAT	m-007706	OLAYLAR_OK104:1284-01-01:0	d	E	Bizans, Anjou'dan Kruja'yı (Akçahisar), Draç'ı ve Avlonya'yı geri aldı
+BAYAT	m-008355	OLAYLAR_OK104:1344-01-01:0	d	E	Sırplar Kruja'yı (Akçahisar) ele geçirdi
+BAYAT	m-009600	OLAYLAR_OK104:1443-11-28:0	d	E	İskender Bey Kruja'yı (Akçahisar) ele geçirdi — Arnavut direnişi başlıyor
+BAYAT	m-013683	OLAYLAR_P0057B:1756-12-22:0	d	E	Veliaht Şehzade Mehmed'in ölümü — zehirlenme iddiası tartışmalı
+BAYAT	m-013485	OLAYLAR_P0063:1736-05-02:0	d	E	Rusya ile savaş kararı — Azak'a Rus saldırısı üzerine
+BAYAT	m-013490	OLAYLAR_P0063:1736-07-13:0	d	E	Azak'ın Ruslara düşüşü
+BAYAT	m-008869	OLAYLAR_P0917KOSU13:1387-01-01:0	d	E	Vodina'nın fethi (1386-1387 kışı)
+BAYAT	m-011782	OLAYLAR_P0917KOSU13:1588-09-01:0	d	E	Karacadağ (Ahar) hâkimi Şâhverdi Han'ın Cafer Paşa'ya itaati — Merend'in Osmanlı idaresine girmesi
+BAYAT	m-011788	OLAYLAR_P0917KOSU13:1589-01-01:0	d	E	Cığalazâde Sinan Paşa'nın Nihâvend'i alıp kale kurması — Luristan'ın itaati
+BAYAT	m-017626	OLAYLAR_P0917DUNYA:1921-02-25:0	d	E	Kızıl Ordu'nun Tiflis'e girişi: Gürcistan Demokratik Cumhuriyeti'nin düşüşü
+BAYAT	m-014113	OLAYLAR_P0068:1789-10-13:0	d	E	Belgrad ve Semendire'nin Avusturya'nın eline geçmesi
+BAYAT	m-011409	OLAYLAR_P0068:1563-01-01:0	d	E	Rusya'nın Kafkasya'daki ilk kalesi: Terek
+BAYAT	m-014084	OLAYLAR_P0067:1788-09-21:0	d	E	Sebeş (Karansebeş) muharebesi — Avusturya ordusunun gece çekilişi
+BAYAT	m-014108	OLAYLAR_P0068B:1789-08-01:0	d	E	Fokşani bozgunu
+BAYAT	m-014111	OLAYLAR_P0068B:1789-09-22:0	d	E	Rimnik (Boze) bozgunu
+BAYAT	m-014117	OLAYLAR_P0068B:1789-12-03:0	d	E	Cezayirli Gazi Hasan Paşa'nın sadrazam ve serdâr-ı ekrem tayini
+BAYAT	m-014138	OLAYLAR_P0068B:1790-09-06:0	d	E	İstanbul meşveret meclisinin mütareke kararı — ön şartlardan vazgeçilmesi
+BAYAT	m-015912	OLAYLAR_KAMERIKA:1868-07-03:0	d	E	Fort Bridger Antlaşması — Wind River Rezervasyonu kuruldu
+BAYAT	m-015520	OLAYLAR_KAMERIKA:1851-09-17:0	d	E	Fort Laramie Antlaşması — Kuzey Ovalar'da sınırlar çizildi
+BAYAT	m-014440	OLAYLAR_KAMERIKA:1803-01-01:2	d	E	Big River (sonraki Fort George, Chisasibi) — La Grande ağzında kürk ticareti postaları
+BAYAT	m-009175	OLAYLAR_DUNYA_BOLGE_1109:1405-02-18:0	d	E	Timur öldü
+BAYAT	m-009795	OLAYLAR_DUNYA_BOLGE_1109:1458-01-24:0	d	E	Hunyadi Mátyás'ın (Mátyás Corvinus) kral seçilmesi
+BAYAT	m-010788	OLAYLAR_DUNYA_BOLGE_1109:1524-05-23:0	d	E	Şah İsmail öldü, I. Tahmasb tahta çıktı
+BAYAT	m-011769	OLAYLAR_DUNYA_BOLGE_1109:1587-10-01:0	d	E	I. Şah Abbas tahta çıktı
+BAYAT	m-008841	OLAYLAR_DUNYA_BOLGE_1109:1385-08-14:0	d	E	Krewo akdi — Polonya-Litvanya birliğine giden adım
+BAYAT	m-011304	OLAYLAR_DUNYA_BOLGE_1109:1556-01-16:0	d	E	Şarlken'in tahttan çekilmesi — İspanya tacı II. Felipe'ye geçti
+BAYAT	m-016674	OLAYLAR_DUNYA_BOLGE_1109:1905-01-22:0	d	E	Kanlı Pazar
+BAYAT	m-016198	OLAYLAR_DUNYA_BOLGE_1109:1879-10-07:0	d	E	Zweibund — Alman-Avusturya İttifakı Viyana'da imzalandı
+BAYAT	m-016226	OLAYLAR_DUNYA_BOLGE_1109:1881-06-18:0	d	E	Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma
+BAYAT	m-016471	OLAYLAR_DUNYA_BOLGE_1109:1894-01-04:0	d	E	Fransız-Rus İttifakı resmîleşti
+BAYAT	m-345018	OLAYLAR_EK589:1919-04-13:0	d	E	Gürcistan Ahıska’yı işgal etti
+BAYAT	m-588006	OLAYLAR_EK596:1358-01-01:0	d	E	Celâyirli Üveys Tebriz’i aldı
+BAYAT	m-980342	OLAYLAR_EK661:1824-08-15:0	d	E	I. Radama Madagaskar'ın kuzey ucunu Merina yönetimine bağladı
+BAYAT	m-600010	OLAYLAR_EK595:1779-03-02:0	d	E	Ağa Muhammed Han Mâzenderan ve Esterâbâd’da Kaçar idaresini kurdu
+BAYAT	m-010165	OLAYLAR_GEZGINLER:1487-07-01:0	d	E	Dias, Afrika'nın ucunu aramak için Lizbon'dan çıkıyor
+BAYAT	m-010177	OLAYLAR_GEZGINLER:1488-02-03:1	d	E	Mürettebat ilerlemeyi reddediyor; Dias geri dönüyor
+BAYAT	m-010277	OLAYLAR_GEZGINLER:1496-03-10:0	d	E	Kolomb Isabela'dan İspanya'ya dönmek üzere ayrılıyor
+BAYAT	m-010300	OLAYLAR_GEZGINLER:1498-05-20:0	d	E	Gama Hindistan'a, Kalküta açığına demirliyor
+BAYAT	m-010349	OLAYLAR_GEZGINLER:1500-04-26:0	d	E	Brezilya'da ilk Hristiyan ayini yapılıyor
+BAYAT	m-010691	OLAYLAR_GEZGINLER:1519-08-16:0	d	E	Cortés'in 1519 yürüyüşü (Cempoala – Tlaxcala – Cholula – Tenochtitlan), Cortés'in kendi anlatımı
+BAYAT	m-010692	OLAYLAR_GEZGINLER:1519-08-16:1	d	E	Cortés'in 1519 yürüyüşü — Bernal Díaz'ın anlatımı (Cempoala – Xalapa – Castilblanco – Tlaxcala – Cholula – Tlalmanalco – Mexico)
+BAYAT	m-010754	OLAYLAR_GEZGINLER:1522-09-06:0	d	E	Victoria dünyayı dolaşıp Sanlúcar'a dönüyor
+BAYAT	m-010789	OLAYLAR_GEZGINLER:1524-10-01:0	d	E	Cortés'in Hibueras (Honduras) seferi (Mexico – Coatzacoalcos – Acalan – Petén İtza – Nito)
+BAYAT	m-010906	OLAYLAR_GEZGINLER:1532-09-24:0	d	E	Pizarro seferi güzergâhı (San Miguel – Sechura – Motupe – La Ramada – Cajamarca), 1532
+BAYAT	m-010916	OLAYLAR_GEZGINLER:1533-01-05:0	d	E	Hernando Pizarro seferi (Cajamarca – Huamachuco – Corongo – Huaraz – Huaura – Pachacamac), 1533
+BAYAT	m-011326	OLAYLAR_GEZGINLER:1557-07-12:0	d	E	Aziz Nikola Körfezi – Kholmogory – Ustyug – Vologda – Moskova (Jenkinson, 1557)
+BAYAT	m-011348	OLAYLAR_GEZGINLER:1558-04-23:0	d	E	Moskova – Kolomna – Murom – Nizhny Novgorod – Kazan – Astrakhan (Jenkinson, 1558)
+BAYAT	m-011426	OLAYLAR_GEZGINLER:1564-11-21:0	d	E	Legazpi: Barra de Navidad – Guam – Cebu (1564-65)
+BAYAT	m-011532	OLAYLAR_GEZGINLER:1571-05-01:0	d	E	Legazpi: Cebu – Panay – Mindoro – Manila (1569-71)
+BAYAT	m-011690	OLAYLAR_GEZGINLER:1580-08-01:0	b,d	E	Yermak seferi: bugünkü Turinsk, Tümen ve Tobolsk yöreleri üzerinden İsker’e
+BAYAT	m-011694	OLAYLAR_GEZGINLER:1580-09-26:0	d	E	Golden Hind Plymouth'a dönüyor; dünya turu tamamlanıyor
+BAYAT	m-011759	OLAYLAR_GEZGINLER:1586-01-01:0	d	E	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)
+BAYAT	m-011760	OLAYLAR_GEZGINLER:1586-01-01:1	d	E	Cuama (Zambezi ağzı) – Sena – Tete (Portekiz Zambezi ticaret yolu; João dos Santos)
+BAYAT	m-012147	OLAYLAR_GEZGINLER:1615-07-04:0	d	E	Fransız Kanada nehir yolu — Champlain 1615 (Quebec – Sault St-Louis – Ottawa Nehri – Nipissing Gölü – Huron ülkesi)
+BAYAT	m-012493	OLAYLAR_GEZGINLER:1648-01-01:0	d	E	Nijnekolimsk – Doğu Burnu (Dejnev Burnu) – Anadır (Dejnev seferi, deniz yolu)
+BAYAT	m-012792	OLAYLAR_GEZGINLER:1679-01-01:0	d	E	Kandy – Anuradhapura – Arippu – Mannar (Robert Knox'un firarı)
+BAYAT	m-012965	OLAYLAR_GEZGINLER:1691-01-01:0	d	E	Tōkaidō — Kaempfer'in Edo seyahati (Miaco/Kyoto – Oitz/Otsu – Seki – Sumpu – Hakone – Odawara – Fujisawa – Jedo)
+BAYAT	m-013321	OLAYLAR_GEZGINLER:1721-10-08:0	b,d	E	Heyet 8 Ekim 1721'de İstanbul'a döndü
+BAYAT	m-013816	OLAYLAR_GEZGINLER:1769-09-19:0	d	E	Habeş yaylası (Masavva – Adua – Aksum)
+BAYAT	m-013824	OLAYLAR_GEZGINLER:1770-01-10:0	d	E	Habeş yaylası (Aksum – Gondar)
+BAYAT	m-013853	OLAYLAR_GEZGINLER:1772-02-01:0	d	E	Whydah (Ouidah) – Allada – Abomey (Dahomey kral yolu, Norris 1772)
+BAYAT	m-013894	OLAYLAR_GEZGINLER:1774-10-28:0	d	E	Phari – Gyantse – Tashilhunpo (Bogle, 1774)
+BAYAT	m-013915	OLAYLAR_GEZGINLER:1775-07-29:0	d	E	Cook üç yıldan uzun süren seferden dönüyor
+BAYAT	m-014019	OLAYLAR_GEZGINLER:1783-01-01:0	d	E	Tashichho Dzong (Thimphu) – Paro – Gyantse – Shigatse (Tashilunpo) (Samuel Turner elçiliği)
+BAYAT	m-014273	OLAYLAR_GEZGINLER:1795-12-03:0	d	E	Mungo Park 1795: Pisania – Medina (Woolli) – Joag (Kajaaga) – Kooniakary (Kasson) – Kemmoo (Kaarta)
+BAYAT	m-014291	OLAYLAR_GEZGINLER:1796-07-21:0	d	E	Mungo Park 1796: Segu – Sansanding – Modiboo – Silla (Niger vadisi)
+BAYAT	m-014311	OLAYLAR_GEZGINLER:1797-05-11:0	d	E	Mungo Park 1797: Dindikoo – Tambacunda – Jallacotta – Medina (Woolli) – Pisania (Gambiya yolu)
+BAYAT	m-014318	OLAYLAR_GEZGINLER:1797-07-01:0	d	E	Cape Town – Paarl – Roode Sand (Tulbagh) – Hex River – Büyük Karoo – Graaff-Reinet (Barrow’un 1797 yolu)
+BAYAT	m-014327	OLAYLAR_GEZGINLER:1797-12-09:0	d	E	Graaff-Reinet – Lange Kloof – Plettenberg Körfezi – Mossel Bay – Swellendam – Cape Town (Barrow’un 1797-98 kıyı dönüşü)
+BAYAT	m-014345	OLAYLAR_GEZGINLER:1798-07-03:0	d	E	Tete – Maravi ülkesi – Kazembe başkenti (Lacerda, 1798)
+BAYAT	m-014455	OLAYLAR_GEZGINLER:1803-12-07:0	d	E	Swellendam – Mossel Bay – Plettenberg Körfezi – Lange Kloof – Algoa Bay (Lichtenstein 1803-04, de Mist heyetiyle)
+BAYAT	m-014469	OLAYLAR_GEZGINLER:1804-05-14:0	d	E	Lewis ve Clark Güzergâhı 1804-06 (Camp Dubois – St. Charles – Council Bluff – Fort Mandan – Great Falls – Three Forks – Travelers' Rest – Fort Clatsop)
+BAYAT	m-014482	OLAYLAR_GEZGINLER:1805-05-04:0	d	E	Mungo Park 1805: Pisania – Medina (Woolli) – Tambacunda – Bamako (Bammakoo)
+BAYAT	m-014494	OLAYLAR_GEZGINLER:1805-08-19:0	d	E	Mungo Park 1805: Bamako – Koulikoro – Segu – Sansanding (Niger inişi)
+BAYAT	m-014655	OLAYLAR_GEZGINLER:1811-11-05:0	d	E	Phari – Gyantse – Lhasa (Manning, 1811)
+BAYAT	m-014696	OLAYLAR_GEZGINLER:1813-05-11:0	d	E	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-Wentworth 1813)
+BAYAT	m-014716	OLAYLAR_GEZGINLER:1814-01-01:0	d	E	Emu Plains – Mount York – Bathurst (Cox Yolu, Great Western Road)
+BAYAT	m-014725	OLAYLAR_GEZGINLER:1814-03-02:0	d	E	Nil – Sevâkin yolu (Berber – Şendi – Taka – Sevâkin)
+BAYAT	m-014814	OLAYLAR_GEZGINLER:1817-04-26:0	d	E	Bowdich 1817: Cape Coast – Annamaboe yolu – Mansu – Assin – Fomena – Kumasi (Asante yolu)
+BAYAT	m-014821	OLAYLAR_GEZGINLER:1818-01-01:0	b,d	E	Padang – Solok – Singkarak – Simawang – Suruasa/Pagaruyung (Minangkabau yolu)
+BAYAT	m-014823	OLAYLAR_GEZGINLER:1818-01-26:0	d	E	Orange Nehri (Quis/Kwees) – Griqua Town – Daniel’s Kuil – Lattakoo (Kuruman Nehri)
+BAYAT	m-014826	OLAYLAR_GEZGINLER:1818-05-28:0	d	E	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)
+BAYAT	m-014846	OLAYLAR_GEZGINLER:1820-01-01:0	d	E	Kazan – Perm – Yekaterinburg – Tümen – Tobolsk (Cochrane, Sibirya Posta Yolu batı kesimi)
+BAYAT	m-014847	OLAYLAR_GEZGINLER:1820-01-01:1	d	E	Tobolsk – İşim – Omsk – Semipalatinsk – Ust-Kamenogorsk – Zmeinogorsk – Barnaul – Tomsk (Cochrane, güney Sibirya/Altay hattı)
+BAYAT	m-014848	OLAYLAR_GEZGINLER:1820-01-01:2	d	E	Tomsk – Açinsk – Krasnoyarsk – Kansk – İrkutsk (Büyük Sibirya Yolu, Cochrane)
+BAYAT	m-014849	OLAYLAR_GEZGINLER:1820-01-01:3	d	E	İrkutsk – Kirensk (Kirenga) – Vitim – Olekminsk – Yakutsk (Lena yolu, Cochrane)
+BAYAT	m-014860	OLAYLAR_GEZGINLER:1820-10-31:0	d	E	Yakutsk – Srednekolimsk – Nijnekolimsk (Cochrane, Kolıma yolu)
+BAYAT	m-014871	OLAYLAR_GEZGINLER:1821-01-01:0	d	E	Nijnekolimsk – Srednekolimsk – Ohotsk (Cochrane, Kolıma-Ohotsk kış/bahar yolu)
+BAYAT	m-014930	OLAYLAR_GEZGINLER:1823-12-14:0	d	E	Clapperton–Oudney 1823-24: Kukawa – Damasak – Katagum – Kano
+BAYAT	m-014935	OLAYLAR_GEZGINLER:1824-02-23:0	d	E	Clapperton 1824: Kano – Sokoto (Sackatoo)
+BAYAT	m-014946	OLAYLAR_GEZGINLER:1824-10-02:0	d	E	Appin – Yass – Murray (Albury) – Corio Körfezi (Hume-Hovell 1824-25)
+BAYAT	m-014966	OLAYLAR_GEZGINLER:1825-11-29:0	d	E	Clapperton 1825-26: Badagry – Chaki (Saki) – Katunga (Eyeo, Eski Oyo)
+BAYAT	m-014981	OLAYLAR_GEZGINLER:1826-03-18:0	d	E	Clapperton 1826: Kiama (Kaiama) – Wawa – Boussa (Bussa)
+BAYAT	m-014988	OLAYLAR_GEZGINLER:1826-05-02:0	d	E	Clapperton 1826: Wawa – Zaria – Kano
+BAYAT	m-015006	OLAYLAR_GEZGINLER:1827-04-30:0	d	E	Segenhoe (Scone) – Darling Downs (Cunningham 1827)
+BAYAT	m-015029	OLAYLAR_GEZGINLER:1828-03-23:0	d	E	Caillié 1828: Djenné – (Debo gölü, Sa, Alcodia) – Kabara – Timbuktu
+BAYAT	m-015033	OLAYLAR_GEZGINLER:1828-05-04:0	d	E	Caillié 1828: Timbuktu – el-Arawan – Telig – el-Harib – Tafilalt (Sicilmâse)
+BAYAT	m-015040	OLAYLAR_GEZGINLER:1828-07-23:0	d	E	Caillié 1828: Tafilalt (Sicilmâse) – Fez – Rabat – Larache – Tanca
+BAYAT	m-015068	OLAYLAR_GEZGINLER:1829-11-03:0	b,d	E	Sydney – Yass Plains – Murrumbidgee – Murray kavşağı – Lake Alexandrina (Sturt 1829-30)
+BAYAT	m-015069	OLAYLAR_GEZGINLER:1829-11-09:0	d	E	Kuruman – Lithako – Barolong ovaları – Mosega (Moffat’ın Matabele elçileriyle 1829 yolu)
+BAYAT	m-015222	OLAYLAR_GEZGINLER:1836-01-01:0	d	E	Great Trek (Voortrekker) – Orange Nehri geçişi – Thaba Nchu – Vaal Nehri
+BAYAT	m-015244	OLAYLAR_GEZGINLER:1837-10-24:0	d	E	Great Trek – Retief’in Port Natal – Tugela ağzı – Umgungundhlovu (Dingaan) yolu
+BAYAT	m-015333	OLAYLAR_GEZGINLER:1841-01-01:0	d	E	Kuching – Simanggang – Batang Lupar (Brooke nehir yolu)
+BAYAT	m-015336	OLAYLAR_GEZGINLER:1841-02-25:0	d	E	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Rossiter Bay (Esperance) – Albany (Eyre 1841)
+BAYAT	m-015376	OLAYLAR_GEZGINLER:1844-04-24:0	d	E	Eski İspanyol Yolu — Fremont 1844 kesimi (Mojave Nehri – Las Vegas – Virgin – Sevier – Utah Gölü)
+BAYAT	m-015382	OLAYLAR_GEZGINLER:1844-08-10:0	d	E	Adelaide – Moorundie – Menindee – Depot Glen – Cooper Creek (Sturt 1844-46)
+BAYAT	m-015385	OLAYLAR_GEZGINLER:1844-10-01:0	d	E	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844-45)
+BAYAT	m-015395	OLAYLAR_GEZGINLER:1845-11-15:0	d	E	Kokonor – Tanggula – Nagchu – Lhasa (Huc ve Gabet)
+BAYAT	m-015401	OLAYLAR_GEZGINLER:1846-01-01:0	d	E	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)
+BAYAT	m-015402	OLAYLAR_GEZGINLER:1846-01-01:1	d	E	Nelson – Buller – Grey Nehri – Lake Brunner (Heaphy-Brunner 1846-48)
+BAYAT	m-015404	OLAYLAR_GEZGINLER:1846-03-15:0	d	E	Lhasa – Chamdo – Batang – Litang – Dartsedo (Pekin-Lhasa Amban yolu, Sichuan kolu; Huc ve Gabet)
+BAYAT	m-015405	OLAYLAR_GEZGINLER:1846-05-01:0	d	E	Oregon Yolu — Parkman 1846 doğu kesimi (Westport – Big Blue – Fort Laramie)
+BAYAT	m-015480	OLAYLAR_GEZGINLER:1849-06-01:0	d	E	Kolobeng – Shokuane – Boatlanama – Lopepe – Mashue – Serotli – Nchokotsa – Zouga – Ngami Gölü (Livingstone 1849)
+BAYAT	m-015509	OLAYLAR_GEZGINLER:1850-08-20:0	d	E	Walvis Bay – Scheppmansdorf – Richterfeldt (Swakop) – Barmen (Andersson 1850-51)
+BAYAT	m-015515	OLAYLAR_GEZGINLER:1851-03-09:0	d	E	Barth 1851: Kano – Gumel – Mashena – Ngurutuwa – Kukawa
+BAYAT	m-015518	OLAYLAR_GEZGINLER:1851-08-12:0	d	E	Barmen – Eikhams (Windhoek) – Elephant Fountain – Tunobis (Andersson, Galton’la Ngami denemesi)
+BAYAT	m-015545	OLAYLAR_GEZGINLER:1853-05-08:0	d	E	Barth 1853: Sokoto – Gwandu – Birnin Kebbi – Say (Niger)
+BAYAT	m-015546	OLAYLAR_GEZGINLER:1853-06-24:0	d	E	Barth 1853: Say – Sebba – Dori – Aribinda – Hombori – Kabara – Timbuktu
+BAYAT	m-015554	OLAYLAR_GEZGINLER:1853-11-11:0	d	E	Linyanti – Sesheke – Naliele – Dilolo – Cassange – Golungo Alto – Luanda (Livingstone, 1853-54)
+BAYAT	m-015576	OLAYLAR_GEZGINLER:1854-09-20:0	d	E	Luanda – Golungo Alto – Ambaca – Pungo Andongo – Tala Mungongo (Angola kervan yolu, Livingstone'un dönüşü, 1854-55)
+BAYAT	m-015579	OLAYLAR_GEZGINLER:1854-10-29:0	d	E	Zeyla – Harar (Somali yaylası kervan yolu)
+BAYAT	m-015585	OLAYLAR_GEZGINLER:1855-01-01:0	d	E	Bhamo – Momein (Tengyue) – Tali – Yunnan (Kunming) kervan yolu (Yule 1855, Çinli tüccar bilgilendiricisi)
+BAYAT	m-015593	OLAYLAR_GEZGINLER:1855-08-11:0	d	E	Rangoon – Prome – Thayetmyo – Yenangyaung – Pagan – Amarapura (Irrawaddy vapur yolu; Yule/Phayre misyonu)
+BAYAT	m-015597	OLAYLAR_GEZGINLER:1855-11-03:0	d	E	Linyanti – Victoria Şelalesi – Zumbo – Tete – Senna – Quelimane (Livingstone, 1855-56)
+BAYAT	m-015615	OLAYLAR_GEZGINLER:1856-06-13:0	d	E	Singapur - Buleleng (Bileling, Bali) - Ampanam (Lombok) (Wallace 1856)
+BAYAT	m-015627	OLAYLAR_GEZGINLER:1857-06-27:0	d	E	Bagamoyo – Zungomero – Ugogi – Tura – Kazeh – Malagarazi – Ujiji (Burton, 1857-58)
+BAYAT	m-015634	OLAYLAR_GEZGINLER:1857-12-01:0	d	E	Macassar - Banda - Amboyna (Wallace, posta vapuru)
+BAYAT	m-015686	OLAYLAR_GEZGINLER:1860-03-05:0	d	E	Battambang – Muang Kabin (Kabin Buri) – Bangkok (Mouhot, Angkor dönüşü öküz arabası kervanı)
+BAYAT	m-015705	OLAYLAR_GEZGINLER:1860-08-20:0	d	E	Melbourne – Menindee – Cooper Creek – Carpentaria Körfezi (Burke & Wills)
+BAYAT	m-015711	OLAYLAR_GEZGINLER:1860-10-20:0	d	E	Bangkok – Ayutthaya – Pak Phriao – Kaeng Khoi – Korat (Mouhot)
+BAYAT	m-015723	OLAYLAR_GEZGINLER:1861-01-01:0	d	E	Kazeh – Karagwe (Rumanika) – Kitangule – Mengo (Speke ve Grant, 1861-62)
+BAYAT	m-015737	OLAYLAR_GEZGINLER:1861-04-10:0	d	E	Korat – Chaiyaphum – Loei – Pak Lay – Luang Prabang (Mouhot, Mekong'a kuzey yolu)
+BAYAT	m-015746	OLAYLAR_GEZGINLER:1861-10-26:0	d	E	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Central Mount Stuart – Attack Creek – Newcastle Water – Daly Waters – Strangways R. – Chambers Bay (Stuart 1861-62)
+BAYAT	m-015747	OLAYLAR_GEZGINLER:1861-11-01:0	d	E	Muntok (Bangka) - Palembang nehri agzi - Palembang (Wallace 1861)
+BAYAT	m-015756	OLAYLAR_GEZGINLER:1862-01-01:0	d	E	Mengo – Urondogani – Karuma Şelalesi – Gondokoro (Speke ve Grant, 1862-63)
+BAYAT	m-015773	OLAYLAR_GEZGINLER:1862-12-18:0	d	E	Hartum – Sobat ağzı – Gondokoro (Beyaz Nil, Baker, 1862-63)
+BAYAT	m-015846	OLAYLAR_GEZGINLER:1866-03-24:0	d	E	Mikindani – Mataka'nın Wayao başkenti – Nyasa gölü (Mponda) (Livingstone'un son seferi, 1866)
+BAYAT	m-015848	OLAYLAR_GEZGINLER:1866-06-05:0	d	E	Phnom Penh – Kratie – Stung Treng – Champasak – Vientiane – Luang Prabang (Mekong Keşif Komisyonu, Doudart de Lagrée/Garnier)
+BAYAT	m-015964	OLAYLAR_GEZGINLER:1870-11-29:0	d	E	Kyakhta – Urga – Kalgan (Gobi kervan yolu; Przhevalsky)
+BAYAT	m-015978	OLAYLAR_GEZGINLER:1871-03-09:0	d	E	Pekin – Gubeikou – Dolon-nor – Dalai-nor (Przhevalsky, ön gezi)
+BAYAT	m-015986	OLAYLAR_GEZGINLER:1871-05-15:0	d	E	Kalgan – Kukukhoto – Baotou – Dingyuanying (Alashan; Przhevalsky)
+BAYAT	m-016009	OLAYLAR_GEZGINLER:1872-02-14:0	d	E	Pretoria – Wakkerstroom (Marthinus Wesselstroom) – Utrecht – Greytown – Pietermaritzburg (Baines 1872)
+BAYAT	m-016025	OLAYLAR_GEZGINLER:1873-02-02:0	d	E	Bagamoyo – Simbamwenni – Kanyenye – Kazeh – Malagarazi – Ujiji (Cameron, 1873-74)
+BAYAT	m-016038	OLAYLAR_GEZGINLER:1873-07-26:0	d	E	Dingyuanying – Galpin Gobi – Urga – Kyakhta (Alashan'dan Gobi geçişi; Przhevalsky)
+BAYAT	m-016048	OLAYLAR_GEZGINLER:1874-01-01:0	d	E	Nyangwe – Kasongo (Maniema) (Tippu Tib'in Maniema üssü)
+BAYAT	m-016053	OLAYLAR_GEZGINLER:1874-08-26:0	d	E	Nyangwe – Kasongo (Urua) – Dilolo – Bihé – Benguela (Cameron, 1874-75)
+BAYAT	m-016058	OLAYLAR_GEZGINLER:1874-11-17:0	d	E	Bagamoyo – Mpwapwa – Dodoma – Kagehyi (Stanley, Viktorya gölü seferi, 1874-75)
+BAYAT	m-016101	OLAYLAR_GEZGINLER:1876-10-27:0	d	E	Nyangwe – Vinya-Njara (Stanley Şelaleleri) – Irebu – Stanley Pool – Boma (Stanley'nin Kongo geçişi, 1876-77)
+BAYAT	m-016189	OLAYLAR_GEZGINLER:1879-05-30:0	d	E	Tümen – Tobolsk – Tomsk (Lansdell, kara + vapur)
+BAYAT	m-016192	OLAYLAR_GEZGINLER:1879-07-10:0	d	E	İrkutsk – Listvyanka (Baykal) – Verhneudinsk – Kyakhta (Lansdell)
+BAYAT	m-016235	OLAYLAR_GEZGINLER:1881-11-07:0	d	E	Darjeeling – Kambachen – Shigatse (Tashilhunpo) (Sarat Chandra Das, 1881)
+BAYAT	m-016248	OLAYLAR_GEZGINLER:1882-05-14:0	d	E	Gyantse – Nangartse – Chaksam – Lhasa (Das, 1882)
+BAYAT	m-016267	OLAYLAR_GEZGINLER:1883-02-01:0	d	E	Mombasa – Rabai – Taveta – Ngongo (Kikuyu sınırı) – Naivasha – Baringo – Viktorya gölü (Thomson, 1883)
+BAYAT	m-016329	OLAYLAR_GEZGINLER:1885-06-11:0	d	E	Perm – Yekaterinburg – Tümen (Kennan, Urallar'dan Sibirya'ya giriş)
+BAYAT	m-016330	OLAYLAR_GEZGINLER:1885-06-30:0	d	E	Tümen – İşim – Omsk – Pavlodar – Semipalatinsk (Kennan, posta yolu)
+BAYAT	m-016332	OLAYLAR_GEZGINLER:1885-08-28:0	d	E	Tomsk – Açinsk – Krasnoyarsk (Kennan, Büyük Sibirya Yolu)
+BAYAT	m-016336	OLAYLAR_GEZGINLER:1885-09-24:0	d	E	İrkutsk – Listvyanka (Baykal) – Selenginsk – Verhneudinsk – Çita (Kennan)
+BAYAT	m-016337	OLAYLAR_GEZGINLER:1885-10-24:0	d	E	Çita – Nerçinsk – Stretensk (Kennan, Kara hapishanelerine giden Ingoda-Şilka yolu)
+BAYAT	m-016359	OLAYLAR_GEZGINLER:1887-03-19:0	d	E	Banana – Boma – Matadi – Stanley Pool (Léopoldville) (Aşağı Kongo, Stanley Emin Paşa seferi, 1887)
+BAYAT	m-016360	OLAYLAR_GEZGINLER:1887-05-01:0	d	E	Stanley Pool (Léopoldville) – Bolobo – Equator – Basoko – Yambuya (Yukarı Kongo vapur yolu, 1887)
+BAYAT	m-016362	OLAYLAR_GEZGINLER:1887-06-28:0	d	E	Yambuya – Panga Şelalesi – Ugarrowwa – Ipoto – Fort Bodo (Aruwimi/İtüri ormanı, 1887)
+BAYAT	m-016373	OLAYLAR_GEZGINLER:1888-04-02:0	d	E	Fort Bodo – Kavalli – Albert Nyanza (Emin Paşa ile buluşma, 1888)
+BAYAT	m-016401	OLAYLAR_GEZGINLER:1889-06-17:0	d	E	Katwé – Kiteté (Ankori) – Mtagata – Kafurro – Usambiro – Usukuma – Mpwapwa – Bagamoyo (Emin Paşa seferinin dönüşü, 1889)
+BAYAT	m-016437	OLAYLAR_GEZGINLER:1891-06-14:0	d	E	Leh – Pangong – Tengri Nor – Kiating (Bower, Tibet'i kuzeyden geçiş)
+BAYAT	m-016664	OLAYLAR_GEZGINLER:1904-07-14:0	d	E	Gyantse – Nangartse – Chaksam – Lhasa (Younghusband Heyeti, 1904)
+BAYAT	m-034628	KRONOLOJI_ALMAN_1945_2000:1990-09-12:0	d	E	İki Artı Dört Antlaşması Moskova'da imzalandı
+EKSIK	m-009979	OLAYLAR:1473-08-11:1	b,d	E	Silifke'nin kesin fethi — Karamanoğulları'nın son direnişinin kırılması
+EKSIK	m-010817	OLAYLAR_EK:1526-09-11:0	b,d	E	Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral
+EKSIK	m-010873	OLAYLAR_EK:1530-10-16:0	b,d	E	Estergon kalesi Ferdinand'a bırakıldı
+EKSIK	m-011221	OLAYLAR_EK:1552-07-26:0	b,d	E	Temeşvar'ın fethi
+EKSIK	m-015819	OLAYLAR_EK2:1864-11-07:0	b,d	E	Vilâyet Nizamnâmesi ilân edildi
+EKSIK	m-009765	OLAYLAR_EK5:1456-01-01:1	b,d	HAYIR	İpek (Peç) Osmanlı idaresine girdi — Dukakin sancağının merkezlerinden
+EKSIK	m-010320	OLAYLAR_EK5:1499-08-12:0	b,d	E	Sapienza (Zonchio) Deniz Zaferi — Akdeniz'de ilk büyük donanma başarısı
+EKSIK	m-011243	OLAYLAR_EK5:1553-10-06:0	b,d	E	Şehzade Mustafa'nın Konya Ereğlisi'nde idamı
+EKSIK	m-014873	OLAYLAR_EK5:1821-03-06:0	b,d	E	Eflak İsyanı — Ypsilanti'nin Prut'u geçmesi ve Vladimirescu ayaklanması
+EKSIK	m-015553	OLAYLAR_EK5:1853-11-05:0	b,d	E	Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı
+EKSIK	m-946220	OLAYLAR_EK5:1528-03-08:0	b,d	E	Segedin Ferdinand'ın nüfuzuna girdi
+EKSIK	m-946221	OLAYLAR_EK5:1529-02-22:0	b,d	E	János Szapolyai Segedin'i himayesine aldı
+EKSIK	m-946222	OLAYLAR_EK5:1529-08-15:0	b,d	E	Kalocsa Osmanlı ordusunca alındı, başpiskoposluk Szapolyai yanlısına kaldı
+EKSIK	m-946223	OLAYLAR_EK5:1530-05-20:0	b,d	E	Tolna soyluları Szapolyai'nin tarafına geçti
+EKSIK	m-946224	OLAYLAR_EK5:1542-03-11:0	b,d	E	Mohaç sancağı kuruldu: Tuna geçitlerinde kalıcı Osmanlı idaresi
+EKSIK	m-946225	OLAYLAR_EK5:1545-12-06:0	b,d	E	Şimontorna ve Tolna kaleleri Osmanlı'ya geçti
+EKSIK	m-946226	OLAYLAR_EK5:1528-02-29:0	b,d	E	Szapolyai'nin krallığı ahidnameyle Osmanlı'ya tâbi oldu
+EKSIK	m-946227	OLAYLAR_EK5:1527-02-01:0	b,d	E	Jovan Nenad ve Baç ili Ferdinand'ın yanına geçti
+EKSIK	m-946228	OLAYLAR_EK5:1529-01-23:0	b,d	E	Baç kalesi Ferdinand'ın elinden çıktı
+EKSIK	m-946229	OLAYLAR_EK5:1530-05-20:1	b,d	E	Ösek onarıldı ve kalıcı Osmanlı garnizonu kuruldu
+EKSIK	m-946231	OLAYLAR_EK5:1527-12-01:0	b,d	E	Erdel Szapolyai'den ayrılıp Ferdinand'ı tanıdı
+EKSIK	m-946232	OLAYLAR_EK5:1529-01-01:0	b,d	E	Világos kalesi Szapolyai'nin eline geçti
+EKSIK	m-946233	OLAYLAR_EK5:1529-06-22:0	b,d	E	Földvár Savaşı: Boğdan voyvodası Ferdinand'ın Erdel ordusunu yendi
+EKSIK	m-946234	OLAYLAR_EK5:1529-07-17:0	b,d	E	Báthori, Kolozsvár ve Gyulafehérvár'ı Szapolyai'ye bağladı
+EKSIK	m-946235	OLAYLAR_EK5:1530-06-01:0	b,d	E	Braşov kuşatmayla Szapolyai'ye teslim oldu
+EKSIK	m-946236	OLAYLAR_EK5:1531-01-01:0	b,d	E	Segesvár teslim oldu; Ferdinand'ın elinde yalnız Sibiu kaldı
+EKSIK	m-946237	OLAYLAR_EK5:1527-08-09:0	b,d	E	Ferdinand'ın ordusu Komárom'u aldı, Győr ve Estergon teslim oldu
+EKSIK	m-946238	OLAYLAR_EK5:1527-09-27:0	b,d	E	Tokaj Savaşı: Szapolyai yenildi, Eğri ve Tokaj Ferdinand'a geçti
+EKSIK	m-946239	OLAYLAR_EK5:1536-12-04:0	b,d	E	Szapolyai'nin adamları Kassa'yı ele geçirdi
+EKSIK	m-946240	OLAYLAR_EK5:1540-11-15:0	b,d	E	İstolni Belgrad Ferdinand'ın eline geçti
+EKSIK	m-946241	OLAYLAR_EK5:1552-01-01:0	b,d	E	Kassa Kraliçe Izabella'dan Ferdinand'a geçti
+EKSIK	m-946242	OLAYLAR_EK5:1528-11-15:0	b,d	E	Temeşvar ve Világos, geri dönen Szapolyai'ye kapılarını açmadı
+EKSIK	m-946243	OLAYLAR_EK5:1529-01-01:1	b,d	E	Temeşvar Szapolyai'nin eline geçti
+EKSIK	m-011090	OLAYLAR_EK5:1543-01-01:1	b,d	HAYIR	Segedin'in Osmanlı idaresine girmesi ve Segedin livâsının teşkili
+EKSIK	m-011458	OLAYLAR_EK5:1566-11-01:0	b,d	E	Nakşa Dukalığı'nda Latin hâkimiyetinin sonu
+EKSIK	m-013982	OLAYLAR_EK5:1783-01-01:0	b,d	E	Anapa Kalesi'nin inşası — Kafkas savunma hattı
+EKSIK	m-010962	OLAYLAR_EK6:1535-08-27:0	b,d	E	Tebriz'in yeniden Safevîlere geçmesi — Irakeyn dönüşü
+EKSIK	m-010541	OLAYLAR_EK7:1513-04-15:0	b,d	E	Şehzade Ahmed'in Yavuz Selim'in emriyle idamı
+EKSIK	m-016239	OLAYLAR_EK9:1882-11-30:0	b,d	E	Mîzâb vahalarının (Gardâye) ilhakı
+EKSIK	m-301211	OLAYLAR_EK10:1479-01-01:0	b,d	E	Katzenelnbogen kontluğu ve Darmstadt Hessen'e geçti
+EKSIK	m-301212	OLAYLAR_EK10:1816-07-12:0	b,d	E	Mainz Hessen Büyük Dükalığı'na devredildi
+EKSIK	m-301213	OLAYLAR_EK10:1882-11-30:0	b,d	E	Fransa Mîzâb'ı ilhak etti
+EKSIK	m-946250	OLAYLAR_EK10:1360-01-01:0	b,d	E	Amasya Eretna'dan ayrıldı
+EKSIK	m-945005	OLAYLAR_EK10:1214-01-01:0	b,d	E	Edremit Nymphaion antlaşmasıyla Latinlerde kaldı
+EKSIK	m-946251	OLAYLAR_EK10:1225-01-01:0	b,d	E	Edremit İznik İmparatorluğu'na geçti
+EKSIK	m-946252	OLAYLAR_EK10:1330-07-23:0	b,d	E	Darmstadt şehir oldu
+EKSIK	m-946253	OLAYLAR_EK10:1187-02-01:0	b,d	E	Merkab kalesi Hospitalier Şövalyeleri'ne geçti
+EKSIK	m-946254	OLAYLAR_EK10:1858-06-26:0	b,d	E	Itapura askerî kolonisi kuruldu
+EKSIK	m-946210	OLAYLAR_EK10:1214-01-01:1	b,d	E	Karadeniz Ereğli İznik İmparatorluğu'na geçti
+EKSIK	m-946211	OLAYLAR_EK10:1282-04-28:0	b,d	E	Messina Sicilya ayaklanmasına katıldı
+EKSIK	m-946212	OLAYLAR_EK10:1294-12-25:0	b,d	E	II. Mestwin öldü: Pomerelya Polonya'ya geçti
+EKSIK	m-946213	OLAYLAR_EK10:1814-03-17:0	b,d	E	Elisa Bonaparte Lucca'dan ayrıldı
+EKSIK	m-946214	OLAYLAR_EK10:1854-12-16:0	b,d	E	Fransız birlikleri el-Vâdî'ye girdi
+EKSIK	m-010843	OLAYLAR_EK12:1527-08-20:0	b,d	E	Ferdinand Budin'i ele geçirdi — Szapolyai başşehirden çıkarıldı
+EKSIK	m-010988	OLAYLAR_EK12:1537-11-11:0	b,d	E	Barbaros'un Ege adaları seferi — Nakşa Dükalığı Osmanlı kontrolüne girdi
+EKSIK	m-012316	OLAYLAR_EK14:1633-07-08:0	b,d	E	Kâtib Çelebi'nin Keşfü'z-Zünûn için Halep'te araştırmaya başlaması
+EKSIK	m-015805	OLAYLAR_EK14:1864-11-07:0	b,d	E	1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi sisteminin düzenlenmesi
+EKSIK	m-012112	OLAYLAR_EK16:1611-07-26:0	b,d	E	Novgorod İsveç ordusunca alındı — Sıkıntılar Dönemi'nde Kuzeybatı Rusya İsveç denetimine girdi
+EKSIK	m-009891	OLAYLAR_EK20:1467-11-10:0	b,d	E	Van gölü havzası Akkoyunlu idaresine geçti
+EKSIK	m-991321	OLAYLAR_EK20:1467-01-01:1	b,d	E	Gümüşhane yöresi Akkoyunlular'ın eline geçti
+EKSIK	m-991322	OLAYLAR_EK20:1467-01-01:2	b,d	E	Çaldıran, Özalp, Aşkale ve Kilise'de Akkoyunlu idaresi başladı
+EKSIK	m-991323	OLAYLAR_EK20:1469-01-01:0	b,d	E	Akkoyunlular Muş'u aldı
+EKSIK	m-991324	OLAYLAR_EK20:1473-01-01:0	b,d	E	Bitlis on yedi aylık kuşatmadan sonra Akkoyunlular'a geçti
+EKSIK	m-991325	OLAYLAR_EK20:1455-01-01:0	b,d	E	Bozcaada Osmanlı idaresinde
+EKSIK	m-009044	OLAYLAR_2S_0919:1399-02-19:0	b,d	E	Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu
+EKSIK	m-011792	OLAYLAR_2S_0919:1589-07-12:0	b,d	E	Tsaritsyn kalesi ilk kez belgede anıldı
+EKSIK	m-017040	OLAYLAR_2S_0919:1915-04-01:0	b,d	E	Anchorage Alaska Demiryolu merkezi olarak kuruldu
+EKSIK	m-010516	OLAYLAR_AMERIKA0920:1511-01-01:0	b,d	E	Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası
+EKSIK	m-013265	OLAYLAR_SENUSI_0919:1717-08-27:0	b,d	E	Orsova'nın Habsburg ordusunca alınışı (1717 seferi)
+EKSIK	m-011300	OLAYLAR_P0044:1556-03-13:0	b,d	E	Turgut Reis Trablusgarp beylerbeyi oldu — eyalet doğuda Tobruk ve Derne'ye genişledi
+EKSIK	m-015305	OLAYLAR_P0044:1840-06-01:0	b,d	E	İlk Osmanlı kâğıt parası (kâime) çıkarıldı
+EKSIK	m-013810	OLAYLAR_P0056:1769-04-26:0	b,d	E	Rus ordusunun Dinyester'i geçerek Boğdan'a girmesi (1768-1774 Osmanlı-Rus Savaşı)
+EKSIK	m-012890	OLAYLAR_KI117:1687-07-24:0	b,d	E	İnebahtı'nın (Lepanto) Venedik'e geçişi
+EKSIK	m-010003	OLAYLAR_P0068:1475-06-06:0	b,d	E	Çerkez kıyısının Osmanlı hâkimiyetini tanıması
+EKSIK	m-200009	OLAYLAR_P0068:1480-01-01:0	b,d	E	Çerkezler Fâtih'e elçi gönderip atlı asker verme karşılığı Osmanlı himayesine girdi
+EKSIK	m-200010	OLAYLAR_P0068:1484-01-01:0	b,d	E	II. Bayezid Çerkezler'i Kırım hanının hizmetine verdi; Çerkezler hukuken Kırım Hanlığı'na tâbi oldu
+EKSIK	m-012655	OLAYLAR_GEZGINLER:1665-01-01:0	b,d	E	Vasvár Antlaşması'ndan sonra Evliya Viyana'ya elçilikle gitti
