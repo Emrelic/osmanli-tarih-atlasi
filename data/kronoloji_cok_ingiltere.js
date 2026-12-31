@@ -86,7 +86,7 @@ window.KRONOLOJI_COK_INGILTERE = [
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"],
   devlet:"ingiltere", devletler:["ingiltere","rusya"], yer_id:"Londra",
   gun:"28 Mart 1854 (Britannica 'Crimean War')",
-  d:"Rusya'nın Tuna prensliklerinden çekilmesini isteyen İngiliz-Fransız ültimatomu cevapsız kalınca Britanya ve Fransa Rusya'ya savaş ilân etti. Osmanlı-Rus savaşı böylece bir Avrupa savaşına dönüştü; Bu, Britanya'nın 1815 ile 1914 arasında bir Avrupa devletiyle doğrudan yaptığı tek savaştı.",
+  d:"Rusya'nın Tuna prensliklerinden çekilmesini isteyen İngiliz-Fransız ültimatomu cevapsız kalınca Britanya ve Fransa Rusya'ya savaş ilân etti. Osmanlı-Rus savaşı böylece bir Avrupa savaşına dönüştü; bu, Britanya'nın 1815 ile 1914 arasında bir Avrupa devletiyle doğrudan yaptığı tek savaştı.",
   kaynak:"Britannica, 'Crimean War': \"On March 28 Britain and France declared war on Russia\" · TDV `ingiltere`: İngiltere'nin 1815'ten beri \"Kırım Savaşı hariç\" bir Avrupa devletiyle doğrudan savaşmadığı; İngiltere ve Fransa'nın bu savaşta Osmanlı ile beraber hareket ettiği",
   ic_not_d:"kronoloji_ingiltere.js'teki 1853-10-04 maddesi 'Britanya Osmanlı'nın yanında yer aldı' diyordu; Britanya'nın savaşa FİİLEN girdiği gün budur (DUZELTME.md İ-18). Çekirdekte 1854-03-12 İngiltere-Fransa-Osmanlı ittifak antlaşması (olaylar_ek5) ayrı olaydır." },
 
