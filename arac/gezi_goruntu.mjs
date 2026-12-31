@@ -84,7 +84,7 @@ for (let i = 0; i < L.length; i++) {
     // O gün kurulamazsa (devletin toprağı yok) kurulabilen ilk maddenin karesi kullanılır ve liste.txt'ye yazılır.
     const dur=ms=>new Promise(r=>setTimeout(r,ms));
     const odakla=async gi=>{ODAK_AYARLA('__sifirla__');tarihAyarla(gi);await dur(100);harita.jumpTo({center:[0,0],zoom:1});ODAK_AYARLA(${JSON.stringify(DEVLET)});await dur(1700);return Math.abs(harita.getCenter().lng)>0.5||Math.abs(harita.getCenter().lat)>0.5};
-    if(!await odakla(o.gi)){topraksiz=' · ODAK KAMERASI BU GÜNDE KURULAMADI (devletin toprağı yok olabilir)';if(!window.__gzBos){let b=false;for(const x of ODAK_GEZINTI.liste().slice(0,6))if(await odakla(x.gi)){b=true;break;}if(!b)window.__gzBos=true;}}
+    if(!await odakla(o.gi)){topraksiz=' · ODAK KAMERASI BU GÜNDE KURULAMADI (devletin toprağı yok olabilir)';/* devletin son günü: kamera bir önceki günün toprağına kurulur, kare maddenin gününde çekilir */if(await odakla(o.gi-1))topraksiz=' · KAMERA BİR ÖNCEKİ GÜNDEN (devletin o gün toprağı yok)';else if(!window.__gzBos){let b=false;for(const x of ODAK_GEZINTI.liste().slice(0,6))if(await odakla(x.gi)){b=true;break;}if(!b)window.__gzBos=true;}}
     const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
   const ifade = `(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
