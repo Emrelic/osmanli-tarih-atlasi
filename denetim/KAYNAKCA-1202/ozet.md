@@ -2,22 +2,22 @@
 
 ```
 {
- "toplam": 22355,
+ "toplam": 22408,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 51,
- "taninmayan": 3597,
- "guvenli": 14218,
- "ikincil": 4400,
+ "taninmayan": 3628,
+ "guvenli": 14234,
+ "ikincil": 4406,
  "kaynakliMadde": 0,
- "madde": 21911,
- "kaynak": 16721,
+ "madde": 21964,
+ "kaynak": 16768,
  "hashCarpisma": 1,
- "cipak": 892,
+ "cipak": 894,
  "tdv": 1524,
- "okunmadi": 226,
+ "okunmadi": 225,
  "kaynaksizBorc": 342
 }
 ```
@@ -26,7 +26,7 @@ En çok geçen 25 kaynak:
 
 1. TDV İslâm Ansiklopedisi, «selcuklular» — 194 parça
 2. archive.org/details/theindianizedstatesofsoutheastasia — 166 parça
-3. MADDESIZ 30.12.2026 — 163 parça
+3. MADDESIZ 30.12.2026 — 162 parça
 4. Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968) — 144 parça
 5. Riasanovsky & Steinberg, A History of Russia — 144 parça
 6. TDV İslâm Ansiklopedisi, «bizans» — 138 parça
