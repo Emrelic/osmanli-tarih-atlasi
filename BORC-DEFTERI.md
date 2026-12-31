@@ -4359,3 +4359,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-160 (01.01.2027, HAVVA, harita gezisi): m-027554 (Sırp Voyvodalığı): 18 Kasım 1849 günü için kaynak novibechej.com, sayfa okunmadı; devletin haritada hiç toprağı yok. Akademik kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-161 (01.01.2027, HAVVA, harita gezisi): m-024035 (Karniola): Privilegium Maius'un 1364'e bağlanması şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-162 (01.01.2027, HAVVA, harita gezisi): m-023654 (Mora baronluğu): baronluğun sonu 1300 mü, 1380'ler mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-163 (01.01.2027, HAVVA, harita gezisi): m-024606 ve m-024627 (Müşa'şa'): Mevlâ Ali bir maddede 1457'de ölüyor, ötekinde 1461'de babasının yerine geçiyor; hangisi yanlış? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-164 (01.01.2027, HAVVA, harita gezisi): m-023881 (Çobânîler): madde günü 1342-01-01, metin Ağustos 1342 diyor. Gün için dış kaynak denenmedi.
