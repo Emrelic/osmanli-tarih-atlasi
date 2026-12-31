@@ -11026,7 +11026,7 @@ window.DEVLETLER = [
     { kimlik:"m-025389", odak_yer:["Haarlem"], t:"1581-07-26", tur:"isyan", b:"Terk Beyannamesi: Genel Devletler II. Felipe'ye bağlılıktan çekildi.", kaynak:"Nationaal Archief 'Plakkaat van Verlatinge 1581' (künye kaynağı) ; https://en.wikipedia.org/wiki/Act_of_Abjuration" }
   ] },
 { id:"batav-cumhuriyeti", ad:"Batav Cumhuriyeti / Holland Krallığı", tur:"cumhuriyet", bolge:"bati-avrupa",
-  ad_donem:[{f:"1795-01-19", t:"1806-01-01", ad:"Batav Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; yıl"},{f:"1806-01-01", t:"1810-07-09", ad:"Hollanda Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; yıl"}],
+  ad_donem:[{f:"1795-01-19", t:"1806-06-05", ad:"Batav Cumhuriyeti", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; gün: Nationaal Archief 2.01.01.07, 5 Haziran 1806"},{f:"1806-06-05", t:"1810-07-09", ad:"Hollanda Krallığı", kaynak:"TDV İslâm Ansiklopedisi «Hollanda» (https://islamansiklopedisi.org.tr/hollanda): Batav Cumhuriyeti 1795; 1806'da Napolyon Hollanda Krallığı'nı kurdu; gün: Nationaal Archief 2.01.01.07, 5 Haziran 1806"}],
   ad_donem_not:"1806 günü okunmadı (BEYANLI).",
   f:"1795-01-19", t:"1810-07-09",
   ozet:"Fransız himayesinde kurulan Batav Cumhuriyeti (1795), Haziran 1806'dan Louis Bonaparte'ın Holland Krallığı; 9 Temmuz 1810'da Fransa'ya ilhak edildi. hollanda künyesi (1581-1923) bu dönemi de taşır; bu künye yalnız kronoloji içindir, harita rengi verilmedi.",
