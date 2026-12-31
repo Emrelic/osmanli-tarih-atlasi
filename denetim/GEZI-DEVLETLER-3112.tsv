@@ -27,10 +27,10 @@ sira	kimlik	devlet	bolge	madde	bakilan	kalan	durum	cag
 7	ispanya-milliyetci	Milliyetçi İspanya (Franco, Burgos)	iberya	23	0	23	hic	1281+
 7	ispanya-cumhuriyet-1	İspanya I. Cumhuriyeti (1873-1874)	iberya	6	0	6	hic	1281+
 7	ispanya-cumhuriyet-2	İspanya II. Cumhuriyeti (1931-1939)	iberya	3	0	3	hic	1281+
-8	ingiltere	İngiltere / Büyük Britanya	bati-avrupa	336	26	310	yarim	1281+
+8	ingiltere	İngiltere / Büyük Britanya	bati-avrupa	336	86	250	yarim	1281+
 8	ingiltere-irlanda-krallik	İrlanda Krallığı (İngiliz Tacı)	bati-avrupa	5	5	0	bitti	1281+
 9	fransa	Fransa Krallığı	bati-avrupa	173	91	82	yarim	1281+
-9	fransa-cumhuriyet	Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	bati-avrupa	252	33	219	yarim	1281+
+9	fransa-cumhuriyet	Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	bati-avrupa	252	115	137	yarim	1281+
 10	isvec-birlik-oncesi	İsveç Krallığı (Kalmar Birliği Öncesi ve Dönemi)	kuzey-avrupa	25	24	1	az kaldi	1281+
 10	isvec	İsveç Krallığı	kuzey-avrupa	61	50	11	yarim	1281+
 11	hollanda	Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık)	bati-avrupa	109	62	47	yarim	1281+
@@ -226,7 +226,7 @@ sira	kimlik	devlet	bolge	madde	bakilan	kalan	durum	cag
 	rodos-sovalyeleri	Rodos (Saint Jean/Malta Şövalyeleri)	balkanlar	11	0	11	hic	1281+
 	sirbistan-prensligi	Sırbistan Prensliği	balkanlar	39	5	34	yarim	1281+
 	yunanistan	Yunanistan Krallığı	balkanlar	106	91	15	yarim	1281+
-	karadag	Karadağ (Montenegro)	balkanlar	66	0	66	hic	1281+
+	karadag	Karadağ (Montenegro)	balkanlar	66	62	4	az kaldi	1281+
 	bulgaristan-prensligi	Bulgaristan Prensliği	balkanlar	28	0	28	hic	1281+
 	romanya	Romanya	balkanlar	17	0	17	hic	1281+
 	bosna-isgal	Bosna-Hersek (Avusturya İşgali)	balkanlar	14	14	0	bitti	1281+

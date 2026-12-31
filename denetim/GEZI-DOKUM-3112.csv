@@ -1,13 +1,13 @@
 ﻿Devlet;Bölge;Çağ;Durum;Madde;Bakılan;Kalan;Not
 Osmanlı Devleti;anadolu;1281 sonrası;Yarım;2854;;;"Toprak değiştiren maddeler bitti; ötekilerin sayısı kesin değil"
-İngiltere / Büyük Britanya;bati-avrupa;1281 sonrası;Yarım;336;26;310;"1923'e kadar gezildi (HAVVA); defter sayısı eksik"
-Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon);bati-avrupa;1281 sonrası;Yarım;252;33;219;"1923'e kadar gezildi (HAVVA); defter sayısı eksik"
+İngiltere / Büyük Britanya;bati-avrupa;1281 sonrası;Yarım;336;86;250;"1923'e kadar gezildi (HAVVA); defter sayısı eksik"
 Almanya (Kutsal Roma 962-1806);orta-avrupa;1281 sonrası;Yarım;365;173;192;
+Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon);bati-avrupa;1281 sonrası;Yarım;252;115;137;
 Qing Hanedanı (Mançu);dogu-asya;1281 sonrası;Yarım;153;24;129;
 Cenova Cumhuriyeti;italya;1281 sonrası;Yarım;166;38;128;
 Bâbürlü (Timurlu-Hint) İmparatorluğu;guney-asya;1281 sonrası;Yarım;116;11;105;
 Ming Hanedanı;dogu-asya;1281 sonrası;Yarım;101;10;91;
-Fransa Krallığı;bati-avrupa;1281 sonrası;Yarım;173;91;82;"1281-1923 arası gezildi (HAVVA); defter sayısı eksik"
+Fransa Krallığı;bati-avrupa;1281 sonrası;Yarım;173;91;82;
 Rusya Çarlığı / İmparatorluğu;dogu-avrupa;1281 sonrası;Yarım;350;290;60;1480-1914 gezildi
 Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık);bati-avrupa;1281 sonrası;Yarım;109;62;47;
 Hollanda Doğu Hint Adaları;guneydogu-asya;1281 sonrası;Yarım;56;13;43;
@@ -255,7 +255,6 @@ Büyük Lübnan Devleti (Fransız Mandası altında);suriye-filistin;1281 sonras
 Halep Devleti (Fransız mandası alt devleti);suriye-filistin;1281 sonrası;Yarım;7;6;1;
 Cebel Dürzî Devleti (Fransız mandası);suriye-filistin;1281 sonrası;Yarım;8;7;1;
 Sovyet Rusya / SSCB;dogu-avrupa;1281 sonrası;Hiç başlamadı;129;0;129;
-Karadağ (Montenegro);balkanlar;1281 sonrası;Hiç başlamadı;66;0;66;Gezildi notu var, sayısı kayıtlı değil
 Peru Genel Valiliği;guney-amerika;1281 sonrası;Hiç başlamadı;55;0;55;
 Polonya Cumhuriyeti (II. Cumhuriyet);dogu-avrupa;1281 sonrası;Hiç başlamadı;50;0;50;
 Este Devleti (Ferrara / Modena);italya;1281 sonrası;Hiç başlamadı;46;0;46;
@@ -1259,6 +1258,7 @@ Habsburg Avusturya;orta-avrupa;1281 sonrası;Bitmek üzere;224;202;22;
 İspanya (Kastilya-Aragon);iberya;1281 sonrası;Bitmek üzere;204;185;19;
 Portekiz Krallığı;iberya;1281 sonrası;Bitmek üzere;152;140;12;
 Bizans (Doğu Roma) İmparatorluğu;balkanlar;1281 sonrası;Bitmek üzere;48;44;4;
+Karadağ (Montenegro);balkanlar;1281 sonrası;Bitmek üzere;66;62;4;Gezildi notu var, sayısı kayıtlı değil
 Milano Dükalığı;italya;1281 sonrası;Bitmek üzere;45;41;4;
 Venedik Cumhuriyeti;italya;1281 sonrası;Bitmek üzere;122;119;3;
 Kastilya Tacı;iberya;1281 sonrası;Bitmek üzere;63;60;3;
