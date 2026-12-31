@@ -5811,7 +5811,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (484); Funan künyesinin yaşadığı son yarım yüzyılı çerçevelemek için yazıldı."
  },
- { "kimlik":"m-001581","toprak":false,  "odak_yer":["Indrapura"], 
+ { "kimlik":"m-001581","toprak":false,  "odak_yer":["Đà Nẵng (Tourane)"], 
   "t": "0492-01-01",
   "b": "Chu Nong Champa'da gaspçı Fan Tang-ken-ch'un'u devirdi (492)",
   "tur": "hukumdar",
@@ -5980,7 +5980,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Annotation'lar çıkarılarak alıntılandı."
  },
- { "kimlik":"m-001718","toprak":false,  "odak_yer":["Indrapura"], 
+ { "kimlik":"m-001718","toprak":false,  "odak_yer":["Vinh"], 
   "t": "0543-01-01",
   "b": "Champa'nın Lý Bí ordusuna karşı kuzey akını Jiude'de yenildi (543)",
   "tur": "savas",
@@ -6210,7 +6210,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "639 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002178","toprak":false,  "odak_yer":["Indrapura"], 
+ { "kimlik":"m-002178","toprak":false,  "odak_yer":["Đà Nẵng (Tourane)"], 
   "t": "0645-01-01",
   "b": "Prabhasadharma bir bakanı tarafından öldürüldü (645)",
   "tur": "hukumdar",
@@ -6433,7 +6433,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "717 ve 722 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002533","toprak":false,  "odak_yer":["Mataram"], 
+ { "kimlik":"m-002533","toprak":false,  "odak_yer":["Yogyakarta"], 
   "t": "0732-01-01",
   "b": "Sanjaya'nın Changal yazıtı (732): Orta Cava'da Kunjarakunja ülkesinde linga dikildi",
   "tur": "hukumdar",
@@ -6454,7 +6454,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ho-ling/Walaing ile Sanjaya hattının ilişkisi Coedès'te belirtilmiyor; bu madde Ho-ling'in Orta Cava'daki çağdaş siyasî ortamını gösterir."
  },
- { "kimlik":"m-002568","toprak":false,  "odak_yer":["Mataram"], 
+ { "kimlik":"m-002568","toprak":false,  "odak_yer":["Yogyakarta"], 
   "t": "0742-01-01",
   "b": "Ho-ling başkenti She-p'o'dan P'o-lu-chia-ssu'ya taşındı (742-755 arası)",
   "tur": "siyaset",
@@ -6517,7 +6517,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall: Kolofeng (748-79) üst Irrawaddy'yi denetlemek için kale yaptırdı, Pyu'yu 'may have subdued'."
  },
- { "kimlik":"m-002694","toprak":false,  "odak_yer":["Indrapura"], 
+ { "kimlik":"m-002694","toprak":false,  "odak_yer":["Phan Rang (Panduranga)","Nha Trang (Kauthara)"], 
   "t": "0758-01-01",
   "b": "Çinliler Lin-yi adını bırakıp Huan-wang diyor; Champa'nın ağırlık merkezi güneye (Panduranga/Kauthara) kayıyor",
   "tur": "siyaset",
@@ -6537,7 +6537,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "758 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002752","toprak":false,  "odak_yer":["Mataram"], 
+ { "kimlik":"m-002752","toprak":false,  "odak_yer":["Nha Trang (Kauthara)"], 
   "t": "0774-01-01",
   "b": "Yabancı gemiciler Nha-trang'daki Po Nagar tapınağını yaktı (774); Cham kralı Satyavarman denizde yendi",
   "tur": "savas",
@@ -6685,7 +6685,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pagan künyesi (devletler.js) f=0849; bu madde yalnız Pyu çözülüşünün sonrasını bağlar."
  },
- { "kimlik":"m-003156","toprak":false,  "odak_yer":["Indrapura"], 
+ { "kimlik":"m-003156","toprak":false,  "odak_yer":["Đà Nẵng (Tourane)"], 
   "t": "0875-01-01",
   "b": "İndravarman II Indrapura hanedanını kurdu (875)",
   "tur": "hukumdar",
@@ -6727,7 +6727,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'around 950': tahmini yıl."
  },
- { "kimlik":"m-003972","toprak":true,  "odak_yer":["Indrapura"], 
+ { "kimlik":"m-003972","toprak":true,  "odak_yer":["Đà Nẵng (Tourane)"], 
   "t": "0982-01-01",
   "b": "Le Hoan Champa başkenti Indrapura'yı yıktı (982)",
   "tur": "savas",
@@ -7792,7 +7792,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "824 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003090","toprak":false,  "odak_yer":["Mataram"], 
+ { "kimlik":"m-003090","toprak":false,  "odak_yer":["Yogyakarta"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7813,7 +7813,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "863 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003424","toprak":false,  "odak_yer":["Mataram"], 
+ { "kimlik":"m-003424","toprak":false,  "odak_yer":["Yogyakarta"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8315,7 +8315,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Akıncıların kimliği Scott'un çıkarımıdır ('more likely Filipino Visayans'); Vali Wang Ta-yu ve Chao Ju-kua Pescadores/Taiwan der. Toprak değişimi yok."
  },
- { "kimlik":"m-004244","toprak":true,  "odak_yer":["Mataram"], 
+ { "kimlik":"m-004244","toprak":true,  "odak_yer":["Trowulan (Majapahit)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8379,7 +8379,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès 'Airlanga' yazımını kullanır."
  },
- { "kimlik":"m-004415","toprak":false,  "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004415","toprak":false,  "odak_yer":["Trowulan (Majapahit)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -9646,7 +9646,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "İkinci alıntı Amsuvarman için (Tibet vasallığının başlangıcı); Narendradeva'nın vasallığı aynı bölümde ve 'Nepal after Amsuvarman' bölümünde (Levi'ye dayanarak) anlatılır."
  },
- { "kimlik":"m-002189","toprak":false,  "odak_yer":["Ahar"], 
+ { "kimlik":"m-002189","toprak":false,  "odak_yer":["Udeypûr (Udaipur)"], 
   "t": "0646-01-01",
   "b": "Sila (Siladitya) ve Aparajita'nın tarihli yazıtları (VS 703 ve 718)",
   "tur": "hukumdar",
@@ -10080,7 +10080,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Brahmapura yerleşimi çift tanık bulunamadığı için yazılmadı (tek tanık: OSM)."
  },
- { "kimlik":"m-002646","toprak":false,  "odak_yer":["Ahar"], 
+ { "kimlik":"m-002646","toprak":false,  "odak_yer":["Udeypûr (Udaipur)"], 
   "t": "0753-01-01",
   "b": "Bappa tahtı bıraktı (yaklaşık)",
   "tur": "hukumdar",
@@ -10184,7 +10184,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Prensliklerin tarihi kaynakta verilmez; 10. yüzyıl."
  },
- { "kimlik":"m-003673","toprak":false,  "odak_yer":["Ahar"], 
+ { "kimlik":"m-003673","toprak":false,  "odak_yer":["Udeypûr (Udaipur)"], 
   "t": "0943-01-01",
   "b": "Bhartripatta II'nin Ahar yazıtı: Aghata (Ahar) Medapata başkenti",
   "tur": "baskent",
@@ -10245,7 +10245,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Devapala'nın kimliği Majumdar tarafından 'olabilir' diye verilir."
  },
- { "kimlik":"m-003933","toprak":false,  "odak_yer":["Ahar"], 
+ { "kimlik":"m-003933","toprak":false,  "odak_yer":["Udeypûr (Udaipur)"], 
   "t": "0977-01-01",
   "b": "Atpur yazıtı: Guhila soy kütüğünün ilk tam listesi",
   "tur": "hukumdar",
@@ -11334,7 +11334,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1079 (bilinen tarih)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004878","toprak":true,  "odak_yer":["Patan"], 
+ { "kimlik":"m-004878","toprak":true,  "odak_yer":["Katmandu"], 
   "t": "1081-01-01",
   "b": "Patan Thakurisi Vamadeva Nayakot Thakurilerini devirdi (11. yy sonu)",
   "tur": "hukumdar",
@@ -12205,7 +12205,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok; Majumdar yalnız \"14. yy ortası\"."
  },
- { "kimlik":"m-001886","toprak":false,  "odak_yer":["Alor"], 
+ { "kimlik":"m-001886","toprak":false,  "odak_yer":["Aror (Alor, Rohri yakını)"], 
   "t": "0600-01-01",
   "b": "Sahiras Nimruz kralıyla savaşta öldü; oğlu II. Sahasi Rai tahta çıktı",
   "tur": "hukumdar",
@@ -12225,7 +12225,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Yıl yok; Majumdar 'probably' der."
  },
- { "kimlik":"m-001887","toprak":false,  "odak_yer":["Alor"], 
+ { "kimlik":"m-001887","toprak":false,  "odak_yer":["Aror (Alor, Rohri yakını)"], 
   "t": "0600-01-01",
   "b": "Sind (Sindhu) 7. yüzyıl başından itibaren geniş ve güçlü bir krallıktı; başkent Alor",
   "tur": "siyaset",
